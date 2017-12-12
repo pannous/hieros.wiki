@@ -1,5 +1,8 @@
 [[font|http://scriptsource.org/cms/scripts/page.php?item_id=script_detail&key=Egyh]]
 missing [[https://github.com/pannous/hieros/abc]]
+https://github.com/pannous/hieros/tree/master/abc
+[[https://github.com/pannous/hieros/tree/master/abc]]
+[[abc tables|https://github.com/pannous/hieros/tree/master/abc]]
 
 [[google images|https://www.google.de/search?q=hieratic+font]]
 
