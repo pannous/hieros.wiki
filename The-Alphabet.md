@@ -1,4 +1,6 @@
-|  [letter](abc.txt)  |  [sign](Gardinger_signs) |  [link](b)comment |
+
+
+|  [letter](abc.txt)  |  [sign](Gardinger_signs) |  [comment](../blob/master/abc/gardiner.tsv) |
 |----------|:-------------------:|------:|
 | col 1 is |  left-[link](b) | $1600 |
 | col 2 is |    centered   |   $12 |
