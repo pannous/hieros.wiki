@@ -1,5 +1,7 @@
 Welcome to the hieros wiki!
 
+[abc](/abc/abc.tsv)
+[abc](../abc/abc.tsv)
 
 [[The Alphabet]]
 [[Full list|Gardinger Signs]]
