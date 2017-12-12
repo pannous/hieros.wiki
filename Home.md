@@ -1,6 +1,6 @@
 Welcome to the hieros wiki!
 
-[abc](/pannous/hiero/abc/abc.tsv)
+[abc](/pannous/hieros/abc/abc.tsv)
 [abc](./abc/abc.tsv)
 [abc](../blob/master/abc/abc.tsv)
 [abc](../abc/abc.tsv)
