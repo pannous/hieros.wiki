@@ -1,4 +1,4 @@
 Welcome to the hieros wiki!
 [[The Alphabet]]
-[[Full list||Gardinger Signs]]
+[[Full list|Gardinger Signs]]
 
