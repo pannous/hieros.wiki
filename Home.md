@@ -6,7 +6,7 @@ Welcome to the hieros wiki!
 [abc](../abc/abc.tsv)
 
 [[The Alphabet]]
-[Full list](Gardinger Signs)
+[Full list](Gardinger_Signs)
 [tsv](https://github.com/pannous/hieros/blob/master/abc/gardiner.tsv)
 
 Human beings that need to proof their superiority are not superior.
