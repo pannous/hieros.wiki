@@ -1,29 +1,32 @@
+NUMBERS
+
 In the Egyptian language words could be in singular or plural or 'dual', it case which is lost to English but which is common in many Semitic and some European languages.
 
 These count signs also acted as word boundaries.
+```
 Z1 𓏤 one 'whole word'
 Z2 𓏮 `-DA` dual 𓏭  𓏮   𓇌 ee~ii=>y as in english met vs meet  
 Z3 𓏪 𓏤𓏤𓏤 𓏼 𓏨  `-dra` `-ter` `-ten` `-ws` `-us` `-waz`
+```
 missing Unicode 𓏤𓏤𓏤 = 𓏤+𓏤+𓏤 or 𓏼 Y1V  𓏜  Z3A 𓏨
 
 The different writing styles of the plural might indicate different phonetic instances.
+although the exact forms are forever lost they seem to be similar to:
 
-T20 OAN   𓌠 : 1  one
-T21 [harp]oon 1    𓌡
-
-NUMBERS
-ALL align with coptic, most with Beja!
 ```
 0 none 
 0 null nile
-0 cheiro 𓂧 'empty-hand' 𓅓𓐍nuacht=nought,nix 𓎫 mull/null 𓊪 O <> 𓂋/𓎛 1/∞ -> 𓈒𓏸𓇳 solo1:
+0 cheiro 𓂧 'empty-hand' 
+0 𓅓𓐍 nuacht = nought,nix 
+0 𓎫 mull/null 
+0 𓊪 O <> 𓂋/𓎛 1/∞ -> 𓈒𓏸𓇳 solo 1 vs mono:
+1 mono  𓏤
 1	I		 𓏤 vs 	𓏮 丫yā fork 以​牙
 1 oon   𓌡		T21 [harp]oon  1 𓌠 vs 𓌟  2
 1 on 𓏤				Babel.on𓃀𓃀𓂋𓏤𓈉  Babylon
 1 'uhn 𓅱𓂝		lun,sun,moon,noon	: wa'	
 1 oan  𓌠				vs 𓌟  2   wahed@Arab
 1 one  𓏤
-1 mono  𓏤
 1 first  išten@Akkad! ersten
 2 toe  𓌟			T19 toe,two,thun  𓌟  
 2 toe  𓃅
@@ -35,7 +38,7 @@ ALL align with coptic, most with Beja!
 2 twya 亚   ? 丫yā:fork
 2	ta'owm=twin@SEM ++++
 2	twau 𓈇 		Tau two: dawlant(AR)=state! vs län.DER
-2 Snwi 𓈙𓈖𓅱𓇋	~ zwei 水 shuǐ  šina@Akkat  eth'nen@Arab
+2 Snwi 𓈙𓈖𓅱𓇋	~ !! -- zwei 水 shuǐ  šina@Akkat  eth'nen@Arab
 2 min ___ <<  	𒋰𒈫 MIN 门 門 mén
 3 𓏪 𓏤𓏤𓏤 𓏼 𓏨 S'men	-ismn -isn  some somne ☾☾☾  三 sān <<< 
 3 shamnt 𓐍𓂸𓏏  chnt/khmt/shamn𓏏 Ϣomte@COPT <> Ξ ξan san 三!! 100:CENT=3'rd order!! <> kreis pi *xaynz ++-- 
@@ -82,6 +85,15 @@ ALL align with coptic, most with Beja!
 10000 ešer-līmi @ Akkad ~ xiliami@Gr/Ro  exa-līmi !  LTR!!
 1000000 līm @ Akkad <> MiLlioM   εκα-τομ-μύριο myrio millio million@Beja!!
 𐋠 	𐋡 	𐋢 	𐋣 	𐋤 	𐋥 	𐋦 	𐋧 	𐋨 	𐋩
+```
+ALL align with coptic, most with Beja!
+The relationship to semitic and European languages in most cases likely and in some cases certain:
+```
+2 ꜩwin 𓌢	 dvin down twin zwein cin@COPT <> kin 
+4 𓆑𓂧𓅱  ЧⲦⲞⲞⲨ ~ Qvtour quarter = four
+6 𓋴𓇋𓋴 sis sex
+7 𓋴𓆑𓎛𓅱  svhwn seven
+10 𓎆 tent dent <> zehnt
 ```
 
 Sanskrit: zehn-cent connection:
