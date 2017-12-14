@@ -1,5 +1,5 @@
-Gardinger signs
-Note should be writen back to the master table 
+Notes should be written back to the master table 
+
 [wikipedia](https://en.wikipedia.org/wiki/List_of_hieroglyphs)
 
 Ga.|sign|see|comment
