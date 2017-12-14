@@ -1,10 +1,7 @@
 
 
-|  [letter](abc.txt)  |  [sign](Gardinger_signs) |  [comment](../blob/master/abc/gardiner.tsv) |
-|----------|:-------------------:|------:|
-| col 1 is |  left-[link](b) | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+|  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
+|-----|--|:--|:-------------------:|------:|
 |Aa27| [[𓐩]] | |
 |Aa28| [[𓐪]] | |
 |Aa29| [[𓐫]] | |
