@@ -1,4 +1,18 @@
+These are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list [[Gardinger signs]].
 
+Even in its early form of the Egyptian hieroglyphics system was 'almost alphabetic'. A quite small and easy to learn system of syllables, at least compared to Chinese.
+The exact phonetic values are impossible to reconstruct but comparative linguistics can give estimates. 
+
+For example many Egyptian words which have the character '𓃀' now have a 'b' in its derived coptic forms, or similar bh,ph,p sounds in modern variants of the word '𓃀' (all meaning ~leg)
+
+* Bein | German
+* pāy, padistān | Persian
+* paþ[LUL] | Sumerian
+* pod | Greek
+* ⲫⲁⲧ | Coptic
+* láb “leg, foot” | Hungarian
+
+There is a huge cluster of hundreds of derive related words in many languages (pedestrian,𐀴 𐀪 𐀷 𐀆  (ti-ri-po-de = tripod Linear A), …,)
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
 |-----|--|--|-------|:-----------------------------------------------:|
