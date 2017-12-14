@@ -1,7 +1,7 @@
 
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
-|-----|--|:--|:-------------------:|------|
+|-----|--|--|-------|:-----------------------------------------------:|
 a|D42|𓂝|𓄿|𐤂Armע *דרא!  <> gabϪ,ḫan Pα<>port,fort! अस aṃs ὦμ D36 𓂣𓂝 O(ben) tra/trou/torm!? shand<>scant?scent æœør 
 A|D42|𓄿|𓂝|𓂣𓂝|
 B|D58|𓃀||mBein vEIn wain! ƃþėn by  vs ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻<>schien!-ion! pod,ped,feet  ב𓊪 Bethar 𓉐
@@ -19,14 +19,14 @@ J|M4|𓆳|𓇋𓇋|Jana ♀ <> Jahr, Ja? << 𓄏 角 jiǎon Journ year  Ϫ𓆓
 J|V31|𓎡|𓆳|jɠ jug jego ≠ youg ++  𓎡𓃀𓁸 Jammer<>Kummer 𓍿𓈖𓏥  𓂾 jump 𓍿𓉔𓃀
 K|V31|𓎡|𓂓|Kelle k-l-l=𓎟 𓎡𓎡 khem 𓎡𓈖𓎛𓇰 <> chrome 𓎡can  cup+tasse=qeceth  tcun 
 K|V31|𓂓|𓎡|cup/Korb:cover~kappa ⵛcκ! γ(r) χ !cr->gr->jr Krug que ţjuɠ (jar)cup𓎡Tasse > THA > ŢÇ 𒄑 > C > 𐎣 K [ > G > γ 
-K|𓐍| qapha cover<>qadar gray |kWn𓏲kWr?| raw-khake|𓍯𓄿𓏲𓏲𓈐𓂻
+K|𓐍|𓂓𓎡| qapha cover<>qadar gray |kWn𓏲kWr?| raw-khake|𓍯𓄿𓏲𓏲𓈐𓂻
 L|Z5|𓏯|𓈖𓌳𓃭𓂅𓏲| L λ<-Y 𓇋𓇋 𓇌  << D15 𓂅 Locke 𓏲? 𓂢 Elle niL𓈖𓄓𓋴langue لا𓄿Lär 𓃭Leo 𓌳לlamed=goad(t) ¬ ł/Ր/r? L:𓈖 langue, lanze, lick, lap ﻝ
 M||𓅓|| Musen 𒈪 𓐝𓊗𓐍𓐍𓎡𓎡Galle μa μη 𓀁moiμ𓅱 mwn 𐀖 µ vs ν   Mut:𓂋𓅱𓅐  
 M|U1|𓈗|𓅓𓌳| Marinaus 𐀔𐀪𐀚|Mast 𓄱 Mwa.δer Meer.sea/syl 𓈗 mēmn máyim 𐤌 𓀁moiμ𓅱? 𒉡 HNMWU : hnm inημwu 𓁹 𒊩 MUNUS woman whomb Ω <> Maur 𓌻 𓍅 𓄠~Mess… 𓅓 
 N|N35|𓈖|𓌳|μν mNwave نهرnahr! nāru nWa' nyλ NiL NAUtik 𓈖𓏤=fish! ןነ𐤍נ nūn 𒈾 NAr.mer mean.der 牛 niú 鸟 μνoi niǎo 𒈾 NA 那 nà ɲ~ŋ
 O|Q3|𓍯|𓉔𓊪𓂋| V4 vs 𓂝 D36 Oben 禸肉⺼R vs 𓂋 Rachen?    O < 𓊪 < OI,AI,EI, phOi/chOu ! 
 Po|Q3|𓊪||Phoo Ⲡ𓊪𓏲בP! ἀπο- vuO who fö(nix/dest/l) 𐦈 old: Khou 口! π 𒉺𐠞 匹 pǐ 𐠡𐀡Po Ⳁro PAN,VAN,BAN  𐀃 O
-Q|N29|𓏘|Quarꜩ|Kuh.erz Ɠum Ger.ste s'quer <> 𓎼𓏘𓌽
+Q|N29|𓏘|𓎼|Quarꜩ Kuh.erz Ɠum Ger.ste s'quer <> 𓎼𓏘𓌽
 R|D21|𓂋|𓍯| eaR arse rot=Mund@Rus ϱρрот round ro/'ài®  الفم 𓌨𓂋𓂋χόνδρ grain green grin grim keRn χοῖρ<> phRho 𓍯 𓂋𓂌𓂍rayns
 R|D21|𓂋|| MRT/LM: aL'Mut : 𓂋𓅱𓅐!!   <> 𓌳𓅱𓃬 LW/MRW 
 S|S29|𓋴|𓏏𓆓|S ß Γ ʃ δ 𓏏! Ⲋ𓆓 GS: clo.the se' 𓋴 Kissen,cushion,curse𓊭 <> 𓏏 S! < TH < T < D
