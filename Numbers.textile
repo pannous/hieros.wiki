@@ -1,6 +1,6 @@
 NUMBERS
 
-In the Egyptian language words could be in singular or plural or 'dual', it case which is lost to English but which is common in many Semitic and some European languages.
+In the Egyptian language words could be in singular or plural or 'dual', a case which is lost to English but which is common in many Semitic and some European languages.
 
 These count signs also acted as word boundaries.
 ```
