@@ -1,23 +1,22 @@
 
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
-|-----|--|:--|:-------------------:|------:|
+|-----|--|:--|:-------------------:|------|
 a|D42|𓂝|𓄿|𐤂Armע *דרא!  <> gabϪ,ḫan Pα<>port,fort! अस aṃs ὦμ D36 𓂣𓂝 O(ben) tra/trou/torm!? shand<>scant?scent æœør 
 A|D42|𓄿|𓂝|𓂣𓂝|
 B|D58|𓃀||mBein vEIn wain! ƃþėn by  vs ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻<>schien!-ion! pod,ped,feet  ב𓊪 Bethar 𓉐
 B|X1|𓏏𓏏|| Breδt  : Brust, Bread, Brot, Brut 𓏏bt! but bitte apt:fit  (B.lasphemie!) <> 𓏏𓏏TiT
 C|V13|𓍿|𓎠𓎡𓋴𓎛| Ceh ⵛkappa teTHer TS/ST! ṣādē 𐤑 gelicpelt (toe:tztho chinese: x +q+ z c? F??) || δu vs χ vs 𓎡 vs 𓊃
-C|V31|𓎡|can chem/char/khema tcu ħu 𓎡𓈖𓎛𓇰 <> chrome,chrys,kyrie
+C|V31|𓎡||can chem/char/khema tcu ħu 𓎡𓈖𓎛𓇰 <> chrome,chrys,kyrie
 D|X1|𓏏|𓂧| Dhou! Dell/Tell 𓏏𓏏dad=tit vs 𓂧χειρ 
 D|D46|𓂧|𓏏| &Ⲇ/Dr/δwr/cheuir/shyond/𒋗hand手shǒu/δer!! da:don:𓂧dast@PERS! þ AR:chaf[t] kappa leDer leTher llodr 𐤉 yod ** ~tz
 E|M17|𓇋||fEδer leicht (v)ι,e,i,a,ey <> 𓏭𓂝𓊪
 F|I9|𓇋|𓆑| ϝιn ظ vd! phython=PhSn  φθϑδν  Cnd:conda,cNatter,cnake 𐀟 naḥash@sem!
-G|W11|𓎼|piK 🂡 KÜ/Ɠiebel γ,κ,Γ,g,χϱ,KÜ,blEIg! <> 𓍱,𓏏 BRδeiig pequliar qp φ βλέπ ~ blick 𓃀𓅡𓄿𓎼𓁹 
-G|χϱ:g λ:y ?? <<<<<<<     QP/PQ 🂡 Skarten legen @ EGYPT!?!
-H|O4|𓉔|HOu : Hort / Haus / home / Heth 𓎛 𐤇 = Hof , Hecke   |báyṯh@sem  djHo𓉔->jour,youm,dayn?  |Haillo𓀠
-I|M17|𓇋|feather lIght (v)ι,e,i,a,ey 𓇌 ee = i,y φτερò πέτομοι
-J|M4|𓆳|Jana ♀ <> Jahr, Ja? << 𓄏 角 jiǎon Journ year  Ϫ𓆓
-J|V31|𓎡||jɠ jug jego ≠ youg ++  𓎡𓃀𓁸 Jammer<>Kummer 𓍿𓈖𓏥  𓂾 jump 𓍿𓉔𓃀
+G|W11|𓎼|𓍱𓁹|piK 🂡 KÜ/Ɠiebel γ,κ,Γ,g,χϱ,KÜ,blEIg! <> 𓍱,𓏏 BRδeiig pequliar qp φ βλέπ ~ blick 𓃀𓅡𓄿𓎼𓁹  χϱ:g λ:y ?? <<<<<<<     QP/PQ 🂡 Skarten legen @ EGYPT!?!
+H|O4|𓉔||HOu : Hort / Haus / home / Heth 𓎛 𐤇 = Hof , Hecke   |báyṯh@sem  djHo𓉔->jour,youm,dayn?  |Haillo𓀠
+I|M17|𓇋||feather lIght (v)ι,e,i,a,ey 𓇌 ee = i,y φτερò πέτομοι
+J|M4|𓆳|𓇋𓇋|Jana ♀ <> Jahr, Ja? << 𓄏 角 jiǎon Journ year  Ϫ𓆓
+J|V31|𓎡|𓆳|jɠ jug jego ≠ youg ++  𓎡𓃀𓁸 Jammer<>Kummer 𓍿𓈖𓏥  𓂾 jump 𓍿𓉔𓃀
 K|V31|𓎡|𓂓|Kelle k-l-l=𓎟 𓎡𓎡 khem 𓎡𓈖𓎛𓇰 <> chrome 𓎡can  cup+tasse=qeceth  tcun 
 K|V31|𓂓|𓎡|cup/Korb:cover~kappa ⵛcκ! γ(r) χ !cr->gr->jr Krug que ţjuɠ (jar)cup𓎡Tasse > THA > ŢÇ 𒄑 > C > 𐎣 K [ > G > γ 
 K|𓐍| qapha cover<>qadar gray |kWn𓏲kWr?| raw-khake|𓍯𓄿𓏲𓏲𓈐𓂻
