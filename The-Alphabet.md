@@ -2,10 +2,10 @@
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
 |-----|--|--|-------|:-----------------------------------------------:|
-a|D42|[[𓂝]]|𓄿|𐤂Armע *דרא!  <> gabϪ,ḫan Pα<>port,fort! अस aṃs ὦμ D36 𓂣𓂝 O(ben) tra/trou/torm!? shand<>scant?scent æœør 
-A|D42|[[𓄿]]|𓂝|𓂣𓂝|
-B|D58|[[𓃀]]||mBein vEIn wain! ƃþėn by  vs ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻<>schien!-ion! pod,ped,feet  ב𓊪 Bethar 𓉐
-B|X1|[[𓏏]]𓏏|| Breδt  : Brust, Bread, Brot, Brut 𓏏bt! but bitte apt:fit  (B.lasphemie!) <> 𓏏𓏏TiT
+a|D42|[[𓂝]]|𐤂Arm 𓄿|ע *דרא!  <> gabϪ,ḫan Pα<>port,fort! अस aṃs ὦμ D36 𓂣𓂝 O(ben) tra/trou/torm!? shand<>scant?scent æœør 
+A|D42|[[𓄿]]|Aar 𓂝|𓂣𓂝|
+B|D58|[[𓃀]]|mBein| vEIn wain! ƃþėn by  vs ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻<>schien!-ion! pod,ped,feet  ב𓊪 Bethar 𓉐
+B|X1|[[𓏏]]𓏏|B'D| beide dual Breδt  : Brust, Bread, Brot, Brut 𓏏bt! but bitte apt:fit  (B.lasphemie!) <> 𓏏𓏏TiT
 C|V13|[[𓍿]]|𓎠𓎡𓋴𓎛| Ceh ⵛkappa teTHer TS/ST! ṣādē 𐤑 gelicpelt (toe:tztho chinese: x +q+ z c? F??) || δu vs χ vs 𓎡 vs 𓊃
 C|V31|[[𓎡]]||can chem/char/khema tcu ħu 𓎡𓈖𓎛𓇰 <> chrome,chrys,kyrie
 D|X1|[[𓏏]]|𓂧| Dhou! Dell/Tell 𓏏𓏏dad=tit vs 𓂧χειρ 
