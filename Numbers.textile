@@ -14,6 +14,8 @@ T21 [harp]oon 1    𓌡
 NUMBERS
 ALL align with coptic, most with Beja!
 ```
+0 none 
+0 null nile
 0 cheiro 𓂧 'empty-hand' 𓅓𓐍nuacht=nought,nix 𓎫 mull/null 𓊪 O <> 𓂋/𓎛 1/∞ -> 𓈒𓏸𓇳 solo1:
 1	I		 𓏤 vs 	𓏮 丫yā fork 以​牙
 1 oon   𓌡		T21 [harp]oon  1 𓌠 vs 𓌟  2
