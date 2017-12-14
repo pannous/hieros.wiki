@@ -19,7 +19,7 @@ J|M4|𓆳|𓇋𓇋|Jana ♀ <> Jahr, Ja? << 𓄏 角 jiǎon Journ year  Ϫ𓆓
 J|V31|𓎡|𓆳|jɠ jug jego ≠ youg ++  𓎡𓃀𓁸 Jammer<>Kummer 𓍿𓈖𓏥  𓂾 jump 𓍿𓉔𓃀
 K|V31|𓎡|𓂓|Kelle k-l-l=𓎟 𓎡𓎡 khem 𓎡𓈖𓎛𓇰 <> chrome 𓎡can  cup+tasse=qeceth  tcun 
 K|V31|𓂓|𓎡|cup/Korb:cover~kappa ⵛcκ! γ(r) χ !cr->gr->jr Krug que ţjuɠ (jar)cup𓎡Tasse > THA > ŢÇ 𒄑 > C > 𐎣 K [ > G > γ 
-K|𓐍|𓂓𓎡| qapha cover<>qadar gray |kWn𓏲kWr?| raw-khake|𓍯𓄿𓏲𓏲𓈐𓂻
+K||𓐍|𓂓𓎡| qapha cover<>qadar gray |kWn𓏲kWr?| raw-khake|𓍯𓄿𓏲𓏲𓈐𓂻
 L|Z5|𓏯|𓈖𓌳𓃭𓂅𓏲| L λ<-Y 𓇋𓇋 𓇌  << D15 𓂅 Locke 𓏲? 𓂢 Elle niL𓈖𓄓𓋴langue لا𓄿Lär 𓃭Leo 𓌳לlamed=goad(t) ¬ ł/Ր/r? L:𓈖 langue, lanze, lick, lap ﻝ
 M||𓅓|| Musen 𒈪 𓐝𓊗𓐍𓐍𓎡𓎡Galle μa μη 𓀁moiμ𓅱 mwn 𐀖 µ vs ν   Mut:𓂋𓅱𓅐  
 M|U1|𓈗|𓅓𓌳| Marinaus 𐀔𐀪𐀚|Mast 𓄱 Mwa.δer Meer.sea/syl 𓈗 mēmn máyim 𐤌 𓀁moiμ𓅱? 𒉡 HNMWU : hnm inημwu 𓁹 𒊩 MUNUS woman whomb Ω <> Maur 𓌻 𓍅 𓄠~Mess… 𓅓 
