@@ -11,7 +11,7 @@ T21 [harp]oon 1    𓌡
 
 NUMBERS
 ALL align with coptic, most with Beja!
-
+```
 0 cheiro 𓂧 'empty-hand' 𓅓𓐍nuacht=nought,nix 𓎫 mull/null 𓊪 O <> 𓂋/𓎛 1/∞ -> 𓈒𓏸𓇳 solo1:
 1	I		 𓏤 vs 	𓏮 丫yā fork 以​牙
 1 oon   𓌡		T21 [harp]oon  1 𓌠 vs 𓌟  2
@@ -78,6 +78,7 @@ ALL align with coptic, most with Beja!
 10000 ešer-līmi @ Akkad ~ xiliami@Gr/Ro  exa-līmi !  LTR!!
 1000000 līm @ Akkad <> MiLlioM   εκα-τομ-μύριο myrio millio million@Beja!!
 𐋠 	𐋡 	𐋢 	𐋣 	𐋤 	𐋥 	𐋦 	𐋧 	𐋨 	𐋩
+```
 
 Sanskrit: zehn-cent connection:
 𓍢:uan
@@ -86,6 +87,7 @@ Sanskrit: zehn-cent connection:
 
 
 Orders of magniture:
+```
 𓂧 0.cheiro=zero 𓂧 'empty-hand' 𓎫 mull/null <> 𓂋/𓎛 1/∞
 𓄤	0: cut?? head:[empty]hand  𓄤𓂋𓅱 herzeru/zHerow zero = base!
 𓏤	1.zeh 𓏺  einzeln Z1    1st order	甲 jiǎ  子 zǐ(ffer)
@@ -99,6 +101,7 @@ Orders of magniture:
 𓂭	10.000 pent D50  𓂭 point   'zig' pHan=> 万 wàn =10.000 王 wuáng  戊 wù  5th order Myriade µ 
 𓆐	100.000 (s)hequa  I8   𓆐  I7    𓆏   Heqat frog goddess  6th order  巳 sì  己 jǐ  
 𓁨	1.000.000  Hohei(t) Hauhet #HH (hoch,high,die Höhe)  C11 𓁨  Mil-IAN ♀  7th order 百​万​=Million 100.Myriaden 1000.Gods
+```
 Myriade µ Mile-Horden => Sha Ш  山 shān Scheich   nomen Nummero # Un.ge.Ziffert 𓆣 1/re-ziphrok 
 
 cent~cien ->千 1.000 qiān ~ 𓐍𓆼𓄿𓅱 kh*an -> giant -> (q)WAN 万 -> quandoƒ -> 
