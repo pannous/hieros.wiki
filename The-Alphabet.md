@@ -1,18 +1,7 @@
 These are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list [[Gardinger signs]].
 
 Even in its early form of the Egyptian hieroglyphics system was 'almost alphabetic'. A quite small and easy to learn system of syllables, at least compared to Chinese.
-The exact phonetic values are impossible to reconstruct but comparative linguistics can give estimates. 
-
-For example many Egyptian words which have the character '𓃀' now have a 'b' in its derived coptic forms, or similar bh,ph,p sounds in modern variants of the word '𓃀' (all meaning ~leg)
-
-* Bein | German
-* pāy, padistān | Persian
-* paþ[LUL] | Sumerian
-* pod | Greek
-* ⲫⲁⲧ | Coptic
-* láb “leg, foot” | Hungarian
-
-There is a huge cluster of hundreds of derive related words in many languages (pedestrian,𐀴 𐀪 𐀷 𐀆  (ti-ri-po-de = tripod Linear A), …,)
+The exact phonetic values are impossible to reconstruct but comparative linguistics can give estimates. Even at the time when this language was still spoken most letters were clusters of similar sounds (see different values of 'a' in 'man','made','master',…)
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
 |-----|--|--|-------|:-----------------------------------------------:|
@@ -51,3 +40,15 @@ W|G43|[[𓏲]]𓍢|𓅱|ων 𓍢 wound 𐀸 round 𓎛wHr! wΩm!  hwn M -mos µ
 X|Z9|[[𓏴]]|𓏵|𐄂 χ End X Ξ ξ 𐠷=KS ✓ ☑ 𓍲  vs 𓍿 𓊃 δ  <> 𓏴 tau:token:tag טייג! 𒁇𒈦 bar? KR?
 Y|Z4|[[𓏭]]|𓏮 𓇌 𓇋𓇋 𓆄𓆄| vY->λ! 丫yā:fork ¨ double yodh y~u~w! T+𓏮=TWO!亚II |义 Yìustice  羽 yǔstice 𓏮 2y 𐀂Y Jodh
 Z|O34|[[𓊃]]|𓄑| ʒ,Z,Σ,ß,ss,ts,c,δ chain zähn ZU-SAM' ∑ 𓊃𓏤=someone synδεσμ=bond ζώνη zone szamma tsamad: join +++  𓎛𓆰𓈖con'nect…    
+
+
+For example many Egyptian words which have the character '𓃀' now have a 'b' in its derived coptic forms, or similar bh,ph,p sounds in modern variants of the word '𓃀' (all meaning ~leg)
+
+* Bein | German
+* pāy, padistān | Persian
+* paþ[LUL] | Sumerian
+* pod | Greek
+* ⲫⲁⲧ | Coptic
+* láb “leg, foot” | Hungarian
+
+There is a huge cluster of hundreds of derive related words in many languages (pedestrian,𐀴 𐀪 𐀷 𐀆  (ti-ri-po-de = tripod Linear A), …,)
