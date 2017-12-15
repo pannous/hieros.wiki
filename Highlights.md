@@ -20,4 +20,7 @@ cHercHer <> search
 
    houses   𓉔  𓂋  𓇋  𓇋  𓏏  𓉐  𓏥 
 Häuthe𓏥    Häuser German declination, plural of hut  ([[𓂋]] as à)
+
+   (cause) silence   𓋴  𓎼  𓂋  𓀁 
+þegir@Rune = schweiger DE  
 ```
