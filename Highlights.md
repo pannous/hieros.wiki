@@ -4,9 +4,20 @@
 scrit         
 
    panoply, insignia   𓄡  𓎡  𓂋  𓐬   𓏜  
-δkr Dekor decor → skr sacred scrit      
+δkr Dekor decor → skr sacred scrit     
+ 
+   panoply   𓈙  𓎡  𓂋  𓆭  𓏪 
+Schicker    
 
    chariot 𓅨𓂋𓂋𓇋𓇋𓏏𓌝    
 chwarriet
 
+   seek   𓆓   𓂝  𓂋 𓆱  𓂻 
+search   
+
+   seek, search for, be missing   𓎛  𓎛  𓏮  𓂻 
+cHercHer <> search
+
+   houses   𓉔  𓂋  𓇋  𓇋  𓏏  𓉐  𓏥 
+Häuthe𓏥    Häuser German declination, plural of hut  ([[𓂋]] as à)
 ```
