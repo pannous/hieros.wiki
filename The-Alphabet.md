@@ -29,7 +29,7 @@ M|U1|[[𓈗]]|𓅓𓌳| Marinaus 𐀔𐀪𐀚|Mast 𓄱 Mwa.δer Meer.sea/syl �
 N|N35|[[𓈖]]|𓌳|μν mNwave نهرnahr! nāru nWa' nyλ NiL NAUtik 𓈖𓏤=fish! ןነ𐤍נ nūn 𒈾 NAr.mer mean.der 牛 niú 鸟 μνoi niǎo 𒈾 NA 那 nà ɲ~ŋ
 O|Q3|[[𓍯]]|𓉔𓊪𓂋| V4 vs 𓂝 D36 Oben 禸肉⺼R vs 𓂋 Rachen?    O < 𓊪 < OI,AI,EI, phOi/chOu ! 
 Po|Q3|[[𓊪]]||Phoo Ⲡ𓊪𓏲בP! ἀπο- vuO who fö(nix/dest/l) 𐦈 old: Khou 口! π 𒉺𐠞 匹 pǐ 𐠡𐀡Po Ⳁro PAN,VAN,BAN  𐀃 O
-Q|N29|[[𓏘]]|𓎼|Quarꜩ Kuh.erz Ɠum Ger.ste s'quer <> 𓎼𓏘𓌽
+Q|N29|[[𓏘]]|𓎡𓎼𓌽|Quarꜩ Kuh.erz Ɠum Ger.sten Korn cairn s'quer
 R|D21|[[𓂋]]|𓍯| eaR arse rot=Mund@Rus ϱρрот round ro/'ài®  الفم 𓌨𓂋𓂋χόνδρ grain green grin grim keRn χοῖρ<> phRho 𓍯 𓂋𓂌𓂍rayns
 R|D21|𓂋|𓍢𓏲| 𓍢𓏲 rhound MRT/LM: aL'Mut : 𓂋𓅱𓅐!!   <> 𓌳𓅱𓃬 LW/MRW 
 S|S29|[[𓋴]]|𓏏𓆓|S ß Γ ʃ δ 𓏏! Ⲋ𓆓 GS: clo.the se' 𓋴 Kissen,cushion,curse𓊭 <> 𓏏 S! < TH < T < D
