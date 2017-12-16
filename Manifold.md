@@ -1,5 +1,5 @@
 |d|t|s
-------
+-|-|-|---
 b||boot|
 p|pod||pass
 pf||Pfote|
