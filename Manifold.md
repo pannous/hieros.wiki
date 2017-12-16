@@ -7,7 +7,7 @@ Manifold many folds and some faults
 * Clusters
 * Directionality (Flow)
 * Convergence
-* Projections:
+* local Projections:
 * Discretized Matrix
 
 _|d|t|s
