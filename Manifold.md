@@ -5,9 +5,10 @@ Manifold many folds and some faults
 * Traces
 * Points
 * Clusters
-* Projections
 * Directionality (Flow)
 * Convergence
+* Projections:
+* Discretized Matrix
 
 _|d|t|s
 --|--|--|---
@@ -17,3 +18,4 @@ pf||Pfote|
 f|food|feet|Fuß,Ferse
 v|||
 w|wade|Waten,wait|
+
