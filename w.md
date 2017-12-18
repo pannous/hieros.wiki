@@ -1,3 +1,5 @@
+w<->und
+
 whenever egyptologists write 'w' you should rather read 'u' 'vu' 'un' 'en' (+d)
 
-All being the essence of [[wound]]𓏲 [[round]]𓏲 [[bend]]𓏲
+All being the essence of wound[[𓏲]] round bend '𓏲' wow in arabic is 'und' in German.
