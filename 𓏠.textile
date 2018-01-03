@@ -8,6 +8,6 @@ hambone 𓎛𓂝𓃀𓂡  = play (draughts) vs rob vs player   𓇋  𓎛
 gambit [[Senet|https://de.wikipedia.org/wiki/Senet]]
 Schach 8*8? <> Shard Herds? Shah gAmmon King ?
 
-zamar[AR]++ singer [Sem z-m-r, Heb zimmer, Syr zemar, JNA zamara (singer), Amh zemmere, mezmur (hymn), Uga dhmr] 'zimmern/Kammer/Jammer'
+zamar[AR] ++ singer [Sem z-m-r, Heb zimmer, Syr zemar, JNA zamara (singer), Amh zemmere, mezmur (hymn), Uga dhmr] 'zimmern/Kammer/Jammer'
 zamar[AR]++ gamer: player !!! gambit@Shah-matt𓏱 ! 
 Summa 𒌇 zamāru = Singen!
