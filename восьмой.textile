@@ -22,4 +22,4 @@
 
 <> ox 𓇋  𓎛  𓃾   al'phallax ?
 <> cattle herds 𓎛  𓅱  𓅱  𓃒  𓏥 
-<> herds 𓏠 𓈖 𓃒 𓏥 
+<> herds [[𓏠]] 𓈖 𓃒 𓏥 
