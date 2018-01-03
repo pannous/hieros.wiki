@@ -10,7 +10,7 @@
 8 hast.men ~ acht.iemen  hasht هشت  @PERS!  + men=plural 门 門 mén
 8 oshn 𓍵? 𓋴|𓋴? 	greek:oxta  Ogdoad 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓇋𓇋𓅱𓀭𓏪 ( ογδοάς "the eightfold")
 
-
+```
  vs Ennead 9 Enneás (Ἐννεάς) "The Nine"
-
  vs Sambe "The Seven" semaine : 7 week days
+```
