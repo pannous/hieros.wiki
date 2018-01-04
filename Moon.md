@@ -22,4 +22,4 @@ neu     𓇸	9 neun	ichneumon
 𓀭 Amun “moon god”! 𓀭 DON aDAMon!
 
 la lune
-le moon 🍋LEMON (yellow color)
+le moon 🍋lemon (yellow color)
