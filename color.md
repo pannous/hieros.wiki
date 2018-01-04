@@ -1,1 +1,1 @@
-🍋lemon le moon (yellow color) vs 🍋lemon = harbor
+🍋lemon le moon (yellow color) vs 🍋lemon = harbor <> almond (shape+color)
