@@ -8,3 +8,5 @@ Knick
 Kante
 <>
 Angel
+Enge
+Ecke
