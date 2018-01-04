@@ -20,3 +20,6 @@ neu     𓇸	9 neun	ichneumon
 𓅓𓐍 Mu*
 𓋊 Menes Amon amen Moon Monthu  
 𓀭 Amun “moon god”! 𓀭 DON aDAMon!
+
+la lune
+le moon 🍋LEMON (yellow color)
