@@ -5,7 +5,7 @@ SuRa𓇳 Suri=yellow <> sur:yellow-green sar:green! azur:green-blue!
 Ra 𓇳red roj rot rouge <?> 
 *range* = color 		 	染 rǎn
 𓃾 taurange = orange = narange
-Ra 𓇳 aura 𓇳 ora = gold <> orange? 
+Ra 𓇳 aura 𓇳 ora or.range orange-gold
 gul.de 𓃾 calf
 Sonne 𓇳 Jaune (yellow)
 kala = black color  彩料cǎi.liào 彩色 sè
