@@ -48,7 +48,8 @@ For example many Egyptian words which have the character '𓃀' now have a 'b' i
 * pāy, padistān | Persian
 * paþ[LUL] | Sumerian
 * pod | Greek
-* ⲫⲁⲧ | Coptic
 * láb “leg, foot” | Hungarian
+* ⲫⲁⲧ | Coptic
+* Fuß | German
 
 There is a huge cluster of hundreds of derive related words in many languages (pedestrian,𐀴 𐀪 𐀷 𐀆  (ti-ri-po-de = tripod Linear A), …,)
