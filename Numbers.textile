@@ -8,7 +8,7 @@ Although the exact forms are forever lost they seem to be similar to:
 0 none 𓂜𓈖  
 0 null nile 𓂜𓈖
 0 cheiro 𓂧 'empty-hand' 
-0 𓅓𓐍 nuacht = nought,nix 
+0 𓅓𓐍 mnacht = nought,nix 
 0 𓎫 mull/null 
 0 𓊪 O <> 𓂋/𓎛 1/∞ -> 𓈒𓏸𓇳 solo 1 
 0 𓅓 ⲙⲙⲟⲛ  'mais-non' <> 0. Memnon?
