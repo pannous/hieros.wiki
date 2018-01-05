@@ -1,5 +1,5 @@
 𓅽 Ba bird bard Bote
 
-Ba's were the souls of the deceased: birds acting as singing messangers (Boten).
+Ba's were the souls of the deceased: birds acting as singing messanger Sänger angles(Boten).
 
 <> Pharaoh [[Horus Ba|https://en.wikipedia.org/wiki/Ba_(pharaoh)]] = [[Horus Bird|https://en.wikipedia.org/wiki/Horus_Bird_(Pharaoh)]]
