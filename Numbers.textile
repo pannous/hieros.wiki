@@ -1,20 +1,18 @@
 NUMBERS
 
-In the Egyptian language words could be in singular or plural or 'dual', a case which is lost to English but which is common in many Semitic and some European languages.
-
 Although the exact forms are forever lost they seem to be similar to:
 
 ```
 0 none 𓂜𓈖  
 0 null nile 𓂜𓈖
-0 𓎫 mull/null 
-0 𓊪 O <> 𓂋/𓎛 1/∞ -> 𓈒𓏸𓇳 solo 1 
-0 𓅓 ⲙⲙⲟⲛ  'mais-non' <> 0. Memnon?
 0 𓅓 manu@celtic 𓂜 empty hand 
-0 𓅓𓐍 mnacht = nought,nix 
+0 𓅓𓐍 mnacht = nought,nix, new-moon
+0 𓅓 ⲙⲙⲟⲛ  'mais-non' <> 0. Memnon?
 0 𓂜 ⲁⲛ un- 
 0 𓂜 anti-  ⲁⲧ-   (anti = 2 hands)
 0 cheiro 𓂧 'empty-hand' zero صفر
+0 𓎫 mull/null 
+0 𓊪 O <> 𓂋/𓎛 1/∞ -> 𓈒𓏸𓇳 solo 1 
 1 mono  𓏤  <> mine 𓈖  𓈖  𓎡 
 1 Ik 𓏤 yek (Ich vs Du 2) 𓀀
 1 I    𓏤 vs 	𓏮 丫yā fork 以​牙
@@ -118,6 +116,7 @@ Orders of magniture:
 ```
 Myriade µ Mile-Horden => Sha Ш  山 shān Scheich   nomen Nummero # Un.ge.Ziffert 𓆣 1/re-ziphrok 
 
+In the Egyptian language words could be in singular or plural or 'dual', a case which is lost to English but which is common in many Semitic and some European languages.
 
 These count signs also acted as word boundaries.
 ```
