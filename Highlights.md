@@ -1,6 +1,8 @@
+[[Proto-Indo-Europeans|PIE]] left stong linguistic marks by calling their mothers 'mota' or similar anywhere in the world. Pharaos calling their mother "Mut" is no coincidence as should become clearly evident. Connections to semitic languages are no contradiction: It is easy to understand Old Egyptian as related to both Semitic and Hamitic languages via manifold cultural and actual intermarriages.
+
 Every single letter in [[The Alphabet]] of Egyptian hieroglyphs left a tremendous linguistic footprint on all surrounding countries.
 
-Additionally this picture list some of the highlights in the vocabulary but the whole dictionary should be checked out.
+Listed are some of the highlights in the vocabulary but the whole dictionary should be checked out.
 ```
 
    insignia   𓄡  𓎡  𓂋  𓇋  𓇋  𓏏  𓐬  𓏪 
