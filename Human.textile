@@ -31,7 +31,7 @@ Recke = Warrior +++
 Rekka@Edda (Hero)
 Rassana@Etruskan <> Ross 🐎
 Rosster Röter Ritter
-Riten <> Schlitten 𓍃 <> [[Ba|Britten]]
+Riten <> Schlitten 𓍃 
 Riesen <> Titanen Teutonen
 Ris 𐀪 @ Linear B <> risen andRos ante Ross 🐎 
 roman = human @ coptic! 人民 rénmín
@@ -74,3 +74,4 @@ Shem & Ham @ Bible (Semiten & Hamburger)
 Mustafa Kemal
 camel?
 ```
+Ritter Riten <> [[Britten|Ba]]
