@@ -23,3 +23,5 @@ neu     𓇸	9 neun	ichneumon
 
 la lune
 le moon 🍋lemon (yellow [[color]])
+
+moon measurement: Menge [[𓏠]] 𓈖 𓏴 𓏌 <> [[Numbers]]
