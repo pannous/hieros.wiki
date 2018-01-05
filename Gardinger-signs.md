@@ -1,4 +1,4 @@
-Notes should be written back to the master table 
+[[Notes|https://github.com/pannous/hieros/blob/master/abc.txt]] should be written back to the master table 
 
 [wikipedia](https://en.wikipedia.org/wiki/List_of_hieroglyphs)
 
