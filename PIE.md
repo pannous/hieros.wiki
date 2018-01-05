@@ -1,0 +1,3 @@
+[[Proto-Indo-European|https://en.wikipedia.org/wiki/Proto-Indo-European_language]] is the consensus Theory in which many of the commonly spoken languages in the world from English to Hindi derive from one pioneering group of 'settlers' who conquered the world with horses some ~5000 years ago.
+
+Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the gates of Sumeria and Egypt, but that they went straight through them. Either by forming the founding brotherhood of the international elite (which is depicted in Egyptian or Armana letters), or at the very least being in continuous strong contact with the ancient superpowers, leaving tremendous marks on all languages of Eurasia [[including Egypt|highlights]].
