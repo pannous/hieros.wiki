@@ -1,4 +1,4 @@
-These are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list [[Gardinger signs]].
+These are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [[Gardinger signs]].
 
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
