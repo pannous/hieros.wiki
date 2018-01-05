@@ -1,3 +1,6 @@
+Every single letter in [[The Alphabet]] of Egyptian hieroglyphs left a tremendous linguistic footprint on all surrounding countries.
+
+Additionally this picture list some of the highlights in the vocabulary but the whole dictionary should be checked out.
 ```
 
    insignia   𓄡  𓎡  𓂋  𓇋  𓇋  𓏏  𓐬  𓏪 
