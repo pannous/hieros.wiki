@@ -14,14 +14,14 @@ The different writing styles of the plural might indicate different phonetic ins
 although the exact forms are forever lost they seem to be similar to:
 
 ```
-0 none 
-0 null nile
+0 none 𓂜𓈖
+0 null nile 𓂜𓈖
 0 cheiro 𓂧 'empty-hand' 
 0 𓅓𓐍 nuacht = nought,nix 
 0 𓎫 mull/null 
 0 𓊪 O <> 𓂋/𓎛 1/∞ -> 𓈒𓏸𓇳 solo 1 vs mono:
 1 mono  𓏤
-1	I		 𓏤 vs 	𓏮 丫yā fork 以​牙
+1 I    𓏤 vs 	𓏮 丫yā fork 以​牙
 1 oon   𓌡		T21 [harp]oon  1 𓌠 vs 𓌟  2
 1 on 𓏤				Babel.on𓃀𓃀𓂋𓏤𓈉  Babylon
 1 'uhn 𓅱𓂝		lun,sun,moon,noon	: wa'	
@@ -32,12 +32,13 @@ although the exact forms are forever lost they seem to be similar to:
 2 toe  𓃅
 2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT -> cn -> snw/ßwn@EGY! son Sohn çun@Albany zwon kin -> Kind … hunuš Av@Iran
 2 duo 𓏮 		 	duan! 𓌢 down = two [𓊃𓈙𓏮𓅹 gynishdu/zhnízdo=nest]
+2 deva 𓃅 devine 2@Hindi
 2 two  𓏮    	<> twinur/twur T22 𓌢 𐠮𐠯@Cypr!  W24 𓏌 Z4A 𓏮   <> zweien   T+𓏮=TWO 𐠰𓏮=𐠱=TU@Cypriot!
 2	DVAł 𓈋 	dual duo dos 2 tal valley
 2	Shatwom 𓍏	𓈙𓍃  שְׁתַּיִם	sTwomn 𐎘𐎐𐎎  
-2 twya 亚   ? 丫yā:fork
+2       twya 亚   ? 丫yā:fork
 2	ta'owm=twin@SEM ++++
-2	twau 𓈇 		Tau two: dawlant(AR)=state! vs län.DER
+2	twau 𓈇 		Tawi two: dawlant(AR)=state! vs län.DER
 2 Snwi 𓈙𓈖𓅱𓇋	~ !! -- zwei 水 shuǐ  šina@Akkat  eth'nen@Arab
 2 min ___ <<  	𒋰𒈫 MIN 门 門 mén
 3 𓏪 𓏤𓏤𓏤 𓏼 𓏨 S'men	-ismn -isn  some somne ☾☾☾  三 sān <<< 
