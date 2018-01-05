@@ -2,16 +2,7 @@ NUMBERS
 
 In the Egyptian language words could be in singular or plural or 'dual', a case which is lost to English but which is common in many Semitic and some European languages.
 
-These count signs also acted as word boundaries.
-```
-Z1 𓏤 one 'whole word'
-Z2 𓏮 `-DA` dual 𓏭  𓏮   𓇌 ee~ii=>y as in english met vs meet  
-Z3 𓏪 𓏤𓏤𓏤 𓏼 𓏨  `-dra` `-ter` `-ten` `-ws` `-us` `-waz`
-```
-missing Unicode 𓏤𓏤𓏤 = 𓏤+𓏤+𓏤 or 𓏼 Y1V  𓏜  Z3A 𓏨
-
-The different writing styles of the plural might indicate different phonetic instances.
-although the exact forms are forever lost they seem to be similar to:
+Although the exact forms are forever lost they seem to be similar to:
 
 ```
 0 none 𓂜𓈖
@@ -122,6 +113,17 @@ Orders of magniture:
 𓁨	1.000.000  Hohei(t) Hauhet #HH (hoch,high,die Höhe)  C11 𓁨  Mil-IAN ♀  7th order 百​万​=Million 100.Myriaden 1000.Gods
 ```
 Myriade µ Mile-Horden => Sha Ш  山 shān Scheich   nomen Nummero # Un.ge.Ziffert 𓆣 1/re-ziphrok 
+
+
+These count signs also acted as word boundaries.
+```
+Z1 𓏤 one 'whole word'
+Z2 𓏮 `-DA` dual 𓏭  𓏮   𓇌 ee~ii=>y as in english met vs meet  
+Z3 𓏪 𓏤𓏤𓏤 𓏼 𓏨  `-dra` `-ter` `-ten` `-ws` `-us` `-waz`
+```
+missing Unicode 𓏤𓏤𓏤 = 𓏤+𓏤+𓏤 or 𓏼 Y1V  𓏜  Z3A 𓏨
+
+The different writing styles of the plural might indicate different phonetic instances.
 
 cent~cien ->千 1.000 qiān ~ 𓐍𓆼𓄿𓅱 kh*an -> giant -> (q)WAN 万 -> quandoƒ -> 
 
