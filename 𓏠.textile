@@ -19,7 +19,9 @@ Memphis 𓏠  𓈖  𓄤  𓆑  𓂋  𓉴  𓊖  schöne/shine/neue/weiße Monu
    pain   𓏠  𓈖  𓏌  𓏲  𓅪 -vål 𓏥 
 moan : ache Menno! [[восьмой]]
 
-GEORGIAN LETTER ON	ო
-𐦃	67971	𐦃	10983	MEROITIC HIEROGLYPHIC LETTER O	Ox
-𐍉	66377	𐍉	10349	GOTHIC LETTER OTHAL
+𐂸𐂧𐀷ო𐦃
 
+moo in alphabet:
+𐦃	meroitic O	Ox
+𐍉	gothic O OTHAL
+ო       georgian letter 'On'
