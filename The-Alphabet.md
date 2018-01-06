@@ -15,7 +15,7 @@ E|M17|[[𓇋]]|𓏭|fEδer leicht (v)ι,e,i,a,ey,v
 F|I9|𓇋|[[𓆑]]| ϝsn ظ vd! phython=PhSn  φθϑδν  
 G|W11|[[𓎼]]|𓍱𓁹|piK 🂡 KÜ/Ɠiebel γ,κ,Γ,g,χϱ,KÜ βλέπ blick blEIg 𓃀𓅡𓄿𓎼𓁹
 H|O4|[[𓉔]]|Hun𓍢𓏲dre𓎛Hr|HOu : Hort / Haus / home / Heth 𓎛 𐤇 = Hof , Hecke   |báyṯh@sem  djHo𓉔->jour,youm,dayn?  |Haillo𓀠
-I|M17|[[𓇋]]||feather lIght (v)ι,e,i,a,ey 𓇌 ee = i,y φτερò πέτομοι
+I|M17|[[𓇋]]||feather lIght (v)ι,e,a,ey,𓇌,ee=i,y 
 J|M4|[[𓆳]]|𓇋𓇋|Jana ♀ <> Jahr, Ja? << 𓄏 角 jiǎon Journ year  Ϫ𓆓
 J|V31|𓎡|𓆳|jɠ jug jego ≠ youg ++  𓎡𓃀𓁸 Jammer<>Kummer 𓍿𓈖𓏥  𓂾 jump 𓍿𓉔𓃀
 K|V31|[[𓎡]]|𓂓|Kelle k-l-l=𓎟 𓎡𓎡 khem 𓎡𓈖𓎛𓇰 <> chrome 𓎡can  cup+tasse=qeceth  tcun 
