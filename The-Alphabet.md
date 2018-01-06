@@ -21,8 +21,9 @@ J|V31|𓎡|𓆳|jɠ jug jego ≠ youg ++  𓎡𓃀𓁸 Jammer<>Kummer 𓍿𓈖�
 K|V31|[[𓎡]]|𓂓|Kelle k-l-l=𓎟 𓎡𓎡 khem 𓎡𓈖𓎛𓇰 <> chrome 𓎡can  cup+tasse=qeceth  tcun 
 K|V31|[[𓂓]]|𓎡|cup/Korb:cover~kappa ⵛcκ! γ(r) χ !cr->gr->jr Krug que ţjuɠ (jar)cup𓎡Tasse > THA > ŢÇ 𒄑 > C > 𐎣 K [ > G > γ 
 K||[[𓐍]]|𓂓𓎡| qapha cover<>qadar gray |kWn𓏲kWr?| raw-khake|𓍯𓄿𓏲𓏲𓈐𓂻
-L|Z5|[[𓏯]]|𓈖[[𓌳]]𓃭𓂅𓏲𓂋| L λ<-Y 𓇋𓇋 𓇌  << D15 𓂅 Locke 𓏲? 𓂢 Elle niL𓈖𓄓𓋴langue لا𓄿Lär 𓃭Leo 𓌳לlamed ¬ ł/Ր/r ﻝ
-M||[[𓅓]]|| Musen 𒈪  μa μη 𓀁moiμ𓅱 mwn 𐀖 µ vs ν Mut:𓂋𓅱𓅐  mouth
+L|Z5|[[𓏯]]|𓈖[[𓌳]]𓃭𓂅𓏲𓂋| L λ<-Y 𓇋𓇋 𓂢 Elle 𓃭Leo 𓌳לlamed ¬ ł/Ր/r ﻝ
+L|| [[𓈖]]|| niL𓈖  𓄓𓋴langue لا [[𓄿]]Lärchen [[鸟]] niǎoqin:
+M||[[𓅓]]|| [[Musen]] 𒈪 Mut:[[𓂋]]𓅱[[𓅐]] mouth [[𓀁]] moiμ [[𓅱]] mwn 𐀖ν 
 M|U1|[[𓈗]]|𓅓𓌳| Marinaus 𐀔𐀪𐀚|Mast 𓄱 Mwa.δer Meer.sea/syl 𓈗 mēmn máyim 𐤌 𓀁moiμ𓅱? 𒉡 HNMWU : hnm inημwu 𓁹 𒊩 MUNUS woman whomb Ω <> Maur 𓌻 𓍅 𓄠~Mess… 𓅓 
 N|N35|[[𓈖]]|𓌳|μν mNwave نهرnahr! nāru nWa' nyλ NiL NAUtik 𓈖𓏤=fish! ןነ𐤍נ nūn 𒈾 NAr.mer mean.der 牛 niú 鸟 μνoi niǎo 𒈾 NA 那 nà ɲ~ŋ
 O|Q3|[[𓍯]]|𓉔𓊪𓂋| V4 vs 𓂝 D36 Oben 禸肉⺼R vs 𓂋 Rachen?    O < 𓊪 < OI,AI,EI, phOi/chOu ! 
