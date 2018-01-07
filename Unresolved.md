@@ -11,4 +11,11 @@ clever, ~gewand, buBend
 qVat𓂢?
 1) qV !? maybe already split from early PIE -> fftd 4-drieren ohne q!? 
 2) 𓂢 Endung? -don -tion -ate -ieren ok but normally different suffix
+other PIE endings: 
+čtyřná.sobný 
+čtyřná.sobek 
+četvero.struk
+vier.fach vier.mal 
+cvaug.vunai
+none of which seems that any similarity to the symbol 𓂢
 ```
