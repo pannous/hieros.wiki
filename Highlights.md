@@ -5,7 +5,7 @@ Every single letter in [[The Alphabet]] of Egyptian hieroglyphs left a tremendou
 Listed are some of the highlights in the vocabulary but the whole dictionary should be examined and appreciated.
 
 [[𓉡]]Hathor = [[𓉗]]hut+[[𓅃]]hor
-Hüter of Herds [[𓉔]][[𓄿]][[𓂋]][[𓏏]][[𓄜]][[𓏥]] [[𓃒]]
+Hüter of Herds [[𓉔]][[𓄿]][[𓂋]][[𓏏]][[𓄜|𓄛]][[𓏥]] [[𓃒]]
 
 ```
 
