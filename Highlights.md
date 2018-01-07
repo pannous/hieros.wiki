@@ -2,7 +2,11 @@
 
 Every single letter in [[The Alphabet]] of Egyptian hieroglyphs left a tremendous linguistic footprint on all surrounding countries.
 
-Listed are some of the highlights in the vocabulary but the whole dictionary should be checked out.
+Listed are some of the highlights in the vocabulary but the whole dictionary should be examined and appreciated.
+
+𓉡Hathor = 𓉗hut+𓅃hor
+Hüter of Herds 𓉔𓄿𓂋𓏏𓄜𓏥 𓃒
+
 ```
 
    insignia   𓄡  𓎡  𓂋  𓇋  𓇋  𓏏  𓐬  𓏪 
