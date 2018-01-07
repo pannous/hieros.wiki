@@ -4,7 +4,7 @@ Harbinger Bringer
 
 Ba's were the souls of the deceased: birds acting as singing [[mess|Musen]]anger Sänger angles(Boten).
 
-Mind 𓎻𓅡[[𓏱]]
+___ 𓎻𓅡[[𓏱]] Mind
 
 <> Pharaoh [[Horus Ba|https://en.wikipedia.org/wiki/Ba_(pharaoh)]] = [[Horus Bird|https://en.wikipedia.org/wiki/Horus_Bird_(Pharaoh)]]
 
