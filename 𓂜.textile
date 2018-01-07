@@ -4,7 +4,7 @@
 0 null nile 𓂜𓈖
 0 𓅓 MANU@celtic 𓂜 empty hand 
 0 𓅓𓐍 MONO ~ sole'ly
-0 𓅓𓐍 mnacht = nought,nix, new-moon
+0 [[𓅓𓐍]] mnacht = nought,nix, new-moon
 0 𓅓 ⲙⲙⲟⲛ  'mais-non' <> 0. Memnon?
 0 𓂜 ⲁⲛ un- 
 0 𓂜 anti-  ⲁⲧ-   (anti = 2 hands)
