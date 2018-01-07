@@ -8,7 +8,8 @@
 0 𓅓 ⲙⲙⲟⲛ  'mais-non' <> 0. Memnon?
 0 𓂜 ⲁⲛ un- 
 0 𓂜 anti-  ⲁⲧ-   (anti = 2 hands)
-0 cheiro 𓂧 'empty-hand' zero صفر kein <> kaf
+0 cheiro 𓂧 'empty-hand' zero صفر 
+0 cheiron 𓂧 kein <> kaf
 0 𓎫 mull/null 
 0 𓊪 O <> 𓂋/𓎛 1/∞ -> 𓈒𓏸𓇳 solo 1 
 1 mono 𓅱𓂝 <> mine 𓈖  𓈖  𓎡 
