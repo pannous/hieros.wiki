@@ -24,8 +24,6 @@ This (re)discovery lead to well established theories of [[proto-indoeuropean|PIE
 Here we investigate the relationship between these [[pioneers|https://www.academia.edu/14001057/Kurgan_Copper_Revolution]] and the Pharaonic Egyptian language and culture.
 The root of the persian language was through the region of Elam. Strikingly the cultural artefacts of Egypt and Susa were nearly identical:
 
-
-
 [tsv](https://github.com/pannous/hieros/blob/master/abc/gardiner.tsv)
 Every single letter in the modern alphabet can be traced to the Egyptian Hieroglyphic [[Alphabet]], which started as a syllabary[[➾|https://en.wikipedia.org/wiki/Syllabary]]. Unlike the Chinese writing system, the Egyptian system converged to a smaller set of more or less standardized 'atoms', in the final stage leaving the other signs 
 [[determinants|Gardinger Signs]] as decoration.
