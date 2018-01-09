@@ -3,11 +3,11 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
 |-----|--|--|-------|:-----------------------------------------------:|
-a|D42|[[𓂝]]|[[𓃾]]𓂣Arm 𓄿|ע𐤂 *דרא!E अस aṃs ὦμ  𓂣D36≠D42𓂝 O
+a|D42|[[𓂝]]|[[𓃾]]𓂣Arm 𓄿|ע𐤂 דרא अस aṃs 𓂣≠𓂝 O
 A|D42|[[𓄿]]|Aar 𓂝|al'air|
-B|D58|[[𓃀]]|mBein| vEIn ƃþėn by vs ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻<>schien!-ion! pod
-B|X1|[[𓏏]]𓏏|B'D'T| beide dual Delle/Tell Breδt bread breast𓏏𓏏TiT 
-C|V13|[[𓍿]]|𓎠𓎡𓋴𓎛| Ceh ⵛkappa teTHer TS/ST! ṣādē 𐤑 gelicpelt (toe:tztho chinese: x +q+ z c? F??) || δu vs χ vs 𓎡 vs 𓊃
+B|D58|[[𓃀]]|Bein| ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻
+B|X1|[[𓏏]]𓏏|B'D'T| beide dual Delle/Tell breδt breast
+C|V13|[[𓍿]]|𓊃𓎡𓋴𓎛| Ceh ⵛcappa teTHer TS/ST! δu vs χ vs 𓎡 vs 
 C|V31|[[𓎡]]||can chem/char/khema tcu ħu 𓎡𓈖𓎛𓇰 <> chrome,chrys,kyrie
 D|X1|[[𓏏]]|𓂧| Dhou! Dell/Tell 𓏏𓏏dad=tit vs 𓂧χειρ 
 D|D46|[[𓂧]]|𓏏| &Ⲇ/Dr/δwr/cheiro chaf@AR da:don:𓂧dast@PERS! þ kappa leDer leTher llodr 𐤉 yod ** ~tz
@@ -18,9 +18,9 @@ H|O4|[[𓉔]]|Hun𓍢𓏲dre𓎛Hr|HOu : Hort / Haus / home / Heth 𓎛 𐤇 = H
 I|M17|[[𓇋]]||feather lIght (v)ι,e,a,ey,𓇌,ee=i,y 
 J|M4|[[𓆳]]|𓇋𓇋|Jana ♀ <> Jahr, Ja? << 𓄏 角 jiǎon Journ year  Ϫ𓆓
 J|V31|𓎡|𓆳|jɠ jug jego ≠ youg ++  𓎡𓃀𓁸 Jammer<>Kummer 𓍿𓈖𓏥  𓂾 jump 𓍿𓉔𓃀
-K|V31|[[𓎡]]|𓂓|Kelle k-l-l=𓎟 𓎡𓎡 khem 𓎡𓈖𓎛𓇰 <> chrome 𓎡can  cup+tasse=qeceth  tcun 
-K|V31|[[𓂓]]|𓎡|cup/Korb:cover~kappa ⵛcκ! γ(r) χ !cr->gr->jr Krug que ţjuɠ (jar)cup𓎡Tasse > THA > ŢÇ 𒄑 > C > 𐎣 K [ > G > γ 
-K||[[𓐍]]|𓂓𓎡| qapha cover<>qadar gray |kWn𓏲kWr?| raw-khake|𓍯𓄿𓏲𓏲𓈐𓂻
+K|V31|[[𓎡]]|𓂓|Kelle k-l-l=𓎟 𓎡𓎡  𓎡𓈖𓎛𓇰 <> chrome 𓎡can  cup+tasse=qeceth  tcun 
+K|V31|[[𓂓]]|𓎡|cup/Korb:cover~kappa cκ! γ(r)   Krug ţjug 𓎡Tasse >THA>ŢÇ𒄑>C>𐎣K>G>γ 
+Kr||[[𓐍]]|𓂓𓎡| [[gray|colors]] χ kreis [[covert]]
 L|Z5|[[𓏯]]|𓈖[[𓌳]]𓃭𓂅𓏲𓂋| L λ<-Y 𓇋𓇋 𓂢 Elle 𓃭Leo 𓌳לlamed ¬ ł/Ր/r ﻝ
 L|| [[𓈖]]|| niL𓈖  𓄓𓋴langue لا [[𓄿]]Lärchen [[鸟]] niǎoqin:
 M||[[𓅓]]|| [[Musen]] 𒈪 Mut:[[𓂋]]𓅱[[𓅐]] mouth [[𓀁]] moiμ [[𓅱]] mwn 𐀖ν 
@@ -32,7 +32,7 @@ Q|N29|[[𓏘]]|𓎡𓎼𓌽|Quarꜩ Kuh.erz Ɠum Ger.sten Korn cairn s'quer
 R|D21|[[𓂋]]|𓍯| eaR arse rot=Mund@Rus ϱρрот round ro/'ài®  الفم 𓌨𓂋𓂋χόνδρ grain green grin grim keRn χοῖρ<> phRho 𓍯 𓂋𓂌𓂍rayns
 R|D21|𓂋|𓍢𓏲| 𓍢𓏲 rhound MRT/LM: aL'Mut : 𓂋𓅱𓅐!!   <> 𓌳𓅱𓃬 LW/MRW 
 S|S29|[[𓋴]]|𓏏𓆓|S ß Γ ʃ δ 𓏏! Ⲋ𓆓 GS: clo.the se' 𓋴 Kissen,cushion,curse𓊭 <> 𓏏 S! < TH < T < D
-T|X1|[[𓏏]]||Tee/Dell/TH~S! BRδeiidt 𐀴 bThi ψ-ϑ! 𓍿tChEi(n) 𐀯 山 (b)Thai  => -ess S <> 𓏏 te(ll) + (t)ell 𓎠 Tal / all 𓎟 vs Tasse 𓎡TC𓍿𓄑C 𐀲 kadd=jug   𓎛𓏏𓏏=Herz(herts) tick𓏴tag𓏵Tag!
+T|X1|[[𓏏]]||Tee/Dell/TH~S!  𓏏𓏏TiT  BRδeiidt 𐀴 bThi ψ-ϑ! 𓍿tChEi(n) 𐀯 山 (b)Thai  => -ess S <> 𓏏 te(ll) + (t)ell 𓎠 Tal / all 𓎟 vs Tasse 𓎡TC𓍿𓄑C 𐀲 kadd=jug   𓎛𓏏𓏏=Herz(herts) tick𓏴tag𓏵Tag!
 U|G43|[[𓅱]]|[[𓍢]]𓏲[[𓏌]]|Ων -(n)oun Ü hUhn ωuν 𓅳 hENn 𓍢 hundert 100 و=u ق bun ph ف WUN 𐀸 wound 𓏲 (L)AN(d/t) 鸡 jī cui zhuī 隹 Kücken chicken µω/ωµ my micro?
 V|M17|[[𓇋𓇋]]|𓅱| V' Vł!!!  ννν fun!  𓇋𓇋 VY 𓇋|Feather -> ve -> wh 𓇋 |𓅓Mwū乌  stark gepresstes𓄲 '~ł/n
 W|G43|[[𓏲]]𓍢|𓅱|ων 𓍢 wound 𐀸 round 𓎛wHr! wΩm!  hwn M -mos µn Wn HN 'N|𓍢𓏲ϱ <> R!
