@@ -56,3 +56,9 @@ For example many Egyptian words which have the character '𓃀' now have a 'b' i
 Likewise 𓏏 blurred into a spectrum from D, DT, DH, T, TH, S
 
 There is a huge cluster of hundreds of derive related words in many languages (pedestrian,𐀴 𐀪 𐀷 𐀆  (ti-ri-po-de = tripod Linear A), …,)
+
+
+[abc](/pannous/hieros/abc/abc.tsv)
+[abc](./abc/abc.tsv)
+[abc](../blob/master/abc/abc.tsv)
+[abc](../abc/abc.tsv)
