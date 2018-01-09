@@ -28,6 +28,6 @@ door   𓋴  𓃀  𓇼  𓄿  𓉐  'spannar'
 
 <> bathroom   𓋴𓏁𓉐𓉐 <> banjo  𓋴𓈎𓃀𓃀𓏲𓏮𓏁𓈗𓉐 <>
 <> [[covert]] 𓈎  𓃀  𓉐 cavern 𓌈𓏤𓉐 chapel 𓍿𓊪𓎛𓏏𓉐 
-<> hüt hut house 𓉔 ⲁϩⲟ ⲀϨⲞⲢ Heim Harem 𓉐𓏤𓍕𓏏𓏥  dome=at'home (russian)
+<> hüt hut house 𓉔 ⲁϩⲟ ⲀϨⲞⲢ Heim Harem 𓉐𓏤𓍕𓏏𓏥  dome=at'home
 <> 𓊪𓎂𓉐 palace place
 
