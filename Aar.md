@@ -1,1 +1,0 @@
-Letter 'A' [[𓄿]] Aar = eagle
