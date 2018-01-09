@@ -2,7 +2,7 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | comment |
-|-----|--|--|-------:|
+|-----|--|--|-------|
 a|[[𓄿]]|Aar Adler|al`[[air]] al'pha[[𓃾]]
 A|[[𓂝]]|Arm|A&O𓂣דראע𐤂 अस aṃs dharma
 b|[[𓃀]]|Bein| ƥođ/ƥleɠ𓂾jambone𓄹𓄻
