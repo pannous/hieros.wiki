@@ -21,7 +21,7 @@ K|V31|[[𓎡]]|𓂓|Kelle k-l-l=𓎟 𓎡𓎡  𓎡𓈖𓎛𓇰 <> chrome 𓎡ca
 K|V31|[[𓂓]]|𓎡|cup/Korb:cover~kappa cκ! γ(r)   Krug ţjug 𓎡Tasse >THA>ŢÇ𒄑>C>𐎣K>G>γ 
 Kr||[[𓐍]]|𓂓𓎡| [[gray|colors]] χ kreis [[covert]] [[𓌨]] kur[[𓊖]]gyr
 L|Z5|[[𓏯]]|𓈖[[𓌳]]𓃭𓂅𓏲𓂋| L λ<-Y 𓇋𓇋 𓂢 Elle 𓃭Leo 𓌳לlamed ¬ ł/Ր/r ﻝ
-L|| [[𓈖]]|| niL𓈖  𓋴𓆓langue𓄓 لا [[𓄿]]Lärchen
+L|| [[𓈖]]|niL𓈖|[[𓌳]]Lamda 𓋴𓆓langue𓄓 لا [[𓄿]]Lärchen
 M||[[𓅓]]|mµuvwl𓅱| mjaul [[Musen]]  𒈪 Mut:[[𓂋]]𓅱[[𓅐]] mouth [[𓀁]] moiμ [[𓅱]] mwn 𐀖ν 
 M|U1|[[𓈗]]|Mar[[𓅓]]𓌳| 𐀔𐀪𐀚=Marinaus[[𓈖]] Mwaδer 𓈗mēmn 𓅱𓀁moi𒉡[[𓁹]]𒊩[[𓌻]][[𓍅]][[𓄠]][[𓏠]]𐤌
 N|N35|[[𓈖]]|NiL𓌳|NAUtik μν mnawave 𓈖𓏤=𒈾 NAr.mer
