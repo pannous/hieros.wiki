@@ -42,7 +42,7 @@ Z|O34|[[𓊃]]|𓄑| ʒ,Z,Σ,ß,ss,ts,c,δ chain zähn ZU-SAM' ∑ 𓊃𓏤=some
 
 
 Even in its early form, the Egyptian hieroglyphics system was 'almost alphabetic'. A quite small and easy to learn system of syllables, at least compared to Chinese.
-The exact phonetic values are impossible to reconstruct but comparative linguistics can give estimates. Even at the time when this language was still spoken most letters were clusters of similar sounds (see different values of 'a' in 'man','made','master',…)
+The exact phonetic values are impossible to reconstruct, but comparative linguistics can give estimates for the dominant dialects. Even at the time when this language was still spoken most letters were clusters of similar sounds (see different values of 'a' in 'man','made','master',…)
 For example many Egyptian words which have the character '𓃀' now have a 'b' in its derived coptic forms, or similar bh,ph,p,v,f sounds in modern variants of the word '𓃀' (all meaning ~leg)
 
 * Bein | German
