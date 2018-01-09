@@ -39,7 +39,7 @@ V|M17|[[𓇋]]|viehder[[𓇋𓇋]]vaw|vyλ [[𓅡]]phauw ννν:fun  𓄲  𓇋�
 W|G43|[[𓏲]]𓍢|𓅱|ων 𓍢rwound 𐀸 𓎛wHr! wΩm! -mos µhwn[[𓅱]] [[𓅓]]µwū乌 𓍢𓏲ϱr 
 X|Z9|[[𓏴]]|𓏵|[[𓂧]]dcheiro 𐄂 χ End X Ξ ξ 𐠷=KS ✓ ☑ 𓍲  vs 𓍿 𓊃 δ  <> 𓏴 tau:token:tag טייג! 𒁇𒈦 bar? KR?
 Y|Z4|[[𓏭]]|𓏮 𓇌 𓇋𓇋 𓆄𓆄| vY->λ! 丫yā:fork ¨ double yodh y~u~w! T+𓏮=TWO!亚II |义 Yìustice  羽 yǔstice 𓏮 2y 𐀂Y Jodh
-Z|O34|[[𓊃]]|zusam| syn ʒ,Z,Σ,ß,ss,ts,c,δ chain zähn  ∑ 𓊃𓏤=someone synδεσμ=bond ζώνη zone szamma tsamad: join +++  𓎛𓆰𓈖con'nect…    zn𓄑
+Z|O34|[[𓊃]]|zusam zone| syn ʒ,Z,Σ,ß,ss,ts,c,δ chain   zähn𓄑
 
 
 Even in its early form, the Egyptian hieroglyphics system was 'almost alphabetic'. A quite small and easy to learn system of syllables, at least compared to Chinese.
