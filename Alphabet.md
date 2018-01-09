@@ -16,7 +16,7 @@ H|[[𓉔]]|HOuse| Hundre𓎛𓍢𓏲 [[𓅱]]𓏲=100 hair[[𓎛]]
 I|[[𓇋]]|fIeder| (v)ι,e,a,ey,𓇌,ee=i,y 
 J|[[𓆳]]|𓇋𓇋|Jahr Iah[[𓇺]]♀ year Ja?
 K|[[𓎡]]|Kelle| k-l-l=𓎟 𓎡𓎡𓇰 Korb
-Kr|[[𓐍]]|kreis|[[gray|colors]] [[𓊖]]kur/gyr[[𓌨]]*kar[[𓂓]]
+Kr|[[𓐍]]|kreis|gray[[𓊖]]kur/gyr[[𓌨]]*kar[[𓂓]]
 L|[[𓏯]]|𓈖[[𓌳]]𓃭𓂅𓏲𓂋| L λ<-Y 𓇋𓇋 𓂢 Elle 𓃭Leo 𓌳לlamed ¬ ł/Ր/r ﻝ
 L| [[𓈖]]|niL𓈖|[[𓌳]]Lamda 𓋴𓆓langue𓄓 لا [[𓄿]]Lärchen
 M|[[𓅓]]|mµuvwl𓅱| mjaul [[Musen]]  𒈪 Mut:[[𓂋]]𓅱[[𓅐]] mouth [[𓀁]] moiμ [[𓅱]] mwn 𐀖ν 
