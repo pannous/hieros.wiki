@@ -2,7 +2,7 @@
 
 The first letter 'alpha' in modern [[Alphabet]]s 
 
-Originally read al'Pha, so not just 'a', bug 'pha','fa'
+Originally read al'Pha, so not just 'a', bug 'pha','fai'
 
 This is reflected in the Futhark, the rune alphabet:
 
