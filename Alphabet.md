@@ -3,12 +3,12 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
 |-----|--|--|-------|:-----------------------------------------------:|
-a|D42|[[𓂝]]|𓂣Arm[[𓃾]] 𓄿|ע𐤂 דרא अस aṃs 𓂣≠𓂝 O
-A|D42|[[𓄿]]|Aar 𓂝|al'air|
-B|D58|[[𓃀]]|Bein| ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻
-C|V13|[[𓍿]]|Ceh Z𓊃S𓋴|  ⵛcappa TS/ST! δu χ𓎡 vs [[𓏘]] chick 鸡cui zhuī隹jī
+a|D42|[[𓄿]]|Aar 𓂝|al'air|
+A|D42|[[𓂝]]|𓂣Arm[[𓃾]] 𓄿|ע𐤂 דרא अस aṃs 𓂣≠𓂝 O
+b|D58|[[𓃀]]|Bein| ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻
+c|V13|[[𓍿]]|Ceh Z𓊃S𓋴|  ⵛcappa TS/ST! δu χ𓎡 vs [[𓏘]] chick 鸡cui zhuī隹jī
 C|V31|[[𓎡]]|cup j/q| jug letter altered a lot 'T':Tasse teTHer𓍿 
-D|X1|[[𓏏]]|Delle/Tell|𓂧  𓏏𓏏dad=tit vs [[𓂧]]d [[𓂝]]dharma
+D|X1|[[𓏏]]|Delle/Tell|𓂧  𓏏𓏏dad=tit vs [[𓂧]]cheiro [[𓂝]]dharma
 D|D46|[[𓂧]]|dast@Pers. 𓏏| Ⲇ/δr/dcheir/χειρo chaf@AR leDerma[[𓄛]] llodr 𐤉 yod
 E|M17|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey,vogel v 𓇋𓇋 'waw' ו ee<>i
 F|I9|𓇋|[[𓆑]]| Feder-viper phython=PhSn=:ϝn/ϝs φθϑδνΨψ vdظ
