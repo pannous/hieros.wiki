@@ -8,10 +8,10 @@ To linguists in the 19th centuries it came as a revelation when they discovered 
 𐎱𐎡𐎫𐎠			PiTa	father Vatern [[𓇋]]𓏏𓆑𓀀 𓅢 vs pato𓅭  
 𐎲𐎼𐎠𐎫𐎠		BraTa	brother Brudern [[𓌢]]𓈖𓀀  twin,kin,gen [[𓅸]]
 *𐎯𐎧𐎬𐎠		Duxtar	daughter Tochtern [[𓅭]][[𓏏]] Dirn! ≠
-𐎱𐎢𐏂			Pučun   puer/son Bursche/Sohn [[𓅭]]
+𐎱𐎢𐏂			Pučun   puer/son Burschen/Sohn [[𓅭]] boa'n bin
 ( 𐎶 = M, 𐎠 = A, 𐎫 = T, 𐎠 = A,   𐎲 = B … e.t.c. )
 
-Even now, 2500 years after Persians hammered those words into stone, the Iranian(Farsi) words are almost identical, surviving an Arabian conquest:
+Even now, 2500 years after Persians hammered those words into stone, the Iranian(Farsi) words are almost identical, surviving an Arabian conquest and millenia of separ
 پدر 	pedar 	father(formal)
 بابا 	bâbâ 	father
 مادر 	mâdar 	mother(formal)
@@ -22,6 +22,9 @@ Even now, 2500 years after Persians hammered those words into stone, the Iranian
 This (re)discovery lead to well established theories of [[proto-indoeuropean|PIE]] expansions.
 
 Here we investigate the relationship between these [[pioneers|https://www.academia.edu/14001057/Kurgan_Copper_Revolution]] and the Pharaonic Egyptian language and culture.
+The root of the persian language was through the region of Elam. Strikingly the cultural artefacts of Egypt and Susa were nearly identical:
+
+
 
 [tsv](https://github.com/pannous/hieros/blob/master/abc/gardiner.tsv)
 Every single letter in the modern alphabet can be traced to the Egyptian Hieroglyphic
