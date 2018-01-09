@@ -1,0 +1,1 @@
+B|X1|[[𓏏]]𓏏|B'D'T| [[dual]] dough/teig D/Telle breδt breast/tit𓏏𓏏
