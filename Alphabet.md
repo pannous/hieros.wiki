@@ -12,12 +12,11 @@ D|[[𓂧]]|dast@Pers. 𓏏| Ⲇ/δr/dcheir/χειρo chaf@AR leDerma[[𓄛]] llo
 E|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey ו ee<>i
 F|[[𓇋]]|Fieder[[𓆑]]| Feder-viper phython=PhSn=:ϝn/ϝs φθϑδνΨψ vdظ
 G|[[𓎼]]|[[𓏘]]𓍱𓁹| Kübel/Ɠiebel piK γ,κ,Γ,g,χϱ,KÜ [[𓌨]]ground[[𓊖]]gyr
-H|[[𓉔]]|HOuse| Hof,Heim,... Hun𓍢𓏲dre𓎛Hr  𓎛 𐤇 Hecke Hail𓀠
+H|[[𓉔]]|HOuse| Hundre𓎛𓍢𓏲 [[𓅱]]𓏲=100 hair[[𓎛]]
 I|[[𓇋]]|fIeder| (v)ι,e,a,ey,𓇌,ee=i,y 
-J|[[𓆳]]|𓇋𓇋|Jahr Iah[[𓇺]] year Jana ♀ Ja? 𓄏 角 jiǎon Journ dj𓆓 Ϫ
-K|[[𓎡]]|𓂓|Kelle k-l-l=𓎟 𓎡𓎡  𓎡𓈖𓎛𓇰 <> chrome 𓎡can  cup+tasse=qeceth  tcun 
-K|[[𓂓]]|𓎡|cup/Korb:cover~kappa cκ! γ(r)   Krug ţjug 𓎡Tasse >THA>ŢÇ𒄑>C>𐎣K>G>γ 
-Kr|[[𓐍]]|𓂓𓎡| [[gray|colors]] χ kreis [[covert]] [[𓌨]] kur[[𓊖]]gyr
+J|[[𓆳]]|𓇋𓇋|Jahr Iah[[𓇺]]♀ year Ja?
+K|[[𓎡]]|Kelle| k-l-l=𓎟 𓎡𓎡𓇰 Korb
+Kr|[[𓐍]]|kreis|[[gray|colors]] [[𓊖]]kur/gyr[[𓌨]]*kar[[𓂓]]
 L|[[𓏯]]|𓈖[[𓌳]]𓃭𓂅𓏲𓂋| L λ<-Y 𓇋𓇋 𓂢 Elle 𓃭Leo 𓌳לlamed ¬ ł/Ր/r ﻝ
 L| [[𓈖]]|niL𓈖|[[𓌳]]Lamda 𓋴𓆓langue𓄓 لا [[𓄿]]Lärchen
 M|[[𓅓]]|mµuvwl𓅱| mjaul [[Musen]]  𒈪 Mut:[[𓂋]]𓅱[[𓅐]] mouth [[𓀁]] moiμ [[𓅱]] mwn 𐀖ν 
