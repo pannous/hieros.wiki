@@ -136,5 +136,7 @@ missing Unicode 𓏤𓏤𓏤 = 𓏤+𓏤+𓏤 or 𓏼 Y1V  𓏜  Z3A 𓏨
 
 The different writing styles of the plural might indicate different phonetic instances.
 
+The transmission of these numbers was amplified via [[Phoenicians|https://www.academia.edu/16403755/Phoenician_origins_of_numerals]] and arabs, although Indian scholars contributed greatly to the final version of our numerals.
+
 cent~cien ->千 1.000 qiān ~ 𓐍𓆼𓄿𓅱 kh*an -> giant -> (q)WAN 万 -> quandoƒ -> 
 
