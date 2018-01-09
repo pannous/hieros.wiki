@@ -6,8 +6,7 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 a|D42|[[𓂝]]|𓂣Arm[[𓃾]] 𓄿|ע𐤂 דרא अस aṃs 𓂣≠𓂝 O
 A|D42|[[𓄿]]|Aar 𓂝|al'air|
 B|D58|[[𓃀]]|Bein| ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻
-B|X1|[[𓏏]]𓏏|B'D'T| [[dual]] dough/teig D/Telle breδt breast/tit𓏏𓏏
-C|V13|[[𓍿]]|Ceh vs Z𓊃 S𓋴|  ⵛcappa TS/ST! δu χ𓎡 vs [[𓏘]] chick 鸡cui zhuī隹jī
+C|V13|[[𓍿]]|Ceh Z𓊃S𓋴|  ⵛcappa TS/ST! δu χ𓎡 vs [[𓏘]] chick 鸡cui zhuī隹jī
 C|V31|[[𓎡]]|cup j/q| jug letter altered a lot 'T':Tasse teTHer𓍿 
 D|X1|[[𓏏]]|Delle/Tell|𓂧  𓏏𓏏dad=tit vs [[𓂧]]d [[𓂝]]dharma
 D|D46|[[𓂧]]|dast@Pers. 𓏏| Ⲇ/δr/dcheir/χειρo chaf@AR leDerma[[𓄛]] llodr 𐤉 yod
@@ -64,3 +63,4 @@ There is a huge cluster of hundreds of derive related words in many languages (p
 [abc](./abc/abc.tsv)
 [abc](../blob/master/abc/abc.tsv)
 [abc](../abc/abc.tsv)
+
