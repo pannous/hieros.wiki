@@ -6,7 +6,7 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 a|D42|[[𓄿]]|Aar Adler|al`[[air]] al'pha[[𓃾]]
 A|D42|[[𓂝]]|Arm𓂣|ע𐤂 דרא अस aṃs 𓂣≠𓂝 O
 b|D58|[[𓃀]]|Bein| ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻
-c|V13|[[𓍿]]|Ceh Z𓊃S𓋴|  ⵛcappa TS/ST! δu χ𓎡 vs [[𓏘]] chick 鸡cui zhuī隹jī
+c|V13|[[𓍿]]|Ceh Z𓊃S𓋴|  ⵛcappa TS/ST! δu χ𓎡 vs [[𓏘]] chick 
 C|V31|[[𓎡]]|cup j/q| jug letter altered a lot 'T':Tasse teTHer𓍿 
 D|X1|[[𓏏]]|Delle/Tell|𓂧  𓏏𓏏dad=tit vs [[𓂧]]cheiro [[𓂝]]dharma
 D|D46|[[𓂧]]|dast@Pers. 𓏏| Ⲇ/δr/dcheir/χειρo chaf@AR leDerma[[𓄛]] llodr 𐤉 yod
