@@ -3,17 +3,17 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
 |-----|--|--|-------|:-----------------------------------------------:|
-a|D42|[[𓂝]]|[[𓃾]]𓂣Arm 𓄿|ע𐤂 דרא अस aṃs 𓂣≠𓂝 O
+a|D42|[[𓂝]]|𓂣Arm[[𓃾]] 𓄿|ע𐤂 דרא अस aṃs 𓂣≠𓂝 O
 A|D42|[[𓄿]]|Aar 𓂝|al'air|
 B|D58|[[𓃀]]|Bein| ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻
 B|X1|[[𓏏]]𓏏|B'D'T| beide dual Delle/Tell breδt breast
-C|V13|[[𓍿]]|𓊃𓎡𓋴𓎛| Ceh ⵛcappa teTHer TS/ST! δu vs χ vs 𓎡 vs 
-C|V31|[[𓎡]]||can chem/char/khema tcu ħu 𓎡𓈖𓎛𓇰 <> chrome,chrys,kyrie
+C|V13|[[𓍿]]|Ceh vs Z𓊃 S𓋴|  ⵛcappa teTHer TS/ST! δu vs χ vs 𓎡 vs 
+C|V31|[[𓎡]]|q|Can chem/char/khema tcu ħu 𓎡𓈖𓎛𓇰 <> chrome,chrys,kyrie
 D|X1|[[𓏏]]|𓂧| Dhou! Dell/Tell 𓏏𓏏dad=tit vs 𓂧χειρ 
 D|D46|[[𓂧]]|𓏏| &Ⲇ/Dr/δwr/cheiro chaf@AR da:don:𓂧dast@PERS! þ kappa leDer leTher llodr 𐤉 yod ** ~tz
-E|M17|[[𓇋]]|𓏭|fEδer leicht (v)ι,e,i,a,ey,v
-F|I9|𓇋|[[𓆑]]| ϝsn ظ vd! phython=PhSn  φθϑδν  
-G|W11|[[𓎼]]|𓍱𓁹|piK 🂡 KÜ/Ɠiebel γ,κ,Γ,g,χϱ,KÜ βλέπ blick blEIg 𓃀𓅡𓄿𓎼𓁹
+E|M17|[[𓇋]]|𓏭|fEδer leicht (v)ι,e,i,a,ey,vogel v 𓇋𓇋 'waw' ו ee<>i
+F|I9|𓇋|[[𓆑]]| Feder-Viper phython=PhSn=:ϝn φθϑδν   ظ vd
+G|W11|[[𓎼]]|𓍱𓁹| Kübel/Ɠiebel piK γ,κ,Γ,g,χϱ,KÜ 
 H|O4|[[𓉔]]|Hun𓍢𓏲dre𓎛Hr|HOu : Hort / Haus / home / Heth 𓎛 𐤇 = Hof , Hecke   |báyṯh@sem  djHo𓉔->jour,youm,dayn?  |Haillo𓀠
 I|M17|[[𓇋]]||feather lIght (v)ι,e,a,ey,𓇌,ee=i,y 
 J|M4|[[𓆳]]|𓇋𓇋|Jana ♀ <> Jahr, Ja? << 𓄏 角 jiǎon Journ year  Ϫ𓆓
@@ -29,6 +29,7 @@ N|N35|[[𓈖]]|𓌳|μν mNwave نهرnahr! nāru nWa' nyλ NiL NAUtik 𓈖𓏤=
 O|Q3|[[𓍯]]|𓉔𓊪𓂋| V4 vs 𓂝 D36 Oben 禸肉⺼R vs 𓂋 Rachen?    O < 𓊪 < OI,AI,EI, phOi/chOu ! 
 Po|Q3|[[𓊪]]||Phoo Ⲡ𓊪𓏲בP! ἀπο- vuO who fö(nix/dest/l) 𐦈 old: Khou 口! π 𒉺𐠞 匹 pǐ 𐠡𐀡Po Ⳁro PAN,VAN,BAN  𐀃 O
 Q|N29|[[𓏘]]|𓎡𓎼𓌽|Quarꜩ Kuh.erz Ɠum Ger.sten Korn cairn s'quer
+Q|V31|[[𓎡]]|cup| hieratic writing ~ q
 R|D21|[[𓂋]]|𓍯| eaR arse rot=Mund@Rus ϱρрот round ro/'ài®  الفم 𓌨𓂋𓂋χόνδρ grain green grin grim keRn χοῖρ<> phRho 𓍯 𓂋𓂌𓂍rayns
 R|D21|𓂋|𓍢𓏲| 𓍢𓏲 rhound MRT/LM: aL'Mut : 𓂋𓅱𓅐!!   <> 𓌳𓅱𓃬 LW/MRW 
 S|S29|[[𓋴]]|𓏏𓆓|S ß Γ ʃ δ 𓏏! Ⲋ𓆓 GS: clo.the se' 𓋴 Kissen,cushion,curse𓊭 <> 𓏏 S! < TH < T < D
@@ -36,7 +37,7 @@ T|X1|[[𓏏]]||Tee/Dell/TH~S!  𓏏𓏏TiT  BRδeiidt 𐀴 bThi ψ-ϑ! 𓍿tChEi
 U|G43|[[𓅱]]|[[𓍢]]𓏲[[𓏌]]|Ων -(n)oun Ü hUhn ωuν 𓅳 hENn 𓍢 hundert 100 و=u ق bun ph ف WUN 𐀸 wound 𓏲 (L)AN(d/t) 鸡 jī cui zhuī 隹 Kücken chicken µω/ωµ my micro?
 V|M17|[[𓇋𓇋]]|𓅱| V' Vł!!!  ννν fun!  𓇋𓇋 VY 𓇋|Feather -> ve -> wh 𓇋 |𓅓Mwū乌  stark gepresstes𓄲 '~ł/n
 W|G43|[[𓏲]]𓍢|𓅱|ων 𓍢 wound 𐀸 round 𓎛wHr! wΩm!  hwn M -mos µn Wn HN 'N|𓍢𓏲ϱ <> R!
-X|Z9|[[𓏴]]|𓏵|𐄂 χ End X Ξ ξ 𐠷=KS ✓ ☑ 𓍲  vs 𓍿 𓊃 δ  <> 𓏴 tau:token:tag טייג! 𒁇𒈦 bar? KR?
+X|Z9|[[𓏴]]|𓏵|[[𓂧]]dcheiro 𐄂 χ End X Ξ ξ 𐠷=KS ✓ ☑ 𓍲  vs 𓍿 𓊃 δ  <> 𓏴 tau:token:tag טייג! 𒁇𒈦 bar? KR?
 Y|Z4|[[𓏭]]|𓏮 𓇌 𓇋𓇋 𓆄𓆄| vY->λ! 丫yā:fork ¨ double yodh y~u~w! T+𓏮=TWO!亚II |义 Yìustice  羽 yǔstice 𓏮 2y 𐀂Y Jodh
 Z|O34|[[𓊃]]|𓄑| ʒ,Z,Σ,ß,ss,ts,c,δ chain zähn ZU-SAM' ∑ 𓊃𓏤=someone synδεσμ=bond ζώνη zone szamma tsamad: join +++  𓎛𓆰𓈖con'nect…    
 
