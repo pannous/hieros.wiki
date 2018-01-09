@@ -7,8 +7,8 @@ a|[[𓄿]]|Aar Adler|al`[[air]] al'pha[[𓃾]]
 A|[[𓂝]]|Arm|A&O𓂣דראע𐤂 अस aṃs dharma
 b|[[𓃀]]|Bein| ƥođ/ƥleɠ𓂾jambone𓄹𓄻
 c|[[𓍿]]|Ceh Z𓊃S𓋴| ⵛappa[[𓏘]][[𓎡]]𓍿 TS/ST!
-D|[[𓏏]]|Delle/Tell|𓏏𓏏dad=tit [[𓂧]]δcheiro[[𓂝]]
-D|[[𓂧]]|Daum 𓏏| Ⲇ/δr/cheir/χειρo [[𓄛]] dast@Pers
+D|[[𓏏]]|Delle/Tell|𓏏𓏏dad=tit [[𓂧]]δeirm[[𓂝]]
+D|[[𓂧]]|Daum| Ⲇ/δr/cheir/χειρo [[𓄛]] dast@Pers
 E|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey ו ee<>i
 F|[[𓇋]]|Fieder[[𓆑]]|𓇌Viper phython=PhSn=:ϝn φθϑδνΨψ vdظ
 G|[[𓎼]]|Ɠiebel[[𓏘]]|Kübel piK γ,κ,Γ,g,χ [[𓌨]][[𓊖]]
