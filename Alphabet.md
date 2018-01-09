@@ -7,7 +7,6 @@ a|[[𓄿]]|Aar Adler|al`[[air]] al'pha[[𓃾]]
 A|[[𓂝]]|Arm𓂣|ע𐤂 דרא अस aṃs 𓂣≠𓂝 O
 b|[[𓃀]]|Bein| ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻
 c|[[𓍿]]|Ceh Z𓊃S𓋴| ⵛappa 𓎡𓍿 TS/ST! δu [[𓎡]] χ [[𓏘]] 
-C|[[𓎡]]|cup j/q| jug altered 'T':Tasse teTHer𓍿 
 D|[[𓏏]]|Delle/Tell|𓂧  𓏏𓏏dad=tit vs [[𓂧]]cheiro [[𓂝]]dharma
 D|[[𓂧]]|dast@Pers. 𓏏| Ⲇ/δr/dcheir/χειρo chaf@AR leDerma[[𓄛]] llodr 𐤉 yod
 E|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey ו ee<>i
@@ -16,7 +15,7 @@ G|[[𓎼]]|[[𓏘]]𓍱𓁹| Kübel/Ɠiebel piK γ,κ,Γ,g,χϱ,KÜ [[𓌨]]grou
 H|[[𓉔]]|HOuse| Hof,Heim,... Hun𓍢𓏲dre𓎛Hr  𓎛 𐤇 Hecke Hail𓀠
 I|[[𓇋]]|| Fieder lIght (v)ι,e,a,ey,𓇌,ee=i,y 
 J|[[𓆳]]|𓇋𓇋|Jahr Iah[[𓇺]] year Jana ♀ Ja? 𓄏 角 jiǎon Journ dj𓆓 Ϫ
-J|[[𓎡]]|𓆳|jɠ jug jego ≠ youg ++  𓎡𓃀𓁸 Jammer<>Kummer 𓍿𓈖𓏥  𓂾jambon 𓍿𓉔𓃀
+J|[[𓎡]]|𓆳|jɠ jug jego≠youg
 K|[[𓎡]]|𓂓|Kelle k-l-l=𓎟 𓎡𓎡  𓎡𓈖𓎛𓇰 <> chrome 𓎡can  cup+tasse=qeceth  tcun 
 K|[[𓂓]]|𓎡|cup/Korb:cover~kappa cκ! γ(r)   Krug ţjug 𓎡Tasse >THA>ŢÇ𒄑>C>𐎣K>G>γ 
 Kr||[[𓐍]]|𓂓𓎡| [[gray|colors]] χ kreis [[covert]] [[𓌨]] kur[[𓊖]]gyr
