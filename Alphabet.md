@@ -17,8 +17,8 @@ I|[[𓇋]]|fIeder| (v)ι,e,a,ey,𓇌,ee=i,y
 J|[[𓆳]]|𓇋𓇋|Jahr Iah[[𓇺]]♀ year Ja?
 K|[[𓎡]]|Kelle| k-l-l=𓎟 𓎡𓎡𓇰 Korb
 Kr|[[𓐍]]|kreis|gray[[𓊖]]kur/gyr[[𓌨]]*kar[[𓂓]]
-L|[[𓏯]]|𓈖[[𓌳]]𓂅[[𓍢]]| llii λy𓇋𓇋 𓂢Elle 𓃭Leo 𓌳לlamed ¬ Րł𓂋
-L| [[𓈖]]|niL𓈖|[[𓌳]]Lamda 𓋴𓆓langue𓄓 لا [[𓄿]]Lärchen
+L|[[𓏯]]|𓈖[[𓌳]]𓂅[[𓍢]]| 𓈖𓇋𓇋nil yλ 𓂢Elle 𓃭Leo 𓌳ל¬lamed𓌳  Րł𓂋
+L| [[𓈖]]|niL|[[𓌳]]Lamda 𓋴𓆓langue𓄓 لا [[𓄿]]Lärche
 M|[[𓅓]]|mµuvwl𓅱| mjaul [[Musen]]  𒈪 Mut:[[𓂋]]𓅱[[𓅐]] mouth [[𓀁]] moiμ [[𓅱]] mwn 𐀖ν 
 M|[[𓈗]]|Mar[[𓅓]]𓌳| 𐀔𐀪𐀚=Marinaus[[𓈖]] Mwaδer 𓈗mēmn 𓅱𓀁moi𒉡[[𓁹]]𒊩[[𓌻]][[𓍅]][[𓄠]][[𓏠]]𐤌
 N|[[𓈖]]|NiL𓌳|NAUtik μν mnawave 𓈖𓏤=𒈾 NAr.mer
