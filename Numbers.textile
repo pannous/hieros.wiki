@@ -2,10 +2,10 @@ NUMBERS
 
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history they seem to be similar to:
 
-```
-0 none 𓂜𓈖  
-0 null nile 𓂜𓈖
-0 𓅓 manu@celtic 𓂜 empty hand 
+
+0 none [[𓂜]]𓈖  
+0 null nile 𓂜[[𓈖]]
+0 [[𓅓]] manu@celtic 𓂜 empty hand 
 0 𓅓𓐍 mnacht = nought,nix, new-moon
 0 𓅓 ⲙⲙⲟⲛ  'mais-non' <> 0. Memnon?
 0 𓂜 ⲁⲛ un- 
