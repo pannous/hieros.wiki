@@ -10,7 +10,7 @@ c|V13|[[𓍿]]|Ceh Z𓊃S𓋴|  ⵛcappa TS/ST! δu χ𓎡 vs [[𓏘]] chick 鸡
 C|V31|[[𓎡]]|cup j/q| jug letter altered a lot 'T':Tasse teTHer𓍿 
 D|X1|[[𓏏]]|Delle/Tell|𓂧  𓏏𓏏dad=tit vs [[𓂧]]cheiro [[𓂝]]dharma
 D|D46|[[𓂧]]|dast@Pers. 𓏏| Ⲇ/δr/dcheir/χειρo chaf@AR leDerma[[𓄛]] llodr 𐤉 yod
-E|M17|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey,vogel v 𓇋𓇋 'waw' ו ee<>i
+E|M17|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey ו ee<>i
 F|I9|𓇋|[[𓆑]]| Feder-viper phython=PhSn=:ϝn/ϝs φθϑδνΨψ vdظ
 G|W11|[[𓎼]]|[[𓏘]]𓍱𓁹| Kübel/Ɠiebel piK γ,κ,Γ,g,χϱ,KÜ 
 G||[[𓌨]]||ground kurgan 𓌨𓂋χόνδρ church grain green grin grim
@@ -35,11 +35,11 @@ R|D21|𓂋|𓍢𓏲| 𓍢𓏲 rhound MRT/LM: aL'Mut : !!   <> 𓌳𓅱𓃬 LW/MR
 S|S29|[[𓋴]]|𓏏𓆓|S ß Γ ʃ δ 𓏏! Ⲋ𓆓 GS: clo.the se' 𓋴 Kissen,cushion,curse𓊭 <> 𓏏 S! < TH < T < D
 T|X1|[[𓏏]]||Tee/Dell/TH~S!  𓏏𓏏TiT  BRδeiidt 𐀴 bThi ψ-ϑ! 𓍿tChEi(n) 𐀯 山 (b)Thai  => -ess S <> 𓏏 te(ll) + (t)ell 𓎠 Tal / all 𓎟 vs Tasse 𓎡TC𓍿𓄑C 𐀲 kadd=jug   𓎛𓏏𓏏=Herz(herts) tick𓏴tag𓏵Tag!
 U|G43|[[𓅱]]|[[𓍢]]𓏲[[𓏌]]|Ων -(n)oun Ü hUhn ωuν 𓅳 hENn 𓍢 hundert 100 و=u ق bun ph ف WUN 𐀸 wound 𓏲 (L)AN(d/t)  µω/ωµ my micro?
-V|M17|[[𓇋𓇋]]|𓅱| V' Vł!!!  ννν fun!  𓇋𓇋 VY 𓇋|Feather -> ve -> wh 𓇋 |𓅓Mwū乌  stark gepresstes𓄲 '~ł/n
-W|G43|[[𓏲]]𓍢|𓅱|ων 𓍢rwound 𐀸 𓎛wHr! wΩm! -mos µhwn[[𓅱]] 𓍢𓏲ϱr 
+V|M17|[[𓇋]]|viehder[[𓇋𓇋]]vaw|vyλ [[𓅡]]phauw ννν:fun  𓄲  𓇋𓇋 'waw' va[[𓇋]]
+W|G43|[[𓏲]]𓍢|𓅱|ων 𓍢rwound 𐀸 𓎛wHr! wΩm! -mos µhwn[[𓅱]] [[𓅓]]µwū乌 𓍢𓏲ϱr 
 X|Z9|[[𓏴]]|𓏵|[[𓂧]]dcheiro 𐄂 χ End X Ξ ξ 𐠷=KS ✓ ☑ 𓍲  vs 𓍿 𓊃 δ  <> 𓏴 tau:token:tag טייג! 𒁇𒈦 bar? KR?
 Y|Z4|[[𓏭]]|𓏮 𓇌 𓇋𓇋 𓆄𓆄| vY->λ! 丫yā:fork ¨ double yodh y~u~w! T+𓏮=TWO!亚II |义 Yìustice  羽 yǔstice 𓏮 2y 𐀂Y Jodh
-Z|O34|[[𓊃]]|𓄑| ʒ,Z,Σ,ß,ss,ts,c,δ chain zähn ZU-SAM' ∑ 𓊃𓏤=someone synδεσμ=bond ζώνη zone szamma tsamad: join +++  𓎛𓆰𓈖con'nect…    
+Z|O34|[[𓊃]]|zusam| syn ʒ,Z,Σ,ß,ss,ts,c,δ chain zähn  ∑ 𓊃𓏤=someone synδεσμ=bond ζώνη zone szamma tsamad: join +++  𓎛𓆰𓈖con'nect…    zn𓄑
 
 
 Even in its early form, the Egyptian hieroglyphics system was 'almost alphabetic'. A quite small and easy to learn system of syllables, at least compared to Chinese.
