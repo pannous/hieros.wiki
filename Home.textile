@@ -29,7 +29,7 @@ The root of the persian language was through the region of Elam. Strikingly the 
 [tsv](https://github.com/pannous/hieros/blob/master/abc/gardiner.tsv)
 Every single letter in the modern alphabet can be traced to the Egyptian Hieroglyphic
 [[Alphabet]], which started as a [[Syllabary|https://en.wikipedia.org/wiki/Syllabary]]. Unlike the Chinese writing system, the Egyptian system converged to a smaller set of more or less standardized 'atoms', in the final stage leaving the other signs 
-[determinants](Gardinger_Signs) as decoration.
+[[determinants|Gardinger_Signs]] as decoration.
 
 Human beings that need to proof their superiority are not superior.
 We owe so much to our predecessors who made the common people, the 'children of god' the rulers over the cruel old (in)humane wannabe Gods.
