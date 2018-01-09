@@ -14,7 +14,7 @@ E|M17|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey ו ee<>i
 F|I9|𓇋|[[𓆑]]| Feder-viper phython=PhSn=:ϝn/ϝs φθϑδνΨψ vdظ
 G|W11|[[𓎼]]|[[𓏘]]𓍱𓁹| Kübel/Ɠiebel piK γ,κ,Γ,g,χϱ,KÜ 
 G||[[𓌨]]||ground kurgan 𓌨𓂋χόνδρ church grain green grin grim
-H|O4|[[𓉔]]|Hun𓍢𓏲dre𓎛Hr|HOu : Hort / Haus / home / Heth 𓎛 𐤇 = Hof , Hecke   |báyṯh@sem  djHo𓉔->jour,youm,dayn?  |Haillo𓀠
+H|O4|[[𓉔]]|HOuse| Hof,Heim,... Hun𓍢𓏲dre𓎛Hr  𓎛 𐤇 Hecke Hail𓀠
 I|M17|[[𓇋]]|| Fieder lIght (v)ι,e,a,ey,𓇌,ee=i,y 
 J|M4|[[𓆳]]|𓇋𓇋|Jahr Iah[[𓇺]] year Jana ♀ Ja? 𓄏 角 jiǎon Journ dj𓆓 Ϫ
 J|V31|𓎡|𓆳|jɠ jug jego ≠ youg ++  𓎡𓃀𓁸 Jammer<>Kummer 𓍿𓈖𓏥  𓂾jambon 𓍿𓉔𓃀
