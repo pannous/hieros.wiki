@@ -26,17 +26,17 @@ O|[[𓍯]]|όριο𓉔𓊪𓂋|𓍯rogue 𓂣A&O𓂝 O < 𓊪 < phOi/chOu/k口/
 Po|[[𓊪]]|pool| Ⲡב who𓊪[[𓏲]] ἀπο 𐦈 𒉺𐠞匹pǐπ 𐠡𐀡Ⳁϱρрro pan,ban,van 𐀃
 Q|[[𓏘]]|[[Kur]]𓎡𓎼𓌽|Quarꜩ 𓈎𓏇𓇋𓇋 Gummi Gersten 𓌽[[𓂋]] Korn 
 Q|[[𓎡]]|cup| hieratic writing ~ q
-R|[[𓂋]]|eaR|ohR àr arse rot=Mund@Rus ϱρрот [[𓏲]]round roài® 𓂌𓂍rayns  الفم 
-R|𓍢[[𓏲]]ϱ| 𓍯𓍢𓏲 | rhound100  
-S|[[𓋴]]|[[𓏏]][[𓆓]]|S'S C'S ß Γ ʃ δ 𓏏! Ⲋ𓆓 GS: closes 𓋴 Kissen,cushion,curse𓊭 <> 𓏏 S! < TH < T < D
-T|[[𓏏]]||Tee/Dell/TH~S!  𓏏𓏏TiT  BRδeiidt 𐀴 bThi ψ-ϑ! 𓍿tChEi(n) 𐀯 山 (b)Thai  => -ess S <> 𓏏 te(ll) + (t)ell 𓎠 Tal / all 𓎟 vs Tasse 𓎡TC𓍿𓄑C 𐀲 kadd=jug   𓎛𓏏𓏏=Herz(herts) tick𓏴tag𓏵Tag!
+R|[[𓂋]]|eaR|ohR àr arse ϱρрrot=Mund@Rus  [[𓏲]]round roài® 𓂌𓂍rayns  الفم 
+R|𓍢[[𓏲]]ϱ| 𓍯𓍢𓏲 | rhound100    
+S|[[𓋴]]|[[𓏏]][[𓆓]]|S'S C'S ß Γ ʃ δ 𓏏! Ⲋ𓆓 
+T|[[𓏏]]|Teig|Dough 𓏏𓏏TiT tick𓏴tag𓏵Tag!
 U|[[𓅱]]|[[𓍢]]𓏲|HUhndert=100 [[𓏌]]Ων ωuν 𓏲𓍢وقف𐀸 wound
 Y|[[𓎡]]|jug|yeK yjuɠ  yego≠yougo vs tas[[𓎡]]
-V|[[𓇋]]|viehder[[𓇋𓇋]]vaw|vyλ [[𓅡]]phauw ννν:fun  𓄲  𓇋𓇋 'waw' va[[𓇋]]
-W|[[𓏲]]𓍢|𓅱|ων 𓍢rwound 𐀸 𓎛wHr! wΩm! -mos µhwn[[𓅱]] [[𓅓]]µwū乌 𓍢𓏲ϱr 
-X|[[𓏴]]|𓏵|[[𓂧]]dcheiro 𐄂 χ End X Ξ ξ 𐠷=KS ✓ ☑ 𓍲  vs 𓍿 𓊃 δ  <> 𓏴 tau:token:tag טייג! 𒁇𒈦 bar? KR?
-Y|[[𓏭]]|𓏮 𓇌 𓇋𓇋 𓆄𓆄| vY->λ! 丫yā:fork ¨ double yodh y~u~w! T+𓏮=TWO!亚II |义 Yìustice  羽 yǔstice 𓏮 2y 𐀂Y Jodh
-Z|[[𓊃]]|zusam zone| syn ʒ,Z,Σ,ß,ss,ts,c,δ chain   zähn𓄑
+V|[[𓇋]]|viehder[[𓇋𓇋]]vaw|vyλ [[𓅡]]phauw ννν:fun  𓄲  𓇋𓇋 va[[𓇋]]
+W|[[𓏲]]𓍢|𓅱|ων waw 𓍢rwound 𐀸 𓎛wHr! wΩm! -mos µhwn[[𓅱]] [[𓅓]]µwū乌 𓍢𓏲ϱr 
+X|[[𓏴]]|𓏵|𐄂χXΞξ 𐠷=CS 𓍲𓏴 ticks✓ [[𓂧]][end]
+Y|[[𓏭]]|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 义羽Yǔstice 𐀂Y
+Z|[[𓊃]]|zusam zone| syn ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑
 
 
 Even in its early form, the Egyptian hieroglyphics system was 'almost alphabetic'. A quite small and easy to learn system of syllables, at least compared to Chinese.
