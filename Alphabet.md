@@ -13,15 +13,14 @@ E|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey ו ee<>i
 F|[[𓇋]]|Fieder[[𓆑]]| Feder-viper phython=PhSn=:ϝn/ϝs φθϑδνΨψ vdظ
 G|[[𓎼]]|[[𓏘]]𓍱𓁹| Kübel/Ɠiebel piK γ,κ,Γ,g,χϱ,KÜ [[𓌨]]ground[[𓊖]]gyr
 H|[[𓉔]]|HOuse| Hof,Heim,... Hun𓍢𓏲dre𓎛Hr  𓎛 𐤇 Hecke Hail𓀠
-I|[[𓇋]]|| Fieder lIght (v)ι,e,a,ey,𓇌,ee=i,y 
+I|[[𓇋]]|fIeder| (v)ι,e,a,ey,𓇌,ee=i,y 
 J|[[𓆳]]|𓇋𓇋|Jahr Iah[[𓇺]] year Jana ♀ Ja? 𓄏 角 jiǎon Journ dj𓆓 Ϫ
-J|[[𓎡]]|𓆳|jɠ jug jego≠youg
 K|[[𓎡]]|𓂓|Kelle k-l-l=𓎟 𓎡𓎡  𓎡𓈖𓎛𓇰 <> chrome 𓎡can  cup+tasse=qeceth  tcun 
 K|[[𓂓]]|𓎡|cup/Korb:cover~kappa cκ! γ(r)   Krug ţjug 𓎡Tasse >THA>ŢÇ𒄑>C>𐎣K>G>γ 
-Kr||[[𓐍]]|𓂓𓎡| [[gray|colors]] χ kreis [[covert]] [[𓌨]] kur[[𓊖]]gyr
+Kr|[[𓐍]]|𓂓𓎡| [[gray|colors]] χ kreis [[covert]] [[𓌨]] kur[[𓊖]]gyr
 L|[[𓏯]]|𓈖[[𓌳]]𓃭𓂅𓏲𓂋| L λ<-Y 𓇋𓇋 𓂢 Elle 𓃭Leo 𓌳לlamed ¬ ł/Ր/r ﻝ
-L|| [[𓈖]]|niL𓈖|[[𓌳]]Lamda 𓋴𓆓langue𓄓 لا [[𓄿]]Lärchen
-M||[[𓅓]]|mµuvwl𓅱| mjaul [[Musen]]  𒈪 Mut:[[𓂋]]𓅱[[𓅐]] mouth [[𓀁]] moiμ [[𓅱]] mwn 𐀖ν 
+L| [[𓈖]]|niL𓈖|[[𓌳]]Lamda 𓋴𓆓langue𓄓 لا [[𓄿]]Lärchen
+M|[[𓅓]]|mµuvwl𓅱| mjaul [[Musen]]  𒈪 Mut:[[𓂋]]𓅱[[𓅐]] mouth [[𓀁]] moiμ [[𓅱]] mwn 𐀖ν 
 M|[[𓈗]]|Mar[[𓅓]]𓌳| 𐀔𐀪𐀚=Marinaus[[𓈖]] Mwaδer 𓈗mēmn 𓅱𓀁moi𒉡[[𓁹]]𒊩[[𓌻]][[𓍅]][[𓄠]][[𓏠]]𐤌
 N|[[𓈖]]|NiL𓌳|NAUtik μν mnawave 𓈖𓏤=𒈾 NAr.mer
 O|[[𓍯]]|όριο𓉔𓊪𓂋|𓍯rogue 𓂣A&O𓂝 O < 𓊪 < phOi/chOu/k口/m𓂋/r𓂋/w𓊪[[𓏲]]
@@ -32,7 +31,8 @@ R|[[𓂋]]|eaR|ohR àr arse rot=Mund@Rus ϱρрот [[𓏲]]round roài® 𓂌�
 R|𓍢[[𓏲]]ϱ| 𓍯𓍢𓏲 | rhound100  
 S|[[𓋴]]|[[𓏏]][[𓆓]]|S'S C'S ß Γ ʃ δ 𓏏! Ⲋ𓆓 GS: closes 𓋴 Kissen,cushion,curse𓊭 <> 𓏏 S! < TH < T < D
 T|[[𓏏]]||Tee/Dell/TH~S!  𓏏𓏏TiT  BRδeiidt 𐀴 bThi ψ-ϑ! 𓍿tChEi(n) 𐀯 山 (b)Thai  => -ess S <> 𓏏 te(ll) + (t)ell 𓎠 Tal / all 𓎟 vs Tasse 𓎡TC𓍿𓄑C 𐀲 kadd=jug   𓎛𓏏𓏏=Herz(herts) tick𓏴tag𓏵Tag!
-U|[[𓅱]]|[[𓍢]]𓏲[[𓏌]]|Ων -(n)oun Ü hUhn ωuν 𓅳 hENn 𓍢 hundert 100 و=u ق bun ph ف WUN 𐀸 wound 𓏲 (L)AN(d/t)  µω/ωµ my micro?
+U|[[𓅱]]|HUhndert=100|[[𓍢]]𓏲[[𓏌]]|Ων -(n)oun 𓅱 ωuν 𓍢وقف𐀸 wound 𓏲 (L)AN(d/t)  
+Y|[[𓎡]]|jug|yeK yjuɠ  yego≠yougo vs tas[[𓎡]]
 V|[[𓇋]]|viehder[[𓇋𓇋]]vaw|vyλ [[𓅡]]phauw ννν:fun  𓄲  𓇋𓇋 'waw' va[[𓇋]]
 W|[[𓏲]]𓍢|𓅱|ων 𓍢rwound 𐀸 𓎛wHr! wΩm! -mos µhwn[[𓅱]] [[𓅓]]µwū乌 𓍢𓏲ϱr 
 X|[[𓏴]]|𓏵|[[𓂧]]dcheiro 𐄂 χ End X Ξ ξ 𐠷=KS ✓ ☑ 𓍲  vs 𓍿 𓊃 δ  <> 𓏴 tau:token:tag טייג! 𒁇𒈦 bar? KR?
