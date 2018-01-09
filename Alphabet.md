@@ -3,7 +3,7 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
 |-----|--|--|-------|:-----------------------------------------------:|
-a|D42|[[𓂝]]|𓃾𓂣Arm 𓄿|ע𐤂 *דרא!E अस aṃs ὦμ  𓂣D36≠D42𓂝 O
+a|D42|[[𓂝]]|[[𓃾]]𓂣Arm 𓄿|ע𐤂 *דרא!E अस aṃs ὦμ  𓂣D36≠D42𓂝 O
 A|D42|[[𓄿]]|Aar 𓂝|al'air|
 B|D58|[[𓃀]]|mBein| vEIn ƃþėn by vs ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻<>schien!-ion! pod
 B|X1|[[𓏏]]𓏏|B'D'T| beide dual Delle/Tell Breδt bread breast𓏏𓏏TiT 
