@@ -11,7 +11,7 @@ C|V31|[[𓎡]]|cup j/q| jug altered 'T':Tasse teTHer𓍿
 D|X1|[[𓏏]]|Delle/Tell|𓂧  𓏏𓏏dad=tit vs [[𓂧]]cheiro [[𓂝]]dharma
 D|D46|[[𓂧]]|dast@Pers. 𓏏| Ⲇ/δr/dcheir/χειρo chaf@AR leDerma[[𓄛]] llodr 𐤉 yod
 E|M17|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey ו ee<>i
-F|I9|𓇋|[[𓆑]]| Feder-viper phython=PhSn=:ϝn/ϝs φθϑδνΨψ vdظ
+F|I9|𓇋|Fieder[[𓆑]]| Feder-viper phython=PhSn=:ϝn/ϝs φθϑδνΨψ vdظ
 G|W11|[[𓎼]]|[[𓏘]]𓍱𓁹| Kübel/Ɠiebel piK γ,κ,Γ,g,χϱ,KÜ [[𓌨]]ground[[𓊖]]gyr
 H|O4|[[𓉔]]|HOuse| Hof,Heim,... Hun𓍢𓏲dre𓎛Hr  𓎛 𐤇 Hecke Hail𓀠
 I|M17|[[𓇋]]|| Fieder lIght (v)ι,e,a,ey,𓇌,ee=i,y 
