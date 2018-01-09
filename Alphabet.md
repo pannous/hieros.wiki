@@ -1,7 +1,7 @@
 These are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [[Gardinger signs]].
 
 
-|  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
+|  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | comment |
 |-----|--|--|-------|:-----------------------------------------------:|
 a|[[𓄿]]|Aar Adler|al`[[air]] al'pha[[𓃾]]
 A|[[𓂝]]|Arm|A&O𓂣דראע𐤂 अस aṃs dharma
