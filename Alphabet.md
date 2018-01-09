@@ -30,9 +30,9 @@ O|Q3|[[𓍯]]|όριο𓉔𓊪𓂋|𓍯rogue 𓂣A&O𓂝 O < 𓊪 < phOi/chOu/k�
 Po|Q3|[[𓊪]]|pool| Ⲡב who𓊪[[𓏲]] ἀπο 𐦈 𒉺𐠞匹pǐπ 𐠡𐀡Ⳁϱρрro pan,ban,van 𐀃
 Q|N29|[[𓏘]]|[[Kur]]𓎡𓎼𓌽|Quarꜩ 𓈎𓏇𓇋𓇋 Gummi Gersten 𓌽[[𓂋]] Korn 
 Q|V31|[[𓎡]]|cup| hieratic writing ~ q
-R|D21|[[𓂋]]|à𓍯|eaR ohR arse rot=Mund@Rus ϱρрот [[𓏲]]round roài® 𓂌𓂍rayns  الفم 
-R|D21|𓂋|𓍢𓏲| 𓍢𓏲 rhound MRT/LM: aL'Mut : !!   <> 𓌳𓅱𓃬 LW/MRW 
-S|S29|[[𓋴]]|𓏏𓆓|S ß Γ ʃ δ 𓏏! Ⲋ𓆓 GS: clo.the se' 𓋴 Kissen,cushion,curse𓊭 <> 𓏏 S! < TH < T < D
+R|D21|[[𓂋]]|eaR|ohR àr arse rot=Mund@Rus ϱρрот [[𓏲]]round roài® 𓂌𓂍rayns  الفم 
+R|D21|𓍢[[𓏲]]ϱ| 𓍯𓍢𓏲 rhound100  
+S|S29|[[𓋴]]|[[𓏏]][[𓆓]]|S'S C'S ß Γ ʃ δ 𓏏! Ⲋ𓆓 GS: closes 𓋴 Kissen,cushion,curse𓊭 <> 𓏏 S! < TH < T < D
 T|X1|[[𓏏]]||Tee/Dell/TH~S!  𓏏𓏏TiT  BRδeiidt 𐀴 bThi ψ-ϑ! 𓍿tChEi(n) 𐀯 山 (b)Thai  => -ess S <> 𓏏 te(ll) + (t)ell 𓎠 Tal / all 𓎟 vs Tasse 𓎡TC𓍿𓄑C 𐀲 kadd=jug   𓎛𓏏𓏏=Herz(herts) tick𓏴tag𓏵Tag!
 U|G43|[[𓅱]]|[[𓍢]]𓏲[[𓏌]]|Ων -(n)oun Ü hUhn ωuν 𓅳 hENn 𓍢 hundert 100 و=u ق bun ph ف WUN 𐀸 wound 𓏲 (L)AN(d/t)  µω/ωµ my micro?
 V|M17|[[𓇋]]|viehder[[𓇋𓇋]]vaw|vyλ [[𓅡]]phauw ννν:fun  𓄲  𓇋𓇋 'waw' va[[𓇋]]
