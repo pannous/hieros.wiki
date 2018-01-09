@@ -10,7 +10,7 @@ c|[[𓍿]]|Ceh Z𓊃S𓋴| ⵛappa[[𓏘]][[𓎡]]𓍿 TS/ST!
 D|[[𓏏]]|Delle/Tell|𓏏𓏏dad=tit [[𓂧]]δcheiro[[𓂝]]
 D|[[𓂧]]|dast@Pers. 𓏏| Ⲇ/δr/dcheir/χειρo [[𓄛]] llodr 𐤉 yod
 E|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey ו ee<>i
-F|[[𓇋]]|Fieder[[𓆑]]| Feder-viper phython=PhSn=:ϝn/ϝs φθϑδνΨψ vdظ
+F|[[𓇋]]|Fieder[[𓆑]]|𓇌Viper phython=PhSn=:ϝn φθϑδνΨψ vdظ
 G|[[𓎼]]|Ɠiebel[[𓏘]]|Kübel piK γ,κ,Γ,g,χ [[𓌨]][[𓊖]]
 H|[[𓉔]]|HOuse| Hundre𓎛𓍢𓏲 [[𓅱]]𓏲=100 hair[[𓎛]]
 I|[[𓇋]]|fIeder| (v)ι,e,a,ey,𓇌,ee=i,y 
