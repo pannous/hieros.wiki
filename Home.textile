@@ -1,0 +1,37 @@
+Hiero
+1. Holy ( ἱερός, hero,… )
+2. Old (gero,yearo,γέρω …)
+
+To linguists in the 19th centuries it came as a revelation when they discovered that the old Persian and Sanscrit names for family members were virtually identical to [[European|PIE]] names:
+
+𐎶𐎠𐎫𐎠			MaTa 	mother Muttern [[𓅐]] [[𓅓]][[𓅱]][[𓏏]]
+𐎱𐎡𐎫𐎠			PiTa	father Vatern [[𓇋]]𓏏𓆑𓀀 𓅢 vs pato𓅭  
+𐎲𐎼𐎠𐎫𐎠		BraTa	brother Brudern [[𓌢]]𓈖𓀀  twin,kin,gen,kinesta[[𓅸]]
+*𐎯𐎧𐎬𐎠		Duxtar	daughter Tochtern [[𓅭]][[𓏏]] Dirn! ≠
+𐎱𐎢𐏂			Pučun   puer/son Bursche/Sohn [[𓅭]]
+( 𐎶 = M, 𐎠 = A, 𐎫 = T, 𐎠 = A,   𐎲 = B … e.t.c. )
+
+Even now, 2500 years after Persians hammered those words into stone, the Iranian(Farsi) words are almost identical, surviving an Arabian conquest:
+پدر 	pedar 	father(formal)
+بابا 	bâbâ 	father
+مادر 	mâdar 	mother(formal)
+مامان 	mâmân 	mother
+پسر 	pesar 	son
+دختر 	doxtar 	daughter
+
+This (re)discovery lead to well established theories of [[proto-indoeuropean|PIE]] expansions.
+
+Here we investigate the relationship between these [[pioneers|https://www.academia.edu/14001057/Kurgan_Copper_Revolution]] and the Pharaonic Egyptian language and culture.
+
+[abc](/pannous/hieros/abc/abc.tsv)
+[abc](./abc/abc.tsv)
+[abc](../blob/master/abc/abc.tsv)
+[abc](../abc/abc.tsv)
+[Full list](Gardinger_Signs)
+[tsv](https://github.com/pannous/hieros/blob/master/abc/gardiner.tsv)
+Every single letter in the modern alphabet can be traced to the Egyptian Hieroglyphic
+[[Alphabet]], which started as a [[Syllabary|https://en.wikipedia.org/wiki/Syllabary]]. Unlike the Chinese writing system, the Egyptian system converged to a smaller set of more or less standardized 'atoms', in the final stage leaving the other signs 
+[determinants](Gardinger_Signs) as decoration.
+
+Human beings that need to proof their superiority are not superior.
+We owe so much to our predecessors who made the common people, the 'children of god' the rulers over the cruel old (in)humane wannabe Gods.
