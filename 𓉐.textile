@@ -8,6 +8,8 @@ Port part partier
 byre 𓍕𓏏𓉐 
 Beth  𓎆𓎆𓎆𓃀𓇋𓇋𓏏𓉐𓏪 fort  Bett bed bier
 Baut [[𓊅]] (building)
+part 𓉐𓂋[[𓂻]] (leave)
+port 𓂠𓏏𓉐 (carry)
 ká-bar-ra: outer door (sumer)
 
 TOR
