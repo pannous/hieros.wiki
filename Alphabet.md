@@ -4,11 +4,11 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | see| comment |
 |-----|--|--|-------|:-----------------------------------------------:|
 a|[[𓄿]]|Aar Adler|al`[[air]] al'pha[[𓃾]]
-A|[[𓂝]]|Arm𓂣|ע𐤂 דרא अस aṃs 𓂣≠𓂝 O
+A|[[𓂝]]|Arm|A&O𓂣דראע𐤂 अस aṃs dharma
 b|[[𓃀]]|Bein| ƥođ/ƥleɠ𓂾jambone𓄹𓄻
-c|[[𓍿]]|Ceh Z𓊃S𓋴| ⵛappa 𓎡𓍿 TS/ST! δu [[𓎡]] χ [[𓏘]] 
-D|[[𓏏]]|Delle/Tell|𓂧  𓏏𓏏dad=tit vs [[𓂧]]cheiro [[𓂝]]dharma
-D|[[𓂧]]|dast@Pers. 𓏏| Ⲇ/δr/dcheir/χειρo chaf@AR leDerma[[𓄛]] llodr 𐤉 yod
+c|[[𓍿]]|Ceh Z𓊃S𓋴| ⵛappa[[𓏘]][[𓎡]]𓍿 TS/ST!
+D|[[𓏏]]|Delle/Tell|𓏏𓏏dad=tit [[𓂧]]δcheiro[[𓂝]]
+D|[[𓂧]]|dast@Pers. 𓏏| Ⲇ/δr/dcheir/χειρo [[𓄛]] llodr 𐤉 yod
 E|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey ו ee<>i
 F|[[𓇋]]|Fieder[[𓆑]]| Feder-viper phython=PhSn=:ϝn/ϝs φθϑδνΨψ vdظ
 G|[[𓎼]]|[[𓏘]]𓍱𓁹| Kübel/Ɠiebel piK γ,κ,Γ,g,χϱ,KÜ [[𓌨]]ground[[𓊖]]gyr
