@@ -11,7 +11,7 @@ To linguists in the 19th centuries it came as a revelation when they discovered 
 𐎱𐎢𐏂			Pučun   puer/son Burschen/Sohn [[𓅭]] boa'n bin
 ( 𐎶 = M, 𐎠 = A, 𐎫 = T, 𐎠 = A,   𐎲 = B … e.t.c. )
 
-Even now, 2500 years after Persians hammered those words into stone, the Iranian(Farsi) words are almost identical, surviving an Arabian conquest and millenia of separ
+Even now, 2500 years after Persians hammered those words into stone, the Iranian(Farsi) words are almost identical, surviving an Arabian conquest and millenia of separation, but reinforced by international relationships and intermarriages:
 پدر 	pedar 	father(formal)
 بابا 	bâbâ 	father
 مادر 	mâdar 	mother(formal)
@@ -22,11 +22,30 @@ Even now, 2500 years after Persians hammered those words into stone, the Iranian
 This (re)discovery lead to well established theories of [[proto-indoeuropean|PIE]] expansions.
 
 Here we investigate the relationship between these [[pioneers|https://www.academia.edu/14001057/Kurgan_Copper_Revolution]] and the Pharaonic Egyptian language and culture.
-The root of the persian language was through the region of Elam. Strikingly the cultural artefacts of Egypt and Susa were nearly identical:
+The root of the Persian language came via the region of Elam. Strikingly the cultural artefacts of Egypt and Susa were nearly identical:
 
-[tsv](https://github.com/pannous/hieros/blob/master/abc/gardiner.tsv)
+[[susa-egypt.png]]
+Identical building plans of the early temples clearly show that these are not mere trade-artefacts, but in fact proof of a common anchestry of both higher civilizations.
+Some context of this urbanization can be explored in the paper the [[Kurgan Copper Revolution|https://www.academia.edu/14001057/Kurgan_Copper_Revolution]].
+Only recently has the [[Maykop culture|https://en.wikipedia.org/wiki/Maykop_culture]] been redated to begin at 4000BC. As it contains more gold and artefacts from Uruk(!) than the whole rest of Mesopotamia, its central position in the formation of urbanization is undisputed. Their [[kurgan|https://en.wikipedia.org/wiki/Kurgan]] mounts, some still reaching over 50 meters hight, can be seen as predecessors of Egyptian, [[Iranian|https://en.wikipedia.org/wiki/Tepe_Sialk]] and [[Peruvian pyramids|https://de.wikipedia.org/wiki/Caral]], which appeared some thousand years later.
+
+
+[[https://upload.wikimedia.org/wikipedia/commons/4/4f/Tartaria_amulet_retouched.PNG]]
+In 5000BC the danube [[Vinča civilization|https://en.wikipedia.org/wiki/Vin%C4%8Da_culture]] pioneered advanced copper and bronze technology, in 4200BC the [[Varna|https://en.wikipedia.org/wiki/Varna_culture]] hordes contain more gold artefacts than all other sites of that time combined. By that standard the [[Kurgan Copper Revolution|https://www.academia.edu/14001057/Kurgan_Copper_Revolution]] reached Egypt quite late, though one of its watermark: industrial brewing and cast copper can be found as early as 3700BC.
+
+Here we investigate how deeply the roots go and how the [[system|PIE]], its [[cosmology|cosmos]] and language are intertwined with our own:
+
 Every single letter in the modern alphabet can be traced to the Egyptian Hieroglyphic [[Alphabet]], which started as a syllabary[[➾|https://en.wikipedia.org/wiki/Syllabary]]. Unlike the Chinese writing system, the Egyptian system converged to a smaller set of more or less standardized 'atoms', in the final stage leaving the other signs 
 [[determinants|Gardinger Signs]] as decoration.
 
-Human beings that need to proof their superiority are not superior.
-We owe so much to our predecessors who made the common people, the 'children of god' the rulers over the cruel old (in)humane wannabe Gods.
+Remember the persian words for mother and father?
+Here are the egyptian variants:
+[[𓅐]] muta [[𓅓]][[𓅱]][[𓏏]]
+(f)atav[[𓇋]]𓏏𓆑𓀀
+
+The true reading of daughter [[𓅭]]𓏏 could be … duckter.
+
+Of cause it doesn't stop there. Click on to see the words for SwanenSchwanz𓆄 swine [[𓃟]] and swamp 𓆷 fall into place.
+
+The most important sign of early urbanizers was probably 
+[[𓊖]] Kur: 1.circle 2.city 3.quarter 4.four
