@@ -30,7 +30,7 @@ R|[[𓂋]]|eaR|ohR àr arse rot=Mund@Rus ϱρрот [[𓏲]]round roài® 𓂌�
 R|𓍢[[𓏲]]ϱ| 𓍯𓍢𓏲 | rhound100  
 S|[[𓋴]]|[[𓏏]][[𓆓]]|S'S C'S ß Γ ʃ δ 𓏏! Ⲋ𓆓 GS: closes 𓋴 Kissen,cushion,curse𓊭 <> 𓏏 S! < TH < T < D
 T|[[𓏏]]||Tee/Dell/TH~S!  𓏏𓏏TiT  BRδeiidt 𐀴 bThi ψ-ϑ! 𓍿tChEi(n) 𐀯 山 (b)Thai  => -ess S <> 𓏏 te(ll) + (t)ell 𓎠 Tal / all 𓎟 vs Tasse 𓎡TC𓍿𓄑C 𐀲 kadd=jug   𓎛𓏏𓏏=Herz(herts) tick𓏴tag𓏵Tag!
-U|[[𓅱]]|HUhndert=100|[[𓍢]]𓏲[[𓏌]]|Ων -(n)oun 𓅱 ωuν 𓍢وقف𐀸 wound 𓏲 (L)AN(d/t)  
+U|[[𓅱]]|[[𓍢]]𓏲|HUhndert=100 [[𓏌]]Ων ωuν 𓏲𓍢وقف𐀸 wound
 Y|[[𓎡]]|jug|yeK yjuɠ  yego≠yougo vs tas[[𓎡]]
 V|[[𓇋]]|viehder[[𓇋𓇋]]vaw|vyλ [[𓅡]]phauw ννν:fun  𓄲  𓇋𓇋 'waw' va[[𓇋]]
 W|[[𓏲]]𓍢|𓅱|ων 𓍢rwound 𐀸 𓎛wHr! wΩm! -mos µhwn[[𓅱]] [[𓅓]]µwū乌 𓍢𓏲ϱr 
