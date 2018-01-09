@@ -11,7 +11,7 @@ To linguists in the 19th centuries it came as a revelation when they discovered 
 𐎱𐎢𐏂			Pučun   puer/son Burschen/Sohn [[𓅭]] boa'n bin
 ( 𐎶 = M, 𐎠 = A, 𐎫 = T, 𐎠 = A,   𐎲 = B … e.t.c. )
 
-Even now, 2500 years after Persians hammered those words into stone, the Iranian(Farsi) words are almost identical, surviving an Arabian conquest and millenia of separ
+Even now, 2500 years after Persians hammered those words into stone, the Iranian(Farsi) words are almost identical, surviving an Arabian conquest and millenia of separation, but reinforced by international relationships and intermarriages:
 پدر 	pedar 	father(formal)
 بابا 	bâbâ 	father
 مادر 	mâdar 	mother(formal)
@@ -23,6 +23,8 @@ This (re)discovery lead to well established theories of [[proto-indoeuropean|PIE
 
 Here we investigate the relationship between these [[pioneers|https://www.academia.edu/14001057/Kurgan_Copper_Revolution]] and the Pharaonic Egyptian language and culture.
 The root of the persian language was through the region of Elam. Strikingly the cultural artefacts of Egypt and Susa were nearly identical:
+
+[[susa-egypt.png]]
 
 [tsv](https://github.com/pannous/hieros/blob/master/abc/gardiner.tsv)
 Every single letter in the modern alphabet can be traced to the Egyptian Hieroglyphic [[Alphabet]], which started as a syllabary[[➾|https://en.wikipedia.org/wiki/Syllabary]]. Unlike the Chinese writing system, the Egyptian system converged to a smaller set of more or less standardized 'atoms', in the final stage leaving the other signs 
