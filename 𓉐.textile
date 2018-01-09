@@ -1,4 +1,5 @@
-𓉐 PORTOR [[Ⲁ]]ϨⲞⲢ 𓉔 strong root
+𓉐 PORTOR [[Ⲁ]]ϨⲞⲢ 
+𓉔 hall 𓎛𓂝𓉐 house home𓉧 hut [[𓉗]] strong root
 
 Port/Tor (Pforte,door,house,...) 
 Port part partier
@@ -28,6 +29,6 @@ door   𓋴  𓃀  𓇼  𓄿  𓉐  'spannar'
 
 <> bathroom   𓋴𓏁𓉐𓉐 <> banjo  𓋴𓈎𓃀𓃀𓏲𓏮𓏁𓈗𓉐 <>
 <> [[covert]] 𓈎  𓃀  𓉐 cavern 𓌈𓏤𓉐 chapel 𓍿𓊪𓎛𓏏𓉐 𓉔 Hall[[𓎟]]
-<> hüt hut house 𓉔 ⲁϩⲟ ⲀϨⲞⲢ Heim Harem 𓉐𓏤𓍕𓏏𓏥  dome=at'home
+<> hüt hut house 𓉔 ⲁϩⲟ ⲀϨⲞⲢ Heim Harem 𓉐𓏤𓍕𓏏𓏥  dome=at'home [[𓎛]]𓂝𓉐 dorme!
 <> 𓊪𓎂𓉐 palace place
 
