@@ -11,7 +11,7 @@ D|[[𓏏]]|Delle/Tell|𓏏𓏏dad=tit [[𓂧]]δcheiro[[𓂝]]
 D|[[𓂧]]|dast@Pers. 𓏏| Ⲇ/δr/dcheir/χειρo [[𓄛]] llodr 𐤉 yod
 E|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey ו ee<>i
 F|[[𓇋]]|Fieder[[𓆑]]| Feder-viper phython=PhSn=:ϝn/ϝs φθϑδνΨψ vdظ
-G|[[𓎼]]|[[𓏘]]𓍱𓁹| Kübel/Ɠiebel piK γ,κ,Γ,g,χϱ,KÜ [[𓌨]]ground[[𓊖]]gyr
+G|[[𓎼]]|Ɠiebel[[𓏘]]|Kübel piK γ,κ,Γ,g,χ [[𓌨]][[𓊖]]
 H|[[𓉔]]|HOuse| Hundre𓎛𓍢𓏲 [[𓅱]]𓏲=100 hair[[𓎛]]
 I|[[𓇋]]|fIeder| (v)ι,e,a,ey,𓇌,ee=i,y 
 J|[[𓆳]]|𓇋𓇋|Jahr Iah[[𓇺]]♀ year Ja?
