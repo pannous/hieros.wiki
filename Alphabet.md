@@ -5,7 +5,7 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 |-----|--|--|-------|:-----------------------------------------------:|
 a|[[𓄿]]|Aar Adler|al`[[air]] al'pha[[𓃾]]
 A|[[𓂝]]|Arm𓂣|ע𐤂 דרא अस aṃs 𓂣≠𓂝 O
-b|[[𓃀]]|Bein| ƥleɠ.ƥoeđ 𓂾jambone𓄹𓄻
+b|[[𓃀]]|Bein| ƥođ/ƥleɠ𓂾jambone𓄹𓄻
 c|[[𓍿]]|Ceh Z𓊃S𓋴| ⵛappa 𓎡𓍿 TS/ST! δu [[𓎡]] χ [[𓏘]] 
 D|[[𓏏]]|Delle/Tell|𓂧  𓏏𓏏dad=tit vs [[𓂧]]cheiro [[𓂝]]dharma
 D|[[𓂧]]|dast@Pers. 𓏏| Ⲇ/δr/dcheir/χειρo chaf@AR leDerma[[𓄛]] llodr 𐤉 yod
