@@ -1,11 +1,8 @@
 Moses
-Ramesses [[𓄟]]
+[[Ramesses|https://en.wikipedia.org/wiki/Ramesses_II]] [[𓄟]]
 Ramses
 <>
-Misraim
-
-RA.mesiten: RA.Maṣr : مَصر‎‎  𓂋𓅓 R*Mn 人民 rénmín!!
-
+[[Misraim|Human]]
 
 𓇺 
 Iah 
