@@ -1,2 +1,0 @@
-file:///extra/.HFS+%20Private%20Directory%20Data%0D/dir_32765513/Kurgan%20copper%20revolution%20-%20short.pages/Data/pasted-image-935.png
-file:///extra/.HFS+%20Private%20Directory%20Data%0D/dir_32765513/Kurgan%20copper%20revolution%20-%20short.pages/Data/pasted-image-935.png
