@@ -1,1 +1,1 @@
-see [[𓎟]] [[Cosmology]]
+see [[𓎟]] [[Cosmo|Cosmos]]logy
