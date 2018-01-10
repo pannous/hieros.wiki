@@ -1,5 +1,5 @@
 Moses
-[[Ramesses|https://en.wikipedia.org/wiki/Ramesses_II]] [[𓄟]]
+[[Ramesses|https://en.wikipedia.org/wiki/Ramesses_II]] [[𓇳]][[𓄟]][[𓋴]][[𓋴]]
 Ramses
 <>
 [[Misraim|Human]]
