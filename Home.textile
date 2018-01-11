@@ -35,20 +35,19 @@ Varna king:
 
 Here we investigate how deeply the roots go and how the [[system|PIE]], its [[cosmology|cosmos]] and language are intertwined with our own:
 
-Every single letter in the modern alphabet can be traced to the Egyptian Hieroglyphic [[Alphabet]], which started as a syllabary[[➾|https://en.wikipedia.org/wiki/Syllabary]]. Unlike the Chinese writing system, the Egyptian system converged to a smaller set of more or less standardized 'atoms', in the final stage leaving the other signs 
-[[determinants|Gardinger Signs]] as decoration.
-
-The most important sign of early urbanizers was probably 
-[[𓊖]]court : 1.kaRad[[𓐍]] 2.choRa[[𓇳]] 3.goladⵙ 4.quarter:𓆑𓂧𓅱:[[ЧⲦⲞⲞⲨ|numbers]]:four𓊖
-[[https://user-images.githubusercontent.com/516118/34748045-0882e4de-f59b-11e7-9d50-ddf7c57b491a.png]]
-
-Every single letter in the [[Alphabet]] of Egyptian hieroglyphs left a tremendous linguistic footprint on most surrounding and quite distant extinct and extant languages!
-
 Remember the persian words for mother and father?
-Here are the egyptian variants:
+Here are the Egyptian variants:
 
 [[𓅓]][[𓅱]][[𓏏]][[𓅐]] Muta Gaia / Mother Nature [[𓈖]][[𓏏]][[𓂋]][[𓏯]][[𓅐]]
 [[𓊪]][[𓏏]][[𓇯]]𓀭 Pethair Sky Father [[𓇋]]𓏏𓆑𓀀 *feathav
+
+
+Every single letter in the [[Alphabet]] of Egyptian hieroglyphs left a tremendous linguistic footprint on most surrounding and quite distant extinct and extant languages!
+
+The egyptian letter 'b' [[𓃀]] looks almost like a modern 'b' in writing (both writing directions were common initially). The word '𓃀' itself is cognate with [[european|PIE]]] variants: Bein, Pod, foot, …
+
+Every single letter in the modern alphabet can be traced to the Egyptian Hieroglyphic [[Alphabet]], which started as a syllabary[[➾|https://en.wikipedia.org/wiki/Syllabary]]. 
+
 
 But other icons are highly recognizable as well:
 [[𓃟]] Sphain swine
@@ -71,3 +70,10 @@ But other icons are highly recognizable as well:
 This Discovery is not entirely new, Dr. Christian De Vartavan, former head of the Armenian Egyptology Centre released several [[papers|https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiA0MjT2dDYAhUEJlAKHa-8C0MQFggzMAA&url=http%3A%2F%2Fwww.academia.edu%2F357726%2FSeveral_Ancient_Egyptian_numerals_are_cognates_of_Indo_European_or_Proto_Indo_European_equivalents&usg=AOvVaw0RUWGKPhtGirffrH_29yU6]] on the subject. In fact this connection was much more widely spread before the second world war, which partly explains why it has been a taboo since then. Another reason were the undeniable strong connections to Semitic languages; this however is not a contradiction:
 
 Egyptian had a big influence on Semitic, African *and* European languages.
+
+The most important sign of early urbanizers was probably 
+[[https://user-images.githubusercontent.com/516118/34748045-0882e4de-f59b-11e7-9d50-ddf7c57b491a.png]]
+1.kRad[[𓐍]] (wheel)
+2.choRa[[𓇳]] (solar sun)
+3.court[[𓊖]]city 
+4.quarter[[𓊖]]  𓆑𓂧𓅱:ЧⲦⲞⲞⲨ:four see [[numbers]] and [[cosmos]]
