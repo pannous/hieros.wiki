@@ -67,6 +67,6 @@ New York City
 
 In some cases both approaches seem legitimate, in others it seems more natural to include the suffix:
 
-𓍋[[𓃀]][[𓏲]][[𓄛]][[𓏪]] L'Ban[[ther]]
-𓍋𓃀𓅱𓃰 El'Phan(ter)
-𓍋𓃀𓏲𓃮 El Panther
+* 𓍋[[𓃀]][[𓏲]][[𓄛]][[𓏪]] L'Ban[[ther]]
+* 𓍋𓃀𓅱𓃰 El'Phan(ter)
+* 𓍋𓃀𓏲𓃮 El Panther
