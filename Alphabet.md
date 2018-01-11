@@ -4,8 +4,6 @@ We mostly follow the consensus egyptologist's reading of the signs, with the exc
 
 «If there were n Egyptologist in the world, there were n+1 ways to pronounce the hieroglyphs.»
 
-It is admitted and obvious that the consensus mechanism went a bit too far: many words in dictionaries are reduced to the common denominator and just sequences of vowels a-a-a, etc. 
-
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | comment |
 |-----|--|--|-------|
 a|[[𓄿]]|Aar Adler|al`[[air]] al'pha[[𓃾]]
@@ -61,8 +59,7 @@ Likewise 𓏏 blurred into a spectrum from D, DT, DH, T, TH, S
 There is a huge cluster of hundreds of derive related words in many languages (pedestrian,𐀴 𐀪 𐀷 𐀆  (ti-ri-po-de = tripod Linear A), …,)
 
 Dr. Christian De Vartavan did a fantastic job reconstructing the pronunciation of the late stage of Egyptian. We take a somewhat different approach and try to reconstruct the early/middle forms of the signs when they were optionally readable as Complete Words, before they were reduced to syllables and phonemes.
-
-Also while it is custom to treat determinants as silent signs, we treat them mostly as voiced infixes / suffixes.
+It is admitted and obvious that the consensus mechanism went a bit too far: many words in dictionaries are reduced to the common denominator and just sequences of vowels a-a-a, etc. Thus while it is custom to treat determinants as silent signs, we treat them mostly as voiced infixes / suffixes. 
 
 A modern pendant would be:
 New York [[𓊖]][[𓏏]]𓏤
@@ -73,9 +70,3 @@ In some cases both approaches seem legitimate, in others it seems more natural t
 𓍋[[𓃀]][[𓏲]][[𓄛]][[𓏪]] L'Ban[[ther]]
 𓍋𓃀𓅱𓃰 El'Phan(ter)
 𓍋𓃀𓏲𓃮 El Panther
-
-[abc](/pannous/hieros/abc/abc.tsv)
-[abc](./abc/abc.tsv)
-[abc](../blob/master/abc/abc.tsv)
-[abc](../abc/abc.tsv)
-
