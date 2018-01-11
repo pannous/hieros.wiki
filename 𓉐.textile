@@ -11,6 +11,9 @@ part 𓉐𓂋[[𓂻]] (leave)
 port 𓂠𓏏𓉐 (carry)
 ká-bar-ra: outer door (sumer)
 
+𓉐 𐀷𐀫𐀁𐀐 part <> wall
+𓉐 Pi π bi [[dual]]
+
 TOR
 door
 dargâ دهرگا door (kurdish)
