@@ -1,5 +1,9 @@
 These are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [[Gardinger signs]].
 
+We mostly follow the consensus egyptologist's reading of the signs, with the exception of letter 'f' pth [[𓆑]] vs fE[[𓇋]], perpetuating a good tradition/joke:
+«If there are n Egyptologist in the world, there are n+1 ways to pronounce the hieroglyphs.»
+
+It is admitted and obvious that the consensus mechanism went a bit too far: many words in dictionaries are reduced to the common denominator and just sequences of vowels a-a-a, etc. 
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | comment |
 |-----|--|--|-------|
@@ -18,7 +22,7 @@ J|[[𓆳]]|𓇋𓇋|Jahr Iah[[𓇺]]♀ year Ja?
 K|[[𓎡]]|Kelle| k-l-l=𓎟 𓎡𓎡𓇰 Korb
 Kr|[[𓐍]]|kreis|gray[[𓊖]]kur/gyr[[𓌨]]*kar[[𓂓]]
 L|[[𓏯]]|𓈖[[𓌳]]𓂅[[𓍢]]| 𓈖𓇋𓇋nil yλ 𓂢Elle 𓃭Leo 𓌳ל¬lamed𓌳  Րł𓂋
-L| [[𓈖]]|niL|[[𓌳]]Lamda 𓋴𓆓langue𓄓 لا [[𓄿]]Lärche
+L| [[𓈖]]|niL|[[𓌳]]LaMda 𓋴𓆓langue𓄓 لا [[𓄿]]Lärche
 M|[[𓅓]]|mµuvwl𓅱| mjaul [[Musen]]  𒈪 Mut:[[𓂋]]𓅱[[𓅐]] mouth [[𓀁]] moiμ [[𓅱]] mwn 𐀖ν 
 M|[[𓈗]]|Mar[[𓅓]]𓌳| 𐀔𐀪𐀚=Marinaus[[𓈖]] Mwaδer 𓈗mēmn 𓅱𓀁moi𒉡[[𓁹]]𒊩[[𓌻]][[𓍅]][[𓄠]][[𓏠]]𐤌
 N|[[𓈖]]|NiL𓌳|NAUtik μν mnawave 𓈖𓏤=𒈾 NAr.mer
@@ -55,6 +59,19 @@ Likewise 𓏏 blurred into a spectrum from D, DT, DH, T, TH, S
 
 There is a huge cluster of hundreds of derive related words in many languages (pedestrian,𐀴 𐀪 𐀷 𐀆  (ti-ri-po-de = tripod Linear A), …,)
 
+Dr. Christian De Vartavan did a fantastic job reconstructing the pronunciation of the late stage of Egyptian. We take a somewhat different approach and try to reconstruct the early/middle forms of the signs when they were optionally readable as Complete Words, before they were reduced to syllables and phonemes.
+
+Also while it is custom to treat determinants as silent signs, we treat them mostly as voiced infixes / suffixes.
+
+A modern pendant would be:
+New York [[𓊖]][[𓏏]]𓏤
+New York City
+
+In some cases both approaches seem legitimate, in others it seems more natural to include the suffix:
+
+𓍋[[𓃀]][[𓏲]][[𓄛]][[𓏪]] L'Ban[[ther]]
+𓍋𓃀𓅱𓃰 El'Phan(ter)
+𓍋𓃀𓏲𓃮 El Panther
 
 [abc](/pannous/hieros/abc/abc.tsv)
 [abc](./abc/abc.tsv)
