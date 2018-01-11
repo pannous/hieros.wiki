@@ -2,7 +2,7 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 
 We mostly follow the consensus egyptologist's reading of the signs, with the exception of letter 'f' pth [[𓆑]] vs [[𓇋]]e, perpetuating a good traditional joke:
 
-«If there are n Egyptologist in the world, there are n+1 ways to pronounce the hieroglyphs.»
+«If there were n Egyptologist in the world, there were n+1 ways to pronounce the hieroglyphs.»
 
 It is admitted and obvious that the consensus mechanism went a bit too far: many words in dictionaries are reduced to the common denominator and just sequences of vowels a-a-a, etc. 
 
