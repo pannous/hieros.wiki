@@ -2,6 +2,8 @@ NUMBERS
 
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history they seem to be similar to:
 
+There was and still is significant confusing weather counting should start with 0 or 1.
+𓈒𓏸[[𓆇]]𓇳 solo 0 vs 1 mono, single, lonely: being one vs having no-one
 
 0 none [[𓂜]]𓈖  
 0 null nile 𓂜[[𓈖]]
@@ -9,8 +11,9 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 0 𓅓𓐍 mnacht = nought,nix, new-moon
 0 𓅓 ⲙⲙⲟⲛ  'mais-non' <> 0. Memnon?
 0 𓂜 ⲁⲛ un- 
-0 𓂜 anti-  ⲁⲧ-   (anti = 2 hands)
-0 cheiro 𓂧 'empty-hand' zero صفر
+0 𓂜 anti-  ⲁⲧ-   (anti = 2 empty hands)
+0 cheiro [[𓂧]] 'empty-hand' zero صفر
+0 sara [[𓇳]] zero 𒄭 
 0 𓎫 mull/null 
 0 𓊪 O <> 𓂋/𓎛 1/∞  𓈒𓏸𓇳 solo 0 vs 1 
 1 mono 𓅱𓂝 <> mine 𓈖  𓈖  𓎡 
@@ -21,7 +24,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 1 'uhn 𓅱𓂝		lun,sun,moon,noon	: wa'	
 1 oan  𓌠				vs 𓌟  2   wahed@Arab
 1 whone  𓅱𓂝	
-1 phoone   𓌡		T21 [har]poon  1 𓌠 vs 𓌟  2
+1 phoone   𓌡		T21 [har]poon  1 𓌠 bone [[𓄹]] vs 𓌟  2
 1 first  išten@Akkad! ersten vs 𓂬
 2 toe  𓌟			T19 toe,two,thun  𓌟  
 2 toe  𓃅
@@ -89,6 +92,12 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 1000000 līm @ Akkad <> MiLlioM   εκα-τομ-μύριο myrio millio million@Beja!!
 𐋠 	𐋡 	𐋢 	𐋣 	𐋤 	𐋥 	𐋦 	𐋧 	𐋨 	𐋩
 ```
+Extra: 𓆈 𓇋[[𓆎]], ἐχῖν, Echse, exa, Aesche, 𓂝[[𓈙]] <> ἑκατόν 10^^2
+[[𓏠]] Menge manche number many mega much macha 𓉻𓂝[[𓄿]]𓏜 Acha <> 𓆈
+Add 𒀭 multi 𒄬/2 𒈹 MathemaTheia
+Plus ++ 𒉺 polys phoile viele 
+
+
 ALL align with coptic, most with Beja!
 The relationship to semitic and European languages in most cases likely and in some cases certain:
 ```
