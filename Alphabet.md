@@ -1,8 +1,6 @@
 These are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [[Gardinger signs]].
 
-We mostly follow the consensus egyptologist's reading of the signs, with the exception of letter 'f' pth [[𓆑]] vs [[𓇋]]e, perpetuating a good traditional joke:
-
-«If there were n Egyptologist in the world, there were n+1 ways to pronounce the hieroglyphs.»
+We mostly follow the consensus egyptologist's reading of the signs, with the exception of letter 'f' pth [[𓆑]] vs [[𓇋]]e.
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger_signs) | comment |
 |-----|--|--|-------|
