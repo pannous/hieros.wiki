@@ -30,7 +30,7 @@ S|[[𓋴]]|[[𓏏]][[𓆓]]|S'S C'S ß Γ ʃ δ 𓏏! Ⲋ𓆓
 T|[[𓏏]]|Teig|Dough 𓏏𓏏TiT tick𓏴tag𓏵Tag! [[𓏏]]th~s! [[𓄜|𓄛]]
 U|[[𓅱]]|[[𓍢]]𓏲|HUhndert=100 [[𓏌]]Ων ωuν 𓏲𓍢وقف𐀸 wound
 V|[[𓇋]]|viehder[[𓇋𓇋]]vaw|vyλ [[𓅡]]phauw ννν:fun  𓄲  𓇋𓇋 va[[𓇋]]
-W|[[𓏲]]𓍢|𓅱|ων waw 𓍢rwound 𐀸 𓎛wHr! wΩm! -mos µhwn[[𓅱]] [[𓅓]]µwū乌 𓍢𓏲ϱr 
+W|[[𓅳]]|uu[[𓏲]]𓍢|ων waw 𓍢rwound 𐀸 𓎛wHr! wΩm! -mos µhwn[[𓅱]] [[𓅓]]µwū乌 𓍢𓏲ϱr 
 X|[[𓏴]]|𓏵|𐄂χX 𐠷=CS 𓎡𓋴 𓍲𓏴 ticks✓ [[𓂧]][end] Ξξ
 Y|[[𓏭]]|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 义羽Yǔstice 𐀂Y [[𓎡]]yek/juɠ
 Z|[[𓊃]]|Zone| zusam syn [[𓍿]],ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑
