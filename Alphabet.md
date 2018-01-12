@@ -13,27 +13,27 @@ D|[[𓂧]]|Daum| Ⲇ/δr/cheir/χειρo [[𓄛]] dast@Pers
 E|[[𓇋]]|fEather 𓏭|fEδer leicht (v)ι,e,i,a,ey ו ee<>i
 F|[[𓇋]]|Fieder[[𓆑]]|𓇌Viper phython=PhSn=:ϝn φϑظ
 G|[[𓎼]]|Ɠiebel[[𓏘]]|Kübel piK γ,κ,Γ,g,χ [[𓌨]][[𓊖]]
-H|[[𓉔]]|HOuse| Hundre𓎛𓍢𓏲 [[𓅱]]𓏲=100 hair[[𓎛]]
+H|[[𓉔]]|HOuse| Hair[[𓎛]]𓍢𓏲 Hundreh[[𓅱]]𓏲=100 
 I|[[𓇋]]|fIeder| (v)ι,e,a,ey,𓇌,ee=i,y 
-J|[[𓆳]]|𓇋𓇋|Jahr Iah[[𓇺]]♀ year Ja?
+J|[[𓆳]]|𓇋𓇋|Jahr[[𓇺]]year [[𓆓]]dj Ja?𓆶𓆴
 K|[[𓎡]]|Kelle| k-l-l=𓎟 𓎡𓎡𓇰 
 Kr|[[𓐍]]|Kreis|gray[[𓊖]]kur/gyr[[𓌨]]*kar[[𓂓]]
-L|[[𓏯]]|𓈖[[𓌳]]𓂅[[𓍢]]| 𓈖𓇋𓇋yλ 𓂢Elle 𓃭Leo [[𓌳]]ל¬lamed [[𓂋]] 𓋴𓆓langue𓄓 [[𓄿]]lark
-M|[[𓅓]]|mµuvwl𓅱| mjaul [[Musen]]  𒈪 Mut:[[𓂋]]𓅱[[𓅐]][[𓀁]] [[𓅱]] 𐀖ν [[𓈗]][[𓏠]]
-N|[[𓈖]]|NiL𓌳|NAUtik μν mnawave 𓈖𓏤=𒈾 NAr.mer
-O|[[𓍯]]|όριο𓉔𓊪𓂋|𓍯rogue 𓂣A&O𓂝 O < 𓊪 < phOi/chOu/k口/m𓂋/r𓂋/w𓊪[[𓏲]]
-Po|[[𓊪]]|pool| Ⲡב who𓊪[[𓏲]] ἀπο 𐦈 𒉺𐠞匹pǐπ 𐠡𐀡Ⳁϱρрro pan,ban,van 𐀃
-Q|[[𓏘]]|[[Kur]]𓎡𓎼𓌽|Quarꜩ 𓈎𓏇𓇋𓇋 Gummi Gersten 𓌽[[𓂋]] Korn  [[𓎡]]~q
+L|[[𓏯]]|𓈖[[𓌳]]𓂅[[𓍢]]| 𓃭Leo 𓈖𓇋𓇋yλ 𓂢Elle  [[𓌳]]ל¬lamed [[𓂋]] 𓋴𓆓langue𓄓 [[𓄿]]lark
+M|[[𓅓]]|mµuvw𓅱| [[𓏇]]𓇋𓅱[[𓃠]]miau [[Musen]] 𒈪 Mut:[[𓂋]][[𓅱]][[𓅐]][[𓀁]] 𐀖ν [[𓈗]][[𓏠]]
+N|[[𓈖]]|NiL[[𓌳]]|NAUtik 𓈖𓏤=𒈾 NAr.mer [[𓈗]]mnuwave μν
+O|[[𓍯]]|όριο𓉔𓊪𓂋|rho ϱ 𓍯rogue 𓂣A&O𓂝 o < p𓊪/k口/m𓂋/r𓂋/w𓊪[[𓏲]]
+Po|[[𓊪]]|pool| who𓊪[[𓏲]]  𒉺𐠞匹pǐ πⲠב𐀡𐠡Ⳁϱρрro pan ἀπο
+Q|[[𓏘]]|[[Kur]][[𓎡]]𓎼𓌽|Quarꜩ 𓈎𓏇𓇋𓇋 Gummi Gersten 𓌽[[𓂋]]Korn [[𓎡]]~q [[𓐎]][[𓁷]]𐀣
 R|[[𓂋]]|eaR|ohR àr arse ϱρрrot=Mund@Rus  [[𓏲]]round roài® 𓂌𓂍rayns  الفم 
-R|𓍢[[𓏲]]ϱ| 𓍯𓍢𓏲 | rhound100    
+R|𓍢[[𓏲]]ϱ| 𓍯𓍢𓏲 | rhound~100    
 S|[[𓋴]]|[[𓏏]][[𓆓]]|S'S C'S ß Γ ʃ δ 𓏏! Ⲋ𓆓 
-T|[[𓏏]]|Teig|Dough 𓏏𓏏TiT tick𓏴tag𓏵Tag! [[𓏏]]th~s!
+T|[[𓏏]]|Teig|Dough 𓏏𓏏TiT tick𓏴tag𓏵Tag! [[𓏏]]th~s! [[𓄜|𓄛]]
 U|[[𓅱]]|[[𓍢]]𓏲|HUhndert=100 [[𓏌]]Ων ωuν 𓏲𓍢وقف𐀸 wound
 V|[[𓇋]]|viehder[[𓇋𓇋]]vaw|vyλ [[𓅡]]phauw ννν:fun  𓄲  𓇋𓇋 va[[𓇋]]
 W|[[𓏲]]𓍢|𓅱|ων waw 𓍢rwound 𐀸 𓎛wHr! wΩm! -mos µhwn[[𓅱]] [[𓅓]]µwū乌 𓍢𓏲ϱr 
-X|[[𓏴]]|𓏵|𐄂χXΞξ 𐠷=CS 𓍲𓏴 ticks✓ [[𓂧]][end]
+X|[[𓏴]]|𓏵|𐄂χX 𐠷=CS 𓎡𓋴 𓍲𓏴 ticks✓ [[𓂧]][end] Ξξ
 Y|[[𓏭]]|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 义羽Yǔstice 𐀂Y [[𓎡]]yek/juɠ
-Z|[[𓊃]]|Zone| zusam syn ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑
+Z|[[𓊃]]|Zone| zusam syn [[𓍿]],ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑
 
 
 Even in its early form, the Egyptian hieroglyphics system was 'almost alphabetic'. A quite small and easy to learn system of syllables, at least compared to Chinese.
