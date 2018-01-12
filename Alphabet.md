@@ -16,7 +16,7 @@ G|[[𓎼]]|Ɠiebel[[𓏘]]|Kübel piK γ,κ,Γ,g,χ [[𓌨]][[𓊖]]
 H|[[𓉔]]|HOuse| Hair[[𓎛]]𓍢𓏲 Hundreh[[𓅱]]𓏲=100 
 I|[[𓇋]]|fIeder| (v)ι,e,a,ey,𓇌,ee=i,y 
 J|[[𓆳]]|𓇋𓇋|Jahr[[𓇺]]year [[𓆓]]dj Ja?𓆶𓆴
-K|[[𓎡]]|Kelle| k-l-l=𓎟 𓎡𓎡𓇰 
+K|[[𓎡]]|Kelle| [[𓆼]] kilo k-l-l=𓎟 𓎡𓎡𓇰 
 Kr|[[𓐍]]|Kreis|gray[[𓊖]]kur/gyr[[𓌨]]*kar[[𓂓]]
 L|[[𓏯]]|𓈖[[𓌳]]𓂅[[𓍢]]| 𓃭Leo 𓈖𓇋𓇋yλ 𓂢Elle  [[𓌳]]ל¬lamed [[𓂋]] 𓋴𓆓langue𓄓 [[𓄿]]lark
 M|[[𓅓]]|[[Musen]]𒈪| [[𓏇]]𓇋𓅱[[𓃠]]mµnνuvw𐀖  Mut:[[𓂋]][[𓅱]][[𓅐]][[𓀁]]  [[𓈗]][[𓏠]]
