@@ -21,7 +21,7 @@ Kr|[[𓐍]]|Kreis|gray[[𓊖]]kur/gyr[[𓌨]]*kar[[𓂓]]
 L|[[𓏯]]|Leo[[𓃭]]| 𓈖𓇋𓇋yλ niL 𓂅[[𓍢]] 𓂢Elle  [[𓌳]]ל¬laMed [[𓂋]] 𓋴𓆓[[𓄓]] [[𓄿]]lark
 M|[[𓅓]]|[[Musen]]𒈪| [[𓏇]]𓇋𓅱[[𓃠]]mµnνuvw𐀖  Mut:[[𓂋]][[𓅱]][[𓅐]][[𓀁]]  [[𓈗]][[𓏠]]
 N|[[𓈖]]|NiL[[𓌳]]|NAUtik 𓈖𓏤=𒈾 NAr.mer [[𓈗]]mnuwave μν
-O|[[𓍯]]|όριο𓉔𓊪𓂋|rho ϱ 𓍯rogue 𓂣A&O𓂝 o < p𓊪/k口/m𓂋/r𓂋/w𓊪[[𓏲]]
+O|[[𓍯]]|όριο|rho ϱ 𓍯rogue 𓂣A&O𓂝 o < p𓊪/k口/m𓂋/r𓂋/w𓊪/wh[[𓏲]]/h𓉔
 Po|[[𓊪]]|pool| who𓊪[[𓏲]]  𒉺𐠞匹pǐ πⲠב𐀡𐠡Ⳁϱρрro pan ἀπο
 Q|[[𓏘]]|Quarꜩ| 𓈎𓏇𓇋𓇋 Gummi 𓌽[[𓂋]]Gersten Korn [[𓎡]]~q [[𓎼]][[𓐎]][[𓁷]]𐀣
 R|[[𓂋]]|eaR|ohR àr arse ϱρрrot=Mund@Rus  [[𓏲]]round roài® 𓂌𓂍rayns  الفم 
