@@ -18,7 +18,7 @@ I|[[𓇋]]|fIeder| (v)ι,e,a,ey,𓇌,ee=i,y
 J|[[𓆳]]|𓇋𓇋|Jahr[[𓇺]]year [[𓆓]]dj Ja?𓆶𓆴
 K|[[𓎡]]|Kelle| [[𓆼]] kilo k-l-l=𓎟 𓎡𓎡𓇰 
 Kr|[[𓐍]]|Kreis|gray[[𓊖]]kur/gyr[[𓌨]]*kar[[𓂓]]
-L|[[𓏯]]|𓈖[[𓌳]]𓂅[[𓍢]]| 𓃭Leo 𓈖𓇋𓇋yλ 𓂢Elle  [[𓌳]]ל¬lamed [[𓂋]] 𓋴𓆓langue𓄓 [[𓄿]]lark
+L|[[𓏯]]|Leo[[𓃭]]| 𓈖𓇋𓇋yλ niL 𓂅[[𓍢]] 𓂢Elle  [[𓌳]]ל¬laMed [[𓂋]] 𓋴𓆓[[𓄓]] [[𓄿]]lark
 M|[[𓅓]]|[[Musen]]𒈪| [[𓏇]]𓇋𓅱[[𓃠]]mµnνuvw𐀖  Mut:[[𓂋]][[𓅱]][[𓅐]][[𓀁]]  [[𓈗]][[𓏠]]
 N|[[𓈖]]|NiL[[𓌳]]|NAUtik 𓈖𓏤=𒈾 NAr.mer [[𓈗]]mnuwave μν
 O|[[𓍯]]|όριο𓉔𓊪𓂋|rho ϱ 𓍯rogue 𓂣A&O𓂝 o < p𓊪/k口/m𓂋/r𓂋/w𓊪[[𓏲]]
