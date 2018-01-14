@@ -1,1 +1,0 @@
-[[𓍢]] Rho round ~ wound [[W]] 
