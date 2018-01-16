@@ -10,6 +10,6 @@ cover
 covert
 cave
 cavern
-[Caveat_emptor](https://en.wikipedia.org/wiki/Caveat_emptor)
 …?
 ```
+[Caveat_emptor](https://en.wikipedia.org/wiki/Caveat_emptor)
