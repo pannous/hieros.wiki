@@ -10,7 +10,7 @@ vs
    Earth   [[𓎤]]  𓃀  𓃀  𓈅  𓏥   Kurbaina vs Nirvana  
 ⇔  
 [[𓎤]] *core acre *cearth  
-[[𓊖]] Kur Acker acre [[𓐍]] [[𓊎]]
+[[𓊖]] Kur Acker acre [[𓐍]] [[𓊎]]  
 [[𓈎]]𓂋𓋴𓅱𓊭 curse : grave [[𓌨]]𓊹𓏏
 
    hack up (earth)   𓐍  𓃀  𓋴  [[𓍅]]  
