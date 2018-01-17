@@ -1,6 +1,4 @@
-
-   
-infant 𓇋𓈖𓊪𓅂    royal child
+infant [[𓇋]][[𓈖]][[𓊪]][[𓅂]] i.n.ph.an' :   royal child
 
 𓐍𓇋𓇋𓀔 chi𓀔 child
 
