@@ -2,7 +2,7 @@
 [[𓅐]] Mother Earth  
 𓅐 Geier, Qahir [[𓊖]] Kur  
 
-   (divinity) Geb (the Earth god)   𓎼  [[𓃀]]  𓃀  𓀭  Cobain ;)  gHumBaba?
+   (divinity) Geb (the Earth god)   𓎼  [[𓃀]]  𓃀  𓀭  GhumBaba?  
    (locality) Koptos   𓎼  𓃀  𓅂  𓏏  𓊖  𓏤  
    Earth   [[𓎤]]  𓃀  𓃀  𓈅  𓏥   Kurbaina vs Nirvana  
 ⇔  
