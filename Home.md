@@ -46,7 +46,7 @@ Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) 
 'L' 𓂋 «lense» «el'lips» actually is normally read as   
 'R' 𓂋 «rot» = «mouth» in Russian  
   
-Barbarion or not, the Egyptian letter 'b' [𓃀](𓃀) looks almost like a flipped modern 'b' in writing (both writing directions were common initially). The word '𓃀' itself is cognate with [european](PIE) variants: Bein, Pod, foot, la pierna: lab' vs leg(𓃀~L) …  
+Barbarion or not, the Egyptian letter 'b' [𓃀](𓃀) looks almost like a flipped modern 'b' in writing (both writing directions were common initially). The word '𓃀' itself is cognate with [european](PIE) variants: Bein, pierna, pod, foot, …  
   
 Every single letter in this “[Alphabet](Alphabet)” of Egyptian hieroglyphs left a tremendous linguistic footprint on most surrounding and quite distant extinct and extant languages!   
   
