@@ -1,10 +1,10 @@
 NUMBERS  
-  
+
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history they seem to be similar to:  
-  
+
 There was and still is significant confusing weather counting should start with 0 or 1.  
 𓈒𓏸[𓆇](𓆇)𓇳 solo 0 vs 1 mono, single, lonely: being one vs having no-one  
-  
+
 0 none [𓂜](𓂜)𓈖  
 0 null nile 𓂜[𓈖](𓈖)  
 0 [𓅓](𓅓) manu@celtic 𓂜 empty hand  
@@ -96,8 +96,8 @@ Extra: 𓆈 𓇋[𓆎](𓆎), ἐχῖν, Echse, exa, Aesche, 𓂝[𓈙](𓈙) �
 [𓏠](𓏠) Menge manche number many mega much macha 𓉻𓂝[𓄿](𓄿)𓏜 Acha ⇔ 𓆈  
 Add 𒀭 multi 𒄬/2 𒈹 MathemaTheia  
 Plus ++ 𒉺 polys phoile viele  
-  
-  
+
+
 ALL align with coptic, most with Beja!  
 The relationship to semitic and European languages in most cases likely and in some cases certain:  
 ```  
@@ -108,13 +108,13 @@ The relationship to semitic and European languages in most cases likely and in s
 10 𓎆 tent dent ⇔ zehnt  
 ```  
 There once was a 'number' pre-/-suffix similar to nmn min 𓅱 𓏠𓈖 as still preserved in [8](8) in persian, russian and semitic languages. Also still common as a plural marker -men -en 门 [門] mén which may be related to the portals of cities [𓊖](𓊖) and to *Menge*  𓏠  𓈖  𓏴  𓏌 (measurement). See much, manche, many @Gothic …  
-  
+
 Sanskrit: zehn-cent connection:  
 𓍢:uan  
 𓍢0:zehn  
 𓍢00:cent/huan.dret  
-  
-  
+
+
 Orders of magniture:  
 ```  
 𓂧 0.cheiro=zero 𓂧 'empty-hand' 𓎫 mull/null ⇔ 𓂋/𓎛 1/∞  
@@ -132,9 +132,9 @@ Orders of magniture:
 𓁨	1.000.000  Hohei(t) Hauhet #HH (hoch,high,die Höhe)  C11 𓁨  Mil-IAN ♀  7th order 百​万​=Million 100.Myriaden 1000.Gods  
 ```  
 Myriade µ Mile-Horden => Sha Ш  山 shān Scheich   nomen Nummero # Un.ge.Ziffert 𓆣 1/re-ziphrok  
-  
+
 In the Egyptian language words could be in singular or plural or 'dual', a case which is lost to English but which is common in many Semitic and some European languages.  
-  
+
 These count signs also acted as word boundaries.  
 ```  
 Z1 𓏤 one 'whole word'  
@@ -142,10 +142,10 @@ Z2 𓏮 `-DA` dual 𓏭  𓏮   𓇌 ee~ii=>y as in english met vs meet
 Z3 𓏪 𓏤𓏤𓏤 𓏼 𓏨  `-dra` `-ter` `-ten` `-ws` `-us` `-waz`  
 ```  
 missing Unicode 𓏤𓏤𓏤 = 𓏤+𓏤+𓏤 or 𓏼 Y1V  𓏜  Z3A 𓏨  
-  
+
 The different writing styles of the plural might indicate different phonetic instances.  
-  
+
 The transmission of these numbers was amplified via [Phoenicians](https://www.academia.edu/16403755/Phoenician_origins_of_numerals) and arabs, although Indian scholars contributed greatly to the final version of our numerals.  
-  
+
 cent~cien ->千 1.000 qiān ~ 𓐍𓆼𓄿𓅱 kh*an -> giant -> (q)WAN 万 -> quandoƒ ->  
-  
+

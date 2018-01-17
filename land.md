@@ -4,5 +4,5 @@ There are four words for 'land':
 3. [[𓇾]] ter / terra  
 3. [[𓈉]] shan? desert = 𓂧𓈙𓂋𓏏𓈉 d.sh.r.t dash=red (land)  
 4. [[𓊖]] *court Kur, which is abundant in Sumeria is restricted to cities ⇔ [[𓈎]]  
-  
+
 related: 𓇿 𓈄 𓈅 𓊔 𓊕  

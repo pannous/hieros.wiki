@@ -1,5 +1,5 @@
 𓅓𓅱𓅭 Musen 🎜 Meisen  
-  
+
 𒄷 Mus/Hen = Bird  
 [𓅓](𓅓) letter M  (amBi-valent: B.r) mute 🔇 brut ≠ hoot  
 [𓅱](𓅱) letter [W](W):UN *mwn *huhn *hen quail chicken 🎜 moan maulen  
@@ -14,17 +14,17 @@ Meise = titmouse ⇔ MäuseBussard = buzzard 🐁𓅓 🎜
 Musizieren = SuMa 𓈙𓅓 MuSa music ⇔ Mythen  
 𒈪 mūšu = night ⇔ 𓅓𓐍 🎜 [bards](Ba) 𓅽 birds  
 [𓄿](𓄿) [Har](Har)[bingers](Ba) [𓅃](𓅃) [Messenger](Ba) Sänger 🎜  
-  
-  
+
+
 Living on the Tree of [Life](Life) / Tree of [Birth](Ba) :  
 The famous 木 Mùs Tree [𓄟](𓄟) 3 [𓅓](𓅓) 🎜  
 Magic 魔术 móshù!  
 Mystic Mythen  
 See [cosmos](cosmos)  
-  
+
 [𓇋](𓇋) Fie(ξ/δ/γ) 飛 fēi(gel) fly flee OPTER [𓇋](𓇋)PTHER  
 [𓅯](𓅯) flu gale gull vol(er)𓅫GVAL/GVER𓅪 𒃲 (s)wal𓅪very fowl viel foul? Vul𓅐 Vieh flieg⇔frog?  
-  
+
 ```  
 G Geier  
 -------  

@@ -7,13 +7,13 @@ commoner
 homme  
 hombre  
 gumna  
-  
+
 ```  
    patricians, mankind   𓊪   𓂝  𓏏  𓆇  𓀀  𓁐  𓏥  
 Partheier++  
 Pathrai 𓃭𓃮 Patrician Partei ⇔  
 Barath Persian  
-  
+
    (collective n.) men, mankind   𓆂  𓀀  𓁐  𓏥  
    (collective n.) man, men, mankind, Egyptians   𓆂  𓏏  𓏥  
 𓆂 could mean anything  
@@ -24,13 +24,13 @@ Barath Persian
 𓆂 Nior 𓈖Nil 𓈖𓂋𓆂𓂡 Nau 𓈖𓇋𓅱𓅦𓆂鸟 niǎo ⇔ andro  
 𓆂 Naiter 𓈖𓂋𓆂𓂡 native 𓈖𓏏𓂋𓏯𓅐 nature 𓊹 neutral (3rd case) 𓇶  
 𓆂 Mnisraim Menaith𓈖+𓂋𓀀  
-  
+
   fear, dread, disturbance 𓈖𓂋𓆂𓂡  
 ní @sumer  
 ἔnτrοma ⇔ trauma, tremble, terror𓆂, ϯϩⲟϯ, ⲑⲉⲣϣⲟ⳼ ⇔ 𓊹 andro,roma QED  
-  
+
 E-Gypsies:Sinti&Roma vs Römer  
-  
+
    mankind, Egyptians   𓂋  𓅓  𓍿  𓈓  
 Ramosser ++ <⇔> 𓂋 ~ Raman Ramund (pre?)Ramses? ⇔ Misraim  
 <!>  
@@ -59,18 +59,18 @@ RaTcT ⇔ RMC Ramesser 2* above!
 Rechts*  
 Racker  
 Regiment  
-  
-  
+
+
    (collective n.) man, men, mankind, Egyptians   𓀀  𓀀  𓀀  
 Ar.I.Er  
-  
-  
+
+
    totality of men, everyone   𓏏  𓍃  𓅓  𓅱  𓀀  𓏥  𓁐  
 timsah ~ caiman ⇔ human   𓆊 #MZH  
 toumon ⇔ toulemond  
 ```  
-  
-  
+
+
 ```  
 KHEM 𓆎 Km(t) timsah champsai 𓆊 #MZH  
 cham=heat 𒈪  charm:warm  
@@ -91,6 +91,6 @@ Mustafa Kemal
 camel?  
 ```  
 Ritter Riten ⇔ [Britten](Ba)  
-  
+
 Hopeless endevour. The only thing pretty certain is that these words have seemingly little to do with «Egyptian», but something with 𓂋𓅓𓍿 Ra[moses](moses) and Misraim 𓅓𓍿𓂋, 𓈖𓂋𓀀.  
-  
+

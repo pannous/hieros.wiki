@@ -9,11 +9,11 @@
 目芽  mùyá = eye  
 眸眼  móuyǎn = eye  
 眉méi = 𓂃 LOOK LIN  
-  
-  
+
+
 D5  [g]rey   𓁺  stare stair weye  
 D6  𓁻 weyn  𓁼  reyn   𓁿    feyn  𓂀 mystery   faire=do=mey  
 D7  𓁿 creye rain rayn rays  
-  
+
 𓌵 Mayr  
 𓌶 Ma(ur)  𓌷  

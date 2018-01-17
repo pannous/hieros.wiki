@@ -1,8 +1,8 @@
 [𓃀](𓃀) Ein Bein (1 foot 1 podOn 1 podUs) on/as/us=1 eins  
 [𓂾](𓂾)[𓃀](𓃀) Beide Beine (2 poDi/feet) di=2  
-  
+
 bi/du/tu [𓏏](𓏏)𓏏 as syllable for duality already was present in Egypt:  
-  
+
 1 𓌠𓏤 bone (har)poon𓌡 vs 𓌟𓏤 boin (binary) [𓃀](𓃀)[𓃀](𓃀) [𓄹](𓄹)[𓄻](𓄻)vs  
 2 𓌟 thun,toe ~ keras [𓈎](𓈎)𓋴𓌟 (horn)  
 2 𓈇 tawi   two-towns | two-lands dawlant(AR)=state! vs län.der[𓇾](𓇾)  
@@ -22,12 +22,12 @@ bi/du/tu [𓏏](𓏏)𓏏 as syllable for duality already was present in Egypt:
 2 Shatwom 𓈙𓍃 שְׁתַּיִם sTwomn 𐎘𐎐𐎎 𓍏?  
 2 Snwi 𓈙𓈖𓅱𓇋 - zwei 水 shuǐ šina@Akkat eth’nen@Arab  
 2 min 𓏠𓈖𓅱  𒋰 𒈫 MIN 门 門 mén vs many [𓏠](𓏠) smni cmwin twin ?  
-  
-  
+
+
 see [numbers](numbers), [cosmos](cosmos)  
-  
+
 nattura 𓈖𓇑𓇑𓏏[𓇳](𓇳)  (𐦌NE 𓇓shu  出chū 屮chè 子zi 𓇑𓇑tu) see [Nature](Nature)  
-  
+
 B|X1|[𓏏](𓏏)𓏏|B'D'T| [dual](dual) dough/teig D/Telle breδt breast/tit𓏏𓏏  
-  
+
 bone 𓌠𓏤 vs 𓌟𓏤 Nepthune?  

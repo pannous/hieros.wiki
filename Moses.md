@@ -3,7 +3,7 @@ Moses
 Ramses  
 ⇔  
 [Misraim](Human)  
-  
+
 𓇺  
 Iah  
 YHWH  
