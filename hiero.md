@@ -1,4 +1,4 @@
-Holy (hiero as in Hieroglyphs, [[hieros gamos]])
+Holy (hiero as in Hieroglyphs, [[hieros gamos]])  
 Old  γέρων, gero, ἱερόν, yearo [[𓇋]]𓄿𓅱𓏏𓀗, Hieros, Heros
 
 ```
