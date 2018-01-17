@@ -4,7 +4,7 @@ Ramses
 ⇔  
 [Misraim](Human)  
   
-𓇺   
-Iah   
+𓇺  
+Iah  
 YHWH  
-Achmoses
+Achmoses  

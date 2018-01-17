@@ -1,1 +1,1 @@
-(S)ankh see [𓋹](𓋹) [Life](Life) 
+(S)ankh see [𓋹](𓋹) [Life](Life)  

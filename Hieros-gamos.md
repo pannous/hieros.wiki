@@ -13,10 +13,10 @@ compare with
 [𓍯](𓍯)𓄿[𓈐](𓈐)  
 roady vs [dura](dura)  
 rachiyq / rachowq @HEB ++  
-ruku  rikhqa   rahuqo   distance, far   
+ruku  rikhqa   rahuqo   distance, far  
   
   
 [𓅐](𓅐) Mother Nutte(whore) HorNeith 𓇇[𓆤](𓆤) vs  
-[𓅓](𓅓) Mu 鸟 niǎo Wū 乌 Nin nun   
+[𓅓](𓅓) Mu 鸟 niǎo Wū 乌 Nin nun  
   
 Ohmega Ω with [𓋹](𓋹) Onkha  

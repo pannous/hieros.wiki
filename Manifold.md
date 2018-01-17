@@ -19,4 +19,4 @@ f|food|feet|Fuß,Ferse
 v|||  
 w|wade|Waten,wait|  
   
-Manifolds have many folds and some faults
+Manifolds have many folds and some faults  

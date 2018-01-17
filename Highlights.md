@@ -6,14 +6,14 @@ But other icons are highly recognizable as well:
   
 [𓅐](𓅐) Mutter Gaia / Mother Nature [𓅐](𓅐)  
 [𓇯](𓇯) Pithair sky [𓄿](𓄿)Air  
-[𓆤](𓆤) Horneith Bee   
+[𓆤](𓆤) Horneith Bee  
 [𓆣](𓆣) Käfer  
 [𓃟](𓃟) Sphain  
 [𓊖](𓊖) Court  
 [𓇳](𓇳) soRay  
 [𓂓](𓂓)𓂓 kerKar  
 [𓃀](𓃀) Bein/pod  
-[𓊛](𓊛) Shiphonit   
+[𓊛](𓊛) Shiphonit  
 [𓌵](𓌵)Mvoyer  
 [𓋬](𓋬)MatheMathei[𓆇](𓆇)  
 [𓄟](𓄟)Mes mnais Moses  
@@ -28,27 +28,27 @@ Listed are some of the highlights in the vocabulary but the whole dictionary sho
   
 ```  
   
-   insignia   𓄡  𓎡  𓂋  𓇋  𓇋  𓏏  𓐬  𓏪   
-scrit           
+   insignia   𓄡  𓎡  𓂋  𓇋  𓇋  𓏏  𓐬  𓏪  
+scrit  
   
-   panoply, insignia   𓄡  𓎡  𓂋  𓐬   𓏜    
-δkr Dekor decor → skr sacred scrit       
-   
-   panoply   𓈙  𓎡  𓂋  𓆭  𓏪   
-Schicker      
+   panoply, insignia   𓄡  𓎡  𓂋  𓐬   𓏜  
+δkr Dekor decor → skr sacred scrit  
   
-   chariot 𓅨𓂋𓂋𓇋𓇋𓏏𓌝      
+   panoply   𓈙  𓎡  𓂋  𓆭  𓏪  
+Schicker  
+  
+   chariot 𓅨𓂋𓂋𓇋𓇋𓏏𓌝  
 chwarriet  
   
-   seek   𓆓   𓂝  𓂋 𓆱  𓂻   
-search     
+   seek   𓆓   𓂝  𓂋 𓆱  𓂻  
+search  
   
-   seek, search for, be missing   𓎛  𓎛  𓏮  𓂻   
+   seek, search for, be missing   𓎛  𓎛  𓏮  𓂻  
 cHercHer ⇔ search  
   
-   houses   𓉔  𓂋  𓇋  𓇋  𓏏  𓉐  𓏥   
+   houses   𓉔  𓂋  𓇋  𓇋  𓏏  𓉐  𓏥  
 Häuthe𓏥    Häuser German declination, plural of hut  ([𓂋](𓂋) as à)  
   
-   (cause) silence   𓋴  𓎼  𓂋  𓀁   
-þegir@Rune = schweiger DE    
-```
+   (cause) silence   𓋴  𓎼  𓂋  𓀁  
+þegir@Rune = schweiger DE  
+```  

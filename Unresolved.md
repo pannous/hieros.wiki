@@ -7,15 +7,15 @@ Only recently is the theory of a Eurasian superfamily getting more traction, fin
   crooked 𓆞  𓄿  𓃀𓌳  
 clever, ~gewand, buBend  
   
-   quadruple   𓇋  𓆑   𓂧  𓂢  𓏥   
+   quadruple   𓇋  𓆑   𓂧  𓂢  𓏥  
 qVdt𓂢?  
-1) qV !? maybe already split from early PIE -> fftd 4-drieren ohne q!?   
+1) qV !? maybe already split from early PIE -> fftd 4-drieren ohne q!?  
 2) 𓂢 Endung? -don -tion -ate -ieren ok but normally different suffix  
-other PIE endings:   
-čtyřná.sobný   
-čtyřná.sobek   
+other PIE endings:  
+čtyřná.sobný  
+čtyřná.sobek  
 četvero.struk  
-vier.fach vier.mal   
+vier.fach vier.mal  
 cvaug.vunai  
 none of which seems that any similarity to the symbol 𓂢  
-```
+```  

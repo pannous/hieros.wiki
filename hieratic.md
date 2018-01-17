@@ -6,4 +6,4 @@ missing in
   
 [wiki](https://en.wikipedia.org/wiki/Hieratic)  
   
-https://en.wikipedia.org/wiki/Hieratic
+https://en.wikipedia.org/wiki/Hieratic  

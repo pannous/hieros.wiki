@@ -3,7 +3,7 @@
 2) voye = see  
 3) moye = make  
 4) moye = möge = like [𓏇](𓏇)mi  
-5) Meyer = 𓌵 observer='Aufseher' major …   
+5) Meyer = 𓌵 observer='Aufseher' major …  
 6) Meister = master 'Osir' 𓁺 stare stair star  
 7) may-I = Frage partikel 𓅓 «[ma](ma)?» 吗 ⇔ mama 妈 mā [𓅐](𓅐) 鸟 niǎo, ne? genau? gnost?  
 目芽  mùyá = eye  

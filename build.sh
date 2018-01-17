@@ -1,1 +1,1 @@
-jekyll build --destination ../_site/
+jekyll build --destination ../_site/  
