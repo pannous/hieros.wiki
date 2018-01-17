@@ -9,9 +9,9 @@ vs
    Koptos  (locality)   𓎼  𓃀  𓅂  𓏏  𓊖  𓏤  
    Earth   [[𓎤]]  𓃀  𓃀  𓈅  𓏥   Kurbaina vs Nirvana  
 ⇔  
-Acker acre *core [[𓎤]] *cearth 
-Kur [[𓊖]]  
-curse [[𓈎]]𓂋𓋴𓅱𓊭 grave [[𓐍]] 𓊹[[𓌨]]𓏏
+[[𓎤]] *core acre *cearth  
+[[𓊖]] Kur Acker acre [[𓐍]] [[𓊎]]
+[[𓈎]]𓂋𓋴𓅱𓊭 curse : grave [[𓌨]]𓊹𓏏
 
    hack up (earth)   𓐍  𓃀  𓋴  [[𓍅]]  
    hack up (earth)   𓐍  𓃀  𓊃  [[𓌻]]   𓂡  
