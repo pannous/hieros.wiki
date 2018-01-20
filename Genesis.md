@@ -1,4 +1,4 @@
-[𓅬](𓅬)[𓅭](𓅭)[𓅐](𓅐)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)𓄠𓋤[𓄿](𓄿)[Moses](Moses)  
+[𓅬](𓅬)[𓅭](𓅭)[𓅐](𓅐)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)[Moses](Moses)[𓄿](𓄿)
 
 The [[Genesis]] of the Egyptian (and [PIE](PIE)) family is deeply rooted in a bird cult.
 
