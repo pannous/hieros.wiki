@@ -15,3 +15,5 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
   child, young man   𓎛  𓉻   𓂝  𓄿  𓀔  𓀀  𓏥  
   child, young man   𓎛  𓃹  𓈖  𓇬  𓀔  
 ```  
+
+[[Genesis]]
