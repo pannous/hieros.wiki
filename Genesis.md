@@ -1,4 +1,6 @@
-[𓅬](𓅬)[𓅭](𓅭)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)𓄠𓋤[Moses](Moses)  
+[𓅬](𓅬)[𓅭](𓅭)[𓅐](𓅐)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)𓄠𓋤[𓄿](𓄿)[Moses](Moses)  
+
+The [[Genesis]] of the Egyptian (and [PIE](PIE)) family is deeply rooted in a bird cult.
 
 𓅭 GEN/SIS : Gän/son   
 Son 𓅭[𓇳](𓇳) 𓅬 sin@Persian χήν γynhth 𓋴𓅱𓎛𓏏[𓆇](𓆇)  
