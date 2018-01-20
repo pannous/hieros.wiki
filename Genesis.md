@@ -1,6 +1,6 @@
 [𓅬](𓅬)[𓅭](𓅭)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)𓄠𓋤[Moses](Moses)  
 
-𓅭 GEN/SIS : Gän/son 
+𓅭 GEN/SIS : Gän/son   
 Son 𓅭[𓇳](𓇳) 𓅬 sin@Persian χήν γynhth 𓋴𓅱𓎛𓏏[𓆇](𓆇)  
 Duck 𓅭𓏏  daughter
 [Mother](Musen) Nature 𓈖𓏏𓂋𓏯[𓅐](𓅐)  
