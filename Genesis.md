@@ -47,7 +47,3 @@ see [𓌢](𓌢) twin,kin,gyn,generations
 𓈙 SHN 𓅸𓅭 nestor = island gynos [gnost](gnost)  
 Gneiss [𓈙](𓈙) gnost 𓈙𓈙𓉐 nest / know  
 [𓆂](𓆂) niǎo 鸟 𓈖𓇋𓅱𓅦  ⇔ nephew?  
-
-
-battbatta batt pato = duck  
-dik=cock dick dakkeyye=duck !
