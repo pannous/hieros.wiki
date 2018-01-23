@@ -1,7 +1,37 @@
 Egypt = [[Hut]]-[[Ka]]-[[Ptah]] 
 
 House of the Soul of Ptah or 
-House of the Copta, predecessors of [Copts](https://en.wikipedia.org/wiki/Copt)
+House of the Copta, predecessors of [Copts](https://en.wikipedia.org/wiki/Copt) ⲁⲫⲱⲧ ↔ ⲉⲫⲱⲧ
+
+   jackal   𓋴  𓍋  𓃀  𓃤 
+gyb ⇔ Egypt
+
 
 E as abbrevation for Hut(House) compare  
 [É](https://en.wikipedia.org/wiki/%C3%89_(temple)) (Cuneiform: 𒂍) the Sumerian word or symbol for house
+
+Other names:
+Mizraim see [[human]] and holy [[Mus]]/Mistel tree 𓇗 
+  crown of Upper Egypt   𓏇  𓇋  𓊃  𓏏  𓏯  𓆗 
+  crown of Upper Egypt   𓏇  𓊃  𓅱  𓏏  𓋒 
+  Mizwt ⇔ Mesut : son/heir  
+ ⇔ Ra[[Moses]] 
+
+   (locality) Egypt   𓇾  𓌻  𓂋  𓇋  𓈙  𓊖 
+   (locality) Egypt   𓇾  𓌻  𓇇  𓊖 
+   (locality) Egypt   𓇿  𓌻  𓂋  𓏮  𓇜  𓊖 
+Tamerika
+holy Tamerisk tree
+
+   (locality) the Black Land, Egypt   𓆎  𓏏  𓊖  𓏏 
+   (locality) the Black Land, Egypt   𓆎  𓅓  𓏏  𓊖 
+Khmet or Cometheor [[𓆎]]
+
+  Therapies
+  Serapis (Σέραπις, Attic/Ionian Greek) 
+  Sarapis (Σάραπις, Doric Greek) is a Graeco-Egyptian god.
+
+"Founding Father"  
+[[𓋉]] Menes 𓋊 => k'Amon amen Moon Monthu ... Narmer~Norman?   
+Children of [Men](human)?
+𓈾 Mensartio 
