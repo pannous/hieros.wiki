@@ -28,7 +28,7 @@ Q|[𓏘](𓏘)|Quarꜩ| 𓈎𓏇𓇋𓇋 Gummi 𓌽[𓂋](𓂋)Gersten Korn [�
 R|[𓂋](𓂋)|eaR|ohR àr arse ϱρрrot=Mund@Rus  [𓏲](𓏲)round roài® 𓂌𓂍rayns  الفم  
 R|𓍢[𓏲](𓏲)ϱ| 𓍯𓍢𓏲 | rhound~100  
 S|[𓋴](𓋴)|[𓏏](𓏏)[𓆓](𓆓)|S'S C'S ß Γ ʃ δ 𓏏! Ⲋ𓆓 Shad[𓈙](𓈙)Sea
-T|[𓏏](𓏏)|Teig|Dough 𓏏𓏏TiT tick𓏴tag𓏵Tag! [𓏏](𓏏)th~s! [𓄜|𓄛](𓄜|𓄛)  
+T|[𓏏](𓏏)|Teig|Dough 𓏏𓏏TiT tick𓏴tag𓏵Tag! [𓏏](𓏏)th~s! [𓄜](𓄜)[𓄛](𓄛)  
 U|[𓅱](𓅱)|[𓍢](𓍢)𓏲|HUhndert=100 [𓏌](𓏌)Ων ωuν 𓏲𓍢وقف𐀸 wound  
 V|[𓇋](𓇋)|viehder[𓇋𓇋](𓇋𓇋)vaw|vyλ [𓅡](𓅡)phauw ννν:fun  𓄲  𓇋𓇋 va[𓇋](𓇋)  
 W|[𓅳](𓅳)|uu[𓏲](𓏲)𓍢|ων waw 𓍢rwound 𐀸 𓎛wHr! wΩm! -mos µhwn[𓅱](𓅱) [𓅓](𓅓)µwū乌 𓍢𓏲ϱr  
