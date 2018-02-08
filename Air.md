@@ -14,9 +14,11 @@ Written as [𓄿](𓄿)[Aar](Aar)/Air
 𓊃 𓎛 𓊃 𓎛 𓅥 screech : Häher <> heron
 𓇥 𓂋 𓏏 𓅃 Hort Horkrit Hawk 
 
-Kite 𓇥 𓂋 𓇋 𓇋 𓏏 
-Kite 𓆓 𓂋 𓏏  
-Kite 𓂧 𓂋 𓏏
+
+Kite 𓂧 𓂋 𓏏  *xhrt
+Kite 𓆓 𓂋 𓏏   *shrt
+Kite 𓇥 𓂋 𓇋 𓇋 𓏏  *ohroit / kroit *koit *khorit  
+
 
 [[𓅭]] [[𓅨]]
 
