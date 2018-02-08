@@ -10,14 +10,14 @@ Written as [𓄿](𓄿)[Aar](Aar)/Air
 
 𓇋 𓃀 𓏏 𓌦 bird-trap <> trappen
 
-𓋴𓅯𓄿𓏲𓅭𓏥 make fly <> swan
-𓊃 𓎛 𓊃 𓎛 𓅥 screech : Häher <> heron
-𓇥 𓂋 𓏏 𓅃 Hort Horkrit Hawk 
+𓋴𓅯𓄿𓏲𓅭𓏥 make fly <> swan  
+𓊃 𓎛 𓊃 𓎛 𓅥 screech : Häher <> heron  
+𓇥 𓂋 𓏏 𓅃 Hort Horkrit Hawk  
 
 
-Kite 𓂧 𓂋 𓏏  *xhrt
-Kite 𓆓 𓂋 𓏏   *shrt
-Kite 𓇥 𓂋 𓇋 𓇋 𓏏  *ohroit / kroit *koit *khorit  
+Kite 𓂧 𓂋 𓏏  *xhrt  
+Kite 𓆓 𓂋 𓏏   *shrt  
+Kite 𓇥 𓂋 𓇋 𓇋 𓏏  *ohroit *khorit  
 
 
 [[𓅭]] [[𓅨]]
