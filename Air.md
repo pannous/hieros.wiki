@@ -24,3 +24,6 @@ Kite 𓇥 𓂋 𓇋 𓇋 𓏏  *ohroit *khorit
 
 𓅣;;benhurun heron !!! ← benu-runner |;Bennu bird | Its name is related to the Egyptian verb wbn, meaning "to rise in brilliance" or "to shine". | ⇔ Bhuto ? | Bhut.ur
 𓅣;;heron;⇔ HEROS ! URU⇔UHU ⇔ ben.hur | Ardea bennuides is a large extinct heron
+
+𓅠 𓅓 𓎛 𓋴 𓀭;;hawk; <> faint:find/weak
+𓅠 𓅓 𓏲 𓅯 𓏥;;(pl.) black ibis <> paint
