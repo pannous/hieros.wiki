@@ -1,10 +1,10 @@
-[𓅬](𓅬)[𓅭](𓅭)[𓅐](𓅐)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)[Moses](Moses)[𓄿](𓄿)
+[𓅬](𓅬)[𓅭](𓅭)[𓅐](𓅐)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)[Moses](Moses)[𓄿](𓄿)  
 
-The [[Genesis]] of the Egyptian (and [PIE](PIE)) family is deeply rooted in a bird cult.
+The [Genesis](Genesis) of the Egyptian (and [PIE](PIE)) family is deeply rooted in a bird cult.  
 
-𓅭 GEN/SIS : Gän/son   
+𓅭 GEN/SIS : Gän/son  
 Son 𓅭[𓇳](𓇳) 𓅬 sin@Persian χήν γynhth 𓋴𓅱𓎛𓏏[𓆇](𓆇)  
-Duck 𓅭𓏏  daughter
+Duck 𓅭𓏏  daughter  
 [Mother](Musen) Nature 𓈖𓏏𓂋𓏯[𓅐](𓅐)  
 [Sky](𓇯) Father [𓊪](𓊪)[𓏏](𓏏)[𓎛](𓎛)𓀭  is written [𓄿](𓄿) Air Häher Herr Er 𓊪𓅮𓄿𓏏𓏮𓏗  
 𓅬 Cyneth 𓌢𓈖𓏏𓁐 vs  Co-naith [𓄟](𓄟)𓄠𓋤 Kinders kin 𓎂~[𓊃](𓊃)~𓎃~𓋩~[𓋹](𓋹) synkh  
