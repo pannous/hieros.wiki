@@ -68,7 +68,7 @@ D|[𓏏](𓏏)|Delle 𓏏𓏏dad=tit|
 E|[𓇋](𓇋)|fEather|
 F|[𓇋](𓇋)|Fieder|
 G|[𓎼](𓎼)|Ɠiebel|
-H|[𓉔](𓉔)|HOuse Hair[𓎛](𓎛)
+H|[𓉔](𓉔)|House Heim Hair[𓎛](𓎛)
 I|[𓇋](𓇋)|fIeder 𓏭|
 J|[𓆳](𓆳)|Jahr [𓆓](𓆓)dj
 K|[𓎡](𓎡)|Kelle/cup| 
