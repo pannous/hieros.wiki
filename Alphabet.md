@@ -3,7 +3,8 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes)  
  of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.  
 
-
+|letter|glyph|cognate| 
+|-----|----|-------| 
 a|[𓄿](𓄿)|Aar [air](Air)|
 A|[𓂝](𓂝)|Arm|
 b|[𓃀](𓃀)|Bein| 
