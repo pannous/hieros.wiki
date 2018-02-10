@@ -57,6 +57,37 @@ Barbarion or not, the Egyptian letter 'b' [𓃀](𓃀) looks almost like a flipp
 
 Every single letter in this “[Alphabet](Alphabet)” of Egyptian hieroglyphs left a tremendous linguistic footprint on most surrounding and quite distant extinct and extant languages!  
 
+|letter|glyph|cognate| 
+|-----|----|-------| 
+A|[𓄿](𓄿)|[Aar](https://dict.leo.org/englisch-deutsch/aar) [air](Air)|
+a|[𓂝](𓂝)|Arm|
+b|[𓃀](𓃀)|Bein| 
+c|[𓍿](𓍿)|Ceh|
+D|[𓏏](𓏏)|Delle 𓏏𓏏dad=tit|
+δr|[𓂧](𓂧)|Daum/dast/χειρo| 
+E|[𓇋](𓇋)|fEather|
+F|[𓇋](𓇋)|Fieder|
+G|[𓎼](𓎼)|Ɠiebel|
+H|[𓉔](𓉔)|HOuse Hair[𓎛](𓎛)
+I|[𓇋](𓇋)|fIeder 𓏭|
+J|[𓆳](𓆳)|Jahr [𓆓](𓆓)dj
+K|[𓎡](𓎡)|Kelle| 
+Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court
+L|[𓏯](𓏯)[𓃭](𓃭)Leo|
+M|[𓅓](𓅓)|[Musen](Musen)[𓏠](𓏠)men  
+N|[𓈖](𓈖)|Nil
+O|[𓍯](𓍯)|rhO
+Po|[𓊪](𓊪)|pool
+Q|[𓏘](𓏘)|kurgan
+R|[𓂋](𓂋)|ro[n]t
+S|[𓋴](𓋴)|Sit𓊨
+T|[𓏏](𓏏)|Tell/𓏏𓏏tit
+U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Huhn/Woun
+V|[𓆑](𓆑)|Viper Phython
+W|[𓅳](𓅳)|uu
+Y|[𓏭](𓏭)|𓇌ee
+Z|[𓊃](𓊃)|Zusam/zone/syn-
+
 But other icons are highly recognizable as well:  
 [𓃟](𓃟) Shu.wn [𓆄](𓆄)[𓅱](𓅱) swine  
 [𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer beetle  
