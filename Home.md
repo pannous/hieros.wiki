@@ -38,7 +38,7 @@ Remember the persian words for mother and father?
 Here are the Egyptian variants:  
 
 [𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) Muta Gaia (𓅓=M 𓅱=u 𓏏=t)  
-[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)  Mother Nature (𓈖=N 𓏏=T 𓂋=R)  
+[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)  Mother Nature (𓈖=N 𓏏=T 𓂋=R)  𓊹
 [𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 Petair Sky Father [𓇋](𓇋)𓏏𓆑𓀀 *feathav  (𓊪=P 𓏏=T 𓇯=Air)
 
 Using the egyptian [[alphabet]]  
