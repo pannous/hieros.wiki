@@ -76,8 +76,8 @@ Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court
 L|[𓏯](𓏯)|[𓃭](𓃭)Leo
 M|[𓅓](𓅓)|[Musen](Musen)[𓏠](𓏠)men  
 N|[𓈖](𓈖)|Nil
-O|[𓍯](𓍯)|rhO
-Po|[𓊪](𓊪)|pool
+O|[𓍯](𓍯)|rhO rogue
+Po|[𓊪](𓊪)|pool 
 Q|[𓏘](𓏘)|kurgan
 R|[𓂋](𓂋)|ro[n]t
 S|[𓋴](𓋴)|Sit𓊨
