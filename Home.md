@@ -70,7 +70,8 @@ F|[𓇋](𓇋)|Fieder|
 G|[𓎼](𓎼)|Ɠiebel|
 h|[𓉔](𓉔)|House Heim Hof
 I|[𓇋](𓇋)|fIeder 𓏭|
-J|[𓆳](𓆳)|Jahr [𓆓](𓆓)dj
+J|[𓆳](𓆳)|Jahr 
+Dj|[𓆓](𓆓)|djungle Schlange
 K|[𓎡](𓎡)|Kelle/cup| 
 Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court
 L|[𓏯](𓏯)|[𓃭](𓃭)Leo
