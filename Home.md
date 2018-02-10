@@ -39,6 +39,7 @@ Here are the Egyptian variants:
 
 [𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) Muta Gaia / Mother Nature [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)  
 [𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 Pethair Sky Father [𓇋](𓇋)𓏏𓆑𓀀 *feathav  
+Using the egyptian [[alphabet]]  
 𓅓=M 𓅱=u 𓏏=t Muta Gaia𓅐  
 𓊪=P 𓏏=D 𓇯=Air  Peter  
 𓈖=N 𓏏=T 𓂋=R Nature  
