@@ -6,7 +6,7 @@ To linguists in the 19th centuries it came as a revelation when they discovered 
 𐎱𐎡𐎫𐎠			PiTa	father  
 𐎲𐎼𐎠𐎫𐎠		BraTa	brother  
 *𐎯𐎧𐎬𐎠		Duxtar	daughter  
-𐎱𐎢𐏂			Pučun   puer/son
+𐎱𐎢𐏂			Pučun   puer/son  
 ( 𐎶 = M, 𐎠 = A, 𐎫 = T, 𐎠 = A,   𐎲 = B … e.t.c. )  
 
 Even now, 2500 years after Persians hammered those words into stone, the Iranian(Farsi) words are almost identical, surviving an Arabian conquest and millenia of separation, but reinforced by international relationships and intermarriages:  
