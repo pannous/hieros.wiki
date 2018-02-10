@@ -2,12 +2,11 @@
 
 To linguists in the 19th centuries it came as a revelation when they discovered that the old Persian and Sanscrit words for family members were virtually identical to [European](PIE) variants:  
 
-𐎶𐎠𐎫𐎠			MaTa 	mother  
-𐎱𐎡𐎫𐎠			PiTa	father  
-𐎲𐎼𐎠𐎫𐎠		BraTa	brother  
+𐎶𐎠𐎫𐎠			MaTa 	mother  ( 𐎶=M 𐎠=A 𐎫=T 𐎠=A )
+𐎱𐎡𐎫𐎠			PiTa	father  ( 𐎱=P 𐎡=I 𐎫=T 𐎠=A )
+𐎲𐎼𐎠𐎫𐎠		BraTa	brother  ( 𐎲=B 𐎼=R 𐎠=A 𐎫=T 𐎠=A )
 *𐎯𐎧𐎬𐎠		Duxtar	daughter  
 𐎱𐎢𐏂			Pučun   puer/son  
-( 𐎶 = M, 𐎠 = A, 𐎫 = T, 𐎠 = A,   𐎲 = B … e.t.c. )  
 
 Even now, 2500 years after Persians hammered those words into stone, the Iranian(Farsi) words are almost identical, surviving an Arabian conquest and millenia of separation, but reinforced by international relationships and intermarriages:  
 پدر 	pedar 	father(formal)  
@@ -19,19 +18,21 @@ Even now, 2500 years after Persians hammered those words into stone, the Iranian
 
 This (re)discovery lead to well established theories of [proto-indoeuropean](PIE) expansions. Here we investigate the relationship between these [pioneers](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) and the Pharaonic Egyptian language and culture.  
 
-The roots of the Persian language came via the region of Elam with its capital Susa on the eastern border of Sumeria. Strikingly the cultural artefacts of Egypt and Susa were nearly identical:  
-
-![susa-egypt.png](susa-egypt.png)  
-Near identical building plans of the early temples and very similar early Egyptian and Sumerian [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common anchestry of both higher civilizations.  
-Some context of this urbanization can be explored in the paper the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution).  
-Only recently has the [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin at 4000BC. As it contains more gold and artefacts from Uruk(!) than the whole rest of Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Especially as it connects our [European roots](PIE) with the two great civilizations of Mesopotamia and Egypt. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. Central to this revolution were a bag of inventions, including *metallurgy*, proto-*writing*, *«kingship»* and the *sail* boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) -3800BC.  
-
 ![https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)  
 In 5000BC the danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture) pioneered advanced copper technology, in 4200BC the [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artefacts than all other sites of that time combined. By that standard the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) reached Egypt quite late, though one of its watermark: industrial brewing and cast copper can be found as early as 3700BC.  
 
 Varna King, Romania ~4000BC  
 ![https://user-images.githubusercontent.com/516118/34747926-924bb1ba-f59a-11e7-90ab-0b95a206ff58.png](https://user-images.githubusercontent.com/516118/34747926-924bb1ba-f59a-11e7-90ab-0b95a206ff58.png)  
 
+Only recently has the caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin at 4000BC. As it contains more gold and artefacts from Sumer(!) than the whole rest of Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Especially as it connects our [European roots](PIE) with the two great civilizations of Mesopotamia and Egypt. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. Central to this revolution were a bag of inventions, including *metallurgy*, brewing, proto-*writing*, *«kingship»* and the *sail* boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) -3800BC. The horse/donkey/bull *cart* appeared about the same time.
+
+
+
+The roots of the Persian language came via the region of Elam with its capital Susa on the eastern border of Sumeria. Strikingly the cultural artefacts of Egypt and Susa were nearly identical:  
+
+![susa-egypt.png](susa-egypt.png)  
+Near identical building plans of the early temples and very similar early Egyptian and Sumerian [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common anchestry of both higher civilizations.  
+Some context of this urbanization can be explored in the paper the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution).  
 Here we investigate how deeply the roots go and how the [system](PIE), its [cosmology](cosmos) and language are intertwined with our own:  
 
 Remember the persian words for mother and father?  
