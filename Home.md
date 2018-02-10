@@ -67,7 +67,7 @@ D|[𓏏](𓏏)|Delle 𓏏𓏏dad=tit|
 δr|[𓂧](𓂧)|Daum/dast/χειρo| 
 E|[𓇋](𓇋)|fEather|
 F|[𓇋](𓇋)|Fieder|
-G|[𓎼](𓎼)|Ɠiebel|
+G|[𓎼](𓎼)|Ɠiebel [𓐍](𓐍)|
 h|[𓉔](𓉔)|House Heim Hof
 I|[𓇋](𓇋)|fIeder 𓏭|
 J|[𓆳](𓆳)|Jahr 
