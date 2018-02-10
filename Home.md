@@ -2,9 +2,9 @@
 
 To linguists in the 19th centuries it came as a revelation when they discovered that the old Persian and Sanscrit words for family members were virtually identical to [European](PIE) variants:  
 
-𐎶𐎠𐎫𐎠			MaTa 	mother  ( 𐎶=M 𐎠=A 𐎫=T 𐎠=A )
-𐎱𐎡𐎫𐎠			PiTa	father  ( 𐎱=P 𐎡=I 𐎫=T 𐎠=A )
-𐎲𐎼𐎠𐎫𐎠		BraTa	brother  ( 𐎲=B 𐎼=R 𐎠=A 𐎫=T 𐎠=A )
+𐎶𐎠𐎫𐎠			MaTa 	mother  ( 𐎶=M 𐎠=A 𐎫=T 𐎠=A )  
+𐎱𐎡𐎫𐎠			PiTa	father  ( 𐎱=P 𐎡=I 𐎫=T 𐎠=A )  
+𐎲𐎼𐎠𐎫𐎠		BraTa	brother  ( 𐎲=B 𐎼=R 𐎠=A 𐎫=T 𐎠=A )  
 *𐎯𐎧𐎬𐎠		Duxtar	daughter  
 𐎱𐎢𐏂			Pučun   puer/son  
 
