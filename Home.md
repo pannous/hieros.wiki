@@ -59,8 +59,8 @@ Every single letter in this “[Alphabet](Alphabet)” of Egyptian hieroglyphs l
 
 |letter|glyph|cognate| 
 |-----|----|-------| 
-A|[𓄿](𓄿)|[Aar](https://dict.leo.org/englisch-deutsch/aar) [air](Air)|
-a|[𓂝](𓂝)|Arm|
+a|[𓄿](𓄿)|[Aar](https://dict.leo.org/englisch-deutsch/aar) [air](Air)|
+A|[𓂝](𓂝)|Arm|
 b|[𓃀](𓃀)|Bein| 
 c|[𓍿](𓍿)|Ceh|
 D|[𓏏](𓏏)|Delle 𓏏𓏏dad=tit|
@@ -71,7 +71,7 @@ G|[𓎼](𓎼)|Ɠiebel|
 H|[𓉔](𓉔)|HOuse Hair[𓎛](𓎛)
 I|[𓇋](𓇋)|fIeder 𓏭|
 J|[𓆳](𓆳)|Jahr [𓆓](𓆓)dj
-K|[𓎡](𓎡)|Kelle| 
+K|[𓎡](𓎡)|Kelle/cup| 
 Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court
 L|[𓏯](𓏯)[𓃭](𓃭)Leo|
 M|[𓅓](𓅓)|[Musen](Musen)[𓏠](𓏠)men  
