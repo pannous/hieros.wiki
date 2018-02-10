@@ -85,7 +85,7 @@ T|[𓏏](𓏏)|Tell/𓏏𓏏tit
 U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Huhn/Woun
 V|[𓆑](𓆑)|Viper Phython
 W|[𓅳](𓅳)|uu
-Hr|[𓎛](𓎛)|Hair flaX Docht
+X~Hr|[𓎛](𓎛)|Hair flaX Docht
 Y|[𓏭](𓏭)|𓇌ee
 Z|[𓊃](𓊃)|Zusam/zone/syn-
 
