@@ -80,7 +80,7 @@ N|[𓈖](𓈖)|Nil
 O|[𓍯](𓍯)|rhO rogue
 Po|[𓊪](𓊪)|pool 
 Q|[𓏘](𓏘)|kurgan
-R|[𓂋](𓂋)|ro[n]t
+R|[𓂋](𓂋)|round rot
 S|[𓋴](𓋴)|Sit𓊨
 T|[𓏏](𓏏)|Tell/𓏏𓏏tit
 U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Huhn/Woun
