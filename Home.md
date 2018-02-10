@@ -4,7 +4,7 @@ To linguists in the 19th centuries it came as a revelation when they discovered 
 
 𐎶𐎠𐎫𐎠			MaTa 	mother  
 𐎱𐎡𐎫𐎠			PiTa	father  
-𐎲𐎼𐎠𐎫𐎠		BraTa	brother 
+𐎲𐎼𐎠𐎫𐎠		BraTa	brother  
 *𐎯𐎧𐎬𐎠		Duxtar	daughter
 𐎱𐎢𐏂			Pučun   puer/son
 ( 𐎶 = M, 𐎠 = A, 𐎫 = T, 𐎠 = A,   𐎲 = B … e.t.c. )  
