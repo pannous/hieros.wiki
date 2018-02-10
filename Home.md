@@ -62,7 +62,7 @@ Every single letter in this “[Alphabet](Alphabet)” of Egyptian hieroglyphs l
 a|[𓄿](𓄿)|[Aar](https://dict.leo.org/englisch-deutsch/aar) [air](Air)|
 A|[𓂝](𓂝)|Arm|
 b|[𓃀](𓃀)|Bein| 
-c|[𓍿](𓍿)|Ceh|
+c|[𓍿](𓍿)|Ceh (toe)|
 D|[𓏏](𓏏)|Delle 𓏏𓏏dad=tit|
 δr|[𓂧](𓂧)|Daum/dast/χειρo| 
 E|[𓇋](𓇋)|fEather|
