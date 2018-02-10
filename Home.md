@@ -71,7 +71,7 @@ G|[𓎼](𓎼)|Ɠiebel [𓐍](𓐍)|
 h|[𓉔](𓉔)|House Heim Hof
 I|[𓇋](𓇋)|fIeder 𓏭|
 J|[𓆳](𓆳)|Jahr 
-Dj|[𓆓](𓆓)|djungle Schlange
+Dj|[𓆓](𓆓)|djungle Schlangel
 K|[𓎡](𓎡)|Kelle/cup| 
 Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court
 L|[𓏯](𓏯)|[𓃭](𓃭)Leo
