@@ -73,7 +73,7 @@ I|[𓇋](𓇋)|fIeder 𓏭|
 J|[𓆳](𓆳)|Jahr [𓆓](𓆓)dj
 K|[𓎡](𓎡)|Kelle/cup| 
 Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court
-L|[𓏯](𓏯)[𓃭](𓃭)Leo|
+L|[𓏯](𓏯)|[𓃭](𓃭)Leo
 M|[𓅓](𓅓)|[Musen](Musen)[𓏠](𓏠)men  
 N|[𓈖](𓈖)|Nil
 O|[𓍯](𓍯)|rhO
