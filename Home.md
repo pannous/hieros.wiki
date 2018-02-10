@@ -82,7 +82,7 @@ Po|[𓊪](𓊪)|pool
 Q|[𓏘](𓏘)|kurgan
 R|[𓂋](𓂋)|round rot
 S|[𓋴](𓋴)|Sit𓊨
-T|[𓏏](𓏏)|Tell/𓏏𓏏tit
+T|[𓏏](𓏏)|Tell 𓏏𓏏tit
 U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Huhn/Woun
 V|[𓆑](𓆑)|Viper Phython
 W|[𓅳](𓅳)|uu
