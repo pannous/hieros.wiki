@@ -37,7 +37,7 @@ Here we investigate how deeply the roots go and how the [system](PIE), its [cosm
 Remember the persian words for mother and father?  
 Here are the Egyptian variants:  
 
-[𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) Muta Gaia / Mother Nature [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)  
+[𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) 𓅓=M 𓅱=u ta=𓏏 𓅐Gaia / Mother Nature [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)  
 [𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 Pethair Sky Father [𓇋](𓇋)𓏏𓆑𓀀 *feathav  
 
 The Egyptian Hieroglyphic writing system  started as a syllabary[➾](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs&sounds plus «determinants» (like [𓈉](𓈉) for land).  
@@ -55,7 +55,7 @@ But other icons are highly recognizable as well:
 [𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer beetle  
 [𓆤](𓆤) Horned Beetles [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
 [𓄜](𓄛) Tier deer  
-[𓌹](𓌹) Amur admire marry ♡
+[𓌹](𓌹) Amur admire marry ♡  
 [𓂓](𓂓)𓂓 kwerKar work  
 [𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay!  
 [𓊖](𓊖) Court (city quarters)  
