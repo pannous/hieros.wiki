@@ -68,7 +68,7 @@ D|[𓏏](𓏏)|Delle 𓏏𓏏dad=tit|
 E|[𓇋](𓇋)|fEather|
 F|[𓇋](𓇋)|Fieder|
 G|[𓎼](𓎼)|Ɠiebel|
-H|[𓉔](𓉔)|House Heim Hair[𓎛](𓎛)
+h|[𓉔](𓉔)|House Heim Hof
 I|[𓇋](𓇋)|fIeder 𓏭|
 J|[𓆳](𓆳)|Jahr [𓆓](𓆓)dj
 K|[𓎡](𓎡)|Kelle/cup| 
@@ -85,6 +85,7 @@ T|[𓏏](𓏏)|Tell/𓏏𓏏tit
 U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Huhn/Woun
 V|[𓆑](𓆑)|Viper Phython
 W|[𓅳](𓅳)|uu
+Hr|[𓎛](𓎛)|Hair flaX Docht
 Y|[𓏭](𓏭)|𓇌ee
 Z|[𓊃](𓊃)|Zusam/zone/syn-
 
