@@ -3,40 +3,6 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes)  
  of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.  
 
-|letter|glyph|cognate| 
-|-----|----|-------| 
-a|[𓄿](𓄿)|Aar [air](Air)|
-A|[𓂝](𓂝)|Arm|
-b|[𓃀](𓃀)|Bein| 
-c|[𓍿](𓍿)|tCeh|
-D|[𓏏](𓏏)|Delle/Tell|
-δr|[𓂧](𓂧)|Daum/dast/χειρo| 
-E|[𓇋](𓇋)|fEather|
-F|[𓇋](𓇋)|Fieder|
-G|[𓎼](𓎼)|Ɠiebel|
-H|[𓉔](𓉔)|HOuse Hair[𓎛](𓎛)
-I|[𓇋](𓇋)|fIeder 𓏭|
-J|[𓆳](𓆳)|Jahr [𓆓](𓆓)dj
-K|[𓎡](𓎡)|Kelle| [𓆼](𓆼) kiloila 
-Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)kurt
-L|[𓏯](𓏯)[𓃭](𓃭)Leo|
-M|[𓅓](𓅓)|[Musen](Musen)[𓏠](𓏠)men  
-N|[𓈖](𓈖)|Nil
-O|[𓍯](𓍯)|rhO
-Po|[𓊪](𓊪)|pool
-Q|[𓏘](𓏘)|qurgan
-R|[𓂋](𓂋)|ro[n]t
-S|[𓋴](𓋴)|S
-T|[𓏏](𓏏)|Tell
-U|[𓅱](𓅱)[𓍢](𓍢)𓏲|huhn/woun
-V|[𓆑](𓆑)|viper phython
-W|[𓅳](𓅳)|
-Y|[𓏭](𓏭)|
-Z|[𓊃](𓊃)|
-
-
-
-
 |  [letter](abc.txt)  |gard|  [sign](Gardinger-signs) | comment |  
 |-----|--|--|-------|  
 a|[𓄿](𓄿)|Aar Adler|al`[air](Air) al'pha[𓃾](𓃾)  
