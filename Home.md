@@ -96,6 +96,7 @@ But other icons are highly recognizable as well:
 [𓆤](𓆤) Horned Beetles [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
 [𓄜](𓄛) Tier deer  
 [𓌹](𓌹) Amur admire marry ♡  
+[𓋺](𓋺)𓏏𓏤 shade
 [𓂓](𓂓)𓂓 kwerKar work  
 [𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay!  
 [𓊖](𓊖) Court (city quarters)  
