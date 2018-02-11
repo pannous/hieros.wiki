@@ -97,6 +97,7 @@ But other icons are highly recognizable as well:
 [𓄜](𓄛) Tier deer  
 [𓌹](𓌹) Amur admire marry ♡  
 [𓋺](𓋺)𓏏𓏤 shade
+[𓈙](𓈙) sea chad 水 shuǐ
 [𓂓](𓂓)𓂓 kwerKar work  
 [𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay!  
 [𓊖](𓊖) Court (city quarters)  
