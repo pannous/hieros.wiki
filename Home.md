@@ -69,7 +69,7 @@ c|[𓍿](𓍿)|ⵛeh (toe)|
 D|[𓏏](𓏏)|Delle 𓏏𓏏dad=tit|  
 δ|[𓂧](𓂧)|Daum/dast/χειρo|  
 E|[𓇋](𓇋)|fEather|  
-F|[𓇋](𓇋)|Fieder|  
+F|[𓇋](𓇋)|Fieder 𓆑Viper|  
 G|[𓎼](𓎼)|Ɠiebel [𓐍](𓐍)|  
 h|[𓉔](𓉔)|House Heim Hof  
 I|[𓇋](𓇋)|fIeder 𓏭|  
