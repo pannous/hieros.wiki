@@ -54,7 +54,7 @@ The Egyptian Hieroglyphic writing system  started as a syllabary[➾](https://en
 
 Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) B.b.l.[1](Numbers)(𓈉land)  
 'L' 𓂋 «lense» «el'lips» is normally read as  
-'R' 𓂋 «round»  («rot» = «mouth» in Russian)  
+'R' 𓂋 «round»  («rot» = mouth in Russian, and that is the meaning of the sign)  
 
 Barbarion or not, the Egyptian letter 'b' [𓃀](𓃀) looks almost like a flipped modern 'b' in writing (both writing directions were common initially). The word '𓃀' itself is cognate with [european](PIE) variants: Bein, pierna, pod, foot, …  
 
