@@ -7,16 +7,19 @@ cuneiform|transcribed|english|letters
 𐎶𐎠𐎫𐎠			|MaTa 	|mother  |𐎶=M 𐎠=A 𐎫=T 𐎠=A 
 𐎱𐎡𐎫𐎠			|PiTa	|father  |𐎱=P 𐎡=I 𐎫=T 𐎠=A   
 𐎲𐎼𐎠𐎫𐎠		|BraTa	|brother |𐎲=B 𐎼=R 𐎠=A 𐎫=T 𐎠=A 
-*𐎯𐎧𐎬𐎠		|Duxtar	|daughter  
+*𐎯𐎧𐎬𐎠		|Duxtua	|daughter  
 𐎱𐎢𐏂			|Pučun  | puer/son  
 
 Even now, 2500 years after Persians hammered those words into stone, the Iranian(Farsi) words are almost identical, surviving an Arabian conquest and millenia of separation, but reinforced by international relationships and intermarriages:  
-پدر 	pedar 	father(formal)  
-بابا 	bâbâ 	father  
-مادر 	mâdar 	mother(formal)  
-مامان 	mâmân 	mother  
-پسر 	pesar 	son  
-دختر 	doxtar 	daughter  
+
+Farsi|transcribed|english
+-----|-----------|-------
+پدر 	|pedar 	|father(formal)  
+بابا 	|bâbâ 	|father  
+مادر 	|mâdar 	|mother(formal)  
+مامان 	|mâmân 	|mother  
+پسر 	|pesar 	|son  
+دختر 	|doxtar 	|daughter  
 
 This (re)discovery lead to well established theories of [proto-indoeuropean](PIE) expansions. Here we investigate the relationship between these [pioneers](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) and the Pharaonic Egyptian language and culture.  
 
