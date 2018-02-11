@@ -42,16 +42,14 @@ Some context of this urbanization can be explored in the paper the [Kurgan Coppe
 Remember the persian words for mother and father?  
 Here are the Egyptian variants:  
 
-[𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) Muta Gaia (𓅓=M 𓅱=u 𓏏=t)  
-[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)  Mother Nature (𓈖=N 𓏏=T 𓂋=R)  
-[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 Petair (𓊪=P 𓏏=T 𓇯=Air) Sky Father [𓇋](𓇋)𓏏𓆑𓀀 *feathav  
+hieroglyps|transcribed|english|letters
+--|--|--|--
+[𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |Muta (Gaia)|Mother (Nature)| 𓅓=M 𓅱=u 𓏏=t
+[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)| Nature| (Mother) vulture |𓈖=N 𓏏=T 𓂋=R
+[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |Petair| Sky (Father)|𓊪=P 𓏏=T 𓇯=Air
+[𓇋](𓇋)𓏏𓆑𓀀 |*feathav  | father|[𓇋](𓇋)=(f)e 𓏏=t 𓆑=vƒ
 
-Using the egyptian [alphabet](Alphabet)  
-𓅓=M 𓅱=u 𓏏=t : Muta Gaia𓅐  
-𓊪=P 𓏏=D 𓇯=Air : Peter  
-𓈖=N 𓏏=T 𓂋=R : Nature  
-
-
+Using the egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons to the derived coptic and demotic languages, as well as comparisons to greek and semitic languages.
 The Egyptian Hieroglyphic writing system  started as a syllabary[➾](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs&sounds plus «determinants» (like [𓈉](𓈉) for land).  
 
 Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) B.b.l.[1](Numbers)(𓈉land)  
