@@ -64,7 +64,7 @@ A|[𓂝](𓂝)|Arm|
 b|[𓃀](𓃀)|Bein|  
 c|[𓍿](𓍿)|ⵛeh (toe)|  
 D|[𓏏](𓏏)|Delle 𓏏𓏏dad=tit|  
-δr|[𓂧](𓂧)|Daum/dast/χειρo|  
+δ|[𓂧](𓂧)|Daum/dast/χειρo|  
 E|[𓇋](𓇋)|fEather|  
 F|[𓇋](𓇋)|Fieder|  
 G|[𓎼](𓎼)|Ɠiebel [𓐍](𓐍)|  
