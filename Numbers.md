@@ -1,7 +1,7 @@
 NUMBERS  
 
 [[𓍿]] [[𓈖]] [[𓌙]] [[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] **count²**, [quantity](Interrogatives)  
-[[𓍿]]c[[𓈖]]n[[𓌙]]tan  count
+[[𓍿]]c[[𓈖]]n[[𓌙]]tan : count  
 [[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] qwn.nu.un.ter / [[𓏌]] [[𓅱]] [[𓏜]] nu.mw.ba ?
 
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history they seem to be similar to:  
