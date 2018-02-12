@@ -1,6 +1,6 @@
 [Home](/)   
 [Signs](Gardinger-signs)  
-[[Grammar]]
+[[Grammar]]  
 [[Alphabet]]  
  
 a|[𓄿](𓄿)
