@@ -20,7 +20,7 @@ when|[[𓅯]]𓅯|swans?|quando? qwhen  𓍿𓈖𓌙𓅯 whence
 where?|𓏏 𓈖 [[𓌙]] 𓅯|dntan| donde-quen
 
 the last words obviously related to
-`𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count, quantity`
+`𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count, quantity` [[Numbers]]
 
 Assuming as axiom a similarity between [[𓅮]] opthe and opter(fly) and between [[𓆑]]ƒn/sn and phython.
 
