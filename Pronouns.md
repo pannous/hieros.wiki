@@ -6,14 +6,14 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 
 |	Person	| Sign	| Suffix 	| Dependent 	| Cognates	| Independent|
 |----------------|-------|---------------|---------------|---------------|------|
-1st s. 		|𓇋	|-ı͗ 	|wı͗ 		|I,je,we,wo,ich	ı͗nk
-2nd s.m. 	|𓎡	|-c’ 	|t’ 		|you,tu,Du	𓈖𓏏 ţu:=tciu  
-2nd s.f. 	|𓏏	|-t 	|tən 		|te,ton,Dein	𓈖𓏏 te    𓏏𓈖𓏥 ton,Dein!
-3rd s.m. 	|𓆑	|-φ/sn 	|pshn		|son,sein, su	𓈖𓏏 su
-3rd s.f. 		|𓋴	|-s 	|si 		|she, sie	𓈖𓏏 sh
+1st s. 		|𓇋	|-ı͗ 	|wı͗ 		|I,je,we,wo,ich	|ı͗nk
+2nd s.m. 	|𓎡	|-c’ 	|t’ 		|you,tu,Du	|𓈖𓏏 ţu:=tciu  
+2nd s.f. 	|𓏏	|-t 	|tən 		|te,ton,Dein	|𓈖𓏏 te    𓏏𓈖𓏥 ton,Dein!
+3rd s.m. 	|𓆑	|-φ/sn 	|pshn		|son,sein, su	|𓈖𓏏 su
+3rd s.f. 		|𓋴	|-s 	|si 		|she, sie	|𓈖𓏏 sh
 1st p. 		|𓈖𓏪	|-n(au) 	|n 		|nous,uns,on	ı͗nn
-2nd p. 		|𓏏𓈖𓏪	|-tn 	|tn 		|ton,thineƒ	𓈖𓏏 tn
-3rd p. 		|𓋴𓈖𓏪	|-sn 	|sn 		|semn~them	𓈖𓏏 sn
+2nd p. 		|𓏏𓈖𓏪	|-tn 	|tn 		|ton,thineƒ	|𓈖𓏏 tn
+3rd p. 		|𓋴𓈖𓏪	|-sn 	|sn 		|semn~them	|𓈖𓏏 sn
 
 The hypothesized ancient forms of the ‘letters’  𓆑 𓎡 𓇋 𓅱 with slight shifts and dangling connotations play well into the above table:
 𓆑 φ pthn~s*n:  φίδιn python snake [usually simple transcribed as ‘f’]
