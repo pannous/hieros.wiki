@@ -3,8 +3,9 @@ Reflexive & Interrogative Pronouns
 
 
 variations of the same or similar (reflexive) who(s): 
-english|hieroglyphs|approximation|cognates 
--------|-----------|-------------|--------
+
+|english|hieroglyphs|approximation|cognates|
+|-------|-----------|-------------|--------|
 who? what? |  Q3 𓊪  G43 𓅱	|phoo / whou|  who, when, one, wo  
 who / what |Q3 𓊪  X1 𓏏  D21 𓂋|whother| ’what are’?  what, who, welcher, wos, was, 
 this, the| Q3 𓊪  G40 𓅮  G1 𓄿 	|whoδer | what, which, welcher, was, der, who’er : wer  
