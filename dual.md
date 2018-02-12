@@ -32,6 +32,6 @@ B|X1|[𓏏](𓏏)𓏏|B'D'T| [dual](dual) dough/teig D/Telle breδt breast/tit�
 
 bone 𓌠𓏤 vs 𓌟𓏤 Nepthune?  
 
-Plural -men vs dual -mwn -𓅱
-2 min 𓏠𓈖𓅱  𒋰 𒈫 MIN 门 門 mén vs many [𓏠](𓏠) 𓅱 -mun -mwn -wn -w 
-In Arabic, bahrayn is the dual form of bahr ("sea")
+[[Plural]] -n -en -men vs dual -mwn -𓅱  
+2 min 𓏠𓈖𓅱  𒋰 𒈫 MIN 门 門 mén vs many [𓏠](𓏠) 𓅱 -mun -mwn -wn -w   
+In Arabic, bahrayn is the dual form of bahr ("sea")  
