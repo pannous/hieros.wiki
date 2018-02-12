@@ -1,6 +1,6 @@
 NUMBERS  
 
-[[𓍿]] [[𓈖]] [[𓌙]] [[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] **count**, [quantity](Interrogatives)  
+[[𓍿]] [[𓈖]] [[𓌙]] [[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] **count²**, [quantity](Interrogatives)  
 [[𓍿]] [[𓈖]] [[𓌙]] c.n.tan  
 [[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] qwn.nu.un.ter
 
