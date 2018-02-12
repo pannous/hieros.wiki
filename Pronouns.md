@@ -10,7 +10,7 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 2nd s.m. 	|𓎡	|-c’ 	|t’ 		|you,tu,Du	
 2nd s.f. 	|𓏏	|-t 	|tən 		|te,ton,Dein	
 3rd s.m. 	|𓆑	|-φ/sn 	|pshn		|phe,phis,son,sein,su	
-3rd s.f. 	|𓋴	|-s 	|si 		|she, sie	
+3rd s.f. 	|𓋴	|-s 	|si 		|she, sie, es	
 1st p. 		|𓈖𓏪	|-nu 	|n 		|nous,uns,on	
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|tn 		|ton,thine
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|sn 		|semn~them	 
