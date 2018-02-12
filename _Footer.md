@@ -1,3 +1,3 @@
-[Home](/) |
-[[Alphabet]] | 
-[[Gardinger-signs]]
+[Home](/) |  
+[Alphabet](Alphabet) |  
+[Gardinger-signs](Gardinger-signs)  

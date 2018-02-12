@@ -6,7 +6,7 @@ We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transl
 |-----|--|--|-------|  
 a|[𓄿](𓄿)|Aar Adler|al`[air](Air) al'pha[𓃾](𓃾)  
 A|[𓂝](𓂝)|Arm|A&O𓂣דראע𐤂 अस aṃs dharma  
-b|[𓃀](𓃀)|Bein| ƥođ/ƥleɠ𓂾jambone𓄹𓄻 le白báinon𓋁 
+b|[𓃀](𓃀)|Bein| ƥođ/ƥleɠ𓂾jambone𓄹𓄻 le白báinon𓋁  
 c|[𓍿](𓍿)|Ceh Z𓊃S𓋴| ⵛappa[𓏘](𓏘)[𓎡](𓎡)𓍿 TS/ST  
 D|[𓏏](𓏏)|Delle/Tell|𓏏𓏏dad=tit [𓂧](𓂧)δeirm[𓂝](𓂝)  
 D|[𓂧](𓂧)|Daum| Ⲇ/δr/cheir/χειρo [𓄛](𓄛) dast@Pers  
@@ -34,7 +34,7 @@ W|[𓅳](𓅳)|uu[𓏲](𓏲)𓍢|ων waw 𓍢rwound 𐀸 𓎛wHr wΩm -mos µh
 X|[𓏴](𓏴)|𓏵|𐄂χX 𐠷=CS 𓎡𓋴 𓍲𓏴 ticks✓ [𓂧](𓂧)[end] Ξξ  
 Y|[𓏭](𓏭)|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 义羽Yǔstice 𐀂Y [𓎡](𓎡)yek/juɠ  
 Z|[𓊃](𓊃)|Zone| zusam syn [𓍿](𓍿),ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑  
-Sh|[[𓈉]]|Schanze|山ШшЩщ [[𓆷]]swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[[𓈋]][[𓈙]]
+Sh|[𓈉](𓈉)|Schanze|山ШшЩщ [𓆷](𓆷)swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[𓈋](𓈋)[𓈙](𓈙)  
 
 
 Even in its early form, the Egyptian hieroglyphics system was 'almost alphabetic'. A quite small and easy to learn system of syllables, at least compared to Chinese.  

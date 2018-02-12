@@ -11,7 +11,7 @@ These double lions from the Far East were deified and actually had a name: 𓃭�
 compare with  
 
 [𓍯](𓍯)𓄿[𓈐](𓈐)  
-roady vs [dura](dura) far 
+roady vs [dura](dura) far  
 rachiyq / rachowq @HEB ++  
 ruku  rikhqa   rahuqo   distance, far  
 

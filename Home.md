@@ -2,18 +2,18 @@
 
 To linguists in the 19th centuries it came as a revelation when they discovered that the old Persian and Sanscrit words for family members were virtually identical to [European](PIE) variants:  
 
-cuneiform|transcribed|english|letters
---|--|--|--
-𐎶𐎠𐎫𐎠			|MaTa 	|mother  |𐎶=M 𐎠=A 𐎫=T 𐎠=A 
-𐎱𐎡𐎫𐎠			|PiTa	|father  |𐎱=P 𐎡=I 𐎫=T 𐎠=A   
-𐎲𐎼𐎠𐎫𐎠		|BraTa	|brother |𐎲=B 𐎼=R 𐎠=A 𐎫=T 𐎠=A 
+cuneiform|transcribed|english|letters  
+--|--|--|--  
+𐎶𐎠𐎫𐎠			|MaTa 	|mother  |𐎶=M 𐎠=A 𐎫=T 𐎠=A  
+𐎱𐎡𐎫𐎠			|PiTa	|father  |𐎱=P 𐎡=I 𐎫=T 𐎠=A  
+𐎲𐎼𐎠𐎫𐎠		|BraTa	|brother |𐎲=B 𐎼=R 𐎠=A 𐎫=T 𐎠=A  
 *𐎯𐎧𐎬𐎠		|Duxtua	|daughter  
 𐎱𐎢𐏂			|Pučun  | puer/son  
 
 Even now, 2500 years after Persians hammered those words into stone, the Iranian(Farsi) words are almost identical, surviving an Arabian conquest and millenia of separation, but reinforced by international relationships and intermarriages:  
 
-Farsi|transcribed|english
------|-----------|-------
+Farsi|transcribed|english  
+-----|-----------|-------  
 پدر 	|pedar 	|father(formal)  
 بابا 	|bâbâ 	|father  
 مادر 	|mâdar 	|mother(formal)  
@@ -42,14 +42,14 @@ Some context of this urbanization can be explored in the paper the [Kurgan Coppe
 Remember the persian words for mother and father?  
 Here are the Egyptian variants:  
 
-hieroglyps|transcribed|english|letters
---|--|--|--
-[𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |Muta (Gaia)|Mother (Nature)| 𓅓=M 𓅱=u 𓏏=t
-[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)| Nature| (Mother) vulture |𓈖=N 𓏏=T 𓂋=R
-[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |Potair (St. Peter)| Sky Father|𓊪=P 𓏏=T 𓇯=Air
-[𓇋](𓇋)𓏏𓆑𓀀 |*feathav*  | father|[𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 
+hieroglyps|transcribed|english|letters  
+--|--|--|--  
+[𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |Muta (Gaia)|Mother (Nature)| 𓅓=M 𓅱=u 𓏏=t  
+[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)| Nature| (Mother) vulture |𓈖=N 𓏏=T 𓂋=R  
+[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |Potair (St. Peter)| Sky Father|𓊪=P 𓏏=T 𓇯=Air  
+[𓇋](𓇋)𓏏𓆑𓀀 |*feathav*  | father|[𓇋](𓇋)=(f)e 𓏏=t 𓆑=v  
 
-Using the egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons to the derived coptic and demotic languages, as well as comparisons to greek and semitic languages.
+Using the egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons to the derived coptic and demotic languages, as well as comparisons to greek and semitic languages.  
 The Egyptian Hieroglyphic writing system  started as a syllabary[➾](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs&sounds plus «determinants» (like [𓈉](𓈉) for land).  
 
 Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) B.b.l.[1](Numbers)(𓈉land)  

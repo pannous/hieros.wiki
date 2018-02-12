@@ -32,7 +32,7 @@ geon ~ crane   [𓍑](𓍑)𓏏𓊌𓅭 ⇔ Phoenis?
 gaia ~ ground  𓊃𓅭𓏏 𓆱?  
 Ziegel Ziggurat Zicke Zetern 𓊃𓅭𓏏 ⇔  Gans <?> ϫⲟⲓ ϫⲱⲓ währ wall [𓅪](𓅪) vål  
 
-𓅭𓇳 Sandra [𓇳](𓇳)   
+𓅭𓇳 Sandra [𓇳](𓇳)  
 𓅬 sin χήν swan κύκν [𓅱](𓅱) [κύβω](cover) [dumme](𓉐) Gans  
 
 
