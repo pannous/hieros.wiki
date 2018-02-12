@@ -59,11 +59,11 @@ There was and still is significant confusing weather counting should start with 
 4 *ftd 𓇋𓆑𓂧𓂢𓏥 4uadrieren  
 4 qvart 𓊖𐀏𐃏𐀤 	~ fåhrt 4 ~ cart~quart 4 ~ fiat💸 ? ⇔ KUR  
 4 Kurt/Fort 𓊖	⇔ 4 portas  𓎳𓊮𓅨  Kurt 𓊖 Qus  
-4 *fʷaɗə		Proto-Chadic ⇔ fourth fdw *fâzw-  
+4 fʷaɗə		Proto-Chadic ⇔ fourth fdw fâzw-  
 4 for	𓏃			fore, vor, … vs  𓏅 phnt  
 5 phnt	𓏅			Pfund,front,… 𓏺𓏺𓏺𓏺𓏺   Ⲧⲟⲩ ƒoyf  
 5 punch 𓏅 panj pent  
-5 point 𓂧 𓇋 𓏏  [sic] 𓇼 χoit 𓂭 point 5th order pent planet phunfth 5 五 wǔ 	PAN-theon 𓇼 = 5 * AN 𓇻  
+5 point 𓂧 𓇋 𓏏  [sic] 𓇼 χoit 𓂭 point 5th order pent planet phunfth 5 五 wǔ 	PAN-theon 𓇼 = 5 AN 𓇻  
 5 chanith 𓂧𓇋𓏏 #dwj ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 ~ djw~dqujen~5 ?  
 5	'djw' ψyn?	fünf/pent  which 'd'? ƭ <<< Ⲧoɣ Ϯo  ⇔ pstuan𓇼  
 5 quīnque ~ khamsa@Arab  
@@ -77,13 +77,13 @@ There was and still is significant confusing weather counting should start with 
 8 oshamana #Hmnw ! 𓎛𓏠𓈖𓅱? 	Akkadian 'samānā shamanu tmanya  8-menno @ coptic  minor? vs  3 𓇡 Samen 'EŠ'𓐍𓂸𓏏 vs 7  
 8 Has'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 𓃹𓏌𓊖 + 𓏠𓈖𓂝[𓊖]  Ḫmnw : Ashmunein الأشمونين‎‎ Ϣⲙⲟⲩⲛⲉⲓⲛ   ÀŠ (6) 𒐋+ MIN(2)𒋰𒈫 sASH  
 8 hast.emen ~ acht.iemen @PERS  
-9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu 9 Ennead(9Gods) ⇔ pvasser: duan 2*5 𓇽 = 10 ? 𓇷 Anubis? ⇔  
+9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu 9 Ennead(9Gods) ⇔ pvasser: duan 2x5 𓇽 = 10 ? 𓇷 Anubis? ⇔  
 9 #psD(w) 𓊪𓋴𓆓 Poseidon ψ coptic ⲮⲒⲤ  fish phthiδ phthis𓆑snake ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra~sHindra  
 9 #psD	𓊽𐤎 Pesedjet F37 => posTure Dura Turm  
 9 nVie?	𓊽𐤎  
 10 tent 𓎆	2nd order taunt? 𓏏 ten @ sumer ("DON")  
-10 dent 𓎆 'zahn' Zehn vs Zehen dah@persi  *ma.dan :  
-10 µTen 𓎆 #mDw vs #mDj  ⲘⲎⲦ / ⲘⲦⲈ @copt	umpteen		µ~5? 5*2? µtwon:  ⲘⲎⲦ = THenm backwards  
+10 dent 𓎆 'zahn' Zehn vs Zehen dah@persi  ma.dan :  
+10 µTen 𓎆 #mDw vs #mDj  ⲘⲎⲦ / ⲘⲦⲈ @copt	umpteen		µ~5? 5x2? µtwon:  ⲘⲎⲦ = THenm backwards  
 20 µTwenty! 𓎆𓎆 #mdwtj		30maabe 40qvame? 50djjw 60sisin 70sevhjn 80 8mene 90 poseidón psdjw  
 100 cent 𓍢 #št #šnt shund' 𓊃 centipede=cenpod𓊃𓊪𓅮!!   ϢⲎⲦ = ShmHt ShHnT = cent  
 100 hund-tau 𓅱𓍢 𓃡 chien 犬 quǎn czien 𓌕 <- ḫunt~cent ~ ṣādē 𐤑 ?    whun𓍢dreht/wound𓍢thread  
@@ -126,7 +126,7 @@ Orders of magniture:
 𓎆	10 Zehn (tent 𓎆 V20)   2nd order  
 𓎆𓎆𓎆𓎆𓎆 60 shittiyn shit-teen'	𐎌𐎌𐎌iym sixty / three score  
 𓍢	100 Hun3rd/Hun'tau V1 Hand (l)und 𓍢~𓅱Huhn~𓃡 QED 3rd order 𓊃 centipede cien : hund hantel 巴 百 bǎi  𓐍𓂸𓏏kent=3!! 100cent=3'rd order!!  
-𓆼	1.000 (FRüh)Tow-Zehn (𓍢*𓎆)  M12(+T11)  𓆼   fr=>4rth order ♀  早 zǎo ꜩau-cent giant 千 qiān CHIA?  
+𓆼	1.000 (FRüh)Tow-Zehn (𓍢𓎆)  M12(+T11)  𓆼   fr=>4rth order ♀  早 zǎo ꜩau-cent giant 千 qiān CHIA?  
 千 1.000 qiān ~ 𓐍𓆼𓄿𓅱 +++  
 万 𓆼𓄿~𓆼𓅱𓎸 Wanne = WAN 万! 'Myriade' 10000 ~ 𓆼 1000  ⇔ 万 wandern -> fern 不​复 bu.fu = ¬found=lost  
  10,000 𓆓𓃀𓂝𓂭  span~ 万 wàn  
@@ -150,7 +150,7 @@ The different writing styles of the plural might indicate different phonetic ins
 
 The transmission of these numbers was amplified via [Phoenicians](https://www.academia.edu/16403755/Phoenician_origins_of_numerals) and arabs, although Indian scholars contributed greatly to the final version of our numerals.  
 
-cent~cien ->千 1.000 qiān ~ 𓐍𓆼𓄿𓅱 kh*an -> giant -> (q)WAN 万 -> quandoƒ ->  
+cent~cien ->千 1.000 qiān ~ 𓐍𓆼𓄿𓅱 khan -> giant -> (q)WAN 万 -> quandoƒ ->  
 
 [[𓍿]] [[𓈖]] [[𓌙]] [[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] **count²**, [quantity](Interrogatives)  
 [[𓍿]]=c[[𓈖]]=n[[𓌙]]=tan : count  
