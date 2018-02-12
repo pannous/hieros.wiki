@@ -21,14 +21,15 @@ We postulate either an *ambi*guity or trisonant reading of '𓅓' ✴Amber
 The second reading covers nicely the European prepositional megacluster of  
 𓅓𓅨  *ƥ’r: per, par, para, peri, prä, pro, for, für, über, hyper, super, over, pre, prä, vor, fore, 𓅓𓂝 fro’ from  ≠ [[𓅖]]
 
-Which itself connects nicely with the semitic mega cluster **C-V-R** (meaning cover ...)
+Which itself connects with the semitic mega cluster **C-V-R** (meaning cover ...)
 
-𓁷 [ob/Hr] **cObHerr** 𓁷 Ober, ob, auf, up, upon, on, and, ob->because (lower german) head->at?  
-𓁶 *ƥ’rs first 𓁶𓏤𓈖 presence 	phrs -> face  
+𓁷 [ob/Hr] **cObHerr** 𓁷 Ober, ob, auf, up, upon, on, and, ob->because (german) 
+𓁶 *ƥ’rs first 𓁶𓏤𓈖 presence phrs -> face  
 𓁶 **top** , atop  
+𓁷 **head* -> **at** <-chat <> 𓄂𓏏
 
 combined:  
-𓎛𓈖𓂝    𓎛𓂝𓈖  **ḫon**, con, com, comme (with + and)  还 hái  和 hé  河hé=𓈖  	(Chilli con carne etc)  
+𓎛𓈖𓂝    𓎛𓂝𓈖  **ḫon**, con, com, comme (with + and)  
 𓄂𓏏 pḫanther/cḫat 𓄂 fronter ~ head   (vs 𓄖 back heck hock)  
 𓏅𓈖𓏏 **front* / Kante [xnt]   𓏅 FNT/PNT/5 vs 𓏃 FORe/FRo/FROm/FROnt/fourth/4  
 𓏅𓈖𓏏𓏮 **fronty** (adj.) frontier, foremost, pre-eminent in, principal, protruding  
@@ -46,3 +47,5 @@ combined:
 [Kr] 𓇥𓂋 corear, corner (at an end), carry offer->over (done)  
 
 𓇋 𓅱 [𓂜](𓂜) 𓍘  𓇋 	anti (what is not)  
+
+还 hái  和 hé  河hé=𓈖  	(Chilli con carne etc)  
