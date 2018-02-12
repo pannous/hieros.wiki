@@ -30,7 +30,7 @@ Khmet or Cometheor [𓆎](𓆎)
   Therapies  
   Serapis (Σέραπις, Attic/Ionian Greek)  
   Sarapis (Σάραπις, Doric Greek) is a Graeco-Egyptian god.  
-  Sarapis=OsirAPIS! 𓃒 𐤀𐤎𐤓𐤔𐤌𐤓  
+  Sarapis=OsirAPIS 𓃒 𐤀𐤎𐤓𐤔𐤌𐤓  
   Hor-Apis Bull   𓎛  𓐑  𓊪  𓅭  
   𓎛𓂝𓊪𓂋𓈗𓈙𓏥  "Herapy"=Nile  
 
