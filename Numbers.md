@@ -43,7 +43,7 @@ There was and still is significant confusing weather counting should start with 
 2 Snwi 𓈙𓈖𓅱𓇋	~ ! -- zwei 水 shuǐ  šina@Akkat  eth'nen@Arab  
 2 min ___ <<  	𒋰𒈫 MIN 门 門 mén  
 3 𓏪 𓏤𓏤𓏤 𓏼 𓏨 S'men	-ismn -isn  some somne ☾☾☾  三 sān <<<  
-3 shamnt 𓐍[𓂸](𓂸)𓏏  chnt/khmt/shamn𓏏 Ϣomte@COPT ⇔ Ξ ξan san 三! 100:CENT=3'rd order!! ⇔ kreis pi *xaynz ++--  
+3 shamnt 𓐍[𓂸](𓂸)𓏏  chnt/khmt/shamn𓏏 Ϣomte@COPT ⇔ Ξ ξan san 三! 100:CENT=3'rd order!! ⇔ kreis pi xaynz ++--  
 3 Samen [𓇡](𓇡)  'EŠ' 𒀼 '3' 𒐁 ≠ 𒌍 30 𒑋 𒐗 vs 7,8  
 3 Saat 𓇡 säh se  
 3 cird [𓐍](𓐍)𓏏 third  𐎘𐎍𐎘 [ⲑ](ⲑ)-R-ⲑ threesse 𓐍[𓂸](𓂸)𓏏 ⇔ ⲑ-L-ⲑ shalosh שָׁלֹשׁ  
@@ -56,7 +56,7 @@ There was and still is significant confusing weather counting should start with 
 4 vither 𓇋𓆑𓂧  'jfdt'  vither ~ vier ! +++ ftetra  四 sì.tr  
 4 feaThD	𓇋𓆑𓂧		~fourth  
 4 fodu 𓆑𓂧𓅱  ЧⲦⲞⲞⲨ ~ Qvatour  𓆑𓂧𓅱 fdw kvetur four  
-4 *ftd 𓇋𓆑𓂧𓂢𓏥 4uadrieren  
+4 ftd 𓇋𓆑𓂧𓂢𓏥 4uadrieren  
 4 qvart 𓊖𐀏𐃏𐀤 	~ fåhrt 4 ~ cart~quart 4 ~ fiat💸 ? ⇔ KUR  
 4 Kurt/Fort 𓊖	⇔ 4 portas  𓎳𓊮𓅨  Kurt 𓊖 Qus  
 4 fʷaɗə		Proto-Chadic ⇔ fourth fdw fâzw-  
@@ -88,7 +88,7 @@ There was and still is significant confusing weather counting should start with 
 100 cent 𓍢 #št #šnt shund' 𓊃 centipede=cenpod𓊃𓊪𓅮!!   ϢⲎⲦ = ShmHt ShHnT = cent  
 100 hund-tau 𓅱𓍢 𓃡 chien 犬 quǎn czien 𓌕 <- ḫunt~cent ~ ṣādē 𐤑 ?    whun𓍢dreht/wound𓍢thread  
 1000 #kha 千 1.000 qiān ~ 𓐍𓆼𓄿𓅱     kHazar@Armenian saHasra@Sanskrit   xilia:KILO! vs milia!  Ϣⲟ@Coptic  
-1000 (FRüh)Tow-Zehn 𓍢*𓎆=𓆼  (Tow-cien-tent-oan-nuacht 1111.0 vs 1001 nights)  
+1000 (FRüh)Tow-Zehn 𓍢x𓎆=𓆼  (Tow-cien-tent-oan-nuacht 1111.0 vs 1001 nights)  
 1000 līmi @ Akkad  mille@Ro ~Lilie𓆼 ⇔ limes   (k?)alif@Arab,Beja xilili@GR lily=sosan. Susan~Tausend viel wie Sand?  
 10000 𓆓𓃀𓂝𓂭  Dba tba@copt Tva ~ tau? egal  
 10000 ešer-līmi @ Akkad ~ xiliami@Gr/Ro  exa-līmi   LTR!!  
