@@ -3,7 +3,7 @@ Given this observation by a wise Egyptologist it is even more astonishing that w
 
 𓏏 **t**	to  
 𓈖 **n**	an (of, belonging to, for), na’ (nach, to), in (time)  
-𓂋 **r**	 à (french) at, re (regarding, as for, from, so that), vers, towards, to, until  
+𓂋 **r**	 à (french) at, re, vers, towards, as for, from, so that, to, until  
 𓂜 **nə** no negation (also 𓂜𓈖 non)  
 𓏇 milk **ꟿi** ~ wie / like / similak  
 𓅓 mñωw  enigma :  
@@ -48,4 +48,4 @@ combined:
 
 𓇋 𓅱 [𓂜](𓂜) 𓍘  𓇋 	anti (what is not)  
 
-还 hái  和 hé  河hé=𓈖  	(Chilli con carne etc)  
+𓎛𓈖𓂝  还 hái  和 hé  河hé=𓈖  	(Chilli con carne etc)  ham@Persian
