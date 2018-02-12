@@ -6,7 +6,7 @@ Even James Allen, the master of projecting plethorae of modern linguistic concep
 Things to become even more natural once one reads [[𓅱]] as wn un or mwn mun:
 
 Negative [[𓂜]] **’n'** ne, nei, nɘ, no, 𓂜𓈖non, nein, not 𓂜𓏏 anti- **un-** [[𓅱]]- 
-Negation [[𓂜]] **m**anu-(keltic) ma- mo-(greek) [[𓅱]]- [[𓅓]]- don’t 𓏏[[𓍃]]
+Negation [[𓂜]] **m**anu-(keltic) ma- mo-(greek) [[𓅱]]- [[𓅓]]- don’t 𓏏[[𓍃]]  
 Feminine suffix [[𓏏]]  -t ~ **-th** ~ -ss   prince —> princess  
 [[Adjectives]] via suffix **-ty** [[𓏏]][[𓏮]]   -𓏏[[𓍔]]  and  **-y** -[[𓇋𓇋]] -𓏮  fun - funny   
 [[Verbs]] conjugation past+passive  [[𓅱]] **-w** [[𓈖]] **-n** -en see-saw-seen  
