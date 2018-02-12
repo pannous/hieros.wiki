@@ -5,14 +5,13 @@ Is important to note that alignments between ancient Egyptian and Semitic langua
 Even James Allen, the master of projecting plethorae of modern linguistic concepts onto literary a handful of word endings, often remarks its similarity with English.
 
 Negative 𓂜 ’n' ne, nei, nɘ, no, 𓂜𓈖non, nein, not 𓂜𓏏 un- [[𓅱]]-   
-Negation 𓂜 manu-(keltic) ma- [[𓅱]]- 𓅓- don’t
-Feminine suffix -t ~ -th ~ -ss   prince — princess -𓏏
+Negation 𓂜 manu-(keltic) ma- [[𓅱]]- 𓅓- don’t  
+Feminine suffix -t ~ -th ~ -ss   prince — princess -𓏏  
 [[Adjectives]] via suffix -ty -𓏏𓏮   -𓏏𓍔  and  -y  -𓏮  fun - funny   
-[[Verbs]] conjugation past+passive  -w -n -en see-saw-seen -t: -ed -ty  walk-walked 	
-[[Pronouns]] I, ŧu, sin, she, es, nous, thine, them,   who
-[[Prepositions]] in,an,àr,to,…
-[[Particles]]
-[[Comparatives]] via suffix -r hard —> harder
+[[Verbs]] conjugation past+passive  -w -n -en see-saw-seen -t: -ed -ty  walk-walked  	
+[[Pronouns]] I, ŧu, sin, she, es, nous, thine, them, who  
+[[Prepositions]] in,an,àr,to,…  
+[[Particles]]  
+[[Comparatives]] via suffix -r hard —> harder  
 [[Plural]] ‘w’   𓅱’un / ‘en  Sonne->Sonnen 	
-[[Dual]] -di   Preseved in some [european](PIE) languages, there is a tendency for the loss of the dual as a productive form in later Egyptian.
-	
+[[Dual]] -di -du  
