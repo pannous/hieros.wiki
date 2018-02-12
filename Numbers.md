@@ -31,19 +31,21 @@ There was and still is significant confusing weather counting should start with 
 1 first  išten@Akkad ersten vs 𓂬  
 2 toe  𓌟			T19 toe,two,thun  𓌟  
 2 toe  𓃅  
-2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT cn snw/ßwn@EGY son Sohn çun@Albany zwon kin -> Kind … hunuš Av@Iran  
+2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT cn snw/ßwn@EGY son Sohn çun@Albany zwon kin(d)
 2 duo 𓏮 		 	duan 𓌢 down = two [𓊃𓈙𓏮𓅹 gynishdu/zhnízdo=nest]  
 2 deva 𓃅 devine 2@Hindi  
-2 two  𓏮    	⇔ twinur/twur T22 𓌢 𐠮𐠯@Cypr  W24 𓏌 Z4A 𓏮   ⇔ zweien   T+𓏮=TWO 𐠰𓏮=𐠱=TU@Cypriot!  
+2 twun  𓏮    	⇔ twinur/twur T22 𓌢 𐠮𐠯@Cypr  W24 𓏌 Z4A 𓏮   ⇔ zweien 
+2 two  𓏮  T+𓏮=TWO 𐠰𓏮=𐠱=TU@Cypriot!  
 2	DVAł 𓈋 	dual duo dos 2 tal valley  
 2	Shatwom 𓍏	𓈙𓍃  שְׁתַּיִם	sTwomn 𐎘𐎐𐎎  
 2       twya 亚   ? 丫yā:fork  
 2	ta'owm=twin@SEM ++++  
 2	twau 𓈇 		Tawi two: dawlant(AR)=state vs län.DER  
 2 Snwi 𓈙𓈖𓅱𓇋	! -- zwei 水 shuǐ  šina@Akkat  eth'nen@Arab  
-2 min ___ <<  	𒋰𒈫 MIN 门 門 mén  
+2 men 𒋰𒈫 MIN 门 門 mén zusammen [[𓊃]]
 3 𓏪 𓏤𓏤𓏤 𓏼 𓏨 S'men	-ismn -isn  some somne ☾☾☾  三 sān <<<  
-3 shamnt 𓐍[𓂸](𓂸)𓏏  chnt/khmt/shamn𓏏 Ϣomte@COPT ⇔ Ξ ξan san 三! 100:CENT=3'rd order!! ⇔ kreis pi xaynz ++--  
+3 shamnt 𓐍[𓂸](𓂸)𓏏  chnt/khmt/shamn𓏏 Ϣomte@COPT ⇔ Ξ ξan san 三! 
+3'rd order cent=100 ⇔ 𓐍kreis:pi[𓂸] 3.14 ⇔ [𓂸]
 3 Samen [𓇡](𓇡)  'EŠ' 𒀼 '3' 𒐁 ≠ 𒌍 30 𒑋 𒐗 vs 7,8  
 3 Saat 𓇡 säh se  
 3 cird [𓐍](𓐍)𓏏 third  𐎘𐎍𐎘 [ⲑ](ⲑ)-R-ⲑ threesse 𓐍[𓂸](𓂸)𓏏 ⇔ ⲑ-L-ⲑ shalosh שָׁלֹשׁ  
@@ -124,7 +126,7 @@ Orders of magniture:
 𓄤	0: cut?? head:[empty]hand  𓄤𓂋𓅱 herzeru/zHerow zero = base  
 𓏤	1.zeh 𓏺  einzeln Z1    1st order	甲 jiǎ  子 zǐ(ffer)  
 𓎆	10 Zehn (tent 𓎆 V20)   2nd order  
-𓎆𓎆𓎆𓎆𓎆 60 shittiyn shit-teen'	𐎌𐎌𐎌iym sixty / three score  
+𓎆𓎆𓎆𓎆𓎆     60 shittiyn shit-teen'	𐎌𐎌𐎌iym sixty / three score  
 𓍢	100 Hun3rd/Hun'tau V1 Hand (l)und 𓍢 𓅱 Huhn 𓃡 QED 3rd order 𓊃 centipede cien : hund hantel 巴 百 bǎi  𓐍𓂸𓏏kent=3!! 100cent=3'rd order!!  
 𓆼	1.000 (FRüh)Tow-Zehn (𓍢𓎆)  M12(+T11)  𓆼   fr=>4rth order ♀  早 zǎo ꜩau-cent giant 千 qiān CHIA?  
 千 1.000 qiān 𓐍𓆼𓄿𓅱 +++  
