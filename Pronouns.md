@@ -48,3 +48,5 @@ Berber  nat/nath~nas: natche (𓈖𓏏-je) natta (𓈖𓏏-ta) nasse (𓈖𓏏-s
 Again, this may not forbid links to European languages, rather hint to basal Egyptian intermediate or root forms.
 
 Oddity: compare Berber natta - هو  with 𓆑 φ pthn~s*n:  φίδιn python snake
+
+Next: [[Interrogatives]] / Reflexives
