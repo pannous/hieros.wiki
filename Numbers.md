@@ -1,5 +1,9 @@
 NUMBERS  
 
+[[𓍿]] [[𓈖]] [[𓌙]] [[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] **count**, [quantity](Interrogatives)  
+[[𓍿]] [[𓈖]] [[𓌙]] c.n.ta  
+[[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] qwn.nu.un.ter
+
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history they seem to be similar to:  
 
 There was and still is significant confusing weather counting should start with 0 or 1.  
