@@ -1,7 +1,7 @@
 NUMBERS  
 
-[[𓍿]] [[𓈖]] [[𓌙]] [[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] **count²**, [quantity](Interrogatives)  
-[[𓍿]]=c[[𓈖]]=n[[𓌙]]=tan : count  
+[𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
+[𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count  
 
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history they seem to be similar to:  
 
@@ -31,10 +31,10 @@ There was and still is significant confusing weather counting should start with 
 1 first  išten@Akkad ersten vs 𓂬  
 2 toe  𓌟			T19 toe,two,thun  𓌟  
 2 toe  𓃅  
-2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT cn snw/ßwn@EGY son Sohn çun@Albany zwon kin(d)
+2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT cn snw/ßwn@EGY son Sohn çun@Albany zwon kin(d)  
 2 duo 𓏮 		 	duan 𓌢 down = two [𓊃𓈙𓏮𓅹 gynishdu/zhnízdo=nest]  
 2 deva 𓃅 devine 2@Hindi  
-2 twun  𓏮    	⇔ twinur/twur T22 𓌢 𐠮𐠯@Cypr  W24 𓏌 Z4A 𓏮   ⇔ zweien 
+2 twun  𓏮    	⇔ twinur/twur T22 𓌢 𐠮𐠯@Cypr  W24 𓏌 Z4A 𓏮   ⇔ zweien  
 2 two  𓏮  T+𓏮=TWO 𐠰𓏮=𐠱=TU@Cypriot!  
 2	DVAł 𓈋 	dual duo dos 2 tal valley  
 2	Shatwom 𓍏	𓈙𓍃  שְׁתַּיִם	sTwomn 𐎘𐎐𐎎  
@@ -42,10 +42,10 @@ There was and still is significant confusing weather counting should start with 
 2	ta'owm=twin@SEM ++++  
 2	twau 𓈇 		Tawi two: dawlant(AR)=state vs län.DER  
 2 Snwi 𓈙𓈖𓅱𓇋	! -- zwei 水 shuǐ  šina@Akkat  eth'nen@Arab  
-2 men 𒋰𒈫 MIN 门 門 mén zusammen [[𓊃]]
+2 men 𒋰𒈫 MIN 门 門 mén zusammen [𓊃](𓊃)  
 3 𓏪 𓏤𓏤𓏤 𓏼 𓏨 S'men	-ismn -isn  some somne ☾☾☾  三 sān <<<  
-3 shamnt 𓐍[𓂸](𓂸)𓏏  chnt/khmt/shamn𓏏 Ϣomte@COPT ⇔ Ξ ξan san 三! 
-3'rd order cent=100 ⇔ 𓐍kreis:pi[𓂸] 3.14 ⇔ [𓂸]
+3 shamnt 𓐍[𓂸](𓂸)𓏏  chnt/khmt/shamn𓏏 Ϣomte@COPT ⇔ Ξ ξan san 三!  
+3'rd order cent=100 ⇔ 𓐍kreis:pi[𓂸] 3.14 ⇔ [𓂸]  
 3 Samen [𓇡](𓇡)  'EŠ' 𒀼 '3' 𒐁 ≠ 𒌍 30 𒑋 𒐗 vs 7,8  
 3 Saat 𓇡 säh se  
 3 cird [𓐍](𓐍)𓏏 third  𐎘𐎍𐎘 [ⲑ](ⲑ)-R-ⲑ threesse 𓐍[𓂸](𓂸)𓏏 ⇔ ⲑ-L-ⲑ shalosh שָׁלֹשׁ  
@@ -154,6 +154,6 @@ The transmission of these numbers was amplified via [Phoenicians](https://www.ac
 
 cent cien ->千 1.000 qiān 𓐍𓆼𓄿𓅱 khan -> giant -> (q)WAN 万 -> quandoƒ ->  
 
-[[𓍿]] [[𓈖]] [[𓌙]] [[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] **count²**, [quantity](Interrogatives)  
-[[𓍿]]=c[[𓈖]]=n[[𓌙]]=tan : count  
-[[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] qwn.nu.un.ter / [[𓏌]] [[𓅱]] [[𓏜]] nu.mw.ba ?
+[𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
+[𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count  
+[𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) qwn.nu.un.ter / [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) nu.mw.ba ?  
