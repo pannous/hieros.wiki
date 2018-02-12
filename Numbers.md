@@ -1,8 +1,7 @@
 NUMBERS  
 
 [[𓍿]] [[𓈖]] [[𓌙]] [[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] **count²**, [quantity](Interrogatives)  
-[[𓍿]]c[[𓈖]]n[[𓌙]]tan : count  
-[[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] qwn.nu.un.ter / [[𓏌]] [[𓅱]] [[𓏜]] nu.mw.ba ?
+[[𓍿]]=c[[𓈖]]=n[[𓌙]]=tan : count  
 
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history they seem to be similar to:  
 
@@ -153,3 +152,6 @@ The transmission of these numbers was amplified via [Phoenicians](https://www.ac
 
 cent~cien ->千 1.000 qiān ~ 𓐍𓆼𓄿𓅱 kh*an -> giant -> (q)WAN 万 -> quandoƒ ->  
 
+[[𓍿]] [[𓈖]] [[𓌙]] [[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] **count²**, [quantity](Interrogatives)  
+[[𓍿]]=c[[𓈖]]=n[[𓌙]]=tan : count  
+[[𓅯]] [[𓏌]] [[𓅱]] [[𓏜]] qwn.nu.un.ter / [[𓏌]] [[𓅱]] [[𓏜]] nu.mw.ba ?
