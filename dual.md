@@ -1,3 +1,5 @@
+Preseved in some [european](PIE) languages, there is a tendency for the loss of the dual as a productive form in later Egyptian.	
+
 [𓃀](𓃀) Ein Bein (1 foot 1 podOn 1 podUs) on/as/us=1 eins  
 [𓂾](𓂾)[𓃀](𓃀) Beide Beine (2 poDi/feet) di=2  
 
