@@ -28,8 +28,8 @@ See [cosmos](cosmos)
 GVER𓅪 gorrión gavilán 𓅫GVAL Sperling vs Sperber sparrow (hawk) Sperberbird;)
 
 ```  
-G Geier  
--------  
+G Geier GVER𓅪 
+--------------  
 G1	𓄿 Aar=>air,är,er,ara 𐌰𐍂𐌰[Eng erne] eagle   𓄿		G2𓅀 vs 𓅂 tyw 𓅱 BAyê@kurd ⇔ baz bussard bal𓅡Falk  
 G3  𓅁 -Lair Tisch-ler … -gair -gar -ger -er	 -mer -mair: merity Mayor Sir chapel chaperon ~cairc? sick macker???  
 G4	𓅂 1. #tyw tian taner->𓋀𓅂 Westerner  
