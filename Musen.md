@@ -25,6 +25,8 @@ See [cosmos](cosmos)
 [𓇋](𓇋) Fie(ξ/δ/γ) 飛 fēi(gel) fly flee OPTER [𓇋](𓇋)PTHER  
 [𓅯](𓅯) flu gale gull vol(er)𓅫GVAL/GVER𓅪 𒃲 (s)wal𓅪very fowl viel foul? Vul𓅐 Vieh flieg⇔frog?  
 
+GVER𓅪 gorrión gavilán 𓅫GVAL Sperling vs Sperber sparrow (hawk) Sperberbird;)
+
 ```  
 G Geier  
 -------  
