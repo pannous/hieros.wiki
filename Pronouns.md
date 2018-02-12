@@ -33,7 +33,7 @@ person|english|Mehri|IE
 3rd sg. fem. 	|"she" 	 	|-(a)s
 1st pl.		 |"we" 	|nḥah 	-(a)n	|nous
 2nd pl. fem. 	|"you" 	|tān 	-kan	|thine
-3rd pl. fem. 	"they" 	|sān 	-san	|them
+3rd pl. fem. 	|"they" 	|sān 	-san	|them
 
 This paradigma has an astonishing alignment with the Egyptian pronouns, and with english / ‘European’ pronouns for that matter! It also reflects the t/c/k 𓍿𓎡 shift for 'thy'.
 Mehri sounded foreign ‘barbaric’ to al-Hamdani, a well versed Arabic geographer -945 A.D, suggesting that it was not NW-Semitic.
