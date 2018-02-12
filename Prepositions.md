@@ -4,7 +4,7 @@ Given this observation by a wise Egyptologist it is even more astonishing that w
 [[𓏏]] **t**	to  
 [[𓈖]] **n**	an (of, belonging to, for), na’ (nach, to), in (time)  
 [[𓂋]] **r**	 à (french) at, re, vers, towards, as for, from, so that, to, until  
-[[𓂜]] **nə** no negation (also 𓂜𓈖 non, not 𓂜𓏏 anti-  ⲁⲧ- , ⲁⲑ-)
+[[𓂜]] **nə** no negation (also 𓂜𓈖 non, not 𓂜𓏏 anti-  ⲁⲧ- , ⲁⲑ-)  
 [[𓏇]] milk **ꟿi** ~ wie / like / similak  
 [[𓅓]] mñωw  enigma :  
 𓅓 **im**: in, en, ɘn, im  
