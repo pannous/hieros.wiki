@@ -6,8 +6,8 @@ Given this observation by a wise Egyptologist it is even more astonishing that w
 𓂋 **r**	 à (french) at, re (regarding, as for, from, so that), vers, towards, to, until  
 𓂜 **nə** no negation (also 𓂜𓈖 non)  
 𓏇 milk **ꟿi** ~ wie / like / similak  
-𓅓 mñωw  enigma :
-𓅓 **im**: in, en, ɘn, im
+𓅓 mñωw  enigma :  
+𓅓 **im**: in, en, ɘn, im  
 𓅓 **mi**: mit=com=with  
 𓅓 *im* prefix **~ing** (im Tanze —> dancing)  
 𓅓 **µo**  don’t … negation at start of sentence  
