@@ -4,8 +4,8 @@ Pronouns
 
 Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- languages and European languages:
 
-|	Person	| Sign	| Suffix 	| Dependent 	| Cognates	|
-|----------------|-------|---------------|---------------|---------------|------
+|	Person	| Sign	| Suffix 	| Dependent 	| Cognates	
+|----------------|-------|---------------|---------------|---------------
 1st s. 		|𓇋	|-ı͗ 	|wı͗ 		|I,je,we,wo,ich	
 2nd s.m. 	|𓎡	|-c’ 	|t’ 		|you,tu,Du	
 2nd s.f. 	|𓏏	|-t 	|tən 		|te,ton,Dein	
