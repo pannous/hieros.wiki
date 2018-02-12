@@ -9,7 +9,7 @@ Given this observation by a wise Egyptologist it is even more astonishing that w
 𓅓 mñωw  enigma :  
 𓅓 **im**: in, en, ɘn, im  
 𓅓 **mi**: mit=com=with  
-𓅓 *im* prefix **~ing** (im Tanze —> dancing)  
+𓅓 **im** prefix **~ing** (im Tanze —> dancing)  
 𓅓 **µo**  don’t … negation at start of sentence  
 𓅓 **mano** 𓂜 negation (keltic/gaelic)  
 𓅓𓅓->𓅔 ‘mn': **among**   (𓅓𓅓𓂝 etc variants giving the ‘o’)  
