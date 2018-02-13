@@ -1,12 +1,12 @@
 “Prepositions are among the most idiosyncratic words of any language. Often it is impossible to translate the prepositions of one language exactly into those of another.”  
 Given this observation by a wise Egyptologist it is even more astonishing that we can grasp most Egyptian prepositions just by looking at their alphabetic values, at least if we know some German and very basic Spanish and (à) French:  
 
-[[𓏏]] **t**	to  
-[[𓈖]] **n**	an (of, belonging to, for), na’ (nach, to), in (time)  
-[[𓂋]] **r**	 à (french) at, re, vers, towards, as for, from, so that, to, until  
-[[𓂜]] **nə** no negation (also 𓂜𓈖 non, not 𓂜𓏏 anti-  ⲁⲧ- , ⲁⲑ-)  
-[[𓏇]] **mi**lk ꟿi ~ wie / like / similak similar misma  
-[[𓅓]] mñωw  enigma :  
+[𓏏](𓏏) **t**	to  
+[𓈖](𓈖) **n**	an (of, belonging to, for), na’ (nach, to), in (time)  
+[𓂋](𓂋) **r**	 à (french) at, re, vers, towards, as for, from, so that, to, until  
+[𓂜](𓂜) **nə** no negation (also 𓂜𓈖 non, not 𓂜𓏏 anti-  ⲁⲧ- , ⲁⲑ-)  
+[𓏇](𓏇) **mi**lk ꟿi ~ wie / like / similak similar misma  
+[𓅓](𓅓) mñωw  enigma :  
 𓅓 **im**: in, en, ɘn, im  
 𓅓 **mi**: mit=com=with  
 𓅓 **im**: prefix **~ing** (im Tanze —> dancing)  
@@ -41,12 +41,12 @@ combined:
 𓏏𓏏 ‘**that’**  or  𓏏𓏏 tit 𓂑𓂑 = 𓃀𓏏𓄹 (bust/breast)  
 
 
-[Hr] [[𓁷]]𓂋 ob/car(french) since, over, before, until, kartam ⇔  
-[Kr] [[𓇥]]𓂋 corear, corner (at an end), carry offer->over (done)  
-[Xr] [[𓌨]]𓂋 under, care of, carrying (holding, possessing) ~ 𓎡𓂋 ~ 
-[xr] [[𓐍]]𓂋 sûr, share, carry with, near, under (a king), to, by (of agent) 
-⇔ circa? 
+[Hr] [𓁷](𓁷)𓂋 ob/car(french) since, over, before, until, kartam ⇔  
+[Kr] [𓇥](𓇥)𓂋 corear, corner (at an end), carry offer->over (done)  
+[Xr] [𓌨](𓌨)𓂋 under, care of, carrying (holding, possessing) ~ 𓎡𓂋 ~  
+[xr] [𓐍](𓐍)𓂋 sûr, share, carry with, near, under (a king), to, by (of agent)  
+⇔ circa?  
 
 𓇋 𓅱 [𓂜](𓂜) 𓍘  𓇋 	anti (what is not)  
 
-𓎛𓈖𓂝 heno 还 hái  和 hé  河hé=𓈖  (Chilli con carne etc)  ham@Persian
+𓎛𓈖𓂝 heno 还 hái  和 hé  河hé=𓈖  (Chilli con carne etc)  ham@Persian  
