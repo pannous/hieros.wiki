@@ -7,7 +7,7 @@ Egyptian offers no evidence here:
 𓋫 𓅨||larboard|?  
 
 Unless we read 𓋴 as Γ (gamma) and 𓏏 demi as δemi (semi)  
-𓋴 𓏏 𓏏||pour (water)| g.s.s = giess Guss Guß gush <?> Goth God? vs  
+𓋴 𓏏 𓏏||pour (water)| g.s.s = giess Guss Guß gush <?> Goth God? vs γith jizz
 𓋴 𓏏 𓏏||pour (water)| s.t.t = schütt ++ / shoot vs  
 𓊃 𓍿||make libation, pour out (water)|s.th = schütt ++ / shoot  
 [𓄝](𓄝) 𓏏 𓇋 𓇋 𓈗||pour (water)|shyt: Schütt, shoot, shed ++ / anάchυs.ις ana.chys ⇔ Schüssel schieß shoot schüth!  
