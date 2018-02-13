@@ -38,12 +38,6 @@ Compare "possessive adjectives"
 -[[𓏌]][[𓅱]] -URN! nord-> northern 𓎔𓎛𓅱𓇇
  Late reading of «𓏌» as «o» meaning 'of'
 
-Der Gin der Genie.
-Del Gin del Genie.
-Al gin al genie.
-Genial
- 
-
 [Plural](Plural) 𓏪 ‘thir3’ 𓈖𓏪 n.thir⇨unser   ω+𓋴+𓂋  
 [Dual](dual)  
 
@@ -69,5 +63,22 @@ Berber  nat/nath⋍nas: natche (𓈖𓏏-je) natta (𓈖𓏏-ta) nasse (𓈖𓏏
 Again, this may not forbid links to European languages, rather hint to basal Egyptian intermediate or root forms.  
 
 Oddity: compare Berber natta - هو  with 𓆑 φ pthn⋍s*n:  φίδιn python snake  
+
+𓏏 𓄿  der / dlar : reflexive 'that'
+
+Grammatical semantic and phonetic continuum
+
+Der Gin der Genie.  
+Del Gin del Genie.
+De Gin 的 Genie
+Le Gin de la Genie.
+Al gin al genie.
+El gin El genie.
+All Genie All Wissend.
+Genial Alwis Elvis 
+Almighty All-Vater 𓎟 𓊪 𓏏 𓇯 
+Alice Queeneth Potanz 𓎟 𓏏 𓆗 𓊪 𓏏 𓇯 
+
+
 
 Next: [Interrogatives](Interrogatives) / Reflexives  
