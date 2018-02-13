@@ -1,8 +1,8 @@
 Adjectives and adverbs are not fully developed, but rather used nominatively, yet often marked with these suffixes:
 
 -★hearty -artig -hath -ate -[[𓄣]] ♡𓄤  (chicken-heart𓄣=fearful)  affectionate
--tig -ty -de -y -𓍘𓏤 -𓏭 -𓏮 -𓇋𓇋 -ta -ed -et -ter -𓏛 
--ious -nurwn -𓏌𓅱 -on -ion
+-tig -ty -de -y -𓍘𓏤 -𓏭 -𓏮 -𓇋𓇋 -ta -ed -et -ter -𓏛 -thern 
+-ious -nurwn -𓏌𓅱 -on -ion -[[𓏌]]𓅱 -URN!  nord-> northern
 -mend -mind [𓏇](𓏇)[𓄣](𓄣) -mi -mos -mo  vraiment vachement (similar) -wie -wy -y [𓏇](𓏇) 
 -like -lig -lich -lieb -ly -y -ig [𓏇](𓏇)𓄣♡ -𓏭 -𓏮 -𓇋𓇋?   
 -some [𓄥](𓄥)  
@@ -37,10 +37,15 @@ become intimate 𓅧𓈎𓂻 𓄣𓏤  shekeln@DE / fug/shag@EN / shagal@SEM -> 
 
 Adjectives verbs and nomen are often interchangable
 𓎛 𓇉 𓄿 𓊪 𓏛 secret, mysterious
+𓎔 𓏏 𓏮 𓈇||(adj.) northern|
 𓎛 𓊵 𓏏 𓊪 content, pleased, gracious 
 𓍑 𓄿 𓏴 𓏤 contentious
 𓍍 𓅱 𓏛 𓄣 𓏤 ingenious
 𓋴 𓅱 𓋴 𓐍 𓎸 𓏛 spacious
 𓋴 𓃀 𓈎 𓂾  splendid
+[[𓌴]] 𓏛  new (adj. and v.) neuern
+𓌷 𓂝 𓏜||(adj. and v.) true
+𓍋 𓅓 𓂋 𓅪||(adj.) sick
+𓍯 𓆓 𓇆||(adj.) fortunate
 
 [[causative]] 𓋴 se
