@@ -2,16 +2,14 @@ schinden <> hindern
 
 | glyph |meaning|note|
 |-----------------|----|----|
-𓎛 𓆰 𓈖 𓎛 𓂽|hinder, detain|
-𓎛 𓆰 𓈖 𓎛 𓂽|hinder, detain|hinher hernhirn
 𓎛𓆰𓈖𓎛𓆰𓈖𓂽 |hinder, detain|hindern ENDE++ / hinher / ⇔control
+𓎛 𓆰 𓈖 𓎛 𓂽|hinder, detain|hinher hernhirn
 𓎛 𓆰 𓈖 𓆰 𓈖 𓂻|hinder, detain|hin'ir ~ hinder
 𓍲 𓈖 𓏏 𓍢|sheriff|Gendarm+++ / Schinder?
-𓇋 𓆛 𓈖 𓋴 𓏏 𓂾|calf (of leg), shank, thigh, hind-leg|hinsetzen Bein
 𓋴 𓇋 𓆛 𓈖 𓂧 𓅪|© make miserable    -vål|schinden DE ++
 𓋴 𓇋 𓆛 𓈖 𓂻|© wait (for)|schinden (Zeit) DE ++ / ⇔
 𓋴 𓆄 𓅱 𓅪|© lose (by theft)   -vål|shun Schand Schind
-𓆓 𓈖 𓎛 𓂾|upper part of hind leg, ham|
+𓆓 𓈖 𓎛 𓂾|upper part of hind leg, ham| shank Schinken ++
 𓆓 𓈖 𓋴 𓍘 𓏜|heavy, overburdened (of stomach), weighty|
 𓆓 𓈖 𓂧 𓄃|wrath|Schand!
 𓆓 𓈖 𓂧 𓄃|be angry (ƒ?)|schindend ++ / schind-herz / angry im sinne von wütend im sinne von böses-tuend ++ OK
@@ -24,8 +22,9 @@ schinden <> hindern
 𓐍 𓈖 𓂧 𓂾 𓂻|tread (ways etc), tread down (foes), offend ?|
 𓐍 𓈖 𓂧 𓂾 𓄹| lower part, calf of leg|Schindbein / khinter-po / Hintern +-
 𓎡 𓆑 𓄿 𓄖|hinder parts (of bird), bottom (of jar), base (of abscess)| ≠kopfa tachath sheresh
-𓅱 𓋴 𓍿 𓈖 𓂾 𓂻|be unhindered
-𓅓 𓅱 𓋴 𓍿 𓈖 𓂻|unhindered, with free access|
+𓅱 𓋴 𓍿 𓈖 𓂾 𓂻|be unhindered| un-schindir un-hindered ++
+𓅓 𓅱 𓋴 𓍿 𓈖 𓂻|unhindered, with free access| moun-schindir un-hindered ++
+𓇋 𓆛 𓈖 𓋴 𓏏 𓂾|shank, calf (of leg), thigh, hind-leg|Schienbein <> hinsetzen--
 𓇋 𓈖 𓏏 𓍢|fetter|'inten / finten / hindern
 𓇋 𓆛 𓈖 𓏏|hinder, linger   XxX|
 𓇋 𓋴 𓈎|hinder, linger, wait (for)|esqu
