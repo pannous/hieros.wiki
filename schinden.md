@@ -16,7 +16,7 @@ schinden <> hindern
 𓆓 𓈖 𓂧 𓄃|wrath|Schand!
 𓆓 𓈖 𓂧 𓄃|be angry (ƒ?)|schindend ++ / schind-herz / angry im sinne von wütend im sinne von böses-tuend ++ OK
 𓆓 𓈖 𓂧 𓄃|(v. trans.) subdue|schänden
-𓈙 𓏏 𓍃 𓅓 𓅯 𓀁|hostility| Schinden   ال𓅯  عداوة𓈙𓏏𓍃𓅓 !!  right-to-left
+𓈙𓏏𓍃𓅓𓅯𓀁|hostility| Schinden   ال𓅯  عداوة𓈙𓏏𓍃𓅓 !!  right-to-left
 𓈙 𓏏 𓍃 𓅓 𓅯 𓀁|be quarrelsome|shdom_?? / shitverfluchter
 𓈙 𓏏 𓍃 𓅓 𓅯 𓀜|hostility|Schinden
 𓐍 𓈖 𓂧 𓂻|tread (ways etc), tread down (foes), offend ?| Schinden|++ <> send
