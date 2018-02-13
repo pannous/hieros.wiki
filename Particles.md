@@ -1,6 +1,8 @@
 (non) enclitic Particles Interjections
 
-𓄿|ah!|enclitic particle|er 'äh' / er-scratch / er-scrape / ah : er- / κλείω ‎(kleíō, “I sheathe, shut, Scheide”) ⇔
+|glyph|phon|meaning|note|
+|-----|----|-------|----|
+𓄿|ah!|enclitic particle|er 'äh' ⇔
 𓎛 𓄿|ha!|(non enclitic part.) would that !, O !|Ha! Harr! Hä?
 𓎛 𓅱 𓏮|how!|(non - enclitic part.) would that !|how!
 𓎛 𓅱|how!|(non enclitic part.) would that !|
