@@ -41,11 +41,12 @@ combined:
 𓏏𓏏 ‘**that’**  or  𓏏𓏏 tit 𓂑𓂑 = 𓃀𓏏𓄹 (bust/breast)  
 
 
-[Hr] 𓁷𓂋 car(french) since, before, until, kartam ⇔  
-[Xr] 𓌨𓂋 *care* of, under care, carrying (holding, possessing) ⇔ circa?  ~ 𓎡𓂋|𓐍𓂋  
-[xr] 𓐍𓂋 sûr, share, carry with, near, under (a king), to, by (of agent) ~ [Xr] 𓌨𓂋  
-[Kr] 𓇥𓂋 corear, corner (at an end), carry offer->over (done)  
+[Hr] [[𓁷]]𓂋 ob/car(french) since, over, before, until, kartam ⇔  
+[Kr] [[𓇥]]𓂋 corear, corner (at an end), carry offer->over (done)  
+[Xr] [[𓌨]]𓂋 under, care of, carrying (holding, possessing) ~ 𓎡𓂋 ~ 
+[xr] [[𓐍]]𓂋 sûr, share, carry with, near, under (a king), to, by (of agent) 
+⇔ circa? 
 
 𓇋 𓅱 [𓂜](𓂜) 𓍘  𓇋 	anti (what is not)  
 
-𓎛𓈖𓂝  还 hái  和 hé  河hé=𓈖  	(Chilli con carne etc)  ham@Persian
+𓎛𓈖𓂝 heno 还 hái  和 hé  河hé=𓈖  (Chilli con carne etc)  ham@Persian
