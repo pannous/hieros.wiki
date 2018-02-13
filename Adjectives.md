@@ -1,7 +1,8 @@
 Adjectives and adverbs are not fully developed, but rather used nominatively, yet often marked with these suffixes:
 
--★hearty -artig -hath -[[𓄣]] ♡𓄤  (chicken-heart𓄣=fearful)  
--tig -ty -de -y -𓍘𓏤 -𓏭 -𓏮 -𓇋𓇋    
+-★hearty -artig -hath -ate -[[𓄣]] ♡𓄤  (chicken-heart𓄣=fearful)  affectionate
+-tig -ty -de -y -𓍘𓏤 -𓏭 -𓏮 -𓇋𓇋 -ta -ed -et -ter -𓏛 
+-ious -nurwn -𓏌𓅱 -on -ion
 -mend -mind [𓏇](𓏇)[𓄣](𓄣) -mi -mos -mo  vraiment vachement (similar) -wie -wy -y [𓏇](𓏇) 
 -like -lig -lich -lieb -ly -y -ig [𓏇](𓏇)𓄣♡ -𓏭 -𓏮 -𓇋𓇋?   
 -some [𓄥](𓄥)  
@@ -33,3 +34,13 @@ stätte->steady𓊨𓍘𓇋  𓆓𓂧𓊽  𓆓𓏏𓏤𓆓𓏏𓇾
 become intimate 𓅧𓈎𓂻 𓄣𓏤  shekeln@DE / fug/shag@EN / shagal@SEM -> shakey
 
 肥 féi ⇨ 肥​的 féi-de = fettig  
+
+Adjectives verbs and nomen are often interchangable
+𓎛 𓇉 𓄿 𓊪 𓏛 secret, mysterious
+𓎛 𓊵 𓏏 𓊪 content, pleased, gracious 
+𓍑 𓄿 𓏴 𓏤 contentious
+𓍍 𓅱 𓏛 𓄣 𓏤 ingenious
+𓋴 𓅱 𓋴 𓐍 𓎸 𓏛 spacious
+𓋴 𓃀 𓈎 𓂾  splendid
+
+[[causative]] 𓋴 se
