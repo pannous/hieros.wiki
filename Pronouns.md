@@ -15,7 +15,20 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|tn 		|ton,thine  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|sn 		|semn⋍them  
 
-Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** as directional **An**rede (address), compare with ancient greek ἦστ (n?)este forms. The first person form is irregular with variants of 𓅱𓈖𓎡 moi,mon,mine,we,uck…  
+The first person form is irregular with variants of 𓅱𓈖𓎡 moi,mon,mine,we,uck…  
+
+Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** as directional **An**rede (address), compare with ancient greek ἦστ (n?)este forms. Possesive pronouns are similar:
+
+𓏏 𓄿 𓇋 𓇋 𓀀 der/die Meine  
+𓏏 𓄿 𓇋 𓇋 𓎡 der/die Deine  
+𓏏 𓄿 𓇋 𓇋 𓆑der/die Seine  
+𓏏 𓄿  der 
+𓏏 𓅱 𓇋 𓇋 die (this)
+𓏏 𓅱 𓍿 𓈖 𓏥 Dein (your)
+𓏏 𓆑 diesen (this)
+𓏏 𓆑 𓄿 dieser (dort) that (over there)
+
+
 
 The hypothesized ancient forms of the ‘letters’  𓆑 𓎡 𓇋 𓅱 (see [Alphabet](Alphabet) and [Axioms](Axioms)) with slight shifts and dangling connotations play well into the above table:  
 [𓆑](𓆑) φ pthn⋍s*n:  φίδιn python snake [usually simple transcribed as ‘f’]  
