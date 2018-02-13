@@ -4,7 +4,7 @@ schinden <> hindern
 |-----------------|----|----|
 𓎛 𓆰 𓈖 𓎛 𓂽|hinder, detain|
 𓎛 𓆰 𓈖 𓎛 𓂽|hinder, detain|hinher hernhirn
-𓎛 𓆰 𓈖 𓎛 𓆰 𓈖 𓂽|hinder, detain|hindern ENDE++ / hinher / ⇔control
+𓎛𓆰𓈖𓎛𓆰𓈖𓂽 |hinder, detain|hindern ENDE++ / hinher / ⇔control
 𓎛 𓆰 𓈖 𓆰 𓈖 𓂻|hinder, detain|hin'ir ~ hinder
 𓍲 𓈖 𓏏 𓍢|sheriff|Gendarm+++ / Schinder?
 𓇋 𓆛 𓈖 𓋴 𓏏 𓂾|calf (of leg), shank, thigh, hind-leg|hinsetzen Bein
