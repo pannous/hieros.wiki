@@ -17,6 +17,12 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 
 The first person form is irregular with variants of 𓅱𓈖𓎡 moi,mon,mine,we,uck…  
 
+The hypothesized ancient forms of the ‘letters’  𓆑 𓎡 𓇋 𓅱 (see [Alphabet](Alphabet) and [Axioms](Axioms)) with slight shifts and dangling connotations play well into the above table:  
+[𓆑](𓆑) φ pthn⋍s*n:  φίδιn python snake [usually simple transcribed as ‘f’]  
+[𓎡](𓎡) *tcu: Kelle/cup/tasse [alt] vs jug, jar  
+[𓇋](𓇋) *fe feather/vieh ⇨ ve / we  
+[𓅱](𓅱) µω:= u, uu, w, ‘un, ‘en, mwn  
+
 Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** as directional **An**rede (address), compare with ancient greek ἦστ (n?)este forms. Possesive pronouns are similar:
 
 𓏏 𓄿 𓇋 𓇋 𓀀 der/die Meine  
@@ -28,13 +34,15 @@ Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar t
 𓏏 𓆑 diesen (this)
 𓏏 𓆑 𓄿 dieser (dort) that (over there)
 
+Compare "possessive adjectives" 
+-[[𓏌]][[𓅱]] -URN! nord-> northern 𓎔𓎛𓅱𓇇
+ Late reading of «𓏌» as «o» meaning 'of'
 
-
-The hypothesized ancient forms of the ‘letters’  𓆑 𓎡 𓇋 𓅱 (see [Alphabet](Alphabet) and [Axioms](Axioms)) with slight shifts and dangling connotations play well into the above table:  
-[𓆑](𓆑) φ pthn⋍s*n:  φίδιn python snake [usually simple transcribed as ‘f’]  
-[𓎡](𓎡) *tcu: Kelle/cup/tasse [alt] vs jug, jar  
-[𓇋](𓇋) *fe feather/vieh ⇨ ve / we  
-[𓅱](𓅱) µω:= u, uu, w, ‘un, ‘en, mwn  
+Der Gin der Genie.
+Del Gin del Genie.
+Al gin al genie.
+Genial
+ 
 
 [Plural](Plural) 𓏪 ‘thir3’ 𓈖𓏪 n.thir⇨unser   ω+𓋴+𓂋  
 [Dual](dual)  
