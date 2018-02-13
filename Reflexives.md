@@ -10,8 +10,8 @@ Reflexive & Interrogative [[Pronouns]]
 𓏏 𓆑 𓄿 dieser (dort) that (over there)  
 𓏇 𓏏 𓏏 𓏛 like that 
 
-|english|hieroglyphs|approximation|cognates|  
-|-------|-----------|-------------|--------|  
+|hieroglyphs|meaning|cognates|  
+|-----------|-------------|--------|  
 𓈖 𓏏 𓏏||that|anthat <> ante
 𓈖 𓏏 𓊪 𓏲||it is the fact that.......|ante whun
 𓈖 𓆑||(demon.) that, those|
