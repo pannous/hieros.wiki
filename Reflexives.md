@@ -1,9 +1,27 @@
 Reflexive & Interrogative [[Pronouns]]
 
+𓏏 𓄿 **der** (that)
+𓏏 𓄿 𓇋 𓇋 𓀀 der/die Meine
+𓏏 𓄿 𓇋 𓇋 𓎡 der/die Deine
+𓏏 𓄿 𓇋 𓇋 𓆑der/die Seine
 𓏏 𓅱 𓇋 𓇋 die (this)  
 𓏏 𓅱 𓍿 𓈖 𓏥 Dein (your)  
 𓏏 𓆑 diesen (this)  
 𓏏 𓆑 𓄿 dieser (dort) that (over there)  
+𓏇 𓏏 𓏏 𓏛 like that 
+
+|english|hieroglyphs|approximation|cognates|  
+|-------|-----------|-------------|--------|  
+𓈖 𓏏 𓏏||that|anthat <> ante
+𓈖 𓏏 𓊪 𓏲||it is the fact that.......|ante whun
+𓈖 𓆑||(demon.) that, those|
+𓈖 𓆑||(demon.) that, those  G|na'then nar+den -- / nause ⇔ those / Unsinn, Niesen / nilosn ⇔ los ...
+𓈖 𓆑 𓀁||wrongfully|Unsinn ++ / nvadim ظالم / nesprávný / ^^^ e.g. those ^^^
+𓈖 𓆑 𓂝 𓂻||remove|nevor ? / aphαnic aphan / ?⇔un-sen
+𓈖 𓆑 𓄿||(demon.) that, those| 那儿哪
+𓃹 𓈖 𓏏||(non-enclitic part.) that|sent / thant / that / snat / net / neth / ⇔
+
+
 
 variations of the same or similar (reflexive) who(s):  
 
