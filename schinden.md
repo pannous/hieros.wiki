@@ -1,7 +1,7 @@
 schinden <> hindern
 
-| glyph |phon|meaning|note|
-|-----------------|----|-------|----|
+| glyph |meaning|note|
+|-----------------|----|----|
 𓎛 𓆰 𓈖 𓎛 𓂽|hinder, detain|
 𓎛 𓆰 𓈖 𓎛 𓂽|hinder, detain|hinher hernhirn
 𓎛 𓆰 𓈖 𓎛 𓆰 𓈖 𓂽|hinder, detain|hindern ENDE++ / hinher / ⇔control
