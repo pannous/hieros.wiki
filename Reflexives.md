@@ -27,7 +27,7 @@ variations of the same or similar (reflexive) who(S):
 
 |english|hieroglyphs|approximation|cognates|  
 |-------|-----------|-------------|--------|  
-who? what? |  𓊪   𓅱	|phoo / whou|  who  𓈖𓏏𓅱
+who? what? |  𓊪   𓅱	|phoo / whou|  who  𓈖𓏏𓅱  
 who / what | 𓊪   𓏏   𓂋|whother| ’what are’, welcher, wos, was  
 this, the|  𓊪   𓅮   𓄿 	|whoδer | what, which, welcher, was, ob-der, who’er wer  
 this, which |   𓊪   𓅱	|whoun| whom, when, one, wo (bad German for ‘which‘)  

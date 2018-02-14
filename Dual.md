@@ -1,13 +1,13 @@
-A grammatical form between singular and [[plural]],  
+A grammatical form between singular and [plural](Plural),  
 the dual is preseved in some [european](PIE) languages.  
 In Egyptian it is written as 𓏮 𓏭 𓇌 𓇋𓇋, read as ee,ei,ii,j  
 In [Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European_nominals) it has forms of -h₁e -ih₁ -oyh₁  
-In Arabic, bahr**ayn** is the [dual](dual) form of bahr ("sea") Bach->Bahrain->Bäche Baqua [Bug](https://en.wikipedia.org/wiki/Bug_River)  
-The late reading of 𓏭 𓇌 [[𓇋]]𓇋 as **ay** is consistent with the Arabic bahrayn
+In Arabic, bahr**ayn** is the [dual](Dual) form of bahr ("sea") Bach⇨Bahrain⇨Bäche Baqua [Bug](https://en.wikipedia.org/wiki/Bug_River)  
+The late reading of 𓏭 𓇌 [𓇋](𓇋)𓇋 as **ay** is consistent with the Arabic bahrayn  
 
 There is a tendency for the loss of the dual as a productive form in later Egyptian.  
 
-Provocative reading:  suffix [[𓏮]] as *di* *ti* or bi [[𓏭]] 𓇌 [[𓇋]]𓇋
+Provocative reading:  suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [𓇋](𓇋)𓇋  
 
 [𓃀](𓃀) Ein Bein (1 foot 1 podOn 1 podUs) on/as/us=1 eins  
 [𓂾](𓂾)[𓃀](𓃀) Beide Beine (2 poDi/feet) di=2  
@@ -29,18 +29,18 @@ bi/du/tu [𓏏](𓏏)𓏏 as syllable for duality already was present in Egypt:
 2 𓌢 ꜩwin  T22 twin, zwein cin@coptic kin gyn snw/ßwn@EGY𐠮𐠯 @Cypr çun@Albany  
 2 ta’owm=twin@SEM  
 2 𓌢𓏌𓏮 cwn ⇔ gon kin cen: incense = [𓊹](𓊹)An.𓌢ꜩ.𓈖n.𓍿c.𓂋r𓆴𓈒𓏥 [𓍑](𓍑)[𓊮](𓊮)  
-2 toon 𓍃 don't <- SchlitTen
+2 toon 𓍃 don't ⇦ SchlitTen  
 2 Shatwom 𓈙𓍃 שְׁתַּיִם sTwomn 𐎘𐎐𐎎 𓍏?  
 2 duo 多 duō  
-2 tu 𓇑𓇑 [Nature](Nature) = 𓈖𓇑𓇑𓏏[𓇳](𓇳) nattura (𐦌NE 𓇑𓇑tu 𓇓shu 出chū 屮chè 子zi ) 
+2 tu 𓇑𓇑 [Nature](Nature) = 𓈖𓇑𓇑𓏏[𓇳](𓇳) nattura (𐦌NE 𓇑𓇑tu 𓇓shu 出chū 屮chè 子zi )  
 see [numbers](Numbers), [cosmos](cosmos)  
-2 tit [𓏏](𓏏) dad=breast
+2 tit [𓏏](𓏏) dad=breast  
 
-[𓏏](𓏏)𓏏|B'D'T| [dual](dual) dough/teig D/Telle breδt breast/tit𓏏𓏏  
+[𓏏](𓏏)𓏏|B'D'T| [dual](Dual) dough/teig D/Telle breδt breast/tit𓏏𓏏  
 bone 𓌠𓏤 vs 𓌟𓏤 Nepthune?  
 
 Contrast with [Plural](Plural) -n -en -men vs dual -mwn -𓅱  
 2 Snwi 𓈙𓈖𓅱𓇋 - zwei 水 shuǐ šina@Akkat eth’nen@Arab  
 2 min 𓏠𓈖𓅱  𒋰 𒈫 MIN 门 門 mén vs many [𓏠](𓏠) smni cmwin twin ?  
-2 min 𓏠𓈖𓅱  𒋰 𒈫 MIN 门 門 mén vs many [𓏠](𓏠) 𓅱 -mun -mwn -wn -w   
+2 min 𓏠𓈖𓅱  𒋰 𒈫 MIN 门 門 mén vs many [𓏠](𓏠) 𓅱 -mun -mwn -wn -w  
 In Arabic, bahrayn is the dual form of bahr ("sea")  

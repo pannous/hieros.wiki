@@ -1,1 +1,1 @@
-[[𓄤]] schön=fair
+[𓄤](𓄤) schön=fair  

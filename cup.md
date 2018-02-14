@@ -1,1 +1,1 @@
-[[𓎡]] Letter c / k
+[𓎡](𓎡) Letter c / k  

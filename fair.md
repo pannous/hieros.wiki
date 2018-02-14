@@ -1,2 +1,2 @@
-1. [[nefer]] schön=fair
-2. [[faire]] (do)
+1. [nefer](nefer) schön=fair  
+2. [faire](faire) (do)  
