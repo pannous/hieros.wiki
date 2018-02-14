@@ -1,4 +1,13 @@
-Preseved in some [european](PIE) languages, there is a tendency for the loss of the dual as a productive form in later Egyptian.  
+As a grammatical form between singular and [[plural]], the dual is preseved in some [european](PIE) languages.
+
+In PIE it has forms of -h₁e -ih₁ -oyh₁  
+In Egyptian it is written as 𓏮 𓏭 𓇌 𓇋𓇋, read as ee,ii,j  
+In Arabic, bahr**ayn** is the [dual](dual) form of bahr ("sea")  
+The late reading of 𓏭 𓇌 [[𓇋]]𓇋 as **ay** is consistent with the Arabic bahrayn
+
+There is a tendency for the loss of the dual as a productive form in later Egyptian.  
+
+Provocative reading:  suffix [[𓏮]] as *di* *ti* or bi [[𓏭]] 𓇌 [[𓇋]]𓇋
 
 [𓃀](𓃀) Ein Bein (1 foot 1 podOn 1 podUs) on/as/us=1 eins  
 [𓂾](𓂾)[𓃀](𓃀) Beide Beine (2 poDi/feet) di=2  
