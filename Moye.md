@@ -19,4 +19,4 @@ D7  𓁿 creye rain rayn rays
 𓌶 Ma(Ur)  𓌷  
 
 
-𓅓 𓂟|lo!|(non-enclitic) behold| mvoi! ja mai! 目 mù!
+𓅓 𓂟|mo!lo!|(non-enclitic) behold| mvoi! ja mai! 目 mù!
