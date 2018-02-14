@@ -1102,7 +1102,7 @@
 |-  
 | <hiero>M17A</hiero> || M17A || U+131CC || &#x131CC; ||   ||   ||  
 |-  
-| <hiero>M18</hiero> || M18 || U+131CD || &#x131CD; || i(i)<br>it  || (flowering) reed (=rush) with legs  
+| <hiero>M18</hiero> || M18 || U+131CD || &#x131CD; || i(I)<br>it  || (flowering) reed (=rush) with legs  
   || combined sound-sign, [determinative](determinative) for ''i(+i)''; ''come, to come, coming, etc''  
 
 |-  
@@ -1173,7 +1173,7 @@
 | <hiero>M38</hiero> || M38 || U+131E7 || &#x131E7; ||   ||   ||  
 |-  
 | <hiero>M39</hiero> || M39 || U+131E8 || &#x131E8; || 1-[(dj)r]<br>2-dma-(to-gather)<br>--<br>([Egyptian biliteral signs|bil.](Egyptian biliteral signs|bil.))<br>djr-(equivalent)  || Basket<br>of Fruit  
-  || 1. see "Bundle of Flax"; <br>2. interchangeable with 'Bundle of Flax', [Egyptian biliteral signs|bil.](Egyptian biliteral signs|bil.) ''(dj)r''; <br>3A. [Determinative](Determinative); 3B. for the [Decree of Canopus](Decree of Canopus), used once, line 18, for [Egyptian language](Egyptian language) ''rd'', (to grow, to flourish, to spring up, to spread out) <hiero>D21:D46-Z3-M2</hiero> as a replacement for the "Garland"-(3-Plants-Bundle), ''"...., and the great processional festival of the Goddess [Bastet|Bast](Bastet|Bast), because the time for the in-gathering of all the crops, and the [Season of the Inundation|inundation of the](Season of the Inundation|inundation of the) [Nile|Nile (River)](Nile|Nile (River)) taketh place therein. ...."''<ref>Budge, 1989, (1929), ''The Rosetta Stone,'' p. 288-289.</ref>  
+  || 1. see "Bundle of Flax"; <br>2. interchangeable with 'Bundle of Flax', [Egyptian biliteral signs|bil.](Egyptian biliteral signs|bil.) ''(dj)r''; <br>3A. [Determinative](Determinative); 3B. for the [Decree of Canopus](Decree of Canopus), used once, line 18, for [Egyptian language](Egyptian language) ''rd'', (to grow, to flourish, to spring up, to spread out) <hiero>D21:D46-Z3-M2</hiero> as a replacement for the "Garland"-(3-Plants-Bundle), ''"...., and the great processional festival of the Goddess [Bastet|Bast](Bastet|Bast), because the time for the in-gathering of all the crops, and the [Season of the Inundation|inundation of the](Season of the Inundation|inundation of the) [Nile|Nile (river)](Nile|Nile (river)) taketh place therein. ...."''<ref>Budge, 1989, (1929), ''The Rosetta Stone,'' p. 288-289.</ref>  
 
 |-  
 | <hiero>M40</hiero> || M40 || U+131E9 || &#x131E9; ||   ||   ||  
@@ -2141,7 +2141,7 @@
 |-  
 | <hiero>V27</hiero> || V27 || U+1339A || &#x1339A; ||   ||   ||  
 |-  
-| <hiero>V28</hiero> || V28 || U+1339B || &#x1339B; || ḥḥ  || 'eternity'<br>a-long-[time period|timeperiod](time period|timeperiod)<br>wick-[Ra](Ra)-wick<br>God-[Huh (god)|Huh](Huh (god)|Huh)  
+| <hiero>V28</hiero> || V28 || U+1339B || &#x1339B; || ḥḥ  || 'eternity'<br>a-long-[time period|timeperiod](time period|timeperiod)<br>wick-[Ra](ra)-wick<br>God-[Huh (god)|Huh](Huh (god)|Huh)  
   || eternity, or "a long time period"; (variations of timeperiods, with tweaks of the seated man holding [renpet](renpet)-constructs)  
 
 |-  
@@ -2288,7 +2288,7 @@
 | <hiero>X5</hiero> || X5 || U+133D5 || &#x133D5; ||   ||   ||  
 |-  
 | <hiero>X6</hiero> || X6 || U+133D6 || &#x133D6; || p3t<br>([phoneme](phoneme) '''p3''')  || loaf-with-decoration  
-  || 1. [Determinative](Determinative) for the 'decorated bread loaf', ''p3t''; [phonogram (linguistics)|phoneme](phonogram (linguistics)|phoneme) for ''p3''; meanings of: stuff, matter, substance; for 'bread': dough, cake, bread, offering, food, product; <br>2. for the "primordial god(s)": "Pauti", <hiero>G40-X6:X6-(or)-X6:X1*Z4-R8-R8-R8-R8-R8-R8</hiero><br>(many spelling versions)  
+  || 1. [Determinative](Determinative) for the 'decorated bread loaf', ''p3t''; [phonogram (linguistics)|phoneme](phonogram (linguistics)|phoneme) for ''p3''; meanings of: stuff, matter, substance; for 'bread': dough, cake, bread, offering, food, product; <br>2. for the "primordial god(S)": "Pauti", <hiero>G40-X6:X6-(or)-X6:X1*Z4-R8-R8-R8-R8-R8-R8</hiero><br>(many spelling versions)  
 
 |-  
 | <hiero>X6A</hiero> || X6A || U+133D7 || &#x133D7; ||   ||   ||  

@@ -246,7 +246,7 @@ F16|𓄏|po ||horn
 F17|𓄐|pull||combination of  F16 with vase from which water flows  
 F18|𓄑|tusk|Zahn|tusk  
 F19|𓄒|jaw||lower jaw-bone of ox  
-F20|𓄓|Zunge|waitch|tongue, longue, lingue|(l)ONGUE||||  
+F20|𓄓|Zunge|waitch|tongue, longue, lingue|(P*L)ONGUE||||  
 F21|𓄔|Ohr|ear|ear of bovine  
 F21A|𓄕|||  
 F22|𓄖|hock|Heck|hind-quarters of lion  
@@ -419,7 +419,7 @@ M10|𓆹||tør|lotus bud with straight stem
 M10A|𓆺|||  
 M11|𓆻|||flower on long twisted stalk  
 M12|𓆼|Tau.greif|tau|lotus plant  
-M13|𓇅|(g)rein|reed|papyrus  
+M13|𓇅|(G)rein|reed|papyrus  
 M13A|𓇅|(sc)writ|rich|reed  
 M14|𓇆|reach|ridj|combination of  M13 and  I10  
 M15|𓇇||har|clump of papyrus with buds  
@@ -693,7 +693,7 @@ S18|𓋧||sanes?|necklace with counterpoise
 S19|𓋨|treasurer|sari?|necklace with seal from side|T1 𓌆||||  
 S20|𓋩|Sakri||necklace with seal from front  
 S21|𓋪|ring||ring  
-S22|𓋫|scat||shoulder-knot||(s)cat/setht|||  
+S22|𓋫|scat||shoulder-knot||(S)cat/setht|||  
 S23|𓋬|MaTh.MaTch|mathe|knotted cloth  
 S24|𓋭|vice – versa|face|girdle knot  
 S25|𓋮|price|preuß|garment with ties  

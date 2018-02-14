@@ -48,6 +48,6 @@ Adjectives verbs and nomen are often interchangable
 𓌷 𓂝 𓏜||(adj. and v.) true  
 𓍋 𓅓 𓂋 𓅪||(adj.) sick  
 𓍯 𓆓 𓇆||(adj.) fortunate  
-𓊃 𓈙 𓏏 𓍔 𓄿 𓅱 𓏜 secretly  vs 𓊃 𓈙 𓏏 𓍔 𓏜
+𓊃 𓈙 𓏏 𓍔 𓄿 𓅱 𓏜 secretly  vs 𓊃 𓈙 𓏏 𓍔 𓏜  
 
 [causative](causative) 𓋴 se  
