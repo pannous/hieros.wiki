@@ -19,7 +19,7 @@ Again the most ancient reading of [𓅱](𓅱) might have been -*mwn* -mun -men
 [dual](dual) 𒋰 𒈫 MIN 门 門 mén 
 
 In Arabic, bahr**ayn** is the [dual](dual) form of bahr ("sea")  
-The late reading of 𓏭 𓇌 [[𓇋]]𓇋 'ay' is consistent with the Arabic bahr**ayn**
+The late reading of 𓏭 𓇌 [[𓇋]]𓇋 **ay** is consistent with the Arabic bahrayn
 
 New reading:  
 suffix [[𓏮]] as *di* *ti* or bi [[𓏭]] 𓇌 [[𓇋]]𓇋
