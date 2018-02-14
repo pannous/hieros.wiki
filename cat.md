@@ -2,4 +2,4 @@
 
 𓏇𓇋𓅱𓃠 Miw Miau Minkat  
 𓏇𓇋𓇋𓏏𓄛 Mietze Katze ￩ MiceCatch / [Muse](Musen)Catch  
-𓎡𓏏𓏏𓅪 Cat & Tit[Mouse](Musen) (Meise)
+𓎡𓏏𓏏𓅪 CatFood & Tit[Mouse](Musen) (Meise)
