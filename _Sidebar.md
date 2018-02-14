@@ -1,7 +1,7 @@
 [Home](/)  
 [Signs](Gardiner-signs)  
-[Grammar](Grammar)  
 [Axioms](Axioms)  
+[Grammar](Grammar)  
 [Alphabet](Alphabet)  
 
 a|[𓄿](𓄿)  
