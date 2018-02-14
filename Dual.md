@@ -2,7 +2,7 @@ As a grammatical form between singular and [[plural]], the dual is preseved in s
 
 In PIE it has forms of -h₁e -ih₁ -oyh₁  
 In Egyptian it is written as 𓏮 𓏭 𓇌 𓇋𓇋, read as ee,ii,j  
-In Arabic, bahr**ayn** is the [dual](dual) form of bahr ("sea")  Bach->Bahrain->Bäche  
+In Arabic, bahr**ayn** is the [dual](dual) form of bahr ("sea")  Bach->Bahrain->Bäche  [Bug](https://en.wikipedia.org/wiki/Bug_River)
 The late reading of 𓏭 𓇌 [[𓇋]]𓇋 as **ay** is consistent with the Arabic bahrayn
 
 There is a tendency for the loss of the dual as a productive form in later Egyptian.  
