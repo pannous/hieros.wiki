@@ -11,6 +11,21 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 𓋴- s- causative :
 part -> separate
 cut -> sect…
+elect -> select
+lune -> selene, 
+Reihe(row) -> serie 
+Halt -> shelter
+Himmel -> shimmer
+bend -> serpent <>  ἕρπω (hérpō) [[harpy]]!
+semen -> sesame
+lone -> silence
+Kante -> Secante
+greg -> segregate
+ism -> seism ?
+midi -> semi
+hand -> send
+equal -> sequel ?
+quest -> sequester
 rub -> scrub
 eat -> seat,sit  
 eat -> seed  
