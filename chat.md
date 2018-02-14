@@ -1,6 +1,6 @@
 [[𓆓]]𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / quoth / quest / qwatschen  <> 
 𓆓𓂧 diδe 𓆗𓆗 dice dictate [[𓆄]]𓆄𓆗𓆗 justice
 
-𓆓𓂧𓈖𓆑 schnacken, schNattern vs talk [[𓅭]]
-ⲁϫⲟ  	 viper  
+𓆓𓂧𓈖𓆑 schnacken, schNattern vs talk [[𓅭]]  
+ⲁϫⲟ  	 viper   
 ⲁϫⲟ[⳼](𓏭) 	 say (ϫⲟ⳼)
