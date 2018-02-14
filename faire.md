@@ -1,5 +1,5 @@
-[[Verb]] suffix -ier
+[[Verbs]] often have suffix -ier
 1. faire [[𓅨]][[𓅩]] 
-2. gir=go  
+2. gir=go  [[𓂻]]
 
  
