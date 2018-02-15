@@ -13,5 +13,8 @@ Strikingly, the mummies were more closely related to ancient Europeans and Anato
 
 ![https://upload.wikimedia.org/wikipedia/commons/e/ec/Haplogroup_R1b_%28Y-DNA%29.PNG](https://upload.wikimedia.org/wikipedia/commons/e/ec/Haplogroup_R1b_%28Y-DNA%29.PNG)  
 
+They set out to conquer the world and conquer they did:
 ![](https://upload.wikimedia.org/wikipedia/commons/8/80/Indo-European-speaking_world.png)
 most of the white countries and the northern light green ones spoke proto-indo-european through some or much of their history!
+
+We are all [[humans]]
