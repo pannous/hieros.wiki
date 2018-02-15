@@ -5,9 +5,9 @@
 [Numbers](Numbers)  
 [[Highlights]]
 
-[Alphabet](Alphabet):  
+[Alphabet:](Alphabet)  
 
-a|[𓄿](𓄿)  
+ä|[𓄿](𓄿)  
 |-----|----|  
 A|[𓂝](𓂝)  
 b|[𓃀](𓃀)  
