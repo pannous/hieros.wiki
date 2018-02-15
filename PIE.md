@@ -14,14 +14,15 @@ J2 Mediteran Backdrop with no particular strong branch [J-Z600](https://www.yful
 U2, I1 Nordic backdrop  
 G2a Interesting seaborn(!) Caucasian, south Anatolian, Iranian and Roman traits.
 
-![](http://www.haplogruplar.com/wp-content/uploads/2015/07/J2-Y-DNA-Haplogroup-Map-J2-M172-Map-J2-Haplogrubu-Haritasi-v3.png)
 ![](https://user-images.githubusercontent.com/516118/36258177-0cf816e8-125a-11e8-89e9-83f7241fc67c.png)
-![](https://cache.eupedia.com/images/content/Haplogroup_R1a.gif)
 ![](https://cache.eupedia.com/images/content/Haplogroup_R1b_World.png)
-![](https://cache.eupedia.com/images/content/Haplogroup_G2a.gif)
-![](https://cache.eupedia.com/images/content/Haplogroup_J2.gif)
 
 **Noticably the Caucasus was a hotspot for G2,J2 and R1, making the [[Maykop]] culture even more central in the history of urbanization!**
+
+![](https://cache.eupedia.com/images/content/Haplogroup_G2a.gif)
+![](https://cache.eupedia.com/images/content/Haplogroup_J2.gif)
+![](http://www.haplogruplar.com/wp-content/uploads/2015/07/J2-Y-DNA-Haplogroup-Map-J2-M172-Map-J2-Haplogrubu-Haritasi-v3.png)
+
 
 [2017 NATURE VOL 546](https://www.nature.com/polopoly_fs/1.22069/menu/main/topColumns/topLeftColumn/pdf/546017a.pdf)  
 Ancient Egyptians had little to no genetic kinship with sub-Saharan populations.  
