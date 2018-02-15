@@ -99,6 +99,8 @@ But other icons are highly recognizable as well:
 [𓆷](𓆷) swamp  
 [𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer beetle  
 [𓆤](𓆤) Horned Beetles [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
+[𓆤](𓆤) Biene [[𓃀]]𓇋𓅱[[𓆤]]𓏨
+[𓃀](𓃀)𓇜𓈖 bien = sweet
 [𓄜](𓄛) Tier deer  
 [𓌹](𓌹) Amur admire marry ♡  
 [𓋺](𓋺)𓏏𓏤 shade  
