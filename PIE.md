@@ -12,3 +12,6 @@ Ancient Egyptians had little to no genetic kinship with sub-Saharan populations.
 Strikingly, the mummies were more closely related to ancient Europeans and Anatolians than to modern Egyptians. The mummies in the study were of middle-class people, not royalty. "There was no detectable change for those 1,800 years of Egyptian history," Krause said. "The big change happened between then and now."  
 
 ![https://upload.wikimedia.org/wikipedia/commons/e/ec/Haplogroup_R1b_%28Y-DNA%29.PNG](https://upload.wikimedia.org/wikipedia/commons/e/ec/Haplogroup_R1b_%28Y-DNA%29.PNG)  
+
+![](https://upload.wikimedia.org/wikipedia/commons/8/80/Indo-European-speaking_world.png)
+most of the white countries and the northern light green ones spoke proto-indo-european through some or much of their history!
