@@ -5,7 +5,7 @@ Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the 
 
 Genetic homeland:  
 ![image](https://user-images.githubusercontent.com/516118/34798436-5a1743aa-f65c-11e7-94a8-0f7ecaf3addf.png)  
-In other countries the brotherhood of kings formed a superimposed international elite ruling the natives. A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a golden eye implant.  
+In other countries the brotherhood of kings formed a superimposed international elite ruling the natives. A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a golden eye implant. 99% of modern R1a descends from R1a1a (M417), a subclade that clearly expanded from the Bronze Age onwards.    
 
 ![](https://www.usu.edu/markdamen/1320Hist&Civ/slides/07ie/IEnumbers.jpg)
 
