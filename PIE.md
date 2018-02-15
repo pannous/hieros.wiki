@@ -15,6 +15,7 @@ J2 6000bp [J-Z600](https://www.yfull.com/tree/J-Z600/)
 ![](https://www.usu.edu/markdamen/1320Hist&Civ/slides/07ie/IEnumbers.jpg)
 
 ![](https://user-images.githubusercontent.com/516118/36258177-0cf816e8-125a-11e8-89e9-83f7241fc67c.png)
+![](https://cache.eupedia.com/images/content/Haplogroup_R1b_World.png)
 
 [2017 NATURE VOL 546](https://www.nature.com/polopoly_fs/1.22069/menu/main/topColumns/topLeftColumn/pdf/546017a.pdf)  
 Ancient Egyptians had little to no genetic kinship with sub-Saharan populations.  
