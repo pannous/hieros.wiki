@@ -11,8 +11,8 @@ These three genetic traits were carried by the Copper Kings:
 R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/)  
 R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/)  
 J2 Mediteran Backdrop with no particular strong branch [J-Z600](https://www.yfull.com/tree/J-Z600/)  
-U2, I1 Nordic backdrop
-G2a Interesting Caucasian, south Anatolian, Iranian and Roman traits.
+U2, I1 Nordic backdrop  
+G2a Interesting seaborn(!) Caucasian, south Anatolian, Iranian and Roman traits.
 
 ![](https://cache.eupedia.com/images/content/Haplogroup_G2a.gif)
 
