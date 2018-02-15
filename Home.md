@@ -97,7 +97,7 @@ Z|[𓊃](𓊃)|Zusam/zone/syn-
 But other icons are highly recognizable as well:  
 
 [𓌹](𓌹) Amur admire marry ♡  
-[𓃀](𓃀)[[𓇜]][[𓈖]] bien = sweet (b:Bein n:Nil)  
+[𓃀](𓃀)[[𓇜]][[𓈖]] bien = sweet bonbon (b:Bein n:Nil)  
 [𓆤](𓆤) Biene [[𓃀]][[𓇋]][[𓅱]][[𓆤]]𓏨  
 [𓆤](𓆤) Horned Beetles [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
 [𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer beetle  
