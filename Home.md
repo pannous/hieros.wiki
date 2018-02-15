@@ -106,6 +106,8 @@ But other icons are highly recognizable as well:
 [𓆷](𓆷) swamp <> swine 𓆷𓄿𓂸𓃟  
 [𓄜](𓄛)[𓄛](𓄛) Tier deer  
 [𓈙](𓈙) sea chad 水 shuǐ  
+[[𓈖]][[𓆑]][[𓂉]] niesen (nose<>snouth)
+[[𓋴]][[𓈖]]𓂉[[𓏛]] scent smell
 [𓂓](𓂓)𓂓 kwerkar work  
 [𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay  
 [𓊖](𓊖) Court (city quarters)  
