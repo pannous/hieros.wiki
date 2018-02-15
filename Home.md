@@ -97,17 +97,17 @@ Z|[𓊃](𓊃)|Zusam/zone/syn-
 But other icons are highly recognizable as well:  
 
 [𓌹](𓌹) Amur admire marry ♡  
-[𓃀](𓃀)[[𓇜]][[𓈖]] bien = sweet bonbon (b:Bein n:Nil)  
-[𓆤](𓆤) Biene [[𓃀]][[𓇋]][[𓅱]][[𓆤]]𓏨  
+[𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) bien = sweet bonbon (b:Bein n:Nil)  
+[𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  
 [𓆤](𓆤) Horned Beetles [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
 [𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer beetle  
-[𓋺](𓋺)[[𓏏]]𓏤 shade  
-[𓃟](𓃟) Shu-wn [𓆄](𓆄)[𓅱](𓅱) swine   
-[𓆷](𓆷) swamp <> swine 𓆷𓄿𓂸𓃟  
+[𓋺](𓋺)[𓏏](𓏏)𓏤 shade  
+[𓃟](𓃟) Shu-wn [𓆄](𓆄)[𓅱](𓅱) swine  
+[𓆷](𓆷) swamp ⇔ swine 𓆷𓄿𓂸𓃟  
 [𓄜](𓄛)[𓄛](𓄛) Tier deer  
 [𓈙](𓈙) sea chad 水 shuǐ  
-[[𓈖]][[𓆑]][[𓂉]] niesen (nose<>snouth)
-[[𓋴]][[𓈖]]𓂉[[𓏛]] scent smell
+[𓈖](𓈖)[𓆑](𓆑)[𓂉](𓂉) niesen (nose⇔snouth)  
+[𓋴](𓋴)[𓈖](𓈖)𓂉[𓏛](𓏛) scent smell  
 [𓂓](𓂓)𓂓 kwerkar work  
 [𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay  
 [𓊖](𓊖) Court (city quarters)  
@@ -116,7 +116,7 @@ But other icons are highly recognizable as well:
 [𓌵](𓌵) Mvoyer  
 [𓋬](𓋬) MatheMathei[𓆇](𓆇)  
 [𓄟](𓄟) Mes mnais Moses  
-[𓄣](𓄣) Heart / Lieb    
+[𓄣](𓄣) Heart / Lieb  
 [𓉡](𓉡) Hathor = [𓉗](𓉗)hut+[𓅃](𓅃)hor Hüter of Herds [𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥) [𓃒](𓃒)  
 [𓅭](𓅭)𓏏 could be … duckter  
 
