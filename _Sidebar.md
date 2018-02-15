@@ -3,8 +3,9 @@
 [Axioms](Axioms)  
 [Grammar](Grammar)  
 [Numbers](Numbers)  
-[Alphabet](Alphabet)  
+[[Highlights]]
 
+[Alphabet](Alphabet):  
 a|[𓄿](𓄿)  
 |-----|----|  
 A|[𓂝](𓂝)  
