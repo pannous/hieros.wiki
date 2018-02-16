@@ -1,14 +1,14 @@
-[[Menge]] 
+[Menge](Menge)  
 
-[𓏠](𓏠)  Menge manche much macha many Maß Maat math Mathematik salaMander[[𓆈]]   
-[[𓇺]] mond moon months 𓇹 mount mound mountain mont  ⇔ mines menes?  
-[[𓏶]] 'M' medi mitte middle metric measure manger mega mangel mas++ minus-- [𓅓](𓅓)[𓃺](𓃺) 
+[𓏠](𓏠)  Menge manche much macha many Maß Maat math Mathematik salaMander[𓆈](𓆈)  
+[𓇺](𓇺) mond moon months 𓇹 mount mound mountain mont  ⇔ mines menes?  
+[𓏶](𓏶) 'M' medi mitte middle metric measure manger mega mangel mas++ minus-- [𓅓](𓅓)[𓃺](𓃺)  
 𒀭 multi 𒄬 𒈹 MathemaTheia  
 
-|glyph|phon|meaning|note|
-|-----|----|-------|----|
+|glyph|phon|meaning|note|  
+|-----|----|-------|----|  
 𓈏 𓏏 𓏤 𓈇||mound, ruin|  
-𓈋 𓏤||mountain| vs  [[𓈉]]
+𓈋 𓏤||mountain| vs  [𓈉](𓈉)  
 𓇋 𓏏 𓈏||mound, ruin| atoll? ← / a tell fit bit??  
 𓇋 𓄿 𓏏 𓈏||mound, ruin|hier-tell ⇔ yard, jurte / erd-yard  
 𓇋 𓄿 𓄿 𓈅 𓏥||mounds of rubble|hier earthra  

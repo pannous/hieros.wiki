@@ -1,10 +1,10 @@
 [Home](Home)  
-[[PIE]]  
+[PIE](PIE)  
 [Signs](Gardiner-signs)  
 [Axioms](Axioms)  
 [Grammar](Grammar)  
 [Numbers](Numbers)  
-[[Highlights]]
+[Highlights](Highlights)  
 
 [Alphabet:](Alphabet)  
 
@@ -37,4 +37,4 @@ W|[𓅳](𓅳)
 X|[𓎛](𓎛)  
 Y|[𓏭](𓏭)  
 Z|[𓊃](𓊃)  
-SH|[𓈙](𓈙)
+SH|[𓈙](𓈙)  
