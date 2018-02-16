@@ -1,3 +1,23 @@
-[𓏠](𓏠)  Menge manche much many Maß Maat math Mathematik
-[[𓏶]] 'M' medi mitte middle metric measure manger mangel mas++ minus-- [𓅓](𓅓)[𓃺](𓃺) 
-[[Numbers]]
+[[Numbers]] have a strong [[𓏶]] N/M/BR component
+
+mostly M+N Mengen:
+
+[𓏠](𓏠)  Menge manche much macha many Maß Maat math Mathematik salaMander[[𓆈]] 
+[[𓏶]] 'M' medi mitte middle metric measure manger mega mangel mas++ minus-- [𓅓](𓅓)[𓃺](𓃺) 
+𒀭 multi 𒄬 𒈹 MathemaTheia  
+
+0 [[𓅓]] [[𓅱]] manu@celtic [[𓂜]] empty hand
+0 𓅓𓐍 mnacht = nought,nix, new-moon
+0 𓅓 ⲙⲙⲟⲛ 'mais-non' ⇔ 0. Memnon?
+0 𓎫 mull/null
+0 mono 𓅱𓂝 (with no-one vs solo)
+1 mono 𓅱𓂝 (alone all-one)
+2 Snwi 𓈙𓈖𓅱𓇋 ! -- zwei 水 shuǐ šina@Akkat eth'nen@Arab
+2 men 𒋰𒈫 MIN 门 門 mén zusammen 𓊃
+3 𓏪 𓏤𓏤𓏤 𓏼 𓏨 S'men -ismn -isn some somne ☾☾☾ 三 sān 
+3 shamnt 𓐍𓂸𓏏 chnt/khmt/shamn𓏏 Ϣomte@COPT ⇔ Ξ ξan san 三!
+3'rd order cent=100 ⇔ 𓐍kreis:pi[𓂸] 3.14 ⇔ [𓂸]
+3 Samen 𓇡 'EŠ' 𒀼 '3' 𒐁 ≠ 𒌍 30 𒑋 𒐗 vs 7,8
+
+9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu
+
