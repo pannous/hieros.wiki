@@ -7,10 +7,10 @@ Genetic homeland:
 ![image](https://user-images.githubusercontent.com/516118/34798436-5a1743aa-f65c-11e7-94a8-0f7ecaf3addf.png)  
 In other countries the brotherhood of kings formed a superimposed international elite ruling the natives. A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a golden eye implant. 99% of modern [R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) descends from R1a1a (M417), a subclade that clearly expanded from the Bronze Age onwards. R1b Maykop, Mosopotamia, Levant, GB! J2 Tyre, Ray, Elam vs J1 Arab. Admixture of R1a,R1b,J2 moving SE.  
 
-These three genetic traits were carried by the Copper Kings:  
+These genetic traits were carried by the Copper Kings:  
 R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/)  
 R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/)  
-T2 rare but very Caucasian (+Alps)
+T2 rare but very Caucasian (+Alps)  
 G2a Interesting seaborn(!) Caucasian, south Anatolian, Iranian and Roman traits.  
 J2 Caucasian, Turk, Mediteran without strong branch [J-Z600](https://www.yfull.com/tree/J-Z600/)  
 U2, I1 Nordic backdrop with I2 hotspot in Dalmatia
