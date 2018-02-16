@@ -23,4 +23,6 @@ We have the suspicion that the value of determinants is usually assumed to be kn
 *) 𓍋𓃀𓏲𓃮 El Panther  
 *) 𓍋𓃀𓅱𓃰 El'Phanter  
 
-yeah we see how they can also act to *complete* the previous letters.  
+we see how Determinants can also act to *complete* the previous letters.  
+
+𓐍 𓂝 𓅱 𓋴 𓀜 “build” = cons+struck𓀜 
