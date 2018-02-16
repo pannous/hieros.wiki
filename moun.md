@@ -1,6 +1,9 @@
-mound mount mont mond moon ⇔ mines menes?  
+[[Menge]] vs mound mount mont mond moon ⇔ mines menes?  
+
+|glyph|phon|meaning|note|
+|-----|----|-------|----|
 𓈏 𓏏 𓏤 𓈇||mound, ruin|  
-𓈋 𓏤||mountain|  
+𓈋 𓏤||mountain| vs  [[𓈉]]
 𓇋 𓏏 𓈏||mound, ruin| atoll? ← / a tell fit bit??  
 𓇋 𓄿 𓏏 𓈏||mound, ruin|hier-tell ⇔ yard, jurte / erd-yard  
 𓇋 𓄿 𓄿 𓈅 𓏥||mounds of rubble|hier earthra  
