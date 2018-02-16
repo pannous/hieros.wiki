@@ -12,7 +12,7 @@ R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/)
 R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/)  
 T2 rare but very Caucasian (+Alps)  
 G2a Interesting seaborn(!) Caucasian, south Anatolian, Iranian and Roman traits.  
-J2 Caucasian, Turk, Mediteran without strong branch [J-Z600](https://www.yfull.com/tree/J-Z600/)  
+J2a Caucasian, Turk, Mediteran without strong branch [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian
 U2, I1 Nordic backdrop with I2 hotspot in Dalmatia
 E1 Berber with interesting E-V13 diaspora in [Montenegro and Ural](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml).
 
