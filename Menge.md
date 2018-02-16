@@ -19,6 +19,7 @@ mostly M+N Mengen:
 3 shamnt 𓐍𓂸𓏏 chnt/khmt/shamn𓏏 Ϣomte@COPT ⇔ Ξ ξan san 三!  
 3'rd order cent=100 ⇔ 𓐍kreis:pi[𓂸] 3.14 ⇔ [𓂸]  
 3 Samen 𓇡 'EŠ' 𒀼 '3' 𒐁 ≠ 𒌍 30 𒑋 𒐗 vs 7,8  
-
 9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu  
+
+∑summen remainder [[𓏠]]𓈖𓏛
 
