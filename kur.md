@@ -1,1 +1,1 @@
-[𓊖](𓊖)𐀏𐃏𐀤𓊕 [[𓈉]]𓈊 ⋍ land 𐎘𐎍𐎘 Kuras 𒆳 Cerc 4/3
+[𓊖](𓊖)𐀏𐃏𐀤𓊕 [[𓈉]]𓈊 ⋍ land 𐎘𐎍𐎘 Kuras [[𓌨]]𒆠𒆳 Cerc 4/3 Therd Terra [[𓇾]]
