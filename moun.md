@@ -1,6 +1,6 @@
 [[Menge]] 
 
-[𓏠](𓏠)  Menge manche much macha many Maß Maat math Mathematik salaMander[[𓆈]] 
+[𓏠](𓏠)  Menge manche much macha many Maß Maat math Mathematik salaMander[[𓆈]]   
 [[𓇺]] mond moon months 𓇹 mount mound mountain mont  ⇔ mines menes?  
 [[𓏶]] 'M' medi mitte middle metric measure manger mega mangel mas++ minus-- [𓅓](𓅓)[𓃺](𓃺) 
 𒀭 multi 𒄬 𒈹 MathemaTheia  
