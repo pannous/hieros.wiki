@@ -21,11 +21,31 @@ Numbers
 2) zur-i  zweite second 𓌟 <> keras
 3) sam-i  𓐍𓂸𓏏 Ϣomte@COPT 三 sān 
 4) woitxw fourth 𓏃
-5) (wo)xuid  (五wǔ)𓂧𓇋𓏏  1+𓏃=𓏅 ?
+5) (wo)xuid  (五wǔ)𓂧𓇋𓏏  1+𓏃=𓏅 ? 
 6) `ekvs-i sechse 𓋴𓇋𓋴 sis hexa
 7) svid-i seven siebente 𓋴𓆑𓎛𓅱
 8) ara achte eight 𓎛(𓏠𓈖𓅱)  八bānara [[𓃹]][[𓏌]][[𓊖]]=𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 
-9) pcxar-a   𓊪𓋴𓆓?
+9) pcxar-a   𓊪𓋴𓆓?  பத்து-1 ?
 10) vit-i ?  𓎆𓏏 ?
 100) aSir <> Asur
+
+Old double system: x, wo+x = one±x
+семь    ("syem")
+восемь  ("vo-syem")
+
+very remote [[Eurasian]] connections to Tamil :
  	
+1 one (onnu) ஒன்று  one
+2 two (இendu) இரண்டு second / ir 儿 二 èr 
+3 three (moonu) மூன்று [man](Menge) 𓐍𓏠 (3rd person) 3 moons Ϣomte some
+4 four (naalu) நான்கு ??  八 bānara=8 2*4 [[𓏌]] [[𓊖]] arba
+5 five (anJu) ஐந்து panj (5)
+6 six (aaru) ஆறு ?
+7 seven (yElu) ஏழு ?
+8 eight (ettu) எட்டு  octo 
+9 nine (onbathun) ஒன்பது  1 to 10 / 1 不 10 / 1 + 8 八bā
+10 ten (pathun) பத்து  𓊪thun ten   𓎆𓏏  <> vit-i 𓂘 pfoten / 10 Zehen 𓍿
+
+9 + 10 pair :
+девять dyev-yat
+десять dyes-yat
