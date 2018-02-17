@@ -1,0 +1,29 @@
+Kartvelian languages belong to the [[Eurasian]] superfamily :  
+
+Pronouns
+
+|	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  
+|----------------|-------|---------------|---------------|---------------  
+1st s. 		|𓇋	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,[𓅱](𓅱),me,my  
+2nd s.m. 	|𓎡	|she(n) 	|𓏏[𓍢](𓍢) tu(n) 		|thou,tu,Du  
+2nd s.f. 	|𓏏	|she(n) 	|𓏏𓈖 tən 		|ta,tien,Deine  
+3rd s.m. 	|[𓆑](𓆑)	|es 	|𓇓𓍢 su		|phe,phis,son,sein,su,es  
+3rd s.f. 	|𓋴	|es,eg 	|𓋴,Γ	 		|she, sie, es  
+1st p. 		|𓈖𓏪	|chven 	|𓈖𓏤𓏤𓏤 nus 		|nu[𓍢](𓍢),nous,uns,on  
+2nd p. 		|𓏏𓈖𓏪	|tkven 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine  
+3rd p. 		|𓋴𓈖𓏪	|eseni 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
+
+Numbers
+
+1) ert-i  erste first  𓌠  
+2) zur-i  zweite second 𓌟 <> keras
+3) sam-i  𓐍𓂸𓏏 Ϣomte@COPT 三 sān 
+4) woitxw fourth 𓏃
+5) (wo)xuid  (五wǔ)𓂧𓇋𓏏  1+𓏃=𓏅 ?
+6) ekvs-i hexa sechse 𓋴𓇋𓋴
+7) svid-i seven siebente 𓋴𓆑𓎛𓅱
+8) ara achte eight 𓎛(𓏠𓈖𓅱)  八bānara [[𓃹]][[𓏌]][[𓊖]]=𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 
+9) cxar-a ?  𓊪𓋴𓆓?
+10) vit-i ?  𓎆𓏏?
+100) aSir <> Asur
+ 	
