@@ -4,14 +4,16 @@ Pronouns
 
 |	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
-1st s. 		|𓇋	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,[𓅱](𓅱),me,my  
-2nd s.m. 	|𓎡	|shen 	|𓏏[𓍢](𓍢) thə 		|thou,tu,Du  
-2nd s.f. 	|𓏏	|shen 	|𓏏𓈖 th.n 		|ta,tien,Deine  
-3rd s.m. 	|[𓆑](𓆑)	|es 	|𓇓𓍢 su		|phs,son,sein,su,es  
-3rd s.f. 	|𓋴	|es,eg 	|𓋴,Γ	 		|she, sie, es  (soft Γamma as gym)
-1st p. 		|𓈖𓏪	|chven 	|𓈖𓏤𓏤𓏤 νn 		|nu[𓍢](𓍢),nous,uns,on  
-2nd p. 		|𓏏𓈖𓏪	|tkven 	|𓏏𓈖𓏤𓏤𓏤 t'n𓏤𓏤𓏤 		|ton,thine  
-3rd p. 		|𓋴𓈖𓏪	|eseni 	|𓋴𓈖𓏤𓏤𓏤 s'n𓏤𓏤𓏤 		|semn⋍them (their)  
+1st s. 		|𓇋 I	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,[𓅱](𓅱),me,my  
+2nd s.m. 	|𓎡 c	|shen 	|𓏏[𓍢](𓍢) thə 		|thou,tu,Du  
+2nd s.f. 	|𓏏 th	|shen 	|𓏏𓈖 th.n 		|ta,tien,Deine  
+3rd s.m. 	|[𓆑](𓆑) phs	|es 	|𓇓𓍢 su		|phs,son,sein,su,es  
+3rd s.f. 	|𓋴 s	|es,eg 	|𓋴,Γ	 		|she, sie, es  (soft Γamma as gym)
+1st p. 		|𓈖𓏪 νn	|chven 	|𓈖𓏤𓏤𓏤 νn 		|nu[𓍢](𓍢),nous,uns,on  
+2nd p. 		|𓏏𓈖𓏪 tνn|tkven 	|𓏏𓈖𓏤𓏤𓏤 t'n𓏤𓏤𓏤 		|ton,thine  
+3rd p. 		|𓋴𓈖𓏪 sνn |eseni	|𓋴𓈖𓏤𓏤𓏤 s'n𓏤𓏤𓏤 		|semn⋍them (their)  
+
+ν greek is n latin  (victor<>niktor) also 𓈖 is the genetive *gvn: von
 
 Numbers
 
