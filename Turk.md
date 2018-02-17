@@ -19,3 +19,5 @@ Positive 	-ier 𓂻  𓍘𓏲𓀁 sein [[𓃹]]𓈖 being [[𓃀]]
 Necessitative 	-meli  must-I <> 马 mwahri [[𓐙]] «true?» vs 'really' خیلی
 
 Interrogative particle mi is linked to Negative. German: ne? asiatic ma? 马mǎ?
+
+This is not meant to be evidence of a Nostratic anchestoral language, just for linguistic interbreeding between the [[Getae]] (Goth) and Turks, who undisputedly lived on the same territories for millennia.
