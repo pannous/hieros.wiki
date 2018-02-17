@@ -31,7 +31,8 @@ guard,wehr ⇨ gewähr (guarantee, warranty)
 shirkan
 
 unresolved:
-|glyph|phon|meaning|note|
+
+|glyph|_|meaning|note|
 |-----|----|-------|----|
 𓄝 𓏏 𓂻|| drag | steer? 
 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥||seed, posterity| steet <> [[steady]] deed?
