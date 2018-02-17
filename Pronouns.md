@@ -56,7 +56,7 @@ Berber  nat/nath⋍nas: natche (𓈖𓏏-je) natta (𓈖𓏏-ta) nasse (𓈖𓏏
 
 Again, this may not forbid links to European languages, rather hint to basal Egyptian intermediate or root forms.  
 
-Kartvelian languages belong to the same (super?)family : 
+Kartvelian languages belong to the same superfamily : 
 
 |	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
