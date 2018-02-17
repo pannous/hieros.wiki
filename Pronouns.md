@@ -1,6 +1,4 @@
-Pronouns  
-
-ürk, tcyou, she, es, unous, thine, them, sin, sun, su, who, whon, one, all, that  
+Pronouns   
 
 Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- languages and European languages:  
 
