@@ -62,15 +62,17 @@ Kartvelian languages belong to the same (super?)family :
 
 |	Person	| Sign	| Suffix 	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
-1st s. 		|𓇋	|me 	| 		|I,je,ich,we,wo,[𓅱](𓅱),me,my  
-2nd s.m. 	|𓎡	|she(n) 	|𓏏𓍢 tu 		|thou,tu,Du  
-2nd s.f. 	|𓏏	|s 	|𓏏𓈖 tən 		|ta,tien,Deine  
-3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|phe,phis,son,sein,su[𓍢](𓍢)  
-3rd s.f. 	|𓋴	|-s 	|𓋴𓏭 si,𓋴 s 		|she, sie, es  
-1st p. 		|𓈖𓏪	|-nu 	|𓈖𓏤𓏤𓏤 nus 		|nu[𓍢](𓍢),nous,uns,on  
-2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine  
-3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
+1st s. 		|𓇋	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,[𓅱](𓅱),me,my  
+2nd s.m. 	|𓎡	|she(n) 	|𓏏[[𓍢]] tu(n) 		|thou,tu,Du  
+2nd s.f. 	|𓏏	|she(n) 	|𓏏𓈖 tən 		|ta,tien,Deine  
+3rd s.m. 	|[𓆑](𓆑)	|es 	|𓇓𓍢 su		|phe,phis,son,sein,su,es  
+3rd s.f. 	|𓋴	|es,eg 	| 		|she, sie, es  
+1st p. 		|𓈖𓏪	|chven 	|𓈖𓏤𓏤𓏤 nus 		|nu[𓍢](𓍢),nous,uns,on  
+2nd p. 		|𓏏𓈖𓏪	|tkven 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine  
+3rd p. 		|𓋴𓈖𓏪	|eseni 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
+note the second person 𓏏𓎡𓈖𓏪 tkven !
+[[𓏏]] as th/c is forgivably cose to 'sh'
 
 Oddity: compare Berber natta - هو  with 𓆑 φ pthn⋍s*n:  φίδιn python snake  
 
