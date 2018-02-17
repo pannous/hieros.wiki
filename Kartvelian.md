@@ -13,13 +13,16 @@ Pronouns
 2nd p. 		|𓏏𓈖𓏪 tνn|tkven 	|𓏏𓈖𓏤𓏤𓏤 t'n𓏤𓏤𓏤 		|ton,thine  
 3rd p. 		|𓋴𓈖𓏪 sνn |eseni	|𓋴𓈖𓏤𓏤𓏤 s'n𓏤𓏤𓏤 		|semn⋍them (their)  
 
-ν greek is n latin  (victor<>niktor) also 𓈖 is the genetive *gvn: von
+note the second person 𓏏𓎡𓈖𓏪 tkven !
+𓏏𓍿 as th/c is forgivably cose to 'sh'
+
+reading 𓈖 as νn : ν greek is n latin  (victor<>niktor) also 𓈖 is the genetive *gvn: von
 
 Numbers
 
 1) ert-i  erste first  𓌠  
 2) zur-i  zweite second 𓌟 <> keras
-3) sam-i  𓐍𓂸𓏏 Ϣomte@COPT 三 sān 
+3) sam-i  𓐍𓂸𓏏 Ϣomte@COPT 三 sān 𐎘𐎍𐎘 <> [Shamash]()
 4) woitxw fourth 𓏃
 5) (wo)xuid  (五wǔ)𓂧𓇋𓏏  1+𓏃=𓏅 ? 
 6) `ekvs-i sechse 𓋴𓇋𓋴 sis hexa
@@ -37,7 +40,7 @@ very remote [[Eurasian]] connections to Tamil :
  	
 1 one (onnu) ஒன்று  one
 2 two (இendu) இரண்டு second / ir 儿 二 èr 
-3 three (moonu) மூன்று [man](Menge) 𓐍𓏠 (3rd person) 3 moons Ϣomte some
+3 three (moonu) மூன்று [man](Menge) 𓐍𓏠 (3rd person) 3 moons [[☾☾☾]] Ϣomte some
 4 four (naalu) நான்கு ??  八 bānara=8 2*4 [[𓏌]] [[𓊖]] arba
 5 five (anJu) ஐந்து panj (5)
 6 six (aaru) ஆறு ?
