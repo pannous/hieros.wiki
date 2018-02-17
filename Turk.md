@@ -2,7 +2,7 @@ The Turk language family is an oddity which can still be linked to the superfami
 
  see [[Pronouns]]
 
-beni/eyim 	ich bin / I am !
+beni/eyim 	bin ich / I am !
 seni 	er sein (shen@kartvelian)
 onu/-sin 	on (man@french)  [[𓆑]]
 bizi 	wir sind? note familiar -zi plural
