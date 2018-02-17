@@ -12,7 +12,7 @@
 𓄝 𓏏 𓏏 𓈇 𓏤||ground|Schotter stones [[𓊌]]
 𓄝 𓏏 𓏏 𓐎 𓏥||shooting pains
 𓄝 𓏏 𓁹||stare| “shteyer” ⇔ stereo? stare-aux ...
-𓄝 𓏏 𓇋 𓇋 𓈗||pour (water)| “shyty” Schütt, shoot, shed ++ anάchυs ⇔ Schüssel 
+𓄝 𓏏 𓇋 𓇋 𓈗||pour (water)| “shyty” Schütt, shed, anάchυs ⇔ Schüssel 
 𓄝 𓏏 𓇶||rays (of sun)|shoots   arrows <> a'rays
 𓄝 𓏏 𓏲 𓌟 ||arrow, dart| <> schießer 𓊃𓈙𓂋𓌕 zischen
 𓄝 𓏏 𓂻|| drag | steer? 
