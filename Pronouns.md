@@ -26,7 +26,7 @@ Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar t
 𓏏 𓄿 𓇋 𓇋 𓀀 der/die Meine  
 𓏏 𓄿 𓇋 𓇋 𓎡 der/die Deine  
 𓏏 𓄿 𓇋 𓇋 𓆑der/die Seine  
-𓏏 𓄿  der (that) see [Reflexives](Reflexives)  
+𓏏 𓄿 der, that [[𓏏]][[𓏏]] see [Reflexives](Reflexives)  [[𓊪]][[𓅱]] who(n)
 
 Compare "possessive adjectives"  
 -[𓏌](𓏌)[𓅱](𓅱) -URN! nord⇨ northern 𓎔𓎛𓅱𓇇  
