@@ -39,15 +39,15 @@ Compare "possessive adjectives"
 
 The following are the personal pronouns of Mehri, an extant language spoken in Yemen and Oman.  
 
-person|english|Mehri|IE  
-------|-------|-----|--  
-1st sg. 		|"I" 	|hōh 	-ī  
-2nd sg. masc. 	|"you" 	 	|-(A)k  
-3rd sg. masc. 	|"he" 	 	|-(A)h  
-3rd sg. fem. 	|"she" 	 	|-(A)s  
-1st pl.		 |"we" 	|nḥah 	-(A)n	|nous  
-2nd pl. fem. 	|"you" 	|tān 	-kan	|thine  
-3rd pl. fem. 	|"they" 	|sān 	-san	|them  
+person|english|Mehri|EG|IE  
+------|-------|-----|--|--  
+1st sg. 		|"I" 	|hōh -ī  |𓇋| ich/I
+2nd sg. masc. 	|"you" 	 	|-(A)k  |𓎡|ky
+3rd sg. masc. 	|"he" 	 	|-(A)h  |𓆑|he (phy who)
+3rd sg. fem. 	|"she" 	 	|-(A)s  |𓋴|she
+1st pl.		 |"we" 	|nḥah -(A)n	|𓈖𓏪|nous  
+2nd pl. fem. 	|"you" 	|tān -kan	|𓍿𓏪|thine  
+3rd pl. fem. 	|"they" 	|sān -san|𓋴𓏪|them  
 
 This paradigma has an astonishing alignment with the Egyptian pronouns, and with english / ‘European’ pronouns for that matter! It also reflects the t/c/k 𓏏𓍿𓎡 shift for 'thy'.  
 Mehri sounded foreign ‘barbaric’ to al-Hamdani, a well versed Arabic geographer -945 A.D, suggesting that it was not Northwest-Semitic.  
