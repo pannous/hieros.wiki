@@ -60,7 +60,7 @@ Again, this may not forbid links to European languages, rather hint to basal Egy
 
 Kartvelian languages belong to the same (super?)family : 
 
-|	Person	| Kartvelian	| Suffix 	| Dependent 	| Cognates  
+|	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
 1st s. 		|𓇋	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,[𓅱](𓅱),me,my  
 2nd s.m. 	|𓎡	|she(n) 	|𓏏[[𓍢]] tu(n) 		|thou,tu,Du  
@@ -72,7 +72,7 @@ Kartvelian languages belong to the same (super?)family :
 3rd p. 		|𓋴𓈖𓏪	|eseni 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
 note the second person 𓏏𓎡𓈖𓏪 tkven !
-[[𓏏]] as th/c is forgivably cose to 'sh'
+[[𓏏]][[𓍿]] as th/c is forgivably cose to 'sh'
 
 Oddity: compare Berber natta - هو  with 𓆑 φ pthn⋍s*n:  φίδιn python snake  
 
