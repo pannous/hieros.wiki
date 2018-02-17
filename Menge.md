@@ -21,5 +21,5 @@ mostly M+N Mengen:
 3 Samen 𓇡 'EŠ' 𒀼 '3' 𒐁 ≠ 𒌍 30 𒑋 𒐗 vs 7,8  
 9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu  
 
-∑summen remainder [[𓏠]]𓈖𓏛
+∑summen remainder [𓏠](𓏠)𓈖𓏛  
 

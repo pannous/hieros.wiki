@@ -12,20 +12,20 @@ R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/)
 R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/)  
 T2 rare but very Caucasian (+Alps)  
 G2a Interesting seaborn(!) Caucasian, south Anatolian, Iranian and Roman traits.  
-J2a Caucasian, Turk, Mediteran without strong branch [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian
-U2, I1 Nordic backdrop with I2 hotspot in Dalmatia
-E1 Berber with interesting E-V13 diaspora in [Montenegro and Ural](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml).
+J2a Caucasian, Turk, Mediteran without strong branch [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
+U2, I1 Nordic backdrop with I2 hotspot in Dalmatia  
+E1 Berber with interesting E-V13 diaspora in [Montenegro and Ural](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml).  
 
 ![](https://user-images.githubusercontent.com/516118/36258177-0cf816e8-125a-11e8-89e9-83f7241fc67c.png)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_R1b_World.png)  
 
-**Noticably the Caucasus was a hotspot for G2,J2,T1 and R1, making the [Maykop](Maykop) culture even more central in the history of urbanization!**  On the other hand genetic hotspots might indicate that these regions were secluded from 'modern' genes.
+**Noticably the Caucasus was a hotspot for G2,J2,T1 and R1, making the [Maykop](Maykop) culture even more central in the history of urbanization!**  On the other hand genetic hotspots might indicate that these regions were secluded from 'modern' genes.  
 
 ![](https://cache.eupedia.com/images/content/Haplogroup_G2a.gif)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_J2.gif)  
 ![](http://www.haplogruplar.com/wp-content/uploads/2015/07/J2-Y-DNA-Haplogroup-Map-J2-M172-Map-J2-Haplogrubu-Haritasi-v3.png)  
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Frequency_maps_based_on_HVS-I_data_for_haplogroups_T.png/440px-Frequency_maps_based_on_HVS-I_data_for_haplogroups_T.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Frequency_maps_based_on_HVS-I_data_for_haplogroups_T.png/440px-Frequency_maps_based_on_HVS-I_data_for_haplogroups_T.png)  
 [2017 NATURE VOL 546](https://www.nature.com/polopoly_fs/1.22069/menu/main/topColumns/topLeftColumn/pdf/546017a.pdf)  
 Ancient Egyptians had little to no genetic kinship with sub-Saharan populations.  
 Strikingly, the mummies were more closely related to ancient Europeans and Anatolians than to modern Egyptians. The mummies in the study were of middle-class people, not royalty. "There was no detectable change for those 1,800 years of Egyptian history," Krause said. "The big change happened between then and now."  

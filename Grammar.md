@@ -13,7 +13,7 @@ Feminine suffix [𓏏](𓏏)  -t ⋍ **-th** ⋍ -ss   prince —> princess
 [Verbs](Verbs) conjugation past+passive  [𓏏](𓏏) **-t:** -ed -ty  walk-walked  
 [Nouns](Nouns) and [Determinants](Determinants)  
 [Pronouns](Pronouns) singular ante* [𓇋](𓇋)=I [𓎡](𓎡)=kyou [𓆑](𓆑)=fsin [𓋴](𓋴)she/es  
-[Pronouns](Pronouns) plural [𓈖](𓈖)𓏪nous [𓍿](𓍿)[[𓈖]]𓏪thine [𓋴](𓋴)[𓈖](𓈖)𓏤𓏤𓏤them  
+[Pronouns](Pronouns) plural [𓈖](𓈖)𓏪nous [𓍿](𓍿)[𓈖](𓈖)𓏪thine [𓋴](𓋴)[𓈖](𓈖)𓏤𓏤𓏤them  
 [Interrogatives](Interrogatives) / [Reflexive](Interrogatives)  [𓊪](𓊪)[𓍢](𓍢)who/one  
 [Prepositions](Prepositions) [𓈖](𓈖) in, an, on, [𓅓](𓅓) im, mit, with, [𓂋](𓂋) àr, re-, [𓏏](𓏏) to, at …  
 [Comparatives](Comparatives) via suffix [𓂋](𓂋) -r hard —> harder  

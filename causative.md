@@ -8,7 +8,7 @@ English:
 
 In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 𓇋𓀁(faire)  
 
-𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ 
+𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ  
 𓋴- Γ- s- causative :  
 
 [𓂦](𓂦) secret  𓏴 ⇨  
@@ -27,7 +27,7 @@ way ⇨ convey
 way [𓍑](𓍑)𓄿  ⇨ 𓋴𓅱 𓍑𓄿𓂻 convey  
 bend ⇨ serpent ⇔  ἕρπω (hérpō) [harpy](harpy)!  
 𓅡 𓈎 bright ⇨ 𓋴 𓅡 𓈎 𓆭 cleanse  
-guard,wehr ⇨ gewähr (guarantee, warranty)
+guard,wehr ⇨ gewähr (guarantee, warranty)  
 semen ⇨ sesame  
 lone ⇨ silence  
 Kante ⇨ Secante  
