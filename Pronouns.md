@@ -73,6 +73,9 @@ Kartvelian languages belong to the same (super?)family :
 
 note the second person 𓏏𓎡𓈖𓏪 tkven !
 [[𓏏]][[𓍿]] as th/c is forgivably cose to 'sh'
+Also note the [pluralis maiestatis](https://en.wikipedia.org/wiki/Royal_we)​ 
+We [[𓅱]] 我
+Dein 𓏏𓈖 𓍿[[𓈖]] Shenǐ 你 
 
 Contrast this beautiful alignment with [[Turk]] grammar.
 
