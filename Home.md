@@ -85,7 +85,7 @@ O|[𓍯](𓍯)|rhO rogue
 Po|[𓊪](𓊪)|pool  
 Q|[𓏘](𓏘)|kurgan  
 R|[𓂋](𓂋)|round rot  
-S|[𓋴](𓋴)|Sit[[𓊨]]  
+S|[𓋴](𓋴)|Sit[𓊨](𓊨)  
 T|[𓏏](𓏏)|Tell 𓏏𓏏tit𓂑𓂑  
 U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Huhn/Woun  
 V|[𓆑](𓆑)|Viper Phython  
@@ -104,10 +104,10 @@ But other icons are highly recognizable as well:
 𓋴 𓄝 𓏏 𓌕 𓂡 shoot  s+𓄝+t  
 𓋴 [𓄞](𓄞) 𓂧 𓁻 𓉐 window ⋍ shutter ⇔ [𓄞](𓄞) Scheide  
 𓋴 𓄜 𓏏 𓃒 schüttern,gescheckt,stained (dabbled)  
-𓋴 𓄝 𓅂 [[𓌙]] 𓀀 A'Siatan  
+𓋴 𓄝 𓅂 [𓌙](𓌙) 𓀀 A'Siatan  
 𓄝 𓏏 𓏏 𓐎 𓏥 shooting pains  
 𓄝 𓏏 𓏏 𓈇 𓏤 ground : Schotter stones [𓊌](𓊌)  
-𓄝 𓏏 [[𓁹]] stare : “sh+t+eye(r)”  
+𓄝 𓏏 [𓁹](𓁹) stare : “sh+t+eye(R)”  
 𓄝 𓏏 𓇋 𓇋 𓈗 pour (water) : “shty” schütt, shoot, shed  
 
 That was just one sign among a beautiful coherent system:  
