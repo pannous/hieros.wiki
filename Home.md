@@ -149,3 +149,5 @@ The most important sign of early urbanizers was probably
 4.quarter[𓊖](𓊖)  𓆑𓂧𓅱:ЧⲦⲞⲞⲨ:four see [numbers](Numbers) and [cosmos](cosmos)  
 
 You can search the Egytian dictionary using the [hieroglyph keyboard](https://hieroglyph-keyboard.herokuapp.com/)  
+
+It is important to note that the cognates here are naturally chosen from english and german. Because of the deep connections within proto-indo-european it would have in many cases also been possible to a pick Spanish or Russian variants. Also since linguists have shown the closeness of Egyptian to semitic languages, one has to view Egyptian as bridge between these two [Eurasian](https://en.wikipedia.org/wiki/Eurasiatic_languages) superfamilies.
