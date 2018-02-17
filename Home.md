@@ -96,22 +96,39 @@ Z|[𓊃](𓊃)|Zusam/zone/syn-
 
 But other icons are highly recognizable as well:  
 
+[𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  B+e+e+[𓍢](𓍢)
+
+[𓄝](𓄝)  shot shoot #stA:
+𓋴 𓄝 𓏏 𓏏 [[𓁐]] Satis (goddess)  S+𓄝+t+th (theia) 
+𓋴 𓄝 𓏏 𓊮 set (fire)  s+𓄝+t
+𓋴 𓄝 𓏏 𓌕 𓂡 shoot  s+𓄝+t
+𓋴 [[𓄞]] 𓂧 𓁻 𓉐 window ~ shutter <> [[𓄞]] Scheide 
+𓋴 𓄜 𓏏 𓃒 schüttern,gescheckt,stained (dabbled)
+𓋴 𓄝 𓅂 𓌙 𓀀 A'Siatan <> Scott?
+𓄝 𓏏 𓏏 𓐎 𓏥||shooting pains
+𓄝 𓏏 𓏏 𓈇 𓏤||ground|Schotter stones [[𓊌]]
+𓄝 𓏏 𓁹||stare| “sh+t+eye(r)” 
+𓄝 𓏏 𓇋 𓇋 𓈗||pour (water)| “shty” schütt, shoot, shed 
+
+That was just one sign among a beautiful coherent system:
+
 [𓌹](𓌹) Amur admire marry ♡  
+[𓃟](𓃟) Shu-wn [𓆄](𓆄)[𓅱](𓅱) swine  
+[𓄜](𓄛)[𓄛](𓄛) Tier deer  
+[𓏱](𓏱) Mord mortal … (death)
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) bien = sweet bonbon (b:Bein n:Nil)  
 [𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  
 [𓆤](𓆤) Horned Beetles [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
 [𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer beetle  
-[𓋺](𓋺)[𓏏](𓏏)𓏤 shade  
-[𓃟](𓃟) Shu-wn [𓆄](𓆄)[𓅱](𓅱) swine  
 [𓆷](𓆷) swamp ⇔ swine 𓆷𓄿𓂸𓃟  
-[𓄜](𓄛)[𓄛](𓄛) Tier deer  
 [𓈙](𓈙) sea chad 水 shuǐ  
+[𓋺](𓋺)[𓏏](𓏏)𓏤 shade  
 [𓈖](𓈖)[𓆑](𓆑)[𓂉](𓂉) niesen (nose⇔snouth)  
 [𓋴](𓋴)[𓈖](𓈖)𓂉[𓏛](𓏛) scent smell  
 [𓂓](𓂓)𓂓 kwerkar work  
-[𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay  
+[𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay  [𓂜](𓂜)[𓏏](𓏏) not, nada
 [𓊖](𓊖) Court (city quarters)  
-[𓇳](𓇳) soRay 🌞  
+[𓇳](𓇳) soRay 🌞 日  
 [𓊛](𓊛) Shiphonit [𓊝](𓊝)  
 [𓌵](𓌵) Mvoyer  
 [𓋬](𓋬) MatheMathei[𓆇](𓆇)  
