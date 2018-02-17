@@ -20,10 +20,10 @@ Numbers
 3) sam-i  𓐍𓂸𓏏 Ϣomte@COPT 三 sān 
 4) woitxw fourth 𓏃
 5) (wo)xuid  (五wǔ)𓂧𓇋𓏏  1+𓏃=𓏅 ?
-6) ekvs-i hexa sechse 𓋴𓇋𓋴
+6) `ekvs-i sechse 𓋴𓇋𓋴 sis hexa
 7) svid-i seven siebente 𓋴𓆑𓎛𓅱
 8) ara achte eight 𓎛(𓏠𓈖𓅱)  八bānara [[𓃹]][[𓏌]][[𓊖]]=𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 
-9) cxar-a ?  𓊪𓋴𓆓?
-10) vit-i ?  𓎆𓏏?
+9) pcxar-a   𓊪𓋴𓆓?
+10) vit-i ?  𓎆𓏏 ?
 100) aSir <> Asur
  	
