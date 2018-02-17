@@ -1,4 +1,4 @@
-Black = Khmer  (vs Red Khmer)
+Black = Khmer  (vs Red Khmer) <> Khr 𓐍 Gray <> Kala = black
 
 Khmer, «Kaiman» name of [[humans]] / Egypt(ians)
 
