@@ -21,3 +21,5 @@ Necessitative 	-meli  must-I <> 马 mwahri [[𓐙]] «true?» vs 'really' خیل
 Interrogative particle mi is linked to Negative. German: ne? asiatic ma? 马mǎ?
 
 This is not meant to be evidence of a Nostratic anchestoral language, just for linguistic interbreeding between the [[Getae]] (Goth) [[Saxa]] and Turks, who undisputedly lived on the same territories for millennia.
+
+However the [[eurasiatic]] pool of common syllables and patterns is astonishingly coherent.
