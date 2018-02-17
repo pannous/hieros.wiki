@@ -16,7 +16,6 @@
 𓄝 𓏏 𓇶||rays (of sun)|shoots   arrows <> a'rays
 𓄝 𓏏 𓏲 𓌟 ||arrow, dart| <> schießer 𓊃𓈙𓂋𓌕 zischen
 𓄝 𓏏 𓂻| drag | steer? 
-
 𓄝 𓏏 𓂸||impregnate (female), beget?
 𓄝𓇋𓇋𓁹||beautiful !|  stayn stunning <> schön
 
@@ -32,6 +31,8 @@ guard,wehr ⇨ gewähr (guarantee, warranty)
 shirkan
 
 unresolved:
-𓄝 𓏏 𓂻| drag | steer? 
+|glyph|phon|meaning|note|
+|-----|----|-------|----|
+𓄝 𓏏 𓂻|| drag | steer? 
 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥||seed, posterity| steet <> [[steady]] deed?
 𓄝 𓏏 𓅱 𓏤||target| stielen <> zielen?
