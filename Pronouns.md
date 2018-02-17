@@ -35,7 +35,7 @@ Compare "possessive adjectives"
 [Plural](Plural) 𓏪 ‘thir3’ 𓈖𓏪 n.thir⇨unser   ω+𓋴+𓂋  
 [Dual](Dual)  
 
-The following are the personal pronouns of Mehri, an extant language spoken in Yemen and Oman.  
+The following are the personal pronouns of Mehri, an extant language spoken in Yemen & Oman:
 
 person|english|Mehri|EG|IE  
 ------|-------|-----|--|--  
