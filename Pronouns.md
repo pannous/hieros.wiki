@@ -60,7 +60,7 @@ Again, this may not forbid links to European languages, rather hint to basal Egy
 
 Kartvelian languages belong to the same (super?)family : 
 
-|	Person	| Sign	| Suffix 	| Dependent 	| Cognates  
+|	Person	| Kartvelian	| Suffix 	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
 1st s. 		|𓇋	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,[𓅱](𓅱),me,my  
 2nd s.m. 	|𓎡	|she(n) 	|𓏏[[𓍢]] tu(n) 		|thou,tu,Du  
