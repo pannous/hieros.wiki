@@ -133,4 +133,4 @@ Egyptian could be related to Afrosemitic *and* Eurasian languages.
 In the past linguists focussed on demonstrating that Afrosemitic languages are the mothers of Egyptian.
 In the future it should be reexamined whether the fathers came from further north. Even before the arrival of the charriot.
 
-Further reading: [Highlights](Highlights), compare the [Grammar](Grammar) especially [Pronouns](Pronouns) and [Numbers](Numbers)  
+Further reading: Compare the [Grammar](Grammar) especially [Pronouns](Pronouns) and [Numbers](Numbers)  
