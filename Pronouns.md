@@ -6,7 +6,7 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 |----------------|-------|---------------|---------------|---------------  
 1st s. 		|[[𓇋]]	|-ı͗ 	|𓍢𓇋 wı͗ 		|I,je,ich,we,wo,[𓅱](𓅱),me,my  
 2nd s.m. 	|[[𓎡]]	|-qu 	|𓏏𓍢 tu 		|you / thou,tu,Du  
-2nd s.f. 	|[[𓏏]]	|-ta 	|𓏏𓈖 tən 		|ta,tien,Deine  
+2nd s.f. 	|[[𓏏]]	|-te 	|𓏏𓈖 tən 		|ta,tien,Deine  
 3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|phe,phis,son,sein,su[𓍢](𓍢)  
 3rd s.f. 	|[[𓋴]]	|-s 	|𓋴𓏭 si,𓋴 s 		|she, sie, es  
 1st p. 		|[[𓈖]]𓏪	|-nu 	|𓈖𓏤𓏤𓏤 nu 		|nu[𓍢](𓍢),nous,uns,on  
