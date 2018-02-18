@@ -81,7 +81,7 @@ Oddity: compare Berber natta - هو  with 𓆑 φ pthn⋍s*n:  φίδιn python 
 
 𓏏 𓄿  der / dlar : reflexive 'that'  
 
-Grammatical semantic and phonetic continuum  
+Grammatical semantic and phonetic continuum between articles and deities (dei don el ...)
 
 Der Gin der Genie.  
 Del Gin del Genie.  
@@ -91,7 +91,7 @@ Al gin al genie.
 El gin El genie.  
 All Genie All Wissend.  
 Genial Alwis Elvis  
-Almighty All-Vater 𓎟 𓊪 𓏏 𓇯  
+Almighty All-Vater [[𓎟]] 𓊪 𓏏 𓇯  
 Alice Queeneth Potanz 𓎟 𓏏 𓆗 𓊪 𓏏 𓇯  
 
 
