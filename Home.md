@@ -57,7 +57,7 @@ Using the Egyptian [alphabet](Alphabet) in its late form, which is preserved to 
 |-----|----|-------|  
 a|[𓄿](𓄿)|[Aar](https://dict.leo.org/englisch-deutsch/aar) [air](Air)|  
 A|[𓂝](𓂝)|Arm|  
-b|[𓃀](𓃀)|Bein lab=leg|  
+b|[𓃀](𓃀)|Bein|  
 c|[𓍿](𓍿)|ⵛeh (toe)|  
 D|[𓏏](𓏏)|Delle/dent|  
 δ|[𓂧](𓂧)|Daum/dast|  
