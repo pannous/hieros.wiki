@@ -62,10 +62,10 @@ D|[𓏏](𓏏)|Delle/dent|
 δ|[𓂧](𓂧)|Daum/dast|  
 E|[𓇋](𓇋)|fEather|  
 F|[𓇋](𓇋)|Fieder 𓆑Viper|  
-G|[𓎼](𓎼)|Ɠiebel
-h|[𓉔](𓉔)|House 
+G|[𓎼](𓎼)|Ɠiebel  
+h|[𓉔](𓉔)|House  
 I|[𓇋](𓇋)|fIeder 𓏭|  
-J|[𓆳](𓆳)|Jahr year
+J|[𓆳](𓆳)|Jahr year  
 Dj|[𓆓](𓆓)|djungle Schlangel  
 K|[𓎡](𓎡)|Kelle/cup|  
 Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court  
@@ -85,25 +85,25 @@ X|[𓎛](𓎛)|flax Hair
 Y|[𓏭](𓏭)|𓇌ee  
 Z|[𓊃](𓊃)|Zusam/zone/sym-/con-  
 
-The Egyptian Hieroglyphic writing system started as a syllabary[➾](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [[determinants]] (like [𓈉](𓈉) for land).  
+The Egyptian Hieroglyphic writing system started as a syllabary[➾](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [determinants](Determinants) (like [𓈉](𓈉) for land).  
 
-Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) b.b.l.[1](Numbers)(𓈉land) (or b.b.r)
+Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) b.b.l.[1](Numbers)(𓈉land) (or b.b.r)  
 
 But other words and icons are recognizable as well:  
 
-[𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢)
+[𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢)  
 
-One cognate match might be coincidence, a whole cluster of words might hint at connections which need refreshed investigations:
+One cognate match might be coincidence, a whole cluster of words might hint at connections which need refreshed investigations:  
 
-[𓄝](𓄝) is usually transcribed as #st and has the following usages:
+[𓄝](𓄝) is usually transcribed as #st and has the following usages:  
 𓋴 𓄝 𓏏 𓏏 [𓁐](𓁐) Satis (goddess)  S+𓄝+t+th (theia)  
 𓋴 𓄝 𓏏 𓌕 𓂡 shoot  s+𓄝+t  
 𓋴 𓄝 𓏏 𓊮 set (fire)  s+𓄝+t  
 𓋴 𓄜 𓏏 𓃒 schüttern,gescheckt,stained (dabbled)  
-𓋴 𓄝 𓅂 [𓌙](𓌙) 𓀀 aSiat
+𓋴 𓄝 𓅂 [𓌙](𓌙) 𓀀 aSiat  
 𓄝 𓏏 𓏏 𓐎 𓏥 shooting pains  
 𓄝 𓏏 𓏏 𓈇 𓏤 ground : Schotter stones [𓊌](𓊌)  
-𓄝 𓏏 [𓁹](𓁹) stare : “sh+t+eye(r)”  
+𓄝 𓏏 [𓁹](𓁹) stare : “sh+t+eye(R)”  
 𓄝 𓏏 𓇋 𓇋 𓈗 pour (water) : “shty” schütt, shoot, shed  
 
 
@@ -130,10 +130,10 @@ One cognate match might be coincidence, a whole cluster of words might hint at c
 [𓋬](𓋬) MatheMathei[𓆇](𓆇)  
 [𓄟](𓄟) Mes mnais Moses  
 [𓄣](𓄣) Heart / Lieb  
-[𓉡](𓉡) Hathor = [𓉗](𓉗)hut+[𓅃](𓅃)hor 
+[𓉡](𓉡) Hathor = [𓉗](𓉗)hut+[𓅃](𓅃)hor  
 [𓉡](𓉡) Hathor = Hüter(Protector) of Herds [𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥) [𓃒](𓃒)  
-[𓅭](𓅭) sA = son
-[𓅭](𓅭)𓏏 daughter could be … duckter. Or just sAt.
+[𓅭](𓅭) sA = son  
+[𓅭](𓅭)𓏏 daughter could be … duckter. Or just sAt.  
 
 This Discovery is not entirely new, Dr. Christian De Vartavan, former head of the Armenian Egyptology Centre released several [papers](https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiA0MjT2dDYAhUEJlAKHa-8C0MQFggzMAA&url=http%3A%2F%2Fwww.academia.edu%2F357726%2FSeveral_Ancient_Egyptian_numerals_are_cognates_of_Indo_European_or_Proto_Indo_European_equivalents&usg=AOvVaw0RUWGKPhtGirffrH_29yU6) on the subject. In fact this observation was more widely spread before the second world war, after which it became taboo. Either because the Nazis or because of the undeniable strong connections to Semitic languages; this however is not a contradiction:  
 
