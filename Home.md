@@ -100,7 +100,7 @@ One cognate match might be coincidence, a whole cluster of words might hint at c
 𓋴 𓄝 𓏏 𓏏 [𓁐](𓁐) Satis (goddess)  S+𓄝+t+th (theia)  
 𓋴 𓄝 𓏏 𓌕 𓂡 shoot  s+𓄝+t  
 𓋴 𓄝 𓏏 𓊮 set (fire)  s+𓄝+t  
-𓋴 𓄜 𓏏 𓃒 schüttern,gescheckt,stained (dabbled)  
+𓋴 𓄜 𓏏 𓃒 schüttern, stained (dabbled)  
 𓋴 𓄝 𓅂 [𓌙](𓌙) 𓀀 aSiat  
 𓄝 𓏏 𓏏 𓐎 𓏥 shooting pains  
 𓄝 𓏏 𓏏 𓈇 𓏤 ground : Schotter stones [𓊌](𓊌)  
