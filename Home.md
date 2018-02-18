@@ -53,11 +53,11 @@ hieroglyps|transcribed|english|letters
 
 Using the Egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons to the derived coptic and demotic languages, as well as comparisons to greek and semitic languages:  
 
-|letter|glyph|meaning/cognate|  
+|letter|glyph|meaning / cognate?|  
 |-----|----|-------|  
 a|[𓄿](𓄿)|[Aar](https://dict.leo.org/englisch-deutsch/aar) [air](Air)|  
 A|[𓂝](𓂝)|Arm|  
-b|[𓃀](𓃀)|Bein|  
+b|[𓃀](𓃀)|Bein lab=leg|  
 c|[𓍿](𓍿)|ⵛeh (toe)|  
 D|[𓏏](𓏏)|Delle/dent|  
 δ|[𓂧](𓂧)|Daum/dast|  
