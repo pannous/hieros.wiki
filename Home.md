@@ -41,7 +41,7 @@ Near identical building plans of the early temples and very similar early Egypti
 Some context of this urbanization can be explored in the paper the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution). Here we investigate how deeply the roots go and how the [system](PIE), its [cosmology](cosmos) and language are intertwined with our own:  
 
 Remember the persian words for mother and father?  
-Here are the Egyptian variants:  
+Here are the (deified) Egyptian variants:  
 
 hieroglyps|transcribed|english|letters  
 --|--|--|--  
