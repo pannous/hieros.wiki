@@ -73,7 +73,7 @@ Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court
 L|[𓏯](𓏯)|[𓃭](𓃭)Leo  
 M|[𓅓](𓅓)|[Musen](Musen)[𓏠](𓏠)men  
 N|[𓈖](𓈖)|Nil  
-O|[𓍯](𓍯)|rhO rogue  
+ϱO|[𓍯](𓍯)|rogue  
 Po|[𓊪](𓊪)|pool  
 Q|[𓏘](𓏘)|kurgan  
 R|[𓂋](𓂋)|round rot  
@@ -107,12 +107,10 @@ One cognate match might be coincidence, a whole cluster of words might hint at c
 𓄝 𓏏 [𓁹](𓁹) stare : “sh+t+eye(R)”  
 𓄝 𓏏 𓇋 𓇋 𓈗 pour (water) : “shty” schütt, shoot, shed  
 
-
-
-[𓌹](𓌹) Amur admire marry ♡  
-[𓃟](𓃟) Shu-wn [𓆄](𓆄)[𓅱](𓅱) swine  
+[𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋) Amur [𓌹](𓌹)+M+R admire marry … (love)
+[𓃟](𓃟) Shu+wn [𓆄](𓆄)[𓅱](𓅱)[𓃟](𓃟) swine  
 [𓆷](𓆷) swamp ⇔ swines 𓆷𓄿𓂸[𓃟](𓃟)  
-[𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) bien = sweet bonbon (b:Bein n:Nil)  
+[𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) bien = sweet / bonbon (𓃀:Bein 𓈖:Nil)  
 [𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  
 [𓆤](𓆤) Horned Beetles [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
 [𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer / beetle
@@ -121,7 +119,7 @@ One cognate match might be coincidence, a whole cluster of words might hint at c
 [𓋴](𓋴)[𓈖](𓈖)𓂉[𓏛](𓏛) scent smell  
 [𓂓](𓂓)𓂓 kwerkar work  
 [𓏱](𓏱) Mord mortal … 𓅓𓏱𓏏  M+𓏱+t
-[𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay  [𓂜](𓂜)[𓏏](𓏏) not, nada  
+[𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay  [𓂜](𓂜)[𓏏](𓏏) not, nada, njet  
 [𓊖](𓊖) Court (city quarters)  
 [𓄣](𓄣) Heart / Lieb  
 [𓉡](𓉡) Hathor = [𓉗](𓉗)hut+[𓅃](𓅃)hor  
