@@ -32,9 +32,10 @@ Numbers
 10) vit-i ?  𓎆𓏏 ?  
 100) aSir ⇔ Asur  
 
-Old double system: x, wo+x = one±x  
+compare 4,5 with
 семь    ("syem")  
 восемь  ("vo-syem")  
+Old double system: x, wo+x = one±x  
 
 very remote [Eurasian](Eurasian) connections to Tamil :  
 
