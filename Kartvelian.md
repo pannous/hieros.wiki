@@ -23,7 +23,7 @@ Numbers
 1) ert-i  erste first  𓌠  
 2) zur-i  zweite second 𓌟 ⇔ keras  
 3) sam-i  𓐍𓂸𓏏 Ϣomte@COPT 三 sān 𐎘𐎍𐎘 ⇔ [Shamash]()  
-4) woitxw fourth 𓏃  
+4) woitxw fourth 𓏃  𒈾 
 5) (wo)xuid  (五wǔ)𓂧𓇋𓏏  1+𓏃=𓏅 ?  
 6) `ekvs-i sechse 𓋴𓇋𓋴 sis hexa  
 7) svid-i seven siebente 𓋴𓆑𓎛𓅱  
@@ -41,7 +41,7 @@ very remote [Eurasian](Eurasian) connections to Tamil :
 1 one (onnu) ஒன்று  one  
 2 two (இendu) இரண்டு second / ir 儿 二 èr  
 3 three (moonu) மூன்று [man](Menge) 𓐍𓏠 (3rd person) 3 moons [☾☾☾](☾☾☾) Ϣomte some  
-4 four (naalu) நான்கு ??  八 bānara=8 2*4 [𓏌](𓏌) [𓊖](𓊖) arba  
+4 four (naalu) நான்கு  ? 𒈾[[𓈖]] naul     八 bānara=8 2*4 [𓏌](𓏌) [𓊖](𓊖) arba  
 5 five (anJu) ஐந்து panj (5)  
 6 six (aaru) ஆறு ?  
 7 seven (yElu) ஏழு ?  
