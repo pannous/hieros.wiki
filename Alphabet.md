@@ -2,6 +2,8 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.  
 
+The coherence of signs, meaning and 'cognate' sounds is striking, but if nothing else these are excelent mnemonics (for Germans):
+
 |  [letter](abc.txt)  |gard|  [sign](Gardinger-signs) | comment |  
 |-----|--|--|-------|  
 a|[𓄿](𓄿)|Aar Adler|al`[air](Air) al'pha[𓃾](𓃾)  
@@ -25,7 +27,7 @@ O|[𓍯](𓍯)|όριο|rho ϱ 𓍯rogue 𓂣A&O𓂝 o < p𓊪/k口/m𓂋/r𓂋/
 Po|[𓊪](𓊪)|pool| who𓊪[𓏲](𓏲)  𒉺𐠞匹pǐ πⲠב𐀡𐠡Ⳁϱρрro pan ἀπο  
 Q|[𓏘](𓏘)|Quarꜩ| 𓈎𓏇𓇋𓇋 Gummi 𓌽[𓂋](𓂋)Gersten Korn [𓎡](𓎡)⋍q [𓎼](𓎼)[𓐎](𓐎)[𓁷](𓁷)𐀣  
 R|[𓂋](𓂋)|eaR|ohR àr arse ϱρрrot=Mund@Rus  [𓏲](𓏲)round roài® 𓂌𓂍rayns  الفم  
-R|𓍢[𓏲](𓏲)ϱ| 𓍯𓍢𓏲 | rhound⋍100  
+R|𓍢[𓏲](𓏲)ϱ| 𓍯𓍢𓏲 |rogue rhound⋍100  
 S|[𓋴](𓋴)|[𓏏](𓏏)[𓆓](𓆓)|S'S C'S ß Γ ʃ δ 𓏏 Ⲋ𓆓 Shad[𓈙](𓈙)Sea  
 T|[𓏏](𓏏)|Teig|Dough 𓏏𓏏TiT tick𓏴tag𓏵Tag [𓏏](𓏏)th⋍s [𓄜](𓄜)[𓄛](𓄛)  
 U|[𓅱](𓅱)|[𓍢](𓍢)𓏲|HUhndert=100 [𓏌](𓏌)Ων ωuν 𓏲𓍢وقف𐀸 wound  
