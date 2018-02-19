@@ -16,24 +16,24 @@ also see [numbers](Numbers)
 Some hieroglyps/concepts look a bit like puzzle pieces for children:  
 [𓇯](𓇯) air, the word for air is simply written as Air [𓄿](𓄿)  
 [𓎟](𓎟) all, the word for all is related to [𓎡](𓎡) kalla=all@Hebrew Kelle=jug@german  
-[𓈋](𓈋) dval, dual for tell(hill) and Tal(valley) vs [𓏏](𓏏) tell Delle  
-[𓇾](𓇾) ter, terrain: earth  
+[𓈋](𓈋) dval, dual for tell(hill) and Tal(vale) vs [𓏏](𓏏) tell Delle  
+[𓇾](𓇾) ter, terra, terrain: earth  
+[󴃙](󴃙) not-air: nature  air-de: Erde (rare sign)  air-a: aerea
 
-As in [PIE](PIE) religions, we have a duality between a potent father sky 𓊪𓏏𓇯 and mother earth [𓅐](𓅐)𓏏𓁐, although both often have have partners (dom,dame) or even switch roles 𓏌𓏏𓇯𓁐 Nut vs Mut 𓅐𓏏𓁐 Nun & Naunet.  
+As in [PIE](PIE) religions, we have a duality between a potent father sky 𓊪𓏏𓇯 and mother earth [𓅐](𓅐)𓏏𓁐, although both often have partners (dom,dame) or even switch roles 𓏌𓏏𓇯𓁐 Nut(air) vs Mut(thea) 𓅐𓏏𓁐 Nun & Naunet.  
 
 ```  
    sky, heaven   𓊪  𓏏  𓇯 𓀭  
-ƥotair Photon  
-Pater Petrus  
+ƥotair Photo  
+Pater Petrus
+Protheus?  
 
    Lady of Heaven   𓎟  𓏏  𓆗  𓊪  𓏏  𓇯  
 Alith Photair, companion of 𓊪𓏏𓇯  
 
-
    Father Sky 𓏎 𓇯 𓀭  
 Porter Potter Pater Potair  
 Uranus 𓏎 Thurn Zeus Goth Godam Gießer Geos vs Gaia  
-
 ```  
 
 Air 𓇯 vs Erde 𓇯𓏏  
