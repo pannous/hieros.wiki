@@ -1,6 +1,6 @@
 A laymens alignment:
 
-ä|[𓄿](𓄿) |𒀀? | PIE | note
+ä|[𓄿](𓄿) |A 𒀀 | PIE | note
 |-----|----|----|---|-----|  
 A|[𓂝](𓂝)|𒀉 á arm| h₂erm| 
 b|[𓃀](𓃀)|𒁇𒈦𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2part pap-half/pahal/paþ/pâshał/pâshu
