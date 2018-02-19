@@ -12,7 +12,7 @@ F|[𓆑](𓆑)[𓇋](𓇋)|𒄿 fei/ia=5|𒉺first,phr |foot=𒉺𒋫
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬KUG+GI ~ GUŠKIN |pure gold 
 h|[𓉔](𓉔)|𒂍 hEi(m)|𒄷 Huhn
 I|[𓇋](𓇋)  |𒄿 fia5|
-J|[𓆓](𓆓)|𒐊 𒅆|eye vs 𒉿 ear
+J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear
 K|[𓎡](𓎡)|𒋡|kaf/cup| 'SILA' = litre <> kilo
 L|[𓏯](𓏯) |𒇲 LAL  𒇳 |little tüttel?
 M|[𓅓](𓅓)|𒈹|𒄷 Muse
