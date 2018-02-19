@@ -44,7 +44,7 @@ The roots of the Persian language came via the region of Elam with its capital S
 ![susa-egypt.png](susa-egypt.png)  
 Near identical building plans of the early temples and very similar early Egyptian and Sumerian [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common anchestry of both higher civilizations.  
 
-In 2006 a tall woman with a golden eye implant was [found in Jiroft](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm), Iran. With an outstanding 1.82 m tall (6 feet) she was much taller than ordinary women of her time. We anticipate that genetic tests will show that she was indeed part of proto-indo-europeans founding stock.  
+In in Jiroft, Iran a 5000 year old woman with a golden eye implant was [discovered](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). With an outstanding 1.82 m tall (6 feet) she was much taller than ordinary women of her time. We anticipate that genetic tests will show that she was indeed part of the proto-indo-european founding stock.  
 
 Some context of this urbanization can be explored in the paper the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution). Here we investigate how deeply the roots go and how the [system](PIE), its [cosmology](cosmos) and language are intertwined with our own:  
 
@@ -100,7 +100,6 @@ This Discovery is not entirely new, Dr. Christian De Vartavan, former head of th
 
 Egyptian could be related to Afro-Asiatic *and* Eurasian languages.  
 
-
 Remember the persian words for mother and father?  
 Here are the (deified) Egyptian variants:  
 
@@ -115,7 +114,7 @@ Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is 
 
 Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, i.e. [𓂣](𓂣)[𓉻](𓉻)[𓄿](𓄿) = a.a.a  (magnify)  
 As a working hypothesis one should examine if adaar or amacha might be better reconstructions. This obviously needs further work, but the case should be reopened.  
-Similarily we reject the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀(er?) should not be reduced to a mere 'it' as in some modern dictionaries.  
+Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀(er?) should be reduced to a mere 'it' as in some modern dictionaries.  
 
 In the past linguists focussed on demonstrating that Semitic languages are the mothers of Egyptian. In the future it should be reexamined whether some fathers came from further north. Even before the arrival of the charriot.  
 
