@@ -8,7 +8,7 @@ c|[𓍿](𓍿)|𒄑 'CIS' GIŠ|toe tau tree
 D|[𓏏](𓏏)|𒆕DÙ|do  
 δ|[𓂧](𓂧)|𒋗 šú  |cheiro
 E|[𓇋](𓇋)|𒂊  |say vs 𓆑
-F|[𓆑](𓆑)[𓇋](𓇋)|𒉺 bà beat|fist,first,phr |foot=𒉺𒋫pata(Hittite)
+F|[𓆑](𓆑)[𓇋](𓇋)|𒄿 fei/ia=5|𒉺first,phr |foot=𒉺𒋫
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬KUG+GI ~ GUŠKIN |pure gold 
 h|[𓉔](𓉔)|𒂍 hEi(m)|𒄷 Huhn
 I|[𓇋](𓇋)  |𒄿 5ia|
