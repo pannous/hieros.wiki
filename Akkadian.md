@@ -28,7 +28,7 @@ V|[𓆑](𓆑) | 𒌋
 W|[𓅳](𓅳) |𒑱| *VAN 𒉼 PAN 
 X|[𓎛](𓎛) |USHX 𒋧  |kill/die--
 Y|[𓏭](𓏭)  |𒐊 Y 
-Z|[𓊃](𓊃)|𒁴 DIM: bind?
+Z|[𓊃](𓊃)|𒁴 |DIM: bind?
 SH|[𓈙](𓈙) |𒀊 ab|abyssea 
 
 𒈦𒄘𒃼 Tigugar=Tigris
