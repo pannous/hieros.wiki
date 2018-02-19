@@ -132,8 +132,8 @@ One cognate match might be coincidence, a whole cluster of words might hint at c
 [𓉗](𓉗) hut 1. house 2. die Hut (protection) ⇔ hotel...  
 [𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |roof| "top.hut" Obhut  
 𓉗 𓏏 𓏏 𓈉 Hütte (mine) vs 𓉗 quarry 𓈎𓅱𓂋𓏤 (gold miner) ⇔ chyros  
-𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪  (Law) Courts "Great House"  
 𓉗 quarters [𓊖](𓊖) see [[Numbers]] 
+𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪  (Law) Courts "Great House"  
 [𓉡](𓉡) Hathor ⇔ Hüter(Protector) of Horus and Herds [𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥)[𓃒](𓃒) H+AI+R+D+s  
 [𓅭](𓅭) sA' = son … common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = sonray = son of the sun  
 
