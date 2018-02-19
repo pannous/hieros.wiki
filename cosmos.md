@@ -40,7 +40,7 @@ natura "lower heaven"   𓇑𓇑𓈖𓏏𓇯  ante-air "lower heaven"
 ƥotair Photo Pater Petrus Protheus?  
 
    Father Sky 𓏎 𓇯 𓀭  
-Porter Potter Pater Potair  
+Porter Potter Pater Potair Parter 𒁇 𒈦 𒁀 𐎲 𒉺 π  
 Uranus 𓏎 Thurn Zeus Goth Godam Gießer Geos vs Gaia  
 
 
