@@ -21,7 +21,7 @@ N|[𓈖](𓈖)|𒈾nun/naur|navi/fish
 P|[𓊪](𓊪) |𒉺bà pá|beat, punch
 Q|[𓏘](𓏘)| 𒌒 (q)up| qvart| corner cover  
 R|[𓂋](𓂋)|𒊑|reich:give / Ort
-S|[𓋴](𓋴)|𒋗 šú 手 shǒu 𒂊 say 'E'  𒀾 ES curse
+S|[𓋴](𓋴)|𒋗 šú 手 shǒu| 𒂊 say 'E' | 𒀾 ES curse --
 T|[𓏏](𓏏) |𒁹 tish|dash| 𒋙 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam 
 U|[𓅱](𓅱)[𓍢](𓍢)|𒌋 |und vs 𓂝 |𒄷 Huhn 
 V|[𓆑](𓆑) | 𒌋
