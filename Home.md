@@ -56,9 +56,9 @@ Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) 
 
 But other words and icons are recognizable as well:  
 
-[𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢)  
+[𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢)  bee
 
-One cognate match might be coincidence, a whole cluster of words might hint at connections which need refreshed investigations:  
+One cognate match might be coincidence, a whole cluster of words hints at connections which need refreshed investigations:  
 
 [𓄝](𓄝) is usually transcribed as #st and has the following usages:  
 𓋴 𓄝 𓏏 𓏏 [𓁐](𓁐) Satis (goddess)  S+𓄝+t+th (theia)  
@@ -75,11 +75,12 @@ In fact as the exact pronounciation is mostly unreproducible, we need to follow 
 
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋) Amur [𓌹](𓌹)+M+R admire marry … (love)  
 [𓃟](𓃟) Shu+wn [𓆄](𓆄)[𓅱](𓅱)[𓃟](𓃟) swine  
-[𓆷](𓆷) swamp ⇔ swines 𓆷𓄿𓂸[𓃟](𓃟)  
+[𓆷](𓆷) swamp ⇔ swines 𓆷𓄿[[𓂸]][𓃟](𓃟)  
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) bien = sweet / bonbon (𓃀:Bein 𓈖:Nil)  
 [𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  bee  
-[𓆤](𓆤) Horned Beetles [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
-[𓇇](𓇇)[𓆤](𓆤) HorNeith, a goddess @North  
+[𓆤](𓆤) Horned Beetles 𓎛𓆰𓈖𓄏 horn [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
+[𓇇](𓇇)[𓆤](𓆤) HorNeith
+[[𓆤]] HorNeith Symbol of North vs [[LeBint]] / LeVant
 [𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer / beetle  
 [𓏱](𓏱) Mord mortal … [𓅓](𓅓)𓏱[𓏏](𓏏)  M+𓏱+t  
 [𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay  [𓂜](𓂜)[𓏏](𓏏) not, nada, njet  
