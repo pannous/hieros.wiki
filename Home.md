@@ -70,8 +70,13 @@ One cognate match might be coincidence, a whole cluster of words hints at connec
 𓄝 𓏏 𓏏 𓈇 𓏤 ground : Schotter stones [𓊌](𓊌)  
 𓄝 𓏏 [𓁹](𓁹) stare : “st+t+eye(R)”  
 𓄝 𓏏 𓇋 𓇋 𓈗 pour (water) : “shty” schütt, shed  
+𓅱 𓋴 𓈙 𓏏 urine : us-shit (aus scheid / schütten)
+[[𓈗]] 𓇋 𓇋 𓏏 𓈗  urine שֶׁתֶ schütten  => 𓈗=sea? one of a couple readings.
+𓋴 𓄞 𓂧 𓍼 sheath: Scheide
+𓄞 𓂧 𓊌 vulva: Scheide
+…
 
-In fact as the exact pronounciation is mostly unreproducible, we need to follow the consensus reading of the signs and perform some comparative cluster analysis of their consonant roots:  
+Is that some 19th century hoax?
 
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋) Amur [𓌹](𓌹)+M+R admire marry … (love)  
 [𓃟](𓃟) Shu+wn [𓆄](𓆄)[𓅱](𓅱)[𓃟](𓃟) swine  
