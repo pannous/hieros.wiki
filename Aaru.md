@@ -1,6 +1,6 @@
 𓇋𓄿𓂋𓅱𓆰𓆰𓆰
 
-Hieru Salem[[𓆰]]𓆰𓆰
+[[Hier]]u Salem[[𓆰]]𓆰𓆰
 
 https://en.wikipedia.org/wiki/Aaru
 
