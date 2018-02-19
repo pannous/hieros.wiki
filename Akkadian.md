@@ -26,7 +26,7 @@ T|[𓏏](𓏏) |𒁹 tish|dash| 𒋙 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam
 U|[𓅱](𓅱)[𓍢](𓍢)|𒌋 |und vs 𓂝 |𒄷 Huhn 
 V|[𓆑](𓆑) | 𒌋
 W|[𓅳](𓅳) |𒑱|𒉼 *VAN |𒉼 PAN 
-X|[𓎛](𓎛) |𒋧 USHX  | ausschalt-- kill/die-- 1000?
+X|[𓎛](𓎛) |𒋧 USHX  | kill  1000?|ausschalt-- /die--
 Y|[𓏭](𓏭)  |𒐊 Y 
 Z|[𓊃](𓊃)|𒁴 |DIM: bind?
 SH|[𓈙](𓈙) |𒀊 ab|abyssea 
