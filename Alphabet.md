@@ -15,7 +15,7 @@ D|[𓂧](𓂧)|Daum| Ⲇ/δr/cheir/χειρo [𓄛](𓄛) dast@Pers  𒋰dab dou
 E|[𓇋](𓇋)|fEather 𓏭|fEδer leicht (V)ι,e,i,a,ey ו ee↔i  
 F|[𓇋](𓇋)|Fieder[𓆑](𓆑)|𓇏fen 𓇌Viper phython=PhSn=:ϝn φϑظ  
 G|[𓎼](𓎼)|Ɠiebel[𓏘](𓏘)|Kübel piK γ,κ,Γ,g,χ [𓌨](𓌨)[𓊖](𓊖)  
-H|[𓉔](𓉔)|HOuse| Hair[𓎛](𓎛)𓍢𓏲 Hundreh[𓅱](𓅱)𓏲=100  
+H|[𓉔](𓉔)|HOuse| Hair[𓎛](𓎛)𓍢𓏲 Hundreh[𓅱](𓅱)𓏲=100 hE𒂍
 I|[𓇋](𓇋)|fIeder| (V)ι,e,a,ey,𓇌,ee=i,y  
 J|[𓆳](𓆳)|𓇋𓇋|Jahr[𓇺](𓇺)year [𓆓](𓆓)dj Ja?𓆶𓆴  
 K|[𓎡](𓎡)|Kelle| [𓆼](𓆼) kilo k-l-l=[𓎟](𓎟) 𓎡𓎡𓇰  
