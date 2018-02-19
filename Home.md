@@ -35,7 +35,7 @@ Varna King, Romania ⋍4000BC
 Danube copper kings conquering the world.  
 
 
-One important bridgehead of the 'urban formation period' was [Tell Zeidan](https://en.wikipedia.org/wiki/Tell_Zeidan). In the last decade the scolary opinion has flipped the signs in that now it is believed that Sumerian technology came from the north. (Kingship came from the mountains according to Sumerian tradition).
+One important bridgehead of the 'urban formation period' was [Tell Zeidan](https://en.wikipedia.org/wiki/Tell_Zeidan). In the last decade the scolary opinion has flipped the signs in that now it is believed that Sumerian technology came from the north. (Kingship came from the mountains according to Sumerian tradition).  
 
 Only recently has the caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artefacts from Sumer than the whole rest of Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. Central to this revolution were a bag of inventions, including *metallurgy*, brewing, proto-*writing*, *«kingship»* and the ***sail*** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) -3800BC. The horse/donkey/bull *cart* appeared about the same time. This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) reached Egypt comparatively late, though one of its watermarks, industrial brewing, can be found as early as 3700BC.  
 
@@ -44,7 +44,7 @@ The roots of the Persian language came via the region of Elam with its capital S
 ![susa-egypt.png](susa-egypt.png)  
 Near identical building plans of the early temples and very similar early Egyptian and Sumerian [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common anchestry of both higher civilizations.  
 
-In 2006 a tall woman with a golden eye implant was [found in Jiroft](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm), Iran. With an outstanding 1.82 m tall (6 feet) she was much taller than ordinary women of her time. We anticipate that genetic tests will show that she was indeed part of proto-indo-europeans founding stock.
+In 2006 a tall woman with a golden eye implant was [found in Jiroft](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm), Iran. With an outstanding 1.82 m tall (6 feet) she was much taller than ordinary women of her time. We anticipate that genetic tests will show that she was indeed part of proto-indo-europeans founding stock.  
 
 Some context of this urbanization can be explored in the paper the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution). Here we investigate how deeply the roots go and how the [system](PIE), its [cosmology](cosmos) and language are intertwined with our own:  
 
@@ -71,29 +71,29 @@ One cognate match might be coincidence, a whole cluster of words might hint at c
 𓄝 𓏏 [𓁹](𓁹) stare : “st+t+eye(R)”  
 𓄝 𓏏 𓇋 𓇋 𓈗 pour (water) : “shty” schütt, shed  
 
-In fact as the exact pronounciation is mostly unreproducible, we need to follow the consensus reading of the signs and perform some comparative cluster analysis of their consonant roots:
+In fact as the exact pronounciation is mostly unreproducible, we need to follow the consensus reading of the signs and perform some comparative cluster analysis of their consonant roots:  
 
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋) Amur [𓌹](𓌹)+M+R admire marry … (love)  
 [𓃟](𓃟) Shu+wn [𓆄](𓆄)[𓅱](𓅱)[𓃟](𓃟) swine  
 [𓆷](𓆷) swamp ⇔ swines 𓆷𓄿𓂸[𓃟](𓃟)  
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) bien = sweet / bonbon (𓃀:Bein 𓈖:Nil)  
-[𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  bee
+[𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  bee  
 [𓆤](𓆤) Horned Beetles [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
-[[𓇇]][𓆤](𓆤) HorNeith, a goddess @North
-[𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer / beetle 
-[𓏱](𓏱) Mord mortal … [[𓅓]]𓏱[[𓏏]]  M+𓏱+t  
+[𓇇](𓇇)[𓆤](𓆤) HorNeith, a goddess @North  
+[𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer / beetle  
+[𓏱](𓏱) Mord mortal … [𓅓](𓅓)𓏱[𓏏](𓏏)  M+𓏱+t  
 [𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay  [𓂜](𓂜)[𓏏](𓏏) not, nada, njet  
 [𓂓](𓂓)𓂓 ★kwerkar work  
 [𓊖](𓊖) ★Court (city quarters)  
-[𓄣](𓄣) Heart / Lieb  (4 supporting spellings)
-[𓉡](𓉡) Hathor = [𓉗](𓉗)hut+[𓅃](𓅃)hor(us)
+[𓄣](𓄣) Heart / Lieb  (4 supporting spellings)  
+[𓉡](𓉡) Hathor = [𓉗](𓉗)hut+[𓅃](𓅃)hor(us)  
 [𓉗](𓉗) hut 1. house 2. die Hut (protection) ⇔ hotel...  
-[𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |roof| "top.hut" <> Obhut  
-𓉗 𓏏 𓏏 𓈉 Hütte (mine) 
+[𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |roof| "top.hut" ⇔ Obhut  
+𓉗 𓏏 𓏏 𓈉 Hütte (mine)  
 𓉗 quarry 𓈎𓅱𓂋𓏤 (gold miner) ⇔ chyros  
 𓉗 quarters [𓊖](𓊖) see [Numbers](Numbers)  
 𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪  (Law) Courts "Great House"  
-[𓉡](𓉡) Hathor ⇔ Hüter(Protector) of Horus and Herds [𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥)[𓃒](𓃒) H+AI+R+D+[[𓏥]] 
+[𓉡](𓉡) Hathor ⇔ Hüter(Protector) of Horus and Herds [𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥)[𓃒](𓃒) H+AI+R+D+[𓏥](𓏥)  
 [𓅭](𓅭) sA' = son … common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = sonray = son of the sun  
 
 This Discovery is not entirely new, Dr. Christian De Vartavan, former head of the Armenian Egyptology Centre released several [papers](https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiA0MjT2dDYAhUEJlAKHa-8C0MQFggzMAA&url=http%3A%2F%2Fwww.academia.edu%2F357726%2FSeveral_Ancient_Egyptian_numerals_are_cognates_of_Indo_European_or_Proto_Indo_European_equivalents&usg=AOvVaw0RUWGKPhtGirffrH_29yU6) on the subject. In fact this observation was more widely spread before the second world war, after which it became taboo. Either because the Nazis abused the Indo-Europaen data for their ideology, or because of the undeniable strong connections between Egyptian and Semitic languages; the later however is not a contradiction:  
@@ -106,16 +106,16 @@ Here are the (deified) Egyptian variants:
 
 hieroglyps|transcribed|english|letters  
 --|--|--|--  
-[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |P.t.air|Sky Father|𓊪=P 𓏏=T [[𓇯]]=Air  
+[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |P.t.air|Sky Father|𓊪=P 𓏏=T [𓇯](𓇯)=Air  
 [𓇋](𓇋)𓏏𓆑𓀀 | ★feathav  | father|[𓇋](𓇋)=(f)e 𓏏=t 𓆑=v  
 [𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |Muta (Gaia)|Mother (Nature)| 𓅓=M 𓅱=u 𓏏=t  
 [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)| Nature| (Mother) vulture |𓈖=N 𓏏=T 𓂋=R  
 
 Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons to the derived coptic and demotic languages, as well as comparisons to greek and semitic languages.  
 
-Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, i.e. [[𓂣]][[𓉻]][[𓄿]] = a.a.a  (magnify)
-As a working hypothesis one should examine if adaar or amacha might be better reconstructions. This obviously needs further work, but the case should be reopened.
-Similarily we reject the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀(er?) should not be reduced to a mere 'it' as in some modern dictionaries.
+Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, i.e. [𓂣](𓂣)[𓉻](𓉻)[𓄿](𓄿) = a.a.a  (magnify)  
+As a working hypothesis one should examine if adaar or amacha might be better reconstructions. This obviously needs further work, but the case should be reopened.  
+Similarily we reject the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀(er?) should not be reduced to a mere 'it' as in some modern dictionaries.  
 
 In the past linguists focussed on demonstrating that Semitic languages are the mothers of Egyptian. In the future it should be reexamined whether some fathers came from further north. Even before the arrival of the charriot.  
 
