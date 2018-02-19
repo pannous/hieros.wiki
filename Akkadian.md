@@ -6,10 +6,10 @@ A|[𓂝](𓂝)| á 𒀉| h₂erm|
 b|[𓃀](𓃀)|𒁇𒈦𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2part pap-half/pahal/paþ/pâshał/pâshu
 c|[𓍿](𓍿)|𒄑 'CIS' GIŠ|toe tau tree
 D|[𓏏](𓏏)|𒆕DÙ|do  
-δ|[𓂧](𓂧)|𒋗 šú  cheiro
-E|[𓇋](𓇋)|𒂊 say | vs 𓆑
-F|[𓆑](𓆑)[𓇋](𓇋)|𒉺 bà beat|fist,first,phr foot=𒉺𒋫pata(Hittite)
-G|[𓎼](𓎼)[𓐍](𓐍)|𒆬pure gold KUG+GI ~ GUŠKIN
+δ|[𓂧](𓂧)|𒋗 šú  |cheiro
+E|[𓇋](𓇋)|𒂊  |say vs 𓆑
+F|[𓆑](𓆑)[𓇋](𓇋)|𒉺 bà beat|fist,first,phr |foot=𒉺𒋫pata(Hittite)
+G|[𓎼](𓎼)[𓐍](𓐍)|𒆬KUG+GI ~ GUŠKIN |pure gold 
 h|[𓉔](𓉔)|𒂍 hEi(m)|𒄷 Huhn
 I|[𓇋](𓇋)  |𒄿 5ia|
 J|[𓆓](𓆓)|𒐊 𒅆|eye vs 𒉿 ear
