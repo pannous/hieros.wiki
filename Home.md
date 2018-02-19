@@ -88,13 +88,7 @@ X|[𓎛](𓎛)|flax Hair
 Y|[𓏭](𓏭)|𓇌ee  
 Z|[𓊃](𓊃)|Zusam/zone/sym-/con-  
 
-We propose to slightly alter the reading of  
-*) '𓍿' to be centered in the middle of the distribution t-th-c-ⵛ (kappa), so in the proximity of 'tc'.  
-*) '𓅱','𓍢' (w/u) to contain a dangling 'n' so (w)hun, 𓏲⋍ə.  
-*) [𓇋](𓇋) (a/e/i) to be originally 'fe'  
-*) [𓇋](𓇋)[𓇋](𓇋) ee/ei/ii/y/j to sometimes have a dangling l (lloret)  
-
-In general one should think of those signs as distributions, so 𓃀 is somewhere on the axis p-ph-bh-b-pf-f, the exact pronunciation was probably dependent on dialects and words. The german Bein for '𓃀' conveniently lives in the middle of this distribution, the original reading could have been closer to pod, pierna.  
+In general one should think of those signs as distributions, so 𓃀 is somewhere on the axis p-ph-bh-b-pf-f, the exact pronunciation was probably dependent on dialects and words. The german Bein for '𓃀' conveniently lives in the middle of this distribution, the original reading could have been closer to spanish pierna.  
 
 Fortunately well recognisable words and clusters make the situation less dire than it would seem.  
 
@@ -111,13 +105,13 @@ One cognate match might be coincidence, a whole cluster of words might hint at c
 [𓄝](𓄝) is usually transcribed as #st and has the following usages:  
 𓋴 𓄝 𓏏 𓏏 [𓁐](𓁐) Satis (goddess)  S+𓄝+t+th (theia)  
 𓋴 𓄝 𓏏 𓌕 𓂡 shoot  s+𓄝+t  
-𓋴 𓄝 𓏏 𓊮 set (fire)  s+𓄝+t  
+𓋴 𓄝 𓏏 𓊮 set (fire)  s+𓄝+t 
 𓋴 𓄜 𓏏 𓃒 schüttern, stained (dabbled)  
 𓋴 𓄝 𓅂 [𓌙](𓌙) 𓀀 aSiat  
 𓄝 𓏏 𓏏 𓐎 𓏥 shooting pains  
 𓄝 𓏏 𓏏 𓈇 𓏤 ground : Schotter stones [𓊌](𓊌)  
-𓄝 𓏏 [𓁹](𓁹) stare : “sh+t+eye(R)”  
-𓄝 𓏏 𓇋 𓇋 𓈗 pour (water) : “shty” schütt, shoot, shed  
+𓄝 𓏏 [𓁹](𓁹) stare : “st+t+eye(r)”  
+𓄝 𓏏 𓇋 𓇋 𓈗 pour (water) : “shty” schütt, shed  
 
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋) Amur [𓌹](𓌹)+M+R admire marry … (love)  
 [𓃟](𓃟) Shu+wn [𓆄](𓆄)[𓅱](𓅱)[𓃟](𓃟) swine  
