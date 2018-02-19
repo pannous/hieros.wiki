@@ -70,8 +70,8 @@ One cognate match might be coincidence, a whole cluster of words hints at connec
 𓄝 𓏏 𓏏 𓈇 𓏤 ground : Schotter stones [𓊌](𓊌)  
 𓄝 𓏏 [𓁹](𓁹) stare : “st+t+eye(R)”  
 𓄝 𓏏 𓇋 𓇋 𓈗 pour (water) : “shty” schütt, shed  
-𓅱 𓋴 𓈙 𓏏 urine : us-shit (aus scheid / schütten)  
-[𓈗](𓈗) 𓇋 𓇋 𓏏 𓈗  urine שֶׁתֶ schütten  => 𓈗=sea? 
+𓅱 𓋴 𓈙 𓏏 𓈗 urine : 1. wasshe* <> water 2. us-shit (aus-scheid / schütten)  
+[𓈗](𓈗) 𓇋 𓇋 𓏏 𓈗  urine שֶׁתֶ schütten  => 𓈗=sea?  𓈗=𓅱𓋴𓈙 Wasser w.s.sh'  
 𓋴 𓄞 𓂧 𓍼 sheath: Scheide  
 𓄞 𓂧 [[𓊌]] vulva: Scheide  
 …  
