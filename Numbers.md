@@ -45,7 +45,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2       twya 亚   ? 丫yā:fork  
 2	ta'owm=twin@SEM ++++  
 2	twau 𓈇 		Tawi two: dawlant(AR)=state vs län.DER  
-2 men 𒋰𒈫 MIN 门 門 mén zusammen [𓊃](𓊃)  
+2 men 𒋰𒈫 MIN 门 門 mén zusammen [𓊃](𓊃)  𒋰dab double
 3 𓏪 𓏤𓏤𓏤 𓏼 𓏨 S'men	-ismn -isn  some somne ☾☾☾ 三 sān  
 3 shamnt 𓐍[𓂸](𓂸)𓏏  chnt/khmt/shamn𓏏 Ϣomte@COPT ⇔ Ξ ξan san 三!  
 3 Shams 𐎘𐎍𐎘 Shamas ⇔ threesons 𓇳  
