@@ -2,7 +2,7 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.  
 
-The coherence of signs, meaning and 'cognate' sounds is striking, but if nothing else these are excelent mnemonics (for Germans):
+The coherence of signs, meaning and 'cognate' sounds is striking, but if nothing else these are excelent mnemonics (for Germans):  
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger-signs) | comment |  
 |-----|--|--|-------|  
@@ -18,7 +18,7 @@ G|[𓎼](𓎼)|Ɠiebel[𓏘](𓏘)|Kübel piK γ,κ,Γ,g,χ [𓌨](𓌨)[𓊖](�
 H|[𓉔](𓉔)|HOuse| Hair[𓎛](𓎛)𓍢𓏲 Hundreh[𓅱](𓅱)𓏲=100  
 I|[𓇋](𓇋)|fIeder| (V)ι,e,a,ey,𓇌,ee=i,y  
 J|[𓆳](𓆳)|𓇋𓇋|Jahr[𓇺](𓇺)year [𓆓](𓆓)dj Ja?𓆶𓆴  
-K|[𓎡](𓎡)|Kelle| [𓆼](𓆼) kilo k-l-l=[[𓎟]] 𓎡𓎡𓇰  
+K|[𓎡](𓎡)|Kelle| [𓆼](𓆼) kilo k-l-l=[𓎟](𓎟) 𓎡𓎡𓇰  
 Kr|[𓐍](𓐍)|Kreis|gray[𓊖](𓊖)kur/gyr[𓌨](𓌨)*kar[𓂓](𓂓)  
 L|[𓏯](𓏯)|Leo[𓃭](𓃭)| 𓈖𓇋𓇋yλ niL 𓂅[𓍢](𓍢) 𓂢Elle  [𓌳](𓌳)ל¬laMed [𓂋](𓂋) 𓋴𓆓[𓄓](𓄓) [𓄿](𓄿)lark  
 M|[𓅓](𓅓)|[Musen](Musen)𒈪| [𓏇](𓏇)𓇋𓅱[𓃠](𓃠)mµnνuvw𐀖  Mut:[𓂋](𓂋)[𓅱](𓅱)[𓅐](𓅐)[𓀁](𓀁)  [𓈗](𓈗)[𓏠](𓏠)  
@@ -38,8 +38,8 @@ Y|[𓏭](𓏭)|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 
 Z|[𓊃](𓊃)|Zone| zusam syn [𓍿](𓍿),ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑  
 Sh|[𓈉](𓈉)|Schanze|山ШшЩщ [𓆷](𓆷)swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[𓈋](𓈋)[𓈙](𓈙)  
 
-Is this all a German hoax from the 19th century?
-The alphabet and the standard reading of signs were developed by French English and Semitic scolars, so it all seems genuine.
+Is this all a German hoax from the 19th century?  
+The alphabet and the standard reading of signs were developed by French English and Semitic scolars, so it all seems genuine.  
 
 Even in its early form, the Egyptian hieroglyphics system was 'almost alphabetic'. A quite small and easy to learn system of syllables, at least compared to Chinese.  
 The exact phonetic values are impossible to reconstruct, but comparative linguistics can give estimates for the dominant dialects. Even at the time when this language was still spoken most letters were clusters of similar sounds (see different values of 'a' in 'man','made','master',…)  
