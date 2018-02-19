@@ -56,7 +56,7 @@ Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) 
 
 But other words and icons are recognizable as well:  
 
-[𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢)  bee
+[𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢)  bee  
 
 One cognate match might be coincidence, a whole cluster of words hints at connections which need refreshed investigations:  
 
@@ -70,22 +70,22 @@ One cognate match might be coincidence, a whole cluster of words hints at connec
 𓄝 𓏏 𓏏 𓈇 𓏤 ground : Schotter stones [𓊌](𓊌)  
 𓄝 𓏏 [𓁹](𓁹) stare : “st+t+eye(R)”  
 𓄝 𓏏 𓇋 𓇋 𓈗 pour (water) : “shty” schütt, shed  
-𓅱 𓋴 𓈙 𓏏 urine : us-shit (aus scheid / schütten)
-[[𓈗]] 𓇋 𓇋 𓏏 𓈗  urine שֶׁתֶ schütten  => 𓈗=sea? one of a couple readings.
-𓋴 𓄞 𓂧 𓍼 sheath: Scheide
-𓄞 𓂧 𓊌 vulva: Scheide
-…
+𓅱 𓋴 𓈙 𓏏 urine : us-shit (aus scheid / schütten)  
+[𓈗](𓈗) 𓇋 𓇋 𓏏 𓈗  urine שֶׁתֶ schütten  => 𓈗=sea? one of a couple readings.  
+𓋴 𓄞 𓂧 𓍼 sheath: Scheide  
+𓄞 𓂧 𓊌 vulva: Scheide  
+…  
 
-Is that some 19th century hoax?
+Is that some 19th century hoax?  
 
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋) Amur [𓌹](𓌹)+M+R admire marry … (love)  
 [𓃟](𓃟) Shu+wn [𓆄](𓆄)[𓅱](𓅱)[𓃟](𓃟) swine  
-[𓆷](𓆷) swamp ⇔ swines 𓆷𓄿[[𓂸]][𓃟](𓃟)  
+[𓆷](𓆷) swamp ⇔ swines 𓆷𓄿[𓂸](𓂸)[𓃟](𓃟)  
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) bien = sweet / bonbon (𓃀:Bein 𓈖:Nil)  
 [𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  bee  
 [𓆤](𓆤) Horned Beetles 𓎛𓆰𓈖𓄏 horn [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
-[𓇇](𓇇)[𓆤](𓆤) HorNeith
-[[𓆤]] HorNeith Symbol of North vs [[LeBint]] / LeVant
+[𓇇](𓇇)[𓆤](𓆤) HorNeith  
+[𓆤](𓆤) HorNeith Symbol of North vs [LeBint](LeBint) / LeVant  
 [𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer / beetle  
 [𓏱](𓏱) Mord mortal … [𓅓](𓅓)𓏱[𓏏](𓏏)  M+𓏱+t  
 [𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay  [𓂜](𓂜)[𓏏](𓏏) not, nada, njet  
