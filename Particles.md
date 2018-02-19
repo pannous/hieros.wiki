@@ -45,7 +45,7 @@
 𓂋 𓎡||(enclitic) (not translated)|rek / right! / rethn ← tassen  
 𓅱𓂜|mun-|(enclitic negative) not| !! 没 [沒] méi manu  
 𓅱|un-|(enclitic negative) not|un- !! @ EN / mo @ GR ++  
-𓇉 𓄿 𓀁|wäre|(non-enclitic) would that !, O!|hier her
+𓇉 𓄿 𓀁|wäre|(non-enclitic) would that !, O!|hier her  
 𓈖 𓈟 𓅓 𓂝 𓈖|NAM++|(non enclitic) surely, assuredly|nämlich!!! DE/LAT +++ ←  
 𓈞 𓅓||(enclitic) assuredly, indeed|  
 𓈞 𓅓 𓀜||(enclitic) assuredly, indeed|  
