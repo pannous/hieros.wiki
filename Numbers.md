@@ -105,9 +105,9 @@ There was and still is significant confusing weather counting should start with 
 
 Extra:  
 
-𓆈 𓇋[𓆎](𓆎), ἐχῖν, Echse, exa, Aesche, 𓂝[𓈙](𓈙) ⇔ ἑκατόν 10^^2  
+[[𓆈]] 𓇋[𓆎](𓆎), ἐχῖν, Echse, exa, Aesche, 𓂝[𓈙](𓈙) ⇔ ἑκατόν 10^^2  
 
-[𓏠](𓏠) Menge manche number many mega much macha 𓉻𓂝[𓄿](𓄿)𓏜 Acha ⇔ 𓆈  
+[𓏠](𓏠) Menge manche number many mega much macha 𓉻𓂝[𓄿](𓄿)𓏜 Acha ⇔ [[𓆈]]  
 
 Add 𒀭 multi 𒄬/2 𒈹 MathemaTheia  
 
