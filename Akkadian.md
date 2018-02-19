@@ -1,0 +1,34 @@
+A laymens alignment:
+
+ä|[𓄿](𓄿) |𒀀? | PIE | note
+|-----|----|----|---|-----|  
+A|[𓂝](𓂝)| á 𒀉| h₂erm| 
+b|[𓃀](𓃀)|𒁇𒈦𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2part pap-half/pahal/paþ/pâshał/pâshu
+c|[𓍿](𓍿)|𒄑 GIŠ|toe tau tree
+D|[𓏏](𓏏)|𒆕DÙ|do  
+δ|[𓂧](𓂧)|𒋗 šú  cheiro
+E|[𓇋](𓇋)|𒂊 say | vs 𓆑
+F|[𓆑](𓆑)[𓇋](𓇋)|𒉺 bà beat|fist,first,phr foot=𒉺𒋫pata(Hittite)
+G|[𓎼](𓎼)[𓐍](𓐍)|𒆬pure gold KUG+GI ~ GUŠKIN
+h|[𓉔](𓉔)|𒂍 hEi(m)|𒄷 Huhn
+I|[𓇋](𓇋)  |𒄿 5ia|
+J|[𓆓](𓆓)|𒐊 𒅆|eye vs 𒉿 ear
+K|[𓎡](𓎡)|𒋡|kaf/cup| 'SILA' = litre <> kilo
+L|[𓏯](𓏯)[𓃭](𓃭) |𒇲 LAL  𒇳 |little
+M|[𓅓](𓅓)|𒈹|𒄷 Muse
+N|[𓈖](𓈖)|𒈾nun/naur=fish|navi
+ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒raus
+P|[𓊪](𓊪) |𒉺bà pá|punch,beat|fist,first
+Q|[𓏘](𓏘)| 𒌒 (q)up| corner
+R|[𓂋](𓂋)|𒊑|reich:give / Ort
+S|[𓋴](𓋴)|𒋗 šú 手 shǒu 𒂊 say 'E'  𒀾 ES curse
+T|[𓏏](𓏏) |𒁹 tish|dash| 𒋙 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam 
+U|[𓅱](𓅱)[𓍢](𓍢)|𒌋 u|und vs 𓂝 |𒄷 Huhn 
+V|[𓆑](𓆑) | 𒌋
+W|[𓅳](𓅳) |𒑱| *VAN 𒉼 PAN 
+X|[𓎛](𓎛) |USHX 𒋧  |kill/die--
+Y|[𓏭](𓏭)  |𒐊 Y 
+Z|[𓊃](𓊃)|𒁴 DIM: bind?
+SH|[𓈙](𓈙) |𒀊 ab|abyssea 
+
+𒈦𒄘𒃼 Tigugar=Tigris
