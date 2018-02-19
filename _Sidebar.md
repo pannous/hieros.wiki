@@ -5,7 +5,8 @@
 [Grammar](Grammar)  
 [Pronouns](Pronouns)  
 [Numbers](Numbers)  
-[Highlights](Highlights)  
+[Highlights](Highlights) 
+[Cosmos](Cosmos)   
 
 [Alphabet:](Alphabet)  
 
