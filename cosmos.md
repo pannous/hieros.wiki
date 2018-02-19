@@ -21,20 +21,7 @@ Some hieroglyps/concepts look a bit like puzzle pieces for children:
 [󴃙](󴃙) not-air: nature  air-de: Erde (rare sign)  air-a: aerea
 
 As in [PIE](PIE) religions, we have a duality between a potent father sky 𓊪𓏏𓇯 and mother earth [𓅐](𓅐)𓏏𓁐, although both often have partners (dom,dame) or even switch roles 𓏌𓏏𓇯𓁐 Nut(air) vs Mut(thea) 𓅐𓏏𓁐 Nun & Naunet.  
-
-```  
-   sky, heaven   𓊪  𓏏  𓇯 𓀭  
-ƥotair Photo  
-Pater Petrus
-Protheus?  
-
-   Lady of Heaven   𓎟  𓏏  𓆗  𓊪  𓏏  𓇯  
-Alith Photair, companion of 𓊪𓏏𓇯  
-
-   Father Sky 𓏎 𓇯 𓀭  
-Porter Potter Pater Potair  
-Uranus 𓏎 Thurn Zeus Goth Godam Gießer Geos vs Gaia  
-```  
+ 
 
 Air 𓇯 vs Erde 𓇯𓏏  
 
@@ -46,6 +33,15 @@ Mother Earth «Mut»[𓇾](𓇾)  [𓅐](𓅐)𓏏𓁐 𓅓𓂠𓏏𓁐 [𓄟](�
 Maat 𓅐𓋬𓊖  𓍝 Mata Matter Materie [𓍅](𓍅) Maß & Ordnung : Order 𓊖 ground [𓍅](𓍅)  
 nature  𓈖𓇑𓇑𓏏𓇳 an-terra = 𓈖𓏏𓊖 antur  𓏌𓏏𓇯𓀭  "Nut"+air  
 natura "lower heaven"   𓇑𓇑𓈖𓏏𓇯  ante-air "lower heaven"  
+
+
+
+   sky, heaven   𓊪  𓏏  𓇯 𓀭  
+ƥotair Photo Pater Petrus Protheus?  
+
+   Father Sky 𓏎 𓇯 𓀭  
+Porter Potter Pater Potair  
+Uranus 𓏎 Thurn Zeus Goth Godam Gießer Geos vs Gaia  
 
 
 In the middle of the cosmos is the MES 𓄟 mountain/tree  
@@ -79,3 +75,12 @@ Tuata MaTaThoMa Summa
 
    form, appearance, nature   𓈎  𓌳  𓄿  𓅓  𓌙  𓅯   𓏜  
 sym… commun… ?  
+
+   Lady of Heaven   𓎟  𓏏  𓆗  𓊪  𓏏  𓇯  
+(k)Alith?, companion of 𓊪𓏏𓇯  
+
+
+𓉔 𓇋𓇋 𓏏 𓇯  portal  (All~Air!)
+𓉔 𓄿 𓏏 𓇯 hOrtair? ceiling<>ciel<>kAll ≠ parterre ≠ 𓊪𓏏[[𓇯]]𓀭 
+𓉔 𓏏 𓉸 portal
+𓋴 𓃀 𓇼 𓄿 𓉐 door ?
