@@ -4,7 +4,7 @@ A laymens alignment:
 |-----|----|----|---|-----|  
 A|[𓂝](𓂝)| á 𒀉| h₂erm| 
 b|[𓃀](𓃀)|𒁇𒈦𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2part pap-half/pahal/paþ/pâshał/pâshu
-c|[𓍿](𓍿)|𒄑 GIŠ|toe tau tree
+c|[𓍿](𓍿)|𒄑 'CIS' GIŠ|toe tau tree
 D|[𓏏](𓏏)|𒆕DÙ|do  
 δ|[𓂧](𓂧)|𒋗 šú  cheiro
 E|[𓇋](𓇋)|𒂊 say | vs 𓆑
