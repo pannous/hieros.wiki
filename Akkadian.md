@@ -2,7 +2,7 @@ A laymens alignment:
 
 ä|[𓄿](𓄿) |𒀀? | PIE | note
 |-----|----|----|---|-----|  
-A|[𓂝](𓂝)| á 𒀉| h₂erm| 
+A|[𓂝](𓂝)|𒀉 á arm| h₂erm| 
 b|[𓃀](𓃀)|𒁇𒈦𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2part pap-half/pahal/paþ/pâshał/pâshu
 c|[𓍿](𓍿)|𒄑 'CIS' GIŠ|toe tau tree
 D|[𓏏](𓏏)|𒆕DÙ|do  
@@ -14,12 +14,12 @@ h|[𓉔](𓉔)|𒂍 hEi(m)|𒄷 Huhn
 I|[𓇋](𓇋)  |𒄿 5ia|
 J|[𓆓](𓆓)|𒐊 𒅆|eye vs 𒉿 ear
 K|[𓎡](𓎡)|𒋡|kaf/cup| 'SILA' = litre <> kilo
-L|[𓏯](𓏯)[𓃭](𓃭) |𒇲 LAL  𒇳 |little
+L|[𓏯](𓏯) |𒇲 LAL  𒇳 |little tüttel?
 M|[𓅓](𓅓)|𒈹|𒄷 Muse
-N|[𓈖](𓈖)|𒈾nun/naur=fish|navi
+N|[𓈖](𓈖)|𒈾nun/naur|navi/fish
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒raus
-P|[𓊪](𓊪) |𒉺bà pá|punch,beat|fist,first
-Q|[𓏘](𓏘)| 𒌒 (q)up| corner
+P|[𓊪](𓊪) |𒉺bà pá|beat, punch
+Q|[𓏘](𓏘)| 𒌒 (q)up| corner cover qvartier
 R|[𓂋](𓂋)|𒊑|reich:give / Ort
 S|[𓋴](𓋴)|𒋗 šú 手 shǒu 𒂊 say 'E'  𒀾 ES curse
 T|[𓏏](𓏏) |𒁹 tish|dash| 𒋙 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam 
