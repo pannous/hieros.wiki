@@ -18,7 +18,7 @@ Some hieroglyps/concepts look a bit like puzzle pieces for children:
 [𓎟](𓎟) all, the word for all is related to [𓎡](𓎡) kalla=all@Hebrew Kelle=jug@german  
 [𓈋](𓈋) dval, dual for tell(hill) and Tal(vale) vs [𓏏](𓏏) tell Delle  
 [𓇾](𓇾) ter, terra, terrain: earth  
-[󴃙](󴃙) not-air: nature  air-de: Erde (rare sign)  air-a: aerea
+[󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign) 
 
 As in [PIE](PIE) religions, we have a duality between a potent father sky 𓊪𓏏𓇯 and mother earth [𓅐](𓅐)𓏏𓁐, although both often have partners (dom,dame) or even switch roles 𓏌𓏏𓇯𓁐 Nut(air) vs Mut(thea) 𓅐𓏏𓁐 Nun & Naunet.  
  
