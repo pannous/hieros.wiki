@@ -11,5 +11,6 @@
 𒊹 šar ŠÁRA schwarz [𒈪](𒈪)  
 [𓈉](𓈉)𓈊 ⋍ land [𓌨](𓌨) Kuras 𐎘𐎍𐎘 Circ 4/3 𒆳 Third Terra [𓇾](𓇾)  
 [𓉗](𓉗) quarters quartier qhats hut  
+[[𓈎]] cairns 𓈎𓄿𓅱𓀠 quer grow groß … 𓋴𓂋[[𓃱]] giraffe  
 𒌒 (qu)p  
 车 chē  
