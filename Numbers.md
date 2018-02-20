@@ -107,11 +107,12 @@ Extra:
 [[𓆈]] 𓇋[𓆎](𓆎), ἐχῖν, Echse, exa, Aesche, 𓂝[𓈙](𓈙) ⇔ ἑκατόν 10^^2  
 
 [𓏠](𓏠) Menge manche number many mega much macha 𓉻𓂝[𓄿](𓄿)𓏜 Acha ⇔ [[𓆈]]  
+[[𓏶]] 𒈦 Mas Maß <> more moore [[𓃶]] Gut 𒇻 goat 𒈧 encore [[𓋹]]  
 
-Add 𒀭 multi 𒄬/2 𒈹 MathemaTheia  
-
-Plus ++ 𒉺 polys phoile viele  
-
+Add An 𒀭 * multi 𒀯
+Half 𒄬/2 Demi  𒈹 MathemaTheia  
+Plus ++ 𒉺 polys phyle viele  
+Reziprok 𓂋=1/x   𓂋/[[𓎛]] 1/∞
 
 There once was a 'number' pre-/-suffix similar to nmn min 𓅱 [𓏠](𓏠)𓈖 as still preserved in [8](8) in persian, russian and semitic languages. Also still common as a plural marker -men -en 门 [門] mén which may be related to the portals of cities [𓊖](𓊖) and to *[Menge](Menge)*  𓏠  𓈖  𓏴  𓏌 (measurement). See much, manche, many @Gothic …  
 
