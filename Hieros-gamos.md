@@ -6,6 +6,10 @@ This cult was very similar in Sumeria and Egypt alike:
 ![](https://user-images.githubusercontent.com/516118/34748572-8531a8ba-f59d-11e7-8126-075360f61d29.png)  
 ![](https://user-images.githubusercontent.com/516118/34748611-ae6f2dc4-f59d-11e7-8e17-04d7d81d8399.png)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Stele_of_the_Syrian_goddess_Kadesh.JPG/440px-Stele_of_the_Syrian_goddess_Kadesh.JPG)
+Very late and in Syria:
+Stele of Qetesh / Kadesh, Dynasty XIX (1292-1186 BC)
+
+
 These double lions from the Far East were deified and actually had a name: 𓃭𓏤𓃭𓅱𓈗 "Ruti"/"[Akkar-Dei](https://en.wikipedia.org/wiki/Aker_(god))"  
 
 compare with  
