@@ -1,5 +1,5 @@
 ⲃⲏⲛⲓ , ⲃⲉⲛⲓ
-𓃀 𓈖 𓏌 𓅂 heron ~ bennurang
+𓃀 𓈖 𓏌 [[𓅂]] heron ~ bennurang
 𓃀 𓈖 𓏌 [[𓅱]] 𓅣 heron ben.huron 
 
 heron <> [[frank]] ± 𓃀𓈖𓏌𓅂
