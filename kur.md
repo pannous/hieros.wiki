@@ -3,7 +3,7 @@
 [[𓇳]] SoRa jaune 𒀭  
 𒆠 KIr
 𒄭 gú ka good ḪI HI ḫo High HEILIO  
-𒄭 quadrad good 𒇻 goat 𒈧 an+kur 𒈦 goad 𓃶 anKett [[𓋹]] 
+𒄭 quadrad quad good 𒇻 goat 𒈧 an+kur 𒈦 goad 𓃶 anKett [[𓋹]] 
 𒀪 GUD cows [[cattle]] 
 𒊮 cœur še ŠÀ [[heart]]  
 𒄯 same similar 1 WÀN 卍
