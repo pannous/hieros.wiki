@@ -88,9 +88,10 @@ Is that some 19th century hoax?
 𓆤 𓏏 [𓏌](𓏌) 𓏥 1. honeyth 2. neithţur nectar  
 [𓆤](𓆤) HorNeith Symbol of North vs [LeBint](LeBint) / LeVant  
 [𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer / beetle  
-[[𓈎]]𓄿𓅱 q.air.wn = cairn <> 𓏘𓏘𓏘 'heaps'
-[[𓈎]]𓄿𓅱[[𓀠]] qv.air.𓍢 great 
-𓋴𓂋𓃱 giraffe Γ+R+𓃱[𓃀be] (𓋴 soft Γamma gsh like giant)   
+[[𓊎]] cairn 𓈎 𓄿 𓅱 𓏘  high groun[d](𓉻)  (q+air+wn) <> [[kur]]
+[[𓏘]]𓏘𓏘 cairns / heaps
+[[𓈎]]𓄿𓅱𓏏[[𓀠]] great  q.air.𓍢.𓏏 
+𓋴𓂋𓃱 giraffe Γ+R+𓃱 (𓋴 soft Γamma gsh like giant)   
 [𓏱](𓏱) Mord mortal … [𓅓](𓅓)𓏱[𓏏](𓏏)  M+𓏱+t  
 [𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay  [𓂜](𓂜)[𓏏](𓏏) not, nada, njet  
 [𓂓](𓂓)𓂓 ★kwerkar work  
