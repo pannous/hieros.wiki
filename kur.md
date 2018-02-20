@@ -13,6 +13,8 @@
 [𓈉](𓈉)𓈊 ⋍ land [𓌨](𓌨) Kuras 𐎘𐎍𐎘 Circ 4/3 𒆳 Third Terra [𓇾](𓇾)  
 [𓉗](𓉗) quarters quartier qhats hut  
 [[𓈎]] cairns 𓈎𓄿𓅱𓀠 quer grow groß … 𓋴𓂋[[𓃱]] giraffe   [[𓈎]] <> 口 kou
+𓊎 cairns 𓈎 𓄿 𓅱 𓏘  high ground
+𓊎 Ziggurat 𓈎 𓄿 𓇋 𓇋 𓊎 cairns 𓊎@Cairo  𓈎𓄿𓅱𓀠 qaHiro <> High
 𒆸 GUR4 (KUR4) groß great 𓋴𓂋[[𓃱]]  𓈎𓄿𓅱𓀠   gir8 (kir3)
 𒌒 (q)up
 
