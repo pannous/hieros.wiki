@@ -125,4 +125,13 @@ Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀(er
 
 In the past linguists focussed on demonstrating that Semitic languages are the mothers of Egyptian. In the future it should be reexamined whether some fathers came from further north. Even before the arrival of the charriot.  
 
+Once you accept that there was some linguistic interbreeding, the question remains: when exactly?
+1) during the [formation period](https://en.wikipedia.org/wiki/A-Group_culture)
+2) constantly
+3) reinterpretation of the glyphs at the hyksos invasion?
+4) christian religion (re-reading / re-alliance)? 
+
+The influence of written letters on spoken vernacular has probably been underestimated.
+Ever repeating recitations can shift whole languages.
+
 Further reading: Compare the [Grammar](Grammar) especially [Pronouns](Pronouns) and [Numbers](Numbers)  
