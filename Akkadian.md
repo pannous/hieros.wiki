@@ -30,5 +30,7 @@ X|[𓎛](𓎛) |𒋧 USHX  | kill  1000?|ausschalt-- /die--
 Y|[𓏭](𓏭)  |𒐊 Y  
 Z|[𓊃](𓊃)|𒁴 |DIM: bind?  
 SH|[𓈙](𓈙) |𒀊 ab|abyssea  
+AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time
+
 
 𒈦𒄘𒃼 Tigugar=Tigris  
