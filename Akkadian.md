@@ -18,7 +18,7 @@ L|[𓏯](𓏯) |𒇲 LAL  𒇳 |little tüttel?
 M|[𓅓](𓅓)|𒈹|𒄷 Muse  
 N|[𓈖](𓈖)|𒈾nun/naur|navi/fish  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒raus  
-P|[𓊪](𓊪) |𒇥 PÚ bù PÙ |pool pond!| 𒉺bà pá beat, punch  
+P|[𓊪](𓊪) |𒇥 PÚ bù PÙ |pool pond!|白 bái 𒉺bà pá beat, punch  
 Q|[𓏘](𓏘)| 𒌒 (q)up| qvart| corner cover  qpvl 𒇥 quell/pool
 R|[𓂋](𓂋)|𒊑|reich:give / Ort  
 S|[𓋴](𓋴)|𒋗 šú 手 shǒu| 𒂊 say 'E' | 𒀾 ES curse --  
