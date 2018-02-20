@@ -116,6 +116,7 @@ hieroglyps|transcribed|english|letters
 [𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |Muta (Gaia)|Mother (Nature)| 𓅓=M 𓅱=u 𓏏=t  
 [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)| Nature| (Mother) vulture |𓈖=N 𓏏=T 𓂋=R  
 [𓅭](𓅭)| sA' | son | 𓅬 sin@Persian [χήν](Genesis)
+[𓅭](𓅭)[[𓏏]]| sAt? |daughter| 𓅭duck 𓏏ta
 
 … common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = ★sonray = son of the sun  
 
