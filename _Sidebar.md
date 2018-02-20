@@ -1,5 +1,6 @@
 [Home](Home)  
 [PIE](PIE)  
+[[Kur]]
 [Signs](Gardiner-signs)  
 [Axioms](Axioms)  
 [Grammar](Grammar)  
