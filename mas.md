@@ -1,2 +1,2 @@
-[[𓏶]]
-[[Numbers]]
+[𓏶](𓏶)  
+[Numbers](Numbers)  

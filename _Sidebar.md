@@ -1,13 +1,13 @@
 [Home](Home)  
 [PIE](PIE)  
-[[Kur]]
+[Kur](kur)  
 [Signs](Gardiner-signs)  
 [Axioms](Axioms)  
 [Grammar](Grammar)  
 [Pronouns](Pronouns)  
 [Numbers](Numbers)  
 [Highlights](Highlights)  
-[Cosmos](Cosmos)   
+[Cosmos](cosmos)  
 
 [Alphabet:](Alphabet)  
 
