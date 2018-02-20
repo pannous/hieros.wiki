@@ -6,8 +6,10 @@ This cult was very similar in Sumeria and Egypt alike:
 ![](https://user-images.githubusercontent.com/516118/34748572-8531a8ba-f59d-11e7-8126-075360f61d29.png)  
 ![](https://user-images.githubusercontent.com/516118/34748611-ae6f2dc4-f59d-11e7-8e17-04d7d81d8399.png)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Stele_of_the_Syrian_goddess_Kadesh.JPG/440px-Stele_of_the_Syrian_goddess_Kadesh.JPG)
-Very late and in Syria:
+Late and in Syria:
 Stele of Qetesh / Kadesh, Dynasty XIX (1292-1186 BC)
+
+"sacred prostitution" was known in Cyprus [[𓋹]](Greek-settled since 1100 BC), Sicily (Hellenized since 750 BC), in the Kingdom of Pontus (8th century BC) and in [[𓋹]]Cappadocia (c. 330 BC hellenized)!
 
 Sumer
 
