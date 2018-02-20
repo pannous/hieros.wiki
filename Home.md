@@ -113,7 +113,7 @@ Here are the (deified) Egyptian variants:
 hieroglyps|transcribed|english|letters  
 --|--|--|--  
 [𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |P.t.air|Sky Father|𓊪=P 𓏏=T [𓇯](𓇯)=Air  
-[𓇋](𓇋)𓏏𓆑𓀀 | ★feathav  | father|[𓇋](𓇋)=(f)e 𓏏=t 𓆑=v  
+[𓇋](𓇋)𓏏𓆑𓀀 | ★feathav  | father|[𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀
 [𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |Muta (Gaia)|Mother (Nature)| 𓅓=M 𓅱=u 𓏏=t  
 [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)| Nature| (Mother) vulture |𓈖=N 𓏏=T 𓂋=R  
 
@@ -121,7 +121,7 @@ Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is 
 
 Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, i.e. [𓂣](𓂣)[𓉻](𓉻)[𓄿](𓄿) = a.a.a  (magnify)  
 As a working hypothesis one should examine if adaar or amacha might be better reconstructions. This obviously needs further work, but the case should be reopened.  
-Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀(er?) should be reduced to a mere 'it' as in some modern dictionaries.  
+Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 should be reduced to a mere 'it' as in some modern dictionaries.  
 
 In the past linguists focussed on demonstrating that Semitic languages are the mothers of Egyptian. In the future it should be reexamined whether some fathers came from further north. Even before the arrival of the charriot.  
 
