@@ -121,7 +121,7 @@ Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is 
 
 Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, i.e. [𓂣](𓂣)[𓉻](𓉻)[𓄿](𓄿) = a.a.a  (magnify)  
 As a working hypothesis one should examine if adaar or amacha might be better reconstructions. This obviously needs further work, but the case should be reopened.  
-Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 should be reduced to a mere 'it' as in some modern dictionaries.  
+Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 should be reduced to a mere 'it' as in some modern dictionaries.   
 
 In the past linguists focussed on demonstrating that Semitic languages are the mothers of Egyptian. In the future it should be reexamined whether some fathers came from further north. Even before the arrival of the charriot.  
 
