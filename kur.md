@@ -1,7 +1,7 @@
 [𓊖](𓊖) KurRad 𐀏𐃏𐀤𒆠KI 𓊕  
-[[𓐍]] Gyro grau
-[[𓇳]] SoRa jaune 𒀭
-𒄭 gú ka good ḪI HI ḫo High HEILIO
+[[𓐍]] Gyro grau  
+[[𓇳]] SoRa jaune 𒀭  
+𒄭 gú ka good ḪI HI ḫo High HEILIO  
 𒄭 quad good 𒇻 goat 𒈧 an+kur 𒈦 goad 𓃶 anKett [[𓋹]] 
 𒀪 GUD cows [[cattle]] 
 𒊮 cœur še ŠÀ [[heart]]  
@@ -9,5 +9,6 @@
 𒄯 kursan:slave  
 𒊹 šar ŠÁRA schwarz [[𒈪]]
 [𓈉](𓈉)𓈊 ⋍ land [𓌨](𓌨) Kuras 𐎘𐎍𐎘 Circ 4/3 𒆳 Third Terra [𓇾](𓇾)  
+[[𓉗]] quarters quartier qhats hut  
 𒌒 (qu)p
 车 chē
