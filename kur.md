@@ -30,3 +30,5 @@
 𒇥 PÚ bù PÙ pool 𓊪 pond! 白 bái  <> burg? 
 
 𒆹 𒆺 𒆻 𒆼 𒆽 𒆾 𒆿 𒇀 𒇁 𒇂 𒇃 𒇄 𒇅 𒇆 𒇇 𒇈 𒇉 𒇊 𒇋 𒇌 𒇍 𒇎 𒇏 𒇐 𒇑 𒇒 𒇓 𒇔 𒇕 𒇖 𒇗 𒇘 𒇙 𒇚 𒇛 𒇜 𒇝 𒇞 𒇟 𒇠 𒇡 𒇢 𒇣 𒇥 𒇦 𒇧 𒇨 𒇩 𒇪 
+
+Many a Kur : Carpathian Mountains Karpaten [[Kur]]
