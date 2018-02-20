@@ -6,8 +6,6 @@ NUMBERS
 [𓆎](𓆎) [𓅓](𓅓) [𓏜](𓏜) ∑ kommt : total up, amount to, complete, put an end to, pay (to), profit, duty  
 ∑ compute, comme, kommt zu ... macht Zusam[men](Menge), Summe, count, compter ⇔ censor  
 
-[𓆎](𓆎) kamm <> 𒆚 kám ordinal marker  <> 𓏠𓈖 gMen [[Menge]] <> min,men <> number?
-
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history they seem to be similar to:  
 
 0 none [𓂜](𓂜)𓈖  
@@ -163,3 +161,5 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 
 𒇻 𒈦 𒈧 goat <> quat count / quadrat  
 𒈦 mas = more «+» MASH / maš [1452x] = interest 
+
+[𓆎](𓆎) kamm <> 𒆚 kám ordinal marker  <> 𓏠𓈖 gMen [[Menge]] <> min,men <> number?
