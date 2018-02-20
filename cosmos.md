@@ -6,12 +6,12 @@ All-ness [𓎟](𓎟) were important.
 
 also see [numbers](Numbers)  
 
-0.) Null 𓏌 nill none mono primodial mound 'mundo' 𓏌𓏌𓏌𓇯[𓈗](𓈗) Nun𓀭 Amun?  
-1.) Erst Air [𓄿](𓄿) [𓇯](𓇯) [[𓉔]]𓄿𓏏𓇯 haute photair first  
-2.) Dual [𓈋](𓈋) *dval valley Tal tell(hill) 𓈋 devil dvelling [𓈇](𓈇)taui II lands  
-3.) Trinity [𓈉](𓈉)[𓇾](𓇾) Terra terrain territory  
-4.) Four quarters [𓊖](𓊖) KurOrt Center Court [𓊖](𓊖) 4 corners of cities and the earth  
-
+0) Null 𓏌 nill none mono primodial mound 'mundo' 𓏌𓏌𓏌𓇯[𓈗](𓈗) Nun𓀭 Amun?  
+1) Erst Air [𓄿](𓄿) [𓇯](𓇯) [[𓉔]]𓄿𓏏𓇯 haute photair first  
+2) Dual [𓈋](𓈋) *dval valley Tal tell(hill) 𓈋 devil dvelling [𓈇](𓈇)taui II lands  
+3) Trinity [𓈉](𓈉)[𓇾](𓇾) Terra terrain territory  
+4) Four quarters [𓊖](𓊖) KurOrt Center Court [𓊖](𓊖) 4 corners of cities and the earth  
+∞) 𓅘𓎛𓇳𓎛 eternal ∞ 𓎛[[𓎛]][[𓇳]] dura
 
 Some hieroglyps/concepts look a bit like puzzle pieces for children:  
 [𓇯](𓇯) air, the word for air is simply written as Air [𓄿](𓄿)  
