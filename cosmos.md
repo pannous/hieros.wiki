@@ -59,7 +59,7 @@ The name of this mountain/tree was birch/Berg (first religious center possibly a
 
 [𓎛](𓎛)𓎛  eternaty, for ever, dura  
 
-```  
+
 totality of men, everyone   𓇿  𓇿  𓍃  𓅓  𓏛  𓀀  𓁐  𓏪  
 totality of men, everyone    𓇾  𓍃  𓅓  𓅱  𓀀  𓁐  𓏥  
 totality of men, everyone     𓏏  𓍃  𓀀  𓁐  𓏥  
