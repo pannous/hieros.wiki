@@ -61,17 +61,23 @@ The name of this mountain/tree was birch/Berg (first religious center possibly a
 
 ```  
 totality of men, everyone   𓇿  𓇿  𓍃  𓅓  𓏛  𓀀  𓁐  𓏪  
-⋍totamadan  
- todos'men  
- total'adam  
- mada 𓅓  𓏛  𓀀  𓁐  𓏪 ⇔ [𓄟](𓄟) modha mose = born  
-```  
 totality of men, everyone    𓇾  𓍃  𓅓  𓅱  𓀀  𓁐  𓏥  
 totality of men, everyone     𓏏  𓍃  𓀀  𓁐  𓏥  
-total, maturity   𓋬   𓂧  𓏛  
+total, maturity   [[𓋬]]   𓂧  𓏛  
 total   𓏛  
-total 𓎡𓎢  
-Tuata MaTaThoMa Summa  
+total 𓎡𓎢   
+total [[𓇿]][[𓇿]]
+<> ⋍totamadan TerDom tauta-matter? 𓋬MaTaThoMa Summa  ??
+
+
+The core hieroglyphs and concepts formed huge clusters, which makes any ethymology decrepit.
+𓊪=P 𓏏=T [𓇯](𓇯)=Air
+Pater father
+Photo
+Potter (legends)
+péth₂r̥ JA *peth₂- (“to fly”).  
+Phater Water
+[[𓅢]]
 
    form, appearance, nature   𓈎  𓌳  𓄿  𓅓  𓌙  𓅯   𓏜  
 sym… commun… ?  
