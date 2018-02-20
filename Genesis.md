@@ -54,3 +54,5 @@ Gneiss [𓈙](𓈙) gnost 𓈙𓈙𓉐 nest / know
 [[𓃛]] 𓅱 𓂝 𓂝 𓏏 𓄯 𓏛 𓏥 generations (g)inheritance, (gen)heritage 
 𓋴 𓈖 𓉔 𓊪 𓂻  generate  vs nmove 𓈖𓉔𓊪
 𓊃 𓈖 𓉔 𓇋 𓇋 𓀁 <> senior kin ... --
+
+𒁺 Gon gin Gehen
