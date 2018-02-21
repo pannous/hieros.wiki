@@ -29,13 +29,15 @@ Which itself connects with the semitic mega cluster **C-V-R** (meaning cover ...
 𓁷 **head* ⇨ **at** ⇦chat ⇔ 𓄂𓏏  
 
 combined:  
+[[𓈖]][[𓏏]]  ante(latin) an-to towards …
 𓎛𓈖𓂝    𓎛𓂝𓈖  **ḫon**, con, com, comme (with + and)  
-[𓄂](𓄂)𓏏 **cḫat** pḫanther 𓄂 head⋍fronter     vs  
+[𓄂](𓄂)𓏏 **cḫat**  head
+[𓄂](𓄂)𓏏 pḫanthr ⋍ front
 [𓄖](𓄖) **back** heck hock  
 [𓏅](𓏅)𓈖𓏏 **front** / Kante [xnt]   𓏅 FNT/PNT/5 vs 𓏃 FORe/FRo/FROm/FROnt/fourth/4  
 𓏅𓈖𓏏𓏮 **fronty** (adj.) frontier, foremost, pre-eminent in, principal, protruding  
-𓐍𓆑𓏏  **face**in'   front, in front of, towards, according to, as well as, corresponding to, “katzen” ⋍ 面 miàn ?  
-𓅓  𓏅𓈖𓏏  in front: in the face of, within, out of,  throughout, pervading {M3 Aa1 X1 D54}  
+𓐍𓆑𓏏  zu**face**in' front, in front of, towards, according to, as well as, corresponding to, “katzen” ⋍ 面 miàn ?  
+𓅓  𓏅𓈖𓏏  im front: in the face of, within, out of,  throughout, pervading {M3 Aa1 X1 D54}  
 [𓆱](𓆱)𓐍𓏏𓂻 **achter**	 (behind)   [xtx] 𓆱𓏏𓆱𓆱𓏤  through  
 𓂋𓇉𓄿𓁶  **rear**     behind, hinder hinter  
 𓇋𓆛𓈖𓏏 **hind-**𓂾 hinter hinder ⋍  𓎛𓆰𓈖[𓎛](𓎛)𓂽 hinder = detain ⇔ [Schind](Schind)bein 𓆓𓈖𓎛𓂾  
