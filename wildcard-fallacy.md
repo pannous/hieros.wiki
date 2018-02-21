@@ -1,6 +1,6 @@
-wildcard fallacy
-
 TODO: rewrite
+
+wildcard fallacy
 
 one sign generating all words 'PTRM=VCLN'
 
