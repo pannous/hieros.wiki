@@ -19,6 +19,8 @@ Feminine suffix [𓏏](𓏏)  -t ⋍ **-tha** ⋍ -ss   prince => princessa
 [Numbers](Numbers) !  
 [Particles](Particles)  
 
-Is important to note that alignments between ancient Egyptian and Semitic languages do not contradict alignments between ancient Egyptian and European languages, since both may share common roots.  
+Apparently there is a little bit more but this set covers approximately 95% of all texts.
+
+Is important to remember that alignments between ancient Egyptian and Semitic languages do not contradict alignments between ancient Egyptian and European languages, since both may share common roots.  
 
 Even James Allen, the master of projecting plethorae of modern linguistic concepts onto literary a handful of word endings, often remarks its similarity with English.  
