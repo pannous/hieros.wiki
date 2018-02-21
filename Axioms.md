@@ -1,6 +1,6 @@
 General historical axioms  
 
-* Egypt played a **dominant** role in an international power-network for over 2000 years  
+* Egypt played a dominant role in an international power-network for over 2000 years  
 * The Egyptian culture has strong connections to Semitic, European and African cultures  
 * The Egyptian language has strong connections to Semitic, European and African languages  
 * The Egyptian language(s) continued to influence other languages from 3500BC to 500AD  
