@@ -10,7 +10,9 @@ General historical axioms
 * If a technology appears almost simultaneously in two different locations, it has one source
 
 Linguistic axioms
- 
+
+* In two related languages if two words sound similar they are *probably* related somehow
+* Deus, Theus and Zeus are related period. Anyone who thinks differently must stop reading
 * many things can be understood just using the [Alphabet](Alphabet) 
 * the words connected with those letters were hyper conserved (changed very little)
 * the words connected with the signs formed conserving, re-converging clusters
