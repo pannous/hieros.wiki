@@ -99,12 +99,12 @@ Z|[𓊃](𓊃)|Zusym
 
 With this alphabet, which linguist deciphered 200 years ago, and which only received minor modifications since then, we can start to decipher words:  
 
-[𓆤](𓆤) [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢)  Biene / bee  
+[𓆤](𓆤) [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢) bee  
 
-One cognate match might be coincidence, a whole cluster of words hints at connections which need refreshed investigations:  
+One cognate match might be coincidence, especially one with so few syllables, a whole cluster of words hints at connections which need refreshed investigations:  
 
 [𓄝](𓄝) is usually transcribed as #st and has the following usages:  
-𓋴 𓄝 𓏏 𓏏 [𓁐](𓁐) Satis (goddess)  S+𓄝+t+th (theia)  
+𓋴 𓄝 𓏏 𓏏 [𓁐](𓁐) Satis (goddess)  S+𓄝+t+t(h)
 𓋴 𓄝 𓏏 𓌕 𓂡 shoot  s+𓄝+t  
 𓋴 𓄝 𓏏 𓊮 set (fire)  s+𓄝+t  
 𓋴 𓄜 𓏏 𓃒 schüttern, stained (dabbled)  
@@ -113,7 +113,7 @@ One cognate match might be coincidence, a whole cluster of words hints at connec
 𓄝 𓏏 𓏏 𓈇 𓏤 ground : Schotter stones [𓊌](𓊌)  
 𓄝 𓏏 [𓁹](𓁹) stare : “st+t+eye(R)”  
 𓄝 𓏏 𓇋 𓇋 𓈗 pour (water) : “shty” schütt, shed  
-𓅱 𓋴 𓈙 𓏏 𓈗 urine : 1. wasshed ⇔ water 2. us-shit (aus-scheid / schütten)  
+𓅱 𓋴 𓈙 𓏏 𓈗 urine : 1. wasshed ⇔ water 2. us-shit (aus-scheid / aus-schütten)  
 [𓈗](𓈗) 𓇋 𓇋 𓏏 𓈗  urine שֶׁתֶ schütten  => 𓈗=sea?  𓈗=𓅱𓋴𓈙 Wasser w.s.sh'  
 𓋴 𓄞 𓂧 𓍼 sheath: Scheide  
 𓄞 𓂧 [𓊌](𓊌) vulva: [Scheide](https://dict.leo.org/englisch-deutsch/Scheide)  
@@ -214,5 +214,10 @@ If you are not ready yet you still get:
 [𓃟](𓃟) Shu+w [𓆄](𓆄)[𓅱](𓅱)[𓃟](𓃟) sow  
 
 In the past linguists focussed on demonstrating that Semitic languages are the mothers of Egyptian. In the future it should be reexamined whether some fathers came from further north. Even before the arrival of the charriot.  
+
+For the German cognate
+[𓆣](𓆣) K-p-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  ~Käfer (beetle)  
+a less corrupted, older reading probably was:  
+[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋  Cr-bh-𓂋-𓂋 [scarabae](https://de.wikipedia.org/wiki/Skarab%C3%A4us)r  (𓐍 as CIRcle not "Kh" )  
 
 Further reading: Compare the [Grammar](Grammar) especially [Pronouns](Pronouns) and [Numbers](Numbers)  
