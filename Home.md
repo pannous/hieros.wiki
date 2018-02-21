@@ -216,7 +216,7 @@ a less corrupted, more original reading probably is:
 
 With cognate [cluster analysis](cluster analysis) this becomes plausible.  
 
-In order to accept a deep relationship which goes beyond lexical interbreeding, one needs to study the [Grammar](Grammar). It seems surprisingly compatible with Indo European. No feature of the grammar forbids a common ancestry, many similarities corrobate one. 
+In order to accept a deep relationship which goes beyond lexical interbreeding, one needs to study the [Grammar](Grammar). It seems surprisingly compatible with Indo European. No feature of the grammar forbids a common ancestry, many similarities corrobate one.  
 
 Suggested reading: [Pronouns](Pronouns) and [Numbers](Numbers)  󳈐  
 

@@ -29,10 +29,10 @@ Which itself connects with the semitic mega cluster **C-V-R** (meaning cover ...
 𓁷 **head* ⇨ **at** ⇦chat ⇔ 𓄂𓏏  
 
 combined:  
-[[𓈖]][[𓏏]]  ante(latin) an-to towards …
+[𓈖](𓈖)[𓏏](𓏏)  ante(Latin) an-to towards …  
 𓎛𓈖𓂝    𓎛𓂝𓈖  **ḫon**, con, com, comme (with + and)  
-[𓄂](𓄂)𓏏 **cḫat**  head
-[𓄂](𓄂)𓏏 pḫanthr ⋍ front
+[𓄂](𓄂)𓏏 **cḫat**  head  
+[𓄂](𓄂)𓏏 pḫanthr ⋍ front  
 [𓄖](𓄖) **back** heck hock  
 [𓏅](𓏅)𓈖𓏏 **front** / Kante [xnt]   𓏅 FNT/PNT/5 vs 𓏃 FORe/FRo/FROm/FROnt/fourth/4  
 𓏅𓈖𓏏𓏮 **fronty** (adj.) frontier, foremost, pre-eminent in, principal, protruding  
@@ -48,7 +48,7 @@ combined:
 [Kr] [𓇥](𓇥)𓂋 corear, **corner** (at an end), **carry** offer⇨over (done)  𓇥𓂋𓀜 hinder¿  
 [Xr] [𓌨](𓌨)𓂋 under **charge**/**care** of, **carry**ing (holding, possessing) ⋍ 𓎡𓂋 ⋍  
 [xr] [𓐍](𓐍)𓂋 sûr, share, **carry** with, near, **kar**tam, under (a king), to, by (of agent)  
-All related to greek and german '**gar**', see also [[Interrogatives]]
+All related to greek and german '**gar**', see also [Interrogatives](Interrogatives)  
 
 ⇔ circa?  
 
