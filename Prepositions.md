@@ -6,10 +6,10 @@ Given this observation by a wise Egyptologist it is even more astonishing that w
 [𓂋](𓂋) **r**	 à (french) at, re, vers, towards, as for, from, so that, to, until  
 [𓂜](𓂜) **nə** no negation (also 𓂜𓈖 non, not 𓂜𓏏 anti-  ⲁⲧ- , ⲁⲑ-)  
 [𓏇](𓏇) **mi**lk ꟿi ⋍ wie / like / similak similar misma  
-[𓅓](𓅓) mñωw  enigma :  
+[𓅓](𓅓) 'm':  
 𓅓 **im**: in, en, ɘn, im  
 𓅓 **mi**: mit=com=with  
-𓅓 **im**: prefix **⋍ing** (im Tanze —> dancing)  
+𓅓 **im**: gerond prefix **⋍ing** (im Tanze —> dancing)  
 𓅓 **µo**: negation at start of sentence  
 𓅓 **mano** 𓂜 negation (keltic/gaelic)  Schlitten shitem 𓏏𓍃𓅓 ϣⲧⲉⲙ don’t …  
 𓅓𓅓⇨𓅔 ‘mn': **among**   (𓅓𓅓𓂝 etc variants giving the ‘o’)  
@@ -54,4 +54,4 @@ All related to greek and german '**gar**', see also [[Interrogatives]]
 
 𓇋 𓅱 [𓂜](𓂜) 𓍘  𓇋 	anti (what is not)  
 
-𓎛𓈖𓂝 heno 还 hái  和 hé  河hé=𓈖  (Chilli con carne etc)  ham@Persian  
+𓎛𓈖𓂝 heno ham@Persian   和 hé  河hé=𓈖 还 hái (Chilli con carne etc)  
