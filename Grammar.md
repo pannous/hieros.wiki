@@ -1,6 +1,6 @@
 Middle Egyptian is an astonishingly simple language, one might even say primitive. Whether this is mostly due to its age, or whether its original simplicity was a devised feature of the written language. 
 
-To get a feeling for the grammatical flow jump right to an excerp of the [[Tale of the shipwrecked Sailor]]
+To get a feeling for the grammatical flow try an excerp of the [[Tale of the shipwrecked Sailor]]
 
 Negative [𓂜](𓂜) **’n'** no, **𓂜𓈖non**, nein, not 𓂜𓏏 anti- **un-** [𓅱](𓅱)-  
 Negation [𓂜](𓂜) **m**anu-(keltic) ma- mo-(greek) [𓅱](𓅱)- [𓅓](𓅓)- don’t 𓏏[𓍃](𓍃)  
