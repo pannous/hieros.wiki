@@ -2,6 +2,8 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.  
 
+This is the work in progress version of the alphabet. For a more conservative version go [[Home]].
+
 The coherence of signs, meaning and 'cognate' sounds is striking, but if nothing else these are excelent mnemonics (for Germans):  
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger-signs) | comment |  
