@@ -11,8 +11,6 @@ General historical axioms
 
 Linguistic axioms
 
-* In two related languages if two words sound similar they are *probably* related somehow
-* Deus, Theus and Zeus are related period. Anyone who thinks differently must stop reading
 * many things can be understood just using the [Alphabet](Alphabet) 
 * the words connected with those letters were hyper conserved (changed very little)
 * the words connected with the signs formed conserving, re-converging clusters
@@ -29,5 +27,7 @@ Linguistic axioms
 * Some signs had different associated entities
 * All *phonetic* readings should be understood as instantiations of binomial cluster distributions
 * Combinging these distributions can lead to a [[wildcard fallacy]] (one sign generating all 'PTRM=VCLN')
+* In two related languages if two words sound similar they are *probably* related somehow
+* Deus, Theus and Zeus are related period. Anyone who thinks differently must stop reading
 * The system fell apart once the number of ambivalences, puns and conventions became too much
 * The Egyptian language and [Grammar](Grammar) is rather simple. 
