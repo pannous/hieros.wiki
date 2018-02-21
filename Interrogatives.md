@@ -1,5 +1,9 @@
 Reflexive & Interrogative Pronouns  
 
+Question particle  𓆵=‘?’  𓆵=Ja?  ¿𓊪𓏏𓂋𓆵 Whether... ?
+
+𓆵Ja related to Jahr(year) and gar
+
 variations of the same or similar (reflexive) who(S):  
 
 |english|hieroglyphs|approximation|cognates|  
@@ -22,5 +26,5 @@ the last words obviously related to
 
 Assuming as axiom a similarity between [𓅮](𓅮) opthe and opter(fly) and between [𓆑](𓆑)ƒn/sn and phython.  
 
-Question particle  ‘𓆵’==‘?’   Whether 𓊪𓏏𓂋𓆵 	Whether Petrus* brings watery weather?  
+ 	Whether Petrus* brings watery weather?  
  *Pater Petairus 𓊪𓏏𓇯 DioPiter 𓏙𓏚 Jupiter ♃ - Skygod - Vater of Gods (now solely a planet)  
