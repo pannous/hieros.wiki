@@ -40,4 +40,4 @@ D!||𐎄|DELTA|(?)|𓄓||BRD BLD 𐎄 B*DELTA  Dar/Weil
 ḥ ħ ח||𐎈|krHOTA 🕂||||cross-hair 🕂 !  vs 𐎉 TET TODT🕇
 ṭ t̴|𐤈|𐎉 |TET |||TODT🕇| 
 ʾu||𐎜 |𓊪Ur?|𓆷?|||
-'|,|𐎟|||UGARITIC WORD DIVIDER
+'|,|𐎟|||||UGARITIC WORD DIVIDER
