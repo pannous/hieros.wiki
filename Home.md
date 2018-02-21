@@ -204,13 +204,13 @@ Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 sh
 
 This obviously needs further work, but the case of [Determinants](Determinants) should be reopened.  
 
-A [hundret](𓅱) words hint at the existence of a dangling 'n' in the letter 𓅱 (think french plural -ons).
-If you accept this, you get the reading:
+A [hundret](𓅱) words hint at the existence of a dangling 'n' in the letter 𓅱 (think french plural -ons).  
+If you accept this, you get the reading:  
 
 [𓃟](𓃟) Shu+wn [𓆄](𓆄)[𓅱](𓅱)[𓃟](𓃟) swine  
 [𓆷](𓆷) swamp ⇔ swines 𓆷𓄿[𓂸](𓂸)[𓃟](𓃟)  sphaines ⇔ 𓂸 Span Ferkel  
 
-If you are not ready yet you still get:
+If you are not ready yet you still get:  
 [𓃟](𓃟) Shu+w [𓆄](𓆄)[𓅱](𓅱)[𓃟](𓃟) sow  
 
 In the past linguists focussed on demonstrating that Semitic languages are the mothers of Egyptian. In the future it should be reexamined whether some fathers came from further north. Even before the arrival of the charriot.  
