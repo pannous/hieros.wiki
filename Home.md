@@ -58,6 +58,8 @@ Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) 
 
 Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons to the derived coptic and demotic languages, as well as comparisons to greek and semitic languages.  
 
+(The mnemonics can be ignored if knowledge German/Denglish is absent)
+
 |letter|glyph|mnemonic|  
 |-----|----|-------|  
 a|[𓄿](𓄿)|[Aar](https://dict.leo.org/englisch-deutsch/aar) [air](Air)|  
@@ -76,7 +78,7 @@ Dj|[𓆓](𓆓)|djungle
 K|[𓎡](𓎡)|Kelle/cup|  
 Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court  
 L|[𓏯](𓏯)|[𓃭](𓃭)Leo  
-M|[𓅓](𓅓)|[Musen](Musen)[𓏠](𓏠)men  
+M|[𓅓](𓅓)|[Musen](Musen) 
 N|[𓈖](𓈖)|Nil  
 ϱO|[𓍯](𓍯)|rogue  
 Po|[𓊪](𓊪)|pool  
@@ -84,7 +86,7 @@ Q|[𓏘](𓏘)|kurgan
 R|[𓂋](𓂋)|round rot  
 S|[𓋴](𓋴)|Sit[𓊨](𓊨)  
 T|[𓏏](𓏏)|Tell 𓏏𓏏tit
-U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Huhn/Woun-100 
+U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Woun/Huhn=100 
 V|[𓆑](𓆑)|Viper Phython  
 W|[𓅳](𓅳)|uu  
 X|[𓎛](𓎛)|Hairlix
@@ -121,16 +123,16 @@ The alphabet and the standard reading of signs were developed by French English 
 
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋) Amur [𓌹](𓌹)+M+R  admire marry … (love)  
 [𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer (beetle)  
-[𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) bien = sweet / bonbon (𓃀:Bein 𓈖:Nil)  
+[𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) bien = sweet <> bonbon (𓃀:Bein 𓈖:Nil)  
 [𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  bee  
 [𓎛](𓎛)𓆰𓈖𓄏 horn   H+𓆰+n (heathorn?)
 [𓇇](𓇇)[𓆤](𓆤) HorNeith  symbol of [Neith](https://en.wikipedia.org/wiki/Neith)  
 [𓆤](𓆤) Horned Beetles [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
-𓆤 𓏏 [𓏌](𓏌) 𓏥 1. honeyth 2. neithţur nectar  
+𓆤 𓏏 [𓏌](𓏌) 𓏥 1. honeyth 2. neithţ[[ur]] nectar  
 [𓆤](𓆤) HorNeith Symbol of North vs [LeBint](LeBint) / LeVant  
-[[𓊎]] cairn 𓈎 𓄿 𓅱 𓏘  high groun[d](𓉻)  (q+air+wn) <> [[kur]]
-[[𓏘]]𓏘𓏘 cairns / heaps <> 𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 grains
-[[𓈎]]𓄿𓅱𓏏[[𓀠]] great  q.air.u.t 
+[[𓊎]] cairn 𓈎 𓄿 𓅱 𓏘  (q+air+wn) 
+𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 grains   q+air+y+𓈒𓏥  
+[[𓈎]]𓄿𓅱𓏏[[𓀠]] great  q+air+u+t 
 𓋴𓂋𓃱 giraffe Γ+R+𓃱 (𓋴 soft Γamma gsh like giant)   
 [𓏱](𓏱) Mord mortal … [𓅓](𓅓)𓏱[𓏏](𓏏)  M+𓏱+t  
 [𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay  [𓂜](𓂜)[𓏏](𓏏) not, nada, njet  
@@ -166,14 +168,15 @@ Bein  (german)
 b 𓃀 
 
 At this stage it is too early to assess which of the European cognates matches best the Egyptian variant.
-And when exactly was 𓃀 read as something similar to Bein, pierna, pā, pod, 𒉽𒄬, PapHalf, PaDemi … ?  
+And when exactly was 𓃀 read as something similar to Bein, pierna, pā, pod, 𒉽𒄬, PapHalf, PaDemi, 𒁇 bar par, 𒈦 ban … ?  
 
-1) during the [formation period](https://en.wikipedia.org/wiki/A-Group_culture) as suggested above
-2) constantly  
-3) reinterpretation of the glyphs at the hyksos invasion?  
-4) christian religion (re-reading / re-alliance)?  
+1) during the [formation period](https://en.wikipedia.org/wiki/A-Group_culture) as suggested above   
+2) constantly as one reading among several   
+3) constantly as the main reading    
+4) reinterpretation of the glyphs at the hyksos invasion?  
+5) christian religion (re-reading / re-alliance)?  
 
-Given the antiquity of sanskrit and its astonishing similarity to western languages, 1 and 2 seem possible. 
+Given the antiquity of sanskrit and its astonishing similarity to western languages, all seem possible. 
 
 The influence of written letters on spoken vernacular has probably been underestimated.  
 Ever repeating recitations can shift whole languages.  
