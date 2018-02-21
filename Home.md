@@ -46,11 +46,11 @@ The roots of the Persian language came via the region of Elam with its capital S
 ![susa-egypt.png](susa-egypt.png)  
 Near identical building plans of the early temples and very similar early Egyptian and Sumerian [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common anchestry of both higher civilizations.  
 
-In in Jiroft, Iran a 5000 year old woman with a golden eye implant was [discovered](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). With an outstanding 1.82 m tall (6 feet) she was much taller than ordinary women of her time. We anticipate that genetic tests will show that she was indeed part of the proto-indo-european founding stock.  
+In in Jiroft, south Iran, a 5000 year old woman with a golden eye implant was [discovered](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). With an outstanding 1.82 m tall (6 feet) she was much taller than ordinary women of her time (~3000BC). We anticipate that genetic tests will show that she was indeed part of the proto-indo-european founding stock.  
 
 Some context of this urbanization can be explored in the paper the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution)  
 
-If nothing else the little introduction above demonstrates how well the world was connected even before the building of the pyramids. Proto-indo-european are sometimes treated as if they stopped at the gates of the superpowers of the time (Sumeria, Susa and Egypt) and had little or nothing to do with its elite. Nothing could be further from the truth.  
+If nothing else the little introduction above demonstrates how well the world was connected even before the building of the pyramids. Proto-indo-europeans are sometimes treated as if they stopped at the gates of the superpowers of the time (Sumeria, Susa and Egypt) and had little or nothing to do with its elite. Nothing could be further from the truth.  
 
 Here we investigate how deeply the roots go and how the Egyptian system, its [cosmology](cosmos) and language are intertwined with our own:  
 
