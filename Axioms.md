@@ -23,5 +23,7 @@ Linguistic axioms
 * The ultimate reading of some gardener signs is not fully determined  
 * Once a European connection is accepted, European suggestions are allowed Pyr⇔Fire [𓍑](𓍑)  
 * Most letters had a full (original) reading and an alphabetic one
-* the system fell apart once the number of ambivalences, puns and conventions became too much
+* The vowels where mostly lost, the consonants blurred out 𓏏 Delle=tell 𓏏𓏏 dad=tit 𓏏 dough=Teig
+* Some signs had different associated entities
+* The system fell apart once the number of ambivalences, puns and conventions became too much
 * The Egyptian language and [Grammar](Grammar) is rather simple. 
