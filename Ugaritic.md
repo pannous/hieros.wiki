@@ -3,15 +3,15 @@ Ugaritic ALPHABET
 _|_|__|NAME|modern|EG|see|note
 -|-|--|-----|-|--|-|---------------------------
 A|𐤀|𐎀|ᵓALPA|α|𓂣|𐎓|Pha Fa fo [brA]…  1 AINzen 10  anon ¬ 𐎐 naun
-B|𐤁|𐎁|BETA|bi v do|𓃀𓃀 𐤁|𐎄|*BRD! *BLD BD 𓉔 PT 𓉐  
-C|𐤂|𐎂|GAMLA|Γ|𓋴 𓍿|𐎋 Car|𐎓𐎗Cur 𓊖  𐎇CETA CTHaar: 𐎃KHA𐎕Zaden 𐎙GHAIN 
+B|𐤁|𐎁|BETA|bi v do|𓃀𓃀𐤁|𐎄|𓉔𓉐 *BRD! *BLD 
+C|𐤂|𐎂|GAMLA|Γ|𓋴𓍿|𐎋 Car|𐎓𐎗Cur 𓊖  𐎇CETA CTHaar: 𐎃KHA𐎕Zaden 𐎙GHAIN 
 D|𐤃|𐎏|DHALta|Δ|𓏏𓂧|𐎘THA|𐎁 *brD 𐎄*blDT Bdt 𓉔 Beth 𐎊DVY! PT 𓉐   Dar/Weil 𐎃dHair dreh
 E|𐤄|𐎅|HE / HO|E|𓇋 𐤇 𐤄|dHøme|𐎅 3 thrEes sHen?
 F|𐤅|𐎛|ƒIr|F|𓇋 |ƒir |𐎛 4 Fieder Vieh fur ʾu 𐎜 𓊪Ur 𓊖𓏌
 G|𐤂|𐎙|GHAIN|¬ Γ|𓎼|Kein|𐎙 ¬ 𒉡 Nein ↔ shun 𐎌7 6𐎘
-H|𐤇|𐎅|HE / cHO|H|𓉔 𐤇|dHøme|𐎈krHOTA 🕂  𐎃 KHAar
-I|𐤉|𐎛|I|ƒI|𓇋|ƒir |𐎛 4 Fieder Vieh fur 
-J|𐤉|𐎊|YOD|JIY|𓇌 𓆳𓆳|*dVy Vie|𐎃 KHAir
+H|𐤇|𐎅|HE|H|𓉔 𐤇|dHøme|𐎈krHOTA 🕂  𐎃 KHAar
+I|𐤉|𐎛|ƒIr|F|𓇋|ƒir |𐎛 4 Fieder Vieh fur 
+J|𐤉|𐎊|YOD2|JIY|𓇌 𓆳𓆳|*dVy Vie|𐎃 KHAir
 K|𐤊|𐎋|KAF|CA|𓐍𓎡𓎼|KAR|𐎃 KHAir 𐎒 SAMKA 𐎋!!
 LM|𐤋|𐎍𐎎|LAMDA|R! L/M |𓏯𓏯𓏯𓈗 |RAM|𐎠   𐎚?  YyλL
 MN|𐤌|𐎎𐎍|MEMNIL|¬ µ r L|𓈗 𓌳|RMO¬NO|ra 𒇲la=¬  µU𐎓? 𐎍LMN RMN lamda 
