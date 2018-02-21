@@ -36,11 +36,13 @@ Thus giving a sign the infamous sequence µPTR can lead to almost all words in t
 
 Thus one needs to be very careful avoiding this sequence or extending known words with 'just an extra m or r'.
 
-somewhere several actually might have such a sequence
+But some words actually might have had such a sequence / cluster
 P-T-R father ...
 𓆑 PTHN? probably PTH <> 'PSI' though
+CEPHAL (head) <> KOPPER <> CAPUT.ma
 
 fortunately these appear in quite specific contexts.
 
-Or abusing the blurriness for words which probably have such sequence: 
-CEPHAL (head) <> KOPPER
+In those cases one must be careful abusing the blurriness for words which probably have such sequence.
+
+TODO: rewrite
