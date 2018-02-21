@@ -4,7 +4,7 @@ General historical axioms
 * The Egyptian culture has strong connections to Semitic, European and African cultures  
 * The Egyptian language has strong connections to Semitic, European and African languages  
 * The Egyptian language(s) continued to influence other languages from 3500BC to 500AD  
-* The (Proto)-Indo-European language continued to influence other languages from 5000BC  
+* The (Proto)-Indo-European languages continued to influence other languages from 4000BC  
 * The role of [PIE](PIE) in Mesopotamia and Egypt has to be rethought  
 * *Independent* innovations are very rare / unlikely :
 * If a technology appears almost simultaneously in two different locations, it has one source
