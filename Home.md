@@ -217,7 +217,7 @@ In the past linguists focussed on demonstrating that Semitic languages are the m
 
 For the German cognate
 [𓆣](𓆣) K-p-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  ~Käfer (beetle)  
-a less corrupted, older reading probably was:  
+a less corrupted, more original reading probably is:  
 [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋  Cr-bh-𓂋-𓂋 [scarabae](https://de.wikipedia.org/wiki/Skarab%C3%A4us)r  (𓐍 as CIRcle not "Kh" )  
 
 Further reading: Compare the [Grammar](Grammar) especially [Pronouns](Pronouns) and [Numbers](Numbers)  
