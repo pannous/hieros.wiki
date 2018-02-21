@@ -125,7 +125,7 @@ Sumerian / akkadian cuneiform is notorious for having sometimes half a dozen rea
 
 It is impossible to reconstruct the exact phonetic reading, which probably varied within dialects and centuries, so all we can do is align the consonant letters with their cognates:  
 
-[𓆣](𓆣) K-p-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer (beetle)  
+[𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣 K-p-r-r Käfer (beetle)  
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋) Amur [𓌹](𓌹)+M+R  admire marry … (love)  
 [𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  b+i/e+𓅱 ⋍ bee  
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) bien = sweet ⇔ bonbon (𓃀:Bein 𓈖:Nil)  
