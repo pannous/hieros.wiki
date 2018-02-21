@@ -12,7 +12,7 @@ The Genesis of the Egyptian (and [PIE](PIE)) family is deeply rooted in a bird c
 𓋴𓅁 Head of family   Shaman? [Gamos](Hiros-Gamos) Gon?  
 Gentei χήν γynhth 𓋴𓅱𓎛𓏏[𓆇](𓆇)  
 
-There is no reason to doubt Herodots assessment that ora[cle](cul)-dom and au[[gur]]s originally came from Egypt.
+There is no reason to doubt Herodots assessment that [ora](𓁹)[cle](cul)-dom and [au](𓁹)[[gur]]s originally came from Egypt.
 
 𓉔𓈖𓏌𓏲𓀀𓁐𓏥 Honuren: Family Co+naith [𓄟](𓄟)𓄠𓋤 conexos Kinnern kin kam,ham⋍[𓊃](𓊃)⋍syn,zyn  
 
