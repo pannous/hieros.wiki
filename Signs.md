@@ -1,1 +1,1 @@
-[[Gardiner-signs]]
+[Gardiner-signs](Gardiner-signs)  

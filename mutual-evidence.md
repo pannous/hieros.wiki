@@ -1,1 +1,1 @@
-example [[chariot]]
+example [chariot](chariot)  

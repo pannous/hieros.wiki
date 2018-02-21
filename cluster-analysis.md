@@ -1,1 +1,1 @@
-see [[mutual evidence]]
+see [mutual evidence](mutual evidence)  
