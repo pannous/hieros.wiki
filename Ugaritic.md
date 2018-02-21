@@ -5,9 +5,9 @@ _|_|__|NAME|modern|EG|see|note
 A|𐤀|𐎀|ᵓALPA|α|𓂣|𐎓|Pha Fa fo [brA]…  1 AINzen 10  anon ¬ 𐎐 naun
 B|𐤁|𐎁|BETA|bi v do|𓃀𓃀 𐤁|𐎄|*BRD! *BLD BD 𓉔 PT 𓉐  
 C|𐤂|𐎂|GAMLA|Γ|𓋴 𓍿|𐎋 Car|𐎓𐎗Cur 𓊖  𐎇CETA CTHaar: 𐎃KHA𐎕Zaden 𐎙GHAIN 
-D|𐤃|𐎏|DHALta|Δ|𓂧|𐎘THA|𐎁 *brD 𐎄*blDT Bdt 𓉔 Beth 𐎊DVY! PT 𓉐   Dar/Weil 𐎃dHair dreh
+D|𐤃|𐎏|DHALta|Δ|𓏏𓂧|𐎘THA|𐎁 *brD 𐎄*blDT Bdt 𓉔 Beth 𐎊DVY! PT 𓉐   Dar/Weil 𐎃dHair dreh
 E|𐤄|𐎅|HE / HO|E|𓇋 𐤇 𐤄|dHøme|𐎅 3 thrEes sHen?
-F (v/ph)|𐤅|𐎛|ƒIr|F|𓇋 |ƒir |𐎛 4 Fieder Vieh fur ʾu 𐎜 𓊪Ur 𓊖𓏌
+F|𐤅|𐎛|ƒIr|F|𓇋 |ƒir |𐎛 4 Fieder Vieh fur ʾu 𐎜 𓊪Ur 𓊖𓏌
 G|𐤂|𐎙|GHAIN|¬ Γ|𓎼|Kein|𐎙 ¬ 𒉡 Nein ↔ shun 𐎌7 6𐎘
 H|𐤇|𐎅|HE / cHO|H|𓉔 𐤇|dHøme|𐎈krHOTA 🕂  𐎃 KHAar
 I|𐤉|𐎛|I|ƒI|𓇋|ƒir |𐎛 4 Fieder Vieh fur 
@@ -41,3 +41,4 @@ D!||𐎄|DELTA|(?)|𓄓||BRD BLD 𐎄 B*DELTA  Dar/Weil
 ṭ t̴|𐤈|𐎉 |TET |||TODT🕇| 
 ʾu||𐎜 |𓊪Ur?|𓆷?|||
 '|,|𐎟|||||UGARITIC WORD DIVIDER
+
