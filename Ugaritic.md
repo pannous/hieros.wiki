@@ -1,4 +1,6 @@
-||||UGARITIC ||ALPHABET|note
+Ugaritic ALPHABET
+
+_|_|__|NAME|modern|EG|see|note
 -|-|--|-----|-|--|-|---------------------------
 A|𐤀|𐎀|ᵓALPA|α|𓂣|𐎓|Pha Fa fo [brA]…  1 AINzen 10  anon ¬ 𐎐 naun
 B|𐤁|𐎁|BETA|bi v do|𓃀𓃀 𐤁|𐎄|*BRD! *BLD BD 𓉔 PT 𓉐  
