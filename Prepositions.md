@@ -54,4 +54,4 @@ All related to greek and german '**gar**', see also [[Interrogatives]]
 
 𓇋 𓅱 [𓂜](𓂜) 𓍘  𓇋 	anti (what is not)  
 
-𓎛𓈖𓂝 heno ham@Persian   和 hé  河hé=𓈖 还 hái (Chilli con carne etc)  
+𓎛𓈖𓂝 ḫeno ham@Persian   和 hé  河hé=𓈖 还 hái (Chilli con carne etc)  
