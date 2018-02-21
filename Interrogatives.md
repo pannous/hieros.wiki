@@ -15,7 +15,7 @@ who/ what ?|   𓅓 𓂟   	|mwhoda| who? pro? what?
 when|𓐍 𓆑 𓏏|qvnda| quando, cuando, whence, when-dann  
 when|𓍿𓈖𓌙𓅯 |cntan|cuando ^^ qvnda  
 when|[𓅯](𓅯)𓅯|swans?|quando? qwhen  𓍿𓈖𓌙𓅯 whence  
-where?|𓏏 𓈖 [𓌙](𓌙) 𓅯|dntan| donde-quen  
+where?|𓏏 𓈖 [𓌙](𓌙) 𓅯|dontan| donde-quen  
 
 the last words obviously related to  
 `𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count, quantity` [Numbers](Numbers)  
