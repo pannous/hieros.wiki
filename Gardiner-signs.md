@@ -6,7 +6,7 @@ For most common signs see  ["The Alphabet"](Alphabet)
 
 [signs with meaning](https://mjn.host.cs.st-andrews.ac.uk/egyptian/unicode/index.html)  
 [all signs](http://rhbarnhart.net/Aegyptus_character_list.html)
-[table](gardiner-all)
+[table](gardiner-all)  
 ![](https://user-images.githubusercontent.com/516118/36500583-00f8dd92-1745-11e8-8abb-10ab69c090cb.png)
 
 Ga.|sign|see|comment  
