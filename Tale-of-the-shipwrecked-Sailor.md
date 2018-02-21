@@ -1,1 +1,1 @@
-[[sailor-excerpt]]
+Once you worke through the [[sailor-excerpt]] you can enjoy the [whole text](https://github.com/pannous/hieros/blob/master/texts/Sailor.translated.txt)
