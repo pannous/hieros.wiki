@@ -219,3 +219,5 @@ With cognate cluster analysis this becomes plausible.
 Further reading: Compare the [Grammar](Grammar) especially [Pronouns](Pronouns) and [Numbers](Numbers)  
 
 For comments, questions, remarks, complaints, love please join the [discussion](https://github.com/pannous/hieros/issues/3)  
+
+[[Axioms]]
