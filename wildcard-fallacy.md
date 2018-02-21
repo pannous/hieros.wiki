@@ -1,5 +1,7 @@
 wildcard fallacy
 
+TODO: rewrite
+
 one sign generating all words 'PTRM=VCLN'
 
 There are universal sound changes and seemingly odd changes specific to languages.
