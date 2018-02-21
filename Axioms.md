@@ -25,5 +25,7 @@ Linguistic axioms
 * Most letters had a full (original) reading and an alphabetic one
 * The vowels where mostly lost, the consonants blurred out 𓏏 Delle=tell 𓏏𓏏 dad=tit 𓏏 dough=Teig
 * Some signs had different associated entities
+* All *phonetic* readings should be understood as instantiations of binomial cluster distributions
+* Combinging these distributions can lead to a [[wildcard fallacy]] (one sign generating all 'PTRM=VCLN')
 * The system fell apart once the number of ambivalences, puns and conventions became too much
 * The Egyptian language and [Grammar](Grammar) is rather simple. 
