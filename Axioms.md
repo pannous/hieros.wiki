@@ -31,3 +31,6 @@ Linguistic axioms
 * Deus, Theus and Zeus are related period. Anyone who thinks differently must stop reading  
 * The system fell apart once the number of ambivalences, puns and conventions became too much  
 * The Egyptian language and [Grammar](Grammar) is rather simple.  
+
+mathematical axioms
+* biased estimators can be more precise than a given unbiased one
