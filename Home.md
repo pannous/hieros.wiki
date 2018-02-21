@@ -13,18 +13,18 @@ cuneiform|transcribed|english|letters
 Even now, 2500 years after Persians hammered those words into stone, the Iranian(Farsi) words are almost identical, surviving an Arabian conquest and millenia of separation, but reinforced by international relationships and intermarriages:  
 
 Farsi|transcribed|english  
------|-----------|-------
+-----|-----------|-------  
 مامان 	|mâmân 	|mother  
 مادر 	|mâdar 	|mother(formal)  
-بابا 	|bâbâ 	|father    
+بابا 	|bâbâ 	|father  
 پدر 	|pedar 	|father(formal)  
-برادر   |barâdar|brother
+برادر   |barâdar|brother  
 دختر 	|doxtar |daughter  
 پسر 	|pesar 	|son  
 
 This (re)discovery lead to well established theories of [proto-indoeuropean](PIE) expansions. Here we investigate the relationship between these [pioneers](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) and the Pharaonic Egyptian language and culture.  
 
-First we take a step back to the region where the PIE journey began:   
+First we take a step back to the region where the PIE journey began:  
 The countries surrounding the black sea.  
 ![https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)  
 
@@ -39,7 +39,7 @@ Danube copper kings conquering the world.
 
 One important bridgehead of the urban formation period was [Tell Zeidan](https://en.wikipedia.org/wiki/Tell_Zeidan) south of the Caucasus. In the last decade the scolary opinion has flipped the signs in that now it is believed that Sumerian technology came from the north. (Kingship came from the mountains according to Sumerian tradition).  
 
-Only recently has the caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artefacts from Sumer than the whole rest of Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. Central to this revolution were a bag of inventions, including *metallurgy*, brewing, proto-*writing*, *«kingship»* and the ***sail*** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) -3800BC. The horse/donkey/bull **cart** appeared about the same time. This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) reached Egypt comparatively late, though one of its watermarks, industrial brewing, can be found as early as 3700BC. This new dramatic wave reached remote China a thousand years later, the real push there came with the chariots. 
+Only recently has the caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artefacts from Sumer than the whole rest of Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. Central to this revolution were a bag of inventions, including *metallurgy*, brewing, proto-*writing*, *«kingship»* and the ***sail*** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) -3800BC. The horse/donkey/bull **cart** appeared about the same time. This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) reached Egypt comparatively late, though one of its watermarks, industrial brewing, can be found as early as 3700BC. This new dramatic wave reached remote China a thousand years later, the real push there came with the chariots.  
 
 The roots of the Persian language came via the region of Elam with its capital Susa on the eastern border of Sumeria. Strikingly the cultural artefacts of Egypt and Susa were nearly identical:  
 
@@ -218,4 +218,4 @@ With cognate cluster analysis this becomes plausible.
 
 Further reading: Compare the [Grammar](Grammar) especially [Pronouns](Pronouns) and [Numbers](Numbers)  
 
-For comments, questions, remarks, complaints, love please join the [discussion](https://github.com/pannous/hieros/issues/3)
+For comments, questions, remarks, complaints, love please join the [discussion](https://github.com/pannous/hieros/issues/3)  

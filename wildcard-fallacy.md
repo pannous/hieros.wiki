@@ -1,48 +1,48 @@
-TODO: rewrite
+TODO: rewrite  
 
-wildcard fallacy
+wildcard fallacy  
 
-one sign generating all words 'PTRM=VCLN'
+one sign generating all words 'PTRM=VCLN'  
 
-There are universal sound changes and seemingly odd changes specific to languages.
+There are universal sound changes and seemingly odd changes specific to languages.  
 
-It is often reasonable to assume a very blurred out distribution for a particular Reading:
+It is often reasonable to assume a very blurred out distribution for a particular Reading:  
 
-Look at the cluster Pod-Pfote-bein-boot-foot-ferse ... covering everything from p to f
+Look at the cluster Pod-Pfote-bein-boot-foot-ferse ... covering everything from p to f  
 
-after 3000 years in the Egyptian language we can suspect many such broad traces *combined* :
+after 3000 years in the Egyptian language we can suspect many such broad traces *combined* :  
 
-D-DT-T
-T-TH-S-C
-D-DS-S (demi - semi)
-C-CH-CK-K
-D-DZ-DJ-DCH-CH
+D-DT-T  
+T-TH-S-C  
+D-DS-S (demi - semi)  
+C-CH-CK-K  
+D-DZ-DJ-DCH-CH  
 
-combining two of these can lead to a Spektrum leading from K to D, which is not a usual sound change.
+combining two of these can lead to a Spektrum leading from K to D, which is not a usual sound change.  
 
-asides from the ordinary sound changes and R-L in Egypt we find an affinity of
-NV
-NM
-MB
-MW  mit/with mo/wood
+asides from the ordinary sound changes and R-L in Egypt we find an affinity of  
+NV  
+NM  
+MB  
+MW  mit/with mo/wood  
 
 
-Traces between (semi)vowels don't help
-W-U-OO-O-OA-A-AR W-R etc
+Traces between (semi)vowels don't help  
+W-U-OO-O-OA-A-AR W-R etc  
 
-quickly all letters of the alphabet can be reached with just three or four consonants: M T P R
+quickly all letters of the alphabet can be reached with just three or four consonants: M T P R  
 
-Thus giving a sign the infamous sequence µPTR can lead to almost all words in the dictionary if we allowed substrings. µPTR=map.tr µPTR~pthr~prth~price …  pick any word.
+Thus giving a sign the infamous sequence µPTR can lead to almost all words in the dictionary if we allowed substrings. µPTR=map.tr µPTR⋍pthr⋍prth⋍price …  pick any word.  
 
-Thus one needs to be very careful avoiding this sequence or extending known words with 'just an extra m or r'.
+Thus one needs to be very careful avoiding this sequence or extending known words with 'just an extra m or r'.  
 
-But some words actually might have had such a sequence / cluster
-P-T-R father ...
-𓆑 PTHN? probably PTH <> 'PSI' though
-CEPHAL (head) <> KOPPER <> CAPUT.ma
+But some words actually might have had such a sequence / cluster  
+P-T-R father ...  
+𓆑 PTHN? probably PTH ⇔ 'PSI' though  
+CEPHAL (head) ⇔ KOPPER ⇔ CAPUT.ma  
 
-fortunately these appear in quite specific contexts.
+fortunately these appear in quite specific contexts.  
 
-In those cases one must be careful abusing the blurriness for words which probably have such sequence.
+In those cases one must be careful abusing the blurriness for words which probably have such sequence.  
 
-TODO: rewrite
+TODO: rewrite  
