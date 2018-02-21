@@ -2,7 +2,7 @@ Middle Egyptian is an astonishingly simple language, one might even say primitiv
 
 To get a feeling for the grammatical flow jump right to an excerp of the [[Tale of the shipwrecked Sailor]]
 
-Is important to note that alignments between ancient Egyptian and Semitic languages do not contradict alignments between ancient Egyptian and European languages, since both share common roots.  
+Is important to note that alignments between ancient Egyptian and Semitic languages do not contradict alignments between ancient Egyptian and European languages, since both may share common roots.  
 
 Even James Allen, the master of projecting plethorae of modern linguistic concepts onto literary a handful of word endings, often remarks its similarity with English.  
 Things to become even more natural once one reads [𓅱](𓅱) as wn un or mwn mun:  
