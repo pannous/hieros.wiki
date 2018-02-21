@@ -32,9 +32,10 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2 𓈙𓈖𓅱𓇋 sνnui ⋍ zwein  ⇔ twin  
 2 𓈙𓈖𓅱𓇋 snuni šina@Akkat  eth'nen@Arab  
 2 toe  𓌟			T19 toe,two,thun  𓌟  
-2 toe  𓃅  
+2 toe  𓃅   
 2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT cn snw/ßwn@EGY son Sohn çun@Albany zwon kin(D)  
-2 duo 𓏮 		 	duan 𓌢 down = two [𓊃𓈙𓏮𓅹 gynishdu/zhnízdo=nest]  
+2 duo 𓏮 	多 duō duan 𓌢 down = two 
+2 duo 𓊃𓈙𓏮𓅹 zhnízdo/gynishdu=nest
 2 deva 𓃅 devine 2@Hindi  
 2 twun  𓏮    	⇔ twinur/twur T22 𓌢 𐠮𐠯@Cypr  W24 𓏌 Z4A 𓏮   ⇔ zweien  
 2 two  𓏮  T+𓏮=TWO 𐠰𓏮=𐠱=TU@Cypriot!  
