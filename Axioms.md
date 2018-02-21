@@ -10,8 +10,7 @@ General historical axioms
 * If a technology appears almost simultaneously in two different locations, it has one source
 
 Linguistic axioms
-
-* The Egyptian language and [Grammar](Grammar) is rather simple.  
+ 
 * many things can be understood just using the [Alphabet](Alphabet) 
 * the words connected with those letters were hyper conserved (changed very little)
 * the words connected with the signs formed conserving, re-converging clusters
@@ -24,3 +23,4 @@ Linguistic axioms
 * The ultimate reading of some gardener signs is not fully determined  
 * Once a European connection is accepted, European suggestions are allowed Pyr⇔Fire [𓍑](𓍑)  
 * the system fell apart once the number of ambivalences, puns and conversations became too much
+* The Egyptian language and [Grammar](Grammar) is rather simple. 
