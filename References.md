@@ -1,0 +1,1 @@
+https://de.wikipedia.org/wiki/Liste_bekannter_%C3%84gyptologen
