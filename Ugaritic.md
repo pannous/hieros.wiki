@@ -31,9 +31,9 @@ Z|𐤆|𐎕|SADE|Zahn|𓊃|𒍝|𐎇 CETA 𐏂SSA 𒍞 vs Tooth 𒊺 𒐼SAR
 TZ||𐎑|ZU|𐎕Zade|𓄑𓄑|𐎇 ZETA|𐎘 THANNA
 ß||𐎌|Śvn |Syn Dyn|𓋴𓊃𓆑𓅞|𓇼|𐎌𐎁𐎓 sbd꜂n seven 7 ! dwan twm
 SH SC|𐤔|𐎌𐎒𐎃|SHINe||𓇉 𓆼 𓍱 |š ʃ ש !|𓈍  bHorn ↔ 𐎃 tscHaar   𐎈Schoot/krHota
-TH TZ|𐤈|𐎘|THANNA|σ þ|𓆓||🌣Sonne ✡Zion 𐎘𐎘six 6  𐎘𐎍𐎘threeth 𐎘two𐎐𐎎 三 𓇮thorn þ
-Ḫ||𐎃|KHA|𐎐|𓎛|CETA𐎇|*CTHA chta *TA ↔ Sch 𐎌𐎒𐎃
-TD DT CT||𐎝|SSU|XU|  𓍱||
+TH TZ|𐤈|𐎘|THANNA|σ þ|𓍿𓆓𓋴𓇴𓇮|✡🌣|Sonne 𐎘two𐎐𐎎 𐎘𐎍𐎘threeth 𐎘𐎘six 
+Ḫ||𐎃|KHA|𐎐|𓎛|CETA𐎇|𐎌𐎒| 
+TD DT CT||𐎝|SSU|XU|𓍱||
 DH  ||𐎑|ZU||𓆑||
 DZ||𐎇|ZETA||||
 D!||𐎄|DELTA|(?)|𓄓||BRD BLD 𐎄 B*DELTA  Dar/Weil
