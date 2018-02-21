@@ -91,9 +91,12 @@ X|[𓎛](𓎛)|Hairlix
 Y|[𓏭](𓏭)|𓇌ee  
 Z|[𓊃](𓊃)|Zusym
 
-With this alphabet, which linguist deciphered 200 years ago, and which only received minor modifications since then we can start to decipher words:
+Sumerian / akkadian cuneiform is notorious for having sometimes half a dozen readings for a single sign.
+Fortunately in Egyptian there are fewer signs with ambiguous readings, which makes interpretation much less arbitrary, and much less error-prone.
 
-[𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢)  bee  
+With this alphabet, which linguist deciphered 200 years ago, and which only received minor modifications since then, we can start to decipher words:
+
+[𓆤](𓆤) [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢)  Biene / bee  
 
 One cognate match might be coincidence, a whole cluster of words hints at connections which need refreshed investigations:  
 
@@ -113,18 +116,18 @@ One cognate match might be coincidence, a whole cluster of words hints at connec
 𓄞 𓂧 [𓊌](𓊌) vulva: [Scheide](https://dict.leo.org/englisch-deutsch/Scheide)  
 …  
 
-Is that some 19th century hoax?  
+Is this all a German hoax from the 19th century?
+The alphabet and the standard reading of signs were developed by French English and Semitic scolars, so it all seems genuine. 
 
-[𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋) Amur [𓌹](𓌹)+M+R admire marry … (love)  
-[𓃟](𓃟) Shu+wn [𓆄](𓆄)[𓅱](𓅱)[𓃟](𓃟) swine  
-[𓆷](𓆷) swamp ⇔ swines 𓆷𓄿[𓂸](𓂸)[𓃟](𓃟)  
+[𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋) Amur [𓌹](𓌹)+M+R  admire marry … (love)  
+[𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer (beetle)  
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) bien = sweet / bonbon (𓃀:Bein 𓈖:Nil)  
 [𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  bee  
-[𓆤](𓆤) Horned Beetles [𓎛](𓎛)𓆰𓈖𓄏 horn [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
+[𓎛](𓎛)𓆰𓈖𓄏 horn   H+𓆰+n (heathorn?)
 [𓇇](𓇇)[𓆤](𓆤) HorNeith  symbol of [Neith](https://en.wikipedia.org/wiki/Neith)  
+[𓆤](𓆤) Horned Beetles [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
 𓆤 𓏏 [𓏌](𓏌) 𓏥 1. honeyth 2. neithţur nectar  
 [𓆤](𓆤) HorNeith Symbol of North vs [LeBint](LeBint) / LeVant  
-[𓆣](𓆣) K-ph-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  Käfer / beetle  
 [[𓊎]] cairn 𓈎 𓄿 𓅱 𓏘  high groun[d](𓉻)  (q+air+wn) <> [[kur]]
 [[𓏘]]𓏘𓏘 cairns / heaps <> 𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 grains
 [[𓈎]]𓄿𓅱𓏏[[𓀠]] great  q.air.u.t 
@@ -135,17 +138,46 @@ Is that some 19th century hoax?
 [𓊖](𓊖) ★Court (city quarters)  
 [𓄣](𓄣) Heart / Lieb  (4 supporting spellings)  
 [𓉡](𓉡) Hathor = [𓉗](𓉗)hut+[𓅃](𓅃)hor(us)  
-[𓉗](𓉗) hut 1. house 2. die Hut (protection) ⇔ hotel...  
-[𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |roof| "top.hut" ⇔ Obhut  
+[𓉗](𓉗) hut 1. house 2. die Hut (protection) ⇔ hotel...    
 𓉗 𓏏 𓏏 𓈉 Hütte (mine)  
-𓉗 quarry 𓈎𓅱𓂋𓏤 (gold miner) ⇔ chyros  
-𓉗 quarters [𓊖](𓊖) see [Numbers](Numbers)  
+[𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |roof| "top.hut" ⇔ Obhut
+𓉗 ★quarters [𓊖](𓊖) see [Numbers](Numbers)  
 𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪  (Law) Courts "Great House"  
-[𓉡](𓉡) Hathor ⇔ Hüter(Protector) of Horus and Herds [𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥)[𓃒](𓃒) H+AI+R+D+[𓏥](𓏥)  
+𓉗 quarry ⇔ 𓈎𓅱𓂋𓏤 gold miner ⇔ chyros  
+[𓉡](𓉡) Hathor ⇔ Hüter(Protector) of Horus and 
+Herds [𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥)[𓃒](𓃒) H+AI+R+D+[𓏥](𓏥)  
+
+[𓃟](𓃟) Shu+wn [𓆄](𓆄)[𓅱](𓅱)[𓃟](𓃟) swine  
+[𓆷](𓆷) swamp ⇔ swines 𓆷𓄿[𓂸](𓂸)[𓃟](𓃟)  sphaines <> 𓂸 Span Ferkel
 
 This Discovery is not entirely new, Dr. Christian De Vartavan, former head of the Armenian Egyptology Centre released several [papers](https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiA0MjT2dDYAhUEJlAKHa-8C0MQFggzMAA&url=http%3A%2F%2Fwww.academia.edu%2F357726%2FSeveral_Ancient_Egyptian_numerals_are_cognates_of_Indo_European_or_Proto_Indo_European_equivalents&usg=AOvVaw0RUWGKPhtGirffrH_29yU6) on the subject. In fact this observation was more widely spread before the second world war, after which it became taboo. Either because the Nazis abused the Indo-Europaen data for their ideology, or because of the undeniable strong connections between Egyptian and Semitic languages; the later however is not a contradiction:  
 
 Egyptian could be related to Afro-Asiatic *and* Eurasian languages.  
+
+Once it is accepted there is that there is a connection between Egyptian and European languages, we can postulate that '𓃀' b belongs to the ultra-preserved European 'pod'-cluster (all meaning 'leg'):
+
+𓃀 b
+پَا‎ pā (persian)
+pod (greek) <> boot, feet
+la pierna (spanish)
+láb  (hungary)
+lab~leg (english)
+Bein  (german)
+b 𓃀 
+
+At this stage it is too early to assess which of the European cognates matches best the Egyptian variant.
+And when exactly was 𓃀 read as something similar to Bein, pierna, pā, pod, 𒉽𒄬, PapHalf, PaDemi … ?  
+
+1) during the [formation period](https://en.wikipedia.org/wiki/A-Group_culture) as suggested above
+2) constantly  
+3) reinterpretation of the glyphs at the hyksos invasion?  
+4) christian religion (re-reading / re-alliance)?  
+
+Given the antiquity of sanskrit and its astonishing similarity to western languages, 1 and 2 seem possible. 
+
+The influence of written letters on spoken vernacular has probably been underestimated.  
+Ever repeating recitations can shift whole languages.  
+
 
 Remember the persian words for mother and father?  
 Here are the (deified) Egyptian variants:  
@@ -157,7 +189,9 @@ hieroglyps|transcribed|english|letters
 [𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |Muta (Gaia)|Mother (Nature)| 𓅓=M 𓅱=u 𓏏=t  
 [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)| Nature| (Mother) vulture |𓈖=N 𓏏=T 𓂋=R  
 [𓅭](𓅭)| sA' | son | 𓅬 sin@Persian [χήν](Genesis)  
-[𓅭](𓅭)[𓏏](𓏏)| sAt? |daughter| 𓅭duck 𓏏ta  
+[𓅭](𓅭)[𓏏](𓏏)| sAt? |daughter| 𓅭duck 𓏏ta 
+
+Crazy, but possible. If nothing else a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact giving its relative simplicity in [[Grammar]] and it's central position in the language families every student of linguistics should learn it.
 
 … common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = ★sonray = son of the sun  
 
@@ -166,14 +200,5 @@ As a working hypothesis one should examine if adaar or amacha might be better re
 Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 should be reduced to a mere 'it' as in some modern dictionaries.  
 
 In the past linguists focussed on demonstrating that Semitic languages are the mothers of Egyptian. In the future it should be reexamined whether some fathers came from further north. Even before the arrival of the charriot.  
-
-Once you accept that there was some linguistic interbreeding, the question remains: when exactly?  
-1) during the [formation period](https://en.wikipedia.org/wiki/A-Group_culture)  
-2) constantly  
-3) reinterpretation of the glyphs at the hyksos invasion?  
-4) christian religion (re-reading / re-alliance)?  
-
-The influence of written letters on spoken vernacular has probably been underestimated.  
-Ever repeating recitations can shift whole languages.  
 
 Further reading: Compare the [Grammar](Grammar) especially [Pronouns](Pronouns) and [Numbers](Numbers)  
