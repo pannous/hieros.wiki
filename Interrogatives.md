@@ -12,10 +12,10 @@ that (yonder)|    𓊪   𓆑	|whosn| what
 this, that|   𓊪  𓅱  𓇋   𓇋  |whouy| who [with ancient 𓊪 as kou: qui, quoi]  
 what?   |𓐍  𓏮   			|khie| que? qui?  
 who/ what ?|   𓅓 𓂟   	|mwhoda| who? pro? what?  
-when|𓐍 𓆑 𓏏|qvnda| quando, cuando, whence, when-dann  
-when|𓍿𓈖𓌙𓅯 |cntan|cuando ^^ qvnda  
 when|[𓅯](𓅯)𓅯|swans?|quando? qwhen  𓍿𓈖𓌙𓅯 whence  
 where?|𓏏 𓈖 [𓌙](𓌙) 𓅯|dontan| donde-quen  
+when|𓐍 𓆑 𓏏|qvnda| quando, cuando, whence, when-dann  
+when|𓍿𓈖𓌙𓅯 |cntan|cuando ^^ qvnda  
 
 the last words obviously related to  
 `𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count, quantity` [Numbers](Numbers)  
