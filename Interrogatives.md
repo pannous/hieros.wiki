@@ -2,7 +2,7 @@ Reflexive & Interrogative Pronouns
 
 Question particle  𓆵=‘?’  𓆵=Ja?  ¿𓊪𓏏𓂋𓆵 Whether... ?
 
-𓆵Ja related to Jahr(year) and gar
+𓆵 Ja <> 𓆳=Jahr(year) and [gar](Prepositions)
 
 variations of the same or similar (reflexive) who(S):  
 
