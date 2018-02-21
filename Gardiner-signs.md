@@ -4,7 +4,7 @@ For most common signs see  ["The Alphabet"](Alphabet)
 
 [wikipedia](https://en.wikipedia.org/wiki/List_of_hieroglyphs)  
 
-[link](https://mjn.host.cs.st-andrews.ac.uk/egyptian/unicode/index.html)
+[link](https://mjn.host.cs.st-andrews.ac.uk/egyptian/unicode/index.html)  
 
 Ga.|sign|see|comment  
 ---|--|--|--  
