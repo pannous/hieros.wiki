@@ -46,6 +46,8 @@ combined:
 [Kr] [𓇥](𓇥)𓂋 corear, **corner** (at an end), **carry** offer⇨over (done)  𓇥𓂋𓀜 hinder¿  
 [Xr] [𓌨](𓌨)𓂋 under **charge**/**care** of, **carry**ing (holding, possessing) ⋍ 𓎡𓂋 ⋍  
 [xr] [𓐍](𓐍)𓂋 sûr, share, **carry** with, near, **kar**tam, under (a king), to, by (of agent)  
+All related to greek and german '**gar**', see also [[Interrogatives]]
+
 ⇔ circa?  
 
 𓇋 𓅱 [𓂜](𓂜) 𓍘  𓇋 	anti (what is not)  
