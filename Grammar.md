@@ -1,11 +1,6 @@
-Middle Egyptian is an astonishingly simple language, one might even say primitive. Whether this is mostly due to its age, or whether its original simplicity was a devised feature of the written language. At least in later texts the abbreviated words are sometimes spelled out in longer forms.  
+Middle Egyptian is an astonishingly simple language, one might even say primitive. Whether this is mostly due to its age, or whether its original simplicity was a devised feature of the written language. 
 
 To get a feeling for the grammatical flow jump right to an excerp of the [[Tale of the shipwrecked Sailor]]
-
-Is important to note that alignments between ancient Egyptian and Semitic languages do not contradict alignments between ancient Egyptian and European languages, since both may share common roots.  
-
-Even James Allen, the master of projecting plethorae of modern linguistic concepts onto literary a handful of word endings, often remarks its similarity with English.  
-Things to become even more natural once one reads [𓅱](𓅱) as wn un or mwn mun:  
 
 Negative [𓂜](𓂜) **’n'** no, **𓂜𓈖non**, nein, not 𓂜𓏏 anti- **un-** [𓅱](𓅱)-  
 Negation [𓂜](𓂜) **m**anu-(keltic) ma- mo-(greek) [𓅱](𓅱)- [𓅓](𓅓)- don’t 𓏏[𓍃](𓍃)  
@@ -24,4 +19,6 @@ Feminine suffix [𓏏](𓏏)  -t ⋍ **-th** ⋍ -ss   prince —> princess
 [Numbers](Numbers) !  
 [Particles](Particles)  
 
-ante, anti,  
+Is important to note that alignments between ancient Egyptian and Semitic languages do not contradict alignments between ancient Egyptian and European languages, since both may share common roots.  
+
+Even James Allen, the master of projecting plethorae of modern linguistic concepts onto literary a handful of word endings, often remarks its similarity with English.  
