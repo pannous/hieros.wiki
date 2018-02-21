@@ -87,13 +87,13 @@ N|[𓈖](𓈖)|Nil
 ϱO|[𓍯](𓍯)|rogue  
 Po|[𓊪](𓊪)|pool  
 Q|[𓏘](𓏘)|kurgan  
-R|[𓂋](𓂋)|round
+R|[𓂋](𓂋)|round  
 S|[𓋴](𓋴)|Sit  
 T|[𓏏](𓏏)|Tell 𓏏𓏏tit  
 U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Woun/Huhn=100  
 V|[𓆑](𓆑)|Viper Phython  
 W|[𓅳](𓅳)|uu  
-X|[𓎛](𓎛)|Hairlix  'Ḫ' cHr 
+X|[𓎛](𓎛)|Hairlix  'Ḫ' cHr  
 Y|[𓏭](𓏭)|𓇌ee  
 Z|[𓊃](𓊃)|Zusym  
 
@@ -104,7 +104,7 @@ With this alphabet, which linguist deciphered 200 years ago, and which only rece
 One cognate match might be coincidence, especially one with so few syllables, a whole cluster of words hints at connections which need refreshed investigations:  
 
 [𓄝](𓄝) is usually transcribed as #st and has the following usages:  
-𓋴 𓄝 𓏏 𓏏 [𓁐](𓁐) Satis (goddess)  S+𓄝+t+t(h)
+𓋴 𓄝 𓏏 𓏏 [𓁐](𓁐) Satis (goddess)  S+𓄝+t+t(h)  
 𓋴 𓄝 𓏏 𓌕 𓂡 shoot  s+𓄝+t  
 𓋴 𓄝 𓏏 𓊮 set (fire)  s+𓄝+t  
 𓋴 𓄜 𓏏 𓃒 schüttern, stained (dabbled)  
@@ -185,16 +185,16 @@ Ever repeating recitations can shift whole languages.
 Remember the persian words for mother and father?  
 Here are the (deified) Egyptian variants:  
 
-Because the original phonetics are impossible to reconstruct, the suggested reading must be consumed with salt (though not arbitrairy).
+Because the original phonetics are impossible to reconstruct, the suggested reading must be consumed with salt (though not arbitrairy).  
 
-hieroglyps|transcribed|suggested|english
+hieroglyps|transcribed|suggested|english  
 --|--|--|--  
-[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |𓊪=P 𓏏=T [𓇯](𓇯)=Air|Photair|Sky Father
-[𓇋](𓇋)𓏏𓆑𓀀 |[𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 | ★feathav  | father
-[𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |𓅓=M 𓅱=ⲱ 𓏏=t|  Muta (Gaia)|Mother (Nature)| 
-[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)|𓈖=N 𓏏=T 𓂋=R 𓏯| Nνture| (Mother) vulture |
-[𓅭](𓅭)| sA' | [χήν](Genesis) | son 
-[𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAt?|daughter 𓅭=duck𓏏=ta
+[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |𓊪=P 𓏏=T [𓇯](𓇯)=Air|Photair|Sky Father  
+[𓇋](𓇋)𓏏𓆑𓀀 |[𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 | ★feathav  | father  
+[𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |𓅓=M 𓅱=ⲱ 𓏏=t|  Muta (Gaia)|Mother (Nature)|  
+[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)|𓈖=N 𓏏=T 𓂋=R 𓏯| Nνture| (Mother) vulture |  
+[𓅭](𓅭)| sA' | [χήν](Genesis) | son  
+[𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAt?|daughter 𓅭=duck𓏏=ta  
 
 Crazy, but possible. If nothing else a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact giving its relative simplicity in [Grammar](Grammar) and it's central position in the language families every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible.  
 
@@ -216,11 +216,11 @@ If you are not ready yet you still get:
 
 In the past linguists focussed on demonstrating that Semitic languages are the mothers of Egyptian. In the future it should be reexamined whether some fathers came from further north. Even before the arrival of the charriot.  
 
-For the German cognate
-[𓆣](𓆣) K-p-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  ~Käfer (beetle)  
+For the German cognate  
+[𓆣](𓆣) K-p-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  ⋍Käfer (beetle)  
 a less corrupted, more original reading probably is:  
 [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋  Cr-bh-𓂋-r [scarabae](https://de.wikipedia.org/wiki/Skarab%C3%A4us)r  (𓐍 as CIRcle not "Kh" )  
 
-With cognate cluster analysis this becomes plausible.
+With cognate cluster analysis this becomes plausible.  
 
 Further reading: Compare the [Grammar](Grammar) especially [Pronouns](Pronouns) and [Numbers](Numbers)  
