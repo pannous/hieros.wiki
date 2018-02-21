@@ -194,13 +194,14 @@ hieroglyps|transcribed|english|letters
 [𓅭](𓅭)| sA' | son | 𓅬 sin@Persian [χήν](Genesis)  
 [𓅭](𓅭)[𓏏](𓏏)| sAt? |daughter| 𓅭duck 𓏏ta 
 
-Crazy, but possible. If nothing else a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact giving its relative simplicity in [[Grammar]] and it's central position in the language families every student of linguistics should learn it.
+Crazy, but possible. If nothing else a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact giving its relative simplicity in [[Grammar]] and it's central position in the language families every student of linguistics should learn it. Egyptian is riddled with [[puns]], making formal analysis at times difficult, but not less accessible.
 
 … common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = ★sonray = son of the sun  
 
-Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, i.e. [𓂣](𓂣)[𓉻](𓉻)[𓄿](𓄿) = a.a.a  (magnify)  
-As a working hypothesis one should examine if adaar or amacha might be better reconstructions. This obviously needs further work, but the case should be reopened.  
+Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, i.e. [𓂣](𓂣)[𓉻](𓉻)[𓄿](𓄿) = a.a.a  (magnify)   
 Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 should be reduced to a mere 'it' as in some modern dictionaries.  
+
+This obviously needs further work, but the case of [[Determinants]] should be reopened. 
 
 In the past linguists focussed on demonstrating that Semitic languages are the mothers of Egyptian. In the future it should be reexamined whether some fathers came from further north. Even before the arrival of the charriot.  
 
