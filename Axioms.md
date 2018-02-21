@@ -34,3 +34,5 @@ Linguistic axioms
 
 mathematical axioms  
 * biased estimators can be more precise than a given unbiased one  
+
+If you (dis)agree, please join the [https://github.com/pannous/hieros/issues/3](discussion)
