@@ -22,5 +22,6 @@ Linguistic axioms
 * [Determinants](Determinants) often had a vocalisation which was optional: akin to New York (City).  
 * The ultimate reading of some gardener signs is not fully determined  
 * Once a European connection is accepted, European suggestions are allowed Pyr⇔Fire [𓍑](𓍑)  
-* the system fell apart once the number of ambivalences, puns and conversations became too much
+* Most letters had a full (original) reading and an alphabetic one
+* the system fell apart once the number of ambivalences, puns and conventions became too much
 * The Egyptian language and [Grammar](Grammar) is rather simple. 
