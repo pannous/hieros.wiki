@@ -2,10 +2,6 @@ do yourself a favour and for now ignore of the orthography and the suggested con
 to start just treat everything as a mnemonic and you should very quickly get the hang for the text.
 Then see how the [[Alphabet]] actually corrobates some similar (not exact!) reading of the words.
 
-germans might prefer this version: [[sailor-excerpt-denglish]]
-
-
-
 Episode 2	Beginning 
 
 21 𓋴 𓆓 𓂧 𓀀 𓂋 𓆑 :
@@ -13,8 +9,9 @@ Episode 2	Beginning
 I said to him:
 
 22 𓈖 𓎡 𓏇 𓇋 𓏏 𓏏 𓏛 𓇋 𓂋 𓏮 𓆣 𓂋 𓅓 𓂝 𓀀 
-22  𓈖 an  𓎡 Ϛou  𓏇𓇋𓏏𓏏𓏛𓇋𓂋𓏮 similary  𓆣 happer  𓂋 à  𓅓𓂝 ƥro'  𓀀 µI 
+22  𓈖 an  𓎡 Ϛou  𓏇𓇋𓏏𓏏𓏛𓇋𓂋𓏮 mismilery*  𓆣 happer  𓂋 à  𓅓𓂝 ƥro'  𓀀 µI 
 something similar happened to me.
+
 
 23 𓆓 𓊃 𓀀   𓈝 𓅓 𓂻 𓎡 𓅱 𓀀 𓂋 𓃀 𓇋 𓈞 𓄑 𓈉
 23  𓆓𓊃𓀀 selz   𓈝𓅓𓂻 mashir  𓎡𓅱𓀀 ickə  𓂋 à  𓃀𓇋𓈞𓄑𓈉 Bynzan
@@ -39,3 +36,5 @@ up-to 120 # in length,
 27 𓋴 𓐪 𓂧 𓀜 𓀀 𓍢 𓎆 𓎆 𓇋 𓅓 𓋴 	 ((whunda'twin-tent))
 27  𓋴𓐪𓂧𓀜𓀀 squader  𓍢𓎆𓎆 120  𓇋𓅓 im 𓋴 es  
 a squad [of] 120 in it.
+
+
