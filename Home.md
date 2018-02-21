@@ -52,9 +52,46 @@ We subscribe to the idea that central words of frequent use and large semantic c
 
 The Egyptian Hieroglyphic writing system started as a syllabary[➾](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [determinants](Determinants) (like [𓈉](𓈉) for land).  
 
+One of the most recognizable letters is '𓃀' which was identified as 'b'.
+
 Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) b.b.l.[1](Numbers)(𓈉land) (or b.b.r)  
 
-But other words and icons are recognizable as well:  
+Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons to the derived coptic and demotic languages, as well as comparisons to greek and semitic languages.  
+
+|letter|glyph|mnemonic|  
+|-----|----|-------|  
+a|[𓄿](𓄿)|[Aar](https://dict.leo.org/englisch-deutsch/aar) [air](Air)|  
+A|[𓂝](𓂝)|Arm|  
+b|[𓃀](𓃀)|Bein|  
+c|[𓍿](𓍿)|ⵛeh/Tau|  
+D|[𓏏](𓏏)|Delle/dent| 
+δ|[𓂧](𓂧)|Daum/dast|  
+E|[𓇋](𓇋)|fEather|  
+F|[𓇋](𓇋)|Feather 𓆑Viper|    
+G|[𓎼](𓎼)|Ɠiebel  
+h|[𓉔](𓉔)|House  
+I|[𓇋](𓇋)|fIeder 𓏭|  
+J|[𓆳](𓆳)|Jahr 
+Dj|[𓆓](𓆓)|djungle 
+K|[𓎡](𓎡)|Kelle/cup|  
+Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court  
+L|[𓏯](𓏯)|[𓃭](𓃭)Leo  
+M|[𓅓](𓅓)|[Musen](Musen)[𓏠](𓏠)men  
+N|[𓈖](𓈖)|Nil  
+ϱO|[𓍯](𓍯)|rogue  
+Po|[𓊪](𓊪)|pool  
+Q|[𓏘](𓏘)|kurgan  
+R|[𓂋](𓂋)|round rot  
+S|[𓋴](𓋴)|Sit[𓊨](𓊨)  
+T|[𓏏](𓏏)|Tell 𓏏𓏏tit
+U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Huhn/Woun-100 
+V|[𓆑](𓆑)|Viper Phython  
+W|[𓅳](𓅳)|uu  
+X|[𓎛](𓎛)|Hairlix
+Y|[𓏭](𓏭)|𓇌ee  
+Z|[𓊃](𓊃)|Zusym
+
+With this alphabet, which linguist deciphered 200 years ago, and which only received minor modifications since then we can start to decipher words:
 
 [𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢)  bee  
 
@@ -123,9 +160,6 @@ hieroglyps|transcribed|english|letters
 [𓅭](𓅭)[𓏏](𓏏)| sAt? |daughter| 𓅭duck 𓏏ta  
 
 … common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = ★sonray = son of the sun  
-
-
-Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons to the derived coptic and demotic languages, as well as comparisons to greek and semitic languages.  
 
 Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, i.e. [𓂣](𓂣)[𓉻](𓉻)[𓄿](𓄿) = a.a.a  (magnify)  
 As a working hypothesis one should examine if adaar or amacha might be better reconstructions. This obviously needs further work, but the case should be reopened.  
