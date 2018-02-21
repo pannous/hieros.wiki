@@ -4,8 +4,8 @@ To get a feeling for the grammatical flow try an excerp of the [[Tale of the shi
 
 Negative [𓂜](𓂜) **’n'** no, **𓂜𓈖non**, nein, not 𓂜𓏏 anti- **un-** [𓅱](𓅱)-  
 Negation [𓂜](𓂜) **m**anu-(keltic) ma- mo-(greek) [𓅱](𓅱)- [𓅓](𓅓)- don’t 𓏏[𓍃](𓍃)  
-Feminine suffix [𓏏](𓏏)  -t ⋍ **-th** ⋍ -ss   prince —> princess  
-[Adjectives](Adjectives) via suffix **-ty** [𓏏](𓏏)[𓏮](𓏮)   -𓏏[𓍔](𓍔)  and  **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun - funny  
+Feminine suffix [𓏏](𓏏)  -t ⋍ **-th** ⋍ -ss   prince => princess  
+[Adjectives](Adjectives) via suffix **-ty** [𓏏](𓏏)[𓏮](𓏮)   -𓏏[𓍔](𓍔)  and  **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny  
 [Verbs](Verbs) conjugation past+passive  [𓅱](𓅱) **-w** [𓈖](𓈖) **-n** -en see-saw-seen  
 [Verbs](Verbs) conjugation past+passive  [𓏏](𓏏) **-t:** -ed -ty  walk-walked  
 [Nouns](Nouns) and [Determinants](Determinants)  
