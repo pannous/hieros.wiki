@@ -11,8 +11,9 @@ Adjectives and adverbs are not fully developed, but rather used nominatively, ye
 -[𓅪](𓅪) ★GVAL cul klein gleich equal evil villain ghoul ≠ gavilán  
 -[𓅨](𓅨) ★GVER wr very great Gefahr? ≠ gorrión  
 
-short from Proto-Indo-European ǵʰer->court,short  [[Bad Linguistics]]
-great from Proto-Indo-European gʰer- (“to rub, grind, remove”) *gʰrewd-, 
+great from Proto-Indo-European gʰer- (“to rub, grind, remove”) *gʰrewd- 
+short from Proto-Indo-European ǵʰer (“short”) ^^  [[Bad Linguistics]]
+
 
 𓅪 gorrión gavilán 𓅫GVAL Sperling vs Sperber sparrow (hawk) Sperberbird;)  
 𓅪 Sperber sparrow spärlich Sperling  
