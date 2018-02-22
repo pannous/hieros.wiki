@@ -26,8 +26,8 @@ We have the suspicion that the value of determinants is usually assumed to be kn
 
 [𓄛](𓄛) Tier deer der (leather) :  
 *) 𓍋𓃀𓏲𓄛𓏪 L'Banther:  
-*) 𓍋𓃀𓏲𓃮 El Panther  
-*) 𓍋𓃀𓅱𓃰 El'Phanter  
+*) 𓍋𓃀𓏲𓃮 el Panther  
+*) 𓍋𓃀𓅱𓃰 El'phanter  
 
 we see how Determinants can also act to *complete* the previous letters.  
 
