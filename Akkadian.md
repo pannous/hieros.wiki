@@ -1,4 +1,4 @@
-different readings for the same sign 𓉔 House 𒋛Horn 𒂍 hEi(m) 	
+https://en.wiktionary.org/wiki/Category:Cuneiform_block
 
 A laymens alignment:  
 
@@ -39,3 +39,5 @@ EYGE|𓁹|𒅆 IGI| eye |𒅆 ší=SI=see! +++
 𒈦𒄘𒃼 Tigugar=Tigris  
 𓍿 𒌆 TÚG:TAKE  𒌨𒌆DOG~TÚG!
 
+
+different readings for the same sign 𓉔 House 𒋛 Si:Fill/Horn 𒂍 hEi(m) 	
