@@ -17,7 +17,7 @@ I|[𓇋](𓇋)  |𒄿 fia5|
 J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear  
 K|[𓎡](𓎡)|𒋡|kaf/cup| 'SILA' = litre ⇔ kilo  
 L|[𓏯](𓏯) |𒇲 LAL  𒇳 |little tüttel?  
-M|[𓅓](𓅓)|𒈹|𒄷 Muse 𒅎 IM
+M|[𓅓](𓅓)|𒈹|𒄷 [[Musen]]| 𒅎 IM
 N|[𓈖](𓈖)|𒈾nun/naur|navi/fish  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒raus  
 P|[𓊪](𓊪) |𒇥 PÚ bù PÙ |pool pond!|白 bái 𒉺bà pá beat, punch  
