@@ -10,7 +10,7 @@ c|[𓍿](𓍿)|𒄑 'CIS' GIŠ|toe tau tree carbon | 𐎣 Ka 𓂓
 D|[𓏏](𓏏)|𒆕DÙ|do  
 δ|[𓂧](𓂧)|𒋗 šú  |cheiro  
 E|[𓇋](𓇋)|𒂊  |say vs 𓆑  
-F|[𓆑](𓆑)[𓇋](𓇋)|𒄿 fei/ia=5|𒉺first,phr |foot=𒉺𒋫  
+F|[𓆑](𓆑)[𓇋](𓇋)|𒄿 fei/ia=5|𒉺first,phr |foot=𒉺𒋫   𒀜(f)ad'a=father
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬KUG+GI ⋍ GUŠKIN |pure gold  
 h|[𓉔](𓉔)|𒂍 hEi(m)|𒋛Horn! <> Corner 𒄷 Huhn  
 I|[𓇋](𓇋)  |𒄿 fia5|  
@@ -37,3 +37,5 @@ EYGE|𓁹|𒅆 IGI| eye |𒅆 ší=SI=see! +++
 
 
 𒈦𒄘𒃼 Tigugar=Tigris  
+𓍿 𒌆 TÚG:TAKE  𒌨𒌆DOG~TÚG!
+
