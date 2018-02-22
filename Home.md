@@ -93,7 +93,7 @@ T|[𓏏](𓏏)|Tell 𓏏𓏏tit
 U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Woun/Huhn=100  
 V|[𓆑](𓆑)|Viper Phython  
 W|[𓅳](𓅳)|uu  
-X|[𓎛](𓎛)|Hairlix  'Ḫ' cHr  
+X|[𓎛](𓎛)|Ḫairlix cHr  
 Y|[𓏭](𓏭)|𓇌ee  
 Z|[𓊃](𓊃)|Zusym  
 
