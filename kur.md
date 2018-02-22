@@ -4,12 +4,13 @@
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 𒆠 KIr  
 𒃼 Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigugar=Tigris
-𒄭 gú ka good 口 kou 𓂋  
-𒄭 quadrad quad good 𒇻 goat
+𒄭 gú ka good 口 kou 𓂋 knie! Ḫi (birku/DÙG,ṭābu 𒄭<>𒁾) 
+𒄭 quadrad quad good 𒇻 goat  
 𒇻 goat 𒈧 𓃶 an+kur anKett [𓋹](𓋹) 𒈦 goad(sporn)  
 𒀪 GUD Gwδ cows [cattle](cattle)  
 𒊮 cœur še ŠÀ [heart](heart) center
 𒊮 šag SHA circle 
+𒄮 SÙR kill?
 𒄯 same similar 1  
 𒄯 kursan:slave  
 𒊹 šar ŠÁRA schwarz [𒈪](𒈪)  
