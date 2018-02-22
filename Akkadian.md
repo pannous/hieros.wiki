@@ -31,7 +31,7 @@ W|[𓅳](𓅳) |𒑱|𒉼 *VAN |𒉼 PAN
 X|[𓎛](𓎛) |𐎃 𒋧 USHX  | kill  1000?|ausschalt-- /die--  
 Y|[𓏭](𓏭)  |𒐊 Y  
 Z|[𓊃](𓊃)|𒁴 |DIM: bind?  
-SH|[𓈙](𓈙) |𒀊 ab|abyssea  
+SH|[𓈙](𓈙) |𒀊 ab|abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time  
 
 
