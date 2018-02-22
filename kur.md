@@ -3,7 +3,7 @@
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 𒆠 KIr  
-𒃼 Gar 'knob ƒ' 𒈦𒄘𒃼 Tigugar=Tigris
+𒃼 Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigugar=Tigris
 𒄭 gú ka good 口 kou 𓂋  
 𒄭 quadrad quad good 𒇻 goat 𒈧 𓃶 an+kur anKett [𓋹](𓋹) 𒈦 goad(sporn)  
 𒀪 GUD Gwδ cows [cattle](cattle)  
