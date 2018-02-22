@@ -54,8 +54,11 @@ GU||𒅥|GU~Kau! 𒅗|eat graze 𒃻aklu?
 awātu|| 𒅗 *mWoTo|mouth/word!!|++
 lišānu||𒅴|glossa:tongue++| 𐎍𐎌𐎐 [lšn](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/li%C5%A1%C4%81n-) <> lesen … !! SEM/EU
 KA2||𒆍 |gate 𓉻|𒆍 bābu(lon)!
-KIr||𒆠||[[kur]] / qaqqaru
+KIr||𒆠|[[KUR]]as| qaqqaru
 erṣetu||𒆠|EARTH| SEM:[arṣ́](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%CA%BEar%E1%B9%A3%CC%81-)
+
+
+
 𒈦𒄘𒃼 Tigugar=Tigris  
 𓍿 𒌆 TÚG:TAKE  𒌨𒌆DOG~TÚG!
 
