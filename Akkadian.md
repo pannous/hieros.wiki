@@ -2,7 +2,7 @@ different readings for the same sign 𓉔 House 𒋛Horn 𒂍 hEi(m)
 
 A laymens alignment:  
 
-ä|[𓄿](𓄿) |A 𒀀 | PIE | note  
+ä|[𓄿](𓄿) |A 𒀀 eau| PIE | note  
 |-----|----|----|---|-----|  
 A|[𓂝](𓂝)|𒀀 A 𒀉 á arm| h₂erm| ⇔𓂧 dhermo  
 b|[𓃀](𓃀)|𒁇𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał  
@@ -33,6 +33,7 @@ Y|[𓏭](𓏭)  |𒐊 Y
 Z|[𓊃](𓊃)|𒁴 |DIM: bind?  
 SH|[𓈙](𓈙) |𒀊 ab|abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)
+EYGE|𓁹|𒅆 IGI| eye |𒅆 ší=SI=see! +++
 
 
 𒈦𒄘𒃼 Tigugar=Tigris  
