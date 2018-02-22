@@ -52,6 +52,7 @@ pû/KA|| 𒅗|𐎔𓊪 mouth!| פֶּה‎ (pe) fam(outh)!
 UŠ(pû/KA)||𒅜|'spit/spell|Spucke+++
 GU|𒅥||GU~Kau! 𒅗|eat graze 𒃻aklu?
 MWUT|| 𒅗 awātu|mouth/word!!|++
+lišānu||𒅴|glossa:tongue++| 𐎍𐎌𐎐 [lšn](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/li%C5%A1%C4%81n-) <> lesen … !! SEM/EU
 
 𒈦𒄘𒃼 Tigugar=Tigris  
 𓍿 𒌆 TÚG:TAKE  𒌨𒌆DOG~TÚG!
