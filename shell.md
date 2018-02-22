@@ -1,5 +1,7 @@
 shell shelter shield https://en.wiktionary.org/wiki/shoulder#English [[Good Linguistics]]
 
+scallop <> 𓄋?
+
 sea-shell  𓇋 𓈖 𓂋 𓊌 𓈖 𓂋 𓏤 𓈗 
 1) petra-naur² (stone (of) water) !  𓇋 as pter (feather)
 2) watener-stoner (wet/water-stone, leading to 'wrong' load word petra in semitic languages!)
