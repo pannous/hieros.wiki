@@ -30,7 +30,8 @@ Which itself connects with the semitic mega cluster **C-V-R** (meaning cover ...
 
 combined:  
 [𓈖](𓈖)[𓏏](𓏏)  ante(Latin) an-to towards …  
-𓎛𓈖𓂝    𓎛𓂝𓈖  **ḫon**, con, com, comme (with + and)  
+𓎛𓈖𓂝 ḫand : and with
+𓎛𓂝𓈖  **ḫon**, con, com, comme (with + and)  
 [𓄂](𓄂)𓏏 **cḫat**  head  
 [𓄂](𓄂)𓏏 pḫanthr ⋍ front  
 [𓄖](𓄖) **back** heck hock  
