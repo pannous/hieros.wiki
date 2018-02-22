@@ -12,6 +12,7 @@ Latin silex (“pebble, flint”), siliqua (“pod”), Old Church Slavonic ск
 
 
 *MarSchel/MurSchel -> MuSchel anyone?
+MuSchel <- µshell / shell.ma <- shell
 another thread reads that 
 Deus, Theus and Zeus are not related
 
