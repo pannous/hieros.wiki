@@ -1,10 +1,4 @@
-Sometimes wiktionary fails miserably, 
-connecting
-https://en.wiktionary.org/wiki/MuSchel (shell) with “little mouse” instead of
-https://en.wiktionary.org/wiki/shell#English and shelter
-
-another thread reads that 
-Deus, Theus and Zeus are not related
+shell shelter shield https://en.wiktionary.org/wiki/shoulder#English [[Good Linguistics]]
 
 sea-shell  𓇋 𓈖 𓂋 𓊌 𓈖 𓂋 𓏤 𓈗 
 1) petra-naur² (stone (of) water) !  𓇋 as pter (feather)
@@ -15,4 +9,9 @@ pet𓈖ra = stone!  𓇋 𓈖 𓂋 𓊌
 very old or corrupted arabian loanword
 petra <> vednar:) => even more corrupted: ⲱⲛⲓ
 ϩⲓⲱⲛⲓ 	 throw stone, [[stone]]
+
+Sometimes wiktionary fails miserably too, 
+connecting
+https://en.wiktionary.org/wiki/MuSchel (shell) with “little mouse” instead of
+https://en.wiktionary.org/wiki/shell#English and shelter
 
