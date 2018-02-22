@@ -1,2 +1,6 @@
-𓃀𓍢 being- noun prefix
-𓄤 nFair -> 𓃀𓍢[[𓄤]] beingfair / beautiful
+abstract [[𓃀𓍢]]𓇩 [[bu]]ch to turn adjectives into verbs [[nouns]]
+
+𓃀𓍢 **being-**  
+
+1. 𓄤 [nefer](nefer) schön=fair  
+2. [[𓃀𓍢]]𓄤 bein'fair = beauty
