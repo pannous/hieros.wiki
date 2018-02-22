@@ -38,6 +38,8 @@ EAU||𒀀eau|𒀀 mwater/aqua |𒀀~heir
 AB||𒀖|cow|al'pha bull?|
 Mar/BURU||𒀫|calf|Marduk Bal! <>𓃀𒁇
 AK/AQ||𒀝|act|do
+BI||𒁉|beer|𒉺 + 𒄞 Cow : GU = *Bull  ~ BI  𒄞 alpu!!
+GU(d)||𒄞|cow/cattle|𒄞 alpu <> 𒁉
 
 
 𒈦𒄘𒃼 Tigugar=Tigris  
