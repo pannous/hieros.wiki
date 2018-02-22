@@ -30,7 +30,7 @@ from σκέλλω (skéllō, “dry, dry up, make dry, parch”),
 from Proto-Indo-European *(s)kelh₁- (“to parch, wither”); 
 compare Greek **σκληρός** "hard". !!!
 
-*MarSchel/MurSchel -> MuSchel anyone?
+*MarSchel/MurSchel -> MuSchel anyone? <> morsch : reiben Marsch <> Mare mahlen (steine) ! [[coral]]
 MuSchel <- µshell / shell.ma <- shell
 MuCels myKe'ⲥ ⲙⲓⲁⲕⲏⲥ ??
 ϫⲉⲗⲕⲏⲥ ↔ ϫⲉⲗⲕⲉⲥ 	 bugs
