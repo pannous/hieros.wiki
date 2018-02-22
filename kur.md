@@ -21,6 +21,7 @@
 𒆸 GUR4 (KUR4) groß great 𓋴𓂋[𓃱](𓃱)  𓈎𓄿𓅱𓀠   gir8 (kir3)  
 𒌒 (q)up  
 𒋛 horn (sé=ZI,sú=ZU šu) corner keras *keron! 𒋛 𒋝 
+𒌷 Uru = 𓊖 ~ 𓉗 Urban 𓊋
 
 车 chē  
 𖥕 SHEUX (BAMUM)  
