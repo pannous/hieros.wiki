@@ -50,7 +50,7 @@ IS||𒅖 SAḤAR|summer|
 pû/KA|| 𒅗|𐎔𓊪 mouth!| פֶּה‎ (pe) fam(outh)! 
 (pû)UŠ11||𒅜|poison|++
 UŠ(pû/KA)||𒅜|'spit/spell|Spucke+++
-𒅥|| 𒅗|
+GU|𒅥||GU~Kau! 𒅗|eat graze 𒃻aklu?
 MWUT|| 𒅗 awātu|mouth/word!!|++
 
 𒈦𒄘𒃼 Tigugar=Tigris  
