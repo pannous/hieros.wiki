@@ -1,6 +1,6 @@
 the [[grammar]] is very simple:
 
-Nouns are often written the same way as [[verbs]] and [[adjectives]], 
+Nouns are often written the same way as [[verbs]] and [[adjectives]],  
 with the same [[Terminus]] symbols and [[Determinants]]
 
 There is very little conjugation and declination, only [[dual]] and [[plural]] for nouns.
