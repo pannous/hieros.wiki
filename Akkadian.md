@@ -4,7 +4,7 @@ A laymens alignment:
 
 ä|[𓄿](𓄿) |A 𒀀 eau| PIE | note  
 |-----|----|----|---|-----|  
-A|[𓂝](𓂝)|𒀀 A 𒀉 á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo  𒀀eau:mwater/aqua 𒀀~heir
+A|[𓂝](𓂝)|𒀉 á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo  
 b|[𓃀](𓃀)|𒁇𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał  𒀊abu=vater
 c|[𓍿](𓍿)|𒄑 'CIS' GIŠ|toe tau tree carbon | 𐎣 Ka 𓂓  
 D|[𓏏](𓏏)|𒆕DÙ|do  
@@ -34,6 +34,10 @@ Z|[𓊃](𓊃)|𒁴 |DIM: bind?
 SH|[𓈙](𓈙) |𒀊 ab|abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)
 EYGE|𓁹|𒅆 IGI| eye |𒅆 ší=SI=see! +++
+EAU||𒀀eau|𒀀 mwater/aqua |𒀀~heir
+AB||𒀖|cow|al'pha bull?|
+Mar/BURU||𒀫|calf|Marduk Bal! <>𓃀𒁇
+AK/AQ||𒀝|act|do
 
 
 𒈦𒄘𒃼 Tigugar=Tigris  
