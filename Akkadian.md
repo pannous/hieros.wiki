@@ -44,8 +44,8 @@ IB…EP||𒅁|corner?|𓉐?
 IG||𒅅 Arc/daltur|door! 𓉻𓉿
 U||𒅇|Und/Oder| 𒁳~𓂝:grasp
 BAG…PAK||𒄷|bird|Vogel! 
-IN||𒅔|nine! 9| bin Poseidon 𓊪𓋴𓆓 9
-IR||𒅕|earth! ask|terra 3 [[𓇾]]
+IN||𒅔|*nine! 9| bin Poseidon 𓊪𓋴𓆓 9
+IR||𒅕|*earth! ask|𓄭 𓂋 𓇋 𓇋 terra 3 [[𓇾]]
 IS||𒅖 SAḤAR|summer|
 pû/KA|| 𒅗|𐎔𓊪 mouth!| פֶּה‎ (pe) fam(outh)! 
 (pû)UŠ11||𒅜|poison|++
