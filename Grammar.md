@@ -16,6 +16,7 @@ Feminine suffix [𓏏](𓏏)  -t ⋍ **-tha** ⋍ -ss   prince => princessa
 [[Imperative]] / Subjunctive  𓅖𓈙𓂻 𓋴 marche-she! She (should/may/...) go!
 Conjunction 1 implicit 𓅓𓅱𓏏𓅐 𓇋𓏏𓆑𓀀  Muta (,) (F)atav :  Mother and Father    
 Conjunction 2 explicit 𓅓𓅱𓏏𓅐 𓎛𓈖𓂝 𓇋𓏏𓆑𓀀 … Muta ḫand Fatav   Mother and/with Father …
+Gerund prefix 𓅓 **im** Tanze —> danc**ing**
 [Dual](Dual) **-di** -du  
 [Numbers](Numbers) !  
 [Particles](Particles)  
