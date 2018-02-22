@@ -6,7 +6,8 @@
 𒄭 gú ka good 口 kou 𓂋  
 𒄭 quadrad quad good 𒇻 goat 𒈧 𓃶 an+kur anKett [𓋹](𓋹) 𒈦 goad(sporn)  
 𒀪 GUD Gwδ cows [cattle](cattle)  
-𒊮 cœur še ŠÀ [heart](heart)  
+𒊮 cœur še ŠÀ [heart](heart) center
+𒊮 šag SHA circle 
 𒄯 same similar 1  
 𒄯 kursan:slave  
 𒊹 šar ŠÁRA schwarz [𒈪](𒈪)  
