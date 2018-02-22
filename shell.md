@@ -25,7 +25,10 @@ konhylos = con-shell  <> ko-ku-ro 𐀒 𐀓 𐀫 cocoon?
     to cut
     to split, to separate
    
-From Ancient Greek σκελετός (skeletós, “dried up, withered, dried body, parched, mummy”), from σκέλλω (skéllō, “dry, dry up, make dry, parch”), from Proto-Indo-European *(s)kelh₁- (“to parch, wither”); compare Greek σκληρός "hard". !!!
+From Ancient Greek σκελετός (skeletós, “dried up, withered, dried body, parched, mummy”), 
+from σκέλλω (skéllō, “dry, dry up, make dry, parch”), 
+from Proto-Indo-European *(s)kelh₁- (“to parch, wither”); 
+compare Greek **σκληρός** "hard". !!!
 
 *MarSchel/MurSchel -> MuSchel anyone?
 MuSchel <- µshell / shell.ma <- shell
