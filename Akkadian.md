@@ -43,7 +43,8 @@ GU(d)||𒄞|cow/cattle|𒄞 alpu <> 𒁉
 IB…EP||𒅁|corner?|𓉐? 
 IG||𒅅 Arc/daltur|door! 𓉻𓉿
 U||𒅇|Und/Oder| 𒁳~𓂝:grasp
-
+BAG…PAK||𒄷|bird|Vogel! 
+IN||𒅔|nine! 9| bin Poseidon 𓊪𓋴𓆓 9
 
 𒈦𒄘𒃼 Tigugar=Tigris  
 𓍿 𒌆 TÚG:TAKE  𒌨𒌆DOG~TÚG!
