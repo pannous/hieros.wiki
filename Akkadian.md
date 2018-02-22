@@ -30,7 +30,7 @@ V|[𓆑](𓆑) | 𒌋
 W|[𓅳](𓅳) |𒑱|𒉼 *VAN |𒉼 PAN  
 X|[𓎛](𓎛) |𐎃 𒋧 USHX  | kill  1000?|ausschalt-- /die--  
 Y|[𓏭](𓏭)  |𒐊 Y  
-Z|[𓊃](𓊃)|𒁴 |DIM: bind?  
+Z|[𓊃](𓊃)|𒁴 |DIM~sym : bind
 SH|[𓈙](𓈙) |𒀊 ab|abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)
 EYGE|𓁹|𒅆 IGI| eye |𒅆 ší=SI=see! +++
