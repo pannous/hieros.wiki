@@ -1,6 +1,6 @@
 shell shelter shield https://en.wiktionary.org/wiki/shoulder#English [[Good Linguistics]]
 
-scallop <> 𓄋?
+scallop <> 𓄋 1. open 2. devide vs *(s)kelH
 
 sea-shell  𓇋 𓈖 𓂋 𓊌 𓈖 𓂋 𓏤 𓈗 
 1) petra-naur² (stone (of) water) !  𓇋 as pter (feather)
@@ -21,10 +21,11 @@ https://en.wiktionary.org/wiki/shell#English and shelter
 Latin silex (“pebble, flint”), siliqua (“pod”), Old Church Slavonic сколика (skolika, “shell”). 
 
 konhylos = con-shell  <> ko-ku-ro 𐀒 𐀓 𐀫 cocoon?
-*(s)kelH-[1][2] <> Schälen Schale 1 + 2 <> skull <> scalp <> scallop
+*(s)kelH-[1][2] <> Schälen Schale 1 + 2 <> skull <> scalp <> scallop <> skeleton
     to cut
     to split, to separate
-
+   
+From Ancient Greek σκελετός (skeletós, “dried up, withered, dried body, parched, mummy”), from σκέλλω (skéllō, “dry, dry up, make dry, parch”), from Proto-Indo-European *(s)kelh₁- (“to parch, wither”); compare Greek σκληρός "hard". !!!
 
 *MarSchel/MurSchel -> MuSchel anyone?
 MuSchel <- µshell / shell.ma <- shell
