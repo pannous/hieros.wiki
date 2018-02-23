@@ -89,7 +89,11 @@ asu||𒊍||os,ursus: bear| <> ug, uq, uk
 dabû(r)||𒊍||der Bär: bear| 
 pi/we|𓄔	|𒉿wear| we=wir|
 uznu|𓄔|uðn @sem|𒉿wissen| wisdom ⲤⲰⲦⲈⲘ ++ 
-
+pan||𒉼 wan|𒄑𒉼 wood => !
+!!||𒄑𒉼=weapon|wood+pan
+!||𒄑𒉼|cow=BOW (𒄑c+𒉼wan/pan) gešpana  +++
+TI||𒋾| 𓄜𓉻𓌇𓌕 |tier/tür/tyr/tuer?  𒄑𒉼qaštu𓄝  <<
+balāṭu||𒋾 | [[𓋹]] 𒈧 𓏶 𒈦 体 <<
 
 
 
