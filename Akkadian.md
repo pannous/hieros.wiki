@@ -5,7 +5,7 @@ A laymens alignment:
 ä|[𓄿](𓄿) |A 𒀀 eau| PIE | note  
 |-----|----|----|---|-----|  
 A|[𓂝](𓂝)|𒀉 á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo  
-b|[𓃀](𓃀)|𒁇𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał  𒀊abu=vater
+b|[𓃀](𓃀)|𒁇𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał  𒀊abu=vater 𒈨!
 c|[𓍿](𓍿)|𒄑 'CIS' GIŠ|toe tau tree carbon | 𐎣 Ka 𓂓  𒆪 ku qú tu 
 D|[𓏏](𓏏)|𒆕DÙ|do  
 δ|[𓂧](𓂧)|𒋗 šú  |cheiro  
@@ -58,12 +58,34 @@ KIr|[[𓊖]]|𒆠|[[KUR]]as| qaqqaru
 erṣetu|𓊖|𒆠|EARTH| SEM:[arṣ́](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%CA%BEar%E1%B9%A3%CC%81-)
 KU|𓍿|𒆪|ku, qú, tuš| !!?<< trust
 zēru|[[𓂋]]|𒆰 NUMUN|0 seed [[𓍁]]𓂋 corn|𓉻𓂝𓄿𓂝𓂺 zaäro 0 <> saat 𒆳!? 𒐼  𓏠?
-LA|𓂜𓈖L¬|𒆷 𒉡 | NULLA 𓂜𓈖| 𒌑𒌌 UL ~ UN¬
-LAM||𒇴|rise|𓍟𓌘 ??
+LA|𓂜𓈖L¬|𒉡NU 𒆷LA!  | NULLA 𓂜𓈖| 𒌑𒌌 UL ~ UN¬
+LAM||𒇴|rise|𓍟𓌘 ?? <> 𒈝
+LUM||𒈝| ELAM full-volume MAR/Male?   <> 𓈗 <> lemon (harbor) 
 limmu2||𒇹~𒍝~𒐼|4 𒐼 SAR GAR QVAR(ter on top) ++ vs arba ?
 LI||𒇷|bath / branch| ???
-uPQu||𒆸BIG/[[GUR]]! block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Gebail 𒆸
-UDU||𒇻 urdu!?|𒈦
+uPQu||𒆸BIG/[[GUR]]!| block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Gebail 𒆸
+UDU||𒇻 urdu!?|𒈦Mas+𒆸bock=sheep => 𒁳 DAB / Lu!?
+šàr|𓀭|𒈗|sir
+ma|𓂣|𒈠 |ham~hand : and| 𒈦Mas~[[Mus]]-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma
+MAḪ|𓌳𓅱𓃬|𒈤|𒌨𒈤 Puma
+ME|𓃹𓏶|𒈨|AM/BE𓃀 +++
+mūšu|𓅓𓐍|𒈪|*maš- mid-night 
+šinā|𓌢|𒈫 ꜩwin|2 [[MIN]]| twin zwein kin ++   𐤔𐤍𐤌‎ 𐎘𐎐 תְּרֵין‎
+šemu||𒈬 time|year šumu🌣 *šim- (“name”)  samk:live [[𓋹]]
+šattu||𒈬 chatulle|name|<> at saat time
+Nam||𒉆|order/testament|name?|vs rta writa++
+MUSH3||𒈹|[[𓏶]][[𓋹]][[𓅓]]
+NA|𓈖𓏤|𒈾|nau,nun,nar |narmer
+Naga||𒉀|Nager𓇠𓇡𓂋|NorGer𓌽<>cereal goddess! ;) gÉREŠ 𓋹snack
+NE||𒉈| ne: nar,ni,kúm 𓎡 | 
+pil||𒉈|pir:fire! pho?
+NI||𒉌|nous:uns/our
+ƒE||𒉎|fear/bird:puluhtu
+ni2||𒉎|self (Akk. ramānu)| ???
+nim||𒉏|fly/high/early|??
+NÍNDA||𒉒|kinda|*GEN 𒉓 ŠAM ∑ šan
+
+
 
 
 𒈦𒄘𒃼 Tigugar=Tigris  
