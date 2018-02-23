@@ -47,6 +47,7 @@ BAG…PAK||𒄷|bird|Vogel!
 IN||𒅔|*nine! 9| bin Poseidon 𓊪𓋴𓆓 9
 IR||𒅕|*earth! ask|𓄭 𓂋 𓇋 𓇋 terra 3 [[𓇾]]
 IS||𒅖 SAḤAR|summer|
+DUG/TUG||𒅗|talk++ | <> 𒂊
 pû/KA|| 𒅗|𐎔𓊪 mouth!| פֶּה‎ (pe) fam(outh)! 
 (pû)UŠ11||𒅜|poison|++
 UŠ(pû/KA)||𒅜|'spit/spell|Spucke+++
@@ -121,6 +122,17 @@ DA|𓏏𓇿|𒁕 line: ṭa 𓇿𓇾𓏛𓏥  | e.g. in (v)ad-da = father, dad +
 DAM/DOM||𒁮 dame/dom|spouse| 2.mutu  aššatu 𐎎𐎚
 DARA4||𒁱 dashRed! |red++/wild+/sheep-?|
 DAB|| 𒁳 step/tip-toe| <>dar:grasp??
+DU||𒁺|go :(| podu?  alāku:a'leg +-+
+TAB||𒁾|tablet |ţuppu <> topic
+EK/IG||𒂊|barley|?
+Edin||𒂔|Eden:steppe
+En(si)||𒂗|ensi:man/sir? -- hin.sit?
+ERIM||𒂟|yoke| Riemen++ (strap)
+ÉRIN||𒂟|troops| ṣābu  ??
+nūr ZÁLAG||𒂟|light|nūr@sem ?? 1/noir --  ÉRIN~rays?
+
+
+
 
 𒈦𒄘𒃼 Tigugar=Tigris  
 𓍿 𒌆 TÚG:TAKE  𒌨𒌆DOG~TÚG!
