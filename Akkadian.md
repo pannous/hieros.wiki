@@ -6,7 +6,7 @@ A laymens alignment:
 |-----|----|----|---|-----|  
 A|[𓂝](𓂝)|𒀉 á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo  
 b|[𓃀](𓃀)|𒁇𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał  𒀊abu=vater
-c|[𓍿](𓍿)|𒄑 'CIS' GIŠ|toe tau tree carbon | 𐎣 Ka 𓂓  
+c|[𓍿](𓍿)|𒄑 'CIS' GIŠ|toe tau tree carbon | 𐎣 Ka 𓂓  𒆪 ku qú tu 
 D|[𓏏](𓏏)|𒆕DÙ|do  
 δ|[𓂧](𓂧)|𒋗 šú  |cheiro  
 E|[𓇋](𓇋)|𒂊  |say vs 𓆑  
@@ -15,7 +15,7 @@ G|[𓎼](𓎼)[𓐍](𓐍)|𒆬KUG+GI ⋍ GUŠKIN |pure gold
 h|[𓉔](𓉔)|𒂍 hEi(m)|𒋛Horn! <> Corner 𒄷 Huhn  
 I|[𓇋](𓇋)  |𒄿 fia5|  
 J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear  
-K|[𓎡](𓎡)|𒋡|kaf/cup| 'SILA' = litre ⇔ kilo  
+K|[𓎡](𓎡)|𒋡|kaf/cup|𓍿)|𐎣 Ka 𓂓 𒄑 CIS 𒋡 SILA 1l ⇔ kilo  
 L|[𓏯](𓏯) |𒇲 LAL  𒇳 |little tüttel?  
 M|[𓅓](𓅓)|𒈹|𒄷 [[Musen]]| 𒅎 IM
 N|[𓈖](𓈖)|𒈾nun/naur|navi/fish  
@@ -56,7 +56,9 @@ lišānu||𒅴|glossa:tongue++| 𐎍𐎌𐎐 [lšn](https://en.wiktionary.org/wi
 KA2||𒆍 |gate 𓉻|𒆍 bābu(lon)!
 KIr||𒆠|[[KUR]]as| qaqqaru
 erṣetu||𒆠|EARTH| SEM:[arṣ́](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%CA%BEar%E1%B9%A3%CC%81-)
-
+KU|𓍿|𒆪|ku, qú, tuš| !!?<< trust
+zēru|𓂋|𒆰 NUMUN|0 seed corn| <> saat 𒆳!? 𒐼  𓏠?
+LA|L¬|𒆷 𒉡 | NULLA 𓂜𓈖| 𒌑𒌌 UL ~ UN¬
 
 
 𒈦𒄘𒃼 Tigugar=Tigris  
