@@ -52,13 +52,18 @@ pû/KA|| 𒅗|𐎔𓊪 mouth!| פֶּה‎ (pe) fam(outh)!
 UŠ(pû/KA)||𒅜|'spit/spell|Spucke+++
 GU||𒅥|GU~Kau! 𒅗|eat graze 𒃻aklu?
 awātu|| 𒅗 *mWoTo|mouth/word!!|++
-lišānu||𒅴|glossa:tongue++| 𐎍𐎌𐎐 [lšn](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/li%C5%A1%C4%81n-) <> lesen … !! SEM/EU
+lišānu|[[𓄓]]|𒅴|glossa:tongue++| 𐎍𐎌𐎐 [lšn](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/li%C5%A1%C4%81n-) <> lesen … !! SEM/EU
 KA2||𒆍 |gate 𓉻|𒆍 bābu(lon)!
-KIr||𒆠|[[KUR]]as| qaqqaru
-erṣetu||𒆠|EARTH| SEM:[arṣ́](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%CA%BEar%E1%B9%A3%CC%81-)
+KIr|[[𓊖]]|𒆠|[[KUR]]as| qaqqaru
+erṣetu|𓊖|𒆠|EARTH| SEM:[arṣ́](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%CA%BEar%E1%B9%A3%CC%81-)
 KU|𓍿|𒆪|ku, qú, tuš| !!?<< trust
-zēru|𓂋|𒆰 NUMUN|0 seed corn| <> saat 𒆳!? 𒐼  𓏠?
-LA|L¬|𒆷 𒉡 | NULLA 𓂜𓈖| 𒌑𒌌 UL ~ UN¬
+zēru|[[𓂋]]|𒆰 NUMUN|0 seed [[𓍁]]𓂋 corn|𓉻𓂝𓄿𓂝𓂺 zaäro 0 <> saat 𒆳!? 𒐼  𓏠?
+LA|𓂜𓈖L¬|𒆷 𒉡 | NULLA 𓂜𓈖| 𒌑𒌌 UL ~ UN¬
+LAM||𒇴|rise|𓍟𓌘 ??
+limmu2||𒇹~𒍝~𒐼|4 𒐼 SAR GAR QVAR(ter on top) ++ vs arba ?
+LI||𒇷|bath / branch| ???
+uPQu||𒆸BIG/[[GUR]]! block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Gebail 𒆸
+UDU||𒇻 urdu!?|𒈦
 
 
 𒈦𒄘𒃼 Tigugar=Tigris  
