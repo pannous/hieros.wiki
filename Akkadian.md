@@ -7,7 +7,7 @@ A laymens alignment:
 A|[𓂝](𓂝)|𒀉 á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo  
 b|[𓃀](𓃀)|𒁇𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał  𒀊abu=vater 𒈨!
 c|[𓍿](𓍿)|𒄑 'CIS' GIŠ|toe tau tree carbon | 𐎣 Ka 𓂓  𒆪 ku qú tu 
-D|[𓏏](𓏏)|𒆕DÙ|do  
+D|[𓏏](𓏏)|𒀸del 𒆕DÙ do|𒀸àš| 𓈖ina 𓂋rù/rum 
 δ|[𓂧](𓂧)|𒋗 šú  |cheiro  
 E|[𓇋](𓇋)|𒂊  |say vs 𓆑  
 F|[𓆑](𓆑)[𓇋](𓇋)|𒄿 fei/ia=5|𒉺first,phr |foot=𒉺𒋫   𒀜(f)ad'a=father
@@ -18,7 +18,7 @@ J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear
 K|[𓎡](𓎡)|𒋡|kaf/cup|𓍿)|𐎣 Ka 𓂓 𒄑 CIS 𒋡 SILA 1l ⇔ kilo  
 L|[𓏯](𓏯) |𒇲 LAL  𒇳 |little tüttel?  
 M|[𓅓](𓅓)|𒈹|𒄷 [[Musen]]| 𒅎 IM
-N|[𓈖](𓈖)|𒈾nun/naur|navi/fish  
+N|[𓈖](𓈖)|𒈾nun/naur|navi/fish| 𒀸ina/as/del/rum 
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒raus  
 P|[𓊪](𓊪) |𒇥 PÚ bù PÙ |pool pond! 𒆸uPQU/GAB!|白 bái 𒉺bà pá beat, punch  
 Q|[𓏘](𓏘)| 𒌒 (q)up| qvart| corner cover  qpvl 𒇥 quell/pool  
@@ -77,7 +77,10 @@ Nam||𒉆|order/testament|name?|vs rta writa++
 MUSH3||𒈹|[[𓏶]][[𓋹]][[𓅓]]
 NA|𓈖𓏤|𒈾|nau,nun,nar |narmer
 Naga||𒉀|Nager𓇠𓇡𓂋|NorGer𓌽<>cereal goddess! ;) gÉREŠ 𓋹snack
+Naga||𒀱|𓃶 𓋹 aNaKa|God 𒀭Goat Sanger𓇡 +++ 
+DALḪAMUN||𒀱|𓋹 Talisman Amun 𒀭El Hammon 𓃶 ram? 
 NE||𒉈| ne: nar,ni,kúm 𓎡 | 
+ENGAR||𒀳 Neger garden--| APIN 𓃒 ḥaraθ rise care? -?
 pil||𒉈|pir:fire! pho?
 NI||𒉌|nous:uns/our
 ƒE||𒉎|fear/bird:puluhtu
@@ -94,9 +97,20 @@ pan||𒉼 wan|𒄑𒉼 wood => !
 !||𒄑𒉼|cow=BOW (𒄑c+𒉼wan/pan) gešpana  +++
 TI||𒋾| 𓄜𓉻𓌇𓌕 |tier/tür/tyr/tuer?  𒄑𒉼qaštu𓄝  <<
 balāṭu||𒋾 | [[𓋹]] 𒈧 𓏶 𒈦 体 <<
-
-
-
+PAP||𒉽|father++ first |_brother! male->𒋰 𒀊abu=vater
+b|𓃀||𒁇𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał 
+DÙ/ANŠE||𒀲 donkey|ḥimār马 𐎈𐎎𐎗 (ḥmr) Kramer!  a~sian
+(w)ardu||𒀴 ARAD|𒀵kardan qed
+AN||𒀭 Ahn|DINGIR Dinger| starn
+ìl||𒀭 Hel All|Herr<>Stern --
+MUL||𒀯multi ***| kakkabu kabkab ??
+AŠ|1𓏏|𒀸|𒀭𒀸 aššur| 𒆠𒀸Assyria māt 𓇿𓋴
+ina|𓈖|𒀸|in!
+!||𒀸 son!!|cin con syn sym: ...!
+!||𒀸 AŠ-ŠUM|comme! because|
+del|𓏏|𒀸|𓏏 DILI|qed
+rù/rum|𓂋|𒀸|𒆠𒀸 māt!  rumouth?
+?||𒀸|mBU-Šàr.rù.ma @Hitti
 
 𒈦𒄘𒃼 Tigugar=Tigris  
 𓍿 𒌆 TÚG:TAKE  𒌨𒌆DOG~TÚG!
