@@ -7,7 +7,7 @@ A laymens alignment:
 A|[𓂝](𓂝)|𒀉 á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo  
 b|[𓃀](𓃀)|𒁇𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał  𒀊abu=vater 𒈨!
 c|[𓍿](𓍿)|𒄑 'CIS' GIŠ|toe tau tree carbon | 𐎣 Ka 𓂓  𒆪 ku qú tu 
-D|[𓏏](𓏏)|𒀸del 𒆕DÙ do|𒀸àš| 𓈖ina 𓂋rù/rum 
+D|[𓏏](𓏏)|𐎚 𒀸del 𒆕DÙ do|𒀸àš| 𓈖ina 𓂋rù/rum 
 δ|[𓂧](𓂧)|𒋗 šú  |cheiro  
 E|[𓇋](𓇋)|𒂊  |say vs 𓆑  
 F|[𓆑](𓆑)[𓇋](𓇋)|𒄿 fei/ia=5|𒉺first,phr |foot=𒉺𒋫   𒀜(f)ad'a=father
@@ -24,7 +24,7 @@ P|[𓊪](𓊪) |𒇥 PÚ bù PÙ |pool pond! 𒆸uPQU/GAB!|白 bái 𒉺bà pá 
 Q|[𓏘](𓏘)| 𒌒 (q)up| qvart| corner cover  qpvl 𒇥 quell/pool  
 R|[𓂋](𓂋)|𒊑|reich:give à : Ort  |  𓂋~𒊑 !
 S|[𓋴](𓋴)|𒋗 šú 手 shǒu| 𒂊 say 'E' | 𒀾 ES curse --  
-T|[𓏏](𓏏) |𒁹 tish|dash| 𒋙 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as
+T|[𓏏](𓏏) |𒁹 tish|dash|𐎚 𒋙 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as
 U|[𓅱](𓅱)[𓍢](𓍢)|𒌋 |und vs 𓂝 |𒄷 Huhn  
 V|[𓆑](𓆑) | 𒌋  
 W|[𓅳](𓅳) |𒑱|𒉼 *VAN |𒉼 PAN  
@@ -104,13 +104,22 @@ DÙ/ANŠE||𒀲 donkey|ḥimār马 𐎈𐎎𐎗 (ḥmr) Kramer!  a~sian
 AN||𒀭 Ahn|DINGIR Dinger| starn
 ìl||𒀭 Hel All|Herr<>Stern --
 MUL||𒀯multi ***| kakkabu kabkab ??
-AŠ|1𓏏|𒀸|𒀭𒀸 aššur| 𒆠𒀸Assyria māt 𓇿𓋴
+del|𓏏|𒀸|𓏏 DILI|qed
+rù/rum|𓂋|𒀸|𒆠𒀸 māt!  rumouth?
+AŠ|1𓏏|𒀸|𒀭𒀸 aššur| 𒆠𒀸Assyria māt 𓇿 𐎚T 𓋴
 ina|𓈖|𒀸|in!
 !||𒀸 son!!|cin con syn sym: ...!
 !||𒀸 AŠ-ŠUM|comme! because|
-del|𓏏|𒀸|𓏏 DILI|qed
-rù/rum|𓂋|𒀸|𒆠𒀸 māt!  rumouth?
 ?||𒀸|mBU-Šàr.rù.ma @Hitti
+GE23||𒀹 Ger? 𒀺 GE22|#area 𒁹 dash turned: DIŠ tenû 
+GIŠ2||𒁹|60 sixty|,GIDA,  GEŠ2
+ištēn||𒁹 1st|ersten ++| 𒀸AŠ 1𓏏
+DIŠ||𒁹 dash
+pu||𒁍 pull|sír zieher| ++ full<>long?
+DA|𓏏𓇿|𒁕 line: ṭa 𓇿𓇾𓏛𓏥  | e.g. in (v)ad-da = father, dad ++
+DAM/DOM||𒁮 dame/dom|spouse| 2.mutu  aššatu 𐎎𐎚
+DARA4||𒁱 dashRed! |red++/wild+/sheep-?|
+
 
 𒈦𒄘𒃼 Tigugar=Tigris  
 𓍿 𒌆 TÚG:TAKE  𒌨𒌆DOG~TÚG!
