@@ -4,7 +4,7 @@
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 𒆠 KIr  
 𒃼 Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigugar=Tigris
-𒆸 uPQu block <> pack box *PAQ BlQ PQ/QP BG/GB 𒆸 GaB  <<
+𒆸 Berg / Gebail! 𒆸 GaB 𒆸 uPQu block *PAQ 𒇇 bock (ewe) book?
 𒄭 gú ka good 口 kou 𓂋 knie! Ḫi (birku/DÙG,ṭābu 𒄭<>𒁾) 
 𒄭 quadrad quad good 𒇻 goat  
 𒇻 goat 𒈧 𓃶 an+kur anKett [𓋹](𓋹) 𒈦 goad(sporn)  
