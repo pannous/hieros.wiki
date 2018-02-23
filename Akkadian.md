@@ -84,6 +84,12 @@ NI||𒉌|nous:uns/our
 ni2||𒉎|self (Akk. ramānu)| ???
 nim||𒉏|fly/high/early|??
 NÍNDA||𒉒|kinda|*GEN 𒉓 ŠAM ∑ šan
+lābu||𒊊|Löwe,lion|*labiʾ PIRIG<> (leo)[[parther]]
+asu||𒊍||os,ursus: bear| <> ug, uq, uk
+dabû(r)||𒊍||der Bär: bear| 
+pi/we|𓄔	|𒉿wear| we=wir|
+uznu|𓄔|uðn @sem|𒉿wissen| wisdom ⲤⲰⲦⲈⲘ ++ 
+
 
 
 
