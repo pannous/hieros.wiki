@@ -95,6 +95,7 @@ uznu|𓄔|uðn @sem|𒉿wissen| wisdom ⲤⲰⲦⲈⲘ ++
 pan||𒉼 wan|𒄑𒉼 wood => !
 !!||𒄑𒉼=weapon|wood+pan
 !||𒄑𒉼|cow=BOW (𒄑c+𒉼wan/pan) gešpana  +++
+DI/ṭi|𓊵|𒁲 𓋹𓋹 |体health/trial|𓊵salam 𒃻𒆷𒈬 ša2-la-mu <<
 TI||𒋾| 𓄜𓉻𓌇𓌕 |tier/tür/tyr/tuer?  𒄑𒉼qaštu𓄝  <<
 balāṭu||𒋾 | [[𓋹]] 𒈧 𓏶 𒈦 体 <<
 PAP||𒉽|father++ first |_brother! male->𒋰 𒀊abu=vater
@@ -119,7 +120,7 @@ pu||𒁍 pull|sír zieher| ++ full<>long?
 DA|𓏏𓇿|𒁕 line: ṭa 𓇿𓇾𓏛𓏥  | e.g. in (v)ad-da = father, dad ++
 DAM/DOM||𒁮 dame/dom|spouse| 2.mutu  aššatu 𐎎𐎚
 DARA4||𒁱 dashRed! |red++/wild+/sheep-?|
-
+DAB|| 𒁳 step/tip-toe| <>dar:grasp??
 
 𒈦𒄘𒃼 Tigugar=Tigris  
 𓍿 𒌆 TÚG:TAKE  𒌨𒌆DOG~TÚG!
