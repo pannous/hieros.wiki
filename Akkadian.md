@@ -140,7 +140,7 @@ RA||𒊏|𐎢𐎳𐎼𐎠𐎬𐎢 eU.PH.Ra.A.T.U|𒌑𒅁𒊏𒌅𒅖 eU.ePh.RA.
 RU||𒊒|re runter šub|++--
 ša||𒊭| ša ~ that se|[[pronouns]] 
 ŠAR||𒊹|3600 Schar ~ [[𓅩]]| schwarm ∑ sum|schwarz
-
+SHE||𒊺|southern barley|Schwämmer? | Februar 彡巛川三山 chu shu shān 𓏅?[[𓇔]][[𓇗]]
     
 
 
