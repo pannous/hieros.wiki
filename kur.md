@@ -1,12 +1,12 @@
 KUR mega root of urbanization
 
-PIE qr(t)² 𓊖
+PIE qvr(t)² 𓊖
 
 𓀠 qR(t) ~ great/high
 𓈉 kur ~ (high)land
 𓊎 cairn ~ mountain
 𓊖 court ~ city (tall tell)
-𒊹 ŠAR 3600 ~ Schar = many <> [𓐍](𓐍) Gyro
+𒊹 ŠAR 3600 ~ Schar [[𓅩]] = many <> [𓐍](𓐍) Gyro
 
 1000 connotations but all lead to above 4 roots connected with 𓊖
 
