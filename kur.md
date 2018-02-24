@@ -6,7 +6,7 @@ PIE qvr(t)² 𓊖
 𓈉 kur ~ (high)land
 𓊎 cairn ~ mountain
 𓊖 court ~ city (tall tell)
-𒊹 ŠAR 3600 ~ Schar [[𓅨]] <> [𓐍](𓐍) Gyro
+𒊹 ŠAR 3600 ~ [[𓅨]] Schar <> [𓐍](𓐍) Gyro
 
 1000 connotations but all lead to above 4 roots connected with 𓊖
 
