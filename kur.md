@@ -1,15 +1,16 @@
 KUR mega root of urbanization
 
-PIE kwr(t)² 𓊖
+PIE qr(t)² 𓊖
 
-𓀠 qr(t) ~ great/high
+𓀠 qR(t) ~ great/high
 𓈉 kur ~ (high)land
 𓊎 cairn ~ mountain
 𓊖 court ~ city (tall tell)
+𒊹 ŠAR 3600 ~ Schar = many <> [𓐍](𓐍) Gyro
 
 1000 connotations but all lead to above 4 roots connected with 𓊖
 
-[𓊖](𓊖) KurRad 𐀏𐃏𐀤 𓊕  Kreis / Quadrad 𒆠
+[𓊖](𓊖) KurRad 𐀏𐃏𐀤 𓊕  Kreis / Quadrad 𒆠 russion: Grat=city
 [𓐍](𓐍) Gyro circle grau  
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
@@ -27,7 +28,7 @@ PIE kwr(t)² 𓊖
 𒄮 SÙR kill?
 𒄯 same similar 1  
 𒄯 kursan slave  <> Kerker = Kur <> court
-𒊹 šar ŠÁRA ~cwr schwarz [𒈪](𒈪)  𒅎 šāru:wind/clay/im.
+𒊹 šar ŠÁRA schwarz [𒈪](𒈪)  𒅎 šāru:wind/clay/im.
 [𓈉](𓈉)𓈊 ⋍ land [𓌨](𓌨) Kuras 𐎘𐎍𐎘 Circ 4/3 𒆳 Third Terra [𓇾](𓇾)  
 [𓉗](𓉗) quarters quartier qhats hut  
 [𓈎](𓈎) cairns 𓈎𓄿𓅱𓀠 quer grow groß … 𓋴𓂋[𓃱](𓃱) giraffe   [𓈎](𓈎) ⇔ 口 kou  
