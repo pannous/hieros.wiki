@@ -59,7 +59,7 @@ KIr|[[𓊖]]|𒆠|[[KUR]]as| qaqqaru
 erṣetu|𓊖|𒆠|EARTH| SEM:[arṣ́](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%CA%BEar%E1%B9%A3%CC%81-)
 KU|𓍿|𒆪|ku, qú, tuš| !!?<< trust
 zēru|[[𓂋]]|𒆰 NUMUN|0 seed [[𓍁]]𓂋 corn|𓉻𓂝𓄿𓂝𓂺 zaäro 0 <> saat 𒆳!? 𒐼  𓏠?
-LA|𓂜𓈖L¬|𒉡NU 𒆷LA!  | NULLA 𓂜𓈖| 𒌑𒌌 UL ~ UN¬
+LA|𓂜𓈖|𒉡NU ¬ 𒆷LA!  | NULLA 𓂜𓈖| 𒌑𒌌 UL ~ UN¬
 LAM||𒇴|rise|𓍟𓌘 ?? <> 𒈝
 LUM||𒈝| ELAM full-volume MAR/Male?   <> 𓈗 <> lemon (harbor) 
 limmu2||𒇹~𒍝~𒐼|4 𒐼 SAR GAR QVAR(ter on top) ++ vs arba ?
