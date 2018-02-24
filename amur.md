@@ -10,7 +10,7 @@
 𓌸 hoe#mer ♡ häm vs harm hammer  
 𓌸 HOEb אהוב aHab  أحب Heb = hope Hebel …  
 𓌸 Hieb L'ieb [𓄣](𓄣) אהוב love  
-𓌸 ⇔ [𓏠](𓏠)mourn ment mind [𓄣](𓄣) mHeart  
+𓌸 mur ⇔ [𓏠](𓏠)mourn ment mind [𓄣](𓄣) mHeart  
 𓌻 mAUR [𓏠](𓏠) mun [𓃓](𓃓) vs  
 𓌻 tAUR 𓃓=𓌻𓂋𓂺 throat 𓌻𓂋𓄈𓏏𓆱 tow:täuen  
 𓌸 𓌻⋍𓁹[moyer](𓁹)  
