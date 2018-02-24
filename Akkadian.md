@@ -8,7 +8,7 @@ A|[𓂝](𓂝)|𒀉 á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo
 b|[𓃀](𓃀)|𒁇𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał  𒀊abu=vater 𒈨!
 c|[𓍿](𓍿)|𒄑 'CIS' GIŠ|toe tau tree carbon | 𐎣 Ka 𓂓  𒆪 ku qú tu 
 D|[𓏏](𓏏)|𐎚 𒀸del 𒆕DÙ do|𒀸àš| 𓈖ina 𓂋rù/rum 
-δ|[𓂧](𓂧)|𒋗 šú  |cheiro  
+δ|[𓂧](𓂧)|𒋗 šú  |手shǒu cheiro  
 E|[𓇋](𓇋)|𒂊  |say vs 𓆑  
 F|[𓆑](𓆑)[𓇋](𓇋)|𒄿 fei/ia=5|𒉺first,phr |foot=𒉺𒋫   𒀜(f)ad'a=father
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬KUG+GI ⋍ GUŠKIN |pure gold  
@@ -140,7 +140,10 @@ RA||𒊏|𐎢𐎳𐎼𐎠𐎬𐎢 eU.PH.Ra.A.T.U|𒌑𒅁𒊏𒌅𒅖 eU.ePh.RA.
 RU||𒊒|re runter šub|++--
 ša||𒊭| ša ~ that se|[[pronouns]] 
 ŠAR||𒊹|3600 Schar ~ [[𓅩]]| schwarm ∑ sum|schwarz
-SHE||𒊺|southern barley|Schwämmer? | Februar 彡巛川三山 chu shu shān 𓏅?[[𓇔]][[𓇗]]
+SHE||𒊺|[[𓇔]]southern barley|Schwämmer? Februar 彡巛川三山 chu shu shān 𓏅?[[𓇗]] --
+ŠEŠ||𒋀 𓌢𓏏 sister| [gyneth](Genesis) Genesis
+aḫu||𒋀 Achim |**[[Arn]]** kin brother  
+
     
 
 
