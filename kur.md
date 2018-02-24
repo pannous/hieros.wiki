@@ -1,8 +1,21 @@
-[𓊖](𓊖) KurRad 𐀏𐃏𐀤 𓊕  
-[𓐍](𓐍) Gyro grau  
+KUR mega root of urbanization
+
+PIE kwr(t)² 𓊖
+
+𓀠 qr(t) ~ great/high
+𓈉 kur ~ (high)land
+𓊎 cairn ~ mountain
+𓊖 court ~ city (tall tell)
+
+1000 connotations but all lead to above 4 roots connected with 𓊖
+
+[𓊖](𓊖) KurRad 𐀏𐃏𐀤 𓊕  Kreis / Quadrad 𒆠
+[𓐍](𓐍) Gyro circle grau  
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
-𒆠 KIr  
+
+𒆠 KI kurth earth
+𒊮 cœur še ŠÀ [heart](heart) center
 𒃼 Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigugar=Tigris
 𒆸 *Berg / *Gebail : 𒆸 GaB 𒆸 uPQu block *PAQ 𒇇 bock (ewe) book?
 𒄭 gú ka good 口 kou 𓂋 knie! Ḫi (birku/DÙG,ṭābu 𒄭<>𒁾) 
@@ -10,11 +23,10 @@
 𒇻 goat 𒈧 𓃶 an+kur anKett [𓋹](𓋹) 𒈦 goad(sporn)  
 𒆪 ku, qú, tuš !!?<< trust
 𒀪 GUD Gwδ cows [cattle](cattle)  
-𒊮 cœur še ŠÀ [heart](heart) center
 𒊮 šag SHA circle 
 𒄮 SÙR kill?
 𒄯 same similar 1  
-𒄯 kursan:slave  
+𒄯 kursan slave  <> Kerker = Kur <> court
 𒊹 šar ŠÁRA schwarz [𒈪](𒈪)  𒅎 šāru:wind/clay/im.
 [𓈉](𓈉)𓈊 ⋍ land [𓌨](𓌨) Kuras 𐎘𐎍𐎘 Circ 4/3 𒆳 Third Terra [𓇾](𓇾)  
 [𓉗](𓉗) quarters quartier qhats hut  
@@ -25,6 +37,8 @@
 𒌒 (q)up  
 𒋛 horn (sé=ZI,sú=ZU šu) corner keras *keron! 𒋛 𒋝 
 𒌷 Uru = 𓊖 ~ 𓉗 Urban 𓊋
+
+PIE kwer² -> warka = uruk
 
 车 chē  
 𖥕 SHEUX (BAMUM)  
