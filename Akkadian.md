@@ -130,8 +130,16 @@ En(si)||𒂗|ensi:man/sir? -- hin.sit?
 ERIM||𒂟|yoke| Riemen++ (strap)
 ÉRIN||𒂟|troops| ṣābu  ??
 nūr ZÁLAG||𒂟|light|nūr@sem ?? 1/noir --  ÉRIN~rays?
+GA||𒂵|geb/carry|𓌨?
+AMA||𒂼|mother ! ummu femme?
+du8||𒃮|breast  ?? du8 dad=tit!? << GABA
+geštin||𒃾|gersten gestande:|    wine    vine -- 𓏉𓇭||
+QANÛ|𓄪|𒄀 cane!|reed/GI->grat 𓄫 #length ++!!!  <<
+GIRI16|𓎁|𒄌 |    foot    path !
+RA||𒊏|𐎢𐎳𐎼𐎠𐎬𐎢 eU.PH.Ra.A.T.U|𒌑𒅁𒊏𒌅𒅖 eU.ePh.RA.TU  ++
+RU||𒊒|re runter šub|++--
 
-
+    
 
 
 𒈦𒄘𒃼 Tigugar=Tigris  
