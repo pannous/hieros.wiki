@@ -1,7 +1,7 @@
 𓌹MUR ♡
 
 [𓌸](𓌸) Hammer hoe#mer  
-𓌸 la MUR  amur ♡ amore aimer  
+𓌸 la MUR  amur ♡ amore aimer adMire marry 
 
 𓌸 (thAU')MER 𓌸 𓌹 𓌺 𓌻[𓌼](𓌼) M/B  
 𓌸 (S)mer @[PIE](PIE) QED ++  
