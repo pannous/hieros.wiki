@@ -19,6 +19,7 @@ cut ⇨ sect…
 elect ⇨ select  
 lune ⇨ selene,  
 Reihe(row) ⇨ serie  
+Haar/hair->Schär 𒋠
 Halt ⇨ shelter  
 Hut ⇨ Schutz (protection)  
 halt -> shelter / shield / Schuld?
