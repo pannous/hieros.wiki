@@ -138,7 +138,7 @@ QANÛ|𓄪|𒄀 cane!|reed/GI->grat 𓄫 #length ++!!!  <<
 GIRI16|𓎁|𒄌 |    foot    path !
 RA||𒊏|𐎢𐎳𐎼𐎠𐎬𐎢 eU.PH.Ra.A.T.U|𒌑𒅁𒊏𒌅𒅖 eU.ePh.RA.TU  ++
 RU||𒊒|re runter šub|++--
-
+ša||𒊭|that [[pronoun]] se
     
 
 
