@@ -34,7 +34,7 @@ Z|[𓊃](𓊃)|𒁴|bind|DIM~sym  𐎕𒍝𐩸 zone
 SH|[𓈙](𓈙) |𒀊|ab abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)
 EYGE|𓁹|𒅆|IGI| eye |𒅆 ší=SI=see! +++
-EAU||𒀀|A~eau mwater/aqua |𒀀~heir
+EAU||𒀀|A~eau mwater/aqua 𒀀~heir𓄿babard? 𓎛𓃀𓃀𓏏𓈗 bois?
 AB||𒀖|cow|al'pha bull?|
 Mar/BURU||𒀫|calf|Marduk Bal! <>𓃀𒁇
 AK/AQ||𒀝|act|do
