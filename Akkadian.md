@@ -35,8 +35,8 @@ SH|[𓈙](𓈙) |𒀊|ab abyssea|[𒌍](☾☾☾)30 𒐁 𒊺
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)
 EYGE|𓁹|𒅆|IGI| eye |𒅆 ší=SI=see! +++
 EAU||𒀀|A~eau mwater/aqua 𒀀~heir𓄿babard? 𓎛𓃀𓃀𓏏𓈗 bois?
-AB||𒀖|cow|al'pha bull?|
-Mar/BURU||𒀫|calf|Marduk Bal! <>𓃀𒁇
+AB|𓃓|𒀖|cow|apis al'pha bull!?|
+Mar/BURU|𓃔|𒀫|calf| Marduk Bal! 𓇋𓃀𓃔iBara++ 𒁇<>𓃀 𓄑𓊃𓃔
 AK/AQ||𒀝|act|do
 BI||𒁉|beer|𒉺 + 𒄞 Cow : GU = *Bull  ~ BI  𒄞 alpu!!
 GU(d)||𒄞|cow/cattle|𒄞 alpu <> 𒁉
