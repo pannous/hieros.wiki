@@ -163,8 +163,22 @@ TÚG||𒌆|take|𒌨𒌆dog~TÚG hutu~Hund +++
 ÍB/TUM||𒌈|? some animal?
 māru/TUR/DUMU||𒌉|??|small:child,boy
 U+GUD||𒌌|aged/ancient|αἶγες aiges : "goats"| <> 𒍚uzud / 𒄞cattle 
-UB/ár||𒌒|corner, fame?|ƒ?qoop?
-UD||𒌒|sun/day/time|!?! <> UTUm <> aten
+UB/up/ár||𒌒|corner, fame?|ƒ?qoop?
+UD||𒌒|🌣 UTUme 𒌓 time<> aten 🌣 athanna
+UD/UT/tam!||𒌓|🌣uTuam time|𒌚  ḥiš? par, per?
+ITU|𓆵𓆶𓆴|𒌚|month|itera𓇋𓆵𓇳<>watera / mwinter month? (Luwian too!)
+ITI|𓆵𓆶𓆴|𒌗|month|UD×EŠ| 𒌓UD-𒌍šeššig(30)  itud, itid 
+warḫu|𓆵𓆶𓆴|𒌗| a) month(SEM) b) warum? 
+šeššig|[[☾☾☾]]|𒌍|30 thirthyg dreißig|3☾ drei-sickle SIN = moon
+UR||𒌨|Phur->𒌨𒈤 Puma(𒈤=MAḪ) Bear purr?
+ḪUL||𒌨|𒌨𒌆 ḪUTÚG Hund(dog) <> howl!++
+úḥ||𒌔|owl??
+UM||𒌝|stem of reed|<>urud𒍏 gil.ga.mes : 𒈩 <<
+urud||𒍏 pures Erz++ ♀🜠🜢🜣 <> bara 𖧂POON ♀Ven
+URI|| 𒌵𒆠|Urkidu akkadû| Akkadian   (+jar 𓏌urn?) <> *Urdu 
+
+
+
 
 
 
