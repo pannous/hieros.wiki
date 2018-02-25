@@ -175,3 +175,5 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 𐩾 50	Pemb𐩣
 𐩣 	100   (š)mem(b)
 𐩱	1000  alef vs 𐩪 	satsa  (al liliv?)
+
+10 1*10 IO vs 𐩲𐩽 1+10 a 11 
