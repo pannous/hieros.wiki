@@ -37,9 +37,9 @@ EYGE|𓁹|𒅆|IGI| eye |𒅆 ší=SI=see! +++
 EAU||𒀀|A~eau mwater/aqua 𒀀~heir𓄿babard? 𓎛𓃀𓃀𓏏𓈗 bois?
 AB|𓃓|𒀖|cow|apis al'pha bull!?|
 Mar/BURU|𓃔|𒀫|calf| Marduk Bal! 𓇋𓃀𓃔iBara++ 𒁇<>𓃀 𓄑𓊃𓃔
-AK/AQ||𒀝|act|do
-BI||𒁉|beer|𒉺 + 𒄞 Cow : GU = *Bull  ~ BI  𒄞 alpu!!
-GU(d)||𒄞|cow/cattle|𒄞 alpu <> 𒁉
+AK/AQ|𓀜𓀙|𒀝|act|do
+GU(d)|𓄱𓃒|𒄞|cow/cattle|𒄞 alpu <> 𒁉
+BI|𓏊|𒁉|beer|𓎛𓈎𓏏𓏊 heqat 𒄞𓄱! <> 𒉺 + 𒄞 Cow : GU = *Bull  ~ BI  𒄞 alpu!!
 IB…EP||𒅁|corner?|𓉐? 
 IG||𒅅| Arc/daltur|door! 𓉻𓉿
 U||𒅇|Und/Oder| 𒁳~𓂝:grasp
