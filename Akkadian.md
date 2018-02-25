@@ -40,50 +40,52 @@ Mar/BURU|𓃔|𒀫|calf| Marduk Bal! 𓇋𓃀𓃔iBara++ 𒁇<>𓃀 𓄑𓊃𓃔
 AK/AQ|𓀜𓀙|𒀝|act|do
 GU(d)|𓄱𓃒|𒄞|cow/cattle|𒄞 alpu <> 𒁉
 BI|𓏊|𒁉|beer|𓎛𓈎𓏏𓏊 heqat 𒄞𓄱! <> 𒉺 + 𒄞 Cow : GU = *Bull  ~ BI  𒄞 alpu!!
-IB…EP||𒅁|corner?|𓉐? 
+IB…EP||𒅁|oval? corner?|𓉐? 
 IG||𒅅| Arc/daltur|door! 𓉻𓉿
-U||𒅇|Und/Oder| 𒁳~𓂝:grasp
+U||𒅇|Und/Oder|Aber! 𒁳~𓂝:grasp
 BAG…PAK||𒄷|bird|Vogel! 
+HU|[[𓅱]]|𒄷|Huhn
+mušen|[[𓅓]]|𒄷|[[Musen]]
 IN||𒅔|*nine! 9| bin Poseidon 𓊪𓋴𓆓 9
-IR||𒅕|*earth! ask|𓄭 𓂋 𓇋 𓇋 terra 3 [[𓇾]]
-IS||𒅖|SAḤAR|summer|
-DUG/TUG||𒅗|talk++ | <> 𒂊
+IR|𓄭|𒅕|*earth! ask|𓄭𓂋𓇋𓇋 ++ terra 3 [[𓇾]]
+IS||𒅖|SAḤAR|summer|kuš7 (šuš3) sir/shen𓈉 ?
+šàr|𓀭|𒈗|Zar sir schar𓊃𓆰𓏤! ++
+DUG/TUG|𓆓𓂧|𒅗|talk++ djucheir| <> 𒂊 𓌃𓂧𓏲𓏏𓏮 𓌃𓅓𓂧𓅱 mwodug
 pû/KA||𒅗|𐎔𓊪 mouth!| פֶּה‎ (pe) fam(outh)! 
+GU||𒅥|GU~Kau! 𒅗|eat graze 𒃻aklu?
 (pû)UŠ11||𒅜|poison|++
 UŠ(pû/KA)||𒅜|'spit/spell|Spucke+++
-GU||𒅥|GU~Kau! 𒅗|eat graze 𒃻aklu?
-awātu||𒅗| *mWoTo|mouth/word!!|++
+awātu|𓁹𓂋|𒅗| *mWoTo|mouth/word!!|++
 lišānu|[[𓄓]]|𒅴|glossa:tongue++| 𐎍𐎌𐎐 [lšn](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/li%C5%A1%C4%81n-) <> lesen … !! SEM/EU
-KA2||𒆍 |gate 𓉻|𒆍 bābu(lon)!
+KA2|𓊀|𒆍 |gate 𓉻|𒆍 bābu(lon)! <<
 KIr|[[𓊖]]|𒆠|[[KUR]]as| qaqqaru
 erṣetu|𓊖|𒆠|EARTH| SEM:[arṣ́](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%CA%BEar%E1%B9%A3%CC%81-)
 KU|𓍿|𒆪|ku, qú, tuš| !!?<< trust
 zēru|[[𓂋]]|𒆰| NUMUN|0 seed [[𓍁]]𓂋 corn|𓉻𓂝𓄿𓂝𓂺 zaäro 0 <> saat 𒆳!? 𒐼  𓏠?
 LA|𓂜𓈖|𒆷|¬ LA! 𒉡NU ¬| NULLA 𓂜𓈖| 𒌑𒌌 UL ~ UN¬
-LAM||𒇴|rise|𓍟𓌘 ?? <> 𒈝
+LAM|𓍟𓌘?|𒇴|rise| ?? <> 𒈝
 LUM||𒈝| ELAM full-volume MAR/Male?   <> 𓈗 <> lemon (harbor) 
 limmu2||𒇹|4 𒍝~𒐼 SAR GAR QVAR(ter on top) ++ vs arba ?
-LI||𒇷|bath / branch| ???
-uPQu||𒆸|BIG/[[GUR]]!| block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Gebail 𒆸
+LI|𓏂|𒇷|bath / branch| ???
+uPQu|_?|𒆸|BIG/[[GUR]]!| block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Gebail 𒆸
 UDU||𒇻| urdu!?|𒈦Mas+𒆸bock=sheep => 𒁳 DAB / Lu!?
-šàr|𓀭|𒈗|sir
 ma|𓂣|𒈠 |ham~hand : and| 𒈦Mas~[[Mus]]-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma
 MAḪ|𓌳𓅱𓃬|𒈤|𒌨𒈤 Puma
 ME|𓃹𓏶|𒈨|AM/BE𓃀 +++
 mūšu|𓅓𓐍|𒈪|*maš- mid-night 
 šinā|𓌢|𒈫| ꜩwin|2 [[MIN]]| twin zwein kin ++   𐤔𐤍𐤌‎ 𐎘𐎐 תְּרֵין‎
-šemu||𒈬|time|year šumu🌣 *šim- (“name”)  samk:live [[𓋹]]
+šemu|𓊗|𒈬|time|year šumu🌣 *šim- (“name”)  samk:live [[𓋹]] 𓊃𓊪𓊗
 šattu||𒈬| chatulle|name|<> at saat time
-Nam||𒉆|order/testament|name?|vs rta writa++
-MUSH3||𒈹|[[𓏶]][[𓋹]][[𓅓]]
+Nam|𓊁|𒉆|order/testament|name?|vs rta writa++
+MUSH3||[[𓏶]][[𓅓]]|𒈹 [[𓋹]]
 NA|𓈖𓏤|𒈾|nau,nun,nar |narmer
 Naga||𒉀|Nager𓇠𓇡𓂋|NorGer𓌽<>cereal goddess! ;) gÉREŠ 𓋹snack
-Naga||𒀱|𓃶 𓋹 aNaKa|God 𒀭Goat Sanger𓇡 +++ 
-DALḪAMUN||𒀱|𓋹 Talisman Amun 𒀭El Hammon 𓃶 ram? 
+Naga|𓃶|𒀱|𓃶 𓋹 aNaKa|God 𒀭Goat Sanger𓇡 +++ 
+DALḪAMUN|𓋩|𒀱|𓋹 Talisman Amun 𒀭El Hammon 𓃶 ram? 
 NE||𒉈| ne: nar,ni,kúm 𓎡 | 
-ENGAR||𒀳|Neger:garden| APIN 𓃒 ḥaraθ rise care? -?
-pil||𒉈|pir:fire! pho?
-NI||𒉌|nous:uns/our
+ENGAR|𓂓𓂋𓇋𓇋𓇭𓀀|𒀳|Neger:garden| APIN 𓃒 ḥaraθ rise care? -? 𓈙𓏤𓈉
+pil|𓍑𓊮|𒉈|pir:fire! pho?
+NI|𓈖𓏮|𒉌|nous:uns/our
 ƒE||𒉎|fear/bird:puluhtu
 ni2||𒉎|self (Akk. ramānu)| ???
 nim||𒉏|fly/high/early|??
