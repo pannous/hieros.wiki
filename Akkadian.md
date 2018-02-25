@@ -186,6 +186,7 @@ ZA||𒍝|4 Zahn| 𒇹~𒐼 SAR GAR QVAR(ter) 𒇹limmu2
 ZÍZ||𒍩|emmer/wheat?|6?| work team?
 ĝa|𓎡𓍢/𓎡𓅱|𒂷|ego icke|me,mine|man,men[[𒂷]]!
 ZA|𓏏𓎡𓍿|𒍝|thy zain|your
+RAŠ||𒆜|road|path 𒉽𒉽*pati 
 
 .ĝa [𒂷] - my (1sg sent., gen & loc)
 .za [𒍝] -  (s) (2sg sent., gen & loc)
