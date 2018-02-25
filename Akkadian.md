@@ -92,7 +92,7 @@ lābu||𒊊|Löwe,lion|*labiʾ PIRIG<> (leo)[[parther]]
 asu||𒊍||os,ursus: bear| <> ug, uq, uk
 dabû(r)||𒊍||der Bär: bear| 
 pi/we|𓄔	|𒉿|wear| we=wir|
-uznu|𓄔|uðn @sem|𒉿wissen| wisdom ⲤⲰⲦⲈⲘ ++ 
+uznu|𓄔|𒉿|uðn @sem|𒉿wissen wisdom ⲤⲰⲦⲈⲘ ++ 
 pan||𒉼| wan|𒄑𒉼 wood => !
 !!||𒄑𒉼|weapon|wood+pan
 !||𒄑𒉼|cow=BOW (𒄑c+𒉼wan/pan) gešpana  +++
@@ -144,7 +144,7 @@ SHE||𒊺|[[𓇔]]southern barley|Schwämmer? Februar 彡巛川三山 chu shu sh
 aḫu||𒋀|Achim |**[[Arn]]** kin brother  
 ŠEŠ||𒋀|𓌢𓏏 sister| [gyneth](Genesis) Genesis
 qarnu|[[𓄌]]|𒋛|qHorn |<>]]corner]] | ܩܪܢܐ‎ (qarnā), Ugaritic 𐎖𐎗𐎐 (qrn), Arabic قرن‎ (qarn) ker.as
-qarnu|[[𓄏]]𓂷|𒋛 finGern𓂭𓏤||𓂷𓈒𓏥 grains <> carne 𓂓𓄿𓏲𓏳𓏥 eat/food
+qarnu|[[𓄏]]𓂷|𒋛| finGern𓂭𓏤||𓂷𓈒𓏥 grains <> carne 𓂓𓄿𓏲𓏳𓏥 eat/food
 SI|𓄋|𒋛|σiΓ 𒈣=ship<>𒈠| [[𓏶]][[𓇬]][[𓏏]][[𓀁]] Essen| Sieden sé=ZI<>ziegen? 𓄋ψ<>speer?
 būdu||𒋞| abode|brick
 MURGU|[[𓏠]]|𒋞|[[𓏠]]! GeMauern 𓌻 
@@ -174,12 +174,13 @@ UR||𒌨|Phur->𒌨𒈤 Puma(𒈤=MAḪ) Bear purr?
 ḪUL||𒌨|𒌨𒌆 ḪUTÚG Hund(dog) <> howl!++
 úḥ||𒌔|owl??
 UM||𒌝|stem of reed|<>urud𒍏 gil.ga.mes : 𒈩 <<
-urud||𒍏 pures Erz++ ♀🜠🜢🜣 <> bara 𖧂POON ♀Ven
+urud||𒍏| pures Erz++ ♀🜠🜢🜣 <> bara 𖧂POON ♀Ven
 URI|| 𒌵𒆠|Urkidu akkadû| Akkadian   (+jar 𓏌urn?) <> *Urdu 
 ĝeš|[[𓂸]]|𒍑|Geschlecht (male)|GÌŠ  NITA… 
 išaru|[[𓂺]]|𒍑| ψišaru/zikaru *ðikar(sem) 𐎏𐎋𐎗 (ḏkr) Decker دكر‎ זָכָר‎ 
-ZI|𒍣|𓂺 𒉺+𒊺SHE~pišar ^^ erection napištu qed
-ZI|𒍣|𐎕𒊺~Ziege? 𓃶 𓋹 szankti 𒋾 TI 𒁲 LIFE|𒍣healthy hals  
+ZI|𓂺|𒍣|erection 𓂺 𒉺+𒊺SHE~pišar(napištu qed)   
+ZI|𓂺|𒍣|*Essenz𓂺𓃶𓋹 ʿsanti.al| <> 𓋴𓈖𓃀𓏜
+ZI|𓃶𓋹|𒍣|𐎕𒊺~Ziege?  𓋹 szankti 𒋾 TI 𒁲 LIFE|𒍣healthy hals  
 enzu|[[𓃶]]|𒍚|αἶγες 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز‎ ʿnz|ancient 𒌌 aged goats  (U+GUD)
 ZA||𒍝|4 Zahn| 𒇹~𒐼 SAR GAR QVAR(ter) 𒇹limmu2
 ZÍZ||𒍩|emmer/wheat?|6?| work team?
