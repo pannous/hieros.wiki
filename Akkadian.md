@@ -154,12 +154,12 @@ SÍK|[[𓋳]]|𒋠| Zeugs| <>SIG4𒋞𓏠Zug!
 nadānu||𒋧| נָתַן‎ nāṯan| give| donner?
 ŠÚM||𒋧|<>∑10*10:[[100]] 𓃡𓍢cent ϢⲎⲦ|onion?
 TA|𓀾|𒋫|𓏏𓇋𓏏𓂇 Teil?Tom? 𓐝𓏤 𓐪𓂧𓏌𓏛𓏥 form 𓈎𓇋𓀾𓏜? *qaTaur
-dáb||𒋰|double| 𒈫 ꜩwin DI/ṭi 𒁲
-TAG||𒋳|touch,attack
-parāsu||𒋻|part++|<> 𒁇 𒈦 𒉽𒄬 𒉺
-KUD||𒋻|cut++| TAR?
+dáb|𓏮|𒋰|double| 𒈫 ꜩwin DI/ṭi 𒁲
+TAG|𓏏𓉔𓂾|𒋳|touch,attack
+parāsu|𓐣|𒋻|part++|<> 𒁇 𒈦 𒉽𒄬 𒉺 𓊪𓊃𓈙𓏏𓏮𓏴 
+KUD|𓌪𓌫|𒋻|cut++|schnitt TAR? zi2 𒍢 
 TE||𒋼|[?](https://en.wiktionary.org/wiki/%F0%92%8B%BC)
-TÚG||𒌆|take|𒌨𒌆dog~TÚG hutu~Hund +++
+TÚG|𓎁|𒌆|take|𒌨𒌆dog~TÚG hutu~Hund +++  𓎁𓏏𓂡 <> tocharsi 𓌖𓌕𓂚!! τόξον
 ÍB/TUM||𒌈|? some animal?
 māru/TUR||𒌉|?? ?DUMU?|small:child,boy
 U+GUD||𒌌|aged/ancient|αἶγες aiges : "goats"| <> 𒍚uzud / 𒄞cattle 
