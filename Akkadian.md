@@ -30,7 +30,7 @@ V|[𓆑](𓆑) | 𒌋
 W|[𓅳](𓅳) |𒑱|𒉼 *VAN |𒉼 PAN  
 X|[𓎛](𓎛) |𐎃𒋧| USHX  | kill  1000?|ausschalt-- /die--  
 Y|[𓏭](𓏭)|𒐊| Y  
-Z|[𓊃](𓊃)|𒁴|DIM~sym : bind
+Z|[𓊃](𓊃)|𒁴|bind|DIM~sym  𐎕𒍝𐩸 zone
 SH|[𓈙](𓈙) |𒀊|ab abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)
 EYGE|𓁹|𒅆|IGI| eye |𒅆 ší=SI=see! +++
@@ -178,10 +178,18 @@ urud||𒍏 pures Erz++ ♀🜠🜢🜣 <> bara 𖧂POON ♀Ven
 URI|| 𒌵𒆠|Urkidu akkadû| Akkadian   (+jar 𓏌urn?) <> *Urdu 
 ĝeš|[[𓂸]]|𒍑|Geschlecht (male)|GÌŠ  NITA… 
 išaru|[[𓂺]]|𒍑| ψišaru/zikaru *ðikar(sem) 𐎏𐎋𐎗 (ḏkr) Decker دكر‎ זָכָר‎ 
+ZI|𒍣|𓂺 𒉺+𒊺SHE~pišar ^^ erection napištu qed
+ZI|𒍣|𐎕𒊺~Ziege? 𓃶 𓋹 szankti 𒋾 TI 𒁲 LIFE|𒍣healthy hals  
 enzu|[[𓃶]]|𒍚|αἶγες 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز‎ ʿnz|ancient 𒌌 aged goats  (U+GUD)
+ZA||𒍝|4 Zahn| 𒇹~𒐼 SAR GAR QVAR(ter) 𒇹limmu2
+ZÍZ||𒍩|emmer/wheat?|6?| work team?
+ĝa|𓎡𓍢/𓎡𓅱|𒂷|ego icke|me,mine|man,men[[𒂷]]!
+ZA|𓏏𓎡𓍿|𒍝|thy zain|your
 
-
-
+.ĝa [𒂷] - my (1sg sent., gen & loc)
+.za [𒍝] -  (s) (2sg sent., gen & loc)
+.(ps)ana [𒀀𒈾] - his/her (3sg sent., gen & loc)
+.bi.a [𒁉𒀀] or .ba - its (3sg non-sent., gen & loc)
 
 
 
