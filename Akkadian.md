@@ -161,7 +161,7 @@ KUD||𒋻|cut++| TAR?
 TE||𒋼|[?](https://en.wiktionary.org/wiki/%F0%92%8B%BC)
 TÚG||𒌆|take|𒌨𒌆dog~TÚG hutu~Hund +++
 ÍB/TUM||𒌈|? some animal?
-māru/TUR/DUMU||𒌉|??|small:child,boy
+māru/TUR||𒌉|?? ?DUMU?|small:child,boy
 U+GUD||𒌌|aged/ancient|αἶγες aiges : "goats"| <> 𒍚uzud / 𒄞cattle 
 UB/up/ár||𒌒|corner, fame?|ƒ?qoop?
 UD||𒌒|🌣 UTUme 𒌓 time<> aten 🌣 athanna
