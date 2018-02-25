@@ -41,7 +41,7 @@ PIE qvr(t)² 𓊖
 𒌷 Uru ~ 𓊖 ~ 𓉗 Urban 𓊋 Quarters
 𒍏 urud Erz (pures)
 𒊬 SAR garden / scribe
-𒆸 GUR4 (KUR4) (BIG|GAP!!)  𒆼 Gar HA … 
+𒆸 [[GUR]]4 (KUR4) (BIG|GAP!!)  𒆼 Gar HA … 
 𒆸𒆹𒆺𒆻𒆼𒆽𒆾𒆿𒇀𒇁𒇂𒇃𒇄𒇅𒇆𒇇𒇈𒇉𒇊𒇋𒇌𒇍𒇎𒇏𒇐𒇑𒇒𒇓𒇔𒇕𒇖𒇗𒇘𒇙𒇚𒇛𒇜𒇝𒇞𒇟𒇠𒇡𒇢𒇣𒇤𒇥𒇦𒇧𒇨𒇩𒇪
 
 PIE kwer² -> warka = uruk
