@@ -163,6 +163,8 @@ TÚG||𒌆|take|𒌨𒌆dog~TÚG hutu~Hund +++
 ÍB/TUM||𒌈|? some animal?
 māru/TUR/DUMU||𒌉|??|small:child,boy
 U+GUD||𒌌|aged/ancient|αἶγες aiges : "goats"| <> 𒍚uzud / 𒄞cattle 
+UB/ár||𒌒|corner, fame?|ƒ?qoop?
+UD||𒌒|sun/day/time|!?! <> UTUm <> aten
 
 
 
