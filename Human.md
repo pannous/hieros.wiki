@@ -1,4 +1,4 @@
-Human race 𐀪 人 ris  𓂋𓍿𓏏𓀀𓏥 = 𐩹𐩫𐩧‎ (ḏkr) [[mirrored]] !
+Human race 𐀪 人 ris  𓂋𓍿𓏏𓀀𓏥 = 𐩹𐩫𐩧‎ 𐎏𐎋𐎗 ḏkr [[mirrored]] !
 [Khem](Khem)[en](men) 𓆎 𓏏 𓀀 𓁐 𓏥 Common Kommune kommt ∑ [sum](Numbers) total [𓆎](𓆎) 𓅓 𓏜  
 chaimans 𓆊𓆌𓏏 caiman, Khmti, Champsai  
 Khmen children of men: 𓃝 Khmun 𓋉 Khmin [𓇋𓏠𓈖](Amen) 𓋊 Menes  
