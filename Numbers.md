@@ -177,3 +177,6 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 𐩱	1000  alef vs 𐩪 	satsa  (al liliv?)
 
 10 1*10 IO vs 𐩲𐩽 1+10 a 11 
+
+
+𒍣𒈨𒌍 napišātum [[☾☾☾]] 𒌍 šeššig 30 thirthyg dreißig|3☾ drei-si vs 60!!
