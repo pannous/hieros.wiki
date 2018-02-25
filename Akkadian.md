@@ -176,7 +176,9 @@ ḪUL||𒌨|𒌨𒌆 ḪUTÚG Hund(dog) <> howl!++
 UM||𒌝|stem of reed|<>urud𒍏 gil.ga.mes : 𒈩 <<
 urud||𒍏 pures Erz++ ♀🜠🜢🜣 <> bara 𖧂POON ♀Ven
 URI|| 𒌵𒆠|Urkidu akkadû| Akkadian   (+jar 𓏌urn?) <> *Urdu 
-
+ĝeš|[[𓂸]]|𒍑|Geschlecht (male)|GÌŠ  NITA… 
+išaru|[[𓂺]]|𒍑| ψišaru/zikaru *ðikar(sem) 𐎏𐎋𐎗 (ḏkr) Decker دكر‎ זָכָר‎ 
+enzu|[[𓃶]]|𒍚|αἶγες 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز‎ ʿnz|ancient 𒌌 aged goats  (U+GUD)
 
 
 
