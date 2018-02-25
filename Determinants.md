@@ -6,9 +6,9 @@ New York City
 ```  
 Even though they are not always spoken we postulate that they had always one or more phonetic values.  
 
-Most ubiquitous abstract terminal symbol:
+Most ubiquitous abstract terminal symbol:  
 [𓏛](𓏛) 'ter' general terminal symbol for nouns, verbs,etc see  
-[𓏥](𓏥) III Terminal symbol for [[plural]] nouns, verbs etc see [numbers](Numbers)  
+[𓏥](𓏥) III Terminal symbol for [plural](Plural) nouns, verbs etc see [numbers](Numbers)  
 [𓇾](𓇾) Terminal symbol for ‘ter’(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar  
 
 
@@ -33,6 +33,6 @@ we see how Determinants can also act to *complete* the previous letters.
 
 𓐍 𓂝 𓅱 𓋴 𓀜 “build” = cons+struck𓀜  
 
-Terminal symbols of [[nouns]]
+Terminal symbols of [nouns](Nouns)  
 
-[[dual]] [[plural]]
+[dual](Dual) [plural](Plural)  

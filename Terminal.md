@@ -1,1 +1,1 @@
-[[Terminus]]
+[Terminus](Terminus)  

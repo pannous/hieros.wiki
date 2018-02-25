@@ -44,7 +44,7 @@ CEPHAL (head) ⇔ KOPPER ⇔ CAPUT.ma
 For [𓆑](𓆑) at least the pain can be alleviated:  
 Axiom 8: Most letters had a full (original) reading and an alphabetic one.  
 
-𓏶 MAS/PRO/CEN
+𓏶 MAS/PRO/CEN  
 
 fortunately these appear in quite **specific** sequences & contexts.  
 
