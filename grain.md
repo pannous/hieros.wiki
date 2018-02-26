@@ -3,5 +3,8 @@ grains =
 q.air.un.𓈒𓏥 ~ 
 grain
 
+[[𓈎]] 𓄿 [[𓅱]] 𓈒 𓏥 grains
+𓈎 𓄿 𓇋 𓇋 𓊎  cairn
+
 𓈖 𓊪 [[𓂋]] 𓇋 [[𓇡]]||grain|𓈖𓊪?
 
