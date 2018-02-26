@@ -15,7 +15,8 @@ PIE qvr(t)² 𓊖
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
 [𓊖](𓊖) KurRad 𐀏𐃏𐀤 𓊕  Kreis / Quadrad 𒆠  
-[𓊖](𓊖) court / grat / … ⋍ city-quarters (Belgrad...)  
+[𓊖](𓊖) court / grat / … ⋍ city-quarters (Belgrad...) 
+[[𓊖]] kyros <> cross 
 [𓐍](𓐍) Gyro circle grau  
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
