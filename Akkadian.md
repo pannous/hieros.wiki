@@ -81,7 +81,7 @@ MUSH3||[𓏶](𓏶)[𓅓](𓅓)|𒈹 [𓋹](𓋹)
 NA|𓈖𓏤|𒈾|nau,nun,nar |narmer  
 Naga||𒉀|Nager𓇠𓇡𓂋|NorGer𓌽⇔cereal goddess! ;) gÉREŠ 𓋹snack  
 Naga|𓃶|𒀱|𓃶 𓋹 aNaKa|God 𒀭Goat Sanger𓇡 +++  
-DALḪAMUN|𓋩|𒀱|𓋹 Talisman Amun 𒀭El Hammon 𓃶 ram?  
+!|𓋩|𒀱|DALḪAMUN|𓋹 Talisman Amun 𒀭El Hammon 𓃶 ram?  
 NE||𒉈| ne: nar,ni,kúm 𓎡 |  
 ENGAR|𓇭|𒀳|Neger:garden|𓂓𓂋𓇋𓇋𓇭𓀀 APIN 𓃒 ḥaraθ rise care? -? 𓈙𓏤𓈉  
 pil|𓍑𓊮|𒉈|pir:fire! pho?  
