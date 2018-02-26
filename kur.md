@@ -3,11 +3,14 @@ KUR mega root of urbanization
 PIE qvr(t)² 𓊖  
 
 𓀠 qR(t) ⋍ great/high  
-𓈉 kur ⋍ (high)land  
-𓊎 cairn ⋍ mountain  
-𓊖 court ⋍ city (tall tell)  
-𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
-𓐍𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb  
+[[𓈉]] kur ⋍ (high)land  
+[[𓊎]] cairn ⋍ mountain (of [[grain]])
+[[𓊖]] court ⋍ city (tall tell)  
+[[𓌨]]𓌨 Kerker = gaol  vs
+[[𓌨]] Kur ⋍ care 
+[[𓂓]] Kar = work  𓊔 carne ~ provisions
+[[𒊹]] ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
+[[𓐍]]𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb  
 
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
