@@ -5,5 +5,7 @@ Unfortunately it is still a good trace marker for early urbanisation:
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)
 Samarra bowl (ca. 4000 BC) Mesopotamia
 
+The division of the skies into 4 quarters is analyzed in [[cosmolgy]] and the [[kur]] cluster.
+
 Its relationship with the following symbols needs further investigation:
 Naga 𒀱 𓃶 aNKar [[𓋹]]𓈖𓐍 eastern asiatic: WÀN 卍 MAN 卐 
