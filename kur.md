@@ -71,3 +71,6 @@ Many a Kur : Carpathian Mountains Karpaten [Kur](kur)
 ĝa 𒂷 ⇔ lu[gal](gal)  
 ZA 𒍝 𓏏𓎡𓍿 thy zain : your ⇔ teu/ton?  
 𒍝 KurTa? 𓎡𓍿𓏏 : ZA 𒍝 thy zain : your  
+
+![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)
+[[swastika]] on Samarra bowl (ca. 4000 BC) Mesopotamia
