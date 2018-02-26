@@ -8,7 +8,7 @@ PIE qvr(t)² 𓊖
 [[𓊖]] court ⋍ city (tall tell)  
 [[𓌨]]𓌨 Kerker = gaol  vs
 [[𓌨]] Kur ⋍ care 
-[[𓂓]] Kar = work  𓊔 carne ~ provisions
+[[𓂓]] Kar = work  [[𓊔]] carne ~ provisions
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
 [[𓐍]]𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb  
 
