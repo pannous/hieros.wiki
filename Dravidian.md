@@ -12,3 +12,42 @@ The Indus Valley civilisation (3,300-1,900 BCE), located in Northwestern Indian 
 
 Fish is reconstructed as "min", compare Nem=🌢 𓈖 Mean [[Menes]]~Narmer and nun=fish in semitic groups.
 𓎔 𓎛 𓇋 𓇋 𓏏 𓆛 𓏥 Nauhrith <> [[Narmer]]  or Filhith <> fillet fi'ish filth 𓊠 
+
+Very remote but recognisable connections:
+
+Tamil
+
+y und
+āta anti/not
+var wer (he who / vir = man)
+koṇṭu quando [[Pronouns]]
+naan/ēn ani: am/I 𓈖𓅱
+
+atu eṉ vīṭu 
+அது என் வீடு
+"That is my house"  
+compare [[Gypsies]] Odu=That vita:live
+
+aasiriyar Assyr: teacher 
+aRai + uL  𓂋 à inside 
+uLLE 	inside <> al hall 
+nuzh.ainthaar : entered
+avar <> wir=man
+plural kaL 𓎡[[𓎟]] all
+maaNavi 	student <> ⲙⲁⲑⲏⲧⲏⲥ mathe maat:truth
+
+
+1 one (onnu) ஒன்று  one  
+2 two (இendu) இரண்டு second / ir 儿 二 èr  
+3 three (moonu) மூன்று [man](Menge) 𓐍𓏠 (3rd person) 3 moons [☾☾☾](☾☾☾) Ϣomte some  
+4 four (naalu) நான்கு  ? 𒈾[𓈖](𓈖) naul     八 bānara=8 2*4 [𓏌](𓏌) [𓊖](𓊖) arba  
+5 five (anJu) ஐந்து panj 𓂬 (5) vs 𓂧𓇋𓏏 (5)  
+6 six (Aaru) ஆறு ?  
+7 seven (yElu) ஏழு ?  
+8 eight (ettu) எட்டு  octo  
+9 nine (onbathun) ஒன்பது  1 to 10 / 1 不 10 / 1 + 8 八bā  
+10 ten (pathun) பத்து  𓊪thun ten   𓎆𓏏  ⇔ vit-i 𓂘 pfoten / 10 Zehen 𓍿  
+
+9 + 10 pair :  
+девять dyev-yat  
+десять dyes-yat  
