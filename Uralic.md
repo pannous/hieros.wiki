@@ -1,5 +1,14 @@
 Uralic languages are clearly cognate with Eurasian:
 
+Uralic|cognate|english
+minä 	|mein…|I 
+sinä 	|thyn/Dein|you
+hän 	|he|he or she
+me 	|mir|we
+te 	|thou|you
+he 	|'hem|they
+
+
 Numbers partly ok with leading k->c->s sound shift
 
 
