@@ -136,8 +136,8 @@ Glyphs|letters|cognate|meaning
 [𓎛](𓎛)𓆰𓈖𓄏|Hr+𓆰+n |horn|horn 
 [𓇇](𓇇)[𓆤](𓆤)|Hor+𓆤|HorNeith|  symbol of [Neith](https://en.wikipedia.org/wiki/Neith)  
 [𓆤](𓆤) |[[𓆤]][𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏)|Horned Beetles|hornet bees  
-𓆤𓏏[𓏌](𓏌)𓏥|𓆤𓏏=th 𓏌=ur| 1. honeyth 2. neithţ[ur](ur)|honey / nectar 
-[𓆤](𓆤)|HorNeith|HoherNorden?| north vs [LeBint](LeBint) / LeVant  
+𓆤𓏏[𓏌](𓏌)𓏥|𓆤𓏏=th [[𓏌]]=ur| honeyth / neithţur|honey / nectar 
+[𓆤](𓆤)|HorNeith||North vs [LeBint](LeBint)~LeVant  
 [𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣|K-p-r-r|Käfer|beetle
 𓈎𓄿𓇋𓇋𓈒𓏥 |   q+air+y+𓈒𓏥{[[plural]]}|grains|grains  
 𓈎𓄿𓅱[𓊎](𓊎)|𓈎q 𓄿air 𓅱wn|cairn|cairn   
