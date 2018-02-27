@@ -190,7 +190,8 @@ ZÍZ||𒍩|emmer/wheat?|6?| work team?
 ĝa|𓎡𓍢/𓎡𓅱|𒂷|ego icke|me,mine|man,men[𒂷](𒂷)!  
 ZA|𓏏𓎡𓍿|𒍝|thy zain|your  
 RAŠ||𒆜|road|path 𒉽𒉽*pati  
-Bad|𓏱|𒁁|go bad / muert |laDY𓏏
+Bad|𓏱|𒁁|go bad / up / muert |complete,old,end ?
+TIL|𓏱|𒁁|tuer die |laDY𓏏 
 
 .ĝa [𒂷] - my (1sg sent., gen & loc)  
 .za [𒍝] -  (s) (2sg sent., gen & loc)  
