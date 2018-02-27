@@ -1,4 +1,4 @@
-Uralic languages are clearly distantly related with Eurasian:
+Uralic languages are clearly distantly related with [[Eurasian]]:
 
 Minun nimeni on Adam
 my name is Adam
