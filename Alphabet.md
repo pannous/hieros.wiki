@@ -40,26 +40,18 @@ Y|[𓏭](𓏭)|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 
 Z|[𓊃](𓊃)|Zone| zusam syn [𓍿](𓍿),ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑  
 Sh|[𓈉](𓈉)|Schanze|山ШшЩщ [𓆷](𓆷)swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[𓈋](𓈋)[𓈙](𓈙)  
 
-Is this all a German hoax from the 19th century?  
-The alphabet and the standard reading of signs were developed by French English and Semitic scolars, so it all seems genuine.  
+Each and every letter of this alphabet had an enormous influence on neighbouring countries and cultures.
+In fact around the time of the Bronze Age collapse ~1200BC the convergence with [[Akkadian]] and [[Ugaritic]] cuneiform becomes noticeable, especially [[Ugaritic]] looks almost like the Roman/Greek alphabet put into stone.
 
 Even in its early form, the Egyptian hieroglyphics system was 'almost alphabetic'. A quite small and easy to learn system of syllables, at least compared to Chinese.  
 The exact phonetic values are impossible to reconstruct, but comparative linguistics can give estimates for the dominant dialects. Even at the time when this language was still spoken most letters were clusters of similar sounds (see different values of 'a' in 'man','made','master',…)  
 For example many Egyptian words which have the character '𓃀' now have a 'b' in its derived coptic forms, or similar bh,ph,p,v,f sounds in modern variants of the word '𓃀' (all meaning ⋍leg)  
 
-* Bein | German  
-* pāy, padistān | Persian  
-* paþ[LUL] | Sumerian  
-* pod | Greek  
-* láb “leg, foot” | Hungarian  
-* ⲫⲁⲧ | Coptic  
-* Fuß | German  
-
 Likewise 𓏏 blurred into a spectrum from D, DT, DH, T, TH, S  
 
 There is a huge cluster of hundreds of derive related words in many languages (pedestrian,𐀴 𐀪 𐀷 𐀆  (ti-ri-po-de = tripod Linear A), …,)  
 
-Dr. Christian De Vartavan did a fantastic job reconstructing the pronunciation of the late stage of Egyptian. We take a somewhat different approach and try to reconstruct the early/middle forms of the signs when they were optionally readable as Complete Words, before they were reduced to syllables and phonemes.  
+Dr. Christian De Vartavan did fantastic work reconstructing the pronunciation of the late stage of Egyptian. We take a somewhat different approach and try to reconstruct the early/middle forms of the signs when they were optionally readable as Complete Words, before they were reduced to syllables and phonemes.  
 It is admitted and obvious that the consensus mechanism went a bit too far: many words in dictionaries are reduced to the common denominator and just sequences of vowels a-a-a, etc. Thus while it is custom to treat determinants as silent signs, we treat them mostly as voiced infixes / suffixes.  
 
 A modern pendant would be:  
