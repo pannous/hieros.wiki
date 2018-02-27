@@ -13,11 +13,13 @@ first-person [[Pronouns]] ego/moin <>  kʰɲom ~ 𓎡𓈖𓅱
 
 It belongs to the Eurasian superfamilies which use m,w,n,g for first person consonants, but not say b,l,r,t (at least not in a leading position). Like "mama" it might be anatomically prewired though.
 
-Connecting these distant languages seems a bit far-fetched but the [Turbino phenomenon](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and the rapid extension of the [copper Revolution](Home), as well as millennia of proto-indo-european diffusion or even common roots give scenarios in which it is suddenly not a coincidence when the biggest city on Earth in the Middle Ages was called Ankor Wat <> 𓋹[[𓊖]][[kur]]🌢. 
+Connecting these distant languages seems a bit far-fetched but the [Turbino phenomenon](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and the rapid extension of the [Copper Revolution](Home), as well as millennia of proto-indo-european neighborhood give scenarios in which some diffusion or even common roots of IE and Khmer are plausible. Suddenly it might not be a coincidence when the biggest city on Earth in the Middle Ages was called [Ankor Wat](https://en.wikipedia.org/wiki/Ankor_Wat) <> [[𓋹]][[𓊖]][[kur]]🌢. 
 [Kor](kur) is without a doubt the most recognisable international name for cities.
 
-/proh 	[nuh](Reflexives) 	tʰ-ʋəː kaː 	lʔɑː/
-boy 	that 	[[work]] 		good
+Example Khmer:
+
+/proh 	[nuh](Reflexives) 	tʰ-ʋəːkaː 	lʔɑː/
+boy 	[DEM](Reflexives) 	[[work]] 	good
 'That boy works well'
 
 /kʰɲom 	daə 	tɨw 	pʰsaː/ 	  	
