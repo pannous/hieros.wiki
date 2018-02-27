@@ -4,11 +4,14 @@ PIE qvr(t)² 𓊖
 
 𓀠 qR(t) ⋍ great/high  
 [[𓈉]] kur ⋍ (high)land  
-[[𓊎]] cairn ⋍ mountain (of [[grain]])
+[[𓊎]] cairn ⋍ mountain:
+[[𓈎]]𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns
 [[𓊖]] court ⋍ city (tall tell)  
+[[𓉗]]𓏏𓏏𓈉 quarry / Hütte
 [[𓌨]]𓌨 Kerker = gaol  vs
 [[𓌨]] Kur ⋍ care 
-[[𓂓]] Kar = work  [[𓊔]] carne ~ provisions
+[[𓂓]] Kar = work  
+[[𓊔]] carne ~ provisions
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
 [[𓐍]]𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb  
 [[𓊻]] necropolis(?) [[𓊹]]𓌨𓂋𓈉 
