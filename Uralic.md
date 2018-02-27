@@ -1,4 +1,7 @@
-Uralic languages are clearly cognate with Eurasian:
+Uralic languages are clearly distantly related with Eurasian:
+
+Minun nimeni on Adam
+my name is Adam
 
 Numbers partly ok with leading k->c->s sound shift
 
