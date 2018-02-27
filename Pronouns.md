@@ -4,7 +4,7 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 
 |	Person	| Sign	| Suffix 	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
-1st s. 		|[𓇋](𓇋)	|-ı͗ 	|𓍢𓇋 wı͗ 		|I,je,ich,we,wo,[𓅱](𓅱),me,my  
+1st s. 		|[𓇋](𓇋)	|-ı͗ 	|𓍢𓇋 wı͗ 		|I,je,ich / we,wo,[𓅱](𓅱),me,my  
 2nd s.m. 	|[𓎡](𓎡)	|-qu 	|𓏏𓍢 tu 		|you / thou,tu,Du  
 2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,Deine  
 3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|phe,phis,son,sein,su[𓍢](𓍢)  
