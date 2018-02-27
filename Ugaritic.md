@@ -27,7 +27,7 @@ R|𐤓|𓂋𓁶 |𐎗|RASHAn|R 𓂋𐎚 L|Rn|Ration rake
 S|𐤑|𓋴|𐎒|SAMKAr|σ|𐎕Zade|𐎌 SHI'N 7  𐎘𐎘sis:6 𐎘thres:3 𐎋Car 𒐼SAR * star 𐎃cThaar sPhere  
 T|𐤕|𓏏|𐎚|TO|†TET 𐎉 |𒁹 tišh|T / R / L / N ! (sic's) 𒁹 dáš  𐎃 *Thaar 𐎅 ThrEes  
 U|𐤅|𓁹𓏌𓅱𓍢|𐎆|WOUVL|WAW||und ohne oder and  ʾu 𐎜 wUr  𓅨vr
-V|𐤅|𓆑𓅳𓇌 |𐎁𐎊|*VYOD|||𐎁bd/v *DVY *DEFyGHIJK devide tzwei  多duō.viel  
+V|𐤅|𓆑𓅳𓇌 |𐎁𐎊|*VYOD|||𐎁bd/v *DVY 多duō.viel  
 W|𐤅|𓊪𓆷?|𐎜 |Wu Pho|ʾuu |𐎆|𐎜 pUr ↔ 𐎁 B 𐎄DELTA  𓅨vr
 X |𐤎|𓏴|𐎈|xHOTA 🕂|ḥ ħ ח|↔|cross-hair 🕂 !  vs 𐎉 TET TODT🕇  
 Y|𐤅|𓏭|𐎊|YOD|𓇋𓇋YJI |*dvY𐎆|zweiy devide Y !  6? ↔ 𐎛 fir  
