@@ -192,8 +192,8 @@ hieroglyps|transcribed|suggested|english
 [𓇋](𓇋)𓏏𓆑𓀀 |[𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 | ★feathav  | father  
 [𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |𓅓=M 𓅱=ⲱ 𓏏=t|  Muta (Gaia)|Mother (Nature)|  
 [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)|𓈖=N 𓏏=T 𓂋=R 𓏯| Nνture| (Mother) vulture |  
-[𓅭](𓅭)| sA' | [χήν](Genesis) | son  
-[𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAt?|daughter 𓅭=duck𓏏=ta  
+[𓅭](𓅭)| sA' | [χήν](Genesis) x̌aŋ| son  
+[𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAta/[δ](demi)Ata ?|daughter 𓅭=duck𓏏=ta  
 
 Crazy, but possible. If nothing else a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact giving its relative simplicity in [Grammar](Grammar) and it's central position in the language families every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible.  
 
