@@ -18,3 +18,5 @@ te [ha](Hase).l - to eat
 2.ps 	|tu keres| 	tumen keren
 3.ps 	|jov kerel| 	jon keren
 
+past tense with +d just like English or some Egyptian:
+past conditional - tu kerďalas (ker + **d** + 'al + as)
