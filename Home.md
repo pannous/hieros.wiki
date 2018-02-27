@@ -1,6 +1,6 @@
-*Traces of Old Egyptian in Eurasian languages*  
+## Traces of Old Egyptian in Eurasian languages
 
-Historical Context:
+### Historical Context
 
 To linguists in the 19th centuries it came as a revelation when they discovered that the old Persian and Sanscrit words for family members were virtually identical to [European](PIE) variants:  
 
