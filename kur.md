@@ -93,6 +93,11 @@ Kurie Girly
 
 𒆹 𒆺 𒆻 𒆼 𒆽 𒆾 𒆿 𒇀 𒇁 𒇂 𒇃 𒇄 𒇅 𒇆 𒇇 𒇈 𒇉 𒇊 𒇋 𒇌 𒇍 𒇎 𒇏 𒇐 𒇑 𒇒 𒇓 𒇔 𒇕 𒇖 𒇗 𒇘 𒇙 𒇚 𒇛 𒇜 𒇝 𒇞 𒇟 𒇠 𒇡 𒇢 𒇣 𒇥 𒇦 𒇧 𒇨 𒇩 𒇪  
 
+![](https://user-images.githubusercontent.com/516118/36750077-e6a3097e-1bfc-11e8-98ee-4e9021c8bccd.png)
+KAR 'uru' Uruki … grain ≠ ?
+𒅗 ~ raŝ 𓂋 ear eye ratio: ration mouth face 
+𒅘 𒅙 𒅚 𒅛 𒅜 𒅝 𒅞 𒅟 𒅠 𒅡 𒅢 𒅣 𒅤 𒅥 𒅦 𒅧 𒅨 𒅩 𒅪 𒅫 𒅬 𒅭 𒅮 𒅯 𒅰 𒅱 𒅲 𒅳 𒅴 𒅵 𒅶 𒅷 𒅸 𒅹 𒅺 𒅻 𒅼 𒅽 𒅾 𒅿 𒆀 𒆁 𒆂 𒆃 𒆄 𒆅 𒆆 𒆇 𒆈 𒆉 𒆊 𒆋 𒆌
+
 Many a Kur : Carpathian Mountains Karpaten [Kur](kur)  
 
 ĝa 𒂷 [𓎡](𓎡)𓍢/𓎡𓅱 ego icke : me mine ⇔ man,men [𓀀](𓀀) 𒂷 ⇔ gamma?  ⇔ ger/man?  
