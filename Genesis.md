@@ -7,7 +7,7 @@ The Genesis of the Egyptian (and [PIE](PIE)) family is deeply rooted in a bird c
 𓅭𓏏 daughter  (Duck+ta)  
 [𓄿](𓄿) Aar(n) Air, a writing for [Sky](𓇯) Father [𓊪](𓊪)[𓏏](𓏏)[𓎛](𓎛)𓀭  [𓄿](𓄿) Häher Herr Er  
 𓅮 Photer 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥  'primeval God'  
-𓅬 Cyneth 𓌢𓈖𓏏𓁐 vs  Co-naith [𓄟](𓄟)𓄠𓋤 Kinders kin 𓎂⋍[𓊃](𓊃)⋍𓎃⋍𓋩⋍[𓋹](𓋹) synkh  
+𓅬 Cyneth 𓌢𓈖𓏏𓁐 vs  CoNaith [𓄟](𓄟)𓄠𓋤 Kinders kin 𓎂⋍[𓊃](𓊃)⋍𓎃⋍𓋩⋍[𓋹](𓋹) synkh  
 𓅬 Cwyneth 𓌢𓈖𓏏𓁐 Twin ⇔ Cwyn Queen Swan 𓅬 vs [𓃟](𓃟)  
 𓋴𓅁 Head of family   Shaman? [Gamos](Hiros-Gamos) Gon?  
 Gentei χήν γynhth 𓋴𓅱𓎛𓏏[𓆇](𓆇)  
