@@ -214,7 +214,7 @@ Crazy, but possible. If nothing else a fabulous mnemonic which makes Egyptian mo
 … common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = son of the sun = ★sonray? 
 
 Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, i.e. [𓂣](𓂣)[𓉻](𓉻)[𓄿](𓄿) = a.a.a  (magnify)  
-We offer working hypothesis and phonetic for most signs outsite the alphabet, also for as of yet silent [Determinants](Determinants). Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 in 'father' should be reduced to a mere 'it' as in some modern dictionaries.  
+We offer working hypothesis and phonetic readings for most signs outsite the alphabet, including yet silent [Determinants](Determinants). Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 in 'father' should be reduced to a mere 'it' as in some modern dictionaries.  
 
 This obviously needs further work, but the case should be reopened.  
 
