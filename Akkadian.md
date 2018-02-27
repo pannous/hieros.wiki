@@ -197,6 +197,8 @@ bar|𓌢 |𒈦|barata: brother!! 𒈦bar+ta𒈦!
 bar|𓌢 |𒈦|bar: block/bind|down
 bar||𒈦|para/past (beyond/future)
 mas||𒈦|much ! Mazdar ~ Adar
+wr||𒌋|war
+ptr||𒌋|petra:stone,batterl,further
 
 .ĝa [𒂷] - my (1sg sent., gen & loc)  
 .za [𒍝] -  (s) (2sg sent., gen & loc)  
