@@ -1,0 +1,7 @@
+Dravidian shares strong areal features with the Indo-Aryan languages, which have been attributed to a substratum influence from Dravidian.[38]
+
+Dravidian languages display typological similarities with the Uralic language group, suggesting to some a prolonged period of contact in the past.[39]
+
+
+
+In the early 1970s, the linguist David McAlpin produced a detailed proposal of a genetic relationship between Dravidian and the extinct Elamite language of ancient [[Elam]] (present-day southwestern Iran).[46] The Elamo-Dravidian hypothesis was supported in the late 1980s by the archaeologist Colin Renfrew and the geneticist Luigi Luca Cavalli-Sforza, who suggested that Proto-Dravidian was brought to India by farmers from the Iranian part of the Fertile Crescent.[47][48] (In his 2000 book, Cavalli-Sforza suggested western India, northern India and northern Iran as alternative starting points.[49]) However, linguists have found McAlpin's cognates unconvincing and criticized his proposed phonological rules as ad hoc.[50][51][52] Elamite is generally believed by scholars to be a language isolate, and the theory has had no effect on studies of the language.[53]
