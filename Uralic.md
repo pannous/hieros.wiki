@@ -1,6 +1,7 @@
 Uralic languages are clearly cognate with Eurasian:
 
 Uralic|cognate|english
+-|-|-
 minä 	|mein…|I 
 sinä 	|thyn/Dein|you
 hän 	|he|he or she
