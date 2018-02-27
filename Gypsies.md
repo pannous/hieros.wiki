@@ -7,7 +7,7 @@ Interestingly Roman(ⲣⲱⲙⲓ) in coptic means human.
 
 as they belong to the indo-european stuff we can recognise parts of that language:
 
-present imperative - ker! <> work [[𓂓]]
+present imperative - ker! <> [[𓂓]] kar = work 
 
 te ker.el -to do <> [[𓂓]] <> kardan karman …  "takecare"  suffix -l 3rd person
 te [ha](Hase).l - to eat
