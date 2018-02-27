@@ -51,3 +51,5 @@ maaNavi 	student <> ⲙⲁⲑⲏⲧⲏⲥ mathe maat:truth
 9 + 10 pair :  
 девять dyev-yat  
 десять dyes-yat  
+
+вять <> bathun?
