@@ -1,6 +1,6 @@
 Uralic languages are clearly cognate with Eurasian:
 
-Numbers ok with leading k->c->s sound shift
+Numbers partly ok with leading k->c->s sound shift
 
 
 |NR|names|cognates|
