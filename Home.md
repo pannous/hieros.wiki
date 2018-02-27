@@ -27,13 +27,15 @@ This (re)discovery lead to well established theories of [proto-indoeuropean](PIE
 First we take a step back to the region where the PIE journey began:  
 The countries surrounding the black sea.  
 
-![copper king homeland](https://user-images.githubusercontent.com/516118/36067430-670c7c6e-0ebd-11e8-9071-702100d3314b.png)  
-In 5000BC the **Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture)** pioneered advanced copper technology, in 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artefacts than all other sites of that time combined, turning a formerly egalitarian society into a more violent one lead by an **elite**.  
 ![https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)  
+In 5000BC the **Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture)** pioneered advanced copper technology, in 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artefacts than all other sites of that time combined, turning a formerly egalitarian society into a more violent one lead by an **elite**.  
 
 
 Varna King, Romania ⋍4000BC  
 ![https://user-images.githubusercontent.com/516118/34747926-924bb1ba-f59a-11e7-90ab-0b95a206ff58.png](https://user-images.githubusercontent.com/516118/34747926-924bb1ba-f59a-11e7-90ab-0b95a206ff58.png)  
+
+
+![copper king homeland](https://user-images.githubusercontent.com/516118/36067430-670c7c6e-0ebd-11e8-9071-702100d3314b.png)  
 Danube copper kings conquering the world.  
 
 Only recently has the caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artefacts from Sumer than the whole rest of Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. Central to this revolution were a bag of inventions, including *metallurgy*, *brewing*, proto-*writing*, *kingship* and the ***sail*** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The horse/donkey/bull**cart** appeared about the same time. This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) reached Egypt comparatively late, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. History often progresses in rising tides, but sometimes it spills over the world like a tsunami. This new dramatic wave reached remote China a thousand years later, the real push there came with the chariots.  
