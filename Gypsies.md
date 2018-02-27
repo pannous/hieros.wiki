@@ -12,7 +12,7 @@ te [ha](Hase).l - to eat
 
 [[pronouns]] are quite European:
 
-| person | sg |	pl |
+| person | singular |	plural |
 |--------|----|----|
 1.ps 	|me kerav| 	a[[men]] keras
 2.ps 	|tu keres| 	tumen keren
