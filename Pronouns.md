@@ -82,7 +82,7 @@ Also note the [pluralis maiestatis](https://en.wikipedia.org/wiki/Royal_we)​
 We [𓅱](𓅱) 我  
 Dein 𓏏𓈖 𓍿[𓈖](𓈖) Shenǐ 你  
 
-Looking at [Uralic](https://en.wikipedia.org/wiki/Finnish_grammar) the idea of a [[Nostratic]] core structure seems very plausible.
+Looking at [Uralic](https://en.wikipedia.org/wiki/Finnish_grammar), the idea of a [[Nostratic]] core structure seems very plausible.
 
 Contrast this beautiful alignment with [Turk](Turk) grammar.  
 
