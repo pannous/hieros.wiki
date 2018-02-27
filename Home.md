@@ -211,7 +211,7 @@ hieroglyps|transcribed|suggested|english
 [𓅭](𓅭)| sA' | [χήν](Genesis) x̌aŋ| son  
 [𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAta/[δ](demi)Ata ?|daughter 𓅭=duck𓏏=ta  
 
-Crazy, but possible. If nothing else a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact given its relative simple [Grammar](Grammar) and it's central position in the language families every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible.  
+Crazy, but possible: The suspicious looking 𓅭=duck is part of the [Indo-European vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary), i.e. in Persian duck = ordak . If nothing else a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact given its relative simple [Grammar](Grammar) and it's central position in the language families every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible.  
 
 … common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = son of the sun = ★sonray? 
 
