@@ -1,6 +1,16 @@
-Black = Khmer  (vs Red Khmer) ⇔ Khr 𓐍 Gray ⇔ Kala = black  
+Black = Khmer 𓆎𓅓𓏜  (vs Red Khmer) 
 
-Khmer, «Kaiman» name of [human](Human) / Egypt(ians)  
+Khm𓏜, «Kaiman» name of [human](Human) 𓆎𓏏𓀀𓁐𓏥 / Egypt(ians) 𓆎𓏏𓊖𓏏
+
+Black Chemie/Magie Kummer ⇔  char 𓌨 care 𓐍 khr 𓐍 Gray ⇔ Kala = black  
+
+𓎼𓅓𓏏 gmert: black ibis
+[[𓌻]]𓁷 hmer: black stork
+𓈖𓂋𓐍𓅓 narkom: black-fear
+
+
+
+Asche [[𓆈]] Echse 𓆎[[𓅓]] Egypt
 
 𓆎 𓅓 𓏜 ∑ kommt : total up, amount to, complete, put an end to, pay (to), profit, duty  
 ∑ compute, comme, kommt zu ... macht Zusammen, Summe, count, compter ⇔ censor  
