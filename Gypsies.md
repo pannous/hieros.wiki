@@ -22,3 +22,5 @@ te [ha](Hase).l - to eat
 
 past tense with +d just like English or some Egyptian:
 past conditional - tu kerďalas (ker + **d** + 'al + as)
+
+Romani is a free word order language[20] and that it allows for theme-rheme structure, similarly to Czech or Hebrew, and that in some Romani dialects in East Slovakia, there is a tendency to put a verb at the end of a sentence.
