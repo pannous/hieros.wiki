@@ -25,6 +25,7 @@ PIE qvr(t)² 𓊖
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 
+𒆳 KUR land
 𒆠 KI kurth earth  ⇔ 𒌵𒆠 Urkidu akkadû  
 𒊮 cœur še ŠÀ [heart](heart) center  
 𒃼 Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigugar=Tigris  
