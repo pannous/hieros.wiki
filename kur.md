@@ -60,10 +60,15 @@ PIE qvr(t)² 𓊖
 
 Other famous Kars 𓊖 (cities):
 
-[Karbul](https://en.wikipedia.org/wiki/Kabul)
-[Merkar](https://en.wikipedia.org/wiki/Mehrgarh)
+[Kar.bul](https://en.wikipedia.org/wiki/Kabul)
+[Mer.kar](https://en.wikipedia.org/wiki/Mehrgarh) => Mehrgarh
+[Kar.appa](https://en.wikipedia.org/wiki/Harappa) => Harappa near Afghanistan
+[Rakhi.kar](https://en.wikipedia.org/wiki/rakhigarhi) => rakhigarhi
+[sot.kar.kar](https://en.wikipedia.org/wiki/sotka_koh) => sotka koh
 [[Ankara]]
 [Kuru](https://en.wikipedia.org/wiki/Kuru_Kingdom) (Sanskrit: कुरु) etc etc … ...
+
+Somehow in India Kara became Pura [[𓉐]] -> Singapure (kar.port -> harbor?)
 
 قاعدة Qaida = basis / fundament
 [[Nyssa]]
