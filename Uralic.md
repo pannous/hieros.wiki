@@ -8,8 +8,8 @@ Numbers partly ok with leading k->c->s sound shift
 1| ük, ej  | ek ein
 2|kekta|second
 3|kolmi|𓐍𓂸𓏏 Ϣomte (?)
-4|nilji| 𓈖 see [[Tamil]] …
-5|witti|~phünti
+4|nilji| 𓈖 see [[Dravidian]] naalu …
+5|witti|~phünti 𓂧𓇋𓏏 χditi
 6|kotti|~secti
 7|sejptä|sept:seven
 8|kakta|octo/acht:eight
