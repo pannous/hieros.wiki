@@ -1,4 +1,4 @@
-KUR mega root of urbanization  
+KUR international mega root of urbanization  
 
 PIE qvr(t)² 𓊖  
 
