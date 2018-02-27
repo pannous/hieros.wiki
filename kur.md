@@ -56,11 +56,14 @@ PIE qvr(t)² 𓊖
 
 
 [Kor](kur) is without a doubt the most recognisable international name for cities, possibly even reaching to the biggest city on Earth in the Middle Ages:
-អង្គរវត្ត Angkor Wat ([[Khmer]]:  "Capital Temple") <>  𓋹[[𓊖]][[kur]]🌢. 
+[Karbul](wiki:Kabul)
+[Merkar](wiki:)
 [[Ankara]]
+អង្គរវត្ត Angkor Wat ([[Khmer]]:  "Capital Temple") <>  𓋹[[𓊖]][[kur]]🌢. 
 قاعدة Qaida = basis / fundament
 [[Nyssa]]
 [Kuru](https://en.wikipedia.org/wiki/Kuru_Kingdom) (Sanskrit: कुरु) etc etc … ...
+
 
 PIE kwer² ⇨ warka = uruk  
 Kerker  
