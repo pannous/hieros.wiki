@@ -10,6 +10,10 @@ Reflexive & Interrogative [Pronouns](Pronouns)
 𓏏 𓆑 𓄿 dieser (dort) that (over there)  
 𓏇 𓏏 𓏏 𓏛 like that  
 
+𓈖 𓏏 
+1) ante
+2) 𓈖 nar nam nämä nämliche : these
+
 |hieroglyphs|x|meaning|cognates|  
 |-----------|-|-------------|--------|  
 𓈖 𓏏 𓏏||that|anthat ⇔ ante  
