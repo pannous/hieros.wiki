@@ -9,3 +9,6 @@ In the early 1970s, the linguist David McAlpin produced a detailed proposal of a
 Dravidian is one of the primary language families in the [[Nostratic]] proposal, which would link most languages in North Africa, Europe and Western Asia into a family with its origins in the Fertile Crescent sometime between the last Ice Age and the emergence of proto-Indo-European 4–6 thousand years BCE. However, the general consensus is that such deep connections are not, or not yet, demonstrable.
 
 The Indus Valley civilisation (3,300-1,900 BCE), located in Northwestern Indian subcontinent, is often identified as having been Dravidian.[57] Cultural and linguistic similarities have been cited by researchers Henry Heras, Kamil Zvelebil, Asko Parpola and Iravatham Mahadevan as being strong evidence for a proto-Dravidian origin of the ancient Indus Valley civilisation.[58][59] The discovery in Tamil Nadu of a late Neolithic (early 2nd millennium BCE, i.e. post-dating Harappan decline) stone celt allegedly marked with Indus signs has been considered by some to be significant for the Dravidian identification.[60][61]
+
+Fish is reconstructed as "min", compare Nem=🌢 𓈖 Mean [[Menes]]~Narmer and nun=fish in semitic groups.
+𓎔 𓎛 𓇋 𓇋 𓏏 𓆛 𓏥 Nauhrith <> [[Narmer]]  or Filhith <> fillet fi'ish filth 𓊠 
