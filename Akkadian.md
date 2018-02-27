@@ -8,7 +8,7 @@ A|[𓂝](𓂝)|𒀉| á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo
 b|[𓃀](𓃀)|𒁇|𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata 2𒋰𒋻part paþ-half/pâshał  𒀊abu=vater 𒈨!  
 c|[𓍿](𓍿)|𒄑| 'CIS' GIŠ|toe tau cedar 𐎣 Ka 𓂓  𒆪 ku qú tu  
 D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ do|𒀸àš 𓈖ina 𓂋rù/rum  
-δ|[𓂧](𓂧)|𒋗| šú  |手shǒu cheiro  
+δ|[𓂧](𓂧)|𒋗| šú semi<>[[demi]] |手shǒu cheiro  
 E|[𓇋](𓇋)|𒂊|say vs 𓆑  
 F|[𓆑](𓆑)[𓇋](𓇋)|𒄿| fei/ia=5|𒉺first,phr foot=𒉺𒋫   𒀜(f)ad'a=father  
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
