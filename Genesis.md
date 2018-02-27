@@ -3,7 +3,7 @@
 The Genesis of the Egyptian (and [PIE](PIE)) family is deeply rooted in a bird cult:  
 
 𓅐 Mother 𓅓=M 𓅱=U 𓏏=T' 𓅐  
-𓅭[𓇳](𓇳) Son  𓅬 sin @ Persian  
+𓅭[𓇳](𓇳) Son  𓅬 sin @ Persian  haṁsáḥ "goose" <> sA
 𓅭𓏏 daughter  (Duck+ta)  
 [𓄿](𓄿) Aar(n) Air, a writing for [Sky](𓇯) Father [𓊪](𓊪)[𓏏](𓏏)[𓎛](𓎛)𓀭  [𓄿](𓄿) Häher Herr Er  
 𓅮 Photer 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥  'primeval God'  
