@@ -2,6 +2,7 @@
 
 Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the gates of Sumeria and Egypt, but that they went straight through them. Either by forming the founding brotherhood of the international elite (which is depicted in Egyptian or Armana letters), or at the very least being in continuous strong contact with the ancient superpowers, leaving tremendous marks on all languages of Eurasia [and Egypt](Highlights).  
 
+[Indo-European_vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary)
 
 Genetic homeland:  
 ![image](https://user-images.githubusercontent.com/516118/34798436-5a1743aa-f65c-11e7-94a8-0f7ecaf3addf.png)  
