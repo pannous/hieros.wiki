@@ -50,6 +50,10 @@ PIE qvr(t)² 𓊖
 𒆸 [GUR](gur)4 (KUR4) (BIG|GAP!!)  𒆼 Gar HA …  
 𒆸𒆹𒆺𒆻𒆼𒆽𒆾𒆿𒇀𒇁𒇂𒇃𒇄𒇅𒇆𒇇𒇈𒇉𒇊𒇋𒇌𒇍𒇎𒇏𒇐𒇑𒇒𒇓𒇔𒇕𒇖𒇗𒇘𒇙𒇚𒇛𒇜𒇝𒇞𒇟𒇠𒇡𒇢𒇣𒇤𒇥𒇦𒇧𒇨𒇩𒇪  
 
+
+[Kor](kur) is without a doubt the most recognisable international name for cities, possibly even reaching to the biggest city on Earth in the Middle Ages:
+អង្គរវត្ត Angkor Wat ([[Khmer]]:  "Capital Temple") <>  𓋹[[𓊖]][[kur]]🌢. 
+
 PIE kwer² ⇨ warka = uruk  
 Kerker  
 Kurie Girly  
