@@ -122,33 +122,37 @@ Sumerian / akkadian cuneiform is notorious for having sometimes half a dozen rea
 
 It is impossible to reconstruct the exact phonetic reading, which probably varied within dialects and centuries, so all we can do is align the consonant letters with their cognates:  
 
-[𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣 K-p-r-r Käfer (beetle)  
-[𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋) Amur [𓌹](𓌹)+M+R  admire marry … (love)  
-[𓆤](𓆤) Biene [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  b+i/e+𓅱 ⋍ bee  
-[𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) bien = sweet ⇔ bonbon (𓃀:Bein 𓈖:Nil)  
-[𓎛](𓎛)𓆰𓈖𓄏 horn   Hr+𓆰+n  
-[𓇇](𓇇)[𓆤](𓆤) HorNeith  symbol of [Neith](https://en.wikipedia.org/wiki/Neith)  
-[𓆤](𓆤) Horned Beetles [𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏) bees  
-𓆤 𓏏 [𓏌](𓏌) 𓏥 1. honeyth 2. neithţ[ur](ur) nectar  
-[𓆤](𓆤) HorNeith Symbol of North vs [LeBint](LeBint) / LeVant  
-[𓊎](𓊎) cairn 𓈎 𓄿 𓅱 𓏘  (q+air+wn)  
-𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 grains   q+air+y+𓈒𓏥  
-[𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠) great  q+air+u+t  
-𓋴𓂋𓃱 giraffe Γ+R+𓃱 (𓋴 soft Γamma gsh like giant)  
-[𓏱](𓏱) Mord mortal … [𓅓](𓅓)𓏱[𓏏](𓏏)  M+𓏱+t  
-[𓂜](𓂜)[𓈖](𓈖) None, mano, no, nay  [𓂜](𓂜)[𓏏](𓏏) not, nada, njet  
-[𓂓](𓂓)𓂓 ★kwerkar work  
-[𓊖](𓊖) ★Court (city quarters)  
-[𓄣](𓄣) Heart / Lieb  (4 supporting spellings)  
-[𓉡](𓉡) Hathor = [𓉗](𓉗)hut+[𓅃](𓅃)hor(us)  
-[𓉗](𓉗) hut 1. house 2. die Hut (protection) ⇔ hotel...  
-𓉗 𓏏 𓏏 𓈉 Hütte (mine)  
-[𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |roof| "top.hut" ⇔ Obhut  
-𓉗 ★quarters [𓊖](𓊖) see [Numbers](Numbers)  
-𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪  (Law) Courts "Great House"  
-𓉗 quarry ⇔ 𓈎𓅱𓂋𓏤 gold miner ⇔ chyros  
-[𓉡](𓉡) Hathor ⇔ Hüter(Protector) of Horus and  
-Herds [𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥)[𓃒](𓃒) H+AI+R+D+[𓏥](𓏥)  
+remember:  (𓃀:Bein 𓈖:Nil)  
+
+Glyphs|letters|cognate|meaning
+--|--|--|--|
+[𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋)|[𓌹](𓌹)+M+R|Amur marry|admire love …
+[𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨 |b+i/e+𓅱[𓆤](𓆤)|Biene|bee  
+[𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) |b+𓇜+n| bien ⇔ bonbon|sweet
+[𓎛](𓎛)𓆰𓈖𓄏|Hr+𓆰+n |horn|horn 
+[𓇇](𓇇)[𓆤](𓆤)|Hor+𓆤|HorNeith|  symbol of [Neith](https://en.wikipedia.org/wiki/Neith)  
+[𓆤](𓆤) |[[𓆤]][𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏)|Horned Beetles|hornet bees  
+𓆤𓏏[𓏌](𓏌)𓏥|𓆤𓏏=th 𓏌=ur| 1. honeyth 2. neithţ[ur](ur)|honey / nectar 
+[𓆤](𓆤)|HorNeith|HoherNorden?| north vs [LeBint](LeBint) / LeVant  
+[𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣|K-p-r-r|Käfer|beetle
+𓈎𓄿𓇋𓇋𓈒𓏥 |   q+air+y+𓈒𓏥{[[plural]]}|grains|grains  
+𓈎𓄿𓅱[𓊎](𓊎)|𓈎q 𓄿air 𓅱wn|cairn|cairn   
+[𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠)|q+air+u+t|great(f.)|great,big …    
+𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γsh like giant |giraffe
+[𓅓](𓅓)𓏱[𓏏](𓏏)|M+𓏱+t|mord,mortal,moot|die …
+[𓂜](𓂜)[𓈖](𓈖)|N.n|None, mano, no, nay|none, no, …
+[𓂜](𓂜)[𓏏](𓏏)|not, nada, njet|no, not, …
+[𓂓](𓂓)𓂓|Ka| ★kwerkar: werk, ergo …| kar = work in Persia
+[𓊖](𓊖)|[[sic]]| ★Court| city quarters
+[𓄣](𓄣)| 4 supporting spellings:|Heart / Lieb| heart
+[𓉡](𓉡)|[𓉗](𓉗)hut+[𓅃](𓅃)hor(us)|Hathor|Hathor 
+[𓉗](𓉗)|ht|1. hut  2. die Hut|1. house 2. protection ⇔ hotel...  
+[𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |top.hut| Obhut |roof
+𓉗|suggested ht=>| ★quarters| [𓊖](𓊖) see [Numbers](Numbers)  
+𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪|(q)hout𓏥 (g)veryt|House Gvreat|(Law) Courts "Great House"
+𓉗𓏏𓏏𓈉|hut.t.t|die Hütte| mine
+𓈎𓅱𓂋𓏤|𓈎q 𓅱u r𓂋𓏤 qur𓏤|𓉗,quarry,chyros |gold miner 
+[𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥)[𓃒](𓃒)|H+AI+R+D+[𓏥](𓏥)|Herden|herds
 
 Is this all a German hoax from the 19th century? The alphabet and the standard reading of signs were developed by French, English and Semitic scolars, so it all seems genuine.  
 
@@ -156,19 +160,27 @@ This Discovery is not entirely new, Dr. Christian De Vartavan, head of the Armen
 
 Egyptian could be related to Afro-Asiatic *and* Eurasian languages.  
 
-Once it is accepted there is that there is a connection between Egyptian and European languages, we can postulate that '𓃀' b belongs to the ultra-preserved European 'pod'-cluster (all meaning 'leg'):  
+In order to appreciate the deep relationship which goes beyond lexical interbreeding, one needs to study the [Grammar](Grammar). It seems surprisingly compatible with Indo European. No feature of the grammar forbids a common ancestry, many similarities corrobate one.  
 
-𓃀 b  
-پَا‎ pā (persian)  
-pod (greek) ⇔ boot, feet  
-la pierna (spanish)  
-láb  (hungary)  
-lab⋍leg (english)  
-Bein  (german)  
-b 𓃀  
+Once it is accepted there is that there is a connection between Egyptian and European languages, we can postulate that '𓃀' b belongs to the ultra-preserved [[Eurasian]] 'pod'-cluster (all meaning 'leg'):  
+
+cognate|language
+--|--
+پَا‎ pā| Persian  
+pāy, padistān | Persian  
+𒉽𒄬Pa… | Sumerian  
+pod | Greek  
+ⲫⲁⲧ | Coptic  
+la pierna | Spanish  
+láb | Hungarian 
+Bein | German   
+b…𓃀 | Egyptian 
+
+Related english words: 
+𓃀 boot, lab~leg, and hundred other derived terms in this cluster.
 
 At this stage it is too early to assess which of the European cognates matches best the Egyptian variant.  
-And when exactly was 𓃀 read as something similar to Bein, pierna, pā, pod, 𒉽𒄬, PapHalf, PaDemi, 𒁇 bar par, 𒈦 ban … ?  
+And when exactly was 𓃀 read as something similar to Bein, pierna, pā, pod, 𒉽𒄬, PapHalf, PaDemi, 𒁇bar 𒈦pár  … ?  
 
 1) during the [formation period](https://en.wikipedia.org/wiki/A-Group_culture) as suggested above  
 2) constantly as one reading among several  
@@ -179,12 +191,12 @@ And when exactly was 𓃀 read as something similar to Bein, pierna, pā, pod, �
 Given the antiquity of sanskrit and its astonishing similarity to western languages, all seem possible.  
 
 The influence of written letters on spoken vernacular has probably been underestimated.  
-Ever repeating recitations can shift whole languages.  
+Ever repeating recitations can preserve or shift whole languages.  
 
 Remember the persian words for mother and father?  
 Here are the (deified) Egyptian variants:  
 
-Because the original phonetics are impossible to reconstruct, the suggested reading must be consumed with salt (though not arbitrairy).  
+Because the original phonetics are impossible to reconstruct, the suggested reading must be consumed with fine Sahara salt (though not arbitrairy).  
 
 hieroglyps|transcribed|suggested|english  
 --|--|--|--  
@@ -195,27 +207,18 @@ hieroglyps|transcribed|suggested|english
 [𓅭](𓅭)| sA' | [χήν](Genesis) x̌aŋ| son  
 [𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAta/[δ](demi)Ata ?|daughter 𓅭=duck𓏏=ta  
 
-Crazy, but possible. If nothing else a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact giving its relative simplicity in [Grammar](Grammar) and it's central position in the language families every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible.  
+Crazy, but possible. If nothing else a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact given its relative simple [Grammar](Grammar) and it's central position in the language families every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible.  
 
-… common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = ★sonray = son of the sun  
+… common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = son of the sun = ★sonray? 
 
 Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, i.e. [𓂣](𓂣)[𓉻](𓉻)[𓄿](𓄿) = a.a.a  (magnify)  
-Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 should be reduced to a mere 'it' as in some modern dictionaries.  
+We offer working hypothesis and phonetic for most signs outsite the alphabet, also for as of yet silent [Determinants](Determinants). Similarily we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 in 'father' should be reduced to a mere 'it' as in some modern dictionaries.  
 
-This obviously needs further work, but the case of [Determinants](Determinants) should be reopened.  
+This obviously needs further work, but the case should be reopened.  
 
 In the past linguists focussed on demonstrating that Semitic languages are the mothers of Egyptian. In the future it should be reexamined whether some fathers came from further north. Even before the arrival of the charriot.  
 
-For the German cognate  
-[𓆣](𓆣) K-p-r-r [𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣  ⋍Käfer (beetle)  
-a less corrupted, more original reading probably is:  
-[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋  Cr-bh-𓂋-r [scarabae](https://de.wikipedia.org/wiki/Skarab%C3%A4us)r  (𓐍 as CIRcle not "Kh" )  
-
-With cognate [cluster analysis](cluster analysis) this becomes plausible.  
-
-In order to accept a deep relationship which goes beyond lexical interbreeding, one needs to study the [Grammar](Grammar). It seems surprisingly compatible with Indo European. No feature of the grammar forbids a common ancestry, many similarities corrobate one.  
-
-Suggested reading: [Pronouns](Pronouns) and [Numbers](Numbers) & [Axioms](Axioms)  
+Suggested reading: [[Grammar]], [Pronouns](Pronouns) and [Numbers](Numbers) & [Axioms](Axioms)  
 
 For comments, questions, remarks,… join the [discussion](https://github.com/pannous/hieros/issues/3)  
 
