@@ -13,7 +13,7 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
-Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** as directional **An**rede (address), comparable with ancient greek ἦστ (n)este forms.
+Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** as directional **An**rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.
 
 The first person form is irregular with variants of [𓅱](𓅱)𓎡[[𓀀]] ück,ego 𓅱[[𓀀]] we,moi,mon,mine,manch,mich,…  
 It belongs to the Eurasian superfamilies which use m,w,n,g for first person consonants, but not say b,l,r,t (at least not in a leading position). Like "[mama](https://en.m.wikipedia.org/wiki/Mama_and_papa)" it might be anatomically prewired though.
