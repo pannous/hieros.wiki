@@ -1,0 +1,19 @@
+Uralic languages are clearly cognate with Eurasian:
+
+Numbers ok with leading k->c->s sound shift
+
+
+|NR|names|cognates|
+|--|-----|--------|
+1| ük, ej  | ek ein
+2|kekta|second
+3|kolmi|𓐍𓂸𓏏 Ϣomte (?)
+4|nilji| 𓈖 see Tamil …
+5|witti|~phenti
+6|kotti|~secti
+7|sejptä|sept:seven
+8|kakta|octo/acht:eight
+9|oktem'es|8+1
+10|das/tiz|diz=10
+
+*source:  Vladimir Skalitcka
