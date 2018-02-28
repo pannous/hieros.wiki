@@ -16,6 +16,6 @@ Indus valley:
 ![pasted-image-981](https://user-images.githubusercontent.com/516118/36784244-098162f6-1c7f-11e8-991d-6496325f079c.png)
 
 Its relationship with the following symbols needs further investigation:  
-Naga 𒀱 𓃶 aNKhar [𓋹](𓋹)𓈖𓐍 Kur[𓊖](𓊖)  
-4 * 𓊹 ?
-Eastern asiatic: WÀN 卍 MAN 卐  
+[[Nature]] 𓇓 𓇑 Naga 𒀱 𓃶 aNKhar [𓋹](𓋹)𓈖𓐍 **Kur[𓊖](𓊖) **
+4 * 𓊹 ? 4 * 𓈉 Shan Swa 𓆄Shu 𓆅 𓊡 𓍢 
+Eastern asiatic: WÀN 卍 MAN 卐 Manji 
