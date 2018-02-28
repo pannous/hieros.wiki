@@ -8,7 +8,6 @@ European hypotheses of the swastika are often treated in conjunction with cross 
 
 Afterwards it appeared in Sumerian and Harappian civilizations:
 It is one of most common symbols found on Mesopotamian coins.
-网 wǎng <> 凤 Fèng Phoenix 𓅂 Fang
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
 Samarra bowl (ca. 4000 BC) Mesopotamia  
@@ -21,7 +20,9 @@ Indus valley:
 Its relationship with the following symbols needs further investigation:  
 [[Nature]] 𓇓 𓇑 Naga 𒀱 𓃶 aNKhar naraka=hell! [𓋹](𓋹)𓈖𓐍 **Kur[𓊖](𓊖) **
 4 * 𓊹 ? 4 * **𓈉 Shan Swa 𓆄Shu 𓆅 𓊡 𓍢 **
-Eastern asiatic: WÀN 卍 MAN 卐 Manji 
+Eastern asiatic: 
+WÀN 卍 网 wǎng <> 凤 Fèng Phoenix 𓅂 Fang 凡 fán 盘 pán = all <> [[Peter]] 𓊹
+MAN 卐 Manji 
 𓃟 Schwein <> Glück
 𓅯[[𓅬]][Schwan](Genesis)<> schwanen ahnen <> sense [[𓅬]] guess 
 [[𓅬]] Gunst <> Glück <> [Kalika](https://en.wikipedia.org/wiki/Kali) <> [[𓎟]] @ 𓎡 @ Samarra  qed!?
