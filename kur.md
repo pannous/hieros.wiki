@@ -48,7 +48,8 @@ PIE qvr(t)² 𓊖
 𒍝 KurTa? 𓎡𓍿𓏏 : ZA 𒍝 thy zain : your/ta  
 𒆸 GUR4 (KUR4) groß great 𓋴𓂋[𓃱](𓃱)  𓈎𓄿𓅱𓀠   gir8 (kir3)  
 𒋛 horn (sé=ZI,sú=ZU šu) corner keras *keron! 𒋛 𒋝  
-𒌵 URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu  
+𒌵 URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu <> 𒃻 šá  city!
+𒃲 *Gur [[𓅨]] Gul <> 𒐼 Šar <> 𒆳 KÚR <> 𒃼 Gar
 𒌷 Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters  
 𒍏 urud Erz (pures)  
 𒊬 SAR garden / scribe  
