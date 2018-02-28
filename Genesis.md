@@ -3,8 +3,8 @@
 The Genesis of the Egyptian (and [PIE](PIE)) family is deeply rooted in a bird cult:  
 
 𓅐 Mother 𓅓=M 𓅱=U 𓏏=T' 𓅐  
-𓅭[𓇳](𓇳) Son  𓅬 sin @ Persian  haṁsáḥ "goose" <> sA
-𓅭𓏏 daughter  (Duck+ta)     Persian ordak = "duck" q.e.d.
+𓅭[𓇳](𓇳) Son  𓅬 sin @ Persian  haṁsáḥ "goose" ⇔ sA  
+𓅭𓏏 daughter  (Duck+ta)     Persian ordak = "duck" q.e.d.  
 [𓄿](𓄿) Aar(n) Air, a writing for [Sky](𓇯) Father [𓊪](𓊪)[𓏏](𓏏)[𓎛](𓎛)𓀭  [𓄿](𓄿) Häher Herr Er  
 𓅮 Photer 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥  'primeval God'  
 𓅬 Cyneth 𓌢𓈖𓏏𓁐 vs  CoNaith [𓄟](𓄟)𓄠𓋤 Kinders kin 𓎂⋍[𓊃](𓊃)⋍𓎃⋍𓋩⋍[𓋹](𓋹) synkh  
@@ -29,7 +29,7 @@ G39 𓅭𓏏 duck : **daughter** dough [𓏏](𓏏) talk 𐎯𐎧𐎬𐎠 Duxtar
 
 [𓅬](𓅬) Gomns gones cynith cygnos swan zwin twin [𓌢](𓌢)  
 [𓌢](𓌢)𓏏 coult be cynith [𓅬](𓅬)⋍cys[ther](ther) sister  
-𓌢 𓈖 𓏏 𓁐 𓅭𓏏 sister x̌aŋta <> [x̌aŋhar](https://en.wikipedia.org/wiki/Indo-European_vocabulary)
+𓌢 𓈖 𓏏 𓁐 𓅭𓏏 sister x̌aŋta ⇔ [x̌aŋhar](https://en.wikipedia.org/wiki/Indo-European_vocabulary)  
 
 
 [𓊃](𓊃)𓏏𓅭 Synte Gynte Ente  

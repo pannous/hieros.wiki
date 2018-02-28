@@ -2,30 +2,30 @@ KUR international mega root of urbanization
 
 PIE qvr(t)² 𓊖  
 
-[[𓀠]] qR(t) ⋍ great/high  
-[[𓈉]] kur ⋍ (high)land  
-[[𓊎]] cairn ⋍ mountain:
-[[𓈎]]𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns
-[[𓊖]] court ⋍ city (tall tell)  
-[[𓉗]]𓏏𓏏𓈉 quarry / Hütte
-[[𓌨]]𓌨 Kerker = gaol  vs
-[[𓌨]] Kur ⋍ care 
-[[𓂓]] Kar = work <> kardan कर्मन् kárman …
-[[𓊔]] carne ~ provisions
+[𓀠](𓀠) qR(t) ⋍ great/high  
+[𓈉](𓈉) kur ⋍ (high)land  
+[𓊎](𓊎) cairn ⋍ mountain:  
+[𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
+[𓊖](𓊖) court ⋍ city (tall tell)  
+[𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte  
+[𓌨](𓌨)𓌨 Kerker = gaol  vs  
+[𓌨](𓌨) Kur ⋍ care  
+[𓂓](𓂓) Kar = work ⇔ kardan कर्मन् kárman …  
+[𓊔](𓊔) carne ⋍ provisions  
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
-[[𓐍]]𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb  
-[[𓊻]] necropolis(?) [[𓊹]]𓌨𓂋𓈉 
+[𓐍](𓐍)𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb  
+[𓊻](𓊻) necropolis(?) [𓊹](𓊹)𓌨𓂋𓈉  
 
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
 [𓊖](𓊖) KurRad 𐀏𐃏𐀤 𓊕  Kreis / Quadrad 𒆠  
-[𓊖](𓊖) court / grat / … ⋍ city-quarters (Belgrad...) 
-[[𓊖]] kyros <> cross 
+[𓊖](𓊖) court / grat / … ⋍ city-quarters (Belgrad...)  
+[𓊖](𓊖) kyros ⇔ cross  
 [𓐍](𓐍) Gyro circle grau  
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 
-𒆳 KUR land
+𒆳 KUR land  
 𒆠 KI kurth earth  ⇔ 𒌵𒆠 Urkidu akkadû  
 𒊮 cœur še ŠÀ [heart](heart) center  
 𒃼 Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigugar=Tigris  
@@ -48,8 +48,8 @@ PIE qvr(t)² 𓊖
 𒍝 KurTa? 𓎡𓍿𓏏 : ZA 𒍝 thy zain : your/ta  
 𒆸 GUR4 (KUR4) groß great 𓋴𓂋[𓃱](𓃱)  𓈎𓄿𓅱𓀠   gir8 (kir3)  
 𒋛 horn (sé=ZI,sú=ZU šu) corner keras *keron! 𒋛 𒋝  
-𒌵 URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu <> 𒃻 šá  city!
-𒃲 *Gur [[𓅨]] Gul <> 𒐼 Šar <> 𒆳 KÚR <> 𒃼 Gar
+𒌵 URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu ⇔ 𒃻 šá  city!  
+𒃲 *Gur [𓅨](𓅨) Gul ⇔ 𒐼 Šar ⇔ 𒆳 KÚR ⇔ 𒃼 Gar  
 𒌷 Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters  
 𒍏 urud Erz (pures)  
 𒊬 SAR garden / scribe  
@@ -57,23 +57,23 @@ PIE qvr(t)² 𓊖
 𒆸𒆹𒆺𒆻𒆼𒆽𒆾𒆿𒇀𒇁𒇂𒇃𒇄𒇅𒇆𒇇𒇈𒇉𒇊𒇋𒇌𒇍𒇎𒇏𒇐𒇑𒇒𒇓𒇔𒇕𒇖𒇗𒇘𒇙𒇚𒇛𒇜𒇝𒇞𒇟𒇠𒇡𒇢𒇣𒇤𒇥𒇦𒇧𒇨𒇩𒇪  
 
 
-[Kor](kur) is without a doubt the most recognisable international name for cities, possibly even reaching to the biggest city on Earth in the Middle Ages:
-អង្គរវត្ត Angkor Wat ([[Khmer]]:  "Capital Temple") <>  𓋹[[𓊖]][[kur]]🌢. 
+[Kor](kur) is without a doubt the most recognisable international name for cities, possibly even reaching to the biggest city on Earth in the Middle Ages:  
+អង្គរវត្ត Angkor Wat ([Khmer](Khmer):  "Capital Temple") ⇔  𓋹[𓊖](𓊖)[kur](kur)🌢.  
 
-Other famous Kars 𓊖 (cities):
+Other famous Kars 𓊖 (cities):  
 
-[Kar.bul](https://en.wikipedia.org/wiki/Kabul)
-[Mer.kar](https://en.wikipedia.org/wiki/Mehrgarh) => Mehrgarh
-[Kar.appa](https://en.wikipedia.org/wiki/Harappa) => Harappa near Afghanistan
-[Rakhi.kar](https://en.wikipedia.org/wiki/rakhigarhi) => rakhigarhi
-[sot.kar.kar](https://en.wikipedia.org/wiki/sotka_koh) => sotka koh
-[[Ankara]]
-[Kuru](https://en.wikipedia.org/wiki/Kuru_Kingdom) (Sanskrit: कुरु) etc etc … ...
+[Kar.bul](https://en.wikipedia.org/wiki/Kabul)  
+[Mer.kar](https://en.wikipedia.org/wiki/Mehrgarh) => Mehrgarh  
+[Kar.appa](https://en.wikipedia.org/wiki/Harappa) => Harappa near Afghanistan  
+[Rakhi.kar](https://en.wikipedia.org/wiki/rakhigarhi) => rakhigarhi  
+[sot.kar.kar](https://en.wikipedia.org/wiki/sotka_koh) => sotka koh  
+[Ankara](Ankara)  
+[Kuru](https://en.wikipedia.org/wiki/Kuru_Kingdom) (Sanskrit: कुरु) etc etc … ...  
 
-Somehow in India Kara became Pura [[𓉐]] -> Singapure (kar.port -> harbor?)
+Somehow in India Kara became Pura [𓉐](𓉐) ⇨ Singapure (kar.port ⇨ harbor?)  
 
-قاعدة Qaida = basis / fundament
-[[Nyssa]]
+قاعدة Qaida = basis / fundament  
+[Nyssa](Nyssa)  
 
 
 PIE kwer² ⇨ warka = uruk  
@@ -95,10 +95,10 @@ Kurie Girly
 
 𒆹 𒆺 𒆻 𒆼 𒆽 𒆾 𒆿 𒇀 𒇁 𒇂 𒇃 𒇄 𒇅 𒇆 𒇇 𒇈 𒇉 𒇊 𒇋 𒇌 𒇍 𒇎 𒇏 𒇐 𒇑 𒇒 𒇓 𒇔 𒇕 𒇖 𒇗 𒇘 𒇙 𒇚 𒇛 𒇜 𒇝 𒇞 𒇟 𒇠 𒇡 𒇢 𒇣 𒇥 𒇦 𒇧 𒇨 𒇩 𒇪  
 
-![](https://user-images.githubusercontent.com/516118/36750077-e6a3097e-1bfc-11e8-98ee-4e9021c8bccd.png)
-KAR 'uru' Uruki … grain ≠ ?
-𒅗 ~ raŝ 𓂋 ear eye ratio: ration mouth face 
-𒅘 𒅙 𒅚 𒅛 𒅜 𒅝 𒅞 𒅟 𒅠 𒅡 𒅢 𒅣 𒅤 𒅥 𒅦 𒅧 𒅨 𒅩 𒅪 𒅫 𒅬 𒅭 𒅮 𒅯 𒅰 𒅱 𒅲 𒅳 𒅴 𒅵 𒅶 𒅷 𒅸 𒅹 𒅺 𒅻 𒅼 𒅽 𒅾 𒅿 𒆀 𒆁 𒆂 𒆃 𒆄 𒆅 𒆆 𒆇 𒆈 𒆉 𒆊 𒆋 𒆌
+![](https://user-images.githubusercontent.com/516118/36750077-e6a3097e-1bfc-11e8-98ee-4e9021c8bccd.png)  
+KAR 'uru' Uruki … grain ≠ ?  
+𒅗 ⋍ raŝ 𓂋 ear eye ratio: ration mouth face  
+𒅘 𒅙 𒅚 𒅛 𒅜 𒅝 𒅞 𒅟 𒅠 𒅡 𒅢 𒅣 𒅤 𒅥 𒅦 𒅧 𒅨 𒅩 𒅪 𒅫 𒅬 𒅭 𒅮 𒅯 𒅰 𒅱 𒅲 𒅳 𒅴 𒅵 𒅶 𒅷 𒅸 𒅹 𒅺 𒅻 𒅼 𒅽 𒅾 𒅿 𒆀 𒆁 𒆂 𒆃 𒆄 𒆅 𒆆 𒆇 𒆈 𒆉 𒆊 𒆋 𒆌  
 
 Many a Kur : Carpathian Mountains Karpaten [Kur](kur)  
 
@@ -107,5 +107,5 @@ Many a Kur : Carpathian Mountains Karpaten [Kur](kur)
 ZA 𒍝 𓏏𓎡𓍿 thy zain : your ⇔ teu/ton?  
 𒍝 KurTa? 𓎡𓍿𓏏 : ZA 𒍝 thy zain : your  
 
-![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)
-[[swastika]] on Samarra bowl (ca. 4000 BC) Mesopotamia
+![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
+[swastika](swastika) on Samarra bowl (ca. 4000 BC) Mesopotamia  

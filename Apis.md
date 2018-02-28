@@ -1,3 +1,3 @@
-𓎛[[𓐑]]𓊪𓅭 Apis 'Bull' see [[Harpie]][[𓅃]] / [[Therapy]]
+𓎛[𓐑](𓐑)𓊪𓅭 Apis 'Bull' see [Harpie](Harpie)[𓅃](𓅃) / [Therapy](Therapy)  
 
-[[Alpha]]is ! Phaistos priests <> Crete Minotaur!?
+[Alpha](AlPha)is ! Phaistos priests ⇔ Crete Minotaur!?  

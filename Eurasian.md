@@ -6,4 +6,4 @@ In 2013, [Mark Pagel](http://www.pnas.org/content/pnas/110/21/8471.full.pdf), Qu
 
 This page picks up on main evidence in including [Egyptian](Grammar) and [Kartvelian](Kartvelian) to be part of a bigger **Eurasian** language family.  
 
-[[Uralic]] and [[Dravidian]] languages also seam to be distantly related, even [[Khmer]]
+[Uralic](Uralic) and [Dravidian](Dravidian) languages also seam to be distantly related, even [Khmer](Khmer)  

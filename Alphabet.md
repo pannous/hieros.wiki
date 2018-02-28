@@ -40,8 +40,8 @@ Y|[𓏭](𓏭)|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 
 Z|[𓊃](𓊃)|Zone| zusam syn [𓍿](𓍿),ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑  
 Sh|[𓈉](𓈉)|Schanze|山ШшЩщ [𓆷](𓆷)swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[𓈋](𓈋)[𓈙](𓈙)  
 
-Each and every letter of this alphabet had an enormous influence on neighbouring countries and cultures.
-In fact around the time of the Bronze Age collapse ~1200BC the convergence with [[Akkadian]] and [[Ugaritic]] cuneiform becomes noticeable, especially [[Ugaritic]] looks almost like the Roman/Greek alphabet put into stone.
+Each and every letter of this alphabet had an enormous influence on neighbouring countries and cultures.  
+In fact around the time of the Bronze Age collapse ⋍1200BC the convergence with [Akkadian](Akkadian) and [Ugaritic](Ugaritic) cuneiform becomes noticeable, especially [Ugaritic](Ugaritic) looks almost like the Roman/Greek alphabet put into stone.  
 
 Even in its early form, the Egyptian hieroglyphics system was 'almost alphabetic'. A quite small and easy to learn system of syllables, at least compared to Chinese.  
 The exact phonetic values are impossible to reconstruct, but comparative linguistics can give estimates for the dominant dialects. Even at the time when this language was still spoken most letters were clusters of similar sounds (see different values of 'a' in 'man','made','master',…)  

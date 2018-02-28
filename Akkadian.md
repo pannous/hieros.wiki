@@ -8,7 +8,7 @@ A|[𓂝](𓂝)|𒀉| á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo
 b|[𓃀](𓃀)|𒁇|bat 𒈦bar 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata 2𒋰𒋻part paþ-half/pâshał  𒀊abu=vater 𒈨!  
 c|[𓍿](𓍿)|𒄑| 'CIS' GIŠ|toe tau cedar 𐎣 Ka 𓂓  𒆪 ku qú tu  
 D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ do|𒀸àš 𓈖ina 𓂋rù/rum  
-δ|[𓂧](𓂧)|𒋗| šú semi<>[[demi]] |手shǒu cheiro  
+δ|[𓂧](𓂧)|𒋗| šú semi⇔[demi](demi) |手shǒu cheiro  
 E|[𓇋](𓇋)|𒂊|say vs 𓆑  
 F|[𓆑](𓆑)[𓇋](𓇋)|𒄿| fei/ia=5|𒉺first,phr foot=𒉺𒋫   𒀜(f)ad'a=father  
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
@@ -35,7 +35,7 @@ SH|[𓈙](𓈙) |𒀊|ab abyssea|[𒌍](☾☾☾)30 𒐁 𒊺
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)  
 EYGE|𓁹|𒅆|IGI| eye |𒅆 ší=SI=see! +++  
 EAU||𒀀|A⋍eau mwater/aqua 𒀀⋍heir𓄿babard? 𓎛𓃀𓃀𓏏𓈗 bois?  
-AB|𓃓|𒀖|cow|apis al'pha bull!?
+AB|𓃓|𒀖|cow|apis al'pha bull!?  
 Mar/BURU|𓃔|𒀫|calf| Marduk Bal! 𓇋𓃀𓃔iBara++ 𒁇⇔𓃀 𓄑𓊃𓃔  
 AK/AQ|𓀜𓀙|𒀝|act|do  
 GU(D)|𓄱𓃒|𒄞|cow/cattle|𒄞 alpu ⇔ 𒁉  
@@ -163,7 +163,7 @@ KUD|𓌪𓌫|𒋻|cut++|schnitt TAR? zi2 𒍢
 TE||𒋼|[?](https://en.wiktionary.org/wiki/%F0%92%8B%BC)  
 TÚG|𓎁|𒌆|take|𒌨𒌆dog⋍TÚG hutu⋍Hund +++  𓎁𓏏𓂡 ⇔ tocharsi 𓌖𓌕𓂚!! τόξον  
 ÍB/TUM||𒌈|? some animal?  
-māru/TUR|𓀔|𒌉|𓎛𓉼𓂝𓅱 [[𓉻]]!! ?DUMU?|small:child,boy  
+māru/TUR|𓀔|𒌉|𓎛𓉼𓂝𓅱 [𓉻](𓉻)!! ?DUMU?|small:child,boy  
 U+GUD||𒌌|aged/ancient|αἶγες aiges : "goats"| ⇔ 𒍚uzud / 𒄞cattle  
 UB/up/ár||𒌒|corner, fame?|ƒ?qoop?  
 UD|𓊗|𒌒|🌣 UTUme 𒌓 time⇔ aten 🌣 athanna  
@@ -175,8 +175,8 @@ warḫu|𓆵𓆶𓆴|𒌗| a) month(SEM) b) warum?
 UR||𒌨|Phur⇨𒌨𒈤 Puma(𒈤=MAḪ) Bear purr?  
 ḪUL||𒌨|𒌨𒌆 ḪUTÚG Hund(dog) ⇔ howl!++  
 úḥ||𒌔|owl??  
-UM|𓇅?|𒌝|stem of reed|⇔urud𒍏 𒈩 gil.ga.mes 
-urud|𓇅|𒍏| root,reed,tree 𓏏𓂋𓇋𓆴𓆰 
+UM|𓇅?|𒌝|stem of reed|⇔urud𒍏 𒈩 gil.ga.mes  
+urud|𓇅|𒍏| root,reed,tree 𓏏𓂋𓇋𓆴𓆰  
 urud|𓈔𓏤𓈓𓏸|𒍏| pures Erz++ ♀🜠🜢🜣 ⇔ bara 𖧂POON ♀Ven  
 URI|𓊖| 𒌵𒆠|Urkidu akkadû| Akkadian   (+jar 𓏌urn?) ⇔ *Urdu  
 ĝeš|[𓂸](𓂸)|𒍑|Geschlecht (male)|GÌŠ  NITA…  
@@ -190,16 +190,16 @@ ZÍZ||𒍩|emmer/wheat?|6?| work team?
 ĝa|𓎡𓍢/𓎡𓅱|𒂷|ego icke|me,mine|man,men[𒂷](𒂷)!  
 ZA|𓏏𓎡𓍿|𒍝|thy zain|your  
 RAŠ||𒆜|road|path 𒉽𒉽*pati  
-Bad|𓏱|𒁁|go bad / up / muert |complete,old,end ?
-Bad|𓏱|𒁁|bad~blood
-TIL|𓏱|𒁁|tuer die ~ dam=blood |laDY𓏏 
-bar|𓌢 |𒈦|bar: block/bind|down
-parat!|𓌢 |𒈦|part! devide
-paratsu|𓌢 |𒈦|barata: brother!! 𒈦bar+ta𒈦!
-bar||𒈦|para/past (beyond/future)
-mas||𒈦|much ! Mazdar ~ Adar
-wr||𒌋|war
-ptr||𒌋|petra:stone,batterl,further
+Bad|𓏱|𒁁|go bad / up / muert |complete,old,end ?  
+Bad|𓏱|𒁁|bad⋍blood  
+TIL|𓏱|𒁁|tuer die ⋍ dam=blood |laDY𓏏  
+bar|𓌢 |𒈦|bar: block/bind|down  
+parat!|𓌢 |𒈦|part! devide  
+paratsu|𓌢 |𒈦|barata: brother!! 𒈦bar+ta𒈦!  
+bar||𒈦|para/past (beyond/future)  
+mas||𒈦|much ! Mazdar ⋍ Adar  
+wr||𒌋|war  
+ptr||𒌋|petra:stone,batterl,further  
 
 .ĝa [𒂷] - my (1sg sent., gen & loc)  
 .za [𒍝] -  (s) (2sg sent., gen & loc)  
