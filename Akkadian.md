@@ -48,7 +48,7 @@ HU|[𓅱](𓅱)|𒄷|Huhn
 mušen|[𓅓](𓅓)|𒄷|[Musen](Musen)  
 IN||𒅔|*nine! 9| bin Poseidon 𓊪𓋴𓆓 9  
 IR|𓄭|𒅕|*earth! ask|𓄭𓂋𓇋𓇋 ++ terra 3 [𓇾](𓇾)  
-IS||𒅖|SAḤAR|summer|kuš7 (šuš3) sir/shen𓈉 ?  
+SAḤAR|𓊃𓀀𓏤|𒅖|'syrer': officials summer shen 𓈉 kuš7 šuš3
 šàr|𓀭|𒈗|Zar sir schar𓊃𓆰𓏤! ++  
 DUG/TUG|𓆓𓂧|𒅗|talk++ djucheir| ⇔ 𒂊 𓌃𓂧𓏲𓏏𓏮 𓌃𓅓𓂧𓅱 mwodug  
 pû/KA||𒅗|𐎔𓊪 pho 口 kǒu mouth!| פֶּה‎ (pe) fam(outh)!  
