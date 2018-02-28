@@ -8,6 +8,7 @@ European hypotheses of the swastika are often treated in conjunction with cross 
 
 Afterwards it appeared in Sumerian and Harappian civilizations:
 It is one of most common symbols found on Mesopotamian coins.
+网 wǎng <> 凤 Fèng Phoenix 𓅂 Fang
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
 Samarra bowl (ca. 4000 BC) Mesopotamia  
@@ -34,5 +35,5 @@ Schwanenflug Augurs => auspicious (g'lucky) !!
 
 WÀN 卍 vạn all meaning "all" or "eternity" (lit. myriad) Kali <> [[𓎟]] vs Nirvana
 निर्वाण nirvāṇa ~ no wind 𓊡𓊹 4 Fahnen <> narba=4!?
-vạn <> Phoenix (see Samarra bowl and wiki)
+vạn <> Phoenix 𓅂 凤凤 (see Samarra bowl and wiki)
 Kali 𓎟 vs 𓊹 Poly 𓊹𓊹𓊹𓊹 fylfot viel/vier ok
