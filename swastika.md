@@ -23,3 +23,4 @@ Its relationship with the following symbols needs further investigation:
 Eastern asiatic: WÀN 卍 MAN 卐 Manji 
 
 WÀN 卍 vạn all meaning "all" or "eternity" (lit. myriad) vs Nirvana
+निर्वाण nirvāṇa ~ no wind 𓊡𓊹 4 Fahnen
