@@ -51,9 +51,9 @@ IR|𓄭|𒅕|*earth! ask|𓄭𓂋𓇋𓇋 ++ terra 3 [𓇾](𓇾)
 IS||𒅖|SAḤAR|summer|kuš7 (šuš3) sir/shen𓈉 ?  
 šàr|𓀭|𒈗|Zar sir schar𓊃𓆰𓏤! ++  
 DUG/TUG|𓆓𓂧|𒅗|talk++ djucheir| ⇔ 𒂊 𓌃𓂧𓏲𓏏𓏮 𓌃𓅓𓂧𓅱 mwodug  
-pû/KA||𒅗|𐎔𓊪 mouth!| פֶּה‎ (pe) fam(outh)!  
+pû/KA||𒅗|𐎔𓊪 pho 口 kǒu mouth!| פֶּה‎ (pe) fam(outh)!  
 GU||𒅥|GU⋍Kau! 𒅗|eat graze 𒃻aklu?  
-(pû)UŠ11||𒅜|poison|++  
+(pû)UŠ11|𓂸𓏏𓏲!|𒅜|poison|++  
 UŠ(pû/KA)|𓂐𓎼|𒅜|'spit/spell|Spucke+++  
 awātu|𓂋𓌃|𒅗| *mWoTo|mouth/word!!|++  
 lišānu|[𓄓](𓄓)|𒅴|glossa:tongue++| 𐎍𐎌𐎐 [lšn](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/li%C5%A1%C4%81n-) ⇔ lesen … !! SEM/EU  
