@@ -54,8 +54,8 @@ DUG/TUG|𓆓𓂧|𒅗|talk++ djucheir| ⇔ 𒂊 𓌃𓂧𓏲𓏏𓏮 𓌃𓅓�
 pû/KA||𒅗|𐎔𓊪 mouth!| פֶּה‎ (pe) fam(outh)!  
 GU||𒅥|GU⋍Kau! 𒅗|eat graze 𒃻aklu?  
 (pû)UŠ11||𒅜|poison|++  
-UŠ(pû/KA)||𒅜|'spit/spell|Spucke+++  
-awātu|𓁹𓂋|𒅗| *mWoTo|mouth/word!!|++  
+UŠ(pû/KA)|𓂐𓎼|𒅜|'spit/spell|Spucke+++  
+awātu|𓂋𓌃|𒅗| *mWoTo|mouth/word!!|++  
 lišānu|[𓄓](𓄓)|𒅴|glossa:tongue++| 𐎍𐎌𐎐 [lšn](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/li%C5%A1%C4%81n-) ⇔ lesen … !! SEM/EU  
 KA2|𓊀|𒆍 |gate 𓉻|𒆍 bābu(lon)! <<  
 KIr|[𓊖](𓊖)|𒆠|[KUR](kur)as| qaqqaru  
