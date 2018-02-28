@@ -193,8 +193,9 @@ RAŠ||𒆜|road|path 𒉽𒉽*pati
 Bad|𓏱|𒁁|go bad / up / muert |complete,old,end ?
 Bad|𓏱|𒁁|bad~blood
 TIL|𓏱|𒁁|tuer die ~ dam=blood |laDY𓏏 
-bar|𓌢 |𒈦|barata: brother!! 𒈦bar+ta𒈦!
 bar|𓌢 |𒈦|bar: block/bind|down
+parat!|𓌢 |𒈦|part! devide
+paratsu|𓌢 |𒈦|barata: brother!! 𒈦bar+ta𒈦!
 bar||𒈦|para/past (beyond/future)
 mas||𒈦|much ! Mazdar ~ Adar
 wr||𒌋|war
