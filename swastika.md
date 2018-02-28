@@ -2,10 +2,18 @@ This now infamous [Swastika](https://en.wikipedia.org/wiki/Swastika) symbol is n
 
 Unfortunately it is still a good trace marker for early urbanisation:  
 
+European hypotheses of the swastika are often treated in conjunction with cross symbols in general, such as the sun cross of pagan Bronze Age religion. Beyond its certain presence in the "proto-writing" symbol systems, such as the Vinca script, which appeared during the Neolithic, nothing certain is known about the symbol's origin.
+![Vinca](https://user-images.githubusercontent.com/516118/36784279-2233276c-1c7f-11e8-83bd-574276d33caf.png)
+
+But afterwards it appeared in Sumerian and Harappian civilizations:
+
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
 Samarra bowl (ca. 4000 BC) Mesopotamia  
 
 The division of the skies into 4 quarters is analyzed in [cosmolgy](cosmolgy) and the [kur](kur) cluster.  
+
+Indus valley:
+![pasted-image-981](https://user-images.githubusercontent.com/516118/36784244-098162f6-1c7f-11e8-991d-6496325f079c.png)
 
 Its relationship with the following symbols needs further investigation:  
 Naga 𒀱 𓃶 aNKhar [𓋹](𓋹)𓈖𓐍 Kur[𓊖](𓊖)  
