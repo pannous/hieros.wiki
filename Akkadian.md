@@ -48,7 +48,7 @@ HU|[𓅱](𓅱)|𒄷|Huhn
 mušen|[𓅓](𓅓)|𒄷|[Musen](Musen)  
 IN||𒅔|*nine! 9| bin Poseidon 𓊪𓋴𓆓 9  
 IR|𓄭|𒅕|*earth! ask|𓄭𓂋𓇋𓇋 ++ terra 3 [𓇾](𓇾)  
-SAḤAR|𓊃𓀀𓏤|𒅖|'syrer': officials summer shen 𓈉 kuš7 šuš3
+SAḤAR|𓊃𓀀𓏤|𒅖|'syrer': officials summer shen 𓈉 kuš7 šuš3  
 šàr|𓀭|𒈗|Zar sir schar𓊃𓆰𓏤! ++  
 DUG/TUG|𓆓𓂧|𒅗|talk++ djucheir| ⇔ 𒂊 𓌃𓂧𓏲𓏏𓏮 𓌃𓅓𓂧𓅱 mwodug  
 pû/KA||𒅗|𐎔𓊪 pho 口 kǒu mouth!| פֶּה‎ (pe) fam(outh)!  
@@ -105,8 +105,8 @@ PAP||𒉽|father++ first |_brother! male⇨𒋰 𒀊abu=vater
 b|𓃀||𒁇|𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał  
 DÙ/ANŠE||𒀲| donkey|ḥimār马 𐎈𐎎𐎗 (ḥmr) Kramer!  a⋍sian  
 (w)ardu||𒀴| ARAD|𒀵kardan slave qed  
-AN||𒀭|Ahn| anter𓊹 ankh𓋹 anstar DINGIR Dinger
-ìl||𒀭|Hel All|El Allah Herr⇔Stern 
+AN||𒀭|Ahn| anter𓊹 ankh𓋹 anstar DINGIR Dinger  
+ìl||𒀭|Hel All|El Allah Herr⇔Stern  
 MUL||𒀯|multi ***| kakkabu kabkab ??  
 del|𓏏|𒀸|𓏏 DILI|qed  
 rù/rum|𓂋|𒀸|𒆠𒀸 māt!  rumouth?  
@@ -133,7 +133,7 @@ ERIM||𒂟|yoke| Riemen++ (strap)
 ÉRIN||𒂟|troops| ṣābu  ??  
 nūr ZÁLAG||𒂟|light|nūr@sem ?? 1/noir --  ÉRIN⋍rays?  
 GA||𒂵|geb/carry|𓌨?  
-AMA|𓅑|𒂼|mother ! ummu femme? |<> ĝaia 𒂷𒀭𓅐𓌅
+AMA|𓅑|𒂼|mother ! ummu femme? |⇔ ĝaia 𒂷𒀭𓅐𓌅  
 du8||𒃮|breast  ?? du8 dad=tit!? << GABA  
 geštin||𒃾|gersten gestande:|    wine    vine -- 𓏉𓇭||  
 QANÛ|𓄪|𒄀|cane|reed/GI⇨grat 𓄫 #length ++!!!  <<  
