@@ -27,6 +27,8 @@ Eastern asiatic: WÀN 卍 MAN 卐 Manji
 
 Swan-stick @ russia
 
+Swasti <> Su𓊡, west𓊡, vostok𓊡ost !
+
 WÀN 卍 vạn all meaning "all" or "eternity" (lit. myriad) vs Nirvana
 निर्वाण nirvāṇa ~ no wind 𓊡𓊹 4 Fahnen
 vạn <> Phoenix (see Samarra bowl and wiki)
