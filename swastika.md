@@ -9,4 +9,5 @@ The division of the skies into 4 quarters is analyzed in [cosmolgy](cosmolgy) an
 
 Its relationship with the following symbols needs further investigation:  
 Naga 𒀱 𓃶 aNKhar [𓋹](𓋹)𓈖𓐍 Kur[𓊖](𓊖)  
+4 * 𓊹 ?
 Eastern asiatic: WÀN 卍 MAN 卐  
