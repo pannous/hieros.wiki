@@ -2,10 +2,11 @@ This now infamous [Swastika](https://en.wikipedia.org/wiki/Swastika) symbol is n
 
 Unfortunately it is still a good trace marker for early urbanisation:  
 
-European hypotheses of the swastika are often treated in conjunction with cross symbols in general, such as the sun cross of pagan Bronze Age religion. Beyond its certain presence in the "proto-writing" symbol systems, such as the Vinca script, which appeared during the Neolithic, nothing certain is known about the symbol's origin.
+European hypotheses of the swastika are often treated in conjunction with cross symbols in general, such as the sun cross of pagan Bronze Age religion. The symbol's origin has its certain presence in the "proto-writing" symbol systems, such as the [[Vinca]] script, which appeared during the Neolithic:
+
 ![Vinca](https://user-images.githubusercontent.com/516118/36784279-2233276c-1c7f-11e8-83bd-574276d33caf.png)
 
-But afterwards it appeared in Sumerian and Harappian civilizations:
+Afterwards it appeared in Sumerian and Harappian civilizations:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
 Samarra bowl (ca. 4000 BC) Mesopotamia  
