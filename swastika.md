@@ -24,11 +24,15 @@ Eastern asiatic: WÀN 卍 MAN 卐 Manji
 𓃟 Schwein <> Glück
 𓅯[[𓅬]][Schwan](Genesis)<> schwanen ahnen <> sense [[𓅬]] guess 
 [[𓅬]] Gunst <> Glück <> [Kalika](https://en.wikipedia.org/wiki/Kali) <> [[𓎟]] @ 𓎡 @ Samarra  qed!?
+𓋴 𓏠 𓈖 𓅭 gamnsen(goose) <> 𓋴GammaDion <> 𓇳𓊹 <> Summer 
 
 Swan-stick @ russia
 
 Swasti <> Su𓊡, west𓊡, vostok𓊡ost !
 
-WÀN 卍 vạn all meaning "all" or "eternity" (lit. myriad) vs Nirvana
-निर्वाण nirvāṇa ~ no wind 𓊡𓊹 4 Fahnen
+<> Augur 
+
+WÀN 卍 vạn all meaning "all" or "eternity" (lit. myriad) Kali <> [[𓎟]] vs Nirvana
+निर्वाण nirvāṇa ~ no wind 𓊡𓊹 4 Fahnen <> narba=4!?
 vạn <> Phoenix (see Samarra bowl and wiki)
+Kali 𓎟 vs 𓊹 Poly 𓊹𓊹𓊹𓊹 fylfot viel/vier ok
