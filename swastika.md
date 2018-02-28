@@ -30,7 +30,7 @@ Swan-stick @ russia
 
 Swasti <> Su𓊡, west𓊡, vostok𓊡ost !
 
-<> Augur 
+Schwanenflug Augurs => auspicious (g'lucky) !!
 
 WÀN 卍 vạn all meaning "all" or "eternity" (lit. myriad) Kali <> [[𓎟]] vs Nirvana
 निर्वाण nirvāṇa ~ no wind 𓊡𓊹 4 Fahnen <> narba=4!?
