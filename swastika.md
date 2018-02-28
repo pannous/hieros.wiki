@@ -18,9 +18,14 @@ Indus valley:
 ![pasted-image-981](https://user-images.githubusercontent.com/516118/36784244-098162f6-1c7f-11e8-991d-6496325f079c.png)
 
 Its relationship with the following symbols needs further investigation:  
-[[Nature]] 𓇓 𓇑 Naga 𒀱 𓃶 aNKhar [𓋹](𓋹)𓈖𓐍 **Kur[𓊖](𓊖) **
+[[Nature]] 𓇓 𓇑 Naga 𒀱 𓃶 aNKhar naraka=hell! [𓋹](𓋹)𓈖𓐍 **Kur[𓊖](𓊖) **
 4 * 𓊹 ? 4 * **𓈉 Shan Swa 𓆄Shu 𓆅 𓊡 𓍢 **
 Eastern asiatic: WÀN 卍 MAN 卐 Manji 
+𓃟 Schwein <> Glück
+𓅯[[𓅬]][Schwan](Genesis)<> schwanen ahnen <> sense [[𓅬]] guess 
+[[𓅬]] Gunst <> Glück <> [Kalika](https://en.wikipedia.org/wiki/Kali) <> [[𓎟]] @ 𓎡 @ Samarra  qed!?
+
+Swan-stick @ russia
 
 WÀN 卍 vạn all meaning "all" or "eternity" (lit. myriad) vs Nirvana
 निर्वाण nirvāṇa ~ no wind 𓊡𓊹 4 Fahnen
