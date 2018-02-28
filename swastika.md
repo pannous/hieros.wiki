@@ -21,3 +21,5 @@ Its relationship with the following symbols needs further investigation:
 [[Nature]] 𓇓 𓇑 Naga 𒀱 𓃶 aNKhar [𓋹](𓋹)𓈖𓐍 **Kur[𓊖](𓊖) **
 4 * 𓊹 ? 4 * 𓈉 Shan Swa 𓆄Shu 𓆅 𓊡 𓍢 
 Eastern asiatic: WÀN 卍 MAN 卐 Manji 
+
+WÀN 卍 vạn all meaning "all" or "eternity" (lit. myriad) vs Nirvana
