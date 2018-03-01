@@ -24,7 +24,7 @@ Farsi|transcribed|english
 دختر 	|doxtar |daughter  
 پسر 	|pesar 	|son  
 
-This (re)discovery lead to well established theories of [Proto-Indo-European](PIE)(PIE) expansions. Here we investigate the relationship between these [Pioneers](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) and the Pharaonic Egyptian language and culture.  
+This (re)discovery lead to well established theories of [Proto-Indo-European](PIE)(PIE) expansions. Here we investigate the relationship between these [pioneers](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) and the Pharaonic Egyptian language and culture.  
 
 First, we take a step back to the region where the PIE journey began:  
 The countries surrounding the black sea.  
