@@ -72,7 +72,7 @@ Each of these letters, in use for roughly 3000 years, had tremendous influence o
 a|[𓄿](𓄿)|[Aar](https://dict.leo.org/englisch-deutsch/aar) [air](Air)|  
 A|[𓂝](𓂝)|Arm|  
 b|[𓃀](𓃀)|bein/boot|  
-c|[𓍿](𓍿)|ⵛeh/Tau|  
+c|[𓍿](𓍿)|ⵛord/Tau|  
 D|[𓏏](𓏏)|Delle/dent|  
 δ|[𓂧](𓂧)|Daum/dast|  
 E|[𓇋](𓇋)|fEather|  
