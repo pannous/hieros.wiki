@@ -82,7 +82,7 @@ J|[𓆳](𓆳)|Jahr
 Dj|[𓆓](𓆓)|djungle  
 K|[𓎡](𓎡)|Kelle/cup|  
 Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court  
-L|[𓏯](𓏯)|[𓃭](𓃭)Leo  
+L|[𓃭](𓃭)[𓏯](𓏯)|Leo  
 M|[𓅓](𓅓)|[Musen](Musen)  
 N|[𓈖](𓈖)|Nil  
 ϱO|[𓍯](𓍯)|rogue  
