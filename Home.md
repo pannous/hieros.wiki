@@ -100,7 +100,7 @@ X|[𓎛](𓎛)|Ḫairlix
 Y|[𓏭](𓏭)|𓇌ee  
 Z|[𓊃](𓊃)|Zusym  
 
-With this alphabet, which linguist deciphered 200 years ago, and which only received minor modifications since then, we can start to decipher words:  
+With this alphabet, which linguists deciphered 200 years ago, and which only received minor modifications since then, we can start to decipher words:  
 
 [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢) [𓆤](𓆤) bee  
 
