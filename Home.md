@@ -63,7 +63,7 @@ Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) 
 
 Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons with the derived Coptic and demotic languages, as well as comparisons to Greek and Semitic languages.  
 
-Each of these letters, in use for roughly 3000 years, had tremendous influence on far-reaching countries and cultures, was a linguistic center of gravity and ultimately [contributed](Ugaritic) as nucleus to the formation of our modern alphabets:
+Each of these letters, in use for roughly 3000 years, had tremendous influence on far-reaching countries and cultures, was a linguistic center of gravity and ultimately [contributed](Ugaritic) to the formation of our modern alphabets:
 
 (The mnemonics can be ignored if knowledge of German is absent)  
 
