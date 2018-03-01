@@ -137,7 +137,7 @@ Glyphs|letters|cognate|meaning
 𓆤𓏏[𓏌](𓏌)𓏥|𓆤𓏏=th [𓏌](𓏌)=ur| honeyth / neithţur|honey / nectar  
 [𓆤](𓆤)|HorNeith||North vs [LeBint](LeBint)⋍LeVant  
 [𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣|K-p-r-r|Käfer|beetle  
-𓈎𓄿𓇋𓇋𓈒𓏥 |   q+air+y+[[𓈒]]+𓏥{[plural](Plural)}|grains / corn|grains  
+𓈎𓄿𓇋𓇋𓈒𓏥 |   q+air+y+[[𓈒]]+[𓏥](Plural)}|grains / corn|grains  
 𓈎𓄿𓅱[𓊎](𓊎)|𓈎q 𓄿air 𓅱wun|cairn|cairn  
 [𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠)|q+air+wu+t|great(f.)|great,big …  
 𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γsh like giant |giraffe  
