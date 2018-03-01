@@ -137,16 +137,16 @@ Glyphs|letters|cognate|meaning
 𓆤𓏏[𓏌](𓏌)𓏥|𓆤𓏏=th [𓏌](𓏌)=ur| honeyth / neithţur|honey / nectar  
 [𓆤](𓆤)|HorNeith||North vs [LeBint](LeBint)⋍LeVant  
 [𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣|K-p-r-r|Käfer|beetle  
-𓈎𓄿𓇋𓇋𓈒𓏥 |   q+air+y+𓈒𓏥{[plural](Plural)}|grains|grains  
-𓈎𓄿𓅱[𓊎](𓊎)|𓈎q 𓄿air 𓅱wn|cairn|cairn  
-[𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠)|q+air+u+t|great(f.)|great,big …  
+𓈎𓄿𓇋𓇋𓈒𓏥 |   q+air+y+[[𓈒]]+𓏥{[plural](Plural)}|grains / corn|grains  
+𓈎𓄿𓅱[𓊎](𓊎)|𓈎q 𓄿air 𓅱wun|cairn|cairn  
+[𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠)|q+air+wu+t|great(f.)|great,big …  
 𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γsh like giant |giraffe  
 [𓅓](𓅓)𓏱[𓏏](𓏏)|M+𓏱+t|mord,mortal,moot|die …  
 [𓂜](𓂜)[𓈖](𓈖)|N.n|None, mano, no, nay|none, no, …  
 [𓂜](𓂜)[𓏏](𓏏)|not, nada, njet|no, not, …  
 [𓂓](𓂓)𓂓|Ka| ★kwerkar: werk, ergo …| kar = work in Persia  
 [𓊖](𓊖)|[sic](sic)| ★Court| city quarters  
-[𓄣](𓄣)| 4 supporting spellings:|Heart / Lieb| heart  
+[𓄣](𓄣)|see [𓄣](𓄣) |Heart / Lieb| heart  
 [𓉡](𓉡)|[𓉗](𓉗)hut+[𓅃](𓅃)hor(us)|Hathor|Hathor  
 [𓉗](𓉗)|ht|1. hut  2. die Hut|1. house 2. protection ⇔ hotel...  
 [𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |top.hut| Obhut |roof  
