@@ -100,7 +100,7 @@ Z|[𓊃](𓊃)|Zusym
 
 With this alphabet, which linguist deciphered 200 years ago, and which only received minor modifications since then, we can start to decipher words:  
 
-[𓆤](𓆤) [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢) bee  
+[𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢) bee  
 
 One cognate match might be coincidence, especially one with so few syllables, a whole cluster of words hints at connections which need refreshed investigations:  
 
