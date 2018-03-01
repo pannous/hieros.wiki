@@ -124,7 +124,7 @@ We subscribe to the [idea](Eurasian) that central words of frequent use and larg
 
 Sumerian / Akkadian cuneiform is notorious for having sometimes half a dozen readings for a single sign. Fortunately, in Egypt, there are fewer signs with ambiguous readings, which makes interpretation much less arbitrary, and much less error-prone.  
 
-It is impossible to reconstruct the exact phonetic reading, which probably varied within dialects and centuries, so all we can do is align the alphabetic consonant letters with their cognates:
+It is impossible to reconstruct the exact phonetic reading, which probably varied within dialects and centuries, so all we can do is align the alphabetic consonant letters with their cognates:  
 
 Glyphs|letters|cognate|meaning  
 --|--|--|--|  
@@ -137,7 +137,7 @@ Glyphs|letters|cognate|meaning
 𓆤𓏏[𓏌](𓏌)𓏥|𓆤𓏏=th [𓏌](𓏌)=ur| honeyth / neithţur|honey / nectar  
 [𓆤](𓆤)|HorNeith||North vs [LeBint](LeBint)⋍LeVant  
 [𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣|K-p-r-r|Käfer|beetle  
-𓈎𓄿𓇋𓇋𓈒𓏥 |   q+air+y+[[𓈒]]+[𓏥](Plural)}|grains / corn|grains  
+𓈎𓄿𓇋𓇋𓈒𓏥 |   q+air+y+[𓈒](𓈒)+[𓏥](Plural)}|grains / corn|grains  
 𓈎𓄿𓅱[𓊎](𓊎)|𓈎q 𓄿air 𓅱wun|cairn|cairn  
 [𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠)|q+air+wu+t|great(f.)|great,big …  
 𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γsh like giant |giraffe  
