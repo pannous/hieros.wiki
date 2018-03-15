@@ -3,8 +3,9 @@ KUR international mega root of urbanization
 PIE qvr(t)² 𓊖  
 
 [𓀠](𓀠) qR(t) ⋍ great/high  
-[𓈉](𓈉) kur ⋍ (high)land  
-[𓊎](𓊎) cairn ⋍ mountain:  
+[𓈉](𓈉) kur ⋍ (high)land
+[𓈉](𓈉) kur ⋍ гора (gora) mountain
+[𓊎](𓊎) cairn  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [𓊖](𓊖) court ⋍ city (tall tell)  
 [𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte  
