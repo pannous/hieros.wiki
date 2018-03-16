@@ -39,7 +39,7 @@ They set out to conquer the world and conquer they did:
 ![](https://upload.wikimedia.org/wikipedia/commons/8/80/Indo-European-speaking_world.png)  
 Most of the white countries and the white northern countries spoke some indo-european through some or much of their history!  
 
-The first predynastic mummy in Gebelein ![](https://en.wikipedia.org/wiki/Gebelein_predynastic_mummies)
+The first predynastic mummy in ![Gebelein](https://en.wikipedia.org/wiki/Gebelein_predynastic_mummies) had red hair.
 
 Faces of some conquerers:  
 ![](http://www.hs-augsburg.de/⋍harsch/museum/Chronologia/C_a0260/Anchhaf/anchhaf.jpg)  
