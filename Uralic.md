@@ -23,7 +23,7 @@ Numbers partly ok with leading k⇨c⇨s sound shift
 2|kekta|second  
 3|kolmi|𓐍𓂸𓏏 Ϣomte (?)  
 4|nilji| 𓈖 see [naalu](Dravidian)  …  
-5|witti|⋍phünti 𓂧𓇋𓏏 χditi  
+5|witti|⋍phüti 𓂧𓇋𓏏 χiti  
 6|kotti|⋍secti  
 7|sejptä|sept:seven  
 8|kakta|octo/acht:eight  
