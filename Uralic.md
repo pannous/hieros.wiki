@@ -31,3 +31,5 @@ Numbers partly ok with leading k⇨c⇨s sound shift
 10|das/tiz|diz=10  
 
 *source:  Vladimir Skalitcka  
+
+all but two numbers align nicely with European languages. Interestingly '4' shows a similar abnormality as [[Dravidian]].
