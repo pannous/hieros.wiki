@@ -11,7 +11,7 @@ minä 	|mein…|I
 sinä 	|thyn/Dein|you  
 hän 	|he|he or she  
 me 	|mir|we  
-te 	|thou|you  
+te 	|thee|you  
 he 	|'hem|they  
 
 
