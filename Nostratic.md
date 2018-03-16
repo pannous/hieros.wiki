@@ -1,5 +1,5 @@
 The concept of [[Eurasian]] languages entails the observation that most if not all European and Asian languages are *somewhat* related.
-[Nostratic](https://en.wiktionary.org/wiki/Nostratic) theories go a bit further in asserting common ancestry from the fertile Crescent or even from the groups which left Africa. Given our knowledge of human migration this might seem somewhat obvious and trivial; the disputed points are how much of a common stratum is left and detectable, and how much of the noticeable similarities go back to the expansion of [urbanization](Home) and metallurgy.
+[Nostratic](https://en.wikipedia.org/wiki/Nostratic_languages) theories go a bit further in asserting common ancestry from the fertile Crescent or even from the groups which left Africa. Given our knowledge of human migration this might seem somewhat obvious and trivial; the disputed points are how much of a common stratum is left and detectable, and how much of the noticeable similarities go back to the expansion of [urbanization](Home) and metallurgy.
 
 The strongest connections can be found between Indo-European and [Finno-Uralic](https://en.wiktionary.org/wiki/Appendix:Uralic_Swadesh_lists) languages, yielding the concept of [Indo-Uralic_languages](https://en.wikipedia.org/wiki/Indo-Uralic_languages).
 
