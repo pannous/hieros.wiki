@@ -54,7 +54,7 @@ PIE qvr(t)² 𓊖
 𒌵 URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu ⇔ 𒃻 šá  city!  
 𒃲 *Gur [𓅨](𓅨) Gul ⇔ 𒐼 Šar ⇔ 𒆳 KÚR ⇔ 𒃼 Gar  
 𒌷 Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters  
-𒍏 urud Erz (pures)  
+𒍏 urud Erz (pures) քար kʿar chert : stone !!
 𒊬 SAR garden / scribe  
 𒆸 [GUR](gur)4 (KUR4) (BIG|GAP!!)  𒆼 Gar HA …  
 𒆸𒆹𒆺𒆻𒆼𒆽𒆾𒆿𒇀𒇁𒇂𒇃𒇄𒇅𒇆𒇇𒇈𒇉𒇊𒇋𒇌𒇍𒇎𒇏𒇐𒇑𒇒𒇓𒇔𒇕𒇖𒇗𒇘𒇙𒇚𒇛𒇜𒇝𒇞𒇟𒇠𒇡𒇢𒇣𒇤𒇥𒇦𒇧𒇨𒇩𒇪  
