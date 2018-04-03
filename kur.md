@@ -103,6 +103,8 @@ Kurie Girly
 KAR 'uru' Uruki … grain ≠ ?  
 𒅗 ⋍ raŝ 𓂋 ear eye ratio: ration mouth face  
 𒅘 𒅙 𒅚 𒅛 𒅜 𒅝 𒅞 𒅟 𒅠 𒅡 𒅢 𒅣 𒅤 𒅥 𒅦 𒅧 𒅨 𒅩 𒅪 𒅫 𒅬 𒅭 𒅮 𒅯 𒅰 𒅱 𒅲 𒅳 𒅴 𒅵 𒅶 𒅷 𒅸 𒅹 𒅺 𒅻 𒅼 𒅽 𒅾 𒅿 𒆀 𒆁 𒆂 𒆃 𒆄 𒆅 𒆆 𒆇 𒆈 𒆉 𒆊 𒆋 𒆌  
+𒅗 ⋍ KoPa: Ku/Cu𒄑 𐎲Ba/Pa/𒉺 in late form
+ 
 
 Many a Kur : Carpathian Mountains Karpaten [Kur](kur)  
 
