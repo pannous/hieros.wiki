@@ -15,7 +15,7 @@ PIE qvr(t)² 𓊖
 [𓊔](𓊔) carne ⋍ provisions  
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
 [𓐍](𓐍)𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb  
-[𓊻](𓊻) necropolis 𒆠𒁴 kearth [𓊹](𓊹)𓌨𓂋𓈉  netherworld khell<>kill?
+[𓊻](𓊻) necropolis 𒀭𒆠𒁴 necearth [𓊹](𓊹)𓌨𓂋𓈉 negro  netherworld khell<>kill?
 
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
@@ -54,7 +54,8 @@ PIE qvr(t)² 𓊖
 𒋛 horn (sé=ZI,sú=ZU šu) corner keras *keron! 𒋛 𒋝  
 𒌵 URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu ⇔ 𒃻 šá  city!  
 𒃲 *Gur [𓅨](𓅨) Gul ⇔ 𒐼 Šar ⇔ 𒆳 KÚR ⇔ 𒃼 Gar  
-𒌷 Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters  
+𒌷 Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters Γ𒂅𒂆 Gammas
+𒂡 KESH/KEŠ_𒆟 Kreuz!
 𒍏 urud Erz (pures) քար kʿar chert kʰɑɾ(z) Quartz stone !!  
 𒊬 SAR garden / scribe  
 𒆸 [GUR](gur)4 (KUR4) (BIG|GAP!!)  𒆼 Gar HA …  
