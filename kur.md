@@ -15,7 +15,7 @@ PIE qvr(t)² 𓊖
 [𓊔](𓊔) carne ⋍ provisions  
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
 [𓐍](𓐍)𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb  
-[𓊻](𓊻) necropolis(?) [𓊹](𓊹)𓌨𓂋𓈉  
+[𓊻](𓊻) necropolis 𒆠𒁴 kearth [𓊹](𓊹)𓌨𓂋𓈉  netherworld khell<>kill?
 
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
@@ -27,7 +27,7 @@ PIE qvr(t)² 𓊖
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 
 𒆳 KUR land  
-𒆠 KI kurth earth ⇔ qvter:terra [[𓇾]]
+𒆠 KI kurth 𒆠𒁴 (k)earth ⇔ kerker 𓊻 netherworld qvter:terra [[𓇾]]
 𒆠 kUR/KIr  𒌵𒆠 Urkidu akkadû uruki iraq  
 𒆠 (k)UR n+ur=𒈾 naur vs [[𓏌]] [[𓊖]]
 𒊮 cœur še ŠÀ [heart](heart) center  
