@@ -15,7 +15,7 @@ PIE qvr(t)² 𓊖
 [𓊔](𓊔) carne ⋍ provisions  
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
 [𓐍](𓐍)𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb  
-[𓊻](𓊻) necropolis 𒀭𒆠𒁴 necearth [𓊹](𓊹)𓌨𓂋𓈉 negro  netherworld khell<>kill?
+[𓊻](𓊻) necropolis 𒀭𒆠𒁴 anecearth 𓋹 curse=bury [𓊹](𓊹)𓌨𓂋𓈉 negro  netherworld khell<>kill?
 
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
