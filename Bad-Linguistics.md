@@ -9,3 +9,5 @@ Deus, Theus and Zeus are not related
 Scheibe *skey- ⇔ dískeis missing  
 
 https://en.wiktionary.org/wiki/look not connecting with Celtic *lukato- 	lagad 	lagas 	llygad (eye)
+
+Park PIE vocab https://en.wiktionary.org/wiki/parc "French"
