@@ -1,1 +1,3 @@
-𓆓𓏏 Dshlvth selbst self sat: satellite = self-elected surrounding elite 
+𓆓𓏏  serp't / sla't -> selbst self 
+
+sat: satellite = self-elected select surrounding elite 
