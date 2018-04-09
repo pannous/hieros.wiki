@@ -1,0 +1,1 @@
+𓆓𓏏 Dshlvth selbst self sat: satellite = self-elected surrounding elite 
