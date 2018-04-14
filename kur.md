@@ -63,7 +63,7 @@ PIE qvr(t)² 𓊖
 
 𐎣𐎠𐎼 Kurgan -> Kurg Krieg Guerre (k-a-r /kāra/, “army”) Heer Caravan …
 
-𒁈 *circ? sack seat king <<
+𒁈 *circar? sack seat king << Zar xerxes caesar sessel … ?
 
 [Kor](kur) is without a doubt the most recognisable international name for cities, possibly even reaching to the biggest city on Earth in the Middle Ages:  
 អង្គរវត្ត Angkor Wat ([Khmer](Khmer):  "Capital Temple") ⇔  𓋹[𓊖](𓊖)[kur](kur)🌢.  
