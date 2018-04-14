@@ -61,7 +61,7 @@ PIE qvr(t)² 𓊖
 𒆸 [GUR](gur)4 (KUR4) (BIG|GAP!!)  𒆼 Gar HA …  
 𒆸𒆹𒆺𒆻𒆼𒆽𒆾𒆿𒇀𒇁𒇂𒇃𒇄𒇅𒇆𒇇𒇈𒇉𒇊𒇋𒇌𒇍𒇎𒇏𒇐𒇑𒇒𒇓𒇔𒇕𒇖𒇗𒇘𒇙𒇚𒇛𒇜𒇝𒇞𒇟𒇠𒇡𒇢𒇣𒇤𒇥𒇦𒇧𒇨𒇩𒇪  
 
-𐎣𐎠𐎼 Kurgan -> Kurg Krieg Guerre (k-a-r /kāra/, “army”) Heer Caravan … [ker](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ker-)
+𐎣𐎠𐎼 Kurgan -> Kurg Krieg Guerre (k-a-r /kāra/, “army”) Heer Caravan … [ker](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ker-)  κοίρανος 𓐍𓂋𓊤𓇋𓇋𓏏𓀜 (k)war … chariot
 
 
 𒁈 *circar? sack seat king << Zar xerxes caesar sessel … ?
