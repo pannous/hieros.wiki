@@ -1,5 +1,5 @@
 [[𓊹]][[𓌢]][[𓏏]][[𓂋]][[𓆴]][[𓈒]][[𓏥]]
-* Sen tc er
+𓇼 Sen tc er
 In sen ser
 Incense, incenso@Portugal
 (In)Senϩⲉⲛ  1.ϣⲟϩⲉⲛ 	 	m. incense (coptic)
