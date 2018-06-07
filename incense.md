@@ -1,10 +1,12 @@
-[[𓊹]][[𓌢]][[𓏏]][[𓂋]][[𓆴]][[𓈒]][[𓏥]]  
+𓊹 𓌢 𓈖 𓏏 𓂋 𓊸
 𓇼 Sen tc er  
 In sen ser  
 Incense, incenso@Portugal  
 sense, scent, zünd, kindle 𓌢  θυμ
 (In)Senϩⲉⲛ  1.ϣⲟϩⲉⲛ 	 	m. incense (coptic)  
 (i)na-izi: incense('incense'+'fire').  
+
+[[𓊹]] [[𓌢]] [[𓏏]] [[𓂋]] [[𓆴]] [[𓈒]] [[𓏥]]  
 
 𓌢  𓏏  𓂋  𓆴  
 𒆪 𒌓 𒊑 𒉏  
