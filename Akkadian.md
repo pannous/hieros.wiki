@@ -21,7 +21,7 @@ M|[𓅓](𓅓)|𒈹|𒄷 [Musen](Musen)| 𒅎 IM
 M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather
 N|[𓈖](𓈖)|𒈾|nun/naur|navi/fish| 𒀸ina/as/del/rum  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒|raus  
-P|[𓊪](𓊪) |𒇥| PÚ bù PÙ |pool pond! 𒆸uPQU/GAB! 白 bái 𒉺bà pá beat, punch  
+P|[𓊪](𓊪) |𒇥| PÚ bù PÙ 𒉿(p)ear𓄕𓂌|pool pond! 𒆸uPQU/GAB! 白 bái 𒉺bà pá beat, punch 𓇤pile  
 Q|[𓏘](𓏘)| 𒌒| (q)up| qvart corner cover  qpvl 𒇥 quell/pool  
 R|[𓂋](𓂋)|𒊑|à:Ort|reich:give 𓂋⋍𒊑 !  
 S|[𓋴](𓋴)|𒋗| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
