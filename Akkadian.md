@@ -84,7 +84,7 @@ NA|𓈖𓏤|𒈾|nau,nun,nar |narmer
 Naga||𒉀|Nager𓇠𓇡𓂋|NorGer𓌽⇔cereal goddess! ;) gÉREŠ 𓋹snack  
 Naga|𓃶|𒀱|𓃶 𓋹 aNaKa|God 𒀭Goat Sanger𓇡 +++  
 !|𓋩|𒀱|DALḪAMUN|𓋹 Talisman Amun 𒀭El Hammon 𓃶 ram?  
-NE||𒉈| ne: nar,ni,kúm 𓎡 mit->HaM 𒄭|  
+NE||𒉈| ne: nar,ni,kúm cHaM 𒄭 (heat,cook)|carry 𒅗 𒆍 see 𒄑  
 ENGAR|𓇭|𒀳|Neger:garden|𓂓𓂋𓇋𓇋𓇭𓀀 APIN 𓃒 ḥaraθ rise care? -? 𓈙𓏤𓈉  
 pil|𓍑𓊮|𒉈|pir:fire! pho?  
 NI|𓈖𓏮|𒉌|nous:uns/our  
