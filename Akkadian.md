@@ -31,6 +31,7 @@ V|[𓆑](𓆑) | 𒌋
 W|[𓅳](𓅳) |𒑱 𒉿|a'wear𓄕 𒉼 *VAN |𒉼 PAN  
 X|[𓎛](𓎛) |𐎃𒋧| USHX  | kill  1000? aus-- /die--  
 Y|[𓏭](𓏭)|𒐊| Y  
+Z|𓍿𓊃𓏏𓄑|𒍝|zain|thy:dein 𒁹𒁹 𒄑
 Z|[𓊃](𓊃)|𒁴|bind|DIM⋍sym  𐎕𒍝𐩸 zone  
 SH|[𓈙](𓈙) |𒀊|ab abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)  
@@ -199,10 +200,10 @@ Bad|𓏱|𒁁|go bad / up / muert |complete,old,end ?
 Bad|𓏱|𒁁|bad⋍blood  
 TIL|𓏱|𒁁|tuer die ⋍ dam=blood |laDY𓏏  
 bar|𓌢 |𒈦|bar: block/bind|down  
-parat!|𓌢 |𒈦|part! devide  
-paratsu|𓌢 |𒈦|barata: brother!! 𒈦bar+ta𒈦!  
-bar||𒈦|para/past (beyond/future)  
-mas||𒈦|much ! Mazdar ⋍ Adar  
+parat!|𓌢|𒈦|part! devide  
+paratsu|𓌢|𒈦|barata: brother!! 𒈦bar+ta𒈦!  
+bar|[𓏶](𓏶)|𒈦|para/past (beyond/future)  
+mas|[𓏶](𓏶)|𒈦|much ! Mazdar ⋍ Adar  
 wr||𒌋|war  
 ptr||𒌋|petra:stone,batterl,further  
 
