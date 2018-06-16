@@ -21,14 +21,14 @@ M|[𓅓](𓅓)|𒈹|𒄷 [Musen](Musen)| 𒅎 IM
 M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather
 N|[𓈖](𓈖)|𒈾|nun/naur|navi/fish| 𒀸ina/as/del/rum  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒|raus  
-P|[𓊪](𓊪) |𒇥| PÚ bù PÙ 𒉿(p)ear𓄕𓂌|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph 
+P|[𓊪](𓊪) |𒇥| PÚ bù PÙ 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph 
 Q|[𓏘](𓏘)|𒋡 𒌒 𒆪| (q)up| qvart corner cover  qpvl 𒇥 quell/pool  
-R|[𓂋](𓂋)|𒊑|à:Ort|reich:give 𓂋⋍𒊑 !  
-S|[𓋴](𓋴)|𒋗| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
+R|[𓂋](𓂋)|𒊑|à:Ort rad𒋥𓊖|reich:give 𓂋⋍𒊑 !  
+S|[𓋴](𓋴)|𒋙 𒋗| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
 T|[𓏏](𓏏) |𒁹| tish/dash|𐎚 𒋙 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as  
 U|[𓅱](𓅱)[𓍢](𓍢)|𒌋| und vs 𓂝 𒄷 Huhn  
 V|[𓆑](𓆑) | 𒌋  
-W|[𓅳](𓅳) |𒑱|𒉼 *VAN |𒉼 PAN  
+W|[𓅳](𓅳) |𒑱 𒉿|a'wear𓄕 𒉼 *VAN |𒉼 PAN  
 X|[𓎛](𓎛) |𐎃𒋧| USHX  | kill  1000? aus-- /die--  
 Y|[𓏭](𓏭)|𒐊| Y  
 Z|[𓊃](𓊃)|𒁴|bind|DIM⋍sym  𐎕𒍝𐩸 zone  
