@@ -175,7 +175,8 @@ UD/UT/tam!|𓊗 δN|𒌓|🌣uTuam time|𒌚  ḥiš? par, per?
 ITU|𓆵𓆶𓆴|𒌚|month|itera𓇋𓆵𓇳⇔watera / mwinter month? (Luwian too!)  
 ITI|𓆵𓆶𓆴|𒌗|month|UD×EŠ| 𒌓UD-𒌍šeššig(30)  itud, itid  
 warḫu|𓆵𓆶𓆴|𒌗| a) month(SEM) b) warum?  
-šeššig|[☾☾☾](☾☾☾)|𒌍|30 thirthyg dreißig|3☾ drei-sickle SIN = moon  
+šeššig|[☾☾☾](☾☾☾)|𒌍|30 thirthyg dreißig|3☾ drei-sickle SIN = moon 
+mad|𓇹𓇼𓂧𓇳𓏤|𒆳|mad~month ☾^^^|𓏠𓈖𓐍𓏏 third month
 UR||𒌨|Phur⇨𒌨𒈤 Puma(𒈤=MAḪ) Bear purr?  
 ḪUL||𒌨|𒌨𒌆 ḪUTÚG Hund(dog) ⇔ howl!++  
 úḥ||𒌔|owl??  
