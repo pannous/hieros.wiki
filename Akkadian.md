@@ -18,7 +18,7 @@ J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear
 K|[𓎡](𓎡)|𒋡|kaf/cup|𓍿)|𐎣 Ka 𓂓 𒄑 CIS 𒋡 SILA 1l ⇔ kilo  
 L|[𓏯](𓏯) |𒇲| LAL  𒇳 |little tüttel?  
 M|[𓅓](𓅓)|𒈹|𒄷 [Musen](Musen)| 𒅎 IM  
-M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather
+M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather 
 N|[𓈖](𓈖)|𒈾|nun/naur|navi/fish| 𒀸ina/as/del/rum  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒|raus  
 P|[𓊪](𓊪) |𒇥| PÚ bù PÙ 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph 
@@ -123,6 +123,7 @@ ina|𓈖|𒀸|in!
 GE23||𒀹| Ger? 𒀺 GE22|#area 𒁹 dash turned: DIŠ tenû  
 GIŠ2||𒁹|60 sixty|,GIDA,  GEŠ2  
 ištēn||𒁹| 1st|ersten ++| 𒀸AŠ 1𓏏  
+GIM||𒁶|gim:comme=wie
 DIŠ||𒁹|dash  
 pu||𒁍| pull|sír zieher| ++ full⇔long?  
 DA/ṭa|𓏏𓇿|𒁕|𓇿Tau:line 𓇾tear 𓏛termi𓏥  | e.g. in (v)ad-da = father, dad ++  
