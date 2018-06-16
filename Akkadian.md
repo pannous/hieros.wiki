@@ -6,7 +6,7 @@ A laymens alignment:
 |-----|----|-|---|---------|  
 A|[𓂝](𓂝)|𒀉| á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo  
 b|[𓃀](𓃀)|𒁇|𒍗𒁁bad/pod  𒈦bar 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata 2𒋰𒋻part 𒁀~𒀊abu am/be𒈨  
-c|[𓍿](𓍿)|𒄑| 'CIS' GIŠ|cypress cedar 𐎣 Ka 𓂓  𒆪 ku qú tu  
+c|[𓍿](𓍿)|𒄑| 'CIS' GIŠ|cypress cedar 口 kǒu  𐎣 Ka 𓂓  𒆪 ku qú tu  
 D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ do|𒀸àš 𓈖ina 𓂋rù/rum  
 δ|[𓂧](𓂧)|𒋗| šú semi⇔[demi](demi) |手shǒu cheiro  
 E|[𓇋](𓇋)|𒂊|say vs 𓆑 |𒂍Heim/hall (p)hort𓉐 -> 𓉔 H/Pr
@@ -21,7 +21,7 @@ M|[𓅓](𓅓)|𒈹|𒄷 [Musen](Musen)| 𒅎 IM
 M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather
 N|[𓈖](𓈖)|𒈾|nun/naur|navi/fish| 𒀸ina/as/del/rum  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒|raus  
-P|[𓊪](𓊪) |𒇥| PÚ bù PÙ 𒉿(p)ear𓄕𓂌|pool pond! 𒆸uPQU/GAB! 白 bái 𒉺bà pá beat, punch 𓇤pile  
+P|[𓊪](𓊪) |𒇥| PÚ bù PÙ 𒉿(p)ear𓄕𓂌|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph 
 Q|[𓏘](𓏘)| 𒌒| (q)up| qvart corner cover  qpvl 𒇥 quell/pool  
 R|[𓂋](𓂋)|𒊑|à:Ort|reich:give 𓂋⋍𒊑 !  
 S|[𓋴](𓋴)|𒋗| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
