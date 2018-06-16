@@ -62,7 +62,7 @@ lišānu|[𓄓](𓄓)|𒅴|glossa:tongue++| 𐎍𐎌𐎐 [lšn](https://en.wikti
 KA2|𓊀|𒆍 |gate 𓉻|𒆍 bābu(lon)! <<  
 KIr|[𓊖](𓊖)|𒆠|[KUR](kur)as| qaqqaru  
 erṣetu|𓊖|𒆠|EARTH| SEM:[arṣ́](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%CA%BEar%E1%B9%A3%CC%81-)  
-KU|𓍿|𒆪|ku, qú, tuš| !!?<< trust  
+KU|𓍿|𒆪|ku, qú, tuš|𒄑 certain << truth/trust  
 zēru|[𓂋](𓂋)|𒆰| NUMUN|0 seed [𓍁](𓍁)𓂋 corn|𓉻𓂝𓄿𓂝𓂺 zaäro 0 ⇔ saat 𒆳!? 𒐼  𓏠?  
 LA|𓂜𓈖|𒆷|¬ LA! 𒉡NU ¬| NULLA 𓂜𓈖| 𒌑𒌌 UL ⋍ UN¬  
 LAM|𓍟𓌘?|𒇴|rise| ?? ⇔ 𒈝  
