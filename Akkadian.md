@@ -9,16 +9,16 @@ b|[𓃀](𓃀)|𒁇|𒍗𒁁bad/pod  𒈦bar 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pa
 c|[𓍿](𓍿)|𒄑| 'CIS' GIŠ|cypress cedar 𐎣 Ka 𓂓  𒆪 ku qú tu  
 D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ do|𒀸àš 𓈖ina 𓂋rù/rum  
 δ|[𓂧](𓂧)|𒋗| šú semi⇔[demi](demi) |手shǒu cheiro  
-E|[𓇋](𓇋)|𒂊|say vs 𓆑 |𒂍Heim 
+E|[𓇋](𓇋)|𒂊|say vs 𓆑 |𒂍Heim/hall (p)hort𓉐 -> 𓉔 H/Pr
 F|[𓇋](𓇋)[𓆑](𓆑)|𒉺𒄿| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
-h|[𓉔](𓉔)|𒂍| hEi(m)|𒋛Horn! ⇔ Corner 𒄷 Huhn  
+h|[𓉔](𓉔)|𒂍| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
 I|[𓇋](𓇋)  |𒄿| fia5|  
 J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear  
 K|[𓎡](𓎡)|𒋡|kaf/cup|𓍿)|𐎣 Ka 𓂓 𒄑 CIS 𒋡 SILA 1l ⇔ kilo  
 L|[𓏯](𓏯) |𒇲| LAL  𒇳 |little tüttel?  
 M|[𓅓](𓅓)|𒈹|𒄷 [Musen](Musen)| 𒅎 IM  
-M|[𓈗][𓈗]|𒈠|𒈠 Mar Meer Mwather
+M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather
 N|[𓈖](𓈖)|𒈾|nun/naur|navi/fish| 𒀸ina/as/del/rum  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒|raus  
 P|[𓊪](𓊪) |𒇥| PÚ bù PÙ |pool pond! 𒆸uPQU/GAB! 白 bái 𒉺bà pá beat, punch  
