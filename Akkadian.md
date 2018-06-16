@@ -9,7 +9,7 @@ b|[𓃀](𓃀)|𒁇|𒍗𒁁bad/pod  𒈦bar 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pa
 c|[𓍿](𓍿)|𒄑| 'CIS' GIŠ|cypress cedar 𐎣 Ka 𓂓  𒆪 ku qú tu  
 D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ do|𒀸àš 𓈖ina 𓂋rù/rum  
 δ|[𓂧](𓂧)|𒋗| šú semi⇔[demi](demi) |手shǒu cheiro  
-E|[𓇋](𓇋)|𒂊|say vs 𓆑  
+E|[𓇋](𓇋)|𒂊|say vs 𓆑 |𒂍Heim 
 F|[𓇋](𓇋)[𓆑](𓆑)|𒉺𒄿| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
 h|[𓉔](𓉔)|𒂍| hEi(m)|𒋛Horn! ⇔ Corner 𒄷 Huhn  
