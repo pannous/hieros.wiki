@@ -5,7 +5,7 @@ A laymens alignment:
 ä|[𓄿](𓄿) |𒀀| eau| note  
 |-----|----|-|---|---------|  
 A|[𓂝](𓂝)|𒀉| á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo  
-b|[𓃀](𓃀)|𒁇|𒍗𒁁bad/pod  𒈦bar 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata 2𒋰𒋻part paþ-half/pâshał 𒁀~𒀊abu=vater/pAbbe 𒈨!  
+b|[𓃀](𓃀)|𒁇|𒍗𒁁bad/pod  𒈦bar 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata 2𒋰𒋻part paþ-half/pâshał 𒁀~𒀊abu=vater/pAbbe am/be𒈨  
 c|[𓍿](𓍿)|𒄑| 'CIS' GIŠ|toe tau cedar 𐎣 Ka 𓂓  𒆪 ku qú tu  
 D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ do|𒀸àš 𓈖ina 𓂋rù/rum  
 δ|[𓂧](𓂧)|𒋗| šú semi⇔[demi](demi) |手shǒu cheiro  
