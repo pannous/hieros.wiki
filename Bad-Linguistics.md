@@ -11,3 +11,6 @@ Scheibe *skey- ⇔ dískeis missing
 https://en.wiktionary.org/wiki/look not connecting with Celtic *lukato- 	lagad 	lagas 	llygad (eye)
 
 Park PIE vocab https://en.wiktionary.org/wiki/parc "French"
+
+Very often wiktionary fails making obvious connections (and deletes corrections):
+https://en.wiktionary.org/wiki/wissen -> videon (vision / idea(n) = see / know )
