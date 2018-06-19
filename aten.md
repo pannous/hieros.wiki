@@ -1,7 +1,7 @@
 𓇋 𓏏 𓈖
 
 https://en.wikipedia.org/wiki/Aten
-Athen
+Athen Athenas https://en.wikipedia.org/wiki/Nefertiti Neferu'aten
 Adonis
 Atenit Tunis ... Goddess
 Adam
