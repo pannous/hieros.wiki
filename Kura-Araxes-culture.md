@@ -43,3 +43,11 @@ From the time around 3000 BC and the first half of the 3 rd millennium BC we ear
 ten times as many metal objects as in the 2 nd half of the 4 th millennium, coinciding with the appearance of kurgans.
 
 Interpretation: Southern Caucasus was either a backwash island missing out on new innovations, a nation focused on wine production, or a raw-material producing provincial colony for the elites of Maykop and the South-East.
+
+It is interesting that the next wave of
+precious metals (gold, silver and tin-bronze as well) appeared at the end of the 4 th mill. BC: most
+of the time these were spiral-rings (“Locken-/Schläfenringe”), a type that interconnects many
+societies especially in the 3 rd millennium as a symbol (Primas 1995); spiral-rings of this shape
+are not known from the Near East but there is a considerable concentration in Transcaucasia
+(Fig. 7-8, see also catalogue), in the North Caucasus and furthermore in *Eurasia* and *East Europe*
+(Primas 1995).
