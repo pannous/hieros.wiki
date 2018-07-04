@@ -6,7 +6,7 @@ All these theories place the origin of the word in the same geographical locatio
 
 wine @ Pian : Kaspian/Kurbain/UrBan/Van … river/region Semitic (*wayn; Hebrew יין [jaiin])
 
-𓆓 𓋴 𓂋 chagyr (Caucasian) <> 𓎛 𓄿
+𓆓 𓋴 𓂋 chagyr (Caucasian) <> 𓎛𓄿𓈗 :  
 𓎛 𓄿 𓈗||(type of) wine|Herb derb scHerb śarap: slurp / ŝ-r-p @ Semitic = drink  
 𓇋 𓂋 𓊪 𓇭||wine @ yard  
 𓇋 𓂋 𓊪 𓏉||wine|färbh, ripe, Rebe / ƒirp, sirup @ Arab ++  
