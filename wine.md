@@ -6,7 +6,7 @@ All these theories place the origin of the word in the same geographical locatio
 
 wine @ Pian : Kaspian/Kurbain/UrBan/Van … river/region Semitic (*wayn; Hebrew יין [jaiin])
 
-𓆓 𓋴 𓂋 chagyr  
+𓆓 𓋴 𓂋 chagyr (Caucasian) 
 𓇋 𓂋 𓊪 𓇭||wine @ yard  
 𓇋 𓂋 𓊪 𓏉||wine|färbh, ripe, Rebe / ƒirp, sirup @ Arab ++  
 𓇋 𓂋 𓊪 𓏊 𓏥||wine|şarap ⇔ Karaffe !! / irvine / fairbene ⲛⲉϩⲃⲁⲗ   
