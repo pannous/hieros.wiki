@@ -34,3 +34,8 @@ and Araxes to the Lesser Caucasian highlands.
 In contrast it is astonishing that metal from second half of the 4 th millennium is not as abundant
 as one might expect especially in the archaeological record; one is surprised how little the
 amount of metals in the archaeological record is.
+
+The difference between metal-rich Maykop and the metal-poor Transcaucasian Kura-Araxes in the later 4 th millennium does certainly not mirror their actual metallurgical activities but rather their ritual practice with
+metals (Chernykh 1992: 73; in a similar sense in regard of gold: Japaridze 2013, 13).
+From the time around 3000 BC and the first half of the 3 rd millennium BC we earn more than
+ten times as many metal objects as in the 2 nd half of the 4 th millennium, coinciding with the appearance of kurgans.
