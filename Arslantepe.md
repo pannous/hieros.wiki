@@ -1,4 +1,4 @@
-see https://en.wikipedia.org/wiki/Melid @ Isuwan ~ Luwian … [[VAN]] region
+see https://en.wikipedia.org/wiki/Melid @ Isuwan ~ Luwian … [[VAN]]/[Bien](𓆤)/Pian region
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cilindro-sello_trillo.png/500px-Cilindro-sello_trillo.png)
 
@@ -6,4 +6,6 @@ melitta(bee)-> miel : melid or milit means "honey", offering a possible etymolog
 
 ⲙⲟⲗϩ ↔  ⲙⲟⲩⲗϩ 	 honey combs
 
-[[bee]]
+[[bee]] 
+<> swarm swamp sword!?
+The first swords known in the Early Bronze Age (c. 33rd to 31st centuries)
