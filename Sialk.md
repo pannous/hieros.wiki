@@ -1,6 +1,5 @@
 # Tepe Sialk
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Iran_location_map.svg/500px-Iran_location_map.svg.png)
+![image](https://user-images.githubusercontent.com/516118/42295303-508e802c-7fd8-11e8-9dbe-1a475add4c26.png)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Tepe_Sialk%2C_Kashan%2C_Ir%C3%A1n%2C_2016-09-19%2C_DD_24.jpg/440px-Tepe_Sialk%2C_Kashan%2C_Ir%C3%A1n%2C_2016-09-19%2C_DD_24.jpg)
 
 Tepe Sialk was an important metal production center in central Iran during the Sialk III and Sialk IV periods.
