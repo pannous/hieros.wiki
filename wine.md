@@ -1,6 +1,9 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Word_for_Wine_in_European_languages.svg/1465px-Word_for_Wine_in_European_languages.svg.png)
 
-wine @ Pian : Kaspian/Kurbain/UrBan/Van … river/region
+𓆓 𓋴 𓂋 chagyr
+
+wine @ Pian : Kaspian/Kurbain/UrBan/Van … river/region Semitic (*wayn; Hebrew יין [jaiin])
+*ɣwin gewinde *ɣun- ('to bend') [[gon]] 𓐝 <> gyr:[krumm](https://en.wiktionary.org/wiki/cromlech)
 
 𓇋 𓂋 𓊪 𓇭||wine
 𓇋 𓂋 𓊪 𓏉||wine|färbh, ripe, Rebe / ƒirp, sirup @ Arab ++
@@ -10,7 +13,7 @@ wine @ Pian : Kaspian/Kurbain/UrBan/Van … river/region
 𓐝 𓏤||form, shape| <> [[𓆣]] sarap = wine!!
 𓋴 𓏌 𓎸||wine| ŝurb: ŝ-r-p @ Semitic = drink (of Pelusium)
 𓎛 𓄿 𓈗||(type of) wine|Herb scHerb śarap: slurp / ŝ-r-p @ Semitic = drink
-𓎛 𓄿 𓇋 𓇋 𓋳||be naked| <> gym <> gvine <> nabiidh = ver¬bieten!
+𓎛 𓄿 𓇋 𓇋 𓋳||be naked| <> gym <> gvine <> nabiidh = ver¬bieten! haram<>Hai(ked)
 𓆓 𓋴 𓂋 𓅱 𓂡 𓏥||privacy|‘Djoseru‘ / shgren: secret <> German Armenian Georgian = wine homeland 
 𓆓 𓋴 𓂋 𓏏 𓂦 𓌀 𓏏 𓏏 𓏌||milky wine?|sirup~Ssirt shagr:Sacred? sugar? 
 𓐝 𓏏 𓎸||wine of Imt| <> 
