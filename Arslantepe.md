@@ -12,5 +12,6 @@ The first swords known in the Early Bronze Age (c. 33rd to 31st centuries)
 
 Luwian Arslan ~ Isuwan / Urar̩tian Erzland ? ---
 ![](https://i.pinimg.com/564x/97/46/38/9746387425e8ba892abb3217b53f4024.jpg)
+![](https://i.pinimg.com/564x/61/31/b9/6131b95ee93a12932164caaa1a620d0a.jpg)
 
 https://www.pinterest.de/search/pins/?q=Arslantepe
