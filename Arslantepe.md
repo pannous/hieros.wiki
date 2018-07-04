@@ -9,3 +9,5 @@ melitta(bee)-> miel : melid or milit means "honey", offering a possible etymolog
 [[bee]] 
 <> swarm swamp sword!?
 The first swords known in the Early Bronze Age (c. 33rd to 31st centuries)
+
+Luwian Arslan ~ Isuwan / Erzland ? ---
