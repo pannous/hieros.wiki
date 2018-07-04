@@ -33,11 +33,10 @@ wine @ Pian : Kaspian/Kurbain/UrBan/Van … river/region Semitic (*wayn; Hebrew 
 ⲥⲁⲩ ⲏⲣⲡ	 wine drinker ~ Säu-fer  
 
 मदिराि mdibri 
-
+badag, may  wine@persi
 
 
 The English word "wine" comes from the Proto-Germanic *winam, an early borrowing from the Latin vinum, "wine" or "(grape) vine", itself derived from the Proto-Indo-European stem *win-o- (cf. Armenian: գինի, gini; Ancient Greek: οἶνος oinos; Aeolic Greek: ϝοῖνος woinos; Hittite: wiyana; Lycian: oino).[37][38][39] The earliest attested terms referring to wine are the Mycenaean Greek 𐀕𐀶𐀺𐄀𐀚𐀺 me-tu-wo ne-wo (*μέθυϝος νέϝῳ),[40][41] meaning "in (the month)" or "(festival) of the new wine", and 𐀺𐀜𐀷𐀴𐀯 wo-no-wa-ti-si,[42] meaning "wine garden", written in Linear B inscriptions.[43][44][45][46] Linear B also includes, inter alia, an ideogram for wine, i.e. 𐂖.
 
 
-wine badag, may.
-bor “wine”
+https://en.wikipedia.org/wiki/Shedeh egyptian red grape wine
