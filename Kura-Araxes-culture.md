@@ -39,3 +39,5 @@ The difference between metal-rich Maykop and the metal-poor Transcaucasian Kura-
 metals (Chernykh 1992: 73; in a similar sense in regard of gold: Japaridze 2013, 13).
 From the time around 3000 BC and the first half of the 3 rd millennium BC we earn more than
 ten times as many metal objects as in the 2 nd half of the 4 th millennium, coinciding with the appearance of kurgans.
+
+Interpretation: southern caucasus was a raw-material producing provincial colony for the elites of Maykop and the South-East.
