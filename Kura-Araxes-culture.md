@@ -8,8 +8,10 @@ The Kura–Araxes culture would later display "a precocious metallurgical develo
 
 Their metal goods were widely distributed, from the Volga, Dnieper and Don-Donets river systems in the north to Syria and Palestine in the south and Anatolia in the west.
 
-After a first invention phase in the 6 th and the 5 th millennium with a comparatively limited
-use of metals and ores (Kawtaradze 2001) their use slightly increased in the 1 st half of the 4 th
+Earlier: 6000BC The relationship of Hassuna pottery to that of Jericho(!) suggests that village culture was becoming widespread.
+
+After a first invention phase in the 6th(!?) and the 5th millennium with a comparatively limited
+use of metals and ores (Kawtaradze 2001) their use slightly increased in the 1st half of the 4th
 millennium, in east Georgia but also in Azerbaijan Kura valley we find first metallurgical
 inventions that became so common later during this millennium (in general: Courcier 2014:
 623-636; Gambashidze et all. 2010). First heavy metal tools also occurred (e.g. a Mesopotamian
