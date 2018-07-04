@@ -57,3 +57,6 @@ that had its climax with the Kurgan graves of the Martkopi-Bedeni stage in later
 Age and at the beginning of the Middle Bronze Age: it is interesting to see that – although many
 more expressions of social and ritual significance were added to the graves (adornment plates,
 discs, needles) later on – the spiral rings were still in use during that period.
+
+It is rather striking that most of metal that were found in graves had more a symbolic
+than a functional use.
