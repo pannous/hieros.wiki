@@ -17,4 +17,20 @@ shaft-hole axe from Orchosani) and first arsenical bronzes and Nickel rich bronz
 first precious metals such as gold and silver (Courcier 2014; Gambashidze et all. 2010). It is
 certainly not by mere chance that these metallurgical innovations were in line with others (chaff
 tempered, brownish wares, and “wheel turned” pottery of Uruk/Leilatepe style: in general
-recently summarizing: Helwing 2012).
+recently summarizing: Helwing 2012). They produced a larger amount of copper and arsenical-copper
+artefacts and especially also metallurgical implements like crucibles and moulds. These finds
+are parallel to 4 th millennium technical ceramic that is well known in a large area between the
+Upper Euphrates, Northern Mesopotamia and the Iranian plateau (recently Helwing 2012). Best
+examples for this metallurgical tradition were recently discovered by T. Akhundov at the site
+of Alkhantepe: Several moulds, crucibles and interestingly also litharge strongly remind on
+parallels from Tappeh Ghabrestan (Majidzadeh 1979; recently the finds: Stöllner et all. 2004)
+or Arisman (Helwing 2010) 2 . As recently Helwing (2012) and Ivanova (2012) have underlined,
+there might have been direct connections that especially contributed to the rising metallurgical
+tradition at the beginning of the 4 th millennium in the Lesser Caucasian regions. And as the
+graves of Seh Girdan in North-Iran indicated even a long time ago: these contacts had several
+facets and were vice-verse (Muscarella 1969; 1972). It is therefore rather likely to hypothesize
+the introduction of technical knowledge by specialists alongside the large river streams of Kura
+and Araxes to the Lesser Caucasian highlands.
+In contrast it is astonishing that metal from second half of the 4 th millennium is not as abundant
+as one might expect especially in the archaeological record; one is surprised how little the
+amount of metals in the archaeological record is.
