@@ -51,3 +51,9 @@ societies especially in the 3 rd millennium as a symbol (Primas 1995); spiral-ri
 are not known from the Near East but there is a considerable concentration in Transcaucasia
 (Fig. 7-8, see also catalogue), in the North Caucasus and furthermore in *Eurasia* and **East Europe**
 (Primas 1995).
+
+These golden items stood obviously at the beginning(!) of a longer lasting tradition
+that had its climax with the Kurgan graves of the Martkopi-Bedeni stage in later Early Bronze
+Age and at the beginning of the Middle Bronze Age: it is interesting to see that – although many
+more expressions of social and ritual significance were added to the graves (adornment plates,
+discs, needles) later on – the spiral rings were still in use during that period.
