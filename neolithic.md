@@ -3,3 +3,5 @@ First settlers (with pottery)
 Pottery spread to stone-age cultures often in a non-disruptive way:
 https://en.wikipedia.org/wiki/Neman_culture
 Probably induced by otherwise disruptive neighboring farmers!
+
+Eventually the culture was overtaken by the Corded Ware culture and Globular Amphora culture.
