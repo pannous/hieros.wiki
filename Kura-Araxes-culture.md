@@ -60,3 +60,5 @@ discs, needles) later on – the spiral rings were still in use during that peri
 
 It is rather striking that most of metal that were found in graves had more a symbolic
 than a functional use.
+
+In Racha-region **Antimony** was won for the first time.
