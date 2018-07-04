@@ -6,7 +6,7 @@ melitta(bee)-> miel : melid or milit means "honey", offering a possible etymolog
 
 ⲙⲟⲗϩ ↔  ⲙⲟⲩⲗϩ 	 honey combs
 
-apricots
+famous for apricots (?)
 
 [[bee]] 
 <> swarm swamp sword!?
