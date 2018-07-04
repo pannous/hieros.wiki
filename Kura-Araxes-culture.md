@@ -40,4 +40,4 @@ metals (Chernykh 1992: 73; in a similar sense in regard of gold: Japaridze 2013,
 From the time around 3000 BC and the first half of the 3 rd millennium BC we earn more than
 ten times as many metal objects as in the 2 nd half of the 4 th millennium, coinciding with the appearance of kurgans.
 
-Interpretation: southern caucasus was a raw-material producing provincial colony for the elites of Maykop and the South-East.
+Interpretation: Southern Caucasus was either a backwash island missing out on new innovations, a nation focused on wine production, or a raw-material producing provincial colony for the elites of Maykop and the South-East.
