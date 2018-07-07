@@ -14,3 +14,6 @@ Park PIE vocab https://en.wiktionary.org/wiki/parc "French"
 
 Very often wiktionary fails making obvious connections (and deletes corrections):
 https://en.wiktionary.org/wiki/wissen -> videon (vision / idea(n) = see / know )
+
+They didn't figure out that soup < sirup/sroup(Lithuanian) < [[s-r-p]] @ Semite ?
+https://en.wiktionary.org/wiki/soup
