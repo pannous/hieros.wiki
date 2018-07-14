@@ -22,3 +22,4 @@ https://en.wiktionary.org/wiki/soup
 
 https://en.wiktionary.org/wiki/garen#German "≠gären" Garum, Vinegar <> a'gjar sour sauer @ jar !
 https://en.wiktionary.org/wiki/aigre#Old_French
+jar < Arabic جَرَّة‎ (jarra, “earthen receptacle”) < jaraf,√saraf "drink/liquid…" super-root > karaffe
