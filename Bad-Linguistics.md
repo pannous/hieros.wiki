@@ -20,4 +20,4 @@ https://en.wiktionary.org/wiki/wissen -> videon (vision / idea(n) = see / know )
 They didn't figure out that soup < sirup/sroup(Lithuanian) < [[s-r-p]] @ Semite ?
 https://en.wiktionary.org/wiki/soup
 
-https://en.wiktionary.org/wiki/garen#German "≠gären"
+https://en.wiktionary.org/wiki/garen#German "≠gären" Garum, Vinegar <> gjar sour sauer @ jar !
