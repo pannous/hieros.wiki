@@ -1,4 +1,6 @@
-1/[Good Linguistics](Good-Linguistics)  
+# Bad Linguistics
+
+Opposite of [Good Linguistics](Good-Linguistics)  
 
 Sometimes wiktionary fails miserably,  
 connecting  
@@ -17,3 +19,5 @@ https://en.wiktionary.org/wiki/wissen -> videon (vision / idea(n) = see / know )
 
 They didn't figure out that soup < sirup/sroup(Lithuanian) < [[s-r-p]] @ Semite ?
 https://en.wiktionary.org/wiki/soup
+
+https://en.wiktionary.org/wiki/garen#German "≠gären"
