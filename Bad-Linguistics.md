@@ -20,7 +20,12 @@ https://en.wiktionary.org/wiki/wissen -> videon (vision / idea(n) = see / know )
 They didn't figure out that soup < sirup/sroup(Lithuanian) < [[s-r-p]] @ Semite ?
 https://en.wiktionary.org/wiki/soup
 
+https://en.wiktionary.org/wiki/book 1. bark 2. park (reserve)
+le bark => liber(que)
+
+
 https://en.wiktionary.org/wiki/garen#German "≠gären" Garum, Vinegar <> a'gjar sour sauer @ jar !
 https://en.wiktionary.org/wiki/aigre#Old_French
+
 jar < Arabic جَرَّة‎ (jarra, “earthen receptacle”) < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe
 غُرْفَة‎ (ḡurfa, “cup or dipper”), from غَرَفَ‎ (ḡarafa, “to ladle”)
