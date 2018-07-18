@@ -28,5 +28,7 @@ pe bark <> paper <> papyrke plant? papyrusk <> tamarisk <> Esche
 https://en.wiktionary.org/wiki/garen#German "≠gären" Garum, Vinegar <> a'gjar sour sauer @ jar !
 https://en.wiktionary.org/wiki/aigre#Old_French
 
+https://en.wiktionary.org/wiki/invective#English ok but also VOC:voice!
+
 jar < Arabic جَرَّة‎ (jarra, “earthen receptacle”) < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe
 غُرْفَة‎ (ḡurfa, “cup or dipper”), from غَرَفَ‎ (ḡarafa, “to ladle”)
