@@ -22,7 +22,7 @@ https://en.wiktionary.org/wiki/soup
 
 https://en.wiktionary.org/wiki/book 1. bark 2. park (reserve)  
 le bark => liber(que)
-pe bark <> paper ?
+pe bark <> paper <> papyrke plant? papyrusk <> tamarisk <> Esche
 
 
 https://en.wiktionary.org/wiki/garen#German "≠gären" Garum, Vinegar <> a'gjar sour sauer @ jar !
