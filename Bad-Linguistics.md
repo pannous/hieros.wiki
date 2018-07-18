@@ -20,8 +20,9 @@ https://en.wiktionary.org/wiki/wissen -> videon (vision / idea(n) = see / know )
 They didn't figure out that soup < sirup/sroup(Lithuanian) < [[s-r-p]] @ Semite ?
 https://en.wiktionary.org/wiki/soup
 
-https://en.wiktionary.org/wiki/book 1. bark 2. park (reserve)
+https://en.wiktionary.org/wiki/book 1. bark 2. park (reserve)  
 le bark => liber(que)
+pe bark <> paper ?
 
 
 https://en.wiktionary.org/wiki/garen#German "≠gären" Garum, Vinegar <> a'gjar sour sauer @ jar !
