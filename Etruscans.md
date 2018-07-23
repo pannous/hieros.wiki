@@ -64,8 +64,7 @@ Aitas wife is **Persipnei**, the Etruscan equivalent to the Greek **Persephone**
 
 On one ash urn appears humanized Aita, bearded and fur-capped, about to lead away into the Underworld the man whose ashes were inside the box, and whose spirit is seen on the outside passing through the portal to the world beyond. He wears the pointed metal cap of a haruspex (Horusphex), a **seer**.[4] 
 
-𓐍𓂋𓉐 Charun 𓌨𓊹𓅂𓀀 [Charun](https://en.wikipedia.org/wiki/Charun) 𓊻𓂋𓈉 ~ Seth Dog? 𓋴 𓏏 𓅓 𓐕 𓏏 𓈉
-SETH~SUNS-Lion: θunśna "first", lev "lion" (from Greek leōn) and Apulu (from Greek Apólleon)!!!  
+𓐍𓂋𓉐 Charun 𓌨𓊹𓅂𓀀 [Charun](https://en.wikipedia.org/wiki/Charun) 𓊻𓂋𓈉 ~ Seth Dog? 𓋴 𓏏 𓅓 𓐕 𓏏 𓈉  
 [Charon](https://en.wikipedia.org/wiki/Charon) and Vanth (Venus) ψυχοπομπός, psycho'pompeis, literally meaning the "guide of souls": ferry(men) of Hades    
  horses, deer, dogs, whip-poor-wills, ravens, crows, owls, sparrows and cuckoos.  
 
@@ -78,3 +77,8 @@ Liver with regions:
 
 Riders 𐌓𐌀𐌔𐌍𐌀 Rasna Etruskan:
 ![](https://upload.wikimedia.org/wikipedia/commons/3/31/Sarcophage_%C3%A9trusque.jpg)
+
+alternations in the Etruscan language dropping last n such as 
+lev "lion" (from Greek leōn)  
+Apulu (from Greek Apóllōn)  
+θu "The-one" changing to θunśna θ…Eins! "first"  Theon->Theo !!  
