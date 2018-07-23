@@ -61,3 +61,6 @@ mixed inhumation and cremation rites (the proportion depending on the period), c
 
 Liver with regions:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Piacenza_Bronzeleber.jpg/640px-Piacenza_Bronzeleber.jpg)
+
+Riders 𐌓𐌀𐌔𐌍𐌀 Rasna Etruskan:
+![](https://upload.wikimedia.org/wikipedia/commons/3/31/Sarcophage_%C3%A9trusque.jpg)
