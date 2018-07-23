@@ -70,8 +70,7 @@ Xaru ~ Thor guarding HimmelsTor with Hammer, guiding the dead
 𓌨𓊹𓅂𓀀 [Charun](https://en.wikipedia.org/wiki/Charun) 𓊻𓂋𓈉 ~ Seth Dog? 𓋴 𓏏 𓅓 𓐕 𓏏 𓈉  
 [Charon](https://en.wikipedia.org/wiki/Charon) and Vanth (Venus) ψυχοπομπός, psycho'pompeis, literally meaning the "guide of souls": ferry(men) of Hades    
  horses, deer, dogs, whip-poor-wills, ravens, crows, owls, sparrows and cuckoos.  
-In some images he has enormous wings. He is also depicted as a large creature with snake-like hair,[2] a vulture's hooked nose, large tusks like a boar,[3] heavy brow ridges,[4] large lips, fiery eyes,[5] pointed ears[6] a black beard, enormous wings,[7] discolored (pale cream, bluish or greyish)[8] skin, and snakes around his arm.[9]
-
+In some images he has enormous wings. He is also depicted as a large creature with snake-like hair,[2] a vulture's hooked nose, large tusks like a boar,[3] heavy brow ridges,[4] large lips, fiery eyes,[5] pointed ears[6] a black beard, enormous wings,[7] discolored (pale cream, bluish or greyish)[8] skin, and snakes around his arm.[9]  apotropaic~ab-törnend
 
 ### Vanth ( [Fai](http://ukdataexplorer.com/european-translator/?word=fairy) Venus)
 ![](https://upload.wikimedia.org/wikipedia/commons/5/59/Vanth.jpg)
