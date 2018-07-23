@@ -14,8 +14,8 @@ Libri Haruspicini, containing the theory and rules of divination from animal ent
 Libri Fulgurales, describing divination from lightning strikes;   
 Libri Acherontici, dealing with the hereafter;  
 Libri Ostentaria, containing rules for interpreting prodigies.  
-Libri Rituales.  : prophetess Vegoia in the Libri Vegoici  
-Libri Tagetici   The revelations of the prophet Tages  
+Libri Rituales.  : prophetess Vegoia in the Libri Vegoici at Vigian? 
+Libri Tagetici   The revelations of the prophet Tages at Tarquinia
 Libri Fatales, detailing the religiously correct methods of founding cities and shrines, draining fields, formulating laws and ordinances, measuring space and dividing time;  
 
 Divination was undertaken in Roman society by priestly officials called haruspices. Political officials also, such as the augures, 
