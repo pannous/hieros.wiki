@@ -10,7 +10,7 @@ This is corroborated by connections between [[Luwian]] and [[Etruscan]]
 The phonology of Etruscan is known through the alternation of Greek and Etruscan letters in some inscriptions (for example, the Iguvine Tablets), and many individual words are known through loans into or from Greek and Latin, as well as explanations of Etruscan words by ancient authors. A few concepts of word formation have been formulated (see below). Modern knowledge of the language is incomplete. 
 
 ### Etrusca Disciplina
-Libri Haruspicini, containing the theory and rules of divination from animal entrails**
+Libri Haruspicini, containing the theory and rules of divination from animal entrails**  
 Libri Fulgurales, describing divination from lightning strikes;   
 Libri Acherontici, dealing with the hereafter;  
 Libri Ostentaria, containing rules for interpreting prodigies.  
@@ -43,3 +43,10 @@ there appears to be no standard way to depict Tages. Art historians have inserte
 
 The Etruscans, as evidenced by the inscriptions, used several words: capen (Sabine cupencus), maru (Umbrian maron-), eisnev, hatrencu (priestess). They called the art of haruspicy ziχ neθsrac. 
 Carsthien? really? Carthago!
+
+A special magistrate, the cechase, looked after the cecha or rath, sacred things.
+Rights Rat rath res publica!!
+Cecha check Czech Old Persian 𐏋 (XŠ /xšāyaθiya/, “king”),
+
+religious responsibilities, which were expressed in an alumnathe or slecaches, a sacred society.
+Allumni alumnathe illuminate srsly?
