@@ -64,11 +64,13 @@ Aitas wife is **Persipnei**, the Etruscan equivalent to the Greek **Persephone**
 
 On one ash urn appears humanized Aita, bearded and fur-capped, about to lead away into the Underworld the man whose ashes were inside the box, and whose spirit is seen on the outside passing through the portal to the world beyond. He wears the pointed metal cap of a haruspex (Horusphex), a **seer**.[4] 
 
-### Charun Xarun Xaru 𓐍𓂋𓉐  
-Xaru ~ Thor guarding HimmelsTor with Hammer  
+### Charun Xarun Xaru [Cherub](https://en.wikipedia.org/wiki/Cherub) 𓐍𓂋𓉐  
+Xaru ~ Thor guarding HimmelsTor with Hammer, guiding the dead    
+ pointed ears, snakes around his arms, and a blueish coloration symbolizing the decay of death.  
 𓌨𓊹𓅂𓀀 [Charun](https://en.wikipedia.org/wiki/Charun) 𓊻𓂋𓈉 ~ Seth Dog? 𓋴 𓏏 𓅓 𓐕 𓏏 𓈉  
 [Charon](https://en.wikipedia.org/wiki/Charon) and Vanth (Venus) ψυχοπομπός, psycho'pompeis, literally meaning the "guide of souls": ferry(men) of Hades    
  horses, deer, dogs, whip-poor-wills, ravens, crows, owls, sparrows and cuckoos.  
+In some images he has enormous wings. He is also depicted as a large creature with snake-like hair,[2] a vulture's hooked nose, large tusks like a boar,[3] heavy brow ridges,[4] large lips, fiery eyes,[5] pointed ears[6] a black beard, enormous wings,[7] discolored (pale cream, bluish or greyish)[8] skin, and snakes around his arm.[9]
 
 
 ### Vanth ( [Fai](http://ukdataexplorer.com/european-translator/?word=fairy) Venus)
