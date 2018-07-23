@@ -18,3 +18,5 @@ Libri Rituales.  : prophetess Vegoia in the Libri Vegoici
 Libri Tagetici   The revelations of the prophet Tages  
 Libri Fatales, detailing the religiously correct methods of founding cities and shrines, draining fields, formulating laws and ordinances, measuring space and dividing time;  
 
+Divination was undertaken in Roman society by priestly officials called haruspices. Political officials also, such as the augures, 
+
