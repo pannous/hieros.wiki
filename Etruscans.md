@@ -50,3 +50,6 @@ Cecha check Czech Old Persian 𐏋 (XŠ /xšāyaθiya/, “king”),
 
 religious responsibilities, which were expressed in an alumnathe or slecaches, a sacred society.
 Allumni alumnathe illuminate srsly?
+
+Liver with regions:
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Piacenza_Bronzeleber.jpg/640px-Piacenza_Bronzeleber.jpg)
