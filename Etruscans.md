@@ -49,15 +49,17 @@ Carsthien? really? Carthago!
 No public event was conducted without the netsvis, the haruspex, or his female equivalent, the nethsra,
 
 A special magistrate, the cechase, looked after the cecha or rath, sacred things.
-Rights Rat rath res publica!!
+Rights Rat **rath** res publica!!
 Cecha check Czech Old Persian 𐏋 (XŠ /xšāyaθiya/, “king”),
 
-religious responsibilities, which were expressed in an alumnathe or slecaches, a sacred society.
+religious responsibilities, which were expressed in an **alumnathe** or **slecaches**, a sacred society. 
 Allumni alumnathe illuminate srsly?
 
  Egyptian belief that survival and prosperity in the hereafter depend on the treatment of the deceased's remains.
 
 mixed inhumation and cremation rites (the proportion depending on the period), cremated ashes and bones might be put into an urn in the shapes of a house or a representation of the deceased. world beyond the grave, patterned after the Greek Hades[citation needed]. It was ruled by Aita, and the deceased was guided there by Charun, the equivalent of Death, who was blue and wielded a hammer. The Etruscan Hades was populated by Greek mythological figures and a few such as Tuchulcha, of composite appearance. 
+
+Heiden hAita~Hades !!!
 
 Liver with regions:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Piacenza_Bronzeleber.jpg/640px-Piacenza_Bronzeleber.jpg)
