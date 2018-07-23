@@ -65,8 +65,9 @@ Aitas wife is **Persipnei**, the Etruscan equivalent to the Greek **Persephone**
 On one ash urn appears humanized Aita, bearded and fur-capped, about to lead away into the Underworld the man whose ashes were inside the box, and whose spirit is seen on the outside passing through the portal to the world beyond. He wears the pointed metal cap of a haruspex (Horusphex), a **seer**.[4] 
 
 𓐍𓂋𓉐 Charun 𓌨𓊹𓅂𓀀 [Charun](https://en.wikipedia.org/wiki/Charun) 𓊻𓂋𓈉 ~ Seth Dog? 𓋴 𓏏 𓅓 𓐕 𓏏 𓈉
-Charun and Vanth (Venus) ψυχοπομπός, psycho'pompeis, literally meaning the "guide of souls":  
+[Charon](https://en.wikipedia.org/wiki/Charon) and Vanth (Venus) ψυχοπομπός, psycho'pompeis, literally meaning the "guide of souls": ferry(men) of Hades    
  horses, deer, dogs, whip-poor-wills, ravens, crows, owls, sparrows and cuckoos.  
+
 
 ### Vanth ( [Fai](http://ukdataexplorer.com/european-translator/?word=fairy) Venus)
 ![](https://upload.wikimedia.org/wikipedia/commons/5/59/Vanth.jpg)
