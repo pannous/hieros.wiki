@@ -22,7 +22,8 @@ Used as mummy wrapping
 
 Divination was undertaken in Roman society by priestly officials called haruspices. Political officials also, such as the augures, lituus, the crooked staff of the augur
 ![](https://upload.wikimedia.org/wikipedia/commons/1/15/Sestertius_Herennius_Etruscus-s2749.jpg)
-
+Cicero on auspices: we run the risk of committing a crime against the gods if we disregard them, or of becoming involved in old women's superstition if we approve them.
+Who could suppose that **frogs** had this foresight? And yet they do have by nature some faculty of premonition, clear enough of itself, but too dark for human comprehension.  
 
 pavatarchies / avl tarchunus
 pava ~ 'Bube' puer : son
@@ -39,3 +40,6 @@ Winged figures, representing divinity, are also common, especially on funerary u
 there appears to be no standard way to depict Tages. Art historians have inserted Tages freely among them but entirely in a speculative fashion. 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/6/63/RSC_0004a.6.jpg)
+
+The Etruscans, as evidenced by the inscriptions, used several words: capen (Sabine cupencus), maru (Umbrian maron-), eisnev, hatrencu (priestess). They called the art of haruspicy ziχ neθsrac. 
+Carsthien? really? Carthago!
