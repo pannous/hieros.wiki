@@ -84,13 +84,17 @@ The Charon of Vergil in the Aeneid is particularly cruel; "Vergil's Charon is no
 ### Vanth ( [Fai](http://ukdataexplorer.com/european-translator/?word=fairy) Venus)
 ![](https://upload.wikimedia.org/wikipedia/commons/5/59/Vanth.jpg)
 
+#### [These]https://en.wikipedia.org/wiki/Theseus] Tys  
+
 Liver with regions:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Piacenza_Bronzeleber.jpg/640px-Piacenza_Bronzeleber.jpg)
 
 Riders 𐌓𐌀𐌔𐌍𐌀 Rasna Etruskan:
-![](https://upload.wikimedia.org/wikipedia/commons/3/31/Sarcophage_%C3%A9trusque.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/3/31/Sarcophage_%C3%A9trusque.jpg)  
+  
 
 alternations in the Etruscan language dropping last n such as 
-lev "lion" (from Greek leōn)  
+lev "lion" (from Greek leōn)   
 Apulu (from Greek Apóllōn)  
-θu "The-one" changing to θunśna θ…Eins! "first"  Theon->Theo !!  
+θu "The-one" 
+θunśna θ…Eins! "first"  Theon->Theo !!  
