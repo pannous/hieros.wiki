@@ -20,3 +20,9 @@ Libri Fatales, detailing the religiously correct methods of founding cities and 
 
 Divination was undertaken in Roman society by priestly officials called haruspices. Political officials also, such as the augures, 
 
+pavatarchies / avl tarchunus
+pava ~ 'Bube' puer : son
+Tarchis <> Tarsis https://en.wikipedia.org/wiki/Tarshish
+
+
+
