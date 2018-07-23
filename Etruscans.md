@@ -68,6 +68,9 @@ On one ash urn appears humanized Aita, bearded and fur-capped, about to lead awa
 Charun and Vanth (Venus) ψυχοπομπός, psycho'pompeis, literally meaning the "guide of souls":  
  horses, deer, dogs, whip-poor-wills, ravens, crows, owls, sparrows and cuckoos.  
 
+### Vanth ( [Fai](http://ukdataexplorer.com/european-translator/?word=fairy) Venus)
+![](https://upload.wikimedia.org/wikipedia/commons/5/59/Vanth.jpg)
+
 Liver with regions:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Piacenza_Bronzeleber.jpg/640px-Piacenza_Bronzeleber.jpg)
 
