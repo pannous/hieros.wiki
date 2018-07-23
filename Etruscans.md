@@ -14,7 +14,7 @@ Libri Haruspicini, containing the theory and rules of divination from animal ent
 Libri Fulgurales, describing divination from lightning strikes;   
 Libri Acherontici, dealing with the hereafter;  
 Libri Ostentaria, containing rules for interpreting prodigies.  
-Libri Rituales.  : prophetess Vegoia in the Libri Vegoici at Vigian? 
+Libri Rituales.  : prophetess Vegoia in the Libri Vegoici at Vigian?  
 Libri Tagetici   The revelations of the prophet Tages pavatarchies at Tarquinia/Tuscania/Etroys  
 Libri Fatales, detailing the religiously correct methods of founding cities and shrines, draining fields, formulating laws and ordinances, measuring space and dividing time;  
 
@@ -43,6 +43,8 @@ there appears to be no standard way to depict Tages. Art historians have inserte
 
 The Etruscans, as evidenced by the inscriptions, used several words: capen (Sabine cupencus), maru (Umbrian maron-), eisnev, hatrencu (priestess). They called the art of haruspicy ziχ neθsrac. 
 Carsthien? really? Carthago!
+
+No public event was conducted without the netsvis, the haruspex, or his female equivalent, the nethsra,
 
 A special magistrate, the cechase, looked after the cecha or rath, sacred things.
 Rights Rat rath res publica!!
