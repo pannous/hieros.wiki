@@ -59,8 +59,10 @@ Allumni alumnathe illuminate srsly?
 
 mixed inhumation and cremation rites (the proportion depending on the period), cremated ashes and bones might be put into an urn in the shapes of a house or a representation of the deceased. world beyond the grave, patterned after the Greek Hades[citation needed]. It was ruled by Aita, and the deceased was guided there by Charun, the equivalent of Death, who was blue and wielded a hammer. The Etruscan Hades was populated by Greek mythological figures and a few such as Tuchulcha, of composite appearance. 
 
-Heiden h**Aita** ~ **Hades** !!!  
+Heiden ~ **Hades** h**Aita**r Osir !!!   
 Aitas wife is **Persipnei**, the Etruscan equivalent to the Greek **Persephone**, Hades wife  
+
+On one ash urn appears humanized Aita, bearded and fur-capped, about to lead away into the Underworld the man whose ashes were inside the box, and whose spirit is seen on the outside passing through the portal to the world beyond. He wears the pointed metal cap of a haruspex, a seer.[4] 
 
 Liver with regions:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Piacenza_Bronzeleber.jpg/640px-Piacenza_Bronzeleber.jpg)
