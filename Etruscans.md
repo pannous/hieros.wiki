@@ -82,9 +82,26 @@ comparable to the Greeks' Thanatos, the Erinyes, and the Keres, Caronte in Itali
 The Charon of Vergil in the Aeneid is particularly cruel; "Vergil's Charon is not only the Greek ferryman of Aristophanes [in The Frogs], but a torturing death-devil, no ferryman at all."
 
 ### Vanth ( [Fai](http://ukdataexplorer.com/european-translator/?word=fairy) Venus)
+possession of a torch, key, or scroll, and she is shown often to be bare-chested with cross-straps across her breast, adorned with fur boots, a rolled short chiton, and sometimes with unattached sleeves. In fact her dress has been attributed by Scheffer as specifically the dress of a huntress.
+interpreted as a goddess of fate (thus scroll)
+common types associate her presence with occasions of slaughter and murder, including scenes from the Trojan cycle. Occasionally she is shown rising up out of the ground in such contexts, as seen on an ash urn.
+Other scenes in which Vanth is present involve the meeting and escort of the dead, in the role of psychopompos, who are either walking or being transported on horseback, wagon, or chariot.
+
 ![](https://upload.wikimedia.org/wikipedia/commons/5/59/Vanth.jpg)
 
+ chthonic Greek Mythology Of or relating to the underworld.
+Etruscan Chthonic (or underworld) figures include Charun, Vanth, Calu, Phersipnai, Turms, Aita, and Culsu
+
+
+
+#### FOUR Charun (Horsemen) 
+Charun Chunchules, the heavily blistered  
+Charun Huths (Hatti)   
+Charun Lufe (Luwi)  
+Charun xxx
+
 #### [These]https://en.wikipedia.org/wiki/Theseus] Tys  
+These and his friend Peirithous are playing a board game, attended by Tuchulcha, Charuns Gorgon.
 
 Liver with regions:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Piacenza_Bronzeleber.jpg/640px-Piacenza_Bronzeleber.jpg)
