@@ -10,7 +10,7 @@ This is corroborated by connections between [[Luwian]] and [[Etruscan]]
 The phonology of Etruscan is known through the alternation of Greek and Etruscan letters in some inscriptions (for example, the Iguvine Tablets), and many individual words are known through loans into or from Greek and Latin, as well as explanations of Etruscan words by ancient authors. A few concepts of word formation have been formulated (see below). Modern knowledge of the language is incomplete. 
 
 ### Etrusca Disciplina
-Libri Haruspicini, containing the theory and rules of divination from animal entrails;  
+Libri Haruspicini, containing the theory and rules of divination from animal entrails**
 Libri Fulgurales, describing divination from lightning strikes;   
 Libri Acherontici, dealing with the hereafter;  
 Libri Ostentaria, containing rules for interpreting prodigies.  
@@ -18,11 +18,24 @@ Libri Rituales.  : prophetess Vegoia in the Libri Vegoici at Vigian?
 Libri Tagetici   The revelations of the prophet Tages pavatarchies at Tarquinia/Tuscania/Etroys  
 Libri Fatales, detailing the religiously correct methods of founding cities and shrines, draining fields, formulating laws and ordinances, measuring space and dividing time;  
 
-Divination was undertaken in Roman society by priestly officials called haruspices. Political officials also, such as the augures, 
+Used as mummy wrapping
+
+Divination was undertaken in Roman society by priestly officials called haruspices. Political officials also, such as the augures, lituus, the crooked staff of the augur
+![](https://upload.wikimedia.org/wikipedia/commons/1/15/Sestertius_Herennius_Etruscus-s2749.jpg)
+
 
 pavatarchies / avl tarchunus
 pava ~ 'Bube' puer : son
-Tarchis <> Tarsis https://en.wikipedia.org/wiki/Tarshish
 
+GOD / prophet / founder :  
+Tarchis <> Tarsis https://en.wikipedia.org/wiki/Tarshish  
+Tyrrhenus arator ("a Tyrrhenian ploughman")  
+visage of a child, but the prudence of a sage
+foundation of the science of the soothsayers (haruspicinae disciplina)  
 
+Tages' recorded response is "in ancient letters", presumably in the Etruscan language. Lydus says it is not very understandable, and that he relies on translations. 
 
+Winged figures, representing divinity, are also common, especially on funerary urns from Tarquinia (CorNeto)
+there appears to be no standard way to depict Tages. Art historians have inserted Tages freely among them but entirely in a speculative fashion. 
+
+![](https://upload.wikimedia.org/wikipedia/commons/6/63/RSC_0004a.6.jpg)
