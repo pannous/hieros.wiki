@@ -117,3 +117,49 @@ lev "lion" (from Greek leōn)
 Apulu (from Greek Apóllōn)  
 θu "The-one" 
 θunśna θ…Eins! "first"  Theon->Theo !!  
+
+```
+ Achilles Achle, Achile. Legendary hero of the Trojan War.
+ Agamemnon Achmemrun. Legendary king of Mycenaean Greece.
+ Ajax, son of Telamon and Ajax, son of Oileus Aivas Tlamunus, Aivas Vilates; also Eivas or Evas.
+ Amycus Amuce, Amuche, Amuke. The Greek legendary figure of the Argonauts myth.
+ Atlas Aril.
+ Actaeon Ataiun.
+ Admetus Atmite.
+ Adonis Atunis.
+ Kallinikos Calanice. Greek name of Hercle.
+ Capaneus Capne, Kapne.
+ Castor Castur.
+ Jason Easun, Heasun, Heiasun. Asklepios Esplace. Legendary healer,
+ Aitolos Etule. Confused with his brother, Epeios, who built the Trojan horse.
+ Eteocles Evtucle, [Ev]thucle.
+ Amphiaraus Hamphiare, Amphare. Legendary seer.
+ Hēraklēs (Greek) and Hercules (Latin) Hercle, Hercele, Herecele, Herkle, Hrcle.
+ Lynceus Lunc, Lnche.
+ Meleager Meleacr.
+ Menelaus Menle. The hero of Trojan War fame.
+ Nestor Nestur.
+ Palamedes Palmithe, Talmithe.
+ Patroclus Patrucle.
+ Peleus Pele.
+ Perseus Perse, Pherse.
+ Phaon Phaun, Faun, Phamu.
+ Phoinix Phuinis. The friend of Peleus.
+ Prometheus Prumathe.
+ Pollux Pultuce, Pulutuce, Pulutuke, Pultuke. One of the mythological twins.
+ Sisyphus Sispe, Sisphe. The legendary king.
+ Daedalus Taitle.
+ Teucer Techrs. The Trojan War hero.
+ Telamon Telmun, Tlamun, Talmun, Tlamu. A legendary Argonaut.
+ Tiresias Teriasals, Teriasa. Legendary blind prophet.
+ Theseus These. Dioscuri Tinas cliniar, "sons of Tina", designating the twins.
+ Tyndareus Tuntle.
+ Tydeus Tute.
+ Orpheus Urphe.
+ Orestes Urusthe. The homeric legendary character.
+ Odysseus Uthste Elpenor Velparun.
+ Icarus Vikare. Son of Taitle.
+ Iolaos Vile, Vilae. Nephew of Hercle.
+ ```
+https://en.wikipedia.org/wiki/List_of_Etruscan_names_for_Greek_heroes See also
+https://en.wikipedia.org/wiki/List_of_Etruscan_mythological_figures
