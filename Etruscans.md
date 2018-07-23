@@ -1,4 +1,4 @@
-after 1200BC
+𐌓𐌀𐌔𐌍𐌀 Rasna persona after 1200BC
 https://en.wikipedia.org/wiki/Etruscan_civilization
 
 Aeneas Sage tale: Virgil's Aeneid
@@ -15,7 +15,7 @@ Libri Fulgurales, describing divination from lightning strikes;
 Libri Acherontici, dealing with the hereafter;  
 Libri Ostentaria, containing rules for interpreting prodigies.  
 Libri Rituales.  : prophetess Vegoia in the Libri Vegoici at Vigian? 
-Libri Tagetici   The revelations of the prophet Tages at Tarquinia
+Libri Tagetici   The revelations of the prophet Tages at Tarquinia /  Tuscania Etroys
 Libri Fatales, detailing the religiously correct methods of founding cities and shrines, draining fields, formulating laws and ordinances, measuring space and dividing time;  
 
 Divination was undertaken in Roman society by priestly officials called haruspices. Political officials also, such as the augures, 
