@@ -9,6 +9,8 @@ This is corroborated by connections between [[Luwian]] and [[Etruscan]]
 
 The phonology of Etruscan is known through the alternation of Greek and Etruscan letters in some inscriptions (for example, the Iguvine Tablets), and many individual words are known through loans into or from Greek and Latin, as well as explanations of Etruscan words by ancient authors. A few concepts of word formation have been formulated (see below). Modern knowledge of the language is incomplete. 
 
+[Etruscan mythology](https://en.wikipedia.org/wiki/Etruscan_mythology)
+
 ### Etrusca Disciplina
 Libri Haruspicini, containing the theory and rules of divination from animal entrails**  
 Libri Fulgurales, describing divination from lightning strikes;   
