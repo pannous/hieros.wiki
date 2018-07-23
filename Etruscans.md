@@ -28,9 +28,11 @@ Who could suppose that **frogs** had this foresight? And yet they do have by nat
 pavatarchies / avl tarchunus
 pava ~ 'Bube' puer : son
 
-GOD / prophet / founder :  
+
+### Tarchis
+GOD / prophet / founder 
 Tarchis <> Tarsis https://en.wikipedia.org/wiki/Tarshish  
-Tyrrhenus arator ("a Tyrrhenian ploughman")  
+Tyrrhenus arator ("a Tyrrhenian ploughman") Terra Earthgod 
 visage of a child, but the prudence of a sage
 foundation of the science of the soothsayers (haruspicinae disciplina)  
 
@@ -52,6 +54,10 @@ Cecha check Czech Old Persian 𐏋 (XŠ /xšāyaθiya/, “king”),
 
 religious responsibilities, which were expressed in an alumnathe or slecaches, a sacred society.
 Allumni alumnathe illuminate srsly?
+
+ Egyptian belief that survival and prosperity in the hereafter depend on the treatment of the deceased's remains.
+
+mixed inhumation and cremation rites (the proportion depending on the period), cremated ashes and bones might be put into an urn in the shapes of a house or a representation of the deceased. 
 
 Liver with regions:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Piacenza_Bronzeleber.jpg/640px-Piacenza_Bronzeleber.jpg)
