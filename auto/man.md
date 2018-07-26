@@ -1,8 +1,7 @@
 [𓋊](𓋊)  
 
-
-
 [[𓏠]] 門 mén [[Menge]] manche many Maß Maat math Mathematik salaMander𓆈  
+```
 蒙古 měnggǔ ManGauls монгол#Mongolian монг (mong, “brave”). ↔ 
 忙 [忙] máng	 	 	eilig, betriebsam (fast&busy)
 慢 [慢] màn	 	 	langsam  Adj.
@@ -128,3 +127,4 @@ menopause / manic:
 闻 [聞] Wén 满 [滿] Mǎn 曼 [曼] Mànn
 慢​火 [慢​火] màn huǒ [KULIN.]		 	kleine Flamme (minor)
 🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀
+```
