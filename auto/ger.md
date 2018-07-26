@@ -1,8 +1,8 @@
 [𓌾](𓌾)  
 
+𐃆 𓄢 𓊤 𓊧  个儿 [gèr](https://en.wiktionary.org/wiki/geirr) 个Man 𓂙	
 ```
 GERman  *) 𓋾  Shaman->Sherman (Hexsher)
-	*) 个儿 [gèr](https://en.wiktionary.org/wiki/geirr) 𐃆 𓄢 𓊤 𓊧 Man 𓂙	
 	*) Shaman ↔ Samen <- 	𓋴	S ß Γ  Sham = SUN
 	*) Shaman ↔ Sche-men 𓆓 (Schlangen-Kulter)
 	*) 'UR-man -> 'hurman -> herman -> german <- herb-man
