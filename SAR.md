@@ -1,5 +1,5 @@
 Schar sehr 	 多少 duōshao <> 大dà [[DAR]]
-煞 shā 刹 shā SEHR / EVIL
+煞 shā 刹 shā SEHR / EVIL [[𓅫]]  !
 砂 shā Sand! 沙 Shā #
 数目 shùmù ∑ !!!
 上 shàng
