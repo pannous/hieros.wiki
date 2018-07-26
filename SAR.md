@@ -1,0 +1,21 @@
+Schar sehr 	
+煞 shā 刹 shā SEHR / EVIL
+砂 shā Sand! 沙 Shā #
+数目 shùmù ∑ !!!
+上 shàng
+众 zhòng  群 qún
+组 zǔ
+团 tuán  tose todos 
+团体 tuántǐ touti
+赏 shǎng Schenk!!
+
+好 hǎo 
+砂 shā Sand! 
+沙 Shā #
+vs
+少 shǎo 
+多少 [多少] duōshǎo
+纱 shā.rn Garn  
+
+派 pài 批 pī pile poly viele  批 pī  拨 bō 
+班 bān Bund Bündel PAN!
