@@ -1,4 +1,4 @@
-Schar sehr 	
+Schar sehr 	 多少 duōshao <> 大dà [[DAR]]
 煞 shā 刹 shā SEHR / EVIL
 砂 shā Sand! 沙 Shā #
 数目 shùmù ∑ !!!
