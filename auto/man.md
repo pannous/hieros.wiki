@@ -1,10 +1,24 @@
 [𓋊](𓋊)  
 
-[[𓏠]] 門 mén [[Menge]] manche many Maß Maat math Mathematik salaMander𓆈  
-𐂀 MAN 𒈤 MAḪ great man ([[maha)]]
-𐂁𐂀 👫 WoMan 𒊩 MUNUS		
-𐇝 MANACLES ?
-𓀀 man [[Pronouns]] mine
+[[𓏠]] 門 mén [[Menge]] manche many Maß Maat math Mathematik salaMander𓆈    
+𐂀 MAN 𒈤 MAḪ great man ([[maha)]]  
+𐂁𐂀 👫 WoMan 𒊩 MUNUS		  
+𐇝 MANACLES ?  
+𓀀 man [[Pronouns]] mine  
+
+
+
+1) Game (play)  
+2) Game (herds)  𓏠 𓈖 [𓃒](𓃒) 𓏥  moȣ'niú  
+3) камꙑ kámen 𓏠 stone! 𓈙[[𓊌]]! <> Kamin, Zinnen, ...?
+3) Gemenge many ☾☾☾☽☽☽ [numbers](Numbers)/multitude 民 mín 蛮 mán 满 mǎn
+4) 门 門 mén -men -en plural 民 rénmín⋍[humen](Human)  
+4) 𓏠𓈖 manner -ment mind [𓄣](𓄣)  
+4) [𓏠](𓏠) Menge manche number many mega much macha 𓉻𓂝[𓄿](𓄿)𓏜 ⇔ [𓆈](𓆈)  <> 𓏠 gainem = Sand
+4) maen moen mamor mauern [[𓊌]]! menfair Memphis = white/fair walls [𓌶](𓌶)[𓌻](𓌻)  
+4) 𓏠 <> 𓉧 mason maison mae+hom 𓉔 ho+me home 𓉧 𓏠
+5) 皿 [皿] mǐn  Geschirr 宀 mian = mi 冖 + an 丶 🌙   满 mǎn : viel:voll:füll	
+
 ```
 A1 𓀀 seated man
 A2 𓀁 seated man with hand to mouth
