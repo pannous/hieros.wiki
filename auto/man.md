@@ -1,6 +1,68 @@
 [𓋊](𓋊)  
 
 [[𓏠]] 門 mén [[Menge]] manche many Maß Maat math Mathematik salaMander𓆈  
+𐂀 MAN 𒈤 MAḪ great man ([[maha)]]
+𐂁𐂀 👫 WoMan 𒊩 MUNUS		
+𐇝 MANACLES ?
+𓀀 man [[Pronouns]] mine
+```
+A1 𓀀 seated man
+A2 𓀁 seated man with hand to mouth
+A3 𓀂 man sitting on heel
+A4 𓀃 seated man with hands raised
+A5 𓀄 crouching man hiding behind wall
+A6 𓀆 seated man under vase from which water flows
+A7 𓀉 fatigued man
+A8 𓀊 man performing hnw-rite
+A9 𓀋 seated man with  W10 on head
+A10 𓀌 seated man holding oar
+A11 𓀍 seated man holding  S42 and  S39
+A13 𓀏 man with arms tied behind his back
+A14 𓀐 falling man with blood streaming from his head
+A15 𓀒 man falling
+A16 𓀓 man bowing down
+A19 𓀗 bent man leaning on staff
+A20 𓀘 man leaning on forked staff
+A21 𓀙 man holding staff with handkerchief
+A22 𓀚 statue of man with staff and  S42
+A24 𓀜 man striking with both hands
+A25 𓀝 man striking, with left arm hanging behind back
+A26 𓀞 man with one arm pointing forward
+A27 𓀟 hastening man
+A28 𓀠 man with hands raised on either side
+A29 𓀡 man upside down
+A30 𓀢 man with hands raised in front
+A31 𓀣 man with hands raised behind him
+A32 𓀤 man dancing with arms to the back
+A33 𓀦 man with stick and bundle on shoulder
+A34 𓀧 man pounding in a mortar
+A35 𓀨 man building wall
+A36 𓀩 man kneading into vessel
+A37 𓀪 man in vessel
+A38 𓀫 man holding necks of two emblematic animals with panther heads
+A39 𓀬 man on two giraffes
+A47 𓀸 shepherd seated and wrapped in mantle, holding stick
+A48 𓀹 beardless man seated and holding knife
+A56 𓁁 seated man holding stick
+A57 𓁂 man holding  R4
+A58 𓁃 man applying hoe to ground
+A59 𓁄 man threatening with stick
+A60 𓁅 man sowing seeds
+A61 𓁆 man looking over his shoulder
+A64 𓁉 man sitting on heels holding forward  W10
+A65 𓁊 man wearing tunic with fringes and holding mace
+A66 𓁋 man holding  Y8
+A68 𓁍 man holding up knife
+A69 𓁎 seated man with raised right arm and left arm hanging down GITB:801-748-550
+B1 𓁐 seated woman
+B2 𓁑 pregnant woman
+B3 𓁒 woman giving birth
+B5 𓁕 woman suckling child
+B6 𓁖 woman on chair with child on lap
+B8 𓁘 woman holding  M9
+B9 𓁙 woman holding  Y8 GITB:801-690-370, R. Hannig (1995):96
+```
+
 ```
 蒙古 měnggǔ ManGauls монгол#Mongolian монг (mong, “brave”). ↔ 
 忙 [忙] máng	 	 	eilig, betriebsam (fast&busy)
