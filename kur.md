@@ -26,6 +26,7 @@ PIE qvr(t)² 𓊖
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 
+古 Gǔ geo ♁ gero ghier 𓄤 gvair  
 𒆳 KUR land  
 𒆠 KI kurth 𒆠𒁴 (k)earth ⇔ kerker 𓊻 netherworld qvter:terra [[𓇾]]
 𒆠 kUR/KIr  𒌵𒆠 Urkidu akkadû uruki iraq  
