@@ -1,5 +1,7 @@
-Nippur (*DioNysPort)
-𓋞 Nubpura 𓋟 Nobel
+Nippur (*DioNysPort)  
+𓋞 Nubpura 𓋟 Nobel  
+Nebu.KadneZar   
+1. Kad 2. Nys 3. Zar
 
 
 𒂗𒆤𒆠 EN.LÍL.KIr, "Enlil City"  <> Bursippa, Sippur
