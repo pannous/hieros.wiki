@@ -1,7 +1,7 @@
 [𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury 
 [𓊹](𓊹)𓌨𓂋𓈉 Negro  netherworld khell<>kill?
 𓌨 𒆠 country, lower 𓌨, down below
-Neger <> [[Sumer]] Black-Headed people
+[[Nagar]] Neger <> 𒂗 𒄀 N-GIr = [[Sumer]] Black-Headed people
 
 NAG   𒅘
 NAGA  𒉀
