@@ -1,4 +1,6 @@
-𒂗𒆤𒆠 EN.LÍL.KIr, "Enlil City"  <> Bursippa?
+Nippur (*DioNysPort)
+
+𒂗𒆤𒆠 EN.LÍL.KIr, "Enlil City"  <> Bursippa, Sippur
 
 𒂗 EN
 EN [1480x] = lord / master / rulers of (abbrev. for) Sumer | [7739x] = priest 
