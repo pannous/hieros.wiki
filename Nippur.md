@@ -1,4 +1,6 @@
 Nippur (*DioNysPort)
+𓋞 Nubpura 𓋟 Nobel
+
 
 𒂗𒆤𒆠 EN.LÍL.KIr, "Enlil City"  <> Bursippa, Sippur
 
@@ -17,3 +19,11 @@ country, lower 𓌨, down below 𓌨| determinative &ki; after place names |
 KI (gi5) [32379xxx!] = cosmic (under)world (cf ABZU) earth, land, place, ground, toward
 𓇾 𓇾 𓂋 𓐍 𓏏 𓊖 𓏏
 𓈉 𓏏 𓏤
+
+
+
+𓌁 𓅓 𓏲 𓋞||fine gold, electrum|
+𓌁 𓋞 𓇱||fine gold, electrum|??
+𓌃 𓅱 𓏪 𓋞 𓅱||goldsmiths|
+𓎝 𓅱 𓋞||fillet (of gold)|
+vs Amboss Ombos Amber
