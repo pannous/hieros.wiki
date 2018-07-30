@@ -1,3 +1,6 @@
+𒆠 KIr  𒂗 EN 𒄀 REed
+Land of Enlil/Inri [[𓊹]] God! 𓇔
+
 Sumeria  
 Sa'Mariah?  
 𒆠 SAr KIr (city)  
