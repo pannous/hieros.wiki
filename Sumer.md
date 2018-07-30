@@ -1,5 +1,5 @@
-𒆠 KIr  𒂗 EN 𒄀 REed
-Land of Enlil/Inri [[𓊹]] God! 𓇔
+𒆠 KIr  𒂗 EN 𒄀 REed  
+Land of Enlil/Inri [[𓊹]] God! 𓇔 Adam Ries?
 
 Sumeria  
 Sa'Mariah?  
