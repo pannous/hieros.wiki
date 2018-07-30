@@ -1,7 +1,7 @@
 𒆠 KIr  𒂗 EN 𒄀 REed  
-Land of Enlil/Inri [[𓊹]] God! 𓇔 Adam Ries?
+Land of Reed Enlil/Inri [[𓊹]] God! 𓇔 Adam Ries?
 
-## Sumeria  
+Sumeria  
 Semiramis 𓁹𓂍𓇳𓄟    
 Sa'Mariah?  
 𒆠 SAr KIr (city)  
