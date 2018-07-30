@@ -3,6 +3,7 @@
 Land of Grass/Reed Enlil/Inri [[𓊹]] God! 𓇔 Adam Ries?
 
 Sumeria  
+[Samarra](https://en.wikipedia.org/wiki/Samarra) city  
 Semiramis 𓁹𓂍𓇳𓄟    
 Sa'Mariah?  
 𒆠 SAr KIr (city)  
