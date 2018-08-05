@@ -14,6 +14,8 @@ https://en.wiktionary.org/wiki/look not connecting with Celtic *lukato- 	lagad 	
 
 Park PIE vocab https://en.wiktionary.org/wiki/parc "French"
 
+βυσσός ≠ βᾰθῠ́ς ≠ βυθός   "deep unrelated to deep"  W.T. actual F. !!!!
+
 Very often wiktionary fails making obvious connections (and deletes corrections):
 https://en.wiktionary.org/wiki/wissen -> videon (vision / idea(n) = see / know )
 
