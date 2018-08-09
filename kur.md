@@ -131,6 +131,9 @@ ZA 𒍝 𓏏𓎡𓍿 thy zain : your ⇔ teu/ton?
 𒍝 KurTa? 𓎡𓍿𓏏 : ZA 𒍝 thy zain : your  
 𐏌 *court country 𐏍 𓊖𓈇  "DAHYAAUSH"
 
+Kur Kopper Kuppel! P=R/P
+кѫпъ (kǫpŭ, “hill, cair, island”)
+
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
 [swastika](swastika) on Samarra bowl (ca. 4000 BC) Mesopotamia  
 And the 4 quarters of the world  
