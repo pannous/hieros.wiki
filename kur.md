@@ -31,7 +31,10 @@ PIE qvr(t)² 𓊖
 囚 qiú® KUR Kerker JURA  
 求 qiú® court query!  
 丘 qiū® KUR grave Kurgan cairn Kugel 球 qiú 孔​丘 Kǒng Qiū Konquerer Konfuzi!? 秋 qiū kHerbst COURT  
-窟 kū®  cave < cavern ~ coole Kuhle / Höhle  库 kù®  secure-room  
+谷 [穀] gǔ® corn grain  
+窟 kū®  cave < cavern ~ coole  	酷 kù Kuhle / Höhle  库 kù®  secure-room  
+苦 [苦] kǔ kummer(lich) 枯 kū karg
+
 
 𒆳 KUR land  
 𒆠 KI kurth 𒆠𒁴 (k)earth ⇔ kerker 𓊻 netherworld qvter:terra [[𓇾]]
