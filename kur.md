@@ -1,6 +1,6 @@
 KUR international mega root of urbanization  
 
-𓊖 PIE qvr(t)²  
+𓊖 √qvr(t)²  
 
 [𓀠](𓀠) qR(t) 𓈎𓄿𓏏𓀠 great⋍height    square?   
 [𓈉](𓈉) kur ⋍ гора (gora) mountain  
