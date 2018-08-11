@@ -20,7 +20,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 [[𓇾]] 𒆳 KUR cer ter terrain territory [[3]] 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
 𓐍𓏏[[𓇏]]𓈅 ⲕⲟⲓ 𐀏𐁀 χώρα χωρίον ἀγρός Acker acre agro akura  
 [[𓆷]]𓈇𓏤 𐀀𐀒𐀫𐀸 a-ko-ro-we γεώργιον georgion ⲓⲟϩⲓⲭ  
-[𓐍](𓐍)𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb karner charnel  
+[𓐍](𓐍)𓂋𓉐 ⛼ kurgan/grave/churche  𒆠𒈤 : tomb karner charnel  
 [𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury 
 [𓊹](𓊹)𓌨𓂋𓈉 negro  netherworld khell<>kill?
 𓌨 𒆠 country, lower 𓌨, down below
@@ -140,9 +140,8 @@ Many a Kur : Carpathian Mountains Karpaten [Kur](kur)
 ĝa 𒂷 ⇔ lu[gal](gal)  
 ZA 𒍝 𓏏𓎡𓍿 thy zain : your ⇔ teu/ton?  
 𒍝 KurTa? 𓎡𓍿𓏏 : ZA 𒍝 thy zain : your  
-𐏌 *court country 𐏍 𓊖𓈇  "DAHYAAUSH"
+𐏌 *court country 𐏍 "DAHYAAUSH" @Persian 𓊖𓈇  
 [[𓊖]] κτῆμα 𐀀𐀒𐀨 agora=market <> tauscher togir 서독 deutger 게르만  
-⛼ grave 𓂋 à cairn  
 𓐎 cure?
 
 Kur Kopper Kuppel! P=R/P
