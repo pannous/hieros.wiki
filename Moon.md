@@ -1,7 +1,7 @@
-𓇹 多 MunDuo 🌗 aMount [[𓏠]]   
+𓇹 多 DiarMunDuo 🌗 aMount [[𓏠]]   
 𓇺 Moon Mond Monthu 𓁳 Toute Mundo 🌕	
-𓇺  i'ḥ Iah ⇔ YHWH iAh.moses Ammon  
-𓇺 Iah 月 yuèri 曰yuē 日rì  于 Yú    
+𓇺  i'ḥ Iah JAHR ⇔ YHWH iAh.moses Ammon  
+𓇺 Iah 月 yuèri YEAR 曰yuē 日rì  于 Yú    
 🌙 TAL 달 tal タta 多 duor dyear 
 ☽ tal tell 𓇹 𓇺 [[dual]] 𓈋 🌙 TAL Teller  
 [[𓐍]] चन्द्रमाि [[𓊹]]xandre-mai  (mah=moon@Persia)  
