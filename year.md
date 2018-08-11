@@ -1,6 +1,6 @@
 [[𓇹]] 多 DiarMunDuo 🌗 aMount 𓏠  
 𓇺 JAHR i'ḥ Iah ⇔ YHWH iAh.moses Ammon  
-𓇺 JAHRum 여름 = Summer! 🌣 𓇳 𓈌 𓈍  	
+𓇺 JAHRum 여름 = Summer 🌣 𓇳 𓈌 𓈍   
 𓇺 YEAR Iah 月 yuèri 曰yuē 日rì 于 Yú   
 𓇺 Journ Jhoura [[Sara]] hour
 
