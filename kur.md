@@ -28,6 +28,7 @@ PIE qvr(t)² 𓊖
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 
 고리 GORI ring  
+구르다 GURADA roll  
 古 Gǔ geo ♁ gero ghier 𓄤 gvair  
 囚 qiú® KUR Kerker JURA  
 求 qiú® court query!  
