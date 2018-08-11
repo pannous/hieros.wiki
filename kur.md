@@ -20,14 +20,15 @@ PIE qvr(t)² 𓊖
 
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
-[𓊖](𓊖) KurRad 𐀏𐃏𐀤 𓊕  Kreis / Quadrad 𒆠  
+[𓊖](𓊖) KurRad 𐀏𐃏𐀤 𓊕 〇 Kreis / Quadrad 𒆠  
 [𓊖](𓊖) court / grat / … ⋍ city-quarters (Belgrad...)  
 [𓊖](𓊖) kyros ⇔ cross  
 [𓐍](𓐍) Gyro circle grau  
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 
-고리 GORI ring  
+
+고리 GORI〇 ring [[𓋪]]  〇 líng <> ring
 구르다 GURADA roll  
 古 Gǔ geo ♁ gero ghier 𓄤 gvair  
 囚 qiú® KUR Kerker JURA  
@@ -132,6 +133,8 @@ Many a Kur : Carpathian Mountains Karpaten [Kur](kur)
 ZA 𒍝 𓏏𓎡𓍿 thy zain : your ⇔ teu/ton?  
 𒍝 KurTa? 𓎡𓍿𓏏 : ZA 𒍝 thy zain : your  
 𐏌 *court country 𐏍 𓊖𓈇  "DAHYAAUSH"
+
+𓐎 cure?
 
 Kur Kopper Kuppel! P=R/P
 кѫпъ (kǫpŭ, “hill, cair, island”)
