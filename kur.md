@@ -2,8 +2,8 @@ KUR international mega root of urbanization
 
 PIE qvr(t)² 𓊖  
 
-[𓀠](𓀠) qR(t) 𓈎𓄿𓏏𓀠 great⋍height    square?  
-[𓈉](𓈉) kur ⋍ гора (gora) mountain 
+[𓀠](𓀠) qR(t) 𓈎𓄿𓏏𓀠 great⋍height    square?   
+[𓈉](𓈉) kur ⋍ гора (gora) mountain  
 [𓈊](𓈊) kur ⋍ (high)land 𓈉≠𓈊 山  
 [𓊎](𓊎) cairn of grain 𓇤 
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
