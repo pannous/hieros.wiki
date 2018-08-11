@@ -2,18 +2,19 @@ KUR international mega root of urbanization
 
 PIE qvr(t)² 𓊖  
 
-[𓀠](𓀠) qR(t) ⋍ great/high  
-[𓈉](𓈉) kur ⋍ (high)land
-[𓈉](𓈉) kur ⋍ гора (gora) mountain
+[𓀠](𓀠) qR(t) 𓈎𓄿𓏏𓀠 great⋍height    square?  
+[𓈉](𓈉) kur ⋍ гора (gora) mountain 
+[𓈊](𓈊) kur ⋍ (high)land 𓈉≠𓈊 山  
 [𓊎](𓊎) cairn of grain 𓇤 
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [𓊖](𓊖) court ⋍ city (tall tell)  κτῆμα 𐀀𐀒𐀨 agora=market 
 [𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte  
 [[𓊹]]𓉗𓏏𓉐 church ⲉⲕⲕⲗⲏⲥⲓⲁ -> iglesia axe? 𓊹𓉗  𓐛𓉐𓏤𓊖  𓍏𓇯𓉐  
-[𓌨](𓌨)𓌨 Kerker = gaol Karzer  vs  
+[𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ~ gaol   vs  
 [𓌨](𓌨) Kur ⋍ care  
-[𓂓](𓂓) Kar = work ⇔ kardan कर्मन् kárman …  
-[𓊔](𓊔) carne ⋍ provisions 𓂋 corn kern grain 𓇤 𓇠 𓈒𓈒𓈒 𓈒 𓊘 𓌽 
+[𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman …  
+[𓊔](𓊔) carne ⋍ provisions 𓂋 corn kern grain 𓇤 𓇠 𓈒𓈒𓈒 𓈒 𓌽 gerste  
+[[𓇤]] cairn [𓊎](𓊎) of grain 𓊘 grainery  
 [[𓇾]] ⲕⲟⲓ χώρα χωρίον ἀγρός Acker acre agro akura 𐀀𐀒𐀫𐀸 a-ko-ro-we γεώργιον georgion ⲓⲟϩⲓⲭ 𐀏𐁀
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
 [𓐍](𓐍)𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb karner charnel  
