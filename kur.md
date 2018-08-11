@@ -13,8 +13,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ~ gaol   vs  
 [𓌨](𓌨) Kur ⋍ care  
 [𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman …  
-[𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte @ KUR 𓈉   
-[[𓊹]] church ⲉⲕⲕⲗⲏⲥⲓⲁ -> iglesia arche axe [[𓊹]]𓉗𓏏𓉐 vs [[𓊹]] hagia / monk@monastry 𓐛𓉐𓏤𓊖  𓍏𓇯𓉐   
+[𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte @ KUR 𓈉 church ⲉⲕⲕⲗⲏⲥⲓⲁ [[𓊹]] ?
 [𓊔](𓊔) carne ⋍ provisions 𓂋 corn kern grain 𓇤 𓇠 𓈒𓈒𓈒 𓈒 𓌽 gerste  
 [[𓇤]] cairn [𓊎](𓊎) of grain 𓊘 grainery  
 [[𓇾]] 𒆳 KUR cer ter terrain territory [[3]] 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
