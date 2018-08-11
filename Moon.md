@@ -1,7 +1,8 @@
-𓇹 多 MunDuo 🌗 aMount  
-𓇺 Moon Mond Toute Mundo 🌕	
+𓇹 多 MunDuo 🌗 aMount [[𓏠]]   
+𓇺 Moon Mond Monthu 𓁳 Toute Mundo 🌕	
 𓇺  i'ḥ Iah ⇔ YHWH iAh.moses Ammon  
-🌙 TAL 달 tal タta 多 duor dyear 月 yuèri 曰yuē 日rì  于 Yú    
+𓇺 Iah 月 yuèri 曰yuē 日rì  于 Yú    
+🌙 TAL 달 tal タta 多 duor dyear 
 ☽ tal tell 𓇹 𓇺 [[dual]] 𓈋 🌙 TAL Teller  
 [[𓐍]] चन्द्रमाि [[𓊹]]xandre-mai  (mah=moon@Persia)  
 
@@ -16,7 +17,9 @@
 ⛰  
 
 neu     𓇸	9 neun	ichneumon  
-曰yuē speaka 月moond yond  
+曰yuē speaka 𓁹𓊨 Maystar 𓂀 
+月moond yond  
+月
 ⇔ [𓏠](𓏠) Mon?  
 𓅱𓐍 mooNa / luNa  
 𓅓𓐍 Mu*  
