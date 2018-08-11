@@ -8,17 +8,17 @@ KUR international mega root of urbanization (and Egyptian variants)
  сан …)   
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
-[𓊖](𓊖) Gorod court ⋍ city quarters 𓊖 (tall tell Teil 𓇷𓇸) 
+[𓊖](𓊖) Gorod court ⋍ city quarters 𓊖 (tall tell Teil 𓇷𓇸)  
 [𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle [[𓐍]] gray grau  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ~ gaol   vs  
 [𓌨](𓌨) Kur ⋍ care  
 [𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman …  
 [𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte @ KUR 𓈉   
-[[𓊹]]𓉗𓏏𓉐 church ⲉⲕⲕⲗⲏⲥⲓⲁ -> iglesia axe? 𓊹𓉗  𓐛𓉐𓏤𓊖  𓍏𓇯𓉐  
+[[𓊹]] church ⲉⲕⲕⲗⲏⲥⲓⲁ -> iglesia arche axe [[𓊹]]𓉗𓏏𓉐 vs [[𓊹]] hagia / monk@monastry 𓐛𓉐𓏤𓊖  𓍏𓇯𓉐   
 [𓊔](𓊔) carne ⋍ provisions 𓂋 corn kern grain 𓇤 𓇠 𓈒𓈒𓈒 𓈒 𓌽 gerste  
 [[𓇤]] cairn [𓊎](𓊎) of grain 𓊘 grainery  
 [[𓇾]] 𒆳 KUR cer ter terrain territory [[3]] 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
-𓐍𓏏[[𓇏]]𓈅 ⲕⲟⲓ 𐀏𐁀 χώρα χωρίον ἀγρός Acker acre agro akura  
+[[𓇏]]  χώρα χωρίον ἀγρός Acker acre agro akura ⲕⲟⲓ scot? 𓐍𓏏[[𓇏]]𓈅 𐀏𐁀  
 [[𓆷]]𓈇𓏤 𐀀𐀒𐀫𐀸 a-ko-ro-we γεώργιον georgion ⲓⲟϩⲓⲭ  
 [𓐍](𓐍)𓂋𓉐 ⛼ kurgan/grave/churche  𒆠𒈤 : tomb karner charnel  
 [𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury 
