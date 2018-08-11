@@ -20,7 +20,8 @@ KUR international mega root of urbanization
 𓐍𓏏[[𓇏]]𓈅 ⲕⲟⲓ 𐀏𐁀 χώρα χωρίον ἀγρός Acker acre agro akura  
 [[𓆷]]𓈇𓏤 𐀀𐀒𐀫𐀸 a-ko-ro-we γεώργιον georgion ⲓⲟϩⲓⲭ  
 [𓐍](𓐍)𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb karner charnel  
-[𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury [𓊹](𓊹)𓌨𓂋𓈉 negro  netherworld khell<>kill?
+[𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury 
+[𓊹](𓊹)𓌨𓂋𓈉 negro  netherworld khell<>kill?
 𓌨 𒆠 country, lower 𓌨, down below
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
 
