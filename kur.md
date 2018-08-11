@@ -4,10 +4,11 @@ PIE qvr(t)² 𓊖
 
 [𓀠](𓀠) qR(t) 𓈎𓄿𓏏𓀠 great⋍height    square?   
 [𓈉](𓈉) kur ⋍ гора (gora) mountain  
-[𓈊](𓈊) kur ⋍ (high)land 𓈉≠𓈊 山  
+[𓈊](𓈊) kur ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
 [𓊎](𓊎) cairn of grain 𓇤 
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
-[𓊖](𓊖) court ⋍ city (tall tell)  κτῆμα 𐀀𐀒𐀨 agora=market  
+[𓊖](𓊖) Gorod court ⋍ city (tall tell Teil 𓇷𓇸)  κτῆμα 𐀀𐀒𐀨 agora=market  
+[𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle [[𓐍]] gray grau  
 [𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte  
 [[𓊹]]𓉗𓏏𓉐 church ⲉⲕⲕⲗⲏⲥⲓⲁ -> iglesia axe? 𓊹𓉗  𓐛𓉐𓏤𓊖  𓍏𓇯𓉐  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ~ gaol   vs  
@@ -15,15 +16,17 @@ PIE qvr(t)² 𓊖
 [𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman …  
 [𓊔](𓊔) carne ⋍ provisions 𓂋 corn kern grain 𓇤 𓇠 𓈒𓈒𓈒 𓈒 𓌽 gerste  
 [[𓇤]] cairn [𓊎](𓊎) of grain 𓊘 grainery  
-[[𓇾]] ⲕⲟⲓ χώρα χωρίον ἀγρός Acker acre agro akura 𐀀𐀒𐀫𐀸 a-ko-ro-we γεώργιον georgion ⲓⲟϩⲓⲭ 𐀏𐁀
-𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
+[[𓇾]] 𒆳 KUR cer ter terrain territory [[3]] 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
+𓐍𓏏[[𓇏]]𓈅 ⲕⲟⲓ 𐀏𐁀 χώρα χωρίον ἀγρός Acker acre agro akura
+[[𓆷]]𓈇𓏤 𐀀𐀒𐀫𐀸 a-ko-ro-we γεώργιον georgion ⲓⲟϩⲓⲭ 
 [𓐍](𓐍)𓂋𓉐 kurgan/grave/churche𒆠𒈤 : tomb karner charnel  
 [𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury [𓊹](𓊹)𓌨𓂋𓈉 negro  netherworld khell<>kill?
 𓌨 𒆠 country, lower 𓌨, down below
+𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
 
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
-[𓊖](𓊖) KurRad 𐀏𐃏𐀤 𓊕 〇 Kreis / Quadrad 𒆠  
+[𓊖](𓊖) KurRad 𐀏𐃏𐀤 𓊕 〇 Kreis Quarter 𓊖 vs Quadrad 𒆠  
 [𓊖](𓊖) court / grat / … ⋍ city-quarters (Belgrad...)  
 [𓊖](𓊖) kyros ⇔ cross  
 [𓐍](𓐍) Gyro circle grau  
