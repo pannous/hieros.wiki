@@ -133,7 +133,7 @@ Many a Kur : Carpathian Mountains Karpaten [Kur](kur)
 ZA 𒍝 𓏏𓎡𓍿 thy zain : your ⇔ teu/ton?  
 𒍝 KurTa? 𓎡𓍿𓏏 : ZA 𒍝 thy zain : your  
 𐏌 *court country 𐏍 𓊖𓈇  "DAHYAAUSH"
-
+⛼ grave à
 𓐎 cure?
 
 Kur Kopper Kuppel! P=R/P
