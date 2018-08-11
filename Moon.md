@@ -1,4 +1,4 @@
-𓇹 多 MunDuo 🌗 aMount 
+𓇹 多 MunDuo 🌗 aMount  
 𓇺 Moon Mond Toute Mundo 🌕	
 𓇺  i'ḥ Iah ⇔ YHWH iAh.moses Ammon  
 🌙 TAL 달 tal タta 多 duor dyear 月 yuèri 曰yuē 日rì  于 Yú    
