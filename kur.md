@@ -1,4 +1,4 @@
-KUR international mega root of urbanization  
+KUR international mega root of urbanization (and Egyptian variants)
 
 𓊖 √qvr(t)²  
 
