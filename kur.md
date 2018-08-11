@@ -8,7 +8,7 @@ KUR international mega root of urbanization (and Egyptian variants)
  сан …)   
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
-[𓊖](𓊖) Gorod court ⋍ city (tall tell Teil 𓇷𓇸)  κτῆμα 𐀀𐀒𐀨 agora=market  
+[𓊖](𓊖) Gorod court ⋍ city quarters 𓊖 (tall tell Teil 𓇷𓇸) 
 [𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle [[𓐍]] gray grau  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ~ gaol   vs  
 [𓌨](𓌨) Kur ⋍ care  
@@ -141,6 +141,7 @@ Many a Kur : Carpathian Mountains Karpaten [Kur](kur)
 ZA 𒍝 𓏏𓎡𓍿 thy zain : your ⇔ teu/ton?  
 𒍝 KurTa? 𓎡𓍿𓏏 : ZA 𒍝 thy zain : your  
 𐏌 *court country 𐏍 𓊖𓈇  "DAHYAAUSH"
+[[𓊖]] κτῆμα 𐀀𐀒𐀨 agora=market <> tauscher togir 서독 deutger 게르만  
 ⛼ grave 𓂋 à cairn  
 𓐎 cure?
 
