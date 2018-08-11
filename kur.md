@@ -7,7 +7,7 @@ PIE qvr(t)² 𓊖
 [𓈊](𓈊) kur ⋍ (high)land 𓈉≠𓈊 山  
 [𓊎](𓊎) cairn of grain 𓇤 
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
-[𓊖](𓊖) court ⋍ city (tall tell)  κτῆμα 𐀀𐀒𐀨 agora=market 
+[𓊖](𓊖) court ⋍ city (tall tell)  κτῆμα 𐀀𐀒𐀨 agora=market  
 [𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte  
 [[𓊹]]𓉗𓏏𓉐 church ⲉⲕⲕⲗⲏⲥⲓⲁ -> iglesia axe? 𓊹𓉗  𓐛𓉐𓏤𓊖  𓍏𓇯𓉐  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ~ gaol   vs  
