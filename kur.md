@@ -5,7 +5,7 @@ KUR international mega root of urbanization
 [𓀠](𓀠) qR(t) 𓈎𓄿𓏏𓀠 great⋍height     
 [𓈊](𓈊) kur ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
 [𓈉](𓈉) kur ⋍ гора (gora) mountain  
-[𓊎](𓊎) cairn of grain 𓇤 
+[𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [𓊖](𓊖) Gorod court ⋍ city (tall tell Teil 𓇷𓇸)  κτῆμα 𐀀𐀒𐀨 agora=market  
 [𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle [[𓐍]] gray grau  
