@@ -2,13 +2,15 @@ KUR international mega root of urbanization (and Egyptian variants)
 
 𓊖 √qvr(t)²  
 
-[𓀠](𓀠) qR(t) heigh(t)⋍great 𓈎𓄿𓏏𓀠      
+[𓀠](𓀠) qR(t) heigh(t)⋍great 𓈎𓄿𓏏𓀠  
+[[𓅨]] very great [[𓅨]]𓂋𓏏 √gVrt  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
 [𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, har, `ariya, `urqu, ἄκρα, кӯҳ, koh, 
  сан …)   
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [𓊖](𓊖) Gorod court Ort 𓊖𓏏𓏤 ⋍ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town )  
+[𓋓](𓋓)[[𓋘]] crown ⲁⲛϫⲱϫ AnKuron 円𐘮~京 *KRAŊ=京 
 [𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle [[𓐍]] gray grau  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ~ gaol   vs  
 [𓌨](𓌨) Kur ⋍ care  
