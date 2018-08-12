@@ -2,10 +2,10 @@ KUR international mega root of urbanization (and Egyptian variants)
 
 𓊖 √qvr(t)²  
 
-[𓀠](𓀠) qR(t) heigh(t)⋍great 𓈎𓄿𓏏𓀠  
+[𓀠](𓀠) qR(t) heigh(t)⋍great 𓈎𓄿𓏏𓀠  চওরা 
 [[𓅨]] very great [[𓅨]]𓂋𓏏 √gVrt  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
-[𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, har, `ariya, `urqu, ἄκρα, кӯҳ, koh, 
+[𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, har, 'ariya, 'urqu, ἄκρα, кӯҳ, koh, 
  сан …)   
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
