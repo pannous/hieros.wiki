@@ -33,7 +33,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 [𓊖](𓊖) KurRad 𐀏𐃏𐀤 𓊕 〇 Kreis Quarter 𓊖 vs Quadrad 𒆠  
 [𓊖](𓊖) court / grat / … ⋍ city-quarters (Belgrad...)  
 [𓊖](𓊖) kyros ⇔ cross  
-[𓐍](𓐍) Gyro circle grau  
+[𓐍](𓐍) Gyro circle graund गोल gōl gerd cord  
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 
