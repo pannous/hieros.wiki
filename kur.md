@@ -39,7 +39,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 
-
+거리 Gøri 𓊖 court quarters / city grid … 
 고리 GORI〇 ring [[𓋪]]  〇 líng <> ring
 구르다 GURADA roll  
 古 Gǔ geo ♁ gero ghier 𓄤 gvair  
