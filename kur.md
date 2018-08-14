@@ -158,6 +158,12 @@ ZA 𒍝 𓏏𓎡𓍿 thy zain : your ⇔ teu/ton?
 [[𓊖]] κτῆμα 𐀀𐀒𐀨 agora=market <> tauscher togir 서독 deutger 게르만  
 𓐎 cure?
 
+K-B-R / G-B-R (Gebirge, gabre, gebail, Giebel, Gipfel) ->   
+K-V-R [[cover]] KVRN cavern 𓍿 𓊪 𓎛 𓏏 saver salvat temphel? 𓏏 𓊪 𓎛 𓉐  
+K-R-T / G-R-T Grotte 𓈎 𓂋 𓂋 𓏏 𓂂 (cavern)  
+M-R-T (cave)  … מערת  Malat  
+
+
 Kur Kopper Kuppel! P=R/P
 кѫпъ (kǫpŭ, “hill, cair, island”)
 
