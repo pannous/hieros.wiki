@@ -3,6 +3,14 @@
 𓋑  wHUT white hat (#HDT)  
 𓌉 white rute #HD  
 
+⚫ kara kala : black color 𓐍
+𓐍 grau ≠ chrome chroma carne(skin/meat)
+🍏 gouron 果 grün <> grass *range
+🍎 gourd  果 red karim kirsche 果水 guǒrshui cardi coeur 💗  赤 あか aka® ocre @ acre  
+🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange
+〇 clear pure bei.de Hei vs Hel
+
+54	fruit 	果物 	くだもの 	kudamono	Gourdamon!果木 🌔🍋 木.da.ment	thing of tree!!
 🍋lemon le moon (yellow color) vs  
 🍋lemon = harbor ⇔ almond (shape+color)  
 🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold  
