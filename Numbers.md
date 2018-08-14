@@ -112,7 +112,7 @@ Extra:
 [𓏠](𓏠) Menge manche number many mega much macha 𓉻𓂝[𓄿](𓄿)𓏜 Acha ⇔ [𓆈](𓆈)  
 [𓏶](𓏶) 𒈦 Mas Maß ⇔ more moore [𓃶](𓃶) Gut 𒇻 goat 𒈧 encore [𓋹](𓋹)  
 
-Add An 𒀭 * multi 𒀯  
+Add An 𒀭 * multi *** 𒀯  
 Half 𒄬/2 Demi  𒈹 MathemaTheia  
 Plus ++ 𒉺 polys phyle viele  
 Reziprok 𓂋=1/x   𓂋/[𓎛](𓎛) 1/∞  
@@ -178,6 +178,8 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 𐩱	1000  alef vs 𐩪 	satsa  (al liliv?)  
 
 10 1*10 IO vs 𐩲𐩽 1+10 a 11  
+
+森 	もり 	mori  multi 𒀯 
 
 
 𒍣𒈨𒌍 napišātum [☾☾☾](☾☾☾) 𒌍 šeššig 30 thirthyg dreißig|3☾ drei-si vs 60!!  
