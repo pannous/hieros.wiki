@@ -9,8 +9,8 @@ KUR international mega root of urbanization (and Egyptian variants)
  сан …)   
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
-[𓊖](𓊖) Gorod 𓊖𓏏𓏤 ⋍ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town )  
-[𓊖](𓊖) court 거리 hoard HOrt 京 Kyo® 
+[𓊖](𓊖) Gorod 𓊖𓏏𓏤 ⋍ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [[Ting]])  
+[𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 
 [𓋓](𓋓)[[𓋘]] crown ⲁⲛϫⲱϫ AnKuron 円𐘮~京 *KRAŊ=京 
 [𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle [[𓐍]] gray grau  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ~ gaol   vs  
@@ -39,10 +39,15 @@ KUR international mega root of urbanization (and Egyptian variants)
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 
+
+
+
 거리 Gøri 𓊖 court quarters / city grid … 
 고리 GORI〇 ring [[𓋪]]  〇 líng <> ring
 구르다 GURADA roll  
 古 Gǔ geo ♁ gero ghier 𓄤 gvair  
+구 GU® ⛒ Kugel (ball, balloon [[𓇷]][[𓇸]]) ¬soccer 축구공 golf 열 your jour jur jeu joy 球 qiú         
+果 guǒir 과일 gourd ⛒ guava gvruit fruit 
 囚 qiú® KUR Kerker JURA  
 求 qiú® court query!  
 丘 qiū® KUR grave Kurgan cairn Kugel 球 qiú 孔​丘 Kǒng Qiū Konquerer Konfuzi!? 秋 qiū kHerbst COURT  
