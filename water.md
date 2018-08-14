@@ -1,10 +1,13 @@
 WATER roots (continuum)
 
-ABU
-EAU 
-yu™ 
+ABU 🐃
+AVA 🌊
+EAU 🌢💧💦
+AQUA 🍉果 guǒ yva
+ayua 
+yu™ 雨 [雨] yǔ 鱼 [魚] yú
 y  Guaraní
-he
+he 河 hé
 hai 海 hǎi 亥 hài *shai SEE
 shui 水 shuǐ SEE 
 sha
