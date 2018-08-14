@@ -9,7 +9,7 @@ KUR international mega root of urbanization (and Egyptian variants)
  сан …)   
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
-[𓊖](𓊖) Gorod 거리 court Ort 𓊖𓏏𓏤 ⋍ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town )  
+[𓊖](𓊖) Gorod 거리 court (H)Ort 京 Kyo® 𓊖𓏏𓏤 ⋍ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town )  
 [𓋓](𓋓)[[𓋘]] crown ⲁⲛϫⲱϫ AnKuron 円𐘮~京 *KRAŊ=京 
 [𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle [[𓐍]] gray grau  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ~ gaol   vs  
