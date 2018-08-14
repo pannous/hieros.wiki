@@ -42,12 +42,12 @@ KUR international mega root of urbanization (and Egyptian variants)
 
 
 
-거리 Gøri 𓊖 court quarters / city grid … 
-고리 GORI〇 ring [[𓋪]]  〇 líng <> ring
+거리 Gøri 𓊖 court quarters / city grid …  
+고리 GORI〇 ring [[𓋪]]  〇 líng <> ring  
 구르다 GURADA roll  
 古 Gǔ geo ♁ gero ghier 𓄤 gvair  
 구 GU® ⛒ Kugel (ball, balloon [[𓇷]][[𓇸]]) ¬soccer 축구공 golf 열 your jour jur jeu joy 球 qiú         
-果 guǒir 과일 gourd ⛒ guava gvruit fruit 
+果 guǒir 과일 gourd ⛒ guava gvruit fruit  
 囚 qiú® KUR Kerker JURA  
 求 qiú® court query!  
 丘 qiū® KUR grave Kurgan cairn Kugel 球 qiú 孔​丘 Kǒng Qiū Konquerer Konfuzi!? 秋 qiū kHerbst COURT  
