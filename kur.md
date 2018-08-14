@@ -39,8 +39,13 @@ KUR international mega root of urbanization (and Egyptian variants)
 [𓇳](𓇳) SoRa jaune jAN? 𒀭  
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 
-
-
+[[colors]] colours
+⚫ kara kala : black color 𓐍
+𓐍 grau ≠ chrome chroma carne(skin/meat)
+🍏 gouron 果 grün <> grass *range
+🍎 gourd  果 red karim kirsche 果水 guǒrshui cardi coeur 💗  赤 あか aka® ocre @ acre  
+🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange
+〇 clear pure bei.de Hei vs Hel
 
 거리 Gøri 𓊖 court quarters / city grid …  
 고리 GORI〇 [[𓋪]] ring 🕭🔔铃 [[𓋪]]líng 〇 = ø 0.0 <> 𓂝𓂝𓋪 Armreiƒ/Ohrring (ear-ring) 𓂝𓅱𓂝𓅱𓋪 <> [[rund]]    
