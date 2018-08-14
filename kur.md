@@ -14,7 +14,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 [𓋓](𓋓)[[𓋘]] crown ⲁⲛϫⲱϫ AnKuron 円𐘮~京 *KRAŊ=京 
 [𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle [[𓐍]] gray grau  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ~ gaol   vs  
-[𓌨](𓌨) Kur ⋍ care  
+[𓌨](𓌨) Kurgan | church ⋍ care, cure  
 [𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman …  
 [𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte @ KUR 𓈉 church ⲉⲕⲕⲗⲏⲥⲓⲁ [[𓊹]] ?  
 [𓉗](𓉗) 𓊖 qvr 4 vs [[𓈉]] cir 3,14 𓊖  
