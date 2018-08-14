@@ -32,7 +32,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
-[𓊖](𓊖) KurRad 𐀏𐃏𐀤 𓊕 〇 Kreis Quarter 𓊖 vs Quadrad 𒆠  
+[𓊖](𓊖) KurRad 𓋪𐀏𐃏𐀤〇𓊕  Kreis Quarter 𓊖 vs Quadrad 𒆠  
 [𓊖](𓊖) court / grat / … ⋍ city-quarters (Belgrad...)  
 [𓊖](𓊖) kyros ⇔ cross  
 [𓐍](𓐍) Gyro circle graund गोल gōl gerd cord  
@@ -43,7 +43,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 
 
 거리 Gøri 𓊖 court quarters / city grid …  
-고리 GORI〇 ring [[𓋪]]  〇 líng <> ring  
+고리 GORI〇 ring [[𓋪]] 〇 líng = ø 0.0 <> 𓂝𓂝𓋪 Armreiƒ/Ohrring (ear-ring) 𓂝𓅱𓂝𓅱𓋪 <> [[rund]]    
 구르다 GURADA roll  
 古 Gǔ geo ♁ gero ghier 𓄤 gvair  
 구 GU® ⛒ Kugel (ball, balloon [[𓇷]][[𓇸]]) ¬soccer 축구공 golf 열 your jour jur jeu joy 球 qiú         
