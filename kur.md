@@ -59,6 +59,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 谷 [穀] gǔ® corn grain  
 窟 kū®  cave < cavern ~ coole  	酷 kù Kuhle / HöhLe LaGer  库 kù®  secure-room  
 苦 [苦] kǔ kummer(lich) 枯 kū karg  
+器 qì®  器官 qì'guān=Organ 
 
 
 𒆳 KUR land  
