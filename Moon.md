@@ -2,7 +2,7 @@
 𓇺 Moon Mond Monthu 𓁳 Toute Mundo 🌕	
 𓇺  i'ḥ Iah JAHR ⇔ YHWH iAh.moses Ammon  
 𓇺 Iah 月 yuèri [YEAR 曰yuē 日rì  于 Yú    
-🌙 TAL 달 tal タta 多 duor dyear 多 Day Taλ 
+🌙 TAL 달 tal タtar tjahr 多 duor dyear 多 Day Taλ 
 ☽ tal tell 𓇹 𓇺 [[dual]] 𓈋 🌙 TAL Teller Teil 10tel 10er 𓂌𓂍  
 [[𓐍]] चन्द्रमाि [[𓊹]]xandre-mai  (mah=moon@Persia)  
 
