@@ -59,7 +59,8 @@ KUR international mega root of urbanization (and Egyptian variants)
 谷 [穀] gǔ® corn grain  
 窟 kū®  cave < cavern ~ coole  	酷 kù Kuhle / HöhLe LaGer  库 kù®  secure-room  
 苦 [苦] kǔ kummer(lich) 枯 kū karg  
-器 qì® gear Gerät *kʰrɯd 그릇 geureut QED crater gratia™ 器官 qì'guān=Organ  
+器 qì® gear Gerät *kʰrɯd 그릇 geureut QED jar crater gratia™ 
+器官 qì'guān=Organ <> 犬 quǎn 狗gǒun 4 Canopic jars 器
 
 
 𒆳 KUR land  
