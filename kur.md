@@ -165,7 +165,7 @@ K-V-R [[cover]] KVRN cavern 𓍿 𓊪 𓎛 𓏏 saver salvat temphel? 𓏏 𓊪 
 K-R-T / G-R-T Grotte 𓈎 𓂋 𓂋 𓏏 𓂂 (cavern)  
 M-R-T (cave)  … מערת  Malat  
 
-
+har = cardō “hinge” Scharnier 閃 shǎn shine <> henge?   
 Kur Kopper Kuppel! P=R/P
 кѫпъ (kǫpŭ, “hill, cair, island”)
 
