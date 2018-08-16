@@ -9,6 +9,6 @@ The Great Wall of Gorgan, the second biggest defensive wall in the world, was bu
 
 Zadracarta was the largest city of Hyrcania and site of the "royal palace".[7] The term means "the yellow city", and it was given to it from the great number of oranges, lemons
 
-see [[Merv]] [[Sialk]] [[Sarab]] [[Shiraz]] [[Guran]]
+see [[Merv]] [[Sialk]] [[Sarab]] [[Shiraz]] [[Guran]] [[Fars]]
 ![](https://upload.wikimedia.org/wikipedia/commons/0/01/Neolithic_sites_in_Iran.jpg)
 
