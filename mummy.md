@@ -24,3 +24,5 @@ The European continent is home to a diverse spectrum of spontaneous and anthropo
 http://theconversation.com/solved-the-mystery-of-britains-bronze-age-mummies-48475
 
 The radiocarbon dates from one of the skeletons were older than the dates obtained from the sediments at the burial sites. This suggested that the bodies may have been buried centuries after they had died. A thorough physical examination, together with DNA analysis, showed that both skeletons had actually been constructed from the mummified parts of several individuals. Bones looked like they had been eroded by acid. Yet they were buried in alkaline shell sand. In contrast, Bronze Age mummies from Kent were discoloured in a way which suggested that they had been burnt. So they may have been preserved by being smoked over a fire.
+
+![](https://images.theconversation.com/files/102500/original/image-20151119-18445-qlz3ev.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=754&fit=clip)
