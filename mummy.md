@@ -22,3 +22,5 @@ A different mummy was marked with tattoos of two monsters resembling griffins, w
 ###Europe
 The European continent is home to a diverse spectrum of spontaneous and anthropogenic Bronze Age mummies.  
 http://theconversation.com/solved-the-mystery-of-britains-bronze-age-mummies-48475
+
+The radiocarbon dates from one of the skeletons were older than the dates obtained from the sediments at the burial sites. This suggested that the bodies may have been buried centuries after they had died. A thorough physical examination, together with DNA analysis, showed that both skeletons had actually been constructed from the mummified parts of several individuals.
