@@ -5,6 +5,8 @@ From 3rd millennium BC
 Oxus civilisation c. 2300–1700 BC <->  Sintashta 2100–1800 BC & Andronovo 2000-900 BC
 [Bactria-Margiana Archaeological Complex](https://en.wikipedia.org/wiki/BMAC)  <-> [[Gorgan]] plain ≠ Hyrcania
 
+Tocharians Sacha Saga Saxae!???
+
 Einst spielte Merw eine ebenso große Rolle wie Bagdad, Damaskus oder Kairo, doch im Jahr 1221 zerstörten Mongolen die Oasenstadt an der Seidenstraße, die daraufhin immens an Bedeutung verlor. 
 70 Quadratkilometern
 Kyz Kala, auch "Jungfrauenschloss"
