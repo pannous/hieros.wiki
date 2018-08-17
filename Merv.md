@@ -6,7 +6,8 @@ Oxus civilisation c. 2300–1700 BC <->  Sintashta 2100–1800 BC & Andronovo 20
 [Bactria-Margiana Archaeological Complex](https://en.wikipedia.org/wiki/BMAC)  <-> [[Gorgan]] plain ≠ Hyrcania
 
 Sacha Saga Saxae!??? <>  Afanasevo culture found earlier (c. 3500–2500 BC) 
-Tocharians@Tarim
+Tocharians@Tarim 2nd BC greeks called them (or others) Tókharoi … 6th to 8th centuries AD
+Agriculture@Tarim circa 2000 BC, Tarim **mummies** from c. 1800 BC.!!!
 
 Einst spielte Merw eine ebenso große Rolle wie Bagdad, Damaskus oder Kairo, doch im Jahr 1221 zerstörten Mongolen die Oasenstadt an der Seidenstraße, die daraufhin immens an Bedeutung verlor. 
 70 Quadratkilometern
