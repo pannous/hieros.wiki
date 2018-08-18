@@ -51,15 +51,17 @@ KUR international mega root of urbanization (and Egyptian variants)
 丘 qiū® KUR grave Kurgan cairn Kugel 球 qiú 孔​丘 Kǒng Qiū Konquerer Konfuzi!? 秋 qiū kHerbst COURT  
 區 qū® 区 Kur district country cir-3 vs qvrt-4 :
 器 qì®™ Gerät gear *kʰrɯd 그릇 geureut QED jar crater gratia™ 
-구 GU® ⛒ Kugel (ball, balloon [[𓇷]][[𓇸]]) ¬soccer 축구공 golf 열 your jour jur jeu joy 球 qiú         
 果 guǒir 과일 gourd ⛒ guava gvruit fruit  
 囚 qiú® KUR Kerker JURA  
-求 qiú® court query!  
-曲 qǔ®va 屈 qū® (curved bent <> )
-谷 [穀] gǔ® corn grain  
+구 GU® ⛒ Kugel (ball, balloon [[𓇷]][[𓇸]]) ¬soccer 축구공 golf 열 your jour jur jeu joy 球 qiú:         
+求 qiú® court query <> shire 水 
+谷 gǔ® corn grain  
 窟 kū®  cave < cavern ~ coole  	酷 kù Kuhle / HöhLe LaGer  库 kù®  secure-room  
+屈 qū®um krumm curved quer
+曲 qǔ®va curved kurwa🎜 … choir…
 苦 kǔ kummer(lich) 枯 kū karg  
 器官 qì'guān=Organ <> 犬 quǎn 狗gǒun 4 Canopic jars 器
+
 거리 Gøri 𓊖 court quarters / city grid …  
 고리 GORI〇 [[𓋪]] ring 🕭🔔铃 [[𓋪]]líng 〇 = ø 0.0 <> 𓂝𓂝𓋪 Armreiƒ/Ohrring (ear-ring) 𓂝𓅱𓂝𓅱𓋪 <> [[rund]]    
 구르다 GURADA roll  
