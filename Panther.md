@@ -6,7 +6,7 @@
 𓍋𓃀𓏲𓃮 le'panther   𓋁=lebanon,levante  
 𓋁𓃀𓏲𓄛𓏪 leopard  
 
-Chimpanther 𓎡𓇋𓇋𓃷𓄛 𓎼𓅱𓆑𓃷 vs Qoophen Gibbon gApen
+Chimpanther 𓎡𓇋𓇋𓃷𓄛 𓎼𓅱𓆑𓃷 vs Qoophen Gibbon gApen  
 Pantha-Bär 猫熊 māoxióng  𐀞田 Pantian ~ 猫    匕匕厶 Bär ~熊  䏍~bver:worm  ཕོ་ཉ pho-nya Booten  
 
 
