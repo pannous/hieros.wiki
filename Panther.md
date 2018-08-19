@@ -7,7 +7,7 @@
 𓋁𓃀𓏲𓄛𓏪 leopard  
 
 Chimpanther 𓎡𓇋𓇋𓃷𓄛 𓎼𓅱𓆑𓃷 vs Qoophen Gibbon gApen
-Panthan-Bär 猫熊 māoxióng  𐀞田 Pantian ~ 猫
+Pantha-Bär 猫熊 māoxióng  𐀞田 Pantian ~ 猫    匕匕厶 Bär ~熊  䏍~bver:worm  ཕོ་ཉ pho-nya Booten  
 
 
 LöWen[Tier](𓄛) [𓃬](𓃬) [𓃭](𓃭)  Leo = letter 'l'  
