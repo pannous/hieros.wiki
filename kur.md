@@ -50,14 +50,14 @@ KUR international mega root of urbanization (and Egyptian variants)
 古 Gǔ geo ♁ gero ghier 𓄤 gvair  
 丘 qiū® KUR grave Kurgan cairn Kugel 球 qiú 孔​丘 Kǒng Qiū Konquerer Konfuzi!? 秋 qiū kHerbst COURT  
 區 qū® 区 Kur district country cir-3 vs qvrt-4 :
-器 qì®™ Gerät gear *kʰrɯd 그릇 geureut QED jar crater gratia™ 
+器 qì®™ Gerät gear *kʰrɯd 그릇 geureut QED jar crater gratia™  
+家 jiā gear -ier  
 果 guǒir 과일 gourd ⛒ guava gvruit fruit  
 囚 qiú® KUR Kerker JURA  
 구 GU® ⛒ Kugel (ball, balloon [[𓇷]][[𓇸]]) ¬soccer 축구공 golf 열 your jour jur jeu joy 球 qiú:         
 求 qiú® court query <> shire 水 
 起 qǐ®	rise/raise  
 谷 gǔ® corn grain  
-家 jiā gear  
 窟 kū®  cave < cavern ~ coole  	酷 kù Kuhle / HöhLe LaGer  库 kù®  secure-room  
 屈 qū®um krumm curved quer
 曲 qǔ®va curved kurwa🎜 … choir…
