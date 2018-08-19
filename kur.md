@@ -57,6 +57,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 求 qiú® court query <> shire 水 
 起 qǐ®	rise/raise  
 谷 gǔ® corn grain  
+家 jiā gear  
 窟 kū®  cave < cavern ~ coole  	酷 kù Kuhle / HöhLe LaGer  库 kù®  secure-room  
 屈 qū®um krumm curved quer
 曲 qǔ®va curved kurwa🎜 … choir…
