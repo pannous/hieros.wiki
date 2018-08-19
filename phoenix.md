@@ -2,6 +2,9 @@
 𓃀 𓈖 𓏌 [𓅂](𓅂) heron ⋍ bennurang  
 𓃀 𓈖 𓏌 [𓅱](𓅱) 𓅣 heron ben.huron  
 
+鹏	peng2	phoenix!  凤 feng4 凰	huang2 (red-horange-yellow  fire-bird)
+
+
 heron ⇔ [frank](frank) ± 𓃀𓈖𓏌𓅂  
 Proto-Germanic *frankô (“javelin”).  
 
