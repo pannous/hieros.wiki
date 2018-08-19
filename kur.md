@@ -55,6 +55,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 囚 qiú® KUR Kerker JURA  
 구 GU® ⛒ Kugel (ball, balloon [[𓇷]][[𓇸]]) ¬soccer 축구공 golf 열 your jour jur jeu joy 球 qiú:         
 求 qiú® court query <> shire 水 
+起 qǐ®	rise/raise  
 谷 gǔ® corn grain  
 窟 kū®  cave < cavern ~ coole  	酷 kù Kuhle / HöhLe LaGer  库 kù®  secure-room  
 屈 qū®um krumm curved quer
