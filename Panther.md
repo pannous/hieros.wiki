@@ -6,6 +6,10 @@
 𓍋𓃀𓏲𓃮 le'panther   𓋁=lebanon,levante  
 𓋁𓃀𓏲𓄛𓏪 leopard  
 
+Chimpanther 𓎡𓇋𓇋𓃷𓄛 𓎼𓅱𓆑𓃷 vs Qoophen Gibbon gApen
+Panthan-Bär 猫熊 māoxióng  𐀞田 Pantian ~ 猫
+
+
 LöWen[Tier](𓄛) [𓃬](𓃬) [𓃭](𓃭)  Leo = letter 'l'  
 @Levant [𓋁](𓋁) ⋍ 𓍋 ?  
 
