@@ -1,3 +1,7 @@
 [𓇗](𓇗)
 
-未末木术束 mu.shù[[sch]]u [[𓄠]][[MES]] 
+MUSu Tree
+
+Legendary Mysterious Tree of Youth / Birth / [[Musen]]  
+
+未末木术束 mu.shù[[sch]]u [[𓄟]][[𓄠]][[MES]] 
