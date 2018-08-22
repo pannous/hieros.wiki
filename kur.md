@@ -48,6 +48,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 〇 clear pure bei.de Hei vs Hel
 
 古 Gǔ geo ♁ gero ghier 𓄤 gvair  
+扩 kuò® grow  
 丘 qiū® KUR grave Kurgan cairn Kugel 球 qiú 孔​丘 Kǒng Qiū Konquerer Konfuzi!? 秋 qiū kHerbst COURT  
 區 qū® 区 Kur district country cir-3 vs qvrt-4 :
 器 qì®™ Gerät gear *kʰrɯd 그릇 geureut QED jar crater gratia™  
