@@ -57,6 +57,6 @@ A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍300
 
 "DNA is doing is it’s forcing the hand of this discussion in archaeology, showing that in fact, major movements of people do occur. They are sometimes sharp and dramatic, and they involve large-scale population replacements over a relatively short period of time."
 
-Hitler maybe forever destroyed the opportunity for scientists to have a rational unpolitical discussion about finds like these: https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html
+Hitler maybe forever destroyed the opportunity for scientists to have a rational unpolitical discussion about finds like these in Ancient Israel (then called Galilee) : https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html
 
 We are all [human](Human)  
