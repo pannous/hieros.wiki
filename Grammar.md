@@ -24,7 +24,7 @@ Gerund prefix 𓅓 **im** Tanze —> danc**ing**
 [Particles](Particles)  
 [Plural](Plural) [𓅱](𓅱) ‘w’ wə ⋍ ən marche=>marchons⋍marchə ⋍ Sonne⇨Sonnen 
 
-Apparently there is a little bit more but this set covers approximately 95% of all texts.  
+Some authors, notoriously James P. Allen, project 'a few' more grammatical categories on the very limited set of suffixes, but this set covers approximately 95% of all texts.  
 
 To get a feeling for the grammatical flow try an excerp of the [Tale of the shipwrecked Sailor](Tale of the shipwrecked Sailor)  
 
