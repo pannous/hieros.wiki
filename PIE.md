@@ -76,6 +76,7 @@ MtDNA haplogroups
 * [Haplogroup V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) Sami! HV0 Europe Berber Israel
 * [Haplogroup W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Finland + West Slaws + Coastal Cities!
 * [Haplogroup X](https://www.eupedia.com/europe/Haplogroup_X_mtDNA.shtml) North Italy, Damaskus!, Maykop, Anatolia, Spain, Scotland!
+* [Haplogroup G](https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) "Luwian" Mediterranean: absent
 * Non-European haplogroups ~10% :
 * M Indian, Arab
 * [L](https://i.pinimg.com/originals/e8/3e/a5/e83ea568a53b810c0bb606d5b08776d0.png) Berber!, Elam, Ethiopian, Arab   
