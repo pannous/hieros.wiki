@@ -144,27 +144,26 @@ Glyphs|letters|cognate|meaning
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋)|[𓌹](𓌹)+M+R|Amur marry|admire love …  
 [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨 |b+i/e+𓅱[𓆤](𓆤)|Biene|bee  
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) |b+𓇜+n| bien ⇔ bonbon|sweet  
+[𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣|K-p-r-r|Käfer|beetle  
+[𓂜](𓂜)[𓈖](𓈖)|N.n|mano, None, nein, |none, no, nulla…  
+[𓂜](𓂜)[𓏏](𓏏)|not, nada, njet|not, no, …  
 [𓎛](𓎛)𓆰𓈖𓄏|Hr+𓆰+n |horn|horn  
+[𓅓](𓅓)𓏱[𓏏](𓏏)|M+𓏱+t|mord,mortal,moot|death, die …  
 [𓇇](𓇇)[𓆤](𓆤)|Hor+𓆤|HorNeith|  symbol of [Neith](https://en.wikipedia.org/wiki/Neith)  
 [𓆤](𓆤) |[𓆤](𓆤)[𓃀](𓃀)[𓇋](𓇋)[𓇋](𓇋)[𓏏](𓏏)|Horned Beetles|hornet bees  
-𓆤𓏏[𓏌](𓏌)𓏥|𓆤𓏏=th [𓏌](𓏌)=ur| honeyth / neithţur|honey / nectar  
-[𓆤](𓆤)|HorNeith||North vs [LeBint](LeBint)⋍LeVant  
-[𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣|K-p-r-r|Käfer|beetle  
-𓈎𓄿𓇋𓇋𓈒𓏥 |   q+air+y+[𓈒](𓈒)+[𓏥](Plural)}|grains / corn|grains  
-𓈎𓄿𓅱[𓊎](𓊎)|𓈎q 𓄿air 𓅱wun|cairn|cairn  
-[𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠)|q+air+wu+t|great(f.)|great,big …  
+𓆤𓏏[𓏌](𓏌)𓏥|𓆤𓏏=th [𓏌](𓏌)=ur| honeyth / neithţer|honey / nectar  
+[𓆤](𓆤)|HorNeith|Hoher Norden?|North 
 𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γsh like giant |giraffe  
-[𓅓](𓅓)𓏱[𓏏](𓏏)|M+𓏱+t|mord,mortal,moot|die …  
-[𓂜](𓂜)[𓈖](𓈖)|N.n|None, mano, no, nay|none, no, …  
-[𓂜](𓂜)[𓏏](𓏏)|not, nada, njet|no, not, …  
+[𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠)|q+air+wu+t|great|great,big …  
+𓈎𓄿𓅱[𓊎](𓊎)|𓈎q 𓄿air 𓅱wun|cairn|cairn  
+𓈎𓄿𓇋𓇋𓈒𓏥 |   q+air+y+[𓈒](𓈒) [𓏥](Plural)|grains / corn|grains  
 [𓂓](𓂓)𓂓|Ka| ★kwerkar: werk, ergo …| kar = work in Persia  
 [𓊖](𓊖)|[sic](sic)| ★Court| city quarters  
 [𓄣](𓄣)|see [𓄣](𓄣) |Heart / Lieb| heart  
 [𓉡](𓉡)|[𓉗](𓉗)hut+[𓅃](𓅃)hor(us)|Hathor|Hathor  
-[𓉗](𓉗)|ht|1. hut  2. die Hut|1. house 2. protection ⇔ hotel...  
+[𓉗](𓉗)|h-t|1. hut  2. die Hut|1. house 2. protection ⇔ hotel...  
 [𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |top.hut| Obhut |roof  
-𓉗|suggested ht=>| ★quarters| [𓊖](𓊖) see [Numbers](Numbers)  
-𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪|(q)hout𓏥 (g)veryt|House Gvreat|(Law) Courts "Great House"  
+𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪|hout𓏥 (g)veryt|House Gvreat|"Great House" Courts 
 𓉗𓏏𓏏𓈉|hut.t.t|die Hütte| mine  
 𓈎𓅱𓂋𓏤|𓈎q 𓅱u r𓂋𓏤 qur𓏤|𓉗,quarry,chyros |gold miner  
 [𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥)[𓃒](𓃒)|H+AI+R+D+[𓏥](𓏥)|Herden|herds  
@@ -175,7 +174,7 @@ This Discovery is not entirely new, Dr. Christian De Vartavan, head of the Armen
 
 Egyptian could be related to Afro-Asiatic *and* Eurasian languages.  
 
-In order to appreciate the deep relationship which goes beyond lexical interbreeding, one needs to study the [Grammar](Grammar). It seems surprisingly compatible with Indo European. No feature of the grammar forbids a common ancestry, many similarities corrobate one.  
+In order to appreciate the deep relationship which goes beyond lexical interbreeding, one needs to study the [Grammar](Grammar). It seems surprisingly compatible with Indo European. No feature of the grammar forbids a common ancestry, many similarities corroborate one.  
 
 Once it is accepted there is that there is a connection between Egyptian and European languages, we can postulate that '𓃀' b belongs to the ultra-preserved [Eurasian](Eurasian) 'pod'-cluster (all meaning 'leg'):  
 
