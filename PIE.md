@@ -64,4 +64,11 @@ Haplogroups of the Egyptian population:
 
 [Ancient Egyptians were closely related to Anatolian and Neolithic European populations](https://www.nature.com/articles/ncomms15694). Sub-Saharan and Arabian influences only became strong after the fall of the Roman Empire.
 
+Haplogroups and Connection see above 
+[H](http://3.bp.blogspot.com/-p2eKjjiDkh0/Uc96GemfUwI/AAAAAAAABh0/lN80OhXyka4/s573/Haplogrupo+H7+map.jpg) Maykop/EU H Subgroup of European R0
+[H](http://blog.nationalgeographic.org/wp-content/uploads/2013/12/Screen-shot-2013-12-20-at-4.21.26-PM.png)
+[H1](https://tse2.mm.bing.net/th?id=OIP.wi0NA37v-xBBkuyz2JYVRwHaFY&pid=Api)
+[H5](https://tse4.mm.bing.net/th?id=OIP.VdG9fS0ucncMXSZQEldw_AHaFY)
+[H](https://www.zackvision.com/wp-content/uploads/2011/01/h.png) all
+[HV](https://i.pinimg.com/736x/84/ea/0c/84ea0c0efcefc63866c28b3fc5bee9cc.jpg)
 We are all [human](Human)  
