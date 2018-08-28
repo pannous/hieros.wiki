@@ -70,7 +70,7 @@ MtDNA haplogroups
 * [Haplogroup I](https://www.eupedia.com/europe/Haplogroup_I_mtDNA.shtml) Neolithic Anatolia -> Europe (see N1a)   
 * [Haplogroup J](https://www.eupedia.com/europe/Haplogroup_J_mtDNA.shtml) J2 Anatolia, Caucasus, Persia (not Arab!) J2b Ural,Greek 
 * [Haplogroup K](https://www.eupedia.com/europe/Haplogroup_K_mtDNA.shtml) I18N GOBEKLI!, EU, Palestine/Kurds/Celts Caucasus  
-* [Haplogroup T1](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) VINCA! VAN Ural Sumeria Lebanon Egypt ≠
+* [Haplogroup T1](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) VINCA[0](https://www.eupedia.com/forum/threads/31362-Neolithic-western-Carpathian-Basin-356-pages?highlight=Vinca+dna)! VAN Ural Sumeria Lebanon Egypt ≠
 * [Haplogroup T2](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) Ural Udmurts Maykop Dutch Syria  
 * [Haplogroup U2](https://www.eupedia.com/europe/Haplogroup_U2_mtDNA.shtml) Caucasus, Jordan!  U5 Sami U6 Marocco 
 * [Haplogroup W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Finland + West Slaws + Coastal Cities!
