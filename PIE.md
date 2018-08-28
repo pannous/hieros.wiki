@@ -66,9 +66,9 @@ Haplogroups of the Egyptian population:
 
 MtDNA haplogroups
 * [Haplogroup H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) Old Bask Baltic Alps Wales R0~H6=Bronze Age
-* [Haplogroup HV](https://www.eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sumeria Balkan Ukraine
-* [Haplogroup I](https://www.eupedia.com/europe/Haplogroup_I_mtDNA.shtml) Celtic Daghestan
-* [Haplogroup J](https://www.eupedia.com/europe/Haplogroup_J_mtDNA.shtml) J2 Anatolia, Caucasus, Persia (not Arab!) J2b Ural,Greek
+* [Haplogroup HV](https://www.eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sumeria Balkan Ukraine  
+* [Haplogroup I](https://www.eupedia.com/europe/Haplogroup_I_mtDNA.shtml) Neolithic Anatolia -> Europe (see N1a)   
+* [Haplogroup J](https://www.eupedia.com/europe/Haplogroup_J_mtDNA.shtml) J2 Anatolia, Caucasus, Persia (not Arab!) J2b Ural,Greek 
 * [Haplogroup K](https://www.eupedia.com/europe/Haplogroup_K_mtDNA.shtml) I18N GOBEKLI!, EU, Palestine/Kurds/Celts Caucasus  
 * [Haplogroup T](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) VINCA! VAN Sumeria Ural Udmurts  
 * [Haplogroup U2](https://www.eupedia.com/europe/Haplogroup_U2_mtDNA.shtml) Caucasus, Jordan!  U5 Sami U6 Marocco 
