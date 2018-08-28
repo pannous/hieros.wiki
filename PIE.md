@@ -66,7 +66,7 @@ Haplogroups of the Egyptian population:
 
 MtDNA haplogroups
 * [Haplogroup H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) Old Bask Baltic Alps Wales H6=Bronze Age
-* [Haplogroup HV](https://www.eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sumeria Balkan Ukraine R0~HV Arab!
+* [Haplogroup HV](https://www.eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sumeria Balkan Ukraine 
 * [Haplogroup I](https://www.eupedia.com/europe/Haplogroup_I_mtDNA.shtml) Neolithic Anatolia -> Europe (see N1a)   
 * [Haplogroup J](https://www.eupedia.com/europe/Haplogroup_J_mtDNA.shtml) J2 Anatolia, Caucasus, Persia (not Arab!) J2b Ural,Greek 
 * [Haplogroup K](https://www.eupedia.com/europe/Haplogroup_K_mtDNA.shtml) I18N GOBEKLI!, EU, Palestine/Kurds/Celts Caucasus  
@@ -77,9 +77,10 @@ MtDNA haplogroups
 * [Haplogroup X](https://www.eupedia.com/europe/Haplogroup_X_mtDNA.shtml) North Italy, Damaskus!, Maykop, Anatolia, Spain, Scotland!
 * [Haplogroup G](https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) "Luwian" Mediterranean: absent
 * [Haplogroup V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) Sami! HV0 Europe Berber Israel: absent/HV
-* Non-European haplogroups ~10% :
-* M Indian, Arab
+* Non-European haplogroups ~30% :
+* R0 Arab! see HV ≠ R1
 * [L](https://i.pinimg.com/originals/e8/3e/a5/e83ea568a53b810c0bb606d5b08776d0.png) Berber!, Elam, Ethiopian, Arab   
+* M Indian, Arab
 * Other, especially Arabian and African haplogroups are mostly ABSENT!
 
 
