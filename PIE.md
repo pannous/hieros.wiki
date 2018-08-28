@@ -59,4 +59,9 @@ A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍300
 
 Hitler maybe forever destroyed the opportunity for scientists to have a rational unpolitical discussion about finds like these in Ancient Israel (then called Galilee) : https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html
 
+Haplogroups of the Egyptian population:
+![image](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png)
+
+[Ancient Egyptians were closely related to Anatolian and Neolithic European populations](https://www.nature.com/articles/ncomms15694)
+
 We are all [human](Human)  
