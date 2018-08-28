@@ -65,7 +65,7 @@ Haplogroups of the Egyptian population:
 [Ancient Egyptians were closely related to Anatolian and Neolithic European populations](https://www.nature.com/articles/ncomms15694). Sub-Saharan and Arabian influences only became strong after the fall of the Roman Empire.
 
 MtDNA haplogroups
-* [Haplogroup H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) Old Bask Baltic Alps Wales H6=Bronze Age 
+* [Haplogroup H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) Old Bask Baltic Alps Wales R0~H6=Bronze Age
 * [Haplogroup HV](https://www.eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sumeria Balkan Ukraine
 * [Haplogroup I](https://www.eupedia.com/europe/Haplogroup_I_mtDNA.shtml) Celtic Daghestan
 * [Haplogroup J](https://www.eupedia.com/europe/Haplogroup_J_mtDNA.shtml) J2 Anatolia, Caucasus, Persia (not Arab!) J2b Ural,Greek
@@ -88,7 +88,8 @@ Y-DNA
 * [Haplogroup J2](https://www.eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Kura-Araxes!, Anatolia, Troy!, Italy, Maykop, Minoan
 * [Haplogroup N1c](https://www.eupedia.com/europe/Haplogroup_N1c_Y-DNA.shtml) Russian, Fin, Lithuania
 * [Haplogroup Q](https://www.eupedia.com/europe/Haplogroup_Q_Y-DNA.shtml) Sweden, Sicilly! Lyon/Genf!?
-* [Haplogroup R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Poland+Russia (Slaves) R1a-Z93 Hindukush! R0?? Z283:Germanic(Corded Ware) Z94:Iran+Mittani
+* [Haplogroup R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Poland+Russia (Slaves)
+* R0~H R1a-Z93 Hindukush!  Z283:Germanic(Corded Ware) Z94:Iran+Mittani
 * [Haplogroup R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) West Europe, Ireland, east of Ural, south Sahara, not Arab
 * [Haplogroup T](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Tigris, Syria, Southern Europe (≠T1)
 
