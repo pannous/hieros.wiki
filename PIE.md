@@ -71,4 +71,29 @@ Haplogroups and Connection see above
 [H5](https://tse4.mm.bing.net/th?id=OIP.VdG9fS0ucncMXSZQEldw_AHaFY)
 [H](https://www.zackvision.com/wp-content/uploads/2011/01/h.png) all
 [HV](https://i.pinimg.com/736x/84/ea/0c/84ea0c0efcefc63866c28b3fc5bee9cc.jpg)
+
+
+Y-DNA
+* [Haplogroup I1](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) VAN, Alban, FINƒ Scandinavian
+* [Haplogroup I2](https://www.eupedia.com/europe/Haplogroup_I2_Y-DNA.shtml) Neolithic Albania to Ukraine I2b=I2a2: German/Scot!
+* [Haplogroup J1](https://www.eupedia.com/europe/Haplogroup_J1_Y-DNA.shtml) Arab! Some southern Europe
+* [Haplogroup J2](https://www.eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Kura-Araxes!, Anatolia, Troy!, Italy, Maykop, Minoan
+* [Haplogroup N1c](https://www.eupedia.com/europe/Haplogroup_N1c_Y-DNA.shtml) Russian, Fin, Lithuania
+* [Haplogroup Q](https://www.eupedia.com/europe/Haplogroup_Q_Y-DNA.shtml) Sweden, Sicilly! Lyon/Genf!?
+* [Haplogroup R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Poland+Russia (Slaves) R1a-Z93 Hindukush! R0?? Z283:Germanic(Corded Ware) Z94:Iran+Mittani
+* [Haplogroup R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) West Europe, Ireland, east of Ural, south Sahara, not Arab
+* [Haplogroup T](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Tigris, Syria, Southern Europe (≠T1)
+
+MtDNA haplogroups
+* [Haplogroup H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) Old Europe: H1 Bask H3 Scandinavian H5 Estonia Alps Wales H6=Bronze Age <<
+* [Haplogroup HV](https://www.eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sumeria Balkan Ukraine
+* [Haplogroup I](https://www.eupedia.com/europe/Haplogroup_I_mtDNA.shtml) Celtic Daghestan
+* [Haplogroup J](https://www.eupedia.com/europe/Haplogroup_J_mtDNA.shtml) J2 Anatolia, Caucasus, Persia (not Arab!) J2b Ural,Greek
+* [Haplogroup K](https://www.eupedia.com/europe/Haplogroup_K_mtDNA.shtml) I18N GOBEKLI!, EU, Israel, Cyprus, Caucasus, Ireland/Dutch! "Palestines/Kurds/Celts?" 
+* [Haplogroup T](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) Udmurts VINCA! VAN Sumeria Ural <<
+* [Haplogroup U2](https://www.eupedia.com/europe/Haplogroup_U2_mtDNA.shtml) Caucasus, Jordan!  U5 Sami U6 Marocco 
+* [Haplogroup V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) Sami! HV0 Europe Berber Israel
+* [Haplogroup W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Finland + West Slaws + Coastal Cities!
+* [Haplogroup X](https://www.eupedia.com/europe/Haplogroup_X_mtDNA.shtml) North Italy, Damaskus!, Maykop, Anatolia, Spain, Scotland!
+
 We are all [human](Human)  
