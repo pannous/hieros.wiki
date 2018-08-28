@@ -62,6 +62,6 @@ Hitler maybe forever destroyed the opportunity for scientists to have a rational
 Haplogroups of the Egyptian population:
 ![image](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png)
 
-[Ancient Egyptians were closely related to Anatolian and Neolithic European populations](https://www.nature.com/articles/ncomms15694)
+[Ancient Egyptians were closely related to Anatolian and Neolithic European populations](https://www.nature.com/articles/ncomms15694). Sub-Saharan and Arabian influences only became strong after the fall of the Roman Empire.
 
 We are all [human](Human)  
