@@ -4,7 +4,8 @@ NUMBERS
 [𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count, compute[𓅯](𓅯)  
 
 [𓆎](𓆎) [𓅓](𓅓) [𓏜](𓏜) ∑ kommt : total up, amount to, complete, put an end to, pay (to), profit, duty  
-∑ compute, comme, kommt zu ... macht Zusam[men](Menge), Summe, count, compter ⇔ censor  
+∑ compute, comme, kommt zu ... macht Zusam[men](Menge), Summe, count, compter ⇔ censor    
+[[𓎸]] common Kommun Khnum (unite)  
 
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history they seem to be similar to:  
 
@@ -111,7 +112,7 @@ Extra:
 [𓏠](𓏠) Menge manche number many mega much macha 𓉻𓂝[𓄿](𓄿)𓏜 Acha ⇔ [𓆈](𓆈)  
 [𓏶](𓏶) 𒈦 Mas Maß ⇔ more moore [𓃶](𓃶) Gut 𒇻 goat 𒈧 encore [𓋹](𓋹)  
 
-Add An 𒀭 * multi 𒀯  
+Add An 𒀭 * multi *** 𒀯  
 Half 𒄬/2 Demi  𒈹 MathemaTheia  
 Plus ++ 𒉺 polys phyle viele  
 Reziprok 𓂋=1/x   𓂋/[𓎛](𓎛) 1/∞  
@@ -177,6 +178,8 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 𐩱	1000  alef vs 𐩪 	satsa  (al liliv?)  
 
 10 1*10 IO vs 𐩲𐩽 1+10 a 11  
+
+森 	もり 	mori  multi 𒀯 
 
 
 𒍣𒈨𒌍 napišātum [☾☾☾](☾☾☾) 𒌍 šeššig 30 thirthyg dreißig|3☾ drei-si vs 60!!  
