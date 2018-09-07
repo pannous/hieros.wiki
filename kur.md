@@ -60,6 +60,8 @@ KUR international mega root of urbanization (and Egyptian variants)
 起 qǐ®	rise/raise  
 谷 gǔ® corn grain  
 窟 kū®  cave < cavern ~ coole  	酷 kù Kuhle / HöhLe LaGer  库 kù®  secure-room  
+​开 kāi ^ 四​开 sìkāi quart
+由 yóu® Ur-Sache!
 屈 qū®um krumm curved quer
 曲 qǔ®va curved kurwa🎜 … choir…
 苦 kǔ kummer(lich) 枯 kū karg  
@@ -170,7 +172,9 @@ ZA 𒍝 𓏏𓎡𓍿 thy zain : your ⇔ teu/ton?
 K-B-R / G-B-R (Gebirge, gabre, gebail, Giebel, Gipfel) ->   
 K-V-R [[cover]] KVRN cavern 𓍿 𓊪 𓎛 𓏏 saver salvat temphel? 𓏏 𓊪 𓎛 𓉐  
 K-R-T / G-R-T Grotte 𓈎 𓂋 𓂋 𓏏 𓂂 (cavern)  
-M-R-T (cave)  … מערת  Malat  
+M-R-T (cave)  … מערת  Malat   
+
+C-R-C-L גִּלְגַּל רְפָאִים‬ Gilgal? Wheel indeed!!!
 
 har = cardō “hinge” Scharnier 閃 shǎn shine <> henge?   
 Kur Kopper Kuppel! P=R/P
