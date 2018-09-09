@@ -42,19 +42,19 @@ Danube copper kings conquering the world.
 
 Only recently has the Caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artifacts from Sumer than the rest of the whole Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. Central to this revolution were a bag of inventions, including *metallurgy*, *brewing*, proto-*writing*, *kingship* and the ***sail*** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls, donkeys or horses appeared about the same time. This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) reached Egypt comparatively late, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. History often progresses in rising tides, but sometimes it spills over the world like a tsunami. Still this new dramatic wave reached remote China a thousand years later, the real push there came with the chariots.  
 
-# Inventions 
+# Inventions  
 
-Central to the chalcolithic revolution were a bag of inventions, including **metallurgy**, **brewing**, proto-*writing*, **kingship** and the **sail** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls, donkeys or horses appeared about the same time. Trade exploded in the so called [secondary products revolution](https://en.wikipedia.org/wiki/Secondary_products_revolution): Industrial **milk**, **wool** **wheel** and **wine** production, the first **leather** shoes in Europe and Armenia…
-<!-- **CHEESE!** -->
-![](http://www.irregularminiatures.co.uk/images6/OXcart.jpg)
+Central to the chalcolithic revolution were a bag of inventions, including **metallurgy**, **brewing**, proto-*writing*, **kingship** and the **sail** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls, donkeys or horses appeared about the same time. Trade exploded in the so called [secondary products revolution](https://en.wikipedia.org/wiki/Secondary_products_revolution): Industrial **milk**, **wool** **wheel** and **wine** production, the first **leather** shoes in Europe and Armenia…  
+<!-- **CHEESE!** -⇨  
+![](http://www.irregularminiatures.co.uk/images6/OXcart.jpg)  
 
-This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) reached Egypt comparatively late, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. 
+This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) reached Egypt comparatively late, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC.  
 
 In in Jiroft, south Iran, a 5000 year old woman with a golden eye implant was [discovered](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). With an outstanding 1.82 m (6 feet) she was much taller than ordinary women of her time (⋍3000BC). We anticipate that genetic tests will show that she was indeed part of the proto-indo-european founding stock. In the mean time we have new finds of [blue eyed immigrants](https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html) bringing bronze to Galilee, red haired mummies in Egypt (Ramses and Gebelein), and a landmark study of [mummy DNA](https://www.nature.com/articles/ncomms15694), revealing that Egyptians where **closest related to Copper Age European**, Anatolian and Levant cultures:  
 ![](https://user-images.githubusercontent.com/516118/44733984-5295b180-aad8-11e8-84a4-e49911efcbdd.png)  
-Genetic affinities of el-Meleq mummies from New Kingdom {[Nature Communications May 2017](https://www.nature.com/articles/ncomms15694)}
+Genetic affinities of el-Meleq mummies from New Kingdom {[Nature Communications May 2017](https://www.nature.com/articles/ncomms15694)}  
 
-Further East the Copper Age quickly spread via [[Maykop]] and Sumeria to Susa/Iran and by 4000BC had reached [[Mehrgarh]], the gate of the Indus Valley civilization: The oldest known example of the lost-wax technique comes from a 6,000-year-old copper, wheel-shaped amulet found at Mehrgarh, Pakistan. On their way they picked up the technology of **channel** building, a most important addition to their already impressive technological bag of inventions. The brotherhood of copper kings should soon apply it to many renowned rivers.
+Further East the Copper Age quickly spread via [[Maykop]] and Sumeria to Susa/Iran and by 4000BC had reached [[Mehrgarh]], the gate of the Indus Valley civilization: The oldest known example of the lost-wax technique comes from a 6,000-year-old copper, wheel-shaped amulet found at Mehrgarh, Pakistan. On their way they picked up the technology of **channel** building, a most important addition to their already impressive technological bag of inventions. The brotherhood of copper kings should soon apply it to many renowned rivers.  
 
 The roots of the Persian language came via the region of Elam, south Iran, with its capital Susa on the eastern border of Sumeria. Strikingly, the cultural artifacts of Egypt and Susa were nearly identical:  
 
@@ -116,21 +116,19 @@ With this alphabet, which linguist deciphered 200 years ago, and which only rece
 
 One cognate match might be coincidence, especially one with so few syllables, a whole cluster of words hints at connections which need refreshed investigations:  
 
-[𓄝](𓄝) is usually transcribed as #st and has the following usages:  
-𓋴 𓄝 𓏏 𓏏 [𓁐](𓁐) Satis (goddess)  S+𓄝+t+t(h)  
-𓋴 𓄝 𓏏 𓌕 𓂡 shoot  s+𓄝+t  
-𓋴 𓄝 𓏏 𓊮 set (fire)  s+𓄝+t  
-𓋴 𓄜 𓏏 𓃒 schüttern, stained (dabbled)  
-𓋴 𓄝 [𓅂](𓅂) [𓌙](𓌙) 𓀀 aSiat  
-𓄝 𓏏 𓏏 𓐎 𓏥 shooting pains  
-𓄝 𓏏 𓏏 𓈇 𓏤 ground : Schotter stones [𓊌](𓊌)  
-𓄝 𓏏 [𓁹](𓁹) stare : “st+t+eye{ir}”  
-𓄝 𓏏 𓇋 𓇋 𓈗 pour (water) : “shty” schütt, shed  
-𓅱 𓋴 𓈙 𓏏 𓈗 urine : 1. wasshed ⇔ water 2. us-shit (aus-scheid / aus-schütten)  
-[𓈗](𓈗) 𓇋 𓇋 𓏏 𓈗  urine שֶׁתֶ schütten  => 𓈗=sea?  𓈗=𓅱𓋴𓈙 Wasser w.s.sh'  
-𓋴 𓄞 𓂧 𓍼 sheath: Scheide  
-𓄞 𓂧 [𓊌](𓊌) vulva: [Scheide](https://dict.leo.org/englisch-deutsch/Scheide)  
-…  
+Remember the Persian words for mother and father?  
+Here are the (deified) Egyptian variants:  
+
+hieroglyphs|transcribed|suggested|english  
+--|--|--|--  
+[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |𓊪=P 𓏏=T [𓇯](𓇯)=Air|Photair|Sky Father  
+[𓇋](𓇋)𓏏𓆑𓀀 |[𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 | ★feathav  | father  
+[𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |𓅓=M 𓅱=ⲱ 𓏏=t|  Muta (Gaia)|Mother (Nature)|  
+[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)|𓈖=N 𓏏=T 𓂋=R 𓏯| Nνture| (Mother) vulture |  
+[𓅭](𓅭)| sA' | [χήν](Genesis) x̌aŋ| son  
+[𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAta/[δ](demi)Ata ?|daughter 𓅭=duck𓏏=ta  
+
+Because the original phonetics are impossible to reconstruct, the suggested reading must be consumed with fine Sahara salt (though not arbitrary).  
 
 We subscribe to the [idea](Eurasian) that central words of frequent use and large semantic clusters have a much lower probability of mutating than other words, similar to ultra-conserved genes. Especially if they are codefied as those words that had a glyph of their own.  
 
@@ -152,20 +150,41 @@ Glyphs|letters|cognate|meaning
 𓈎𓄿𓇋𓇋𓈒𓏥 |   q+air+y+[𓈒](𓈒)+[𓏥](Plural)}|grains / corn|grains  
 𓈎𓄿𓅱[𓊎](𓊎)|𓈎q 𓄿air 𓅱wun|cairn|cairn  
 [𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠)|q+air+wu+t|great(f.)|great,big …  
+𓈎 𓌳 𓄿 𓌙 𓅯 𓏜|q+m+air+iang|qvmerang|boomerang 𓌚  
 𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γsh like giant |giraffe  
+𓈖𓄓𓋴𓂋𓀁|‘n+Γ+r|⋍anger|anger  
+[𓃀](𓃀)[𓃀](𓃀)|*BT|ⲃϯ bidha beide|both 2  
+[[𓃀]][[𓈞]][[𓄑]] |b+*in+ze||bronze, brass, ⲃⲁⲣⲟⲧ  
+𓃀 𓇋 𓄿 𓅱 𓊌 𓏥|b+i+A+wn+s|bronze|brass, ⲃⲁⲣⲟⲧ  
+𓃀 𓇋 𓈅 𓄑 𓊌 𓈓|b+i+𓈅+za+s|⋍bronze|bronze  
+𓂋 𓋴 𓌘 𓁹|r+s+𓌘𓁹|rise|wake  
+𓂝 𓈎 𓂭 𓂭 𓏜|a+qr+𓂭𓂭𓏜||accurate  
+𓃀 𓇋 𓎡 𓅅 𓊛|bik|beak,bug|Harbicht, falkon-ship  
+𓃀 𓇋 𓈖 𓅪|b+ei+n|bane|evil  
+𓂧 𓊪 𓏏 𓊛|Ϫipot||ship/boat  
 [𓅓](𓅓)𓏱[𓏏](𓏏)|M+𓏱+t|mord,mortal,moot|die …  
 [𓂜](𓂜)[𓈖](𓈖)|N.n|None, mano, no, nay|none, no, …  
 [𓂜](𓂜)[𓏏](𓏏)|not, nada, njet|no, not, …  
-[𓂓](𓂓)𓂓|Ka| ★kwerkar: werk, ergo …| kar = work in Persia  
-[𓊖](𓊖)|[sic](sic)| ★Court| city quarters  
-[𓄣](𓄣)|see [𓄣](𓄣) |Heart / Lieb| heart  
-[𓉡](𓉡)|[𓉗](𓉗)hut+[𓅃](𓅃)hor(us)|Hathor|Hathor  
+[𓂓](𓂓)𓂓|Ka| ★kwerkar| kar = work in Persia  
+𓊪 𓊃 𓈙 𓏴|p+ṣ+ṡ|pass|pass,part,devide  
+𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥|p+ṣ+ṡ+t+𓏴|Posten|portion  
+𓉔𓂋𓅱𓇳𓏤|Ho+r+u|hour/jour|hour / day  
+𓈖 𓍇 𓏌 𓁹|nvιδur|videor,nadzar|see  
+𓎛 𓄿 𓏏 𓏮 𓄣|H+ar+t|heart|heart (vs Lieb♡)  
 [𓉗](𓉗)|ht|1. hut  2. die Hut|1. house 2. protection ⇔ hotel...  
+[𓉡](𓉡)|[𓉗](𓉗)hut+[𓅃](𓅃)hor(us)|Hathor|Hathor  
 [𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |top.hut| Obhut |roof  
-𓉗|suggested ht=>| ★quarters| [𓊖](𓊖) see [Numbers](Numbers)  
-𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪|(q)hout𓏥 (g)veryt|House Gvreat|(Law) Courts "Great House"  
+𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪|hout𓏥 (g)veryt|House Gvreat|(Law) Courts "Great House"  
 𓉗𓏏𓏏𓈉|hut.t.t|die Hütte| mine  
-𓈎𓅱𓂋𓏤|𓈎q 𓅱u r𓂋𓏤 qur𓏤|𓉗,quarry,chyros |gold miner  
+[[𓎡]][[𓄿]][[𓊪]][[𓄿]]|c+A+ph+A|cover חפז châpha  
+[[𓎛]][[𓆰]][[𓈖]][[𓏌]][[𓏲]]𓈗 𓈘 𓈇 𓏤|Ḫ+n+𓏲|قناة|canal, channel  
+[[𓈎]]𓅱𓂋𓏤|𓈎q 𓅱u r𓂋𓏤 qur𓏤|𓉗,quarry,chyros |gold miner  
+[[𓋴]][[𓍿]][[𓎤]]|𓋴𓌢𓈖𓂉|scent|smell  
+[[𓋴]]𓆓 𓎛 𓂾|s+S+Ḫ+𓂾|Schienbein|shin-bone,ⲥⲏⲃⲓ,shank,الساق  
+[[𓉐]][[𓂋]][[𓏏]]𓍁 𓈓|P-R+R+T|phárat,φρούτ,Brut|fruit,offspring  
+[[𓂧]][[𓄿]][[𓃀]][[𓆳]]|D+air+b|Traube|figs/fruits/vines  
+[[𓏏]][[𓈖]][[𓌰]][[𓅓]][[𓅱]]𓇰|d+n+… dunkel/tenebre/temnota|dark  
+[[𓋴]][[𓃀]][[𓇋]][[𓏏]][[𓎸]][[𓄑]]|S+b+i+t+𓄑|Spitzen/Späße|shenanigans,mirth  
 [𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥)[𓃒](𓃒)|H+AI+R+D+[𓏥](𓏥)|Herden|herds  
 
 Is this all a German hoax from the 19th century? The alphabet and the standard reading of signs were developed by French, English and Semitic scholars, so it all seems genuine.  
@@ -207,21 +226,8 @@ Given the antiquity of Sanskrit and its astonishing similarity to western langua
 The influence of written letters on spoken vernacular has probably been underestimated.  
 Ever repeating recitations can preserve or shift whole languages.  
 
-Remember the Persian words for mother and father?  
-Here are the (deified) Egyptian variants:  
 
-Because the original phonetics are impossible to reconstruct, the suggested reading must be consumed with fine Sahara salt (though not arbitrary).  
-
-hieroglyphs|transcribed|suggested|english  
---|--|--|--  
-[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |𓊪=P 𓏏=T [𓇯](𓇯)=Air|Photair|Sky Father  
-[𓇋](𓇋)𓏏𓆑𓀀 |[𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 | ★feathav  | father  
-[𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |𓅓=M 𓅱=ⲱ 𓏏=t|  Muta (Gaia)|Mother (Nature)|  
-[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)|𓈖=N 𓏏=T 𓂋=R 𓏯| Nνture| (Mother) vulture |  
-[𓅭](𓅭)| sA' | [χήν](Genesis) x̌aŋ| son  
-[𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAta/[δ](demi)Ata ?|daughter 𓅭=duck𓏏=ta  
-
-Crazy, but possible: The suspicious looking 𓅭=duck is part of the [Indo-European vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary), i.e. in Persian duck = ordak . If nothing else, a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact, given its relative simple [Grammar](Grammar) and it's central position in the language families, every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible.  
+Crazy, but possible: The suspicious looking 𓅭=duck in the word 𓅭𓏏 daughter (𓅭=duck𓏏=ta) is part of the [Indo-European vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary), i.e. in Persian duck = ordak . If nothing else, a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact, given its relative simple [Grammar](Grammar) and it's central position in the language families, every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible.  
 
 … common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = son of the sun = ★sonray?  
 
