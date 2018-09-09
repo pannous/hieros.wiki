@@ -47,25 +47,33 @@ KUR international mega root of urbanization (and Egyptian variants)
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange
 〇 clear pure bei.de Hei vs Hel
 
+口 kǒu®
 古 Gǔ geo ♁ gero ghier 𓄤 gvair  
-扩 kuò® grow  
-丘 qiū® KUR grave Kurgan cairn Kugel 球 qiú 孔​丘 Kǒng Qiū Konquerer Konfuzi!? 秋 qiū kHerbst COURT  
+囚 qiú® KUR Kerker JURA  (口人kǒurén)
 區 qū® 区 Kur district country cir-3 vs qvrt-4 :
-器 qì®™ Gerät gear *kʰrɯd 그릇 geureut QED jar crater gratia™  
+器 qì®™ gear Gerät *kʰrɯd 그릇 geureut QED  
+巨 jù®  kîr gú® great 
+丘 qiū® KUR grave Kurgan cairn 
+谷 gǔ® corn grain  
+扩 kuò® grow 
+豪 haó 浩	haò 好 haǒ huge great
+秋 qiū® kHerbst COURT  
 家 jiā gear -ier  
 果 guǒir 과일 gourd ⛒ guava gvruit fruit  
-囚 qiú® KUR Kerker JURA  
-구 GU® ⛒ Kugel (ball, balloon [[𓇷]][[𓇸]]) ¬soccer 축구공 golf 열 your jour jur jeu joy 球 qiú:         
-求 qiú® court query <> shire 水 
+求 qiú® court query <> shire 水  
+球 qiú® ⛒ Kugel <> jouer jour jur jeu joy           
+구 GU® ⛒ Kugel (ball, balloon [[𓇷]][[𓇸]]) ¬soccer 축구공 golf 열  
 起 qǐ®	rise/raise  
-谷 gǔ® corn grain  
 窟 kū®  cave < cavern ~ coole  	酷 kù Kuhle / HöhLe LaGer  库 kù®  secure-room  
-​开 kāi ^ 四​开 sìkāi quart
-由 yóu® Ur-Sache!
-屈 qū®um krumm curved quer
-曲 qǔ®va curved kurwa🎜 … choir…
+​开 kāi ^ 四​开 sìkāi quart  
+由 yóu® Ur-Sache!  
+曲 qǔ®va curved kurwa🎜 … choir…  
+古 Gǔ geo ♁ gero ghier 𓄤 gvair  
 苦 kǔ kummer(lich) 枯 kū karg  
-器官 qì'guān=Organ <> 犬 quǎn 狗gǒun 4 Canopic jars 器
+屈 qū®um krumm curved quer
+器官 qì'guān=Organ <> 犬 quǎn 狗gǒun 4 Canopic jars 器 crater gratia™  
+孔​丘 Kǒng Qiū Konquerer Konfuzi!?    
+
 
 거리 Gøri 𓊖 court quarters / city grid …  
 고리 GORI〇 [[𓋪]] ring 🕭🔔铃 [[𓋪]]líng 〇 = ø 0.0 <> 𓂝𓂝𓋪 Armreiƒ/Ohrring (ear-ring) 𓂝𓅱𓂝𓅱𓋪 <> [[rund]]    
