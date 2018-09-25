@@ -150,7 +150,7 @@ Glyphs|letters|cognate|meaning
 𓈎 𓌳 𓄿 𓌙 𓅯 𓏜|q+m+air+iang|qvmerang|boomerang 𓌚  
 𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γsh like giant |giraffe  
 𓈖𓄓𓋴𓂋𓀁|‘n+Γ+r|⋍anger|anger  
-[𓃀](𓃀)[𓃀](𓃀)|*BT|ⲃϯ bidha beide|both 2  
+[𓃀](𓃀)[𓃀](𓃀)|*BT|ⲃϯ beide podes|both feet
 [[𓃀]][[𓈞]][[𓄑]] |b+*in+ze||bronze, brass, ⲃⲁⲣⲟⲧ  
 𓃀 𓇋 𓄿 𓅱 𓊌 𓏥|b+i+A+wn+s|bronze|brass, ⲃⲁⲣⲟⲧ  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓|b+i+𓈅+za+s|⋍bronze|bronze  
@@ -160,7 +160,7 @@ Glyphs|letters|cognate|meaning
 𓃀 𓇋 𓈖 𓅪|b+ei+n|bane|evil  
 𓂧 𓊪 𓏏 𓊛|Ϫipot||ship/boat  
 [𓅓](𓅓)𓏱[𓏏](𓏏)|M+𓏱+t|mord,mortal,moot|die …  
-[𓂜](𓂜)[𓈖](𓈖)|N.n|None, mano, no, nay|none, no, …  
+[𓂜](𓂜)[𓈖](𓈖)|N.n|None, mano, nein|none, no, …  
 [𓂜](𓂜)[𓏏](𓏏)|not, nada, njet|no, not, …  
 [𓂓](𓂓)𓂓|Ka| ★kwerkar| kar = work in Persia  
 𓊪 𓊃 𓈙 𓏴|p+ṣ+ṡ|pass|pass,part,devide  
