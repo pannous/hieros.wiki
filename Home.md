@@ -138,7 +138,7 @@ It is impossible to reconstruct the exact phonetic reading, which probably varie
 
 Glyphs|letters|cognate|meaning  
 --|--|--|--|  
-[[𓂧]][[𓈙]][[𓂋]][[𓏏]][[𓈉]]|d.š.r.t|desert|desert (red stones)  
+[[𓂧]][[𓈙]][[𓂋]][[𓏏]][[𓈉]]|d.š.r.t|desert|desert/dashred(red-stones)  
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋)|[𓌹](𓌹)+M+R|Amur marry|admire love …  
 [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨 |b+i/e+𓅱[𓆤](𓆤)|Biene|bee  
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) |b+𓇜+n| bien ⇔ bonbon|sweet  
