@@ -168,7 +168,7 @@ Glyphs|letters|cognate|meaning
 𓉔𓂋𓅱𓇳𓏤|Ho+r+u|hour/jour|hour / day  
 𓈖 𓍇 𓏌 𓁹|nvιδur|videor,nadzar|see  
 𓎛 𓄿 𓏏 𓏮 𓄣|H+ar+t|heart|heart (vs Lieb♡)  
-[𓉗](𓉗)|ht|1. hut  2. die Hut|1. house 2. protection ⇔ hotel...  
+[𓉗](𓉗)|h.t|1. hut  2. die Hut|1. house 2. [protection](hotel)
 [𓉡](𓉡)|[𓉗](𓉗)hut+[𓅃](𓅃)hor(us)|Hathor|Hathor  
 [𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |top.hut| Obhut |roof  
 𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪|hout𓏥 (g)veryt|House Gvreat|(Law) Courts "Great House"  
