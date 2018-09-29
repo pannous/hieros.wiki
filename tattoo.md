@@ -1,1 +1,1 @@
-[[tattoos]]
+[[tattoos]] [[title]]
