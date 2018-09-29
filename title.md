@@ -1,5 +1,5 @@
 
-𓏏 𓇋 𓏏 𓂅||(written) sign| title, tattoo <> statue, status, statut :  
+𓏏 𓇋 𓏏 𓂅||(written) sign| title, [[tattoo]] <> statue, status, statut :  
 𓏏 𓅱 𓏏 𓀾||statue, image, figure, likeness| sTatue  
 𓏏 𓇋 𓏏 𓂇||image, form, shape, figure, design, (written) sign|चित्र- (chitra-) picture ⇔ title!
 
