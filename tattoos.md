@@ -5,3 +5,6 @@ They can be found with many copper bearing Kings and individuals but no other co
 
 𓏏 𓇋 𓏏 𓂅  title, tattoo  
 𓏏 𓅱 𓏏 𓀾   statue, image, figure
+
+indeed predigested time there were recognisable patterns of power in tattoos as well as in images:
+ssss zzzz 𓋾𓋿𓌀  
