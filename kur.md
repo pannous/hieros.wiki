@@ -1,6 +1,6 @@
 KUR international mega root of urbanization (and Egyptian variants)  
 
-𓊖 √qvr(t)² ⊕  
+𓊖 √QVR(t)² ⊕  < G-B-R 🏔
 
 [𓀠](𓀠) qR(t) heigh(t)⋍great 𓈎𓄿𓏏𓀠  চওরা  
 [[𓅨]] very great [[𓅨]]𓂋𓏏 √gVrt  
