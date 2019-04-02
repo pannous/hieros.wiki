@@ -1,5 +1,5 @@
-𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 qnjt ... 𓈎𓈖[[𓍔]] gün [[𓇳]] ~ jaune [Sonne🌞]
-<>  
+𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 qnjt ... 𓈎𓈖[[𓍔]] gün [[𓇳]] ~ jaune [Sonne🌞] <> 
+𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 |yellow| ~ ξανθός (xanthós) Ξανθός <> citron κίτρινος ˈcitrinos  
 𓈎 𓈖 | qurin|green-yellow 🌄 sarah [[𓇳]]:  
 𓎡 𓄿 𓅱|cárvn|GREEN/GRÜN|κρῑ́νω/gxun/초록/𒊬kiri.on/𒊬šar/sharun
 
