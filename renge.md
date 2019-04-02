@@ -1,2 +1,2 @@
-color [[range]] 
+color [[range]] rank renk
 [[orange]] 
