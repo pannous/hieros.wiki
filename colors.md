@@ -2,13 +2,19 @@
 𓎗 white #wD word writ weavt reeft mwoD mot@French  
 𓋑  wHUT white hat (#HDT)  
 𓌉 white rute #HD  
-𓍿 𓅓 𓋴 𓏞||red, ruddy, violet|kırmızı <> Kirsch karmir karim chroma carnelian carne (skin/meat)
-𓐍 𓋴 𓃀 𓆓 𓈒 𓏥||lapis lazuli|caspic ore @ Caspian
-𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|
-𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)|
-𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue, colour, blue mineral ?|iridescent 파리 푸른 pearl ~white ←
-𓇋 𓁹 𓏏 𓏏 𓏊||milk| ferment?
-𓇋 𓂋 𓏏 𓏏 𓏈||milk|←? yourthe / Fetter ⇔ butter / Euter Eiter / blue
+𓍿 𓅓 𓋴 𓏞|kırmızı|red, ruddy, violet| kırmızı <> Kirsch karmir karim chroma carnelian (skin/meat)  
+𓎡 𓄿 𓅱|carun|GREEN/GRÜN| gwyrdd@cym!!  
+𓃀𓆓𓂂 > blue  نيرو  
+𓃀𓂧 > black  
+𓐍𓋴 > kara > gray  
+𓐍𓋴 > kék = blue @ HUN  
+𓐍 𓋴 𓃀 𓆓 𓈒 𓏥||lapis lazuli|caspic ore @ Caspian <> azul azur أزرق 'azraq <> iraq=green  
+𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|  
+𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)|  al'bastru 𓃀 𓆓 𓂂 @Romanian 
+𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue| iridescent <> iris cyan? žìlas  
+𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue, colour, blue mineral ?|iridescent 파리 푸른 pearl ~white ← mavi[t]  ???  
+𓇋 𓁹 𓏏 𓏏 𓏊||milk| ferment?  
+𓇋 𓂋 𓏏 𓏏 𓏈||milk|←? yourthe / Fetter ⇔ butter / Euter Eiter / blue  
 
 
 ⚫ kara kala : black color 𓐍 汚い ki'tan  
