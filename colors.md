@@ -1,3 +1,9 @@
+
+https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian 
+
+Many hieroglyphs are coloured, though the paint has worn off most stone inscriptions. Colors vary, but many glyphs are predominantly one colour or another, or a particular combination (such as red on the top and blue on the bottom). In some cases, two graphically similar glyphs may be distinguished solely by colour, though in other cases it's not known if the choice of colour had any meaning.
+
+
 𓌈  𓏏 mwhite mweißel  
 𓎗 white #wD word writ weavt reeft mwoD mot@French  
 𓋑  wHUT white hat (#HDT)  
@@ -18,22 +24,60 @@
 𓇋 𓂋 𓏏 𓏏 𓏈||milk|←? yourthe / Fetter ⇔ butter / Euter Eiter / blue  
 
 
-https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian 
-
-Many hieroglyphs are coloured, though the paint has worn off most stone inscriptions. Colors vary, but many glyphs are predominantly one colour or another, or a particular combination (such as red on the top and blue on the bottom). In some cases, two graphically similar glyphs may be distinguished solely by colour, though in other cases it's not known if the choice of colour had any meaning.
+𓈍 crown chroma ~ x*range rain-bow
 
 ⚫ kara kala : black color 𓐍 汚い ki'tan 黒 kuro काली kaalee сиёҳ কালো kalo
+𓈎 kara kala kaspian blue(que)
 𓐍 grau ≠ chrome chroma carne(skin/meat) 黒 kuro 灰色 haiiro hēi
-🍏 gouron 果 grün ⇔ grass *range  
-𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン
+𓐍 graun Green [[https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍]] 
+𓎡 carun Green 
+𓍿 carun Green <> cyan
+🍏 gouron 果 grün ⇔ grass *range 
+𓎛 𓆰 𓈖  green Hrn
+𓆰 Hrn green
+𓇉 Hr green / noire?
+𓆼 ChA green
+𓇋 green !? <>
+𓆭 green verd vs red
+𓏭 blue vs 𓇌 𓎛 𓇋 𓐍 green
+𓈙 pool blue 𓈜 𓈛 vs schwatt 
+𓊪  pool 青 (ao) blau/green!
+
+𓅱 Huhn 🐤 huáng 黄黃焕
+𓍃 Schlitten tan den = oxi ~ 赤 aka rot<>not
+𓂝 dan 丹 tan tain dar der(red) 
+𓂧 dar der(red) ^^ 
+𓂧 'chir ~ 赤 aka 
+𓂧 'chir kir 🔴 🍎 vs 
+𓇳 red sun-rad 🔴 
+𓃀 red? but!? body color
+𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン  
+𓋴 𓊃 crimson red
+𓎼 grimson red 
+𓎼 axe 🔺 𓎼 赤 あか aka® ? 
+𓂋 orange? 🔸 -> red
+𓂋 rot core-mouth CRMTH ^^  vs 
+𓐍 charamde chromet KMT 'ballque'?
+𓐍 kry 🍏 gray-green
 🍎 gourd  果 red karim kirsche kırmızı 𓍿𓅓𓋴𓏞 果水 guǒrshui  
 💗 cared cardi coeur carne(skin/meat) kırmızı 𓍿𓅓𓋴𓏞 肉 ròu.de red ⇔ tan 卵  
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange ƒ: sharad 🌞 💥  
 𓊖  赤 あか aka® ocre @ acre ⇔ 田,町,思,留,略,番 tian tan 丹 dunkel  
-〇 kyro:ice,snow clear pure bei.de Hei vs Hellicht  
+〇 kyro:ice,snow clear pure bei.de Hei vs Hellicht 🔵 vs 𓐍 kry 🍏 gray-green 
 🌣 cara clara sharad 🌞 shine ☼ sun 🌞 sonne jaune  
 𓇯 Patara PaRang = blue Assur Azur!  
-
+𓉔 Blue beith bhau 青 (ao) <> hei? / huang : orange @wenzel
+𓏏 	Blue <> ptoma=bread?
+𓋹 sank cyan ankerun : green
+𓎿 base/vase black+red :(
+𓏌 urn/noir black (+red :())
+𓌀 𓌁 𓋾 giraffe cepter -> yellow chryo  hexa vs 赤 
+🍋lemon le moon (yellow color) vs  
+🍋lemon = harbor ⇔ almond (shape+color)  
+𓇹 𓇺 🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold   
+𓇺 Iahn Janus jaune (yellow)	
+𓈐 rod RGB! :(
+	
 SuRa[𓇳](𓇳) Suri=yellow ⇔ sur:yellow-green sar:green azur:green-blue!  
 zař زهڕ gold  
 zeř ڕز gold  
@@ -85,9 +129,6 @@ Schwan swan gwen = white
 𓄤 𓆑 𓂋 𓉴 schön/shine:fair⇔phis/weiß  
 
 54	fruit 	果物 	くだもの 	kudamono	Gourdamon!果木 🌔🍋 木.da.ment	thing of tree!!  
-🍋lemon le moon (yellow color) vs  
-🍋lemon = harbor ⇔ almond (shape+color)  
-🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold   
 
 Watercolors shuiro>水色 se/iro = color/range/jronj/
 
@@ -101,7 +142,7 @@ Watercolors shuiro>水色 se/iro = color/range/jronj/
 黄色 (kiiro) chyro gold/gelb クリーム色 (kurīmuiro)
 水色 (mizuiro) mwasser ~ blue shuiro>色 se/iro = color
 緑 (midori) mwood/tree : green  [iro=color]
-クリーム色 (kurīmuiro) chyro-green cremate
+クリーム色 (kurīmuiro) chyro-green cremate 𓅓 Yellow-green
 インジゴ (injigo) indigo ~
 菫色 (sumireiro) violet 
 
