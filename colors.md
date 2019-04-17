@@ -17,6 +17,10 @@
 𓇋 𓂋 𓏏 𓏏 𓏈||milk|←? yourthe / Fetter ⇔ butter / Euter Eiter / blue  
 
 
+https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian 
+
+Many hieroglyphs are coloured, though the paint has worn off most stone inscriptions. Colors vary, but many glyphs are predominantly one colour or another, or a particular combination (such as red on the top and blue on the bottom). In some cases, two graphically similar glyphs may be distinguished solely by colour, though in other cases it's not known if the choice of colour had any meaning.
+
 ⚫ kara kala : black color 𓐍 汚い ki'tan  
 𓐍 grau ≠ chrome chroma carne(skin/meat)  
 🍏 gouron 果 grün ⇔ grass *range  
@@ -73,6 +77,7 @@ Schwan swan gwen = white
 
 𓇳 Hel hell hue 划 huà 画 huà (art) stroke s'dreck  
 𓇳 Hell hell ⋍ 𓎛  𓌈  𓆓  𓇶 white, bright ⇔ eyen 𓌈𓂂 oyn onion moyl 𓌈𓆓 milk mace 𓌈𓏤 mweiß Meissel 𓌈  𓏤  𓉐  Messe Muse  𓌈  𓏤  𓉐  𓅁 (bird - chapel)  
+
 
 [𓏠](𓏠)𓈖 Mauern (enclosures)  Mem-phis = "mauern-weiß" = white-walls 𓏠𓈖  
 𓄤 𓆑 𓂋 𓉴 schön/shine:fair⇔phis/weiß  
