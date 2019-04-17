@@ -7,7 +7,7 @@
 𓊪 pao ~ 青 (ao) blau / lü 绿
 𓃀𓆓𓂂 > blue  نيرو  
 𓃀𓂧 > black  
-𓐍𓋴 > kara > gray  
+𓐍𓋴 > kara > gray > cir 𓐍 > sahrā > siyah > schwarz أسود‎, سوداء‎ ʾaswad sawdāʾ Schwatt
 𓐍𓋴 > kék = blue @ HUN  
 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥||lapis lazuli|caspic ore @ Caspian <> azul azur أزرق 'azraq <> iraq=green  
 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|  
@@ -22,7 +22,7 @@ https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian
 
 Many hieroglyphs are coloured, though the paint has worn off most stone inscriptions. Colors vary, but many glyphs are predominantly one colour or another, or a particular combination (such as red on the top and blue on the bottom). In some cases, two graphically similar glyphs may be distinguished solely by colour, though in other cases it's not known if the choice of colour had any meaning.
 
-⚫ kara kala : black color 𓐍 汚い ki'tan 黒 kuro काली kaalee
+⚫ kara kala : black color 𓐍 汚い ki'tan 黒 kuro काली kaalee сиёҳ কালো kalo
 𓐍 grau ≠ chrome chroma carne(skin/meat) 黒 kuro 灰色 haiiro hēi
 🍏 gouron 果 grün ⇔ grass *range  
 𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン
@@ -89,7 +89,7 @@ Schwan swan gwen = white
 🍋lemon = harbor ⇔ almond (shape+color)  
 🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold   
 
-Watercolors shuiro>水色 se/iro = color/range/jronj
+Watercolors shuiro>水色 se/iro = color/range/jronj/
 
 オレンジ (orenji) orange
 青 (ao) blau <> 藍色 (aiiro)
