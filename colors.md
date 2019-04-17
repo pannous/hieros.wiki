@@ -2,11 +2,12 @@
 𓎗 white #wD word writ weavt reeft mwoD mot@French  
 𓋑  wHUT white hat (#HDT)  
 𓌉 white rute #HD  
+𓍿 𓅓 𓋴 𓏞||red, ruddy, violet|kırmızı <> Kirsch karim chroma carnelian carne (skin/meat)
 
 ⚫ kara kala : black color 𓐍 汚い ki'tan  
 𓐍 grau ≠ chrome chroma carne(skin/meat)  
 🍏 gouron 果 grün ⇔ grass *range  
-🍎 gourd  果 red karim kirsche 果水 guǒrshui  
+🍎 gourd  果 red karim kirsche kırmızı 𓍿𓅓𓋴𓏞 果水 guǒrshui  
 💗 cared cardi coeur carne(skin/meat) 肉 ròu.de red ⇔ tan 卵  
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange ƒ: sharad 🌞 💥  
 𓊖  赤 あか aka® ocre @ acre ⇔ 田,町,思,留,略,番 tian tan 丹 dunkel  
