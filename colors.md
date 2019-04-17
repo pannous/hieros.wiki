@@ -21,9 +21,10 @@ https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian
 
 Many hieroglyphs are coloured, though the paint has worn off most stone inscriptions. Colors vary, but many glyphs are predominantly one colour or another, or a particular combination (such as red on the top and blue on the bottom). In some cases, two graphically similar glyphs may be distinguished solely by colour, though in other cases it's not known if the choice of colour had any meaning.
 
-⚫ kara kala : black color 𓐍 汚い ki'tan  
-𓐍 grau ≠ chrome chroma carne(skin/meat)  
+⚫ kara kala : black color 𓐍 汚い ki'tan 黒 kuro काली kaalee
+𓐍 grau ≠ chrome chroma carne(skin/meat) 黒 kuro 灰色 haiiro hēi
 🍏 gouron 果 grün ⇔ grass *range  
+𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン
 🍎 gourd  果 red karim kirsche kırmızı 𓍿𓅓𓋴𓏞 果水 guǒrshui  
 💗 cared cardi coeur carne(skin/meat) kırmızı 𓍿𓅓𓋴𓏞 肉 ròu.de red ⇔ tan 卵  
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange ƒ: sharad 🌞 💥  
@@ -85,6 +86,29 @@ Schwan swan gwen = white
 54	fruit 	果物 	くだもの 	kudamono	Gourdamon!果木 🌔🍋 木.da.ment	thing of tree!!  
 🍋lemon le moon (yellow color) vs  
 🍋lemon = harbor ⇔ almond (shape+color)  
-🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold  
+🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold   
 
-Conclusion: Colors are strongly linked with metals, ores and celestial bodies.  
+Watercolors shuiro>水色 se/iro = color/range/jronj
+
+オレンジ (orenji) orange
+青 (ao) blau <> 藍色 (aiiro)
+シアン (shian) cyan
+褐色 (kasshoku) kastanie
+茶色 (chairo) chai:tee
+ピンク (pinku) pink
+マゼンタ (mazenta) magenta
+黄色 (kiiro) chyro gold/gelb クリーム色 (kurīmuiro)
+水色 (mizuiro) mwasser ~ blue shuiro>色 se/iro = color
+緑 (midori) mwood/tree : green  [iro=color]
+インジゴ (injigo) indigo ~
+菫色 (sumireiro) violet 
+
+クリムゾン (kurimuzon) crimson ~ 紅色 (kurenaiiro)
+赤 (aka/chì) RED ^^ ; 
+深紅 (shinku) zink  shēn.ku deep red/yellow :
+紅色 (beniiro) brown/[b]hóng
+
+
+Conclusion: Colors are strongly linked with metals, fruites, ores and celestial bodies. 
+
+⚫𓐍 kara kuro is a perfect wanderword > 灰色 gray haiiro hēi
