@@ -3,16 +3,10 @@ https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian
 
 Many hieroglyphs are coloured, though the paint has worn off most stone inscriptions. Colors vary, but many glyphs are predominantly one colour or another, or a particular combination (such as red on the top and blue on the bottom). In some cases, two graphically similar glyphs may be distinguished solely by colour, though in other cases it's not known if the choice of colour had any meaning.  
 
+well attested color words:
 
-𓌈  𓏏 mwhite mweißel  
-𓎗 white #wD word writ weavt reeft mwoD mot@French  
-𓋑  wHUT white hat (#HDT)  
-𓌉 white rute #HD  
 𓍿 𓅓 𓋴 𓏞|kırmızı|red, ruddy, violet| kırmızı ⇔ Kirsch karmir karim chroma carnelian (skin/meat)  
 𓎡 𓄿 𓅱|carun|GREEN/GRÜN| gwyrdd@cym!!  
-
-
-𓈍 crown chroma ⋍ x*range rain-bow  
 
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
 𓐍 graun Green color chlora [[𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍]]  
@@ -34,6 +28,11 @@ Many hieroglyphs are coloured, though the paint has worn off most stone inscript
 𓆷 swamp schwatt 𓈙  
 𓈞𓈟 braune brühe Brunnen ? ⇔ blaun-braun  
 𓆅 verd fur 𓇋  vs shur 𓆄 schu jaune (green+yellow)  
+
+𓌈  𓏏 mwhite mweißel  
+𓎗 white #wD word writ weavt reeft mwoD mot@French  
+𓋑  wHUT white hat (#HDT)  
+𓌉 white rute #HD  
 
 𓅱 Huhn 🐤 huáng 黄黃焕  𓏲 🌔  
 𓄣 men 💛 moon 🌔 🍋 𓏠  
@@ -84,6 +83,7 @@ lolo le'lun লাল lal red vs lemon
 𓆓 Djungelb jaune (yellow) 𓆑  
 𓄝 shot jaune (vs 𓄛𓄜 ??)  
 
+𓈍 crown chroma ⋍ x*range rain-bow  
 𓊽 djed JEDE Farbe (BPBGYR) rain reign  
 𓈐 rod RGB! :(  
 
