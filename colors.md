@@ -6,7 +6,7 @@ Many hieroglyphs are coloured, though the paint has worn off most stone inscript
 well attested color words:
 
 𓍿 𓅓 𓋴 𓏞|kırmızı|red, ruddy, violet| kırmızı ⇔ Kirsch karmir karim chroma carnelian (skin/meat)  
-𓎡 𓄿 𓅱|carun|GREEN/GRÜN| gwyrdd@cym!!  
+𓎡 𓄿 𓅱|carun|GREEN/GRÜN|grün ~ gwyrdd@cym ~ verd
 
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
 𓐍 graun Green color chlora [[𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍]]  
@@ -15,7 +15,7 @@ well attested color words:
 𓎟 calla 𓎡 chlor color (green)  
 𓍿 carun Green ⇔ cyan  
 🍏 gouron 果 grün ⇔ grass *range  
-𓇥 Korn Korb green 𓇧𓇦 leav/flax? 𓏜𓇩𓇪  
+𓇥 Korn Korb green 𓇧𓇦 leaf/fresh:flax? 𓏜𓇩𓇪  
 𓎛 𓆰 𓈖  green Hrn  
 𓆰 Hrn green  
 𓇉 Hr green / noire?  
