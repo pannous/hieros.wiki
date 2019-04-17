@@ -2,13 +2,20 @@
 𓎗 white #wD word writ weavt reeft mwoD mot@French  
 𓋑  wHUT white hat (#HDT)  
 𓌉 white rute #HD  
-𓍿 𓅓 𓋴 𓏞||red, ruddy, violet|kırmızı <> Kirsch karim chroma carnelian carne (skin/meat)
+𓍿 𓅓 𓋴 𓏞||red, ruddy, violet|kırmızı <> Kirsch karmir karim chroma carnelian carne (skin/meat)
+𓐍 𓋴 𓃀 𓆓 𓈒 𓏥||lapis lazuli|caspic ore @ Caspian
+𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|
+𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)|
+𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue, colour, blue mineral ?|iridescent 파리 푸른 pearl ~white ←
+𓇋 𓁹 𓏏 𓏏 𓏊||milk| ferment?
+𓇋 𓂋 𓏏 𓏏 𓏈||milk|←? yourthe / Fetter ⇔ butter / Euter Eiter / blue
+
 
 ⚫ kara kala : black color 𓐍 汚い ki'tan  
 𓐍 grau ≠ chrome chroma carne(skin/meat)  
 🍏 gouron 果 grün ⇔ grass *range  
 🍎 gourd  果 red karim kirsche kırmızı 𓍿𓅓𓋴𓏞 果水 guǒrshui  
-💗 cared cardi coeur carne(skin/meat) 肉 ròu.de red ⇔ tan 卵  
+💗 cared cardi coeur carne(skin/meat) kırmızı 𓍿𓅓𓋴𓏞 肉 ròu.de red ⇔ tan 卵  
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange ƒ: sharad 🌞 💥  
 𓊖  赤 あか aka® ocre @ acre ⇔ 田,町,思,留,略,番 tian tan 丹 dunkel  
 〇 kyro:ice,snow clear pure bei.de Hei vs Hellicht  
