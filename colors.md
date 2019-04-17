@@ -85,6 +85,7 @@ lolo le'lun লাল lal red vs lemon
 
 𓈍 crown chroma ⋍ x*range rain-bow  
 𓊽 djed JEDE Farbe (BPBGYR) rain reign  
+𓋛 bunte plume blume? 𓋛 Shuti <> 2*𓆄 Schutz 
 𓈐 rod RGB! :(  
 
 𓈎 blue/yellow ?  
