@@ -19,6 +19,7 @@ Many hieroglyphs are coloured, though the paint has worn off most stone inscript
 𓐍 grau ≠ chrome chroma carne(skin/meat) 黒 kuro 灰色 haiiro hēi
 𓐍 graun Green [[https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍]] 
 𓎡 carun Green 
+𓎟 calla 𓎡 chlor color (green)	
 𓍿 carun Green <> cyan
 🍏 gouron 果 grün ⇔ grass *range 
 𓇥 Korn Korb green 𓇧𓇦 leav/flax? 𓏜𓇩𓇪
