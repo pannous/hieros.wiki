@@ -4,6 +4,7 @@
 𓌉 white rute #HD  
 𓍿 𓅓 𓋴 𓏞|kırmızı|red, ruddy, violet| kırmızı <> Kirsch karmir karim chroma carnelian (skin/meat)  
 𓎡 𓄿 𓅱|carun|GREEN/GRÜN| gwyrdd@cym!!  
+𓊪 pao ~ 青 (ao) blau / lü 绿
 𓃀𓆓𓂂 > blue  نيرو  
 𓃀𓂧 > black  
 𓐍𓋴 > kara > gray  
@@ -100,6 +101,7 @@ Watercolors shuiro>水色 se/iro = color/range/jronj
 黄色 (kiiro) chyro gold/gelb クリーム色 (kurīmuiro)
 水色 (mizuiro) mwasser ~ blue shuiro>色 se/iro = color
 緑 (midori) mwood/tree : green  [iro=color]
+クリーム色 (kurīmuiro) chyro-green cremate
 インジゴ (injigo) indigo ~
 菫色 (sumireiro) violet 
 
