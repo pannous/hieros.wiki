@@ -43,7 +43,9 @@ Many hieroglyphs are coloured, though the paint has worn off most stone inscript
 𓈙 pool blue 𓈜 𓈛 vs schwatt 
 𓊪  pool 青 (ao) blau/green!
 
-𓅱 Huhn 🐤 huáng 黄黃焕
+𓅱 Huhn 🐤 huáng 黄黃焕  
+𓄣 men 💛 moon 🌔 🍋 𓏲 	
+
 𓍃 Schlitten tan den = oxi ~ 赤 aka rot<>not
 𓂝 dan 丹 tan tain dar der(red) 
 𓂧 dar der(red) ^^ 
@@ -55,7 +57,7 @@ Many hieroglyphs are coloured, though the paint has worn off most stone inscript
 𓋴 𓊃 crimson red
 𓎼 grimson red 
 𓎼 axe 🔺 𓎼 赤 あか aka® ? 
-𓂋 orange? 🔸 -> red
+𓂋 orange? ≠ mandel 🔸 -> red
 𓂋 rot core-mouth CRMTH ^^  vs 
 𓐍 charamde chromet KMT 'ballque'?
 𓐍 kry 🍏 gray-green
@@ -76,7 +78,10 @@ Many hieroglyphs are coloured, though the paint has worn off most stone inscript
 🍋lemon = harbor ⇔ almond (shape+color)  
 𓇹 𓇺 🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold   
 𓇺 Iahn Janus jaune (yellow)	
+𓆓 Djungelb jaune (yellow) 𓆑
 𓈐 rod RGB! :(
+𓈎 blue/yellow
+𓋴 	Red!?
 	
 SuRa[𓇳](𓇳) Suri=yellow ⇔ sur:yellow-green sar:green azur:green-blue!  
 zař زهڕ gold  
