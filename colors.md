@@ -62,14 +62,14 @@ lolo le'lun লাল lal red vs lemon
 𓐍 charamde chromet KMT 'ballque' green/gray/blue/black  
 𓐍 kry 🍏 gray-green  
 𓆎 km green kermit  
-𓃀 red? but!? body color  
+𓃀 b'n ~ brown punic@FIN pink body red<>regel 𓃀
 𓄟 meso brown animals  
 
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange ƒ: sharad 🌞 💥  
 𓊖  赤 あか aka® ocre @ acre ⇔ 田,町,思,留,略,番 tian tan 丹 dunkel  
 〇 kyro:ice,snow clear pure bei.de Hei vs Hellicht 🔵 vs 𓐍 kry 🍏 gray-green  
 🌣 cara clara sharad 🌞 shine ☼ sun 🌞 sonne jaune  
-𓇯 Patara PaRang = blue Assur Azur!  
+𓇯 Patara PaRang = blue Assur Azur!  🔵 Jupiter?
 𓉔 Blue beith bhau 青 (ao) ⇔ hei? / huang : orange @wenzel  
 𓏏 	Blue ⇔ ptoma=bread?  
 𓋹 sank cyan ankerun : green  
