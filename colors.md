@@ -22,12 +22,17 @@ well attested color words:
 𓇅 (g)rein green reed  
 𓆼 ChA green  
 𓆭 green verd vs red  
-𓏭 bi blue vs 𓇌 𓎛 𓇋 𓐍 green  
+𓐍 kry 🍏 gray-green  
+𓆎 km green-black kermit 검 𓐍 𓆈 
+𓆈 salamander (green-yellow yashil/sary) zeleno Selen = moon (silent) 
+𓆅 verd first 𓇋 fur 𓇌  vs 𓆄 schu:
+𓆄 shu yellow+green schur/jaun ^^
+𓇌 𓇋 [green 𓆅] vs 𓏭 baby blue flieder fiedern
+
 𓊪  pool 青 (ao) blau/green!  
 𓈙 azure wasser blue pool 𓈜 𓈛 vs 𓈙 schwatt  
 𓆷 swamp schwatt 𓈙  
 𓈞𓈟 braune brühe Brunnen ? ⇔ blaun-braun  
-𓆅 verd fur 𓇋  vs shur 𓆄 schu jaune (green+yellow)  
 
 𓌈  𓏏 mwhite mweißel  
 𓎗 white #wD word writ weavt reeft mwoD mot@French  
@@ -36,32 +41,36 @@ well attested color words:
 
 𓅱 Huhn 🐤 huáng 黄黃焕  𓏲 🌔  
 𓄣 men 💛 moon 🌔 🍋 𓏠  
-𓏲 warqu = red@  
-𓆈 salamander (green)  
-𓆄 schur jaun  
+𓇺 Iahn Janus jaune (yellow-silver) <> argent 
+𓇹 𓇺 🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold  
+𓇹 𓇺 🌔 zeleno Selen = moon (silent) żółty
+🍋 lemon le moon (yellow color) vs  
+🍋 lemon = harbor ⇔ almond (shape+color) ≠ 𓂋 red orange 
+𓌀 𓌁 𓋾 giraffe cepter ⇨ yellow chryo  hexa vs 赤  
+𓆓 Djungelb jaune (yellow) 𓆑  
+𓄝 shot <> scot?  (vs 𓄛𓄜 ??)  
 
 𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン  🔴⚫  
 𓍃 Schlitten tan den = oxi ⋍ 赤 aka rot⇔not  
 𓂝 dan 丹 tan tain dar der(red)  
-𓃓 taurind (red) vs 𓄛𓄜?  
 𓂧 dar der(red) ^^  
 𓂧 'chir kir 🔴 🍎 vs 𓐍 kara/gry  
-𓇳 red sun-rad 🔴  
+𓇳 red sun-rad 🔴  vs 🌞 Sára/sary@Turk,Ural,Sem > žǎlt > geld  
+𓃓 taurind (red) vs 𓄛𓄜?  
 𓆱 ast ⋍ 赤 aka®  
 𓆱 ast ⋍ ocker ocre  
 𓎼 grimson red  
 𓎼 axe 🔺 𓎼 赤 aka® vs 𓆈 Echse (green?)  
-𓋴 𓊃 crimson red  
-𓋴 červen ⇔ KIR Red :  
-𓋴 ṣafrāʾ ʾáṣfar red safran!  
+𓊃 kymson ~ crimson / zafran 𓋴 Red   𓎭𓎆𓎅?
+𓋴 červen ⇔ KIR Red <> 𓋴 Sofa Kissen     
+𓋴 ṣafrāʾ ʾáṣfar red/yellow safran!  
+𓏲 warqu = red/yellow safran  
 🍎 gourd  果 red karim kirsche kırmızı 𓍿𓅓𓋴𓏞 果水 guǒrshui  
 💗 cared cardi coeur carne(skin/meat) kırmızı 𓍿𓅓𓋴𓏞 肉 ròu.de red ⇔ tan 卵  
 lolo le'lun লাল lal red vs lemon  
 𓂋 orange? ≠ mandel 🔸 ⇨ red  
 𓂋 rot core-mouth CRMTH ^^  vs  
 𓐍 charamde chromet KMT 'ballque' green/gray/blue/black  
-𓐍 kry 🍏 gray-green  
-𓆎 km green kermit  
 𓃀 b'n ~ brown punic@FIN pink body red<>regel 𓃀
 𓄟 meso brown animals  
 
@@ -75,13 +84,6 @@ lolo le'lun লাল lal red vs lemon
 𓋹 sank cyan ankerun : green  
 𓎿 base/vase black+red :(  
 𓏌 urn/noir black (+red :())  
-𓌀 𓌁 𓋾 giraffe cepter ⇨ yellow chryo  hexa vs 赤  
-🍋lemon le moon (yellow color) vs  
-🍋lemon = harbor ⇔ almond (shape+color)  
-𓇹 𓇺 🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold  
-𓇺 Iahn Janus jaune (yellow)  
-𓆓 Djungelb jaune (yellow) 𓆑  
-𓄝 shot jaune (vs 𓄛𓄜 ??)  
 
 𓈍 crown chroma ⋍ x*range rain-bow  
 𓊽 djed JEDE Farbe (BPBGYR) rain reign  
