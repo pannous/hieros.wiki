@@ -1,1 +1,1 @@
-[[Getae]]
+Thracian [[Getae]] @ Dacia
