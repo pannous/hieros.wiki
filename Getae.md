@@ -7,6 +7,7 @@ Herodotes Terpsichore (5. book 3. paragraph page 410)
 
 Several scholars, especially in the Romanian historiography, posit the identity between the Getae and their westward neighbours, the [[Dacians]]. Deutsche = Gothen.
 
+ἀθανατίζοντες 'unsterblich'. 
 Verkaufen Kinder in die Fremde (**Sklaverei**! Slaven Sklaven)
 **Frauenkauf** von Eltern für hohen Preis
 Vornehme **tätowieren** sich
