@@ -1,3 +1,5 @@
+Herodotus calls the Geti of Muntenia, Moldavia and the North of Bulgaria as well as the Dacians of the Carpathian Mountains "the bravest and the justest of all the Thracian tribes."
+
 "Die **Thraker** sind nach den Indern das größte Volk"
 Herodotes Terpsichore (5. book 3. paragraph page 410)
 
