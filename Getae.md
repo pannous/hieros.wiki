@@ -24,6 +24,10 @@ Nördlich von Thrakern = "Terra Inkognita" (Geheimhaltung) 'gehört den Bienen'.
 Jenseits des Istros (Danube) endlose Öde, dort leben **Sigynner** mit **medischer** Kleidung. Zigeuner Pferde zottig, schwache schnelle Ponnies vor Wagen. Land der Sigynner reicht nah an die (V)Eneter an der Adria. Wollen aus [[Medien]] stammen (confirmed now and clothes). Sigynner heißt Krämer bei den Ligyern, Lanze bei den Kypriern (German).
 "Dessen Küste machte Megabazos den Persern untertänig"
 
+**Sesostris** unterwarf in Europa Skythen und Thraker. Weiter kam Heer wohl nicht, denn in deren Lande sieht man solche **Säulen** noch, weiterhin aber nicht mehr.
+
+Egyptische **Kolcher** am Phasis
+
 Goth
 
 The Geats (/ˈɡiːts/, /ˈɡeɪəts/ or /ˈjæts/)[1][2] (Old English: gēatas [ˈjæɑtɑs]; Old Norse: gautar [ˈɡɑu̯tɑr]; Swedish: götar [ˈjøːtar]), sometimes called Goths,[3] were a North Germanic tribe who inhabited Götaland ("land of the Geats")
