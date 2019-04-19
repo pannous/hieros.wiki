@@ -26,7 +26,9 @@ Jenseits des Istros (Danube) endlose Öde, dort leben **Sigynner** mit **medisch
 
 **Sesostris** unterwarf in Europa Skythen und Thraker. Weiter kam Heer wohl nicht, denn in deren Lande sieht man solche **Säulen** noch, weiterhin aber nicht mehr.
 
-Egyptische **Kolcher** am Phasis
+Verstreutes Heer des Sesostris Kreuzzuges:
+Egyptische **Kolcher** am Phasis. Sind offenbar Egypter "wovon ich längst überzeugt war, ehe ich es von anderen gehört hatte". Schwarze Haut und wolliges Haar, beschneiden sich. Phoiniker und Syrier in Palästina råumen ein, dass sie es von Egyptern/Ethiopiern gelernt haben. Sardonische Leinwände wie ägyptische.
+https://de.wikipedia.org/wiki/Kolchis
 
 Goth
 
