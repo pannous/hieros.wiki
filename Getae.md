@@ -2,6 +2,9 @@
 Herodotes Terpsichore (5. book 3. paragraph page 410)
 
 **Geten** und **Trauser** wichtige Teilvölker
+
+Several scholars, especially in the Romanian historiography, posit the identity between the Getae and their westward neighbours, the [[Dacians]]. Deutsche = Gothen.
+
 Verkaufen Kinder in die Fremde (**Sklaverei**! Slaven Sklaven)
 **Frauenkauf** von Eltern für hohen Preis
 Vornehme **tätowieren** sich
@@ -13,7 +16,10 @@ Ausstellung von Verstorbenen bis **drei Tage nach Tod**
 Dann Leichenschmaus an **Grabhügel** mit **Kampfspielen**
 Preise für Zweikämpfer
 
-Nördlich von Thrakern = "Terra Inkognita" (Geheimhaltung), endlose Öde jenseits des Istros (Danube).
+
+Nördlich von Thrakern = "Terra Inkognita" (Geheimhaltung) 'gehört den Bienen'.
+Jenseits des Istros (Danube) endlose Öde, dort leben **Sigynner** mit **medischer** Kleidung. Zigeuner Pferde zottig, schwache schnelle Ponnies vor Wagen. Land der Sigynner reicht nah an die (V)Eneter an der Adria. Wollen aus [[Medien]] stammen (confirmed now and clothes). Sigynner heißt Krämer bei den Ligyern, Lanze bei den Kypriern (German).
+"Dessen Küste machte Megabazos den Persern untertänig"
 
 Goth
 
