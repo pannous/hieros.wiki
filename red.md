@@ -1,2 +1,26 @@
-[[colors]]
-蟹肉 xièròu Krebs <> Schere
+Red [[colors]]
+
+𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン 🔴⚫
+𓍃 Schlitten tan den = oxi ⋍ 赤 aka rot⇔not
+𓂝 dan 丹 tan tain dar der(red)
+𓂧 dar der(red) ^^
+𓂧 'chir kir 🔴 🍎 vs 𓐍 kara/gry
+𓇳 red sun-rad 🔴 vs 🌞 Sára/sary@Turk,Ural,Sem > žǎlt > geld
+𓃓 taurind (red) vs 𓄛𓄜?
+𓆱 ast ⋍ 赤 aka®
+𓆱 ast ⋍ ocker ocre
+𓎼 grimson red
+𓎼 axe 🔺 𓎼 赤 aka® vs 𓆈 Echse (green?)
+𓊃 kymson ~ crimson / zafran 𓋴 Red 𓎭𓎆𓎅? 𓋴 červen ⇔ KIR Red <> 𓋴 Sofa Kissen
+𓋴 ṣafrāʾ ʾáṣfar red/yellow safran!
+𓏲 warqu = red/yellow safran
+🍎 gourd 果 red karim kirsche kırmızı 𓍿𓅓𓋴𓏞 果水 guǒrshui
+💗 cared cardi coeur carne(skin/meat) kırmızı 𓍿𓅓𓋴𓏞 肉 ròu.de red ⇔ tan 卵
+lolo le'lun লাল lal red vs lemon
+𓂋 orange? ≠ mandel 🔸 ⇨ red
+𓂋 rot core-mouth CRMTH ^^ vs
+𓐍 charamde chromet KMT 'ballque' green/gray/blue/black
+𓃀 b'n ~ brown punic@FIN pink body red<>regel 𓃀 𓄟 meso brown animals
+
+
+蟹肉 xièròu Krebs <> Schere, Satan, סרטן cancer𓉲𓂓 𓂓𓂓 καρκίνος karkínos Karzinom
