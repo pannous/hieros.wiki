@@ -50,7 +50,7 @@ well attested color words:
 𓆓 Djungelb jaune (yellow) 𓆑  
 𓄝 shot <> scot?  (vs 𓄛𓄜 ??)  
 
-𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン  🔴⚫ Kirsch-Rot  
+𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン [[charm]] 🔴⚫ Kirsch-Rot  
 𓂓 kar Körper-Rot [[𓆣]] 𓂓 καρκίνος 🦀  
 𓇳 [[red]] sun-rad 🔴  vs 🌞 Sára/sary@Turk,Ural,Sem > žǎlt > geld  
 𓍃 Schlitten tan den = oxi ⋍ 赤 aka rot⇔not  
