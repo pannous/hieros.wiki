@@ -67,6 +67,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 秋 qiū® kHerbst COURT  
 果 guǒir 과일 gourd ⛒ guava gvruit fruit  
 求 qiú® court query ⇔ shire 水  
+郭 guo® קיר > Wehr, wall 𓉖 𓊋 𓌨 Kvr  
 球 qiú® ⛒ Kugel ⇔ jouer jour jur jeu joy  
 舆 yú® world  
 구 GU® ⛒ Kugel (ball, balloon [[𓇷]][[𓇸]]) ¬soccer 축구공 golf 열  
