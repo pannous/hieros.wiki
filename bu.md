@@ -4,6 +4,7 @@
 
 1. 𓄤 [nefer](nefer) schön=fair  
 2. [𓃀𓍢](𓃀𓍢)𓄤 bein'fair = beauty  
+3. नग्न naken => नग्नपनि nakedness -पनि ~ being 𓃀𓍢   naked>nude~𓇉𓄿<nauth/nord=𓇉 vs Neger?  
 
 *skey:part => Schei**be**  
 
