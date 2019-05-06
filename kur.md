@@ -15,7 +15,9 @@ KUR international mega root of urbanization (and Egyptian variants)
 [[𓇾]] 𒆳 KUR cer ter terrain territory [[3]] 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ⋍ gaol   vs  
 [𓌨](𓌨) Kurgan | church ⋍ care, cure  
-[𓌨](𓌨) Kvr קיר 郭 > Wehr, wall 𓉖 𓊋  
+[𓌨](𓌨) Kvr קיר 𓇤 郭 > Wehr, wall 𓉖 𓊋  
+[𓊨](𓊨) Kar = Stand/Stadt
+[𓉗](𓉗) guard Gare 𓉔 𓉐 घर = Home गृह gida koti 家 = gaa (vs dom=pig)  fogar 
 [𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte @ KUR 𓈉 church ⲉⲕⲕⲗⲏⲥⲓⲁ [[𓊹]] ?  
 [𓉗](𓉗) 𓊖 qvr 4 vs [[𓈉]] cir 3,14 𓊖
 [𓊋](𓊋) court curved corner <> 𓀄 [[cover]]     
@@ -25,9 +27,9 @@ KUR international mega root of urbanization (and Egyptian variants)
 [[𓇏]]  χώρα χωρίον ἀγρός Acker acre agro akura ⲕⲟⲓ scot? 𓐍𓏏[[𓇏]]𓈅 𐀏𐁀  
 [[𓆷]]𓈇𓏤 𐀀𐀒𐀫𐀸 a-ko-ro-we γεώργιον georgion ⲓⲟϩⲓⲭ  
 [𓐍](𓐍)𓂋𓉐 ⛼ kurgan/grave/churche  𒆠𒈤 : tomb karner charnel  
-[𓊻](𓊻) KurNugia carnārium netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury <> 𓏌𓏌𓏌 (n)urn
-[𓊹](𓊹)𓌨𓂋𓈉 negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten
-[[𓊭]] 𓈎𓂋𓋴𓅱𓊭 curse™ Sarg@kurgan@Kasach qabaru qbara qboro = bury 𓏂  𓐍𓊪𓏏𓏱 [death]?
+[𓊻](𓊻) KurNugia carnārium netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury <> 𓏌𓏌𓏌 (n)urn  
+[𓊹](𓊹)𓌨𓂋𓈉 negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  
+[[𓊭]] 𓈎𓂋𓋴𓅱𓊭 grave गृह curse™ Sarg@kurgan@Kasach qabaru qbara qboro = bury 𓏂  𓐍𓊪𓏏𓏱 [death]?  
 [[𓁀]] cradle 𓊃𓇥𓂋𓇋𓇋𓏏 𓁀 vs snore  
 [𓊿](𓊿) ערב = غراب ghurab Rabe [[𓅆]] Greif > Horvs > avis   
 [𓊿](𓊿) ערב = غَرْب‎  ḡarb (west𓋀) Arb = Abend-Land  <> garb=part 𓋴𓁷𓂋𓀜?  
