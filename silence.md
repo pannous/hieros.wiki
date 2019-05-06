@@ -16,6 +16,7 @@ We hereby postulate, that
 ε < Σ  
 υ < γ  
 Ⲩ < r  
+ϥ < hetha ħ ᵗh ח ᚺᚻ  
 η < hn ~ η = 'ə'  
 ἡ might be proper h: hemi<semi<δemi>demi (half)  
 ἡ might be very soft t/d/c < δ  related to ה = *ᵗh  
