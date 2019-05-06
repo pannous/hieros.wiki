@@ -16,8 +16,8 @@ KUR international mega root of urbanization (and Egyptian variants)
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ⋍ gaol   vs  
 [𓌨](𓌨) Kurgan | church ⋍ care, cure  
 [𓌨](𓌨) Kvr קיר 𓇤 郭 > Wehr, wall 𓉖 𓊋  
-[𓊨](𓊨) Kar = Stand/Stadt
-[𓉗](𓉗) guard Gare 𓉔 𓉐 घर = Home गृह gida koti 家 = gaa (vs dom=pig)  fogar 
+[𓊨](𓊨) Kar = Stand/Stadt  
+[𓉗](𓉗) guard горт gort घर = Home गृह Gare [[𓉔]] 𓉐 gida koti 家 = gaa (vs dom=pig) fogar  
 [𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte @ KUR 𓈉 church ⲉⲕⲕⲗⲏⲥⲓⲁ [[𓊹]] ?  
 [𓉗](𓉗) 𓊖 qvr 4 vs [[𓈉]] cir 3,14 𓊖
 [𓊋](𓊋) court curved corner <> 𓀄 [[cover]]     
