@@ -15,7 +15,8 @@ y'silence and e'silence (interestingly with 'p')
 We hereby postulate, that   
 ε < Σ  
 υ < γ  
-Ⲩ < r  
+Ⲩ < r or  
+Ⲩ < γ or both  
 ϥ < hetha ħ ᵗh ח ᚺᚻ  
 ὄ < ס solar > helio > el  
 η < hn ~ η = 'ə'  
