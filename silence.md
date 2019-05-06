@@ -42,6 +42,11 @@ Greek already possessing other g and s sound poses no problem:
 2. Likewise we write 'g' for game and giraffe, both different sounds  
 3. At the time of Homeric writing *some dialects* might have already swallowed the sounds  
 
+The main difficulty of this theory is that assigning a new value to ε would in consequence result in words, which are unfamiliar to us today, so  
+ἑτερό = cetera  ok with the diacritic mark ἑ≠ε, but  
+ετερό in earlier times might consequently have been cetcero.  
+
+The true pronounciation will forever be unknowable, anyone 'proving' how to correctly pronounce even 1000 year old words is a fool, however we can outline plausible arguments of continuation and similarity, hopefully yielding in *somewhat* close approximations, but all too likely way off.
  
 Keep in mind that there are and where many sounds/phonemes which are foreign to our ears, and hard for us to produce. https://hooktube.com/watch?v=-zB2TG9sVf8
 
