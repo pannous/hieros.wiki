@@ -17,18 +17,19 @@ We hereby postulate, that
 υ < γ  
 Ⲩ < r  
 ϥ < hetha ħ ᵗh ח ᚺᚻ  
+ὄ < ס solar > helio > el  
 η < hn ~ η = 'ə'  
 ἡ might be proper h: hemi<semi<δemi>demi (half)  
 ἡ might be very soft t/d/c < δ  related to ה = *ᵗh  
 γ even today is gj~y/dj/sh  
 
-It is pretty obvious if you look at the greek vocabulary, the only question is *when* did those signs become silent, in which *dialect*?
+It is pretty obvious if you look at the form of the characters ε~Σ and the greek vocabulary:
 
 corroboration:  
 ἑπτά = sἑpta (seven)
-Ἑρμῆς Seramis -> Hermes 
-ἑρπετόν = serpent
 ἑτερό = cetera > heteros > others
+ἑρπετόν = serpent ~ ϧⲁⲓⲣⲓ
+Ἑρμῆς Seramis -> Hermes 
 ἑτοι ~ set=ready
 ἑαυτ ~ selbst > self  
 ἔρχο < gir = go
@@ -39,17 +40,36 @@ corroboration:
 Ἑβραϊ ~ Zebra զեբր জেবরা زيبرو  > Cyprid > Hybrid > Hebrew   <>
 ὑπέρ *üper super/duper/guper > hyper > über > over  
 
+The only question is *when* did those signs become silent, in which *dialect*?
 
 Greek already possessing other g and s sound poses no problem:  
 1. There might have been different variants of s, just like today we have C~s~sh~ß~ś~ŝ~š~ș~ş  
 2. Likewise we write 'g' for game and giraffe, both different sounds  
 3. At the time of Homeric writing *some dialects* might have already swallowed the sounds  
 
-The main difficulty of this theory is that assigning a new value to ε would in consequence result in words, which are unfamiliar to us today, so  
+The main difficulty of this theory is that assigning a new value to ε would in consequence result in words, which are unfamiliar to us today, despite the clear connections:  
 ἑτερό = cetera  ok with the diacritic mark ἑ≠ε, but  
-ετερό in earlier times might consequently have been cetcero.  
+ετερό in earlier times might consequently have been cetcero (<>καθαρός?)    
+ἑρπετόν = serpẽton > serpent python with diacritics or  
+ἑρπετόν = serpeston > serpent pest <?> Karpusteln 
 
 The true pronounciation will forever be unknowable, anyone 'proving' how to correctly pronounce even 1000 year old words is a fool, however we can outline plausible arguments of continuation and similarity, hopefully yielding in *somewhat* close approximations, but all too likely way off.
+
+The same y <~ j <~ gj <~ 'silent s' shift seems to have occured further east of Greek:  
+yetme ~ sietm [[seven]]  
+үс ~ [[third]]  
+икенсе ~ seconde [[2]]nd   
+yal < solo 1  
+yüz < sent/cent 100  
+yüzmek < swim  (yü < sui)  
+yat < Jacht  
+yaz < graph  
+yaş < geros [age] > years  
+yeni < gyn > jeunne  
+yeryüzü < Geo* ~ soil  
+yür < gir > journey   
+evet < si'fait  
+
  
 Keep in mind that there are and where many sounds/phonemes which are foreign to our ears, and hard for us to produce. https://hooktube.com/watch?v=-zB2TG9sVf8
 
