@@ -68,9 +68,9 @@ yüz < sent/cent 100
 yüzmek < swim  (yü < sui)  
 yat < Jacht  
 yaz < graph  
-yaş < geros [age] > years  
+yaş < geros > years  
 yeni < gyn > jeunne  
-yeryüzü < Geo* ~ soil  
+yeryüzü < jord < Geo* < [[kur]]d 
 yür < gir > journey   
 evet < si'fait  
 
@@ -84,8 +84,8 @@ Keep in mind that there are and where many sounds/phonemes which are foreign to 
 
 ع vs अ *wa wr? writer<>'utter
 
-coarse = heiser
-घोड़ा (ghoṛā) = horse
+coarse = heiser  
+घोड़ा (ghoṛā) = horse < *ghordaq? घोटक  
 סוסיא‎ m (sūsyā’)
 
 
