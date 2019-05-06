@@ -3,9 +3,11 @@ see [[𓎼]] Gha [[q]] xeno [[x]] nix [[𓆱]] Acht/Ast<brachio Branch,
 [[υ]] ypsilon and [[ε]] epsilon  
 y'silence and e'silence (interestingly with 'p')  
 
+
+ⲉ-  =	 "be silent toward"  
+
 𓎼𓂋𓀁 silence  
-ⲉ- 	 be silent toward !  
-ⲭⲁ ⲣⲱϥ 	 n. silence Ge-Ruhe < Reue < Rey'he  
+ⲭⲁ ⲣⲱϥ 	 n. silence ~ *GeRuhet  
 
 ὑ < hyper < super duper guber gubernaut ~ governor  
 ἑ < herpent < serpent  
