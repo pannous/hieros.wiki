@@ -3,14 +3,12 @@ see [[𓎼]] Gha [[q]] xeno [[x]] nix [[𓆱]] Acht/Ast<brachio Branch,
 [[υ]] ypsilon and [[ε]] epsilon  
 y'silence and e'silence (interestingly with 'p')  
 
-
 ⲉ-  =	 "be silent toward"  
 
 𓎼𓂋𓀁 silence  
 ⲭⲁ ⲣⲱϥ 	 n. silence ~ *GeRuhet  
 
-ὑ < hyper < super duper guber gubernaut ~ governor  
-ἑ < herpent < serpent  
+While it's easy to assume that some (if not all) readings of the Egyptian syllables have been run down by the millenia, it's harder to nail down which exactly, and what the original forms might have been. Let's start by going half the way, by looking at modern readings of Greek and Aramaic and their likely original forms.
 
 We hereby postulate, that   
 ε < Σ  
