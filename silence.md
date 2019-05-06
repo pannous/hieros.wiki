@@ -1,19 +1,19 @@
 see [[𓎼]] Gha [[q]] xeno [[x]] nix [[𓆱]] Acht/Ast<brachio Branch, 
 
-[[υ]]psilon and [[ε]] epsilon
-y'silence and e'silence (interestingly with 'p')
+[[υ]] ypsilon and [[ε]] epsilon  
+y'silence and e'silence (interestingly with 'p')  
 
-𓎼𓂋𓀁 silence
-ⲉ- 	 be silent toward !
-ⲭⲁ ⲣⲱϥ 	 n. silence Ge-Ruhe < Reue < Rey'he
+𓎼𓂋𓀁 silence  
+ⲉ- 	 be silent toward !  
+ⲭⲁ ⲣⲱϥ 	 n. silence Ge-Ruhe < Reue < Rey'he  
 
-ὑ < hyper < super duper guber gubernaut ~ governor
-ἑ < herpent < serpent
+ὑ < hyper < super duper guber gubernaut ~ governor  
+ἑ < herpent < serpent  
 
-We hereby postulate, that  
+We hereby postulate, that   
 ε < Σ  
-υ < γ
-Ⲩ < r
+υ < γ  
+Ⲩ < r  
 η < hn ~ η = 'ə'  
 ἡ might be proper h: hemi<semi<δemi>demi (half)  
 ἡ might be very soft t/d/c < δ  related to ה = *ᵗh  
