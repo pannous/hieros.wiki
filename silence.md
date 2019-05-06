@@ -1,12 +1,48 @@
 see [[𓎼]] Gha [[q]] xeno [[x]] nix [[𓆱]] Acht/Ast<brachio Branch, 
 
-[[y]]psilon and [[ⲉ]] epsilon
+[[υ]]psilon and [[ε]] epsilon
 y'silence and e'silence (interestingly with 'p')
 
 𓎼𓂋𓀁 silence
 ⲉ- 	 be silent toward !
 ⲭⲁ ⲣⲱϥ 	 n. silence Ge-Ruhe < Reue < Rey'he
 
+ὑ < hyper < super duper guber gubernaut ~ governor
+ἑ < herpent < serpent
+
+We hereby postulate, that  
+ε < Σ  
+υ < γ
+Ⲩ < r
+η < hn ~ η = 'ə'  
+ἡ might be proper h: hemi<semi<δemi>demi (half)  
+ἡ might be very soft t/d/c < δ  related to ה = *ᵗh  
+γ even today is gj~y/dj/sh  
+
+It is pretty obvious if you look at the greek vocabulary, the only question is *when* did those signs become silent, in which *dialect*?
+
+corroboration:  
+ἑπτά = sἑpta (seven)
+Ἑρμῆς Seramis -> Hermes 
+ἑρπετόν = serpent
+ἑτερό = cetera > heteros > others
+ἑτοι ~ set=ready
+ἑαυτ ~ selbst > self  
+ἔρχο < gir = go
+εὖ < gyudh < ἀγαθ , good < agade 
+ἐσθί <> cut=eat@...
+ἔσοπτρον <> sceptor (see)  
+ἑβδομήκοντα = seve'-time-counte = seventy (70)
+Ἑβραϊ ~ Zebra զեբր জেবরা زيبرو  > Cyprid > Hybrid > Hebrew   <>
+ὑπέρ *üper super/duper/guper > hyper > über > over  
+
+
+Greek already possessing other g and s sound poses no problem:  
+1. There might have been different variants of s, just like today we have C~s~sh~ß~ś~ŝ~š~ș~ş  
+2. Likewise we write 'g' for game and giraffe, both different sounds  
+3. At the time of Homeric writing *some dialects* might have already swallowed the sounds  
+
+ 
 Keep in mind that there are and where many sounds/phonemes which are foreign to our ears, and hard for us to produce. https://hooktube.com/watch?v=-zB2TG9sVf8
 
 ⲭ Χ Hṛ 𓎛 ξ ड़ Ξ Ⲝ Gh kh Xh Ch San 
@@ -21,6 +57,18 @@ coarse = heiser
 סוסיא‎ m (sūsyā’)
 
 
+
+lets look at the silent component of 'y' (*y*psilon) by modern readings:  
+
+ע e 
+Ⲩ u' 
+य y  
+Ч F  
+ч č  
+ϥⲧⲟⲟⲩ ~ qvatoor = quatre = 4 चतुर् ...
+чтꙑре = четꙑре = četyre ~ quatre = 4
+
+
 For some reason the numeral '[[8]]' underwent much corruption
 ⲥⲧⲁϫⲟⲩⲗ octo-pod acht-nix arachna acht-fuß eckfish
 eckfish मकड़ mica <> mouse eckbär
@@ -30,7 +78,7 @@ h* ch xɔ
 hr/rh
 ra/ar
 ga/agh
-gr/
+gr
 kh'
 phu
 phy
@@ -40,6 +88,12 @@ pst!
 pv
 bv
 vu
+mb
+mv
+mw
+mn
+nv
+vn
 wow
 gh<>f
 fi पि flieh
@@ -47,3 +101,9 @@ ji [[𓆳]]
 il
 lr
 rl
+wr
+br 
+bvn 𓃀
+bht 𓇋
+
+ב might have had old connotation of 'by' < 'bin/bat' <> 𓇋𓄿𓃀[[𓊡]] pană 羽 > はね hane  
