@@ -23,9 +23,13 @@ We hereby postulate, that
 ἡ might be very soft t/d/c < δ  related to ה = *ᵗh  
 γ even today is gj~y/dj/sh  
 
+corroboration:  
+
+The Berber signs ⴸ=Δ V=ⵠ gv/dv [[dual]] ⴵ  
+The Berber sign [ⵉ](https://en.wikipedia.org/wiki/Tifinagh) = y (Σ silent)  
+
 It is pretty obvious if you look at the form of the characters ε~Σ and the greek vocabulary:
 
-corroboration:  
 ἑπτά = sἑpta (seven)
 ἑτερό = cetera > heteros > others
 ἑρπετόν = serpent ~ ϧⲁⲓⲣⲓ
