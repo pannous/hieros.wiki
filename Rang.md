@@ -1,4 +1,4 @@
-Rang = color
+Rang/range = color
 
 rəng
 reňk
