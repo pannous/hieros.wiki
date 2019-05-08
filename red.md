@@ -31,7 +31,7 @@ lolo le'lun লাল lal red vs lemon
 
 𓏏 𓅓 𓋴 𓏞 𓏜 red ⋍ तांबडा tāmbḍā ⇔ אָדוֹם‎ adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint > ແດງ dǣng  
 𓏏 𓅓 𓋴 𓏞 𓏜 red *tyrmis > qırmızı, kirmiz > kirsch,cherries ⇔ 𓌙 tan 𓍘 tyr Troy?  
-𓏏 𓅓 𓎛 𓌆 Libyans ⇔ .T.M.Hr aDaMaH? TiMoor? @ Mali<Moor < 𓅓𓎛 < Miger > Niger  
+𓏏 𓅓 𓎛 𓌆 [[Libyans]] ⇔ .T.M.Hr aDaMaH? TiMoor? @ Mali<Moor < 𓅓𓎛 < Miger > Niger  
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| ⇔ Timber, Timbuktu ⵜⵏⴱⴾⵜⵓ, ⵜⵉⵏⴱⵓⴽⵜⵓ bâkhtàr باختر = Sun-Set vs 旦 dan4 = dawn  
 𓍿𓅓𓋴𓏞 ⋍ crimson kırmızı クリムゾン 🔴⚫  
 
