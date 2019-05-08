@@ -78,15 +78,15 @@ current
 巨 kîr jù® gú® great  
 囚 qiú® KUR Kerker JURA  (口人kǒurén)  
 區 qū® 区 Kur district country cir-3 vs qvrt-4 :  
-器 qì®™ gear Gerät *kʰrɯd 그릇 geureut QED  
-家 jiā gear -ier  
+器 qì® gear Gerät *kʰrɯd 그릇 geureut QED  
+家 jiā -ier  vs Sau/[[dom]] طوموز‎  
 郊 jīao® suburb  
-崔	 cuī® KUR > cairn  
-崎	 qi2	qi®	mountainous  
+崔 cuī® KUR > cairn  
+崎 qi2	qi® mountainous  
 丘 qiū® KUR grave Kurgan cairn  
 谷 gǔ® corn grain  
 扩 kuò® grow  
-豪 haó 浩	haò 好 haǒ huge great  
+豪 haó 浩 haò 好 haǒ huge great  
 秋 qiū® kHerbst COURT  
 果 guǒir 과일 gourd ⛒ guava gvruit fruit  
 求 qiú® court query ⇔ shire 水  
@@ -106,7 +106,7 @@ current
 傀	 guī® kuǐ® queer quer  
 器官 qì'guān=Organ ⇔ 犬 quǎn 狗gǒun 4 Canopic jars 器 crater gratia™  
 孔​丘 Kǒng Qiū Konquerer Konfuzi!?  
-岑	 cén	cairn  
+岑 cén	cairn  > shan [[𓈉]]  
 
 
 거리 Gøri 𓊖 court quarters / city grid …  
