@@ -2,6 +2,10 @@ KUR international mega root of urbanization (and Egyptian variants)
 
 𓊖 √QVR(t)² ⊕  < G-B-R 🏔  
 
+The central meaning of KUR was:  
+Height,center->mountain,hill,city,land->culture->...  
+center,core->grain,heart,meat->...
+
 [𓀠](𓀠) qR(t) heigh(t)⋍great 𓈎𓄿𓏏𓀠  চওরা  
 [[𓅨]] very great [[𓅨]]𓂋𓏏 √gVrt  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
@@ -15,7 +19,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 [[𓇾]] 𒆳 KUR cer ter terrain territory [[3]] 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ⋍ gaol   vs  
 [𓌨](𓌨) Kurgan | church ⋍ care, cure  
-[𓄤](𓄤)[𓄣][𓄣]♡ cardio > [[heart]] care core  
+[𓄤](𓄤)[𓄣](𓄣)♡ cardio > [[heart]] care core  
 [𓌨](𓌨) Kvr קיר 𓇤 郭 > Wehr, wall 𓉖 𓊋  
 [𓊨](𓊨) Kar = Stand/Stadt  
 [𓉗](𓉗) guard горт gort घर = Home गृह Gare [[𓉔]] 𓉐 gida koti 家 = gaa (vs dom=pig) fogar  
