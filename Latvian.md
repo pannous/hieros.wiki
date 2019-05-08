@@ -12,6 +12,7 @@ drink 𓏏𓐍𓈗 dkr/dger ~ GERti < Tiger/Tigris?
 dgert <> durst  
 
 to live: Gyventi > GENE ...
+to know:  ism < išmanyti < wis.man.do / wisdom < weise.tun / Waīstun <3 !!!
 
 
 𓋳 Garment matches fine 𓋴+[[𓏠]]+𓈖+[[𓏏]], however Latvian offers a different reading:  
