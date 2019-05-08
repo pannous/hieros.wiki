@@ -3,9 +3,9 @@ KUR international mega root of urbanization (and Egyptian variants)
 𓊖 √QVR(t)² ⊕  < G-B-R 🏔  > G-R-B [[𓅨]]  
 
 The central meaning of KUR was:  
-Height,center->mountain,hill,city,land->culture,court,work𓂓->...  
-center,core->grain,heart,meat->...  
-circle->𓊖𓐍𓇳-> ... 𓂻 gir <> [[𓇾]]TER > CER 
+Height,center⇨mountain,hill,city,land⇨culture,court,work𓂓⇨...  
+center,core⇨grain,heart,meat⇨...  
+circle⇨𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER  
 
 [𓀠](𓀠) qR(t) heigh(t)⋍great 𓈎𓄿𓏏𓀠  চওরা  
 [[𓅨]] very great [[𓅨]]𓂋𓏏 √gVrt  
@@ -25,34 +25,34 @@ circle->𓊖𓐍𓇳-> ... 𓂻 gir <> [[𓇾]]TER > CER
 [𓊨](𓊨) Kar = Stand/Stadt  
 [𓉗](𓉗) guard горт gort घर = Home गृह Gare [[𓉔]] 𓉐 gida koti 家 = gaa (vs dom=pig) fogar  
 [𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte @ KUR 𓈉 church ⲉⲕⲕⲗⲏⲥⲓⲁ [[𓊹]] ?  
-[𓉗](𓉗) 𓊖 qvr 4 vs [[𓈉]] cir 3,14 𓊖
-[𓊋](𓊋) court curved corner <> 𓀄 [[cover]]     
+[𓉗](𓉗) 𓊖 qvr 4 vs [[𓈉]] cir 3,14 𓊖  
+[𓊋](𓊋) court curved corner ⇔ 𓀄 [[cover]]  
 [𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman …  
-[𓊔](𓊔) carne 𓉓 খানা ⋍ food caro (“flesh”) red 𓂋 <> 𓂋 corn kern grain 𓇤 𓇠 𓈒𓈒𓈒 𓈒 𓌽 gerste  
+[𓊔](𓊔) carne 𓉓 খানা ⋍ food caro (“flesh”) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓇠 𓈒𓈒𓈒 𓈒 𓌽 gerste  
 [[𓇤]] cairn [𓊎](𓊎) of grain 𓊘 grainery  
 [[𓇏]]  χώρα χωρίον ἀγρός Acker acre agro akura ⲕⲟⲓ scot? 𓐍𓏏[[𓇏]]𓈅 𐀏𐁀  
 [[𓆷]]𓈇𓏤 𐀀𐀒𐀫𐀸 a-ko-ro-we γεώργιον georgion ⲓⲟϩⲓⲭ  
 [𓐍](𓐍)𓂋𓉐 ⛼ kurgan/grave/churche  𒆠𒈤 : tomb karner charnel  
-[𓊻](𓊻) KurNugia carnārium netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury <> 𓏌𓏌𓏌 (n)urn  
+[𓊻](𓊻) KurNugia carnārium netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury ⇔ 𓏌𓏌𓏌 (n)urn  
 [𓊹](𓊹)𓌨𓂋𓈉 negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  
 [[𓊭]] 𓈎𓂋𓋴𓅱𓊭 grave गृह curse™ Sarg@kurgan@Kasach qabaru qbara qboro = bury 𓏂  𓐍𓊪𓏏𓏱 [death]?  
 [[𓁀]] cradle 𓊃𓇥𓂋𓇋𓇋𓏏 𓁀 vs snore  
-[𓊿](𓊿) ערב = غراب ghurab Rabe [[𓅆]] Greif > Horvs > avis   
-[𓊿](𓊿) ערב = غَرْب‎  ḡarb (west𓋀) Arb = Abend-Land  <> garb=part 𓋴𓁷𓂋𓀜?  
+[𓊿](𓊿) ערב = غراب ghurab Rabe [[𓅆]] Greif > Horvs > avis  
+[𓊿](𓊿) ערב = غَرْب‎  ḡarb (west𓋀) Arb = Abend-Land  ⇔ garb=part 𓋴𓁷𓂋𓀜?  
 [𓋓](𓋓)[[𓋘]] crown ⲁⲛϫⲱϫ AnKuron 円𐘮⋍京 *KRAŊ=京  
-[𓐍](𓐍) gray kara kala[de]: dark color  𓋴𓈎𓂋𓌪 scar <> 𓊿𓊻  
+[𓐍](𓐍) gray kara kala[de]: dark color  𓋴𓈎𓂋𓌪 scar ⇔ 𓊿𓊻  
 𓈎𓂋𓂋𓊡  storm (-cloud)|coort कोहरा kohrā.di grottig > cloudy  4 Kur-Winde™  
-current
-[𓎼](𓎼)𓎼𓂋𓎛 кар (kar) deaf <> 𓋴𓎼𓂋𓎛𓂢𓏛 secure 
-[[𓌗]] cord,Kord <> 𓋴𓌗𓂋𓎗𓅱𓆓𓏛 secure = 𓋴𓂋𓌗 ~ 𓊃𓐍 <> 𓊃𓈎𓄿𓀏𓋹  
-[[𓎡]]𓄿𓀁 care / calm ϥⲁⲓⲣ <> ϫⲓⲛϥⲓⲣ anxiety/thinker ⲱⲟⲩϣ worries  
-[[𓂝]] cheiro => care 𓂝𓍯𓂡 careful! 𓁹𓉔𓂋𓏜  𓎔? <> 𓍿𓎛𓅱𓄑𓏥 ?   
-[[𓇥]] Korb / cure / kerker <> carpet?    
-[[𓂙]] crew <> 𓐑 𓏥 oar  
+current  
+[𓎼](𓎼)𓎼𓂋𓎛 кар (kar) deaf ⇔ 𓋴𓎼𓂋𓎛𓂢𓏛 secure  
+[[𓌗]] cord,Kord ⇔ 𓋴𓌗𓂋𓎗𓅱𓆓𓏛 secure = 𓋴𓂋𓌗 ⋍ 𓊃𓐍 ⇔ 𓊃𓈎𓄿𓀏𓋹  
+[[𓎡]]𓄿𓀁 care / calm ϥⲁⲓⲣ ⇔ ϫⲓⲛϥⲓⲣ anxiety/thinker ⲱⲟⲩϣ worries  
+[[𓂝]] cheiro => care 𓂝𓍯𓂡 careful! 𓁹𓉔𓂋𓏜  𓎔? ⇔ 𓍿𓎛𓅱𓄑𓏥 ?  
+[[𓇥]] Korb / cure / kerker ⇔ carpet?  
+[[𓂙]] crew ⇔ 𓐑 𓏥 oar  
 [[𓂚]] guerre/archer  
-[[𓂋]] core/corn/grain -> ghair עִיר -> UR -> 'R' <> (pi)rinç, oriz, rice चावल 쌀 ≠ [[saat]]  
+[[𓂋]] core/corn/grain ⇨ ghair עִיר ⇨ UR ⇨ 'R' ⇔ (pi)rinç, oriz, rice चावल 쌀 ≠ [[saat]]  
 𓐍𓂋/𓎼𓂋 car gar cause core > और and/or for gar>ja  
-𓌨 KUR 𒆠 country, lower 𓌨, down below kar-dan   
+𓌨 KUR 𒆠 country, lower 𓌨, down below kar-dan  
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [𓐍](𓐍) Gyro  
 
 1000 connotations but all lead to above 4 roots connected with 𓊖  

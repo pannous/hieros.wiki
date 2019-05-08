@@ -1,20 +1,20 @@
 
 https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian  
 
-Rang/range = color
+Rang/range = color  
 
-rəng reňk renk rengarenk 𐭫𐭭𐭢‎ (rang) রং (rông) رنگ‎ (rang)
-... orange naranga tauranga ኣረንጓዴ (ʾarängʷade) = har'ranga=green <> hari<sari<sahari<gari<kari>kaji...
+rəng reňk renk rengarenk 𐭫𐭭𐭢‎ (rang) রং (rông) رنگ‎ (rang)  
+... orange naranga tauranga ኣረንጓዴ (ʾarängʷade) = har'ranga=green ⇔ hari<sari<sahari<gari<kari>kaji...  
 
-වර්ණ (varṇa) <<
-barba, barva, Farbe!!
+වර්ණ (varṇa) <<  
+barba, barva, Farbe!!  
 
 Many hieroglyphs are coloured, though the paint has worn off most stone inscriptions. Colors vary, but many glyphs are predominantly one colour or another, or a particular combination (such as red on the top and blue on the bottom). In some cases, two graphically similar glyphs may be distinguished solely by colour, though in other cases it's not known if the choice of colour had any meaning.  
 
-well attested color words:
+well attested color words:  
 
 𓍿 𓅓 𓋴 𓏞|kırmızı|red, ruddy, violet| kırmızı ⇔ Kirsch karmir karim chroma carnelian (skin/meat)  
-𓎡 𓄿 𓅱|carun|GREEN/GRÜN|grün ~ gwyrdd@cym ~ verd
+𓎡 𓄿 𓅱|carun|GREEN/GRÜN|grün ⋍ gwyrdd@cym ⋍ verd  
 
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
 𓐍 graun Green color chlora [[𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍]]  
@@ -31,11 +31,11 @@ well attested color words:
 𓆼 ChA green  
 𓆭 green verd vs red  
 𓐍 kry 🍏 gray-green  
-𓆎 km green-black kermit 검 𓐍 𓆈 
-𓆈 salamander (green-yellow yashil/sary) zeleno Selen = moon (silent) 
-𓆅 verd first 𓇋 fur 𓇌  vs 𓆄 schu:
-𓆄 shu yellow+green schur/jaun ^^
-𓇌 𓇋 [green 𓆅] vs 𓏭 baby blue flieder fiedern
+𓆎 km green-black kermit 검 𓐍 𓆈  
+𓆈 salamander (green-yellow yashil/sary) zeleno Selen = moon (silent)  
+𓆅 verd first 𓇋 fur 𓇌  vs 𓆄 schu:  
+𓆄 shu yellow+green schur/jaun ^^  
+𓇌 𓇋 [green 𓆅] vs 𓏭 baby blue flieder fiedern  
 
 𓊪  pool 青 (ao) blau/green!  
 𓈙 azure wasser blue pool 𓈜 𓈛 vs 𓈙 schwatt  
@@ -49,14 +49,14 @@ well attested color words:
 
 𓅱 Huhn 🐤 huáng 黄黃焕  𓏲 🌔  
 𓄣 men 💛 moon 🌔 🍋 𓏠  
-𓇺 Iahn Janus jaune (yellow-silver) <> argent 
+𓇺 Iahn Janus jaune (yellow-silver) ⇔ argent  
 𓇹 𓇺 🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold  
-𓇹 𓇺 🌔 zeleno Selen = moon (silent) żółty
+𓇹 𓇺 🌔 zeleno Selen = moon (silent) żółty  
 🍋 lemon le moon (yellow color) vs  
-🍋 lemon = harbor ⇔ almond (shape+color) ≠ 𓂋 red orange 
+🍋 lemon = harbor ⇔ almond (shape+color) ≠ 𓂋 red orange  
 𓌀 𓌁 𓋾 giraffe cepter ⇨ yellow chryo  hexa vs 赤  
 𓆓 Djungelb jaune (yellow) 𓆑  
-𓄝 shot <> scot?  (vs 𓄛𓄜 ??)  
+𓄝 shot ⇔ scot?  (vs 𓄛𓄜 ??)  
 
 𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン [[charm]] 🔴⚫ Kirsch-Rot  
 𓂓 kar Körper-Rot [[𓆣]] 𓂓 καρκίνος 🦀  
@@ -70,8 +70,8 @@ well attested color words:
 𓆱 ast ⋍ ocker ocre  
 𓎼 grimson red  
 𓎼 axe 🔺 𓎼 赤 aka® vs 𓆈 Echse (green?)  
-𓊃 kymson ~ crimson / zafran 𓋴 Red   𓎭𓎆𓎅?
-𓋴 červen ⇔ KIR Red <> 𓋴 Sofa Kissen     
+𓊃 kymson ⋍ crimson / zafran 𓋴 Red   𓎭𓎆𓎅?  
+𓋴 červen ⇔ KIR Red ⇔ 𓋴 Sofa Kissen  
 𓋴 ṣafrāʾ ʾáṣfar red/yellow safran!  
 𓏲 warqu = red/yellow safran  
 🍎 gourd  果 red karim kirsche kırmızı 𓍿𓅓𓋴𓏞 果水 guǒrshui  
@@ -80,14 +80,14 @@ lolo le'lun লাল lal red vs lemon
 𓂋 orange? ≠ mandel 🔸 ⇨ red  
 𓂋 rot core-mouth CRMTH ^^  vs  
 𓐍 charamde chromet KMT 'ballque' green/gray/blue/black  
-𓃀 b'n ~ brown punic@FIN pink body red<>regel 𓃀
+𓃀 b'n ⋍ brown punic@FIN pink body red⇔regel 𓃀  
 𓄟 meso brown animals  
 
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange ƒ: sharad 🌞 💥  
 𓊖  赤 あか aka® ocre @ acre ⇔ 田,町,思,留,略,番 tian tan 丹 dunkel  
 〇 kyro:ice,snow clear pure bei.de Hei vs Hellicht 🔵 vs 𓐍 kry 🍏 gray-green  
 🌣 cara clara sharad 🌞 shine ☼ sun 🌞 sonne jaune  
-𓇯 Patara PaRang = blue Assur Azur!  🔵 Jupiter?
+𓇯 Patara PaRang = blue Assur Azur!  🔵 Jupiter?  
 𓉔 Blue beith bhau 青 (ao) ⇔ hei? / huang : orange @wenzel  
 𓏏 	Blue ⇔ ptoma=bread?  
 𓋹 sank cyan ankerun : green  
@@ -96,8 +96,8 @@ lolo le'lun লাল lal red vs lemon
 
 𓈍 crown chroma ⋍ x*range rain-bow  
 𓊽 djed JEDE Farbe (BPBGYR) rain reign  
-𓋛 bunte plume blume? 𓋛 Shuti <> 2*𓆄 Schutz 
-𓅭 bunte bint (Tochter)  	
+𓋛 bunte plume blume? 𓋛 Shuti ⇔ 2*𓆄 Schutz  
+𓅭 bunte bint (Tochter)  
 𓈐 rod RGB! :(  
 
 𓈎 blue/yellow ?  

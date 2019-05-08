@@ -1,1 +1,1 @@
-Language of the [[Getae]] Γέται, singular Γέτης, proto [[Goth]]
+Language of the [[Getae]] Γέται, singular Γέτης, proto [[Goth]]  
