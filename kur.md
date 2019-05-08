@@ -5,7 +5,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 The central meaning of KUR was:  
 Height,center->mountain,hill,city,land->culture,court,work𓂓->...  
 center,core->grain,heart,meat->...  
-circle->𓊖𓐍𓇳-> ... 𓂻 gir <> [[turn]][[𓇾]]  
+circle->𓊖𓐍𓇳-> ... 𓂻 gir <> [[𓇾]]TER > CER 
 
 [𓀠](𓀠) qR(t) heigh(t)⋍great 𓈎𓄿𓏏𓀠  চওরা  
 [[𓅨]] very great [[𓅨]]𓂋𓏏 √gVrt  
