@@ -9,7 +9,7 @@ The following signs where consistently painted red:
 𓂝 dan 丹 tan tain dar der(red)  
 𓂧 dar der(red) ^^  
 𓂧 'chir kir 🔴 🍎 vs 𓐍 kara/gry  
-𓇳 red sun-rad 🔴 vs 🌞 [[Sahra]]:Sára/sary@Turk,Ural,Sem > žǎlt > geld  
+𓇳 red sun-rad 🔴 vs 🌞 [[𓇳]]SáRa/sary@Turk,Ural,Sem > žǎlt > geld  
 𓃓 taurind (red) vs 𓄛𓄜?  
 𓆱 ast ⋍ 赤 aka®  
 𓆱 ast ⋍ ocker ocre  
