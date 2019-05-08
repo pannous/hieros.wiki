@@ -1,6 +1,6 @@
 KUR international mega root of urbanization (and Egyptian variants)  
 
-𓊖 √QVR(t)² ⊕  < G-B-R 🏔  
+𓊖 √QVR(t)² ⊕  < G-B-R 🏔  > G-R-B [[𓅨]]  
 
 The central meaning of KUR was:  
 Height,center->mountain,hill,city,land->culture,court,work𓂓->...  
