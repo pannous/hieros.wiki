@@ -12,6 +12,7 @@
 [[𓊿]] ምዕራብ məʿrab מערבא‎ ma‘rbā  
 мағриб (tg) (maġrib) => Magreb  
 மேற்கு (ta) (mēṟku) <> [[Merkur]] [[Amerika]]  !
+[[**Mark**]] > [[Malik]]
 
 
 <> Gerber, guard?
