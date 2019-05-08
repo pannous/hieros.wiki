@@ -33,7 +33,8 @@ The modern connotations of 'Lybians' have little to do with the Egyptian [[ethno
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Red Khmer, Zimmermann?   
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Domehr <> Demos 'Free Folks' @Liberia ?  
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Commoner <> [[Human]]  
-𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Cimbri vs Karsax vs black ____ ?  
+𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Cimbri vs Karsaha?
+𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Cambretan vs Saxons? <> [[tin]] !  
 𓍿 𓌙 𓎛 𓏌 𓏌 𓈀 𓏌||(locality) Libya|~Sahara!  
 𓍘 𓅓 𓎛 𓇋 𓌙 𓀀 𓏥 𓁐||Libyans| *Admahians ? Tamericans? ⲙⲉϩⲓ=feather
 𓍘 𓎛 𓈖 𓏌 𓏲 𓌙 𓈉 𓏥||(locality) Libya| <> Tunesia Denizen  
