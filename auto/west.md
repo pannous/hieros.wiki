@@ -1,1 +1,13 @@
-[𓊿](𓊿)  
+[[𓊿]] Amun #IMNT #immense   
+[[𓅆]] Greif غَرْب ‎ḡrb غُرَاب‎ ḡurāb Rabe [[big]]  
+[[𓅆]] غَرْب ‎ḡrb qərb ... <>  ערובה‎ ʿrōbā Europe  
+[[𓊿]] ምዕራብ məʿrab מערבא‎ ma‘rbā
+[[𓋀]]𓏏 𓆅Fe+𓋴S+𓏏T > West < rav𓇳set > (r)occid
+𓋀𓏏 पश्चिम paści > [[feather]] > veast > West <> vast
+[[𓋅]]  
+
+غَرْب‎ gharb, “occident, west”
+𒌓[[𒋙]] erebu, “to set, occident, west” (Akkadian)
+𐤏𐤓𐤁‎ ʿereb Abend
+
+vakarai
