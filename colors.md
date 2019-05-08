@@ -10,6 +10,11 @@ barba, barva, Farbe!!
 
 So far we [[know|PIE]] that Egyptians were closer to European/Levant types than to Sub-Saharan ethnies. After the [red headed mummies](PIE) of the founding years, their skin color was indead almost as red as the color egyptians chose on their hieroglyph paintings:
 ![Egyptian_races](https://user-images.githubusercontent.com/516118/57413658-84712300-71e4-11e9-9abf-aa2ace4098ac.jpg)
+A more realistic Egyptian painting of contemporary ethnies.
+1. First: 'Libyan'/European, note the [Feathers](west) and the [tatoos](Goth)
+1. Second: guess
+1. Third: 'Asiatic'
+1. Fourth: Egyptian
 
 Many hieroglyphs are coloured, though the paint has worn off most stone inscriptions. Colors vary, but many glyphs are predominantly one colour or another, or a particular combination (such as red on the top and blue on the bottom). In some cases, two graphically similar glyphs may be distinguished solely by colour, though in other cases it's not known if the choice of colour had any meaning.  
 
