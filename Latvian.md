@@ -12,3 +12,5 @@ The situation looks much less dire in Latgalian:
 𓏠𓈖𓐍𓏏𓋳 Mönchskutte? same signs 
 
 These may be puns, dialectic readings, or just different words with the same 'root' letters.
+
+Also see [[https://github.com/pannous/hieros/dicts/swadesh/BALTIC.csv]]
