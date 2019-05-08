@@ -12,7 +12,7 @@ present imperative - ker! ⇔ [𓂓](𓂓) kar = work
 te ker.el -to do ⇔ [𓂓](𓂓) ⇔ kardan karman …  "takecare"  suffix -l 3rd person  
 te [ha](Hase).l - to eat  
 
-[pronouns](Pronouns) are quite European:  
+Being an Indo-Aryan language, their [pronouns](Pronouns) are quite European:  
 
 | person | singular |	plural |  
 |--------|----|----|  
