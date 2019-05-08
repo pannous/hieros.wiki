@@ -13,4 +13,4 @@ The situation looks much less dire in Latgalian:
 
 These may be puns, dialectic readings, or just different words with the same 'root' letters.
 
-Also see [[https://github.com/pannous/hieros/dicts/swadesh/BALTIC.csv]]
+Also see [[https://github.com/pannous/hieros/tree/master/dicts/swadesh/BALTIC.csv]]
