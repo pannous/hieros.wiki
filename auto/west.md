@@ -5,6 +5,7 @@
 𓋀𓏏 पश्चिम paści > [[feather]] > veast > West <> vast
 [[𓋅]]  
 
+غَرَبَ‎ ḡaraba, “to set”, “to go down” <> [[gir]] [[Geber]]  
 غَرْب‎ gharb, “occident, west”  
 𒌓[[𒋙]] erebu, “to set, occident, west” (Akkadian)  
 𐤏𐤓𐤁‎ ʿereb Abend  
@@ -13,4 +14,6 @@
 மேற்கு (ta) (mēṟku) <> [[Merkur]] [[Amerika]]  !
 
 
-vakarai
+<> Gerber, guard?
+
+vakarai 
