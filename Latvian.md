@@ -14,7 +14,6 @@ dgert <> durst
 to live: Gyventi > GENE ...
 to know:  ism < išmanyti < wis.man.do / wisdom < weise.tun / Waīstun <3 !!!
 
-
 𓋳 Garment matches fine 𓋴+[[𓏠]]+𓈖+[[𓏏]], however Latvian offers a different reading:  
 𓋳 suknelė : s+gmn+nil < [[𓋴]]+[[𓏠]]+[[𓈖]].  We have yet another totally different order in a similar word
 𓏠𓈖𓐍𓏏𓋳 Mönchskutte? same signs 
