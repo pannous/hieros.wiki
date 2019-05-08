@@ -1,6 +1,6 @@
-[[𓊿]] Amun #IMNT #immense  
-[[𓅆]] Greif غَرْب ‎ḡrb غُرَاب‎ ḡurāb Rabe 𓅂 [[big]]  
-[[𓅆]] غَرْب ‎ḡrb qərb ... ⇔  ערובה‎ ʿrōbā Europe  
+[[𓊿]] Amun #IMNT immense “west” 
+[[𓅆]] Greif غَرْب ‎ḡrb غُرَاب‎ ḡurāb Rabe [[big]]  
+[[𓅆]] غَرْب‎ gharb “west” qərb ... ⇔  ערובה‎ ʿrōbā Europe  
 𓆄𓅱𓏏𓁸||feather| 𓆄v𓅱t𓏏3[[𓁸]] vs shoot [[𓄝]] ⇔ Scots  
 𓆄𓏏𓏤 feather 𓆄𓅱𓏏𓆃  
 [[𓆄]][[𓏏]]⋍𓋀 փետուր pʿetur թեպուր >  [[feather]] पश्चिम paści باختر‎ bāxtár > вест, vest > West ⇔ vast  
