@@ -4,12 +4,31 @@
 **Geten** und **Trauser** sind die wichtigsten Stämme dieses Volkes, deren Philosophen sich einzig den Griechen messen können.
    Herodotes citation needed
 
-𓐍𓂧𓊛 North ~ [[Kurd]] => specific ethnonyms of many more or less related PIE 'northeners':
-Kurd | Gudea | Ghat | Hatti⋍Hittite | Gauls | Kelten | Goth | Gutes | Geats
-We postulate that all these ethnics related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch, with the exception of some Island-celts.
+𓐍𓂧𓊛 [[North]] ~ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':
+Kurd | Kelt | Gauls | Celts | Goth | Ghat | Hatti⋍Hittite | Gudea | Gutes | Geats
+We postulate that all these ethnics are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [[PIE]], with the exception of some Island-celts.
+
+
+"Die **Thraker** sind nach den Indern das größte Volk" 
+      Herodotes Terpsichore (5. book 3. paragraph page 410)
+
+Thraker may refer to other northernes: Troyka TarTars Druids ...
+'Turks' might have been more of a toponym than a ethnonym, just like not all Indi are Hindi (but most).
+The Homeland of the Thracians was relatively clearly defined: Europe and the northern steppes (up to Tocharia?).
+
+Being a very 'philosophic' people and in possession of chariots, we can infer that they must have been much more culturally advanced than commonly depicted. Interestingly the German wiki gives a very different first impression
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Thracian_treasure_NHM_Bulgaria.JPG/440px-Thracian_treasure_NHM_Bulgaria.JPG)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Thracian_Horseman_Histria_Museum.jpg/440px-Thracian_Horseman_Histria_Museum.jpg)
+
+To the English 'barbarian' depiction:
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Trak_peltasta.jpg/500px-Trak_peltasta.jpg)
+
+Obviously the borders of this people are depicted much too small, given that they were almost as populous as the Hindi and the density of their cities can't have been much higher than say the Persians'.
+There might be other markers, if we can trust Herodotes and Egyptian depictions of [[race]]s: Tatoos, body height, often red/blond hair, chariots, birds on ships, kurgans, and others.
 
 Herodotus calls the Geti of Muntenia, Moldavia and the North of Bulgaria as well as the Dacians of the Carpathian Mountains "the bravest and the justest of all the Thracian tribes."  
-
 
 Several scholars, especially in the Romanian historiography, posit the identity between the Getae and their westward neighbours, the [[Dacians]]. Dutch ~ Deutsche ~ Gothen ~ Getae.  
 
@@ -27,7 +46,7 @@ Dann Leichenschmaus an **Grabhügel** mit **Kampfspielen**
 Preise für Zweikämpfer  
 
 
-Nördlich von Thrakern = "Terra Inkognita" (Geheimhaltung) 'gehört den Bienen'.  
+Nördlich von Thrakern = "Terra Inkognita" (Geheimhaltung) 'gehört den Bienen'.  ([[𓆤]] HorNeith symbol of North).
 Jenseits des Istros (Danube) endlose Öde, dort leben **Sigynner** mit **medischer** Kleidung. Zigeuner Pferde zottig, schwache schnelle Ponnies vor Wagen. Land der Sigynner reicht nah an die (V)Eneter an der Adria. Wollen aus [[Medien]] stammen (confirmed now and clothes). Sigynner heißt Krämer bei den Ligyern, Lanze bei den Kypriern (German).  
 "Dessen Küste machte Megabazos den Persern untertänig"  
 
