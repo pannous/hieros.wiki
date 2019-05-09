@@ -15,7 +15,7 @@ circle⇨𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [𓊖](𓊖) Gorod 𓊖𓏏𓏤 ⋍ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [[ting]])  
-[𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  
+[𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  *KarBait > urbis, orbit, Kürbis ...   
 [𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle [[𓐍]] gray grau  
 [[𓇾]] 𒆳 KUR cer ter terrain territory [[3]] 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ⋍ gaol   vs  
