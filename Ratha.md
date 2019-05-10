@@ -1,16 +1,15 @@
 ## Right and Order
 
-Right and Order strong Indo-Germanic [[root]]s! <> [[HERD]]/[[RISE]]
+Right and Order are strong Indo-Germanic [[root]]s! <> [[HERD]]/[[RISE]]
 
 [[Ṛta|https://en.wikipedia.org/wiki/%E1%B9%9Ata]] (/ˈrɪtə/; Sanskrit ऋत ṛta "order, rule; truth")
 
 𓈖 𓌻 𓂋 𓏏 𓀁 = IN ORDER 
 𓈖 𓌻 𓂋 𓅱 𓏏 𓀁 = IN ORDER (that)
 1. Inmer Orda / Rvda
-2. In Meruta <> [[Maat]],Veritas 
+2. In Meruta <> [[Maat]], Veritas 
 
-No matter the exact form 𓂋 𓏏 > Order !
-𓌻 𓂋 𓅱 𓏏 <> [[Hermes]] ?
+No matter the exact form, [[𓂋]][[𓏏]] R.D > Order !
 
 Rita, Aretha, Martha, Mauritius, Maurice, [[Mark]]>Malik
 
@@ -29,6 +28,22 @@ Ratha (Proto-Indo-Iranian: *Hrátʰas, Sanskrit: रथ, rátha, Avestan: raθa)
 The Indus Valley Civilization sites of Daimabad and Harappa in the Indian subcontinent, there is evidence for the use of terracotta model carts as early as 3500 BC during the Ravi Phase.
 
 During the Harappan Period (Harappa Phase, 2600–1900 BC) there was a dramatic increase in terracotta cart and wheel types at Harappa and other sites throughout the Indus region. The diversity in carts and wheels shows local refinements of the original bullock-cart invention, which spread very rapidly from it's unknown place of invention from Europe to India. 
+
+Chariot Revolution
+After the invention of the (bit-driven) Chariot from earlier carts and cards, some archaeological force, which is nowadays identified with the 'Aryens' captured the world by storm: They conquered pretty much every country in Eurasia. Their [crusade](Kur) is easy to trace because they had the custom of burying their leaders in huge graves [[Kurgans]] with their gold and their chariots included.  
+
+Egypt was reached by around 1650BC, igniting the [Second Intermediate Period](https://en.wikipedia.org/wiki/Second_Intermediate_Period_of_Egypt). The reign of the so called Hyksos Ὑκσώς ([[𓋾]]𓏘𓏮 𓐍𓆼𓋴𓏏𓈉 Herrscher Kr[[𓆼]]st 𓆼=1000 𓐍𓆼𓋴𓏏𓈉<east/foreign < šarg ~ 𓐍𓆼𓋴?).
+
+Their last king Khamudi was expelled from Egypt c. 1550 BC, possibly giving rise to a new stratum in Greek history, bringing the famous mummified golden mask of Minoa, [[Linear-B]] and of course the chariot.
+
+They associated with the Egyptian storm and desert god, Set, whom they called [s]TarHund. Although some names such as the biblical '[[Jakob]]' are commonly treated as [[Semitic]], new research shows that at least many other names are indeed of typical Indo-European origin:
+
+TarHundaRadus [[𓁣]],
+PiyamaRadus, ?
+[RhadaMantys](Radhamanthys), 
+Meriones maryanna "Marion" ~ 馬mare~runner
+
+
 
 Four different theories for the spread of Indo-Germanic languages:
 1. Via the early Anatolian Neolithic revolution
@@ -69,3 +84,6 @@ order < worda [[𓌃]]𓂧𓏏𓀁
 𓊃 𓐙 𓂝||put in order| [[Summer]]:Law
 [[𓎗]] 𓅱 𓏛||give orders ?
 𓏏 𓐍 𓏏 𓐍 𓂻||disorder
+
+
+𓌻 𓂋 𓅱 𓏏 <> [[Hermes]] ?
