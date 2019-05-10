@@ -26,6 +26,27 @@ red rod (roter Faden) < [[Radha|https://github.com/pannous/hieros/wiki/Radhamant
 [[Ratha|https://en.wikipedia.org/wiki/Ratha]] < chariot <> [[Kur]][[Rad]]  
 Ratha (Proto-Indo-Iranian: *Hrátʰas, Sanskrit: रथ, rátha, Avestan: raθa) is the Indo-Iranian term for a spoked-wheel chariot or a cart of antiquity. Its equivalent term in the Dravidian languages is taer.
 
+The Indus Valley Civilization sites of Daimabad and Harappa in the Indian subcontinent, there is evidence for the use of terracotta model carts as early as 3500 BC during the Ravi Phase.
+
+During the Harappan Period (Harappa Phase, 2600–1900 BC) there was a dramatic increase in terracotta cart and wheel types at Harappa and other sites throughout the Indus region. The diversity in carts and wheels shows local refinements of the original bullock-cart invention, which spread very rapidly from it's unknown place of invention from Europe to India. 
+
+Four different theories for the spread of Indo-Germanic languages:
+1. Via the early Anatolian Neolithic revolution
+2. Via the Chalcolithic revolution which originated on the Danube around ~5500BC, spread to the Caucasus ~4200BC and reached much of the rest of Eurasia shortly afterwards.
+3. Via the Chariot revolution starting ~2000BC somewhere between the Ural and the Harappan Civilization.
+
+Stages of Homo sapiens urbanis:
+
+0. South Afrika
+1. Levante/Europe Nostratic?
+2. Gobekli tepe Adamite (Sem+Ham+Yafet)
+3. Anatolia proto-PIE
+4. Varna/Steppe PIE
+5. Maykop IE?
+6. Global expansion: Egypt, Sumer, Harappan
+7. Chariot Warriors definitely Indo-Germanic
+
+2800BC Harappa as Indo-Germanic center of Two Wheeled Carts, surrounding sites show no contemporary carts, whereas Harappa has dozens of clay models! 
 
 
 https://github.com/pannous/hieros/wiki/Radhamanthys
