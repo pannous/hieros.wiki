@@ -70,7 +70,8 @@ current
 [[𓂚]] guerre/archer  
 [[𓄋]] Khorn > Hörner, Höhrner = Ohren
 [[𓅨]] ḡurāb غُرَاب‎ = Rabe = herb, very great [[𓅨]]𓂋𓏏 √gVrt  
-[[𓁷]] Geber=man G-B-R <> gubernaut C-P-R-t [[Super]] 𓁷 [[VIR]] root 
+[[𓁷]] Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf 
+[[𓁷]] Geber G-B-R <> C-P-R-t Super Duper > Cyber > Hyper > Über > [[para]],pro,vor,fore, 𓁷 [[VIR]]  [[Super]] roots  
 [[𓂋]] core/corn/grain ⇨ ghair עִיר ⇨ UR ⇨ 'R' ⇔ (pi)rinç, oriz, rice चावल 쌀 ≠ [[saat]]  
 𓐍𓂋/𓎼𓂋 car gar cause core > और and/or for gar>ja  
 𓌨 KUR 𒆠 country, lower 𓌨, down below kar-dan  
