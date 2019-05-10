@@ -59,7 +59,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 1 einz < ünc  
 1 𓏌𓎡𓀀 ikinsi Ik/wir 𓇋𓀀 birinci (first-one) vs !! 
 2  𓎡𓀀 ikinci  youg 𓎡𓀀 kaksi  [[𓀀]]~[[sir]]/Sie/sensai second-one
-2 *cecünci ~ second 
+2 ★cecünci ~ second 
 2 tawi 𓈇 two lands
 2 ta'owm = twin
 2 tvi 𓏮 = 𓍘𓇋 !  
