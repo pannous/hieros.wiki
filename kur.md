@@ -28,7 +28,8 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER
 [𓊖](𓊖) Gorod 𓊖𓏏𓏤 ⋍ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [[ting]])  
 [𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...   
 [𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
-[𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle chariot > 𐃏 ROTA/[[Ratha]]  
+[𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle chariot > 𐃏 ROTA/[[Ratha]] 
+[[𓊖]] car गाड़ी gāṛī कार kār < cart vs sledges 𓌞[[𓍃]]. Modern 𓌝 chariots arriving in the Third Intermediate  
 [[𓐍]] gray grau char kara  > [[colors]] kala كحال‎ хура chrome [[𓆎]] chemie 𓆏 nigra qerner שְׁחֹרָה‎ sh'khorá 
 [[𓎡]] carafe غُرْفَة‎ ḡurfa غَرَفَ‎ ḡarafa شَرَاب‎ šarāb => sirup(soup), jar, your, cap>ap=आप 𓎸𓃝 𓎸𓅓𓏲  
 [[𓇾]] 𒆳 KUR cer ter terrain territory [[3]] 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
