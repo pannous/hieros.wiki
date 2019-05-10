@@ -38,32 +38,37 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 0 𓎫 mull/null  
 0 𓊪 O ⇔ 𓂋/𓎛 1/∞  𓈒𓏸𓇳 solo 0 vs 1 [𓆇](𓆇) ego,ich,yek  
 1 mono 𓅱𓂝 ⇔ mine 𓈖  𓈖  𓎡  
-1 Ik 𓏤 yek (Ich vs Du 2) 𓀀  
-1 I    𓏤 vs 	𓏮 丫yā fork 以​牙  
+1 Ik 𓏤 yek (Ich vs Du 2) 
+1 yksir 𓇋𓀀 いち 𓏌𓎡𓀀 egwo 一我
+1 I = 𓇋 = I (me)
+1 I    𓏤 vs 	𓏮 丫yā fork 以​牙  Ihr
 1 on 𓏤				Babel.on𓃀𓃀𓂋𓏤𓈉  Babylon  
 1 us 𓏤 eins   Babel.us𓃀𓃀𓂋𓏤𓈉  Byblos (late reading)  
 1 'uhn 𓅱𓂝		lun,sun,moon,noon	: wa'  
 1 oan  𓌠				vs 𓌟  2   wahed@Arab  
 1 whone  𓅱𓂝  
 1 phoone   𓌡		T21 [har]poon  1 𓌠 bone [𓄹](𓄹) vs 𓌟  2  
+1 protho 𓇋 փետուր pʿetur
+1 first בראשית  𓇋 = رِيش‎ rīš <> rise, 𐇒[[𓁶]]
+1 first 𓇋 перо́  پر‎ par пъ́рви pǎ́rvi birinci@Turk ...
+1 pirmā 𓇋𓀁  पर्ण parṇá
 1 fither 𓇋
-1 first בראשית  𓇋  رِيش‎ rīš 𐇒𓁶
-1 first bir 𓇋 перо́  پر‎ par
-1 protho 𓇋𓀀 փետուր pʿetur
-1 premier 𓇋𓀁  पर्ण parṇá
 1 first  išten@Akkad ersten vs fist 𓂬  
-1 pirst first@Turk  𓌡 pierce
-1 einz < ünc  𓇋𓀀 ikinsir 'egon'
-1 ek ich ego 𓇋𓀀 yksi = 1
+1 first 𓌡 pierce
+1 ቀዳማይ ḳädamay 𓏌𓎡𓀀 (I,ego,adam-I,pirmā,*moi[[𓀁]]) vs kedd=2 𓎡𓀀 (second cut, yougo 𓎡)
+1 einz < ünc  
+1 𓏌𓎡𓀀 ikinsi Ik/wir 𓇋𓀀 birinci (first-one) vs !! 
+2  𓎡𓀀 ikinci  youg 𓎡𓀀 kaksi  [[𓀀]]~[[sir]]/Sie/sensai second-one
+2 *cecünci ~ second 
+2 tawi 𓈇 two lands
+2 ta'owm = twin
 2 tvi 𓏮 = 𓍘𓇋 !  
 2 tei/tou 𓏮 = 𓏏  
 2 toe  𓃅  (toe=Zeh!)  
-2 toe  𓌟			T19 toe,two,thun  𓌟  
-2	ta'owm=twin@SEM ++++  
-2	twau 𓈇 		Tawi two: dawlant(AR)=state vs län.DER  
+2 toe  𓌟 T19 toe,two,thun  𓌟  
 2 𓈙𓈖𓅱𓇋 sνnui ⋍ zwein  ⇔ twin  
 2 𓈙𓈖𓅱𓇋 snuni šina@Akkat  eth'nen@Arab  
-2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT cn snw/ßwn@EGY son Sohn çun@Albany zwon kin(D)  
+2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT cn snw/ßwn@EGY son Sohn çun@Albany zwon kin(D) չin ɕin च𐋆 
 2 duo 𓏮 	多 duō duan 𓌢 down = two  
 2 duo 𓊃𓈙𓏮𓅹 zhnízdo/gynishdu=nest  
 2 deva 𓃅 devine 2@Hindi  
@@ -72,6 +77,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2	DVAł 𓈋 	dual duo dos 2 tal valley  
 2	Shatwom 𓍏	𓈙𓍃  שְׁתַּיִם	sTwomn 𐎘𐎐𐎎  
 2	twya 亚   ? 丫yā:fork  
+2 tawi 𓈇 dawlant(AR)=state vs län.[[DER|𓇾]] 
 2 men 𒋰𒈫 MIN 门 門 mén zusammen [𓊃](𓊃)  𒋰dab double  
 2 nier 𐦊 2✕2@Sin > ńila  𐦊𐦊 4/0  
 3 𓏪 𓏤𓏤𓏤 𓏼 𓏨 S'men	-ismn -isn  some somne ☾☾☾ 三 sān  
