@@ -46,8 +46,15 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 1 oan  𓌠				vs 𓌟  2   wahed@Arab  
 1 whone  𓅱𓂝  
 1 phoone   𓌡		T21 [har]poon  1 𓌠 bone [𓄹](𓄹) vs 𓌟  2  
+1 fither 𓇋
+1 first בראשית  𓇋  رِيش‎ rīš 𐇒𓁶
+1 first bir 𓇋 перо́  پر‎ par
+1 protho 𓇋𓀀 փետուր pʿetur
+1 premier 𓇋𓀁  पर्ण parṇá
 1 first  išten@Akkad ersten vs fist 𓂬  
-1 pirst first@Turk  𓌡 pierce  
+1 pirst first@Turk  𓌡 pierce
+1 einz < ünc  𓇋𓀀 ikinsir 'egon'
+1 ek ich ego 𓇋𓀀 yksi = 1
 2 tvi 𓏮 = 𓍘𓇋 !  
 2 tei/tou 𓏮 = 𓏏  
 2 toe  𓃅  (toe=Zeh!)  
