@@ -55,7 +55,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 1 fither 𓇋
 1 first  išten@Akkad ersten vs fist 𓂬  
 1 first 𓌡 pierce
-1 ቀዳማይ ḳädamay 𓏌𓎡𓀀 (I,ego,adam-I,pirmā,*moi[[𓀁]]) vs kedd=2 𓎡𓀀 (second cut, yougo 𓎡)
+1 ቀዳማይ ḳädamay 𓏌𓎡𓀀 (I,ego,adam-I,pirmā, moi[[𓀁]]) vs kedd=2 𓎡𓀀 (second cut, yougo 𓎡)
 1 einz < ünc  
 1 𓏌𓎡𓀀 ikinsi Ik/wir 𓇋𓀀 birinci (first-one) vs !! 
 2  𓎡𓀀 ikinci  youg 𓎡𓀀 kaksi  [[𓀀]]~[[sir]]/Sie/sensai second-one
@@ -115,14 +115,20 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 7 ßevHen 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 seven "sankt 7"?		 sebe@Akkad   ⇔ 𓋴𓆑𓐍sevHe:Kurzform  
 7 sphere:7stars?  𓋴𓃀𓄿𓇼𓇳 7?  saban=night@pers  𓋴𓃀𓃀 sebb=serve/school sevene ⇔ spine?  
 7 Toth s'Ibis 𓅞		Thoth=Thepth? 𓇼𓏮 5+2 = 6+1=si+en=7  1/7=𓊏S'Pn sieben,span  
+7 seitsemän साथ𓊃 Zusammen <> semaine sambe
 8 oshn 𓍵?				𓋴|𓋴? 	greek:oxta  
 8 Ogdoad	𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓇋𓇋𓅱𓀭𓏪 	8 Gods vs En'Nead 9 Gods  
 8 oshamana #Hmnw ! 𓎛𓏠𓈖𓅱? 	Akkadian 'samānā shamanu tmanya  8-menno @ coptic  minor? vs  3 𓇡 Samen 'EŠ'𓐍𓂸𓏏 vs 7  
 8 Has'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 𓃹𓏌𓊖 + 𓏠𓈖𓂝[𓊖]  Ḫmnw : Ashmunein الأشمونين‎‎ Ϣⲙⲟⲩⲛⲉⲓⲛ   ÀŠ (6) 𒐋+ MIN(2)𒋰𒈫 sASH  
 8 hast.emen  acht.iemen @PERS  
+8 kahdeksan 2-10  yhdeksän = 1-10  vs seitsemän साथ𓊃 = 7 + 1? ≠ 𓋴𓏠𓈖 8
 9 #psD(w) 𓊪𓋴𓆓 Poseidon? ψ coptic ⲮⲒⲤ fish = 𓈖 naun <=> neun … a strech, but *postulated* in [paper](http://www.academia.edu/16403755/Phoenician_origins_of_numerals)  
 9 #psD(w) 𓊪𓋴𓆓 phthiδ phthis𓆑snake ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra sHindra  𓊽𐤎  
 9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu 9 Ennead(9-Gods greekƒ!) ⇔ pvasser: duan 2x5 𓇽 = 10 ? 𓇷 Anubis? ⇔  
+9 yhdeksän = 1-10
+9 དགུ dgu ⵜⵥⴰ tisʿa = 10-1 ~ 𑁣 = 90 (nein-ten;) negen++ 九 kiú [[kur]] kilenc 10-1
+10 𓎆 dash das dix تسعة‎ tisʿa = 10-1  
+10 Shin ⵜ vs sir 𑀓 = 4 @Brahmi  
 10 tent 𓎆   2nd order  [𓏏](𓏏) ten @ sumer ("DON")  
 10 dent 𓎆 'zahn' Zehn vs Zehen dah@persi  ma.dan :  
 10 µTen 𓎆 #mDw vs #mDj  ⲘⲎⲦ / ⲘⲦⲈ @copt	umpteen		µ 5? 5x2? µtwon:  ⲘⲎⲦ = THenm backwards  
