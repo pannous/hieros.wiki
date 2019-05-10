@@ -1,7 +1,7 @@
 Ma`at  
 [W](mw)ahrheit  
-Matha™  
+Math™e  
 Martha ?  
-Order  
+[[Order]]  
 Arta  
-Rta  
+Rta  & truth
