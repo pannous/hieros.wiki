@@ -19,6 +19,7 @@ circle⇨𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER
 [𓀠](𓀠) qR(t) heigh(t)⋍great 𓈎𓄿𓏏𓀠  চওরা  
 [[𓅨]] very great [[𓅨]]𓂋𓏏 √gVrt  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
+[𓈊](𓈊) cird 𒆳 𓐍 vs 𓊖 quart [[3]] vs [[4]] 四 sìr  
 [𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí, kĩrĩma, кӯҳ, koh, har הר‎, 'ariya, 'urqu, ἄκρα,  
  сан սար sɑɾ cerro ܛܘܪܐ‎ … पहाड़ pahāṛ, grabis)  
 [𓊎](𓊎) cairn of grain 𓇤  
