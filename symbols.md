@@ -1,5 +1,6 @@
 Some hieroglypic signs had more religious significance than others, especially:
-[[ankh]]
-[[wast]]
-[[hammer]]
-[[omega]]
+[[omega]] [𓍶](𓍶)   
+[[ankh]] crescent moon + [[venus]]  
+[[djed]]  
+[[wast]]  
+[[hammer]]  
