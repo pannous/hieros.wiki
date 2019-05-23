@@ -1,7 +1,7 @@
 [[𓋹]] ankh  
-⚓ Anchor 	 
+⚓ anchor 	 
 
-لنگر‎ langa / nanga
+لنگر‎ langa / nanga / *anker
 
 𓈖 𓎤 𓍮||break open, break up|un-chord  
 𓈖 𓇥 𓂡||grasp, hold fast|anchor  
