@@ -1,4 +1,5 @@
 see [[con]] [[and]] [[add]] create
+
 352	根	gen1	GENE!	radical (chem.)/root/basis		
 670	源	yuan2	Y1 GENE	root/source/origin	
 715	演	yan3	Y+ GENE	to develop/to evolve/to practice/to perform/to play/to act		
