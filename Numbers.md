@@ -3,7 +3,12 @@ NUMBERS
 [𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
 [𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count, compute[𓅯](𓅯)  
 
-Sumero=Numero@Sumer/Persia
+[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Numbirds နံပါတ် nampat
+[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱)  Numero = lumero @ Aragonese
+[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شماره‎ šomâre 数目 shùmù szám (hun) sum संख्या saṃkhyā сан san 
+[𓍿](𓍿)[𓈖](𓈖) Zahl թիւ tʿiw say
+
+[[𓋹]] संख्या saṅkhyā अंक aṅk = $# 
 
 [𓆎](𓆎) [𓅓](𓅓) [𓏜](𓏜) ∑ kommt : total up, amount to, complete, put an end to, pay (to), profit, duty  
 ∑ compute, comme, kommt zu ... macht Zusam[men](Menge), Summe, count, compter ⇔ censor  
@@ -228,5 +233,10 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 
 森 	もり 	mori  multi 𒀯  
 
+Enigma :
+რიცხვი (ricxvi) = number rīm<>[[name]] رقِم‎ ragim regime ριθμό rhythm
+$# tala tell tall tæl Teil צאָל‎ tsol Zoll Zahl тоо թիվ tʿiv թիւ tʿiw aantal عَدَد‎ ʿadad getal tala(k) luku лік lik liczba helu अंक ãka [[𓋹]] 
+מִסְפָּר‎ mispár 1 [[Ziffer]]  число́ (ru) n (čisló)
+𓂋 αριθμός arithmós πλήθος plíthos poly Teil лік lik ellipse? αρι 𓂋 θμό <> sum
 
 𒍣𒈨𒌍 napišātum [☾☾☾](☾☾☾) 𒌍 šeššig 30 thirthyg dreißig|3☾ drei-si vs 60!!  
