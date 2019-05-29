@@ -1,5 +1,5 @@
 Three known ethnonym roots for [[PIE]]oneers:
-KURD > Kelts, Keltern [[𓀩]], [[𓅻]] Goths, Ghutti, gHatti 𓄂𓃠𓃬, [[Getae]] [[𓆢]] Kettelsen [[𓌤]][[𓄱]][[𓄰]] [[cattle]] 𓃒 [[𓋩]]𓏤
+[[KURD]] > Kelts, Keltern [[𓀩]], [[𓅻]] Goths, Ghutti, gHatti 𓄂𓃠𓃬, [[Getae]] [[𓆢]] Kettelsen [[𓌤]][[𓄱]][[𓄰]] [[cattle]] 𓃒 [[𓋩]]𓏤
 Shinti <> [[Kin]] ?
 
 "Die **Thraker** sind nach den Indern das größte Volk"  
