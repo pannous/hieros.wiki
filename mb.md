@@ -1,5 +1,5 @@
 [[𓅓]] AmBi valence  
-[[𓅱]] me/we/bi/on [[mn]]
+[[𓅱]] me/we/bi/on [[mn]] [[https://en.wiktionary.org/wiki/I/translations#Pronoun]]  
 
 ㅁם:mouth ⋍ 𓊪ㅂ[[pa]] ⋍ 口[kour](kur) ㅍπㅃ[[𓈞]][[𓈟]]  
 Ambos Mephisto [[𓂬]] Fäuste पुष्टि ⋍ मुष्टि muṣṭi 𓂬  
