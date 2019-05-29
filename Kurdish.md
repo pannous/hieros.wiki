@@ -1,0 +1,1 @@
+Kurdish is an Indo-Germanic language and special for its central position in the Near East, it's old ties to [[Ghatti]] and [[Kur]]
