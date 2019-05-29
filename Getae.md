@@ -23,13 +23,13 @@ Thraker may refer to other northernes: Troyka TarTars Druids ...
 'Turks' might have been more of a toponym than a ethnonym, just like not all Indi are Hindi (but most).  
 The Homeland of the Thracians was relatively clearly defined: Europe and the northern steppes (up to Tocharia?).  
 
-Being a very 'philosophic' people and in possession of chariots, we can infer that they must have been much more culturally advanced than commonly depicted. Interestingly the German wiki gives a very different first impression  
+Being a very 'philosophic' people and in possession of chariots, we can infer that they must have been much more culturally advanced than commonly depicted.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Thracian_treasure_NHM_Bulgaria.JPG/440px-Thracian_treasure_NHM_Bulgaria.JPG)  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Thracian_Horseman_Histria_Museum.jpg/440px-Thracian_Horseman_Histria_Museum.jpg)  
 
-very different first impression the 'barbarian' depiction in the English wiki:  
+The German wiki gives a very different impression to the 'barbarian' depiction in the English wiki:  
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Trak_peltasta.jpg)  
 
 Obviously the borders of this people are depicted much too small, given that they were almost as populous as the Hindi and the density of their cities can't have been much higher than say the Persians'.  
