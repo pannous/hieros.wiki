@@ -1,8 +1,13 @@
+Kelts, Kelten [[𓀩]], Goths, Ghutti, gHatti 𓄂𓃠𓃬, [[Getae]] [[𓅻]] [[𓆢]] Kettelsen [[𓌤]][[𓄱]][[𓄰]] [[cattle]] 𓃒 [[𓋩]]𓏤
+
 "Die **Thraker** sind nach den Indern das größte Volk"  
       Herodotes Terpsichore (5. book 3. paragraph page 410)  
 
 **Geten** und **Trauser** sind die wichtigsten Stämme dieses Volkes, deren Philosophen sich einzig den Griechen messen können.  
    Herodotes citation needed  
+
+[[Kurdish]] is an Indo-Germanic language and special for its central position in the Near East, it's old ties to  [[Kur]]d, THE ethnonym for early [[PIE]]oneers, see Kelts,Goths, Ghutti, gHatti, [[Getae]] [[𓀩]] [[𓅻]] ...
+
 
 𓐍𓂧𓊛 [[North]] ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
 Kurd | Kelt | Gauls | Celts | Goth | Ghat | Hatti⋍Hittite | Gudea | Gutes | Geats  
