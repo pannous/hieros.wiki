@@ -1,6 +1,6 @@
 KUR international mega root of urbanization (and Egyptian variants)  
 
-It was of outmost importance to Indo-**Ger**manic pioneers.
+It was of outmost importance to Indo-**Ger**manic pioneers.  
 
 𓊖 √QVRt⁴ ⊕  < G-B-R 🏔 > G-R-B [[𓅨]]  
 𐊨 CARIAN LETTER Q  
@@ -10,10 +10,10 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [[𓊖]]  
 [[𓐍]] Egyptian Letter *Kr  
 
-niger 𓐍 vs nagar 𓊖
+niger 𓐍 vs nagar 𓊖  
 
 The central meanings of KUR were:  
-core ⇨ grain,heart,meat,center⇨...    
+core ⇨ grain,heart,meat,center⇨...  
 growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...  
 circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER  
 
@@ -26,11 +26,11 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [𓊖](𓊖) Gorod 𓊖𓏏𓏤 ⋍ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [[ting]])  
-[𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...   
+[𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
 [𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
-[𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle chariot > 𐃏 ROTA/[[Ratha]] 
+[𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle chariot > 𐃏 ROTA/[[Ratha]]  
 [[𓊖]] car गाड़ी gāṛī कार kār < cart vs sledges 𓌞[[𓍃]]. Modern 𓌝 chariots arriving in the Third Intermediate  
-[[𓐍]] gray grau char kara  > [[colors]] kala كحال‎ хура chrome [[𓆎]] chemie 𓆏 nigra qerner שְׁחֹרָה‎ sh'khorá 
+[[𓐍]] gray grau char kara  > [[colors]] kala كحال‎ хура chrome [[𓆎]] chemie 𓆏 nigra qerner שְׁחֹרָה‎ sh'khorá  
 [[𓎡]] carafe غُرْفَة‎ ḡurfa غَرَفَ‎ ḡarafa شَرَاب‎ šarāb => sirup(soup), jar, your, cap>ap=आप 𓎸𓃝 𓎸𓅓𓏲  
 [[𓇾]] 𒆳 KUR cer ter terrain territory [[3]] 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ⋍ gaol   vs  
@@ -57,23 +57,23 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER
 [[𓊭]] 𓈎𓂋𓋴𓅱𓊭 grave गृह curse™ Sarg@kurgan@Kasach qabaru qbara qboro = bury 𓏂  𓐍𓊪𓏏𓏱 [death]?  
 [[𓁀]] cradle 𓊃𓇥𓂋𓇋𓇋𓏏 𓁀 vs snore  
 [𓊿](𓊿) ערב = غَرْب‎  Grab@ḡarb (west𓋀) Arb = Abend-Land  ⇔ garb=part 𓋴𓁷𓂋𓀜?  
-[𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Rabe raven (gray-bird / great-bird) [[𓅆]] griffon, gryphon 
-[𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Haraba... > Horvs > [[Horus]] , avis   
+[𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Rabe raven (gray-bird / great-bird) [[𓅆]] griffon, gryphon  
+[𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Haraba... > Horvs > [[Horus]] , avis  
 [𓋓](𓋓)[[𓋘]] crown ⲁⲛϫⲱϫ AnKuron 円𐘮⋍京 *KRAŊ=京  
 [𓐍](𓐍) gray kara kala[de]: dark color  𓋴𓈎𓂋𓌪 scar ⇔ 𓊿𓊻  
 𓈎𓂋𓂋𓊡  storm (-cloud)|coort कोहरा kohrā.di grottig > cloudy  4 Kur-Winde™  
 current  
 [𓎼](𓎼)𓎼𓂋𓎛 кар (kar) deaf ⇔ 𓋴𓎼𓂋𓎛𓂢𓏛 secure  
 [[𓌗]] cord,Kord ⇔ 𓋴𓌗𓂋𓎗𓅱𓆓𓏛 secure = 𓋴𓂋𓌗 ⋍ 𓊃𓐍 ⇔ 𓊃𓈎𓄿𓀏𓋹  
-[[𓎡]]𓄿𓀁 care / calm ϥⲁⲓⲣ ⇔ ϫⲓⲛϥⲓⲣ anxiety/thinker ⲱⲟⲩϣ worries  𓇥𓂋[[𓄔]] sentir
+[[𓎡]]𓄿𓀁 care / calm ϥⲁⲓⲣ ⇔ ϫⲓⲛϥⲓⲣ anxiety/thinker ⲱⲟⲩϣ worries  𓇥𓂋[[𓄔]] sentir  
 [[𓂝]] cheiro => care 𓂝𓍯𓂡 careful! 𓁹𓉔𓂋𓏜  𓎔? ⇔ 𓍿𓎛𓅱𓄑𓏥 ?  
 [[𓇥]] Korb / cure / kerker ⇔ carpet?  
 [[𓂙]] crew ⇔ 𓐑 𓏥 oar  
 [[𓂚]] guerre/archer  
-[[𓄋]] Khorn > Hörner, Höhrner = Ohren
+[[𓄋]] Khorn > Hörner, Höhrner = Ohren  
 [[𓅨]] ḡurāb غُرَاب‎ = Rabe = herb, very great [[𓅨]]𓂋𓏏 √gVrt  
-[[𓁷]] Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf 
-[[𓁷]] Geber G-B-R <> C-P-R-t Super Duper > Cyber > Hyper > Über > [[para]],pro,vor,fore, 𓁷 [[VIR]]  [[Super]] roots  
+[[𓁷]] Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf  
+[[𓁷]] Geber G-B-R ⇔ C-P-R-t Super Duper > Cyber > Hyper > Über > [[para]],pro,vor,fore, 𓁷 [[VIR]]  [[Super]] roots  
 [[𓂋]] core/corn/grain ⇨ ghair עִיר ⇨ UR ⇨ 'R' ⇔ (pi)rinç, oriz, rice चावल 쌀 ≠ [[saat]]  
 𓐍𓂋/𓎼𓂋 car gar cause core > और and/or for gar>ja  
 𓌨 KUR 𒆠 country, lower 𓌨, down below kar-dan  

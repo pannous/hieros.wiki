@@ -2,6 +2,6 @@
 शान्ति शान्ति शान्ति  
 śānti śānti [śānti](peace)  
 
-Veda's formula 
+Veda's formula  
 
 [[𓋹]] [[𓍑]] [[𓋴]]  
