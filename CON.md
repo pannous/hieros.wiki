@@ -12,7 +12,8 @@ can1/shen1	参	∑ CON	take part in/participate/join/attend/to join/unequal/vari
 gǒng 廾	(two hands)	↔弓? 
 gong4 共	CON	 all together/in while/to share/common/general/together		
 JOIN junction
-jie1	接	JOIN
+jie1	接	JOIN	
+jia1	3663	枷	chain	cangue (Kragenfessel)	
 Hen 𓎛𓈖𓂝 'Hand' 和 hé [[and]]  
 chuan4 串		CHAIN 串 !! > CON	string together/mix up/conspire/connect/[count]/string	
 chang2 常		CON…	constant/common/general/always/ever/often/frequently/
