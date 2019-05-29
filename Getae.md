@@ -1,15 +1,8 @@
-Three known ethnonym roots for [[PIE]]oneers:
-[[KURD]] > Kelts, Keltern [[𓀩]], [[𓅻]] Goths, Ghutti, gHatti 𓄂𓃠𓃬, [[Getae]] [[𓆢]] Kettelsen [[𓌤]][[𓄱]][[𓄰]] [[cattle]] 𓃒 [[𓋩]]𓏤
-Shinti <> [[Kin]] ?
-
 "Die **Thraker** sind nach den Indern das größte Volk"  
       Herodotes Terpsichore (5. book 3. paragraph page 410)  
 
 **Geten** und **Trauser** sind die wichtigsten Stämme dieses Volkes, deren Philosophen sich einzig den Griechen messen können.  
    Herodotes citation needed  
-
-[[Kurdish]] is an Indo-Germanic language and special for its central position in the Near East, it's old ties to  [[Kur]]d, THE ethnonym for early [[PIE]]oneers, see Kelts, Goths, Ghutti, gHatti, [[Getae]] [[𓀩]] [[𓅻]] ...
-
 
 𓐍𓂧𓊛 [[North]] ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
 Kurd | Kelt | Gauls | Celts | Goth | Ghat | Hatti⋍Hittite | Gudea | Gutes | Geats  
@@ -23,13 +16,13 @@ Thraker may refer to other northernes: Troyka TarTars Druids ...
 'Turks' might have been more of a toponym than a ethnonym, just like not all Indi are Hindi (but most).  
 The Homeland of the Thracians was relatively clearly defined: Europe and the northern steppes (up to Tocharia?).  
 
-Being a very 'philosophic' people and in possession of chariots, we can infer that they must have been much more culturally advanced than commonly depicted.
+Being a very 'philosophic' people and in possession of chariots, we can infer that they must have been much more culturally advanced than commonly depicted. Interestingly the German wiki gives a very different first impression  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Thracian_treasure_NHM_Bulgaria.JPG/440px-Thracian_treasure_NHM_Bulgaria.JPG)  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Thracian_Horseman_Histria_Museum.jpg/440px-Thracian_Horseman_Histria_Museum.jpg)  
 
-The German wiki gives a very different impression to the 'barbarian' depiction in the English wiki:  
+To the English 'barbarian' depiction:  
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Trak_peltasta.jpg)  
 
 Obviously the borders of this people are depicted much too small, given that they were almost as populous as the Hindi and the density of their cities can't have been much higher than say the Persians'.  
