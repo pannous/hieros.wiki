@@ -1,5 +1,5 @@
 CON megaroot reprezented as 𓎛𓈖𓂝 and [[𓊃]] / [[𓍿]] in Egyptian  
-KIN 亲 qin 心 XIN 血 xiěn/xuèn хун xun хан han
+KIN 亲 qin 心 XIN 血 xiěn/xuèn хун xun хан han  
 SYN 𓊃𓈖[[𓆑]][[𓂐]]𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
 [[GENE]] > [[young]]  
 Xûn 血 хаан къан qan кан kan gan goni gunî خوێن‎ xwén  xwîn @[[Kurdish]]  
