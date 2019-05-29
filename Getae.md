@@ -29,7 +29,7 @@ Being a very 'philosophic' people and in possession of chariots, we can infer th
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Thracian_Horseman_Histria_Museum.jpg/440px-Thracian_Horseman_Histria_Museum.jpg)  
 
-To the English 'barbarian' depiction:  
+very different first impression the 'barbarian' depiction in the English wiki:  
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Trak_peltasta.jpg)  
 
 Obviously the borders of this people are depicted much too small, given that they were almost as populous as the Hindi and the density of their cities can't have been much higher than say the Persians'.  
