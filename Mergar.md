@@ -1,4 +1,4 @@
-[Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh) Mehrgahr Mergahr Mehrgar  
+[Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh) Mehrgahr Mergahr Mehrgar  <?> [[nagar]] ?
 
 COPPERS before HARAPPA INDUS VALLEY!  
 The oldest known example of the lost-wax technique comes from a 6,000-year-old copper, wheel-shaped amulet found at Mehrgarh, Pakistan.[11]  Copper as early as Period IIB 5100BCE–**4800BCE** !
