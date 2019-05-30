@@ -1,16 +1,34 @@
-𓆩 **Cowry** shells were the first (known) money used by the [[PIE]]oneers.
+𓆩 **Cowry** 
+
+Used to make beads for at least 9,000 years, initially used as ornamentation, rather than as money.
+
+Shells were the first (known) money used by the [[PIE]]oneers.
+
+Archaeological evidence indicates that people in Neolithic Europe were trading the shells of *Spondylus* gaederopus to make spindles, bangles and other ornaments throughout much of the Neolithic period. The main use period appears to have been from around 5350 to **4200 BC**. The shells were harvested from the Aegean Sea, but were transported far into the center of the continent.
+
+ Starting over three thousand years ago, cowry shells, or copies of the shells, were used as Chinese currency. The Classical Chinese character for "money/currency" [貝](https://en.wiktionary.org/wiki/%E8%B2%9D) originated as a pictograph of a cowrie shell. See [[oracle script]]
+
+Cowries were formerly used as means of exchange in India. In Bengal, where it required 3840 to make a rupee, the annual importation was valued at about 30,000 rupees. 
+In Southeast Asia, when the value of the Siamese tical (baht) was about half a troy ounce of silver, the value of the cowrie (Thai: เบี้ย bia) was fixed at ​1⁄6400 Baht (80*80 ventrisimal [[numbers]]) Kaudi <> Geld?
 
 🐚 贝貝 bèi **buy** & **sell** shells 售 mušle [mai](https://en.wiktionary.org/wiki/shell#Translations) 卖 *màishell ნაჭუჭი nač̣uč̣i
 🐚 coral cochall खोल khol concha **coins** 𓊗💰 ខ្យង kyɑɑŋ 
 🐚 scallop Schale shell ŝelo:seal<sigil
 🐚 貝殻 かいがら, kaigara kagyló kuori cowry-shell 𓊗🌕💰 munankuori <> **money** **mercure** ☿
-🐚 čarapáška чарапа́шка κέλυφος kélyfos پوسته‎ puste **peso** 𓊪𓈎𓏏𓂂 / 𓊪𓅮𓄿𓈎𓏏𓂂 yoqschar يقشر
+🐚 čarapáška чарапа́шка κέλυφος kélyfos پوسته‎ puste búzios prize **peso** Pachisi 𓊪𓈎𓏏𓂂 / 𓊪𓅮𓄿𓈎𓏏𓂂 yoqschar يقشر
 🐚 carapace cowry-___  closca 'close' 
 🐚 кабык kabık 조가비 jogabi  
-🐚 贝壳 bèiké kabuk 껍질 Keopjil 𓆇 <> kaubuy kaufen  
+🐚 贝壳 bèiké kabuk 껍질 Keopjil 𓆇 Kavidi കവിടി <> kaubuy kaufen  
 🐚 殻 から kara << [[care]] [[guard]] <> Kork kuori  
 🐢 𓆉 ⿔⻲⻳甲羅 こうら kōra 甲!
-🐚 𓈗🐚 **mercure** ☿ mercare merchand marché ... > 卖 *màishell Muschel  
+🐚 𓈗🐚 **mercure** ☿ mercare merchand marché ... > 卖 *màishell Muschel mollusk.al < Cypraeidae  
+🐚 Monetaria moneta / Cypraea moneta @ Prashnam divination
+
+otherwise used as ornaments or charms. golden cowry or bulikula as a badge of rank. They are viewed as symbols of womanhood, fertility, birth and wealth. Its underside is supposed, by one modern ethnographic author, to represent a bivalve vulva(mumu) or an eye.  
+貝目見 mùjiàn = [[moyen]]/sehen
+具貝見见贝 bèi [buy/voir] <> 白báide/white [binary betting dice](//wiki/Pachisi)!
+
+symbol of Goddess Lakshmi and wealth, divination at Kerala
 
 SELL:
 باع‎ (bāʿ) sell
