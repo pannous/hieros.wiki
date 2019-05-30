@@ -4,7 +4,7 @@ Used to make beads for at least 9,000 years, initially used as ornamentation, ra
 
 Shells were the first (known) money used by the [[PIE]]oneers.
 
-Archaeological evidence indicates that people in Neolithic Europe were trading the shells of *Spondylus* gaederopus to make spindles, bangles and other ornaments throughout much of the Neolithic period. The main use period appears to have been from around 5350 to **4200 BC**. The shells were harvested from the Aegean Sea, but were transported far into the center of the continent.
+Archaeological evidence indicates that people in Neolithic Europe were trading the shells of *Spondylus* gaederopus to make spindles, bangles and other ornaments throughout much of the Neolithic period. The main use period appears to have been from around 5350 to **4200 BC**, especially in [[Varna]]. Afterwards the use of Spondylus in grave goods appears to have been limited to women and children: Presumably metal based money took its place. The shells were harvested from the Aegean Sea, but were transported far into the center of the continent. The Linear Pottery Culture worked them into bracelets and belt buckles. 
 
  Starting over three thousand years ago, cowry shells, or copies of the shells, were used as Chinese currency. The Classical Chinese character for "money/currency" [貝](https://en.wiktionary.org/wiki/%E8%B2%9D) originated as a pictograph of a cowrie shell. See [[oracle script]]
 
@@ -22,7 +22,7 @@ In Southeast Asia, when the value of the Siamese tical (baht) was about half a t
 🐚 殻 から kara << [[care]] [[guard]] <> Kork kuori  
 🐢 𓆉 ⿔⻲⻳甲羅 こうら kōra 甲!
 🐚 𓈗🐚 **mercure** ☿ mercare merchand marché ... > 卖 *màishell Muschel mollusk.al < Cypraeidae  
-🐚 Monetaria moneta / Cypraea moneta @ Prashnam divination
+🐚 Monetaria moneta / Cypraea moneta @ Prashnam/Pachamama divination of Indies and Andes!
 
 otherwise used as ornaments or charms. golden cowry or bulikula as a badge of rank. They are viewed as symbols of womanhood, fertility, birth and wealth. Its underside is supposed, by one modern ethnographic author, to represent a bivalve vulva(mumu) or an eye.  
 貝目見 mùjiàn = [[moyen]]/sehen
