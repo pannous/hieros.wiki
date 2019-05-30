@@ -1,5 +1,5 @@
 CON megaroot reprezented as 𓎛𓈖𓂝 and [[𓊃]] / [[𓍿]] in Egyptian  
-CONCHA The Linear Pottery Culture worked them into belt buckles (ζώνη,ζώννυ)
+[CONCHA](cowry) 🐚𓆩 The Linear Pottery Culture worked them into belt buckles (ζώνη,ζώννυ)  
 KIN 亲 qin 心 XIN 血 xiěn/xuèn хун xun хан han [[GENE]] > [[young]]  
 SYN 𓊃𓈖[[𓆑]][[𓂐]]𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
 Xûn 血 хаан къан qan кан kan gan goni gunî خوێن‎ xwén  xwîn @[[Kurdish]]  
