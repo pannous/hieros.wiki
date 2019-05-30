@@ -17,7 +17,7 @@ Ecuadorian peoples traded them with peoples as far north as present-day Mexico a
 
 Spondylus limbatus was commonly ground for mortar in Central America; Some Mediterranean species are edible and, in particular S. gaederopus, is commonly consumed in Sardinia.  
 
-🐚 贝貝 bèi **buy** & **sell** shells 售 mušle [mai](https://en.wiktionary.org/wiki/shell#Translations) 卖 *màishell ნაჭუჭი nač̣uč̣i  
+🐚 贝貝 bèi **buy** & **sell** shells 售 mušle [mai](https://en.wiktionary.org/wiki/shell#Translations) 卖 *màishell ნაჭუჭი nač̣uč̣i muzimbu@Kongo    
 🐚 coral cochall खोल khol concha **coins** 𓊗💰 ខ្យង kyɑɑŋ  
 🐚 scallop Schale shell ŝelo:seal<sigil  
 🐚 貝殻 かいがら, kaigara kagyló kuori cowry-shell 𓊗🌕💰 munankuori ⇔ **money** **mercure** ☿  
@@ -38,6 +38,8 @@ otherwise used as ornaments or charms. golden cowry or bulikula as a badge of ra
 
 symbol of Goddess Lakshmi and wealth, divination at Kerala  
 
+**[[count]]**ing **coins**: [[numbers]]  
+
 SELL:  
 باع‎ (bāʿ) sell  
 賣 卖 mài müüma māi bē bōe [[ambi]]valent m:b buy/sell QED^2!  
@@ -50,7 +52,6 @@ SELL:
 富 fu4 BUY 贝 币 rich  
 kūʻai ⇔ [[coin]]  
 
-[[count]]ing : [[numbers]]  
 
 BUY  
 किन्नु (kinnu) 買－いん (kooin) [[coin]] concha 🐚  
