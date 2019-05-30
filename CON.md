@@ -8,7 +8,7 @@ CHAIN ZONE [[𓊃]] 串
 COMMON most  
 SYM  
 SYS [[zusammen]]  
-SUM [[Numbers]] ∑  shín 十 shén 什 10 = X χin [[add]]  	
+SUM [[Numbers]] ∑  shín 十 shén 什 10 = X χin [[add]]  
 CENTER 𓏶 中 zhong centipede = cenpod𓊃𓊪𓅮 ZOON ζωή 虫 chóng  
 Gyn [[gene]] 根 gēn 产	chan3 源 yuan2 [[1]]  
 gēn 和 hé hé ⇔ [[GEHEN]] / [[GOTO]]  
