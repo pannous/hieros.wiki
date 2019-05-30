@@ -1,1 +1,1 @@
-𓊃 𓈖 𓆑 𓅱 [[𓂐]] sange [[con]] 血 xuèn
+𓊃 𓈖 𓆑 𓅱 [[𓂐]] sange [[con]] 血 xuèn  

@@ -1,6 +1,6 @@
-see [[con]] [[and]] [[add]] creation genesis root    
+see [[con]] [[and]] [[add]] creation genesis root  
 
-51	干	3	gan	gān	guard:shield,dry,ganges(bank),root,stem,main
+51	干	3	gan	gān	guard:shield,dry,ganges(bank),root,stem,main  
 352	根	gen1	GENE!	radical (chem.)/root/basis  
 670	源	yuan2	Y1 GENE	root/source/origin  
 715	演	yan3	Y+ GENE	to develop/to evolve/to practice/to perform/to play/to act  

@@ -1,10 +1,10 @@
 CON megaroot reprezented as 𓎛𓈖𓂝 and [[𓊃]] / [[𓍿]] in Egyptian  
-KIN 亲 qin 心 XIN 血 xiěn/xuèn хун xun хан han [[GENE]] > [[young]]     
+KIN 亲 qin 心 XIN 血 xiěn/xuèn хун xun хан han [[GENE]] > [[young]]  
 SYN 𓊃𓈖[[𓆑]][[𓂐]]𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
 Xûn 血 хаан къан qan кан kan gan goni gunî خوێن‎ xwén  xwîn @[[Kurdish]]  
 TWIN 𓌢 [[2]] 𒄷𒄭 dāmu ደም däm adam דָּם‎ dam vs արյուն aryun 𐎄𐎎 d-m dame [[don]]  
 CHAIN ZONE [[𓊃]] 串  
-COMMON most   
+COMMON most  
 SYM  
 SYS [[zusammen]]  
 SUM [[Numbers]] ∑  
