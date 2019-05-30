@@ -23,8 +23,8 @@ In Papua New Guinea, cowry shells are still legal **currency** as Keena.
 🐚 coral cochall खोल khol concha **coins** 𓊗💰 ខ្យង kyɑɑŋ  
 🐚 scallop Schale shell ŝelo:seal<sigil  
 🐚 貝殻 かいがら, kaigara kagyló kuori cowry-shell 𓊗🌕💰 munankuori ⇔ **money** **mercure** ☿  
-🐚 čarapáška чарапа́шка κέλυφος kélyfos پوسته‎ puste búzios prize **peso** Pachisi 𓊪𓈎𓏏𓂂 / 𓊪𓅮𓄿𓈎𓏏𓂂 yoqschar يقشر  
-🐚 carapace cowry-___  closca 'close'  
+🐚 čarapáška чарапа́шка κέλυφος kélyfos پوسته‎ puste búzios prize **peso** Pachisi 𓊪𓈎𓏏𓂂 / 𓊪𓅮𓄿𓈎𓏏𓂂
+🐚 carapace closca 'close'  yoqschar يقشر  
 🐚 кабык kabık 조가비 jogabi  
 🐚 贝壳 bèiké kabuk 껍질 Keopjil 𓆇 Kavidi കവിടി ⇔ kaubuy kaufen  
 🐚 殻 から kara << [[care]] [[guard]] ⇔ Kork kuori coco🌰  
