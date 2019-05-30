@@ -25,7 +25,7 @@ Spondylus limbatus was commonly ground for mortar in Central America; Some Medit
 🐚 carapace cowry-___  closca 'close' 
 🐚 кабык kabık 조가비 jogabi  
 🐚 贝壳 bèiké kabuk 껍질 Keopjil 𓆇 Kavidi കവിടി <> kaubuy kaufen  
-🐚 殻 から kara << [[care]] [[guard]] <> Kork kuori  
+🐚 殻 から kara << [[care]] [[guard]] <> Kork kuori coco🌰  
 🐢 𓆉 ⿔⻲⻳甲羅 こうら kōra 甲!
 🐚 𓈗🐚 **mercure** ☿ mercare merchand marché ... > 卖 *màishell Muschel mollusk.al < Cypraeidae  
 🐚 Monetaria moneta / Cypraea moneta @ Prashnam/Pachamama divination of Indies and Andes!
@@ -50,6 +50,7 @@ SELL:
 富 fu4 BUY 贝 币 rich	
 kūʻai <> [[coin]]
 
+[[count]]ing : [[numbers]]
 
 BUY 
 किन्नु (kinnu) 買－いん (kooin) [[coin]] concha 🐚
