@@ -2,9 +2,11 @@
 
 Used to make beads for at least 9,000 years, initially used as ornamentation, rather than as money.
 
-Shells were the first (known) money used by the [[PIE]]oneers.
+Shells were the first (known) money used by the [[PIE]]oneers; they were durable, difficult to forge and had a limited supply.
 
 Archaeological evidence indicates that people in Neolithic Europe were trading the shells of *Spondylus* gaederopus to make spindles, bangles and other ornaments throughout much of the Neolithic period. The Linear Pottery Culture worked them into bracelets and belt buckles. The main use period appears to have been from around 5350 to **4200 BC**, especially in [[Varna]]. Afterwards the use of Spondylus in grave goods appears to have been limited to women and children: Presumably metal based money took its place. The shells were harvested from the Aegean Sea, but were transported far into the center of the continent.  
+
+The [Harappa](Mergar) (Indus) Civilization turned the Maledives into a cowry 'mint' which lasted until last century. See Mercury below.
 
  Starting over three thousand years ago, cowry shells, or copies of the shells, were used as Chinese currency. The Classical Chinese character for "money/currency" [貝](https://en.wiktionary.org/wiki/%E8%B2%9D) originated as a pictograph of a cowrie shell. See [[oracle script]]
 
