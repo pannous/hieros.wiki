@@ -34,10 +34,15 @@ Majiayao/半山 Bànshān culture, see Erlitou, [[Xia]] and [[Shang]] dynasties.
 The spread of the Bronze Kings can be traced rather precisely through elite [bronze plaques inlaid with turquoise ](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission) : From the [[Tocharian]] realm via Tianshanbeilu and Qijia to [[Erlitou]] and Sanxingdui in the Sichuan basin. Chariot burials follow a similar route. Even though the Copper Age is mostly absent from China, the Bronze Kings did not find 'virgin' territory: Earlyer cultures of very fine stone and jade workings like the [[Longshan]] were incorporated nearly seamlessly into the 'first dynasty'. In time from the first copper in the Danube in 5500BC and the first dynasty in  China about 2000BC (the 3500 years later), many pioneers might have reached eastern Asia with limited impact.
 The Asian corridor even brought the invention of pottery 'the other way round': from Korea 20000BC to the Levante ~6500BC. However *civilization* with metallurgy, typical [cities](kur), elite burials, cattle, the wheel and many other inventions only started to take of with the arrival of Aryan charioteers.
 
-WÀN 卍 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 盘 pán = all ⇔ [Peter](Peter) 𓊹  
+Name of the swastika in Asia:
+WÀN 卍  
 MAN 卐 Manji  
+
+Possible etymologic connections of 卍:  
+卍 swastika from from Sanskrit स्वस्तिक (svastika) = well-being / luck  
 𓃟 Schwein ⇔ Glück  
 𓅯[𓅬](𓅬)[Schwan](Genesis)⇔ schwanen ahnen ⇔ sense [𓅬](𓅬) guess  
+s'WÀN 卍 ⇔ 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 盘 pán = all ⇔ [Peter](Peter) 𓊹  
 [𓅬](𓅬) Gunst ⇔ Glück ⇔ [Kalika](https://en.wikipedia.org/wiki/Kali) ⇔ [𓎟](𓎟) @ 𓎡 @ Samarra  qed!?  
 𓋴 𓏠 𓈖 𓅭 gamnsen(goose) ⇔ 𓋴GammaDion ⇔ 𓇳𓊹 ⇔ Summer  
 
