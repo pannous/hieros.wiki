@@ -12,7 +12,13 @@ The ancient paleolithic humans of Tibet were largely replaced around 3000 BC by 
 
 Following the footsteps of the first copper kings came a second wave of civilization about 1000 years later, with its full bloom starting about 2000BC:
 
-The spread of the Bronze Kings can be traced rather precisely through elite [bronze plaques inlaid with turquoise ](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission) : From the Seima-Turbino and [[Andronovo]] cultures[0] and the [[Tocharian]] realm via **Tianshanbeilu** via Qijia and **[[Erlitou]]** to Sanxingdui in the Sichuan basin[1]. Very specific bronze weapons (spears with hook) and chariot burials follow the same route. Even though the Copper Age is mostly absent from China, the Bronze Kings did not find 'virgin' territory: Earlyer cultures of very fine stone and jade workings like the [[Longshan]] were incorporated nearly seamlessly into the 'first dynasty'. From the time of the first copper in the Danube in 5500BC to the first true proto-historic dynasty in China about 2000BC (3000 years later), many pioneers might have reached eastern Asia with limited impact.
+The spread of the Bronze Kings can be traced rather precisely through elite [bronze plaques inlaid with turquoise ](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission) : From the Seima-Turbino and [[Andronovo]] cultures[0] and the [[Tocharian]] realm via **Tianshanbeilu** via Qijia and **[[Erlitou]]** to Sanxingdui in the Sichuan basin[1]. 
+
+![image](https://user-images.githubusercontent.com/516118/58767738-5252a700-857f-11e9-851c-26046571c46a.png)
+
+Very specific bronze weapons (spears with hook) and chariot burials follow the same route. Even though the Copper Age is mostly absent from China, the Bronze Kings did not find 'virgin' territory: Earlyer cultures of very fine stone and jade workings like the [[Longshan]] were incorporated nearly seamlessly into the 'first dynasty'. From the time of the first copper in the Danube in 5500BC to the first true proto-historic dynasty in China about 2000BC (3000 years later), many pioneers might have reached eastern Asia with limited impact.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Chinese_dagger-axe_and_related_polearms.svg/1280px-Chinese_dagger-axe_and_related_polearms.svg.png) 
 
 The archaeological Erlitou finds of central importance are nowadays more or less confidently connected to the (proto)historic [[Xia]] and [[Shang]] dynasties.
 
