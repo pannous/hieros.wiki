@@ -45,10 +45,10 @@ Mar/BURU|𓃔|𒀫|calf| Marduk Bal! 𓇋𓃀𓃔iBara++ 𒁇⇔𓃀 𓄑𓊃�
 AK/AQ|𓀜𓀙|𒀝|act|do  
 GU(D)|𓄱𓃒|𒄞|cow/cattle|𒄞 alpu ⇔ 𒁉  
 BI|𓏊|𒁉|beer|𓎛𓈎𓏏𓏊 heqat 𒄞𓄱! ⇔ 𒉺 + 𒄞 Cow : GU = *Bull  ⋍ BI  𒄞 alpu!!  
-IB…EP||𒅁|oval? corner?|𓉐?  
-IG||𒅅| Arc/daltur|door! 𓉻𓉿  
-U||𒅇|Und/Oder|Aber! 𒁳⋍𓂝:grasp  
-BAG…PAK||𒄷|bird|Vogel!  
+IB…EP|𓉔𐤁ב?|𒅁|oval? corner?|𓉐?  
+IG|𓉻|𒅅| Arc/daltur|door! 𓉿 *acha
+U|𒌋|𒅇|Und/Oder|Aber! 𒁳⋍𓂝:grasp  
+BAG…PAK|[[𓅓]]|𒄷|bird|पखेरू pakherū papagei Bog.al>Vogel
 HU|[𓅱](𓅱)|𒄷|Huhn  
 mušen|[𓅓](𓅓)|𒄷|[Musen](Musen)  
 IN||𒅔|*nine! 9| bin Poseidon 𓊪𓋴𓆓 9  
@@ -65,21 +65,22 @@ lišānu|[𓄓](𓄓)|𒅴|glossa:tongue++| 𐎍𐎌𐎐 [lšn](https://en.wikti
 KA2|𓊀|𒆍 |gate 𓉻|𒆍 bābu(lon)! <<  
 KIr|[𓊖](𓊖)|𒆠|[KUR](kur)as| qaqqaru  
 erṣetu|𓊖|𒆠|EARTH| SEM:[arṣ́](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%CA%BEar%E1%B9%A3%CC%81-)  
-KU|𓍿|𒆪|ku, qú, tuš|𒄑 certain << truth/trust  
+KU|𓍿/𓎀|𒆪|ku,qú/tuš|𒄑𓍿 certain / truth/trust  
 zēru|[𓂋](𓂋)|𒆰| NUMUN|0 seed [𓍁](𓍁)𓂋 corn|𓉻𓂝𓄿𓂝𓂺 zaäro 0 ⇔ saat 𒆳!? 𒐼  𓏠?  
 LA|𓂜𓈖|𒆷|¬ LA! 𒉡NU ¬| NULLA 𓂜𓈖| 𒌑𒌌 UL ⋍ UN¬  
 LAM|𓍟𓌘?|𒇴|rise| ?? ⇔ 𒈝  
 LUM||𒈝| ELAM full-volume MAR/Male?   ⇔ 𓈗 ⇔ lemon (harbor)  
 limmu2||𒇹|4 𒍝⋍𒐼 SAR GAR QVAR(ter on top) ++ vs arba ?  
-LI|𓏂|𒇷|bath / branch| ???  
+LI|𓏂|𒇷|liquid~bath / leaf~branch?| kar~bark ???  
 uPQu|_?|𒆸|BIG/[GUR](gur)!| block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Gebail 𒆸  
 UDU||𒇻| urdu!?|𒈦Mas+𒆸bock=sheep => 𒁳 DAB / Lu!?  
-ma|𓂣|𒈠 |ham⋍hand : and| 𒈦Mas⋍[Mus](Mus)-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma  
-MAḪ|𓌳𓅱𓃬|𒈤|𒌨𒈤 Puma  
+MA|𓈗𓂣|𒈠|manu/ham⋍hand : and| 𒈦Mas⋍[Mus](Mus)-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma  
+MAḪ|[[𓌳]][[𓅱]]𓃬|𒈤|𒌨𒈤 Puma  
+lābu|[[𓌳]][[𓅱]]𓃬|𒊊|Löwe,lion|*labiʾ PIRIG⇔ (leo)[parther](parther)  
 ME|𓃹𓏶|𒈨|AM/BE𓃀 +++  
 mūšu|𓅓𓐍|𒈪|*maš- mid-night  
 šinā|𓌢|𒈫| ꜩwin|2 [MIN](MIN)| twin zwein kin ++   𐤔𐤍𐤌‎ 𐎘𐎐 תְּרֵין‎  
-šemu|𓊗|𒈬|time|year šumu🌣 *šim- (“name”)  samk:live [𓋹](𓋹) 𓊃𓊪𓊗  
+šemu|𓊗|𒈬|time|year šumu🌣 *šim- “name” samk:live [𓋹](𓋹) 𓊃𓊪𓊗  
 šattu|𓍷|𒈬|chatulle|name|⇔ at saat time  
 Nam|𓊁|𒉆|order/testament|name?|vs rta writa++  
 MUSH3|[𓏶](𓏶)[𓅓](𓅓)|𒈹|[𓋹](𓋹)  
@@ -93,11 +94,10 @@ kúm|𓊪𓋴𓊮|𒉈 (H/M𒄭) cHaM  (heat,cook)|𓐍𓏏𓊮⋍𓎛𓏏𓊮he
 ENGAR|𓇭|𒀳|Neger:garden|𓂓𓂋𓇋𓇋𓇭𓀀 APIN 𓃒 ḥaraθ rise care? -? 𓈙𓏤𓈉  
 pil|𓍑𓊮|𒉈|pir:fire! pho?  
 NI|𓈖𓏮|𒉌|nous:uns/our  
-ƒE||𒉎|fear/bird:puluhtu  
-ni2||𒉎|self (Akk. ramānu)| ???  
+ƒE|𓇋𓅮?|𒉎|fear/bird:puluhtu  
+ni2|𓅮?|𒉎|self (Akk. ramānu)| ???  
 nim||𒉏|fly/high/early|??  
 NÍNDA||𒉒|kinda|*GEN 𒉓 ŠAM ∑ šan  
-lābu||𒊊|Löwe,lion|*labiʾ PIRIG⇔ (leo)[parther](parther)  
 asu||𒊍||os,ursus: bear| ⇔ ug, uq, uk  
 dabû(R)||𒊍||der Bär: bear|  
 pi/we|𓄔	|𒉿|wear| we=wir|  
