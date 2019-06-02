@@ -31,7 +31,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 8 ach.many 𓎛𓏠𓈖𓅱 < восьмой ⋍ bosmony  八丷♉𓃾𐂍	  'samānā@Akkad  
 9 Poseidonon? 𓊪𓋴𓆓 #psD(w) pseudo-9 𓇸𓌳𓈖𓈗 noon/new/nau/neun  
 10 µTen 𓎆 #mDν ⲘⲦⲈ@copt	umpteen=1x10  tent 𓎆 ი dent [𓏏](𓏏) ten [𒌋](Akkadian) "DON" dah@persi ma.dan მეათე  
-20 µTwenty! 𓎆𓎆 #md[w](wn)tj 2*10 30maabe 40qvame? 50djjw 60sisin 70sevhjn 80 8mene 90 psdjw poseidón?
+20 µTwenty! 𓎆𓎆 #md[w](wn)tj 2*10 30maabe 40qvame? 50djjw 60sisin 70sevhjn 80 8mene 90 psdjw  
 100 cent ϢⲎⲦ #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[[𓊃]]𓊪𓅮!!  
 1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱   Ϣⲟ@Coptic  
 
