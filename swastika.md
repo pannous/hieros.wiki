@@ -19,9 +19,13 @@ Indus valley:
 It is one of most common symbols found on Mesopotamian coins (from 500BC?).  
 ![](http://www.coinindia.com/Yolamira-412.05.jpg)  
 
-Its relationship with the following symbols needs further investigation:  
-[Nature](Nature) 𓇓 𓇑 Naga 𒀱 𓃶 aNKhar naraka=hell! [𓋹](𓋹)𓈖𓐍 **Kur[𓊖](𓊖) **  
-4 * 𓊹 ? 4 * **𓈉 Shan Swa 𓆄Shu 𓆅 𓊡 𓍢 **  
+The relationship possible relationship of the swastika with the following symbols needs further investigation:  
+Naga 𒀱 𓃶  
+aNKhar [𓋹](𓋹)𓈖𓐍 𓃶
+naraka=hell! vs [Nature](Nature) 𓇓 𓇑 
+nagara [𓊖](𓊖) **Kur** 𓐍𓂋𓉐  
+necro 𓊻𓂋𓈉 vs life [𓋹]
+[[nature]] [[𓊹]]𓊹𓊹𓊹
 
 **Eastern asia**  
 
@@ -43,6 +47,7 @@ Possible etymologic connections of 卍:
 𓃟 Schwein ⇔ Glück  
 𓅯[𓅬](𓅬)[Schwan](Genesis)⇔ schwanen ahnen ⇔ sense [𓅬](𓅬) guess  
 s'WÀN 卍 ⇔ 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 盘 pán = all ⇔ [Peter](Peter) 𓊹  
+𓊹𓊹𓊹𓊹 𓈉 Shan Swa 𓆄Shu 𓆅 𓊡 𓍢   
 [𓅬](𓅬) Gunst ⇔ Glück ⇔ [Kalika](https://en.wikipedia.org/wiki/Kali) ⇔ [𓎟](𓎟) @ 𓎡 @ Samarra  qed!?  
 𓋴 𓏠 𓈖 𓅭 gamnsen(goose) ⇔ 𓋴GammaDion ⇔ 𓇳𓊹 ⇔ Summer  
 
@@ -53,6 +58,7 @@ Swasti ⇔ Su𓊡, west𓊡, vostok𓊡ost !
 Schwanenflug Augurs => auspicious (g'lucky) !!  
 
 WÀN 卍 vạn all meaning "all" or "eternity" (lit. myriad) Kali ⇔ [𓎟](𓎟) vs Nirvana  
-निर्वाण nirvāṇa ⋍ no wind 𓊡𓊹 4 Fahnen ⇔ narba=4!?  
-vạn ⇔ Phoenix 𓅂 凤凤 (see Samarra bowl and wiki)  
+
+𓊡𓊹 4 Fahnen ⇔ narba=4!?   निर्वाण nirvāṇa ⋍ no wind 
+𓅂 vạn ⇔ Phoenix 𓅂 凤凤 (see Samarra bowl and wiki)  
 Kali 𓎟 vs 𓊹 Poly 𓊹𓊹𓊹𓊹 fylfot viel/vier ok  
