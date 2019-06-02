@@ -14,6 +14,7 @@ D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ do|𒀸àš 𓈖ina 𓂋rù/rum
 E|[𓇋](𓇋)|𒂊|say vs 𓆑 |𒂍Heim/hall (p)hort𓉐 ⇨ 𓉔 H/Pr  
 F|[𓇋](𓇋)[𓆑](𓆑)|𒉺𒄿| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
+Ĝ|[[𓎡]][[𓍢]]/𓎡𓅱|𒂷|ego icke|me,mine see c~𓍿~𒄑
 h|[𓉔](𓉔)|𒂍| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
 I|[𓇋](𓇋)  |𒄿| fia5|  
 J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear  
