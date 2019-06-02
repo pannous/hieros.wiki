@@ -28,7 +28,7 @@ Corridor of the Bronze Elite reaching China 2500BC-1800BC:
 
 ![](https://www.researchgate.net/profile/Tingting_Wang40/publication/314237964/figure/fig7/AS:667921453961227@1536256292711/a-and-b-Maps-showing-the-location-of-the-Tianshanbeilu-cemetery-site-in-the.png)
 
-In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [[PIE]] Tocharians) conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless you [look closely](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv).
+In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [[PIE]] Tocharians) conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one [looks closely](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) (~50% coincidence/mnemonics).
 
 中國 Zhōngguó [[中]]国 > ★Chingua > China  
 Zhōngguós [[Kahn]] > Djingis Khan?
