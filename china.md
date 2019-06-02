@@ -20,7 +20,7 @@ Very specific bronze weapons (spears with hook) and chariot burials follow the s
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Chinese_dagger-axe_and_related_polearms.svg/1280px-Chinese_dagger-axe_and_related_polearms.svg.png) 
 
-The archaeological Erlitou finds of central importance are nowadays more or less confidently connected to the (proto)historic [[Xia]] and [[Shang]] dynasties.
+The archaeological Erlitou finds of central importance are nowadays more or less confidently connected to the (proto)historic [Xia](https://en.wikipedia.org/wiki/Xia_dynasty) and/or [Shang](https://en.wikipedia.org/wiki/Shang_dynasty) dynasties.
 
 The Asian corridor, now called "Proto-Silk-Road" carried other inventions in the opposite direction(east to west):  [Millet](https://www.researchgate.net/publication/314237964_Tianshanbeilu_and_the_Isotopic_Millet_Road_Reviewing_the_late_NeolithicBronze_Age_radiation_of_human_millet_consumption_from_north_China_to_Europe) about 2000BC and much earlier **pottery** : from Korea 20000BC to the Levante ~6500BC. However *civilization* with metallurgy, typical [cities](kur), elite burials, cattle, the wheel and many other inventions only started to take off with the arrival of 'Aryan' or 'Uralian' charioteers.
 
