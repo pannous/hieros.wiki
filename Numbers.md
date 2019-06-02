@@ -21,15 +21,15 @@ sumero⇔numero
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history, they seem to be similar to familiar European roots:  
 
 0 none [𓂜](𓂜)𓈖  nile nulla  
-1 wa'  𓅱𓂝  
-2 tvi 𓍘𓇋 = 𓏮 ⋍ 𓈇 = tawi  
-3 cird [𓐍](𓐍)𓏏 thirdh 𐎘𐎍𐎘 shams  
-4 ƒeaThDur  𓇋𓆑𓂧 ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [[𓊖]]𓏴  
-5 phntiu? 𓏆𓈖𓏏 qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab   𓎼𓈖𓄡𓏏𓇼  
-6 sis	𓋴𓇋𓋴 			greek:shexa		cooyg@[[coptic]]   šeššet@Akkad  seta@Arab  
-7 sevHwn 𓋴𓆑𓎛[[𓅱]]	 	greek:sebta?	七 qība seba@Arab  ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥  sephthen: sebt/cept 𓁶  
-8 ach.many 𓎛𓏠𓈖𓅱 < восьмой ⋍ bosmony  八丷♉𓃾𐂍	  'samānā@Akkad  
-9 Poseidonon? 𓊪𓋴𓆓 #psD(w) pseudo-9 𓇸𓌳𓈖𓈗 noon/new/nau/neun  
+1 wa'  [[𓅱]][[𓂝]]  
+2 tvi [[𓍘]][[𓇋]] = 𓏮 ⋍ [[𓈇]] = tawi  
+3 cird [𓐍](𓐍)[[𓏏]] thirdh 𐎘𐎍𐎘 shams  
+4 ƒeaThDur  [[𓇋]][[𓆑]][[𓂧]] ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [[𓊖]]𓏴  
+5 phntiu? [[𓏆]][[𓈖]][[𓏏]] qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab   𓎼𓈖𓄡𓏏𓇼  
+6 sis	[[𓋴]][[𓇋]][[𓋴]] 			greek:shexa		cooyg@[[coptic]]   šeššet@Akkad  seta@Arab  
+7 sevHwn [[𓋴]][[𓆑]][[𓎛]][[𓅱]]	 	greek:sebta?	七 qība seba@Arab  ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥  sephthen: sebt/cept 𓁶  
+8 ach.many [[𓎛]][[𓏠]][[𓈖]][[𓅱]] < восьмой ⋍ bosmony  八丷♉𓃾𐂍	  'samānā@Akkad  
+9 Poseidonon? [[𓊪]][[𓋴]][[𓆓]] #psD(w) pseudo-9 𓇸𓌳𓈖𓈗 noon/new/nau/neun  
 10 µTen 𓎆 #mDν ⲘⲦⲈ@copt	umpteen=1x10  tent 𓎆 ი dent [𓏏](𓏏) ten [𒌋](Akkadian) "DON" dah@persi ma.dan მეათე  
 20 µTwenty! 𓎆𓎆 #md[w](wn)tj 2*10 30maabe 40qvame? 50djjw 60sisin 70sevhjn 80 8mene 90 psdjw  
 100 cent ϢⲎⲦ #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[[𓊃]]𓊪𓅮!!  
