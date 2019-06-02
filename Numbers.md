@@ -14,7 +14,7 @@ sumero⇔numero
 
 [[𓋹]] संख्या saṅkhyā अंक aṅk = $#  
 
-[𓆎](𓆎) [𓅓](𓅓) [𓏜](𓏜) ∑ kommt : total up, amount to, complete, put an end to, pay (to), profit, duty  
+[𓆎](𓆎) [𓅓](𓅓) [𓏜](𓏜) ∑ **[[com]]pute** : total up, amount to, complete, put an end to, pay (to), profit, duty  
 ∑ compute, comme, kommt zu ... macht Zusam[men](Menge), Summe, count, compter ⇔ censor  
 [[𓎸]] common Kommun Khnum (unite)  
 
