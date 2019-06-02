@@ -27,8 +27,9 @@ Its relationship with the following symbols needs further investigation:
 
 Aryans reached China relatively late:
 Urbanization and metallurgy appear in a highly advanced state from west of the yellow river about 2600BC, succeeded by Mariannans(charioteers) about 1800BC:
-![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg) Majiayao/半山 Bànshān culture
-See Erlitou, [[Xia]] and [[Shang]] dynasties.
+
+![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg) 
+Majiayao/半山 Bànshān culture, see Erlitou, [[Xia]] and [[Shang]] dynasties.
 
 The spread of the Bronze Kings can be traced rather precisely through elite [bronze plaques inlaid with turquoise ](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission) : From the [[Tocharian]] realm via Tianshanbeilu and Qijia to [[Erlitou]] and Sanxingdui in the Sichuan basin. Chariot burials follow a similar route. Even though the Copper Age is mostly absent from China, the Bronze Kings did not find 'virgin' territory: Earlyer cultures of very fine stone and jade workings like the [[Longshan]] were incorporated nearly seamlessly into the 'first dynasty'. In time from the first copper in the Danube in 5500BC and the first dynasty in  China about 2000BC (the 3500 years later), many pioneers might have reached eastern Asia with limited impact.
 The Asian corridor even brought the invention of pottery 'the other way round': from Korea 20000BC to the Levante ~6500BC. However *civilization* with metallurgy, typical [cities](kur), elite burials, cattle, the wheel and many other inventions only started to take of with the arrival of Aryan charioteers.
