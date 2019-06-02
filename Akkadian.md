@@ -1,6 +1,8 @@
 https://en.wiktionary.org/wiki/Category:Cuneiform_block  
 
-A laymens alignment:  
+The Akkadian syllabary and the Egyptian proto-[[alphabet]] converged to the first known true alphabet in [[Ugarit]] about 1400BC.
+
+A laymens alignment of Akkadian and Egyptian signs:  
 
 ä|[𓄿](𓄿) |𒀀| eau| note  
 |-----|----|-|---|---------|  
