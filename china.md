@@ -27,3 +27,6 @@ The Asian corridor, now called "Proto-Silk-Road" carried other inventions in the
 Corridor of the Bronze Elite reaching China 2500BC-1800BC:
 
 ![](https://www.researchgate.net/profile/Tingting_Wang40/publication/314237964/figure/fig7/AS:667921453961227@1536256292711/a-and-b-Maps-showing-the-location-of-the-Tianshanbeilu-cemetery-site-in-the.png)
+
+中國 Zhōngguó [[中]]国 > ★Chingua > China  
+Zhōngguós [[Kahn]] > Djingis Khan?
