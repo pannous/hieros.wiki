@@ -1,3 +1,9 @@
+The Copper revolution reached China relatively late:
+
+The spread of the Copper revolution to [[China]] can so far only vaguely be traced from the [[Majiayao]] 3300 – c. 2000 BC to the Banshan to the [[Longshan]] culture 2900-2000 BC down the Yellow River, about 2000 years after copper and copper tools became mainstream in culture(s) adjacent to the [[Danube]].
+
+![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
+Majiayao/半山 Bànshān culture, see Erlitou, [[Xia]] and [[Shang]] dynasties.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Neolithic_china.svg/440px-Neolithic_china.svg.png)
 
