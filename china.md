@@ -1,1 +1,12 @@
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Neolithic_china.svg/440px-Neolithic_china.svg.png)
+
+Following the footsteps of the first copper kings came a second wave of civilization about 1000 years later, with its full bloom starting about 2000BC:
+
+The spread of the Bronze Kings can be traced rather precisely through elite [bronze plaques inlaid with turquoise ](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission) : From the Seima-Turbino and [[Andronovo]] cultures[0] and the [[Tocharian]] realm via **Tianshanbeilu** and Qijia to [[Erlitou]] and Sanxingdui in the Sichuan basin[1]. Very specific bronze weapons (spears with hook) and chariot burials follow the same route. Even though the Copper Age is mostly absent from China, the Bronze Kings did not find 'virgin' territory: Earlyer cultures of very fine stone and jade workings like the [[Longshan]] were incorporated nearly seamlessly into the 'first dynasty'. In the time of the first copper in the Danube in 5500BC to the first true proto-historic dynasty in China about 2000BC (3000 years later), many pioneers might have reached eastern Asia with limited impact.
+
+The Asian corridor, now called "Proto-Silk-Road" carried other inventions in the opposite direction(east to west):  [Millet](https://www.researchgate.net/publication/314237964_Tianshanbeilu_and_the_Isotopic_Millet_Road_Reviewing_the_late_NeolithicBronze_Age_radiation_of_human_millet_consumption_from_north_China_to_Europe) about 2000BC and much earlier **pottery** : from Korea 20000BC to the Levante ~6500BC. However *civilization* with metallurgy, typical [cities](kur), elite burials, cattle, the wheel and many other inventions only started to take off with the arrival of 'Aryan' or 'Uralian' charioteers.
+
+Corridor of the Bronze Elite reaching China 2500BC-1800BC:
+
 ![](https://www.researchgate.net/profile/Tingting_Wang40/publication/314237964/figure/fig7/AS:667921453961227@1536256292711/a-and-b-Maps-showing-the-location-of-the-Tianshanbeilu-cemetery-site-in-the.png)
