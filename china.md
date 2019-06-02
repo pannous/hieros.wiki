@@ -12,7 +12,7 @@ The ancient paleolithic humans of Tibet were largely replaced around 3000 BC by 
 
 Following the footsteps of the first copper kings came a second wave of civilization about 1000 years later, with its full bloom starting about 2000BC:
 
-The spread of the Bronze Kings can be traced rather precisely through elite [bronze plaques inlaid with turquoise ](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission) : From the Seima-Turbino and [Andronovo](https://en.wikipedia.org/wiki/Andronovo_culture) cultures and the [Tarim](https://en.wikipedia.org/wiki/Tarim_mummies)(proto-[[Tocharian]]?) realm via **Tianshanbeilu** via Qijia and **[[Erlitou]]** to Sanxingdui in the Sichuan basin[1](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission). 
+The spread of the Bronze Kings can be traced rather precisely through elite [bronze plaques inlaid with turquoise ](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission) : From the Seima-Turbino and [Andronovo](https://en.wikipedia.org/wiki/Andronovo_culture) cultures and the [Tarim](https://en.wikipedia.org/wiki/Tarim_mummies) realm via **Tianshanbeilu** via Qijia and **[[Erlitou]]** to Sanxingdui in the Sichuan basin[1](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission). 
 
 ![image](https://user-images.githubusercontent.com/516118/58767738-5252a700-857f-11e9-851c-26046571c46a.png)
 
