@@ -79,13 +79,13 @@ ME|𓃹𓏶|𒈨|AM/BE𓃀 +++
 mūšu|𓅓𓐍|𒈪|*maš- mid-night  
 šinā|𓌢|𒈫| ꜩwin|2 [MIN](MIN)| twin zwein kin ++   𐤔𐤍𐤌‎ 𐎘𐎐 תְּרֵין‎  
 šemu|𓊗|𒈬|time|year šumu🌣 *šim- (“name”)  samk:live [𓋹](𓋹) 𓊃𓊪𓊗  
-šattu||𒈬| chatulle|name|⇔ at saat time  
+šattu|𓍷|𒈬|chatulle|name|⇔ at saat time  
 Nam|𓊁|𒉆|order/testament|name?|vs rta writa++  
-MUSH3||[𓏶](𓏶)[𓅓](𓅓)|𒈹 [𓋹](𓋹)  
-NA|𓈖𓏤|𒈾|nau,nun,nar |narmer  
-Naga||𒉀|Nager𓇠𓇡𓂋|NorGer𓌽⇔cereal goddess! ;) gÉREŠ 𓋹snack  
+MUSH3|[𓏶](𓏶)[𓅓](𓅓)|𒈹|[𓋹](𓋹)  
+NA|𓈖𓏤|𒈾|Nau! nun,nar 𓈖 |narmer  
+Naga|𓇠𓇡𓂋|𒉀|Nager|NorGer𓌽  
 Naga|𓃶|𒀱|𓃶 𓋹 aNaKa|God 𒀭Goat Sanger𓇡 +++  
-!|𓋩|𒀱|DALḪAMUN|𓋹 Talisman Amun 𒀭El Hammon 𓃶 ram?  
+DALḪAMUN!|𓋩|𒀱|𓋹 Talisman Amun 𒀭El Hammon 𓃶 ram?  
 NE|𓅮𓄿?|𒉈|ne,nar,ni: ante:𓈖𓏏 this|vs 𓏏𓈖,𓊪𓈖,𓇑𓇑𓈖,𓈖𓆑  
 NE|𓈖𓍇𓏌𓏲𓐍𓊮|𒉈|ne…? heat vs𓃀'𓐍𓐍𓅱𓊮⇨chem:  
 kúm|𓊪𓋴𓊮|𒉈 (H/M𒄭) cHaM  (heat,cook)|𓐍𓏏𓊮⋍𓎛𓏏𓊮heat carry 𒅗 𒆍 see 𒄑  
