@@ -6,6 +6,7 @@ Hüne vs Männer vs Teutons (giants/people/titans)
 Hungar = Magyar vs Thraker  
 Hun vs Mongol [[⻢]][[𓃗]]  
 Han [汉](china) 民 [Min](man)  
+Han vs 五胡 Wǔ Hú 'Five Barbarians'  
 Hand 又 [[𓂝]] vs  ﾇヌㄡ攵攵ㄆ夊夂文 
 Han 한 [[Kur]]Han 韩 (Korean)  
 Hindi 又 Sindi 双 shuang 手 SHOU  
