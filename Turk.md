@@ -1,7 +1,7 @@
 The Turk language family is an oddity which can still be linked to the superfamily  
 
-"Turk" was often more of a loconym than an etnonym, as was "Tartar".
-The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Europeans](PIE) like [[Tocharian]]s surely lead to some confusion, but also to genetic, cultural and linguistic interbreeding. 
+"Turk" was often more of a loconym than an etnonym, as was "Tartar".  
+The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Europeans](PIE) like [[Tocharian]]s surely lead to some confusion, but also to genetic, cultural and linguistic interbreeding.  
 
 Some scientist even connect the Turk language family to the [root of PIE](https://www.nature.com/news/a-turkish-origin-for-indo-european-languages-1.11270)  
 
@@ -11,14 +11,14 @@ http://laktoz.yogurtcultures.org/?subject=Abbas&case=dative&predicate=A%C5%9F%C4
 
  see [Pronouns](Pronouns)  
 
-Turk|PIE|note
----|-----|---
-beni/eyim |	bin ich / I am !  |
-seni 	| Er/Du sein | shen@[[kartvelian]]
+Turk|PIE|note  
+---|-----|---  
+beni/eyim |	bin ich / I am !  |  
+seni 	| Er/Du sein | shen@[[kartvelian]]  
 onu/-sin | 	on | man@french  [𓆑](𓆑)  
 bizi |	wir sind? | note -zi plural  
 sizi |	sie sind! | note -zi plural  
-onları |  on/leur | note -lar plural
+onları |  on/leur | note -lar plural  
 
 grammatical forms are very mixed but can still be recognised  
 
