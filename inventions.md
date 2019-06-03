@@ -1,0 +1,1 @@
+gnomon (sun-dial) 2300BC @ Taosi,Longshan
