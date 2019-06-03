@@ -1,23 +1,23 @@
-𓇋𓏠𓈖 𓏏𓈉||the West|[[Immen]](https://dict.leo.org/german-english/Immen)-Tal [[Goth]] : 'Land of Beest/wasps/vest'
-[[𓊿]] Amun #IMNT immense “west” 
+𓇋𓏠𓈖 𓏏𓈉||the West|[[Immen]](https://dict.leo.org/german-english/Immen)-Tal [[Goth]] : 'Land of Beest/wasps/vest'  
+[[𓊿]] Amun #IMNT immense “west”  
 [[𓅆]] Greif غَرْب ‎ḡrb غُرَاب‎ ḡurāb Rabe [[big]]  
 [[𓅆]] غَرْب‎ gharb “west” qərb ... ⇔  ערובה‎ ʿrōbā Europe  
 𓆄𓅱𓏏𓁸||feather| 𓆄v𓅱t𓏏3[[𓁸]] vs shoot [[𓄝]] ⇔ Scots  
 𓆄𓏏𓏤 feather 𓆄𓅱𓏏𓆃  
 [[𓆄]][[𓏏]]⋍𓋀 փետուր pʿetur թեպուր >  [[feather]] पश्चिम paści باختر‎ bāxtár > вест, vest > West ⇔ vast  
 [[𓆄]][[𓏏]][[𓅂]]  [[𓆅]]feathern ⋍ Westerner  
-[[𓇋]]𓏠𓈖𓏏𓈉 Feather-Mount (West-Gebirge جبل‎~غَرْب‎) vs hither
+[[𓇋]]𓏠𓈖𓏏𓈉 Feather-Mount (West-Gebirge جبل‎⋍غَرْب‎) vs hither  
 [[𓋀]]𓏏 𓆅Fe+𓋴S+𓏏T > West < rav𓇳set > (r)occid  
-[[𓋅]] 
+[[𓋅]]  
 
 𓆅𓆅 feather versus 'easter 𓇋 = رِيش‎ rīš rise ላባ laba levant 羽 өд öd  
 west vs vostok восто́к = [[east]]  
-2 ichi vs iki 1
+2 ichi vs iki 1  
 
 𓇋𓏏𓂋𓈘 water>vtr>iter  
 
 The double Feather was a prominent symbol for Westerners:  
-![Egyptian_races](https://user-images.githubusercontent.com/516118/57413658-84712300-71e4-11e9-9abf-aa2ace4098ac.jpg)
+![Egyptian_races](https://user-images.githubusercontent.com/516118/57413658-84712300-71e4-11e9-9abf-aa2ace4098ac.jpg)  
 
 The double Feather was a prominent symbol of power: 𓋛  
 𓋛 'Shuti' feather crown vs 𓋚 ꜣtf-crown  
@@ -69,7 +69,7 @@ The modern connotations of 'Lybians' have little to do with the Egyptian [[ethno
 غَرَبَ‎ ḡaraba, “to set”, “to go down” ⇔ [[gir]] [[Geber]]  
 غَرْب‎ gharb, “occident, west”  
 𒌓[[𒋙]] erebu, “to set, occident, west” (Akkadian)  
-𐤏𐤓𐤁‎ ʿereb Abend vs Arab! 
+𐤏𐤓𐤁‎ ʿereb Abend vs Arab!  
 [[𓊿]] ምዕራብ məʿrab מערבא‎ ma‘rbā  
 мағриб (tg) (maġrib) => Magreb  
 மேற்கு (ta) (mēṟku) ⇔ [[Merkur]] [[Amerika]]  
