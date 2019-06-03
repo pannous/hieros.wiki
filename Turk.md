@@ -1,6 +1,9 @@
 The Turk language family is an oddity which can still be linked to the superfamily  
 
-Some scientist even connect it to the [root of PIE](https://www.nature.com/news/a-turkish-origin-for-indo-european-languages-1.11270)  
+"Turk" was often more of a loconym than an etnonym, as was "Tartar".
+The coexistence of Turkish speakers in Turkey and the Tarim with Indo-[Europeans](PIE) like [[Tocharian]]s surely lead to some confusion, but also to linguistic interbreeding. 
+
+Some scientist even connect the Turk language family to the [root of PIE](https://www.nature.com/news/a-turkish-origin-for-indo-european-languages-1.11270)  
 
 The [case system](  
 http://laktoz.yogurtcultures.org/?subject=Abbas&case=dative&predicate=A%C5%9F%C4%B1k&perfective=true&whom=third_person_singular) looks exactly like Latin, except for the Possessive case.  
