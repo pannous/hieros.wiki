@@ -11,12 +11,14 @@ http://laktoz.yogurtcultures.org/?subject=Abbas&case=dative&predicate=A%C5%9F%C4
 
  see [Pronouns](Pronouns)  
 
-beni/eyim 	bin ich / I am !  
-seni 	er sein (shen@kartvelian)  
-onu/-sin 	on (man@french)  [𓆑](𓆑)  
-bizi 	wir sind? note familiar -zi plural  
-sizi 	sie sind! note familiar -zi plural  
-onları  on/leur  
+Turk|PIE
+---|-----
+beni/eyim |	bin ich / I am !  
+seni 	| er sein (shen@kartvelian)  
+onu/-sin | 	on (man@french)  [𓆑](𓆑)  
+bizi |	wir sind? note familiar -zi plural  
+sizi |	sie sind! note familiar -zi plural  
+onları |  on/leur  
 
 grammatical forms are very mixed but can still be recognised  
 
