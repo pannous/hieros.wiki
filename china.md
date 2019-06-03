@@ -1,6 +1,8 @@
 The Copper revolution reached China relatively late:
 
-The spread of the Copper revolution to [[China]] can so far only vaguely be traced from the [[Majiayao]] 3300 – c. 2000 BC to the Banshan to the [[Longshan]] culture 2900-2000 BC down the Yellow River, about 2000 years after copper and copper tools became mainstream in culture(s) adjacent to the [[Danube]]. 
+Numerous scholars have suggested that the [Afanasevo](https://en.wikipedia.org/wiki/Afanasievo_culture) culture was responsible for the introduction of metallurgy to China about 3000BC. They were genetically identical to western Yamna people (R1b genes) and also brought horses, the wheel and Indo-[European](PIE) language with them.
+
+The spread of the Copper revolution to [[China]] can so far be traced from the [[Majiayao]] 3300 – c. 2000 BC to the Banshan to the [[Longshan]] culture 2900-2000 BC down the Yellow River, about 2000 years after copper and copper tools became mainstream in cultures adjacent to the [[Danube]]. 
 
 ![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
 Majiayao / 半山 Bànshān culture.
