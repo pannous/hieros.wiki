@@ -11,14 +11,14 @@ http://laktoz.yogurtcultures.org/?subject=Abbas&case=dative&predicate=A%C5%9F%C4
 
  see [Pronouns](Pronouns)  
 
-Turk|PIE
----|-----
-beni/eyim |	bin ich / I am !  
-seni 	| Er/Du sein / shen@[[kartvelian]]
-onu/-sin | 	on (man@french)  [𓆑](𓆑)  
-bizi |	wir sind? note -zi plural  
-sizi |	sie sind! note -zi plural  
-onları |  on/leur note -lar plural
+Turk|PIE|note
+---|-----|---
+beni/eyim |	bin ich / I am !  |
+seni 	| Er/Du sein | shen@[[kartvelian]]
+onu/-sin | 	on | man@french  [𓆑](𓆑)  
+bizi |	wir sind? | note -zi plural  
+sizi |	sie sind! | note -zi plural  
+onları |  on/leur | note -lar plural
 
 grammatical forms are very mixed but can still be recognised  
 
