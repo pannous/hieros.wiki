@@ -1,7 +1,7 @@
 The Turk language family is an oddity which can still be linked to the superfamily  
 
 "Turk" was often more of a loconym than an etnonym, as was "Tartar".
-The coexistence of Turkish speakers in Turkey and the Tarim with Indo-[Europeans](PIE) like [[Tocharian]]s surely lead to some confusion, but also to linguistic interbreeding. 
+The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Europeans](PIE) like [[Tocharian]]s surely lead to some confusion, but also to genetic, cultural and linguistic interbreeding. 
 
 Some scientist even connect the Turk language family to the [root of PIE](https://www.nature.com/news/a-turkish-origin-for-indo-european-languages-1.11270)  
 
