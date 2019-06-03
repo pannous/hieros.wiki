@@ -5,8 +5,8 @@ Hand Manu
 Hüne vs Männer vs Teutons (giants/people/titans)  
 Hungar = Magyar vs Thraker  
 Hun vs Mongol [[⻢]][[𓃗]]  
-Han [汉](china)韩 民 [Min](man)  
-Han 한 [[Kur]]Han (Korean)  
+Han [汉](china) 民 [Min](man)  
+Han 한 [[Kur]]Han 韩 (Korean)  
 Hand 又 [[𓂝]]  
 
 [[𓆰]] Hanf/Hemp/Har?  
