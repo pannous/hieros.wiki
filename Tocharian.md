@@ -1,7 +1,9 @@
 [Tagar](https://en.wikipedia.org/wiki/Tagar_culture) culture
-[Tocharian](https://en.wikipedia.org/wiki/Tocharians)
+[Tocharian](https://en.wikipedia.org/wiki/Tocharians) [[archer]] 𓐮
+[[Turk]]
 ★Thogha
 [Sogdiana](https://en.wikipedia.org/wiki/Sogdia) [[𓋹]]
+*skuda  "archer" > [[shoot]] Scots 𓐮  
 [[Saka]]
 [[Sachen]]
 [[Saxen]]
