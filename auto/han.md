@@ -1,4 +1,4 @@
-Han Man Ghat  [[PIE]] [[etnonyms]]!  
+Han Man Ghat [[PIE]] [[etnonyms]]!  
 Hand Manu 
 [[𓂝]] [[𓂣]] ÷ [[𓂧]]  
 [𓅴](𓅴) [[𓅱]] Huhn Mwn  
@@ -11,9 +11,10 @@ Han 한 [[Kur]]Han 韩 (Korean)
 Hindi 又 Sindi 双 shuang 手 SHOU  
 
 Man 門 Men 月⺝Moon 
-yòu 又 友 yuè 月 yuen ⺝	
-约束 yuēshù Zwang ?
+yòu 又 友 yuè 大 Yuezhi 月氏 = [[Tocharian]] vs Mongol
+you 右 shi 石 [Yueshi culture](https://en.wikipedia.org/wiki/Yueshi_culture) 约束 yuēshù Zwang ?
+[yuer](Kur) 岳 mount 🏔 vs 山 shan <> 屮=手
 
-[Goth](Getae) ка̄т 𒋗 qātu יָד‎ yad
+[Goth](Getae) ка̄т 𒋗 qātu יָד‎ yad Hand Kante
 
 [[𓆰]] Hanf/Hemp/Har?  
