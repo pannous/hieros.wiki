@@ -1,1 +1,1 @@
-eastern Aryan for [[king]]
+eastern Aryan for [[king]]  

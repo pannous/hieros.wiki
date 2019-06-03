@@ -1,37 +1,37 @@
-The Copper revolution reached China relatively late:
+The Copper revolution reached China relatively late:  
 
-Numerous scholars have suggested that the [Afanasevo](https://en.wikipedia.org/wiki/Afanasievo_culture) culture was responsible for the introduction of metallurgy to China about 3000BC, more than 2000 years after copper and copper tools became mainstream in cultures adjacent to the [[Danube]].  They were genetically identical to western Yamna people (mostly [R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) genes) and also brought horses, the wheel and Indo-[European](PIE) language with them.
+Numerous scholars have suggested that the [Afanasevo](https://en.wikipedia.org/wiki/Afanasievo_culture) culture was responsible for the introduction of metallurgy to China about 3000BC, more than 2000 years after copper and copper tools became mainstream in cultures adjacent to the [[Danube]].  They were genetically identical to western Yamna people (mostly [R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) genes) and also brought horses, the wheel and Indo-[European](PIE) language with them.  
 
 The spread of the Copper revolution to [[China]] can so far be traced from the [[Majiayao]] 3300 – c. 2000 BC to the Banshan to the [[Longshan]] culture 2900-2000 BC down the Yellow River. This archaeological epoch could be connected with the earliest layer of semi-mystical Chinese History: The [Three Sovereigns and Five Emperors](https://en.wikipedia.org/wiki/Three_Sovereigns_and_Five_Emperors), including the legendary [Yellow Emperor](https://en.wikipedia.org/wiki/Yellow_Emperor)  
 
 ![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
-Majiayao / 半山 Bànshān culture.
+Majiayao / 半山 Bànshān culture.  
 
-The role of the Afanasevo people in Chinese elites is very obscure: They did not leave much of a footprint in the Y-chromosome dominated East Asian gene pool. However it's sister clade [Q1a1](https://dispatchesfromturtleisland.blogspot.com/2016/12/the-homelands-of-modern-asian-languages.html) is strongly connected with [[Han]] Chinese. One extreme interpretation is that the founding dynasty did not interbreed, did not last long or was replaced by truly indigenous leaders. 
+The role of the Afanasevo people in Chinese elites is very obscure: They did not leave much of a footprint in the Y-chromosome dominated East Asian gene pool. However it's sister clade [Q1a1](https://dispatchesfromturtleisland.blogspot.com/2016/12/the-homelands-of-modern-asian-languages.html) is strongly connected with [[Han]] Chinese. One extreme interpretation is that the founding dynasty did not interbreed, did not last long or was replaced by truly indigenous leaders.  
 
-The ancient paleolithic humans of Tibet were largely replaced around 3000 BC by Neolithic immigrants from northern China. However, there is a "partial genetic continuity between the Paleolithic inhabitants and the contemporary Tibetan populations". Megalithic monuments dot the Tibetan Plateau and may have been used in ancestor worship. 
+The ancient paleolithic humans of Tibet were largely replaced around 3000 BC by Neolithic immigrants from northern China. However, there is a "partial genetic continuity between the Paleolithic inhabitants and the contemporary Tibetan populations". Megalithic monuments dot the Tibetan Plateau and may have been used in ancestor worship.  
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Neolithic_china.svg/440px-Neolithic_china.svg.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Neolithic_china.svg/440px-Neolithic_china.svg.png)  
 
-Following the footsteps of the first copper kings came a second wave of civilization about 1000 years later, with its full bloom starting about 2000BC:
+Following the footsteps of the first copper kings came a second wave of civilization about 1000 years later, with its full bloom starting about 2000BC:  
 
-The spread of the Bronze Kings can be traced rather precisely through elite [bronze plaques inlaid with turquoise ](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission) : From the Seima-[Turbino](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and [Andronovo](https://en.wikipedia.org/wiki/Andronovo_culture) cultures and the [Tarim](https://en.wikipedia.org/wiki/Tarim_mummies) realm via **Tianshanbeilu** via Qijia and **[[Erlitou]]** to Sanxingdui in the Sichuan basin[1](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission). 
+The spread of the Bronze Kings can be traced rather precisely through elite [bronze plaques inlaid with turquoise ](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission) : From the Seima-[Turbino](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and [Andronovo](https://en.wikipedia.org/wiki/Andronovo_culture) cultures and the [Tarim](https://en.wikipedia.org/wiki/Tarim_mummies) realm via **Tianshanbeilu** via Qijia and **[[Erlitou]]** to Sanxingdui in the Sichuan basin[1](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission).  
 
-![image](https://user-images.githubusercontent.com/516118/58767738-5252a700-857f-11e9-851c-26046571c46a.png)
+![image](https://user-images.githubusercontent.com/516118/58767738-5252a700-857f-11e9-851c-26046571c46a.png)  
 
-Very specific bronze weapons (spears with hook) follow the same route. Even though the Copper Age is mostly absent from China, the Bronze Kings did not find 'virgin' territory: Earlyer cultures of very fine stone and jade workings like the [[Longshan]] were incorporated nearly seamlessly into the 'first dynasty'. From the time of the first copper in the Danube in 5500BC to the first true proto-historic dynasty in China about 2000BC (3000 years later), many pioneers might have reached eastern Asia with limited impact.
+Very specific bronze weapons (spears with hook) follow the same route. Even though the Copper Age is mostly absent from China, the Bronze Kings did not find 'virgin' territory: Earlyer cultures of very fine stone and jade workings like the [[Longshan]] were incorporated nearly seamlessly into the 'first dynasty'. From the time of the first copper in the Danube in 5500BC to the first true proto-historic dynasty in China about 2000BC (3000 years later), many pioneers might have reached eastern Asia with limited impact.  
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Chinese_dagger-axe_and_related_polearms.svg/1280px-Chinese_dagger-axe_and_related_polearms.svg.png) 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Chinese_dagger-axe_and_related_polearms.svg/1280px-Chinese_dagger-axe_and_related_polearms.svg.png)  
 
-The archaeological Erlitou finds of central importance are nowadays more or less confidently connected to the (proto)historic [Xia](https://en.wikipedia.org/wiki/Xia_dynasty) and/or [Shang](https://en.wikipedia.org/wiki/Shang_dynasty) dynasties.
+The archaeological Erlitou finds of central importance are nowadays more or less confidently connected to the (proto)historic [Xia](https://en.wikipedia.org/wiki/Xia_dynasty) and/or [Shang](https://en.wikipedia.org/wiki/Shang_dynasty) dynasties.  
 
-The Asian corridor, now called "Proto-Silk-Road" carried other inventions in the opposite direction(east to west):  [Millet](https://www.researchgate.net/publication/314237964_Tianshanbeilu_and_the_Isotopic_Millet_Road_Reviewing_the_late_NeolithicBronze_Age_radiation_of_human_millet_consumption_from_north_China_to_Europe) about 2000BC and much earlier **pottery** : from Korea 20000BC to the Levante ~6500BC. However *civilization* with metallurgy, typical [cities](kur), elite burials, cattle, the wheel and many other inventions only started to take off with the arrival of 'Aryan' or 'Uralian' charioteers.
+The Asian corridor, now called "Proto-Silk-Road" carried other inventions in the opposite direction(east to west):  [Millet](https://www.researchgate.net/publication/314237964_Tianshanbeilu_and_the_Isotopic_Millet_Road_Reviewing_the_late_NeolithicBronze_Age_radiation_of_human_millet_consumption_from_north_China_to_Europe) about 2000BC and much earlier **pottery** : from Korea 20000BC to the Levante ⋍6500BC. However *civilization* with metallurgy, typical [cities](kur), elite burials, cattle, the wheel and many other inventions only started to take off with the arrival of 'Aryan' or 'Uralian' charioteers.  
 
-Corridor of the Bronze Elite reaching China 2500BC-1800BC:
+Corridor of the Bronze Elite reaching China 2500BC-1800BC:  
 
-![](https://www.researchgate.net/profile/Tingting_Wang40/publication/314237964/figure/fig7/AS:667921453961227@1536256292711/a-and-b-Maps-showing-the-location-of-the-Tianshanbeilu-cemetery-site-in-the.png)
+![](https://www.researchgate.net/profile/Tingting_Wang40/publication/314237964/figure/fig7/AS:667921453961227@1536256292711/a-and-b-Maps-showing-the-location-of-the-Tianshanbeilu-cemetery-site-in-the.png)  
 
-In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [[PIE]] Tocharians) conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (~50% coincidence/mnemonics).
+In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [[PIE]] Tocharians) conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (⋍50% coincidence/mnemonics).  
 
 中國 Zhōngguó [[中]]国 > ★Chingua > China  
-Zhōngguós [[Kahn]] > Djingis Khan?
+Zhōngguós [[Kahn]] > Djingis Khan?  

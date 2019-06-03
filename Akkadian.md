@@ -1,6 +1,6 @@
 https://en.wiktionary.org/wiki/Category:Cuneiform_block  
 
-The Akkadian syllabary and the Egyptian proto-[[alphabet]] converged to the first known true alphabet in [[Ugaritic]] about 1400BC.
+The Akkadian syllabary and the Egyptian proto-[[alphabet]] converged to the first known true alphabet in [[Ugaritic]] about 1400BC.  
 
 A layman's alignment of Akkadian and Egyptian signs:  
 
@@ -14,7 +14,7 @@ D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ do|𒀸àš 𓈖ina 𓂋rù/rum
 E|[𓇋](𓇋)|𒂊|say vs 𓆑 |𒂍Heim/hall (p)hort𓉐 ⇨ 𓉔 H/Pr  
 F|[𓇋](𓇋)[𓆑](𓆑)|𒉺𒄿| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
-Ĝ|[[𓎡]][[𓍢]]/𓎡𓅱|𒂷|ego icke|me,mine see c~𓍿~𒄑
+Ĝ|[[𓎡]][[𓍢]]/𓎡𓅱|𒂷|ego icke|me,mine see c⋍𓍿⋍𒄑  
 h|[𓉔](𓉔)|𒂍| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
 I|[𓇋](𓇋)  |𒄿| fia5|  
 J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear  
@@ -39,16 +39,16 @@ Z|[𓊃](𓊃)|𒁴|bind|DIM⋍sym  𐎕𒍝𐩸 zone
 SH|[𓈙](𓈙) |𒀊|ab abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)  
 EYGE|𓁹|𒅆|IGI| eye |𒅆 ší=SI=see! +++  
-EAU||𒀀|A⋍eau mwater/aqua 𒀀⋍heir|
+EAU||𒀀|A⋍eau mwater/aqua 𒀀⋍heir|  
 AB|𓃓|𒀖|cow|apis al'pha bull!?  
 Mar/BURU|𓃔|𒀫|calf| Marduk Bal! 𓇋𓃀𓃔iBara++ 𒁇⇔𓃀 𓄑𓊃𓃔  
 AK/AQ|𓀜𓀙|𒀝|act|do  
 GU(D)|𓄱𓃒|𒄞|cow/cattle|𒄞 alpu ⇔ 𒁉  
 BI|𓏊|𒁉|beer|𓎛𓈎𓏏𓏊 heqat 𒄞𓄱! ⇔ 𒉺 + 𒄞 Cow : GU = *Bull  ⋍ BI  𒄞 alpu!!  
 IB…EP|𓉔𐤁ב?|𒅁|oval? corner?|𓉐?  
-IG|𓉻|𒅅| Arc/daltur|door! 𓉿 *acha
+IG|𓉻|𒅅| Arc/daltur|door! 𓉿 *acha  
 U|𒌋|𒅇|Und/Oder|Aber! 𒁳⋍𓂝:grasp  
-BAG…PAK|[[𓅓]]|𒄷|bird|पखेरू pakherū papagei Bog.al>Vogel
+BAG…PAK|[[𓅓]]|𒄷|bird|पखेरू pakherū papagei Bog.al>Vogel  
 HU|[𓅱](𓅱)|𒄷|Huhn  
 mušen|[𓅓](𓅓)|𒄷|[Musen](Musen)  
 IN||𒅔|*nine! 9| bin Poseidon 𓊪𓋴𓆓 9  
@@ -71,7 +71,7 @@ LA|𓂜𓈖|𒆷|¬ LA! 𒉡NU ¬| NULLA 𓂜𓈖| 𒌑𒌌 UL ⋍ UN¬
 LAM|𓍟𓌘?|𒇴|rise| ?? ⇔ 𒈝  
 LUM||𒈝| ELAM full-volume MAR/Male?   ⇔ 𓈗 ⇔ lemon (harbor)  
 limmu2||𒇹|4 𒍝⋍𒐼 SAR GAR QVAR(ter on top) ++ vs arba ?  
-LI|𓏂|𒇷|liquid~bath / leaf~branch?| kar~bark ???  
+LI|𓏂|𒇷|liquid⋍bath / leaf⋍branch?| kar⋍bark ???  
 uPQu|_?|𒆸|BIG/[GUR](gur)!| block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Gebail 𒆸  
 UDU||𒇻| urdu!?|𒈦Mas+𒆸bock=sheep => 𒁳 DAB / Lu!?  
 MA|𓈗𓂣|𒈠|manu/ham⋍hand : and| 𒈦Mas⋍[Mus](Mus)-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma  
@@ -128,7 +128,7 @@ ištēn||𒁹| 1st|ersten ++| 𒀸AŠ 1𓏏
 GIM||𒁶|gim:comme=wie  
 DIŠ||𒁹|dash  
 pu||𒁍| pull|sír zieher| ++ full⇔long?  
-(q)up|[𓏘](𓏘)|𒋡 𒌒 𒆪| qvart corner cover  qpvl 𒆠 [[KUR]] qaqqaru 𒇥 quell/pool <<   
+(q)up|[𓏘](𓏘)|𒋡 𒌒 𒆪| qvart corner cover  qpvl 𒆠 [[KUR]] qaqqaru 𒇥 quell/pool <<  
 DA/ṭa|𓏏𓇿|𒁕|𓇿Tau:line 𓇾tear 𓏛termi𓏥  | e.g. in (v)ad-da = father, dad ++  
 DAM/DOM||𒁮| dame/dom|spouse| 2.mutu  aššatu 𐎎𐎚  
 DARA4||𒁱| dashRed! |red++/wild+/sheep-?|  
@@ -157,7 +157,7 @@ aḫu||𒋀|Achim |**[Arn](Arn)** kin brother
 qarnu|[𓄌](𓄌)|𒋛|qHorn |⇔]]corner]] | ܩܪܢܐ‎ (qarnā), Ugaritic 𐎖𐎗𐎐 (qrn), Arabic قرن‎ (qarn) ker.as  
 qarnu|[𓄏](𓄏)𓂷|𒋛| finGern𓂭𓏤||𓂷𓈒𓏥 grains ⇔ carne 𓂓𓄿𓏲𓏳𓏥 eat/food  
 SI|𓄋|𒋛|σiΓ 𒈣=ship⇔𒈠| [𓏶](𓏶)[𓇬](𓇬)[𓏏](𓏏)[𓀁](𓀁) Essen| Sieden sé=ZI⇔ziegen? 𓄋ψ⇔speer?  
-būdu|𓊅|𒋞|abode Baut|brick build... 
+būdu|𓊅|𒋞|abode Baut|brick build...  
 MURGU|[𓏠](𓏠)|𒋞|[𓏠](𓏠)! GeMauern 𓌻  
 SIG4|𓊅|𒋞 |Ziegel|𓊅6? shoulders 2?  
 SÍK|[𓋳](𓋳)|𒋠| Zeugs| ⇔SIG4𒋞𓏠Zug!  

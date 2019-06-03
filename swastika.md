@@ -21,22 +21,22 @@ It is one of most common symbols found on Mesopotamian coins (from 500BC?).
 
 The relationship possible relationship of the swastika with the following symbols needs further investigation:  
 Naga 𒀱 𓃶  
-aNKhar [𓋹](𓋹)𓈖𓐍 𓃶
-naraka=hell! vs [Nature](Nature) 𓇓 𓇑 
+aNKhar [𓋹](𓋹)𓈖𓐍 𓃶  
+naraka=hell! vs [Nature](Nature) 𓇓 𓇑  
 nagara [𓊖](𓊖) **Kur** 𓐍𓂋𓉐  
-necro 𓊻𓂋𓈉 vs life [𓋹]
-[[nature]] [[𓊹]]𓊹𓊹𓊹
+necro 𓊻𓂋𓈉 vs life [𓋹]  
+[[nature]] [[𓊹]]𓊹𓊹𓊹  
 
 **Eastern asia**  
 
-Aryans reached China relatively late:
+Aryans reached China relatively late:  
 
-The spread of the Copper revolution to [[China]] can so far only vaguely be traced from the [[Majiayao]] 3300 – c. 2000 BC to the Banshan to the [[Longshan]] culture 2900-2000 BC down the Yellow River, about 2000 years after copper and copper tools became mainstream in culture(s) adjacent to the [[Danube]].
+The spread of the Copper revolution to [[China]] can so far only vaguely be traced from the [[Majiayao]] 3300 – c. 2000 BC to the Banshan to the [[Longshan]] culture 2900-2000 BC down the Yellow River, about 2000 years after copper and copper tools became mainstream in culture(s) adjacent to the [[Danube]].  
 
 ![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
-Majiayao/半山 Bànshān culture, see Erlitou, [[Xia]] and [[Shang]] dynasties.
+Majiayao/半山 Bànshān culture, see Erlitou, [[Xia]] and [[Shang]] dynasties.  
 
-Name of the swastika in Asia:
+Name of the swastika in Asia:  
 WÀN 卍  
 MAN 卐 Manji  
 
@@ -45,7 +45,7 @@ Possible etymologic connections of 卍:
 𓃟 Schwein ⇔ Glück  
 𓅯[𓅬](𓅬)[Schwan](Genesis)⇔ schwanen ahnen ⇔ sense [𓅬](𓅬) guess  
 s'WÀN 卍 ⇔ 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 盘 pán = all ⇔ [Peter](Peter) 𓊹  
-𓊹𓊹𓊹𓊹 𓈉 Shan Swa 𓆄Shu 𓆅 𓊡 𓍢   
+𓊹𓊹𓊹𓊹 𓈉 Shan Swa 𓆄Shu 𓆅 𓊡 𓍢  
 [𓅬](𓅬) Gunst ⇔ Glück ⇔ [Kalika](https://en.wikipedia.org/wiki/Kali) ⇔ [𓎟](𓎟) @ 𓎡 @ Samarra  qed!?  
 𓋴 𓏠 𓈖 𓅭 gamnsen(goose) ⇔ 𓋴GammaDion ⇔ 𓇳𓊹 ⇔ Summer  
 
@@ -57,6 +57,6 @@ Schwanenflug Augurs => auspicious (g'lucky) !!
 
 WÀN 卍 vạn all meaning "all" or "eternity" (lit. myriad) Kali ⇔ [𓎟](𓎟) vs Nirvana  
 
-𓊡𓊹 4 Fahnen ⇔ narba=4!?   निर्वाण nirvāṇa ⋍ no wind 
+𓊡𓊹 4 Fahnen ⇔ narba=4!?   निर्वाण nirvāṇa ⋍ no wind  
 𓅂 vạn ⇔ Phoenix 𓅂 凤凤 (see Samarra bowl and wiki)  
 Kali 𓎟 vs 𓊹 Poly 𓊹𓊹𓊹𓊹 fylfot viel/vier ok  

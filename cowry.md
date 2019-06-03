@@ -4,7 +4,7 @@ Used to make beads for at least 9,000 years, initially used as ornamentation, ra
 
 Shells were the first (known) money used by the [[PIE]]oneers; they were durable, difficult to forge and had a limited supply.  
 
-Archaeological evidence indicates that people in Neolithic Europe were trading the shells of *Spondylus* gaederopus to make spindles, bangles and other ornaments throughout much of the Neolithic period. The Linear Pottery Culture worked them into bracelets and belt buckles. The main use period appears to have been from around 5350 to **4200 BC**, especially in [[Varna]]. Afterwards the use of Spondylus in grave goods appears to have been limited to women and children: Presumably metal based money took its place, maybe button **seals** and lapis lazuli and glazed faience **beads**<<. The shells were harvested from the Aegean Sea, but were transported far into the center of the continent. Coins where invented late in Lydia about 600BC in the form of electrum (green/white gold) turtle 甲 or [[quadriga]] coins with [[swastika]] hammer pattern. The idea reached India around 500BC.   
+Archaeological evidence indicates that people in Neolithic Europe were trading the shells of *Spondylus* gaederopus to make spindles, bangles and other ornaments throughout much of the Neolithic period. The Linear Pottery Culture worked them into bracelets and belt buckles. The main use period appears to have been from around 5350 to **4200 BC**, especially in [[Varna]]. Afterwards the use of Spondylus in grave goods appears to have been limited to women and children: Presumably metal based money took its place, maybe button **seals** and lapis lazuli and glazed faience **beads**<<. The shells were harvested from the Aegean Sea, but were transported far into the center of the continent. Coins where invented late in Lydia about 600BC in the form of electrum (green/white gold) turtle 甲 or [[quadriga]] coins with [[swastika]] hammer pattern. The idea reached India around 500BC.  
 
 The [Harappa](Mergar) (Indus) Civilization turned the Maledives into a cowry 'mint' which lasted until last century. See Mercury below.  
 
@@ -17,13 +17,13 @@ Ecuadorian peoples traded them with peoples as far north as present-day Mexico a
 
 Spondylus limbatus was commonly ground for mortar in Central America; Some Mediterranean species are edible and, in particular S. gaederopus, is commonly consumed in Sardinia.  
 
-In Papua New Guinea, cowry shells are still legal **currency** as Keena.
+In Papua New Guinea, cowry shells are still legal **currency** as Keena.  
 
-🐚 贝貝 bèi **buy** & **sell** shells 售 mušle [mai](https://en.wiktionary.org/wiki/shell#Translations) 卖 *màishell ნაჭუჭი nač̣uč̣i muzimbu@Kongo    
+🐚 贝貝 bèi **buy** & **sell** shells 售 mušle [mai](https://en.wiktionary.org/wiki/shell#Translations) 卖 *màishell ნაჭუჭი nač̣uč̣i muzimbu@Kongo  
 🐚 coral cochall खोल khol concha **coins** 𓊗💰 ខ្យង kyɑɑŋ  
 🐚 scallop Schale shell ŝelo:seal<sigil  
 🐚 貝殻 かいがら, kaigara kagyló kuori cowry-shell 𓊗🌕💰 munankuori ⇔ **money** **mercure** ☿  
-🐚 čarapáška чарапа́шка κέλυφος kélyfos پوسته‎ puste búzios prize **peso** Pachisi 𓊪𓈎𓏏𓂂 / 𓊪𓅮𓄿𓈎𓏏𓂂
+🐚 čarapáška чарапа́шка κέλυφος kélyfos پوسته‎ puste búzios prize **peso** Pachisi 𓊪𓈎𓏏𓂂 / 𓊪𓅮𓄿𓈎𓏏𓂂  
 🐚 carapace closca 'close'  yoqschar يقشر  
 🐚 кабык kabık 조가비 jogabi  
 🐚 贝壳 bèiké kabuk 껍질 Keopjil 𓆇 Kavidi കവിടി ⇔ kaubuy kaufen  

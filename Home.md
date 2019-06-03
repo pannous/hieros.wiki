@@ -127,7 +127,7 @@ Glyphs|letters|cognate|meaning
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋)|[𓌹](𓌹)+M+R|Amur marry|admire, love …  
 [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨 |b+i/e+𓅱[𓆤](𓆤)|Biene|bee  
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) |b+𓇜+n| bien ⇔ bonbon|sweet/good  
-𓃀 𓇋 𓈖 𓅪|b+ei+n|bane|evil,pain?    
+𓃀 𓇋 𓈖 𓅪|b+ei+n|bane|evil,pain?  
 [𓎛](𓎛)𓆰𓈖𓄏|Ḫ+𓆰+n |horn,κέρας,शृङ्ग (śṛṅga)|horn  
 [[𓎛]][[𓆰]][[𓈖]][[𓏌]][[𓏲]]𓈗 𓈘 𓈇 𓏤|Ḫ+n+𓏲|channel,قناة|canal  
 [𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣|K-p-r-r|Käfer,κάραβ|scarab,beetle  
@@ -139,7 +139,7 @@ Glyphs|letters|cognate|meaning
 𓈖𓄓𓋴𓂋𓀁|‘n+Γ+r|⋍anger|anger  
 [𓃀](𓃀)[𓃀](𓃀)|*BT|ⲃϯ beide podes|both feet  
 [[𓃀]][[𓈞]][[𓄑]] |b+*in+zah|ⲃⲁⲣⲟⲧ|bronze, brass  
-𓃀 𓇋 𓄿 𓅱 [[𓊌]] 𓏥|b+i+air+wn+s|ⲃⲁⲣⲟⲧ,bronze|brass
+𓃀 𓇋 𓄿 𓅱 [[𓊌]] 𓏥|b+i+air+wn+s|ⲃⲁⲣⲟⲧ,bronze|brass  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓|b+i+𓈅+za+s|⋍bronze|bronze  
 [[𓂝]] [[𓈎]] 𓂭 𓂭 𓏜|a+qr+𓂭𓂭𓏜||accurate  
 𓂋 𓋴 𓌘 𓁹|r+s+𓌘𓁹|rise|wake  
@@ -172,7 +172,7 @@ Glyphs|letters|cognate|meaning
 
 Is this all a German hoax from the 19th century? The alphabet and the standard reading of signs were developed by French, English and Semitic scholars, so it all seems genuine.  
 
-Are these just random picks from an otherwise unrelated dictionary corpus? Far from it: Most interesting are the Egyptian [[Grammar]], [[Numbers]] and in fact the whole [Dictionary](https://github.com/pannous/hieros/raw/master/dicts/my_egyptian_dictionary.csv).
+Are these just random picks from an otherwise unrelated dictionary corpus? Far from it: Most interesting are the Egyptian [[Grammar]], [[Numbers]] and in fact the whole [Dictionary](https://github.com/pannous/hieros/raw/master/dicts/my_egyptian_dictionary.csv).  
 
 This Discovery is not entirely new, Dr. Christian De Vartavan, head of the Armenian Egyptology Center released several [papers](https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiA0MjT2dDYAhUEJlAKHa-8C0MQFggzMAA&url=http%3A%2F%2Fwww.academia.edu%2F357726%2FSeveral_Ancient_Egyptian_numerals_are_cognates_of_Indo_European_or_Proto_Indo_European_equivalents&usg=AOvVaw0RUWGKPhtGirffrH_29yU6) on the subject. In fact this observation was more widely spread before the second world war, after which it became taboo. Either because the Nazis abused the Indo-Europaen data for their ideology, or because of the undeniable strong connections between Egyptian and Semitic languages; the later however is not a contradiction:  
 
