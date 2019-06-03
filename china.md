@@ -7,7 +7,7 @@ The spread of the Copper revolution to [[China]] can so far be traced from the [
 ![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
 Majiayao / 半山 Bànshān culture.
 
-The role of the Afanasevo people in Chinese elites is very obscure: They did not leave any known footprint in the Y-chromosome dominated East Asian gene pool. One extreme interpretation is that the founding dynasty did not interbreed, did not last long or was replaced by truly indigenous leaders rather quickly. 
+The role of the Afanasevo people in Chinese elites is very obscure: They did not leave much of a footprint in the Y-chromosome dominated East Asian gene pool. However it's sister clade [Q1a1](https://dispatchesfromturtleisland.blogspot.com/2016/12/the-homelands-of-modern-asian-languages.html) is strongly connected with [[Han]] Chinese. One extreme interpretation is that the founding dynasty did not interbreed, did not last long or was replaced by truly indigenous leaders. 
 
 The ancient paleolithic humans of Tibet were largely replaced around 3000 BC by Neolithic immigrants from northern China. However, there is a "partial genetic continuity between the Paleolithic inhabitants and the contemporary Tibetan populations". Megalithic monuments dot the Tibetan Plateau and may have been used in ancestor worship. 
 
