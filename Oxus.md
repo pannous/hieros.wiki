@@ -1,4 +1,4 @@
-Oxus Civilization ~ Bactria [BMAC](https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex)  
+Oxus Civilization ~ Bactria–Margiana Archaeological Complex [BMAC](https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex)  
   Marguš, the capital of which was Merv Mary/Gonur
 
 ![](http://2.bp.blogspot.com/-LVB--Jp9Gu8/VH26fw4hhOI/AAAAAAAAFwA/2o603f3ylQ4/s1600/Khurasan.png)
