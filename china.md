@@ -46,6 +46,11 @@ The palace plan/style first seen in Erlitou served as a bases for every later co
 
 In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [[PIE]] proto-Tocharians) conquered the Xia dynasty and founded the [Shang dynasty](https://en.wikipedia.org/wiki/Shang_dynasty). 
 
+
+ That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (⋍50% coincidence/mnemonics).  
+
+
+
 The Shu of Sichuan on the Yangtze had a bronze bird tree with [nine](nine bows) flower buds and nine birds on them. Their sculptures are reminiscent of the Olmec.
 
 In a last wave about [[1200BC]] [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) from Gansu/Shaanxi conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). In the last years of the Shang Dynasty the ritual vessels were made of terracotta instead of bronze; The Shang being deprived of the supply monopoly, other cultures took over - an alliance of surrounding vassal: Qin, Jin, Yan, Wei, Wu, Chu, Shu ... and amongst them the Zhou of Xi'an.
@@ -59,8 +64,14 @@ Writing has played a fundamental role in establishing the unity of at least two 
 
 Feudal system. 
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/%E5%87%BA%E5%9C%9F%E5%88%BB%E7%94%BB%E6%96%87%E7%A4%BA%E4%BE%8B.png/600px-%E5%87%BA%E5%9C%9F%E5%88%BB%E7%94%BB%E6%96%87%E7%A4%BA%E4%BE%8B.png)
 
- That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (⋍50% coincidence/mnemonics).  
+https://en.wikipedia.org/wiki/Sawgoek
+
+The glyphs bear some semblance to the glyphs of the Hemudu culture, Wucheng culture, Maqiao ruins (stratum V), Taihu Late Neolithic, and other Old Yue ruins in Guangdong.
+
+The Wucheng culture (吳城文化) was a Bronze Age archaeological culture on the Yangtze in Jiangxi, China. Shards were found with horizontal sequences of 37 graphs, suggesting that they may be a form of writing, but quite different in form from oracle bone characters.
+
 
 CHINA - Indonesia
 
