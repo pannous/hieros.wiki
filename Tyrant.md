@@ -1,6 +1,11 @@
 The famous "Tamer of two beasts"  𓀪 𓀫 𓀬 is a better trace symbol of [pioneers](PIE) than the [[swastika]]  
 
-He is very prominent from Egypt to Iran all the way to the [[Oxus]] and [[Indus]] civilizations.
+'He' started as a she in Anatolia as "The lady with two lions"
+
+30000 years early the [Lion-man](https://en.wikipedia.org/wiki/Lion-man) was an icon in much of Europe.  
+Afterwards the 'Venus' was *the* trans Eurasian Neolithic figurine!
+
+He 𓀪 𓀫 𓀬 is very prominent from Egypt to Iran all the way to the [[Oxus]] and [[Indus]] civilizations and even Europe.
 
 Indus:  
 ![](https://res.cloudinary.com/dk-find-out/image/upload/q_80,w_1440,f_auto/MA_00515492_11_lp8bso.jpg)  
