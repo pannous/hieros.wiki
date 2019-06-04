@@ -24,12 +24,10 @@ There is evidence of sustained contact between the BMAC and the Eurasian steppes
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Compartmented_Seal_with_Bird-Headed_Man_with_Snakes_LACMA_AC1995.5.6.jpg/440px-Compartmented_Seal_with_Bird-Headed_Man_with_Snakes_LACMA_AC1995.5.6.jpg)
 
-Bactria–Margiana material has been found at Susa, Shahdad, and Tepe Yahya in Iran, but Lamberg-Karlovsky does not see this as evidence that the complex originated in southeastern Iran.  BMAC material is subsequently found further to the south in Iran, Afghanistan, Nepal, India and Pakistan, the subsequent movement of Indo-Iranian-speakers after they had adopted the culture of the BMAC.
+Bactria–Margiana material has been found at Susa.  BMAC material is subsequently found further to the south in Iran, Afghanistan, Nepal, India and Pakistan, the subsequent movement of Indo-Iranian-speakers 'after they had adopted the culture of the BMAC'.
 
-According to recent studies[21] BMAC was not a primary contributor to later South-Asian genetics. 
-The male specimens belonged to haplogroup [E1b1a](Han) (1/18), E1b1b (1/18), [G](PIE) (2/18), J* (2/18), J1 (1/18), [J2](PIE) (4/18), L (2/18), R* (1/18), [R1b](PIE) (1/18), R2 (2/18), and [T](PIE) (1/18).
+The male specimens belonged to haplogroup E1b1a (1/18), E1b1b (1/18), [G](PIE) (2/18), J* (2/18), J1 (1/18), [J2](PIE) (4/18), L (2/18), R* (1/18), [R1b](PIE) (1/18), R2 (2/18), and [T](PIE) (1/18).
+
 See Andronovo / Afanasevo
-
-See Helmand river in Iran (same style at times)
 
 See [[Mergar]]/Mehrghar for Harappan civilization, [[Turk]]/Tocharian at Tarim basin and [[China]]
