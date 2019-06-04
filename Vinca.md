@@ -5,3 +5,5 @@ It is quite possible that Vinca proto-writing and all subsequent systems were in
 Japanese Jomon pottery (dated back to 13,000 years ago) and Middle Nile Egyptian vessels (from about 10,000 years ago) used open firing techniques.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Banpo_pottery_symbols.svg/440px-Banpo_pottery_symbols.svg.png)
+
+[Banpo_pottery_symbols](https://en.wikipedia.org/wiki/Neolithic_signs_in_China#Banpo_and_Jiangzhai)
