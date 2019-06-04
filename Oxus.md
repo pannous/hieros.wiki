@@ -22,7 +22,8 @@ About 1800 BC, the walled BMAC centres decreased sharply in size. Each oasis dev
 The relationship between Altyn-Depe and the [[Indus]] Valley seems to have been particularly strong.
 There is evidence of sustained contact between the BMAC and the Eurasian steppes to the north, intensifying c. 2000 BC.
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Compartmented_Seal_with_Bird-Headed_Man_with_Snakes_LACMA_AC1995.5.6.jpg/440px-Compartmented_Seal_with_Bird-Headed_Man_with_Snakes_LACMA_AC1995.5.6.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Compartmented_Seal_with_Bird-Headed_Man_with_Snakes_LACMA_AC1995.5.6.jpg/440px-Compartmented_Seal_with_Bird-Headed_Man_with_Snakes_LACMA_AC1995.5.6.jpg)  
+[[Tyrant]]
 
 Bactria–Margiana material has been found at Susa.  BMAC material is subsequently found further to the south in Iran, Afghanistan, Nepal, India and Pakistan, the subsequent movement of Indo-Iranian-speakers 'after they had adopted the culture of the BMAC'.
 
