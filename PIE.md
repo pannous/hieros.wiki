@@ -73,7 +73,7 @@ MtDNA haplogroups
 * [Haplogroup U2](https://www.eupedia.com/europe/Haplogroup_U2_mtDNA.shtml) Caucasus, Jordan!  U5 Sami U6 Marocco  
 * [Haplogroup W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Finland + West Slaws + Coastal Cities!  
 * [Haplogroup X](https://www.eupedia.com/europe/Haplogroup_X_mtDNA.shtml) North Italy, Damaskus!, Maykop, Anatolia, Spain, Scotland!  
-* [Haplogroup G](https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) "Luwian" Mediterranean: absent  
+* [Haplogroup G](https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgian, Luwian    
 * [Haplogroup V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) Sami! HV0 Europe Berber Israel: absent/HV  
 * Non-European haplogroups ⋍30% :  
 * R0 Arab! see HV ≠ R1  
