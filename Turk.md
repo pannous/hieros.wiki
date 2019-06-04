@@ -34,3 +34,5 @@ Interrogative particle mi is linked to Negative. German: ne? asiatic ma? 马mǎ?
 This is not meant to be evidence of a Nostratic ancestral language, just for linguistic interbreeding between the [Getae](Getae) (Goth) [Saxa](Saxa) and Turks, who indisputably lived on the same territories for millennia.  
 
 However the [Eurasian](Eurasian) pool of common syllables and patterns is astonishingly coherent.  
+
+drag, trag, track, דרך <> Turk? Taurus=Mountain
