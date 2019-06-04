@@ -5,6 +5,7 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * metallurgy
 * kingship
 * [cities](kur) 
+* state monopolies  
 * organized trade(?)
 * wine and beer brewing  
 * proto-writing & accounting
