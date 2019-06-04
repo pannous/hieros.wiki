@@ -46,7 +46,21 @@ The palace plan/style first seen in Erlitou served as a bases for every later co
 
 In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [[PIE]] proto-Tocharians) conquered the Xia dynasty and founded the [Shang dynasty](https://en.wikipedia.org/wiki/Shang_dynasty). 
 
-In a last wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (from Gansu or local?) conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (⋍50% coincidence/mnemonics).  
+The Shu of Sichuan on the Yangtze had a bronze bird tree with [nine](nine bows) flower buds and nine birds on them. Their sculptures are reminiscent of the Olmec.
+
+In a last wave about [[1200BC]] [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) from Gansu/Shaanxi conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). In the last years of the Shang Dynasty the ritual vessels were made of terracotta instead of bronze; The Shang being deprived of the supply monopoly, other cultures took over - an alliance of surrounding vassal: Qin, Jin, Yan, Wei, Wu, Chu, Shu ... and amongst them the Zhou of Xi'an.
+
+The Zhou were (not only) farmers against the Shang tyrants and established a moral in which the King has very specific duties towards his people "Heavenly mandate". Writing was instrumental in their later domination of much of the North and East. The **ideograms**/**logograms** constituted common ground for people with different languages!
+
+In the 7th century Manchu tried to replace Chinese with an alphabetic system! It was consciously abandoned: "Mongolia and European countries rule with a phonetic alphabet. This is impossible in China because of the many languages" 
+
+Writing has played a fundamental role in establishing the unity of at least two diverse empires: Egypt and China.
+
+
+Feudal system. 
+
+
+ That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (⋍50% coincidence/mnemonics).  
 
 中國 Zhōngguó [[中]]国 > ★Chingua > China  
 Zhōngguós [[Kahn]] > Djingis Khan?  
