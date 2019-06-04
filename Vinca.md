@@ -4,6 +4,12 @@ It is quite possible that Vinca proto-writing and all subsequent systems were in
 
 Japanese Jomon pottery (dated back to 13,000 years ago) and Middle Nile Egyptian vessels (from about 10,000 years ago) used open firing techniques.
 
+
+First proto-writing in western Eurasia:
+![](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)
+
+The only Eurasian proto-writing symbols that are older than the Vinca symbols are 
+[Banpo_pottery_symbols](https://en.wikipedia.org/wiki/Neolithic_signs_in_China#Banpo_and_Jiangzhai) :  
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Banpo_pottery_symbols.svg/440px-Banpo_pottery_symbols.svg.png)
 
-[Banpo_pottery_symbols](https://en.wikipedia.org/wiki/Neolithic_signs_in_China#Banpo_and_Jiangzhai)
