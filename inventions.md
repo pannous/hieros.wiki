@@ -17,6 +17,8 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * Bee[[𓆤]], horse, camel, red-worms?, silk-moth  
 * Multicrop system with wheat?
 * carts pulled by bulls, donkeys or horses !
+* highly codified art
+* advanced burial rites
 * wheeled pottery
 
 Egyptians went wild with domestication and tried to domesticate hippos, elephants and crocodiles!
