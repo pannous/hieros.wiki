@@ -1,3 +1,6 @@
-https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex
+Oxus Civilization ~ [BMAC](https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex)  
 
-See [[Mergar]]/Mehrghar for Harappan civilization, Tocharian at Tarim basin and [[China]]
+Upper Amu Darya (Oxus River):
+ Afghanistan, eastern [[Turk]]menistan, southern Uzbekistan and western [Taji](Tocharian)kistan
+
+See [[Mergar]]/Mehrghar for Harappan civilization, [[Turk]]/Tocharian at Tarim basin and [[China]]
