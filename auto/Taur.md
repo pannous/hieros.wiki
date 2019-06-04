@@ -1,1 +1,2 @@
-[𓌻](𓌻)  
+Pan-Eurasian wanderword and mega root (Stier Torrero Minotaur, ...)
+[[𓄀]] [[𓃽]] [[𓃾]] ... [𓌻](𓌻)  [[Turk]] [[Oxus]] [[8]]
