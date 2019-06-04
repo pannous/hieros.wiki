@@ -2,10 +2,10 @@ The famous "Tamer of two beasts"  𓀪 𓀫 𓀬 is a better trace symbol of [pi
 
 He is very prominent from Egypt to Iran all the way to the [[Oxus]] and [[Indus]] civilizations.
 
-Jirof & Indus:  
+Indus:  
 ![](https://res.cloudinary.com/dk-find-out/image/upload/q_80,w_1440,f_auto/MA_00515492_11_lp8bso.jpg)  
 
-Indus:
+Jirof & Indus:
 ![](https://i.ytimg.com/vi/ugvxB86biCU/maxresdefault.jpg)  
 
 Oxus:
