@@ -26,7 +26,9 @@ Being a very 'philosophic' people and in possession of chariots, we can infer th
 To the English 'barbarian' depiction:  
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Trak_peltasta.jpg)  
 
-Obviously the borders of this people are depicted much too small, given that they were almost as populous as the Hindi and the density of their cities can't have been much higher than say the Persians'.  
+The above image reveals one important ethnic marker: The smurf-hat which can be traced via the [[Oxus]] to the [[Xia]] dynasty, similar in shape to the white crown 𓋑 
+
+The borders of this people are depicted much too small on wikipedia, given that they were almost as populous as the Hindi and the density of their cities can't have been much higher than say the Persians'.  
 There might be other markers, if we can trust Herodotes and Egyptian depictions of [[race]]s: Tatoos, body height, often red/blond hair, chariots, birds on ships, kurgans, and others.  
 
 Herodotus calls the Geti of Muntenia, Moldavia and the North of Bulgaria as well as the Dacians of the Carpathian Mountains "the bravest and the justest of all the Thracian tribes."  
