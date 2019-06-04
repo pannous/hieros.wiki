@@ -2,6 +2,12 @@ The Copper revolution reached China relatively late:
 
 Numerous scholars have suggested that the [Afanasevo](https://en.wikipedia.org/wiki/Afanasievo_culture) culture was responsible for the introduction of metallurgy to China about 3000BC, more than 2000 years after copper and copper tools became mainstream in cultures adjacent to the [[Danube]].  They were genetically identical to western Yamna people (mostly [R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) genes) and also brought horses, the wheel and Indo-[European](PIE) language with them.  
 
+In a sense, the revolution came **back**, because it is quite possible that [[Vinca]] proto-writing and all subsequent systems were inspired by pottery symbols from China. The invention of pottery in east Asia ~20000 years ago reached the Near East an Europe very late in pre-history: Only about 7500 BC via the Don river!
+
+Japanese Jomon pottery (dated back to 13,000 years ago) and Middle Nile Egyptian vessels (from about 10,000 years ago) used open firing techniques.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Banpo_pottery_symbols.svg/440px-Banpo_pottery_symbols.svg.png)
+
 The spread of the Copper revolution to [[China]] can so far be traced from the [[Majiayao]] 3300 – c. 2000 BC to the Banshan to the [[Longshan]] culture 2900-2000 BC down the Yellow River. This archaeological epoch could be connected with the earliest layer of semi-mystical Chinese History: The [Three Sovereigns and Five Emperors](https://en.wikipedia.org/wiki/Three_Sovereigns_and_Five_Emperors), including the legendary [Yellow Emperor](https://en.wikipedia.org/wiki/Yellow_Emperor)  
 
 The [[Oxus]] civilization 'Anau seal' has five markings which are similar to Chinese "small seal" characters
