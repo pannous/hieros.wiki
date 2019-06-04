@@ -17,7 +17,7 @@ Models of two-wheeled carts from c. 3000 BC found at Altyn-Depe are the earliest
 
 Writing: Anau seal five markings which are similar to Chinese "small seal" characters
 ![image](https://user-images.githubusercontent.com/516118/58876149-c3e43f80-86bc-11e9-979d-9fe852972037.png)
-The only match to the Anau seal is a small jet seal of almost identical shape from Niyä (near modern Minfeng) along the southern Silk Road in Xinjiang, originally thought to be from the Western Han dynasty but now thought to date to 700 BC. 
+The only match to the Anau seal is a small jet seal of almost identical shape from Niyä (near modern Minfeng) along the southern Silk Road in Xinjiang, originally thought to be from the Western Han dynasty but now thought to date to 700 BC. The only other known jet-(pitch coal)-seals come from [[Maykop]]!
 
 About 1800 BC, the walled BMAC centres decreased sharply in size. Each oasis developed its own types of pottery and other objects. (break down of 'state') Tazabagyab remains resemble those of the nomads of the [[Andronovo]] culture. Kurgan cemeteries of the Bishkent type appeared with pottery that mixed elements.
 
