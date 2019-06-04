@@ -15,6 +15,7 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * advanced bindings: 𓌟 𓍼 cords->records & knots    
 * second wave of [domestication](https://en.wikipedia.org/wiki/List_of_domesticated_animals) :
 * Bee[[𓆤]], horse, camel, red-worms?, silk-moth  
+* Multicrop system with wheat?
 * carts pulled by bulls, donkeys or horses !
 * wheeled pottery
 
