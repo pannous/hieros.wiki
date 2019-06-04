@@ -62,11 +62,13 @@ Feudal system.
 
  That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (⋍50% coincidence/mnemonics).  
 
-CHINA - AMERICA
+CHINA - Indonesia
 
 The sea-way at this time was quicker than the river-way:
 
-The Liangzhu culture (/ˈljɑːŋˈdʒuː/; 3400–2250 BC) was the last Neolithic jade culture in the Yangtze River Delta of China. The culture was highly stratified, as jade, silk, ivory and lacquer artifacts were found exclusively in elite burials, while pottery was more commonly found in the burial plots of poorer individuals. This division of class indicates that the Liangzhu period was an early state. A 2007 analysis of the DNA recovered from human remains shows high frequencies of Haplogroup O1 in Liangzhu culture linking this culture to modern Austronesian populations. It is believed that the Liangzhu are ancestral to Austronesian speakers.
+And Urbanization preceded metallurgy (or they did not find much ore on the Yangtze) :
+
+The **Liangzhu** culture (/ˈljɑːŋˈdʒuː/; 3400–2250 BC) was the last Neolithic jade culture in the Yangtze River Delta of China. The culture was highly stratified, as jade, silk, ivory and lacquer artifacts were found exclusively in elite burials, while pottery was more commonly found in the burial plots of poorer individuals. This division of class indicates that the Liangzhu period was an early state. A 2007 analysis of the DNA recovered from human remains shows high frequencies of [Haplogroup O1](https://upload.wikimedia.org/wikipedia/commons/4/46/Geographic_distributions_of_Y_chromosome_haplogroups_O_in_East_Asia.png) in Liangzhu culture linking this culture to modern Austronesian populations. It is believed that the Liangzhu are ancestral to Austronesian speakers.
 
 中國 Zhōngguó [[中]]国 > ★Chingua > China  
 Zhōngguós [[Kahn]] > Djingis Khan?  
