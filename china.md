@@ -44,7 +44,9 @@ Corridor of the Bronze Elite reaching China 2500BC-1800BC:
 The palace plan/style first seen in Erlitou served as a bases for every later construction until the 20th century!
 (colonnades, (3doored?) entrance to the south, rectangular stair/terrace temple in the north, gallery, inner courtyards)
 
-In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [[PIE]] Tocharians) conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (⋍50% coincidence/mnemonics).  
+In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [[PIE]] proto-Tocharians) conquered the Xia dynasty and founded the [Shang dynasty](https://en.wikipedia.org/wiki/Shang_dynasty). 
+
+In a last wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (from Gansu or local?) conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (⋍50% coincidence/mnemonics).  
 
 中國 Zhōngguó [[中]]国 > ★Chingua > China  
 Zhōngguós [[Kahn]] > Djingis Khan?  
