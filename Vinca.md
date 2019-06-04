@@ -9,7 +9,9 @@ First proto-writing in western Eurasia:
 ![](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)
 
 The only Eurasian proto-writing symbols that are older than the Vinca symbols are 
-[Banpo_pottery_symbols](https://en.wikipedia.org/wiki/Neolithic_signs_in_China#Banpo_and_Jiangzhai) :  
+[Neolithic signs in China](https://en.wikipedia.org/wiki/Neolithic_signs_in_China#Banpo_and_Jiangzhai) :  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Banpo_pottery_symbols.svg/440px-Banpo_pottery_symbols.svg.png)
 
+However these symbols, which may go back to pan-Russian shamanism, are less sophisticated then the Vinca symbols.
+True writing in [[China]] appears much later, about 1200BC, in a very advanced form, most likely via the [[Andronovo]] or [[Oxus]]/BMAC cultures.
