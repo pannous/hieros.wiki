@@ -1,0 +1,1 @@
+shards were found with horizontal sequences of 12, 7, 5 and 4 graphs, suggesting that they may be a form of writing, but quite different in form from oracle bone characters. 
