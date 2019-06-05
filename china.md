@@ -62,11 +62,12 @@ In the 7th century Manchu tried to replace Chinese with an alphabetic system! It
 Writing has played a fundamental role in establishing the unity of at least two diverse empires: Egypt and China.
 
 
-Feudal system. 
+Warring states Zhou: Feudal system. 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/%E5%87%BA%E5%9C%9F%E5%88%BB%E7%94%BB%E6%96%87%E7%A4%BA%E4%BE%8B.png/600px-%E5%87%BA%E5%9C%9F%E5%88%BB%E7%94%BB%E6%96%87%E7%A4%BA%E4%BE%8B.png)
 
-https://en.wikipedia.org/wiki/Sawgoek
+https://en.wikipedia.org/wiki/Sawgoek of Cuengh people (獞 'wild dog' / 僮 Zhuàng 壮 strong)
+Their population, estimated at 18 million people, makes them the largest minority in China. The Zhuang languages are a group of mutually *un*intelligible languages of the Tai family, heavily influenced by nearby varieties of Chinese. Therefore, Zhuang people from different dialect areas use Chinese to communicate, 55% were bilingual.
 
 The glyphs bear some semblance to the glyphs of the Hemudu culture, Wucheng culture, Maqiao ruins (stratum V), Taihu Late Neolithic, and other Old Yue ruins in Guangdong.
 
