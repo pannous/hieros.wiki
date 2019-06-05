@@ -2,7 +2,9 @@ The Copper revolution reached China relatively late:
 
 Numerous scholars have suggested that the [Afanasevo](https://en.wikipedia.org/wiki/Afanasievo_culture) culture was responsible for the introduction of metallurgy to China about 3000BC, more than 2000 years after copper and copper tools became mainstream in cultures adjacent to the [[Danube]].  They were genetically identical to western Yamna people (mostly [R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) genes) and also brought horses, the wheel and Indo-[European](PIE) language with them.  
 
-In a sense, the revolution came **back**, because it is quite possible that [[Vinca]] proto-writing and all subsequent systems were inspired by pottery symbols from China. The invention of pottery in east Asia ~20000 years ago reached the Near East an Europe very late in pre-history: Only about 7500 BC via the Don river!
+In a sense, the revolution came **back**, because it is quite possible that [[Vinca]] proto-writing and all subsequent systems were inspired by pottery symbols from China. The invention of pottery in east Asia ~20000 years ago reached the Near East and Europe very late in pre-history: 
+
+Pottery reached Persia no later than 8,000 BCE, many centuries before it appeared in the Middle East. Ancient pottery has been found, for instance, at numerous sites in western Persia, including Ganj Dareh (Valley of Treasure) and Teppe Sarab in Kermanshah Province, as well as sites in and around the Zagros Mountains. Human and animal terracotta figurines were a particular specialty of Ganj Dareh. Pottery centres were also found at Susa and Chogha Mish, in south west Iran. It even reached the [step cultures](https://en.wikipedia.org/wiki/Bug%E2%80%93Dniester_culture) earlier than the Near East.  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Banpo_pottery_symbols.svg/440px-Banpo_pottery_symbols.svg.png)
 
