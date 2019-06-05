@@ -73,6 +73,8 @@ The glyphs bear some semblance to the glyphs of the Hemudu culture, Wucheng cult
 
 The Wucheng culture (吳城文化) was a Bronze Age archaeological culture on the Yangtze in Jiangxi, China. Shards were found with horizontal sequences of 37 graphs, suggesting that they may be a form of writing, but quite different in form from oracle bone characters.
 
+About 3500 'they' also replaced the Paleolithic Taiwan population.
+
 
 CHINA - Indonesia
 
