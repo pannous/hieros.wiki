@@ -12,6 +12,8 @@ Pottery reached Persia no later than 8,000 BCE, many centuries before it appeare
 
 The spread of the Copper revolution to [[China]] can so far be traced from the [[Majiayao]] 3300 – c. 2000 BC to the Banshan to the [[Longshan]] culture 2900-2000 BC down the Yellow River. This archaeological epoch could be connected with the earliest layer of semi-mystical Chinese History: The [Three Sovereigns and Five Emperors](https://en.wikipedia.org/wiki/Three_Sovereigns_and_Five_Emperors), including the legendary [Yellow Emperor](https://en.wikipedia.org/wiki/Yellow_Emperor)  
 
+Interestingly the Yangtze was civilized just as early if not earlier (3400BC), about the same time as Peru! Such anomalies can only be explained by expansions via ocean-faring-boats. The first definitive prove of those comes from the time of Khufu, whose ministers crossed the Red Sea. And possibly from proven trade connections between the [[Indus]] valley and [[Susa]]. It's plausible to assume that this invention goes back to the time of the Ubaid. However long distant open water boat voyages must have mostly ended as one-way tickets.   
+
 The [[Oxus]] civilization 'Anau seal' has five markings which are similar to Chinese "small seal" characters
 ![image](https://user-images.githubusercontent.com/516118/58876149-c3e43f80-86bc-11e9-979d-9fe852972037.png)
 
