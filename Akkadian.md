@@ -73,8 +73,13 @@ LAM|𓍟𓌘?|𒇴|rise| ?? ⇔ 𒈝
 LUM||𒈝| ELAM full-volume MAR/Male?   ⇔ 𓈗 ⇔ lemon (harbor)  
 limmu2||𒇹|4 𒍝⋍𒐼 SAR GAR QVAR(ter on top) ++ vs arba ?  
 LI|𓏂|𒇷|liquid⋍bath / leaf⋍branch?| kar⋍bark ???  
-uPQu|_?|𒆸|BIG/[GUR](gur)!| block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Gebail 𒆸  
-UDU||𒇻| urdu!?|𒈦Mas+𒆸bock=sheep => 𒁳 DAB / Lu!?  
+uPQu|𓊪𒇥?|𒆸|BIG/[GUR](gur)!| block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Gebail 𒆸  
+MAS|𓃶𓍝|𒈦𒇻|☿ > ♂ | Maath Mars MerKur
+(Bw)UDU|𓃶|𒇻|☿ = Буд < Bhudda | UDU Water 水星
+(G)UDU|𓃶|𒇻|☿ Goat God бог Biga | UDU Water 水星
+LU/MAS|𓃙𓃚|𒇻| Lämmers |𒇻~𒈦Mas sheep
+UDU|𓃙𓃚|𒇻| (K)urdu? Goaty?|𒈦Mas+𒆸bock=sheep => 𒁳 DAB double
+LU/UDU*2||𒇻𒇻𒁉|Lullubi|LU<Luwian/Hatti<UDU ?
 MA|𓈗𓂣|𒈠|manu/ham⋍hand : and| 𒈦Mas⋍[Mus](Mus)-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma  
 MAḪ|[[𓌳]][[𓅱]]𓃬|𒈤|𒌨𒈤 Puma  
 lābu|[[𓌳]][[𓅱]]𓃬|𒊊|Löwe,lion|*labiʾ PIRIG⇔ (leo)[parther](parther)  
