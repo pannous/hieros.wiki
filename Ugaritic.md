@@ -13,7 +13,7 @@ D|𐤃|𓏏𓂧|𐎏|DHALta|Δ D|𐎘THA|𐎁 *brD 𐎄*blDT Bdt 𓉔 Beth 𐎊D
 E|𐤄|𐤇 𓇋 |𐎅|HE / HO|E|dHøme|𐎅 3 thrEes sHen?  
 F|𐤅|𓆑𓇋 |𐎛|ƒIr|F|ƒir |𐎛 4 Fieder Vieh fur ʾu 𐎜 𓊪Ur 𓊖𓏌  
 G|𐤂|𓎼|𐎙|GHAIN|¬ Γ x c|Kein|𐎙 ¬ 𒉡 Nein ↔ shun 𐎌7 6𐎘  
-H|𐤇|𓉔 𐤇|𐎅|HE|H E|dHøme|𐎈krHOTA 🕂  𐎃 KHAar  
+H|𐤇|𓉔𓉗|𐎅|HEt|H E|dHøme|𐎈krHOTA 🕂  𐎃 KHAar  
 I|𐤉|𓇋|𐎛|ƒIr|FEI|ƒir |𐎛 4 Fieder Vieh fur  
 J|𐤉|𓇌 𓆳𓆳|𐎊|YOD|JIY|*dVyie|𐎃 KHAir  
 K|𐤊|𓐍𓎡𓍿|𐎋|KAF|C q|𐎑|𒆳 KUR 𐎃 KHAir 𐎒 SAMKA 𐎋  
