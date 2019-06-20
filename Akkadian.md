@@ -14,7 +14,7 @@ D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ do|𒀸àš 𓈖ina 𓂋rù/rum
 E|[𓇋](𓇋)|𒂊|say vs 𓆑 |𒂍Heim/hall (p)hort𓉐 ⇨ 𓉔 H/Pr  
 F|[𓇋](𓇋)[𓆑](𓆑)|𒉺𒄿| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
-Ĝ|[[𓎡]][[𓍢]]/𓎡𓅱|𒂷|ego icke|me,mine see c⋍𓍿⋍𒄑  
+Ĝ|[[𓎡]][[𓍢]]|𒂷|ego icke|me,mine see c⋍𓍿⋍𒄑  
 h|[𓉔](𓉔)|𒂍| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
 I|[𓇋](𓇋)  |𒄿| fia5|  
 J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear  
@@ -203,7 +203,7 @@ ZI|𓃶𓋹|𒍣|𐎕𒊺⋍Ziege?  𓋹 szankti 𒋾 TI 𒁲 LIFE|𒍣healthy h
 enzu|[𓃶](𓃶)|𒍚|αἶγες 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز‎ ʿnz|ancient 𒌌 aged goats  (U+GUD)  
 ZA||𒍝|4 Zahn| 𒇹⋍𒐼 SAR GAR QVAR(ter) 𒇹limmu2  
 ZÍZ||𒍩|emmer/wheat?|6?| work team?  
-ĝa|𓎡𓍢/𓎡𓅱|𒂷|ego icke|me,mine|man,men[𒂷](𒂷)!  
+ĝa|𓎡𓅱|𒂷|ego icke|me,mine|man,men[𒂷](𒂷)!  
 ZA|𓏏𓎡𓍿|𒍝|thy zain|your  
 RAŠ|[[𓈐]]|𒆜|road [[𓍯]][[𓏏]][[𓈐]][[𓈘]]|path 𒉽𒉽*pati  
 Bad|𓏱|𒁁|go bad / up / muert |complete,old,end ?  
