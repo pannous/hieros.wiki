@@ -41,9 +41,10 @@ AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [�
 EYGE|𓁹|𒅆|IGI| eye |𒅆 ší=SI=see! +++  
 EAU||𒀀|A⋍eau mwater/aqua 𒀀⋍heir|  
 AB|𓃓|𒀖|cow|apis al'pha bull!?  
+GU(D)|𓄱𓃒|𒄞|cow/cattle|𒄞 alpu ⇔ 𒁉  
 Mar/BURU|𓃔|𒀫|calf| Marduk Bal! 𓇋𓃀𓃔iBara++ 𒁇⇔𓃀 𓄑𓊃𓃔  
 AK/AQ|𓀜𓀙|𒀝|act|do  
-GU(D)|𓄱𓃒|𒄞|cow/cattle|𒄞 alpu ⇔ 𒁉  
+KI(r)|𓎡?|𒌆|Letter K/Tug|
 BI|𓏊|𒁉|beer|𓎛𓈎𓏏𓏊 heqat 𒄞𓄱! ⇔ 𒉺 + 𒄞 Cow : GU = *Bull  ⋍ BI  𒄞 alpu!!  
 IB…EP|𓉔𐤁ב?|𒅁|oval? corner?|𓉐?  
 IG|𓉻|𒅅| Arc/daltur|door! 𓉿 *acha  
@@ -109,7 +110,7 @@ DI/ṭi|𓊵|𒁲| 𓋹𓋹 |体health/trial|𓊵salam 𒃻𒆷𒈬 ša2-la-mu <
 TI||𒋾| 𓄜𓉻𓌇𓌕 |tier/tür/tyr/tuer?  𒄑𒉼qaštu𓄝  <<  
 balāṭu||𒋾 | [𓋹](𓋹) 𒈧 𓏶 𒈦 体 <<  
 PAP||𒉽|father++ first |_brother! male⇨𒋰 𒀊abu=vater  
-b|𓃀||𒁇|𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał  
+b|𓃀||𒁇|𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał  
 DÙ/ANŠE||𒀲| donkey|ḥimār马 𐎈𐎎𐎗 (ḥmr) Kramer!  a⋍sian  
 (w)ardu||𒀴| ARAD|𒀵kardan slave qed  
 AN||𒀭|Ahn| anter𓊹 ankh𓋹 anstar DINGIR Dinger  
@@ -183,7 +184,7 @@ warḫu|𓆵𓆶𓆴|𒌗| a) month(SEM) b) warum?
 šeššig|[☾☾☾](☾☾☾)|𒌍|30 thirthyg dreißig|3☾ drei-sickle SIN = moon  
 mad|𓇹𓇼𓂧𓇳𓏤|𒆳|mad⋍month ☾^^^|𓏠𓈖𓐍𓏏 third month  
 UR||𒌨|Phur⇨𒌨𒈤 Puma(𒈤=MAḪ) Bear purr?  
-ḪUL||𒌨|𒌨𒌆 ḪUTÚG Hund(dog) ⇔ howl!++  
+ḪUL||𒌨|𒌨𒌆 ḪUTÚG Hund(dog) ⇔ howl!++  
 úḥ||𒌔|owl??  
 UM|𓇅?|𒌝|stem of reed|⇔urud𒍏 𒈩 gil.ga.mes  
 urud|𓇅|𒍏| root,reed,tree 𓏏𓂋𓇋𓆴𓆰  
