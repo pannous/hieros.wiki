@@ -1,6 +1,7 @@
-Many words are cognate if they are read right to left
-𓊪 𓂧 𓋴 𓂾  podes𓃀stamp
-𓇋 𓏏 𓆑 (f)atav | father
+Many words are cognate if they are read right to left  
+𓊪 𓂧 𓋴 𓂾  podes𓃀stamp  
+𓇋 𓏏 𓆑 (f)atav | father  
+𓈙 𓏏 𓍃 𓅓 𓅯 𓀁||hostility|  ال𓅯  عداوة  
 ...
 𓊿 Amun Narmer?
 𓅞 Toth teacher immutable
