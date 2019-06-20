@@ -25,7 +25,7 @@ M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather
 N|[𓈖](𓈖)|𒈾|nun/naur|navi/fish| 𒀸ina/as/del/rum  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒|raus  
 P|[𓊪](𓊪) |𒇥| PÚ bù PÙ 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph  
-Q|[𓏘](𓏘)|𒋡 𒌒 𒆪| (q)up| qvart 𒆠 [[KUR]] qaqqaru 𒇥 quell/pool  
+Q|[𓏘](𓏘)|𒋡 𒌒 𒆪 𒌆| (q)up| qvart 𒆠 [[KUR]] qaqqaru 𒇥 quell/pool  
 R|[𓂋](𓂋)|𒊑|à:Ort rad𒋥𓊖 |reich:give 𓂋⋍𒊑 rib!  
 S|[𓋴](𓋴)|𒋙 𒋗| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
 T|[𓏏](𓏏) |𒁹| tish/dash|𐎚 𒋙 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as  
@@ -44,7 +44,7 @@ AB|𓃓|𒀖|cow|apis al'pha bull!?
 GU(D)|𓄱𓃒|𒄞|cow/cattle|𒄞 alpu ⇔ 𒁉  
 Mar/BURU|𓃔|𒀫|calf| Marduk Bal! 𓇋𓃀𓃔iBara++ 𒁇⇔𓃀 𓄑𓊃𓃔  
 AK/AQ|𓀜𓀙|𒀝|act|do  
-KI(r)|𓎡?|𒌆|Letter K/Tug|
+KU(r)|𓎡?𓏘|𒌆|Letter K/Tug|
 BI|𓏊|𒁉|beer|𓎛𓈎𓏏𓏊 heqat 𒄞𓄱! ⇔ 𒉺 + 𒄞 Cow : GU = *Bull  ⋍ BI  𒄞 alpu!!  
 IB…EP|𓉔𐤁ב?|𒅁|oval? corner?|𓉐?  
 IG|𓉻|𒅅| Arc/daltur|door! 𓉿 *acha  
