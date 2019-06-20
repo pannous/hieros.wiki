@@ -25,7 +25,7 @@ M|[𓅓](𓅓)|𒈹|𒄷 [Musen](Musen)| 𒅎 IM
 M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather|flow/land +-   
 N|[𓈖](𓈖)|𒈾|nun/naur|navi/fish| 𒀸ina/as/del/rum  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒|raus  
-P|[𓊪](𓊪) |𒇥| PÚ bù PÙ 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph  
+P|[𓊪](𓊪) |𒇥𒀊| PÚ bù PÙ AB(u) 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph  
 Q|[𓏘](𓏘)|𒋡 𒌒 𒆪 𒌆| (q)up| qvart 𒆠 [[KUR]] qaqqaru 𒇥 quell/pool  
 R|[𓂋](𓂋)|𒊑|à:Ort rad𒋥𓊖 |reich:give 𓂋⋍𒊑 rib!  
 S|[𓋴](𓋴)|𒋙 𒋗| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
@@ -152,7 +152,9 @@ GA||𒂵|geb/carry|𓌨?
 AMA|𓅑|𒂼|mother ! ummu femme? |⇔ ĝaia 𒂷𒀭𓅐𓌅  
 du8||𒃮|tit (breast) |dad=tit / GABA  
 geštin||𒃾|gersten gestande:|    wine    vine -- 𓏉𓇭||  
-QANÛ|𓄪|𒄀|cane|reed/GI⇨grat 𓄫 #length ++!!!  <<  
+QANÛ|𓇅𓇩𓇪|𒄀|cane ⲩⲓⲛⲉ|reed fascion GI⇨grat 𓊽𓇐𓄪𓄫 #length 
+sceptre|𓋿𓌀𓌁𓌂|𒄑𒉺|c.p(t) 𓋿~𓋴 scepter|𓋿 staff 𓋴
+scepter|𓆄𓅱𓏏𓏮𓋛|𒄑𒉺|c.p(t) cepter|ϭⲣⲏⲡⲓ 𒄑𒉺 ḫaṭṭu 𒉺=pi/bi/ti diadem 𓄤𓄂𓏏𓏤
 GIRI16|𓎁|𒄌 |    foot    path !  
 RA||𒊏|𐎢𐎳𐎼𐎠𐎬𐎢 eU.PH.Ra.A.T.U|𒌑𒅁𒊏𒌅𒅖 eU.ePh.RA.TU Euphrates 𓄲𓂋[𓅨](𓅨)𓈘  ++  
 RU||𒊒|re runter šub|++--  
@@ -207,6 +209,10 @@ ZÍZ||𒍩|emmer/wheat?|6?| work team?
 ĝa|𓎡𓅱|𒂷|ego icke|me,mine|man,men[𒂷](𒂷)!  
 ZA|𓏏𓎡𓍿|𒍝|thy zain|your  
 RAŠ|[[𓈐]]|𒆜|road [[𓍯]][[𓏏]][[𓈐]][[𓈘]]|path 𒉽𒉽*pati  
+PAP|𓇋|𒉽|papa/pater/abba𒀋/𒀊ab'|father𒉽 path𒉽𒉽 pod 𒉽𒄬
+AB'|𓁷|𒀊|Opa/OBer/ObMann/official| Abdul?:  
+AB'|𓍏|𒀊|open(ing):window aptu|2. 𒀊=𒀋 abba : father
+aBU|𓊪|𒀊|who|𒀊𒌍 whose/was 𓊪𓍢 𓄐 
 Bad|𓏱|𒁁|go bad / up / muert |complete,old,end ?  
 Bad|𓏱|𒁁|bad⋍blood  
 TIL|𓏱|𒁁|tuer die ⋍ dam=blood |laDY𓏏  
