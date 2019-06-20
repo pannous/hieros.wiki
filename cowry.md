@@ -19,9 +19,9 @@ Spondylus limbatus was commonly ground for mortar in Central America; Some Medit
 
 In Papua New Guinea, cowry shells are still legal **currency** as Keena.  
 
-[Chinese coinage](https://en.wikipedia.org/wiki/Zhou_dynasty_coinage) during the Spring and Autumn and Warring States periods includes some of the earliest coins produced in the world. However, they were mostly not the typical round shape of modern coins. They included cowrie shells, ant nose money, spade-shaped money and knife-shaped money. 
+[Chinese coinage](https://en.wikipedia.org/wiki/Zhou_dynasty_coinage) during the Spring and Autumn and Warring States periods includes some of the earliest coins produced in the world. However, they were mostly not the typical round shape of modern coins. They included cowrie shells, ant nose money, spade-shaped money and knife-shaped money.  
 
-In the Zhou period, their use became more stylised with replica shells made of porcelain, jade or metal coming into use. Some sources suggest that early round coins were a highly stylised representation of the cowrie shells.
+In the Zhou period, their use became more stylised with replica shells made of porcelain, jade or metal coming into use. Some sources suggest that early round coins were a highly stylised representation of the cowrie shells.  
 
 🐚 贝貝 bèi **buy** & **sell** shells 售 mušle [mai](https://en.wiktionary.org/wiki/shell#Translations) 卖 *màishell ნაჭუჭი nač̣uč̣i muzimbu@Kongo  
 🐚 coral cochall खोल khol concha **coins** 𓊗💰 ខ្យង kyɑɑŋ  

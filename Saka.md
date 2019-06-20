@@ -12,6 +12,6 @@
 शक Śaka [[𓋹]]  
 Σάκαι  
 Sai 塞 Old [Chinese](china): *sˤək  
-Sug 肅 Symbol omnipresent in Soghdian/BMCA/[[oxus]] <> [Gansu](https://en.wikipedia.org/wiki/Gansu) province !!
-Sug 肅 <> Silk road  
+Sug 肅 Symbol omnipresent in Soghdian/BMCA/[[oxus]] ⇔ [Gansu](https://en.wikipedia.org/wiki/Gansu) province !!  
+Sug 肅 ⇔ Silk road  
 Iskuzai, or Askuzai  

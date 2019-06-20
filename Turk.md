@@ -1,7 +1,7 @@
 The Turk language family is an oddity which can still be linked to the superfamily  
 
 "Turk" was often more of a loconym than an etnonym, as was "Tartar".  
-The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Europeans](PIE) like [[Tocharian]]s surely lead to some confusion, but also to genetic, cultural and linguistic interbreeding. See [abc](https://github.com/pannous/hieros/blob/master/abc/turkic.abc) and [[oxus]] 
+The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Europeans](PIE) like [[Tocharian]]s surely lead to some confusion, but also to genetic, cultural and linguistic interbreeding. See [abc](https://github.com/pannous/hieros/blob/master/abc/turkic.abc) and [[oxus]]  
 
 Some scientist even connect the Turk language family to the [root of PIE](https://www.nature.com/news/a-turkish-origin-for-indo-european-languages-1.11270)  
 
@@ -35,4 +35,4 @@ This is not meant to be evidence of a Nostratic ancestral language, just for lin
 
 However the [Eurasian](Eurasian) pool of common syllables and patterns is astonishingly coherent.  
 
-drag, trag, track, דרך <> Turk? Taurus=Mountain
+drag, trag, track, דרך ⇔ Turk? Taurus=Mountain  

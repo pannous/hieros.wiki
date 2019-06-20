@@ -70,6 +70,7 @@ current
 [[𓇥]] Korb / cure / kerker ⇔ carpet?  
 [[𓂙]] crew ⇔ 𓐑 𓏥 oar  
 [[𓂚]] guerre/archer  
+[[𓀗]] 𓎡𓎛[𓎡𓎛](duplication) γέρω gero hiero greis (high age)  
 [[𓄋]] Khorn > Hörner, Höhrner = Ohren  
 [[𓅨]] ḡurāb غُرَاب‎ = Rabe = herb, very great [[𓅨]]𓂋𓏏 √gVrt  
 [[𓁷]] Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf  
@@ -193,6 +194,9 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
 
 𐎣𐎠𐎼 Kurgan ⇨ Kurg Krieg Guerre (k-a-r /kāra/, “army”) Heer Caravan … [ker](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ker-)  κοίρανος 𓐍𓂋𓊤𓇋𓇋𓏏𓀜 (k)war … chariot  
 
+kertte ‘sword’ < IIr., cf. Avesta kərəta ‘dagger’  
+gordebhós ‘ass, onager’ > Skt gardabhá, TB kercapo  
+kira> Quila (Persian: قلعه‎), (Urdu: قلعه‎, Hindi: क़िला) castle kars.tell  
 
 𒁈 *circar? sack seat king << Zar xerxes caesar sessel … ?  
 

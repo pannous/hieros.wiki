@@ -2,20 +2,20 @@ The Copper revolution reached China relatively late:
 
 Numerous scholars have suggested that the [Afanasevo](https://en.wikipedia.org/wiki/Afanasievo_culture) culture was responsible for the introduction of metallurgy to China about 3000BC, more than 2000 years after copper and copper tools became mainstream in cultures adjacent to the [[Danube]].  They were genetically identical to western Yamna people (mostly [R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) genes) and also brought horses, the wheel and Indo-[European](PIE) language with them.  
 
-In a sense, the revolution came **back**, because it is quite possible that [[Vinca]] proto-writing and all subsequent systems were inspired by pottery symbols from China. The invention of pottery in east Asia ~20000 years ago reached the Near East and Europe very late in pre-history: 
+In a sense, the revolution came **back**, because it is quite possible that [[Vinca]] proto-writing and all subsequent systems were inspired by pottery symbols from China. The invention of pottery in east Asia ⋍20000 years ago reached the Near East and Europe very late in pre-history:  
 
 Pottery reached Persia no later than 8,000 BCE, many centuries before it appeared in the Middle East. Ancient pottery has been found, for instance, at numerous sites in western Persia, including Ganj Dareh (Valley of Treasure) and Teppe Sarab in Kermanshah Province, as well as sites in and around the Zagros Mountains. Human and animal terracotta figurines were a particular specialty of Ganj Dareh. Pottery centres were also found at Susa and Chogha Mish, in south west Iran. It even reached the [step cultures](https://en.wikipedia.org/wiki/Bug%E2%80%93Dniester_culture) earlier than the Near East.  
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Banpo_pottery_symbols.svg/440px-Banpo_pottery_symbols.svg.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Banpo_pottery_symbols.svg/440px-Banpo_pottery_symbols.svg.png)  
 
-[Banpo_pottery_symbols](https://en.wikipedia.org/wiki/Neolithic_signs_in_China#Banpo_and_Jiangzhai)
+[Banpo_pottery_symbols](https://en.wikipedia.org/wiki/Neolithic_signs_in_China#Banpo_and_Jiangzhai)  
 
 The spread of the Copper revolution to [[China]] can so far be traced from the [[Majiayao]] 3300 – c. 2000 BC to the Banshan to the [[Longshan]] culture 2900-2000 BC down the Yellow River. This archaeological epoch could be connected with the earliest layer of semi-mystical Chinese History: The [Three Sovereigns and Five Emperors](https://en.wikipedia.org/wiki/Three_Sovereigns_and_Five_Emperors), including the legendary [Yellow Emperor](https://en.wikipedia.org/wiki/Yellow_Emperor)  
 
-Interestingly the Yangtze was civilized just as early if not earlier (3400BC), about the same time as Peru! Such anomalies can only be explained by expansions via ocean-faring-boats. The first definitive prove of those comes from the time of Khufu, whose ministers crossed the Red Sea. And possibly from proven trade connections between the [[Indus]] valley and [[Susa]]. It's plausible to assume that this invention goes back to the time of the Ubaid. However long distant open water boat voyages must have mostly ended as one-way tickets.   
+Interestingly the Yangtze was civilized just as early if not earlier (3400BC), about the same time as Peru! Such anomalies can only be explained by expansions via ocean-faring-boats. The first definitive prove of those comes from the time of Khufu, whose ministers crossed the Red Sea. And possibly from proven trade connections between the [[Indus]] valley and [[Susa]]. It's plausible to assume that this invention goes back to the time of the Ubaid. However long distant open water boat voyages must have mostly ended as one-way tickets.  
 
-The [[Oxus]] civilization 'Anau seal' has five markings which are similar to Chinese "small seal" characters
-![image](https://user-images.githubusercontent.com/516118/58876149-c3e43f80-86bc-11e9-979d-9fe852972037.png)
+The [[Oxus]] civilization 'Anau seal' has five markings which are similar to Chinese "small seal" characters  
+![image](https://user-images.githubusercontent.com/516118/58876149-c3e43f80-86bc-11e9-979d-9fe852972037.png)  
 
 
 ![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
@@ -45,48 +45,48 @@ Corridor of the Bronze Elite reaching China 2500BC-1800BC:
 
 ![](https://www.researchgate.net/profile/Tingting_Wang40/publication/314237964/figure/fig7/AS:667921453961227@1536256292711/a-and-b-Maps-showing-the-location-of-the-Tianshanbeilu-cemetery-site-in-the.png)  
 
-The palace plan/style first seen in Erlitou served as a bases for every later construction until the 20th century!
-(colonnades, (3doored?) entrance to the south, rectangular stair/terrace temple in the north, gallery, inner courtyards)
+The palace plan/style first seen in Erlitou served as a bases for every later construction until the 20th century!  
+(colonnades, (3doored?) entrance to the south, rectangular stair/terrace temple in the north, gallery, inner courtyards)  
 
-In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [[PIE]] proto-Tocharians) conquered the Xia dynasty and founded the [Shang dynasty](https://en.wikipedia.org/wiki/Shang_dynasty). 
+In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [[PIE]] proto-Tocharians) conquered the Xia dynasty and founded the [Shang dynasty](https://en.wikipedia.org/wiki/Shang_dynasty).  
 
 
  That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (⋍50% coincidence/mnemonics).  
 
 
 
-The Shu of Sichuan on the Yangtze had a bronze bird tree with [nine](nine bows) flower buds and nine birds on them. Their sculptures are reminiscent of the Olmec.
+The Shu of Sichuan on the Yangtze had a bronze bird tree with [nine](nine bows) flower buds and nine birds on them. Their sculptures are reminiscent of the Olmec.  
 
-In a last wave about [[1200BC]] [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) from Gansu/Shaanxi conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). In the last years of the Shang Dynasty the ritual vessels were made of terracotta instead of bronze; The Shang being deprived of the supply monopoly, other cultures took over - an alliance of surrounding vassal: Qin, Jin, Yan, Wei, Wu, Chu, Shu ... and amongst them the Zhou of Xi'an.
+In a last wave about [[1200BC]] [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) from Gansu/Shaanxi conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). In the last years of the Shang Dynasty the ritual vessels were made of terracotta instead of bronze; The Shang being deprived of the supply monopoly, other cultures took over - an alliance of surrounding vassal: Qin, Jin, Yan, Wei, Wu, Chu, Shu ... and amongst them the Zhou of Xi'an.  
 
-The Zhou were (not only) farmers against the Shang tyrants and established a moral in which the King has very specific duties towards his people "Heavenly mandate". Writing was instrumental in their later domination of much of the North and East. The **ideograms**/**logograms** constituted common ground for people with different languages!
+The Zhou were (not only) farmers against the Shang tyrants and established a moral in which the King has very specific duties towards his people "Heavenly mandate". Writing was instrumental in their later domination of much of the North and East. The **ideograms**/**logograms** constituted common ground for people with different languages!  
 
-In the 7th century Manchu tried to replace Chinese with an alphabetic system! It was consciously abandoned: "Mongolia and European countries rule with a phonetic alphabet. This is impossible in China because of the many languages" 
+In the 7th century Manchu tried to replace Chinese with an alphabetic system! It was consciously abandoned: "Mongolia and European countries rule with a phonetic alphabet. This is impossible in China because of the many languages"  
 
-Writing has played a fundamental role in establishing the unity of at least two diverse empires: Egypt and China.
-
-
-Warring states Zhou: Feudal system. 
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/%E5%87%BA%E5%9C%9F%E5%88%BB%E7%94%BB%E6%96%87%E7%A4%BA%E4%BE%8B.png/600px-%E5%87%BA%E5%9C%9F%E5%88%BB%E7%94%BB%E6%96%87%E7%A4%BA%E4%BE%8B.png)
-
-https://en.wikipedia.org/wiki/Sawgoek of Cuengh people (獞 'wild dog' / 僮 Zhuàng 壮 strong)
-Their population, estimated at 18 million people, makes them the largest minority in China. The Zhuang languages are a group of mutually *un*intelligible languages of the Tai family, heavily influenced by nearby varieties of Chinese. Therefore, Zhuang people from different dialect areas use Chinese to communicate, 55% were bilingual.
-
-The glyphs bear some semblance to the glyphs of the Hemudu culture, Wucheng culture, Maqiao ruins (stratum V), Taihu Late Neolithic, and other Old Yue ruins in Guangdong.
-
-The Wucheng culture (吳城文化) was a Bronze Age archaeological culture on the Yangtze in Jiangxi, China. Shards were found with horizontal sequences of 37 graphs, suggesting that they may be a form of writing, but quite different in form from oracle bone characters.
-
-About 3500 'they' also replaced the Paleolithic Taiwan population.
+Writing has played a fundamental role in establishing the unity of at least two diverse empires: Egypt and China.  
 
 
-CHINA - Indonesia
+Warring states Zhou: Feudal system.  
 
-The sea-way at this time was quicker than the river-way:
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/%E5%87%BA%E5%9C%9F%E5%88%BB%E7%94%BB%E6%96%87%E7%A4%BA%E4%BE%8B.png/600px-%E5%87%BA%E5%9C%9F%E5%88%BB%E7%94%BB%E6%96%87%E7%A4%BA%E4%BE%8B.png)  
 
-[Money](cowrie) Urbanization preceded metallurgy (or they did not find much ore on the Yangtze) :
+https://en.wikipedia.org/wiki/Sawgoek of Cuengh people (獞 'wild dog' / 僮 Zhuàng 壮 strong)  
+Their population, estimated at 18 million people, makes them the largest minority in China. The Zhuang languages are a group of mutually *un*intelligible languages of the Tai family, heavily influenced by nearby varieties of Chinese. Therefore, Zhuang people from different dialect areas use Chinese to communicate, 55% were bilingual.  
 
-The **Liangzhu** culture (/ˈljɑːŋˈdʒuː/; 3400–2250 BC) was the last Neolithic jade culture in the Yangtze River Delta of China. The culture was highly stratified, as jade, silk, ivory and lacquer artifacts were found exclusively in elite burials, while pottery was more commonly found in the burial plots of poorer individuals. This division of class indicates that the Liangzhu period was an early state. A 2007 analysis of the DNA recovered from human remains shows high frequencies of [Haplogroup O1](https://upload.wikimedia.org/wikipedia/commons/4/46/Geographic_distributions_of_Y_chromosome_haplogroups_O_in_East_Asia.png) in Liangzhu culture linking this culture to modern Austronesian populations. It is believed that the Liangzhu are ancestral to Austronesian speakers.
+The glyphs bear some semblance to the glyphs of the Hemudu culture, Wucheng culture, Maqiao ruins (stratum V), Taihu Late Neolithic, and other Old Yue ruins in Guangdong.  
+
+The Wucheng culture (吳城文化) was a Bronze Age archaeological culture on the Yangtze in Jiangxi, China. Shards were found with horizontal sequences of 37 graphs, suggesting that they may be a form of writing, but quite different in form from oracle bone characters.  
+
+About 3500 'they' also replaced the Paleolithic Taiwan population.  
+
+
+CHINA - Indonesia  
+
+The sea-way at this time was quicker than the river-way:  
+
+[Money](cowrie) Urbanization preceded metallurgy (or they did not find much ore on the Yangtze) :  
+
+The **Liangzhu** culture (/ˈljɑːŋˈdʒuː/; 3400–2250 BC) was the last Neolithic jade culture in the Yangtze River Delta of China. The culture was highly stratified, as jade, silk, ivory and lacquer artifacts were found exclusively in elite burials, while pottery was more commonly found in the burial plots of poorer individuals. This division of class indicates that the Liangzhu period was an early state. A 2007 analysis of the DNA recovered from human remains shows high frequencies of [Haplogroup O1](https://upload.wikimedia.org/wikipedia/commons/4/46/Geographic_distributions_of_Y_chromosome_haplogroups_O_in_East_Asia.png) in Liangzhu culture linking this culture to modern Austronesian populations. It is believed that the Liangzhu are ancestral to Austronesian speakers.  
 
 中國 Zhōngguó [[中]]国 > ★Chingua > China  
 Zhōngguós [[Kahn]] > Djingis Khan?  

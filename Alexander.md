@@ -14,4 +14,4 @@ SunDra [𓇳](𓇳) Su'Ray सूर्य Re 日
 
 𓎛𓎛𓇳 dura ∞ 𓅘𓎛𓇳𓎛 eternal  
 
-ξandr Ξ xan san 三  
+ξandr Ξ xan san 三  Alaksandu, a king of Wilusa mentioned in a Hittite treaty, is quite similar to Homer's Paris, whose birthname was Alexandros.  

@@ -1,4 +1,4 @@
-see [[con]] [[and]] [[add]] creation genesis root and [[PIE]] for gene haplogroups.
+see [[con]] [[and]] [[add]] creation genesis root and [[PIE]] for gene haplogroups.  
 
 51	干	3	gan	gān	guard:shield,dry,ganges(bank),root,stem,main  
 352	根	gen1	GENE!	radical (chem.)/root/basis  
