@@ -70,8 +70,8 @@ KU|𓍿/𓎀|𒆪|ku,qú/tuš|𒄑𓍿 certain / truth/trust
 zēru|[𓂋](𓂋)|𒆰| NUMUN|0 seed [𓍁](𓍁)𓂋 corn|𓉻𓂝𓄿𓂝𓂺 zaäro 0 ⇔ saat 𒆳!? 𒐼  𓏠?  
 LA|𓂜𓈖|𒆷|¬ LA! 𒉡NU ¬| NULLA 𓂜𓈖| 𒌑𒌌 UL ⋍ UN¬  
 LAM|𓍟𓌘?|𒇴|rise| ?? ⇔ 𒈝  
-LUM||𒈝| ELAM full-volume MAR/Male?   ⇔ 𓈗 ⇔ lemon (harbor)  
-limmu2||𒇹|4 𒍝⋍𒐼 SAR GAR QVAR(ter on top) ++ vs arba ?  
+LUM||𒈝| ELAM full-volume| MAR/Male?   ⇔ 𓈗 ⇔ lemon (harbor)  
+limmu2||𒇹|4 𒍝⋍𒐼 SAR GAR |QVAR(ter on top) ++ vs arba ?  
 LI|𓏂|𒇷|liquid⋍bath / leaf⋍branch?| kar⋍bark ???  
 uPQu|𓊪𒇥?|𒆸|BIG/[GUR](gur)!| block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Gebail 𒆸  
 MAS|𓃶𓍝|𒈦𒇻|☿ > ♂ | Maath Mars MerKur
@@ -95,7 +95,7 @@ Naga|𓇠𓇡𓂋|𒉀|Nager|NorGer𓌽
 Naga|𓃶|𒀱|𓃶 𓋹 aNaKa|God 𒀭Goat Sanger𓇡 +++  
 DALḪAMUN!|𓋩|𒀱|𓋹 Talisman Amun 𒀭El Hammon 𓃶 ram?  
 NE|𓅮𓄿?|𒉈|ne,nar,ni: ante:𓈖𓏏 this|vs 𓏏𓈖,𓊪𓈖,𓇑𓇑𓈖,𓈖𓆑  
-NE|𓈖𓍇𓏌𓏲𓐍𓊮|𒉈|ne…? heat vs𓃀'𓐍𓐍𓅱𓊮⇨chem:  
+NE|𓈖𓍇𓏌𓏲𓐍𓊮|𒉈|ne…? heat |vs𓃀'𓐍𓐍𓅱𓊮⇨chem:  
 kúm|𓊪𓋴𓊮|𒉈| (H/M𒄭) cHaM (heat,cook)|𓐍𓏏𓊮⋍𓎛𓏏𓊮heat carry 𒅗 𒆍 see 𒄑  
 ENGAR|𓇭|𒀳|Neger:garden|𓂓𓂋𓇋𓇋𓇭𓀀 APIN 𓃒 ḥaraθ rise care? -? 𓈙𓏤𓈉  
 pil|𓍑𓊮|𒉈|pir:fire! pho?  
@@ -110,12 +110,12 @@ pi/we|𓄔	|𒉿|wear| we=wir|
 uznu|𓄔|𒉿|uðn @sem|𒉿wissen wisdom ⲤⲰⲦⲈⲘ ++  
 pan||𒉼| wan|𒄑𒉼 wood => !  
 !!||𒄑𒉼|weapon|wood+pan  
-!||𒄑𒉼|cow-BOW (𒄑c+𒉼wan/pan) gešpana  +++  
+!||𒄑𒉼|cow-BOW | 𒄑c+𒉼wan/pan gešpana ++  
 DI/ṭi|𓊵|𒁲| 𓋹𓋹 |体health/trial|𓊵salam 𒃻𒆷𒈬 ša2-la-mu <<  
 TI||𒋾| 𓄜𓉻𓌇𓌕 |tier/tür/tyr/tuer?  𒄑𒉼qaštu𓄝  <<  
 balāṭu||𒋾 | [𓋹](𓋹) 𒈧 𓏶 𒈦 体 <<  
 PAP||𒉽|father++ first |_brother! male⇨𒋰 𒀊abu=vater  
-b|𓃀||𒁇|𒈦bat 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata|2𒋰part paþ-half/pâshał  
+b|𓃀||𒁇|𒈦bat 𒉽𒄬PaDemi| 𒉺𒋫 pata 2𒋰part paþ/2
 DÙ/ANŠE||𒀲| donkey|ḥimār马 𐎈𐎎𐎗 (ḥmr) Kramer!  a⋍sian  
 (w)ardu||𒀴| ARAD|𒀵kardan slave qed  
 AN||𒀭|Ahn| anter𓊹 ankh𓋹 anstar DINGIR Dinger  
@@ -134,7 +134,7 @@ ištēn||𒁹| 1st|ersten ++| 𒀸AŠ 1𓏏
 GIM||𒁶|gim:comme=wie  
 DIŠ||𒁹|dash  
 pu||𒁍| pull|sír zieher| ++ full⇔long?  
-(q)up|[𓏘](𓏘)|𒋡 𒌒 𒆪| qvart corner cover  qpvl 𒆠 [[KUR]] qaqqaru 𒇥 quell/pool <<  
+(q)up|[𓏘](𓏘)|𒋡 𒌒 𒆪| qvart corner cover | *qpvl 𒆠 [[KUR]] qaqqaru 𒇥 quell/pool <<
 DA/ṭa|𓏏𓇿|𒁕|𓇿Tau:line 𓇾tear 𓏛termi𓏥  | e.g. in (v)ad-da = father, dad ++  
 DAM/DOM||𒁮| dame/dom|spouse| 2.mutu  aššatu 𐎎𐎚  
 DARA4||𒁱| dashRed! |red++/wild+/sheep-?|  
@@ -149,7 +149,7 @@ ERIM||𒂟|yoke| Riemen++ (strap)
 nūr ZÁLAG||𒂟|light|nūr@sem ?? 1/noir --  ÉRIN⋍rays?  
 GA||𒂵|geb/carry|𓌨?  
 AMA|𓅑|𒂼|mother ! ummu femme? |⇔ ĝaia 𒂷𒀭𓅐𓌅  
-du8||𒃮|breast  ?? du8 dad=tit!? << GABA  
+du8||𒃮|tit (breast) |dad=tit / GABA  
 geštin||𒃾|gersten gestande:|    wine    vine -- 𓏉𓇭||  
 QANÛ|𓄪|𒄀|cane|reed/GI⇨grat 𓄫 #length ++!!!  <<  
 GIRI16|𓎁|𒄌 |    foot    path !  
@@ -170,7 +170,7 @@ SÍK|[𓋳](𓋳)|𒋠| Zeugs| ⇔SIG4𒋞𓏠Zug!
 šārtu|𓎛|𒋠|sHaar hair|Schär-Wolle|⇔𒊹  
 nadānu||𒋧| נָתַן‎ nāṯan| give| donner?  
 ŠÚM||𒋧|⇔∑10*10:[100](100) 𓃡𓍢cent ϢⲎⲦ|onion?  
-TA|𓀾|𒋫|𓏏𓇋𓏏𓂇 Teil?Tom? 𓐝𓏤 𓐪𓂧𓏌𓏛𓏥 form 𓈎𓇋𓀾𓏜? *qaTaur  
+TA|𓀾|𒋫|𓏏𓇋𓏏𓂇 Teil?Tom? |𓐝𓏤 𓐪𓂧𓏌𓏛𓏥 form 𓈎𓇋𓀾𓏜? 
 dáb|𓏮|𒋰|double| 𒈫 ꜩwin DI/ṭi 𒁲  
 TAG|𓏏𓉔𓂾|𒋳|touch,attack  
 parāsu|𓐣|𒋻|part++|⇔ 𒁇 𒈦 𒉽𒄬 𒉺 𓊪𓊃𓈙𓏏𓏮𓏴  
@@ -181,7 +181,7 @@ TÚG|𓎁|𒌆|take|𒌨𒌆dog⋍TÚG hutu⋍Hund +++  𓎁𓏏𓂡 ⇔ tochars
 māru/TUR|𓀔|𒌉|𓎛𓉼𓂝𓅱 [𓉻](𓉻)!! ?DUMU?|small:child,boy  
 U+GUD||𒌌|aged/ancient|αἶγες aiges : "goats"| ⇔ 𒍚uzud / 𒄞cattle  
 UB/up/ár||𒌒|corner, fame?|ƒ?qoop?  
-UD|𓊗|𒌒|🌣 UTUme 𒌓 time⇔ aten 🌣 athanna  
+UD|𓊗|𒌒|🌣 UTUme 𒌓 time⇔ aten |🌣 athanna Sonne
 UD/UT/tam!|𓊗 δN|𒌓|🌣uTuam time|𒌚  ḥiš? par, per?  
 ITU|𓆵𓆶𓆴|𒌚|month|itera𓇋𓆵𓇳⇔watera / mwinter month? (Luwian too!)  
 ITI|𓆵𓆶𓆴|𒌗|month|UD×EŠ| 𒌓UD-𒌍šeššig(30)  itud, itid  
@@ -196,8 +196,8 @@ urud|𓇅|𒍏| root,reed,tree 𓏏𓂋𓇋𓆴𓆰
 urud|𓈔𓏤𓈓𓏸|𒍏| pures Erz++ ♀🜠🜢🜣 ⇔ bara 𖧂POON ♀Ven  
 URI|𓊖| 𒌵𒆠|Urkidu akkadû| Akkadian   (+jar 𓏌urn?) ⇔ *Urdu  
 ĝeš|[𓂸](𓂸)|𒍑|Geschlecht (male)|GÌŠ  NITA…  
-išaru|[𓂺](𓂺)|𒍑| ψišaru/zikaru *ðikar(sem) 𐎏𐎋𐎗 (ḏkr) Decker دكر‎ זָכָר‎  
-ZI|𓂺|𒍣|erection 𓂺 𒉺+𒊺SHE⋍pišar(napištu qed)  
+išaru|[𓂺](𓂺)|𒍑| ψišaru/zikaru *ðikar(sem)| 𐎏𐎋𐎗 (ḏkr) Decker دكر‎ זָכָר‎  
+ZI|𓂺|𒍣|erection 𓂺 | 𒉺+𒊺SHE⋍pišar(napištu qed)  
 ZI|𓂺|𒍣|*Essenz𓂺𓃶𓋹 ʿsanti.al| ⇔ 𓋴𓈖𓃀𓏜  
 ZI|𓃶𓋹|𒍣|𐎕𒊺⋍Ziege?  𓋹 szankti 𒋾 TI 𒁲 LIFE|𒍣healthy hals  
 enzu|[𓃶](𓃶)|𒍚|αἶγες 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز‎ ʿnz|ancient 𒌌 aged goats  (U+GUD)  
@@ -211,7 +211,7 @@ Bad|𓏱|𒁁|bad⋍blood
 TIL|𓏱|𒁁|tuer die ⋍ dam=blood |laDY𓏏  
 bar|𓌢 |𒈦|bar: block/bind|down  
 parat!|𓌢|𒈦|part! devide  
-paratsu|𓌢|𒈦|barata: brother!! 𒈦bar+ta𒈦!  
+paratsu|𓌢|𒈦|barata: brother!!| 𒈦bar+ta𒈦!! ++  
 bar|[𓏶](𓏶)|𒈦|para/past (beyond/future)  
 mas|[𓏶](𓏶)|𒈦|much ! Mazdar ⋍ Adar  
 wr||𒌋|war  
