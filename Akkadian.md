@@ -15,7 +15,7 @@ D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ do|𒀸àš 𓈖ina 𓂋rù/rum
 E|[𓇋](𓇋)|𒂊|hay/say vs 𓆑 |𒂍Heim/hall/hill(levee) (p)hort𓉐 ⇨ 𓉔 H/Pr  
 F|[𓇋](𓇋)[𓆑](𓆑)|𒉺𒄿| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
-Ĝ|[[𓎡]][[𓍢]]|𒂷|ego icke|me,mine see c⋍𓍿⋍𒄑 𒂵 GA
+Ĝ|[[𓎡]][[𓍢]]|𒂷|ego icke|me,mine see c⋍𓍿⋍𒄑 𒂵 GA 𒂆 𒆷 
 h|[𓉔](𓉔)|𒂍| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
 I|[𓇋](𓇋)  |𒄿| fia5|  
 J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear  
@@ -187,16 +187,17 @@ TÚG|𓎁|𒌆|take|𒌨𒌆dog⋍TÚG! hutu⋍Hund +++  𓎁𓏏𓂡 ⇔ tochar
 māru/TUR|𓀔|𒌉|𓎛𓉼𓂝𓅱 [𓉻](𓉻)!! ?DUMU?|small:child,boy  
 U+GUD||𒌌|aged/ancient|αἶγες aiges : "goats"| ⇔ 𒍚uzud / 𒄞cattle  
 UB/up/ár||𒌒|corner, fame?|ƒ?qoop?  
-UD|𓊗|𒌒|🌣 UTUme 𒌓 time⇔ aten |🌣 athanna Sonne
+UD|𓊗|𒌓|🌣 UTUme 𒌓 time⇔ aten |🌣 athanna Sonne
 UD/UT/tam!|𓊗 δN|𒌓|🌣uTuam time|𒌚  ḥiš? par, per?  
-ITU|𓆵𓆶𓆴|𒌚|month|itera𓇋𓆵𓇳⇔watera / mwinter month? (Luwian too!)  
+MES|𓍢𓏥|𒈨𒌍|(much/plural)|
+ITU|𓆵𓆶𓆴|𒌚|month|itera𓇋𓆵𓇳⇔watera/mwinter (Luwian too!)  
 ITI|𓆵𓆶𓆴|𒌗|month|UD×EŠ|warḫu 𒌓UD-𒌍šeššig(30)  itud, itid  
-warḫu|𓆵𓆶𓆴|𒌗| a) month(SEM) b) warum?  
+warḫu|𓆵𓆶𓆴|𒌗| a) month(SEM) b) wahr/warum?  
 šeššig|[☾☾☾](☾☾☾)|𒌍|30 thirthyg dreißig|3☾ drei-sickle SIN = moon  
 mad|𓇹|𒆳|𓇹𓇼𓂧𓇳𓏤 mãd⋍month ☾^^^|𓏠𓈖𓐍𓏏 third month  
 UR||𒌨|Phur⇨𒌨𒈤 Puma(𒈤=MAḪ) Bear purr?  
-ḪUL||𒌨|𒌨𒌆 ḪUTÚG Hund(dog) ⇔ howl!++  
-úḥ||𒌔|owl??  
+ḪUL||𒌨|𒌨𒌆 ḪUTÚG Hund(dog) ⇔ howl 虎hǔ! ++  
+úḥ||𒌔|Uhu/owl?!|UD.KUSH?
 UM|𓇅?|𒌝|stem of reed|⇔urud𒍏 𒈩 gil.ga.mes  
 urud|𓇅|𒍏| root,reed,tree 𓏏𓂋𓇋𓆴𓆰  
 urud|𓈔𓏤𓈓𓏸|𒍏| pures Erz++ ♀🜠🜢🜣 ⇔ bara 𖧂POON ♀Ven  
@@ -226,6 +227,7 @@ parat!|𓌢|𒈦|part! devide
 paratsu|𓌢|𒈦|barata: brother!!| 𒈦bar+ta𒈦!! ++  
 bar|[𓏶](𓏶)|𒈦|para/past (beyond/future)  
 mas|[𓏶](𓏶)|𒈦|much ! Mazdar ⋍ Adar  
+mes|[𓏶](𓏶)|𒈨𒌍|-much mehrzahl -mis -ism  
 wr||𒌋|war  
 ptr||𒌋|petra:stone,batterl,further  
 
