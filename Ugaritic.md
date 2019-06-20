@@ -31,7 +31,7 @@ V|𐤅|𓆑𓅳𓇌 |𐎁𐎊|*VYOD|||𐎁bd/v *DVY 多duō.viel
 W|𐤅|𓊪𓆷?|𐎜 |Wu Pho|ʾuu |𐎆|𐎜 pUr ↔ 𐎁 B 𐎄DELTA  𓅨vr  
 X |𐤎|𓏴|𐎈|xHOTA|ḥ ħ ח|↔|cross-hair 🕂 !  vs 𐎉 TET TODT🕇  
 Y|𐤅|𓏭|𐎊|YOD|𓇋𓇋YJI |*dvY𐎆|zweiy devide Y !  6? ↔ 𐎛 fir  
-Z||𓊃|𐎕|SADE|Zahn|𒍝|𐎇 CETA 𐏂SSA 𒍞 vs Tooth 𒊺 𒐼SAR  
+Z|𐤆|𓊃|𐎕|SADE|Zahn|𒍝|𐎇 CETA 𐏂SSA 𒍞 vs Tooth 𒊺 𒐼SAR  
 ß||𓋴𓊃|𐎇|ZETA|||  
 Dzj||𓆓|𐎑|ZU|||@  
 TZ||𓍿|𐎑|ZU|𐎕Zade|𐎇 ZETA|𐎘 THANNA  
