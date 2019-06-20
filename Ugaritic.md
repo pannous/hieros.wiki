@@ -31,15 +31,15 @@ V|𐤅|𓆑𓅳𓇌 |𐎁𐎊|*VYOD|||𐎁bd/v *DVY 多duō.viel
 W|𐤅|𓊪𓆷?|𐎜 |Wu Pho|ʾuu |𐎆|𐎜 pUr ↔ 𐎁 B 𐎄DELTA  𓅨vr  
 X |𐤎|𓏴|𐎈|xHOTA 🕂|ḥ ħ ח|↔|cross-hair 🕂 !  vs 𐎉 TET TODT🕇  
 Y|𐤅|𓏭|𐎊|YOD|𓇋𓇋YJI |*dvY𐎆|zweiy devide Y !  6? ↔ 𐎛 fir  
-Z|𐤆|𓊃|𐎕|SADE|Zahn|𒍝|𐎇 CETA 𐏂SSA 𒍞 vs Tooth 𒊺 𒐼SAR  
+Z||𓊃|𐎕|SADE|Zahn|𒍝|𐎇 CETA 𐏂SSA 𒍞 vs Tooth 𒊺 𒐼SAR  
+ß||𓋴𓊃|𐎇|ZETA|||  
+Dzj||𓆓|𐎑|ZU|||@  
 TZ||𓍿|𐎑|ZU|𐎕Zade|𐎇 ZETA|𐎘 THANNA  
-ß||𓋴𓆑|𐎌|Śvn |Syn Dyn|𓇼|𐎌𐎁𐎓 sbd꜂n seven 7 ! dwan twm  
+Ś|𐤔|𓈉𓇏?|𐎌|Śvn |Syn Dyn|𓇼|𐎌𐎁𐎓 sbd꜂n seven 7 ! dwan twm  
 SH SC|𐤔|𓇉 𓆼 𓍱 |𐎌𐎒𐎃|SHINe||š ʃ ש !|𓈍  bHorn ↔ 𐎃 tscHaar   𐎈Schoot/krHota  
 TH TZ|𐤈|𓍿𓇴𓇮|𐎘|THANNA|σ þ|✡🌣|Sonne 𐎘two𐎐𐎎 𐎘𐎍𐎘threeth 𐎘𐎘six  
 Ḫ||𓎛|𐎃|KHA|𐎐|CETA𐎇|𐎌𐎒  𐎈 xHOTA 🕂  
-TD DT CT||𓍱|𐎝|SSU|XU||  
-DH  ||𓆑|𐎑|ZU|||@  
-DZ||𓊃|𐎇|ZETA|||  
+TD DT CT||𓍱|𐎝|SSU|XU|𓎝?|  
 D!||𓄓|𐎄|DELTA|(?)||BRD BLD 𐎄 B*DELTA  Dar/Weil  
 ṭ t̴|𐤈||𐎉 |TET ||TOD†|𐎉 TET Todt🕇 𐎈krHOTA 🕂 𐎖 XROPA? 𓈎𓂋𓋴𓊭  
 '|,||𐎟||a,an,…||UGARITIC WORD DIVIDER  
