@@ -34,7 +34,7 @@ V|[𓆑](𓆑) | 𒌋
 W|[𓅳](𓅳) |𒑱 𒉿|a'wear𓄕 𒉼 *VAN |𒉼 PAN  
 X|[𓎛](𓎛) |𐎃𒋧| USHX  | kill  1000? aus-- /die--  
 Y|[𓏭](𓏭)|𒐊| Y  
-Z|𓍿𓊃𓏏𓄑|𒍝|zain:Zahn|thy:dein 𒁹𒁹 𒄑  
+Z|𓊃|𒍝|zain:Zahn 𓄑𓍿𓊃𓏏|thy:dein 𒁹𒁹 𒄑  
 Z|[𓊃](𓊃)|𒁴|bind|DIM⋍sym  𐎕𒍝𐩸 zone  
 SH|[𓈙](𓈙) |𒀊|ab abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)  
