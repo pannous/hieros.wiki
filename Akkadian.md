@@ -48,9 +48,9 @@ MUNU||𒊩|woman name|
 SHAR|𓐍|𒊹|schwarz kara gray color|black a’swat
 SHE||𒊺|Seggen| grain / barley 
 še'um||𒊺|December/Februar 10/2=12th month |Schwämmer
-SUM|𒋧|schwarm 10*10=100 swim|garlic *θūm Don:give
+SUM||𒋧|schwarm 10*10=100 swim|garlic *θūm Don:give
 IMIN|[[𓏠]]|𒅓|Gemenge|семн[[7]][[8]]восемн 𒈫
-GU,GUD|𓄱𓃒|𒄞𒌌|cow/cattle|goat/aged 𒄞 alpu ⇔ 𒁉BIr 
+GU,GUD|𓄱𓃒|𒄞𒌌|cow/cattle/goat/aged|𒄞 alpu ⇔ 𒁉BIr 
 AB|𓃓|𒀖|cow|apis al'pha bull!?  
 iBURU|𓃔|𒀫|calf|  𓇋𓃀𓃔iBara 𐎛𐎁𐎗 Hüpfer ỉbr 𒁇⇔𓃀 𓄑𓊃𓃔  
 BURU|𓃒𓃓|𒀫|Bull |𐎛𐎁𐎗 ỉbr>alpha hyper-bull ++  𐦆 BA bull 𐂍
