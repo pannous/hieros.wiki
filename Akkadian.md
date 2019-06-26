@@ -40,6 +40,7 @@ Z|[𓊃](𓊃)|𒁴|bind|DIM⋍sym  𐎕𒍝𐩸 zone
 SH|[𓈙](𓈙) |𒀊|ab abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)  
 EYGE|𓁹|𒅆|IGI| eye |𒅆 ší=SI=see! +++  
+GUNU||𒅊|green|
 GABA|𓆣|𒃮|Körper corpus|body form shape
 EAU||𒀀|A⋍eau mwater/aqua 𒀀⋍heir|  
 Queen|?|𒂼|GA+AN=gvyn|woman
