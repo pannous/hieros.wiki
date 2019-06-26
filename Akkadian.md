@@ -44,6 +44,7 @@ GUNU||𒅊|green|
 GABA|𓆣|𒃮|Körper corpus|body form shape
 EAU||𒀀|A⋍eau mwater/aqua 𒀀⋍heir|  
 Queen|?|𒂼|GA+AN=gvyn|woman
+IMIN|[[𓏠]]|𒅓|Gemenge|семн[[7]][[8]]восемн
 GU(D)|𓄱𓃒|𒄞|cow/cattle|𒄞 alpu ⇔ 𒁉  
 AB|𓃓|𒀖|cow|apis al'pha bull!?  
 iBURU|𓃔|𒀫|calf|  𓇋𓃀𓃔iBara 𐎛𐎁𐎗 ỉbr 𒁇⇔𓃀 𓄑𓊃𓃔  
