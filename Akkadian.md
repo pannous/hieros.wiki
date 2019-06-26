@@ -41,6 +41,7 @@ SH|[𓈙](𓈙) |𒀊|ab abyssea|[𒌍](☾☾☾)30 𒐁 𒊺
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)  
 EYGE|𓁹|𒅆|IGI| eye |𒅆 ší=SI=see! +++  
 EAU||𒀀|A⋍eau mwater/aqua 𒀀⋍heir|  
+Queen|?|𒂼|GA+AN=gvyn|woman
 GU(D)|𓄱𓃒|𒄞|cow/cattle|𒄞 alpu ⇔ 𒁉  
 AB|𓃓|𒀖|cow|apis al'pha bull!?  
 iBURU|𓃔|𒀫|calf|  𓇋𓃀𓃔iBara 𐎛𐎁𐎗 ỉbr 𒁇⇔𓃀 𓄑𓊃𓃔  
@@ -152,7 +153,7 @@ ERIM||𒂟|yoke| Riemen++ (strap)
 ÉRIN||𒂟|troops| ṣābu  ??  
 nūr ZÁLAG||𒂟|light|nūr@sem ?? 1/noir --  ÉRIN⋍rays?  
 GA||𒂵|geb/carry|𓌨?  
-AMA|𓅑|𒂼|mother ! ummu femme? |⇔ 𒂷𒀭=ĝaia 𒂵𒀭𓅐𓌅  
+AMA|𓅑||mother ! ummu femme? |⇔ 𒂷𒀭=ĝaia 𒂵𒀭𓅐𓌅  
 du8||𒃮|tit (breast) |dad=tit / GABA  
 geštin||𒃾|gersten gestande:|    wine    vine -- 𓏉𓇭||  
 QANÛ|𓇅𓇩𓇪|𒄀|cane ⲩⲓⲛⲉ|reed fascion GI⇨grat 𓊽𓇐𓄪𓄫 #length 
