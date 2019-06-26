@@ -85,6 +85,7 @@ uPQu|𓊪𒇥?|𒆸|BIG/[GUR](gur)!| block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Geba
 MAS|𓃶𓍝|𒈦𒇻|☿ > ♂ | Maath Mars MerKur
 (Bw)UDU|𓃶|𒇻|☿ = Буд < Bhudda | UDU Water 水星
 (G)UDU|𓃶|𒇻|☿ Goat God бог Biga | UDU Water 水星
+GUD|𓃶|𒇇|goat/sheep|even ewe
 LU/MAS|𓃙𓃚|𒇻| Lämmers |𒇻~𒈦Mas sheep
 UDU|𓃙𓃚|𒇻| (K)urdu? Goaty?|𒈦Mas+𒆸bock=sheep => 𒁳 DAB double
 LU/UDU*2||𒇻𒇻𒁉|Lullubi|LU<Luwian/Hatti<UDU ?
