@@ -32,7 +32,7 @@ S|[𓋴](𓋴)|𒋙 𒋗| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --
 T|[𓏏](𓏏) |𒁹| tish/dash|𐎚 𒋙 𒀹 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as  
 U|[𓅱](𓅱)[𓍢](𓍢)|𒌋| und vs 𓂝 𒄷 Huhn  
 V|[𓆑](𓆑) | 𒌋 | 𒎙
-W|[𓅳](𓅳) |𒑱 𒉿|a'wear𓄕 𒉼 *VAN |𒉼 PAN  
+W|[𓅳](𓅳) |𒑱 𒉿|a'wear𓄕vtz wissen  𒉼 *VAN |𒉼 PAN  
 X|[𓎛](𓎛) |𐎃𒋧| USHX  | kill  1000? aus-- /die--  
 Y|[𓏭](𓏭)|𒐊| Y  
 Z|𓊃|𒍝|zain:Zahn 𓄑𓍿𓊃𓏏|thy:dein 𒁹𒁹 𒄑  
@@ -43,14 +43,21 @@ EYGE|𓁹|𒅆|IGI| eye |𒅆 ší=SI=see! +++
 GUNU||𒅊|green|
 GABA|𓆣|𒃮|Körper corpus|body form shape
 EAU||𒀀|A⋍eau mwater/aqua 𒀀⋍heir|  
-Queen|?|𒂼|GA+AN=gvyn|woman
-IMIN|[[𓏠]]|𒅓|Gemenge|семн[[7]][[8]]восемн
-GU(D)|𓄱𓃒|𒄞|cow/cattle|𒄞 alpu ⇔ 𒁉  
+Queen|?|𒂼|GA+AN=gvyn|woman 
+MUNU||𒊩|woman name|
+SHAR|𓐍|𒊹|schwarz kara gray color|black a’swat
+SHE||𒊺|Seggen| grain / barley 
+še'um||𒊺|December/Februar 10/2=12th month |Schwämmer
+SUM|𒋧|schwarm 10*10=100 swim|garlic *θūm Don:give
+IMIN|[[𓏠]]|𒅓|Gemenge|семн[[7]][[8]]восемн 𒈫
+GU,GUD|𓄱𓃒|𒄞𒌌|cow/cattle|goat/aged 𒄞 alpu ⇔ 𒁉BIr 
 AB|𓃓|𒀖|cow|apis al'pha bull!?  
-iBURU|𓃔|𒀫|calf|  𓇋𓃀𓃔iBara 𐎛𐎁𐎗 ỉbr 𒁇⇔𓃀 𓄑𓊃𓃔  
-BURU|𓃒𓃓|Bull  |𐎛𐎁𐎗 ỉbr>alpha hyper-bull ++  𐦆 BA bull 𐂍
+iBURU|𓃔|𒀫|calf|  𓇋𓃀𓃔iBara 𐎛𐎁𐎗 Hüpfer ỉbr 𒁇⇔𓃀 𓄑𓊃𓃔  
+BURU|𓃒𓃓|𒀫|Bull |𐎛𐎁𐎗 ỉbr>alpha hyper-bull ++  𐦆 BA bull 𐂍
 Mar/BURU|𓃒𓃓|𒀭𒀫𒌓Marduk Baal |𐎛𐎁𐎗 ỉbr>alpha hyper-bull ++  𐦆 BA bull 𐂍
-AK/AQ|𓀜𓀙|𒀝|act|do  
+TA|𓃒𓃓|𒋫|Taur|Stier bull
+Ultu||𒋫|Ultima from/since|ištu
+AK/AQ|𓀜𓀙|𒀝|act|do/ak duck? Decim? 10+8+m
 KU(r)|𓎡?𓏘|𒌆|Letter K/Tug|  
 BI|𓏊|𒁉|beer|𓎛𓈎𓏏𓏊 heqat 𒄞𓄱! ⇔ 𒉺 + 𒄞 Cow : GU = *Bull  ⋍ BI  𒄞 alpu!!  
 BI|𓏮|𒁉|beide 𓃀𓃀|[[2]] bi-[[dual]]
@@ -89,6 +96,7 @@ GUD|𓃶|𒇇|goat/sheep|even ewe
 LU/MAS|𓃙𓃚|𒇻| Lämmers |𒇻~𒈦Mas sheep
 UDU|𓃙𓃚|𒇻| (K)urdu? Goaty?|𒈦Mas+𒆸bock=sheep => 𒁳 DAB double
 LU/UDU*2||𒇻𒇻𒁉|Lullubi|LU<Luwian/Hatti<UDU ?
+ZA,sà,ṣa|[[4]]|𒍝𒐼|Zhar char cār (चार) qvart|four (Zahl?) SAR
 MA|𓈗𓂣|𒈠|manu/ham⋍hand : and| 𒈦Mas⋍[Mus](Mus)-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma  
 MAḪ|[[𓌳]][[𓅱]]𓃬|𒈤|𒌨𒈤 Puma  
 lābu|[[𓌳]][[𓅱]]𓃬|𒊊|Löwe,lion|*labiʾ PIRIG⇔ (leo)[parther](parther)  
