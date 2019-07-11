@@ -77,6 +77,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2 tei/tou 𓏮 = 𓏏  
 2 toe  𓃅  (toe=Zeh!)  
 2 toe  𓌟 T19 toe,two,thun  𓌟  
+2 ta 𓌟 = 𓏏𓂝 
 2 𓈙𓈖𓅱𓇋 sνnui ⋍ zwein  ⇔ twin  
 2 𓈙𓈖𓅱𓇋 snuni šina@Akkat  eth'nen@Arab  
 2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT cn snw/ßwn@EGY son Sohn çun@Albany zwon kin(D) չin ɕin च𐋆  
