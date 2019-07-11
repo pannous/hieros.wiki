@@ -1,3 +1,11 @@
+Good Historians:
+
+«The field is becoming much more open to the idea of using terms like "probably, likely, possibly"»
+
+Good Linguists acknowledge, that similar to genetic admixture, creole languages inherit traits from both parent languages. Better Linguists acknowledge, that in fact most languages are should be considered Creole languages forming a Continuum between neighbours.
+
+https://en.wikipedia.org/wiki/Mixed_language
+
 sometimes wiktionary surprises with Good Linguistics vs [Bad Linguistics](Bad Linguistics):  
 [shell](shell) shelter shield https://en.wiktionary.org/wiki/shoulder#English  
 but not shell scallop skull σκληρός "hard" σκελετός σκέλλω (skéllō, “dry“)  
