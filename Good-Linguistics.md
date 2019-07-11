@@ -1,3 +1,6 @@
+sometimes wiktionary surprises with Good Linguistics vs [Bad Linguistics](Bad Linguistics)
+  
+
 Good Historians:
 
 «The field is becoming much more open to the idea of using terms like "probably, likely, possibly"»
@@ -6,7 +9,7 @@ Good Linguists acknowledge, that similar to genetic admixture, creole languages 
 
 https://en.wikipedia.org/wiki/Mixed_language
 
-sometimes wiktionary surprises with Good Linguistics vs [Bad Linguistics](Bad Linguistics):  
+
 [shell](shell) shelter shield https://en.wiktionary.org/wiki/shoulder#English  
 but not shell scallop skull σκληρός "hard" σκελετός σκέλλω (skéllō, “dry“)  
 [causative](causative) of halt ⇨ s'halt : shelter / shield  
