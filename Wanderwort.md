@@ -15,11 +15,11 @@ some prominent examples are:
 𓎼 𓎛 𓋴 𓃲 gazelle <> gracil = غ ز ل‎ ḡ-z-l  
 𓋴 𓂋 𓏮 𓃱 giraffe  
 [[𓃭]] lion Löwen ⲗⲉⲱⲛ лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث‎ layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
-[[𓃭]] арыҫлан arïθlan! > aslan > lion առիւծ aṙiwc ⴰⵢⵔⴰⴷ ayrad אריא‎ aryā aristocrat ~ aryan ~ barath: 
+[[𓃭]] арыҫлан arïθlan! > aslan > lion առիւծ aṙiwc ⴰⵢⵔⴰⴷ ayrad אריא‎ aryā aristocat ~ aryan ~ barath:  
 [[𓃭]] parther ⲃⲉⲗⲑⲱⲛ perser 𒊊 PIRIĜ panter pitôlo (long-tail 𓄢𓄛𓄜) 𓋁𓃀𓏲𓄛𓏪 Levant L'Panther leopard 𓃬 𓃮  
-[[𓃭]] Schirkan™ shirîkhân™+++ sher shachal رش shachats 𓌳𓇋𓎛𓋴𓃬 "şir-kahn" 狮 shī  
+[[𓃭]] Schirkan™ shirîkhân™ sher shachal رش shachats 𓌳𓇋𓎛𓋴𓃬 "şir-kahn" 狮 shī [[cat]]s 
 [[𓃭]] सिंह siṃhá simba सिंघ sĩṅgh ສິງ sing সিংহ xiṅho singa singer?  
-[[𓃭]] amara ⲙⲟⲩⲓ ⲙⲱⲟⲩⲓ ⲙⲟⲩⲉⲓ mauretan mauritier murder (lamda ⲗⲉⲱⲛ-ⲙⲟⲩⲓ ?)  
+[[𓃭]] amara ⲙⲟⲩⲓ ⲙⲱⲟⲩⲓ ⲙⲟⲩⲉⲓ mauretan mauritier murder (lamda ⲗⲉⲱⲛ-ⲙⲟⲩⲓ ?) ⲙⲟⲩⲓ Muschi-Cat   
 [[𓄝]] shoot 𓋴𓏏𓄝 أسَد‎ ʾásad = [[𓃭]]
 
 sugar, ginger,
