@@ -9,10 +9,10 @@ In fact most known ancient Wanderwords have a representative in the Egyptian lan
 
 some prominent examples are:
 
-[[kara]] char-coal-gray/black  
+[[𓐍]]𓐍 [kara](𓐍) char-coal-gray/black  
 [[schwarz]]  𓋴 𓃀 𓂧 𓈒 𓏥 سَوْدَاء‎ sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd 
-[[ivory]]  
-[[der]] Tier/deer/leather  
+[[ivory]] 𓇋𓃀𓎛𓄑𓏤 / 𓍋𓃀𓅱𓌟  𓇋:i 𓃀:bv 𓎛:hair 𓏤:y ibhairy~ivory
+[[𓄛]][[𓄜]] [[der]] θηρίον/Tier/deer/δέρμα/derma/עוֹר/тиреtire/leather  
 𓎼 𓎛 𓋴 𓃲 gazelle <> gracil = غ ز ل‎ ḡ-z-l  
 𓋴 𓂋 𓏮 𓃱 giraffe  
 [[𓃭]] lion Löwen ⲗⲉⲱⲛ лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث‎ layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
