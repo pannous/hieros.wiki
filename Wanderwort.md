@@ -12,9 +12,15 @@ some prominent examples are:
 [[kara]] char-coal-gray/black  
 [[ivory]]  
 [[der]] Tier/deer/leather  
-𓎼 𓎛 𓋴 𓃲 gazelle <> gracil = غ ز ل‎ ḡ-z-l
-𓋴 𓂋 𓏮 𓃱 giraffe
-
+𓎼 𓎛 𓋴 𓃲 gazelle <> gracil = غ ز ل‎ ḡ-z-l  
+𓋴 𓂋 𓏮 𓃱 giraffe  
+[[𓃭]] lion Löwen ⲗⲉⲱⲛ лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث‎ layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
+[[𓃭]] арыҫлан arïθlan! > aslan > lion առիւծ aṙiwc ⴰⵢⵔⴰⴷ ayrad אריא‎ aryā aristocrat ~ aryan ~ barath: 
+[[𓃭]] parther ⲃⲉⲗⲑⲱⲛ perser 𒊊 PIRIĜ panter pitôlo (long-tail 𓄢𓄛𓄜) 𓋁𓃀𓏲𓄛𓏪 Levant L'Panther leopard 𓃬 𓃮  
+[[𓃭]] Schirkan™ shirîkhân™+++ sher shachal رش shachats 𓌳𓇋𓎛𓋴𓃬 "şir-kahn" 狮 shī  
+[[𓃭]] सिंह siṃhá simba सिंघ sĩṅgh ສິງ sing সিংহ xiṅho singa singer?  
+[[𓃭]] amara ⲙⲟⲩⲓ ⲙⲱⲟⲩⲓ ⲙⲟⲩⲉⲓ mauretan mauritier murder (lamda ⲗⲉⲱⲛ-ⲙⲟⲩⲓ ?)  
+[[𓄝]] shoot 𓋴𓏏𓄝 أسَد‎ ʾásad = [[𓃭]]
 
 sugar, ginger,
 cumin and tea
