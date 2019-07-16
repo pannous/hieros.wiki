@@ -10,20 +10,17 @@ In fact most known ancient Wanderwords have a representative in the Egyptian lan
 some prominent examples are:
 
 [[kara]] char-coal-gray/black  
+[[schwarz]]  𓋴 𓃀 𓂧 𓈒 𓏥 سَوْدَاء‎ sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd 
 [[ivory]]  
 [[der]] Tier/deer/leather  
 𓎼 𓎛 𓋴 𓃲 gazelle <> gracil = غ ز ل‎ ḡ-z-l  
 𓋴 𓂋 𓏮 𓃱 giraffe  
 [[𓃭]] lion Löwen ⲗⲉⲱⲛ лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث‎ layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
-[[𓃭]] арыҫлан arïθlan! > aslan > lion առիւծ aṙiwc ⴰⵢⵔⴰⴷ ayrad אריא‎ aryā aristocat ~ aryan ~ barath:  
-[[𓃭]] parther ⲃⲉⲗⲑⲱⲛ perser 𒊊 PIRIĜ panter pitôlo (long-tail 𓄢𓄛𓄜) 𓋁𓃀𓏲𓄛𓏪 Levant L'Panther leopard 𓃬 𓃮  
-[[𓃭]] Schirkan™ shirîkhân™ sher shachal رش shachats 𓌳𓇋𓎛𓋴𓃬 "şir-kahn" 狮 shī [[cat]]s 
-[[𓃭]] सिंह siṃhá simba सिंघ sĩṅgh ສິງ sing সিংহ xiṅho singa singer?  
-[[𓃭]] amara ⲙⲟⲩⲓ ⲙⲱⲟⲩⲓ ⲙⲟⲩⲉⲓ mauretan mauritier murder (lamda ⲗⲉⲱⲛ-ⲙⲟⲩⲓ ?) ⲙⲟⲩⲓ Muschi-Cat   
-[[𓄝]] shoot 𓋴𓏏𓄝 أسَد‎ ʾásad = [[𓃭]]
 
-sugar, ginger,
-cumin and tea
+𓊹𓌢𓈖𓏏𓂋𓊸 incense ~ inSenther
+𓇔𓌽 sugar (su'ger: Süd-Gerste = southern barley/grains)
+𓇓𓇗 sesame σησάμη שושמא‎ šūššmā שומשומא‎ šumššumā  Akkadian 𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ literally “oil plant” compound of 𒉌 (/šaman/, “oil”) and 𒌑 (/šammu/, “plant”). <> 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil
+𓏉
 
 "One of the characteristics of these
 modern wandering words is that we can observe them rapidly spreading
@@ -31,6 +28,12 @@ across Europe and beyond, and through many languages. They have had
 little time to undergo language-specific developments, and this is why the
 precise route of their wanderings is sometimes so difficult to trace: we
 have no sound-laws to guide us."
+
+Later products, Wanderworts after the pharaos
+ginger
+cumin 
+tea (not yet)
+
 
 An alternative denomination for these kinds of words is
 internationalisms, although some prefer to reserve the latter term for
