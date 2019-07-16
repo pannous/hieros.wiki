@@ -12,6 +12,8 @@ some prominent examples are:
 [[kara]] char-coal-gray/black  
 [[ivory]]  
 [[der]] Tier/deer/leather  
+𓎼 𓎛 𓋴 𓃲 gazelle <> gracil = غ ز ل‎ ḡ-z-l
+𓋴 𓂋 𓏮 𓃱 giraffe
 
 
 sugar, ginger,
