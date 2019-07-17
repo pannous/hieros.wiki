@@ -1,6 +1,6 @@
 Middle Egyptian is an astonishingly simple language, one might even say primitive. Whether this is mostly due to its age, or whether its original simplicity was a devised feature of the written language.  
 
-Negative [𓂜](𓂜) **’n'** no, **𓂜𓈖non**, nein, not 𓂜𓏏 anti- **un-** [𓅱](𓅱)-  
+Negative [𓂜](𓂜) **n** no, **𓂜𓈖non**, nein, 𓂜𓏏 **not** anti- **un-** [𓅱](𓅱)-  
 Negation [𓂜](𓂜) **m**anu-(keltic) ma- mo-(greek) [𓅱](𓅱)- [𓅓](𓅓)- don’t 𓏏[𓍃](𓍃)  
 Feminine suffix [𓏏](𓏏)  -t ⋍ **-tha** ⋍ -σα -ss   e.b.   prince => princessa  
 [Prepositions](Prepositions) [𓈖](𓈖) in, an, on, ina𒀸 [𓅓](𓅓) im, mi⋍mit=with, [𓂋](𓂋) r:à, re-, [𓏏](𓏏) to, at …  
