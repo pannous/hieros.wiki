@@ -24,9 +24,11 @@ The City of David (Hebrew [ɠ]Ir David עיר דוד)
 
 During its long history, Jerusalem has been attacked 52 times, captured and recaptured 44 times, besieged 23 times, and destroyed twice.
 
-* 7000 BC [Biggest city of its time](https://www.abc.net.au/news/2019-07-17/prehistoric-city-offers-glimpse-of-ancient-living-near-jerusalem/11315532)
+* 7000 BC Motza near Jerusalem one of the [biggest city of its time](https://www.abc.net.au/news/2019-07-17/prehistoric-city-offers-glimpse-of-ancient-living-near-jerusalem/11315532)
 * Archaeological evidence suggests that the first settlement was established near Gihon Spring between 4500–3500 BCE. 
 * by the 17th century BCE, the Canaanites had built massive walls (4 and 5 ton boulders, 26 feet high) on the eastern side of Jerusalem to protect their ancient water system.
 * By c. 1550–1400 BCE, Jerusalem had become a vassal to Egypt after the Egyptian New Kingdom under Ahmose I and Thutmose I had reunited Egypt and expanded into the Levant.
 * In 1178 BCE the Battle of Djahy (Djahy being the Egyptian name for Canaan) between Ramesses III and the Sea Peoples marked the beginning of this decline. The gradual loss of a central power gave rise to independent kingdoms in the region. According to the Bible, Jerusalem at this time was known as Jebus and its independent Canaanite inhabitants at this time were known as Jebusites. 
 * According to the Bible, the Israelite history of the city began in c. 1000 BCE, with King David's sack of Jerusalem,
+
+**Motza**, A vast city that may have had as many as 1,500 to 3,000 inhabitants in its heyday 9,000 years ago was part of a sprawling Neolithic network of barter. Fresh findings in the mega site at Motza, the Jerusalem foothills, include an obsidian blade that came from Anatolia; a simple but beautiful, thin-walled bowl made of serpentine stone, originating in northern Syria; and large alabaster beads made in ancient Egypt
