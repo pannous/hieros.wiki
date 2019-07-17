@@ -35,7 +35,7 @@ I went-down to the BigGreenSea™ in a ship/boat (سفينة)
 of 120 # in length,  
 
 26b 𓎔 𓂝 𓎆𓎆𓎆𓎆 𓅓 𓋴 𓐍 𓅱 𓎺 𓋴  
-26b 𓎔𓂝 vol#  𓎆𓎆𓎆𓎆 40  𓅓 im  𓋴𓐍𓅱𓎺𓋴 skopos[width]  
+26b 𓎔𓂝 vol#  𓎆𓎆𓎆𓎆 40  𓅓 im  𓋴𓐍𓅱𓎺𓋴 skopos  
 40 # in scope(width)  
 
 27 𓋴 𓐪 𓂧 𓀜 𓀀 𓍢 𓎆 𓎆 𓇋 𓅓 𓋴 	 ((whunda'twin-tent))  
