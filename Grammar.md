@@ -21,6 +21,7 @@ Conjunction 2 explicit 𓅓𓅱𓏏𓅐 𓎛𓈖𓂝 𓇋𓏏𓆑𓀀 … Muta �
 Gerund prefix 𓅓 **im** Tanze —> danc**ing**    
 [Particles](Particles)  
 [Plural](Plural) [𓅱](𓅱) ‘w’ wə ⋍ ən marche=>marchons⋍marchə ⋍ Sonne⇨Sonnen  
+Todo suffixes 𓅱𓏏𓏪 -ness -mes -tum -tion -ter  
 
 Some authors, notoriously James P. Allen, project 'a few' more grammatical categories on the very limited set of suffixes, but this set covers approximately 95% of all texts.  
 
