@@ -24,7 +24,7 @@ Gerund prefix 𓅓 **im** Tanze —> danc**ing**
 
 Some authors, notoriously James P. Allen, project 'a few' more grammatical categories on the very limited set of suffixes, but this set covers approximately 95% of all texts.  
 
-To get a feeling for the grammatical flow try an excerp of the [Tale of the shipwrecked Sailor](Tale of the shipwrecked Sailor)  
+To get a feeling for the grammatical flow try an excerp of the [[Tale of the shipwrecked Sailor]]
 
 Is important to remember that alignments between ancient Egyptian and Semitic languages do not contradict alignments between ancient Egyptian and European languages, since both may share common roots.  
 
