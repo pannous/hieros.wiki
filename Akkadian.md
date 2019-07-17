@@ -9,7 +9,7 @@ A layman's alignment of Akkadian and Egyptian signs:
 A|[𓂝](𓂝)|𒀉| á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo  
 b|[𓃀](𓃀)|𒁇|𒍗𒁁bad/pod  𒈦bar 𒉽𒄬PaDemi| Hittite:𒉺𒋫 pata 2𒋰𒋻part 𒁀⋍𒀊abu am/be𒈨  
 c|[𓍿](𓍿)|𒄑| 'CIS' GIŠ|cypress cedar 口 kǒu  𐎣 Ka 𓂓  𒆪 ku qú tu  
-D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ do|𒀸àš 𓈖ina 𓂋rù/rum  
+D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ double𒋰|𒀸àš 𓈖ina 𓂋rù/rum  
 δ|[𓂧](𓂧)|𒋗| šú semi⇔[demi](demi) |手shǒu cheiro  
 E|[𓇋](𓇋)|𒂊|say vs 𓆑 |𒂍Heim/hall (p)hort𓉐 ⇨ 𓉔 H/Pr  
 F|[𓇋](𓇋)[𓆑](𓆑)|𒉺𒄿| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
@@ -181,7 +181,7 @@ UD/UT/tam!|𓊗 δN|𒌓|🌣uTuam time|𒌚  ḥiš? par, per?
 ITU|𓆵𓆶𓆴|𒌚|month|itera𓇋𓆵𓇳⇔watera / mwinter month? (Luwian too!)  
 ITI|𓆵𓆶𓆴|𒌗|month|UD×EŠ| 𒌓UD-𒌍šeššig(30)  itud, itid  
 warḫu|𓆵𓆶𓆴|𒌗| a) month(SEM) b) warum?  
-šeššig|[☾☾☾](☾☾☾)|𒌍|30 thirthyg dreißig|3☾ drei-sickle SIN = moon  
+šeššig|[☾☾☾](☾☾☾)|𒌍|30 thirthyg dreißig|3☾ drei-sickle SIN = moon mes=much(plural)  
 mad|𓇹𓇼𓂧𓇳𓏤|𒆳|mad⋍month ☾^^^|𓏠𓈖𓐍𓏏 third month  
 UR||𒌨|Phur⇨𒌨𒈤 Puma(𒈤=MAḪ) Bear purr?  
 ḪUL||𒌨|𒌨𒌆 ḪUTÚG Hund(dog) ⇔ howl!++  
@@ -211,6 +211,7 @@ bar|[𓏶](𓏶)|𒈦|para/past (beyond/future)
 mas|[𓏶](𓏶)|𒈦|much ! Mazdar ⋍ Adar  
 wr||𒌋|war  
 ptr||𒌋|petra:stone,batterl,further  
+KIŠ|𓅐|𒆧|Geos,Gaia,Geier,Geb|earth 𓎼[𓃀](𓃀)𓃀𓀭 (mother/papa) 𒆧~𒌋𒋰𒌍
 
 .ĝa [𒂷] - my (1sg sent., gen & loc)  
 .za [𒍝] -  (s) (2sg sent., gen & loc)  
