@@ -1,4 +1,15 @@
-sometimes wiktionary surprises with Good Linguistics vs [Bad Linguistics](Bad Linguistics):  
+sometimes wiktionary surprises with Good Linguistics, opposite of [[Bad Linguistics]]
+  
+
+Good Historians:
+
+«The field is becoming much more open to the idea of using terms like "probably, likely, possibly"»
+
+Good Linguists acknowledge, that similar to genetic admixture, creole languages inherit traits from both parent languages. Better Linguists acknowledge, that in fact most languages are should be considered Creole languages forming a Continuum between neighbours.
+
+https://en.wikipedia.org/wiki/Mixed_language
+
+
 [shell](shell) shelter shield https://en.wiktionary.org/wiki/shoulder#English  
 but not shell scallop skull σκληρός "hard" σκελετός σκέλλω (skéllō, “dry“)  
 [causative](causative) of halt ⇨ s'halt : shelter / shield  
