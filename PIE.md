@@ -8,14 +8,25 @@ Genetic homeland:
 ![image](https://user-images.githubusercontent.com/516118/34798436-5a1743aa-f65c-11e7-94a8-0f7ecaf3addf.png)  
 In other countries the brotherhood of kings formed a superimposed international elite ruling the natives. A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a golden eye implant. 99% of modern [R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) descends from R1a1a (M417), a subclade that clearly expanded from the Bronze Age onwards. R1b Maykop, Mosopotamia, Levant, GB! J2 Tyre, Ray, Elam vs J1 Arab. Admixture of R1a,R1b,J2 moving SE.  
 
+<!-- First wave replaced Mesolithic Europe  G2a was the dominant lineages of Neolithic farmers and herders who migrated from Anatolia to Europe between 9,000 and 6,000 years ago.-->
+
 These genetic traits were carried by the Copper Kings:  
-R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/)  
-R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/)  
-T2 rare but very Caucasian (+Alps)  
-G2a Interesting seaborn(!) Caucasian, south Anatolian, Iranian and Roman traits.  
-J2a Caucasian, Turk, Mediteran without strong branch [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
-U2, I1 Nordic backdrop with I2 hotspot in Dalmatia  
-E1 Berber with interesting E-V13 diaspora in [Montenegro and Ural](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml).  
+[G2a](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) First wave replaced [Mesolithic](C1a2) Europe 7k-4k BC. Interesting seaborn(!) pottery in Caucasus 80% Neolithic Anatolia, Iran, Rome G2a-L497 Alps cereal farmers, together/trading with J2a herders: 
+[J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Caucasian, Turk, Kura-Araxes, Minoan,  Mediteran seafaring civilisations! cattle, goats, wine,oil & metal [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
+R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/) cattle herders
+R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/) Second wave: horse riders herding cattle
+T2 rare but very Caucasian (+Alps) T1a=semitic shepherds with Scythian G1
+
+Old lineages C1a2, H2 and I* are virtually extinct anywhere nowadays, and several others are now very rare in Europe (I2c, R1b-V88). G2a-L140 survived in IE elites from Scandinavia to India.
+<!-- R1b-V88 was already a minority of lybian herders meating first (G2a) wave in western EU  -->
+<!-- Late G2a2a1 : Ötzi  -->
+<!-- mountains provided refuge for G2a tribes after the (other?) Proto-Indo-European speakers invaded Europe -->
+<!-- the highest percentages of G2a today are found in the regions last invaded by R1a and R1b people. Indo-Europeans didn't penetrate into Iberia until 1800 BCE and did not cover the whole peninsula until 1200 BCE, and pockets of G2a survive in particularly isolated areas like the Pyrenees -->
+
+U2, I* I1 Nordic backdrop with I2 hotspot in Dalmatia  
+E1 Berber 'founders' with interesting E-V13 diaspora in [Montenegro and Ural](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml).  E1b1b1b European subclade
+<!-- E-V12 in southern Egypt, E-V13 in the Balkans, E-V32 in Somalia, E-V65 on the Mediterranean coast of Africa, and E-M81 in Northwest Africa. -->
+<!-- E1b1b lineages are closely linked to the diffusion of Afroasiatic languages. -->
 
 ![](https://user-images.githubusercontent.com/516118/36258177-0cf816e8-125a-11e8-89e9-83f7241fc67c.png)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_R1b_World.png)  
@@ -94,6 +105,7 @@ Y-DNA
 * [Haplogroup T](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Tigris, Syria, Southern Europe (≠T1)  
 * [Haplogroup R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) West Europe, Ireland, east of Ural, Sahel!, Red Hair (Ramses, Usermontu, Gebelein mummy, …?)  
 
+[Three waves of European settlement](https://www.nationalgeographic.com/culture/2019/07/first-europeans-immigrants-genetic-testing-feature/)
 
 
 We are all [human](Human)  
@@ -102,3 +114,22 @@ Next up: The famous "[Tamer of two beasts](Tyrant)" 𓀪 𓀫 𓀬 in Jirof & In
 ![](https://res.cloudinary.com/dk-find-out/image/upload/q_80,w_1440,f_auto/MA_00515492_11_lp8bso.jpg)  
 ![](https://i.ytimg.com/vi/ugvxB86biCU/maxresdefault.jpg)  
 Better trace symbol than the [[swastika]]  
+
+<!-- About 5,400 years ago, everything changed. All across Europe, thriving Neolithic settlements shrank or disappeared altogether. The dramatic decline has puzzled archaeologists for decades. “There’s less stuff, less material, less people, less sites,” Krause says. “Without some major event, it’s hard to explain.” But there’s no sign of mass conflict or war.
+
+ After a 500-year gap, the population seemed to grow again, but something was very different. In southeastern Europe, the villages and egalitarian cemeteries of the Neolithic were replaced by imposing grave mounds covering lone adult men. Farther north, from Russia to the Rhine, a new culture sprang up, called Corded Ware after its pottery, which was decorated by pressing string into wet clay. 
+
+Corded Ware burials are so recognizable, archaeologists rarely need to bother with radiocarbon dating. Almost invariably, men were buried lying on their right side and women lying on their left, both with their legs curled up and their faces pointed south.
+
+women clutch purses and bags hung with canine teeth from dozens of dogs; men have stone battle-axes. 
+
+Third wave: “It’s a change of burial customs around 2800 B.C.,” Mounds with reed mats and wood beams 
+
+Like those Corded Ware skeletons, the Yamnaya shared distant kinship with Native Americans—whose ancestors hailed from farther east, in Siberia.
+
+ In what is now Germany, “there’s a 70 percent to possibly 100 percent replacement of the local farming population,” Reich says. “Something very dramatic happens 4,500 years ago.”
+
+just as smallpox and other diseases ravaged Native American populations, the plague, once introduced by the first Yamnaya, might have spread rapidly through crowded Neolithic villages.
+
+When construction of Stonehenge began about 3000 B.C., Britain was inhabited by Neolithic farmers. A millennium later, when it was finished, the Neolithic population had been replaced by descendants of the Yamnaya
+ -->
