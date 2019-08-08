@@ -1,7 +1,7 @@
-[[ right to left ]]
+[[ right to left ]]  
 
-Meso/semi misma/[[similar]]
-𒈦 maš vs 𒈨 MES Meso: Half 𒈦 Akk. mišlu = middle 𒈦 ša/mas=semi mirrored
+Meso/semi misma/[[similar]]  
+𒈦 maš vs 𒈨 MES Meso: Half 𒈦 Akk. mišlu = middle 𒈦 ša/mas=semi mirrored  
 
 Human race 𐀪 人 ris 𓂋𓍿𓏏𓀀𓏥 = 𐩹𐩫𐩧‎ [ḏkr](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C3%B0ikar-) 𒍑  
 

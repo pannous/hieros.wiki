@@ -1,10 +1,11 @@
 Small excerpt of the [Tale of the shipwrecked Sailor](Tale of the shipwrecked Sailor)  
 
-this is a lesson in **grammar**  
+This is a lesson in **grammar**  
 
-Do yourself a favour and for now ignore of the orthography and the suggested cognates.  
+
+For now ignore of the orthography and the suggested cognates.  
 To start just treat everything as a mnemonic and you should very quickly get the hang of the text.  
-Then see how the [Alphabet](Alphabet) actually corrobates some similar (not exact!) reading of the words.  
+Then see how the [Alphabet](Alphabet) corroborates some similar (not exact!) reading of the words.  
 
 
 Episode 2	Beginning  
@@ -35,7 +36,7 @@ I went-down to the BigGreenSea™ in a ship/boat (سفينة)
 of 120 # in length,  
 
 26b 𓎔 𓂝 𓎆𓎆𓎆𓎆 𓅓 𓋴 𓐍 𓅱 𓎺 𓋴  
-26b 𓎔𓂝 vol#  𓎆𓎆𓎆𓎆 40  𓅓 im  𓋴𓐍𓅱𓎺𓋴 skopos[width]  
+26b 𓎔𓂝 vol#  𓎆𓎆𓎆𓎆 40  𓅓 im  𓋴𓐍𓅱𓎺𓋴 skopos  
 40 # in scope(width)  
 
 27 𓋴 𓐪 𓂧 𓀜 𓀀 𓍢 𓎆 𓎆 𓇋 𓅓 𓋴 	 ((whunda'twin-tent))  

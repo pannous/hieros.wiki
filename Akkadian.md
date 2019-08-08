@@ -1,5 +1,5 @@
 https://en.wiktionary.org/wiki/Category:Cuneiform_block  
-https://en.m.wiktionary.org/wiki/Category:Sumerian_lemmas
+https://en.m.wiktionary.org/wiki/Category:Sumerian_lemmas  
 https://en.m.wiktionary.org/wiki/Category:Akkadian_lemmas  
 The Akkadian syllabary and the Egyptian proto-[[alphabet]] converged to the first known true alphabet in [[Ugaritic]] about 1400BC.  
 
@@ -8,21 +8,21 @@ A layman's alignment of Akkadian and Egyptian signs:
 ä|[𓄿](𓄿) |𒀀| eau| note  
 |-----|----|-|---|---------|  
 A|[𓂝](𓂝)|𒀉| á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo AN 𒀭  
-b|[𓃀](𓃀)|𒁇|𒍗𒁁bad/pod  𒈦bar 𒁁~𒉽𒄬PaDemi|UB𒌒 Hittite:𒉺𒋫 pata 2𒋰𒋻part 𒁀⋍𒀊abu am/be𒈨  
+b|[𓃀](𓃀)|𒁇|𒍗𒁁bad/pod  𒈦bar 𒁁⋍𒉽𒄬PaDemi|UB𒌒 Hittite:𒉺𒋫 pata 2𒋰𒋻part 𒁀⋍𒀊abu am/be𒈨  
 c|[𓍿](𓍿)|𒄑| 'CIS' GIŠ|cypress cedar 口 kǒu  𐎣 Ka 𓂓  𒆪 ku qú tu  
-D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ do|𒀸àš 𓈖ina 𓂋rù/rum  
+D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ double𒋰|𒀸àš 𓈖ina 𓂋rù/rum  
 δ|[𓂧](𓂧)|𒋗| šú semi⇔[demi](demi) |手shǒu cheiro  
 E|[𓇋](𓇋)|𒂊|hay/say vs 𓆑 |𒂍Heim/hall/hill(levee) (p)hort𓉐 ⇨ 𓉔 H/Pr  
 F|[𓇋](𓇋)[𓆑](𓆑)|𒉺𒄿| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
-Ĝ|[[𓎡]][[𓍢]]|𒂷|ego icke|me,mine see c⋍𓍿⋍𒄑 𒂵 GA 𒂆 𒆷 
+Ĝ|[[𓎡]][[𓍢]]|𒂷|ego icke|me,mine see c⋍𓍿⋍𒄑 𒂵 GA 𒂆 𒆷  
 h|[𓉔](𓉔)|𒂍| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
 I|[𓇋](𓇋)  |𒄿| fia5|  
 J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear  
 K|[𓎡](𓎡)|𒋡|kaf/cup|𓍿)|𐎣 Ka 𓂓 𒄑 CIS 𒋡 SILA 1l ⇔ kilo  
 L|[𓏯](𓏯) |𒇲| LAL  𒇳 |little tüttel?  
 M|[𓅓](𓅓)|𒈹|𒄷 [Musen](Musen)| 𒅎 IM  
-M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather|flow/land +-   
+M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather|flow/land +-  
 N|[𓈖](𓈖)|𒈾|nun/naur|navi/fish| 𒀸ina/as/del/rum  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒|raus  
 P|[𓊪](𓊪) |𒇥𒁀⋍𒀊| PÚ bù PÙ BA⋍AB(u) 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph  
@@ -31,7 +31,7 @@ R|[𓂋](𓂋)|𒊑|à:Ort rad𒋥𓊖 |reich:give 𓂋⋍𒊑 rib!
 S|[𓋴](𓋴)|𒋙 𒋗| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
 T|[𓏏](𓏏) |𒁹| tish/dash|𐎚 𒋙 𒀹 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as  
 U|[𓅱](𓅱)[𓍢](𓍢)|𒌋| und vs 𓂝 𒄷 Huhn  
-V|[𓆑](𓆑) | 𒌋 | 𒎙
+V|[𓆑](𓆑) | 𒌋 | 𒎙  
 W|[𓅳](𓅳) |𒑱 𒉿|a'wear𓄕vtz wissen  𒉼 *VAN |𒉼 PAN  
 X|[𓎛](𓎛) |𐎃𒋧| USHX  | kill  1000? aus-- /die--  
 Y|[𓏭](𓏭)|𒐊| Y  
@@ -40,27 +40,27 @@ Z|[𓊃](𓊃)|𒁴|bind|DIM⋍sym  𐎕𒍝𐩸 zone
 SH|[𓈙](𓈙) |𒀊|ab abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)  
 EYGE|𓁹|𒅆|IGI| eye |𒅆 ší=SI=see! +++  
-GUNU||𒅊|green|
-GABA|𓆣|𒃮|Körper corpus|body form shape
+GUNU||𒅊|green|  
+GABA|𓆣|𒃮|Körper corpus|body form shape  
 EAU||𒀀|A⋍eau mwater/aqua 𒀀⋍heir|  
-Queen|?|𒂼|GA+AN=gvyn|woman 
-MUNU||𒊩|woman name|
-SHAR|𓐍|𒊹|schwarz kara gray color|black a’swat
-SHE||𒊺|Seggen| grain / barley 
-še'um||𒊺|December/Februar 10/2=12th month |Schwämmer
-SUM||𒋧|schwarm 10*10=100 swim|garlic *θūm Don:give
-IMIN|[[𓏠]]|𒅓|Gemenge|семн[[7]][[8]]восемн 𒈫
-GU,GUD|𓄱𓃒|𒄞𒌌|cow/cattle/goat/aged|𒄞 alpu ⇔ 𒁉BIr 
+Queen|?|𒂼|GA+AN=gvyn|woman  
+MUNU||𒊩|woman name|  
+SHAR|𓐍|𒊹|schwarz kara gray color|black a’swat  
+SHE||𒊺|Seggen| grain / barley  
+še'um||𒊺|December/Februar 10/2=12th month |Schwämmer  
+SUM||𒋧|schwarm 10*10=100 swim|garlic *θūm Don:give  
+IMIN|[[𓏠]]|𒅓|Gemenge|семн[[7]][[8]]восемн 𒈫  
+GU,GUD|𓄱𓃒|𒄞𒌌|cow/cattle/goat/aged|𒄞 alpu ⇔ 𒁉BIr  
 AB|𓃓|𒀖|cow|apis al'pha bull!?  
 iBURU|𓃔|𒀫|calf|  𓇋𓃀𓃔iBara 𐎛𐎁𐎗 Hüpfer ỉbr 𒁇⇔𓃀 𓄑𓊃𓃔  
-BURU|𓃒𓃓|𒀫|Bull |𐎛𐎁𐎗 ỉbr>alpha hyper-bull ++  𐦆 BA bull 𐂍
-Mar/BURU|𓃒𓃓|𒀭𒀫𒌓Marduk Baal |𐎛𐎁𐎗 ỉbr>alpha hyper-bull ++  𐦆 BA bull 𐂍
-TA|𓃒𓃓|𒋫|Taur|Stier bull
-Ultu||𒋫|Ultima from/since|ištu
-AK/AQ|𓀜𓀙|𒀝|act|do/ak duck? Decim? 10+8+m
+BURU|𓃒𓃓|𒀫|Bull |𐎛𐎁𐎗 ỉbr>alpha hyper-bull ++  𐦆 BA bull 𐂍  
+Mar/BURU|𓃒𓃓|𒀭𒀫𒌓Marduk Baal |𐎛𐎁𐎗 ỉbr>alpha hyper-bull ++  𐦆 BA bull 𐂍  
+TA|𓃒𓃓|𒋫|Taur|Stier bull  
+Ultu||𒋫|Ultima from/since|ištu  
+AK/AQ|𓀜𓀙|𒀝|act|do/ak duck? Decim? 10+8+m  
 KU(r)|𓎡?𓏘|𒌆|Letter K/Tug|  
 BI|𓏊|𒁉|beer|𓎛𓈎𓏏𓏊 heqat 𒄞𓄱! ⇔ 𒉺 + 𒄞 Cow : GU = *Bull  ⋍ BI  𒄞 alpu!!  
-BI|𓏮|𒁉|beide 𓃀𓃀|[[2]] bi-[[dual]]
+BI|𓏮|𒁉|beide 𓃀𓃀|[[2]] bi-[[dual]]  
 IB…EP|𓉔𐤁ב?|𒅁|oval? corner?|𓉐?  
 IG|𓉻|𒅅| Arc/daltur|door! 𓉿 *acha  
 U|𒌋|𒅇|Und/Oder|Aber! 𒁳⋍𓂝:grasp  
@@ -79,24 +79,24 @@ UŠ(pû/KA)|𓂐𓎼|𒅜|'spit/spell|Spucke+++
 awātu|𓂋𓌃|𒅗| *mWoTo|mouth/word!!|++  
 lišānu|[𓄓](𓄓)|𒅴|glossa:tongue++| 𐎍𐎌𐎐 [lšn](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/li%C5%A1%C4%81n-) ⇔ lesen … !! SEM/EU  
 KA2|𓊀|𒆍 |gate 𓉻|𒆍 bābu(lon)! <<  
-KIr|[𓊖](𓊖)|𒆠|[KUR](kur)as | qaqqaru KI® 𒆪~𒌆~𒌷URU 𒌸 Pura? 
+KIr|[𓊖](𓊖)|𒆠|[KUR](kur)as | qaqqaru KI® 𒆪⋍𒌆⋍𒌷URU 𒌸 Pura?  
 erṣetu|𓊖|𒆠|EARTH| SEM:[arṣ́](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%CA%BEar%E1%B9%A3%CC%81-)  
 KU|𓍿/𓎀|𒆪|ku,qú/tuš|𒄑𓍿 certain / truth/trust  
 zēru|[𓂋](𓂋)|𒆰| NUMUN|0 seed [𓍁](𓍁)𓂋 corn|𓉻𓂝𓄿𓂝𓂺 zaäro 0 ⇔ saat 𒆳!? 𒐼  𓏠?  
-LA|𓂜𓈖|𒆷|¬ LA! 𒉡NU ¬| NULLA 𓂜𓈖| 𒌑𒌌 UL ⋍ UN¬  𒌑~𓍯?
-LAM|𓍟𓌘?|𒇴|rise| ?? ⇔ 𒈝  𒌑U2(r/l/n)/SAM
+LA|𓂜𓈖|𒆷|¬ LA! 𒉡NU ¬| NULLA 𓂜𓈖| 𒌑𒌌 UL ⋍ UN¬  𒌑⋍𓍯?  
+LAM|𓍟𓌘?|𒇴|rise| ?? ⇔ 𒈝  𒌑U2(r/l/n)/SAM  
 LUM||𒈝| ELAM full-volume| MAR/Male?   ⇔ 𓈗 ⇔ lemon (harbor)  
 limmu2||𒇹|4 𒍝⋍𒐼 SAR GAR |QVAR(ter on top) ++ vs arba ?  
 LI|𓏂|𒇷|liquid⋍bath / leaf⋍branch?| kar⋍bark ???  
 uPQu|𓊪𒇥?|𒆸|BIG/[GUR](gur)!| block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Gebail 𒆸  
-MAS|𓃶𓍝|𒈦𒇻|☿ > ♂ | Maath Mars MerKur
-(Bw)UDU|𓃶|𒇻|☿ = Буд < Bhudda | UDU Water 水星
-(G)UDU|𓃶|𒇻|☿ Goat God бог Biga | UDU Water 水星
-GUD|𓃶|𒇇|goat/sheep|even ewe
-LU/MAS|𓃙𓃚|𒇻| Lämmers |𒇻~𒈦Mas sheep
-UDU|𓃙𓃚|𒇻| (K)urdu? Goaty?|𒈦Mas+𒆸bock=sheep => 𒁳 DAB double
-LU/UDU*2||𒇻𒇻𒁉|Lullubi|LU<Luwian/Hatti<UDU ?
-ZA,sà,ṣa|[[4]]|𒍝𒐼|Zhar char cār (चार) qvart|four (Zahl?) SAR
+MAS|𓃶𓍝|𒈦𒇻|☿ > ♂ | Maath Mars MerKur  
+(Bw)UDU|𓃶|𒇻|☿ = Буд < Bhudda | UDU Water 水星  
+(G)UDU|𓃶|𒇻|☿ Goat God бог Biga | UDU Water 水星  
+GUD|𓃶|𒇇|goat/sheep|even ewe  
+LU/MAS|𓃙𓃚|𒇻| Lämmers |𒇻⋍𒈦Mas sheep  
+UDU|𓃙𓃚|𒇻| (K)urdu? Goaty?|𒈦Mas+𒆸bock=sheep => 𒁳 DAB double  
+LU/UDU*2||𒇻𒇻𒁉|Lullubi|LU<Luwian/Hatti<UDU ?  
+ZA,sà,ṣa|[[4]]|𒍝𒐼|Zhar char cār (चार) qvart|four (Zahl?) SAR  
 MA|𓈗𓂣|𒈠|manu/ham⋍hand : and| 𒈦Mas⋍[Mus](Mus)-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma  
 MAḪ|[[𓌳]][[𓅱]]𓃬|𒈤|𒌨𒈤 Puma  
 lābu|[[𓌳]][[𓅱]]𓃬|𒊊|Löwe,lion|*labiʾ PIRIG⇔ (leo)[parther](parther)  
@@ -131,8 +131,8 @@ pan||𒉼| wan|𒄑𒉼 wood => !
 DI/ṭi|𓊵|𒁲| 𓋹𓋹 |体health/trial|𓊵salam 𒃻𒆷𒈬 ša2-la-mu <<  
 TI||𒋾| 𓄜𓉻𓌇𓌕 |tier/tür/tyr/tuer?  𒄑𒉼qaštu𓄝  <<  
 balāṭu||𒋾 | [𓋹](𓋹) 𒈧 𓏶 𒈦 体 <<  
-PAP||𒉽|father++ first |_brother! male⇨𒋰 𒀊abu=vater  AB𒀖~𒉽
-b|𓃀||𒁇|𒈦bat 𒉽𒄬PaDemi| 𒉺𒋫 pata 2𒋰part paþ/2
+PAP||𒉽|father++ first |_brother! male⇨𒋰 𒀊abu=vater  AB𒀖⋍𒉽  
+b|𓃀||𒁇|𒈦bat 𒉽𒄬PaDemi| 𒉺𒋫 pata 2𒋰part paþ/2  
 DÙ/ANŠE||𒀲| donkey|ḥimār马 𐎈𐎎𐎗 (ḥmr) Kramer!  a⋍sian  
 (w)ardu||𒀴| ARAD|𒀵kardan slave qed  
 AN||𒀭|Ahn| anter𓊹 ankh𓋹 anstar DINGIR Dinger  
@@ -151,7 +151,7 @@ ištēn||𒁹| 1st|ersten ++| 𒀸AŠ 1𓏏
 GIM||𒁶|gim:comme=wie  
 DIŠ||𒁹|dash  
 pu||𒁍| pull|sír zieher| ++ full⇔long?  
-(q)up|[𓏘](𓏘)|𒋡 𒌒 𒆪| qvart corner cover | *qpvl 𒆠 [[KUR]] qaqqaru 𒇥 quell/pool <<
+(q)up|[𓏘](𓏘)|𒋡 𒌒 𒆪| qvart corner cover | *qpvl 𒆠 [[KUR]] qaqqaru 𒇥 quell/pool <<  
 DA/ṭa|𓏏𓇿|𒁕|𓇿Tau:line 𓇾tear 𓏛termi𓏥  | e.g. in (v)ad-da = father, dad ++  
 DAM/DOM||𒁮| dame/dom|spouse| 2.mutu  aššatu 𐎎𐎚  
 DARA4||𒁱| dashRed! |red++/wild+/sheep-?|  
@@ -168,9 +168,9 @@ GA||𒂵|geb/carry|𓌨?
 AMA|𓅑||mother ! ummu femme? |⇔ 𒂷𒀭=ĝaia 𒂵𒀭𓅐𓌅  
 du8||𒃮|tit (breast) |dad=tit / GABA  
 geštin||𒃾|gersten gestande:|    wine    vine -- 𓏉𓇭||  
-QANÛ|𓇅𓇩𓇪|𒄀|cane ⲩⲓⲛⲉ|reed fascion GI⇨grat 𓊽𓇐𓄪𓄫 #length 
-sceptre|𓋿𓌀𓌁𓌂|𒄑𒉺|c.p(t) 𓋿~𓋴 scepter|𓋿 staff 𓋴
-scepter|𓆄𓅱𓏏𓏮𓋛|𒄑𒉺|c.p(t) cepter|ϭⲣⲏⲡⲓ 𒄑𒉺 ḫaṭṭu 𒉺=pi/bi/ti diadem 𓄤𓄂𓏏𓏤
+QANÛ|𓇅𓇩𓇪|𒄀|cane ⲩⲓⲛⲉ|reed fascion GI⇨grat 𓊽𓇐𓄪𓄫 #length  
+sceptre|𓋿𓌀𓌁𓌂|𒄑𒉺|c.p(t) 𓋿⋍𓋴 scepter|𓋿 staff 𓋴  
+scepter|𓆄𓅱𓏏𓏮𓋛|𒄑𒉺|c.p(t) cepter|ϭⲣⲏⲡⲓ 𒄑𒉺 ḫaṭṭu 𒉺=pi/bi/ti diadem 𓄤𓄂𓏏𓏤  
 GIRI16|𓎁|𒄌 |    foot    path !  
 RA||𒊏|𐎢𐎳𐎼𐎠𐎬𐎢 eU.PH.Ra.A.T.U|𒌑𒅁𒊏𒌅𒅖 eU.ePh.RA.TU Euphrates 𓄲𓂋[𓅨](𓅨)𓈘  ++  
 RU||𒊒|re runter šub|++--  
@@ -189,7 +189,7 @@ SÍK|[𓋳](𓋳)|𒋠| Zeugs| ⇔SIG4𒋞𓏠Zug!
 šārtu|𓎛|𒋠|sHaar hair|Schär-Wolle|⇔𒊹  
 nadānu||𒋧| נָתַן‎ nāṯan| give| donner?  
 ŠÚM||𒋧|⇔∑10*10:[100](100) 𓃡𓍢cent ϢⲎⲦ|onion?  
-TA|𓀾|𒋫|𓏏𓇋𓏏𓂇 Teil?Tom? |𓐝𓏤 𓐪𓂧𓏌𓏛𓏥 form 𓈎𓇋𓀾𓏜? 
+TA|𓀾|𒋫|𓏏𓇋𓏏𓂇 Teil?Tom? |𓐝𓏤 𓐪𓂧𓏌𓏛𓏥 form 𓈎𓇋𓀾𓏜?  
 dáb|𓏮|𒋰|double| 𒈫 ꜩwin/sin DI/ṭi 𒁲 trial/𓊵𓏏𓊪  
 TAG|𓏏𓉔𓂾|𒋳|touch,attack  
 parāsu|𓐣|𒋻|part++|⇔ 𒁇 𒈦 𒉽𒄬 𒉺 𓊪𓊃𓈙𓏏𓏮𓏴  
@@ -200,9 +200,9 @@ TÚG|𓎁|𒌆|take|𒌨𒌆dog⋍TÚG! hutu⋍Hund +++  𓎁𓏏𓂡 ⇔ tochar
 māru/TUR|𓀔|𒌉|𓎛𓉼𓂝𓅱 [𓉻](𓉻)!! ?DUMU?|small:child,boy  
 U+GUD||𒌌|aged/ancient|αἶγες aiges : "goats"| ⇔ 𒍚uzud / 𒄞cattle  
 UB/up/ár||𒌒|corner, fame?|ƒ?qoop?  
-UD|𓊗|𒌓|🌣 UTUme 𒌓 time⇔ aten |🌣 athanna Sonne
+UD|𓊗|𒌓|🌣 UTUme 𒌓 time⇔ aten |🌣 athanna Sonne  
 UD/UT/tam!|𓊗 δN|𒌓|🌣uTuam time|𒌚  ḥiš? par, per?  
-MES|𓍢𓏥|𒈨𒌍|(much/plural)|
+MES|𓍢𓏥|𒈨𒌍|(much/plural)|  
 ITU|𓆵𓆶𓆴|𒌚|month|itera𓇋𓆵𓇳⇔watera/mwinter (Luwian too!)  
 ITI|𓆵𓆶𓆴|𒌗|month|UD×EŠ|warḫu 𒌓UD-𒌍šeššig(30)  itud, itid  
 warḫu|𓆵𓆶𓆴|𒌗| a) month(SEM) b) wahr/warum?  
@@ -210,12 +210,12 @@ warḫu|𓆵𓆶𓆴|𒌗| a) month(SEM) b) wahr/warum?
 mad|𓇹|𒆳|𓇹𓇼𓂧𓇳𓏤 mãd⋍month ☾^^^|𓏠𓈖𓐍𓏏 third month  
 UR||𒌨|Phur⇨𒌨𒈤 Puma(𒈤=MAḪ) Bear purr?  
 ḪUL||𒌨|𒌨𒌆 ḪUTÚG Hund(dog) ⇔ howl 虎hǔ! ++  
-úḥ||𒌔|Uhu/owl?!|UD.KUSH?
+úḥ||𒌔|Uhu/owl?!|UD.KUSH?  
 UM|𓇅?|𒌝|stem of reed|⇔urud𒍏 𒈩 gil.ga.mes  
 urud|𓇅|𒍏| root,reed,tree 𓏏𓂋𓇋𓆴𓆰  
 urud|𓈔𓏤𓈓𓏸|𒍏| pures Erz++ ♀🜠🜢🜣 ⇔ bara 𖧂POON ♀Ven  
 URI|𓊖| 𒌵𒆠|Urkidu akkadû| Akkadian   (+jar 𓏌urn?) ⇔ *Urdu  
-UN|𓈋|𒌦|Kar>kalam:country|country (of Sumer) 𓇾𓈉 
+UN|𓈋|𒌦|Kar>kalam:country|country (of Sumer) 𓇾𓈉  
 ĝeš|[𓂸](𓂸)|𒍑|Geschlecht (male)|GÌŠ  NITA…  
 išaru|[𓂺](𓂺)|𒍑| ψišaru/zikaru *ðikar(sem)| 𐎏𐎋𐎗 (ḏkr) Decker دكر‎ זָכָר‎  
 ZI|𓂺|𒍣|erection 𓂺 | 𒉺+𒊺SHE⋍pišar(napištu qed)  
@@ -223,15 +223,15 @@ ZI|𓂺|𒍣|*Essenz𓂺𓃶𓋹 ʿsanti.al| ⇔ 𓋴𓈖𓃀𓏜
 ZI|𓃶𓋹|𒍣|𐎕𒊺⋍Ziege?  𓋹 szankti 𒋾 TI 𒁲 LIFE|𒍣healthy hals  
 enzu|[𓃶](𓃶)|𒍚|αἶγες 𐎓𐎇 ain+ze “she-goat” عَنْز‎ ʿnz|ancient 𒌌 aged goats  (U+GUD)  
 ZA||𒍝|4 Zahn| 𒇹⋍𒐼 SAR GAR QVAR(ter) 𒇹limmu2  
-Sankara?|𓋹|𒍟|Za*Kur square?|++
+Sankara?|𓋹|𒍟|Za*Kur square?|++  
 ZÍZ||𒍩|emmer/wheat?|6?| work team?  
 ĝa|𓎡𓅱|𒂷|ego icke|me,mine|man,men[𒂷](𒂷)!  
 ZA|𓏏𓎡𓍿|𒍝|thy zain|your  
 RAŠ|[[𓈐]]|𒆜|road [[𓍯]][[𓏏]][[𓈐]][[𓈘]]|path 𒉽𒉽*pati  
-PAP|𓇋|𒉽|papa/pater/abba𒀋/𒀊ab'|father𒉽 path𒉽𒉽 pod 𒉽𒄬
+PAP|𓇋|𒉽|papa/pater/abba𒀋/𒀊ab'|father𒉽 path𒉽𒉽 pod 𒉽𒄬  
 AB'|𓁷|𒀊|Opa/OBer/ObMann/official| Abdul?:  
-AB'|𓍏|𒀊|open(ing):window aptu|2. 𒀊=𒀋 abba : father
-aBU|𓊪|𒀊|who|𒀊𒌍 whose/was 𓊪𓍢 𓄐 
+AB'|𓍏|𒀊|open(ing):window aptu|2. 𒀊=𒀋 abba : father  
+aBU|𓊪|𒀊|who|𒀊𒌍 whose/was 𓊪𓍢 𓄐  
 Bad|𓏱|𒁁|go bad / up / muert |complete,old,end ?  
 Bad|𓏱|𒁁|bad⋍blood  
 TIL|𓏱|𒁁|tuer die ⋍ dam=blood |laDY𓏏  
@@ -243,6 +243,7 @@ mas|[𓏶](𓏶)|𒈦|much ! Mazdar ⋍ Adar
 mes|[𓏶](𓏶)|𒈨𒌍|-much mehrzahl -mis -ism  
 wr||𒌋|war  
 ptr||𒌋|petra:stone,batterl,further  
+KIŠ|𓅐|𒆧|Geos,Gaia,Geier,Geb|earth 𓎼[𓃀](𓃀)𓃀𓀭 (mother/papa) 𒆧⋍𒌋𒋰𒌍  
 
 .ĝa [𒂷] - my (1sg sent., gen & loc)  
 .za [𒍝] -  (s) (2sg sent., gen & loc)  

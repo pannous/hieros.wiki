@@ -1,0 +1,1 @@
+𐦈 PAD [[𓊪]] a [[Wanderword]]  

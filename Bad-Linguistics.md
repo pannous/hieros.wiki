@@ -2,16 +2,16 @@
 
 Opposite of [Good Linguistics](Good-Linguistics)  
 
-Bad Linguists speak of certainty and impossibilities, when in truth most etymology is a question of probability and plausibility. 
+Bad Linguists speak of certainty and impossibilities, when in truth most etymology is a question of probability and plausibility.  
 
-The focus on directionality is often misguided, for example in the lack of contemporary old Proto-Germanic documents it's near impossible to say whether a term entered Germanic from Latin or the other way round. 
+The focus on directionality is often misguided, for example in the lack of contemporary old Proto-Germanic documents it's near impossible to say whether a term entered Germanic from Latin or the other way round.  
 
 Sometimes wiktionary fails miserably,  
 connecting  
 https://en.wiktionary.org/wiki/MuSchel (shell) with “little mouse” instead of  
-https://en.wiktionary.org/wiki/shell#English and shelter 
+https://en.wiktionary.org/wiki/shell#English and shelter  
 
-another thread reads that   
+another thread reads that  
 Deus, Theus and Zeus are not related  
 
 Scheibe *skey- ⇔ dískeis missing  
