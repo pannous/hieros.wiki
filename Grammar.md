@@ -18,14 +18,14 @@ Feminine suffix [𓏏](𓏏)  -t ⋍ **-tha** ⋍ -σα -ss   e.b.   prince => p
 [Imperative](Imperative) / Subjunctive  𓅖𓈙𓂻 𓋴 marche-she! She (should/may/...) go!  
 Conjunction 1 implicit 𓅓𓅱𓏏𓅐 𓇋𓏏𓆑𓀀  Muta 𓇋atav :  Mother (and) Father  
 Conjunction 2 explicit 𓅓𓅱𓏏𓅐 𓎛𓈖𓂝 𓇋𓏏𓆑𓀀 … Muta ḫand Fatav   Mother and/con Father …  
-Gerund prefix 𓅓 **im** Tanze —> danc**ing**    
+Gerund prefix 𓅓 **im** Tanze —> danc**ing**  
 [Particles](Particles)  
 [Plural](Plural) [𓅱](𓅱) ‘w’ wə ⋍ ən marche=>marchons⋍marchə ⋍ Sonne⇨Sonnen  
 Todo suffixes 𓅱𓏏𓏪 -ness -mes -tum -tion -ter  
 
 Some authors, notoriously James P. Allen, project 'a few' more grammatical categories on the very limited set of suffixes, but this set covers approximately 95% of all texts.  
 
-To get a feeling for the grammatical flow try an excerp of the [[Tale of the shipwrecked Sailor]]
+To get a feeling for the grammatical flow try an excerp of the [[Tale of the shipwrecked Sailor]]  
 
 Is important to remember that alignments between ancient Egyptian and Semitic languages do not contradict alignments between ancient Egyptian and European languages, since both may share common roots.  
 
