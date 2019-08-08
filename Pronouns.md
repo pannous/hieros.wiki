@@ -4,7 +4,7 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 
 |	Person	| Sign	| Suffix 	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
-1st s. 		|[𓇋](𓇋)	|-ı͗ 	|𓍢𓇋 wı͗ 		|I,je,ich / we,wo,[𓅱](𓅱),my,me,𒈨  
+1st s. 		|[𓇋](𓇋)	|-ı͗ 	|[[𓏌]][[𓎡]][[𓍢]] urkwo, 𓍢𓇋 wı͗  |I,je,ich,ego,eghwo we,wo,[𓅱](𓅱),my,me,𒈨  
 2nd s.m. 	|[𓎡](𓎡)	|-qu 	|𓏏𓍢 tu 		|you / thou,tu,Du,thou⋍cou⋍zu𒍪  
 2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,thyn,Deine, 𒌆tu  
 3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|phe,phis,son,sein,su[𓍢](𓍢),𒋗su  
@@ -13,13 +13,13 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine, …  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
-Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** as directional **An**rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
+Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** or 𓈖𓈖  'anna' as directional **An**rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
 
 Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤  
 
 The first person form is irregular with variants of  
-[𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,ĝu𒈬,ĝa𒂷, an'ich, nik, nga 我 < ante.yo  QED!  
-𓅱[𓀀](𓀀) we 我 ma म moi,মই,mon,мань, man, мин min,mine,manch,mich,…  ^^  
+[𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,eghwo,wogo, ĝu𒈬,ĝa𒂷, an'ich, nik, nga 我 < ante.yo  QED!  
+𓅱[𓀀](𓀀) we wo 我 ma म moi,মই,mon,мань, man, мин min,mine,manch,mich,…  ^^  
 𓅱[𓀀](𓀀) ami 𐤠𐤪𐤰 amu 𐊚𐊎𐊒 ẽmu AnI unë  እኔ (ʾəne) أَنَا‎ ʾanā æna אנא‎ inā ܐܢܐ‎ naya an-yo Ente.I [[ante]-I [[AmBi]]  
 
 Ente 𓅱 ĝuĝa𒈬𒂷 𓅱 𐊚𐊎𐊒 ẽmu 𓆂 niǎo 鸟 𓈖𓇋𓅱𓅦  !  
@@ -51,7 +51,7 @@ The following are the personal pronouns of Mehri, an extant language spoken in Y
 person|english|Mehri|EG|IE  
 ------|-------|-----|--|--  
 1st sg. 		|"I" 	|hōh -ī  |𓇋|ich I  
-2nd sg. masc. 	|"you" 	 	|-(A)k  |𓎡|  
+2nd sg. masc. 	|"you" 	 	|-(A)k  |𓎡|kyou?  
 3rd sg. masc. 	|"he" 	 	|-(A)h  |𓆑|he (phy who)  
 3rd sg. fem. 	|"she" 	 	|-(A)s  |𓋴|she  
 1st pl.		 |"we" 	|nḥah -an	|𓈖𓏪|nous uns  
