@@ -13,7 +13,7 @@ C Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U
 [E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) E3a Niger-Congo+Bantu E3b Greek+Lybia E1b1b1b second wave European subclade 3-5% Sopot culture  
 [F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Oman, Pakistan & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) vs µF  
 [G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia & Mesolithic Europe  
-[H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) Eurasia mtDNA  < N  HV Danube+Mesopotamia (Sicily,Jordan)  
+[H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) historic Eurasia, Harappan (Dravidian) mtDNA  < N  HV Danube+Mesopotamia (Sicily,Jordan)  
 [I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK)  
 J Jews J1 Semitic J2 Caucasian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Eurasian founders! Elba⇨Harappa  
 K Costal Kashmir ⇨ Oceania C  
