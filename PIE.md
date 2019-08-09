@@ -8,7 +8,7 @@ Genetic homeland:
 ![image](https://user-images.githubusercontent.com/516118/34798436-5a1743aa-f65c-11e7-94a8-0f7ecaf3addf.png)  
 In other countries the brotherhood of kings formed a superimposed international elite ruling the natives. A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a golden eye implant. 99% of modern [R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) descends from R1a1a (M417), a subclade that clearly expanded from the Bronze Age onwards. R1b Maykop, Mosopotamia, Levant, GB! J2 Tyre, Ray, Elam vs J1 Arab. Admixture of R1a,R1b,J2 moving SE.  
 
-<!-- First wave replaced Mesolithic Europe  G2a was the dominant lineages of Neolithic farmers and herders who migrated from Anatolia to Europe between 9,000 and 6,000 years ago.-⇨  
+<!-- First wave replaced Mesolithic Europe  G2a was the dominant lineages of Neolithic farmers and herders who migrated from Anatolia to Europe between 9,000 and 6,000 years ago.-->  
 
 These genetic traits were carried by the Copper Kings:  
 [G2a](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) First wave replaced [Mesolithic](C1a2) Europe 7k-4k BC. Interesting seaborn(!) pottery in Caucasus 80% Neolithic Anatolia, Iran, Rome G2a-L497 Alps cereal farmers, together/trading with J2a herders:  
@@ -18,10 +18,10 @@ R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/) Second wave: hor
 T2 rare but very Caucasian (+Alps) T1a=semitic shepherds with Scythian G1 and Berber E-V13  
 
 Old lineages C1a2, H2 and I* are virtually extinct anywhere nowadays, and several others are now very rare in Europe (I2c, R1b-V88). G2a-L140 survived in IE elites from Scandinavia to India.  
-<!-- R1b-V88 was already a minority of lybian herders meating first (G2a) wave in western EU  -⇨  
-<!-- Late G2a2a1 : Ötzi  -⇨  
-<!-- mountains provided refuge for G2a tribes after the (other?) Proto-Indo-European speakers invaded Europe -⇨  
-<!-- the highest percentages of G2a today are found in the regions last invaded by R1a and R1b people. Indo-Europeans didn't penetrate into Iberia until 1800 BCE and did not cover the whole peninsula until 1200 BCE, and pockets of G2a survive in particularly isolated areas like the Pyrenees -⇨  
+<!-- R1b-V88 was already a minority of lybian herders meating first (G2a) wave in western EU  -->  
+<!-- Late G2a2a1 : Ötzi  -->  
+<!-- mountains provided refuge for G2a tribes after the (other?) Proto-Indo-European speakers invaded Europe -->  
+<!-- the highest percentages of G2a today are found in the regions last invaded by R1a and R1b people. Indo-Europeans didn't penetrate into Iberia until 1800 BCE and did not cover the whole peninsula until 1200 BCE, and pockets of G2a survive in particularly isolated areas like the Pyrenees -->  
 
 [I1](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml), U2, U4, [U5](https://www.eupedia.com/genetics/unetice_culture.shtml), [H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) OLD Nordic backdrop LBK & Funnel Beaker, with I2 hotspot in Dalmatia  I* Mesolithic 25kBC  
 U4 25% and Corded Ware culture and Catacomb culture  
@@ -29,13 +29,13 @@ HV Danube+Mesopotamia (Sicily,Jordan) almost exclusively!
 [K](https://www.eupedia.com/europe/Haplogroup_K_mtDNA.shtml) Keltic+Göbekli+Palestine!  
 [T](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
 [X](https://www.eupedia.com/europe/Haplogroup_X_mtDNA.shtml) Danube Veneti Greece Anatolia to Iran  
-<!-- [W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Old Finnic -⇨  
-<!-- [V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) EU North Pole, not Finnic ;) -⇨  
+<!-- [W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Old Finnic -->  
+<!-- [V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) EU North Pole, not Finnic ;) -->  
 E1 Natufian, Berber cereal farmers & (later) cattle herders. Closely linked to the diffusion of Afroasiatic languages, none in Anatolia or Iran. E1b1b1b second wave European subclade 3-5% Sopot culture  
 E-V13 European 'founders' diaspora, elite PIE/Jews, quickly spreading. 50% in [Montenegro](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml). up to 10% in Ural, Spain, Slavia 5% Scandinavia, E1b1b1b2a (M123) Anatolean (*after* first Neolithic wave!), Levantine  
-<!-- Lyndon B. Johnson, Larry Page, Albert Einstein & Adolf Hitler ! ;)-⇨  
-<!-- E-V12 in southern Egypt, E-V13 in the Balkans, E-V32 in Somalia, E-V65 on the Mediterranean coast of Africa, and E-M81 in Northwest Africa. -⇨  
-<!-- E1b1b lineages are closely linked to the diffusion of Afroasiatic languages. -⇨  
+<!-- Lyndon B. Johnson, Larry Page, Albert Einstein & Adolf Hitler ! ;)-->  
+<!-- E-V12 in southern Egypt, E-V13 in the Balkans, E-V32 in Somalia, E-V65 on the Mediterranean coast of Africa, and E-M81 in Northwest Africa. -->  
+<!-- E1b1b lineages are closely linked to the diffusion of Afroasiatic languages. -->  
 
 ![](https://user-images.githubusercontent.com/516118/36258177-0cf816e8-125a-11e8-89e9-83f7241fc67c.png)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_R1b_World.png)  
@@ -141,4 +141,4 @@ Like those Corded Ware skeletons, the Yamnaya shared distant kinship with Native
 just as smallpox and other diseases ravaged Native American populations, the plague, once introduced by the first Yamnaya, might have spread rapidly through crowded Neolithic villages.  
 
 When construction of Stonehenge began about 3000 B.C., Britain was inhabited by Neolithic farmers. A millennium later, when it was finished, the Neolithic population had been replaced by descendants of the Yamnaya  
- -⇨  
+ -->  

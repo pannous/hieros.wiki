@@ -33,7 +33,7 @@ The countries surrounding the black sea.
 In 5000BC the **Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture)** pioneered advanced copper technology, in 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artifacts than all other sites of that time combined, turning a formerly egalitarian society into a more violent one lead by an **elite**.  
 
 
-Varna King, Romania ⋍4000BC [R1b-V88](PIE)
+Varna King, Romania ⋍4000BC [R1b-V88](PIE)  
 ![https://user-images.githubusercontent.com/516118/34747926-924bb1ba-f59a-11e7-90ab-0b95a206ff58.png](https://user-images.githubusercontent.com/516118/34747926-924bb1ba-f59a-11e7-90ab-0b95a206ff58.png)  
 
 
