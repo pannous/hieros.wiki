@@ -6,7 +6,7 @@ The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Euro
 Some scientist even connect the Turk language family to the [root of PIE](https://www.nature.com/news/a-turkish-origin-for-indo-european-languages-1.11270)  
 
 Genetically turks are a rather diverse group; the Uzbeks and Kyrgyz are [closely related to Europeans](https://yhaplogroups.wordpress.com/2015/01/12/y-dna-haplogroups-in-turks/), Whereas other groups are dominated by foreign hablogroups. Their old skygod+spirit Tengri
-Kut shows striking similarities to Proto European Theon/Deus as well as Chinese Korean and Japanese Tian.
+Kut shows striking similarities to Proto European Theon/Deus as well as Chinese Korean and Japanese Tian. Of special interest are the Bashkir people(bash "head" and qort "wolf/hero/nation") and Bulgars. Bashkirs worshipped twelve gods: winter, summer, rain, wind, trees, people, horses, water, night, day, death, heaven and earth, the one above all being the sky god.
 
 
 The [case system](  
