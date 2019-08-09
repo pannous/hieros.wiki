@@ -5,6 +5,10 @@ The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Euro
 
 Some scientist even connect the Turk language family to the [root of PIE](https://www.nature.com/news/a-turkish-origin-for-indo-european-languages-1.11270)  
 
+Genetically turks are a rather diverse group; the Uzbeks and Kyrgyz are [closely related to Europeans](https://yhaplogroups.wordpress.com/2015/01/12/y-dna-haplogroups-in-turks/), Whereas other groups are dominated by foreign hablogroups. Their old skygod+spirit Tengri
+Kut shows striking similarities to Proto European Theon/Deus as well as Chinese Korean and Japanese Tian.
+
+
 The [case system](  
 http://laktoz.yogurtcultures.org/?subject=Abbas&case=dative&predicate=A%C5%9F%C4%B1k&perfective=true&whom=third_person_singular) looks exactly like Latin, except for the Possessive case.  
 
