@@ -2,35 +2,35 @@
 
 Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the gates of Sumeria and Egypt, but that they went straight through them. Either by forming the founding brotherhood of the international elite (which is depicted in Egyptian or Armana letters), or at the very least being in continuous strong contact with the ancient superpowers, leaving tremendous marks on all languages of Eurasia [and Egypt](Highlights).  
 
-Genetic studies revolutionize the fields of history and archaeology. While at the end of last century big migration theories (Völkerwanderungen) came largely out of vogue, thanks to revolutionary DNA sequencing techniques, we now know that indeed Neolithic and Chalcolithic founding populations often almost completely replaced their Mesolithic anchestors. An interesting hotspot was around the Black Sea, where the last big replacement wave arose.
+Genetic studies revolutionize the fields of history and archaeology. While at the end of last century big migration theories (Völkerwanderungen) came largely out of vogue, thanks to revolutionary DNA sequencing techniques, we now know that indeed Neolithic and Chalcolithic founding populations often almost completely replaced their Mesolithic anchestors. An interesting hotspot was around the Black Sea, where the last big replacement wave arose.  
 
-![](https://natgeoeducationblog.files.wordpress.com/2015/12/world_map_of_y-dna_haplogroups.png)
+![](https://natgeoeducationblog.files.wordpress.com/2015/12/world_map_of_y-dna_haplogroups.png)  
 
-A Adam @ Africa (west)
-B Pygmy
-C Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) -> Q 
-[D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) China
+A Adam @ Africa (west)  
+B Pygmy  
+C Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) ⇨ Q  
+[D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) China  
 [E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) E3a Niger-Congo+Bantu E3b Greek+Lybia E1b1b1b second wave European subclade 3-5% Sopot culture  
-[F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Oman, Pakistan & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) vs µF
-[G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia & Mesolithic Europe
-[H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) Eurasia mtDNA  < N  HV Danube+Mesopotamia (Sicily,Jordan)
-[I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK)
-J Jews J1 Semitic J2 Caucasian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Eurasian founders! Elba->Harappa
-K Costal Kashmir -> Oceania C
-L Lost 25k BP Harappan (with J2a) Balochistan 28% L mtDNA Eve @ Africa 
-M maternal mitochondrial mtDNA @ India
-N Nordic Sibiria | mtDNA @ Eurasia 
-O Oceania & Ost-Asien
-P Paleo Pakistan -> Q,R 
-Q Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) -> Q 
-[R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-Iran… µR > U
-S mtDNA @Australia
+[F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Oman, Pakistan & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) vs µF  
+[G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia & Mesolithic Europe  
+[H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) Eurasia mtDNA  < N  HV Danube+Mesopotamia (Sicily,Jordan)  
+[I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK)  
+J Jews J1 Semitic J2 Caucasian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Eurasian founders! Elba⇨Harappa  
+K Costal Kashmir ⇨ Oceania C  
+L Lost 25k BP Harappan (with J2a) Balochistan 28% L mtDNA Eve @ Africa  
+M maternal mitochondrial mtDNA @ India  
+N Nordic Sibiria | mtDNA @ Eurasia  
+O Oceania & Ost-Asien  
+P Paleo Pakistan ⇨ Q,R  
+Q Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) ⇨ Q  
+[R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-Iran… µR > U  
+S mtDNA @Australia  
 [T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Tigris&Troy [µT](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) mtDNA Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
-[U] mtDNA @ Gravettian -> U5b Paleolithic Europe U4 25% Corded Ware & Catacomb culture
-V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia (Danube,Jordan) almost exclusively! > K < R
+[U] mtDNA @ Gravettian ⇨ U5b Paleolithic Europe U4 25% Corded Ware & Catacomb culture  
+V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia (Danube,Jordan) almost exclusively! > K < R  
 [V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) EU North Pole, not Finnic ;)  
 [W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Old Finnic  
-[X](https://www.eupedia.com/europe/Haplogroup_X_mtDNA.shtml) Danube Veneti Greece Anatolia to Iran
+[X](https://www.eupedia.com/europe/Haplogroup_X_mtDNA.shtml) Danube Veneti Greece Anatolia to Iran  
 
 
 
