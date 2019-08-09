@@ -1,6 +1,38 @@
-[Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European_language) is the consensus Theory in which many of the commonly spoken languages in the world from English to Hindi derive from one pioneering group of 'settlers' who conquered the world with horses some ⋍5000 years ago.  
+[Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European_language) is the consensus Theory in which many of the commonly spoken languages in the world from English to Hindi derive from pioneering groups of 'settlers' who conquered the world with horses some ⋍5000 years ago.  
 
 Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the gates of Sumeria and Egypt, but that they went straight through them. Either by forming the founding brotherhood of the international elite (which is depicted in Egyptian or Armana letters), or at the very least being in continuous strong contact with the ancient superpowers, leaving tremendous marks on all languages of Eurasia [and Egypt](Highlights).  
+
+Genetic studies revolutionize the fields of history and archaeology. While at the end of last century big migration theories (Völkerwanderungen) came largely out of vogue, thanks to revolutionary DNA sequencing techniques, we now know that indeed Neolithic and Chalcolithic founding populations often almost completely replaced their Mesolithic anchestors. An interesting hotspot was around the Black Sea, where the last big replacement wave arose.
+
+![](https://natgeoeducationblog.files.wordpress.com/2015/12/world_map_of_y-dna_haplogroups.png)
+
+A Adam @ Africa (west)
+B Pygmy
+C Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) -> Q 
+[D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) China
+[E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) E3a Niger-Congo+Bantu E3b Greek+Lybia E1b1b1b second wave European subclade 3-5% Sopot culture  
+[F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Oman, Pakistan & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) vs µF
+[G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia & Mesolithic Europe
+[H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) Eurasia mtDNA  < N  HV Danube+Mesopotamia (Sicily,Jordan)
+[I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK)
+J Jews J1 Semitic J2 Caucasian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Eurasian founders! Elba->Harappa
+K Costal Kashmir -> Oceania C
+L Lost 25k BP Harappan (with J2a) Balochistan 28% L mtDNA Eve @ Africa 
+M maternal mitochondrial mtDNA @ India
+N Nordic Sibiria | mtDNA @ Eurasia 
+O Oceania & Ost-Asien
+P Paleo Pakistan -> Q,R 
+Q Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) -> Q 
+[R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-Iran… µR > U
+S mtDNA @Australia
+[T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Tigris&Troy [µT](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) mtDNA Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
+[U] mtDNA @ Gravettian -> U5b Paleolithic Europe U4 25% Corded Ware & Catacomb culture
+V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia (Danube,Jordan) almost exclusively! > K < R
+[V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) EU North Pole, not Finnic ;)  
+[W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Old Finnic  
+[X](https://www.eupedia.com/europe/Haplogroup_X_mtDNA.shtml) Danube Veneti Greece Anatolia to Iran
+
+
 
 [Indo-European_vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary)  
 
@@ -12,8 +44,8 @@ In other countries the brotherhood of kings formed a superimposed international 
 
 These genetic traits were carried by the Copper Kings:  
 [G2a](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) First wave replaced [Mesolithic](C1a2) Europe 7k-4k BC. Interesting seaborn(!) pottery in Caucasus 80% Neolithic Anatolia, Iran, Rome G2a-L497 Alps cereal farmers, together/trading with J2a herders:  
-[J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Caucasian, Turk, Kura-Araxes, Minoan, Jewish,  Mediteran seafaring civilisations! cattle, goats, wine,oil & metal [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
-R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/) cattle herders, [Ashkenazim](https://en.wikipedia.org/wiki/Genetic_studies_on_Jews#Y-DNA_of_Ashkenazi_Jews)  
+[J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Caucasian, Turk, Kura-Araxes, Minoan, Jewish, Harappan!, Mediteran seafaring civilisations! cattle, goats, wine,oil & metal [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
+R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/) Second wave cattle herders, [Ashkenazim](https://en.wikipedia.org/wiki/Genetic_studies_on_Jews#Y-DNA_of_Ashkenazi_Jews), Chad!  
 R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/) Second wave: horse riders herding cattle  
 T2 rare but very Caucasian (+Alps) T1a=semitic shepherds with Scythian G1 and Berber E-V13  
 
@@ -24,18 +56,12 @@ Old lineages C1a2, H2 and I* are virtually extinct anywhere nowadays, and severa
 <!-- the highest percentages of G2a today are found in the regions last invaded by R1a and R1b people. Indo-Europeans didn't penetrate into Iberia until 1800 BCE and did not cover the whole peninsula until 1200 BCE, and pockets of G2a survive in particularly isolated areas like the Pyrenees -->  
 
 [I1](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml), U2, U4, [U5](https://www.eupedia.com/genetics/unetice_culture.shtml), [H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) OLD Nordic backdrop LBK & Funnel Beaker, with I2 hotspot in Dalmatia  I* Mesolithic 25kBC  
-U4 25% and Corded Ware culture and Catacomb culture  
-HV Danube+Mesopotamia (Sicily,Jordan) almost exclusively!  
 [K](https://www.eupedia.com/europe/Haplogroup_K_mtDNA.shtml) Keltic+Göbekli+Palestine!  
-[T](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
-[X](https://www.eupedia.com/europe/Haplogroup_X_mtDNA.shtml) Danube Veneti Greece Anatolia to Iran  
-<!-- [W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Old Finnic -->  
-<!-- [V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) EU North Pole, not Finnic ;) -->  
-E1 Natufian, Berber cereal farmers & (later) cattle herders. Closely linked to the diffusion of Afroasiatic languages, none in Anatolia or Iran. E1b1b1b second wave European subclade 3-5% Sopot culture  
-E-V13 European 'founders' diaspora, elite PIE/Jews, quickly spreading. 50% in [Montenegro](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml). up to 10% in Ural, Spain, Slavia 5% Scandinavia, E1b1b1b2a (M123) Anatolean (*after* first Neolithic wave!), Levantine  
-<!-- Lyndon B. Johnson, Larry Page, Albert Einstein & Adolf Hitler ! ;)-->  
+
+E1 Natufian, Berber cereal farmers & (later) cattle herders. E1b1b closely linked to the diffusion of Afroasiatic languages, none in Anatolia or Iran. E3 Niger-Congo+Bantu E1b1b1b second wave European subclade 3-5% Sopot culture  
+E3b1 Greek, Egyptian, Kush E-V13 European 'founders' diaspora, elite PIE/Jews, quickly spreading. Balkans 50% in [Montenegro](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml). up to 10% in Ural, Spain, Slavia 5% Scandinavia, E1b1b1b2a (M123) Anatolean (*after* first Neolithic wave!), Levantine  
+<!-- Albert Einstein & Adolf Hitler, Lyndon B. Johnson, Larry Page ! ;)-->  
 <!-- E-V12 in southern Egypt, E-V13 in the Balkans, E-V32 in Somalia, E-V65 on the Mediterranean coast of Africa, and E-M81 in Northwest Africa. -->  
-<!-- E1b1b lineages are closely linked to the diffusion of Afroasiatic languages. -->  
 
 ![](https://user-images.githubusercontent.com/516118/36258177-0cf816e8-125a-11e8-89e9-83f7241fc67c.png)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_R1b_World.png)  
