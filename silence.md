@@ -9,7 +9,8 @@ Prime examples are the modern letters ע 'Ayin and ypsilon for which it is known
 [[υ]] ypsilon and [[ε]] epsilon  
 y'silence and e'silence (interestingly with 'p')  
 
-The PIE 𓃀 'pode' is rendered as [paiyye](https://en.wiktionary.org/wiki/paiyye#Tocharian_B) in Tocharian_B.
+The PIE 𓃀 'pode' is rendered as [paiyye](https://en.wiktionary.org/wiki/paiyye#Tocharian_B) in Tocharian_B.  
+𓂝 𓂋 𓏏 𓄒||jaw| erüü @ Mongolian: эрүү үү=yd
 
 ⲉ-  =	 "be silent toward"  
 
