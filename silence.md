@@ -1,7 +1,15 @@
+Some letters (of the Egyptian syllabary / proto-alphabet) were so much run down through the ages that they turned from assumed complex sounds into consonants into vowels in their derived alphabets/abjads.
+
 see [[𓎼]] Gha [[q]] xeno [[x]] nix [[𓆱]] Acht/Ast<brachio Branch,  
+[[𓇌]] y / ו v / u
+
+Prime examples are the modern letters ע 'Ayin and ypsilon for which it is known that they had some consonant component which was historically lost some centuries ago.
+ע ~ y had original reading gy dj dg gs
 
 [[υ]] ypsilon and [[ε]] epsilon  
 y'silence and e'silence (interestingly with 'p')  
+
+The PIE 𓃀 'pode' is rendered as [paiyye](https://en.wiktionary.org/wiki/paiyye#Tocharian_B) in Tocharian_B.
 
 ⲉ-  =	 "be silent toward"  
 
