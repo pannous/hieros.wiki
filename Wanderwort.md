@@ -19,7 +19,7 @@ ivory 𓇋𓃀𓎛𓄑𓏤 / 𓍋𓃀𓅱𓌟  𓇋:i 𓃀:bv 𓎛:hair 𓏤:y i
 [[𓃭]] lion Löwen ⲗⲉⲱⲛ лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث‎ layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
 
 𓊹𓌢𓈖𓏏𓂋𓊸 incense ⋍ inSenther  
-𓇔𓌽 sugar (su'ger: Süd-Gerste = southern barley/grains)  
+𓇔𓌽 [sugar](https://en.wiktionary.org/wiki/sugar#Translations) (su'ger: Süd-Gerste = southern barley/grains)  
 𓇓𓇗 sesame σησάμη שושמא‎ šūššmā שומשומא‎ šumššumā  Akkadian 𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ literally “oil plant” compound of 𒉌 (/šaman/, “oil”) and 𒌑 (/šammu/, “plant”). ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  
 𓏉  
 
