@@ -6,11 +6,13 @@ Genetic studies revolutionize the fields of history and archaeology. While at th
 
 ![](https://natgeoeducationblog.files.wordpress.com/2015/12/world_map_of_y-dna_haplogroups.png)  
 
+[Haplogroup ABC](https://natgeoeducationblog.files.wordpress.com/2015/12/world_map_of_y-dna_haplogroups.png)  
+
 A Adam @ Africa (west)  
 B Pygmy  
-C Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) ⇨ Q  
+C Kazakh Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) ⇨ Q  
 [D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) China  
-[E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) E3a Niger-Congo+Bantu E3b Greek+Lybia E1b1b1b second wave European subclade 3-5% Sopot culture  
+[E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) Africa E3b Greek+Lybia E1b1b1b 2ⁿᵈ wave European subclade 3-5% Sopot culture  
 [F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Oman, Pakistan & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) vs µF  
 [G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia & Mesolithic Europe  
 [H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) historic Eurasia, Harappan (Dravidian) mtDNA  < N  HV Danube+Mesopotamia (Sicily,Jordan)  
@@ -22,8 +24,8 @@ M maternal mitochondrial mtDNA @ India
 N Nordic Sibiria | mtDNA @ Eurasia  
 O Oceania & Ost-Asien  
 P Paleo Pakistan ⇨ Q,R  
-Q Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) ⇨ Q  
-[R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-Iran… µR > U  
+Q Queer Turk, Inuit, Oceania, Americas  Aurignacian (with N, R + M, U) ⇨ Q1a Huns@EU
+[R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-Iran… µR > U  R0>HV
 S mtDNA @Australia  
 [T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Tigris&Troy [µT](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) mtDNA Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
 [U] mtDNA @ Gravettian ⇨ U5b Paleolithic Europe U4 25% Corded Ware & Catacomb culture  
@@ -89,10 +91,16 @@ The first predynastic mummy in [Gebelein](https://en.wikipedia.org/wiki/Gebelein
 There is a theory suggesting that before 2000 BC, Egyptians were of Caucasoid-European ethnicity. This is supported by the physical anthropology of the oldest mummies that have been found, the busts and statues of several pharaohs and their wives, the colored wall paintings discovered, and the descriptions provided in historical accounts.  
 
 Faces of some conquerers:  
-![](http://www.hs-augsburg.de/⋍harsch/museum/Chronologia/C_a0260/Anchhaf/anchhaf.jpg)  
+![](anchhaf.jpg)  
 ![Statue-of-Hemiun](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Statue-of-Hemiun.jpg/380px-Statue-of-Hemiun.jpg)  
 ![](http://newsimg.bbc.co.uk/media/images/42806000/jpg/_42806109_bust_getty_416.jpg)  
 
+
+There are three main aspects of DNA studies:  
+1. mitochondrial DNA maternal lines don't recombine.   
+2. Y-DNA paternal lines of Y-chromosome don't recombine but reorder.  
+3. Whole genome: each person has up to 2^30 = 1 billion anchestor within 600 years: Everyone is related!  
+4. X-DNA semi conserved: only recombines at corners
 
 [[Moral]]:  
 Famous DNA researcher David [Reich](https://www.theatlantic.com/science/archive/2018/03/ancient-dna-history/554798/?single_page=true) once had German collaborators drop out of a study when the findings seemed to mirror too closely Nazi propaganda about the Aryan race.  
@@ -101,10 +109,12 @@ A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍300
 
 "DNA is doing is it’s forcing the hand of this discussion in archaeology, showing that in fact, major movements of people do occur. They are sometimes sharp and dramatic, and they involve large-scale population replacements over a relatively short period of time."  
 
+
+
 Hitler maybe forever destroyed the opportunity for scientists to have a rational unpolitical discussion about finds like these in Ancient Israel (then called Galilee) : https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html  
 
 Haplogroups of the Egyptian population:  
-![image](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png)  
+![image](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png) 
 
 [Ancient Egyptians were closely related to Anatolian and Neolithic European populations](https://www.nature.com/articles/ncomms15694). Sub-Saharan and Arabian influences only became strong after the fall of the Roman Empire.  
 
@@ -168,3 +178,11 @@ just as smallpox and other diseases ravaged Native American populations, the pla
 
 When construction of Stonehenge began about 3000 B.C., Britain was inhabited by Neolithic farmers. A millennium later, when it was finished, the Neolithic population had been replaced by descendants of the Yamnaya  
  -->  
+
+<!-- Unmixed pure basal populations:
+Arabs (Morocco) Semitic 75% E1b1b	20% J 0% other!
+Arabs (Soqotra) 85% J
+R1b in Near East: 40% Jordan Dead Sea! 32% Armenians 30% Sephardic Jews 30% Assyrians (Iran) 
+R1a Baloch:28% Iran 20%
+U4 Saami 60% U4 30% V (not HV)
+ -->

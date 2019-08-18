@@ -88,6 +88,8 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2 two  𓏮  T+𓏮=TWO 𐠰𓏮=𐠱=TU@Cypriot!  
 2	DVAł 𓈋 	dual duo dos 2 tal valley  
 2	Shatwom 𓍏	𓈙𓍃  שְׁתַּיִם	sTwomn 𐎘𐎐𐎎  
+2 šphēr~zweier 	2er 𓏮𓏌𓏛 ϣⲫⲏⲣ/ϣⲃⲏⲣ šphēr sõber sepra[n] sfer.on (friend…) <> 2st=dost 2er seura care cara kaaro ընկեր ənker
+2 swo 𓏮𓏌𓏛 सुहृद suhṛda सखि sakhi second (friend) साथी sāthī zweiter 𓏮𓏌𓏛 ϣⲫⲏⲣ > zweier 2er 
 2	twya 亚   ? 丫yā:fork  
 2 tawi 𓈇 dawlant(AR)=state vs län.[[DER|𓇾]]  
 2 men 𒋰𒈫 MIN 门 門 mén zusammen [𓊃](𓊃)  𒋰dab double  
