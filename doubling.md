@@ -4,6 +4,9 @@ Unlike German, which has a similar rule, the whole word or syllable is repeated,
 
 𓎡 𓏏 𓎡 𓏏 quiet!  quuiieet vs cutcut / chute.chute
 
+somehow this doubling also encourages a 'ti'/'[di](dual)' syllable :  
+𓈖 𓆓 𓊃 𓆓 𓊃 𓊮||burn|incendiar ?
+
 no more evidence? => delete this hypothesis
 
 𓅓𓂝𓅓𓂝𓄛 MaMa <> 马⻢ καμηλοπάρδαλις kamēlopárdalis Kamel-Pferd@Afrikaans
