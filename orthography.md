@@ -1,5 +1,7 @@
 ## [[doubling]]
 
+It appears that the duplication of letters served to indicate full/prolongued/[special](doubling) pronunciation:
+
 ## consonant combination
 Similar to greek there seem to be inconsequential consonant combination rules (or sound shifts after writing) :
 
