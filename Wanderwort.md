@@ -17,6 +17,7 @@ some prominent examples are:
 𓐍 [karon](𓐍) 𓎡𓄿𓅱 gray-green  
 ivory 𓇋𓃀𓎛𓄑𓏤 / 𓍋𓃀𓅱𓌟  𓇋:i 𓃀:bv 𓎛:hair 𓏤:y ibhairy⋍ivory  
 [[𓄛]][[𓄜]] [[der]] θηρίον/Tier/deer/δέρμα/derma/עוֹר/тиреtire/leather  
+𓆓 𓈖 𓏏 dent / [zahn](https://en.wiktionary.org/wiki/tooth#Translations) Nager nga.chǐ[n] (tooth)  
 
 𓎼 𓎛 𓋴 𓃲 gazelle ⇔ gracil = غ ز ل‎ ḡ-z-l  
 𓋴 𓂋 𓏮 𓃱 giraffe ( 𓋴 as soft Γ gamma like in 'gym' 'giro italia' … )
