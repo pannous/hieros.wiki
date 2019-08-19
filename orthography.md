@@ -22,7 +22,7 @@ Similar to greek there seem to be inconsequential consonant combination rules (o
 
 𓈖 𓆑 𓏏 𓊡 𓏲||breath, wind|νφnt = nVent: wind ⇔ ƥnοė / νφ=v νβ=b νπ,μπλε=blue blow see greek! ++++
 𓈖 𓊪 𓂋 𓏏 𓈀 𓏥||brim (of well), flat slab, basis|1-Brett ++?
-
+𓎟 ⲛⲓⲃⲉⲛ = PAN 𓃀𓅱𓎟 𓀀 𓏥 𓁐   <> 𓋞 Nubian Nobel Nippon 𓇳
 𓆑 𓏏 𓏏 𓍢||lint|Fussel !! +++ DE
 
 some advice to the Egyptians scribe: doubling an ambiguous syllable does not make it less ambiguous: nN or mM   
