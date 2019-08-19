@@ -8,9 +8,12 @@ Unlike German, which has a similar rule, the whole word or syllable is repeated,
 somehow this doubling also encourages a 'ti'/'[di](dual)' syllable :  
 𓈖 𓆓 𓊃 𓆓 𓊃 𓊮||burn|incendiar ?  
 𓈖 𓇋 𓈖 𓇋 Greeting! namasTe na.du
+𓈖 𓊪 𓈖 𓊪 𓏏 𓋳||hem|Naht 
 
-
-no more evidence? => delete this hypothesis
+𓈖 𓌰 𓈖 𓅓 𓌰 𓅓 𓂻||quake, quiver, go to and fro|meander < nean.Mean.do
+𓏠 𓈖 𓏠 𓈖 𓂻||(earth)quake|meander vs ⇔ za‘za‘a : quake @AR
+𓏠 𓈖 𓏠 𓈖 𓂻||be shifted (of boundary)|mWander <> move
+𓏠 𓈖 𓏠 𓈖 𓂻||move quickly (of person), move about (of army)|moving
 
 𓅓𓂝𓅓𓂝𓄛 MaMa <> 马⻢ καμηλοπάρδαλις kamēlopárdalis Kamel-Pferd@Afrikaans
 𓅓𓂝𓅓𓂝𓄛 shiraapher=𓋴𓂋𓃱 ? [mirrored](mirrored) and [𓄛](𓄛)shir(kan) and 𓅓br and doubling  
