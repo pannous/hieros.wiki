@@ -1,0 +1,1 @@
+[[𓇛]] niedrig nichtig 𓈖𓐍[[𓅪]] micro niou
