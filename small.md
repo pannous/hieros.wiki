@@ -1,1 +1,1 @@
-[[𓇛]] niedrig nichtig 𓈖𓐍[[𓅪]] micro niou
+[[𓇛]] niedrig nichtig 𓈖𓐍[[𓅪]] micro 鸟 niao3 𓅪 negrid 𓈖𓌰𓅓𓁌 dwarf 'Miniman'
