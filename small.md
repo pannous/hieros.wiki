@@ -13,4 +13,4 @@ other words for small:
 
 [𓎡](𓎡)𓏏𓏏𓅪 _petit<pott పొట్టి poṭṭi 𓎡ƒ
 
-nizar@Persian nikkā@Punjabi nicu@Sicilian => consistent with [[PIE]] genes in Egypt
+𓈖𓐍𓅪 nizar@Persian nikkā@Punjabi nicu@Sicilian => consistent with [[PIE]] genes in Egypt
