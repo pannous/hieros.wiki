@@ -3,3 +3,5 @@
 
 Words which are more corrupted in Latin, thus derived from Goth(Germanic) or Slavic:  
 𓎛 𓅱 𓂝 𓅪||short   -vål|khuor : court/kurz/short/кратъкъ (kratŭkŭ)  vs lat: art  
+
+opa,abo > avus (grand-father) <> 𓇋 𓏏 𓆑 𓀀
