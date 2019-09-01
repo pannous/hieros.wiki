@@ -2,12 +2,13 @@
 
 scales@scallop ⇔ 𓄋 1. open 2. devide vs *(s)kelH  
 
-|glyph|phon|meaning|note|
-|-----|----|-------|----|
-𓊪 𓈎 𓏏 𓂂||shell (of turtle, of skull)|bokrá@Nepal petxina pˀatˀyan@ARM parsteha@HITTI blaosc 
-𓊪 𓈎 𓏏 𓂂||shell (of turtle, of skull)|贝壳 bèiké 𓈎.𓊪 car.pa>… !! खोल kuori [[CORI]]! kónxa pū
-𓊪 𓈎 𓏏 𓂂||shell (of turtle, of skull)|па́шка (cara)páška па́нцыр páncyr panssari karp~𓈎𓊪 kilpi 
-𓊪 𓈎 𓏏 𓂂||shell|skull:penglog@Welsh puŋkluw bræg(en)panne pūniu por'cek bü 'esür
+|glyph|meaning|note|
+|---------|-------|----|
+𓊪 𓈎 𓏏 𓂂|shell|shell (of turtle, of skull)
+𓊪 𓈎 𓏏 𓂂|shell|bokrá@Nepal petxina pˀatˀyan@ARM parsteha@HITTI blaosc 
+𓊪 𓈎 𓏏 𓂂|shell|贝壳 bèiké 𓈎.𓊪 car.pa>… !! खोल kuori [[CORI]]! kónxa pū
+𓊪 𓈎 𓏏 𓂂|shell|па́шка (cara)páška па́нцыр páncyr panssari karp~𓈎𓊪 kilpi 
+𓊪 𓈎 𓏏 𓂂|shell|skull:penglog@Welsh puŋkluw bræg(en)panne pūniu por'cek bü 'esür
 
 
 sea-shell  𓇋 𓈖 𓂋 𓊌 𓈖 𓂋 𓏤 𓈗  
