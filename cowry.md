@@ -1,6 +1,6 @@
 𓆩 **Cowry** < car.pu / bũy.car > cal **[[shell]]** vs crunch **concha**
 
-cleanest form: Polish: **skorupa** <> [[𓆣]][[𓆫]]
+cleanest form: Polish: **skorupa** <> [[𓆣]][[𓆫]]🦀
 
 Albanian: guaskë (sq) f  
 Azerbaijani: qabıq (az)  
