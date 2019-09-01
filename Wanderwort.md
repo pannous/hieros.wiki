@@ -25,7 +25,7 @@ ivory 𓇋𓃀𓎛𓄑𓏤 / 𓍋𓃀𓅱𓌟  𓇋:i 𓃀:bv 𓎛:hair 𓏤:y i
 𓆙 sNake 𓈖 𓇋 𓎡 𓆙 नाग nāga נחש‎ nâħâš nake/nyóka/…@ BANTU!
 𓆙 Natter 𓈖 𓂝 𓅱 𓆙 Nun@Arab < 蟒 mǎng > могой  งู ŋuu nau*<>mar@sumer
 
-𓋴 𓐟 𓄿 𓇋 𓂋 𓌗 𓀜||need|ضرورت‎ (zarurat), צורך \ צֹרֶךְ‎ tsórekh from Arabic ضَرُورَة‎ (ḍarūra) darben bedürfen
+𓋴 𓐟 𓄿 𓇋 𓂋 𓌗 𓀜||need|ضرورت‎ zarurat@PERs צורך \ צֹרֶךְ‎ tsórekh ضَرُورَة‎ ḍarūra@AR darben bedürfen tarve@FIN
 
 𓏉  
 
