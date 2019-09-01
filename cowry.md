@@ -1,4 +1,65 @@
-𓆩 **Cowry**  
+𓆩 **Cowry** < car.pu / bu.car > cal [[shell]] vs concha
+
+Albanian: guaskë (sq) f  
+Azerbaijani: qabıq (az)  
+Belarusian: чарапа́шка f (čarapáška), па́нцыр m (páncyr)  
+Bulgarian: черупка (bg) f (čerupka)  
+Catalan: closca (ca) f, conquilla (ca) f, conxa f  
+Mandarin: 貝 (zh), 贝 (zh) (bèi), 貝殼 (zh), 贝壳 (zh) (bèiké)  
+Cornish: krogen f  
+Czech: krunýř (cs) m (of crustaceans)  
+Danish: skal (da) c, muslingeskal  
+Esperanto: konko  
+Estonian: koor (et), karp (et) (of a mollusc), koda (of a mollusc), kilp (of an arthropod or a turtle)  
+Finnish: kuori (fi), kilpi (fi), panssari (fi) (from thinnest to thickest)  
+French: coquille (fr) f, coquillage (fr) m  
+Galician: cuncha f  
+Hawaiian: pūpū, pū, ʻolē  
+Hindi: खोल (hi) f (khol)  
+Hungarian: kagyló (hu)  
+Icelandic: skel (is) f  
+Indonesian: kerang (id)  
+Irish: sliogán (ga) m  
+Italian: conchiglia (it) f  
+Japanese: 殻 (ja) (から, kara), 貝殻 (ja) (かいがら, kaigara)  
+Kabuverdianu: kónxa  
+Kazakh: бақалшық (baqalşıq), қабыршақ (qabırşaq), қабық (kk) (qabıq)  
+Khmer: ខ្យង (km) (khyɑɑng)  
+Korean: 조가비 (ko) (jogabi), 조개 (ko) (jogae)
+	Arabic: صَدَفَة‎ (ar) f (ṣadafa)  
+Kyrgyz: раковина (ky) (rakovina), кабык (ky) (kabık)  
+Lao: ກະດອງ (ka dǭng)  
+Latvian: čaula f  
+Lithuanian: kriauklė f  
+Luxembourgish: Schuel f  
+Macedonian: школка f (školka)  
+Manx: bleayst f  
+Maori: anga, kota  
+Mongolian: дун (mn) (dun)  
+Navajo: atsʼaʼ  
+Norman: êcale f  
+Northern Sami: skálžu  
+Norwegian: skjell  
+Old English: sċiell f  
+Persian: صدف‎ (fa) (sadaf), شنج‎ (fa) (šonj)  
+Polish: skorupa (pl) f  
+Portuguese: concha (pt) f  
+Quechua: mayt'una  
+Romanian: scoică (ro) f, cochilie (ro) f  
+Russian: ра́ковина (ru) f (rákovina) (of a mollusc), раку́шка (ru) f (rakúška), ра́кушка (ru) f (rákuška), па́нцирь (ru) m (páncirʹ) (of an arthropod or a turtle)  
+Scottish Gaelic: cochall m  
+Serbo-Croatian: Cyrillic: шко̑љка f Roman: škȏljka (sh) f
+Slovak: ulita f, pancier m (of an arthropod or a turtle), lastúra f  
+Slovene: školjka (sl) f (of a mollusc), oklep (sl) m (of an athropod, turtle)  
+Spanish: concha (es) f  
+Swedish: skal (sv) n  
+Tajik: садаф (sadaf)  
+Thai: กระดอง (th) (grà-dɔɔng), เปลือก (th) (bplʉ̀ʉak)  
+Turkish: kabuk (tr)  
+Turkmen: gabyk  
+Ukrainian: черепа́шка f (čerepáška), па́нцер m (páncer), па́нцир m (páncyr)  
+Welsh: cragen (cy) f  
+
 
 Used to make beads for at least 9,000 years, initially used as ornamentation, rather than as money.  
 
