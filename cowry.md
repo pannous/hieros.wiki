@@ -14,7 +14,7 @@ Estonian: **koor** (et), **karp** (et) (of a mollusc), koda (of a mollusc), kilp
 Finnish: **kuori** (fi), kilpi (fi), **panssari** (fi) (from thinnest to thickest)  
 French: coquille (fr) f, coquillage (fr) m  
 Galician: cuncha f  
-Hawaiian: pūpū, **pū**
+Hawaiian: pūpū, **pū**  
 Hindi: खोल (hi) f (**khol**)  
 Hungarian: kagyló (hu)  
 Icelandic: skel (is) f  
