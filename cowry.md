@@ -1,4 +1,4 @@
-𓆩 **Cowry** < car.pu / bu.car > cal [[shell]] vs concha
+𓆩 **Cowry** < car.pu / bũy.car > cal [[shell]] vs concha
 
 Albanian: guaskë (sq) f  
 Azerbaijani: qabıq (az)  
