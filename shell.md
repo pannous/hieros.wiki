@@ -1,4 +1,4 @@
-shell shelter shield https://en.wiktionary.org/wiki/shoulder#English [Good Linguistics](Good Linguistics)  
+𓆩shell shelter shield https://en.wiktionary.org/wiki/shoulder#English [Good Linguistics](Good Linguistics)  
 
 scallop ⇔ 𓄋 1. open 2. devide vs *(s)kelH  
 
