@@ -1,6 +1,6 @@
-𓆩shell shelter shield https://en.wiktionary.org/wiki/shoulder#English [Good Linguistics](Good Linguistics)  
+𓆩 [[shell]] shelter shield https://en.wiktionary.org/wiki/shoulder#English [Good Linguistics](Good Linguistics)  
 
-scallop ⇔ 𓄋 1. open 2. devide vs *(s)kelH  
+scales@scallop ⇔ 𓄋 1. open 2. devide vs *(s)kelH  
 
 sea-shell  𓇋 𓈖 𓂋 𓊌 𓈖 𓂋 𓏤 𓈗  
 1) petra-naur² (stone (of) water) !  𓇋 as pter (feather)  
