@@ -39,7 +39,6 @@ Old English: sċiell f
 Persian: صدف‎ (fa) (sadaf), شنج‎ (fa) (šonj)  ~ concha
 Polish: skorupa (pl) f  
 Portuguese: concha (pt) f  
-Quechua: mayt'una  
 Romanian: scoică (ro) f, cochilie (ro) f  
 Russian: ра́ковина (ru) f (rákovina)  па́нцирь (ru) m (**páncirʹ**) (of an arthropod or a turtle)  
 Scottish Gaelic: cochall m  
