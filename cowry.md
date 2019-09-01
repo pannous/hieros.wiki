@@ -24,7 +24,7 @@ Japanese: 殻 (ja) (から, **kara**), 貝殻 (ja) (かいがら, kaigara)
 Kabuverdianu: kónxa  
 Kazakh: бақалшық (baqalşıq), қабыршақ (qabırşaq), қабық (kk) (**qabı**q)  
 Khmer: ខ្យង (km) (**khyɑ**ɑng)  
-Korean: 조가비 (ko) (jo**gabi**), 조개 (ko) (jogae)
+Korean: 조가비 (ko) (jo**gabi**), 조개 (ko) (jogae)  
 Kyrgyz: кабык (ky) (**kabı**k)  
 Lao: ກະດອງ (**ka** dǭng) <> дун (mn) (dun)
 Latvian: **čaula** f  
