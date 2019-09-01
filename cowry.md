@@ -1,5 +1,7 @@
 𓆩 **Cowry** < car.pu / bũy.car > cal **[[shell]]** vs crunch **concha**
 
+cleanest form: Polish: **skorupa** <> [[𓆣]][[𓆫]]
+
 Albanian: guaskë (sq) f  
 Azerbaijani: qabıq (az)  
 Belarusian: чарапа́шка f (**čarapá**ška), па́нцыр m (**páncyr**)  
@@ -37,7 +39,7 @@ Northern Sami: skálžu
 Norwegian: skjell  
 Old English: sċiell f  
 Persian: صدف‎ (fa) (sadaf), شنج‎ (fa) (šonj)  ~ concha
-Polish: skorupa (pl) f  
+Polish: **skorupa** (pl) f  
 Portuguese: concha (pt) f  
 Romanian: scoică (ro) f, cochilie (ro) f  
 Russian: ра́ковина (ru) f (rákovina)  па́нцирь (ru) m (**páncirʹ**) (of an arthropod or a turtle)  
