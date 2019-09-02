@@ -1,0 +1,16 @@
+𓈖 𓆓 𓋴 𓅪 niedjes nichtig [[𓂜]] niedlich niedrig nidari #NDM nizar@P nikkā nicu 𓈖𓐍𓅪 (small) mikra!  
+
+𓈖 𓐍 [[𓅪]] micro 鸟 niao3 𓅪 negrid 𓈖𓌰𓅓[[𓁌]] dwarf 'Miniman'  
+<> [[𓇛]] Naschen? núkc̷=sweet  
+
+other words for small:
+
+[𓎡](𓎡)𓏏𓏏[𓅪](𓅪) cute, छोटा choṭā, short, کوچک kuchak, culittle  
+[𓎡](𓎡)𓏏𓏏[𓅪](𓅪) kurz, குறு kuru[de] [𓎡](𓎡)𓏏𓏏[𓅪](𓅪), 𒆸 gud8 <> [[cut]]  
+[𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on
+
+𓇛 Schote/छोटा choṭā/short/shao/少/cha/小xiao  
+
+[𓎡](𓎡)𓏏𓏏𓅪 _petit<pott పొట్టి poṭṭi 𓎡ƒ
+
+𓈖𓐍𓅪 nizar@Persian nikkā@Punjabi nicu@Sicilian => consistent with [[PIE]] genes in Egypt

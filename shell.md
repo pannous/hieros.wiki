@@ -1,6 +1,19 @@
-shell shelter shield https://en.wiktionary.org/wiki/shoulder#English [Good Linguistics](Good Linguistics)  
+𓆩 [[shell]] shelter shield [shoulder](https://en.wiktionary.org/wiki/shoulder#English) [[Good Linguistics]]  
 
-scallop ⇔ 𓄋 1. open 2. devide vs *(s)kelH  
+scales@scallop ⇔ 𓄋 1. open 2. devide vs *(s)kelH  
+
+|glyph|meaning|note|
+|---------|-------|----|
+𓊪 𓈎 𓏏 𓂂|shell|shell (of turtle, of [[skull]])
+𓊪 𓈎 𓏏 𓂂|shell|bokrá@Nepal petxina pˀatˀyan@ARM parsteha@HITTI blaosc 
+𓊪 𓈎 𓏏 𓂂|shell|贝壳 bèiké 𓈎.𓊪 car.pa>… !! खोल kuori [[cowry]]! kónxa pū
+𓊪 𓈎 𓏏 𓂂|shell|па́шка (cara)páška па́нцыр páncyr panssari karp~𓈎𓊪 kilpi 
+𓊪 𓈎 𓏏 𓂂|shell|skull:penglog@Welsh puŋkluw bræg(en)panne pūniu por'cek bü 'esür
+𓊪 𓈎 𓇋 𓇋 𓏏 𓊌|potsherd|~ 𓊪𓏏.𓈎𓇋𓇋𓏏 ++ 𓊪=pad QED padellàs  
+𓊪 𓅮 𓊃 𓏋|water pot|POTha > Wasser Fass flask
+𓊪 𓅮 𓄿 𓈎 𓏏 𓆁 𓂂|potsherd| air𓅮pod 𓊪𓅮𓄿𓏏  
+𓊪 𓅮 𓄿 𓈎 𓏏 𓂂|shell|skull: pealuu!^^ pr̃ʸa lovaža 𓊪 𓈎 𓏏 𓂂  
+
 
 sea-shell  𓇋 𓈖 𓂋 𓊌 𓈖 𓂋 𓏤 𓈗  
 1) petra-naur² (stone (of) water) !  𓇋 as pter (feather)  
@@ -38,7 +51,70 @@ MuCels myKe'ⲥ ⲙⲓⲁⲕⲏⲥ ??
 ⲕⲏⲥ (q) ↔ ⲕⲱⲥ 	 to dress  
 ⲁⲕⲏⲥ 	 	m. girdle, breeches  
 
-ⲙⲓⲁⲕⲏⲥ 	 	pl. shells, pearl-shells  
+ⲙⲓⲁⲕⲏⲥ 	 	pl. shells, pearl-shells   MUSCHEL
 
+# [[Cowry]]
+CORI < pũ.car / car.pu = (s)kal skull / shell <> cranial koncha Geröll
+  
+Albanian: guaskë (sq) f  
+Armenian: խեցի (hy) (xecʿi), պատյան (hy) (patyan)  
+Azerbaijani: qabıq (az)  
+Belarusian: чарапа́шка f (čarapáška), па́нцыр m (páncyr)  
+Bulgarian: черупка (bg) f (čerupka)  
+Catalan: closca (ca) f, conquilla (ca) f, conxa f  
+Mandarin: 貝 (zh), 贝 (zh) (bèi), 貝殼 (zh), 贝壳 (zh) (bèiké)  
+Cornish: krogen f  
+Czech: krunýř (cs) m (of crustaceans)  
+Danish: skal (da) c, muslingeskal  
+Esperanto: konko  
+Estonian: koor (et), karp (et) (of a mollusc), koda (of a mollusc), kilp (of an arthropod or a turtle)  
+Finnish: kuori (fi), kilpi (fi), panssari (fi) (from thinnest to thickest)  
+French: coquille (fr) f, coquillage (fr) m  
+Galician: cuncha f  
+Hawaiian: pūpū, pū, ʻolē  
+Hindi: खोल (hi) f (khol)  
+Hungarian: kagyló (hu)  
+Icelandic: skel (is) f  
+Indonesian: kerang (id)  
+Irish: sliogán (ga) m  
+Italian: conchiglia (it) f  
+Japanese: 殻 (ja) (から, kara), 貝殻 (ja) (かいがら, kaigara)  
+Kabuverdianu: kónxa  
+Kazakh: бақалшық (baqalşıq), қабыршақ (qabırşaq), қабық (kk) (qabıq)  
+Khmer: ខ្យង (km) (khyɑɑng)  
+Korean: 조가비 (ko) (jogabi), 조개 (ko) (jogae)
+Kyrgyz: раковина (ky) (rakovina), кабык (ky) (kabık)  
+Lao: ກະດອງ (ka dǭng)  
+Latvian: čaula f  
+Lithuanian: kriauklė f  
+Luxembourgish: Schuel f  
+Macedonian: школка f (školka)  
+Manx: bleayst f  
+Maori: anga, kota  
+Mongolian: дун (mn) (dun)  
+Navajo: atsʼaʼ  
+Norman: êcale f  
+Northern Sami: skálžu  
+Norwegian: skjell  
+Old English: sċiell f  
+Persian: صدف‎ (fa) (sadaf), شنج‎ (fa) (šonj)  
+Polish: skorupa (pl) f  
+Portuguese: concha (pt) f  
+Quechua: mayt'una  
+Romanian: scoică (ro) f, cochilie (ro) f  
+Russian: ра́ковина (ru) f (rákovina) (of a mollusc), раку́шка (ru) f (rakúška), ра́кушка (ru) f (rákuška), па́нцирь (ru) m (páncirʹ) (of an arthropod or a turtle)  
+Scottish Gaelic: cochall m  
+Cyrillic: шко̑љка f  
+Roman: škȏljka (sh) f
+Slovak: ulita f, pancier m (of an arthropod or a turtle), lastúra f  
+Slovene: školjka (sl) f (of a mollusc), oklep (sl) m (of an athropod, turtle)  
+Spanish: concha (es) f  
+Swedish: skal (sv) n  
+Tajik: садаф (sadaf)  
+Thai: กระดอง (th) (grà-dɔɔng), เปลือก (th) (bplʉ̀ʉak)  
+Turkish: kabuk (tr)  
+Turkmen: gabyk  
+Ukrainian: черепа́шка f (čerepáška), па́нцер m (páncer), па́нцир m (páncyr)  
+Welsh: cragen (cy) f
 
 
