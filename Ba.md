@@ -1,11 +1,11 @@
-𓅽 Ba bird bard Bote 魄 	po4 псэ psă  
+𓅽 Ba bird bard breath Bote 魄 	po4 псэ psă  
 
 ψυχή рух rux өрәк ruh रूह rūh רוחא‎ rūħā (Ruhe/Rauch) Ruhen ラマ rama arima psyche (soul)  
 
 ψυruħ ⋍ spirit ⇔ πυρό pyro fire? ⇔ Rauch  
 
-alma ánima  आत्मन् ātmán Atmen ⇔ نفس‎ nafs ነፍስ 𓂉 нафс 넋 neok 𓆑𓈖𓆓𓐩𓂉 nose ǃnáã-sé נְשָׁמָה‎ noshamá  
-Athem ánimal ⇔ néfish נֶפֶשׁ‎  
+alma ánima आत्मन् ātmán Atmen ആത്മാവു് ātmāvŭŭ Atem  ⇔ نفس‎ nafs ነፍስ 𓂉 нафс 넋 neok 𓆑𓈖𓆓𓐩𓂉 nose ǃnáã-sé נְשָׁמָה‎ noshamá  
+ánimal ⇔ néfish נֶפֶשׁ‎  
 ᎠᏓᎾᏔ adanata ⇔ athenaten?  
 
 душа́ dušá(l) სული suli soul 𐍃𐌰𐌹𐍅𐌰𐌻𐌰 saiwala suflet чон 얼 סeol душа́ dušá dösen?  
