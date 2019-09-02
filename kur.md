@@ -28,7 +28,8 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER
 [𓊖](𓊖) Gorod 𓊖𓏏𓏤 ⋍ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [[ting]])  
 [𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
 [𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
-[𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis Gyros circle chariot > 𐃏 ROTA/[[Ratha]]  
+[𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis 𒄥 kurru كُرَة‎ kura@AR! кура کره‎ kore Gyros şar chariot > 𐃏 ROTA/[[Ratha]]  
+[𓐍](𓐍)[[𓇳]] Circle Kugel 𒄥 GUR गोला golyó គោល kool ку́ля f kúlja 구 gu globus globula <> ball
 [[𓊖]] car गाड़ी gāṛī कार kār < cart vs sledges 𓌞[[𓍃]]. Modern 𓌝 chariots arriving in the Third Intermediate  
 [[𓐍]] gray grau char kara  > coal [[colors]] kala كحال‎ хура chrome [[𓆎]] chemie 𓆏 nigra qerner שְׁחֹרָה‎ sh'khorá  
 [[𓎡]] carafe غُرْفَة‎ ḡurfa غَرَفَ‎ ḡarafa شَرَاب‎ šarāb => sirup(soup), jar, your, cap>ap=आप 𓎸𓃝 𓎸𓅓𓏲  
@@ -77,7 +78,7 @@ current
 [[𓁷]] Geber G-B-R ⇔ C-P-R-t Super Duper > Cyber > Hyper > Über > [[para]],pro,vor,fore, 𓁷 [[VIR]]  [[Super]] roots  
 [[𓂋]] core/corn/grain ⇨ ghair עִיר ⇨ UR ⇨ 'R' ⇔ (pi)rinç, oriz, rice चावल 쌀 ≠ [[saat]]  
 [[𓆉]] 🐢  ⿔⻲⻳甲羅 (こうら, kōra) 🐚 殻 から kara 甲! < carapace чарапа́шка čarapáška κέλυφος < [[care]] [[guard]]  
-[[𓆩]] [[cowry]] [[cover]] ⇨ 💳 Credit Card  
+[[𓆩]] [[cowry]] kuori koor karp kilp skallop [[shell]] [[cover]] ⇨ 💳 Credit Card  
 
 𓐍𓂋/𓎼𓂋 car gar cause core > और and/or for gar>ja  
 𓌨 KUR 𒆠 country, lower 𓌨, down below kar-dan  
