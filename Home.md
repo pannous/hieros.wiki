@@ -65,7 +65,7 @@ Some context of this urbanization can be explored in the paper the [Kurgan Coppe
 If nothing else, the little introduction above demonstrates how well the world was connected even before the building of the pyramids. Proto-Indo-Europeans are sometimes treated as if they stopped at the gates of the superpowers of the time (Sumeria, Susa and Egypt) and had little or nothing to do with its elite. Nothing could be further from the truth.  
 
 [Haplogroups](PIE) of the Egyptian population:  
-![image](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png) 
+![image](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png)  
 
 [Ancient Egyptians were closely related to Anatolian and Neolithic European populations](https://www.nature.com/articles/ncomms15694). Sub-Saharan and Arabian influences only became strong after the fall of the Roman Empire.  
 

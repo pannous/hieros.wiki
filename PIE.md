@@ -24,8 +24,8 @@ M maternal mitochondrial mtDNA @ India
 N Nordic Sibiria | mtDNA @ Eurasia  
 O Oceania & Ost-Asien  
 P Paleo Pakistan ⇨ Q,R  
-Q Queer Turk, Inuit, Oceania, Americas  Aurignacian (with N, R + M, U) ⇨ Q1a Huns@EU
-[R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-Iran… µR > U  R0>HV
+Q Queer Turk, Inuit, Oceania, Americas  Aurignacian (with N, R + M, U) ⇨ Q1a Huns@EU  
+[R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-Iran… µR > U  R0>HV  
 S mtDNA @Australia  
 [T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Tigris&Troy [µT](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) mtDNA Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
 [U] mtDNA @ Gravettian ⇨ U5b Paleolithic Europe U4 25% Corded Ware & Catacomb culture  
@@ -97,10 +97,10 @@ Faces of some conquerers:
 
 
 There are three main aspects of DNA studies:  
-1. mitochondrial DNA maternal lines don't recombine.   
+1. mitochondrial DNA maternal lines don't recombine.  
 2. Y-DNA paternal lines of Y-chromosome don't recombine but reorder.  
 3. Whole genome: each person has up to 2^30 = 1 billion anchestor within 600 years: Everyone is related!  
-4. X-DNA semi conserved: only recombines at corners
+4. X-DNA semi conserved: only recombines at corners  
 
 [[Moral]]:  
 Famous DNA researcher David [Reich](https://www.theatlantic.com/science/archive/2018/03/ancient-dna-history/554798/?single_page=true) once had German collaborators drop out of a study when the findings seemed to mirror too closely Nazi propaganda about the Aryan race.  
@@ -114,7 +114,7 @@ A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍300
 Hitler maybe forever destroyed the opportunity for scientists to have a rational unpolitical discussion about finds like these in Ancient Israel (then called Galilee) : https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html  
 
 Haplogroups of the Egyptian population:  
-![image](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png) 
+![image](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png)  
 
 [Ancient Egyptians were closely related to Anatolian and Neolithic European populations](https://www.nature.com/articles/ncomms15694). Sub-Saharan and Arabian influences only became strong after the fall of the Roman Empire.  
 
@@ -179,10 +179,10 @@ just as smallpox and other diseases ravaged Native American populations, the pla
 When construction of Stonehenge began about 3000 B.C., Britain was inhabited by Neolithic farmers. A millennium later, when it was finished, the Neolithic population had been replaced by descendants of the Yamnaya  
  -->  
 
-<!-- Unmixed pure basal populations:
-Arabs (Morocco) Semitic 75% E1b1b	20% J 0% other!
-Arabs (Soqotra) 85% J
-R1b in Near East: 40% Jordan Dead Sea! 32% Armenians 30% Sephardic Jews 30% Assyrians (Iran) 
-R1a Baloch:28% Iran 20%
-U4 Saami 60% U4 30% V (not HV)
- -->
+<!-- Unmixed pure basal populations:  
+Arabs (Morocco) Semitic 75% E1b1b	20% J 0% other!  
+Arabs (Soqotra) 85% J  
+R1b in Near East: 40% Jordan Dead Sea! 32% Armenians 30% Sephardic Jews 30% Assyrians (Iran)  
+R1a Baloch:28% Iran 20%  
+U4 Saami 60% U4 30% V (not HV)  
+ -->  

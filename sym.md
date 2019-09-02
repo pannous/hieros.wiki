@@ -1,2 +1,2 @@
-[[𓊃]] cym sym zam سَوِيًّا‎ sawiyyan
+[[𓊃]] cym sym zam سَوِيًّا‎ sawiyyan  
 [[𓋉]] cym Khmn Khem=Min com  

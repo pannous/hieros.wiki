@@ -1,6 +1,6 @@
-𓆩 **Cowry** < car.pu / bũy.car > cal **[[shell]]** vs crunch **concha**
+𓆩 **Cowry** < car.pu / bũy.car > cal **[[shell]]** vs crunch **concha**  
 
-cleanest form: Polish: **skorupa** <> [[𓆣]][[𓆫]]🦀
+cleanest form: Polish: **skorupa** ⇔ [[𓆣]][[𓆫]]🦀  
 
 Albanian: guaskë (sq) f  
 Azerbaijani: qabıq (az)  
@@ -28,7 +28,7 @@ Kazakh: бақалшық (baqalşıq), қабыршақ (qabırşaq), қабық
 Khmer: ខ្យង (km) (**khyɑ**ɑng)  
 Korean: 조가비 (ko) (jo**gabi**), 조개 (ko) (jogae)  
 Kyrgyz: кабык (ky) (**kabı**k)  
-Lao: ກະດອງ (**ka** dǭng) <> дун (mn) (dun)
+Lao: ກະດອງ (**ka** dǭng) ⇔ дун (mn) (dun)  
 Latvian: **čaula** f  
 Lithuanian: **kriauklė** f  
 Luxembourgish: Schuel f  
@@ -38,13 +38,13 @@ Norman: êcale f
 Northern Sami: skálžu  
 Norwegian: skjell  
 Old English: sċiell f  
-Persian: صدف‎ (fa) (sadaf), شنج‎ (fa) (šonj)  ~ concha
+Persian: صدف‎ (fa) (sadaf), شنج‎ (fa) (šonj)  ⋍ concha  
 Polish: **skorupa** (pl) f  
 Portuguese: concha (pt) f  
 Romanian: scoică (ro) f, cochilie (ro) f  
 Russian: ра́ковина (ru) f (rákovina)  па́нцирь (ru) m (**páncirʹ**) (of an arthropod or a turtle)  
 Scottish Gaelic: cochall m  
-Serbo-Croatian: Cyrillic: шко̑љка f Roman: škȏljka (sh) f
+Serbo-Croatian: Cyrillic: шко̑љка f Roman: škȏljka (sh) f  
 Slovak: ulita f, pancier m (of an arthropod or a turtle), lastúra f  
 Slovene: školjka (sl) f (of a mollusc), oklep (sl) m (of an athropod, turtle)  
 Spanish: concha (es) f  

@@ -88,8 +88,8 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2 two  𓏮  T+𓏮=TWO 𐠰𓏮=𐠱=TU@Cypriot!  
 2	DVAł 𓈋 	dual duo dos 2 tal valley  
 2	Shatwom 𓍏	𓈙𓍃  שְׁתַּיִם	sTwomn 𐎘𐎐𐎎  
-2 šphēr~zweier 	2er 𓏮𓏌𓏛 ϣⲫⲏⲣ/ϣⲃⲏⲣ šphēr sõber sepra[n] sfer.on (friend…) <> 2st=dost 2er seura care cara kaaro ընկեր ənker
-2 swo 𓏮𓏌𓏛 सुहृद suhṛda सखि sakhi second (friend) साथी sāthī zweiter 𓏮𓏌𓏛 ϣⲫⲏⲣ > zweier 2er 
+2 šphēr⋍zweier 	2er 𓏮𓏌𓏛 ϣⲫⲏⲣ/ϣⲃⲏⲣ šphēr sõber sepra[n] sfer.on (friend…) ⇔ 2st=dost 2er seura care cara kaaro ընկեր ənker  
+2 swo 𓏮𓏌𓏛 सुहृद suhṛda सखि sakhi second (friend) साथी sāthī zweiter 𓏮𓏌𓏛 ϣⲫⲏⲣ > zweier 2er  
 2	twya 亚   ? 丫yā:fork  
 2 tawi 𓈇𓈃 dawlant(AR)=state tián 田 vs län.[[DER|𓇾]]  
 2 men 𒋰𒈫 MIN 门 門 mén zusammen [𓊃](𓊃)  𒋰dab double  
@@ -105,11 +105,11 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 3 terra'san 𓈉 shan 山 shān Ξ ξan san 三 sān vs Σan  shankura[𓈉](𓈉)  
 3 tra   𓈓 			N33a  𓈓 3 DRA  
 3 ter 𓇡 vs ger		ganter𓇡,mutter,bruder ⇔ samen 'EŠ' 𒀼 '3' 𒐁 ≠ 𒌍 30 𒑋 𒐗  
-3 thread³ 𓆰 > 𓏏𓂋𓇋𓆴𓆰 reed sreed script thresh 𓆰 𐎘𐎍𐎘 dresch trash  ⲕⲟⲡⲣⲓⲁ  	𓎛
-3 tress³ 𓁸 thrash
-3 dre³ 𓎛 > docht/hair > Hr/Ḫ
+3 thread³ 𓆰 > 𓏏𓂋𓇋𓆴𓆰 reed sreed script thresh 𓆰 𐎘𐎍𐎘 dresch trash  ⲕⲟⲡⲣⲓⲁ  	𓎛  
+3 tress³ 𓁸 thrash  
+3 dre³ 𓎛 > docht/hair > Hr/Ḫ  
 3 terrassen [𓇾](𓇾) Drei Länder [𓈉](𓈉) tre thre 𓈄𓌙𓌚 vs 单 Mithraim  
-3 tallassan ⲑⲁⲗⲁⲥⲥⲁ  [𓈗](𓈗) 'tall-ocean'  TH-L-TH 𐎘𐎍𐎘
+3 tallassan ⲑⲁⲗⲁⲥⲥⲁ  [𓈗](𓈗) 'tall-ocean'  TH-L-TH 𐎘𐎍𐎘  
 4 vither 𓇋𓆑𓂧  'jfdt'  vither vier ! +++ ftetra  四 sì.tr  
 4 feaThD	𓇋𓆑𓂧		fourth  
 4 fodu 𓆑𓂧𓅱  ЧⲦⲞⲞⲨ  Qvatour  𓆑𓂧𓅱 fdw kvetur four  

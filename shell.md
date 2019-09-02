@@ -2,15 +2,15 @@
 
 scales@scallop ⇔ 𓄋 1. open 2. devide vs *(s)kelH  
 
-|glyph|meaning|note|
-|---------|-------|----|
-𓊪 𓈎 𓏏 𓂂|shell|shell (of turtle, of [[skull]])
-𓊪 𓈎 𓏏 𓂂|shell|bokrá@Nepal petxina pˀatˀyan@ARM parsteha@HITTI blaosc 
-𓊪 𓈎 𓏏 𓂂|shell|贝壳 bèiké 𓈎.𓊪 car.pa>… !! खोल kuori [[cowry]]! kónxa pū
-𓊪 𓈎 𓏏 𓂂|shell|па́шка (cara)páška па́нцыр páncyr panssari karp~𓈎𓊪 kilpi 
-𓊪 𓈎 𓏏 𓂂|shell|skull:penglog@Welsh puŋkluw bræg(en)panne pūniu por'cek bü 'esür
-𓊪 𓈎 𓇋 𓇋 𓏏 𓊌|potsherd|~ 𓊪𓏏.𓈎𓇋𓇋𓏏 ++ 𓊪=pad QED padellàs  
-𓊪 𓅮 𓊃 𓏋|water pot|POTha > Wasser Fass flask
+|glyph|meaning|note|  
+|---------|-------|----|  
+𓊪 𓈎 𓏏 𓂂|shell|shell (of turtle, of [[skull]])  
+𓊪 𓈎 𓏏 𓂂|shell|bokrá@Nepal petxina pˀatˀyan@ARM parsteha@HITTI blaosc  
+𓊪 𓈎 𓏏 𓂂|shell|贝壳 bèiké 𓈎.𓊪 car.pa>… !! खोल kuori [[cowry]]! kónxa pū  
+𓊪 𓈎 𓏏 𓂂|shell|па́шка (cara)páška па́нцыр páncyr panssari karp⋍𓈎𓊪 kilpi  
+𓊪 𓈎 𓏏 𓂂|shell|skull:penglog@Welsh puŋkluw bræg(en)panne pūniu por'cek bü 'esür  
+𓊪 𓈎 𓇋 𓇋 𓏏 𓊌|potsherd|⋍ 𓊪𓏏.𓈎𓇋𓇋𓏏 ++ 𓊪=pad QED padellàs  
+𓊪 𓅮 𓊃 𓏋|water pot|POTha > Wasser Fass flask  
 𓊪 𓅮 𓄿 𓈎 𓏏 𓆁 𓂂|potsherd| air𓅮pod 𓊪𓅮𓄿𓏏  
 𓊪 𓅮 𓄿 𓈎 𓏏 𓂂|shell|skull: pealuu!^^ pr̃ʸa lovaža 𓊪 𓈎 𓏏 𓂂  
 
@@ -51,11 +51,11 @@ MuCels myKe'ⲥ ⲙⲓⲁⲕⲏⲥ ??
 ⲕⲏⲥ (q) ↔ ⲕⲱⲥ 	 to dress  
 ⲁⲕⲏⲥ 	 	m. girdle, breeches  
 
-ⲙⲓⲁⲕⲏⲥ 	 	pl. shells, pearl-shells   MUSCHEL
+ⲙⲓⲁⲕⲏⲥ 	 	pl. shells, pearl-shells   MUSCHEL  
 
-# [[Cowry]]
-CORI < pũ.car / car.pu = (s)kal skull / shell <> cranial koncha Geröll
-  
+# [[Cowry]]  
+CORI < pũ.car / car.pu = (s)kal skull / shell ⇔ cranial koncha Geröll  
+
 Albanian: guaskë (sq) f  
 Armenian: խեցի (hy) (xecʿi), պատյան (hy) (patyan)  
 Azerbaijani: qabıq (az)  
@@ -82,7 +82,7 @@ Japanese: 殻 (ja) (から, kara), 貝殻 (ja) (かいがら, kaigara)
 Kabuverdianu: kónxa  
 Kazakh: бақалшық (baqalşıq), қабыршақ (qabırşaq), қабық (kk) (qabıq)  
 Khmer: ខ្យង (km) (khyɑɑng)  
-Korean: 조가비 (ko) (jogabi), 조개 (ko) (jogae)
+Korean: 조가비 (ko) (jogabi), 조개 (ko) (jogae)  
 Kyrgyz: раковина (ky) (rakovina), кабык (ky) (kabık)  
 Lao: ກະດອງ (ka dǭng)  
 Latvian: čaula f  
@@ -105,7 +105,7 @@ Romanian: scoică (ro) f, cochilie (ro) f
 Russian: ра́ковина (ru) f (rákovina) (of a mollusc), раку́шка (ru) f (rakúška), ра́кушка (ru) f (rákuška), па́нцирь (ru) m (páncirʹ) (of an arthropod or a turtle)  
 Scottish Gaelic: cochall m  
 Cyrillic: шко̑љка f  
-Roman: škȏljka (sh) f
+Roman: škȏljka (sh) f  
 Slovak: ulita f, pancier m (of an arthropod or a turtle), lastúra f  
 Slovene: školjka (sl) f (of a mollusc), oklep (sl) m (of an athropod, turtle)  
 Spanish: concha (es) f  
@@ -115,6 +115,6 @@ Thai: กระดอง (th) (grà-dɔɔng), เปลือก (th) (bplʉ̀ʉ
 Turkish: kabuk (tr)  
 Turkmen: gabyk  
 Ukrainian: черепа́шка f (čerepáška), па́нцер m (páncer), па́нцир m (páncyr)  
-Welsh: cragen (cy) f
+Welsh: cragen (cy) f  
 
 
