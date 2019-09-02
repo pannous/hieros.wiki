@@ -39,9 +39,11 @@ smoke: Dunst θυμός thumós Sanskrit धूम dhūmá dým dúañ 𐌳𐌰�
 smoke: Sud suits д̌уд δud ^^ savu ~ soul
 smoke: ashes עשן‎ ashán
 
-ash:  пе́пел pépel <> palak (smoke)
-ash: 𐌰𐌶𐌲𐍉 azgōס
-
-noshamá <> smoke?
+ash: 𓅽 Ba abo abew abu пепео pepeo пень pen popol lebu ფერფლი perpli пе́пел pépel  <> palak (smoke) σποδός spodós
+ash: 𓅽.ma भस्म bhasma fume > hamu 灰 huī 灰 はい, hai
+ash: Asche 𐌰𐌶𐌲𐍉 azgōס vs אֵפֶר‎ éfer < τέφρα téphra 
+ash: Rauch राख rākh руьхъ rüq лах رَمَاد‎ ramād Ramadan? 
+ash: cool coals: күл kül чил (čil) xwelî خۆڵه‌مێش‎ xollemésh (Kurd)
+ash: Zunder cindra cendre @ Indra  ||| سَكَن‎ sakan? στάχτη stáchti noshamá <> smoke?
 
 roho / nafsi @Swahili
