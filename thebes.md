@@ -2,6 +2,8 @@
 
 4000 years ago Thuban ثُعْبَان 'snake' was the polar star. Thuban like Theben? Unlikely.
 
+![](https://upload.wikimedia.org/wikipedia/commons/1/16/Precession_N.gif)
+
 𓇋 𓐍 𓅓 𓂜 𓋴 𓎡 𓇼||the indestructible star (the circumpolar star)|a'krumm-sţar 𓋴𓎡𓇼 <> Bent:
 𓇋 𓐍 𓅓 𓂜 𓋴 𓎡 𓇼||the indestructible star (the circumpolar star)|<> Thuban ثُعْبَان 'snake'
 𓋆 𓏏 𓊖||(locality) Theben|Thuban polar star 2kBC <> α Draconis ثُعْبَان ṯuʿbān 'snake' <> turban?
