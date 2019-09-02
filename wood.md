@@ -1,12 +1,13 @@
-wooden cities would leave a trace: ? https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
+wooden cities would leave a trace: ?   
+https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 
-ⲃⲱ  f. tree ↔ bux Buche wood <> beech fāgus φηγός (phēgós, “oak”), бук (buk) Lithuanian bukas Birke birch
-ϣⲉ 	 	m. wood Espe aspen
-ⲁⲣⲟ 	 	n. cyperus (tree, or wood) <>rush,rosen=Bush
+ⲃⲱ  f. tree ↔ bux Buche wood <> beech fāgus φηγός (phēgós, “oak”), бук (buk) Lithuanian bukas Birke birch  
+ϣⲉ 	 	m. wood Espe aspen  
+ⲁⲣⲟ 	 	n. cyperus (tree, or wood) <>rush,rosen=Bush  
 
 
-[[𓇫]]			piece of wood ([[𓆩]] chip ϫⲉⲡⲓ vs chop [[𓈔]][[𓈕]] copper) 𓌛 𓌜 "Khopesh"
-[[𓍉]]	adze on wood
+[[𓇫]]			piece of wood ([[𓆩]] chip ϫⲉⲡⲓ vs chop [[𓈔]][[𓈕]] copper) 𓌛 𓌜 "Khopesh"  
+[[𓍉]]	adze on wood  
 [[𓌙]]	tangens	ang’	joined pieces of wood
 
 |glyph|phon|meaning|note|
