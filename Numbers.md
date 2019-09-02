@@ -94,6 +94,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2 tawi 𓈇𓈃 dawlant(AR)=state tián 田 vs län.[[DER|𓇾]]  
 2 men 𒋰𒈫 MIN 门 門 mén zusammen [𓊃](𓊃)  𒋰dab double  
 2 nier 𐦊 2✕2@Sin > ńila  𐦊𐦊 4/0  
+2 zwei 𓊃 dzwo  𓊃 𓎡 𓂋 𓆭 = decor/zier  
 3 𓏪 𓏥 𓏼 𓏨 S'men	-ismn -isn  some somne ☾☾☾ 三 sān  
 3 shamnt 𓐍[𓂸](𓂸)𓏏 𓐍𓅓𓏏 chnt/khmt/shamn𓏏 Ϣomte@COPT 𓐍𓅓 khárom@Uralic ⇔ Ξ ξan san 三!  𓐍[𓂸](𓂸)𓏏 cut:  
 3 cird [𓐍](𓐍)𓏏 third  𐎘𐎍𐎘 [ⲑ](ⲑ)-R-ⲑ threesse 𓐍[𓂸](𓂸)𓏏 ⇔ ⲑ-L-ⲑ shalosh שָׁלֹשׁ  
