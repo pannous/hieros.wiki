@@ -38,6 +38,7 @@ https://en.wiktionary.org/wiki/garen#German "≠gären" Garum, Vinegar ⇔ a'gja
 https://en.wiktionary.org/wiki/aigre#Old_French  
 
 https://en.wiktionary.org/wiki/invective#English ok but also VOC:voice!  
+colete ժիլետ žilet < γιλέκο giléko > yelek@Turk vs (<,<)
 
 jar < Arabic جَرَّة‎ (jarra, “earthen receptacle”) < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe  
 غُرْفَة‎ (ḡurfa, “cup or dipper”), from غَرَفَ‎ (ḡarafa, “to ladle”)  
