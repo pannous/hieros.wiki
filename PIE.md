@@ -92,6 +92,7 @@ There is a theory suggesting that before 2000 BC, Egyptians were of Caucasoid-Eu
 
 Faces of some conquerers:  
 ![](anchhaf.jpg)  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Rahotep_statue.jpg/420px-Rahotep_statue.jpg)
 ![Statue-of-Hemiun](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Statue-of-Hemiun.jpg/380px-Statue-of-Hemiun.jpg)  
 ![](http://newsimg.bbc.co.uk/media/images/42806000/jpg/_42806109_bust_getty_416.jpg)  
 
