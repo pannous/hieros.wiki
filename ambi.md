@@ -1,4 +1,4 @@
-[[mb]] 𓅱𓅓  
+[[mb]] [[𓅱]][[𓅓]]  
 
 Most ambivalent character: 𓅓
 
