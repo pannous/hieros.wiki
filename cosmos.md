@@ -1,7 +1,7 @@
 In the Egyptian cosmos and geography,  
 duality [𓈋](𓈋)[𓈇](𓈇)[𓅒](𓅒)  
 Trinity [𓈉](𓈉)[𓇾](𓇾)  
-4-ness [𓊖](𓊖)[𓊽](𓊽)  𓉽 𓉽 𓉽 𓉽 four posts of the sky ( qvardinal)   
+4-ness [𓊖](𓊖)[𓊽](𓊽)  𓉽 𓉽 𓉽 𓉽 four posts of the sky  
 All-ness [𓎟](𓎟) were important.  
 
 also see [numbers](Numbers)  
