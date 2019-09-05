@@ -1,6 +1,9 @@
 Many words in [[PIE]] and Semitic are suffixed and prefixed with ma (suffixed especially in greek).
 
 The standard explanation for these bound-articles is 'an' '-ing' '-one' '-ness' or 'make'
+
+Some known (and tentative) examples:  
+
 χρίσμα crys~gloss crysma=an anointing / make glossy,shiny,...  
 τάγμα tag => tagging, rank  
 στίγμα stick => stigma (Stech-Marke)  
@@ -18,6 +21,17 @@ The standard explanation for these bound-articles is 'an' '-ing' '-one' '-ness' 
 μνῆμα mur? => monument  
 μίασμα Mist/mies => miasma  
 μίγμα mix => mixture  
+λιμά ? => why?
+κτίσμα create => creature  
+κρίμα cry/decree => verdict  
+κήρυγμα cry@[[Kur]] => proclamation  
+κοιμάο Koie => Koma  
+κάλυμμα  column => veil ?  
+πάθημα   pain => passion  
+ἱεράτευμα hierat(holy priest) => act of priesthood   
+θέλημα tell => wish  
+θαῦμα sight? => marvel
+ζημία ζη? => damage (make dzaη…) 
 
 As prefix
 ματαιολογία talk => mathaiοlοgia (foolish talking)
@@ -27,10 +41,17 @@ As prefix
 μαμωνᾶς money => Mammon  
 μαλακία lax => mal(sick)
 μακράν grand/currant => makro  
-μαγεύ ? => magic  
+μαγεύ manna? => magic  
 μυελός 肉? => marrow  
 μεθύσκ toxic => metaxa (make drunk)  
 μεγαλύν [[gal]]<[gvr](kur) => megalo, magnify  
+μάχαιρα Schere/sword => Machete √cut  
+μάκελλον ~carne/~sell? => market  
+Μακεδονία [[getae]] => Macedonia (ma semitic: Land(of))   
+μακαρίζ care/glad => blessed  
+μαθητεύ tutor? => make disciples  
 
+**ποιέ** poie faire see-to [[make]]
+ζῳοποιέ 
 
 -ματίζ zb Mathematik, Pragmatik -τίζ -tik
