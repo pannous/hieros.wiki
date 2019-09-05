@@ -51,7 +51,8 @@ As prefix
 μακαρίζ care/glad => blessed  
 μαθητεύ tutor? => make disciples  
 
-**ποιέ** poie faire see-to [[make]]
+**ποιέ** poie faire see-to [[make]]  
+ποίημα a thing made  
 ζῳοποιέ 
 
 -ματίζ zb Mathematik, Pragmatik -τίζ -tik
