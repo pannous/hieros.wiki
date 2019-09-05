@@ -4,12 +4,12 @@ The standard explanation for these bound-articles is 'an' '-ing' '-one' '-ness' 
 
 Some known (and tentative) examples:  
 
-χρίσμα crys~gloss crysma=an anointing / make glossy,shiny,...  
 τάγμα tag => tagging, rank  
 στίγμα stick => stigma (Stech-Marke)  
 σχῆμα schein/schön => appearance  
 στράτευμα Streit => strategem (army)    
 στερέωμα [steh](𓊢)reo 𓊢 => steadfastness  
+χρίσμα crys~gloss crysma=an anointing / make glossy,shiny,...  
 πτύσμα spit => spittle  
 πόμα boire => a drink  
 ποίημα   a thing made  
