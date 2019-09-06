@@ -1,4 +1,4 @@
-𓆓𓆑  
+[[𓆓]][[𓆑]]  
 𓆓𓆑 εαυτός (el) [[ε]]aftós ⋍ selvt selbst  
 𓆓𓆑 स्वयं svayam self сам sam ⇔ same  
 𓆓𓆑 δφ ⋍ self / δψ selbst'n / sel[ber](𓆑)  себя́ sebjá себе́ sebé собо́й sobój  
