@@ -4,8 +4,8 @@ see [[𓎼]] Gha [[q]] xeno [[x]] nix [[𓆱]] Acht/Ast<brachio Branch,
 [[𓇌]] y / ו v / u  
 
 Prime examples are the modern letters ע 'Ayin and ypsilon for which it is known that they had some consonant component which was historically lost some centuries ago.  
-ע ⋍ y had original reading gy dj dg gs, just like 
-γ ⋍ y : γιλέκο giléko > yelek
+ע ⋍ y had original reading gy dj dg gs, just like  
+γ ⋍ y : γιλέκο giléko > yelek  
 
 [[υ]] ypsilon and [[ε]] epsilon  
 y'silence and e'silence (interestingly with 'p')  

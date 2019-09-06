@@ -1,1 +1,1 @@
-[[𓌙]] 丁	ding/dīng/ting			
+[[𓌙]] 丁	ding/dīng/ting  

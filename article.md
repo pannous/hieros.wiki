@@ -1,58 +1,58 @@
-Many words in [[PIE]] and Semitic are suffixed and prefixed with ma (suffixed especially in greek).
+Many words in [[PIE]] and Semitic are suffixed and prefixed with ma (suffixed especially in greek).  
 
-The standard explanation for these bound-articles is 'an' '-ing' '-one' '-ness' or 'make'
+The standard explanation for these bound-articles is 'an' '-ing' '-one' '-ness' or 'make'  
 
 Some known (and tentative) examples:  
 
 τάγμα tag => tagging, rank  
 στίγμα stick => stigma (Stech-Marke)  
 σχῆμα schein/schön => appearance  
-στράτευμα Streit => strategem (army)    
+στράτευμα Streit => strategem (army)  
 στερέωμα [steh](𓊢)reo 𓊢 => steadfastness  
-χρίσμα crys~gloss crysma=an anointing / make glossy,shiny,...  
+χρίσμα crys⋍gloss crysma=an anointing / make glossy,shiny,...  
 πτύσμα spit => spittle  
 πόμα boire => a drink  
 ποίημα   a thing made  
-περίσσευμα prassen => √poly: abundence
-ὀφείλημα Fehlen => offense, debt
-ὁρμά hurry => hurrying
-ὄμμα eye ὄ => an eye
+περίσσευμα prassen => √poly: abundence  
+ὀφείλημα Fehlen => offense, debt  
+ὁρμά hurry => hurrying  
+ὄμμα eye ὄ => an eye  
 νόημα know => noema (mind)  
 μνῆμα mur? => monument  
 μίασμα Mist/mies => miasma  
 μίγμα mix => mixture  
-λιμά ? => why?
+λιμά ? => why?  
 κτίσμα create => creature  
 κρίμα cry/decree => verdict  
 κήρυγμα cry@[[Kur]] => proclamation  
 κοιμάο Koie => Koma  
 κάλυμμα  column => veil ?  
 πάθημα   pain => passion  
-ἱεράτευμα hierat(holy priest) => act of priesthood   
+ἱεράτευμα hierat(holy priest) => act of priesthood  
 θέλημα tell => wish  
-θαῦμα sight? => marvel
-ζημία ζη? => damage (make dzaη…) 
+θαῦμα sight? => marvel  
+ζημία ζη? => damage (make dzaη…)  
 
-As prefix
-ματαιολογία talk => mathaiοlοgia (foolish talking)
-μαστίζ stick => flog, scourge
-μαραίν ruin ῥῆγμα => die/marode √mar!   
+As prefix  
+ματαιολογία talk => mathaiοlοgia (foolish talking)  
+μαστίζ stick => flog, scourge  
+μαραίν ruin ῥῆγμα => die/marode √mar!  
 μωραίν ? => moron  
 μαμωνᾶς money => Mammon  
-μαλακία lax => mal(sick)
+μαλακία lax => mal(sick)  
 μακράν grand/currant => makro  
 μαγεύ manna? => magic  
 μυελός 肉? => marrow  
 μεθύσκ toxic => metaxa (make drunk)  
 μεγαλύν [[gal]]<[gvr](kur) => megalo, magnify  
 μάχαιρα Schere/sword => Machete √cut  
-μάκελλον ~carne/~sell? => market  
-Μακεδονία [[getae]] => Macedonia (ma semitic: Land(of))   
+μάκελλον ⋍carne/⋍sell? => market  
+Μακεδονία [[getae]] => Macedonia (ma semitic: Land(of))  
 μακαρίζ care/glad => blessed  
 μαθητεύ tutor? => make disciples  
 
 **ποιέ** poie faire see-to [[make]]  
 ποίημα a thing made  
-ζῳοποιέ 
+ζῳοποιέ  
 
--ματίζ zb Mathematik, Pragmatik -τίζ -tik
+-ματίζ zb Mathematik, Pragmatik -τίζ -tik  
