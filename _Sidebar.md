@@ -3,6 +3,7 @@
 [PIE](PIE)  
 [Kur](kur)  
 [Signs](Gardiner-signs)  
+[Dictionary](http://hieros.pannous.com/)  
 [Axioms](Axioms)  
 [Grammar](Grammar)  
 [Pronouns](Pronouns)  
