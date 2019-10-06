@@ -9,25 +9,25 @@ Genetic studies revolutionize the fields of history and archaeology. While at th
 [Haplogroup ABC](https://natgeoeducationblog.files.wordpress.com/2015/12/world_map_of_y-dna_haplogroups.png)  
 
 A Adam @ Africa (west)  
-B Pygmy  
+B Bimbo/Pygmy  
 C Kazakh Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) ⇨ Q  
-[D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) China  
-[E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) Africa E3b Greek+Lybia E1b1b1b 2ⁿᵈ wave European subclade 3-5% Sopot culture  
-[F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Oman, Pakistan & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) vs µF  
+[D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) old Andaman&Japan! Ainu C1a1,C2,D & Jomon N9b 90% replaced by O ~300BC
+[E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) Africa E3b Elba+Greek+Lybia E1b1b1b 2ⁿᵈ wave European subclade 3-5% Sopot culture  
+[F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Father Fakirs Pakistan Oman & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) F>GHIJK>MNOPQRSLT  vs µF  
 [G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia & Mesolithic Europe  
 [H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) historic Eurasia, Harappan (Dravidian) mtDNA  < N  HV Danube+Mesopotamia (Sicily,Jordan)  
 [I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK)  
-J Jews J1 Semitic J2 Caucasian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Eurasian founders! Elba⇨Harappa  
+J Jews J1 Semitic J2 Caucasian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Eurasian founders! Elba⇨Harappa J2b [Iran](https://public.tableau.com/profile/vagheesh)  
 K Costal Kashmir ⇨ Oceania C  
 L Lost 25k BP Harappan (with J2a) Balochistan 28% L mtDNA Eve @ Africa  
 M maternal mitochondrial mtDNA @ India  
 N Nordic Sibiria | mtDNA @ Eurasia  
-O Oceania & Ost-Asien  
+O Oceania & Ost-Asien (Han…)  
 P Paleo Pakistan ⇨ Q,R  
 Q Queer Turk, Inuit, Oceania, Americas  Aurignacian (with N, R + M, U) ⇨ Q1a Huns@EU  
-[R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-Iran… µR > U  R0>HV  
+[R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-[Iran…](https://public.tableau.com/profile/vagheesh) µR > U  R0>HV  
 S mtDNA @Australia  
-[T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Tigris&Troy [µT](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) mtDNA Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
+[T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) [Tigris](https://public.tableau.com/profile/vagheesh)&Troy [µT](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) mtDNA Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
 [U] mtDNA @ Gravettian ⇨ U5b Paleolithic Europe U4 25% Corded Ware & Catacomb culture  
 V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia (Danube,Jordan) almost exclusively! > K < R  
 [V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) EU North Pole, not Finnic ;)  
@@ -183,6 +183,8 @@ When construction of Stonehenge began about 3000 B.C., Britain was inhabited by 
 <!-- Unmixed pure basal populations:  
 Arabs (Morocco) Semitic 75% E1b1b	20% J 0% other!  
 Arabs (Soqotra) 85% J  
+R2 Zagros/Iran 10000 BC!! PRE-ARYAN
+R2(xR2a) was found in 5 out of 19 males from the Burusho minority of North Pakistan. In 2013
 R1b in Near East: 40% Jordan Dead Sea! 32% Armenians 30% Sephardic Jews 30% Assyrians (Iran)  
 R1a Baloch:28% Iran 20%  
 U4 Saami 60% U4 30% V (not HV)  
