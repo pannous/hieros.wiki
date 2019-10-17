@@ -81,6 +81,8 @@ current
 [[𓁷]] Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf  
 [[𓁷]] Geber G-B-R ⇔ C-P-R-t Super Duper > Cyber > Hyper > Über > [[para]],pro,vor,fore, 𓁷 [[VIR]]  [[Super]] roots  
 [[𓂋]] core/corn/grain ⇨ ghair עִיר ⇨ UR ⇨ 'R' ⇔ (pi)rinç, oriz, rice चावल 쌀 ≠ [[saat]]  
+[[𓃖]] kýr kráva > αγελάδα calf 𓃔 ძროხა ʒroxa > गाय gāy गो go गऊ gaū cow  
+[[𓃖]] kýr <> sığır sıyır [tuvar](taur) Stier [[𓃾]][[𓄚]][[𓃽]] steer ☸𐃏𐤈     
 [[𓆉]] 🐢  ⿔⻲⻳甲羅 (こうら, kōra) 🐚 殻 から kara 甲! < carapace чарапа́шка čarapáška κέλυφος < [[care]] [[guard]]  
 [[𓆩]] [[cowry]] kuori koor karp kilp skallop [[shell]] [[cover]] ⇨ 💳 Credit Card  
 
