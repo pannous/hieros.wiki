@@ -61,10 +61,10 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER
 [𓊹](𓊹)𓌨𓂋𓈉 Grab negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  
 [[𓊭]] 𓈎𓂋𓋴𓅱𓊭 grave गृह curse™ Sarg@kurgan@Kasach qabaru qbara qboro = bury 𓏂  𓐍𓊪𓏏𓏱 [death]?  
 [[𓁀]] cradle 𓊃𓇥𓂋𓇋𓇋𓏏 𓁀 vs snore  
-[𓊿](𓊿) ערב = غَرْب‎  Grab@ḡarb (west𓋀) Arb = Abend-Land  ⇔ garb=part 𓋴𓁷𓂋𓀜?  
+[𓊿](𓊿) ערב = غَرْب‎  Grab@ḡarb (west𓋀) Arb = Abend-Land ⇔ [[𓅨]] garb=part 𓋴𓁷𓂋𓀜?  
 [𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Rabe raven (gray-bird / great-bird) [[𓅆]] griffon, gryphon  
 [𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Haraba... > Horvs > [[Horus]] , avis  
-[𓋓](𓋓)[[𓋘]] crown ⲁⲛϫⲱϫ AnKuron 円𐘮⋍京 *KRAŊ=京  
+[𓋓](𓋓)[[𓋘]] crown ~ 𓐍𓏏𓏮𓋘 @ kur/throne ⲁⲛϫⲱϫ AnKuron 円𐘮⋍京 *KRAŊ=京  𓋚𓋙𓋒𓋑𓋔  
 [𓐍](𓐍) gray kara kala[de]: dark color  𓋴𓈎𓂋𓌪 scar ⇔ 𓊿𓊻  
 𓈎𓂋𓂋𓊡  storm (-cloud)|coort कोहरा kohrā.di grottig > cloudy  4 Kur-Winde™  
 current  
@@ -76,15 +76,16 @@ current
 [[𓂙]] crew ⇔ 𓐑 𓏥 oar  
 [[𓂚]] guerre/archer  
 [[𓀗]] 𓎡𓎛[𓎡𓎛](duplication) γέρω gero hiero greis (high age)  
-[[𓄋]] Khorn > Hörner, Höhrner = Ohren  
-[[𓅨]] ḡurāb غُرَاب‎ = Rabe = herb, very great [[𓅨]]𓂋𓏏 √gVrt  
+[[𓅨]] ḡurāb غُرَاب‎ = Rabe = herb, very great [[𓅨]]𓂋𓏏 √gVrt [[𓊿]]  
 [[𓁷]] Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf  
 [[𓁷]] Geber G-B-R ⇔ C-P-R-t Super Duper > Cyber > Hyper > Über > [[para]],pro,vor,fore, 𓁷 [[VIR]]  [[Super]] roots  
 [[𓂋]] core/corn/grain ⇨ ghair עִיר ⇨ UR ⇨ 'R' ⇔ (pi)rinç, oriz, rice चावल 쌀 ≠ [[saat]]  
-[[𓃖]] kýr kráva > αγελάδα calf 𓃔 ძროხა ʒroxa > गाय gāy गो go गऊ gaū cow  
-[[𓃖]] kýr <> sığır sıyır [tuvar](taur) Stier [[𓃾]][[𓄚]][[𓃽]] steer ☸𐃏𐤈     
+[[𓄋]] Khorn > Hörner, Höhrner = Ohren  
+[[𓃖]] kýr kráva > αγελάδα calf 𓃔 ძროხა ʒroxa > गाय gāy गो go गऊ gaū cow gudea GOD    
+[[𓃖]] kýr <> sığır sıyır [tuvar](taur) Stier [[𓃾]][[𓄚]][[𓃽]] steer ☸𐃏𐤈𓌝 بقرة‎ bagara!   
 [[𓆉]] 🐢  ⿔⻲⻳甲羅 (こうら, kōra) 🐚 殻 から kara 甲! < carapace чарапа́шка čarapáška κέλυφος < [[care]] [[guard]]  
 [[𓆩]] [[cowry]] kuori koor karp kilp skallop [[shell]] [[cover]] ⇨ 💳 Credit Card  
+[[𓋬]] grand/crowd? 𓋬 𓂧 𓏛 𓀀 𓁐 𓏥  vs math,much,[[Menge]][[𓃽]][[𓃽]]  
 
 𓐍𓂋/𓎼𓂋 car gar cause core > और and/or for gar>ja  
 𓌨 KUR 𒆠 country, lower 𓌨, down below kar-dan  
