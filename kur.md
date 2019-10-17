@@ -28,8 +28,13 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER
 [𓊖](𓊖) Gorod 𓊖𓏏𓏤 ⋍ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [[ting]])  
 [𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
 [𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
+[𓂓](𓂓) kArBeit < 𓊖 *KaraBeit urban beith™ 
+[𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman …  
 [𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis 𒄥 kurru كُرَة‎ kura@AR! кура کره‎ kore Gyros şar chariot > 𐃏 ROTA/[[Ratha]]  
-[𓐍](𓐍)[[𓇳]] Circle Kugel 𒄥 GUR गोला golyó គោល kool ку́ля f kúlja 구 gu globus globula ⇔ ball  
+[𓐍](𓐍)[[𓇳]] Circle Kugel 𒄥 GUR गोला golyó គោល kool ку́ля f kúlja 구 gu globus globula ⇔ ball
+[𓌝](𓌝)	Karbot 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 chariot 𓅨𓂋𓂋𓇋𓇋𓏏𓌝 chwarriet > 𓎡 𓄿 𓃀 𓏲 karaban caravan :
+[𓌝](𓌝)	Karre/cart/wagon wagort ⲁϭⲟⲗϯ ⲁϫⲟⲗϯ  كارو‎ karro ጋሪ gari qerre սայլ …  עֲגָלָה‎ 車 车 chē® ठेला गाड़ी gāṛī
+수레 sure 카트 kateu 달구지 vs caravan>araba < carabat  𒈥𒁍𒁕
 [[𓊖]] car गाड़ी gāṛī कार kār < cart vs sledges 𓌞[[𓍃]]. Modern 𓌝 chariots arriving in the Third Intermediate  
 [[𓐍]] gray grau char kara  > coal [[colors]] kala كحال‎ хура chrome [[𓆎]] chemie 𓆏 nigra qerner שְׁחֹרָה‎ sh'khorá  
 [[𓈒]][[𓊌]] coral גּוֹרָל‎ goral “small pebble” Arabic جَرَل‎ (ǧaral) Geröll  
@@ -39,14 +44,12 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER
 [𓌨](𓌨) Kurgan | church ⋍ care, cure  
 [𓄤](𓄤)[𓄣](𓄣)♡ cardio > heart care core  
 [𓌨](𓌨) Kvr קיר 𓇤 郭 > Wehr, wall 𓉖 𓊋  
-[𓊨](𓊨) खड़ा khaṛā Kar = Stand/Stadt  
+[𓊨](𓊨) खड़ा khaṛā Kar = Stand/Stadt/Stätte  
 [𓉗](𓉗) guard горт gort घर = Home गृह Gare [[𓉔]] 𓉐 gida koti 家 = gaa (vs dom=pig) fogar  
 [𓉗](𓉗)𓏏𓏏𓈉 quarry / Hütte @ KUR 𓈉 church ⲉⲕⲕⲗⲏⲥⲓⲁ [[𓊹]] ?  
 [𓉗](𓉗) 𓊖 qvr 4 vs [[𓈉]] cir 3,14 𓊖  
 [[𓉗]] घर ghar home 𓈎[[𓂋]] καμμύ καμάρα Kammer chamber  
 [𓊋](𓊋) court curved corner ⇔ 𓀄 [[cover]]  
-[𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman …  
-[𓂓](𓂓) KarBeit < 𓊖 *KaraBeit  
 [[𓆣]] occur < 𓂻 gir, קָרָה‎ kará @Hindu < 𓐍𓊪𓂋𓂋𓆣 scarab 𓆫 scorpion, 𓆣 𓐍𓊪𓂋𓂋 scarab'en > happen  
 [[𓆣]] krabbeln, graben, carve, grave > *h₂éryeti > arable  
 [𓊔](𓊔) carne 𓉓 খানা ⋍ food caro (“flesh”) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓇠 𓈒𓈒𓈒 𓈒 𓌽 gerste  
