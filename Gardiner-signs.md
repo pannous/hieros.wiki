@@ -2,6 +2,8 @@
 
 For most common signs see  ["The Alphabet"](Alphabet)  
 
+You can search and enter and search those signs with the online [Keyboard/Dictionary](http://hieros.pannous.com/)
+
 [wikipedia](https://en.wikipedia.org/wiki/List_of_hieroglyphs)  
 
 [signs with meaning](https://mjn.host.cs.st-andrews.ac.uk/egyptian/unicode/index.html)  
