@@ -11,7 +11,7 @@ Genetic studies revolutionize the fields of history and archaeology. While at th
 A Adam @ Africa (west)  
 B Bimbo/Pygmy  
 C Kazakh Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) ⇨ Q  
-[D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) old Andaman&Japan! Ainu C1a1,C2,D & Jomon N9b 90% replaced by O ~300BC
+[D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) old Andaman&Japan! Ainu C1a1,C2,D & Jomon N9b 90% replaced by O ⋍300BC  
 [E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) Africa E3b Elba+Greek+Lybia E1b1b1b 2ⁿᵈ wave European subclade 3-5% Sopot culture  
 [F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Father Fakirs Pakistan Oman & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) F>GHIJK>MNOPQRSLT  vs µF  
 [G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia & Mesolithic Europe  
@@ -183,8 +183,8 @@ When construction of Stonehenge began about 3000 B.C., Britain was inhabited by 
 <!-- Unmixed pure basal populations:  
 Arabs (Morocco) Semitic 75% E1b1b	20% J 0% other!  
 Arabs (Soqotra) 85% J  
-R2 Zagros/Iran 10000 BC!! PRE-ARYAN
-R2(xR2a) was found in 5 out of 19 males from the Burusho minority of North Pakistan. In 2013
+R2 Zagros/Iran 10000 BC!! PRE-ARYAN  
+R2(xR2a) was found in 5 out of 19 males from the Burusho minority of North Pakistan. In 2013  
 R1b in Near East: 40% Jordan Dead Sea! 32% Armenians 30% Sephardic Jews 30% Assyrians (Iran)  
 R1a Baloch:28% Iran 20%  
 U4 Saami 60% U4 30% V (not HV)  

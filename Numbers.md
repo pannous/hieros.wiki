@@ -81,7 +81,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2 𓈙𓈖𓅱𓇋 sνnui ⋍ zwein  ⇔ twin  
 2 𓈙𓈖𓅱𓇋 snuni šina@Akkat  eth'nen@Arab  
 2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT cn snw/ßwn@EGY son Sohn çun@Albany zwon kin(D) չin ɕin च𐋆  
-2 tzwein	𓊃 	同 tong2 vs min/men 门門
+2 tzwein	𓊃 	同 tong2 vs min/men 门門  
 2 duo 𓏮 	多 duō duan 𓌢 down = two  
 2 duo 𓊃𓈙𓏮𓅹 zhnízdo/gynishdu=nest  
 2 deva 𓃅 devine 2@Hindi  
