@@ -11,7 +11,7 @@ Prussian de lape the lupus
 
 تعلب taʿlab Prussian lape lupus
 תעלא taʿlā (fox)tail
-
+Kannada: ತೋಳ (kn) (tōḷa) Töle = Wolf!
 Turkic: tilkü (tilkü)
 Chamicuro: tus̈huli
 Cherokee: ᏧᎳ (tsula)
@@ -24,6 +24,8 @@ Choctaw: chula
 guineu (ca) f, guilla (ca) f,
 Avar: цер (cer)
 Basque: azeri
+
+Ancient Greek δεῖρος (deîros)) <> TIER <> گرگ‎ (fa) (gorg) =WOLF/KUR:Mountain
 
 روبا (robáh) Räuber <> lion
 Catalan: rabosa
@@ -40,6 +42,13 @@ Norman: r'nard m (Jersey) ronald?
 
 лисица f lisica ? listig?
 Belarusian: ліса́ f (lisá), ліс m (lis)
-лиғс (liǧs) Luchs = wolf
+лиғс (liǧs) Luchs = wolf :
+Greek: λύκος (el) m (lýkos) light
+vulgh = wolf
+Gilaki: ورگ‎ (varg) … :
+Hungarian: farkas (hu) fox~wolf~
+Latgalian: vylks fox~wolf~
+Greek: λύκος (el) m (lýkos) light <> lupos
 
 Abenaki: ôkwses, wôkwses
+Arapaho: wox = Bär ~ Fox
