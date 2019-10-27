@@ -2,19 +2,19 @@
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
 over a thousand words with √CUT root, with sub-clusters in all Eurasian language families.  
 
-CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut
+CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut  
 
 [[CHOP]] 𓋴𓍿𓊪𓍉𓏛   [[𓄗]][[𓄘]]  
-CHOP 𓈙𓂝𓀜 copper𓈕 𓎡𓃀𓁸 cephal 𓂓𓄿𓇋𓁸 Schopf   
+CHOP 𓈙𓂝𓀜 copper𓈕 𓎡𓃀𓁸 cephal 𓂓𓄿𓇋𓁸 Schopf  
 [[short]] 𓋴 𓎛 𓅱 𓂝 𓅪 shorten ϣⲁⲧⲉⲛ shatim حطّم  
-SECT …  [[𓆱]]?
+SECT …  [[𓆱]]?  
 SICKLE 𓌛𓌜  
 scalp 𓋴𓌳𓁸 side  
-… 
+…  
 cheat [[𓂿]]  
-Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ~ 𓌪 semit/2? /三?    
+Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ⋍ 𓌪 semit/2? /三?  
 SHEAR 𓊃𓐍𓌪  => [[hair]]  
-Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]] 
+Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]]  
 
 qata' 	כרת‎  
 قطع‎ 	qáṭaʿa  
@@ -61,5 +61,5 @@ Ktt 𓐍 𓏏 𓏏 pluck, cut
 
 ⇨ TEX, tek, taş, diş, keth, кас, кыс, kesmek, kesici, kıs, çık, caka, cu’uc kuruk 切る きる 	kiru काट्नु -cıra kerdene  
 
-Sectio secundo second 2 vs 
-Sectio sex sechs six 6 六 VS Lösen [[LYS]] 六 reissen? 
+Sectio secundo second 2 vs  
+Sectio sex sechs six 6 六 VS Lösen [[LYS]] 六 reissen?  
