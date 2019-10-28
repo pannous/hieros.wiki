@@ -1,5 +1,7 @@
 [𓏯](𓏯)   
 [[𓂋]] Reis/Leis [[𓎫]]  
+[[𓂋]] Reuse/weir/creel [[𓎫]]  
+[[𓂋]] corn/creel [[𓎫]]  
 [[𓈖]] NiLa 0,ø [[𓂜]][[𓈖]] Null=La 𓌳𐤋לlL [[lys]]  
 [[𓏸]] líng [[𓋪]] 〇 ring 0 领铃岭陵零 𓈒𓏸🕭💍⊚∘˚  
 [[𓇷]] lune [[𓇸]] moon [[𓇺]] [[𓇹]] mound mouth [[𓂌]] [[𓂋]] many [[𓏠]] maisno [[𓂜]] mini   
