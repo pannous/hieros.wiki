@@ -110,6 +110,8 @@ current
 
 口 kǒu®  
 古 Gǔ ♁ geo gero ⊕ gaia ghier 𓄤 gvair  
+曲 qū® curve… circle … 
+曲 qū® choir
 国 guó Gau  
 高 gāo great/high  고  
 巨 kîr jù® gú® great  
