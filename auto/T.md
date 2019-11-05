@@ -7,6 +7,8 @@ tc->k   𓎟
 tz<>dz  𓄑 𓂎 
 ƒyt	𓆑
 ƒit	𓇋
+[ty](Adjectives)	𓍘𓇋 
+tai 台	𓍔  (table/theke/desk/stage/station…) <> 𓊨 stair/stand 𓊢 then 𓊽 djed  
 tan     𓌙 <?> 𓌘
 eidan?  𓆇
 tag/end 𓏴
