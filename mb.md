@@ -1,4 +1,4 @@
-[[𓅓]] AmBi valence  
+[[𓅓]] [[AmBi]] valence  
 [[𓅱]] min/bin > won > wn [[mn]] [I](https://en.wiktionary.org/wiki/I/translations#Pronoun)  
 [[𓅱]] mir/wir 𓅱𓏌[[𓍢]][[𓏲]]  
 免 mian 娩 wan 挽  
