@@ -99,19 +99,23 @@ Faces of some conquerers:
 There are three main aspects of DNA studies:  
 1. mitochondrial DNA maternal lines don't recombine.  
 2. Y-DNA paternal lines of Y-chromosome don't recombine but reorder.  
-3. Whole genome: each person has up to 2^30 = 1 billion anchestor within 600 years: Everyone is related!  
+3. Whole genome studies
 4. X-DNA semi conserved: only recombines at corners  
+
+Each person has up to 2^30 = 1 billion anchestor within 600 years: 
+Every human is related if you go back some centuries or millenia!  
 
 [[Moral]]:  
 Famous DNA researcher David [Reich](https://www.theatlantic.com/science/archive/2018/03/ancient-dna-history/554798/?single_page=true) once had German collaborators drop out of a study when the findings seemed to mirror too closely Nazi propaganda about the Aryan race.  
 
 A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a [golden eye implant](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). The first predynastic mummy in Egyptian Gebelein had [red hair](https://en.wikipedia.org/wiki/Gebelein_predynastic_mummies) too.  
 
-"DNA is doing is it’s forcing the hand of this discussion in archaeology, showing that in fact, major movements of people do occur. They are sometimes sharp and dramatic, and they involve large-scale population replacements over a relatively short period of time."  
+"DNA is doing its forcing the hand of this discussion in archaeology, showing that in fact, major movements of people do occur. They are sometimes sharp and dramatic, and they involve large-scale population replacements over a relatively short period of time."  
 
 
 
 Hitler maybe forever destroyed the opportunity for scientists to have a rational unpolitical discussion about finds like these in Ancient Israel (then called Galilee) : https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html  
+"[6500] years ago in what is now northern Israel, waves of migrating people from the north and east — present-day Iran and Turkey — arrived in the region. And this influx of newcomers had a profound effect, transforming the emerging culture."
 
 Haplogroups of the Egyptian population:  
 ![image](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png)  
