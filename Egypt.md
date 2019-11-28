@@ -11,6 +11,9 @@ E as abbrevation for Hut(house) compare
 [É](https://en.wikipedia.org/wiki/%C3%89_(temple)) (Cuneiform: 𒂍) the Sumerian word or symbol for house  
 
 Other names:  
+𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 CarMi® ⲭⲏⲙⲓ (khēmi) (Bahairic) ⲕⲏⲙⲉ (kēme) (Sahidic)  
+𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 māt muṣur 𒆳𒈬𒀫   𒆳=[[𓇾]]  
+𓌻𓂋𓇋𓈙𓊖 M.R.I𓈙 <>  מִצְרַיִם‎ mitsráyim Mizraim  מצרין‎ miṣrēn Miseren Мисар  मिस्र Misery Mystery Myth Masar MarsUr 𓈙𓊖
 Mizraim see [human](Human) and holy [Mus](Mus)/Mistel tree 𓇗  
   crown of Upper Egypt   𓏇  𓇋  𓊃  𓏏  𓏯  𓆗  
   crown of Upper Egypt   𓏇  𓊃  𓅱  𓏏  𓋒  
