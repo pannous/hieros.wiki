@@ -17,12 +17,18 @@ Other names:
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 CarMis® ⲭⲏⲙⲓ khēmi (Bahairic) ⲕⲏⲙⲉ kēmes (Sahidic)  
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 māt muṣur 𒆳𒈬𒀫   𒆳=[[𓇾]]  
 𓇾𓌻𓂋𓇋𓈙𓊖 M*R.I.S.UR <> Masar مصر‎ mesr MarsUr 𓈙𓊖  Mars ♂ / Merser ☿ MERKUR  
-𓇾𓌻𓂋𓇋𓈙𓊖 M*R.I𓈙 <> מִצְרַיִם‎ mitsráyim Mizraim מצרין‎ miṣrēn Miseren Мисар मिस्र  
-  𓌻𓂋𓇋𓈙 <> מצ Miz MUS 𓇗 Music Mistel Misery Mystery Myth famoser
-𓇾 CarMi® ⲭⲏⲙⲓ khēmi ⲕⲏⲙⲉ kēme <> kolm=**3**@FIN golbmɑ
-𓇾 Mizraim מצרין‎ mica=3 @Muysca/Mosca/Moche (Columbia) kimiša
-𓇾𓌻𓂋𓇋𓈙𓊖 TerraMarissa Maurithia <> 
-𓇿𓌻𓂋𓏮𓇜𓊖  Tamerika  Tamerita Amoricha Amfrica  
+𓇾𓌻𓂋𓇋𓈙𓊖 M*R.I𓈙 <> מִצְרַיִם‎ mitsráyim Mizraim מצרין‎ miṣrēn Miseren Мисар मिस्र   
+  𓌻𓂋𓇋𓈙 <> מצ Miz MUS 𓇗 Music Mistel Misery Mystery Myth famoser  
+𓇾 CarMi® ⲭⲏⲙⲓ khēmi ⲕⲏⲙⲉ kēme <> kolm=**3**@FIN golbmɑ  
+𓇾 Mizraim מצרין‎ mica=3 @Muysca/Mosca/Moche (Columbia) kimiša  
+𓇾𓌻𓂋𓇋𓈙𓊖 TerraMarissa Maurithia <>  
+𓇿𓌻𓂋𓏮𓇜𓊖  Tamerika  Tamerita Amoricha Amfrica   
+
+<> Africa
+    The Punic or Phoenician word ʿafar, meaning "dust", which has cognates in other Semitic languages.  
+    The Berber word ifri (plural ifran), meaning "cave", in reference to cave dwellers of Tunisia  
+    Ancient Greek suffix ἀ- (a-) + φρίκη f (phríkē), meaning "without cold" a¬frigid    
+    Latin aprica meaning "sunny".  
 
   crown of Upper Egypt   𓏇  𓇋  𓊃  𓏏  𓏯  𓆗  
   crown of Upper Egypt   𓏇  𓊃  𓅱  𓏏  𓋒  
