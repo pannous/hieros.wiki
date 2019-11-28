@@ -1,27 +1,26 @@
 Egypt = [Hut](hut)-[Ka](Ka)-[Ptah](Ptah)  
-Mycenaean 𐁁𐀓𐀠𐀴𐀍 ai-ku-pi-ti-jo (egyptian)
-Αἴγυπτος Aíguptos
+Mycenaean 𐁁𐀓𐀠𐀴𐀍 ai-ku-pi-ti-jo (egyptian)  
+Αἴγυπτος Aíguptos  
 𒄭𒆪𒌒𒋫𒀪 ḫikuptaḫ 
 
 House of the Soul of Ptah or  
 House of the Copta, predecessors of [Copts](https://en.wikipedia.org/wiki/Copt) ⲁⲫⲱⲧ ↔ ⲉⲫⲱⲧ  
 
-   jackal   𓋴  𓍋  𓃀  𓃤  
-gyb ⇔ Egypt  
-
-
 E as abbrevation for Hut(house) compare  
 [É](https://en.wikipedia.org/wiki/%C3%89_(temple)) (Cuneiform: 𒂍) the Sumerian word or symbol for house  
 
 Other names:  
+
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 CarMis® ⲭⲏⲙⲓ khēmi (Bahairic) ⲕⲏⲙⲉ kēmes (Sahidic)  
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 māt muṣur 𒆳𒈬𒀫   𒆳=[[𓇾]]  
 𓇾𓌻𓂋𓇋𓈙𓊖 M*R.I.S.UR <> Masar مصر‎ mesr MarsUr 𓈙𓊖  Mars ♂ / Merser ☿ MERKUR  
+  𓌻𓂋𓇋𓈙 Masur <> Mason 𓈙 / (Stein)Metz :  
 𓇾𓌻𓂋𓇋𓈙𓊖 M*R.I𓈙 <> מִצְרַיִם‎ mitsráyim Mizraim מצרין‎ miṣrēn Miseren Мисар मिस्र   
   𓌻𓂋𓇋𓈙 <> מצ Miz MUS 𓇗 Music Mistel Misery Mystery Myth famoser  
-𓇾 CarMi® ⲭⲏⲙⲓ khēmi ⲕⲏⲙⲉ kēme <> kolm=**3**@FIN golbmɑ  
+𓇾𓂋𓌻𓇋 CarMi® ⲭⲏⲙⲓ khēmi ⲕⲏⲙⲉ kēme <> kolm=**3**@FIN golbmɑ  
 𓇾 Mizraim מצרין‎ mica=3 @Muysca/Mosca/Moche (Columbia) kimiša  
 𓇾𓌻𓂋𓇋𓈙𓊖 TerraMarissa Maurithia <>  
+𓇾𓌻𓂋𓇋 Terra Maria & [[Jakob]] E-Copts Egypt    
 𓇿𓌻𓂋𓏮𓇜𓊖  Tamerika  Tamerita Amoricha Amfrica   
 
 <> Africa
@@ -58,3 +57,8 @@ Khmet or Cometheor [𓆎](𓆎)
 [𓋉](𓋉) Menes 𓋊 => k'Amon amen Moon Monthu ... Narmer⋍Norman?  
 Children of [Men](Human)?  
 𓈾 Mensartio  
+
+
+   jackal   𓋴  𓍋  𓃀  𓃤  
+gyb ⇔ Egypt  
+
