@@ -13,11 +13,11 @@ Other names:
 
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 CarMis® ⲭⲏⲙⲓ khēmi (Bahairic) ⲕⲏⲙⲉ kēmes (Sahidic)  
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 māt muṣur 𒆳𒈬𒀫   𒆳=[[𓇾]]  
-𓇾𓌻𓂋𓇋𓈙𓊖 M*R.I.S.UR <> Masar مصر‎ mesr MarsUr 𓈙𓊖  Mars ♂ / Merser ☿ MERKUR  
-  𓌻𓂋𓇋𓈙 Masur <> Mason 𓈙 / (Stein)Metz :  
+𓇾𓌻𓂋𓇋𓈙𓊖 M_R.I.S.UR <> Masar مصر‎ mesr MarsUr 𓈙𓊖  Mars ♂ | Merser ☿ MERKUR  
+  𓌻𓂋𓇋𓈙 Masur <> Mason 𓈙 | (Stein)Metz :  
 𓇾𓌻𓂋𓇋𓈙𓊖 M*R.I𓈙 <> מִצְרַיִם‎ mitsráyim Mizraim מצרין‎ miṣrēn Miseren Мисар मिस्र   
   𓌻𓂋𓇋𓈙 <> מצ Miz MUS 𓇗 Music Mistel Misery Mystery Myth famoser  
-𓇾𓂋𓌻𓇋 CarMi® ⲭⲏⲙⲓ khēmi ⲕⲏⲙⲉ kēme <> kolm=**3**@FIN golbmɑ  
+𓇾𓂋𓌻𓇋 CarMi® ⲭⲏⲙⲓ khēmi [[𓆎]] ⲕⲏⲙⲉ kēme <> kolm=**3**@FIN golbmɑ  
 𓇾 Mizraim מצרין‎ mica=3 @Muysca/Mosca/Moche (Columbia) kimiša  
 𓇾𓌻𓂋𓇋𓈙𓊖 TerraMarissa Maurithia <>  
 𓇾𓌻𓂋𓇋 Terra Maria & [[Jakob]] E-Copts Egypt    
