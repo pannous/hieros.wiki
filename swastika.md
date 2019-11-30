@@ -44,8 +44,9 @@ Possible etymologic connections of 卍:
 卍 swastika from from Sanskrit स्वस्तिक (svastika) = well-being / luck  
 𓃟 Schwein ⇔ Glück  
 𓅯[𓅬](𓅬)[Schwan](Genesis)⇔ schwanen ahnen ⇔ sense [𓅬](𓅬) guess  
-s'WÀN 卍 ⇔ 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 盘 pán = all ⇔ [Peter](Peter) 𓊹  
-𓊹𓊹𓊹𓊹 𓈉 Shan Swa 𓆄Shu 𓆅 𓊡 𓍢  
+𓆄 Swa Shu 𓆅 sWÀN 卍 
+[[𓈉]] Shan 𓊹𓊹𓊹𓊹 center 𓏶中重  
+𓊡 𓍢 WÀN 卍 Winde Wende ⇔ 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 𓎟 盘 pán = all ⇔ [Peter](Peter) 𓊹     
 [𓅬](𓅬) Gunst ⇔ Glück ⇔ [Kalika](https://en.wikipedia.org/wiki/Kali) ⇔ [𓎟](𓎟) @ 𓎡 @ Samarra  qed!?  
 𓋴 𓏠 𓈖 𓅭 gamnsen(goose) ⇔ 𓋴GammaDion ⇔ 𓇳𓊹 ⇔ Summer  
 
