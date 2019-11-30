@@ -70,6 +70,8 @@ Kalika die vierarmige Glücksfee:
 
 WÀN 卍 PAN [𓎟](𓎟) vạn all meaning "all" or "eternity" (lit. myriad) Kali ⇔ [𓎟](𓎟) vs Nirvana  
 
+VS Wǔfāng Shàngdì 五方上帝 Five Forms of the Highest Deity 4+1 = whole WÀN => One  
+
 完 玩 王 网 福  
 
 𓊡𓊹 4 Fahnen ⇔ narba=4!?   निर्वाण nirvāṇa ⋍ no wind  
