@@ -62,6 +62,9 @@ Swasti ⇔ Su𓊡, west𓊡, vostok𓊡ost !
 
 Schwanenflug Augurs => auspicious (g'lucky) !!  
 
+Kalika die vierarmige Glücksfee:  
+!()[https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Goddess_Kali.jpg/440px-Goddess_Kali.jpg}
+
 WÀN 卍 PAN [𓎟](𓎟) vạn all meaning "all" or "eternity" (lit. myriad) Kali ⇔ [𓎟](𓎟) vs Nirvana  
 
 完 玩 王 网 福  
