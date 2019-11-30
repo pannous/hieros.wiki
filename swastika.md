@@ -52,7 +52,7 @@ Possible etymologic connections of 卍:
 [𓅬](𓅬) Gunst ⇔ Glück ⇔ [Kalika](https://en.wikipedia.org/wiki/Kali) ⇔ [𓎟](𓎟) @ 𓎡 @ Samarra  qed!?  
 𓋴 𓏠 𓈖 𓅭 gamnsen(goose) ⇔ 𓋴 GammaDion 卍 ⇔ 𓊹𓇳 ⇔ Summer  
 𓆂𓅿𓆀𓁷 Svantevit <> 四面神 Simianshen 四卐申占shēn 𓋹单   
-𓆂𓅿𓆀𓁷 WÀN 卍 Fantian 梵天  
+𓆂𓅿𓆀𓁷 WÀN 卍 Fantian 梵天  佛 fó  
 𓊹𓊹𓊹𓊹 center 𓏶中重垂車    
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/%E4%B8%AD-zhou.svg/120px-%E4%B8%AD-zhou.svg.png) ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/%E4%B8%AD-bronze-shang.svg/120px-%E4%B8%AD-bronze-shang.svg.png)
 
