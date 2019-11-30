@@ -55,7 +55,9 @@ Swasti ⇔ Su𓊡, west𓊡, vostok𓊡ost !
 
 Schwanenflug Augurs => auspicious (g'lucky) !!  
 
-WÀN 卍 vạn all meaning "all" or "eternity" (lit. myriad) Kali ⇔ [𓎟](𓎟) vs Nirvana  
+WÀN 卍 PAN [𓎟](𓎟) vạn all meaning "all" or "eternity" (lit. myriad) Kali ⇔ [𓎟](𓎟) vs Nirvana  
+
+完 玩 王 网 福  
 
 𓊡𓊹 4 Fahnen ⇔ narba=4!?   निर्वाण nirvāṇa ⋍ no wind  
 𓅂 vạn ⇔ Phoenix 𓅂 凤凤 (see Samarra bowl and wiki)  
