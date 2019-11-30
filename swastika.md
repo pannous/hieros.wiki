@@ -19,7 +19,7 @@ Indus valley:
 It is one of most common symbols found on Mesopotamian coins (from 500BC?).  
 ![](http://www.coinindia.com/Yolamira-412.05.jpg)  
 
-The relationship possible relationship of the swastika with the following symbols needs further investigation:  
+Possible relationships of the swastika with the following symbols needs further investigation:  
 Naga 𒀱 𓃶  
 aNKhar [𓋹](𓋹)𓈖𓐍 𓃶  
 naraka=hell! vs [Nature](Nature) 𓇓 𓇑  
