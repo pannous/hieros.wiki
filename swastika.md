@@ -53,6 +53,9 @@ Possible etymologic connections of 卍:
 𓊹𓊹𓊹𓊹 center 𓏶中重垂車    
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/%E4%B8%AD-zhou.svg/120px-%E4%B8%AD-zhou.svg.png) ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/%E4%B8%AD-bronze-shang.svg/120px-%E4%B8%AD-bronze-shang.svg.png)
 
+Boian culture :  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Boian_culture_2011_12.JPG/1599px-Boian_culture_2011_12.JPG)
+
 Swan-stick @ russia  
 
 Swasti ⇔ Su𓊡, west𓊡, vostok𓊡ost !  
