@@ -8,7 +8,14 @@ According to genetic studies on ancient DNA published in 2018, the Maikop popula
 
 However it seems to be genetically not very [[PIE]]?
 
-    Majkop verfügen sowohl über eine «paläolithische» Haplogruppe (U8) als auch über «neolithische» Haplogruppen: V (Недолужко u. a. 2014), T2, N1. Bei einem Objekt aus einem Grab bei der Staniza Novosvobodnaja fanden wir auch die Haplogruppe М52. Die gewonnenen Daten sprechen für eine (auf dem Niveau der mitochondrialen DNA) mögliche genetische Gemeinschaft der archäologischen Kulturen von Majkop und Novosvobodnaja.
+Majkop verfügen sowohl über eine «paläolithische» Haplogruppe (U8) als auch über «neolithische» Haplogruppen: V (Недолужко u. a. 2014), T2, N1. Bei einem Objekt aus einem Grab bei der Staniza Novosvobodnaja fanden wir auch die Haplogruppe М52. Die gewonnenen Daten sprechen für eine (auf dem Niveau der mitochondrialen DNA) mögliche genetische Gemeinschaft der archäologischen Kulturen von Majkop und Novosvobodnaja.
+
+
+As you can see these folks have ONLY 2.5% of R1b and up to 75.5% of G & J!
+
+The presence of Indian-specific mtDNA haplogroup M52 is surprising.
+
+https://eurogenes.blogspot.com/2018/11/big-deal-of-2018-yamnaya-not-related-to.html
 
 ON the other hand:
 https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml
