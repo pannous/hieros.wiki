@@ -76,10 +76,11 @@ Berber  nat/nath⋍nas: natche (𓈖𓏏-je) natta (𓈖𓏏-ta) nasse (𓈖𓏏
 Again, this may not forbid links to European languages, rather hint to basal Egyptian intermediate or root forms.  
 
 Kartvelian languages belong to the same superfamily :  
+In the context of Maykop, the central new puzzle-piece in the formation of urbanization, allow us to compare the Kartvelian paradigm (e.g. Georgian):
 
 |	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
-1st s. 		|𓇋	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,[𓅱](𓅱),me,my  
+1st s. 		|𓇋	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,wir,[𓅱](𓅱),me,my  
 2nd s.m. 	|𓎡	|she(n) 	|𓏏[𓍢](𓍢) tu(n) 		|thou,tu,Du,Seine…(majestic)  
 2nd s.f. 	|𓏏	|she(n) 	|𓏏𓈖 tən 		|ta,tien,Deine  
 3rd s.m. 	|[𓆑](𓆑)	|es 	|𓇓𓍢 su		|phe,phis,son,sein,su,es  
@@ -89,6 +90,9 @@ Kartvelian languages belong to the same superfamily :
 3rd p. 		|𓋴𓈖𓏪	|eseni 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
 note the second person plural 𓏏𓎡𓈖𓏪 tkven, being the perfect intermediate between Egyptian 𓏏𓈖𓏪 and 𓎡𓈖𓏤𓏤𓏤.
+
+Is it possible that Kartvelian languages belong to the same superfamily?
+Through intense contact, people of different genetical and linguistic background can adopt not just loanwords and [[wanderwords]] but even grammatical features. We propose that PIE and Semitic were both heavily influenced by the pioneers of the copper revolution, with their early centers in Varna and Maykop, Caucasia.
 
 [𓏏](𓏏)[𓍿](𓍿) as th/c is forgivably cose to 'sh'  
 Also note the [pluralis maiestatis](https://en.wikipedia.org/wiki/Royal_we)​  
