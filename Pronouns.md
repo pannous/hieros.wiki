@@ -80,15 +80,16 @@ Kartvelian languages belong to the same superfamily :
 |	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
 1st s. 		|𓇋	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,[𓅱](𓅱),me,my  
-2nd s.m. 	|𓎡	|she(n) 	|𓏏[𓍢](𓍢) tu(n) 		|thou,tu,Du  
+2nd s.m. 	|𓎡	|she(n) 	|𓏏[𓍢](𓍢) tu(n) 		|thou,tu,Du,Seine…(majestic)  
 2nd s.f. 	|𓏏	|she(n) 	|𓏏𓈖 tən 		|ta,tien,Deine  
 3rd s.m. 	|[𓆑](𓆑)	|es 	|𓇓𓍢 su		|phe,phis,son,sein,su,es  
 3rd s.f. 	|𓋴	|es,eg 	|𓋴,Γ	 		|she, sie, es  
-1st p. 		|𓈖𓏪	|chven 	|𓈖𓏤𓏤𓏤 nus 		|nu[𓍢](𓍢),nous,uns,on  
-2nd p. 		|𓏏𓈖𓏪	|tkven 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine  
+1st p. 		|𓈖𓏪	|ჩვენ čvenu 	|𓈖𓏤𓏤𓏤 nus 		|nu[𓍢](𓍢),nous,uns,on  
+2nd p. 		|𓏏𓈖𓏪/𓎡𓈖𓏤𓏤𓏤 |tkven! 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine  
 3rd p. 		|𓋴𓈖𓏪	|eseni 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
-note the second person 𓏏𓎡𓈖𓏪 tkven !  
+note the second person plural 𓏏𓎡𓈖𓏪 tkven, being the perfect intermediate between Egyptian 𓏏𓈖𓏪 and 𓎡𓈖𓏤𓏤𓏤.
+
 [𓏏](𓏏)[𓍿](𓍿) as th/c is forgivably cose to 'sh'  
 Also note the [pluralis maiestatis](https://en.wikipedia.org/wiki/Royal_we)​  
 We [𓅱](𓅱) 我  
