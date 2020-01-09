@@ -1,13 +1,13 @@
-TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna
+𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna
+
+𒁷 TIN [[𓍿]] [[CON]] cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [[Scythian]]
 
 ![](https://user-images.githubusercontent.com/516118/72071637-2735f000-32e4-11ea-88b7-cfbb2635d15a.png)  
 DinGir Stern:stanna 𒀭𒈾 anna ón
 
-κασσίτερος kassíteros from the Kaspian (Cau**casus**) just like 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 (Kaspian) lapis lazuli  
-
 Gir <> chrome калај kalaj chalco ≠ clay
 
-Tin and copper have to be investigated together, as silver and gold.
+Tin and [[copper]] have to be investigated together, as silver and gold.
 
 金 <> Zinke [[Zahn]] [[cone]]
 
@@ -16,12 +16,19 @@ Tin was more valuable than gold in the Bronze age.
 
 ⲑⲣⲁⲛ त्रपु trapun 
 
-SHINING tin 金 (釒⻐) jīn > gold 
-RED tin 𓍿𓅓色   🔴||色 crimson +++ 🔴|ZinnZe 橙色 zhongsè ⇔ BronZe 铜色 tongsè taint ⇔ paint / δnth ⇔ taint tan ⇔ Zinn ++ ⇔ 丹 dān δn Zinn-ober ⇔ 单 dān / Prs ⇔ πυρός phyros pers !! / πυρός, ά red, fire-colored / πυρράζ phyr = red  
-BROWN tin : bronze בלעך 𓍖 𓈔 𓈓 𓃀𓈞𓄑
-WHITE tin Blech בלעך chalco Kalc
-GREEN copper : [[Span]] ⲑⲣⲁ
-GREEN copper : kalay chlor chalco
+SHINING tin 金 (釒⻐) jīn > gold  
+[[RED]] tin chrome 𓍿𓅓色  🔴 crimson Zinn-ober  
+ORANGE tin 🔶 橙色 zhongsè ⇔ BronZe 铜色 tongsè ZinnZe taint 丹 dān δn   
+FIREY tin ⇔ ♀ 单 dān / Prs ⇔ πυρός phyros pers !! / πυρός, ά red, fire-colored / πυρράζ phyred = red  
+BROWN tin : firey bronze בלעך 𓍖 𓈔 𓈓 𓃀𓈞𓄑  
+WHITE tin Blech בלעך chalco Kalc  
+GREEN copper : kalay chlor chalco  
+GREEN copper : Span ⲑⲣⲁ  
+BLACK copper/smiths Semites from the Blue/Black sea (Shining-black ≠ 🔴!)  
+ⲑⲣⲁⲛ قَصْدِير‎ qaṣdīrn κασσίτερος kassíteros from the **Kaspian** (Cau**casus**) just like  
+𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 (Kaspian) lapis lazuli  
+𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)  
+
 
 ⲑⲣⲁⲛ tin vs ⲃⲁⲥⲛϭ bronzen
 
