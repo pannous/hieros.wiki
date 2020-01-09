@@ -22,8 +22,8 @@ Later ante was simplified to 'taii/tau ~ to :
 EG| |EN|note
 --|-|-|--
 𓏏 𓄿 𓇋 𓇋 𓀀||(pos. adj.) my|[TO](Prepositions) me  
-𓏏 𓄿 𓇋 𓇋 𓆑||(pos. adj.) his|TO svu  
-𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou  
+𓏏 𓄿 𓇋 𓇋 𓆑||(pos. adj.) his|TO svun (dessen)  
+𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou (Dich) 
 
 The first person form is irregular with variants of  
 [𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,ich,eghwo,wogo, ĝu𒈬,ĝa𒂷,𐎀𐎐𐎋, an'ich, nik, nga 我 < ante.yo  QED!  
