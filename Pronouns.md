@@ -13,9 +13,17 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine, …  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
-Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** or 𓈖𓈖  'anna' as directional **An**rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
-
 Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤  
+
+Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** or 𓈖𓈖  'anna' as directional **[An](Prepositions)**rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
+
+Later ante was simplified to 'taii/tau ~ to :
+
+EG| |EN|note
+--|-|-|--
+𓏏 𓄿 𓇋 𓇋 𓀀||(pos. adj.) my|[TO](Prepositions) me  
+𓏏 𓄿 𓇋 𓇋 𓆑||(pos. adj.) his|TO svu  
+𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou  
 
 The first person form is irregular with variants of  
 [𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,ich,eghwo,wogo, ĝu𒈬,ĝa𒂷,𐎀𐎐𐎋, an'ich, nik, nga 我 < ante.yo  QED!  
