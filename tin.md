@@ -5,6 +5,8 @@
 ![](https://user-images.githubusercontent.com/516118/72071637-2735f000-32e4-11ea-88b7-cfbb2635d15a.png)  
 DinGir Stern:stanna 𒀭𒈾 anna ón
 
+♀ 单 dān Devane Ivonne Venus goddess of copper/tin  
+
 Gir <> chrome калај kalaj chalco ≠ clay
 
 Tin and [[copper]] have to be investigated together, as silver and gold.
