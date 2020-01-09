@@ -21,7 +21,7 @@ Tin was more valuable than gold in the Bronze age.
 SHINING tin 金 (釒⻐) jīn > gold  
 [[RED]] tin chrome 𓍿𓅓色  🔴 crimson Zinn-ober  
 ORANGE tin 🔶 橙色 zhongsè ⇔ BronZe 铜色 tongsè ZinnZe taint 丹 dān δn   
-FIREY tin ⇔ ♀ 单 dān / Prs ⇔ πυρός phyros pers !! / πυρός, ά red, fire-colored / πυρράζ phyred = red  
+FIREY tin ⇔ ♀ 单 dān / Prs ⇔ πυρός phyros pers !! / πυρός fire-colored / πυρράζ phyred = red  
 BROWN tin : firey bronze בלעך 𓍖 𓈔 𓈓 𓃀𓈞𓄑  
 WHITE tin Blech בלעך chalco Kalc  
 GREEN copper : kalay chlor chalco  
