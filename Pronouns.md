@@ -21,7 +21,7 @@ Later ante was simplified to 'taii/tau ~ to :
 
 EG| |EN|note
 --|-|-|--
-𓏏 𓄿 𓇋 𓇋 𓀀||(pos. adj.) my|[TO](Prepositions) me  
+𓏏 𓄿 𓇋 𓇋 𓀀||(pos. adj.) my|[TO](Prepositions) me (der Meine)  
 𓏏 𓄿 𓇋 𓇋 𓆑||(pos. adj.) his|TO svun (dessen)  
 𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou (Dich) 
 
