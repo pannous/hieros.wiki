@@ -1,4 +1,4 @@
-𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna Ištar [[𓊨]][[𓏣]]  < ♀[[𓋹]] Θankh > Zink / אָנְכָא‎‎ ānḵā नाग > nāgá [[𓊖]]  
+𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [[𓊨]][[𓏣]]  < ♀[[𓋹]] Θankh > Zink / אָנְכָא‎‎ ānḵā नाग > nāgá [[𓊖]]  
 
 𒁷 TIN [[𓍿]] [[CON]] cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [[Scythian]]
 
