@@ -1,11 +1,12 @@
-𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna
+𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna Ištar [[𓊨]][[𓏣]]  < ♀[[𓋹] Θankh > Zink / אָנְכָא‎‎ ānḵā नाग > nāgá [[𓊖]]  
 
 𒁷 TIN [[𓍿]] [[CON]] cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [[Scythian]]
 
 ![](https://user-images.githubusercontent.com/516118/72071637-2735f000-32e4-11ea-88b7-cfbb2635d15a.png)  
 DinGir Stern:stanna 𒀭𒈾 anna ón
 
-♀ 单 dān Devane Ivonne Venus goddess of copper/tin  
+♀ 单 DON dān Devane Ivonne Venus water/river goddess of copper/tin  
+♀ 单 Ister (Donau) Ištar /  goddess of metallurgy…
 
 Gir <> chrome калај kalaj chalco ≠ clay
 
@@ -33,16 +34,20 @@ BLACK copper/smiths Semites from the Blue/Black sea (Shining-black ≠ 🔴!)
 
 
 ⲑⲣⲁⲛ tin vs ⲃⲁⲥⲛϭ bronzen
-
+```
 铜	tong2	TIN	copper	tóng:铜:⿰钅同 jīn tóng
-锻	duan4		forge/wrought/to discipline	duàn:锻:⿰钅段 jīn duàn
-钝	dun4	dumpf	blunt/stupid	dùn:钝:⿰钅屯 jīn dùnb
-衔	xian2	@zähn/zinken	hold in mouth/hold in mouth/nominal office	xián:衔:⿲彳钅亍 chì jīn háng
+锻	duan4		forge	duàn:锻:⿰钅段 jīn duàn
+钝	dun4		dumb/blunt	dùn:钝:⿰钅屯 jīn dùnb
+衔	xian2	@zähn/zinken	Zange	xián:衔:⿲彳钅亍 chì jīn háng
 铅	qian1	ZINN	lead (metal)	qiān:铅:⿰钅㕣 jīn ?
-钱	qian2	COIN	(coin/money	qián:钱:⿰钅戋 jīn jiān	
-镜	jing4	√SHINE	mirror	jìng:镜:⿰钅竟 jīn jìng
-
+钱	qian2	COIN	coin/money	qián:钱:⿰钅戋 jīn jiān	
+镜	jing4	♀ √SHINE	mirror	jìng:镜:⿰钅竟 jīn jìng   
+versus
 钛	tai4	Ti	titanium	taì:钛:⿰钅太 jīn taì
-铁	tie3	TIN	iron	tiě:铁:⿰钅失 jīn shī							
+铁	tie3	🔥 tiet 🜂 tyran	iron ♂	tiě:铁:⿰钅失 jīn shī							
+```
+Θankh > zwinkern twinkle 🌟[[𓇼]]  
+Θankh > Dianka Diana Devas Venus  
+Θankh > dongle 单 > single  
 
 בְּדִיל‎ b’dil <> Abteil (separate Spart Span ⲑⲣⲁ)
