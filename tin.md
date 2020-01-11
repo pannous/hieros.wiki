@@ -44,7 +44,7 @@ BLACK copper/smiths Semites from the Blue/Black sea (Shining-black ≠ 🔴!)
 镜	jing4	♀ √SHINE	mirror	jìng:镜:⿰钅竟 jīn jìng   
 versus
 钛	tai4	Ti	titanium	taì:钛:⿰钅太 jīn taì
-铁	tie3	🔥 tiet 🜂 tyran	iron ♂	tiě:铁:⿰钅失 jīn shī							
+铁	tie3	🔥 tiet 🜂 tyran	iron 然~热 ♂	tiě:铁:⿰钅失 jīn shī							
 ```
 Θankh > zwinkern twinkle 🌟[[𓇼]]  
 Θankh > Dianka Diana Devas Venus  
