@@ -16,12 +16,12 @@ Tin and [[copper]] have to be investigated together, as silver and gold.
 
 Tin was more valuable than gold in the Bronze age.
 
-
-ⲑⲣⲁⲛ त्रपु trapun 
-
-SHINING tin 金 (釒⻐) jīn > gold  
+SHINING tin 金 (釒⻐) jīn > gold 天 Tian Dayn Theon (Main god 帝 dì Deus) [[𓏙]][[𓏚]]太大    
+[[RED]] tin 丹 dān δn 🔴 taint ≠ Ton 陶 ⻐≠ 屯/缶/巾/土/田  
 [[RED]] tin chrome 𓍿𓅓色  🔴 crimson Zinn-ober  
-ORANGE tin 🔶 橙色 zhongsè ⇔ BronZe 铜色 tongsè ZinnZe taint 丹 dān δn   
+ORANGE tin 🔶 铜色 tongsè (copper)
+ORANGE tin 🔶 橙色 zhongsè ⇔ BronZe 
+ZinnZe taint 
 FIREY tin ⇔ ♀ 单 dān / Prs ⇔ πυρός phyros pers !! / πυρός fire-colored / πυρράζ phyred = red  
 BROWN tin : firey bronze בלעך 𓍖 𓈔 𓈓 𓃀𓈞𓄑  
 WHITE tin Blech בלעך chalco Kalc  
@@ -49,5 +49,7 @@ versus
 Θankh > zwinkern twinkle 🌟[[𓇼]]  
 Θankh > Dianka Diana Devas Venus  
 Θankh > dongle 单 > single  
+
+ⲑⲣⲁⲛ त्रपु trapun 
 
 בְּדִיל‎ b’dil <> Abteil (separate Spart Span ⲑⲣⲁ)
