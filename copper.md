@@ -1,8 +1,8 @@
-[[𓈕]] [[𓈕]] copper chop [[cone]] [[tin]] [[𓆩]] 
+[[𓈕]] [[𓈕]] copper chop [[cone]] [[tin]] [[𓆩]]  
 𓈔 𓏏 𓏮 𓂡 coppersmith Copten  
-𓆗/𓆚 CobRa 𓇴𓏤 𓆘
+𓆗/𓆚 CobRa 𓇴𓏤 𓆘  
 
-[[Tin]] and [[copper]] have to be investigated together, as silver and gold. [[Erz]]e,Erden
+[[Tin]] and [[copper]] have to be investigated together, as silver and gold. [[Erz]]e,Erden  
 
 ♀ 单 dān Devane Ivonne Venus goddess of copper/tin  
 
@@ -15,4 +15,4 @@ Caspian = [[tin]]
 Sicily (Hellenized since 750 BC), in the Kingdom of Pontus (8th century BC)  
 Sicily [[chisel]] [[Susa]] スズ suzu @ Scythian  
 
-Qoph, Cobra, Käfer, Copper, Kopf, (ver)Käufter?, Schopf, Haupt, Koban, quib, gypt, keep … ? <<
+Qoph, Cobra, Käfer, Copper, Kopf, (ver)Käufter?, Schopf, Haupt, Koban, quib, gypt, keep … ? <<  

@@ -4,7 +4,7 @@ KUR international mega root of urbanization (and Egyptian variants)
 It was of outmost importance to Indo-**Ger**manic pioneers.  
 
 𓊖 √QVRt⁴ ⊕  < G-B-R 🏔 > G-R-B [[𓅨]]  
-𓐍𓇳𓇶 KARAD
+𓐍𓇳𓇶 KARAD  
 𐊨 CARIAN LETTER Q  
 𐀏 LINEAR-B SYLLABLE KA  
 𐀤 LINEAR-B SYLLABLE QE  
@@ -20,16 +20,16 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER
 [𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  
 [[𓅨]] very great [[𓅨]]𓂋𓏏 √gVrt  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
-[𓈊](𓈊) cird 𒆳 𐘿 ⛼ 山 三 [[3]] vs [[4]] 𓊖 𐘾 quart 四 sìr  *hrids
-[𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí сан սար sɑɾ cerro ܛܘܪܐ‎ kĩrĩma…)
-[𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר‎, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)
+[𓈊](𓈊) cird 𒆳 𐘿 ⛼ 山 三 [[3]] vs [[4]] 𓊖 𐘾 quart 四 sìr  *hrids  
+[𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí сан սար sɑɾ cerro ܛܘܪܐ‎ kĩrĩma…)  
+[𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר‎, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [𓊖](𓊖) Gorod 𓊖𓏏𓏤 ⋍ city quarters [[4]] 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [[ting]])  
 [𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
 [𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
-[[𓐍]] Egyptian Letter *Kr/Cr/Chr/Scr gray/char-coal-black kara
-[𓊖](𓊖) kaRoad 𓈎 𓄿 𓎛 𓊌 𓏥 mud-plaster <> Granit?  راه‎ râh ରାସ୍ତା raster streets طِريج‎ ṭɪrij
+[[𓐍]] Egyptian Letter *Kr/Cr/Chr/Scr gray/char-coal-black kara  
+[𓊖](𓊖) kaRoad 𓈎 𓄿 𓎛 𓊌 𓏥 mud-plaster ⇔ Granit?  راه‎ râh ରାସ୍ତା raster streets طِريج‎ ṭɪrij  
 [𓂓](𓂓) kArBeit < 𓊖 *KaraBeit urban beith™  
 [𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman …  
 [𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis 𒄥 kurru كُرَة‎ kura@AR! кура کره‎ kore Gyros şar chariot > 𐃏 ROTA/[[Ratha]]  
@@ -104,22 +104,22 @@ current
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 
 [[colors]] colours  
-⚫ kara kala : black color [[𓐍]]  scr>svr
+⚫ kara kala : black color [[𓐍]]  scr>svr  
 𓐍 grau ≠ chrome chroma carne(skin/meat)  
 🍏 gouron 果 grün ⇔ grass *range  
 🍎 gourd  果 red karim kirsche 果水 guǒrshui cardi coeur 💗  赤 あか aka® ocre @ acre  
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange  
 〇 clear pure bei.de Hei vs Hel  
 
-口 kǒu®  [[𓂋]]
+口 kǒu®  [[𓂋]]  
 古 Gǔ ♁ geo gero ⊕ gaia ghier [[𓄤]] gvair  
-曲 qū® curve… circle … 
-曲 qū® choir
-国 guó Gau / Kur
+曲 qū® curve… circle …  
+曲 qū® choir  
+国 guó Gau / Kur  
 高 gāo great/high  고  
 巨 kîr jù® gú® great  
 囚 qiú® KUR 口人 kǒurén Kerker JURA  
-区 qū/oū Europe < qaRabe 𓊿 
+区 qū/oū Europe < qaRabe 𓊿  
 區 qū® Kur district country cir-3 vs qvrt-4 :  
 器 qì® gear Gerät *kʰrɯd 그릇 geureut QED  
 家 jiā -ier  vs Sau/[[dom]] طوموز‎  

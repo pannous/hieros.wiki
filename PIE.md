@@ -51,7 +51,7 @@ These genetic traits were carried by the Copper Kings:
 R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/) Second wave cattle herders, [Ashkenazim](https://en.wikipedia.org/wiki/Genetic_studies_on_Jews#Y-DNA_of_Ashkenazi_Jews), Chad!  
 R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/) Second wave: horse riders herding cattle  
 T2 rare but very Caucasian (+Alps) T1a=semitic shepherds with Scythian G1 and Berber E-V13  
-Q-L56 L595 Lost Maykop-Oxus-China Lineage, maybe not proper PIE, but pre-Turk/Dravidian
+Q-L56 L595 Lost Maykop-Oxus-China Lineage, maybe not proper PIE, but pre-Turk/Dravidian  
 
 Old lineages C1a2, H2 and I* are virtually extinct anywhere nowadays, and several others are now very rare in Europe (I2c, R1b-V88). G2a-L140 survived in IE elites from Scandinavia to India.  
 <!-- R1b-V88 was already a minority of lybian herders meating first (G2a) wave in western EU  -->  
@@ -101,10 +101,10 @@ Faces of some conquerers:
 There are three main aspects of DNA studies:  
 1. mitochondrial DNA maternal lines don't recombine.  
 2. Y-DNA paternal lines of Y-chromosome don't recombine but reorder.  
-3. Whole genome studies
+3. Whole genome studies  
 4. X-DNA semi conserved: only recombines at corners  
 
-Each person has up to 2^30 = 1 billion anchestor within 600 years: 
+Each person has up to 2^30 = 1 billion anchestor within 600 years:  
 Every human is related if you go back some centuries or millenia!  
 
 [[Moral]]:  
@@ -117,7 +117,7 @@ A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍300
 
 
 Hitler maybe forever destroyed the opportunity for scientists to have a rational unpolitical discussion about finds like these in Ancient Israel (then called Galilee) : https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html  
-"[6500] years ago in what is now northern Israel, waves of migrating people from the north and east — present-day Iran and Turkey — arrived in the region. And this influx of newcomers had a profound effect, transforming the emerging culture."
+"[6500] years ago in what is now northern Israel, waves of migrating people from the north and east — present-day Iran and Turkey — arrived in the region. And this influx of newcomers had a profound effect, transforming the emerging culture."  
 
 Haplogroups of the Egyptian population:  
 ![image](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png)  
