@@ -1,7 +1,10 @@
 https://en.wiktionary.org/wiki/Category:Cuneiform_block  
 https://en.m.wiktionary.org/wiki/Category:Sumerian_lemmas  
 https://en.m.wiktionary.org/wiki/Category:Akkadian_lemmas  
-The Akkadian syllabary and the Egyptian proto-[[alphabet]] converged to the first known true alphabet in [[Ugaritic]] about 1400BC.  
+
+Just as the latin alphabet was not merely used to write the latin language, Akkadian was used to wright foreign languages as well, including Elamite and Hittite.
+
+The Akkadian syllabary and the Egyptian proto-[[alphabet]] converged to the first known true alphabet in [[Ugaritic]] about 1400BC.   
 
 A layman's alignment of Akkadian and Egyptian signs:  
 
