@@ -1,6 +1,7 @@
 [[𓈕]] [[𓈕]] copper chop [[cone]] [[tin]] [[𓆩]]  
 𓈔 𓏏 𓏮 𓂡 coppersmith Copten  
 𓆗/𓆚 CobRa 𓇴𓏤 𓆘  
+𓃶 ♑ capri[cor](kur)n copper vs tin 𓋹 𓃶 Θankh  
 
 [[Tin]] and [[copper]] have to be investigated together, as silver and gold. [[Erz]]e,Erden  
 
