@@ -19,7 +19,7 @@ Indus valley:
 It is one of most common symbols found on Mesopotamian coins (from 500BC?).  
 ![](http://www.coinindia.com/Yolamira-412.05.jpg)  
 
-The relationship possible relationship of the swastika with the following symbols needs further investigation:  
+Possible relationships of the swastika with the following symbols needs further investigation:  
 Naga 𒀱 𓃶  
 aNKhar [𓋹](𓋹)𓈖𓐍 𓃶  
 naraka=hell! vs [Nature](Nature) 𓇓 𓇑  
@@ -44,10 +44,20 @@ Possible etymologic connections of 卍:
 卍 swastika from from Sanskrit स्वस्तिक (svastika) = well-being / luck  
 𓃟 Schwein ⇔ Glück  
 𓅯[𓅬](𓅬)[Schwan](Genesis)⇔ schwanen ahnen ⇔ sense [𓅬](𓅬) guess  
-s'WÀN 卍 ⇔ 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 盘 pán = all ⇔ [Peter](Peter) 𓊹  
-𓊹𓊹𓊹𓊹 𓈉 Shan Swa 𓆄Shu 𓆅 𓊡 𓍢  
+𓆂𓅿𓆀𓁷 Svantevit, four-headed god of war and divination in Slavic mythology  
+𓆄 Swa Shu 𓆅 sWÀN 卍  
+[[𓈉]] Shan 山 Schanze chance < cadere (fall)          
+𓊡 𓍢 WÀN 卍 Winde Wende ⇔ 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 𓎟 盘 pán = all ⇔ [Peter](Peter) 𓊹     
+卍 WÀN wander wonder Wender Wunder [[dreh]] turn  
 [𓅬](𓅬) Gunst ⇔ Glück ⇔ [Kalika](https://en.wikipedia.org/wiki/Kali) ⇔ [𓎟](𓎟) @ 𓎡 @ Samarra  qed!?  
-𓋴 𓏠 𓈖 𓅭 gamnsen(goose) ⇔ 𓋴GammaDion ⇔ 𓇳𓊹 ⇔ Summer  
+𓋴 𓏠 𓈖 𓅭 gamnsen(goose) ⇔ 𓋴 GammaDion 卍 ⇔ 𓊹𓇳 ⇔ Summer  
+𓆂𓅿𓆀𓁷 Svantevit <> 四面神 Simianshen 四卐申占shēn 𓋹单   
+𓆂𓅿𓆀𓁷 WÀN 卍 Fantian 梵天  佛 fó  
+𓊹𓊹𓊹𓊹 center 𓏶中重垂車    
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/%E4%B8%AD-zhou.svg/120px-%E4%B8%AD-zhou.svg.png) ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/%E4%B8%AD-bronze-shang.svg/120px-%E4%B8%AD-bronze-shang.svg.png)
+
+Boian culture :  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Boian_culture_2011_12.JPG/1599px-Boian_culture_2011_12.JPG)
 
 Swan-stick @ russia  
 
@@ -55,7 +65,14 @@ Swasti ⇔ Su𓊡, west𓊡, vostok𓊡ost !
 
 Schwanenflug Augurs => auspicious (g'lucky) !!  
 
-WÀN 卍 vạn all meaning "all" or "eternity" (lit. myriad) Kali ⇔ [𓎟](𓎟) vs Nirvana  
+Kalika die vierarmige Glücksfee:  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Goddess_Kali.jpg/440px-Goddess_Kali.jpg)  
+
+WÀN 卍 PAN [𓎟](𓎟) vạn all meaning "all" or "eternity" (lit. myriad) Kali ⇔ [𓎟](𓎟) vs Nirvana  
+
+VS Wǔfāng Shàngdì 五方上帝 Five Forms of the Highest Deity 4+1 = whole WÀN => One  
+
+完 玩 王 网 福  
 
 𓊡𓊹 4 Fahnen ⇔ narba=4!?   निर्वाण nirvāṇa ⋍ no wind  
 𓅂 vạn ⇔ Phoenix 𓅂 凤凤 (see Samarra bowl and wiki)  

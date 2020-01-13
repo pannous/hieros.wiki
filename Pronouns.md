@@ -13,14 +13,22 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine, …  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
-Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** or 𓈖𓈖  'anna' as directional **An**rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
-
 Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤  
 
+Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** or 𓈖𓈖  'anna' as directional **[An](Prepositions)**rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
+
+Later ante was simplified to 'taii/tau ~ to :
+
+EG| |EN|note
+--|-|-|--
+𓏏 𓄿 𓇋 𓇋 𓀀||(pos. adj.) my|[TO](Prepositions) me (der Meine)  
+𓏏 𓄿 𓇋 𓇋 𓆑||(pos. adj.) his|TO svun (dessen)  
+𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou (Dich) 
+
 The first person form is irregular with variants of  
-[𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,eghwo,wogo, ĝu𒈬,ĝa𒂷, an'ich, nik, nga 我 < ante.yo  QED!  
-𓅱[𓀀](𓀀) we wo 我 ma म moi,মই,mon,мань, man, мин min,mine,manch,mich,…  ^^  
-𓅱[𓀀](𓀀) ami 𐤠𐤪𐤰 amu 𐊚𐊎𐊒 ẽmu AnI unë  እኔ (ʾəne) أَنَا‎ ʾanā æna אנא‎ inā ܐܢܐ‎ naya an-yo Ente.I [[ante]-I [[AmBi]]  
+[𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,ich,eghwo,wogo, ĝu𒈬,ĝa𒂷,𐎀𐎐𐎋, an'ich, nik, nga 我 < ante.yo  QED!  
+𓅱[𓀀](𓀀) we wo 我 ma म moi,মই,mon,мань, man, мин min,mine,manch,mich,… 𐎀𐎐 ^^  
+𓅱[𓀀](𓀀) ami 𐤠𐤪𐤰 amu 𐊚𐊎𐊒 ẽmu 𐎀𐎐 AnI unë  እኔ (ʾəne) أَنَا‎ ʾanā æna אנא‎ inā ܐܢܐ‎ naya an-yo Ente.I [[ante]]-I [[AmBi]]  
 
 Ente 𓅱 ĝuĝa𒈬𒂷 𓅱 𐊚𐊎𐊒 ẽmu 𓆂 niǎo 鸟 𓈖𓇋𓅱𓅦  !  
 
@@ -68,19 +76,24 @@ Berber  nat/nath⋍nas: natche (𓈖𓏏-je) natta (𓈖𓏏-ta) nasse (𓈖𓏏
 Again, this may not forbid links to European languages, rather hint to basal Egyptian intermediate or root forms.  
 
 Kartvelian languages belong to the same superfamily :  
+In the context of Maykop, the central new puzzle-piece in the formation of urbanization, allow us to compare the Kartvelian paradigm (e.g. Georgian):
 
 |	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
-1st s. 		|𓇋	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,[𓅱](𓅱),me,my  
-2nd s.m. 	|𓎡	|she(n) 	|𓏏[𓍢](𓍢) tu(n) 		|thou,tu,Du  
+1st s. 		|𓇋	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,wir,[𓅱](𓅱),me,my  
+2nd s.m. 	|𓎡	|she(n) 	|𓏏[𓍢](𓍢) tu(n) 		|thou,tu,Du,Seine…(majestic)  
 2nd s.f. 	|𓏏	|she(n) 	|𓏏𓈖 tən 		|ta,tien,Deine  
 3rd s.m. 	|[𓆑](𓆑)	|es 	|𓇓𓍢 su		|phe,phis,son,sein,su,es  
 3rd s.f. 	|𓋴	|es,eg 	|𓋴,Γ	 		|she, sie, es  
-1st p. 		|𓈖𓏪	|chven 	|𓈖𓏤𓏤𓏤 nus 		|nu[𓍢](𓍢),nous,uns,on  
-2nd p. 		|𓏏𓈖𓏪	|tkven 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine  
+1st p. 		|𓈖𓏪	|ჩვენ čvenu 	|𓈖𓏤𓏤𓏤 nus 		|nu[𓍢](𓍢),nous,uns,on  
+2nd p. 		|𓏏𓈖𓏪/𓎡𓈖𓏤𓏤𓏤 |tkven! 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine  
 3rd p. 		|𓋴𓈖𓏪	|eseni 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
-note the second person 𓏏𓎡𓈖𓏪 tkven !  
+note the second person plural 𓏏𓎡𓈖𓏪 tkven, being the perfect intermediate between Egyptian 𓏏𓈖𓏪 and 𓎡𓈖𓏤𓏤𓏤.
+
+Is it possible that Kartvelian languages belong to the same superfamily?
+Through intense contact, people of different genetical and linguistic background can adopt not just loanwords and [[wanderwords]] but even grammatical features. We propose that PIE and Semitic were both heavily influenced by the pioneers of the copper revolution, with their early centers in Varna and Maykop, Caucasia.
+
 [𓏏](𓏏)[𓍿](𓍿) as th/c is forgivably cose to 'sh'  
 Also note the [pluralis maiestatis](https://en.wikipedia.org/wiki/Royal_we)​  
 We [𓅱](𓅱) 我  
