@@ -85,6 +85,7 @@ current
 [[𓄋]] Khorn > Hörner, Höhrner = Ohren  
 [[𓃖]] kýr kráva > αγελάδα calf 𓃔 ძროხა ʒroxa > गाय gāy गो go गऊ gaū cow gudea GOD  
 [[𓃖]] kýr ⇔ sığır sıyır [tuvar](taur) Stier [[𓃾]][[𓄚]][[𓃽]] steer ☸𐃏𐤈𓌝 بقرة‎ bagara!  
+[[𓋁]]𓃀 甲  karb carve Keil vs 𓋹  
 [[𓆉]] 🐢  ⿔⻲⻳甲羅 (こうら, kōra) 🐚 殻 から kara 甲! < carapace чарапа́шка čarapáška κέλυφος < [[care]] [[guard]]  
 [[𓆩]] [[cowry]] kuori koor karp kilp skallop [[shell]] [[cover]] ⇨ 💳 Credit Card  
 [[𓋬]] grand/crowd? 𓋬 𓂧 𓏛 𓀀 𓁐 𓏥  vs math,much,[[Menge]][[𓃽]][[𓃽]]  

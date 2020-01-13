@@ -19,7 +19,7 @@ C Kazakh Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R
 [I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK)  
 J Jews J1 Semitic J2 Caucasian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Eurasian founders! Elba⇨Harappa J2b [Iran](https://public.tableau.com/profile/vagheesh)  
 K Costal Kashmir ⇨ Oceania C  
-L Lost 25k BP Harappan (with J2a) Balochistan 28% L mtDNA Eve @ Africa  
+L Lost 25k BP Harappan Maykop! (with J2a) Balochistan 28% L mtDNA Eve @ Africa  
 M maternal mitochondrial mtDNA @ India  
 N Nordic Sibiria | mtDNA @ Eurasia  
 O Oceania & Ost-Asien (Han…)  
@@ -45,11 +45,13 @@ In other countries the brotherhood of kings formed a superimposed international 
 <!-- First wave replaced Mesolithic Europe  G2a was the dominant lineages of Neolithic farmers and herders who migrated from Anatolia to Europe between 9,000 and 6,000 years ago.-->  
 
 These genetic traits were carried by the Copper Kings:  
-[G2a](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) First wave replaced [Mesolithic](C1a2) Europe 7k-4k BC. Interesting seaborn(!) pottery in Caucasus 80% Neolithic Anatolia, Iran, Rome G2a-L497 Alps cereal farmers, together/trading with J2a herders:  
-[J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Caucasian, Turk, Kura-Araxes, Minoan, Jewish, Harappan!, Mediteran seafaring civilisations! cattle, goats, wine,oil & metal [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
+
+[G2a](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Gigalithic G-PF-3147 Germany-Georgia (Maykop)! First wave replaced [Mesolithic](C1a2) Europe 7k-4k BC.   Interesting seaborn(!) pottery in Caucasus 80% Neolithic Anatolia, Iran, Rome G2a-L497 Alps cereal farmers, together/trading with J2a herders:  
+[J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) seafaring Mediteran, Caucasian, Turk, Kura-Araxes, Minoan, Jewish, Harappan! civilisations! cattle, goats, wine,oil & metal [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
 R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/) Second wave cattle herders, [Ashkenazim](https://en.wikipedia.org/wiki/Genetic_studies_on_Jews#Y-DNA_of_Ashkenazi_Jews), Chad!  
 R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/) Second wave: horse riders herding cattle  
 T2 rare but very Caucasian (+Alps) T1a=semitic shepherds with Scythian G1 and Berber E-V13  
+Q-L56 L595 Lost Maykop-Oxus-China Lineage, maybe not proper PIE, but pre-Turk/Dravidian
 
 Old lineages C1a2, H2 and I* are virtually extinct anywhere nowadays, and several others are now very rare in Europe (I2c, R1b-V88). G2a-L140 survived in IE elites from Scandinavia to India.  
 <!-- R1b-V88 was already a minority of lybian herders meating first (G2a) wave in western EU  -->  
