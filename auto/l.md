@@ -1,37 +1,37 @@
-[𓏯](𓏯)   
+[𓏯](𓏯)  
 [[𓂋]] Reis/Leis [[𓎫]]  
 [[𓂋]] Reuse/weir/creel [[𓎫]]  
 [[𓂋]] corn/creel [[𓎫]]  
 [[𓈖]] NiLa 0,ø [[𓂜]][[𓈖]] Null=La 𓌳𐤋לlL [[lys]]  
 [[𓏸]] líng [[𓋪]] 〇 ring 0 领铃岭陵零 𓈒𓏸🕭💍⊚∘˚  
-[[𓇷]] lune [[𓇸]] moon [[𓇺]] [[𓇹]] mound mouth [[𓂌]] [[𓂋]] many [[𓏠]] maisno [[𓂜]] mini   
+[[𓇷]] lune [[𓇸]] moon [[𓇺]] [[𓇹]] mound mouth [[𓂌]] [[𓂋]] many [[𓏠]] maisno [[𓂜]] mini  
 💍💍 liaison 2/3 林森 some lines 𓈒𓏸  
 𓇶 ray light  
 𓁳 Er Il  
-𓂋 Ellipse   𓂋𓊪𓏏 Elite / [[Ritter]]   
+𓂋 Ellipse   𓂋𓊪𓏏 Elite / [[Ritter]]  
 
 𓂋 粒 lì little rice / little grain 𓂋 / granulate 𓂋 !  
-𓂋 砾 lì little grains 𓂋 米粒 millet seed 黍 shǔ 粟 su4 @ sweet süd 𓇔𓇗𓇘 vs 𓏅𓈖𓏏   
-𓂋 <> [[fruit]] 𓉐 𓂋 𓏏 𓂺 𓈓   𓍁𓂋𓏏  [[fruit]] 𓅓 𓏏 𓂺 𓅱 𓏏 vs [[emmer]] 𓅓𓅓 𓏮 𓈓 𓈒 𓈒 𓈒  
-𓂋 <> [[seed]]  𓋴 𓍿 𓅱 <> chard זֶרַע‎ zéra[[ע]] 𒆰 ~ [[seed]] 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥   
-𓂋 corn <> serum սերմ serma semen sperma spreu [[essence]]  𓂸 𓏏 𓏲 𓏏 𓂺 𓏥 seed~thüd <> [[title]] ?  
+𓂋 砾 lì little grains 𓂋 米粒 millet seed 黍 shǔ 粟 su4 @ sweet süd 𓇔𓇗𓇘 vs 𓏅𓈖𓏏  
+𓂋 ⇔ [[fruit]] 𓉐 𓂋 𓏏 𓂺 𓈓   𓍁𓂋𓏏  [[fruit]] 𓅓 𓏏 𓂺 𓅱 𓏏 vs [[emmer]] 𓅓𓅓 𓏮 𓈓 𓈒 𓈒 𓈒  
+𓂋 ⇔ [[seed]]  𓋴 𓍿 𓅱 ⇔ chard זֶרַע‎ zéra[[ע]] 𒆰 ⋍ [[seed]] 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥  
+𓂋 corn ⇔ serum սերմ serma semen sperma spreu [[essence]]  𓂸 𓏏 𓏲 𓏏 𓂺 𓏥 seed⋍thüd ⇔ [[title]] ?  
 
 LM Lamda  
 𓌵 look/moyg 眉méi=𓂃 lin  
-𓌳 利 Lì 刂 刀刃 [[𓌱]][[𓌰]]? Dolch/dagger > 犁 lí   
-𓌳 利 Lì 刂 ~ 镰 lián [[𓌳]] LN (sickLe)  
+𓌳 利 Lì 刂 刀刃 [[𓌱]][[𓌰]]? Dolch/dagger > 犁 lí  
+𓌳 利 Lì 刂 ⋍ 镰 lián [[𓌳]] LN (sickLe)  
 𓌴 Machete  
 
-𓂋 line 刃 𓂋 ren4 RAND
+𓂋 line 刃 𓂋 ren4 RAND  
 
-Lì 刂 ~ 儿 ~ ér 二 èr 2 𓈖𓈖 
+Lì 刂 ⋍ 儿 ⋍ ér 二 èr 2 𓈖𓈖  
 
 丽 lì likeable  
 倆 liǎ =  
 俩 liǎ liaison:pair/alliance  
 林 lin LinDe*2 森林 junglen  
 两 liǎng =  
-兩 liǎng liaison:pair TWO Lì 刂 ~ 儿 ~ ér 二 èr  
+兩 liǎng liaison:pair TWO Lì 刂 ⋍ 儿 ⋍ ér 二 èr  
 恋 liàn liaison:love  
 连 lián line:company [mil.]  
 链 liàn line/chain  
@@ -40,65 +40,65 @@ Lì 刂 ~ 儿 ~ ér 二 èr 2 𓈖𓈖
 廉 lián NOT lying ;)  
 缆 lan4/lan3 line/cable  
 兰 lan  lines of lilian=susan 2*3=6  
- 
-BUT:
-藤本​植物 liana tangle…;)
 
-Similar like
-粒 lì little rice / little grain 𓂋 / granulate 𓂋 !
-砾 lì little grains 𓂋 
-笠 lì 𓂋 👒
-荔 lì [[𓎫]] lìzhi = lychee 荔枝 
-李 lǐ [[𓎫]] lichi~plum 🍐 pear shaped fruits…
-李檬	 lǐmeng2 lemon
-栗 lì [[𓎫]] chestnut 
-栎 lì [[𓎫]] lindeƒ oak!
-理 lǐ logic
-俐 lì < 伶俐 línglì sly
-里 lǐ <> length
-锂 lǐ Lithium
-砺 lì lithos Schleifstein
-礼 lǐ rite L
-力 lì lively
-历 lìved last live
-例 lì likeness, muster
-篱 lí lining
-厘 lí little%
-雳 lì lightning🎜
-戾 lì lie/sin
-理 lǐ graininess 𓂋
-鲡 lí eel
-痢 lì 𓂋 ruhr
-狸 lí lupo Luchs ~ [[wolf]]
+BUT:  
+藤本​植物 liana tangle…;)  
 
-立 lì lift, live, 𓎫  [put,stand,…] 𓂋 errichten, 𓂋 gründen < grain, ground
-历 lì live through…
-里 lǐ livin' ;)
-离 lí leave,left,luan
-理 lǐ lead / 𓂾regeln
-励 lì lift:ermutigen
-栗 lì <> 冽 liè leng (cold/wet)
-沥 lì lyse 𓎫 drip
+Similar like  
+粒 lì little rice / little grain 𓂋 / granulate 𓂋 !  
+砾 lì little grains 𓂋  
+笠 lì 𓂋 👒  
+荔 lì [[𓎫]] lìzhi = lychee 荔枝  
+李 lǐ [[𓎫]] lichi⋍plum 🍐 pear shaped fruits…  
+李檬	 lǐmeng2 lemon  
+栗 lì [[𓎫]] chestnut  
+栎 lì [[𓎫]] lindeƒ oak!  
+理 lǐ logic  
+俐 lì < 伶俐 línglì sly  
+里 lǐ ⇔ length  
+锂 lǐ Lithium  
+砺 lì lithos Schleifstein  
+礼 lǐ rite L  
+力 lì lively  
+历 lìved last live  
+例 lì likeness, muster  
+篱 lí lining  
+厘 lí little%  
+雳 lì lightning🎜  
+戾 lì lie/sin  
+理 lǐ graininess 𓂋  
+鲡 lí eel  
+痢 lì 𓂋 ruhr  
+狸 lí lupo Luchs ⋍ [[wolf]]  
 
-丽 lì likeable, jolie 
-俚 lǐ low Leute [vulgar…]
-隶 lì low Leute 
-厘 lí little milli ƒ centi;)
+立 lì lift, live, 𓎫  [put,stand,…] 𓂋 errichten, 𓂋 gründen < grain, ground  
+历 lì live through…  
+里 lǐ livin' ;)  
+离 lí leave,left,luan  
+理 lǐ lead / 𓂾regeln  
+励 lì lift:ermutigen  
+栗 lì ⇔ 冽 liè leng (cold/wet)  
+沥 lì lyse 𓎫 drip  
 
-列 liè line Reihe
-列 liè line up
-列 liè line:likeness / category 𓂋
-裂 liè der Riss 𓂋 <> 六 liù ~ 立 lì
-劣 liè low quality
-鬣 liè lions mane
-猎 liè lion ljagt
-捩 liè 𓂋 [turn?]
-烈 liè 𓌱 [sharp?] < 列 line,klinge 利 Lì 刂 𓌱
+丽 lì likeable, jolie  
+俚 lǐ low Leute [vulgar…]  
+隶 lì low Leute  
+厘 lí little milli ƒ centi;)  
 
-领	ling3	RING 〇
-亮 liàng	der Glanz 〇𓇶
+列 liè line Reihe  
+列 liè line up  
+列 liè line:likeness / category 𓂋  
+裂 liè der Riss 𓂋 ⇔ 六 liù ⋍ 立 lì  
+劣 liè low quality  
+鬣 liè lions mane  
+猎 liè lion ljagt  
+捩 liè 𓂋 [turn?]  
+烈 liè 𓌱 [sharp?] < 列 line,klinge 利 Lì 刂 𓌱  
 
-牡蛎 mǔlì Muschel oyster
-蛤蜊 gélí clam
-犁 lí plow
-轹 lì bully 詈 lì
+领	ling3	RING 〇  
+亮 liàng	der Glanz 〇𓇶  
+
+牡蛎 mǔlì Muschel oyster  
+蛤蜊 gélí clam  
+犁 lí plow  
+轹 lì bully 詈 lì  
