@@ -1,17 +1,21 @@
 Possible ethnonyms of [[PIE]] pioneer nations (already devided at this time) :
 
-𓄿 Arier Aryan Aar vs 𓅀	Geier German  
+𓀘 Heros Hieros < Gero… : 
+𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian   
 𓐮 Archaer archer
 𓐮 Tocharian 𓌖  
 𓐮 Shoten Scott Sachsen Saxon [[Saka]] Massagatae <> [[Goth]] Scythian [[𓌳]] [[𓄝]]  
 𓐮 Scythian 𓋴 𓄝 𓅂 𓌙 𓀀 Shootan vs Sudan 𓐮 Boateng  
 𓐮 Schotten 𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐 
 𓅡𓌙 Barathian Britain Barden  BarBar 𓂝 𓊪 𓅱 𓂋 𓏤 a'Peru Barat=Bethlehem!
+𓃭 kHatti [[Getae]] Panter vs Parther Perser
 [[𓃗]] Perser Pferder BeRitten Prut Preußen bRossian  ~ Russian Brosche preschen   
+[[𓃗]] 𓈖 𓉔 𓂋 𓈖 𓏮 𓀘||Nahrin| Mnaurian Mariner Marianna™
 𓐍 𓏏 𓍔 𓄿 𓈉||(locality) Hatti|
 𓂓𓂜 Karman > German [[Human]] Khemen 𓐍𓊖 
 𓂓𓌙 Kartan > Kurden 𓋫 𓍿 𓏏 𓈉 Kartae Kulter Kelten Celt  [[Getae]] 
-Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite
+Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite <> 𓆼 𓃭 𓈉 ?
+Shirkan Schurken Syrian
 𓌙 Tan Don Danes -tian   
 𓌙𓌙 Teutones Titanes 𓏏 𓏏 𓈉||the West| Teutania  𓋫 𓏏 𓏏 𓅂 𓌙 𓏪 'Asiatic' Titans?  
 𓊩 Troyan @ Taur ~ AnaTol
@@ -19,12 +23,14 @@ Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite
 [[𓃗]] Assassin 𓋴 𓋴 𓅓 𓏏 𓃗 סוס马 𓃘 Asian 
 
 Ethnonyms of semitic pioneers:
-
-𓌙 𓅓 𓀀 Temit Semite 𓄙𓅓𓃘 الحمار hhemar 'Ham'   
-𓉻 𓂝 𓅓 𓌙 𓀏 Asiam Asian 𓉻arm  asiamare 𓃘  
-𓉻 𓂸 𓃘 Asian Ass 𓁇 Asiatic 
-𓉻 𓂸 𓃘 Hybrid Hebrew 𓂝 𓊪 𓅱 𓂋 𓏤 aPeru Iberi
-𓉻 𓂝 𓅓 𓌙 [[𓀏]] Asiatic| Damaskurs > Semite?
+|glyph|phon|meaning|note|
+|-----|----|-------|----|
+|EG|EU|EN|Note|
+𓌙 𓅓 𓀀 || Semite| Temit 𓄙𓅓𓃘 الحمار hhemar 'Ham'   
+𓉻 𓂝 𓅓 𓌙 𓀏 || Asian| Asiam 𓉻arm  asiamare 𓃘  
+𓉻 𓂸 𓃘 ||Asian| Ass 𓁇 Asiatic 
+𓉻 𓂸 𓃘 ||Hebrew|Hybrid  𓂝 𓊪 𓅱 𓂋 𓏤 aPeru Iberi
+𓉻 𓂝 𓅓 𓌙 ||[[𓀏]] Asiatic| Damaskurs > Semite?
 𓉿 𓅓 𓀭||Asiatic| Semitan @ Damaskus? 
 𓉿 𓅓 𓏏 𓁐||Asiatic woman|Dames.kure? 
 𓋫 𓍿 𓏏 𓈉||Asiatics|Asiatics 𓋫 𓍿 𓏏 𓈉
@@ -36,9 +42,31 @@ Ethnonyms of semitic pioneers:
 
 The country [[𓈉]] and nation [[𓌙]] / people 𓌙 𓀀 𓁐 determinants are often interchanged.
 
-𓐍 𓏏 𓍔 𓄿 𓈉||(locality) Hatti| Hittite
-𓐠 𓈖 𓎼 𓂋 𓏤 𓈉||(locality) Babylonia|Bengali!
-𓐠 𓏤 𓈖 𓏥 𓎼 𓂋 𓈉||(locality) Babylonia|
+𓈙 𓏤 𓈉||garden| ?
+𓈙 𓈉||foreigners|xeno ~ san [[𓈉]]
+𓈉 𓅂 𓏏 𓀏 𓏪||foreigners, desert-dwellers|(des)Sataner 
+𓈉 𓏏 𓅂 𓌙 𓀀 𓏥||foreigners, desert-dwellers|
+𓈉 𓏏 𓏤||hill country, foreign land, desert|
+𓈉 𓏏 𓏤 𓌙 𓀀 𓏥 𓁐||foreigners, desert-dwellers|
+𓆼 𓐍 𓋴 𓍿 𓈉||hill country, foreign land, desert|Kursk? Christiana?
+
+𓐍 𓏏 𓍔 𓄿 𓈉||(locality) Hatti| Hittite (miners:)
+𓉗 𓏏 𓏏 𓈉||a mine|Hütte 
+𓉗 𓏏 𓏏 𓈉||mine, quarry| 𓉗𓏏𓈉^3 petra:stone<>Memphis 𓉗𓏏𓉐𓂓𓏤𓊪𓏏𓎛²
+𓇋 𓄿 𓎡 𓏲 𓀘 𓈉||stone-quarry|𓇋𓄿:petra? 𓎡𓏲𓀘 quarry
+𓃀 𓇋 𓈞 𓄑 𓈉||mining region, a mine|Punt B'unza Preußen Prussia Pisa? Byzanz?
+𓃀 𓇋 𓏏 𓈞 𓈉||quarry|pit 
+
+𓃀 𓄡 𓅱 𓁹 𓈉||of Egypt, later on: to the East|
+𓃀 𓅡 𓄿 𓄡 𓅱 𓁺 𓈉||(originally West of Egypt, later on, the East)|West->Vostok! ++
+
+[𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉)|Babylonia| b.b.l.[1](Numbers)(𓈉land) (or b.b.r) ⲃⲁⲃⲩⲗⲱⲛ
+𓐠 𓈖 𓎼 𓂋 𓏤 𓈉||(locality) Babylonia|𓐠𓈖 Babylon [GOROD](KUR) ≠ Bengali :
+𓐠 𓏤 𓈖 𓏥 𓎼 𓂋 𓈉||(locality) Babylonia|𓐠 Barbel™ (note duplication)
+𓌢 𓎼 𓂋 𓈉||(locality) Babylonia|Tigris (2-river schweiger)  
+
+
+
 𓐍 𓆼 𓋴 𓏏 𓈉||hill country, foreign land, desert|
 𓏏 𓏏 𓈉||the West| Teutania 
 𓋾𓏘𓏮 𓐍𓆼𓋴𓏏𓈉||Hyksos Ὑξώς'| Hexkar𓏮 Cr.1000s.t Herrscher Herculesthai? Karytaist? [east/foreign]   …
@@ -51,11 +79,79 @@ The country [[𓈉]] and nation [[𓌙]] / people 𓌙 𓀀 𓁐 determinants ar
 𓏅 𓈖 𓏏 𓅂 𓈇||foreland, south, southern part|Front < Punt/Kante
 𓏅 𓈖 𓏏 𓏮 𓆊 𓅆||Khenti (a crocodile god)|Phenti/Khenthy ~ champsai Qphe 
 𓏅 𓈖 𓏏 𓎨 𓄤 𓈉||(locality) Nubia|frontier Punt/Kante
-𓏅 𓏏 𓈙 𓏤 𓈅 𓈉||(locality) Lebanon| Canaatas? vs Phonitia vs Frontier ^^
 𓏅 𓏏 𓅂 𓇾 𓈅 𓏤||Southerners| Phonitier/fonitan~foreigners ^^@Lebanon ;)
-𓎡 𓈖 𓌰 𓅓 𓏏 𓅂 𓏥 𓈉||they who dwell in darkness|
+𓏅 𓏏 𓈙 𓏤 𓈅 𓈉||(locality) Lebanon| Canaatas? vs Phonitia vs Frontier ^^
+𓍑 𓉔 𓏮 𓈉||(locality) part of Palestine and Phoenicia|
+
+𓊶 𓈖 𓏮 𓈉||(locality) Byblos|Qabana™ 
+𓎡 𓃀 𓈖 𓈉||(locality) Byblos|Kaban Copper Cabana Kaffe <>
 𓎡 𓆑 𓂝 𓈉||make captures|caphtar = capture
+𓎡 𓈖 𓌰 𓅓 𓏏 𓅂 𓏥 𓈉||they who dwell in darkness|
 𓎡 𓈙 𓈉||(locality) Kush| Kush~Sudan vs Ethiop
+
+𓋁 𓃀 𓏏 𓈉||the East|Levante <> Elefant,Panther
+𓋁 𓃀 𓈉||side of| 边	bian
+
+𓋀 𓏏 𓏮 𓈉||right (hand), western, the West|
+𓋀 𓏏 𓏮 𓊡||the west wind|
+𓇋 𓏠 𓈖 𓏏 𓈉||the West|Amun-Tal Amen/Immen/Emmental™  
+𓇋 𓆛 𓈖 𓏏 𓈉||valley|1/¬mount ! ein Tal  
+
+𓇾 𓈅 𓏤 𓂦 𓂋 𓈉||the Sacred Land (necropolis)|
+𓊻 𓂋 𓈉||necropolis|Indra Interior?
+𓊹 𓈉||necropolis|Indra Interior?
+𓊃 𓏏 𓈉 𓀀 𓏤||necropolis worker|al'Zander Sünder Shinti Hindi <> 𓊹 Indra
+𓇋 𓅱 𓎼 𓂋 𓏏 𓈉||realm of the dead|…court <> [[kur]]
+
+𓍿 𓊃 𓋭 𓏏 𓈉||ridge, range|Küste
+𓋾 𓅱 𓏏 𓃙 𓏥 𓈉 𓏏 𓏤||desert game|
+
+𓌻 𓂋 𓅱 𓈉||desert|Mauretanian
+𓌳 𓏌 𓏌 𓏌 𓈉||(locality) the Western mountain|
+𓌙 𓏌 𓏌 𓏌 𓈉||(locality) Libya|αίγα : / Ethio
+𓍘 𓎛 𓈖 𓏌 𓏲 𓌙 𓈉 𓏥||(locality) Libya| ??? …ƒhenur…
+
+𓅃 𓈅 𓈅||the Banks of Horus (Egypt)|
+𓅃 𓈐 𓈉 𓏥||Roads of Horus|
+
+𓄟 𓈎 𓏏 𓈉||the Milky-Way ?|
+𓄟 𓈎 𓏏 𓉐||the Milky Way|
+
+𓅆 𓏏 𓈉||the West| 𓅆 Qeurope
+𓅆 𓍘 𓇋||Westerner (used about the dead)|Grab…
+𓅆 𓏏 𓊖 𓏏 𓏤||the West|
+
+𓈖 𓉔 𓂋 𓈖 𓈉||Naharin| kingdom of Mitanni <> Natron? 𓊹
+𓈖 𓉔 𓂋 𓈖 𓄿 𓈘 𓈉||Naharinarod| Nairi  Նայիրի Assyrian name ( KUR Na-i-ri) for a tribe in Armenia
+𓈖 𓉔 𓂋 𓏮 𓀘||noble of Nahrin| Mnaurian Mariner Marianna™ (Horse Kings) 
+𓅓 𓂝 𓏏 𓈖 𓈉||(locality) Mitanni|++ Martin / Marsen! / ⇔
+𓅓 𓂠 𓂧 𓎛 𓌏 𓂡||hew (timber), build (ships)|martern masten [[Metz]] Maritim <<< <> 
+𓅓 𓂠 𓍿 𓈖 𓈉||(locality) Mitanni|++ <> Perser
+𓅓 𓍑 𓄿 𓅱 𓈉||(locality) Medja|Paris
+𓅓 𓂝 𓍑 𓄿 𓇋 𓇋 𓏲 𓌙 𓏥 𓀀||Medjay, Police|𓅓 [[ambi]]valence
+𓅓 𓂝 𓍑 𓅱 𓌙 𓈉 𓏥||(locality) Medja|Mazuan ~ Medja
+
+𓊃 𓅓 𓏏 𓈉 𓏥||owners of a desert tomb|Semites Zombies spirit saints?
+𓊃 𓅓 𓏏 𓈉||desert, necropolis|sand 
+
+𓃭 Panter vs Parther^^
+
+𓅡 𓊌 𓁹 𓈉||Bahu: a region (originally west of Egypt, later on, to the East)|PfauStein
+
+𓅟 𓏏 𓈉||the Red Land, desert|dashred=desert
+
+𓆷 𓇓 𓅱 𓈉||(locality) desert North East of Egypt|@Syria ?
+
+𓆎 𓅓 𓅨 𓂋 𓈉||region|Khem??
+𓅱 𓂧 𓂋 𓏏 𓈉||region|> Ort
+𓅱 𓎛 𓏏 𓈉||village|> Ort 
+𓅱 𓎛 𓏏 𓊖||village|> Ort < Maht?
+𓅱 𓎛 𓇋 𓇋 𓏏 𓊖||village| hurriet
+𓅱 𓂝 𓂋 𓏏 𓊌 𓈉||desert-plateau|…ort < mauretania
+
+𓆼 𓋴 𓏏 𓈉||hill country, foreign land, desert|Küste / Wüste ← qvest : coast ⇔ dašt@Pers
+𓆼 𓐍 𓋴 𓍿 𓈉||hill country, foreign land, desert|Kursk?  
+𓆼 𓄿 𓃭 𓏤 𓌙 𓈉||(locality) *Khor| unknown, could be any [City](kur) ;)   
 
 Archaically, ethnonyms, confessions and professions were intertwined:
 Jews jewels
