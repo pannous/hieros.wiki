@@ -118,30 +118,37 @@ glyph|meaning|note
 𓅓 𓂝 𓏏 𓈖 𓈉|(locality) Mitanni|++ Martin / Marsen! / ⇔
 𓅓 𓂠 𓂧 𓎛 𓌏 𓂡|hew (timber), build (ships)|martern masten [[Metz]] Maritim <<< <> 
 𓅓 𓂠 𓍿 𓈖 𓈉|(locality) Mitanni|++ <> Perser
+𓅓 𓂠 𓅱 𓈖 𓆑 𓀀 𓏥|garrison, (palace) guard, protector (of poor)|
+𓅓 𓂠 𓂧 𓎛 𓌏 𓂡|hew (timber), build (ships)| mporther <> shipboat!?   port<>built?
+𓅓 𓂠 𓂧 𓊃 𓏛|sharp (of knife), acute (of vision), forceful (of character)| ^^?
+𓐝 𓂟 𓊄 𓃀 𓏏 𓏤|bring, present|0.mettre 1. emport 2. port
+𓐝 𓂠 𓎯|skirmisher?|
 𓅓 𓍑 𓄿 𓅱 𓈉|(locality) Medja|Paris
 𓅓 𓂝 𓍑 𓄿 𓇋 𓇋 𓏲 𓌙 𓏥 𓀀|Medjay, Police|𓅓 [[ambi]]valence
 𓅓 𓂝 𓍑 𓅱 𓌙 𓈉 𓏥|(locality) Medja|Mazuan ~ Medja
 𓊃 𓅓 𓏏 𓈉 𓏥|owners of a desert tomb|Semites Zombies spirit saints?
 𓊃 𓅓 𓏏 𓈉|desert, necropolis|sand 
-
-𓃭 Panter vs Parther^^
-
+𓁷 𓂋 𓏏 𓇯 𓈙 𓈅 𓏤||garden|Garten Erde: ENDE ++ / gHarden Airther
+𓁷 𓂋 𓏏 𓈉||tomb, necropolis|ober-t ←^^> umbria? / overteser: / overthere: Jenseits
+𓁷 𓂋 𓏏 𓉮||tomb|overtomb ⇔
+𓁷 𓏏 𓂋 𓇯 𓈉||tomb|<<<
 𓅡 𓊌 𓁹 𓈉|Bahu: a region (originally west of Egypt, later on, to the East)|PfauStein
-
+𓂧 𓈙 𓂋 𓏏 𓈉||the Red Land, desert|dashred=desert
 𓅟 𓏏 𓈉|the Red Land, desert|dashred=desert
-
 𓆷 𓇓 𓅱 𓈉|(locality) desert North East of Egypt|@Syria ?
-
+𓂋 𓏏 𓈖 𓏌 𓈉||Retenu (Syria)|RitenPa-Retune = Palestine
 𓆎 𓅓 𓅨 𓂋 𓈉|region|Khem??
 𓅱 𓂧 𓂋 𓏏 𓈉|region|> Ort
 𓅱 𓎛 𓏏 𓈉|village|> Ort 
 𓅱 𓎛 𓏏 𓊖|village|> Ort < Maht?
 𓅱 𓎛 𓇋 𓇋 𓏏 𓊖|village| hurriet
 𓅱 𓂝 𓂋 𓏏 𓊌 𓈉|desert-plateau|…ort < mauretania
-
 𓆼 𓋴 𓏏 𓈉|hill country, foreign land, desert|Küste / Wüste ← qvest : coast ⇔ dašt@Pers
 𓆼 𓐍 𓋴 𓍿 𓈉|hill country, foreign land, desert|Kursk?  
 𓆼 𓄿 𓃭 𓏤 𓌙 𓈉|(locality) *Khor| unknown, could be any [City](kur) ;)   
+
+𓃭 Panter vs Parther^^
+
 
 Archaically, ethnonyms, confessions and professions were intertwined:
 Jews jewels
