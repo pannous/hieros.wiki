@@ -30,7 +30,7 @@ glyph|meaning|note
 𓉻 𓂝 𓅓 𓌙 𓀏 | Asian| Asiam 𓉻arm  asiamare 𓃘  
 𓉻 𓂸 𓃘 |Asian| Ass 𓁇 Asiatic 
 𓉻 𓂸 𓃘 |Hebrew|Hybrid  𓂝 𓊪 𓅱 𓂋 𓏤 aPeru Iberi
-𓉻 𓂝 𓅓 𓌙 |[[𓀏]] Asiatic| Damaskurs > Semite?
+𓉻 𓂝 𓅓 𓌙 [[𓀏]]| Asiatic| Damaskurs > Semite?
 𓉿 𓅓 𓀭|Asiatic| Semitan @ Damaskus? 
 𓉿 𓅓 𓏏 𓁐|Asiatic woman|Dames.kure? 
 𓋫 𓍿 𓏏 𓈉|Asiatics|Asiatics 𓋫 𓍿 𓏏 𓈉
