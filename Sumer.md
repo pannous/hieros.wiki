@@ -31,7 +31,7 @@ In sumerian similar-sounding words such as "life" [til] and "arrow" [ti] were wr
 [[𓌕]] #zin #zwn zoon:  
 [[𓋹]] sank 生桩 shēng-zhuāng shank!(Schaft)  
 
-𓌕矢 thỉ 体⋍生=𠂉土 tǔ 𓃹tù 兔 免 zhǔ  
+𓌕 𒉼 tir 𓄛 矢 thỉ 体⋍生=𠂉土 tǔ 𓃹tù 兔 免 zhǔ  
 
 生:𠂉土<屮 “bud” vs vita Seien  
 

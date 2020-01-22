@@ -6,6 +6,10 @@ Just as the latin alphabet was not merely used to write the latin language, Akka
 
 The Akkadian syllabary and the Egyptian proto-[[alphabet]] converged to the first known true alphabet in [[Ugaritic]] about 1400BC.  
 
+ically by the tip of the stylus. The signs exemplary of these basic wedges are  
+
+Five strokes 𒀸 𒁹 𒀹 𒀺 𒌋  and 45• tilt  
+
 A layman's alignment of Akkadian and Egyptian signs:  
 
 ä|[𓄿](𓄿) |𒀀| eau| note  

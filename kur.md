@@ -144,6 +144,7 @@ current
 曲 qǔ®va curved kurwa🎜 … choir…  
 古 Gǔ geo ♁ gero ghier 𓄤 gvair  
 垢 gòu 𓐍 կեղ çirk ក្រខ្វក់ krɑk كىر‎ кир kir ky'á [dirt(li)/grease] < kara/gray… > kako kack caca قَذِر‎ qaḏir  
+庫 kù kurhaus kammer  
 苦 kǔ kummer(lich)  
 枯 kū karg  
 屈 qū®um krumm curved quer  
