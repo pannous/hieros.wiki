@@ -1,3 +1,3 @@
-𓈖 𓏏 ante
-[[Pronoun]] building particle  
+𓈖 𓏏 ante  
+[[Pronouns]] building particle  
 [[achter]]
