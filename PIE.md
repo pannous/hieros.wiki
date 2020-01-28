@@ -2,7 +2,7 @@
 
 Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the gates of Sumeria and Egypt, but that they went straight through them. Either by forming the founding brotherhood of the international elite (which is depicted in Egyptian or Armana letters), or at the very least being in continuous strong contact with the ancient superpowers, leaving tremendous marks on all languages of Eurasia [and Egypt](Highlights).  
 
-Genetic studies revolutionize the fields of history and archaeology. While at the end of last century big migration theories (Völkerwanderungen) came largely out of vogue, thanks to revolutionary DNA sequencing techniques, we now know that indeed Neolithic and Chalcolithic founding populations often almost completely replaced their Mesolithic anchestors. An interesting hotspot was around the Black Sea, where the last big replacement wave arose.  
+Genetic studies revolutionize the fields of history and archaeology. While at the end of last century big migration theories (Völkerwanderungen) came largely out of vogue, thanks to modern DNA sequencing techniques, we now know that indeed Neolithic and Chalcolithic founding populations often almost completely replaced their Mesolithic anchestors. An interesting hotspot was around the Black Sea, where the last big replacement wave arose.  
 
 ![](https://natgeoeducationblog.files.wordpress.com/2015/12/world_map_of_y-dna_haplogroups.png)  
 
@@ -33,7 +33,7 @@ V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia 
 [V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) EU North Pole, not Finnic ;)  
 [W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Old Finnic  
 [X](https://www.eupedia.com/europe/Haplogroup_X_mtDNA.shtml) Danube Veneti Greece Anatolia to Iran  
-
+<!-- https://en.wikipedia.org/wiki/Haplogroup_X extinguished egyptian y-dna, now part of K -->  
 
 
 [Indo-European_vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary)  
@@ -46,7 +46,7 @@ In other countries the brotherhood of kings formed a superimposed international 
 
 These genetic traits were carried by the Copper Kings:  
 
-[G2a](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Gigalithic G-PF-3147 Germany-Georgia (Maykop)! First wave replaced [Mesolithic](C1a2) Europe 7k-4k BC.   Interesting seaborn(!) pottery in Caucasus 80% Neolithic Anatolia, Iran, Rome G2a-L497 Alps cereal farmers, together/trading with J2a herders:  
+[G2a](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Gigalithic G-PF-3147 Germany-Georgia (Maykop)! First wave replaced [Mesolithic](C1a2) Europe 7k-4k BC.   Interesting seaborne(!) pottery in Caucasus 80% Neolithic Anatolia, Iran, Rome G2a-L497 Alps cereal farmers, together/trading with J2a herders:  
 [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) seafaring Mediteran, Caucasian, Turk, Kura-Araxes, Minoan, Jewish, Harappan! civilisations! cattle, goats, wine,oil & metal [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
 R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/) Second wave cattle herders, [Ashkenazim](https://en.wikipedia.org/wiki/Genetic_studies_on_Jews#Y-DNA_of_Ashkenazi_Jews), Chad!  
 R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/) Second wave: horse riders herding cattle  
@@ -70,13 +70,13 @@ E3b1 Greek, Egyptian, Kush E-V13 European 'founders' diaspora, elite PIE/Jews, q
 ![](https://user-images.githubusercontent.com/516118/36258177-0cf816e8-125a-11e8-89e9-83f7241fc67c.png)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_R1b_World.png)  
 
-**Noticably the Caucasus was a hotspot for G2,J2,T1 and R1, making the [Maykop](Maykop) culture even more central in the history of urbanization!**  On the other hand genetic hotspots might indicate that these regions were secluded from 'modern' genes.  
+**Noticably the Caucasus was a hotspot for G2, J2, T1 and R1, making the [Maykop](Maykop) and Kura-Araxes cultures even more central in the history of urbanization!**  On the other hand genetic hotspots might indicate that these regions were secluded from 'modern' genes.  
 
 ![](https://cache.eupedia.com/images/content/Haplogroup_G2a.gif)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_J2.gif)  
 ![](http://www.haplogruplar.com/wp-content/uploads/2015/07/J2-Y-DNA-Haplogroup-Map-J2-M172-Map-J2-Haplogrubu-Haritasi-v3.png)  
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Frequency_maps_based_on_HVS-I_data_for_haplogroups_T.png/440px-Frequency_maps_based_on_HVS-I_data_for_haplogroups_T.png)  
+![](https://cache.eupedia.com/images/content/Haplogroup-T.gif)  
+<!-- mt-T ≠ T ! ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Frequency_maps_based_on_HVS-I_data_for_haplogroups_T.png/440px-Frequency_maps_based_on_HVS-I_data_for_haplogroups_T.png)   -->  
 [2017 NATURE VOL 546](https://www.nature.com/polopoly_fs/1.22069/menu/main/topColumns/topLeftColumn/pdf/546017a.pdf)  
 Ancient Egyptians had little to no genetic kinship with sub-Saharan populations.  
 Strikingly, the mummies were more closely related to ancient Europeans and Anatolians than to modern Egyptians. The mummies in the study were of middle-class people, not royalty. "There was no detectable change for those 1,800 years of Egyptian history," Krause said. "The big change happened between then and now."  
