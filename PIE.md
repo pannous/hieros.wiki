@@ -28,7 +28,7 @@ Q Queer Turk, Inuit, Oceania, Americas  Aurignacian (with N, R + M, U) ⇨ Q1a H
 [R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-[Iran…](https://public.tableau.com/profile/vagheesh) µR > U  R0>HV  
 S mtDNA @Australia  
 [T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) [Tigris](https://public.tableau.com/profile/vagheesh)&Troy [µT](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) mtDNA Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
-[U] mtDNA @ Gravettian ⇨ U5b Paleolithic Europe U4 25% Corded Ware & Catacomb culture  
+[U] mtDNA @ Gravettian ⇨ U5b Uyghur BMAC Paleolithic Europe U4 25% Corded Ware & Catacomb culture  
 V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia (Danube,Jordan) almost exclusively! > K < R  
 [V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) EU North Pole, not Finnic ;)  
 [W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Old Finnic  
