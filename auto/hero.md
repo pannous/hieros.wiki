@@ -1,11 +1,11 @@
-[[𓀗]] Hiero (old man [[senior]])
-[𓀘](𓀘)  Hero
-[[𓀙]]	Arier	
+[[𓀗]] Hiero (old man [[senior]])  
+[𓀘](𓀘)  Hero  
+[[𓀙]]	Arier  
 
-"Tamer of two beasts" 𓀪 𓀫 𓀬 [[Tyrant]]
+"Tamer of two beasts" 𓀪 𓀫 𓀬 [[Tyrant]]  
 
-[[𔐃]] [[Netz-Rock-Mann]] 
+[[𔐃]] [[Netz-Rock-Mann]]  
 
-ⲉⲣⲟⲓⲕⲟⲛⲟⲙⲓⲛ 	 manage
-𓅖𓐍𓈖||manager/master of the King|Makron? <> Mark>Malik=King @ crown
-𓌴 𓐙 𓂝 𓏏 𓁦||rightness, orderly management|Maat™
+ⲉⲣⲟⲓⲕⲟⲛⲟⲙⲓⲛ 	 manage  
+𓅖𓐍𓈖||manager/master of the King|Makron? ⇔ Mark>Malik=King @ crown  
+𓌴 𓐙 𓂝 𓏏 𓁦||rightness, orderly management|Maat™  

@@ -1,33 +1,35 @@
 KUR international mega root of urbanization (and Egyptian variants)  
 
+
 It was of outmost importance to Indo-**Ger**manic pioneers.  
 
 𓊖 √QVRt⁴ ⊕  < G-B-R 🏔 > G-R-B [[𓅨]]  
+𓐍𓇳𓇶 KARAD  
 𐊨 CARIAN LETTER Q  
 𐀏 LINEAR-B SYLLABLE KA  
 𐀤 LINEAR-B SYLLABLE QE  
 𑀓 BRAHMI LETTER KA = 4  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [[𓊖]]  
-[[𓐍]] Egyptian Letter *Kr  
 
-niger 𓐍 vs nagar 𓊖  
 
 The central meanings of KUR were:  
 core ⇨ grain,heart,meat,center,cover⇨...  
 growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...  
 circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER  
 
-[𓀠](𓀠) qR(t) heigh(t)⋍great 𓈎𓄿𓏏𓀠  চওরা  
+[𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  
 [[𓅨]] very great [[𓅨]]𓂋𓏏 √gVrt  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
-[𓈊](𓈊) cird 𒆳 𐘿 𓐍 vs 𓊖 𐘾 quart [[3]] vs [[4]] 四 sìr  
-[𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí, kĩrĩma, кӯҳ, koh, har הר‎, 'ariya, 'urqu, ἄκρα,  
- сан սար sɑɾ cerro ܛܘܪܐ‎ … पहाड़ pahāṛ, grabis)  
+[𓈊](𓈊) cird 𒆳 𐘿 ⛼ 山 三 [[3]] vs [[4]] 𓊖 𐘾 quart 四 sìr  *hrids  
+[𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí сан սար sɑɾ cerro ܛܘܪܐ‎ kĩrĩma…)  
+[𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר‎, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
-[𓊖](𓊖) Gorod 𓊖𓏏𓏤 ⋍ city quarters 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [[ting]])  
+[𓊖](𓊖) Gorod 𓊖𓏏𓏤 ⋍ city quarters [[4]] 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [[ting]])  
 [𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
 [𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
+[[𓐍]] Egyptian Letter *Kr/Cr/Chr/Scr gray/char-coal-black kara  
+[𓊖](𓊖) kaRoad 𓈎 𓄿 𓎛 𓊌 𓏥 mud-plaster ⇔ Granit?  راه‎ râh ରାସ୍ତା raster streets طِريج‎ ṭɪrij  
 [𓂓](𓂓) kArBeit < 𓊖 *KaraBeit urban beith™  
 [𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman …  
 [𓐍](𓐍)[[𓇳]] KurRad 𐀏𐃏𐀤𓊕〇 Kreis 𒄥 kurru كُرَة‎ kura@AR! кура کره‎ kore Gyros şar chariot > 𐃏 ROTA/[[Ratha]]  
@@ -83,6 +85,7 @@ current
 [[𓄋]] Khorn > Hörner, Höhrner = Ohren  
 [[𓃖]] kýr kráva > αγελάδα calf 𓃔 ძროხა ʒroxa > गाय gāy गो go गऊ gaū cow gudea GOD  
 [[𓃖]] kýr ⇔ sığır sıyır [tuvar](taur) Stier [[𓃾]][[𓄚]][[𓃽]] steer ☸𐃏𐤈𓌝 بقرة‎ bagara!  
+[[𓋁]]𓃀 甲  karb carve Keil vs 𓋹  
 [[𓆉]] 🐢  ⿔⻲⻳甲羅 (こうら, kōra) 🐚 殻 から kara 甲! < carapace чарапа́шка čarapáška κέλυφος < [[care]] [[guard]]  
 [[𓆩]] [[cowry]] kuori koor karp kilp skallop [[shell]] [[cover]] ⇨ 💳 Credit Card  
 [[𓋬]] grand/crowd? 𓋬 𓂧 𓏛 𓀀 𓁐 𓏥  vs math,much,[[Menge]][[𓃽]][[𓃽]]  
@@ -101,20 +104,23 @@ current
 [𓇳](𓇳) hoRay 𒂉 𒄭 ḪI HI ḫo High HEILIO  
 
 [[colors]] colours  
-⚫ kara kala : black color 𓐍  
+⚫ kara kala : black color [[𓐍]]  scr>svr  
 𓐍 grau ≠ chrome chroma carne(skin/meat)  
 🍏 gouron 果 grün ⇔ grass *range  
 🍎 gourd  果 red karim kirsche 果水 guǒrshui cardi coeur 💗  赤 あか aka® ocre @ acre  
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange  
 〇 clear pure bei.de Hei vs Hel  
 
-口 kǒu®  
-古 Gǔ ♁ geo gero ⊕ gaia ghier 𓄤 gvair  
-国 guó Gau  
+口 kǒu®  [[𓂋]]  
+古 Gǔ ♁ geo gero ⊕ gaia ghier [[𓄤]] gvair  
+曲 qū® curve… circle …  
+曲 qū® choir  
+国 guó Gau / Kur  
 高 gāo great/high  고  
 巨 kîr jù® gú® great  
-囚 qiú® KUR Kerker JURA  (口人kǒurén)  
-區 qū® 区 Kur district country cir-3 vs qvrt-4 :  
+囚 qiú® KUR 口人 kǒurén Kerker JURA  
+区 qū/oū Europe < qaRabe 𓊿  
+區 qū® Kur district country cir-3 vs qvrt-4 :  
 器 qì® gear Gerät *kʰrɯd 그릇 geureut QED  
 家 jiā -ier  vs Sau/[[dom]] طوموز‎  
 郊 jīao® suburb  
@@ -138,17 +144,22 @@ current
 曲 qǔ®va curved kurwa🎜 … choir…  
 古 Gǔ geo ♁ gero ghier 𓄤 gvair  
 垢 gòu 𓐍 կեղ çirk ក្រខ្វក់ krɑk كىر‎ кир kir ky'á [dirt(li)/grease] < kara/gray… > kako kack caca قَذِر‎ qaḏir  
+庫 kù kurhaus kammer  
 苦 kǔ kummer(lich)  
 枯 kū karg  
 屈 qū®um krumm curved quer  
-过 [過] guò queren  
+过 [過] guò go/queren  
+驱	 qu®	courir go/run/urge  
+抠 koū® graben < 区 < qaRabe 𓊿  
+岖 qū® karu/rugged/cut?  
+躯 qū® Körper 𓐍𓊪[[𓆣]]𓂋  
 傀	 guī® kuǐ® queer quer  
 器官 qì'guān=Organ ⇔ 犬 quǎn 狗gǒun 4 Canopic jars 器 crater gratia™  
 孔​丘 Kǒng Qiū Konquerer Konfuzi!?  
 岑 cén	cairn  > shan [[𓈉]]  
 溝樓 Guru "walled city," =>  
 고려 Goryeo ⇨ Korea 高麗  
-가우리 gauri "center"  
+가우리 gauri "center" core 心 xin  
 거리 Gøri 𓊖 court quarters / city grid …  
 고리 GORI〇 [[𓋪]] ring 🕭🔔铃 [[𓋪]]líng 〇 = ø 0.0 ⇔ 𓂝𓂝𓋪 Armreiƒ/Ohrring (ear-ring) 𓂝𓅱𓂝𓅱𓋪 ⇔ [[rund]]  
 구르다 GURADA roll  

@@ -8,6 +8,7 @@ for(f of files){
 	if(empty(f)||isDir(f))continue 
 	text=read(f)
 	text=text.replace(/\[\[([^\]]+?)\]\]/g,"[$1]($1)")  // no textile links :(
+	text=text.replace(/\s*\~\s*/g," ~ ")  // no ~strikethroughs!~
 // other replace's done by fix-wiki.sh
 	for(g of docs)
 		text=text.replace(new RegEx("\\("+g+"\\)","gi"),"("+g+")") //?

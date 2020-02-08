@@ -1,7 +1,14 @@
 https://en.wiktionary.org/wiki/Category:Cuneiform_block  
 https://en.m.wiktionary.org/wiki/Category:Sumerian_lemmas  
 https://en.m.wiktionary.org/wiki/Category:Akkadian_lemmas  
+
+Just as the latin alphabet was not merely used to write the latin language, Akkadian was used to wright foreign languages as well, including Elamite and Hittite.  
+
 The Akkadian syllabary and the Egyptian proto-[[alphabet]] converged to the first known true alphabet in [[Ugaritic]] about 1400BC.  
+
+ically by the tip of the stylus. The signs exemplary of these basic wedges are  
+
+Five strokes 𒀸 𒁹 𒀹 𒀺 𒌋  and 45• tilt  
 
 A layman's alignment of Akkadian and Egyptian signs:  
 
@@ -29,7 +36,7 @@ P|[𓊪](𓊪) |𒇥𒁀⋍𒀊| PÚ bù PÙ BA⋍AB(u) 𒉿(p)ear𓄕𓂌pure|�
 Q|[𓏘](𓏘)|𒋡 𒌒 𒆪 𒌆| (q)up| qvart 𒆠 [[KUR]]u 𒌷 qaqqaru 𒇥 quell/pool  
 R|[𓂋](𓂋)|𒊑|à:Ort rad𒋥𓊖 |reich:give 𓂋⋍𒊑 rib!  
 S|[𓋴](𓋴)|𒋙 𒋗| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
-T|[𓏏](𓏏) |𒁹| tish/dash|𐎚 𒋙 𒀹 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as  
+T|[𓏏](𓏏) |𒁹| tish/dash|𐎚 𒋙 𒀹 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as 𒈦𒄘𒃼=Tigris  
 U|[𓅱](𓅱)[𓍢](𓍢)|𒌋| und vs 𓂝 𒄷 Huhn  
 V|[𓆑](𓆑) | 𒌋 | 𒎙  
 W|[𓅳](𓅳) |𒑱 𒉿|a'wear𓄕vtz wissen  𒉼 *VAN |𒉼 PAN  
@@ -232,7 +239,7 @@ PAP|𓇋|𒉽|papa/pater/abba𒀋/𒀊ab'|father𒉽 path𒉽𒉽 pod 𒉽𒄬
 AB'|𓁷|𒀊|Opa/OBer/ObMann/official| Abdul?:  
 AB'|𓍏|𒀊|open(ing):window aptu|2. 𒀊=𒀋 abba : father  
 aBU|𓊪|𒀊|who|𒀊𒌍 whose/was 𓊪𓍢 𓄐  
-Bad|𓏱|𒁁|go bad / up / muert |complete,old,end ?  
+Bad|𓏱|𒁁|go bad / up / muert |complete,old,end  
 Bad|𓏱|𒁁|bad⋍blood  
 TIL|𓏱|𒁁|tuer die ⋍ dam=blood |laDY𓏏  
 bar|𓌢 |𒈦|bar: block/bind|down  
@@ -252,6 +259,5 @@ KIŠ|𓅐|𒆧|Geos,Gaia,Geier,Geb|earth 𓎼[𓃀](𓃀)𓃀𓀭 (mother/papa) 
 
 𒈦𒄘𒃼 Tigugar=Tigris  
 𓍿  
-
 
 different readings for the same sign 𓉔 House 𒋛 Si:Fill/Horn 𒂍 hEi(m)  

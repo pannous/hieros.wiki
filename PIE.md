@@ -2,7 +2,7 @@
 
 Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the gates of Sumeria and Egypt, but that they went straight through them. Either by forming the founding brotherhood of the international elite (which is depicted in Egyptian or Armana letters), or at the very least being in continuous strong contact with the ancient superpowers, leaving tremendous marks on all languages of Eurasia [and Egypt](Highlights).  
 
-Genetic studies revolutionize the fields of history and archaeology. While at the end of last century big migration theories (Völkerwanderungen) came largely out of vogue, thanks to revolutionary DNA sequencing techniques, we now know that indeed Neolithic and Chalcolithic founding populations often almost completely replaced their Mesolithic anchestors. An interesting hotspot was around the Black Sea, where the last big replacement wave arose.  
+Genetic studies revolutionize the fields of history and archaeology. While at the end of last century big migration theories (Völkerwanderungen) came largely out of vogue, thanks to modern DNA sequencing techniques, we now know that indeed Neolithic and Chalcolithic founding populations often almost completely replaced their Mesolithic anchestors. An interesting hotspot was around the Black Sea, where the last big replacement wave arose.  
 
 ![](https://natgeoeducationblog.files.wordpress.com/2015/12/world_map_of_y-dna_haplogroups.png)  
 
@@ -19,7 +19,7 @@ C Kazakh Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R
 [I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK)  
 J Jews J1 Semitic J2 Caucasian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Eurasian founders! Elba⇨Harappa J2b [Iran](https://public.tableau.com/profile/vagheesh)  
 K Costal Kashmir ⇨ Oceania C  
-L Lost 25k BP Harappan (with J2a) Balochistan 28% L mtDNA Eve @ Africa  
+L Lost 25k BP Harappan Maykop! (with J2a) Balochistan 28% L mtDNA Eve @ Africa  
 M maternal mitochondrial mtDNA @ India  
 N Nordic Sibiria | mtDNA @ Eurasia  
 O Oceania & Ost-Asien (Han…)  
@@ -33,7 +33,7 @@ V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia 
 [V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) EU North Pole, not Finnic ;)  
 [W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Old Finnic  
 [X](https://www.eupedia.com/europe/Haplogroup_X_mtDNA.shtml) Danube Veneti Greece Anatolia to Iran  
-
+<!-- https://en.wikipedia.org/wiki/Haplogroup_X extinguished egyptian y-dna, now part of K -->  
 
 
 [Indo-European_vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary)  
@@ -45,11 +45,13 @@ In other countries the brotherhood of kings formed a superimposed international 
 <!-- First wave replaced Mesolithic Europe  G2a was the dominant lineages of Neolithic farmers and herders who migrated from Anatolia to Europe between 9,000 and 6,000 years ago.-->  
 
 These genetic traits were carried by the Copper Kings:  
-[G2a](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) First wave replaced [Mesolithic](C1a2) Europe 7k-4k BC. Interesting seaborn(!) pottery in Caucasus 80% Neolithic Anatolia, Iran, Rome G2a-L497 Alps cereal farmers, together/trading with J2a herders:  
-[J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Caucasian, Turk, Kura-Araxes, Minoan, Jewish, Harappan!, Mediteran seafaring civilisations! cattle, goats, wine,oil & metal [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
+
+[G2a](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Gigalithic G-PF-3147 Germany-Georgia (Maykop)! First wave replaced [Mesolithic](C1a2) Europe 7k-4k BC.   Interesting seaborne(!) pottery in Caucasus 80% Neolithic Anatolia, Iran, Rome G2a-L497 Alps cereal farmers, together/trading with J2a herders:  
+[J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) seafaring Mediteran, Caucasian, Turk, Kura-Araxes, Minoan, Jewish, Harappan! civilisations! cattle, goats, wine,oil & metal [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
 R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/) Second wave cattle herders, [Ashkenazim](https://en.wikipedia.org/wiki/Genetic_studies_on_Jews#Y-DNA_of_Ashkenazi_Jews), Chad!  
 R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/) Second wave: horse riders herding cattle  
 T2 rare but very Caucasian (+Alps) T1a=semitic shepherds with Scythian G1 and Berber E-V13  
+Q-L56 L595 Lost Maykop-Oxus-China Lineage, maybe not proper PIE, but pre-Turk/Dravidian  
 
 Old lineages C1a2, H2 and I* are virtually extinct anywhere nowadays, and several others are now very rare in Europe (I2c, R1b-V88). G2a-L140 survived in IE elites from Scandinavia to India.  
 <!-- R1b-V88 was already a minority of lybian herders meating first (G2a) wave in western EU  -->  
@@ -68,13 +70,13 @@ E3b1 Greek, Egyptian, Kush E-V13 European 'founders' diaspora, elite PIE/Jews, q
 ![](https://user-images.githubusercontent.com/516118/36258177-0cf816e8-125a-11e8-89e9-83f7241fc67c.png)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_R1b_World.png)  
 
-**Noticably the Caucasus was a hotspot for G2,J2,T1 and R1, making the [Maykop](Maykop) culture even more central in the history of urbanization!**  On the other hand genetic hotspots might indicate that these regions were secluded from 'modern' genes.  
+**Noticably the Caucasus was a hotspot for G2, J2, T1 and R1, making the [Maykop](Maykop) and Kura-Araxes cultures even more central in the history of urbanization!**  On the other hand genetic hotspots might indicate that these regions were secluded from 'modern' genes.  
 
 ![](https://cache.eupedia.com/images/content/Haplogroup_G2a.gif)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_J2.gif)  
 ![](http://www.haplogruplar.com/wp-content/uploads/2015/07/J2-Y-DNA-Haplogroup-Map-J2-M172-Map-J2-Haplogrubu-Haritasi-v3.png)  
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Frequency_maps_based_on_HVS-I_data_for_haplogroups_T.png/440px-Frequency_maps_based_on_HVS-I_data_for_haplogroups_T.png)  
+![](https://cache.eupedia.com/images/content/Haplogroup-T.gif)  
+<!-- mt-T ≠ T ! ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Frequency_maps_based_on_HVS-I_data_for_haplogroups_T.png/440px-Frequency_maps_based_on_HVS-I_data_for_haplogroups_T.png)   -->  
 [2017 NATURE VOL 546](https://www.nature.com/polopoly_fs/1.22069/menu/main/topColumns/topLeftColumn/pdf/546017a.pdf)  
 Ancient Egyptians had little to no genetic kinship with sub-Saharan populations.  
 Strikingly, the mummies were more closely related to ancient Europeans and Anatolians than to modern Egyptians. The mummies in the study were of middle-class people, not royalty. "There was no detectable change for those 1,800 years of Egyptian history," Krause said. "The big change happened between then and now."  
@@ -83,7 +85,6 @@ Strikingly, the mummies were more closely related to ancient Europeans and Anato
 
 They set out to conquer the world and conquer they did:  
 ![](https://upload.wikimedia.org/wikipedia/commons/8/80/Indo-European-speaking_world.png)  
-Most of the white countries and the white northern countries spoke some indo-european through some or much of their history!  
 
 The first predynastic mummy in [Gebelein](https://en.wikipedia.org/wiki/Gebelein_predynastic_mummies) had red hair. So did Ramesses II!  
 ![](https://www.beyondsciencetv.com/wp-content/uploads/2017/08/download-44.jpg)  
@@ -100,19 +101,23 @@ Faces of some conquerers:
 There are three main aspects of DNA studies:  
 1. mitochondrial DNA maternal lines don't recombine.  
 2. Y-DNA paternal lines of Y-chromosome don't recombine but reorder.  
-3. Whole genome: each person has up to 2^30 = 1 billion anchestor within 600 years: Everyone is related!  
+3. Whole genome studies  
 4. X-DNA semi conserved: only recombines at corners  
+
+Each person has up to 2^30 = 1 billion anchestor within 600 years:  
+Every human is related if you go back some centuries or millenia!  
 
 [[Moral]]:  
 Famous DNA researcher David [Reich](https://www.theatlantic.com/science/archive/2018/03/ancient-dna-history/554798/?single_page=true) once had German collaborators drop out of a study when the findings seemed to mirror too closely Nazi propaganda about the Aryan race.  
 
 A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a [golden eye implant](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). The first predynastic mummy in Egyptian Gebelein had [red hair](https://en.wikipedia.org/wiki/Gebelein_predynastic_mummies) too.  
 
-"DNA is doing is it’s forcing the hand of this discussion in archaeology, showing that in fact, major movements of people do occur. They are sometimes sharp and dramatic, and they involve large-scale population replacements over a relatively short period of time."  
+"DNA is doing its forcing the hand of this discussion in archaeology, showing that in fact, major movements of people do occur. They are sometimes sharp and dramatic, and they involve large-scale population replacements over a relatively short period of time."  
 
 
 
 Hitler maybe forever destroyed the opportunity for scientists to have a rational unpolitical discussion about finds like these in Ancient Israel (then called Galilee) : https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html  
+"[6500] years ago in what is now northern Israel, waves of migrating people from the north and east — present-day Iran and Turkey — arrived in the region. And this influx of newcomers had a profound effect, transforming the emerging culture."  
 
 Haplogroups of the Egyptian population:  
 ![image](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png)  

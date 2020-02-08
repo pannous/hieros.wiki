@@ -24,7 +24,7 @@ ivory 𓇋𓃀𓎛𓄑𓏤 / 𓍋𓃀𓅱𓌟  𓇋:i 𓃀:bv 𓎛:hair 𓏤:y i
 [[𓃭]] lion ⲗⲉⲱⲛ Löwen Löwe лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث‎ layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
 𓆙 sNake 𓈖 𓇋 𓎡 𓆙 नाग nāga נחש‎ nâħâš nake/nyóka/…@ BANTU!  
 𓆙 Natter 𓈖 𓂝 𓅱 𓆙 Nun@Arab < 蟒 mǎng > могой  งู ŋuu nau*⇔mar@sumer  
-
+[[𓈟]][[𓏏]]𓁐 لِيدِي‎ lēdī lady лейди lejdi λαίδη laídi?  
 𓋴 𓐟 𓄿 𓇋 𓂋 𓌗 𓀜||need|ضرورت‎ zarurat@PERs צורך \ צֹרֶךְ‎ tsórekh ضَرُورَة‎ ḍarūra@AR darben bedürfen tarve@FIN  
 
 𓏉  
