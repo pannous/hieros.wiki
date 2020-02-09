@@ -23,7 +23,8 @@ Stau **stay** στοᾱ́ stoā́ stand
 → Coptic: ⲥⲧⲟⲁ (stoa)
 → English: stoa
 
-[[stop]] stabulum stuff stove stopf establish stow ставити (staviti) ستاوند‎ (sotâvand) स्थावर (sthāvará)       
+[[stop]] stabulum stuff stove stopf establish stow 
+ставити (staviti) ستاوند‎ (sotâvand) स्थावर (sthāvará) तिष्ठति (sa) (tíṣṭhati)       
 stóras store stell still stall stumble tumble dumb   
 stur starr störrisch σταυρός (staurós) <> Stier [[Taur]]!? īnstaurō restaurō restore   
 [[sit]] [[steady]] static stative 𐌔𐌕𐌀𐌕𐌝𐌚 stasis status statue state estate estate 𐌔𐌕𐌀𐌚𐌋𐌉 σταθμός stathmós
