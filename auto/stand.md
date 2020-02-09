@@ -1,19 +1,36 @@
+[𓊾](𓊾) standard  𓇋𓄿𓏏𓊾 stand-yard  
+[[𓊢]] stand 𓋴𓊣 SET up 𓋴𓊢𓀙 𓋴𓊢𓂝𓂻  𓋴𓉼 [[SUPER]]
+𓊣 𓅱 𓊝 𓏥 ships
+𓊣 𓅱 𓀭||stand-by
+𓊢 𓏤 𓊌 stela
+[[𓀾]] statut [[title]]
+[[𓊨]]  oSiT(stair) 𓊨𓏏𓉐 #ś.t Stätte sadd سد:barrier=>Sudd@sudan vs खड़ा khaṛā stand  <>  𓏏𓍃 sTm
+𓊨 𓏏 𓁐 Isis Ister Esther
+[[𓊩]] sDURA tUr/tyr/taur-horse-seat 𓊩𓁹Horseye=Osiris𓂀;) thorseat<>Troy
+[[𓊽]]𐤎 (S)Djed 𓊽𓏤
+[[𓆖]] steady  
+𓆓 𓏏 𓇾||eternity, for ever|STEADY™  schtändig / schterra ⇔ stare
+𓆓 𓏏 𓏤 𓆓 𓏏 𓇾||for ever|STEADY
+𓆓 𓂧 𓊽||stable, enduring|steady stetig
 
-[𓊾](𓊾) standard  
-𓀾 statut [[title]]
-𓊨  oSiT(stair) 𓊨𓏏𓉐 #ś.t Stätte sadd سد:barrier=>Sudd@sudan vs खड़ा khaṛā stand  <>  𓏏𓍃 sTm
-𓊩 sDURA tUr/tyr/taur-horse-seat 𓊩𓁹Horseye=Osiris𓂀;) thorseat<>Troy
-𓊽𐤎 (S)Djed 𓊽𓏤
-𓎼 𓈖 dgurma
-𓊢 stand=padan  
-𓍛 𓏏 𓏤 𓆱  
-𓋴 𓐠 𓄿 𓎛 𓏏 𓃄||neighbourhood|satellite Satelit
-𓋴 𓐠 𓂧 𓄿||a festival|Saturnale Schalt-  
-𓋴 𓐠 𓄿 𓂋 𓏛 𓏏||wisdom, understanding|
+𓊨 𓏏[[𓊖]] city Stätte Städte
+[[𓎼]]𓈖 dgurma დგომა (dgoma) עַמד Ge'ez: ቆመ (ḳomä) στώμιξ 𓊖
+𓋴 𓂝 𓂋 𓇋 𓇋 ewer on a stand
+𓋴 𓂋 𓇋 𓇋 𓏏 standard <<  
+𓍛 𓏏 𓏤 [[𓆱]] Ast vs Stamm  
 𓋴 𓏠 𓈖 𓏛||© affix (adornments), make to stay, set aside, leave to stand, take station
 𓋴 𓏠 𓈖 𓅭||goose|gamen : gämse gänse ++
 𓋴 𓏏 𓈙||(divinity) Seth  
 𓋴 𓏏 𓈖 𓏛 distinguish 
+𓋴 𓇋 𓆛 𓈖 𓂧 𓅪||© make miserable|schinden DE +++
+𓋴 𓇋 𓆛 𓈖 𓂢 𓂻||© wait (for)|stand <> stenna استنى‎ GE/AR!! 等dang δanɠ 站zhàn ចាំ  +++ 
+𓋴 𓇋 𓆛 𓈖 𓂻||© wait (for)|schinden (Zeit) DE ++ / ⇔
+𓋴 𓐠 𓄿 𓎛 𓏏 𓃄||neighbourhood|satellite Satelit
+𓋴 𓐠 𓂧 𓄿||a festival|Saturnale Schalt-  
+𓋴 𓐠 𓄿 𓂋 𓏛 𓏏||wisdom, understanding|
+𓊃 𓆓 𓅓 𓄔|ⲥⲱⲧⲉⲙ|hear,understand
+𓆓 𓂧 𓆑 𓏛||stand on end (of hair)
+𓅷 standard bearer ?
 
 # stand
 astonishing [[PIE]] [[superroot]] with many familiar branches
@@ -25,16 +42,24 @@ Stau **stay** στοᾱ́ stoā́ stand
 
 [[stop]] stabulum stuff stove stopf establish stow 
 ставити (staviti) ستاوند‎ (sotâvand) स्थावर (sthāvará) तिष्ठति (sa) (tíṣṭhati)       
-stóras store stell still stall stumble tumble dumb   
+stóras store stell still stall stalled halt áll 
 stur starr störrisch σταυρός (staurós) <> Stier [[Taur]]!? īnstaurō restaurō restore   
 [[sit]] [[steady]] static stative 𐌔𐌕𐌀𐌕𐌝𐌚 stasis status statue state estate estate 𐌔𐌕𐌀𐌚𐌋𐌉 σταθμός stathmós
-Stamm stämm στώμιξ stṓmix stāmen stammeln  𓋴 𓏠 𓈖 𓏛 !!!
-
+Stamm stämm στώμιξ stṓmix עַמד stāmen stammeln  𓋴 𓏠 𓈖 𓏛 !!!
+stumble tumble dumb   
+sterben (s)die stehen bleiben
 stadion στάδιος stádios στάδιον stádion Stätte Städte [[city]] 
 sting? stun stern star staurr “pole” (vs planet) poly-not
 **straight**  
-vs 
-𓋴 𓏏 𓅱 𓏏 𓂻 strata schreiten 
+stuck steck… στέκομαι stékomai (zum stehen kommen)  
+
+VERSUS
+𓋴 𓏏 𓅱 𓏏 𓂻 strata schreiten sternō (“spread out”) strecken stretch   
+strip strap στροφή (strophḗ, “a turn, bend, twist”) …
+
+vs 企 (kiê) खड़ा होना (khaṛā honā)
+
+𓊢 stand vs padan abide debout 
 
 possibly compare
 止 zhǐ 实 shí sure     
@@ -56,3 +81,16 @@ possibly compare
 战 zhan4	ZANK Aufstand  争讼怂 < 山上  shang  
 章	zhang1	SIGN	(surname)/chapter/seal/section ?
 田 tián  
+
+
+ⲧⲁϩⲟ ⲉⲣⲁⲧ⳼ 	 set on foot,make to stand, establish
+ϫⲓⲛⲟϩⲓ ⲉⲣⲁⲧ⳼ 	 m. standing
+ⲟϩⲓ (q) ↔ ⲟϩⲓ 	 to be standing
+ⲥⲧⲁⲧⲓⲕⲏ , -ⲑⲓⲕⲏ 	 🇬🇷 f. causing to stand,static; appointment, enthronement
+ⲥⲧⲁⲑⲏⲧⲉ 	 imperat. stand up!
+ⲥⲧⲁⲇⲓⲟⲥ ↔ ⲥⲧⲁⲇⲓⲟⲛ 	 stade
+ⲥⲧⲁⲑⲏⲧⲉ ↔ ⲥⲧⲁⲧⲓⲕⲏ 	 to stand up
+ⲥⲧⲁⲑⲓⲕⲏ ↔ ⲥⲧⲁⲧⲓⲕⲏ 	 static
+
+Stunde vs dhoura:  
+[[DURA]] দাঁড়ানো (dãṛano) durmaq dayanmaq (az) stur  
