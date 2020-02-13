@@ -4,7 +4,7 @@
 𓅱 𓃀 𓇱 wound <> bent   
 𓅱 𓃀 𓈖 𓇳 levant
 
-bing 病 pain/sick <> cold 冰
+bing 病 pain/sick <> cold 冰 "bien=cool"   
 bing 病 sick <> 崩 beng fallen "bang"
 bèn 笨 bane bad/stupid ~ 
 wán 顽 vain? playin'   mischievous/obstinate/to play/stupid/stubborn/naughty
