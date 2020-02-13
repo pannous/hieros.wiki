@@ -30,7 +30,8 @@ First, we take a step back to the region where the PIE journey began:
 The countries surrounding the black sea.  
 
 ![https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)  
-In 5000BC the Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture) pioneered advanced copper technology, in 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artifacts than all other sites of that time combined, turning a formerly egalitarian society into a more violent one lead by an elite.  
+In 5000BC the Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture) pioneered advanced copper technology, in 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artifacts than all other sites of that time combined, turning a formerly egalitarian society into a more violent one lead by an elite. 5000 years after the Neolithic revolution, this urbanized mobilized revolution of the Chalcolithic (Copper Age) would soon transform the planet in an ever growing wave. The first(?) big city of 50000 specialists in the [Cucuteni culture](https://en.wikipedia.org/wiki/Cucuteni%E2%80%93Trypillia_culture) would soon become the norm. The excact date for the invention of the wheel is still debated, but by the end of the 4th millenium there were already intercontinental trade routes from the Balkans to Afghanistan and to an emerging Egypt. This timing is cruical and the authors generally discard theories of 'independent' inventions when there are plausible pathways for (technological/cultural) transmission.  
+ <!-- increasing tide.   -->  
 
 
 Varna King, Romania ⋍4000BC [R1b-V88](PIE)  

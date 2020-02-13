@@ -81,6 +81,10 @@ current
 [[𓅨]] ḡurāb غُرَاب‎ = Rabe = herb, very great [[𓅨]]𓂋𓏏 √gVrt [[𓊿]]  
 [[𓁷]] Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf  
 [[𓁷]] Geber G-B-R ⇔ C-P-R-t Super Duper > Cyber > Hyper > Über > [[para]],pro,vor,fore, 𓁷 [[VIR]]  [[Super]] roots  
+
+[[𓆙]] KAR™ 𓎡 𓄿 𓂓 𓏤 𓆙 worm qurd キキㇼ ҡорт (qort) (kikir) krimb   ትል (təl) +++  
+[[𓆙]] curve ⇔ [[cover]] krumm [kirmis](red) 🔴  
+[[𓀘]] 𓎡 𓎛 [[𓀘]] Gero Greis Krumm curved:bent cough  
 [[𓂋]] core/corn/grain ⇨ ghair עִיר ⇨ UR ⇨ 'R' ⇔ (pi)rinç, oriz, rice चावल 쌀 ≠ [[saat]]  
 [[𓄋]] Khorn > Hörner, Höhrner = Ohren  
 [[𓃖]] kýr kráva > αγελάδα calf 𓃔 ძროხა ʒroxa > गाय gāy गो go गऊ gaū cow gudea GOD  
