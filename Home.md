@@ -135,7 +135,7 @@ Glyphs|letters|cognate|meaning
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) |b+𓇜+n| bien ⇔ bonbon|sweet/good  
 𓃀 𓇋 𓈖 𓅪|b+ei+n|bane|evil,pain?  
 [𓎛](𓎛)𓆰𓈖𓄏|Ḫ+𓆰+n |horn,κέρας,शृङ्ग (śṛṅga)|horn  
-[[𓎛]][[𓆰]][[𓈖]][[𓏌]][[𓏲]]𓈗 𓈘 𓈇 𓏤|Ḫ+n+𓏲|channel,قناة|canal  
+[[𓎛]][[𓆰]][[𓈖]][[𓏌]][[𓏲]]𓈗 𓈘 𓈇 𓏤|Ḫ+n+[[𓏌𓏲]]|channel,قناة|canal  
 [𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣|K-p-r-r|Käfer,κάραβ|scarab,beetle  
 [[𓈎]][[𓄿]][[𓇋]]𓇋𓈒𓏥 |   q+air+y+[𓈒](𓈒)+[𓏥](Plural)|grains / corn|grains  
 [[𓈎]][[𓄿]][[𓅱]][𓊎](𓊎)|𓈎q 𓄿air 𓅱wun|cairn|cairn  
@@ -166,7 +166,7 @@ Glyphs|letters|cognate|meaning
 𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪|hout𓏥 (g)veryt|House Gvreat|(Law) Courts "Great House"  
 𓉗𓏏𓏏𓈉|hut.t.t|die Hütte| mine  
 [[𓈎]]𓅱𓂋𓏤|𓈎q 𓅱u r𓂋𓏤 qur𓏤|𓉗,quarry,chyros |gold miner  
-[[𓎡]][[𓄿]][[𓊪]][[𓄿]]|c+A+ph+A|cover חפז châpha|cover  
+[[𓎡]][[𓄿]][[𓊪]][[𓄿]]|c+A+ph+A|cover חפז châpha|cover  
 [[𓋴]][[𓍿]][[𓎤]]|𓋴𓌢𓈖𓂉|scent|smell  
 [[𓉐]]|Pr(t)|porta,Pforte|door  
 [[𓉐]]𓂋𓂻|pr(t)ier|partier|part,leave  
