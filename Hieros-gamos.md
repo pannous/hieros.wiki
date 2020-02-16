@@ -19,7 +19,7 @@ Hittites
 
 The Hittites practiced sacred prostitution as part of a cult of deities, including the worship of a mated pair of deities, a bull god and a lion goddess, while in later days it was the mother-goddess who became prominent, representing fertility, and (in Phoenicia) the goddess who presided over human birth.[27]  
 
-These double lions from the Far East were deified and actually had a name: 𓃭𓏤𓃭𓅱𓈗 "Ruti"/"[Akkar-Dei](https://en.wikipedia.org/wiki/Aker_(god))"  
+These double lions from the Far East were deified and actually had a name: 𓃭𓏤𓃭𓅱𓈗 "[[Ruti]]"/"[Akkar-Dei](https://en.wikipedia.org/wiki/Aker_(god))"  
 
 compare with  
 
