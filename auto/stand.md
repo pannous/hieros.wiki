@@ -65,7 +65,7 @@ possibly compare
 止 zhǐ 实 shí sure  
 正 zhèng  
 真 zhēn  
-站 (zh) zhàn зан (zan)  
+站 zhàn зан (zan)  
 店 diàn shop/store  
 占 zhān divine  
 点 diǎn stain 占灬 zhān 丶 diàn zhǔ dingir  
@@ -81,7 +81,19 @@ possibly compare
 战 zhan4	ZANK Aufstand  争讼怂 < 山上  shang  
 章	zhang1	SIGN	(surname)/chapter/seal/section ?  
 田 tián  
+柱 zhù stand, pillar
+受 shòu stand
+卓 zhuó outstanding zaǒ [早](𓋹) 占 zhān(k)   
+桌 zhuō stand, table
 
+
+CEASE chuò 辍  [[stop]]  
+[[STEH]]N  zhàn 站  zhǐ 止  
+SIT 座  
+SITE suǒ 所 zhù 驻 zhái 宅 residence	 
+ZOO (live/reside) chǔ 处 zhù 柱 zhù:住 zhui 隹 cui  
+STANDARD zhǔn 准  
+standing-chief? 主 zhǔ sir 住  
 
 ⲧⲁϩⲟ ⲉⲣⲁⲧ⳼ 	 set on foot,make to stand, establish  
 ϫⲓⲛⲟϩⲓ ⲉⲣⲁⲧ⳼ 	 m. standing  
