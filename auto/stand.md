@@ -35,7 +35,7 @@
 # stand  
 astonishing [[PIE]] [[superroot]] with many familiar branches  
 [STEH](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/steh%E2%82%82-)  
-Stau **stay** στοᾱ́ stoā́ stand <> [[sit]] shut cease 𓊃      
+Stau **stay** στοᾱ́ stoā́ stand <> [[sit]]    
 → Aramaic: אסטוא‎  
 → Coptic: ⲥⲧⲟⲁ (stoa)  
 → English: stoa  
@@ -45,13 +45,20 @@ Stau **stay** στοᾱ́ stoā́ stand <> [[sit]] shut cease 𓊃
 stóras store stell still stall stalled halt áll  
 stur starr störrisch σταυρός (staurós) ⇔ Stier [[Taur]]!? īnstaurō restaurō restore  
 [[sit]] [[steady]] static stative 𐌔𐌕𐌀𐌕𐌝𐌚 stasis status statue state estate estate 𐌔𐌕𐌀𐌚𐌋𐌉 σταθμός stathmós  
+shut cease 𓊃 close sterben (s)die stehen bleiben 
+stadion στάδιος stádios στάδιον stádion Stätte Städte [[city]]    
 Stamm stämm στώμιξ stṓmix עַמד stāmen stammeln  𓋴 𓏠 𓈖 𓏛 !!!  
 stumble tumble dumb  
-sterben (s)die stehen bleiben  
-stadion στάδιος stádios στάδιον stádion Stätte Städte [[city]]  
 sting? stun stern star staurr “pole” (vs planet) poly-not  
 **straight**  
 stuck steck… στέκομαι stékomai (zum stehen kommen)  
+
+shut ϣⲑⲁⲙ ϣⲑⲟⲙ ϣⲱⲧⲉⲙ ϣⲟⲧⲉⲙ ϣⲟⲧⲣⲉϥ: 
+shut(down) 𓈙 𓂧 𓈖 𓏲 𓂡 
+shut(up)  𓆓 𓂧 𓎛 𓍢 𓂡 (imprison)  
+shut(away) 𓋴 𓃀 𓐍 𓉧  speichern𓊃  ϩⲟϫⲡ⳼ ϩⲟⲡⲧ
+
+**stay** (s)dāi:呆 (s)dài:待 stehn (s)dān 耽 (s)xián 闲 chǔ:处    
 
 VERSUS  
 𓋴 𓏏 𓅱 𓏏 𓂻 strata schreiten sternō (“spread out”) strecken stretch  
