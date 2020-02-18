@@ -26,8 +26,8 @@
 𓋴 𓇋 𓆛 𓈖 𓂢 𓂻||© wait (for)|stand ⇔ stenna استنى‎ GE/AR!! 等dang δanɠ 站zhàn ចាំ  +++  
 𓋴 𓇋 𓆛 𓈖 𓂻||© wait (for)|schinden (Zeit) DE ++ / ⇔  
 𓋴 𓐠 𓄿 𓎛 𓏏 𓃄||neighbourhood|satellite Satelit  
-𓋴 𓐠 𓂧 𓄿||a festival|Saturnale Schalt-  
-𓋴 𓐠 𓄿 𓂋 𓏛 𓏏||wisdom, understanding|  
+𓋴 𓐠 𓂧 𓄿||a festival|Septurna [[7]] Saturnale Schalt-  
+𓋴 𓐠 𓄿 𓂋 𓏛 𓏏||wisdom, understanding|sapĕre σοφία sophía savoir სიბრძნე sibrʒne sabiduría sapient     
 𓊃 𓆓 𓅓 𓄔|ⲥⲱⲧⲉⲙ|hear,understand  
 𓆓 𓂧 𓆑 𓏛||stand on end (of hair)  
 𓅷 standard bearer ?  
@@ -35,7 +35,7 @@
 # stand  
 astonishing [[PIE]] [[superroot]] with many familiar branches  
 [STEH](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/steh%E2%82%82-)  
-Stau **stay** στοᾱ́ stoā́ stand <> [[sit]]    
+Stau **stay** στοᾱ́ stoā́ stand  
 → Aramaic: אסטוא‎  
 → Coptic: ⲥⲧⲟⲁ (stoa)  
 → English: stoa  
@@ -44,19 +44,19 @@ Stau **stay** στοᾱ́ stoā́ stand <> [[sit]]
 ставити (staviti) ستاوند‎ (sotâvand) स्थावर (sthāvará) तिष्ठति (sa) (tíṣṭhati)  
 stóras store stell still stall stalled halt áll  
 stur starr störrisch σταυρός (staurós) ⇔ Stier [[Taur]]!? īnstaurō restaurō restore  
-[[sit]] [[steady]] static stative 𐌔𐌕𐌀𐌕𐌝𐌚 stasis status statue state estate estate 𐌔𐌕𐌀𐌚𐌋𐌉 σταθμός stathmós  
-shut cease 𓊃 close sterben (s)die stehen bleiben 
+[[sit]] [[steady]] still static stative 𐌔𐌕𐌀𐌕𐌝𐌚 stasis status statue state estate estate 𐌔𐌕𐌀𐌚𐌋𐌉 σταθμός stathmós  
+shut cease 𓊃 close sterben (s)die stehen bleiben  
 stadion στάδιος stádios στάδιον stádion Stätte Städte [[city]]    
 Stamm stämm στώμιξ stṓmix עַמד stāmen stammeln  𓋴 𓏠 𓈖 𓏛 !!!  
 stumble tumble dumb  
 sting? stun stern star staurr “pole” (vs planet) poly-not  
 **straight**  
-stuck steck… στέκομαι stékomai (zum stehen kommen)  
+Stock stick stuck steck… στέκομαι stékomai (zum stehen kommen)  
 
-shut ϣⲑⲁⲙ ϣⲑⲟⲙ ϣⲱⲧⲉⲙ ϣⲟⲧⲉⲙ ϣⲟⲧⲣⲉϥ: 
-shut(down) 𓈙 𓂧 𓈖 𓏲 𓂡 
-shut(up)  𓆓 𓂧 𓎛 𓍢 𓂡 (imprison)  
-shut(away) 𓋴 𓃀 𓐍 𓉧  speichern𓊃  ϩⲟϫⲡ⳼ ϩⲟⲡⲧ
+shut ϣⲑⲁⲙ ϣⲑⲟⲙ ϣⲱⲧⲉⲙ ϣⲟⲧⲉⲙ ϣⲟⲧⲣⲉϥ:  
+shut(down) 𓈙 𓂧 𓈖 𓏲 𓂡  
+shut(up)  𓆓 𓂧 𓎛 𓍢 𓂡 (imprison)   
+shut(away) 𓋴 𓃀 𓐍 𓉧  speichern𓊃  ϩⲟϫⲡ⳼ ϩⲟⲡⲧ  
 
 **stay** (s)dāi:呆 (s)dài:待 stehn (s)dān 耽 (s)xián 闲 chǔ:处    
 
