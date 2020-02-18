@@ -26,7 +26,9 @@ Reflexive & Interrogative [Pronouns](Pronouns)
 𓈖 𓆑 𓄿||(demon.) that, those| 那儿哪  
 𓃹 𓈖 𓏏||(non-enclitic part.) that|sent / thant / that / snat / net / neth / ⇔  
 
-
+Exceptional pronoun:  
+𓉐 por>**wer** (welcher,which)  
+𓉐 door>**der** (welcher,which)   
 
 variations of the same or similar (reflexive) who(S):  
 
