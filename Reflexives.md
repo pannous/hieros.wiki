@@ -1,17 +1,18 @@
 Reflexive & Interrogative [Pronouns](Pronouns)  
 
 𓏏 𓄿 **der** (that)  
+𓏏 𓅱 𓇋 𓇋 **die** (this)  
 𓏏 𓄿 𓇋 𓇋 𓀀 der/die Meine  
 𓏏 𓄿 𓇋 𓇋 𓎡 der/die Deine  
-𓏏 𓄿 𓇋 𓇋 𓆑der/die Seine  
-𓏏 𓅱 𓇋 𓇋 die (this)  
+𓏏 𓄿 𓇋 𓇋 𓆑 der/die Seine  
 𓏏 𓅱 𓍿 𓈖 𓏥 Dein (your)  
 𓏏 𓆑 diesen (this)  
 𓏏 𓆑 𓄿 dieser (dort) that (over there)  
 𓏇 𓏏 𓏏 𓏛 like that  
+𓇑𓇑 suse this these  
 
 𓈖 𓏏  
-1) ante  
+1) **ante**  
 2) 𓈖 nar nam nämä nämliche : these  
 
 |hieroglyphs|x|meaning|cognates|  
