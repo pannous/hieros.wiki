@@ -35,7 +35,7 @@
 # stand  
 astonishing [[PIE]] [[superroot]] with many familiar branches  
 [STEH](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/steh%E2%82%82-)  
-Stau **stay** στοᾱ́ stoā́ stand  
+Stau **stay** στοᾱ́ stoā́ stand <> [[sit]] shut cease 𓊃      
 → Aramaic: אסטוא‎  
 → Coptic: ⲥⲧⲟⲁ (stoa)  
 → English: stoa  
