@@ -13,7 +13,7 @@ Reflexive & Interrogative [Pronouns](Pronouns)
 
 𓈖 𓏏  
 1) **ante**  
-2) 𓈖 nar nam nämä nämliche : these  
+2) 𓈖 𓄿 nar nam nämä nämliche : these hither   
 
 |hieroglyphs|x|meaning|cognates|  
 |-----------|-|-------------|--------|  
