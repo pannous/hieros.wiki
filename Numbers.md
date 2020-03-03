@@ -19,7 +19,7 @@ sumero⇔numero
 [[𓎸]] common Kommun Khnum (unite)  
 
 𓊃𓊪[[𓊗]] <> [compute](Numbers) > count  
-𓊃𓊪𓊗 simpel<temp πτωμα ptoma (time) symptom sambet [[7]] septime [[10]]?       
+𓊃𓊪𓊗 simpel<temp πτωμα ptoma (time) symptom [[sambet]] [[7]] septime [[10]]?       
 
 
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history, they seem to be similar to familiar European roots:  
