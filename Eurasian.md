@@ -12,4 +12,4 @@ Quoth:
 
 This page picks up on main evidence in including [Egyptian](Grammar) and [Kartvelian](Kartvelian) to be part of a bigger **Eurasian** language family.  
 
-[Uralic](Uralic) and [Dravidian](Dravidian) languages also seem to be distantly related, even [Khmer](Khmer). The whole concept of purely genealogical development of languages becomes questionable once one analyses Creole languages which share equal traits of both parental languages not just in vocabulary but also in grammar. Linguists cling to the idea of monoparental language development similar to how racists cling to paternal Y-Haplogroups in the light of whole genome admixture.
+[Uralic](Uralic) and [Dravidian](Dravidian) languages also seem to be distantly related, even [Khmer](Khmer). The whole concept of purely genealogical development of languages becomes questionable once one analyses Creole languages which share equal traits of both parental languages not just in vocabulary but also in grammar. Linguists cling to the idea of monoparental language development similar to how racists cling to paternal Y-Haplogroups in the light of whole genome admixture.  

@@ -13,7 +13,7 @@ Reflexive & Interrogative [Pronouns](Pronouns)
 
 𓈖 𓏏  
 1) **ante**  
-2) 𓈖 𓄿 nar 那 nam nämä nämliche : these hither   
+2) 𓈖 𓄿 nar 那 nam nämä nämliche : these hither  
 
 |hieroglyphs|x|meaning|cognates|  
 |-----------|-|-------------|--------|  
@@ -28,7 +28,7 @@ Reflexive & Interrogative [Pronouns](Pronouns)
 
 Exceptional pronoun:  
 𓉐 por>**wer** (welcher,which)  
-𓉐 door>**der** (welcher,which)   
+𓉐 door>**der** (welcher,which)  
 
 variations of the same or similar (reflexive) who(S):  
 

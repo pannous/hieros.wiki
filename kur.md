@@ -83,7 +83,7 @@ current
 [[𓁷]] Geber G-B-R ⇔ C-P-R-t Super Duper > Cyber > Hyper > Über > [[para]],pro,vor,fore, 𓁷 [[VIR]]  [[Super]] roots  
 
 [[𓆙]] KAR™ 𓎡 𓄿 𓂓 𓏤 𓆙 worm qurd キキㇼ ҡорт (qort) (kikir) krimb   ትል (təl) +++  
-[[𓆙]] curve ⇔ [[cover]] krumm+kraus! garaushum! 𓎼𓄿𓍯𓄿𓈙𓍢 🔴  [kirmis](red) 
+[[𓆙]] curve ⇔ [[cover]] krumm+kraus! garaushum! 𓎼𓄿𓍯𓄿𓈙𓍢 🔴  [kirmis](red)  
 [[𓀘]] 𓎡 𓎛 [[𓀘]] Gero Greis Krumm curved:bent cough  
 [[𓂋]] core/corn/grain ⇨ ghair עִיר ⇨ UR ⇨ 'R' ⇔ (pi)rinç, oriz, rice चावल 쌀 ≠ [[saat]]  
 [[𓄋]] Khorn > Hörner, Höhrner = Ohren  

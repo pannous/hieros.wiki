@@ -5,7 +5,7 @@ The following signs where consistently painted red:
 𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם‎ adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint > ແດງ dǣng  
 𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis > qırmızı :  
 𓍿𓅓𓋴𓏞 ⋍ crimson kırmızı クリムゾン 🔴⚫  
-𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Ketsch-Emmer Carthamos √kirsch vs karun=[[green]] 𓎡𓄿~chroma/chlora 
+𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Ketsch-Emmer Carthamos √kirsch vs karun=[[green]] 𓎡𓄿⋍chroma/chlora  
 𓍃 Schlitten tan den = oxi ⋍ 赤 aka rot⇔not  
 𓂝 dan 丹 tan tain dar der(red)  
 𓂧 dar der(red) ^^  
@@ -26,7 +26,7 @@ lolo le'lun লাল lal red vs lemon
 𓂋 rot core-mouth CRMTH ^^ vs  
 𓎡 𓏏 𓏏 cootie=louse Kitt-Laus Rote-Färber-Laus  
 [[𓆙]] KAR™ 𓎡 𓄿 𓂓 𓏤 𓆙 worm qurd キキㇼ ҡорт (qort) (kikir) krimb   ትል (təl) +++  
-[[𓆙]] curve ⇔ [[cover]] krumm [kirmis](red) 🔴 carnelian chrimson 
+[[𓆙]] curve ⇔ [[cover]] krumm [kirmis](red) 🔴 carnelian chrimson  
 
 𓐍 charamde chromet KMT 'ballque' green/gray/blue/black  
 𓃀 b'n ⋍ brown punic@FIN pink body red⇔regel 𓃀 𓄟 meso brown animals  

@@ -4,7 +4,7 @@ Hieros gamos
 
 This cult was very similar in Sumeria and Egypt alike:  
 ![](https://user-images.githubusercontent.com/516118/34748572-8531a8ba-f59d-11e7-8126-075360f61d29.png)  
-Notice the bird feet (craws) stranding on Lions and the omega/[[ankh]]. 
+Notice the bird feet (craws) stranding on Lions and the omega/[[ankh]].  
 ![](https://user-images.githubusercontent.com/516118/34748611-ae6f2dc4-f59d-11e7-8e17-04d7d81d8399.png)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Stele_of_the_Syrian_goddess_Kadesh.JPG/440px-Stele_of_the_Syrian_goddess_Kadesh.JPG)  
 Late and in Syria:  
