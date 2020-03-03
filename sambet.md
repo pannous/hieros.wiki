@@ -7,6 +7,7 @@ SAMBET   𓋴𓃀𓄿[[𓇼]]𓇳   𓊃𓊪𓊗
 SATURDAY < SAM[[PeTer]]-DAY:  
 sâmbătă Romanian  
 szombat Hungarian  
+šambat Parthian šmbt  
 шәмбе (šämbe)  
 şembî @ Kurd  
 ишемби (ky) (işembi)  
