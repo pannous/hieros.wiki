@@ -1,11 +1,15 @@
-SAMBET  
+SAMBET   𓋴𓃀𓄿[[𓇼]]𓇳   𓊃𓊪𓊗  
+[[7]] stars (5 planets 𓇻 + 𓇳 𓇹 )   
+7 simple times 𓊃𓊪𓊗  
+7 symbols [[𓊃]] ϫⲓⲛⲃⲱⲗ ⲉϭⲟⲩ    
+7-day-week: 7-moon / semi-moon / half-moon   
 
-7-day-week: 7-moon / semi-moon / half-moon  
+The 'M' in the root SAMBET was not added to semitic Sabat, 
+Sabat is a contraction of Sambet! [[𓊃]]Sym was reduced to Sys/Sy-
 
-septimāna < ἑβδομάς  
-siptãmãnã  
+WEEK:
 ἑβδομάς (s)hebdomás  
-setmana (ca) f  
+septimāna 
 се́дмица (bg) f (sédmica)  
 সপ্তাহ (xoptah)  
 সপ্তাহ (sôptah)  
@@ -13,12 +17,10 @@ sabata
 тхьамафэ (tḥāmāfă)  
 semajno  
 semaine (7=14/2) [[semi]] = 1/2  
-saba𓇼 𓋴𓃀𓄿𓇼𓇳  
-星期 (zh) (xīngqī)  
-
+saba𓇼 𓋴𓃀𓄿𓇼𓇳  星期 xīngqī  
 सप्ताह (hi) m (saptāh)  
 हफ़्ता (hi) m (haftā) Hälfte 1/2  
-هفته‎ (fa) (hafte) < ἑβδομάς hebdomás  
+هفته‎ (fa) (hafte) < hebdomás < ἑβδομάς septimā𓇼 7
 
 ἑβ : epi-zyklen < sept [[separate]] > sect  
 
