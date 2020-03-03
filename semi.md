@@ -1,4 +1,4 @@
-[[δ]] [[**demi**]]/semi (middle-phone)  𓂧 𓏇
+[[δ]] **[[demi]]**/semi (middle-phone)  𓂧 𓏇
 
 [[𓏇]] 𓏏 𓏮 𓏜 **mitte** ⲙⲏϯ! [[𓄟]] similar [[𓏇]]  
 𓄡 mațe matsã 𓅓 𓄡 𓏏  𓅱 𓄼 (guts@Aromanian) vs  
