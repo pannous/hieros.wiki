@@ -1,18 +1,19 @@
 Reflexive & Interrogative [Pronouns](Pronouns)  
 
 𓏏 𓄿 **der** (that)  
+𓏏 𓅱 𓇋 𓇋 **die** (this)  
 𓏏 𓄿 𓇋 𓇋 𓀀 der/die Meine  
 𓏏 𓄿 𓇋 𓇋 𓎡 der/die Deine  
-𓏏 𓄿 𓇋 𓇋 𓆑der/die Seine  
-𓏏 𓅱 𓇋 𓇋 die (this)  
+𓏏 𓄿 𓇋 𓇋 𓆑 der/die Seine  
 𓏏 𓅱 𓍿 𓈖 𓏥 Dein (your)  
 𓏏 𓆑 diesen (this)  
 𓏏 𓆑 𓄿 dieser (dort) that (over there)  
 𓏇 𓏏 𓏏 𓏛 like that  
+𓇑𓇑 suse this these  
 
 𓈖 𓏏  
-1) ante  
-2) 𓈖 nar nam nämä nämliche : these  
+1) **ante**  
+2) 𓈖 𓄿 nar 那 nam nämä nämliche : these hither   
 
 |hieroglyphs|x|meaning|cognates|  
 |-----------|-|-------------|--------|  
@@ -25,7 +26,9 @@ Reflexive & Interrogative [Pronouns](Pronouns)
 𓈖 𓆑 𓄿||(demon.) that, those| 那儿哪  
 𓃹 𓈖 𓏏||(non-enclitic part.) that|sent / thant / that / snat / net / neth / ⇔  
 
-
+Exceptional pronoun:  
+𓉐 por>**wer** (welcher,which)  
+𓉐 door>**der** (welcher,which)   
 
 variations of the same or similar (reflexive) who(S):  
 

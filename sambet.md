@@ -1,0 +1,68 @@
+SAMBET
+
+7-day-week: 7-moon / semi-moon / half-moon  
+
+septimāna < ἑβδομάς  
+siptãmãnã 
+ἑβδομάς (s)hebdomás
+setmana (ca) f
+се́дмица (bg) f (sédmica)
+সপ্তাহ (xoptah)
+সপ্তাহ (sôptah)
+sabata
+тхьамафэ (tḥāmāfă) 
+semajno
+semaine (7=14/2) [[semi]] = 1/2 
+saba𓇼 𓋴𓃀𓄿𓇼𓇳
+星期 (zh) (xīngqī)  
+
+सप्ताह (hi) m (saptāh)
+हफ़्ता (hi) m (haftā) Hälfte 1/2
+هفته‎ (fa) (hafte) < ἑβδομάς hebdomás  
+
+ἑβ : epi-zyklen < sept [[separate]] > sect
+
+[[SEMI]]T  
+
+SATURDAY < SAM[[PeTer]]-DAY: 
+sâmbătă Romanian
+szombat Hungarian
+шәмбе (šämbe)   
+şembî @ Kurd
+ишемби (ky) (işembi)
+Σάββατο sabato/sambato  
+შაბათი (ka) (šabati)  
+շաբաթ (hy) (šabatʿ) < sambet  
+samdi samedi  
+Samstag (Buß&Bet-Tag)  
+cumartesi (cumber-tagys)  
+شنبه‎ (fa) (šanbe) @ Persi
+şenbe @ Turk
+शनिवार  śanivār < sanbar
+Saturday (sept-day seventh-day 7-day)  
+
+zambet > zaman(time/Zeit)  
+
+MONDAY
+дүшәмбе (düšämbe) 2nd @ Tatar
+duşenbe @ turk
+دوشنبه‎ došanbe @ Persia
+duşem 
+সোমবার (bn) (sombar)
+সোমবাৰ (xümbar) 
+સોમવાર (gu) m (somavār)
+सोमवार (hi) m (somvār)
+चन्द्रवार (hi) m (candravār), 
+पीर (hi) m (pīr) first
+सोम (hi) m (som)
+hétfő (hu) (day-of-week 'half' Hungarian)
+
+
+星期一 xīngqīyī
+
+vs ቀዳም (ti) (ḳädam) :
+
+𓊃𓊪𓊗 <> compute > count
+𓊃𓊪𓊗 simpel<temp πτωμα ptoma (time) symptom sambet 7 septime 10?
+𓊃𓊪𓊗 ἑβδομάς sebdomás 7-times/dayns > επταήμερο eptaḯmero
+

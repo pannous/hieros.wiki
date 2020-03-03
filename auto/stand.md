@@ -26,8 +26,8 @@
 𓋴 𓇋 𓆛 𓈖 𓂢 𓂻||© wait (for)|stand ⇔ stenna استنى‎ GE/AR!! 等dang δanɠ 站zhàn ចាំ  +++  
 𓋴 𓇋 𓆛 𓈖 𓂻||© wait (for)|schinden (Zeit) DE ++ / ⇔  
 𓋴 𓐠 𓄿 𓎛 𓏏 𓃄||neighbourhood|satellite Satelit  
-𓋴 𓐠 𓂧 𓄿||a festival|Saturnale Schalt-  
-𓋴 𓐠 𓄿 𓂋 𓏛 𓏏||wisdom, understanding|  
+𓋴 𓐠 𓂧 𓄿||a festival|Septurna [[7]] Saturnale Schalt-  
+𓋴 𓐠 𓄿 𓂋 𓏛 𓏏||wisdom, understanding|sapĕre σοφία sophía savoir სიბრძნე sibrʒne sabiduría sapient     
 𓊃 𓆓 𓅓 𓄔|ⲥⲱⲧⲉⲙ|hear,understand  
 𓆓 𓂧 𓆑 𓏛||stand on end (of hair)  
 𓅷 standard bearer ?  
@@ -44,14 +44,21 @@ Stau **stay** στοᾱ́ stoā́ stand
 ставити (staviti) ستاوند‎ (sotâvand) स्थावर (sthāvará) तिष्ठति (sa) (tíṣṭhati)  
 stóras store stell still stall stalled halt áll  
 stur starr störrisch σταυρός (staurós) ⇔ Stier [[Taur]]!? īnstaurō restaurō restore  
-[[sit]] [[steady]] static stative 𐌔𐌕𐌀𐌕𐌝𐌚 stasis status statue state estate estate 𐌔𐌕𐌀𐌚𐌋𐌉 σταθμός stathmós  
+[[sit]] [[steady]] still static stative 𐌔𐌕𐌀𐌕𐌝𐌚 stasis status statue state estate estate 𐌔𐌕𐌀𐌚𐌋𐌉 σταθμός stathmós  
+shut cease 𓊃 close sterben (s)die stehen bleiben  
+stadion στάδιος stádios στάδιον stádion Stätte Städte [[city]]    
 Stamm stämm στώμιξ stṓmix עַמד stāmen stammeln  𓋴 𓏠 𓈖 𓏛 !!!  
 stumble tumble dumb  
-sterben (s)die stehen bleiben  
-stadion στάδιος stádios στάδιον stádion Stätte Städte [[city]]  
 sting? stun stern star staurr “pole” (vs planet) poly-not  
 **straight**  
-stuck steck… στέκομαι stékomai (zum stehen kommen)  
+Stock stick stuck steck… στέκομαι stékomai (zum stehen kommen)  
+
+shut ϣⲑⲁⲙ ϣⲑⲟⲙ ϣⲱⲧⲉⲙ ϣⲟⲧⲉⲙ ϣⲟⲧⲣⲉϥ:  
+shut(down) 𓈙 𓂧 𓈖 𓏲 𓂡  
+shut(up)  𓆓 𓂧 𓎛 𓍢 𓂡 (imprison)   
+shut(away) 𓋴 𓃀 𓐍 𓉧  speichern𓊃  ϩⲟϫⲡ⳼ ϩⲟⲡⲧ  
+
+**stay** (s)dāi:呆 (s)dài:待 stehn (s)dān 耽 (s)xián 闲 chǔ:处    
 
 VERSUS  
 𓋴 𓏏 𓅱 𓏏 𓂻 strata schreiten sternō (“spread out”) strecken stretch  
@@ -65,7 +72,7 @@ possibly compare
 止 zhǐ 实 shí sure  
 正 zhèng  
 真 zhēn  
-站 (zh) zhàn зан (zan)  
+站 zhàn зан (zan)  
 店 diàn shop/store  
 占 zhān divine  
 点 diǎn stain 占灬 zhān 丶 diàn zhǔ dingir  
@@ -81,7 +88,19 @@ possibly compare
 战 zhan4	ZANK Aufstand  争讼怂 < 山上  shang  
 章	zhang1	SIGN	(surname)/chapter/seal/section ?  
 田 tián  
+柱 zhù stand, pillar
+受 shòu stand
+卓 zhuó outstanding zaǒ [早](𓋹) 占 zhān(k)   
+桌 zhuō stand, table
 
+
+CEASE chuò 辍  [[stop]]  
+[[STEH]]N  zhàn 站  zhǐ 止  
+SIT 座  
+SITE suǒ 所 zhù 驻 zhái 宅 residence	 
+ZOO (live/reside) chǔ 处 zhù 柱 zhù:住 zhui 隹 cui  
+STANDARD zhǔn 准  
+standing-chief? 主 zhǔ sir 住  
 
 ⲧⲁϩⲟ ⲉⲣⲁⲧ⳼ 	 set on foot,make to stand, establish  
 ϫⲓⲛⲟϩⲓ ⲉⲣⲁⲧ⳼ 	 m. standing  
