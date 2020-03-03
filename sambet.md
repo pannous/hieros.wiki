@@ -4,8 +4,26 @@ SAMBET   𓋴𓃀𓄿[[𓇼]]𓇳   𓊃𓊪𓊗
 7 symbols [[𓊃]] ϫⲓⲛⲃⲱⲗ ⲉϭⲟⲩ    
 7-day-week: 7-moon / semi-moon / half-moon   
 
+SATURDAY < SAM[[PeTer]]-DAY:  
+sâmbătă Romanian  
+szombat Hungarian  
+шәмбе (šämbe)  
+şembî @ Kurd  
+ишемби (ky) (işembi)  
+Σάββατο sabato/sambato  
+შაბათი (ka) (šabati)  
+շաբաթ (hy) (šabatʿ) < sambet  
+samdi samedi  
+Samstag (Buß&Bet-Tag)  
+cumartesi (cumber-tagys)  
+شنبه‎ (fa) (šanbe) @ Persi  
+şenbe @ Turk  
+शनिवार  śanivār < sanbar  
+Saturday (sept-day seventh-day 7-day)  
+
 The 'M' in the root SAMBET was not added to semitic Sabat, 
-Sabat is a contraction of Sambet! [[𓊃]]Sym was reduced to Sys/Sy-
+Sabat is a contraction of Sambet!  
+[[𓊃]]Sym was reduced to Sys/Sy-
 
 WEEK:
 ἑβδομάς (s)hebdomás  
@@ -26,24 +44,14 @@ saba𓇼 𓋴𓃀𓄿𓇼𓇳  星期 xīngqī
 
 [[SEMI]]T  
 
-SATURDAY < SAM[[PeTer]]-DAY:  
-sâmbătă Romanian  
-szombat Hungarian  
-шәмбе (šämbe)  
-şembî @ Kurd  
-ишемби (ky) (işembi)  
-Σάββατο sabato/sambato  
-შაბათი (ka) (šabati)  
-շաբաթ (hy) (šabatʿ) < sambet  
-samdi samedi  
-Samstag (Buß&Bet-Tag)  
-cumartesi (cumber-tagys)  
-شنبه‎ (fa) (šanbe) @ Persi  
-şenbe @ Turk  
-शनिवार  śanivār < sanbar  
-Saturday (sept-day seventh-day 7-day)  
-
 zambet > zaman(time/Zeit)  
+
+Week-Days are often counted with šämbe 𓊃𓊪𓊗 :
+шәмбе (šämbe) Full/Half-Week 'Saturday'
+якшәмбе (yakşämbe) 1st = Sunday 
+дүшәмбе (düšämbe) 2nd = Monday
+сишәмбе (sişämbe) 3rd = Tuesday 
+…
 
 MONDAY  
 дүшәмбе (düšämbe) 2nd @ Tatar  
@@ -59,8 +67,8 @@ duşem
 सोम (hi) m (som)  
 hétfő (hu) (day-of-week 'half' Hungarian)  
 
-
 星期一 xīngqīyī  
+
 
 vs ቀዳም (ti) (ḳädam) :  
 
