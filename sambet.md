@@ -21,7 +21,7 @@ cumartesi (cumber-tagys)
 शनिवार  śanivār < sanbar  
 Saturday (sept-day seventh-day 7-day)  
 
-The 'M' in the root SAMBET was not added to semitic Sabat, 
+The 'M' in the root SAMBET was not added to semitic Sabat שַׁבָּת‎ shabát, 
 Sabat is a contraction of Sambet!  
 [[𓊃]]Sym was reduced to Sys/Sy-
 
