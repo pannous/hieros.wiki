@@ -40,7 +40,7 @@ see [Bard](Ba) / [Musen](Musen) 🎝
 
 <> чёчёзы (či͡oči͡ozɨ) (číčka ჩიტი (čiṭi) [[cute]]:small)
 
-𓄿	A	Aar ὄρνις f (órnis), ὄρνεον n (órneon) éan AorNiao 鳥 鸟 นก nók
+𓄿	A	Aar ὄρνις f (órnis), ὄρνεον n (órneon) éan Aorniǎo 鳥 鸟 นก nók
 
 𓅬 Goob Goose Gooƒ עוף \ עוֹף
 
