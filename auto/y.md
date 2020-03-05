@@ -1,9 +1,9 @@
 [𓇌](𓇌)  羽 yǔ feather [[dual]]  
-[[epsilon]] [[ypsilon]] yā 丫 丨丷 yibā   
+[[epsilon]] [[ypsilon]] yā 丫 丨丷 yibā  
 yà 亚 业 yè  
 
-支丫 zhiYa zweiGe 
+支丫 zhiYa zweiGe  
 
-Ⲯ 	ⲯ 	700 	Epsi 	Ψ, ψ psi vs Ypsilon
-𐰱	IC *YPC Ypsilon psi
-ь ybsilent
+Ⲯ 	ⲯ 	700 	Epsi 	Ψ, ψ psi vs Ypsilon  
+𐰱	IC *YPC Ypsilon psi  
+ь ybsilent  
