@@ -1,6 +1,28 @@
-[[𓊖]] [[kur]] [[gorod]]  
 [[𓏘]] qur cairn  
+[[𓊖]] [[kur]] [[gorod]]  
 [[𓐍]] kreis circle 
 [[𓎡]] cup  
 [[𓎼]] giebel  
 [[𓆓]] dqju ?
+
+
+A38	𓀫	qiz	Qus ↔ magic?		
+D56	𓂾	sbq	Podes		
+F46	𓄲	qAb	ƒ?		
+G35	𓅧	aq	shag		
+H2	𓆀	pq	beak		
+H3	𓆁	pAq	beak?		
+I5	𓆌	sAq	Speck		
+I8	𓆐	Hfn	hecka,hocka,Hexer,Kaulquap		
+J28	𓐪	qd	post		
+J8	𓐕	qn			
+L7	𓆫	srqt	scorpion?		
+N29	𓈎	q			
+O38A	𓊋	qnbt	corner.bent		
+Q6	𓊭	qrsw	curse cushion		
+S38	𓋾	HqA magic hexer mace	
+U11	𓌿	HqAt	Hexel(korn)				
+T14	𓌙	qmA	krummerang		
+T19	𓌟	qs	second		
+V12	𓍼	arq	arc zieh		
+W22	𓏊	Hnqt  Henkel
