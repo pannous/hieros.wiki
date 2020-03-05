@@ -1,4 +1,4 @@
-[𓄛](𓄛)  / 🐦  
+[𓄛](𓄛)  / [🐦](bird)  
 tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
 
 𓄿 𓊪 𓂧 𓅬 Apit > avis ዖፍ (ʿof) עוף \ עוֹף 𓄿𓅮 !
