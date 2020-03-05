@@ -3,3 +3,7 @@
 yà 亚 业 yè  
 
 支丫 zhiYa zweiGe 
+
+Ⲯ 	ⲯ 	700 	Epsi 	Ψ, ψ psi vs Ypsilon
+𐰱	IC *YPC Ypsilon psi
+ь ybsilent
