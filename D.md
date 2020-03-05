@@ -1,9 +1,9 @@
-[𓏏](𓏏) Dell/Tell [[dual]]      
+[𓏏](𓏏) Dell/Tell [[dual]]  
 [Δ](Δ) deltal  
 [𓇮](𓇮) dorn / thorn  
-[𓏙](𓏙) Diu / [[Ding]]ir / Don™ ⇔ [𓂞](𓂞) dar [[dual]]    
+[𓏙](𓏙) Diu / [[Ding]]ir / Don™ ⇔ [𓂞](𓂞) dar [[dual]]  
 [𓉴](𓉴) pyramidon  
-[𓂧](𓂧) δar dast[[𓂞]] Daumen [[dual]]      
+[𓂧](𓂧) δar dast[[𓂞]] Daumen [[dual]]  
 [[𓆓]] Djungle 𓆔 Dschlange  
 [[𓈋]] [[Dual]] Tal 𓈌 𓏏  
 
@@ -15,94 +15,94 @@
 𐀅 DA TA ト TO ㅅ tho = but ⺊卜 DI/BI:DIVINE DE¬BÙ 不  
 斗 dou:duell 刀dao刂  
 
-Other signs with possible d components:
-	
-A17	𓀔	Xrd	child, rich.chard		
-C3	𓁟	DHwty			
-D10	𓂀	wDAt			
-D19	𓂉	fnD	front snout		
-D27	𓂑	mnD	amme.tit			
-D45	𓂦	Dsr	Stoßer vs Sec.ret/sac.ret		
-D46	𓂧	d	Daum, dast, cheiro, thumb		
-D50	𓂭	Dba	ƒ thumb		
-D56	𓂾	rd	road		
-D56	𓂾	sbq	sPodes		
-D58	𓃀	b	Bein/Pod		
-F16	𓄏	db	ƒ double stab?		
-F21	𓄔	DrD	DěrDuǒ 耳朵 εear Ohr		
-F21	𓄔	idn	attention		
-F21	𓄔	msDr			
-F21	𓄔	sDm	 ↔ 𓆠 nSmt		
-F22	𓄖	pH	back panther pard		
-F26	𓄚	Xn	hind, R-ind		
-F30	𓄞	Sd	Scheide sheath	SH*DH	
-F33	𓄢	sd	stail, tail, steil 𓃩 𓃫 ↔ Seth	ST*	
-F39	𓄪	imAx	s(pinal)cord?	?	
-F4	𓄂	HAt	cat head vs panther part	HAT, HEAD, CAT	
-G22	𓅙	Db	Depp		
-G27	𓅟	dSr	dashered		
-G28	𓅠	gm	find		
-G37	𓅪	nDs	niedsj 		
-G39	𓅭	zA	sen,son,Sohn,cen,cindy,kin,Kind		
-G54	𓅾	snD	Gans angst cygno –		
-I10	𓆓	D	Dj[ungle] Schl[ange] S[nake]		
-I11	𓆔	DD	Dshungle 𓆓𓆄		
-J15	𓐝	M	↔ part bird 𓅓		
-J21	𓐣	wDaƒ	richt, e.rect		
-J27	𓐩	nD	<<	pro.guard ↔ pyr 𓊮	
-J28	𓐪	qd	post		
-J30	𓐬	Xkr	schicker → δkr Dekor decor		
-K3	𓆝	ad			
-M1	𓆭	iAm	jaw,jew,yams,diamant, treem?	Yamnt diamant/charmant!  iAmu 木 mù	
-M11	𓆻	wdn	entern oftern ↔ over.turn 𓄲		
-M13	𓇅	wAD			
-M29	𓇛	nDm	Naschen ↔ nuts		
-M34	𓇣	bdt	Blatt		
-M36	𓇥	Dr	Korb		
-M40	𓇩	iz →enci	Ancient Encyclopedia		
-N11	𓇹	Abd			
-N14	𓇼	dwA	δwA: star δuan : stern		
-N15	𓇽	dwAt			
-N20	𓈄	wDb	Wende / dreh		
-N26	𓈋	Dw	Tal, Delle, vale  2) Schlund		
-N30	𓈏	iAt	yard		
-N4	𓇲	iAdt	airain : Iah-Trän 𓇹𓆳moon goddess♀		
-N41	𓈞	id			
-N5	𓇳	hrw	horu day-hours		
-N9	𓇷	pzD	Passah vs new : Neu-Mond		
-O18	𓉬	kAr	court Kadi		
-P5	𓊡	nfw	Phnd:wind vent		
-P8	𓊤	xrw	`ruder crew		
-Q1	𓊨	st	stair, stool, Stadt, Stätte		
-Q3	𓊪	p	Po, poo, pool, podest		
-R11	𓊽	Dd	steady stetig Stätter Ständer		
-R11	𓊽	dd			
-R8	𓊹	nTr	Nature Andrew Indra …		
-R9	𓊺	bdƒ	al'xndr ↔ Alexander		
-S1	𓋑	HDt	Hut wHut white hat		
-S10	𓋜	mDH			
-S11	𓋝	wsx	wreath breadth breast-collar/Kette		
-S15	𓋣	THn	cherno = radiant		
-S19	𓋨	sDAw	seal? -		
-S23	𓋬	dmD	thematic Mathematik		(Ma)TheMaThi[k]
-S26	𓋯	Sndyt			
-S3	𓋓	dSrt			
-S41	𓌁	Dam			
-S43	𓌃	md			
-T10	𓌔	pD			
-T12	𓌗	rwD			
-T12	𓌗	rwd			
-T25	𓌥	DbA			
-T3	𓌈	HD			
-T6	𓌎	HDD			
-T9	𓌒	pd			
-U28	𓍑	DA	ZA ZerStampf?		
-V19	𓎅	mDt	ƒ?		
-V20	𓎆	mD			
-V24	𓎗	wD			
-V26	𓎙	aD			
-V37	𓎪	idr	liter?		
-X8	𓏙	di	deus		
-X8	𓏙	rdi	reach		
-Y1	𓏛	mDAt			
-Y3	𓏞	mnhd	
+Other signs with possible d components:  
+
+A17	𓀔	Xrd	child, rich.chard  
+C3	𓁟	DHwty  
+D10	𓂀	wDAt  
+D19	𓂉	fnD	front snout  
+D27	𓂑	mnD	amme.tit  
+D45	𓂦	Dsr	Stoßer vs Sec.ret/sac.ret  
+D46	𓂧	d	Daum, dast, cheiro, thumb  
+D50	𓂭	Dba	ƒ thumb  
+D56	𓂾	rd	road  
+D56	𓂾	sbq	sPodes  
+D58	𓃀	b	Bein/Pod  
+F16	𓄏	db	ƒ double stab?  
+F21	𓄔	DrD	DěrDuǒ 耳朵 εear Ohr  
+F21	𓄔	idn	attention  
+F21	𓄔	msDr  
+F21	𓄔	sDm	 ↔ 𓆠 nSmt  
+F22	𓄖	pH	back panther pard  
+F26	𓄚	Xn	hind, R-ind  
+F30	𓄞	Sd	Scheide sheath	SH*DH  
+F33	𓄢	sd	stail, tail, steil 𓃩 𓃫 ↔ Seth	ST*  
+F39	𓄪	imAx	s(pinal)cord?	?  
+F4	𓄂	HAt	cat head vs panther part	HAT, HEAD, CAT  
+G22	𓅙	Db	Depp  
+G27	𓅟	dSr	dashered  
+G28	𓅠	gm	find  
+G37	𓅪	nDs	niedsj  
+G39	𓅭	zA	sen,son,Sohn,cen,cindy,kin,Kind  
+G54	𓅾	snD	Gans angst cygno –  
+I10	𓆓	D	Dj[ungle] Schl[ange] S[nake]  
+I11	𓆔	DD	Dshungle 𓆓𓆄  
+J15	𓐝	M	↔ part bird 𓅓  
+J21	𓐣	wDaƒ	richt, e.rect  
+J27	𓐩	nD	<<	pro.guard ↔ pyr 𓊮  
+J28	𓐪	qd	post  
+J30	𓐬	Xkr	schicker → δkr Dekor decor  
+K3	𓆝	ad  
+M1	𓆭	iAm	jaw,jew,yams,diamant, treem?	Yamnt diamant/charmant!  iAmu 木 mù  
+M11	𓆻	wdn	entern oftern ↔ over.turn 𓄲  
+M13	𓇅	wAD  
+M29	𓇛	nDm	Naschen ↔ nuts  
+M34	𓇣	bdt	Blatt  
+M36	𓇥	Dr	Korb  
+M40	𓇩	iz →enci	Ancient Encyclopedia  
+N11	𓇹	Abd  
+N14	𓇼	dwA	δwA: star δuan : stern  
+N15	𓇽	dwAt  
+N20	𓈄	wDb	Wende / dreh  
+N26	𓈋	Dw	Tal, Delle, vale  2) Schlund  
+N30	𓈏	iAt	yard  
+N4	𓇲	iAdt	airain : Iah-Trän 𓇹𓆳moon goddess♀  
+N41	𓈞	id  
+N5	𓇳	hrw	horu day-hours  
+N9	𓇷	pzD	Passah vs new : Neu-Mond  
+O18	𓉬	kAr	court Kadi  
+P5	𓊡	nfw	Phnd:wind vent  
+P8	𓊤	xrw	`ruder crew  
+Q1	𓊨	st	stair, stool, Stadt, Stätte  
+Q3	𓊪	p	Po, poo, pool, podest  
+R11	𓊽	Dd	steady stetig Stätter Ständer  
+R11	𓊽	dd  
+R8	𓊹	nTr	Nature Andrew Indra …  
+R9	𓊺	bdƒ	al'xndr ↔ Alexander  
+S1	𓋑	HDt	Hut wHut white hat  
+S10	𓋜	mDH  
+S11	𓋝	wsx	wreath breadth breast-collar/Kette  
+S15	𓋣	THn	cherno = radiant  
+S19	𓋨	sDAw	seal? -  
+S23	𓋬	dmD	thematic Mathematik		(Ma)TheMaThi[k]  
+S26	𓋯	Sndyt  
+S3	𓋓	dSrt  
+S41	𓌁	Dam  
+S43	𓌃	md  
+T10	𓌔	pD  
+T12	𓌗	rwD  
+T12	𓌗	rwd  
+T25	𓌥	DbA  
+T3	𓌈	HD  
+T6	𓌎	HDD  
+T9	𓌒	pd  
+U28	𓍑	DA	ZA ZerStampf?  
+V19	𓎅	mDt	ƒ?  
+V20	𓎆	mD  
+V24	𓎗	wD  
+V26	𓎙	aD  
+V37	𓎪	idr	liter?  
+X8	𓏙	di	deus  
+X8	𓏙	rdi	reach  
+Y1	𓏛	mDAt  
+Y3	𓏞	mnhd  

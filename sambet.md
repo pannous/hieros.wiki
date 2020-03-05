@@ -1,8 +1,8 @@
 SAMBET   𓋴𓃀𓄿[[𓇼]]𓇳   𓊃𓊪𓊗  
-[[7]] stars (5 planets 𓇻 + 𓇳 𓇹 )   
+[[7]] stars (5 planets 𓇻 + 𓇳 𓇹 )  
 7 simple times 𓊃𓊪𓊗  
-7 symbols [[𓊃]] ϫⲓⲛⲃⲱⲗ ⲉϭⲟⲩ    
-7-day-week: 7-moon / semi-moon / half-moon   
+7 symbols [[𓊃]] ϫⲓⲛⲃⲱⲗ ⲉϭⲟⲩ  
+7-day-week: 7-moon / semi-moon / half-moon  
 
 SATURDAY < SAM[[PeTer]]-DAY:  
 sâmbătă Romanian  
@@ -22,13 +22,13 @@ cumartesi (cumber-tagys)
 शनिवार  śanivār < sanbar  
 Saturday (sept-day seventh-day 7-day)  
 
-The 'M' in the root SAMBET was not added to semitic Sabat שַׁבָּת‎ shabát, 
+The 'M' in the root SAMBET was not added to semitic Sabat שַׁבָּת‎ shabát,  
 Sabat is a contraction of Sambet!  
-[[𓊃]]Sym was reduced to Sys/Sy-
+[[𓊃]]Sym was reduced to Sys/Sy-  
 
-WEEK:
+WEEK:  
 ἑβδομάς (s)hebdomás  
-septimāna 
+septimāna  
 се́дмица (bg) f (sédmica)  
 সপ্তাহ (xoptah)  
 সপ্তাহ (sôptah)  
@@ -39,7 +39,7 @@ semaine (7=14/2) [[semi]] = 1/2
 saba𓇼 𓋴𓃀𓄿𓇼𓇳  星期 xīngqī  
 सप्ताह (hi) m (saptāh)  
 हफ़्ता (hi) m (haftā) Hälfte 1/2  
-هفته‎ (fa) (hafte) < hebdomás < ἑβδομάς septimā𓇼 7
+هفته‎ (fa) (hafte) < hebdomás < ἑβδομάς septimā𓇼 7  
 
 ἑβ : epi-zyklen < sept [[separate]] > sect  
 
@@ -47,12 +47,12 @@ saba𓇼 𓋴𓃀𓄿𓇼𓇳  星期 xīngqī
 
 zambet > zaman(time/Zeit)  
 
-Week-Days are often counted with šämbe 𓊃𓊪𓊗 :
-шәмбе (šämbe) Full/Half-Week 'Saturday'
-якшәмбе (yakşämbe) 1st = Sunday 
-дүшәмбе (düšämbe) 2nd = Monday
-сишәмбе (sişämbe) 3rd = Tuesday 
-…
+Week-Days are often counted with šämbe 𓊃𓊪𓊗 :  
+шәмбе (šämbe) Full/Half-Week 'Saturday'  
+якшәмбе (yakşämbe) 1st = Sunday  
+дүшәмбе (düšämbe) 2nd = Monday  
+сишәмбе (sişämbe) 3rd = Tuesday  
+…  
 
 MONDAY  
 дүшәмбе (düšämbe) 2nd @ Tatar  
