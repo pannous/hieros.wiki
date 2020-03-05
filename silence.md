@@ -1,11 +1,19 @@
 Some letters (of the Egyptian syllabary / proto-alphabet) were so much run down through the ages that they turned from assumed complex sounds into consonants into vowels in their derived alphabets/abjads.  
 
 see [[𓎼]] Gha [[q]] xeno [[x]] nix [[𓆱]] Acht/Ast<brachio Branch,  
-[[𓇌]] y / ו v / u  
+yaw® ⋍ yā 丫 丨丷 yibā  支丫 zhiYa zweiGe 枝桠 [[dual]] 朵 duǒ [[ear]]s    
+[[𓇌]] y / ו v / u / 羽 yǔ feather [[dual]] yà 亚 业 yè job      
+
+
+
+
+
+Ⲯ ⲯ 700 Epsi Ψ, ψ psi vs Ypsilon 𐰱 IC *YPC Ypsilon psi ь ybsilent
 
 Prime examples are the modern letters ע 'Ayin and ypsilon for which it is known that they had some consonant component which was historically lost some centuries ago.  
 ע ⋍ y had original reading gy dj dg gs, just like  
 γ ⋍ y : γιλέκο giléko > yelek  
+
 
 [[υ]] ypsilon and [[ε]] epsilon  
 y'silence and e'silence (interestingly with 'p')  
