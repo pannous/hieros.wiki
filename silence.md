@@ -22,9 +22,9 @@ While it's easy to assume that some (if not all) readings of the Egyptian syllab
 
 We hereby postulate, that  
 ε < Σ  
-υ < γ  
+υ < γ > y   
 Ⲩ < r or  
-Ⲩ < γ or both  
+Ⲩ < γ or both: 'gyar'  
 ϥ < hetha ħ ᵗh ח ᚺᚻ  
 ὄ < ס solar > helio > el  
 η < hn ⋍ η = 'ə'  
