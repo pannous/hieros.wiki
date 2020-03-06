@@ -70,3 +70,6 @@ All Genie All Wissend.
 Genial Alwis Elvis  
 Almighty All-Vater [𓎟](𓎟) 𓊪 𓏏 𓇯  
 Alice Queeneth Potanz 𓎟 𓏏 𓆗 𓊪 𓏏 𓇯  
+
+𓆑 वहि vhi ƒhe the 𓐃
+𓈖 𓄿 यहि jehi jener vs dieser 𓏏 𓆑 𓄿
