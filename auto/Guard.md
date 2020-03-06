@@ -20,6 +20,13 @@
 𓐍 [𓇋 𓇋](𓇋 𓇋) 𓏏 𓉐 shelter|cheiitTor = shelter
 𓃫 GHades 𓃪 guard
 
+
+𓉔 HO < *HALL 𐩹 dhaleth ⇔ היכל heikhal, هيكل haykal
+𓉔 HO < *HERd 𓉔𓄿𓂋𓏏𓄜𓏥 ⇔ עֵדֶר
+𓉔 HO < *GHAR ⇨ گھر горт gort घर = Home गृह gare guard gHort Hort
+𓉔 HO < *CAR 𓉔𓄿𓅱𓀜 corvee > cover / hair 𓉔𓄿𓀋
+𓉔 HO < *court 𓉩/𓉧𓏏𓉐
+
 other: ?
 𓊪 𓄡 𓂋 𓏏 𓀀 𓏥||frontier (patrol)|pohraničí pierobeža √Pier𓂾𓂽POD partiointi! 保 bao > fence fend fang 防
 𓊃 𓅭 𓄿 𓏲 𓀸 𓀜||guard, ward off, restrain, heed| 守 shou	schutz
