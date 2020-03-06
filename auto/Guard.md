@@ -16,12 +16,15 @@
 𓄡 Scrotum / kroth (belly, sack)  
 𓎔 gourd  
 𓎔 𓇋 𓇋 𓀭||guardian|gourd⇔phallanx?
-𓐍 𓇋 𓇋 𓀔 child|Chird +++ ⇔ Schild :
+𓐍 𓇋 𓇋 𓀔 child < Chird > chilad היֶלֶד‎ ⇔ Schild :
 𓐍 [𓇋 𓇋](𓇋 𓇋) 𓏏 𓉐 shelter|cheiitTor = shelter
 𓃫 GHades 𓃪 guard
 
 other: ?
-𓊪 𓄡 𓂋 𓏏 𓀀 𓏥||frontier (patrol)|pohraničí pierobeža √Pier𓂾𓂽POD partiointi!
-𓊃 𓅭 𓄿 𓏲 𓀸 𓀜||guard, ward off, restrain, heed|
+𓊪 𓄡 𓂋 𓏏 𓀀 𓏥||frontier (patrol)|pohraničí pierobeža √Pier𓂾𓂽POD partiointi! 保 bao > fence fend fang 防
+𓊃 𓅭 𓄿 𓏲 𓀸 𓀜||guard, ward off, restrain, heed| 守 shou	schutz
 𓊃 𓄿 𓅱||guard, ward off, restrain, heed|spähern 
+
+看 kàn 干 gān guardian [[seen]]  
+
 [𓂤](𓂤) guard ≠ 𓂥 grab ≠ geb
