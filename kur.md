@@ -52,6 +52,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [[𓇾]]TER > CER
 [𓉗](𓉗) 𓊖 qvr 4 vs [[𓈉]] cir 3,14 𓊖  
 [[𓉗]] घर ghar home 𓈎[[𓂋]] καμμύ καμάρα Kammer chamber  
 [𓊋](𓊋) court curved corner ⇔ 𓀄 [[cover]]  
+[[𓉬]] court/Kadi  
 [[𓆣]] occur < 𓂻 gir, קָרָה‎ kará @Hindu < 𓐍𓊪𓂋𓂋𓆣 scarab 𓆫 scorpion, 𓆣 𓐍𓊪𓂋𓂋 scarab'en > happen  
 [[𓆣]] krabbeln, graben, carve, grave > *h₂éryeti > arable  
 [𓊔](𓊔) carne 𓉓 খানা ⋍ food caro (“flesh”) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓇠 𓈒𓈒𓈒 𓈒 𓌽 gerste  
