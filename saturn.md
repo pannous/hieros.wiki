@@ -1,2 +1,2 @@
-𓊃[[𓎡]][[𓂋]] *Zatchurn  
+𓊃[[𓎡]][[𓂋]] *Zachurn  
 [[𓇼]] Saturn Stern
