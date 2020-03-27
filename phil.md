@@ -1,1 +1,2 @@
-𓌹[[𓌸]][[𓌻]] phil 𓍁 plow phallus [[𓂸]][[𓂺]][[𓂹]]
+𓌹[[𓌸]][[𓌻]] phil 𓍁 plow plough плуг plug phallus [[𓂸]][[𓂺]][[𓂹]] vs  
+𓌹[[𓌸]][[𓌻]] 'mir 𓍁 مِحْرَاث‎ miḥrāṯ = plow see [[amur]] amore aimer
