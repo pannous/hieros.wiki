@@ -17,5 +17,12 @@
 
 Hoe [𓍁](𓍁)  
 𓌸 𐀄 'U'=𐀄𐀈𐀫/hydro/hOE/mAU Linear B  
+ 
+𓌹[[𓌸]][[𓌻]] 'mir 𓍁 مِحْرَاث‎ miḥrāṯ = plow vs  
+𓌹[[𓌸]][[𓌻]] phil 𓍁 plow plough плуг plug phallus [[𓂸]][[𓂺]][[𓂹]]  
+
+vs 𓍁 [[CUT]] kotan кутан  գութան (hy) (gutʿan) გუთანი (gutani) гота (gota) céachta   
+vs 𓍁 'mêre : Mother [[earth]] arado arathar ἄροτρον árotron  āre ...  
+vs 𓍁 eke, Egge אַקער‎ m (aker) Acker ?
 
 美 měi	 	 	die An[mut](mut)  
