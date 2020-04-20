@@ -5,3 +5,6 @@ Mother Nature 𓈖𓏏𓂋𓏯[𓅐](𓅐)
 *   nature 𓈖𓏏[𓊖](𓊖)  
 *   nurture 𓅐(protectea) 𓈖𓉔𓏏𓉐 Nottor = shelter, hort [[𓉞]][[𓉗]] Hut  
 *   𐏏 nature =	𐎐Na 𒌍 Shur 30 /  Earth ‘eš’ 𒐁𒌍 'BUUMISH' ?  
+*   鹰鸟 ên-tiâu niao.diao 鸟雕 vulTure/eagle 𓅲[[𓅂]][[𓄜]][[𓄛]]
+*   𓅐 Nature ~ 𓄿 eagle: 𒈾𒀾𒊒 (našru) 𐎐𐎌𐎗 (nšr) نسر‎ m (nesr) נשרא‎ m (nišrā’) ንስረ (nəsrä) <> [[mizraim]]
+*   𓅐 ≠ 𓄿 Aar.[[gul]] արծուի (ar[[cui]]) eagle aquila ˋⲁϧⲱⲙ عُقَاب‎ ʿuqāb? qartal دال‎ (dâl) 𓅲[[𓅂]][[𓄜]][[𓄛]]
