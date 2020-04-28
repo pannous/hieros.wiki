@@ -2,6 +2,8 @@
 
 Most ambivalent character: 𓅓 "baromfi"@Hungarian  
 
+𓂋 𓏠 𓈖 𓂢 𓈇||side, half| [[ambi]]ent 面/边 mian/bian
+
 G17    	𓅓 AMBU bum@PERS بُومَة‎ būma@SEM! ܒܘܡܐ բու bu ბუ bu buwo būbō@Lat baýguş পেচক  
 G17    	𓅓 AMBI pecôk = mingok  𓅓𓅓lost? घूघू ghūghū-AMBY кукумау κουκουβάγια BIG/MINI  
 
