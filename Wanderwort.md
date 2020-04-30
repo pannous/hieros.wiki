@@ -1,4 +1,5 @@
-Kulturwort
+Wandering loanword = Wanderwort ~
+Cultural trade word = Kulturwort
 
 http://en.wikipedia.org/wiki/Wanderwort, 18 Febr. 2007:  
 
