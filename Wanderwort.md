@@ -1,3 +1,5 @@
+Kulturwort
+
 http://en.wikipedia.org/wiki/Wanderwort, 18 Febr. 2007:  
 
 A word that was spread among numerous languages and cultures, usually  
