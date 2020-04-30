@@ -11,6 +11,8 @@ some prominent examples are:
 
 𓎛 𓆰 𓈖 𓏌 𓏲 𓈗 𓈘 	canal	 ➙  канал الق.  
 𓎛 [[𓆰]] 𓈖 canna (“reed, cane”), κάννα “reed”, Akkadian 𒄀 (qanû, “reed”), Sumerian 𒄀𒈾 (gi.na)  
+𓆰 Hanf hemp cannabis κάνναβος 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir
+
 𓊹𓌢𓈖𓏏𓂋𓊸 incense ⋍ inSenther  
 𓇔𓌽 [sugar](https://en.wiktionary.org/wiki/sugar#Translations) (su'ger: Süd-Gerste = southern barley/grains)  
 𓇓𓇗 sesame σησάμη שושמא‎ šūššmā שומשומא‎ šumššumā  Akkadian 𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ literally “oil plant” compound of 𒉌 (/šaman/, “oil”) and 𒌑 (/šammu/, “plant”). ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  🌣 ☼ Samas=Sun  
