@@ -1,4 +1,4 @@
-[[ right to left ]]  
+[[ right to left ]]  [[reverse]]d
 
 Meso/semi misma/[[similar]]  
 𒈦 maš vs 𒈨 MES Meso: Half 𒈦 Akk. mišlu = middle 𒈦 ša/mas=semi mirrored  
