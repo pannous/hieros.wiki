@@ -8,6 +8,8 @@ Many words are cognate if they are read right to left
 
 In a time when reading order was not settled these variants might have arisen via errors 'lost in translation', puns, consonant permutations or (less likely) : coincidence.  
 
+According to Wikipedia Some [[reverse]]d forms may have arisen from taboos
+
 [[mirror]] 𓌴 𓁹 𓄿 𓅱 𓁷 𓏤 𓈔  
 [[mirror]] 𓋹 𓏤 𓈔  ⲓⲁⲗ  
 [[mirrored]]  
