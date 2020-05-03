@@ -30,3 +30,6 @@ Father with M : Hausa:mahaifi motua/tamai@Malay…
 𓈙 𓅓 𓏏||mother-in-law|𓈙 > सासू sāsū/𐍃𐍅𐌰𐌹𐌷𐍂𐍉/swaihrō/socrus/սկեսուր/skesur/uošvė/husbands-mother  
 𓈙 𓅓 𓏏||mother-in-law|Schwieger-Mutter świekra svokra svärmor sami மாமியார் māmiyār Schwéiermamm  
 𓈙 𓅓 𓏏||mother-in-law|Shem ⇔ Semit ?  
+
+必 bi Bee 必 mi miel 蜜 Hummel
+比 bi wie misma
