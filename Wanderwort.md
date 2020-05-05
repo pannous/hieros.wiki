@@ -55,3 +55,21 @@ An alternative denomination for these kinds of words is
 internationalisms, although some prefer to reserve the latter term for  
 technical innovations from the 19 th and 20 th century only, such as  
 telephone, automobile and computer.  
+
+Suggested measurements:
+
+Wanderworthyness shall be a weighted sum of these sub-heuristics:  
+
+Percentage of main word usage **near identical** (inter)regionally to one [[superroot]]  
+Percentage of main word usage **simmilar** (inter)regionally to one [[superroot]]  
+Percentage of main word usage **traceable** (inter)regionally to one [[superroot]]  
+Percentage of secondary word usage **near identical** (inter)regionally to one [[superroot]]  
+Percentage of secondary word usage **simmilar** (inter)regionally to one [[superroot]]  
+Percentage of secondary word usage **traceable** (inter)regionally to one [[superroot]]  
+Percentage of related words **near identical** (inter)regionally to one [[superroot]]  
+Percentage of related words usage **simmilar** (inter)regionally to one [[superroot]]  
+Percentage of related words usage **traceable** (inter)regionally to one [[superroot]]  
+
+Because of increased [[leeway]] to last categories should be weighted lowly and/or treated carefully.
+
+pod(leg)<>boot<>foot
