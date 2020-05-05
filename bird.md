@@ -43,12 +43,12 @@ see [Bard](Ba) / [Musen](Musen) 🎝
 𓄿	A	Aar ὄρνις f (órnis), ὄρνεον n (órneon) éan Aorniǎo 鳥 鸟 นก nók  
 
 
-
+Gard|Sign|Phon|Mnemo
 ---|------|--|---
-G1	|[[𓄿]]	|A	|Aar(eagle),air,aero 	|AIR,ER,AR,A  
+G1	|[[𓄿]]	|A	|Aar(eagle),air,aero AIR,ER,AR,A  
 G14	|[[𓅐]]	|mwt	|Mutter, Mutti, mother  
-G16	|[[𓅒]]	|nbty  
-G17	|[[𓅓]]	|m	|Möwe	|IM MI(T) IN  
+G16	|[[𓅒]]	|nbty  | [Na](𓆙)ᵇ[ture](Tier)
+G17	|[[𓅓]]	|m	|Möwe IM MI(T) IN  
 G18	|[[𓅔]]	|mm	|Musen  
 G2	|[[𓅀]]	|AA	|Arier  
 G21	|[[𓅘]]	|nH	|neck, Neck, Nacken  
@@ -68,9 +68,9 @@ G4	|[[𓅂]]	|tyw	|Tier
 G40	|[[𓅮]]	|pA	|Ohva,off,opther=fly  
 G41	|[[𓅯]]	|xn	|cygnos  
 G42	|[[𓅰]]	|wSA	|wasser… fowl ƒ  
-G43	|[[𓅱]]	|w	|hEN,huhn,chuicwen	|wn, wen, un, en, u  
+G43	|[[𓅱]]	|w	|hEN,huhn,chuicwen  wr, wn, wen, un, en, u  
 G44	|[[𓅲]]	|tw	|Tier  
 G46	|[[𓅴]]	|mAw	|Muse  
-G47	|[[𓅷]]	|TA	|phain.chick	|(man)  
+G47	|[[𓅷]]	|TA	|phain.chick (man)  
 G54	|[[𓅾]]	|snD	|Ganter  
 H2	|[[𓆀]]	|pq	|beak  
