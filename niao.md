@@ -1,0 +1,1 @@
+𓆂 niǎo 鸟 𓈖𓇋𓅱𓅦 n[diao](Tier)
