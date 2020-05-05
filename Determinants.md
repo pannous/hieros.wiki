@@ -25,7 +25,7 @@ Because of this ambiguity it is not always certain what the true reading of a de
 We have the suspicion that the value of determinants is usually assumed to be known and the letter of proceeding them mostly act as qualifiers:  
 
 [𓄛](𓄛) Tier deer der (leather) :  
-*) 𓍋𓃀𓏲𓄛𓏪 L'BanTier:  
+1) 𓍋𓃀𓏲𓄛𓏪 L'BanTier:  
 *) 𓍋𓃀𓏲𓃮 el Panther  
 *) 𓍋𓃀𓅱𓃰 El'phanter  
 
@@ -40,3 +40,7 @@ we see how Determinants can also act to *complete* the previous letters.
 Terminal symbols of [nouns](Nouns)  
 
 [dual](Dual) [plural](Plural)  
+
+
+
+𓋴 𓂋 𓅾 1. Graugans 2. Grainz> [[Gans]] 3. 𓋴 𓂋 goose [𓋴=gamma 𓂋=os] 
