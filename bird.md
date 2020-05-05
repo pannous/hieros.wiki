@@ -1,4 +1,4 @@
-𓄿 𓊪 𓂧 𓅬 Apit > [[avis]] ዖፍ (ʿof) עוף \ עוֹף [[𓄿]][[𓅮]] !  
+𓄿 𓊪 𓂧 [[𓅬]] Apit > [[avis]] ዖፍ (ʿof) עוף \ עוֹף [[𓄿]][[𓅮]] !  
 
 πετεινόν **piteri** ɸatar പറവ  పిట్ట (piṭṭa®) putnys Puten Puter [[bird]] 𓊪[[Tier]]  
 
