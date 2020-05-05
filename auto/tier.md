@@ -1,7 +1,7 @@
 Tier [𓄛](𓄛) θήρ / [[𓅂]] ty[[w]]® طير‎ (ṭīr) [🐦 bird](bird)  
 tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
 
-𓄿 𓊪 𓂧 𓅬 Apit > avis ዖፍ (ʿof) עוף \ עוֹף 𓄿𓅮 !  
+𓄿 𓊪 𓂧 𓅬 Apit > [[avis]] ዖፍ (ʿof) עוף \ עוֹף 𓄿𓅮 !  
 
 πετεινόν piteri ɸatar പറവ పిట్ట (piṭṭa®) putnys Puten Puter bird 𓊪Tier  
 
