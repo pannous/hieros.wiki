@@ -1,0 +1,27 @@
+Georbis  Γη  Γῆ Gêᵒⁿ orbis
+
+𓎤 𓃀 𓃀 𓈅 𓏥||earth|𓎤-b-br-𓈅 Corbis  Жер Cer [[Kur]]beith q'habit  Sh-b-bn-𓈅   
+𓅬 𓃀 𓀭||(divinity) [[Geb]] (the Earth god)| Ge.Buddha? 𓎤 𓃀 𓃀  
+𓎤 𓃀 𓅂 𓊖||(locality) Koptos|  
+𓎤 𓃀 𓅂 𓊖 𓈺||Koptos @ ! (Herui) The two falcons|Gebtwo! (Coptos) Qift
+𓅭 𓏏 𓏮 𓅭 𓃀 𓀭||son of Geb|
+
+[[𓋹]]
+
+♁ gaia~geo~gu古gǔ~ge~ki~'earthu ⏚ ⼟
+
+Earth:
+𓇯𓏏 Air.d 𐌰𐌹𐍂𐌸𐌰 airþa earth אֶרֶץ‎ 'érets
+𓇾 Terra ਧਰਤੀ dhartī > earth  
+𓊃 Země <> замин زمین‎ zamin <> [[com]]mune <> οἰκουμένη ecumene   
+𓊃 Země <> Zimmer:Boden
+𓊃 zevî
+𓎤 C**orbis** 𓃀 𓃀 𓈅 𓏥||earth|𓎤-b-br-𓈅   Жер Cer [[Kur]]beith q'habit  Sh-b-bn-𓈅  
+𓐍 Жер Cer / Jer Jorden <> Geor.dan <> Jordan
+𓇽 ?
+
+
+
+地球 dì[qiú](Kur)
+世界 shìⁿjie®  'Lebens-Kugel' 𓐍 Жер Cer / Jer [[𓋹]]𓈖𓐍 Generation:世    
+지구 Jigu
