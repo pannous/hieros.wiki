@@ -3,7 +3,7 @@
 汉 Han-Zeichen
 Chinesische Kennzeichen
 
-Han nationality also in Korean = Kur.Han[0] vs 高麗 Goryeo big-joli
+Han nationality also in Korean = Kur.Han[0] vs Geor_gian_ 高麗 Goryeo big-joli
 *Guru 溝樓, "walled city"
 *Gauri 가우리, "center"
 
