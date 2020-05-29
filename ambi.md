@@ -33,3 +33,5 @@ Father with M : Hausa:mahaifi motua/tamai@Malay…
 
 必 bi Bee 必 mi miel 蜜 Hummel
 比 bi wie misma
+
+木剌由 (Bok-la-yu or Mok-la-yu)
