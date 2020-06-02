@@ -39,7 +39,8 @@ some prominent examples are:
 𓏉  
 
 Other wanderworts not attested in Egyptian: ? 
-marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) 
+𓌳𓍿𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  
+ 
 
 "One of the characteristics of these  
 modern wandering words is that we can observe them rapidly spreading  
