@@ -13,10 +13,11 @@ In fact most known ancient Wanderwords have a representative in the Egyptian lan
 some prominent examples are:  
 
 𓎛 𓆰 𓈖 𓏌 𓏲 𓈗 𓈘 	canal	 ➙  канал الق.  
-[[𓎛]] [[𓆰]] 𓈖 canna (“cane, reed”), κάννα “reed”, Akkadian 𒄀 (qanû, “reed”), Sumerian 𒄀𒈾 (gi.na)   
-𓎛 [[𓆰]] 𓈖 canna (“cane, plant”) 𒌑 šammu <?> 𒉌 šaman oil
-𓎛 [[𓆰]] 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir
-
+𓎛 [[𓆰]] 𓈖 canna (“cane, reed”), κάννα “reed”, Akkadian 𒄀 (qanû, “reed”), Sumerian 𒄀𒈾 (gi.na)  
+𓎛 [[𓆰]] 𓈖 canna (“cane, plant”) 𒌑 šammu <?> 𒉌 šaman oil  
+𓎛 [[𓆰]] 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir  
+𓇋 [[𓆛]] 𓈖 𓋴 𓏏 ᵛanisette [anise](https://en.wiktionary.org/wiki/anise#Translations) vs :  
+𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 incense ⋍ inSenther 薫香 くんこう kunkō խունկ xunk 香 xiāng <> Ginger 姜 jiāng  
 𓇔 𓌽 [sugar](https://en.wiktionary.org/wiki/sugar#Translations) (su'ger: Süd-Gerste = southern barley/grains)  
 𓇓 𓇗 sesame σησάμη שושמא‎ šūššmā שומשומא‎ šumššumā  Akkadian 𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ 👍  “oil plant” compound of 𒉌 (/šaman/, “oil”) and 𒌑 (/šammu/, “plant”). ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  🌣 ☼ Samas=Sun  
 [[𓐍]]𓐍 [kara](𓐍) char-coal-gray/black ⇔  
@@ -28,7 +29,6 @@ some prominent examples are:
 𓍋 𓃀 𓅱 𓌟 ivory  𓍋:e… 𓃀:bv 𓅱:wr [[𓌟]]:?
 𓋴 𓃀 𓂧 𓈒 𓏥 [[schwarz]] سَوْدَاء‎ sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd  
 𓆓 𓈖 𓏏 dent / [zahn](https://en.wiktionary.org/wiki/tooth#Translations) Nager nga.chǐ[n] (tooth)  
-𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 incense ⋍ inSenther <> Ginger 
 𓎼 𓎛 𓋴 𓃲 gazelle ⇔ gracil = غ ز ل‎ ḡ-z-l  
 𓋴 𓂋 𓏮 𓃱 giraffe ( 𓋴 as soft Γ gamma like in 'gym' 'giro italia' … )  
 [[𓃭]] lion ⲗⲉⲱⲛ Löwen Löwe лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث‎ layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
@@ -53,7 +53,7 @@ have no sound-laws to guide us."
 Later products, Wanderworts after the pharaos  
 ginger  
 cumin  
-tea (not yet)  
+green tea (not yet)  
 
 
 An alternative denomination for these kinds of words is  
