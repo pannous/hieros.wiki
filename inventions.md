@@ -1,4 +1,5 @@
-[[paleolithic-inventions]]
+[Timeline_of_historic_inventions@wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
+[[paleolithic-inventions]]  
 [[neolithic-inventions]]
 
 The pre-copper transfer of domesticated animals and plants needs further investigation.  
