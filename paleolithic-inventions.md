@@ -20,6 +20,7 @@ Upper Paleolithic to Early Mesolithic
 
 50 ka has been regarded by some as the beginning of Behavioral modernity, defining the Upper Paleolithic period, which lasted nearly 40,000 years (though some research dates the beginning of behavioral modernity earlier to the Middle Paleolithic). This is characterized by the widespread observation of religious rites, artistic expression and the appearance of tools made for purely intellectual or artistic pursuits.
 
+    47ka IUP Initial Upper Paleolithic toolkit replacing Neanderthals, with beads and necklaces  
     49-30 ka: Ground stone tools – fragments of an axe in Australia date to 49-45 ka, more appear in Japan closer to 30 ka, and elsewhere closer to the Neolithic.[42][43]
     47 ka: The oldest-known mines in the world are from Swaziland, and extracted hematite for the production of the red pigment ochre.[44][45]
     44–42 ka: Tally sticks (see Lebombo bone) in Swaziland[46]
@@ -36,6 +37,19 @@ Upper Paleolithic to Early Mesolithic
     16 ka: Pottery in China, Korea, Japan[63]
     14.5 ka: **Bread** in Jordan[64][65]
     14 ka: Dentistry in northern Italy[66]
+
+40ka? old **aboriginal** techniques used before european settlers arrived:
+[aboriginal inventions](https://www.australiangeographic.com.au/topics/history-culture/2015/03/aboriginal-australian-inventions/) :  
+The boomerang  
+Weirs and fish traps  
+"Firestick farming" controlled burning  
+Water bag 'fridge'  
+nets, clothing, baskets  
+grind seeds  
+ground edges on natural stone / glass tools  
+didgeridoo < proto-flutes  
+TOYS: attles, dolls, spinning tops, and balls, toy propellers out of strips of long leaves  
+game using spinning tops made from a rainforest gourd, beeswax, bark fibre and hardwood. ??   
 
 Tents? and Houses?
 Early Signs of both before Gobekli Tepe: Stone circles as foundation/tent-poles?
