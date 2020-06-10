@@ -17,7 +17,6 @@ for(f of files){
  text=text.replace(/-⇨/g,"-->") // fix back
 	text=text.replace(/\[\[([^\]]+?)\]\]/g,"[$1]($1)")  // no textile links :(
 	text=text.replace(/\s*\~\s*/g," ~ ")  // no ~strikethroughs!~
-// other replace's done by fix-wiki.sh
 	for(g of docs)
 		text=text.replace(new RegEx("\\("+g+"\\)","gi"),"("+g+")") //?
 	write(f,text)
