@@ -1,0 +1,43 @@
+[[inventions]] [wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)
+
+Middle Paleolithic
+
+The dawn of homo sapiens around 300 ka coincides with the start of the Middle Paleolithic period. Towards the middle of this 250,000-year period, humans begin to migrate out of Africa, and the later part of the period shows the beginning of long-distance trade, religious rites and other behavior associated with Behavioral modernity.
+
+    c. 320 ka: _The **trade** and **long-distance transportation** _of resources (e.g. obsidian), use of pigments, and possible making of projectile points in Kenya
+    279 ka: Early **stone-tipped projectile weapons** in Ethiopia[23]
+    c. 200 ka: **Glue** in Central Italy by neanderthals.[24] More complicated compound adhesives developed by homo sapiens have been found from c. 70 ka Sibudu, South Africa[25] and have been regarded as a sign of cognitive advancement.[26]
+    170-83 ka: **Clothing** (among anatomically modern humans in Africa).[27] Some other evidence suggests that humans may have begun wearing clothing as far back as 100,000 to 500,000 years ago.[28]
+    164-47 ka: **Heat treating** of stone blades in South Africa.[29]
+    135-100 ka: **Beads** in Israel and Algeria[30]
+    100 ka: Compound **paints** made in South Africa[31][32][33]
+    100 ka: **Funerals** (in the form of **burial**) in Israel[34]
+    90 ka: **Harpoons** in the Democratic Republic of the Congo.[35]
+    77 ka: **Beds** in South Africa[36] **Artistic markings** **counting**?
+    70-60 ka: Oldest **arrows** (and evidence of bow-and-arrow technology), and oldest **needle**, at Sibudu, South Africa
+
+Upper Paleolithic to Early Mesolithic
+
+50 ka has been regarded by some as the beginning of Behavioral modernity, defining the Upper Paleolithic period, which lasted nearly 40,000 years (though some research dates the beginning of behavioral modernity earlier to the Middle Paleolithic). This is characterized by the widespread observation of religious rites, artistic expression and the appearance of tools made for purely intellectual or artistic pursuits.
+
+    49-30 ka: Ground stone tools – fragments of an axe in Australia date to 49-45 ka, more appear in Japan closer to 30 ka, and elsewhere closer to the Neolithic.[42][43]
+    47 ka: The oldest-known mines in the world are from Swaziland, and extracted hematite for the production of the red pigment ochre.[44][45]
+    44–42 ka: Tally sticks (see Lebombo bone) in Swaziland[46]
+    43.7 ka: Cave painting in Indonesia[47][48]
+    40-20 ka: Domestication of the Grey Wolf[49]
+    37 ka: Mortar and pestle in Southwest Asia.[50]
+    36 ka: Weaving – Indirect evidence from Czechia[51], Georgia[52] and Moravia.[53] The earliest actual piece of woven cloth was found in Çatalhöyük, Turkey[54][55]
+    35 ka: Flute in Germany[56] 70 ka South Africa?
+    33-10 ka: Star chart in France[57] and Spain.[58] **Symbolism**
+    28 ka: **Rope**[59]
+    28 ka: Phallus in Germany[60]
+    26 ka: Ceramics in Europe.[61] (Figurines, not pottery)
+    19 ka: Bullroarer in Ukraine[62]
+    16 ka: Pottery in China, Korea, Japan[63]
+    14.5 ka: **Bread** in Jordan[64][65]
+    14 ka: Dentistry in northern Italy[66]
+
+Tents? and Houses?
+Early Signs of both before Gobekli Tepe: Stone circles as foundation/tent-poles?
+
+Hütte [[Hut]] comes from Hide!
