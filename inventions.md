@@ -1,3 +1,6 @@
+[[paleolithic-inventions]]
+[[neolithic-inventions]]
+
 The pre-copper transfer of domesticated animals and plants needs further investigation.  
 
 The copper age came as one bag of new or refined inventions. Most had their beginnings a few thousand years later but only flourished under the central organization of copper kings:  
