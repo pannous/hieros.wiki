@@ -1,6 +1,6 @@
-[[δ]]emi:  
+[δ](δ)emi:  
 1) demi (𒄬 half)  
-2) [[semi]] (𒄬 half)  
+2) [semi](semi) (𒄬 half)  
 
 δ something between d and s  ⋍ dj/dch/ds/dz  
 

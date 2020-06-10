@@ -1,4 +1,4 @@
-[[https://en.wiktionary.org/wiki/Appendix:Swadesh_lists]]  
+[https://en.wiktionary.org/wiki/Appendix:Swadesh_lists](https://en.wiktionary.org/wiki/Appendix:Swadesh_lists)  
 ```  
 import nltk  
 nltk.download('swadesh')  

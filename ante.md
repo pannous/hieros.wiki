@@ -1,2 +1,2 @@
-𓈖 𓏏 ante, a [[Pronouns]] building particle  
-"Anrede" vs [[achter]]  
+𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
+"Anrede" vs [achter](achter)  

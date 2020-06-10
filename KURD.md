@@ -1,1 +1,1 @@
-[[Kur]] / [[Getae]]  
+[Kur](kur) / [Getae](Getae)  

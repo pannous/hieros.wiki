@@ -107,7 +107,7 @@ There are three main aspects of DNA studies:
 Each person has up to 2^30 = 1 billion anchestor within 600 years:  
 Every human is related if you go back some centuries or millenia!  
 
-[[Moral]]:  
+[Moral](moral):  
 Famous DNA researcher David [Reich](https://www.theatlantic.com/science/archive/2018/03/ancient-dna-history/554798/?single_page=true) once had German collaborators drop out of a study when the findings seemed to mirror too closely Nazi propaganda about the Aryan race.  
 
 A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a [golden eye implant](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). The first predynastic mummy in Egyptian Gebelein had [red hair](https://en.wikipedia.org/wiki/Gebelein_predynastic_mummies) too.  
@@ -164,7 +164,7 @@ We are all [human](Human)
 Next up: The famous "[Tamer of two beasts](Tyrant)" 𓀪 𓀫 𓀬 in Jirof & Indus:  
 ![](https://res.cloudinary.com/dk-find-out/image/upload/q_80,w_1440,f_auto/MA_00515492_11_lp8bso.jpg)  
 ![](https://i.ytimg.com/vi/ugvxB86biCU/maxresdefault.jpg)  
-Better trace symbol than the [[swastika]]  
+Better trace symbol than the [swastika](swastika)  
 
 <!-- About 5,400 years ago, everything changed. All across Europe, thriving Neolithic settlements shrank or disappeared altogether. The dramatic decline has puzzled archaeologists for decades. “There’s less stuff, less material, less people, less sites,” Krause says. “Without some major event, it’s hard to explain.” But there’s no sign of mass conflict or war.  
 

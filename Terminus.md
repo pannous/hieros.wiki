@@ -1,6 +1,6 @@
 Terminal symbols of [nouns](Nouns)  
 
-[[𓅱]][[𓍢]] plural marker 'w','wn','en','wr','er','ren','men' (before 𓏛)
+[𓅱](𓅱)[𓍢](𓍢) plural marker 'w','wn','en','wr','er','ren','men' (before 𓏛)
 [𓏛](𓏛) general terminal symbol for nouns, verbs,etc see  
 [𓏥](𓏥) III Terminal symbol for plural nouns, verbs etc see [numbers](Numbers)  
 [𓇾](𓇾) Terminal symbol for ‘ter’(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar  
@@ -26,4 +26,3 @@ Ich hab.m Kater (GR.)
 Ich hab'n Kater (DE. vulgic)  
 Ich hab'nen Kater (DE. vulgic fuller)  
 Ich habe einen Kater (DE.)  
-

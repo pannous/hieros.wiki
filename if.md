@@ -1,4 +1,4 @@
-[[𓇋]][[𓂋]]  
+[𓇋](𓇋)[𓂋](𓂋)  
 
 ار‎ (ar) Bakhtiari: Persian! < اگر‎ (agar)
 
@@ -11,4 +11,4 @@ Balkan: а́ко (bg)
 ruguo ruo若 < ROCK/Agade
 
 whether < feather
-wäre … gar
+wäre … gar  

@@ -6,5 +6,3 @@ Adonis
 Atenit Tanit Tunis ... Goddess  
 Adam  
 𒀭 𒌓 ⇔ 𒋻  UTUm Autumn Time Day.mes Shamash Summer Sun  
-
-

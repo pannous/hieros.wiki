@@ -3,8 +3,8 @@
 𓈎 𓄿 𓃀 𓍢 𓍢 𓍢|Kurven|windings  
 𓈎 𓂋 𓊡 storm, storm-cloud|  KUR@Akkad coort@LAT cort>cloud  
 
-𓊡 #TA[[w]] Taue 𓏲   ⇔ [[𓍲]]𓈖𓍢 schnur  
-𓊡 #TA[[w]] storm-wind  
+𓊡 #TA[w](w) Taue 𓏲   ⇔ [𓍲](𓍲)𓈖𓍢 schnur  
+𓊡 #TA[w](w) storm-wind  
 
 宛	 wan3	wind!  
 𠘨 (风風)	fēng  

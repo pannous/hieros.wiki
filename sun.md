@@ -12,6 +12,6 @@
 曙	shu[n]  dawn  xù[n] 旭  
 岁	sui4	suns	years  
 晒	shai4   shine@sun : to sun  
-阳	ßyang2 sun > 荫	ßyin4 [[shade]]  
-伞	san3	shun sun : shade [[3]]  
+阳	ßyang2 sun > 荫	ßyin4 [shade](shade)  
+伞	san3	shun sun : shade [3](3)  
 者       sir 者 sara士日  

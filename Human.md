@@ -107,4 +107,3 @@ camel?
 Ritter Riten ⇔ [Britten](Ba)  
 
 Hopeless endevour. The only thing pretty certain is that these words have seemingly little to do with «Egyptian», but something with 𓂋𓅓𓍿 Ra[moses](Moses) and Misraim 𓅓𓍿𓂋, 𓈖𓂋𓀀.  
-

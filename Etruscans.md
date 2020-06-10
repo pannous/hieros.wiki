@@ -5,7 +5,7 @@ Aeneas Sage tale: Virgil's Aeneid
 The Aeneid explains that Aeneas is one of the few Trojans who were not killed or enslaved when Troy fell.  
 He was the progenitors of Romans.  
 
-This is corroborated by connections between [[Luwian]] and [[Etruscan]]  
+This is corroborated by connections between [Luwian](Luwian) and [Etruscan](Etruscan)  
 
 The phonology of Etruscan is known through the alternation of Greek and Etruscan letters in some inscriptions (for example, the Iguvine Tablets), and many individual words are known through loans into or from Greek and Latin, as well as explanations of Etruscan words by ancient authors. A few concepts of word formation have been formulated (see below). Modern knowledge of the language is incomplete.  
 
@@ -134,7 +134,7 @@ Apulu (from Greek Apóllōn)
  Aitolos Etule. Confused with his brother, Epeios, who built the Trojan horse.  
  Eteocles Evtucle, [Ev]thucle.  
  Amphiaraus Hamphiare, Amphare. Legendary seer.  
- Hēraklēs (Greek) and Hercules (Latin) Hercle, Hercele, Herecele, Herkle, Hrcle.  
+ Hēraklēs (greek) and Hercules (Latin) Hercle, Hercele, Herecele, Herkle, Hrcle.  
  Lynceus Lunc, Lnche.  
  Meleager Meleacr.  
  Menelaus Menle. The hero of Trojan War fame.  

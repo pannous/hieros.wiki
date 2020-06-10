@@ -43,4 +43,4 @@ Terminal symbols of [nouns](Nouns)
 
 
 
-𓋴 𓂋 𓅾 1. Graugans 2. Grainz> [[Gans]] 3. 𓋴 𓂋 goose [𓋴=gamma 𓂋=os] 
+𓋴 𓂋 𓅾 1. Graugans 2. Grainz> [Gans](gans) 3. 𓋴 𓂋 goose [𓋴=gamma 𓂋=os]  

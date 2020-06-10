@@ -1,4 +1,4 @@
-[[𓎔]] [[𓇊]]  
+[𓎔](𓎔) [𓇊](𓇊)  
 𓇇𓆤 HorNeith, Symbol of North  
 
 𓋋 Neith 𓋌 MaNeithu  ⇔ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun  

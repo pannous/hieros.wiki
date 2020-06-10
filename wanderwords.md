@@ -1,1 +1,1 @@
-[[wanderword]]  
+[wanderword](Wanderword)  

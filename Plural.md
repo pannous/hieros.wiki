@@ -2,7 +2,7 @@ Standard reading:
 
 Plural w 𓅱 -wouns  
 [Dual](Dual) j 𓏭 [𓏮](𓏮)  
-[Determinant](Determinant) [𓏥](𓏥) or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
+[Determinant](determinant) [𓏥](𓏥) or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
 
 Following our [Axioms](Axioms) we try to determine earlier more complete forms  
 

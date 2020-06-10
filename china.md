@@ -1,7 +1,7 @@
 The spread of the neolithic revolution is still covered in some mist and myths.  
 So far the data does not give any evidence of transmission of the inventions of agriculture and domestication to or fro china and Mesopotamia, so that two independent developments of a common plant-collecting-ancestry can't be ruled out. On the one hand people and ideas can traverse those two centers of later civilization in less than a century via early boating. On the other hand it took an astonishingly long time for Eastern Asian pottery to reach the Levante.  
 
-In a sense, the revolution came **back**, because it is quite possible that [[Vinca]] proto-writing and all subsequent systems were inspired by pottery symbols from China. The invention of pottery in east Asia ⋍20000 years ago reached the Near East and Europe very late in pre-history:  
+In a sense, the revolution came **back**, because it is quite possible that [Vinca](Vinca) proto-writing and all subsequent systems were inspired by pottery symbols from China. The invention of pottery in east Asia ⋍20000 years ago reached the Near East and Europe very late in pre-history:  
 
 Pottery reached Persia no later than 8,000 BCE, many centuries before it appeared in the Middle East. Ancient pottery has been found, for instance, at numerous sites in western Persia, including Ganj Dareh (Valley of Treasure) and Teppe Sarab in Kermanshah Province, as well as sites in and around the Zagros Mountains. Human and animal terracotta figurines were a particular specialty of Ganj Dareh. Pottery centres were also found at Susa and Chogha Mish, in south west Iran. It even reached the [step cultures](https://en.wikipedia.org/wiki/Bug%E2%80%93Dniester_culture) earlier than the Near East.  
 
@@ -11,13 +11,13 @@ Pottery reached Persia no later than 8,000 BCE, many centuries before it appeare
 
 The Copper revolution reached China relatively late:  
 
-Numerous scholars have suggested that the [Afanasevo](https://en.wikipedia.org/wiki/Afanasievo_culture) culture was responsible for the introduction of metallurgy to China about 3000BC, more than 2000 years after copper and copper tools became mainstream in cultures adjacent to the [[Danube]].  They were genetically identical to western Yamna people (mostly [R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) genes) and also brought horses, the wheel and Indo-[European](PIE) language with them.  
+Numerous scholars have suggested that the [Afanasevo](https://en.wikipedia.org/wiki/Afanasievo_culture) culture was responsible for the introduction of metallurgy to China about 3000BC, more than 2000 years after copper and copper tools became mainstream in cultures adjacent to the [Danube](Danube).  They were genetically identical to western Yamna people (mostly [R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) genes) and also brought horses, the wheel and Indo-[European](PIE) language with them.  
 
-The spread of the Copper revolution to [[China]] can so far be traced from the [[Majiayao]] 3300 – c. 2000 BC to the Banshan to the [[Longshan]] culture 2900-2000 BC down the Yellow River. This archaeological epoch could be connected with the earliest layer of semi-mystical Chinese History: The [Three Sovereigns and Five Emperors](https://en.wikipedia.org/wiki/Three_Sovereigns_and_Five_Emperors), including the legendary [Yellow Emperor](https://en.wikipedia.org/wiki/Yellow_Emperor)  
+The spread of the Copper revolution to [China](china) can so far be traced from the [Majiayao](Majiayao) 3300 – c. 2000 BC to the Banshan to the [Longshan](Longshan) culture 2900-2000 BC down the Yellow River. This archaeological epoch could be connected with the earliest layer of semi-mystical Chinese History: The [Three Sovereigns and Five Emperors](https://en.wikipedia.org/wiki/Three_Sovereigns_and_Five_Emperors), including the legendary [Yellow Emperor](https://en.wikipedia.org/wiki/Yellow_Emperor)  
 
-Interestingly the Yangtze was civilized just as early if not earlier (3400BC), about the same time as Peru! Such anomalies can only be explained by expansions via ocean-faring-boats. The first definitive prove of those comes from the time of Khufu, whose ministers crossed the Red Sea. And possibly from proven trade connections between the [[Indus]] valley and [[Susa]]. It's plausible to assume that this invention goes back to the time of the Ubaid. However long distant open water boat voyages must have mostly ended as one-way tickets.  
+Interestingly the Yangtze was civilized just as early if not earlier (3400BC), about the same time as Peru! Such anomalies can only be explained by expansions via ocean-faring-boats. The first definitive prove of those comes from the time of Khufu, whose ministers crossed the Red Sea. And possibly from proven trade connections between the [Indus](Indus) valley and [Susa](Susa). It's plausible to assume that this invention goes back to the time of the Ubaid. However long distant open water boat voyages must have mostly ended as one-way tickets.  
 
-The [[Oxus]] civilization 'Anau seal' has five markings which are similar to Chinese "small seal" characters  
+The [Oxus](Oxus) civilization 'Anau seal' has five markings which are similar to Chinese "small seal" characters  
 ![image](https://user-images.githubusercontent.com/516118/58876149-c3e43f80-86bc-11e9-979d-9fe852972037.png)  
 
 ![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
@@ -25,7 +25,7 @@ Majiayao / 半山 Bànshān culture.
 
 Such enormous influence on the Chinese, though part of Chinese mythological tradition, is becoming politically unpopular in an increasingly nationalistic country. Still many scholars take the sane approach of assuming just [such](https://www.reddit.com/r/IndoEuropean/comments/du4igp/christopher_beckwith_on_the_indoeuropean/)  
 
-The role of the Afanasevo people in Chinese elites is very obscure: They did not leave much of a footprint in the Y-chromosome dominated East Asian gene pool. However it's sister clade [Q1a1](https://dispatchesfromturtleisland.blogspot.com/2016/12/the-homelands-of-modern-asian-languages.html) is strongly connected with [[Han]] Chinese. One extreme interpretation is that the founding dynasty did not interbreed, did not last long or was replaced by truly indigenous leaders. An even simpler explanation is that the [[PIE]] parental line was broken because of female interbreeding. One _queen_ during the centuries suffices in such a model.  
+The role of the Afanasevo people in Chinese elites is very obscure: They did not leave much of a footprint in the Y-chromosome dominated East Asian gene pool. However it's sister clade [Q1a1](https://dispatchesfromturtleisland.blogspot.com/2016/12/the-homelands-of-modern-asian-languages.html) is strongly connected with [Han](Han) Chinese. One extreme interpretation is that the founding dynasty did not interbreed, did not last long or was replaced by truly indigenous leaders. An even simpler explanation is that the [PIE](PIE) parental line was broken because of female interbreeding. One _queen_ during the centuries suffices in such a model.  
 
 The ancient paleolithic humans of Tibet were largely replaced around 3000 BC by Neolithic immigrants from northern China. However, there is a "partial genetic continuity between the Paleolithic inhabitants and the contemporary Tibetan populations". Megalithic monuments dot the Tibetan Plateau and may have been used in ancestor worship.  
 
@@ -33,11 +33,11 @@ The ancient paleolithic humans of Tibet were largely replaced around 3000 BC by 
 
 Following the footsteps of the first copper kings came a second wave of civilization about 1000 years later, with its full bloom starting about 2000BC:  
 
-The spread of the Bronze Kings can be traced rather precisely through elite [bronze plaques inlaid with turquoise ](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission) : From the Seima-[Turbino](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and [Andronovo](https://en.wikipedia.org/wiki/Andronovo_culture) cultures and the [Tarim](https://en.wikipedia.org/wiki/Tarim_mummies) realm via **Tianshanbeilu** via Qijia and **[[Erlitou]]** to Sanxingdui in the Sichuan basin[1](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission).  
+The spread of the Bronze Kings can be traced rather precisely through elite [bronze plaques inlaid with turquoise ](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission) : From the Seima-[Turbino](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and [Andronovo](https://en.wikipedia.org/wiki/Andronovo_culture) cultures and the [Tarim](https://en.wikipedia.org/wiki/Tarim_mummies) realm via **Tianshanbeilu** via Qijia and **[Erlitou](Erlitou)** to Sanxingdui in the Sichuan basin[1](https://www.academia.edu/33293100/Turquoise-Inlaid_Bronze_Plaques_from_the_Erlitou_Culture_Origin_and_Transmission).  
 
 ![image](https://user-images.githubusercontent.com/516118/58767738-5252a700-857f-11e9-851c-26046571c46a.png)  
 
-Very specific bronze weapons (spears with hook) follow the same route. Even though the Copper Age is mostly absent from China, the Bronze Kings did not find 'virgin' territory: Earlyer cultures of very fine stone and jade workings like the [[Longshan]] were incorporated nearly seamlessly into the 'first dynasty'. From the time of the first copper in the Danube in 5500BC to the first true proto-historic dynasty in China about 2000BC (3000 years later), many pioneers might have reached eastern Asia with limited impact.  
+Very specific bronze weapons (spears with hook) follow the same route. Even though the Copper Age is mostly absent from China, the Bronze Kings did not find 'virgin' territory: Earlyer cultures of very fine stone and jade workings like the [Longshan](Longshan) were incorporated nearly seamlessly into the 'first dynasty'. From the time of the first copper in the Danube in 5500BC to the first true proto-historic dynasty in China about 2000BC (3000 years later), many pioneers might have reached eastern Asia with limited impact.  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Chinese_dagger-axe_and_related_polearms.svg/1280px-Chinese_dagger-axe_and_related_polearms.svg.png)  
 
@@ -52,7 +52,7 @@ Corridor of the Bronze Elite reaching China 2500BC-1800BC:
 The palace plan/style first seen in Erlitou served as a bases for every later construction until the 20th century!  
 (colonnades, (3doored?) entrance to the south, rectangular stair/terrace temple in the north, gallery, inner courtyards)  
 
-In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [[PIE]] proto-Tocharians) conquered the Xia dynasty and founded the [Shang dynasty](https://en.wikipedia.org/wiki/Shang_dynasty).  
+In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) (likely [PIE](PIE) proto-Tocharians) conquered the Xia dynasty and founded the [Shang dynasty](https://en.wikipedia.org/wiki/Shang_dynasty).  
 
 
  That was the last time speakers of Indo-European formed an elite in China. In the last 2200 years most traced of their language influencing the Sino-Tibetian populace have all but vanished. Unless one looks closely at important [words](https://github.com/pannous/hieros/blob/master/dicts/Chinese_PIE.csv) or the whole [dictionary by frequency](https://github.com/pannous/hieros/blob/master/dicts/chinese.freq.tsv) (⋍50% coincidence/mnemonics).  
@@ -61,7 +61,7 @@ In a third wave, [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient
 
 The Shu of Sichuan on the Yangtze had a bronze bird tree with [nine](nine bows) flower buds and nine birds on them. Their sculptures are reminiscent of the Olmec.  
 
-In a last wave about [[1200BC]] [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) from Gansu/Shaanxi conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). In the last years of the Shang Dynasty the ritual vessels were made of terracotta instead of bronze; The Shang being deprived of the supply monopoly, other cultures took over - an alliance of surrounding vassal: Qin, Jin, Yan, Wei, Wu, Chu, Shu ... and amongst them the Zhou of Xi'an.  
+In a last wave about [1200BC](1200BC) [charioteers](https://en.wikipedia.org/wiki/Chariots_in_ancient_China) from Gansu/Shaanxi conquered the Shang dynasty and founded the [Zhou dynasty](https://en.wikipedia.org/wiki/Zhou_dynasty). In the last years of the Shang Dynasty the ritual vessels were made of terracotta instead of bronze; The Shang being deprived of the supply monopoly, other cultures took over - an alliance of surrounding vassal: Qin, Jin, Yan, Wei, Wu, Chu, Shu ... and amongst them the Zhou of Xi'an.  
 
 The Zhou were (not only) farmers against the Shang tyrants and established a moral in which the King has very specific duties towards his people "Heavenly mandate". Writing was instrumental in their later domination of much of the North and East. The **ideograms**/**logograms** constituted common ground for people with different languages!  
 
@@ -94,5 +94,5 @@ The **Liangzhu** culture (/ˈljɑːŋˈdʒuː/; 3400–2250 BC) was the last Neo
 
 蓟 Khan Balog (beluga = fish/city) old Turkish name for Peking (used by Marco Polo) yu,ji,jing
 
-中國 Zhōngguó [[中]]国 > ★Chingua > China  
-Zhōngguós [[Kahn]] > Djingis Khan?  
+中國 Zhōngguó [中](中)国 > ★Chingua > China  
+Zhōngguós [Kahn](Kahn) > Djingis Khan?  

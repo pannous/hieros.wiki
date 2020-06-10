@@ -1,5 +1,3 @@
-CORI cowry < pũ.car / car.pu  = (s)kal [[skull]] / [[shell]] [[𓆩]] scales ⇔ cranial koncha  
+CORI cowry < pũ.car / car.pu  = (s)kal [skull](skull) / [shell](shell) [𓆩](𓆩) scales ⇔ cranial koncha  
 
-[[kur]] גּוֹרָל‎ (goral, “small pebble” {from red sea}), Arabic جَرَل‎ (ǧaral, “small stone”) Geröll  
-
-
+[kur](kur) גּוֹרָל‎ (goral, “small pebble” {from red sea}), Arabic جَرَل‎ (ǧaral, “small stone”) Geröll  

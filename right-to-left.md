@@ -8,11 +8,11 @@ Many words are cognate if they are read right to left
 
 In a time when reading order was not settled these variants might have arisen via errors 'lost in translation', puns, consonant permutations or (less likely) : coincidence.  
 
-According to Wikipedia Some [[reverse]]d forms may have arisen from taboos
+According to Wikipedia Some [reverse](reverse)d forms may have arisen from taboos
 
-[[mirror]] 𓌴 𓁹 𓄿 𓅱 𓁷 𓏤 𓈔  
-[[mirror]] 𓋹 𓏤 𓈔  ⲓⲁⲗ  
-[[mirrored]]  
+[mirror](mirror) 𓌴 𓁹 𓄿 𓅱 𓁷 𓏤 𓈔  
+[mirror](mirror) 𓋹 𓏤 𓈔  ⲓⲁⲗ  
+[mirrored](mirrored)  
 resemble 𓈖 𓁷 𓂋 near ⲓⲁⲗ mirror  
 
 𓏇|𒁲|equal|𒁲 sá@Sumer gleich g'equal g'like  𓏇𓏏𓏲𓏛𓀀 hamtag@Pers  𒃮 si-sá:right?  [Sem g-l-b = catch<grab]  
@@ -38,4 +38,3 @@ maybe also see
 𓂋 𓂧 𓂾||foot|roid-ƥođ / ?road/rot/right foot ?  
 𓂋 𓎡||(enclitic part.) but, now| right  
 𓂋 𓈖 𓂢||shoulder, arm, uprights (of ladder), side|AR+M  
-

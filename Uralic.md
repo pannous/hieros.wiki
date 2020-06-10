@@ -34,7 +34,7 @@ Numbers partly ok with leading k⇨c⇨s sound shift
 
 all but two numbers align nicely with European languages.  
 '5' is more closely related to Slavic languages where penta is reduced to n-less peta⋍phiti.  
-Interestingly '4' shows a similar abnormality as [[Dravidian]].  
+Interestingly '4' shows a similar abnormality as [Dravidian](Dravidian).  
 
 Negation: nem, ei, а, абу, at  
 

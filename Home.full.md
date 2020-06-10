@@ -40,7 +40,7 @@ Varna King, Romania ⋍4000BC [R1b-V88](PIE)
 ![copper king homeland](https://user-images.githubusercontent.com/516118/36067430-670c7c6e-0ebd-11e8-9071-702100d3314b.png)  
 Danube copper kings conquering the world.  
 
-Only recently has the Caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artifacts from Sumer than the rest of the whole Mesopotamia, its central position in the formation of **urbanization** becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. Central to this revolution were a bag of [[inventions]], including *metallurgy*, *brewing*, proto-*writing*, *kingship* and the ***sail*** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls, donkeys or horses appeared about the same time. This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) reached Egypt comparatively late, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. History often progresses in rising tides, but sometimes it spills over the world like a tsunami. Still this new dramatic wave reached remote [[China]] a thousand years later, the real push there came with the chariots.  
+Only recently has the Caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artifacts from Sumer than the rest of the whole Mesopotamia, its central position in the formation of **urbanization** becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. Central to this revolution were a bag of [inventions](inventions), including *metallurgy*, *brewing*, proto-*writing*, *kingship* and the ***sail*** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls, donkeys or horses appeared about the same time. This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) reached Egypt comparatively late, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. History often progresses in rising tides, but sometimes it spills over the world like a tsunami. Still this new dramatic wave reached remote [China](china) a thousand years later, the real push there came with the chariots.  
 
 # Inventions  
 
@@ -53,7 +53,7 @@ In Jiroft, south Iran, a 5000 year old woman with a golden eye implant was [disc
 ![](https://user-images.githubusercontent.com/516118/44733984-5295b180-aad8-11e8-84a4-e49911efcbdd.png)  
 Genetic affinities of el-Meleq mummies from New Kingdom {[Nature Communications May 2017](https://www.nature.com/articles/ncomms15694)}  
 
-Further East the Copper Age quickly spread via [[Maykop]] and Sumeria to Susa/Iran and by 4000BC had reached [[Mehrgarh]], the gate of the Indus Valley civilization: The oldest known example of the lost-wax technique comes from a 6,000-year-old copper, wheel-shaped amulet found at Mehrgarh, Pakistan. On their way they picked up the technology of **channel** building, a most important addition to their already impressive technological bag of inventions. The brotherhood of copper kings should soon apply it to many renowned rivers.  
+Further East the Copper Age quickly spread via [Maykop](Maykop) and Sumeria to Susa/Iran and by 4000BC had reached [Mehrgarh](Mehrgarh), the gate of the Indus Valley civilization: The oldest known example of the lost-wax technique comes from a 6,000-year-old copper, wheel-shaped amulet found at Mehrgarh, Pakistan. On their way they picked up the technology of **channel** building, a most important addition to their already impressive technological bag of inventions. The brotherhood of copper kings should soon apply it to many renowned rivers.  
 
 The roots of the Persian language came via the region of Elam, south Iran, with its capital Susa on the eastern border of Sumeria. Strikingly, the cultural artifacts of Egypt and Susa were nearly identical:  
 
@@ -123,56 +123,56 @@ It is impossible to reconstruct the exact phonetic reading, which probably varie
 
 Glyphs|letters|cognate|meaning  
 --|--|--|--|  
-[[𓂧]][[𓈙]][[𓂋]][[𓏏]][[𓈉]]|d.š.r.t|desert|desert/dashred(red-stones)  
+[𓂧](𓂧)[𓈙](𓈙)[𓂋](𓂋)[𓏏](𓏏)[𓈉](𓈉)|d.š.r.t|desert|desert/dashred(red-stones)  
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋)|[𓌹](𓌹)+M+R|Amur marry|admire, love …  
 [𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨 |b+i/e+𓅱[𓆤](𓆤)|Biene|bee  
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) |b+𓇜+n| bien ⇔ bonbon|sweet/good  
 𓃀 𓇋 𓈖 𓅪|b+ei+n|bane|evil,pain?  
 [𓎛](𓎛)𓆰𓈖𓄏|Ḫ+𓆰+n |horn,κέρας,शृङ्ग (śṛṅga)|horn  
-[[𓎛]][[𓆰]][[𓈖]][[𓏌]][[𓏲]]𓈗 𓈘 𓈇 𓏤|Ḫ+n+𓏲|channel,قناة|canal  
+[𓎛](𓎛)[𓆰](𓆰)[𓈖](𓈖)[𓏌](𓏌)[𓏲](𓏲)𓈗 𓈘 𓈇 𓏤|Ḫ+n+𓏲|channel,قناة|canal  
 [𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣|K-p-r-r|Käfer,κάραβ|scarab,beetle  
-[[𓈎]][[𓄿]][[𓇋]]𓇋𓈒𓏥 |   q+air+y+[𓈒](𓈒)+[𓏥](Plural)|grains / corn|grains  
-[[𓈎]][[𓄿]][[𓅱]][𓊎](𓊎)|𓈎q 𓄿air 𓅱wun|cairn|cairn  
+[𓈎](𓈎)[𓄿](𓄿)[𓇋](𓇋)𓇋𓈒𓏥 |   q+air+y+[𓈒](𓈒)+[𓏥](Plural)|grains / corn|grains  
+[𓈎](𓈎)[𓄿](𓄿)[𓅱](𓅱)[𓊎](𓊎)|𓈎q 𓄿air 𓅱wun|cairn|cairn  
 [𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠)|q+air+wu+t|great(f.)|great,big …  
-𓈎 𓌳 𓄿 [[𓌙]] 𓅯 𓏜|q+m+air+iang|qvmerang|boomerang 𓌚  
+𓈎 𓌳 𓄿 [𓌙](𓌙) 𓅯 𓏜|q+m+air+iang|qvmerang|boomerang 𓌚  
 𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γsh like giant |giraffe  
 𓈖𓄓𓋴𓂋𓀁|‘n+Γ+r|⋍anger|anger  
 [𓃀](𓃀)[𓃀](𓃀)|*BT|ⲃϯ beide podes|both feet  
-[[𓃀]][[𓈞]][[𓄑]] |b+*in+zah|ⲃⲁⲣⲟⲧ|bronze, brass  
-𓃀 𓇋 𓄿 𓅱 [[𓊌]] 𓏥|b+i+air+wn+s|ⲃⲁⲣⲟⲧ,bronze|brass  
+[𓃀](𓃀)[𓈞](𓈞)[𓄑](𓄑) |b+*in+zah|ⲃⲁⲣⲟⲧ|bronze, brass  
+𓃀 𓇋 𓄿 𓅱 [𓊌](𓊌) 𓏥|b+i+air+wn+s|ⲃⲁⲣⲟⲧ,bronze|brass  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓|b+i+𓈅+za+s|⋍bronze|bronze  
-[[𓂝]] [[𓈎]] 𓂭 𓂭 𓏜|a+qr+𓂭𓂭𓏜||accurate  
+[𓂝](𓂝) [𓈎](𓈎) 𓂭 𓂭 𓏜|a+qr+𓂭𓂭𓏜||accurate  
 𓂋 𓋴 𓌘 𓁹|r+s+𓌘𓁹|rise|wake  
 𓃀 𓇋 𓎡 𓅅 𓊛|bik|beak,bug|Harbicht, falkon-ship  
-[[𓂧]] [[𓊪]] [[𓏏]] 𓊛|Ϫipot||ship/boat  
+[𓂧](𓂧) [𓊪](𓊪) [𓏏](𓏏) 𓊛|Ϫipot||ship/boat  
 [𓅓](𓅓)𓏱[𓏏](𓏏)|M+𓏱+t|mord,mortal,moot|die …  
 [𓂜](𓂜)[𓈖](𓈖)|N.n|None, mano, nein|none, no, …  
 [𓂜](𓂜)[𓏏](𓏏)|not, nada, njet|no, not, …  
 [𓂓](𓂓)𓂓|Ka| ★kwerkar| kar = work in Persia  
-[[𓊪]] [[𓊃]] [[𓈙]] 𓏴|p+ṣ+ṡ|pass|pass,part,devide  
+[𓊪](𓊪) [𓊃](𓊃) [𓈙](𓈙) 𓏴|p+ṣ+ṡ|pass|pass,part,devide  
 𓊪 𓊃 𓈙 𓏏 𓏴 𓏛 𓏥|p+ṣ+ṡ+t+𓏴|Posten|portion  
-[[𓉔]][[𓂋]][[𓅱]][[𓇳]]𓏤|Ho+r+u|hour/jour|hour / day  
-[[𓈖]] [[𓍇]] [[𓏌]] 𓁹|nvιδur|videor,nadzar|see  
-[[𓎛]] [[𓄿]] [[𓏏]] 𓏮 𓄣|H+ar+t|heart|heart (vs Lieb♡)  
+[𓉔](𓉔)[𓂋](𓂋)[𓅱](𓅱)[𓇳](𓇳)𓏤|Ho+r+u|hour/jour|hour / day  
+[𓈖](𓈖) [𓍇](𓍇) [𓏌](𓏌) 𓁹|nvιδur|videor,nadzar|see  
+[𓎛](𓎛) [𓄿](𓄿) [𓏏](𓏏) 𓏮 𓄣|H+ar+t|heart|heart (vs Lieb♡)  
 [𓉗](𓉗)|h.t|1. hut  2. die Hut|1. house 2. [protection](hotel)  
 [𓉡](𓉡)|[𓉗](𓉗)hut+[𓅃](𓅃)hor(us)|Hathor|Hathor  
 [𓁶](𓁶) 𓏤 𓉗 𓏏 𓉐 |top.hut| Obhut |roof  
 𓉗 𓏲 𓏏 𓉐 𓏥 𓅨 𓂋 𓇋 𓇋 𓉐 𓏏 𓏪|hout𓏥 (g)veryt|House Gvreat|(Law) Courts "Great House"  
 𓉗𓏏𓏏𓈉|hut.t.t|die Hütte| mine  
-[[𓈎]]𓅱𓂋𓏤|𓈎q 𓅱u r𓂋𓏤 qur𓏤|𓉗,quarry,chyros |gold miner  
-[[𓎡]][[𓄿]][[𓊪]][[𓄿]]|c+A+ph+A|cover חפז châpha|cover  
-[[𓋴]][[𓍿]][[𓎤]]|𓋴𓌢𓈖𓂉|scent|smell  
-[[𓉐]]|Pr(t)|porta,Pforte|door  
-[[𓉐]]𓂋𓂻|pr(t)ier|partier|part,leave  
-[[𓉐]][[𓂋]][[𓏏]]𓍁 𓈓|P-R+R+T|phárat,φρούτ,Brut|fruit,offspring  
-[[𓂧]][[𓄿]][[𓃀]][[𓆳]]|D+air+b|Traube|figs/fruits/vines  
-[[𓏏]][[𓈖]][[𓌰]][[𓅓]][[𓅱]]𓇰|d+n+𓌰…|dunkel/tenebre/temnota|dark,taint-less  
-[[𓋴]][[𓃀]][[𓇋]][[𓏏]][[𓎸]][[𓄑]]|S+b+i+t+𓄑|Spitzen/Späße|shenanigans,mirth  
+[𓈎](𓈎)𓅱𓂋𓏤|𓈎q 𓅱u r𓂋𓏤 qur𓏤|𓉗,quarry,chyros |gold miner  
+[𓎡](𓎡)[𓄿](𓄿)[𓊪](𓊪)[𓄿](𓄿)|c+A+ph+A|cover חפז châpha|cover  
+[𓋴](𓋴)[𓍿](𓍿)[𓎤](𓎤)|𓋴𓌢𓈖𓂉|scent|smell  
+[𓉐](𓉐)|Pr(t)|porta,Pforte|door  
+[𓉐](𓉐)𓂋𓂻|pr(t)ier|partier|part,leave  
+[𓉐](𓉐)[𓂋](𓂋)[𓏏](𓏏)𓍁 𓈓|P-R+R+T|phárat,φρούτ,Brut|fruit,offspring  
+[𓂧](𓂧)[𓄿](𓄿)[𓃀](𓃀)[𓆳](𓆳)|D+air+b|Traube|figs/fruits/vines  
+[𓏏](𓏏)[𓈖](𓈖)[𓌰](𓌰)[𓅓](𓅓)[𓅱](𓅱)𓇰|d+n+𓌰…|dunkel/tenebre/temnota|dark,taint-less  
+[𓋴](𓋴)[𓃀](𓃀)[𓇋](𓇋)[𓏏](𓏏)[𓎸](𓎸)[𓄑](𓄑)|S+b+i+t+𓄑|Spitzen/Späße|shenanigans,mirth  
 [𓉔](𓉔)[𓄿](𓄿)[𓂋](𓂋)[𓏏](𓏏)[𓄜](𓄛)[𓏥](𓏥)[𓃒](𓃒)|H+AI+R+D+[𓏥](𓏥)|Herden|herds  
 
 Is this all a German hoax from the 19th century? The alphabet and the standard reading of signs were developed by French, English and Semitic scholars, so it all seems genuine.  
 
-Are these just random picks from an otherwise unrelated dictionary corpus? Far from it: Most interesting are the Egyptian [[Grammar]], [[Numbers]] and in fact the whole [Dictionary](https://github.com/pannous/hieros/raw/master/dicts/my_egyptian_dictionary.csv).  
+Are these just random picks from an otherwise unrelated dictionary corpus? Far from it: Most interesting are the Egyptian [Grammar](Grammar), [Numbers](Numbers) and in fact the whole [Dictionary](https://github.com/pannous/hieros/raw/master/dicts/my_egyptian_dictionary.csv).  
 
 This Discovery is not entirely new, Dr. Christian De Vartavan, head of the Armenian Egyptology Center released several [papers](https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiA0MjT2dDYAhUEJlAKHa-8C0MQFggzMAA&url=http%3A%2F%2Fwww.academia.edu%2F357726%2FSeveral_Ancient_Egyptian_numerals_are_cognates_of_Indo_European_or_Proto_Indo_European_equivalents&usg=AOvVaw0RUWGKPhtGirffrH_29yU6) on the subject. In fact this observation was more widely spread before the second world war, after which it became taboo. Either because the Nazis abused the Indo-Europaen data for their ideology, or because of the undeniable strong connections between Egyptian and Semitic languages; the later however is not a contradiction:  
 

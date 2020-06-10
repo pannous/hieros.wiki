@@ -10,4 +10,3 @@ pedo ⇔ pedagoge
 
 ⲡⲁⲣⲑⲉⲛⲟⲥ 	 🇬🇷 f. virgin, maiden, girl  
 ⲃⲱⲕⲓ ↔  ⲃⲱⲕ 	 servant girl ⇔ wor[kar](kar) buckeln  
-

@@ -1,4 +1,4 @@
-[[join]] [[and]] [[hyper]] [[y]]psilon  
+[join](join) [and](and) [hyper](hyper) [y](y)psilon  
 
 
 4206	馀	yu2	Y+ 	remainder  

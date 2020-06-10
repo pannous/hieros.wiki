@@ -1,4 +1,4 @@
-Many words in [[PIE]] and Semitic are suffixed and prefixed with ma (suffixed especially in greek).  
+Many words in [PIE](PIE) and Semitic are suffixed and prefixed with ma (suffixed especially in greek).  
 
 The standard explanation for these bound-articles is 'an' '-ing' '-one' '-ness' or 'make'  
 
@@ -24,7 +24,7 @@ Some known (and tentative) examples:
 λιμά ? => why?  
 κτίσμα create => creature  
 κρίμα cry/decree => verdict  
-κήρυγμα cry@[[Kur]] => proclamation  
+κήρυγμα cry@[Kur](kur) => proclamation  
 κοιμάο Koie => Koma  
 κάλυμμα  column => veil ?  
 πάθημα   pain => passion  
@@ -44,14 +44,14 @@ As prefix
 μαγεύ manna? => magic  
 μυελός 肉? => marrow  
 μεθύσκ toxic => metaxa (make drunk)  
-μεγαλύν [[gal]]<[gvr](kur) => megalo, magnify  
+μεγαλύν [gal](gal)<[gvr](kur) => megalo, magnify  
 μάχαιρα Schere/sword => Machete √cut  
 μάκελλον ⋍carne/⋍sell? => market  
-Μακεδονία [[getae]] => Macedonia (ma semitic: Land(of))  
+Μακεδονία [getae](Getae) => Macedonia (ma semitic: Land(of))  
 μακαρίζ care/glad => blessed  
 μαθητεύ tutor? => make disciples  
 
-**ποιέ** poie faire see-to [[make]]  
+**ποιέ** poie faire see-to [make](make)  
 ποίημα a thing made  
 ζῳοποιέ  
 

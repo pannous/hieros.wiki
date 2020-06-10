@@ -2,4 +2,4 @@
 [𓃂](𓃂) [pour](pour)  
 [𓇅](𓇅) papyr  
 
-vs [[schütt]]en
+vs [schütt](schütt)en  

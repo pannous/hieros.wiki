@@ -25,16 +25,16 @@ aNKhar [𓋹](𓋹)𓈖𓐍 𓃶
 naraka=hell! vs [Nature](Nature) 𓇓 𓇑  
 nagara [𓊖](𓊖) **Kur** 𓐍𓂋𓉐  
 necro 𓊻𓂋𓈉 vs life [𓋹]  
-[[nature]] [[𓊹]]𓊹𓊹𓊹  
+[nature](Nature) [𓊹](𓊹)𓊹𓊹𓊹  
 
 **Eastern asia**  
 
 Aryans reached China relatively late:  
 
-The spread of the Copper revolution to [[China]] can so far only vaguely be traced from the [[Majiayao]] 3300 – c. 2000 BC to the Banshan to the [[Longshan]] culture 2900-2000 BC down the Yellow River, about 2000 years after copper and copper tools became mainstream in culture(s) adjacent to the [[Danube]].  
+The spread of the Copper revolution to [China](china) can so far only vaguely be traced from the [Majiayao](Majiayao) 3300 – c. 2000 BC to the Banshan to the [Longshan](Longshan) culture 2900-2000 BC down the Yellow River, about 2000 years after copper and copper tools became mainstream in culture(s) adjacent to the [Danube](Danube).  
 
 ![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
-Majiayao/半山 Bànshān culture, see Erlitou, [[Xia]] and [[Shang]] dynasties.  
+Majiayao/半山 Bànshān culture, see Erlitou, [Xia](Xia) and [Shang](shang) dynasties.  
 
 Name of the swastika in Asia:  
 WÀN 卍  
@@ -46,9 +46,9 @@ Possible etymologic connections of 卍:
 𓅯[𓅬](𓅬)[Schwan](Genesis)⇔ schwanen ahnen ⇔ sense [𓅬](𓅬) guess  
 𓆂𓅿𓆀𓁷 Svantevit, four-headed god of war and divination in Slavic mythology  
 𓆄 Swa Shu 𓆅 sWÀN 卍  
-[[𓈉]] Shan 山 Schanze chance < cadere (fall)  
+[𓈉](𓈉) Shan 山 Schanze chance < cadere (fall)  
 𓊡 𓍢 WÀN 卍 Winde Wende ⇔ 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 𓎟 盘 pán = all ⇔ [Peter](Peter) 𓊹  
-卍 WÀN wander wonder Wender Wunder [[dreh]] turn  
+卍 WÀN wander wonder Wender Wunder [dreh](dreh) turn  
 [𓅬](𓅬) Gunst ⇔ Glück ⇔ [Kalika](https://en.wikipedia.org/wiki/Kali) ⇔ [𓎟](𓎟) @ 𓎡 @ Samarra  qed!?  
 𓋴 𓏠 𓈖 𓅭 gamnsen(goose) ⇔ 𓋴 GammaDion 卍 ⇔ 𓊹𓇳 ⇔ Summer  
 𓆂𓅿𓆀𓁷 Svantevit ⇔ 四面神 Simianshen 四卐申占shēn 𓋹单  

@@ -1,1 +1,1 @@
-[[𓌨]] vs [[center]]  
+[𓌨](𓌨) vs [center](Center)  

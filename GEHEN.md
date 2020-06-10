@@ -1,2 +1,1 @@
-see [[gir]] [[gene]] [[con]] [[goto]]  
-
+see [gir](gir) [gene](gene) [con](CON) [goto](goto)  

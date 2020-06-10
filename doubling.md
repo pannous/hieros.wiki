@@ -2,11 +2,11 @@ It appears that the duplication of letters served to indicate full/prolongued/sp
 
 Unlike German, which has a similar rule, the whole word or syllable is repeated, not just the vowel.  
 
-𓈖 𓆑 𓈖 𓆑 𓈖 𓍢  unwind 𓆑𓈖[[𓊡]] [[𓍬]] vs nvnvn 'unroll'  𓆑𓏲𓏏𓊡  
+𓈖 𓆑 𓈖 𓆑 𓈖 𓍢  unwind 𓆑𓈖[𓊡](𓊡) [𓍬](𓍬) vs nvnvn 'unroll'  𓆑𓏲𓏏𓊡  
 𓎡 𓏏 𓎡 𓏏 quiet!  quuiieet vs cutcut / chute.chute  
 𓃀 𓂋 𓃀 𓂋 𓊮||boil|boil vs burn  
 
-somehow this doubling also encourages a 'ti'/'[di](dual)' syllable :  
+somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :  
 𓈖 𓆓 𓊃 𓆓 𓊃 𓊮||burn|incendiar ?  
 𓈖 𓇋 𓈖 𓇋 Greeting! namasTe na.du  
 𓈖 𓊪 𓈖 𓊪 𓏏 𓋳||hem|Naht  

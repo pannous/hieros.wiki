@@ -1,9 +1,9 @@
 https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian  
 
 Rang/range = color  
-see rank/[[race]]  
+see rank/[race](race)  
 
-rəng reňk renk rengarenk 𐭫𐭭𐭢‎ (rang) রং (rông) رنگ‎ (rang)  
+rəng reňk renk rengarenk 𐭫𐭭𐭢‎ (Rang) রং (rông) رنگ‎ (Rang)  
 ... orange naranga tauranga ኣረንጓዴ (ʾarängʷade) = har'ranga=green ⇔ hari<sari<sahari<gari<kari>kaji...  
 
 වර්ණ (varṇa) <<  
@@ -16,9 +16,9 @@ well attested color words:
 𓎡 𓄿 𓅱|carun|GREEN/GRÜN|grün ⋍ gwyrdd@cym ⋍ verd  
 
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
-𓐍 graun Green color chlora [[𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍]]  
-[[𓐍]] gray grau char kara  > color kala كحال‎ хура chrome  
-[[𓆎]] kharma chrome chemie 𓆏 nigra qerner שְׁחֹרָה‎ sh'khorá vs أَسْوَد‎ ʾaswad schwarz ash-[[white]]  
+𓐍 graun Green color chlora [𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍](𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
+[𓐍](𓐍) gray grau char kara  > color kala كحال‎ хура chrome  
+[𓆎](𓆎) kharma chrome chemie 𓆏 nigra qerner שְׁחֹרָה‎ sh'khorá vs أَسْوَد‎ ʾaswad schwarz ash-[white](white)  
 𓐍 grau ≠ chrome chroma carne(skin/meat) 黒 kuro 灰色 haiiro hēi  
 𓎡 carun Green  
 𓎟 calla 𓎡 chlor color (green)  
@@ -59,9 +59,9 @@ well attested color words:
 𓆓 Djungelb jaune (yellow) 𓆑  
 𓄝 shot ⇔ scot?  (vs 𓄛𓄜 ??)  
 
-𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン [[charm]] 🔴⚫ Kirsch-Rot  
-𓂓 kar Körper-Rot [[𓆣]] 𓂓 καρκίνος 🦀  
-𓇳 [[red]] sun-rad 🔴  vs 🌞 Sára/sary@Turk,Ural,Sem > žǎlt > geld  
+𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン [charm](charm) 🔴⚫ Kirsch-Rot  
+𓂓 kar Körper-Rot [𓆣](𓆣) 𓂓 καρκίνος 🦀  
+𓇳 [red](red) sun-rad 🔴  vs 🌞 Sára/sary@Turk,Ural,Sem > žǎlt > geld  
 𓍃 Schlitten tan den = oxi ⋍ 赤 aka rot⇔not  
 𓂝 dan 丹 tan tain dar der(red)  
 𓂧 dar der(red) ^^  

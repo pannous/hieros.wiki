@@ -1,15 +1,15 @@
-[𓏏](𓏏) Dell/Tell [[dual]]  
-[Δ](Δ) deltal  
+[𓏏](𓏏) Dell/Tell [dual](Dual)  
+[Δ](δ) deltal  
 [𓇮](𓇮) dorn / thorn  
-[𓏙](𓏙) Diu / [[Ding]]ir / Don™ ⇔ [𓂞](𓂞) dar [[dual]]  
+[𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [𓂞](𓂞) dar [dual](Dual)  
 [𓉴](𓉴) pyramidon  
-[𓂧](𓂧) δar dast[[𓂞]] Daumen [[dual]]  
-[[𓆓]] Djungle 𓆔 Dschlange  
-[[𓈋]] [[Dual]] Tal 𓈌 𓏏  
+[𓂧](𓂧) δar dast[𓂞](𓂞) Daumen [dual](Dual)  
+[𓆓](𓆓) Djungle 𓆔 Dschlange  
+[𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏  
 
 🌙 TAL 달 tal タta 多 duor dyear 月 yuèri 曰yuē 日rì  于 Yú  
-☽ tal tell 𓇹 𓇺 [[dual]] 𓈋  
-多 MunDuo 🌗 a[Mount](Menge) [[𓇹]] 𓇺  🌑🌒🌓🌔🌕🌖🌗🌘🌙🌚🌛 🌜[[𓇸]][[𓇷]]  
+☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋  
+多 MunDuo 🌗 a[Mount](Menge) [𓇹](𓇹) 𓇺  🌑🌒🌓🌔🌕🌖🌗🌘🌙🌚🌛 🌜[𓇸](𓇸)[𓇷](𓇷)  
 歹 dai = die  
 +D a'Dagger Dolch  🗡 ᛞ Δ Ⲇ	*dagaz Day  
 𐀅 DA TA ト TO ㅅ tho = but ⺊卜 DI/BI:DIVINE DE¬BÙ 不  
@@ -84,7 +84,7 @@ S10	𓋜	mDH
 S11	𓋝	wsx	wreath breadth breast-collar/Kette  
 S15	𓋣	THn	cherno = radiant  
 S19	𓋨	sDAw	seal? -  
-S23	𓋬	dmD	thematic Mathematik		(Ma)TheMaThi[k]  
+S23	𓋬	dmD	thematic Mathematik		(ma)TheMaThi[k]  
 S26	𓋯	Sndyt  
 S3	𓋓	dSrt  
 S41	𓌁	Dam  

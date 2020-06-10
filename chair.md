@@ -1,9 +1,9 @@
-𓎛 𓊨 𓏏 𓆱 chair < cadira > [[sit]]  θᾶκος sthâkos Stuhl
+𓎛 𓊨 𓏏 𓆱 chair < cadira > [sit](sit)  θᾶκος sthâkos Stuhl
 𓊨 qursi chair Stuhl стол
-𓊨 qari stand [[𓊢]][[𓊾]]
+𓊨 qari stand [𓊢](𓊢)[𓊾](𓊾)
 𓊨 [qur](kur) Stätte
 
-chair [[wanderword]] :
+chair [wanderword](Wanderword) :
 
 Albanian: karrige (sq) 
 Arabic: كُرْسِيّ‎ m (kursiyy)
@@ -14,10 +14,10 @@ Indonesian: kursi (id)
 крэ́сла n (krésla)
 Brunei Malay: kerusi
 Bengali: চেয়ার (cear), কুরসি (kursi)  কেদারা (kedara),  
-Catalan: cadira (ca) f <> cdor stor stur stuhl ?
+Catalan: cadira (ca) f ⇔ cdor stor stur stuhl ?
 Breton: kador (br) f
 Kikuyu: gete
-Cornish: kador f <> 
+Cornish: kador f ⇔ 
 Melanau: keresik
 Syriac: ܟܘܪܣܝܐ‎ m (kursəyā)
 Kannada: ಕುರ್ಚಿ (kn) (kurci)
@@ -25,9 +25,9 @@ Galician: cadeira (gl) f
 Dalmatian: catraida f
 Friulian: cjadree f, čhadree f
 French: chaise (fr) f, 
-Hebrew: כיסא \ כִּסֵּא‎ (he) m (kisé) <> Kissen cushion
+Hebrew: כיסא \ כִּסֵּא‎ (he) m (kisé) ⇔ Kissen cushion
 Irish: cathaoir
-Italian: sedia <> sit
+Italian: sedia ⇔ sit
 Kurdish: kursî (ku) f, sendelî 
 Lao:  ເກົ້າອີ້ (kao ’ī)
 Latgalian: krāslys
@@ -42,14 +42,14 @@ Telugu: కుర్చీ (te) (kurcī)
 Tajik: курсӣ (tg) (kursī), курси (kursi)
 
 
-[[𓀔]] chird:child
-[[𓀖]] chard
-[[𓀼]] Ammon
-[[𓀻]] cinnamon
-[[𓀻]] 𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 special
-[[𓀼]] #Spsi sess sit 
-[[𓁖]]
-[[𓃢]] sith Sethi [[𓃣]]
+[𓀔](𓀔) chird:child
+[𓀖](𓀖) chard
+[𓀼](𓀼) Ammon
+[𓀻](𓀻) cinnamon
+[𓀻](𓀻) 𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 special
+[𓀼](𓀼) #Spsi sess sit 
+[𓁖](𓁖)
+[𓃢](𓃢) sith Sethi [𓃣](𓃣)
 
 cadira cdor stor stur stuhl sitlet?
 Czech: židle 
@@ -67,10 +67,10 @@ Kurdish: sendelî
 Turkish: sandalye (tr)
 Tajik: сандали (sandali)
 
-ⲑⲣⲟⲛⲟⲥ 	 🇬🇷 m. seat, chair, throne, chair of state <> kurion krönig
+ⲑⲣⲟⲛⲟⲥ 	 🇬🇷 m. seat, chair, throne, chair of state ⇔ kurion krönig
 
 ⲧⲟⲧⲥ m (tots) totze ha eareth phruit
 
 椅子 (zh) (yǐzi) hin-sit
 
-[[𓊪]] [[𓌈]] 𓆓 𓅱 chair ~podest
+[𓊪](𓊪) [𓌈](𓌈) 𓆓 𓅱 chair ⋍podest  

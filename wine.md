@@ -6,7 +6,7 @@ The earliest evidence of a wine production facility is the Areni-1 winery in Arm
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Word_for_Wine_in_European_languages.svg/1465px-Word_for_Wine_in_European_languages.svg.png)  
 
-wine/vine *ɣwin gewinde *ɣun- ('to bend') [[gon]] 𓐝 ⇔ gyr:[krumm](https://en.wiktionary.org/wiki/cromlech) 𓎛𓄿𓈗!  
+wine/vine *ɣwin gewinde *ɣun- ('to bend') [gon](gon) 𓐝 ⇔ gyr:[krumm](https://en.wiktionary.org/wiki/cromlech) 𓎛𓄿𓈗!  
 
 All these theories place the origin of the word in the same geographical location, Trans-Caucasia, that has been established based on archeological and biomolecular studies as the origin of viticulture.  
 
@@ -17,9 +17,9 @@ wine @ Pian : Kaspian/Kurbain/UrBan/Van … river/region Semitic (*wayn; Hebrew 
 𓇋 𓂋 𓊪 𓇭||wine @ yard  
 𓇋 𓂋 𓊪 𓏉||wine|färbh, ripe, Rebe / ƒirp, sirup @ Arab ++  
 𓇋 𓂋 𓊪 𓏊 𓏥||wine|şarap ⇔ Karaffe !! / irvine / fairbene ⲛⲉϩⲃⲁⲗ  
-𓇋 𓂋 𓊪 𓏉||wine|[[𓆅]]hirp: Herb, färbh, ripe, Rebe sirup@Arab ++ şarap@Turk … scHerbe@Karaffe  
+𓇋 𓂋 𓊪 𓏉||wine|[𓆅](𓆅)hirp: Herb, färbh, ripe, Rebe sirup@Arab ++ şarap@Turk … scHerbe@Karaffe  
 𓇋 𓂋 𓊪 𓏉||wine| ⇔ 𐀕𐀶𐀺 𐄀 𐀚𐀺 "in-mouth-of" !? 𐀚𐀺 newo:new-wine !?  
-𓐝 𓏤||form, shape| ⇔ [[𓆣]] sarap = wine!!  
+𓐝 𓏤||form, shape| ⇔ [𓆣](𓆣) sarap = wine!!  
 𓋴 𓏌 𓎸||wine| ŝurb: ŝ-r-p @ Semitic = drink (of Pelusium)  
 𓎛 𓄿 𓈗||(type of) wine|Herb scHerb śarap: slurp / ŝ-r-p @ Semitic = drink  
 𓎛 𓄿 𓇋 𓇋 𓋳||be naked| ⇔ gym ⇔ gvine ⇔ nabiidh = ver¬bieten! ⲛⲉϩⲃⲁⲗ ↔ ⲛⲉϩⲃⲏⲗ haram⇔Hai(ked)  

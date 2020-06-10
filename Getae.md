@@ -4,11 +4,11 @@
 **Geten** und **Trauser** sind die wichtigsten Stämme dieses Volkes, deren Philosophen sich einzig den Griechen messen können.  
    Herodotes citation needed  
 
-𓐍𓂧𓊛 [[North]] ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
+𓐍𓂧𓊛 [North](north) ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
 Kurd | Kelt | Gauls | Celts | 𓅻Goth | Ghat | Hatti⋍Hittite | Gudea | Gutes | Geats  
-We postulate that all these ethnics are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [[PIE]], with the exception of some Island-celts.  
+We postulate that all these ethnics are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [PIE](PIE), with the exception of some Island-celts.  
 
-𓄂𓃠𓃬𓃒𓃾𓄀 The earliest evidence of **cattle herding** in south Asia comes from the Indus River Valley site of [[Mehrgarh]] and is dated to 7,000 YBP.  
+𓄂𓃠𓃬𓃒𓃾𓄀 The earliest evidence of **cattle herding** in south Asia comes from the Indus River Valley site of [Mehrgarh](Mehrgarh) and is dated to 7,000 YBP.  
 
 "Die **Thraker** sind nach den Indern das größte Volk"  
       Herodotes Terpsichore (5. book 3. paragraph page 410)  
@@ -26,14 +26,14 @@ Being a very 'philosophic' people and in possession of chariots, we can infer th
 To the English 'barbarian' depiction:  
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Trak_peltasta.jpg)  
 
-The above image reveals one important ethnic marker: The smurf-hat which can be traced via the [[Oxus]] to the [[Xia]] dynasty, similar in shape to the white crown 𓋑  
+The above image reveals one important ethnic marker: The smurf-hat which can be traced via the [Oxus](Oxus) to the [Xia](Xia) dynasty, similar in shape to the white crown 𓋑  
 
 The borders of this people are depicted much too small on wikipedia, given that they were almost as populous as the Hindi and the density of their cities can't have been much higher than say the Persians'.  
-There might be other markers, if we can trust Herodotes and Egyptian depictions of [[race]]s: Tatoos, body height, often red/blond hair, chariots, birds on ships, kurgans, and others.  
+There might be other markers, if we can trust Herodotes and Egyptian depictions of [race](race)s: Tatoos, body height, often red/blond hair, chariots, birds on ships, kurgans, and others.  
 
 Herodotus calls the Geti of Muntenia, Moldavia and the North of Bulgaria as well as the Dacians of the Carpathian Mountains "the bravest and the justest of all the Thracian tribes."  
 
-Several scholars, especially in the Romanian historiography, posit the identity between the Getae and their westward neighbours, the [[Dacians]]. Dutch ⋍ Deutsche ⋍ Gothen ⋍ Getae.  
+Several scholars, especially in the Romanian historiography, posit the identity between the Getae and their westward neighbours, the [Dacians](Dacians). Dutch ⋍ Deutsche ⋍ Gothen ⋍ Getae.  
 
 Customs of the Getae 500BC:  
 They consider themselves ἀθανατίζοντες 'unsterblich'.  
@@ -41,16 +41,16 @@ Verkaufen Kinder in die Fremde (**Sklaverei**! Slaven Sklaven)
 **Frauenkauf** von Eltern für hohen Preis  
 Vornehme **tätowieren** sich  
 Krieg und Raub größte Ehre  
-Einzige Götter Ares ([[Mars]]), [[Dionysos]] und [[Artemis]]  
-Verehrung von [[Hermes]], "von ihm abstammend".  
+Einzige Götter Ares ([Mars](Mars)), [Dionysos](Dionysos) und [Artemis](Artemis)  
+Verehrung von [Hermes](Hermes), "von ihm abstammend".  
 
 Ausstellung von Verstorbenen bis **drei Tage nach Tod**  
 Dann Leichenschmaus an **Grabhügel** mit **Kampfspielen**  
 Preise für Zweikämpfer  
 
 
-Nördlich von Thrakern = "Terra Inkognita" (Geheimhaltung) 'gehört den Bienen'.  ([[𓆤]] HorNeith symbol of North).  
-Jenseits des Istros (Danube) endlose Öde, dort leben **Sigynner** mit **medischer** Kleidung. Zigeuner Pferde zottig, schwache schnelle Ponnies vor Wagen. Land der Sigynner reicht nah an die (V)Eneter an der Adria. Wollen aus [[Medien]] stammen (confirmed now and clothes). Sigynner heißt Krämer bei den Ligyern, Lanze bei den Kypriern (German).  
+Nördlich von Thrakern = "Terra Inkognita" (Geheimhaltung) 'gehört den Bienen'.  ([𓆤](𓆤) HorNeith symbol of North).  
+Jenseits des Istros (Danube) endlose Öde, dort leben **Sigynner** mit **medischer** Kleidung. Zigeuner Pferde zottig, schwache schnelle Ponnies vor Wagen. Land der Sigynner reicht nah an die (V)Eneter an der Adria. Wollen aus [Medien](Medien) stammen (confirmed now and clothes). Sigynner heißt Krämer bei den Ligyern, Lanze bei den Kypriern (German).  
 "Dessen Küste machte Megabazos den Persern untertänig"  
 
 **Sesostris** unterwarf in Europa Skythen und Thraker. Weiter kam Heer wohl nicht, denn in deren Lande sieht man solche **Säulen** noch, weiterhin aber nicht mehr.  

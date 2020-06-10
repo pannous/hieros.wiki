@@ -1,4 +1,4 @@
-[[𓐎]]𓏥 [[bane]] bệnh бин (bin) बीमार (hi) (bīmār) بیمار‎  (bimâr), бемар (bi͡əmar) 病 bìng vs bien 邴 beteg bad больно́й (ru) (bolʹnój), 病気 (ja) (びょうき, byōki)  
+[𓐎](𓐎)𓏥 [bane](bane) bệnh бин (bin) बीमार (hi) (bīmār) بیمار‎  (bimâr), бемар (bi͡əmar) 病 bìng vs bien 邴 beteg bad больно́й (ru) (bolʹnój), 病気 (ja) (びょうき, byōki)  
 
 𓏠 𓈖 𓅪  𓏥 pain plane бо́лен (bólen)  
 𓏠 𓈖 𓅪  𓏥 pain ⇔ sick = نەخۆش‎ nexoş ⲛⲁⲕϩⲓ pains  
@@ -26,7 +26,7 @@
 
 𓃀||bane| ⋍ Bein ⋍ 'Fluch,Last' @ DE  
 𓅱 𓃀 𓈖 𓏌 𓌙 𓉐||⋍wound|←++ bane, pain  
-𓇋 [[𓉔]] 𓐎 𓅪||pain|ache-pain  
+𓇋 [𓉔](𓉔) 𓐎 𓅪||pain|ache-pain  
 𓄿 𓉔 𓐎 𓅪||pain|ache  
 𓅱 𓐍 𓂧 𓏜||be painful, suffer, endure, be patient with|ached  
 𓈖 𓊃 𓊪 𓅱 𓌪 𓏥||wounds| 𓈖𓊃 vnds 𓊪𓅱 pain?  

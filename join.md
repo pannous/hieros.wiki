@@ -1,1 +1,1 @@
-[[add]] [[and]] [[con]] [[kin]]  
+[add](add) [and](and) [con](CON) [kin](kin)  

@@ -1,8 +1,8 @@
-[[mb]] [[𓅱]][[𓅓]]  
+[mb](mb) [𓅱](𓅱)[𓅓](𓅓)  
 
 Most ambivalent character: 𓅓 "baromfi"@Hungarian  
 
-𓂋 𓏠 𓈖 𓂢 𓈇||side, half| [[ambi]]ent 面/边 mian/bian
+𓂋 𓏠 𓈖 𓂢 𓈇||side, half| [ambi](ambi)ent 面/边 mian/bian
 
 G17    	𓅓 AMBU bum@PERS بُومَة‎ būma@SEM! ܒܘܡܐ բու bu ბუ bu buwo būbō@Lat baýguş পেচক  
 G17    	𓅓 AMBI pecôk = mingok  𓅓𓅓lost? घूघू ghūghū-AMBY кукумау κουκουβάγια BIG/MINI  
@@ -11,7 +11,7 @@ Theory:
 Around Göbekli, three cultures and said :  
 * mpa=father mbat=mother (t as feminine) Semitic => ma=father pa=mother @Caucasian  ‎m𓌸pa> 𐤀𐤁‎ (ʾb) um.pa!  
 * mbat=father mbata=mother (a as feminine) Semitic => Arab (see below) Shem=>Ham  እባት m ʾəbat => 𒀜 abu ‎  
-* pata=father mata=mother (mb split) Japhet ([[PIE]])  
+* pata=father mata=mother (mb split) Japhet ([PIE](PIE))  
 
 Father with M : Hausa:mahaifi motua/tamai@Malay…  
 
@@ -34,4 +34,4 @@ Father with M : Hausa:mahaifi motua/tamai@Malay…
 必 bi Bee 必 mi miel 蜜 Hummel
 比 bi wie misma
 
-木剌由 (Bok-la-yu or Mok-la-yu)
+木剌由 (Bok-la-yu or Mok-la-yu)  

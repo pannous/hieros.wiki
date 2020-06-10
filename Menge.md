@@ -6,7 +6,7 @@ mostly M+N Mengen:
 [𓏠](𓏠) 門 mén plural see [Gypsies](Gypsies) or below  
 [𓏠](𓏠)  Menge manche many Maß Maat math Mathematik salaMander[𓆈](𓆈)  
 [𓏠](𓏠)  mânâ ܡܢܐ‎  manû = 𐎎𐎐𐎚 mnt AMOUNT / count = [għadd](cut) ⋍ cut⇔cattle Q.E.D.  
-[[𓋳]] [[gar]]ment gameⁿ
+[𓋳](𓋳) [gar](gar)ment gameⁿ
 [𓉻](𓉻) men 𐎎𐎐𐎋=manche much macha μακεδνοι mega 𒋰𒈫 MIN 门 門 mén zusammen -en  
 [𓇺](𓇺) mond moon months 𓇹 mount mound mountain mont  ⇔ mines menes?  
 [𓏶](𓏶) 'M' medi mitte middle metric measure manger mangel mast++ minus-- [𓅓](𓅓)[𓃺](𓃺)  
@@ -159,8 +159,8 @@ ManGauls монгол#Mongolian 蒙古 měnggǔ
 монг (mong, “brave”). ↔  
 
 
-POLY ⇔ [[bird]]  
-Sanskrit: बहु bahu ⇔ [[bird]]  
+POLY ⇔ [bird](bird)  
+Sanskrit: बहु bahu ⇔ [bird](bird)  
 Romansch: bler  
 ∑summen remainder [𓏠](𓏠)𓈖𓏛  
 
@@ -171,4 +171,3 @@ Romansch: bler
 1.ps 	|me kerav| 	a[men](men) keras  
 2.ps 	|tu keres| 	tumen keren  
 3.ps 	|jov kerel| 	jon keren  
-

@@ -17,4 +17,3 @@ Shindia:
     Kshatriyas: rulers, warriors and administrators. ⇔ kshar xerxes?  
     Vaishyas: agriculturalists and merchants.[6] ⇔ vache  
     Shudras: laborers and service providers. ⇔ Schund?  
-

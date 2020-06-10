@@ -4,7 +4,7 @@ https://en.m.wiktionary.org/wiki/Category:Akkadian_lemmas
 
 Just as the latin alphabet was not merely used to write the latin language, Akkadian was used to wright foreign languages as well, including Elamite and Hittite.  
 
-The Akkadian syllabary and the Egyptian proto-[[alphabet]] converged to the first known true alphabet in [[Ugaritic]] about 1400BC.  
+The Akkadian syllabary and the Egyptian proto-[alphabet](Alphabet) converged to the first known true alphabet in [Ugaritic](Ugaritic) about 1400BC.  
 
 ically by the tip of the stylus. The signs exemplary of these basic wedges are  
 
@@ -22,7 +22,7 @@ D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ double𒋰|𒀸àš 𓈖ina 𓂋rù/rum
 E|[𓇋](𓇋)|𒂊|hay/say vs 𓆑 |𒂍Heim/hall/hill(levee) (p)hort𓉐 ⇨ 𓉔 H/Pr  
 F|[𓇋](𓇋)[𓆑](𓆑)|𒉺𒄿| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
 G|[𓎼](𓎼)[𓐍](𓐍)|𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
-Ĝ|[[𓎡]][[𓍢]]|𒂷|ego icke|me,mine see c⋍𓍿⋍𒄑 𒂵 GA 𒂆 𒆷  
+Ĝ|[𓎡](𓎡)[𓍢](𓍢)|𒂷|ego icke|me,mine see c⋍𓍿⋍𒄑 𒂵 GA 𒂆 𒆷  
 h|[𓉔](𓉔)|𒂍| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
 I|[𓇋](𓇋)  |𒄿| fia5|  
 J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear  
@@ -33,7 +33,7 @@ M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather|flow/land +-
 N|[𓈖](𓈖)|𒈾|nun/naur|navi/fish| 𒀸ina/as/del/rum  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒|raus  
 P|[𓊪](𓊪) |𒇥𒁀⋍𒀊| PÚ bù PÙ BA⋍AB(u) 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph  
-Q|[𓏘](𓏘)|𒋡 𒌒 𒆪 𒌆| (q)up| qvart 𒆠 [[KUR]]u 𒌷 qaqqaru 𒇥 quell/pool  
+Q|[𓏘](𓏘)|𒋡 𒌒 𒆪 𒌆| (q)up| qvart 𒆠 [KUR](kur)u 𒌷 qaqqaru 𒇥 quell/pool  
 R|[𓂋](𓂋)|𒊑|à:Ort rad𒋥𓊖 |reich:give 𓂋⋍𒊑 rib!  
 S|[𓋴](𓋴)|𒋙 𒋗| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
 T|[𓏏](𓏏) |𒁹| tish/dash|𐎚 𒋙 𒀹 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as 𒈦𒄘𒃼=Tigris  
@@ -56,7 +56,7 @@ SHAR|𓐍|𒊹|schwarz kara gray color|black a’swat
 SHE||𒊺|Seggen| grain / barley  
 še'um||𒊺|December/Februar 10/2=12th month |Schwämmer  
 SUM||𒋧|schwarm 10*10=100 swim|garlic *θūm Don:give  
-IMIN|[[𓏠]]|𒅓|Gemenge|семн[[7]][[8]]восемн 𒈫  
+IMIN|[𓏠](𓏠)|𒅓|Gemenge|семн[7](7)[8](8)восемн 𒈫  
 GU,GUD|𓄱𓃒|𒄞𒌌|cow/cattle/goat/aged|𒄞 alpu ⇔ 𒁉BIr  
 AB|𓃓|𒀖|cow|apis al'pha bull!?  
 iBURU|𓃔|𒀫|calf|  𓇋𓃀𓃔iBara 𐎛𐎁𐎗 Hüpfer ỉbr 𒁇⇔𓃀 𓄑𓊃𓃔  
@@ -65,13 +65,13 @@ Mar/BURU|𓃒𓃓|𒀭𒀫𒌓Marduk Baal |𐎛𐎁𐎗 ỉbr>alpha hyper-bull +
 TA|𓃒𓃓|𒋫|Taur|Stier bull  
 Ultu||𒋫|Ultima from/since|ištu  
 AK/AQ|𓀜𓀙|𒀝|act|do/ak duck? Decim? 10+8+m  
-KU(r)|𓎡?𓏘|𒌆|Letter K/Tug|  
+KU(R)|𓎡?𓏘|𒌆|Letter K/Tug|  
 BI|𓏊|𒁉|beer|𓎛𓈎𓏏𓏊 heqat 𒄞𓄱! ⇔ 𒉺 + 𒄞 Cow : GU = *Bull  ⋍ BI  𒄞 alpu!!  
-BI|𓏮|𒁉|beide 𓃀𓃀|[[2]] bi-[[dual]]  
+BI|𓏮|𒁉|beide 𓃀𓃀|[2](2) bi-[dual](Dual)  
 IB…EP|𓉔𐤁ב?|𒅁|oval? corner?|𓉐?  
 IG|𓉻|𒅅| Arc/daltur|door! 𓉿 *acha  
 U|𒌋|𒅇|Und/Oder|Aber! 𒁳⋍𓂝:grasp  
-BAG…PAK|[[𓅓]]|𒄷|bird|पखेरू pakherū papagei Bog.al>Vogel  
+BAG…PAK|[𓅓](𓅓)|𒄷|bird|पखेरू pakherū papagei Bog.al>Vogel  
 HU|[𓅱](𓅱)|𒄷|Huhn  
 mušen|[𓅓](𓅓)|𒄷|[Musen](Musen)  
 IN||𒅔|*nine! 9| bin Poseidon 𓊪𓋴𓆓 9  
@@ -103,10 +103,10 @@ GUD|𓃶|𒇇|goat/sheep|even ewe
 LU/MAS|𓃙𓃚|𒇻| Lämmers |𒇻⋍𒈦Mas sheep  
 UDU|𓃙𓃚|𒇻| (K)urdu? Goaty?|𒈦Mas+𒆸bock=sheep => 𒁳 DAB double  
 LU/UDU*2||𒇻𒇻𒁉|Lullubi|LU<Luwian/Hatti<UDU ?  
-ZA,sà,ṣa|[[4]]|𒍝𒐼|Zhar char cār (चार) qvart|four (Zahl?) SAR  
-MA|𓈗𓂣|𒈠|manu/ham⋍hand : and| 𒈦Mas⋍[Mus](Mus)-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma  
-MAḪ|[[𓌳]][[𓅱]]𓃬|𒈤|𒌨𒈤 Puma  
-lābu|[[𓌳]][[𓅱]]𓃬|𒊊|Löwe,lion|*labiʾ PIRIG⇔ (leo)[parther](parther)  
+ZA,sà,ṣa|[4](4)|𒍝𒐼|Zhar char cār (चार) qvart|four (Zahl?) SAR  
+MA|𓈗𓂣|𒈠|manu/ham⋍hand : and| 𒈦Mas⋍[Mus](MUS)-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma  
+MAḪ|[𓌳](𓌳)[𓅱](𓅱)𓃬|𒈤|𒌨𒈤 Puma  
+lābu|[𓌳](𓌳)[𓅱](𓅱)𓃬|𒊊|Löwe,lion|*labiʾ PIRIG⇔ (leo)[parther](parther)  
 ME|𓃹𓏶|𒈨|AM/BE𓃀 +++  
 mūšu|𓅓𓐍|𒈪|*maš- mid-night  
 šinā|𓌢|𒈫| ꜩwin|2 [MIN](MIN)| twin zwein kin ++   𐤔𐤍𐤌‎ 𐎘𐎐 תְּרֵין‎  
@@ -158,7 +158,7 @@ ištēn||𒁹| 1st|ersten ++| 𒀸AŠ 1𓏏
 GIM||𒁶|gim:comme=wie  
 DIŠ||𒁹|dash  
 pu||𒁍| pull|sír zieher| ++ full⇔long?  
-(q)up|[𓏘](𓏘)|𒋡 𒌒 𒆪| qvart corner cover | *qpvl 𒆠 [[KUR]] qaqqaru 𒇥 quell/pool <<  
+(q)up|[𓏘](𓏘)|𒋡 𒌒 𒆪| qvart corner cover | *qpvl 𒆠 [KUR](kur) qaqqaru 𒇥 quell/pool <<  
 DA/ṭa|𓏏𓇿|𒁕|𓇿Tau:line 𓇾tear 𓏛termi𓏥  | e.g. in (v)ad-da = father, dad ++  
 DAM/DOM||𒁮| dame/dom|spouse| 2.mutu  aššatu 𐎎𐎚  
 DARA4||𒁱| dashRed! |red++/wild+/sheep-?|  
@@ -234,7 +234,7 @@ Sankara?|𓋹|𒍟|Za*Kur square?|++
 ZÍZ||𒍩|emmer/wheat?|6?| work team?  
 ĝa|𓎡𓅱|𒂷|ego icke|me,mine|man,men[𒂷](𒂷)!  
 ZA|𓏏𓎡𓍿|𒍝|thy zain|your  
-RAŠ|[[𓈐]]|𒆜|road [[𓍯]][[𓏏]][[𓈐]][[𓈘]]|path 𒉽𒉽*pati  
+RAŠ|[𓈐](𓈐)|𒆜|road [𓍯](𓍯)[𓏏](𓏏)[𓈐](𓈐)[𓈘](𓈘)|path 𒉽𒉽*pati  
 PAP|𓇋|𒉽|papa/pater/abba𒀋/𒀊ab'|father𒉽 path𒉽𒉽 pod 𒉽𒄬  
 AB'|𓁷|𒀊|Opa/OBer/ObMann/official| Abdul?:  
 AB'|𓍏|𒀊|open(ing):window aptu|2. 𒀊=𒀋 abba : father  

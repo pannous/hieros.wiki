@@ -6,7 +6,7 @@ sense, scent, zünd, kindle 𓌢  θυμ
 (In)Senϩⲉⲛ  1.ϣⲟϩⲉⲛ 	 	m. incense (coptic)  
 (i)na-izi: incense('incense'+'fire').  
 
-[[𓊹]] [[𓌢]] [[𓏏]] [[𓂋]] [[𓆴]] [[𓈒]] [[𓏥]]  
+[𓊹](𓊹) [𓌢](𓌢) [𓏏](𓏏) [𓂋](𓂋) [𓆴](𓆴) [𓈒](𓈒) [𓏥](𓏥)  
 
 𓌢  𓏏  𓂋  𓆴  
 𒆪 𒌓 𒊑 𒉏  

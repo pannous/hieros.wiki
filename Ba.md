@@ -30,12 +30,12 @@ Often conflated with
 吧 ba! basta  
 
 𓈎 𓃀 𓎛 𓅂 халлаан ciel soul/sky?  
-𓈎 𓃀 𓎛 𓏂 𓈗 sky Kübeln⇔Gießen:[[Gott]]  
+𓈎 𓃀 𓎛 𓏂 𓈗 sky Kübeln⇔Gießen:[Gott](Gott)  
 𓈎 𓃀 𓎛 𓅱 𓏁 𓅭 𓏥 𓈉 καπνός kapnós : smoke  
 
 smoke: Rauch rook rosi  
 smoke: pume fume palak ბოლი boli пушек pušek (Pust?)  (pyro⇔tyr) θυμός thymós (θ:pt<part) Sumerian: ibi⋍𓅽  
-smoke: Dunst θυμός thumós Sanskrit धूम dhūmá dým dúañ 𐌳𐌰𐌿𐌽𐍃 (dauns) שן‎[[ע]] dusn dust дуд dud тӱдӱн tüdün…  
+smoke: Dunst θυμός thumós Sanskrit धूम dhūmá dým dúañ 𐌳𐌰𐌿𐌽𐍃 (dauns) שן‎[ע](ע) dusn dust дуд dud тӱдӱн tüdün…  
 smoke: Sud suits д̌уд δud ^^ savu ⋍ soul  
 smoke: ashes עשן‎ ashán  
 
@@ -43,7 +43,7 @@ ash: 𓅽 Ba abo abew abu пепео pepeo пень pen popol lebu ფერფ�
 ash: 𓅽.ma भस्म bhasma fume > hamu 灰 huī 灰 はい, hai  
 ash: Asche 𐌰𐌶𐌲𐍉 azgōס vs אֵפֶר‎ éfer < τέφρα téphra  
 ash: Rauch राख rākh руьхъ rüq лах رَمَاد‎ ramād Ramadan?  
-ash: cool coals: күл kül чил (čil) xwelî خۆڵه‌مێش‎ xollemésh (Kurd)  
+ash: cool coals: күл kül чил (čil) xwelî خۆڵه‌مێش‎ xollemésh (KURD)  
 ash: Zunder cindra cendre @ Indra  ||| سَكَن‎ sakan? στάχτη stáchti noshamá ⇔ smoke?  
 
 roho / nafsi @Swahili  

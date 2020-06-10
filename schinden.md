@@ -37,5 +37,3 @@ schinden ⇔ hindern
 𓇉 𓄿 𓁶|occiput, back (of ear), behind, around|achter ƒ / hierher!  
 𓂋 𓇉 𓄿 𓁶|behind|rear++  
 𓇥 𓂋 𓀜|end (hunger), end up as, hinder, obstruct|cure!  
-
-

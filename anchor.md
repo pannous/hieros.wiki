@@ -1,4 +1,4 @@
-[[𓋹]] ankh  
+[𓋹](𓋹) ankh  
 ⚓ anchor  
 
 لنگر‎ langa / nanga / *anker / senker  

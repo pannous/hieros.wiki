@@ -1,1 +1,1 @@
-[[tattoos]] [[title]]  
+[tattoos](tattoos) [title](title)  

@@ -1,1 +1,1 @@
-Köter / Kläffer is a [[wanderword]] for dog, maybe derived from [[chien]]/kuon/quan/goun and [[Tier]]  
+Köter / Kläffer is a [wanderword](Wanderword) for dog, maybe derived from [chien](chien)/kuon/quan/goun and [Tier](Tier)  
