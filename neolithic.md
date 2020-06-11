@@ -1,7 +1,9 @@
+Many millenia after pottery was invented in East Asia, it made it's way to the Neolithic Revolution of the Middle East (probably via the Volga - Sibera corridor). [[𓃟]]
+
+
 First settlers (with pottery)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/European-middle-neolithic-en.svg/1400px-European-middle-neolithic-en.svg.png)  
-Pottery spread to stone-age cultures often in a non-disruptive way:  
+New genetic shows that the migration of agriculturalists from the Middle East reached Europe via Anatolia and mostly replaced old indiginous strains. Only rarely did pottery spread to stone-age cultures in a non-disruptive way:  
 https://en.wikipedia.org/wiki/Neman_culture  
-Probably induced by otherwise disruptive neighboring farmers!  
 
-Eventually the culture was overtaken by the Corded Ware culture and Globular Amphora culture.  
+Eventually the culture was overtaken by the [Corded Ware culture](https://en.wikipedia.org/wiki/Corded_Ware_culture) and Globular Amphora culture.  
