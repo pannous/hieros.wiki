@@ -18,6 +18,10 @@ Prime examples are the modern letters ע 'Ayin and ypsilon for which it is known
 [υ](υ) ypsilon and [ε](ε) epsilon  
 y'silence and e'silence (interestingly with 'p')  
 
+ˠypsilon (ɠyp-silent) e.g. gypsie  
+ˠepsilon (šep-silent) e.g. serpent [[𓆙]] ἑρπετόν > sepsis σήψ  
+
+
 The PIE 𓃀 'pode' is rendered as [paiyye](https://en.wiktionary.org/wiki/paiyye#Tocharian_B) in Tocharian_B.  
 𓂝 𓂋 𓏏 𓄒||jaw| erüü @ Mongolian: эрүү үү=yd  
 
