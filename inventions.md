@@ -1,3 +1,14 @@
+[Timeline_of_historic_inventions@wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
+[[paleolithic-inventions]]  
+[[neolithic-inventions]]
+Bronze Age on wikipedia is inprecise/outdated:
+Arsenic bronzes started earlier and in Anatolia, Caucasus, the Balkans.
+
+List of tools, inventions and techniques before the Neolithic:
+natural medicine, trade, long-distance transportation, obsidian, pigments, projectile points, stone-tipped projectile weapons, Glue, Clothing, Heat treating, Beads, paints, Funerals, burial, Toys, Harpoons, Beds, Artistic markings, Symbolism, counting, arrows, bow-and-arrow, needle, Weirs, traps, Digging tools, wood-working tools, Instruments: sticks, wood-drum, Instruments: didgeridoo < proto-flutes, flutes, Ground stone tools, AXE (different uses: weapon, tree cutting, wood-working), mines, Domestication (animal friends), Mortar and pestle, Weaving, Flute, Star chart, Rope, Instruments: strings, Phallus, Figurines, Ceramics, Bullroarer, Pottery, Dentistry, Stone-dagger, gourds
+
+Drums with alligator skins Neolithic China 5500–2350 BC.
+
 The pre-copper transfer of domesticated animals and plants needs further investigation.  
 
 The copper age came as one bag of new or refined inventions. Most had their beginnings a few thousand years later but only flourished under the central organization of copper kings:  

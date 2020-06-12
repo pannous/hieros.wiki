@@ -62,3 +62,5 @@ https://de.wikipedia.org/wiki/Kolchis
 Once a continental identity, the Goths later became the name of a very specific ethnic, just like the Dutch are specific even though in the big picture they belong to the much bigger *tewtéh₂ Teutonic branch (legendary Titans?):  
 
 The Geats (/ˈɡiːts/, /ˈɡeɪəts/ or /ˈjæts/)[1][2] (Old English: gēatas [ˈjæɑtɑs]; Old Norse: gautar [ˈɡɑu̯tɑr]; Swedish: götar [ˈjøːtar]), sometimes called Goths,[3] were a North Germanic tribe who inhabited Götaland ("land of the Geats")  
+
+Cotton @ Merhgarh
