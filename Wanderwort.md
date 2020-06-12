@@ -1,5 +1,5 @@
-Wandering loanword = Wanderwort ⋍
-Cultural trade word = Kulturwort
+Wandering loanword = Wanderwort ⋍  
+Cultural trade word = Kulturwort  
 
 http://en.wikipedia.org/wiki/Wanderwort, 18 Febr. 2007:  
 
@@ -22,11 +22,11 @@ some prominent examples are:
 𓇓 𓇗 sesame σησάμη שושמא‎ šūššmā שומשומא‎ šumššumā  Akkadian 𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ 👍  “oil plant” compound of 𒉌 (/šaman/, “oil”) and 𒌑 (/šammu/, “plant”). ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  🌣 ☼ Samas=Sun  
 [𓐍](𓐍)𓐍 [kara](𓐍) char-coal-gray/black ⇔  
 𓐍 [karon](𓐍) 𓎡𓄿𓅱 gray-green  
-[𓅬](𓅬) Ganter 𓋴𓏠𓈖𓅭 Gans Ganza Gwaz goose …
+[𓅬](𓅬) Ganter 𓋴𓏠𓈖𓅭 Gans Ganza Gwaz goose …  
 [𓄛](𓄛)[𓄜](𓄜) deer [der](der) θηρίον/Tier/deer/δέρμα/derma/עוֹר/тиреtire/leather  
 
 𓇋 𓃀 𓎛 𓄑 𓏤 ivory   𓇋:i 𓃀:bv 𓎛:hair 𓏤:y ibhairy⋍ivory  
-𓍋 𓃀 𓅱 𓌟 ivory  𓍋:e… 𓃀:bv 𓅱:wr [𓌟](𓌟):?
+𓍋 𓃀 𓅱 𓌟 ivory  𓍋:e… 𓃀:bv 𓅱:wr [𓌟](𓌟):?  
 𓋴 𓃀 𓂧 𓈒 𓏥 [schwarz](schwarz) سَوْدَاء‎ sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd  
 𓆓 𓈖 𓏏 dent / [zahn](https://en.wiktionary.org/wiki/tooth#Translations) Nager nga.chǐ[n] (tooth)  
 𓎼 𓎛 𓋴 𓃲 gazelle ⇔ gracil = غ ز ل‎ ḡ-z-l  
@@ -39,9 +39,9 @@ some prominent examples are:
 
 𓏉  
 
-Other wanderworts not attested in Egyptian: ? 
+Other wanderworts not attested in Egyptian: ?  
 𓌳𓍿𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  
- 
+
 
 "One of the characteristics of these  
 modern wandering words is that we can observe them rapidly spreading  
@@ -61,7 +61,7 @@ internationalisms, although some prefer to reserve the latter term for
 technical innovations from the 19 th and 20 th century only, such as  
 telephone, automobile and computer.  
 
-Suggested measurements:
+Suggested measurements:  
 
 Wanderworthyness shall be a weighted sum of these sub-heuristics:  
 
@@ -75,6 +75,6 @@ Percentage of related words **near identical** (inter)regionally to one [superro
 Percentage of related words usage **simmilar** (inter)regionally to one [superroot](superroot)  
 Percentage of related words usage **traceable** (inter)regionally to one [superroot](superroot)  
 
-Because of increased [leeway](leeway) to last categories should be weighted lowly and/or treated carefully.
+Because of increased [leeway](leeway) to last categories should be weighted lowly and/or treated carefully.  
 
 pod(leg)⇔boot⇔foot  

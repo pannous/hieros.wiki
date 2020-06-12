@@ -2,7 +2,7 @@
 
 Most ambivalent character: 𓅓 "baromfi"@Hungarian  
 
-𓂋 𓏠 𓈖 𓂢 𓈇||side, half| [ambi](ambi)ent 面/边 mian/bian
+𓂋 𓏠 𓈖 𓂢 𓈇||side, half| [ambi](ambi)ent 面/边 mian/bian  
 
 G17    	𓅓 AMBU bum@PERS بُومَة‎ būma@SEM! ܒܘܡܐ բու bu ბუ bu buwo būbō@Lat baýguş পেচক  
 G17    	𓅓 AMBI pecôk = mingok  𓅓𓅓lost? घूघू ghūghū-AMBY кукумау κουκουβάγια BIG/MINI  
@@ -31,7 +31,7 @@ Father with M : Hausa:mahaifi motua/tamai@Malay…
 𓈙 𓅓 𓏏||mother-in-law|Schwieger-Mutter świekra svokra svärmor sami மாமியார் māmiyār Schwéiermamm  
 𓈙 𓅓 𓏏||mother-in-law|Shem ⇔ Semit ?  
 
-必 bi Bee 必 mi miel 蜜 Hummel
-比 bi wie misma
+必 bi Bee 必 mi miel 蜜 Hummel  
+比 bi wie misma  
 
 木剌由 (Bok-la-yu or Mok-la-yu)  

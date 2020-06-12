@@ -1,2 +1,2 @@
-[Determinants](Determinants) 
+[Determinants](Determinants)  
 ZEW Zähleinheitswort  

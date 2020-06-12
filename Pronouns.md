@@ -95,7 +95,7 @@ Is it possible that Kartvelian languages belong to the same superfamily?
 Through intense contact, people of different genetical and linguistic background can adopt not just loanwords and [wanderwords](wanderwords) but even grammatical features. We propose that PIE and Semitic were both heavily influenced by the pioneers of the copper revolution, with their early centers in Varna and Maykop, Caucasia.  
 
 [𓏏](𓏏)[𓍿](𓍿) as th/c is forgivably cose to 'sh'  
-Also note the [pluralis maiestatis](https://en.wikipedia.org/wiki/Royal_we)​  
+Also note the [pluralis maiestatis](https://en.wikipedia.org/wiki/Royal_we)  
 We [𓅱](𓅱) 我  
 Dein 𓏏𓈖 𓍿[𓈖](𓈖) Shenǐ 你  
 

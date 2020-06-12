@@ -43,11 +43,11 @@ see [Bard](Ba) / [Musen](Musen) 🎝
 𓄿	A	Aar ὄρνις f (órnis), ὄρνεον n (órneon) éan Aorniǎo 鳥 鸟 นก nók  
 
 
-Gard|Sign|Phon|Mnemo
----|------|--|---
+Gard|Sign|Phon|Mnemo  
+---|------|--|---  
 G1	|[𓄿](𓄿)	|A	|Aar(eagle),air,aero AIR,ER,AR,A  
 G14	|[𓅐](𓅐)	|mwt	|Mutter, Mutti, mother  
-G16	|[𓅒](𓅒)	|nbty  | [Na](𓆙)ᵇ[ture](Tier)
+G16	|[𓅒](𓅒)	|nbty  | [Na](𓆙)ᵇ[ture](Tier)  
 G17	|[𓅓](𓅓)	|m	|Möwe IM MI(t) IN  
 G18	|[𓅔](𓅔)	|mm	|Musen  
 G2	|[𓅀](𓅀)	|AA	|Arier  
