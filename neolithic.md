@@ -1,4 +1,4 @@
-Many millenia after pottery was invented in East Asia, it made it's way to the Neolithic Revolution of the Middle East (probably via the Volga - Sibera corridor). [[𓃟]]
+Many millenia after pottery was invented in East Asia, it made it's way to the Neolithic Revolution of the Middle East (probably via the Volga - Sibera corridor). [𓃟](𓃟)
 
 
 First settlers (with pottery)  

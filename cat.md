@@ -4,4 +4,4 @@
 𓏇𓇋𓇋𓏏𓄛 Mietze Katze ￩ MiceCatch / [Muse](Musen)Catch  
 𓎡𓏏𓏏[𓅪](𓅪) cute CatFood & Tit[Mouse](Musen) (Meise)  
 
-𓏇𓇋𓇋𓏏𓄛 Mincat Maneki-neko (招き猫) [[manu]]
+𓏇𓇋𓇋𓏏𓄛 Mincat Maneki-neko (招き猫) [manu](manu)  

@@ -1,4 +1,4 @@
-[[inventions]] [wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)
+[inventions](inventions) [wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)
 
 Middle Paleolithic
 
@@ -54,4 +54,4 @@ game using spinning tops made from a rainforest gourd, beeswax, bark fibre and h
 Tents? and Houses?
 Early Signs of both before Gobekli Tepe: Stone circles as foundation/tent-poles?
 
-Hütte [[Hut]] comes from Hide!
+Hütte [Hut](Hut) comes from Hide!  
