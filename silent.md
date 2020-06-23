@@ -162,6 +162,6 @@ bht 𓇋
 
 ב might have had old connotation of 'by' < 'bin/bat' ⇔ 𓇋𓄿𓃀[𓊡](𓊡) pană 羽 > はね hane  
 
-ἕλιξ < Seil(ung?) sling Schleife γέλλιον : φραγέλλιον (Flegel flagella) flog
+ἕλι[[ξ]] < Seil(ung?) sling Schleife γέλλιον : φραγέλλιον (Flegel flagella) flog
 
 μάστιξ ⲙⲁⲥⲧⲓⲍⲭ ⲙⲁⲥⲧⲓⲍⲍⲟⲥ  lash whip, flog, scourge, rod <> martyre? mace
