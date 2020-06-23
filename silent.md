@@ -22,6 +22,7 @@ y'silence and e'silence (interestingly with 'p')
 ˠepsilon (šep-silent) e.g. serpent [[𓆙]] ἑρπετόν > sepsis σήψ  
 
 
+
 The PIE 𓃀 'pode' is rendered as [paiyye](https://en.wiktionary.org/wiki/paiyye#Tocharian_B) in Tocharian_B.  
 𓂝 𓂋 𓏏 𓄒||jaw| erüü @ Mongolian: эрүү үү=yd  
 
@@ -160,3 +161,7 @@ bvn 𓃀
 bht 𓇋  
 
 ב might have had old connotation of 'by' < 'bin/bat' ⇔ 𓇋𓄿𓃀[𓊡](𓊡) pană 羽 > はね hane  
+
+ἕλιξ < Seil(ung?) sling Schleife γέλλιον : φραγέλλιον (Flegel flagella) flog
+
+μάστιξ ⲙⲁⲥⲧⲓⲍⲭ ⲙⲁⲥⲧⲓⲍⲍⲟⲥ  lash whip, flog, scourge, rod <> martyre? mace
