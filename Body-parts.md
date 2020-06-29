@@ -2,7 +2,7 @@ Body parts are especially suitable to show the common origins or overlap of Semi
 
 Eyen عين‎ ʿayen  
 
-[Nose](https://en.wiktionary.org/wiki/nose/translations#Noun) nupsi  نيف‎ nīf پونز‎ ponz 𓆑 𓈖 𓆓 𓐩 𓂉  
+[Nose](https://en.wiktionary.org/wiki/nose/translations#Noun) nupsi  نيف‎ nīf •pe.noz پونز‎ ponz 𓆑 𓈖 𓆓 𓐩 𓂉  
 
 Wange [[𓅱]] 𓎼 𓄿 وَجْنَة‎ wajna ⲟⲩⲟⲛϫϥ  
 
