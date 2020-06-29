@@ -1,2 +1,2 @@
-[[𓍛]] 'Hermes' Meißel Mace
-[[𓌹]] hamour Hammer
+[[𓍛]] 'Hermes' Meißel Mace  
+[[𓌹]] hamour Hammer  
