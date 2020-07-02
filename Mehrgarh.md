@@ -2,7 +2,7 @@
 
 [Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh)@Wiki
 
-[Meluchha](https://en.wikipedia.org/wiki/Meluchha)@Wiki Sumer
+[Meluchha](https://en.wikipedia.org/wiki/Meluḫḫa)@Wiki Sumer Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠)
 
 early Cast Copper 4000BC  
 
