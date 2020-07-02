@@ -3,6 +3,10 @@
 [Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh)@Wiki
 
 [Meluchha](https://en.wikipedia.org/wiki/Meluḫḫa)@Wiki Sumer Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠)
+https://en.wikipedia.org/wiki/Magan_(civilization)
+
+https://en.wikipedia.org/wiki/Margiana 
+https://en.wikipedia.org/wiki/Merv Mary 
 
 early Cast Copper 4000BC  
 
