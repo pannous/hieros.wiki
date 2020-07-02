@@ -1,19 +1,7 @@
-[BMAC](https://en.wikipedia.org/wiki/BMAC)@Wiki Bronze Age civilization of Central Asia, dated to c. 2400–1900 BC with preceding  
 
-https://en.wikipedia.org/wiki/Andronovo 
 
 [Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh)@Wiki
 
-[Meluchha](https://en.wikipedia.org/wiki/Meluḫḫa)@Wiki Sumer Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠)
-https://en.wikipedia.org/wiki/Magan_(civilization)
-
-https://en.wikipedia.org/wiki/Margiana   
-https://en.wikipedia.org/wiki/Merv Mary @.    
-https://en.wikipedia.org/wiki/Murghab_River  
-
-early Cast Copper 4000BC  
-
-[Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh) Mehrgahr Mergahr Mehrgar  <?> [nagar](Nagar) ?  
 
 COPPERS before HARAPPA INDUS VALLEY!  
 The oldest known example of the lost-wax technique comes from a 6,000-year-old copper, wheel-shaped amulet found at Mehrgarh, Pakistan.[11]  Copper as early as Period IIB 5100BCE–**4800BCE**  
@@ -24,6 +12,23 @@ The oldest ceramic figurines in South Asia were found at Mehrgarh. They occur in
 
 It became a central hub for merchandise and [cowry](cowry) shells just after shells faded in importance in Varna.  
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/MET_2003_592_2_O.jpg/440px-MET_2003_592_2_O.jpg) compare early [swastika](swastika) plates.  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/MET_2003_592_2_O.jpg/440px-MET_2003_592_2_O.jpg)  
+ compare early [swastika](swastika) plates.  
 
 urn burials (4000⋍3300 BCE)  
+
+https://en.wikipedia.org/wiki/Merv Mary @.    
+https://en.wikipedia.org/wiki/Murghab_River  
+
+https://en.wikipedia.org/wiki/Margiana   
+
+[BMAC](https://en.wikipedia.org/wiki/BMAC)@Wiki Bronze Age civilization of Central Asia, dated to c. 2400–1900 BC with preceding  
+
+https://en.wikipedia.org/wiki/Andronovo 
+
+[Meluchha](https://en.wikipedia.org/wiki/Meluḫḫa)@Wiki Sumer Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠)  
+https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan
+
+early Cast Copper 4000BC  
+
+[Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh) Mehrgahr Mergahr Mehrgar  <?> [nagar](Nagar) ?  
