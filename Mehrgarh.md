@@ -1,5 +1,9 @@
-Meluchha@Sumer  see [Mergar](Mergar)  
-https://en.wikipedia.org/wiki/Mehrgarh  
+[BMAC](https://en.wikipedia.org/wiki/BMAC)@Wiki
+
+[Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh)@Wiki
+
+[Meluchha](https://en.wikipedia.org/wiki/Meluchha)@Wiki Sumer
+
 early Cast Copper 4000BC  
 
 [Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh) Mehrgahr Mergahr Mehrgar  <?> [nagar](Nagar) ?  
