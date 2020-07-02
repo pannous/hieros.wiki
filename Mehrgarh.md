@@ -29,6 +29,9 @@ https://en.wikipedia.org/wiki/Andronovo
 [Meluchha](https://en.wikipedia.org/wiki/Meluḫḫa)@Wiki Sumer Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠)  
 https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan
 
+https://en.wikipedia.org/wiki/Mleccha Indigenous Dravidian vs Arian
+
+
 early Cast Copper 4000BC  
 
 [Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh) Mehrgahr Mergahr Mehrgar  <?> [nagar](Nagar) ?  
