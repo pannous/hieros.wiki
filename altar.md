@@ -1,0 +1,22 @@
+𓊲  𓊳  𓊴 𓊰 𓊵 𓊯
+
+󴔫 𓏏 𓉐 𓏥||altar-chamber
+
+𓐍 𓆼 𓄿 𓅂||altar|
+
+𓏏 𓏤||altar| al𓏤TAR𓏏 
+
+𓊵 𓏤||altar|
+
+𓊵 𓏏 𓊪||altar| al'taphr > Tabel, Tafel
+
+𓊲 𓏏 𓏤||table
+
+𓌥 𓃀 𓅱 𓏪||altars?
+
+𓆩 𓏏 𓊯||altar| al Tar?
+𓆼 𓐍 𓏏 𓏏 𓊰||altar| …crete
+𓆼 𓄿 𓇋 𓇋 𓏏||altar |al tyr 𓏏𓇋𓇋𓄿 [[reversed]]
+
+𓄑 𓏏 𓊵||altar| <> [[set]] [[stand]]
+𓆼 𓄿 𓇋 𓇋 𓊯||altar|
