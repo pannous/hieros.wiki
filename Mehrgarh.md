@@ -17,10 +17,12 @@ It became a central hub for merchandise and [cowry](cowry) shells just after she
 
 urn burials (4000⋍3300 BCE)  
 
+
+Merv biggest merchant city in the Middle Ages
 https://en.wikipedia.org/wiki/Merv Mary @.    
 https://en.wikipedia.org/wiki/Murghab_River  
 
-https://en.wikipedia.org/wiki/Margiana   
+https://en.wikipedia.org/wiki/Margiana Marv
 
 [BMAC](https://en.wikipedia.org/wiki/BMAC)@Wiki Bronze Age civilization of Central Asia, dated to c. 2400–1900 BC with preceding  
 
