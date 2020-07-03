@@ -16,7 +16,7 @@
 
 𓆩 𓏏 𓊯||altar| al Tar?
 𓆼 𓐍 𓏏 𓏏 𓊰||altar| …crete
-𓆼 𓄿 𓇋 𓇋 𓏏||altar |al tyr 𓏏𓇋𓇋𓄿 [[reversed]]
+𓆼 𓄿 𓇋 𓇋 𓏏||altar |al tyr 𓏏𓇋𓇋𓄿 [[reverse]]
 
 𓄑 𓏏 𓊵||altar| <> [[set]] [[stand]]
 𓆼 𓄿 𓇋 𓇋 𓊯||altar|
