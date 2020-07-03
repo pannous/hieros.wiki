@@ -10,6 +10,8 @@
 
 𓊵 𓏏 𓊪||altar| al'taphr > Tabel, Tafel
 
+𓎛 𓎘 𓅱 𓊲 offering table|
+
 𓊲 𓏏 𓏤||table
 
 𓌥 𓃀 𓅱 𓏪||altars?
