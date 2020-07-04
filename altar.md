@@ -22,3 +22,6 @@
 
 𓄑 𓏏 𓊵||altar| ⇔ [[set]] [[stand]]  
 𓆼 𓄿 𓇋 𓇋 𓊯||altar|  
+
+![](https://user-images.githubusercontent.com/516118/86515880-98320c80-be1c-11ea-9dc1-b8b48c74272f.jpeg)
+𐌷𐌿𐌽𐍃𐌻𐌰𐍃𐍄𐌰𐌸𐍃 	 Hunsla.Städte 󳢻   󴟨 󴟩 󴟪 󴟫 󴟬 
