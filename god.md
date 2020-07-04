@@ -2,7 +2,10 @@
 
 𓊹 𓄤		the good God (gut & fair)  
 
-𓊹 ⲛⲟⲩϯ 	 	[pater](father) NOSTER ⲛⲟⲩⲧⲉ [[NATURE]] Nefer… Indra …
+𓊹 ⲛⲟⲩϯ 	 	[pater](father) NOSTER ⲛⲟⲩⲧⲉ Nefer Indra …
+[[𓅐]]𓊹 ⲙⲁⲥ.ⲛⲟⲩϯ 	  mother of god, Mother  ⲙⲁⲥ:Mother [[NATURE]] ⲛⲟⲩϯ 
+
+𐌼𐌰𐌲𐌰𐌸𐍃 Magd = virgin Maria Gottes 𐌲𐌿𐌸 
 
 [99 Names of God](https://www.joaoleitao.com/names-arabic/99-names-of-god/) in Arabic tradition
 
