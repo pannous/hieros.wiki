@@ -13,3 +13,6 @@
 𓍁 𓏏 𓈒 𓏥||fruit, seed, (in sense of offspring, posterity)| seed  
 
 𓏙 𓈎||fruit, fruit-tree(s)|Dattell   𓏙𓈎 makrone 
+
+𓂧 𓄿 𓃀 𓆳 Traube	'derb' Tropfen drop Tropen τροπή (tropḗ, “turning; solstice”) trope  “a manner, style, turn, way” *dʰrew- (“grind”) ? <>   
+𓂧 𓄿 𓃀 𓆳 cherryb <> [[sarap]] irp | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]
