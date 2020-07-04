@@ -1,12 +1,12 @@
 
 
-[Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh)@Wiki
+[Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh)@Wiki  
 
 
 COPPERS before HARAPPA INDUS VALLEY!  
 The oldest known example of the lost-wax technique comes from a 6,000-year-old copper, wheel-shaped amulet found at Mehrgarh, Pakistan.[11]  Copper as early as Period IIB 5100BCE–**4800BCE**  
 
-While there is a strong continuity between the neolithic and chalcolithic (Copper Age) cultures of Mehrgarh, dental evidence shows that **the chalcolithic population did not descend from the neolithic** population of Mehrgarh. "...lending credence to the suggested linguistic connection between the Elamite and Dravidic populations." Indians who are lactose-tolerant show a genetic pattern regarding this tolerance which is characteristic of the common European mutation, likely traveling **along the coast of the Persian Gulf** where other pockets of the same mutation have been found. The earliest evidence of **cattle herding** in south Asia comes from the Indus River Valley site of Mehrgarh and is dated to 7,000 YBP. 
+While there is a strong continuity between the neolithic and chalcolithic (Copper Age) cultures of Mehrgarh, dental evidence shows that **the chalcolithic population did not descend from the neolithic** population of Mehrgarh. "...lending credence to the suggested linguistic connection between the Elamite and Dravidic populations." Indians who are lactose-tolerant show a genetic pattern regarding this tolerance which is characteristic of the common European mutation, likely traveling **along the coast of the Persian Gulf** where other pockets of the same mutation have been found. The earliest evidence of **cattle herding** in south Asia comes from the Indus River Valley site of Mehrgarh and is dated to 7,000 YBP.  
 
 The oldest evidence for the drilling of human teeth in vivo was found in Mehrgarh 7,500 to 9,000 years ago. Advanced Medicine was part of the Neolithic package, and even has shamanic roots.  
 
@@ -20,20 +20,20 @@ It became a central hub for merchandise and [cowry](cowry) shells just after she
 urn burials (4000⋍3300 BCE)  
 
 
-Merv biggest merchant city in the Middle Ages
-https://en.wikipedia.org/wiki/Merv Mary @.    
+Merv biggest merchant city in the Middle Ages  
+https://en.wikipedia.org/wiki/Merv Mary @.  
 https://en.wikipedia.org/wiki/Murghab_River  
 
-https://en.wikipedia.org/wiki/Margiana Marv
+https://en.wikipedia.org/wiki/Margiana Marv  
 
 [BMAC](https://en.wikipedia.org/wiki/BMAC)@Wiki Bronze Age civilization of Central Asia, dated to c. 2400–1900 BC with preceding  
 
-https://en.wikipedia.org/wiki/Andronovo 
+https://en.wikipedia.org/wiki/Andronovo  
 
 [Meluchha](https://en.wikipedia.org/wiki/Meluḫḫa)@Wiki Sumer Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠)  
-https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan
+https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan  
 
-https://en.wikipedia.org/wiki/Mleccha Indigenous Dravidian vs Arian
+https://en.wikipedia.org/wiki/Mleccha Indigenous Dravidian vs Arian  
 
 
 early Cast Copper 4000BC  

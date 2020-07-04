@@ -2,11 +2,11 @@
 [Δ](δ) deltal  
 [𓇮](𓇮) dorn / thorn  
 [𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
-[𓂞](𓂞) dar ذِرَاع‎ ḏirāʿ dharm 
+[𓂞](𓂞) dar ذِرَاع‎ ḏirāʿ dharm  
 [𓂧](𓂧) δar dast[𓂞](𓂞) Daumen [dual](Dual)  
 [𓆓](𓆓) Djungle 𓆔 Dschlange  
-[𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏 
-[𓉴](𓉴) pyramidon   
+[𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏  
+[𓉴](𓉴) pyramidon  
 
 🌙 TAL 달 tal タta 多 duor dyear 月 yuèri 曰yuē 日rì  于 Yú  
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋  

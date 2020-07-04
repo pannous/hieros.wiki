@@ -81,7 +81,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2 tei/tou 𓏮 = 𓏏  
 2 toe  𓃅  (toe=Zeh!)  
 2 toe  𓌟 T19 toe,two,thun  𓌟  
-2 ta 𓌟 = 𓏏𓂝  to/te (𓂝Orm/𓂝Elle)
+2 ta 𓌟 = 𓏏𓂝  to/te (𓂝Orm/𓂝Elle)  
 2 ti 𓌟     𓈎 𓋴 𓌟 кость kostĭ (bone binary)  
 2 𓈙𓈖𓅱𓇋 sνnui ⋍ zwein  ⇔ twin  
 2 𓈙𓈖𓅱𓇋 snuni šina@Akkat  eth'nen@Arab  
@@ -145,11 +145,11 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 7 sphere:7stars?  𓋴𓃀𓄿𓇼𓇳 7?  saban=night@pers  𓋴𓃀𓃀 sebb=serve/school sevene ⇔ spine?  
 7 Toth s'Ibis 𓅞		Thoth=Thepth? 𓇼𓏮 5+2 = 6+1=si+en=7  1/7=𓊏S'Pn sieben,span  
 7 seitsemän साथ𓊃 Zusammen ⇔ semaine sambe  
-7 sep 𓊏 𓊪 𓇹  šzep ϣⲟⲡ šop (1/7ᵗʰ) 
+7 sep 𓊏 𓊪 𓇹  šzep ϣⲟⲡ šop (1/7ᵗʰ)  
 8 oshn 𓍵?	𓋴|𓋴? 	greek:oxta  
 8 Ogdoad	𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓇋𓇋𓅱𓀭𓏪 	8 Gods vs En'Nead 9 Gods  
 8 oshamana #Hmnw ! 𓎛𓏠𓈖𓅱? 	Akkadian 'samānā shamanu tmanya  8-menno @ coptic  minor? vs  3 𓇡 Samen 'EŠ'𓐍𓂸𓏏 vs 7  
-8 Acha.many [[𓎛]]𓏠𓈖𓅱 𓎛~8
+8 Acha.many [[𓎛]]𓏠𓈖𓅱 𓎛⋍8  
 8 Has'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 𓃹𓏌𓊖 + 𓏠𓈖𓂝[𓊖]  Ḫmnw : Ashmunein الأشمونين‎‎ Ϣⲙⲟⲩⲛⲉⲓⲛ   ÀŠ (6) 𒐋+ MIN(2)𒋰𒈫 sASH  
 8 hast.emen  acht.iemen @PERS  
 8 kahdeksan 2-10  yhdeksän = 1-10  vs seitsemän साथ𓊃 = 7 + 1? ≠ 𓋴𓏠𓈖 8  
