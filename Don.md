@@ -3,10 +3,12 @@
 Don = PIE Water God @Damaskus?  
 Donau Don.Venus Danube [[𓋞]][[𓋟]] Don.Ister ♀ 𖧂 POON pons?  
 Dniester Don.Ister ♀ 
+Donez Don.Assur Don.[[𓃘]][[𓃗]] 𓊃𓊃𓅓𓃗 **Ass Madiyan**@Pahlavi 
 Dnieper Don.Jupiter Don.[[𓃗]] Don.Ypr Дняпро  
-Donez Ingulz : Anglo-Saxon homeland  
 Jordan (Old Don)
 …
+
+Ingulz : Anglo-Saxon homeland  
 
 𓂜𓈖 denial Donau/Nile 2*Nein
 
