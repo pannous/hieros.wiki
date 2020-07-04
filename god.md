@@ -6,7 +6,7 @@
 
 [99 Names of God](https://www.joaoleitao.com/names-arabic/99-names-of-god/) in Arabic tradition
 
-النافع 	An-Nāfi® 	The Source of Good  
+النافع 	An-[Nāfi](𓄤)𓄤 	The Source of [Good](𓄤)  
 البصير 	Al-Basīr 	The All Seeing (All Visier -> All Wissender)  
 الواسع 	Al-Wāsi’ 	The Vast  
 الجامع 	Al-[Jāmi](com) 	The Unifier  
