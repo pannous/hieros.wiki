@@ -2,7 +2,7 @@
 
 𓊹 𓄤		the good God (gut & fair)  
 
-𓊹 ⲛⲟⲩϯ 	 	[PATER](father) NOSTER ⲛⲟⲩⲧⲉ [[NATURE]] Nefer… Indra …
+𓊹 ⲛⲟⲩϯ 	 	[pater](father) NOSTER ⲛⲟⲩⲧⲉ [[NATURE]] Nefer… Indra …
 
 [99 Names of God](https://www.joaoleitao.com/names-arabic/99-names-of-god/) in Arabic tradition
 
