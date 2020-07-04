@@ -10,4 +10,5 @@ One example c-n-b | b-n-g in
 https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek  
 
 𓂧 𓄿 𓃀 𓆳 Traube	t-r-b | ph-r-t Fruit 𓉐 𓂋 𓏏 𓍁 𓈓  (drop|pear)  
-𓂧 𓄿 𓃀 𓆳 cherryb <> [[sarap]] irp | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]
+𓂧 𓄿 𓃀 𓆳 cherryb <> [[sarap]] 𓇋 𓂋 𓊪 𓏉 | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]
+𓋴 𓏌 𓎸 Sirup | Tropfen (Wein) ferment 𓇋 𓂋 𓊪 𓏉
