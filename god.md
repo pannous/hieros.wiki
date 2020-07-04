@@ -1,9 +1,12 @@
 [𓀯](𓀯)  
 
-𓊹 𓄤		the good God (gut)  
+𓊹 𓄤		the good God (gut & fair)  
 
 𓊹 ⲛⲟⲩϯ 	 	[PATER](father) NOSTER ⲛⲟⲩⲧⲉ [[NATURE]] Indra …
 
+𐌲𐌿𐌸 God Jupiter COPT Gupta ⲥⲉⲃⲏⲥ 𐌸 ~ ⲑⲉⲟ Deus Theus Zeus
+
+[99 Names of God](https://www.joaoleitao.com/names-arabic/99-names-of-god/) in Arabic tradition
 
 A40	𓀭	IO		seated god  
 A41	𓀮	Amun		king with uraeus  
