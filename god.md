@@ -2,11 +2,18 @@
 
 𓊹 𓄤		the good God (gut & fair)  
 
-𓊹 ⲛⲟⲩϯ 	 	[PATER](father) NOSTER ⲛⲟⲩⲧⲉ [[NATURE]] Indra …
-
-𐌲𐌿𐌸 God Jupiter COPT Gupta ⲥⲉⲃⲏⲥ 𐌸 ~ ⲑⲉⲟ Deus Theus Zeus
+𓊹 ⲛⲟⲩϯ 	 	[PATER](father) NOSTER ⲛⲟⲩⲧⲉ [[NATURE]] Nefer… Indra …
 
 [99 Names of God](https://www.joaoleitao.com/names-arabic/99-names-of-god/) in Arabic tradition
+
+النافع 	An-Nāfi® 	The Source of Good  
+البصير 	Al-Basīr 	The All Seeing (All Visier -> All Wissender)  
+الواسع 	Al-Wāsi’ 	The Vast  
+الجامع 	Al-[Jāmi](com) 	The Unifier  
+المتين 	Al-Matīn 	The Firm  
+...
+
+𐌲𐌿𐌸 God Jupiter COPT Gupta ⲥⲉⲃⲏⲥ 𐌸 ~ ⲑⲉⲟ Deus Theus Zeus
 
 A40	𓀭	IO		seated god  
 A41	𓀮	Amun		king with uraeus  
