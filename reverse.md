@@ -8,3 +8,6 @@ One example c-n-b | b-n-g in
 भाङ्ग (bhāṅga) بنگ‎ (bang), the "[reversed](reversed)" forms of it (due to a taboo)  
 
 https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek  
+
+𓂧 𓄿 𓃀 𓆳 Traube	t-r-b | ph-r-t Fruit 𓉐 𓂋 𓏏 𓍁 𓈓  (drop|pear)  
+𓂧 𓄿 𓃀 𓆳 cherryb <> [[sarap]] irp | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]
