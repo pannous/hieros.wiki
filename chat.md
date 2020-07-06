@@ -18,6 +18,8 @@
 𓆓 𓂧 𓎛 𓍢 𓂡||shut up, imprison|schd: shut her'einen ++/2
 𓆓 𓂧 𓎡 𓅱 𓈗 𓈘||canal, channel|Tschadt chennel 
 
+𐍄𐍅𐌹𐍃𐍃𐍄𐌰𐍃𐍃 (Zwist/Zweistanz) διχοστασία ? dispute …
+
 
 ge'fasel: φασί ⇔ pthisi= ~ phrase
 𓆓 𓂧 𓌃  𓏥||recitation|cite words ++ / chat unscharf! ßth ⇔ Schluss … -- / Schda Words / Stäbe / stabs / steps
