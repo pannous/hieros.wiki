@@ -1,1 +1,1 @@
-[orthography](orthography)  
+[[right]] [orthography](orthography)  
