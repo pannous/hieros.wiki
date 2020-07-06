@@ -1,13 +1,30 @@
 [𓆓](𓆓)𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / qiz  ⇔  
 𓆓𓂧 diδe 𓆗𓆗 dice decir dictate tratschen [𓆄](𓆄)𓆄𓆗𓆗 justice  
 
-𓎡 𓄿 𓀁 𓆑 quoth : he will say
-𓋴 𓆓 𓂧  sagt |relate, recount, talk (of)| gesagt <> qiz?  
-[[𓆓 𓂧]] [[chat]] / said , (re)cite zitier sa'd sagt schade?|thought ⇔ search / ge'fasel: φασί ⇔ pthisi= ~ phrase
+𓎡 𓄿 𓀁 𓆑 quoth : he will say, 𐍃𐌰𐌺𐌰𐌽 sagen:
+𓋴 [[𓆓]] 𓂧  |𐍃𐌰𐌲𐌲𐍅𐍃 Sanges	 song,singing,recitation,book <> 𓆓 𓂧 𓌃  𓏥
+𓋴 [[𓆓]] 𓂧  |𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰𐌽 aussingen 🤍	 read,recite
+𓋴 [[𓆓]] 𓂧  |relate, recount, talk (of)| sagt gesagt <> qiz?  
+𓋴 [[𓆓]] 𓂧  |relate, recount, talk (of)| spelled 𐍃𐍀𐌹𐌻𐌻𐍉𐌽
+
+𓋴 𓆓 𓂧||© relate, recount, talk (of)|s'chat g'dice / gefasel: φασί ⇔ pthisi= ~ phrase
+𓋴 𓆓 𓂧 𓄿||© fatten|χοντρός chontrós +++?<< shether? trashë gras groß
+𓋴 𓆓 𓂧 𓏏 𓀁||description, tale|Geschichte g.Sh.chr.t / s.D.dr.th stories ! 
+𓋴 𓆓 𓂧 𓅱 𓀁 𓏪||tales|stories  Geschichte 故事 gùshì  	 	历史 lìshǐ +++
+𓊃 𓆓 𓂧 𓅓 𓀁||© make envious|system / cause-shäm
+𓆓 𓂧 𓌃  𓏥||recitation|cite words ++ / chat unscharf! ßth ⇔ Schluss … -- / Schda Words / Stäbe / stabs / steps
+𓆓 𓂧 𓌃 𓏤 𓏥||pronounced|cited-/ chat_ ➙ sayd  nounce : 𓆓=nuun! 𓂧=ch
+𓆓 𓂧 𓐝 𓌪||sting, incite|
+𓆓 𓂧 𓎛 𓍢 𓂡||shut up, imprison|schd: shut her'einen ++/2
+𓆓 𓂧 𓎡 𓅱 𓈗 𓈘||canal, channel|Tschadt chennel 
+
+
+ge'fasel: φασί ⇔ pthisi= ~ phrase
 𓆓 𓂧 𓌃  𓏥||recitation|cite words ++ / chat unscharf! ßth ⇔ Schluss … -- / Schda Words / Stäbe / stabs / steps
 𓆓 𓂧 𓌃 𓏤 𓏥||pronounced|cited-/ chat_ ➙ sayd
 
 
+𓋴 𓆓 𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰𐌽 [[𓆓]] 𐍃𐌰𐌲𐌲𐍅𐍃 Singen ~ Schlangen!
 
 𓆓𓂧𓈖[𓆑](𓆑) schnacken, schNattern vs talk [𓅭](𓅭)  
 ⲁϫⲟ  		 viper  
