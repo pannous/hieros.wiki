@@ -11,7 +11,7 @@ Two-consonant signs are famous for diverging into two readings:
 ## consonant combination  
 Similar to greek there seem to be inconsequential consonant combination rules (or sound shifts after writing) :  
 
-𐍃𐌺𐍉𐌷𐍃𐌻 Scheusal! (Schussel;)
+𐍃𐌺𐍉𐌷𐍃𐌻 Scheusal! (Schussel;)  
 
 μπλε = ble  
 

@@ -27,4 +27,4 @@ vs 𓍁 eke, Egge אַקער‎ m (aker) Acker ?
 
 美 měi	 	 	die An[mut](mut)  
 
-𐍅𐌰𐌹𐌻𐌰𐌼𐌴𐍂𐌴𐌹 	 weιlamereι	vaιlamereι 	Wohl.Amore well.merits	 good reputation ?
+𐍅𐌰𐌹𐌻𐌰𐌼𐌴𐍂𐌴𐌹 	 weιlamereι	vaιlamereι 	Wohl.Amore well.merits	 good reputation ?  

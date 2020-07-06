@@ -3,12 +3,12 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃𓊪𓊗
 7 simple times 𓊃𓊪𓊗  
 7 symbols [𓊃](𓊃) ϫⲓⲛⲃⲱⲗ ⲉϭⲟⲩ  
 7-day-week: 7-moon / semi-moon / half-moon  
-7 𐍃𐌰𐌼𐌰𐌸 gesammt samst(tag) SAMBET(Tag)
+7 𐍃𐌰𐌼𐌰𐌸 gesammt samst(tag) SAMBET(Tag)  
 
 𐌳𐌰𐌲𐍃 𐌰𐍆𐌰𐍂𐍃𐌰𐌱𐌱𐌰𐍄𐌴  
 đags afarsabbate  
 Tags after [[Sambet]] (Samstag)  
-days after saturday: Sunday 
+days after saturday: Sunday  
 
 SATURDAY < SAM[PeTer](Peter)-DAY:  
 sâmbătă Romanian  

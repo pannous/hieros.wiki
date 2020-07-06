@@ -2,21 +2,21 @@
 
 𓊹 𓄤		the good God (gut & fair)  
 
-𓊹 ⲛⲟⲩϯ 	 	[pater](father) NOSTER ⲛⲟⲩⲧⲉ Nefer Indra …
-[[𓅐]]𓊹 ⲙⲁⲥ.ⲛⲟⲩϯ 	  mother of god, Mother  ⲙⲁⲥ:Mother [[NATURE]] ⲛⲟⲩϯ 
+𓊹 ⲛⲟⲩϯ 	 	[pater](father) NOSTER ⲛⲟⲩⲧⲉ Nefer Indra …  
+[[𓅐]]𓊹 ⲙⲁⲥ.ⲛⲟⲩϯ 	  mother of god, Mother  ⲙⲁⲥ:Mother [[NATURE]] ⲛⲟⲩϯ  
 
-𐌼𐌰𐌲𐌰𐌸𐍃 Magd = virgin Maria Gottes 𐌲𐌿𐌸 
+𐌼𐌰𐌲𐌰𐌸𐍃 Magd = virgin Maria Gottes 𐌲𐌿𐌸  
 
-[99 Names of God](https://www.joaoleitao.com/names-arabic/99-names-of-god/) in Arabic tradition
+[99 Names of God](https://www.joaoleitao.com/names-arabic/99-names-of-god/) in Arabic tradition  
 
 النافع 	An-[Nāfi](𓄤)𓄤 	The Source of [Good](𓄤)  
-البصير 	Al-Basīr 	The All Seeing (All Visier -> All Wissender)  
+البصير 	Al-Basīr 	The All Seeing (All Visier ⇨ All Wissender)  
 الواسع 	Al-Wāsi’ 	The Vast  
 الجامع 	Al-[Jāmi](com) 	The Unifier  
 المتين 	Al-Matīn 	The Firm  
-...
+...  
 
-𐌲𐌿𐌸 God Jupiter COPT Gupta ⲥⲉⲃⲏⲥ 𐌸 ~ ⲑⲉⲟ Deus Theus Zeus
+𐌲𐌿𐌸 God Jupiter COPT Gupta ⲥⲉⲃⲏⲥ 𐌸 ⋍ ⲑⲉⲟ Deus Theus Zeus  
 
 A40	𓀭	IO		seated god  
 A41	𓀮	Amun		king with uraeus  
