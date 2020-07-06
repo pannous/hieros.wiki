@@ -5,7 +5,7 @@ Negation [𓂜](𓂜) **m**anu-(keltic) ma- mo-(greek) [𓅱](𓅱)- [𓅓](𓅓
 Feminine [[suffix]] [𓏏](𓏏)  -t ⋍ **-tha** ⋍ -σα -ss [[𐍉]]⋍[[𓍲]]  e.b.   prince => princessa  
 [Prepositions](Prepositions) [𓈖](𓈖) in, an, on, ina𒀸 [𓅓](𓅓) im, mi⋍mit=with, [𓂋](𓂋) r:à, re-, [𓏏](𓏏) to, at …  
 [Comparatives](Comparatives) via suffix [𓂋](𓂋) -r hard —> harder  
-[Adjectives](Adjectives) via suffix **-y** ‎ ـِيّ‎ -iyy -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny (-ial)  
+[Adjectives](Adjectives) via suffix **-y** ‎ ـِيّ‎ -iyy -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny (-ial) (-ful) (-voll) (-faire) [[𓅫]][[𓅪]][[𓅩]]    
 [Adjectives](Adjectives) via suffix **-ty** [𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
 [Verbs](Verbs) conjugation past+passive  [𓅱](𓅱) **-w** [𓈖](𓈖) **-n** -en see-saw-seen  
 [Verbs](Verbs) conjugation past+passive  [𓏏](𓏏) **-t:** -ed -ty  walk-walked  
