@@ -23,7 +23,7 @@ Gerund prefix 𓅓 **im** Tanze —> danc**ing**
 [Plural](Plural) [𓅱](𓅱) ‘w’ wə ⋍ ən marche=>marchons⋍marchə ⋍ Sonne⇨Sonnen  
 Todo suffixes 𓅱𓏏𓏪 -ness -mes -tum -tion -ter  
 
-Some authors, notoriously James P. Allen, project 'a few' more grammatical categories on the very limited set of suffixes, but this set covers approximately 95% of all texts.  
+Some authors, notoriously James P. Allen, project 'a few' more grammatical categories on the very limited set of suffixes, but the set given above covers approximately 95% of all texts.  
 
 To get a feeling for the grammatical flow try an excerp of the [Tale of the shipwrecked Sailor](Tale of the shipwrecked Sailor)  
 
