@@ -1,5 +1,7 @@
 These are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [Gardinger signs](Gardiner-signs). You can search and enter those signs with the online [Dictionary/Keyboard](http://hieros.pannous.com/)  
 
+[[Greek]] [[Coptic]] [[Gothic]] alphabets show similar traces of [[silent]] components.
+
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.  
 
 This is the work in progress version of the alphabet. For a more conservative version go [Home](Home).  
