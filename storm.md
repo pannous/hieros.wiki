@@ -1,0 +1,18 @@
+𓈎 𓂋 [[𓊡]]||storm, storm-cloud|coort@LAT!!  cort>cloud ++ 𐍃𐌺𐌿𐍂𐌰 skuram > Sturm
+𓈎 𓂋 𓂋 𓊡||storm, storm-cloud|coort@LAT!! ქარი (kari) +++  कोहरा kohrād > cloud Grotten-Wetter:
+𓈎 𓂋 𓂋 𓊡||storm, storm-cloud|coort@LAT!! ++
+𓈎 𓂋 𓇋 𓇲||storm, storm-cloud|coort@LAT!! ++
+𓈎 𓂋 𓇋 𓃫 𓀜||storm, storm-cloud|coort@LAT!! ++ / Kuri / churn / current / carry / Kurrain ⇔ koun(dog)?
+
+𓍲 𓏏 𓇋 𓇲||storm| STORM < χειμάζ : 
+𓍲 𓈖 𓇋 𓏏 𓈒 𓈒 𓈒||storm|Schneitorm? Schneetürm? 
+𓍲 𓈖 𓇋 𓏏 𓈒 𓈒 𓈒||storm|χειμάζ < σεισμός > ὁρμή  θύελλα swell 
+𓍲 𓈖 𓇋 𓇋 𓏏 𓇲||storm|χειμάζ +++ σεισμός ⇔ Schmetter? Thunder
+𓎔 𓎛 𓇋 𓇋 𓏏 𓊡 𓈗||storm from the north|
+𓍲 𓈖 𓂝 𓍁||storm-cloud|tornado ⲧⲱⲛϣ = blow twind!! 𓍲𓈖=ⲧⲱⲛ ~ storm? <> 𓂝𓍁 qar
+
+𓈖 𓈙 𓈖||rage, storm, foul weather, disaster|<Nöten@Naut
+𓈖 𓈙 𓈖||rage, storm, foul weather, disaster  G|
+𓈖 𓈙 𓈖 𓀜||rage, storm, foul weather, disaster|Anstehendes / Einstein
+𓈖 𓈙 𓈖 𓃫||rage, storm, foul weather, disaster|
+𓈖 𓈙 𓈖 𓏮 𓃫||rage, storm, foul weather, disaster|√nauth anfa 	anemo'θiela
