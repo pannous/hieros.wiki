@@ -63,4 +63,7 @@ Once a continental identity, the Goths later became the name of a very specific 
 
 The Geats (/ˈɡiːts/, /ˈɡeɪəts/ or /ˈjæts/)[1][2] (Old English: gēatas [ˈjæɑtɑs]; Old Norse: gautar [ˈɡɑu̯tɑr]; Swedish: götar [ˈjøːtar]), sometimes called Goths,[3] were a North Germanic tribe who inhabited Götaland ("land of the Geats")  
 
+𐌲𐌿𐍄𐌸𐌹𐌿𐌳𐌰  gutƌιuda  Goths GutDeutsche  vs  
+𐌿𐌽𐌸𐌹𐌿𐌳𐌰   unƌιuda 'un[[title]]d' Undeutsche Barbars	non-people, non-nation
+
 Cotton @ Merhgarh  
