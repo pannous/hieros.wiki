@@ -10,7 +10,7 @@ However the semitic branch is much broader and at its center is the word
 
 𓀄 cover <> kauern
 
-𓎛 𓃀 𓋴 𓋳||garment, clothes, clothing, cloth, covering|Covers < cHeBers
+𓎛 𓃀 𓋴 𓋳 garment, clothes, clothing, cloth, covering|Covers < cHeBers
 𓎛 𓃀 𓋴 𓋳 𓁶 𓏤||cover the head|
 𓎛 𓃀 𓋴 𓋳 𓁷 𓏤||be inaccessible to pleas (cover the face)|
 𓎛 𓃀 𓋴 𓏏 𓅱||cloth|covas ⇔ chevans ~ חפף kâphâ : COVER ++ I18N ENDE SEM
