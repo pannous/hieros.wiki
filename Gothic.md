@@ -1,8 +1,8 @@
-Language of the [Goths](Getae) with an alluring [Gothic dictionary](https://github.com/pannous/hieros/blob/master/dicts/gothic.tsv),
+Language of the [Goths](Getae) with an alluring [Gothic dictionary](https://github.com/pannous/hieros/blob/master/dicts/gothic.tsv),  
 
-[Gothic_lemmas](https://en.wiktionary.org/wiki/Category:Gothic_lemmas), 
-[Gothic prefixes](https://en.wiktionary.org/wiki/Category:Gothic_prefixes),
-[Gothic suffixes](https://en.wiktionary.org/wiki/Category:Gothic_suffixes)
+[Gothic_lemmas](https://en.wiktionary.org/wiki/Category:Gothic_lemmas),  
+[Gothic prefixes](https://en.wiktionary.org/wiki/Category:Gothic_prefixes),  
+[Gothic suffixes](https://en.wiktionary.org/wiki/Category:Gothic_suffixes)  
  and Gothic [[alphabet]]:  
 
 [[𐌰]] [[𐌱]] [[𐌲]] [[𐌳]] [[𐌴]] [[𐍆]] [[𐌾]] [[𐌷]] [[𐌹]] [[𐌹]] [[𐌺]] [[𐌻]] [[𐌼]] [[𐌽]] [[𐍈]] [[𐍀]] [[𐌵]] [[𐍂]] [[𐍃]] [[𐍄]] [[𐍊]] [[𐌿]] [[𐍁]] [[𐍅]] [[𐍇]] [[𐌶]] [[𐌸]] [[𐍉]]  
@@ -38,5 +38,5 @@ Z	𐌶		IUJA? ezec:Ziege/Zacke? 𐌶⋍DG
 þ 𐌸		THIUTH	þaurnus:Thorn / þiuþ "good piety" GOD PITER, Zeus süß?↔ Swizz! Thor Storm? Xeno! vs Tiw  
 
 
-[Gothic_lemmas](https://en.wiktionary.org/wiki/Category:Gothic_lemmas)
-[Gothic suffixes](https://en.wiktionary.org/wiki/Category:Gothic_suffixes)
+[Gothic_lemmas](https://en.wiktionary.org/wiki/Category:Gothic_lemmas)  
+[Gothic suffixes](https://en.wiktionary.org/wiki/Category:Gothic_suffixes)  
