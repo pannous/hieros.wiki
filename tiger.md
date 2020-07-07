@@ -1,1 +1,1 @@
-ϫⲓⲕⲣⲓⲥ 	 jagkric ɗíkrícᵍ 	 panther,jaguar, tiger [[lion]] [[tier]]
+ϫⲓⲕⲣⲓⲥ 	 jagkric ɗíkrícᵍ 	 panther,jaguar, tiger [[lion]] [[tier]]  

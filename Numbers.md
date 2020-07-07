@@ -34,10 +34,10 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 7 sevHwn [𓋴](𓋴)[𓆑](𓆑)[𓎛](𓎛)[𓅱](𓅱)	 	greek:sebta?	七 qība seba@Arab  ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥  sephthen: sebt/cept 𓁶  
 8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony  八丷♉𓃾𐂍	  'samānā@Akkad  
 9 Poseidonon? [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓) #psD(w) pseudo-9 𓇸𓌳𓈖𓈗 noon/new/nau/neun  
-10 µTen 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent [𓏏](𓏏) ten [𒌋](Akkadian) "DON" dah@persi ma.dan მეათე 1/10    
-20 µTwenty! 𓎆𓎆  ϫⲟⲩⲱⲧ! m#d[w](wn)tj 10*[[2]] 2*10 30maabe 40qvame? 50djjw 
-60 sisin 
-70 sevhjn 80 8mene 90 psdjw   ?
+10 µTen 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent [𓏏](𓏏) ten [𒌋](Akkadian) "DON" dah@persi ma.dan მეათე 1/10  
+20 µTwenty! 𓎆𓎆  ϫⲟⲩⲱⲧ! m#d[w](wn)tj 10*[[2]] 2*10 30maabe 40qvame? 50djjw  
+60 sisin  
+70 sevhjn 80 8mene 90 psdjw   ?  
 100 cent ϢⲎⲦ #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
 1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱   Ϣⲟ@Coptic  
 
