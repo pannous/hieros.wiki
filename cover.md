@@ -7,10 +7,14 @@ However the semitic branch is much broader and at its center is the word
 Words on the English branch:  
 ```  
 cover  
-covert  
+couvert  
 cave  
 cavern  
 …?  
 ```  
 [Caveat emptor](https://en.wikipedia.org/wiki/Caveat_emptor)  
 [𓆣](𓆣)?  
+
+cover itself is part of the cyper/[[super]] root,
+meaning high(est) head:cephal over above.
+Super-Dachung > Cover-Dachung > überdachung
