@@ -1,0 +1,1 @@
+ϫⲓⲕⲣⲓⲥ 	 jagkric ɗíkrícᵍ 	 panther,jaguar, tiger
