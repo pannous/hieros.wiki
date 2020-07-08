@@ -2,6 +2,18 @@
 
 Opposite of [Good Linguistics](Good-Linguistics)  
 
+Linguist seem to have forgotten the messy nature of language and now reject the most likely (if not obvious) cognates due to "formal difficulties":
+
+𐌰𐌹𐍅𐌹𐍃𐌺𐌹 aiviski “shame”  
+αἶσχος aἶskos “shame”
+
+Have they lost their mind? Next they proof that cockroach and Kackerlake can't possibly be related due to "formal difficulties".
+
+At least they connect αἰδέομαι aishame with ashamed ( but probably not because of the [[demi]]/semi nature of δ (dh~th~s) )  
+
+The vulgar reading αίσχος aíschos is even identical to the German 'aisch'.
+
+
 Bad Linguists speak of certainty and impossibilities, when in truth most etymology is a question of probability and plausibility.  
 
 The focus on directionality is often misguided, for example in the lack of contemporary old Proto-Germanic documents it's near impossible to say whether a term entered Germanic from Latin or the other way round.  
