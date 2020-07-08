@@ -1,5 +1,8 @@
 A Wanderwort for 'black' (spot):  
+
 [schwarz](schwarz)  𓋴 𓃀 𓂧 𓈒 𓏥 swarthy سَوْدَاء‎ sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd  
+
+Black=Sabbath 𓋴 𓃀 𓂧
 
 שחורה \ שְׁחֹרָה‎ sh'khorá bridges the other Wanderwort for 'black':  
 [𓐍](𓐍) 🌑 kara 柴chai char-coal-color-gray > 柴chai > 色 shai3/se4/ 黑hei > 阂 he  
