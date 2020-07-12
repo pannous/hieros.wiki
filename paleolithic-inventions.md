@@ -15,7 +15,8 @@ The dawn of homo sapiens around 300 ka coincides with the start of the Middle Pa
     90 ka: **Harpoons** in the Democratic Republic of the Congo.[35]  
     77 ka: **Beds** in South Africa[36] **Artistic markings** **counting**?  
     70-60 ka: Oldest **arrows** (and evidence of bow-and-arrow technology), and 
-    oldest **needle**, at [Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)  
+    oldest **needle**, at Sibudu 
+[Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)  
 
 Upper Paleolithic to Early Mesolithic  
 
