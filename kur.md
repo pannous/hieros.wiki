@@ -25,9 +25,14 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר‎, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
-[𓊖](𓊖) Gorod 𓊖𓏏𓏤 ⋍ city quarters [4](4) 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [ting](Ting))  
+[𓊖](𓊖) Gorod го́род 𓊖𓏏𓏤 ⋍ city quarters [4](4) 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [ting](Ting))  
 [𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
 [𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
+[𓊖](𓊖) KAR = town χωριό chorió قرية‎ qarya  গ্রাম gram κώμη kṓmē  ગામ gām  ƙauye [[Gau]]    
+[𓊖](𓊖) KAR = Kuhdorf Kuhle [[𓎟]][[𓈋]]  kylä küla գյուղ gyuł  촌락 chollak  
+[𓊖](𓊖) KVR = Kuhdorf qvarter כְּפָר‎ kfar गांव gā̃v Kaff  юрт yurt < го́род  
+[𓊖](𓊖) KVR <> Cephal Köpfe [[𓃾]][[𓃿]][[𓄀]][[𓄄]][[𓄅]][[𓄃]][[𓄆]][[𓄂]] 
+[𓊖](𓊖) KVR = Kaff <> chèvre (Schafdorf) כְּפָר‎ [[cover]] < 𐎋𐎔𐎗 kpr 𓃶𓃚[[𓃙]] [[ḫpr]]  
 [𓐍](𓐍) Egyptian Letter *Kr/Cr/Chr/Scr gray/char-coal-black kara  
 [𓊖](𓊖) kaRoad 𓈎 𓄿 𓎛 𓊌 𓏥 mud-plaster ⇔ Granit?  راه‎ râh ରାସ୍ତା raster streets طِريج‎ ṭɪrij  
 [𓂓](𓂓) kArBeit < 𓊖 *KaraBeit urban beith™  
