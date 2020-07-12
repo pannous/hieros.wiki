@@ -20,7 +20,8 @@ Some hieroglyps/concepts look a bit like puzzle pieces for children:
 [𓇾](𓇾) ter, terra, terrain: earth  
 [󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign)  
 
-The division of the world into four quarters and Cardinal points is a core part of the Copper King believe system, featuring especially prominently on painted bowls ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/C_Group_bowl.jpg/220px-C_Group_bowl.jpg) [samarra](swastika) bowl
+The division of the world into four quarters and Cardinal points is a core part of the Copper King believe system, featuring especially prominently on [painted bowls](swastika)  
+ ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/C_Group_bowl.jpg/220px-C_Group_bowl.jpg)
 
 As in [PIE](PIE) religions, we have a duality between a potent father sky 𓊪𓏏𓇯 and mother earth [𓅐](𓅐)𓏏𓁐, although both often have partners (dom,dame) or even switch roles 𓏌𓏏𓇯𓁐 Nut(Air) vs Mut(thea) 𓅐𓏏𓁐 Nun & Naunet.  
 Air 𓇯 vs Erde 𓇯𓏏  
