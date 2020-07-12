@@ -1,6 +1,6 @@
 Georbis  Γη  Γῆ Gêᵒⁿ orbis  
 
-𓎤 𓃀 𓃀 𓈅 𓏥||earth|𓎤-b-br-𓈅 Corbis  Жер Cer [Kur](kur)beith q'habit  Sh-b-bn-𓈅  
+[[𓎤]] 𓃀 𓃀 𓈅 𓏥||earth|𓎤-b-br-𓈅 Corbis  Жер Cer [Kur](kur)beith q'habit  Sh-b-bn-𓈅  
 𓅬 𓃀 𓀭||(divinity) [Geb](geb) (the Earth god)| Ge.Buddha? 𓎤 𓃀 𓃀  
 𓎤 𓃀 𓅂 𓊖||(locality) Koptos|  
 𓎤 𓃀 𓅂 𓊖 𓈺||Koptos @ ! (Herui) The two falcons|Gebtwo! (Coptos) Qift  
@@ -21,7 +21,7 @@ Earth:
 𓇽 ?  
 
 
-
+祗 *GE earth god  
 地球 dì[qiú](kur)  
 世界 shìⁿjie®  'Lebens-Kugel' 𓐍 Жер Cer / Jer [𓋹](𓋹)𓈖𓐍 Generation:世  
 지구 Jigu  
