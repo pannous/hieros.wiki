@@ -15,6 +15,8 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 
 * metallurgy  
 * kingship  
+* classes of craftsman, priests and warriors
+* slaves (!)  
 * structured [cities](kur) with outer walls, quarters and palaces  
 * state monopolies  
 * human sacrifice  
