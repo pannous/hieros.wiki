@@ -11,7 +11,7 @@ also see [numbers](Numbers)
 2) Dual [𓈋](𓈋) *dval valley Tal tell(hill) 𓈋 devil dvelling [𓈇](𓈇)taui II lands  
 3) Trinity [𓈉](𓈉)[𓇾](𓇾) Terra terrain territory  
 4) Four quarters [𓊖](𓊖) KurOrt Center Court [𓊖](𓊖) 4 cardinal corners of cities, earth and sky:ciel  
-∞) 𓅘𓎛𓇳𓎛 eternal ∞ 𓎛[𓎛](𓎛)[𓇳](𓇳) dura vs 𓆓𓂧𓊽 steady 𓆓𓏏𓏤𓆓𓏏𓇾  [𓊨](𓊨)[𓊖](𓊖)  
+8) ∞ 𓅘𓎛𓇳𓎛 eternal ∞ 𓎛[𓎛](𓎛)[𓇳](𓇳) dura vs 𓆓𓂧𓊽 steady 𓆓𓏏𓏤𓆓𓏏𓇾  [𓊨](𓊨)[𓊖](𓊖)  
 
 Some hieroglyps/concepts look a bit like puzzle pieces for children:  
 [𓇯](𓇯) air, the word for air is simply written as Air [𓄿](𓄿)  
@@ -20,9 +20,9 @@ Some hieroglyps/concepts look a bit like puzzle pieces for children:
 [𓇾](𓇾) ter, terra, terrain: earth  
 [󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign)  
 
+The division of the world into four quarters and Cardinal points is a core part of the Copper King believe system, featuring especially prominently on painted bowls ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/C_Group_bowl.jpg/220px-C_Group_bowl.jpg) [samarra](swastika) bowl
+
 As in [PIE](PIE) religions, we have a duality between a potent father sky 𓊪𓏏𓇯 and mother earth [𓅐](𓅐)𓏏𓁐, although both often have partners (dom,dame) or even switch roles 𓏌𓏏𓇯𓁐 Nut(Air) vs Mut(thea) 𓅐𓏏𓁐 Nun & Naunet.  
-
-
 Air 𓇯 vs Erde 𓇯𓏏  
 
 𓏌𓏏𓇯𓁐 Nut(Air) Mother sky vs Mut(terr)𓅐 Mother earth  
@@ -33,9 +33,6 @@ Mother Earth «Mut»[𓇾](𓇾)  [𓅐](𓅐)𓏏𓁐 𓅓𓂠𓏏𓁐 [𓄟](�
 Maat 𓅐𓋬𓊖  𓍝 Mata Matter Materie [𓍅](𓍅) Maß & Ordnung : Order 𓊖 ground [𓍅](𓍅)  
 nature  𓈖𓇑𓇑𓏏𓇳 an-terra = 𓈖𓏏𓊖 antur  𓏌𓏏𓇯𓀭  "Nut"+air  
 natura "lower heaven"   𓇑𓇑𓈖𓏏𓇯  ante-air "lower heaven"  
-
-
-
    sky, heaven   𓊪  𓏏  𓇯 𓀭  
 ƥotair Photo Pater Petrus Protheus?  
 
