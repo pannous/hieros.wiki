@@ -34,6 +34,7 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * highly codified art  
 * advanced burial rites  
 * wheeled pottery  
+* copper saw
 
 Egyptians went wild with domestication and tried to domesticate hippos, elephants and crocodiles!  
 
