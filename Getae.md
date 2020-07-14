@@ -69,3 +69,5 @@ The Geats (/ˈɡiːts/, /ˈɡeɪəts/ or /ˈjæts/)[1][2] (Old English: gēatas 
 𐌲𐌰𐌼𐌰𐌹𐌽𐌳𐌿𐌸𐍃 	 gemaιnduƌs	Germanity gemeindisch Common-Deutsch	 fellowship,communality Gemeinschaft Gemenschheit  
 
 Cotton @ Merhgarh  
+
+Massagetae > Sakae Saxons & Getae [[ethnonyms]]
