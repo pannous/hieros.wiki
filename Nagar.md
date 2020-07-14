@@ -1,6 +1,6 @@
 Nagar 𒀱 𓃶 aN[Kar](kar) ⚓ [𓋹](𓋹)𓈖𓐍 ankaras cross 🕂  
 
-𓈖 [[𓂋]] [[𓄫]] 𓏲 𓄀||ibex|•nagargross αίγαγρος
+𓈖 [[𓂋]] [[𓄫]] 𓏲 𓄀||ibex|•nagargross αίγαγρος  
 
 Nagar = Sahar [𓊖](𓊖) sacred holy court!  
 

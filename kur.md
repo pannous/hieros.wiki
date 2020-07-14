@@ -303,11 +303,11 @@ Kur Kopper Kuppel! P=R/P
 кѫпъ (kǫpŭ, “hill, cair, island”)  
 
 
-[𓊖](𓊖) KAR = town χωριό chorió قرية‎ qarya  গ্রাম gram κώμη kṓmē  ગામ gām  ƙauye [[Gau]]    
+[𓊖](𓊖) KAR = town χωριό chorió قرية‎ qarya  গ্রাম gram κώμη kṓmē  ગામ gām  ƙauye [[Gau]]  
 [𓊖](𓊖) KAR = Kuhdorf Kuhle [[𓎟]][[𓈋]]  kylä küla գյուղ gyuł  촌락 chollak  
 [𓊖](𓊖) KVR = Kuhdorf qvarter כְּפָר‎ kfar गांव gā̃v Kaff  юрт yurt < го́род  
-[𓊖](𓊖) KVR <> Cephal Köpfe [[𓃾]][[𓃿]][[𓄀]][[𓄄]][[𓄅]][[𓄃]][[𓄆]][[𓄂]] 
-[𓊖](𓊖) KVR = Kaff <> chèvre (Schafdorf) כְּפָר‎ [[cover]] < 𐎋𐎔𐎗 kpr 𓃶𓃚[[𓃙]] [[ḫpr]]  
+[𓊖](𓊖) KVR ⇔ Cephal Köpfe [[𓃾]][[𓃿]][[𓄀]][[𓄄]][[𓄅]][[𓄃]][[𓄆]][[𓄂]]  
+[𓊖](𓊖) KVR = Kaff ⇔ chèvre (Schafdorf) כְּפָר‎ [[cover]] < 𐎋𐎔𐎗 kpr 𓃶𓃚[[𓃙]] [[ḫpr]]  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
 [swastika](swastika) on Samarra bowl (ca. 4000 BC) Mesopotamia  

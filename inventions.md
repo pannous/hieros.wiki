@@ -14,10 +14,10 @@ The pre-copper transfer of domesticated animals and plants needs further investi
 The copper age came as one bag of new or refined inventions. Most had their beginnings a few thousand years later but only flourished under the central organization of copper kings:  
 
 * metallurgy  
-* kingship  𓀮
-* classes of craftsman 𓂓 𓏏 𓀋 , priests and warriors
-* slaves (!)  𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Secure at Kerker 
-* criminals 𓐍 𓈖 𓂋 𓇋 𓍕 𓀁 𓀀
+* kingship  𓀮  
+* classes of craftsman 𓂓 𓏏 𓀋 , priests and warriors  
+* slaves (!)  𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Secure at Kerker  
+* criminals 𓐍 𓈖 𓂋 𓇋 𓍕 𓀁 𓀀  
 * structured [cities](kur) with outer walls, quarters and palaces  
 * state monopolies  
 * human sacrifice  
@@ -25,7 +25,7 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * organized trade(?)  
 * wine and beer brewing  
 * proto-writing & accounting  
-* BrandMale 𓍋 𓃀 𓅱 𓌪
+* BrandMale 𓍋 𓃀 𓅱 𓌪  
 * money: [cowry](cowry) shells, then silver rings and gold pieces shaped like sheep  
 * secondary products revolution: milk, cheese, leather[𓄛](𓄛), [𓋳](𓋳) textiles  
 * sail [𓊡](𓊡) [boat](boat), cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC.  
@@ -38,7 +38,7 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * highly codified art  
 * advanced burial rites  
 * wheeled pottery  
-* copper [saw](https://en.wikipedia.org/wiki/Saw#History)
+* copper [saw](https://en.wikipedia.org/wiki/Saw#History)  
 
 Egyptians went wild with domestication and tried to domesticate hippos, elephants and crocodiles!  
 
