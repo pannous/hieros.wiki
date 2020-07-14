@@ -70,4 +70,4 @@ The Geats (/ˈɡiːts/, /ˈɡeɪəts/ or /ˈjæts/)[1][2] (Old English: gēatas 
 
 Cotton @ Merhgarh  
 
-Massagetae > Sakae Saxons & Getae [[ethnonyms]]
+Massagetae > Sakae Saxons & Getae [[ethnonym]]s
