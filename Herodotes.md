@@ -18,10 +18,18 @@ Then secondly he established in the city the temple of _Hephaistos_ a great work
 …
 
 
-102. Therefore passing these by I shall make mention of the king who came after these, whose name was Sesostris. He (the priests said)
+102. 
+
+Therefore passing these by I shall make mention of the king who came after these, whose name was Sesostris. He (the priests said)
 first of all set out with ships of war from the Arabian gulf and
 subdued those who dwelt by the shores of the Erythraian Sea, until as he sailed he came to a sea which could no further be navigated by reason of shoals: then secondly, after he had returned to Egypt, according to the report of the priests he took a great army[86] and marched over the continent, subduing every nation which stood in his way: and those of them whom he found valiant and fighting desperately for their freedom, in their lands he set up pillars which told by inscriptions his own name and the name of his country, and how he had subdued them by his power; but as to those of whose cities he obtained possession without fighting or with ease, on their pillars he
 inscribed words after the same tenor as he did for the nations which
 had shown themselves courageous, and in addition he drew upon them the hidden parts of a woman, desiring to signify by this that the people
 were cowards and effeminate. 103. Thus doing he traversed the continent, until at last** he passed over to Europe from Asia and subdued the Scythians and also the Thracians**. These, I am of opinion, were the furthest[87] people to which the Egyptian army came, for in their country the pillars are found to have been set up, but in the
 land beyond this they are no longer found. 
+
+…
+
+For the **people of Colchis are evidently Egyptian**, and this I perceived
+for myself before I heard it from others. So when I had come to
+consider the matter I asked them both; and the Colchians had remembrance of the Egyptians more than the Egyptians of the Colchians;
