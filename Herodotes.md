@@ -30,6 +30,6 @@ land beyond this they are no longer found.
 
 …
 
-For the **people of Colchis are evidently Egyptian**, and this I perceived
+For the **people of [Colchis](https://en.wikipedia.org/wiki/Colchis) are evidently Egyptian**, and this I perceived
 for myself before I heard it from others. So when I had come to
 consider the matter I asked them both; and the Colchians had remembrance of the Egyptians more than the Egyptians of the Colchians;
