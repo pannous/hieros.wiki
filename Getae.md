@@ -1,5 +1,12 @@
 "Die **Thraker** sind nach den Indern das größte Volk"  
-      Herodotes Terpsichore (5. book 3. paragraph page 410)  
+      Herodotes Terpsichore (book 5 paragraph 3 page 410)  
+
+[5.3] The Thracians are the most populous people in the world, except the Indians.
+The Thracians bear many names in the different regions of their country, but all of them have like usages in every respect.
+
+      Herodotes Terpsichore (book 5 paragraph 3 page 410
+
+http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.htm
 
 **Geten** und **Trauser** sind die wichtigsten Stämme dieses Volkes, deren Philosophen sich einzig den Griechen messen können.  
    Herodotes citation needed  
@@ -36,7 +43,7 @@ Herodotus calls the Geti of Muntenia, Moldavia and the North of Bulgaria as well
 Several scholars, especially in the Romanian historiography, posit the identity between the Getae and their westward neighbours, the [Dacians](Dacians). Dutch ⋍ Deutsche ⋍ Gothen ⋍ Getae.  
 
 Customs of the Getae 500BC:  
-They consider themselves ἀθανατίζοντες 'unsterblich'.  
+They consider themselves ἀθανατίζοντες 'unsterblich'.  
 Verkaufen Kinder in die Fremde (**Sklaverei**! Slaven Sklaven)  
 **Frauenkauf** von Eltern für hohen Preis  
 Vornehme **tätowieren** sich  
