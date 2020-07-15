@@ -3,6 +3,8 @@ The Thracians bear many names in the different regions of their country, but all
 
       Herodotes Terpsichore (book 5 paragraph 3 page 410)
 
+[[Herodotes]]
+
 The Getae and Sakae and variants seem to be the biggest subgroups / most frequently used ethnonyms.
 
 http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.htm
