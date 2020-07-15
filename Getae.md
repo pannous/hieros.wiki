@@ -78,6 +78,7 @@ Cotton @ Merhgarh
 
 Massagetae > Sakae Saxons & Getae [[ethnonym]]s
 
+[[Sesostris]] passed over to Europe from Asia and subdued the Scythians and also the Thracians. 
 
 [4.11] There is also another different story, now to be related, in which I am more inclined to put faith than in any other. It is that the wandering Scythians once dwelt in Asia, and there warred with the Massagetae. For the land which is now inhabited by the Scyths was formerly the country of the Cimmerians.  Scythia still retains traces of the Cimmerians; there are Cimmerian castles, and a Cimmerian ferry, also a tract called Cimmeria. It appears likewise that the Cimmerians, when they fled into Asia to escape the Scyths… The Scyths, it is plain, pursued them, and missing their road, poured into Media.  For the Cimmerians kept the line which led along the sea-shore, but the Scyths in their pursuit held the Caucasus upon their right, thus proceeding inland, and falling upon Media. This account is one which is common both to Greeks and barbarians.
 
