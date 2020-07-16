@@ -5,7 +5,7 @@ Kartvelian languages belong to the [Eurasian](Eurasian) superfamily :
 |	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
 1st s. 		|𓇋 I	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,[𓅱](𓅱),me,my  
-2nd s.m. 	|𓎡 c	|shen 	|𓏏[𓍢](𓍢) thə 		|thou,tu,Du,Sie,Seine Hoheit, sen  
+2nd s.m. 	|𓎡 c	|shen 	|𓏏[𓍢](𓍢) thə 		|thou,tu,Du,Dein,Sie,Seine Hoheit,sen  
 2nd s.f. 	|𓏏 th	|shen 	|𓏏𓈖 th.n 		|ta,tien,Deine  
 3rd s.m. 	|[𓆑](𓆑) phs	|es 	|𓇓𓍢 su		|phs,son,sein,su,es,is,his  
 3rd s.f. 	|𓋴 s	|es,eg 	|𓋴,Γ	 		|she, sie, es  (soft Γamma as gym)  
