@@ -35,7 +35,9 @@ Upper Paleolithic to Early Mesolithic
     28 ka: **Rope**[59]  
     28 ka: Phallus in Germany[60]  
     26 ka: Ceramics in Europe.[61] (Figurines, not pottery)  
+    23 ka: earliest known intensive usage of plants in the Levant, Ohalo II site
     19 ka: Bullroarer in Ukraine[62]  
+    18 ka: First and only settlement [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)
     16 ka: Pottery in China, Korea, Japan[63]  
     14.5 ka: **Bread** in Jordan[64][65]  
     14 ka: Dentistry in northern Italy[66]  
