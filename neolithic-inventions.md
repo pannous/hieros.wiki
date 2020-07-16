@@ -36,4 +36,6 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     3500 BC: Domestication of the horse[107][108][109]  
     3500 BC: Wine as general anesthesia in Sumer.[110]  
     3500 BC: Seal (emblem) invented around in the Near East, at the contemporary sites of Uruk in southern Mesopotamia and slightly later at Susa in south-western Iran during the Proto-Elamite period, and they follow the development of stamp seals in the Halaf culture or slightly earlier.[111]  
-    3400-3100 BC: Tattoos in southern Europe[112][113]  
+    3400-3100 BC: Tattoos in southern Europe[112][113]  !!
+
+[[https://en.wikipedia.org/wiki/Early_European_Farmers]]
