@@ -22,7 +22,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     6500 BC: Evidence of lead smelting in Çatalhöyük, Turkey[81]  
     6000 BC: Kiln in Mesopotamia (Iraq)[82]  
     6th millennium BC: Irrigation in Khuzistan, Iran[83][84]  
-    6000-3200 BC: Proto-writing in present day Egypt, Iraq, Serbia, China and Pakistan.[85]  
+    6000-3200 BC: Proto-writing found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.
     5000 BC: Copper smelting in Serbia[86]  
     5000 BC: Seawall in Israel[87]  
     5th millennium BC: Lacquer in China[88][89]  
