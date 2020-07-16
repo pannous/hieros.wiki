@@ -42,4 +42,6 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
 
 [[https://en.wikipedia.org/wiki/Early_European_Farmers]]
 
+EEFs had initially spread agriculture throughout Europe largely without admixture with local WHGs. 
+
 During Late Neolithic and Bronze Age, a dramatic sex-bias was detected, suggesting heavy mixing between migrating males with steppe-related ancestry and local females with EEF ancestry.
