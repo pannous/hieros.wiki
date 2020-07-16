@@ -6,6 +6,10 @@ This population is genetically differentiated from the rest of the known Pleisto
 
 It has been discovered[1] that populations of the Anatolian Neolithic derive a significant portion of their ancestry from the AHG, suggesting that agriculture was adopted in situ by these hunter-gatherers and not spread by demic diffusion into the region.
 
+However they seem to be not too far separated from Levantine influences/ancestors:
+
+![](https://upload.wikimedia.org/wikipedia/commons/5/53/PCA_AHG.png)
+
 EEFs had initially spread agriculture throughout Europe largely without admixture with local WHGs. 
 
 During Late Neolithic and Bronze Age, a dramatic sex-bias was detected, suggesting heavy mixing between migrating males with steppe-related ancestry and local females with EEF ancestry. Not exclusive: increases in hunter-gatherer ancestry during the Middle Neolithic appeared to be largely the result of males with hunter-gatherer ancestry mixing with females with EEF ancestry. Middle Neolithic Europeans overwhelmingly carried hunter-gatherer paternal lineages and EEF maternal lineages. Hunter-gatherer ancestry was even higher among Late Neolithic samples from the Cucuteni–Trypillia culture, Funnelbeaker culture and Globular Amphora culture, which carried about 75-80% EEF ancestry while being dominated by hunter-gatherer paternal lineages.
