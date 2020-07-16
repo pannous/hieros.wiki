@@ -1,8 +1,8 @@
 Agricultural and Proto-Agricultural Eras  
 
-[[https://en.wikipedia.org/wiki/Timeline_of_historic_inventions]]
+[[https://en.wikipedia.org/wiki/Timeline_of_historic_inventions]]  
 
-Following [[Paleolithic inventions]]
+Following [[Paleolithic inventions]]  
 
 The end of the Last Glacial Period ("ice age") and the beginning of the Holocene around 11.7 ka coincide with the Agricultural Revolution, marking the beginning of the agricultural era, which persisted until the industrial revolution.  
 Neolithic and Late Mesolithic  
@@ -23,7 +23,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     6500 BC: Evidence of lead smelting in Çatalhöyük, Turkey[81]  
     6000 BC: Kiln in Mesopotamia (Iraq)[82]  
     6th millennium BC: Irrigation in Khuzistan, Iran[83][84]  
-    6000-3200 BC: Proto-writing found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.
+    6000-3200 BC: Proto-writing found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.  
     5000 BC: Copper smelting in Serbia[86]  
     5000 BC: Seawall in Israel[87]  
     5th millennium BC: Lacquer in China[88][89]  
@@ -39,6 +39,6 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     3500 BC: Domestication of the horse[107][108][109]  
     3500 BC: Wine as general anesthesia in Sumer.[110]  
     3500 BC: Seal (emblem) invented around in the Near East, at the contemporary sites of Uruk in southern Mesopotamia and slightly later at Susa in south-western Iran during the Proto-Elamite period, and they follow the development of stamp seals in the Halaf culture or slightly earlier.[111]  
-    3400-3100 BC: Tattoos in southern Europe[112][113]  !!
+    3400-3100 BC: Tattoos in southern Europe[112][113]  !!  
 
-[Early European farmers](EEF)
+[Early European farmers](EEF)  

@@ -25,7 +25,7 @@ Upper Paleolithic to Early Mesolithic
     47ka IUP Initial Upper Paleolithic toolkit replacing Neanderthals, with beads and necklaces  
     49-30 ka: Ground stone tools – fragments of an axe in Australia date to 49-45 ka, more appear in Japan closer to 30 ka, and elsewhere closer to the Neolithic.[42][43]  
     47 ka: The oldest-known mines in the world are from Swaziland, and extracted hematite for the production of the red pigment ochre.[44][45]  
-    44 ka: Long Flint Knives (Ahmarian)
+    44 ka: Long Flint Knives (Ahmarian)  
     44–42 ka: Tally sticks (see Lebombo bone) in Swaziland[46]  
     43.7 ka: Cave painting in Indonesia[47][48]  
     40-20 ka: Domestication of the Grey Wolf[49]  
@@ -36,17 +36,17 @@ Upper Paleolithic to Early Mesolithic
     28 ka: **Rope**[59]  
     28 ka: Phallus in Germany[60]  
     26 ka: Ceramics in Europe.[61] (Figurines, not pottery)  
-    23 ka: earliest known intensive usage of plants in the Levant, Ohalo II site
+    23 ka: earliest known intensive usage of plants in the Levant, Ohalo II site  
     19 ka: Bullroarer in Ukraine[62]  
-    18 ka: First and only settlement [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)
+    18 ka: First and only settlement [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)  
     16 ka: Pottery in China, Korea, Japan[63]  
     14.5 ka: **Bread** in Jordan[64][65]  
     14 ka: Dentistry in northern Italy[66]  
-    14 ka: subterranean stone foundations for tents, No traces of mudbrick yet
+    14 ka: subterranean stone foundations for tents, No traces of mudbrick yet  
 
-round houses have a diameter between three and six meters, and they contain a central round or subrectangular fireplace. In Ain Mallaha traces of postholes have been identified. Villages/camps can cover 15 to over 1,000 square meters. 
+round houses have a diameter between three and six meters, and they contain a central round or subrectangular fireplace. In Ain Mallaha traces of postholes have been identified. Villages/camps can cover 15 to over 1,000 square meters.  
 
-![](https://upload.wikimedia.org/wikipedia/commons/e/e7/%C5%9Eanl%C4%B1urfa_M%C3%BCzesi_bar%C4%B1nak.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/e/e7/%C5%9Eanl%C4%B1urfa_M%C3%BCzesi_bar%C4%B1nak.jpg)  
 
 40ka? old **aboriginal** techniques used before european settlers arrived:  
 [aboriginal inventions](https://www.australiangeographic.com.au/topics/history-culture/2015/03/aboriginal-australian-inventions/) :  
@@ -64,9 +64,9 @@ game using spinning tops made from a rainforest gourd, beeswax, bark fibre and h
 Tents? and Houses?  
 Early Signs of both before Gobekli Tepe: Stone circles as foundation/tent-poles?  
 
-Three different house architectures developing in [[https://en.wikipedia.org/wiki/%C3%87ay%C3%B6n%C3%BC]]
-Initially Round houses the south Levante, square in the North
+Three different house architectures developing in [[https://en.wikipedia.org/wiki/%C3%87ay%C3%B6n%C3%BC]]  
+Initially Round houses the south Levante, square in the North  
 
 Hütte [Hut](Hut) comes from Hide!  
 
-[[Neolithic inventions]]
+[[Neolithic inventions]]  

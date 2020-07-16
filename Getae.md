@@ -1,13 +1,13 @@
-[5.3] The Thracians are the most populous nation in the world, except the Indians.
-The Thracians bear many names in the different regions of their country, but all of them have like usages in every respect.
+[5.3] The Thracians are the most populous nation in the world, except the Indians.  
+The Thracians bear many names in the different regions of their country, but all of them have like usages in every respect.  
 
-      Herodotes Terpsichore (book 5 paragraph 3 page 410)
+      Herodotes Terpsichore (book 5 paragraph 3 page 410)  
 
-[[Herodotes]]
+[[Herodotes]]  
 
-The Getae and Sakae and variants seem to be the biggest subgroups / most frequently used ethnonyms.
+The Getae and Sakae and variants seem to be the biggest subgroups / most frequently used ethnonyms.  
 
-http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.htm
+http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.htm  
 
 **Geten** und **Trauser** sind die wichtigsten Stämme dieses Volkes, deren Philosophen sich einzig den Griechen messen können.  
    Herodotes citation needed  
@@ -78,18 +78,18 @@ The Geats (/ˈɡiːts/, /ˈɡeɪəts/ or /ˈjæts/)[1][2] (Old English: gēatas 
 
 Cotton @ Merhgarh  
 
-Massagetae > Sakae Saxons & Getae [[ethnonym]]s
+Massagetae > Sakae Saxons & Getae [[ethnonym]]s  
 
-[[Sesostris]] passed over to Europe from Asia and subdued the Scythians and also the Thracians. 
+[[Sesostris]] passed over to Europe from Asia and subdued the Scythians and also the Thracians.  
 
-[4.11] There is also another different story, now to be related, in which I am more inclined to put faith than in any other. It is that the wandering Scythians once dwelt in Asia, and there warred with the Massagetae. For the land which is now inhabited by the Scyths was formerly the country of the Cimmerians.  Scythia still retains traces of the Cimmerians; there are Cimmerian castles, and a Cimmerian ferry, also a tract called Cimmeria. It appears likewise that the Cimmerians, when they fled into Asia to escape the Scyths… The Scyths, it is plain, pursued them, and missing their road, poured into Media.  For the Cimmerians kept the line which led along the sea-shore, but the Scyths in their pursuit held the Caucasus upon their right, thus proceeding inland, and falling upon Media. This account is one which is common both to Greeks and barbarians.
+[4.11] There is also another different story, now to be related, in which I am more inclined to put faith than in any other. It is that the wandering Scythians once dwelt in Asia, and there warred with the Massagetae. For the land which is now inhabited by the Scyths was formerly the country of the Cimmerians.  Scythia still retains traces of the Cimmerians; there are Cimmerian castles, and a Cimmerian ferry, also a tract called Cimmeria. It appears likewise that the Cimmerians, when they fled into Asia to escape the Scyths… The Scyths, it is plain, pursued them, and missing their road, poured into Media.  For the Cimmerians kept the line which led along the sea-shore, but the Scyths in their pursuit held the Caucasus upon their right, thus proceeding inland, and falling upon Media. This account is one which is common both to Greeks and barbarians.  
 
-… still further, the gold-guarding griffins; and beyond these, the Hyperboreans, who extended to the sea. (griffins = common eagle icon!)
+… still further, the gold-guarding griffins; and beyond these, the Hyperboreans, who extended to the sea. (griffins = common eagle icon!)  
 
-As the extent of Scythia is very great, … Above, to the northward of the farthest dwellers in Scythia, the country is said to be concealed from sight and made impassable by reason of the feathers which are shed abroad abundantly. The earth and air are alike full of them, and this it is which prevents the eye from obtaining any view of the region. … near Gades …  some say that the Ocean begins in the east, and runs the whole way round the world
+As the extent of Scythia is very great, … Above, to the northward of the farthest dwellers in Scythia, the country is said to be concealed from sight and made impassable by reason of the feathers which are shed abroad abundantly. The earth and air are alike full of them, and this it is which prevents the eye from obtaining any view of the region. … near Gades …  some say that the Ocean begins in the east, and runs the whole way round the world  
 
-Assuming a Skandinavian origin for the Goths is like assuming the origin of Indians in Hyderabad.
+Assuming a Skandinavian origin for the Goths is like assuming the origin of Indians in Hyderabad.  
 
-[5.7] The gods which they worship are but three, Mars, Bacchus, and Dian. Their kings, however, unlike the rest of the citizens, worship Mercury more than any other god, always swearing by his name, and declaring that they are themselves sprung from him.
+[5.7] The gods which they worship are but three, Mars, Bacchus, and Dian. Their kings, however, unlike the rest of the citizens, worship Mercury more than any other god, always swearing by his name, and declaring that they are themselves sprung from him.  
 
-[5.8] Their wealthy ones are buried in the following fashion. The body is laid out for three days; and during this time they kill victims of all kinds, and feast upon them, after first bewailing the departed. Then they either burn the body or else bury it in the ground. Lastly, they raise a mound over the grave, and hold games of all sorts, wherein the single combat is awarded the highest prize. Such is the mode of burial among the Thracians. 
+[5.8] Their wealthy ones are buried in the following fashion. The body is laid out for three days; and during this time they kill victims of all kinds, and feast upon them, after first bewailing the departed. Then they either burn the body or else bury it in the ground. Lastly, they raise a mound over the grave, and hold games of all sorts, wherein the single combat is awarded the highest prize. Such is the mode of burial among the Thracians.  

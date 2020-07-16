@@ -14,10 +14,10 @@ Kartvelian languages belong to the [Eurasian](Eurasian) superfamily :
 3rd p. 		|𓋴𓈖𓏪 sνn |eseni	|𓋴𓈖𓏤𓏤𓏤 s'n𓏤𓏤𓏤 		|semn⋍them (their)  
 
 note the second person 𓏏𓎡𓈖𓏪 tkven!  
-This perfectly capsules the alternating Egyptian orthography between 𓏏&𓎡 t&k [[𐌶]]𐍅&[[𐌲]][[𐌵]]!!   
-𐌹𐌶𐍅𐌰𐍂 𐌹𐌲𐌵𐌰𐍂 >Euch,Euer
+This perfectly capsules the alternating Egyptian orthography between 𓏏&𓎡 t&k [[𐌶]]𐍅&[[𐌲]][[𐌵]]!!  
+𐌹𐌶𐍅𐌰𐍂 𐌹𐌲𐌵𐌰𐍂 >Euch,Euer  
 
-  
+
 𓏏𓍿 as th/c is forgivably cose to 'sh'  
 
 reading 𓈖 as νn : ν greek is n latin  (victor⇔niktor) also 𓈖 is the genetive *gvn: von  
