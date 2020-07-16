@@ -64,3 +64,5 @@ Tents? and Houses?
 Early Signs of both before Gobekli Tepe: Stone circles as foundation/tent-poles?  
 
 Hütte [Hut](Hut) comes from Hide!  
+
+[[Neolithic inventions]]
