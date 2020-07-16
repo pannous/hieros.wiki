@@ -1,5 +1,7 @@
 Agricultural and Proto-Agricultural Eras  
 
+Following [[Paleolithic inventions]]
+
 The end of the Last Glacial Period ("ice age") and the beginning of the Holocene around 11.7 ka coincide with the Agricultural Revolution, marking the beginning of the agricultural era, which persisted until the industrial revolution.  
 Neolithic and Late Mesolithic  
 
