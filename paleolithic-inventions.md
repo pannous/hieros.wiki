@@ -43,6 +43,8 @@ Upper Paleolithic to Early Mesolithic
     14 ka: Dentistry in northern Italy[66]  
     14 ka: subterranean stone foundations for tents, No traces of mudbrick yet
 
+round houses have a diameter between three and six meters, and they contain a central round or subrectangular fireplace. In Ain Mallaha traces of postholes have been identified. Villages/camps can cover 15 to over 1,000 square meters. 
+
 40ka? old **aboriginal** techniques used before european settlers arrived:  
 [aboriginal inventions](https://www.australiangeographic.com.au/topics/history-culture/2015/03/aboriginal-australian-inventions/) :  
 The boomerang  
