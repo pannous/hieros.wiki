@@ -13,7 +13,7 @@ Kartvelian languages belong to the [Eurasian](Eurasian) superfamily :
 2nd p. 		|𓏏𓈖𓏪 tνn|tkven 	|𓏏𓈖𓏤𓏤𓏤 t'n𓏤𓏤𓏤 		|ton,thine  
 3rd p. 		|𓋴𓈖𓏪 sνn |eseni	|𓋴𓈖𓏤𓏤𓏤 s'n𓏤𓏤𓏤 		|semn⋍them (their)  
 
-note the second person 𓏏𓎡𓈖𓏪 tkven !
+note the second person 𓏏𓎡𓈖𓏪 tkven!  
 This perfectly capsules the alternating Egyptian orthography between 𓏏&𓎡 t&k [[𐌶]]𐍅&[[𐌲]][[𐌵]]!!   
 𐌹𐌶𐍅𐌰𐍂 𐌹𐌲𐌵𐌰𐍂 >Euch,Euer
 
