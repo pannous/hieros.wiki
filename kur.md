@@ -67,6 +67,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓊿](𓊿) ערב = غَرْب‎  Grab@ḡarb (west𓋀) Arb = Abend-Land ⇔ [𓅨](𓅨) garb=part 𓋴𓁷𓂋𓀜?  
 [𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Rabe raven (gray-bird / great-bird) [𓅆](𓅆) griffon, gryphon  
 [𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Haraba... > Horvs > [Horus](Horus) , avis  
+[[𓅐]] Geier [[Gaia]] = [[Nature]] / [[Mutter]] Erde für Germanen  
 [𓋓](𓋓)[𓋘](𓋘) crown ⋍ 𓐍𓏏𓏮𓋘 @ kur/throne ⲁⲛϫⲱϫ AnKuron 円𐘮⋍京 *KRAŊ=京  𓋚𓋙𓋒𓋑𓋔  
 [𓐍](𓐍) gray kara kala[de]: dark color  𓋴𓈎𓂋𓌪 scar ⇔ 𓊿𓊻  
 𓈎𓂋𓂋𓊡  storm (-cloud)|coort कोहरा kohrā.di grottig > cloudy  4 Kur-Winde™  
@@ -207,7 +208,7 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
 𒍝 KurTa? 𓎡𓍿𓏏 : ZA 𒍝 thy zain : your/ta  
 𒆸 GUR4 (KUR4) groß great 𓋴𓂋[𓃱](𓃱)  𓈎𓄿𓅱𓀠   gir8 (kir3)  
 𒋛 horn (sé=ZI,sú=ZU šu) corner keras *keron! 𒋛 𒋝  
-𒌵 URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu ⇔ 𒃻 šá  city!  
+𒌵 URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu ⇔ 𒃻 šá  city!  
 𒃲 *Gur [𓅨](𓅨) Gul ⇔ 𒐼 Šar ⇔ 𒆳 KÚR ⇔ 𒃼 Gar  
 𒌷 Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters Γ𒂅𒂆 Gammas  
 𒂡 KESH/KEŠ_𒆟 Kreuz! 𓋹 ancearth 𒀭𒆠𒁴 𓃶  
