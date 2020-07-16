@@ -71,8 +71,11 @@ Hütte [Hut](Hut) comes from Hide!
 
 [Mesolithic Egypt](https://en.wikipedia.org/wiki/Prehistoric_Egypt#Mesolithic)  
 
-Around 6000 BC, Neolithic settlements appear all over Egypt.[19] Studies based on morphological, genetic, and archaeological data have attributed these settlements to migrants from the Fertile Crescent 
+The Harifians are viewed as migrating out of the Fayyum and the eastern deserts of Egypt during the late Mesolithic to merge with the Pre-Pottery Neolithic B (PPNB)[b] culture, whose tool assemblage resembles that of the Harifian. This assimilation led to the Circum-Arabian Nomadic Pastoral Complex, a group of cultures that invented nomadic pastoralism, and may have been the original culture which spread Proto-Semitic languages throughout Mesopotamia.
 
 [[Neolithic]]
+
+Around 6000 BC, Neolithic settlements appear all over Egypt.[19] Studies based on morphological, genetic, and archaeological data have attributed these settlements to migrants from the Fertile Crescent 
+
 
 [[Neolithic inventions]]  
