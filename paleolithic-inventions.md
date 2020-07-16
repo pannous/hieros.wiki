@@ -41,6 +41,7 @@ Upper Paleolithic to Early Mesolithic
     16 ka: Pottery in China, Korea, Japan[63]  
     14.5 ka: **Bread** in Jordan[64][65]  
     14 ka: Dentistry in northern Italy[66]  
+    14 ka: subterranean stone foundations for tents, No traces of mudbrick yet
 
 40ka? old **aboriginal** techniques used before european settlers arrived:  
 [aboriginal inventions](https://www.australiangeographic.com.au/topics/history-culture/2015/03/aboriginal-australian-inventions/) :  
