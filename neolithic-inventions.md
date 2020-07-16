@@ -44,4 +44,4 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
 
 EEFs had initially spread agriculture throughout Europe largely without admixture with local WHGs. 
 
-During Late Neolithic and Bronze Age, a dramatic sex-bias was detected, suggesting heavy mixing between migrating males with steppe-related ancestry and local females with EEF ancestry.
+During Late Neolithic and Bronze Age, a dramatic sex-bias was detected, suggesting heavy mixing between migrating males with steppe-related ancestry and local females with EEF ancestry. Not exclusive: increases in hunter-gatherer ancestry during the Middle Neolithic appeared to be largely the result of males with hunter-gatherer ancestry mixing with females with EEF ancestry. 
