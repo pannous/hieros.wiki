@@ -10,7 +10,7 @@ However they seem to be not too far separated from Levantine influences/ancestor
 
 ![](https://upload.wikimedia.org/wikipedia/commons/5/53/PCA_AHG.png)
 
-The Kfar HaHoresh Individuum is of high significance
+The Kfar HaHoresh Individuum is of high significance, a PPNA regional funerary center
 
 EEFs had initially spread agriculture throughout Europe largely without admixture with local WHGs. 
 
