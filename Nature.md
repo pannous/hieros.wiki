@@ -11,3 +11,5 @@
 *   𓅐 ≠ 𓄿 Aar.[gul](gul) արծուի (ar[cui](cui)) eagle aquila ˋⲁϧⲱⲙ عُقَاب‎ ʿuqāb? qartal دال‎ (dâl) 𓅲[𓅂](𓅂)[𓄜](𓄜)[𓄛](𓄛)  
 
 Vultures feature _very_ prominently in the iconography of Gobekli Tepe, Çatalhöyük and Jericho.
+
+[[Neolithic]] cult of exhumation! Let Mother Nature eat the flesh of ancestors.
