@@ -1,4 +1,6 @@
-Many millenia after pottery was invented in East Asia, it made it's way to the Neolithic Revolution of the Middle East (probably via the Volga - Sibera corridor). [𓃟](𓃟)  
+The neolithic is defined in Russia as the age of pottery
+
+Many millenia after **pottery** was [invented](neolithic inventions) in East Asia, it made it's way to the Neolithic Revolution of the Middle East (probably via the Volga - Sibera corridor). [𓃟](𓃟)  
 
 
 First settlers (with pottery)  
