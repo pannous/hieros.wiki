@@ -53,3 +53,5 @@ In the southern Balkans, the Middle Neolithic farmers display reduced levels of 
 During the Bronze Age Iberia experienced a significant genetic turnover, with 100% of the paternal ancestry and 40% of the overall ancestry being replaced by peoples with steppe-related ancestry.
 
 A massacre of early Neolithic farmers in the high Pyrenees
+
+EEF from Iberia almost entirely replaced the native Irish Hunter-Gatherers through a rapid maritime colonization. Peoples of the Irish and British Neolithic carried almost entirely the paternal haplogroup I-M284, suggesting that these societies were strongly patrilineal. A Neolithic royal buried at Newgrange was found to be highly inbred and possibly the product of an incestual relationship, suggesting that this community was highly socially stratified and dominated by a line of powerful "god-kings"
