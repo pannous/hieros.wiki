@@ -70,6 +70,9 @@ Initially Round houses the south Levante, square in the North
 Hütte [Hut](Hut) comes from Hide!  
 
 [Mesolithic Egypt](https://en.wikipedia.org/wiki/Prehistoric_Egypt#Mesolithic)  
+
+Around 6000 BC, Neolithic settlements appear all over Egypt.[19] Studies based on morphological, genetic, and archaeological data have attributed these settlements to migrants from the Fertile Crescent 
+
 [[Neolithic]]
 
 [[Neolithic inventions]]  
