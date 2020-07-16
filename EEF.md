@@ -12,6 +12,8 @@ However they seem to be not too far separated from Levantine influences/ancestor
 
 ![](https://upload.wikimedia.org/wikipedia/commons/5/53/PCA_AHG.png)
 
+Do these three clusters correspond to the three 'tribes' in the Bible and to archaeological cultures?
+
 The Kfar HaHoresh Individuum is of high significance, a PPNA regional funerary center
 
 If the green Anatolian ChL Individuum turns out to be R1 it is a (representative) key figure in joining the distinct branch of Caucasian/Iranian ancestors.
