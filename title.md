@@ -1,9 +1,8 @@
 
 𓏏 𓇋 𓏏 𓂅||(written) sign| [tattoo](tattoo) **title** 𓍷𓂇 schatulle ⇔ statue, status, statute :  
 𓏏 𓅱 𓏏 𓀾||**statue**, image, figure, likeness| sTatue 𓏏𓅱𓏏𓀾 vs ^^ taint  
-𓏏 𓅱 𓏏 𓀾||•**[Totem](https://en.wikipedia.org/wiki/Totem)**| 𐌸𐌹𐌿𐌳𐌰𐌽𐍉𐌽 𐌸𐌹𐌿𐌳... [Tutelary](https://en.wikipedia.org/wiki/Tutelary_deity) City Gods
-
-<> Tonás Dainas Dianas Genies [[Deus]] Devata Druiten Tudigong
+𓏏 𓅱 𓏏 𓀾||•**[Totem](https://en.wikipedia.org/wiki/Totem)**| 𐌸𐌹𐌿𐌳𐌰𐌽𐍉𐌽 𐌸𐌹𐌿𐌳... [Tutelary](https://en.wikipedia.org/wiki/Tutelary_deity) City Gods  
+𓏏 𓅱 𓏏 𓀾||• Devata |Diwata Devad Tonás Dainas Dianas **Genies** [[Deus]] Druiten Tudigong
 
 Totems invented rather late: first found example 11.5 ka
 
