@@ -17,3 +17,5 @@ New genetic shows that the migration of agriculturalists from the Middle East re
 https://en.wikipedia.org/wiki/Neman_culture  
 
 Eventually the culture was overtaken by the [Corded Ware culture](https://en.wikipedia.org/wiki/Corded_Ware_culture) and Globular Amphora culture.  
+
+The copper kings reached Egypt in the Maadi culture of Lower Egypt with strong connections to the southern Levant, and Naqada III of Upper Egypt with strong connections to Mesopotamia and Iran.
