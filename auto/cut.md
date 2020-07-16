@@ -2,7 +2,7 @@
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
 over a thousand words with √CUT root, with sub-clusters in all Eurasian language families.  
 
-Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel
+Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel  
 
 CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut  
 

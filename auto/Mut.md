@@ -1,1 +1,1 @@
-[𓅑](𓅑)  [[Mother]] [[Nature]] 
+[𓅑](𓅑)  [[Mother]] [[Nature]]  
