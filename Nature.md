@@ -1,7 +1,8 @@
 [[Mother]] Nature 𓈖𓏏𓂋𓏯[𓅐](𓅐)  
 *   nvlture [𓈖](𓈖)𓏏𓂋𓏯𓅭  ⲛⲟϣⲉⲣ = vulture 𓅐  n-sh-r 𓅐  
 *   nattura 𓈖𓇑𓇑𓏏[𓇳](𓇳)  (𐦌NE 𓇓shu  出chū 屮chè 子zi 𓇑𓇑ttu:[dual](Dual))  
-*   nature 𓈖𓏏[𓊖](𓊖)  
+*   nature 𓈖𓏏[𓊖](𓊖) <> [[Nagar]] •Nau[[Kur]]
+*   nature & Indra 𓈖𓏏𓂋[[𓊹]]  
 *   nurture 𓅐(protectea) 𓈖𓉔𓏏𓉐 Nottor = shelter, hort [𓉞](𓉞)[𓉗](𓉗) Hut  
 *   𐏏 nature =	𐎐Na 𒌍 Shur 30 /  Earth ‘eš’ 𒐁𒌍 'BUUMISH' ?  
 *   鹰鸟 ên-tiâu niao.diao 鸟雕 vulTure/eagle 𓅲[𓅂](𓅂)[𓄜](𓄜)[𓄛](𓄛)  
