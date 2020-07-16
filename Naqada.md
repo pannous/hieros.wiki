@@ -27,3 +27,8 @@ In addition to the evidence available to Petrie et al., proponents also point ou
 
 
 Naqada III later replaced the earlier Maadi culture of upper Egypt which came from the Levante.
+
+A few hundred years later much of the Egyptian elite interbred with locals, so that the result looks this:
+![](https://upload.wikimedia.org/wikipedia/commons/4/4d/Races2.jpg)
+
+According to [[Herodotus]] there was one woman and one native in the succession of pharaohs. In reality both numbers were significantly higher.
