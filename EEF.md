@@ -1,0 +1,21 @@
+Anatolian hunter-gatherers (AHG) were a human Epipaleolithic population that inhabited central Anatolia around 13,642-13,073 BCE. This population constitutes the main ancestral genetic contribution of the present-day Europeans:
+
+[[https://en.wikipedia.org/wiki/Early_European_Farmers]]
+
+This population is genetically differentiated from the rest of the known Pleistocene populations.
+
+It has been discovered[1] that populations of the Anatolian Neolithic derive a significant portion of their ancestry from the AHG, suggesting that agriculture was adopted in situ by these hunter-gatherers and not spread by demic diffusion into the region.
+
+EEFs had initially spread agriculture throughout Europe largely without admixture with local WHGs. 
+
+During Late Neolithic and Bronze Age, a dramatic sex-bias was detected, suggesting heavy mixing between migrating males with steppe-related ancestry and local females with EEF ancestry. Not exclusive: increases in hunter-gatherer ancestry during the Middle Neolithic appeared to be largely the result of males with hunter-gatherer ancestry mixing with females with EEF ancestry. Middle Neolithic Europeans overwhelmingly carried hunter-gatherer paternal lineages and EEF maternal lineages. Hunter-gatherer ancestry was even higher among Late Neolithic samples from the Cucuteni–Trypillia culture, Funnelbeaker culture and Globular Amphora culture, which carried about 75-80% EEF ancestry while being dominated by hunter-gatherer paternal lineages.
+
+Reflected in the tradition of traveling girls?
+
+In the southern Balkans, the Middle Neolithic farmers display reduced levels of EEF ancestry increased amounts of ancestry related to **Caucasian** Hunter-Gatherers (CHGs), suggesting further gene flow from Anatolia, which continued into the Bronze Age.
+
+During the Bronze Age Iberia experienced a significant genetic turnover, with 100% of the paternal ancestry and 40% of the overall ancestry being replaced by peoples with steppe-related ancestry.
+
+A massacre of early Neolithic farmers in the high Pyrenees
+
+EEF from Iberia almost entirely replaced the native Irish Hunter-Gatherers through a rapid maritime colonization. Peoples of the Irish and British Neolithic carried almost entirely the paternal haplogroup I-M284, suggesting that these societies were strongly patrilineal. A Neolithic royal buried at Newgrange was found to be highly inbred and possibly the product of an incestual relationship, suggesting that this community was highly socially stratified and dominated by a line of powerful "god-kings"
