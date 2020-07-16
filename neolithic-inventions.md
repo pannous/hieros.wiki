@@ -41,3 +41,5 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     3400-3100 BC: Tattoos in southern Europe[112][113]  !!
 
 [[https://en.wikipedia.org/wiki/Early_European_Farmers]]
+
+During Late Neolithic and Bronze Age, a dramatic sex-bias was detected, suggesting heavy mixing between migrating males with steppe-related ancestry and local females with EEF ancestry.
