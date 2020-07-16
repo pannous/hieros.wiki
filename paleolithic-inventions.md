@@ -65,7 +65,7 @@ Tents? and Houses?
 Early Signs of both before Gobekli Tepe: Stone circles as foundation/tent-poles?  
 
 Three different house architectures developing in [[https://en.wikipedia.org/wiki/%C3%87ay%C3%B6n%C3%BC]]
-Initially Round house is the south Levante, square in the North
+Initially Round houses the south Levante, square in the North
 
 Hütte [Hut](Hut) comes from Hide!  
 
