@@ -49,3 +49,5 @@ During Late Neolithic and Bronze Age, a dramatic sex-bias was detected, suggesti
 Reflected in the tradition of traveling girls?
 
 In the southern Balkans, the Middle Neolithic farmers display reduced levels of EEF ancestry increased amounts of ancestry related to **Caucasian** Hunter-Gatherers (CHGs), suggesting further gene flow from Anatolia, which continued into the Bronze Age.
+
+During the Bronze Age Iberia experienced a significant genetic turnover, with 100% of the paternal ancestry and 40% of the overall ancestry being replaced by peoples with steppe-related ancestry.
