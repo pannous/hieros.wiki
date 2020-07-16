@@ -69,7 +69,7 @@ Initially Round houses the south Levante, square in the North
 
 Hütte [Hut](Hut) comes from Hide!  
 
-[[Mesolithic Egypt]]
+[Mesolithic Egypt](https://en.wikipedia.org/wiki/Prehistoric_Egypt#Mesolithic)  
 [[Neolithic]]
 
 [[Neolithic inventions]]  
