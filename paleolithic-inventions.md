@@ -45,6 +45,8 @@ Upper Paleolithic to Early Mesolithic
 
 round houses have a diameter between three and six meters, and they contain a central round or subrectangular fireplace. In Ain Mallaha traces of postholes have been identified. Villages/camps can cover 15 to over 1,000 square meters. 
 
+![](https://en.wikipedia.org/wiki/Natufian_culture#/media/File:%C5%9Eanl%C4%B1urfa_M%C3%BCzesi_bar%C4%B1nak.jpg)
+
 40ka? old **aboriginal** techniques used before european settlers arrived:  
 [aboriginal inventions](https://www.australiangeographic.com.au/topics/history-culture/2015/03/aboriginal-australian-inventions/) :  
 The boomerang  
