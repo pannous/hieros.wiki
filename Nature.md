@@ -9,7 +9,8 @@
 *   𓅐 Nature [vulture](https://en.wiktionary.org/wiki/vulture#Translations) ⋍= 𓄿 [eagle](https://en.wiktionary.org/wiki/eagle#Translations):  
 *   𒈾𒀾𒊒 (našru) 𐎐𐎌𐎗 (nšr) نسر‎ m (nesr) נשרא‎ m (nišrā’) ንስረ (nəsrä) ⇔ [mizraim](mizraim)  
 *   𓅐 ≠ 𓄿 Aar.[gul](gul) արծուի (ar[cui](cui)) eagle aquila ˋⲁϧⲱⲙ عُقَاب‎ ʿuqāb? qartal دال‎ (dâl) 𓅲[𓅂](𓅂)[𓄜](𓄜)[𓄛](𓄛)  
-*   𓅐 = Geier [[Gaia]] (Mutter Erde für [Ger](Kur)manen)
+*   𓅐 = Geier [[Gaia]] (Mutter Erde für [Ger](Kur)manen) Geo Geb Ki Nin.Kurshag [Earth Goddess](https://en.wikipedia.org/wiki/Earth_goddess)
+*   Nut 𓈖𓏏𓂋𓏯[𓅐](𓅐) sky goddess!! Conflicting system see [[Georgian]] [[cosmology]]
 
 Vultures feature _very_ prominently in the iconography of Gobekli Tepe, Çatalhöyük and Jericho.
 
