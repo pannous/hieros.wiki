@@ -27,3 +27,5 @@ Tell Brak (Nagar, Nawar) @ Hasakah
 *NIAH.GWAR Na.QVAR : Na.Kar ancient form nice!!  
 Nagar ⇔ Našar ⇔ Nys / Ašar !?!  
 East of the mound lies a dried lake named "Khatuniah" which was recorded as "Lacus Beberaci" (the lake of Brak) Khatti Barbari yes!  
+
+𒈔 4*LU <> [[Kur]]u? (𒇽 Lu = Leute / •Roman?)
