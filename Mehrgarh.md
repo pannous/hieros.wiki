@@ -33,7 +33,8 @@ https://en.wikipedia.org/wiki/Andronovo
 [Meluchha](https://en.wikipedia.org/wiki/Meluḫḫa)@Wiki Sumer Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠)  
 https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan Mecca 
 
-𒈛𒄩 Luka <> 𒇽 𒈗 Lugal?
+𒈛𒄩 Luka® <> Lahore Mul'tan
+𒈛𒄩 Luka® <> 𒇽 𒈗 Lugal ?
 
 https://en.wikipedia.org/wiki/Mleccha Indigenous Dravidian vs Arian  
 
