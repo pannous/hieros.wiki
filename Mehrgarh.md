@@ -36,7 +36,8 @@ https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan Mecca
 𒈛𒄩 Luka® <> Lahore Lava.Pura/Lava.Kure    Mul'tan
 𒈛𒄩 Luka® <> 𒇽 𒈗 Lugal ?
 
-𒈛 4-rivers Eden <> Punjab?  
+𒈛 4-rivers <> Punjab?  
+𒈛 4-rivers Eden Meluchha:Miel+Lagh 
 
 https://en.wikipedia.org/wiki/Mleccha Indigenous Dravidian vs Arian  
 
