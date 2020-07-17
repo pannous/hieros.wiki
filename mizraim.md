@@ -11,3 +11,5 @@ Neo-Babylonian texts use the term Mizraim for Egypt.[3] The name was, for instan
 According to Genesis 10, Mizraim son of Ham was the younger brother of Cush and elder brother of Phut and Canaan, whose families together made up the Hamite branch of Noah's descendants. Mizraim's sons were Ludim, Anamim, Lehabim, Naphtuhim, Pathrusim, Casluhim (out of whom came Philistim), and Caphtorim.[7]  
 
 Mizraim = [Magan](https://en.wikipedia.org/wiki/Magan_(civilization)) 𒈣𒃶 ?
+
+Meluhha = [[Mehrgarh]]
