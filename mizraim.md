@@ -9,3 +9,5 @@ Mizraim (Hebrew: מִצְרַיִם / מִצְרָיִם, Modern Mitzráyim Tibe
 Neo-Babylonian texts use the term Mizraim for Egypt.[3] The name was, for instance, inscribed on the Ishtar Gate of Babylon.[citation needed] Ugaritic inscriptions refer to Egypt as Mṣrm,[4] in the 14th century B.C. Amarna tablets it is called Misri,[5] and Assyrian records called Egypt Mu-ṣur.[6] The Classical Arabic word for Egypt is Miṣr / Miṣru, the name that refers to Egypt in the Quran, though the word is pronounced as Maṣr in Egyptian colloquial arabic.  
 
 According to Genesis 10, Mizraim son of Ham was the younger brother of Cush and elder brother of Phut and Canaan, whose families together made up the Hamite branch of Noah's descendants. Mizraim's sons were Ludim, Anamim, Lehabim, Naphtuhim, Pathrusim, Casluhim (out of whom came Philistim), and Caphtorim.[7]  
+
+Mizraim = [Magan](https://en.wikipedia.org/wiki/Magan_(civilization)) 𒈣𒃶 ?
