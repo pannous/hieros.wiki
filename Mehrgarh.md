@@ -1,7 +1,7 @@
-
-
 [Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh)@Wiki  
 
+Starting as earliest known Neolithic outposts:  
+The rectangular houses of Merghah as well as the female figurines are essentially identical with those of the Near East.[11]
 
 COPPERS before HARAPPA INDUS VALLEY!  
 The oldest known example of the lost-wax technique comes from a 6,000-year-old copper, wheel-shaped amulet found at Mehrgarh, Pakistan.[11]  Copper as early as Period IIB 5100BCE–**4800BCE**  
