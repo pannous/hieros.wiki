@@ -1,6 +1,7 @@
 Terminal symbols of [nouns](Nouns)  
 
 [𓅱](𓅱)[𓍢](𓍢) plural marker 'w','wn','en','wr','er','ren','men' (before 𓏛)  
+[[𓏌]][[𓅱]] -ner -urn similar to above (todo)  
 [𓏛](𓏛) general terminal symbol for nouns, verbs, etc  
 [[𓏝]] -ø -ta -ty < -𐌸𐌰 -ter -tion -tum -dom -tiness -𐌸𐍃 -𐌸𐍅𐌰
 [𓇾](𓇾) Terminal symbol for 'ter'(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar  
