@@ -35,6 +35,8 @@ How shall we call him?
 
 Nimrod? NINDA2 𒈗 Titan>Satan? [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? Qufus? Cheops Coptus? KurMan German Goliath? Cult Celt Kh[[min]] [[human]] [[hero]]? King Qwanag Wanax 王 Basileo BossiLeon B.L Bal EN LUGAL 𒈗 legal legis regalis 
 
+[[𓋒]] Taïr Tauri Tyrant of : Tee Two Lands = Taui [[𓈇]][[𓈆]][[𓊩]] Tyre Troy
+
 [[DON]]'[[EL]] : biblical figure of Daniel between two lions
 
 𒁈 BARA2 barag paraoh sultan 𓇓 𓏏 𓈖 
@@ -43,8 +45,8 @@ Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)? Achaemenian
 
 Husband of [Potnia Theron](https://en.wikipedia.org/wiki/Potnia_Theron) <> 𓅂 Artemis Tamer<> [[𓄛]] Tyrant despot!  
 
+ "outmoded in Mesopotamia by the seventh century BC"
+Giving rise to new religions and new philosophies!
 
-
-𓋒 Taïr 'Tauri' Two Lands Taui [[𓈇]][[𓈆]][[𓊩]] Tyre Troy
 
 𓃒  Taur.torro 𓏏𓊪𓇋𓅱𓃒 <> 𓃾 𓃿 𓄀  Tepir <> [[Cephal]]? The Pallus 𓏏 𓊪𓇋𓅱𓃒  [[Alpha]]llus? 
