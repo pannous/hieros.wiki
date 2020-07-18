@@ -47,6 +47,12 @@ Nimrod NinUrta Miss-Urthe Artemis NINDA2 ?
 
 Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)? Achaemenian 
 
+Apollon Ἀπόλλων Ἀπόλλωνος Ἀπέλλων Ἀπείλων Ἄπλουν older name Paean [[Pan]] 𐀟𐁊?  
+Apollon Ἀπείλων Epsilon Poseidon? <> Πέλλα Pallas Athene Palace Palestine Πελλήνη Psilent Pellene Helene  
+Apollon ἀπόλλυμι "to destroy" 𓐍 𓃀 𓏴 Plato: ἀπόλυσις "redemption" ἀπόλουσις "purification" 𓇋𓃀𓅱𓉬 [[𓃂]][[𓃁]][[𓄐]][[𓀇]][[𓀆]] ἁπλοῦν haplo: "simple" 𓊗ⲃⲁⲗϩⲏⲧ  
+Hittite form Apaliunas (dx-ap-pa-li-u-na-aš) Luwian "The One of Entrapment", perhaps in the sense of "Hunter" 𓇋 𓎛 𓌤     
+Aplu, a god of plague!, in turn likely from Akkadian Aplu Enlil meaning simply "the son of Enlil"  
+
 [[Al**pha**]] **Apollo**, the god of hunting. **Shiva** has the epithet Pashu**pati** पशुपति meaning the "Lord(पति) of animals(पशु)" (<> bos,pek,pack 𓊪 𓇋 𓂉 𓃒)
 
 Potent Partner Pater पति > Buddha ?
