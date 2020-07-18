@@ -18,9 +18,11 @@ Oxus:
 
 How shall we call him? 
 
-Nimrod? Titan>Satan? [Tyr](Tier)ant? [Tyr](Troy)ant? Qufus? Coptus? KurMan German Goliath? Cult Celt Kh[[min]] [[hero]]
+Nimrod? Titan>Satan? [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? Qufus? Cheops Coptus? KurMan German Goliath? Cult Celt Kh[[min]] [[human]] [[hero]]
 
 Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)?
+
+Husband of [Potnia Theron](https://en.wikipedia.org/wiki/Potnia_Theron) <> 𓅂 <> [[𓄛]] Tyrant despot!  
 
 𓋒 Taïr 'Tauri' Two Lands Taui [[𓈇]][[𓈆]][[𓊩]] Tyre Troy
 
