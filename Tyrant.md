@@ -34,7 +34,7 @@ common in Anglo-Saxon art
 How shall we call him? 
 
 [Enkidu](https://en.wikipedia.org/wiki/Enkidu) 𒂗𒆠𒄭 Kurdan Kurman?
-
+[[𓋒]] Caïr 𓎡𓄿[[𓋒]] [[Gaia]]   
 [[𓋒]] Taïr Tauri Tyrant of : Tee Two Lands = Taui [[𓈇]][[𓈆]][[𓊩]] Tyre Troy
 
 [[𓋒]] Ja[ckal](𓎟) / LU[[GAL]] 𒈗 legal legis regalis [[𓎟]] ! 
@@ -42,6 +42,9 @@ How shall we call him?
 [[𓋒]] [[DON]]'[[EL]] (God the Judge) : biblical figure of Daniel between two lions  
 [[𓋒]] [[DON]] 𐌳𐍉𐌼𐍃 Domesticator!
 [[𓋒]] [[DON]] Twine 𐍄𐍅𐌰𐌹 𐍄𐌰𐌹𐌷𐌿𐌽𐌳𐌰 [[2]] 
+𓋒 vs Mizwt 𓏇 𓊃 𓅱 𓏏 𓋒 [[Mizraim]] Messiah Moses     
+[[𓋑]] Baal <> white?
+[[𓋓]] NimRod <> Red?
 
 [[𓊩]] [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? 𒈗 Titan>Satan? 
 
