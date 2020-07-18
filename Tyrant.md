@@ -27,7 +27,9 @@ Oxus:
 ![](https://camo.githubusercontent.com/e30bb6cb2b67420973e893aa47bd89b6b13bdf93/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f7468756d622f382f38382f436f6d706172746d656e7465645f5365616c5f776974685f426972642d4865616465645f4d616e5f776974685f536e616b65735f4c41434d415f4143313939352e352e362e6a70672f34343070782d436f6d706172746d656e7465645f5365616c5f776974685f426972642d4865616465645f4d616e5f776974685f536e616b65735f4c41434d415f4143313939352e352e362e6a7067)  
 
 Europe:
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Silver_cauldron.jpg/2560px-Silver_cauldron.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Silver_cauldron.jpg/2560px-Silver_cauldron.jpg)  
+![](https://upload.wikimedia.org/wikipedia/commons/1/16/Sutton.Hoo.PurseLid.RobRoy.jpg)  
+common in Anglo-Saxon art
 
 How shall we call him? 
 
