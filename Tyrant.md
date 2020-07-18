@@ -35,7 +35,9 @@ How shall we call him?
 
 [Enkidu](https://en.wikipedia.org/wiki/Enkidu) 𒂗𒆠𒄭 Kurdan Kurman?
 
-Nimrod? NINDA2 𒈗 Titan>Satan? [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? Qufus? Cheops Coptus? KurMan German Goliath? Cult Celt Kh[[min]] [[human]] [[hero]]? King Qwanag Wanax 王 Basileo BossiLeon B.L Bal [[𒂗]] EN LUGAL 𒈗 legal legis regalis 
+Nimrod NinUrta Miss-Urthe Artemis NINDA2 ?
+
+𒈗 Titan>Satan? [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? Qufus? Cheops Coptus? KurMan German Goliath? Cult Celt Kh[[min]] [[human]] [[hero]]? King Qwanag Wanax 王 Basileo BossiLeon B.L Bal [[𒂗]] EN LUGAL 𒈗 legal legis regalis 
 
 [[𓋒]] Taïr Tauri Tyrant of : Tee Two Lands = Taui [[𓈇]][[𓈆]][[𓊩]] Tyre Troy
 
@@ -45,7 +47,11 @@ Nimrod? NINDA2 𒈗 Titan>Satan? [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? Qufus?
 
 Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)? Achaemenian 
 
-[[Alpha]] **Apollo**, the god of hunting. **Shiva** has the epithet Pashupati पशुपति meaning the "Lord(पति) of animals(पशु)" (<> bos,pek,pack 𓊪 𓇋 𓂉 𓃒)
+[[Al**pha**]] **Apollo**, the god of hunting. **Shiva** has the epithet Pashu**pati** पशुपति meaning the "Lord(पति) of animals(पशु)" (<> bos,pek,pack 𓊪 𓇋 𓂉 𓃒)
+
+Potent Partner Pater पति > Buddha ?
+
+Husband of [**Potnia** Theron](https://en.wikipedia.org/wiki/Potnia_Theron) <> 𓅂 Artemis Tamer<> [[𓄛]] Tyrant despot!  
 
 [[𓎛]] 8 восьмой bos vox OX bos <> 八 bā
 𓎛 8  oсьмой  𓎛𓏠𓈖𓅱  Ashmunein الأشمونين‎‎ Ϣⲙⲟⲩⲛⲉⲓⲛ @ coptic
@@ -53,7 +59,6 @@ Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)? Achaemenian
 
  Chapter 39 of the Book of **Job**
 
-Husband of [Potnia Theron](https://en.wikipedia.org/wiki/Potnia_Theron) <> 𓅂 Artemis Tamer<> [[𓄛]] Tyrant despot!  
 
  "outmoded in Mesopotamia by the seventh century BC"
 Giving rise to new religions and new philosophies!
