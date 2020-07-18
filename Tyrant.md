@@ -2,6 +2,8 @@ The famous "Tamer of two beasts"  𓀪 𓀫 𓀬 is a better trace symbol of [pi
 
 [Master of Animals](https://en.wikipedia.org/wiki/Master_of_Animals)
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Pendentif_minoen_%28British_Museum%29_%288704963755%29.jpg/440px-Pendentif_minoen_%28British_Museum%29_%288704963755%29.jpg)
+
 'He' started as a she in Anatolia as "The lady with two lions", [Potnia Theron](https://en.wikipedia.org/wiki/Potnia_Theron), "Mistress of Animals"  
 
 30000 years early the [Lion-man](https://en.wikipedia.org/wiki/Lion-man) was an icon in much of Europe.  
