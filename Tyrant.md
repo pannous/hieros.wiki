@@ -1,6 +1,11 @@
+~10000 BC Invention of Taming and [[Domestication]] (after unconcious domestication of the dog)  
+~4400 BC [Invention of Kingship](https://en.wikipedia.org/wiki/Varna_Necropolis) (and slavery), extending (old) matrial dominance to patriarchic complete control
+
 The famous "Tamer of two beasts"  𓀪 𓀫 𓀬 is a better trace symbol of [pioneers](PIE) than the [swastika](swastika)  
 
 [Master of Animals](https://en.wikipedia.org/wiki/Master_of_Animals)
+
+The earliest known depiction of the Master of Animals appears on stamp seals of the Ubaid period in Mesopotamia.[6] The motif appears on a terracotta stamp seal from Tell Telloh, ancient Girsu, at the end of the prehistoric Ubaid period of Mesopotamia, c. 4000 BC.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Pendentif_minoen_%28British_Museum%29_%288704963755%29.jpg/440px-Pendentif_minoen_%28British_Museum%29_%288704963755%29.jpg)
 
@@ -22,11 +27,13 @@ Oxus:
 
 How shall we call him? 
 
-Nimrod? Titan>Satan? [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? Qufus? Cheops Coptus? KurMan German Goliath? Cult Celt Kh[[min]] [[human]] [[hero]]
+Nimrod? NINDA2 𒈗 Titan>Satan? [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? Qufus? Cheops Coptus? KurMan German Goliath? Cult Celt Kh[[min]] [[human]] [[hero]]? King Qwanag Wanax 王 Basileo BossiLeon B.L Bal EN LUGAL 𒈗 legal legis regalis 
 
-Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)?
+𒁈 BARA2 barag paraoh sultan 𓇓 𓏏 𓈖 
 
-Husband of [Potnia Theron](https://en.wikipedia.org/wiki/Potnia_Theron) <> 𓅂 <> [[𓄛]] Tyrant despot!  
+Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)? Achaemenian 
+
+Husband of [Potnia Theron](https://en.wikipedia.org/wiki/Potnia_Theron) <> 𓅂 Artemis Tamer<> [[𓄛]] Tyrant despot!  
 
 
 
