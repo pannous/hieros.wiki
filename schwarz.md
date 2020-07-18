@@ -2,7 +2,7 @@ A Wanderwort for 'black' (spot):
 
 [schwarz](schwarz)  
 
-𓋴 𓃀 𓂧 𓈒 𓏥 swarthy سَوْدَاء‎ sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd scot = dark!  
+𓋴 𓃀 𓂧 𓈒 𓏥 swarthy سَوْدَاء‎ sawdāʾ svartur შავი šavi[[de]] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd scot = dark!  
 
 𓆓 𓂝 [[𓌠]] 𓃀  Šj.ar.ti ~ charred-swarthy(bileg) coal-black
 
