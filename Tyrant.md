@@ -33,6 +33,8 @@ How shall we call him?
 
 Nimrod? NINDA2 𒈗 Titan>Satan? [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? Qufus? Cheops Coptus? KurMan German Goliath? Cult Celt Kh[[min]] [[human]] [[hero]]? King Qwanag Wanax 王 Basileo BossiLeon B.L Bal EN LUGAL 𒈗 legal legis regalis 
 
+[[DON]]'[[EL]] : biblical figure of Daniel between two lions
+
 𒁈 BARA2 barag paraoh sultan 𓇓 𓏏 𓈖 
 
 Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)? Achaemenian 
