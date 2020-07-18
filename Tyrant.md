@@ -35,13 +35,23 @@ How shall we call him?
 
 [Enkidu](https://en.wikipedia.org/wiki/Enkidu) 𒂗𒆠𒄭 Kurdan Kurman?
 
-Nimrod NinUrta Miss-Urthe Artemis NINDA2 𓈖 𓍇 𓏌 𓅱 𓁹 Hunter 𓆊?
-
-𒈗 Titan>Satan? [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? Qufus? Cheops Coptus? KurMan German Goliath? Cult Celt Kh[[min]] [[human]] [[hero]]? King Qwanag Wanax 王 Basileo BossiLeon B.L Bal [[𒂗]] EN LUGAL 𒈗 legal legis regalis 
-
 [[𓋒]] Taïr Tauri Tyrant of : Tee Two Lands = Taui [[𓈇]][[𓈆]][[𓊩]] Tyre Troy
 
-[[DON]]'[[EL]] : biblical figure of Daniel between two lions
+[[𓋒]] Ja[ckal](𓎟) / LU[[GAL]] 𒈗 legal legis regalis [[𓎟]] ! 
+
+[[𓋒]] [[DON]]'[[EL]] (God the Judge) : biblical figure of Daniel between two lions  
+[[𓋒]] [[DON]] 𐌳𐍉𐌼𐍃 Domesticator!
+[[𓋒]] [[DON]] Twine 𐍄𐍅𐌰𐌹 𐍄𐌰𐌹𐌷𐌿𐌽𐌳𐌰 [[2]] 
+
+[[𓊩]] [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? 𒈗 Titan>Satan? 
+
+Qufus? Cheops Coptus? KurMan German Goliath? Cult Celt Kh[[min]] [[human]] [[hero]]? King Qwanag Wanax 王 Basileo BossiLeon B.L Bal [[𒂗]] EN
+
+
+
+Nimrod NinUrta Miss-Urthe Artemis NINDA2 𓈖 𓍇 𓏌 𓅱 𓁹 Hunter 𓆊?
+
+
 
 𒁈 BARA2 barag paraoh sultan 𓇓 𓏏 𓈖 
 
