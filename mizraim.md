@@ -3,6 +3,7 @@ Mizraim ⋍ Egypt
 𓆊	mzH	Mizraim Messer[zahn] Messiah Fresser  
 𓅓 𓂠 𓈗 waters mwater √mizraim ⇔ mother [nature](Nature) 𓈖𓏏𓂋𓏯[𓅐](𓅐)  
 𓂋 𓐝 𓍿 𓀀 𓁐  man, men, mankind, Egyptians: Ramesser ⇔ Mizraim  
+𓏇 𓊃 𓅱 𓏏 𓋒 Mzwt/Mzrt Red Crown  
 
 Mizraim (Hebrew: מִצְרַיִם / מִצְרָיִם, Modern Mitzráyim Tiberian Miṣrāyim / Miṣráyim ; cf. Arabic مصر, Miṣr) (/mɪt͡srai:m/) is the Hebrew and Aramaic name for the land of Egypt, with the dual suffix -āyim, perhaps referring to the "two Egypts": Upper Egypt and Lower Egypt. Mizraim is the dual form of matzor, meaning a "mound" or "fortress," the name of a people descended from Ham.[1]  
 
