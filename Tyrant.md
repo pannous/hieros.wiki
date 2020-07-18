@@ -35,7 +35,7 @@ How shall we call him?
 
 [Enkidu](https://en.wikipedia.org/wiki/Enkidu) 𒂗𒆠𒄭 Kurdan Kurman?
 
-Nimrod NinUrta Miss-Urthe Artemis NINDA2 ?
+Nimrod NinUrta Miss-Urthe Artemis NINDA2 𓈖 𓍇 𓏌 𓅱 𓁹 Hunter 𓆊?
 
 𒈗 Titan>Satan? [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? Qufus? Cheops Coptus? KurMan German Goliath? Cult Celt Kh[[min]] [[human]] [[hero]]? King Qwanag Wanax 王 Basileo BossiLeon B.L Bal [[𒂗]] EN LUGAL 𒈗 legal legis regalis 
 
@@ -49,7 +49,10 @@ Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)? Achaemenian
 
 Apollon Ἀπόλλων Ἀπόλλωνος Ἀπέλλων Ἀπείλων Ἄπλουν older name Paean [[Pan]] 𐀟𐁊?  
 Apollon Ἀπείλων Epsilon Poseidon? <> Πέλλα Pallas Athene Palace Palestine Πελλήνη Psilent Pellene Helene  
-Apollon ἀπόλλυμι "to destroy" 𓐍 𓃀 𓏴 Plato: ἀπόλυσις "redemption" ἀπόλουσις "purification" 𓇋𓃀𓅱𓉬 [[𓃂]][[𓃁]][[𓄐]][[𓀇]][[𓀆]] ἁπλοῦν haplo: "simple" 𓊗ⲃⲁⲗϩⲏⲧ  
+Apollon ἀπόλλυμι "to destroy" 𓐍 𓃀 𓏴 Plato: ἀπόλυσις "redemption" 
+Apollon ἀπόλουσις "purification" 𓇋𓃀𓅱𓉬 [[𓃂]][[𓃁]][[𓄐]][[𓀇]][[𓀆]] ἁπλοῦν haplo: "simple" 𓊗ⲃⲁⲗϩⲏⲧ  
+Apollon polować 𓎔 𓎛 𓏲 𓊝 <> hunt
+'pollonos 𓃀 𓎛 𓋴 𓂻 Hunter
 Hittite form Apaliunas (dx-ap-pa-li-u-na-aš) Luwian "The One of Entrapment", perhaps in the sense of "Hunter" 𓇋 𓎛 𓌤     
 Aplu, a god of plague!, in turn likely from Akkadian Aplu Enlil meaning simply "the son of Enlil"  
 
@@ -61,9 +64,17 @@ Husband of [**Potnia** Theron](https://en.wikipedia.org/wiki/Potnia_Theron) <> �
 
 [[𓎛]] 8 восьмой bos vox OX bos <> 八 bā
 𓎛 8  oсьмой  𓎛𓏠𓈖𓅱  Ashmunein الأشمونين‎‎ Ϣⲙⲟⲩⲛⲉⲓⲛ @ coptic
-𓎛 𓎛𓏠𓈖𓅱 <> Akhmim [[𓋉]]𓊖 <> [[Menes]]  
+𓎛 𓎛𓏠𓈖𓅱 <> Akhmim [[𓋉]]𓊖 <> [[Menes]] 𓍿 𓉔 𓅓 𓂻 Hunter ⲣⲉϥϫⲱⲣϫ ϫⲉⲣⲏϫ Jäger jahdata 
+
+Pygmäen (Zentralafrika): **Kmvum**, himmlischer Schöpfergott über Tiere und Pflanzen Khmun 𓋉! Ainu (Japan): Kamuy, Synonym für Gott und Bär
+
+Akhmim Shamash Schamane?
+![](https://upload.wikimedia.org/wikipedia/commons/3/31/Pintura_Trois_Freres.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Yuntsil_balam.jpg/440px-Yuntsil_balam.jpg) Jaguar Jäger @ Maya  
 
  Chapter 39 of the Book of **Job**
+
+<> some [word for hunt](https://en.wiktionary.org/wiki/hunt#Translations)?
 
 
  "outmoded in Mesopotamia by the seventh century BC"
