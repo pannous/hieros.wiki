@@ -1,6 +1,8 @@
 The famous "Tamer of two beasts"  𓀪 𓀫 𓀬 is a better trace symbol of [pioneers](PIE) than the [swastika](swastika)  
 
-'He' started as a she in Anatolia as "The lady with two lions"  
+[Master of Animals](https://en.wikipedia.org/wiki/Master_of_Animals)
+
+'He' started as a she in Anatolia as "The lady with two lions", [Potnia Theron](https://en.wikipedia.org/wiki/Potnia_Theron), "Mistress of Animals"  
 
 30000 years early the [Lion-man](https://en.wikipedia.org/wiki/Lion-man) was an icon in much of Europe.  
 Afterwards the 'Venus' was *the* trans Eurasian Neolithic figurine!  
@@ -23,6 +25,8 @@ Nimrod? Titan>Satan? [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? Qufus? Cheops Copt
 Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)?
 
 Husband of [Potnia Theron](https://en.wikipedia.org/wiki/Potnia_Theron) <> 𓅂 <> [[𓄛]] Tyrant despot!  
+
+
 
 𓋒 Taïr 'Tauri' Two Lands Taui [[𓈇]][[𓈆]][[𓊩]] Tyre Troy
 
