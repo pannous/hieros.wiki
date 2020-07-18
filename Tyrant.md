@@ -5,7 +5,7 @@ The famous "Tamer of two beasts"  𓀪 𓀫 𓀬 is a better trace symbol of [pi
 30000 years early the [Lion-man](https://en.wikipedia.org/wiki/Lion-man) was an icon in much of Europe.  
 Afterwards the 'Venus' was *the* trans Eurasian Neolithic figurine!  
 
-He 𓀪 𓀫 𓀬 is very prominent from Egypt to Iran all the way to the [Oxus](Oxus) and [Indus](Indus) civilizations and even Europe.  
+He 𓀪 𓀫 𓀬 is very prominent from Egypt to [[Sumer]],[[Jiroft]]@Iran all the way to the [Oxus](Oxus) and [Indus](Indus) civilizations and even Europe.  
 
 Indus:  
 ![](https://res.cloudinary.com/dk-find-out/image/upload/q_80,w_1440,f_auto/MA_00515492_11_lp8bso.jpg)  
@@ -16,7 +16,11 @@ Jirof & Indus:
 Oxus:  
 ![](https://camo.githubusercontent.com/e30bb6cb2b67420973e893aa47bd89b6b13bdf93/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f7468756d622f382f38382f436f6d706172746d656e7465645f5365616c5f776974685f426972642d4865616465645f4d616e5f776974685f536e616b65735f4c41434d415f4143313939352e352e362e6a70672f34343070782d436f6d706172746d656e7465645f5365616c5f776974685f426972642d4865616465645f4d616e5f776974685f536e616b65735f4c41434d415f4143313939352e352e362e6a7067)  
 
-How shall we call him? Nimrod? [Tyr](Tier)ant? [Tyr](Troy)ant? Qufus? Coptus? KurMan German Kh[[min]] [[hero]]
+How shall we call him? 
+
+Nimrod? Titan>Satan? [Tyr](Tier)ant? [Tyr](Troy)ant? Qufus? Coptus? KurMan German Goliath? Cult Celt Kh[[min]] [[hero]]
+
+Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)?
 
 𓋒 Taïr 'Tauri' Two Lands Taui [[𓈇]][[𓈆]][[𓊩]] Tyre Troy
 
