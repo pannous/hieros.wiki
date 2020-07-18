@@ -7,6 +7,7 @@ The famous "Tamer of two beasts"  𓀪 𓀫 𓀬 is a better trace symbol of [pi
 
 The earliest known depiction of the Master of Animals appears on stamp seals of the Ubaid period in Mesopotamia.[6] The motif appears on a terracotta stamp seal from Tell Telloh, ancient Girsu, at the end of the prehistoric Ubaid period of Mesopotamia, c. 4000 BC.
 
+![](https://upload.wikimedia.org/wikipedia/commons/5/59/Ancient_Levantine_God.jpg)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Pendentif_minoen_%28British_Museum%29_%288704963755%29.jpg/440px-Pendentif_minoen_%28British_Museum%29_%288704963755%29.jpg)
 
 'He' started as a she in Anatolia as "The lady with two lions", [Potnia Theron](https://en.wikipedia.org/wiki/Potnia_Theron), "Mistress of Animals"  
