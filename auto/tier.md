@@ -1,6 +1,8 @@
 Tier [𓄛](𓄛) θήρ 𐌳𐌹𐌿𐍃 / [[𓅂]] ty[[w]]® طير‎ (ṭīr) [🐦 bird](bird)  
 tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
 
+[[𓀪]] [[𓀫]] 𓀬 Tyrant "Tamer of two beasts"  
+
 𓄿 𓊪 𓂧 𓅬 Apit > [[avis]] ዖፍ (ʿof) עוף \ עוֹף 𓄿𓅮 !  
 
 [𓄛](𓄛) tail = posterior պոչ 	počʿ 	Puschel 	pɔt͡ʃʰ  
