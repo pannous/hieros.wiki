@@ -60,6 +60,8 @@ Nimrod NinUrta Miss-Urthe Artemis NINDA2 𓈖 𓍇 𓏌 𓅱 𓁹 Hunter 𓆊?
 
 Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)? Achaemenian 
 
+Castor & Pollox?
+
 Apollon Ἀπόλλων Ἀπόλλωνος Ἀπέλλων Ἀπείλων Ἄπλουν older name Paean [[Pan]] 𐀟𐁊?  
 Apollon Ἀπείλων Epsilon Poseidon? <> Πέλλα Pallas Athene Palace Palestine Πελλήνη Psilent Pellene Helene  
 Apollon ἀπόλλυμι "to destroy" 𓐍 𓃀 𓏴 Plato: ἀπόλυσις "redemption" 
@@ -95,3 +97,5 @@ Giving rise to new religions and new philosophies!
 
 
 𓃒  Taur.torro 𓏏𓊪𓇋𓅱𓃒 <> 𓃾 𓃿 𓄀  Tepir <> [[Cephal]]? The Pallus 𓏏 𓊪𓇋𓅱𓃒  [[Alpha]]llus? 
+
+A similar important icon is the [Hoofed Horned Warrior](https://en.wikipedia.org/wiki/Horned_God)
