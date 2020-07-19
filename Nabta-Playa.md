@@ -12,4 +12,9 @@ A little later imported goats and sheep, apparently from Western Asia,[11] appea
 
 By the 6th millennium BC, evidence of a prehistoric religion or cult appears, with a number of sacrificed cattle buried in stone-roofed chambers lined with clay.  cattle cult indicated in Nabta Playa marks an early evolution of Ancient Egypt's [[Hathor]] cult. 
 
+By the 5th millennium BC these peoples had fashioned what may be among the world's earliest known archeoastronomical devices (roughly contemporary to the Goseck circle in Germany and the Mnajdra megalithic temple complex in Malta). 
+
+NOT an accurate calendar!  
+"Calendar circle" may be a misnomer as the spaces between the pairs of stones in the gates are a bit too wide, and the distances between the gates are too short for accurate calendar measurements."[7] An inventory of Egyptian archaeoastronomical sites for the UNESCO World Heritage Convention evaluated Nabta Playa as having "hypothetical solar and stellar alignments."
+
 [Late Neolithic megalithic structures at Nabta Playa ](https://web.archive.org/web/20110806140123/http://www.comp-archaeology.org)/WendorfSAA98.html
