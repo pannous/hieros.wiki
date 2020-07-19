@@ -20,6 +20,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     7000 BC: Alcohol fermentation – specifically mead, in China[79]  
     7000 BC: Sled dog and Dog sled, in Siberia.[80]  
     7000 BC: Tanned leather in Mehrgarh, Pakistan.  
+    7000-6700 BC pottery reaching Hassuna, stone vessels and White Ware were still being used
     6500 BC: Evidence of lead smelting in Çatalhöyük, Turkey[81]  
     6000 BC: Kiln in Mesopotamia (Iraq)[82]  
 
