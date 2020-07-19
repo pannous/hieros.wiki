@@ -20,6 +20,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     11 ka: Constructed stone monument, megaliths – Göbekli Tepe, in Turkey[72]  
     9000 BC: Mudbricks, and clay mortar in Jericho.[73][74][75]  
     8000–7500 BC: Proto-city – large permanent settlements, such as Tell es-Sultan (Jericho) and Çatalhöyük, Turkey.[76]  
+    8000 BC: Patriarchic society Aşıklı Höyük??
     7900 BC: deep sea fishing (tuna) , Franchthi Greece... later wales in France  
     7500 BC: [[Nabta Playa]] ceramics, megaliths, herding
     7500 BC: Neoliths reached Europe (Sesklo)
