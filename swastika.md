@@ -15,7 +15,7 @@ However this style clearly developed locally out of Hassuna & Samarra traditions
 ![](https://upload.wikimedia.org/wikipedia/commons/7/71/Vorderasiatisches_Museum_Berlin_096.jpg)
 
 
-So if one wants to seek directionality from the Danube copper center to the Anatolian copper center at least the transfer must be bidirectional, if not in constant synchronization.
+So if one wants to seek directionality from the Danube copper center to the Anatolian copper center at least the transfer must be bidirectional, if not in constant synchronization. The [Hamangia culture](https://en.wikipedia.org/wiki/Hamangia_culture) seems to be one of these synchronizations.
 
 The extreme similarity of both objects above makes a 2000 year time difference very unlikely and acts as a reminder that all prehistoric dating needs to be taken very tentatively.
 
