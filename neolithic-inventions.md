@@ -23,6 +23,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     6500 BC: Evidence of lead smelting in Çatalhöyük, Turkey[81]  
     6000 BC: Kiln in Mesopotamia (Iraq)[82]  
 
+6,400 to 5,000 BC 'Ain Ghazal pottery
     6th Yarmukian : 700 km trade network obsidian 
     6th polished stone vessels made of alabaster (or marble) in Yarmukian
     6th Pebble streets in Yarmukian
