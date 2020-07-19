@@ -9,7 +9,7 @@ Neolithic and Late Mesolithic
 
 During the Neolithic period, lasting 8400 years, stone remained the predominant material for toolmaking, although copper and arsenic bronze were developed towards the end of this period.  
 
-? Ka: care for the dead
+    ? Ka: care for the dead  
     13 ka:  beer in [Haifa](https://en.wikipedia.org/wiki/Natufian_culture)  
     12-11 ka: Agriculture in the Fertile Crescent[67][68]  
     12–11 ka: Domestication of sheep in Southwest Asia[69][70] (followed shortly by pigs, goats and cattle)  
@@ -18,10 +18,8 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     11 ka: Constructed stone monument, megaliths – Göbekli Tepe, in Turkey[72]  
     9000 BC: Mudbricks, and clay mortar in Jericho.[73][74][75]  
     8000–7500 BC: Proto-city – large permanent settlements, such as Tell es-Sultan (Jericho) and Çatalhöyük, Turkey.[76]  
-    7900 BC: deep sea fishing (tuna) ,Franchthi Greece... later wales in France  
-
-    7500 BC: Neoliths reach Europe (Sesklo)
-
+    7900 BC: deep sea fishing (tuna) , Franchthi Greece... later wales in France  
+    7500 BC: Neoliths reached Europe (Sesklo)
     7000 BC: Dental drill in the Indus Valley site of Mehrgarh, Pakistan.[77][78]  
     7000 BC: Alcohol fermentation – specifically mead, in China[79]  
     7000 BC: Sled dog and Dog sled, in Siberia.[80]  
