@@ -16,6 +16,8 @@ However this style clearly developed locally out of Samarra traditions 6000 BC
 
 So if one wants to seek directionality from the Danube copper center to the Anatolian copper center at least the transfer must be bidirectional, if not in constant synchronization.
 
+The extreme similarity of both objects above makes a 2000 year time difference very unlikely and acts as a reminder that all prehistoric dating needs to be taken very tentatively.
+
 The division of the skies into 4 quarters is analyzed in [cosmolgy](cosmolgy) and the [kur](kur) cluster.  
 
 Indus valley:  
