@@ -8,6 +8,8 @@ The end of the Last Glacial Period ("ice age") and the beginning of the Holocene
 Neolithic and Late Mesolithic  
 
 During the Neolithic period, lasting 8400 years, stone remained the predominant material for toolmaking, although copper and arsenic bronze were developed towards the end of this period.  
+
+? Ka: care for the dead
     13 ka:  beer in [Haifa](https://en.wikipedia.org/wiki/Natufian_culture)  
     12-11 ka: Agriculture in the Fertile Crescent[67][68]  
     12–11 ka: Domestication of sheep in Southwest Asia[69][70] (followed shortly by pigs, goats and cattle)  
