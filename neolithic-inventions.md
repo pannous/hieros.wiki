@@ -41,7 +41,8 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     6th Hassuna: jar burials with venus & food => belief in the afterlife
 
     6th millennium BC: Irrigation in Khuzistan, Iran[83][84]  
-    6000-3200 BC: Proto-writing found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.  
+    6000-3200 BC: Proto-writing found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.
+    5500 BC: Barbie doll   , Hamangia?
     5000 BC: Copper smelting in Serbia[86]  
     5000 BC: Seawall in Israel[87]  
     5th millennium BC: Lacquer in China[88][89]  
