@@ -11,6 +11,11 @@ Afterwards it appeared in Sumerian and Harappian civilizations:
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
 Samarra bowl (ca. 4000 BC) Mesopotamia  
 
+However this style clearly developed locally out of Samarra traditions 6000 BC
+![](https://upload.wikimedia.org/wikipedia/commons/7/71/Vorderasiatisches_Museum_Berlin_096.jpg)
+
+So if one wants to seek directionality from the Danube copper center to the Anatolian copper center at least the transfer must be bidirectional, if not in constant synchronization.
+
 The division of the skies into 4 quarters is analyzed in [cosmolgy](cosmolgy) and the [kur](kur) cluster.  
 
 Indus valley:  
