@@ -22,10 +22,13 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     7000 BC: Tanned leather in Mehrgarh, Pakistan.  
     6500 BC: Evidence of lead smelting in Çatalhöyük, Turkey[81]  
     6000 BC: Kiln in Mesopotamia (Iraq)[82]  
+
+    6th Yarmukian : 700 km trade network obsidian 
     6th polished stone vessels made of alabaster (or marble) in Yarmukian
     6th Pebble streets in Yarmukian
     6th courtyard houses, ranging between 250 and 700 m² in Yarmukian
     6th Yarmukian : 4.15 m well
+
     6th millennium BC: Irrigation in Khuzistan, Iran[83][84]  
     6000-3200 BC: Proto-writing found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.  
     5000 BC: Copper smelting in Serbia[86]  
