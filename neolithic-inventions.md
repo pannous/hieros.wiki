@@ -29,7 +29,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     6th Pebble streets in Yarmukian
     6th courtyard houses, ranging between 250 and 700 m² in Yarmukian
     6th Yarmukian : 4.15 m well
-    6th Hassuna: jar burials with venus
+    6th Hassuna: jar burials with venus & food => belief in the afterlife
 
     6th millennium BC: Irrigation in Khuzistan, Iran[83][84]  
     6000-3200 BC: Proto-writing found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.  
