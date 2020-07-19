@@ -18,7 +18,10 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     11 ka: Constructed stone monument, megaliths – Göbekli Tepe, in Turkey[72]  
     9000 BC: Mudbricks, and clay mortar in Jericho.[73][74][75]  
     8000–7500 BC: Proto-city – large permanent settlements, such as Tell es-Sultan (Jericho) and Çatalhöyük, Turkey.[76]  
-    7900 BC: deep sea fishing (tuna) ,Franchthi Greece... later wales in France
+    7900 BC: deep sea fishing (tuna) ,Franchthi Greece... later wales in France  
+
+    7500 BC: Neoliths reach Europe (Sesklo)
+
     7000 BC: Dental drill in the Indus Valley site of Mehrgarh, Pakistan.[77][78]  
     7000 BC: Alcohol fermentation – specifically mead, in China[79]  
     7000 BC: Sled dog and Dog sled, in Siberia.[80]  
