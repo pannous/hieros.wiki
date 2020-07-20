@@ -14,3 +14,5 @@ In general surviving indigenous western hunter gatherers WHG now possess a langu
 The overlap of core vocabulary between both language families is very significant.
 
 As Haplo Group I belonged to the Trans Siberian shamanic corridor, similarities to eastern Asian language families also need to be investigated.
+
+A good indication for the divergence of languages are the South American languages which had a common ancestor ~14kya. Eurasian 'Ma' as a question particle needs to be investigated under that light. Any similarity between eastern and western Eurasian languages are better understood with the spread of the Neolithic, the associated spread of the megalithic (See especially Korea), and the later [spread of metallurgy, chariots, cities and kingship](Home).
