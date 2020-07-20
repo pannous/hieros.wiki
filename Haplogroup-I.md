@@ -8,6 +8,8 @@ Ethnic and Linguistic substratum in PIE languages.
 
 https://duckduckgo.com/?q=Haplo+Group+I&t=fpas&ia=about
 
+Mixing with Early European farmers [[eef] of Anatolian Caucasian descent [[haplogroup g]]:
+
 The Tisza culture is a Neolithic archaeological culture of the Alföld plain in modern-day Hungary, Western Romania, Eastern Slovakia and Ukrainian Zakarpattia Oblast in Central Europe. The culture is dated to the 5th and 4th millennia BCE. five samples of Y-DNA extracted, three belonged to G2a2b and a subclade of it, and two belonged to I2a and a subclade of it. The same mixture survives until 3100BC: Of the three samples of Y-DNA extracted, one belonged to I2a1, one belonged to I, and one belonged to G2.
 
 In general surviving indigenous western hunter gatherers WHG now possess a language which is a hybrid of Germanic PIE and proto Uralic: https://github.com/pannous/hieros/blob/master/dicts/swadesh/Uralic.tsv
