@@ -16,7 +16,7 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * metallurgy  
 * kingship  𓀮  
 * classes of craftsman 𓂓 𓏏 𓀋 , priests and warriors  
-* slaves (!)  𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Secure at Kerker  
+* slaves (!) < Sklaveanker <  𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Secure at Anchor/[Kerker](kur)  
 * criminals 𓐍 𓈖 𓂋 𓇋 𓍕 𓀁 𓀀  
 * structured [cities](kur) with outer walls, quarters and palaces  
 * state monopolies  
