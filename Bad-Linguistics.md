@@ -4,10 +4,10 @@ Opposite of [Good Linguistics](Good-Linguistics)
 
 Bad Linguists speak of certainty and impossibilities, when in truth most etymology is a question of probability and plausibility.  
 
-Linguists seem to have forgotten the messy nature of language and now reject the most likely (if not obvious) cognates due to "formal difficulties":  
+Linguists seem to have forgotten the messy nature of language and now reject the most likely (if not obvious) cognates / loanwords due to "formal difficulties":  
 
-𐌰𐌹𐍅𐌹𐍃𐌺𐌹 aiviski “shame”  
 αἶσχος aἶskos “shame”  
+𐌰𐌹𐍅𐌹𐍃𐌺𐌹 aiviski “shame”  
 
 Have they lost their mind? Next they proof that cockroach and Kackerlake can't possibly be related due to "formal difficulties".  
 
