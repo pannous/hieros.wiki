@@ -15,6 +15,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     13 ka:  beer in [Haifa](https://en.wikipedia.org/wiki/Natufian_culture)  
     12-11 ka: Agriculture in the Fertile Crescent[67][68]  
     12–11 ka: Domestication of sheep in Southwest Asia[69][70] (followed shortly by pigs, goats and cattle)  
+    11 ka: kites and fences?
     11.5 ka Totems (Shigir Idol)  
     11-8 ka: Domestication of rice in China[71]  
     11 ka: Constructed stone monument, megaliths – Göbekli Tepe, in Turkey[72]  
