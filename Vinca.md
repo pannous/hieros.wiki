@@ -18,6 +18,6 @@ The only proto-writing symbols that are older than the Vinca symbols are
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Banpo_pottery_symbols.svg/440px-Banpo_pottery_symbols.svg.png)  
 
 However these symbols, which may go back to pan-Russian shamanism and cave painting, are less sophisticated then the Vinca symbols.  
-True writing in [China](china) appears much later, about 1200BC, in a very advanced form, most likely via the [Andronovo](Andronovo) or [Oxus](Oxus)/BMAC cultures.  
+True writing in [China](china) appears much later, about 1200BC, in a very advanced form, most likely via the [Andronovo](Andronovo) or [Oxus](Oxus)/BMAC cultures. See the [Anau seal](China) as a central piece of evidence.  
 
 Interestingly much of this «infant civilisation» has been replaced some centuries later by their technology-only-descendants from Varna, Yamna and Maykop as evidenced by their R1b genes, replacing much of the ancient G2 gene pool.  
