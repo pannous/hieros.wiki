@@ -18,7 +18,7 @@ Despite of the Haplogroup signals, early European farmers seem to be not too far
 
 Do these three clusters correspond to the three ['tribes'](https://www.bibliotecapleyades.net/sitchin/gallery/ztable_nations1.gif) in the Bible and to archaeological cultures?  
 
-The Kfar HaHoresh Individuum is of high significance, a PPNA regional funerary center  
+The Kfar HaHoresh Individuum is of high significance, a PPNA regional funerary center connecting Tyre with Troy!
 
 If the green Anatolian ChL Individuum turns out to be R1 it is a (representative) key figure in joining the distinct branch of Caucasian/Iranian ancestors.  
 
