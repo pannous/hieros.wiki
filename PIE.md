@@ -16,14 +16,14 @@ C Kazakh Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R
 [F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Father Fakirs Pakistan Oman & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) F>GHIJK>MNOPQRSLT  vs µF  
 [G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia & Mesolithic Europe, also [[EEF]]!  
 [H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) historic Eurasia, Harappan (Dravidian) mtDNA  < N  HV Danube+Mesopotamia (Sicily,Jordan)  
-[I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK)  
+[I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK) & [[EEF]]!    
 J Jews J1 Semitic J2 Caucasian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Eurasian founders! Elba⇨Harappa J2b [Iran](https://public.tableau.com/profile/vagheesh)  
 K Costal Kashmir ⇨ Oceania C  
 L Lost 25k BP Harappan Maykop! (with J2a) Balochistan 28% L mtDNA Eve @ Africa  
 M maternal mitochondrial mtDNA @ India  
 N Nordic Sibiria | mtDNA @ Eurasia  
 O Oceania & Ost-Asien (Han…)  
-P Paleo Pakistan ⇨ Q,R  
+P Paleo Pakistan ⇨ Q,R!  
 Q Queer Turk, Inuit, Oceania, Americas  Aurignacian (with N, R + M, U) ⇨ Q1a Huns@EU  
 [R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-[Iran…](https://public.tableau.com/profile/vagheesh) µR > U  R0>HV  
 S mtDNA @Australia  
