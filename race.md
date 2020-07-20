@@ -10,3 +10,5 @@ A more realistic Egyptian painting of contemporary ethnies.
 1. Second: guess  
 1. Third: '[Asiatic](Asiatic)'  
 1. Fourth: Egyptian  
+
+At Butmir sites 72 human figures made of baked clay were found. They are made in such way so that one can easily identify some racial features. There are 3 main groups of found figures that showed racial characteristics of Negroid, Armenoid and European races. 
