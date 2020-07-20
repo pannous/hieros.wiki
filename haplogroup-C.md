@@ -8,6 +8,8 @@ C-M217 Turk Siberian American
 
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e6/Haplogroup_C_%28Y-DNA%29_2017.png)
 
+What this image does not show is the connection between indigenous Americans and Mesolithic Europeans.
+
 https://duckduckgo.com/?q=haplogroup+C&t=fpas&ia=images&iax=images
 
 Anatolian and Early European Farmers [[EEF]]
