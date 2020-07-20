@@ -9,12 +9,11 @@ Linguists seem to have forgotten the messy nature of language and now reject the
 αἶσχος aἶskos “shame”  
 𐌰𐌹𐍅𐌹𐍃𐌺𐌹 aiviski “shame”  
 
-Have they lost their mind? Next they proof that cockroach and Kackerlake can't possibly be related due to "formal difficulties".  
-
 Same with κάπρος caper gabor gafr hæfer (~goat)  
 
 "there is no way to unite *k with *g or *p with *b." Insanity! The basic sound shifts 101-Linguistics are forgotten by black dan Linguists?  
 
+Have they lost their mind? Next they proof that cockroach and Kackerlake can't possibly be related due to "formal difficulties".  
 
 At least they connect αἰδέομαι aishame with ashamed ( but probably not because of the [[demi]]/semi nature of δ (dh⋍th⋍s) )  
 
