@@ -21,24 +21,24 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
 * 11-8 ka: Domestication of rice in China  
 * 11 ka: Constructed stone monument, megaliths – Göbekli Tepe, in Turkey  
 * 9000 BC: Mudbricks, and clay mortar in Jericho.  
-* 8000–7500 BC: Proto-city – large permanent settlements, such as Tell es-Sultan (Jericho) and Çatalhöyük, Turkey.  
-* 8000 BC: Patriarchic society Aşıklı Höyük??
-* 7900 BC: deep sea fishing (tuna) , Franchthi Greece... later wales in France  
+* 8000–7500 BC: Proto-city – large permanent settlements, such as [Tell+es-Sultan](https://en.wikipedia.org/wiki/Tell es-Sultan) (Jericho) and Çatalhöyük, Turkey.  
+* 8000 BC: Patriarchic society [Aşıklı Höyük](https://en.wikipedia.org/wiki/Aşıklı+Höyük)??
+* 7900 BC: deep sea fishing (tuna) , [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... later wales in France  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding
-* 7500 BC: Neoliths reached Europe (Sesklo)
+* 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo)
 * 7000 BC: Dental drill in the Indus Valley site of Mehrgarh, Pakistan.  
 * 7000 BC: Alcohol fermentation – specifically mead, in China  
 * 7000 BC: Sled dog and Dog sled, in Siberia.  
-* 7000 BC: Tanned leather in Mehrgarh, Pakistan.  
+* 7000 BC: Tanned leather in [[Mehrgarh]], Pakistan.  
 * 7000-6700 BC pottery reaching Hassuna, stone vessels and White Ware were still being used
-* 7000 BC two level houses Çayönü  
-* 6500 BC Evidence of lead smelting in Çatalhöyük, Turkey  
-* 6200 BC Community vessels 85 litres, Nea Nikomedeia, Greece
+* 7000 BC two level houses [Çayönü](https://en.wikipedia.org/wiki/Çayönü)   
+* 6500 BC Evidence of lead smelting in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
+* 6200 BC Community vessels 85 litres, [Nea Nikomedeia](https://en.wikipedia.org/wiki/Nea+Nikomedeia), Greece
 * 6200 BC Hip roof, clay mixed with hay over thatch  (todo: older!)
 * 6200 BC spindle whorls for spinning wool, Nea Nikomedeia, Greece & Iran! =>  
 * 6200 BC woolen threads, ropes, lines, **leashes**! (woolen cloth and laces only 2000 years later!)
 * 6000 BC: Kiln in Mesopotamia (Iraq)  
-* 6,400 to 5,000 BC 'Ain Ghazal & Sha'ar HaGolan:
+* 6,400 to 5,000 BC '[Ain Ghazal](https://en.wikipedia.org/wiki/Ain+Ghazal) & [Sha'ar HaGolan](https://en.wikipedia.org/wiki/Sha'ar+HaGolan):
 * 6th Yarmukian : 700 km trade network obsidian, pottery 
 * 6th polished stone vessels made of alabaster (or marble) in Yarmukian
 * 6th Pebble streets in Yarmukian
