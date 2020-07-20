@@ -36,3 +36,18 @@ During the Bronze Age Iberia experienced a significant genetic turnover, with 10
 A massacre of early Neolithic farmers in the high Pyrenees  
 
 EEF from Iberia almost entirely replaced the native Irish Hunter-Gatherers through a rapid maritime colonization. Peoples of the Irish and British Neolithic carried almost entirely the paternal haplogroup I-M284, suggesting that these societies were strongly patrilineal. A Neolithic royal buried at Newgrange was found to be highly inbred and possibly the product of an incestual relationship, suggesting that this community was highly socially stratified and dominated by a line of powerful "god-kings"  
+
+The First Temperate Neolithic (FTN) is an archaeological horizon consisting of the earliest archaeological cultures of Neolithic Southeastern Europe, dated to c. 6400–5100 BCE.[1] The cultures of the FTN were the first to practice agriculture in temperate Europe, which required significant innovations in farming technology previously adapted to a mediterranean climate.[2]
+
+The constituent cultures of the FTN are:[1]
+
+the Starčevo–Kőrös–Criș culture, encompassing:
+the Starčevo culture, c. 6200–5200 BCE, Serbia, Bosnia, eastern Croatia and western Hungary;
+the Kőrös culture, c. 6400–5100 BCE, eastern Hungary;
+the Criş culture, c. 6400–5200 BCE, Romania;
+the Karanova I/II culture, c. 6300–5100 BCE, central and southern Bulgaria;
+the Macedonian First Neolithic, c. 6600–5300 BCE, North Macedonia;
+the Poljanica group, c. 6300–5200 BCE, northeast Bulgaria;
+and the West Bulgarian Painted Ware culture, c. 6200–5200 BCE, western Bulgaria.
+
+Some of these cultures gave rise to the exceptional [[vinca]] culture, defining the hallmarks of the new Chalcolithic age: proto-writing, metallurgy and other [[inventions]]
