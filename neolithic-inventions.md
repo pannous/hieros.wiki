@@ -26,7 +26,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
 * 7900 BC: deep sea fishing (tuna) , [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... later wales in France  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding
 * 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo) 
-* 7000 BC or 4400 BC Sesklo & Dimini: City Walls to protect valuable oyster shell production  
+* 7000 BC or 5000-4400 BC Sesklo & Dimini: City Walls to protect valuable oyster shell production  
 * 7000 BC: Tanned leather in the Indus Valley site of [[Mehrgarh]], Pakistan.  
 * 7000 BC: Dental drill in Mehrgarh, Pakistan.  
 * 7000 BC: Alcohol fermentation – specifically mead, in China  
