@@ -6,6 +6,8 @@ One needs to distinguish between subclades C1 C2 Bornean C3 Mongolian C4 Austral
 C-M130 
 C-M217 Turk Siberian American
 
+![](https://upload.wikimedia.org/wikipedia/commons/e/e6/Haplogroup_C_%28Y-DNA%29_2017.png)
+
 https://duckduckgo.com/?q=haplogroup+C&t=fpas&ia=images&iax=images
 
 Anatolian and Early European Farmers [[EEF]]
