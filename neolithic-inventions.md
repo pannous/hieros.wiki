@@ -66,7 +66,8 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
 * 3500 BC: Wine as general anesthesia in Sumer.  
 * 3500 BC: Seal (emblem) invented around in the Near East, at the contemporary sites of Uruk in southern Mesopotamia and slightly later at Susa in south-western Iran during the Proto-Elamite period, and they follow the development of stamp seals in the Halaf culture or slightly earlier.  
 * 3400-3100 BC: Tattoos in southern Europe  !!  
-* 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)  
+* 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)   
+* 2800 BC: copper [mirror](https://en.wikipedia.org/wiki/Keros-Syros_culture#/media/File:Frying_pan_080714.jpg) or earlier
 
 These were inventions brought by the [Early European farmers](EEF) or developed synchronously
 
