@@ -1,4 +1,4 @@
-Inventions of the [[neolithic]]
+[[Inventions]] of the [[neolithic]]
 
 Agricultural and Proto-Agricultural Eras  
 
@@ -61,4 +61,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     3500 BC: Seal (emblem) invented around in the Near East, at the contemporary sites of Uruk in southern Mesopotamia and slightly later at Susa in south-western Iran during the Proto-Elamite period, and they follow the development of stamp seals in the Halaf culture or slightly earlier.[111]  
     3400-3100 BC: Tattoos in southern Europe[112][113]  !!  
 
-[Early European farmers](EEF)  
+These were inventions brought by the [Early European farmers](EEF) or developed synchronously
+
+Next see Chalcolithic [[Inventions]] of [[vinca]] and [[Varna]]
+
