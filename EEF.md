@@ -8,6 +8,8 @@ This population is genetically differentiated from the rest of the known Pleisto
 
 It has been discovered[1] that populations of the Anatolian Neolithic derive a significant portion of their ancestry from the AHG, suggesting that agriculture was adopted in situ by these hunter-gatherers and not spread by demic diffusion into the region.  
 
+The early European farmers carry much of the indigenous [[haplogroup I]], as well as 'Georgian' [[haplogroup g]]. For example when Körös culture was analyzed, Of the two samples of Y-DNA extracted, one belonged to I2a2, and one belonged to G. When the Starčevo culture was analyzed in 2017,  three belonged to subclades of G2a2, and two belonged to H2.
+
 However they seem to be not too far separated from Levantine influences/ancestors:  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/5/53/PCA_AHG.png)  
