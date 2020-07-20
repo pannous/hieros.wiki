@@ -14,7 +14,7 @@ C Kazakh Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R
 [D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) old Andaman&Japan! Ainu C1a1,C2,D & Jomon N9b 90% replaced by O ⋍300BC  
 [E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) Africa E3b Elba+Greek+Lybia E1b1b1b 2ⁿᵈ wave European subclade 3-5% Sopot culture  
 [F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Father Fakirs Pakistan Oman & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) F>GHIJK>MNOPQRSLT  vs µF  
-[G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia & Mesolithic Europe  
+[G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia & Mesolithic Europe, also [[EEF]]!  
 [H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) historic Eurasia, Harappan (Dravidian) mtDNA  < N  HV Danube+Mesopotamia (Sicily,Jordan)  
 [I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK)  
 J Jews J1 Semitic J2 Caucasian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Eurasian founders! Elba⇨Harappa J2b [Iran](https://public.tableau.com/profile/vagheesh)  
