@@ -33,14 +33,14 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * advanced bindings: 𓌟 𓍼 cords⇨records & knots  
 * second wave of [domestication](https://en.wikipedia.org/wiki/List_of_domesticated_animals) :  
 * Bee[𓆤](𓆤), horse, camel, red-worms?, silk-moth  
-* Multicrop system with wheat?  
+* Multicrop system with [[wheat]] and barley as new main crops  
 * carts pulled by bulls, donkeys or horses !  
 * highly codified art  
 * advanced burial rites  
 * wheeled pottery  
 * copper [saw](https://en.wikipedia.org/wiki/Saw#History)  
 
-Egyptians went wild with domestication and tried to domesticate hippos, elephants and crocodiles!  
+Egyptians went wild with [[domestication]] and tried to domesticate hippos, elephants and crocodiles!  
 
 In [China](china) the full packaged arrived a few centuries delayed.  
 
