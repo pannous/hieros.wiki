@@ -20,11 +20,11 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * slaves (!) < Sklavean(k) <  𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Secure at Anchor/[Kerker](kur)  
 * criminals 𓐍 𓈖 𓂋 𓇋 𓍕 𓀁 𓀀  
 * religious chanting 𓐍 𓈖 𓏏 𓅯 𓏥  
-* structured [cities](kur) with outer walls [[𓊅]][[𓉕]], [quarters](kur) [[𓊖]] and palaces [[𓉐]] [[𓊁]]	 
+* structured [cities](kur) with outer walls [[𓉕]], Gemäuer 𓇋 𓐝 𓅓 𓇥 𓂋 [[𓊅]], [quarters](kur) [[𓊖]] and palaces [[𓉐]] [[𓊁]]	 
 * state 𓐕 𓏏 𓏏 estates 𓐕 𓈇 𓏤 monopolies and statuets 𓏏 𓅱 𓏏 𓀾    
 * human offerings 𓏲 𓂧 𓈖 𓏌 𓏲 𓍖 𓏛 𓏥 Hannuka 𓎛 𓈖 𓎡 𓏏 𓏌 𓂠  sacrifice 𓊃 𓆑 𓍿 𓌪 &  slaughter 𓋴 𓆑 𓏏 𓌪  
 * irrigation [[𓈈]], pipes and [channels](canal) [[𓎛]] [[𓆰]] 𓈖 𓏌 𓏲 𓈗 𓈘 𓈇 𓏤  
-* organized trade    
+* organized trade 𓂡 𓂝 𓏤, contracts 𓋩 𓐍 𓏏 𓏜 ≠ [[𓎛]] 𓏏 𓂋 𓍢, [[mark]]ets 𓅓 𓂝 𓌨 𓂋 𓅱 𓏥 𓏛, [[merchand]]s [[𓁹]] [[𓌕]] 𓈖    
 * wine 𓇋 𓂋 𓊪 𓏉 sirup 𓋴 𓏌 𓎸 brand-wein 𓃀 𓈞 𓏏 𓎸 mead and dunkel-beer 𓏏 𓈖 𓌰 𓅓 𓏲 𓏌 𓏊 𓏥 brewing [[𓀩]]  
 * proto-writing [[𓏞]][[𓇅]][[𓌃]][[𓂇]] written [[𓅱]] 𓂧 𓈖 𓏴 script 𓆓 𓂋 𓏛 𓏯 [accounting](numbers) 𓎘     
 * [[mark]]s & Brand-Male 𓍋 𓃀 𓅱 𓌪  
