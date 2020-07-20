@@ -25,8 +25,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
 * 8000 BC: Patriarchic society [Aşıklı Höyük](https://en.wikipedia.org/wiki/Aşıklı+Höyük)??
 * 7900 BC: deep sea fishing (tuna) , [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... later wales in France  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding
-* 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo) 
-* 7000 BC or 5000-4400 BC Sesklo & Dimini: City Walls to protect valuable oyster shell production  
+* 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo)
 * 7000 BC: Tanned leather in the Indus Valley site of [[Mehrgarh]], Pakistan.  
 * 7000 BC: Dental drill in Mehrgarh, Pakistan.  
 * 7000 BC: Alcohol fermentation – specifically mead, in China  
@@ -44,17 +43,18 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
 * 6th polished stone vessels made of alabaster (or marble) in Yarmukian
 * 6th Pebble streets in Yarmukian
 * 6th courtyard houses, ranging between 250 and 700 m² in Yarmukian
-* 6th Yarmukian : 4.15 m well
+* 6th [Yarmukian ](https://en.wikipedia.org/wiki/Yarmukian) : 4.15 m well
 * 6th Hassuna: jar burials with venus & food => belief in the afterlife
 
 * 6th millennium BC: Irrigation in Khuzistan, Iran  
 * 6000-3200 BC: Proto-writing found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.
 * 5500 BC: Barbie doll   , Hamangia?
-* 5000 BC: Copper smelting in Serbia  
+* 5000 BC: Copper smelting in Serbia 
+* 5000 BC: Cotton thread, in Mehrgarh, Pakistan, connecting the copper beads of a bracelet.  
 * 5000 BC: Seawall in Israel  
 * 5th millennium BC: Lacquer in China  
-* 5000 BC: Cotton thread, in Mehrgarh, Pakistan, connecting the copper beads of a bracelet.  
-* 5000–4500 BC: Rowing oars in China  
+* 5000–4500 BC: Rowing oars in China   
+* 4800-4400 BC: City Walls to protect valuable oyster shell production in Dimini & Sesklo (founded 7500 BC!)
 * 4500–3500 BC: Lost-wax casting in Israel or the Indus Valley  
 * 4400 BC: Fired bricks in China.  
 * 4000 BC: Probable time period of the first diamond-mines in the world, in Southern India.  
