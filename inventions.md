@@ -29,15 +29,15 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * proto-writing [[𓏞]][[𓇅]][[𓌃]][[𓂇]] written [[𓅱]] 𓂧 𓈖 𓏴 script 𓆓 𓂋 𓏛 𓏯 [accounting](numbers) 𓎘     
 * [[mark]]s & Brand-Male 𓍋 𓃀 𓅱 𓌪  
 * money: [cowry](cowry) shells, then silver rings and gold pieces shaped like sheep  
-* **[[secondary products revolution]]**: milk, cheese, leather[𓄛](𓄛), 𓎛 ropes, 𓐛 lines, laces 𓎤, threads [[𓐩]], [𓋳](𓋳) textiles [[𓎙]] …  
+* **[[secondary products revolution]]**: milk 𓌸𓂋𓏋, cheese, leather[𓄛](𓄛), 𓎛 ropes, 𓐛 lines, laces 𓎤, threads [[𓐩]], [𓋳](𓋳) textiles [[𓎙]] …  
 * sail [𓊡](𓊡) [boat](boat), cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC.  
-* papyrus[𓇅](𓇅)⇨papers / leather[𓄛](𓄛)⇨letters / textiles[𓋳](𓋳)⇨texts / reed[𓇅](𓇅)⇨script / bark⇨books  
-* advanced bindings: 𓌟 𓍼 cords⇨records & knots  
+* papyrus[𓇅](𓇅)⇨papers / bark⇨books / tablets𒁾⇨kitabs / leather[𓄛](𓄛)⇨letters / textiles[𓋳](𓋳)⇨texts / reed[𓇅](𓇅)⇨written script γράφ  
+* advanced bindings: 𓌟 𓍼 cords⇨records 𓌟 𓏌 𓏏 𓍼 𓏥 placards & charts 𓎡 𓄿 𓏏 𓀁 [kn](syn)ots [[𓋭]] 𓏏 𓏤 𓍢    
 * second wave of [domestication](https://en.wikipedia.org/wiki/List_of_domesticated_animals) [[𓀪]] 𓀫 𓀬 :  
 * Bee[𓆤](𓆤), horse, camel, red-worms?, silk-moth  
 * Multicrop system with [[wheat]] and barley as new main crops  
-* [carts](kur) pulled by bulls, donkeys or horses !  
-* charts 𓎡 𓄿 𓏏 𓀁
+* [carts](kur) pulled by bulls, donkeys or horses ! [[chariot]]s only after 2000 BC  
+
 * highly codified art  
 * advanced burial rites  
 * wheeled pottery  
