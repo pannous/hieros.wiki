@@ -25,13 +25,13 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
 * 8000 BC: Patriarchic society [Aşıklı Höyük](https://en.wikipedia.org/wiki/Aşıklı+Höyük)??
 * 7900 BC: deep sea fishing (tuna) , [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... later wales in France  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding
-* 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo)
-* 7000 BC: Dental drill in the Indus Valley site of Mehrgarh, Pakistan.  
+* 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo) 
+* 7000 BC: Tanned leather in the Indus Valley site of [[Mehrgarh]], Pakistan.  
+* 7000 BC: Dental drill in Mehrgarh, Pakistan.  
 * 7000 BC: Alcohol fermentation – specifically mead, in China  
 * 7000 BC: Sled dog and Dog sled, in Siberia.  
-* 7000 BC: Tanned leather in [[Mehrgarh]], Pakistan.  
 * 7000-6700 BC pottery reaching Hassuna, stone vessels and White Ware were still being used
-* 7000 BC two level houses [Çayönü](https://en.wikipedia.org/wiki/Çayönü)   
+* 7000 BC two level houses in [Çayönü](https://en.wikipedia.org/wiki/Çayönü)   
 * 6500 BC Evidence of lead smelting in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
 * 6200 BC Community vessels 85 litres, [Nea Nikomedeia](https://en.wikipedia.org/wiki/Nea+Nikomedeia), Greece
 * 6200 BC Hip roof, clay mixed with hay over thatch  (todo: older!)
