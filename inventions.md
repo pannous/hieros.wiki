@@ -27,7 +27,7 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * proto-writing & accounting  
 * BrandMale 𓍋 𓃀 𓅱 𓌪  
 * money: [cowry](cowry) shells, then silver rings and gold pieces shaped like sheep  
-* secondary products revolution: milk, cheese, leather[𓄛](𓄛), [𓋳](𓋳) textiles  
+* [[**secondary products revolution**]]: milk, cheese, leather[𓄛](𓄛), ropes, lines, threads, [𓋳](𓋳) textiles …  
 * sail [𓊡](𓊡) [boat](boat), cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC.  
 * papyrus[𓇅](𓇅)⇨papers / leather[𓄛](𓄛)⇨letters / textiles[𓋳](𓋳)⇨texts / reed[𓇅](𓇅)⇨script / bark⇨books  
 * advanced bindings: 𓌟 𓍼 cords⇨records & knots  
