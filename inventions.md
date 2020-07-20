@@ -16,26 +16,28 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * kingship  𓀮  
 * metallurgy (𓃀 𓈞 𓄑 bronze from 3000BC)  
 * nobility [[𓋞]] 𓋟 𓋠 money 
-* classes of craftsman 𓂓 𓏏 𓀋 , priests and warriors  
+* [[professions]], titles 𓏏 𓇋 𓏏 𓂅 and [[classes]] of craftsman 𓂓 𓏏 𓀋 , priests and warriors  
 * slaves (!) < Sklavean(k) <  𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Secure at Anchor/[Kerker](kur)  
 * criminals 𓐍 𓈖 𓂋 𓇋 𓍕 𓀁 𓀀  
+* religious chanting 𓐍 𓈖 𓏏 𓅯 𓏥  
 * structured [cities](kur) with outer walls, quarters and palaces  
 * state monopolies  
 * human offerings 𓏲 𓂧 𓈖 𓏌 𓏲 𓍖 𓏛 𓏥 Hannuka 𓎛 𓈖 𓎡 𓏏 𓏌 𓂠  sacrifice 𓊃 𓆑 𓍿 𓌪 &  slaughter 𓋴 𓆑 𓏏 𓌪  
 * irrigation, pipes and chanels  
-* organized trade(?)  
-* wine and beer brewing  
-* proto-writing & accounting  
-* BrandMale 𓍋 𓃀 𓅱 𓌪  
+* organized trade    
+* wine 𓇋 𓂋 𓊪 𓏉 sirup 𓋴 𓏌 𓎸 brand-wein 𓃀 𓈞 𓏏 𓎸 mead and dunkel-beer 𓏏 𓈖 𓌰 𓅓 𓏲 𓏌 𓏊 𓏥 brewing [[𓀩]]  
+* proto-writing [[𓏞]][[𓇅]][[𓌃]][[𓂇]] written [[𓅱]] 𓂧 𓈖 𓏴 script 𓆓 𓂋 𓏛 𓏯 [accounting](numbers) 𓎘     
+* [[mark]]s & Brand-Male 𓍋 𓃀 𓅱 𓌪  
 * money: [cowry](cowry) shells, then silver rings and gold pieces shaped like sheep  
 * **[[secondary products revolution]]**: milk, cheese, leather[𓄛](𓄛), 𓎛 ropes, 𓐛 lines, laces 𓎤, threads [[𓐩]], [𓋳](𓋳) textiles [[𓎙]] …  
 * sail [𓊡](𓊡) [boat](boat), cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC.  
 * papyrus[𓇅](𓇅)⇨papers / leather[𓄛](𓄛)⇨letters / textiles[𓋳](𓋳)⇨texts / reed[𓇅](𓇅)⇨script / bark⇨books  
 * advanced bindings: 𓌟 𓍼 cords⇨records & knots  
-* second wave of [domestication](https://en.wikipedia.org/wiki/List_of_domesticated_animals) :  
+* second wave of [domestication](https://en.wikipedia.org/wiki/List_of_domesticated_animals) [[𓀪]] 𓀫 𓀬 :  
 * Bee[𓆤](𓆤), horse, camel, red-worms?, silk-moth  
 * Multicrop system with [[wheat]] and barley as new main crops  
-* carts pulled by bulls, donkeys or horses !  
+* [carts](kur) pulled by bulls, donkeys or horses !  
+* charts 𓎡 𓄿 𓏏 𓀁
 * highly codified art  
 * advanced burial rites  
 * wheeled pottery  
