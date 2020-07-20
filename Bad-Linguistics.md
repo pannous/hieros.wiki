@@ -11,6 +11,8 @@ Linguists seem to have forgotten the messy nature of language and now reject the
 
 Have they lost their mind? Next they proof that cockroach and Kackerlake can't possibly be related due to "formal difficulties".  
 
+Same with κάπρος caper gabor gafr hæfer (~goat)  
+
 At least they connect αἰδέομαι aishame with ashamed ( but probably not because of the [[demi]]/semi nature of δ (dh⋍th⋍s) )  
 
 The vulgar reading αίσχος aíschos is even identical to the German 'aisch'.  
