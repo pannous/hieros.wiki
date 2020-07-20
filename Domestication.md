@@ -1,4 +1,4 @@
-Domestication Was still a relatively new invention and very prominently displayed in images of the [Tamer of Beasts](tyrant)
+
 
 Wild grains were collected and eaten from at least 105,000 years ago.  
 
@@ -19,3 +19,8 @@ Bananas were cultivated and hybridized in the same period in Papua New Guinea.
 In Mesoamerica, wild teosinte was domesticated to maize by 4000 BC. Cotton was domesticated in Peru by 3600 BC. Camels were domesticated late, perhaps around 3000 BC.  
 
 The Bronze Age, from c. 3300 BC, witnessed the intensification of agriculture in civilizations such as Mesopotamian Sumer, ancient Egypt, the Indus Valley Civilisation of the Indian subcontinent, ancient China, and ancient Greece.  
+
+
+Throughout Egyptian history Domestication was still a relatively new invention and very prominently displayed in images of the [Tamer of Beasts](tyrant)
+
+Egyptians went wild with domestication and even tried to domesticate hippos, elephants and crocodiles.
