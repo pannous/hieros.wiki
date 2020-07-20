@@ -13,14 +13,15 @@ The pre-copper transfer of domesticated animals and plants needs further investi
 
 The copper age came as one bag of new or refined inventions. Most had their beginnings a few thousand years later but only flourished under the central organization of copper kings:  
 
-* metallurgy  
 * kingship  𓀮  
+* metallurgy (𓃀 𓈞 𓄑 bronze from 3000BC)  
+* nobility [[𓋞]] 𓋟 𓋠 money 
 * classes of craftsman 𓂓 𓏏 𓀋 , priests and warriors  
 * slaves (!) < Sklavean(k) <  𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Secure at Anchor/[Kerker](kur)  
 * criminals 𓐍 𓈖 𓂋 𓇋 𓍕 𓀁 𓀀  
 * structured [cities](kur) with outer walls, quarters and palaces  
 * state monopolies  
-* human sacrifice  
+* human offerings 𓏲 𓂧 𓈖 𓏌 𓏲 𓍖 𓏛 𓏥 Hannuka 𓎛 𓈖 𓎡 𓏏 𓏌 𓂠  sacrifice 𓊃 𓆑 𓍿 𓌪 &  slaughter 𓋴 𓆑 𓏏 𓌪  
 * irrigation, pipes and chanels  
 * organized trade(?)  
 * wine and beer brewing  
