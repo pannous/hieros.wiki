@@ -19,7 +19,7 @@ The Kfar HaHoresh Individuum is of high significance, a PPNA regional funerary c
 If the green Anatolian ChL Individuum turns out to be R1 it is a (representative) key figure in joining the distinct branch of Caucasian/Iranian ancestors.  
 
 Genome lives on, lineages died out:  
-The individual analyzed belongs to [haplogroup C]1a2 of the Y chromosome, which has been found in some of the early WHG's. It has also been observed that this individual belongs to the mitocondrial haplogroup K2b. Both paternal and maternal lineages are rare in the current Eurasian populations.  
+The individual analyzed belongs to [[haplogroup C]]1a2 of the Y chromosome, which has been found in some of the early WHG's. It has also been observed that this individual belongs to the mitocondrial haplogroup K2b. Both paternal and maternal lineages are rare in the current Eurasian populations.  
 
 EEFs had initially spread agriculture throughout Europe largely without admixture with local WHGs.  
 
