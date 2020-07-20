@@ -21,7 +21,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
 * 11-8 ka: Domestication of rice in China  
 * 11 ka: Constructed stone monument, megaliths – Göbekli Tepe, in Turkey  
 * 9000 BC: Mudbricks, and clay mortar in Jericho.  
-* 8000–7500 BC: Proto-city – large permanent settlements, such as [Tell+es-Sultan](https://en.wikipedia.org/wiki/Tell es-Sultan) (Jericho) and Çatalhöyük, Turkey.  
+* 8000–7500 BC: Proto-city – large permanent settlements, such as [Tell es-Sultan](https://en.wikipedia.org/wiki/Tell+es-Sultan) (Jericho) and Çatalhöyük, Turkey.  
 * 8000 BC: Patriarchic society [Aşıklı Höyük](https://en.wikipedia.org/wiki/Aşıklı+Höyük)??
 * 7900 BC: deep sea fishing (tuna) , [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... later wales in France  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding
