@@ -1,3 +1,5 @@
+Domestication Was still a relatively new invention and very prominently displayed in images of the [Tamer of Beasts](tyrant)
+
 Wild grains were collected and eaten from at least 105,000 years ago.  
 
 However, domestication did not occur until much later.  
