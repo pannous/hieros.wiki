@@ -9,3 +9,8 @@ Ethnic and Linguistic substratum in PIE languages.
 https://duckduckgo.com/?q=Haplo+Group+I&t=fpas&ia=about
 
 The Tisza culture is a Neolithic archaeological culture of the Alföld plain in modern-day Hungary, Western Romania, Eastern Slovakia and Ukrainian Zakarpattia Oblast in Central Europe. The culture is dated to the 5th and 4th millennia BCE.
+
+In general surviving indigenous western hunter gatherers WHG now possess a language which is a hybrid of Germanic PIE and proto Uralic: https://github.com/pannous/hieros/blob/master/dicts/swadesh/Uralic.tsv
+The overlap of core vocabulary between both language families is very significant.
+
+As Haplo Group I belonged to the Trans Siberian shamanic corridor, similarities to eastern Asian language families also need to be investigated.
