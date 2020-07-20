@@ -30,8 +30,9 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     7000 BC: Tanned leather in Mehrgarh, Pakistan.  
     7000-6700 BC pottery reaching Hassuna, stone vessels and White Ware were still being used
     7000 BC two level houses Çayönü  
-    6200 BC spindle whorls for spinning wool, Nea Nikomedeia, Greece & Iran!  
     6500 BC: Evidence of lead smelting in Çatalhöyük, Turkey[81]  
+    6200 BC spindle whorls for spinning wool, Nea Nikomedeia, Greece & Iran! =>  
+    6200 BC woolen threads, ropes, lines (woolen cloth only 2000 years later!)
     6000 BC: Kiln in Mesopotamia (Iraq)[82]  
     6,400 to 5,000 BC 'Ain Ghazal & Sha'ar HaGolan:
     6th Yarmukian : 700 km trade network obsidian, pottery 
