@@ -12,10 +12,10 @@ Neolithic and Late Mesolithic
 During the Neolithic period, lasting 8400 years, stone remained the predominant material for toolmaking, although copper and arsenic bronze were developed towards the end of this period.  
 
     ? Ka: care for the dead  
+    ? ka: kites, ditches, traps and fences?
     13 ka:  beer in [Haifa](https://en.wikipedia.org/wiki/Natufian_culture)  
     12-11 ka: Agriculture in the Fertile Crescent[67][68]  
     12–11 ka: Domestication of sheep in Southwest Asia[69][70] (followed shortly by pigs, goats and cattle)  
-    11 ka: kites and fences?
     11.5 ka Totems (Shigir Idol)  
     11-8 ka: Domestication of rice in China[71]  
     11 ka: Constructed stone monument, megaliths – Göbekli Tepe, in Turkey[72]  
@@ -33,7 +33,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
     7000 BC two level houses Çayönü  
     6500 BC: Evidence of lead smelting in Çatalhöyük, Turkey[81]  
     6200 BC spindle whorls for spinning wool, Nea Nikomedeia, Greece & Iran! =>  
-    6200 BC woolen threads, ropes, lines (woolen cloth only 2000 years later!)
+    6200 BC woolen threads, ropes, lines, **leashes**! (woolen cloth and laces only 2000 years later!)
     6000 BC: Kiln in Mesopotamia (Iraq)[82]  
     6,400 to 5,000 BC 'Ain Ghazal & Sha'ar HaGolan:
     6th Yarmukian : 700 km trade network obsidian, pottery 
