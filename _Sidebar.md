@@ -1,6 +1,6 @@
 [Home](Home)  
 [Live](https://pannous.github.io/hieros/)  
-[PIE](PIE)  
+[PIE](PIE) [[inventions]]  
 [Kur](kur)  
 [Signs](Gardiner-signs)  
 [Dictionary](http://hieros.pannous.com/)  
