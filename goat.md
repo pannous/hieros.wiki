@@ -1,10 +1,11 @@
 𓃶 vs 𓃙  
 
+羔着 gāo-zhao1/zhao2/zhe/zhu4/zhuo2 koza Geiß-zoon [𓋹](𓋹) 翔  
 羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]]  Semitic *gadi̯! OK++  haedus <?> hēcen hoekijn  
-羊 yáng *h2eǵ 
+羊 yáng [[𓃶]] αἶγες 𓃶𓋩𓋹 ankh  
+羊着 yáng-zhao1/zhao2/zhe/zhu4/zhuo2  enzu 𒍚 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز‎ ʿnz <?> *h2eǵ hēcen  
 手 shǒu : Schaf(t) 𓃙  <> Schäfer <> √capr+√[[horn]] ? κάπρος caper gabor gafr hæfer
 [生](生) shankh 𓋹𓃶𓋩 > zinga > ziga Ziege δίζα OE ticcen   
-羔着 gāo-zhao1/zhao2/zhe/zhu4/zhuo2 Geiß-zoon [𓋹](𓋹) 翔  
 𐂇 ram/bock|𐂆eve|𐀥 we⋍ovis|sheep  
 𐂉 cap|𐂈sheep-goat|𐁒 [goat](goat) gamma⋍ram|  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/%E7%BE%8A-oracle.svg/120px-%E7%BE%8A-oracle.svg.png)  
