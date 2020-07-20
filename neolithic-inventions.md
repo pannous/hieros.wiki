@@ -34,7 +34,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
 * 7000 BC two level houses Çayönü  
 * 6500 BC Evidence of lead smelting in Çatalhöyük, Turkey  
 * 6200 BC Community vessels 85 litres, Nea Nikomedeia, Greece
-* 6200 BC Hip roof, clay mixed with hay (todo: older!)
+* 6200 BC Hip roof, clay mixed with hay over thatch  (todo: older!)
 * 6200 BC spindle whorls for spinning wool, Nea Nikomedeia, Greece & Iran! =>  
 * 6200 BC woolen threads, ropes, lines, **leashes**! (woolen cloth and laces only 2000 years later!)
 * 6000 BC: Kiln in Mesopotamia (Iraq)  
