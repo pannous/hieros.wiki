@@ -1,3 +1,7 @@
+The fluid term of _race_ is best redefined as clusters in genetic PCA charts. While nowadays there is a continuum between these clusters, before the onset of the Neolithic revolution, clusters were generally more distinct. Over time the genetic profiles and the associated clusters are ever mixing and shifting so that it makes little sense for modern Italians to say they belong to the Roman race. On the other hand one can find sub-clusters even in local populations, yet no one would say they belong to the Seattle race versus the Mississippi race. 
+
+"My race" could be defined as a borderless ordered set of individuals with similar genomes modulo a given hyper dimensional metric.
+
 See [Human](Human) [colors](colors), [west](west) [east](east) [south](south) [north](north) [PIE](PIE) [Sea-People](Sea-People)  
 
 
