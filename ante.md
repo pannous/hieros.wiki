@@ -4,6 +4,7 @@
 𓈖 𓏏 ante 𐌰𐌽𐌳𐌰[[𐍅]]𐌻𐌴𐌹𐌶𐌽 unter gleichen 𐌻𐌿𐌳𐌾𐌰 (Ant)Litz 𐍅𐌻𐌹𐍄𐍃  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: have,hold عِنْدَ‎ ʿinda [|](reverse) tener 𓏏 𓈖 
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: 有 yǒu 又 YAD 🖑 YUD™ yòu 右 友 手 乍
+𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: heben,hebûn,𐌷𐌰𐌱𐌰𐌽,haben,habeō,have
 
 ubiquitous prefix later in [[gothic]]:  
 𐌰𐌽𐌳𐌰𐍅𐌰𐌿𐍂𐌳𐌴 	 antawaurde	anti-vaurde 	Antwort +++	 answer   [[𓅱]] 𓈙 𓃀 𓀁  
