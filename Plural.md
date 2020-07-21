@@ -1,8 +1,10 @@
 Standard reading:  
 
-Plural w 𓅱 -wouns  
-[Dual](Dual) j 𓏭 [𓏮](𓏮)  
+Plural wn [[𓅱]] < -wren -wouns  
+[Dual](Dual) ᵗj 𓏭 [𓏮](𓏮)  
 [Determinant](determinant) [𓏥](𓏥) or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
+
+Plural wn 𓅱 see [[saxon]]ic [plural marker](https://en.wikipedia.org/wiki/English_plurals#Plurals_in_-(e)n) -n 𓈖𓏤𓏤𓏤 used in [[Pronouns]] vs (Straßen… children… oxen)  
 
 Following our [Axioms](Axioms) we try to determine earlier more complete forms  
 
