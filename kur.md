@@ -18,7 +18,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER  
 
 [𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  
-[𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt  
+[𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير‎ [[𓅆]] 
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
 [𓈊](𓈊) cird 𒆳 𐘿 ⛼ 山 三 [3](3) vs [4](4) 𓊖 𐘾 quart 四 sìr  *hrids  
 [𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí сан սար sɑɾ cerro ܛܘܪܐ‎ kĩrĩma…)  
@@ -170,6 +170,8 @@ current
 고리 GORI〇 [𓋪](𓋪) ring 🕭🔔铃 [𓋪](𓋪)líng 〇 = ø 0.0 ⇔ 𓂝𓂝𓋪 Armreiƒ/Ohrring (ear-ring) 𓂝𓅱𓂝𓅱𓋪 ⇔ [rund](rund)  
 구르다 GURADA roll  
 키가 kiga giga ⇔ 高い たかい, takai (tall)  ठूलो (ṭhūlo)  
+
+[𓀠](𓀠) great 𓈎𓄿𓏏𓀠 <  كبير‎ kibīr.de > বড় bôṛ big
 
 Karat ⋍ 1/5 Gram  
 Koh-i-Noor "Berg des Lichts" @ crown / Krone  
