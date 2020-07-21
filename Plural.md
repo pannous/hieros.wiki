@@ -31,9 +31,9 @@ The late reading of 𓏭 𓇌 [𓇋](𓇋)𓇋 **ay** is consistent with the Ara
 
 Was there once a distinction between •Augum 𒅆 Ein Auge עַיִן Ayin Augen (two eyes) and •Auger (some eyes)?  
 
-Interestingly 𒅆 Ein Auge has readings 𒅆 īnu~ayin and 𒅆 IGI~Auge  
+Interestingly 𒅆 Ein Auge has readings 𒅆 īnu⋍ayin and 𒅆 IGI⋍Auge  
 Interestingly 𒅆 Ein Eyen connects Elamite 𒀀𒈾𒈾 anana and Hindu नैना a'nainā !    
-Interestingly Aug~egg has no dual, but plural Eier!  
+Interestingly 🥚𓆇 Aug⋍egg has no dual, but plural Eier!  
 
 New reading:  
 suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [𓇋](𓇋)𓇋  
