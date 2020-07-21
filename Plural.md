@@ -4,7 +4,7 @@ Plural [[𓅱]] w < -wn -wouns -**wren** -wr > -er > -[ae](alumnae) > [i](alumni
 [Dual](Dual) ᵗj 𓏭 [𓏮](𓏮)  
 [Determinant](determinant) [𓏥](𓏥) or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
 
-[[Dual]] => Plural wn 𓅱[[𓏌]] 𓏌𓏲 see [[saxon]]ic [plural marker](https://en.wikipedia.org/wiki/English_plurals#Plurals_in_-(e)n) **-n** 𓈖𓏤𓏤𓏤 used in [[Pronouns]] vs (oxen… Augen… )  
+[[Dual]] => Plural wn 𓅱[[𓏌]] 𓏌[[𓏲]] see [[saxon]]ic [plural marker](https://en.wikipedia.org/wiki/English_plurals#Plurals_in_-(e)n) **-n** 𓈖𓏤𓏤𓏤 used in [[Pronouns]] vs (oxen… Augen… )  
 
 Plural wr 𓅱 see [[saxon]]ic plural marker **-er** : Haus -> Häuser  
 
