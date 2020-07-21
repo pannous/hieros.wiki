@@ -1,10 +1,14 @@
 Standard reading:  
 
-Plural wn [[𓅱]] < -wren -wouns > -er > -ae
+Plural [[𓅱]] w < -wn -wouns -**wren** -wr > -er > -ae > a 
 [Dual](Dual) ᵗj 𓏭 [𓏮](𓏮)  
 [Determinant](determinant) [𓏥](𓏥) or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
 
-Plural wn 𓅱 see [[saxon]]ic [plural marker](https://en.wikipedia.org/wiki/English_plurals#Plurals_in_-(e)n) -n 𓈖𓏤𓏤𓏤 used in [[Pronouns]] vs (Straßen… children… oxen)  
+Plural wn 𓅱[[𓏌]] 𓏌𓏲 see [[saxon]]ic [plural marker](https://en.wikipedia.org/wiki/English_plurals#Plurals_in_-(e)n) -n 𓈖𓏤𓏤𓏤 used in [[Pronouns]] vs (oxen… Straßen… )  
+
+Plural wr 𓅱 see [[saxon]]ic plural marker -er : Haus -> Häuser  
+
+Plural wren 𓅱 see atypical form child -> children  
 
 Following our [Axioms](Axioms) we try to determine earlier more complete forms  
 
@@ -29,4 +33,5 @@ suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [𓇋](𓇋)𓇋
 Ein Arm ⇨ 2 Hände  
 Ein Bein ⇨ 2 Podi  
 
-Connection between [[𓅱]], old plural -ler and -er ?
+Connection between [[𓅱]], old plural -ler and -er ?  
+Connection between -ler and combined plural+actor marker -en.er > -ner : Redner 𓏌𓏲 Tischler !?  
