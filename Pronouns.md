@@ -15,6 +15,9 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 
 Astonishingly the second person is perfectly attested in [[Gothic]]: [𓎡](𓎡)𓏏𓍢 [[𐌾]]𐌿𐍄 ᵏyou two  
 
+The compound form 𓏏 𓅱 𓎡 Dich ~ تك tak combines t&k [𓏏](𓏏)&[𓎡](𓎡),  
+as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 ( Du Dein / Dir Dein / die Deinigen... )  
+
 Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤  
 
 Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** or 𓈖𓈖  'anna' as directional **[An](Prepositions)**rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
