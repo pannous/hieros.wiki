@@ -1,6 +1,6 @@
 Standard reading:  
 
-Plural [[𓅱]] w < -wn -wouns -**wren** -wr > -er > -ae > a 
+Plural [[𓅱]] w < -wn -wouns -**wren** -wr > -er > -[ae](alumnae) > [i](alumni)/[a](medium-media)  
 [Dual](Dual) ᵗj 𓏭 [𓏮](𓏮)  
 [Determinant](determinant) [𓏥](𓏥) or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
 
