@@ -27,7 +27,7 @@ Again the most ancient reading of [𓅱](𓅱) might have been -*mwn* -mun -men
 In Arabic, bahr**ayn** is the [dual](Dual) form of bahr ("sea")  
 The late reading of 𓏭 𓇌 [𓇋](𓇋)𓇋 **ay** is consistent with the Arabic bahrayn   
 
-Was there once a distinction between 𒅆 Ein Auge עַיִן Ayin Augen (two eyes) and Auger (some eyes)?  
+Was there once a distinction between •Augum 𒅆 Ein Auge नैना nainā עַיִן Ayin Augen (two eyes) and •Auger (some eyes)?  
 
 New reading:  
 suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [𓇋](𓇋)𓇋  
