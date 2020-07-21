@@ -4,11 +4,11 @@ Plural [[𓅱]] w < -wn -wouns -**wren** -wr > -er > -[ae](alumnae) > [i](alumni
 [Dual](Dual) ᵗj 𓏭 [𓏮](𓏮)  
 [Determinant](determinant) [𓏥](𓏥) or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
 
-Plural wn 𓅱[[𓏌]] 𓏌𓏲 see [[saxon]]ic [plural marker](https://en.wikipedia.org/wiki/English_plurals#Plurals_in_-(e)n) -n 𓈖𓏤𓏤𓏤 used in [[Pronouns]] vs (oxen… Straßen… )  
+[[Dual]] => Plural wn 𓅱[[𓏌]] 𓏌𓏲 see [[saxon]]ic [plural marker](https://en.wikipedia.org/wiki/English_plurals#Plurals_in_-(e)n) **-n** 𓈖𓏤𓏤𓏤 used in [[Pronouns]] vs (oxen… Augen… )  
 
-Plural wr 𓅱 see [[saxon]]ic plural marker -er : Haus -> Häuser  
+Plural wr 𓅱 see [[saxon]]ic plural marker **-er** : Haus -> Häuser  
 
-Plural wren 𓅱 see atypical form child -> children  
+Plural wren 𓅱 see atypical form child -> child**ren**  
 
 Following our [Axioms](Axioms) we try to determine earlier more complete forms  
 
@@ -25,7 +25,9 @@ Again the most ancient reading of [𓅱](𓅱) might have been -*mwn* -mun -men
 [dual](Dual) 𒈫 MIN 门 門 mén  
 
 In Arabic, bahr**ayn** is the [dual](Dual) form of bahr ("sea")  
-The late reading of 𓏭 𓇌 [𓇋](𓇋)𓇋 **ay** is consistent with the Arabic bahrayn  
+The late reading of 𓏭 𓇌 [𓇋](𓇋)𓇋 **ay** is consistent with the Arabic bahrayn   
+
+Was there once a distinction between 𒅆 Ein Auge עַיִן Ayin Augen (two eyes) and Auger (some eyes)?  
 
 New reading:  
 suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [𓇋](𓇋)𓇋  
