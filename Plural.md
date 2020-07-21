@@ -1,6 +1,6 @@
 Standard reading:  
 
-Plural wn [[𓅱]] < -wren -wouns  
+Plural wn [[𓅱]] < -wren -wouns > -er > -ae
 [Dual](Dual) ᵗj 𓏭 [𓏮](𓏮)  
 [Determinant](determinant) [𓏥](𓏥) or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
 
@@ -28,3 +28,5 @@ suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [𓇋](𓇋)𓇋
 
 Ein Arm ⇨ 2 Hände  
 Ein Bein ⇨ 2 Podi  
+
+Connection between [[𓅱]], old plural -ler and -er ?
