@@ -27,6 +27,7 @@ Super regional trade networks or cultures like [Khiamian](https://en.wikipedia.o
 
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:
 
+* ? Ka: [[basket]]s
 * ? Ka: care for the dead  
 * ? Ka: hunter-collectors built up stores for longterm food security
 * ? ka: kites, ditches, traps and fences?
