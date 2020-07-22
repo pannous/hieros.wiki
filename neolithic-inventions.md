@@ -10,6 +10,7 @@ Neolithic and Late Mesolithic
 
 During the Neolithic period, lasting 8400 years, stone remained the predominant material for toolmaking, although copper and arsenic bronze were developed towards the end of this period.  
 
+The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially given preceding Proto technologies:
 
 * ? Ka: care for the dead  
 * ? ka: kites, ditches, traps and fences?
