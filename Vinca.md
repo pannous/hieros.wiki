@@ -22,4 +22,4 @@ True writing in [China](china) appears much later, about 1200BC, in a very advan
 
 Interestingly much of this «infant civilisation» has been replaced some centuries later by their technology-only-descendants from Varna, Yamna and Maykop as evidenced by their R1b genes, replacing much of the ancient G2 gene pool.  
 
-The [Samara culture](https://en.wikipedia.org/wiki/Samara_culture) was a central advanced culture connecting Europe with Asia, bringing pottery and adopting the copper of the eneolithic as early as 5000 BC, oddly enclosed by still mesolithic cultures like the [Dnieper culture](https://en.wikipedia.org/wiki/Dnieper%E2%80%93Donets_culture)!
+The [Samara culture](https://en.wikipedia.org/wiki/Samara_culture) (≠[Samarra](swastica)) was a central advanced culture connecting Europe with Asia, bringing pottery and adopting the copper of the eneolithic as early as 5000 BC, oddly enclosed by still mesolithic cultures like the [Dnieper culture](https://en.wikipedia.org/wiki/Dnieper%E2%80%93Donets_culture)!
