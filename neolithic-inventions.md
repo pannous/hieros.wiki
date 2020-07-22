@@ -13,6 +13,7 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:
 
 * ? Ka: care for the dead  
+* ? Ka: hunter-collectors built up stores for longterm food security
 * ? ka: kites, ditches, traps and fences?
 * 13 ka:  beer in [Haifa](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 12-11 ka: Agriculture in the Fertile Crescent [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) 
