@@ -1,12 +1,11 @@
-[[Inventions]] of the [[neolithic]]
+[[https://en.wikipedia.org/wiki/Timeline_of_historic_inventions]]  
+
+[[Inventions]] of the [[neolithic]] Following [[Paleolithic inventions]]  
 
 Agricultural and Proto-Agricultural Eras  
 
-[[https://en.wikipedia.org/wiki/Timeline_of_historic_inventions]]  
-
-Following [[Paleolithic inventions]]  
-
 The end of the Last Glacial Period ("ice age") and the beginning of the Holocene around 11.7 ka coincide with the Agricultural Revolution, marking the beginning of the agricultural era, which persisted until the industrial revolution.  
+
 Neolithic and Late Mesolithic  
 
 During the Neolithic period, lasting 8400 years, stone remained the predominant material for toolmaking, although copper and arsenic bronze were developed towards the end of this period.  
