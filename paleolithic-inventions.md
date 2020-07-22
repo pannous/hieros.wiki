@@ -25,7 +25,7 @@ Upper Paleolithic to Early Mesolithic
 
 * 47ka IUP Initial Upper Paleolithic toolkit replacing Neanderthals, with **beads and necklaces**  
 * 49-30 ka: **Ground stone tools** – fragments of an axe in Australia date to 49-45 ka, more appear in Japan closer to 30 ka, and elsewhere closer to the Neolithic.[42][43]  
-* 47 ka: The oldest-known **mines** in the world are from Swaziland, and extracted hematite for the production of the red pigment ochre.[44][45]  
+* 47 ka: **mines** in Swaziland, and extracted hematite for red pigment ochre.[44][45]  
 * 44 ka: **Long Flint Knives** (Ahmarian)  
 * 44–42 ka: **Tally sticks** (see Lebombo bone) in Swaziland[46]  
 * 43.7 ka: Cave **painting** in Indonesia[47][48]  
