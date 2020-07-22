@@ -12,6 +12,12 @@ During the Neolithic period, lasting 8400 years, stone remained the predominant 
 
 At the beginning of the Neolithic villages like Hureyra were housing a few hundred people at most, but perhaps the largest collection of people permanently living in one place anywhere at that time.
 
+The inhabitants of Abu Hureyra obtained food by hunting, fishing, and gathering of wild plants. Gazelle was hunted primarily during the summer, when vast herds passed by the village during their annual migration.[4]:41-42 These would probably be hunted communally, as mass killings also required mass processing of meat, skin, and other parts of the animal. The huge amount of food obtained in a short period was a reason for settling down permanently: it was too heavy to carry and would need to be kept protected from weather and pests.
+
+Other prey included large wild animals such as onager, sheep, and cattle, and smaller animals such as hare, fox, and birds, which were hunted throughout the year. Different plant species were collected, from three different eco-zones within walking distance (river, forest, and steppe). Plant foods were also harvested from "wild gardens" with species gathered including wild cereal grasses such as einkorn wheat, emmer wheat, and two varieties of rye.[4]:41 Several large stone tools for grinding grain were found at the site.
+
+[12.8 ka Hureyra was hit by a comet](https://www.nature.com/articles/s41598-020-60867-w)
+
 ![](https://upload.wikimedia.org/wikipedia/commons/8/89/NatufianSpread.svg)
 
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:
