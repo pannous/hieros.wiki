@@ -7,7 +7,8 @@ The dawn of homo sapiens around 300 ka coincides with the start of the Middle Pa
 * c. 320 ka: _The **trade** and **long-distance transportation** _of resources (e.g. obsidian), use of pigments, and possible making of projectile points in Kenya  
 * 279 ka: Early **stone-tipped projectile weapons** in Ethiopia[23]  
 * c. 200 ka: **Glue** in Central Italy by neanderthals.[24] More complicated compound adhesives developed by homo sapiens have been found from c. 70 ka Sibudu, South Africa[25] and have been regarded as a sign of cognitive advancement.[26]  
-* 170-83 ka: **Clothing** (among anatomically modern humans in Africa).[27] Some other evidence suggests that humans may have begun wearing clothing as far back as 100,000 to 500,000 years ago.[28]  
+* 170-83 ka: Animal hides as **Clothing** (among anatomically modern humans in Africa).[27] 
+* Some other evidence suggests that humans may have begun wearing clothing as far back as 100,000 to 500,000 years ago.[28]  
 * 164-47 ka: **Heat treating** of stone blades in South Africa.[29]  
 * 135-100 ka: **Beads** in Israel and Algeria[30]  
 * 100 ka: Compound **paints** made in South Africa[31][32][33]  
