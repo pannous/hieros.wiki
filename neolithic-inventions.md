@@ -29,6 +29,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? Ka: hunter-collectors built up stores for longterm food security
 * ? ka: kites, ditches, traps and fences?
 * 13 ka:  beer in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
+* 12 ka: chert arrows heads, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)
 * 12-11 ka: Agriculture in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) 
 * 12–11 ka: Domestication of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
 * 11.5 ka Totems (Shigir Idol), later in Americas   
