@@ -18,6 +18,8 @@ Other prey included large wild animals such as onager, sheep, and cattle, and sm
 
 [12.8 ka Hureyra was hit by a comet](https://www.nature.com/articles/s41598-020-60867-w)
 
+It was during the intentional sowing of cereals in more favourable refuges like Mureybet that these first farmers developed domesticated strains during the centuries of drought and cold of the Younger Dryas. When the climate abated about 9500 BCE they spread all over the Middle East with this new bio-technology, and Abu Hureyra grew to a large village eventually with several thousand people.
+
 ![](https://upload.wikimedia.org/wikipedia/commons/8/89/NatufianSpread.svg)
 
 Super regional trade networks or cultures like [Khiamian](https://en.wikipedia.org/wiki/Khiamian):
