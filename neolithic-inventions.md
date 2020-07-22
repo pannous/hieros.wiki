@@ -20,6 +20,9 @@ Other prey included large wild animals such as onager, sheep, and cattle, and sm
 
 ![](https://upload.wikimedia.org/wikipedia/commons/8/89/NatufianSpread.svg)
 
+Super regional trade networks or cultures like [Khiamian](https://en.wikipedia.org/wiki/Khiamian):
+![](https://upload.wikimedia.org/wikipedia/commons/1/15/Map_of_the_Levantine_sites_with_El_Khiam_points.jpg)
+
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:
 
 * ? Ka: care for the dead  
