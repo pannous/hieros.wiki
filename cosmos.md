@@ -20,6 +20,8 @@ Some hieroglyps/concepts look a bit like puzzle pieces for children:
 [𓇾](𓇾) ter, terra, terrain: earth  
 [󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign)  
 
+[[𓊖]] cities built "reproducing the model of the [universe](kur)" as described in ancient Aryan/Iranian spiritual literature, the Vedas and the Avesta!
+
 The division of the world into four quarters and Cardinal points is a core part of the Copper King believe system, featuring especially prominently on [painted bowls](swastika)  
  ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/C_Group_bowl.jpg/220px-C_Group_bowl.jpg)  
 
