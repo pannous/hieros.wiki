@@ -32,11 +32,12 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 12 ka: chert arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)
 * 12-11 ka: Agriculture in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) 
 * 12–11 ka: Domestication of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
+* 11.5 ka houses were built on the ground level (before: half below ground)
 * 11.5 ka Totems (Shigir Idol), later in Americas   
 * 11-8 ka: Domestication of rice in China  
 * 11 ka: Constructed stone monument, megaliths – Göbekli Tepe, in Turkey  
 * 9000 BC: small clay tokens for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)    
-* 9000 BC: explosive rapid growth of the use of cereals in near East 
+* 9000 BC: Square Houses, explosive rapid growth of the use of cereals in near East 
 * 9000 BC: Mudbricks, and clay mortar in Jericho.  
 * 8000 BC: [Gesher](https://en.wikipedia.org/wiki/Gesher_(archaeological_site)) basalt axes and various other tools, exported
 * 8000 BC Byblos arrowheads replaced the Mureybetian types, and other technological improvements
