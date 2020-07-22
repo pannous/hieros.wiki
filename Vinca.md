@@ -21,3 +21,5 @@ However these symbols, which may go back to pan-Russian shamanism and cave paint
 True writing in [China](china) appears much later, about 1200BC, in a very advanced form, most likely via the [Andronovo](Andronovo) or [Oxus](Oxus)/BMAC cultures. See the [Anau seal](China) as a central piece of evidence.  
 
 Interestingly much of this «infant civilisation» has been replaced some centuries later by their technology-only-descendants from Varna, Yamna and Maykop as evidenced by their R1b genes, replacing much of the ancient G2 gene pool.  
+
+The [Samara culture](https://en.wikipedia.org/wiki/Samara_culture) was a central advanced culture connecting Europe with Asia, bringing pottery and adopting the copper of the eneolithic as early as 5000 BC!
