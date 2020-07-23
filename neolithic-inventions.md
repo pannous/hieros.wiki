@@ -1,3 +1,5 @@
+Before the rise of the [Brotherhood of Copper Kings](home), the early farmers spread with well connected networks, here dubbed International Farming Society.
+
 [[https://en.wikipedia.org/wiki/Timeline_of_historic_inventions]]  
 
 [[Inventions]] of the [[neolithic]] Following [[Paleolithic inventions]]  
