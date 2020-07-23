@@ -63,6 +63,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 6200 BC spindle whorls for spinning wool, Nea Nikomedeia, Greece & Iran! =>  
 * 6200 BC woolen threads, ropes, lines, **leashes**! (woolen cloth and laces only 2000 years later!)  
 * 6000 BC: Kiln in Mesopotamia (Iraq)  
+* 6000–4800 BC [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) irrigation: Choga Mami 4700 BC 🗲 [[channel]]s, [[flax]]?  
 * 6,400 to 5,000 BC '[Ain Ghazal](https://en.wikipedia.org/wiki/Ain+Ghazal) & [Sha'ar HaGolan](https://en.wikipedia.org/wiki/Sha'ar+HaGolan):  
 * 6th Yarmukian : 700 km trade network obsidian, pottery  
 * 6th polished stone vessels made of alabaster (or marble) in Yarmukian  
@@ -82,7 +83,11 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 5000 BC: Seawall in Israel  
 * 5th millennium BC: Lacquer in China  
 * 5000–4500 BC: Rowing oars in China  
+* 5000-4000 BC: two tier settlement hierarchy in [Ubaid culture](https://en.wikipedia.org/wiki/Ubaid_period)  
+* 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites of less than 1 hectare
 * 4800-4400 BC: City Walls to protect valuable oyster shell production in Dimini & Sesklo (founded 7500 BC!)  
+
+* 4700 BC Irrigation at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf   
 * 4500–3500 BC: Lost-wax casting in Israel or the Indus Valley  
 * 4400 BC: Fired bricks in China.  
 * 4000 BC artificial harbor, [Limantepe](https://en.wikipedia.org/wiki/Limantepe) izmir, Anatolia  
