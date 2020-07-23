@@ -17,7 +17,7 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 * metallurgy (𓃀 𓈞 𓄑 bronze from 3000BC)  
 * nobility [[𓋞]] 𓋟 𓋠 money  
 * [[professions]], titles 𓏏 𓇋 𓏏 𓂅 and [[classes]] of craftsman 𓂓 𓏏 𓀋 , priests and warriors  
-* slaves (!) < Sklavean(k) <  𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Secure at Anchor/[Kerker](kur)  
+* Sklaven 𓋴 𓈎 𓂋 [[𓐓]] 𓋹 𓀏  
 * criminals 𓐍 𓈖 𓂋 𓇋 𓍕 𓀁 𓀀  
 * religious chanting 𓐍 𓈖 𓏏 𓅯 𓏥  
 * structured [cities](kur) with outer walls [[𓉕]], Gemäuer 𓇋 𓐝 𓅓 𓇥 𓂋 [[𓊅]], [quarters](kur) [[𓊖]] and palaces [[𓉐]] [[𓊁]]  
