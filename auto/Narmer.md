@@ -1,10 +1,10 @@
 [𓆢](𓆢)  
 
-'Catfish' Founding father <> [[Min]] [[Menes]]
+'Catfish' Founding father ⇔ [[Min]] [[Menes]]  
 
-[[𓆛‎]] namak 𒉏 NIM 🐟🐠🐡 minu   
-[[𓆛‎]] NA 𒈾 Old Japanese: 魚 (na)
-[[𓆛‎]] ܢܘܢܐ‎ (nūnā)  נוּנָא 
+[[𓆛‎]] namak 𒉏 NIM 🐟🐠🐡 minu  
+[[𓆛‎]] NA 𒈾 Old Japanese: 魚 (na)  
+[[𓆛‎]] ܢܘܢܐ‎ (nūnā)  נוּנָא  
 
 𒉏𒈠𒆠 NIM.MA ki = [[Elam]]/[[Susa]]  
 
