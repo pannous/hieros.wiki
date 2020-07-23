@@ -2,13 +2,18 @@
 
 The spread of urbanization became turbo-boosted by copper and resulted in a bag of [[inventions]] and the [spread of civilization](home).
 
-The phase between the Neolithic and the Eneolithic (Chalcolithic: Copper Age) is not always well represented in the archeological record, at least on Wikipedia cultures often span between the Neolithic and the Chalcolithic, making it a bit hard to discern the exact date of arrival of this new groundbreaking technology. 
+The phase between the Neolithic and the Eneolithic ([Chalcolithic](https://en.wikipedia.org/wiki/Chalcolithic): Copper Age) is not always well represented in the archeological record, at least on Wikipedia cultures often span between the Neolithic and the Chalcolithic, making it a bit hard to discern the exact date of arrival of this new groundbreaking technology. 
 
-Also there seems to be conflicting evidence: Copper smelting in Serbia 5000 BC vs Tell Halaf 6500 years BC.
+Also there seems to be conflicting evidence: Copper smelting in Belovode Serbia 5000 BC vs Tell Halaf 
 
 In general the many European finds seem still to be marginalized, maybe due to historic narratives such as these:
 
 Copper metallurgy was likely developed in northern Mesopotamia; the earliest known sites are in Syria such as Tell Halaf, about 6500 years BC. The technology was known considerably longer ago than that--isolated copper axes and adzes are known from Catalhoyuk in Anatolia and Jarmo in Mesopotamia by 7500 cal BC. But the intensive production of copper tools is one of the hallmarks of the Chalcolithic period.
+
+## The Lead age
+
+ The earliest use of lead is documented from the late Neolithic settlement of Yarim Tepe in Iraq,
+    "The earliest lead (Pb) finds in the ancient Near East are a 6th millennium BC bangle from Yarim Tepe in northern Iraq and a slightly later conical lead piece from Halaf period Arpachiyah, near Mosul.[7] As native lead is extremely rare, such artifacts raise the possibility that lead smelting may have begun even before copper smelting."
 
 The early European copper cultures like [[Vinca]] are connected to [[Merhgarh]] via [Caucasian](Maykop), Anatolian, Syrian, Irak and Iranian settlements (c. 5500–3000 BC) like:  
 
