@@ -15,25 +15,25 @@ The copper age came as one bag of new or refined inventions. Most had their begi
 
 * kingship  𓀮  
 * metallurgy (𓃀 𓈞 𓄑 bronze from 3000BC)  
-* nobility [[𓋞]] 𓋟 𓋠 money 
+* nobility [[𓋞]] 𓋟 𓋠 money  
 * [[professions]], titles 𓏏 𓇋 𓏏 𓂅 and [[classes]] of craftsman 𓂓 𓏏 𓀋 , priests and warriors  
 * slaves (!) < Sklavean(k) <  𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Secure at Anchor/[Kerker](kur)  
 * criminals 𓐍 𓈖 𓂋 𓇋 𓍕 𓀁 𓀀  
 * religious chanting 𓐍 𓈖 𓏏 𓅯 𓏥  
-* structured [cities](kur) with outer walls [[𓉕]], Gemäuer 𓇋 𓐝 𓅓 𓇥 𓂋 [[𓊅]], [quarters](kur) [[𓊖]] and palaces [[𓉐]] [[𓊁]]	 
-* state 𓐕 𓏏 𓏏 estates 𓐕 𓈇 𓏤 monopolies and statuets 𓏏 𓅱 𓏏 𓀾    
+* structured [cities](kur) with outer walls [[𓉕]], Gemäuer 𓇋 𓐝 𓅓 𓇥 𓂋 [[𓊅]], [quarters](kur) [[𓊖]] and palaces [[𓉐]] [[𓊁]]  
+* state 𓐕 𓏏 𓏏 estates 𓐕 𓈇 𓏤 monopolies and statuets 𓏏 𓅱 𓏏 𓀾  
 * human offerings 𓏲 𓂧 𓈖 𓏌 𓏲 𓍖 𓏛 𓏥 Hannuka 𓎛 𓈖 𓎡 𓏏 𓏌 𓂠  sacrifice 𓊃 𓆑 𓍿 𓌪 &  slaughter 𓋴 𓆑 𓏏 𓌪  
 * irrigation [[𓈈]], pipes and [channels](canal) [[𓎛]] [[𓆰]] 𓈖 𓏌 𓏲 𓈗 𓈘 𓈇 𓏤  
-* organized trade 𓂡 𓂝 𓏤, contracts 𓋩 𓐍 𓏏 𓏜 ≠ [[𓎛]] 𓏏 𓂋 𓍢, [[mark]]ets 𓅓 𓂝 𓌨 𓂋 𓅱 𓏥 𓏛, [[merchand]]s [[𓁹]] [[𓌕]] 𓈖    
+* organized trade 𓂡 𓂝 𓏤, contracts 𓋩 𓐍 𓏏 𓏜 ≠ [[𓎛]] 𓏏 𓂋 𓍢, [[mark]]ets 𓅓 𓂝 𓌨 𓂋 𓅱 𓏥 𓏛, [[merchand]]s [[𓁹]] [[𓌕]] 𓈖  
 * wine 𓇋 𓂋 𓊪 𓏉 sirup 𓋴 𓏌 𓎸 brand-wein 𓃀 𓈞 𓏏 𓎸 mead and dunkel-beer 𓏏 𓈖 𓌰 𓅓 𓏲 𓏌 𓏊 𓏥 brewing [[𓀩]]  
-* proto-writing [[𓏞]][[𓇅]][[𓌃]][[𓂇]] written [[𓅱]] 𓂧 𓈖 𓏴 script 𓆓 𓂋 𓏛 𓏯 [accounting](numbers) 𓎘     
+* proto-writing [[𓏞]][[𓇅]][[𓌃]][[𓂇]] written [[𓅱]] 𓂧 𓈖 𓏴 script 𓆓 𓂋 𓏛 𓏯 [accounting](numbers) 𓎘  
 * [[mark]]s & Brand-Male 𓍋 𓃀 𓅱 𓌪  
 * money: [cowry](cowry) shells, then silver rings and gold pieces shaped like sheep  
 * **[[secondary products revolution]]**: milk 𓌸𓂋𓏋, cheese, leather[𓄛](𓄛), 𓎛 ropes, 𓐛 lines, laces 𓎤, threads [[𓐩]], [𓋳](𓋳) textiles [[𓎙]] …  
-* textiles: carpets 𓂓 𓏤 𓅷 𓏤 𓍘 𓇋 𓍱 𓏪 … (todo) [[cover]]s 𓎛 𓃀 𓋴 𓋳 robes 𓌥 𓃀 sandals 𓊃 𓈖 𓂧 [san](syn)[[pod]]als [[𓍿]] [[𓃀]] 𓏏 𓋸 𓋸
+* textiles: carpets 𓂓 𓏤 𓅷 𓏤 𓍘 𓇋 𓍱 𓏪 … (todo) [[cover]]s 𓎛 𓃀 𓋴 𓋳 robes 𓌥 𓃀 sandals 𓊃 𓈖 𓂧 [san](syn)[[pod]]als [[𓍿]] [[𓃀]] 𓏏 𓋸 𓋸  
 * sail [𓊡](𓊡) [boat](boat), cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC.  
 * papyrus[𓇅](𓇅)⇨papers / bark⇨books / tablets𒁾⇨kitabs / leather[𓄛](𓄛)⇨letters / textiles[𓋳](𓋳)⇨texts / reed[𓇅](𓇅)⇨written script γράφ  
-* advanced bindings: 𓌟 𓍼 cords⇨records 𓌟 𓏌 𓏏 𓍼 𓏥 placards & charts 𓎡 𓄿 𓏏 𓀁 [kn](syn)ots [[𓋭]] 𓏏 𓏤 𓍢    
+* advanced bindings: 𓌟 𓍼 cords⇨records 𓌟 𓏌 𓏏 𓍼 𓏥 placards & charts 𓎡 𓄿 𓏏 𓀁 [kn](syn)ots [[𓋭]] 𓏏 𓏤 𓍢  
 * second wave of [domestication](https://en.wikipedia.org/wiki/List_of_domesticated_animals) [[𓀪]] 𓀫 𓀬 :  
 * Bee[𓆤](𓆤), horse, camel, red-worms?, silk-moth  
 * Multicrop system with [[wheat]] and barley as new main crops  

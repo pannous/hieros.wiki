@@ -21,6 +21,6 @@ In Mesoamerica, wild teosinte was domesticated to maize by 4000 BC. Cotton was d
 The Bronze Age, from c. 3300 BC, witnessed the intensification of agriculture in civilizations such as Mesopotamian Sumer, ancient Egypt, the Indus Valley Civilisation of the Indian subcontinent, ancient China, and ancient Greece.  
 
 
-Throughout Egyptian history Domestication was still a relatively new invention and very prominently displayed in images of the [Tamer of Beasts](tyrant)
+Throughout Egyptian history Domestication was still a relatively new invention and very prominently displayed in images of the [Tamer of Beasts](tyrant)  
 
-Egyptians went wild with domestication and even tried to domesticate hippos, elephants and crocodiles.
+Egyptians went wild with domestication and even tried to domesticate hippos, elephants and crocodiles.  

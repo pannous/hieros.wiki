@@ -1,15 +1,15 @@
-care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]
+care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]  
 
-[[𓐍]] 𓂋  care(of) [[preposition] :  with, near, under (a king), speak (to), by (of agent)
-[[𓂋]] à [[preposition] : to, of, … 
-[[𓏌]] 𓏤 'o'  (masc. pl.) of, belonging to  <> [[𓂋]] care
-[[𓌨]] 
+[[𓐍]] 𓂋  care(of) [[preposition] :  with, near, under (a king), speak (to), by (of agent)  
+[[𓂋]] à [[preposition] : to, of, …  
+[[𓏌]] 𓏤 'o'  (masc. pl.) of, belonging to  ⇔ [[𓂋]] care  
+[[𓌨]]  
 
-miscēre = mix, e.g. [miscegenation](https://en.wiktionary.org/wiki/miscegenation) 
+miscēre = mix, e.g. [miscegenation](https://en.wiktionary.org/wiki/miscegenation)  
 
-𓎡 𓄿 𓀁||think about, plan|care <> [chart](kur)
-𓂝 𓍯 𓄿 𓂬 𓂡||look after, care for| [[cheiro]]a ~ care
-𓎔 𓂝 𓀁||care|
-[[𓂋]] 𓈖 𓇑 𓇑||caress|cariño carness caress
+𓎡 𓄿 𓀁||think about, plan|care ⇔ [chart](kur)  
+𓂝 𓍯 𓄿 𓂬 𓂡||look after, care for| [[cheiro]]a ⋍ care  
+𓎔 𓂝 𓀁||care|  
+[[𓂋]] 𓈖 𓇑 𓇑||caress|cariño carness caress  
 
-𓈖 𓉔 𓊪 𓀁||care (for)| <> nah,next,near
+𓈖 𓉔 𓊪 𓀁||care (for)| ⇔ nah,next,near  

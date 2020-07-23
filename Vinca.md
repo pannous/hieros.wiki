@@ -8,7 +8,7 @@ Japanese Jomon pottery (dated back to 13,000 years ago) and Middle Nile Egyptian
 First proto-writing in western Eurasia:  
 ![](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)  
 
-[list of signs](http://www.prehistory.it/ftp/inventory/danube_script/danube_script_01.htm)
+[list of signs](http://www.prehistory.it/ftp/inventory/danube_script/danube_script_01.htm)  
 
 Only 2000 years later do symbols of equal complexity reappear [synchronously](Home) in Sumeria and Egypt, possibly transmitted through the [Maykop](Maykop) culture. Such a persistence in time and space of a tradition or idea Is Not Unusual in history. It is most likely that the system lived on on perishable materials and those bark/textile *receipts* were just never hammered into stone until 3000BC.  
 
@@ -22,4 +22,4 @@ True writing in [China](china) appears much later, about 1200BC, in a very advan
 
 Interestingly much of this «infant civilisation» has been replaced some centuries later by their technology-only-descendants from Varna, Yamna and Maykop as evidenced by their R1b genes, replacing much of the ancient G2 gene pool.  
 
-See [[Samara]] culture as an Asian intermediate!
+See [[Samara]] culture as an Asian intermediate!  

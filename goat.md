@@ -4,22 +4,22 @@
 羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]]  Semitic *gadi̯! OK++  haedus <?> hēcen hoekijn  
 羊 yáng [[𓃶]] αἶγες 𓃶𓋩𓋹 ankh  
 羊着 yáng-zhao1/zhao2/zhe/zhu4/zhuo2  enzu 𒍚 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز‎ ʿnz <?> *h2eǵ hēcen  
-手 shǒu : Schaf(t) 𓃙  <> Schäfer <> √capr+√[[horn]] ? κάπρος caper gabor gafr hæfer
-[生](生) shankh 𓋹𓃶𓋩 > zinga > ziga Ziege δίζα OE ticcen   
+手 shǒu : Schaf(t) 𓃙  ⇔ Schäfer ⇔ √capr+√[[horn]] ? κάπρος caper gabor gafr hæfer  
+[生](生) shankh 𓋹𓃶𓋩 > zinga > ziga Ziege δίζα OE ticcen  
 𐂇 ram/bock|𐂆eve|𐀥 we⋍ovis|sheep  
 𐂉 cap|𐂈sheep-goat|𐁒 [goat](goat) gamma⋍ram|  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/%E7%BE%8A-oracle.svg/120px-%E7%BE%8A-oracle.svg.png)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%E7%BE%8A-bronze.svg/120px-%E7%BE%8A-bronze.svg.png)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/%E7%BE%8A-seal.svg/120px-%E7%BE%8A-seal.svg.png)  
 
-Proto-Indo-Europeans probably did not have a word for ‘goat’. This follows from the fact that all “Indo-European
-terms for ‘goat’ for the most part have areal distributions” (Gamkrelidze/Ivanov
-1995: 500). Mallory and Adams (2006: 104) reconstruct five goat words for PIE, h 11
-viz. *dig-, *b uǵ-, *h2eiǵ-, *h2eǵ- and *kapr- , but all of these reconstructions, except perhaps *bhuǵ-, turn out to be post-PIE regionalisms with roots that defy the rules of PIE phonology.
+Proto-Indo-Europeans probably did not have a word for ‘goat’. This follows from the fact that all “Indo-European  
+terms for ‘goat’ for the most part have areal distributions” (Gamkrelidze/Ivanov  
+1995: 500). Mallory and Adams (2006: 104) reconstruct five goat words for PIE, h 11  
+viz. *dig-, *b uǵ-, *h2eiǵ-, *h2eǵ- and *kapr- , but all of these reconstructions, except perhaps *bhuǵ-, turn out to be post-PIE regionalisms with roots that defy the rules of PIE phonology.  
 
-It was suggested by Möller (1911: 128) that the source of goat OCS koza is Semitic *gadi̯ - ‘goat’, cf. Arab. gadyu , Hebr. g δī, Berb. agayd. The same etymon, however, was more appropriately linked to **ghaid- by Illich-Svitych (1964: 3), who assumed borrowing at the Proto-Indo-European level. This view was em- braced by Levin (1995: 115–9) and the occidentalist Bernal (2006, III: 101–2), the latter arguing that the languages in which it occurs, i.e. Germanic and Latin, were too distant from South-West Asia to have adopted it individually after the disintegration of the Proto-Indo-European unity. To Vennemann, however, ex- actly this dialectal isolation meant the confirmation of his view that Northern Europe was colonized from the Western Mediterranean by Semit(id)ic sea-farers (e.g. 1995: 90; 2003a: 250–2, 615). Both hypotheses are actually defendable, but Vennemann’s scenario implies that cattle breeding spread to North West Europe through sea-bound colonization along the Atlantic coast, which is contradicted by the archaeological evidence.
+It was suggested by Möller (1911: 128) that the source of goat OCS koza is Semitic *gadi̯ - ‘goat’, cf. Arab. gadyu , Hebr. g δī, Berb. agayd. The same etymon, however, was more appropriately linked to **ghaid- by Illich-Svitych (1964: 3), who assumed borrowing at the Proto-Indo-European level. This view was em- braced by Levin (1995: 115–9) and the occidentalist Bernal (2006, III: 101–2), the latter arguing that the languages in which it occurs, i.e. Germanic and Latin, were too distant from South-West Asia to have adopted it individually after the disintegration of the Proto-Indo-European unity. To Vennemann, however, ex- actly this dialectal isolation meant the confirmation of his view that Northern Europe was colonized from the Western Mediterranean by Semit(id)ic sea-farers (e.g. 1995: 90; 2003a: 250–2, 615). Both hypotheses are actually defendable, but Vennemann’s scenario implies that cattle breeding spread to North West Europe through sea-bound colonization along the Atlantic coast, which is contradicted by the archaeological evidence.  
 
-Diakonov’s suggestion (1985: 132) that both Italo-Germanic
-Non-Indo-European root nouns in Germanic: evidence in support of the Agricultural Substrate Hypothesis *ghaid- and PSem. *gadi̯ - originate from a _third source,_ which ultimately may be connected to the aforementioned synonyms *ai̯ di̯ - and *kā̆ ǵ(h)-. In this con- text, it is important to consider similar words for ‘goat’ and ‘billy goat’ in the Caucasian languages, e.g. Adyge āča ‘he-goat’, Dargwa (Akushi) ʕeža ~ (Chi- rag) ʕač:a (Witzel 2004: §2.3). Most plausibly, the ‘goat’ word filtered through the old continuum of agricultural and cattle breeding cultures that had expanded into Europe from the East in the millennia preceding the arrival of the Indo- Europeans. 
+Diakonov’s suggestion (1985: 132) that both Italo-Germanic  
+Non-Indo-European root nouns in Germanic: evidence in support of the Agricultural Substrate Hypothesis *ghaid- and PSem. *gadi̯ - originate from a _third source,_ which ultimately may be connected to the aforementioned synonyms *ai̯ di̯ - and *kā̆ ǵ(h)-. In this con- text, it is important to consider similar words for ‘goat’ and ‘billy goat’ in the Caucasian languages, e.g. Adyge āča ‘he-goat’, Dargwa (Akushi) ʕeža ⋍ (Chi- rag) ʕač:a (Witzel 2004: §2.3). Most plausibly, the ‘goat’ word filtered through the old continuum of agricultural and cattle breeding cultures that had expanded into Europe from the East in the millennia preceding the arrival of the Indo- Europeans.  
 
-fair enough
+fair enough  

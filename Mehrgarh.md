@@ -1,7 +1,7 @@
 [Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh)@Wiki  
 
 Starting as earliest known Neolithic outposts:  
-The rectangular houses of Merghah as well as the female figurines are essentially identical with those of the Near East.[11] around 7000 BCE, the full set of Near Eastern incipient agricultural products can be found: wheat, barley, as well as goats, sheep and cattle.
+The rectangular houses of Merghah as well as the female figurines are essentially identical with those of the Near East.[11] around 7000 BCE, the full set of Near Eastern incipient agricultural products can be found: wheat, barley, as well as goats, sheep and cattle.  
 
 COPPERS before HARAPPA INDUS VALLEY!  
 The oldest known example of the lost-wax technique comes from a 6,000-year-old copper, wheel-shaped amulet found at Mehrgarh, Pakistan.[11]  Copper as early as Period IIB 5100BCE–**4800BCE**  
@@ -31,13 +31,13 @@ https://en.wikipedia.org/wiki/Margiana Marv
 https://en.wikipedia.org/wiki/Andronovo  
 
 [Meluchha](https://en.wikipedia.org/wiki/Meluḫḫa)@Wiki Sumer Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠)  
-https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan Mecca 
+https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan Mecca  
 
-𒈛𒄩 Luka® <> Lahore Lava.Pura/Lava.Kure    Mul'tan
-𒈛𒄩 Luka® <> 𒇽 𒈗 Lugal ?
+𒈛𒄩 Luka® ⇔ Lahore Lava.Pura/Lava.Kure    Mul'tan  
+𒈛𒄩 Luka® ⇔ 𒇽 𒈗 Lugal ?  
 
-𒈛 4-rivers <> Punjab?  
-𒈛 4-rivers Eden Meluchha:Miel+Lagh 
+𒈛 4-rivers ⇔ Punjab?  
+𒈛 4-rivers Eden Meluchha:Miel+Lagh  
 
 https://en.wikipedia.org/wiki/Mleccha Indigenous Dravidian vs Arian  
 
@@ -46,12 +46,12 @@ early Cast Copper 4000BC
 
 [Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh) Mehrgahr Mergahr Mehrgar  <?> [nagar](Nagar) ?  
 
-[Mesopotamia_relations](https://en.wikipedia.org/wiki/Indus%E2%80%93Mesopotamia_relations)
+[Mesopotamia_relations](https://en.wikipedia.org/wiki/Indus%E2%80%93Mesopotamia_relations)  
 
-The early European copper cultures like [[Vinca]] are connected via Anatolian and Iranian settlements (c. 5500–3000 BC) like
+The early European copper cultures like [[Vinca]] are connected via Anatolian and Iranian settlements (c. 5500–3000 BC) like  
 
-[Anatolia](https://en.wikipedia.org/wiki/Prehistory_of_Anatolia#Chalcolithic_(Copper)_Age): [Hacilar](https://en.wikipedia.org/wiki/Hacilar), [Mersin](https://en.wikipedia.org/wiki/Mersin)@Çukurova, Beycesultan, Gian Hasan = Canhasan, Mersin Yumuktepe, Elazig Tepecik, Malatya Degirmentepe, Norsuntepe, and Istanbul Fikirtepe.
+[Anatolia](https://en.wikipedia.org/wiki/Prehistory_of_Anatolia#Chalcolithic_(Copper)_Age): [Hacilar](https://en.wikipedia.org/wiki/Hacilar), [Mersin](https://en.wikipedia.org/wiki/Mersin)@Çukurova, Beycesultan, Gian Hasan = Canhasan, Mersin Yumuktepe, Elazig Tepecik, Malatya Degirmentepe, Norsuntepe, and Istanbul Fikirtepe.  
 
-Iran: Susa (now a city still existing since 7000 BC •Perseusa •Pegasus?), Chogha Mish, Chogha Bonut, Sialk, [Kul Tepe Jolfa](https://en.wikipedia.org/wiki/Kul_Tepe_Jolfa) The [Kura–Araxes culture](https://en.wikipedia.org/wiki/Kura%E2%80%93Araxes_culture) started ~3400BC.
+Iran: Susa (now a city still existing since 7000 BC •Perseusa •Pegasus?), Chogha Mish, Chogha Bonut, Sialk, [Kul Tepe Jolfa](https://en.wikipedia.org/wiki/Kul_Tepe_Jolfa) The [Kura–Araxes culture](https://en.wikipedia.org/wiki/Kura%E2%80%93Araxes_culture) started ⋍3400BC.  
 
-Levante: [Ghassul](https://en.wikipedia.org/wiki/Ghassulian), late (4400 BC)
+Levante: [Ghassul](https://en.wikipedia.org/wiki/Ghassulian), late (4400 BC)  

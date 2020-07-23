@@ -6,8 +6,8 @@
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: 有 yǒu 又 YAD 🖑 YUD™ yòu 右 友 手 乍  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: heben,hebûn,𐌷𐌰𐌱𐌰𐌽,haben,habeō,have  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: nehmend име́ть imétʹ = having  
-𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: имѣти iměti 𓈖 𓏏 
-𓈖 𓏏 ante ~ iměti ~ nmte ~ имт ~𓈖 𓏏 
+𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: имѣти iměti 𓈖 𓏏  
+𓈖 𓏏 ante ⋍ iměti ⋍ nmte ⋍ имт ⋍𓈖 𓏏  
 
 
 ubiquitous prefix later in [[gothic]]:  

@@ -6,9 +6,9 @@ Plural [[𓅱]] w < -wn -wouns -**wren** -wr > -er > -[ae](alumnae) > [i](alumni
 
 [[Dual]] => Plural wn 𓅱[[𓏌]] 𓏌[[𓏲]] see greco-[[saxon]]ic [plural marker](https://en.wikipedia.org/wiki/English_plurals#Plurals_in_-(e)n) **-n** 𓈖𓏤𓏤𓏤 used in [[Pronouns]] vs (oxen… Augen… )  
 
-Plural wr 𓅱 see [[saxon]]ic plural marker **-er** : Haus -> Häuser  
+Plural wr 𓅱 see [[saxon]]ic plural marker **-er** : Haus ⇨ Häuser  
 
-Plural wren 𓅱 see atypical form child -> child**ren**  
+Plural wren 𓅱 see atypical form child ⇨ child**ren**  
 
 Plural -η –ες -es not attested in Egypt (?)  
 
@@ -27,12 +27,12 @@ Again the most ancient reading of [𓅱](𓅱) might have been -*mwn* -mun -men
 [dual](Dual) 𒈫 MIN 门 門 mén  
 
 In Arabic, bahr**ayn** is the [dual](Dual) form of bahr ("sea")  
-The late reading of 𓏭 𓇌 [𓇋](𓇋)𓇋 **ay** is consistent with the Arabic bahrayn   
+The late reading of 𓏭 𓇌 [𓇋](𓇋)𓇋 **ay** is consistent with the Arabic bahrayn  
 
 Was there once a distinction between •Augum 𒅆 Ein Auge עַיִן Ayin Augen (two eyes) and •Auger (some eyes)?  
 
 Interestingly 𒅆 Ein Auge has readings 𒅆 īnu⋍ayin and 𒅆 IGI⋍Auge  
-Interestingly 𒅆 Ein Eyen connects Elamite 𒀀𒈾𒈾 anana and Hindu नैना a'nainā !    
+Interestingly 𒅆 Ein Eyen connects Elamite 𒀀𒈾𒈾 anana and Hindu नैना a'nainā !  
 Interestingly 🥚𓆇 Aug⋍egg has no dual, but plural Eier!  
 
 New reading:  

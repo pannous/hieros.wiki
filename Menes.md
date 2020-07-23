@@ -1,1 +1,1 @@
-Main god [[Min]] according to Manetho
+Main god [[Min]] according to Manetho  

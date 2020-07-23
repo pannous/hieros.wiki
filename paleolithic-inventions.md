@@ -7,7 +7,7 @@ The dawn of homo sapiens around 300 ka coincides with the start of the Middle Pa
 * c. 320 ka: _The **trade** and **long-distance transportation** _of resources (e.g. obsidian), use of pigments, and possible making of projectile points in Kenya  
 * 279 ka: Early **stone-tipped projectile weapons** in Ethiopia[23]  
 * c. 200 ka: **Glue** in Central Italy by neanderthals.[24] More complicated compound adhesives developed by homo sapiens have been found from c. 70 ka Sibudu, South Africa[25] and have been regarded as a sign of cognitive advancement.[26]  
-* 170-83 ka: Animal hides as **Clothing** (among anatomically modern humans in Africa).[27] 
+* 170-83 ka: Animal hides as **Clothing** (among anatomically modern humans in Africa).[27]  
 * Some other evidence suggests that humans may have begun wearing clothing as far back as 100,000 to 500,000 years ago.[28]  
 * 164-47 ka: **Heat treating** of stone blades in South Africa.[29]  
 * 135-100 ka: **Beads** in Israel and Algeria[30]  
@@ -18,7 +18,7 @@ The dawn of homo sapiens around 300 ka coincides with the start of the Middle Pa
 * 70-60 ka: Oldest **arrows** (and evidence of bow-and-arrow technology), and  
 * 70-60 ka: oldest **needle**, at Sibudu  
 [Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)  
-* ? ka Baskets and nets
+* ? ka Baskets and nets  
 
 Upper Paleolithic to Early Mesolithic  
 
@@ -73,11 +73,11 @@ Hütte [Hut](Hut) comes from Hide!
 
 [Mesolithic Egypt](https://en.wikipedia.org/wiki/Prehistoric_Egypt#Mesolithic)  
 
-The Harifians are viewed as migrating out of the Fayyum and the eastern deserts of Egypt during the late Mesolithic to merge with the Pre-Pottery Neolithic B (PPNB)[b] culture, whose tool assemblage resembles that of the Harifian. This assimilation led to the Circum-Arabian Nomadic Pastoral Complex, a group of cultures that invented nomadic pastoralism, and may have been the original culture which spread Proto-Semitic languages throughout Mesopotamia.
+The Harifians are viewed as migrating out of the Fayyum and the eastern deserts of Egypt during the late Mesolithic to merge with the Pre-Pottery Neolithic B (PPNB)[b] culture, whose tool assemblage resembles that of the Harifian. This assimilation led to the Circum-Arabian Nomadic Pastoral Complex, a group of cultures that invented nomadic pastoralism, and may have been the original culture which spread Proto-Semitic languages throughout Mesopotamia.  
 
-[[Neolithic]]
+[[Neolithic]]  
 
-Around 6000 BC, Neolithic settlements appear all over Egypt.[19] Studies based on morphological, genetic, and archaeological data have attributed these settlements to migrants from the Fertile Crescent 
+Around 6000 BC, Neolithic settlements appear all over Egypt.[19] Studies based on morphological, genetic, and archaeological data have attributed these settlements to migrants from the Fertile Crescent  
 
 
 [[Neolithic inventions]]  

@@ -9,7 +9,7 @@ Linguists seem to have forgotten the messy nature of language and now reject the
 αἶσχος aἶskos “shame”  
 𐌰𐌹𐍅𐌹𐍃𐌺𐌹 aiviski “shame”  
 
-Same with κάπρος caper gabor gafr hæfer (~goat)  
+Same with κάπρος caper gabor gafr hæfer (⋍goat)  
 
 "there is no way to unite *k with *g or *p with *b." Insanity! The basic sound shifts 101-Linguistics are forgotten by black dan Linguists?  
 
@@ -20,7 +20,7 @@ At least they connect αἰδέομαι aishame with ashamed ( but probably not 
 The vulgar reading αίσχος aíschos is even identical to the German 'aisch'.  
 
 ajá, ožỹs, αἴξ, ayc ‘goat’ cannot be reconstructed as PIE *h2eiǵ- … or *aiǵ-, a form that violates PIE phonology in two different ways:  
-1) it starts with a vowel and 2) it contains **a.
+1) it starts with a vowel and 2) it contains **a.  
 
 The focus on directionality is often misguided, for example in the lack of contemporary old Proto-Germanic documents it's near impossible to say whether a term entered Germanic from Latin or the other way round.  
 
@@ -63,7 +63,7 @@ colete ժիլետ žilet < γιλέκο giléko > yelek@Turk vs (<,<)
 jar < Arabic جَرَّة‎ (jarra, “earthen receptacle”) < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe  
 غُرْفَة‎ (ḡurfa, “cup or dipper”), from غَرَفَ‎ (ḡarafa, “to ladle”)  
 
-```
-Celtic and Germanic isoglosses are a priori suspect, because there was no independ- ent Germano-Celtic proto-language; similarities between the two branches can only indicate one of the following three relations: 1) Indo-European archaisms that were coincidentally preserved in Germanic and Celtic only; 2) borrowing from Celtic into Germanic or vice versa, and 3) shared contact with a third lan- guage.
-```
-What does "no independent Germano-Celtic proto-language" even mean? No subbranch of PIE which influenced Germanic and Celtic languages? No people in Europe before the Romans? He should get his mental model about the colonization of Europe and the constant hybridization of languages right.
+```  
+Celtic and Germanic isoglosses are a priori suspect, because there was no independ- ent Germano-Celtic proto-language; similarities between the two branches can only indicate one of the following three relations: 1) Indo-European archaisms that were coincidentally preserved in Germanic and Celtic only; 2) borrowing from Celtic into Germanic or vice versa, and 3) shared contact with a third lan- guage.  
+```  
+What does "no independent Germano-Celtic proto-language" even mean? No subbranch of PIE which influenced Germanic and Celtic languages? No people in Europe before the Romans? He should get his mental model about the colonization of Europe and the constant hybridization of languages right.  

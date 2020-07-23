@@ -49,4 +49,4 @@ Contrast with [Plural](Plural) -n -en -men vs dual -mwn -𓅱
 2 min 𓏠𓈖𓅱  𒋰 𒈫 MIN 门 門 mén vs many [𓏠](𓏠) 𓅱 -mun -mwn -wn -w  
 In Arabic, bahrayn is the dual form of bahr ("sea")  
 
-𒂃 DUḪ TUḪ (tit𓏏𓏏 <> Brust [[𓇣]]?)
+𒂃 DUḪ TUḪ (tit𓏏𓏏 ⇔ Brust [[𓇣]]?)  

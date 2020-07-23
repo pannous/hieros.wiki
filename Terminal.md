@@ -5,20 +5,20 @@ Terminal symbols of [nouns](Nouns)
 
 [𓏛](𓏛) general terminal symbol for nouns, verbs, etc  
 [[𓏝]] -ø -ta -ty < -𐌸𐌰 -ter -tion -tum -dom -tiness -𐌸𐍃 -𐌸𐍅𐌰  
-[𓇾](𓇾) Terminal symbol for 'ter'(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar   
+[𓇾](𓇾) Terminal symbol for 'ter'(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar  
 
 [[𓏥]] III Terminal 𓏥[[𓏠]]𓈖 symbol for plural nouns, verbs etc see [numbers](Numbers)  
-[[𓏮]] 𒋰 (TAB)MIN 𓊵 Terminal -ty -𐌸𐌰 [dual](Dual) [plural](Plural)   
+[[𓏮]] 𒋰 (TAB)MIN 𓊵 Terminal -ty -𐌸𐌰 [dual](Dual) [plural](Plural)  
 [[𓏤]] -ζ -𐍃 -OS / -ON  
 
 [[𓏜]] _ver_tical-ness? niš 𒈩 miš meš 𒈨 𒈨𒌍 ⺊ 卜 [𓃀𓍢](bu)  
 
 
-For the multitude of semantic Terminal symbols outside the [[Alphabet]] see [[Determinants]] and [[Signs]]
+For the multitude of semantic Terminal symbols outside the [[Alphabet]] see [[Determinants]] and [[Signs]]  
 
 [[𓏥]] 𐌸𐌰 has basically these [[3]] readings -ter (three) -tion (teen) -tes (tres)  
-[[𓏮]] 𐌸𐌰 has basically these [[2]] readings -do -ty [[𓏭]]
-[[𓏤]] -ζ -𐍃 -OS / -ON -son -ism! has more readings than one might suspect
+[[𓏮]] 𐌸𐌰 has basically these [[2]] readings -do -ty [[𓏭]]  
+[[𓏤]] -ζ -𐍃 -OS / -ON -son -ism! has more readings than one might suspect  
 
 .ismos (thing)  
 .ISMA  
@@ -40,4 +40,4 @@ Ich hab'nen Kater (DE. vulgic fuller)
 Ich habe einen Kater (DE.)  
 
 
-𓋴 𓅱 𓍑 𓄿 𓏜 sanity < 𐍃𐍅𐌹𐌽𐌸𐍃 𒁹 tišh dášh 
+𓋴 𓅱 𓍑 𓄿 𓏜 sanity < 𐍃𐍅𐌹𐌽𐌸𐍃 𒁹 tišh dášh  

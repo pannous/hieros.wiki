@@ -11,13 +11,13 @@ Afterwards it appeared in Sumerian and Harappian civilizations:
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
 Samarra bowl (ca. 4000 BC) Mesopotamia  
 
-However this style clearly developed locally out of Hassuna & Samarra traditions 6000 BC
-![](https://upload.wikimedia.org/wikipedia/commons/7/71/Vorderasiatisches_Museum_Berlin_096.jpg)
+However this style clearly developed locally out of Hassuna & Samarra traditions 6000 BC  
+![](https://upload.wikimedia.org/wikipedia/commons/7/71/Vorderasiatisches_Museum_Berlin_096.jpg)  
 
 
-So if one wants to seek directionality from the Danube copper center to the Anatolian copper center at least the transfer must be bidirectional, if not in constant synchronization. The [Hamangia culture](https://en.wikipedia.org/wiki/Hamangia_culture) seems to be one of these synchronizations.
+So if one wants to seek directionality from the Danube copper center to the Anatolian copper center at least the transfer must be bidirectional, if not in constant synchronization. The [Hamangia culture](https://en.wikipedia.org/wiki/Hamangia_culture) seems to be one of these synchronizations.  
 
-The extreme similarity of both objects above makes a 2000 year time difference very unlikely and acts as a reminder that all prehistoric dating needs to be taken very tentatively.
+The extreme similarity of both objects above makes a 2000 year time difference very unlikely and acts as a reminder that all prehistoric dating needs to be taken very tentatively.  
 
 The division of the skies into 4 quarters is analyzed in [cosmolgy](cosmolgy) and the [kur](kur) cluster.  
 
@@ -84,7 +84,7 @@ VS Wǔfāng Shàngdì 五方上帝 Five Forms of the Highest Deity 4+1 = whole W
 
 𓊡𓊹 4 Fahnen ⇔ narba=4!?   निर्वाण nirvāṇa ⋍ no wind  
 𓅂 vạn ⇔ Phoenix 𓅂 凤凤 (see Samarra bowl and wiki)  
-Kali 𓎟 vs 𓊹 Poly 𓊹𓊹𓊹𓊹 fylfot viel/vier 
+Kali 𓎟 vs 𓊹 Poly 𓊹𓊹𓊹𓊹 fylfot viel/vier  
 
-Hassuna 5400 BC Famous shamanic Wheel of animals [[Circus]] as precursor to swastica:
-![](https://upload.wikimedia.org/wikipedia/commons/4/4f/Hassuna_redware_bowl.jpg)
+Hassuna 5400 BC Famous shamanic Wheel of animals [[Circus]] as precursor to swastica:  
+![](https://upload.wikimedia.org/wikipedia/commons/4/4f/Hassuna_redware_bowl.jpg)  
