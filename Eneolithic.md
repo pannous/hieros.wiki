@@ -6,14 +6,24 @@ The phase between the Neolithic and the Eneolithic ([Chalcolithic](https://en.wi
 
 Also there seems to be conflicting evidence: Copper smelting in Belovode Serbia 5000 BC vs Tell Halaf 
 
+A copper axe was found at Prokuplje, Serbia, which indicates use of metal in Europe by **5500 BC**
+
 In general the many European finds seem still to be marginalized, maybe due to historic narratives such as these:
 
 Copper metallurgy was likely developed in northern Mesopotamia; the earliest known sites are in Syria such as Tell Halaf, about 6500 years BC. The technology was known considerably longer ago than that--isolated copper axes and adzes are known from Catalhoyuk in Anatolia and Jarmo in Mesopotamia by 7500 cal BC. But the intensive production of copper tools is one of the hallmarks of the Chalcolithic period.
+
+The transition is difficult because the hammering of cold copper ores preceded the invention of smelting, which spread at a very rapid pace around 6500-5000 BC.
 
 ## The Lead age
 
  The earliest use of lead is documented from the late Neolithic settlement of Yarim Tepe in Iraq,
     "The earliest lead (Pb) finds in the ancient Near East are a 6th millennium BC bangle from Yarim Tepe in northern Iraq and a slightly later conical lead piece from Halaf period Arpachiyah, near Mosul.[7] As native lead is extremely rare, such artifacts raise the possibility that lead smelting may have begun even before copper smelting."
+
+Copper smelting is also documented at this site at about the same time period (soon after 6000 BC), although the use of lead seems to precede copper smelting. Early metallurgy is also documented at the nearby site of Tell Maghzaliyah, which seems to be dated even earlier, and completely lacks pottery.
+
+The Timna Valley contains evidence of copper mining in 7000–5000 BC. 
+
+marked downward trend in material and aesthetic quality of lithic artefacts. evidence of the loss of craft specialisation caused by increased use of copper tools. Networks of exchange and specialized processing and production that had evolved during the Neolithic seem to have collapsed by the Middle Chalcolithic (c. 4500–3500 BC) and been replaced by the use of local materials by a primarily household-based production of stone tools.
 
 The early European copper cultures like [[Vinca]] are connected to [[Merhgarh]] via [Caucasian](Maykop), Anatolian, Syrian, Irak and Iranian settlements (c. 5500–3000 BC) like:  
 
@@ -38,3 +48,6 @@ South
 Irak: Eridu, (5400–4700 BC)
  abrupt end in eastern Arabia and the Oman peninsula at 3800 BC (5.9 kiloyear event ?)
 tripartite social division between intensive subsistence peasant farmers, with crops and animals coming from the north, tent-dwelling nomadic pastoralists dependent upon their herds, and hunter-fisher folk of the Arabian littoral, living in reed huts. 
+
+Late spread from Mehrgarh to neighboring regions, or just missing artifacts:  
+Ceramic similarities between the Indus Civilization, southern Turkmenistan, and northern Iran during 4300–3300 BC of the Chalcolithic period suggest considerable mobility and trade. 
