@@ -81,11 +81,11 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 5300 BC: the village of [Hacilar](https://en.wikipedia.org/wiki/Hacilar) was heavyly fortified and had a small temple… newcomers!  
 * 5300 BC: mud-brick mortared with lime, red plastered floors, laid on a pebble base, no doorways  
 * 5000 BC: cupboards: Recesses in walls (red on creme)  
-* 5000 BC: Copper smelting in Serbia  
+* 5000 BC: Copper smelting in Serbia, after millenia of cold metal working  
 * 5000 BC: Cotton thread, in Mehrgarh, Pakistan, connecting the copper beads of a bracelet.  
 * 5000 BC: Seawall in Israel  
 * 5th millennium BC: Lacquer in China  
-* 5000–4500 BC: Rowing oars in China  
+* 5000–4500 BC: Rowing oars in China!  
 * 5000-4000 BC: two tier settlement hierarchy in [Ubaid culture](https://en.wikipedia.org/wiki/Ubaid_period)  
 * 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites of less than 1 hectare
 * 4800 BC: **Sailing**! Kuwait, Ubaid 3
@@ -95,12 +95,13 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 4400 BC: Fired bricks in China.  
 * 4000 BC artificial harbor, [Limantepe](https://en.wikipedia.org/wiki/Limantepe) izmir, Anatolia  
 * 4000 BC: Probable time period of the first diamond-mines in the world, in Southern India.  
-* Around 4000 BC: Paved roads, in and around the Mesopotamian city of Ur, Iraq.  
+* 4000 BC: Paved roads, in and around the Mesopotamian city of Ur, Iraq (pebble roads see above)  
 * 4000 BC: Plumbing. The earliest pipes were made of clay, and are found at the Temple of Bel at Nippur in Babylonia. Earthen pipes were later used in the Indus Valley c. 2700 BC for a city-scale urban drainage system, and more durable copper drainage pipes appeared in Egypt, by the time of the construction of the Pyramid of Sahure at Abusir, c.2400 BCE.  
-* 4000–3500 BC: Wheel: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture).  
-* 3800-3500 BCE ox-plough Bubeneč, Czech Republic (replacing hoe [[𓌸]]and hand-ard 𓆱 𓏏 𓏤 rods) !   
+* 4000–3500 BC: **Wheel**: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture).  
+* 3500-2500 BC: Wheeled **carts** replacing drawn **sledges**  
+* 3800-3500 BCE **ox-plough** Bubeneč, Czech Republic (replacing hoe [[𓌸]]and hand-ard 𓆱 𓏏 𓏤 rods) !   
 * 3630 BC: Silk garments (sericulture) in China  
-* 3500 BC: Domestication of the horse  
+* 3500 BC: Domestication of the horse (maybe 1000 years earlier) as pack & drough animal, riding maybe later. 
 * 3500 BC: Wine as general anesthesia in Sumer.  
 * 3500 BC: Seal (emblem) invented around in the Near East, at the contemporary sites of Uruk in southern Mesopotamia and slightly later at Susa in south-western Iran during the Proto-Elamite period, and they follow the development of stamp seals in the Halaf culture or slightly earlier.  
 * 3400-3100 BC: Tattoos in southern Europe  !!  
@@ -109,5 +110,5 @@ The following list gives estimates of carbon dating, the true inventions might h
 
 These were inventions brought by the [Early European farmers](EEF) or developed synchronously  
 
-Next see Chalcolithic [[Inventions]] of [[vinca]] and [[Varna]]  
+Next see the spread of the [[Eneolithic]], Chalcolithic [[Inventions]] of [[vinca]] and [[Varna]]  
 
