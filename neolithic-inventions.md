@@ -1,4 +1,4 @@
-Before the rise of the [Brotherhood of Copper Kings](home), the early farmers spread their culture, technology and inventions within well connected networks, here dubbed International Farming Society.
+Before the rise of the [Brotherhood of Copper Kings](home), the early farmers spread their culture, technology and inventions within well connected networks, here dubbed International Farming Society, sometimes the Megaliths.
 
 [[https://en.wikipedia.org/wiki/Timeline_of_historic_inventions]]  
 
