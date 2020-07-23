@@ -86,8 +86,8 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 5000–4500 BC: Rowing oars in China  
 * 5000-4000 BC: two tier settlement hierarchy in [Ubaid culture](https://en.wikipedia.org/wiki/Ubaid_period)  
 * 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites of less than 1 hectare
+* 4800 BC: **Sailing**! Kuwait, Ubaid 3
 * 4800-4400 BC: City Walls to protect valuable oyster shell production in Dimini & Sesklo (founded 7500 BC!)  
-
 * 4700 BC Irrigation at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf   
 * 4500–3500 BC: Lost-wax casting in Israel or the Indus Valley  
 * 4400 BC: Fired bricks in China.  
