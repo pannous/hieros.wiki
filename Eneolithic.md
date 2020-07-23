@@ -6,7 +6,7 @@ The phase between the Neolithic and the Eneolithic ([Chalcolithic](https://en.wi
 
 Also there seems to be conflicting evidence: Copper smelting in Belovode Serbia 5000 BC vs Tell Halaf 
 
-A copper axe was found at Prokuplje, Serbia, which indicates use of metal in Europe by **5500 BC**
+A copper axe was found at Prokuplje, Serbia, which indicates use of metal in Europe by **5500 BC**, it might have been cold hammered as the Catal Höyük though.
 
 In general the many European finds seem still to be marginalized, maybe due to historic narratives such as these:
 
