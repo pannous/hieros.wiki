@@ -1,11 +1,3 @@
-The early European copper cultures like [[Vinca]] are connected via Anatolian and Iranian settlements (c. 5500–3000 BC) like
-
-[Anatolia](https://en.wikipedia.org/wiki/Prehistory_of_Anatolia#Chalcolithic_(Copper)_Age): [Hacilar](https://en.wikipedia.org/wiki/Hacilar), [Mersin](https://en.wikipedia.org/wiki/Mersin)@Çukurova, Beycesultan, Gian Hasan = Canhasan, Mersin Yumuktepe, Elazig Tepecik, Malatya Degirmentepe, Norsuntepe, and Istanbul Fikirtepe.
-
-Iran: Susa (now a city still existing since 7000 BC), Chogha Mish, Chogha Bonut, Sialk, [Kul Tepe Jolfa](https://en.wikipedia.org/wiki/Kul_Tepe_Jolfa) The [Kura–Araxes culture](https://en.wikipedia.org/wiki/Kura%E2%80%93Araxes_culture) started ~3400BC.
-
-Levante late 4400 BC [Ghassul](https://en.wikipedia.org/wiki/Ghassulian)
-
 [Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh)@Wiki  
 
 Starting as earliest known Neolithic outposts:  
@@ -55,3 +47,11 @@ early Cast Copper 4000BC
 [Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh) Mehrgahr Mergahr Mehrgar  <?> [nagar](Nagar) ?  
 
 [Mesopotamia_relations](https://en.wikipedia.org/wiki/Indus%E2%80%93Mesopotamia_relations)
+
+The early European copper cultures like [[Vinca]] are connected via Anatolian and Iranian settlements (c. 5500–3000 BC) like
+
+[Anatolia](https://en.wikipedia.org/wiki/Prehistory_of_Anatolia#Chalcolithic_(Copper)_Age): [Hacilar](https://en.wikipedia.org/wiki/Hacilar), [Mersin](https://en.wikipedia.org/wiki/Mersin)@Çukurova, Beycesultan, Gian Hasan = Canhasan, Mersin Yumuktepe, Elazig Tepecik, Malatya Degirmentepe, Norsuntepe, and Istanbul Fikirtepe.
+
+Iran: Susa (now a city still existing since 7000 BC), Chogha Mish, Chogha Bonut, Sialk, [Kul Tepe Jolfa](https://en.wikipedia.org/wiki/Kul_Tepe_Jolfa) The [Kura–Araxes culture](https://en.wikipedia.org/wiki/Kura%E2%80%93Araxes_culture) started ~3400BC.
+
+Levante: [Ghassul](https://en.wikipedia.org/wiki/Ghassulian), late (4400 BC)
