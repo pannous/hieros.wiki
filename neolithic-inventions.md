@@ -55,7 +55,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 7000 BC: Alcohol fermentation – specifically mead, in China  
 * 7000 BC: Sled dog and Dog sled, in Siberia.  
 * 7000-6700 BC pottery reaching Hassuna, stone vessels and White Ware were still being used
-* 7000 BC two level houses in [Çayönü](https://en.wikipedia.org/wiki/Çayönü)   
+* 7000 BC two level houses in [Çayönü](https://en.wikipedia.org/wiki/Çayönü), laterL: kitchen & living rooms separated,  upper levels used as granaries/workshops   
 * 6500 BC Evidence of lead smelting in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
 * 6200 BC Community vessels 85 litres, [Nea Nikomedeia](https://en.wikipedia.org/wiki/Nea+Nikomedeia), Greece
 * 6200 BC Hip roof, clay mixed with hay over thatch  (todo: older!)
