@@ -31,6 +31,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? Ka: care for the dead  
 * ? Ka: hunter-collectors built up stores for longterm food security  
 * ? ka: kites, ditches, traps and fences?  
+* ? ka: hoe -> hand-ards -> ard (scratch plough) ? -> ox-plough 3800BC
 * 13 ka:  beer in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 12 ka: chert arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)  
 * 12-11 ka: Agriculture in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra)  
@@ -95,6 +96,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * Around 4000 BC: Paved roads, in and around the Mesopotamian city of Ur, Iraq.  
 * 4000 BC: Plumbing. The earliest pipes were made of clay, and are found at the Temple of Bel at Nippur in Babylonia. Earthen pipes were later used in the Indus Valley c. 2700 BC for a city-scale urban drainage system, and more durable copper drainage pipes appeared in Egypt, by the time of the construction of the Pyramid of Sahure at Abusir, c.2400 BCE.  
 * 4000–3500 BC: Wheel: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture).  
+* 3800-3500 BCE ox-plough Bubeneč, Czech Republic (replacing hoe [[𓌸]]and hand-ard 𓆱 𓏏 𓏤 rods) !   
 * 3630 BC: Silk garments (sericulture) in China  
 * 3500 BC: Domestication of the horse  
 * 3500 BC: Wine as general anesthesia in Sumer.  
