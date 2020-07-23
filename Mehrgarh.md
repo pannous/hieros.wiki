@@ -1,6 +1,6 @@
 The early European copper cultures like [[Vinca]] are connected via Anatolian and Iranian settlements (c. 5500–3000 BC) like
 
-[Anatolia](https://en.wikipedia.org/wiki/Prehistory_of_Anatolia#Chalcolithic_(Copper)_Age): [Hacilar](https://en.wikipedia.org/wiki/Hacilar), Beycesultan, Canhasan, Mersin Yumuktepe, Elazig Tepecik, Malatya Degirmentepe, Norsuntepe, and Istanbul Fikirtepe.
+[Anatolia](https://en.wikipedia.org/wiki/Prehistory_of_Anatolia#Chalcolithic_(Copper)_Age): [Hacilar](https://en.wikipedia.org/wiki/Hacilar), [Mersin](https://en.wikipedia.org/wiki/Mersin), Beycesultan, Canhasan, Mersin Yumuktepe, Elazig Tepecik, Malatya Degirmentepe, Norsuntepe, and Istanbul Fikirtepe.
 
 Iran: Susa (now a city still existing since 7000 BC), Chogha Mish, Chogha Bonut, Sialk, [Kul Tepe Jolfa](https://en.wikipedia.org/wiki/Kul_Tepe_Jolfa) The [Kura–Araxes culture](https://en.wikipedia.org/wiki/Kura%E2%80%93Araxes_culture) started ~3400BC.
 
