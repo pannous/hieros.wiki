@@ -26,6 +26,8 @@ It was during the intentional sowing of cereals in more favourable refuges like 
 
 Super regional trade networks or cultures like [Khiamian](https://en.wikipedia.org/wiki/Khiamian):  
 ![](https://upload.wikimedia.org/wikipedia/commons/1/15/Map_of_the_Levantine_sites_with_El_Khiam_points.jpg)  
+[Pre-Pottery_Neolithic](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic) PPN
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Fertile_crescent_Neolithic_B_circa_7500_BC.jpg/300px-Fertile_crescent_Neolithic_B_circa_7500_BC.jpg)
 
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
 
