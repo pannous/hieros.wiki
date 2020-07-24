@@ -11,7 +11,7 @@ Drums with alligator skins Neolithic China 5500–2350 BC.
 
 The pre-copper transfer of domesticated animals and plants needs further investigation.  
 
-The copper age came as one bag of new or refined inventions. Most had their beginnings a few thousand years later but only flourished under the central organization of copper kings:  
+The bronze age came with a bag of new or refined [[Chalcolithic]] and [[Neolithic-inventions]]. Most had their beginnings a few thousand years earlier but only flourished under the central organization of copper kings:  
 
 * kingship  𓀮  
 * metallurgy (𓃀 𓈞 𓄑 bronze from 3000BC)  
