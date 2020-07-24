@@ -28,8 +28,8 @@ It was during the intentional sowing of cereals in more favourable refuges like 
 Super regional trade networks or cultures like [Khiamian](https://en.wikipedia.org/wiki/Khiamian) c. 10,200–8,800 BCE:  
 ![](https://upload.wikimedia.org/wikipedia/commons/1/15/Map_of_the_Levantine_sites_with_El_Khiam_points.jpg)
   
-[Pre-Pottery_Neolithic](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic) PPN circa 10,000 — 6,500 BCE[1]  
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Fertile_crescent_Neolithic_B_circa_7500_BC.jpg/300px-Fertile_crescent_Neolithic_B_circa_7500_BC.jpg)
+[Pre-Pottery_Neolithic](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic) PPN circa 10,000 — 6,500 BCE  
+![](https://upload.wikimedia.org/wikipedia/commons/9/93/Fertile_crescent_Neolithic_B_circa_7500_BC.jpg)
 
 There was considerable overlap between the development status as even today there are hunter gatherer societies.
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
