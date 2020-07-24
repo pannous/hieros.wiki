@@ -1,4 +1,4 @@
-Before the rise of the [Brotherhood of Copper Kings](home), the early farmers spread their culture, technology and inventions within well connected networks, here dubbed International Farming Society, sometimes the Megaliths.
+Before the rise of the [Brotherhood of Copper Kings](home), the early farmers spread their culture, technology and inventions within well connected networks, here dubbed International Farming Society, sometimes the Megaliths.  
 
 [[https://en.wikipedia.org/wiki/Timeline_of_historic_inventions]]  
 
@@ -26,20 +26,20 @@ It was during the intentional sowing of cereals in more favourable refuges like 
 ![](https://upload.wikimedia.org/wikipedia/commons/8/89/NatufianSpread.svg)  
 
 Super regional trade networks or cultures like [Khiamian](https://en.wikipedia.org/wiki/Khiamian) c. 10,200–8,800 BCE:  
-![](https://upload.wikimedia.org/wikipedia/commons/1/15/Map_of_the_Levantine_sites_with_El_Khiam_points.jpg)
-  
-[Pre-Pottery_Neolithic](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic) PPN circa 10,000 — 6,500 BCE  
-![](https://upload.wikimedia.org/wikipedia/commons/9/93/Fertile_crescent_Neolithic_B_circa_7500_BC.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/1/15/Map_of_the_Levantine_sites_with_El_Khiam_points.jpg)  
 
-There was considerable overlap between the development status as even today there are hunter gatherer societies.
+[Pre-Pottery_Neolithic](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic) PPN circa 10,000 — 6,500 BCE  
+![](https://upload.wikimedia.org/wikipedia/commons/9/93/Fertile_crescent_Neolithic_B_circa_7500_BC.jpg)  
+
+There was considerable overlap between the development status as even today there are hunter gatherer societies.  
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
 
 * ? Ka: [[basket]]s  
 * ? Ka: care for the dead  
 * ? Ka: hunter-collectors built up stores for longterm food security  
 * ? ka: kites, ditches, traps and fences?  
-* ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)
-* ? ka: hoe -> hand-ards -> ard (scratch plough) ? -> ox-plough 3800BC
+* ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
+* ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
 * 13 ka:  beer in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 12 ka: chert arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)  
 * 12-11 ka: Agriculture in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra)  
@@ -66,7 +66,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 7000-6700 BC pottery reaching Hassuna, stone vessels and White Ware were still being used  
 * 7000 BC two level houses in [Çayönü](https://en.wikipedia.org/wiki/Çayönü)  
 * 7000 BC kitchen & living rooms separated,  upper levels used as granaries/workshops  
-* 7000-5000 BC [Peiligang culture](https://en.wikipedia.org/wiki/Peiligang_culture) one of the oldest pottery in ancient China   
+* 7000-5000 BC [Peiligang culture](https://en.wikipedia.org/wiki/Peiligang_culture) one of the oldest pottery in ancient China  
 * 6500 BC Evidence of lead smelting in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
 * 6200 BC Community vessels 85 litres, [Nea Nikomedeia](https://en.wikipedia.org/wiki/Nea+Nikomedeia), Greece  
 * 6200 BC Hip roof, clay mixed with hay over thatch  (todo: older!)  
@@ -95,10 +95,10 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 5th millennium BC: Lacquer in China  
 * 5000–4500 BC: Rowing oars in China!  
 * 5000-4000 BC: two tier settlement hierarchy in [Ubaid culture](https://en.wikipedia.org/wiki/Ubaid_period)  
-* 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites of less than 1 hectare
-* 4800 BC: **Sailing**! Kuwait, Ubaid 3
+* 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites of less than 1 hectare  
+* 4800 BC: **Sailing**! Kuwait, Ubaid 3  
 * 4800-4400 BC: City Walls to protect valuable oyster shell production in Dimini & Sesklo (founded 7500 BC!)  
-* 4700 BC Irrigation at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf   
+* 4700 BC Irrigation at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf  
 * 4500–3500 BC: Lost-wax casting in Israel or the Indus Valley  
 * 4400 BC: Fired bricks in China.  
 * 4000 BC artificial harbor, [Limantepe](https://en.wikipedia.org/wiki/Limantepe) izmir, Anatolia  
@@ -107,9 +107,9 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 4000 BC: Plumbing. The earliest pipes were made of clay, and are found at the Temple of Bel at Nippur in Babylonia. Earthen pipes were later used in the Indus Valley c. 2700 BC for a city-scale urban drainage system, and more durable copper drainage pipes appeared in Egypt, by the time of the construction of the Pyramid of Sahure at Abusir, c.2400 BCE.  
 * 4000–3500 BC: **Wheel**: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture).  
 * 3500-2500 BC: Wheeled **carts** replacing drawn **sledges**  
-* 3800-3500 BCE **ox-plough** Bubeneč, Czech Republic (replacing hoe [[𓌸]]and hand-ard 𓆱 𓏏 𓏤 rods) !   
+* 3800-3500 BCE **ox-plough** Bubeneč, Czech Republic (replacing hoe [[𓌸]]and hand-ard 𓆱 𓏏 𓏤 rods) !  
 * 3630 BC: Silk garments (sericulture) in China  
-* 3500 BC: Domestication of the horse (maybe 1000 years earlier) as pack & drough animal, riding maybe later. 
+* 3500 BC: Domestication of the horse (maybe 1000 years earlier) as pack & drough animal, riding maybe later.  
 * 3500 BC: Wine as general anesthesia in Sumer.  
 * 3500 BC: Seal (emblem) invented around in the Near East, at the contemporary sites of Uruk in southern Mesopotamia and slightly later at Susa in south-western Iran during the Proto-Elamite period, and they follow the development of stamp seals in the Halaf culture or slightly earlier.  
 * 3400-3100 BC: Tattoos in southern Europe  !!  
@@ -118,9 +118,9 @@ The following list gives estimates of carbon dating, the true inventions might h
 
 These were inventions brought by the [Early European farmers](EEF) or developed synchronously  
 
-Final stage of Neolithic between proper copper age and bronze age: [Halaf](https://en.wikipedia.org/wiki/Halaf_culture) Hassuna Samarra Ubaid
+Final stage of Neolithic between proper copper age and bronze age: [Halaf](https://en.wikipedia.org/wiki/Halaf_culture) Hassuna Samarra Ubaid  
 
-![](https://upload.wikimedia.org/wikipedia/commons/e/ec/Mesopotamian_Prehistorical_cultures.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/e/ec/Mesopotamian_Prehistorical_cultures.jpg)  
 
-Next see the spread of the [[Eneolithic]], Chalcolithic [[Inventions]] between [[vinca]] [[Varna]] and [[Mehrgarh]]
+Next see the spread of the [[Eneolithic]], Chalcolithic [[Inventions]] between [[vinca]] [[Varna]] and [[Mehrgarh]]  
 

@@ -2,8 +2,8 @@
 
 𓃀𓍢 **being-** -पनि / भाव (bhāva)  
 
-be-… 
-bu-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋𓄛 
+be-…  
+bu-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋𓄛  
 
 1. 𓄤 [nefer](nefer) schön=fair  
 2. [𓃀𓍢](𓃀𓍢)𓄤 bein'fair = beauty  

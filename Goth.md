@@ -1,4 +1,4 @@
-See [Getae](Getae) [[Gothic]]   
+See [Getae](Getae) [[Gothic]]  
 
 Experts of proto-indo-european say that the word GOD comes from gush  
 
