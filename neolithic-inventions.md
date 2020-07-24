@@ -22,13 +22,16 @@ Other prey included large wild animals such as onager, sheep, and cattle, and sm
 
 It was during the intentional sowing of cereals in more favourable refuges like Mureybet that these first farmers developed domesticated strains during the centuries of drought and cold of the Younger Dryas. When the climate abated about 9500 BCE they spread all over the Middle East with this new bio-technology, and Abu Hureyra grew to a large village eventually with several thousand people.  
 
+[Natufian](https://en.wikipedia.org/wiki/Natufian_culture) 12,000 – 9,500 BC  
 ![](https://upload.wikimedia.org/wikipedia/commons/8/89/NatufianSpread.svg)  
 
-Super regional trade networks or cultures like [Khiamian](https://en.wikipedia.org/wiki/Khiamian):  
-![](https://upload.wikimedia.org/wikipedia/commons/1/15/Map_of_the_Levantine_sites_with_El_Khiam_points.jpg)  
-[Pre-Pottery_Neolithic](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic) PPN
+Super regional trade networks or cultures like [Khiamian](https://en.wikipedia.org/wiki/Khiamian) c. 10,200–8,800 BCE:  
+![](https://upload.wikimedia.org/wikipedia/commons/1/15/Map_of_the_Levantine_sites_with_El_Khiam_points.jpg)
+  
+[Pre-Pottery_Neolithic](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic) PPN circa 10,000 — 6,500 BCE[1]
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Fertile_crescent_Neolithic_B_circa_7500_BC.jpg/300px-Fertile_crescent_Neolithic_B_circa_7500_BC.jpg)
 
+There was considerable overlap between the development status as even today there are hunter gatherer societies.
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
 
 * ? Ka: [[basket]]s  
@@ -113,5 +116,9 @@ The following list gives estimates of carbon dating, the true inventions might h
 
 These were inventions brought by the [Early European farmers](EEF) or developed synchronously  
 
-Next see the spread of the [[Eneolithic]], Chalcolithic [[Inventions]] of [[vinca]] and [[Varna]]  
+Final stage of Neolithic between proper copper age and bronze age: [Halaf](https://en.wikipedia.org/wiki/Halaf_culture) Hassuna Samarra Ubaid
+
+![](https://upload.wikimedia.org/wikipedia/commons/e/ec/Mesopotamian_Prehistorical_cultures.jpg)
+
+Next see the spread of the [[Eneolithic]], Chalcolithic [[Inventions]] between [[vinca]] [[Varna]] and [[Mehrgarh]]
 
