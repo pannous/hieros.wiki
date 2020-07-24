@@ -26,7 +26,7 @@ The Timna Valley contains evidence of copper mining in 7000–5000 BC.
 
 marked downward trend in material and aesthetic quality of lithic artefacts. evidence of the loss of craft specialisation caused by increased use of copper tools. Networks of exchange and specialized processing and production that had evolved during the Neolithic seem to have collapsed by the Middle Chalcolithic (c. 4500–3500 BC) and been replaced by the use of local materials by a primarily household-based production of stone tools.
 
-The early European copper cultures like [[Vinca]] are connected to [[Merhgarh]] via [Caucasian](Maykop), Anatolian, Syrian, Irak and Iranian settlements (c. 5500–3000 BC) like:  
+The early European copper cultures like [[Vinca]] are connected to [[Mehrgarh]] via [Caucasian](Maykop), Anatolian, Syrian, Irak and Iranian settlements (c. 5500–3000 BC) like:  
 
 [Anatolia](https://en.wikipedia.org/wiki/Prehistory_of_Anatolia#Chalcolithic_(Copper)_Age): [Hacilar](https://en.wikipedia.org/wiki/Hacilar), [Mersin](https://en.wikipedia.org/wiki/Mersin)@Çukurova, Beycesultan, Gian Hasan = Canhasan, Mersin Yumuktepe, Elazig Tepecik, Malatya Degirmentepe, Norsuntepe, and Istanbul Fikirtepe.  
 
@@ -39,6 +39,9 @@ Syria:
 
 
 Levante: [Ghassul](https://en.wikipedia.org/wiki/Ghassulian), late (4400 BC)  
+
+Mesopotamia:
+![](https://upload.wikimedia.org/wikipedia/commons/e/ec/Mesopotamian_Prehistorical_cultures.jpg)
 
 Irak: Ubaid period (c. 6500–3800 BC) Eneolithic from when?  
 Tools such as sickles were often made of hard fired clay in the south. But **in the north**, stone and sometimes **metal** were used.
