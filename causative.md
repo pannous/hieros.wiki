@@ -10,7 +10,7 @@ Related to perfective completive
 In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 𓇋𓀁(faire)  
 
 𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ  
-𓋴- Γ- s- causative :  
+𓋴- Γ- s- causative vs s->h->ø erosion !  
 
 [𓂦](𓂦) secret  𓏴 ⇨  
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  
@@ -87,3 +87,7 @@ Bett/beth/bath/bad/beten ⇨ sabbath
 acha (rule) ⇨ sachem  
 acra? ⇨ sacra  
 guitar ⇨ sagittarius ƒ  
+
+ge-…  german prefix (Gesicht) 
+be-…  german prefix (Begriff) 
+[[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋𓄛  
