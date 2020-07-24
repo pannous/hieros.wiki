@@ -67,3 +67,5 @@ Some other Chalcolithic Sites: Be'er Sheva, Israel; Chirand (India); Los Millare
 
 [[ Mehrgarh ]] and  neighboring regions, or just missing artifacts:  
 Ceramic similarities between the Indus Civilization, southern Turkmenistan, and northern Iran during 4300–3300 BC of the Chalcolithic period suggest considerable mobility and trade. 
+
+While there is a strong continuity between the neolithic and chalcolithic (Copper Age) cultures of Mehrgarh, dental evidence shows that **the chalcolithic population did not descend from the neolithic** population of Mehrgarh.
