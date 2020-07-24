@@ -33,6 +33,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? Ka: care for the dead  
 * ? Ka: hunter-collectors built up stores for longterm food security  
 * ? ka: kites, ditches, traps and fences?  
+* ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)
 * ? ka: hoe -> hand-ards -> ard (scratch plough) ? -> ox-plough 3800BC
 * 13 ka:  beer in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 12 ka: chert arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)  
