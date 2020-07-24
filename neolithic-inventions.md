@@ -28,7 +28,7 @@ It was during the intentional sowing of cereals in more favourable refuges like 
 Super regional trade networks or cultures like [Khiamian](https://en.wikipedia.org/wiki/Khiamian) c. 10,200–8,800 BCE:  
 ![](https://upload.wikimedia.org/wikipedia/commons/1/15/Map_of_the_Levantine_sites_with_El_Khiam_points.jpg)
   
-[Pre-Pottery_Neolithic](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic) PPN circa 10,000 — 6,500 BCE[1]
+[Pre-Pottery_Neolithic](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic) PPN circa 10,000 — 6,500 BCE[1]  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Fertile_crescent_Neolithic_B_circa_7500_BC.jpg/300px-Fertile_crescent_Neolithic_B_circa_7500_BC.jpg)
 
 There was considerable overlap between the development status as even today there are hunter gatherer societies.
@@ -72,6 +72,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 6200 BC spindle whorls for spinning wool, Nea Nikomedeia, Greece & Iran! =>  
 * 6200 BC woolen threads, ropes, lines, **leashes**! (woolen cloth and laces only 2000 years later!)  
 * 6000 BC: **Kiln** in Mesopotamia [Yarim Tepe](https://en.wikipedia.org/wiki/Yarim_Tepe)(Iraq)  
+* 6th Millennium: lead smelting and copper hammering in [Yarim Tepe](https://en.wikipedia.org/wiki/Yarim_Tepe)(Iraq)  
 * 6000–4800 BC [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) irrigation: Choga Mami 4700 BC 🗲 [[channel]]s, [[flax]]?  
 * 6,400 to 5,000 BC '[Ain Ghazal](https://en.wikipedia.org/wiki/Ain+Ghazal) & [Sha'ar HaGolan](https://en.wikipedia.org/wiki/Sha'ar+HaGolan):  
 * 6th Yarmukian : 700 km trade network obsidian, pottery  
