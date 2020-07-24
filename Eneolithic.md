@@ -8,7 +8,7 @@ Also there seems to be conflicting evidence: Copper smelting in Belovode Serbia 
 
 A copper axe was found at Prokuplje, Serbia, which indicates use of metal in Europe by **5500 BC**, it might have been cold hammered as the Catal Höyük though.
 
-## cold-hammering beads
+## Cold-hammering
 
 For a couple of millennia Before the invention of smelting, cold-hammering permitted the production of a limited range of artifacts like awls, pins, or beads. In larger objects, the metal cracks when it is cold-hammered.
 
