@@ -50,6 +50,9 @@ Levante: [Ghassul](https://en.wikipedia.org/wiki/Ghassulian), late (4400 BC)
 Mesopotamia:
 ![](https://upload.wikimedia.org/wikipedia/commons/e/ec/Mesopotamian_Prehistorical_cultures.jpg)
 
+Maybe the introduction of proper smelting corresponds to the
+https://en.wikipedia.org/wiki/Halaf-Ubaid_Transitional_period
+
 Irak: Ubaid period (c. 6500–3800 BC) Eneolithic from when?  
 Tools such as sickles were often made of hard fired clay in the south. But **in the north**, stone and sometimes **metal** were used.
 intensive irrigated hydraulic agriculture, and the use of the [plough](https://github.com/pannous/hieros/wiki/neolithic-inventions), both introduced from the north, possibly through the earlier Choga Mami, Hadji Muhammed and Samarra cultures. 
