@@ -8,12 +8,19 @@ Also there seems to be conflicting evidence: Copper smelting in Belovode Serbia 
 
 A copper axe was found at Prokuplje, Serbia, which indicates use of metal in Europe by **5500 BC**, it might have been cold hammered as the Catal Höyük though.
 
+## cold-hammering beads
+
+For a couple of millennia Before the invention of smelting, cold-hammering permitted the production of a limited range of artifacts like awls, pins, or beads. In larger objects, the metal cracks when it is cold-hammered.
+
 In general the many European finds seem still to be marginalized, maybe due to historic narratives such as these:
 
 Copper metallurgy was likely developed in northern Mesopotamia; the earliest known sites are in Syria such as Tell Halaf, about 6500 years BC. The technology was known considerably longer ago than that--isolated copper axes and adzes are known from Catalhoyuk in Anatolia and Jarmo in Mesopotamia by 7500 cal BC. But the intensive production of copper tools is one of the hallmarks of the Chalcolithic period.
 
+Precise dating of The transition is difficult because the hammering of cold copper ores preceded the invention of smelting, which spread at a very rapid pace around 6000-5000 BC and after.
+
+
 Given these dates the [Hureyra horizon](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) began in the Epi Paleolithic and ended in the early ENeolithic.
-Precise dating of The transition is difficult because the hammering of cold copper ores preceded the invention of smelting, which spread at a very rapid pace around 6500-5000 BC and after.
+
 
 ## The Lead age
 
