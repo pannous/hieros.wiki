@@ -63,5 +63,7 @@ Irak: Eridu, (5400–4700 BC)
  abrupt end in eastern Arabia and the Oman peninsula at 3800 BC (5.9 kiloyear event ?)
 tripartite social division between intensive subsistence peasant farmers, with crops and animals coming from the north, tent-dwelling nomadic pastoralists dependent upon their herds, and hunter-fisher folk of the Arabian littoral, living in reed huts. 
 
-Late spread from Mehrgarh to neighboring regions, or just missing artifacts:  
+Some other Chalcolithic Sites: Be'er Sheva, Israel; Chirand (India); Los Millares, Spain; Tel Tsaf (Israel), Krasni Yar (Kazakhstan), Teleilat Ghassul (Jordan), Areni-1 (Armenia)
+
+[[ Mehrgarh ]] and  neighboring regions, or just missing artifacts:  
 Ceramic similarities between the Indus Civilization, southern Turkmenistan, and northern Iran during 4300–3300 BC of the Chalcolithic period suggest considerable mobility and trade. 
