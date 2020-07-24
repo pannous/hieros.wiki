@@ -63,6 +63,8 @@ Irak: Eridu, (5400–4700 BC)
  abrupt end in eastern Arabia and the Oman peninsula at 3800 BC (5.9 kiloyear event ?)
 tripartite social division between intensive subsistence peasant farmers, with crops and animals coming from the north, tent-dwelling nomadic pastoralists dependent upon their herds, and hunter-fisher folk of the Arabian littoral, living in reed huts. 
 
+![](https://upload.wikimedia.org/wikipedia/commons/3/3e/Neolitico_ceramico%2C_calcolitico_e_bronzo_antico_nel_Vicino_Oriente.jpg)
+
 Some other Chalcolithic Sites: Be'er Sheva, Israel; Chirand (India); Los Millares, Spain; Tel Tsaf (Israel), Krasni Yar (Kazakhstan), Teleilat Ghassul (Jordan), Areni-1 (Armenia)
 
 [[ Mehrgarh ]] and  neighboring regions, or just missing artifacts:  
