@@ -6,7 +6,7 @@ choire saýra söyle 🌣 Solo Hel-Sänger Helsinki
 
 sun <> [[shara]]שָׁר ‎shar saýra  
 sun <> chandra chant cantare
-sun <> summer shamash <> ܙܡܪ‎ zmer
+sun <> summer shamash <> ܙܡܪ‎ zmer 𐎇𐎎𐎗 zmr zimmer cimberi
 sun < gün <> गाणे gāṇe غنى‎ ḡanā <> giana
 
 𓎛 𓎿 𓋴 𓀁 praise 𐌷𐌰𐌶𐌾𐌰𐌽 ha.singen
