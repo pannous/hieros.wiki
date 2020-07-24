@@ -1,0 +1,30 @@
+Strong [[PIE]] root: Indo Europeans sang ritual praises towards the sun (gen)!
+
+𐍃𐌹𐌲𐌲𐍅𐌰𐌽 sing 唱歌 chànggē  
+𐍃𐌰𐌲𐌲𐍅𐍃 songs 唱 chàng  
+choire saýra söyle 🌣 Solo Hel-Sänger Helsinki  
+
+sun <> [[shara]]שָׁר ‎shar saýra  
+sun <> chandra chant cantare
+sun <> summer shamash <> ܙܡܪ‎ zmer 𐎇𐎎𐎗 zmr zimmer cimberi
+sun < gün <> गाणे gāṇe غنى‎ ḡanā <> giana
+
+𓎛 𓎿 𓋴 𓀁 praise 𐌷𐌰𐌶𐌾𐌰𐌽 ha.singen
+𓎛 𓎿 𓊃 𓏏 𓏜 praise 𐌷𐌰𐌶𐌾𐌰𐌽 / 𐌷𐌰𐌹𐍄𐌰𐌽
+𓎛 𓋴 sing helsing™
+
+ⲉⲣⲯⲁⲗⲓⲛ ↔ ⲯⲁⲗⲓⲛ 	 to sing praises
+
+𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰  aussingen 🤍	read,recite
+
+[[CALL]] κελαηδώ kelaïdó
+[[Epsilon]] Psalm  ψέλνω 
+Solasido ἀ[[ε]]ίδω YHWE Jodeln 
+
+
+ODEN: ἀείδω aeídō ᾄδω ā́idō  歌う うたう, utau
+
+𐌻𐌹𐌿𐌸𐍉𐌽 Lieder Leider Leuter Lucifer? lávlut Laute loud  
+𐌻𐌹𐌿𐌸𐌰𐍂𐌴𐌹𐍃 Leiter Lead-Singer Läuterer Lazerus  
+
+노래하다 noraehada 부르다 bureuda <> nagar [[ra]]

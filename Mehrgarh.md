@@ -6,7 +6,7 @@ The rectangular houses of Merghah as well as the female figurines are essentiall
 COPPERS before HARAPPA INDUS VALLEY!  
 The oldest known example of the lost-wax technique comes from a 6,000-year-old copper, wheel-shaped amulet found at Mehrgarh, Pakistan.[11]  Copper as early as Period IIB 5100BCE–**4800BCE**  
 
-While there is a strong continuity between the neolithic and chalcolithic (Copper Age) cultures of Mehrgarh, dental evidence shows that **the chalcolithic population did not descend from the neolithic** population of Mehrgarh. "...lending credence to the suggested linguistic connection between the Elamite and Dravidic populations." Indians who are lactose-tolerant show a genetic pattern regarding this tolerance which is characteristic of the common European mutation, likely traveling **along the coast of the Persian Gulf** where other pockets of the same mutation have been found. The earliest evidence of **cattle herding** in south Asia comes from the Indus River Valley site of Mehrgarh and is dated to 7,000 YBP.  
+While there is a strong continuity between the neolithic and chalcolithic (Copper Age) cultures of Mehrgarh, dental evidence shows that **the [[chalcolithic]] population did not descend from the neolithic** population of Mehrgarh. "...lending credence to the suggested linguistic connection between the Elamite and Dravidic populations." Indians who are lactose-tolerant show a genetic pattern regarding this tolerance which is characteristic of the common European mutation, likely traveling **along the coast of the Persian Gulf** where other pockets of the same mutation have been found. The earliest evidence of **cattle herding** in south Asia comes from the Indus River Valley site of Mehrgarh and is dated to 7,000 YBP.  
 
 The oldest evidence for the drilling of human teeth in vivo was found in Mehrgarh 7,500 to 9,000 years ago. Advanced Medicine was part of the Neolithic package, and even has shamanic roots.  
 
@@ -48,10 +48,4 @@ early Cast Copper 4000BC
 
 [Mesopotamia_relations](https://en.wikipedia.org/wiki/Indus%E2%80%93Mesopotamia_relations)  
 
-The early European copper cultures like [[Vinca]] are connected via Anatolian and Iranian settlements (c. 5500–3000 BC) like  
-
-[Anatolia](https://en.wikipedia.org/wiki/Prehistory_of_Anatolia#Chalcolithic_(Copper)_Age): [Hacilar](https://en.wikipedia.org/wiki/Hacilar), [Mersin](https://en.wikipedia.org/wiki/Mersin)@Çukurova, Beycesultan, Gian Hasan = Canhasan, Mersin Yumuktepe, Elazig Tepecik, Malatya Degirmentepe, Norsuntepe, and Istanbul Fikirtepe.  
-
-Iran: Susa (now a city still existing since 7000 BC •Perseusa •Pegasus?), Chogha Mish, Chogha Bonut, Sialk, [Kul Tepe Jolfa](https://en.wikipedia.org/wiki/Kul_Tepe_Jolfa) The [Kura–Araxes culture](https://en.wikipedia.org/wiki/Kura%E2%80%93Araxes_culture) started ⋍3400BC.  
-
-Levante: [Ghassul](https://en.wikipedia.org/wiki/Ghassulian), late (4400 BC)  
+[[Eneolithic]] relations

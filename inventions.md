@@ -4,20 +4,20 @@
 Bronze Age on wikipedia is inprecise/outdated:  
 Arsenic bronzes started earlier and in Anatolia, Caucasus, the Balkans.  
 
-List of tools, inventions and techniques before the Neolithic:  
+List of tools, [inventions and techniques before the Neolithic](paleolithic-inventions):  
 natural medicine, trade, long-distance transportation, obsidian, pigments, projectile points, stone-tipped projectile weapons, Glue, Clothing, Heat treating, Beads, paints, Funerals, burial, Toys, Harpoons, Beds, Artistic markings, Symbolism, counting, arrows, bow-and-arrow, needle, Weirs, traps, Digging tools, wood-working tools, Instruments: sticks, wood-drum, Instruments: didgeridoo < proto-flutes, flutes, Ground stone tools, AXE (different uses: weapon, tree cutting, wood-working), mines, Domestication (animal friends), Mortar and pestle, Weaving, Flute, Star chart, Rope, Instruments: strings, Phallus, Figurines, Ceramics, Bullroarer, Pottery, Dentistry, Stone-dagger, gourds  
 
 Drums with alligator skins Neolithic China 5500–2350 BC.  
 
 The pre-copper transfer of domesticated animals and plants needs further investigation.  
 
-The copper age came as one bag of new or refined inventions. Most had their beginnings a few thousand years later but only flourished under the central organization of copper kings:  
+The bronze age came with a bag of new or refined [[Chalcolithic]] and [[Neolithic-inventions]]. Most had their beginnings a few thousand years earlier but only flourished under the central organization of copper kings:  
 
 * kingship  𓀮  
 * metallurgy (𓃀 𓈞 𓄑 bronze from 3000BC)  
 * nobility [[𓋞]] 𓋟 𓋠 money  
 * [[professions]], titles 𓏏 𓇋 𓏏 𓂅 and [[classes]] of craftsman 𓂓 𓏏 𓀋 , priests and warriors  
-* slaves (!) < Sklavean(k) <  𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Secure at Anchor/[Kerker](kur)  
+* Sklaven 𓋴 𓈎 𓂋 [[𓐓]] 𓋹 𓀏  
 * criminals 𓐍 𓈖 𓂋 𓇋 𓍕 𓀁 𓀀  
 * religious chanting 𓐍 𓈖 𓏏 𓅯 𓏥  
 * structured [cities](kur) with outer walls [[𓉕]], Gemäuer 𓇋 𓐝 𓅓 𓇥 𓂋 [[𓊅]], [quarters](kur) [[𓊖]] and palaces [[𓉐]] [[𓊁]]  

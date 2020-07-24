@@ -1,5 +1,6 @@
 [𓆓](𓆓)𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz  ⇔  
 𓆓𓂧 diδe 𓆗𓆗 dice decir dictate tratschen [𓆄](𓆄)𓆄𓆗𓆗 justice  
+𓂧𓇓𓅱𓀁 call (to) : √dicer
 
 𓎡 𓄿 𓀁 𓆑 quoth : he will say, 𐍃𐌰𐌺𐌰𐌽 sagen:  
 𓋴 [[𓆓]] 𓂧  |𐍃𐌰𐌲𐌲𐍅𐍃 Sanges	 song,singing,recitation,book ⇔ 𓆓 𓂧 𓌃  𓏥  

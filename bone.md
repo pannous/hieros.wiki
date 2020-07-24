@@ -1,0 +1,36 @@
+[[𓌟]] [[𓄻]] [[𓄹]] bone 𓊃𓊪𓄻 spine  [[𓐎]] pain 
+
+bone 뼈 ǂàã ba.one pa.on bone 骨 ほね hone
+
+**Кость** > Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁‎ 𒄩𒀀𒀸𒊭 ḫāssa (ƒ)
+**ⲕⲁⲥ** = Кость <> Csont <> süňk? 
+Кость > ghost, ghoul 鬼 guī Geist gé 骼 骷 skeleton skull loú:髅  
+Кость > 骨 gǔ @ gou = dog 
+Кость > Kost = Speise …
+Кость <> corpse ⲕⲱⲥ , ⲕⲉⲥ- , ⲕⲟⲥ⳼ , ⲕⲏⲥ  prepare corpse for burial
+Кость > cursed 𓈎 𓋴 𓌟 𓈖 𓏏 𓅪  𓏥 trouble
+Кость > cursed 𓈎 𓂋 𓋴 𓆱 𓂡 coffin
+Кость > cursed coffin 𓈎 𓂋 𓋴 𓏏 𓊭 𐍈𐌹𐌻𐍆𐍄𐍂𐌾𐍉𐌼 Tharbuterium  
+Кость > cursed 𓊹[[𓌨]][[𓊭]] [[kurgan]]
+Кость > cursed burial 𓊭 𓂝 𓊃 𓏏 <> Host + Gast 𐌿𐍃𐍆𐌹𐌻𐌷
+Кость > cushion 𓋴[[𓊭]] cuishon
+Кость > crossed / curved 𓎡 𓋴 𓎡 𓋴 𓀁 (bent<>bones)
+
+𓄯 ration haxen	leg-bone with meat	
+𓄒 jaw		lower jaw-bone of ox	
+[[𓄻]] bone/spine 𓊃𓊪𓄻 
+𓊪 𓅮 𓄿 𓈎 𓏏 𓂂||thin part of bone in skull|
+𓏏 𓃀 𓈖 𓐎||bone-marrow?|T-bone
+𓋭 𓊃 𓄹||vertebra|
+𓌟 𓏤||bone| bi-2-bein-2-bone -> pain QED
+𓌟 𓈖 𓅪||painful, painfully, irksome, troubled, difficult, dangerous, wretched|
+𓌞 𓏏 𓅱 𓏥||(collective n.) following, suite| abide?
+𓈎 𓋴 𓌟||BONE|qurs ⇔ keros = horn! quras->kaulas@Prus  
+𓈎 𓋴 𓌟||BONE|qurs ~ corpus/carbone 𓎛𓂝𓄻𓏥 körper! 𓐍𓊪𓂋𓅱𓏛𓏥 𓆣  > √grave √curve √bent Bein! 𓂿 𓃀 𓃁
+𓈎 𓊃 𓈖 𓌟||pain, troubling (by foes)|curse ⇔ kratzen / kitzeln?
+𓄿 𓅓 𓂝 𓏏 𓂝||ramus (of jaw), fork (of bone), hinged bone|
+𓂝 𓃀 𓂝 𓃀 𓇋 𓇋 𓏏||region of collar-bone|Obobit
+𓅱 𓃀 𓈖 𓏌 𓌙 𓉐||~wound| <> bane, pain
+𓃀 𓇋 𓈖 𓅪||evil|ⲉⲙⲃⲟⲛ ↔ ⲙⲃⲟⲛ wrath <> 𐌼𐍉𐌳𐌰𐌲𐍃 (moods) 𐌾𐌹𐌿𐌺𐌰 (Zank) 𐌷𐌰𐍄𐌹𐍃 (hate)
+𓃀 𓇋 𓈖 𓅪||evil|bane !! official ⲃⲟⲛⲓ ↔ ⲃⲱⲛ Boone@copt / being foul <> ϭⲓⲛϫⲟⲛⲥ ⲕⲁⲕⲏ,ⲕⲁⲕⲟⲥ kaka,kakos   
+𓃀 𓇋 𓈖 𓅪||(adj.) bad, evil|bane der Ruin kein Pl. +++++++++++ / bane der Fluch Pl.: die Flüche 
