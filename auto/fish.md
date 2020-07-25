@@ -3,7 +3,9 @@
 
 [[𓆢]] Catfish = [[Narmer]] ⇔ [[Min]] [[Menes]]  
 
-𓆛‎ namak 𒉏 NIM 🐟🐠🐡 minu  
+𒄩 COY ?  𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ~ fish
+
+𓆛‎ namak 𒉏 NIM 🐟🐠🐡 minu nuun 𒄩 (nūnu) [KU6]  
 𓆛‎ NA 𒈾 Old Japanese: 魚 (na)  
 𓆛‎ ܢܘܢܐ‎ (nūnā)  
 
