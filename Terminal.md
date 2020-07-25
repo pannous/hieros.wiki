@@ -4,6 +4,7 @@ Terminal symbols of [nouns](Nouns)
 [[𓏌]][[𓅱]] -ner -urn similar to above (todo)  
 
 [𓏛](𓏛) general terminal symbol for nouns, verbs, etc  
+[𓏛](𓏛) -𒀀𒀀𒋻 -aatar
 [[𓏝]] -ø -ta -ty < -𐌸𐌰 -ter -tion -tum -dom -tiness -𐌸𐍃 -𐌸𐍅𐌰  
 [𓇾](𓇾) Terminal symbol for 'ter'(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar  
 
