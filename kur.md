@@ -45,7 +45,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓇾](𓇾) 𒆳 KUR Kuhle κλίμα 𓎟 Ⲧⲏⲣ ter³ terrain territory [3](3) 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ⋍ gaol   vs  
 [𓌨](𓌨) Kurgan | church ⋍ care, cure  
-[𓄤](𓄤)[𓄣](𓄣)♡ cardio > heart care core  
+[𓄤](𓄤)[𓄣](𓄣)♡ cardio > heart core 𒊮 cœur še ŠÀ court 𓐍𓂋𓏏𓏛𓏥𓄣𓏤 care couer 𒆠𒅕 ker heart  
 [𓌨](𓌨) Kvr קיר 𓇤 郭 > Wehr, wall 𓉖 𓊋  
 [𓊨](𓊨) खड़ा khaṛā Kar = Stand/Stadt/Stätte  
 [𓉗](𓉗) guard горт gort घर = Home गृह Gare [𓉔](𓉔) 𓉐 gida koti 家 = gaa (vs dom=pig) fogar  
