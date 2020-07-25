@@ -13,6 +13,9 @@ See [𓈗](𓈗) for egyptian variants
 𓎛 𓃀 𓃀 𓈅 𓈗||water|Hwabbdre  
 𓎛 𓃀 𓃀 𓏏 𓈗||water|Hwabbter  
 
+𓎛 𓃀 𓃀 𓏏 𓈗 <> יבדל abteil (separate)  
+𓎛 𓃀 𓃀 𓏏 𓈗 <> rapids, raptures  
+
 [h₂ep-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82ep-)
 
     water, body of water
