@@ -1,4 +1,4 @@
-[[Mother]] Nature 𓈖𓏏𓂋𓏯[𓅐](𓅐)  
+[[Mother]] Nature 𓈖𓏏𓂋𓏯[𓅐](𓅐)
 *   nvlture [𓈖](𓈖)𓏏𓂋𓏯𓅭  ⲛⲟϣⲉⲣ = vulture 𓅐  n-sh-r 𓅐  
 *   nattura 𓈖𓇑𓇑𓏏[𓇳](𓇳)  (𐦌NE 𓇓shu  出chū 屮chè 子zi 𓇑𓇑ttu:[dual](Dual))  
 *   nature 𓈖𓏏[𓊖](𓊖) ⇔ [[Nagar]] •Nau[[Kur]]  
@@ -8,6 +8,7 @@
 *   鹰鸟 ên-tiâu niao.diao 鸟雕 vulTure/eagle 𓅲[𓅂](𓅂)[𓄜](𓄜)[𓄛](𓄛)  
 *   𓅐 Nature [vulture](https://en.wiktionary.org/wiki/vulture#Translations) ⋍= 𓄿 [eagle](https://en.wiktionary.org/wiki/eagle#Translations):  
 *   𒈾𒀾𒊒 (našru) 𐎐𐎌𐎗 (nšr) نسر‎ m (nesr) נשרא‎ m (nišrā’) ንስረ (nəsrä) ⇔ [mizraim](mizraim)  
+*   𒀭𒈾𒀸 annaš (naut<>mêre!) [mother]    
 *   𓅐 ≠ 𓄿 Aar.[gul](gul) արծուի (ar[cui](cui)) eagle aquila ˋⲁϧⲱⲙ عُقَاب‎ ʿuqāb? qartal دال‎ (dâl) 𓅲[𓅂](𓅂)[𓄜](𓄜)[𓄛](𓄛)  
 *   𓅐 = Geier [[Gaia]] (Mutter Erde für [Ger](Kur)manen) Geo Geb Ki Nin.Kurshag [Earth Goddess](https://en.wikipedia.org/wiki/Earth_goddess)  
 *   Nut 𓈖𓏏𓂋𓏯[𓅐](𓅐) sky goddess!! Conflicting system see [[Kartvelian]] [[cosmos]] [[Georgian]] [[cosmology]]  
