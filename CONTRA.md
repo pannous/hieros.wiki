@@ -1,7 +1,9 @@
-[[ANTE]] < CONTRA 𓐍 𓈖 𓂧 𓂾 𒃰𒋼𒊏𒀸 katteraš κατά katá “downwards, towards” 𓊀𓃆𓂢𓂣𓀡𓀒
+[[ANTE]] < CONTRA 𓐍 𓈖 𓂧 𓂾 𒃰𒋼𒊏𒀸 katteraš κατά katá “downwards, towards” [[𓌨]]𓊀𓃆𓂢𓂣𓀡𓀒
 
 CONTRA 𓐍 𓈖 𓂧 𓂾  tread down @ ground counter   
 CONTRA 𓎝 𓎛 𓏜 !?
+
+ⲕⲟⲣϫ⳼ ↔ ⲕⲱⲣϫ [[cut]] down  ⇔ kurz, kürzen [[core]] [[ground]]  
 
 [[𓌨]] 𐌲𐍂𐌿𐌽𐌳𐌿𐍃 Grund 
 [[𓌨]] κάτω kartam  
