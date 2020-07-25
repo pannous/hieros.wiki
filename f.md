@@ -1,4 +1,4 @@
-F [𓆑](𓆑) [𓇋](𓇋)  
+F [𓆑](𓆑) python 𒁁𒋻 pattar feather [𓇋](𓇋)
 
 The letter sounds of ‘f’ was prone to corruption, and has caused much scholarly confusion and frustration for various reasons:  
 
