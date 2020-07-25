@@ -1,0 +1,38 @@
+[[ANTE]] < CONTRA 𓐍 𓈖 𓂧 𓂾 𒃰𒋼𒊏𒀸 katteraš κατά katá “downwards, towards” 𓊀𓃆𓂢𓂣𓀡𓀒
+
+CONTRA 𓐍 𓈖 𓂧 𓂾  tread down @ ground counter   
+CONTRA 𓎝 𓎛 𓏜 !?
+
+[[𓌨]] 𐌲𐍂𐌿𐌽𐌳𐌿𐍃 Grund 
+[[𓌨]] κάτω kartam  
+[[𓌨]] قَاع‎ qāʿ قَعْر‎ qaʿr  
+𓌨 CR care o' carry grounder kurgan kyr vs sûr!𓀠 四​sick necro𓊹𓌨𓂋𓈉 𓌨 CR ≠KRi/KHr𓐍𓃺? gare/  
+𓌨 KERN,keh=less@P! grunter! 𓌨𓊹𓅂𓀀! ynder hinder-most! [maybe] 𓌨𓂋χόνδρ grain! Kern der Dinge = Grund! ¬cairn  
+
+Interestingly most words pertaining to 'down' in Egyptian start with Kh,Kr,G(S),K,CH:
+
+𓎝 𓎛 𓏜||set down, lay down, apply, stack, stow, store up, lay aside, discard|
+𓐍 𓆼 𓄿 𓅓 𓂢 bend (arm in respect), bow down
+𓐍 𓂧 𓊛 travel downstream, northwards, flow (of water), North
+𓐍 𓃀 𓅡 𓄿 𓌻 𓅪  𓁷 𓏤 downcast ?
+𓋴 𓐍 𓀒||© overthrow, throw down, force into place (dislocated bone)|
+𓋴 𓇥 𓂋 𓁀||spend the night, sleep, lie down, go to rest, be inert, inactive, do in the night|
+𓋴 𓐓 𓌇||strike, strike down,
+𓋴 𓍬 𓍿 𓄿 𓂻||run down, flow
+𓋴 𓉔 𓄿 𓇋 𓇋 𓏏 𓂻||(v. infinitive) bring down, make to fall|shachah@HEB ++
+𓋴 𓈎 𓂋 𓌪 𓂝||strike, strike down, clap (hands), grasp (hand)|scorch
+𓋴 𓀒||© overthrow, throw down, force into place (dislocated bone)|
+𓋴 𓋴 𓊪 𓂧 𓇮 𓏜||© enliven (the downcast), penetrate (into)|
+𓋴 𓅱 𓉔 𓈖||© throw down (building)|thwhn ➙ thrown -+
+𓋴 𓅱 𓉔 𓈖 𓊊 𓏴 𓂡||© throw down (building)|shattern?
+𓊃 𓎡 𓂋 𓀓 𓂢 𓅪||© make to bow down|se'curva
+𓎡 𓊃 𓀓||bend down, bow down, be prostrate|
+𓎛 𓈞 𓋴 𓀉||sit down|hinsetz
+𓉔 𓄿 𓉔 𓃀 𓍁 𓀜||come down, go down, descend, fall, befall (of age), drip, drop|<<<<
+𓉔 𓄿 𓂻||charge down upon (enemy), tackle (dangerous animal)|~hail down?
+
+
+𓊪 𓐍 𓂧 𓀡||be turned upside down|verkehrt herum
+𓊪 𓏏 𓐍 𓂻||cast (to the ground), put down (someone carried), be stretched out|put ground +++
+𓊪 𓈖 𓂝 𓊛||turn upside down, turn (the eyes against someone)|wenden pöör̃ama
+𓊜||turn upside down|
