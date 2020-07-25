@@ -1,3 +1,5 @@
+See [Dictionary](http://hieros.pannous.com/)
+
 the [grammar](Grammar) is very simple:  
 
 Nouns are often written the same way as [verbs](Verbs) and [adjectives](Adjectives),  
