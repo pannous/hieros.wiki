@@ -9,3 +9,5 @@ A similar ligature turnes [𓆄](𓆄)Shu into 𓆅Fea together 𓆅𓆄FeaShur 
 
 
 𒁉 Cuneiform sign BI ⇔ *Bull 𒉺 + 𒄞 Cow : GU(D)  
+
+na 𒉈 𒉋 neu,neo,new
