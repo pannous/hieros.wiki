@@ -1,4 +1,4 @@
-[𓆓](𓆓)𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz  ⇔  
+[𓆓](𓆓)𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  ⇔  
 𓆓𓂧 diδe 𓆗𓆗 dice decir dictate tratschen [𓆄](𓆄)𓆄𓆗𓆗 justice  
 𓂧𓇓𓅱𓀁 call (to) : √dicer  
 
