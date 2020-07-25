@@ -22,7 +22,7 @@ as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 (
 
 Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤 (Straßen… children…)  
 
-Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
+Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
 
 Later ante was simplified to 'taii/tau ⋍ to :  
 
