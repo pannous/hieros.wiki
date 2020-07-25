@@ -67,3 +67,5 @@ jar < Arabic جَرَّة‎ (jarra, “earthen receptacle”) < jaraf,ḡurf,�
 Celtic and Germanic isoglosses are a priori suspect, because there was no independ- ent Germano-Celtic proto-language; similarities between the two branches can only indicate one of the following three relations: 1) Indo-European archaisms that were coincidentally preserved in Germanic and Celtic only; 2) borrowing from Celtic into Germanic or vice versa, and 3) shared contact with a third lan- guage.  
 ```  
 What does "no independent Germano-Celtic proto-language" even mean? No subbranch of PIE which influenced Germanic and Celtic languages? No people in Europe before the Romans? He should get his mental model about the colonization of Europe and the constant hybridization of languages right.  
+
+root of wind = *h₂uh₁-ent- even though all languages have a 'w'!     𒄷𒌋𒉿𒀭𒍝	(ḫu-u-wa-an-za /hūwanza/) 
