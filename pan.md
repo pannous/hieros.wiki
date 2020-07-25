@@ -1,5 +1,7 @@
 [[𓃀]] πᾶν ⇔ Bein  
 
+[[𓎟]] 𒉺𒀭𒆪𒍑 pa-an-ku-uš pankal pan/all 𓎟𓎡𓎢   
+
 [[𓋁]] Lebanon Levante Left Hand 𓇋𓄿𓃀𓊡 ⋍ 𓋁𓃀𓏏𓊡  
 
 [[𓏅]] 𓏏 𓈙 𓏤 𓈅 𓈉||(locality) Lebanon| Phonitia vs Frontier  
