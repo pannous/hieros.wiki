@@ -1,4 +1,12 @@
 𓂋 𓈖 𓍷  'Reimen' name  
 𒆷𒀀𒈠𒀭  'lāman' name  
-𒆷𒀀𒈠𒀭  'llāma' be called   se llamo! 𒆷=NA¬ 
+𒆷𒀀𒈠𒀭  'llāma' be called   se llamo! 𒆷=NA¬   
 𒆷𒀀𒈠𒀭  'nāma'  [𒆷=NA¬](𓂜)   
+
+mongolian	name нэр (ner) 𓂋𓈖
+korean	name 	이름 	iɾɯ̽m 	ireum	𓂋 𓈖  a’REIM	++++!	民名	
+kartvelian	name	გვარი gvariⁿ 𓂋
+Tupian	name 	𓂋  (téra, réra, héra)						
+BANTU	name erinnya! 𓂋 𓈖 eliira 
+CELTIC	name	*anman		𓂋 𓈖  hanow 	enw	ainmm	ainm	ainm	ennym	anuana 	anv
+tibeto-burman	name 	အမည်, နာမည် 	a myi, na me 	Armyañ 𓂋𓈖 མིང 	ming 	མིང 	meng /meŋ˩/ 	
