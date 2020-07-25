@@ -12,8 +12,7 @@ http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.h
 **Geten** und **Trauser** sind die wichtigsten Stämme dieses Volkes, deren Philosophen sich einzig den Griechen messen können.  
    Herodotes citation needed  
 
-𓐍𓏏𓍔𓄿𓌙 𒄩𒋾 ḫatti @ Car'atolia a region of Bronze Age Anatolia, inhabited by the Hattians and then the Hittites
-
+𓐍𓏏𓍔𓄿𓌙 [[𒄩]]𒋾 ḫatti @ Car'atolia a region of Bronze Age Anatolia, inhabited by the Hattians and then the Hittites
 
 𓐍𓂧𓊛 [North](north) ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
 Kurd | Kelt | Gauls | Celts | 𓅻Goth | Ghat | Hatti⋍Hittite | Gudea | Gutes | Geats  
