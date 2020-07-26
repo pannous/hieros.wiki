@@ -1,5 +1,5 @@
 [[𓌢]] δων > #śn  
-[𓊀](𓊀) 𐌳𐍂𐌹𐌿𐍃𐌰𐌽
+[𓊀](𓊀) 𐌳𐍂𐌹𐌿𐍃𐌰𐌽  
 
 [[𓌢]] down  𓂧𓎛𓅪 𓂧𓂋𓀜  дно dno дъно́ dǎnó  
 [[𓌢]] бын (byn) Boden bottom < बुध्न budhna πυθμήν puthmḗn πυθμένας pythménas  > πάτος (el) m (pátos) пыдӧс (pydös)  
@@ -8,16 +8,16 @@
 🖓 תחתית‎ takhtyt (bottom)  
 
 [[𓌨]] 𐌲𐍂𐌿𐌽𐌳𐌿𐍃 Grund vs ^^ Bund/Fund [[ante]]  
-[[𓌨]] κάτω kata- kartam κατά 𒃰𒋼𒊏𒀸 katteraš [[contra]] 
+[[𓌨]] κάτω kata- kartam κατά 𒃰𒋼𒊏𒀸 katteraš [[contra]]  
 [[𓌨]] قَاع‎ qāʿ قَعْر‎ qaʿr  
 𓌨 CR care o' carry grounder kurgan kyr vs sûr!𓀠 四​sick necro𓊹𓌨𓂋𓈉 𓌨 CR ≠KRi/KHr𓐍𓃺? gare/  
 𓌨 KERN,keh=less@P! grunter! 𓌨𓊹𓅂𓀀! ynder hinder-most! [maybe] 𓌨𓂋χόνδρ grain! Kern der Dinge = Grund! ¬cairn  
 𓉔𓂻 𓂋𓆷 下  
 
-𓂧 𓎛 𓅪||hang down|~dangle down 𐌳𐍂𐌰𐌿𐍃𐌾𐌰𐌽  
-𐌰𐍄𐌳𐍂𐌹𐌿𐍃𐌰𐌽	atdrιusen	abdösen;)	fall,towards,down,into
-𐌲𐌰𐌳𐍂𐌰𐌿𐍃𐌾𐌰𐌽	gedrøsɕen	drause	<> ~drüsen™ dösen?	cast down
-<?> trachten 𐌳𐍂𐌰𐌿𐌷𐍄𐌹𐌽𐍉𐌽 wage war
+𓂧 𓎛 𓅪||hang down|⋍dangle down 𐌳𐍂𐌰𐌿𐍃𐌾𐌰𐌽  
+𐌰𐍄𐌳𐍂𐌹𐌿𐍃𐌰𐌽	atdrιusen	abdösen;)	fall,towards,down,into  
+𐌲𐌰𐌳𐍂𐌰𐌿𐍃𐌾𐌰𐌽	gedrøsɕen	drause	⇔ ⋍drüsen™ dösen?	cast down  
+<?> trachten 𐌳𐍂𐌰𐌿𐌷𐍄𐌹𐌽𐍉𐌽 wage war  
 
 
 ⲕⲟⲣϫ⳼ ↔ ⲕⲱⲣϫ [[cut]] down  ⇔ kurz, kürzen [[core]] [[ground]]  
