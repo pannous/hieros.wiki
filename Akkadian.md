@@ -17,37 +17,37 @@ Five strokes 𒀸 𒁹 𒀹 𒀺 𒌋  and 45 degrees tilt'ed
 
 A layman's alignment of Akkadian and Egyptian signs:  
 
-ä|[𓄿](𓄿) |𒀀| eau| note  
+ä|[𓄿](𓄿) |[[𒀀]]| eau| note  
 |-----|----|-|---|---------|  
-A|[𓂝](𓂝)|𒀉| á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo AN 𒀭  
-b|[𓃀](𓃀)|𒁇|𒍗𒁁bad/pod  𒈦bar 𒁁⋍𒉽𒄬PaDemi|UB𒌒 Hittite:𒉺𒋫 pata 2𒋰𒋻part 𒁀⋍𒀊abu am/be𒈨  
-c|[𓍿](𓍿)|𒄑| 'CIS' GIŠ|cypress cedar 口 kǒu  𐎣 Ka 𓂓  𒆪 ku qú tu  
-D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ double𒋰|𒀸àš 𓈖ina 𓂋rù/rum  
-δ|[𓂧](𓂧)|𒋗| šú semi⇔[demi](demi) |手shǒu cheiro  
-E|[𓇋](𓇋)|𒂊|hay/say vs 𓆑 |𒂍Heim/hall/hill(levee) (p)hort𓉐 ⇨ 𓉔 H/Pr  
-F|[𓇋](𓇋)[𓆑](𓆑)|𒉺𒄿| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
-G|[𓎼](𓎼)[𓐍](𓐍)|𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
-Ĝ|[𓎡](𓎡)[𓍢](𓍢)|𒂷|ego icke|me,mine see c⋍𓍿⋍𒄑 𒂵 GA 𒂆 𒆷  
-h|[𓉔](𓉔)|𒂍| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
-I|[𓇋](𓇋)  |𒄿| fia5|  
-J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear  
-K|[𓎡](𓎡)|𒋡|kaf/cup|𓍿)|𐎣 Ka 𓂓 𒄑 CIS 𒋡 SILA 1l ⇔ kilo  
-L|[𓏯](𓏯) |𒇲| LAL  𒇳 |little tüttel?  
-M|[𓅓](𓅓)|𒈹|𒄷 [Musen](Musen)| 𒅎 IM  
-M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather|flow/land +-  
-N|[𓈖](𓈖)|𒈾|nun/naur|navi/fish| 𒀸ina/as/del/rum  
-ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒|raus  
-P|[𓊪](𓊪) |𒇥𒁀⋍𒀊| PÚ bù PÙ BA⋍AB(u) 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph  
-Q|[𓏘](𓏘)|𒋡 𒌒 𒆪 𒌆| (q)up| qvart 𒆠 [KUR](kur)u 𒌷 qaqqaru 𒇥 quell/pool  
-R|[𓂋](𓂋)|𒊑|à:Ort rad𒋥𓊖 |reich:give 𓂋⋍𒊑 rib!  
-S|[𓋴](𓋴)|𒋙 𒋗| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
-T|[𓏏](𓏏) |𒁹| tish/dash|𐎚 𒋙 𒀹 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as 𒈦𒄘𒃼=Tigris  
-U|[𓅱](𓅱)[𓍢](𓍢)|𒌋| und vs 𓂝 𒄷 Huhn  
-V|[𓆑](𓆑) | 𒌋 | 𒎙  
-W|[𓅳](𓅳) |𒑱 𒉿|a'wear𓄕vtz wissen  𒉼 *VAN |𒉼 PAN  
-X|[𓎛](𓎛) |𐎃𒋧| USHX  | kill  1000? aus-- /die--  
-Y|[𓏭](𓏭)|𒐊| Y  
-Z|𓊃|𒍝|zain:Zahn 𓄑𓍿𓊃𓏏|thy:dein 𒁹𒁹 𒄑  
+A|[𓂝](𓂝)|[[𒀉]]| á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo AN 𒀭  
+b|[𓃀](𓃀)|[[𒁇]]|[[𒍗]][[𒁁]]bad/pod  𒈦bar 𒁁⋍[[𒉽]][[𒄬]]PaDemi|UB𒌒 Hittite:𒉺𒋫 pata 2𒋰𒋻part 𒁀⋍𒀊abu am/be𒈨  
+c|[𓍿](𓍿)|[[𒄑]]| 'CIS' GIŠ|cypress cedar 口 kǒu [[𒂷]] 𐎣 Ka 𓂓  𒆪 ku qú tu  
+D|[𓏏](𓏏)|[[𐎚𒀸]]|del 𒆕DÙ double𒋰|𒀸àš 𓈖ina 𓂋rù/rum  
+δ|[𓂧](𓂧)|[[𒋗]]| šú semi⇔[demi](demi) |手shǒu cheiro  
+E|[𓇋](𓇋)|[[𒂊]]|hay/say vs 𓆑 |𒂍Heim/hall/hill(levee) (p)hort𓉐 ⇨ 𓉔 H/Pr  
+F|[𓇋](𓇋)[𓆑](𓆑)|[[𒉺]][[𒄿]]| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
+G|[𓎼](𓎼)[𓐍](𓐍)|[[𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
+Ĝ|[𓎡](𓎡)[𓍢](𓍢)|[[𒂷]]|ego icke|me,mine see c⋍𓍿⋍𒄑 𒂵 GA 𒂆 𒆷  
+h|[𓉔](𓉔)|[[𒂍]]| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
+I|[𓇋](𓇋)  |[[𒄿]]| fia5|  
+J|[𓆓](𓆓)|[[𒐊]]|[[𒅆]] eye vs [[𒉿]] ear  
+K|[𓎡](𓎡)|[[𒋡]]|kaf/cup|𓍿)|[[𐎣]] Ka 𓂓 [[𒄑]] CIS [[𒋡]] SILA 1l ⇔ kilo  
+L|[𓏯](𓏯) |[[𒇲]]| LAL  [[𒇳]] |little tüttel?  
+M|[𓅓](𓅓)|[[𒈹]]|[[𒄷]] [Musen](Musen)| 𒅎 IM  
+M|[𓈗](𓈗)|[[𒈠]]|𒈠 Mar Meer Mwather|flow/land +-  
+N|[𓈖](𓈖)|[[𒈾]]|nun/naur|navi/fish| 𒀸ina/as/del/rum  
+ϱ|[𓍢](𓍢)[𓍯](𓍯)|[[𒊒]]|raus  
+P|[𓊪](𓊪) |[[𒇥]][[𒁀]]⋍[[𒀊]]| PÚ bù PÙ BA⋍AB(u) 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph  
+Q|[𓏘](𓏘)|[[𒋡]] [[𒌒]] [[𒆪]] [[𒌆]]| (q)up| qvart 𒆠 [KUR](kur)u 𒌷 qaqqaru 𒇥 quell/pool  
+R|[𓂋](𓂋)|[[𒊑]]|à:Ort rad𒋥𓊖 |reich:give 𓂋⋍𒊑 rib!  
+S|[𓋴](𓋴)|[[𒋙]] [[𒋗]]| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
+T|[𓏏](𓏏) |[[𒁹]]| tish/dash|𐎚 𒋙 𒀹 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as 𒈦𒄘𒃼=Tigris  
+U|[𓅱](𓅱)[𓍢](𓍢)|[[𒌋]]| und vs 𓂝 𒄷 Huhn  
+V|[𓆑](𓆑) | [[𒌋]] | 𒎙  
+W|[𓅳](𓅳) |[[𒑱]] [[𒉿]]|a'wear𓄕vtz wissen  𒉼 *VAN |𒉼 PAN  
+X|[𓎛](𓎛) |[[𐎃]][[𒋧]]| USHX  | kill  1000? aus-- /die--  
+Y|[𓏭](𓏭)|[[𒐊]]| Y  
+Z|𓊃|[[𒍝]]|zain:Zahn 𓄑𓍿𓊃𓏏|thy:dein 𒁹𒁹 𒄑  
 Z|[𓊃](𓊃)|𒁴|bind|DIM⋍sym  𐎕𒍝𐩸 zone  
 SH|[𓈙](𓈙) |𒀊|ab abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)  
