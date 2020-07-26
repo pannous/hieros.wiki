@@ -11,6 +11,8 @@
 [Numbers](Numbers)  
 [Highlights](Highlights)  
 [Cosmos](cosmos)  
+[[Gothic]]  
+[[Akkadian]]  
 
 [Alphabet:](Alphabet)  
 
