@@ -12,10 +12,9 @@ http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.h
 **Geten** und **Trauser** sind die wichtigsten Stämme dieses Volkes, deren Philosophen sich einzig den Griechen messen können.  
    Herodotes citation needed  
 
-𓐍𓏏𓍔𓄿𓌙 [[𒄩]]𒋾 ḫatti חִתִּי‎ (ḫītī) @ Anatolia Hattia Hittites [[𓄂]]  
-Hittites = 𒉈𒅆𒇷 nešili @ Nesa Nysa (Dionysos) [[nagar]] Nathal?   
+𓐍𓏏𓍔𓄿𓌙 [[𒄩]]𒋾 ḫatti חִתִּי‎ (ḫītī)  ხეთი (xeti) @ Anatolia Hattia Hittites [[𓄂]]  
+Hittites = 𒉈𒅆𒇷 nešili @ Nesa Cilici Nysa (Dionysos) [[nagar]] Nathal?   
 𓅓 𓂠 𓍿 𓈖 𓈉 Mitanni: 𒈨𒋫𒉌 Me-ta-ni 𒈪𒋫𒀭𒉌 mi-ta-an-ni[[𒌷]]     
-
 
 𓐍𓂧𓊛 [North](north) ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
 Kurd | Kelt | Gauls | Celts | 𓅻Goth | Ghat | Hatti⋍Hittite | Gudea | Gutes | Geats  
