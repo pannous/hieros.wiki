@@ -16,7 +16,7 @@ bone 뼈 ǂàã ba.one pa.on bone 骨 ほね hone
 Кость > cushion 𓋴[[𓊭]] cuishon  
 Кость > crossed / curved 𓎡 𓋴 𓎡 𓋴 𓀁 (bent⇔bones)  
 
-[[𓄺]] 𓂋 𓀭||(divinity) Osiris| <> [Osteo](bone)r 
+[[𓄺]] 𓂋 𓀭||(divinity) Osiris| ⇔ [Osteo](bone)r  
 [[𓄺]] 𓂋 𓀭||(divinity) Osiris| Quasiris Кость  
 𓄯 ration haxen	leg-bone with meat  
 𓄒 jaw		lower jaw-bone of ox  

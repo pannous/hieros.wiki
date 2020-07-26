@@ -1,34 +1,34 @@
-𒆰 SAMEN! sumero > numero! •NUMUN 𓈖𓈗𓈖 [[min]]	
+𒆰 SAMEN! sumero > numero! •NUMUN 𓈖𓈗𓈖 [[min]]  
 
-Sart זרע	Saát [[𓇡]] Saat seed
+Sart זרע	Saát [[𓇡]] Saat seed  
 
-Origin as always more complicated: spermium!
+Origin as always more complicated: spermium!  
 
-𓋴 Essence 𓂺	𓂹 Seed 𐀯𐀵 samen	𐀟𐀔 sperma Demeter 𐀡𐀴𐀛𐀊 Potnia 𓂺
-𓇓𓏲𓇋𓏏𓇢 SWheat wheat 𐀯𐀵 seed @Süd
+𓋴 Essence 𓂺	𓂹 Seed 𐀯𐀵 samen	𐀟𐀔 sperma Demeter 𐀡𐀴𐀛𐀊 Potnia 𓂺  
+𓇓𓏲𓇋𓏏𓇢 SWheat wheat 𐀯𐀵 seed @Süd  
 
-𓅖𓇋𓇋𓅱𓈗	semen, seed of [man](min)
+𓅖𓇋𓇋𓅱𓈗	semen, seed of [man](min)  
 
 
-|glyph|phon|meaning|note|
-|-----|----|-------|----|
-𓂸 𓏏 𓏲 𓏏 𓂺 𓏥||semen, seed, progeny, poison, ill- will|susar@Persia! ⇔ essence Soße!
-𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥||seed, posterity|seed
-𓅓 𓅓 𓇋 𓈒 𓈒 𓈒||seed-corn of emmer ?| Samen -> ammen, emmer ++-
-𓅓 𓅓 𓇋 𓈒 𓏥||seed corn of emmer ?|EMMER! ++++
-𓅓 𓅓 𓈒 𓈒 𓈒||seed corn of emmer ?|emmer!
-𓅓 𓏮 𓈓||seed corn of emmer ?|emmer/fruit
-𓅓 𓏏 𓂺 𓅱 𓏏||seed, progeny|brutus / fruit / proseed 
-𓅖 𓇋 𓇋 𓅱 𓈗||semen, seed of man|mayn seas : men seed = semen ++++ N / ~milch? vs / susar@Persia! ⇔ essence Soße!
-𓆑 𓂧 𓈎 𓍢||sever, divide, part|fescut ← shekel = sichel = cut-seed
-𓆑 𓂧 𓈎 𓏴||sever, divide, part, waste (seed), wear out (of sandals)|
-𓆑 𓂧 𓈎 𓏴 𓂡||waste (seed)|_____ / vsd'qen ~~~ wasten / ⇔ squander / 
-𓉐 𓂋 𓏏 𓂺 𓈓||fruit, seed, (in sense of offspring, posterity)| FRUIT!
-𓉐 𓂋 𓏏 𓍁 𓈓||fruit, seed, (in sense of offspring, prosperity)| SART => SAAT
-𓉐 𓂋 𓏏 𓏯 𓌾 𓏥||fruit, seed, (in sense of offspring, posterity)| FRUIT! BRUT / phyto
-𓉻 𓂝 𓄿 𓂝 𓂺||divine seed (sperm)|
-𓊪 𓇋 𓋴||tread in ? (seed)|
-𓋴 𓂧 𓈖||carry (child)|seeden / ⇔gyn?
-𓋴 𓍿 𓅱||sower|scaeven? sähen … ? / zaeræ الزّارع / ⇔ seed
-𓍁 𓂋 𓏏||fruit, seed, (in sense of offspring, posterity)|fruit EN++ fur.ḫoe.t f'reut ⇔ Furche / fawaakih AR +- / acron ← hAcker.os  /  Acker.on
-𓍁 𓏏 𓈒 𓏥||fruit, seed, (in sense of offspring, posterity)|
+|glyph|phon|meaning|note|  
+|-----|----|-------|----|  
+𓂸 𓏏 𓏲 𓏏 𓂺 𓏥||semen, seed, progeny, poison, ill- will|susar@Persia! ⇔ essence Soße!  
+𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥||seed, posterity|seed  
+𓅓 𓅓 𓇋 𓈒 𓈒 𓈒||seed-corn of emmer ?| Samen ⇨ ammen, emmer ++-  
+𓅓 𓅓 𓇋 𓈒 𓏥||seed corn of emmer ?|EMMER! ++++  
+𓅓 𓅓 𓈒 𓈒 𓈒||seed corn of emmer ?|emmer!  
+𓅓 𓏮 𓈓||seed corn of emmer ?|emmer/fruit  
+𓅓 𓏏 𓂺 𓅱 𓏏||seed, progeny|brutus / fruit / proseed  
+𓅖 𓇋 𓇋 𓅱 𓈗||semen, seed of man|mayn seas : men seed = semen ++++ N / ⋍milch? vs / susar@Persia! ⇔ essence Soße!  
+𓆑 𓂧 𓈎 𓍢||sever, divide, part|fescut ← shekel = sichel = cut-seed  
+𓆑 𓂧 𓈎 𓏴||sever, divide, part, waste (seed), wear out (of sandals)|  
+𓆑 𓂧 𓈎 𓏴 𓂡||waste (seed)|_____ / vsd'qen ⋍⋍⋍ wasten / ⇔ squander /  
+𓉐 𓂋 𓏏 𓂺 𓈓||fruit, seed, (in sense of offspring, posterity)| FRUIT!  
+𓉐 𓂋 𓏏 𓍁 𓈓||fruit, seed, (in sense of offspring, prosperity)| SART => SAAT  
+𓉐 𓂋 𓏏 𓏯 𓌾 𓏥||fruit, seed, (in sense of offspring, posterity)| FRUIT! BRUT / phyto  
+𓉻 𓂝 𓄿 𓂝 𓂺||divine seed (sperm)|  
+𓊪 𓇋 𓋴||tread in ? (seed)|  
+𓋴 𓂧 𓈖||carry (child)|seeden / ⇔gyn?  
+𓋴 𓍿 𓅱||sower|scaeven? sähen … ? / zaeræ الزّارع / ⇔ seed  
+𓍁 𓂋 𓏏||fruit, seed, (in sense of offspring, posterity)|fruit EN++ fur.ḫoe.t f'reut ⇔ Furche / fawaakih AR +- / acron ← hAcker.os  /  Acker.on  
+𓍁 𓏏 𓈒 𓏥||fruit, seed, (in sense of offspring, posterity)|  

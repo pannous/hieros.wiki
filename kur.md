@@ -10,7 +10,7 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 𐀤 LINEAR-B SYLLABLE QE  
 𑀓 BRAHMI LETTER KA = 4  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
-𒄯 Ḫar 
+𒄯 Ḫar  
 𒆠 KI®  
 
 The central meanings of KUR were:  

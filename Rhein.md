@@ -1,7 +1,7 @@
-[[𒈝]] Rhein ~ river √rennen renner [wate](water)**ren**
+[[𒈝]] Rhein ⋍ river √rennen renner [wate](water)**ren**  
 
-𒀀𒇉 ÍD.r 𓇋 𓏏 𓂋 𓈘 water 
+𒀀𒇉 ÍD.r 𓇋 𓏏 𓂋 𓈘 water  
 [[𒀀]][[𒉿]][[𒈝]] awīlum VIR:MAN  
 
 
-𒀀𒇉 A.ENGUR νv.r /nāru/ [[𓈖]] نهر‎ nahr  𐎐𐎅𐎗 nhr ܢܲܗܪܵܐ‎ nahrā <> Mare/[[Rhein]]  ( river watercourse canal)  le חידקל  
+𒀀𒇉 A.ENGUR νv.r /nāru/ [[𓈖]] نهر‎ nahr  𐎐𐎅𐎗 nhr ܢܲܗܪܵܐ‎ nahrā ⇔ Mare/[[Rhein]]  ( river watercourse canal)  le חידקל  

@@ -1,4 +1,4 @@
-F [𓆑](𓆑) python 𒁁𒋻 pattar feather [𓇋](𓇋)
+F [𓆑](𓆑) python 𒁁𒋻 pattar feather [𓇋](𓇋)  
 
 The letters representing ‘f’ were prone to corruption, and have caused much scholarly confusion and frustration for various reasons:  
 
@@ -15,14 +15,14 @@ ordinary [f](f)i : पि ﬀi
 Both पि And पी should be transcribed as fi and fi, namely fphi and phfi or fi+p and p+fi,  
 similar to the ph in physics or German Pferd.  
 
-There was a global shift from va to a in all alphabets:
+There was a global shift from va to a in all alphabets:  
 
-Latin atta, Ancient Greek ἄττα (átta), Gothic 𐌰𐍄𐍄𐌰 (atta), Old Church Slavonic отьць (otĭcĭ). 
+Latin atta, Ancient Greek ἄττα (átta), Gothic 𐌰𐍄𐍄𐌰 (atta), Old Church Slavonic отьць (otĭcĭ).  
 
-[[𓇋]][[𓏏]][[𓆑]] father (not : attav)
+[[𓇋]][[𓏏]][[𓆑]] father (not : attav)  
 
-It is not that 𐌰𐍄𐍄𐌰 was orignially pronounced 'atta', it is that the strange orthographic convention
-alpha = al'PHA ~ V at beginning of words was lost/discarded!
+It is not that 𐌰𐍄𐍄𐌰 was orignially pronounced 'atta', it is that the strange orthographic convention  
+alpha = al'PHA ⋍ V at beginning of words was lost/discarded!  
 
-One needs to be careful reading old scripts in similar alphabets with our modern pronounciation!
-Other orthographic conventions / lost components were gg~ng [[i]]<r [[epsilon]]<s aa~va/ma
+One needs to be careful reading old scripts in similar alphabets with our modern pronounciation!  
+Other orthographic conventions / lost components were gg⋍ng [[i]]<r [[epsilon]]<s aa⋍va/ma  

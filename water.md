@@ -5,10 +5,10 @@ See [𓈗](𓈗) for egyptian variants
 𓏲 𓂧 𓎛 𓀜 wa[tern](3) (pour out, pour off) [𓏂](𓏂) 𓈗  
 𓎘 𓎛 𓏌 𓂝 wat[urn](urn) (pour out, pour off) [𓋫](𓋫) 𓈗  
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 dew, pouring rain | water ⇔ wett-rain Wettern weather  
-𓇋 𓏏 𓂋 𓈘||river|√water  > ⋍Eider, Oder, ⋍iΘter : Ister! iterate +++ 
-𓇋 𓂧 𓎛 𓅱 𓈇||the Delta marshes|√water [[𒀀]] 𓂧 delta? 
-𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖||the Delta marshes|√water 𓅱 𓇇 𓆰 marsh?
-𓇋 𓂧 𓃀 𓈅 𓈅||river-bank, riparian land, shore (of flood)|water-bank 𓃀 𓈅 𓈅
+𓇋 𓏏 𓂋 𓈘||river|√water  > ⋍Eider, Oder, ⋍iΘter : Ister! iterate +++  
+𓇋 𓂧 𓎛 𓅱 𓈇||the Delta marshes|√water [[𒀀]] 𓂧 delta?  
+𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖||the Delta marshes|√water 𓅱 𓇇 𓆰 marsh?  
+𓇋 𓂧 𓃀 𓈅 𓈅||river-bank, riparian land, shore (of flood)|water-bank 𓃀 𓈅 𓈅  
 
 𓊪 𓅮 𓊃 𓏋||water pot|POᵗZa > Wasser Fass phoze / vase ⇔ poti² flask  
 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥||primaeval god| PROTHEUS phoδeru.teye ⋍ Petrus weather water.theï  
@@ -17,57 +17,57 @@ See [𓈗](𓈗) for egyptian variants
 𓎛 𓃀 𓃀 𓈅 𓈗||water|Hwabbdre  
 𓎛 𓃀 𓃀 𓏏 𓈗||water|Hwabbter  
 
-𓎛 𓃀 𓃀 𓏏 𓈗 <> יבדל abteil (separate)  
-𓎛 𓃀 𓃀 𓏏 𓈗 <> rapids, raptures  
+𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ יבדל abteil (separate)  
+𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ rapids, raptures  
 
-[h₂ep-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82ep-)
+[h₂ep-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82ep-)  
 
-    water, body of water
+    water, body of water  
 
-See also
+See also  
 
-    *h₂ékʷeh₂
-    *wódr̥
+    *h₂ékʷeh₂  
+    *wódr̥  
 
-Descendants
+Descendants  
 
-    Tocharian: *āp (“water, river”)
-        Tocharian A: āp
-        Tocharian B: āp
+    Tocharian: *āp (“water, river”)  
+        Tocharian A: āp  
+        Tocharian B: āp  
 
-Derived terms
-Terms derived from the PIE root *h₂ep-
+Derived terms  
+Terms derived from the PIE root *h₂ep-  
 
-    *h₂ṓp-s ~ *h₂óp-s
-        Indo-Iranian: *Hā́ps (see there for further descendants)
-    *h₂ép-h₃ō ~ *h₂p-h₃nés
-        Anatolian: [Term?] (“river”)
-            Hittite: 𒄩𒉺𒀸 (ḫa-pa-aš, “river”, nom.sg.)
-            Luwian: 𒄩𒀀𒉿 (ha-a-pi /hāpi-, hāpa-/), 𒄩𒀀𒉿𒅔𒉌 (ha-a-pi-in-ni /hāpinna, hāpinni, habinni/)
-            Lycian: 𐊜𐊂𐊀 (χba), 𐊜𐊂𐊀𐊆 (χbai, “to irrigate”)
-            Palaic: 𒄩𒀀𒀊𒈾𒀸 (ḫa-a-ap-na-aš /hāpna-/)
-        Celtic: *abū (“river”) (see there for further descendants)
-        Germanic: *apô (“water sprite” → “ape, monkey”) (possibly) (see there for further descendants)
-        ⇒ *h₂ph₃n-éh₂
-            Albanian: *abnā
-                Albanian: amë (“spring, source of spring”)
-        ⇒ *h₂ph₃n-í-s
-            Italic: *abnis
-                Latin: amnis
-                Lusitanian: abnis
-                Oscan: 𐌀𐌀𐌐𐌀 (aapa)
-    *h₂ep-sru-
-        Armenian:
-            Old Armenian: հաւառի (hawaṙi)
+    *h₂ṓp-s ⋍ *h₂óp-s  
+        Indo-Iranian: *Hā́ps (see there for further descendants)  
+    *h₂ép-h₃ō ⋍ *h₂p-h₃nés  
+        Anatolian: [Term?] (“river”)  
+            Hittite: 𒄩𒉺𒀸 (ḫa-pa-aš, “river”, nom.sg.)  
+            Luwian: 𒄩𒀀𒉿 (ha-a-pi /hāpi-, hāpa-/), 𒄩𒀀𒉿𒅔𒉌 (ha-a-pi-in-ni /hāpinna, hāpinni, habinni/)  
+            Lycian: 𐊜𐊂𐊀 (χba), 𐊜𐊂𐊀𐊆 (χbai, “to irrigate”)  
+            Palaic: 𒄩𒀀𒀊𒈾𒀸 (ḫa-a-ap-na-aš /hāpna-/)  
+        Celtic: *abū (“river”) (see there for further descendants)  
+        Germanic: *apô (“water sprite” → “ape, monkey”) (possibly) (see there for further descendants)  
+        ⇒ *h₂ph₃n-éh₂  
+            Albanian: *abnā  
+                Albanian: amë (“spring, source of spring”)  
+        ⇒ *h₂ph₃n-í-s  
+            Italic: *abnis  
+                Latin: amnis  
+                Lusitanian: abnis  
+                Oscan: 𐌀𐌀𐌐𐌀 (aapa)  
+    *h₂ep-sru-  
+        Armenian:  
+            Old Armenian: հաւառի (hawaṙi)  
 
-Unsorted formations
+Unsorted formations  
 
-    Balto-Slavic: [Term?]
-        Latvian: upe (“brook, river”)
-        Lithuanian: ùpė (“brook, river”)
-        Old Prussian: ape (< *apiā̃)
-        Slavic: [Term?]
-            Old Church Slavonic: вапа (vapa)
+    Balto-Slavic: [Term?]  
+        Latvian: upe (“brook, river”)  
+        Lithuanian: ùpė (“brook, river”)  
+        Old Prussian: ape (< *apiā̃)  
+        Slavic: [Term?]  
+            Old Church Slavonic: вапа (vapa)  
 
 
 

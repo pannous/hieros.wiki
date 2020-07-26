@@ -1,6 +1,6 @@
 [[𓃀]] πᾶν ⇔ Bein  
 
-[[𓎟]] 𒉺𒀭𒆪𒍑 pa-an-ku-uš pankal pan/all 𓎟𓎡𓎢   
+[[𓎟]] 𒉺𒀭𒆪𒍑 pa-an-ku-uš pankal pan/all 𓎟𓎡𓎢  
 
 [[𓋁]] Lebanon Levante Left Hand 𓇋𓄿𓃀𓊡 ⋍ 𓋁𓃀𓏏𓊡  
 
