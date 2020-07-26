@@ -7,4 +7,3 @@ First letter of the Abjad vs alpha < almvieh
 
 𒃲𒄭[[𒀀]]𒅖 IGI.ḪI.A Auge 𐌰𐌿𐌲𐍉 ⇔ 𓌵 𓌶 𓌷 𓌴 [[𓁹]] [[𓄿]] 𓄿 mvoyer  
 
-1. vs bereshit prothos first  
