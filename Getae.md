@@ -12,13 +12,15 @@ http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.h
 **Geten** und **Trauser** sind die wichtigsten Stämme dieses Volkes, deren Philosophen sich einzig den Griechen messen können.  
    Herodotes citation needed  
 
+𓐍𓂧𓊛 [North](north) ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
+Kurd | 𓐍𓏏𓍔𓄿𓌙 [[𒄩]][[𒋾]] ḫatti⋍Hittite | 𓅻Goth | Ghat |  Gudea | Kassi | Kel[ten](tan) | Gauls | Celts | Gutes | Geats  
+We postulate that all these ethnics are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [PIE](PIE), with the exception of some Island-celts. 
+
 𓐍𓏏𓍔𓄿𓌙 [[𒄩]]𒋾 ḫatti חִתִּי‎ (ḫītī)  ხეთი (xeti) @ Anatolia Hattia Hittites [[𓄂]]  
 Hittites = 𒉈𒅆𒇷 nešili @ Nesa Cilici Nysa (Dionysos) [[nagar]] Nathal?   
-𓅓 𓂠 𓍿 𓈖 𓈉 Mitanni: 𒈨𒋫𒉌 Me-ta-ni 𒈪𒋫𒀭𒉌 mi-ta-an-ni[[𒌷]]     
+𓅓 𓂠 𓍿 𓈖 𓈉 Mitanni: [[𒈨]][[𒋫]][[𒉌]] Me-ta-ni [[𒈪]][[𒋫]][[𒀭]][[𒉌]] mi-ta-an-ni[[𒌷]]     
 
-𓐍𓂧𓊛 [North](north) ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
-Kurd | Ghat | 𓐍𓏏𓍔𓄿𓌙 𒄩𒋾 ḫatti⋍Hittite | 𓅻Goth | Gudea | Kassi | Kel[ten](tan) | Gauls | Celts | Gutes | Geats  
-We postulate that all these ethnics are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [PIE](PIE), with the exception of some Island-celts.  
+ 
 
 𓄂𓃠𓃬𓃒𓃾𓄀 The earliest evidence of **cattle herding** in south Asia comes from the Indus River Valley site of [Mehrgarh](Mehrgarh) and is dated to 7,000 YBP.  
 
