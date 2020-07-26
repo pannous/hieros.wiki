@@ -5,5 +5,3 @@ First letter of the Abjad vs alpha < almvieh
 1. eye[n] [[𒅆]] [[𓁹]] IGI 
 1. 1000 aleph = mille / lim [[𓆼]]  𒅆 ~ 𒌋𒈨 ~ Li + Me
 
-𒃲𒄭[[𒀀]]𒅖 IGI.ḪI.A Auge 𐌰𐌿𐌲𐍉 ⇔ 𓌵 𓌶 𓌷 𓌴 [[𓁹]] [[𓄿]] 𓄿 mvoyer  
-
