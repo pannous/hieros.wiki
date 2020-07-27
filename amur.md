@@ -17,7 +17,8 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𓌸 mur ⇔ [𓏠](𓏠)mourn ment mind [𓄣](𓄣) mHeart  
 𓌸 mord 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 Mörder [[𓏱]]
 𓌸𓂋𓇫 myrrh wood 𓌸 𓇋 𓇋 𓆱 木 mù
-𓌸𓂋𓏏 marita مرات‎ mrat (married wife) Magt 𐎀𐎘𐎚 < Magrit
+𓌸𓂋𓏏 marita مرات‎ mrat (married wife) Magt 𐎀𐎘𐎚 < Magrit 
+𓌸𓂋𓏏 Magt > mugghieri mugere moulier
 𓌸𓂋𓏏 ሚስት mist mistress, γαμετή gametḗ Gemahlin, δάμαρ dámar Dame
 𓌻 mAUR [𓏠](𓏠) mun [𓃓](𓃓) vs  
 𓌻 tAUR 𓃓=𓌻𓂋𓂺 throat 𓌻𓂋𓄈𓏏𓆱 tow:täuen  
