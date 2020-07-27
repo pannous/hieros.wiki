@@ -1,14 +1,17 @@
 𓌹MUR ♡  
 
-[𓌸](𓌸) Hammer hoe#mer  
-𓌸 la MUR  amur ♡ amore aimer adMire marry  
+[𓌸](𓌸) Hammer hoe#mer merit, مِحْرَاث‎ miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
+𓌸 Hebel אָהַב al'aháv love  
+𓌸 plough 𓌸𓂋 polygamous (gram [[𓂋]])  
+
+Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://github.com/pannous/hieros/wiki/%F0%93%8A%96)
 
 𓌸 (thAU')MER 𓌸 𓌹 𓌺 𓌻[𓌼](𓌼) M/B  
 𓌸 (S)mer @[PIE](PIE) QED ++  
 𓌸 marry merry Marie 𓁒  [Santa](Santa) Maria ♀ vs ☿ Merkur?  
 𓌸 Amur ♡ 𓈗 more  𓌸𓂋𓈘  [aimerotic](https://en.wikipedia.org/wiki/Mero%C3%AB)  Homer [𓈗](𓈗)  
 𓌸 hoe#mer ♡ häm vs harm hammer  
-𓌸 HOEb אהוב aHab  أحب Heb = hope Hebel …  
+𓌸 HOEb אהוב aHab  أحب Heb = hope Hebel הplough …  (? haplóos, “single, simple”)
 𓌸 Hieb L'ieb [𓄣](𓄣) אהוב love  
 𓌸 mur ⇔ [𓏠](𓏠)mourn ment mind [𓄣](𓄣) mHeart  
 𓌻 mAUR [𓏠](𓏠) mun [𓃓](𓃓) vs  
