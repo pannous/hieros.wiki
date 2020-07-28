@@ -40,81 +40,81 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? ka: kites, ditches, traps and fences?  
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
 * ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
-* 13 ka:  beer in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
+* 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 12 ka: chert arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)  
-* 12-11 ka: Agriculture in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra)  
-* 12–11 ka: Domestication of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
+* 12-11 ka: **Agriculture** in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra)  
+* 12–11 ka: **Domestication** of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
 * 11.5 ka houses were built on the ground level (before: half below ground)  
 * 11.5-10.5 ka  small female statuettes, as well as by the burying of aurochs skulls (Khiamian)  
-* 11.5 ka Totems (Shigir Idol), later in Americas  
+* 11.5 ka **Totems** (Shigir Idol), later in Americas  
 * 11-8 ka: Domestication of rice in China  
-* 11 ka: Constructed stone monument, megaliths – Göbekli Tepe, in Turkey  
-* 9000 BC: small clay tokens for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
+* 11 ka: Constructed stone monument, **megaliths** – Göbekli Tepe, in Turkey  
+* 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
 * 9000 BC: Square Houses, explosive rapid growth of the use of cereals in near East  
-* 9000 BC: Mudbricks, and clay mortar in Jericho.  
+* 9000 BC: **Mudbricks**, and **clay mortar** in Jericho.  
 * 8000 BC: [Gesher](https://en.wikipedia.org/wiki/Gesher_(archaeological_site)) basalt axes and various other tools, exported  
 * 8000 BC Byblos arrowheads replaced the Mureybetian types, and other technological improvements  
-* 8000–7500 BC: Proto-city – large permanent settlements, such as [Tell es-Sultan](https://en.wikipedia.org/wiki/Tell+es-Sultan) (Jericho) and Çatalhöyük, Turkey.  
+* 8000–7500 BC: **Proto-city** – large permanent settlements, such as [Tell es-Sultan](https://en.wikipedia.org/wiki/Tell+es-Sultan) (Jericho) and Çatalhöyük, Turkey.  
 * 8000 BC: Patriarchic society [Aşıklı Höyük](https://en.wikipedia.org/wiki/Aşıklı+Höyük)??  
-* 7900 BC: deep sea fishing (tuna) , [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... later wales in France  
+* 7900 BC: **deep sea fishing **(tuna) , [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... later wales in France  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding  
 * 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo)  
-* 7000 BC: Tanned leather in the Indus Valley site of [[Mehrgarh]], Pakistan.  
-* 7000 BC: Dental drill in Mehrgarh, Pakistan.  
-* 7000 BC: Alcohol fermentation – specifically mead, in China  
-* 7000 BC: Sled dog and Dog sled, in Siberia.  
+* 7000 BC: **Tanned leather** in the Indus Valley site of [[Mehrgarh]], Pakistan.  
+* 7000 BC: **Dental drill** in Mehrgarh, Pakistan.  
+* 7000 BC: **Alcohol fermentation** – specifically **mead**, in China  
+* 7000 BC: **Sled dog** and **Dog sled**, in Siberia.  
 * 7000-6700 BC pottery reaching Hassuna, stone vessels and White Ware were still being used  
-* 7000 BC two level houses in [Çayönü](https://en.wikipedia.org/wiki/Çayönü)  
-* 7000 BC kitchen & living rooms separated,  upper levels used as granaries/workshops  
+* 7000 BC **two level houses** in [Çayönü](https://en.wikipedia.org/wiki/Çayönü)  
+* 7000 BC kitchen & living rooms separated,  upper levels used as **granaries**/**workshops**  
 * 7000-5000 BC [Peiligang culture](https://en.wikipedia.org/wiki/Peiligang_culture) one of the oldest pottery in ancient China  
-* 6500 BC Evidence of lead smelting in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
+* 6500 BC Evidence of **lead smelting** in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
 * 6200 BC Community vessels 85 litres, [Nea Nikomedeia](https://en.wikipedia.org/wiki/Nea+Nikomedeia), Greece  
-* 6200 BC Hip roof, clay mixed with hay over thatch  (todo: older!)  
-* 6200 BC spindle whorls for spinning wool, Nea Nikomedeia, Greece & Iran! =>  
+* 6200 BC **Hip roof**, clay mixed with hay over thatch  (todo: older!)  
+* 6200 BC spindle **whorls** for spinning **wool**, Nea Nikomedeia, Greece & Iran! =>  
 * 6200 BC woolen threads, ropes, lines, **leashes**! (woolen cloth and laces only 2000 years later!)  
 * 6000 BC: **Kiln** in Mesopotamia [Yarim Tepe](https://en.wikipedia.org/wiki/Yarim_Tepe)(Iraq)  
 * 6th Millennium: lead smelting and copper hammering in Anatolia and [Yarim Tepe](https://en.wikipedia.org/wiki/Yarim_Tepe)(Iraq)  
 * 6000–4800 BC [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) irrigation: Choga Mami 4700 BC 🗲 [[channel]]s, [[flax]]?  
 * 6,400 to 5,000 BC '[Ain Ghazal](https://en.wikipedia.org/wiki/Ain+Ghazal) & [Sha'ar HaGolan](https://en.wikipedia.org/wiki/Sha'ar+HaGolan):  
 * 6th Yarmukian : 700 km trade network obsidian, pottery  
-* 6th polished stone vessels made of alabaster (or marble) in Yarmukian  
-* 6th Pebble streets in Yarmukian  
+* 6th polished stone vessels made of **alabaster** (or **marble**) in Yarmukian  
+* 6th **Pebble streets** in Yarmukian  
 * 6th courtyard houses, ranging between 250 and 700 m² in Yarmukian  
 * 6th [Yarmukian ](https://en.wikipedia.org/wiki/Yarmukian) : 4.15 m well  
 * 6th Hassuna: jar burials with venus & food => belief in the afterlife  
 
 * 6th millennium BC: Irrigation in Khuzistan, Iran  
 * 6000-3200 BC: Proto-writing found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.  
-* 5500 BC: Barbie doll   , Hamangia?  
+* 5500 BC: Barbie **doll**   , Hamangia?  
 * 5300 BC: the village of [Hacilar](https://en.wikipedia.org/wiki/Hacilar) was heavyly fortified and had a small temple… newcomers!  
-* 5300 BC: mud-brick mortared with lime, red plastered floors, laid on a pebble base, no doorways  
+* 5300 BC: mud-brick mortared with **lime**, red plastered floors, laid on a pebble base, no doorways  
 * 5000 BC: cupboards: Recesses in walls (red on creme)  
-* 5000 BC: Copper smelting in Serbia, after millenia of cold metal working  
-* 5000 BC: Cotton thread, in Mehrgarh, Pakistan, connecting the copper beads of a bracelet.  
+* 5000 BC: **Copper smelting** in Serbia, after millenia of cold metal working  
+* 5000 BC: **Cotton** thread, in Mehrgarh, Pakistan, connecting the copper beads of a bracelet.  
 * 5000 BC: Seawall in Israel  
 * 5th millennium BC: Lacquer in China  
-* 5000–4500 BC: Rowing oars in China!  
-* 5000-4000 BC: two tier settlement hierarchy in [Ubaid culture](https://en.wikipedia.org/wiki/Ubaid_period)  
+* 5000–4500 BC: Rowing **oars** in China!  
+* 5000-4000 BC: two tier settlement **hierarchy** in [Ubaid culture](https://en.wikipedia.org/wiki/Ubaid_period)  
 * 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites of less than 1 hectare  
 * 4800 BC: **Sailing**! Kuwait, Ubaid 3  
-* 4800-4400 BC: City Walls to protect valuable oyster shell production in Dimini & Sesklo (founded 7500 BC!)  
-* 4700 BC Irrigation at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf  
-* 4500–3500 BC: Lost-wax casting in Israel or the Indus Valley  
-* 4400 BC: Fired bricks in China.  
-* 4000 BC artificial harbor, [Limantepe](https://en.wikipedia.org/wiki/Limantepe) izmir, Anatolia  
+* 4800-4400 BC: **City Walls** to protect valuable oyster shell production in Dimini & Sesklo (founded 7500 BC!)  
+* 4700 BC **Irrigation** at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf  
+* 4500–3500 BC: **Lost-wax casting** in Israel or the Indus Valley  
+* 4400 BC: Fired **bricks** in China.  
+* 4000 BC artificial **harbor**, [Limantepe](https://en.wikipedia.org/wiki/Limantepe) izmir, Anatolia  
 * 4000 BC: Probable time period of the first diamond-mines in the world, in Southern India.  
-* 4000 BC: Paved roads, in and around the Mesopotamian city of Ur, Iraq (pebble roads see above)  
-* 4000 BC: Plumbing. The earliest pipes were made of clay, and are found at the Temple of Bel at Nippur in Babylonia. Earthen pipes were later used in the Indus Valley c. 2700 BC for a city-scale urban drainage system, and more durable copper drainage pipes appeared in Egypt, by the time of the construction of the Pyramid of Sahure at Abusir, c.2400 BCE.  
+* 4000 BC: **Paved roads**, in and around the Mesopotamian city of Ur, Iraq (pebble roads see above)  
+* 4000 BC: **Plumbing**. The earliest pipes were made of clay, and are found at the Temple of Bel at Nippur in Babylonia. Earthen pipes were later used in the Indus Valley c. 2700 BC for a city-scale urban drainage system, and more durable copper drainage pipes appeared in Egypt, by the time of the construction of the Pyramid of Sahure at Abusir, c.2400 BCE.  
 * 4000–3500 BC: **Wheel**: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture).  
 * 3500-2500 BC: Wheeled **carts** replacing drawn **sledges**  
 * 3800-3500 BCE **ox-plough** Bubeneč, Czech Republic (replacing hoe [[𓌸]]and hand-ard 𓆱 𓏏 𓏤 rods) !  
-* 3630 BC: Silk garments (sericulture) in China  
-* 3500 BC: Domestication of the horse (maybe 1000 years earlier) as pack & drough animal, riding maybe later.  
-* 3500 BC: Wine as general anesthesia in Sumer.  
-* 3500 BC: Seal (emblem) invented around in the Near East, at the contemporary sites of Uruk in southern Mesopotamia and slightly later at Susa in south-western Iran during the Proto-Elamite period, and they follow the development of stamp seals in the Halaf culture or slightly earlier.  
-* 3400-3100 BC: Tattoos in southern Europe  !!  
+* 3630 BC: **Silk** garments (sericulture) in China  
+* 3500 BC: Domestication of the **horse** (maybe 1000 years earlier) as pack & drough animal, riding maybe later.  
+* 3500 BC: **Wine** as general anesthesia in Sumer, after millenia of usage as durable **juice**  
+* 3500 BC: **Seal** (**emblem**) invented around in the Near East, at the contemporary sites of Uruk in southern Mesopotamia and slightly later at Susa in south-western Iran during the Proto-Elamite period, and they follow the development of stamp seals in the Halaf culture or slightly earlier.  
+* 3400-3100 BC: **Tattoos** in southern Europe  !!  
 * 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)  
-* 2800 BC: copper [mirror](https://en.wikipedia.org/wiki/Keros-Syros_culture#/media/File:Frying_pan_080714.jpg) or earlier  
+* 2800 BC: copper [**mirror**](https://en.wikipedia.org/wiki/Keros-Syros_culture#/media/File:Frying_pan_080714.jpg) or earlier  
 
 These were inventions brought by the [Early European farmers](EEF) or developed synchronously  
 
