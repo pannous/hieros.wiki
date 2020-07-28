@@ -7,8 +7,8 @@ Just as the latin alphabet was not merely used to write the latin language, Akka
 The Akkadian syllabary and the Egyptian proto-[alphabet](Alphabet) converged to the first known true alphabet in [Ugaritic](Ugaritic) about 1400BC.  
 
 The Mesopotamian Sprachbund resulted in a mess! If you think you know the phonetic value of the simple sign 𒌋, test yourself on Akkadian words like
-[𒌋𒅗](https://en.wiktionary.org/wiki/%F0%92%8C%8B%F0%92%85%97#Akkadian)
-[𒌋](https://en.wiktionary.org/wiki/%F0%92%8C%8B%F0%92%80%9C#Akkadian)  
+[𒌋𒅗](https://en.wiktionary.org/wiki/%F0%92%8C%8B%F0%92%85%97#Akkadian) 
+[𒌋](https://en.wiktionary.org/wiki/%F0%92%8C%8B%F0%92%80%9C#Akkadian) 
 [𒌋𒈫](https://en.wiktionary.org/wiki/%F0%92%8C%8B%F0%92%88%AB#Akkadian)
 
 ically by the tip of the stylus. The signs exemplary of these basic wedges are  
