@@ -23,7 +23,13 @@ Linguistic axioms
 * By its very nature the pronunciation can always only be a cluster approximation  
 * Most [Gardinger signs](Gardinger-signs) assumed to be silent now receive a pronounciation.  
 * [Determinants](Determinants) often had a vocalisation which was optional: akin to New York (city).  
+* Puns and the rebus principle lead to wrong etymologies  
+* This kind of wrong etymology is a true etymology in the sense of [[influence]]   
+* Confusion of signs lead to wrong readings  
+* After centuries of consistent wrong readings, they become true, if adapted by the populous  
+* Ambivalent readings can be both correct
 * The ultimate reading of some gardener signs is not fully determined  
+* The phonetic readings reconstructed are an echo of a more complicated history  
 * Once a European connection is accepted, European suggestions are allowed Pyr⇔Fire [𓍑](𓍑)  
 * Most letters had a full (original) reading and an alphabetic one  
 * The vowels where mostly lost, the consonants blurred out 𓏏 Delle=tell 𓏏𓏏 dad=tit 𓏏 dough=Teig  
