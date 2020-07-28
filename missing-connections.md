@@ -6,7 +6,7 @@ and words which should be connected but are actively rejected because of [dubiou
 These formal difficulties include wrongly reconstructed roots.
 
 One of the [[axioms]] of revised language theory is:  
-If words from the same language familie(s) look similar on the surface they are most likely connected, even if the reconstructions seem to be divergent on first examination. 
+If words from the same language familie(s) look similar on the surface they are most likely connected, even if the reconstructions seem to be divergent on first examination.  
 
 
 The surface similarity between šarm and shame dictates that these should be connected:
@@ -21,7 +21,6 @@ shame < •sharm <~ scar.[[mak]]
 Schande <> Schaden scar.[[done]] scar.[[do]] > hurt
 
 Where scar is just one illustrative representative of the scar (ἐσχάρα) branch with similar sound in an anknown stage.
-
 
 One of the [[axioms]] of revised language theory is:  
 
