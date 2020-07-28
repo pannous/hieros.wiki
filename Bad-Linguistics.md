@@ -9,6 +9,8 @@ Linguists seem to have forgotten the messy nature of language and now reject the
 αἶσχος aἶskos “shame”  
 𐌰𐌹𐍅𐌹𐍃𐌺𐌹 aiviski “shame”  
 
+شرم • šarm shame (<>harm ok, but shame not lil)
+
 Same with κάπρος caper gabor gafr hæfer (⋍goat)  
 
 "there is no way to unite *k with *g or *p with *b." Insanity! The basic sound shifts 101-Linguistics are forgotten by black dan Linguists?  
