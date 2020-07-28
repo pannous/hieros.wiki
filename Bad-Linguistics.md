@@ -4,6 +4,12 @@ Opposite of [Good Linguistics](Good-Linguistics)
 
 Bad Linguists speak of certainty and impossibilities, when in truth most etymology is a question of probability and plausibility.  
 
+Todo: remove polemics.
+
+There is a gradient between words which [possibly should be connected](missing-connections) on wiktionary, but are left out because of doubt and words which should be connected but are actively rejected because of dubious arguments and "formal difficulties".
+
+For example the words for [[shame]]:
+
 Linguists seem to have forgotten the messy nature of language and now reject the most likely (if not obvious) cognates / loanwords due to "formal difficulties":  
 
 αἶσχος aἶskos “shame”  
@@ -18,7 +24,9 @@ shame sharm Scar.mak Schaden scar.done scar.do hurt
 
 Same with κάπρος caper gabor gafr hæfer (⋍goat)  
 
-"there is no way to unite *k with *g or *p with *b." Insanity! The basic sound shifts 101-Linguistics are forgotten by black dan Linguists?  
+"there is no way to unite *k with *g or *p with *b." 
+
+Insanity! The basic sound shifts 101-Linguistics are forgotten?  
 
 Have they lost their mind? Next they proof that cockroach and Kackerlake can't possibly be related due to "formal difficulties".  
 
