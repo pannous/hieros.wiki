@@ -10,7 +10,10 @@ General historical axioms
 * If a technology appears almost simultaneously in two different locations, it has one source  
 
 Linguistic axioms  
-
+* If words from the same language familie(s) look similar on the surface they are most likely connected:
+** even if the reconstructions seem to be divergent on first examination.
+* If words from language familie(s) with historic [close contact](wanderwords) look similar on the surface they are most likely connected
+**  if only through [[phono-semantic-matching]]: 
 * many things can be understood just using the [Alphabet](Alphabet)  
 * the words connected with those letters were hyper conserved (changed very little)  
 * the words connected with the signs formed conserving, re-converging clusters  
