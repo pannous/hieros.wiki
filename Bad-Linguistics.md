@@ -9,7 +9,12 @@ Linguists seem to have forgotten the messy nature of language and now reject the
 αἶσχος aἶskos “shame”  
 𐌰𐌹𐍅𐌹𐍃𐌺𐌹 aiviski “shame”  
 
-شرم • šarm shame (<>harm ok, but shame not lil)
+شرم • šarm शर्म śarma 𐭱𐭥𐭬‎ (šarm) from Avestan 𐬟𐬱𐬀𐬭𐬆𐬨𐬀‎ fšarəma shame 
+shame sharm Scar.mak Schaden scar.done scar.do hurt
+شرم • šarm shame (<>harm ok, but shame not lil)  
+
+სირცხვილი sircxvili
+耻辱 chǐrǔm shame ( perhaps;) 
 
 Same with κάπρος caper gabor gafr hæfer (⋍goat)  
 
