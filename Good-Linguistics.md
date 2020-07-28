@@ -1,4 +1,4 @@
-sometimes wiktionary surprises with Good Linguistics, opposite of [Bad Linguistics](Bad Linguistics)  
+sometimes wiktionary surprises with Good Linguistics, opposite of [Bad Linguistics](Bad-Linguistics)  
 
 
 Good Historians:  
