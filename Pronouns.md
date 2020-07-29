@@ -115,3 +115,5 @@ Oddity: compare Berber natta - هو  with 𓆑 φ pthn⋍s*n:  φίδιn python 
 𓏏 𓄿  der / dlar : reflexive 'that'  
 
 Next: [Interrogatives](Question) / [Reflexives](Reflexives)  
+
+𓆑 who/[[𒀀]][[𒉌]]/wen/wem/whose 𓊪𓍢 he/his … [[𓆑]] -sein [[𒋗]][[𒉡]] -šunu [[𒅆]][[𒈾]] -šina !  
