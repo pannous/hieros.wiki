@@ -127,4 +127,4 @@ There is an astonishing consistency in the dialectic of  signs, almost as if the
 [[𒀀]] Marin <> 马 [[MA]] [[𓅓]][[𓂝]] مَن‎ … (modality pronoun prefix / suffix ) <> [[Maat]]   
 [[𒀀]] Sea 𓋴 see? 𓊄𓇋𓇋 shuǐ 水 <> shuí 谁  (sic)  
 
-Next: [Interrogatives](Interrogatives) / [Reflexives](Reflexives)  
+Next: [Interrogatives](Question) / [Reflexives](Reflexives)  
