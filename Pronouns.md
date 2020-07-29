@@ -114,4 +114,17 @@ Oddity: compare Berber natta - هو  with 𓆑 φ pthn⋍s*n:  φίδιn python 
 
 𓏏 𓄿  der / dlar : reflexive 'that'  
 
+
+
+### Interrogatives
+
+𓅱 𓈙 𓂧 𓀁 [[question]] 𓅯𓅯 query inquiry pronoun prefixes [[𐍈]] ⋍ [[𒆪]]  
+
+There is an astonishing consistency in the dialectic of  signs, almost as if the _writing_ gave rise to multiple _spoken_ languages:
+
+[[𒀀]] AQUA <> 𓐍 𓏮 QUA-… [[𐍈]]… / ѥi? / 𓋴? / ge? / que? / qui? / qwer? (gehts gut?) / quand? κατά 𓐍𓏏𓆑?   𓇋𓆵𓇳     
+[[𒀀]] Wasser <> [[𐍈]] W… وقت 𓊪𓅮 what 𓊪𓅱 who 𓇋𓅱 wer wie wo wann warum was wasser? 𓊪𓏏𓂋 !?! <> [[Wahrheit]] 𓇋𓍱𓈙𓋴𓏏? [[ist]]>echt?    
+[[𒀀]] Marin <> 马 [[MA]] [[𓅓]][[𓂝]] مَن‎ … (modality pronoun prefix / suffix ) <> [[Maat]]   
+[[𒀀]] Sea 𓋴 see? 𓊄𓇋𓇋 shuǐ 水 <> shuí 谁  (sic)  
+
 Next: [Interrogatives](Interrogatives) / [Reflexives](Reflexives)  
