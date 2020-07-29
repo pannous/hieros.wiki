@@ -43,3 +43,4 @@ Assuming as axiom a similarity between [𓅮](𓅮) opthe and opter(fly) and bet
 Whether Petrus* brings watery weather?  
 *Pater Petairus 𓊪𓏏𓇯 DioPiter 𓏙𓏚 Jupiter ♃ - Skygod - Vater of Gods (now solely a planet)  
 
+𒀀𒊏𒍪 ᵛa-rá-zu Frage <> [[savoir]] survey [[search]]
