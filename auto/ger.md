@@ -109,3 +109,4 @@ GERman  *) 𓋾  Shaman⇨Sherman (Hexsher)
 	*) ᛡ ior	  ⇨  ᛅ ar @Norse : harvest		↔ ᛠ Ear Ehre Ähre		↔ g ⇨ s ᛊ ᛋ  
 	*) Jäger		HierGer / IA-Ger-Manen:  
 ```  
+Because of the abundant causative prefix [[ge]], the root of ger can even be more complicated.
