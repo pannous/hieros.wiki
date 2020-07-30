@@ -1,4 +1,4 @@
-[𓌾](𓌾)  
+[𓌾](𓌾)  The syllable Ger has a couple of (mostly related) meanings in Germanic languages, most notoriously :  
 
 𐃆 𓄢 𓊤 𓊧  个儿 [gèr](https://en.wiktionary.org/wiki/geirr) 个[[man]] 𓂙  
 ```  
@@ -51,7 +51,8 @@ GERman  *) 𓋾  Shaman⇨Sherman (Hexsher)
 	11) 𓇑 Gaia.Ma.nun ⋍> germen nat.ur-men  
 	11) 𓄿 'air-men Aar = Adler  
 	11) 𓅐 Geier-men ↔ Gaia    𓅑  
-	12)	Gerb-Leder: 革 gé  
+	15) Gähr-manen (die Bräuer <> Kelten) 𒋧 garlic geirlaukur Gähr-Lauch not [[Ger]] 个 lol  
+	12) Gerb-Leder: 革 gé  
 	13) Ger-Speer  个 gè  戈 ge    𓎼 geBail Beil¬spear ;)  1631 garzen gar-zen' ⇦ 1629; an axe: ax.  
 	14)  哥 gēmen  Γamma!  (comeon)  
 	14)  哥 門 gēmen = Brothers = hermanos  
