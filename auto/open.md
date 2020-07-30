@@ -1,4 +1,4 @@
-[𓍏](𓍏)  ⲁⲟⲩⲱⲛ ouphn open +++  
+[𓍏](𓍏)  ⲁⲟⲩⲱⲛ ouphvn open +++  
 𓅱 𓊪 [[𓄋]]||open|upen = open / cui.open ++  
 𓄋 𓊪 𓏴||open, open up, inaugurate, part, separate, divide, judge, discern, distinguish, take|  
 𓃹 𓉿||open up| hoppen obun(ny) ++  
@@ -19,4 +19,6 @@
 𓅱 𓎼 𓋴 𓌪 𓂝||cut open, gut (fish etc..)|un.gut/cut / cui.gut/cut  
 𓅱隹开||Kü=cui隹➙开kāi=open|  
 
-ⲁⲟⲩⲱⲛ ouphn open +++  
+ⲁⲟⲩⲱⲛ ouphvn open +++  
+
+burst 𓊪𓎛𓆓𓏴 … 𓎛𓊪𓂧𓂐  𓈌 𓅡
