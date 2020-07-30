@@ -1,4 +1,6 @@
-𓎛 𓆰 𓈖 |cane, [[reed]]] | κάννα from
+Letter 𒄀 (GI) like
+
+[[𓎛]] 𓆰 𓈖 |cane, [[reed]]] | κάννα from
 
 [[𒄀]][[𒈾]] gi.na QANÛ cane [[cannabis]] (wegen phyth fish נפש)
 
