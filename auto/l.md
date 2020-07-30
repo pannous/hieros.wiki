@@ -1,12 +1,24 @@
-[[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
-
 [𓏯](𓏯)  
 [[𓂋]] Reis/Leis [[𓎫]]  
 [[𓂋]] Reuse/weir/creel [[𓎫]]  
-[[𓂋]] corn/creel [[𓎫]]  
 [[𓈖]] NiLa 0,ø [[𓂜]][[𓈖]] Null=La 𓌳𐤋לlL [[lys]]  
-[[𓏸]] líng [[𓋪]] 〇 ring 0 领铃岭陵零 𓈒𓏸🕭💍⊚∘˚  
-[[𓇷]] lune [[𓇸]] moon [[𓇺]] [[𓇹]] mound mouth [[𓂌]] [[𓂋]] many [[𓏠]] maisno [[𓂜]] mini  
+[[𓏸]] líng [[𓋪]] 〇 ring 
+[[𓇷]] lune [[𓇸]] moon 
+
+L [[𒇲]] [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
+
+ la [[𒆷]]  
+ lá=LAL [[𒇲]]  
+ là=NU [[𒉡]]  
+ le=LI [[𒇷]]  
+ lé=NI [[𒉌]]  
+ li [[𒇷]]  
+ lí=NI [[𒉌]]  
+ lu [[𒇻]]  
+ lú [[𒇽]]  
+
+
+[[𓇺]] [[𓇹]] mound mouth [[𓂌]] [[𓂋]] many [[𓏠]] maisno [[𓂜]] mini  
 💍💍 liaison 2/3 林森 some lines 𓈒𓏸  
 𓇶 ray light  
 𓁳 Er Il  
