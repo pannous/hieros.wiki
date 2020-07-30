@@ -1,6 +1,6 @@
 𓎛 𓆰 𓈖 |cane, [[reed]]] | κάννα from
 
-[[𒄀]][[𒈾]] gi.na QANÛ cane [[cannabis]] 
+[[𒄀]][[𒈾]] gi.na QANÛ cane [[cannabis]] (wegen phyth fish נפש)
 
 → Aramaic: קַנְיָא‎ / ܩܢܝܐ‎‎ (qanyā)
     → Arabic: قَنَاة‎ (qanāh)
