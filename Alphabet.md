@@ -1,6 +1,6 @@
 As the Sumerian and Egyptian early dynasties share common origins, the writing system initially looked identical:
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Tableta_con_trillo.png)  
-Kish tablet
+Kish tablet 3500 BC
 
 These are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [Gardinger signs](Gardiner-signs). You can search and enter those signs with the online [Dictionary/Keyboard](http://hieros.pannous.com/)  
 
