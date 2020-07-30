@@ -1,4 +1,4 @@
-[𓌾](𓌾)  The syllable Ger has a couple of (mostly related) meanings in Germanic languages, most notoriously :  
+[𓌾](𓌾)  The syllable Ger has a couple of ([mostly related](kur)) meanings in Germanic languages, most notoriously :  
 
 𐃆 𓄢 𓊤 𓊧  个儿 [gèr](https://en.wiktionary.org/wiki/geirr) 个[[man]] 𓂙  
 ```  
