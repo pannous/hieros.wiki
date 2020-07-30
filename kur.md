@@ -191,7 +191,7 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
 𒊭 KAR/ša 𓊖 𒌷𒄩𒀜𒌅𒊭 Ḫattuša = HattiKar Attica  
 𒊮 cœur še ŠÀ [heart](heart) center  
 𒃼 Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigugar=Tigris  
-𒃼 Gar 𒀀𒃼 (a[gar](kur)) [A.GAR3] **Acker**: field, meadow ; Alternative form 𒅊 A Gar > gal 𒃲
+𒃼 Gar 𒀀𒃼 (a[gar](kur)) [A.GAR3] **Acker**: field, meadow ; Alternative form 𒅊 A Gar > gal 𒃲  
 𒆸 *Berg / *Gebail : 𒆸 GaB 𒆸 uPQu block *PAQ 𒇇 bock (ewe) book?  
 ♁ Georbith Geos Geese [𓅬](𓅬) [Ge](https://en.wikipedia.org/wiki/Geb)b  
 𒄭 gú ka good 口 kou 𓂋 knie! Ḫi (birku/DÙG,ṭābu 𒄭⇔𒁾)  

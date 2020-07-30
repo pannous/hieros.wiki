@@ -5,9 +5,9 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 |	Person	| Sign	| Suffix 	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
 1st s. 		|[𓇋](𓇋)	|-ı͗ 	|[𓏌](𓏌)[𓎡](𓎡)[𓍢](𓍢) urkwo, 𓍢𓇋 wı͗  |I,je,ich,ego,eghwo we,wo,[𓅱](𓅱),my,me,𒈨  
-2nd s.m. 	|[𓎡](𓎡)	|-qu 	|𓏏𓍢 tu 		|you / thou,tu,Du,thou⋍cou⋍𓍿~[[𒍪]] zu [[𒅗]] ka [[𒆠]] kī  
-2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,thyn,Deine, 𒌆tu, 
-3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|who,phe,phis,son,sein,su[𓍢](𓍢),𒋗su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina 
+2nd s.m. 	|[𓎡](𓎡)	|-qu 	|𓏏𓍢 tu 		|you / thou,tu,Du,thou⋍cou⋍𓍿⋍[[𒍪]] zu [[𒅗]] ka [[𒆠]] kī  
+2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,thyn,Deine, 𒌆tu,  
+3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|who,phe,phis,son,sein,su[𓍢](𓍢),𒋗su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
 3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si,𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
 1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏤𓏤𓏤 nu 		|nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu  
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine, …  
@@ -71,7 +71,7 @@ person|english|Mehri|EG|IE
 3rd sg. fem. 	|"she" 	 	|-(A)s  |𓋴|she  
 1st pl.		 |"we" 	|nḥah -an	|𓈖𓏪|nous uns  
 2nd pl. fem. 	|"you" 	|tān -kan	|𓍿𓏪|thine  
-3rd pl. fem. 	|"they" 	|sān -san|𓋴𓏪|them, seine    
+3rd pl. fem. 	|"they" 	|sān -san|𓋴𓏪|them, seine  
 
 This paradigma has an astonishing alignment with the Egyptian pronouns, and with english / ‘European’ pronouns for that matter! It also reflects the t/c/k 𓏏𓍿𓎡 shift for 'thy'.  
 Mehri sounded foreign ‘barbaric’ to al-Hamdani, a well versed Arabic geographer -945 A.D, suggesting that it was not Northwest-Semitic.  

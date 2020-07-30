@@ -1,4 +1,4 @@
-[𓊖](𓊖) Nagar = Sahar [𓊖](𓊖) sacred holy court!  'Niwt' (sic)
+[𓊖](𓊖) Nagar = Sahar [𓊖](𓊖) sacred holy court!  'Niwt' (sic)  
 
 Nagar 𒀱 𓃶 aN[Kar](kar) ⚓ [𓋹](𓋹)𓈖𓐍 ankaras cross 🕂  
 
@@ -13,7 +13,7 @@ Nagar 𒀱 𓃶 aN[Kar](kar) ⚓ [𓋹](𓋹)𓈖𓐍 ankaras cross 🕂
 DioNYS ⇔ God/Enlil@[Nippur](Nippur)  
 
 NAG   𒅘  
-NAGA  [[𒉀]] 1. Grain / NordKorn 2. nager:swim 
+NAGA  [[𒉀]] 1. Grain / NordKorn 2. nager:swim  
 NAGAR   𒉄  
 NAGGA   𒀭𒈾 *  
 NAGGAX  𒀭  

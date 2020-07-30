@@ -9,11 +9,11 @@ Good Linguists acknowledge, that similar to genetic admixture, creole languages 
 
 https://en.wikipedia.org/wiki/Mixed_language  
 
-One of the [[axioms]] of revised language theory is:
+One of the [[axioms]] of revised language theory is:  
 
-If words from the same language familie(s) look similar on the surface they are most likely connected, even if the reconstructions seem to be divergent on first examination.
+If words from the same language familie(s) look similar on the surface they are most likely connected, even if the reconstructions seem to be divergent on first examination.  
 
-Examples at [[missing connections]] 
+Examples at [[missing connections]]  
 
 [shell](shell) shelter shield https://en.wiktionary.org/wiki/shoulder#English  
 but not shell scallop skull σκληρός "hard" σκελετός σκέλλω (skéllō, “dry“)  

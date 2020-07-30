@@ -2,10 +2,10 @@
 
 [𓌸](𓌸) Hammer hoe#mer merit, مِحْرَاث‎ miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
 𓌸 Hebel אָהַב al'aháv love  
-𓌸 Hacke ma.hacken 𓌸𓂋 mögen
+𓌸 Hacke ma.hacken 𓌸𓂋 mögen  
 𓌸 plough 𓌸𓂋 polygamous (gram [[𓂋]])  
 
-Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://github.com/pannous/hieros/wiki/%F0%93%8A%96)
+Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://github.com/pannous/hieros/wiki/%F0%93%8A%96)  
 
 𓌸 (thAU')MER 𓌸 𓌹 𓌺 𓌻[𓌼](𓌼) M/B  
 𓌸 (S)mer @[PIE](PIE) QED ++  
@@ -15,8 +15,8 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𓌸 HOEb אהוב aHab  أحب Heb = hope Hebel הplough …  (? haplóos)  
 𓌸 Hieb L'ieb [𓄣](𓄣) אהוב love  
 𓌸 mur ⇔ [𓏠](𓏠)mourn ment mind [𓄣](𓄣) mHeart  
-𓌸 mord 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 Mörder [[𓏱]]
-𓌸𓂋𓇫 myrrh wood 𓌸 𓇋 𓇋 𓆱 木 mù
+𓌸 mord 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 Mörder [[𓏱]]  
+𓌸𓂋𓇫 myrrh wood 𓌸 𓇋 𓇋 𓆱 木 mù  
 𓌸𓂋𓏏 marita مرات‎ mrat (married wife) Magt 𐎀𐎘𐎚 < Magrit  
 𓌸[[𓂋]]𓏏 Magt > mugghieri mugere moulier  
 𓌸[[𓂋]]𓏏 ሚስት mist mistress, γαμετή gametḗ Gemahlin, δάμαρ dámar Dame  

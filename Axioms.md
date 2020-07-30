@@ -10,10 +10,10 @@ General historical axioms
 * If a technology appears almost simultaneously in two different locations, it has one source  
 
 Linguistic axioms  
-* If words from the same language family look similar on the surface they are most likely related:
-*   even if the reconstructions seem to be divergent on first examination.
-* If words from language families with historic [close contact](wanderwords) look similar on the surface they are likely connected
-*   if only through [[phono-semantic-matching]]
+* If words from the same language family look similar on the surface they are most likely related:  
+*   even if the reconstructions seem to be divergent on first examination.  
+* If words from language families with historic [close contact](wanderwords) look similar on the surface they are likely connected  
+*   if only through [[phono-semantic-matching]]  
 * many things can be understood just using the [Alphabet](Alphabet)  
 * the words connected with those letters were hyper conserved (changed very little)  
 * the words connected with the signs formed conserving, re-converging clusters  
@@ -24,10 +24,10 @@ Linguistic axioms
 * Most [Gardinger signs](Gardinger-signs) assumed to be silent now receive a pronounciation.  
 * [Determinants](Determinants) often had a vocalisation which was optional: akin to New York (city).  
 * Puns and the rebus principle lead to wrong etymologies  
-* This kind of wrong etymology is a true etymology in the sense of [[influence]]   
+* This kind of wrong etymology is a true etymology in the sense of [[influence]]  
 * Confusion of signs lead to wrong readings  
 * After centuries of consistent wrong readings, they become true, if adapted by the populous  
-* Ambivalent readings can be both correct
+* Ambivalent readings can be both correct  
 * The ultimate reading of some gardener signs is not fully determined  
 * The phonetic readings reconstructed are an echo of a more complicated history  
 * Once a European connection is accepted, European suggestions are allowed Pyr⇔Fire [𓍑](𓍑)  

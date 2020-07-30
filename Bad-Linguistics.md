@@ -4,27 +4,27 @@ Opposite of [Good Linguistics](Good-Linguistics)
 
 Bad Linguists speak of certainty and impossibilities, when in truth most etymology is a question of probability and plausibility.  
 
-Todo: remove polemics.
+Todo: remove polemics.  
 
-There is a gradient between words which [possibly should be connected](missing-connections) on wiktionary, but are left out because of doubt and words which should be connected but are actively rejected because of dubious arguments and "formal difficulties".
+There is a gradient between words which [possibly should be connected](missing-connections) on wiktionary, but are left out because of doubt and words which should be connected but are actively rejected because of dubious arguments and "formal difficulties".  
 
-For example the words for [[shame]]:
+For example the words for [[shame]]:  
 
 Linguists seem to have forgotten the messy nature of language and now reject the most likely (if not obvious) cognates / loanwords due to "formal difficulties":  
 
 αἶσχος aἶskos “shame”  
 𐌰𐌹𐍅𐌹𐍃𐌺𐌹 aiviski “shame”  
 
-شرم • šarm शर्म śarma 𐭱𐭥𐭬‎ (šarm) from Avestan 𐬟𐬱𐬀𐬭𐬆𐬨𐬀‎ fšarəma shame 
-shame sharm Scar.mak Schaden scar.done scar.do hurt
-شرم • šarm shame (<>harm ok, but shame not lil)  
+شرم • šarm शर्म śarma 𐭱𐭥𐭬‎ (šarm) from Avestan 𐬟𐬱𐬀𐬭𐬆𐬨𐬀‎ fšarəma shame  
+shame sharm Scar.mak Schaden scar.done scar.do hurt  
+شرم • šarm shame (⇔harm ok, but shame not lil)  
 
-სირცხვილი sircxvili
-耻辱 chǐrǔm shame ( perhaps;) 
+სირცხვილი sircxvili  
+耻辱 chǐrǔm shame ( perhaps;)  
 
 Same with κάπρος caper gabor gafr hæfer (⋍goat)  
 
-"there is no way to unite *k with *g or *p with *b." 
+"there is no way to unite *k with *g or *p with *b."  
 
 Insanity! The basic sound shifts 101-Linguistics are forgotten?  
 

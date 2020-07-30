@@ -6,7 +6,7 @@
 [𓇳](𓇳)𓁜	Shora  
 [𓇳](𓇳)       SoRa  
 
-[[𒌓]]
+[[𒌓]]  
 旦	dan4	DAWN  
 暾      *tʰuːn  “rising sun”  
 曙	shu[n]  dawn  xù[n] 旭  
