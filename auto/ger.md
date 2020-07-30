@@ -51,7 +51,7 @@ GERman  *) 𓋾  Shaman⇨Sherman (Hexsher)
 	11) 𓇑 Gaia.Ma.nun ⋍> germen nat.ur-men  
 	11) 𓄿 'air-men Aar = Adler  
 	11) 𓅐 Geier-men ↔ Gaia    𓅑  
-	15) Gähr-manen (die Bräuer <> Kelten) 𒋧 garlic geirlaukur Gähr-Lauch not [[Ger]] 个 lol  
+	15) Gähr-manen (die Bräuer ⇔ Kelten) 𒋧 garlic geirlaukur Gähr-Lauch not [[Ger]] 个 lol  
 	12) Gerb-Leder: 革 gé  
 	13) Ger-Speer  个 gè  戈 ge    𓎼 geBail Beil¬spear ;)  1631 garzen gar-zen' ⇦ 1629; an axe: ax.  
 	14)  哥 gēmen  Γamma!  (comeon)  
@@ -109,4 +109,4 @@ GERman  *) 𓋾  Shaman⇨Sherman (Hexsher)
 	*) ᛡ ior	  ⇨  ᛅ ar @Norse : harvest		↔ ᛠ Ear Ehre Ähre		↔ g ⇨ s ᛊ ᛋ  
 	*) Jäger		HierGer / IA-Ger-Manen:  
 ```  
-Because of the abundant causative prefix [[ge]], the root of ger can even be more complicated.
+Because of the abundant causative prefix [[ge]], the root of ger can even be more complicated.  

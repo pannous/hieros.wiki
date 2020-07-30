@@ -14,7 +14,7 @@
 𓂠 𓏏 𓁐||mother|𐌰𐌹𐌸𐌴𐌹 ⇔ Ische אשה‎ ʾiššâ aʃɪ اِشٖلارْ‎ išīlēr  
 
 𒂼 AMA mother ⇔ 𒀀𒀭𒉌𒅖 ānnis Anne Amme 𒀭𒈾𒀸  
-𒂼𒄀 𓅓 𓅱 𓋴 𓍿 𓈖 𓂻 Freedom (why?)
-𒂼𒄄 Alternative forms 𒂼𒅈𒄄 AMA-AR-GI4
+𒂼𒄀 𓅓 𓅱 𓋴 𓍿 𓈖 𓂻 Freedom (why?)  
+𒂼𒄄 Alternative forms 𒂼𒅈𒄄 AMA-AR-GI4  
 
 [[Schlamassel]]  
