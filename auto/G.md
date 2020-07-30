@@ -1,19 +1,18 @@
-[𓎼](𓎼)[[𒍑]] 
+[𓎼](𓎼) 
 
-ga[[𒂵]]  
-gá[[𒂷]]
-ge=GI[[𒄀]]  
-gé=KID[[𒆤]]  
-gè=DIŠ[[𒁹]]
-gi[[𒄀]]  
-gí=KID[[𒆤]]  
-gì=DIŠ[[𒁹]]  
-gi4[[𒄄]]  
-gi5=KI[[𒆠]]
-gu[[𒄖]]  
-gú[[𒄘]]  
-gù=KA[[𒅗]]  
-gu4[[𒄞]]  
-gu5=KU[[𒆪]]  
-gu6=NAG[[𒅘]]  
-gu7[[𒅥]]
+gá[[𒂷]] geš [[𒍑]] Gatt/Gott
+gi=ge=GI[[𒄀]] [[cane]]  
+gí=gé=KID[[𒆤]] ghost 𒄇 gidim 𒆤 lil
+gì=gè=DIŠ[[𒁹]] dash Γ
+gi5=KI[[𒆠]] [[Kur]]
+gu5=KU[[𒆪]] [[Kur]]
+gu[[𒄖]] cord ~ 𒁔  
+gú[[𒄘]] gun2 Genick 
+gu4[[𒄞]] [[cow]] [[cattle]]  
+
+
+ga[[𒂵]] carry  
+
+gù=KA[[𒅗]] 口 [[𓂋]] 
+gu7[[𒅥]] kau : eat אָכַל‎ <> Kohldampf  
+gu6=NAG[[𒅘]] ^^ drink <> 𒂊𒆪𒍣 √aqua? 
