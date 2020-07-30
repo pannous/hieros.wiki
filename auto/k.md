@@ -1,11 +1,11 @@
 [𓎡](𓎡)  
 
- ka [[𒅗]]  
- ká [[𒆍]]  
- kà/GA [[𒂵]]  
- ke/KI [[𒆠]]  
- ké/GI [[𒄀]]  
- ku [[𒆪]]  
- kù [[𒆬]]  
- kú/GU7 [[𒅥]]  
- ku4 [[𒆭]]   
+ kù [[𒆬]] Kupfer … 
+ ke/KI [[𒆠]] [[Kur]]  
+ ká [[𒆍]] gate <> bab™   
+ kà/GA [[𒂵]] [[carry]]  
+ ké/GI [[𒄀]] [[cane]] 
+ ku4 [[𒆭]] [[come]]     
+ ku [[𒆪]] qva? 口 karo 
+ ka [[𒅗]] kǒu 口 𓂋 
+ kú/GU7 [[𒅥]] kau : eat אָכַל‎  
