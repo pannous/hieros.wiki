@@ -5,14 +5,14 @@
 [[𓏸]] líng [[𓋪]] 〇 ring 
 [[𓇷]] lune [[𓇸]] moon 
 
-L [[𒇲]] [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
+L [[𒁇]] [[𒇲]] [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
 
- la [[𒆷]]  
+ la [[𒆷]] nulla ¬   
  là=NU [[𒉡]] nulla ¬  
  lé=NI [[𒉌]] nulla ¬  
  le=LI [[𒇷]] lyse 
- lá=LAL [[𒇲]] [[let]]
- lú [[𒇽]] Leute
+ lá=LAL [[𒇲]] [[let]]  
+ lú [[𒇽]] Leute  
  lu [[𒇻]] 🐑? 
 
 
