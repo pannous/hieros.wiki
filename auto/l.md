@@ -8,14 +8,13 @@
 L [[𒇲]] [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
 
  la [[𒆷]]  
- lá=LAL [[𒇲]]  
- là=NU [[𒉡]]  
- le=LI [[𒇷]]  
- lé=NI [[𒉌]]  
- li [[𒇷]]  
- lí=NI [[𒉌]]  
- lu [[𒇻]]  
- lú [[𒇽]]  
+ là=NU [[𒉡]] nulla ¬  
+ lé=NI [[𒉌]] nulla ¬  
+ le=LI [[𒇷]] lyse 
+ lá=LAL [[𒇲]] [[let]]
+ lú [[𒇽]] Leute
+ lu [[𒇻]] 🐑? 
+
 
 
 [[𓇺]] [[𓇹]] mound mouth [[𓂌]] [[𓂋]] many [[𓏠]] maisno [[𓂜]] mini  
