@@ -8,7 +8,7 @@ gi5=KI[[𒆠]] [[Kur]]
 gu5=KU[[𒆪]] [[Kur]]  
 gu[[𒄖]] cord ⋍ 𒁔  
 gú[[𒄘]] gun2 Genick  
-gu4[[𒄞]] [[cow]] [[cattle]]  
+gu4[[𒄞]] [[cow]] GUD [[cattle]]  
 
 
 ga[[𒂵]] carry  
