@@ -110,3 +110,5 @@ GERman  *) 𓋾  Shaman⇨Sherman (Hexsher)
 	*) Jäger		HierGer / IA-Ger-Manen:  
 ```  
 Because of the abundant causative prefix [[ge]], the root of ger can even be more complicated.  
+
+[[Goth]]-man 𓄱 𓄰 𓃒 𓃾𓃿𓄀 GU4 𒄞 cow GUD cattle 𓈞𓏏𓏯 cattle 𓃾 𓈞𓏏𓄰 ⇔ kettle 𓈞 𓋩𓏤𓃒𓏥 cattle ⇔ Kette 𓋩𓋧 
