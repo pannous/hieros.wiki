@@ -2,6 +2,9 @@ WATER roots (continuum)
 
 See [𓈗](𓈗) for egyptian variants  
 
+[[𒀀]]𒀀𒋻 µwater 𓈗
+𒀀𒇉 •iter 𓇋 𓏏 𓂋 𓈘 water (sic)  
+
 𓏲 𓂧 𓎛 𓀜 wa[tern](3) (pour out, pour off) [𓏂](𓏂) 𓈗  
 𓎘 𓎛 𓏌 𓂝 wat[urn](urn) (pour out, pour off) [𓋫](𓋫) 𓈗  
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 dew, pouring rain | water ⇔ wett-rain Wettern weather  
