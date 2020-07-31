@@ -2,18 +2,18 @@
 [[𓂋]] Reis/Leis [[𓎫]]  
 [[𓂋]] Reuse/weir/creel [[𓎫]]  
 [[𓈖]] NiLa 0,ø [[𓂜]][[𓈖]] Null=La 𓌳𐤋לlL [[lys]]  
-[[𓏸]] líng [[𓋪]] 〇 ring 
-[[𓇷]] lune [[𓇸]] moon 
+[[𓏸]] líng [[𓋪]] 〇 ring  
+[[𓇷]] lune [[𓇸]] moon  
 
 L [[𒁇]] [[𒇲]] [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
 
- la [[𒆷]] nulla ¬   
+ la [[𒆷]] nulla ¬  
  là=NU [[𒉡]] nulla ¬  
  lé=NI [[𒉌]] nulla ¬  
- le=LI [[𒇷]] lyse 
+ le=LI [[𒇷]] lyse  
  lá=LAL [[𒇲]] [[let]]  
  lú [[𒇽]] Leute  
- lu [[𒇻]] 🐑? 
+ lu [[𒇻]] 🐑?  
 
 
 
