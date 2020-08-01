@@ -13,9 +13,10 @@ http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.h
    Herodotes citation needed  
 
 
-We postulate that [[KUR]][[TAN]] was a prominent [[PIE]] ethnonym and all the following ethnics an echo of this [[etnonym]] and are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [PIE](PIE), with the exception of some Island-celts. 
+We postulate that [[KUR]][[TAN]] was a prominent [[PIE]] ethnonym and all the following ethnics an echo of this [[ethnonym]] and are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [PIE](PIE):
 
 𓐍𓂧𓊛 [North](north) ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
+
 [Kurd](https://en.wikipedia.org/wiki/Kurds) | 𓐍𓏏𓍔𓄿𓌙 [[𒄩]][[𒋾]] ḫatti⋍[Hittite](https://en.wikipedia.org/wiki/Hittites) | 𓅻[[Goth]] | Ghat |  [Gudea](https://en.wikipedia.org/wiki/Gudea) | [Gutes](https://en.wikipedia.org/wiki/Gutian_people)| [Kassite](https://en.wikipedia.org/wiki/Kassites) | Kel[ten](tan) | [Celts](https://en.wikipedia.org/wiki/Celts) |  [Gauls](https://en.wikipedia.org/wiki/Gauls) and the tiny diaspora of [Geats](https://en.wikipedia.org/wiki/Geats) 
 
 Notably Most of them have origins in the mountainous regions around [[Sumer]].  
