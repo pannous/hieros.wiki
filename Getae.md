@@ -12,9 +12,13 @@ http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.h
 **Geten** und **Trauser** sind die wichtigsten Stämme dieses Volkes, deren Philosophen sich einzig den Griechen messen können.  
    Herodotes citation needed  
 
+
+We postulate that [[KUR]][[TAN]] was a prominent [[PIE]] ethnonym and all the following ethnics an echo of this [[etnonym]] and are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [PIE](PIE), with the exception of some Island-celts. 
+
 𓐍𓂧𓊛 [North](north) ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
-Kurd | 𓐍𓏏𓍔𓄿𓌙 [[𒄩]][[𒋾]] ḫatti⋍Hittite | 𓅻Goth | Ghat |  Gudea | Kassite | Kel[ten](tan) | Gauls | Celts | Gutes | Geats  
-We postulate that all these ethnics are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [PIE](PIE), with the exception of some Island-celts.  
+[Kurd](https://en.wikipedia.org/wiki/Kurds) | 𓐍𓏏𓍔𓄿𓌙 [[𒄩]][[𒋾]] ḫatti⋍[Hittite](https://en.wikipedia.org/wiki/Hittites) | 𓅻[[Goth]] | Ghat |  [Gudea](https://en.wikipedia.org/wiki/Gudea) | [Gutes](https://en.wikipedia.org/wiki/Gutian_people)| [Kassite](https://en.wikipedia.org/wiki/Kassites) | Kel[ten](tan) | [Celts](https://en.wikipedia.org/wiki/Celts) |  [Gauls](https://en.wikipedia.org/wiki/Gauls) and the tiny diaspora of [Geats](https://en.wikipedia.org/wiki/Geats) 
+
+Notably Most of them have origins in the mountainous regions around [[Sumer]].  
 
 Several [Kassite](https://en.wikipedia.org/wiki/Kassites) leaders may have borne Indo-European names, and they may have had an Indo-European elite similar to the Mitanni 
 
