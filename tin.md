@@ -7,7 +7,11 @@ Thankfully these metals are also linked to the symbols [[𓏣]]~[[𓋹]] and [[�
 𒁷 TIN [𓍿](𓍿) [CON](CON) cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [Scythian](Scythian)  
 
 ![](https://user-images.githubusercontent.com/516118/72071637-2735f000-32e4-11ea-88b7-cfbb2635d15a.png)  
-DinGir Stern:stanna 𒀭𒈾 anna ón  
+DinGir Stern:stanna 𒀭𒈾 anna ón
+
+There seems to be a persistent connection to the [Divine twins](https://en.wikipedia.org/wiki/Divine_twins) and diwós [[god]] him/herself.   
+
+♀♀ The Janus/[[Venus]] [[dual]]ity comes from the important discovery that morning star and evening star are actually aspects of the same star. 
 
 ♀ 单 DON dān Devane Ivonne Venus water/river goddess of copper/tin  
 ♀ 单 Ister (Donau) Ištar /  goddess of metallurgy…  
