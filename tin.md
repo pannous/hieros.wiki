@@ -1,4 +1,8 @@
-𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [𓊨](𓊨)[𓏣](𓏣)  < ♀[𓋹](𓋹) Θankh > Zink / אָנְכָא‎‎ ānḵā नाग > nāgá [𓊖](𓊖)  
+Bronzen alloys developed slowly and gradually by first selecting harder [[copper]], then by (sub)conciously adding arsene and finnaly by adding **tin**. We suggest that this development is responsible for linguistic connections between old words for copper and tin.
+
+Thankfully these metals are also linked to the symbols [[𓏣]]~[[𓋹]] and [[𒋾]] since ancient times.
+
+𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [𓊨](𓊨)[𓏣](𓏣)  < ♀[𓋹](𓋹) Θankh > Zink > אָנְכָא‎‎ ānḵā नाग 𒀭𒈾 anaku > nāgá [𓊖](𓊖) [[nagar]]     
 
 𒁷 TIN [𓍿](𓍿) [CON](CON) cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [Scythian](Scythian)  
 
@@ -52,3 +56,5 @@ versus
 ⲑⲣⲁⲛ त्रपु trapun  
 
 בְּדִיל‎ b’dil ⇔ Abteil (separate Spart Span ⲑⲣⲁ)  
+
+🜩 [[jupiter]] vs salpeter
