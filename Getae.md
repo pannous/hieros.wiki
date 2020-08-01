@@ -13,8 +13,10 @@ http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.h
    Herodotes citation needed  
 
 𓐍𓂧𓊛 [North](north) ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
-Kurd | 𓐍𓏏𓍔𓄿𓌙 [[𒄩]][[𒋾]] ḫatti⋍Hittite | 𓅻Goth | Ghat |  Gudea | Kassi | Kel[ten](tan) | Gauls | Celts | Gutes | Geats  
+Kurd | 𓐍𓏏𓍔𓄿𓌙 [[𒄩]][[𒋾]] ḫatti⋍Hittite | 𓅻Goth | Ghat |  Gudea | Kassite | Kel[ten](tan) | Gauls | Celts | Gutes | Geats  
 We postulate that all these ethnics are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [PIE](PIE), with the exception of some Island-celts.  
+
+Several [Kassite](https://en.wikipedia.org/wiki/Kassites) leaders may have borne Indo-European names, and they may have had an Indo-European elite similar to the Mitanni 
 
 𓐍𓏏𓍔𓄿𓌙 [[𒄩]]𒋾 ḫatti חִתִּי‎ (ḫītī)  ხეთი (xeti) @ Anatolia Hattia Hittites [[𓄂]]  
 Hittites = 𒉈𒅆𒇷 nešili @ Nesa Cilici Nysa (Dionysos) [[nagar]] Nathal?  
