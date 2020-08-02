@@ -69,3 +69,6 @@ In some cases both approaches seem legitimate, in others it seems more natural t
 * 𓍋[𓃀](𓃀)[𓏲](𓏲)[𓄛](𓄛)[𓏪](𓏪) L'Ban[ther](𓄛)  
 * 𓍋𓃀𓅱𓃰 El'Phan(ter)  
 * 𓍋𓃀𓏲𓃮 El Panther  
+
+Through contract with demotic priests, medieval Arabian scholars Al-Idrisi (Anwar: 100f) and Al-Qalqashandi (Subh 3: 20) knew that the ancient Egyptians, whom they call al-qibt al-awal, had 32 to 36 letters in their alphabet. They both referred also to the fact that Coptic was linked to the ancient Egyptian language by calling the latter al-qibitiyah al-ula (the First Coptic).
+Signs which appear outside their deterministic context and are thus used as letters or syllables are listed in the [[extended alphabet]].
