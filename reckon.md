@@ -1,1 +1,1 @@
-𓂋 𓐍 𓏜 
+𒍪 𓎡 can kennen reckon 𓂋 𓐍 𓏜 erkennen
