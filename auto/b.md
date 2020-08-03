@@ -15,5 +15,5 @@
 [[𒀖]] AB apis a'bull 
 [[𒀊]] AB abbe < papa [[𒍪]][[𒀊]] abyss
 [[𒀳]] Arbeit  
-[[𒆍]] Bab Port
+[[𒆍]] Bab Port <> Beith
  
