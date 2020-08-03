@@ -7,10 +7,10 @@
 
 Tentative associations of the ethnonyms Kurd,German:
 
-  *) 𓋾  Shaman⇨Sherman (Hexsher)  
-	*) Shaman ↔ Samen ⇦ 	𓋴	S ß Γ  Sham = SUN  
-	*) Shaman ↔ Sche-men 𓆓 (Schlangen-Kulter)  
-	*) 'UR-man ⇨ 'hurman ⇨ herman ⇨ german ⇦ herb-man  
+1.) 𓋾  Shaman⇨Sherman (Hexsher)  
+2) Shaman ↔ Samen ⇦ 	𓋴	S ß Γ  Sham = SUN  
+	* Shaman ↔ Sche-men 𓆓 (Schlangen-Kulter)  
+	* 'UR-man ⇨ 'hurman ⇨ herman ⇨ german ⇦ herb-man  
 	0)  𓊎 Kyr.manen ⇦> KUR.man   (Kurgan:CornKreisCoursCareKurKürKirrKirchCirKurs)  
 	0)  𓐍  Gyr.men see KUR (GyroSkopthCircle)  
 	1)  𓀗 Hier = Ger = Alt  
