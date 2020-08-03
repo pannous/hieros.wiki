@@ -64,6 +64,7 @@ GERman  *) 𓋾  Shaman⇨Sherman (Hexsher)
 	16) Hühn-man   浩 hào-men   汉 HÀN  
 	16) Arians = Ur+ian♀  
 	16) 𓂓 KA-men ⇨ KAN    ⇨ Kamenz kasax𓍙  chassen  𓍚  
+16) 𓂓 karman 𒀳 ḥaraθ ackerer
 	16) chase-men  𓍚  chassen  
 	16) 𓄣 Heart-men  ♥ ❤ ♡  F34 ↔ Khat-men 😻 ↔ Grat-men   𓄬  𓊽   𓄦   𓄧 ↔ Grät 𓄨  
 	17) gen-man  艮 Gèn  root,birth,jan=venus ♀, ...  
