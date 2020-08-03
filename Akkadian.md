@@ -190,13 +190,13 @@ RU||𒊒|re runter šub|++--
 ŠAR||𒊹|3600 Schar ⋍ [𓅩](𓅩)| schwarm ∑ sum|schwarz  
 SHE||𒊺|[𓇔](𓇔)southern barley|Schwämmer? Februar 彡巛川三山 chu shu shān 𓏅?[𓇗](𓇗) --  
 aḫu||𒋀|Achim |**[Arn](Arn)** kin brother  
-ŠEŠ||𒋀|𓌢𓏏 sister| [gyneth](Genesis) Genesis  
+ŠEŠ||[[𒋀]]|[[𓌢]]𓏏 sister| [gyneth](Genesis) Genesis  
 qarnu|[𓄌](𓄌)|𒋛|qHorn |⇔]]corner]] | ܩܪܢܐ‎ (qarnā), Ugaritic 𐎖𐎗𐎐 (qrn), Arabic قرن‎ (qarn) ker.as  
 qarnu|[𓄏](𓄏)𓂷|𒋛| finGern𓂭𓏤||𓂷𓈒𓏥 grains ⇔ carne 𓂓𓄿𓏲𓏳𓏥 eat/food  
-SI|𓄋|𒋛|σiΓ 𒈣=ship⇔𒈠| [𓏶](𓏶)[𓇬](𓇬)[𓏏](𓏏)[𓀁](𓀁) Essen| Sieden sé=ZI⇔ziegen? 𓄋ψ⇔speer?  
-būdu|𓊅|𒋞|abode Baut|brick build...  
-MURGU|[𓏠](𓏠)|𒋞|[𓏠](𓏠)! GeMauern 𓌻  
-SIG4|𓊅|𒋞 |Ziegel|𓊅6? shoulders 2?  
+SI|[[𓄋]]|𒋛|σiΓ 𒈣=ship⇔𒈠| [𓏶](𓏶)[𓇬](𓇬)[𓏏](𓏏)[𓀁](𓀁) Essen| Sieden sé=ZI⇔ziegen? 𓄋ψ⇔speer?  
+būdu|[[𓊅]]|𒋞|abode Baut|brick build...  
+MURGU|[𓏠](𓏠)|[[𒋞]]|[𓏠](𓏠)! GeMauern 𓌻  
+SIG4|[[𓊅]]|𒋞 |Ziegel|𓊅6? shoulders 2?  
 SÍK|[𓋳](𓋳)|𒋠| Zeugs| ⇔SIG4𒋞𓏠Zug!  
 šārtu|𓎛|𒋠|sHaar hair|Schär-Wolle|⇔𒊹  
 nadānu||𒋧| נָתַן‎ nāṯan| give| donner?  
