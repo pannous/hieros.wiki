@@ -1,8 +1,7 @@
 Because of the Spachbund between Sumerian and [[Akkadian]], see there
 
-[[𒆠]] [KIr](kur)  [[𒂗]] EN [[𒄀]] [GIrδ](ger)
-𒆠 KIr  𒂗 EN 𒄀 REed  
-Land of Grass/Reed Enlil/Inri [𓊹](𓊹) God! 𓇔 Adam Ries?  
+[[𒆠]] [KIr](kur)  [[𒂗]] EN [[𒄀]] [GIrδ](ger)  / REed  
+Land of Grass/Reed Enlil/Inri [𓊹](𓊹) God! [[𓇔]]  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Samarra_bowl.jpg/340px-Samarra_bowl.jpg)  
 
@@ -14,7 +13,8 @@ Sa'Mariah?
 𒂗 Sam/Sir/Meyr (Master)   
 𒄀 Reed  
 
-KI-EN-GI = Sumer 𒆠 KIr land + 𒂗 EN lord + 𒄀 GI {not gir15 see notes} 𒆠Sa 𒂗Ma 𒄀Re Sumer/Syria  
+KI-EN-GI = Sumer 𒆠 KIr land + 𒂗 EN lord + 𒄀 GI {not gir15 see notes}  
+𒆠Sa 𒂗Sam/Ma 𒄀Re Sumer/Syria  
 N-GIr [Nagar](Nagar) the Black Headed  
 
 𒆠 country, lower 𓌨, down below 𓌨| determinative &ki; after place names | KI (gi5) [32379xxx!] = cosmic (under)world (cf ABZU) earth, land, place, ground, toward 𓇾 𓇾 𓂋 𓐍 𓏏 𓊖 𓏏 𓈉 𓏏 𓏤  
