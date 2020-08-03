@@ -1,10 +1,13 @@
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Goth) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
 
+
 [𓌾](𓌾)  The syllable Ger has a couple of ([mostly related](kur)) meanings in Germanic languages, most notoriously :  
 
 𐃆 𓄢 𓊤 𓊧  个儿 [gèr](https://en.wiktionary.org/wiki/geirr) 个[[man]] 𓂙  
-```  
-GERman  *) 𓋾  Shaman⇨Sherman (Hexsher)  
+
+Tentative associations of the ethnonyms Kurd,German:
+
+  *) 𓋾  Shaman⇨Sherman (Hexsher)  
 	*) Shaman ↔ Samen ⇦ 	𓋴	S ß Γ  Sham = SUN  
 	*) Shaman ↔ Sche-men 𓆓 (Schlangen-Kulter)  
 	*) 'UR-man ⇨ 'hurman ⇨ herman ⇨ german ⇦ herb-man  
@@ -12,18 +15,19 @@ GERman  *) 𓋾  Shaman⇨Sherman (Hexsher)
 	0)  𓐍  Gyr.men see KUR (GyroSkopthCircle)  
 	1)  𓀗 Hier = Ger = Alt  
 	2)  𓌽 Ger(ste)-manen  
-	2b) Hier = holy  𓊼  
+	2b) 𓊼 Hier-man= holy   
 	3) Ja-man / Io-man  ♀ Ia/Io ♃ Gottheiten (Io-Pater=Jupiter, vIa-na=Venus)  
-	3) Jahr-men 	𓆳  
-	4) GRoß   个儿 gèr=Größ(e)  Γroß 𓋴 𓂋 𓃱 Gir(affe):groß  
-	4)  高 gāo-men = tall (Tal Thai-tanen)  
+	3) 𓆳 Jahr-men   
+	4) 𓃱 Gir-man: GRoß   个儿 gèr=Größ(e)  Γroß 𓋴 𓂋 𓃱 Gir(affe):groß  
+ 4)  𓀠 quer-man (quer=lang in egypt)  	
+4)  高 gāo-men = tall (Tal Thai-tanen)  
 	4)  哥 門 gērmen = Brothers  
 	4)  浩 hàomen haushoch hao=white  
 	4)  𓁨 hao  1.000.000  Hohei(t) (hoch,high)  C11 𓁨 ⇨ 巨大 jùdà  
 	4)  Ш sha-men  SIGMA Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ⋍ chinese  山 shen  
 	4)  Schema-Schaman   Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ⋍ chinese  山 shen  
 	4)  Shem-man	     Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ⋍ chinese  山 shen   Semite lie!  
-	4)  𓀠 quer-man (quer=lang in egypt)  
+	5)  𓀙 Karian Kurdman
 	5)  𓀙 qu-her (Kuh-herder)  qu-arier quer-man  
 	6)  𓀙 quarry (mine, prey)  qu-arier quer-man Aquarier!! ↔ Quarter, Kur 444 !!! ⇨ Qus  
 	6) 	𓎼 𓂋 gr = schweigen, grimmen (2?), gurr Engeln⇨Enten=kids: ENKEL!  
@@ -95,6 +99,7 @@ GERman  *) 𓋾  Shaman⇨Sherman (Hexsher)
 	49) Diaman(t) ↔ Giana-man  
 	*) Armenians Arme-Shubria Harminuia Harmonia ! Haymonia Hay men Ararat (Urartu, Aratta)  
 	*) Gor(ge)-mans gorge=vale-kans Taler Teller  
+* gHorse-man
 	*) gore-men = blut/red-medn  
 	*) Karmania=Karmana@Hormuz, Elam,Susanna  
 	*) CHAIR-MAN  
