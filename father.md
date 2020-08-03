@@ -7,4 +7,6 @@ The f component was consistently 'lost' amongst many branches of the alphabet:
 𒀜𒁕𒍪 [v]ad-da-zu father petrus 𐌰𐍄𐍄𐌰 Peterson 
 𒀜 𒋫 𒀸 [v]attaš 
 
+𒀊 abbe < papa
+
 Likely it was just an orthographic convention: al'pha = pha at beginning of word.
