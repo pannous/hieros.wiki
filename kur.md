@@ -19,6 +19,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER  
 
 [𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  
+[[𓀙]] [Karian](Ger) < [Kurtan](Goth) [[𒂟]] > Geros > Hieros > [[Hero]]'s [[ethnonyms]]  
 [𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير‎ [[𓅆]]  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
 [𓈊](𓈊) cird 𒆳 𐘿 ⛼ 山 三 [3](3) vs [4](4) 𓊖 𐘾 quart 四 sìr  *hrids  
