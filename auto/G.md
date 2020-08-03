@@ -11,7 +11,7 @@ gú[[𒄘]] gun2 Genick
 gu4[[𒄞]] [[cow]] GUD [[cattle]]  
 
 
-ga[[𒂵]] carry  
+GA [[𒂵]] carry, geht 𒂵𒁺 GO
 
 gù=KA[[𒅗]] 口 [[𓂋]]  
 gu7[[𒅥]] kau : eat אָכַל‎ ⇔ Kohldampf  
