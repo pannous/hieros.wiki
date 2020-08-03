@@ -1,4 +1,6 @@
-𒆠 KIr  𒂗 EN 𒄀 GIrδ  
+Because of the Spachbund between Sumerian and [[Akkadian]], see there
+
+[[𒆠]] [KIr](kur)  [[𒂗]] EN [[𒄀]] GIrδ  
 𒆠 KIr  𒂗 EN 𒄀 REed  
 Land of Grass/Reed Enlil/Inri [𓊹](𓊹) God! 𓇔 Adam Ries?  
 
