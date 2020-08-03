@@ -3,6 +3,7 @@ Saka < Massa[[getae]]
 [Saka](Saka) = शक Śaka Σάκαι Sákai Sacae 塞 *Sək Sāi  
 [Saxon](Saxen)s 
 [Sachsen](Sachsen)  
+Saka: Cossack Kosak @ Kasachstan 𒌨𒊕 KaSag = Hero (Lion-Head) Herakles Heraklion Candia  
 [Sogdiana](https://en.wikipedia.org/wiki/Sogdia) [𓋹](𓋹)   
 [Tagar](https://en.wikipedia.org/wiki/Tagar_culture) culture  
 [Tocharian](Tocharian)  
