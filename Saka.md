@@ -2,9 +2,9 @@ Saka < Massa[[getae]]
 [Saka](Saka) = Sakae [[𓐠]]𓎼𓋴𓎡𓈙 sꜣgskš !!!  
 [Saka](Saka) = शक Śaka Σάκαι Sákai Sacae 塞 *Sək Sāi  
 [Saxon](Saxen)s 
-[Sachsen](Sachsen)  
+[Sachsen](Sachsen) from [Scythia](https://en.wikipedia.org/wiki/Scythia) to [Sogdiana](https://en.wikipedia.org/wiki/Sogdia) [𓋹](𓋹)  
 Saka: Cossack Kosak @ Kasachstan [[𒌨]]𒊕 KaSag = [[Hero]]
-[Sogdiana](https://en.wikipedia.org/wiki/Sogdia) [𓋹](𓋹)   
+  
 [Tagar](https://en.wikipedia.org/wiki/Tagar_culture) culture  
 [Tocharian](Tocharian)  
 ★Thogha  
