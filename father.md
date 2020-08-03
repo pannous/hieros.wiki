@@ -10,3 +10,9 @@ The f component was consistently 'lost' amongst many branches of the alphabet:
 Likely it was just an orthographic convention: al'pha = pha at beginning of word.
 
 [[𒀊]] abbe < papa
+
+
+
+𒀜𒁕 [[𒍪]] [[𒈨]] [[𒂗]]
+Vadda thy me han.
+I am your father.
