@@ -4,7 +4,7 @@ Strong [[PIE]] root: Indo Europeans sang ritual praises towards the sun (gen)!
 𐍃𐌰𐌲𐌲𐍅𐍃 songs 唱 chàng  
 choire saýra söyle 🌣 Solo Hel-Sänger Helsinki  
 
-[𓋴 𓆓 𓂧](Chat)
+𓆓𓂧 Dice 𒅗 DUG talk [[tongue] ⇔ song = 𒊕 saĝ sagen [𓋴 𓆓 𓂧](Chat)
 
 sun ⇔ [[shara]]שָׁר ‎shar saýra  𓋴 𓎛
 sun ⇔ chandra chant cantare  
