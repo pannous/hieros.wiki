@@ -257,12 +257,12 @@ wr||𒌋|war
 ptr||𒌋|petra:stone,batterl,further  
 KIŠ|𓅐|𒆧|Geos,Gaia,Geier,Geb|earth 𓎼[𓃀](𓃀)𓃀𓀭 (mother/papa) 𒆧⋍𒌋𒋰𒌍  
 
-.ĝa [𒂷] - my (1sg sent., gen & loc)  
-.za [𒍝] -  (s) (2sg sent., gen & loc)  
-.(ps)ana [𒀀𒈾] - his/her (3sg sent., gen & loc)  
-.bi.a [𒁉𒀀] or .ba - its (3sg non-sent., gen & loc)  
+.ĝa [[𒂷]] - my (1sg sent., gen & loc)  
+.za [[𒍝]] -  (s) (2sg sent., gen & loc)  
+.(ps)ana [[𒀀]][[𒈾]] - his/her (3sg sent., gen & loc)  
+.bi.a [[𒁉]][[𒀀]] or .ba - its (3sg non-sent., gen & loc)  
 
 𒈦𒄘𒃼 Tigugar=Tigris  
 𓍿  
 
-different readings for the same sign 𓉔 House 𒋛 Si:Fill/Horn 𒂍 hEi(m)  
+different readings for the same sign 𓉔 House 𒋛 Si:Fill/Horn [[𒂍]] hEi(m)  
