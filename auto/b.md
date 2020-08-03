@@ -11,3 +11,9 @@
  bù=PÙ [[𒅤]] le'P' lip / mouth  
  bà=EŠ [[𒂠]] Barbar [ĜIR](Ger)man  
  bè=NI [[𒉌]] we / nous  
+
+[[𒀖]] AB apis a'bull 
+[[𒀊]] AB abbe < papa [[𒍪]][[𒀊]] abyss
+[[𒀳]] Arbeit  
+[[𒆍]] Bab Port
+ 
