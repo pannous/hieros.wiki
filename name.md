@@ -3,6 +3,9 @@
 𒆷𒀀𒈠𒀭  'llāma' be called   se llamo! 𒆷=NA¬  
 𒆷𒀀𒈠𒀭  'nāma'  [𒆷=NA¬](𓂜)  
 
+Hieroglyphic names are **not** suitable for language familiy identification!
+Apart from [[Phono-semantic matching]], because of lacking vowels there is just too much leeway, given a few consonants!
+
 mongolian	name нэр (ner) 𓂋𓈖  
 korean	name 	이름 	iɾɯ̽m 	ireum	𓂋 𓈖  a’REIM	++++!	民名  
 kartvelian	name	გვარი gvariⁿ 𓂋  
