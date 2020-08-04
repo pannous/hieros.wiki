@@ -85,6 +85,10 @@ sym… commun… ?
    Lady of Heaven   𓎟  𓏏  𓆗  𓊪  𓏏  𓇯  
 (k)Alith?, companion of 𓊪𓏏𓇯  
 
+"Naram-Sin, King of the four regions (of the World)"[7]
+𒀭𒈾𒊏𒄠𒀭𒂗𒍪 𒈗 𒆠𒅁𒊏𒁴 𒅈𒁀𒅎
+https://en.m.wikipedia.org/wiki/King_of_the_Four_Corners
+
 
 𓉔 𓇋𓇋 𓏏 𓇯  portal  (All⋍Air!)  
 𓉔 𓄿 𓏏 𓇯 hOrtair? ceiling⇔ciel⇔kAll ≠ parterre ≠ 𓊪𓏏[𓇯](𓇯)𓀭  
