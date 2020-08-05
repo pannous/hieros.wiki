@@ -1,6 +1,8 @@
-[𓀬](𓀬) 𒆠 KI® Kish [[cosmos]]  
+[Kish](https://en.wikipedia.org/wiki/Kish_(Sumer)) [[𒆧]]𒆠
 
 First or most important Sumerian city.
 
 "King of Kish" prestigious title came to mean:
-šar kiššatim ("King of Everything" or "King of the Universe")
+[šar kiššatim](https://en.m.wikipedia.org/wiki/King_of_the_Four_Corners) ("King of Everything" or "King of the Universe")
+
+Court cyrus [𓀬](𓀬) [[𓊖]] 𒆠 KI® Kish [[cosmos]] [[𓎟]]
