@@ -32,10 +32,10 @@ Schlitten 𓍃
 Taïr 'Tauri' Tyrants 𓋒  
 tits 𓏏𓏏[[𓂑]][[𓂒]]  𒋼𒂊𒋫𒀭 te-e-ta-an teats [[2]] Zitzen ⇔ [[𐌳]]𐌰𐌳𐌳𐌾𐌰𐌽  
 
-T | T
--|-
-TA	|	[[𒋫]]
-TAB	|	[[𒋰]]
+T | S|Translation
+-|-|-
+TA	|	[[𒋫]]|[[taur]] [[thy]]
+TAB	|	[[𒋰]]|double
 TAG	|	[[𒋳]]
 TAḪ	|	[[𒈭]]
 TAK4	|	[[𒋺]]
