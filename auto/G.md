@@ -18,6 +18,8 @@ gù=KA[[𒅗]] 口 [[𓂋]]
 gu7[[𒅥]] kau : eat אָכַל‎ ⇔ Kohldampf  
 gu6=NAG[[𒅘]] ^^ drink ⇔ 𒂊𒆪𒍣 √aqua?  
 
+[[𒃮]]𒊏 Grave 
+
 J ~ dj [[𓆓]] gur kur
 J ~ gj [[𓎼]]𓐍 ?
 J => gs [[𓋴]]
