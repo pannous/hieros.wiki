@@ -28,3 +28,6 @@ In sumerian the similar-sounding words "life" [til] and "arrow" [ti] were writte
 [Phrases](https://tatoeba.org/eng/sentences/search?query=&from=sux&to=und&page=3)
 
 𒄑 𒅅 𒍝 𒇻 close the door / Lock the door
+
+Todo: compare genders
+[[𒅎]] Der Thor, der Sturm, der Ton
