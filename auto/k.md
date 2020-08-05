@@ -9,3 +9,4 @@
  ku [[𒆪]] qva? 口 karo  
  ka [[𒅗]] kǒu 口 𓂋  
  kú/GU7 [[𒅥]] kau : eat אָכַל‎  
+ Kim [[𒁶]] [[Kin], [[com]]
