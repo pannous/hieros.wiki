@@ -10,9 +10,17 @@ gu[[𒄖]] cord ⋍ 𒁔
 gú[[𒄘]] gun2 Genick  
 gu4[[𒄞]] [[cow]] GUD [[cattle]]  
 
+[[𒄑]] ĜIŠ
 
 GA [[𒂵]] carry, geht 𒂵𒁺 GO
 
 gù=KA[[𒅗]] 口 [[𓂋]]  
 gu7[[𒅥]] kau : eat אָכַל‎ ⇔ Kohldampf  
 gu6=NAG[[𒅘]] ^^ drink ⇔ 𒂊𒆪𒍣 √aqua?  
+
+J ~ dj [[𓆓]] gur kur
+J ~ gj [[𓎼]]𓐍 ?
+J => gs [[𓋴]]
+J => [[Ĝ]] NG [[𓈖]]
+
+
