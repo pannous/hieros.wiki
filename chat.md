@@ -3,6 +3,8 @@
 [𓆓](𓆓)𓂧 quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  ⇔  Hadith    
 [[𓆓]]𓂧 diδe 𓆗𓆗 **dice** decir dictate justice  𓂧𓇓𓅱𓀁 call (to) : √dicer tratschen [𓆄](𓆄)𓆄𓆗𓆗  
 
+dice **docu**ment < [[token]] < [[tag]] > ticket <> [[tablet]]
+
 𓎡 𓄿 𓀁 𓆑 quoth : he will say, 𐍃𐌰𐌺𐌰𐌽 sagen:  
 
 𓋴 [[𓆓]] 𓂧  𐍃𐌰𐌲𐌲𐍅𐍃 Sanges	 song,singing,recitation,book ⇔ 𓆓 𓂧 𓌃  𓏥  
