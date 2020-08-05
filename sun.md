@@ -3,8 +3,9 @@
 [𓇳](𓇳)Sandra  
 [𓇳](𓇳)Xander > Indra  
 [𓇳](𓇳)𓁛	Sahara  
-[𓇳](𓇳)𓁜	Shora  
-[𓇳](𓇳)       SoRa  
+[𓇳](𓇳)𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš QED  
+[𓇳](𓇳) Sarah [[𒊓]][[𒄴]] [sa-aḫ](https://en.wiktionary.org/wiki/%F0%92%8A%93%F0%92%84%B4#Kassite)
+[𓇳](𓇳) SoRa  > solar
 
 [[𒌓]]  
 旦	dan4	DAWN  
