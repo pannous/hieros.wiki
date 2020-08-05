@@ -1,1 +1,1 @@
-[𓇓](𓇓)  
+[𓇓](𓇓)  [[sultan]] < shartan > shar zar Sargon [[𒈗]]𒁺 [[hero]]
