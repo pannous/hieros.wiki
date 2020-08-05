@@ -1,4 +1,4 @@
-In the Egyptian cosmos and geography,  
+In the Egyptian [cosmos](kish) and geography,  
 duality [𓈋](𓈋)[𓈇](𓈇)[𓅒](𓅒)  
 Trinity [𓈉](𓈉)[𓇾](𓇾)  
 4-ness [𓊖](𓊖)[𓊽](𓊽)  𓉽 𓉽 𓉽 𓉽 four posts of the sky  
@@ -85,9 +85,12 @@ sym… commun… ?
    Lady of Heaven   𓎟  𓏏  𓆗  𓊪  𓏏  𓇯  
 (k)Alith?, companion of 𓊪𓏏𓇯  
 
-"Naram-Sin, King of the four regions (of the World)"[7]
-𒀭𒈾𒊏𒄠𒀭𒂗𒍪 𒈗 𒆠𒅁𒊏𒁴 𒅈𒁀𒅎
+"Naram-Sin, King of the four regions (of the World)"[7]  
+𒀭𒈾𒊏𒄠𒀭𒂗𒍪 𒈗 𒆠𒅁𒊏𒁴 𒅈𒁀𒅎  
 https://en.m.wikipedia.org/wiki/King_of_the_Four_Corners
+
+"King of [[Kish]]" prestigious title came to mean:
+šar kiššatim ("King of Everything" or "King of the Universe")
 
 
 𓉔 𓇋𓇋 𓏏 𓇯  portal  (All⋍Air!)  
