@@ -1,6 +1,6 @@
 [Kish](https://en.wikipedia.org/wiki/Kish_(Sumer)) [[𒆧]]𒆠
 
-First or most important Sumerian city.
+First city after the flood, maybe most important Sumerian city.
 
 "[[King]] of Kish" prestigious title came to mean:  
 [šar kiššatim](https://en.m.wikipedia.org/wiki/King_of_the_Four_Corners) ("King of Everything" or "King of the Universe")
