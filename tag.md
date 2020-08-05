@@ -1,6 +1,6 @@
 tag < [[track]]
 
-[[𓏴]] tau:token:tag:tick טייג
+[[𓏴]] tau:[[token]]:tag:tick טייג
 
 [[𒌓]] Tag
 
