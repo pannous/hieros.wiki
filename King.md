@@ -1,4 +1,4 @@
-Kingship was an important [[invention]]
+Kingship was an important [[inventions]]
 
 The bureaucratic and ceremonial rules for passing kingship between generations, successor and locations were central to the formation of civilization.
 
