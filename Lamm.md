@@ -2,3 +2,7 @@
 𒇇 GUD > 𒇻 udu = [[Goat]] [[𓃶]]
 
 حَمَل‎ ḥamal Hammel Lamm [[Reverse]]
+
+Lamm < Lamb(da)
+
+[[𒉌]]𒇻 ṣal-lu slumber !
