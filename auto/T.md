@@ -56,9 +56,10 @@ TIL	|	[[𒌀]]
 TIRU	|	[[𒃲𒋼]]
 TU	|	[[𒌅]]|Thou
 TU5	|	[[𒋗𒉀]]
-TU11	|	[[𒄸]]
+TU11	|	[[𒄸]]|thight
 TU15	|	[[𒅎]]|[[Thor]]
 TU17	|	[[𒀀𒋗𒉀]]
+TUB|[[𒁾]]|tablet
 TUBAX	|	[[𒌆]]
 TUD	|	[[𒌅]]
 TUG2	|	[[𒌆]]| Tuch, textile
