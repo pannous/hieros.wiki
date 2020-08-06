@@ -1,5 +1,10 @@
 Adjectives and adverbs are not fully developed, but rather used nominatively, yet often marked with these suffixes:  
 
+
+Adjectives via suffix **-tive** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
+Adjectives via suffix **-ty** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
+Adjectives via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny  
+
 -★hearty -artig -hath -ate -[𓄣](𓄣) ♡𓄤  (chicken-heart𓄣=fearful)  affectionate  
 -tig -ty -y -𓍘𓏤 -𓏭 -𓏮 -𓇋𓇋 -ta -ed -et    𓅪⇨𓅪𓍘𓏤  ǵʰer⇨court,short  
 -ter -𓏛 -दार (-dār) -的 de -thern  
