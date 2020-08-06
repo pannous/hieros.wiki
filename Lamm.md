@@ -6,3 +6,5 @@
 Lamm < Lamb(da) < •LahmPoda
 
 [[𒉌]]𒇻 ṣal-lu slumber !
+
+𒇻 lu < 鹿 lù deer [[damm]]wild
