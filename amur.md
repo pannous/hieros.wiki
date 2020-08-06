@@ -27,6 +27,9 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 Hoe [𓍁](𓍁)  
 𓌸 𐀄 'U'=𐀄𐀈𐀫/hydro/hOE/mAU Linear B  
 
+Home<Kammer<chamber Hammer<Kummer<champsai :  
+𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]
+
 [[𒈥]][[𒊒]] marru hoe.mer 𓌸𓌻 ('Spaten')  
 [[𒍏]][[𒈥]] marru hoe.mer 𓌸𓌻 <> metal erz
 
