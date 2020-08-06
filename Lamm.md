@@ -3,6 +3,6 @@
 
 حَمَل‎ ḥamal Hammel Lamm [[Reverse]]
 
-Lamm < Lamb(da)
+Lamm < Lamb(da) < •LahmPoda
 
 [[𒉌]]𒇻 ṣal-lu slumber !
