@@ -10,12 +10,12 @@
 𓅱 𓎛 𓏲 𓌙 𓀀 𓁐 𓏥		family, kindred : роди́на **rodýna** Rudel
 
 
-𓍋 𓃀 𓏏 𓋭		(collective n.) family	√Beith √birth! bētʔab@Aramaic басы Basis<> +++
-𓍋 𓃀 𓏏 𓋭		(collective n.) family	√birth! brayat परिवार parivāra +++ perhe@Fin (מש)פּחה
-𓍋 𓃀 𓏏 𓋭		(collective n.) family	𓍋<>MES:𓄟 : משפּחה maşgala
-𓍋 𓃀 𓏏 𓋭 𓀀 𓁐 𓏥		family	el fatima? wâda انهواده < birth! 𓃀 𓏏 ^^ 𒉺𒀭𒆪𒍑 paan… ++
-𓍋 𓃀 𓏏 𓌪 𓀀 𓁐 𓏥		(collective n.) family	vs ⲍⲉⲛⲉⲁ Genea
-𓏲 𓎛 𓏲 𓏏 𓌙 𓀀 𓁐 𓏥		family, kindred	
+𓍋 𓃀 𓏏 𓋭		(collective n.) family	√Beith √birth! bētʔab@Aramaic басы Basis<> +++  
+𓍋 𓃀 𓏏 𓋭		(collective n.) family	√birth! brayat परिवार parivāra +++ perhe@Fin (מש)פּחה  
+𓍋 𓃀 𓏏 𓋭		(collective n.) family	𓍋<>MES:[[𓄟]] : משפּחה maşgala  
+𓍋 𓃀 𓏏 𓋭 𓀀 𓁐 𓏥		family	el fatima? wâda انهواده < birth! 𓃀 𓏏 ^^ 𒉺𒀭𒆪𒍑 paan… ++  
+𓍋 𓃀 𓏏 𓌪 𓀀 𓁐 𓏥		(collective n.) family	vs ⲍⲉⲛⲉⲁ Genea  
+𓏲 𓎛 𓏲 𓏏 𓌙 𓀀 𓁐 𓏥		family, kindred	  
 
 https://en.m.wiktionary.org/wiki/family#translations
 
