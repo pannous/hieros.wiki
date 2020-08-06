@@ -1,6 +1,15 @@
 [Wanderwords](wanderwords) and Kulturwords often exhibit extended matches with permutated consonants.  
 While permutations themselves can simply be genetic mutations of words, something deeper seems to go on.  
- One reason for perfectly reversed orthography might be that during the foundation period of writing the reading order of phrases and compound signs was not set in stone. Between cultures there might have been confusion between left to right and [right to left](right to left) readings.  
+ One reason for perfectly reversed orthography might be that during the foundation period of writing the reading order of phrases and compound signs was not set in stone. Between cultures there might have been confusion between left to right and [right to left](right-to-left) readings.  
+
+Notably in [[Sumerian]] the micro etymology of compound characters reads right to left, even though the general reading direction is the opposite! Of the many examples here are some:
+
+YA 𒅀 = Y+A [[𒄿]]+[[𒀀]] < MY  𒀀 mu 𒄿 y
+
+TIM 𒁴 totem with 𒈨 'me' on the right end 
+
+MAŠ2	𒈧 Dam+mas Dammwild [[deer]]  
+[[𒈗]] Legal Lugal Regent = [[𒃲]] GAL < great [[𒇽]]  LÚ Leute  : King(s), Gallier  
 
 One example c-n-b | b-n-g in  
 
