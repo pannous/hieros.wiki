@@ -29,6 +29,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [𓊖](𓊖) Gorod го́род 𓊖𓏏𓏤 ⋍ city quarters [4](4) 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [ting](Ting))  
 [𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
+[[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!
 [𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
 [𓐍](𓐍) Egyptian Letter *Kr/Cr/Chr/Scr gray/char-coal-black kara  
 [𓊖](𓊖) kaRoad 𓈎 𓄿 𓎛 𓊌 𓏥 mud-plaster ⇔ Granit?  راه‎ râh ରାସ୍ତା raster streets طِريج‎ ṭɪrij  
