@@ -28,9 +28,6 @@ Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤 (Straßen… 
 
 Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
 
-
-The second person has strong connections to "[Your](https://github.com/pannous/hieros/wiki/%F0%92%86%AA) [honor](https://en.wiktionary.org/wiki/honor#Translations) / my esteemed" ⇔ Timo deem τιμή  
-
 Later ante was simplified to 'taii/tau ⋍ to :  
 
 EG| |EN|note  
@@ -122,5 +119,7 @@ Oddity: compare Berber natta - هو  with 𓆑 φ pthn⋍s*n:  φίδιn python 
 𓏏 𓄿  der / dlar : reflexive 'that'  
 
 Next: [Interrogatives](Question) / [Reflexives](Reflexives)  
+
+The second person has strong connections to "[Your](https://github.com/pannous/hieros/wiki/%F0%92%86%AA) [honor](https://en.wiktionary.org/wiki/honor#Translations) / my esteemed" ⇔ Timo deem τιμή  German 'Anerkennung' might preserve or reflect old forms as [[𒆪]][[𒉡]]  
 
 𓆑 who/[[𒀀]][[𒉌]]/wen/wem/whose 𓊪𓍢 he/his … [[𓆑]] -sein [[𒋗]][[𒉡]] -šunu [[𒅆]][[𒈾]] -šina !  
