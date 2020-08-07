@@ -16,6 +16,9 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in  
 Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > ego Ick, Ich, wez (us,our)  
 
+In it's old reading 𓏌 nur > urn 𓏌 it reads as :  
+𓏌𓎡[[𓍢]] nurkwo > 𒀀𒈾𒆪 [[ante] Ich אָנוֹכִי‎ (ʾānôḵî) and Phoenician 𐤀𐤍𐤊‎ (ʾnk, “I”) / 𐤀𐤍𐤊𐤉‎ (ʾnky, “I”)  
+
 Astonishingly the second person is perfectly attested in [[Gothic]]: [𓎡](𓎡)𓏏𓍢 [[𐌾]]𐌿𐍄 ᵏyou two  
 
 The compound form 𓏏 𓅱 𓎡 Dich ⋍ تك tak combines t&k [𓏏](𓏏)&[𓎡](𓎡),  
