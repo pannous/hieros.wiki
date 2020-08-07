@@ -1,5 +1,5 @@
 [𓆓](𓆓)𓂧 Dice [[𒅗]] DUG talk tongue ⇔ [[song]] = [[𒊕]] saĝ sagen
-[𓆓](𓆓)𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier 
+[𓆓](𓆓)𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / [[𒆠]] 𒉈 𒈠 qí-bí-ma :
 [𓆓](𓆓)𓂧 quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  ⇔  Hadith    
 [[𓆓]]𓂧 diδe 𓆗𓆗 **dice** decir dictate justice  𓂧𓇓𓅱𓀁 call (to) : √dicer tratschen [𓆄](𓆄)𓆄𓆗𓆗  
 
