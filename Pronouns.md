@@ -6,11 +6,11 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 |----------------|-------|---------------|---------------|---------------  
 1st s. 		|[𓇋](𓇋)	|-ı͗ 	|[𓏌](𓏌)[𓎡](𓎡)[𓍢](𓍢) urkwo, 𓍢𓇋 wı͗  |I,je,ich,ego,eghwo we,wo,[𓅱](𓅱),my,me,𒈨  
 2nd s.m. 	|[𓎡](𓎡)	|-qu 	|𓏏𓍢 tu 		|you / thou,tu,Du,thou⋍cou⋍𓍿⋍[[𒍪]] zu [[𒅗]] ka [[𒆠]] kī  
-2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,thyn,Deine, 𒌆tu,  
-3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|who,phe,phis,son,sein,su[𓍢](𓍢),𒋗su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
+2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,thyn,Deine, [[𒌆]]tu,  
+3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|who,phe,phis,son,sein,su[𓍢](𓍢),[[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
 3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si,𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
 1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏤𓏤𓏤 nu 		|nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu  
-2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine, …  
+2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine, [[𒆪]][[𒉡]] τιμή …  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
 The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > ego Ick, Ich, wez (us,our)  
@@ -23,6 +23,9 @@ as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 (
 Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤 (Straßen… children…) -𒉈𒉈 (seine…)  
 
 Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
+
+
+The second person has strong connections to "[Your](https://github.com/pannous/hieros/wiki/%F0%92%86%AA) [honor](https://en.wiktionary.org/wiki/honor#Translations) / my esteemed" <> Timo deem τιμή
 
 Later ante was simplified to 'taii/tau ⋍ to :  
 
