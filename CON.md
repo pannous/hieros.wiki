@@ -11,6 +11,7 @@ SYS [zusammen](zusammen)
 SUM [Numbers](Numbers) ∑  shín 十 shén 什 10 = X χin [add](add)  
 CENTER 𓏶 中 zhong centipede = cenpod𓊃𓊪𓅮 ZOON ζωή 虫 chóng  
 Gyn [gene](gene) 根 gēn 产	chan3 源 yuan2 [1](1)  
+Gim [[𒁶]] KIN [[𒆠]]𒈠 KIM   
 gēn 和 hé hé ⇔ [GEHEN](GEHEN) / [GOTO](GOTO)  
 gen1 跟=根	GEHN GEN CON	to follow/to go with/heel/with/and 赓	geng1	GOING	continue  
 can1/shen1	参	∑ CON	take part in/participate/join/attend/to join/unequal/varied/irregular/to counsel/ ginseng  
