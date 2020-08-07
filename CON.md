@@ -1,17 +1,17 @@
 CON megaroot reprezented as 𓎛𓈖𓂝 and [𓊃](𓊃) / [𓍿](𓍿) in Egyptian  
 [CONCHA](cowry) 🐚𓆩 The Linear Pottery Culture worked them into belt buckles (ζώνη,ζώννυ)  
-KIN [[𒆠]]𒈠 KIM [[𒄯]] KÍN  [[same]]; corresponding (to one another); like (one another)  [[comme]] 
+[[KIN]] [[𒆠]]𒈠 KIM [[𒄯]] KÍN  [[same]]; corresponding (to one another); like (one another)  [[comme]] 
 SYN 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
 Xûn 血 хаан къан qan кан kan gan goni gunî خوێن‎ xwén  xwîn @[Kurdish](Kurdish)  
-TWIN 𓌢 [2](2) 𒄷𒄭 dāmu ደም däm adam דָּם‎ dam vs արյուն aryun 𐎄𐎎 d-m dame [don](don)  
+[[TWIN]] [[𓌢]] [2](2) 𒄷𒄭 dāmu ደም däm adam דָּם‎ dam vs արյուն aryun 𐎄𐎎 d-m dame [don](don)  
 CHAIN ZONE [𓊃](𓊃) 串  
 COMMON commune most  
 SYM  
 SYS [zusammen](zusammen)  
 SUM [Numbers](Numbers) ∑  shín 十 shén 什 10 = X χin [add](add)  
 CENTER 𓏶 中 zhong centipede = cenpod𓊃𓊪𓅮 ZOON ζωή 虫 chóng  
-QIN 亲 qin 心 XIN 血 xiěn/xuèn хун xun хан han [GENE](gene) > [young](young) 
-Gyn [gene](gene) 根 gēn 产	chan3 源 yuan2 [1](1)  
+QIN 亲 qin 心 XIN 血 xiěn/xuèn хун xun хан han  
+[GENE](gene) > [young](young) Gyn [gene](gene) 𒃶 GAN / KAN [[kin]] 根 gēn 产	chan3 源 yuan2 [1](1)  
 Gim [[𒁶]] 
 gēn 和 hé hé ⇔ [GEHEN](GEHEN) / [GOTO](GOTO)  
 gen1 跟=根	GEHN GEN CON	to follow/to go with/heel/with/and 赓	geng1	GOING	continue  
@@ -20,15 +20,17 @@ gǒng 廾	(two hands)	↔弓?
 gong4 共	CON	 all together/in while/to share/common/general/together  
 JOIN junction  
 jie1	接	JOIN  
-jia1	3663	枷	chain	cangue (Kragenfessel)  
-1362	辑	ji2	ji∑ J+ Y+	gather up/collect/edit/compile  
-3572	暨	ji4	J+	and/reach to/the end  
-10	儿	2	er ji	ér ir⋍ji3 JI=J+I 丿丨=> [gir](gir) [and](and)  
+jia1	枷	chain	cangue (Kragenfessel)  
+ji2	辑	ji∑ J+ Y+	gather up/collect/edit/compile  
+ji4	暨	ji4	J+	and/reach to/the end  
+ji	儿	2	er ji	ér ir⋍ji3 JI=J+I 丿丨=> [gir](gir) [and](and)==[[or]]    
+
 cong2	丛 ∑	cluster/collection/collection of books/thicket cong 从	[2](2)  
 chuan4 串		CHAIN 串 !! > CON	string together/mix up/conspire/connect/[count]/string  
 chang2 常		CON…	constant/common/general/always/ever/often/frequently/  
 Hen 𓎛𓈖𓂝 'Hand' 和 hé [and](and)  
 han2	含 HEN < CON 含  
+han2 涵	∑HEN	contain  
 hun1	婚 HEN < CON, HUN 💑 'honey'  
 hun2/hun4 混		hun:con…	confuse/dirty/mix/get along/thoughtless  
 hui4	汇	RE-  hun:con … ??	remit/to converge (of rivers)/to exchange, class/collection  
@@ -37,7 +39,6 @@ zhong4 仲		Zhøñior zhòng⋍second	2nd in seniority ⇔ [center](Center) [2](
 xun2 循	Con ∑	to follow/to adhere to/to abide by  
 tong2 同		TO/CON	TO/CON/SAM/same/like/similar/together/alike/with  
 tian1 添		Tian > ton/con	to add/to increase/to replenish  
-han2 涵	∑HEN	contain  
 cong1 囱 chimney ...?  
 zai4 再	Zai#2 second	again/once more/re-/second/another	RE: 冉 rǎn  
 second 乙 (⺄, 乚 ⺃) 2  
