@@ -17,7 +17,7 @@ We postulate that [[KUR]][[TAN]] was a prominent [[PIE]] ethnonym and all the fo
 
 𓐍𓂧𓊛 [North](north) ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
 
-[Kurd](https://en.wikipedia.org/wiki/Kurds) | 𓐍𓏏𓍔𓄿𓌙 [[𒄩]][[𒋾]] ḫatti⋍[Hittite](https://en.wikipedia.org/wiki/Hittites) | 𓅻[[Goth]] | Ghat |  [Gudea](https://en.wikipedia.org/wiki/Gudea) | [Gutes](https://en.wikipedia.org/wiki/Gutian_people)| [Kassite](https://en.wikipedia.org/wiki/Kassites) | Kel[ten](tan) | [Celts](https://en.wikipedia.org/wiki/Celts) |  [Gauls](https://en.wikipedia.org/wiki/Gauls) and the tiny diaspora of [Geats](https://en.wikipedia.org/wiki/Geats) 
+[Kurd](https://en.wikipedia.org/wiki/Kurds) | 𓐍𓏏𓍔𓄿𓌙 [[𒄩]][[𒋾]] ḫatti⋍[Hittite](https://en.wikipedia.org/wiki/Hittites) | [CARIAN](https://en.wikipedia.org/wiki/Carians) | 𓅻[[Goth]] | Ghat |  [Gudea](https://en.wikipedia.org/wiki/Gudea) | [Gutes](https://en.wikipedia.org/wiki/Gutian_people)| [Kassite](https://en.wikipedia.org/wiki/Kassites) | Kel[ten](tan) | [Celts](https://en.wikipedia.org/wiki/Celts) |  [Gauls](https://en.wikipedia.org/wiki/Gauls) and the tiny diaspora of [Geats](https://en.wikipedia.org/wiki/Geats) 
 
 Notably Most of them have origins in the mountainous regions around [[Sumer]].  
 
