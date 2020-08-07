@@ -1,5 +1,8 @@
 [mb](mb) [𓅱](𓅱)[𓅓](𓅓)  
 
+𒉿 P/B/W   ⇔ [MW](ambi) [[𒈨]][[𒀀]]  
+𒉿 B < pi π : [[lip]]'/mouth! 
+
 Most ambivalent character: 𓅓 "baromfi"@Hungarian  
 
 𓂋 𓏠 𓈖 𓂢 𓈇||side, half| [ambi](ambi)ent 面/边 mian/bian  
