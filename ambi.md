@@ -1,6 +1,6 @@
 [mb](mb) [𓅱](𓅱)[𓅓](𓅓)  
 
-𒉿 P/B/W   ⇔ [MW](ambi) [[𒈨]][[𒀀]]  
+𒉿 P/B/W   ⇔ [MW](ambi) [[𒈨]][[𒑱]][[𒀀]]  
 𒉿 B < pi π : [[lip]]'/mouth! 
 
 Most ambivalent character: 𓅓 "baromfi"@Hungarian  
