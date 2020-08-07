@@ -1,2 +1,2 @@
 [𓄿](𓄿)  
-elusive plural
+elusive plural  

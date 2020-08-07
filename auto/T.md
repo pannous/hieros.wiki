@@ -32,55 +32,55 @@ Schlitten 𓍃
 Taïr 'Tauri' Tyrants 𓋒  
 tits 𓏏𓏏[[𓂑]][[𓂒]]  𒋼𒂊𒋫𒀭 te-e-ta-an teats [[2]] Zitzen ⇔ [[𐌳]]𐌰𐌳𐌳𐌾𐌰𐌽  
 
-T | S|Translation
--|-|-
-TA	|	[[𒋫]]|[[taur]] [[thy]]
-TAB	|	[[𒋰]]|double
-TAG	|	[[𒋳]]| touch,attack
-TIBIR	|	[[𒋳]]
-TAḪ	|	[[𒈭]]
-TAK4	|	[[𒋺]]
-TAL	|	[[𒊑]]|three[[3]]
-TAL2	|	[[𒉿]]
-TAR	|	[[𒋻]]|[[Terminal]]
-TAR2	|	[[𒁯]]
-TE	|	[[𒋼]]|[[tag]]
-TE8	|	[[𒀉]]
-TER	|	[[𒌁]]|tree(s)
-TIR	|	[[𒌁]]
-TI	|	[[𒋾]]|[[𓋹]]Tink
-TI2	|	[[𒎗]]
-TIDNIM	|	[[𒊎]]
-TIGI2	|	[[𒈜𒁆]]
-TIL	|	[[𒌀]]
-TIRU	|	[[𒃲𒋼]]
-TU	|	[[𒌅]]|Thou
-TU5	|	[[𒋗𒉀]]
-TU11	|	[[𒄸]]|thight
-TU15	|	[[𒅎]]|[[Thor]]
-TU17	|	[[𒀀𒋗𒉀]]
-TUB|[[𒁾]]|tablet
-TUBAX	|	[[𒌆]]
-TUD	|	[[𒌅]]
-TUG2	|	[[𒌆]]| Tuch, textile
-TUḪ	|	[[𒂃]]
-TUG	|	[[𒌇]]
-TUK	|	[[𒌇]]
-TUKU	|	[[𒌇]]
-TUKU4	|	[[𒇧]]
-TUKU5	|	[[𒋳]]
-TUKUL	|	[[𒆪]]|[[Dich]]
-TUKUR	|	[[𒆸]]
-TUKUR2	|	[[𒆁]]
-TUKUR3	|	[[𒆈]]
-TUM	|	[[𒌈]]|[[demi]]
-TUM2	|	[[𒁺]]
-TUM3	|	[[𒉐]]
-TUM9	|	[[𒅎]]|Sturm
-TUM12	|	[[𒌅]]
-TUN3	|	[[𒂅]]|[[don]]
-TUR	|	[[𒌉]]
-TUR3	|	[[𒉣𒇬]]
-TUR8	|	[[𒁍]]
-TUŠ	|	[[𒆪]]
-TUŠE	|	[[𒀀𒁺]]
+T | S|Translation  
+-|-|-  
+TA	|	[[𒋫]]|[[taur]] [[thy]]  
+TAB	|	[[𒋰]]|double  
+TAG	|	[[𒋳]]| touch,attack  
+TIBIR	|	[[𒋳]]  
+TAḪ	|	[[𒈭]]  
+TAK4	|	[[𒋺]]  
+TAL	|	[[𒊑]]|three[[3]]  
+TAL2	|	[[𒉿]]  
+TAR	|	[[𒋻]]|[[Terminal]]  
+TAR2	|	[[𒁯]]  
+TE	|	[[𒋼]]|[[tag]]  
+TE8	|	[[𒀉]]  
+TER	|	[[𒌁]]|tree(s)  
+TIR	|	[[𒌁]]  
+TI	|	[[𒋾]]|[[𓋹]]Tink  
+TI2	|	[[𒎗]]  
+TIDNIM	|	[[𒊎]]  
+TIGI2	|	[[𒈜𒁆]]  
+TIL	|	[[𒌀]]  
+TIRU	|	[[𒃲𒋼]]  
+TU	|	[[𒌅]]|Thou  
+TU5	|	[[𒋗𒉀]]  
+TU11	|	[[𒄸]]|thight  
+TU15	|	[[𒅎]]|[[Thor]]  
+TU17	|	[[𒀀𒋗𒉀]]  
+TUB|[[𒁾]]|tablet  
+TUBAX	|	[[𒌆]]  
+TUD	|	[[𒌅]]  
+TUG2	|	[[𒌆]]| Tuch, textile  
+TUḪ	|	[[𒂃]]  
+TUG	|	[[𒌇]]  
+TUK	|	[[𒌇]]  
+TUKU	|	[[𒌇]]  
+TUKU4	|	[[𒇧]]  
+TUKU5	|	[[𒋳]]  
+TUKUL	|	[[𒆪]]|[[Dich]]  
+TUKUR	|	[[𒆸]]  
+TUKUR2	|	[[𒆁]]  
+TUKUR3	|	[[𒆈]]  
+TUM	|	[[𒌈]]|[[demi]]  
+TUM2	|	[[𒁺]]  
+TUM3	|	[[𒉐]]  
+TUM9	|	[[𒅎]]|Sturm  
+TUM12	|	[[𒌅]]  
+TUN3	|	[[𒂅]]|[[don]]  
+TUR	|	[[𒌉]]  
+TUR3	|	[[𒉣𒇬]]  
+TUR8	|	[[𒁍]]  
+TUŠ	|	[[𒆪]]  
+TUŠE	|	[[𒀀𒁺]]  

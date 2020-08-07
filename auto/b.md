@@ -14,7 +14,7 @@
 
 [[𒀖]] AB apis a'bull  
 [[𒀊]] AB abbe < papa [[𒍪]][[𒀊]] abyss  
-[[𒌈]] IB : hip
+[[𒌈]] IB : hip  
 [[𒀳]] Arbeit  
-[[𒆍]] Bab Port <> Beith  
-[[𒂦]] BAD [[𓊅]] Baut battlements < 𒔁	
+[[𒆍]] Bab Port ⇔ Beith  
+[[𒂦]] BAD [[𓊅]] Baut battlements < 𒔁  

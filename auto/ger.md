@@ -5,7 +5,7 @@
 
 𐃆 𓄢 𓊤 𓊧  个儿 [gèr](https://en.wiktionary.org/wiki/geirr) 个[[man]] 𓂙  
 
-Tentative associations of the ethnonyms Kurd,German:
+Tentative associations of the ethnonyms Kurd,German:  
 
 1.) 𓋾  Shaman⇨Sherman (Hexsher)  
 2) Shaman ↔ Samen ⇦ 	𓋴	S ß Γ  Sham = SUN  
@@ -15,11 +15,11 @@ Tentative associations of the ethnonyms Kurd,German:
 	0)  𓐍  Gyr.men see KUR (GyroSkopthCircle)  
 	1)  𓀗 Hier = Ger = Alt  
 	2)  𓌽 Ger(ste)-manen  
-	2b) 𓊼 Hier-man= holy   
+	2b) 𓊼 Hier-man= holy  
 	3) Ja-man / Io-man  ♀ Ia/Io ♃ Gottheiten (Io-Pater=Jupiter, vIa-na=Venus)  
-	3) 𓆳 Jahr-men   
+	3) 𓆳 Jahr-men  
 	4) 𓃱 Gir-man: GRoß   个儿 gèr=Größ(e)  Γroß 𓋴 𓂋 𓃱 Gir(affe):groß  
- 4)  𓀠 quer-man (quer=lang in egypt)  	
+ 4)  𓀠 quer-man (quer=lang in egypt)  
 4)  高 gāo-men = tall (Tal Thai-tanen)  
 	4)  哥 門 gērmen = Brothers  
 	4)  浩 hàomen haushoch hao=white  
@@ -27,7 +27,7 @@ Tentative associations of the ethnonyms Kurd,German:
 	4)  Ш sha-men  SIGMA Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ⋍ chinese  山 shen  
 	4)  Schema-Schaman   Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ⋍ chinese  山 shen  
 	4)  Shem-man	     Σ ↔ COPTIC SHEI Ϣ kyrillic sha Ш ⋍ chinese  山 shen   Semite lie!  
-	5)  𓀙 Karian Kurdman
+	5)  𓀙 Karian Kurdman  
 	5)  𓀙 qu-her (Kuh-herder)  qu-arier quer-man  
 	6)  𓀙 quarry (mine, prey)  qu-arier quer-man Aquarier!! ↔ Quarter, Kur 444 !!! ⇨ Qus  
 	6) 	𓎼 𓂋 gr = schweigen, grimmen (2?), gurr Engeln⇨Enten=kids: ENKEL!  
@@ -68,7 +68,7 @@ Tentative associations of the ethnonyms Kurd,German:
 	16) Hühn-man   浩 hào-men   汉 HÀN  
 	16) Arians = Ur+ian♀  
 	16) 𓂓 KA-men ⇨ KAN    ⇨ Kamenz kasax𓍙  chassen  𓍚  
-16) 𓂓 karman 𒀳 ḥaraθ ackerer
+16) 𓂓 karman 𒀳 ḥaraθ ackerer  
 	16) chase-men  𓍚  chassen  
 	16) 𓄣 Heart-men  ♥ ❤ ♡  F34 ↔ Khat-men 😻 ↔ Grat-men   𓄬  𓊽   𓄦   𓄧 ↔ Grät 𓄨  
 	17) gen-man  艮 Gèn  root,birth,jan=venus ♀, ...  
@@ -99,7 +99,7 @@ Tentative associations of the ethnonyms Kurd,German:
 	49) Diaman(t) ↔ Giana-man  
 	*) Armenians Arme-Shubria Harminuia Harmonia ! Haymonia Hay men Ararat (Urartu, Aratta)  
 	*) Gor(ge)-mans gorge=vale-kans Taler Teller  
-* gHorse-man
+* gHorse-man  
 	*) gore-men = blut/red-medn  
 	*) Karmania=Karmana@Hormuz, Elam,Susanna  
 	*) CHAIR-MAN  
@@ -119,4 +119,4 @@ Tentative associations of the ethnonyms Kurd,German:
 ```  
 Because of the abundant causative prefix [[ge]], the root of ger can even be more complicated.  
 
-[[Goth]]-man 𓄱 𓄰 𓃒 𓃾𓃿𓄀 GU4 𒄞 cow GUD cattle 𓈞𓏏𓏯 cattle 𓃾 𓈞𓏏𓄰 ⇔ kettle 𓈞 𓋩𓏤𓃒𓏥 cattle ⇔ Kette 𓋩𓋧 
+[[Goth]]-man 𓄱 𓄰 𓃒 𓃾𓃿𓄀 GU4 𒄞 cow GUD cattle 𓈞𓏏𓏯 cattle 𓃾 𓈞𓏏𓄰 ⇔ kettle 𓈞 𓋩𓏤𓃒𓏥 cattle ⇔ Kette 𓋩𓋧  

@@ -1,10 +1,10 @@
 [[𓀗]] Hiero (old man [[senior]])  
 [𓀘](𓀘)  Hero  
 [[𓀙]]	Arier  
-[[𓄿]] Aarier
-[[𓄿]] 𒄩𒀀𒊏𒀸 ḫāras eagle ⇔ horus [[𓅃]]
-[[𓄿]] h₃érō (“eagle, large bird”)
-[[𓀪]] [[Ger]]os at [cir][kur]cus
+[[𓄿]] Aarier  
+[[𓄿]] 𒄩𒀀𒊏𒀸 ḫāras eagle ⇔ horus [[𓅃]]  
+[[𓄿]] h₃érō (“eagle, large bird”)  
+[[𓀪]] [[Ger]]os at [cir][kur]cus  
 
 "Tamer of two beasts" 𓀪 𓀫 𓀬 [[Tyrant]]  𒌨[[𒊕]] hur-saĝ Lion-Sager [[saxa]]  
 

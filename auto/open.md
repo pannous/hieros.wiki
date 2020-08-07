@@ -1,7 +1,7 @@
 [𓍏](𓍏)  ⲁⲟⲩⲱⲛ ouphvn open +++  
 𓅱 𓊪 [[𓄋]]||open|upen = open / cui.open ++  
 𓄋 𓊪 𓏴||open, open up, inaugurate, part, separate, divide, judge, discern, distinguish, take|  
-[[𒀊]] ab opening
+[[𒀊]] ab opening  
 𓃹 𓉿||open up| hoppen obun(ny) ++  
 𓃹 𓈖 𓉿 𓂡||open, open up, rip open|'oppen  
 𓈌 𓅡||open ⋍| !  
