@@ -28,10 +28,10 @@ Hoe [𓍁](𓍁)
 𓌸 𐀄 'U'=𐀄𐀈𐀫/hydro/hOE/mAU Linear B  
 
 Home<Kammer<chamber Hammer<Kummer<champsai :  
-𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]
+𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  
 
 [[𒈥]][[𒊒]] marru hoe.mer 𓌸𓌻 ('Spaten')  
-[[𒍏]][[𒈥]] marru hoe.mer 𓌸𓌻 <> metal erz
+[[𒍏]][[𒈥]] marru hoe.mer 𓌸𓌻 ⇔ metal erz  
 
 𓌹[𓌸](𓌸)[𓌻](𓌻) 'mir 𓍁 مِحْرَاث‎ miḥrāṯ = plow vs  
 𓌹[𓌸](𓌸)[𓌻](𓌻) phil 𓍁 plow plough плуг plug phallus [𓂸](𓂸)[𓂺](𓂺)[𓂹](𓂹)  

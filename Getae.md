@@ -13,17 +13,17 @@ http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.h
    Herodotes citation needed  
 
 
-We postulate that [[KUR]][[TAN]] KUR[[KAN]] KUR[[MAN]] was a prominent [[PIE]] ethnonym and all the following ethnics are an echo of this [[ethnonym]] and are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [PIE](PIE):
+We postulate that [[KUR]][[TAN]] KUR[[KAN]] KUR[[MAN]] was a prominent [[PIE]] ethnonym and all the following ethnics are an echo of this [[ethnonym]] and are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [PIE](PIE):  
 
 𓐍𓂧𓊛 [North](north) ⋍ **Kurd** => specific ethnonyms of many more or less related PIE 'northeners':  
 
-[Kurd](https://en.wikipedia.org/wiki/Kurds) | 𓐍𓏏𓍔𓄿𓌙 [[𒄩]][[𒋾]] ḫatti⋍[Hittite](https://en.wikipedia.org/wiki/Hittites) | [CARIAN](https://en.wikipedia.org/wiki/Carians) | KRK greek| Cretans |𓅻[[Goth]] | Ghat |  [Gudea](https://en.wikipedia.org/wiki/Gudea) | [Gutes](https://en.wikipedia.org/wiki/Gutian_people)| [Kassite](https://en.wikipedia.org/wiki/Kassites) | Kel[ten](tan) | [Celts](https://en.wikipedia.org/wiki/Celts) |  [Gauls](https://en.wikipedia.org/wiki/Gauls) and the tiny diaspora of [Geats](https://en.wikipedia.org/wiki/Geats) 
+[Kurd](https://en.wikipedia.org/wiki/Kurds) | 𓐍𓏏𓍔𓄿𓌙 [[𒄩]][[𒋾]] ḫatti⋍[Hittite](https://en.wikipedia.org/wiki/Hittites) | [CARIAN](https://en.wikipedia.org/wiki/Carians) | KRK greek| Cretans |𓅻[[Goth]] | Ghat |  [Gudea](https://en.wikipedia.org/wiki/Gudea) | [Gutes](https://en.wikipedia.org/wiki/Gutian_people)| [Kassite](https://en.wikipedia.org/wiki/Kassites) | Kel[ten](tan) | [Celts](https://en.wikipedia.org/wiki/Celts) |  [Gauls](https://en.wikipedia.org/wiki/Gauls) and the tiny diaspora of [Geats](https://en.wikipedia.org/wiki/Geats)  
 
-Herodotus recorded that Carians themselves believed to be aborigines of Caria but they were also, by general consensus of ancient sources, a maritime people before being gradually pushed inland.[5] Plutarch mentions the Carians as being referred to as "cocks" by the Persians on account of their wearing crests on their helmets;
+Herodotus recorded that Carians themselves believed to be aborigines of Caria but they were also, by general consensus of ancient sources, a maritime people before being gradually pushed inland.[5] Plutarch mentions the Carians as being referred to as "cocks" by the Persians on account of their wearing crests on their helmets;  
 
 Notably Most of them have origins in the mountainous regions around [[Sumer]].  
 
-Several [Kassite](https://en.wikipedia.org/wiki/Kassites) leaders may have borne Indo-European names, and they may have had an Indo-European elite similar to the Mitanni 
+Several [Kassite](https://en.wikipedia.org/wiki/Kassites) leaders may have borne Indo-European names, and they may have had an Indo-European elite similar to the Mitanni  
 
 𓐍𓏏𓍔𓄿𓌙 [[𒄩]]𒋾 ḫatti חִתִּי‎ (ḫītī)  ხეთი (xeti) @ Anatolia Hattia Hittites [[𓄂]]  
 Hittites = 𒉈𒅆𒇷 nešili @ Nesa Cilici Nysa (Dionysos) [[nagar]] Nathal?  

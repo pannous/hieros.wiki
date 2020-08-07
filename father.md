@@ -1,18 +1,18 @@
 𓇋𓏏𓆑 father (like feather/python) > attav UTU [[𒌓]] (sic)  
-𓊪𓏏[[𓇯]] Father Petrus = Saint Peter, sky father
+𓊪𓏏[[𓇯]] Father Petrus = Saint Peter, sky father  
 
-The f component was consistently 'lost' amongst many branches of the alphabet:
+The f component was consistently 'lost' amongst many branches of the alphabet:  
 
-𒀜 𒁕 𒀸 [v]ad-da-aš father ἄττα (átta), Gothic 𐌰𐍄𐍄𐌰 
+𒀜 𒁕 𒀸 [v]ad-da-aš father ἄττα (átta), Gothic 𐌰𐍄𐍄𐌰  
 𒀜𒁕𒍪 [v]ad-da-zu father petrus 𐌰𐍄𐍄𐌰 Peterson  
-𒀜 𒋫 𒀸 [v]attaš 
+𒀜 𒋫 𒀸 [v]attaš  
 
-Likely it was just an orthographic convention: al'pha = pha at beginning of word.
+Likely it was just an orthographic convention: al'pha = pha at beginning of word.  
 
-[[𒀊]] abbe < papa
+[[𒀊]] abbe < papa  
 
 
 
-𒀜𒁕 [[𒍪]] [[𒈨]] [[𒂗]]
-Vadda thy me han.
-I am your father.
+𒀜𒁕 [[𒍪]] [[𒈨]] [[𒂗]]  
+Vadda thy me han.  
+I am your father.  

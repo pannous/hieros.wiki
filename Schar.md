@@ -1,1 +1,1 @@
-Schwall GVAL 𓅪𓅫 GWøR [[𓅨]]𓅩 Schar [[𒊸]] 
+Schwall GVAL 𓅪𓅫 GWøR [[𓅨]]𓅩 Schar [[𒊸]]  

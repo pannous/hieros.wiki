@@ -87,10 +87,10 @@ sym… commun… ?
 
 "Naram-Sin, King of the four regions (of the World)"[7]  
 𒀭𒈾𒊏𒄠𒀭𒂗𒍪 𒈗 𒆠𒅁𒊏𒁴 𒅈𒁀𒅎  
-https://en.m.wikipedia.org/wiki/King_of_the_Four_Corners
+https://en.m.wikipedia.org/wiki/King_of_the_Four_Corners  
 
-"King of [[Kish]]" prestigious title came to mean:
-šar kiššatim ("King of Everything" or "King of the Universe")
+"King of [[Kish]]" prestigious title came to mean:  
+šar kiššatim ("King of Everything" or "King of the Universe")  
 
 
 𓉔 𓇋𓇋 𓏏 𓇯  portal  (All⋍Air!)  

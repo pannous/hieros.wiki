@@ -14,7 +14,7 @@ The coherence of signs, meaning and 'cognate' sounds is striking, but if nothing
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger-signs) | comment |  
 |-----|--|--|-------|  
-a|[𓄿](𓄿)|Aar|[Air](Air) al'pha[𓃾](𓃾) earn=ea[gle](gul)
+a|[𓄿](𓄿)|Aar|[Air](Air) al'pha[𓃾](𓃾) earn=ea[gle](gul)  
 A|[𓂝](𓂝)|Arm|á 𒀉 PIE *h₂erm haraṇa (hand)  A&O𓂣דראע𐤂 अस aṃs dharma  etc  
 b|[𓃀](𓃀)|Bein|پَا 𒉽𒄬pap-half/pa-demi/ƥođ/ƥleɠ𓂾jambone𓄹𓄻 [𓋁](𓋁)  𒁇bar/par 𒈦ban  
 c|[𓍿](𓍿)|Ceh Z𓊃S𓋴| ⵛappa[𓏘](𓏘)[𓎡](𓎡)𓍿 TS/ST  ⵛ toe Tau? 𒄑  
@@ -68,11 +68,11 @@ In some cases both approaches seem legitimate, in others it seems more natural t
 
 * 𓍋[𓃀](𓃀)[𓏲](𓏲)[𓄛](𓄛)[𓏪](𓏪) L'Ban[ther](𓄛)  
 * 𓍋𓃀𓅱𓃰 El'Phan(ter)  
-* 𓍋𓃀𓏲𓃮 El Panther 
+* 𓍋𓃀𓏲𓃮 El Panther  
 
 
-Through contract with demotic priests, medieval Arabian scholars Al-Idrisi (Anwar: 100f) and Al-Qalqashandi (Subh 3: 20) knew that the ancient Egyptians, whom they call al-qibt al-awal, had 32 to 36 letters in their alphabet. They both referred also to the fact that Coptic was linked to the ancient Egyptian language by calling the latter al-qibitiyah al-ula (the First Coptic). Source: [ancient-egypt-in-medieval-arabic-writings](https://www.pdfdrive.com/egyptology-the-missing-millennium-ancient-egypt-in-medieval-arabic-writings-d167831329.html)
+Through contract with demotic priests, medieval Arabian scholars Al-Idrisi (Anwar: 100f) and Al-Qalqashandi (Subh 3: 20) knew that the ancient Egyptians, whom they call al-qibt al-awal, had 32 to 36 letters in their alphabet. They both referred also to the fact that Coptic was linked to the ancient Egyptian language by calling the latter al-qibitiyah al-ula (the First Coptic). Source: [ancient-egypt-in-medieval-arabic-writings](https://www.pdfdrive.com/egyptology-the-missing-millennium-ancient-egypt-in-medieval-arabic-writings-d167831329.html)  
 
 
 
-Signs which appear outside their deterministic context and are thus used as letters or syllables are listed in the [[extended alphabet]].
+Signs which appear outside their deterministic context and are thus used as letters or syllables are listed in the [[extended alphabet]].  

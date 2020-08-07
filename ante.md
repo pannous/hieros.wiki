@@ -11,11 +11,11 @@ AT < [[𒀜]] ANTE < [[CONTRA]]
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: имѣти iměti 𓈖 𓏏  
 𓈖 𓏏 ante ⋍ iměti ⋍ nmte ⋍ имт ⋍𓈖 𓏏  
 
-The exact function (and marine involuntary rebus pun 𓈖~𒈾) is used in Akkadian:
+The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akkadian:  
 
 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ (ʾānôḵî) and Phoenician 𐤀𐤍𐤊‎ (ʾnk, “I”) / 𐤀𐤍𐤊𐤉‎ (ʾnky, “I”)  
-𒁹𒆪 Ego Ich icke anaku 𒂷𒂊 ĝá-e
-𒆪𒉡 Thine (icke-not)
+𒁹𒆪 Ego Ich icke anaku 𒂷𒂊 ĝá-e  
+𒆪𒉡 Thine (icke-not)  
 
 
 ubiquitous prefix later in [[gothic]]:  

@@ -1,9 +1,9 @@
-Kingship was an important [[inventions]]
+Kingship was an important [[inventions]]  
 
-The bureaucratic and ceremonial rules for passing kingship between generations, successor and locations were central to the formation of civilization.
+The bureaucratic and ceremonial rules for passing kingship between generations, successor and locations were central to the formation of civilization.  
 
-Early names for this title are:
+Early names for this title are:  
 
-Šar Shar shartan [[sultan]], reflected in [[zar]], xerces and caesar
+Šar Shar shartan [[sultan]], reflected in [[zar]], xerces and caesar  
 
-See [[Kish]]
+See [[Kish]]  

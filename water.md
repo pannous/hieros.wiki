@@ -2,7 +2,7 @@ WATER roots (continuum)
 
 See [𓈗](𓈗) for egyptian variants  
 
-[[𒀀]]𒀀𒋻 µwater 𓈗
+[[𒀀]]𒀀𒋻 µwater 𓈗  
 𒀀𒇉 •iter 𓇋 𓏏 𓂋 𓈘 water (sic)  
 
 𓏲 𓂧 𓎛 𓀜 wa[tern](3) (pour out, pour off) [𓏂](𓏂) 𓈗  

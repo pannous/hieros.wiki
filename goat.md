@@ -3,8 +3,8 @@
 羔着 gāo-zhao1/zhao2/zhe/zhu4/zhuo2 koza Geiß-zoon [𓋹](𓋹) 翔  
 羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]]  Semitic *gadi̯! OK++  haedus <?> hēcen hoekijn  
 
-Goat < [[kurd]] karitsa خَرُوف‎ ḵarūf gwidr 𐍅𐌹𐌸𐍂𐌿𐍃 wiþrus widder
-Goat <> [[Lamm]] Lämmer 𐎛𐎎𐎗 ỉmr
+Goat < [[kurd]] karitsa خَرُوف‎ ḵarūf gwidr 𐍅𐌹𐌸𐍂𐌿𐍃 wiþrus widder  
+Goat ⇔ [[Lamm]] Lämmer 𐎛𐎎𐎗 ỉmr  
 
 羊 yáng [[𓃶]] αἶγες 𓃶𓋩𓋹 ankh  
 羊着 yáng-zhao1/zhao2/zhe/zhu4/zhuo2  enzu 𒍚 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز‎ ʿnz <?> *h2eǵ hēcen  

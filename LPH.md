@@ -4,7 +4,7 @@
 
 Veda's formula  
 
-[[𒇻]]𒌒𒂁 lu-ub-luṭ lebet lebte [[𓃶]] live 𓋹
-𒇻𒍑𒅆𒈠 lu-uš-lim-ma laissalamme: let me be well
+[[𒇻]]𒌒𒂁 lu-ub-luṭ lebet lebte [[𓃶]] live 𓋹  
+𒇻𒍑𒅆𒈠 lu-uš-lim-ma laissalamme: let me be well  
 
 [𓋹](𓋹) [𓍑](𓍑) [𓋴](𓋴)  
