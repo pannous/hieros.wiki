@@ -1,17 +1,18 @@
 CON megaroot reprezented as 𓎛𓈖𓂝 and [𓊃](𓊃) / [𓍿](𓍿) in Egyptian  
 [CONCHA](cowry) 🐚𓆩 The Linear Pottery Culture worked them into belt buckles (ζώνη,ζώννυ)  
-KIN 亲 qin 心 XIN 血 xiěn/xuèn хун xun хан han [GENE](gene) > [young](young)  
+KIN [[𒆠]]𒈠 KIM [[𒄯]] KÍN  [[same]]; corresponding (to one another); like (one another)  [[comme]] 
 SYN 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
 Xûn 血 хаан къан qan кан kan gan goni gunî خوێن‎ xwén  xwîn @[Kurdish](Kurdish)  
 TWIN 𓌢 [2](2) 𒄷𒄭 dāmu ደም däm adam דָּם‎ dam vs արյուն aryun 𐎄𐎎 d-m dame [don](don)  
 CHAIN ZONE [𓊃](𓊃) 串  
-COMMON most  
+COMMON commune most  
 SYM  
 SYS [zusammen](zusammen)  
 SUM [Numbers](Numbers) ∑  shín 十 shén 什 10 = X χin [add](add)  
 CENTER 𓏶 中 zhong centipede = cenpod𓊃𓊪𓅮 ZOON ζωή 虫 chóng  
+QIN 亲 qin 心 XIN 血 xiěn/xuèn хун xun хан han [GENE](gene) > [young](young) 
 Gyn [gene](gene) 根 gēn 产	chan3 源 yuan2 [1](1)  
-Gim [[𒁶]] KIN [[𒆠]]𒈠 KIM   
+Gim [[𒁶]] 
 gēn 和 hé hé ⇔ [GEHEN](GEHEN) / [GOTO](GOTO)  
 gen1 跟=根	GEHN GEN CON	to follow/to go with/heel/with/and 赓	geng1	GOING	continue  
 can1/shen1	参	∑ CON	take part in/participate/join/attend/to join/unequal/varied/irregular/to counsel/ ginseng  
