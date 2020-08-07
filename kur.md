@@ -3,15 +3,16 @@ KUR international mega root of urbanization (and Egyptian variants)
 
 It was of outmost importance to Indo-**Ger**manic pioneers.  
 
-𓊖 √QVRt⁴ ⊕  < G-B-R 🏔 > G-R-B [𓅨](𓅨)  
+[[𓊖]] √QVRt⁴ ⊕  < G-B-R 🏔 > G-R-B [𓅨](𓅨)  
 [[𓐍]]𓇳𓇶 [KARAD](Kurd)  
 𐊨 CARIAN LETTER Q  
 𐀏 LINEAR-B SYLLABLE KA  
 𐀤 LINEAR-B SYLLABLE QE  
+[[𒉽]] Akkadian KUR (Kreuz/cross)
 𑀓 BRAHMI LETTER KA = 4  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
-𒄯 Ḫar  
-𒆠 KI® [[Kish]] [[cosmos]]  
+[[𒄯]] Ḫar  
+[[𒆠]] KI® [[Kish]] [[cosmos]]  
 
 The central meanings of KUR were:  
 core ⇨ grain,heart,meat,center,cover⇨...  
