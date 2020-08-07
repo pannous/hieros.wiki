@@ -5,3 +5,7 @@
 
 𓏇 𓏏 𓏏 𓏛 𓇋 𓂋 𓏮||the like thereof|
 𓏏 𓅱 𓏏 𓀾 𓏜||like (to), suitable, fitting, natural (to), fair, pleasing|
+
+
+𒁁𒈠 šum-ma … šum-ma [[comme]] … (or) comme … (with … or with)
+𒁁𒈠 šum-ma … šum-ma[rum] [[𓃹]]𓃺 sei … sei (either … or)
