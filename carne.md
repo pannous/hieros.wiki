@@ -1,0 +1,13 @@
+**carne** 𓂓𓄿𓏲𓏳𓏥 = [[𓊔]] (meet/meal/food) <> [[𓊕]] 
+
+carne: my [common](con) flesh:  
+𒆠𒂊𒉡 carne > care > heir 𓃛𓂝𓅱𓄯𓀀 ≠ 𓃹 hare
+
+
+𓎡 𓎛 𓄿 𓏐 ||a meal|√cook carne comida ჭამა č̣ama 餐 cān
+
+𓎛 𓌳 𓄿 𓏏 𓎼 𓏥 𓈒||carnelian, garnet|carnetit
+𓊕 𓈖 𓏏 𓈒 𓏥||carnelian|carnetit? garnet!
+
+
+𓎛 𓅓 𓎼 𓎸||carnelian ➙ garnet!|
