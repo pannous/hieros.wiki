@@ -10,7 +10,7 @@
 ḪULU	|	[[𒅆𒌨]] | 
 ḪUL2	|	[[𒄾]] | [[𓃙]][[𓃚]]<> [[𒇻]] LU/MAS Lamm 
 ḪULUḪ	|	[[𒈛]] | wash:[[lys]]
-ḪUM	|	[[𒈝]] | hé < 水
+ḪUM	|	[[𒈝]] | hé < 水 @ Elam/Susa 
 ḪUR	|	[[𒄯]] | [[Kur]]
 ḪUŠ	|	[[𒄭𒄊]] | ghouls
 ḪUŠ(LAK240)	|	[[𒍽]] | ghouls
