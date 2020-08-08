@@ -100,6 +100,8 @@ current
 [𓆩](𓆩) [cowry](cowry) kuori koor karp kilp skallop [shell](shell) [cover](cover) ⇨ 💳 Credit Card  
 [𓋬](𓋬) grand/crowd? 𓋬 𓂧 𓏛 𓀀 𓁐 𓏥  vs math,much,[Menge](Menge)[𓃽](𓃽)[𓃽](𓃽)  
 
+[𒔁](𒂦) 𐌲𐌰𐍂𐌳 guard گھر горт garden gort घर गृह gare casa house Herd [[𓉔]]𓄿𓂋𓏏𓄜𓏥 ⇔ עֵדֶר Hort [[hut]] 
+
 𓐍𓂋/𓎼𓂋 car gar cause core > और and/or for gar>ja  
 𓌨 KUR 𒆠 country, lower 𓌨, down below kar-dan  
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ ⚫ [𓐍](𓐍) Gyro  
