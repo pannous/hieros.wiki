@@ -2,6 +2,7 @@
 
 carne: my [common](con) flesh:  
 𒆠𒂊𒉡 carne > care > heir 𓃛𓂝𓅱𓄯𓀀 ≠ 𓃹 hare
+𒆠𒂊𒉡 carne > ke-e-nu kēnu kin Kind (true heir)
 
 
 𓎡 𓎛 𓄿 𓏐 ||a meal|√cook carne comida ჭამა č̣ama 餐 cān
