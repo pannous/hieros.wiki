@@ -10,39 +10,37 @@ MAR|[[𒈥]]| [[𓌻]]
 MAŠ|[[𒈦]]|+  
 MAŠ2|[[𒈧]]  
 MAŠ3|[[𒈦𒉺]]  
-MAŠGI|[[𒌐]]  
+MAŠGI|[[𒌐]]|<>[[𒄭]][[𒌐]][[𒀖]]  
 ME|[[𒈨]]|me  
 ME3|[[𒀞]]|mac?  
 MEN|[[𒃞]]  
 MEN2|[[𒈨]]|mein  
-MES|[[𒈩]]|mesa:table  
+MES|[[𒈩]]|mesa  
 MEŠ|[[𒎌]]|much  
-MI|[[𒈪]]|  
+MI|[[𒈪]]|melan 
 MI2|[[𒊩]]|Minne  
 MIN|[[𒈫]]|[[men]]  
 MIN3|[[𒌋𒌋]]|moons  
 MITUM2|[[𒆪𒅂]]  
 MU|[[𒈬]]|my  
-MU2|[[𒊬]]  
+MU2|[[𒊬]]|home  
 MUD|[[𒄷𒄭]]|[[musen]]  
-MUŠEN|[[𒄷]]  
+MUŠEN|[[𒄷]]|[[musen]]    
 MUD3|[[𒉯]]  
-MUDX|[[(LAK449)]]  
-MUG|[[𒈮]]  
+MUG|[[𒈮]]|máo 毛  
 MUL|[[𒀯]]|multi  
-MUN|[[𒁵]]  
-MUNSUB|[[𒈰]]  
-MUNŠUB|[[𒈰]]  
-MUNU4|[[𒉽𒊺𒉽]]  
+MUN|[[𒁵]]|μυρός (salt)  
+MUNŠUB|[[𒈰]]|mosh : hair 
+MUNU4|[[𒉽𒊺𒉽]]|•Mauern?  
 MUNUS|[[𒊩]]|Minne  
 MUR|[[𒄯]]|Mauer  
-MURGU|[[𒋞]]  
-MURGU2|[[𒈱]]  
-MURU2|[[𒉠]]  
+MURGU|[[𒋞]] | मार्ग mārga (mall)  
+MURGU2|[[𒈱]]  | मार्ग mārga (mall) 
+MURU2|[[𒉠]] | [[µ]]rump
+MURUB4|[[𒉠]] | [[µ]]rump
 MURU9|[[𒅎𒂂]]  
-MURUB4|[[𒉠]]  
 MUSSA|[[𒊩𒍑𒁲]]|Mugsa  
 MUŠ|[[𒈲]]|meanuus  
-MUŠ2|[[𒈽]]  
-MUŠ3|[[𒈹]]|M  
-MUŠTUG2|[[𒈬𒍑𒌆𒉿]]  
+MUŠ2|[[𒈽]]| 𒈹  
+MUŠ3|[[𒈹]]|Marian / 面 miàn
+ 
