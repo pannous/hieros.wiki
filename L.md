@@ -13,14 +13,14 @@ L [[𒁇]] [[𒇲]] [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]
  le=LI [[𒇷]] lyse  
  lá=LAL [[𒇲]] [[let]]  
  lú [[𒇽]] Leute  
- lu [[𒇻]] 🐑?  
+ lu [[𒇻]] 🐑 Lamm  
 
 E | sign | meaning
 --|------|--------
 LA	|	[[𒆷]] |
 LA2	|	[[𒇲]] |
 LAG	|	[[𒋃]] |
-LAGAB	|	[[𒆸]] |
+LAGAB	|	[[𒆸]] | the gap  口
 LAGAR	|	[[𒇬]] |
 LAGAR3	|	[[𒊩𒄸]] |
 LAGAŠ	|	[[𒉢𒁓𒆷]] |
