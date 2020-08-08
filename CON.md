@@ -44,3 +44,8 @@ zai4 再	Zai#2 second	again/once more/re-/second/another	RE: 冉 rǎn
 second 乙 (⺄, 乚 ⺃) 2  
 shang 世	shi4	ZOO 生 shēng live 𓋹 (together)  
 <?> 更	geng1/geng4	CHANGE	to change, more/even more/further/still/still more  
+
+possible old rood:
+**carne** 𓂓𓄿𓏲𓏳𓏥 = [[𓊔]] (meet/meal/food) <> [[𓊕]] my flesh:  
+𒆠𒂊𒉡 carne > care > heir 𓃛𓂝𓅱𓄯𓀀 ≠ 𓃹 hare
+𒆠𒂊𒉡 carne > ke-e-nu kēnu kin Kind (true heir)
