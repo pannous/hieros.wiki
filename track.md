@@ -8,6 +8,8 @@ tract ⇔ direct [[𓂧]] 𓏏 𓏤
 
 ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh “[[road]]”  
 
+the.rêge vs ma.rêge :
+
 MURGU [[𒈱]][[𒋞]] <> मार्ग mārga (road) [[march]] <> Meer?
 MA.EGIR [[𒈱]] 길 gil ڕێگە‎ rêge орук oruk < سڑک‎ saṛak [[street]]
 
