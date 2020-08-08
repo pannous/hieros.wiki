@@ -4,7 +4,7 @@ CON megaroot reprezented as 𓎛𓈖𓂝 and [𓊃](𓊃) / [𓍿](𓍿) in Egyp
 SYN 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
 Xûn 血 хаан къан qan кан kan gan goni gunî خوێن‎ xwén  xwîn @[Kurdish](Kurdish)  
 [[TWIN]] [[𓌢]] [2](2) 𒄷𒄭 dāmu ደም däm adam דָּם‎ dam vs արյուն aryun 𐎄𐎎 d-m dame [don](don)  
-[[TAN]] [ton](pronouns) 𒆠𒇲𒋫𒀭 ki-lá-ta-an 𓎟𓏏 ᵏalle [zusammen](con) / both
+[[TAN]] [ton](pronouns) 𒆠𒇲𒋫𒀭 ki-lá-ta-an 𓎟𓏏 ᵏalle [zusammen](con) / both => 同	
 CHAIN ZONE [𓊃](𓊃) 串  
 COMMON commune most  
 SYM  
@@ -37,14 +37,20 @@ hun2/hun4 混		hun:con…	confuse/dirty/mix/get along/thoughtless
 hui4	汇	RE-  hun:con … ??	remit/to converge (of rivers)/to exchange, class/collection  
 quan4	券	CON…tract	deed/bond/contract/ticket  
 zhong4 仲		Zhøñior zhòng⋍second	2nd in seniority ⇔ [center](Center) [2](2)  
+shang 世	shi4	ZOO 生 shēng live 𓋹 (together)  
+<?> geng1/geng4 更	CHANGE	to change, more/even more/further/still/still more  
+
 xun2 循	Con ∑	to follow/to adhere to/to abide by  
 tong2 同		TO/CON	TO/CON/SAM/same/like/similar/together/alike/with  
+tong3 统		TONG 𓍿 同 通	to gather/to unite/to unify/whole	tǒng:统:⿰纟充 mì chōng
 tian1 添		Tian > ton/con	to add/to increase/to replenish  
 cong1 囱 chimney ...?  
 zai4 再	Zai#2 second	again/once more/re-/second/another	RE: 冉 rǎn  
+带	dai4	δon dzone < SYN/TONG	band/belt/girdle/ribbon/area/zone/region/wear/carry/lead/bring/consists of/show/and
+=> dao, to …
+
+
 second 乙 (⺄, 乚 ⺃) 2  
-shang 世	shi4	ZOO 生 shēng live 𓋹 (together)  
-<?> 更	geng1/geng4	CHANGE	to change, more/even more/further/still/still more  
 
 possible old rood:
 **carne** 𓂓𓄿𓏲𓏳𓏥 = [[𓊔]] (meet/meal/food) <> [[𓊕]] my flesh:  
