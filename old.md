@@ -1,0 +1,27 @@
+𓇋𓋴𓇑 эски eski 𓀗 < 𓇋𓇩𓋴𓆰𓏛?
+
+Hiero  
+
+dumm & dunkel > senil senior
+𓏏 𓈖 𓀘||old age|Don senior / seni'l   陈	chen2 vs 旧	jiu4 gero gu , 叟	sou3 <> SIR
+𓏏 𓈖 𓇋 𓀘||grow old|
+𓏏 𓈖 𓇋 𓀘||old age|senior / seni'l
+𓏏 𓈖 𓇋 𓌙 𓀘 𓐎||grow old|
+𓍿 𓈖 𓇋 𓀘||old man, elder|δyni / ⇔ cyniker, gonie yasni יָשָׁן‎ 
+𓍿 𓈖 𓇋 𓀘||old man| DONy <> efendi
+
+
+grau gero
+𓎡 𓎛 𓎡 𓎛 𓀘||old man|Greis +++ 𓎡 𓋴 𓀓 
+𓎡 𓋴 𓅱 𓀘||bowings|Xun ξον ksun ⇔ *kzenit τόξον = bow ⇔ ξ
+[[古]]い ふるい furui  𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 fairneis!
+
+pure?
+पुराना (hi) (purānā) > 古い ふるい furui
+
+𒊺𒁀𒀀 seventy? senil? ϧⲉⲗⲗⲱ стар starr [[old]] <> 𓋴𓃀𓄿[[𓇼]] stars = old(ones)!  
+𒊺𒁀𒀀 ძველი ʒveli <> sterile
+
+יָשָׁן‎ yashán shining seniles
+
+𓈖 𓐍 𓐍||be old, old age|necro… 낡다 nakda! niage™ ⇔ nacht nioxe 年迈 niánmài / niggard / nan:hard
