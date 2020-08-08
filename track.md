@@ -8,10 +8,13 @@ tract ⇔ direct [[𓂧]] 𓏏 𓏤
 
 ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh “[[road]]”  
 
-the.rêge vs ma.rêge :
+the.rêge vs ma.rêge [[reach]] [[regel]] [[𓂾]]:
 
 MURGU [[𒈱]][[𒋞]] <> मार्ग mārga (road) [[march]] <> Meer?
 MA.EGIR [[𒈱]] 길 gil ڕێگە‎ rêge орук oruk < سڑک‎ saṛak [[street]]
+[[𓈘]] = maroadan [𓐝](𓐝) 𓂝 𓏏 𓈖 𓌙 [𓈐](𓈐) 𓂻  <> 𓈘𓊢𓏏𓉐=𓅓𓊢𓏏𓉐 mastaba  
+
+
 
 [[track]] δρόμος drómos droga доро́га doróha 도로 doro 道路 どうろ dōro [[road]] راه‎ râh rue ル ru lu!
 
