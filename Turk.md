@@ -40,3 +40,21 @@ This is not meant to be evidence of a Nostratic ancestral language, just for lin
 However the [Eurasian](Eurasian) pool of common syllables and patterns is astonishingly coherent.  
 
 drag, trag, track, דרך ⇔ Turk? Taurus=Mountain  
+
+
+
+Reverse sentence order:  
+bin gün büyük dönmek me.  
+(Me)I make turn the big sun for me. 
+
+More correct:  
+
+Ben büyük güneşi döndürü yorum  
+I am turning the big sun.
+
+Benim büyük güneşi döndürü yorum  
+I am turning my big sun.
+
+Interesting sound shift ör->ö 
+Döner < drehn turn
+mögen < mörgen [[𓌸]]
