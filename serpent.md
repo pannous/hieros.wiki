@@ -1,0 +1,24 @@
+**Serpent** < bend,bunt :
+
+𓋴 𓄜 𓃀 [[𓆓]] 𓏏 particoloured snake  
+𓋴 𓃀 𓇋 [[𓆚]] rebel-serpent (a demon)  
+𓋴 𓂋 [[𓆑]] 𓊮 𓏜 sleep <> Schlange
+
+𓈖 𓋴 𓂋 royal serpent : snákur Nager=[[snake]]@PIE नाग nāgá נָחָשׁ‎ nakhásh nyoka@Bantu anguis
+𓈖 𓊃 𓂋 𓏏 𓆘|| royal serpent
+𓈖 𓇋 𓎡 𓆙 ||a serpent demon
+𓈖 𓄓 𓊃 𓂋 𓏏 𓆗||royal serpent|
+
+𓈎 𓂋 𓎛 𓏏 𓆗|cobra™|serpent-spirit
+
+𓅜 𓐍 𓏏 𓆘||uraes-serpent
+𓅜 𓏏 𓆘||uraeus-serpent
+𓅜 𓐍 𓏏 𓁻||eye (of god)|Achten
+
+𓅓 𓎛 𓈖 𓏯||(n. and v.) coil (of serpents)| meander
+
+𓎔 𓈖 𓆗||(n. and v.) coil (of serpents)|
+𓎔 𓈖 𓏌||(n. and v.) coil (of serpents)|⇔
+
+at least they got the Š right:
+UŠUM	| [[𒍘]] | Schlange, a [[serpent]]
