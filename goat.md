@@ -27,3 +27,6 @@ Diakonov’s suggestion (1985: 132) that both Italo-Germanic
 Non-Indo-European root nouns in Germanic: evidence in support of the Agricultural Substrate Hypothesis *ghaid- and PSem. *gadi̯ - originate from a _third source,_ which ultimately may be connected to the aforementioned synonyms *ai̯ di̯ - and *kā̆ ǵ(h)-. In this con- text, it is important to consider similar words for ‘goat’ and ‘billy goat’ in the Caucasian languages, e.g. Adyge āča ‘he-goat’, Dargwa (Akushi) ʕeža ⋍ (Chi- rag) ʕač:a (Witzel 2004: §2.3). Most plausibly, the ‘goat’ word filtered through the old continuum of agricultural and cattle breeding cultures that had expanded into Europe from the East in the millennia preceding the arrival of the Indo- Europeans.  
 
 fair enough  
+
+UD5	| [[𒍚]] | uzud~αἶγες ([[goat]])
+UDU	| [[𒇻]] | Eud < gut/goat 
