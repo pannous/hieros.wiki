@@ -5,3 +5,6 @@
 𒁀𒀸𒌈 bosstum~dignity <> Baat & Baal
 
 <> 𒊺𒂊𒁺𒌝 guar**dian** (še-e-du-um sic)
+
+<> 𒉌𒅖 ni-iš  -ness [[suffix]]
+<> 𒉌𒅎 ni-im -nion [[nim]]
