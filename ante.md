@@ -17,6 +17,7 @@ The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akk
 𒁹𒆪 Ego Ich icke anaku 𒂷𒂊 ĝá-e  
 𒆪𒉡 Thine (icke-not)  
 
+ante <> [[𒂊]][[𒋼]][[𒂖]] e-te-el
 
 ubiquitous prefix later in [[gothic]]:  
 𐌰𐌽𐌳𐌰𐍅𐌰𐌿𐍂𐌳𐌴 	 antawaurde	anti-vaurde 	Antwort +++	 answer   [[𓅱]] 𓈙 𓃀 𓀁  
