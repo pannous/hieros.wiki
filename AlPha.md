@@ -21,3 +21,6 @@ Letter 'R' [𓂋](𓂋) OHR eaRl à
 𐍉	gothic O OTHAL  
 ო       georgian letter 'On' vs omikra ω Ohmega Ω [𓍶](𓍶)  
 see [Ⲁ](Ⲁ)  
+
+𒇷𒄿 𒅇 𒅀𒇷 alpha ù ελάφι / [ⲉⲓⲟⲩⲗ](stag)
+𒇷𒄿 𒅇 𒅀𒇷 li-i ù ia-li
