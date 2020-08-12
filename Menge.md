@@ -43,6 +43,8 @@ Korean 많은 <? 萬／万 (wàn) or 滿／满 (mǎn)
 MAN 卐 Manji WÀN 卍 网 wǎng 凤 Fèng 𓅂 Fang 凡 fán 盘 pán = all 𓊹  
 
 
+𒈠𒁕𒀀𒁴 ma-da-a-tim much
+𒈠𒁕𒀀𒁴 𒊭𒈾𒀜  ma-da-a-tim ša-na-at many suns
 
 Serbo-Croatian: пуно, мно̏гӣ, мно̏го  puno (sh), mnȍgī (sh), mnȍgo (sh)  
 
