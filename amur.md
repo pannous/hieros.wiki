@@ -2,7 +2,8 @@
 
 [[𓌹]][[𓌸]][[𓌻]][[𓍁]]  
 
-[𓌸](𓌸) Hammer hoe#mer merit, مِحْرَاث‎ miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
+𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]   
+[𓌸](𓌸) Hammer [𓍁](𓍁) Hoe#mer merit, مِحْرَاث‎ miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
 𓌸 Hebel אָהַב al'aháv love  
 𓌸 Hacke ma.hacken 𓌸𓂋 mögen  
 𓌸 plough 𓌸𓂋 polygamous (gram [[𓂋]])  
@@ -26,9 +27,7 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𓌻 mAUR [𓏠](𓏠) mun [𓃓](𓃓) vs  
 𓌻 tAUR 𓃓=𓌻𓂋𓂺 throat 𓌻𓂋𓄈𓏏𓆱 tow:täuen  
 𓌸 𓌻⋍𓁹[moyer](𓁹)  
-
-Hoe [𓍁](𓍁)  
-𓌸 𐀄 'U'=𐀄𐀈𐀫/hydro/hOE/mAU Linear B  
+𓌸 𐀄 Linear-B Letter 'U' 𐀄𐀈𐀫 = u.do.ro : hydro / [[water]]  <> hOE/ter mwA.ter [[𒀀]] 
 
 Home<Kammer<chamber Hammer<Kummer<champsai :  
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  
@@ -46,11 +45,6 @@ vs 𓍁 eke, Egge אַקער‎ m (aker) Acker ?
 美 měi	 	 	die An[mut](mut)  
 
 𐍅𐌰𐌹𐌻𐌰𐌼𐌴𐍂𐌴𐌹 	 weιlamereι	vaιlamereι 	Wohl.Amore well.merits	 good reputation ?  
-
-𓌸 Hebel, hoe see אָהַב al'aháv love  
-𓌸 Hammer see [amur](amur)  
-𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  
-
 [[𒈥]][[𒊒]] marru hoe.mer 𓌸𓌻 ('Spaten')  
 [[𒍏]][[𒈥]] marru hoe.mer 𓌸𓌻 ⇔ metal erz  
 
