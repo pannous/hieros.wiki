@@ -52,8 +52,9 @@ vs 𓍁 eke, Egge אַקער‎ m (aker) Acker ?
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  
 
 reverse forms:  
-𒊏 𒅎 = ra-im  beloved  
-𒊑 𒈪 𒉡 𒌑 re-mé-nu-ú compasionate
+𒊏𒅎 = ra-im  beloved  
+𒊏𒄿𒈪 𒄿[[𒆠]] ra-i-mi-i-ki loves you
+𒊑𒈪𒉡 𒌑 re-mé-nu-ú compasionate
 
 
 [[𒈥]][[𒊒]] marru hoe.mer 𓌸𓌻 ('Spaten')  
