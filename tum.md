@@ -1,3 +1,4 @@
+[[𒁴]] -tim ~ 𒌈 -tum 
 𒌈 -tum abstract noun suffix <> -[[tion]] -[[ty]]
 𒌈 tum e.g. Reichtum
 𒌈 dom e.g. freedom
