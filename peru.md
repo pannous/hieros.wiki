@@ -1,1 +1,3 @@
 Many boats must have reached the Americas from China, mostly dead sailors, but some of them must have been alive and carried knowledge of advanced 'western' [civilization](home). This becomes evident in the (globally) late and sudden arrival of technologies such as metallurgy,  writing and ceramics without any local prescedence in America. The best example of such a sudden introduction is the [[pyramid]] of [Caral](https://en.wikipedia.org/wiki/Caral), roughly contemporary with Egyptian, Iranian, Indian and [Chinese](china) pyramids.
+
+![](https://peru-spezialisten.com/wp-content/uploads/2015/10/Caral_Luftaufnahme.jpg)
