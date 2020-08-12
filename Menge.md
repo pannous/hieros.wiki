@@ -42,7 +42,7 @@ Korean 많은 maneun 많이 mani < 만ᄒᆞ다 manhota 1447AD
 Korean 많은 <? 萬／万 (wàn) or 滿／满 (mǎn)  
 MAN 卐 Manji WÀN 卍 网 wǎng 凤 Fèng 𓅂 Fang 凡 fán 盘 pán = all 𓊹  
 
-
+𒈠𒆷 ma-la multi/many!  
 𒈠𒁕𒀀𒁴 ma-da-a-tim much
 𒈠𒁕𒀀𒁴 𒊭𒈾𒀜  ma-da-a-tim ša-na-at many suns
 
