@@ -1,4 +1,4 @@
-[[𒌋]] ve'[[et]] ו את [[𓍢]]
+[[𒌋]] ve[[et]] ו את [[𓍢]]
 
 In Egyptian only the 'reflection' of with is attested:
 
