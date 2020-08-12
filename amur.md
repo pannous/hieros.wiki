@@ -58,6 +58,9 @@ reverse forms:
 [[𒈥]][[𒊒]] marru hoe.mer 𓌸𓌻 ('Spaten')  
 [[𒍏]][[𒈥]] marru hoe.mer 𓌸𓌻 ⇔ metal erz  
 
+𒀀𒈠𒊍𒍝 a-ma-as-sà aimée[d](grammar) loved, respected
+
+
 [[𓍁]] Plough 𓌸𓂋 polygamos 𓌸𓂋 philie vs play [[𓏠]]  
 
 Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://github.com/pannous/hieros/wiki/%F0%93%8A%96)  
