@@ -1,0 +1,1 @@
+ⲉⲓⲟⲩⲗ eioul אַיָּל‎ ayál eláfi ελάφι = cervo 雄鹿 lù եղջերու  jelen < ełǰeru < el [[deer]]
