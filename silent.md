@@ -165,3 +165,5 @@ bht 𓇋
 ἕλι[[ξ]] < Seil(ung?) sling Schleife γέλλιον : φραγέλλιον (Flegel flagella) flog  
 
 μάστιξ ⲙⲁⲥⲧⲓⲍⲭ ⲙⲁⲥⲧⲓⲍⲍⲟⲥ  lash whip, flog, scourge, rod ⇔ martyre? mace  
+
+Erika < cȁrica < 𒊬𒊏𒊍 šar-ra-as(a) •[[shar]]ess(a) < [[zar]]in 
