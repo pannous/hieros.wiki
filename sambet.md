@@ -29,7 +29,8 @@ cumartesi (cumber-tagys)
 Saturday (sept-day seventh-day 7-day)  
 
 The 'M' in the root SAMBET was not added to semitic Sabat שַׁבָּת‎ shabát,  
-Sabat is a contraction of Sambet!  
+Sabat is a contraction of Sambet! However it was a pretty early one: 𒋗𒁀𒀜 šu-ba-at jubilations  
+
 [𓊃](𓊃)Sym was reduced to Sys/Sy-  
 
 WEEK:  
