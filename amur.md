@@ -51,16 +51,18 @@ vs 𓍁 eke, Egge אַקער‎ m (aker) Acker ?
 𓌸 Hammer see [amur](amur)  
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  
 
+[[𒈥]][[𒊒]] marru hoe.mer 𓌸𓌻 ('Spaten')  
+[[𒍏]][[𒈥]] marru hoe.mer 𓌸𓌻 ⇔ metal erz  
+
+𒀀𒈠𒊍𒍝 a-ma-as-sà aimée[d](grammar) loved, respected
+[[𒈨]][[𒇷]][[𒍢]][[𒅎]] me-li-ṣi-im emoʳción emotion/excitement  
+
 reverse forms:  
 𒊏𒅎 = ra-im  beloved  
 𒊏𒄿𒈪 𒄿[[𒆠]] ra-i-mi-i-ki loves you
 𒊑𒈪𒉡 𒌑 re-mé-nu-ú compasionate
 
 
-[[𒈥]][[𒊒]] marru hoe.mer 𓌸𓌻 ('Spaten')  
-[[𒍏]][[𒈥]] marru hoe.mer 𓌸𓌻 ⇔ metal erz  
-
-𒀀𒈠𒊍𒍝 a-ma-as-sà aimée[d](grammar) loved, respected
 
 
 [[𓍁]] Plough 𓌸𓂋 polygamos 𓌸𓂋 philie vs play [[𓏠]]  
