@@ -6,9 +6,11 @@ choire saýra söyle 🌣 Solo Hel-Sänger Helsinki
 
 𓆓𓂧 Dice 𒅗 DUG talk [[tongue] ⇔ song = 𒊕 saĝ sagen [𓋴 𓆓 𓂧](Chat)  
 
+
+
 sun ⇔ [[shara]]שָׁר ‎shar saýra  𓋴 𓎛  
 sun ⇔ chandra chant cantare  
-sun ⇔ summer shamash ⇔ ܙܡܪ‎ zmer 𐎇𐎎𐎗 zmr zimmer cimberi  
+sun ⇔ summer shamash ⇔ 𒍝𒈠𒅈 zamar ܙܡܪ‎ zmer 𐎇𐎎𐎗 zmr zimmer Music cimberi klimpern  
 sun < gün ⇔ गाणे gāṇe غنى‎ ḡanā ⇔ giana  
 
 𓎛 𓎿 𓋴 𓀁 praise 𐌷𐌰𐌶𐌾𐌰𐌽 ha.singen  
