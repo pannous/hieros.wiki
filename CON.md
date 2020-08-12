@@ -1,7 +1,8 @@
 CON megaroot represented as 𓎛𓈖𓂝 and [𓊃](𓊃) / [𓍿](𓍿) in Egyptian  
 
-[[KUM]] 𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !
 [[comme]]   
+[[KUM]] 𒈪𒅍𒆪𒌝 mi-íl-ku-um mit-ihr-com (with her)
+[[KUM]]  𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !
 [[KIN]] [[𒆠]]𒈠 KIM [[𒄯]] KÍN  [[same]]; corresponding (to one another); like (one another)
 SYN 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
 Xûn 血 хаан къан qan кан kan gan goni gunî خوێن‎ xwén  xwîn @[Kurdish](Kurdish)  
@@ -60,6 +61,7 @@ possible old rood:
 **carne** 𓂓𓄿𓏲𓏳𓏥 = [[𓊔]] (meet/meal/food) <> [[𓊕]] my flesh:  
 𒆠𒂊𒉡 carne > care > heir 𓃛𓂝𓅱𓄯𓀀 ≠ 𓃹 hare
 𒆠𒂊𒉡 carne > ke-e-nu kēnu kin Kind (true heir)
+
 
 and / or … with **you**  
 [[KUM]] 𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !
