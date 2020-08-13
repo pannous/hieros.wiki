@@ -5,6 +5,8 @@ heka Hexer 𓎛 𓂓 𓄿 𓀁 𓏪  (magician)
 𓋾 Maga / Hexa ⇔ mega, maha, exa  
 [𓎂](𓎂)  
 
+[[𒆧]][[𒁍]] kiš-pu ghost-spell witchcraft?
+
 [[𒇽]][[𒅜]][[𒍪]]𒈬 𒅇 [[𒊩]][[𒅜]][[𒍪]] 𒈬
 logician    &  magician 
 warlock    and  witch
