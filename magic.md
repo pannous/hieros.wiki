@@ -14,6 +14,8 @@ heka Hexer 𓎛 𓂓 𓄿 𓀁 𓏪  (magician)
 𒊒[[𒄷]] •Rache
 𒊒[[𒋢]]𒌑 •ruse
 
+[[𒇻]] 𒉺𒀾𒊒 lu pa-áš-ru  let passér!
+
 
 [[𒇽]][[𒅜]][[𒍪]]𒈬 𒅇 [[𒊩]][[𒅜]][[𒍪]] 𒈬
 logician    &  magician 
