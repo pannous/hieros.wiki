@@ -8,3 +8,10 @@ heka Hexer 𓎛 𓂓 𓄿 𓀁 𓏪  (magician)
 [[𒇽]][[𒅜]][[𒍪]]𒈬 𒅇 [[𒊩]][[𒅜]][[𒍪]] 𒈬
 logician    &  magician 
 warlock    and  witch
+
+magic <> meister [[osir]]
+
+𒈲𒋼 𒄫 𒋾 𒈬
+muš-te-piš-ti-ia5
+sorcery … 𒂊𒄫 e-piš <> 
+opus 𒂊𒁍𒍑 e-pu-uš
