@@ -10,6 +10,6 @@
 DE = VON  
 
 Noun suffix  
--[[𒋾]] [[ter]] [[tion]] [[tum]] 𒁴 -tim ~ 𒌈 -tum -dom
+-[[𒋾]] [[ter]] [[ture]] [[tion]] [[𒁴]] -tim ~ [[𒌈]] -[[tum]] -[[dom]]
 
 Noun [[gerund]] suffix -ing: dancing as prefix [[𒉆]] [[nam]]... ~ [[im]] Tanze 
