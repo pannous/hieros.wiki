@@ -1,4 +1,4 @@
 [𓏍](𓏍)  
-𓉔 𓄿 𓏛 𓏥	
 𓅱 [[𓇳]]  	
-𒌨𒊏 ur-ra Uhr [hora](https://en.wikipedia.org/wiki/Horae) hour 🌣𓇳: day time
+𓉔 𓄿 𓏛 𓏥	
+𒌨𒊏 ur-ra Uhr [hora](https://en.wikipedia.org/wiki/Horae) hour 🌣𓇳: day time  
