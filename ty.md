@@ -10,4 +10,4 @@
 DE = VON  
 
 Noun suffix  
--[[𒋾]] [[ter]] [[tion]] [[tum]]
+-[[𒋾]] [[ter]] [[tion]] [[tum]] 𒁴 -tim ~ 𒌈 -tum -dom
