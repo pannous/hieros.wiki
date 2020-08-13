@@ -10,3 +10,6 @@ nam nämliche(s) : this
 𒅅 GAL 𒆥 GUR ཟོརཝ zorw сърп sǎrp ураҡ uraq 𐌲𐌹𐌻𐌸𐌰 gilþa ნამგალი [[nam]]gali (sickle) !!
 
 𒉆 nam <> [[nome]] / [[name]] [[numbers]] numero = sumero [[𒋗]][[𒈬]]
+
+𒉆𒁷 nehme deem make decisions
+𒈾𒁷 na.don give (orders)
