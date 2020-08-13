@@ -34,6 +34,12 @@
 𓆓 𓂧 𓆑 𓏛||stand on end (of hair)  
 𓅷 standard bearer ?  
 
+sitz [[sit]] [[set]] [[stand]] [[cess]] [[cede]] a'[[stanza]]
+𒊍𒁁 az-ziz sit/stand  
+𒄿𒁁𒍣 i-ziz-zi sit/stand  
+𒄿𒍣𒍝 i-zi-za sit/stand  
+𒍣𒁁 zi-ziz sit/stand  
+
 # stand  
 astonishing [[PIE]] [[superroot]] with many familiar branches  
 [STEH](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/steh%E2%82%82-)  
