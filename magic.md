@@ -7,6 +7,14 @@ heka Hexer 𓎛 𓂓 𓄿 𓀁 𓏪  (magician)
 
 [[𒆧]][[𒁍]] kiš-pu ghost-spell witchcraft?
 
+
+
+𒊒𒅆 •spreche 𓂋𓂠 :  𒊒𒅆 … 𒀸 spreche … in ~ let…be…in, create!  
+𒊒𒅆 •reiche 𓂋𓂠𓂟𓂞 let-be, create!   'šub-ši'(sic)
+𒊒[[𒄷]] •Rache
+𒊒[[𒋢]]𒌑 •ruse
+
+
 [[𒇽]][[𒅜]][[𒍪]]𒈬 𒅇 [[𒊩]][[𒅜]][[𒍪]] 𒈬
 logician    &  magician 
 warlock    and  witch
