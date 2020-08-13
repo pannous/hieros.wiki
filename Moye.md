@@ -1,4 +1,8 @@
 𓁹 *mvoyer  
+
+𓌵𓁹 mire <> admire
+𒄠𒊒 𒍮  am-ru-ṣu behold(s)
+
 1) oye = eye  
 2) voye = see  
 3) moye = möge = like [𓏇](𓏇)mi  
