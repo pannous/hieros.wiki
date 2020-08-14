@@ -9,7 +9,7 @@ These are the most frequent signs of the hieroglyphics ordered by the modern rom
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.  
 
 This is the work in progress version of the alphabet. For a more conservative version go [Home](Home).  
-Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc) are derived from the Egyptian syllable-extended alphabet and/or the pure [[Ugarit]] alphabet of 1400BC.
+Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc) are derived from the Egyptian syllable-extended alphabet and/or the pure [[Ugaritic]] alphabet of 1400BC.
 
 The coherence of signs, meaning and 'cognate' sounds is striking, but if nothing else these are excelent mnemonics (for Germans):  
 
