@@ -10,7 +10,7 @@
 𓊨 𓏏 𓁐 Isis Ister Esther  
 [[𓊩]] sDURA tUr/tyr/taur-horse-seat 𓊩𓁹Horseye=Osiris𓂀;) thorseat⇔Troy  
 [[𓊽]]𐤎 (S)Djed 𓊽𓏤  
-[[𓆖]] steady  
+[[𓆖]] steady  𓆖 = 𓆓𓏏𓇿 [[δ]].d.ta / s.d.ta steady static stasis  
 𓆓 𓏏 𓇾||eternity, for ever|STEADY™  schtändig / schterra ⇔ stare  
 𓆓 𓏏 𓏤 𓆓 𓏏 𓇾||for ever|STEADY  
 𓆓 𓂧 𓊽||stable, enduring|steady stetig  
