@@ -1,1 +1,0 @@
-DO [[𓂡]][[𓂞]] [[𓂦]] [𓀝](𓀝) 𓂩 𓂫 𓂧 done [[don]] [[tun]] [[tam]] kartam suffix vs [[make]]  
