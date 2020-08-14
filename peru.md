@@ -3,3 +3,5 @@ Many boats must have reached the Americas from China, mostly dead sailors, but s
 The Gilgamesh epos gives a beautiful glimpse into the age in which exploring the planet was still a very fresh discipline.
 
 ![](https://peru-spezialisten.com/wp-content/uploads/2015/10/Caral_Luftaufnahme.jpg)
+
+The 8000 year old practice of cold hammering copper also reached northern America very early: after 4000BC https://en.wikipedia.org/wiki/Old_Copper_Complex
