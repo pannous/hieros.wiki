@@ -1,1 +1,1 @@
-Orthographic variant or contraction of [[Menge]] (e~en?)
+Orthographic variant or contraction of [[Menge]] (e⋍en?)  

@@ -45,16 +45,16 @@ drag, trag, track, דרך ⇔ Turk? Taurus=Mountain
 
 Reverse sentence order:  
 bin gün büyük dönmek me.  
-(Me)I make turn the big sun for me. 
+(Me)I make turn the big sun for me.  
 
 More correct:  
 
 Ben büyük güneşi döndürü yorum  
-I am turning the big sun.
+I am turning the big sun.  
 
 Benim büyük güneşi döndürü yorum  
-I am turning my big sun.
+I am turning my big sun.  
 
-Interesting sound shift ör->ö 
-Döner < drehn turn
-mögen < mörgen [[𓌸]]
+Interesting sound shift ör⇨ö  
+Döner < drehn turn  
+mögen < mörgen [[𓌸]]  

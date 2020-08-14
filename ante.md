@@ -1,4 +1,4 @@
-AT < [[𒀜]] ANTE < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu next-to 
+AT < [[𒀜]] ANTE < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu next-to  
 
 𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
 𓈖 𓏏 ante an+to apposite anti 𐌰𐌽𐌳𐍅𐌰𐌹𐍂𐌸𐌹 versus face 𐌰𐌽𐌳𐌰𐌿𐌲𐌹 antagonist countenance  
@@ -14,12 +14,12 @@ AT < [[𒀜]] ANTE < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu next-to
 The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akkadian:  
 
 
-𒀭𒉌 an.ni an.I : [[ante]] me 
+𒀭𒉌 an.ni an.I : [[ante]] me  
 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ (ʾānôḵî) and Phoenician 𐤀𐤍𐤊‎ (ʾnk, “I”) / 𐤀𐤍𐤊𐤉‎ (ʾnky, “I”)  
 𒁹𒆪 Ego Ich icke anaku 𒂷𒂊 ĝá-e  
 𒆪𒉡 Thine (icke-not)  
 
-ante <> [[𒂊]][[𒋼]][[𒂖]] e-te-el
+ante ⇔ [[𒂊]][[𒋼]][[𒂖]] e-te-el  
 
 ubiquitous prefix later in [[gothic]]:  
 𐌰𐌽𐌳𐌰𐍅𐌰𐌿𐍂𐌳𐌴 	 antawaurde	anti-vaurde 	Antwort +++	 answer   [[𓅱]] 𓈙 𓃀 𓀁  

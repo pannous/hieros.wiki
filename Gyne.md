@@ -1,2 +1,2 @@
-Female syllable <> youth, gymnasium  
-Female syllable <> [[con]]sort [[kin]]  
+Female syllable ⇔ youth, gymnasium  
+Female syllable ⇔ [[con]]sort [[kin]]  

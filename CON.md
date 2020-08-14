@@ -1,13 +1,13 @@
 CON megaroot represented as 𓎛𓈖𓂝 and [𓊃](𓊃) / [𓍿](𓍿) in Egyptian  
 
-[[comme]]   
+[[comme]]  
 [[KUM]] 𒈪𒅍𒆪𒌝 mi-íl-ku-um mit-ihr-com (with her)  𒉺𒊏𒀝𒅗𒄠 para.kom together  
 [[KUM]]  𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !  
-[[KIN]] [[𒆠]]𒈠 KIM [[𒄯]] KÍN  [[same]]; corresponding (to one another); like (one another)
+[[KIN]] [[𒆠]]𒈠 KIM [[𒄯]] KÍN  [[same]]; corresponding (to one another); like (one another)  
 SYN 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
 Xûn 血 хаан къан qan кан kan gan goni gunî خوێن‎ xwén  xwîn @[Kurdish](Kurdish)  
 [[TWIN]] [[𓌢]] [2](2) 𒄷𒄭 dāmu ደም däm adam דָּם‎ dam vs արյուն aryun 𐎄𐎎 d-m dame [don](don)  
-[[TAN]] [ton](pronouns) 𒆠𒇲𒋫𒀭 ki-lá-ta-an 𓎟𓏏 ᵏalle [zusammen](con) / both => 同	
+[[TAN]] [ton](pronouns) 𒆠𒇲𒋫𒀭 ki-lá-ta-an 𓎟𓏏 ᵏalle [zusammen](con) / both => 同  
 CHAIN ZONE [𓊃](𓊃) 串  
 COMMON commune most  
 SYM  
@@ -16,7 +16,7 @@ SUM [Numbers](Numbers) ∑  shín 十 shén 什 10 = X χin [add](add)
 CENTER 𓏶 中 zhong centipede = cenpod𓊃𓊪𓅮 ZOON ζωή 虫 chóng  
 QIN 亲 qin 心 XIN 血 xiěn/xuèn хун xun хан han  
 [GENE](gene) > [young](young) Gyn [gene](gene) 𒃶 GAN / KAN [[kin]] 根 gēn 产	chan3 源 yuan2 [1](1)  
-Gim [[𒁶]] 
+Gim [[𒁶]]  
 gēn 和 hé hé ⇔ [GEHEN](GEHEN) / [GOTO](GOTO)  
 gen1 跟=根	GEHN GEN CON	to follow/to go with/heel/with/and 赓	geng1	GOING	continue  
 can1/shen1	参	∑ CON	take part in/participate/join/attend/to join/unequal/varied/irregular/to counsel/ ginseng  
@@ -27,7 +27,7 @@ jie1	接	JOIN
 jia1	枷	chain	cangue (Kragenfessel)  
 ji2	辑	ji∑ J+ Y+	gather up/collect/edit/compile  
 ji4	暨	ji4	J+	and/reach to/the end  
-ji	儿	2	er ji	ér ir⋍ji3 JI=J+I 丿丨=> [gir](gir) [and](and)==[[or]]    
+ji	儿	2	er ji	ér ir⋍ji3 JI=J+I 丿丨=> [gir](gir) [and](and)==[[or]]  
 
 cong2	丛 ∑	cluster/collection/collection of books/thicket cong 从	[2](2)  
 chuan4 串		CHAIN 串 !! > CON	string together/mix up/conspire/connect/[count]/string  
@@ -45,23 +45,23 @@ shang 世	shi4	ZOO 生 shēng live 𓋹 (together)
 
 xun2 循	Con ∑	to follow/to adhere to/to abide by  
 tong2 同		TO/CON	TO/CON/SAM/same/like/similar/together/alike/with  
-tong3 统		TONG 𓍿 同 通	to gather/to unite/to unify/whole	tǒng:统:⿰纟充 mì chōng
+tong3 统		TONG 𓍿 同 通	to gather/to unite/to unify/whole	tǒng:统:⿰纟充 mì chōng  
 tian1 添		Tian > ton/con	to add/to increase/to replenish  
 cong1 囱 chimney ...?  
 zai4 再	Zai#2 second	again/once more/re-/second/another	RE: 冉 rǎn  
-带	dai4	δon dzone < SYN/TONG	band/belt/girdle/ribbon/area/zone/region/wear/carry/lead/bring/consists of/show/and
-=> dao, to …
+带	dai4	δon dzone < SYN/TONG	band/belt/girdle/ribbon/area/zone/region/wear/carry/lead/bring/consists of/show/and  
+=> dao, to …  
 
 
 [CONCHA](cowry) 🐚𓆩 The Linear Pottery Culture worked them into belt buckles (ζώνη,ζώννυ)  
 
 second 乙 (⺄, 乚 ⺃) 2  
 
-possible old rood:
-**carne** 𓂓𓄿𓏲𓏳𓏥 = [[𓊔]] (meet/meal/food) <> [[𓊕]] my flesh:  
-𒆠𒂊𒉡 carne > care > heir 𓃛𓂝𓅱𓄯𓀀 ≠ 𓃹 hare
-𒆠𒂊𒉡 carne > ke-e-nu kēnu kin Kind (true heir)
+possible old rood:  
+**carne** 𓂓𓄿𓏲𓏳𓏥 = [[𓊔]] (meet/meal/food) ⇔ [[𓊕]] my flesh:  
+𒆠𒂊𒉡 carne > care > heir 𓃛𓂝𓅱𓄯𓀀 ≠ 𓃹 hare  
+𒆠𒂊𒉡 carne > ke-e-nu kēnu kin Kind (true heir)  
 
 
 and / or … with **you**  
-[[KUM]] 𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !
+[[KUM]] 𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !  

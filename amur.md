@@ -2,7 +2,7 @@
 
 [[𓌹]][[𓌸]][[𓌻]][[𓍁]]  
 
-𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]   
+𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  
 [𓌸](𓌸) Hammer [𓍁](𓍁) Hoe#mer merit, مِحْرَاث‎ miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
 𓌸 Hebel אָהַב al'aháv love  
 𓌸 Hacke ma.hacken 𓌸𓂋 mögen  
@@ -16,9 +16,9 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𓌸 Amur ♡ 𓈗 more  𓌸𓂋𓈘  [aimerotic](https://en.wikipedia.org/wiki/Mero%C3%AB)  Homer [𓈗](𓈗)  
 𓌸 hoe#mer ♡ häm vs harm hammer  
 𓌸 HOEb אהוב aHab  أحب Heb = hope Hebel הplough …  (? haplóos)  
-𓌸 Hieb L'ieb [𓄣](𓄣) אהוב love [[𒇷]][[𒅁]][[𒁉]] libi 🤍 <> Leib
+𓌸 Hieb L'ieb [𓄣](𓄣) אהוב love [[𒇷]][[𒅁]][[𒁉]] libi 🤍 ⇔ Leib  
 𓌸 mur ⇔ [𓏠](𓏠)mourn ment mind [𓄣](𓄣) mHeart  
-𓌸 mur > naram 𒈾𒊏𒄠
+𓌸 mur > naram 𒈾𒊏𒄠  
 𓌸 mord 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 Mörder [[𓏱]]  
 𓌸𓂋𓇫 myrrh wood 𓌸 𓇋 𓇋 𓆱 木 mù  
 𓌸𓂋 mari [[𒄩]] [[𒈨]][[𒊑]][[𒄿]] [[𒊭]] her mari.ša (her married husband)  
@@ -28,7 +28,7 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𓌻 mAUR [𓏠](𓏠) mun [𓃓](𓃓) vs  
 𓌻 tAUR 𓃓=𓌻𓂋𓂺 throat 𓌻𓂋𓄈𓏏𓆱 tow:täuen  
 𓌸 𓌻⋍𓁹[moyer](𓁹)  
-𓌸 𐀄 Linear-B Letter 'U' 𐀄𐀈𐀫 = u.do.ro : hydro / [[water]]  <> hOE/ter mwA.ter [[𒀀]] 
+𓌸 𐀄 Linear-B Letter 'U' 𐀄𐀈𐀫 = u.do.ro : hydro / [[water]]  ⇔ hOE/ter mwA.ter [[𒀀]]  
 
 Home<Kammer<chamber Hammer<Kummer<champsai :  
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  
@@ -49,15 +49,15 @@ vs 𓍁 eke, Egge אַקער‎ m (aker) Acker ?
 [[𒈥]][[𒊒]] marru hoe.mer 𓌸𓌻 ('Spaten')  
 [[𒍏]][[𒈥]] marru hoe.mer 𓌸𓌻 ⇔ metal erz  
 
-𒀀𒈠𒊍𒍝 a-ma-as-sà aimée[d](grammar) loved, respected
+𒀀𒈠𒊍𒍝 a-ma-as-sà aimée[d](grammar) loved, respected  
 [[𒈨]][[𒇷]][[𒍢]][[𒅎]] me-li-ṣi-im emoʳción emotion/excitement  
 
 𓌸𓂋 amore:**romance** 𓂋𓌹 reverse forms:  
-𒊏𒅎 ra-im  beloved  𓂋𓌹
-𒊏𒈬𒌑 ra-mu-ú loveliness 𓂋𓌹
-𒄿𒊑𒈬 i-ri-mu resplendent 𓂋𓌸
-𒊏𒄿𒈪 𒄿[[𒆠]] ra-i-mi-i-ki loves you 𓂋𓌸𓎡
-𒊑𒈪𒉡 𒌑 re-mé-nu-ú compasionate
+𒊏𒅎 ra-im  beloved  𓂋𓌹  
+𒊏𒈬𒌑 ra-mu-ú loveliness 𓂋𓌹  
+𒄿𒊑𒈬 i-ri-mu resplendent 𓂋𓌸  
+𒊏𒄿𒈪 𒄿[[𒆠]] ra-i-mi-i-ki loves you 𓂋𓌸𓎡  
+𒊑𒈪𒉡 𒌑 re-mé-nu-ú compasionate  
 
 
 

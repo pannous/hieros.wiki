@@ -1,4 +1,4 @@
-[[𒌑]] [[𒌋]] wa=und : wound [𓏲](𓏲) (plural)    
+[[𒌑]] [[𒌋]] wa=und : wound [𓏲](𓏲) (plural)  
 
 'و' wa in arabic is 'und' in German.  
 

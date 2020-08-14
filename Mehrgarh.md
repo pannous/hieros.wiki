@@ -26,7 +26,7 @@ https://en.wikipedia.org/wiki/Murghab_River
 
 https://en.wikipedia.org/wiki/Margiana Marv  
 
-[[𒋞]] MURGU [[𒈱]]  मार्ग mārga (road) / mountain-path
+[[𒋞]] MURGU [[𒈱]]  मार्ग mārga (road) / mountain-path  
 
 [BMAC](https://en.wikipedia.org/wiki/BMAC)@Wiki Bronze Age civilization of Central Asia, dated to c. 2400–1900 BC with preceding  
 

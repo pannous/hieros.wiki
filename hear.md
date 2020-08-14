@@ -9,10 +9,10 @@ hear: 𓋴𓅓𓂸𓏏𓄔 > чу́вам (čúvam) > ሰማ (säma)
 hear: 𓋴𓅓𓂸𓏏𓄔 > 𓊃𓆓𓅓𓄔 | ⲥⲱⲧⲉⲙ ⋍ sentem?  
 
 
-𓋴 𓅓 𓄔 sema hear/sense <> σῆμα sêma, “mark, sign, token”   
-[[𒊺]][[𒈠]][[𒀀]] sema(ter) hear/sense <> se[mant](mind)ic
+𓋴 𓅓 𓄔 sema hear/sense ⇔ σῆμα sêma, “mark, sign, token”  
+[[𒊺]][[𒈠]][[𒀀]] sema(ter) hear/sense ⇔ se[mant](mind)ic  
 
-𒊺 <> sounds <> [[sing]]
+𒊺 ⇔ sounds ⇔ [[sing]]  
 
 QED  
 

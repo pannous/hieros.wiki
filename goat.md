@@ -28,5 +28,5 @@ Non-Indo-European root nouns in Germanic: evidence in support of the Agricultura
 
 fair enough  
 
-UD5	| [[𒍚]] | uzud~αἶγες ([[goat]])
-UDU	| [[𒇻]] | Eud < gut/goat 
+UD5	| [[𒍚]] | uzud⋍αἶγες ([[goat]])  
+UDU	| [[𒇻]] | Eud < gut/goat  

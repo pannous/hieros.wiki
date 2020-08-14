@@ -13,10 +13,10 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine, [[𒆪]][[𒉡]] τιμή …  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
-The differend casi are related to [[numbers]] : 
-1. [[𒆪]] ek
-2. [[𒌆]] tu
-3. [[𒋗]] su/er … some
+The differend casi are related to [[numbers]] :  
+1. [[𒆪]] ek  
+2. [[𒌆]] tu  
+3. [[𒋗]] su/er … some  
 
 The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in  
 Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > ego Ick, Ich, wez (us,our)  

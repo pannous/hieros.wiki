@@ -1,1 +1,1 @@
-Femal companion of [[Asshur]] <> [[Isis]]
+Femal companion of [[Asshur]] ⇔ [[Isis]]  

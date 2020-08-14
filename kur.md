@@ -8,7 +8,7 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 𐊨 CARIAN LETTER Q  
 𐀏 LINEAR-B SYLLABLE KA  
 𐀤 LINEAR-B SYLLABLE QE  
-[[𒉽]] Akkadian KUR (Kreuz/cross)
+[[𒉽]] Akkadian KUR (Kreuz/cross)  
 𑀓 BRAHMI LETTER KA = 4  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
 [[𒄯]] Ḫar  
@@ -30,7 +30,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [𓊖](𓊖) Gorod го́род 𓊖𓏏𓏤 ⋍ city quarters [4](4) 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [ting](Ting))  
 [𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
-[[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!
+[[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 [𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
 [𓐍](𓐍) Egyptian Letter *Kr/Cr/Chr/Scr gray/char-coal-black kara  
 [𓊖](𓊖) kaRoad 𓈎 𓄿 𓎛 𓊌 𓏥 mud-plaster ⇔ Granit?  راه‎ râh ରାସ୍ତା raster streets طِريج‎ ṭɪrij  
@@ -100,7 +100,7 @@ current
 [𓆩](𓆩) [cowry](cowry) kuori koor karp kilp skallop [shell](shell) [cover](cover) ⇨ 💳 Credit Card  
 [𓋬](𓋬) grand/crowd? 𓋬 𓂧 𓏛 𓀀 𓁐 𓏥  vs math,much,[Menge](Menge)[𓃽](𓃽)[𓃽](𓃽)  
 
-[𒔁](𒂦) 𐌲𐌰𐍂𐌳 guard گھر горт garden gort घर गृह gare casa house Herd [[𓉔]]𓄿𓂋𓏏𓄜𓏥 ⇔ עֵדֶר Hort [[hut]] 
+[𒔁](𒂦) 𐌲𐌰𐍂𐌳 guard گھر горт garden gort घर गृह gare casa house Herd [[𓉔]]𓄿𓂋𓏏𓄜𓏥 ⇔ עֵדֶר Hort [[hut]]  
 
 𓐍𓂋/𓎼𓂋 car gar cause core > और and/or for gar>ja  
 𓌨 KUR 𒆠 country, lower 𓌨, down below kar-dan  

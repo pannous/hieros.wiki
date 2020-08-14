@@ -3,11 +3,11 @@
 [𓆓](𓆓)𓂧 quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  ⇔  Hadith  
 [[𓆓]]𓂧 diδe 𓆗𓆗 **dice** decir dictate justice  𓂧𓇓𓅱𓀁 call (to) : √dicer tratschen [𓆄](𓆄)𓆄𓆗𓆗  
 
-𒍣𒄫 zi-kir > de[cree](cry) > dice !
+𒍣𒄫 zi-kir > de[cree](cry) > dice !  
 
-QUOTH < [[𒅗]][[𒆤]] kiti <
-[𒆠𒁉𒋾](kur) qí-bi-ti **Gebot** 𐌲𐌰𐌱𐌰𐌹𐌳 !!!
-𒆠𒉈𒈠 qí-bí-ma [quoth](chat) 
+QUOTH < [[𒅗]][[𒆤]] kiti <  
+[𒆠𒁉𒋾](kur) qí-bi-ti **Gebot** 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
+𒆠𒉈𒈠 qí-bí-ma [quoth](chat)  
 
 dice [[duce]] doceō teach docket **docu**ment [[token]] < [[take]] < **[[track]]** trag > [[𓈍]] [[tag]] 𓏴 > ✓ tick ticket ⇔ [[title]] [[tablet]] 𓇼 𓏏 𓇳 Tag [[𒌓]]?  
 

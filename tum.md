@@ -1,11 +1,11 @@
-[[𒁴]] -tim ~ 𒌈 -tum 
-𒌈 -tum abstract noun suffix <> -[[tion]] -[[ty]]
-𒌈 tum e.g. Reichtum
-𒌈 dom e.g. freedom
- 
-𒁀𒀸𒌈 bosstum~dignity <> Baat & Baal
+[[𒁴]] -tim ⋍ 𒌈 -tum  
+𒌈 -tum abstract noun suffix ⇔ -[[tion]] -[[ty]]  
+𒌈 tum e.g. Reichtum  
+𒌈 dom e.g. freedom  
 
-<> 𒊺𒂊𒁺𒌝 guar**dian** (še-e-du-um sic)
+𒁀𒀸𒌈 bosstum⋍dignity ⇔ Baat & Baal  
 
-<> 𒉌𒅖 ni-iš  -ness [[suffix]]
-<> 𒉌𒅎 ni-im -nion [[nim]]
+⇔ 𒊺𒂊𒁺𒌝 guar**dian** (še-e-du-um sic)  
+
+⇔ 𒉌𒅖 ni-iš  -ness [[suffix]]  
+⇔ 𒉌𒅎 ni-im -nion [[nim]]  
