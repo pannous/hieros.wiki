@@ -8,6 +8,9 @@
 The complicated form for "I" 𓏌𓎡𓍢 urkwoʳ is echoed in  
 Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑𒊌 •wekhoʳ > ego Ick, Ich, wez (us,our)  
 
+𓏌𓎡𓍢 corrupted form:  
+𒌑𒊑 uri my,me,mine ≠ Euer
+
 [[𒂷]]𒂊 [[𒀀]]𒀀 [[𒍪]] [[𒈨]] [[𒂗]]  
  Ego  VAva cu me han.  
 I am your father  
