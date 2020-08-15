@@ -26,3 +26,5 @@ alpha = al'PHA ⋍ V at beginning of words was lost/discarded!
 
 One needs to be careful reading old scripts in similar alphabets with our modern pronounciation!  
 Other orthographic conventions / lost components were gg⋍ng [[i]]<r [[epsilon]]<s aa⋍va/ma  
+
+NO SUCH CUNEIFORM
