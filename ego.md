@@ -12,4 +12,4 @@ Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑𒊌 •wekhoʳ > ego Ick, Ich
  Ego  VAva cu me han.  
 I am your father  
 
-ego vs siego > Euch 𒍣𒄿𒅅 zi-i-ik, “you”
+ego vs siego > zu Euch 𒍣𒄿𒅅 zi-i-ik, “you”
