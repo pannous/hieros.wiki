@@ -24,7 +24,7 @@ see [[x]], [[ch]], [[sh]], [[s]], [[g]], [[d]] and [[p]]>[[ph]]>[[h]]
 ḪUD2	|	[[𒌓]] | Hel/day  
 ḪUĜ	|	[[𒂠]] | Hasen[[𓃹]] Han/Sein  
 ḪU	|	[[𒌨]] | Hound…  
-ḪULU	|	[[𒅆𒌨]] |  
+ḪULU	|	[[𒅆𒌨]] | Ghoul 
 ḪUL2	|	[[𒄾]] | [[𓃙]][[𓃚]]⇔ [[𒇻]] LU/MAS Lamm  
 ḪULUḪ	|	[[𒈛]] | wash:[[lys]]  
 ḪUM	|	[[𒈝]] | hé < 水  
