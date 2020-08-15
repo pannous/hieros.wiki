@@ -5,6 +5,14 @@
 [𓎼](𓎼) giebel  
 [𓆓](𓆓) dqju ?  
 
+sound | sign | meaning  
+--|------|--------  
+QA	| [[𒋡]] | K:kilo~1l [[𒄥]] Kor [[𒄖]][[𒌑]] qû
+QA2	| [[𒂵]] | carry
+QAR	| [[𒃼]] | 𒈦𒄘𒃼 Tiger
+QI2	| [[𒆠]] | Geo [[Kur]]
+QI4	| [[𒄄]] |gyr: go/turn
+QUM	| [[𒄣]] |kill<>umkommen
 
 A38	𓀫	qiz	Qus ↔ magic?  
 D56	𓂾	sbq	Podes  
