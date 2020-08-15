@@ -2,8 +2,8 @@
 
 [[𒌑]] [[𒌋]] wa=und : wound [𓏲](𓏲) (plural)  
 
-[[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]]	
-	
+[[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]]  
+
 Whenever egyptologists write 'w' you should rather read 'vu' 'u' 'un' 'en' (+d)  
 
 All being the essence of  
