@@ -6,6 +6,7 @@ Notably in [[Sumerian]] the micro etymology of compound characters reads right t
 
 YA 𒅀 = Y+A [[𒄿]]+[[𒀀]] < MY  𒀀 mu 𒄿 y  
 
+𒍪𒀊 ZU.AB [Abzu](https://en.wikipedia.org/wiki/Abzu) abyss  
 TIM 𒁴 totem with 𒈨 'me' on the right end  
 US [[𒊻]] = [[𒄷]][[𒊺]] ᵍHU-ŠE  [[goose]] [[𓅾]]  
 MAŠ2	𒈧 Dam+mas Dammwild [[deer]]  
