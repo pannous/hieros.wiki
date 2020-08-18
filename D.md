@@ -8,6 +8,8 @@
 [𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏  
 [𓉴](𓉴) pyramidon  
 
+[[𒄭]] DU 𒌷𒄭 ERIDU 𒉣[[𒆠]] <> [[𒁲]] DI [[𒉌]] DIG [[𒆕]] DU [[𒌇]] DO [[𒌌]] [[𒐀]] DIDLI [[𒀸]] DILI [[𒁹]] DASH 𒁍 DUR
+
 🌙 TAL 달 tal タta 多 duor dyear 月 yuèri 曰yuē 日rì  于 Yú  
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋  
 多 MunDuo 🌗 a[Mount](Menge) [𓇹](𓇹) 𓇺  🌑🌒🌓🌔🌕🌖🌗🌘🌙🌚🌛 🌜[𓇸](𓇸)[𓇷](𓇷)  
