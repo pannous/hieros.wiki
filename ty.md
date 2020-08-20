@@ -5,6 +5,9 @@
 [Adjectives](Adjectives) via suffix **-ty** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
 [Adjectives](Adjectives) via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny  
 
+𒈠𒀠𒅗𒀀𒋾 ma-al-ka-a-ti markant √[[malik]]  
+[[𒄷𒄭]][[𒋰]][[𒁉]][[𒆷]][[𒀜]] mut-tab-bi-la-[at](ty) metal-bearing (wielding weapons)
+
 -地 de/dì -的 de/dì/dí  
 -दार (-dār) 	adjective-forming suffix, denoting "having, possessing"  
 DE = VON  
