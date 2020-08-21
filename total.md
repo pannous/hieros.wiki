@@ -4,7 +4,7 @@
 
 𒃻𒊒𒌨 [[𒆗]] 𒁕𒄉𒈨  
 šá-ru-ur kal da-ád-me  
-[sarah](🌣) kall totame   
+[sarah](🌣) [kall](𓎟) totame   
 brilliance of the entire inhabited world!
 
 𒈾𒀊𒄩𒅈 𒅗𒇷 𒋗𒉡 𒁕𒀜𒈪  
