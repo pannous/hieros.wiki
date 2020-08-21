@@ -1,1 +1,1 @@
-[𓇓](𓇓)𓏏 sultan => [[zar]]
+[𓇓](𓇓)𓏏 sultan => [[zar]]tan
