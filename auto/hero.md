@@ -6,6 +6,10 @@
 [[𓄿]] h₃érō (“eagle, large bird”)  
 [[𓀪]] [[Ger]]os at [cir][kur]cus  
 
+[[Kurd]] [[ethnonym]] 
+
+𒄥𒁲 qur-di heroic acts
+
 "Tamer of two beasts" 𓀪 𓀫 𓀬 [[Tyrant]]  𒌨[[𒊕]] hur-saĝ Lion-Sager [[saxa]]  
 
 [[𔐃]] [[Netz-Rock-Mann]]  
