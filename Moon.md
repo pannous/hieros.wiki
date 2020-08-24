@@ -7,7 +7,7 @@
 [[☾☾☾]] ☽☽☽ տարի tari  three seasons = year! iteration!  
 [𓐍](𓐍) चन्द्रमाि [𓊹](𓊹)xandre-mai  (mah=moon@Persia)  
 
-🌣 Sun Shine 🌕 𒀭 𒌋𒌋𒌋 Sin : moon = 三 san জোন zün լուսին lusin चन्द्र candra <> somnus (sleep)
+🌣 Sun Shine 🌕 𒀭 𒌋𒌋𒌋 Sin : moon = 三 san জোন zün լուսին lusin चन्द्र candra ⇔ somnus (sleep)  
 
 🌑  
 🌒  

@@ -5,4 +5,4 @@ opus [[𓆣]] schaffe
 𒂊𒄫 e-piš (sorcery)  
 
 ⇔ faz potentat fait effekt able ⇔ beetle [[𓆣]]  
-⇔ [[bear]] [[being]] 𒁀𒉌 
+⇔ [[bear]] [[being]] 𒁀𒉌  

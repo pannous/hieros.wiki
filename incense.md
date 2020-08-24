@@ -10,21 +10,21 @@ sense, scent, zünd, kindle 𓌢  θυμ
 
 𓌢  𓏏  𓂋  𓆴  
 𒆪 𒌓 𒊑 𒉏  
-Qn δ r num  Qutrēnum
+Qn δ r num  Qutrēnum  
 
-któyres  קטורת‎ incense kadilo
+któyres  קטורת‎ incense kadilo  
 
-𓊹 𓌢 𓏏 𓂋 𓆴 𓈒 𓏥 = 
-  𒋻 𒆸 𒉡 
-qut-rin-nu
-šut 𓌢𓏏 ~ 𒋻 qut
-grain 𓂋 > 𒆸 rin
+𓊹 𓌢 𓏏 𓂋 𓆴 𓈒 𓏥 =  
+  𒋻 𒆸 𒉡  
+qut-rin-nu  
+šut 𓌢𓏏 ⋍ 𒋻 qut  
+grain 𓂋 > 𒆸 rin  
 
-𓊹𓂨𓂋𓊸 <> 𓎡𓊪[[𓊶]]
+𓊹𓂨𓂋𓊸 ⇔ 𓎡𓊪[[𓊶]]  
 
 𒉿 𒄿 𒆪 𒌓 𒊑 𒉏  
 𓊹 I(n)qn d r num   "Qutrēnum"  
-⇔ kadidlo (incense)
+⇔ kadidlo (incense)  
 ⇔ pia, pious  
 
 

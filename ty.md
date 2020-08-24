@@ -7,9 +7,9 @@
 
 𒁉𒊏𒀀[[𒋾]] gaš-ra-a-ti gross/great  
 𒈠𒀠𒅗𒀀[[𒋾]] ma-al-ka-a-ti markant √[[malik]]  
-[[𒄷𒄭]][[𒋰]]𒁉𒆷[[𒀜]] mut-tab-bi-la-[at](ty) metal-bearing (wielding weapons)
+[[𒄷𒄭]][[𒋰]]𒁉𒆷[[𒀜]] mut-tab-bi-la-[at](ty) metal-bearing (wielding weapons)  
 
-[[𒀀]][[𒋾]] suggest old reading [[ment]] > [[matter]], [[manner]]
+[[𒀀]][[𒋾]] suggest old reading [[ment]] > [[matter]], [[manner]]  
 
 -地 de/dì -的 de/dì/dí  
 -दार (-dār) 	adjective-forming suffix, denoting "having, possessing"  
@@ -17,7 +17,7 @@ DE = VON
 
 Noun suffix  
 -[[𒋾]] [[ter]] [[ture]] [[tion]] [[𒁴]] -tim ⋍ [[𒌈]] -[[tum]] -[[dom]]  
--[[𒋾]] tieh ~ heit [[reverse]] :  
-[[𒅅]][[𒇷]][[𒋾]] (dun)ek-le-ti dunkelheit 𓎡 𓎡 [[𓇰]] darkness
+-[[𒋾]] tieh ⋍ heit [[reverse]] :  
+[[𒅅]][[𒇷]][[𒋾]] (dun)ek-le-ti dunkelheit 𓎡 𓎡 [[𓇰]] darkness  
 
 Noun [[gerund]] suffix -ing: dancing as prefix [[𒉆]] [[nam]]... ⋍ [[im]] Tanze  
