@@ -8,7 +8,7 @@
  bì=PI [[𒉿]] W uðn [[𓄔]] wisdom 𓇋 𓂧 𓈖 [[𓄔]] 𐍅𐌰𐌻𐌳𐌰𐌽 walten  
  bu [[𒁍]] pull  
  bú [[𒆜]] path  
- BÚR [[𒁔]] break, part, release
+ BÚR [[𒁔]] break, part, release  
  bù=PÙ [[𒅤]] le'P' lip / mouth  
  bà=EŠ [[𒂠]] Barbar [ĜIR](Ger)man  
  bè=NI [[𒉌]] we / nous  
