@@ -1,11 +1,13 @@
 𓇹 多 DiarMunDuo 🌗 aMount [𓏠](𓏠) TIME!  
-𓇺 Moon Mond Monthu 𓁳 Toute Mundo 🌕  
+𓇺 Moon Mond Monthu 𓁳 Toute Mundo 🌕  [[𒌋𒌋]] man [[门]]  
 𓇺  i'ḥ Iah JAHR ⇔ YHWH iAh.moses Ammon  
 𓇺 Iah 月 yuèri [YEAR 曰yuē 日rì  于 Yú  
 🌙 TAL 달 tal タtar tjahr 多 duor dyear 多 Day Taλ  
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋 🌙 TAL Teller Teil 10tel 10er 𓂌𓂍  
-[[☽☽☽]] տարի tari  three seasons = year! iteration!  
+[[☾☾☾]] ☽☽☽ տարի tari  three seasons = year! iteration!  
 [𓐍](𓐍) चन्द्रमाि [𓊹](𓊹)xandre-mai  (mah=moon@Persia)  
+
+🌣 Sun Shine 🌕 𒀭 𒌋𒌋𒌋 Sin : moon = 三 san জোন zün լուսին lusin चन्द्र candra <> somnus (sleep)
 
 🌑  
 🌒  

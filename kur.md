@@ -321,5 +321,5 @@ Kur Kopper Kuppel! P=R/P
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
 [swastika](swastika) on Samarra bowl (ca. 4000 BC) Mesopotamia  
-And the 4 quarters of the world  
+And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖  

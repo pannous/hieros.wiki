@@ -1,0 +1,47 @@
+[Nomes](https://en.wikipedia.org/wiki/Nome_(Egypt)) Nord [[𓈠]] [[𓈡]] [[𓈢]] [[𓈣]] [[𓈤]] [[𓈦]] [[𓈧]] [[𓈨]] [[𓈩]] [[𓈪]] [[𓈫]] [[𓈬]] [[𓈭]] [[𓈮]] [[𓈯]] [[𓈰]] [[𓈱]] [[𓈳]] [[𓈴]] [[𓈵]]
+Nomes Süd [[𓈶]] [[𓈷]] [[𓈸]] [[𓈹]] [[𓈺]] [[𓈻]] [[𓈼]] [[𓈽]] [[𓈾]] [[𓈿]] [[𓉁]] [[𓉃]] [[𓉄]] [[𓉅]] [[𓉆]] [[𓉇]] [[𓉈]] [[𓉉]] [[𓉋]] [[𓉌]] [[𓉍]] [[𓉎]]
+
+NL1	[[𓈠]]			sign of first nome of Lower Egypt					
+NL2	[[𓈡]]			sign of second nome of Lower Egypt					
+NL3	[[𓈢]]			sign of third nome of Lower Egypt					
+NL4	[[𓈣]]			sign of fourth nome of Lower Egypt					
+NL5	[[𓈤]]			sign of fifth nome of Lower Egypt					
+NL6	[[𓈥]]			sign of sixth nome of Lower Egypt					
+NL7	[[𓈦]]			sign of seventh nome of Lower Egypt					
+NL8	[[𓈧]]			sign of eighth nome of Lower Egypt					
+NL9	[[𓈩]]			sign of ninth nome of Lower Egypt					
+NL10	[[𓈪]]			sign of tenth nome of Lower Egypt					
+NL11	[[𓈫]]			sign of eleventh nome of Lower Egypt					
+NL12	[[𓈬]]			sign of twelfth nome of Lower Egypt					
+NL13	[[𓈭]]			sign of thirteenth nome of Lower Egypt					
+NL14	[[𓈮]]			sign of fourteenth nome of Lower Egypt					
+NL15	[[𓈯]]			sign of fifteenth nome of Lower Egypt					
+NL16	[[𓈰]]			sign of sixteenth nome of Lower Egypt					
+NL17	[[𓈱]]			sign of seventeenth nome of Lower Egypt					
+NL18	[[𓈲]]			sign of eighteenth nome of Lower Egypt					
+NL19	[[𓈳]]			sign of nineteenth nome of Lower Egypt					
+NL20	[[𓈵]]			sign of twentieth nome of Lower Egypt					
+NU1	[[𓈶]]			sign of first nome of Upper Egypt					
+NU2	[[𓈷]]			sign of second nome of Upper Egypt					
+NU3	[[𓈸]]			sign of third nome of Upper Egypt					
+NU4	[[𓈹]]			sign of fourth nome of Upper Egypt					
+NU5	[[𓈺]]			sign of fifth nome of Upper Egypt					
+NU6	[[𓈻]]			sign of sixth nome of Upper Egypt					
+NU7	[[𓈼]]			sign of seventh nome of Upper Egypt					
+NU8	[[𓈽]]			sign of eighth nome of Upper Egypt					
+NU9	[[𓈾]]			sign of ninth nome of Upper Egypt					
+NU10	[[𓈿]]			sign of tenth nome of Upper Egypt					
+NU11	[[𓉀]]			sign of eleventh nome of Upper Egypt					
+NU12	[[𓉁]]			sign of twelfth nome of Upper Egypt					
+NU13	[[𓉂]]			sign of thirteenth nome of Upper Egypt					
+NU14	[[𓉃]]			sign of fourteenth nome of Upper Egypt					
+NU15	[[𓉆]]			sign of fifteenth nome of Upper Egypt					
+NU16	[[𓉇]]			sign of sixteenth nome of Upper Egypt					
+NU17	[[𓉈]]			sign of seventeenth nome of Upper Egypt					
+NU18	[[𓉉]]			sign of eighteenth nome of Upper Egypt					
+NU18A	[[𓉊]]			sign of eighteenth nome of Upper Egypt					
+NU19	[[𓉋]]			sign of nineteenth nome of Upper Egypt					
+NU20	[[𓉌]]			sign of twentieth nome of Upper Egypt					
+NU21	[[𓉍]]			sign of twenty-first nome of Upper Egypt					
+NU22	[[𓉎]]			sign of twenty-second nome of Upper Egypt					
+NU22A	[[𓉏]]			sign of twenty-second nome of Upper Egypt	
