@@ -31,9 +31,11 @@ Super regional trade networks or cultures like [Khiamian](https://en.wikipedia.o
 [Pre-Pottery_Neolithic](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic) PPN circa 10,000 — 6,500 BCE  
 ![](https://upload.wikimedia.org/wikipedia/commons/9/93/Fertile_crescent_Neolithic_B_circa_7500_BC.jpg)  
 
+![](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg)  
+Jerf al Ahmar plaques
+
 There was considerable overlap between the development status as even today there are hunter gatherer societies.  
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
-
 * ? Ka: [[basket]]s  
 * ? Ka: care for the dead  
 * ? Ka: hunter-collectors built up stores for longterm food security  
@@ -49,6 +51,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 11.5 ka **Totems** (Shigir Idol), later in Americas  
 * 11-8 ka: Domestication of rice in China  
 * 11 ka: Constructed stone monument, **megaliths** – Göbekli Tepe, in Turkey  
+* 9000 BC: [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing?    
 * 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
 * 9000 BC: Square Houses, explosive rapid growth of the use of cereals in near East  
 * 9000 BC: **Mudbricks**, and **clay mortar** in Jericho.  
