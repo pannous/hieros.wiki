@@ -51,7 +51,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 11.5 ka **Totems** (Shigir Idol), later in Americas  
 * 11-8 ka: Domestication of rice in China  
 * 11 ka: Constructed stone monument, **megaliths** – Göbekli Tepe, in Turkey  
-* 9000 BC: [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing?    
+* 9000 BC: Polished basalt axe & [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing?    
 * 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
 * 9000 BC: Square Houses, explosive rapid growth of the use of cereals in near East  
 * 9000 BC: **Mudbricks**, and **clay mortar** in Jericho.  
