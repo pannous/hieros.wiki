@@ -42,7 +42,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 12 ka: chert arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)  
-* 12-11 ka: **Agriculture** in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra)  
+* 12-11 ka: **Agriculture** in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) [Karaca](https://en.wikipedia.org/wiki/Karaca_Da%C4%9F)  
 * 12–11 ka: **Domestication** of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
 * 11.5 ka houses were built on the ground level (before: half below ground)  
 * 11.5-10.5 ka  small female statuettes, as well as by the burying of aurochs skulls (Khiamian)  
