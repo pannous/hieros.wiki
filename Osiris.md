@@ -9,6 +9,8 @@
 
 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) vs Nippur 𓋞
 
+[Asura Mazda](https://en.wikipedia.org/wiki/Ahura_Mazda) assurer of [[Maat]]
+
 [Ashur](https://en.wikipedia.org/wiki/Ashur) (אַשּׁוּר) was the second son of Shem, the son of Noah. Ashur's brothers were Elam, Arphaxad, Lud, and Aram. Father of the [Assyrians](https://en.wikipedia.org/wiki/Assyrian_people)
 
 [Azra](https://en.wikipedia.org/wiki/Azrael)el archangel of death (1/4) many eyed. 𓊨 𓁹
