@@ -7,4 +7,6 @@
 [[𓄺]] 𓂋 𓀭||(divinity) Osiris| ⇔ [Osteo](bone)r Australis  
 𓉪 𓏏 𓏏||the shrouded one (of Osiris)(title of Vizier)|  
 
+[Ashur](https://en.wikipedia.org/wiki/Ashur) (אַשּׁוּר) was the second son of Shem, the son of Noah. Ashur's brothers were Elam, Arphaxad, Lud, and Aram. Father of the [Assyrians](https://en.wikipedia.org/wiki/Assyrian_people)
+
 [Azra](https://en.wikipedia.org/wiki/Azrael)el archangel of death (1/4) many eyed. 𓊨 𓁹
