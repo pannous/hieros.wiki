@@ -1,5 +1,14 @@
 https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian  
 
+Herodotus on Ecbatana:
+the first circle the battlements are ****white****, 
+of the second **black**, 
+of the third **crimson**, 
+of the fourth **blue**, 
+of the fifth **red** ... two last have their battlements 
+one of them overlaid with **silver** 
+and the other with **gold**
+
 Rang/range = color  
 see rank/[race](race)  
 
@@ -117,8 +126,8 @@ lolo le'lun লাল lal red vs lemon
 
 
 SuRa[𓇳](𓇳) Suri=yellow ⇔ sur:yellow-green sar:green azur:green-blue!  
-zař زهڕ gold  
-zeř ڕز gold  
+zař زهڕ gold  
+zeř ڕز gold  
 cyron 𐬰𐬀𐬭𐬀𐬦𐬌𐬌𐬀 (zarańiia-)  vs chrome chroma aroma  
 Sanskrit हिरण्य (hiraṇya)  
 𐎭𐎼𐎴𐎹 (daraniya) n gold  
@@ -130,7 +139,7 @@ gul.de 𓃾 calf
 Sonne 𓇳 Jaune (yellow)  
 kala = black color </> chlor  
 彩料cǎi.liào 彩色 sè  
-kúkku  black, dark  
+kúkku  black, dark  
 kaka 𓎡𓎡 khim khem kem com chemie dark  
 orangatan tain [Ton](https://de.wikipedia.org/wiki/Farbton) [Ton](https://de.wikipedia.org/wiki/Ton_(Bodenart)) 铜 tóng tin taint ton tan dan 丹 dān (red)𓆇 vs yolk 𓆇 yellow  
 𓃀𓈞𓄑||bronze brazzen brunnze|⇔ braun, rot, coppered  
@@ -154,7 +163,7 @@ bai.rang bölang “white” blank белый blanco bílá bílé
 lu luna helena leuko Leuchten  
 le-u-ko-nu-ka  
 𐀩 𐀄 𐀒 𐀝 𐀏  
-ιεπθόλπρα  
+ιεπθόλπρα  
 lefkonyha (levkos= white)  
 
 Schwan swan gwen = white  
