@@ -1,6 +1,6 @@
 https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian  
 
-Herodotus on Ecbatana:
+Herodotus on Ecbatana(currently overbuilt by modern Hamadân)
 the first circle the battlements are ****white****, 
 of the second **black**, 
 of the third **crimson**, 
