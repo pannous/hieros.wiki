@@ -6,4 +6,4 @@ https://en.wikipedia.org/wiki/Shahr-e_Sukhteh
 
 Covering an area of 151 hectares, Shahr-e Sukhteh was one of the world’s largest cities at the dawn of the urban era. In the western part of the site is a vast graveyard, measuring 25 ha. It contains between 25,000 and 40,000 ancient graves.
 
-Over 130 satellite sites and villages in the Sistan Plain are connected to Shahr-e Sukhteh
+Over 130 satellite sites and villages in the Sistan Plain are connected to Shahr-e Sukhteh, the burned city of Baluchestan
