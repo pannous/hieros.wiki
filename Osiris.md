@@ -7,7 +7,7 @@
 [[𓄺]] 𓂋 𓀭||(divinity) Osiris| ⇔ [Osteo](bone)r Australis  
 𓉪 𓏏 𓏏||the shrouded one (of Osiris)(title of Vizier)|  
 
-𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29)
+𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) vs Nippur 𓋞
 
 [Ashur](https://en.wikipedia.org/wiki/Ashur) (אַשּׁוּר) was the second son of Shem, the son of Noah. Ashur's brothers were Elam, Arphaxad, Lud, and Aram. Father of the [Assyrians](https://en.wikipedia.org/wiki/Assyrian_people)
 
