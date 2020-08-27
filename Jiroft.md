@@ -10,3 +10,5 @@ Over 130 to 900 satellite sites and villages in the Sistan Plain are connected t
 
 Shahdad Kerman Bronze flag, c. 2400 BC  
 ![](https://upload.wikimedia.org/wikipedia/commons/9/94/Bronze_flag%2C_Shadad_Kerman%2C_Iran.JPG)
+
+extraordinary, nearly life-size clay statues placed with the dead, see Anau & [[China]]
