@@ -6,3 +6,5 @@
 𓁹 𓊩||(divinity) Osiris  
 [[𓄺]] 𓂋 𓀭||(divinity) Osiris| ⇔ [Osteo](bone)r Australis  
 𓉪 𓏏 𓏏||the shrouded one (of Osiris)(title of Vizier)|  
+
+[Azra](https://en.wikipedia.org/wiki/Azrael)el archangel of death (1/4) many eyed. 𓊨 𓁹
