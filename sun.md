@@ -8,6 +8,7 @@
 [𓇳](𓇳)𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš QED  
 [𓇳](𓇳) Sarah [[𒊓]][[𒄴]] [sa-aḫ](https://en.wiktionary.org/wiki/%F0%92%8A%93%F0%92%84%B4#Kassite)  
 [𓇳](𓇳) SoRa  > solar  
+𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29)
 
 [[𒌓]]  
 旦	dan4	DAWN  
