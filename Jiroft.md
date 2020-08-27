@@ -12,3 +12,5 @@ Shahdad Kerman Bronze flag, c. 2400 BC
 ![](https://upload.wikimedia.org/wikipedia/commons/9/94/Bronze_flag%2C_Shadad_Kerman%2C_Iran.JPG)
 
 extraordinary, nearly life-size clay statues placed with the dead, see Anau & [[China]]
+
+In December 2006, archaeologists discovered the world's earliest known artificial eyeball.[17] It has a hemispherical form and a diameter of just over 2.5 cm (1 inch). It consists of very light material, probably bitumen paste. The surface of the artificial eye is covered with a thin layer of gold, engraved with a central circle (representing the iris) and gold lines patterned like sun rays. The female whose remains were found with the artificial eye was **1.82 m tall (6 feet)**, much taller than ordinary women of her time. On both sides of the eye are drilled tiny holes, through which a golden thread could hold the eyeball in place. Since microscopic research has shown that the eye socket showed clear imprints of the golden thread, the eyeball must have been worn during her lifetime. The woman's skeleton has been dated to between 2900 and 2800 BCE.
