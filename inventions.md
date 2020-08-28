@@ -13,6 +13,8 @@ The pre-copper transfer of domesticated animals and plants needs further investi
 
 The bronze age came with a bag of new or refined [[Chalcolithic]] and [[Neolithic-inventions]]. Most had their beginnings a few thousand years earlier but only flourished under the central organization of copper kings:  
 
+![](https://upload.wikimedia.org/wikipedia/commons/8/80/Map_Ubaid_culture-en.svg)
+
 * kingship  𓀮  
 * metallurgy (𓃀 𓈞 𓄑 bronze from 3000BC)  
 * nobility [[𓋞]] 𓋟 𓋠 money  
