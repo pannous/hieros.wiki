@@ -87,16 +87,14 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 6th Yarmukian : 700 km trade network obsidian, pottery  
 * 6th polished stone vessels made of **alabaster** (or **marble**) in Yarmukian  
 * 6th **Pebble streets** in Yarmukian  
-* 6th courtyard houses, ranging between 250 and 700 m² in Yarmukian  
+* 6th **courtyard** houses, ranging between 250 and 700 m² in Yarmukian  
 * 6th [Yarmukian ](https://en.wikipedia.org/wiki/Yarmukian) : 4.15 m well  
 * 6th Hassuna: jar burials with venus & food => belief in the afterlife  
 
-* 6th millennium BC: Irrigation in Khuzistan, Iran  
-* 6000-3200 BC: Proto-writing found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.  
+* 6th millennium BC: **Irrigation** in Khuzistan, Iran  
+* 6000-3200 BC: **Proto-writing** found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.  
 * 5500 BC: Barbie **doll**   , Hamangia?  
-* 5300 BC: the village of [Hacilar](https://en.wikipedia.org/wiki/Hacilar) was heavyly fortified and had a small temple… newcomers!  
-* 5300 BC: mud-brick mortared with **lime**, red plastered floors, laid on a pebble base, no doorways  
-* 5000 BC: cupboards: Recesses in walls (red on creme)  
+* 5300 BC: the village of [Hacilar](https://en.wikipedia.org/wiki/Hacilar) was heavyly **fortified** and had a small temple… newcomers!  
 * 5000 BC: **Copper smelting** in Serbia, after millenia of cold metal working  
 * 5000 BC: **Cotton** thread, in Mehrgarh, Pakistan, connecting the copper beads of a bracelet.  
 * 5000 BC: Seawall in Israel  
