@@ -61,7 +61,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 8000–7500 BC: **Proto-city** – large permanent settlements, such as [Tell es-Sultan](https://en.wikipedia.org/wiki/Tell+es-Sultan) (Jericho) and Çatalhöyük, Turkey.  
 * 8000 BC: Patriarchic society [Aşıklı Höyük](https://en.wikipedia.org/wiki/Aşıklı+Höyük)??  
 * 7900 BC: **deep sea fishing **(tuna) , [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... later wales in France  
-* 7500 BC: **planned work camp** (Umm Dabaghiya)
+* 7500 BC: **planned hunt & work camp** (Umm Dabaghiya)
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding  
 * 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo)  
 * 7000 BC: **Tanned leather** in the Indus Valley site of [[Mehrgarh]], Pakistan.  
