@@ -76,3 +76,6 @@ Through contract with demotic priests, medieval Arabian scholars Al-Idrisi (Anwa
 
 
 Signs which appear outside their deterministic context and are thus used as letters or syllables are listed in the [[extended alphabet]].  
+
+
+The use of the Egyptian extended alphabet surely led to shifts in the spoken languages via phenomena such as https://en.m.wikipedia.org/wiki/Spelling_pronunciation
