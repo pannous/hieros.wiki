@@ -75,6 +75,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 7000-5000 BC [Peiligang culture](https://en.wikipedia.org/wiki/Peiligang_culture) one of the oldest pottery in ancient China  
 * 6500 BC Proper **windows** and **doors** in Basta near Beidha
 * 6500 BC Evidence of **lead smelting** in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
+* 6400 BC [tholoi](kurgan) burial buildings in Yarim Tepe
 * 6200 BC Community vessels 85 litres, [Nea Nikomedeia](https://en.wikipedia.org/wiki/Nea+Nikomedeia), Greece  
 * 6200 BC **Hip roof**, clay mixed with hay over thatch  (todo: older!)  
 * 6200 BC spindle **whorls** for spinning **wool**, Nea Nikomedeia, Greece & Iran! =>  
