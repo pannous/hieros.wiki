@@ -71,6 +71,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 7000-6700 BC pottery reaching Hassuna, stone vessels and White Ware were still being used  
 * 7000 BC **two level houses** in [Çayönü](https://en.wikipedia.org/wiki/Çayönü) Mureybet [Beidha ](https://en.wikipedia.org/wiki/Beidha_(archaeological_site))
 * 7000 BC kitchen & living rooms separated,  upper levels used as **granaries**/**workshops**  
+* 7th Millennium: **__copper hammering__** in Tell Sotto and Maghzaliyah 
 * 7000-5000 BC [Peiligang culture](https://en.wikipedia.org/wiki/Peiligang_culture) one of the oldest pottery in ancient China  
 * 6500 BC Proper **windows** and **doors** in Basta near Beidha
 * 6500 BC Evidence of **lead smelting** in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
@@ -79,7 +80,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 6200 BC spindle **whorls** for spinning **wool**, Nea Nikomedeia, Greece & Iran! =>  
 * 6200 BC woolen threads, ropes, lines, **leashes**! (woolen cloth and laces only 2000 years later!)  
 * 6000 BC: **Kiln** in Mesopotamia [Yarim Tepe](https://en.wikipedia.org/wiki/Yarim_Tepe)(Iraq)  
-* 6th Millennium: lead smelting and copper hammering in Anatolia and [Yarim Tepe](https://en.wikipedia.org/wiki/Yarim_Tepe)(Iraq)  
+* 6th Millennium: **lead smelting** and hot copper hammering in Anatolia and [Yarim Tepe](https://en.wikipedia.org/wiki/Yarim_Tepe)(Iraq)  
 * 6000–4800 BC [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) irrigation: Choga Mami 4700 BC 🗲 [[channel]]s, [[flax]]?  
 * 6,400 to 5,000 BC '[Ain Ghazal](https://en.wikipedia.org/wiki/Ain+Ghazal) & [Sha'ar HaGolan](https://en.wikipedia.org/wiki/Sha'ar+HaGolan):  
 * 6th Yarmukian : 700 km trade network obsidian, pottery  
