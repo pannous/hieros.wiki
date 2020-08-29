@@ -32,7 +32,8 @@ Upper Paleolithic to Early Mesolithic
 * 43.7 ka: Cave **painting** in Indonesia[47][48]  
 * 40-20 ka: Domestication of the Grey Wolf[49]  
 * 37 ka: **Mortar and pestle** in Southwest Asia.[50]  
-* 36 ka: Hemp **Weaving** – Indirect evidence for **linen** from Czechia[51], Georgia[52] and Moravia.[53] The earliest actual piece of woven cloth was found in Çatalhöyük, Turkey[54][55]  
+* 36 ka: Hemp **Weaving** – Indirect evidence from Czechia[51], Georgia[52] and Moravia.[53] The earliest actual piece of woven cloth was found in Çatalhöyük, Turkey[54][55]  
+* 36 ka: Hemp **Weaving** for **lines** and **cords**?
 * 35 ka: **Flute** in Germany[56] 70 ka South Africa?  
 * 33-10 ka: **Star chart** in France[57] and Spain.[58] **Symbolism**  
 * 28 ka: **Rope**[59]  
