@@ -34,7 +34,7 @@ Upper Paleolithic to Early Mesolithic
 * 40 ka: three-ply **cord** from a Neanderthal site 
 * 37 ka: **Mortar and pestle** in Southwest Asia.[50]  
 * 36 ka: Hemp **Weaving** – Indirect evidence from Czechia[51], Georgia[52] and Moravia.[53] The earliest actual piece of woven cloth was found in Çatalhöyük, Turkey[54][55]  
-* 36 ka: Hemp **Weaving** for **lines** and **cords**?
+* 36 ka: Hemp **Weaving** for **bags** and **sacks**?
 * 35 ka: **Flute** in Germany[56] 70 ka South Africa?  
 * 33-10 ka: **Star chart** in France[57] and Spain.[58] **Symbolism**  
 * 28 ka: **Rope**[59]  
