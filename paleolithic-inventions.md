@@ -31,6 +31,7 @@ Upper Paleolithic to Early Mesolithic
 * 44–42 ka: **Tally sticks** (see Lebombo bone) in Swaziland[46]  
 * 43.7 ka: Cave **painting** in Indonesia[47][48]  
 * 40-20 ka: Domestication of the Grey Wolf[49]  
+* 40 ka: three-ply **cord** from a Neanderthal site 
 * 37 ka: **Mortar and pestle** in Southwest Asia.[50]  
 * 36 ka: Hemp **Weaving** – Indirect evidence from Czechia[51], Georgia[52] and Moravia.[53] The earliest actual piece of woven cloth was found in Çatalhöyük, Turkey[54][55]  
 * 36 ka: Hemp **Weaving** for **lines** and **cords**?
@@ -40,6 +41,7 @@ Upper Paleolithic to Early Mesolithic
 * 28 ka: Phallus in Germany[60]  
 * 26 ka: **Ceramic Figurines** in Europe.[61] (not pottery)  
 * 23 ka: earliest known intensive usage of plants in the Levant, Ohalo II site  
+* 20 ka: **string** **cordage** found on **fired clay** in Europe, two-ply laid **rope** 7 mm diameter 15 ka
 * 19 ka: Bullroarer in Ukraine[62]  
 * 18 ka: First and only **settlement** [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)  
 * 16 ka: _**Pottery**_ in China, Korea, Japan[63]  
