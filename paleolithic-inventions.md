@@ -44,10 +44,13 @@ Upper Paleolithic to Early Mesolithic
 * 20 ka: **string** **cordage** found on **fired clay** in Europe, two-ply laid **rope** 7 mm diameter 15 ka
 * 19 ka: Bullroarer in Ukraine[62]  
 * 18 ka: First and only **settlement** [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)  
+* 18 ka: painted stones and plaquettes, Kebaran and Europe
 * 16 ka: _**Pottery**_ in China, Korea, Japan[63]  
 * 14.5 ka: **Bread** in Jordan[64][65]  
 * 14 ka: Dentistry in northern Italy[66]  
 * 14 ka: subterranean stone foundations for tents, No traces of mudbrick yet  
+
+![](https://upload.wikimedia.org/wikipedia/commons/2/2d/Engraved_Plaquette_with_bird_image_from_Ein_Qashish_South%2C_Jezreel_Valley%2C_Israel%2C_Kebaran_and_Geometric_Kebaran_deposits_%28ca._23ka_and_ca._16.5ka_BP%29.jpg)
 
 round houses have a diameter between three and six meters, and they contain a central round or subrectangular fireplace. In Ain Mallaha traces of postholes have been identified. Villages/camps can cover 15 to over 1,000 square meters.  
 
