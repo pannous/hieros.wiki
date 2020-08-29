@@ -40,7 +40,7 @@ Upper Paleolithic to Early Mesolithic
 * 28 ka: **Rope**[59]  
 * 28 ka: Phallus in Germany[60]  
 * 26 ka: **Ceramic Figurines** in Europe.[61] (not pottery)  
-* 23 ka: earliest known intensive usage of plants in the Levant, Ohalo II site  
+* 23 ka: **gardening** : intensive usage of plants in the Levant, Ohalo II site  
 * 20 ka: **string** **cordage** found on **fired clay** in Europe, two-ply laid **rope** 7 mm diameter 15 ka
 * 19 ka: Bullroarer in Ukraine[62]  
 * 18 ka: First and only **settlement** [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)  
