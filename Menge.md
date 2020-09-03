@@ -12,6 +12,7 @@ mostly M+N Mengen:
 [𓏶](𓏶) 'M' medi mitte middle metric measure manger mangel mast++ minus-- [𓅓](𓅓)[𓃺](𓃺)  
 𒀭 multi 𒄬 𒈹 MathemaTheia  𒈠𒆷 many/multa  
 𒈨𒌍 MEŠ 𒎌 much Mehrzahl many Einige 𒃻𒅆 NÍG  
+𒅓 IMIN [[7]] 𒄿𒈫 5+2 
 
 
 0 [𓅓](𓅓) [𓅱](𓅱) manu@celtic [𓂜](𓂜) empty hand  
