@@ -7,7 +7,7 @@ phone|sign|meaning
 RA2	| 𒁺 | raise  
 RA	| 𒊏 | raw(up) bad/beat  
 RAB	| 𒊐 | {clamp}  
-RAK	| 𒊩 | rock ♀  
+RAK	| 𒊩 | Rock ♀  
 RE	| 𒊑 | rest re à 𓂋  
 RI2	| 𒌷 | uRise  
 RE2	| 𒌷 | arise  
@@ -23,3 +23,4 @@ RIN	| 𒆸 | ring
 RU	| 𒊒 | round  
 RU6	| 𒂔 | ruin EDEN  
 RU12	| 𒂗 | Ruler/Rex/Regent  
+IR 	| 𒅕 | arse [[𓂋]]
