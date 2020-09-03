@@ -46,3 +46,5 @@
 [[Y]]|[𓏭](𓏭)  
 [[Z]]|[𓊃](𓊃)  
 [[SH]]|[𓈙](𓈙)  
+
+[Corpus](https://mjn.host.cs.st-andrews.ac.uk/egyptian/texts/corpus/pdf/)
