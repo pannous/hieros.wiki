@@ -5,6 +5,8 @@ Terminal symbols
 [[𓏝]] -ø -ta -[[ty]] < -𐌸𐌰 -ter -[[tion]] -[[tum]] -dom -tiness -𐌸𐍃 -𐌸𐍅𐌰  
 [𓇾](𓇾) Terminal symbol for 'ter'(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar  
 
+𓏮 𒁴 -tim ⋍ 𒌈 -tum -dom
+
 [[𓏥]] III Terminal 𓏥[[𓏠]]𓈖 symbol for plural nouns, verbs etc see [numbers](Numbers)  
 [[𓏮]] 𒋰 (TAB)MIN 𓊵 Terminal -ty -𐌸𐌰 [dual](Dual) [plural](Plural)  
 [[𓏤]] -ζ -𐍃 -OS / -ON  
