@@ -2,7 +2,7 @@ Terminal symbols
 
 [𓏛](𓏛) general terminal symbol for [[nouns]], verbs, etc  
 [𓏛](𓏛) -𒀀𒀀𒋻 -aatar  
-[[𓏝]] -ø -ta -ty < -𐌸𐌰 -ter -tion -tum -dom -tiness -𐌸𐍃 -𐌸𐍅𐌰  
+[[𓏝]] -ø -ta -[[ty]] < -𐌸𐌰 -ter -[[tion]] -[[tum]] -dom -tiness -𐌸𐍃 -𐌸𐍅𐌰  
 [𓇾](𓇾) Terminal symbol for 'ter'(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar  
 
 [[𓏥]] III Terminal 𓏥[[𓏠]]𓈖 symbol for plural nouns, verbs etc see [numbers](Numbers)  
