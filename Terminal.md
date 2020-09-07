@@ -6,7 +6,7 @@ Terminal symbols
 [𓇾](𓇾) Terminal symbol for 'ter'(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar  
 
 𓏮 [[𒋾]] TI ty [[𒁴]] -tim ⋍ [[𒌈]] -tum -dom
-𓏥 multies [[mes]] [[menge]]
+𓏥 multies mehrzahl [[𒈨𒌍]] [[MES]] [[menge]]
 
 [[𓏥]] III Terminal 𓏥[[𓏠]]𓈖 symbol for plural nouns, verbs etc see [numbers](Numbers)  
 [[𓏮]] 𒋰 (TAB)MIN 𓊵 Terminal -ty -𐌸𐌰 [dual](Dual) [plural](Plural)  
