@@ -13,6 +13,8 @@
 
 𓈎𓄿𓅱𓀠||height, top (of voice)|cry! [[kur]]ie kyrie  
 
+𓊹[[𓌨]] curse 𓅱𓉻𓂝𓄿𓀁
+
 号 haó [[HOWL]]  
 呼 hū howl,hoot,…  
 哭 kū cry  
