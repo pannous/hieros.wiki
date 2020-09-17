@@ -2,7 +2,7 @@
 
 𓎡𓉔𓄿𓀁𓂡 cry
 𓎡𓉔𓄿𓏝 raise (the voice)
-𓎡𓇋𓀁 cry out
+𓎡𓇋𓀁 cry out | [qiz](chat) [𐌵𐌹𐍃𐍃](chat)  
 𓐍𓂋𓊤𓃭𓅱𓀁 voice, noise|cry
 𓐍𓂋𓊤𓆑𓏮 says (he)
 𓐍𓂋𓊤 𓋴𓈖𓏥 so say they 
