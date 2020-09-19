@@ -82,7 +82,8 @@ current
 [𓂝](𓂝) cheiro => care 𓂝𓍯𓂡 careful! 𓁹𓉔𓂋𓏜  𓎔? ⇔ 𓍿𓎛𓅱𓄑𓏥 ?  
 [𓇥](𓇥) Korb / cure / kerker ⇔ carpet?  
 [𓂙](𓂙) crew ⇔ 𓐑 𓏥 oar  
-[𓂚](𓂚) guerre/archer  
+[[𓊤]] crew  ⇔ [[cry]] decree [[𓊤]]𓅱𓇋𓇋𓅱𓂡𓏥 guerre     
+[𓂚](𓂚) guerre/archer ܩܪܒܐ‎ qarbā® 𓊤𓏲𓇋𓇋𓏱 gwar 𓀍 kwarrior 𓎡𓆑𓂝𓁹 𓀐  
 [𓀗](𓀗) 𓎡𓎛[𓎡𓎛](duplication) γέρω gero hiero greis (high age)  
 [𓅨](𓅨) ḡurāb غُرَاب‎ = Rabe = herb, very great [𓅨](𓅨)𓂋𓏏 √gVrt [𓊿](𓊿)  
 [𓁷](𓁷) Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf  
