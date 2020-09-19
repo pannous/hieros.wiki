@@ -19,9 +19,11 @@ some prominent examples are:
 𓇋 [𓆛](𓆛) 𓈖 𓋴 𓏏 ᵛanisette [anise](https://en.wiktionary.org/wiki/anise#Translations) vs :  
 𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 incense ⋍ inSenther 薫香 くんこう kunkō խունկ xunk 香 xiāng ⇔ Ginger 姜 jiāng  
 𓇔 𓌽 [sugar](https://en.wiktionary.org/wiki/sugar#Translations) (su'ger: Süd-Gerste = southern barley/grains)  
-𓇓 𓇗 sesame σησάμη שושמא‎ šūššmā שומשומא‎ šumššumā  Akkadian 𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ 👍  “oil plant” compound of 𒉌 (/šaman/, “oil”) and 𒌑 (/šammu/, “plant”). ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  🌣 ☼ Samas=Sun  
+𓇓 𓇗 sesame σησάμη שושמא‎ šūššmā שומשומא‎ šumššumā  
+𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ 👍  “oil plant” compound of 𒉌 (/šaman/, “oil”) and 𒌑 (/šammu/, “plant”). ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  🌣 ☼ Samas=Sun  
 [𓐍](𓐍)𓐍 [kara](𓐍) char-coal-gray/black ⇔  
 𓐍 [karon](𓐍) 𓎡𓄿𓅱 gray-green  
+𓎛 𓊨 𓏏 𓆱 Kurseat [[chair]]  
 [𓅬](𓅬) Ganter 𓋴𓏠𓈖𓅭 Gans Ganza Gwaz goose …  
 [𓄛](𓄛)[𓄜](𓄜) deer [der](der) θηρίον/Tier/deer/δέρμα/derma/עוֹר/тиреtire/leather  
 
