@@ -3,7 +3,7 @@
 ⲙⲁⲗⲗⲟⲛ more… ⇔ ameliorate  
 mostly M+N Mengen:  
 
-[𓏠](𓏠) 門 mén plural see [Gypsies](Gypsies) or below  
+[𓏠](𓏠)𓈖 門 mén plural see [Gypsies](Gypsies) or below  
 [𓏠](𓏠)  Menge manche many Maß Maat math Mathematik salaMander[𓆈](𓆈)  
 [𓏠](𓏠)  mânâ ܡܢܐ‎  manû = 𐎎𐎐𐎚 mnt AMOUNT / count = [għadd](cut) ⋍ cut⇔cattle Q.E.D.  
 [𓋳](𓋳) [gar](gar)ment gameⁿ  
