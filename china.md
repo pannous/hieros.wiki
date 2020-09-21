@@ -102,3 +102,7 @@ Zhōngguós [Kahn](Kahn) > Djingis Khan?
 The skulls at Shimao foreshadowed the massive human sacrifice that became what Li calls “a defining attribute of Shang civilization” many centuries later (from around 1600 to 1046 B.C.) before succeeding dynasties put an end to the practice.
 
 Shimao stone structures have more relation to the steppe than to the Central Plains. Of course they do. Shimao also introduced oxen and sheep as herded animals for subsistence … and metallurgy. 
+
+
+Jew’s harp musical instrument
+“Shimao is the birthplace of the mouth reed,” says Sun, noting that the instrument spread to more than 100 ethnic groups across the world. “It is an important discovery that provides valuable clues to explore the early flows of population and culture.”
