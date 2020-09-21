@@ -21,6 +21,7 @@ sumero⇔numero
 compute <> [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic) חָשַׁב հաշիւ ha.[saper](savoir) <>
 
 𓊃𓊪[𓊗](𓊗) ⇔ [compute](Numbers) > count  
+𓊃𓊪[𓊗](𓊗) ⇔ 𓎛𓋴 𓃀𓐎 okubala,kubara 𓁹.𓐎𓏛  
 𓊃𓊪𓊗 simpel<temp πτωμα ptoma (time) symptom [sambet](sambet) [7](7) septime [10](10)?  
 
 
