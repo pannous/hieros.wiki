@@ -4,7 +4,7 @@ Wild grains were collected and eaten from at least 105,000 years ago.
 
 However, domestication did not occur until much later.  
 
-**Pigs** were domesticated in Mesopotamia around 11,000 BC, followed by sheep between 11,000 BC and 9000 BC. Cattle were domesticated from the wild aurochs in the areas of modern Turkey and Pakistan around 8500 BC.  
+**Pigs** were domesticated in Mesopotamia around 11,000 BC, followed by sheep between 11,000 BC and 9000 BC. Cattle were domesticated from the wild aurochs in the areas of modern Turkey and Pakistan (near Oxus) around 8500 BC.  
 
 Starting from around 9500 BC, the eight Neolithic founder crops – emmer wheat, einkorn wheat, hulled barley, peas, lentils, bitter vetch, chick peas, and flax – were cultivated in the Levant. Rye  
 

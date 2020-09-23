@@ -13,3 +13,10 @@ Tupian	name 	𓂋  (téra, réra, héra)
 BANTU	name erinnya! 𓂋 𓈖 eliira  
 CELTIC	name	*anman		𓂋 𓈖  hanow 	enw	ainmm	ainm	ainm	ennym	anuana 	anv  
 tibeto-burman	name 	အမည်, နာမည် 	a myi, na me 	Armyañ 𓂋𓈖 མིང 	ming 	མིང 	meng /meŋ˩/  
+
+Nameh in Persian means [book](https://de.wikipedia.org/wiki/Gandschn%C4%81me)  
+Sumero means número
+
+[English last names explained](http://www.localhistories.org/surnames.html)
+
+[[professions]]

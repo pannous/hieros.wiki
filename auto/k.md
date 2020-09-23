@@ -1,7 +1,9 @@
-[𓎡](𓎡)  
+K [𓎡](𓎡) 
 
- kù [[𒆬]] Kupfer …  
+[[𓊖]] [[KUR]] [[𓌨]] CHR [[𓐍]] KR ↔ Ḫ [[𓎛]] 𓎼 𓍱
+
  ke/KI [[𒆠]] [[Kur]]  
+ kù [[𒆬]] Kupfer …  
  kà/GA [[𒂵]] [[carry]]  
  ké/GI [[𒄀]] [[cane]]  
  ku4 [[𒆭]] [[come]]  

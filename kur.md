@@ -1,4 +1,4 @@
-KUR international mega root of urbanization (and Egyptian variants)  
+KUR international mega root cluster of urbanization (and Egyptian variants)  
 
 
 It was of outmost importance to Indo-**Ger**manic pioneers.  
@@ -19,6 +19,8 @@ core ⇨ grain,heart,meat,center,cover⇨...
 growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...  
 circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER  
 
+[𓊖](𓊖) Gorod го́род 𓊖𓏏𓏤 ⋍ city quarters [4](4) 
+[𓊖](𓊖) court כְּפַר 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ... 
 [𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Goth) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
 [𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير‎ [[𓅆]]  
@@ -28,8 +30,6 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר‎, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
-[𓊖](𓊖) Gorod го́род 𓊖𓏏𓏤 ⋍ city quarters [4](4) 𓊖 (tall tell Teil 𓇸𓇷𓊕𓈇𓏤 town 장 [ting](Ting))  
-[𓊖](𓊖) court 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
 [[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 [𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
 [𓐍](𓐍) Egyptian Letter *Kr/Cr/Chr/Scr gray/char-coal-black kara  

@@ -1,6 +1,11 @@
 Human race 𐀪 人 ris  𓂋𓍿𓏏𓀀𓏥  
 
-Adam Ris 𐀪 (Linear B)  
+𒀊𒊏𒀀𒌈 ab-ra-a-tum Abrahami
+
+𒉌𒅆 ni-ši insan Menschen
+
+Adam Ris 𐀪 (Linear B) 𓅚 𓇋 𓇋 𓏏 <  
+Ritter  𓂋  𓍿  𓏏  𓀀  𓏥  Erectus  
 Recke = Warrior +++  
 Rekka@Edda (hero)  
 Rassana@Etruskan ⇔ Ross 🐎  

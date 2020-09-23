@@ -1,16 +1,19 @@
 [Home](Home)  
-[Live](https://pannous.github.io/hieros/)  
-[PIE](PIE) [[inventions]]  
+[PIE](PIE) 
+[[Inventions]]  
 [Kur](kur)  
 [Signs](Gardiner-signs)  
-[Dictionary](http://hieros.pannous.com/)  
 [Keyboard](http://hieros.pannous.com/)  
+[Dictionary](http://hieros.pannous.com/)  
+[Corpus](https://mjn.host.cs.st-andrews.ac.uk/egyptian/texts/corpus/pdf/)
+
 [Axioms](Axioms)  
 [Grammar](Grammar)  
 [Pronouns](Pronouns)  
 [Numbers](Numbers)  
 [Highlights](Highlights)  
 [Cosmos](cosmos)  
+
 [[Gothic]]  
 [[Akkadian]]  
 
