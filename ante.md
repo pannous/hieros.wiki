@@ -30,3 +30,7 @@ ubiquitous prefix later in [[gothic]]:
 
 
 "Anrede" vs [achter](achter) after  
+
+vocative ᾰ̓́νᾰ (ána) is only used in the phrases ὦ ἄνα (ô ána, “O king”) or ὦνα (ôna), and Ζεῦ ἄνα (Zeû ána, “O Zeus”), and always as an address to gods:
+
+Tocharian A [nātäk](ntr) (“lord”) (female counterpart nāśi (“queen”); cf. ᾰ̓́νασσᾰ (ánassa)), from a Proto-Indo-European *w(n̥)nákts (“lord”)
