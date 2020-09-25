@@ -27,3 +27,5 @@ One of the [[axioms]] of revised language theory is:
 If words from language familie(s) with historic [close contact](wanderwords) look similar on the surface they are most likely connected, if only through [[phono-semantic-matching]]:  
 
 شرم • šarm სირცხვილი sircxvili 耻辱 chǐrǔ shame ( perhaps ;)  
+
+Pilz βωλίτης bōlítēs lettuce/ https://en.m.wiktionary.org/wiki/porcini < pork
