@@ -5,10 +5,10 @@ The one HARAPPA individual for which [we have DNA](https://www.theatlantic.com/s
 
 There were two major migrations into India in the last 10,000 years.
 
-The first one originated from the Zagros region in south-western Iran (which has the world's first evidence for **goat** domestication) and brought agriculturists, most likely herders, to India.
+The first one originated from the Zagros region in south-western Iran (which has the world's first evidence for **goat** domestication) and brought **agriculturists**, most likely herders, to India.
 
 This would have been between 7,000 and 3,000BCE. These Zagrosian herders mixed with the earlier inhabitants of the subcontinent - the First Indians, descendants of the Out of Africa (OoA) migrants who had reached India around 65,000 years ago - and together, they went on to create the Harappan civilisation.
 
-In the centuries after 2000 BCE came the second set of immigrants (the Aryans) from the Eurasian Steppe, probably from the region now known as Kazakhstan. They likely brought with them an early version of Sanskrit, mastery over horses and a range of new cultural practices such as sacrificial rituals, all of which formed the basis of early Hindu/Vedic culture. 
+In the centuries after 2000 BCE came the second set of immigrants (the Aryans) from the Eurasian Steppe, probably from the region now known as Kazakhstan. They likely brought with them an early version of **Sanskrit**, mastery over horses and a range of new cultural practices such as sacrificial rituals, all of which formed the basis of early Hindu/Vedic culture. 
 
 Compare [[Mehrgarh]]
