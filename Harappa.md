@@ -12,3 +12,5 @@ This would have been between 7,000 and 3,000BCE. These Zagrosian herders mixed w
 In the centuries after 2000 BCE came the second set of immigrants (the Aryans) from the Eurasian Steppe, probably from the region now known as Kazakhstan. They likely brought with them an early version of **Sanskrit**, mastery over horses and a range of new cultural practices such as sacrificial rituals, all of which formed the basis of early Hindu/Vedic culture. 
 
 Compare [[Mehrgarh]]
+
+Sanskrit has significantly influenced the phonology, lexicology, morphology and grammatical systems of South Indian languages[30] of Kannada,[31] Telugu,[30] Tamil[32] and Malayalam.[33]
