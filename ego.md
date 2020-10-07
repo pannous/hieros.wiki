@@ -17,6 +17,7 @@ The r component becomes evident in the reading and meaning of [[𒊌]] as •URS
  Ego  VAva cu me han.  
 I am your father  
 
-ego vs siego > zu Euch 𒍣𒄿𒅅 zi-i-ik, “you”  
+ego vs siego > zu Euch 𒍣𒄿𒅅 zi-i-ik, “you”   
+1. ek 2. second person
 
 ego <> eyo eje ezome : https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-Aryan/a%C5%BA%CA%B0%C3%A1m
