@@ -1,4 +1,4 @@
-AT < [[𒀜]] ANTE < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu next-to  
+AT < [[𒀜]] ANTE < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to  
 
 [[𓏅]]𓈖𓏏 front > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí
 
