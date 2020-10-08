@@ -16,3 +16,5 @@ Compare [[Mehrgarh]]
 Sanskrit has significantly influenced the phonology, lexicology, morphology and grammatical systems of South Indian languages[30] of Kannada,[31] Telugu,[30] Tamil[32] and Malayalam.[33]
 
 There is (still) no direct evidence of any such thing as an "Aryan Invasion". This might be due to Aryans being 'city-smiters' but one would at least expect to find some remnants of their camps.
+
+“The  horse-and  chariot-rich  Vedic  texts  are  characterized  by  smalltribal units of late Bronze Age pastoralists roaming around the Punjab”.
