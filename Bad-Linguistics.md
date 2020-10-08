@@ -43,6 +43,10 @@ The vulgar reading αίσχος aíschos is even identical to the German 'aisch'
 ajá, ožỹs, αἴξ, ayc ‘goat’ cannot be reconstructed as PIE *h2eiǵ- … or *aiǵ-, a form that violates PIE phonology in two different ways:  
 1) it starts with a vowel and 2) it contains **a.  
 
+The complete absurdity  of  proposing  a  language  with just  one  vowel ('a' not included) is thankfully recognized by   eminent  Polish  linguist  Witold  Manczak. 
+
+
+
 The focus on directionality is often misguided, for example in the lack of contemporary old Proto-Germanic documents it's near impossible to say whether a term entered Germanic from Latin or the other way round.  
 
 Absurdly linguists declared 'sabbat' the root and explain dozens of variants with 'm' [[sambet]] as nazalized(?) derivations.  
