@@ -35,6 +35,8 @@ In fact we suggest (and David Reich's recent DNA analysis tentatively confirms) 
 
 Many of these texts describe the position of the polar star Dhruva Nakshatra in detail. It is said that it was in ‘Simsumara’ constellation. The constellation is stated to have 14 stars andall are named after various Vedic Devas and demigods, though the names oftendiffer in different texts.  Dhruva was the last in the tail of Simsumara or Dolphin.This description matches that of what we now call the Draco constellation inevery respect. Draco or dragon also has 14 visible stars. Thuban is the last in thetail of Draco.  Kochab and Polaris do not match this description in any way. Thuban or α Draconis was the polar star about 2900 BCE.
 
+As Pargiter has pointed out, the north-West frontier never had any ancient sacred memories and was never regarded with reverence.  On the contrary, it was thought of as land of barbarians or as ‘Mlecha’ country; a very unlikely attitude if their ancestor’s home-land was in that  direction.   
+
 Conclusion: The composers of the Rgveda, "Aryans" must have been present at the flourishing of the Harappa civilization, likely being their [founders](PIE). That would make PIE slightly older, namely originating from ~4000BC.
 
 Keep in mind that the Harappa culture was by far the most populous of its time (west of China), just like the Hindi are now.
