@@ -34,3 +34,5 @@ In fact we suggest (and David Reich's recent DNA analysis tentatively confirms) 
  There  are  many  references  in  Rgveda  to  River  [**Sarasvati**](https://en.wikipedia.org/wiki/Saraswati#Saraswati_as_a_river).   Many  hymns describe it as a very large river.  RV 10.75 says it flowed between River Yamuna and Satlej.  A palaeo-canal that fits the description is now visible in the area. But this river had become a small rain-fed one by 3000 BCE and dried up by 2000 BCE, just about the time Harappan civilization was disintegrating. 
 
 Conclusion: The composers of the Rgveda, "Aryans" must have been present at the flourishing of the Harappa civilization, likely being their [founders](PIE). That would make PIE slightly older, namely originating from ~4000BC.
+
+Keep in mind that the Harappa culture was by far the most populous of its time (west of China), just like the Hindi are now.
