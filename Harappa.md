@@ -37,6 +37,8 @@ Many of these texts describe the position of the polar star Dhruva Nakshatra in 
 
 As Pargiter has pointed out, the north-West frontier never had any ancient sacred memories and was never regarded with reverence.  On the contrary, it was thought of as land of barbarians or as ‘Mlecha’ country; a very unlikely attitude if their ancestor’s home-land was in that  direction.   
 
-Conclusion: The composers of the Rgveda, "Aryans" must have been present at the flourishing of the Harappa civilization, likely being their [founders](PIE). That would make PIE slightly older, namely originating from ~4000BC.
+The only ‘migration myth’ mentioned in Vedic literatureis the one by the first man; [Manu](Menes), from the south; across the seas. 
+
+Conclusion: The composers of the Rgveda, "Aryans" must have been present at the flourishing of the Harappa civilization, likely being their [founders](PIE). That would make PIE slightly older, namely originating from ~4000BC. Harappans where [children of man](human), coming via Susa or most definately via the Persian sea.
 
 Keep in mind that the Harappa culture was by far the most populous of its time (west of China), just like the Hindi are now.
