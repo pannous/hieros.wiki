@@ -22,3 +22,5 @@ There is (still) no direct evidence of any such thing as an "Aryan Invasion". Th
 Evidence for the so-called massacre of the population of Mohenjo-Daro (Wheeler 1966) was actually found in several archaeological layers, and the irregular arrangement of skeletons may very well be due to flooding that swept the corpses into a street corner and buried them here and there. 
 
 According to Surahmaniam et.al., (2019) people from NW India were migrating into Central Asia in large numbers in the third millennium BCE.
+
+“If the steppe nomads had a dominating presence in North-West India in thesubsequent centuries, it would certainly be reflected in the culture and lifestyleof  the  locals.   But  what  is  apparent  in  the  area  has  nothing  in  common  withthose  of  second-millennium  steppes.   But  there  are  many  similarities  betweenthe culture and life style of IVC settlements and those in the Ganga YamunaDoab and areas further east in later centuries. There are obvious signs of culturalcontinuity between IVC and these later settlements and many of these can befound even in present-day Indians.”
