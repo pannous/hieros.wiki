@@ -13,6 +13,8 @@ Hopefully in the coming years all other so-called independent developments will 
 
 Especially the introduction of the Neolithic package in the Ethiopian highlands, the Sahel, and West Africa about the same time.  
 
+The Early Neolithic people mostly carried Haplogroups G2 and [H](https://en.wikipedia.org/wiki/Haplogroup_H_(Y-DNA))
+
 [First settlers](EEF) (with pottery)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/European-middle-neolithic-en.svg/1400px-European-middle-neolithic-en.svg.png)  
 New genetic shows that the migration of agriculturalists from the Middle East reached Europe via Anatolia and mostly replaced old indiginous strains. Only rarely did pottery spread to stone-age cultures in a non-disruptive way:  
