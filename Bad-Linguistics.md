@@ -88,3 +88,5 @@ root of wind = *h₂uh₁-ent- even though all languages have a 'w'!     𒄷�
 They connect path and Boot/bottle bottom to pontos instead of pod
 https://en.m.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/pónteh₁s
 Which is interesting and might contain some truth as pod is Bein in German
+
+Also, the hypothesis that PIE schwa *ə was a consonant, not a vowel, … [makes no sense]
