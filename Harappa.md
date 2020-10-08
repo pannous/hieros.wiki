@@ -17,6 +17,8 @@ Sanskrit has significantly influenced the phonology, lexicology, morphology and 
 
 There is (still) no direct evidence of any such thing as an "Aryan Invasion". This might be due to Aryans being 'city-smiters' but one would at least expect to find some remnants of their camps.
 
-“The  horse-and  chariot-rich  Vedic  texts  are  characterized  by  smalltribal units of late Bronze Age pastoralists roaming around the Punjab”.
+“The  horse-and  chariot-rich  Vedic  texts  are  characterized  by  small tribal units of late Bronze Age pastoralists roaming around the Punjab”.
 
 Evidence for the so-called massacre of the population of Mohenjo-Daro (Wheeler 1966) was actually found in several archaeological layers, and the irregular arrangement of skeletons may very well be due to flooding that swept the corpses into a street corner and buried them here and there. 
+
+According to Surahmaniam et.al., (2019) people from NW India were migrating into Central Asia in large numbers in the third millennium BCE.
