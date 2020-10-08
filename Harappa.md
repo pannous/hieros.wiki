@@ -33,6 +33,8 @@ In fact we suggest (and David Reich's recent DNA analysis tentatively confirms) 
 
  There  are  many  references  in  Rgveda  to  River  [**Sarasvati**](https://en.wikipedia.org/wiki/Saraswati#Saraswati_as_a_river).   Many  hymns describe it as a very large river.  RV 10.75 says it flowed between River Yamuna and Satlej.  A palaeo-canal that fits the description is now visible in the area. But this river had become a small rain-fed one by 3000 BCE and dried up by 2000 BCE, just about the time Harappan civilization was disintegrating. 
 
+Many of these texts describe the position of the polar star Dhruva Nakshatra in detail. It is said that it was in ‘Simsumara’ constellation. The constellation is stated to have 14 stars andall are named after various Vedic Devas and demigods, though the names oftendiffer in different texts.  Dhruva was the last in the tail of Simsumara or Dolphin.This description matches that of what we now call the Draco constellation inevery respect. Draco or dragon also has 14 visible stars. Thuban is the last in thetail of Draco.  Kochab and Polaris do not match this description in any way. Thuban or α Draconis was the polar star about 2900 BCE.
+
 Conclusion: The composers of the Rgveda, "Aryans" must have been present at the flourishing of the Harappa civilization, likely being their [founders](PIE). That would make PIE slightly older, namely originating from ~4000BC.
 
 Keep in mind that the Harappa culture was by far the most populous of its time (west of China), just like the Hindi are now.
