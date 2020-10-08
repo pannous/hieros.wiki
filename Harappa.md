@@ -14,3 +14,5 @@ In the centuries after 2000 BCE came the second set of immigrants (the Aryans) f
 Compare [[Mehrgarh]]
 
 Sanskrit has significantly influenced the phonology, lexicology, morphology and grammatical systems of South Indian languages[30] of Kannada,[31] Telugu,[30] Tamil[32] and Malayalam.[33]
+
+There is (still) no direct evidence of any such thing as an "Aryan Invasion". This might be due to Aryans being 'city-smiters' but one would at least expect to find some remnants of their camps.
