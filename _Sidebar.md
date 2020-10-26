@@ -17,7 +17,7 @@
 [[Gothic]]  
 [[Akkadian]]  
 
-[Alphabet:](Alphabet)  
+[Alphabet:](Alphabet)  [•](https://github.com/pannous/angle/wiki/)
 
 äЯ|[𓄿](𓄿)  
 |-----|----|  
