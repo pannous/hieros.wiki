@@ -14,6 +14,7 @@ However the semitic branch is much broader and at its center is the word
 𓎛 𓃀 𓋴 𓋳 𓁶 𓏤||cover the head|  
 𓎛 𓃀 𓋴 𓋳 𓁷 𓏤||be inaccessible to pleas (cover the face)|  
 𓎛 𓃀 𓋴 𓏏 𓅱||cloth|covas ⇔ chevans  חפף kâphâ : COVER ++ I18N ENDE SEM  
+𓎛 𓃀 𓋴 𓏏 𓅱 || Herbst™| harvest cover
 𓎛 𓃀 𓋴 𓏲 𓋳 𓏥 𓏤||deception ?|  
 
 𓎡 𓄿 𓊪 𓏏 𓆳||covers|copheth ++ ⇔ Kappen  
