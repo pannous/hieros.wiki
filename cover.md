@@ -40,4 +40,7 @@ Koffer
 
 cover itself is part of the cyper/[[super]] root,  
 meaning high(est) head:cephal over above.  
-Super-Dachung > Cover-Dachung > überdachung  
+[[Super]]-Dachung > Cover-Dachung > Überdachung  
+
+Schatz < Schutz < Schultz < Schildh 𐍃𐌺𐌹𐌻𐌳𐌿𐍃 s'gilde  s'keyt  < sCOVERT > shed Halde Schale shell hall 
+
