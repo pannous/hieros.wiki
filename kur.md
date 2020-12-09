@@ -74,8 +74,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [[𓅐]] Geier [[Gaia]] = [[Nature]] / [[Mutter]] Erde für Germanen  
 [𓋓](𓋓)[𓋘](𓋘) crown ⋍ 𓐍𓏏𓏮𓋘 @ kur/throne ⲁⲛϫⲱϫ AnKuron 円𐘮⋍京 *KRAŊ=京  𓋚𓋙𓋒𓋑𓋔  
 [𓐍](𓐍) gray kara kala[de]: dark color  𓋴𓈎𓂋𓌪 scar ⇔ 𓊿𓊻  
-𓈎𓂋𓂋𓊡  storm (-cloud)|coort कोहरा kohrā.di grottig > cloudy  4 Kur-Winde™  
-current  
+𓈎𓂋𓂋𓊡  storm (-cloud)|coort कोहरा kohrā.di grottig > cloudy  4 Kur-Winde™ current  
 [𓎼](𓎼)𓎼𓂋𓎛 кар (kar) deaf ⇔ 𓋴𓎼𓂋𓎛𓂢𓏛 secure  
 [𓌗](𓌗) cord,Kord ⇔ 𓋴𓌗𓂋𓎗𓅱𓆓𓏛 secure = 𓋴𓂋𓌗 ⋍ 𓊃𓐍 ⇔ 𓊃𓈎𓄿𓀏𓋹  
 [𓎡](𓎡)𓄿𓀁 care / calm ϥⲁⲓⲣ ⇔ ϫⲓⲛϥⲓⲣ anxiety/thinker ⲱⲟⲩϣ worries  𓇥𓂋[𓄔](𓄔) sentir  
