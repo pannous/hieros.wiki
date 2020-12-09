@@ -1,3 +1,5 @@
 [[𓃗]] Pegasus 𓊃𓊃𓅓 'ass-mare  
 [[𓃗]] mare mère ♀  
 [[𓃘]] mule male ♂  马驴 mǎlu 牡骡 mǔluó  
+
+𓃗  घोड़ा ghoṛā Gaul khuras धेड़ा horse  
