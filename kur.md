@@ -19,7 +19,7 @@ core ⇨ grain,heart,meat,center,cover⇨...
 growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...  
 circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER  
 
-[𓊖](𓊖) Gorod го́род 𓊖𓏏𓏤 ⋍ city quarters [4](4) 
+[𓊖](𓊖) Gorod го́род 𓊖𓏏𓏤 ⋍ city quarters [4](4)  
 [𓊖](𓊖) court כְּפַר 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
 [𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Goth) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
@@ -81,7 +81,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓂝](𓂝) cheiro => care 𓂝𓍯𓂡 careful! 𓁹𓉔𓂋𓏜  𓎔? ⇔ 𓍿𓎛𓅱𓄑𓏥 ?  
 [𓇥](𓇥) Korb / cure / kerker ⇔ carpet?  
 [𓂙](𓂙) crew ⇔ 𓐑 𓏥 oar  
-[[𓊤]] crew  ⇔ [[cry]] decree [[𓊤]]𓅱𓇋𓇋𓅱𓂡𓏥 guerre     
+[[𓊤]] crew  ⇔ [[cry]] decree [[𓊤]]𓅱𓇋𓇋𓅱𓂡𓏥 guerre  
 [𓂚](𓂚) guerre/archer ܩܪܒܐ‎ qarbā® 𓊤𓏲𓇋𓇋𓏱 gwar 𓀍 kwarrior 𓎡𓆑𓂝𓁹 𓀐  
 [𓀗](𓀗) 𓎡𓎛[𓎡𓎛](duplication) γέρω gero hiero greis (high age)  
 [𓅨](𓅨) ḡurāb غُرَاب‎ = Rabe = herb, very great [𓅨](𓅨)𓂋𓏏 √gVrt [𓊿](𓊿)  

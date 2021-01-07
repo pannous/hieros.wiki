@@ -24,7 +24,7 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𓌸𓂋 mari [[𒄩]] [[𒈨]][[𒊑]][[𒄿]] [[𒊭]] her mari.ša (her married husband)  
 𓌸𓂋𓏏 marita مرات‎ mrat (married wife) Magt 𐎀𐎘𐎚 < Magrit  
 𓌸[[𓂋]]𓏏 Magt > mugghieri mugere moulier  
-𓌸[[𓂋]]𓏏 ሚስት mist mistress, γαμετή gametḗ Gemahlin, δάμαρ dámar Dame <> Marianik™  𓅓 𓂝 𓎛 𓆰 𓈖 𓎡 𓀀 companion मित्र mitra 𐎷𐎰𐎼  
+𓌸[[𓂋]]𓏏 ሚስት mist mistress, γαμετή gametḗ Gemahlin, δάμαρ dámar Dame ⇔ Marianik™  𓅓 𓂝 𓎛 𓆰 𓈖 𓎡 𓀀 companion मित्र mitra 𐎷𐎰𐎼  
 𓌻 mAUR [𓏠](𓏠) mun [𓃓](𓃓) vs  
 𓌻 tAUR 𓃓=𓌻𓂋𓂺 throat 𓌻𓂋𓄈𓏏𓆱 tow:täuen  
 𓌸 𓌻⋍𓁹[moyer](𓁹)  

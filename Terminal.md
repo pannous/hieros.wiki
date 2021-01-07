@@ -1,12 +1,12 @@
-Terminal symbols 
+Terminal symbols  
 
 [𓏛](𓏛) general terminal symbol for [[nouns]], verbs, etc  
 [𓏛](𓏛) -𒀀𒀀𒋻 -aatar  
 [[𓏝]] -ø -ta -[[ty]] < -𐌸𐌰 -ter -[[tion]] -[[tum]] -dom -tiness -𐌸𐍃 -𐌸𐍅𐌰  
 [𓇾](𓇾) Terminal symbol for 'ter'(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar  
 
-𓏮 [[𒋾]] TI ty [[𒁴]] -tim ⋍ [[𒌈]] -tum -dom
-𓏥 multies mehrzahl [[𒈨𒌍]] [[MES]] [[menge]]
+𓏮 [[𒋾]] TI ty [[𒁴]] -tim ⋍ [[𒌈]] -tum -dom  
+𓏥 multies mehrzahl [[𒈨𒌍]] [[MES]] [[menge]]  
 
 [[𓏥]] III Terminal 𓏥[[𓏠]]𓈖 symbol for plural nouns, verbs etc see [numbers](Numbers)  
 [[𓏮]] 𒋰 (TAB)MIN 𓊵 Terminal -ty -𐌸𐌰 [dual](Dual) [plural](Plural)  

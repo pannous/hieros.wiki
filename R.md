@@ -23,4 +23,4 @@ RIN		|  [[𒆸]] | ring
 RU		|  [[𒊒]] | round  
 RU6		|  [[𒂔]] | ruin EDEN  
 RU12		|  [[𒂗]] | Ruler/Rex/Regent  
-IR 		|  [[𒅕]] | arse [[𓂋]]
+IR 		|  [[𒅕]] | arse [[𓂋]]  

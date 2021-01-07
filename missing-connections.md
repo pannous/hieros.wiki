@@ -28,4 +28,4 @@ If words from language familie(s) with historic [close contact](wanderwords) loo
 
 شرم • šarm სირცხვილი sircxvili 耻辱 chǐrǔ shame ( perhaps ;)  
 
-Pilz βωλίτης bōlítēs lettuce/ https://en.m.wiktionary.org/wiki/porcini < pork
+Pilz βωλίτης bōlítēs lettuce/ https://en.m.wiktionary.org/wiki/porcini < pork  

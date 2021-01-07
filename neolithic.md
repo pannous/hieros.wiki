@@ -13,7 +13,7 @@ Hopefully in the coming years all other so-called independent developments will 
 
 Especially the introduction of the Neolithic package in the Ethiopian highlands, the Sahel, and West Africa about the same time.  
 
-The Early Neolithic people mostly carried Haplogroups G2 and [H](https://en.wikipedia.org/wiki/Haplogroup_H_(Y-DNA))
+The Early Neolithic people mostly carried Haplogroups G2 and [H](https://en.wikipedia.org/wiki/Haplogroup_H_(Y-DNA))  
 
 [First settlers](EEF) (with pottery)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/European-middle-neolithic-en.svg/1400px-European-middle-neolithic-en.svg.png)  

@@ -1,23 +1,23 @@
-𓎛 [[𓌴]] 𓏏 𓈒 𓏥 salt|halltu@cym Halaitz ἁλίζ αλάτι aláti ἅλς háls shalis saletz ال.صلت=salt Salz  塩 しお shio(l) [[石]] só, suola соль сіль नुन sol
+𓎛 [[𓌴]] 𓏏 𓈒 𓏥 salt|halltu@cym Halaitz ἁλίζ αλάτι aláti ἅλς háls shalis saletz ال.صلت=salt Salz  塩 しお shio(l) [[石]] só, suola соль сіль नुन sol  
 
-(při)solit@CES ⇔ na'solený 
+(při)solit@CES ⇔ na'solený  
 
-ⲁⲙⲙⲟⲛⲓ ⲁⲕⲟⲛ ammonia(k) नमक namak
-umunyu	𒁵 ammonia
-munyu 𒁵 
-MUN 𒁵 <> 皿 mǐn
+ⲁⲙⲙⲟⲛⲓ ⲁⲕⲟⲛ ammonia(k) नमक namak  
+umunyu	𒁵 ammonia  
+munyu 𒁵  
+MUN 𒁵 ⇔ 皿 mǐn  
 ᵐyán 盐  < 皿 mǐn > mun muối iâm  নুন/লবন nun  
-diêm 盐 sīⁿ --
+diêm 盐 sīⁿ --  
 
-𓎛 𓌳 𓄿 𓏏 𓍖 𓈒 𓏥  salt ḥmꜣt (sic! [[𓌳]]=LAmda ל) syntheses: cHalamat>salt
+𓎛 𓌳 𓄿 𓏏 𓍖 𓈒 𓏥  salt ḥmꜣt (sic! [[𓌳]]=LAmda ל) syntheses: cHalamat>salt  
 
-ϫⲟⲩⲕⲉⲣ ϫⲟⲕⲉⲣ salt jalc jourk
+ϫⲟⲩⲕⲉⲣ ϫⲟⲕⲉⲣ salt jalc jourk  
 
 
-皿 <?> [[𓆷]][[𓈗]] salt-pen
+皿 <?> [[𓆷]][[𓈗]] salt-pen  
 
-მარილი marili 𓈗 melħ  מלח‎ mel ملح‎ mil <> 'Mehl'
+მარილი marili 𓈗 melħ  מלח‎ mel ملح‎ mil ⇔ 'Mehl'  
 
-duz تُوزْ‎ tūz 'dust'
+duz تُوزْ‎ tūz 'dust'  
 
-உப்பு (s)uppu @ [[soup]]
+உப்பு (s)uppu @ [[soup]]  

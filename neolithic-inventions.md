@@ -1,5 +1,5 @@
-The dating of inventions is very tentative, a 'first' find might point to the general region, later broad adoption of an invention can be distant from its origin. Also there are often many stages of an invention, as becomes evident in the development of strings and ropes, which first occurred naturally and later were refined by thicker and thicker multi-plyed strings into proper cords. Interestingly hemp ropes reached China only 2800 BC! 
-A similar multi step development of clay vessels, fired clay and proper ceramics is much easier to trace because of the durability of clay objects.
+The dating of inventions is very tentative, a 'first' find might point to the general region, later broad adoption of an invention can be distant from its origin. Also there are often many stages of an invention, as becomes evident in the development of strings and ropes, which first occurred naturally and later were refined by thicker and thicker multi-plyed strings into proper cords. Interestingly hemp ropes reached China only 2800 BC!  
+A similar multi step development of clay vessels, fired clay and proper ceramics is much easier to trace because of the durability of clay objects.  
 
 Before the rise of the [Brotherhood of Copper Kings](home), the early farmers spread their culture, technology and inventions within well connected networks, here dubbed International Farming Society, sometimes the Megaliths.  
 
@@ -35,7 +35,7 @@ Super regional trade networks or cultures like [Khiamian](https://en.wikipedia.o
 ![](https://upload.wikimedia.org/wikipedia/commons/9/93/Fertile_crescent_Neolithic_B_circa_7500_BC.jpg)  
 
 ![](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg)  
-Jerf al Ahmar plaques
+Jerf al Ahmar plaques  
 
 There was considerable overlap between the development status as even today there are hunter gatherer societies.  
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
@@ -46,7 +46,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
 * ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
-* 12 ka: chert arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)? usage as **awls** and **drills**   
+* 12 ka: chert arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)? usage as **awls** and **drills**  
 * 12-11 ka: **Agriculture** in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) [Karaca](https://en.wikipedia.org/wiki/Karaca_Da%C4%9F)  
 * 12–11 ka: **Domestication** of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
 * 11.5 ka houses were built on the ground level (before: half below ground)  
@@ -54,17 +54,17 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 11.5 ka **Totems** (Shigir Idol), later in Americas  
 * 11-8 ka: Domestication of rice in China  
 * 11 ka: Constructed stone monument, **megaliths** – Göbekli Tepe, in Turkey  
-* 9000 BC: Polished basalt axe & [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing?    
+* 9000 BC: Polished basalt axe & [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing?  
 * 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
 * 9000 BC: Square Houses, explosive rapid growth of the use of cereals in near East  
 * 9000 BC: **Mudbricks**, and **clay mortar** in Jericho.  
-* 8500 BC: **millet** cultivation 南庄头 Nánzhuāngtóu (& pottery)
+* 8500 BC: **millet** cultivation 南庄头 Nánzhuāngtóu (& pottery)  
 * 8000 BC: [Gesher](https://en.wikipedia.org/wiki/Gesher_(archaeological_site)) basalt axes and various other tools, exported  
 * 8000 BC Byblos arrowheads replaced the Mureybetian types, and other technological improvements  
 * 8000–7500 BC: **Proto-city** – large permanent settlements, such as [Tell es-Sultan](https://en.wikipedia.org/wiki/Tell+es-Sultan) (Jericho) and Çatalhöyük, Turkey.  
 * 8000 BC: Patriarchic society [Aşıklı Höyük](https://en.wikipedia.org/wiki/Aşıklı+Höyük)??  
 * 7900 BC: **deep sea fishing **(tuna) , [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... later wales in France  
-* 7500 BC: **planned** hunt & work camp : **trading outpost**(Umm Dabaghiya)
+* 7500 BC: **planned** hunt & work camp : **trading outpost**(Umm Dabaghiya)  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding  
 * 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo)  
 * 7000 BC: **Tanned leather** in the Indus Valley site of [[Mehrgarh]], Pakistan.  
@@ -72,13 +72,13 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 7000 BC: **Alcohol fermentation** – specifically **mead**, in China  
 * 7000 BC: **Sled dog** and **Dog sled**, in Siberia.  
 * 7000-6700 BC pottery reaching Hassuna, stone vessels and White Ware were still being used  
-* 7000 BC **two level houses** in [Çayönü](https://en.wikipedia.org/wiki/Çayönü) Mureybet [Beidha ](https://en.wikipedia.org/wiki/Beidha_(archaeological_site))
+* 7000 BC **two level houses** in [Çayönü](https://en.wikipedia.org/wiki/Çayönü) Mureybet [Beidha ](https://en.wikipedia.org/wiki/Beidha_(archaeological_site))  
 * 7000 BC kitchen & living rooms separated,  upper levels used as **granaries**/**workshops**  
-* 7th Millennium: **__copper hammering__** in Tell Sotto and Maghzaliyah 
+* 7th Millennium: **__copper hammering__** in Tell Sotto and Maghzaliyah  
 * 7000-5000 BC [Peiligang culture](https://en.wikipedia.org/wiki/Peiligang_culture) one of the oldest pottery in ancient China  
-* 6500 BC Proper **windows** and **doors** in Basta near Beidha
+* 6500 BC Proper **windows** and **doors** in Basta near Beidha  
 * 6500 BC Evidence of **lead smelting** in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
-* 6400 BC [tholoi](kurgan) burial buildings in Yarim Tepe
+* 6400 BC [tholoi](kurgan) burial buildings in Yarim Tepe  
 * 6200 BC Community vessels 85 litres, [Nea Nikomedeia](https://en.wikipedia.org/wiki/Nea+Nikomedeia), Greece  
 * 6200 BC **Hip roof**, clay mixed with hay over thatch  (todo: older!)  
 * 6200 BC spindle **whorls** for spinning **wool**, Nea Nikomedeia, Greece & Iran! =>  
@@ -115,7 +115,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 4000 BC: **Paved roads**, in and around the Mesopotamian city of Ur, Iraq (pebble roads see above)  
 * 4000 BC: **Plumbing**. The earliest pipes were made of clay, and are found at the Temple of Bel at Nippur in Babylonia. Earthen pipes were later used in the Indus Valley c. 2700 BC for a city-scale urban drainage system, and more durable copper drainage pipes appeared in Egypt, by the time of the construction of the Pyramid of Sahure at Abusir, c.2400 BCE.  
 * 4000–3500 BC: **Wheel**: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture).  
-* 4000-3500 BC: specialized ropes from fibers of reed, palms, flax, grass, papyrus, leather, or hair (China 2800BC)
+* 4000-3500 BC: specialized ropes from fibers of reed, palms, flax, grass, papyrus, leather, or hair (China 2800BC)  
 * 3500-2500 BC: Wheeled **carts** replacing drawn **sledges**  
 * 3800-3500 BCE **ox-plough** Bubeneč, Czech Republic (replacing hoe [[𓌸]]and hand-ard 𓆱 𓏏 𓏤 rods) !  
 * 3630 BC: **Silk** garments (sericulture) in China  

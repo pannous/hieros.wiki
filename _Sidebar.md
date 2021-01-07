@@ -1,11 +1,11 @@
 [Home](Home)  
-[PIE](PIE) 
+[PIE](PIE)  
 [[Inventions]]  
 [Kur](kur)  
 [Signs](Gardiner-signs)  
 [Keyboard](http://hieros.pannous.com/)  
 [Dictionary](http://hieros.pannous.com/)  
-[Corpus](https://mjn.host.cs.st-andrews.ac.uk/egyptian/texts/corpus/pdf/)
+[Corpus](https://mjn.host.cs.st-andrews.ac.uk/egyptian/texts/corpus/pdf/)  
 
 [Axioms](Axioms)  
 [Grammar](Grammar)  
@@ -17,7 +17,7 @@
 [[Gothic]]  
 [[Akkadian]]  
 
-[Alphabet:](Alphabet)  [•](https://github.com/pannous/angle/wiki/)
+[Alphabet:](Alphabet)  [•](https://github.com/pannous/angle/wiki/)  
 
 äЯ|[𓄿](𓄿)  
 |-----|----|  

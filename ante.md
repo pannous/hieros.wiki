@@ -1,6 +1,6 @@
 AT < [[𒀜]] ANTE < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to  
 
-[[𓏅]]𓈖𓏏 front > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí
+[[𓏅]]𓈖𓏏 front > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí  
 
 𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
 𓈖 𓏏 ante an+to apposite anti 𐌰𐌽𐌳𐍅𐌰𐌹𐍂𐌸𐌹 versus face 𐌰𐌽𐌳𐌰𐌿𐌲𐌹 antagonist countenance  
@@ -33,6 +33,6 @@ ubiquitous prefix later in [[gothic]]:
 
 "Anrede" vs [achter](achter) after  
 
-vocative ᾰ̓́νᾰ (ána) is only used in the phrases ὦ ἄνα (ô ána, “O king”) or ὦνα (ôna), and Ζεῦ ἄνα (Zeû ána, “O Zeus”), and always as an address to gods:
+vocative ᾰ̓́νᾰ (ána) is only used in the phrases ὦ ἄνα (ô ána, “O king”) or ὦνα (ôna), and Ζεῦ ἄνα (Zeû ána, “O Zeus”), and always as an address to gods:  
 
-Tocharian A [nātäk](ntr) (“lord”) (female counterpart nāśi (“queen”); cf. ᾰ̓́νασσᾰ (ánassa)), from a Proto-Indo-European *w(n̥)nákts (“lord”)
+Tocharian A [nātäk](ntr) (“lord”) (female counterpart nāśi (“queen”); cf. ᾰ̓́νασσᾰ (ánassa)), from a Proto-Indo-European *w(n̥)nákts (“lord”)  

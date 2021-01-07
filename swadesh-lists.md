@@ -1,1 +1,1 @@
-https://github.com/pannous/hieros/tree/master/dicts/swadesh
+https://github.com/pannous/hieros/tree/master/dicts/swadesh  

@@ -18,7 +18,7 @@ sumero⇔numero
 ∑ compute, comme, kommt zu ... macht Zusam[men](Menge), Summe, count, compter ⇔ censor  
 [𓎸](𓎸) common Kommun Khnum (unite)  
 
-compute <> [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic) חָשַׁב հաշիւ ha.[saper](savoir) <>
+compute ⇔ [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic) חָשַׁב հաշիւ ha.[saper](savoir) ⇔  
 
 𓊃𓊪[𓊗](𓊗) ⇔ [compute](Numbers) > count  
 𓊃𓊪[𓊗](𓊗) ⇔ 𓎛𓋴 𓃀𓐎 okubala,kubara 𓁹.𓐎𓏛  
@@ -242,10 +242,10 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 [𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
 [𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count  
 [𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) qwn.nu.un.ter / [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) nu.mw.ba ?  
-𓎛 𓋴 𓃀 𓏴 fracture, fraction, [Count](https://en.m.wiktionary.org/wiki/حسب#Arabic), recon, think, break down
+𓎛 𓋴 𓃀 𓏴 fracture, fraction, [Count](https://en.m.wiktionary.org/wiki/حسب#Arabic), recon, think, break down  
 𓎛 𓋴 𓃀 𓏴 > hisz(p) credit cost:  
-𓎛 𓋴 𓃀 𓏴 > χρέωση chréosi charge חיוב‎ khiuv
-𓋴 𓃀 𓏴 sumptus 𓃀 𓋴 𓏴 price reversed 
+𓎛 𓋴 𓃀 𓏴 > χρέωση chréosi charge חיוב‎ khiuv  
+𓋴 𓃀 𓏴 sumptus 𓃀 𓋴 𓏴 price reversed  
 
 𒇻 𒈦 𒈧 goat ⇔ quat count / quadrat  
 𒈦 mas = more «+» MASH / maš [1452x] = interest  

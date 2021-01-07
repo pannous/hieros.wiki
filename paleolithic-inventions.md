@@ -6,7 +6,7 @@ The dawn of homo sapiens around 300 ka coincides with the start of the Middle Pa
 
 * c. 320 ka: _The **trade** and **long-distance transportation** _of resources (e.g. obsidian), use of pigments, and possible making of projectile points in Kenya  
 * 279 ka: Early **stone-tipped projectile weapons** in Ethiopia[23]  
-* c. 200 ka: **grass sleeping mats**, their ash as **insecticide**, Border Cave workshop near fire
+* c. 200 ka: **grass sleeping mats**, their ash as **insecticide**, Border Cave workshop near fire  
 * c. 200 ka: **Glue** in Central Italy by neanderthals.[24] More complicated compound adhesives developed by homo sapiens have been found from c. 70 ka Sibudu, South Africa[25] and have been regarded as a sign of cognitive advancement.[26]  
 * 170-83 ka: Animal hides as **Clothing** (among anatomically modern humans in Africa).[27]  
 * Some other evidence suggests that humans may have begun wearing clothing as far back as 100,000 to 500,000 years ago.[28]  
@@ -32,26 +32,26 @@ Upper Paleolithic to Early Mesolithic
 * 44–42 ka: **Tally sticks** (see Lebombo bone) in Swaziland[46]  
 * 43.7 ka: Cave **painting** in Indonesia[47][48]  
 * 40-20 ka: Domestication of the Grey Wolf[49]  
-* 40 ka: three-ply **cord** from a Neanderthal site 
+* 40 ka: three-ply **cord** from a Neanderthal site  
 * 37 ka: **Mortar and pestle** in Southwest Asia.[50]  
 * 36 ka: Hemp **Weaving** – Indirect evidence from Czechia[51], Georgia[52] and Moravia.[53] The earliest actual piece of woven cloth was found in Çatalhöyük, Turkey[54][55]  
-* 36 ka: Hemp **Weaving** for **bags** and **sacks**?
+* 36 ka: Hemp **Weaving** for **bags** and **sacks**?  
 * 35 ka: **Flute** in Germany[56] 70 ka South Africa?  
 * 33-10 ka: **Star chart** in France[57] and Spain.[58] **Symbolism**  
 * 28 ka: **Rope**[59]  
 * 28 ka: Phallus in Germany[60]  
 * 26 ka: **Ceramic Figurines** in Europe.[61] (not pottery)  
 * 23 ka: **gardening** : intensive usage of plants in the Levant, Ohalo II site  
-* 20 ka: **string** **cordage** found on **fired clay** in Europe, two-ply laid **rope** 7 mm diameter 15 ka
+* 20 ka: **string** **cordage** found on **fired clay** in Europe, two-ply laid **rope** 7 mm diameter 15 ka  
 * 19 ka: Bullroarer in Ukraine[62]  
 * 18 ka: First and only **settlement** [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)  
-* 18 ka: painted stones and plaquettes, Kebaran and Europe
+* 18 ka: painted stones and plaquettes, Kebaran and Europe  
 * 16 ka: _**Pottery**_ in China, Korea, Japan[63]  
 * 14.5 ka: **Bread** in Jordan[64][65]  
 * 14 ka: Dentistry in northern Italy[66]  
 * 14 ka: subterranean stone foundations for tents, No traces of mudbrick yet  
 
-![](https://upload.wikimedia.org/wikipedia/commons/2/2d/Engraved_Plaquette_with_bird_image_from_Ein_Qashish_South%2C_Jezreel_Valley%2C_Israel%2C_Kebaran_and_Geometric_Kebaran_deposits_%28ca._23ka_and_ca._16.5ka_BP%29.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/2/2d/Engraved_Plaquette_with_bird_image_from_Ein_Qashish_South%2C_Jezreel_Valley%2C_Israel%2C_Kebaran_and_Geometric_Kebaran_deposits_%28ca._23ka_and_ca._16.5ka_BP%29.jpg)  
 
 round houses have a diameter between three and six meters, and they contain a central round or subrectangular fireplace. In Ain Mallaha traces of postholes have been identified. Villages/camps can cover 15 to over 1,000 square meters.  
 

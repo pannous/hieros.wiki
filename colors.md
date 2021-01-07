@@ -1,13 +1,13 @@
 https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian  
 
-Herodotus on Ecbatana(currently overbuilt by modern Hamadân)
-the first circle the battlements are ****white****, 
-of the second **black**, 
-of the third **crimson**, 
-of the fourth **blue**, 
-of the fifth **red** ... two last have their battlements 
-one of them overlaid with **silver** 
-and the other with **gold**
+Herodotus on Ecbatana(currently overbuilt by modern Hamadân)  
+the first circle the battlements are ****white****,  
+of the second **black**,  
+of the third **crimson**,  
+of the fourth **blue**,  
+of the fifth **red** ... two last have their battlements  
+one of them overlaid with **silver**  
+and the other with **gold**  
 
 Rang/range = color  
 see rank/[race](race)  

@@ -127,6 +127,6 @@ Next: [Interrogatives](Question) / [Reflexives](Reflexives)
 
 The second person has strong connections to "[Your](https://github.com/pannous/hieros/wiki/%F0%92%86%AA) [honor](https://en.wiktionary.org/wiki/honor#Translations) / my esteemed" ⇔ Timo deem τιμή  German 'Anerkennung' might preserve or reflect old forms as [[𒆪]][[𒉡]]  
 
-The transition between the slightly xenotic second person Du Tu Cu and French vous is perfectly captured in arabian  ظر which is transcribed as DHuu but pronounced more like vous.
+The transition between the slightly xenotic second person Du Tu Cu and French vous is perfectly captured in arabian  ظر which is transcribed as DHuu but pronounced more like vous.  
 
 𓆑 who/[[𒀀]][[𒉌]]/wen/wem/whose 𓊪𓍢 he/his … [[𓆑]] -sein [[𒋗]][[𒉡]] -šunu [[𒅆]][[𒈾]] -šina !  

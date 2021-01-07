@@ -1,4 +1,4 @@
-[[turn]] churn [[change]]
+[[turn]] churn [[change]]  
 
 回 huíʳⁿ  
 出 chūʳⁿ  

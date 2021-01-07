@@ -17,9 +17,9 @@ The spread of the Copper revolution to [China](china) can so far be traced from 
 
 Interestingly the Yangtze was civilized just as early if not earlier (3400BC), about the same time as Peru! Such anomalies can only be explained by expansions via ocean-faring-boats. The first definitive prove of those boats comes from the time of Khufu, whose ministers crossed the Red Sea. And possibly from proven trade connections between the [Indus](Indus) valley and [Susa](Susa). It's plausible to assume that this invention goes back to the time of the Ubaid. However long distant open water boat voyages must have mostly ended as one-way tickets.  
 
-![](https://blog.world-mysteries.com/wp-content/uploads/2015/03/GobekliTepe_snake.jpg)
-![](https://user-images.githubusercontent.com/516118/95695009-4d067180-0c35-11eb-93c0-a3e6bc54390e.png)
-Gobleki Tepe snake vis-a-vis Shimao snake
+![](https://blog.world-mysteries.com/wp-content/uploads/2015/03/GobekliTepe_snake.jpg)  
+![](https://user-images.githubusercontent.com/516118/95695009-4d067180-0c35-11eb-93c0-a3e6bc54390e.png)  
+Gobleki Tepe snake vis-a-vis Shimao snake  
 
 The bronze kings fully arrived about 2300 BC in Shaanxi, when they built the exceptional city of [Shimao](https://en.wikipedia.org/wiki/Shimao) with its palace’s stone, wood, and earth construction, which was far more sophisticated than what has been found elsewhere in China from this time. The style of Shimao’s stone sculptures, painted murals, and architectural remains are close to the Andronovo and [[Oxus]] civilization. The bronze artifacts, hithero unknown to China, give indisputable evidence of strong contact to the Steppe cultures, genetic evidence might in the future might even prove direct anchestry of the elites:  
 
@@ -103,10 +103,10 @@ The **Liangzhu** culture (/ˈljɑːŋˈdʒuː/; 3400–2250 BC) was the last Neo
 中國 Zhōngguó [中](中)国 > ★Chingua > China  
 Zhōngguós [Kahn](Kahn) > Djingis Khan?  
 
-The skulls at Shimao foreshadowed the massive human sacrifice that became what Li calls “a defining attribute of Shang civilization” many centuries later (from around 1600 to 1046 B.C.) before succeeding dynasties put an end to the practice.
+The skulls at Shimao foreshadowed the massive human sacrifice that became what Li calls “a defining attribute of Shang civilization” many centuries later (from around 1600 to 1046 B.C.) before succeeding dynasties put an end to the practice.  
 
-Shimao stone structures have more relation to the steppe than to the Central Plains. Of course they do. Shimao also introduced oxen and sheep as herded animals for subsistence … and metallurgy. 
+Shimao stone structures have more relation to the steppe than to the Central Plains. Of course they do. Shimao also introduced oxen and sheep as herded animals for subsistence … and metallurgy.  
 
 
-Jew’s harp musical instrument
-“Shimao is the birthplace of the mouth reed,” says Sun, noting that the instrument spread to more than 100 ethnic groups across the world. “It is an important discovery that provides valuable clues to explore the early flows of population and culture.”
+Jew’s harp musical instrument  
+“Shimao is the birthplace of the mouth reed,” says Sun, noting that the instrument spread to more than 100 ethnic groups across the world. “It is an important discovery that provides valuable clues to explore the early flows of population and culture.”  

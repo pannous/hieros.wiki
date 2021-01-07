@@ -1,5 +1,5 @@
-[𓏶](𓏶) [[center]] 中忠心脏
-[[core]] [[𓐍]][[𓂋]]𓏏𓏛𓏥𓄣 court heart [[𓄣]]
+[𓏶](𓏶) [[center]] 中忠心脏  
+[[core]] [[𓐍]][[𓂋]]𓏏𓏛𓏥𓄣 court heart [[𓄣]]  
 𓌨[[𓂋]] core Kern ядро́ jadró центр centre [[Center]] середи́на seredína  
 [[𓌨]]𓂋[[𓂋]] grain corn Kern χοῖρ χόνδρ ядро́ jadró осе́рдя osérdja Sart Saat seed  
 

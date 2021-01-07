@@ -6,7 +6,7 @@ dice [[duce]] dào 道 doceō teach docket **docu**ment [[token]] < [[take]] < *
 
 tract ⇔ direct [[𓂧]] 𓏏 𓏤  
 
-track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh “[[road]]” सड़क
+track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh “[[road]]” सड़क  
 
 the.rêge vs ma.rêge [[reach]] [[regel]] [[𓂾]]:  
 
