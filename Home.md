@@ -31,7 +31,7 @@ The countries surrounding the black sea:
 
 ![copper king homeland](https://user-images.githubusercontent.com/516118/36067430-670c7c6e-0ebd-11e8-9071-702100d3314b.png)  
 
-It is important to note that after the [[invention]] of rowing and [[sailing]] boats, rivers and oceans should be considered not a barrier but a superhighway. The Euphrates river, the tigris and the nile soon became arteries of an ever increasing international trade network, The role of the black sea as something of a heart of the early copper age has previously been ignored.
+It is important to note that after the [[inventions]] of rowing and [[sailing]] boats, rivers and oceans should be considered not a barrier but a superhighway. The Euphrates river, the tigris and the nile soon became arteries of an ever increasing international trade network, The role of the black sea as something of a heart of the early copper age has previously been ignored.
 
 ![https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)  
 
