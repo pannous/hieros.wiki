@@ -27,11 +27,13 @@ Farsi|transcribed|english
 This (re)discovery lead to well established theories of [Proto-Indo-European](PIE) expansions. Here we investigate the relationship between these [pioneers](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) and the Pharaonic Egyptian language and culture.  
 
 First, we take a step back to the region where the PIE journey began:  
-The countries surrounding the black sea.  
+The countries surrounding the black sea:  
 
-![https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)  
+![copper king homeland](https://user-images.githubusercontent.com/516118/36067430-670c7c6e-0ebd-11e8-9071-702100d3314b.png)  
 
 It is important to note that after the [[invention]] of rowing and [[sailing]] boats, rivers and oceans should be considered not a barrier but a superhighway. The Euphrates river, the tigris and the nile soon became arteries of an ever increasing international trade network, The role of the black sea as something of a heart of the early copper age has previously been ignored.
+
+![https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)  
 
 In 5000BC the Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture) pioneered advanced copper technology, in 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artifacts than all other sites of that time combined, turning a formerly egalitarian society into a more violent one lead by an elite. 5000 years after the Neolithic revolution, this urbanized mobilized revolution of the Chalcolithic (Copper Age) would soon transform the planet in an ever growing wave. The first(?) big city of 50000 specialists in the [Cucuteni culture](https://en.wikipedia.org/wiki/Cucuteni%E2%80%93Trypillia_culture) would soon become the norm. The excact date for the invention of the wheel is still debated, but by the end of the 4th millenium there were already intercontinental trade routes from the Balkans to Afghanistan and to an emerging Egypt. This timing is cruical and the authors generally discard theories of 'independent' inventions when there are plausible pathways for (technological/cultural) transmission.  
  <!-- increasing tide.   -->  
@@ -40,9 +42,6 @@ In 5000BC the Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%
 Varna King, Romania ⋍4000BC [R1b-V88](PIE)  
 ![](https://user-images.githubusercontent.com/516118/34747926-924bb1ba-f59a-11e7-90ab-0b95a206ff58.png)  
 
-
-![copper king homeland](https://user-images.githubusercontent.com/516118/36067430-670c7c6e-0ebd-11e8-9071-702100d3314b.png)  
-Danube copper kings conquering the world.  
 
 Only recently has the Caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artifacts from Sumer than the rest of the whole Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. Central to this revolution were a bag of [inventions](inventions), including metallurgy, brewing, proto-writing, kingship and the sail boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first carts pulled by bulls, donkeys or horses appeared about the same time. This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) reached Egypt comparatively late, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. History often progresses in rising tides, but sometimes it spills over the world like a tsunami. Still this new dramatic wave reached remote [China](china) a thousand years later, the real push there came with the chariots.  
 
