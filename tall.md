@@ -1,0 +1,2 @@
+[[tell]] talk (exaggerate)
+طويل
