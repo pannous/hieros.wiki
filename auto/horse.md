@@ -3,4 +3,4 @@
 [[𓃘]] mule male ♂  马驴 mǎlu 牡骡 mǔluó  
 
 𓃗  घोड़ा ghoṛā Gaul khuras धेड़ा horse  
-𓃗  𒀲[[𒆳]][[𒊏]] kur+ass (sisi) 
+𓃗  𒀲[[𒆳]][[𒊏]] kur+ra (sisi) ass
