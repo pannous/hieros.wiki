@@ -1,2 +1,3 @@
 [[tell]] talk (exaggerate)
-طويل
+طويل (b)tawil tower
+ptolemy
