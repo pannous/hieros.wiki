@@ -33,13 +33,15 @@ Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤 (Straßen… 
 
 Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
 
-Later ante was simplified to 'taii/tau ⋍ to :  
+Later ante was simplified to 'taii/tau ⋍ to/de :  
 
 EG| |EN|note  
 --|-|-|--  
 𓏏 𓄿 𓇋 𓇋 𓀀||(pos. adj.) my|[TO](Prepositions) me (der Meine)  
 𓏏 𓄿 𓇋 𓇋 𓆑||(pos. adj.) his|TO svun (dessen)  
 𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou (Dich)  
+
+These forms also occur in arabic
 
 The first person form is irregular with variants of  
 [𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,ich,eghwo,wogo, ĝu𒈬,ĝa𒂷,𐎀𐎐𐎋, an'ich, nik, nga 我 < ante.yo  QED!  
