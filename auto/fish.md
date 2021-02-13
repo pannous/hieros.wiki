@@ -1,3 +1,13 @@
+[[𓆜]] [[𓆝]] Butt ƥüeđh fish: Butt@ƥoeđ 
+
+𓃀 𓅱 𓏏 𓆜 𓏥  
+
+𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 𓏥  Butt > Fische* fish fiththen +++ ENDE 𓃀 𓆛 𓅱
+𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 < PottWal ~ Beluga?
+
+𓊠 𓂝 𓏏 𓆛||fish
+
+
 [[𓆛]] Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
 [[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  
 
