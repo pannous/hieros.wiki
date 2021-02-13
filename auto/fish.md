@@ -1,12 +1,23 @@
-[[𓆜]] [[𓆝]] Butt ƥüeđh fish: Butt@ƥoeđ 
-
+[[𓆜]] [[𓆝]] Butt ƥüeđh fish: Butt@ƥoeđ beluga wale balık пулă балык بَلِقْ‎ balïq 
 𓃀 𓅱 𓏏 𓆜 𓏥  
 
 𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 𓏥  Butt > Fische* fish fiththen +++ ENDE 𓃀 𓆛 𓅱
-𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 < PottWal ~ Beluga?
+𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 < PottWal 
 
 𓊠 𓂝 𓏏 𓆛||fish
 
+תפיסה‎ tfisa catch (Fisch-)Fang [[𓅻]]  <>
+𓐍 𓆑 𓂝 𓂬 𓏤||fist
+𓐍 𓆑 𓂝 𓂬 𓏤||[[fetch]]
+𓎡 𓆑 𓂝 𓂬||booty, captures
+
+<?>
+𓎛 𓃀 𓅭 𓆛 𓏥||catch (of fish and fowl)|
+𓎛 𓃀 𓎲 𓅭 𓆛 𓏥||catch (of fish and fowl)|
+𓎛 𓎱 𓃀 𓅭 𓏥 𓆛 𓏥||catch (of fish and fowl)|harvest
+𓇉 𓄿 𓅓 𓅻 𓂡||catch (fish), fish (waters)|
+<?>
+𓋴𓂋||grab / grasp !?|← گِرِفْتَن grab/grib/гра́бить > cat:catch
 
 [[𓆛]] Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
 [[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  
