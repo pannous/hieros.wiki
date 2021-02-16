@@ -95,6 +95,8 @@ What does "no independent Germano-Celtic proto-language" even mean? No subbranch
 
 root of wind = *h₂uh₁-ent- even though all languages have a 'w'!     𒄷𒌋𒉿𒀭𒍝	(ḫu-u-wa-an-za /hūwanza/)  
 
+king of kings/ xerxes / kan'kan https://en.wikipedia.org/wiki/Khagan anyone?
+
 They connect path and Boot/bottle bottom to pontos instead of pod  
 https://en.m.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/pónteh₁s  
 Which is interesting and might contain some truth as pod is Bein in German  
