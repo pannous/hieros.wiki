@@ -4,7 +4,7 @@
 [[𓄿]] Aarier  
 [[𓄿]] 𒄩𒀀𒊏𒀸 ḫāras eagle ⇔ horus [[𓅃]]  
 [[𓄿]] h₃érō (“eagle, large bird”)  
-[[𓀪]] [[Ger]]os at [cir][kur]cus  
+[[𓀪]] [[Ger]]os at [cir](kur)cus  
 
 [[Kurd]] [[ethnonym]]  
 
