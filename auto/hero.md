@@ -1,5 +1,5 @@
 [[𓀗]] Hiero (old man [[senior]])  
-[𓀘](𓀘)  Hero  
+[𓀘](𓀘)  [Hero](https://www.reddit.com/r/IndoEuropean/comments/lmzok0/did_protoindoeuropeans_refer_to_themselves_as/?)  
 [[𓀙]]	Arier  
 [[𓄿]] Aarier  
 [[𓄿]] 𒄩𒀀𒊏𒀸 ḫāras eagle ⇔ horus [[𓅃]]  
