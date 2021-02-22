@@ -1,1 +1,1 @@
-[[𓌪]] see [[cup]] [[chop]]
+[[𓌪]] see [[cup]] [[chop]]  

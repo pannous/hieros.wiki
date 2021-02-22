@@ -7,6 +7,6 @@ masha@HE
 mashi@PER  
 𓊄 𓎁  
 
-𓉔𓄿[[𓂻]] mesa.ir marschier / cursa.[[ir]]
+𓉔𓄿[[𓂻]] mesa.ir marschier / cursa.[[ir]]  
 
 ⇔ [[marsh]] 𓆷𓄿𓊃𓂻  

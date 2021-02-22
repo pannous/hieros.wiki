@@ -13,9 +13,9 @@ dice [[duce]] doceō teach docket **docu**ment [[token]] < [[take]] < **[[track]
 
 𓎡 𓄿 𓀁 𓆑 quoth : he will say, 𐍃𐌰𐌺𐌰𐌽 sagen:  
 
-Derived forms with [[𓅓]] [[𓂋]], and [[𓋴]] (all grammatically clear in Egypt but merged in derived languages) : 
+Derived forms with [[𓅓]] [[𓂋]], and [[𓋴]] (all grammatically clear in Egypt but merged in derived languages) :  
 [[𓅓]]𓆓𓂧 mutter, [[mot]]  
-[[𓂋]]𓆓𓂧 redet…   
+[[𓂋]]𓆓𓂧 redet…  
 [[𓋴]][[𓆓]]𓂧 sagt…  
 
 𓋴 [[𓆓]] 𓂧  𐍃𐌰𐌲𐌲𐍅𐍃 Sanges	 song,singing,recitation,book ⇔ 𓆓 𓂧 𓌃  𓏥  
