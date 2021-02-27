@@ -12,7 +12,7 @@
 [[𒀀]][[𒋾]] suggest old reading [[ment]] > [[matter]], [[manner]]  
 
 -地 de/dì -的 de/dì/dí  
--दार (-dār) 	adjective-forming suffix, denoting "having, possessing"  
+-दार (-dār) 	adjective-forming suffix, denoting "having, possessing" <> [[do]]  
 DE = VON  
 
 (female) Noun suffix  
