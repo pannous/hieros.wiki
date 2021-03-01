@@ -2,6 +2,8 @@
 𒆷𒀀𒈠𒀭  'lāman' name  
 𒆷𒀀𒈠𒀭  'llāma' be called   se llamo! 𒆷=NA¬  
 𒆷𒀀𒈠𒀭  'nāma'  [𒆷=NA¬](𓂜)  
+𓂋 𓈖 kwan55 @ Kra-Dai (𓂋~Korn)
+
 
 Hieroglyphic names are **not** suitable for language familiy identification!  
 Apart from [[Phono-semantic matching]], because of lacking vowels there is just too much leeway, given a few consonants!  
