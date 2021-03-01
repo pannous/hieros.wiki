@@ -3,4 +3,6 @@
 𓋴 𓋴 𓈖 𓂉  breathe, smell
 𓋴 𓏏 𓐎||odour, smell| stink
 
+ϣⲱⲗⲉⲙ smell
+
 [[𓊸]]	snTr	scent 𓐍 𓈖 𓌰 𓐝 𓏮 𓊸 𓏥 smell
