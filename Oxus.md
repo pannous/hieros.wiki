@@ -16,7 +16,7 @@ irrigation crop hexaploid bread wheat became predominant during the Chalcolithic
 
 Models of two-wheeled carts from c. 3000 BC found at Altyn-Depe are the earliest complete evidence of wheeled transport in Central Asia, pulled by oxen. camels were domesticated within the BMAC.  
 
-Writing: Anau seal five markings which are similar to Chinese "small seal" characters  
+Writing: [Anau seal](http://www.sino-platonic.org/complete/spp124_anau_niya_seals.pdf) five markings which are similar to Chinese "small seal" characters  
 ![image](https://user-images.githubusercontent.com/516118/58876149-c3e43f80-86bc-11e9-979d-9fe852972037.png)  
 The only match to the Anau seal is a small jet seal of almost identical shape from Niyä (near modern Minfeng) along the southern Silk Road in Xinjiang, originally thought to be from the Western Han dynasty but now thought to date to 700 BC. The only other known jet-(pitch coal)-seals come from [Maykop](Maykop)!  
 
