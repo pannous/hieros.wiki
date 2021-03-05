@@ -23,7 +23,7 @@ Gobleki Tepe snake vis-a-vis Shimao snake
 
 The bronze kings fully arrived about 2300 BC in Shaanxi, when they built the exceptional city of [Shimao](https://en.wikipedia.org/wiki/Shimao) with its palace’s stone, wood, and earth construction, which was far more sophisticated than what has been found elsewhere in China from this time. The style of Shimao’s stone sculptures, painted murals, and architectural remains are close to the Andronovo and [[Oxus]] civilization. The bronze artifacts, hithero unknown to China, give indisputable evidence of strong contact to the Steppe cultures, genetic evidence might in the future might even prove direct anchestry of the elites:  
 
-The [Oxus](Oxus) civilization 'Anau seal' has five markings which are very similar to Chinese "small seal" characters  
+The [Oxus](Oxus) civilization '[Anau seal](http://www.sino-platonic.org/complete/spp124_anau_niya_seals.pdf)' has five markings which are very similar to Chinese "small seal" characters  
 ![image](https://user-images.githubusercontent.com/516118/58876149-c3e43f80-86bc-11e9-979d-9fe852972037.png)  
 
 ![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
