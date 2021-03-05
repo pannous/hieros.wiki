@@ -102,3 +102,7 @@ https://en.m.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/pónteh₁s
 Which is interesting and might contain some truth as pod is Bein in German  
 
 Also, the hypothesis that PIE schwa *ə was a consonant, not a vowel, … [makes no sense]  
+
+father help us:
+"Slavic languages use words derived from another word: átta
+https://www.reddit.com/r/etymologymaps/comments/kextkw/the_word_father_and_its_many_siblings_fixed_6228/gg565fl?utm_source=share&utm_medium=web2x&context=3
