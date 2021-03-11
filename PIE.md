@@ -27,8 +27,9 @@ P Paleo Pakistan ⇨ Q,R!
 Q Queer Turk, Inuit, Oceania, Americas  Aurignacian (with N, R + M, U) ⇨ Q1a Huns@EU  
 [R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-[Iran…](https://public.tableau.com/profile/vagheesh) µR > U  R0>HV  
 S mtDNA @Australia  
-[T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) [Tigris](https://public.tableau.com/profile/vagheesh)&Troy [µT](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) mtDNA Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
-[U] mtDNA @ Gravettian ⇨ U5b Uyghur BMAC Paleolithic Europe U4 25% Corded Ware & Catacomb culture  
+[T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Titans in [Thebes](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png) and [Tigris](https://public.tableau.com/profile/vagheesh) & Troy  
+[µT](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) mtDNA Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
+U mtDNA @ Gravettian ⇨ U5b Uyghur BMAC Paleolithic Europe U4 25% Corded Ware & Catacomb culture  
 V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia (Danube,Jordan) almost exclusively! > K < R  
 [V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) EU North Pole, not Finnic ;)  
 [W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Old Finnic  
@@ -50,7 +51,7 @@ These genetic traits were carried by the Copper Kings:
 [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) seafaring Mediteran, Caucasian, Turk, Kura-Araxes, Minoan, Jewish, Harappan! civilisations! cattle, goats, wine,oil & metal [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
 R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/) Second wave cattle herders, [Ashkenazim](https://en.wikipedia.org/wiki/Genetic_studies_on_Jews#Y-DNA_of_Ashkenazi_Jews), Chad!  
 R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/) Second wave: horse riders herding cattle  
-T2 rare but very Caucasian (+Alps) T1a=semitic shepherds with Scythian G1 and Berber E-V13  
+T2 titans rare in europe but very Egyptian & Caucasian (+Alps) T1a=semitic shepherds with Scythian G1 and Berber E-V13  
 Q-L56 L595 Lost Maykop-Oxus-China Lineage, maybe not proper PIE, but pre-Turk/Dravidian  
 
 Old lineages C1a2, H2 and I* are virtually extinct anywhere nowadays, and several others are now very rare in Europe (I2c, R1b-V88). G2a-L140 survived in IE elites from Scandinavia to India.  
@@ -153,7 +154,7 @@ Y-DNA
 * [Haplogroup Q](https://www.eupedia.com/europe/Haplogroup_Q_Y-DNA.shtml) Sweden, Sicilly! Lyon/Genf!?  
 * [Haplogroup R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Poland+Russia (Slaves)  
 * R0⋍H R1a-Z93 Hindukush!  Z283:Germanic(Corded Ware) Z94:Iran+Mittani  
-* [Haplogroup T](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Tigris, Syria, Southern Europe (≠T1)  
+* [Haplogroup T](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Titans in [Thebes](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png) and Tigris, Syria, Southern Europe (≠T1)  
 * [Haplogroup R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) West Europe, Ireland, east of Ural, Sahel!, Red Hair (Ramses, Usermontu, Gebelein mummy, …?)  
 
 [Three waves of European settlement](https://www.nationalgeographic.com/culture/2019/07/first-europeans-immigrants-genetic-testing-feature/)  
