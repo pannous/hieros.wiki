@@ -16,7 +16,7 @@ real
 𓅨 𓂋 𓌳 𓏥 𓀀||Greatest of Seers  
 𓆓 𓅓 [𓋬](𓋬) 𓂧 𓏛  unite (lands), join (someone) << [Zusammen](Zusammen)  
 
-![](https://i.redd.it/4y2drhjkqfk61.jpg)
-Maat <> [[machete]] <> Macht
+![](https://i.redd.it/4y2drhjkqfk61.jpg)  
+Maat ⇔ [[machete]] ⇔ Macht  
 
 𓊹 [𓍛](𓍛) 𓆄||Prophet of Maat| ⇔ Hermes?  

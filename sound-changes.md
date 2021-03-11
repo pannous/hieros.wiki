@@ -1,40 +1,40 @@
-Universal vocal affinities independent of specific regional sound changes:
+Universal vocal affinities independent of specific regional sound changes:  
 
-A : A E I O U H R l m n : ain air al aph pha va av agh
-B : V F P MB W UO
-C : CH K Q Z S Š G -> DJ
-D : T DZ DJ δ -> S
-E : A E I O U V W fe er el en we 
-F : V B PH P E W
-G : CH K Z DJ Š C Q 
-H : * A E I O U HR CH K G
-I : A E I O U ain air il vi wi fi
-J : I G DJ Š
-K : C CH G Z
-L : R N LL Y I A …
-M : N MB MW lam
-N : M L ain on vn nv
-O : A E I O U H on or 
-P : B PH F V W
-Q : KU CU G KV GV QR KR GR 
-R : A E L air
-S : Š Z C CH SH -> G J … δ TH -> T D
-T : D TH TZ δ -> S … 
-U : A E I O U V W phu bu
-V : F B PH P E
-W : V F B PH P E
-X : C KS K CH GH
-Y : H G!
-Z : C S TZ K DJ
+A : A E I O U H R l m n : ain air al aph pha va av agh  
+B : V F P MB W UO  
+C : CH K Q Z S Š G ⇨ DJ  
+D : T DZ DJ δ ⇨ S  
+E : A E I O U V W fe er el en we  
+F : V B PH P E W  
+G : CH K Z DJ Š C Q  
+H : * A E I O U HR CH K G  
+I : A E I O U ain air il vi wi fi  
+J : I G DJ Š  
+K : C CH G Z  
+L : R N LL Y I A …  
+M : N MB MW lam  
+N : M L ain on vn nv  
+O : A E I O U H on or  
+P : B PH F V W  
+Q : KU CU G KV GV QR KR GR  
+R : A E L air  
+S : Š Z C CH SH ⇨ G J … δ TH ⇨ T D  
+T : D TH TZ δ ⇨ S …  
+U : A E I O U V W phu bu  
+V : F B PH P E  
+W : V F B PH P E  
+X : C KS K CH GH  
+Y : H G!  
+Z : C S TZ K DJ  
 
-Over the course of three millenia, most universal sound changes did occur in the Egyptian dialects.
+Over the course of three millenia, most universal sound changes did occur in the Egyptian dialects.  
 
-In fact the Egyptian alphabet fell apart in very similar ways as the roman alphabet: Today the letter 'C' can be read as
-K : curriculum as in kitty
-S : center as in santa
-Z : centaur as in tsunami (German reading center as zenter as 'tsenter' )
-Š : cevabcici as in short
-SH,CH,GH : …
+In fact the Egyptian alphabet fell apart in very similar ways as the roman alphabet: Today the letter 'C' can be read as  
+K : curriculum as in kitty  
+S : center as in santa  
+Z : centaur as in tsunami (German reading center as zenter as 'tsenter' )  
+Š : cevabcici as in short  
+SH,CH,GH : …  
 
-There are some specific regional Egyptian sound changes (those which linguists adore) but most often it is best to think of **sound distributions**, in fact probability distributions, if one encounters an Egyptian sign. So instead of strictly reading 𓏏 as T, it is best to keep in mind that it also carried at least its natural partner distribution D T TH δ, if not phonetic values DZ DJ DS in certain dialects / epochs. D and T are the most stable. 
+There are some specific regional Egyptian sound changes (those which linguists adore) but most often it is best to think of **sound distributions**, in fact probability distributions, if one encounters an Egyptian sign. So instead of strictly reading 𓏏 as T, it is best to keep in mind that it also carried at least its natural partner distribution D T TH δ, if not phonetic values DZ DJ DS in certain dialects / epochs. D and T are the most stable.  
 

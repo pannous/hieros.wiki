@@ -9,7 +9,7 @@ QUOTH < [[𒅗]][[𒆤]] kiti <
 [𒆠𒁉𒋾](kur) qí-bi-ti **Gebot** 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 𒆠𒉈𒈠 qí-bí-ma [quoth](chat)  
 
-Vast spectrum of derived words:
+Vast spectrum of derived words:  
 dice [[duce]] doceō teach docket **docu**ment [[token]] < [[take]] < **[[track]]** trag > [[𓈍]] [[tag]] 𓏴 > ✓ tick ticket ⇔ [[title]] [[tablet]] 𓇼 𓏏 𓇳 Tag [[𒌓]]?  
 
 𓎡 𓄿 𓀁 𓆑 quoth : he will say, 𐍃𐌰𐌺𐌰𐌽 sagen:  
