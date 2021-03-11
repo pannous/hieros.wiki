@@ -41,6 +41,7 @@ Linguistic axioms
 * The alignment of whole [clusters](mutual-evidence) of words can be prove  
 * Deus, Theus and Zeus are related period. Anyone who thinks differently must stop reading  
 * The Egyptian language and [Grammar](Grammar) is rather simple.  
+* Over the course of three millenia, most universal [[sound changes]] did occur
 
 mathematical axioms  
 * biased estimators can be more precise than a given unbiased one  
