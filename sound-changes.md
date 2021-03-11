@@ -3,7 +3,7 @@ Universal vocal affinities independent of specific regional sound changes:
 A : A E I O U H R l m n : ain air al aph pha va av agh
 B : V F P MB W UO
 C : CH K Q Z S Š G -> DJ
-D : T δ -> S
+D : T DZ DJ δ -> S
 E : A E I O U V W fe er el en we 
 F : V B PH P E W
 G : CH K Z DJ Š C Q 
@@ -26,3 +26,7 @@ W : V F B PH P E
 X : C KS K CH GH
 Y : H G!
 Z : C S TZ K
+
+Over the course of three millenia, most universal sound changes did occur in the Egyptian dialects.
+There are some specific regional sound changes (those which linguists adore) but most often it is best to think of **sound distributions**, in fact probability distributions, if one encounters an Egyptian sign. So instead of strictly reading 𓏏 as T, it is best to keep in mind that it also carried at least its natural partner distribution D T TH δ, if not phonetic values DZ DJ DS in certain dialects / epochs. 
+
