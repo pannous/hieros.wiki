@@ -29,12 +29,15 @@ Z : C S TZ K DJ
 
 Over the course of three millenia, most universal sound changes did occur in the Egyptian dialects.  
 
+There are some specific regional Egyptian sound changes (those which linguists adore) but most often it is best to think of **sound distributions**, in fact probability distributions, if one encounters an Egyptian sign. So instead of strictly reading 𓏏 as T, it is best to keep in mind that it also carried at least its natural partner distribution D T TH δ, if not phonetic values DZ DJ DS in certain dialects / epochs. D and T are the most stable.  
+
 In fact the Egyptian alphabet fell apart in very similar ways as the roman alphabet: Today the letter 'C' can be read as  
 K : curriculum as in kitty  
 S : center as in santa  
-Z : centaur as in tsunami (German reading center as zenter as 'tsenter' )  
+Z : centaur as in tsunami (German reading)  
 Š : cevabcici as in short  
 SH,CH,GH : …  
 
-There are some specific regional Egyptian sound changes (those which linguists adore) but most often it is best to think of **sound distributions**, in fact probability distributions, if one encounters an Egyptian sign. So instead of strictly reading 𓏏 as T, it is best to keep in mind that it also carried at least its natural partner distribution D T TH δ, if not phonetic values DZ DJ DS in certain dialects / epochs. D and T are the most stable.  
-
+On the other hand some of the letters (Egyptian and Roman) which initially had different readings later collapsed:  
+C and K and Q have identical values in German (except for Fremdworte)  
+V and F have mostly identical values in German.  
