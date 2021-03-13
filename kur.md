@@ -3,8 +3,8 @@ KUR international mega root cluster of urbanization (and Egyptian variants)
 
 It was of outmost importance to Indo-**Ger**manic pioneers.  
 
-[[𓊖]] √QVRt⁴ ⊕  < G-B-R 🏔 > G-R-B [𓅨](𓅨)  
-[[𓐍]]𓇳𓇶 [KARAD](Kurd)  
+[[𓊖]] √QVRt⁴ ⊕  < G-B-R كبير 🏔 > G-R-B [𓅨](𓅨)  
+[[𓐍]]𓇳𓇶 [KARAD](Kurd) car عربية  
 𐊨 CARIAN LETTER Q  
 𐀏 LINEAR-B SYLLABLE KA  
 𐀤 LINEAR-B SYLLABLE QE  
