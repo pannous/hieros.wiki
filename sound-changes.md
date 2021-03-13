@@ -45,4 +45,4 @@ On the other hand some of the letters (Egyptian and Roman) which initially had d
 C and K and Q have identical values in German (except for Fremdworte)  
 V and F have mostly identical values in German.  
 
-Some languages exhibit sound changes in transition, such as the [[ambivalence]] of μβ as m or b, or مطر as mbetar or mnepar or mlepar or mnetar
+Some languages exhibit sound changes in transition, such as the [[ambivalence]] of μβ as m or b, or مطر as mbetar or mnepar or mlepar or mnetar or mletar
