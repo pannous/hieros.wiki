@@ -1,7 +1,7 @@
 Ma`at  
 [W](mw)ahrheit  
 Math™e  
-Meter Maß <- ܡܛܪܐ‎ meṭrā מָטָר‎ matár مطر‎ mwater Wasser / Regen Stand  
+Meter Maß <- ܡܛܪܐ‎ meṭrā מָטָר‎ matár مطر‎ mwater Wasser [[𓇲]] / Regen Stand  
 Mother [𓅐](𓅐)  
 [Master](Master)  
 Martha  
