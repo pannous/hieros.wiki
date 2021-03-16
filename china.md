@@ -11,8 +11,11 @@ Pottery reached Persia no later than 8,000 BCE, many centuries before it appeare
 
 The neolithic in china is extraordinary not only for its early pottery but also for the earliest masks;
 The Beifudi is contemporary with Cishan and Xinglongwa archaeological cultures (i.e. 6000-5000 BCE). A number of dwelling foundations were found at the site and remains of what is described as an "altar". A large quantity of carved pottery masks were found, and these are the earliest example of this type of artefact found to date in China.
-![](https://web.archive.org/web/20070830104132im_/http://www.chinaheritagenewsletter.org/002/_pix/tt1.jpg)
+
 ![](https://cvws.icloud-content.com/B/Ad4tKI6JVT4V3tlsTh75sOQxyO1_AXDkBRBdaS6rEsZGICUjjJR6hLR5/IMG_2313.JPG)
+
+Pig cat monkey and human masks (no dragon yet)
+
 
 Again these masks appear in a narrow timeframe together with the jericho masks. The likeliest scenario is that (wooden) masks where already part of the Transeurasian culture corridor, which reached the americas 14000BP. The russian totems are a reminder of these old common shamanic roots. Just like Australia received some mayor genetic and cultural updates 4000 years ago, one must also be cautious about the original american culture set.
 
