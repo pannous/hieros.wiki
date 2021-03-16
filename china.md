@@ -16,7 +16,10 @@ The Beifudi is contemporary with Cishan and Xinglongwa archaeological cultures (
 
 Pig **cat** monkey and human masks (no dragon yet)
 
-Again these masks appear in a narrow timeframe together with the [[jericho]] [[mask]]s. The likeliest scenario is that (wooden) masks where already part of the Transeurasian culture corridor, which reached the americas 14000BP. The russian totems are a reminder of these old common shamanic roots. Just like Australia received some mayor genetic and cultural updates 4000 years ago, one must also be cautious about the original american culture set.
+Again these masks appear in a relatively narrow timeframe 2000 years after the [[jericho]] [[mask]]s:  
+![](https://i.pinimg.com/originals/8e/7d/41/8e7d41300859814870c1e18958e1789d.jpg)
+
+The likeliest scenario is that (wooden) masks where already part of the Transeurasian culture corridor, which reached the americas 14000BP. The russian totems are a reminder of these old common shamanic roots. Just like Australia received some mayor genetic and cultural updates 4000 years ago, one must also be cautious about the original american culture set.
 
 A much less speculative wave,
 The Copper revolution reached China relatively late:  
