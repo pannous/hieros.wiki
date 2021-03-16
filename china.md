@@ -14,6 +14,7 @@ The Beifudi is contemporary with Cishan and Xinglongwa archaeological cultures (
 
 ![](https://cvws.icloud-content.com/B/Ad4tKI6JVT4V3tlsTh75sOQxyO1_AXDkBRBdaS6rEsZGICUjjJR6hLR5/IMG_2313.JPG)
 
+![](https://web.archive.org/web/20070830104132im_/http://www.chinaheritagenewsletter.org/002/_pix/tt1.jpg)
 Pig cat monkey and human masks (no dragon yet)
 
 
