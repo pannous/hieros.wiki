@@ -9,8 +9,13 @@ Pottery reached Persia no later than 8,000 BCE, many centuries before it appeare
 
 [Banpo_pottery_symbols](https://en.wikipedia.org/wiki/Neolithic_signs_in_China#Banpo_and_Jiangzhai)  
 
-The neolithic in china is extraordinary not only for its early pottery but also for the earliest masks
+The neolithic in china is extraordinary not only for its early pottery but also for the earliest masks;
+The Beifudi is contemporary with Cishan and Xinglongwa archaeological cultures (i.e. 6000-5000 BCE). A number of dwelling foundations were found at the site and remains of what is described as an "altar". A large quantity of carved pottery masks were found, and these are the earliest example of this type of artefact found to date in China.
+![](https://web.archive.org/web/20070830104132im_/http://www.chinaheritagenewsletter.org/002/_pix/tt1.jpg)
 
+Again these masks appear in a narrow timeframe together with the jericho masks. The likeliest scenario is that (wooden) masks where already part of the Transeurasian culture corridor, which reached the americas 14000BP. The russian totems are a reminder of these old common shamanic roots. Just like Australia received some mayor genetic and cultural updates 4000 years ago, one must also be cautious about the original american culture set.
+
+A much less speculative wave,
 The Copper revolution reached China relatively late:  
 
 Numerous scholars have suggested that the [Afanasevo](https://en.wikipedia.org/wiki/Afanasievo_culture) culture was responsible for the introduction of metallurgy to China about 3000BC, more than 2000 years after copper and copper tools became mainstream in cultures adjacent to the [Danube](Danube).  They were genetically identical to western Yamna people (mostly [R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) genes) and also brought horses, the wheel and Indo-[European](PIE) language with them. As well as a myriad of other western technologies such as wheat and barley, domesticated sheep, goat, and cattle.  
