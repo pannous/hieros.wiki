@@ -4,4 +4,4 @@ The Gilgamesh epos gives a beautiful glimpse into the age in which exploring the
 
 ![](https://peru-spezialisten.com/wp-content/uploads/2015/10/Caral_Luftaufnahme.jpg)  
 
-The 8000 year old practice of cold hammering copper also reached northern America very early: after 4000BC https://en.wikipedia.org/wiki/Old_Copper_Complex  
+The 8000 year old practice of cold hammering copper also reached northern America very early albeit through a very different route, namely from the north east, creating a complex around the great lakes after 5000-4000BC https://en.wikipedia.org/wiki/Old_Copper_Complex transforming from tools to ornament by 1000BC
