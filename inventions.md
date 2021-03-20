@@ -10,6 +10,8 @@ Cold copper working was already part of the early European farmers before they r
 List of tools, [inventions and techniques before the Neolithic](paleolithic-inventions):  
 natural medicine, trade, long-distance transportation, obsidian, pigments, projectile points, stone-tipped projectile weapons, Glue, Clothing, Heat treating, Beads, paints, Funerals, burial, Toys, Harpoons, Beds, Artistic markings, Symbolism, counting, arrows, bow-and-arrow, needle, Weirs, traps, Digging tools, wood-working tools, Instruments: sticks, wood-drum, Instruments: didgeridoo < proto-flutes, flutes, Ground stone tools, AXE (different uses: weapon, tree cutting, wood-working), mines, Domestication (animal friends), Mortar and pestle, Weaving, Star chart, Rope, Instruments: Bullroarer, flute, strings. Phallus, Figurines, Ceramics, Pottery, Dentistry, Stone-dagger, gourds  
 
+A good albeit not pure picture can be learned from observing Adaman and pygmy cultures with relatively little external influx. One has to note though that however primitive these cultures may appear, they might have adopted many of their tools recently over the last millennia.
+
 Drums with alligator skins Neolithic China 5500–2350 BC.  
 
 The pre-copper transfer of domesticated animals and plants needs further investigation.  
