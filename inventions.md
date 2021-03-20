@@ -55,8 +55,7 @@ Egyptians went wild with [[domestication]] and tried to domesticate hippos, elep
 
 In [China](china) the full packaged arrived a few centuries delayed.  
 
+Despite cold hammering copper around the north american lakes as early as 5000BC, "no one has found evidence that points to the use of melting, smelting and casting in prehistoric eastern North America." This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) only reached south america and through a very different route, probably near the [[peru]]vian [[pyramid]]s of 3300BC.
 
-
- appeared about the same time. This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution)  
-astronomic-observatories (Turkey 3000BC?)  
+astronomic-observatories (Turkey 6000BC?)  
 gnomon (sun-dial) 2300BC @ Taosi,Longshan  
