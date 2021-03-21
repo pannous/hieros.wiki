@@ -6,7 +6,10 @@ b<>v/f half:halb love:lieb gave:gab …
 p<>pf/f
 t<>ß/ss water:Wasser shot:Schuß
 s<>t goes:geht
+g/k<>ch book:Buch brought:brachte high:hoch Loch:Luke
+s<>z sign:Zeichen
 r<>i/y/ø boys:Burschen wait:wart
+ng<>nd seeing:sehend living:lebend
 
 Unexpected closest neighbors, true false friends (trivial left out or below)
 
@@ -14,6 +17,16 @@ Unexpected closest neighbors, true false friends (trivial left out or below)
 
 EN|DE|note
 --|--|----
+food|Futter
+drive|treibe
+luck|glück
+ride|reite
+ride|Ritt/Route
+write|Wort!
+seem|schein
+past|passiert(e,s)
+straight|(ge)streckt
+christmas|Christmesse
 egg|Ei
 I|ick
 break|brech
@@ -42,6 +55,7 @@ with|mwit|
 get|?|gather
 they|sie
 out|aus
+sense|Sinnes
 up|auf
 about|über(die…)
 did|tat
@@ -53,8 +67,11 @@ or|o'er|oder?
 us|uns
 say|sag
 said|sagte
+trust|vertraust!
+answer|Antwort
 really|wahrlich!!
 sure|sicher!
+hurry|hurtig
 little|lütt
 never|nie…?
 only|einzig?
@@ -94,6 +111,8 @@ shut|Schotte(r/n)
 part|abfahrt|!!! vs Partikel (n.)
 deal|(aus/zu/ver/...)teil(en)|!
 afraid|a Furcht / befürcht
+brought|brachte
+president|vorsitzend
 
 probably unmatched because compound:
 inside|innenseite
@@ -105,6 +124,8 @@ maybe|mag sein
 anything|(irgend) ein Ding
 before|zuvor
 nothing
+sometimes
+outside	außenseite
 into
 nobody	xx
 again|auch ein?
@@ -195,3 +216,66 @@ different
 important
 office
 quite
+pick
+question	was.tum ;)
+cool	kalt … kühl
+women
+body
+reason	rational
+buy
+truth
+along	entlang
+either	weder!
+front	frontal
+bye
+between	bei…zwischeen
+war	<< Furie
+bet	biete
+glad	glück?
+city	stadtle
+bitch
+black
+till
+save	sicher --
+hour (easy, come on)
+country	Kanton
+able	apt (rare)
+sounds	(ab)sonderung --
+sound	2.Sund
+gentlemen
+promise
+power
+touch
+pull
+leaving	laufen/lassen
+parents	<< vor...
+air	aroma? orbit? ether?
+picture
+fast
+catch	Kescher?
+scared
+beat!
+drop	Tropf
+darling	Teure(r)
+poor
+throw
+small	kümmerlich?
+piece	Puzzle
+boss ™ Bastart ƒ
+clean
+certainly
+step
+bill
+quiet
+law	legen/lesen?
+rather	rasch/gerade!
+possible 
+goddamn	gottverdammt!
+mad	madig?
+tired
+less	lütt?
+none	nein (nicht-ein)
+secret	diskret?
+wear	fahr?
+careful
+careful	kummervoll?
