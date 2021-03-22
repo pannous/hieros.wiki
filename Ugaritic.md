@@ -18,7 +18,7 @@ I|𐤉|𓇋|𐎛|ƒIr|FEI|ƒir |𐎛 4 Fieder Vieh fur
 J|𐤉|𓇌 𓆳𓆳|𐎊|YOD|JIY|*dVyie|𐎃 KHAir  
 K|𐤊|𓐍𓎡𓍿|𐎋|KAF|C q|𐎑|𒆳 KUR 𐎃 KHAir 𐎒 SAMKA 𐎋  
 LM|𐤋|𓈗𓌳 |𐎍𐎎|LAMDA|R/L/M |RAM|𐎠   𐎚?  YyλL  
-MN|𐤌|𓌳𓈗 |𐎎𐎍|MEM|¬ µ |RMO¬NO|ra 𒇲la=¬  µU𐎓? 𐎍LMN RMN lamda  
+MN|𐤌|𓌳𓈗 |[[𐎎]]𐎍|MEMB|¬ µ |RMO¬NO|ra 𒇲la=¬  µU𐎓? 𐎍LMN RMN lamda  
 N|𐤍|𓈖|𐎐|NUN|NИN|Naun|𐎚 𐎎¬ NYX  µNOch 𐎀 Anot 𐎚   NИL Nile  
 O|𐤏|𓁹|𐎓|AIN|꜂u|Eyen Oign|AINzen 10 +0 und ohne oder  
 P|𐤐|𓊪|𐎔|PU|πo|Bi|ʾu 𐎜 wu/pur 𓊪Ur ↔ 𒁀 𐎲 𒉺 π Part! 𓐝 𐎔 ≠ 𒋰 DaBi double  
