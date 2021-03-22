@@ -5,7 +5,7 @@
 𓎛 𓆰 𓈖 𓎡 𓇋 𓇋 𓏏 𓂢 𓋳||bed, bier|shank, Schenke > Senke sänky song 床 cong 床 chuáng !!!   
 𓎛 𓈖 𓎡 𓏏 𓋳||bed| •HeimQuartier  
 
-𓄿 𓍿 𓅱 𓏏 𓆱||bed| ацәарҭа āc°ārtā !!  
+[[𓄿]] 𓍿 𓅱 𓏏 𓆱||bed| ацәарҭа āc°ārtā !!  
 𓄿 𓍿 𓅱 𓏏 𓆱||bed| 𒄑𒈿 eršu(t) ערסא‎ f ʿarsā ኣልጋ ⇔ [[set]] [[sit]]  
 𓄿 𓍿 𓅱 𓏏 𓆱||bed| 𒄑𒈿 eršu ⇔ ʾalga ⇔ liege легло́ legló  
 
