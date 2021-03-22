@@ -68,7 +68,7 @@ The modern connotations of 'Lybians' have little to do with the Egyptian [[ethno
 
 غَرَبَ‎ ḡaraba, “to set”, “to go down” ⇔ [[gir]] [[Geber]]  
 غَرْب‎ gharb, “occident, west”  
-𒌓[[𒋙]] erebu, “to set, occident, west” (Akkadian)  
+[[𒌓]][[𒋙]] erebu, “to set, occident, west” (Akkadian)  
 𐤏𐤓𐤁‎ ʿereb Abend vs Arab!  
 [[𓊿]] ምዕራብ məʿrab מערבא‎ ma‘rbā  
 мағриб (tg) (maġrib) => Magreb  
