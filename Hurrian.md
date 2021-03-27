@@ -15,3 +15,9 @@ IEW *awiğ- ‘Hafer’ *Haewis ‘oats’  Heu Latin avēna ‘oat’:
 
 PIE *H4ed- ‘at, to(ward)’ (a well-established root)
 IEW 3 *ad- ‘zu, bei, an’, Mallory–Adams 484 *Haed- (WC) ‘at, to’ Hurrian -da- ‘Dative–Allative’ (Cf. Latin dominō-d)
+
+PIE *H4el- ‘other’ (a well-established root) alternate alas else:
+IEW 24–26 *al-: *alyos ‘anderer’, Mallory–Adams 485 *Haélyos ‘other’ Hurrian alaše ‘(if) otherwise’ (BGH 16)
+Hurrian and Urartian uli ‘other’ (BGH 484) (ul- < zero-grade)
+Hurrian ullui ‘on the other hand’ (BGH 488)
+According to Hurrian, the laryngeal is *H4.
