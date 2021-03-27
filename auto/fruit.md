@@ -16,3 +16,8 @@
 
 𓂧 𓄿 𓃀 𓆳 Traube	'derb' Tropfen drop Tropen τροπή (tropḗ, “turning; solstice”) trope  “a manner, style, turn, way” *dʰrew- (“grind”) ? ⇔  
 𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]] irp | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
+
+plug Flug
+PIE *bhrūğ- ‘to collect, pluck (especially fruit)’ (a scarcely attested root) IEW 173 *bhrūğ-12 ‘Frucht, genießen, gebrauchen’
+Hurrian pugl- ‘(?) to gather, collect, pluck’ (< *bhrūğ-) 𓍁
+With cluster simplication in Hurrian (*β < *bhr-)
