@@ -6,6 +6,7 @@ Radical **cultural** wave 4500 BC:
 **Khvalynsk** biggest grave of the millennium adopting copper from Stedni Stok / Balkans, most **copper**, cattle sheep goats horses. very similar genetically (Q1a2 R1a1 R1b1a2 richest family, 77% male centered solidarity) to previous and later [[Yamnaya]] (however not identical; exact origin not yet found: probably around sea of Azov)
 
 Extremely expansionist: four female(!?) related individuals 4000 km apart ([[Afanasievo]]) ! (5 generations)
+On the other hand individuals in nearby kurgans were not closely related.
 Yamnaya surprisingly homogeneous compared to previous genetically wide Volga cline
 
 See [main](Home) article  
