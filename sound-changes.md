@@ -8,7 +8,7 @@ B : V F P MB W UO
 C : CH K Q Z S Š G ⇨ DJ  
 D : T DZ DJ δ ⇨ S  
 E : A E I O U V W fe er el en we  
-F : V B PH P E W  
+F : V B PH P E W [G](fg)!  
 G : CH K Z DJ Š C Q  
 H : * A E I O U HR CH K G  
 I : A E I O U ain air il vi wi fi  
