@@ -3,7 +3,7 @@ In between the caucasian hunter gatherers CHG - EHG cline and the CHG - AF (Anat
 
 
 Radical **cultural** wave 4500 BC: 
-**Khvalynsk** biggest grave of the millennium adopting copper from Stedni Stok / Balkans, most **copper**, cattle sheep goats horses. very similar genetically (Q1a2 R1a1 R1b1a2 richest family) to previous and later [[Yamnaya]] (however not identical exact origin not yet found: probably around sea of Azov)
+**Khvalynsk** biggest grave of the millennium adopting copper from Stedni Stok / Balkans, most **copper**, cattle sheep goats horses. very similar genetically (Q1a2 R1a1 R1b1a2 richest family, 77% male centered solidarity) to previous and later [[Yamnaya]] (however not identical exact origin not yet found: probably around sea of Azov)
 
 See [main](Home) article  
 
