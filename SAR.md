@@ -1,7 +1,10 @@
 Schar sehr 	 多少 duōshao ⇔ 大dà [DAR](dar)  
-𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [[𓐍]] Gyr 𓀠 [QAR](https://github.com/pannous/hieros/wiki/kur)  
+𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [[𓐍]] Gyro 𓀠 [QAR](https://github.com/pannous/hieros/wiki/kur)  
+[[𓇳]] Sarah [[𒊓]][[𒄴]] sa-aḫ
+𓇳 So[[Ra]]d > solar
+𒀭𒊹 Aššur 
 煞 shā 刹 shā SEHR / EVIL [𓅫](𓅫)  !  
-砂 shā Sand! 沙 Shā #  
+砂 shā [[Sand]]! 沙 Shā #  
 数目 shùmù ∑ !!!  
 上 shàng  
 
