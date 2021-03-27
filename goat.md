@@ -1,6 +1,6 @@
 𓃶 vs 𓃙  
 
-羔着 gāo-zhao1/zhao2/zhe/zhu4/zhuo2 koza Geiß-zoon [𓋹](𓋹) 翔  
+羔着 gāo-zhao koza Geiß-zoon [𓋹](𓋹) 翔  gāo-zhao2/zhe/zhu4/zhuo2
 羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]]  Semitic *gadi̯! OK++  haedus <?> hēcen hoekijn  
 
 Goat < [[kurd]] karitsa خَرُوف‎ ḵarūf gwidr 𐍅𐌹𐌸𐍂𐌿𐍃 wiþrus widder  
