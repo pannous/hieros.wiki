@@ -1,6 +1,5 @@
 [[𓐍]] Gyro
 [[𒊹]] [ŠAR](sar) 
-[[𓇳]] Sarah [[𒊓]][[𒄴]] sa-aḫ
-𓇳 [So](sun)[[Ra]]d > solar
+[[𓇳]] [Sa](sun)[[ra]]h 
 [[Kur]]kul kuras kreis kugel
 circle
