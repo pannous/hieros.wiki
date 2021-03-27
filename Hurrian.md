@@ -21,3 +21,8 @@ IEW 24–26 *al-: *alyos ‘anderer’, Mallory–Adams 485 *Haélyos ‘other�
 Hurrian and Urartian uli ‘other’ (BGH 484) (ul- < zero-grade)
 Hurrian ullui ‘on the other hand’ (BGH 488)
 According to Hurrian, the laryngeal is *H4.
+
+PIE *bheH4-l- ‘to deceive, be false’ (a new root)
+Cf. Latin falsus ‘false’,   
+Greek ἀποφώλιος ‘worthless, futile’  **Abfall **  
+Hurrian βal- ‘false, wrong’ (BGH 291–92)
