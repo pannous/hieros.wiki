@@ -13,7 +13,7 @@ G : CH K Z DJ Š C Q [R](gr)
 H : * A E I O U HR CH K G  
 I : A E I O U ain air il vi wi fi  
 J : I G DJ Š  
-K : C CH G Z  
+K : C CH G Z [[DG]] 
 L : R N LL Y I A …  
 M : N MB MW lam  
 N : M L ain on vn nv  
