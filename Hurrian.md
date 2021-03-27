@@ -24,5 +24,5 @@ According to Hurrian, the laryngeal is *H4.
 
 PIE *bheH4-l- ‘to deceive, be false’ (a new root)
 Cf. Latin falsus ‘false’,   
-Greek ἀποφώλιος ‘worthless, futile’  **Abfall **  
+Greek ἀποφώλιος ‘worthless, futile’  **Abfall**  
 Hurrian βal- ‘false, wrong’ (BGH 291–92)
