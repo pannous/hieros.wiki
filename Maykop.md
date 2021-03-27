@@ -1,5 +1,5 @@
 Most important culture linking [Vinca](Vinca), [Varna](Varna), [Uruk](Uruk), [Susa](Susa) and even the [Oxus](Oxus) civilization.  
-In between the caucasian hunter gatherers CHG - EHG cline and the CHG - AF (Anatolian farmer) cline. Much mixing after 6500 BC (northern EHG beyond the steppe/forest border stay pure). Radical **cultural** wave 4500 BC: **Khvalynsk** biggest grave of the millennium adopting copper from Stedni Stok / Balkans. very similar genetically to previous and later [[Yamnaya]] (however not identical exact origin not yet found: probably around sea of Azov)
+In between the caucasian hunter gatherers CHG - EHG cline and the CHG - AF (Anatolian farmer) cline. Much mixing after 6500 BC (northern EHG beyond the steppe/forest border stay pure). Radical **cultural** wave 4500 BC: **Khvalynsk** biggest grave of the millennium adopting copper from Stedni Stok / Balkans, most cattle sheep goats horses. very similar genetically to previous and later [[Yamnaya]] (however not identical exact origin not yet found: probably around sea of Azov)
 
 See [main](Home) article  
 
