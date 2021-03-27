@@ -32,3 +32,5 @@ fair enough
 
 UD5	| [[𒍚]] | uzud⋍αἶγες ([[goat]])  
 UDU	| [[𒇻]] | Eud < gut/goat  
+
+αἶγες <> phaigs <> Bock <> fuck? (αἶγες <> geile sau?)
