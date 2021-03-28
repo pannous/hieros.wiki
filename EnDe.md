@@ -9,7 +9,7 @@ s<>t goes:geht
 g/k<>ch book:Buch brought:brachte high:hoch Loch:Luke
 s<>z sign:Zeichen
 r<>i/y/ø boys:Burschen wait:wart
-n<>ø mouth:Mund
+n<>ø mouth:Mund strong:stark
 ng<>nd seeing:sehend living:lebend
 
 Uncommon sound changes
@@ -25,8 +25,15 @@ We maximize the (unscientifically) weighted sum of semantic similarity and lexic
 If the closest known match strays too far from the english spelling/meaning, we put it into the second list [[#unresolved]], e.g.:  
 pay	Pacht?
 
+There are words which are related but unprettyly corrupted:
+short	kurz
+
+Then there are words which are very different but related around a corner:
+window	Wind-Auge
+
 Prefixes don't affect the metric too negatively:
 mean|gemein   (good match)
+born|geboren
 
 EN|DE|note
 --|--|----
@@ -36,6 +43,8 @@ luck|glück
 ride|reite
 ride|Ritt/Route
 write|Wort!
+super|'über
+surprise|(s)überasche!
 seem|schein
 past|passiert(e,s)
 straight|(ge)streckt
@@ -43,6 +52,7 @@ christmas|Christmesse
 egg|Ei
 I|ick
 break|brech
+hide|hüte
 ass|Arsch/Esel
 dear|teuer
 gun|Kanone
@@ -56,12 +66,14 @@ wish|wünsch/Wunsch
 bit|bisschen
 working|werken
 least|letzt
+fear|Furcht
 own|eign
 cup|Kaffe?|Karaffel?
 know|kenne|
 like|-lig|
 need|Not,nöten
 mean|gemein
+grab|greif
 was|war|
 are|war|
 with|mwit| 
@@ -70,9 +82,11 @@ they|sie
 out|aus
 sense|Sinnes
 security|Sicherheity
+force|breche!
 up|auf
 about|über(die…)
 did|tat
+instead|anstatt
 as|als
 been|bin ge…
 will|Wille|werd
@@ -135,9 +149,12 @@ president|vorsitzend
 shirt|Schürze
 weapon|Waffen
 coach|Kutsche(r)
+dark|Dreck!
+slow|schlurf schlapp schleppend schlange?? 
 
 probably unmatched because compound:
 inside|innenseite
+entire|in TOTALER
 because|xxx
 nothing
 until	nicht bis?
@@ -325,3 +342,65 @@ lovely	lieblich
 ray
 smart
 cover	Kopf?
+bag	Backe?
+terrible	Terror
+caught	Kescher
+message	Mission?
+horse	arsch?
+sell	Saal??
+quit	quitung --
+count	Kante?? << Kerbholz
+charge	Cargo, Karre?
+cute	Katze ;)
+key	<    Kasten?
+strange	stark stink?
+box
+present
+charge
+kept
+fool
+simple
+calm
+bar	Barikade
+record	xx Kord/Kerbe
+paid	pbezahlt?
+bar	Barikade
+bought	borgen beugen biegen ƒ?
+certain ~~sicher?
+history
+proud
+join
+letter	…
+trip	trab!
+imagine	magie?
+ought
+pleasure
+entire	<<< in TOTALER /  in + tangere “touch”
+difference
+judge
+lawyer	Leger Leser
+age	archae?
+brain	<<<
+slow	schlurf schleppend! schlange?? 
+offer	hofier? aufwarte? ob+bear aufbaren! opera(work)
+evil	Teufel?
+teach	Tuch? ƒƒƒ
+joke
+kick
+cash	qath = HAND!
+honest	ernst!?
+single <<<
+crime	kriminal (wasteful stem not used!)
+public	pöbelig
+art
+favor
+wall	der Wall! Wallung Wald??
+jail	jaul? Gaul? cave?
+push	pust?
+spent	spendiert
+jump	< jambe=bein
+prove	Probe?
+peace	Pacht??
+share	Schar, Scharte? (Teilung)
+tape	Tapet --
+suit	--
