@@ -37,6 +37,7 @@ born|geboren
 
 EN|DE|note
 --|--|----
+carry|karren
 food|Futter
 drive|treibe
 luck|glück
@@ -407,3 +408,8 @@ share	Schar, Scharte? (Teilung)
 tape	Tapet --
 suit	--
 neither	nicht…
+dirty
+space
+prison
+cry
+smoke	Smog (neu aber ok)
