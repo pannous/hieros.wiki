@@ -151,6 +151,8 @@ weapon|Waffen
 coach|Kutsche(r)
 dark|Dreck!
 slow|schlurf schlapp schleppend schlange?? 
+especially|speziell
+stuck|stock(en)!
 
 probably unmatched because compound:
 inside|innenseite
@@ -404,3 +406,4 @@ peace	Pacht??
 share	Schar, Scharte? (Teilung)
 tape	Tapet --
 suit	--
+neither	nicht…
