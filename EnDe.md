@@ -1,4 +1,4 @@
-English German word correspondence, expressing common [[sound changes]]
+English German word correspondence, expressing common [[sound change]]s
 especially y<>dg you:du way:weg honey:honigh
 l<>i<>ø such:solch
 n<>ø manch:much
@@ -9,11 +9,24 @@ s<>t goes:geht
 g/k<>ch book:Buch brought:brachte high:hoch Loch:Luke
 s<>z sign:Zeichen
 r<>i/y/ø boys:Burschen wait:wart
+n<>ø mouth:Mund
 ng<>nd seeing:sehend living:lebend
+
+Uncommon sound changes
+bri[[dg]]e <> Brücke
 
 Unexpected closest neighbors, true false friends (trivial left out or below)
 
+Gramatically obscure/inexact matchings are _preferred_ here:
+fault	Fehler   =>  
+fault	fehlt
 
+We maximize the (unscientifically) weighted sum of semantic similarity and lexical (char-per-char) similarity :
+If the closest known match strays too far from the english spelling/meaning, we put it into the second list [[#unresolved]], e.g.:  
+pay	Pacht?
+
+Prefixes don't affect the metric too negatively:
+mean|gemein   (good match)
 
 EN|DE|note
 --|--|----
@@ -56,6 +69,7 @@ get|?|gather
 they|sie
 out|aus
 sense|Sinnes
+security|Sicherheity
 up|auf
 about|über(die…)
 did|tat
@@ -67,6 +81,7 @@ or|o'er|oder?
 us|uns
 say|sag
 said|sagte
+pain|Pein
 trust|vertraust!
 answer|Antwort
 really|wahrlich!!
@@ -92,7 +107,9 @@ though|doch
 thought|dachte
 next|nächst
 people|Pöbel
+officer|Offizier
 guy|Geck?
+driver|Treiber
 should|sollt
 doing|tuend
 tonight|heu.te nacht
@@ -102,6 +119,8 @@ wholly|völlig
 wife|Weib
 take|steck!?|touch
 kid|Kind
+floor|Flur
+forgot|vergaß
 watch|wache
 turn|drehn
 stuff|Stoff
@@ -113,6 +132,9 @@ deal|(aus/zu/ver/...)teil(en)|!
 afraid|a Furcht / befürcht
 brought|brachte
 president|vorsitzend
+shirt|Schürze
+weapon|Waffen
+coach|Kutsche(r)
 
 probably unmatched because compound:
 inside|innenseite
@@ -130,7 +152,8 @@ into
 nobody	xx
 again|auch ein?
 
-unresolved/there msut be a better partner?:
+### unresolved
+there must be a better partner?:
 die	tot
 soon	Sonne?
 anyone	irgendein
@@ -277,5 +300,28 @@ less	lütt?
 none	nein (nicht-ein)
 secret	diskret?
 wear	fahr?
+dig << Deich
 careful
 careful	kummervoll?
+apart	entfernt?
+destroy	zerstör ~~~ Troya
+empty	<
+heavy	heben
+crew	™
+victim
+get <<<
+handle	Hand, behandeln
+early	Uhr?
+busy	
+table
+marry
+weird	verwirrt
+court	Kurtaxe --
+court <<<
+worse	Wurst?
+choice
+colonel	Kolonie??
+lovely	lieblich
+ray
+smart
+cover	Kopf?
