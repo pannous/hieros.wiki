@@ -1,5 +1,6 @@
 [𓂧](𓂧)  
-HAND 汉汗 < KANTE > 𒋗 qātu >  
+HAND 汉汗 < KANTE > [[𒋗]] qātu > get
+χανδάνω = get  
 CHYÃÕD ㄡ[[又]]YOUDj ⋍ JUDGE RECHT  
 SHOUND [[𒋗]]手ㄡ又 SHU=shǒu shoulder shuāng 双 zwo-hand  
 
