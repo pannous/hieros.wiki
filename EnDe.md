@@ -412,4 +412,77 @@ dirty
 space
 prison
 cry
+grand	groß? -
+spot	Spuck?
+experience	xx Erfahrung! x~r p~f c~g
+low	leg!
+gay
+angry	Gram / grr
+blame	Blasphemie!
+visit	Visage/beisitz!?
+fellow	beilieg? Flegel? --
+pal	> fellow <<<
+guard	Wart! <> Gurt?
+teacher
+raise	reissen (heben)
+queen	Königin*2
+waste	Wüste!
+further	fahrt?
+sold	Sold ~ Schuld!
+beg	bettel?<
+taste	tasten ~ probieren!
+cup	Kappe ~~
+treat	tret?
+duty	Debit <
+conversation	xx zusamn-Versen versitzen;)
+hero	™ Herod Held Harald
+continue	<< ™ xx
+match
+apologize	Ablege? ™
+trial	zerr?
+chair	Karre? - Kur…™
+breathe	presse?
+enemy
+memory
+beauty	<<  bellus *berith < fair
+choose	kiesen! kiezen <<<
+stage	stadje! stand
+sky	deckey d:s ?!
+bright	Licht bricht durch? <<<
+
+---^^/+++:
+
+allow	erlaub
+tie	zieh
+due	darb! dēbēre (müssen/brauchen) Debit
+common	zsammen sammeln
+bird	Brut!
+strike	Streich
+close|schloß/schließ  
+build	baut ø
+rule	Regel ø
+greatest	größtes
+search	such
+huge	hoch!
+above	ob.over über.wo? über.auf?
+risk	Risiko
+asleep	einschlaf entschlaf schlaf'end 
+bottom	Boden!
+decide	entescheide !
+bottle	Buttel
+tight	dicht! ++
+beach	Bucht < Bach? Becken?
+track	Strecke, Dreck
+reach	reich
+hole	hohl Höhle / Loch RTL
+luke	lau
+rid	roden!
+flight	flüchte
+grow	groß
 smoke	Smog (neu aber ok)
+sad	satt haben!! Old English sæd (“sated, full”)
+doubt	dubios
+plenty	vielen…
+guilty	schuldig!!
+race	rase 
+chicken	Kücken
