@@ -108,3 +108,5 @@ father help us:
 https://www.reddit.com/r/etymologymaps/comments/kextkw/the_word_father_and_its_many_siblings_fixed_6228/gg565fl?utm_source=share&utm_medium=web2x&context=3  
 
 get<>prehendō ? "get … Cognate with {{cog|la|prehendō}}." just NO!
+
+Proto-Germanic *bragną (“brain”), from Proto-Indo-European *mregʰnom (“skull, brain”), from Proto-Indo-European *mregʰ- (“marrow) WTH
