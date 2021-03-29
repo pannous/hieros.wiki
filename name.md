@@ -1,4 +1,4 @@
-𓂋 𓈖 [[𓍷]]  'Reimen' name 
+𓂋 [[𓈖]] [[𓍷]]  'Reimen' renommiert renominated name 
 𓂋 𓈖 [[𓍷]]  Erinner.. Erinnerung [rinn](Rhein)  
 [[ⲣ]]ⲁⲛ (ran) (Sahidic, Bohairic Coptic) 
 [[ⲗ]][[ⲉ]]ⲛ (len) (Fayyumic Coptic) 
