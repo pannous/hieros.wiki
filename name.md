@@ -2,7 +2,7 @@
 [[ⲣ]]ⲁⲛ (ran) (Sahidic, Bohairic Coptic) 
 [[ⲗ]][[ⲉ]]ⲛ (len) (Fayyumic Coptic) 
 𒆷𒀀𒈠𒀭  'lāman' name  
-𒆷𒀀𒈠𒀭  'llāma' be called   se llamo! 𒆷=NA¬  
+𒆷𒀀𒈠𒀭  'llāma' be called se llamo! 
 𒆷𒀀𒈠𒀭  'nāma'  [𒆷=NA¬](𓂜)  
 𓂋 𓈖 kwan55 @ Kra-Dai (𓂋⋍Korn)  
 
