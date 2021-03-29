@@ -24,8 +24,8 @@ Sumero means número
 [English last names explained](http://www.localhistories.org/surnames.html)  
 
 [[ⲣ]]ⲁⲛ 
-[[ⲗ]][[ⲉ]]]ⲛ Lesung via [[epsilon]]~s
-[[ⲗ]][[ⲉ]]]ⲛ Legung via [[epsilon]]~g
+[[ⲗ]][[ⲉ]]ⲛ Lesung via [[epsilon]]~s
+[[ⲗ]][[ⲉ]]ⲛ Legung via [[epsilon]]~g
 <> linguists lesson glissan language (tongue)
 
 [[professions]]  
