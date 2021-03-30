@@ -5,15 +5,14 @@ The Thracians bear many names in the different regions of their country, but all
 
       Herodotes Terpsichore (book 5 paragraph 3 page 410)  
 
+The **Getae** and **[[Sakae]]** and variants seem to be the biggest subgroups / most frequently used ethnonyms.  
+
 [[Herodotes]]  
 
-The Getae and Sakae and variants seem to be the biggest subgroups / most frequently used ethnonyms.  
-
-http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.htm  
-
 **Geten** und **Trauser** sind die wichtigsten Stämme dieses Volkes, deren Philosophen sich einzig den Griechen messen können.  
-   Herodotes citation needed  
 
+   Herodotes citation needed  
+http://www.heritageinstitute.com/zoroastrianism/reference/herodotus_histories5.htm  
 
 We postulate that [[KUR]][[TAN]] KUR[[KAN]] KUR[[MAN]] was a prominent [[PIE]] ethnonym and all the following ethnics are an echo of this [[ethnonym]] and are related in the sense that they all belonged to the Indo-Germanic / Indo-Arian branch of our [PIE](PIE):  
 
