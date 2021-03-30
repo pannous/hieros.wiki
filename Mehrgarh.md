@@ -37,7 +37,7 @@ https://en.wikipedia.org/wiki/Andronovo
 
 [Meluchha](https://en.wikipedia.org/wiki/Meluḫḫa)@Wiki Sumer Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠)  
 https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan Mecca  
-𒈨𒈛𒄩𒆠 Melukhkha <> [[merika]] [[tamerika]] 
+𒈨𒈛𒄩𒆠 Melukhkha <> [[merika]] [[tamerika]] 𓇿 𓌻 𓂋 𓏮 𓇜 𓊖 [[egypt]]		
 𒈛𒄩 Luka® ⇔ Lahore Lava.Pura/Lava.Kure    Mul'tan  < 𒈨𒈛𒄩𒆠 Mallorca ;)  
 𒈛𒄩 Luka® ⇔ 𒇽 𒈗 Lugal ?  
 
