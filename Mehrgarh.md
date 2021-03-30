@@ -46,8 +46,11 @@ https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan Mecca
 
 https://en.wikipedia.org/wiki/Mleccha Indigenous Dravidian vs Arian  
 
-[Marhasi](https://en.wikipedia.org/wiki/Marhasi) [[𒈥]][[𒄩]][[𒅆]][[𒆠]] / Parahshum" [[𒁀]][[𒊏]][[𒄴]][[𒋧]]𒆠
+[Marhasi](https://en.wikipedia.org/wiki/Marhasi) [[𒈥]][[𒄩]][[𒅆]][[𒆠]] / Parahshum" [[𒁀]][[𒊏]][[𒄴]][[𒋧]]𒆠 Persia 𐎱𐎠𐎼𐎿 Pārsa
 east of elam [[Jiroft]] / [Margiana](https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex) / [[oxus]] civilization
+
+Elam <> [Iran](https://en.wikipedia.org/wiki/Iran) [Aryan](https://en.wikipedia.org/wiki/Aryan)  
+Elam <> [Awan](https://en.wikipedia.org/wiki/Awan_(ancient_city)) 𒀀𒉿𒀭𒆠 a-wa-anki
 
 early Cast Copper 4000BC  
 
