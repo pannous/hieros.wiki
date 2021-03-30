@@ -53,6 +53,10 @@ early Cast Copper 4000BC
 
 [Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh) Mehrgahr Mergahr Mehrgar  <?> [nagar](Nagar) ?  
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Moyen_Orient_3mil_aC.svg/2880px-Moyen_Orient_3mil_aC.svg.png)  
+Speculative map could be wrong
+
+
 [Mesopotamia_relations](https://en.wikipedia.org/wiki/Indus%E2%80%93Mesopotamia_relations)  
 
 [[Eneolithic]] relations  
