@@ -47,7 +47,7 @@ https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan Mecca
 https://en.wikipedia.org/wiki/Mleccha Indigenous Dravidian vs Arian  
 
 [Marhasi](https://en.wikipedia.org/wiki/Marhasi) [[𒈥]][[𒄩]][[𒅆]][[𒆠]] / Parahshum" [[𒁀]][[𒊏]][[𒄴]][[𒋧]]𒆠 Persia 𐎱𐎠𐎼𐎿 Pārsa
-east of elam [[Jiroft]] / [Margiana](https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex) / [[oxus]] civilization
+east of elam [[Jiroft]] / [Margiana](https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex) / [[oxus]] [civilization?](https://www.academia.edu/3480958/and_Tremblay_X_Marha%C5%A1i_et_la_Civilisation_de_l_Oxus)
 
 Elam <> [Iran](https://en.wikipedia.org/wiki/Iran) [Aryan](https://en.wikipedia.org/wiki/Aryan) <> [[Hurrian]] 
 Elam <> [Awan](https://en.wikipedia.org/wiki/Awan_(ancient_city)) 𒀀𒉿𒀭𒆠 a-wa-anki
