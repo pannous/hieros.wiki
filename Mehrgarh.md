@@ -46,6 +46,7 @@ https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan Mecca
 
 https://en.wikipedia.org/wiki/Mleccha Indigenous Dravidian vs Arian  
 
+[Marhasi](https://en.wikipedia.org/wiki/Marhasi) [[𒈥]][[𒄩]][[𒅆]][[𒆠]] / Parahshum" [[𒁀]][[𒊏]][[𒄴]][[𒋧]]𒆠
 
 early Cast Copper 4000BC  
 
