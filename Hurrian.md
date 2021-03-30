@@ -26,3 +26,8 @@ PIE *bheH4-l- ‘to deceive, be false’ (a new root)
 Cf. Latin falsus ‘false’,   
 Greek ἀποφώλιος ‘worthless, futile’  **Abfall**  
 Hurrian βal- ‘false, wrong’ (BGH 291–92)
+
+Abalgamash, King of Marhashi" (𒀀𒁀𒀠𒂵𒈦 𒈗 𒁀𒊏𒄴𒋧𒆠 Abalgamash Lugal Paraahshum-ki)
+might be hurrian 
+
+https://en.wikipedia.org/wiki/Marhasi <> [[mergar]]
