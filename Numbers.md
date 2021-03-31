@@ -165,6 +165,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 9 yhdeksän = 1-10  
 9 དགུ dgu ⵜⵥⴰ tisʿa = 10-1 ⋍ 𑁣 = 90 (nein-ten;) negen++ 九 kiú [kur](kur) kilenc 10-1  
 10 𓎆 dash das dix تسعة‎ tisʿa = 10-1  
+10 Ashera [[𒀭]] yishi 一十
 10 Shin ⵜ vs sir 𑀓 = 4 @Brahmi  
 10 tent 𓎆   2nd order  [𓏏](𓏏) ten @ sumer ("DON")  
 10 dent 𓎆 'zahn' Zehn vs Zehen dah@persi  ma.dan :  
