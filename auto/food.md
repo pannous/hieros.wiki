@@ -1,1 +1,7 @@
-[𓏒](𓏒) [[𓏶]]  
+[[𓊔]] 𓎛𓄿𓏒 [[carne]] 𓂓𓄿𓏲𓏳𓏥 खाना khānā !  
+[[𓊔]] Nahr…  <> [[𓃹]] nagar 𓊕 Karnak [[𓃹]] Nekhen   
+[[𓏳]] fodh:food/Fest/feast [𓏒](𓏒) VS   
+[[𓏖]]𓏖 cook/kuckl/אֹכֶל ‎ókhel/𓏗𓏗  𓏕𓋰 'sseen [[𓃹]]     
+[[𓏶]] 𐌼𐌰𐍄𐌹𐌳 Mast 𓏶𓃒 𐎎𐎏 meat mange Mahl ماكلة‎ mākla מָזוֹן‎ mazón    
+
+[[𓏳]] <> [[𓏏]] طَعَام‎ ṭaʿām TART 𓊔 <> [[𓇾]]
