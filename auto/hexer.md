@@ -1,5 +1,5 @@
-[[𓋾]] Hekair 𓎛 𓂓 𓄿 𓀁 𓏪 Hexer, Herrscher 
-PIE *H4eğ- ‘mener, guider’ (a well-established root)
+[[𓋾]] Hekair 𓎛 𓂓 𓄿 𓀁 𓏪 Hexer, Herrscher  
+PIE *H4eğ- ‘mener, guider’ (a well-established root)  
 
 [𓌿](𓌿) H4ew *awiğ Heu Hafer oats avena  
 𓎛 𓂓 𓄿 𓀁 𓏪||magic, magic spells|  
