@@ -18,10 +18,10 @@ sumero⇔numero
 ∑ compute, comme, kommt zu ... macht Zusam[men](Menge), Summe, count, compter ⇔ censor  
 [𓎸](𓎸) common Kommun Khnum (unite)  
 
-compute ⇔ [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic)  حَاسُوب‎ ḥāsūb חָשַׁב հաշիւ ha.[saper](savoir) ⇔ [[grasp]]?  
+compute ⇔ [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic)  حَاسُوب‎ ḥāsūb חָשַׁב հաշիւ ha.[saper](savoir) 数 shu ⇔  
 
-𓊃𓊪[𓊗](𓊗) ⇔ [compute](Numbers) > count  
-𓊃𓊪[𓊗](𓊗) ⇔ 𓎛𓋴 𓃀𓐎 okubala,kubara 𓁹.𓐎𓏛  
+𓊃𓊪[𓊗](𓊗) ⇔ [compute](Numbers) > count 计算 jìsuàn  
+𓊃𓊪[𓊗](𓊗) ⇔ 𓎛 𓋴𓃀𓐎 okubala,kubara 𓁹.𓐎𓏛  
 𓊃𓊪𓊗 simpel<temp πτωμα ptoma (time) symptom [sambet](sambet) [7](7) septime [10](10)?  
 
 
