@@ -265,6 +265,8 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 
 森 	もり 	mori  multi 𒀯  
 
+[أعد](https://en.m.wiktionary.org/wiki/أعد) [[ready]] hott count
+
 Enigma :  
 რიცხვი (ricxvi) = number rīm⇔[name](name) رقِم‎ ragim regime ριθμό rhythm  
 $# tala tell tall tæl Teil צאָל‎ tsol Zoll Zahl тоо թիվ tʿiv թիւ tʿiw aantal عَدَد‎ ʿadad getal tala(k) luku лік lik liczba helu अंक ãka [𓋹](𓋹)  
