@@ -6,7 +6,7 @@ NUMBERS
 [𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱)  Numero = lumero @ Aragonese  
 [𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Numbirds နံပါတ် nampat  
 [𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شماره‎ šomâre 数目 shùmù szám ∑ [sum](CON) संख्या saṃkhyā сан san  
-[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شنبه‎ šambe december  
+[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شنبه‎ [šambe](sambet) december  
 [𓍿](𓍿)[𓈖](𓈖) Zahl թիւ Teil tʿiw  
 
 sumber⇔number  
