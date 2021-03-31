@@ -1,5 +1,8 @@
 **carne** 𓂓𓄿𓏲𓏳𓏥 = [[𓊔]] (meet/meal/food) ⇔ [[𓊕]]  
 
+[[𓊔]] 𓎛𓄿𓏒 [[carne]] 𓂓𓄿𓏲𓏳𓏥 खाना khānā !  
+[[𓊔]] Nahr…  <> [[𓃹]] nagar 𓊕 Karnak [[𓃹]] Nekhen   
+
 carne: my [common](con) flesh:  
 𒆠𒂊𒉡 carne > care > heir 𓃛𓂝𓅱𓄯𓀀 ≠ 𓃹 hare  
 𒆠𒂊𒉡 carne > ke-e-nu kēnu kin Kind (true heir)  
@@ -9,6 +12,4 @@ carne: my [common](con) flesh:
 
 𓎛 𓌳 𓄿 𓏏 𓎼 𓏥 𓈒||carnelian, garnet|carnetit  
 𓊕 𓈖 𓏏 𓈒 𓏥||carnelian|carnetit? garnet!  
-
-
 𓎛 𓅓 𓎼 𓎸||carnelian ➙ garnet!|  
