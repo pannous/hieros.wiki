@@ -4,13 +4,13 @@
 Bronze Age on wikipedia is inprecise/outdated:  
 Arsenic bronzes started earlier and in Anatolia, Caucasus, the Balkans.  
 
-Cold copper working was already part of the early European farmers before they reached the Danube [and beyond](https://en.wikipedia.org/wiki/Old_Copper_Complex)
+Cold copper working was already part of the early European farmers before they reached the Danube [and beyond](https://en.wikipedia.org/wiki/Old_Copper_Complex)  
 
 
 List of tools, [inventions and techniques before the Neolithic](paleolithic-inventions):  
 natural medicine, trade, long-distance transportation, obsidian, pigments, projectile points, stone-tipped projectile weapons, Glue, Clothing, Heat treating, Beads, paints, Funerals, burial, Toys, Harpoons, Beds, Artistic markings, Symbolism, counting, arrows, bow-and-arrow, needle, Weirs, traps, Digging tools, wood-working tools, Instruments: sticks, wood-drum, Instruments: didgeridoo < proto-flutes, flutes, Ground stone tools, AXE (different uses: weapon, tree cutting, wood-working), mines, Domestication (animal friends), Mortar and pestle, Weaving, Star chart, Rope, Instruments: Bullroarer, flute, strings. Phallus, Figurines, Ceramics, Pottery, Dentistry, Stone-dagger, gourds  
 
-A good albeit not pure picture can be learned from observing Adaman and pygmy cultures with relatively little external influx. One has to note though that however primitive these cultures may appear, they might have adopted many of their tools recently over the last millennia.
+A good albeit not pure picture can be learned from observing Adaman and pygmy cultures with relatively little external influx. One has to note though that however primitive these cultures may appear, they might have adopted many of their tools recently over the last millennia.  
 
 Drums with alligator skins Neolithic China 5500–2350 BC.  
 
@@ -55,7 +55,7 @@ Egyptians went wild with [[domestication]] and tried to domesticate hippos, elep
 
 In [China](china) the full packaged arrived a few centuries delayed.  
 
-Despite cold hammering copper around the north american lakes as early as 5000BC, "no one has found evidence that points to the use of melting, smelting and casting in prehistoric eastern North America." This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) only reached south america and through a very different route, probably near the [[peru]]vian [[pyramid]]s of 3300BC.
+Despite cold hammering copper around the north american lakes as early as 5000BC, "no one has found evidence that points to the use of melting, smelting and casting in prehistoric eastern North America." This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) only reached south america and through a very different route, probably near the [[peru]]vian [[pyramid]]s of 3300BC.  
 
 astronomic-observatories (Turkey 6000BC?)  
 gnomon (sun-dial) 2300BC @ Taosi,Longshan  

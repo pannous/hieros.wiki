@@ -37,7 +37,7 @@ https://en.wikipedia.org/wiki/Andronovo
 
 [Meluchha](https://en.wikipedia.org/wiki/Meluḫḫa)@Wiki Sumer Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠)  
 https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan Mecca  
-𒈨𒈛𒄩𒆠 Melukhkha <> [[merika]] [[tamerika]] 𓇿 𓌻 𓂋 𓏮 𓇜 𓊖 [[egypt]]		
+𒈨𒈛𒄩𒆠 Melukhkha ⇔ [[merika]] [[tamerika]] 𓇿 𓌻 𓂋 𓏮 𓇜 𓊖 [[egypt]]  
 𒈛𒄩 Luka® ⇔ Lahore Lava.Pura/Lava.Kure    Mul'tan  < 𒈨𒈛𒄩𒆠 Mallorca ;)  
 𒈛𒄩 Luka® ⇔ 𒇽 𒈗 Lugal ?  
 
@@ -46,18 +46,18 @@ https://en.wikipedia.org/wiki/Magan_(civilization) 𒈣𒃶 Mekkan Mecca
 
 https://en.wikipedia.org/wiki/Mleccha Indigenous Dravidian vs Arian  
 
-[Marhasi](https://en.wikipedia.org/wiki/Marhasi) [[𒈥]][[𒄩]][[𒅆]][[𒆠]] / Parahshum" [[𒁀]][[𒊏]][[𒄴]][[𒋧]]𒆠 Persia 𐎱𐎠𐎼𐎿 Pārsa
-east of elam [[Jiroft]] / [Margiana](https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex) / [[oxus]] [civilization?](https://www.academia.edu/3480958/and_Tremblay_X_Marha%C5%A1i_et_la_Civilisation_de_l_Oxus)
+[Marhasi](https://en.wikipedia.org/wiki/Marhasi) [[𒈥]][[𒄩]][[𒅆]][[𒆠]] / Parahshum" [[𒁀]][[𒊏]][[𒄴]][[𒋧]]𒆠 Persia 𐎱𐎠𐎼𐎿 Pārsa  
+east of elam [[Jiroft]] / [Margiana](https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex) / [[oxus]] [civilization?](https://www.academia.edu/3480958/and_Tremblay_X_Marha%C5%A1i_et_la_Civilisation_de_l_Oxus)  
 
-Elam <> [Iran](https://en.wikipedia.org/wiki/Iran) [Aryan](https://en.wikipedia.org/wiki/Aryan) <> [[Hurrian]] 
-Elam <> [Awan](https://en.wikipedia.org/wiki/Awan_(ancient_city)) 𒀀𒉿𒀭𒆠 a-wa-anki
+Elam ⇔ [Iran](https://en.wikipedia.org/wiki/Iran) [Aryan](https://en.wikipedia.org/wiki/Aryan) ⇔ [[Hurrian]]  
+Elam ⇔ [Awan](https://en.wikipedia.org/wiki/Awan_(ancient_city)) 𒀀𒉿𒀭𒆠 a-wa-anki  
 
 early Cast Copper 4000BC  
 
 [Mehrgarh](https://en.wikipedia.org/wiki/Mehrgarh) Mehrgahr Mergahr Mehrgar  <?> [nagar](Nagar) ?  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Moyen_Orient_3mil_aC.svg/2880px-Moyen_Orient_3mil_aC.svg.png)  
-Speculative map could be wrong
+Speculative map could be wrong  
 
 
 [Mesopotamia_relations](https://en.wikipedia.org/wiki/Indus%E2%80%93Mesopotamia_relations)  

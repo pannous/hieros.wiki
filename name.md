@@ -1,9 +1,9 @@
-𓂋 [[𓈖]] [[𓍷]]  'Reimen' renommiert renominated name 
+𓂋 [[𓈖]] [[𓍷]]  'Reimen' renommiert renominated name  
 𓂋 𓈖 [[𓍷]]  Erinner.. Erinnerung [rinn](Rhein)  
-[[ⲣ]]ⲁⲛ (ran) (Sahidic, Bohairic Coptic) 
-[[ⲗ]][[ⲉ]]ⲛ (len) (Fayyumic Coptic) 
+[[ⲣ]]ⲁⲛ (ran) (Sahidic, Bohairic Coptic)  
+[[ⲗ]][[ⲉ]]ⲛ (len) (Fayyumic Coptic)  
 𒆷𒀀𒈠𒀭  'lāman' name  
-𒆷𒀀𒈠𒀭  'llāma' be called se llamo! 
+𒆷𒀀𒈠𒀭  'llāma' be called se llamo!  
 𒆷𒀀𒈠𒀭  'nāma'  [𒆷=NA¬](𓂜)  
 𓂋 𓈖 kwan55 @ Kra-Dai (𓂋⋍Korn)  
 
@@ -25,9 +25,9 @@ Sumero means número
 
 [English last names explained](http://www.localhistories.org/surnames.html)  
 
-[[ⲣ]]ⲁⲛ 
-[[ⲗ]][[ⲉ]]ⲛ Lesung via [[epsilon]]~s
-[[ⲗ]][[ⲉ]]ⲛ Legung via [[epsilon]]~g
-<> linguists lesson glissan language (tongue)
+[[ⲣ]]ⲁⲛ  
+[[ⲗ]][[ⲉ]]ⲛ Lesung via [[epsilon]]⋍s  
+[[ⲗ]][[ⲉ]]ⲛ Legung via [[epsilon]]⋍g  
+⇔ linguists lesson glissan language (tongue)  
 
 [[professions]]  

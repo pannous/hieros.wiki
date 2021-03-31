@@ -1,2 +1,2 @@
-lavda loved
-laudat lobet
+lavda loved  
+laudat lobet  

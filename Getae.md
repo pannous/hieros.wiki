@@ -1,4 +1,4 @@
-[[𓀩]] [[𓅻]] Gatherers Visci[[Goth]]
+[[𓀩]] [[𓅻]] Gatherers Visci[[Goth]]  
 
 [5.3] The Thracians are the most populous nation in the world, except the Indians.  
 The Thracians bear many names in the different regions of their country, but all of them have like usages in every respect.  

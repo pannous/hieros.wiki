@@ -1,5 +1,5 @@
-[[sound shift]]
-[[sound shift or root]]
+[[sound shift]]  
+[[sound shift or root]]  
 
 Universal vocal affinities independent of specific regional sound changes:  
 
@@ -13,7 +13,7 @@ G : CH K Z DJ Š C Q [R](gr)
 H : * A E I O U HR CH K G  
 I : A E I O U ain air il vi wi fi  
 J : I G DJ Š  
-K : C CH G Z [[DG]] 
+K : C CH G Z [[DG]]  
 L : R N LL Y I A …  
 M : N MB MW lam  
 N : M L ain on vn nv  
@@ -45,4 +45,4 @@ On the other hand some of the letters (Egyptian and Roman) which initially had d
 C and K and Q have identical values in German (except for Fremdworte)  
 V and F have mostly identical values in German.  
 
-Some languages exhibit sound changes in transition, such as the [[ambivalence]] of μβ as m or b, or مطر as mbetar or mnepar or mlepar or mnetar or mletar
+Some languages exhibit sound changes in transition, such as the [[ambivalence]] of μβ as m or b, or مطر as mbetar or mnepar or mlepar or mnetar or mletar  

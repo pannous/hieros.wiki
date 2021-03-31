@@ -4,7 +4,7 @@ Mycenaean 𐁁𐀓𐀠𐀴𐀍 ai-ku-pi-ti-jo (egyptian)
 [[𒄭]][[𒆪]][[𒌒]][[𒋫]][[𒀪]] ḫikuptaḫ  
 
 Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠) [Magan](https://en.wikipedia.org/wiki/Magan_(civilization)) 𒈣𒃶 Mekkan Mecca  
-[[mergar]] 𒈨𒈛𒄩𒆠 Melukhkha <> [[merika]] [[tamerika]] 𓇿 𓌻 𓂋 𓏮 𓇜 𓊖 [[egypt]]	
+[[mergar]] 𒈨𒈛𒄩𒆠 Melukhkha ⇔ [[merika]] [[tamerika]] 𓇿 𓌻 𓂋 𓏮 𓇜 𓊖 [[egypt]]  
 
 House of the Soul of Ptah or  
 House of the Copta, predecessors of [Copts](https://en.wikipedia.org/wiki/Copt) ⲁⲫⲱⲧ ↔ ⲉⲫⲱⲧ  

@@ -1,6 +1,6 @@
 𓃶 vs 𓃙  
 
-羔着 gāo-zhao koza Geiß-zoon [𓋹](𓋹) 翔  gāo-zhao2/zhe/zhu4/zhuo2
+羔着 gāo-zhao koza Geiß-zoon [𓋹](𓋹) 翔  gāo-zhao2/zhe/zhu4/zhuo2  
 羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]]  Semitic *gadi̯! OK++  haedus <?> hēcen hoekijn  
 
 Goat < [[kurd]] karitsa خَرُوف‎ ḵarūf gwidr 𐍅𐌹𐌸𐍂𐌿𐍃 wiþrus widder  
@@ -20,8 +20,8 @@ Proto-Indo-Europeans probably did not have a word for ‘goat’. This follows f
 1995: 500). Mallory and Adams (2006: 104) reconstruct five goat words for PIE, h 11  
 viz. *dig-, *buǵ-, *h2eiǵ- (Geiss), *h2eǵ- and *kapr- , but all of these reconstructions, except perhaps *bhuǵ- (Bock), turn out to be post-PIE regionalisms with roots that defy the rules of PIE phonology.  
 
-PIE *H4eyğ- ‘goat’ (a well-established root) Geiss [[reverse]]
-IEW 13 *aiğ- Hurrian aigalluhi 
+PIE *H4eyğ- ‘goat’ (a well-established root) Geiss [[reverse]]  
+IEW 13 *aiğ- Hurrian aigalluhi  
 
 It was suggested by Möller (1911: 128) that the source of goat OCS koza is Semitic *gadi̯ - ‘goat’, cf. Arab. gadyu , Hebr. g δī, Berb. agayd. The same etymon, however, was more appropriately linked to **ghaid- by Illich-Svitych (1964: 3), who assumed borrowing at the Proto-Indo-European level. This view was embraced by Levin (1995: 115–9) and the occidentalist Bernal (2006, III: 101–2), the latter arguing that the languages in which it occurs, i.e. Germanic and Latin, were too distant from South-West Asia to have adopted it individually after the disintegration of the Proto-Indo-European unity. To Vennemann, however, exactly this dialectal isolation meant the confirmation of his view that Northern Europe was colonized from the Western Mediterranean by Semitic sea-farers (e.g. 1995: 90; 2003a: 250–2, 615). Both hypotheses are actually defendable, but Vennemann’s scenario implies that cattle breeding spread to North West Europe through sea-bound colonization along the Atlantic coast, which is contradicted by the archaeological evidence.  
 
@@ -33,4 +33,4 @@ fair enough
 UD5	| [[𒍚]] | uzud⋍αἶγες ([[goat]])  
 UDU	| [[𒇻]] | Eud < gut/goat  
 
-αἶγες <> phaigs <> Bock <> fuck? (αἶγες <> geile sau?)
+αἶγες ⇔ phaigs ⇔ Bock ⇔ fuck? (αἶγες ⇔ geile sau?)  
