@@ -30,6 +30,7 @@ The bronze age came with a bag of refined [[Neolithic-inventions]] and new [[Cha
 * structured [cities](kur) with outer walls [[𓉕]], Gemäuer 𓇋 𓐝 𓅓 𓇥 𓂋 [[𓊅]], [quarters](kur) [[𓊖]] and palaces [[𓉐]] [[𓊁]]  
 * state 𓐕 𓏏 𓏏 estates 𓐕 𓈇 𓏤 monopolies and statuets 𓏏 𓅱 𓏏 𓀾  
 * human offerings 𓏲 𓂧 𓈖 𓏌 𓏲 𓍖 𓏛 𓏥 Hannuka 𓎛 𓈖 𓎡 𓏏 𓏌 𓂠  sacrifice 𓊃 𓆑 𓍿 𓌪 &  slaughter 𓋴 𓆑 𓏏 𓌪  
+* [[war]] and [[peace]].  
 * irrigation [[𓈈]], pipes and [channels](canal) [[𓎛]] [[𓆰]] 𓈖 𓏌 𓏲 𓈗 𓈘 𓈇 𓏤  
 * organized trade 𓂡 𓂝 𓏤, contracts 𓋩 𓐍 𓏏 𓏜 ≠ [[𓎛]] 𓏏 𓂋 𓍢, [[mark]]ets 𓅓 𓂝 𓌨 𓂋 𓅱 𓏥 𓏛, [[merchand]]s [[𓁹]] [[𓌕]] 𓈖  
 * wine 𓇋 𓂋 𓊪 𓏉 sirup 𓋴 𓏌 𓎸 brand-wein 𓃀 𓈞 𓏏 𓎸 mead and dunkel-beer 𓏏 𓈖 𓌰 𓅓 𓏲 𓏌 𓏊 𓏥 brewing [[𓀩]]  
