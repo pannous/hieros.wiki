@@ -1,5 +1,5 @@
-War and [[peace]]
-[[Inventions]] of 11000BC / 4200 BC (State organized)
+War and [[peace]].  
+[[Inventions]] of 11000BC / 4200 BC massacre (State organized)
 
 Violence on a massive scale has been present in human societies for at least 13,000 years as evidenced by numerous skeletons of both sexes and all ages showing fatal violent injuries from the cemetery of Jebel Sahaba in Sudan
 
