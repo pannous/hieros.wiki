@@ -50,7 +50,7 @@ Upper Paleolithic to Early Mesolithic
 * 14.5 ka: **Bread** in Jordan[64][65]  
 * 14 ka: Dentistry in northern Italy[66]  
 * 14 ka: subterranean stone foundations for tents, No traces of mudbrick yet  
-* 14 ka: [[war ]]! Jebel Sahaba in Sudan
+* 11 ka: [[war ]]! Jebel Sahaba in Sudan
 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/2/2d/Engraved_Plaquette_with_bird_image_from_Ein_Qashish_South%2C_Jezreel_Valley%2C_Israel%2C_Kebaran_and_Geometric_Kebaran_deposits_%28ca._23ka_and_ca._16.5ka_BP%29.jpg)  
