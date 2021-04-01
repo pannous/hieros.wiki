@@ -1,2 +1,11 @@
 War and [[peace]]
-[[Inventions]] of 14000BC / 4200 BC (State organized)
+[[Inventions]] of 11000BC / 4200 BC (State organized)
+
+Violence on a massive scale has been present in human societies for at least 13,000 years as evidenced by numerous skeletons of both sexes and all ages showing fatal violent injuries from the cemetery of Jebel Sahaba in Sudan
+
+In Europe, beside the Early Neolithic Linearbandkeramik (LBK) massacre sites of Talheim [7] and Asparn/Schletz [8], several similar examples dated to prehistoric periods have been recorded [9–13].
+
+Paleogenomic and bioanthropological studies of ancient massacres have highlighted sites where the victims were male and plausibly died all in battle [14], or were executed members of the same family as might be expected from a killing intentionally directed at subsets of a community [13], or where the massacred individuals were plausibly members of a migrant community in conflict with previously established groups [9], or where there was evidence that the killing was part of a religious ritual [15].
+
+We (David Reich) provide evidence of killing on a massive scale that was not directed to a specific family by generating genome-wide ancient DNA for 38 of the 41 documented massacre victims retrieved from the Eneolithic mass burial in Potočani, continental Croatia (Fig 1). The mass burial is represented by a small pit, approx. 2 m in diameter and about 1 m in depth, containing numerous commingled, in certain cases still articulated, human skeletal remains of 41 individuals of both sexes and a wide range of ages (Fig 2a and 2b). Direct radiocarbon dates (~4200 BCE) as well as several recovered pottery fragments, assign the massacred people to the Middle Eneolithic (Copper Age) Lasinja culture which was widespread in the region
+
