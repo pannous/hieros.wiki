@@ -51,6 +51,7 @@ Upper Paleolithic to Early Mesolithic
 * 19 ka: Bullroarer in Ukraine[62]  
 * 18 ka: First and only **settlement** [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)  
 * 18 ka: painted stones and plaquettes, Kebaran and Europe  
+* 17 ka - 13 ka: [communal](https://ancientegyptonline.co.uk/paleolithic/) **storage**, communal graves, signs of [violence](war)  
 * 16 ka: _**Pottery**_ in China, Korea, Japan[63]  
 * 14.5 ka: **Bread** in Jordan[64][65]  
 * 14 ka: Dentistry in northern Italy[66]  
