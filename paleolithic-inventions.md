@@ -4,6 +4,7 @@ Middle Paleolithic
 
 The dawn of homo sapiens around 300 ka coincides with the start of the Middle Paleolithic period. Towards the middle of this 250,000-year period, humans begin to migrate out of Africa, and the later part of the period shows the beginning of long-distance trade, religious rites and other behavior associated with Behavioral modernity.  
 
+* c. 700 ka:  Acheulean hand axes (or 300ka?)
 * c. 320 ka: _The **trade** and **long-distance transportation** _of resources (e.g. obsidian), use of pigments, and possible making of projectile points in Kenya  
 * 279 ka: Early **stone-tipped projectile weapons** in Ethiopia[23]  
 * c. 200 ka: **grass sleeping mats**, their ash as **insecticide**, Border Cave workshop near fire  
