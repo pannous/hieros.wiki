@@ -14,6 +14,7 @@ The dawn of homo sapiens around 300 ka coincides with the start of the Middle Pa
 * 135-100 ka: **Beads** in Israel and Algeria[30]  
 * 100 ka: Ostrich eggshells **bottles**, [crystal collection](https://www.sciencealert.com/someone-in-the-kalahari-collected-crystals-a-whopping-100-000-years-ago)
 * 100 ka: Compound **paints** made in South Africa[31][32][33]  
+* 100 ka: structure: [series of sandstone blocks](https://ancientegyptonline.co.uk/paleolithic/) set in a semi-circle with a 180cm by 120cm oval foundation dug 30cm deep  
 * 100 ka: **Funerals** (in the form of **burial**) in Israel[34]  
 * 90 ka: **Harpoons** in the Democratic Republic of the Congo.[35]  
 * 77 ka: **Beds** in South Africa[36] **Artistic markings** **counting**?  
