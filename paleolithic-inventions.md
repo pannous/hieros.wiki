@@ -12,7 +12,7 @@ The dawn of homo sapiens around 300 ka coincides with the start of the Middle Pa
 * Some other evidence suggests that humans may have begun wearing clothing as far back as 100,000 to 500,000 years ago.[28]  
 * 164-47 ka: **Heat treating** of stone blades in South Africa.[29]  
 * 135-100 ka: **Beads** in Israel and Algeria[30]  
-* 100 ka: Ostrich eggshells bottles, [crystal collection](https://www.sciencealert.com/someone-in-the-kalahari-collected-crystals-a-whopping-100-000-years-ago)
+* 100 ka: Ostrich eggshells **bottles**, [crystal collection](https://www.sciencealert.com/someone-in-the-kalahari-collected-crystals-a-whopping-100-000-years-ago)
 * 100 ka: Compound **paints** made in South Africa[31][32][33]  
 * 100 ka: **Funerals** (in the form of **burial**) in Israel[34]  
 * 90 ka: **Harpoons** in the Democratic Republic of the Congo.[35]  
