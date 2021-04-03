@@ -103,8 +103,8 @@ Verben
  	 		 	命 [命] mìng	 	 	befehlen  transitiv  | befahl, befohlen |  
 
 θεός (theós, “god”) ⇦> thiot "people" Deutsch Teuton Titan  
-GOD	⇦> Goth (Deus) Gae'tan Galli Celtic ↔ Gaw:Taur=Stier? Kuh khwâ خوا God! 𓇳𓈋𓊖𐀏𐃏𐀤 4-cure!  semi Ethnonym  
-KHWÂ ḥâfîz GOOD-bye; 		↔ SHALAM ☮ ( make good ) quwm cgullah rkuwsh kishrown koscher chaciyd checed <?> chazaq tuwb  
+GOD	⇦> Goth (Deus) Gae'tan Galli Celtic ↔ Gaw:Taur=Stier? Kuh khwâ خوا God! 𓇳𓈋𓊖𐀏𐃏𐀤 4-cure!  semi Ethnonym  
+KHWÂ ḥâfîz GOOD-bye; 		↔ SHALAM ☮ ( make good ) quwm cgullah rkuwsh kishrown koscher chaciyd checed <?> chazaq tuwb  
 1408 Gad gad  ⋍ 1409; Fortune (GOOD!), a Babylonian deity Gudea  
  krähen  
  	 	Werbung  
@@ -205,3 +205,5 @@ menopause / manic:
 慢​火 [慢​火] màn huǒ [KULIN.]		 	kleine Flamme (minor)  
 🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀  
 ```  
+
+Manes : Manicheans [[Menes]] [voynych](http://lcweb2.loc.gov/service/gdc/scd0001/2006/20060709006di/20060709006di.pdf)
