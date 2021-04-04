@@ -11,7 +11,7 @@
 𓇛 صَغِير‎ sagir = asa¬gir
 𓇛 sargo sugar ⇔ [𓇛](𓇛) Naschen? núkc̷=sweet 𓈖𓐍[𓅪](𓅪)   
 
-short <> shrew : mouse micra 𓈖𓐍𓅪 minuscule [[small]]  
+short <> shrew : [[mouse]] micra 𓈖𓐍𓅪 minuscule [[small]]  
 
 𓎛 𓂝 [[𓅪]] ḫor kurz short court ϣⲁⲣⲁ [[𓈙]] 𓂋 𓂋 [[𓀔]] [[chard]] ⇔ [[cut]] [[𓌪]][[𓊌]]  
 
