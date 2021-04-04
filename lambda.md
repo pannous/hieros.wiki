@@ -1,1 +1,3 @@
 المتوسط Elmutawassid The middle has a lambda ligature in some fonts https://en.m.wiktionary.org/wiki/البحر_الأبيض_المتوسط#Arabic
+
+المتوسط# 
