@@ -1,7 +1,5 @@
 Many words in [PIE](PIE) and Semitic are suffixed and prefixed with ma (suffixed especially in greek).  
 
-The ubiquitous suffix [[𓏮]] is represented in arabic ال Il corresponds to **an** article
-
 The standard explanation for these bound-articles is 'an' '-ing' '-one' '-ness' or 'make'  
 
 Some known (and tentative) examples:  
@@ -58,3 +56,6 @@ As prefix
 ζῳοποιέ  
 
 -ματίζ zb Mathematik, Pragmatik -τίζ -tik  
+
+The ubiquitous suffix [[𓏮]] is represented in arabic ال Il corresponds to **an** article
+The ubiquitous suffix [[𓏮]] is represented in sumeric [[min]] [[men]]
