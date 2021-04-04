@@ -1,1 +1,1 @@
-[[𓈇]] tawi ظوحي 
+[[𓊕]] town [[𓈇]] tawi ظوحي tawahi (suburb)
