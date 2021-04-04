@@ -3,7 +3,7 @@
 𓅪 musen maisen = titmouse  
 
 𓈖 𓐍 [𓅪](𓅪) micro 鸟 niao3 𓅪 negrid 𓈖𓌰𓅓[𓁌](𓁌) dwarf 'Miniman'  
-⇔ [𓇛](𓇛) Naschen? núkc̷=sweet  
+
 
 other words for small:  
 
@@ -11,9 +11,10 @@ other words for small:
 [𓎡](𓎡)𓏏𓏏[𓅪](𓅪) kurz, குறு kuru[de] [𓎡](𓎡)𓏏𓏏[𓅪](𓅪), 𒆸 gud8 ⇔ [cut](cut)  
 [𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
 
-𓇛 Schote/छोटा choṭā/[[short]]/shao/少/cha/小xiao  
+[[𓇛]] Schote/छोटा choṭā/[[short]]/shao/少/cha/小xiao  
 𓇛 sorry זעורא صَغِير‎ [[ע]] <> sōricī shoaric sōrex ὕραξ (shrew=mouse) shorat short shura 鼠  
 𓇛 صَغِير‎ sagir = asa¬gir
+𓇛 sargo sugar ⇔ [𓇛](𓇛) Naschen? núkc̷=sweet 𓈖𓐍[𓅪](𓅪)   
 
 [𓎡](𓎡)𓏏𓏏𓅪 _petit<pott పొట్టి poṭṭi 𓎡ƒ   
 
