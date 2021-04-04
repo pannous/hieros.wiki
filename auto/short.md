@@ -1,8 +1,6 @@
 𓎡 𓏏 𓏏 𓅪 cute < [[cut]]  
 
-
-
-𓋴 𓎛 𓅱 𓂝 [[𓅪]] shorten ϣⲁⲧⲉⲛ shatimحطّم  
+𓋴 𓎛 𓅱 𓂝 [[𓅪]] shorten ϣⲁⲧⲉⲛ shatimحطّم [[small]]  
 
 short <> shrew : mouse micra 𓈖𓐍𓅪 minuscule  
 
