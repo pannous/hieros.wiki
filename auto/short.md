@@ -4,6 +4,8 @@
 
 𓋴 𓎛 𓅱 𓂝 [[𓅪]] shorten ϣⲁⲧⲉⲛ shatimحطّم  
 
+short <> shrew : mouse micra 𓈖𓐍𓅪 minuscule  
+
 𓎛 𓂝 [[𓅪]] ḫor kurz short court ϣⲁⲣⲁ [[𓈙]] 𓂋 𓂋 [[𓀔]] [[chard]] ⇔ [[cut]] [[𓌪]][[𓊌]]  
 
 [[chop]]  [[𓈕]][[𓌛]][[𓌜]] 𓐍 𓃀 𓊃 𓌻 𓂡  
