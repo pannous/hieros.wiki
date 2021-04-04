@@ -10,7 +10,11 @@ other words for small:
 [𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
 
 𓇛 Schote/छोटा choṭā/short/shao/少/cha/小xiao  
+𓇛 sorry זעורא صَغِير‎  <> sōricī sōrex ὕραξ (shrew=mouse)
+𓇛 صَغِير‎ sagir = asa¬gir
 
 [𓎡](𓎡)𓏏𓏏𓅪 _petit<pott పొట్టి poṭṭi 𓎡ƒ  
 
 𓈖𓐍𓅪 nizar@Persian nikkā@Punjabi nicu@Sicilian => consistent with [PIE](PIE) genes in Egypt  
+
+
