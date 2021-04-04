@@ -2,12 +2,12 @@
 
 MA|S|Meaning  
 -|-|-  
-MA2|[[𒈣]]|marine  
+MA2|[[𒈣]]|[[𓈗]] marine  
 MA3|[[𒂷]]|gamma  
 MA|[[𒈠]]|home  
-MAḪ|[[𒈤]]|maru  
+MAḪ|[[𒈤]]|[[𓌳]]𓇋[[𓃬]] maru ma.leon
 MAR|[[𒈥]]| [[𓌻]]  
-MAŠ|[[𒈦]]|+  
+MAŠ|[[𒈦]]| [[𓏶]]+  
 MAŠ2|[[𒈧]]  
 MAŠ3|[[𒈦𒉺]]  
 MAŠGI|[[𒌐]]|⇔[[𒄭]][[𒌐]][[𒀖]]  
@@ -17,15 +17,15 @@ MEN|[[𒃞]]
 MEN2|[[𒈨]]|mein  
 MES|[[𒈩]]|mesa  
 MEŠ|[[𒎌]]|much  
-MI|[[𒈪]]|melan  
+MI|[[𒈪]]|melan [[𓅓]]    
 MI2|[[𒊩]]|Minne  
 MIN|[[𒈫]]|[[men]]  
 MIN3|[[𒌋𒌋]]|moons  
 MITUM2|[[𒆪𒅂]]  
 MU|[[𒈬]]|my  
 MU2|[[𒊬]]|home  
-MUD|[[𒄷𒄭]]|[[musen]]  
-MUŠEN|[[𒄷]]|[[musen]]  
+MUD|[[𒄷𒄭]]|[[musen]] [[𓅓]]  
+MUŠEN|[[𒄷]]|[[musen]] [[𓅓]]  
 MUD3|[[𒉯]]  
 MUG|[[𒈮]]|máo 毛  
 MUL|[[𒀯]]|multi  
