@@ -15,12 +15,14 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 [𓂦](𓂦) secret  𓏴 ⇨  
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  
 
+
 part ⇨ separate  
 cut ⇨ sect…  
 elect ⇨ select  
 lune ⇨ selene,  
 Reihe(row) ⇨ serie  
-Haar/hair⇨Schär 𒋠  
+Haar/hair 𓎛 ⇨Schär [[𒋠]] [[𓁸]]  scher
+Bach => sebach(im) سابحة = swim / sich baden  
 Halt ⇨ shelter  
 Hut ⇨ Schutz (protection)  
 halt ⇨ shelter / shield / Schuld?  
