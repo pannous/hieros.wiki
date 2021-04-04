@@ -66,3 +66,5 @@ Ktt 𓐍 𓏏 𓏏 pluck, cut
 
 Sectio secundo second 2 vs  
 Sectio sex sechs six 6 六 VS Lösen [[LYS]] 六 reissen?  
+
+cut 切 qie <> kou 口 carve 刻 ke 口 kuhle hole 
