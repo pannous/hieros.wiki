@@ -35,6 +35,7 @@ way [𓍑](𓍑)𓄿  ⇨ 𓋴𓅱 𓍑𓄿𓂻 convey
 bend ⇨ serpent ⇔  ἕρπω (hérpō) [harpy](harpy)!  
 𓅡 𓈎 bright ⇨ 𓋴 𓅡 𓈎 𓆭 cleanse  
 guard,wehr ⇨ gewähr (guarantee, warranty)  
+fahrt => safari (travel)  
 semen ⇨ sesame  
 lone ⇨ silence  
 Kante ⇨ Secante  
