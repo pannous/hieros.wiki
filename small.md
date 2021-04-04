@@ -11,13 +11,11 @@ other words for small:
 [𓎡](𓎡)𓏏𓏏[𓅪](𓅪) kurz, குறு kuru[de] [𓎡](𓎡)𓏏𓏏[𓅪](𓅪), 𒆸 gud8 ⇔ [cut](cut)  
 [𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
 
-𓇛 Schote/छोटा choṭā/short/shao/少/cha/小xiao  
+𓇛 Schote/छोटा choṭā/[[short]]/shao/少/cha/小xiao  
 𓇛 sorry זעורא صَغِير‎ [[ע]] <> sōricī shoaric sōrex ὕραξ (shrew=mouse) shorat short shura 鼠  
 𓇛 صَغِير‎ sagir = asa¬gir
 
-[𓎡](𓎡)𓏏𓏏𓅪 _petit<pott పొట్టి poṭṭi 𓎡ƒ  
-
-فار‎ fār(at) bu.rat rodent ratolí 
+[𓎡](𓎡)𓏏𓏏𓅪 _petit<pott పొట్టి poṭṭi 𓎡ƒ   
 
 𓈖𓐍𓅪 nizar@Persian nikkā@Punjabi nicu@Sicilian => consistent with [PIE](PIE) genes in Egypt  
 
