@@ -1,7 +1,7 @@
 War and [[peace]].  
 [[Inventions]] of 11000BC / [5300 BC Pyrenees massacre ](https://www.realclearscience.com/quick_and_clear_science/2020/02/10/archaeologists_uncover_a_7300-year-old_neolithic_massacre_in_the_mountains_of_spain.html) /  [4200 BC Croatia massacre](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0247332)  (State organized)
 
-Up until the end of the [[Ubaid]] period, There were very few signs of any violence and cities have no walls
+Up until the end of the [[Ubaid]] period, There were very few signs of any violence and cities have no walls.  
 The exceptionally beautiful pottery of the Ubaid period is replaced with harsh functional pottery in the Uruk period
 
 (local) Violence on a massive scale has been present in human societies for at least 13,000 years as evidenced by numerous skeletons of both sexes and all ages showing fatal violent injuries from the cemetery of Jebel Sahaba in Sudan
