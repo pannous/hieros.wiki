@@ -116,7 +116,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 4000 BC: Probable time period of the first diamond-mines in the world, in Southern India.  
 * 4000 BC: **Paved roads**, in and around the Mesopotamian city of Ur, Iraq (pebble roads see above)  
 * 4000 BC: **Plumbing**. The earliest pipes were made of clay, and are found at the Temple of Bel at Nippur in Babylonia. Earthen pipes were later used in the Indus Valley c. 2700 BC for a city-scale urban drainage system, and more durable copper drainage pipes appeared in Egypt, by the time of the construction of the Pyramid of Sahure at Abusir, c.2400 BCE.  
-* 4000–3500 BC: **Wheel**: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture).  
+* 4000–3500 BC: **Wheel**: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture), reaching Harappa 3500 BC and China. Slow wheel Tournette replaced by fast wheels after 3100 BC) 
 * 4000-3500 BC: specialized ropes from fibers of reed, palms, flax, grass, papyrus, leather, or hair (China 2800BC)  
 * 3500-2500 BC: Wheeled **carts** replacing drawn **sledges**  
 * 3800-3500 BCE **ox-plough** Bubeneč, Czech Republic (replacing hoe [[𓌸]]and hand-ard 𓆱 𓏏 𓏤 rods) !  
