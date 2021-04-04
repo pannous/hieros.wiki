@@ -1,7 +1,8 @@
 𓈖 𓆓 𓋴 𓅪 niedjes nichtig [𓂜](𓂜) niedlich niedrig nidari #NDM nizar@P nikkā nicu 𓈖𓐍𓅪 (small) mikra!  
 
+
 𓈖 𓐍 [𓅪](𓅪) micro 鸟 niao3 𓅪 negrid 𓈖𓌰𓅓[𓁌](𓁌) dwarf 'Miniman'  
-⇔ [𓇛](𓇛) Naschen? núkc̷=sweet  
+⇔ [𓇛](𓇛) Naschen? núkc̷=sweet  
 
 other words for small:  
 
@@ -10,7 +11,7 @@ other words for small:
 [𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
 
 𓇛 Schote/छोटा choṭā/short/shao/少/cha/小xiao  
-𓇛 sorry זעורא صَغِير‎  <> sōricī sōrex ὕραξ (shrew=mouse)
+𓇛 sorry זעורא صَغِير‎ [[ע]] <> sōricī sōrex ὕραξ (shrew=mouse)
 𓇛 صَغِير‎ sagir = asa¬gir
 
 [𓎡](𓎡)𓏏𓏏𓅪 _petit<pott పొట్టి poṭṭi 𓎡ƒ  
