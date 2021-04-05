@@ -57,5 +57,5 @@ As prefix
 
 -ματίζ zb Mathematik, Pragmatik -τίζ -tik  
 
-The ubiquitous suffix [[𓏮]] is represented in arabic ال Il corresponds to **an** article
-The ubiquitous suffix [[𓏮]] is represented in sumeric [[min]] [[men]]
+The ubiquitous suffix [[𓏮]] is represented in arabic ال Il corresponds to **an** article  
+The ubiquitous suffix [[𓏮]] is represented in sumeric [[min]] [[men]]  

@@ -12,7 +12,7 @@ dumm & dunkel > senil senior
 𓍿 𓈖 𓇋 𓀘||old man, elder|δyni / ⇔ cyniker, gonie yasni יָשָׁן‎  
 𓍿 𓈖 𓇋 𓀘||old man| DONy ⇔ efendi  
 
-𓀗𓏏 قديم qadim ger[[dom]]
+𓀗𓏏 قديم qadim ger[[dom]]  
 
 grau gero  
 𓎡 𓎛 𓎡 𓎛 𓀘||old man|Greis +++ 𓎡 𓋴 𓀓  

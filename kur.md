@@ -25,7 +25,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Goth) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
 [𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير‎ [[𓅆]]  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
-[𓈊](𓈊) cird [[𒆳]] 𐘿 ⛼ 山 三 [3](3) vs [4](4) 𓊖 𐘾 quart 四 sìr  *hrids
+[𓈊](𓈊) cird [[𒆳]] 𐘿 ⛼ 山 三 [3](3) vs [4](4) 𓊖 𐘾 quart 四 sìr  *hrids  
 [𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí сан սար sɑɾ cerro ܛܘܪܐ‎ kĩrĩma…)  
 [𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר‎, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
 [𓊎](𓊎) cairn of grain 𓇤  
@@ -319,6 +319,8 @@ Kur Kopper Kuppel! P=R/P
 [𓊖](𓊖) KVR = Kuhdorf qvarter כְּפָר‎ kfar गांव gā̃v Kaff  юрт yurt < го́род  
 [𓊖](𓊖) KVR ⇔ Cephal Köpfe [[𓃗]][[𓃾]][[𓃿]][[𓄀]][[𓄄]][[𓄅]][[𓄃]][[𓄆]][[𓄂]]  
 [𓊖](𓊖) KVR = Kaff ⇔ chèvre (Schafdorf) כְּפָר‎ [[cover]] < 𐎋𐎔𐎗 kpr 𓃶𓃚[[𓃙]] [[ḫpr]]  
+
+Karduniak = Babylonia
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
 [swastika](swastika) on Samarra bowl (ca. 4000 BC) Mesopotamia  

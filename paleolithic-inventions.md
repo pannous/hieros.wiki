@@ -4,18 +4,18 @@ Middle Paleolithic
 
 The dawn of homo sapiens around 300 ka coincides with the start of the Middle Paleolithic period. Towards the middle of this 250,000-year period, humans begin to migrate out of Africa, and the later part of the period shows the beginning of long-distance trade, religious rites and other behavior associated with Behavioral modernity.  
 
-* c. 700 ka:  Acheulean hand axes (or 300ka?)
+* c. 700 ka:  Acheulean hand axes (or 300ka?)  
 
 * c. 320 ka: _The **trade** and **long-distance transportation** _of resources (e.g. obsidian), use of pigments, and possible making of projectile points in Kenya  
 * 279 ka: Early **stone-tipped projectile weapons** in Ethiopia[23]  
-* 250 ka: small **[flake-tools](https://en.wikipedia.org/wiki/Levallois_technique)**
+* 250 ka: small **[flake-tools](https://en.wikipedia.org/wiki/Levallois_technique)**  
 * c. 200 ka: **grass sleeping mats**, their ash as **insecticide**, Border Cave workshop near fire  
 * c. 200 ka: **Glue** in Central Italy by neanderthals.[24] More complicated compound adhesives developed by homo sapiens have been found from c. 70 ka Sibudu, South Africa[25] and have been regarded as a sign of cognitive advancement.[26]  
 * 170-83 ka: Animal hides as **Clothing** (among anatomically modern humans in Africa).[27]  
 * Some other evidence suggests that humans may have begun wearing clothing as far back as 100,000 to 500,000 years ago.[28]  
 * 164-47 ka: **Heat treating** of stone blades in South Africa.[29]  
 * 135-100 ka: **Beads** in Israel and Algeria[30]  
-* 100 ka: Ostrich eggshells **bottles**, [crystal collection](https://www.sciencealert.com/someone-in-the-kalahari-collected-crystals-a-whopping-100-000-years-ago)
+* 100 ka: Ostrich eggshells **bottles**, [crystal collection](https://www.sciencealert.com/someone-in-the-kalahari-collected-crystals-a-whopping-100-000-years-ago)  
 * 100 ka: Compound **paints** made in South Africa[31][32][33]  
 * 100 ka: structure: [series of sandstone blocks](https://ancientegyptonline.co.uk/paleolithic/) set in a semi-circle with a 180cm by 120cm oval foundation dug 30cm deep  
 * 100 ka: **Funerals** (in the form of **burial**) in Israel[34]  
@@ -56,7 +56,7 @@ Upper Paleolithic to Early Mesolithic
 * 14.5 ka: **Bread** in Jordan[64][65]  
 * 14 ka: Dentistry in northern Italy[66]  
 * 14 ka: subterranean stone foundations for tents, No traces of mudbrick yet  
-* 11 ka: [[war ]]! Jebel Sahaba in Sudan
+* 11 ka: [[war ]]! Jebel Sahaba in Sudan  
 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/2/2d/Engraved_Plaquette_with_bird_image_from_Ein_Qashish_South%2C_Jezreel_Valley%2C_Israel%2C_Kebaran_and_Geometric_Kebaran_deposits_%28ca._23ka_and_ca._16.5ka_BP%29.jpg)  

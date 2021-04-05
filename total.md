@@ -1,5 +1,5 @@
 [[𓏏]] [[𓏏]] [[𓏝]] total  
-العداد iladad [[total]] = [[numbers]]
+العداد iladad [[total]] = [[numbers]]  
 𒁕𒀜𒈪 da-ad-mi  
 𒁕𒄉𒈨 da-ád-me  
 
