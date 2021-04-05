@@ -6,4 +6,4 @@ names for cheese:
 4. ferment fórmaij  ហ្វ្រូម៉ាហ្ស froumaa fromage fōrmāticum fōrmāgium 
 
 ϩⲁⲗⲱⲙ halōm <> ϩⲁⲗⲙⲓ slime, dung <> serum, sīr
-ϩⲁⲗⲱⲙ halōm <> halab : [kuhlab](milk) <> 酪 lào 乾酪 干酪 gānlào 乳酪 rǔlào 奶酪 nǎilào
+ϩⲁⲗⲱⲙ halōm <> halab : kalb [kuhlab](milk) <> 酪 lào 乾酪 干酪 gānlào 乳酪 rǔlào 奶酪 nǎilào
