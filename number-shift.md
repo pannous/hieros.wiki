@@ -19,6 +19,6 @@ this may or may not have resulted in cross identification of adjacent numbers:
 6|sita||siete|7
 7|siba|٧٨色巴|ba 八|8
 8|basmony|восьмой|mneun|9
-8｜ach'many||mneun|9
+8|ach'many||mneun|9
 9|[[𒅔]] |nin,in,9+1,shin|𒅔,[[𒊺]] ŠE |10
 9|diz'a|10-1|diz|10
