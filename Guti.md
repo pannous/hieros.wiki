@@ -1,4 +1,4 @@
-[[kurd]] [[getae]] Goth Guti Hatti  (PIE ethnonyms)
+[[kurd]] [[getae]] Goth Guti Hatti Kassite (PIE ethnonyms)
 [[𒄖]][[𒋾]] @ 𒄖𒌅𒌝𒆠 Gutium𒆳
 
 Guti herding mountain people utterly destroying Akkad
