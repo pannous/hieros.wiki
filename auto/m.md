@@ -5,7 +5,7 @@ MA|S|Meaning
 MA2|[[𒈣]]|[[𓈗]] marine  
 MA3|[[𒂷]]|gamma  
 MA|[[𒈠]]|home  
-MAḪ|[[𒈤]]|[[𓌳]]𓇋[[𓃬]] maru ma.leon
+MAḪ|[[𒈤]]|[[𓌳]]𓇋[[𓃬]] maru ma.leon  
 MAR|[[𒈥]]| [[𓌻]]  
 MAŠ|[[𒈦]]| [[𓏶]]+  
 MAŠ2|[[𒈧]]  
@@ -17,7 +17,7 @@ MEN|[[𒃞]]
 MEN2|[[𒈨]]|mein  
 MES|[[𒈩]]|mesa  
 MEŠ|[[𒎌]]|much  
-MI|[[𒈪]]|melan [[𓅓]]    
+MI|[[𒈪]]|melan [[𓅓]]  
 MI2|[[𒊩]]|Minne  
 MIN|[[𒈫]]|[[men]]  
 MIN3|[[𒌋𒌋]]|moons  

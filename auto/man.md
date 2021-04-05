@@ -206,4 +206,4 @@ menopause / manic:
 🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀🟀  
 ```  
 
-Manes : Manicheans [[Menes]] [voynych](http://lcweb2.loc.gov/service/gdc/scd0001/2006/20060709006di/20060709006di.pdf)
+Manes : Manicheans [[Menes]] [voynych](http://lcweb2.loc.gov/service/gdc/scd0001/2006/20060709006di/20060709006di.pdf)  
