@@ -7,6 +7,9 @@ this problem arises when the learning the alphabet the days of the week, month a
 
 this may or may not have resulted in cross identification of adjacent numbers:
 
+If not a number shift, we can often identify a pairing between adjacent numbers (close levensthein distance)
+which can often be explained by x+1 x-1 --x micro semantics:
+
 0|based | synthesis|based|1
 -|------|----------|-----|-
 0|zero|eyen 00 |Ein,ek|1
