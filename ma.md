@@ -5,4 +5,4 @@ may-I = Frage partikel [𓅓](𓅓) «[ma](ma)?» 吗 ⇔ mama 妈 mā [𓅐](�
 ⇔ ghost: guest+host?  
 
 [[𒈣]] MArine
-[[𒄑]] MUd 木
+[[𒈬]] MU, moi, me
