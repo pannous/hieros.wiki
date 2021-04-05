@@ -1,4 +1,6 @@
-magan : merchants from the southern seas  
-magan : oman  (ƒ?) jeman amun <> dilmun [[𒉌]]𒌇𒆠  
-merkan : Tamerika = Egypt   
-≠ [[Mergar]] = Marhashi (?) [[𒈥]]𒄩𒅆𒆠 Parhasi Persia!
+Magan : Margiana?
+Magan : merchants from the southern seas  
+Magan : oman  (ƒ?) jeman amun <> dilmun [[𒉌]]𒌇𒆠  
+Merkan : Tamerika = Egypt   
+
+≠ [[Mergar]] = Marhashi (?) Margiana? [[𒈥]]𒄩𒅆𒆠 Parhasi Persia!
