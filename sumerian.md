@@ -1,6 +1,7 @@
 The Semites designated the old language as the lisan sumeri, or language of [[Sumer]], and their own language as akkadü or [[Akkadian]]. 
 
-Sumerian ([[𒅴]]𒂠 EME.G̃IR15 "native tongue")
+Sumerian ([[𒅴]]𒂠 EME.G̃IR15 "native tongue")  
+Sumerian (𒅴𒄀 EME.GI "Mouth of Sumer")
 Sumerian (𒅴𒂠 EME.[[KU]] "pheme of [[Kur]]")
 
 because of the multiple languages spoken in the reason of Sumer and Babylon there is much confusion in the reconstructed phonology of the signs.
