@@ -60,7 +60,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 9000 BC: Polished basalt axe & [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing?  
 * 9000 BC: [White ware](https://en.wikipedia.org/wiki/White_Ware) burned lime **containers**
 * 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
-* 9000 BC: Square Houses, explosive rapid growth of the use of cereals in near East  
+* 9000 BC: **Square Houses**, explosive rapid growth of the use of cereals in near East  
 * 9000 BC: **Mudbricks**, and **clay mortar** in Jericho.  
 * 8500 BC: **millet** cultivation 南庄头 Nánzhuāngtóu (& pottery)  
 * 8000 BC: [polished alabaster jars](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_B) (in Near East before pottery)  
