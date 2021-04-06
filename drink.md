@@ -15,4 +15,4 @@ saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]~ƒ) drink
 
 vs 𓏏 𓐍 𓏌||be drunk, drink deep| 
 
-𒅘 = 𒀀+𒅗  pít,pita<>pina boire beber
+𒅘 = 𒀀+𒅗  pít,pita<>pina पीना pīnā boire beber pisan 𓐪𓂧𓏌 pot 𓊪 Fass vessel 𓎾𓎻 wasser 
