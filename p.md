@@ -23,7 +23,7 @@ PI	| [[𒉿]] | lip ⇔ 𐬀𐬞‎ ap < αββο  < 𒉿𒀀𒋻 ⋍ 𓎛 𓃀 
 PI4	| [[𒅗]] | person pe.raš / parle  
 PU3	| [[𒅤]] | person pe.raš / parle ⇔ lip  
 PIL	| [[𒉈]] | pyro : fire  
-PIR2	| [[𒎕]] |  
+PIR2	| [[𒎕]] |  vier 4 𒄷𒎕 Viecher : birds & flatter-vieh
 PIRIG	| [[𒊊]] | bear  
 PIRIĜ	| [[𒊊]] | bear  
 PIRIĜ3	| [[𒊌]] | bear  
