@@ -6,7 +6,7 @@ SIG	|	[[𒋝]]
 SI2	|	[[𒍣]]  | •10
 SI19	|	[[𒆉]]  
 SI23	|	[[𒄢]]  
-SIG2	|	[[𒋠]] | 
+SIG2	|	[[𒋠]] | silk/Zeug/Scher : hair, wool
 SIG3	|	[[𒉺]]  | Zack
 SIG4	|	[[𒋞]] | شَارِع‎ šāriʿ street, mall, body
 SIG7	|	[[𒅊]] |see,sehen,𐍃𐌰𐌹𐍈𐌰𐌽
@@ -14,7 +14,7 @@ SIG9	|	[[𒋛]]  | σ sea ship
 SIG10	|	[[𒋧]] | •10 
 SIG17	|	[[𒄀]]  
 SIK	|	[[𒋝]]  
-SIK2	|	[[𒋠]] | silk/zeug/share : hair, wool
+SIK2	|	[[𒋠]] | silk/zeug/Scher : hair, wool
 SIKI	|	[[𒋠]]  
 SIKIL	|	[[𒂖]]  
 SIL7	|	[[𒂣]]  
@@ -27,7 +27,7 @@ SIMX	|	[[𒍼]]
 SIMUG	|	[[𒌣]]  
 SIN2	|	[[𒉆]]  
 SIPAD	|	[[𒉺𒇻]]  
-SIR2	|	[[𒁍]]  
+SIR2	|	[[𒁍]] |syringe,tear,pull 
 SIRARA	|	[[𒀏]]  
 SIRARA2	|	[[𒌓𒈣𒀏𒋓]]  
 SIRARA6	|	[[𒌓𒈣𒀏𒆠𒋳]]  
