@@ -1,3 +1,9 @@
+[[𒋢]][[𒀀]] [[𒉡]][[𒌇]] [[𒈨]] [[𒂗]]  
+Cata nido me han  
+I don't have a cat.  
+
+[[𒄨]][[𒈨]][[𒂗]] lad me en : I am boy  
+[[𒀸]] [[𒈬]] [[ 𒂠 ]] Un me sam : I am alone  
 
 𒀭𒇽𒆪𒊏 / 𒂗𒊮𒊨𒀭𒈾 /𒂗 𒆠𒂗𒄀 / 𒈗 𒌦𒈣 / 𒌉𒂍𒇷𒇷𒈾 / 𒂍𒉌𒈬𒈾𒆕  
 DLU2-KU-ra / en-sha3-kush2-an-na / en ki-en-gi / lugal kalam-ma / dumu e2-li-li-na#? / e2-ni mu-na-du3  
