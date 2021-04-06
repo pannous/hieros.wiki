@@ -8,7 +8,7 @@
 
 [[Kurd]] [[ethnonym]]  
 
-𒄥𒁲 qur-di heroic acts  
+[[𒄥]][[𒁲]] qur-di heroic acts  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Blau_Monuments_Priest_King.jpg/170px-Blau_Monuments_Priest_King.jpg) Sumerian
 ![](https://upload.wikimedia.org/wikipedia/commons/c/c2/Gebel_el-Arak_Knife_ivory_handle_%28front_top_part_detail%29.jpg)
