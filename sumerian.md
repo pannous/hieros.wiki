@@ -1,3 +1,5 @@
+The Semites designated the old language as the lisan sumeri, or language of [[Sumer]], and their own language as akkadü or [[Akkadian]]. 
+
 because of the multiple languages spoken in the reason of Sumer and Babylon there is much confusion in the reconstructed phonology of the signs.
 
 The semantic reading is often easier but sometimes also the phonetic one is cohesive and makes sense.
