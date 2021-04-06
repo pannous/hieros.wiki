@@ -1,7 +1,7 @@
 [𓎼](𓎼)  
 
 gá[[𒂷]] geš [[𒍑]] Gatt/Gott  
-gi=ge=GI[[𒄀]] [[cane]]  
+gi=ge=GIⁿ[[𒄀]] [[cane]]  
 gí=gé=KID[[𒆤]] ghost 𒄇 gidim 𒆤 lil  
 gì=gè=DIŠ[[𒁹]] Γ dash  
 gi5=KI[[𒆠]] [Kyr](kur)  
