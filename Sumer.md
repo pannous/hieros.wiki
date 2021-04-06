@@ -1,10 +1,14 @@
-Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see there  
+Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akkadian).
 
-[[𒋗]][[𒈨]][[𒊒]]  Akkadian: Šumeru  Sumerian: eme.gi7  Hand of the Maru/Swamp/Reed
+[[𒋗]][[𒈨]][[𒊒]]  Šumeru (Akkadian)  Hand of the Maru/Swamp/Reed
+[[𒅴]][[𒄀]] [[Sumerian]] eme.gi7   Pheme Gir 𓂋𓏤[[𒂠]]  
 
 [[𓌢]] 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר‎ [Šinʿar](china), and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.
 
-𓌢 𓎼 𓂋 𓈉  micro semantic: [[𒂞]] Tigris? Black/Silent Twins/Brothers/Kin?  
+𓌢 𓎼 𓂋 𓈉  micro semantic: [Black/Silent](𓎼𓂋) [Twins/Brothers/Kin](𓌢)?  
+𓌢 𓎼 𓂋 𓈉  [Tigris](Tiger) [[𒄑]][[𒂞]]    
+𓌢 𓎼 𓂋 𓈉  Sunger = Sumer  
+
 [[𒄑]] [[𒋗]][[𒌫]][[𒌋𒌋]]  ŠU.ÚR.[MÌN](2) = Euphrates <> Sumer ?
 
 The geographical term mat.eme.KU, or land of the Sumerian language also occurs in the late period 
