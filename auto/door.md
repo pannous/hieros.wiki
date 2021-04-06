@@ -12,7 +12,8 @@
 𓂝 𓂋 𓂋 𓅱 𓏏 guard > gate  
 𓅱 𓂸 𓏏 𓉐	path	gateway
 
-𓋴 𓃀 𓇼 𓄿 𓉐 door : sparta portal spartier Spalt?
+𓋴 𓃀 𓇼 𓄿 𓉐 door : Späh Spicker sparta Spalt spartier portal?
+𓋴 𓃀 𓇼 𓄿 𓉐 ⲥⲃⲉ gaps / Späh Spicker
 
 ᛞᛗ DORMEN = 鬥門 dǒurmen dol[[men]]!!  
 
