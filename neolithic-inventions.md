@@ -53,7 +53,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 12-11 ka: **Agriculture** in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) [Karaca](https://en.wikipedia.org/wiki/Karaca_Da%C4%9F)  
 * 12–11 ka: **Domestication** of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
 * 11.5 ka houses were built on the ground level (before: half below ground)  
-* 11.5-10.5 ka  small female statuettes, as well as by the burying of aurochs skulls (Khiamian)  
+* 11.5-10.5 ka  small female statuettes, **symbolic burying** of aurochs skulls (Khiamian)  
 * 11.5 ka **Totems** (Shigir Idol), later in Americas  
 * 11-8 ka: Domestication of rice in China  
 * 11 ka: Constructed stone monument, **megaliths** – Göbekli Tepe, in Turkey  
