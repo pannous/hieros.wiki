@@ -66,7 +66,7 @@ SISKUR	|	[[𒀬]]
 
 SU | sign | meaning  
 --|------|---------  
-SU	|	[[𒋢]]  
+SUr	|	[[𒋢]] | DER: [[leather]]
 SU3	|	[[𒋤]]  
 SU4	|	[[𒋜]]  
 SU6	|	[[𒅾]]  
