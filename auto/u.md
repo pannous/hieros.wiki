@@ -8,7 +8,7 @@ u did not exist as pure letter for a long time but instead developed from syllab
 phone|sign|meaning  
 --|------|--------  
 U	| [[𒌋]] |  und ve'et with  
-U3	| [[𒅇]] | ve'et with pros πρωτο  
+U3	| [[𒅇]] | [[igi]],𓇋𓎼𓂋𓀁,også,aussie,auch
 U2	| [[𒌑]] | 1. we/I 我的 wode 2. wood 3. food  
 U4	| [[𒌓]] | Uhr  
 U5	| [[𒄷𒋛]] | Uhu  
