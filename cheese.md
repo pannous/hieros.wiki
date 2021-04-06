@@ -3,7 +3,7 @@ names for cheese:
 1. cheese 芝士 zhīshì 起司 qǐsī 起士 qǐshì 吉士 (zjíshì quezo ޗީޒު‎ cīzu jisi juusto チーズ chīzu 치즈 chijeu caseus  
 2. taur  τυρί (el) n (tyrí) Ancient: τυρός m (turós) Mycenaean: 𐀶𐁊 (tu-ryo), 𐂤 (𐂤) sīrs  
 3. kuhpan > גְּבִינָה  g'viná > جُبْن‎ jubin  պանիր panir … པ་ནིར (pa nir)  
-4. ferment fórmaij  ហ្វ្រូម៉ាហ្ស froumaa fromage fōrmāticum fōrmāgium  
+4. ferment [𓇋𓂋𓍿𓏏](milk) fórmaij  ហ្វ្រូម៉ាហ្ស froumaa fromage fōrmāticum fōrmāgium    
 
 ϩⲁⲗⲱⲙ halōm ⇔ ϩⲁⲗⲙⲓ slime, dung ⇔ serum, sīr  
 ϩⲁⲗⲱⲙ halōm ⇔ halab : half&half kalb [kuhlab](milk) ⇔ 酪 lào 乾酪 干酪 gānlào 乳酪 rǔlào 奶酪 nǎilào  
