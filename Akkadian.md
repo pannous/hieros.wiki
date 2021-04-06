@@ -1,3 +1,5 @@
+Semitic dialects Akkadian, Babylonian and Assyrian versus [[Sumerian]]
+
 https://en.wiktionary.org/wiki/Category:Cuneiform_block  
 https://en.m.wiktionary.org/wiki/Category:Sumerian_lemmas  
 https://en.m.wiktionary.org/wiki/Category:Akkadian_lemmas  
