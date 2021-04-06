@@ -2,6 +2,11 @@ Because of the Spachbund between Sumerian and [[Akkadian]], see there
 
 [[𒋗]][[𒈨]][[𒊒]]  Akkadian: Šumeru  Sumerian: eme.gi7  Hand of the Maru/Swamp/Reed
 
+Kengir, the 'Country of the noble lords' (𒆠𒂗𒄀, k-en-gi(-r), lit. 'country' + 'lords' + 'noble')
+
+𒂗𒄀 Engir Negro <>
+𒊕[[𒈪]] saĝ-gíg  'head' + 'black' [[schwarz]]
+
 [[𒆠]] [KIr](kur)  [[𒂗]] EN [[𒄀]] [GIrδ](ger)  / [[REed ]]  
 Land of Grass/Reed Enlil/Inri [𓊹](𓊹) God! [[𓇔]]  
 
@@ -14,6 +19,8 @@ Sa'Mariah?
 𒆠 SAr KIr (city)  
 𒂗 Sam/Sir/Meyr (Master)  
 𒄀 Reed  
+
+
 
 KI-EN-GI = Sumer 𒆠 KIr land + 𒂗 EN lord + 𒄀 GI {not gir15 see notes}  
 𒆠Sa 𒂗Sam/Ma 𒄀Re Sumer/Syria  
