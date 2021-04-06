@@ -3,7 +3,7 @@
 Gunification = add gunu to sign to modify/intensify/derive meaning:
 
 Sign | Root | Base | meaning
--|-|-
+-|-|-|-
 𒀆	|	A TIMES LAGAR GUNU
 𒀌	|	AB TIMES DUN3 GUNU
 𒀐	|	AB TIMES IGI GUNU
