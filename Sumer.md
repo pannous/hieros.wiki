@@ -43,3 +43,11 @@ In sumerian the similar-sounding words "life" [til] and "arrow" [ti] were writte
 
 Todo: compare genders  
 [[𒅎]] Der Thor, der Sturm, der Ton  
+
+Most important cities:
+Kish northern, semitic since 3000BC(?)
+Nippur center of religion
+Ur,Uruk,Eridu south harbors 
+
+Lagash&Umma fighting
+[[Susa]] [[Elam]]ite partner/adversary
