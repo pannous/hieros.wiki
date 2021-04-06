@@ -26,3 +26,6 @@ slurp Schlürfen ⇔ aQua.phore
 S-*-r-f :  
 𓋴 𓅨 𓂋 𓇋 𓈗 𓀁||drink  
 𓋴 𓏴 𓂋 𓇋 𓈗 𓏲 𓂧 𓆑 𓂻||drink  
+
+ش ر ف sharif honor, noble @[[shar]] => [[sir]] ≠ sheriff (shire +‎ reeve < scīr ġerēfa:(Kur)Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
+sounds reasonable
