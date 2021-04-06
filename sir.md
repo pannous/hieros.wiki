@@ -6,7 +6,7 @@
 
 士 shi 仕 shì 师 shī 者 zhě  sir, scholar … ⇔ zhī 知  
 
-ش ر ف sharif honor, noble => [[sir]] ≠ sheriff (scīrġerēfa shire +‎ ġerēfa:Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )
+ش ر ف sharif honor, noble => [[sir]] ≠ sheriff (shire +‎ reeve < scīr ġerēfa:(Kur)Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )
 
 𓋴 𓇋 𓎛 [𓃶](𓃶) nobles syrier sharifa : officials  
 𓋴 𓂝 𓎛 [[𓋩]]||rank, dignity, dignities (Plural), honours (Plural)| sharif ⇔ Sacre [Sankt](sankt) [𓋩](𓋩) [𓃶](𓃶)  
