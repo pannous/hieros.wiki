@@ -3,7 +3,7 @@
 [[𓉻]]  
 
 𒅅 GÁL گلو‎ galo **door!** < qapı
-𒅅 GÁL 𓂋𓏤 gueule
+𒅅 GÁL 𓂋𓏤 gueule <> guard 𐌷𐌰𐌿𐍂𐌳𐍃 ḫørds (door)  
 
 [[𓉐]]  ⲣⲟ •ports vs
 𓂋𓏤 ⲣⲟ ro ! 口 kour krou?  
