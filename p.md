@@ -2,7 +2,7 @@
 
 sound | sign | meaning  
 --|------|--------  
-PA	| [[𒉺]] | 𒉺:bat, branch, phyto- ⇔ 𒄑 bush  ⇔  [[𓃀]]  
+PA	| [[𒉺]] |𒀀 𒉺:bat, branch, phyto- ⇔ 𒄑 bush  ⇔  [[𓃀]]  
 PA5	| [[𒉽𒂊]] |  
 PAB	| [[𒉽]] | papa / primus / brother ⇔  [[𓃀]]  
 PAD	| [[𒉻]] | paṭ : pierce into bits  2. plant vs [[𒃻]][[𓆰]]  
