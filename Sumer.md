@@ -4,6 +4,8 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see there
 
 𓌢 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר‎ [Šinʿar](china), and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.
 
+𓌢 𓎼 𓂋 𓈉  micro semantic: Tigris? Black/Silent Twins/Brothers/Kin? 
+
 The geographical term mat.eme.KU, or land of the Sumerian language also occurs in the late period 
 
 Kengir, the 'Country of the noble lords' (𒆠𒂗𒄀, k-en-gi(-r), lit. 'country' + 'lords' + 'noble')
