@@ -47,6 +47,7 @@ Todo: compare genders
 Most important cities:
 Kish northern, semitic since 3000BC(?)
 Nippur center of religion
+Akkad destroyed by [[Guti]]
 Ur,Uruk,Eridu south harbors 
 
 Lagash&Umma fighting
