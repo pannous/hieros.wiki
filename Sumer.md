@@ -1,5 +1,7 @@
 Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akkadian).
 
+ According to some data, the Sumerians are associated with the Hurrians and Urartians, and the Caucasus is considered their homeland.[26](https://scientificrussia.ru/articles/shumery-imeli-svjazi-na-kavkaze)[27](https://cdli.ucla.edu/pubs/cdlj/2014/cdlj2014_004.html)[28](https://unesdoc.unesco.org/ark:/48223/pf0000186004)
+
 [[𒋗]][[𒈨]][[𒊒]]  Šumeru (Akkadian)  Hand of the Maru/Swamp/Reed
 [[𒅴]][[𒄀]] [[Sumerian]] eme.gi7   Pheme Gir 𓂋𓏤[[𒂠]]  
 
