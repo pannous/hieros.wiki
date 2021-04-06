@@ -2,6 +2,8 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see there
 
 [[𒋗]][[𒈨]][[𒊒]]  Akkadian: Šumeru  Sumerian: eme.gi7  Hand of the Maru/Swamp/Reed
 
+The geographical term mat.eme.KU, or land of the Sumerian language also occurs in the late period 
+
 Kengir, the 'Country of the noble lords' (𒆠𒂗𒄀, k-en-gi(-r), lit. 'country' + 'lords' + 'noble')
 
 𒂗𒄀 Engir Negro <>
