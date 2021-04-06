@@ -9,7 +9,7 @@ phone|sign|meaning
 --|------|--------  
 U	| [[𒌋]] |  und ve'et with  
 U3	| [[𒅇]] | [[igi]],𓇋𓎼𓂋𓀁,også,aussie,auch
-U2	| [[𒌑]] | 1. we/I 我的 wode 2. wood 3. food  
+U2	| [[𒌑]] | 1. we/I 我的 wode 2. wood 3. food 4. (bro)samen
 U4	| [[𒌓]] | Uhr  
 U5	| [[𒄷𒋛]] | Uhu  
 U6	| [[𒅆𒂍]] | see(sic)  
@@ -18,7 +18,7 @@ U11	| [[𒄷]] | Uhu
 U18	| [[𒍇]] | [Ur](kur)  
 U19	| [[𒌷]] | [Ur](kur)  
 UB	| [[𒌒]] | upper kopp  
-UB2	| [[𒂠]] |  
+UB2	| [[𒂠]] | Be  
 UBARA	| [[𒂬]] | [[𓉐]] Port barack  
 UBUR	| [[𒁛]] |  bergen <> born?
 UBUR2	| [[𒁥]] |  
