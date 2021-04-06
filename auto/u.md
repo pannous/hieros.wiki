@@ -20,7 +20,7 @@ U19	| [[𒌷]] | [Ur](kur)
 UB	| [[𒌒]] | upper kopp  
 UB2	| [[𒂠]] |  
 UBARA	| [[𒂬]] | [[𓉐]] Port barack  
-UBUR	| [[𒁛]] |  
+UBUR	| [[𒁛]] |  bergen <> born?
 UBUR2	| [[𒁥]] |  
 UBUR3	| [[𒁡]] |  
 UBUR4	| [[𒁢]] |  
@@ -35,14 +35,14 @@ UGAX	| [[𒌑𒉀]] |
 UGARX	| [[𒅊]] | [[gver]] 万 Zig 10000  
 UGUR2	| [[𒅊]] |  
 UGU	| [[𒌋𒅗]] |  
-UĜ3	| [[𒌦]] |  
+UĜ3	| [[𒌦]] |  Ung Un=EK 1
 UḪ	| [[𒄴]] | Ech = [Ur](Kur)  
 UḪ3	| [[𒆵]] | Viech  
 UḪ2	| [[𒌔]] | das Viech  
 UKKIN	| [[𒌺]] | [Ur](Kur) [[stand]]  
 UKU3	| [[𒌦]] | [[ego]] / Ich / uns / wir : [[human]]/people  
 UKUR3	| [[𒇳𒁺]] | Ecke  
-UL	| [[𒌌]] | <<  
+UL	| [[𒌌]] | << Taur
 ULU3	| [[𒍇]] | L  
 ULUŠIN3	| [[𒀾𒀭]] | [IL](allah) Sun 🌣  
 UM	| [[𒌝]] | oma / mark…  
@@ -58,6 +58,7 @@ UNKEN	| [[𒌺]] | Ecken, [[con]] (assembly)
 UNU2	| [[𒋼𒀕]] |  
 UNU6	| [[𒋼𒀊]] |  
 UNUG	| [[𒀕]] | <<  
+UP      | <> | UB, EP
 UQ	| [[𒊌]] | •URS bear  
 UR	| [[𒌨]] |  •URS bear  
 UR2	| [[𒌫]] | << path/phallus  
