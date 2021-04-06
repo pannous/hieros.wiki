@@ -13,7 +13,7 @@ saraph: wine 𓋴𓏌𓎸
 𓋴 𓂋 𓆑 𓊮||hot|scharf! +++ serpent 
 𓋴 𓏌 𓎸||wine of Pelusium|saraph +++++ sirup@caraffe
 
-𒅘 šatû [[schütte]]n (drink)
+𒅘 šatû [[schütt]]en (drink)
 𒅘 šatû <> saturated
 
 vs 𓏏 𓐍 𓏌||be drunk, drink deep| 
