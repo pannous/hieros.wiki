@@ -2,7 +2,7 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see there
 
 [[𒋗]][[𒈨]][[𒊒]]  Akkadian: Šumeru  Sumerian: eme.gi7  Hand of the Maru/Swamp/Reed
 
-𓌢 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר‎ [Šinʿar](china), and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.
+[[𓌢]] 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר‎ [Šinʿar](china), and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.
 
 𓌢 𓎼 𓂋 𓈉  micro semantic: Tigris? Black/Silent Twins/Brothers/Kin? 
 
