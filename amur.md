@@ -29,6 +29,8 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𓌻 tAUR 𓃓=𓌻𓂋𓂺 throat 𓌻𓂋𓄈𓏏𓆱 tow:täuen  
 𓌸 𓌻⋍𓁹[moyer](𓁹)  
 𓌸 𐀄 Linear-B Letter 'U' 𐀄𐀈𐀫 = u.do.ro : hydro / [[water]]  ⇔ hOE/ter mwA.ter [[𒀀]]  
+𓌸 mariam ~ [[𒈾]][[𒊏]][[𒄠]] naram:
+𒀭𒈾𒊏𒄠𒀭𒂗𒍪: Na-ra-am DSîn, meaning "Beloved of the Moon God Sîn"
 
 Home<Kammer<chamber Hammer<Kummer<champsai :  
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  
