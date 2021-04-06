@@ -1,6 +1,6 @@
 Because of the Spachbund between Sumerian and [[Akkadian]], see there  
 
-[[𒋗]][[𒈨]][[𒊒]]  Akkadian: Šumeru  Sumerian: eme.gi7  Hand of the Maru
+[[𒋗]][[𒈨]][[𒊒]]  Akkadian: Šumeru  Sumerian: eme.gi7  Hand of the Maru/Swamp
 
 [[𒆠]] [KIr](kur)  [[𒂗]] EN [[𒄀]] [GIrδ](ger)  / [[REed ]]  
 Land of Grass/Reed Enlil/Inri [𓊹](𓊹) God! [[𓇔]]  
