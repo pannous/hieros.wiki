@@ -1,3 +1,7 @@
+because of the multiple languages spoken in the reason of Sumer and Babylon there is much confusion in the reconstructed phonology of the signs.
+
+The semantic reading is often easier but sometimes also the phonetic one is cohesive and makes sense.
+
 [[𒋢]][[𒀀]] [[𒉡]][[𒌇]] [[𒈨]] [[𒂗]]  
 Cata nido me han  
 I don't have a cat.  
