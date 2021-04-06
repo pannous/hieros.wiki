@@ -1,6 +1,6 @@
 Because of the Spachbund between Sumerian and [[Akkadian]], see there  
 
-[[𒋗]][[𒈨]][[𒊒]]  Akkadian: Šumeru  Sumerian: eme.gi7  Hand of the Maru/Swamp
+[[𒋗]][[𒈨]][[𒊒]]  Akkadian: Šumeru  Sumerian: eme.gi7  Hand of the Maru/Swamp/Reed
 
 [[𒆠]] [KIr](kur)  [[𒂗]] EN [[𒄀]] [GIrδ](ger)  / [[REed ]]  
 Land of Grass/Reed Enlil/Inri [𓊹](𓊹) God! [[𓇔]]  
@@ -18,6 +18,7 @@ Sa'Mariah?
 KI-EN-GI = Sumer 𒆠 KIr land + 𒂗 EN lord + 𒄀 GI {not gir15 see notes}  
 𒆠Sa 𒂗Sam/Ma 𒄀Re Sumer/Syria  
 N-GIr [Nagar](Nagar) the Black Headed  
+𒄀 Gir <> [[sir]] sharif (noble)
 
 𒆠 country, lower 𓌨, down below 𓌨| determinative &ki; after place names | KI (gi5) [32379xxx!] = cosmic (under)world (cf ABZU) earth, land, place, ground, toward 𓇾 𓇾 𓂋 𓐍 𓏏 𓊖 𓏏 𓈉 𓏏 𓏤  
 
