@@ -1,4 +1,4 @@
-Because of the Spachbund between Sumerian and [[Akkadian]], see there  
+Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see there  
 
 [[𒋗]][[𒈨]][[𒊒]]  Akkadian: Šumeru  Sumerian: eme.gi7  Hand of the Maru/Swamp/Reed
 
