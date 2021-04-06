@@ -2,11 +2,13 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see there
 
 [[𒋗]][[𒈨]][[𒊒]]  Akkadian: Šumeru  Sumerian: eme.gi7  Hand of the Maru/Swamp/Reed
 
+Hebrew שִׁנְעָר‎ Šinʿar, Egyptian Sngr, and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.
+
 The geographical term mat.eme.KU, or land of the Sumerian language also occurs in the late period 
 
 Kengir, the 'Country of the noble lords' (𒆠𒂗𒄀, k-en-gi(-r), lit. 'country' + 'lords' + 'noble')
 
-𒂗𒄀 Engir Negro <>
+𒂗𒄀 Engir Negro <> Egyptian Sngr=Sumer 
 𒊕[[𒈪]] saĝ-gíg  'head' + 'black' [[schwarz]]
 
 [[𒆠]] [KIr](kur)  [[𒂗]] EN [[𒄀]] [GIrδ](ger)  / [[REed ]]  
