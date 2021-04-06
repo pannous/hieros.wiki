@@ -9,6 +9,9 @@ Sumerian (𒅴𒆪 EME.[[KU]] "pheme of [[Kur]]"  𒆪...𒂠 also with 2/3 midd
 
 because of the multiple languages spoken in the reason of Sumer and Babylon there is much confusion in the reconstructed phonology of the signs.
 
+
+The literature of the classical period may be divided into three classes, historical, commercial and religious. Documents of the third type are extremely rare in this period. If the Sumerians composed hynms, liturgies, epics and mythologies before 2500 B.C. none have survived.
+
 The semantic reading is often easier but sometimes also the phonetic one is cohesive and makes sense.
 
 [[𒋢]][[𒀀]] [[𒉡]][[𒌇]] [[𒈨]] [[𒂗]]  
