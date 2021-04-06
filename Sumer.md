@@ -10,6 +10,8 @@ Kengir, the 'Country of the noble lords' (𒆠𒂗𒄀, k-en-gi(-r), lit. 'count
 [[𒆠]] [KIr](kur)  [[𒂗]] EN [[𒄀]] [GIrδ](ger)  / [[REed ]]  
 Land of Grass/Reed Enlil/Inri [𓊹](𓊹) God! [[𓇔]]  
 
+𒆠𒂗𒄀𒊏 Kingira = Kalama(all lands), Matu(land), irsitu(earth)
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Samarra_bowl.jpg/340px-Samarra_bowl.jpg)  
 
 Sumeria  
