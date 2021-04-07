@@ -17,7 +17,7 @@ Egyptian [[Determinants]] are similar to Sumerian [[determinatives]]
 15. [[𒀲]] ANŠE onager > ansel Esel ass  
 16. [[𒁉]] KAŠ BI/DI (Kasten/Gersten) beer  
 17. [[𒋆]] SHIM / šim : smell, scent, aroma    
-18. [[𒎎]] NA [[natron]] salts… [[𒉭]] unze ZT+NI [[𒌓]][[𒉌]] Steine 
+18. [[𒎎]] NA [[natron]] [[𓊹]]𓂋𓏏[[𓈒]]𓏥 salts…  [[𒌓]][[𒉌]] zT+NI [[𒉭]] Steine
 19. [[𒄑]] GIŠ cis < cypress [[𓈙]]!? gEsche [[𓆱]][[𓆭]] עץ‎  
 20. [[𒄞]] GUD [[cow]]<[[cattle]] ox<> [[𒂁]] DUG <> 𒋫 taur
 21. [[𒋫]][[𒀀]][[𒀭]] ta-àm autam (each self)  
