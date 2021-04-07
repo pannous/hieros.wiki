@@ -51,25 +51,3 @@ Egyptian [[Determinants]] are similar to Sumerian [[determinatives]]
 49. [[𒉒]] ninda nān𓏏dough bread
 50. [[𒄩]] KU6 coy [[𒄩]] KUD cod 𓊠𓂝𓏏[[𓆛]] fish 
 51. [[𒍑]] -UŠ -ton **male** suffix vs [[𒊩]]- prefix 
-
-
-1. Trees and Bushes
-ĜIŠ [[𒄑]] GEsche [[𓆭]] cis cypress
-U2	| [[𒌑]] | 1. we/I 我的 wode 2. wood 3. food Gestrüpp
-U2	| [[𒌑]] |(bro)[[samen]] <> com, con 2. 𓎛 𓆰 𓈖 canna <> [[cannabis]]
-
-2. 𒄷 birds
-
-PIR2	𒎕	vier 4 𒄷𒎕 Viecher : birds & flatter-vieh (semitic: aribu)
-The large order of fIies is determined by <~T num=zumbu.
-It may well be that the principIe of classification is two wings. Here were placed the various orders of bees.
-
-
-3. All poisonous insects including the rnost diverse orders 3 are classified as ttt u{¡u, translated by ublu, 'spider " pUrSu'u
-'fIea', and insects, generalIy classified as vermin. See below under ttf. insects of this class are wingless.
-
-Some determinatives like Dingir might have been unpronounced, others were vital:
-duk-kan = 'jar' yields the loan-word tukkanu 'can'
-Not only does the loan-word shew that the Sumerians pronounced this determinative, but evidently great confusion would arise by its omission.
-
-su(r) < 𓆓𓎛𓂋𓄛 DER 𓎅 for objects made of leather; the original word usu> uzu, means 'flesh, body, skin " and it is c\lstomary to transcribe the deter- minative into Semitic by the word for ' skin " masku
