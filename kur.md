@@ -320,7 +320,7 @@ Kur Kopper Kuppel! P=R/P
 [𓊖](𓊖) KVR ⇔ Cephal Köpfe [[𓃗]][[𓃾]][[𓃿]][[𓄀]][[𓄄]][[𓄅]][[𓄃]][[𓄆]][[𓄂]]  
 [𓊖](𓊖) KVR = Kaff ⇔ chèvre (Schafdorf) כְּפָר‎ [[cover]] < 𐎋𐎔𐎗 kpr 𓃶𓃚[[𓃙]] [[ḫpr]]  
 
-Karduniak = Babylonia
+Karduniak = Babylonia  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
 [swastika](swastika) on Samarra bowl (ca. 4000 BC) Mesopotamia  
