@@ -30,10 +30,15 @@ su(r) < 𓆓𓎛𓂋𓄛 DER 𓎅 for objects made of leather; the original word
 
 𒋆 SHIM / šim : smell, scent, aroma
 
-
-38. 
+32. [[𒉎]] TU ton, clay
+33. [[𒅎]] IM mud, clay <> mwater=rain  
+34. KAM quam quantity
+35. [[?]] UL VL flower ≠ [[𒄢]] GUL
+36. [[𒍼]] GIG sick < 𒈪 kako (black) plague    
+37. [[𒆠]] KI® [[kur]] country  
+38. [[𒁹]] DIŠ dash, dies:1
 39. [[𒈨𒌍]] MES mehrzahl 𓄟 <> [[menge]] 𓏪 𓏤𓏤𓏤 𓏼 𓏨   
-40. [[𒌆]] TÚG Tuch <> τόξε [[𒆪]] 𓌕
+40. [[𒌆]] TÚG Tuch textile <> τόξε [[𒆪]] 𓌕
 41. [[𒍥]] ZID 𓈙𓇋𓆓𓏏𓈓 cjésta це́ста [[dough]] ≠ [[seed]] [[𒍣]]
 42. [[𒆪]] tukul > tochar 𓍱𓋴𓂋𓌕 𓌖𓂚𓉻 τόξε weapon [[𒆪]] ~ Tuch [[𒌆]]
 43. [[𒇻]] UDU goat/gut, LU lamm
