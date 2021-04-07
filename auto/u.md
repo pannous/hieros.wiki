@@ -42,7 +42,7 @@ UḪ2	| [[𒌔]] | das Viech
 UKKIN	| [[𒌺]] | [Ur](Kur) [[stand]]  
 UKU3	| [[𒌦]] | [[ego]] / Ich / uns / wir : [[human]]/people  
 UKUR3	| [[𒇳𒁺]] | Ecke  
-UL	| [[𒌌]] | << Taur
+UL	| [[𒌌]] | VL : flower <> Taur
 ULU3	| [[𒍇]] | L  
 ULUŠIN3	| [[𒀾𒀭]] | [IL](allah) Sun 🌣  
 UM	| [[𒌝]] | oma / mark…  
