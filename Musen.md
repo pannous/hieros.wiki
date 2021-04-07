@@ -1,19 +1,21 @@
 𓅓𓅱𓅭 Musen 🎜 Meisen  
 
-𒄷 Mus/Hen = Bird  
+[[𒄷]] Mus/Hen Huhn = Bird  
+[𓄿](𓄿) [Har](Har)[bingers](Ba) Häher Heron  
+[𓅃](𓅃) Herolds [Messenger](Ba) Sänger 🎜  
 [𓅓](𓅓) letter M  (amBi-valent: B.r) mute 🔇 brut ≠ hoot  
 [𓅱](𓅱) letter [W](w):UN *mwn *huhn *hen quail chicken 🎜 moan maulen  
 [𓅐](𓅐) Mut = Mutter (mother earth) 🔇 mute 🎜 mourn death [𓅞](𓅞)  
 [𓅃](𓅃) chorus 🎜 chrysus [𓋞](𓋞) screetch  
 [𓅂](𓅂) Tweet 🎜 #ty[w](w) thoot [𓅞](𓅞) vs  
 [𓅭](𓅭) sang 🎜 [𓅂](𓅂) sing fink  
-[𓅠](𓅠) FAI find ⇔ fink pfeifen 🎜  
+[𓅠](𓅠) FAI find ⇔ fink pfeifen 🎜 pick  
 [𓅡](𓅡) Pfauchen (hiss)  
 [𓅰](𓅰) Mast?  
 Meise = titmouse ⇔ MäuseBussard = buzzard 🐁𓅓 🎜  
 Musizieren = SuMa 𓈙𓅓 MuSa music ⇔ Mythen  
 𒈪 mūšu = night ⇔ 𓅓𓐍 🎜 [bards](Ba) 𓅽 birds  
-[𓄿](𓄿) [Har](Har)[bingers](Ba) [𓅃](𓅃) [Messenger](Ba) Sänger 🎜  
+
 
 
 Living on the Tree of [Life](Life) / Tree of [Birth](Ba) :  

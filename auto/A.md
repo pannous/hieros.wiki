@@ -10,7 +10,7 @@ A'|[[𒄴 ]]
 A2|[[𒀉]]  
 A12|[[𒌓 ]]  
 AB2|[[𒀖 ]]  
-AB|[[𒀊]]  
+AB|[[𒀊]] |1. abba papa 2. abode  
 ABBA2|[[𒀋]]  
 ABGAL|[[𒉣𒈨]]  
 ABLAL|[[𒆼]]  

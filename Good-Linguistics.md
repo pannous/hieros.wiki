@@ -26,3 +26,9 @@ slurp Schlürfen ⇔ aQua.phore
 S-*-r-f :  
 𓋴 𓅨 𓂋 𓇋 𓈗 𓀁||drink  
 𓋴 𓏴 𓂋 𓇋 𓈗 𓏲 𓂧 𓆑 𓂻||drink  
+
+ش ر ف sharif honor, noble @[[shar]] => [[sir]] ≠ sheriff (shire +‎ reeve < scīr ġerēfa:(Kur)Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
+sounds reasonable. If not related, the term was likely **enforced** by semitic/hindi... speakers
+
+### enforcement
+if a native community has no preference for competing words than foreign communities influence and select the preferred word which has the closest perceived relative in their native language. sheriff (shire +‎ reeve) <> sharif Might be an example

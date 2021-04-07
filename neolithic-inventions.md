@@ -37,6 +37,9 @@ Super regional trade networks or cultures like [Khiamian](https://en.wikipedia.o
 ![](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg)  
 Jerf al Ahmar plaques  
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Footed_bowl_MET_vs1985_356_20.jpg/300px-Footed_bowl_MET_vs1985_356_20.jpg)  
+polished granite and alabaster jars before pottery
+
 There was considerable overlap between the development status as even today there are hunter gatherer societies.  
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
 * ? Ka: [[basket]]s  
@@ -50,15 +53,17 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 12-11 ka: **Agriculture** in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) [Karaca](https://en.wikipedia.org/wiki/Karaca_Da%C4%9F)  
 * 12–11 ka: **Domestication** of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
 * 11.5 ka houses were built on the ground level (before: half below ground)  
-* 11.5-10.5 ka  small female statuettes, as well as by the burying of aurochs skulls (Khiamian)  
+* 11.5-10.5 ka  small female statuettes, **symbolic burying** of aurochs skulls (Khiamian)  
 * 11.5 ka **Totems** (Shigir Idol), later in Americas  
 * 11-8 ka: Domestication of rice in China  
 * 11 ka: Constructed stone monument, **megaliths** – Göbekli Tepe, in Turkey  
 * 9000 BC: Polished basalt axe & [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing?  
+* 9000 BC: [White ware](https://en.wikipedia.org/wiki/White_Ware) burned lime **containers**
 * 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
-* 9000 BC: Square Houses, explosive rapid growth of the use of cereals in near East  
+* 9000 BC: **Square Houses**, explosive rapid growth of the use of cereals in near East  
 * 9000 BC: **Mudbricks**, and **clay mortar** in Jericho.  
 * 8500 BC: **millet** cultivation 南庄头 Nánzhuāngtóu (& pottery)  
+* 8000 BC: polished granite and [alabaster jars](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_B) (in Near East before pottery)  
 * 8000 BC: [Gesher](https://en.wikipedia.org/wiki/Gesher_(archaeological_site)) basalt axes and various other tools, exported  
 * 8000 BC Byblos arrowheads replaced the Mureybetian types, and other technological improvements  
 * 8000–7500 BC: **Proto-city** – large permanent settlements, such as [Tell es-Sultan](https://en.wikipedia.org/wiki/Tell+es-Sultan) (Jericho) and Çatalhöyük, Turkey.  

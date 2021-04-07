@@ -2,6 +2,15 @@
 
 Sart זרע	Saát [[𓇡]] Saat seed  
 
+
+𓄝 𓏏 𓇋 𓇋 𓈗||pour (water)|shyt: Schütt, shoot, shed ++ / anάchυs.ις ana.chys ⇔ Schüssel
+𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥||seed, posterity|seed<deed
+
+𓂸 𓏏 𓅱 𓏏 𓏥||semen|start > זֶרַע sart > Saat 씨앗 <> [[𒋠]] šārtu šar 𒊬[[𓆰]][[𓇇]][[𓇐]] theRoot 𒆰 zēru  
+𓂸 𓏏 𓏲 𓏏 𓂺 𓏥||semen, seed, progeny, poison, ill- will|susar@Persia! ⇔ essence Soße!
+𓂸 𓏏 𓏲 𓏏 𓂺 𓏥||semen|<!> սերմ serm serum Samen semiente σπέρμα sperma σπόρος spóros Spross spores
+
+
 Origin as always more complicated: spermium!  
 
 𓋴 Essence 𓂺	𓂹 Seed 𐀯𐀵 samen	𐀟𐀔 sperma Demeter 𐀡𐀴𐀛𐀊 Potnia 𓂺  
@@ -32,3 +41,5 @@ Origin as always more complicated: spermium!
 𓋴 𓍿 𓅱||sower|scaeven? sähen … ? / zaeræ الزّارع / ⇔ seed  
 𓍁 𓂋 𓏏||fruit, seed, (in sense of offspring, posterity)|fruit EN++ fur.ḫoe.t f'reut ⇔ Furche / fawaakih AR +- / acron ← hAcker.os  /  Acker.on  
 𓍁 𓏏 𓈒 𓏥||fruit, seed, (in sense of offspring, posterity)|  
+
+SÍG SI+G,𒋠,𒋠,𒋠,𒋠,silk / Zeug,wool,zeug 

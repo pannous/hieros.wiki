@@ -1,1 +1,13 @@
 [𓊖](𓊖)  
+[[𒌷]]  
+𒌫 [[UR]] : basic  basis  base  roots  limbs  cover  
+𒌫 ÚR [[river]] [[rhein]] RU [[𒊒]]  
+𒌳	UR2×U2 + BI  
+𒌬	UR2×A + ḪA  
+𒌭	UR2×A + NA  
+𒌮	UR2×AL  
+𒌯	UR2×ḪA  
+𒌰	UR2×NUN  
+𒌱	UR2×U2  
+𒌲	UR2×U2 + AŠ  
+𒌫𒀀	UR2×A (ligature not showing)  
