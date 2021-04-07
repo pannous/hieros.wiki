@@ -3,4 +3,4 @@
 [[𓅆]] Greif غَرْب ‎ḡrb غُرَاب‎ ḡurāb kolkrabe crow  
 [[𓅂]] [[Greif]][[Tier]]  
 
-unagga (musen) = garibu, 'raven'
+unagga (musen) = garibu, 'raven'  

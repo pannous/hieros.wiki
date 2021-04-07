@@ -1,4 +1,4 @@
-Semitic dialects Akkadian, Babylonian and Assyrian versus [[Sumerian]]
+Semitic dialects Akkadian, Babylonian and Assyrian versus [[Sumerian]]  
 
 https://en.wiktionary.org/wiki/Category:Cuneiform_block  
 https://en.m.wiktionary.org/wiki/Category:Sumerian_lemmas  
@@ -8,8 +8,8 @@ Just as the latin alphabet was not merely used to write the latin language, Akka
 
 The Akkadian syllabary and the Egyptian proto-[alphabet](Alphabet) converged to the first known true alphabet in [Ugaritic](Ugaritic) about 1400BC.  
 
-Sargon of Akkad (/ˈsɑːrɡɒn/; Akkadian: [[𒊬]][[𒊒]][[𒄀]] Šar-ru-gi),[3] also known as Sargon the Great,[4] was the first ruler of the Akkadian Empire, known for his conquests of the Sumerian city-states in the 24th to 23rd centuries BC
-Rimush (or Rimuš, [[𒌷]][[𒈬]][[𒍑]] Ri-mu-uš) was the second king of the Akkadian Empire. Hormuz?
+Sargon of Akkad (/ˈsɑːrɡɒn/; Akkadian: [[𒊬]][[𒊒]][[𒄀]] Šar-ru-gi),[3] also known as Sargon the Great,[4] was the first ruler of the Akkadian Empire, known for his conquests of the Sumerian city-states in the 24th to 23rd centuries BC  
+Rimush (or Rimuš, [[𒌷]][[𒈬]][[𒍑]] Ri-mu-uš) was the second king of the Akkadian Empire. Hormuz?  
 
 The Mesopotamian Sprachbund resulted in a mess! If you think you know the phonetic value of the simple sign 𒌋, test yourself on Akkadian words like  
 [𒌋𒅗](https://en.wiktionary.org/wiki/%F0%92%8C%8B%F0%92%85%97#Akkadian)  

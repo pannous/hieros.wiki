@@ -91,7 +91,7 @@ acha (rule) ⇨ sachem
 acra? ⇨ sacra  
 guitar ⇨ sagittarius ƒ  
 
-𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  ([[causative/always [[reverse]])
+𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  ([[causative/always [[reverse]])  
 
 ge-…  german prefix (Gesicht)  
 be-…  german prefix (Begriff)  

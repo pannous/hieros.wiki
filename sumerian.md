@@ -1,19 +1,19 @@
-The Semites designated the old language as the lisan sumeri, or language of [[Sumer]], and their own language as akkadü or [[Akkadian]]. 
+The Semites designated the old language as the lisan sumeri, or language of [[Sumer]], and their own language as akkadü or [[Akkadian]].  
 
 Sumerian ([[𒅴]]𒂠 EME.G̃IR15 "native tongue")  
 Sumerian (𒅴𒄀 EME.GI "Mouth of Sumer" 𓂋𓏤)  
-Sumerian (𒅴𒆪 EME.[[KU]] "pheme of [[Kur]]"  𒆪...𒂠 also with 2/3 middle strokes )
+Sumerian (𒅴𒆪 EME.[[KU]] "pheme of [[Kur]]"  𒆪...𒂠 also with 2/3 middle strokes )  
 
-𒅴 EME <> coeme? [[𓆎]] 𓏏 𓀀 𓁐 𓏥 Common copt = Egyptian language
+𒅴 EME ⇔ coeme? [[𓆎]] 𓏏 𓀀 𓁐 𓏥 Common copt = Egyptian language  
 
-![](https://share.icloud.com/photos/0UZ3WLRen699cc-Pxk82Fcv-g)
+![](https://share.icloud.com/photos/0UZ3WLRen699cc-Pxk82Fcv-g)  
 
-because of the multiple languages spoken in the reason of Sumer and Babylon there is much confusion in the reconstructed phonology of the signs.
+because of the multiple languages spoken in the reason of Sumer and Babylon there is much confusion in the reconstructed phonology of the signs.  
 
 
-The literature of the classical period may be divided into three classes, historical, commercial and religious. Documents of the third type are extremely rare in this period. If the Sumerians composed hynms, liturgies, epics and mythologies before 2500 B.C. none have survived.
+The literature of the classical period may be divided into three classes, historical, commercial and religious. Documents of the third type are extremely rare in this period. If the Sumerians composed hynms, liturgies, epics and mythologies before 2500 B.C. none have survived.  
 
-The semantic reading is often easier but sometimes also the phonetic one is cohesive and makes sense.
+The semantic reading is often easier but sometimes also the phonetic one is cohesive and makes sense.  
 
 [[𒋢]][[𒀀]] [[𒉡]][[𒌇]] [[𒈨]] [[𒂗]]  
 Cata nido me han  

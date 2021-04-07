@@ -1,4 +1,4 @@
-Egyptian Determinants are similar to Sumerian [[determinatives]]
+Egyptian Determinants are similar to Sumerian [[determinatives]]  
 
 Determinants parts of [Nouns](Nouns) which help disambiguation the [Alphabet](Alphabet)ical reading of a word.  
 

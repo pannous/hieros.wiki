@@ -1,1 +1,1 @@
-[[𒌦]] UN on Ones -unger -anger (people) < TANGENS [[𓌙]]
+[[𒌦]] UN on Ones -unger -anger (people) < TANGENS [[𓌙]]  

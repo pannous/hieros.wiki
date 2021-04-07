@@ -1,1 +1,1 @@
-[[𒅆]] eye Auge IGI
+[[𒅆]] eye Auge IGI  

@@ -1,1 +1,1 @@
-[[𒅴]] EME <> coeme?
+[[𒅴]] EME ⇔ coeme?  

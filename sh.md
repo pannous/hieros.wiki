@@ -48,7 +48,7 @@
 ŠI	|	[[𒅆]]  
 ŠID	|	[[𒋃]]  
 ŠIKA	|	[[𒆷]]  
-ŠIM	|	[[𒋆]]  | smell, scent, Soma
+ŠIM	|	[[𒋆]]  | smell, scent, Soma  
 ŠIN	|	[[𒊿]]  
 ŠINX	|	[[𒋋]]  
 ŠINIG	|	[[𒋒]]  

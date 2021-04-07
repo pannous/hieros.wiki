@@ -1,30 +1,30 @@
-Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akkadian).
+Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akkadian).  
 
- According to some data, the Sumerians are associated with the Hurrians and Urartians, and the Caucasus is considered their homeland.[26](https://scientificrussia.ru/articles/shumery-imeli-svjazi-na-kavkaze)[27](https://cdli.ucla.edu/pubs/cdlj/2014/cdlj2014_004.html)[28](https://unesdoc.unesco.org/ark:/48223/pf0000186004), coming via the [Samarra culture](https://en.wikipedia.org/wiki/Samarra_culture).
+ According to some data, the Sumerians are associated with the Hurrians and Urartians, and the Caucasus is considered their homeland.[26](https://scientificrussia.ru/articles/shumery-imeli-svjazi-na-kavkaze)[27](https://cdli.ucla.edu/pubs/cdlj/2014/cdlj2014_004.html)[28](https://unesdoc.unesco.org/ark:/48223/pf0000186004), coming via the [Samarra culture](https://en.wikipedia.org/wiki/Samarra_culture).  
 
-[[𒋗]][[𒈨]][[𒊒]]  Šumeru (Akkadian)  Hand of the Maru/Swamp/Reed
+[[𒋗]][[𒈨]][[𒊒]]  Šumeru (Akkadian)  Hand of the Maru/Swamp/Reed  
 [[𒅴]][[𒄀]] [[Sumerian]] eme.gi7   Pheme Gir 𓂋𓏤[[𒂠]]  
 
-[[𓌢]] 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר‎ [Šinʿar](china), and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.
+[[𓌢]] 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר‎ [Šinʿar](china), and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.  
 
 𓌢 𓎼 𓂋 𓈉  micro semantic: [Black/Silent](𓎼𓂋) [Twins/Brothers/Kin](𓌢)?  
-𓌢 𓎼 𓂋 𓈉  [Tigris](Tiger) [[𒄑]][[𒂞]]    
+𓌢 𓎼 𓂋 𓈉  [Tigris](Tiger) [[𒄑]][[𒂞]]  
 𓌢 𓎼 𓂋 𓈉  Sunger = Sumer  
 
-[[𒄑]] [[𒋗]][[𒌫]][[𒌋𒌋]]  ŠU.ÚR.[MÌN](2) = Euphrates <> Sumer ?
+[[𒄑]] [[𒋗]][[𒌫]][[𒌋𒌋]]  ŠU.ÚR.[MÌN](2) = Euphrates ⇔ Sumer ?  
 
-The geographical term mat.eme.KU, or land of the Sumerian language also occurs in the late period 
+The geographical term mat.eme.KU, or land of the Sumerian language also occurs in the late period  
 
-Kengir, the 'Country of the noble lords' (𒆠𒂗𒄀, k-en-gi(-r), lit. 'country' + 'lords' + 'noble')
+Kengir, the 'Country of the noble lords' (𒆠𒂗𒄀, k-en-gi(-r), lit. 'country' + 'lords' + 'noble')  
 
-𒂗𒄀 Engir Negro <> Egyptian Sngr=Sumer 
-𒊕[[𒈪]] saĝ-gíg  'head' + 'black' [[schwarz]]
+𒂗𒄀 Engir Negro ⇔ Egyptian Sngr=Sumer  
+𒊕[[𒈪]] saĝ-gíg  'head' + 'black' [[schwarz]]  
 
 [[𒆠]] [KIr](kur)  [[𒂗]] EN [[𒄀]] [GIrδ](ger)  / [[REed ]]  
 Land of Grass/Reed Enlil/Inri [𓊹](𓊹) God! [[𓇔]]  
 
-𒆠𒂗𒄀𒊏 Kingira = Kalama(all lands), Matu(land), irsitu(earth)
-𒆠𒂗𒄀𒊏 Khmer > Šumer 
+𒆠𒂗𒄀𒊏 Kingira = Kalama(all lands), Matu(land), irsitu(earth)  
+𒆠𒂗𒄀𒊏 Khmer > Šumer  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Samarra_bowl.jpg/340px-Samarra_bowl.jpg)  
 
@@ -41,7 +41,7 @@ Sa'Mariah?
 KI-EN-GI = Sumer 𒆠 KIr land + 𒂗 EN lord + 𒄀 GI {not gir15 see notes}  
 𒆠Sa 𒂗Sam/Ma 𒄀Re Sumer/Syria  
 N-GIr [Nagar](Nagar) the Black Headed  
-𒄀 Gir <> [[sir]] sharif (noble)
+𒄀 Gir ⇔ [[sir]] sharif (noble)  
 
 𒆠 country, lower 𓌨, down below 𓌨| determinative &ki; after place names | KI (gi5) [32379xxx!] = cosmic (under)world (cf ABZU) earth, land, place, ground, toward 𓇾 𓇾 𓂋 𓐍 𓏏 𓊖 𓏏 𓈉 𓏏 𓏤  
 
@@ -58,11 +58,11 @@ In sumerian the similar-sounding words "life" [til] and "arrow" [ti] were writte
 Todo: compare genders  
 [[𒅎]] Der Thor, der Sturm, der Ton  
 
-Most important cities:
-Kish northern, semitic since 3000BC(?)
-Nippur center of religion
-Akkad destroyed by [[Guti]]
-Ur,Uruk,Eridu south harbors 
+Most important cities:  
+Kish northern, semitic since 3000BC(?)  
+Nippur center of religion  
+Akkad destroyed by [[Guti]]  
+Ur,Uruk,Eridu south harbors  
 
-Lagash&Umma fighting
-[[Susa]] [[Elam]]ite partner/adversary
+Lagash&Umma fighting  
+[[Susa]] [[Elam]]ite partner/adversary  
