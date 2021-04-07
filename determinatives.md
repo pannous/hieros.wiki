@@ -12,8 +12,8 @@ The large order of fIies is determined by <~T num=zumbu.
 It may well be that the principIe of classification is two wings. Here were placed the various orders of bees.
 
 
-3. All poisonous insects including the rnost diverse orders 3 are classified as 4~ttt u{¡u, translated by ublu, 'spider " pUrSu'u
-'fIea', and insects, generalIy classified as vermin. See below under 4~ttf. lnsects of this class are wingless.
+3. All poisonous insects including the rnost diverse orders 3 are classified as ttt u{¡u, translated by ublu, 'spider " pUrSu'u
+'fIea', and insects, generalIy classified as vermin. See below under ttf. insects of this class are wingless.
 
 
 § 65. The deterrninatives for gender are nita{¡' male' :rr<T and sal 'female' 1i:-. 
