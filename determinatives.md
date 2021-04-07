@@ -26,3 +26,6 @@ Not only does the loan-word shew that the Sumerians pro- nounced this determinat
 
 
 su(r) < 𓆓𓎛𓂋𓄛 DER 𓎅 for objects made of leather; the original word usu> uzu, means 'flesh, body, skin " and it is c\lstomary to transcribe the deter- minative into Semitic by the word for ' skin " masku
+
+
+𒋆 SHIM / šim : smell, scent, aroma
