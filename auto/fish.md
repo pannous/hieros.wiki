@@ -1,4 +1,4 @@
-[[[𓆜]] [[𓆝]] Butt ƥüeđh fish: Butt@ƥoeđ beluga wale balık пулă балык بَلِقْ‎ balïq  
+[[𓆜]] [[𓆝]] Butt ƥüeđh fish: Butt@ƥoeđ beluga wale balık пулă балык بَلِقْ‎ balïq  
 𓃀 𓅱 𓏏 𓆜 𓏥  Butt
 𓃀 𓆛 𓅱 Barsch?
 
