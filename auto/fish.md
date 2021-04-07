@@ -1,15 +1,23 @@
 [[𓆜]] [[𓆝]] Butt ƥüeđh fish: Butt@ƥoeđ beluga wale balık пулă балык بَلِقْ‎ balïq  
-𓃀 𓅱 𓏏 𓆜 𓏥  
+𓃀 𓅱 𓏏 𓆜 𓏥  Butt
+𓃀 𓆛 𓅱 Barsch?
 
-𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 𓏥  Butt > Fische* fish fiththen +++ ENDE 𓃀 𓆛 𓅱  
+𓆑 𓏏 𓏏 𓅱||(pl.) fish|fiththen > Fische* 
+𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 𓏥  Butt fish  +++ ENDE 
 𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 < PottWal  
 
-𓊠 𓂝 𓏏 𓆛||fish  
+𓊠 𓂝 𓏏 𓆛||fish | [[𒄩]] cod 
+
+[[𒄫]] GIR~HA Gräte?
 
 תפיסה‎ tfisa catch (Fisch-)Fang [[𓅻]]  ⇔  
 𓐍 𓆑 𓂝 𓂬 𓏤||fist  
 𓐍 𓆑 𓂝 𓂬 𓏤||[[fetch]]  
 𓎡 𓆑 𓂝 𓂬||booty, captures  
+
+
+[[𒅋]] ? 
+KISIM_5 [[𒆨]] Phishim ,FISH vs 𒉏 NIM naum [[n]]armer
 
 <?>  
 𓎛 𓃀 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
