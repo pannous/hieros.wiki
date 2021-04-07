@@ -35,19 +35,3 @@ Egyptian [[Determinants]] are similar to Sumerian [[determinatives]]
 33. [[𒅎]] IM mud, clay <> mwater=rain  
 34. [[𒄰]] KAM quam 𒆛 quantity
 35. [[𒌌]] UL VL flower <> 𒋫 taur ≠ UL 𒌌 <> [[𒄢]] GUL/fool
-36. [[𒍼]] GIG sick(ness) < 𒈪 kako (black) plague    
-37. [[𒆠]] KI® [[kur]] country  
-38. [[𒁹]] DIŠ dash, dies:1
-39. [[𒈨𒌍]] MES mehrzahl 𓄟 <> [[menge]] 𓏪 𓏤𓏤𓏤 𓏼 𓏨   
-40. [[𒌆]] TÚG Tuch textile <> τόξε [[𒆪]] 𓌕
-41. [[𒍥]] ZID 𓈙𓇋𓆓𓏏𓈓 cjésta це́ста [[dough]] ≠ [[seed]] [[𒍣]]
-42. [[𒆪]] tukul > tochar 𓍱𓋴𓂋𓌕 𓌖𓂚𓉻 τόξε weapon [[𒆪]] ~ Tuch [[𒌆]]
-43. [[𒇻]] UDU goat/gut, LU lamm
-44. [[𒋠]] SÍG Zeug,silk… 
-45. [[𒊩]] šal sie prefix MUNUS Minna woman female   
-46. [[𒈫]] MIN 门 門 [[menge]] 𒋰 nhị 二 -er -rain [[dual]]  
-47. [[𒀀]]𒀭 AM Ien sein ana I [am/be](ambi)  
-48. [[𒀀]]𒇉 •iter 𓇋𓏏𓂋𓈘 [[water]] 
-49. [[𒉒]] ninda nān𓏏dough bread
-50. [[𒄩]] KU6 coy [[𒄩]] KUD cod 𓊠𓂝𓏏[[𓆛]] fish 
-51. [[𒍑]] -UŠ -ton **male** suffix vs [[𒊩]]- prefix 
