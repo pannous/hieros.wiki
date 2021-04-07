@@ -24,7 +24,7 @@ Egyptian [[Determinants]] are similar to Sumerian [[determinatives]]
 22. [[𒂁]] DUG [[jug]]
 23. [[𒌑]] Ú [[food]]
 24. [[𒂍]] hÉ [[𓉔]] Heim(home) 󴉅 Hain היכל هيكل haykal hall  
-25. [[𒇽]] LU leute 𓂋𓐍𓏏𓅚𓀀𓏥𓁐 人
+25. [[𒇽]] LU leute 𓂋𓐍𓏏𓅚𓀀𓏥𓁐 लोग log 人  
 26. [[𒊬]] ŚAR [[𓆷]] SA zart green agrar garden herbs shrubs [[𓆰]]   
 27. [[𒆳]] [[kur]]
 28. [[𒊺]] ŠE shekel cereal corn [[𓇡]][[𓇣]] seeds [[𓇗]][[𓌽]] <> 𒍣 3/seven/10 
