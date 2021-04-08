@@ -49,7 +49,7 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 42. [[𒆪]] tukul > tochar 𓍱𓋴𓂋𓌕 𓌖𓂚𓉻 τόξε weapon [[𒆪]] ⋍ Tuch [[𒌆]]  
 43. [[𒇻]] UDU goat/gut, LU lamm  
 44. [[𒋠]] SÍG Zeug,silk…  
-45. [[𒊩]] šal sie prefix MUNUS Minna woman female  
+45. [[𒊩]] šal sie ix:Ische prefix MUNUS Minna [fe](bu)**minine** woman female  
 46. [[𒈫]] MIN 门 門 [[menge]] 𒋰 nhị 二 -er -rain [[dual]]  
 47. [[𒀀]]𒀭 AM Ien sein ana I [am/be](ambi)  
 48. [[𒀀]]𒇉 •iter 𓇋𓏏𓂋𓈘 [[water]]  
