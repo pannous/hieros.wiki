@@ -15,7 +15,7 @@
 [Cosmos](cosmos)  
 [[Gothic]]  
 [[Akkadian]]  
-[[determinatives]]  
+[[determinatives/_edit]]  
 
 [Alphabet:](Alphabet)  [•](https://github.com/pannous/angle/wiki/)  
 
