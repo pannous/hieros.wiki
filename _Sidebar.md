@@ -13,9 +13,8 @@
 [Numbers](Numbers)  
 [Highlights](Highlights)  
 [Cosmos](cosmos)  
-
 [[Gothic]]  
-[[Akkadian]]  
+[[Akkadian]] [[determinatives]]  
 
 [Alphabet:](Alphabet)  [•](https://github.com/pannous/angle/wiki/)  
 
