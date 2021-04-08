@@ -1,7 +1,7 @@
 Egyptian [[Determinants]] are similar to Sumerian [[determinatives]]  
 
 Like in the revised view about the Egyptian equivalents, most if not all signs had a phonetic value ( optionally spoken), as evidenced by  
-𒎎 NA natron 𒉌𒌓𒈾
+𒎎 NA natron 𒉌𒌓[[𒈾]] nautic (salt => all kinds of stones)
 
 1. [[𒐀]] DIDLI Tüttel quelques some few ≠ total  
 2. [[𒋢]] KUŠ skin ŠU 𒆳𒊭𒀸 kur-sa-as skins …  
