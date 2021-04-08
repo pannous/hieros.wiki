@@ -1,4 +1,8 @@
-[𓇳](𓇳) *RA < Xander > Sandra > SunRay [𓇳](𓇳) Rai 日 ri4  
+[𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4  
+
+[[𒊓]]𒄴 (sa-aḫ) the god Saḫ SUN, •saⁿaḫ saʳaḫ identified with Šamaš:
+𒊓𒄠𒋢𒌝 śa-am-śu-um /śamśum/ Shamash sun
+𒊓𒄠𒋢𒌝 Shamash 𒀭𒌓 𐤔𐤌𐤔 šmš ܫܡܫܐ‎ šemša שֶׁמֶשׁ‎ šemeš شمس‎ šams 𐣴𐣬𐣴 š'meš
 
 [𓇳](𓇳)𒀭𒅆𒄿𒌑𒄿𒉌 Šiu̯ini = Shivini, Urartu Sun God  
 [𓇳](𓇳)Šimige, the Hurrian Sun God  
