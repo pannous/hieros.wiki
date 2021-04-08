@@ -14,6 +14,8 @@ Provocative reading:  suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [
 [𓃀](𓃀) Ein Bein (1 foot 1 podOn 1 podUs) on/as/us=1 eins  
 [𓂾](𓂾)[𓃀](𓃀) Beide Beine (2 poDi/feet) di=2  
 
+A lost dual form is related to the old plural suffix -er Haus => Häuser  child=>children  
+
 bi/du/tu [𓏏](𓏏)𓏏 as syllable for duality already was present in Egypt:  
 
 1 𓌠𓏤 bone (Har)poon𓌡 vs 𓌟𓏤 boin (binary) [𓃀](𓃀)[𓃀](𓃀) [𓄹](𓄹)[𓄻](𓄻)vs  
