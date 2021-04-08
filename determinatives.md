@@ -1,5 +1,7 @@
 Egyptian [[Determinants]] are similar to Sumerian [[determinatives]]  
 
+There exist two types of classes in the classification system of Ancient Egyptian that are not found in Sumerian: one classifying events generally realized as verbs, and a few very general and inclusive “abstract” classes.
+
 Like in the revised view about the Egyptian equivalents, most if not all signs had a phonetic value ( optionally spoken), as evidenced by  
 𒎎 NA natron 𒉌𒌓[[𒈾]] NA.UT natrium [nautic](𓈖) (salt => all kinds of [natural](nature) stones)
 
