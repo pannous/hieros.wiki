@@ -7,15 +7,15 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 2. [[𒋢]] KUŠ skin ŠU 𒆳𒊭𒀸 kur-sa-as skins …  
 3. [[𒀭]] Dingir Dei… 𓏏[[𓆇]] Thei… Gods…  
 4. [[𒌷]] URU Ort<orbit< [[𓊨]] [[Kur]]beith [[𓊖]] city  
-5. [[𒌚]] itu(d) zeit,tit,day ⇔ [[𒌓]] UD iteration -- month  
-6. [[𒄷]] HU,MUŠEN Huhn,Meisen,🎶… winged (birds)  
-7. [[𒄀]] GI segge 𓇓 [[𓇔]] reeds  
-8. [[𒃰]] GADA (flax/linen) 𓋮𓋳 [[garment]]  
+5. [[𒌚]] itu(d) zeit,tit,day,iteration ⇔ [[𒌓]] UD month  
+6. [[𒄷]] HU,MUŠEN Huhn,Meisen,🎶… winged birds/beetles...
+7. [[𒄀]] GI segge [[𓇓]] [[𓇔]] [[reed]]s  
+8. [[𒃰]] GADA (flax/linen) coat [[𓋮]]𓋳 [[garment]]  
 9. [[𒊓]] SA ∑ schar some…  
 10. [[𒃷]] aša/iku acker acre  
 11. [[𒊕]] SAG slave… ∑ 1. Schopf 2. Sache!  
 12. [[𒀯]]/[[𒋼]] MUL/TE multi 𓇼𓇽 zodiac,constellations…  
-13. [[𒍏]] URUD [[𒍐]] red-copper  
+13. [[𒍏]] URUD [[𒍐]] red-copper-[[rod]]  
 14. [[𒍜]] •VZU(sic) flesh  
 15. [[𒀲]] ANŠE onager > ansel Esel ass  
 16. [[𒁉]] KAŠ BI/DI (Kasten/Gersten) beer  
@@ -32,7 +32,8 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 27. [[𒆳]] [[kur]]  
 28. [[𒊺]] ŠE shekel cereal corn [[𓇡]][[𓇣]] seeds [[𓇗]][[𓌽]] ⇔ 𒍣 3/seven/10  
 29. [[𒀯]]/[[𒋼]] MUL/TE multi 𓇼𓇽 zodiac,constellations…  
-30. [[𒎁]][[𒁇]]/𒆉[[𒁇]] zabar≠silber 𒁇bar…za bronze bar (alwayse [[reverse]]) [[𒌓]]/[[𒄞]][[𒅗]][[𒁇]] ⇔ [[𒍏]][[𒍐]]  
+30. [[𒎁]][[𒁇]]/𒆉[[𒁇]] zabar≠silber 𒁇[[bar]]…za bronze bar (alwayse [[reverse]]) [[𒌓]]/[[𒄞]][[𒅗]][[𒁇]] ⇔ [[𒍏]][[𒍐]] [[𓅙]][[𓃀]][[𓏏]][[𓊌]]  
+
 31. [[𒄭]][[𒀀]] ḪI-a auch (aqua / alwayse [[reverse]])  
 32. [[𒉎]] TU ton ⇔ turn: wind  
 33. [[𒅎]] IM mud, clay ⇔ mwater=rain  
