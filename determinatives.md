@@ -58,3 +58,5 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 49. [[𒉒]] ninda nān𓏏dough bread  
 50. [[𒄩]] KU6 coy [[𒄩]] KUD cod 𓊠𓂝𓏏[[𓆛]] fish  
 51. [[𒍑]] -UŠ -ton **male** suffix vs [[𒊩]]- prefix  
+
+the akkadian loan gušūru is almost certainly derived from ǧeš-úr meaning something like “wooden base, basis” and demonstrates that in this case ǧeš- wood has the function of a pronounced(!) classifier, i.e. ‘wood’.
