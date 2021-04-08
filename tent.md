@@ -10,7 +10,7 @@
 𓆭𓅱𓉐 Häute <> 𓉗 huts 𓉔 𓄿 𓅱 𓏏 𓇲 𓏨  
 𓆭𓅱𓉐 تنبو‎ tanbu tent  
 [[𓆭]][[𓅓]]𓉐 ख़ैमा xaimā [[𓉔]] ກະໂຈມ ka chōm خَيْمَة‎ ḵayma Kammer 
-[[𓆭]][[𓅓]]𓉐 তামীঘৰা tamighora তম্বু tombu tent ++
+[[𓆭]][[𓅓]]𓉐 তামীঘৰা tamighora তম্বু tombu تنبو‎ tanbu tent ++
 [[𓆭]][[𓅓]]𓉐 tree.m.tor gEŠ.M
 𓆭𓅓𓅱𓉐 Š.M.W.tor Semit
 𓇋𓆭𓐝𓅱𓉐 al khEyma الخيمة ⇔ he'mu (tent) Q.E.D.
