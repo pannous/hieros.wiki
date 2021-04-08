@@ -4,10 +4,11 @@
 𓊃 𓈙 𓈙 𓅹||nest|cynesšos knossos / knosth ⇔ gneiss ⋍ kük-nester  
 𓊃𓈙𓏮𓅹 nest = zhnízdo    nestor ⇔ insel = Ei-Land / knostho⇔  
 𓊃 [[𓈙]]||nest|cynester !  
-𓈙 𓈙 𓅸||nest  
-𓈙 𓈙 𓉐||nest  
+𓈙 𓈙 𓅸||nest | 𓈙 = [[𒎎]] NA(Tᶥ) [[𒉌]][[𒌓]] NI+zT nît  
+𓈙 𓈙 𓉐||nest | petr(stone) :
+𓅸𓉐||nest|ბუდე Bude [[𓉐]] pesä আবাস abaś բույն buyn (nest)
 
-ⲙⲟϩ 	 	m. nest, brood of young, *MNəst  
+ⲙⲟϩ 	 	m. nest, brood of young, *MNəst <> Mose
 ⲙⲁϩⲟⲩⲁⲗ , ⲙⲁϩⲃⲁⲗ 	 m. nest, dove-cot, *MNest-o-Gal  
 ⲃⲏⲃ 	 	m. cave, hole, den, nest <<?  
 
