@@ -1,10 +1,11 @@
 [[𓂜]] [[𓈖]] [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦  
 
+Don < दरिया dariyān > [[Rhein]] 
 Don = PIE Water God @Damaskus?  
 Donau Don.Venus Danube [[𓋞]][[𓋟]] Don.Ister ♀ 𖧂 POON pons?  
 Dniester Don.Ister ♀  
 Donez Don.Assur Don.[[𓃘]][[𓃗]] 𓊃𓊃𓅓𓃗 **Ass Madiyan**@Pahlavi  
-Dnieper Don.Jupiter Don.[[𓃗]] Don.Ypr Дняпро  
+Dnieper [[𓃯]] Don.Jupiter Don.[[𓃗]] Don.Ypr Дняпро  
 Jordan (Old Don)  
 …  
 
