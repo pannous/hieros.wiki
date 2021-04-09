@@ -29,14 +29,14 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 22. [[𒂁]] DUG [[jug]]  
 23. [[𒌑]] Ú [[food]]  
 24. [[𒂍]] hÉ [[𓉔]] Heim(home) 󴉅 Hain היכל هيكل haykal hall  
-25. [[𒇽]] LU leute 𓂋𓐍𓏏𓅚𓀀𓏥𓁐 लोग log 人  
+25. [[𒇽]] LU legitime leute 𓂋𓐍𓏏𓅚𓀀𓏥𓁐 लोग log 人  
 26. [[𒊬]] ŚAR [[𓆷]] SA zart green agrar garden herbs shrubs [[𓆰]]  
 27. [[𒆳]] [[kur]]  
-28. [[𒊺]] ŠE shekel cereal corn [[𓇡]][[𓇣]] seeds [[𓇗]][[𓌽]] ⇔ 𒍣 3/seven/10  
+28. [[𒊺]] ŠE shekel [[𓇣]] cereal [[𓇡]] corn [[𓂋]] seeds [[𓇗]][[𓌽]] ⇔ 𒍣 3/seven/10  
 29. [[𒀯]]/[[𒋼]] MUL/TE multi 𓇼𓇽 zodiac,constellations…  
 30. [[𒎁]][[𒁇]]/𒆉[[𒁇]] zabar≠silber 𒁇[[bar]]…za bronze bar (alwayse [[reverse]]) [[𒌓]]/[[𒄞]][[𒅗]][[𒁇]] ⇔ [[𒍏]][[𒍐]] [[𓅙]][[𓃀]][[𓏏]][[𓊌]]  
 
-31. [[𒄭]][[𒀀]] ḪI-a auch (aqua / alwayse [[reverse]])  
+31. [[𒄭]][[𒀀]] ḪI-a 𓎛𓈖𓂝 auch  
 32. [[𒉎]] TU ton ⇔ turn: wind  
 33. [[𒅎]] IM mud, clay ⇔ mwater=rain  
 34. [[𒄰]] KAM quam 𒆛 quantity  
