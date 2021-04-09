@@ -1,8 +1,10 @@
-Grammatical suffixes 
--ta de (of,von)  
+Sumerian Grammatical suffixes 
+-ta de (des,of,von)  
+-da 
 -šú zu towards, with
 -šú accusative marker
--na in,on,von
+-na -ni [[nam]] implicit 𓆑 ihn, von ihm:
+-na in,on,von,into genitive and dative (šu-na in(to) his hand)
 -na.ra near nach onto to
 -ra ri ir = ara (go)
 -ra dative marker (MUN-ra der Frau)
@@ -22,6 +24,17 @@ Grammatical suffixes
 É mag.ni a = in her great temple
 É adda.na 𓉔 𓇋𓏏𓆑 house of his father
 
+mu lugal a
+in the name of the king
+
+šu-na
+into his hand
+
+gul-la-na = hadis  
+'in his joy'
+
+umun-e é-tur-a
+man of the sheepfold
 
 úr ri gig a 
 hour re nigh à
