@@ -10,10 +10,10 @@ ud- at the time (temporal ante)
 -da 𒁕 (dextra) idû => 𒀉 á arm, right hand à
 
 
-
+-šú [[𒋜]] su4 ~ 𒋗   ? 𒋙? 
 -šú accusative object marker: kur-Sú gul-gul-la the land he has destroyed
 -šú zu towards (sys syn)
--šú zu Fuß: with, by means of  𒋙? ~ ,𒋗 su4𒋜 ?  ma-su=onto me
+-šú zu Fuß: with, by means of   ma-su=onto me
 -šú ... zu (bis, upto, until)
 -šú -eš zu Tag, ud-de-es daily!
 -šú cause, as to, concerning;  (rare)
