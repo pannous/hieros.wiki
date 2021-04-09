@@ -1,3 +1,32 @@
+Grammatical suffixes 
+-ta de (of,von)  
+-šú zu towards, with
+-šú accusative marker
+-na in,on,von
+-na.ra near nach onto to
+-ra ri ir = ara (go)
+-ra dative marker (MUN-ra der Frau)
+-ra re à
+-a à at,in,into
+-a obligue case : locative, instrumental, dative and temporal
+-e •who subject marker nominative
+-e à object marker accusative
+-bi •of •which •be passive/object marker accusative
+-bi -y adverbial marker e.g. mag-bi mega ~ mag-šú
+-bi bin ina in
+-bi.šú (of)self
+-ba by then passim
+-bi.a by then
+
+É a ba-ši-in-tur Into the house he entered
+É mag.ni a = in her great temple
+É adda.na 𓉔 𓇋𓏏𓆑 house of his father
+
+
+úr ri gig a 
+hour re nigh à
+day and night
+
 Egyptian [[Determinants]] are similar to Sumerian [[determinatives]]  
 
 There exist two types of classes in the classification system of Ancient Egyptian that are not found in Sumerian: one classifying events generally realized as verbs, and a few very general and inclusive “abstract” classes.
