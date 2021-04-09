@@ -54,9 +54,9 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 45. [[𒊩]] šal sie ix:Ische prefix MUNUS Minna [fe](bu)**minine** woman female  
 46. [[𒈫]] MIN 门 門 [[menge]] 𒋰 nhị 二 -er -rain [[dual]]  
 47. [[𒀀]]𒀭 AM Ien sein ana I [am/be](ambi)  
-48. [[𒀀]]𒇉 •iter 𓇋𓏏𓂋𓈘 [[water]]  
+48. [[𒀀]][[𒇉]] •iter 𓇋𓏏𓂋𓈘 [[water]]  
 49. [[𒉒]] ninda nān𓏏dough bread  
-50. [[𒄩]] KU6 coy [[𒄩]] KUD cod 𓊠𓂝𓏏[[𓆛]] fish  
+50. [[𒄩]] KU6 coy [[𒄩]] KUD cod 𓊠𓂝𓏏[[𓆛]] fish suffix!  
 51. [[𒍑]] -UŠ -ton **male** suffix vs [[𒊩]]- prefix  
 
 [[𒋻]] SILA calla street ~ 𒐀
