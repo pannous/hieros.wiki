@@ -1,14 +1,32 @@
 Sumerian Grammatical suffixes 
--ta de (des,of,von)  
--da 
--šú zu towards, with
--šú accusative marker
+
+ud- at the time (temporal ante)
+
+-mu my  va name? BUT id-da-sú ba-an-sum-mu  into the river they shall throw him
+-zu thy
+-na -ni (ihn,den) obscure
+
+-ta de (des,of,von)  𒋫 TA? 𒋬 TA*? 𒂆 ṭa? 
+-da 𒁕 (dextra) idû => 𒀉 á arm, right hand à
+
+
+
+-šú accusative object marker: kur-Sú gul-gul-la the land he has destroyed
+-šú zu towards (sys syn)
+-šú zu Fuß: with, by means of  𒋙? ~ ,𒋗 su4𒋜 ?  ma-su=onto me
+-šú ... zu (bis, upto, until)
+-šú -eš zu Tag, ud-de-es daily!
+-šú cause, as to, concerning;  (rare)
+-eš adverbial marker -iš -aš in akkadian
+-eš adverbial marker -isch -os -ös eme.eš famous dug-gi-es = tábis, well. gal-li-es=rabís, greatly.
+
 -na -ni [[nam]] implicit 𓆑 ihn, von ihm:
 -na in,on,von,into genitive and dative (šu-na in(to) his hand)
 -na.ra near nach onto to
 -ra ri ir = ara (go)
 -ra dative marker (MUN-ra der Frau)
--ra re à
+-ra re à (akkadian ana ina)
+-aš with
 -a à at,in,into
 -a obligue case : locative, instrumental, dative and temporal
 -e •who subject marker nominative
@@ -19,6 +37,13 @@ Sumerian Grammatical suffixes
 -bi.šú (of)self
 -ba by then passim
 -bi.a by then
+-ge ?
+-šam ?
+
+A tendency to employ ra and da with persons and Sú and ta with things 
+
+**Objective** ra and SÚ often accommodate themselves to the preceding vowel becoming, ur, ir, er, ar, us, is, es, 
+as as the harmony of vowels may require. This application of the principle of vowel harmony has not affected the **subjective** postfixes da and ta!
 
 É a ba-ši-in-tur Into the house he entered
 É mag.ni a = in her great temple
@@ -27,11 +52,21 @@ Sumerian Grammatical suffixes
 mu lugal a
 in the name of the king
 
+zapag-zu-sú 
+at thy thunder
+
+uru- a-ni-sú 
+towards his city
+
 šu-na
 into his hand
 
+ud-subbana-sú
+at the time of (his) descent
+
 gul-la-na = hadis  
-'in his joy'
+'in his joy' 
+gladness
 
 umun-e é-tur-a
 man of the sheepfold
@@ -39,6 +74,22 @@ man of the sheepfold
 úr ri gig a 
 hour re nigh à
 day and night
+
+ud ul-li-a-as
+unto other days
+allos!
+ud-kur-su
+unto other days, in the future
+
+sag-ga-na-sú mi-ni-in-ili
+he lifts his head
+
+karra-as,
+ 'witb tbe knife',
+
+uru-zu u-di-zu ga-ni-lag-en,
+zur Ur, zu Video gehen wir!
+'unto the city, unto the spectacle let us go'
 
 Egyptian [[Determinants]] are similar to Sumerian [[determinatives]]  
 
