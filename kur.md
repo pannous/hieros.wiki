@@ -203,7 +203,8 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
 𒄭 gú ka good 口 kou 𓂋 knie! Ḫi (birku/DÙG,ṭābu 𒄭⇔𒁾)  
 𒄭 quadrad quad good 𒇻 goat  
 𒇻 goat 𒈧 𓃶 an+kur anKett [𓋹](𓋹) 𒈦 goad(sporn)  
-𒆪 ku, qú, tuš !!?<< trust  
+𒆪 ku, qú guerre tuš 
+[[𒃸]] KAR quay [[𒋼𒀀]]?  
 𒀪 GUD Gwδ cows [cattle](cattle)  
 𒊮 šag SHA circle  
 𒄮 SÙR kill?  
