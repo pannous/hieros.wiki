@@ -1,6 +1,6 @@
 [[𓉐]] Port > [[𓉧]] Beith [[𓁀]] Bett 𓃀 𓏏 𓈇 [[𓊅]] Baut > Hut [[𓉗]] [[𓉔]] 𓎛 𓏏 𓂝 𓆱 𓏤 = bed  
 
-[[𐎎]][[𐎉]][[𐎚]] mbeṭt Bett/[[Mat]]te מיטה מִטָּה‎
+[[𐎎]][[𐎉]][[𐎚]] mbeṭt Bett/[[Mat]]te מיטה מִטָּה‎  
 
 𓎛 𓈖 𓎡 𓏏 𓋳||bed| 𓎛night ᎦᏂᏟ ganitli Nacht…Tuch? NA2 [[𒈿]] [[nest]]?  
 
@@ -20,6 +20,6 @@
 
 𓅡 𓏤 𓂧 𓏏 𓏯 𓆰||bed (of gourds etc….)| ⋍ bed  
 
-ϭⲗⲟϫ ϭⲗⲟϭ Schlaf Schloß (sic)
+ϭⲗⲟϫ ϭⲗⲟϭ Schlaf Schloß (sic)  
 
 Bonus: karawat > 卧榻 wòtà  

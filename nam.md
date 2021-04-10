@@ -7,7 +7,7 @@ nam nämliche(s) : this
 
 [[𒉆]] nomen, nam as an abstract nomen/pronoun prefix attested in [[Georgian]] :  
 
-𒅅 GAL 𒆥 GUR ཟོརཝ zorw сърп sǎrp ураҡ uraq 𐌲𐌹𐌻𐌸𐌰 gilþa sickle:
+𒅅 GAL 𒆥 GUR ཟོརཝ zorw сърп sǎrp ураҡ uraq 𐌲𐌹𐌻𐌸𐌰 gilþa sickle:  
 ნამგალი [[nam]]gali (sickle) !!  
 
 𒉆 nam ⇔ [[nome]] / [[name]] [[numbers]] numero = sumero [[𒋗]][[𒈬]]  

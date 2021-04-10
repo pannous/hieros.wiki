@@ -1,1 +1,1 @@
-[[𓄚]] centaur center central ante inner
+[[𓄚]] centaur center central ante inner  

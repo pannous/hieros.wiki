@@ -1,6 +1,6 @@
 [[𓂜]] [[𓈖]] [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦  
 
-Don < दरिया dariyān > [[Rhein]] 
+Don < दरिया dariyān > [[Rhein]]  
 Don = PIE Water God @Damaskus?  
 Donau Don.Venus Danube [[𓋞]][[𓋟]] Don.Ister ♀ 𖧂 POON pons?  
 Dniester Don.Ister ♀  

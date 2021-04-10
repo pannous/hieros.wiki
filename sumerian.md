@@ -4,7 +4,7 @@ Sumerian ([[𒅴]]𒂠 EME.G̃IR15 "native tongue")
 Sumerian (𒅴𒄀 EME.GI "Mouth of Sumer" 𓂋𓏤)  
 Sumerian (𒅴𒆪 EME.[[KU]] "pheme of [[Kur]]"  𒆪...𒂠 also with 2/3 middle strokes )  
 
-𒅴 EME ⇔ coeme? [[𓆎]] 𓏏 𓀀 𓁐 𓏥 Common copt = Egyptian language <> Koine?
+𒅴 EME ⇔ coeme? [[𓆎]] 𓏏 𓀀 𓁐 𓏥 Common copt = Egyptian language ⇔ Koine?  
 
 ![](https://share.icloud.com/photos/0UZ3WLRen699cc-Pxk82Fcv-g)  
 
@@ -25,217 +25,217 @@ I don't have a cat.
 
 Notably in [[Sumerian]] the micro etymology of compound characters reads [right to left](reverse), even though the general reading direction is the opposite! Of the many examples here are some:  
 
-#Sumerian Grammar
+#Sumerian Grammar  
 
 
-### dual 
-Suffix -esses aš-aš easily confounded with the sign HAL2.
-[[𒐀]] DIDLI [[dual]] Tüttel  1 Haus =>2 Häuser
-(both [[being]])
+### dual  
+Suffix -esses aš-aš easily confounded with the sign HAL2.  
+[[𒐀]] DIDLI [[dual]] Tüttel  1 Haus =>2 Häuser  
+(both [[being]])  
 
-𒐀 indicates the plural in 
-as-me ás-ás=samsati, 'sun disks ". 
+𒐀 indicates the plural in  
+as-me ás-ás=samsati, 'sun disks ".  
 
 𒐀 aš-aš => [[𐎀]] Ugaritic letter ᵖALPA > ᶠalpha [[α]]  
-𒐀 => [[𐎀]] plural -ae -e -i
+𒐀 => [[𐎀]] plural -ae -e -i  
 
-The Semitic scribes indicate the dual by [[𒈫]] [[min]], the ordinary word for [[two]] but this method does not appear to be Sumerian. su-min:'two hands'; igi-min:'two eyes'
+The Semitic scribes indicate the dual by [[𒈫]] [[min]], the ordinary word for [[two]] but this method does not appear to be Sumerian. su-min:'two hands'; igi-min:'two eyes'  
 
-### plural
+### plural  
 
-usually by suffix -ni.ni -ne (straße => Straßen) or -me
+usually by suffix -ni.ni -ne (straße => Straßen) or -me  
 
-The plural suffix is identical with the possessive pl. suffix '**ene**' 'their'; to avoid confusion the language generally employs bi-ne for the possessive suffix.
+The plural suffix is identical with the possessive pl. suffix '**ene**' 'their'; to avoid confusion the language generally employs bi-ne for the possessive suffix.  
 
-e dingir-e-ne-ge
-house of the gods
- 
--ga.a 𒐼𒀀? menge "multiple" ! 𒃻𒀀 <> Schar
+e dingir-e-ne-ge  
+house of the gods  
 
-The plural es, as, us employed only with verbs, was attached to the definite pl. me giving rise to a new inflection me-es by the Semitic scribes
+-ga.a 𒐼𒀀? menge "multiple" ! 𒃻𒀀 ⇔ Schar  
 
-This (mes) plural inflection of nouns is probably not identical with mes=sunu, 'they (are)', 
-i. e., the pl. of the verb [[𒈨]] 'me': I am / to be.  Me sam : wir sind
-   
+The plural es, as, us employed only with verbs, was attached to the definite pl. me giving rise to a new inflection me-es by the Semitic scribes  
 
-Persons and objects after numerals have no inflection for number.
-600 lu·[[nim]]-(ki) = '600 [[Elam]]ites'. 
-5 [gar](𒃻) = 5 biscuits (gare Kuchen 𒅥 cake®) اغروم‎ aḡrum 𒃻 akalu 
+This (mes) plural inflection of nouns is probably not identical with mes=sunu, 'they (are)',  
+i. e., the pl. of the verb [[𒈨]] 'me': I am / to be.  Me sam : wir sind  
 
-### doubling
+
+Persons and objects after numerals have no inflection for number.  
+600 lu·[[nim]]-(ki) = '600 [[Elam]]ites'.  
+5 [gar](𒃻) = 5 biscuits (gare Kuchen 𒅥 cake®) اغروم‎ aḡrum 𒃻 akalu  
+
+### doubling  
 The primitive method of indicating the plural seems to have been the cumberous process of doubling the word.  
 Few traces of this ancient phenomenon remain.  
 
 qud-tür-tür,' the little oxen'  
-mada mada, 'lands',
-nig-aga-aga-da = ipseiu, 'deeds', 
-niq-aga-aga-bi, 'his deeds',
-na-gal-gal,' great smootbed stones
-umun kur-kür-ra, 'lord of lands',
-dumu-dumu-ne, 'children 
+mada mada, 'lands',  
+nig-aga-aga-da = ipseiu, 'deeds',  
+niq-aga-aga-bi, 'his deeds',  
+na-gal-gal,' great smootbed stones  
+umun kur-kür-ra, 'lord of lands',  
+dumu-dumu-ne, 'children  
 
 
-## Determinatives
+## Determinatives  
 Egyptian [[Determinants]] are similar to Sumerian [[determinatives]]  
 
-## Suffixes 
-Sumerian Grammatical suffixes 
+## Suffixes  
+Sumerian Grammatical suffixes  
 
-ud- at the time (temporal ante)
-ud...ta from the days/time
+ud- at the time (temporal ante)  
+ud...ta from the days/time  
 
--mu my  va name? BUT id-da-sú ba-an-sum-mu  into the river they shall throw him
--zu thy
--na -ni -bi (ihn,den, his) obscure
--ne -me plural
--
--ene 'their  -bi (von)
+-mu my  va name? BUT id-da-sú ba-an-sum-mu  into the river they shall throw him  
+-zu thy  
+-na -ni -bi (ihn,den, his) obscure  
+-ne -me plural  
+-  
+-ene 'their  -bi (von)  
 
--dé
+-dé  
 -ta de (des,of,von)  𒋫 TA? 𒋬 TA*? 𒂆 ṭa?  
--ta de : ud...ta from the days/time
--ta de from / with vs
--ta to towards unto ~
--ta at the time (ud-bi-ta = ud-ba de shihou) 
--da at locative  e-mu-da in my temple
--da 𒁕 (dextra) idû => 𒀉 á arm, right hand à
--da to •hända anda ante with beside s.o.
--da anda-ne = itti-šu eda-ene with them
--da κᾰτᾰ́ 𓐍 𓏏 𓆑 with, as well as, corresponding to
--da κᾰτᾰ́ under the hands(qat) of <> 𓐍 𓂋 care
+-ta de : ud...ta from the days/time  
+-ta de from / with vs  
+-ta to towards unto ⋍  
+-ta at the time (ud-bi-ta = ud-ba de shihou)  
+-da at locative  e-mu-da in my temple  
+-da 𒁕 (dextra) idû => 𒀉 á arm, right hand à  
+-da to •hända anda ante with beside s.o.  
+-da anda-ne = itti-šu eda-ene with them  
+-da κᾰτᾰ́ 𓐍 𓏏 𓆑 with, as well as, corresponding to  
+-da κᾰτᾰ́ under the hands(qat) of ⇔ 𓐍 𓂋 care  
 
-dúg- mu mu-lu-da an-da-ab-di-e, 
-'my word one shall repeat for me among men " II R. 8 a 29 f. 
+dúg- mu mu-lu-da an-da-ab-di-e,  
+'my word one shall repeat for me among men " II R. 8 a 29 f.  
 
-za-da a-ba-a in-na-bal-e, 
-'who shall make war with thee' 
+za-da a-ba-a in-na-bal-e,  
+'who shall make war with thee'  
 
-ⲛⲧⲉⲛ-   hear at hand of,from
-ϣⲉⲡⲧⲟⲧ⳼          grasp hand (ingreeting)
-ⲥⲁⲧⲟⲧ⳼   prep. out of hand, forthwith
-ⲉⲧⲉⲛ- , ⲉⲧⲟⲧ⳼ , ⲉⲧⲉⲛⲑⲏⲛⲟⲩ        prep. tohand of, to
-ⲛⲧⲉⲛ- , ⲛⲧⲉ-     prep. in, by hand of, by,with, beside, from; with for; through,because of, from, away from; to
-ϧⲁⲧⲉⲛ-   prep. under the hand ofbeside, with
-ϩⲓⲧⲉⲛ-   prep. by hand of, through, by,from
- ϧⲉⲛ-    by, with right hand
-ϩⲱ⳼             pron. of emphasis or contrastself, also, for (+pron.) part; but, on theother hand
+ⲛⲧⲉⲛ-   hear at hand of,from  
+ϣⲉⲡⲧⲟⲧ⳼          grasp hand (ingreeting)  
+ⲥⲁⲧⲟⲧ⳼   prep. out of hand, forthwith  
+ⲉⲧⲉⲛ- , ⲉⲧⲟⲧ⳼ , ⲉⲧⲉⲛⲑⲏⲛⲟⲩ        prep. tohand of, to  
+ⲛⲧⲉⲛ- , ⲛⲧⲉ-     prep. in, by hand of, by,with, beside, from; with for; through,because of, from, away from; to  
+ϧⲁⲧⲉⲛ-   prep. under the hand ofbeside, with  
+ϩⲓⲧⲉⲛ-   prep. by hand of, through, by,from  
+ ϧⲉⲛ-    by, with right hand  
+ϩⲱ⳼             pron. of emphasis or contrastself, also, for (+pron.) part; but, on theother hand  
 
 
--šú [[𒋜]] su4 ~ 𒋗   ? 𒋙? 
--šú accusative object marker: kur-Sú gul-gul-la the land he has destroyed
--šú zu towards (sys syn)
--šú zu Fuß: with, by means of   ma-su=onto me
--šú ... zu (bis, upto, until)
--šú -eš zu Tag, ud-de-es daily!
--šú cause, as to, concerning;  (rare)
--eš adverbial marker -iš -aš in akkadian
--eš adverbial marker -isch -os -ös eme.eš famous dug-gi-es = tábis, well. gal-li-es=rabís, greatly.
+-šú [[𒋜]] su4 ⋍ 𒋗   ? 𒋙?  
+-šú accusative object marker: kur-Sú gul-gul-la the land he has destroyed  
+-šú zu towards (sys syn)  
+-šú zu Fuß: with, by means of   ma-su=onto me  
+-šú ... zu (bis, upto, until)  
+-šú -eš zu Tag, ud-de-es daily!  
+-šú cause, as to, concerning;  (rare)  
+-eš adverbial marker -iš -aš in akkadian  
+-eš adverbial marker -isch -os -ös eme.eš famous dug-gi-es = tábis, well. gal-li-es=rabís, greatly.  
 
--na -ni -bi [[nam]] implicit 𓆑 ihn, von ihm:
--na in,on,von,into genitive and dative (šu-na in(to) his hand)
--na.ra near nach onto to
--ra ri ir = ara (go)
--ra dative marker (MUN-ra der Frau)
--ra re à (akkadian ana ina)
--aš with
--a à at,in,into
--a obligue case : locative, instrumental, dative and temporal
--e •who subject marker nominative
--e à object marker accusative
--bi •of •which •be passive/object marker accusative
--bi -y adverbial marker e.g. mag-bi mega ~ mag-šú
--bi bin ina in
--bi.šú (of)self
--ba by then passim
--bi.a by then
--ge ?
--šam ?
+-na -ni -bi [[nam]] implicit 𓆑 ihn, von ihm:  
+-na in,on,von,into genitive and dative (šu-na in(to) his hand)  
+-na.ra near nach onto to  
+-ra ri ir = ara (go)  
+-ra dative marker (MUN-ra der Frau)  
+-ra re à (akkadian ana ina)  
+-aš with  
+-a à at,in,into  
+-a obligue case : locative, instrumental, dative and temporal  
+-e •who subject marker nominative  
+-e à object marker accusative  
+-bi •of •which •be passive/object marker accusative  
+-bi -y adverbial marker e.g. mag-bi mega ⋍ mag-šú  
+-bi bin ina in  
+-bi.šú (of)self  
+-ba by then passim  
+-bi.a by then  
+-ge ?  
+-šam ?  
 
-A tendency to employ ra and da with persons and Sú and ta with things 
+A tendency to employ ra and da with persons and Sú and ta with things  
 
-**Objective** ra and SÚ often accommodate themselves to the preceding vowel becoming, ur, ir, er, ar, us, is, es, 
-as as the harmony of vowels may require. This application of the principle of vowel harmony has not affected the **subjective** postfixes da and ta!
+**Objective** ra and SÚ often accommodate themselves to the preceding vowel becoming, ur, ir, er, ar, us, is, es,  
+as as the harmony of vowels may require. This application of the principle of vowel harmony has not affected the **subjective** postfixes da and ta!  
 
-É a ba-ši-in-tur Into the house he entered
-É mag.ni a = in her great temple
-É adda.na 𓉔 𓇋𓏏𓆑 house of his father
+É a ba-ši-in-tur Into the house he entered  
+É mag.ni a = in her great temple  
+É adda.na 𓉔 𓇋𓏏𓆑 house of his father  
 
-mu lugal a
-in the name of the king
+mu lugal a  
+in the name of the king  
 
-zapag-zu-sú 
-at thy thunder
+zapag-zu-sú  
+at thy thunder  
 
-uru- a-ni-sú 
-towards his city
+uru- a-ni-sú  
+towards his city  
 
-šu-na
-into his hand
+šu-na  
+into his hand  
 
-ud-subbana-sú
-at the time of (his) descent
+ud-subbana-sú  
+at the time of (his) descent  
 
 gul-la-na = hadis  
-'in his joy' 
-gladness
+'in his joy'  
+gladness  
 
-umun-e é-tur-a
-man of the sheepfold
+umun-e é-tur-a  
+man of the sheepfold  
 
-úr ri gig a 
-hour re nigh à
-day and night
+úr ri gig a  
+hour re nigh à  
+day and night  
 
-ud ul-li-a-as
-unto other days
-allos!
-ud-kur-su
-unto other days, in the future
+ud ul-li-a-as  
+unto other days  
+allos!  
+ud-kur-su  
+unto other days, in the future  
 
-sag-ga-na-sú mi-ni-in-ili
-he lifts his head
+sag-ga-na-sú mi-ni-in-ili  
+he lifts his head  
 
-igi-ni-šú before her (face)
+igi-ni-šú before her (face)  
 
-igi-šú before
-igi-ra before s.o.
+igi-šú before  
+igi-ra before s.o.  
 
-ki-bi-ra = eli sasu, 'unto him',
+ki-bi-ra = eli sasu, 'unto him',  
 
-ki-ta
-at the side of
-from 
-beside
+ki-ta  
+at the side of  
+from  
+beside  
 
-da-ta, 'from the hand " 'from beside', 'from'. datum!
+da-ta, 'from the hand " 'from beside', 'from'. datum!  
 
-bar-ta, and bar-Sú=ana arki, ina arki, 'behind',
+bar-ta, and bar-Sú=ana arki, ina arki, 'behind',  
 
-mu-sú, 'for the name of', 'for the sake of',
-mu ... dé(da)
-sag ... sú
-su ... ta, 'from the hand of',
+mu-sú, 'for the name of', 'for the sake of',  
+mu ... dé(da)  
+sag ... sú  
+su ... ta, 'from the hand of',  
 
-uru-ni-ta, 'from his city',
- lugal-ni-ir, , for his king',
+uru-ni-ta, 'from his city',  
+ lugal-ni-ir, , for his king',  
 
-karra-as,
- 'witb tbe knife',
+karra-as,  
+ 'witb tbe knife',  
 
-uru-zu u-di-zu ga-ni-lag-en,
-zur Ur, zu Video gehen wir!
-'unto the city, unto the spectacle let us go'
+uru-zu u-di-zu ga-ni-lag-en,  
+zur Ur, zu Video gehen wir!  
+'unto the city, unto the spectacle let us go'  
 
-á-zu-ta á nu mu-un-da-di, 
-with thy strength(arm) no strength is compared',
+á-zu-ta á nu mu-un-da-di,  
+with thy strength(arm) no strength is compared',  
 
-su-mu-ta su di-a nu ma-al, 
-'with my hand no hand is comparable', 
+su-mu-ta su di-a nu ma-al,  
+'with my hand no hand is comparable',  
 
- is higher than the temples of tbe foreign lands'. Gud. Sto I 3, 2 :
+ is higher than the temples of tbe foreign lands'. Gud. Sto I 3, 2 :  
 
- kur-a-ta il-la,
- 'more magnificent(high) than the foreign lands', 
+ kur-a-ta il-la,  
+ 'more magnificent(high) than the foreign lands',  
 
 
 YA 𒅀 = Y+A [[𒄿]]+[[𒀀]] < MY  𒀀 mu 𒄿 y  
