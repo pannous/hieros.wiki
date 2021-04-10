@@ -190,42 +190,43 @@ grēot grit geos:earth! great گت‎ (gat) gede  كَبِير‎ kabīr
 gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγάλος mega मह maha mare malaki  
  ⇨ large larga largus lard lardum laetus (fat) улуг (ulug) vs büyük = big biga=god  
 
-𒆳 KUR land  
-𒆠 KI kurth 𒆠𒁴 (k)earth ⇔ kerker 𓊻 netherworld qvter:terra [𓇾](𓇾)  
-𒆠 kUR/KIr  𒌵𒆠 Urkidu akkadû uruki iraq  
-𒆠 (k)UR n+ur=𒈾 naur vs [𓏌](𓏌) [𓊖](𓊖)  
-𒊭 KAR/ša 𓊖 𒌷𒄩𒀜𒌅𒊭 Ḫattuša = HattiKar Attica  
-𒊮 cœur še ŠÀ [heart](heart) center  
-𒃼 Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigugar=Tigris  
-𒃼 Gar 𒀀𒃼 (a[gar](kur)) [A.GAR3] **Acker**: field, meadow ; Alternative form 𒅊 A Gar > gal 𒃲  
-𒆸 *Berg / *Gebail : 𒆸 GaB 𒆸 uPQu block *PAQ 𒇇 bock (ewe) book?  
-♁ Georbith Geos Geese [𓅬](𓅬) [Ge](https://en.wikipedia.org/wiki/Geb)b  
-𒄭 gú ka good 口 kou 𓂋 knie! Ḫi (birku/DÙG,ṭābu 𒄭⇔𒁾)  
-𒄭 quadrad quad good 𒇻 goat  
-𒇻 goat 𒈧 𓃶 an+kur anKett [𓋹](𓋹) 𒈦 goad(sporn)  
-𒆪 ku, qú guerre tuš 
-[[𒃸]] KAR quay [[𒋼𒀀]]?  
-𒀪 GUD Gwδ cows [cattle](cattle)  
-𒊮 šag SHA circle  
-𒄮 SÙR kill?  
-𒄯 same similar 1  
-𒄯 kursan slave  ⇔ Kerker = Kur ⇔ court  
-𒊹 šar ŠÁRA schwarz [𒈪](𒈪)  𒅎 šāru:wind/clay/im.  
+[[𒆳]] KUR land  
+[[𒆠]] KI kurth 𒆠𒁴 (k)earth ⇔ kerker 𓊻 netherworld qvter:terra [𓇾](𓇾)  
+[[𒆠]] kUR/KIr  𒌵𒆠 Urkidu akkadû uruki iraq  
+[[𒆠]] (k)UR n+ur=𒈾 naur vs [𓏌](𓏌) [𓊖](𓊖)  
+[[𒊭]] KAR/ša 𓊖 𒌷𒄩𒀜𒌅𒊭 Ḫattuša = HattiKar Attica  
+[[𒊮]] cœur še ŠÀ [heart](heart) center  
+[[𒃼]] Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigris  
+[[𒃼]] Gar 𒀀𒃼 (a[gar](kur)) [A.GAR3] **Acker** = 𒅊 A Gar > gal 𒃲  
+[[𒆸]] *Berg / *Gebail : 𒆸 GaB 𒆸 uPQu block *PAQ 𒇇 bock (ewe) book?  
+[[♁]] Georbith Geos Geese [𓅬](𓅬) [Ge](https://en.wikipedia.org/wiki/Geb)b  
+[[𒄭]] gú ka good 口 kou 𓂋 knie! Ḫi (birku/DÙG,ṭābu 𒄭⇔𒁾)  
+[[𒄭]] gúnu [[gon]] knee  
+[[𒄭]] karo quadrad quad good 𒇻 goat    
+[[𒇻]] goat 𒈧 𓃶 an+kur anKett [𓋹](𓋹) 𒈦 goad(sporn)  
+[[𒆪]] ku, qú guerre tuš τόξε 🗡 
+[[𒃸]] KAR quay 𒋼𒀀?  
+[[𒀪]] GUD Gwδ cows [cattle](cattle)  
+[[𒊮]] šag SHA circle  
+[[𒄮]] SÙR kill?  
+[[𒄯]] same similar 1  
+[[𒄯]] kursan slave  ⇔ Kerker = Kur ⇔ court  
+[[𒊹]] šar ŠÁRA schwarz [𒈪](𒈪)  𒅎 šāru:wind/clay/im.  
 [𓈉](𓈉)𓈊 ⋍ land [𓌨](𓌨) Kuras 𐎘𐎍𐎘 Circ 4/3 𒆳 Third Terra [𓇾](𓇾)  
 [𓉗](𓉗) quarters quartier qhats hut  
 [𓈎](𓈎) cairns 𓈎𓄿𓅱𓀠 quer grow groß … 𓋴𓂋[𓃱](𓃱) giraffe   [𓈎](𓈎) ⇔ 口 kou  
-𓊎 cairns 𓈎 𓄿 𓅱 𓏘  high ground  
-𓊎 Ziggurat 𓈎 𓄿 𓇋 𓇋 𓊎 cairns 𓊎@Cairo  𓈎𓄿𓅱𓀠 qaHiro ⇔ High & Hiero Highlik(e)  
-𒍝 KurTa? 𓎡𓍿𓏏 : ZA 𒍝 thy zain : your/ta  
-𒆸 GUR4 (KUR4) groß great 𓋴𓂋[𓃱](𓃱)  𓈎𓄿𓅱𓀠   gir8 (kir3)  
-𒋛 horn (sé=ZI,sú=ZU šu) corner keras *keron! 𒋛 𒋝  
-𒌵 URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu ⇔ 𒃻 šá  city!  
-𒃲 *Gur [𓅨](𓅨) Gul ⇔ 𒐼 Šar ⇔ 𒆳 KÚR ⇔ 𒃼 Gar  
-𒌷 Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters Γ𒂅𒂆 Gammas  
-𒂡 KESH/KEŠ_𒆟 Kreuz! 𓋹 ancearth 𒀭𒆠𒁴 𓃶  
-𒍏 urud Erz (pures) քար kʿar chert kʰɑɾ(z) Quartz stone !!  
-𒊬 SAR garden / scribe  
-𒆸 [GUR](gur)4 (KUR4) (BIG|GAP!!)  𒆼 Gar HA …  
+[[𓊎]] cairns 𓈎 𓄿 𓅱 𓏘  high ground  
+[[𓊎]] Ziggurat 𓈎 𓄿 𓇋 𓇋 𓊎 cairns 𓊎@Cairo  𓈎𓄿𓅱𓀠 qaHiro ⇔ High & Hiero Highlik(e)  
+[[𒍝]] KurTa? 𓎡𓍿𓏏 : ZA 𒍝 thy zain : your/ta  
+[[𒆸]] GUR4 (KUR4) groß great 𓋴𓂋[𓃱](𓃱)  𓈎𓄿𓅱𓀠   gir8 (kir3)  
+[[𒋛]] horn (sé=ZI,sú=ZU šu) corner keras *keron! 𒋛 𒋝  
+[[𒌵]] URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu ⇔ 𒃻 šá  city!  
+[[𒃲]] *Gur [𓅨](𓅨) Gul ⇔ 𒐼 Šar ⇔ 𒆳 KÚR ⇔ 𒃼 Gar  
+[[𒌷]] Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters Γ𒂅𒂆 Gammas  
+[[𒂡]] KESH/KEŠ_𒆟 Kreuz! 𓋹 ancearth 𒀭𒆠𒁴 𓃶  
+[[𒍏]] urud Erz (pures) քար kʿar chert kʰɑɾ(z) Quartz stone !!  
+[[𒊬]] SAR garden / scribe  
+[[𒆸]] [GUR](gur)4 (KUR4) (BIG|GAP!!)  𒆼 Gar HA …  
 𒆸𒆹𒆺𒆻𒆼𒆽𒆾𒆿𒇀𒇁𒇂𒇃𒇄𒇅𒇆𒇇𒇈𒇉𒇊𒇋𒇌𒇍𒇎𒇏𒇐𒇑𒇒𒇓𒇔𒇕𒇖𒇗𒇘𒇙𒇚𒇛𒇜𒇝𒇞𒇟𒇠𒇡𒇢𒇣𒇤𒇥𒇦𒇧𒇨𒇩𒇪  
 
 𐎣𐎠𐎼 Kurgan ⇨ Kurg Krieg Guerre (k-a-r /kāra/, “army”) Heer Caravan … [ker](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ker-)  κοίρανος 𓐍𓂋𓊤𓇋𓇋𓏏𓀜 (k)war … chariot  
