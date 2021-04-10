@@ -4,7 +4,7 @@ Sumerian ([[𒅴]]𒂠 EME.G̃IR15 "native tongue")
 Sumerian (𒅴𒄀 EME.GI "Mouth of Sumer" 𓂋𓏤)  
 Sumerian (𒅴𒆪 EME.[[KU]] "pheme of [[Kur]]"  𒆪...𒂠 also with 2/3 middle strokes )  
 
-𒅴 EME ⇔ coeme? [[𓆎]] 𓏏 𓀀 𓁐 𓏥 Common copt = Egyptian language ⇔ Koine?  
+𒅴 EME ⇔ coeme? [[𓆎]] 𓏏 𓀀 𓁐 𓏥 Common copt = Egyptian language ⇔ oecumene / Koine?  
 
 ![](https://share.icloud.com/photos/0UZ3WLRen699cc-Pxk82Fcv-g)  
 
@@ -41,11 +41,38 @@ We see some overlap with 2nd person kyou [[𓎡]] / [[𓍿]] thy <> [[de]]
 gig-ù-na-ge
 In the hight of the Night
 
+Nam.lugal kalama.ge
+lordship of all the lands
+
+[giš]dúr-gar-mag nam-nin-ka-ni
+the great throne of her ladyship 
+?
+
+When the antecedent is neither the construct nor the genitive, the suffix may precede or follow. 
+
+é uru girsu-(ki)-ka-ni, 'the temple of her city Girsu'
+é-usbar-ra-na-ka, 'from the house of his kinsmen'
+bár bara-ge-ene, 'occupants of the chapel' [[𒉈]][[𒁈]]?
+dingir an-na an-ki-ge-e-ne, 'Lofty gods of heaven and earth'  
+gú-gal dingir-ri-e-ne-ge, 'great [gúgal](https://www.google.com/search?q=g%C3%BAgal) of the gods'  
+gud-dingir-rí-ne-ge,' the oxen of the gods'  
+umun kur-kur-ra-ge nigin-u, 'Oh lord of the lands repent'
+mulu azag-zu-ge-ne, 'their lord of wisdom (lives not)'
 
 ### possessive
 
 dam lugal.ge
 Dame des Regentens
+
+### oblique genitive
+ka (qua,que,com) has not only the force of uniting two nouns in the genitive relation but the various adverbial notions attacbed to the status obliquus are also expressed by it, the case ending a being transferred to the particle ka. 
+
+dúg d.ningirsu-ka
+talk de* Ningirsu qua
+by the command of Ningirsu 
+
+kar nibru-(ki)-ka
+at the quay of Nippur  [[𒃸]] [[𒋼𒀀]]?
 
 ### dual  
 Suffix -esses aš-aš easily confounded with the sign HAL2.  
