@@ -27,6 +27,25 @@ Notably in [[Sumerian]] the micro etymology of compound characters reads [right 
 
 #Sumerian Grammar  
 
+## Genitive 
+
+-GE 𒄀 𒆤 𒈪 𒀺 𒀹 (rectus)
+-KA 𒅗 𒆍  (obliquus)
+-क -que -𓆑 -כ c/k/q = क -כ ~ c ~ с = s -ש š ~ -'s [[se] ~ δe <> [[de]]
+
+á zid da lugal zag ge
+at the side of thy regal king.
+
+We see some overlap with 2nd person kyou [[𓎡]] / [[𓍿]] thy <> [[de]]
+
+gig-ù-na-ge
+In the hight of the Night
+
+
+### possessive
+
+dam lugal.ge
+Dame des Regentens
 
 ### dual  
 Suffix -esses aš-aš easily confounded with the sign HAL2.  
