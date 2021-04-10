@@ -1,13 +1,43 @@
 Sumerian Grammatical suffixes 
 
 ud- at the time (temporal ante)
+ud...ta from the days/time
 
 -mu my  va name? BUT id-da-sú ba-an-sum-mu  into the river they shall throw him
 -zu thy
--na -ni (ihn,den) obscure
+-na -ni -bi (ihn,den, his) obscure
+-ne -me plural
+-
+-ene 'their  -bi (von)
 
--ta de (des,of,von)  𒋫 TA? 𒋬 TA*? 𒂆 ṭa? 
+-dé
+-ta de (des,of,von)  𒋫 TA? 𒋬 TA*? 𒂆 ṭa?  
+-ta de : ud...ta from the days/time
+-ta de from / with vs
+-ta to towards unto ~
+-ta at the time (ud-bi-ta = ud-ba de shihou) 
+-da at locative  e-mu-da in my temple
 -da 𒁕 (dextra) idû => 𒀉 á arm, right hand à
+-da to •hända anda ante with beside s.o.
+-da anda-ne = itti-šu eda-ene with them
+-da κᾰτᾰ́ 𓐍 𓏏 𓆑 with, as well as, corresponding to
+-da κᾰτᾰ́ under the hands(qat) of <> 𓐍 𓂋 care
+
+dúg- mu mu-lu-da an-da-ab-di-e, 
+'my word one shall repeat for me among men " II R. 8 a 29 f. 
+
+za-da a-ba-a in-na-bal-e, 
+'who shall make war with thee' 
+
+ⲛⲧⲉⲛ-   hear at hand of,from
+ϣⲉⲡⲧⲟⲧ⳼          grasp hand (ingreeting)
+ⲥⲁⲧⲟⲧ⳼   prep. out of hand, forthwith
+ⲉⲧⲉⲛ- , ⲉⲧⲟⲧ⳼ , ⲉⲧⲉⲛⲑⲏⲛⲟⲩ        prep. tohand of, to
+ⲛⲧⲉⲛ- , ⲛⲧⲉ-     prep. in, by hand of, by,with, beside, from; with for; through,because of, from, away from; to
+ϧⲁⲧⲉⲛ-   prep. under the hand ofbeside, with
+ϩⲓⲧⲉⲛ-   prep. by hand of, through, by,from
+ ϧⲉⲛ-    by, with right hand
+ϩⲱ⳼             pron. of emphasis or contrastself, also, for (+pron.) part; but, on theother hand
 
 
 -šú [[𒋜]] su4 ~ 𒋗   ? 𒋙? 
@@ -20,7 +50,7 @@ ud- at the time (temporal ante)
 -eš adverbial marker -iš -aš in akkadian
 -eš adverbial marker -isch -os -ös eme.eš famous dug-gi-es = tábis, well. gal-li-es=rabís, greatly.
 
--na -ni [[nam]] implicit 𓆑 ihn, von ihm:
+-na -ni -bi [[nam]] implicit 𓆑 ihn, von ihm:
 -na in,on,von,into genitive and dative (šu-na in(to) his hand)
 -na.ra near nach onto to
 -ra ri ir = ara (go)
@@ -84,12 +114,86 @@ unto other days, in the future
 sag-ga-na-sú mi-ni-in-ili
 he lifts his head
 
+igi-ni-šú before her (face)
+
+igi-šú before
+igi-ra before s.o.
+
+ki-bi-ra = eli sasu, 'unto him',
+
+ki-ta
+at the side of
+from 
+beside
+
+da-ta, 'from the hand " 'from beside', 'from'. datum!
+
+bar-ta, and bar-Sú=ana arki, ina arki, 'behind',
+
+mu-sú, 'for the name of', 'for the sake of',
+mu ... dé(da)
+sag ... sú
+su ... ta, 'from the hand of',
+
+uru-ni-ta, 'from his city',
+ lugal-ni-ir, , for his king',
+
 karra-as,
  'witb tbe knife',
 
 uru-zu u-di-zu ga-ni-lag-en,
 zur Ur, zu Video gehen wir!
 'unto the city, unto the spectacle let us go'
+
+á-zu-ta á nu mu-un-da-di, 
+with thy strength(arm) no strength is compared',
+
+su-mu-ta su di-a nu ma-al, 
+'with my hand no hand is comparable', 
+
+ is higher than the temples of tbe foreign lands'. Gud. Sto I 3, 2 :
+
+ kur-a-ta il-la,
+ 'more magnificent(high) than the foreign lands', 
+
+### dual 
+Suffix -esses aš-aš easily confounded with the sign HAL2.
+[[𒐀]] DIDLI [[dual]] Tüttel  1 Haus =>2 Häuser
+(both [[being]])
+𒐀 indicates the plural in 
+as-me ás-ás=samsati, 'sun disks ". 
+
+The Semitic scribes indicate the dual by [[min]], the ordinary word for ' two " but this method does not appear to be Sumerian. su-min,' two hands '; igi-min, , two eyes '
+
+### plural
+
+usually by suffix -ni.ni -ne (straße => Straßen) or -me
+
+The plural suffix i8 identical with the possessivl' pl. suffix ene 'their'; to avoid confusion the language generally employs bi-ne for the possessive suffix.
+
+e dingir-e-ne-ge, •house of the gods'; 
+ 
+
+-ga.a 𒐼𒀀? menge "multiple" ! 𒃻𒀀 <> Schar
+
+The plural es, as, us employed only with verbs, was attached to the definite pl. me giving rise to a new inflection me-es by the semitic scribes
+
+This (mes) plural inflection of nouns is probably not identical with mes=sunu, 'they (are)', i. e., the Bd pl. of the verb me, 'to be'.
+   
+
+Persons and objects after numerals have no inflection for number.
+600 lu·nim-(ki) = '600 Elamites'. 
+5 gar = ' 5 biscuits
+
+The primitive method of indicating the plural seems to have been tbe cumbrous process of doubling the word '. Few traces of this ancient phenomenon remain.  
+qud-tür-tür,' the little oxen'  
+mada mada, 'lands',
+nig-aga-aga- da = ipseiu, 'deeds', 
+niq-aga-aga-bi, 'his deeds',
+na-gal-gal,' great smootbed stones
+umun kur-kür-ra, 'lord of lands',
+dumu-dumu-ne, 'children 
+
 
 Egyptian [[Determinants]] are similar to Sumerian [[determinatives]]  
 
@@ -98,7 +202,7 @@ There exist two types of classes in the classification system of Ancient Egyptia
 Like in the revised view about the Egyptian equivalents, most if not all signs had a phonetic value ( optionally spoken), as evidenced by  
 𒎎 NA natron 𒉌𒌓[[𒈾]] NA.UT natrium [nautic](𓈖) (salt => all kinds of [natural](nature) stones)
 
-1. [[𒐀]] DIDLI Tüttel quelques some few ≠ total  
+1. [[𒐀]] DIDLI [[dual]] Tüttel  1 Haus =>2 Häuser  quelques some few ≠ total  
 2. [[𒋢]] KUŠ skin ŠU [[𒆳]]𒊭𒀸 kur-sa-as skins …  
 3. [[𒀭]] Dingir Dei… 𓏏[[𓆇]] Thei… Gods…  
 4. [[𒌷]] URU Ort<orbit< [[𓊨]] [[Kur]]beith [[𓊖]] city  
