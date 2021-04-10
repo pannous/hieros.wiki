@@ -1,4 +1,4 @@
-Genitive
+Genitive / [[possessive]]
 
 -क 
 -que
