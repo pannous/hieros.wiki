@@ -1,4 +1,4 @@
-The Semites designated the old language as the lisan sumeri, or language of [[Sumer]], and their own language as akkadü or [[Akkadian]].  
+The Semites designated the old language as the lisan sumeri, or language of [[Sumer]], and their own language as akkadū or [[Akkadian]].  
 
 Sumerian ([[𒅴]]𒂠 EME.G̃IR15 "native tongue")  
 Sumerian (𒅴𒄀 EME.GI "Mouth of Sumer" 𓂋𓏤)  
