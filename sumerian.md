@@ -32,10 +32,14 @@ Notably in [[Sumerian]] the micro etymology of compound characters reads [right 
 Suffix -esses aš-aš easily confounded with the sign HAL2.
 [[𒐀]] DIDLI [[dual]] Tüttel  1 Haus =>2 Häuser
 (both [[being]])
+
 𒐀 indicates the plural in 
 as-me ás-ás=samsati, 'sun disks ". 
 
-The Semitic scribes indicate the dual by [[min]], the ordinary word for ' two " but this method does not appear to be Sumerian. su-min,' two hands '; igi-min, , two eyes '
+𒐀 aš-aš => [[𐎀]] Ugaritic letter ᵖALPA > ᶠalpha [[α]]  
+𒐀 => [[𐎀]] plural -ae -e -i
+
+The Semitic scribes indicate the dual by [[𒈫]] [[min]], the ordinary word for [[two]] but this method does not appear to be Sumerian. su-min:'two hands'; igi-min:'two eyes'
 
 ### plural
 
