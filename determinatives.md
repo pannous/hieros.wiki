@@ -229,15 +229,14 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 25. [[𒇽]] LU legitime leute 𓂋𓐍𓏏𓅚𓀀𓏥𓁐 लोग log 人  
 26. [[𒊬]] ŚAR [[𓆷]] SA zart green agrar garden herbs shrubs [[𓆰]]  
 27. [[𒆳]] [[kur]]  
-28. [[𒊺]] ŠE shekel [[𓇣]] cereal [[𓇡]] corn [[𓂋]] seeds [[𓇗]][[𓌽]] ⇔ 𒍣 3/seven/10  
+28. [[𒊺]] ŠE shekel [[𓇣]] cereal [[𓇡]] corn [[𓂋]] seeds [[𓇗]][[𓌽]] 
 29. [[𒀯]]/[[𒋼]] MUL/TE multi 𓇼𓇽 zodiac,constellations…  
 30. [[𒎁]][[𒁇]]/𒆉[[𒁇]] zabar≠silber 𒁇[[bar]]…za bronze bar (alwayse [[reverse]]) [[𒌓]]/[[𒄞]][[𒅗]][[𒁇]] ⇔ [[𒍏]][[𒍐]] [[𓅙]][[𓃀]][[𓏏]][[𓊌]]  
-
 31. [[𒄭]][[𒀀]] ḪI-a 𓎛𓈖𓂝 auch  
 32. [[𒉎]] TU ton ⇔ turn: wind  
 33. [[𒅎]] IM mud, clay ⇔ mwater=rain  
 34. [[𒄰]] KAM quam 𒆛 quantity  
-35. [[𒌌]] UL VL flower ⇔ 𒋫 taur ≠ UL 𒌌 ⇔ [[𒄢]] GUL/fool  
+35. [[𒌌]] UL VL flower ⇔ Lamm+B=Blum 𒋫 taur ≠ UL 𒌌 ⇔ [[𒄢]] GUL/fool  
 
 36. [[𒍼]] GIG sick(ness) < 𒈪 kako (black) plague  
 37. [[𒆠]] KI® [[kur]] country  
@@ -245,7 +244,7 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 39. [[𒈨𒌍]] MES mehrzahl 𓄟 ⇔ [[menge]] 𓏪 𓏤𓏤𓏤 𓏼 𓏨  
 40. [[𒌆]] TÚG Tuch textile ⇔ τόξε [[𒆪]] 𓌕  
 41. [[𒍥]] ZID 𓈙𓇋𓆓𓏏𓈓 cjésta це́ста [[dough]] ≠ [[seed]] [[𒍣]]  
-42. [[𒆪]] tukul > tochar 𓍱𓋴𓂋𓌕 𓌖𓂚𓉻 τόξε weapon [[𒆪]] ⋍ Tuch [[𒌆]]  
+42. [[𒆪]] tukul tochar 𓍱𓋴𓂋𓌕 𓌖𓂚𓉻 τόξε weapon [[𒆪]] ⋍ Tuch [[𒌆]]  
 43. [[𒇻]] UDU goat/gut, LU lamm  
 44. [[𒋠]] SÍG Zeug,silk…  
 45. [[𒊩]] šal sie ix:Ische prefix MUNUS Minna [fe](bu)**minine** woman female  
