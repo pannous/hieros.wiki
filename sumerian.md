@@ -6,6 +6,8 @@ Sumerian ([[𒅴]]𒂠 EME.G̃IR15 "native tongue")
 Sumerian (𒅴𒄀 EME.GI "Mouth of Sumer" 𓂋𓏤)  
 Sumerian (𒅴𒆪 EME.[[KU]] "pheme of [[Kur]]"  𒆪...𒂠 also with 2/3 middle strokes )  
 
+Whatever 𒂠 G̃IR15, 𒆪 KU® (guerre) … might have meant, pheme.[géro](hiero) became to mean "old tongue".
+
 𒅴 EME ⇔ coeme? [[𓆎]] 𓏏 𓀀 𓁐 𓏥 Common copt = Egyptian language ⇔ oecumene / Koine?  
 
 ![](https://share.icloud.com/photos/0UZ3WLRen699cc-Pxk82Fcv-g)  
