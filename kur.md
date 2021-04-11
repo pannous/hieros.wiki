@@ -8,11 +8,12 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 𐊨 CARIAN LETTER Q  
 𐀏 LINEAR-B SYLLABLE KA  
 𐀤 LINEAR-B SYLLABLE QE  
-[[𒉽]] Akkadian KUR (Kreuz/cross)  
+[[𒉽]] Akkadian KUR (Kreuz/cross/guerre) ⚔   
 𑀓 BRAHMI LETTER KA = 4  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
 [[𒄯]] Ḫar  
-[[𒆠]] KI® [[Kish]] [[cosmos]]  
+[[𒆠]] KI® [[Kish]] [[cosmos]] ~ [[𒄭]] gú    
+[[𒆸]] [GUR](gur)4 KÙR Karo 口 kǒu  
 
 The central meanings of KUR were:  
 core ⇨ grain,heart,meat,center,cover⇨...  
@@ -132,7 +133,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 高 gāo great/high  고  
 巨 kîr jù® gú® great  
 囚 qiú® KUR 口人 kǒurén Kerker JURA  
-区 qū/oū Europe < qaRabe 𓊿  
+区 qū/oū Europe < qaRabe 𓊿 koū 抠 …  
 區 qū® Kur district country cir-3 vs qvrt-4 :  
 器 qì® gear Gerät *kʰrɯd 그릇 geureut QED  
 家 jiā -ier  vs Sau/[dom](dom) طوموز‎  
@@ -200,6 +201,7 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
 [[𒃼]] Gar 𒀀𒃼 (a[gar](kur)) [A.GAR3] **Acker** = 𒅊 A Gar > gal 𒃲  
 [[𒆸]] *Berg / *Gebail : 𒆸 GaB 𒆸 uPQu block *PAQ 𒇇 bock (ewe) book?  
 [[♁]] Georbith Geos Geese [𓅬](𓅬) [Ge](https://en.wikipedia.org/wiki/Geb)b  
+[[𒄭]] ~ [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png)   
 [[𒄭]] gú ka good 口 kou 𓂋 knie! Ḫi (birku/DÙG,ṭābu 𒄭⇔𒁾)  
 [[𒄭]] gúnu [[gon]] knee  
 [[𒄭]] karo quadrad quad good 𒇻 goat    
@@ -207,8 +209,10 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
 [[𒆪]] ku, qú guerre tuš τόξε 🗡 
 [[𒃸]] KAR quay 𒋼𒀀?  
 [[𒀪]] GUD Gwδ cows [cattle](cattle)  
-[[𒊮]] šag SHA circle  
+[[𒊮]] ŠA® coeur [𓄣](𓄣) heart
 [[𒄮]] SÙR kill?  
+[[𒉽]] KÚR guerre ⚔ Krieg Kreuzzug  
+[[𒉽]] KUR [[𓏴]] Kreuz / cross
 [[𒄯]] same similar 1  
 [[𒄯]] kursan slave  ⇔ Kerker = Kur ⇔ court  
 [[𒊹]] šar ŠÁRA schwarz [𒈪](𒈪)  𒅎 šāru:wind/clay/im.  
