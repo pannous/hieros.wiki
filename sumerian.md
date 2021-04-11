@@ -1,4 +1,6 @@
-The Semites designated the old language as the lisan sumeri, or language of [[Sumer]], and their own language as akkadū or [[Akkadian]].  
+The Semites designated the old language as the lisan sumeri, or language of [[Sumer]], and their own language as akkadū or [[Akkadian]]. Sumerian was first written in pictographs, then cursive scribbles and later in the Akkadian syllabus, with its direct ancestors: the Babylonian and Assyrian cuneiform script.
+
+![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Tableta_con_trillo.png)
 
 Sumerian ([[𒅴]]𒂠 EME.G̃IR15 "native tongue")  
 Sumerian (𒅴𒄀 EME.GI "Mouth of Sumer" 𓂋𓏤)  
