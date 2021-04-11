@@ -5,9 +5,10 @@
 𓅂 tyw طير‎ (ṭīr) ܛܝܪܐ‎ (ṭayrâ) طَائِر‎ (ṭāʾir) тиртя (tirtya) 鳥 とり tori  [Tier](Tier) = bird >  
 tɕiau चिड़िया (ciṛiyā)  鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu > guirá madár  
 
-Obviously [Tier](Tier) (bird) is a [Wanderword](Wanderword)  
 
-ϩⲁⲗⲏⲧ halēt < bird/tiert ?  
+see [Bard](Ba) / [Musen](Musen) 🎶 [[𒄷]] 🎝 
+
+Obviously [Tier](Tier) (bird) is a [Wanderword](Wanderword)  
 
 יפור \ צִפּוֹר‎ (he) f (tsipór) tchirper פּוֹרצִ the.birdz  
 
@@ -36,12 +37,13 @@ pennuto
 𐍆𐌿𐌲𐌻𐍃 m (fugls)  
 volatile VogelTiere  
 
-see [Bard](Ba) / [Musen](Musen) 🎝  
-
 ⇔ чёчёзы (či͡oči͡ozɨ) (číčka ჩიტი (čiṭi) [cute](cute):small)  
 
 𓄿	A	Aar ὄρνις f (órnis), ὄρνεον n (órneon) éan Aorniǎo 鳥 鸟 นก nók  
 
+
+[[𒄷]] ϩⲁⲗⲏⲧ halēt < ha.bird/tiert ?  ⲁ:al.Pha ⲗ:el.Arm
+[[𒄷]] ϩⲁⲗⲏⲧ halēt <> [[heron]] [[𓄿]] Adler?  
 
 Gard|Sign|Phon|Mnemo  
 ---|------|--|---  
