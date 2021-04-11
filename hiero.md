@@ -1,6 +1,6 @@
 Hiero = alt-heilig
 
-Holy (hiero as in Hieroglyphs, [[hieros-gamos]]
+Holy (hiero as in Hieroglyphs, [[hieros-gamos]] )  
 Old  γέρων, gero, ἱερόν, yearo [𓇋](𓇋)𓄿𓅱𓏏𓀗, Hieros, Heros  
 
 Whatever 𒂠 G̃IR15, 𒆪 KU® (guerre) … might have meant originally,  
