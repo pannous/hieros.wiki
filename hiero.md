@@ -1,5 +1,10 @@
-Holy (hiero as in Hieroglyphs, [hieros gamos](hieros gamos))  
+Hiero = alt-heilig
+
+Holy (hiero as in Hieroglyphs, [[hieros-gamos]]
 Old  γέρων, gero, ἱερόν, yearo [𓇋](𓇋)𓄿𓅱𓏏𓀗, Hieros, Heros  
+
+Whatever 𒂠 G̃IR15, 𒆪 KU® (guerre) … might have meant originally,  
+[[𒅴]][[𒂠]] pheme.[géro](hiero) became to mean "old tongue".
 
 ```  
 ἱερός     sacred, holy  
