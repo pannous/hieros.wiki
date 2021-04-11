@@ -34,7 +34,7 @@ Y|𐤅|𓏭|[[𐎊]]|YOD|𓇋𓇋YJI |*dvY𐎆|zweiy devide Y !  6? ↔ 𐎛 fir
 Z|𐤆|𓊃|[[𐎕]]|SADE|Zahn|𒍝|𐎇 CETA 𐏂SSA 𒍞 vs Tooth 𒊺 𒐼SAR  
 ß||𓋴𓊃|[[𐎇]]|ZETA|||  
 Dzj||𓆓|[[𐎑]]|ZU|||@  
-TZ||𓍿|𐎑|ZU|𐎕Zade|𐎇 ZETA|𐎘 THANNA 𓍿 Ceta 
+TZ||𓍿|𐎑|ZU|𐎕Zade|𐎇 ZETA|𐎘 THANNA 𓍿 Ceta  
 Ś|𐤔|𓈉𓇏?|[[𐎌]]|Śvm,Śvn |Syn Dyn|𓇼|𐎌𐎁𐎓 sbd꜂n seven 7 ! dwan twm  
 Ḫ||𓎛|[[𐎃]]|KHA|𐎐|CETA𐎇|𐎌𐎒  𐎈 xHOTA 🕂  
 TD DT CT||𓍱|[[𐎝]]|SSU|XU|𓎝?|  

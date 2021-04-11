@@ -1,12 +1,12 @@
-The Semites designated the old language as the lisan sumeri, or language of [[Sumer]], and their own language as akkadū or [[Akkadian]]. Sumerian was first written in pictographs, then cursive scribbles and later in the Akkadian syllabus, with its direct ancestors: the Babylonian and Assyrian cuneiform script.
+The Semites designated the old language as the lisan sumeri, or language of [[Sumer]], and their own language as akkadū or [[Akkadian]]. Sumerian was first written in pictographs, then cursive scribbles and later in the Akkadian syllabus, with its direct ancestors: the Babylonian and Assyrian cuneiform script.  
 
-![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Tableta_con_trillo.png)
+![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Tableta_con_trillo.png)  
 
 Sumerian ([[𒅴]]𒂠 EME.G̃IR15 "native tongue")  
 Sumerian (𒅴𒄀 EME.GI "Mouth of Sumer" 𓂋𓏤)  
 Sumerian (𒅴𒆪 EME.[[KU]] "pheme of [[Kur]]"  𒆪...𒂠 also with 2/3 middle strokes )  
 
-Whatever 𒂠 G̃IR15, 𒆪 KU® (guerre) … might have meant, pheme.[géro](hiero) became to mean "old tongue".
+Whatever 𒂠 G̃IR15, 𒆪 KU® (guerre) … might have meant, pheme.[géro](hiero) became to mean "old tongue".  
 
 𒅴 EME ⇔ coeme? [[𓆎]] 𓏏 𓀀 𓁐 𓏥 Common copt = Egyptian language ⇔ oecumene / Koine?  
 
@@ -31,52 +31,52 @@ Notably in [[Sumerian]] the micro etymology of compound characters reads [right 
 
 #Sumerian Grammar  
 
-## Genitive 
+## Genitive  
 
--GE 𒄀 𒆤 𒈪 𒀺 𒀹 (rectus)
--KA 𒅗 𒆍  (obliquus)
--क -que -𓆑 -כ c/k/q = क -כ ~ c ~ с = s -ש š ~ -'s [[se] ~ δe <> [[de]]
+-GE 𒄀 𒆤 𒈪 𒀺 𒀹 (rectus)  
+-KA 𒅗 𒆍  (obliquus)  
+-क -que -𓆑 -כ c/k/q = क -כ ⋍ c ⋍ с = s -ש š ⋍ -'s [[se] ⋍ δe ⇔ [[de]]  
 
-á zid da lugal zag ge
-at the side of thy regal king.
+á zid da lugal zag ge  
+at the side of thy regal king.  
 
-We see some overlap with 2nd person kyou [[𓎡]] / [[𓍿]] thy <> [[de]]
+We see some overlap with 2nd person kyou [[𓎡]] / [[𓍿]] thy ⇔ [[de]]  
 
-gig-ù-na-ge
-In the hight of the Night
+gig-ù-na-ge  
+In the hight of the Night  
 
-Nam.lugal kalama.ge
-lordship of all the lands
+Nam.lugal kalama.ge  
+lordship of all the lands  
 
-[giš]dúr-gar-mag nam-nin-ka-ni
-the great throne of her ladyship 
-?
+[giš]dúr-gar-mag nam-nin-ka-ni  
+the great throne of her ladyship  
+?  
 
-When the antecedent is neither the construct nor the genitive, the suffix may precede or follow. 
+When the antecedent is neither the construct nor the genitive, the suffix may precede or follow.  
 
-é uru girsu-(ki)-ka-ni, 'the temple of her city Girsu'
-é-usbar-ra-na-ka, 'from the house of his kinsmen'
-bár bara-ge-ene, 'occupants of the chapel' [[𒉈]][[𒁈]]?
+é uru girsu-(ki)-ka-ni, 'the temple of her city Girsu'  
+é-usbar-ra-na-ka, 'from the house of his kinsmen'  
+bár bara-ge-ene, 'occupants of the chapel' [[𒉈]][[𒁈]]?  
 dingir an-na an-ki-ge-e-ne, 'Lofty gods of heaven and earth'  
 gú-gal dingir-ri-e-ne-ge, 'great [gúgal](https://www.google.com/search?q=g%C3%BAgal) of the gods'  
 gud-dingir-rí-ne-ge,' the oxen of the gods'  
-umun kur-kur-ra-ge nigin-u, 'Oh lord of the lands repent'
-mulu azag-zu-ge-ne, 'their lord of wisdom (lives not)'
+umun kur-kur-ra-ge nigin-u, 'Oh lord of the lands repent'  
+mulu azag-zu-ge-ne, 'their lord of wisdom (lives not)'  
 
-### possessive
+### possessive  
 
-dam lugal.ge
-Dame des Regentens
+dam lugal.ge  
+Dame des Regentens  
 
-### oblique genitive
-ka (qua,que,com) has not only the force of uniting two nouns in the genitive relation but the various adverbial notions attacbed to the status obliquus are also expressed by it, the case ending a being transferred to the particle ka. 
+### oblique genitive  
+ka (qua,que,com) has not only the force of uniting two nouns in the genitive relation but the various adverbial notions attacbed to the status obliquus are also expressed by it, the case ending a being transferred to the particle ka.  
 
-dúg d.ningirsu-ka
-talk de* Ningirsu qua
-by the command of Ningirsu 
+dúg d.ningirsu-ka  
+talk de* Ningirsu qua  
+by the command of Ningirsu  
 
-kar nibru-(ki)-ka
-at the quay of Nippur  [[𒃸]] [[𒋼𒀀]]?
+kar nibru-(ki)-ka  
+at the quay of Nippur  [[𒃸]] [[𒋼𒀀]]?  
 
 ### dual  
 Suffix -esses aš-aš easily confounded with the sign HAL2.  

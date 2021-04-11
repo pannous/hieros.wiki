@@ -6,7 +6,7 @@
 tɕiau चिड़िया (ciṛiyā)  鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu > guirá madár  
 
 
-see [Bard](Ba) / [Musen](Musen) 🎶 [[𒄷]] 🎝 
+see [Bard](Ba) / [Musen](Musen) 🎶 [[𒄷]] 🎝  
 
 Obviously [Tier](Tier) (bird) is a [Wanderword](Wanderword)  
 
@@ -42,8 +42,8 @@ volatile VogelTiere
 𓄿	A	Aar ὄρνις f (órnis), ὄρνεον n (órneon) éan Aorniǎo 鳥 鸟 นก nók  
 
 
-[[𒄷]] ϩⲁⲗⲏⲧ halēt < ha.bird/tiert ?  ⲁ:al.Pha ⲗ:el.Arm
-[[𒄷]] ϩⲁⲗⲏⲧ halēt <> [[heron]] [[𓄿]] Adler?  
+[[𒄷]] ϩⲁⲗⲏⲧ halēt < ha.bird/tiert ?  ⲁ:al.Pha ⲗ:el.Arm  
+[[𒄷]] ϩⲁⲗⲏⲧ halēt ⇔ [[heron]] [[𓄿]] Adler?  
 
 Gard|Sign|Phon|Mnemo  
 ---|------|--|---  

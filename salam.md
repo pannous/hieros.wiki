@@ -1,6 +1,6 @@
-salam ☮ 
-salam solemn
+salam ☮  
+salam solemn  
 𓆎 [calm](salam), complete, perfect [[𓆎]] 𓅓 𓏜  कामिल kāmil комил komil کامل‎ kâmel  ⇔ 𓏏 [[𓍃]] 𓅓 تَمَام‎ tamām  
-<> langsam
+⇔ langsam  
 
-[[𓊵]] hotep هَادِئ‎ hādiʾ
+[[𓊵]] hotep هَادِئ‎ hādiʾ  
