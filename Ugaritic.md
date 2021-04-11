@@ -8,7 +8,7 @@ _|_|EG|__|NAME|modern|see|note s
 -|-|--|--|-----|-|-|---------------------------  
 A|𐤀|𓌸𓃾𓂣|[[𐎀]]|ᵓALPA|α|𐎓|Pha Fa fo [brA]…  1 AINzen 10  anon ¬ 𐎐 naun  
 B|𐤁|𓃀𓃀|[[𐎁]]|BETA|bi v di|𐎄|𓉔𓉐 *BRD! *BLD  
-C|𐤂|𓋴𓍿|[[𐎂]]|GAMLA|Γ|𐎋 Car|𐎓𐎗Cur 𓊖  𐎇CETA CTHaar: 𐎃KHA𐎕Zaden 𐎙GHAIN 𐎂≠𒁹 dash  
+C|𐤂|𓋴|[[𐎂]]|GAMLA|Γ|𐎑 ZU 𓍿 𐎋 Car|𐎓𐎗Cur 𓊖  𐎇CETA CTHaar: 𐎃KHA𐎕Zaden 𐎙GHAIN 𐎂≠𒁹 dash  
 D|𐤃|𓏏𓂧|[[𐎏]]|DHALta|Δ D|𐎘THA|𐎁 *brD 𐎄*blDT Bdt 𓉔 Beth 𐎊DVY! PT 𓉐   Dar/Weil 𐎃dHair dreh  
 E|𐤄|𐤇 𓇋 |[[𐎅]]|HE / HO|E|dHøme|𐎅 3 thrEes sHen?  
 F|𐤅|𓆑𓇋 |[[𐎛]]|ƒIr|F|ƒir |𐎛 4 Fieder Vieh fur ʾu 𐎜 𓊪Ur 𓊖𓏌  
@@ -34,12 +34,12 @@ Y|𐤅|𓏭|[[𐎊]]|YOD|𓇋𓇋YJI |*dvY𐎆|zweiy devide Y !  6? ↔ 𐎛 fir
 Z|𐤆|𓊃|[[𐎕]]|SADE|Zahn|𒍝|𐎇 CETA 𐏂SSA 𒍞 vs Tooth 𒊺 𒐼SAR  
 ß||𓋴𓊃|[[𐎇]]|ZETA|||  
 Dzj||𓆓|[[𐎑]]|ZU|||@  
-TZ||𓍿|𐎑|ZU|𐎕Zade|𐎇 ZETA|𐎘 THANNA  
+TZ||𓍿|𐎑|ZU|𐎕Zade|𐎇 ZETA|𐎘 THANNA 𓍿 Ceta 
 Ś|𐤔|𓈉𓇏?|[[𐎌]]|Śvm,Śvn |Syn Dyn|𓇼|𐎌𐎁𐎓 sbd꜂n seven 7 ! dwan twm  
+Ḫ||𓎛|[[𐎃]]|KHA|𐎐|CETA𐎇|𐎌𐎒  𐎈 xHOTA 🕂  
+TD DT CT||𓍱|[[[[𐎝]]]]|SSU|XU|𓎝?|  
+ṭ t̴|𐤈||[[𐎉]] |TET ||TOD†|𐎉 TET Todt🕇 𐎈krHOTA 🕂 𐎖 XROPA? 𓈎𓂋𓋴𓊭  
+TH TZ|𐤈|𓍿𓇴𓇮|[[𐎘]]|THANNA|σ þ|✡🌣|Sonne 𐎘two𐎐𐎎 𐎘𐎍𐎘threeth 𐎘𐎘six  
+D!||𓄓|[[𐎄]]|DELTA|del>של?||BRD BLD 𐎄 B*DELTA  Dar/Weil  
 SH SC|𐤔|𓇉 𓆼 𓍱 |𐎌𐎒𐎃|SHINe||š ʃ ש !|𓈍  bHorn ↔ 𐎃 tscHaar   𐎈Schoot/krHota  
-TH TZ|𐤈|𓍿𓇴𓇮|𐎘|THANNA|σ þ|✡🌣|Sonne 𐎘two𐎐𐎎 𐎘𐎍𐎘threeth 𐎘𐎘six  
-Ḫ||𓎛|𐎃|KHA|𐎐|CETA𐎇|𐎌𐎒  𐎈 xHOTA 🕂  
-TD DT CT||𓍱|𐎝|SSU|XU|𓎝?|  
-D!||𓄓|𐎄|DELTA|(?)||BRD BLD 𐎄 B*DELTA  Dar/Weil  
-ṭ t̴|𐤈||𐎉 |TET ||TOD†|𐎉 TET Todt🕇 𐎈krHOTA 🕂 𐎖 XROPA? 𓈎𓂋𓋴𓊭  
 '|,||𐎟||a,an,…||UGARITIC WORD DIVIDER  
