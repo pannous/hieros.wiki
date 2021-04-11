@@ -5,6 +5,6 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/a/af/B201ellst.png)
 
-DIRECT ancestor of [[persian]] letter M [[𐎶]]
+MA ancestor of [[persian]] letter M [[𐎶]]
 
 late form [[𒈠]] MA
