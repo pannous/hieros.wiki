@@ -37,7 +37,7 @@ Dzj||𓆓|[[𐎑]]|ZU|||@
 TZ||𓍿|𐎑|ZU|𐎕Zade|𐎇 ZETA|𐎘 THANNA 𓍿 Ceta 
 Ś|𐤔|𓈉𓇏?|[[𐎌]]|Śvm,Śvn |Syn Dyn|𓇼|𐎌𐎁𐎓 sbd꜂n seven 7 ! dwan twm  
 Ḫ||𓎛|[[𐎃]]|KHA|𐎐|CETA𐎇|𐎌𐎒  𐎈 xHOTA 🕂  
-TD DT CT||𓍱|[[[[𐎝]]]]|SSU|XU|𓎝?|  
+TD DT CT||𓍱|[[𐎝]]|SSU|XU|𓎝?|  
 ṭ t̴|𐤈||[[𐎉]] |TET ||TOD†|𐎉 TET Todt🕇 𐎈krHOTA 🕂 𐎖 XROPA? 𓈎𓂋𓋴𓊭  
 TH TZ|𐤈|𓍿𓇴𓇮|[[𐎘]]|THANNA|σ þ|✡🌣|Sonne 𐎘two𐎐𐎎 𐎘𐎍𐎘threeth 𐎘𐎘six  
 D!||𓄓|[[𐎄]]|DELTA|del>של?||BRD BLD 𐎄 B*DELTA  Dar/Weil  
