@@ -22,6 +22,7 @@ Some hieroglyps/concepts look a bit like puzzle pieces for children:
 [[𓊃]] zəmin ज़मीन zamīn zusammen-[zimmern](Bretter die die Welt bedeuten): ground, floor  
 [𓇾](𓇾) ter, terra, terrain: earth  
 [󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign)  
+[[𓃹]] كَوْن‎  kawn (Cosmos / Sein / Sank [[𓃶]]) 
 
 [[𓊖]] cities built "reproducing the model of the [universe](kur)" as described in the Vedas and the Avesta!  
 
