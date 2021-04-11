@@ -25,7 +25,7 @@ Some hieroglyps/concepts look a bit like puzzle pieces for children:
 
 [[𓊖]] cities built "reproducing the model of the [universe](kur)" as described in the Vedas and the Avesta!  
 
-𒄭 GAL > hole whole [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) 𒆸 口 kou [[𓎟]] Kuhle vs 🌍 Kugel? 
+[[𒄭]] GAL > hole whole [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) [[𒆸]] [[口]] kou [[𓎟]] Kuhle vs 🌍 Kugel? 
 
 The division of the world into four quarters and Cardinal points is a core part of the Copper King believe system, featuring especially prominently on [painted bowls](swastika)  
  ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/C_Group_bowl.jpg/220px-C_Group_bowl.jpg)  
