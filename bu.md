@@ -2,7 +2,8 @@
 
 𓃀𓍢 **being-** -पनि / भाव (bhāva)  
 
-pro- greek prefix
+pro- greek prefix  
+per- latin prefix  
 
 be-…  german prefix (Begriff) ⇔ [[causative]]  
 bu-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋𓄛  
