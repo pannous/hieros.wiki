@@ -1,0 +1,3 @@
+![](https://user-images.githubusercontent.com/516118/114599444-62fff800-9c93-11eb-8d94-62bbd69e3466.png)
+
+Bronze Age Iran is the (missing) link between the Yamnaya and modern day Iran. (pink in diagram, especially squares).
