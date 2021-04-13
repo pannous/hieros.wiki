@@ -299,3 +299,9 @@ MAŠ2	𒈧 Dam+mas maš𒈦 Dammwild [[deer]]
 DLU2-KU-ra / en-sha3-kush2-an-na / en ki-en-gi / lugal kalam-ma / dumu e2-li-li-na#? / e2-ni mu-na-du3  
 
 "For LukuRa (unknown god): Enshakushanna, lord of Sumer and king of [[all]] the land, son of Elilina, built the temple for Him."  
+
+## conditional
+
+[[conditional]] u [[𒌋]] [[𒌑]] [[𒅇]] [[if]] whether verily < part > [[or]] [[when]] [[may]]   
+[[conditional]] [[gen]] 𒉓 / gan / [[𒃶]]/[[𒃷]]? 𒂷 ga 𒂵 **given** [[if]] g[[when]]  
+[[conditional]] den dé.en [[𒉈]] sei [[sein]] [[denn]]  
