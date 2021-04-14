@@ -305,3 +305,4 @@ DLU2-KU-ra / en-sha3-kush2-an-na / en ki-en-gi / lugal kalam-ma / dumu e2-li-li-
 [[conditional]] u [[𒌋]] [[𒌑]] [[𒅇]] [[if]] whether verily < part > [[or]] [[when]] [[may]]   
 [[conditional]] [[gen]] 𒉓 / gan / [[𒃶]]/[[𒃷]]? 𒂷 ga 𒂵 **given** [[if]] g[[when]]  
 [[conditional]] den dé.en [[𒉈]] sei [[sein]] [[denn]]  
+[[conditional]] den <> [[𒌋]] 10
