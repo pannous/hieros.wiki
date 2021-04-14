@@ -1,1 +1,35 @@
-[𓀞](𓀞)  
+[[𓂡]][[𓂞]][[𓏙]][𓀞](𓀞)   
+𓂋𓂞 grant?  
+𓂋𓂞 reach?  
+ⲣⲉϥϯ 	 m. giver, fighter (right)  
+ⲉⲣⲣⲉϥϯ 	 be giver
+ⲉϧⲟⲩⲛ 	 give, hand in ??
+
+𐌾𐌰𐌱𐌰𐌹 given > given > ᵍwhen > even if > 𐌹𐌱𐌰𐌹  [[if]]
+[[𓋴]] causative  
+
+𓂝||give, put, place, appoint, cause, permit, grant|
+
+𓂧 𓈖 𓇋 𓄔||share out|√don = give
+𓂧 𓅱 [[𓂡]]||(v. infinitive) give, place|√don … tun 
+[[DON]] [[𓏙]]𓋹 given life
+[[DON]] ⲧⲟⲓ (q) ↔ ϯ given
+[[DON]] ⲧⲏⲓ⳼ ↔ ϯ 	 to give
+[[DON]] ⲧⲏⲓⲧ⳼ ↔ ϯ 	 to give
+
+𓇋 𓐝 𓅓 𓂝||(imperative) give !|Gimme! 𓐝𓅓𓂝 Mach!
+
+
+𓎗 𓅱 𓏛||give orders / commands / decrees?
+𓂞 𓁷 𓈖||give commands to
+𓅱 𓂧 𓏴 [[𓂡]]||give out | 𓅱𓂧 out… <> utter
+𓂋 𓏙||give, put, place, appoint, cause, permit, grant|to ready / reichen / reacher / rebu ➙ put
+𓂋 𓂞 𓂝 𓏤 𓈖||give a hand to, help|reich arm an > let…
+𓂋 𓂞 𓂋 𓇾 𓈇 𓏤||land (from ship), give birth, neglect, leave alone, set aside|reach [[à]] terra
+𓂋 𓂞 𓁷 𓏤 𓈖||give commands to|
+𓂋 𓂞 𓁷 𓏤||give in addition to|reich ob …
+𓂋 𓂞||give, put, place, appoint, send (letter), cause, permit, grant|____ ← / grant / ger gä.fa : give / grth: cause / churn ➙ turn / churn ➙ charge / churn ➙ cause / reich! / reach / rent
+
+𓂝 arm <>
+𓂝 ⲙⲟⲓ , ⲙⲁ	 , m/i= , m/it= , moit= :	give, pay, fight; q. given,being upon
+𓂝 ⲙⲟⲓ , ⲙⲁ   may,möge (given…)
