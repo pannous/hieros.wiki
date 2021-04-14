@@ -3,12 +3,9 @@
 𓂋𓂞 reach?  
 ⲣⲉϥϯ 	 m. giver, fighter (right)  
 ⲉⲣⲣⲉϥϯ 	 be giver
-ⲉϧⲟⲩⲛ 	 give, hand in ??
 
 𐌾𐌰𐌱𐌰𐌹 given > given > ᵍwhen > even if > 𐌹𐌱𐌰𐌹  [[if]]
 [[𓋴]] causative 给 gěi [[ge]] <> [[genitive]] 
-
-𓂝||give, put, place, appoint, cause, permit, grant|
 
 𓂧 𓈖 𓇋 𓄔||share out|√don = give
 𓂧 𓅱 [[𓂡]]||(v. infinitive) give, place|√don … tun 
@@ -19,8 +16,19 @@
 
 DON > DA : أَعْطَى‎ ʾaʿṭā  آتَى‎ ʾātā
 DON > DA : dar reichen, dar@Asturian দেওয়া (deoẏa)
-DON > देना دینا‎ denā دان‎ dan donar  נָתַן‎ natán <> nöten
-DON <> دادن‎ dâdan δίδωμι dídōmi дати dati(v) давати davati 드리다 deurida
+DON > देना دینا‎ denā دان‎ dan donar **donate** נָתַן‎ natán <> nöten
+DON <> دادن‎ dâdan δίδωμι dídōmi дати **dativ** dot давати davati **devote** 드리다 deurida ⲉϧⲟⲩⲛ? 
+
+[[𓂝]] ||give, put, place, appoint, cause, permit, grant|
+
+𓂝 arm <> brachio, [[bear]]
+𓂝 берүү berüü baren биэр bier [[port]] بەرمەك‎ ber[[mek]] бээр beer [[bring]] (үү~ng) baillier 把 ba
+
+𓂝 arm <>
+𓂝 ⲙⲟⲓ , ⲙⲁ	 , m/i= , m/it= , moit= :	give, pay, fight; q. given,being upon
+𓂝 ⲙⲟⲓ , ⲙⲁ   may,möge (given…)
+𓂝 مَنَحَ‎ manaḥa !  
+𓂝 მიცემა micema ?
 
 𓇋 𓐝 𓅓 𓂝||(imperative) give !|Gimme! 𓐝𓅓𓂝 Mach!
 
@@ -34,12 +42,3 @@ DON <> دادن‎ dâdan δίδωμι dídōmi дати dati(v) давати da
 𓂋 𓂞 𓁷 𓏤 𓈖||give commands to|
 𓂋 𓂞 𓁷 𓏤||give in addition to|reich ob …
 𓂋 𓂞||give, put, place, appoint, send (letter), cause, permit, grant|____ ← / grant / ger gä.fa : give / grth: cause / churn ➙ turn / churn ➙ charge / churn ➙ cause / reich! / reach / rent
-
-𓂝 arm <> brachio, [[bear]]
-𓂝 берүү berüü baren биэр bier [[port]] بەرمەك‎ ber[[mek]] бээр beer [[bring]] (үү~ng) baillier
-
-𓂝 arm <>
-𓂝 ⲙⲟⲓ , ⲙⲁ	 , m/i= , m/it= , moit= :	give, pay, fight; q. given,being upon
-𓂝 ⲙⲟⲓ , ⲙⲁ   may,möge (given…)
-𓂝 مَنَحَ‎ manaḥa !  
-𓂝 მიცემა micema ?
