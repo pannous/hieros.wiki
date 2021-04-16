@@ -5,4 +5,4 @@
 𒄑 𒂞 [[Tree]]/Branch EREN(sic) Tigris ≠ cypress??  
 𒄑 𒋗𒌫𒌋𒌋 ŠU.ÚR.MÌN = Euphrates ⇔ Sumer ?  
 
-𒊎? [[𒊊]] parther  
+𒊌 tiger <> 𒊎? [[𒊊]] parther  
