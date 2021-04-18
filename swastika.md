@@ -8,7 +8,7 @@ European hypotheses of the swastika are often treated in conjunction with cross 
 
 There are still links missing in the connection of similar Tell [[Zaidan]] and [[Maykop]] iconography, however
 
-This style clearly developed locally out of Hassuna & Samarra traditions 6000 BC  
+This style clearly developed locally out of Hassuna & [[Samarra]] traditions 6000 BC  
 
 ![](https://traveltoeat.com/wp-content/uploads/2014/12/wpid-Photo-2014120523133116.jpg)
 ![](https://upload.wikimedia.org/wikipedia/commons/7/71/Vorderasiatisches_Museum_Berlin_096.jpg)
