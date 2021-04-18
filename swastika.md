@@ -13,10 +13,12 @@ This style clearly developed locally out of Hassuna & Samarra traditions 6000 BC
 ![](https://traveltoeat.com/wp-content/uploads/2014/12/wpid-Photo-2014120523133116.jpg)
 ![](https://upload.wikimedia.org/wikipedia/commons/7/71/Vorderasiatisches_Museum_Berlin_096.jpg)
 
-Afterwards it appeared in Sumerian and Harappian civilizations:  
-
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1d/Samarra_bowl.jpg)  
 Samarra bowl (ca. 4000 BC) Mesopotamia  
+
+Afterwards it appeared in Sumerian and Harappian civilizations:  
+
+![](https://i.pinimg.com/736x/88/6d/8b/886d8bead6da08ab396a9bb63cee84ea--indus-valley-civilization-aboriginal-culture.jpg)
 
 Early egyptian circus scenes and pottery show similar style, but it quickly diverged after the first dynasties.
 
