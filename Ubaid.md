@@ -15,6 +15,14 @@ Contrary to early narratives, the Ubaid 0 culture(s) seems to have developed mai
 * **Feasting** / Serving: clear **guest - host** architecture with hidden rooms
 * **Storage**: pottery in the south, more perishable fabrics in the north
 * Local **pottery** styles: Hajji Mohammad exclusively Ubaid 1-3 in the south 
+* Pottery types: pot, bowl, beaker, basin, pouring jar, globular storage jar, tripod(!)
 * **Lithic** extraction/fabrication/import: flint from rivers, obsidian from far trade, complex patterns
-* Lithic artifacts: cores, blades, scrapers, piercers, borers, burin, notch, chopper, hoe, pick, rod, debris, denticulates
+* Lithic artifacts: cores, blades, **scrapers, piercers, borers, burin, notch, chopper, hook, hoe, pick,** rod, debris, denticulates
 * Weapons: mostly absent except a few **arrow heads** in Ras Shamra III and Kenan Tepe (hunting)  
+* Beginning of **secondary products** revolution: meat before milk before wool (age ratio of sheep)
+* tabular **scrapers** from Sinai / Negev as butchering / shearing knives?
+* **Spindle whorls** getting smaller -> finer fabrics
+* Wool sheep after the Chalcolithic, clearly distinguished type in 3000 BC text
+* **Workshops**: distinguished work areas (pottery in Tell Shamali…)
+* **Flail** [[𓋾]][[𓌅]] and crown [[𓋑]] on figurine king markers (only part NOT whitened <> [[𓋔]])  
+* [[Swastika]] on Samarra bowls and Tell-i Bakun figurines  
