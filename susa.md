@@ -1,6 +1,8 @@
 Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible  
 
-Connecting [[Vinca]] [[Samara]] [[Maykop]] … and [[Mehrgarh]]  
+Connecting [[Vinca]] [[Samara]] [[Sumeria]] [[Maykop]] … and [[Mehrgarh]]  
+
+During the [[Ubaid]], Susa was on a corridor spreading **stamp seals** from Anatolia down to [[Jiroft]], before they arrived in Irak! It was an advanced city until the Uruk period when it was lagging behind the new Sumerian force.
 
 Home of different [Elamite scripts](https://en.wikipedia.org/wiki/Proto-Elamite#Proto-Elamite_script)  
 
