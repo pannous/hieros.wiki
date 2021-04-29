@@ -7,3 +7,6 @@ It's relationship with [[Vinca]] [[Cucuteni]] [[Maykop]] and [[Afanasievo]] is o
 We are more interested in its formation, suggesting that Yamnaya was just one main late branch of PIE. In fact the whole mental model of languages as branches should be refined into a more complex flow model of recombining waves of linguistic features. Cultures kept mixing and so did their languages, turning PIE into a system of satellites revolving around common patterns, words and phrases.
 
 https://indo-european.eu/2018/08/on-the-origin-of-haplogroup-r1b-l51-in-late-repin-early-yamna-settlers/
+
+While iranian and [[caucasian]] copper kings where closely related, the [[yamnaya]] where a different people, maybe strongly influenced by [[varna]]/[[maykop]] elites:
+![](https://indo-european.eu/wp-content/uploads/2018/08/PCA-r1b-l51.png?x37279)
