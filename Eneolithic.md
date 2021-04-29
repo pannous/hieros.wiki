@@ -73,3 +73,4 @@ Ceramic similarities between the Indus Civilization, southern Turkmenistan, and 
 While there is a strong continuity between the neolithic and chalcolithic (Copper Age) cultures of Mehrgarh, dental evidence shows that **the chalcolithic population did not descend from the neolithic** population of Mehrgarh.  
 
 [[https://en.wikipedia.org/wiki/List_of_inventions_and_discoveries_of_the_Indus_Valley_Civilisation]]
+[[https://en.wikipedia.org/wiki/List_of_Egyptian_inventions_and_discoveries]]
