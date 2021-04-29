@@ -4,6 +4,8 @@ It's relationship with [[Vinca]] [[Cucuteni]] [[Maykop]] and [[Afanasievo]] is o
 
 ![](https://indo-european.eu/wp-content/uploads/2018/07/indo-european-anatolian-uralic-migrations.jpg?x37279)
 
+Mesolithic R1b-M269 lineages from the Caucasus as the source of CHG ancestry to Khvalynsk/Yamna, the reason why Reich wrote about a potential PIE homeland south of the Caucasus
+
 We are more interested in its formation, suggesting that Yamnaya was just one main late branch of PIE. In fact the whole mental model of languages as branches should be refined into a more complex flow model of recombining waves of linguistic features. Cultures kept mixing and so did their languages, turning PIE into a system of satellites revolving around common patterns, words and phrases.
 
 https://indo-european.eu/2018/08/on-the-origin-of-haplogroup-r1b-l51-in-late-repin-early-yamna-settlers/
