@@ -8,7 +8,7 @@ Home of different [Elamite scripts](https://en.wikipedia.org/wiki/Proto-Elamite#
 Sumerian: 𒉏𒈠𒆠 NIM.MA ki (•Niram/Neilama/•NagarLam) ⇔ [[𓆛‎]] namak נוּנָא 𒈾🐟🐠🐡  
 Elamite: 𒁹𒄬𒆷𒁶𒋾 haltamti ƒ   Susemit?  
 Hebrew: עֵילָם ‎ ʿÊlām  
-Old Persian: 𐎢𐎺𐎩 Ur V'LLian ♀  
+Old Persian: [[𐎢]][[𐎺]][[𐎩]] Ur V'LLian ♀  
 
 𐏂𐏁 Çūšā Kush HinduKush ≠ Hinter-Kush  
 
