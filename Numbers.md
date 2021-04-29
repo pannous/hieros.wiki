@@ -32,6 +32,7 @@ compute ⇔ [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic
 
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history, they seem to be similar to familiar European roots:  
 
+[[𓂋]] part fraction remainder 𓂋 𓏠 𓈖 𓂢 𓈇 [[side]], [[half]] [[𓐛]]  
 [[0]] none [𓂜](𓂜)𓈖  nile nulla 𓄤𓈖𓆑𓂋 normal null  
 1 wa'  [𓅱](𓅱)[𓂝](𓂝) uno [[𓏤]]  
 2 tvi [𓍘](𓍘)[𓇋](𓇋) = 𓏮 ⋍ [𓈇](𓈇) = tawi  
