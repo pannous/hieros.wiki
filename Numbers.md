@@ -1,5 +1,7 @@
 NUMBERS  
 
+![](https://upload.wikimedia.org/wikipedia/commons/b/bc/Coud%C3%A9e-turin.jpg)
+
 العداد iladad [[total]] 𓏏𓏏𓏝 = number#  
 
 𓏏 𓈖 𓏌 𓅱 𓏛 𓏥	(pl.) number    tantamount tenure?  
