@@ -1,6 +1,6 @@
-[[𓏠]] main remain 𓏠 𓈖 𓏛  
+[[𓏠]] main remain 𓏠 𓈖 𓏛  per**man**ent
 
-𓏠 𓈖 𓏛||remain|'main  
+𓏠 𓈖 𓏛||remain|'main  gemein?
 𓏠 𓈖 𓏛||be firm, established, enduring (of king)|ment,mend:fix  
 𓏠 𓈖 𓏛||be fixed, stick fast (in), be attached (to), remain (in), dwell (in), be vested (in)|  
 𓏠 𓈖 𓏛||dwell (in)|dwell ⋍ ϫⲱⲓⲗⲓ ϭⲟⲓ̈ⲗⲉ ⲕⲟⲓⲗⲉ coïle  
@@ -11,3 +11,7 @@
 𓏠 𓈖 𓄤 𓆑 𓂋 𓉴 𓊖||(locality) Memphis|Ammun Pharaos  
 𓏠 𓈖 𓄤 𓆑 𓂋 𓉴 𓊖||(locality) Memphis|Main Port  
 𓏠 𓈖 𓄤 𓆑 𓂋 𓉴 𓊖||(locality) Memphis|Memn-fairs (white walls) < Gemäuern-bairo  
+
+𐌱𐌹𐌻𐌴𐌹𐌱𐌰𐌽	bιleιben	leιbe	bleiben, leave	remain
+𐌰𐍆𐌻𐌹𐍆𐌽𐌰𐌽	ablιfnen	off-lιfne	ab√leave	remain,abide
+𐌻𐌰𐌹𐌱𐌰	laιba	laιba	leave	remainder
