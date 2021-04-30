@@ -11,7 +11,7 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 4. [[𒌷]] URU Ort<orbit< [[𓊨]] [[Kur]]beith [[𓊖]] city  
 5. [[𒌚]] itu(d) zeit,tit,day,iteration ⇔ [[𒌓]] UD month  
 6. [[𒄷]] HU,MUŠEN Huhn,Meisen,🎶… winged birds/beetles...  
-7. [[𒄀]] GI segge [[𓇓]] [[𓇔]] [[reed]]s  
+7. [[𒄀]] GI[[4]] segge [[𓇓]] [[𓇔]] [[reed]]s  
 8. [[𒃰]] GADA (flax/linen [[cut]]) **coat** [[𓋮]]𓋳 [[garment]]  
 9. [[𒊓]] SA Sack ∑ schar [[4]] some…  
 10. [[𒃷]] aša/iku acker acre  
@@ -27,35 +27,34 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 20. [[𒄞]] GUD [[cow]]<[[cattle]] ox⇔ [[𒂁]] DUG ⇔ 𒋫 taur  
 21. [[𒋫]][[𒀀]][[𒀭]] ta-àm autam (each self)  
 22. [[𒂁]] DUG [[jug]]  
-23. [[𒌑]] Ú [[food]]  
+23. [[𒌑]] [[4]]Ú [[food]]  
 24. [[𒂍]] hÉ [[𓉔]] Heim(home) 󴉅 Hain היכל هيكل haykal hall  
-25. [[𒇽]] LU legitime leute 𓂋𓐍𓏏𓅚𓀀𓏥𓁐 लोग log 人  
+25. [[𒇽]] LU legitime leute 𓂋𓐍𓏏𓅚𓀀𓏥𓁐 लोग log 人 rechte  
 26. [[𒊬]] ŚAR [[𓆷]] SA zart green agrar garden herbs shrubs [[𓆰]]  
-27. [[𒆳]] [[kur]]  
+27. [[𒆳]] [[kur]] [[𓈉]] 𓈊 ⋍ Шkара 𓇾 [[3]]  
 28. [[𒊺]] ŠE shekel [[𓇣]] cereal [[𓇡]] corn [[𓂋]] seeds [[𓇗]][[𓌽]]  
 29. [[𒀯]]/[[𒋼]] MUL/TE multi 𓇼𓇽 zodiac,constellations…  
 30. [[𒎁]][[𒁇]]/𒆉[[𒁇]] zabar≠silber 𒁇[[bar]]…za bronze bar (alwayse [[reverse]]) [[𒌓]]/[[𒄞]][[𒅗]][[𒁇]] ⇔ [[𒍏]][[𒍐]] [[𓅙]][[𓃀]][[𓏏]][[𓊌]]  
-31. [[𒄭]][[𒀀]] ḪI-a 𓎛𓈖𓂝 auch  
-32. [[𒉎]] TU ton ⇔ turn: wind  
+31. [[𒄭]][[𒀀]] ḪI-a 𓎛𓈖𓂝 auch [[con]]  
+32. [[𒉎]] TU [[Ton]] 土 ⇔ turn: wind  
 33. [[𒅎]] IM mud, clay ⇔ mwater=rain  
 34. [[𒄰]] KAM quam 𒆛 quantity  
-35. [[𒌌]] UL VL flower ⇔ Lamm+B=Blum 𒋫 taur ≠ UL 𒌌 ⇔ [[𒄢]] GUL/fool  
-
+35. [[𒌌]] UL VL flower 
 36. [[𒍼]] GIG sick(ness) < 𒈪 kako (black) plague  
 37. [[𒆠]] KI® [[kur]] country  
 38. [[𒁹]] DIŠ dash, dies:1  
 39. [[𒈨𒌍]] MES mehrzahl 𓄟 ⇔ [[menge]] 𓏪 𓏤𓏤𓏤 𓏼 𓏨  
-40. [[𒌆]] TÚG Tuch textile ⇔ τόξε [[𒆪]] 𓌕  
-41. [[𒍥]] ZID 𓈙𓇋𓆓𓏏𓈓 cjésta це́ста [[dough]] ≠ [[seed]] [[𒍣]]  
-42. [[𒆪]] tukul tochar 𓍱𓋴𓂋𓌕 𓌖𓂚𓉻 τόξε weapon [[𒆪]] ⋍ Tuch [[𒌆]]  
+40. [[𒌆]] TÚG Tuch textile ⇔ τόξε [[𒆪]] 𓌕 
+42. [[𒆪]] tukul tochar 𓍱𓋴𓂋𓌕 𓌖𓂚𓉻 τόξε weapon [[𒆪]] ⋍ Tuch [[𒌆]]   
 43. [[𒇻]] UDU goat/gut, LU lamm  
+41. [[𒍥]] ZID 𓈙𓇋𓆓𓏏𓈓 cjésta це́ста [[dough]] ≠ [[seed]] [[𒍣]]  
 44. [[𒋠]] SÍG Zeug,silk…  
 45. [[𒊩]] šal sie ix:Ische prefix MUNUS Minna [fe](bu)**minine** woman female  
 46. [[𒈫]] MIN 门 門 [[menge]] 𒋰 nhị 二 -er -rain [[dual]]  
 47. [[𒀀]]𒀭 AM Ien sein ana I [am/be](ambi)  
 48. [[𒀀]][[𒇉]] •iter 𓇋𓏏𓂋𓈘 [[water]]  
 49. [[𒉒]] ninda nān𓏏dough bread  
-50. [[𒄩]] KU6 coy [[𒄩]] KUD cod 𓊠𓂝𓏏[[𓆛]] fish suffix!  
+50. [[𒄩]] KU6 coy [[𒄩]] KUD cod [[𓊠]]𓂝𓏏[[𓆛]] fish suffix!  
 51. [[𒍑]] -UŠ -ton **male** suffix vs [[𒊩]]- prefix  
 
 [[𒋻]] SILA calla street ⋍ 𒐀  
