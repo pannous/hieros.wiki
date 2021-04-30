@@ -1,5 +1,6 @@
 AT < [[𒀜]] ANTE < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to  
 
+
 [[𓏅]]𓈖𓏏 front > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí  
 
 𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
@@ -7,6 +8,7 @@ AT < [[𒀜]] ANTE < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to
 𓈖 𓏏 ante > an : 𐌰𐌽𐌳𐌽𐌹𐌼𐌰𐌽 andniman > annehmen  
 𓈖 𓏏 ante ⇔ andere 𐌰𐌽𐌸𐌰𐍂 (anþar) second 2ⁿᵈ 2-ander  
 𓈖 𓏏 ante 𐌰𐌽𐌳𐌰[[𐍅]]𐌻𐌴𐌹𐌶𐌽 unter gleichen 𐌻𐌿𐌳𐌾𐌰 (Ant)Litz 𐍅𐌻𐌹𐍄𐍃  
+𓈖 𓏏 ante < hande < [[Kante]] < grant > antaa andua : give 
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: hold,had,has,have,عِنْدَ‎ ʿinda [|](reverse) tener 𓏏 𓈖  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: 有 yǒu 又 YAD 🖑 YUD™ yòu 右 友 手 乍  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: heben,hebûn,𐌷𐌰𐌱𐌰𐌽,haben,habeō,have  
