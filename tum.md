@@ -1,3 +1,5 @@
+[[𓍃]] tum don't मत mat 𓅓𓍃 mnot [[𓂜]]
+
 [[𒁴]] -tim ⋍ 𒌈 -tum  
 𒌈 -tum abstract noun suffix ⇔ -[[tion]] -[[ty]]  
 𒌈 tum e.g. Reichtum  
