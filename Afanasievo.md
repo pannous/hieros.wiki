@@ -1,4 +1,4 @@
-[Afanasievo](https://en.wikipedia.org/wiki/Afanasievo_culture) were an early [[PIE]] 3300BC bridge culture to [[china]] .  
+[Afanasievo](https://en.wikipedia.org/wiki/Afanasievo_culture) were an early [[PIE]] 3300BC bridge culture to [[china]].  [[Sintashta]] formed a later Bronze age wave. Possible earlier neolithic waves via land or sea are still clouded in mist.
 
 ![](https://indo-european.eu/wp-content/uploads/2019/08/tocharians-chalcolithic-eneolithic.jpg?x26656)
 
