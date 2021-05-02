@@ -1,5 +1,8 @@
 [Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European_language) is the consensus Theory in which many of the commonly spoken languages in the world from English to Hindi derive from pioneering groups of 'settlers' who conquered the world with horses some ⋍5000 years ago.  
 
+In pre-state societies, languages are thought to spread primarily through the 
+movements of people.
+
 Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the gates of Sumeria and Egypt, but that they went straight through them. Either by forming the founding brotherhood of the international elite (which is depicted in Egyptian or Armana letters), or at the very least being in continuous strong contact with the ancient superpowers, leaving tremendous marks on all languages of Eurasia [and Egypt](Highlights).  
 
 Genetic studies revolutionize the fields of history and archaeology. While at the end of last century big migration theories (Völkerwanderungen) came largely out of vogue, thanks to modern DNA sequencing techniques, we now know that indeed Neolithic and Chalcolithic founding populations often almost completely replaced their Mesolithic anchestors. An interesting hotspot was around the Black Sea, where the last big replacement wave arose.  
