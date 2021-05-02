@@ -23,5 +23,11 @@ While the Afanasievo-derived lineages are consistent with having largely disappe
 
 ![](https://indo-european.eu/wp-content/uploads/2019/08/tocharians-bronze-age-middle-1.jpg?x26656)
 
+While there are mongolian cultures connecting Europe and China, genetically and geographically it is a long long distance between these two divergent lineages:
+![](https://cvws.icloud-content.com/B/AXCXlqLUiZeMAkAN5jeXgHfWW3xuAadn7Ew3Q458S6SLEmdbupBN_vSu/IMG_2525.JPG?o=AsExNsf79j0ohXGrvGtn9ZUlosqRgQMFnylUFIpbw2L3&v=1&x=3&a=CAogPv--z9YWXINIC33iZPEE4y2yb19LgWy7-7v9IAnSqjkSaxC1s-Hoki8YtZC96pIvIgEAUgTWW3xuWgRN_vSuaiXxP-UdRkJ3275dWyOpLfGZDOAqlcmNbyzofHJ2JyCy1UyVWN1qciV4Y72FW414wy4TTtFKIy6tKIHSHWkefMlLX792zNNg5jfzRY6k&e=1619962841&fl=&r=399fecbe-c5e0-4159-9c42-5f6396e1013d-1&k=IWDY7oORsgsleMXaKnx_kA&ckc=com.apple.photos.cloud&ckz=CMM-B29EEF27-D823-4340-9890-756D544642F4&y=1&p=30&s=LyQLtXa9B5WX8Uey7LQxyhT2Wao)
+
+If anything we can hope that in the future genetic samples of pre-ice age individuals show that the apparent bridge was a was absent in pre-neolithic times, proving that indeed the Afanasievo generated this cline between 
+Europe and China; and through extension: contributed to the formation of the chinese civilization not just culturally but also genetically.
+
 
 
