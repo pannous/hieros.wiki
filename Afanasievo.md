@@ -1,6 +1,8 @@
 [Afanasievo](https://en.wikipedia.org/wiki/Afanasievo_culture) were an early (3300BC) bridge culture to [[china]] .  
 
-Afanasevans were descended from people who migrated c. 3700–3300 BCE across the Eurasian Steppe from the pre-[[Yamnaya]] Repin culture of the Don-Volga region.
+![](https://indo-european.eu/wp-content/uploads/2019/08/tocharians-chalcolithic-eneolithic.jpg?x26656)
+
+Afanasevans were descended from people who migrated c. 3700–3300 BCE across the Eurasian Steppe from the pre-[[Yamnaya]] [[Repin]] culture of the Don-Volga region.
 
 Afanasevo is confirmed to be dominated by R1b-M269.
 Sintashta shows a mixed R1b-L23/ R1a-Z645 society
@@ -18,3 +20,5 @@ Breaking the lineage
 https://indo-european.eu/2020/03/yamnaya-like-chemurchek-links-afanasievo-with-iron-age-tocharians/
 
 While the Afanasievo-derived lineages are consistent with having largely disappeared in Mongolia by the Late Bronze Age when our data showed that later groups with Steppe pastoralist ancestry made an impact, we confirm and strengthen previous ancient DNA analysis suggesting that the legacy of this expansion persisted in western China into the Iron Age Shirenzigou culture (410-190 BCE)
+
+![](https://indo-european.eu/wp-content/uploads/2019/08/tocharians-bronze-age-middle-1.jpg?x26656)
