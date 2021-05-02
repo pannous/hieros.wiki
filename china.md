@@ -46,6 +46,9 @@ Such enormous influence on the Chinese, though part of Chinese mythological trad
 
 The role of the [Afanasevo](Afanasievo) people in Chinese elites is very obscure: They did not leave much of a footprint in the Y-chromosome dominated East Asian gene pool except maybe for some remnant [R1b-L51](https://www.yfull.com/tree/R-L51/). However it's sister clade [Q1a1](https://dispatchesfromturtleisland.blogspot.com/2016/12/the-homelands-of-modern-asian-languages.html) is strongly connected with [Han](Han) Chinese. One extreme interpretation is that the founding dynasty did not interbreed, did not last long or was replaced by truly indigenous leaders. An even simpler explanation is that the [PIE](PIE) parental line was broken because of female interbreeding. One _queen_ during the centuries suffices in such a model.  
 
+Cline from steppe ancestry to xiongnu, shimao and korean megaliths:
+![](https://cvws.icloud-content.com/B/Ac1UqzE4FgOZdlxL3PXTdllkpAxgAbdEb75tPKQFBzLs8efwVDK9b3II/IMG_2524.JPG?o=AsjskkNQJQOQ2c02KA1jN_iWAtMe7vABn7nkMg5ORZok&v=1&x=3&a=CAogLHKk1IZLyB0i7Z0SmAgMh2kRk1MJD8b2OuNmYnwFOHwSaxDxobnlki8Y8f6U55IvIgEAUgRkpAxgWgS9b3IIaiWWgG9rTxv2ts56HayttKOA4Msfz0QZm4IzuA86rN6amxrmLVfociUJuhTWBb7ejHO8rw-DV_jEEoWTPmTiqPnYh2yy--sROq9mFmbu&e=1619955892&fl=&r=880c3cef-7c82-4dc5-a130-d843b4dcac05-1&k=dFH3C0YzpFZuHExGA_ZDLA&ckc=com.apple.photos.cloud&ckz=CMM-C37100C0-CB7A-49FC-B8C0-39BAB8ED98B0&y=1&p=30&s=6Woo7xgIPtZ6Qjq7V62TuKF48tc)
+
 The ancient paleolithic humans of Tibet were largely replaced around 3000 BC by Neolithic immigrants from northern China. However, there is a "partial genetic continuity between the Paleolithic inhabitants and the contemporary Tibetan populations". Megalithic monuments dot the Tibetan Plateau and may have been used in ancestor worship.  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Neolithic_china.svg/440px-Neolithic_china.svg.png)  
