@@ -1,4 +1,4 @@
-[Afanasievo](https://en.wikipedia.org/wiki/Afanasievo_culture) were an early (3300BC) bridge culture to [[china]] .  
+[Afanasievo](https://en.wikipedia.org/wiki/Afanasievo_culture) were an early [[PIE]] 3300BC bridge culture to [[china]] .  
 
 ![](https://indo-european.eu/wp-content/uploads/2019/08/tocharians-chalcolithic-eneolithic.jpg?x26656)
 
