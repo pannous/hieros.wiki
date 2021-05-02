@@ -52,6 +52,8 @@ The role of the [Afanasevo](Afanasievo) people in Chinese elites is very obscure
 Cline from steppe ancestry to xiongnu, shimao and korean megaliths:
 ![](https://cvws.icloud-content.com/B/Ac1UqzE4FgOZdlxL3PXTdllkpAxgAbdEb75tPKQFBzLs8efwVDK9b3II/IMG_2524.JPG?o=AsjskkNQJQOQ2c02KA1jN_iWAtMe7vABn7nkMg5ORZok&v=1&x=3&a=CAogLHKk1IZLyB0i7Z0SmAgMh2kRk1MJD8b2OuNmYnwFOHwSaxDxobnlki8Y8f6U55IvIgEAUgRkpAxgWgS9b3IIaiWWgG9rTxv2ts56HayttKOA4Msfz0QZm4IzuA86rN6amxrmLVfociUJuhTWBb7ejHO8rw-DV_jEEoWTPmTiqPnYh2yy--sROq9mFmbu&e=1619955892&fl=&r=880c3cef-7c82-4dc5-a130-d843b4dcac05-1&k=dFH3C0YzpFZuHExGA_ZDLA&ckc=com.apple.photos.cloud&ckz=CMM-C37100C0-CB7A-49FC-B8C0-39BAB8ED98B0&y=1&p=30&s=6Woo7xgIPtZ6Qjq7V62TuKF48tc)
 
+Note that in this plot, [[Afanasievo]] seems closely related to Xiongnu and Shimao! However in other plots it is apparent that late eastern steppe populations are far removed form European genomes, showing that the Yamnaya widely replaced European people, but intermixed with Asians, making history there way more complex.
+
 The ancient paleolithic humans of Tibet were largely replaced around 3000 BC by Neolithic immigrants from northern China. However, there is a "partial genetic continuity between the Paleolithic inhabitants and the contemporary Tibetan populations". Megalithic monuments dot the Tibetan Plateau and may have been used in ancestor worship.  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Neolithic_china.svg/440px-Neolithic_china.svg.png)  
