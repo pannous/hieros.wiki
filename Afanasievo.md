@@ -19,6 +19,9 @@ Breaking the lineage
 
 https://indo-european.eu/2020/03/yamnaya-like-chemurchek-links-afanasievo-with-iron-age-tocharians/
 
-While the Afanasievo-derived lineages are consistent with having largely disappeared in Mongolia by the Late Bronze Age when our data showed that later groups with Steppe pastoralist ancestry made an impact, we confirm and strengthen previous ancient DNA analysis suggesting that the legacy of this expansion persisted in western China into the Iron Age Shirenzigou culture (410-190 BCE)
+While the Afanasievo-derived lineages are consistent with having largely disappeared in Mongolia by the Late Bronze Age when our data showed that later groups with Steppe pastoralist ancestry made an impact, we confirm and strengthen previous ancient DNA analysis suggesting that the legacy of this expansion persisted in western China into the Iron Age **Shirenzigou** culture (410-190 BCE): Afanasievo ancestry without the characteristic European farmer-related mixture, which appeared later in Central Asia and Mongolia, persisted in Xinjiang.
 
 ![](https://indo-european.eu/wp-content/uploads/2019/08/tocharians-bronze-age-middle-1.jpg?x26656)
+
+
+
