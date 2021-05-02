@@ -1,4 +1,7 @@
 The spread of the neolithic revolution is still covered in some mist and myths.  
+
+The later spread of the horse, chariot and metallurgy from late [[Afanasievo]] cultures is much better understood.
+
 So far the data does not give any evidence of transmission of the inventions of agriculture and domestication to or fro china and Mesopotamia, so that two independent developments of a common plant-collecting-ancestry can't be ruled out. On the one hand people and ideas can traverse those two centers of later civilization in less than a century via early boating. On the other hand it took an astonishingly long time for Eastern Asian pottery to reach the Levante.  
 
 In a sense, the revolution came **back**, because it is quite possible that [Vinca](Vinca) proto-writing and all subsequent systems were inspired by pottery symbols from China. The invention of pottery in east Asia ⋍20000 years ago reached the Near East and Europe very late in pre-history:  
