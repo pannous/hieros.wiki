@@ -7,7 +7,7 @@ rearranged and slightly modified:
 _|_|EG|__|NAME|modern|see|note s  
 -|-|--|--|-----|-|-|---------------------------  
 A|𐤀|[[𓌸]][[𓃾]]𓂣|[[𐎀]]|ᵓALPA|α|𐎓|[[𒀀]] Pha Fa fo [brA]…  1 AINzen 10  anon ¬ 𐎐 naun  
-B|𐤁|[[𓃀]]𓃀|[[𐎁]]|BETA|[[𒁇]]bar|[[𐎄]]| pedi  a bi v di 𓉔𓉐 prt [[𐎄]]  
+B|𐤁|[[𓃀]]𓃀|[[𐎁]]|BETA|b [[𒁇]]bar|[[𐎄]]| pedi  a bi v di 𓉔𓉐 prt [[𐎄]]  
 C|𐤂|[[𓋴]]|[[𐎂]]|GAMLA|Γ|𐎑 ZU 𓍿 𐎋 Car|𐎓𐎗Cur 𓊖  𐎇CETA CTHaar: 𐎃KHA𐎕Zaden 𐎙GHAIN 𐎂≠𒁹 dash  
 D|𐤃|[[𓏏]][[𓂧]]|[[𐎏]]|DHALta|Δ D|𐎘THA|𐎁 *brD 𐎄*blDT Bdt 𓉔 Beth 𐎊DVY! PT 𓉐   Dar/Weil 𐎃dHair dreh  
 E|𐤄|𐤇 [[𓇋]] |[[𐎅]]|HE / HO|E|dHøme|𐎅 3 thrEes sHen?  
