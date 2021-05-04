@@ -1,6 +1,8 @@
 Egypt seems to have had an affinity to MW NV sounds.  
 The most prominent example is Mwt Mutter Mother.  
 
+
+
 If one follows the [main premise](Home) of this page, other examples would be  
 [𓏇](𓏇) mi : wie  
 [𓅱](𓅱) me / we ( 1.st singular)  
@@ -8,6 +10,7 @@ If one follows the [main premise](Home) of this page, other examples would be
 [maat](Maat) wahrheit  
 [𓅓](𓅓) mi mit : with  
 [𓌴](𓌴)[𓁹](𓁹)𓄿𓄿 [moye](Moye)r voyer (over)see 目见 mùjiàn ...  
+[mwt](https://en.m.wiktionary.org/wiki/Reconstruction:Proto-Slavic/myti) wet/[[water]] 
 
 except for the Mwt Mutter those examples could also be a sound change.  
 The example mit ⇔ with shifts this question to the Germanic branches: whether there was a root wmit mwit or a sound change, or something in between (a very soft mh).  
