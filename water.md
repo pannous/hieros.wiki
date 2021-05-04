@@ -12,6 +12,7 @@ See [𓈗](𓈗) for egyptian variants
 𓇋 𓂧 𓎛 𓅱 𓈇||the Delta marshes|√water [[𒀀]] 𓂧 delta?  
 𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖||the Delta marshes|√water 𓅱 𓇇 𓆰 marsh?  
 𓇋 𓂧 𓃀 𓈅 𓈅||river-bank, riparian land, shore (of flood)|water-bank 𓃀 𓈅 𓈅  
+𓇋 𓂝 𓈗 wash   1. vasea 2. vta
 
 𓊪 𓅮 𓊃 𓏋||water pot|POᵗZa > Wasser Fass phoze / vase ⇔ poti² flask  
 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥||primaeval god| PROTHEUS phoδeru.teye ⋍ Petrus weather water.theï  
@@ -23,7 +24,7 @@ See [𓈗](𓈗) for egyptian variants
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ יבדל abteil (separate)  
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ rapids, raptures  
 
-[h₂ep-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82ep-)  
+[h₂ep-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82ep-) < 𓈖 𓊪 𓅯 𓈗 (wet) > naß
 
     water, body of water  
 
