@@ -30,6 +30,7 @@ some prominent examples are:
 𓇋 𓃀 𓎛 𓄑 𓏤 ivory   𓇋:i 𓃀:bv 𓎛:hair 𓏤:y ibhairy⋍ivory  
 𓍋 𓃀 𓅱 𓌟 ivory  𓍋:e… 𓃀:bv 𓅱:wr [𓌟](𓌟):?  
 𓋴 𓃀 𓂧 𓈒 𓏥 [schwarz](schwarz) سَوْدَاء‎ sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd  
+𓋴[[𓐠]]𓄿𓉔𓅱𓏏 serpentine!  
 𓆓 𓈖 𓏏 dent / [zahn](https://en.wiktionary.org/wiki/tooth#Translations) Nager nga.chǐ[n] (tooth)  
 𓎼 𓎛 𓋴 𓃲 gazelle ⇔ gracil = غ ز ل‎ ḡ-z-l  
 𓋴 𓂋 𓏮 𓃱 giraffe ( 𓋴 as soft Γ gamma like in 'gym' 'giro italia' … )  
@@ -55,6 +56,8 @@ have no sound-laws to guide us."
 Later products, Wanderworts after the pharaos  
 ginger  
 cumin  
+soap
+meter (maß)
 green tea (not yet)  
 
 
