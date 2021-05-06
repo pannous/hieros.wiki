@@ -5,7 +5,7 @@
 [Signs](Gardiner-signs)  
 [Keyboard](http://hieros.pannous.com/)  
 [Dictionary](http://hieros.pannous.com/)  
-[Corpus](https://mjn.host.cs.st-andrews.ac.uk/egyptian/texts/corpus/pdf/)  
+[Text Corpus](https://mjn.host.cs.st-andrews.ac.uk/egyptian/texts/corpus/pdf/)  
 
 [Axioms](Axioms)  
 [Grammar](Grammar)  
