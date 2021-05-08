@@ -10,11 +10,11 @@ The (most dominant) root of the PIE language likely formed when three people met
 3. nordic shamans (EHG)
 
 In this process PIE was formed by components of other proto languages:  
-* **semitic** from the mesopotamian roots of agriculture   
-* maybe proto PIE from the **megalithic** societies spreading from Göbleki Tepe  
-* picking up **caucasian** by the northern spread before 4000 BC  
-* **turk** from the steppes  
-* **uralic** from the northern borders
+* **semitic** from the mesopotamian roots of agriculture (J1,J2)   
+* maybe proto PIE from the **megalithic** societies spreading from Göbleki Tepe  (H,T,R) 
+* picking up **caucasian** by the northern spread before 4000 BC  (G)  
+* **turk** from the steppes  (Q,C)
+* **uralic** from the northern borders (I,N)
 
 Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the gates of Sumeria and Egypt, but that they went straight through them. Either by forming the founding brotherhood of the international elite (which is depicted in Egyptian or Armana letters), or at the very least being in continuous strong contact with the ancient superpowers, leaving tremendous marks on all languages of Eurasia [and Egypt](Highlights).  
 
