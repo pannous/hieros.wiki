@@ -1,7 +1,20 @@
 [Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European_language) is the consensus Theory in which many of the commonly spoken languages in the world from English to Hindi derive from pioneering groups of 'settlers' who conquered the world with horses some ⋍5000 years ago.  
 
-In pre-state societies, languages are thought to spread primarily through the 
-movements of people.
+In pre-state societies, languages are thought to spread primarily through the movements of people.
+
+After the last ice age the lineages of Eurasia, quite separately clustered at that time, entered an age of great genetic mixing.  
+
+The (most dominant) root of the PIE language likely formed when three people met and mixed north of the black sea:
+1. caucasian potters 
+2. early european farmers and coppersmiths
+3. nordic shamans (EHG)
+
+In this process PIE was formed by components of other proto languages:  
+**semitic** from the mesopotamian roots of agriculture  
+maybe proto PIE from the **megalithic** societies spreading from [[Göbleki Tepe]].
+picking up **caucasian** by the northern spread before 4000 BC
+**turk** from the steppes 
+**uralic** from the northern borders
 
 Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the gates of Sumeria and Egypt, but that they went straight through them. Either by forming the founding brotherhood of the international elite (which is depicted in Egyptian or Armana letters), or at the very least being in continuous strong contact with the ancient superpowers, leaving tremendous marks on all languages of Eurasia [and Egypt](Highlights).  
 
