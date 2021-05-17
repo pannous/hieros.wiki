@@ -5,7 +5,7 @@ Before the rise of the [Brotherhood of Copper Kings](home), the early farmers sp
 
 [[https://en.wikipedia.org/wiki/Timeline_of_historic_inventions]]  
 
-[[Inventions]] of the [[neolithic]] Following [[Paleolithic inventions]]  
+[[Inventions]] of the [[neolithic]] Following [[Paleolithic inventions]] (ommitting the [[Mesolithic]])  
 
 Agricultural and Proto-Agricultural Eras  
 
