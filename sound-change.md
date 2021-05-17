@@ -27,10 +27,18 @@ U : A E I O U V W phu bu
 V : F B PH P E  
 W : V F B PH P E  
 X : C KS K CH GH  
-Y : H G!  
+[[Y]] : H G!  
 Z : C S TZ K DJ  
 
-Over the course of three millenia, most universal sound changes did occur in the Egyptian dialects.  
+There are only a few clusters:  
+P PH F B V W U  
+Q C K G J <> D T TZ <> Z δ S Š CH C   
+M N NG <> L R   
+all can be dissolved into H/Y/W => AEIOU => ø 
+
+Which leads to the [[wildcard fallacy]]: any word can be transformed into almost any other word if one just uses sound cluster analyzes. This insight led linguist to adhering to only very strict 'formal' allowed sound changes in very narrow settings. Unfortunately, this myoptic approach is not the final solution to the messy nature of language: While it greatly increases the number of false positives and 'folk etymologies', unfortunately it also creates an abhorrent number of false negatives. Especially in contact zones of two unrelated or distantly related languages, because here borrowing usually does not follow strict formal laws, but rather the anything-goes principle: cucaracha => cockroach => Kakerlake. All changes within the above clusters (and beyond) can and will be observed. There is no simple solution to this narrow path, and every single word in [the dictionary](https://en.wiktionary.org/wiki/word#Translations) will potentially create an endless source of debates for linguists, securing their profession ad infinitum. Fortunately if one takes a step back and treats all potential word pairs as an opinionated collections of probable relatives (if a contact between languages is reasonable plausible) the situation is less dire: With the methods of mutational similarity, we might get better insights into relationship trees and can compare connected languages which are traditionally not considered to be related. The languages of the [[Neolithic]] homeland are of outmost interest: It seems very plausible that at the time of Gobleki Tepe and Jerusalem, people in the fertile crescent (including Turkey, South Caucasus and Iran) spoke languages which had at least some impact on slightly later proto languages: Proto-Semitic, Proto-Caucasian and [Proto-Indo-European](PIE).
+
+Over the course of three millennia, most universal sound changes did occur in the Egyptian dialects.  
 
 There are some specific regional Egyptian sound changes (those which linguists adore) but most often it is best to think of **sound distributions**, in fact probability distributions, if one encounters an Egyptian sign. So instead of strictly reading 𓏏 as T, it is best to keep in mind that it also carried at least its natural partner distribution D T TH δ, if not phonetic values DZ DJ DS in certain dialects / epochs. D and T are the most stable.  
 
