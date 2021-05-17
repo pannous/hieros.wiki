@@ -8,7 +8,7 @@ B : V F P MB W ᵠHUO
 C : CH K Q Z S [[Š]] G ⇨ DJ  
 D : T DZ DJ [[δ]] ⇨ S  
 E : A E I O U V W fe er el en we  
-F : V B PH P E W [G](fg)!  
+F : V B PH P E W    
 G : CH K Z DJ Š C Q [R](gr)  
 H : * A E I O U HR CH K G  
 I : A E I O U ain air il vi wi fi  
@@ -52,7 +52,7 @@ Less often indirect sound changes occur through partners.
 N Ñ NG  ⇨ G
 R RW WR ⇨ W [[𓍢]] root,wurzel < WRZ/RWTS •wz[[erl]]
 Q KW W  ⇨ V (lux,lupo,wolf<georg) [[PIE]] [[peculiar]]ity
-G GH ⇨ F (enough)
+G [GH](fg) ⇨ F (enough)
 T δ ⇨ S
 K C ⇨ S (centum/satem)
 
