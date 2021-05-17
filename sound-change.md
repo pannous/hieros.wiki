@@ -71,4 +71,4 @@ As random mutations all sounds can be changed to other sounds for various reason
 
 Because of human lazyness and the tendency to save energy, the usual direction of sound change is from hard sounds to soft sounds.
 (Todo: link list of exceptions)
-Once a word is (almost completely) worn down, in extreme cases to a single vowel (aqua => eau => 'o'), it will commonly be recombined with specifications (eau-mineral) and ultimately replaced with specifications, grammatical variants, different roots or reset to older versions of the words roots.
+Once a word is (almost completely) worn down, in extreme cases to a single vowel (aqua => eau => 'o'), it will commonly be recombined with specifications (eau-mineral) and ultimately replaced with specifications, grammatical variants, different roots or reset to older versions of the words roots. It can also be re-imported through (un)grammatical variants of neighbor languages.
