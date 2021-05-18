@@ -12,6 +12,8 @@ Whatever 𒂠 G̃IR15, 𒆪 KU® (guerre) … might have meant, pheme.[géro](hi
 
 ![](https://share.icloud.com/photos/0UZ3WLRen699cc-Pxk82Fcv-g)  
 
+[CORPUS](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=all#)
+
 because of the multiple languages spoken in the reason of Sumer and Babylon there is much confusion in the reconstructed phonology of the signs.  
 
 
