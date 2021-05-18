@@ -5,6 +5,7 @@ Meter Maß ⇦ ܡܛܪܐ‎ meṭrā מָטָר‎ matár مطر‎ mwater Wasser
 Meter [[𓍰]]𓏏 measure مؤسسة ! 𓌓𓏏𓏤 Maß 𓏠𓈖𓏴𓏌 [[Menge]] [[𓍅]] 𓍆 (Vollmaß) 𓎔𓏛𓅓 corn-measure 𓋾𓈎𓏏𓌽 = 𓌿  
 Maß 𓅓𓂝𓆼𓄿𓏏𓌙𓌙𓍝 balance Mathat ⇔ ⲙⲁϣⲓ muwazana  
 Mother [𓅐](𓅐)  
+Mati [[𒆤]][[𒋾]] ~ 𐎫𒋾 Truth <> Mata 𐎶𐎠𐎫𐎠  
 [Master](Master)  
 Martha  
 [uma](ma)[Order](Order)  
