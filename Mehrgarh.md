@@ -64,4 +64,4 @@ Speculative map could be wrong
 
 [[Eneolithic]] relations  
 
-maybe [Aratta](https://en.wikipedia.org/wiki/Aratta) ?
+maybe [Aratta](https://en.wikipedia.org/wiki/Aratta) <> [[Jiroft]] ?
