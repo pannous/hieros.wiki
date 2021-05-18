@@ -63,3 +63,5 @@ Speculative map could be wrong
 [Mesopotamia_relations](https://en.wikipedia.org/wiki/Indus%E2%80%93Mesopotamia_relations)  
 
 [[Eneolithic]] relations  
+
+maybe [Aratta](https://en.wikipedia.org/wiki/Aratta) ?
