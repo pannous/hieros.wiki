@@ -13,7 +13,7 @@ In fact most known ancient Wanderwords have a representative in the Egyptian lan
 some prominent examples are:  
 
 𓎛 𓆰 𓈖 𓏌 𓏲 𓈗 𓈘 	canal	 ➙  канал الق.  
-𓎛 [𓆰](𓆰) 𓈖 canna (“cane, reed”), κάννα “reed”, Akkadian 𒄀 (qanû, “reed”), Sumerian 𒄀𒈾 (gi.na)  
+𓎛 [𓆰](𓆰) 𓈖 canna (“cane, reed”), κάννα “reed”, Akkadian [[𒄀]] (qanû, “reed”), Sumerian 𒄀𒈾 (gi.na)  
 𓎛 [𓆰](𓆰) 𓈖 canna (“cane, plant”) 𒌑 šammu <?> 𒉌 šaman oil  
 𓎛 [𓆰](𓆰) 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir 
  
