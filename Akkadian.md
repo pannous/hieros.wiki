@@ -1,5 +1,7 @@
 Semitic dialects Akkadian, Babylonian and Assyrian versus [[Sumerian]]  
 
+[Syllabary](https://en.wikipedia.org/wiki/Cuneiform#Syllabary)
+
 https://en.wiktionary.org/wiki/Category:Cuneiform_block  
 https://en.m.wiktionary.org/wiki/Category:Sumerian_lemmas  
 https://en.m.wiktionary.org/wiki/Category:Akkadian_lemmas  
@@ -7,6 +9,16 @@ https://en.m.wiktionary.org/wiki/Category:Akkadian_lemmas
 Just as the latin alphabet was not merely used to write the latin language, Akkadian was used to wright foreign languages as well, including Elamite and Hittite.  
 
 The Akkadian syllabary and the Egyptian proto-[alphabet](Alphabet) converged to the first known true alphabet in [Ugaritic](Ugaritic) about 1400BC.  
+
+There is an astonishing continuity to this day:
+Akkadian
+Nom.: bētu
+Acc.: bēta
+Gen.: bēti
+literary Arabic
+Nom.: بَيْتُ (baytu)
+Acc.: بَيْتَ (bayta)
+Gen.: بَيْتِ (bayti)
 
 Sargon of Akkad (/ˈsɑːrɡɒn/; Akkadian: [[𒊬]][[𒊒]][[𒄀]] Šar-ru-gi),[3] also known as Sargon the Great,[4] was the first ruler of the Akkadian Empire, known for his conquests of the Sumerian city-states in the 24th to 23rd centuries BC  
 Rimush (or Rimuš, [[𒌷]][[𒈬]][[𒍑]] Ri-mu-uš) was the second king of the Akkadian Empire. Hormuz?  

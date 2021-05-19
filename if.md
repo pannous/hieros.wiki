@@ -1,4 +1,4 @@
-[𓇋](𓇋)[𓂋](𓂋)  
+[𓇋](𓇋)[𓂋](𓂋) [[conditional]] 
 
 ار‎ (ar) Bakhtiari: Persian! < اگر‎ (agar)  
 
@@ -10,5 +10,6 @@ Pashto: که چېرې‎ (ka čere), که‎ (ps) (ka)
 Balkan: а́ко (bg)  
 ruguo ruo若 < ROCK/Agade  
 
-whether < feather  
-wäre … gar  
+[𓇋](𓇋)[𓂋](𓂋)  whether < feather 
+[𓇋](𓇋)[𓂋](𓂋)  wäre verily … gar ghar far for(if) falls ġefeall 
+𓇋𓂋 <> [[part]] [[either]] [[or]] / [[and]]  

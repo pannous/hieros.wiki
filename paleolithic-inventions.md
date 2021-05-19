@@ -6,7 +6,7 @@ The dawn of homo sapiens around 300 ka coincides with the start of the Middle Pa
 
 * c. 700 ka:  Acheulean hand axes (or 300ka?)  
 
-* c. 320 ka: _The **trade** and **long-distance transportation** _of resources (e.g. obsidian), use of pigments, and possible making of projectile points in Kenya  
+* c. 320 ka: **trade** and **long-distance transportation** of resources (e.g. obsidian), use of pigments
 * 279 ka: Early **stone-tipped projectile weapons** in Ethiopia[23]  
 * 250 ka: small **[flake-tools](https://en.wikipedia.org/wiki/Levallois_technique)**  
 * c. 200 ka: **grass sleeping mats**, their ash as **insecticide**, Border Cave workshop near fire  
@@ -18,7 +18,7 @@ The dawn of homo sapiens around 300 ka coincides with the start of the Middle Pa
 * 100 ka: Ostrich eggshells **bottles**, [crystal collection](https://www.sciencealert.com/someone-in-the-kalahari-collected-crystals-a-whopping-100-000-years-ago)  
 * 100 ka: Compound **paints** made in South Africa[31][32][33]  
 * 100 ka: structure: [series of sandstone blocks](https://ancientegyptonline.co.uk/paleolithic/) set in a semi-circle with a 180cm by 120cm oval foundation dug 30cm deep  
-* 100 ka: **Funerals** (in the form of **burial**) in Israel[34]  
+* 100 ka: **Funerals** (in the form of **burial**) in [Israel](https://en.wikipedia.org/wiki/Burial#History)/[Kenya](https://www.reuters.com/lifestyle/science/childs-burial-78000-years-ago-kenya-was-homo-sapiens-milestone-2021-05-05/)[34]  
 * 90 ka: **Harpoons** in the Democratic Republic of the Congo.[35]  
 * 77 ka: **Beds** in South Africa[36] **Artistic markings** **counting**?  
 * 70-60 ka: Oldest **arrows** (and evidence of bow-and-arrow technology), and  

@@ -1,0 +1,1 @@
+[[𓐍]] kara kala (char color)  

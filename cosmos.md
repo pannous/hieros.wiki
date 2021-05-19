@@ -2,6 +2,7 @@ In the Egyptian [cosmos](kish) and geography,
 duality [𓈋](𓈋)[𓈇](𓈇)[𓅒](𓅒)  
 Trinity [𓈉](𓈉)[𓇾](𓇾)  
 4-ness [𓊖](𓊖)[𓊽](𓊽)  𓉽 𓉽 𓉽 𓉽 four posts of the sky  
+[Cosm](zusam)os [[𓊃]] togetherness
 All-ness [𓎟](𓎟) were important.  
 
 also see [numbers](Numbers)  
@@ -10,6 +11,7 @@ also see [numbers](Numbers)
 1) Erst Air [𓄿](𓄿) [𓇯](𓇯) [𓉔](𓉔)𓄿𓏏𓇯 haute photair first  
 2) Dual [𓈋](𓈋) *dval valley Tal tell(hill) 𓈋 devil dvelling [𓈇](𓈇)taui II lands  
 3) Trinity [𓈉](𓈉)[𓇾](𓇾) Terra terrain territory  
+4) zəmin [[𓊃]] ज़मीन zamīn zemin chan saran (Zimmer<timber-floor)
 4) Four quarters [𓊖](𓊖) KurOrt Center Court [𓊖](𓊖) 4 cardinal corners of cities, earth and sky:ciel  
 8) ∞ 𓅘𓎛𓇳𓎛 eternal ∞ 𓎛[𓎛](𓎛)[𓇳](𓇳) dura vs 𓆓𓂧𓊽 steady 𓆓𓏏𓏤𓆓𓏏𓇾  [𓊨](𓊨)[𓊖](𓊖)  
 
@@ -17,10 +19,14 @@ Some hieroglyps/concepts look a bit like puzzle pieces for children:
 [𓇯](𓇯) air, the word for air is simply written as Air [𓄿](𓄿)  
 [𓎟](𓎟) all, the word for all is related to [𓎡](𓎡) kalla=all@Hebrew Kelle=jug@german  
 [𓈋](𓈋) dval, dual for tell(hill) and Tal(vale) vs [𓏏](𓏏) tell Delle  
+[[𓊃]] zəmin ज़मीन zamīn zusammen-[zimmern](Bretter die die Welt bedeuten): ground, floor  
 [𓇾](𓇾) ter, terra, terrain: earth  
 [󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign)  
+[[𓃹]] كَوْن‎  kawn (Cosmos / Sein / Sank [[𓃶]]) 
 
 [[𓊖]] cities built "reproducing the model of the [universe](kur)" as described in the Vedas and the Avesta!  
+
+[[𒄭]] GAL > hole whole [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) [[𒆸]] [[口]] kou [[𓎟]] Kuhle vs 🌍 Kugel? 
 
 The division of the world into four quarters and Cardinal points is a core part of the Copper King believe system, featuring especially prominently on [painted bowls](swastika)  
  ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/C_Group_bowl.jpg/220px-C_Group_bowl.jpg)  

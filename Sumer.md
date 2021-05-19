@@ -66,3 +66,9 @@ Ur,Uruk,Eridu south harbors
 
 Lagash&Umma fighting  
 [[Susa]] [[Elam]]ite partner/adversary  
+
+Some 90% of the hundreds of thousands of tablets found in ancient cities such as Nippur and Girsu remain untranslated.
+
+Early Sumerian epics indicate an unusually intimate relationship between Sumer and an otherwise unknown land called [Aratta](https://en.wikipedia.org/wiki/Aratta).
+
+[CORPUS](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=all#)

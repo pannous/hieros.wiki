@@ -1,5 +1,23 @@
 [Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European_language) is the consensus Theory in which many of the commonly spoken languages in the world from English to Hindi derive from pioneering groups of 'settlers' who conquered the world with horses some ⋍5000 years ago.  
 
+[Lexicon](https://lrc.la.utexas.edu/lex/master)
+
+In pre-state societies, languages are thought to spread primarily through the movements of people.
+
+After the last ice age the lineages of Eurasia, quite separately clustered at that time, entered an age of great genetic mixing.  
+
+The (most dominant) root of the PIE language likely formed when three people met and mixed north of the black sea:
+1. caucasian potters 
+2. early european farmers and coppersmiths
+3. nordic shamans (EHG)
+
+In this process PIE was formed by components of other proto languages:  
+* **semitic** from the mesopotamian roots of agriculture (J1,J2)   
+* maybe proto PIE from the **megalithic** societies spreading from Göbleki Tepe  (H,T,R) 
+* picking up **caucasian** by the northern spread before 4000 BC  (G)  
+* **turk** from the steppes  (Q,C)
+* **uralic** from the northern borders (I,N)
+
 Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the gates of Sumeria and Egypt, but that they went straight through them. Either by forming the founding brotherhood of the international elite (which is depicted in Egyptian or Armana letters), or at the very least being in continuous strong contact with the ancient superpowers, leaving tremendous marks on all languages of Eurasia [and Egypt](Highlights).  
 
 Genetic studies revolutionize the fields of history and archaeology. While at the end of last century big migration theories (Völkerwanderungen) came largely out of vogue, thanks to modern DNA sequencing techniques, we now know that indeed Neolithic and Chalcolithic founding populations often almost completely replaced their Mesolithic anchestors. An interesting hotspot was around the Black Sea, where the last big replacement wave arose.  

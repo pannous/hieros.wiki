@@ -1,5 +1,7 @@
 NUMBERS  
 
+![](https://upload.wikimedia.org/wikipedia/commons/b/bc/Coud%C3%A9e-turin.jpg)
+
 العداد iladad [[total]] 𓏏𓏏𓏝 = number#  
 
 𓏏 𓈖 𓏌 𓅱 𓏛 𓏥	(pl.) number    tantamount tenure?  
@@ -28,10 +30,10 @@ compute ⇔ [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic
 𓊃𓊪[𓊗](𓊗) ⇔ 𓎛 𓋴𓃀𓐎 okubala,kubara 𓁹.𓐎𓏛  
 𓊃𓊪𓊗 simpel<temp πτωμα ptoma (time) symptom [sambet](sambet) [7](7) septime [10](10)?  
 
-
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history, they seem to be similar to familiar European roots:  
 
-0 none [𓂜](𓂜)𓈖  nile nulla  
+[[𓂋]] part fraction remainder 𓂋 𓏠 𓈖 𓂢 𓈇 [[side]], [[half]] [[𓐛]]  
+[[0]] none [𓂜](𓂜)𓈖  nile nulla 𓄤𓈖𓆑𓂋 normal null  
 1 wa'  [𓅱](𓅱)[𓂝](𓂝) uno [[𓏤]]  
 2 tvi [𓍘](𓍘)[𓇋](𓇋) = 𓏮 ⋍ [𓈇](𓈇) = tawi  
 3 cird [𓐍](𓐍)[𓏏](𓏏) thirdh 𐎘𐎍𐎘 shams  
@@ -50,7 +52,8 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 
 
 0 none [𓂜](𓂜)𓈖  
-0 null nile 𓂜[𓈖](𓈖)  
+0 null nile 𓂜[𓈖](𓈖)   
+0 normal null 𓄤𓈖𓆑𓂋 never nirvana  
 0 nula nile 𓂜[𓈖](𓈖) => semitic la ¬  
 0 [𓅓](𓅓) manu@celtic 𓂜 empty hand  
 0 𓅓𓐍 mnacht = nought,nix, new-moon  

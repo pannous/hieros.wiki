@@ -1,3 +1,6 @@
+son ⋍ [[Zahn]] [in sumerian](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
+son ⋍ zwein ~ teen [[2]] ≠ [[twin]]  dumu > son  
+
 𓅭𓇳 son ⋍ sun  
 𓅬 𓅭 Ganter *GentiRa 𓅭𓇳  
 𓅬 𓅭 gentil (“high-born, noble”) genese genesis  

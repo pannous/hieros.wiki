@@ -5,7 +5,7 @@ Before the rise of the [Brotherhood of Copper Kings](home), the early farmers sp
 
 [[https://en.wikipedia.org/wiki/Timeline_of_historic_inventions]]  
 
-[[Inventions]] of the [[neolithic]] Following [[Paleolithic inventions]]  
+[[Inventions]] of the [[neolithic]] Following [[Paleolithic inventions]] (omitting the [[Mesolithic]])  
 
 Agricultural and Proto-Agricultural Eras  
 
@@ -23,7 +23,7 @@ Other prey included large wild animals such as onager, sheep, and cattle, and sm
 
 [12.8 ka Hureyra was hit by a comet](https://www.nature.com/articles/s41598-020-60867-w)  
 
-It was during the intentional sowing of cereals in more favourable refuges like Mureybet that these first farmers developed domesticated strains during the centuries of drought and cold of the Younger Dryas. When the climate abated about 9500 BCE they spread all over the Middle East with this new bio-technology, and Abu Hureyra grew to a large village eventually with several thousand people.  
+It was during the intentional sowing of cereals in more favorable refuges like Mureybet that these first farmers developed domesticated strains during the centuries of drought and cold of the Younger Dryas. When the climate abated about 9500 BCE they spread all over the Middle East with this new bio-technology, and Abu Hureyra grew to a large village eventually with several thousand people.  
 
 [Natufian](https://en.wikipedia.org/wiki/Natufian_culture) 12,000 – 9,500 BC  
 ![](https://upload.wikimedia.org/wikipedia/commons/8/89/NatufianSpread.svg)  
@@ -44,7 +44,7 @@ There was considerable overlap between the development status as even today ther
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
 * ? Ka: [[basket]]s  
 * ? Ka: care for the dead  
-* ? Ka: hunter-collectors built up stores for longterm food security  
+* ? Ka: hunter-collectors built up stores for long-term food security  
 * ? ka: kites, ditches, traps and fences?  
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
 * ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
@@ -84,7 +84,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 6500 BC Proper **windows** and **doors** in Basta near Beidha  
 * 6500 BC Evidence of **lead smelting** in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
 * 6400 BC [tholoi](kurgan) burial buildings in Yarim Tepe  
-* 6200 BC Community vessels 85 litres, [Nea Nikomedeia](https://en.wikipedia.org/wiki/Nea+Nikomedeia), Greece  
+* 6200 BC Community vessels 85 liters, [Nea Nikomedeia](https://en.wikipedia.org/wiki/Nea+Nikomedeia), Greece  
 * 6200 BC **Hip roof**, clay mixed with hay over thatch  (todo: older!)  
 * 6200 BC spindle **whorls** for spinning **wool**, Nea Nikomedeia, Greece & Iran! =>  
 * 6200 BC woolen threads, ropes, lines, **leashes**! (woolen cloth and laces only 2000 years later!)  
@@ -97,14 +97,14 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 6th **Pebble streets** in Yarmukian  
 * 6th **courtyard** houses, ranging between 250 and 700 m² in Yarmukian  
 * 6th [Yarmukian ](https://en.wikipedia.org/wiki/Yarmukian) : 4.15 m well  
-* 6th Hassuna: jar burials with venus & food => belief in the afterlife  
+* 6th Hassuna: jar burials with Venus & food => belief in the afterlife  
 
 * 6th millennium BC: **Irrigation** in Khuzistan, Iran  
 * 6000-3200 BC: **Proto-writing** found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.  
 * 5500 BC: Barbie **doll**   , Hamangia?  
-* 5300 BC: the village of [Hacilar](https://en.wikipedia.org/wiki/Hacilar) was heavyly **fortified** and had a small temple… newcomers!  
+* 5300 BC: the village of [Hacilar](https://en.wikipedia.org/wiki/Hacilar) was heavily **fortified** and had a small temple… newcomers!  
 * 5300 BC: [[War]] massacres genocide (again?)  
-* 5000 BC: **Copper smelting** in Serbia, after millenia of cold metal working  
+* 5000 BC: **Copper smelting** in Serbia, after millennia of cold metal working  
 * 5000 BC: **Cotton** thread, in Mehrgarh, Pakistan, connecting the copper beads of a bracelet.  
 * 5000 BC: Seawall in Israel  
 * 5th millennium BC: Lacquer in China  
@@ -116,18 +116,18 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 4700 BC **Irrigation** at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf  
 * 4500–3500 BC: **Lost-wax casting** in Israel or the Indus Valley  
 * 4400 BC: Fired **bricks** in China.  
-* 4000 BC?: [silver](https://en.wikipedia.org/wiki/Silver#History) Carpatho-Balkan zone  
-* 4000 BC artificial **harbor**, [Limantepe](https://en.wikipedia.org/wiki/Limantepe) izmir, Anatolia  
+* 4000 BC?: [silver](https://en.wikipedia.org/wiki/Silver#History) Carpatho-Balkan zone, 3600BC [Tepe Sialk](https://en.wikipedia.org/wiki/Tepe_Sialk)   
+* 4000 BC artificial **harbor**, [Limantepe](https://en.wikipedia.org/wiki/Limantepe) Izmir, Anatolia  
 * 4000 BC: Probable time period of the first diamond-mines in the world, in Southern India.  
 * 4000 BC: **Paved roads**, in and around the Mesopotamian city of Ur, Iraq (pebble roads see above)  
 * 4000 BC: **Plumbing**. The earliest pipes were made of clay, and are found at the Temple of Bel at Nippur in Babylonia. Earthen pipes were later used in the Indus Valley c. 2700 BC for a city-scale urban drainage system, and more durable copper drainage pipes appeared in Egypt, by the time of the construction of the Pyramid of Sahure at Abusir, c.2400 BCE.  
-* 4000–3500 BC: **Wheel**: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture), reaching Harappa 3500 BC and China. Slow wheel Tournette replaced by fast wheels after 3100 BC)  
+* 4000–3500 BC: **Wheel**: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture), reaching Harappa 3500 BC and China. Slow wheel tournette replaced by fast wheels after 3100 BC)  
 * 4000-3500 BC: specialized ropes from fibers of reed, palms, flax, grass, papyrus, leather, or hair (China 2800BC)  
 * 3500-2500 BC: Wheeled **carts** replacing drawn **sledges**  
 * 3800-3500 BCE **ox-plough** Bubeneč, Czech Republic (replacing hoe [[𓌸]]and hand-ard 𓆱 𓏏 𓏤 rods) !  
 * 3630 BC: **Silk** garments (sericulture) in China  
 * 3500 BC: Domestication of the **horse** (maybe 1000 years earlier) as pack & drough animal, riding maybe later.  
-* 3500 BC: **Wine** as general anesthesia in Sumer, after millenia of usage as durable **juice**  
+* 3500 BC: **Wine** as general anesthesia in Sumer, after millennia of usage as durable **juice**  
 * 3500 BC: **Seal** (**emblem**) invented around in the Near East, at the contemporary sites of Uruk in southern Mesopotamia and slightly later at Susa in south-western Iran during the Proto-Elamite period, and they follow the development of stamp seals in the Halaf culture or slightly earlier.  
 * 3400-3100 BC: **Tattoos** in southern Europe  !!  
 * 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)  
@@ -139,5 +139,5 @@ Final stage of Neolithic between proper copper age and bronze age: [Halaf](https
 
 ![](https://upload.wikimedia.org/wikipedia/commons/e/ec/Mesopotamian_Prehistorical_cultures.jpg)  
 
-Next see the spread of the [[Eneolithic]], Chalcolithic [[Inventions]] between [[vinca]] [[Varna]] and [[Mehrgarh]]  
+Next see the spread of the [[Eneolithic]], Chalcolithic [[Inventions]] between [[Vinca]] [[Varna]] and [[Mehrgarh]]  
 
