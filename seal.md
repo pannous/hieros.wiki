@@ -1,0 +1,22 @@
+# seal
+
+𓋴 𓍑 𓏏 𓅱 𓋩||seal| signature < Siegel signal  sign 
+𓋴 𓍑 𓄿 𓇋 𓇋 𓏏 𓋩||seal|szaiiith <> Zeichen
+
+𓐍 𓏏 𓅓 𓇋 𓇋 𓏏 𓋩 𓉐||sealed chamber|guard ^^^ Court 
+𓐍 𓏏 𓅓 𓋩||seal| Kettenm  خَتْم‎ ḵatm 100% Ger/Arabic ختم xatm ख़त्म <> [[cut]]
+
+𓋩 𓏤 𓃒 𓏥||cattle|cattle ← kette !! / 𒀖 ⇔ 𒀚 Heart
+𓋩 𓏤 𓊌||seal|signet / sankett
+
+𓋩 𓅓 𓀜||seal| mudrā <> musar 𓏶𓅓𓏮𓂋𓈖𓆑  𓍷 
+
+𓋨 𓅱||seal-bearer|
+
+𓂭 𓂝 𓅱 𓏏 𓋩||signet, seal|poünt = point seal
+𓂭 𓂝 𓏏 𓋩||signet, seal| signet ~ spinget
+𓂭 𓅱 𓏏 𓍶||signet, seal| spanges 𓍶
+
+[[reverse]] : 𓏏𓂝𓂭𓋩 ⲧⲟⲡ⳼ ↔  ⲧⲱⲃ  ⲧⲏⲃ    to seal <> Stube
+
+SI/GUL [[𒄢]] gyl seal
