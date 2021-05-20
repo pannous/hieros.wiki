@@ -72,14 +72,14 @@ SU | sign | meaning
 SUr	|	[[𒋢]] | DER: [[leather]]  
 SU3	|	[[𒋤]] | serpent 
 SU4	|	[[𒋜]] |[[𒋗]] su,she,sein [[𒋙]]   
-SU6	|	[[𒅾]]  
+SU6	|	[[𒅾]] | 𒅗 SU 
+SUB	|	[[𒅢]]  | 𒅗 SU
 SU7	|	[[𒇭]] | [[𒇬]] × ŠE [[𒊺]] SUR12
 SU11	|	[[𒅗]] | speak 
 SU13	|	[[𒁍]] | SIR 𒁍 𓋴𓂋𓏮[[𓃱]] [[groß]],long   
 SUD4	|	[[𒁍]] | 
 SUD	|	[[𒋤]] | snake 
-SUB	|	[[𒅢]]  
-SUB6	|	[[𒋳]] | ∑ 
+SUB6	|	[[𒋳]] | ∑ TAG
 SUD2	|	[[𒋥]] | Rad/t
 SUEN	|	[[𒂗𒍪]]  
 SUG	|	[[𒆹]]  

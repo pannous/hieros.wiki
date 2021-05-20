@@ -1,4 +1,6 @@
 [𓈝](𓈝)𓅓𓏏𓂻 march (der Marsch)  
+𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark ++  
+
 ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ⋍rh/hr ⲟ=𐤏=ס	!)  
 mesziah marschier ++ المشي  
 masha@HE  
@@ -8,3 +10,6 @@ mashi@PER
 𓆷𓄿𓊃𓂻  marsh (die Marsch)  
 [[𓆊]] ⋍ [[𒈲]] •[[MARSH]] 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥  
 𓆙 ⋍ 𒈲 MUŠ •MARSH 𓆙 Mar@PERSIA @ [[𓄟]]  
+
+𒀀𒂵𒈬𒌝 a-ga-mu-um 𒀀𒂵𒄠 agammum “marsh/pond” 𒀂 agam : Aqua mess,Moor,morast,marsh
+𒀀𒂵𒈬𒌝 a-ga-mu-um <> مانداب‎ mândâb مرداب‎ mordâb (marsh)

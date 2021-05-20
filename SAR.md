@@ -1,4 +1,6 @@
 Schar sehr 	 多少 duōshao ⇔ 大dà [DAR](dar)  
+
+𒊬 SAR shar
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [[𓐍]] [[Gyro]] 𓀠 [QAR](https://github.com/pannous/hieros/wiki/kur)  
 [[𓇳]] Sarah [[𒊓]][[𒄴]] sa-aḫ  
 𓇳 So[[Ra]]d > solar  
@@ -35,3 +37,5 @@ SAR vs
 稍微 shāowēi		 	ein wenig  
 略微 lüèwēi		 	little  
 微 wēi		 	wenig  
+
+𒃤   GÁ × SAR  𒂷𒊬
