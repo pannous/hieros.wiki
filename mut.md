@@ -1,4 +1,4 @@
-[𓅐](𓅐) Mutter  
+[𓅐](𓅐) Mutter Mother Nature   
 [𓅐](𓅐) [Musen](Musen) [𓄟](𓄟)  
 [𓍝](𓋬) Maat Maß 𓐙𓏏𓏛 mWahrheit  
 [𓋬](𓋬) Mathematik 𓍅[Maß](𓍅) 𓌴𓏏 & Morder  

@@ -60,7 +60,7 @@ GAŠAM	|	𒉣𒈨𒋳|
 GAŠAN	|	𒃽 | Geishane gyne
 GAZ	|	𒄤|  
 GAZI	|	𒃢|  GA 𒂷 PI 𒉺
-GE	|	𒄀|  
+GE	|	𒄀| Gerste grass 
 GE2	|	𒆤|  
 GE6	|	𒈪|  
 GE22	|	𒀺|  
