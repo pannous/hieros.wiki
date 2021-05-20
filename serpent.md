@@ -22,3 +22,5 @@
 
 at least they got the Š right:  
 UŠUM	| [[𒍘]] | Schlange, a [[serpent]]  
+
+SÍR 𒁍 syringe 𒋤 serpent [[𒈲]] [Mu](ma)š…

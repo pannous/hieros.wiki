@@ -15,8 +15,8 @@ SU13	|	[[𒁍]]  | •spritze 𒁍 pull
 SUB	|	[[𒅢]]  
 SUB6	|	[[𒋳]]  | TAG 𒋳 attack tackle, touch 
 SUD	|	[[𒋤]]  | serpent
-SUD2	|	[[𒋥]] | Rad 
 SUD4	|	[[𒁍]]  
+SUD2	|	[[𒋥]] | Rad /t
 SUEN	|	[[𒂗𒍪]]  
 SUG	|	[[𒆹]]  | 𒆸 + [[𒀀]] 
 SUG4	|	[[𒋤]] | snake 

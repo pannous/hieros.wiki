@@ -1,1 +1,0 @@
-Wandering loanword = [Wanderwort](Wanderwort)  

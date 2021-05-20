@@ -6,6 +6,7 @@ shar < [𓇓](𓇓)𓏏 > sultan
 
 ش ر ف sharif honor, noble => [[sir]] ≠ sheriff (scīrġerēfa shire +‎ ġerēfa:Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
 
-###  grammatical suffix i[[ty]]  
-𒈗𒌓 lugal.ud legality / sovereignty šarrūtiya  
-𒈗𒋾𒅀 lugal.ti.y legality : kingship
+SAR [[𒊬]]|[[shar]] 👑 [[𓈙]]𓏤𓈉 garden [[𓋓]]
+
+𒈗𒌓 lugal.ud legality / sovereignty **šarrūtiya**  
+

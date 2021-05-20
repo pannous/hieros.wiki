@@ -227,7 +227,7 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
 [[𒌵]] URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu ⇔ 𒃻 šá  city!  
 [[𒃲]] *Gur [𓅨](𓅨) Gul ⇔ 𒐼 Šar ⇔ 𒆳 KÚR ⇔ 𒃼 Gar  
 [[𒌷]] Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters Γ𒂅𒂆 Gammas  
-[[𒂡]] KESH/KEŠ_𒆟 Kreuz! 𓋹 ancearth 𒀭𒆠𒁴 𓃶  
+[[𒂡]] KESH/KEŠ casa 𒆟 Kreuz! 𓋹 ancearth 𒀭𒆠𒁴 𓃶  
 [[𒍏]] urud Erz (pures) քար kʿar chert kʰɑɾ(z) Quartz stone !!  
 [[𒊬]] SAR garden / scribe  
 [[𒆸]] [GUR](gur)4 (KUR4) (BIG|GAP!!)  𒆼 Gar HA …  
