@@ -110,4 +110,4 @@ SUSBU2	|	[[𒈽]]
 SUSBU3	|	[[𒈹𒁍]]  
 SUŠ2	|	[[𒉌]]  
 
-see [[sh]]  
+see [[sh]]  [[su]]
