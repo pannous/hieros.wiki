@@ -30,7 +30,7 @@ person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā 
 
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chiredja 𓐍𓇋𓇋𓀔 gyerek երեխա erexa ילד ро́жба róžba Rotzbengel, Racker, Bursche
 𓐍𓇋𓇋𓀔 gyer[[mek]] [[𓄡]] round-belly-make 
-𓐍𓇋𓇋𓀔 gyer[[mek]] mac mes 𓄟 [[maisen]]
+𓐍𓇋𓇋𓀔 gyer[[mek]] mac mes 𓄟 [[Maisen]] Mäuse 𓄟𓋴𓅂 offspring 𓆣𓂋	Marien
 
 
 
