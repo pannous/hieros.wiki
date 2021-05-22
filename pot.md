@@ -10,9 +10,16 @@
 𓎾	Bail earthen ware pot <> 𓅟 𓏏 𓎼		red pot
 𓐑 ?
 
+𓃀 𓅡 𓄿 𓍒 𓏌 > 𓊪 𓊃 [[𓎸]] > 𓃀 𓇋 𓏏 [[pot]] > 𓃀 𓋴 base > vase > FAss 𓎿  
+
+𓎯 𓏏 𓏏		(divinity) Bastet Ⲟⲩⲃⲁⲥⲧⲉ
+
 𓐍𓇋𓇋[[𓀔]] gyer[[mek]] [[𓄡]] round-belly-make <> потомък potomǎk ([[pot]]=belly) पेट peṭ בֶּטֶן‎ béten बेटा beṭā pedo
 
 𓅘 𓎛 𓊪 𓊌		potter's wheel
 
 𓊪 𓏏 𓎛 𓄇		(physical) strength, power (of god,king)  **potence**
 𓊪 𓏏 𓎛		create	: ƥother ⇔ vessa @ Minoan faite @ FR
+
+𓏀 𓏏		libation vase	
+𓏂 𓅱		libation vase	
