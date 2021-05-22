@@ -38,6 +38,8 @@ ZEW Zähleinheitswort
 we see how Determinants can also act to *complete* the previous letters.  
 
 𓐍 𓂝 𓅱 𓋴 𓀜 “build” = cons+struck𓀜  
+𓐍𓇋𓇋𓀔 kurio, chi𓀔 child, הlad הלד 𓀔   
+𓄡𓇋𓇋𓂋𓏏𓀔 chird / child scird ѥti: kid + !!
 
 Terminal symbols of [nouns](Nouns)  
 
