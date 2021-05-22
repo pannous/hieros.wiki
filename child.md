@@ -1,6 +1,7 @@
 infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child  
 
-𓐍𓇋𓇋𓀔 chi𓀔 child  
+𓐍𓇋𓇋𓀔 chi𓀔 child, הlad הלד
+𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child scird ѥti: kid + !!
 [𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child  
 𓐍[𓈖](𓈖)𓀔𓀀 kinner  
 𓐍 𓈖 𓏌 𓅱 𓀔 Kinneren Kinder  
