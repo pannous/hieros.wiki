@@ -1,6 +1,6 @@
 infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child  
 
-𓐍𓇋𓇋𓀔 gyerek chi𓀔 child, הlad יֶלֶד‎  
+𓐍𓇋𓇋𓀔 gyerek chi𓀔 (κοιλία koilía [[𓄡]]) child, הlad יֶלֶד‎  
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child scird ѥti [[kid]]  
 [𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child  
 𓐍[𓈖](𓈖)𓀔𓀀 kinner  
@@ -28,8 +28,8 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā bint ben [[bone]] bin παῖς
 παῖς paîs fils παίδιον paídion paedo pedo pedi παιδί paidí
 
-𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chiredja 𓐍𓇋𓇋𓀔 gyerek երեխա erexa ילד ро́жба róžba Rotzbengel, Racker, Bursche
-𓐍𓇋𓇋𓀔 gyer[[mek]] [[𓄡]] round-belly-make 
+𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chiredja 𓐍𓇋𓇋𓀔 gyerek երեխա erexa ילד ро́жба róžba Rotzbengel, Racker, Bursche <> Bauch  
+𓐍𓇋𓇋𓀔 gyer[[mek]] [[𓄡]] round-belly-make <> потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן‎ béten बेटा beṭā  
 𓐍𓇋𓇋𓀔 gyer[[mek]] mac mes 𓄟 [[Maisen]] Mäuse 𓄟𓋴𓅂 offspring 𓆣𓂋	Marien
 
 
