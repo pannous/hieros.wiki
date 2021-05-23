@@ -46,5 +46,5 @@ Sign | Root | Base | meaning
 
 Hypothisis: add 'R' sound? gunûr grunû ?  
 KIR 𒄫 cry <= [[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]  
-𒅊 IGI-gunû : green (eye) [[𒅆]][[𒆦]]  
+𒅊 IGI-gunû = AGAR4 green (eye) [[𒅆]][[𒆦]]  
 [[𒁺]]𒆦 => 𒁼  Saat => source  

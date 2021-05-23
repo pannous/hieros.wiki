@@ -5,13 +5,13 @@
 
 phone|sign|meaning  
 --|------|--------  
-A|[[𒀀]]  
-A'|[[𒄴 ]]  
-A2|[[𒀉]]  
-A12|[[𒌓 ]]  
-AB2|[[𒀖 ]]  
+A|[[𒀀]]  | eau
+A'|[[𒄴]] | 𓉔 hall •POR 
+A2|[[𒀉]] | arm 
+A12|[[𒌓]] | Hel
+AB2|[[𒀖]]  |𓐑𓊪𓃒 ‘Apis’ 💧 AB [[𒀊]] [[water]] [[𒀀]] 💧  
 AB|[[𒀊]] |1. abba papa 2. abode  
-ABBA2|[[𒀋]]  
+ABBA2|[[𒀋]] | 𒀊 
 ABGAL|[[𒉣𒈨]]  
 ABLAL|[[𒆼]]  
 ABLAL3|[[𒇦]]  
@@ -24,43 +24,50 @@ ABUL|[[𒆍𒃲]]
 ABULA|[[𒆍𒃲]]  
 ABZU|[[𒍪𒀊]]  
 ABZUX|[[𒌤]]  
-AD|[[𒀜]]  
-AD2|[[𒄉]]  
-AD3|[[𒇼]]  
-AD4|[[𒍞]]  
-AD5|[[𒌑𒄉]]  
-AD6|[[𒇿]]  
-ADX|[[𒈕]]  
-ADX|[[𒎉]]  
-ADX|[[𒁁𒇽]]  
-ADX|[[𒇽𒃵]]  
-ADAB|[[𒌓𒉣]]  
-ADAMA|[[𒁁𒈪]]  
-ADAMIN|[[𒈓]]  
-ADAMIN2|[[𒈘]]  
-ADAMIN3|[[𒄒]]  
-ADAMIN4|[[𒉫]]  
+AD|[[𒀜]] | Vadder 
+AD2|[[𒄉]] | •D dagger [[GER]] 
+AD5|[[𒌑𒄉]] et &
+AD3|[[𒇼]] | 
+AD4|[[𒍞]]  | ad=zu 𒍝 ZA tenu
+
+AD6|[[𒇿]] | 𒇽 LU+ad Leute 
+ADX|[[𒈕]] | 𒇽 adaman?
+ADX|[[𒎉]] | 𒇽 adaman? 
+ADAMIN|[[𒈓]] | Adamen = Leute 𒇽 ² (admin@Hindu) !!
+ADAMIN2|[[𒈘]]  | Adamen = Leute (admin@Hindu) !!
+ADAMIN3|[[𒄒]]  | Adamen = Leute 𒇽 ² (admin@Hindu) !!
+ADAMIN4|[[𒉫]]  | Adamen = Leute 𒇽 ² (admin@Hindu) !!
 ADAMIN5|[[𒂛]]  
 ADAMINX|[[𒂜]]  
 ADAMINX|[[𒇽𒇽]]  
-ADDA|[[𒇿]]  
+ADDA|[[𒇿]] | Leute 
+
+…ADX|[[𒇽𒃵]]  | 𒃵 night <> laila
+…ADX|[[𒁁𒇽]] | 𒁁 BÀD 𒇽 people  
+…ADAMA|[[𒁁𒈪]] | 𒁁 BÀD.ME 
+ADAB|[[𒌓𒉣]] | 𒉣 •Erst … ?
+
 ADDA2|[[𒇼]]  
+
 ADDAX|[[LU2 gunû UŠ2]]  
 ADDIR|[[𒀀𒉺𒄐𒉻𒋛𒀀]]  
 ADDIRX|[[𒄐𒉻𒋛]]  
 ADDIRX|[[𒉺𒄐𒋛𒀀]]  
 ADDIRX|[[𒉺𒄐𒋛𒀀𒉻]]  
+
 ADKIN|[[𒋠𒇴]]  
+
 ADKINX|[[𒋁]]  
-AG|[[𒀝]]  
+
+AG|[[𒀝]] | aguilla = eagle 
 AG2|[[𒉘]]  
-AGA|[[𒂇]]  
-AGA3|[[𒂆]]  
-AGAM|[[𒀂]]  
+AGA|[[𒂇]]|𒂅 [[gunu]]  
+AGA3|[[𒂆]]|𒂅 [[gunu]]  
+AGAM|[[𒀂]]| Aᴹ×BAD  
 AGAR2|[[𒇋]]  
 AGAR3|[[𒆻]]  
-AGAR4|[[𒅊]]  
-AGARGARA|[[𒉩]]  
+AGAR4|[[𒅊]]|IGI + r [[gunu]]  green (eye)
+AGARGARA|[[𒉩]]| NUN 𒉣 [[tenû]]  Eridu 𒌷𒉣 𒊑 
 AGARIN|[[𒀌]]  
 AGARIN2|[[𒀎]]  
 AGARIN3|[[𒂼𒂆]]  
@@ -125,7 +132,7 @@ AMAŠ|[[𒁦]]
 AMBAR|[[𒆹]]  
 AMRA|[[𒄑𒈣𒊏]]  
 AMUŠ|[[𒀇]]  
-AN|[[𒀭 ]]  
+AN|[[𒀭]]  
 ANŠE|[[𒀲]]  
 ANZALUB|[[𒊮𒄀]]  
 ANZU2|[[𒀭𒅎𒈪]]  

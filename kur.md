@@ -8,7 +8,7 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 𐊨 CARIAN LETTER Q  
 𐀏 LINEAR-B SYLLABLE KA  
 𐀤 LINEAR-B SYLLABLE QE  
-[[𒉽]] Akkadian KUR (Kreuz/cross/guerre) ⚔  
+[[𒉽]] Akkadian KUR (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 𑀓 BRAHMI LETTER KA = 4  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
 [[𒄯]] Ḫar  
@@ -22,7 +22,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 
 [𓊖](𓊖) Gorod го́род قريت 𓊖𓏏𓏤 ⋍ city quarters [4](4)  
 [𓊖](𓊖) court כְּפַר 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
-[𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  
+[𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  𒁲 𒊑 zaqāru “to build high” 𒅆𒂍𒉪 ziggurat   
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Goth) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
 [𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير‎ [[𓅆]]  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  

@@ -2,12 +2,13 @@ It appears that the duplication of letters served to indicate full/prolongued/sp
 
 Unlike German, which has a similar rule, the whole word or syllable is repeated, not just the vowel.  
 
+𓎡 𓏏 𓎡 𓏏 quiet!  quuiieet vs chute-chute  
+𓃀 𓂋 𓃀 𓂋 𓊮 boil vs burn फोड़ा phoṛā 𑀨𑁄𑀟 phoḍa फुंसी phunsī pustola פוּרוּנְקֶל‎ furúnkel furie  
 𓈖 𓆑 𓈖 𓆑 𓈖 𓍢  unwind 𓆑𓈖[𓊡](𓊡) [𓍬](𓍬) vs nvnvn 'unroll'  𓆑𓏲𓏏𓊡  
-𓎡 𓏏 𓎡 𓏏 quiet!  quuiieet vs cutcut / chute.chute  
-𓃀 𓂋 𓃀 𓂋 𓊮||boil|boil vs burn  
 
 somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :  
 𓈖 𓆓 𓊃 𓆓 𓊃 𓊮||burn|incendiar ?  
+𓃀 𓂋 𓃀 𓂋 𓊮 boil pustola (𓂋=os in latin) <> δοθιήν dothiḗn ?
 𓈖 𓇋 𓈖 𓇋 Greeting! namasTe na.du  
 𓈖 𓊪 𓈖 𓊪 𓏏 𓋳||hem|Naht  
 
@@ -20,3 +21,5 @@ somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :
 
 𓅓𓂝𓅓𓂝𓄛 MaMa ⇔ 马⻢ καμηλοπάρδαλις kamēlopárdalis Kamel-Pferd@Afrikaans  
 𓅓𓂝𓅓𓂝𓄛 shiraapher=𓋴𓂋𓃱 ? [mirrored](mirrored) and [𓄛](𓄛)shir(kan) and 𓅓br and doubling  
+
+𒀀𒀀𒋻 µWater [[𓈗]]  [[doubling]]

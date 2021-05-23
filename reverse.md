@@ -9,6 +9,7 @@ Notably in [[Sumerian]] the micro etymology of compound characters reads right t
 YA 𒅀 = Y+A [[𒄿]]+[[𒀀]] < MY  𒀀 mu 𒄿 y  
 
 𒍪𒀊 ZU.AB [Abzu](https://en.wikipedia.org/wiki/Abzu) abyss  
+𒊑𒅆 IKI.RI ⲕⲁⲣⲁ kara krye kokë ϫⲁϫ čač cephal < IKI.paRI корта korta ϫⲱ čōv < ⲕⲉⲫⲁⲗⲏ (head)  
 𒀭𒂗[[𒍪]] SU.EN Sîn [can](moon) candra  
 𒈗 = [[𒃲]] + [[𒇽]] Gal+lu Gallu / Lugal (crowned king)  
 TIM 𒁴 totem with 𒈨 'me' on the right end  

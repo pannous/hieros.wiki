@@ -8,7 +8,7 @@ u did not exist as pure letter for a long time but instead developed from syllab
 phone|sign|meaning  
 --|------|--------  
 U | 𒌋/𒌑/𒅇 | [[sumerian]] [[conditional]] 𓇋𓂋 ار‎ ar < اگر‎ agar अगर егер eğer either [[whether]]  
-U	| [[𒌋]] |  und ve'et with  
+U	| [[𒌋]] |  und ve'et with 𒉿 wi 
 U3	| [[𒅇]] | [[igi]],𓇋𓎼𓂋𓀁,også,aussie,auch  
 U2	| [[𒌑]] | 1. we/I 我的 wode 2. wood 3. food 4. (bro)samen  
 U4	| [[𒌓]] | Uhr  
