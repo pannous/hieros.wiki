@@ -1,4 +1,4 @@
-AT < [[𒀜]] ANTE < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to  
+AT < [[𒀜]] ANTE 𓂜 < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to  
 
 
 [[𓏅]]𓈖𓏏 front, [[Kante]] > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí  
@@ -17,6 +17,10 @@ AT < [[𒀜]] ANTE < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to
 𓈖 𓏏 ante ⋍ iměti ⋍ nmte ⋍ имт ⋍𓈖 𓏏  
 
 𓈖 𓏏 عندي hand-I ابتِ änti   I have, you have > انا Ene I'm
+
+𓈖𓏏 or 𓂜, that is the question  
+The similarity of being/not being may have arisen through constructs such as  
+عندي شيء I have things => I aint time
 
 The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akkadian:  
 
