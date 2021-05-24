@@ -5,7 +5,7 @@ It's like saying that He=God therefore Heracles must mean 'God' + r-c-l (whateve
 
 𓇋 𓄿 𓅱 𓀀 𓏪 vi.air.on > Hiero = Old < [gero](gero)  
 
-Erde ⇔ Erd@Semitic  
+Erde ⇔ ard@Semitic 𐌰𐌹𐍂𐌸𐌰 airþa [[𓇯]]𓏏 garden E'den 𓁷𓂋𓏏𓇯  
 Germanic and Semitic words are surprisingly similar. Maybe a loanword?  
 
 Problem being, as you trace the origins of the words back through their known etymologies, they become more different instead of similar.  
