@@ -16,6 +16,8 @@ AT < [[𒀜]] ANTE < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: имѣти iměti 𓈖 𓏏  
 𓈖 𓏏 ante ⋍ iměti ⋍ nmte ⋍ имт ⋍𓈖 𓏏  
 
+𓈖 𓏏 عندي hand-I ابتِ änti   I have, you have > انا Ene I'm
+
 The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akkadian:  
 
 
