@@ -8,6 +8,7 @@ SYN 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈា
 Xûn 血 хаан къан qan кан kan gan goni gunî خوێن‎ xwén  xwîn @[Kurdish](Kurdish)  
 [[TWIN]] [[𓌢]] [2](2) 𒄷𒄭 dāmu ደም däm adam דָּם‎ dam vs արյուն aryun 𐎄𐎎 d-m dame [don](don)  
 [[TAN]] [ton](pronouns) 𒆠𒇲𒋫𒀭 ki-lá-ta-an 𓎟𓏏 ᵏalle [zusammen](con) / both => 同  
+tamam [تمام](https://en.m.wiktionary.org/wiki/تمام) entirety [[𓊃]] [[com]]pleteness  
 CHAIN ZONE [𓊃](𓊃) 串  
 COMMON commune most  
 SYM  
