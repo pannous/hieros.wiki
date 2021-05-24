@@ -16,6 +16,8 @@
 المتين 	Al-Matīn 	The Firm  
 ...  
 
+𓎟 Allah أله El:[Lord](god)  
+
 𐌲𐌿𐌸 God Jupiter COPT Gupta ⲥⲉⲃⲏⲥ 𐌸 ⋍ ⲑⲉⲟ Deus Theus Zeus  
 
 A40	𓀭	IO		seated god  
