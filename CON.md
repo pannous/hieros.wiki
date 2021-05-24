@@ -24,10 +24,11 @@ can1/shen1	参	∑ CON	take part in/participate/join/attend/to join/unequal/vari
 gǒng 廾	(two hands)	↔弓?  
 gong4 共	CON	 all together/in while/to share/common/general/together  
 JOIN junction  
+Jāmi unify 
 jie1	接	JOIN  
 jia1	枷	chain	cangue (Kragenfessel)  
 ji2	辑	ji∑ J+ Y+	gather up/collect/edit/compile  
-ji4	暨	ji4	J+	and/reach to/the end  
+ji4	暨	ji4	y J+	and/reach to/the end  
 ji	儿	2	er ji	ér ir⋍ji3 JI=J+I 丿丨=> [gir](gir) [and](and)==[[or]]  
 
 cong2	丛 ∑	cluster/collection/collection of books/thicket cong 从	[2](2)  
