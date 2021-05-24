@@ -13,7 +13,7 @@ Problem being, as you trace the origins of the words back through their known et
 This may be true for some winded branches of the language word tree, however the general picture is (or should be) that semitic have too much vocabulary and structural overlap to be merely a contact phenomenon:
 
 كيفك يا محمد؟
-Que faica ya Mohamed 
+Quė faica ya Mohamed 
 How do you do Mohamed?
 
 The list of corresponding words is [significant](http://hieros.pannous.com/)
