@@ -5,7 +5,7 @@
 𒌈 tum e.g. Reichtum  
 𒌈 dom e.g. freedom  > [[ism]]
 
-[تمام](https://en.m.wiktionary.org/wiki/تمام) entirety [[𓊃]] [[com]]pleteness
+[تمام](https://en.m.wiktionary.org/wiki/تمام) en[tirety](ter) [[𓊃]] [[com]]pleteness
 
 𒁀𒀸𒌈 bosstum⋍dignity ⇔ Baat & Baal  
 
