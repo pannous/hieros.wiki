@@ -3,7 +3,9 @@
 [[𒁴]] -tim ⋍ 𒌈 -tum  
 𒌈 -tum abstract noun suffix ⇔ -[[tion]] -[[ty]]  
 𒌈 tum e.g. Reichtum  
-𒌈 dom e.g. freedom  
+𒌈 dom e.g. freedom  > [[ism]]
+
+[تمام](https://en.m.wiktionary.org/wiki/تمام) entirety [[𓊃]] [[com]]pleteness
 
 𒁀𒀸𒌈 bosstum⋍dignity ⇔ Baat & Baal  
 
