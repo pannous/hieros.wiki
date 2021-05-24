@@ -1,5 +1,7 @@
 CON megaroot represented as 𓎛𓈖𓂝 and [𓊃](𓊃) / [𓍿](𓍿) in Egyptian  
 
+todo: merge into 𓊃
+
 [[comme]]  
 [[KUM]] 𒈪𒅍𒆪𒌝 mi-íl-ku-um mit-ihr-com (with her)  𒉺𒊏𒀝𒅗𒄠 para.kom together  
 [[KUM]]  𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !  
