@@ -17,3 +17,5 @@ Quė faica ya Mohamed
 How do you do Mohamed?
 
 The list of corresponding words is [significant](http://hieros.pannous.com/)
+
+https://github.com/pannous/hieros/blob/master/dicts/swadesh/SEMITIC.tsv
