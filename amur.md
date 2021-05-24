@@ -62,7 +62,7 @@ vs 𓍁 eke, Egge אַקער‎ m (aker) Acker ?
 𒊑𒈪𒉡 𒌑 re-mé-nu-ú compasionate  
 
 
-
+مرحبا morhaben > moin (hello)
 
 [[𓍁]] Plough 𓌸𓂋 polygamos 𓌸𓂋 philie vs play [[𓏠]]  
 
