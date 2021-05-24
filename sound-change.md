@@ -5,7 +5,7 @@ Universal vocal affinities independent of specific regional sound changes:
 
 A : A E I O U H R l m n : ain air al aph pha va av agh  
 B : V F P MB W ᵠHUO  
-C : CH K Q Z S [[Š]] G ⇨ DJ  
+C : CH K Q Z S [[Š]] G ⇨ DJ ç ⇨ Tsh  
 D : T DZ DJ [[δ]] ⇨ S  
 E : A E I O U V W fe er el en we  
 F : V B PH P E W    
