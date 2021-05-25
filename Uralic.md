@@ -9,7 +9,7 @@ Uralic|cognate|english|note
 -|-|-|-  
 minä 	|mein…|I  
 sinä 	|thyn/Dein|you|[[Turk]] sen Seine Hoheit
-hän 	|he|he or she |on onu@[[Turk]]  
+hän 	|he|he or she |[[Turk]] onu on ([[man]])  
 me 	|mir|we  
 te 	|thee|you  
 he 	|'hem|they  
