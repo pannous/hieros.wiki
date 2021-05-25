@@ -5,11 +5,11 @@ my name is Adam
 
 [Pronouns](Pronouns)  
 
-Uralic|cognate|english  
--|-|-  
+Uralic|cognate|english|note
+-|-|-|-  
 minä 	|mein…|I  
-sinä 	|thyn/Dein|you  
-hän 	|he|he or she  
+sinä 	|thyn/Dein|you|[[Turk]] sen Seine Hoheit
+hän 	|he|he or she |on
 me 	|mir|we  
 te 	|thee|you  
 he 	|'hem|they  
@@ -45,7 +45,7 @@ because sest  c’est
 because sillä sendäh sentän žentäh žentän si  
 dull: tylppä  Tölpel!  
 dumb tompa  
-rotten korhadt: corroden  
+rotten korhadt: corroded  
 rotten mäda: 	Madig ^^  
 ```  
 
