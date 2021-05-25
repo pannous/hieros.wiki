@@ -18,3 +18,7 @@ This page picks up on main evidence in including [Egyptian](Grammar), [[Turk]], 
 
  [Dravidian](Dravidian) languages also seem to be distantly related, even [Khmer](Khmer). The whole concept of purely genealogical development of languages becomes questionable once one analyses Creole languages which share equal traits of both parental languages not just in vocabulary but also in grammar. Linguists cling to the idea of monoparental language development similar to how racists cling to paternal Y-Haplogroups in the light of whole genome admixture.  
 
+The strongest evidence of some kind of common heritage, relationship, intense contact, sprachbund or hegemony is found in [[Pronouns]] and grammatical features.
+
+Eurasian languages have in common that b/p is not a grammatical suffix, with the exception of 3rd person [[who]].
+
