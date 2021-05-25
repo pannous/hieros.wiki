@@ -5,6 +5,7 @@
 [Signs](Gardiner-signs)  
 [Keyboard](http://hieros.pannous.com/)  
 [Dictionary](http://hieros.pannous.com/)  
+[Swedesh lists](https://github.com/pannous/hieros/tree/master/dicts/swadesh)  
 [Text Corpus](https://mjn.host.cs.st-andrews.ac.uk/egyptian/texts/corpus/pdf/)  
 
 [Axioms](Axioms)  
