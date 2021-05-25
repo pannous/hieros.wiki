@@ -17,8 +17,8 @@ http://laktoz.yogurtcultures.org/?subject=Abbas&case=dative&predicate=A%C5%9F%C4
 
 Turk|PIE|note  
 ---|-----|---  
-beni/eyim |	bin ich / I am !  |  
-seni 	| Er/Du sein | shen@[kartvelian](Kartvelian)  
+beni/eyim |	bin ich / I am !  |  -yam [[persian]]
+seni 	| Er/Du sein |thine shen@[kartvelian](Kartvelian) [[Uralic]]
 onu/-sin | 	on | man@french  [𓆑](𓆑)  
 bizi |	wir sind? | note -zi plural  
 sizi |	sie sind! | note -zi plural  
