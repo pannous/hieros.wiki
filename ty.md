@@ -9,16 +9,18 @@
 𒈠𒀠𒅗𒀀[[𒋾]] ma-al-ka-a-ti markant √[[malik]]  
 [[𒄷𒄭]][[𒋰]]𒁉𒆷[[𒀜]] mut-tab-bi-la-[at](ty) metal-bearing (wielding weapons)  
 
-[[𒀀]][[𒋾]] suggest old reading [[ment]] > [[matter]], [[manner]]  
-
 -地 de/dì -的 de/dì/dí  
 -दार (-dār) 	adjective-forming suffix, denoting "having, possessing" ⇔ [[do]]  
 DE = VON  
 
 (female) Noun suffix  
+-ity tranquil => tranquility, obscure obscurity
+-th heal heil حال health healthy < hale, whole 
 -त्व -tva: ‎गुरु (guru, “grave, heavy”) → ‎गुरुत्व (gurutva, “gravity, heft”)  
 -[[𒋾]] [[ter]] [[ture]] [[tion]] [[𒁴]] -tim ⋍ [[𒌈]] -[[tum]] -[[dom]]  
 -[[𒋾]] tieh ⋍ heit [[reverse]] :  
 [[𒅅]][[𒇷]][[𒋾]] (dun)ek-le-ti dunkelheit 𓎡 𓎡 [[𓇰]] darkness  
 
 Noun [[gerund]] suffix -ing: dancing as prefix [[𒉆]] [[nam]]... ⋍ [[im]] Tanze  
+
+[[𒀀]][[𒋾]] suggest old reading [[ment]] > [[matter]], [[manner]]  
