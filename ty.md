@@ -13,7 +13,7 @@
 -दार (-dār) 	adjective-forming suffix, denoting "having, possessing" ⇔ [[do]]  
 DE = VON  
 
-(female) Noun suffix  
+(female) [[Noun]] suffix  
 -ity tranquil => tranquility, obscure obscurity
 -th heal heil حال health healthy < hale, whole 
 -त्व -tva: ‎गुरु (guru, “grave, heavy”) → ‎गुरुत्व (gurutva, “gravity, heft”)  
