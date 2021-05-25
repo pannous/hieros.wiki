@@ -20,5 +20,7 @@ This page picks up on main evidence in including [Egyptian](Grammar), [[Turk]], 
 
 The strongest evidence of some kind of common heritage, relationship, intense contact, sprachbund or hegemony is found in [[Pronouns]] and grammatical features. These features are often super regional with patches extending language barriers being of special interest.
 
+It will be fascinating to link these features to genetically clusters such as east hunter gatherers, who might have possessed the first person 'bin' which was kept in Turk languages and spread to German. Now that paleo genetics offer an ever increasing finer picture of the movement, spread and distribution of people, sometimes to the family level, there is hope that in the future these developments can be connected to linguistic features. Because before the formation of states, genes and languages where _very_ highly correlated.
+
 Eurasian languages have in common that b/p is not a grammatical suffix, with the exception of 3rd person [[who]].
 
