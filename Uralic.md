@@ -48,3 +48,6 @@ dumb tompa
 rotten korhadt: corroden  
 rotten mäda: 	Madig ^^  
 ```  
+
+[[Erzya]] notable for some clean cognates:  
+𓋴 𓈖 𓃀 𓏜 šumbra шумбра somber [[sane]] healthy 
