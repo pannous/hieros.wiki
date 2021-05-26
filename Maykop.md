@@ -2,10 +2,10 @@ Most important culture linking [Vinca](Vinca), [Varna](Varna), [Uruk](Uruk), [Su
 In between the caucasian hunter gatherers CHG - EHG cline and the CHG - AF (Anatolian farmer) cline. Much mixing after 6500 BC early Volga **ceramic** (northern EHG beyond the steppe/forest border stay pure).  
 
 
-Radical **cultural** wave [[Volga]] 4850 BC (Samara II) - 4500 BC adopting copper from Stedni Stok / Balkans:  
+Radical **cultural** wave [[Volga]] 4850 BC (Samara II) - 4500 BC adopting copper from Sredni Stog / Balkans:  
 **Khvalynsk** biggest grave of the millennium, most **copper**, cattle sheep goats horses. very similar genetically (Q1a2 R1a1 R1b1a2 richest family, 77% male centered solidarity) to previous and later [[Yamnaya]] (however not identical; exact origin not yet found: probably around sea of Azov)  
 
-While [iranian](susa) and [[caucasian]] copper kings where closely related, the [[yamnaya]] where a slightly different people, but culturally strongly influenced by [[varna]]/[[maykop]] elites:
+While [iranian](susa) and [[caucasian]] copper kings where closely related, the [[yamnaya]] where a notably different people, but culturally strongly influenced by [[varna]]/[[maykop]] elites:
 ![](https://indo-european.eu/wp-content/uploads/2018/08/PCA-r1b-l51.png?x37279)
 
 Extremely expansionist: four female(!?) related individuals 4000 km apart ([[Afanasievo]]) ! (5 generations)  
