@@ -36,3 +36,5 @@ the Caucasus was a hotspot for G2,J2,T1 and R1
 The Steppe Maykop are one remarkable example of "two people one system": They were genetically closer to horse eating Botai (also breeders?) and Yamnaya, but most distinct from their cultural neighbors in the Caucasus Maykop.
 
 One can postulate that Botai were close to proto [[turk]]/mongolian languages and the PIE branches received complex consonant clusters from Kartvelian languages.
+
+Todo: analyze Svobodnoe Stedni-Stog contact zone
