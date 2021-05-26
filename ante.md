@@ -11,10 +11,11 @@ AT < [[𒀜]] ANTE 𓂜 < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to
 𓈖 𓏏 ante < hande < [[Kante]] < grant > antaa andua : give 
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: hold,had,has,have,عِنْدَ‎ ʿinda [|](reverse) tener 𓏏 𓈖  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: 有 yǒu 又 YAD 🖑 YUD™ yòu 右 友 手 乍  
-𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: heben,hebûn,𐌷𐌰𐌱𐌰𐌽,haben,habeō,have  
+𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: heben,hebûn,𐌷𐌰𐌱𐌰𐌽,haben,habeō,have [[𓃹]]
+𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: hold, هل, है, have  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: nehmend име́ть imétʹ = having  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: имѣти iměti 𓈖 𓏏  
-𓈖 𓏏 ante ⋍ iměti ⋍ nmte ⋍ имт ⋍𓈖 𓏏  
+𓈖 𓏏 ante ⋍ iměti ⋍ nmte ⋍ имт ⋍ 𓈖𓏏  
 
 𓈖 𓏏 عندي hand-I ابتِ änti   I have, you have > انا Ene I'm
 
