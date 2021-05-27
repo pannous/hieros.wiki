@@ -29,3 +29,5 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 𓋴 𓏌 𓎸 Sirup | Tropfen (Wein) ferment 𓇋 𓂋 𓊪 𓏉  
 
 كيس‎ kīs 𓎡 Taschen | šanṭa شَنْطَة‎  çantë  
+
+Greek curse tablets 300BC use retrograde writing (Spiegelschrift)
