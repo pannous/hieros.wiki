@@ -7,4 +7,4 @@ It was an irrigation economy fed by the swampy Kasamba river , the dried up plai
 Çatalhöyük exported blades and polished mirrors made from capadocian obsidian to the vast trading network, receiving sea shells from the mediterranean, malachite beads from jordan and timber from taurus communities. turkish obsidian was found in the southern levante and iran. 
 
 Secondary burial and scull plastering was widespread from Turkey to Ain Gazel in PPN. One substructure in Çayönü was a repository of sculls. Large amount of non human blood poured over pile (significance? not much)
-Headless figures accompanied by vultures
+Headless figures accompanied by vultures. Bodies beneath floors or within walls, see Shimao
