@@ -209,11 +209,14 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
 [[𒇻]] goat 𒈧 𓃶 an+kur anKett [𓋹](𓋹) 𒈦 goad(sporn)  
 [[𒆪]] ku, qú guerre tuš τόξε 🗡  
 [[𒃸]] KAR quay 𒋼𒀀?  
+[[𒂠]] ĜIR15 𒂠 gi7 civil [[𓊖]] [[sir]] [[𓋞]] (noble)
 [[𒀪]] GUD Gwδ cows [cattle](cattle)  
 [[𒊮]] ŠA® coeur [𓄣](𓄣) heart  
 [[𒄮]] SÙR kill?  
 [[𒉽]] KÚR guerre ⚔ Krieg Kreuzzug  
 [[𒉽]] KUR [[𓏴]] Kreuz / cross  
+[[𒆜]] KASKAL  •cross •calla de camino (road) 
+[[𒆜]] [caravan](http://www.sumer.grazhdani.eu/index.php) 
 [[𒄯]] same similar 1  
 [[𒄯]] kursan slave  ⇔ Kerker = Kur ⇔ court  
 [[𒊹]] šar ŠÁRA schwarz [𒈪](𒈪)  𒅎 šāru:wind/clay/im.  
