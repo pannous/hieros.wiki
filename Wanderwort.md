@@ -69,7 +69,7 @@ soap
 meter (maß)  
 green tea (not yet)  
 
-mine 𐎎𐎐 mn μνᾶ mina مَنْجَم‎ manjam 
+mine 𐎎𐎐 mn μνᾶ mina مَنْجَم‎ manjam  
 
 An alternative denomination for these kinds of words is  
 internationalisms, although some prefer to reserve the latter term for  
