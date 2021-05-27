@@ -38,3 +38,9 @@ Interestingly most words pertaining to 'down' in Egyptian start with Kh,Kr,G(S),
 𓊪 𓏏 𓐍 𓂻||cast (to the ground), put down (someone carried), be stretched out|put ground +++  
 𓊪 𓈖 𓂝 𓊛||turn upside down, turn (the eyes against someone)|wenden pöör̃ama  
 𓊜||turn upside down|  
+
+
+𓐍 𓏏 𓆑 𓁷 𓏤||in front of, in the presence of|κᾰτᾰ́ 𓆑 [[of]]/[[von]]  
+𓐍 𓏏 𓆑||enemy|χθρός cetervi *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet! 
+𓐍 𓏏 𓆑||enemy|opponent, contrahent, [[con]]+‎trahō (“drag”)
+𓎡 𓏏 𓐍 𓏏 𓏛 𓀀 𓏥 others > 𓎡 𓏏 cetera etc ceteri 𓎡 𓇋 𓇋 > hetero > [[other]] …  
