@@ -1,3 +1,7 @@
+[Dictionary](http://www.sumer.grazhdani.eu/index.php)  
+[CORPUS](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=all#)   
+
+
 The Semites designated the old language as the lisan sumeri, or language of [[Sumer]], and their own language as akkadū or [[Akkadian]]. Sumerian was first written in pictographs, then cursive scribbles and later in the Akkadian syllabus, with its direct ancestors: the Babylonian and Assyrian cuneiform script.  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Tableta_con_trillo.png)  
@@ -12,7 +16,6 @@ Whatever 𒂠 G̃IR15, 𒆪 KU® (guerre) … might have meant, pheme.[géro](hi
 
 ![](https://share.icloud.com/photos/0UZ3WLRen699cc-Pxk82Fcv-g)  
 
-[CORPUS](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=all#)  
 
 because of the multiple languages spoken in the reason of Sumer and Babylon there is much confusion in the reconstructed phonology of the signs.  
 
