@@ -31,3 +31,5 @@ Sumero means número
 ⇔ linguists lesson glissan language (tongue)  
 
 [[professions]]  
+
+𒉡 𒈨𒌍  NU.MEŠ “nomes“ figures  

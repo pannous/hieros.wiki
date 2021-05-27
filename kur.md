@@ -22,14 +22,14 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 
 [𓊖](𓊖) Gorod го́род قريت 𓊖𓏏𓏤 ⋍ city quarters [4](4)  
 [𓊖](𓊖) court כְּפַר 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
-[𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  𒁲 𒊑 zaqāru “to build high” 𒅆𒂍𒉪 ziggurat   
+[𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  𒁲 𒊑 zaqāru “to build high” 𒅆𒂍𒉪 ziggurat  
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Goth) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
 [𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير‎ [[𓅆]]  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
 [𓈊](𓈊) cird [[𒆳]] 𐘿 ⛼ 山 三 [3](3) vs [4](4) 𓊖 𐘾 quart 四 sìr  *hrids  
 [𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí сан սար sɑɾ cerro ܛܘܪܐ‎ kĩrĩma…)  
 [𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר‎, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
-𓈉 curves ق و س‎ q-w-s [[𓆙]] kurbent 𓐍
+𓈉 curves ق و س‎ q-w-s [[𓆙]] kurbent 𓐍  
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  

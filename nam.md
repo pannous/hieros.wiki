@@ -28,5 +28,5 @@ sim⇨sam 🎶
 𒉆𒁷 nehme deem make decisions  
 𒈾𒁷 na.don give (orders)  
 
-<> 𓃀𓍢 [[bu]] [[being]]- [[pro]]- -ung  
-<> [[𒁴]] -tim ⋍ [[𒌈]] -tum abstract noun suffix ⇔ -tion -ty (Reichtum, freedom…)
+⇔ 𓃀𓍢 [[bu]] [[being]]- [[pro]]- -ung  
+⇔ [[𒁴]] -tim ⋍ [[𒌈]] -tum abstract noun suffix ⇔ -tion -ty (Reichtum, freedom…)  

@@ -1,11 +1,11 @@
-[[𓍃]] tum don't मत mat 𓅓𓍃 mnot [[𓂜]]
+[[𓍃]] tum don't मत mat 𓅓𓍃 mnot [[𓂜]]  
 
 [[𒁴]] -tim ⋍ 𒌈 -tum  
 𒌈 -tum abstract noun suffix ⇔ -[[tion]] -[[ty]]  
 𒌈 tum e.g. Reichtum  
-𒌈 dom e.g. freedom  > [[ism]]
+𒌈 dom e.g. freedom  > [[ism]]  
 
-[تمام](https://en.m.wiktionary.org/wiki/تمام) en[tirety](ter) [[𓊃]] [[com]]pleteness
+[تمام](https://en.m.wiktionary.org/wiki/تمام) en[tirety](ter) [[𓊃]] [[com]]pleteness  
 
 𒁀𒀸𒌈 bosstum⋍dignity ⇔ Baat & Baal  
 

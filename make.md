@@ -2,4 +2,4 @@
 [عمل](https://en.m.wiktionary.org/wiki/ع_م_ل#Arabic) • (ʿ-m-l) < 𓁹 imir make  
 see [[ma]].[[ge]] [[𓋴]] causative prefixes  
 -mak -mek turkish verb suffix ⋍ make/[[do]]/[[kar]][[tam]] 𓅓𓆓  
-meg- rare hungarian verb prefix:  megüt, üt = (make) hit    /  megöl öl  make-ill kill
+meg- rare hungarian verb prefix:  megüt, üt = (make) hit    /  megöl öl  make-ill kill  

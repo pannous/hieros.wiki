@@ -1,3 +1,3 @@
-# GA 𒂷
+# GA 𒂷  
 
-Letter [[G]] [[𒂷]] GÁ GA2
+Letter [[G]] [[𒂷]] GÁ GA2  

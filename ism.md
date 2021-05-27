@@ -1,1 +1,1 @@
-𓂋 𓈖 osmun 
+𓂋 𓈖 osmun  

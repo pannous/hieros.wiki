@@ -3,7 +3,7 @@
 [𓆷](𓆷) #sA [𓇐](𓇐) #sm swamp [𓇏](𓇏) #sxt scot  
 [𓈉](𓈉) Shan 山 川 州 彡 三 san cenith 岑  
 [[𒊬]] ŠAR  
-[[𒋁]] ŠEŠ2    
+[[𒋁]] ŠEŠ2  
 
 ŠA | sign | meaning  
 --|------|---------  
@@ -55,14 +55,14 @@
 ŠIN	|	[[𒊿]]  
 ŠINX	|	[[𒋋]]  
 ŠINIG	|	[[𒋒]]  
-ŠIR	|	[[𒋓]] | •syringe 𒁍
+ŠIR	|	[[𒋓]] | •syringe 𒁍  
 ŠITA	|	[[𒋖]]  
 ŠITA3	|	[[𒋥]]  
 ŠITA4	|	[[𒌋𒆤]]  
 ŠU	|	[[𒋗]] | su (she,his) 手 shǒu hand  
 ŠU2	|	[[𒋙]]  | 𓋴 zu ihm 𓆑  
-ŠU4	|	[[𒌋]]  | zu
-ŠUB	|	[[𒊒]]  |
+ŠU4	|	[[𒌋]]  | zu  
+ŠUB	|	[[𒊒]]  |  
 ŠUBA	|	[[𒍝𒈽]]  
 ŠUBTU6	|	[[𒆝]]  
 ŠUBTU7	|	[[𒆞]]  

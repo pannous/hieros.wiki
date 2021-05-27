@@ -15,7 +15,7 @@ bu-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal
 naked>nude⋍𓇉𓄿<nauth/nord=𓇉 vs Neger?  
 *skey:part => Schei**be**  
 
-<> [[𒉆]] nam nomen-ness
-<> [[𒁴]] -tim ⋍ [[𒌈]] -tum abstract noun suffix (Reichtum, freedom…) ⇔ -[[tion]] -[[ty]] -[[de]]
+⇔ [[𒉆]] nam nomen-ness  
+⇔ [[𒁴]] -tim ⋍ [[𒌈]] -tum abstract noun suffix (Reichtum, freedom…) ⇔ -[[tion]] -[[ty]] -[[de]]  
 
-𓋭 𓊃 𓏛||used as a prefix to form abstracts|  sys-
+𓋭 𓊃 𓏛||used as a prefix to form abstracts|  sys-  

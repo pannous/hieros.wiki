@@ -18,7 +18,7 @@ Prime examples are the modern letters ע 'Ayin and ypsilon for which it is known
 [υ](υ) ypsilon and [ε](ε) epsilon  
 y'silence and e'silence (interestingly with 'p')  
 
-𑀚=j [jypsilon](silent) in Brahmi 
+𑀚=j [jypsilon](silent) in Brahmi  
 
 ˠypsilon (ɠyp-silent) e.g. [[gypsy]]  
 ˠepsilon (šep-silent) e.g. serpent [[𓆙]] ἑρπετόν > sepsis σήψ  

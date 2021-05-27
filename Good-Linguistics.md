@@ -33,7 +33,7 @@ sounds reasonable. If not related, the term was likely **enforced** by semitic/h
 ### enforcement  
 if a native community has no preference for competing words than foreign communities influence and select the preferred word which has the closest perceived relative in their native language. sheriff (shire +‎ reeve) ⇔ sharif Might be an example  
 
-### other good linguistics:
-A very useful contribution is the collection of corpora:
-corpus of linear A https://sigla.phis.me/#doc:HT%2012
-demotic 
+### other good linguistics:  
+A very useful contribution is the collection of corpora:  
+corpus of linear A https://sigla.phis.me/#doc:HT%2012  
+demotic  

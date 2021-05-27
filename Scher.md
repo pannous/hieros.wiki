@@ -1,21 +1,21 @@
-# scher
+# scher  
 
-[[𒋠]] šārtu [[hair]] < [[Scher]]
-𒋠 SÍK silk/Zeug
+[[𒋠]] šārtu [[hair]] < [[Scher]]  
+𒋠 SÍK silk/Zeug  
 
-[[𓌪]] sectier section [[cut]]
+[[𓌪]] sectier section [[cut]]  
 
-ϭⲗⲱⲃⲓ       scissors <> sharp
+ϭⲗⲱⲃⲓ       scissors ⇔ sharp  
 
-𓐍 𓊪 𓈙 𓌛||𓌛|kopis (κοπίς, from κόπτω-koptō, "to cut, to strike"
+𓐍 𓊪 𓈙 𓌛||𓌛|kopis (κοπίς, from κόπτω-koptō, "to cut, to strike"  
 
-𓌛 scimitar
-𓌜 [[sickle]]
-[[𓆠]] 𓃛 
+𓌛 scimitar  
+𓌜 [[sickle]]  
+[[𓆠]] 𓃛  
 
- FASCIES: '𓇪' ?
+ FASCIES: '𓇪' ?  
 
-ⲥⲃⲟⲩⲓ ↔ ⲥⲁⲃⲉ     disciple
-ⲥⲣⲱⲙ ↔ ⲥⲱⲣⲉⲙ     unconsciousness
+ⲥⲃⲟⲩⲓ ↔ ⲥⲁⲃⲉ     disciple  
+ⲥⲣⲱⲙ ↔ ⲥⲱⲣⲉⲙ     unconsciousness  
 
-𓋳𓌥𓃀𓋲 garment?
+𓋳𓌥𓃀𓋲 garment?  

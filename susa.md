@@ -2,7 +2,7 @@ Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible
 
 Connecting [[Vinca]] [[Samara]] [[Sumerian]] [[Maykop]] … and [[Mehrgarh]]  
 
-During the [[Ubaid]], Susa was on a corridor spreading **stamp seals** from Anatolia down to [[Jiroft]], before they arrived in Irak! It was an advanced city until the Uruk period when it was lagging behind the new Sumerian force.
+During the [[Ubaid]], Susa was on a corridor spreading **stamp seals** from Anatolia down to [[Jiroft]], before they arrived in Irak! It was an advanced city until the Uruk period when it was lagging behind the new Sumerian force.  
 
 Home of different [Elamite scripts](https://en.wikipedia.org/wiki/Proto-Elamite#Proto-Elamite_script)  
 
@@ -16,5 +16,5 @@ Old Persian: [[𐎢]][[𐎺]][[𐎩]] Ur V'LLian ♀
 
 Sassanid period  
 
-The [Lurs](https://en.wikipedia.org/wiki/Lurs) are most closely related to [[Kurd]]s and ancient elamites
+The [Lurs](https://en.wikipedia.org/wiki/Lurs) are most closely related to [[Kurd]]s and ancient elamites  
 

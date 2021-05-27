@@ -2,13 +2,13 @@
 
 (při)solit@CES ⇔ na'solený  
 
-𓎛 𓌳 𓄿 𓏏 𓍖 𓈒 𓏥
-𓎛𓋴 𓏠𓈖𓍖 𓈒 𓏥  ἅλς ⲁⲙⲙⲟⲛⲓt <> 𓈖𓍖𓈒𓏥 [[natron]]
+𓎛 𓌳 𓄿 𓏏 𓍖 𓈒 𓏥  
+𓎛𓋴 𓏠𓈖𓍖 𓈒 𓏥  ἅλς ⲁⲙⲙⲟⲛⲓt ⇔ 𓈖𓍖𓈒𓏥 [[natron]]  
 
 ⲁⲙⲙⲟⲛⲓ ⲁⲕⲟⲛ ammonia(k) नमक namak  
 umunyu	𒁵 ammonia  
 munyu 𒁵  
-MUN [[𒁵]] ⇔ 皿 mǐn 𓏠 :  𓎛 𓋴𓏠 𓍖𓈒𓏥 加盐 gaa jim 鹽   
+MUN [[𒁵]] ⇔ 皿 mǐn 𓏠 :  𓎛 𓋴𓏠 𓍖𓈒𓏥 加盐 gaa jim 鹽  
 ᵐyán 盐  < 皿 mǐn > mun muối iâm  নুন/লবন nun  
 diêm 盐 sīⁿ --  
 

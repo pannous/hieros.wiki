@@ -8,20 +8,20 @@ AT < [[𒀜]] ANTE 𓂜 < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to
 𓈖 𓏏 ante > an : 𐌰𐌽𐌳𐌽𐌹𐌼𐌰𐌽 andniman > annehmen  
 𓈖 𓏏 ante ⇔ andere 𐌰𐌽𐌸𐌰𐍂 (anþar) second 2ⁿᵈ 2-ander  
 𓈖 𓏏 ante 𐌰𐌽𐌳𐌰[[𐍅]]𐌻𐌴𐌹𐌶𐌽 unter gleichen 𐌻𐌿𐌳𐌾𐌰 (Ant)Litz 𐍅𐌻𐌹𐍄𐍃  
-𓈖 𓏏 ante < hande < [[Kante]] < grant > antaa andua : give 
+𓈖 𓏏 ante < hande < [[Kante]] < grant > antaa andua : give  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: hold,had,has,have,عِنْدَ‎ ʿinda [|](reverse) tener 𓏏 𓈖  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: 有 yǒu 又 YAD 🖑 YUD™ yòu 右 友 手 乍  
-𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: heben,hebûn,𐌷𐌰𐌱𐌰𐌽,haben,habeō,have [[𓃹]]
+𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: heben,hebûn,𐌷𐌰𐌱𐌰𐌽,haben,habeō,have [[𓃹]]  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: hold, هل, है, have  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: nehmend име́ть imétʹ = having  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: имѣти iměti 𓈖 𓏏  
 𓈖 𓏏 ante ⋍ iměti ⋍ nmte ⋍ имт ⋍ 𓈖𓏏  
 
-𓈖 𓏏 عندي hand-I ابتِ änti   I have, you have > انا Ene I'm
+𓈖 𓏏 عندي hand-I ابتِ änti   I have, you have > انا Ene I'm  
 
 𓈖𓏏 or 𓂜, that is the question  
 The similarity of being/not being may have arisen through constructs such as  
-عندي شيء I have things => I aint time
+عندي شيء I have things => I aint time  
 
 The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akkadian:  
 
@@ -47,4 +47,4 @@ ubiquitous prefix later in [[gothic]]:
 Tocharian A [nātäk](ntr) (“lord”) (female counterpart nāśi (“queen”); cf. ᾰ̓́νασσᾰ (ánassa)), from a Proto-Indo-European *w(n̥)nákts (“lord”)  
 
 
-앉다 [anda](ante) “to [[sit]]”
+앉다 [anda](ante) “to [[sit]]”  

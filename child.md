@@ -25,12 +25,12 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 ```  
 [𓋴](𓋴) [𓆓](𓆓) 𓏏 𓀔 Gast guest , foster child  
 
-person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā bint ben [[bone]] bin παῖς
-παῖς paîs fils παίδιον paídion paedo pedo pedi παιδί paidí потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן‎ béten बेटा beṭā
+person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā bint ben [[bone]] bin παῖς  
+παῖς paîs fils παίδιον paídion paedo pedo pedi παιδί paidí потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן‎ béten बेटा beṭā  
 
-𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chiredja 𓐍𓇋𓇋𓀔 gyerek երեխա erexa ילד ро́жба róžba Rotzbengel, Racker, Bursche <> Bauch  
-𓐍𓇋𓇋𓀔 gyer[[mek]] [[𓄡]] round-belly-make <> потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן‎ béten बेटा beṭā  
-𓐍𓇋𓇋𓀔 gyer[[mek]] mac mes 𓄟 [[Maisen]] Mäuse 𓄟𓋴𓅂 offspring 𓆣𓂋	Marien
+𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chiredja 𓐍𓇋𓇋𓀔 gyerek երեխա erexa ילד ро́жба róžba Rotzbengel, Racker, Bursche ⇔ Bauch  
+𓐍𓇋𓇋𓀔 gyer[[mek]] [[𓄡]] round-belly-make ⇔ потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן‎ béten बेटा beṭā  
+𓐍𓇋𓇋𓀔 gyer[[mek]] mac mes 𓄟 [[Maisen]] Mäuse 𓄟𓋴𓅂 offspring 𓆣𓂋	Marien  
 
 
 

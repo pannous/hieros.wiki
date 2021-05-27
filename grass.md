@@ -1,3 +1,3 @@
-# grass
+# grass  
 
-𒃻 [[𓆰]] GAR [[grass]] <> gerste 𓌽
+𒃻 [[𓆰]] GAR [[grass]] ⇔ gerste 𓌽  

@@ -8,7 +8,7 @@
 [𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏  
 [𓉴](𓉴) pyramidon  
 [[𓊽]] Djet  
-[[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt
+[[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
 
 [[𒄭]] DU 𒌷𒄭 ERIDU 𒉣[[𒆠]] ⇔ [[𒁲]] DI [[𒉌]] DIG [[𒆕]] DU [[𒌇]] DO [[𒌌]] DUʳ [[𒌓]] day [[𒐀]] DIDLI [[𒀸]] DILI [[𒁹]] DASH 𒁍 DUR  
 

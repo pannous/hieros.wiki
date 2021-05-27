@@ -1,6 +1,6 @@
 CON megaroot represented as 𓎛𓈖𓂝 and [𓊃](𓊃) / [𓍿](𓍿) in Egyptian  
 
-todo: merge into 𓊃
+todo: merge into 𓊃  
 
 [[comme]]  
 [[KUM]] 𒈪𒅍𒆪𒌝 mi-íl-ku-um mit-ihr-com (with her)  𒉺𒊏𒀝𒅗𒄠 para.kom together  
@@ -26,7 +26,7 @@ can1/shen1	参	∑ CON	take part in/participate/join/attend/to join/unequal/vari
 gǒng 廾	(two hands)	↔弓?  
 gong4 共	CON	 all together/in while/to share/common/general/together  
 JOIN junction  
-Jāmi unify 
+Jāmi unify  
 jie1	接	JOIN  
 jia1	枷	chain	cangue (Kragenfessel)  
 ji2	辑	ji∑ J+ Y+	gather up/collect/edit/compile  

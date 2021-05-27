@@ -1,6 +1,6 @@
 [𓎛 ](𓎛 )  
 [[𒄩]]  
-[[𓉔]]
+[[𓉔]]  
 
 
 H is the final destination (before ø) of many sound change erosions over time,  

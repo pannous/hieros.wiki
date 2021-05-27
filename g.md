@@ -28,20 +28,20 @@ J => Ĝ NG 𓈖
 
 phone|sign|meaning  
 --|------|--------  
-GA	|	𒂵| carry 
-GA14	|	𒅗| gueule kǒu 口 KU 
-GA2	|	𒂷| Gwo Ego, come 
-GAB	|	𒃮|  chest?
-GABA	|	𒃮| Grab 
-GAD,GADA	|	𒃰| coat √cut 
-GAG	|	𒆕| dig? 
-GAL	|	𒃲| megalo great
-GAL2	|	𒅅| گلو‎ galo gueule 𓂋𓏤 door
+GA	|	𒂵| carry  
+GA14	|	𒅗| gueule kǒu 口 KU  
+GA2	|	𒂷| Gwo Ego, come  
+GAB	|	𒃮|  chest?  
+GABA	|	𒃮| Grab  
+GAD,GADA	|	𒃰| coat √cut  
+GAG	|	𒆕| dig?  
+GAL	|	𒃲| megalo great  
+GAL2	|	𒅅| گلو‎ galo gueule 𓂋𓏤 door  
 GAL4	|	𒊩| girl  
-GAL5	|	𒋼| TEĜ 
+GAL5	|	𒋼| TEĜ  
 GALA	|	𒍑𒆪|  
-GALAM	|	𒃴| 𒃲 gal.um height
-GALGA	|	𒃌| 𒂷 𒃻   GA2×GAR EGARA
+GALAM	|	𒃴| 𒃲 gal.um height  
+GALGA	|	𒃌| 𒂷 𒃻   GA2×GAR EGARA  
 GAM	    |	𒃵|  
 GAM3	|	𒉽𒈿|  
 GAN	    |	𒃶|  
@@ -51,16 +51,16 @@ GANBA	|	𒆠𒇴|
 GANUN	|	𒃠|  
 GAR	    |	𒃻 | grass  
 GAR3	|	𒃼| 𓊖 kur [[𒄯]] Ḫar KI® [[𒆠]]  
-GAR5	|	𒈖| square karo kur 
-GAR8	|	𒋞| garid >  길 gil calla  (road)
+GAR5	|	𒈖| square karo kur  
+GAR8	|	𒋞| garid >  길 gil calla  (road)  
 GARADIN9	|	𒌏|  
 GARADINX	|	𒃱|  
 GARIM	|	𒇑|  
 GAŠAM	|	𒉣𒈨𒋳|  
-GAŠAN	|	𒃽 | Geishane gyne
+GAŠAN	|	𒃽 | Geishane gyne  
 GAZ	|	𒄤|  
-GAZI	|	𒃢|  GA 𒂷 PI 𒉺
-GE	|	𒄀| Gerste grass 
+GAZI	|	𒃢|  GA 𒂷 PI 𒉺  
+GE	|	𒄀| Gerste grass  
 GE2	|	𒆤|  
 GE6	|	𒈪|  
 GE22	|	𒀺|  

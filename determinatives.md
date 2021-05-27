@@ -39,13 +39,13 @@ Like in the revised view about the Egyptian equivalents, most if not all signs h
 32. [[𒉎]] TU [[Ton]] 土 ⇔ turn: wind  
 33. [[𒅎]] IM mud, clay ⇔ mwater=rain  
 34. [[𒄰]] KAM quam 𒆛 quantity  
-35. [[𒌌]] UL VL flower 
+35. [[𒌌]] UL VL flower  
 36. [[𒍼]] GIG sick(ness) < 𒈪 kako (black) plague  
 37. [[𒆠]] KI® [[kur]] country  
 38. [[𒁹]] DIŠ dash, dies:1  
 39. [[𒈨𒌍]] MES mehrzahl 𓄟 ⇔ [[menge]] 𓏪 𓏤𓏤𓏤 𓏼 𓏨  
-40. [[𒌆]] TÚG Tuch textile ⇔ τόξε [[𒆪]] 𓌕 
-42. [[𒆪]] tukul tochar 𓍱𓋴𓂋𓌕 𓌖𓂚𓉻 τόξε weapon [[𒆪]] ⋍ Tuch [[𒌆]]   
+40. [[𒌆]] TÚG Tuch textile ⇔ τόξε [[𒆪]] 𓌕  
+42. [[𒆪]] tukul tochar 𓍱𓋴𓂋𓌕 𓌖𓂚𓉻 τόξε weapon [[𒆪]] ⋍ Tuch [[𒌆]]  
 43. [[𒇻]] UDU goat/gut, LU lamm  
 41. [[𒍥]] ZID 𓈙𓇋𓆓𓏏𓈓 cjésta це́ста [[dough]] ≠ [[seed]] [[𒍣]]  
 44. [[𒋠]] SÍG Zeug,silk…  

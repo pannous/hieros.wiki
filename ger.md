@@ -1,6 +1,6 @@
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Goth) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
 
-𒄈 GÍR 个 gèr [[𒄉]] dagger
+𒄈 GÍR 个 gèr [[𒄉]] dagger  
 
 [𓌾](𓌾)  The syllable Ger has a couple of ([mostly related](kur)) meanings in Germanic languages, most notoriously :  
 

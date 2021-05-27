@@ -9,4 +9,4 @@
 ša-aš ka-am su-ú-ši  
 [[sit]]:kneel before her  
 
-앉다 [anda](ante) “to sit”
+앉다 [anda](ante) “to sit”  

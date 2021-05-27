@@ -14,8 +14,8 @@
 DE = VON  
 
 (female) [[Noun]] suffix  
--ity tranquil => tranquility, obscure obscurity
--th heal heil حال health healthy < hale, whole 
+-ity tranquil => tranquility, obscure obscurity  
+-th heal heil حال health healthy < hale, whole  
 -त्व -tva: ‎गुरु (guru, “grave, heavy”) → ‎गुरुत्व (gurutva, “gravity, heft”)  
 -[[𒋾]] [[ter]] [[ture]] [[tion]] [[𒁴]] -tim ⋍ [[𒌈]] -[[tum]] -[[dom]]  
 -[[𒋾]] tieh ⋍ heit [[reverse]] :  

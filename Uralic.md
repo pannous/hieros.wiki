@@ -5,10 +5,10 @@ my name is Adam
 
 [Pronouns](Pronouns)  
 
-Uralic|cognate|english|note
+Uralic|cognate|english|note  
 -|-|-|-  
 minä 	|mein…|I  
-sinä 	|thyn/Dein|you|[[Turk]] sen Seine Hoheit
+sinä 	|thyn/Dein|you|[[Turk]] sen Seine Hoheit  
 hän 	|he|he or she |[[Turk]] onu on ([[man]])  
 me 	|mir|we  
 te 	|thee|you  
@@ -50,4 +50,4 @@ rotten mäda: 	Madig ^^
 ```  
 
 [[Erzya]] notable for some clean cognates:  
-𓋴 𓈖 𓃀 𓏜 šumbra шумбра somber [[sane]] healthy 
+𓋴 𓈖 𓃀 𓏜 šumbra шумбра somber [[sane]] healthy  

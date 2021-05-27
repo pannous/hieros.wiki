@@ -30,4 +30,4 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 
 كيس‎ kīs 𓎡 Taschen | šanṭa شَنْطَة‎  çantë  
 
-Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or per word.
+Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or per word.  

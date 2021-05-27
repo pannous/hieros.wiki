@@ -4,7 +4,7 @@
 𓊃 𓀀 𓏤  sir: some man someone  
 𓊃𓇋𓀀 Sir: man  
 
-𒈦𒋤 𒍢𒊒 MAS.SÙ ṣi-ru massimo leader (august=erhaben)
+𒈦𒋤 𒍢𒊒 MAS.SÙ ṣi-ru massimo leader (august=erhaben)  
 
 士 shi 仕 shì 师 shī 者 zhě  sir, scholar … ⇔ zhī 知  
 

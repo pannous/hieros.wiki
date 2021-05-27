@@ -1,3 +1,3 @@
-# KAK
+# KAK  
 
-[[𒆕]] <> Eck,act, keil
+[[𒆕]] ⇔ Eck,act, keil  

@@ -1,11 +1,11 @@
 [𓂧](𓂧)  
-HAND 汉汗 < KANTE > [[𒋗]] qātu > get > yòud ㄡ又
-HAND 汉汗 < KANTE > quant, count 𓋴[[ante]]?
-χανδάνω = get (khandan.wo)
+HAND 汉汗 < KANTE > [[𒋗]] qātu > get > yòud ㄡ又  
+HAND 汉汗 < KANTE > quant, count 𓋴[[ante]]?  
+χανδάνω = get (khandan.wo)  
 CHYÃÕD ㄡ[[又]]YOUDj ⋍ JUDGE RECHT  
 SHOUND [[𒋗]]手ㄡ又 SHU=shǒu shoulder shuāng 双 zwo-hand  
 
-𓐍 𓆑 𓂝 𓂬 𓏤
+𓐍 𓆑 𓂝 𓂬 𓏤  
   vs  
 CHEIRO ⋍ DHEIR  derechia ⋍ 𐍄𐌰𐌹𐌷𐍃𐍅𐌰  
 

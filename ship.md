@@ -1,13 +1,13 @@
 [𓊝](𓊝) [[𓊞]] [𓊛](𓊛) [𓊜](𓊜) [𓊠](𓊠) [[𓏝]]? [[𓊡]][𓅱](𓅱)  
 
-[[𒈠]] MA® [[𓈗]] marine =>
-𒄑𒈠 ship 𓏮 𓏮 𓏮 𓏮 𓌵 𓊠 𓊝
+[[𒈠]] MA® [[𓈗]] marine =>  
+𒄑𒈠 ship 𓏮 𓏮 𓏮 𓏮 𓌵 𓊠 𓊝  
 
-𓏠 𓈖 𓇋 𓐪 𓏝||moor (ship)
-𓏠 𓈖 𓇋 𓐪 𓊛||moor (ship), marry (to)
-𓊢 𓂝 𓏏 𓏥 ships
-𓊢 𓂝 𓅱 𓊛 ships
-𓎛 𓂝 𓊞 𓏥 ships
-𓎛 𓂝 𓅱 𓅱 𓊛 𓏥 ships
-𓊃 𓉔 𓂋 𓏏 𓊛||ship
-𓊶 𓊪 𓈖 𓏏 𓊛||(seagoing) ship | … [[naut]]
+𓏠 𓈖 𓇋 𓐪 𓏝||moor (ship)  
+𓏠 𓈖 𓇋 𓐪 𓊛||moor (ship), marry (to)  
+𓊢 𓂝 𓏏 𓏥 ships  
+𓊢 𓂝 𓅱 𓊛 ships  
+𓎛 𓂝 𓊞 𓏥 ships  
+𓎛 𓂝 𓅱 𓅱 𓊛 𓏥 ships  
+𓊃 𓉔 𓂋 𓏏 𓊛||ship  
+𓊶 𓊪 𓈖 𓏏 𓊛||(seagoing) ship | … [[naut]]  

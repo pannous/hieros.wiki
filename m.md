@@ -16,7 +16,7 @@ ME3|[[𒀞]]|mac?
 MEN|[[𒃞]]  
 MEN2|[[𒈨]]|mein  
 MES|[[𒈩]]|mesa  
-MES|[[𒈩]]|master (hero) e.g. 𒄑𒉈𒂵𒈩 Bilgameš   
+MES|[[𒈩]]|master (hero) e.g. 𒄑𒉈𒂵𒈩 Bilgameš  
 MEŠ|[[𒎌]]|much  
 MI|[[𒈪]]|melan [[𓅓]]  
 MI2|[[𒊩]]|Minne  

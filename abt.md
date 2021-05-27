@@ -1,2 +1,2 @@
-1. abbot (priest) <> father Pastor  
-2. apt (hebrew hybrid slave)
+1. abbot (priest) ⇔ father Pastor  
+2. apt (hebrew hybrid slave)  

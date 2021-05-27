@@ -9,6 +9,8 @@
 𓅱 𓃀 𓇱 wound ⇔ bent  
 𓅱 𓃀 𓈖 𓇳 levant  
 
+𒅅𒊑𒅁𒀭𒉌 iq-ri-ib-an-ni acri[[bane]] = evil  
+
 
 𓐍 𓃀 𓆓 > չար čʿar [𓐍](𓐍)  شرير‎ šarīr  
 

@@ -5,8 +5,8 @@ In between the caucasian hunter gatherers CHG - EHG cline and the CHG - AF (Anat
 Radical **cultural** wave [[Volga]] 4850 BC (Samara II) - 4500 BC adopting copper from Sredni Stog / Balkans:  
 **Khvalynsk** biggest grave of the millennium, most **copper**, cattle sheep goats horses. very similar genetically (Q1a2 R1a1 R1b1a2 richest family, 77% male centered solidarity) to previous and later [[Yamnaya]] (however not identical; exact origin not yet found: probably around sea of Azov)  
 
-While [iranian](susa) and [[caucasian]] copper kings where closely related, the [[yamnaya]] where a notably different people, but culturally strongly influenced by [[varna]]/[[maykop]] elites:
-![](https://indo-european.eu/wp-content/uploads/2018/08/PCA-r1b-l51.png?x37279)
+While [iranian](susa) and [[caucasian]] copper kings where closely related, the [[yamnaya]] where a notably different people, but culturally strongly influenced by [[varna]]/[[maykop]] elites:  
+![](https://indo-european.eu/wp-content/uploads/2018/08/PCA-r1b-l51.png?x37279)  
 
 Extremely expansionist: four female(!?) related individuals 4000 km apart ([[Afanasievo]]) ! (5 generations)  
 On the other hand individuals in nearby kurgans were not closely related.  
@@ -33,18 +33,18 @@ ON the other hand:
 https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml  
 the Caucasus was a hotspot for G2,J2,T1 and R1  
 
-The Steppe Maykop are one remarkable example of "two people one system": They were genetically closer to horse eating Botai (also breeders?) and Yamnaya, but most distinct from their cultural neighbors in the Caucasus Maykop, except for some admixture outliers (elite? strategic marriages? theft of women? ...)
+The Steppe Maykop are one remarkable example of "two people one system": They were genetically closer to horse eating Botai (also breeders?) and Yamnaya, but most distinct from their cultural neighbors in the Caucasus Maykop, except for some admixture outliers (elite? strategic marriages? theft of women? ...)  
 
-One can postulate that Botai were close to proto [[turk]]/mongolian languages and the PIE branches received complex consonant clusters from Kartvelian languages.
+One can postulate that Botai were close to proto [[turk]]/mongolian languages and the PIE branches received complex consonant clusters from Kartvelian languages.  
 
-Todo: analyze Svobodnoe Stedni-Stog contact zone
+Todo: analyze Svobodnoe Stedni-Stog contact zone  
 
-What did the Maykop poses that the (Eridu)Sumerians wanted so badly? Metals (copper, silver, gold, lead, arsenic bronzes) and precious stones, the caucasus mountains were rich in both. Finished products were imported back. We need to look at the corresponding professions: Explorers, miners, supervisor and above all smiths who were buried with their equipment and had a special role (todo: spiritual why?). The exchange with Mesopotamian traders occurred on the shores of the black sea, archeology suggests. The Zagros black sea route seams secondary, but there was a rare tin mine around Ray (Tehran). The northern tradition of hill graves quickly swell to enormous sizes given the vast buildup of riches and power.
+What did the Maykop poses that the (Eridu)Sumerians wanted so badly? Metals (copper, silver, gold, lead, arsenic bronzes) and precious stones, the caucasus mountains were rich in both. Finished products were imported back. We need to look at the corresponding professions: Explorers, miners, supervisor and above all smiths who were buried with their equipment and had a special role (todo: spiritual why?). The exchange with Mesopotamian traders occurred on the shores of the black sea, archeology suggests. The Zagros black sea route seams secondary, but there was a rare tin mine around Ray (Tehran). The northern tradition of hill graves quickly swell to enormous sizes given the vast buildup of riches and power.  
 
- Tin bronzes where first exploited in the taurus mountains though, making Syria and Turkey a constant hotspot throughout history. The Kura-Araxas cultures come back into lime light. They attacked northern euphrates cities around 3100BC leading to the collapse of the late Uruk trade network and the demise of Maykop.
+ Tin bronzes where first exploited in the taurus mountains though, making Syria and Turkey a constant hotspot throughout history. The Kura-Araxas cultures come back into lime light. They attacked northern euphrates cities around 3100BC leading to the collapse of the late Uruk trade network and the demise of Maykop.  
 
-### Burial
->>10m high, 100m diameter kurgans
-Head oriented towards **south west**: the rising sun
+### Burial  
+>>10m high, 100m diameter kurgans  
+Head oriented towards **south west**: the rising sun  
 
-Burial chamber divided in 3 quarters: two northern chambers for women, one southern chamber for the king (inverted T shape, see [[cosmos]] model of the world). All deeply stained with red ocre, king with hollow silver tubes 1m long (staffs/poles), axes, adzes, many pots and two chisels. Golden and silver bulls attached to poles. 86 golden lions 19 golden bulls on tunic, Mesopotamian symbols of power. 60 breads of turquoise 1272 beads of carnelian 122 golden beads. Diadem of 5 [[rosette]]s with 5 petals each. Turquoise from Kurasan near Afghanistan, Lapis from close to the Indus valley! Back 4000 BC! Late Maykop contains much bronzer and oldest sword, cast **axes of all kinds**. One human molar sheathed in gold.
+Burial chamber divided in 3 quarters: two northern chambers for women, one southern chamber for the king (inverted T shape, see [[cosmos]] model of the world). All deeply stained with red ocre, king with hollow silver tubes 1m long (staffs/poles), axes, adzes, many pots and two chisels. Golden and silver bulls attached to poles. 86 golden lions 19 golden bulls on tunic, Mesopotamian symbols of power. 60 breads of turquoise 1272 beads of carnelian 122 golden beads. Diadem of 5 [[rosette]]s with 5 petals each. Turquoise from Kurasan near Afghanistan, Lapis from close to the Indus valley! Back 4000 BC! Late Maykop contains much bronzer and oldest sword, cast **axes of all kinds**. One human molar sheathed in gold.  

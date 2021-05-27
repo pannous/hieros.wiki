@@ -1,7 +1,7 @@
 [Timeline_of_historic_inventions@wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
 [paleolithic-inventions](paleolithic-inventions)  
 [neolithic-inventions](neolithic-inventions)  
-[[chalcolithic]] inventions
+[[chalcolithic]] inventions  
 Bronze Age on wikipedia is inprecise/outdated:  
 Arsenic bronzes started earlier and in Anatolia, Caucasus, the Balkans.  
 

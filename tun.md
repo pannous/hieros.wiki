@@ -1,1 +1,1 @@
-𒅗 [[DU]] [[DO]] [[kartam]]
+𒅗 [[DU]] [[DO]] [[kartam]]  

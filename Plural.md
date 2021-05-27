@@ -45,3 +45,6 @@ Connection between [[𓅱]], old plural -ler and -er ?
 Connection between -ler and combined plural+actor marker -en.er > -ner : Redner 𓏌𓏲 Tischler !?  
 
 Maybe the dual was lost because of graphical confusion between [[𓏲]] & [[𓍢]] wn/wr : egg-Augen-Eier (dual/plural)  
+
+𒌑 -w [[plural]] marker?  
+𒁀𒉡𒌑 𒃮𒊏 ba-nu-ú qab-ra : bone grab-à : progenitors in the grave  

@@ -1,6 +1,6 @@
 NUMBERS  
 
-![](https://upload.wikimedia.org/wikipedia/commons/b/bc/Coud%C3%A9e-turin.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/b/bc/Coud%C3%A9e-turin.jpg)  
 
 العداد iladad [[total]] 𓏏𓏏𓏝 = number#  
 
@@ -52,7 +52,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 
 
 0 none [𓂜](𓂜)𓈖  
-0 null nile 𓂜[𓈖](𓈖)   
+0 null nile 𓂜[𓈖](𓈖)  
 0 normal null 𓄤𓈖𓆑𓂋 never nirvana  
 0 nula nile 𓂜[𓈖](𓈖) => semitic la ¬  
 0 [𓅓](𓅓) manu@celtic 𓂜 empty hand  

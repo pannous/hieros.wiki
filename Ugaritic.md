@@ -17,15 +17,15 @@ H|𐤇|𓉔[[𓉗]]|[[𐎅]]|HEt|H E|dHøme|𐎈krHOTA 🕂  𐎃 KHAr
 I|𐤉|[[𓇋]]|[[𐎛]]|ƒIr|FEI|ƒir |𐎛 4 Fieder Vieh fur  
 J|𐤉|𓇌 [[𓆳]]𓆳|[[𐎊]]|YOD|JIY|*dVyie [[2]]|𐎃 KHAir  
 K|𐤊|𓐍𓎡𓍿|[[𐎋]]|KAF|C q|𐎑|𒆳 KUR 𐎃 KHAir 𐎒 SAMKA 𐎋  
-LM|𐤋|[[𓈗]][[𓌳]] |[[𐎍]][[𐎎]]|LAMDA|R/L/M |RAM|𐎠 𐎍~[[𒊮]] in new font  𐎚?  YyλL  
+LM|𐤋|[[𓈗]][[𓌳]] |[[𐎍]][[𐎎]]|LAMDA|R/L/M |RAM|𐎠 𐎍⋍[[𒊮]] in new font  𐎚?  YyλL  
 MN|𐤌|[[𓌳]][[𓈗]] |[[𐎎]][[𐎍]]|MEMB|¬ µ |RMO¬NO|ra 𒇲la=¬  µU𐎓? 𐎍LMN RMN lamda  
 N|𐤍|[[𓈖]]|[[𐎐]]|NUN|NИN|Naun|𐎚 𐎎¬ NYX  µNOch 𐎀 Anot 𐎚   NИL Nile  
-O|𐤏|[[𓁹]]|[[𐎓]]|AIN|꜂u |Eyen Oign|AINzen [[10]] +0 [[𒌋]] und [[or]] ohne ø 
+O|𐤏|[[𓁹]]|[[𐎓]]|AIN|꜂u |Eyen Oign|AINzen [[10]] +0 [[𒌋]] und [[or]] ohne ø  
 P|𐤐|[[𓊪]]|[[𐎔]]|PU|πo|Bi|ʾu 𐎜 wu/pur 𓊪Ur ↔ 𒁀 [[𐎲]] [[𒉺]] π Part! 𓐝 𐎔 ≠ 𒋰 DaBi double  
 Q|𐤒|[[𓏘]][[𓁷]] |[[𐎖]]|QOPA|Q||𐎉 TET  Qyrt 𓊖 eCht ↔ kipp/cup 𓐍𓎡𓎼  
-R|𐤓|[[𓂋]][[𓁶]] |[[𐎗]]|RASHAn|R 𓂋𐎚 L|Rn|Ration rake 𓎡?   
-Ś|𐤔|[[𓈉]][[𓇏]][[𓆰]]|[[𐎒]]|SAMKAr|שσ| ∑ [[𒐼]] SAR [[𒆳]] KUR [[𐎋]] Car [[3]] 
-Š|𐤑|[[𓋴]]|[[𐎌]]|SHIN|Śvm,Śvn|σש Syn Dyn [[𐎏]]|𓇼|𐎌𐎁𐎓 sbd꜂n seven 7 ! dwan twm  [[semi]] 𐎏 [[dual]]   
+R|𐤓|[[𓂋]][[𓁶]] |[[𐎗]]|RASHAn|R 𓂋𐎚 L|Rn|Ration rake 𓎡?  
+Ś|𐤔|[[𓈉]][[𓇏]][[𓆰]]|[[𐎒]]|SAMKAr|שσ| ∑ [[𒐼]] SAR [[𒆳]] KUR [[𐎋]] Car [[3]]  
+Š|𐤑|[[𓋴]]|[[𐎌]]|SHIN|Śvm,Śvn|σש Syn Dyn [[𐎏]]|𓇼|𐎌𐎁𐎓 sbd꜂n seven 7 ! dwan twm  [[semi]] 𐎏 [[dual]]  
 T|𐤕|[[𓏏]]|[[𐎚]]|TO|†TET 𐎉 |𒁹 tišh|T / R / L / N ! (sic's) 𒁹 dáš  𐎃 *Thaar 𐎅 ThrEes  
 U|𐤅|𓁹𓏌𓅱𓍢|[[𐎆]]|WAW|WOUVL||und ohne oder and  ʾu [[𐎜]] wUr  [[𓅨]]vr  
 V|𐤅|𓆑𓅳𓇌 |[[𐎁]][[𐎊]]|*VYOD|u/v?||𐎁bd/v *DVY 多duō.viel  

@@ -1,7 +1,7 @@
-# PI 𒉺
+# PI 𒉺  
 
-[[π]]
-[[P]]
+[[π]]  
+[[P]]  
 PA  | [[𒉺]] |𒀀 𒉺:bat, branch, phyto- ⇔ 𒄑 bush  ⇔  [[𓃀]]  
-KAPPA 𒄑𒉺
-PSI 𒄑𒉺
+KAPPA 𒄑𒉺  
+PSI 𒄑𒉺  

@@ -14,13 +14,13 @@ Quoth:
     «If all these and many other resemblances that might be adduced do not prove the common origin of Aryan and Ugrian, and if we assume that the Ugrians borrowed not only a great part of their vocabulary, but also many of their derivative syllables, together with at least the personal endings of their verbs from Aryan, then the whole fabric of comparative philology falls to the ground, and we are no longer justified in inferring from the similarity of the inflections in Greek, Latin, and Sanskrit that these languages have a common origin.»  
 
 
-This page picks up on main evidence in including [Egyptian](Grammar), [[Turk]], [[Uralic]] and [Kartvelian](Kartvelian) to be part of a bigger **Eurasian** language family. 
+This page picks up on main evidence in including [Egyptian](Grammar), [[Turk]], [[Uralic]] and [Kartvelian](Kartvelian) to be part of a bigger **Eurasian** language family.  
 
  [Dravidian](Dravidian) languages also seem to be distantly related, even [Khmer](Khmer). The whole concept of purely genealogical development of languages becomes questionable once one analyses Creole languages which share equal traits of both parental languages not just in vocabulary but also in grammar. Linguists cling to the idea of monoparental language development similar to how racists cling to paternal Y-Haplogroups in the light of whole genome admixture.  
 
-The strongest evidence of some kind of common heritage, relationship, intense contact, sprachbund or hegemony is found in [[Pronouns]] and grammatical features. These features are often super regional with patches extending language barriers being of special interest.
+The strongest evidence of some kind of common heritage, relationship, intense contact, sprachbund or hegemony is found in [[Pronouns]] and grammatical features. These features are often super regional with patches extending language barriers being of special interest.  
 
-It will be fascinating to link these features to genetically clusters such as east hunter gatherers, who might have possessed the first person 'bin' which was kept in Turk languages and spread to German. Now that paleo genetics offer an ever increasing finer picture of the movement, spread and distribution of people, sometimes to the family level, there is hope that in the future these developments can be connected to linguistic features. Because before the formation of states, genes and languages where _very_ highly correlated.
+It will be fascinating to link these features to genetically clusters such as east hunter gatherers, who might have possessed the first person 'bin' which was kept in Turk languages and spread to German. Now that paleo genetics offer an ever increasing finer picture of the movement, spread and distribution of people, sometimes to the family level, there is hope that in the future these developments can be connected to linguistic features. Because before the formation of states, genes and languages where _very_ highly correlated.  
 
-Eurasian languages have in common that b/p is not a grammatical suffix, with the exception of 3rd person [[who]].
+Eurasian languages have in common that b/p is not a grammatical suffix, with the exception of 3rd person [[who]].  
 
