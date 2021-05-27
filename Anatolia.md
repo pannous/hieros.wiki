@@ -5,3 +5,5 @@ The mural wall iconography is focused on hunting scenes but the main staple were
 It was an irrigation economy fed by the swampy Kasamba river , the dried up plain was unsuitable for farming
 
 Çatalhöyük exported blades and polished mirrors made from capadocian obsidian to the vast trading network, receiving sea shells from the mediterranean, malachite beads from jordan and timber from taurus communities. turkish obsidian was found in the southern levante and iran. 
+
+Secondary burial and scull plastering was widespread from Turkey to Ain Gazel in PPN. One substructure in Çayönü was a repository of sculls.
