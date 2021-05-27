@@ -20,7 +20,7 @@ NAGAR   𒉄
 NAGGA   𒀭𒈾 *  
 NAGGAX  𒀭  
 NAĜ 𒅘  
-
+unug 𒀔𒆠  nagar 𓊖 (Uruk) 
 𒉁   U+12241   NAGA inverted  
 𒉂   U+12242   NAGA×ŠU tenû  294  
 𒉃   U+12243   NAGA opposing NAGA  
@@ -32,4 +32,4 @@ Tell Brak (Nagar, Nawar) @ Hasakah
 Nagar ⇔ Našar ⇔ Nys / Ašar !?!  
 East of the mound lies a dried lake named "Khatuniah" which was recorded as "Lacus Beberaci" (the lake of Brak) Khatti Barbari yes!  
 
-𒈔 4*LU ⇔ [[Kur]]u? (𒇽 Lu = Leute / •Roman?)  
+𒈔 4*LU ⇔ [[Kur]]u? ([[𒇽]] Lu = Leute / •Roman?)  
