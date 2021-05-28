@@ -1,4 +1,13 @@
-𓅽 Ba bird bard breath Bote 魄 	po4 псэ psă  
+[[𓃀]] [[b]]
+[[𓅽]] Ba bird bard breath Bote 魄 po4 псэ psă  
+
+Ba's were the souls of the deceased: birds acting as singing [𓅓](𓅓)[mes](Musen)sanger Sänger angles(Boten).  
+___ 𓎻𓅡[𓏱](𓏱) Mind  
+
+
+ba [[𒁀]] break [[who]] <> bàd 𒂦  
+be=BAD [[𒁁]] [[𓉐]] port, part, פֶּתַח [[open]] [[𓍏]][[𓃀]]  
+ 
 
 ψυχή рух rux өрәк ruh रूह rūh רוחא‎ rūħā (Ruhe/Rauch) Ruhen ラマ rama arima psyche (soul)  
 
@@ -15,10 +24,6 @@ alma ánima आत्मन् ātmán Atmen ആത്മാവു് ātmāvŭ�
 روح‎ ruh روان‎ ravân 𓅃 Horav 𓅨 Guraba Rabe 𓊿 right 𓊿 𓅆 𓋀 Europa  
 
 Harbinger Bringer  
-
-Ba's were the souls of the deceased: birds acting as singing [𓅓](𓅓)[mes](Musen)sanger Sänger angles(Boten).  
-
-___ 𓎻𓅡[𓏱](𓏱) Mind  
 
 ⇔ Pharaoh [Horus Ba](https://en.wikipedia.org/wiki/Ba_(pharaoh)) = [Horus Bird](https://en.wikipedia.org/wiki/Horus_Bird_(Pharaoh))  
 
