@@ -1,3 +1,7 @@
+Afanasievo were an early PIE 3300BC [[eneolithic]] steppe culture with ~100% haplogroup R1b.  
+The agricultural Oxus Civilization which peaked 2400-1900 BC had a different genetic setup:
+E1b1a 1/18, E1b1b 1/18, G 2/18, J* 2/18, J1 1/18, J2 4/18, L 2/18, R* 1/18, R1b 1/18, R2 2/18, and T 1/18. Highly admixtured with ancient/'near east' populations (natufian:E1b1b semitic:J…).
+
 Oxus Civilization ⋍ Bactria–Margiana Archaeological Complex [BMAC](https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex)  
   Marguš, the capital of which was Merv Mary/Gonur  
   Bactria > Box > Ox (⋍Bull) vs [Taur](Turk)  
