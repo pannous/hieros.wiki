@@ -1,4 +1,4 @@
-[Afanasievo](https://en.wikipedia.org/wiki/Afanasievo_culture) were an early [[PIE]] 3300BC [[eneolithic]]  bridge culture to [[china]]. They where 100% haplogroup R1b, distinguishable form the second R1a upsurge: [[Sintashta]] formed a later (2400-1800 BCE) bigger Bronze age wave, so that the copper age is almost absent from chinese archeology. Possible earlier neolithic waves via land or sea are still clouded in mist.  
+[Afanasievo](https://en.wikipedia.org/wiki/Afanasievo_culture) were an early [[PIE]] 3300BC [[eneolithic]]  bridge culture to [[china]]. They where near 100% haplogroup R1b, distinguishable form the later R1a upsurge in Andronovo. [[Sintashta]] formed a second  (2400-1800 BCE) bigger Bronze age wave, so that the copper age is almost absent from Chinese archeology. Possible earlier neolithic waves via land or sea are still clouded in mist.  
 
 ![](https://indo-european.eu/wp-content/uploads/2019/08/tocharians-chalcolithic-eneolithic.jpg?x26656)  
 
@@ -29,5 +29,6 @@ While there are mongolian cultures connecting Europe and China, genetically and 
 If anything we can hope that in the future genetic samples of pre-ice age individuals show that the apparent bridge was a was absent in pre-neolithic times, proving that indeed the Afanasievo generated this cline between  
 Europe and China; and through extension: contributed to the formation of the chinese civilization not just culturally but also genetically.  
 
-
+By 200BC, the Tarim Basin / XinJiang 新疆 populations where still mostly R1b/Q1a, indicating that they were remnants of the first wave, instead of the [[Oxus]] civilization “BMAC” which peaked 2400-1900 BC but had a different genetic setup:   
+E1b1a 1/18, E1b1b 1/18, G 2/18, J* 2/18, J1 1/18, J2 4/18, L 2/18, R* 1/18, R1b 1/18, R2 2/18, and T 1/18.
 
