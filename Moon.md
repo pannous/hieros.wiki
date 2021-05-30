@@ -7,11 +7,13 @@
 [[☾☾☾]] ☽☽☽ տարի tari  three seasons = year! iteration!  
 [𓐍](𓐍) चन्द्रमाि [𓊹](𓊹)xandre-mai  (mah=moon@Persia)  
 
+𒀭𒂗𒍪 EN.ZU Sîn [[reverse]]  
 𒀭𒂗[[𒍪]] SU.EN Sîn စန်း can चन्द्र candra  
 𒀭𒂗𒍪 SU.EN Sîn စန်း can 月光 ngie̍t-kông (night shine)  
 𒀭𒂗𒍪 SU.EN Sîn hënë סַהֲרָא‎ sahărā ⲟⲟϩ sahrā  
 
-🌣 Sun Shine 🌕 𒀭 𒌋𒌋𒌋 Sin : moon = 三 san জোন zün լուսին lusin चन्द्र candra ⇔ somnus (sleep)  
+🌣 Sun Shine 🌕 𒀭 𒌋𒌋𒌋 Sin 三 san জোন zün լուսին lusin चन्द्र candra ⇔ somnus (sleep)  
+[[𒌋𒌋]] man moon 
 
 🌑  
 🌒  
@@ -28,7 +30,7 @@ neu     𓇸	9 neun	ichneumon
 月moond yond  
 月  
 ⇔ [𓏠](𓏠) Mon?  
-𓅱𓐍 mooNa / luNa  
+𓅱𓐍 mooNa / luNa Nanna https://en.wikipedia.org/wiki/Nanna_(Norse_deity) [Nannar](https://en.wikipedia.org/wiki/Sin_(mythology))
 𓅓𓐍 Mu*  
 𓋊 Menes Amon amen Moon Monthu  
 𓀭 Amun “moon god” 𓀭 DON aDAMon!  Highest of Min  
