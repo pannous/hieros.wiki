@@ -8,4 +8,6 @@ Early names for this title are:
 
 [[𒌋𒌋]] MAN Menes/Amun/Admin: King [[𒈗]]
 
+[[𒌋𒌋]] 20 both Basil Ba'al Boss [[bu]].[sul](sultan) [[Wesir]]  
+
 See [[Kish]]  
