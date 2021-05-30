@@ -20,6 +20,10 @@ Nom.: بَيْتُ (baytu)
 Acc.: بَيْتَ (bayta)  
 Gen.: بَيْتِ (bayti)  
 
+[[𒌵]][[𒆤]]  URI-ke Uruk / Akkade  
+[[𒆠]]𒌵  land of Akka[de](2) “ki-uri“  
+
+
 Sargon of Akkad (/ˈsɑːrɡɒn/; Akkadian: [[𒊬]][[𒊒]][[𒄀]] Šar-ru-gi),[3] also known as Sargon the Great,[4] was the first ruler of the Akkadian Empire, known for his conquests of the Sumerian city-states in the 24th to 23rd centuries BC  
 Rimush (or Rimuš, [[𒌷]][[𒈬]][[𒍑]] Ri-mu-uš) was the second king of the Akkadian Empire. Hormuz?  
 

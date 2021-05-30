@@ -101,3 +101,5 @@ shā 鲨 shā shark (白鲨 báishā Beißer)
 ku 𒄩  
 aqua  
 PISCES ψάρι Fishar	♓  
+
+فِسْقِيَّة or فَسْقِيَّة fasqiyya : fountain, pond from which water gushes  

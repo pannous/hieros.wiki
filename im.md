@@ -1,1 +1,1 @@
-semitic plural ים im <> [[𓈖]] men/nem 
+semitic plural ים im ⇔ [[𓈖]] men/nem  
