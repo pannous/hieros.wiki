@@ -1,6 +1,6 @@
-𒆰 SAMEN! sumero > numero! •NUMUN 𓈖𓈗𓈖 [[min]]  
-
+[sārm](https://en.wiktionary.org/wiki/s%C4%81rm) [[𒆰]] SAMEN! sumero > numero! •NUMUN 𓈖𓈗𓈖 [[min]]  
 Sart זרע	Saát [[𓇡]] Saat seed  
+𒆰 KUL <> [[𓇡]] corn [[3]]  
 
 
 𓄝 𓏏 𓇋 𓇋 𓈗||pour (water)|shyt: Schütt, shoot, shed ++ / anάchυs.ις ana.chys ⇔ Schüssel  
