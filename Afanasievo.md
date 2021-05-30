@@ -1,4 +1,4 @@
-[Afanasievo](https://en.wikipedia.org/wiki/Afanasievo_culture) were an early [[PIE]] 3300BC [[eneolithic]]  bridge culture to [[china]].  [[Sintashta]] formed a later (2400-1800 BCE) bigger Bronze age wave, so that the copper age is almost absent from chinese archeology. Possible earlier neolithic waves via land or sea are still clouded in mist.  
+[Afanasievo](https://en.wikipedia.org/wiki/Afanasievo_culture) were an early [[PIE]] 3300BC [[eneolithic]]  bridge culture to [[china]]. They where 100% haplogroup R1b, distinguishable form the second R1a upsurge: [[Sintashta]] formed a later (2400-1800 BCE) bigger Bronze age wave, so that the copper age is almost absent from chinese archeology. Possible earlier neolithic waves via land or sea are still clouded in mist.  
 
 ![](https://indo-european.eu/wp-content/uploads/2019/08/tocharians-chalcolithic-eneolithic.jpg?x26656)  
 
