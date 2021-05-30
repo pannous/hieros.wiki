@@ -30,11 +30,12 @@ neu     𓇸	9 neun	ichneumon
 月moond yond  
 月  
 ⇔ [𓏠](𓏠) Mon?  
-𓅱𓐍 mooNa / luNa Nanna https://en.wikipedia.org/wiki/Nanna_(Norse_deity) [Nannar](https://en.wikipedia.org/wiki/Sin_(mythology))
+𓅱𓐍 mooNa / luNa [Nanna](https://en.wikipedia.org/wiki/Nanna_(Norse_deity)) [Nannar](https://en.wikipedia.org/wiki/Sin_(mythology))  
 𓅓𓐍 Mu*  
 𓋊 Menes Amon amen Moon Monthu  
 𓀭 Amun “moon god” 𓀭 DON aDAMon!  Highest of Min  
 ♢ ἀδάμας (ⲁⲇⲁⲙⲁⲥ adámas/adáman, “a diamond”) Highest of Ores ⋄❖♢♦⛋🔶🔷🔸🔹  
+[[𒌋𒌋]] man admin  
 
 la lune  
 le moon 🍋lemon (yellow [color](color))  
