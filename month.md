@@ -6,7 +6,11 @@
 Three seasons:  
 𓉐 𓂋 𓏏 𓇳||the month of Peret (Winter)|Peret Partir Wintir  
 
-[[𒌍]] MEŠ [[𒌋𒌋𒌋]] MAN [[𒌋𒌋]]
+Three weeks of ten days [[𒌋]]𒌋𒌋 = month  
+
+[[𒀭]]𒌋𒌋𒌋 Sun 三 Sin [[☾☾☾]] [[moon]] ⇔ somnus (sleep) [[𒈨𒌍]] [messen](Measure)
+
+𒍨 month [[𒌍]] MEŠ [[𒌋𒌋𒌋]] MAN [[𒌋𒌋]] 
 
 𒍨 𒈨𒌍 ITI.MEŠ times   vs [[𒈬]]𒈨𒌍 nomes 年 nián years  
 
