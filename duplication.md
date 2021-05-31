@@ -8,3 +8,6 @@ One orthographic rule of Egyptian/[[Sumerian]] seems to be stretched vowels via 
 2. AD.MU AD-AD.MU AMA.MU AMA-AMA.MU ŠEŠ.MU NIN.MU  
 2. vata-my vatta-my mama-mia oma-my sistor-my   niña-my  
 2. my father, my grandfather, my mother, my grandmother, my brother, my sister,  
+
+Maybe we also witness consonant clusters/clarification:  
+𓋴 𓋴 𓂋 𓂧 𓇝||© plant (garden)|garden ss:gg [[duplication]] 𒊬šar  
