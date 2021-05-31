@@ -15,6 +15,9 @@
 
 "Tamer of two beasts" 𓀪 𓀫 𓀬 [[Tyrant]]  [[𒌨]][[𒊕]] hur-saĝ Lion-Sager [[saxa]]  
 
+1) 𓏠𓈖 Menagerie Manege management [[MAN]]=[king](hero) [[Min]] [[Menes]] [[Amun]] <>
+ [[𓊕]]𓈖𓊖 Noah  ninurta Nimrod
+
 [[𔐃]] [[Netz-Rock-Mann]]  
 
 ⲉⲣⲟⲓⲕⲟⲛⲟⲙⲓⲛ 	 manage  
