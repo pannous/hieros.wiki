@@ -9,7 +9,7 @@ Nekhen was by far the most powerful center in predynastic egypt. Shortly after t
 
 The predynastic Nekhen zoo and [[circus]] must have left a lasting impression on the Egyptian culture.
 
-1) 𓏠𓈖 Menagerie Manege management [[MAN]]=[king](hero) [[Min]] [[Menes]] [[Amun]] <>
+1) [[𓏠]]𓈖 Menagerie Manege management [[MAN]]=[king](hero) [[Min]] [[Menes]] [[Amun]] <>
 [[𓊕]]𓈖𓊖 Noah <>  next nexus [[necro]] noah (Nekhen zoo) ninurta Nimrod narmer?
 [[𔐃]] [[Netz-Rock-Mann]]  
 
