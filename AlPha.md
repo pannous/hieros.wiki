@@ -18,7 +18,8 @@ Letter 'A' [𓄿](𓄿) Aar = eagle / [air](Air)
 Letter ‘A’ [𓂝](𓂝) Ar *Arm *Hand vs *Dharma 𓂧 Orm  
 Letter 'R' [𓂋](𓂋) OHR eaRl à  
 𐦃	meroitic O	Ox  
-𐍉	gothic O OTHAL  
+𐍉	gothic O OTHAL  [[𓍲]] ox/[[taur]]  
+𐍉	gothic O OTHAL  [[𓍵]] thalassea θάλασσα 𓍱𓍶𓍲 ocean  
 ო       georgian letter 'On' vs omikra ω Ohmega Ω [𓍶](𓍶)  
 see [Ⲁ](Ⲁ)  
 
