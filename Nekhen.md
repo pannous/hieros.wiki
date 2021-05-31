@@ -13,3 +13,4 @@ The predynastic Nekhen zoo and [[circus]] must have left a lasting impression on
 [[𓊕]]𓈖𓊖 Noah <>  next nexus [[necro]] noah (Nekhen zoo) ninurta Nimrod narmer?
 [[𔐃]] [[Netz-Rock-Mann]]  
 
+With the first dynasty, the new capital becomes [[Abydos]] and [[Thebes]] back and forth
