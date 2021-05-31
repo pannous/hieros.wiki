@@ -8,6 +8,8 @@ Also there seems to be conflicting evidence: Copper smelting in Belovode Serbia 
 
 A copper axe was found at Prokuplje, Serbia, which indicates use of metal in Europe by **5500 BC**, it might have been cold hammered as the Catal Höyük though.  
 
+The copper age pioneers arrived in Egypt around 3900 BC (Naqada IB - IID), unfolding for 800 years before the rise of the first true dynasty, in [close contact and mostly synchronous to the developments in mesopotamia](https://en.wikipedia.org/wiki/Egypt%E2%80%93Mesopotamia_relations).
+
 ## Cold-hammering  
 
 For a couple of millennia Before the invention of smelting, cold-hammering permitted the production of a limited range of artifacts like awls, pins, or beads. In larger objects, the metal cracks when it is cold-hammered.  
