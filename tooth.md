@@ -1,8 +1,9 @@
-[[𓄑]] 𐦜 TO	Tooth! dent dhëmb [[𒌉]] ատամ atam ǵómbʰos 
+[[𓄑]] 𐦜 TO	Tooth! dent dhëmb [[𒌉]] ատամ atam ǵómbʰos <> gum  
 𓆓 𓆓 𓏏 𓄑  tooth | দাঁত dãt dent دنتان‎ dantán [[duplication]] <>
 𓍿 𓊃 𓏏 [[𓄑]]||tooth|cztha ~ Tsade [[𐎕]] Ṣādi ܨ,צ,ጸ, Zahn سنة‎ sanna ≠ cyst (chest,sac) ца ca diş
 
-keme Kieme! Ker Jiao? Horn [[Kiefer]] > ivory
+𓄑 keme <> Kieme Ker 𓄒 [[Kiefer]]  Jiao? 𓄏 Horn Kiefer > ivory
+
 𓇋 𓃀 𓎛 𓄑 𓏤||tooth, tusk|ivory ÜberZahn
 
 
@@ -14,3 +15,4 @@ nǵómbʰos [[both]]
 𓈖 𓅘 𓎛 𓆓 𓏏 𓄑||tooth, tusk|NagerTooth 𓆓𓏏 NegerZahn=Ivory  
 
 ϣⲟⲗ , ϣⲁⲗ 	 	m. molar tooth,tusk
+ϣⲟⲗ Shol [<>](nl) Shon سنة‎ sanna Zahn 
