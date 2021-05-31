@@ -1,0 +1,1 @@
+The term "Caucasus hunter-gatherers" is a misnomer, because even before the time of [[Maykop]] these people, who might have [originally come](https://en.wikipedia.org/wiki/Yamnaya_culture#Archaeogenetics) from Iran, were no longer hunter-gatherers but firmly established neolithic or even chalcolithic tribes.
