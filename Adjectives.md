@@ -2,10 +2,10 @@ Adjectives and adverbs are not fully developed, but rather used nominatively, ye
 
 Two distinct forms tig/lig might have arisen or been reanalyzed from 𓏤 ek (-one) [[de]]-ek and [[al]]-ek
 
-Adjectives via suffix **-tig** -[𓍘](𓍘)𓏤 түг tüg tek түү tig tique < Tiegel 𓍘
+Adjectives via suffix **-tig** -[𓍘](𓍘)𓏤 түг tüg tek түү tig tique < Tiegel 𓍘  
 Adjectives via suffix **-tive** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
-Adjectives via suffix **-ty** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) [[的]] -түү -다 high => haugh*ty*  -os -ös -ish
-Adjectives via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny  -wie -ji -ij -ig
+Adjectives via suffix **-ty** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) [[的]] -түү -다 high => haugh*ty*  -os -ös -ish  
+Adjectives via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny  -wie -ji -ij -ig  
 Adjectives via suffix **-ia**  -ية faranchia french  
 Adjectives via suffix **-ich** -ig -lig -lich -[[like]] ly-  
 
