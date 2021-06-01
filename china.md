@@ -136,9 +136,9 @@ Did indoeuropäers leave any generic footprint in china? They did, but the signa
 https://www.mpg.de/16470802/0222-evan-genomic-insights-into-the-origin-of-pre-historic-populations-in-east-asia-150495-x  
 It will be most interesting to analyze chinese mummies: For example the Xiaohe cemetery site, Lop Nur:  
 More than 30 extremely well preserved mummies have been discovered. These graves are believed to date from as early as c. 1000 BCE.  
-The [Shirenzigou](https://www.cell.com/current-biology/fulltext/S0960-9822(19)30771-7) iron culture ~0BC was mostly R1b, remnants of the early [[Yamnaya]] wave, not later [[Andronovo]]/[[Oxus]] agriculturists. They formed a heterogenous broad cline / bridge to NE-Asiatic populations (Hun<>Han<>Korean) :  
+The [Shirenzigou](https://www.cell.com/current-biology/fulltext/S0960-9822(19)30771-7) iron culture ~0BC was initially published to be remnants of the early [[Yamnaya]] wave, not later [[Andronovo]]/[[Oxus]] agriculturists. They formed a heterogenous broad cline / bridge to NE-Asiatic populations (Hun<>Han<>Korean) :  
 ![](https://marlin-prod.literatumonline.com/cms/attachment/66403063-2250-4e6f-8b42-f0344840fbf9/gr2.jpg)  
 These results were [challenged](https://eurogenes.blogspot.com/2021/03/how-shirenzigou-nomads-became-proto.html):
 “Interestingly, one of the Shirenzigou nomads belongs to Y-haplogroup R1a-Z93, which is an obvious Sintashta-related lineage. Both Ning et al. and Wang et al. missed this important fact.”
 
-Formal stats have the problem that the Central Asian ancestry dampens the Early European Farmer ([[EEF]]) signal in the Sintashta-related ancestry.
+Formal stats have the problem that the Central Asian ancestry dampens the Early European Farmer ([[EEF]]) signal in the Sintashta-related ancestry. This is an artifact that once caused scientists at Harvard to believe that Central Asian Scythians and present-day South Asians lacked Sintashta-related ancestry.
