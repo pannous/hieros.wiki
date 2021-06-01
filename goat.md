@@ -3,6 +3,9 @@
 羔着 gāo-zhao koza Geiß-zoon [𓋹](𓋹) 翔  gāo-zhao2/zhe/zhu4/zhuo2  
 羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]] Semitic *gadi̯! ጃዲ <> [[cattle]]  haedus <?> hēcen hoekijn  
 
+着 zhao @ zhao.kur.os zagros -- Sagartians 𐎠𐎿𐎥𐎼𐎫 Asagarta
+着 ɖɨʌ, ʈɨʌX, ʈɨʌH, ʈɨɐk̚, ɖɨɐk̚ <> [[Zeug]] Yak, yī 衣 羊 ⺷ yáng [[𓃶]] 𓋹𓈖𓐍
+
 names of domesticated animals are often connected to capturing and head-count. 
 Following this observation, can we find goat < caput, sheep < Schopf?
 
