@@ -140,3 +140,5 @@ The [Shirenzigou](https://www.cell.com/current-biology/fulltext/S0960-9822(19)30
 ![](https://marlin-prod.literatumonline.com/cms/attachment/66403063-2250-4e6f-8b42-f0344840fbf9/gr2.jpg)  
 These results were [challenged](https://eurogenes.blogspot.com/2021/03/how-shirenzigou-nomads-became-proto.html):
 “Interestingly, one of the Shirenzigou nomads belongs to Y-haplogroup R1a-Z93, which is an obvious Sintashta-related lineage. Both Ning et al. and Wang et al. missed this important fact.”
+
+Formal stats have the problem that the Central Asian ancestry dampens the Early European Farmer ([[EEF]]) signal in the Sintashta-related ancestry.
