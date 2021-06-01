@@ -6,13 +6,14 @@
 𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 𓏥  Butt fish  +++ ENDE  
 𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 < PottWal  𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish  
 
-[[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā   [[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  
+[[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
+[[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  
 
 [[𓆛‎]] namak [[𒉏]] NIM nemo narmer 
-🐟🐠🐡 minu nuun [[𒄩]] (nūnu) [KU6] NA 𒈾 𓆛‎ ܢܘܢܐ‎ (nūnā)  
-[[𒀏]] NINA [[𒈾]] NANŠE 魚 na (Old Japanese) [[𓆛]]‎ ܢܘܢܐ‎ nūnā (fish)  
+🐟🐠🐡 minu nuun [[𒄩]] nūnu 𓆛 NA 𒈾‎ 魚 na (Old Japanese)  
+[[𒀏]] NINA [[𒈾]] NANŠE  [[𓆛]]‎ 𒀀𒈾𒈾 ܢܘܢܐ‎ nūnā (fish)  
 
-𓊠 𓂝 𓏏 𓆛||fish | [[𒄩]] cod-fish [[𒄩]] COY Karpfen  
+𓊠 𓂝 𓏏 𓆛||fish | [[𒄩]] cod-fish [[𒄩]] KU6 COY Karpfen  
 
 [[𓆢]] Catfish = [[Narmer]] ⇔ [[Min]] [[Menes]]  
 
