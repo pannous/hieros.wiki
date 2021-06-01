@@ -26,9 +26,9 @@ onları |  on/leur | note -lar plural
 
 grammatical forms are very mixed but can still be recognised  
 
-Adjectives -[[ty]] күшті küşti -tüü күчтүү kräftig күштүг küştüg -tig -ig -y  
+[[Adjectives]] -[[ty]] күшті küşti -tüü күчтүү kräftig күштүг küştüg -tig -ig -y  
 Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏‎ küčlüg  كۈچلۈك‎ küchlük -ig -y  
-Conditional  -se 	"if only" ⇔ si, whether [𓇋](𓇋)𓂋 währe fir for…  
+Conditional  -se 	"if only" ⇔ si sei... whether [𓇋](𓇋)𓂋 währe fir for…  
 Inferential  -miş "seems" [𓏇](𓏇)  
 Past 	-di "walk**ed**"  
 Positive 	-ier 𓂻 有 yor are 𓍘𓏲𓀁 sein [𓃹](𓃹)𓈖 being [𓃀](𓃀)  
