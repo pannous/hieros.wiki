@@ -1,9 +1,10 @@
-[𓍔](𓍔) [𓍘](𓍘) Tiegel (kiln/pestle) ≠ [𓍑](𓍑) 𓍒 𓏙 𓐬 𓐭 𓐢 𓐡  𓍓  
+[𓍔](𓍔) [𓍘](𓍘)𓏤 Tiegel (kiln/pestle) ≠ [𓍑](𓍑) 𓍒 𓏙 𓐬 𓐭 𓐢 𓐡  𓍓  
 
+күчтүү κρατύς kräftig
 
-[Adjectives](Adjectives) via suffix **-tive** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
-[Adjectives](Adjectives) via suffix **-ty** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
-[Adjectives](Adjectives) via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny
+[Adjectives](Adjectives) via suffix **-tive** тү[[ү]] -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
+[Adjectives](Adjectives) via suffix **-ty** түү -tig -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
+[Adjectives](Adjectives) via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny 一二
 
 𒁉𒊏𒀀[[𒋾]] gaš-ra-a-ti gross(artig)/great  
 𒈠𒀠𒅗𒀀[[𒋾]] ma-al-ka-a-ti markant √[[malik]]  
