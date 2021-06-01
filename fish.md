@@ -13,18 +13,16 @@
 🐟🐠🐡 minu nuun [[𒄩]] nūnu 𓆛 NA 𒈾‎ 魚 na (Old Japanese)  
 [[𒀏]] NINA [[𒈾]] NANŠE  [[𓆛]]‎ 𒀀𒈾𒈾 ܢܘܢܐ‎ nūnā (fish)  
 
-𓊠 𓂝 𓏏 𓆛||fish | [[𒄩]] cod-fish [[𒄩]] KU6 COY Karpfen  
-
+𓊠 𓂝 𓏏 𓆛||fish | [[𒄩]] cod-fish [[𒄩]] KU6 COY Karpfen [[𒄫]] GIR
+[[𒄫]] GIR⋍HA Gräte?  
 [[𓆢]] Catfish = [[Narmer]] ⇔ [[Min]] [[Menes]]  
 
 
 
-[[𒄫]] GIR⋍HA Gräte?  
-
 תפיסה‎ tfisa catch (Fisch-)Fang [[𓅻]]  ⇔  
 𓐍 𓆑 𓂝 𓂬 𓏤||fist  
-𓐍 𓆑 𓂝 𓂬 𓏤||[[fetch]]  
-𓎡 𓆑 𓂝 𓂬||booty, captures  
+𓐍 𓆑 𓂝 𓂬 𓏤||[[fetch]]|grab 
+𓎡 𓆑 𓂝 𓂬||captures,booty| gifts?
 
 
 [[𒅋]] ?  
