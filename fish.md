@@ -8,7 +8,9 @@
 
 [[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā   [[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  
 
-[[𓆛‎]] namak [[𒉏]] NIM nemo narmer 🐟🐠🐡 minu nuun [[𒄩]] (nūnu) [KU6] 𓆛‎ NA 𒈾 Old Japanese: 魚 (na) 𓆛‎ ܢܘܢܐ‎ (nūnā)  
+[[𓆛‎]] namak [[𒉏]] NIM nemo narmer 
+🐟🐠🐡 minu nuun [[𒄩]] (nūnu) [KU6] NA 𒈾 𓆛‎ ܢܘܢܐ‎ (nūnā)  
+[[𒀏]] NINA [[𒈾]] NANŠE 魚 na (Old Japanese) [[𓆛]]‎ ܢܘܢܐ‎ nūnā (fish)  
 
 𓊠 𓂝 𓏏 𓆛||fish | [[𒄩]] cod-fish [[𒄩]] COY Karpfen  
 
