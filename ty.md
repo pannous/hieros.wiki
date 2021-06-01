@@ -22,6 +22,13 @@ DE = VON
 -[[𒋾]] tieh ⋍ heit [[reverse]] :  
 [[𒅅]][[𒇷]][[𒋾]] (dun)ek-le-ti dunkelheit 𓎡 𓎡 [[𓇰]] darkness  
 
+Soft S/G -us -ish -isch -ig affix:  
+𐌰𐍆𐌲𐌿𐌸𐍃 	 abguƌs	off-guƒs 	abgöttig/abgöttisch  
+𐌰𐍆𐌷𐌰𐌹𐌼𐌴𐌹𐍃 	 abḫaιmeιs	abheimig/abheimisch  
+𐌱𐌰𐌹𐍂𐌷𐍄𐍃 	 bright(ish/ig)  
+𐌲𐌰𐌽𐍉𐌷𐍃 	 genuḫs	genug! enough (𐌷𐍃=g whichever provides it)  
+
+
 Noun [[gerund]] suffix -ing: dancing as prefix [[𒉆]] [[nam]]... ⋍ [[im]] Tanze  
 
 [[𒀀]][[𒋾]] suggest old reading [[ment]] > [[matter]], [[manner]]  
