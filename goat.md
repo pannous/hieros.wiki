@@ -1,10 +1,18 @@
 𓃶 vs 𓃙  
 
 羔着 gāo-zhao koza Geiß-zoon [𓋹](𓋹) 翔  gāo-zhao2/zhe/zhu4/zhuo2  
-羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]]  Semitic *gadi̯! OK++  haedus <?> hēcen hoekijn  
+羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]] Semitic *gadi̯! ጃዲ <> [[cattle]]  haedus <?> hēcen hoekijn  
 
 Goat < [[kurd]] karitsa خَرُوف‎ ḵarūf gwidr 𐍅𐌹𐌸𐍂𐌿𐍃 wiþrus widder  
 Goat ⇔ [[Lamm]] Lämmer 𐎛𐎎𐎗 ỉmr  
+
+the wild bezoar ibex of the Zagros Mountains is the likely original ancestor of probably all domestic goats today.[6]
+
+Neolithic farmers began to herd wild goats primarily for easy access to milk and meat, as well as to their dung, which was used as fuel; and their bones, hair, and sinew were used for clothing, building, and tools.[1] The earliest remnants of domesticated goats dating 10,000 years before present are found in Ganj Dareh in Iran. Goat remains have been found at archaeological sites in Jericho, Choga Mami,[8] Djeitun, and Çayönü, dating the domestication of goats in Western Asia at between 8,000 and 9,000 years ago. The first arrival of goat herders in [[China]] is attested at the [[Shimao]] site.
+The genetic goat haplogroups A,B,C,D,E split very early, but mostly only A is found in early Anatolia, while A,B,C reached China and D is prevalent in India.
+
+Historically, goat hide has been used for water and wine bottles in both traveling and transporting wine for sale. It has also been used to produce parchment. 
+
 
 羊 yáng [[𓃶]] αἶγες 𓃶𓋩𓋹 ankh  
 羊着 yáng-zhao1/zhao2/zhe/zhu4/zhuo2  enzu 𒍚 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز‎ ʿnz <?> *h2eǵ hēcen  
