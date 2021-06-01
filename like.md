@@ -1,10 +1,12 @@
-𓏇 milk lick leche like galac gleich equal egal [[𒆗]]  
+𓏇 milk lick leche like galac gleich equal egal 
 
 -like
 -lich
 -lüg [[turk]] affix of possession or quality -ig -ich -[[y]]
 -ly 
 
-küčlüg kräftig
+[[𒆗]] küčlüg kräftig
+
+versus -[[ty]] -tse @ Tocharian -cce -ce -que -ique
 
 [[similar]]
