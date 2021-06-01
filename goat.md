@@ -3,8 +3,11 @@
 羔着 gāo-zhao koza Geiß-zoon [𓋹](𓋹) 翔  gāo-zhao2/zhe/zhu4/zhuo2  
 羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]] Semitic *gadi̯! ጃዲ <> [[cattle]]  haedus <?> hēcen hoekijn  
 
-Goat < [[kurd]] karitsa خَرُوف‎ ḵarūf gwidr 𐍅𐌹𐌸𐍂𐌿𐍃 wiþrus widder  
-Goat ⇔ [[Lamm]] Lämmer 𐎛𐎎𐎗 ỉmr  
+names of domesticated animals are often connected to capturing and head-count. 
+Following this observation, can we find goat < caput, sheep < Schopf?
+
+Goat < [[kurd]] karitsa خَرُوف‎ ḵarūf gwidr 𐍅𐌹𐌸𐍂𐌿𐍃 wiþrus widder <> Futter? feet? 
+Goat ⇔ [[Lamm]] Lämmer 𐎛𐎎𐎗 ỉmr  𓂋?
 
 the wild bezoar ibex of the Zagros Mountains is the likely original ancestor of probably all domestic goats today.[6]
 
