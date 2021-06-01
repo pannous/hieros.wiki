@@ -1,6 +1,8 @@
 [𓋊](𓋊)  
+𒌋𒌋 MAN Min/Menes/Amun/Admin: King 𒈗
+𒊩𒈗𒀸 MUNUS... Minne queen
 
-[[𓏠]] 門 mén [[Menge]] manche many Maß Maat math Mathematik  
+[[𓏠]] 門 mén [[Ménage]] manche many Maß Maat math Mathematik  
 𓆈 SalaMander Echse [[SAR]].[MAN](Menge).[[DAR]] 𓆈   門大 dà  
 𐂀 MAN 𒈤 MAḪ great man ([[maha)]]  
 𐂁𐂀 👫 WoMan 𒊩 MUNUS  
