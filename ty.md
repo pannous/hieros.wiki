@@ -25,3 +25,4 @@ DE = VON
 Noun [[gerund]] suffix -ing: dancing as prefix [[𒉆]] [[nam]]... ⋍ [[im]] Tanze  
 
 [[𒀀]][[𒋾]] suggest old reading [[ment]] > [[matter]], [[manner]]  
+
