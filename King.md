@@ -6,7 +6,7 @@ Early names for this title are:
 
 [[Šar]] [[Shar]] shartan [[sultan]], reflected in [[zar]], xerces and caesar 𒌋𒌋  
 
-𒂷𒂊 ego => moi 𒂷𒆠 [[malik]]i ([[king]]s)
+𒂷𒂊 ego => moi 𒂷𒆠 [[malik]]i ([[king]]s)  
 
 [[𒌋𒌋]] MAN Menes/Amun/Admin: King [[𒈗]]  
 

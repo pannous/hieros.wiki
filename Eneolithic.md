@@ -8,7 +8,7 @@ Also there seems to be conflicting evidence: Copper smelting in Belovode Serbia 
 
 A copper axe was found at Prokuplje, Serbia, which indicates use of metal in Europe by **5500 BC**, it might have been cold hammered as the Catal Höyük axe though.  
 
-The copper age pioneers arrived in Egypt around 3900 BC (Naqada IB - IID), unfolding for 800 years before the rise of the first true dynasty, in [close contact and mostly synchronous to the developments in mesopotamia](https://en.wikipedia.org/wiki/Egypt%E2%80%93Mesopotamia_relations).
+The copper age pioneers arrived in Egypt around 3900 BC (Naqada IB - IID), unfolding for 800 years before the rise of the first true dynasty, in [close contact and mostly synchronous to the developments in mesopotamia](https://en.wikipedia.org/wiki/Egypt%E2%80%93Mesopotamia_relations).  
 
 ## Cold-hammering  
 

@@ -9,11 +9,11 @@
 [[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
 [[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  
 
-[[𓆛‎]] namak [[𒉏]] NIM nemo narmer 
+[[𓆛‎]] namak [[𒉏]] NIM nemo narmer  
 🐟🐠🐡 minu nuun [[𒄩]] nūnu 𓆛 NA 𒈾‎ 魚 na (Old Japanese)  
 [[𒀏]] NINA [[𒈾]] NANŠE  [[𓆛]]‎ 𒀀𒈾𒈾 ܢܘܢܐ‎ nūnā (fish)  
 
-𓊠 𓂝 𓏏 𓆛||fish | [[𒄩]] cod-fish [[𒄩]] KU6 COY Karpfen [[𒄫]] GIR
+𓊠 𓂝 𓏏 𓆛||fish | [[𒄩]] cod-fish [[𒄩]] KU6 COY Karpfen [[𒄫]] GIR  
 [[𒄫]] GIR⋍HA Gräte?  
 [[𓆢]] Catfish = [[Narmer]] ⇔ [[Min]] [[Menes]]  
 
@@ -21,8 +21,8 @@
 
 תפיסה‎ tfisa catch (Fisch-)Fang [[𓅻]]  ⇔  
 𓐍 𓆑 𓂝 𓂬 𓏤||fist  
-𓐍 𓆑 𓂝 𓂬 𓏤||[[fetch]]|grab 
-𓎡 𓆑 𓂝 𓂬||captures,booty| gifts?
+𓐍 𓆑 𓂝 𓂬 𓏤||[[fetch]]|grab  
+𓎡 𓆑 𓂝 𓂬||captures,booty| gifts?  
 
 
 [[𒅋]] ?  

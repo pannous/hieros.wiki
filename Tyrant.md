@@ -5,7 +5,7 @@ The famous "Tamer of two beasts"  𓀪 𓀫 𓀬 is a better trace symbol of [pi
 
 [Master of Animals](https://en.wikipedia.org/wiki/Master_of_Animals)  
 
-The earliest known depiction of the Master of Animals appears on stamp seals of the Ubaid period in Mesopotamia.[6] The motif appears on a terracotta stamp seal from Tell Telloh, ancient Girsu, at the end of the prehistoric Ubaid period of Mesopotamia, c. 4000 BC. By 3500BC the "zoo" necropolis in [[Nekhen]] displays exotic animals as proof of power over [[nature]], beast, man and [[chaos]].
+The earliest known depiction of the Master of Animals appears on stamp seals of the Ubaid period in Mesopotamia.[6] The motif appears on a terracotta stamp seal from Tell Telloh, ancient Girsu, at the end of the prehistoric Ubaid period of Mesopotamia, c. 4000 BC. By 3500BC the "zoo" necropolis in [[Nekhen]] displays exotic animals as proof of power over [[nature]], beast, man and [[chaos]].  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/5/59/Ancient_Levantine_God.jpg)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Pendentif_minoen_%28British_Museum%29_%288704963755%29.jpg/440px-Pendentif_minoen_%28British_Museum%29_%288704963755%29.jpg)  
@@ -36,22 +36,22 @@ How shall we call him?
 [[𓋒]] [Enkidu](https://en.wikipedia.org/wiki/Enkidu) 𒂗𒆠𒄭 Kurdan Kurman?  
 [[𓋒]] Caïr 𓎡𓄿[[𓋒]] [[Gaia]]  
 [[𓋒]] Taïr Tauri Tyrant of : Tee Two Lands = Taui [[𓈇]][[𓈆]][[𓊩]] Tyre Troy  
-[[𓋒]] Dom[Teur](tier)
-[[𓋒]] [[DON]] 𐌳𐍉𐌼𐍃 [[Dom]]esticator! Dean Theon Deus
+[[𓋒]] Dom[Teur](tier)  
+[[𓋒]] [[DON]] 𐌳𐍉𐌼𐍃 [[Dom]]esticator! Dean Theon Deus  
 [[𓋒]] [[DON]]'[[EL]] (God the Judge) : biblical figure of Daniel between two lions  
-[[𓋒]] [[DON]] Twine 𐍄𐍅𐌰𐌹 𐍄𐌰𐌹𐌷𐌿𐌽𐌳𐌰 [[2]] devine 
+[[𓋒]] [[DON]] Twine 𐍄𐍅𐌰𐌹 𐍄𐌰𐌹𐌷𐌿𐌽𐌳𐌰 [[2]] devine  
 𓋒 vs Mizwt 𓏇 𓊃 𓅱 𓏏 𓋒 [[Mizraim]] Messiah Moses  
 [[𓋑]] Baal ⇔ white?  
 [[𓋓]] Noah NimRod ⇔ Red?  
 [[𓋒]] Ja[ckal](𓎟) / LU[[GAL]] 𒈗 legal legis regalis [[𓎟]] !  
 [[𓊩]] [Tyr](Tier)ant? [[𓄛]] [Tyr](Troy)ant? 𒈗 Titan>Satan?  
 
-Qufus? Cheops Coptus? Jakob joseph Goliath? Cult Celt [[kurd]]
+Qufus? Cheops Coptus? Jakob joseph Goliath? Cult Celt [[kurd]]  
 KurMan German Kh[[min]] [[human]] [[hero]]? King Qwanag Wanax 王 Basileo BossiLeon B.L Bal [[𒂗]] EN  
 
 
 
-Nimrod NinUrta Miss-Urthe Artemis NINDA2 nazareth Nazarener 𓈖 𓍇 𓏌 𓅱 𓁹 Hunter 𓆊?  NetzRock
+Nimrod NinUrta Miss-Urthe Artemis NINDA2 nazareth Nazarener 𓈖 𓍇 𓏌 𓅱 𓁹 Hunter 𓆊?  NetzRock  
 
 
 

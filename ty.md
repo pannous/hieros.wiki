@@ -1,10 +1,10 @@
 [𓍔](𓍔) [𓍘](𓍘)𓏤 Tiegel (kiln/pestle) ≠ [𓍑](𓍑) 𓍒 𓏙 𓐬 𓐭 𓐢 𓐡  𓍓  
 
-күчтүү κρατύς kräftig
+күчтүү κρατύς kräftig  
 
 [Adjectives](Adjectives) via suffix **-tive** тү[[ү]] -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
 [Adjectives](Adjectives) via suffix **-ty** түү -tig -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
-[Adjectives](Adjectives) via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny 一二
+[Adjectives](Adjectives) via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny 一二  
 
 𒁉𒊏𒀀[[𒋾]] gaš-ra-a-ti gross(artig)/great  
 𒈠𒀠𒅗𒀀[[𒋾]] ma-al-ka-a-ti markant √[[malik]]  
@@ -16,8 +16,8 @@ DE = VON
 
 (female) [[Noun]] suffix  
 -ity tranquil => tranquility, obscure obscurity  
--th heal heil حال health healthy < hale, whole   
--tse @ Tocharian -cce -[[ce]] -[[que]] -ique -ig -ich <?> lich [[like]] -ka @Tocharian
+-th heal heil حال health healthy < hale, whole  
+-tse @ Tocharian -cce -[[ce]] -[[que]] -ique -ig -ich <?> lich [[like]] -ka @Tocharian  
 -त्व -tva: ‎गुरु (guru, “grave, heavy”) → ‎गुरुत्व (gurutva, “gravity, heft”)  
 -[[𒋾]] [[ter]] [[ture]] [[tion]] [[𒁴]] -tim ⋍ [[𒌈]] -[[tum]] -[[dom]]  
 -[[𒋾]] tieh ⋍ heit [[reverse]] :  

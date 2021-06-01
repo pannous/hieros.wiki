@@ -7,9 +7,9 @@ https://en.m.wiktionary.org/wiki/Category:Sumerian_lemmas
 https://en.m.wiktionary.org/wiki/Category:Akkadian_lemmas  
 http://oracc.museum.upenn.edu/rinap/rinap5/Q003705/cuneified  
 computer-generated from a transliteration. looks nothing like original!  
-So much lost in modern transliteration, please add unicode block close to original!
+So much lost in modern transliteration, please add unicode block close to original!  
 
-"The cuneiform characters Unicode displays by default do not accurately represent the original script. To view the correct characters install the proper fonts at www.hethport.uni-wuerzburg.de." Wiki
+"The cuneiform characters Unicode displays by default do not accurately represent the original script. To view the correct characters install the proper fonts at www.hethport.uni-wuerzburg.de." Wiki  
 
 
 Just as the latin alphabet was not merely used to write the latin language, Akkadian was used to wright foreign languages as well, including Elamite and Hittite.  

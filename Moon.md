@@ -13,7 +13,7 @@
 𒀭𒂗𒍪 SU.EN Sîn hënë סַהֲרָא‎ sahărā ⲟⲟϩ sahrā  
 
 🌣 Sun Shine 🌕 𒀭 𒌋𒌋𒌋 Sin 三 san জোন zün լուսին lusin चन्द्र candra ⇔ somnus (sleep)  
-[[𒌋𒌋]] man moon 
+[[𒌋𒌋]] man moon  
 
 🌑  
 🌒  

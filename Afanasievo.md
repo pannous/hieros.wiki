@@ -29,6 +29,6 @@ While there are mongolian cultures connecting Europe and China, genetically and 
 If anything we can hope that in the future genetic samples of pre-ice age individuals show that the apparent bridge was a was absent in pre-neolithic times, proving that indeed the Afanasievo generated this cline between  
 Europe and China; and through extension: contributed to the formation of the chinese civilization not just culturally but also genetically.  
 
-By 200BC, the Tarim Basin / XinJiang 新疆 populations where still mostly R1b/Q1a, indicating that they were remnants of the first wave, instead of the [[Oxus]] civilization “BMAC” which peaked 2400-1900 BC but had a different genetic setup:   
-E1b1a 1/18, E1b1b 1/18, G 2/18, J* 2/18, J1 1/18, J2 4/18, L 2/18, R* 1/18, R1b 1/18, R2 2/18, and T 1/18.
+By 200BC, the Tarim Basin / XinJiang 新疆 populations where still mostly R1b/Q1a, indicating that they were remnants of the first wave, instead of the [[Oxus]] civilization “BMAC” which peaked 2400-1900 BC but had a different genetic setup:  
+E1b1a 1/18, E1b1b 1/18, G 2/18, J* 2/18, J1 1/18, J2 4/18, L 2/18, R* 1/18, R1b 1/18, R2 2/18, and T 1/18.  
 
