@@ -5,6 +5,9 @@ Semitic dialects Akkadian, Babylonian and Assyrian versus [[Sumerian]]
 https://en.wiktionary.org/wiki/Category:Cuneiform_block  
 https://en.m.wiktionary.org/wiki/Category:Sumerian_lemmas  
 https://en.m.wiktionary.org/wiki/Category:Akkadian_lemmas  
+http://oracc.museum.upenn.edu/rinap/rinap5/Q003705/cuneified
+computer-generated from a transliteration. looks nothing like original!
+So much lost in modern transliteration, please add unicode block close to original!
 
 Just as the latin alphabet was not merely used to write the latin language, Akkadian was used to wright foreign languages as well, including Elamite and Hittite.  
 
