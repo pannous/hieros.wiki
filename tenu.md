@@ -1,5 +1,7 @@
 45• **turned** characters in Sumerian are called 'tenu' tenû  
 
+In late forms 𒊺 1+3 ~ 𒄭 𒀪 3+1 [[tenu]]
+
 
 𒃸 = 𒃷 GAN tenu < 𒃰 GAN  
 
