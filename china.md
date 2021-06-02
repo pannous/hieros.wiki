@@ -47,7 +47,7 @@ Majiayao / 半山 Bànshān culture.
 
 Such enormous influence on the Chinese, though part of Chinese mythological tradition, is becoming politically unpopular in an increasingly nationalistic country. Still many scholars take the sane approach of assuming just [such](https://www.reddit.com/r/IndoEuropean/comments/du4igp/christopher_beckwith_on_the_indoeuropean/)  
 
-The Shimao site is the first in china introducing [[goat]]s! https://academic.oup.com/mbe/article/37/7/2099/5824306
+The Shimao site is the first in china introducing [[goat]]s! https://academic.oup.com/mbe/article/37/7/2099/5824306  
 
 The role of the [Afanasevo](Afanasievo) people in Chinese elites is very obscure: They did not leave much of a footprint in the Y-chromosome dominated East Asian gene pool except maybe for some remnant [R1b-L51](https://www.yfull.com/tree/R-L51/). However it's sister clade [Q1a1](https://dispatchesfromturtleisland.blogspot.com/2016/12/the-homelands-of-modern-asian-languages.html) is strongly connected with [Han](Han) Chinese. One extreme interpretation is that the founding dynasty did not interbreed, did not last long or was replaced by truly indigenous leaders. An even simpler explanation is that the [PIE](PIE) parental line was broken because of female interbreeding. One _queen_ during the centuries suffices in such a model.  
 
@@ -138,9 +138,9 @@ Did indoeuropäers leave any generic footprint in china? They did, but the signa
 https://www.mpg.de/16470802/0222-evan-genomic-insights-into-the-origin-of-pre-historic-populations-in-east-asia-150495-x  
 It will be most interesting to analyze chinese mummies: For example the Xiaohe cemetery site, Lop Nur:  
 More than 30 extremely well preserved mummies have been discovered. These graves are believed to date from as early as c. 1000 BCE.  
-The [Shirenzigou](https://www.cell.com/current-biology/fulltext/S0960-9822(19)30771-7) iron culture ~0BC was initially published to be remnants of the early [[Yamnaya]] wave, not later [[Andronovo]]/[[Oxus]] agriculturists. They formed a heterogenous broad cline / bridge to NE-Asiatic populations (Hun<>Han<>Korean) :  
+The [Shirenzigou](https://www.cell.com/current-biology/fulltext/S0960-9822(19)30771-7) iron culture ⋍0BC was initially published to be remnants of the early [[Yamnaya]] wave, not later [[Andronovo]]/[[Oxus]] agriculturists. They formed a heterogenous broad cline / bridge to NE-Asiatic populations (Hun⇔Han⇔Korean) :  
 ![](https://marlin-prod.literatumonline.com/cms/attachment/66403063-2250-4e6f-8b42-f0344840fbf9/gr2.jpg)  
-These results were [challenged](https://eurogenes.blogspot.com/2021/03/how-shirenzigou-nomads-became-proto.html):
-“Interestingly, one of the Shirenzigou nomads belongs to Y-haplogroup R1a-Z93, which is an obvious Sintashta-related lineage. Both Ning et al. and Wang et al. missed this important fact.”
+These results were [challenged](https://eurogenes.blogspot.com/2021/03/how-shirenzigou-nomads-became-proto.html):  
+“Interestingly, one of the Shirenzigou nomads belongs to Y-haplogroup R1a-Z93, which is an obvious Sintashta-related lineage. Both Ning et al. and Wang et al. missed this important fact.”  
 
-Formal stats have the problem that the Central Asian ancestry dampens the Early European Farmer ([[EEF]]) signal in the Sintashta-related ancestry. This is an artifact that once caused scientists at Harvard to believe that Central Asian Scythians and present-day South Asians lacked Sintashta-related ancestry.
+Formal stats have the problem that the Central Asian ancestry dampens the Early European Farmer ([[EEF]]) signal in the Sintashta-related ancestry. This is an artifact that once caused scientists at Harvard to believe that Central Asian Scythians and present-day South Asians lacked Sintashta-related ancestry.  
