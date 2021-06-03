@@ -3,4 +3,4 @@
 𒇲   LAL  
 𒇳   LAL×LAL  
 
-𒆷 LA  
+[[𒆷]] LA  
