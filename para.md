@@ -8,3 +8,5 @@ ubiquitous particle
 𒅆 [[𒁇]]  
 igi...bar  
 to look at  
+
+[[𒉺]][[𒅈]] para pair/for
