@@ -11,7 +11,7 @@ If not a number shift, we can often identify a pairing between adjacent numbers 
 which can often be explained by x+1 x-1 --x micro semantics:  
 
 1. minute (mono = 1)
-2. second 
+2. second  
 versus
 1. hour ( erst = 1 )
 2. [[min]]ute ( min = 2)
