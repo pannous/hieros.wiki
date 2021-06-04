@@ -10,6 +10,19 @@ Early names for this title are:
 
 [[𒌋𒌋]] MAN Menes/Amun/Admin: King [[𒈗]]  
 
-[[𒌋𒌋]] 20 both Basil Ba'al Boss [[bu]].[sul](sultan) [[Wesir]]  
+𒌋𒌋 •caesar quasir xerxes [[shar]]² (king of kings) ⇔ 𐏎 Ashur  
+![](https://upload.wikimedia.org/wikipedia/commons/8/8e/Assurbanipal_King_of_Assyria_%28Sumero-Akkadian_and_Neo-Babylonian_scripts%29.jpg)  
+
+
+[[𒌋𒌋]] 20 both Basil [[𒁁]][[𒂖]] Ba'al Boss [[bu]].[sul](sultan) [[Wesir]]  
 
 See [[Kish]]  
+
+Basil ⇔ Battle  
+basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳‎ battos बादशाह bādśāh पादशाह pādśāh Potenza  
+ንጉሥ nəguś wanax ⇔ ἄναξ ánax रण raṇa --  
+Rex,રાજા rājā ⇔ مَعْرَكَة‎ maʿraka Ränke रण raṇa (battle)  
+Malik < Mark (Graf) ⇔ Muert 𓏱  مَعْرَكَة‎ maʿraka μά[[χ]]η mákhē •makre մարտ mart (war/battle)  
+Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב‎ krav Krieg @ Kring > king  
+𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⋍ guerre?  
+𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⇔ Caesar Xerxes  

@@ -9,4 +9,4 @@ ubiquitous particle
 igi...bar  
 to look at  
 
-[[𒉺]][[𒅈]] para pair/for
+[[𒉺]][[𒅈]] para pair/for  

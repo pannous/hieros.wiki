@@ -110,3 +110,6 @@ https://www.reddit.com/r/etymologymaps/comments/kextkw/the_word_father_and_its_m
 get⇔prehendō ? "get … Cognate with {{cog|la|prehendō}}." just NO!  
 
 Proto-Germanic *bragną (“brain”), from Proto-Indo-European *mregʰnom (“skull, brain”), from Proto-Indo-European *mregʰ- (“marrow) WTH  
+
+ts=c/q BAD orthography in [[Tocharian]] : unnecessarily alienates sister languages!  
+

@@ -10,3 +10,5 @@ SAR [[𒊬]]|[[shar]] 👑 [[𓈙]]𓏤𓈉 garden [[𓋓]]
 
 𒈗𒌓 lugal.ud legality / sovereignty **šarrūtiya**  
 
+𒌋𒌋 •caesar quasir xerxes [[shar]]² (king of kings) ⇔ 𐏎 Ashur  
+![](https://upload.wikimedia.org/wikipedia/commons/8/8e/Assurbanipal_King_of_Assyria_%28Sumero-Akkadian_and_Neo-Babylonian_scripts%29.jpg)  
