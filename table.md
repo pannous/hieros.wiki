@@ -6,9 +6,11 @@ Q2  [[𓊩]]   stool   Stuhl   portable seat       stl stul
 
 
 𒄑 𒍎 𒉌 BANŠUR 𐌱𐌹𐌿𐌸𐍃 bench, table ⇔ bordh bed ≠ porch  
-𒄑 𒍎 𒉌 µBANŠUR mēnsa® table mesa ⲥⲟⲕⲙⲁϫⲓ (maxi table)  
+𒄑 𒍎 𒉌 µBANŠUR mēnsa® table mesa 𒈩 ⲥⲟⲕⲙⲁϫⲓ (maxi table)  
 𒄑 𒍎 𒉌 ˢuru.ni > sełanᶥ սեղան < сӗтел [[stell]]en table  
-𒄑 𒍎 TABIRA 𒍐 table < ⲧⲣⲁⲡⲉⲍⲁ trapeza ⲡⲟⲣϣⲥ poršs porch bordh 𒍏 URUDA  
+𒄑 𒍎 TABIRA 𒍐 table 𒁾 < ⲧⲣⲁⲡⲉⲍⲁ trapeza ⲡⲟⲣϣⲥ poršs porch bordh 𒍏 URUDA  
+
+UM 𒌝 M. < MES 𒈩 Mesa ⋍ [[Table]] [[𒁾]] TUB  
 
 ⲡⲗⲁⲭ     🇬🇷 f. flat stone, tablet; photo-graphic plate  
 
