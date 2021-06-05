@@ -1,5 +1,5 @@
 Band Bund  
 
-strong PIE root for group affinity  
+strong PIE [[Eurasian]] root for group affinity  
 
 [[𓊹]] Bander > banner بنديرة‎ bandēra  
