@@ -8,6 +8,7 @@ when labor distributions within clans developed, various tamgas, drawings, notes
 
 Tamgas are also stamped using hot irons on domesticated animals (such as horses in present-day Mongolia)
 
+The Turks who remained pastoral nomad kings in eastern Anatolia and Iran continued to use their clan tamgas
 
 [[symbol]] <> emblem (≠ Blume) of a particular tribe, clan or family.
 ἐμβάλλειν embállein ballo.que place <> plaque
