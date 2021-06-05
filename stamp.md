@@ -6,6 +6,7 @@ Archaeologists prize tamgas as a first-rate source for the study of present and 
 
 when labor distributions within clans developed, various tamgas, drawings, notes, and earmarks have been used as an identification sign for labor instruments and utilities as well as in domestication of animals.
 
+Tamgas are also stamped using hot irons on domesticated animals (such as horses in present-day Mongolia)
 
 
 [[symbol]] <> emblem (≠ Blume) of a particular tribe, clan or family.
