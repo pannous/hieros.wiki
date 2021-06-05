@@ -1,4 +1,4 @@
-𐱃𐰢𐰍𐰀 s[tamga](https://en.wikipedia.org/wiki/Tamga(
+𐱃𐰢𐰍𐰀 s[tamga](https://en.wikipedia.org/wiki/Tamga)
 
 Archaeologists prize tamgas as a first-rate source for the study of present and extinct cultures.[
 
