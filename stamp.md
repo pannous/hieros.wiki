@@ -14,3 +14,5 @@ The President of Mongolia also passes the tamag "state seal" during the transiti
 
 [[symbol]] <> emblem (≠ Blume) of a particular tribe, clan or family.
 ἐμβάλλειν embállein ballo.que place <> plaque
+
+In Russia, the term tamga (тамга) survived in state institution of border customs, with associated cluster of terms: tamozhnya (таможня, customs), tamozhennik (таможенник, customs officer), rastamozhit' (растаможить, pay customs duties), derived from the use of tamga as a certificate of state.
