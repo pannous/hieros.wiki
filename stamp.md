@@ -16,3 +16,7 @@ The President of Mongolia also passes the tamag "state seal" during the transiti
 ἐμβάλλειν embállein ballo.que place <> plaque
 
 In Russia, the term tamga (тамга) survived in state institution of border customs, with associated cluster of terms: tamozhnya (таможня, customs), tamozhennik (таможенник, customs officer), rastamozhit' (растаможить, pay customs duties), derived from the use of tamga as a certificate of state.
+
+Tamgha-i-Imtiaz or Tamgha-e-Imtiaz (Urdu: تمغہ امتیاز‎), which translates as "medal of excellence", is fourth highest honour given by the Government of Pakistan to both the military and civilians.
+
+In Egypt, the term damgha (Arabic: دمغة‎) or tamgha (تمغة) is still used in two contexts. One is a tax or fee when dealing with the government. It is normally in the form of stamps that have to be purchased and affixed to government forms, such as a driver license or a registration deed for a contract
