@@ -23,7 +23,7 @@ Tamgha-i-Imtiaz or Tamgha-e-Imtiaz (Urdu: تمغہ امتیاز‎), which trans
 
 In Egypt, the term damgha (Arabic: دمغة‎) or tamgha (تمغة) is still used in two contexts. One is a tax or fee when dealing with the government. It is normally in the form of stamps that have to be purchased and affixed to government forms, such as a driver license or a registration deed for a contract
 
-name moniker 
+Heraldry (/ˈhɛrəldri/) is a broad term, encompassing the design, display and study of armorial bearings (known as armory, coat of arms), as well as related disciplines, such as vexillology, together with the study of [[rank]], pedigree and ceremony. ( moniker name:)
 Mon (紋), also monshō (紋章), mondokoro (紋所), and kamon (家紋), are Japanese emblems used to decorate and identify an individual, a family, or (more recently) an institution or business entity. While mon is an encompassing term that may refer to any such device, kamon and mondokoro refer specifically to emblems used to identify a family
 
 A crest is a component of a heraldic display
