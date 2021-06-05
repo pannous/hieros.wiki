@@ -1,11 +1,11 @@
-Eurasiatic is a proposed language macrofamily that would include many language families historically spoken in northern, western, and southern Eurasia.  
+Eurasian is an observed and proposed language phenomenon "macrofamily" affecting many language families historically spoken in northern, western, and southern Eurasia.  
 
 There are two scenarios of its emergence: 
 1. As old remnants of the languages spoken during the paleolithic settlement of Europe and Asia 45000 BC (unlikely)
-2. As some kind of contact phenomenon / lingua franca during the Neolithic:
+2. As some kind of contact phenomenon / lingua franca during the Neolithic and after:
 
 At the end of the last ice age, human populations where much more distinct, homogenous and clustered than today. West hunter gatherers were as distinct from Anatolian farmers as the chinese are today.
-Then the great mixing started, and waves of populations replaced the indigenous: the Near Eastern and Anatolian populations formed Early European Farmers, after contact with Iranian and Caucasian neolithic populations who are misleadingly labeled caucasian hunter gatherers (CHG). These two streams of farmers met again in the Pontic Steppes in the 5th millennium BC, where they merged with indigenous EHG (Likely speaking proto Turk and Uralic languages). During each of the above contacts, the populations and language families merged. This is how all western Eurasian languages are related. Because of the strong repeated eastward push of Turks, Mongols and Afanasievo related pioneers, even east asiatic languages show many resemblance to Eurasian roots and structures.
+Then the great mixing started, and waves of populations replaced the indigenous: Near Eastern and Anatolian populations formed Early European Farmers, after contact with Iranian and Caucasian neolithic populations (who are misleadingly labeled caucasian hunter gatherers). These two streams of farmers met again in the Pontic Steppes in the 5th millennium BC, where they merged with indigenous EHG (Likely speaking proto Turk and Uralic languages). During each of the above contacts, the populations and language families merged. This is how all western Eurasian languages are related. Because of the strong repeated eastward push of Turks, Mongols and Afanasievo related pioneers, even east asiatic languages show many resemblance to Eurasian roots and structures.
 
 Turk, Hunnic and Uralic had enormous impact on Slavic and Germanic languages, as factions from the steppe kept pushing into Europe. The overlap was not just geographical: Goth, Huns and Tartars were polylingual mixed bags of said ethnics.
 
