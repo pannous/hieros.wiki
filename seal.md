@@ -3,8 +3,12 @@
 𓋴 𓍑 𓏏 𓅱 𓋩||seal| signature < Siegel signal  sign  
 𓋴 𓍑 𓄿 𓇋 𓇋 𓏏 𓋩||seal|szaiiith ⇔ Zeichen  
 
+[[Stamp]] seals were prominent in the Halaf culture, in Anatolia and the Zagros mountains before descending into the southwest Ubaid, where they were transformed into cylinder seals
+
 𓐍 𓏏 𓅓 𓇋 𓇋 𓏏 𓋩 𓉐||sealed chamber|guard ^^^ Court  
 𓐍 𓏏 𓅓 𓋩||seal| Kettenm  خَتْم‎ ḵatm 100% Ger/Arabic ختم xatm ख़त्म ⇔ [[cut]]  
+
+symbol 𓃒 emblem
 
 𓋩 𓏤 𓃒 𓏥||cattle|cattle ← kette !! / 𒀖 ⇔ 𒀚 Heart  
 𓋩 𓏤 𓊌||seal|signet / sankett  
