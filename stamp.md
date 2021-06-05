@@ -10,5 +10,7 @@ Tamgas are also stamped using hot irons on domesticated animals (such as horses 
 
 The Turks who remained pastoral nomad kings in eastern Anatolia and Iran continued to use their clan tamgas
 
+The President of Mongolia also passes the tamag "state seal" during the transition to a new president
+
 [[symbol]] <> emblem (≠ Blume) of a particular tribe, clan or family.
 ἐμβάλλειν embállein ballo.que place <> plaque
