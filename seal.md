@@ -20,3 +20,7 @@
 [[reverse]] : 𓏏𓂝𓂭𓋩 ⲧⲟⲡ⳼ ↔  ⲧⲱⲃ  ⲧⲏⲃ    to seal ⇔ Stube  
 
 SI/GUL [[𒄢]] gyl seal  
+
+<> [[chatul]] casket
+<> [[stamp]]
+<> [[title]]
