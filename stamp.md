@@ -1,8 +1,12 @@
 𐱃𐰢𐰍𐰀 s[tamga](https://en.wikipedia.org/wiki/Tamga)
 
-Archaeologists prize tamgas as a first-rate source for the study of present and extinct cultures.[
-
 Stamp [[seal]] were prominent in the Halaf culture, in Anatolia and the Zagros mountains before descending into the southwest Ubaid, where they were transformed into cylinder seals
+
+Archaeologists prize tamgas as a first-rate source for the study of present and extinct cultures.
+
+when labor distributions within clans developed, various tamgas, drawings, notes, and earmarks have been used as an identification sign for labor instruments and utilities as well as in domestication of animals.
+
+
 
 [[symbol]] <> emblem (≠ Blume) of a particular tribe, clan or family.
 ἐμβάλλειν embállein ballo.que place <> plaque
