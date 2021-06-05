@@ -5,6 +5,7 @@
 [[𓄿]] 𒄩𒀀𒊏𒀸 ḫāras eagle ⇔ horus [[𓅃]]  
 [[𓄿]] h₃érō (“eagle, large bird”) hawk < Hierakon  
 [[𓀪]] [[Ger]]os at [cir](kur)cus  
+[Heraldry](stamp)
 
 [[Kurd]] [[ethnonym]]  
 
