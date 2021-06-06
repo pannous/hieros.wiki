@@ -4,7 +4,7 @@ shar < [𓇓](𓇓)𓏏 > sultan
 𒊬[[𒊏]][[𒊍]] šar-ra-as ⇔ цари́ца caríca cȁrica (queen) [E](silent)rika ⇔ [kor](kar)al Karl Carol  
 𒀭𒊬 [[𒂵]]𒉌 𒈗𒌷 Shar-kali-Sharri king of [[all]] kings  
 
-SAḤAR	𓊃𓀀𓏤	[[𒅖]] sir syrer
+SAḤAR	𓊃𓀀𓏤	[[𒅖]] sir syrer herr
 
 ش ر ف sharif honor, noble => [[sir]] ≠ sheriff (scīrġerēfa shire +‎ ġerēfa:Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
 
