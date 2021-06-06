@@ -1,0 +1,1 @@
+[[𓄫]] μῆκος mêkos measure machete 𓄫 𓅱 𓏏 [[𓌪]] (long-knife) Messer
