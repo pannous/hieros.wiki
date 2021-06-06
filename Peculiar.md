@@ -3,9 +3,12 @@ CP cinque penj [[5]]
 GB  
 QV quod > what OK  
 
-ч < q < Ϥ 𓆑 qv > Ϥ व v
-ч 𐡊 kappa cobra 𓆑 kur
-ч ~ 4 quattro θετρα / four 
+ч < q < Ϥ 𓆑 qv > Ϥ व v  
+ч 𐡊 kappa cobra 𓆑 kur  
+ч ~ 4 quattro [[θ]]ετρα / four 
+
+
+
 
 𓁸 Peculiar Bi/Gi change:  
 
