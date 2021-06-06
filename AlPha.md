@@ -13,9 +13,9 @@ The Fe rune ᚠ (Old Norse fé; Old English feoh) represents the f-sound in the 
 [𓃾](𓃾) α  al'phais : bos (buffallo)  𓐑𓊪[𓃒](𓃒) '[Apis](Apis)' Bull  
 
 𒀀 [[alpha]] < al.pal  <> [[Apis]] [[bull]] late reading:  
-𒀭𒊹𒆕𒀀 Assurbanipal Aššur-bāni-apli or Aššur-bāni-habal  
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Ashurbanipal_in_Akkadian.png/59px-Ashurbanipal_in_Akkadian.png)  
-![](https://upload.wikimedia.org/wikipedia/commons/8/8e/Assurbanipal_King_of_Assyria_%28Sumero-Akkadian_and_Neo-Babylonian_scripts%29.jpg)  
+𒀭𒊹𒆕𒀀 Assurbanipal ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Ashurbanipal_in_Akkadian.png/59px-Ashurbanipal_in_Akkadian.png) Aššur-bāni-apli or Aššur-bāni-habal  
+
+
 
 compare  
 Letter 'A' [𓄿](𓄿) Aar = eagle / [air](Air)  
