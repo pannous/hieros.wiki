@@ -15,3 +15,7 @@ all of the inhabited world
 
 חיה בכל [[𓎟]] [[𓏛]]  
 
+total end result finish =>
+https://en.m.wiktionary.org/wiki/Reconstruction:Proto-Germanic/dawjaną death töten
+https://en.m.wiktionary.org/wiki/Reconstruction:Latin/tuto extinguish
+
