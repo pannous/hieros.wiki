@@ -3,7 +3,7 @@ E32	𓃷	monkey
 E33	𓃸	ape	
 E35	𓃻	
 
-𓂝 𓂝 𓈖 𓂝 𓃷 baboon  <> bab 𓉔 𓏏 𓏲 𓄛 pitʰēkos
+𓂝 𓂝 𓈖 𓂝 𓃷 baboon  <> bab 𓉔 𓏏 𓏲 𓄛 pitʰēkos < 𓃀 𓈖 𓏏 𓏮 𓃻  
 𓂝 𓂝 𓈖 𓂝 𓃷 aana / oono bonobo  'b' via 𓃷 ape or [[duplication]]
 𓂝 𓂝 𓈖 𓂝 𓃷 ميمون meymōn(key)   {𓂝~man}
 𓎡 𓇋 𓇋 𓃷	(mon)key!	monkey	key : Qooph ⇔ Gibbon ⇔ Chimpanzoo𓄛
@@ -19,7 +19,7 @@ E35	𓃻
 𓉔 𓍿 𓏏		female ape	a pitʰēkos < port
 𓉔 𓍿 𓏏		female ape	猴 / hou2tu Hothet ~ Hostess
 𓉔 𓏏 𓏲 𓄛		ape	HottenTier
-𓉔 𓏏 𓏏 𓄛		female ape	Hotter ➙ HottenTotten
+𓉔 𓏏 𓏏 𓄛		female ape	Hotter ➙ HottenTotten  ⇔ Toth 𓃻
 
 𓂝 𓂝 𓈖 𓂝 𓃷		baboon	'oono ⇔ bab? iana ++ ьяна обезьяна
 𓂝 𓈖 𓂝 𓃷		baboon	Ono AN@coptic!
