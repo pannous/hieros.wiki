@@ -1,1 +1,28 @@
-[𓃸](𓃸)  
+[𓃸](𓃸)  𓃷 𓃻
+E32	𓃷	monkey	baboon / baboon /
+E33	𓃸	ape	monkey / monkey /
+E35	𓃻	baboon	monkey / baboon /
+
+𓂝 𓂝 𓈖 𓂝 𓃷 baboon  <> bab 𓉔 𓏏 𓏲 𓄛 pitʰēkos
+𓂝 𓂝 𓈖 𓂝 𓃷 aana / oono bonobo  'b' via [[duplication]]
+𓂝 𓂝 𓈖 𓂝 𓃷 ميمون meymōn(key)   {𓂝~man}
+𓎡 𓇋 𓇋 𓃷	(mon)key!	monkey	key : Qooph ⇔ Gibbon ⇔ Chimpanzoo𓄛
+𓎼 𓇋 𓆑		monkey	Qooph ⇔ Gibbon Gaffe
+𓎼 𓄿 𓆑		monkey	Gaffe(n) ⇔ Qoophe, Gaffer ⇔ ape, Affen < gaboon, gibbon -> bonobo, ono, avno, Affen
+𓎼 𓆑 𓄛		longtailed monkey	Gaphn : gaboon Gaffer ~ gibbon ++
+𓎼 𓅱 𓆑 𓃷		monkey	Gwf = goof! ^^ guenon cercopithecus longtailed monkey Meerkatze
+𓎼 𓄿 𓆑		monkey	Gaf ⇔ Gaffer ⇔ Affe < gaboon, gibbon -> bonobo, ono, avno, Affen
+𓎼 𓆑 𓄛		longtailed monkey	Gaphn : gaboon Gaffer ~ gibbon ++
+𓎼 𓇋 𓆑		monkey	
+𓎼 𓇋 𓆑 𓃷		monkey	Gaif ⇔ geifern? ⇔ (be)greifen????
+
+𓉔 𓍿 𓏏		female ape	a pitʰēkos < port
+𓉔 𓍿 𓏏		female ape	猴 / hou2tu Hothet ~ Hostess
+𓉔 𓏏 𓏲 𓄛		ape	HottenTier
+𓉔 𓏏 𓏏 𓄛		female ape	Hotter ➙ HottenTotten
+
+𓂝 𓂝 𓈖 𓂝 𓃷		baboon	'oono ⇔ bab? iana ++ ьяна обезьяна
+𓂝 𓈖 𓂝 𓃷		baboon	Ono AN@coptic!
+𓃀 𓈖 𓏏 𓏮		two baboons (which greet the morning sun)	Viannas ++ ⇔ Venus! ←,
+𓃀 𓈖 𓏏 𓏮 𓃻		two baboons (which greet the morning sun)	
+Hapy, the baboonheaded god	north lungs 器 < Nephthys
