@@ -1,10 +1,10 @@
-[𓃸](𓃸)  𓃷 𓃻
-E32	𓃷	monkey	baboon / baboon /
-E33	𓃸	ape	monkey / monkey /
-E35	𓃻	baboon	monkey / baboon /
+[𓃸](𓃸) [[𓃷]] [[𓃻]]
+E32	𓃷	monkey	
+E33	𓃸	ape	
+E35	𓃻	
 
 𓂝 𓂝 𓈖 𓂝 𓃷 baboon  <> bab 𓉔 𓏏 𓏲 𓄛 pitʰēkos
-𓂝 𓂝 𓈖 𓂝 𓃷 aana / oono bonobo  'b' via [[duplication]]
+𓂝 𓂝 𓈖 𓂝 𓃷 aana / oono bonobo  'b' via 𓃷 ape or [[duplication]]
 𓂝 𓂝 𓈖 𓂝 𓃷 ميمون meymōn(key)   {𓂝~man}
 𓎡 𓇋 𓇋 𓃷	(mon)key!	monkey	key : Qooph ⇔ Gibbon ⇔ Chimpanzoo𓄛
 𓎼 𓇋 𓆑		monkey	Qooph ⇔ Gibbon Gaffe
