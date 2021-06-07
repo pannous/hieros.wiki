@@ -1,6 +1,8 @@
 Tier [𓄛](𓄛) θήρ 𐌳𐌹𐌿𐍃 / [[𓅂]] ty[[w]]® طير‎ (ṭīr) [🐦 bird](bird)  
 tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
 
+𓌕 = 𒋾 TI 𒈧 تیر তীর tīr ⋍ 𓄝 ⋍ 𓄜 ⋍ Tier < Tiger ⋍ 𐭲𐭢𐭫‎ tigr = 𓌕
+
 [[𓀪]] [[𓀫]] 𓀬 [[Tyrant]] "Tamer of two beasts"  
 
 𓄿 𓊪 𓂧 𓅬 Apit > [[avis]] ዖፍ (ʿof) עוף \ עוֹף 𓄿𓅮 !  
