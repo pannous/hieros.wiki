@@ -13,7 +13,11 @@
 
 short ⇔ shrew : [[mouse]] micra 𓈖𓐍𓅪 minuscule [[small]]  
 
+𓋴 𓎛 𓅱 𓂝 [[𓅪]]  se'ḫor(don) shorten causative of :  
 𓎛 𓂝 [[𓅪]] ḫor kurz short court ϣⲁⲣⲁ [[𓈙]] 𓂋 𓂋 [[𓀔]] [[chard]] ⇔ [[cut]] [[𓌪]][[𓊌]]  
+𓎛 𓂝 [[𓅪]] ḫar  gearr	goirid	giare @ Celtic
+𓎛 𓂝 [[𓅪]] ḫar <> •be.ḫar berr	byr birrus @ Celtic
+
 
 [[chop]]  [[𓈕]][[𓌛]][[𓌜]] 𓐍 𓃀 𓊃 𓌻 𓂡  
 [[chop]]  𓊃 𓐍 𓌪  
@@ -22,7 +26,7 @@ short ⇔ shrew : [[mouse]] micra 𓈖𓐍𓅪 minuscule [[small]]
 
 [[𓈕]][[𓌛]][[𓌜]][[𓌪]][[𓄘]][[𓁸]]  
 
-ⲉⲣϣⲁⲣⲁϩⲓ 	 be short-lived  
+ⲉⲣϣⲁⲣⲁϩⲓ 	 be short-lived  𓎛𓂝𓅪-𓋴𓎛𓅱𓂝[[𓅪]]  
 
 𓊃 𓉔 𓂋 𓏏 [[𓊛]] [[ship]] short-boat / shiport ⇔ [[chop]]  
 
