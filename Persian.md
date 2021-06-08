@@ -16,3 +16,4 @@ bačče boy Bursche puer/son <> beni
 mozhe eye lash
 ettefaq incident wtfaq ;)
 mive malve 
+hamkelāsi com-class mate
