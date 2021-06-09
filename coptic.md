@@ -7,7 +7,7 @@ The Coptic language is most important for the study of ancient Egyptian.
 ⲁ ⲃ ⲥ ⲇ ⲉ ⲋ ⲅ ϩ ϫ ⲓ ϧ ⲗ ⲙ ⲛ ⲟ ⲡ ϥ ⳁ ϭ ϯ ⲩ ⲫ ⲱ ⲝ ⲯ ⳉ ⲑ ϣ ⲋ ⲝ  
 
 Majuscule	Minuscule	Numeric value	Name	Greek equivalent	Translit. (IPA)  
-a	Ⲁ	ⲁ	1	AlphAin	Α, α	a [a, ʔ, ʕ]  
+a	Ⲁ	ⲁ	1	AlphAin	Α, α	a [a, ʔ, ʕ]  ⲁ~𐌳 da!
 b	Ⲃ	ⲃ	2	Bētau	Β, β	b, v [β⋍v]  
 c	Ⲥ	ⲥ	200	Sima	Σ, σ, ς	s [s] ↔ Ⲋ	ⲋ	6	So	Ϛ, ϛ (sigma stigma)	–  σ  TH <<  σι⋍tai' = take  
 C	Ⲅ	ⲅ	3	cGammant	Γ, γ	g [ɡ] ↔ Ⲥ	ⲥ	200	Sima	Σ, σ, ς	s [s]  

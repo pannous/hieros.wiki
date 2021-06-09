@@ -5,7 +5,7 @@
 # NIN  
 𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ niño new youth  
 [[UM]] [[𒌝]]~[[𒉒]] [[NIN]]DA ⇔ [[Dame]]  
-[[𒊩𒈠]] NIN -ine -ina -in nǚ [[女]] nu nun niña   (feminine)  
+[[𒊩𒈠]] NIN -ine -ina -in nǚ [[女]] nú nő nej nu nun niña   (feminine)  
 
 e.g. Heroine Ina Inge Anna  
 
