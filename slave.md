@@ -1,2 +1,39 @@
-[[𒀴]] Arbeiter Nutte Worker 𓅡 𓎡 𓂡 Buckeln 𓃀 𓎛 𓏮 𓂡  
+Since kings treated their people as slaves, and neighboring nations treated their enemies as slaves, the words for slaves, underlings, foreigners and many ethnicities are often related.
+Since everyone is affected, one should not dismiss such connections due to political correctness ( or [[bad linguistics]])
+
+Often these words are also related to sex workers, man and women, boys and girls
+
+Arier orja
+Slavic slaves
+Men მონა mona <> אָמָה‎ amá
+Andro ἀνδράποδον andrápodon "human feet" 𓃀 𓎛 𓏮 𓂡
+Dutch दास dā́sa dáasa 2nd = andere 
+
+
+
+[[𒀴]] Arbeiter Nutte Worker 𓅡 𓎡 𓂡 Buckeln 𓃀 𓎛 𓏮 𓂡  عَبْد‎ ʿabd
 [[𒄄]][[𒅔]]  
+
+ 
+
+[[𒀴]] Arbeiter عَبْد‎ ʿabd ܥܒܕܐ‎ ʿaḇdā
+arbeit robot rob раб rab рабы́ня rabýnja Rabiner (big lie)
+
+𓌨[[𓂋]] [[Kurios]] Underlings circus escort shkarth escravo Sklaven [[slave]]s שִׁפְחָה‎ shifḥá schiava Σκλάβος 𐍃𐌺𐌰𐌻𐌺𐍃  ստրուկ struk Strutz
+𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل‎ qul құл ग़ुलाम ġulām @ gulag 갈보 galbo
+𓌨[[𓂋]] kurva *kéh₂ros “loved” whore жалап Hure عَاهِرَة‎ ʿāhira orja کاسيره‎ kāsíra 𓈉
+𓌨𓏏𓇋 Grotte  <> Kuhle 𓎟 = 𒆗 
+
+𒀴 wardum @ ward
+
+ကျွန် (my) (kywan), ကျွန်မ (my) (kywanma.) gyne
+
+
+þræll
+Dutch दास dā́sa dáasa
+Related to Proto-Indo-Iranian *dásyuš- (“enemy, foreigner, foreign people, foreign land”), from Proto-Indo-European *des- (“enemy, foreigner”).
+
+See also Persian ده‎, Old Avestan 𐬛𐬀𐬒𐬌𐬌𐬎‎ (dax́iiu, “country”), Younger Avestan 𐬛𐬀𐬣𐬵𐬎‎ (daŋ́hu). Ancient Greek δοῦλος (doûlos, “slave”) perhaps belongs in this group as well.[1] Related to दस्यु (dasyu, “barbarian
+
+mug 𐌼𐌰𐌲𐌿𐍃 (magus, “boy”)
+奴隸 (zh), 奴隶 (zh) (núlì 노예 (ko) (noye), 노례 (norye
