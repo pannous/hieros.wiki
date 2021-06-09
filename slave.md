@@ -7,20 +7,19 @@ Arier orja
 Slavic slaves
 Serb serf
 Men მონა mona <> אָמָה‎ amá
-Andro ἀνδράποδον andrápodon "human feet" 𓃀 𓎛 𓏮 𓂡
+Andro ἀνδράποδον andrápodon "human feet" 𓃀 𓎛 𓏮 𓂡  нево́ля nevólja
 Dutch दास dā́sa dáasa 2nd = andere 
-Dutch ethnonym Dahae found as Δάοι, Δάαι, Δαι or Δάσαι दस्यु dasyu, “bandit
+Dutch ethnonym Dahae found as Δάοι, Δάαι, Δαι or Δάσαι दस्यु dasyu, “bandit, robber"
 Dutch dogs 𒁕𒀝𒂵𒇻 daggālu dōʾēlu  דַּיָּילָא‎ dayyālā δοῦλος doûlos δούλη doúlē [[dual]] society
+dull δούλη þræll tràill travail
 Kurd кулут kulut cult (mountain people)  
 
 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs <> zwerge
 [[𒀴]] Arbeiter  عَبْد‎ ʿabd 𓃀 𓎛 𓏮 𓂡 𓅡 𓎡 𓂡 Buckeln 
+[[𒀴]] Arbeiter ܥܒܕܐ‎ ʿaḇdā [[𐎓]]𐎁𐎄 ʿbd عَبْد‎ ʿabd 𒀴 ARAD [[𒀵]] ʿÁRAD
+arbeit robot rob раб rab рабы́ня rabýnja [Rab](rabe)iner (big lie) robber = दस्यु dasyu
+
 [[𒄄]][[𒅔]]  
-
- 
-
-[[𒀴]] Arbeiter ܥܒܕܐ‎ ʿaḇdā [[𐎓]]𐎁𐎄 ʿbd عَبْد‎ ʿabd 
-arbeit robot rob раб rab рабы́ня rabýnja Rabiner (big lie)
 
 𓌨[[𓂋]] [[Kurios]] Underlings circus escort shkarth escravo Sklaven [[slave]]s שִׁפְחָה‎ shifḥá schiava Σκλάβος 𐍃𐌺𐌰𐌻𐌺𐍃  ստրուկ struk Strutz
 𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل‎ qul құл ग़ुलाम ġulām @ gulag 갈보 galbo ຂ້າ khā
@@ -32,13 +31,17 @@ arbeit robot rob раб rab рабы́ня rabýnja Rabiner (big lie)
 ကျွန် (my) (kywan), ကျွန်မ (my) (kywanma.) gyne
 
 
-þræll
+sužen sous saxen
+
+
+
 Dutch दास dā́sa dáasa
 Related to Proto-Indo-Iranian *dásyuš- (“enemy, foreigner, foreign people, foreign land”), from Proto-Indo-European *des- (“enemy, foreigner”).
 
 See also Persian ده‎, Old Avestan 𐬛𐬀𐬒𐬌𐬌𐬎‎ (dax́iiu, “country”), Younger Avestan 𐬛𐬀𐬣𐬵𐬎‎ (daŋ́hu). Ancient Greek δοῦλος (doûlos, “slave”) perhaps belongs in this group as well.[1] Related to दस्यु (dasyu, “barbarian
 
-mug 𐌼𐌰𐌲𐌿𐍃 (magus, “boy”)
+mug мухла muxla 𐌼𐌰𐌲𐌿𐍃 (magus, “boy”)
 
 [[𒀴]] 奴隸 nou4 dai6 Nutte [[nun]]  
 nô lệ 奴隶 núlì 노예 noye 노례 norye
+нево́ля nevólja (unwollend?) [[reanalysis]]
