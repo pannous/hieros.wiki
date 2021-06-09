@@ -1,9 +1,9 @@
 Phono-semantic matching  
 
-[[Wanderwords]] which are adopted phonetically but reinterpreted beyond [[reanalysis]] undergo so called Phono-semantic matching: e.g.
+[[Wanderwords]] which are adopted phonetically but reinterpreted beyond [[reanalysis]] undergo so called Phono-semantic matching: e.g.  
 
 WWW World Wide Web, which is wàn wéi wǎng (万维网), which satisfies "www" and literally means “myriad dimensional net”  
-hacker has been borrowed into Mandarin as 黑客 (hēikè, "wicked visitor" (black guest))
+hacker has been borrowed into Mandarin as 黑客 (hēikè, "wicked visitor" (black guest))  
 声纳 shēngnà "sonar", which uses the characters 声 shēng "sound" and 纳 nà "nehme, receive, accept"  
 
 Chinese has a large number of homo/heterotonal homophonous morphemes, which would have been much better phonetic fit in sonar, but not nearly as good semantically: song (cf. 送 sòng ‘deliver, carry, give (as a present)’, 松 sōng ‘pine; loose, slack’, 耸 sǒng ‘tower; alarm, attract’ etc.), sou (cf. 搜 sōu ‘search’, 叟 sŏu ‘old man’, 馊 sōu ‘sour, spoiled’ and many others) or shou (cf. 收 shōu ‘receive, accept’, 受 shòu ‘receive, accept’, 手 shǒu ‘hand’, 首 shǒu ‘head’, 兽 shòu ‘beast’, 瘦 shòu ‘thin’ and so forth)."[9]  

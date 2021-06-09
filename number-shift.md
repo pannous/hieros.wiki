@@ -10,13 +10,13 @@ this may or may not have resulted in cross identification of adjacent numbers:
 If not a number shift, we can often identify a pairing between adjacent numbers (close levensthein distance)  
 which can often be explained by x+1 x-1 --x micro semantics:  
 
-1. minute (mono = 1)
+1. minute (mono = 1)  
 2. second  
 
-versus
+versus  
 
-1. hour ( erst = 1 )
-2. [[min]]ute ( min = 2)
+1. hour ( erst = 1 )  
+2. [[min]]ute ( min = 2)  
 
 0|based | synthesis|based|1  
 -|------|----------|-----|-  
@@ -34,12 +34,12 @@ versus
 9|[[𒅔]] |nin,in,9+1,shin|𒅔,[[𒊺]] ŠE |10  
 9|diz'a|10-1|diz|10  
 
-The whole chinese system might be shifted if one just looks at correspondances
-yi -> 0
-er -> 1 erst
-san -> 2 teen
-si -> 3 sri
-wu -> 4 four
-liu -> 5 𓇼 ~ 六
-qi -> 6 qix
-ba -> 7 qiba (reunion)
+The whole chinese system might be shifted if one just looks at correspondances  
+yi ⇨ 0  
+er ⇨ 1 erst  
+san ⇨ 2 teen  
+si ⇨ 3 sri  
+wu ⇨ 4 four  
+liu ⇨ 5 𓇼 ⋍ 六  
+qi ⇨ 6 qix  
+ba ⇨ 7 qiba (reunion)  

@@ -2,7 +2,7 @@
 
 𓋴 𓎛 𓅱 𓂝 [[𓅪]] shorten ϣⲁⲧⲉⲛ shatimحطّم [[small]]  
 
-[𓎡](𓎡)𓏏𓏏[𓅪](𓅪) cute, छोटा choṭā, short, کوچک kuchak, culittle
+[𓎡](𓎡)𓏏𓏏[𓅪](𓅪) cute, छोटा choṭā, short, کوچک kuchak, culittle  
 [𓎡](𓎡)𓏏𓏏[𓅪](𓅪) kurz, குறு kuru[de] [𓎡](𓎡)𓏏𓏏[𓅪](𓅪), 𒆸 gud8 ⇔ [cut](cut)  
 [𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
 
@@ -15,8 +15,8 @@ short ⇔ shrew : [[mouse]] micra 𓈖𓐍𓅪 minuscule [[small]]
 
 𓋴 𓎛 𓅱 𓂝 [[𓅪]]  se'ḫor(don) shorten causative of :  
 𓎛 𓂝 [[𓅪]] ḫor kurz կարճ karč karg short court ϣⲁⲣⲁ [[𓈙]] 𓂋 𓂋 [[𓀔]] [[chard]] ⇔ [[cut]] [[𓌪]][[𓊌]]  
-𓎛 𓂝 [[𓅪]] ḫar gearr	goirid	giare @ Celtic   
-𓎛 𓂝 [[𓅪]] ḫar <> •be.ḫar berr	byr birrus @ Celtic
+𓎛 𓂝 [[𓅪]] ḫar gearr	goirid	giare @ Celtic  
+𓎛 𓂝 [[𓅪]] ḫar ⇔ •be.ḫar berr	byr birrus @ Celtic  
 
 
 [[chop]]  [[𓈕]][[𓌛]][[𓌜]] 𓐍 𓃀 𓊃 𓌻 𓂡  

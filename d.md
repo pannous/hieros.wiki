@@ -56,6 +56,7 @@ DILMUN	|	[[𒉌𒌇]]
 DIM	|	[[𒁴]]  | [[sym]]:knot,pole,plant?  
 DIM2	|	[[𒁶]] | Doing  
 DIN	|	[[𒁷]]  | train (car)  
+DINGIR  |       [[𒀭]]|  
 DIR	|	[[𒋛𒀀]]  | Horn  
 DIŠ	|	[[𒁹]]  | dash  
 DU	|	[[𒁺]]  | Take  

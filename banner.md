@@ -1,1 +1,1 @@
-Fahne < banner < bander [[𓊹]] [[bund]]
+Fahne < banner < bander [[𓊹]] [[bund]]  

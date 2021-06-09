@@ -31,7 +31,7 @@ T て te して shite és et too [2](2) तो to と to ut
 U [𓍢](𓍢) û un -𐌿𐌷 -uh  
 V [𓍢](𓍢) و‎ væ וְ־‎ ᡳ fi *FIN  
 W [𓍢](𓍢) 𐤅‎ wu wie (auch) 와 wa with 및 mit  
-X және jäne
+X және jäne  
 Y y や ya 与 yǔ  
 Z zu⇨C  
 

@@ -5,7 +5,7 @@ QV quod > what OK
 
 ч < q < Ϥ 𓆑 qv > Ϥ व v  
 ч 𐡊 kappa cobra 𓆑 kur  
-ч ~ 4 quattro [[θ]]ετρα / four 
+ч ⋍ 4 quattro [[θ]]ετρα / four  
 
 
 

@@ -2,9 +2,9 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 
 𓀔 [[𐎄]] बेटा beṭā बेटी beṭī born bambino  
 𓐍𓇋𓇋𓀔 gyerek chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child,  𐎊𐎍𐎄 yld > הlad יֶלֶד‎  
-𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī scird ѥti [[kid]] 
-[𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child <> Marien 𓆣  
-𓄟𓋴𓏯 child  «Mäuschen» Maise / Mose / µNaisser / Messil / ಮಗು magu / منداڵ‎ mindall
+𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī scird ѥti [[kid]]  
+[𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child ⇔ Marien 𓆣  
+𓄟𓋴𓏯 child  «Mäuschen» Maise / Mose / µNaisser / Messil / ಮಗು magu / منداڵ‎ mindall  
 𓐍[𓈖](𓈖)𓀔𓀀 kinner  
 𓐍 𓈖 𓏌 𓅱 𓀔 Kinneren Kinder  
 𓎛 𓉻 𓂝 𓄿 𓀔 𓀀 𓏥 Hxaai𓀔 child[ren](ren)𓀀𓏥  
