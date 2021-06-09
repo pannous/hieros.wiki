@@ -1,1 +1,8 @@
-𓂋 𓈖 osmun  
+abstract suffix  
+𓏛 -[[us]]-[[ma]] -**ism** -[[sum]] -[[sym]] -[[most]] -[[mes]] -[[ness]]
+
+𓂋 𓈖 osmun (sumero/numero reim/name/remember/reden) 
+
+Latin superlative in  
+-issimus is matched by a Celtic formation in 
+-isamo-, both going back to a protoform *-ism̥ho

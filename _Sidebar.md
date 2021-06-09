@@ -5,7 +5,7 @@
 [Signs](Gardiner-signs)  
 [Keyboard](http://hieros.pannous.com/)  
 [Dictionary](http://hieros.pannous.com/)  
-[Swedesh lists](https://github.com/pannous/hieros/tree/master/dicts/swadesh)  
+[Swadesh lists](https://github.com/pannous/hieros/tree/master/dicts/swadesh)  
 [Text Corpus](https://mjn.host.cs.st-andrews.ac.uk/egyptian/texts/corpus/pdf/)  
 
 [Axioms](Axioms)  
@@ -34,7 +34,7 @@
 [[h]]|[𓉔](𓉔)  
 [[I]]|[𓇋](𓇋)  
 [[J]]|[𓆓](𓆓)  
-[[K]]|[𓎡](𓎡)  
+[[K]]|[𓎡](𓎡)[[𓌨]][[𓐍]]  
 [[L]]|[𓏯](𓏯)[𓃭](𓃭)  
 [[M]]|[𓅓](𓅓)  
 [[N]]|[𓈖](𓈖)  
@@ -49,5 +49,5 @@
 [[W]]|[𓅳](𓅳)  
 [[X]]|[𓎛](𓎛)  
 [[Y]]|[𓏭](𓏭)  
-[[Z]]|[𓊃](𓊃)  
+[[Z]]|[𓊃](𓊃)[[𓌨]]
 [[SH]]|[𓈙](𓈙)  

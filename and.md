@@ -1,7 +1,7 @@
 [AND](https://en.wiktionary.org/wiki/and#Translations)  
 END! used at the end of a list to indicate the last item  
 
-𒌑 ú [[𓏳]] [[carne]] ⇔ [[𓎛]]𓈖[[𓂝]] > KAR :  
+𒌑 ú [[𓏳]] [[carne]] ⇔ [[𓎛]]𓈖[[𓂝]] > KAR > [[or]]:  
 𒌑 U ú < HY Heu [[𓆰]] Hier < 𒌑 [[KAR]] [[4]] > ⲕⲁⲓ και ϗ καί kaí 𐀤 qe [[que]] κι > [[𐌾]][[𐌰]][[𐌷]] jah y  
 𒌑 U ú ओ o < [[و‎ ]] व [[𓍢]] va (with) < एवं evã ⲁⲩⲱ < [[𓍢]][[ϱ]] اور‎ aur और я OR (and) < অপৰ apara (apart) :  
 ![](https://user-images.githubusercontent.com/516118/114433073-adb13f80-9bc1-11eb-9a64-9681a2fadf03.png)  
@@ -11,7 +11,7 @@ END! used at the end of a list to indicate the last item
 
 Words for 'and' are often semantically and (in lists) **phonetically close** to words for '[with](with)', match, all, also, as well as, equal, yet, end, finish, close, connection, next, together, twin, simmilar.  
 
-See [CON](CON) megaroot  
+[𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) және jäne han ... see жана [CON](CON) megaroot  
 
 A E I O U J Y [و](و)‎ אי‎ وە‎  
 C auch och og hag [con](CON) жана cana ac also que ga gar च ca ⲕⲉ ⲕⲁⲓ ⲕⲉⲧⲓⲍⲉ ⲕⲁⲓⲧⲟⲓ ⲕⲁⲓⲥⲓ ⲕⲱⲥ  
@@ -31,6 +31,7 @@ T て te して shite és et too [2](2) तो to と to ut
 U [𓍢](𓍢) û un -𐌿𐌷 -uh  
 V [𓍢](𓍢) و‎ væ וְ־‎ ᡳ fi *FIN  
 W [𓍢](𓍢) 𐤅‎ wu wie (auch) 와 wa with 및 mit  
+X және jäne
 Y y や ya 与 yǔ  
 Z zu⇨C  
 

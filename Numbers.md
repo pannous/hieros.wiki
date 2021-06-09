@@ -1,8 +1,9 @@
 NUMBERS  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/b/bc/Coud%C3%A9e-turin.jpg)  
+Coudée-turin Lineal (ruler)
 
-العداد iladad [[total]] 𓏏𓏏𓏝 = number#  
+العداد [[il]]adad [[total]] 𓏏𓏏𓏝 = number#  [[reverse]]
 
 𓏏 𓈖 𓏌 𓅱 𓏛 𓏥	(pl.) number    tantamount tenure?  
 

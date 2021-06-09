@@ -1,5 +1,10 @@
 [𓋊](𓋊)  
 𒌋𒌋 MAN Min/Menes/Amun/Admin: King 𒈗  
+𒌋𒌋𒌋 moons
+𓀀 man  
+𓀀 man@Pers me,my,mein,mine  
+𓀀 𓀀 𓀀 man,men,human  
+
 𒊩𒈗𒀸 MUNUS... Minne queen  
 
 [[𓏠]] 門 mén [[Ménage]] manche many Maß Maat math Mathematik  
