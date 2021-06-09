@@ -9,6 +9,10 @@
 
 e.g. Heroine Ina Inge Anna  
 
+奴隸 nou4 dai6 Nutte, (sex)[[slave]] [[𒀴]]
+nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה‎ na'ará (girl)  
+нево́ля nevólja (unwollend?) [[reanalysis]]
+
 # MUN  
 [[𒊩]] feminine, woman, Minne  
 [[UM]] [[𒌝]] woman [[𒌝]]𒈠 Oma   
