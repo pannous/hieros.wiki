@@ -28,7 +28,7 @@ set ~ ist ~ ištuda istuma ჯდომა ǯdoma ~ [[ism]]/[[tum]]
 
 𓎛 [[𓈞]] 𓋴 [[𓀉]] sit <> جلس‎ jalas   𓎛𓈞 •hjal 
 
-seat < قعد‎ gaʿad qagħad čokkáđ @ couch chukuy kukaa hocke crouch < κάθημαι káthēmai [[κᾰτᾰ]]- [[kata]] [[kartam]] 𓀋 carry [[𓀒]] xr car 𓌝 Karre 𓌨 kârakar 𓂡 kardan [[𓂓]] kartan 𓀠 kur 𓊕 𓍷 𓀜  𓊖
+seat < قعد‎ gaʿad qagħad čokkáđ @ couch chukuy kukaa hocke crouch < κάθημαι káthēmai [[κᾰτᾰ]]- [[kata]] [[kartam]] [[𓀒]] 𓀋 car 𓌝 [[𓌨]] kârakar 𓂡 kardan [[𓂓]] kartan 𓀠 kur 𓊕 𓍷 𓀜 உட்கார் uṭkār (sit) 𓊖 kur cer čer 🪑 chair [[𓀻]] sèire sedere  
 
 seat <> stätte [[city]] 𓊖 <> xAst 𓈉	 
 
