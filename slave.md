@@ -24,8 +24,10 @@ arbeit robot rob раб rab рабы́ня rabýnja [Rab](rabe)iner (big lie) ro
 𓌨[[𓂋]] [[Kurios]] Underlings circus escort shkarth escravo Sklaven [[slave]]s שִׁפְחָה‎ shifḥá schiava Σκλάβος 𐍃𐌺𐌰𐌻𐌺𐍃  ստրուկ struk Strutz
 𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل‎ qul құл ग़ुलाम ġulām @ gulag 갈보 galbo ຂ້າ khā 
 𓌨[[𓂋]] чура čura Kuli ancilla ancula (“maid”) <> [[kill]]  
-𓌨[[𓂋]] чура čura κόρη kórē Göre girl *ǵʰer “short” gair χρεώ khreṓ need, lack, lurki
-𓌨[[𓂋]] kurva *kéh₂ros “loved” whore жалап Hure عَاهِرَة‎ ʿāhira orja کاسيره‎ kāsíra 𓈉
+𓌨[[𓂋]] чура čura κόρη kórē Göre girl *ǵʰer “short” gair χρεώ khreṓ need, lack, lurki  
+𓌨[[𓂋]] чура čura κυρία kyría 𓂓𓄿𓇋𓁸 ᵏwhore  גבירה‎ gvirá +++ Frau | rouva  
+𓌨[[𓂋]] kurva *kéh₂ros “loved” whore úr[nő](nu) rouva жалап Hure عَاهِرَة‎ ʿāhira orja کاسيره‎ kāsíra 𓈉 
+𓌨[[𓂋]] kassier <> porno úrnő pani penis بانو‎ bānu ben bint  
 𓌨𓏏𓇋 Grotte  <> Kuhle 𓎟 = 𒆗 
 
 𒀴 wardum @ ward
