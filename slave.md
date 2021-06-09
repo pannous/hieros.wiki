@@ -5,22 +5,25 @@ Often these words are also related to sex workers, man and women, boys and girls
 
 Arier orja
 Slavic slaves
+Serb serf
 Men მონა mona <> אָמָה‎ amá
 Andro ἀνδράποδον andrápodon "human feet" 𓃀 𓎛 𓏮 𓂡
 Dutch दास dā́sa dáasa 2nd = andere 
+Dutch ethnonym Dahae found as Δάοι, Δάαι, Δαι or Δάσαι दस्यु dasyu, “bandit
+Dutch dogs 𒁕𒀝𒂵𒇻 daggālu dōʾēlu  דַּיָּילָא‎ dayyālā δοῦλος doûlos δούλη doúlē [[dual]] society
+Kurd кулут kulut cult (mountain people)  
 
-
-
-[[𒀴]] Arbeiter Nutte Worker 𓅡 𓎡 𓂡 Buckeln 𓃀 𓎛 𓏮 𓂡  عَبْد‎ ʿabd
+𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs <> zwerge
+[[𒀴]] Arbeiter  عَبْد‎ ʿabd 𓃀 𓎛 𓏮 𓂡 𓅡 𓎡 𓂡 Buckeln 
 [[𒄄]][[𒅔]]  
 
  
 
-[[𒀴]] Arbeiter عَبْد‎ ʿabd ܥܒܕܐ‎ ʿaḇdā
+[[𒀴]] Arbeiter ܥܒܕܐ‎ ʿaḇdā [[𐎓]]𐎁𐎄 ʿbd عَبْد‎ ʿabd 
 arbeit robot rob раб rab рабы́ня rabýnja Rabiner (big lie)
 
 𓌨[[𓂋]] [[Kurios]] Underlings circus escort shkarth escravo Sklaven [[slave]]s שִׁפְחָה‎ shifḥá schiava Σκλάβος 𐍃𐌺𐌰𐌻𐌺𐍃  ստրուկ struk Strutz
-𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل‎ qul құл ग़ुलाम ġulām @ gulag 갈보 galbo
+𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل‎ qul құл ग़ुलाम ġulām @ gulag 갈보 galbo ຂ້າ khā
 𓌨[[𓂋]] kurva *kéh₂ros “loved” whore жалап Hure عَاهِرَة‎ ʿāhira orja کاسيره‎ kāsíra 𓈉
 𓌨𓏏𓇋 Grotte  <> Kuhle 𓎟 = 𒆗 
 
@@ -36,4 +39,6 @@ Related to Proto-Indo-Iranian *dásyuš- (“enemy, foreigner, foreign people, f
 See also Persian ده‎, Old Avestan 𐬛𐬀𐬒𐬌𐬌𐬎‎ (dax́iiu, “country”), Younger Avestan 𐬛𐬀𐬣𐬵𐬎‎ (daŋ́hu). Ancient Greek δοῦλος (doûlos, “slave”) perhaps belongs in this group as well.[1] Related to दस्यु (dasyu, “barbarian
 
 mug 𐌼𐌰𐌲𐌿𐍃 (magus, “boy”)
-奴隸 (zh), 奴隶 (zh) (núlì 노예 (ko) (noye), 노례 (norye
+
+[[𒀴]] 奴隸 nou4 dai6 Nutte [[nun]]  
+nô lệ 奴隶 núlì 노예 noye 노례 norye
