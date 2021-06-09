@@ -24,6 +24,7 @@ arbeit robot rob раб rab рабы́ня rabýnja [Rab](rabe)iner (big lie) ro
 𓌨[[𓂋]] [[Kurios]] Underlings circus escort shkarth escravo Sklaven [[slave]]s שִׁפְחָה‎ shifḥá schiava Σκλάβος 𐍃𐌺𐌰𐌻𐌺𐍃  ստրուկ struk Strutz
 𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل‎ qul құл ग़ुलाम ġulām @ gulag 갈보 galbo ຂ້າ khā 
 𓌨[[𓂋]] чура čura Kuli ancilla ancula (“maid”) <> [[kill]]  
+𓌨[[𓂋]] чура čura κόρη kórē Göre girl *ǵʰer “short” gair χρεώ khreṓ need, lack, lurki
 𓌨[[𓂋]] kurva *kéh₂ros “loved” whore жалап Hure عَاهِرَة‎ ʿāhira orja کاسيره‎ kāsíra 𓈉
 𓌨𓏏𓇋 Grotte  <> Kuhle 𓎟 = 𒆗 
 
@@ -42,8 +43,8 @@ Related to Proto-Indo-Iranian *dásyuš- (“enemy, foreigner, foreign people, f
 
 See also Persian ده‎, Old Avestan 𐬛𐬀𐬒𐬌𐬌𐬎‎ (dax́iiu, “country”), Younger Avestan 𐬛𐬀𐬣𐬵𐬎‎ (daŋ́hu). Ancient Greek δοῦλος (doûlos, “slave”) perhaps belongs in this group as well.[1] Related to दस्यु (dasyu, “barbarian
 
-mug мухла muxla 𐌼𐌰𐌲𐌿𐍃 (magus, “boy”)
+mug мухла muxla 𐌼𐌰𐌲𐌿𐍃 (magus, “boy”) 𐌼𐌰𐌲𐌰𐌸𐍃 magaþs Magd
 
 [[𒀴]] 奴隸 nou4 dai6 Nutte [[nun]]  
-nô lệ 奴隶 núlì 노예 noye 노례 norye
+nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה‎ na'ará (girl)  
 нево́ля nevólja (unwollend?) [[reanalysis]]
