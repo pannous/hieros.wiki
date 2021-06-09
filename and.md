@@ -1,7 +1,7 @@
 [AND](https://en.wiktionary.org/wiki/and#Translations)  
 END! used at the end of a list to indicate the last item  
 
-𒌑 ú [[𓏳]] [[carne]] ⇔ [[𓎛]]𓈖[[𓂝]] > KAR :  
+𒌑 ú [[𓏳]] [[carne]] ⇔ [[𓎛]]𓈖[[𓂝]] > KAR > [[or]]:  
 𒌑 U ú < HY Heu [[𓆰]] Hier < 𒌑 [[KAR]] [[4]] > ⲕⲁⲓ και ϗ καί kaí 𐀤 qe [[que]] κι > [[𐌾]][[𐌰]][[𐌷]] jah y  
 𒌑 U ú ओ o < [[و‎ ]] व [[𓍢]] va (with) < एवं evã ⲁⲩⲱ < [[𓍢]][[ϱ]] اور‎ aur और я OR (and) < অপৰ apara (apart) :  
 ![](https://user-images.githubusercontent.com/516118/114433073-adb13f80-9bc1-11eb-9a64-9681a2fadf03.png)  
