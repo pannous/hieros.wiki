@@ -51,4 +51,4 @@
 𓐍 𓏏 𓏛  •crth <> [[scrit]] <> mark  
 𓐍 𓏏 𓏛  •crth > רְכוּשׁ‎ rkhush > ma.rkh [[mark]] ملک‎ melk mülk مُلْك‎ mulk mulk милек milek [[wanderword]]! 
 melk vs  менчик mençik <> [[𓏠]]𓃒 , majetek 𓐍𓏏𓏛  
-[[𓏠]]𓃒 maoin [[mein]] eigen [[ego]]  ιδιοκτησία idjoktisía 𓐍𓏏𓏛  
+[[𓏠]]𓃒 maoin [[mein]] eigen [[ego]]  𐌰𐌹𐌲𐌹𐌽 aigin  𐌰𐌹𐌷𐍄𐍃 aihts ιδιοκτησία ijoktisía 𓐍𓏏𓏛  
