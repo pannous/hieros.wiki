@@ -4,14 +4,14 @@ Since everyone is affected, one should not dismiss such connections due to polit
 Often these words are also related to sex workers, man and women, boys and girls
 
 Arier orja
-Slavic slaves
-Serb serf
+Slavic slaves Σκλάβος Sklábos  
+Serb serf servus servant
 Men მონა mona <> אָמָה‎ amá
 Andro ἀνδράποδον andrápodon "human feet" 𓃀 𓎛 𓏮 𓂡  нево́ля nevólja
 Dutch दास dā́sa dáasa 2nd = andere 
 Dutch ethnonym Dahae found as Δάοι, Δάαι, Δαι or Δάσαι दस्यु dasyu, “bandit, robber"
 Dutch dogs 𒁕𒀝𒂵𒇻 daggālu dōʾēlu  דַּיָּילָא‎ dayyālā δοῦλος doûlos δούλη doúlē [[dual]] society
-dull δούλη þræll tràill travail
+dull doll δούλη þræll tràill travail 奴隷 どれい dorei
 Kurd кулут kulut cult (mountain people)  
 
 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs <> zwerge
@@ -22,13 +22,15 @@ arbeit robot rob раб rab рабы́ня rabýnja [Rab](rabe)iner (big lie) ro
 [[𒄄]][[𒅔]]  
 
 𓌨[[𓂋]] [[Kurios]] Underlings circus escort shkarth escravo Sklaven [[slave]]s שִׁפְחָה‎ shifḥá schiava Σκλάβος 𐍃𐌺𐌰𐌻𐌺𐍃  ստրուկ struk Strutz
-𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل‎ qul құл ग़ुलाम ġulām @ gulag 갈보 galbo ຂ້າ khā
+𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل‎ qul құл ग़ुलाम ġulām @ gulag 갈보 galbo ຂ້າ khā 
+𓌨[[𓂋]] чура čura Kuli ancilla ancula (“maid”) <> [[kill]]  
 𓌨[[𓂋]] kurva *kéh₂ros “loved” whore жалап Hure عَاهِرَة‎ ʿāhira orja کاسيره‎ kāsíra 𓈉
 𓌨𓏏𓇋 Grotte  <> Kuhle 𓎟 = 𒆗 
 
 𒀴 wardum @ ward
 
-ကျွန် (my) (kywan), ကျွန်မ (my) (kywanma.) gyne
+karnik
+کنیز‎ kaniz ကျွန် (my) (kywan), ကျွန်မ (my) (kywanma.) gyne
 
 
 sužen sous saxen
