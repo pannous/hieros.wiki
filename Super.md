@@ -7,7 +7,7 @@
 
 Move to [Kur](kur) if 𓎼 < gvr established  
 
-Super > Cyber > Hyper > Über > para,pro,vor,fore, .....  
+Super Duper > [Guber](govern) > Cyber > Hyper > Über > para,pro,bar,over,vor,fore,for,ver,er.....  
 
 [𓊶](𓊶) cover 𓈔𓏤𓈓copper  
 𓆗 Copra 𓎟𓋹𓈖𓐍𓀿 sarcophagus ⇔ necro-food?  
