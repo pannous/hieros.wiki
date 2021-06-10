@@ -1,8 +1,8 @@
 𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 ⇔ 𐍃𐍅𐌴𐍃 swēs : possessions !  
 
 𓐍 𓏏 𓏛 𓏥 𓉐 𓏤  property : Güter goods κτῆμα ktêma ++  
-𓐍 𓏏 𓏛 cayet ⲭⲁⲓ κτῆ ket <> zat Arabic ذَات‎ ḏāt thing, being <> seid datum
-𓐍 𓏏 𓏛 cayet ⲭⲁⲓ κτῆ चीज़ cīz kozo causa course chose 
+𓐍 𓏏 𓏛 cayet ⲭⲁⲓ κτῆ ket ⇔ zat Arabic ذَات‎ ḏāt thing, being ⇔ seid datum  
+𓐍 𓏏 𓏛 cayet ⲭⲁⲓ κτῆ चीज़ cīz kozo causa course chose  
 𓐍 𓏏 𓏛  •curth > רְכוּשׁ‎ rkhush Kurs course chose cause causa  
 𓐍 𓏏 𓏛  •qvrts 𐍅𐌰𐌹𐌷𐍄𐍃 waihts vht ḫt  
 𓐍 𓏏 𓏛 •thing 𓏏𓐍 [[reverse]] ⲉⲛⲭⲁⲓ  
@@ -55,7 +55,7 @@
 melk vs  менчик mençik ⇔ [[𓏠]]𓃒 , majetek 𓐍𓏏𓏛  
 [[𓏠]]𓃒 maoin [[mein]] eigen [[ego]]  𐌰𐌹𐌲𐌹𐌽 aigin  𐌰𐌹𐌷𐍄𐍃 aihts ιδιοκτησία ijoktisía 𓐍𓏏𓏛  
 
-ⲛⲭⲁⲓ ⲉⲛⲭⲁⲓ ˢʸⁿkhai 𓐍𓏏𓏛 κτῆ [[ⲁ]]⋍𐌳 da/ta! 
+ⲛⲭⲁⲓ ⲉⲛⲭⲁⲓ ˢʸⁿkhai 𓐍𓏏𓏛 κτῆ [[ⲁ]]⋍𐌳 da/ta!  
 
-thing: דָּבָר‎ davár dar:sein 
-bist वस्तू vastū ist <> [[sit]]
+thing: דָּבָר‎ davár dar:sein  
+bist वस्तू vastū ist ⇔ [[sit]]  

@@ -5,9 +5,9 @@ hear: 𓋴𓂸𓏏𓄔 sent> eşit.mek
 hear: 𓋴𓂸𓏏𓄔 sent/sonate < sound  
 hear: 𓋴𓂸𓏏𓄔 सुनना sunnā ⇔ sinnen ⋍  
 hear: 𓋴𓅓𓂸𓏏𓄔 שָׁמַע‎ shamá' ⇔ shame [𓂸](𓂸)  
-hear: 𓋴𓅓𓂸𓏏𓄔 > чу́вам čúvam > ሰማ säma   
+hear: 𓋴𓅓𓂸𓏏𓄔 > чу́вам čúvam > ሰማ säma  
 hear: 𓋴𓅓𓂸𓏏𓄔 > 𓊃𓆓𓅓𓄔 | ⲥⲱⲧⲉⲙ ⋍ sentem?  
-hear: 𓋴𓅓𓂸𓏏𓄔 شنیدن‎ šenidan
+hear: 𓋴𓅓𓂸𓏏𓄔 شنیدن‎ šenidan  
 
 
 
@@ -23,7 +23,7 @@ QED
 𓋴 𓋴 𓂉 breathe, smell|sense  
 𓋴 𓋴 𓈖 𓃀 𓏜 sanib : sane ⇔ sense  
 
-[[𓊸]] [[incense]] Geweihrauch  1. kindle 2. in-sense
+[[𓊸]] [[incense]] Geweihrauch  1. kindle 2. in-sense  
 
 
 deprecated:  
