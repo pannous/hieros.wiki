@@ -10,6 +10,7 @@
 𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ niño new youth  
 [[UM]] [[𒌝]]⋍[[𒉒]] [[NIN]]DA ⇔ [[Dame]]  
 [[𒊩𒈠]] NIN  nu nun niña   (feminine)  
+𓈖𓈗 naine = dwarf < [naine](nun) “woman, wife” <> [[gyne]] 𓈖𓈗 Ne[ger](slave) 
 
 # NU  
 nǚ [[女]] nú nő nej -ine -ina -in  

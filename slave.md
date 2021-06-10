@@ -1,18 +1,27 @@
 Since kings treated their people as slaves, and neighboring nations treated their enemies as slaves, the words for slaves, underlings, foreigners and many ethnicities are often related.  
-Since everyone is affected, one should not dismiss such connections due to political correctness ( or [[bad linguistics]])  
+Since everyone is affected, one should not dismiss such connections due to political correctness ( or [[bad linguistics]]), even though words involved often have negative connotations.  
 
 Often these words are also related to sex workers, man and women, boys and girls  
 
 Arier orja  
-Slavic slaves Σκλάβος Sklábos  
-Serb serf servus servant  
-Men მონა mona ⇔ אָמָה‎ amá  
 Andro ἀνδράποδον andrápodon "human feet" 𓃀 𓎛 𓏮 𓂡  нево́ля nevólja  
+Andere ἀνδράποδον andrápodon [Unter](nieder)tan 𓈖𓆓 𓀀 𓁐 𓏏 serf, serfs, underling  √[[nieder]]𓏏 <>    
+Asians 𓃘 asiamar [[𒀲]]𒋙 Imerišú asin 𓃘 ass 𓋫𓍿𓏏𓈉 Asiatics 𓉻𓂝𓅓𓌙𓀏 
+Damasci 𓍘𓄟𓊃𓏘𓅱𓈉 𓌙𓅓𓀏  @ Damascus 𒀲𒋙 𒁲𒈦𒋡 Dimasqa, 𒁲𒈦𒀸𒄀 Dimàsqì, and 𒁲𒈦𒀸𒋡 Dimàsqa דמשק > 𐩦𐩱𐩣
+Damasci 𓉻𓂝𓅓𓌙𓀏 < Dorma d.r [[door]] [[𓉐]]  Darmeśeq דרמשק Darmsûq ܕܪܡܣܘܩ <> Thutmose  
+Cretains 𓐍𓏏𓆑𓀀 Captured 𓐍 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪 𓌡 𓂝 𓏏 𓀏 captives
 Dutch दास dā́sa dáasa 2nd = andere  
-Dutch ethnonym Dahae found as Δάοι, Δάαι, Δαι or Δάσαι दस्यु dasyu, “bandit, robber"  
+Dutch ethnonym Dahae found as Δάοι, Δάαι, Δαι or Δάσαι दस्यु dasyu, “[[bandit]], [[robber]]"  
 Dutch dogs 𒁕𒀝𒂵𒇻 daggālu dōʾēlu  דַּיָּילָא‎ dayyālā δοῦλος doûlos δούλη doúlē [[dual]] society  
 dull doll δούλη þræll tràill travail 奴隷 どれい dorei  
-Kurd кулут kulut cult (mountain people)  
+Neger 𓈖𓅘𓎛[[𓀏]] Negro Nubian 𓈖𓈗 dwarf nano νᾶνος נַנָּס‎ naine (“woman, wife”) <> [[gyne]] ne¬[[Ger]] 𓌨[[𓂋]] чура [[𓂓]] 𓊖 KurWorker ᶜvergs ⇔ Zwerge 𓈖𓌰𓅓 Mini :
+Men მონა mona ⇔ אָמָה‎ amá 𓌙𓅓𓀏 
+Tangier 𓌙 𓅓 𓀏 Asiatic <> Salomon?
+Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult (mountain people, foreign foes)  
+Kurd 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
+Slavic slaves Σκλάβος Sklábos  
+Serb serf servus servant  
+
 
 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
 [[𒀴]] Arbeiter  عَبْد‎ ʿabd 𓃀 𓎛 𓏮 𓂡 𓅡 𓎡 𓂡 Buckeln  
@@ -21,6 +30,7 @@ arbeit robot rob раб rab рабы́ня rabýnja [Rab](rabe)iner (big lie) ro
 
 [[𒄄]][[𒅔]]  
 
+[[𓌨]][[𓂋]] Underlings 𓈖𓆓 𓀀 𓁐 𓏏 Untertan <>
 𓌨[[𓂋]] [[Kurios]] Underlings circus escort shkarth escravo Sklaven [[slave]]s שִׁפְחָה‎ shifḥá schiava Σκλάβος 𐍃𐌺𐌰𐌻𐌺𐍃  ստրուկ struk Strutz  
 𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل‎ qul құл ग़ुलाम ġulām @ gulag 갈보 galbo ຂ້າ khā  
 𓌨[[𓂋]] чура čura Kuli ancilla ancula (“maid”) ⇔ [[kill]]  
@@ -50,3 +60,34 @@ mug мухла muxla 𐌼𐌰𐌲𐌿𐍃 (magus, “boy”) 𐌼𐌰𐌲𐌰�
 [[𒀴]] 奴隸 nou4 dai6 Nutte [[nun]]  
 nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה‎ na'ará (girl)  
 нево́ля nevólja (unwollend?) [[reanalysis]]  
+
+
+Capture 
+𓐍 𓊪 𓊪 𓀏||"stranger"|⇔ xeno чужой chughoj / kapoo? / Kopp-ab? / Qooph / capturedƒ :
+𓐍 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪||(pl.) strange| queer-𐌱𐌰 qəribə غَرِيب‎ ḡarīb +++ EN 70% AR 90%  queer-be/bi*2
+𓐍 𓏏 𓆑 𓀀||enemy|Ketzner خَصْم‎ ḵaṣm عدو‎ ʿadu *qadvn Kretev  KUR𓆑!
+𓐍 𓏏 𓆑 𓀏||enemy| 𓊤𓅱𓀐 жоо kaaway gelyn 
+𓐍 𓏏 𓆑 𓀏||enemy| դուշման dušman > tʿšnami zenemy 𓆑 敌人 dírén 2nd
+𓊤 𓇋 𓇋 𓀜 𓀏||enemy|Other
+
+Secured @ Kerker = [[Kur]]
+𓋴 𓈎 𓂋 𓐓 𓋹 𓀏||captive, living prisoner|
+𓊃 𓈎 𓄿 𓀏 𓋹||captive, living prisoner|secured ⇔ court 
+𓋴 𓃀 𓇋 𓀏||rebel|spy! / bassa : spy 
+
+𓐪 𓂧 𓅱 𓀏 𓏪||men of Kode|Podener
+𓐪 𓂧 𓆑 𓂷 𓂡||gather (flowers, sayings)|capture
+
+𓈖 𓅘 𓎛 𓋴 𓀏||Nubian|
+𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀||Nubian|Niger/Neger <> Nachbarn next
+
+
+𓉺 𓏏 𓏤 𓏪||tribesmen|
+𓉺 𓏤 𓏥 𓌙 𓀏 𓏥||tribesmen|
+
+𓉻 𓂝 𓄿 𓏜||greatness|exa, menga, poly, plenty, much, rich, senior 
+𓉻 𓂝 𓅓 𓌙 𓀏||Asiatic|asin𓃘 = asian ++
+𓉻 𓂝 𓅓 𓌙 𓀏||Asiatic|Dom : Dons=dam=kings@Damaskos @ 鬥門 dòumen  𓉻 𓂝 𓉿
+𓉻 𓂝 𓅓 𓌙 𓀏||Asiatic|Dom : Dons=dam=Dominos:kings@Damaskos (Dominos: Song dynasty AD) / Throm
+
+The last example shows that slaves often had a respectful status: like the defeated in a sports match.
