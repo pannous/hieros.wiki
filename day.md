@@ -23,6 +23,9 @@ jsamera 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 ἡμέρᾱ hēmérā
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 sjom > yom יוֹם‎ 
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 güne, suns
 
+The n of døgn was essential: døgn < [dø](de)gün 𓇳 > sun
+The n of døgn, din was (wrongfully) analyzed as plural and thus removed to day,Tag
+
 𓋴 𓆑 𓇳 𓏮||yesterday|ges'ra ← gestern !! (korrupt or abgekürzt?) ++--??
 𓋵𓇳||yesterday|gesn.stern 
 𓋵𓇳||yesterday|švra? včéra вче́ра  +++ χθες [ς as ra] 
