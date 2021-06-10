@@ -1,3 +1,29 @@
-DAYN™ 白天  
+di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag 
 
-[[𐎏]]  
+दिहाड़ा di[hāṛā](hour)
+
+Three weeks of ten days [[𒌋𒌋𒌋]] = month 
+𒀭𒌋𒌋𒌋 Sun 三 [[Sin]] [[☾☾☾]] moon тян •train <> Träume ?  
+
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 …ra 日 ri ruz रोज़ roz रोज roj rays @ [[saRah]] rana
+
+[[𒌓]] UTU ~ [[𐎏]] DHALta Δ D 𐤃 𓏏𓂧 D δ
+
+დღე-ღამე dɣe-ɣame
+saRah jara[[ma]] <> Jahr
+saRah jara[[ma]] <> jourm day
+saRah jara[[ma]] <> ἡμέρᾱ hēmérā
+დღე-ღამე dɣe-[ɣame](sun) यौम yaum יוֹם‎ yom יְמָמָה‎ yemama < [shamaim](sun)  
+jsamera 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 ἡμέρᾱ hēmérā
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 days/dates Stunden
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 sjom > yom יוֹם‎ 
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 güne, suns
+
+𓋴 𓆑 𓇳 𓏮||yesterday|ges'ra ← gestern !! (korrupt or abgekürzt?) ++--??
+𓋵𓇳||yesterday|gesn.stern 
+𓋵𓇳||yesterday|švra? včéra вче́ра  +++ χθες [ς as ra] 
+𓋴 𓅱 𓇳 𓏥||day, dates (in time)| shoura sura sutra zeitraum swoche swendra  
+𓏇 𓈖 𓇳||today|samen day shmte ➙ heute HM hoy ⇔ heute ++ 
+𓏇 𓈖 𓇳||today|šian.dien 今天 jīntiān ! ←? 当天 dāngtiān ⇔ 现在 xiànzài / ce'jour se.godnia сегодня
+𓏇 𓈖 𓇳||today|min / moin / maintenant
+𓏇 𓈖 𓇳||today|moin dray
