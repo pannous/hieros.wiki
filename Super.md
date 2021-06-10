@@ -14,3 +14,5 @@ Move to [Kur](kur) if 𓎼 < gvr established
 [𓊶](𓊶) cover 𓈔𓏤𓈓copper  
 𓆗 Copra 𓎟𓋹𓈖𓐍𓀿 sarcophagus ⇔ necro-food?  
 𓈺𓎤𓃀𓅂𓊖  
+
+Jumper Jumbo < •TCMPAR 
