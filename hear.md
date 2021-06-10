@@ -3,10 +3,12 @@ hear: 𓋴𓂸𓏏𓄔 sentir @ Catalan +++ > শোনা (śona) sonar ++
 hear: 𓋴𓂸𓏏𓄔 sent:oir @ Catalan < hear𓄔  
 hear: 𓋴𓂸𓏏𓄔 sent> eşit.mek  
 hear: 𓋴𓂸𓏏𓄔 sent/sonate < sound  
-hear: 𓋴𓂸𓏏𓄔 सुनना (hi) (sunnā) ⇔ sinnen ⋍  
-hear: 𓋴𓅓𓂸𓏏𓄔 שָׁמַע‎ (he) (shamá') ⇔ shame [𓂸](𓂸)  
-hear: 𓋴𓅓𓂸𓏏𓄔 > чу́вам (čúvam) > ሰማ (säma)  
+hear: 𓋴𓂸𓏏𓄔 सुनना sunnā ⇔ sinnen ⋍  
+hear: 𓋴𓅓𓂸𓏏𓄔 שָׁמַע‎ shamá' ⇔ shame [𓂸](𓂸)  
+hear: 𓋴𓅓𓂸𓏏𓄔 > чу́вам čúvam > ሰማ säma   
 hear: 𓋴𓅓𓂸𓏏𓄔 > 𓊃𓆓𓅓𓄔 | ⲥⲱⲧⲉⲙ ⋍ sentem?  
+hear: 𓋴𓅓𓂸𓏏𓄔 شنیدن‎ šenidan
+
 
 
 𓋴 𓅓 𓄔 sema hear/sense ⇔ σῆμα sêma, “mark, sign, token”  
