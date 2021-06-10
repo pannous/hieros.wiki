@@ -1,8 +1,9 @@
 [𓊨](𓊨) sit [[set]] [[stand]] vs [[cess]] related megaroots  
 
 𓎛 [[𓈞]] 𓋴 [[𓀉]] hinsetzen זיצן‎ هنیشتن‎ hëništen نشستن‎ nešastan  նստել n[stel](stell)  
-𓎛 𓆑 𓂧 𓀉 hinsetzen  ⇔  hnaša [[𓆙]]  قعد‎ gaʿad > seat  
-𓋴 𓇛 𓅓 𓀼||sit, be seated|snatem? ⋍> sitting  
+𓎛 𓆑 𓂧 𓀉 hinsetzen ⇔ هنیشتن‎ hëništen حنش‎ ħanaš(ter) [[𓆙]]  
+𓎛 𓆑 𓂧 𓀉 قعد‎ gaʿad seat sofaᵗ יָשַׁב  
+𓋴 𓇛 𓅓 𓀼||sit, be seated|sweat~seat snatem? ⋍> sitting  
 𓍿 𓋴 𓀉||sit|[[sess]] session [[𒊭]][[𒀸]] ša-aš ⇔ cease cushion  
 
 seated sedated сѣдѣти sedět सीदति sīdati  
