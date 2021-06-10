@@ -12,11 +12,19 @@ hear: 𓋴𓅓𓂸𓏏𓄔 شنیدن‎ šenidan
 
 
 𓋴 𓅓 𓄔 sema hear/sense ⇔ σῆμα sêma, “mark, sign, token”  
+[[𒅆]][[𒈨]][[𒂊]] šimee [[sense]]/[[hear]]  
 [[𒊺]][[𒈠]][[𒀀]] sema(ter) hear/sense ⇔ se[mant](mind)ic  
-
+𒄿𒊺𒈪 i-še-mi listen/sense  
 𒊺 ⇔ sounds ⇔ [[sing]]  
 
 QED  
+
+𓌢𓈖𓂉 smell/sense  
+𓋴 𓋴 𓂉 breathe, smell|sense  
+𓋴 𓋴 𓈖 𓃀 𓏜 sanib : sane ⇔ sense  
+
+[[𓊸]] [[incense]] Geweihrauch  1. kindle 2. in-sense
+
 
 deprecated:  
 𓋴 𓆷 𓄿 𓀃||pray (to)|spähen ⇔ spy  
@@ -25,4 +33,4 @@ deprecated:
 𓋴𓅓𓂸𓏏𓄔 > чу́вам (čúvam) ⇔ Schwanen? 𓂸  
 sent ⇔ sondieren  
 <?> σημαίνω(sēmaínō) sema:sign/[mano](mano) <?> σχῆμα (skhêma, “form, shape”)  
-<?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 (stibna, “voice”) στόμα (stóma, “mouth”) > stumm!  
+<?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 (stibna, “voice”) στόμα (stóma, “mouth”) Stephane phone > stumm!  
