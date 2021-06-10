@@ -11,19 +11,19 @@
 [𓇳](𓇳)𓁛	Sahara  
 [𓇳](𓇳)𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš QED  
 [𓇳](𓇳) Sarah [[𒊓]][[𒄴]] [sa-aḫ](https://en.wiktionary.org/wiki/%F0%92%8A%93%F0%92%84%B4#Kassite)  
-[𓇳](𓇳) SoRa  > solar > Sol year 
-[𓇳](𓇳) RaSul Rays ruz (days) ray ri 日
+[𓇳](𓇳) SoRa  > solar > Sol year  
+[𓇳](𓇳) RaSul Rays ruz (days) ray ri 日  
 [[𒀭]][[𒊹]] [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) austral astra star vs [Nippur](https://en.wikipedia.org/wiki/Nippur)  
 
-sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]
+sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]  
 
 [[𒌓]]  
-旦	dan4	DAWN dayn 天 days 
+旦	dan4	DAWN dayn 天 days  
 暾      *tʰuːn  “rising sun”  
 曙	shu[n]  dawn  xù[n] 旭  
 岁	sui4	suns	years/age  
-世  shì  zooⁿ life/age/generation/era/world/lifetime 
-生 shēng 𓋹   
+世  shì  zooⁿ life/age/generation/era/world/lifetime  
+生 shēng 𓋹  
 晒	shai4   shine@sun : to sun  
 阳	ßyang2 sun > 荫	ßyin4 [shade](shade)  
 伞	san3	shun sun : shade [3](3)  

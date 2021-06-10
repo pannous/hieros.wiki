@@ -1,38 +1,38 @@
-di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag 
+di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag  
 
-दिहाड़ा di[hāṛā](hour)
+दिहाड़ा di[hāṛā](hour)  
 
-𓇋 𓏏 𓂋 𓇳 iteration, [[dura]]tion, time <> [[water]]s  
+𓇋 𓏏 𓂋 𓇳 iteration, [[dura]]tion, time ⇔ [[water]]s  
 𓇋 𓍿 𓂋 𓅱 𓆴 seasons, iterations  
-𓏏 𓂋 𓅱 𓆵 3 [[season]]s |three-suns 
-𓏏 𓂋 𓆵 𓇳 time, season|turn,time ([[𓂋]] as rm) <> 𓆵 year,yaum
+𓏏 𓂋 𓅱 𓆵 3 [[season]]s |three-suns  
+𓏏 𓂋 𓆵 𓇳 time, season|turn,time ([[𓂋]] as rm) ⇔ 𓆵 year,yaum  
 
-𒀭𒌋𒌋𒌋 Sun 三 [[Sin]] [[☾☾☾]] 3 moon тян **[[turn]]s** [[𓇶]] <> train Träume Tränen [[𓁿]][[𓇲]]  
-[[𒌋𒌋𒌋]] Three weeks of [[ten]] days  = month 
-𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 …ra 日 ri ruz रोज़ roz रोज roj rays [[𓇶]] @ [[saRah]]  rana <> run [[Rad]]  
+𒀭𒌋𒌋𒌋 Sun 三 [[Sin]] [[☾☾☾]] 3 moon тян **[[turn]]s** [[𓇶]] ⇔ train Träume Tränen [[𓁿]][[𓇲]]  
+[[𒌋𒌋𒌋]] Three weeks of [[ten]] days  = month  
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 …ra 日 ri ruz रोज़ roz रोज roj rays [[𓇶]] @ [[saRah]]  rana ⇔ run [[Rad]]  
 
-[[𒌓]] UTU ~ [[𐎏]] DHALta Δ D 𐤃 𓏏𓂧 D δ
+[[𒌓]] UTU ⋍ [[𐎏]] DHALta Δ D 𐤃 𓏏𓂧 D δ  
 
-დღე-ღამე dɣe-ɣame
-saRah jara[[ma]] <> Jahr
-saRah jara[[ma]] <> jourm day
-saRah jara[[ma]] <> ἡμέρᾱ hēmérā
+დღე-ღამე dɣe-ɣame  
+saRah jara[[ma]] ⇔ Jahr  
+saRah jara[[ma]] ⇔ jourm day  
+saRah jara[[ma]] ⇔ ἡμέρᾱ hēmérā  
 დღე-ღამე dɣe-[ɣame](sun) यौम yaum יוֹם‎ yom יְמָמָה‎ yemama < [shamaim](sun)  
-jsamera 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 ἡμέρᾱ hēmérā
-𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 days/dates Stunden
-𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 sjom > yom יוֹם‎ 
-𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 güne, suns
+jsamera 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 ἡμέρᾱ hēmérā  
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 days/dates Stunden  
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 sjom > yom יוֹם‎  
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 güne, suns  
 
-The n of døgn was essential: døgn < [dø](de)gün 𓇳 > sun
-The n of døgn, din was (wrongfully) analyzed as plural and thus removed to day,Tag
+The n of døgn was essential: døgn < [dø](de)gün 𓇳 > sun  
+The n of døgn, din was (wrongfully) analyzed as plural and thus removed to day,Tag  
 
-𓋴 𓆑 𓇳 𓏮||yesterday|ges'ra ← gestern !! (korrupt or abgekürzt?) ++--??
-𓋵𓇳||yesterday|gesn.stern 
-𓋵𓇳||yesterday|švra? včéra вче́ра  +++ χθες [ς as ra] 
+𓋴 𓆑 𓇳 𓏮||yesterday|ges'ra ← gestern !! (korrupt or abgekürzt?) ++--??  
+𓋵𓇳||yesterday|gesn.stern  
+𓋵𓇳||yesterday|švra? včéra вче́ра  +++ χθες [ς as ra]  
 𓋴 𓅱 𓇳 𓏥||day, dates (in time)| shoura sura sutra zeitraum swoche swendra  
-𓏇 𓈖 𓇳||today|samen day shmte ➙ heute HM hoy ⇔ heute ++ 
-𓏇 𓈖 𓇳||today|šian.dien 今天 jīntiān ! ←? 当天 dāngtiān ⇔ 现在 xiànzài / ce'jour se.godnia сегодня
-𓏇 𓈖 𓇳||today|min / moin / maintenant
-𓏇 𓈖 𓇳||today|moin dray
+𓏇 𓈖 𓇳||today|samen day shmte ➙ heute HM hoy ⇔ heute ++  
+𓏇 𓈖 𓇳||today|šian.dien 今天 jīntiān ! ←? 当天 dāngtiān ⇔ 现在 xiànzài / ce'jour se.godnia сегодня  
+𓏇 𓈖 𓇳||today|min / moin / maintenant  
+𓏇 𓈖 𓇳||today|moin dray  
 
- ἡμέρᾱ hēmérā <> schimmerndes Himmels[[Rad]]
+ ἡμέρᾱ hēmérā ⇔ schimmerndes Himmels[[Rad]]  
