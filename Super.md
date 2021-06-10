@@ -1,6 +1,6 @@
 [Kur](kur) G-B-R > C-P-R Super roots  
 
-Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > para,pro,bar,over,vor,fore,for,ver,er.....  
+Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > over,para,pro,bar,vor,fore,for,ver,er.....  
 
 
 𓁷 Geber=man G-B-R ⇔ gubernaut C-P-R-t Super 𓁷 VIR root  
