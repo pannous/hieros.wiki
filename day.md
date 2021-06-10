@@ -2,9 +2,13 @@ di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐌳𐌰𐌲
 
 दिहाड़ा di[hāṛā](hour)
 
-Three weeks of ten days [[𒌋𒌋𒌋]] = month 
-𒀭𒌋𒌋𒌋 Sun 三 [[Sin]] [[☾☾☾]] moon тян •train <> Träume ?  
+𓇋 𓏏 𓂋 𓇳 iteration, [[dura]]tion, time <> [[water]]s  
+𓇋 𓍿 𓂋 𓅱 𓆴 seasons, iterations  
+𓏏 𓂋 𓅱 𓆵 3 [[season]]s |three-suns 
+𓏏 𓂋 𓆵 𓇳 time, season|turn,time ([[𓂋]] as rm) <> 𓆵 year,yaum
 
+𒀭𒌋𒌋𒌋 Sun 三 [[Sin]] [[☾☾☾]] 3 moon тян **[[turn]]s** <> train Träume ?  
+[[𒌋𒌋𒌋]] Three weeks of [[ten]] days  = month 
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 …ra 日 ri ruz रोज़ roz रोज roj rays @ [[saRah]] rana
 
 [[𒌓]] UTU ~ [[𐎏]] DHALta Δ D 𐤃 𓏏𓂧 D δ
