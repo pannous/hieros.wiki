@@ -7,9 +7,9 @@ di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐌳𐌰𐌲
 𓏏 𓂋 𓅱 𓆵 3 [[season]]s |three-suns 
 𓏏 𓂋 𓆵 𓇳 time, season|turn,time ([[𓂋]] as rm) <> 𓆵 year,yaum
 
-𒀭𒌋𒌋𒌋 Sun 三 [[Sin]] [[☾☾☾]] 3 moon тян **[[turn]]s** <> train Träume ?  
+𒀭𒌋𒌋𒌋 Sun 三 [[Sin]] [[☾☾☾]] 3 moon тян **[[turn]]s** [[𓇶]] <> train Träume Tränen [[𓁿]][[𓇲]]  
 [[𒌋𒌋𒌋]] Three weeks of [[ten]] days  = month 
-𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 …ra 日 ri ruz रोज़ roz रोज roj rays @ [[saRah]] rana
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 …ra 日 ri ruz रोज़ roz रोज roj rays [[𓇶]] @ [[saRah]]  rana <> run [[Rad]]  
 
 [[𒌓]] UTU ~ [[𐎏]] DHALta Δ D 𐤃 𓏏𓂧 D δ
 
@@ -34,3 +34,5 @@ The n of døgn, din was (wrongfully) analyzed as plural and thus removed to day,
 𓏇 𓈖 𓇳||today|šian.dien 今天 jīntiān ! ←? 当天 dāngtiān ⇔ 现在 xiànzài / ce'jour se.godnia сегодня
 𓏇 𓈖 𓇳||today|min / moin / maintenant
 𓏇 𓈖 𓇳||today|moin dray
+
+ ἡμέρᾱ hēmérā <> schimmerndes Himmels[[Rad]]
