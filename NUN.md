@@ -22,10 +22,22 @@ e.g. Heroine Ina Inge Anna
 nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה‎ na'ará (girl)  
 нево́ля nevólja (unwollend?) [[reanalysis]]  
 
-# [[Oma]] Nüsch
+# Anne Mama Amme [[Oma]] Nüsch
+
+[[mother]] 	anya 	muamo, anja	mama, anne, Anja äiti 	muamo emä 	ema Emma	(тиринь) ава 	тядя 	мам 	oma 	eadni 	е̄ннҍ (jēnnʹ) Jenna <> gyne  
 
 [Nixe](https://en.wikipedia.org/wiki/N%C3%BCwa) :
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/NuwaFuxi1.JPG/220px-NuwaFuxi1.JPG)  
+
+woman ,эмэгтэй (emegtej),"MAGT, oma.ta" 
+
+2. 𒀜𒈬  𒀜𒀜𒈬  𒂼𒈬   𒂼𒂼𒈬   𒋀𒈬 𒊩𒈠𒈬
+2. AD.MU AD-AD.MU AMA.MU AMA-AMA.MU ŠEŠ.MU NIN.MU
+2. vata-my vatta-my mama-mia oma-my	(ge)svstor-my	niña-my 
+2. my father, my grandfather, my mother, my grandmother, my brother, my sister,
+[[duplication]]
+
+𐌰𐍅𐍉 
 
 # [[gyne]]  
 𓎼 𓂜 𓈖 𓀉||weak|gwan @ Breton kangy gyenge gyönge@HUN  
