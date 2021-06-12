@@ -1,0 +1,6 @@
+a symmetry in word sound is often reflected in asymmetry of signs:
+
+[[𓈖]] nun meander
+[[𓍲]] [[𓈖]] 𓆭   δένδρον déndron : tree(n) [[symmetry]]
+
+todo ...
