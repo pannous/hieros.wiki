@@ -2,6 +2,8 @@
 
 [[𒉄]] NAGAR [[𓋹]][[𓈖]][[𓐍]]  
 
+[Nagar](https://en.wikipedia.org/wiki/N%C3%BCwa) [[Nature]] [[Mother]] [[Vulture]]/Eagle
+
 [[Nagar]] 𒀱 𓃶 aN[Kar](kar) ⚓ [𓋹](𓋹)𓈖𓐍 ankaras cross 🕂  
 
 𓈖 [[𓂋]] [[𓄫]] 𓏲 𓄀||ibex|•nagargross αίγαγρος  
