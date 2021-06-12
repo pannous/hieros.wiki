@@ -16,9 +16,16 @@
 nǚ [[女]] nú nő nej -ine -ina -in  
 e.g. Heroine Ina Inge Anna  
 
+# [[mother]] [[nature]]
+
 奴隸 nou4 dai6 Nutte, (sex)[[slave]] [[𒀴]]  
 nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה‎ na'ará (girl)  
 нево́ля nevólja (unwollend?) [[reanalysis]]  
+
+# [[Oma]] Nüsch
+
+[Nixe](https://en.wikipedia.org/wiki/N%C3%BCwa) :
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/NuwaFuxi1.JPG/220px-NuwaFuxi1.JPG)  
 
 # [[gyne]]  
 𓎼 𓂜 𓈖 𓀉||weak|gwan @ Breton kangy gyenge gyönge@HUN  
