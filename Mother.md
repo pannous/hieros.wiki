@@ -1,6 +1,6 @@
 [𓅐](𓅐)  
 
-[[Mother]] [[Nature]] 𓈖𓏏𓂋𓏯𓅐  ⲛⲟϣⲉⲣ = vulture ⇔ nurture vs male andro 'nTr' [𓊹](𓊹)  
+[[Mother]] [[Nature]] 𓈖𓏏𓂋𓏯𓅐  ⲛⲟϣⲉⲣ = vulture ⇔ nurture vs male 'nTr' [𓊹](𓊹) andro(medar)  
 
 𓅐 𓏏 𓁐||mother|Mut.IA  
 𓅐 𓏏 𓁐 mother [[nature]] (vulture)  
