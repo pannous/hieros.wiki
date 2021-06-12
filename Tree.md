@@ -4,6 +4,7 @@
 [[𓍲]] 𓈖	ⲧⲱⲛ,tṛ́ṇa,χλόη,turn,trenn,tṇṛ́a,tundra,thunder,tornado,Taur > thalassa स्तन stana𓏏𓏏,ocean,don,zank,χειμ,σχοιν,σεισμ, sinew   
 𓍲 𓈖 𓆭   δένδρον déndron : tree [[symmetry]]
 𓍲 𓈖 𓆭	tree(n)  *dréwom δροόν droón strong, stramm Stamm  [[dura]]m 𒋫𒀀𒊒 tāru दारु dā́ru “wood” द्रु drú “tree
+
 persian R1b branch 𐬛𐬁𐬎𐬭𐬎‎ dāuru  𐎭𐎠𐎽𐎢𐎺 d-a-ru-u-v /dāruv/ دار‎ (dår دو‎ (do) δʾr
 [[Tocharian]] or (“wood”), ārwa “firewood (sic)
 տորգ (torg, “wooden framework
