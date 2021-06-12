@@ -1,5 +1,7 @@
 [𓅐](𓅐)  
 
+[[Mother]] [[Nature]] 𓈖𓏏𓂋𓏯𓅐  ⲛⲟϣⲉⲣ = vulture ⇔ nurture vs male andro 'nTr' [𓊹](𓊹)  
+
 𓅐 𓏏 𓁐||mother|Mut.IA  
 𓅐 𓏏 𓁐 mother [[nature]] (vulture)  
 𓄟 𓋴 𓏏 𓁒 maestra / mesther / mother  
