@@ -2,7 +2,7 @@
 [[𓈖]] 𐦊𓌳  
 [[𓆛]]  
 
-# MUN  feMinine  
+# [[MUN]]  feMinine  
 [[𒊩]] feminine, woman, Minne  
 [[UM]] [[𒌝]] woman [[𒌝]]𒈠 Oma  
 
