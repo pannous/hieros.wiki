@@ -21,14 +21,18 @@ sun < gün ⇔ गाणे gāṇe غنى‎ ḡanā ⇔ giana
 
 𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰  aussingen 🤍	read,recite  
 
-[[CALL]] κελαηδώ kelaïdó  
-[[Epsilon]] Psalm  ψέλνω  
+
+הללויה לעולם,
+Hallelujah la o lam (sing a song)
+𐌻𐌹𐌿𐌸𐍉𐌽 Lieder Leider Leuter Lucifer? lávlut Laute loud  
+𐌻𐌹𐌿𐌸𐌰𐍂𐌴𐌹𐍃 Leiter Lead-Singer Läuterer Lazerus  
+лакха	ləqə lark lachen und singen [[CALL]] κελαηδώ kelaïdó quarrel choral choir          
+Psalm  ψ[[έ]]λνω  [[Epsilon]] ≠ silence  
+ODEN: ἀείδω aeídō ᾄδω ā́idō  歌う うたう, utau  
+
 Solasido ἀ[[ε]]ίδω YHWE Jodeln  
 
 
-ODEN: ἀείδω aeídō ᾄδω ā́idō  歌う うたう, utau  
 
-𐌻𐌹𐌿𐌸𐍉𐌽 Lieder Leider Leuter Lucifer? lávlut Laute loud  
-𐌻𐌹𐌿𐌸𐌰𐍂𐌴𐌹𐍃 Leiter Lead-Singer Läuterer Lazerus  
 
 노래하다 noraehada 부르다 bureuda ⇔ nagar [[ra]]  
