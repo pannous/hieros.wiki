@@ -1,1 +1,1 @@
-𓉐 Beith [[beide]] 2 δῐπλόω (diplóō, “I double”) [[symmetry]] bi/di vs  poly
+𓉐 Beith [[beide]] 2 podi 𓃀𓃀 δῐπλόω (diplóō, “I double”) [[symmetry]] bi/di vs  poly
