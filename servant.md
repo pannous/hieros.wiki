@@ -4,7 +4,7 @@
 
 state servants (officials 𓅡𓎡𓀀) are to be distinguished from house servants ([[slave]]s)
 
-𓅡𓎡𓀀 official <> façade [[Bau]] 官方
+𓅡𓎡𓀀 official <> [[𓊅]] façade [[Bau]] 官方
 
 [[𓊋]] 𓏏 𓏮 𓀀 curator (magistrate, official, councillor) vs kurier kurios [[slave]]
 
