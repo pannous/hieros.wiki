@@ -1,17 +1,24 @@
 [𓅐](𓅐)  
 
+[[Mother]] [[Nature]] 𓈖𓏏𓂋𓏯𓅐  ⲛⲟϣⲉⲣ = vulture ⇔ nurture vs male 'nTr' [𓊹](𓊹) andro(medar)  
+
 𓅐 𓏏 𓁐||mother|Mut.IA  
+𓅐 𓏏 𓁐 mother [[nature]] (vulture)  
 𓄟 𓋴 𓏏 𓁒 maestra / mesther / mother  
 𓂝 𓅓 𓂝 𓏏 𓈇 𓏥|a'MUD|mud Matsch < mulch < muldeins < 𐌼𐌿𐌻𐌳𐌴𐌹𐌽𐍃  
 𓂸 𓏏 𓁐||mother|Schamuts חָמוֹת < 𓈙 𓅓 𓏏 Schwiegermutter > ϣⲱⲙⲓ  
 𓂸 𓏏 𓁐||mother|parent > 𓂸 penith  
-𓂠 𓏏 𓁐||mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Eide eiða äiti 𐌀𐌕𐌉  
-
+𓂸 𓏏 𓁐||mother|⇔ Braut ?  
+𓂠 𓏏 𓁐||mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Eide eiða äiti 𐌀𐌕𐌉 [Urte](nature)  
 𓂠 𓏏 𓁐||mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Eide Adele? alte Elfe? wife?  
 𓂠 𓏏 𓁐||mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Finnish: äiti Norse: eiða <?  
 𓂠 𓏏 𓁐||mother|𐌰𐌹𐌸𐌴𐌹 eiða < დედა deda daddy tata@Peru ;)  
 𓂠 𓏏 𓁐||mother|𐌰𐌹𐌸𐌴𐌹 𐌀𐌕𐌉 @Etruskan  
 𓂠 𓏏 𓁐||mother|𐌰𐌹𐌸𐌴𐌹 ⇔ Ische אשה‎ ʾiššâ aʃɪ اِشٖلارْ‎ išīlēr  
+𓂠 𓏏 𓁐||mother| ⇔ [[nun]]urta  
+
+[Nixe](https://en.wikipedia.org/wiki/N%C3%BCwa) :  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/NuwaFuxi1.JPG/220px-NuwaFuxi1.JPG)  
 
 𒂼 AMA mother ⇔ 𒀀𒀭𒉌𒅖 ānnis Anne Amme 𒀭𒈾𒀸  
 𒂼𒄀 𓅓 𓅱 𓋴 𓍿 𓈖 𓂻 Freedom (why?)  

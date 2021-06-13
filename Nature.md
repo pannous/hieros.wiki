@@ -12,6 +12,10 @@
 *   𓅐 ≠ 𓄿 Aar.[gul](gul) արծուի (ar[cui](cui)) eagle aquila ˋⲁϧⲱⲙ عُقَاب‎ ʿuqāb? qartal دال‎ (dâl) 𓅲[𓅂](𓅂)[𓄜](𓄜)[𓄛](𓄛)  
 *   𓅐 = Geier [[Gaia]] (Mutter Erde für [Ger](Kur)manen) Geo Geb Ki Nin.Kurshag [Earth Goddess](https://en.wikipedia.org/wiki/Earth_goddess)  
 *   Nut 𓈖𓏏𓂋𓏯[𓅐](𓅐) sky goddess!! Conflicting system see [[Kartvelian]] [[cosmos]] [[Georgian]] [[cosmology]]  
+*  Mother [Nügua](https://en.wikipedia.org/wiki/N%C3%BCwa)  
+
+[Nixe](https://en.wikipedia.org/wiki/N%C3%BCwa) :  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/NuwaFuxi1.JPG/220px-NuwaFuxi1.JPG)  
 
 Vultures feature _very_ prominently in the iconography of Gobekli Tepe, Çatalhöyük and Jericho.  
 
