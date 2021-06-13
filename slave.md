@@ -11,6 +11,8 @@ Andere ἀνδράποδον andrápodon [Unter](nieder)tan 𓈖𓆓 𓀀 𓁐 �
 Asians 𓃘 asiamar [[𒀲]]𒋙 Imerišú asin 𓃘 ass 𓋫𓍿𓏏𓈉 Asiatics 𓉻𓂝𓅓𓌙𓀏  
 Ammorites [[𓌻]] 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐	weavers, servants, underlings	mauriter 
 Armenians ? 𓎛 𓌼 𓈖 𓏌 𓏲 𓏏 𓏮 𓀀 servant Hamenurites  
+Courtesan 𓐍 𓏏 𓏏 [[𓉐]] 𓏤		house-servant	 ~ guard
+Courtesan 𓐩 𓏌 𓏏 𓏮 𓁐 𓏪		maidservants
 Damasci 𓍘𓄟𓊃𓏘𓅱𓈉 𓌙𓅓𓀏  @ Damascus 𒀲𒋙 𒁲𒈦𒋡 Dimasqa, 𒁲𒈦𒀸𒄀 Dimàsqì, and 𒁲𒈦𒀸𒋡 Dimàsqa דמשק > 𐩦𐩱𐩣  
 Damasci 𓉻𓂝𓅓𓌙𓀏 < Dorma d.r [[door]] [[𓉐]]  Darmeśeq דרמשק Darmsûq ܕܪܡܣܘܩ तंतुवाय taṃtuvāya ⇔ Thutmose  
 Cretains 𓐍𓏏𓆑𓀀 Captured 𓐍 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪 𓌡 𓂝 𓏏 𓀏 captives  
