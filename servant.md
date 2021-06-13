@@ -2,7 +2,7 @@
 
 [[ambi]]gō go/drive around  
 
-state servants (officials 𓅡𓎡𓀀 opificium opis [[opus]]) are to be distinguished from house servants ([[slave]]s) 𓅡𓎡𓀀 [[Opfer]] Pack  
+state servants (officials 𓅡𓎡𓀀 opificium opis [[opus]]) are to be distinguished from house servants ([[slave]]s)  [[Opfer]] 𓂝 𓃀 𓅡 𓄿 [[𓊬]] Pack 𓅡𓎡𓀀  
 
 satrap 𓈙 𓂋 𓇋 𓊅 𓂡 stop, trap  
 
