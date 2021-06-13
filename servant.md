@@ -1,6 +1,10 @@
-[[𓉐]] 𐌰𐌽𐌳𐌱𐌰𐌷𐍄𐌹 andbahti embassy Amt ambactus servant
+
+
+[[𓉐]] 𐌰𐌽𐌳𐌱𐌰𐌷𐍄𐌹 andbahti embassy Amt ambactus servant 
 
 [[ambi]]gō go/drive around
+
+state servants (officials) are to be distinguished from house servants ([[slaves]])
 
 ```
 𓁷 𓂋 𓇯 𓁶 𓏤		master (of a servant)	Oberfürst
