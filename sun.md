@@ -11,7 +11,7 @@
 [𓇳](𓇳)𓁛	Sahara  
 [𓇳](𓇳)𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš QED  
 [𓇳](𓇳) Sarah [[𒊓]][[𒄴]] [sa-aḫ](https://en.wiktionary.org/wiki/%F0%92%8A%93%F0%92%84%B4#Kassite)  
-[𓇳](𓇳) SoRa  > solar > Sol year  
+[𓇳](𓇳) SoRa < серло serlo > solar > Sol year  
 [𓇳](𓇳) RaSul Rays ruz (days) ray ri 日  
 [[𒀭]][[𒊹]] [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) austral astra star vs [Nippur](https://en.wikipedia.org/wiki/Nippur)  
 

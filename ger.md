@@ -120,4 +120,14 @@ Tentative associations of the ethnonyms Kurd,German:
 ```  
 Because of the abundant causative prefix [[ge]], the root of ger can even be more complicated.  
 
+Bulgar @ Volgar  
+Kutrigur Bulgar (Kurds)  
+Utigur Bulgar (Ottoman) @ Avar Khaganate  
+Onogur Bulgar (@Onager) @ Khazar / Kazach  
+Magyar @ Ural  
+Kangar @ Altai  
+Bashkir @ Sibir  
+Angul/Angles @ Dane  
+Garamantes @ Sahara!  
+
 [[Goth]]-man 𓄱 𓄰 𓃒 𓃾𓃿𓄀 GU4 𒄞 cow GUD cattle 𓈞𓏏𓏯 cattle 𓃾 𓈞𓏏𓄰 ⇔ kettle 𓈞 𓋩𓏤𓃒𓏥 cattle ⇔ Kette 𓋩𓋧  

@@ -14,7 +14,7 @@ Old Persian: [[𐎢]][[𐎺]][[𐎩]] Ur V'LLian ♀
 
 𐏂𐏁 Çūšā Kush HinduKush ≠ Hinter-Kush  
 
-Sassanid period  
+Sassanid Empire 224–651 𐭠𐭩𐭥𐭠𐭭𐭱𐭲𐭥𐭩 [Ērān](iran)[shahr](shar)  
 
 The [Lurs](https://en.wikipedia.org/wiki/Lurs) are most closely related to [[Kurd]]s and ancient elamites  
 
