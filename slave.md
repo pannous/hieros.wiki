@@ -25,12 +25,17 @@ Neger 𓈖𓅘𓎛[[𓀏]] Negro Nubian 𓈖𓈗 dwarf nano νᾶνος נַנָ
 Men მონა mona ⇔ אָמָה‎ amá 𓌙𓅓𓀏  
 Mariners 𓅓 𓂝 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓌙 𓀀	 Syrian warrior	<> Martu 𓌻 mortal man  
 Tangier 𓌙 𓅓 𓀏 Asiatic ⇔ Salomon?  
-Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult (mountain people, foreign foes)  
+Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult quarters (mountain people, foreign foes)  
 Kurd 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
 Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤  
 Partisan 𓈘 𓈇 𓏲 𓀀 𓏥 𓁐
+Pack 𓅡𓎡𓀀  מִשְׁפָּחָה‎ (mish)[mesa]pakhá 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱ [household](family)
+Spacken  שִׁפְחָה‎ (shifkhá, “female slave”)  Schiffer  
+Serb serf servus servant schreiber schrubber 
 Slavic slaves Σκλάβος Sklábos  
-Serb serf servus servant  
+
+
+
 
 
 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
