@@ -1,10 +1,10 @@
-
-
 [[𓉐]] 𐌰𐌽𐌳𐌱𐌰𐌷𐍄𐌹 andbahti embassy Amt 𓅡𓎡𓀀 ambactus servant 𓃀𓅡𓄿 butler   
 
 [[ambi]]gō go/drive around
 
 state servants (officials 𓅡𓎡𓀀) are to be distinguished from house servants ([[slave]]s)
+
+𓅡𓎡𓀀 official <> façade [[Bau]] 官方
 
 ```
 𓁷 𓂋 𓇯 𓁶 𓏤		master (of a servant)	Oberfürst
