@@ -4,9 +4,13 @@
 
 state servants (officials 𓅡𓎡𓀀) are to be distinguished from house servants ([[slave]]s)
 
+satrap 𓈙 𓂋 𓇋 𓊅 𓂡 stop, trap 
+
 𓅡𓎡𓀀 official <> [[𓊅]] façade [[Bau]] 官方
 
 [[𓊋]] 𓏏 𓏮 𓀀 curator (magistrate, official, councillor) vs kurier kurios [[slave]]
+
+𓅱 𓂸 𓏏 𓊅 𓀀 𓏥	mass (of men)
 
 ```
 𓁷 𓂋 𓇯 𓁶 𓏤		master (of a servant)	Oberfürst
