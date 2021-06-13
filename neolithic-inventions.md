@@ -68,7 +68,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 8000 BC Byblos arrowheads replaced the Mureybetian types, and other technological improvements  
 * 8000–7500 BC: **Proto-city** – large permanent settlements, such as [Tell es-Sultan](https://en.wikipedia.org/wiki/Tell+es-Sultan) (Jericho) and Çatalhöyük, Turkey.  
 * 8000 BC: Patriarchic society [Aşıklı Höyük](https://en.wikipedia.org/wiki/Aşıklı+Höyük)??  
-* 7900 BC: **deep sea fishing **(tuna) , [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... later wales in France  
+* 7900 BC: **deep sea fishing** (tuna) , [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... later wales in France  
 * 7500 BC: **planned** hunt & work camp : **trading outpost**(Umm Dabaghiya)  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding  
 * 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo)  
@@ -104,6 +104,8 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 5500 BC: Barbie **doll**   , Hamangia?  
 * 5300 BC: the village of [Hacilar](https://en.wikipedia.org/wiki/Hacilar) was heavily **fortified** and had a small temple… newcomers!  
 * 5300 BC: [[War]] massacres genocide (again?)  
+* 5000 BC: **stamp seal** with tally marks Tel Tsaf, Halaf culture 
+* 5000 BC: **silos** with 200sq.m for 30 tons (20 families 1 year storage)  
 * 5000 BC: **Copper smelting** in Serbia, after millennia of cold metal working  
 * 5000 BC: **Cotton** thread, in Mehrgarh, Pakistan, connecting the copper beads of a bracelet.  
 * 5000 BC: Seawall in Israel  
