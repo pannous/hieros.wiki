@@ -1,10 +1,10 @@
 
 
-[[𓉐]] 𐌰𐌽𐌳𐌱𐌰𐌷𐍄𐌹 andbahti embassy Amt ambactus servant 
+[[𓉐]] 𐌰𐌽𐌳𐌱𐌰𐌷𐍄𐌹 andbahti embassy Amt 𓅡𓎡𓀀 ambactus servant 𓃀𓅡𓄿 butler   
 
 [[ambi]]gō go/drive around
 
-state servants (officials) are to be distinguished from house servants ([[slave]]s)
+state servants (officials 𓅡𓎡𓀀) are to be distinguished from house servants ([[slave]]s)
 
 ```
 𓁷 𓂋 𓇯 𓁶 𓏤		master (of a servant)	Oberfürst
@@ -17,13 +17,11 @@ state servants (officials) are to be distinguished from house servants ([[slave]
 𓅧 𓏏		female servant	comte
 𓆱 𓏏 𓏏 𓉐		houseservant	Knecht
 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤		houseservant	Grätel
-𓆱 𓐍 𓏏 𓏏 𓉐 𓏤		houseservant	der Achter
+𓆱 𓐍 𓏏 𓏏 𓉐 𓏤		houseservant	...kurde
 𓈘 𓈅 𓀀 𓁐 𓏪		servants, underlings, partisans, supporters	
 𓈘 𓈇 𓀀 𓏥 𓁐		servants, underlings, partisans, supporters	
 𓈘 𓈇 𓏲 𓀀 𓏥 𓁐		servants, underlings, partisans, supporters	tauer ~ doer
 𓈘 𓏏 𓏥		weavers, servants, underlings	
-𓋴 𓃂 𓈗		© cleanse, purify, decorate (a building), consecrate (temple servants)	swim++ etc
-
 𓍏 𓃀 𓅡 𓄿 𓇋 𓇋 𓏏 𓁐		maidservant	^^OberRita
 𓍏 𓃀 𓅡 𓄿 𓏏 𓏛 𓁐		maidservant	^^ Obwärterin
 𓍛 𓀀		servant	
