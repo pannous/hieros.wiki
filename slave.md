@@ -6,12 +6,15 @@ Since everyone is affected, one should not dismiss such connections due to polit
 Often these words are also related to sex workers, man and women, boys and girls  
 
 Arier orja  
-Andro ἀνδράποδον andrápodon "human feet" 𓃀 𓎛 𓏮 𓂡  нево́ля nevólja  
+Andro ἀνδράποδον andrápodon "human [feet](servant)" 𓃀 𓎛 𓏮 𓂡  нево́ля nevólja  
 Andere ἀνδράποδον andrápodon [Unter](nieder)tan 𓈖𓆓 𓀀 𓁐 𓏏 serf, serfs, underling  √[[nieder]]𓏏 ⇔  
 Asians 𓃘 asiamar [[𒀲]]𒋙 Imerišú asin 𓃘 ass 𓋫𓍿𓏏𓈉 Asiatics 𓉻𓂝𓅓𓌙𓀏  
+Ammorites [[𓌻]] 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐	weavers, servants, underlings	mauriter 
+Armenians ? 𓎛 𓌼 𓈖 𓏌 𓏲 𓏏 𓏮 𓀀 servant Hamenurites  
 Damasci 𓍘𓄟𓊃𓏘𓅱𓈉 𓌙𓅓𓀏  @ Damascus 𒀲𒋙 𒁲𒈦𒋡 Dimasqa, 𒁲𒈦𒀸𒄀 Dimàsqì, and 𒁲𒈦𒀸𒋡 Dimàsqa דמשק > 𐩦𐩱𐩣  
-Damasci 𓉻𓂝𓅓𓌙𓀏 < Dorma d.r [[door]] [[𓉐]]  Darmeśeq דרמשק Darmsûq ܕܪܡܣܘܩ ⇔ Thutmose  
+Damasci 𓉻𓂝𓅓𓌙𓀏 < Dorma d.r [[door]] [[𓉐]]  Darmeśeq דרמשק Darmsûq ܕܪܡܣܘܩ तंतुवाय taṃtuvāya ⇔ Thutmose  
 Cretains 𓐍𓏏𓆑𓀀 Captured 𓐍 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪 𓌡 𓂝 𓏏 𓀏 captives  
+Cretes 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤
 Dutch दास dā́sa dáasa 2nd = andere  
 Dutch ethnonym Dahae found as Δάοι, Δάαι, Δαι or Δάσαι दस्यु dasyu, “[[bandit]], [[robber]]"  
 Dutch dogs 𒁕𒀝𒂵𒇻 daggālu dōʾēlu  דַּיָּילָא‎ dayyālā δοῦλος doûlos δούλη doúlē [[dual]] society  
@@ -21,6 +24,8 @@ Men მონა mona ⇔ אָמָה‎ amá 𓌙𓅓𓀏
 Tangier 𓌙 𓅓 𓀏 Asiatic ⇔ Salomon?  
 Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult (mountain people, foreign foes)  
 Kurd 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
+Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤  
+Partisan 𓈘 𓈇 𓏲 𓀀 𓏥 𓁐
 Slavic slaves Σκλάβος Sklábos  
 Serb serf servus servant  
 
@@ -86,6 +91,16 @@ Secured @ Kerker = [[Kur]]
 
 𓉺 𓏏 𓏤 𓏪||tribesmen|  
 𓉺 𓏤 𓏥 𓌙 𓀏 𓏥||tribesmen|  
+
+𓄔 𓀞		servant	'earvant?
+𓄔 𓅓 𓂝 𓇱		servant	
+𓄔 𓏏 𓂝 𓈙 𓀁		servant	
+
+𓍛 𓀀		servant	
+𓍛 𓏏 𓁐		female servant	
+𓍛 𓏏 𓏤 𓁐		female servant	
+𓍛 𓏤 𓀀		servant	homme?
+𓍛 𓏲 𓀀		servants	hommen
 
 𓉻 𓂝 𓄿 𓏜||greatness|exa, menga, poly, plenty, much, rich, senior  
 𓉻 𓂝 𓅓 𓌙 𓀏||Asiatic|asin𓃘 = asian ++  
