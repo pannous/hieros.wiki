@@ -23,6 +23,7 @@ Dutch dogs 𒁕𒀝𒂵𒇻 daggālu dōʾēlu  דַּיָּילָא‎ dayyāl�
 dull doll δούλη þræll tràill travail 奴隷 どれい dorei  
 Neger 𓈖𓅘𓎛[[𓀏]] Negro Nubian 𓈖𓈗 dwarf nano νᾶνος נַנָּס‎ naine (“woman, wife”) ⇔ [[gyne]] ne¬[[Ger]] 𓌨[[𓂋]] чура [[𓂓]] 𓊖 KurWorker ᶜvergs ⇔ Zwerge 𓈖𓌰𓅓 Mini :  
 Men მონა mona ⇔ אָמָה‎ amá 𓌙𓅓𓀏  
+Mariners 𓅓 𓂝 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓌙 𓀀	 Syrian warrior	<> Martu 𓌻 mortal man  
 Tangier 𓌙 𓅓 𓀏 Asiatic ⇔ Salomon?  
 Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult (mountain people, foreign foes)  
 Kurd 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
