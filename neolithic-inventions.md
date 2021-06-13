@@ -130,8 +130,8 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 3630 BC: **Silk** garments (sericulture) in China  
 * 3500 BC: Domestication of the **horse** (maybe 1000 years earlier) as pack & drough animal, riding maybe later.  
 * 3500 BC: **Wine** as general anesthesia in Sumer, after millennia of usage as durable **juice**  
-* 3500 BC: **Seal** (**emblem**) invented around in the Near East, at the contemporary sites of Uruk in southern Mesopotamia and slightly later at Susa in south-western Iran during the Proto-Elamite period, and they follow the development of stamp seals in the Halaf culture or slightly earlier.  
-* 3400-3100 BC: **Tattoos** in southern Europe  !!  
+* 3500 BC: **Cylinder Seal** **emblem** in Uruk and Susa after stamp seals in the Halaf culture 
+* 3400-3100 BC: **tattoos** in southern Europe, after [[Ubaid]] and likely Upper Paleolithic  
 * 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)  
 * 2800 BC: copper [**mirror**](https://en.wikipedia.org/wiki/Keros-Syros_culture#/media/File:Frying_pan_080714.jpg) or earlier  
 
