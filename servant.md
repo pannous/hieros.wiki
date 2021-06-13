@@ -6,6 +6,8 @@ state servants (officials 𓅡𓎡𓀀) are to be distinguished from house serva
 
 𓅡𓎡𓀀 official <> façade [[Bau]] 官方
 
+[[𓊋]] 𓏏 𓏮 𓀀 curator (magistrate, official, councillor) vs kurier kurios [[slave]]
+
 ```
 𓁷 𓂋 𓇯 𓁶 𓏤		master (of a servant)	Oberfürst
 𓄔 𓀞		servant	'earvant?
