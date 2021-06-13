@@ -4,7 +4,7 @@
 
 [[ambi]]gō go/drive around
 
-state servants (officials) are to be distinguished from house servants ([[slaves]])
+state servants (officials) are to be distinguished from house servants ([[slave]]s)
 
 ```
 𓁷 𓂋 𓇯 𓁶 𓏤		master (of a servant)	Oberfürst
