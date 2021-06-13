@@ -29,7 +29,7 @@ Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult quarters (mountain people, f
 Kurd 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
 Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤  
 Partisan 𓈘 𓈇 𓏲 𓀀 𓏥 𓁐
-Pack 𓅡𓎡𓀀  מִשְׁפָּחָה‎ (mish)[mesa]pakhá 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱ [household](family)
+Pack 𓅡𓎡𓀀  מִשְׁפָּחָה‎ [mish](mesa)pakhá 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱ [household](family)
 Spacken  שִׁפְחָה‎ (shifkhá, “female slave”)  Schiffer  
 Serb serf servus servant schreiber schrubber 
 Slavic slaves Σκλάβος Sklábos  
