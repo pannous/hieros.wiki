@@ -115,3 +115,5 @@ Proto-Germanic *bragną (“brain”), from Proto-Indo-European *mregʰnom (“s
 
 ts=c/q BAD orthography in [[Tocharian]] : unnecessarily alienates sister languages!  
 
+https://www.reddit.com/r/etymology/comments/nz5avj/today_i_learned_that_jubilee_and/?utm_source=share&utm_medium=ios_app&utm_name=iossmf
+
