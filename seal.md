@@ -2,6 +2,9 @@
 
 𓋴 𓍑 𓏏 𓅱 𓋩||seal| signature < Siegel signal  sign  
 𓋴 𓍑 𓄿 𓇋 𓇋 𓏏 𓋩||seal|szaiiith ⇔ Zeichen  
+𓋴 𓍑 𓄿 𓇋 𓇋 𓏏 𓋩||seal|certificate
+
+https://en.wikipedia.org/wiki/Ancient_Near_Eastern_seals_and_sealing_practices
 
 [[Stamp]] seals were prominent in the Halaf culture, in Anatolia and the Zagros mountains before descending into the southwest Ubaid, where they were transformed into cylinder seals  
 
