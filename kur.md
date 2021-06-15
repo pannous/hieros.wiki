@@ -61,8 +61,8 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓉬](𓉬) court/Kadi  
 [𓆣](𓆣) occur < 𓂻 gir, קָרָה‎ kará @Hindu < 𓐍𓊪𓂋𓂋𓆣 scarab 𓆫 scorpion, 𓆣 𓐍𓊪𓂋𓂋 scarab'en > happen  
 [𓆣](𓆣) krabbeln, graben, carve, grave > *h₂éryeti > arable  
-[𓊔](𓊔) carne 𓉓 খানা ⋍ food caro (“flesh”) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓇠 𓈒𓈒𓈒 𓈒 𓌽 gerste  
-[𓇤](𓇤) cairn [𓊎](𓊎) of grain 𓊘 grainery  
+[𓊔](𓊔) carne 𓉓 খানা ⋍ food caro (“flesh”) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓈒 𓇠 [[3]] 𓌽 gerste  
+[𓇤](𓇤) cairn [𓊎](𓊎) to [[secure]] grain in [[𓊘]] grainery  
 [𓇏](𓇏)  χώρα χωρίον ἀγρός Acker acre agro akura ⲕⲟⲓ scot? 𓐍𓏏[𓇏](𓇏)𓈅 𐀏𐁀  
 [𓆷](𓆷)𓈇𓏤 𐀀𐀒𐀫𐀸 a-ko-ro-we γεώργιον georgion ⲓⲟϩⲓⲭ  
 [𓐍](𓐍)𓂋𓉐 ⛼ kurgan/grave/churche  𒆠𒈤 : tomb karner charnel  

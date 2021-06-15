@@ -2,7 +2,7 @@
 c 	[[𓍿]]  
 D 	[[𓏏]]  Delle/Tell  
 δ 	[[𓂧]]  dast/cheiro  
-t       𓏏 Tell/Delle  
+t       𓏏 Tell/Delle/citadel [[𓊘]]  
 tz      𓏏 tits 𓏏𓏏[[𓂑]][[𓂒]] ••  
 th⇨s 	𓏏  
 tc⇨k   𓎟  
