@@ -4,8 +4,9 @@ Connecting [[Vinca]] [[Samara]] [[Sumerian]] [[Maykop]] … and [[Mehrgarh]]
 
 During the [[Ubaid]], Susa was on a corridor spreading **[[stamp]] [[seals]]** from Anatolia down to [[Jiroft]], before they arrived in Irak! It was an advanced city until the Uruk period when it was lagging behind the new Sumerian force.  
 
-It evolved the Tepe [[Gawra]] tradition of depicting the [master of animals](hero) into complex iconographic depictions of rituals
-![](blob:https://mega.nz/409614be-d002-49b4-84f6-fbf133396f7b)
+It evolved the Tepe [[Gawra]] tradition of depicting the [master of animals](hero) into complex iconographic depictions of rituals:  
+
+![](https://raw.githubusercontent.com/pannous/images/main/susa_stamp_seals.jpg)  
 
 Can we see the evolution from shamanic masters of snakes to priestly/kingly masters of bulls and lions to kingly/godly master of humans?
 
