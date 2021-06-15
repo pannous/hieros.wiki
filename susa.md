@@ -2,7 +2,11 @@ Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible
 
 Connecting [[Vinca]] [[Samara]] [[Sumerian]] [[Maykop]] … and [[Mehrgarh]]  
 
-During the [[Ubaid]], Susa was on a corridor spreading **stamp seals** from Anatolia down to [[Jiroft]], before they arrived in Irak! It was an advanced city until the Uruk period when it was lagging behind the new Sumerian force.  
+During the [[Ubaid]], Susa was on a corridor spreading **[[stamp]] [[seals]]** from Anatolia down to [[Jiroft]], before they arrived in Irak! It was an advanced city until the Uruk period when it was lagging behind the new Sumerian force.  
+
+It evolved the Tepe [[Gawra]] tradition of depicting the [master of animals](hero) into complex iconographic depictions of rituals
+![](https://mega.nz/file/aTA2xRLY#x-JG3K8VL5_Ci91M8vLrKof-cN8WB4uoiBYwExtrFxY)
+Can we see the evolution from shamanic masters of snakes to priestly/kingly masters of bulls and lions to kingly/godly master of humans?
 
 Home of different [Elamite scripts](https://en.wikipedia.org/wiki/Proto-Elamite#Proto-Elamite_script)  
 
