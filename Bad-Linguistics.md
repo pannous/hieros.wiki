@@ -2,7 +2,7 @@
 
 Opposite of [Good Linguistics](Good-Linguistics)  
 
-Bad Linguists speak of certainty and impossibilities, when in truth most etymology is a question of probability and plausibility. As with many Arabic words, etymology is often obscure.
+Bad Linguists speak of certainty and impossibilities, when in truth most etymology is a question of probability and plausibility. As with many Arabic words, etymology is often obscure, because in clusters with dozens or hundreds of related words it can be impossible to reconstruct the earliest original form(s).
 
 In general Linguists often have very strong opinions on very weak evidence which leads to lots of unneccessary toxidity and confident rejections of facts:  
 
