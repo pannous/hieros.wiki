@@ -1,5 +1,7 @@
 𐱃𐰢𐰍𐰀 s[tamga](https://en.wikipedia.org/wiki/Tamga)  
 
+https://en.wikipedia.org/wiki/Ancient_Near_Eastern_seals_and_sealing_practices
+
 Stamp [[seal]] were prominent in the Halaf culture, in Anatolia and the Zagros mountains before descending into the southwest Ubaid, where they were transformed into cylinder seals  
 
 [Heraldry](hero)  
