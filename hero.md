@@ -11,7 +11,7 @@
 
 [[𒄥]][[𒁲]] qur-di heroic acts  
 
-Syrian [[stamp]] [[seals]] developed into iconography of elaborate rituals during the late [[Ubaid]] and early [[Uruk]] period in [[Susa]]
+Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals during the late [[Ubaid]] and early [[Uruk]] period in [[Susa]]
 ![](https://raw.githubusercontent.com/pannous/images/main/susa_stamp_seals.jpg)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Blau_Monuments_Priest_King.jpg/170px-Blau_Monuments_Priest_King.jpg) Sumerian  
