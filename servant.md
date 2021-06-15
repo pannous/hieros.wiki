@@ -6,7 +6,7 @@ state servants (officials 𓅡𓎡𓀀 opificium opis [[opus]]) are to be distin
 
 satrap 𓈙 𓂋 𓇋 𓊅 𓂡 stop, trap  
 
-𓅡𓎡𓀀 official ⇔ [[𓊅]] façade [[Bau]] 官方  <>  [[𓏠]] ministers [[𓍊]] monks [[𓍛]]
+𓅡𓎡𓀀 official ⇔ [[𓊅]] façade [[Bau]] 官方  ⇔  [[𓏠]] ministers [[𓍊]] monks [[𓍛]]  
 
 [[𓊋]] 𓏏 𓏮 𓀀 curator (magistrate, official, councillor) vs kurier kurios [[slave]]  
 

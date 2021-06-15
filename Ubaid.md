@@ -26,6 +26,6 @@ Contrary to early narratives, the Ubaid 0 culture(s) seems to have developed mai
 * **Workshops**: distinguished work areas (pottery in Tell Shamali…)  
 * **Flail** [[𓋾]][[𓌅]] and crown [[𓋑]] on figurine king markers (only part NOT whitened ⇔ [[𓋔]])  
 * [[Swastika]] on Samarra bowls and Tell-i Bakun figurines  
-* copper sun disks as [amu](amun)lets in [[susa]]
+* copper sun disks as [amu](amun)lets in [[susa]]  
 
-![](https://github.com/pannous/images/blob/7a46f55fcdf50439dba0c4e91d12e7b9185b5ae1/IMG_2668.jpg)
+![](https://github.com/pannous/images/blob/7a46f55fcdf50439dba0c4e91d12e7b9185b5ae1/IMG_2668.jpg)  

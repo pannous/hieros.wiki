@@ -1,5 +1,5 @@
-Medical institutions, referred to as Houses of Life are known to have been established in ancient Egypt as early as 2200 BC
-[[𓋹]]𓉐 ? [[sane]] [[sankt]]
+Medical institutions, referred to as Houses of Life are known to have been established in ancient Egypt as early as 2200 BC  
+[[𓋹]]𓉐 ? [[sane]] [[sankt]]  
 [[𓋩]] [[𓉐]]||[[f]]ort|sanctuary [[guard]]  
 𓍿 𓈖 𓈖 𓏏 𓉐||sanctuary at Memphis  
 

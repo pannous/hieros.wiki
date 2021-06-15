@@ -8,7 +8,7 @@ It evolved the Tepe [[Gawra]] tradition of depicting the [master of animals](her
 
 ![](https://raw.githubusercontent.com/pannous/images/main/susa_stamp_seals.jpg)  
 
-Can we see the evolution from shamanic masters of snakes to priestly/kingly masters of bulls and lions to kingly/godly master of humans?
+Can we see the evolution from shamanic masters of snakes to priestly/kingly masters of bulls and lions to kingly/godly master of humans?  
 
 Home of different [Elamite scripts](https://en.wikipedia.org/wiki/Proto-Elamite#Proto-Elamite_script)  
 

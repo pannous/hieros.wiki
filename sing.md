@@ -22,11 +22,11 @@ sun < gün ⇔ गाणे gāṇe غنى‎ ḡanā ⇔ giana
 𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰  aussingen 🤍	read,recite  
 
 
-הללויה לעולם,
-Hallelujah la o lam (sing a song)
+הללויה לעולם,  
+Hallelujah la o lam (sing a song)  
 𐌻𐌹𐌿𐌸𐍉𐌽 Lieder Leider Leuter Lucifer? lávlut Laute loud  
 𐌻𐌹𐌿𐌸𐌰𐍂𐌴𐌹𐍃 Leiter Lead-Singer Läuterer Lazerus  
-лакха	ləqə lark lachen und singen [[CALL]] κελαηδώ kelaïdó quarrel choral choir          
+лакха	ləqə lark lachen und singen [[CALL]] κελαηδώ kelaïdó quarrel choral choir  
 Psalm  ψ[[έ]]λνω  [[Epsilon]] ≠ silence  
 ODEN: ἀείδω aeídō ᾄδω ā́idō  歌う うたう, utau  
 

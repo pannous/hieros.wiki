@@ -1,9 +1,9 @@
 𐱃𐰢𐰍𐰀 s[tamga](https://en.wikipedia.org/wiki/Tamga)  
 
-https://en.wikipedia.org/wiki/Ancient_Near_Eastern_seals_and_sealing_practices
+https://en.wikipedia.org/wiki/Ancient_Near_Eastern_seals_and_sealing_practices  
 
-Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals during the late [[Ubaid]] and early [[Uruk]] period in [[Susa]]
-![](https://raw.githubusercontent.com/pannous/images/main/susa_stamp_seals.jpg)
+Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals during the late [[Ubaid]] and early [[Uruk]] period in [[Susa]]  
+![](https://raw.githubusercontent.com/pannous/images/main/susa_stamp_seals.jpg)  
 
 Stamp [[seal]] were prominent in the Halaf culture, in Anatolia and the Zagros mountains before descending into the southwest Ubaid, where they were transformed into cylinder seals  
 

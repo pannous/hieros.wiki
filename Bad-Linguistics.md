@@ -2,7 +2,7 @@
 
 Opposite of [Good Linguistics](Good-Linguistics)  
 
-Bad Linguists speak of certainty and impossibilities, when in truth most etymology is a question of probability and plausibility. As with many Arabic words, etymology is often obscure, because in clusters with dozens or hundreds of related words it can be impossible to reconstruct the earliest original form(s).
+Bad Linguists speak of certainty and impossibilities, when in truth most etymology is a question of probability and plausibility. As with many Arabic words, etymology is often obscure, because in clusters with dozens or hundreds of related words it can be impossible to reconstruct the earliest original form(s).  
 
 In general Linguists often have very strong opinions on very weak evidence which leads to lots of unneccessary toxidity and confident rejections of facts:  
 
@@ -115,5 +115,5 @@ Proto-Germanic *bragną (“brain”), from Proto-Indo-European *mregʰnom (“s
 
 ts=c/q BAD orthography in [[Tocharian]] : unnecessarily alienates sister languages!  
 
-https://www.reddit.com/r/etymology/comments/nz5avj/today_i_learned_that_jubilee_and/?utm_source=share&utm_medium=ios_app&utm_name=iossmf
+https://www.reddit.com/r/etymology/comments/nz5avj/today_i_learned_that_jubilee_and/?utm_source=share&utm_medium=ios_app&utm_name=iossmf  
 

@@ -1,3 +1,3 @@
 [𓎘](𓎘)  
-sūrah scripture
-quran
+sūrah scripture  
+quran  

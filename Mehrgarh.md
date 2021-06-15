@@ -66,5 +66,5 @@ Speculative map could be wrong
 
 maybe [Aratta](https://en.wikipedia.org/wiki/Aratta) ⇔ [[Jiroft]] ?  
 
-Mehrgarh ≠ Mecca   The Quran refers to the city as Makkah in Surah Al Imran (3), verse 96,
-"Indeed the first House [of worship], established for mankind was that at Makkah..." – Quran 3:96
+Mehrgarh ≠ Mecca   The Quran refers to the city as Makkah in Surah Al Imran (3), verse 96,  
+"Indeed the first House [of worship], established for mankind was that at Makkah..." – Quran 3:96  

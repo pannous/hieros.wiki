@@ -1,6 +1,6 @@
 [Home](Home)  
 [PIE](PIE)  
-[Inventions](neolithic-Inventions)
+[Inventions](neolithic-Inventions)  
 [Kur](kur)  
 [Signs](Gardiner-signs)  
 [Keyboard](http://hieros.pannous.com/)  
