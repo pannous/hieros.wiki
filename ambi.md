@@ -1,5 +1,7 @@
 [mb](mb) [𓅱](𓅱)[𓅓](𓅓)  
 
+In South Arabic, the language in use in the southern portion of the Arabian Peninsula at the time of Muhammad, the b and m were interchangeable.
+
 [[𒉿]] P/B/W   ⇔ [MW](ambi) [[𒈨]][[𒑱]][[𒀀]]  
 𒉿 B < pi π : [[lip]]'/mouth!  
 
