@@ -10,6 +10,8 @@ First proto-writing in western Eurasia:
 
 [list of signs](http://www.prehistory.it/ftp/inventory/danube_script/danube_script_01.htm)  
 
+Interestingly much of this «infant civilisation» has been replaced some centuries later by their 70% technology-only-descendants from Varna, Yamna and Maykop as evidenced by their R1b genes, replacing much of the ancient G2 gene pool.  
+
 Only 2000 years later do symbols of equal complexity reappear [synchronously](Home) in Sumeria and Egypt, possibly transmitted through the [Maykop](Maykop) culture. Such a persistence in time and space of a tradition or idea Is Not Unusual in history. It is most likely that the system lived on on perishable materials and those bark/textile *receipts* were just never hammered into stone until 3000BC.  
 
 The only proto-writing symbols that are older than the Vinca symbols are  
@@ -20,6 +22,5 @@ The only proto-writing symbols that are older than the Vinca symbols are
 However these symbols, which may go back to pan-Russian shamanism and cave painting, are less sophisticated then the Vinca symbols.  
 True writing in [China](china) appears much later, about 1200BC, in a very advanced form, most likely via the [Andronovo](Andronovo) or [Oxus](Oxus)/BMAC cultures. See the [Anau seal](China) as a central piece of evidence.  
 
-Interestingly much of this «infant civilisation» has been replaced some centuries later by their technology-only-descendants from Varna, Yamna and Maykop as evidenced by their R1b genes, replacing much of the ancient G2 gene pool.  
 
 See [[Samara]] culture as an Asian intermediate!  
