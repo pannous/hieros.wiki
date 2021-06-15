@@ -10,7 +10,7 @@ First proto-writing in western Eurasia:
 
 [list of signs](http://www.prehistory.it/ftp/inventory/danube_script/danube_script_01.htm)  
 
-Interestingly much of this «infant civilisation» has been replaced some centuries later by their 70% technology-only-descendants from [[Varna]], [[Yamna]] and [[Maykop]] as evidenced by their R1b genes, replacing much of the ancient G2 gene pool.  
+Interestingly much of this «infant civilisation» has been replaced some centuries later by their 70% technology-only-descendants from [[Varna]], [[Yamnaya]] and [[Maykop]] as evidenced by their R1b genes, replacing much of the ancient G2 gene pool.  
 
 Only 2000 years later do symbols of equal complexity reappear [synchronously](Home) in Sumeria and Egypt, possibly transmitted through the [Maykop](Maykop) culture. Such a persistence in time and space of a tradition or idea Is Not Unusual in history. It is most likely that the system lived on on perishable materials and those bark/textile *receipts* were just never hammered into stone until 3000BC.  
 
