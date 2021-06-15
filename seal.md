@@ -6,6 +6,9 @@
 
 https://en.wikipedia.org/wiki/Ancient_Near_Eastern_seals_and_sealing_practices
 
+Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals during the late [[Ubaid]] and early [[Uruk]] period in [[Susa]]
+![](https://raw.githubusercontent.com/pannous/images/main/susa_stamp_seals.jpg)
+
 [[Stamp]] seals were prominent in the Halaf culture, in Anatolia and the Zagros mountains before descending into the southwest Ubaid, where they were transformed into cylinder seals  
 
 𓐍 𓏏 𓅓 𓇋 𓇋 𓏏 𓋩 𓉐||sealed chamber|guard ^^^ Court  
