@@ -1,5 +1,5 @@
 Tail 𓄢 𓄜 𓄛 < [[tear]] [[Track]] [[drag]]  
-Teil [[2]] [[dual]] entzwei
+Teil [[2]] [[dual]] entzwei 
 [𓊒](𓊒)  [[cut]] < geteilt? Hebrew: abdil  
 
 𓏏 tumulus թումբ tʿumb τύμβος tomb temple dome tepe 𓊵  
@@ -8,8 +8,12 @@ Teil [[2]] [[dual]] entzwei
 𓏏 [[Teil]][[ma]]  [[time]] to till  
 𓏏 Teiler => tall  
 𓏏 Teiler 𓌕 = 𒋾 TI 𒈧 تیر তীর tīr ⋍ 𓄝 tuer
-𓏏 teilen = tell tales 
+𓏏 teilen = tell tales 𐌲𐌰𐍄𐌴𐌹𐌷𐌰𐌽
 𓏏 Teller dish
+𓏏 𐌲𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽 geteilt [[Çatalhöyük]] çatal "fork" [[cut]]lery 
+𓏏𓏏 2 dvał 𓈋 dual duo dos 2 多 🌙 dale Tal valley
+𓈋 <> 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]]   
+
 
 ⇔ [[title]]?  
 
