@@ -1,6 +1,15 @@
+Tail 𓄢 𓄜 𓄛 < [[tear]] [[Track]] [[drag]]  
+
 [𓊒](𓊒)  [[cut]] < geteilt? Hebrew: abdil  
 
-Tail 𓄢 𓄜 𓄛 < [[tear]] [[Track]] [[drag]]  
+𓏏 tumulus թումբ tʿumb τύμβος tomb temple dome tepe 𓊵  
+𓏏 [[Teil]][[ma]]  [[time]] to till
+𓏏 [[Teil]][[ma]] τάμνω támnō tome 
+[[𓍸]] demi δemi σemi semi (halb) schnitt[𓍷](𓍷)  
+𓏏 Teiler => tall  
+𓏏 Teiler 𓌕 = 𒋾 TI 𒈧 تیر তীর tīr ⋍ 𓄝 tuer
+𓏏 teilen = tell tales 
+𓏏 Teller dish
 
 ⇔ [[title]]?  
 
@@ -11,11 +20,11 @@ Gothic
 𐌲𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽	gedaιlɕen	daιle	geteilt, teilen	distribute,divide,partition  
 𐌲𐌰𐍄𐌰𐌹𐍂𐌰𐌽	getaιren	taιre	√Troy=Tyre zerteilen	destroy,violate,ruin  
 𐌲𐌰𐍄𐌴𐌹𐌷𐌰𐌽	geteιḫen	teιḫe	gezeigen, teilen, tell <⋍⋍	show,shew,tell,report,preach  
-𐌲𐌰𐍄𐌹𐌻𐍉𐌽	getιlen	tιle	geteilen? ^	achieve,obtain  
+𐌲𐌰𐍄𐌹𐌻𐍉𐌽	getιlen	tιle	geteilen? erzielen ^	achieve,obtain  
 𐌳𐌰𐌹𐌻𐌾𐌰𐌽	daιlɕen	daιle	teilen++	divide,share,distribute  
 𐌳𐌹𐍃𐌳𐌰𐌹𐌻𐌾𐌰𐌽	desdaιlɕen	disdaιle	distill, teilen	divide,split up  
-𐍆𐍂𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽	fradaιlɕen	fradaιle	verteilen ++	distribute  
-𐌲𐌰𐌳𐌰𐌹𐌻𐌰	gedaιla	daιla	Geteiler! 🤍	partner  
+𐍆𐍂𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽	fradaιlɕen	prodaιle	verteilen ++	distribute  
+𐌲𐌰𐌳𐌰𐌹𐌻𐌰	gedaιla	daιla	Geteiler! 🤍	partner  'doll'
 𐌲𐌰𐌳𐌹𐌻𐌹𐌲𐌲𐍃	gedιlιngs	dιlιngs	Geteiling 🤍 ^^ 𐌲𐌰𐌳𐌰𐌹𐌻𐌰	relative,kinsman,cousin  
 𐌳𐌰𐌹𐌻𐌰	daιla	daιla	Teil…	participation,community,partnership  
 𐌳𐌰𐌹𐌻𐍃	daιls	daιls	Teils…	part,portion,share  
