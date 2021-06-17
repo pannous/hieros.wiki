@@ -1,11 +1,11 @@
 Tail 𓄢 𓄜 𓄛 < [[tear]] [[Track]] [[drag]]  
-
+Teil [[2]] [[dual]] entzwei
 [𓊒](𓊒)  [[cut]] < geteilt? Hebrew: abdil  
 
 𓏏 tumulus թումբ tʿumb τύμβος tomb temple dome tepe 𓊵  
-𓏏 [[Teil]][[ma]]  [[time]] to till
 𓏏 [[Teil]][[ma]] τάμνω támnō tome 
 [[𓍸]] demi δemi σemi semi (halb) schnitt[𓍷](𓍷)  
+𓏏 [[Teil]][[ma]]  [[time]] to till  
 𓏏 Teiler => tall  
 𓏏 Teiler 𓌕 = 𒋾 TI 𒈧 تیر তীর tīr ⋍ 𓄝 tuer
 𓏏 teilen = tell tales 
