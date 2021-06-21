@@ -1,11 +1,5 @@
 see [[susa]] Todo: restore from git!?!?  
 
-Unfortunately neither Elamaite nor Harappan/Indus script currently have unicode blocks.
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Puzur-Shushinak.jpg/240px-Puzur-Shushinak.jpg)
-
-Many Elamite signs are familiar from other systems:
-
-
 Elam /ˈiːləm/  
  Linear Elamite: ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ha-ta-m-ti.jpg/180px-Ha-ta-m-ti.jpg) Ha-ta-m-ti.jpg hatamti  
  Cuneiform Elamite: 𒁹[[𒄬]][[𒆷]][[𒁶]][[𒋾]] Hal-La-tam-ti haltamti  
@@ -16,6 +10,17 @@ Elam /ˈiːləm/
 
 𒇽[[𒉏]]𒈠𒆠 Lu Elama.ki : Le Elamite  
 𒇽𒂊𒆷𒈬𒌑 Lu Elamuu : Le Elamite  
+
+
+Unfortunately neither Elamaite nor Harappan/Indus script currently have unicode blocks.
+Many Elamite signs are familiar from other systems:  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Puzur-Shushinak.jpg/240px-Puzur-Shushinak.jpg)  
+zu ~ ZA	[[𐎕]] Zain [[𐎑]] ZU Śade [[𐏂]] SSA  [[𒍝]] ZA <> [[𒌉]]  
+R ~ 𓎫 ~ [[𓂋]]  
+Šu ~ 彡 shān  三 sān 巛 chuān 川, 巜 channel	 	
+NA ~ 𓈖𓈖 ~ 𐦊 ~ niér 二 [2](2) nahr  نهر nāru  
+k ~ क in one form
+
 
 New evidence shows that Elamite was continuously in use from proto elamite 3200 BC to Linear Elamite 1850 BC, until it was fully replaced with the cuneiform representation of elamite. It developed as a sister system with the Sumerian language from a common ancestry of counting tablets with select logograms.  
 
