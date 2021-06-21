@@ -5,8 +5,8 @@ Elam /ˈiːləm/
  Cuneiform Elamite: 𒁹[[𒄬]][[𒆷]][[𒁶]][[𒋾]] 𒁹-Hal-La-tam-ti haltamti  
  Sumerian: 𒉏 𒆠 elam  
  Akkadian: 𒉏𒈠𒆠 elamtu  
- Hebrew: עֵילָם‎ ʿēlām  
- Old Persian: 𐎢𐎺𐎩 hūja  
+ Hebrew: עֵילָם‎ ʿēlām  < gi'lam
+ Old Persian: [[𐎢]][[𐎺]][[𐎩]] hūja  
 
 𒇽[[𒉏]]𒈠𒆠 Lu Elama.ki : Le Elamite  
 𒇽𒂊𒆷𒈬𒌑 Lu Elamuu : Le Elamite  
