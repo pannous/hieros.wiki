@@ -1,5 +1,7 @@
 see [[susa]] Todo: restore from git!?!?  
 
+Unfortunately neither Elamaite nor Harappan/Indus script currently have unicode blocks.
+
 Elam /ˈiːləm/  
  Linear Elamite: ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ha-ta-m-ti.jpg/180px-Ha-ta-m-ti.jpg) Ha-ta-m-ti.jpg hatamti  
  Cuneiform Elamite: 𒁹𒄬𒆷𒁶𒋾 haltamti  
@@ -15,17 +17,49 @@ New evidence shows that Elamite was continuously in use from proto elamite 3200 
 
 The Elamite language is still not fully deciphered, but some words indicate the presence of wanderwords:  
 https://github.com/pannous/hieros/blob/master/dicts/swadesh/elamite.tsv  
-not	in-na  
-all	ku-ti-na  
-worm	*krmi-  
-fruit	bu-ur  
-woman	zana gyne/[[dame]]  
-man (adult male)	ru-h, RUH.MEŠ  
-[[man]] (human being)	ruh, LU.lg racker, lugal  
-here	a-ha  
-other	daae  
-you (singular)	ni, nu (anat)  
+[[not]]	in¬na  
+[[foot]]  ba-at, pa-at    [[𓃀]] [[𓂾]]
+[[fruit]] bu-ur  פיר <> Brut  
+[[mother]] am-ma   mama
+[[father]] at-ta, ad-da    vatta,dad
+worm    *krmi-  кирм! krumm wurm कीड़ा kīṛā 𐍅𐌰𐌿𐍂𐌼𐍃 Gewürms хорхой  
+snake   ši-in   šinak [[𓆑]]𓈖𓍿[[𓆙]] <> 𓋴𓃀𓈖𓂻 [[serpent]]   
+blood   sa-an   sangue 𓊃𓈖𓆑𓂐 𓏥 snám ख़ून xūn 血 xuèn goni    gene 
+horn    qa-as-su    κέραs qurs 𓄋 قرن=carn <> ossu,osteo  
+rope	šama [𓍿](𓍿) [[𓎀]] sīma@OEN ገመድ gämäd  σχοινί shoini  綱 ちな china 綱 つな tsuna <> Strang, Saum
+[[hair]]	še shair  
+nose    *šim- 𓋴𓈖𓂉𓀁 smell, sense
+[[woman]] zana зан san gyne [[dame]] 𓊃𓏏𓁐 zante  
+[[man]] ([[human]] being)	ruh, RUH.MEŠ  𐀪 ri LU.lg racker, lugal,  rag raġel رجل‎ rájul 
+[[man]] ([[human]] being)   <> Human race 𐀪 ri 人 ren 𓂋𓍿𓏏𓀀𓏥 Adam Ris
+here	a-ha   𓉻 𓂝 𓈐
+you (singular)	ni, nu (anat)  nǐ 你
 one	ki-ir ek erster  
-three	zí-ti third dritte  
-rope	šama  
-hair	še shair  
+three	zí-ti third dritte [[3]]
+stick   ngiš    [[𓌙]] TANg, NG, 𒄑 [[giš]]
+hand    [[ŠU]].MEŠ, kir-pi (hands)  手shǒu carpe [[2]] 
+mountain    el-pi   Alp(en)
+day     na-an   noon (ƒ) 
+name    hi-iš   heisse <> near r.m in Elamite!
+[[all]]	ku-ti-na  <> [𓎟](𓎟) = [[𒆗]] kall  [[𒌦]] kalam  
+other	daae   
+to see  siya-   seeye
+to kill     halba-  kill.ba
+to fight    bet bet ~ fight
+to cut  massi   messer
+to come     ši-in-nu    syn…
+to give     *tun-   don
+to tie  rabba  <> robe <> räuber = bandit  
+to count    tiri    tell
+to say  tu-ru tell
+
+Adjectives:  -ik, -uk, -ka, -ki, -h, -qa, -ha, -ya suffixes?  (40%)
+
+long    me-lu-uk    μεγάλος megalong?
+full    man-da-qa manch, mucho
+full    pu-  full,poly…
+old     qa-ra, ru-ru    gero
+good    ba-ha, ma-ri-ya bona, marry
+correct išturraka  <> straight, streck > rect !!
+near    kanna   [[con]]
+moon    itud   <> 𓇋𓆵𓇳 Iterate 𓇹 iaH 𓇋[[𓎛]]𓅆  <> 𓇋𓂝𓎛𓌇 united  𓀭 <> ⲁⲛⲁⲧⲟⲗⲏ anatole <> tide,Zeit <> [[𓎛]]!!
