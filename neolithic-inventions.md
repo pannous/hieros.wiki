@@ -120,6 +120,8 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 4700 BC **Irrigation** at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf  
 * 4500–3500 BC: **Lost-wax casting** in Israel or the Indus Valley  
 * 4400 BC: Fired **bricks** in China.  
+* 4th millennium specialized regional production centers:  
+![](https://github.com/pannous/images/blob/db16ccf590ec33eaf127a5d0bff680a3ea024cc5/IMG_2759.jpg)  
 * 4000 BC?: [silver](https://en.wikipedia.org/wiki/Silver#History) Carpatho-Balkan zone, 3600BC [Tepe Sialk](https://en.wikipedia.org/wiki/Tepe_Sialk)  
 * 4000 BC artificial **harbor**, [Limantepe](https://en.wikipedia.org/wiki/Limantepe) Izmir, Anatolia  
 * 4000 BC: Probable time period of the first diamond-mines in the world, in Southern India.  
