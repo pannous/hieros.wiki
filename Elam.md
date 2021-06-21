@@ -1,8 +1,8 @@
 see [[susa]] Todo: restore from git!?!?  
 
 Elam /ˈiːləm/  
- Linear Elamite: ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ha-ta-m-ti.jpg/180px-Ha-ta-m-ti.jpg) Ha-ta-m-ti.jpg hatamti  
- Cuneiform Elamite: 𒁹[[𒄬]][[𒆷]][[𒁶]][[𒋾]] Hal-La-tam-ti haltamti  
+ Linear Elamite: ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ha-ta-m-ti.jpg/180px-Ha-ta-m-ti.jpg) Hatamti  
+ Cuneiform Elamite: 𒁹[[𒄬]][[𒆷]][[𒁶]][[𒋾]] 𒁹-Hal-La-tam-ti haltamti  
  Sumerian: 𒉏 𒆠 elam  
  Akkadian: 𒉏𒈠𒆠 elamtu  
  Hebrew: עֵילָם‎ ʿēlām  
