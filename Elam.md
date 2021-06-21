@@ -15,21 +15,33 @@ Elam /ˈiːləm/
 Unfortunately neither Elamaite nor Harappan/Indus script currently have unicode blocks.
 Many Elamite signs are familiar from other systems:  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Puzur-Shushinak.jpg/240px-Puzur-Shushinak.jpg)  
+[[𒅤]][[𒊭]][[𒀭]][[𒈹]][[𒂞]] puzur𒀭šušinak  
+PU ~ Փ ~ ɸ ~ B ~ 𐊷𐎔 [[bi]][[part]] <> 𐀟? 𐙐? 
 zu ~ ZA	[[𐎕]] Zain [[𐎑]] ZU Śade [[𐏂]] SSA  [[𒍝]] ZA <> [[𒌉]] <> 𓊃   
 R ~ 𓎫 ~ [[𓂋]]  
-Šu ~ 彡 shān  三 sān 巛 chuān 川, 巜 channel	 	
+Šu ~ 彡 shān  三 sān 巛 chuān 川, 巜 channel 𐙦? <> [[sys]]  
 NA ~ 𓈖𓈖 ~ 𐦊 ~ niér 二 [2](2) nahr  نهر nāru  
 k ~ क ~ 𐌊K in one form:  
 ![](https://user-images.githubusercontent.com/516118/122801376-4e0f9880-d2c4-11eb-9003-0ac248eba5a9.png) 
 
+Only the letter shi seems like a mismatch wa? ~𐀷 ~𐘮? ~𓇯? pta?
 
-New evidence shows that Elamite was continuously in use from proto elamite 3200 BC to Linear Elamite 1850 BC, until it was fully replaced with the cuneiform representation of elamite. It developed as a sister system with the Sumerian language from a common ancestry of counting tablets with select logograms.  
+While the 'n' in Inshushinak does contain an [[𓈖]] (n), we suspect a more complicated reading, similar to [[EN]] [[𒂗]]  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Inshushinak_%28Linear_Elamite%29.jpg/140px-Inshushinak_%28Linear_Elamite%29.jpg)  
 
-The Elamite language is still not fully deciphered, but some words indicate the presence of wanderwords:  
-https://github.com/pannous/hieros/blob/master/dicts/swadesh/elamite.tsv  
-[[not]]	in¬na  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ha-ta-m-ti.jpg/180px-Ha-ta-m-ti.jpg)  
+The letters ta and ti in Ha-ta-m-ti seem about right given their similarity to [[θ]], [[𓊕]] and [[dual]]ity  
+One might be closer to t[[c]] though.
+
+The letter ha corresponds graphically, phonetically to [[𒄬]], even in its usage (and semantically?) in 𒁹[[𒄬]][[𒆷]][[𒁶]][[𒋾]] 𒁹-Hal-La-tam-ti •haltamti ~ Hatamti 
+Given the universal reading of [[kur]]-signs similar to [[𒆠]] ki, we suggest that Ha<Ka
+
+[New evidence](https://www.academia.edu/36567114/Linear_Elamite_writing) shows that Elamite was continuously in use from proto-elamite 3200 BC to Linear Elamite 1850 BC, until it was fully replaced with the cuneiform representation of elamite and finally disappeared around 300BC. It developed as a sister system with the Sumerian language from a common ancestry of counting tablets with select logograms.  
+
+The Elamite language is still not fully deciphered, but [some words](https://github.com/pannous/hieros/blob/master/dicts/swadesh/elamite.tsv) indicate the presence of [[wanderword]]s:  
+[[not]]	in¬na  [[𓂜]]  
 [[foot]]  ba-at, pa-at    [[𓃀]] [[𓂾]]
-[[fruit]] bu-ur  פיר <> Brut  
+[[fruit]] bu-ur  פיר  𓉐 𓂋 𓏏 𓏯 𓌾 𓏥  <> Brut
 [[mother]] am-ma   mama
 [[father]] at-ta, ad-da    vatta,dad
 worm    *krmi-  кирм! krumm wurm कीड़ा kīṛā 𐍅𐌰𐌿𐍂𐌼𐍃 Gewürms хорхой  
@@ -52,24 +64,27 @@ mountain    el-pi   Alp(en)
 day     na-an   noon (ƒ) 
 name    hi-iš   heisse <> near r.m in Elamite!
 [[all]]	ku-ti-na  <> [𓎟](𓎟) = [[𒆗]] kall  [[𒌦]] kalam  
-other	daae   
+other	'daae   <> [[dual]]  
 to see  siya-   seeye
 to kill     halba-  kill.ba
-to fight    bet bet ~ fight
-to cut  massi   messer
-to come     ši-in-nu    syn…
-to give     *tun-   don
-to tie  rabba  <> robe <> räuber = bandit  
-to count    tiri    tell
-to say  tu-ru tell
+to fight    bet ~ beat ~ fight, battle  
+to cut  massi   [[messer]]  
+to come     ši-in-nu    [[syn]]…
+to give     *tun-   [[don]]
+to tie  rabba  wrap rope <> räuber = bandit  
+to count    tiri      ᨕᨛᨄ терахь tælle tell <> dèr iter term  
+to say  tu-ru tell  
 
-Adjectives:  -ik, -uk, -ka, -ki, -h, -qa, -ha, -ya suffixes?  (40%)
+Adjectives:  -ik, -uk, -ka, -ki, -h, -qa, -ha, -ya suffixes?  (40%) -i[[que]]  
 
-long    me-lu-uk    μεγάλος megalong?
-full    man-da-qa manch, mucho
+long    me-lu-uk    μεγάλος megalong  [[𓄫 ]]?
+full    man-da-qa manch, mucho  [[µ]]ϫⲱⲕ! [[𓎔]]𓏛? ϫⲓⲛⲙⲟϩ?
 full    pu-  full,poly…
-old     qa-ra, ru-ru    gero
-good    ba-ha, ma-ri-ya bona, marry
+old     qa-ra, ru-ru    gero 𓎡𓎛𓎡𓎛𓀘
+good    ba-ha, ma-ri-ya bona, merry ≠ [[𓊹]],[[𓄤]]𓆑𓂋
 correct išturraka  <> straight, streck > rect !!
-near    kanna   [[con]]
+near    kanna   (𓏏)𓎡𓈖𓂻 [[con]]  𓐍𓂋  [[𓍚]]? 
 moon    itud   <> 𓇋𓆵𓇳 Iterate 𓇹 iaH 𓇋[[𓎛]]𓅆  <> 𓇋𓂝𓎛𓌇 united  𓀭 <> ⲁⲛⲁⲧⲟⲗⲏ anatole <> tide,Zeit <> [[𓎛]]!!
+
+Given that Egypt had [very strong ties](https://en.wikipedia.org/wiki/Egypt%E2%80%93Mesopotamia_relations) [with Elam](home) in the 4th millennium, it is unsurprising, that many of the above words are similar in both languages.
+
