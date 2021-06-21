@@ -139,6 +139,9 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)  
 * 2800 BC: copper [**mirror**](https://en.wikipedia.org/wiki/Keros-Syros_culture#/media/File:Frying_pan_080714.jpg) or earlier  
 
+Standardized specialized [[professions]] 
+
+
 These were inventions brought by the [Early European farmers](EEF) or developed synchronously  
 
 Final stage of Neolithic between proper copper age and bronze age: [Halaf](https://en.wikipedia.org/wiki/Halaf_culture) Hassuna Samarra Ubaid  
