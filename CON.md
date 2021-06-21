@@ -1,4 +1,4 @@
-CON megaroot represented as 𓎛𓈖𓂝 and [𓊃](𓊃) / [𓍿](𓍿) in Egyptian  
+CON megaroot represented as 𓎛𓈖𓂝 and [𓊃](𓊃) / [𓍿](𓍿) / [[𓍱]]  in Egyptian  
 
 todo: merge into 𓊃  
 
@@ -65,6 +65,10 @@ possible old rood:
 **carne** 𓂓𓄿𓏲𓏳𓏥 = [[𓊔]] (meet/meal/food) ⇔ [[𓊕]] my flesh:  
 𒆠𒂊𒉡 carne > care > heir 𓃛𓂝𓅱𓄯𓀀 ≠ 𓃹 hare  
 𒆠𒂊𒉡 carne > ke-e-nu kēnu kin Kind (true heir)  
+
+[[𓍿]] cym šama sīma@OEN [[𓍱]] ገመድ gämäd σχοινί shoini (rope) 
+[[𓍿]] [[syn]] 綱 ちな china [[con]] 綱 つな tsuna <> Strang, Saum (rope)
+[[𓎀]] thong 同 [tong](con)  
 
 
 and / or … with **you**  
