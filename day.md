@@ -12,6 +12,8 @@ di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐌳𐌰𐌲
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 …ra 日 ri ruz रोज़ roz रोज roj rays [[𓇶]] @ [[saRah]]  rana ⇔ run [[Rad]]  
 
 [[𒌓]] UTU ⋍ [[𐎏]] DHALta Δ D 𐤃 𓏏𓂧 D δ  
+[[𒌓]] UTU ⋍ [[𐎏]] DHA ضَوْء‎ ḍawʾ day-[[light]]  
+
 
 დღე-ღამე dɣe-ɣame  
 saRah jara[[ma]] ⇔ Jahr  
@@ -36,3 +38,4 @@ The n of døgn, din was (wrongfully) analyzed as plural and thus removed to day,
 𓏇 𓈖 𓇳||today|moin dray  
 
  ἡμέρᾱ hēmérā ⇔ schimmerndes Himmels[[Rad]]  
+

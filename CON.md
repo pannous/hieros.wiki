@@ -66,8 +66,8 @@ possible old rood:
 𒆠𒂊𒉡 carne > care > heir 𓃛𓂝𓅱𓄯𓀀 ≠ 𓃹 hare  
 𒆠𒂊𒉡 carne > ke-e-nu kēnu kin Kind (true heir)  
 
-[[𓍿]] cym šama sīma@OEN [[𓍱]] ገመድ gämäd σχοινί shoini (rope) 
-[[𓍿]] [[syn]] 綱 ちな china [[con]] 綱 つな tsuna <> Strang, Saum (rope)
+[[𓍿]] cym šama sīma@OEN [[𓍱]] ገመድ gämäd σχοινί shoini (rope)  
+[[𓍿]] [[syn]] 綱 ちな china [[con]] 綱 つな tsuna ⇔ Strang, Saum (rope)  
 [[𓎀]] thong 同 [tong](con)  
 
 

@@ -1,6 +1,9 @@
 [𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4  
 
-[[𒊓]]𒄴 (sa-aḫ) the god Saḫ SUN, •saⁿaḫ saʳaḫ identified with Šamaš:  
+S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad)  
+R ⵕ ⵔ Ra 𓇳 日  
+
+[[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ SUN, •saⁿaḫ saʳaḫ identified with Šamaš:  
 𒊓𒄠𒋢𒌝 śa-am-śu-um /śamśum/ Shamash sun  
 𒊓𒄠𒋢𒌝 Shamash 𒀭𒌓 𐤔𐤌𐤔 šmš ܫܡܫܐ‎ šemša שֶׁמֶשׁ‎ šemeš شمس‎ šams 𐣴𐣬𐣴 š'meš  
 
@@ -28,3 +31,5 @@ sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]
 阳	ßyang2 sun > 荫	ßyin4 [shade](shade)  
 伞	san3	shun sun : shade [3](3)  
 者       sir 者 sara士日  
+
+𓇳 circle ⇔ square [[𒌓]] 日 [[𒄴]]  

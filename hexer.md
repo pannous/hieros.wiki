@@ -22,3 +22,7 @@ PIE *H4eğ- ‘mener, guider’ (a well-established root)
 ⲣⲉϥϫⲉ ⲙⲧⲁⲩ 	 m. magician  
 ⲙⲉⲧⲣⲉϥϫⲉ ⲙⲧⲁⲩ 	 f. magic   maitresse?  
 
+[[𓋾]] •Druiker 𓎛 𓂓 𓄿 𓀁 𓏪 ⇔ Druids  
+
+[Hexer](hero) hatten Hakennasen:  
+![](https://raw.githubusercontent.com/pannous/images/main/susa_stamp_seals.jpg)  

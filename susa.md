@@ -1,8 +1,8 @@
 Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible  
 
-Susa known as Royal City
+Susa known as Royal City  
 
-Susa inhabited from as far back as the 8th millenium BC, became important after the 6th.
+Susa inhabited from as far back as the 8th millenium BC, became important after the 6th.  
 
 Connecting [[Vinca]] [[Samara]] [[Sumerian]] [[Ubaid]] [[Eridu]] [[Uruk]] [[Maykop]] … and [[Mehrgarh]]  
 
@@ -14,30 +14,30 @@ It evolved the Tepe [[Gawra]] tradition of depicting the [master of animals](her
 
 Can we see the evolution from shamanic masters of snakes to priestly/kingly masters of bulls and lions to kingly/godly master of humans?  
 
-[Tamer of beasts](hero) motive also on bulae:
+[Tamer of beasts](hero) motive also on bulae:  
 
 Home of different [Elamite scripts](https://en.wikipedia.org/wiki/Proto-Elamite#Proto-Elamite_script)  
 
 Tomb of prophet [Dan](don)iel in Susa, vision of a **Ram** and Goat (see [[Elam]] and [[Goth]]).  
-Most famous palace: Apa[Dana](don)
+Most famous palace: Apa[Dana](don)  
 
-Susa was conquered and subsequently fortified at the end of the [[Ubaid]]. Apadana district surrounded with 7m thick walls between 4200 and 3900 BC.
+Susa was conquered and subsequently fortified at the end of the [[Ubaid]]. Apadana district surrounded with 7m thick walls between 4200 and 3900 BC.  
 
-Uruk cylinder seals adopted through selective assimilation
+Uruk cylinder seals adopted through selective assimilation  
 
-Ceramics industry flourished when in the rest of the Ubaid horizon painted wares became out of fashion and replaced by (war-economy) functional dull pottery. cups, dishes, jars, 𓎡 goblet with a single handle 3k BC .
+Ceramics industry flourished when in the rest of the Ubaid horizon painted wares became out of fashion and replaced by (war-economy) functional dull pottery. cups, dishes, jars, 𓎡 goblet with a single handle 3k BC .  
 
-Susa is situated in Khuzestan, one of the hottest parts of Iran, if not the world.
-Rivers EuLaeus[[𓃬]], KarKeh=Choaspes[[𓃗]]𓆭, Karun and Dez
-EuLaeus also known as Ulai[[𓃭]] and Dez.
+Susa is situated in Khuzestan, one of the hottest parts of Iran, if not the world.  
+Rivers EuLaeus[[𓃬]], KarKeh=Choaspes[[𓃗]]𓆭, Karun and Dez  
+EuLaeus also known as Ulai[[𓃭]] and Dez.  
 
 Note the four [[river]]s with feline names:  
-[[𓃬]] Tiger Tigris Hiddekel
-[[𓃮]] LeoPard EuPhrates
-[[𓃭]] Lion EuLaeus 
+[[𓃬]] Tiger Tigris Hiddekel  
+[[𓃮]] LeoPard EuPhrates  
+[[𓃭]] Lion EuLaeus  
 Missing: 1. Pison Panther? 2. Gihon Karun GePard cheetah? 𓎼𓂋 shikâr شكار ⇔ Schirkan™ Cats  
 
-Susa was important center of the Medes empire. 
+Susa was important center of the Medes empire.  
 
 [[Elam]]  
 Sumerian: 𒉏𒈠𒆠 NIM.MA ki (•Niram/Neilama/•NagarLam) ⇔ [[𓆛‎]] namak נוּנָא 𒈾🐟🐠🐡  
@@ -51,44 +51,44 @@ Sassanid Empire 224–651 𐭠𐭩𐭥𐭠𐭭𐭱𐭲𐭥𐭩 [Ērān](iran)[sh
 
 The [Lurs](https://en.wikipedia.org/wiki/Lurs) are most closely related to [[Kurd]]s and ancient elamites  
 
-Daniel <> Lion reverse
+Daniel ⇔ Lion reverse  
 
-Important Gods:
-Father Adad: weather
-Nusku: light and fire
-Enki: crafts
-Šala: rain
-Šamaš: sun
-Humban: heaven and cedars <> Humbaba <> Enlil  husband of
-Pinikir/Pinengir: love, sex and protection (Venus), also worshiped by Hurrian and Hittites!
-Pinikir: kikki gilira, "mistress of heaven." (Humban), astral warrior deity (Phoenike), similar to Ishtar.
+Important Gods:  
+Father Adad: weather  
+Nusku: light and fire ⇔ [[𒀯]][[𒉢]] NUr:light 𒀭[[𒂟]]⇔ 𒃸 ≠ [[𒁔]] bright  
+Enki: crafts  
+Šala: rain  
+Šamaš: sun  
+Humban: heaven and cedars ⇔ Humbaba ⇔ Enlil  husband of  
+Pinikir/Pinengir: love, sex and protection (Venus), also worshiped by Hurrian and Hittites!  
+Pinikir: kikki gilira, "mistress of heaven." (Humban), astral warrior deity (Phoenike), similar to Ishtar.  
 
-local gods:
+local gods:  
 ![](https://upload.wikimedia.org/wikipedia/commons/f/f8/Inshushinak_%28Linear_Elamite%29.jpg)  
-InŠušinak: Lord of Susa 𒀭 𒈹 𒂞 𒆠 (Ana-Muš-Eren-iKi) rišar napappair, "greatest of gods" <> NinUrta
-InŠuši[nak](nik): [[𓂺]] fertility god
-Napiriša: earth (consort:)
-Kiriša: mother mistress
-Hutran: war
-Simut: guardian over Elam (Semit? Smith?) Samut (“Son of Mut”) Egyptian Second Prophet of Amun 
-Eight Deities of Food(rations): Nap-ratep
+InŠušinak: Lord of Susa 𒀭 𒈹 𒂞 𒆠 (Ana-Muš-Eren-iKi) rišar napappair, "greatest of gods" ⇔ NinUrta  
+InŠuši[nak](nik): [[𓂺]] fertility god  
+Napiriša: earth (consort:)  
+Kiriša: mother mistress  
+Hutran: war  
+Simut: guardian over Elam (Semit? Smith?) Samut (“Son of Mut”) Egyptian Second Prophet of Amun  
+Eight Deities of Food(rations): Nap-ratep  
 
-Awan Dynasty 2340 BC +- 100y.
+Awan Dynasty 2340 BC +- 100y.  
 
-defeated by Gutians
+defeated by Gutians  
 
-Šimaški (sun) dynasty ~-2000BC
-Sukkalmah "Grand Regent" vassal dynasty (of Akkadians) ~-1500BC <> Hiksos
-Military clashes with Babylonia (of cause)
+Šimaški (sun) dynasty ⋍-2000BC  
+Sukkalmah "Grand Regent" vassal dynasty (of Akkadians) ⋍-1500BC ⇔ Hiksos  
+Military clashes with Babylonia (of cause)  
 
-Kidinuid dynasty 1500-1210 BC regainded independence after collapse of Old Babylonian Empire.
+Kidinuid dynasty 1500-1210 BC regainded independence after collapse of Old Babylonian Empire.  
 
-Šutrukid dynasty: Unified kingdom of Elam blossomed  Šutruk-Nahhunte II one of most powerful figures in his time
-Married daugter of Kassite and Babylonian king
-Military campaigns into Babylonia, capturing 700 cities, plundered capital Babylon
-capturing Marduk statue and Hammurabi Code stele and Victory stele (made ~2222BC)
-Babylonia came under Elamite rule
-Much building: baked brick temple
+Šutrukid dynasty: Unified kingdom of Elam blossomed  Šutruk-Nahhunte II one of most powerful figures in his time  
+Married daugter of Kassite and Babylonian king  
+Military campaigns into Babylonia, capturing 700 cities, plundered capital Babylon  
+capturing Marduk statue and Hammurabi Code stele and Victory stele (made ⋍2222BC)  
+Babylonia came under Elamite rule  
+Much building: baked brick temple  
 
-Nebuchadnezzar I defeated Elam, starting Dark Age
+Nebuchadnezzar I defeated Elam, starting Dark Age  
 

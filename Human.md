@@ -8,7 +8,7 @@ Adam Ris 𐀪 (Linear B) 𓅚 𓇋 𓇋 𓏏 <
 Ritter  𓂋  𓍿  𓏏  𓀀  𓏥  Erectus  
 Recke = Warrior +++  
 Rekka@Edda (hero)  
-ru-h, RUH.MEŠ @ [[Elam]] <> 𒇽𒀸 LÚ-as
+ru-h, RUH.MEŠ @ [[Elam]] ⇔ 𒇽𒀸 LÚ-as  
 Rassana@Etruskan ⇔ Ross 🐎  
 rag raġel رجل‎ rájul rmṯ @ Semitic!!  
 

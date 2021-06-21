@@ -1,5 +1,7 @@
 𓊡𓏲 [wind ](vent)  
 
+𓊡[[𓅱]] [[𒅎]] IM  
+
 𓈎 𓄿 𓃀 𓍢 𓍢 𓍢|Kurven|windings  
 𓈎 𓂋 𓊡 storm, storm-cloud|  KUR@Akkad coort@LAT cort>cloud  
 

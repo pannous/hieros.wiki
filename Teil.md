@@ -1,18 +1,18 @@
 Tail 𓄢 𓄜 𓄛 < [[tear]] [[Track]] [[drag]]  
-Teil [[2]] [[dual]] entzwei 
+Teil [[2]] [[dual]] entzwei  
 [𓊒](𓊒)  [[cut]] < geteilt? Hebrew: abdil  
 
 𓏏 tumulus թումբ tʿumb τύμβος tomb temple dome tepe 𓊵  
-𓏏 [[Teil]][[ma]] τάμνω támnō tome 
+𓏏 [[Teil]][[ma]] τάμνω támnō tome  
 [[𓍸]] demi δemi σemi semi (halb) schnitt[𓍷](𓍷)  
 𓏏 [[Teil]][[ma]]  [[time]] to till  
 𓏏 Teiler => tall  
-𓏏 Teiler 𓌕 = 𒋾 TI 𒈧 تیر তীর tīr ⋍ 𓄝 tuer
-𓏏 teilen = tell tales 𐌲𐌰𐍄𐌴𐌹𐌷𐌰𐌽
-𓏏 Teller dish
-𓏏 𐌲𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽 geteilt [[Çatalhöyük]] çatal "fork" [[cut]]lery 
-𓏏𓏏 2 dvał 𓈋 dual duo dos 2 多 🌙 dale Tal valley
-𓈋 <> 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]]   
+𓏏 Teiler 𓌕 = 𒋾 TI 𒈧 تیر তীর tīr ⋍ 𓄝 tuer  
+𓏏 teilen = tell tales 𐌲𐌰𐍄𐌴𐌹𐌷𐌰𐌽  
+𓏏 Teller dish  
+𓏏 𐌲𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽 geteilt [[Çatalhöyük]] çatal "fork" [[cut]]lery  
+𓏏𓏏 2 dvał 𓈋 dual duo dos 2 多 🌙 dale Tal valley  
+𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]]  
 
 
 ⇔ [[title]]?  
@@ -28,7 +28,7 @@ Gothic
 𐌳𐌰𐌹𐌻𐌾𐌰𐌽	daιlɕen	daιle	teilen++	divide,share,distribute  
 𐌳𐌹𐍃𐌳𐌰𐌹𐌻𐌾𐌰𐌽	desdaιlɕen	disdaιle	distill, teilen	divide,split up  
 𐍆𐍂𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽	fradaιlɕen	prodaιle	verteilen ++	distribute  
-𐌲𐌰𐌳𐌰𐌹𐌻𐌰	gedaιla	daιla	Geteiler! 🤍	partner  'doll'
+𐌲𐌰𐌳𐌰𐌹𐌻𐌰	gedaιla	daιla	Geteiler! 🤍	partner  'doll'  
 𐌲𐌰𐌳𐌹𐌻𐌹𐌲𐌲𐍃	gedιlιngs	dιlιngs	Geteiling 🤍 ^^ 𐌲𐌰𐌳𐌰𐌹𐌻𐌰	relative,kinsman,cousin  
 𐌳𐌰𐌹𐌻𐌰	daιla	daιla	Teil…	participation,community,partnership  
 𐌳𐌰𐌹𐌻𐍃	daιls	daιls	Teils…	part,portion,share  
