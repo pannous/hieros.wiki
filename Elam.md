@@ -15,11 +15,12 @@ Elam /ˈiːləm/
 Unfortunately neither Elamaite nor Harappan/Indus script currently have unicode blocks.
 Many Elamite signs are familiar from other systems:  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Puzur-Shushinak.jpg/240px-Puzur-Shushinak.jpg)  
-zu ~ ZA	[[𐎕]] Zain [[𐎑]] ZU Śade [[𐏂]] SSA  [[𒍝]] ZA <> [[𒌉]]  
+zu ~ ZA	[[𐎕]] Zain [[𐎑]] ZU Śade [[𐏂]] SSA  [[𒍝]] ZA <> [[𒌉]] <> 𓊃   
 R ~ 𓎫 ~ [[𓂋]]  
 Šu ~ 彡 shān  三 sān 巛 chuān 川, 巜 channel	 	
 NA ~ 𓈖𓈖 ~ 𐦊 ~ niér 二 [2](2) nahr  نهر nāru  
-k ~ क in one form
+k ~ क ~ 𐌊K in one form:  
+![](https://user-images.githubusercontent.com/516118/122801376-4e0f9880-d2c4-11eb-9003-0ac248eba5a9.png) 
 
 
 New evidence shows that Elamite was continuously in use from proto elamite 3200 BC to Linear Elamite 1850 BC, until it was fully replaced with the cuneiform representation of elamite. It developed as a sister system with the Sumerian language from a common ancestry of counting tablets with select logograms.  
