@@ -2,6 +2,10 @@
 
 In South Arabic, the language in use in the southern portion of the Arabian Peninsula at the time of Muhammad, the b and m were interchangeable.  
 
+45	fish	𓂋 𓅓 𓆛 𓂻		fish  	rhimba  ри́ба ríba @ river  (𓅓 ambi)  
+45	fish	𓂋 𓅓 𓆛 𓂻		fish  	yiram > arrain @ Rhein  
+
+
 [[𒉿]] P/B/W   ⇔ [MW](ambi) [[𒈨]][[𒑱]][[𒀀]]  
 𒉿 B < pi π : [[lip]]'/mouth!  
 

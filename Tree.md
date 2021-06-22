@@ -1,8 +1,9 @@
 [[𒄑]][[𒂞]] GIŠ EREN ⋍  
 𓆭 abre arbra  
 
+
 [[𓍲]] 𓈖	ⲧⲱⲛ,tṛ́ṇa,χλόη,turn,trenn,tṇṛ́a,tundra,thunder,tornado,Taur > thalassa स्तन stana𓏏𓏏,ocean,don,zank,χειμ,σχοιν,σεισμ, sinew  
-𓍲 𓈖 𓆭   δένδρον déndron : tree [[symmetry]]  
+𓍲 𓈖 𓆭   δένδρον déndron : tree [[symmetry]]  !  
 𓍲 𓈖 𓆭	tree(n)  *dréwom δροόν droón strong, stramm Stamm  [[dura]]m 𒋫𒀀𒊒 tāru दारु dā́ru “wood” द्रु drú “tree  
 
 persian R1b branch 𐬛𐬁𐬎𐬭𐬎‎ dāuru  𐎭𐎠𐎽𐎢𐎺 d-a-ru-u-v /dāruv/ دار‎ (dår دو‎ (do) δʾr  
@@ -18,3 +19,23 @@ dȇrvo tree (as plant) wood, twig, trunk Synonyms: *xvojь, *xujь Alternative  
 𓍲 𓈖 𓆓 𓏏 𓆭||Nile acacia tree|  δένδρον déndron “tree" ⇔ denture dendritic  
 𓍲 𓈖 𓂧 𓏏 𓆭||Nile acacia tree| Zander  
 𓍘 𓀼 𓆱||Cinnamon, a tree, (and its) spice ?|  
+
+
+1. Egge ዕፅ ʿəṣ́ 𒄑 iṣu 𐎓𐎕 ʿṣ [[Esche]] עֵץ‎ 'etz < agaç  
+2. ニ ni 0.1.2 =>  
+2. ニ bi > birch 𐌱𐌰𐌲𐌼𐍃 bagms Baum pemë plum pa'm palm bishiyā̀ Busch bush पेड़ peṛ pear ⇔ [[fruit]] peach persea tree  
+3 tree three terek@[[track]] (Tatar!) дирахт درخت‎ daraxt > रूख rūkh, Rute  
+
+from locative:  
+Syria:  شْيَرَة‎ šyara  
+Persia: persea ⇔ palm plum  
+Iran/Elam:  אילנא‎ īlānā ?  
+Siberia: silva®  
+Akkadia: acacia @ academy (grove of trees) agaç (Turk!) गच्छ gaccha ଗଛ gôchô 𒄑 GIŠ  
+Kur 𓊖 ծառ caṙ [[3]]  
+Sagar [[𓊖]] : شجرة‎ šagara  
+
+Mongolian: мод mod > wood 木的  
+
+
+אילנא‎ ’īlānā’ @ Iran Liane  

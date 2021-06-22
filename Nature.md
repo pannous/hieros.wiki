@@ -20,3 +20,6 @@
 Vultures feature _very_ prominently in the iconography of Gobekli Tepe, Çatalhöyük and Jericho.  
 
 [[Neolithic]] cult of exhumation! Let Mother Nature eat the flesh of ancestors.  
+
+𓈖𓉔𓏏𓆭		(sycamore) tree 	ニ ni nahtree@nature  чинар çinar چنار‎ čenâr ճանդարի čandari “plane tree” ⇔ canada  
+πλάτανος plátanos ⇔ platt Blatt plant  

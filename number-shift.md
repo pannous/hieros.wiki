@@ -23,6 +23,8 @@ versus
 0|zero|eyen 00 |Ein,ek|1  
 0|none|mono|one|1  
 1|ein|?|shin|2  
+1|erst|𒄑 iṣu|Baum|2  
+2|ni|ニ|tree|3  
 2|teen||dreen|3  
 3|dritter||tetra|4  
 4|quat||quint|5  

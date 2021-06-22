@@ -59,6 +59,8 @@ Nimrod NinUrta Miss-Urthe Artemis NINDA2 nazareth Nazarener 𓈖 𓍇 𓏌 𓅱 
 
 Manager @ Manege > [[Menes]] [[Min]] ? [[Pan]] [pioneers](PIE)? Achaemenian  
 
+dompteur tamer domesticator/crator/crates dominator trainer  
+
 Castor & Pollox?  
 
 Apollon Ἀπόλλων Ἀπόλλωνος Ἀπέλλων Ἀπείλων Ἄπλουν older name Paean [[Pan]] 𐀟𐁊?  
@@ -75,6 +77,9 @@ Aplu, a god of plague!, in turn likely from Akkadian Aplu Enlil meaning simply "
 Potent Partner Pater पति > Buddha ?  
 
 Husband of [**Potnia** Theron](https://en.wikipedia.org/wiki/Potnia_Theron) ⇔ 𓅂 Artemis Tamer⇔ [[𓄛]] Tyrant despot!  
+
+Hippocrates "Horse-tamer" Kurator  
+
 
 [[𓎛]] 8 восьмой bos vox OX bos ⇔ 八 bā  
 𓎛 8  oсьмой  𓎛𓏠𓈖𓅱  Ashmunein الأشمونين‎‎ Ϣⲙⲟⲩⲛⲉⲓⲛ @ coptic  

@@ -192,7 +192,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 
 There was and still is significant confusing weather counting should start with 0 or 1.  
 𓈒𓏸[𓆇](𓆇)𓇳 solo 🌤 0 vs 1 🌘mono, 🌕single, 🌒lonely: being one vs having no-one  
-Article: [[number shift]]  
+Article: [[number-shift]]  
 
 
 Extra:  
