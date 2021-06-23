@@ -2,6 +2,9 @@ Most important culture linking [Vinca](Vinca), [Varna](Varna), [Uruk](Uruk), [Su
 In between the caucasian hunter gatherers CHG - EHG cline and the CHG - AF (Anatolian farmer) cline. Much mixing after 6500 BC early Volga **ceramic** (northern EHG beyond the steppe/forest border stay pure).  
 CHG or rather Iranian **Farmers and Breeders** crossed the Caucasus around 6000 BC, forming the [Shulaveri-Shomu_culture](https://en.wikipedia.org/wiki/Shulaveri-Shomu_culture#Background)  
 
+“Sioni” has become synonymous for the Chalcolithic period in the Transcaucasus and has come to represent a chronological indicator within the region. The caucasus was a mosaic of very different traditions: Godedzor represented pastoralist transhumance herding sheep and cattle, while neighboring lake Urmia and Lailatepe had [[Ubaid]] architecture and tools. Only the technique of chaff tempered pottery is shared. (Godedzor has no traces of metallurgy production till the bronze age and very few traces of consumption) 
+
+At the end of the fifth millennium, the old iranian tradition of pastoralist goat/sheep herders gained new momentum and abruptly took over many old agricultural settlements. 40% bovine bones, many show signs of labor: invention of the ox [[sledge]]/cart? {Chataigner:Godedzor...} 
 
 Radical **cultural** wave [[Volga]] 4850 BC (Samara II) - 4500 BC adopting copper from Sredni Stog / Balkans:  
 **Khvalynsk** biggest grave of the millennium, most **copper**, cattle sheep goats horses. very similar genetically (Q1a2 R1a1 R1b1a2 richest family, 77% male centered solidarity) to previous and later [[Yamnaya]] (however not identical; exact origin not yet found: probably around sea of Azov)  
