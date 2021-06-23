@@ -16,6 +16,8 @@ Extremely expansionist: four female(!?) related individuals 4000 km apart ([[Afa
 On the other hand individuals in nearby kurgans were not closely related.  
 Yamnaya surprisingly homogeneous compared to previous genetically wide Volga cline  
 
+Todo: how related is the Kura Araxas culture which [spread into the levante](https://en.wikipedia.org/wiki/Khirbet_Kerak)
+
 See [main](Home) article  
 
 https://en.wikipedia.org/wiki/Maykop_culture  
