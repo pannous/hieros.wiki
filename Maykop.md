@@ -1,8 +1,10 @@
 Most important culture linking [Vinca](Vinca), [Varna](Varna), [Uruk](Uruk), [Susa](Susa) and even the [Oxus](Oxus) civilization.  
 In between the caucasian hunter gatherers CHG - EHG cline and the CHG - AF (Anatolian farmer) cline. Much mixing after 6500 BC early Volga **ceramic** (northern EHG beyond the steppe/forest border stay pure).  
-CHG or rather [[Hassuna]] / [[Halaf]] / [[Iran]]ian **Farmers and Breeders** crossed the Caucasus around 6000 BC, forming the [Shulaveri-Shomu_culture](https://en.wikipedia.org/wiki/Shulaveri-Shomu_culture#Background)  
+CHG or rather [[Hassuna]] / [[Halaf]] / [[Iran]]ian **Farmers and Breeders** crossed the Caucasus around 6000 BC, forming the [Shulaveri-Shomu_culture](https://en.wikipedia.org/wiki/Shulaveri-Shomu_culture#Background).
 
 “Sioni” has become synonymous for the Chalcolithic period in the Transcaucasus and has come to represent a chronological indicator within the region. The caucasus was a mosaic of very different traditions: Godedzor represented pastoralist transhumance herding sheep and cattle, while neighboring lake Urmia and Lailatepe had [[Ubaid]] architecture and tools. Only the technique of chaff tempered pottery is shared. 
+
+ The archaeological investigation of Armenia shows clear traces of Indo-European presence at least from the end of the III millennium B.c. if not earlier [1](https://docplayer.net/108120425-The-mushki-problem-reconsidered.html)
 
 At the end of the fifth millennium, the old iranian tradition of pastoralist goat/sheep herders gained new momentum and abruptly took over many old agricultural settlements. 40% bovine bones, many show signs of labor: invention of the ox [[sledge]]/cart? {Chataigner:Godedzor...} Although archaeologically evasive, these mobile groups certainly played a significant role in the vastly expanding trade networks and in the [[secondary product revolution]], themselves being producers of milk, cheese, hides, wool and textiles. Unlike the northern iranian groups, the caucasian nomads (in Godedzor) show no traces of metallurgy production till the bronze age and very few traces of consumption (the latter probably because of the high value of imported copper tools). They traded for  caucasian wine, beer and cereals, as evidenced by handles on their jars.
 
