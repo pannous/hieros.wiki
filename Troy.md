@@ -1,2 +1,6 @@
 , the Troy VIIb 2 city was destroyed by fire, an event at least contemporary to that in Hattusas. The existence of a new pottery (Knobbed Ware) of north Balkanic origin29 in the destruction level
 [1](https://docplayer.net/108120425-The-mushki-problem-reconsidered.html)
+
+the Greek tradition regarded the Phrygians as a people who had migrated into Asia Minor at some period before or after the Trojan War30• 
+
+In western anatolia a new type of EIA pottery was discovered in great number which "is strikingly different from the preceding Late Bronze Age pottery"42. The number of the EIA sites here shows nearly a 50% increase of population compared with the LBA period
