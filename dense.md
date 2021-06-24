@@ -1,0 +1,1 @@
+𓂧 𓈖 𓋴 𓍖 𓊌 heavy, dense سنگین sangin < 𓊌 سنگ‎ (sang, “stone”)
