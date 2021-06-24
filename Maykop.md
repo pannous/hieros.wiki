@@ -4,10 +4,6 @@ CHG or rather [[Hassuna]] / [[Halaf]] / [[Iran]]ian **Farmers and Breeders** cro
 
 “Sioni” has become synonymous for the Chalcolithic period in the Transcaucasus and has come to represent a chronological indicator within the region. The caucasus was a mosaic of very different traditions: Godedzor represented pastoralist transhumance herding sheep and cattle, while neighboring lake Urmia and Lailatepe had [[Ubaid]] architecture and tools. Only the technique of chaff tempered pottery is shared. 
 
-Before the Kura-Araxes period, horse bones were not found in Transcaucasia. Later, beginning about 3300 BCE, they became widespread, with signs of domestication.
-
- The archaeological investigation of Armenia shows clear traces of Indo-European presence at least from the end of the III millennium B.c. if not earlier [1](https://docplayer.net/108120425-The-mushki-problem-reconsidered.html)
-
 At the end of the fifth millennium, the old iranian tradition of pastoralist goat/sheep herders gained new momentum and abruptly took over many old agricultural settlements. 40% bovine bones, many show signs of labor: invention of the ox [[sledge]]/cart? {Chataigner:Godedzor...} Although archaeologically evasive, these mobile groups certainly played a significant role in the vastly expanding trade networks and in the [[secondary product revolution]], themselves being producers of milk, cheese, hides, wool and textiles. Unlike the northern iranian groups, the caucasian nomads (in Godedzor) show no traces of metallurgy production till the bronze age and very few traces of consumption (the latter probably because of the high value of imported copper tools). They traded for  caucasian wine, beer and cereals, as evidenced by handles on their jars.
 
 Radical **cultural** wave [[Volga]] 4850 BC (Samara II) - 4500 BC adopting copper from Sredni Stog / Balkans:  
@@ -21,6 +17,11 @@ On the other hand individuals in nearby kurgans were not closely related.
 Yamnaya surprisingly homogeneous compared to previous genetically wide Volga cline  
 
 Todo: how related is the Kura Araxas culture which [spread into the levante](https://en.wikipedia.org/wiki/Khirbet_Kerak)
+
+At Arslantepe, Turkey, around 3000 BCE, there was widespread burning and destruction, after which Kura-Araxes pottery appeared in the area. Like their predecessors, they were quite late to Metallurgy: 
+In the earliest phase of the Kura–Araxes culture, metal was scarce. In comparison, the preceding Leilatepe culture's metalwork tradition was far more sophisticated.[21]
+
+Before the [Kura-Araxes](https://en.wikipedia.org/wiki/Kura%E2%80%93Araxes_culture) period, horse bones were not found in Transcaucasia. Later, beginning about 3300 BCE, they became widespread, with signs of domestication. The archaeological investigation of Armenia shows clear traces of Indo-European presence at least from the end of the III millennium B.c. if not earlier [1](https://docplayer.net/108120425-The-mushki-problem-reconsidered.html)
 
 See [main](Home) article  
 
