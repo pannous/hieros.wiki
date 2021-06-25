@@ -53,7 +53,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? medicine => 5000BC amputation France  
 * ? vat-fulls of porridge and stew, made from grain ground and processed on an almost industrial scale ⇨ [gobekli](https://www.nature.com/articles/d41586-021-01681-w)
 * gobekli 10,000 grinding stones and nearly 650 carved stone platters and vessels, some big enough to hold up to 200 litres of liquid
-* 14 ka Shubayqa **baked bread**  
+* 14 ka Shubayqa Jordan **baked bread**  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 13 ka: dentistry in italy (bitumen fillings) ⇨ 7000 BC in Baluchistan drill  
 * 12 ka: chert arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)? usage as **awls** and **drills**  
