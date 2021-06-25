@@ -6,7 +6,7 @@ Before the rise of the [Brotherhood of Copper Kings](home), the early farmers sp
 
 [[Inventions]] of the [[neolithic]] Following [[Paleolithic inventions]] (omitting the [[Mesolithic]])  
 
-some people ate starchy plants more than 100,000 years ago, roots and grains might have initialized the upper paleolithic.
+some people ate starchy plants more than 100,000 years ago.  Eating roots, tubers and grains might have initialized the upper paleolithic.
 humans have more copies of the gene that produces enzymes to digest starch than do any of our primate relatives. “Humans have up to 20 copies, and chimpanzees have 2,”
 
 Agricultural and Proto-Agricultural Eras  
