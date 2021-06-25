@@ -51,7 +51,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
 * ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
 * ? medicine => 5000BC amputation France  
-* ? vat-fulls of porridge and stew, made from grain ground and processed on an almost industrial scale ⇨ [gobekli](https://www.nature.com/articles/d41586-021-01681-w)
+* ? vat-fulls of **porridge** and **stew**, made from grain coarsely ground and processed on an almost industrial scale ⇨ [gobekli](https://www.nature.com/articles/d41586-021-01681-w)
 * gobekli 10,000 grinding stones and nearly 650 carved stone platters and vessels, some big enough to hold up to 200 litres of liquid
 * fire => hearth => oven brewery kiln furnace
 * 14 ka Shubayqa Jordan **baked bread**  
