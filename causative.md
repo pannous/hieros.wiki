@@ -55,6 +55,7 @@ frage⋍pregunta⋍pray⋍prege ⇨ s'prage = Sprache
 laufen ⇨ Schlaufe  
 leib/loaf/love ⇨ (bei)Schlafen  
 nobel, nob (gold) ⇨ snob  
+neige,neve ⇨ snow (Niesel)  
 alt, halten ⇨ salt [preserve]  
 lemon ⇨ salmon [harbor/preserve]  
 achor ⚓𓋹 ⇨ 𓋩 senk/sankt/sanct/saint  
@@ -91,8 +92,8 @@ acha (rule) ⇨ sachem
 acra? ⇨ sacra  
 guitar ⇨ sagittarius ƒ  
 
-𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  ([[causative/always [[reverse]])  
+𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
-ge-…  german prefix (Gesicht)  
-be-…  german prefix (Begriff)  
-[[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋𓄛  
+ge-…  german prefix (Gesicht, Gehör, Glaube)  
+be-…  german prefix (Begriff, believe)  
+[[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  
