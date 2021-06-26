@@ -3,7 +3,7 @@
 [𓆷](𓆷) #sA [𓇐](𓇐) #sm swamp [𓇏](𓇏) #sxt scot  
 [𓈉](𓈉) Shan 山 川 州 彡 三 san cenith 岑  
 [[𓍱]][[𓍶]][[𓍲]] Schnur ≠ [[𓍵]] maschen ma.ocean 𓋳 𑀫 ma  
-[[𒊬]] ŠAR  
+[[𒊺]] ŠE [[𒊬]] ŠAR  
 [[𒋁]] ŠEŠ2  
 
 ŠA | sign | meaning  

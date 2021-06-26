@@ -12,4 +12,4 @@ mashi@PER
 𓆙 ⋍ 𒈲 MUŠ •MARSH 𓆙 Mar@PERSIA @ [[𓄟]]  
 
 𒀀𒂵𒈬𒌝 a-ga-mu-um 𒀀𒂵𒄠 agammum “marsh/pond” 𒀂 agam : Aqua mess,Moor,morast,marsh  
-𒀀𒂵𒈬𒌝 a-ga-mu-um ⇔ مانداب‎ mândâb مرداب‎ mordâb (marsh)  
+𒀀𒂵𒈬𒌝 a-ga-mu-um ⇔ مانداب‎ mândâb مرداب‎ mordâb (marsh,Moor/marim)  <> 𓏠/𓏱/𓈗  
