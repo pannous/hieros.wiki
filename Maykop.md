@@ -9,6 +9,9 @@ At the end of the fifth millennium, the old iranian tradition of pastoralist goa
 Radical **cultural** wave [[Volga]] 4850 BC (Samara II) - 4500 BC adopting copper from Sredni Stog / Balkans:  
 **Khvalynsk** biggest grave of the millennium, most **copper**, cattle sheep goats horses. very similar genetically (Q1a2 R1a1 R1b1a2 richest family, 77% male centered solidarity) to previous and later [[Yamnaya]] (however not identical; exact origin not yet found: probably around sea of Azov)  
 
+the first identified presence of Caucasian genomic ancestry in steppe populations is through the Khvalynsk burials (2, 47) and that of steppe ancestry in the Caucasus is through Armenian Copper Age individuals (42). These admixture processes likely gave rise to the ancestry that later became typical of the
+370 Yamnaya pastoralists (7), whose IE language may have evolved under the influence of a Caucasian language, possibly from the Maykop culture (50, 55). This scenario is consistent with both the “Copper Age steppe” (4) and the “Caucasian” models for the origin of the Proto- Anatolian language (56).
+
 While [iranian](susa) and [[caucasian]] copper kings where closely related, the [[yamnaya]] where a notably different people, but culturally strongly influenced by [[varna]]/[[maykop]] elites:  
 ![](https://indo-european.eu/wp-content/uploads/2018/08/PCA-r1b-l51.png?x37279)  
 
