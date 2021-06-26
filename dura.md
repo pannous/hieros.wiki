@@ -1,5 +1,6 @@
-𒁕 𒀀 𒊑 da-a-ri dura ⇔ steady  
-[[𒁕]][[𒊑]][[𒀀]][[𒄠]] da-ri-a-am dauernd ⇔ [[𒅈]][[𒅗]] archae  
+dura < [[drag]] [[trage]] (hold firm, keep) > tage  
+[[𓊽]] 𓊽 𒁕 𒀀 𒊑 da-a-ri dura ⇔ [[steady]] [[𓆖]]   
+[[𓎝]] 𓎛 𓏜 [[𒁕]][[𒊑]][[𒀀]][[𒄠]] da-ri-a-am dauernd ⇔ [[𒅈]][[𒅗]] archae  
 [𓇳](𓇳)[𓇳](𓇳) duran churn [𓎛](𓎛) turn dawn drehen [𓎛](𓎛)dHR devas tion[𓄲](𓄲) 𓏏𓍃𓊃𓂻  
 𓊖 UR ⇔ 🕓 Uhr 𓊗 hour [𓇳](𓇳) jour  
 

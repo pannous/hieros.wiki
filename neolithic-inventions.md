@@ -1,11 +1,13 @@
-The dating of inventions is very tentative, a 'first' find might point to the general region, later broad adoption of an invention can be distant from its origin. Also there are often many stages of an invention, as becomes evident in the development of strings and ropes, which first occurred naturally and later were refined by thicker and thicker multi-plyed strings into proper cords. Interestingly hemp ropes reached China only 2800 BC!  
-A similar multi step development of clay vessels, fired clay and proper ceramics is much easier to trace because of the durability of clay objects.  
+The dating of inventions is very tentative, a 'first' find might point to the general region, later broad adoption of an invention can be distant from its origin. Also there are often many stages of an invention, as becomes evident in the development of strings and ropes, which first occurred naturally and later were refined by thicker and thicker multi-plyed strings into proper cords. Interestingly hemp ropes reached China only 2800 BC!   A similar multi step development of clay vessels, fired clay and proper ceramics is much easier to trace because of the durability of clay objects.  
 
 Before the rise of the [Brotherhood of Copper Kings](home), the early farmers spread their culture, technology and inventions within well connected networks, here dubbed International Farming Society, sometimes the Megaliths.  
 
 [[https://en.wikipedia.org/wiki/Timeline_of_historic_inventions]]  
 
 [[Inventions]] of the [[neolithic]] Following [[Paleolithic inventions]] (omitting the [[Mesolithic]])  
+
+some people ate starchy plants more than 100,000 years ago.  Eating roots, tubers and grains might have initialized the upper paleolithic.
+humans have more copies of the gene that produces enzymes to digest starch than do any of our primate relatives. “Humans have up to 20 copies, and chimpanzees have 2,” plants were popular among Neanderthals too. humans were cooking and eating carbs almost as soon as they could light fires.
 
 Agricultural and Proto-Agricultural Eras  
 
@@ -49,6 +51,11 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
 * ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
 * ? medicine => 5000BC amputation France  
+* food preservation and conservation Drying, smoking, fermenting, salting, pickling, etc. , adding honey (for sugar).
+* ? vat-fulls of **porridge** and **stew**, made from grain coarsely ground and processed on an almost industrial scale ⇨ [gobekli](https://www.nature.com/articles/d41586-021-01681-w)
+* gobekli 10,000 grinding stones and nearly 650 carved stone platters and vessels, some big enough to hold up to 200 litres of liquid
+* fire => hearth => oven brewery kiln furnace
+* 14 ka Shubayqa Jordan **baked bread**  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 13 ka: dentistry in italy (bitumen fillings) ⇨ 7000 BC in Baluchistan drill  
 * 12 ka: chert arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)? usage as **awls** and **drills**  

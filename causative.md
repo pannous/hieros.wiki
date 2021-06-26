@@ -16,7 +16,9 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  
 
 
+
 part ⇨ separate  
+peek ⇨ spectate, spy
 cut ⇨ sect…  
 elect ⇨ select  
 lune ⇨ selene,  
@@ -55,6 +57,7 @@ frage⋍pregunta⋍pray⋍prege ⇨ s'prage = Sprache
 laufen ⇨ Schlaufe  
 leib/loaf/love ⇨ (bei)Schlafen  
 nobel, nob (gold) ⇨ snob  
+neige,neve ⇨ snow (Niesel)  
 alt, halten ⇨ salt [preserve]  
 lemon ⇨ salmon [harbor/preserve]  
 achor ⚓𓋹 ⇨ 𓋩 senk/sankt/sanct/saint  
@@ -68,7 +71,7 @@ duce ⇨ seduce (dictum)
 pious ⇨ sapience  
 arg ⇨ Sarg (sarcophagus)  
 Tyre ⇨ satire  
-Spitze ⇨ Spaß  
+pike ⇨ Spitze ⇨ Spaß  
 Affe ⇨ safe  
 Kläph(dog) ⇨ scalp  
 calibrate ⇨ scale  
@@ -91,8 +94,10 @@ acha (rule) ⇨ sachem
 acra? ⇨ sacra  
 guitar ⇨ sagittarius ƒ  
 
-𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  ([[causative/always [[reverse]])  
+Some forms might have arisen through S>Š>H>° erosion
 
-ge-…  german prefix (Gesicht)  
-be-…  german prefix (Begriff)  
-[[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋𓄛  
+𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
+
+ge-…  german prefix (Gesicht, Gehör, Glaube)  
+be-…  german prefix (Begriff, believe)  
+[[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  

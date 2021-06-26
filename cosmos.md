@@ -37,7 +37,7 @@ Air 𓇯 vs Erde 𓇯𓏏
 𓏌𓏏𓇯𓁐 Nut(Air) Mother sky vs Mut(terr)𓅐 Mother earth  
 
 [[Mother]] [[Nature]] 𓈖𓏏𓂋𓏯𓅐  ⲛⲟϣⲉⲣ = vulture ⇔ nurture vs male andro 'nTr' [𓊹](𓊹)  
-Mother Gaia 𓈖𓏏𓂋𓏯𓅐   (Geier=vulture in German) see 'geo'  
+Mother Gaia 𓈖𓏏𓂋𓏯𓅐   (Geier=vulture in German) vs '[[geo]]' patrida gaian Vaterland!  
 Mother Earth «Mut»[𓇾](𓇾)  [𓅐](𓅐)𓏏𓁐 𓅓𓂠𓏏𓁐 [𓄟](𓄟)𓋴𓏏𓁒 Midgar ("Middle Guard")  
 Maat 𓅐𓋬𓊖  𓍝 Mata Matter Materie [𓍅](𓍅) Maß & Ordnung : Order 𓊖 ground [𓍅](𓍅)  
 nature  𓈖𓇑𓇑𓏏𓇳 an-terra = 𓈖𓏏𓊖 antur  𓏌𓏏𓇯𓀭  "Nut"+air  

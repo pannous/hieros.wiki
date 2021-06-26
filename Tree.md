@@ -1,3 +1,5 @@
+𓋴𓆭 GIŠ 𒄑 > 𓋴𓆭 ash Esche espe <> spear 
+
 [[𒄑]][[𒂞]] GIŠ EREN ⋍  
 𓆭 abre arbra  
 
