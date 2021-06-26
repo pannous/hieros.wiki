@@ -8,11 +8,24 @@
 𓍲 𓈖 𓆭   δένδρον déndron : tree [[symmetry]]  !  
 𓍲 𓈖 𓆭	tree(n)  *dréwom δροόν droón strong, stramm Stamm  [[dura]]m 𒋫𒀀𒊒 tāru दारु dā́ru “wood” द्रु drú “tree  
 
-persian R1b branch 𐬛𐬁𐬎𐬭𐬎‎ dāuru  𐎭𐎠𐎽𐎢𐎺 d-a-ru-u-v /dāruv/ دار‎ (dår دو‎ (do) δʾr  
-[[Tocharian]] or (“wood”), ārwa “firewood (sic)  
-տորգ (torg, “wooden framework  
+TR/DR persian R1b branch 
+𐬛𐬁𐬎𐬭𐬎‎ dāuru  𐎭𐎠𐎽𐎢𐎺 d-a-ru-u-v /dāruv/ دار‎ (dår دو‎ (do) δʾr  [[Tocharian]] or “wood” [[朵]] duo *doːlʔ “Hanging from a tree”
+տորգ torg, “wooden framework“ => [[door]]? [[dura]] (holz ist geduldig）
 dar̂va (“tar”) slavic  
 dȇrvo tree (as plant) wood, twig, trunk Synonyms: *xvojь, *xujь Alternative  *drъvo  
+truncate tree-cut *twerḱ- (“to cut”) σάρξ sárx   
+[[Turk]]? torque tear 
+
+Tree 𓂧 𓄿 𓃀 𓆳 [Traube](fruit) tropf trophe 𒋫𒊒𒌒𒍣 ta-ru-up-zi /tarupzi/ “collect“ [[tragen]] trap tarp <> trip troop  
+
+[[朵]] duo dangle dongle @ jungle 
+挆	*toːlʔ tolerance
+剁   toːl [[Teil]]en
+躲 hider ( hide hinter tree)?  
+垛 stack <> stock <> stark strong strang
+
+
+耳朶 lobe <> laub leaves blätter foliage
 
 𓏠 𓏌 𓏌 𓏌 𓆭 𓆭 𓆭||trees, plantation| many trees [[3]]  
 𓏠 𓏌 𓏌 𓏌 [[𓆮]]||trees, plantation| threes  
