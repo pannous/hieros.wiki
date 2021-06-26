@@ -59,3 +59,6 @@ What did the Maykop poses that the (Eridu)Sumerians wanted so badly? Metals (cop
 Head oriented towards **south west**: the rising sun  
 
 Burial chamber divided in 3 quarters: two northern chambers for women, one southern chamber for the king (inverted T shape, see [[cosmos]] model of the world). All deeply stained with red ocre, king with hollow silver tubes 1m long (staffs/poles), axes, adzes, many pots and two chisels. Golden and silver bulls attached to poles. 86 golden lions 19 golden bulls on tunic, Mesopotamian symbols of power. 60 breads of turquoise 1272 beads of carnelian 122 golden beads. Diadem of 5 [[rosette]]s with 5 petals each. Turquoise from Kurasan near Afghanistan, Lapis from close to the Indus valley! Back 4000 BC! Late Maykop contains much bronzer and oldest sword, cast **axes of all kinds**. One human molar sheathed in gold.  
+
+New genetic data limits the speed of spread of the Yamnaya deep into Asia:
+The  observation  that the IE steppe ancestry arrived in the Late Bronze Age (~2300–1200 BCE) is more consistent with archaeological and linguistic chronology (44, 45, 48, 49). Thus, it seems that the Yamnaya- and Afanasievo-related migrations did not have a direct genetic impact in South Asia.
