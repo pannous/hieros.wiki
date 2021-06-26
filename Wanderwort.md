@@ -17,11 +17,11 @@ some prominent examples are:
 𓎛 [𓆰](𓆰) 𓈖 canna (“cane, plant”) 𒌑 šammu <?> 𒉌 šaman oil  
 𓎛 [𓆰](𓆰) 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir  
 
-𓉐𓂋𓏏𓏯𓌾𓏥 fruit פירות‎ peyrót פְּרִי‎ pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)
+𓉐𓂋𓏏𓏯𓌾𓏥 fruit פירות‎ peyrót פְּרִי‎ pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
 
-𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) <> jord [[Geo]]rd [[Kur]]t court ground (h)[[acre]]
+𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ jord [[Geo]]rd [[Kur]]t court ground (h)[[acre]]  
 
-corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
+corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥  
 
 𓊨 qursi 𒄑[[𒄖]]𒍝 GU.ZA kussī chaise כורסיא‎ kursəyā कुर्सी kursī كرسي καρέκλα karékla **chair**  
 𓎛 𓊨 𓏏 𓆱  cadira / [[kur]][seat](sit) θᾶκος sthâkos [sit](sit)[[al]]  Stuhl стол  

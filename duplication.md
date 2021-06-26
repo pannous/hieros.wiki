@@ -2,7 +2,7 @@ One orthographic rule of Egyptian/[[Sumerian]] seems to be stretched vowels via 
 𓎡 𓏏 𓎡 𓏏 𓀁		quiet  
 𓎡 𓎛 𓎡 𓎛 𓀗             ghiero : gero γέρων Greis  
 
-𓇋 𓄿 𓄿 𓏏 𓇣||rod, reeds, rushes| yair't 
+𓇋 𓄿 𓄿 𓏏 𓇣||rod, reeds, rushes| yair't  
 
 𒂼𒂼 AMA-AMA = OMA (grand mother)!  
 

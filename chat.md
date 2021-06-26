@@ -1,7 +1,7 @@
 [𓆓](𓆓)𓂧 Dice [[𒅗]] DUG talk tongue ⇔ [[song]] = [[𒊕]] saĝ sagen  
 [𓆓](𓆓)𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / [[𒆠]] 𒉈 𒈠 qí-bí-ma :  
 [𓆓](𓆓)𓂧 quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  ⇔  Hadith  
-[𓆓](𓆓)𓂧 θātiy (old persian) 
+[𓆓](𓆓)𓂧 θātiy (old persian)  
 [[𓆓]]𓂧 diδe 𓆗𓆗 **dice** decir dictate justice  𓂧𓇓𓅱𓀁 call (to) : √dicer tratschen [𓆄](𓆄)𓆄𓆗𓆗  
 [[𓆓]]𓂧 дийца	dɪɪ̆t͡sə  
 [[𓆓]]𓂧 [[Ha]][dith](https://en.wikipedia.org/wiki/Hadith)  
@@ -51,4 +51,4 @@ ge'fasel: φασί ⇔ pthisi= ⋍ phrase
 
 𓆓𓂧𓈖[𓆑](𓆑) schnacken, schNattern vs talk [𓅭](𓅭)  
 ⲁϫⲟ  		 viper  
-ⲁϫⲟ[⳼](𓏭) 	 say (ϫⲟ⳼)  turu,tell@ Elamite
+ⲁϫⲟ[⳼](𓏭) 	 say (ϫⲟ⳼)  turu,tell@ Elamite  

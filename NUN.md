@@ -17,9 +17,9 @@ nǚ [[女]] nú nő nej -ine -ina -in
 e.g. Heroine Ina Inge Anna  
 
 # [[mother]] [[nature]]  
-Nutte (sex)[[slave]] 
-níta [[𒀴]]  nitaḫ (sex)[[slave]] 
-noudai 奴隸 nou4 dai6  (sex)[[slave]] 
+Nutte (sex)[[slave]]  
+níta [[𒀴]]  nitaḫ (sex)[[slave]]  
+noudai 奴隸 nou4 dai6  (sex)[[slave]]  
 nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה‎ na'ará (girl)  
 нево́ля nevólja (unwollend?) [[reanalysis]]  
 

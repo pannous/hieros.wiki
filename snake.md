@@ -23,7 +23,7 @@
 
 𓆑 v < phyt/phowm <  𐍅𐌰𐌿𐍂𐌼𐍃 wur[mus](mes) > ver  
 𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|𓅓𓅱𓏪  𒈲 MUŠ 𒈳 𒈶 MUSH 𒈷 MARSH مار mâr@pers mrwe gewürm meander  
-𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|ウェンペサニ wempesani⇔ python ὄφις амаҭ āmāt  مار‎ már  madu Made Mamba   ⇔zmíja 
+𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|ウェンペサニ wempesani⇔ python ὄφις амаҭ āmāt  مار‎ már  madu Made Mamba   ⇔zmíja  
 𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|𓅓𓅱𓏪 mogvei могой@Mongol  𐍅𐌰𐌿𐍂𐌼𐍃 (waurms) Wurm ⇔ mrwe (mother)  
 𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|käärme ⇔ krumm KAR.MUŠ 𒈲  калм kalm  vs נָחָשׁ‎ नाग nāg warna^^ wuž  
 𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|mboîa  𓏶:ambi Boa / ^^^ schlange < kəlaŋa krayi кылаӈа  

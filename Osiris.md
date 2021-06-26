@@ -8,8 +8,8 @@
 𓉪 𓏏 𓏏||the shrouded one (of Osiris)(title of Vizier)|  
 
 𓂀 Osiris cut into pieces by brother [[Seth]]  
-𓂀 Ymir, killed by brothers Odin, Vili and Vé
-𓂀 Tamasa (Thomas) twin of Manu/Amun मानव (IAST: mānava) means 'of Manu' or 'children of Manu' => human
+𓂀 Ymir, killed by brothers Odin, Vili and Vé  
+𓂀 Tamasa (Thomas) twin of Manu/Amun मानव (IAST: mānava) means 'of Manu' or 'children of Manu' => human  
 
 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) vs Nippur 𓋞  
 

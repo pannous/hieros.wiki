@@ -1,5 +1,5 @@
 [𓍕](𓍕)  [[𓐠]]  [[𓐟]]  
 
-[[𓄪]]  ~ [[𓄩]] ~ [[𓄦]] in posterior posture [[spine]] (back)
+[[𓄪]]  ⋍ [[𓄩]] ⋍ [[𓄦]] in posterior posture [[spine]] (back)  
 
-𓋴𓐠𓂋𓏘 zurück! ზურგი zurgi=back #sꜣrꜣq sark@Tocharian > ʃark  <> 𓋴𓐠𓂋 Rück:Grat
+𓋴𓐠𓂋𓏘 zurück! ზურგი zurgi=back #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  

@@ -4,5 +4,5 @@
 [[𒂗]] ⋍ [[𒌋]]𒌋 late Babylonian / Assyrian  
 
 
-[[𒂗]] EN ⋍ AN 𒀭 NTR 𓊹
-𓉐𓂋𓏏𓏯𓌾𓏥 fruit פירות‎ peyrót פְּרִי‎ pri 𐎔𐎗 => 𓈖𓊪𓂋𓇋𓀭 EnPri/grain god
+[[𒂗]] EN ⋍ AN 𒀭 NTR 𓊹  
+𓉐𓂋𓏏𓏯𓌾𓏥 fruit פירות‎ peyrót פְּרִי‎ pri 𐎔𐎗 => 𓈖𓊪𓂋𓇋𓀭 EnPri/grain god  

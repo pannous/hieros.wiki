@@ -18,7 +18,7 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 
 
 part ⇨ separate  
-peek ⇨ spectate, spy
+peek ⇨ spectate, spy  
 cut ⇨ sect…  
 elect ⇨ select  
 lune ⇨ selene,  
@@ -94,7 +94,7 @@ acha (rule) ⇨ sachem
 acra? ⇨ sacra  
 guitar ⇨ sagittarius ƒ  
 
-Some forms might have arisen through S>Š>H>° erosion
+Some forms might have arisen through S>Š>H>° erosion  
 
 𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 

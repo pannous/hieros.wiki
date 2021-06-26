@@ -10,11 +10,11 @@ somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :
 𓈖 𓆓 𓊃 𓆓 𓊃 𓊮||burn|incendiar ?  
 𓃀 𓂋 𓃀 𓂋 𓊮 boil pustola (𓂋=os in latin) ⇔ δοθιήν dothiḗn ?  
 𓈖 𓇋 𓈖 𓇋 Greeting! namasTe na.du  
-𓈖 𓊪 𓈖 𓊪 𓏏 𓋳||hem|Naht <> Nabel?
-𓅓 𓅓 𓇋 𓈒 𓈒 𓈒 =
-𓅓 𓏮 𓈓 =
-𓅓 𓏏 𓂺 𓅱 𓏏
-QED
+𓈖 𓊪 𓈖 𓊪 𓏏 𓋳||hem|Naht ⇔ Nabel?  
+𓅓 𓅓 𓇋 𓈒 𓈒 𓈒 =  
+𓅓 𓏮 𓈓 =  
+𓅓 𓏏 𓂺 𓅱 𓏏  
+QED  
 
 𓈖 𓌰 𓈖 𓅓 𓌰 𓅓 𓂻||quake, quiver, go to and fro|meander < nean.Mean.do  
 𓏠 𓈖 𓏠 𓈖 𓂻||(earth)quake|meander vs ⇔ za‘za‘a : quake @AR  

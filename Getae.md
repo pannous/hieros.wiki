@@ -95,7 +95,7 @@ The Geats (/ˈɡiːts/, /ˈɡeɪəts/ or /ˈjæts/)[1][2] (Old English: gēatas 
 Cotton @ Merhgarh  
 
 Massagetae > Sakae Saxons & Getae [[ethnonym]]s  
-𐎶𐏁𐎣𐎠 mussuck [[µ]].Sack 𓄟𓂓𓄛 meska mašku! ma.skin mskꜣ مَسْك‎ mask  𒋢 [[kuš]] cushion [[reverse]] 
+𐎶𐏁𐎣𐎠 mussuck [[µ]].Sack 𓄟𓂓𓄛 meska mašku! ma.skin mskꜣ مَسْك‎ mask  𒋢 [[kuš]] cushion [[reverse]]  
 
 
 [[Sesostris]] passed over to Europe from Asia and subdued the Scythians and also the Thracians.  

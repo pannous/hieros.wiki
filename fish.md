@@ -2,13 +2,13 @@
 𓃀 𓅱 𓏏 𓆜 𓏥  Butt  
 𓃀 𓆛 𓅱 Barsch?  
 
-𓃀 𓆛 𓅱 lox Lachs wegen legs (𓅱 dual)
+𓃀 𓆛 𓅱 lox Lachs wegen legs (𓅱 dual)  
 
 𓆑 𓏏 𓏏 𓅱||(pl.) fish|fiththen > Fische*  
 𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 𓏥  Butt fish  +++ ENDE  
 𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 < PottWal  𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish  
-𓆑 𓏏 𓏏 𓅱||(pl.) fish| <> trout   
-𓆑 𓏏 𓏏 𓅱||(pl.) fish| fetter, [[water]] , ptari psari
+𓆑 𓏏 𓏏 𓅱||(pl.) fish| ⇔ trout  
+𓆑 𓏏 𓏏 𓅱||(pl.) fish| fetter, [[water]] , ptari psari  
 
 [[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
 [[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  
@@ -31,10 +31,10 @@
 
 [[𒅋]] ?  
 KISIM_5 [[𒆨]] Phishim ,FISH vs 𒉏 NIM naum [[n]]armer  
-KISIM [[𒆨]] <> salmon? <> salamander?
+KISIM [[𒆨]] ⇔ salmon? ⇔ salamander?  
 
 <?>  
-Duck <> דאג 𓅭 𓆛 𓏥 Dorsch  
+Duck ⇔ דאג 𓅭 𓆛 𓏥 Dorsch  
 𓎛 𓃀 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
 𓎛 𓃀 𓎲 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
 𓎛 𓎱 𓃀 𓅭 𓏥 𓆛 𓏥||catch (of fish and fowl)|harvest  
