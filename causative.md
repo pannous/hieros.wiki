@@ -16,7 +16,9 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  
 
 
+
 part ⇨ separate  
+peek ⇨ spectate, spy
 cut ⇨ sect…  
 elect ⇨ select  
 lune ⇨ selene,  
@@ -69,7 +71,7 @@ duce ⇨ seduce (dictum)
 pious ⇨ sapience  
 arg ⇨ Sarg (sarcophagus)  
 Tyre ⇨ satire  
-Spitze ⇨ Spaß  
+pike ⇨ Spitze ⇨ Spaß  
 Affe ⇨ safe  
 Kläph(dog) ⇨ scalp  
 calibrate ⇨ scale  
@@ -91,6 +93,8 @@ Bett/beth/bath/bad/beten ⇨ sabbath
 acha (rule) ⇨ sachem  
 acra? ⇨ sacra  
 guitar ⇨ sagittarius ƒ  
+
+Some forms might have arisen through S>Š>H>° erosion
 
 𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
