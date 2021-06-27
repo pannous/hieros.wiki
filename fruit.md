@@ -16,13 +16,19 @@
 
 𓇨 𓉔 𓉐 𓂋 ⇔ גַרגֵר‎ gargar ! ῥάξ rháx  
 
-
-
-𓏙 𓈎||fruit, fruit-tree(s)|Dattel dakar   𓏙𓈎 makrone  
-
+fruit <> [[tree]]  
 𓂧 𓄿 𓃀 𓆳 Traube 'derb' Tropfen drop Tropen τροπή (tropḗ, “turning; solstice”)  
 𓂧 𓄿 𓃀 𓆳 Traube ⇔ trope  “a manner, style, turn, way” *dʰrew- (“grind”) ? ⇔  
 𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]]   [[sirup]] irp | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
+3 tree three terek@[[track]] (Tatar!) дирахт درخت‎ daraxt > रूख rūkh, Rute  
+2. ニ bi > birch 𐌱𐌰𐌲𐌼𐍃 bagms Baum pemë plum pa'm palm bishiyā̀ Busch bush पेड़ peṛ pear palm plum ⇔ [[fruit]] peach persea tree  
+
+𓏙 𓈎||fruit, fruit-tree(s)| 𓏙 Dattel توتة‎ tūta (berry) (wegen 𓏙 dual 𓈎 tell)  
+𓏙 𓈎||fruit, fruit-tree(s)| דֶּקֶל‎ deqel @ dakar (toponym) [[𓂋]] 𐌰𐌺𐍂𐌰𐌽 𓏙𓈎 makrone 𓅓𓂝𓉔𓇋𓍢𓏭  
+𓏙 𓈎||fruit, fruit-tree(s)| דֶּקֶל‎ deqel @ mast,pole: דֶּגֶל‎ déḡel “a flag” Segel
+
+
+
 
 plug Flug  
 PIE *bhrūğ- ‘to collect, pluck (especially fruit)’ (a scarcely attested root) IEW 173 *bhrūğ-12 ‘Frucht, genießen, gebrauchen’  
