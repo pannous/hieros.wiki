@@ -3,9 +3,10 @@
 𓋴 𓄜 𓃀 [[𓆓]] 𓏏 particoloured snake  
 𓋴 𓃀 𓇋 [[𓆚]] rebel-serpent (a demon)  
 𓋴 𓂋 [[𓆑]] 𓊮 𓏜 sleep ⇔ Schlange  
+𓋴 𓂋 𓆑 𓊮 hot scharf!  <> charm gvrm  
 
 𓈖 𓋴 𓂋 royal serpent : snákur Nager=[[snake]]@PIE नाग nāgá נָחָשׁ‎ nakhásh nyoka@Bantu anguis  
-𓈖 𓊃 𓂋 𓏏 𓆘|| royal serpent  
+𓈖 𓊃 𓂋 𓏏 𓆘|| royal serpent  | Nazareth?  
 𓈖 𓇋 𓎡 𓆙 ||a serpent demon  
 𓈖 𓄓 𓊃 𓂋 𓏏 𓆗||royal serpent|  
 
