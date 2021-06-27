@@ -1,7 +1,7 @@
 [[𒈣]] MArine  
 [[𒈬]] MU, moi, me  
 
-ma  acted as a [[reverse]] reading direction marker in a world confused by left to right / right to left readings:
+ma  acted as a [[reverse]] reading direction marker in a world confused by left to right / right to left readings:  
 𒋢 [[kuš]] կաշ kaši cushion [[reverse]] [[ma]]:  
 𒋢 mašku[n] 𓄟𓂓𓄛 skin մաշկ mašk مَسْك‎ mask 𐎶𐏁𐎣𐎠 mussuck [[µ]].Sack  
 
@@ -10,9 +10,9 @@ ubiquitous noun-prefix and suffix µ ⇔ ma  ⇔ [[mes]] ⇔ [[ism]]
 [[ma]]kros [με](ma)γάλος groß [[me]]gál[[os]] [[𒃲]] [[µ]]GAL  
 ‎[mi](ma)zhelet מִזְחֶלֶת > sledge [[𓍃]]𓅓𓏏𓆱  
 [[µ]]HAND > [[𓂜]] MANU [[main]]  
-[[µ]] **umu**kara = 𓐍 (black@Bantu) 
+[[µ]] **umu**kara = 𓐍 (black@Bantu)  
 
-noun prefix 'um' : a, an, ein, one
+noun prefix 'um' : a, an, ein, one  
 
 [[𓅓]] gerund prefix: im Tanze = dancing  
 

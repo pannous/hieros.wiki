@@ -16,7 +16,7 @@
 
 𓇨 𓉔 𓉐 𓂋 ⇔ גַרגֵר‎ gargar ! ῥάξ rháx  
 
-fruit <> [[tree]]  
+fruit ⇔ [[tree]]  
 𓂧 𓄿 𓃀 𓆳 Traube 'derb' Tropfen drop Tropen τροπή (tropḗ, “turning; solstice”)  
 𓂧 𓄿 𓃀 𓆳 Traube ⇔ trope  “a manner, style, turn, way” *dʰrew- (“grind”) ? ⇔  
 𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]]   [[sirup]] irp | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
@@ -25,7 +25,7 @@ fruit <> [[tree]]
 
 𓏙 𓈎||fruit, fruit-tree(s)| 𓏙 Dattel توتة‎ tūta (berry) (wegen 𓏙 dual 𓈎 tell)  
 𓏙 𓈎||fruit, fruit-tree(s)| דֶּקֶל‎ deqel @ dakar (toponym) [[𓂋]] 𐌰𐌺𐍂𐌰𐌽 𓏙𓈎 makrone 𓅓𓂝𓉔𓇋𓍢𓏭  
-𓏙 𓈎||fruit, fruit-tree(s)| דֶּקֶל‎ deqel @ mast,pole: דֶּגֶל‎ déḡel “a flag” Segel
+𓏙 𓈎||fruit, fruit-tree(s)| דֶּקֶל‎ deqel @ mast,pole: דֶּגֶל‎ déḡel “a flag” Segel  
 
 
 

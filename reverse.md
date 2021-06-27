@@ -5,7 +5,7 @@ While permutations themselves can simply be genetic mutations of words, somethin
 ma  acted as a [[reverse]] reading direction marker :  
 𒋢 [[kuš]] կաշ kaši cushion [[reverse]]:  
 𒋢 mašku[n] 𓄟𓂓𓄛 skin մաշկ mašk مَسْك‎ mask 𐎶𐏁𐎣𐎠 mussuck [[µ]].Sack [[𓎅]]  
-Note how both forms are in use in Armenian
+Note how both forms are in use in Armenian  
 
 Slightly different reversion:  
 𓄟𓂓𓄛 चर्म carmis < dermis [[𓄛]] @ Moschus μόσχος musketeer  

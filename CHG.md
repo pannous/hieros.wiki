@@ -9,7 +9,7 @@ Continued mixture of the Caucasians with Middle Eastern populations took place u
 
 The proto-Indo-Europeans, i.e. the Yamnaya people and the related cultures, seem to have been a mix from Eastern European Hunter-Gatherers (EHGs); and people related to the near east,[12] either Caucasus hunter-gatherers[2] or Iran Chalcolithic people, with a Caucasian hunter-gatherer component.[13][4] [note 2] Each of those two populations contributed about half the Yamnaya DNA.  
 
-[Recent evidence](https://science.sciencemag.org/content/360/6396/eaar7711.full) shows that genetically the CHG cluster was the core of the PIE  proto indo european phenomenon, because EHG ancestry is near absent from hittites and sardinians whereas EEF is absent from iranians. Compared to other surviving CHG languages with complex phonetics and consonant clusters, Indo european formed a radically simplified creole, presumably developed by mobile merchants to facilitate trade between northerners (EHG) westerners (EAF and maybe WHG) easterners and southerners (Semites, Sumerians,  Drawidians).
+[Recent evidence](https://science.sciencemag.org/content/360/6396/eaar7711.full) shows that genetically the CHG cluster was the core of the PIE  proto indo european phenomenon, because EHG ancestry is near absent from hittites and sardinians whereas EEF is absent from iranians. Compared to other surviving CHG languages with complex phonetics and consonant clusters, Indo european formed a radically simplified creole, presumably developed by mobile merchants to facilitate trade between northerners (EHG) westerners (EAF and maybe WHG) easterners and southerners (Semites, Sumerians,  Drawidians).  
 
-Contradiction:
-By the middle bronze age 2600BC individuals from the northern Aegean were considerably different: they shared half of their DNA with the Caspian Steppe
+Contradiction:  
+By the middle bronze age 2600BC individuals from the northern Aegean were considerably different: they shared half of their DNA with the Caspian Steppe  
