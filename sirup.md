@@ -1,11 +1,11 @@
 Semitic root s-r-p encloses all kinds of drinking and liquids in all grammatical varieties:  
 surpa : soup (Lithuanian, caucasian)  
 syrup : thick liquid sorbet  
-slurp : شرب‎ širib 𓋴𓅨𓂋 drink, absorb, sorbere > arbi@Armenian (sur.bare)  
+slurp : شرب‎ širib 𓋴𓅨𓂋 drink, absorb, sorbere > harbi(drunk) > arbi@Armenian (sur.bare)  
 saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ)  
 carafe: bottle  
-saraph: wine 𓋴𓏌𓎸  
-şarap: wine  𓋴𓏌𓎸  
+saraph: wine 𓋴𓏌𓎸  <> [[beer]]  
+şarap: wine  𓋴𓏌𓎸  ~ sirup [[juice]]
 
 …  
 𓇋 𓂋 𓊪 𓏉||wine|•phth-r-p > s-r-p > ᶠherb > irp > irvine > wine  
