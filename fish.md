@@ -1,6 +1,7 @@
 [[𓆜]] [[𓆝]] Butt ƥüeđh fish: Butt@ƥoeđ beluga wale balık пулă балык بَلِقْ‎ balïq  
-𓃀 𓅱 𓏏 𓆜 𓏥  Butt  
-𓃀 𓆛 𓅱 Barsch?  
+𓃀 𓅱 𓏏 𓆜 𓏥  Butt  <> 𓎛 𓃀 𓅭 𓆛 𓏥  catch (of fish and fowl)
+𓃀 𓆛 𓅱 Barsch?   
+
 
 𓃀 𓆛 𓅱 lox Lachs wegen legs (𓅱 dual)  
 
@@ -34,8 +35,8 @@ KISIM_5 [[𒆨]] Phishim ,FISH vs 𒉏 NIM naum [[n]]armer
 KISIM [[𒆨]] ⇔ salmon? ⇔ salamander?  
 
 <?>  
-Duck ⇔ דאג 𓅭 𓆛 𓏥 Dorsch  
-𓎛 𓃀 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
+Duck ⇔ [dʰǵʰu](https://en.m.wiktionary.org/wiki/ձուկ#Armenian) דָּג‎ dag 𓅭 𓆛 𓏥 Dorsch <> Tauch  
+  
 𓎛 𓃀 𓎲 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
 𓎛 𓎱 𓃀 𓅭 𓏥 𓆛 𓏥||catch (of fish and fowl)|harvest  
 𓇉 𓄿 𓅓 𓅻 𓂡||catch (fish), fish (waters)|  
