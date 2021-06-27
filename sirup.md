@@ -16,4 +16,4 @@ saraph: wine 𓋴𓏌𓎸  <> [[beer]]
 𒅘 šatû [[schütt]]en (drink)  
 𒅘 šatû ⇔ saturated  
 
-vs 𓏏 𓐍 𓏌||be drunk, drink deep|  
+[[trunk]] <> 𓏏 𓐍 𓏌||be drunk, drink deep|  
