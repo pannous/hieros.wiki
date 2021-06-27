@@ -8,7 +8,7 @@
 𓈖 𓋴 𓂋 royal serpent : snákur Nager=[[snake]]@PIE नाग nāgá נָחָשׁ‎ nakhásh nyoka@Bantu anguis  
 𓈖 𓊃 𓂋 𓏏 𓆘|| royal serpent  | Nazareth?  
 𓈖 𓇋 𓎡 𓆙 ||a serpent demon  
-𓈖 𓄓 𓊃 𓂋 𓏏 𓆗||royal serpent|  
+𓈖 [[𓄓]] 𓊃 𓂋 𓏏 𓆗||royal serpent|  
 
 𓈎 𓂋 𓎛 𓏏 𓆗|cobra™|serpent-spirit  
 
