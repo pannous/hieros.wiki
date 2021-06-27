@@ -20,6 +20,8 @@ R ⵕ ⵔ Ra 𓇳 日
 
 sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]  
 
+MORNING ашара   ɑʂɑrɑ  
+
 [[𒌓]]  
 旦	dan4	DAWN dayn 天 days  
 暾      *tʰuːn  “rising sun”  

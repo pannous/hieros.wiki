@@ -8,7 +8,7 @@
 🖓 תחתית‎ takhtyt (bottom)  
 
 [[𓌨]] 𐌲𐍂𐌿𐌽𐌳𐌿𐍃 Grund vs ^^ Bund/Fund [[ante]]  
-[[𓌨]] κάτω kata- kartam κατά 𒃰𒋼𒊏𒀸 katteraš [[contra]]  
+[[𓌨]] κάτω kata- kartam κατά 𒃰𒋼𒊏𒀸 katteraš [[contra]] d͡zirs  
 [[𓌨]] قَاع‎ qāʿ قَعْر‎ qaʿr  
 𓌨 CR care o' carry grounder kurgan kyr vs sûr!𓀠 四​sick necro𓊹𓌨𓂋𓈉 𓌨 CR ≠KRi/KHr𓐍𓃺? gare/  
 𓌨 KERN,keh=less@P! grunter! 𓌨𓊹𓅂𓀀! ynder hinder-most! [maybe] 𓌨𓂋χόνδρ grain! Kern der Dinge = Grund! ¬cairn  

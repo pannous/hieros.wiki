@@ -1,15 +1,35 @@
-https://en.wikipedia.org/wiki/Northwest_Caucasian_languages ≠  
-
-https://en.wikipedia.org/wiki/Northeast_Caucasian_languages  
-
+https://en.wikipedia.org/wiki/Northeast_Caucasian_languages NOT PIE ≠  
+https://en.wikipedia.org/wiki/Northwest_Caucasian_languages SOME PIE ≠  
 https://en.wikipedia.org/wiki/South_Caucasian_languages :  
-
-[[Kartvelian]] :  
-
+[[Kartvelian]] : [[Georgian]]   VERY PIE!  
 https://en.wikipedia.org/wiki/Kartvelian_languages  
-
-[[Georgian]]  
 https://github.com/pannous/hieros/blob/master/dicts/swadesh/caucasian.tsv  
 
-
 PIE: [[armenian]]  
+
+Pontic Northwest_Caucasian_languages  
+Verb suffix -та do [[𓂡]] -дан -dən tun  
+Verb suffix -а -ːə -ə ⋍ -er -en -ω -o  
+
+Caspic Caspian Northeast_Caucasian_languages  
+Verb/Noun prefix ɑpʰ- abstract [[bu]]-! ubiquitous  
+Verb suffix -ɑrɑ -rɑ ⇔ -ier -er [[𓂻]]  
+
+Kartvelian South_Caucasian_languages:  
+Verb prefix და- dɑ- de- (dis¬ des¬ off-)  
+Verb prefix გა- ga- ge-  
+Verb prefix ʃɛ- se- mutual [[causative]] ?  
+Verb prefix სანა- sana- შენ ʃɛn- syn- ?  
+Verb prefix mɔ- m- im- [[µ]]- [[ma]]-  miɑ- miɛ-  
+Verb suffix -ება -ɛbɑ -[[ba]] -ɛbs [[opus]] -ubis bist > -vis > -ავს -vs -is  (-dis?)  
+Noun suffix -li მატყლი Tüchle  
+Adjective suffix -li -ly  -tʰɛli -del (of,like)  qˀvitʰɛli quittelig (yellow)  ʃɑvitʰɛli schwatt  
+
+itˀqˀvis    out.qvis  𐌵𐌹𐍃𐍃 𐌵𐌹𐌸𐌰𐌽 say!  
+გადაიხდის   ɡɑdɑixdis   ge.tax(t).is pay (for)  
+ბანაობს bɑnɑ.ɔbs baden banyar bain baño ва́на vána < balneum βαλανεῖον balaneîon აბაზანა abazana ab-waschen @ Wanne  
+შეკრებს ʃɛkˀrɛbs    se.grabs syn?gather  
+სანახავად მიდის sɑnɑxɑvɑd midis syn.axa.meat : visit  
+აღზრდის ɑɣzrdis a'chird.is raise a chird  
+
+"uma Tüchle, máo.textile 毛 "  
