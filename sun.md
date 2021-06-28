@@ -23,6 +23,9 @@ sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]
 მზე mzɛ mizra m.sun
 амра    ɑmrɑ    Sum.Ra  
 
+dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴𓏲𓈙𓂋𓇳  ʃr < 𓇶 Sarah 𓈙𓂋𓇳 ʃrɛ~dry
+
+
 MORNING ашара   ɑʂɑrɑ  
 
 [[𒌓]]  

@@ -52,3 +52,6 @@ ge'fasel: φασί ⇔ pthisi= ⋍ phrase
 𓆓𓂧𓈖[𓆑](𓆑) schnacken, schNattern vs talk [𓅭](𓅭)  
 ⲁϫⲟ  		 viper  
 ⲁϫⲟ[⳼](𓏭) 	 say (ϫⲟ⳼)  turu,tell@ Elamite  
+
+𓋴𓊪𓂋[[𓄭]] sprechen s'pre.kaną speak super.kaną se.kaną sagjaną sagen sagt 𓋴[[𓆓]]𓂧  𐍃𐌰𐌲𐌲𐍅𐍃
+

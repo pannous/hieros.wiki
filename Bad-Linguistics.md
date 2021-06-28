@@ -117,3 +117,4 @@ ts=c/q BAD orthography in [[Tocharian]] : unnecessarily alienates sister languag
 
 https://www.reddit.com/r/etymology/comments/nz5avj/today_i_learned_that_jubilee_and/?utm_source=share&utm_medium=ios_app&utm_name=iossmf  
 
+बूर्यते būryate ब्रूयते brūyate  ब्रू brū < *mlewH- “[[say]]” ܐܡܪ‎ 'émar ambira WTH  

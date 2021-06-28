@@ -6,7 +6,7 @@
 𓋴 𓅓 𓄔 [[𒅆]][[𒈨]][[𒂊]] šimee [[sense]]/[[hear]]  
 𓋴 𓅓 𓄔 [[𒊺]][[𒈠]][[𒀀]] sema hear/sense ⇔ se[mant](mind)ic  
 𓋴 𓅓 𓄔  𒄿𒊺𒈪 i-še-mi listen/sense  
-𓋴 𓅓 𓄔 𒊺 ⇔ sounds ⇔ [[sing]]  
+𓋴 𓅓 𓄔 𒊺 ⇔ sounds ⇔ [[sing]]  [l](al)'[[ism]] = listen
 
 
 hear: 𓋴𓂸𓏏𓄔 sentir @ Catalan +++ > শোনা (śona) sonar ++  

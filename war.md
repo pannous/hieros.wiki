@@ -1,6 +1,18 @@
 War and [[peace]].  
 [[Inventions]] of 11000BC / [5300 BC Pyrenees massacre ](https://www.realclearscience.com/quick_and_clear_science/2020/02/10/archaeologists_uncover_a_7300-year-old_neolithic_massacre_in_the_mountains_of_spain.html) /  [4200 BC Croatia massacre](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0247332)  (State organized)  
 
+•KVR>[[KUR]],[[GUERRE]] [[𓇉]]𓄿𓂝𓇋𓋳 ,war <> Heer
+[[𓇉]]𓂝𓏮[[𓅪]] gvar > [[guerre]] , [[war]], [[Gefahr]]
+𓐍 𓂋 𓊤 𓇋 𓇋 𓏏 𓀜||war|Guerret Streit 
+𓋴 𓂋 𓃱 𓀁 𓂚 𓀜||challenge to battle|guerre! > surge
+𓇉 𓄿 𓂝 𓇋 𓋳 strife : 𓇉=STR 𓄿=A 𓂝=A 𓇋=I/Fᵗ 
+𓇉 𓄿 𓂝 𓇋 𓋳 strife = 𓇉𓂝𓏮[[𓅪]] [[guerre]] > [[war]] 𓇉w𓄿a𓂝arma 
+𓇉 𓄿 𓂝 𓇋 𓋳 strife = Zankᵗ [[𓍲]]𓈖𓍿𓏏 
+
+𓎼 𓍯 𓄿 𓁶 𓂡 𓂋||beseige (a city)| √guerre?
+𓋴 𓎼 𓂋 𓎛 𓏜||© make peaceful, pacify| as¬guerre? [[secure]] √[[KUR]] 𐌲𐌰𐍆𐍂𐌹𐌸𐍉𐌽 gafriþōn
+
+
 Up until the end of the [[Ubaid]] period, There were very few signs of any violence and cities have no walls.  
 The exceptionally beautiful pottery of the Ubaid period is replaced with harsh functional pottery in the Uruk period  
 

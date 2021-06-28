@@ -32,3 +32,5 @@ Gothic
 𐌲𐌰𐌳𐌹𐌻𐌹𐌲𐌲𐍃	gedιlιngs	dιlιngs	Geteiling 🤍 ^^ 𐌲𐌰𐌳𐌰𐌹𐌻𐌰	relative,kinsman,cousin  
 𐌳𐌰𐌹𐌻𐌰	daιla	daιla	Teil…	participation,community,partnership  
 𐌳𐌰𐌹𐌻𐍃	daιls	daιls	Teils…	part,portion,share  
+
+ [[𓄭]] Spare-Taille > אלעא < ضلع‎ ḍelʕ 𓄭𓏏 'Teil'

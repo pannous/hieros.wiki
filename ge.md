@@ -4,13 +4,20 @@
 𐌲𐌰𐌻𐌴𐌹𐌺𐍃 ge.like gleich, alike  
 𐌲𐌰𐍆𐍂𐌹𐌸𐍉𐌽 GeFriedung reconciliation  
 
-[[go]] 𐌲𐌰- 𐍅𐌰- oku- [[𓁹]] verb prefix  
+[[go]] 𐌲𐌰- 𐍅𐌰- გა- ga- 𓋴𓏲- oku- 𓌴- [[𓁹]]- 𓌴𓁹- verb prefix  
 
 𐌲𐌰𐍆𐌰𐌷	gefaḫ	gefetch, gefasst, gefangen <<	catch,caught  
+გაშრება ɡɑ.ʃr.ɛbɑ 𓋴𓏲𓈙𓂋𓇳  ʃr < 𓇶  ʃrɛ~dry
 
-maybe developed from [[ma]].ge [[make]] -mak ma- მო- mɔ- მი- mi- 
 
-similar: se- аҵ- ɑt͡s- аш- ɑʂ- аз- az- цо- t͡so- ცუ- t͡sʰ- ჩა- t͡sˀ- წა- t͡ʃʰ- შე- ʃɛ-
+
+maybe developed or influenced [[GO]] from [[ma]].ge go.[[make]] 𓌴𓁹 -mak ma- მო- mɔ- მი- mi- 
+
+maybe 𓐍 was (partly) present in Egypt in words like
+𓐍𓂋[[𓊤]]𓃭𓅱𓀁 ge.ruido Gerede, Radau
+However often it can be [[reanalyzed]] differently (see [[𓊤]])
+
+similar: se- 𓋴𓏲- аҵ- ɑt͡s- аш- ɑʂ- аз- az- цо- t͡so- ცუ- t͡sʰ- ჩა- t͡sˀ- წა- t͡ʃʰ- შე- ʃɛ-
 similar: და- da- [[do]] де-
 similar: бе- be- ба- bə-
 
