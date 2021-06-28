@@ -2,6 +2,8 @@
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
 over a thousand words with √CUT root, with sub-clusters in all Eurasian language families.  
 
+𓍬 *(s)ker “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]]   
+
 Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel  
 
 CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut  

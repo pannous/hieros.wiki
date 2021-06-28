@@ -5,6 +5,11 @@
 [𓎼](𓎼) giebel  
 [𓆓](𓆓) dqju ?  
 
+Q was a complex sound now simplified to C/K:
+ტკივილი tˀkˀivili  Qual (pain)
+
+There were two variants: QP and TQ
+
 sound | sign | meaning  
 --|------|--------  
 QA	| [[𒋡]] | K:kilo⋍1l [[𒄥]] Kor [[𒄖]][[𒌑]] qû  

@@ -60,6 +60,12 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 Other wanderworts not attested in Egyptian: ?  
 𓌳𓍿𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  
 
+[[𒆠]]𒍇 •Türgang /takkannu, dakkannu, dukkannu/ dais/shop  דּוּכָּנָא‎ dukkānā “dais” ཚོང་ཁང tshong khang
+𒆠𒍇 Tüchtigkeit **Tech** (business) туька tykə 
+𒆠𒍇 shop: دُكَّان‎ dukkān dükan دکان‎ dokân дюкя́н djukján  দোকান (dükan)  दुकान dukān туька tüka ду̀ћа̄н dùćān Tuktuk  
+𒆠𒍇 = 𓍿 𓅱 𓊍  <> 𓏏 𓈖 𓅷 𓊎 𓏏 𓏤
+
+
 
 "One of the characteristics of these  
 modern wandering words is that we can observe them rapidly spreading  
@@ -99,3 +105,5 @@ Percentage of related words usage **traceable** (inter)regionally to one [superr
 Because of increased [leeway](leeway) to last categories should be weighted lowly and/or treated carefully.  
 
 pod(leg)⇔boot⇔foot  
+
+want უნდა	undɑ

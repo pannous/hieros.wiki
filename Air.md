@@ -1,5 +1,8 @@
 [𓇯](𓇯) air/area⇔Urea  
 
+𓈎𓂋𓂋𓊡 ქარი kʰɑri > ჰაერი hɑɛri [[air]]  
+𓈎𓂋𓂋𓊡 ქარი kʰɑri कोहरा kohrād coort@LAT گوات‎ gwát gáeth кытэг Gewitter  
+
 Written as [𓄿](𓄿)[Aar](Aar)/Air  
 
 [𓁷](𓁷) 𓂋 𓇯 𓈙 𓈇 𓆑 𓅆 (divinity) Arsaphes  

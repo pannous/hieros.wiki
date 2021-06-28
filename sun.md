@@ -1,6 +1,6 @@
 [𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4  
 
-S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad)  
+S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad) 🌞 <> 🌕 סַהֲרָא‎ sahărā ([[moon]]) √shine
 R ⵕ ⵔ Ra 𓇳 日  
 
 [[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ SUN, •saⁿaḫ saʳaḫ identified with Šamaš:  
@@ -19,6 +19,9 @@ R ⵕ ⵔ Ra 𓇳 日
 [[𒀭]][[𒊹]] [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) austral astra star vs [Nippur](https://en.wikipedia.org/wiki/Nippur)  
 
 sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]  
+
+მზე mzɛ mizra m.sun
+амра    ɑmrɑ    Sum.Ra  
 
 MORNING ашара   ɑʂɑrɑ  
 

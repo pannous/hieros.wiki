@@ -135,6 +135,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 巨 kîr jù® gú® great  
 囚 qiú® KUR 口人 kǒurén Kerker JURA  
 区 qū/oū Europe < qaRabe 𓊿 koū 抠 …  
+区画 kukaku city quarters
 區 qū® Kur district country cir-3 vs qvrt-4 :  
 器 qì® gear Gerät *kʰrɯd 그릇 geureut QED  
 家 jiā -ier  vs Sau/[dom](dom) طوموز‎  

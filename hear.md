@@ -1,4 +1,14 @@
 [𓄔](𓄔)  
+
+𓄔 аҳара ɑħɑrɑ a'hear < 𓇥𓂋𓆓𓄔 Ohr < yuri <  ყური qˀuri ყერი q̇eri Gehör, Ohr
+
+𓋴 𓅓 𓄔 semaⁿᵗ hear/sense ისმენს [is](causative)[mɛns](ment) ⇔ σῆμα sêma, “mark, sign, token”  
+𓋴 𓅓 𓄔 [[𒅆]][[𒈨]][[𒂊]] šimee [[sense]]/[[hear]]  
+𓋴 𓅓 𓄔 [[𒊺]][[𒈠]][[𒀀]] sema hear/sense ⇔ se[mant](mind)ic  
+𓋴 𓅓 𓄔  𒄿𒊺𒈪 i-še-mi listen/sense  
+𓋴 𓅓 𓄔 𒊺 ⇔ sounds ⇔ [[sing]]  
+
+
 hear: 𓋴𓂸𓏏𓄔 sentir @ Catalan +++ > শোনা (śona) sonar ++  
 hear: 𓋴𓂸𓏏𓄔 sent:oir @ Catalan < hear𓄔  
 hear: 𓋴𓂸𓏏𓄔 sent> eşit.[[mek]]  
@@ -11,11 +21,6 @@ hear: 𓋴𓅓𓂸𓏏𓄔 شنیدن‎ šenidan
 
 
 
-𓋴 𓅓 𓄔 sema hear/sense ⇔ σῆμα sêma, “mark, sign, token”  
-[[𒅆]][[𒈨]][[𒂊]] šimee [[sense]]/[[hear]]  
-[[𒊺]][[𒈠]][[𒀀]] sema(ter) hear/sense ⇔ se[mant](mind)ic  
-𒄿𒊺𒈪 i-še-mi listen/sense  
-𒊺 ⇔ sounds ⇔ [[sing]]  
 
 QED  
 

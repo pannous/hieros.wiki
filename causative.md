@@ -23,6 +23,7 @@ cut ⇨ sect…
 elect ⇨ select  
 lune ⇨ selene,  
 Reihe(row) ⇨ Serie serial  
+tall => [[stell]] ⲧⲁⲗⲉ  
 Haar/hair 𓎛 ⇨Schär [[𒋠]] [[𓁸]]  scher  
 Bach => sebach(im) سابحة = swim / sich baden  
 Halt ⇨ shelter  

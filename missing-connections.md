@@ -8,6 +8,8 @@ These formal difficulties include wrongly reconstructed roots.
 One of the [[axioms]] of revised language theory is:  
 If words from the same language familie(s) look similar on the surface they are most likely connected, even if the reconstructions seem to be divergent on first examination.  
 
+[[𓎛]] θρίξ 𒋠 šārtu شعر‎ šaʿr שיער 𐎌𐎓𐎗𐎚 shair@Semitic hair her@Armenian [[𓎛]] 
+
 
 The surface similarity between šarm and shame dictates that these should be connected:  
 
