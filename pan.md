@@ -1,5 +1,15 @@
 [[𓃀]] πᾶν ⇔ Bein  
 
+ 𓈄[[𓃀]] pan bend Wende 𓅱𓂧𓃀𓄲𓂻 [[turn]]
+
+𓊜 pan 𓊪𓈖𓂝𓈖𓂝𓊜 turn over and over > panning > wenden wanken (up-n-down) schwenken  
+[[𓊜]] pan 𓊪𓈖𓂝𓇋𓇋 <> 𓋴𓊪𓈖𓂝[𓊛](𓊛) spin 
+
+𓄲 𓄳 𓄴 𓄵 𓄶 𓄷 pan/parᵗ <> 𓏲 𓍢 𓍬 WN/WR
+
+𓄵 pan/parᵗ 𓊪 𓄵 𓂋||turn, turn about|pyöriä@FIN𓂾𓂽< περιστρέφομαι peristréfomai period: +++ <> ܦܢܐ‎ pna wender
+𓄵 pan/parᵗ 𓊪 𓄵 𓂋||turn, turn about|putar@Malay𓂾𓂽 Hungarian:forog Indonesian: berbelok 
+
 [[𓎟]] 𒉺𒀭𒆪𒍑 pa-an-ku-uš pankal pan/all 𓎟𓎡𓎢  
 
 [[𓋁]] Lebanon Levante Left Hand 𓇋𓄿𓃀𓊡 ⋍ 𓋁𓃀𓏏𓊡  
@@ -24,6 +34,8 @@
 
 [[𓀬]] Bändiger des Cameleopards? [[Tyrant]]  
 
+[[𓆷]] salt-pen fen
+
 𓊏 #Szp span sieben [[7]]  
 
 𓋴𓃀𓄿𓇼𓇳 Sambet ⇔ sieben [[7]]  
@@ -32,6 +44,8 @@
 [[𓇩]] PAN 本夫半书 [[Band]]  𓇩 VS Y1V [[𓏜]] 卜 [[bu]] 𓃀𓅱𓈅𓏥 bund 办  
 
 [[𓆸]] pan/fen/phyto/pflan/flown/blume [Lotus]  
+
+𓃇 pony 𓁸 bangs <> [[band]]
 
 [[𓆁]] ?  
 

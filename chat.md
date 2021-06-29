@@ -55,3 +55,7 @@ ge'fasel: φασί ⇔ pthisi= ⋍ phrase
 
 𓋴𓊪𓂋[[𓄭]] sprechen s'pre.kaną speak super.kaną se.kaną sagjaną sagen sagt 𓋴[[𓆓]]𓂧  𐍃𐌰𐌲𐌲𐍅𐍃
 
+write დაწერს  dɑ t͡sˀɛrs  dice touch do.scri.ban <> яздан   jəz.dən
+
+ზომავს  zɔm ɑvs 𓋴𓈖𓍿𓍰  zome <> sym 𓍰 𓏏  𓌓𓏏𓏤
+VOICE   ձայն    δɑjn    "sayin <> տոն     tɔn   Ton"

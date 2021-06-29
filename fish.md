@@ -34,7 +34,8 @@ KISIM_5 [[𒆨]] Phishim ,FISH vs 𒉏 NIM naum [[n]]armer
 KISIM [[𒆨]] ⇔ salmon? ⇔ salamander?  
 
 <?>  
-Duck ⇔ דאג 𓅭 𓆛 𓏥 Dorsch  
+MEDICINE    դեղ dɛɣ doc ≠
+Duck ⇔ ձուկ δuk דאג 𓅭 𓆛 𓏥 Dorsch  !
 𓎛 𓃀 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
 𓎛 𓃀 𓎲 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
 𓎛 𓎱 𓃀 𓅭 𓏥 𓆛 𓏥||catch (of fish and fowl)|harvest  

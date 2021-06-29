@@ -7,6 +7,8 @@ R ⵕ ⵔ Ra 𓇳 日
 𒊓𒄠𒋢𒌝 śa-am-śu-um /śamśum/ Shamash sun  
 𒊓𒄠𒋢𒌝 Shamash 𒀭𒌓 𐤔𐤌𐤔 šmš ܫܡܫܐ‎ šemša שֶׁמֶשׁ‎ šemeš شمس‎ šams 𐣴𐣬𐣴 š'meš  
 
+Sumera Šamra > summer ամառ  amaɾ 
+
 [𓇳](𓇳)𒀭𒅆𒄿𒌑𒄿𒉌 Šiu̯ini = Shivini, Urartu Sun God  
 [𓇳](𓇳)Šimige, the Hurrian Sun God  
 [𓇳](𓇳)Sandra  

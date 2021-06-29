@@ -1,5 +1,6 @@
-[𓈙](𓈙) SCH SH  
+[𓈙](𓈙) SCH SH 
 [𓋷](𓋷) #siA 识 shír savoir 𓋴𓄿𓋷𓀁  𓊃[𓈙](𓈙)𓄿𓏜  zhī® 知 👁 [𓁹](𓁹) see  
+[[𓁸]] s[[hair]] tress [[3]] 𓇾
 [𓆷](𓆷) #sA [𓇐](𓇐) #sm swamp [𓇏](𓇏) #sxt scot  
 [𓈉](𓈉) Shan 山 川 州 彡 三 san cenith 岑  
 [[𓍱]][[𓍶]][[𓍲]] Schnur ≠ [[𓍵]] maschen ma.ocean 𓋳 𑀫 ma  

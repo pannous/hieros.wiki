@@ -9,6 +9,10 @@
 𓍲 𓈖 𓆭	tree(n)  *dréwom δροόν droón strong, stramm Stamm  [[dura]]m 𒋫𒀀𒊒 tāru दारु dā́ru “wood” द्रु drú “tree  
 
 TR/DR persian R1b branch  
+𓋴𓆭 TREE    ծառ żaɾ ծaree <> LEAF    տերեւ   tɛɾɛv   treeof
+𓋴𓆭 BIRCH   ցարասի  żʰɑɾɑsi
+𓋴𓆭 PINE    սոճի    sɔçi
+
 𐬛𐬁𐬎𐬭𐬎‎ dāuru  𐎭𐎠𐎽𐎢𐎺 d-a-ru-u-v /dāruv/ دار‎ (dår دو‎ (do) δʾr  [[Tocharian]] or “wood” [[朵]] duo *doːlʔ “Hanging from a tree”  
 տորգ torg, “wooden framework“ => [[door]]? [[dura]] (holz ist geduldig）  
 dar̂va (“tar”) slavic  

@@ -1,8 +1,9 @@
 Semitic root s-r-p encloses all kinds of drinking and liquids in all grammatical varieties:  
-surpa : soup (Lithuanian)  
+sorbet
+surpa : sourpa@LAT! чорпа  t͡ʃorpə սուպ sup სუფი supʰi асуҧ ɑsupʰ soup  (Lithuanian)  
 syrup : thick liquid  
 slurp : شرب‎ širib 𓋴𓅨𓂋 drink  
-saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ)  
+saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ⋍[[ph]])  
 carafe: bottle  
 saraph: wine 𓋴𓏌𓎸  
 şarap: wine  𓋴𓏌𓎸  

@@ -10,7 +10,10 @@ Related to perfective completive
 In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 𓇋𓀁(faire)  
 
 𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ  
-𓋴- Γ- s- 𓊃- causative vs s⇨h⇨ø erosion !  
+𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
+
+𓐍𓈖[[𓌰]]𓂉𓏥   q’nosva 𓂉 ყნოსვა q̇nosva (smell) QED  
+
 
 [𓂦](𓂦) secret  𓏴 ⇨  
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  

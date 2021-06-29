@@ -11,7 +11,7 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 [[𒉽]] Akkadian KUR (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 𑀓 BRAHMI LETTER KA = 4  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
-[[𒄯]] Ḫar  
+[[𒄯]] Ḫar 
 [[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú  
 [[𒆸]] [GUR](gur)4 KÙR Karo 口 kǒu  
 
@@ -33,11 +33,12 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
+[[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz EARTH <> [[half]]  
 [𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
 [𓐍](𓐍) Egyptian Letter *Kr/Cr/Chr/Scr gray/char-coal-black kara  
 [𓊖](𓊖) kaRoad 𓈎 𓄿 𓎛 𓊌 𓏥 mud-plaster ⇔ Granit?  راه‎ râh ରାସ୍ତା raster streets طِريج‎ ṭɪrij  
 [𓂓](𓂓) kArBeit < 𓊖 *KaraBeit urban beith™  
-[𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman …  
+[𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman գործ ɡɔɾż …  
 [𓐍](𓐍)[𓇳](𓇳) KurRad 𐀏𐃏𐀤𓊕〇 Kreis 𒄥 kurru كُرَة‎ kura@AR! кура کره‎ kore Gyros şar chariot > 𐃏 ROTA/[Ratha](Ratha)  
 [𓐍](𓐍)[𓇳](𓇳) Circle Kugel 𒄥 GUR गोला golyó គោល kool ку́ля f kúlja 구 gu globus globula ⇔ ball  
 [𓌝](𓌝)	Karbot 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 chariot 𓅨𓂋𓂋𓇋𓇋𓏏𓌝 chwarriet > 𓎡 𓄿 𓃀 𓏲 karaban caravan :  
@@ -49,7 +50,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓎡](𓎡) carafe غُرْفَة‎ ḡurfa غَرَفَ‎ ḡarafa شَرَاب‎ šarāb => sirup(soup), jar, your, cap>ap=आप 𓎸𓃝 𓎸𓅓𓏲  
 [𓇾](𓇾) 𒆳 KUR Kuhle κλίμα 𓎟 Ⲧⲏⲣ ter³ terrain territory [3](3) 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ⋍ gaol   vs  
-[𓌨](𓌨) Kurgan | church ⋍ care, cure  
+[𓌨](𓌨) Kurgan | church ⋍ care, cure  եկեղեցի jɛkɛʁɛżʰi
 [𓄤](𓄤)[𓄣](𓄣)♡ cardio > heart core 𒊮 cœur še ŠÀ court 𓐍𓂋𓏏𓏛𓏥𓄣𓏤 care couer 𒆠𒅕 ker heart  
 [𓌨](𓌨) Kvr קיר 𓇤 郭 > Wehr, wall 𓉖 𓊋  
 [𓊨](𓊨) खड़ा khaṛā Kar = Stand/Stadt/Stätte  
@@ -60,8 +61,9 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓊋](𓊋) court curved corner ⇔ 𓀄 [cover](cover)  
 [𓉬](𓉬) court/Kadi  
 [𓆣](𓆣) occur < 𓂻 gir, קָרָה‎ kará @Hindu < 𓐍𓊪𓂋𓂋𓆣 scarab 𓆫 scorpion, 𓆣 𓐍𓊪𓂋𓂋 scarab'en > happen  
-[𓆣](𓆣) krabbeln, graben, carve, grave > *h₂éryeti > arable  
-[𓊔](𓊔) carne 𓉓 খানা ⋍ food caro (“flesh”) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓈒 𓇠 [[3]] 𓌽 gerste  
+[𓆣](𓆣) krabbeln, graben, carve, grave գերեզման  ɡɛɾɛzman > *h₂éryeti > arable  
+[[𓍅]] Gruft 𓐍𓏏𓂷 <> 
+[𓊔](𓊔) carne 𓉓 খানা ⋍ food caro (“flesh”) 𓈎𓋴𓌟 (bones) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓈒 𓇠 [[3]] 𓌽 gerste  
 [𓇤](𓇤) cairn [𓊎](𓊎) to [[secure]] grain in [[𓊘]] grainery  
 [𓇏](𓇏)  χώρα χωρίον ἀγρός Acker acre agro akura ⲕⲟⲓ scot? 𓐍𓏏[𓇏](𓇏)𓈅 𐀏𐁀  
 [𓆷](𓆷)𓈇𓏤 𐀀𐀒𐀫𐀸 a-ko-ro-we γεώργιον georgion ⲓⲟϩⲓⲭ  
@@ -70,7 +72,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓊹](𓊹)𓌨𓂋𓈉 Grab negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  
 [𓊭](𓊭) 𓈎𓂋𓋴𓅱𓊭 grave गृह curse™ Sarg@kurgan@Kasach qabaru qbara qboro = bury 𓏂  𓐍𓊪𓏏𓏱 [death]?  
 [𓁀](𓁀) cradle 𓊃𓇥𓂋𓇋𓇋𓏏 𓁀 vs snore  
-[𓊿](𓊿) ערב = غَرْب‎  Grab@ḡarb (west𓋀) Arb = Abend-Land ⇔ [𓅨](𓅨) garb=part 𓋴𓁷𓂋𓀜?  
+[𓊿](𓊿) ערב = غَرْب‎  Grab@ḡarb Greif (west𓋀) Arb = Abend-Land ⇔ [𓅨](𓅨) garb=part 𓋴𓁷𓂋𓀜?  
 [𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Rabe raven (gray-bird / great-bird) [𓅆](𓅆) griffon, gryphon  
 [𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Haraba... > Horvs > [Horus](Horus) , avis  
 [[𓅐]] Geier [[Gaia]] = [[Nature]] / [[Mutter]] Erde für Germanen  
@@ -89,6 +91,7 @@ circle ⇨ 𓊖𓐍𓇳⇨ ... 𓂻 gir ⇔ [𓇾](𓇾)TER > CER
 [𓅨](𓅨) ḡurāb غُرَاب‎ = Rabe = herb, very great [𓅨](𓅨)𓂋𓏏 √gVrt [𓊿](𓊿)  
 [𓁷](𓁷) Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf  
 [𓁷](𓁷) Geber G-B-R ⇔ C-P-R-t Super Duper > Cyber > Hyper > Über > [para](para),pro,vor,fore, 𓁷 [VIR](VIR)  [Super](Super) roots  
+[[𓏜]] գիրք  ɡiɾkʰ Werk <> [[Band]] [Encyclo](circle)pedia
 
 [𓆙](𓆙) KAR™ 𓎡 𓄿 𓂓 𓏤 𓆙 worm qurd キキㇼ ҡорт (qort) (kikir) krimb   ትል (təl) +++  
 [𓆙](𓆙) curve ⇔ [cover](cover) krumm+kraus! garaushum! 𓎼𓄿𓍯𓄿𓈙𓍢 🔴  [kirmis](red)  

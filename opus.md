@@ -1,4 +1,6 @@
-opus [[𓆣]] schaffe  
+opus [[𓆣]] schaffe shop opera
+
+[[𓂓]] [[Work]]-[shop](opus) 𓇋𓇩𓊃𓉐 𓇋𓇩𓋴𓉐 Werkstatt 𓅡𓎡𓂡
 
 [[Caucasian]] verb suffix •opera ɑpʰɑrɑ ɑpʰ ɑrɑ •apra opus ара ɑrɑ ɑpʰ  (vaire,ire)
 ачаҧара ɑçɑpɑrɑ  at͡ʃʰɑpʰɑrɑ

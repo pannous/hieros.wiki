@@ -1,12 +1,12 @@
 ## CUT  
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
-over a thousand words with √CUT root, with sub-clusters in all Eurasian language families.  
+over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] language families.  
 
 𓍬 *(s)ker “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]]   
 
 Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel  
 
-CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut  
+CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut 
 
 [[CHOP]] 𓋴𓍿𓊪𓍉𓏛   [[𓄗]][[𓄘]]  
 CHOP 𓈙𓂝𓀜 copper𓈕 𓎡𓃀𓁸 cephal 𓂓𓄿𓇋𓁸 Schopf  
@@ -21,10 +21,15 @@ Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ⋍ 𓌪 semit/2? /三?
 SHEAR 𓊃𓐍𓌪  => [[hair]]  
 Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]]  
 
+ħað  حاد‎ 
 qata' 	כרת‎  
-قطع‎ 	qáṭaʿa  
-حاد‎ ħað  
-Çatalhöyük ⋍ Cut-Tal-Hügel (cut/fork [through] hill)  
+qáṭaʿa  قطع‎ 	
+ɡɑt͡ʃˀris გაჭრის 
+কাটা kaṭa  
+काटना kāṭnā  
+ਕੱਟਣਾ   کاٹنا kāṭnā  
+cut  കോത് /koːt̪ɨ̆/  కోయు kōyu    வெட்டு ᶝveṭṭu koithu  
+Çatalhöyük ⋍ [[ge]][[teil]]ter Hügel Cut-Tal-Hügel (cut/fork [through] hill)  
 KtLL ⇨ kill qátala qatel קטל‎  
 küt  
 kud  
@@ -39,10 +44,6 @@ cutlery	çatal
 küçük  
 kuchuy  
 karsti  
-কাটা kaṭa  
-काटना kāṭnā  
-ਕੱਟਣਾ 	کاٹنا kāṭnā  
-to cut 	കോത് (/koːt̪ɨ̆/) 	++ … ?	కోయు (kōyu) 	வெட்டு (veṭṭu), (koithu)  
 
 CNT schneid shinel  
 SCHOPF 𓁸 vs SCHER/sHAIR  

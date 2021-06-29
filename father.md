@@ -18,3 +18,8 @@ Likely it was just an orthographic convention: al'pha = [pha](alpha) at beginnin
 𒀜𒁕 [[𒍪]] [[𒈨]] [[𒂗]]  
 Vadda thy me han.  
 I am your father.  
+
+
+[[beat]]er= [[father]] պատերազմ  pɑtɛɾɑzm [[bat]]tle (of fathers/brothers)
+
+enemy
