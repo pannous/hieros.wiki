@@ -1,4 +1,26 @@
-[[𓊨]] stand,still,stell,stasis,stair,step,sit,steh,set,steady <> straight
-[[𓆖]]  
+[[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
+[[𓆖]] stur < s'[[dure]] धीर dhīra  
+[[𓊨]] stand still stell stasis sit [[𓃩]][[𓃫]][[𓐣]]𓀭 seth set steh stuck gestaag  
+[[𓊍]] stair step stapel stack stow store aside  
 
-նստել n[stel](stell) 𐎐[[𐎌]]𐎀 nšᵗả hinstell ასწევს   ɑst͡sˀ ɛvs
+⇔ stock stick stab staff [[stamp]] | pound 𓊪𓂧𓋴𓀜 [[reverse]]  
+𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  
+
+[[𓐓]] strike 𓋴𓐓𓌇 struck straighten vs 𓋴𓈎𓂋𓐓𓋹𓀏 escord [[slave]]  
+
+𓍿𓊃𓍞𓂝 raise, lift up, set up ⇔ zieh!  
+𓍼 𓂻||set out, depart (to)|ziehen  
+𓍑 𓅱 𓂻||go, set out, proceed, attain (a rank), set (of sun)|  
+
+𓎛 [[𓈞]] 𓋴 [[𓀉]] hin[setz](sit)  זיצן‎ هنیشتن‎ hëništen نشستن‎ nešastan  
+hinstell նստել n[stel](stell) 𐎐[[𐎌]]𐎀 nšᵗả ასწევს ɑst͡sˀ ɛvs  
+
+𓐝𓊃𓍘𓇋𓀭 [[Math]]?  
+
+𓌈 𓆓 𓇳 𓂻||set forth at dawn|  
+𓌈 𓆓 𓏴 𓄣 𓏤||be upset, annoyed|  
+𓋴 𓐟 𓄿 𓈎 𓆌 𓏛 𓄣 𓏤 𓂋||set one's heart on|  
+𓋴 𓐓 𓌇||(metal), set up (stairway)|  
+𓋴 𓈎 𓐓 𓌇||knead (dough), get rid of (something), offer, present|  
+𓋴 𓈎 𓐓 𓌇||step out (of feet in dance), work (metal), set up (stairway)|  
+𓋴 𓈎 𓐓 𓌇||strike, strike down, clap (hands), grasp (hand)|  

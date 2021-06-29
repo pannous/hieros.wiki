@@ -20,6 +20,6 @@ Vadda thy me han.
 I am your father.  
 
 
-[[beat]]er= [[father]] պատերազմ  pɑtɛɾɑzm [[bat]]tle (of fathers/brothers)
+[[beat]]er= [[father]] պատերազմ  pɑtɛɾɑzm [[bat]]tle (of fathers/brothers)  
 
-enemy
+enemy  

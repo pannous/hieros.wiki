@@ -5,10 +5,10 @@
 [𓎼](𓎼) giebel  
 [𓆓](𓆓) dqju ?  
 
-Q was a complex sound now simplified to C/K:
-ტკივილი tˀkˀivili  Qual (pain)
+Q was a complex sound now simplified to C/K:  
+ტკივილი tˀkˀivili  Qual (pain)  
 
-There were two variants: QP and TQ
+There were two variants: QP and TQ  
 
 sound | sign | meaning  
 --|------|--------  

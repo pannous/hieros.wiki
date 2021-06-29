@@ -4,8 +4,8 @@ The following signs where consistently painted red:
 
 𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם‎ adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint > ແດງ dǣng  
 𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis > qırmızı :  
-𓍿𓅓𓋴𓏞 ⋍ crimson kırmızı クリムゾン 🔴⚫  
-𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Ketsch-Emmer Carthamos √kirsch vs karun=[green](green) 𓎡𓄿⋍chroma/chlora  
+𓍿𓅓𓋴𓏞 ⋍ crimson kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴  
+𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[green](green) 𓎡𓄿⋍chroma/chlora  
 𓍃 Schlitten tan den = oxi ⋍ 赤 aka rot⇔not  
 𓂝 dan 丹 tan tain dar der(red)  
 𓂧 dar der(red) ^^  

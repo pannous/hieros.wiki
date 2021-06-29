@@ -1,5 +1,5 @@
 [𓋹](𓋹) կյանք   kjankʰ >  
-[𓋹](𓋹) Sanka 生 shēng 身 
+[𓋹](𓋹) Sanka 生 shēng 身  
 Dianka  
 Bionka 𓋹𓋹  
 Vieanka 𓋹  

@@ -3,6 +3,7 @@
 𓄣𓏤 -ment -𐌼𐌿𐌽𐌹 ⇔ •[umni](https://en.wiktionary.org/wiki/-%F0%90%8C%BC%F0%90%8C%BF%F0%90%8C%BD%F0%90%8C%B9#Gothic) -𐌿𐌱𐌽𐌹 -ubni lieben ♡ 𓄣 -ung  
 𒀀[[𒋾]]  
 
+-მენდს -mɛnds rare verb suffix -(in-the-)manner  
 
 𓏠 𓏌 𓏌 𓏌 monument  
 𓏠 𓈖 𓏌 𓅂 monument  

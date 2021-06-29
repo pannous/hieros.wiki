@@ -12,6 +12,7 @@ Xûn 血 хаан къан qan кан kan gan goni gunî خوێن‎ xwén  xwî
 [[TAN]] [ton](pronouns) 𒆠𒇲𒋫𒀭 ki-lá-ta-an 𓎟𓏏 ᵏalle [zusammen](con) / both => 同  
 tamam [تمام](https://en.m.wiktionary.org/wiki/تمام) entirety [[𓊃]] [[com]]pleteness  
 CHAIN ZONE [𓊃](𓊃) 串  
+չուանել çʰuɑn: TIE ⇔ con join  
 COMMON commune most  
 SYM  
 SYS [zusammen](zusammen)  

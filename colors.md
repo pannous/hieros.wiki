@@ -23,12 +23,13 @@ well attested color words:
 
 𓍿 𓅓 𓋴 𓏞|kırmızı|red, ruddy, violet| kırmızı ⇔ Kirsch karmir karim chroma carnelian (skin/meat)  
 𓎡 𓄿 𓅱|carun|GREEN/GRÜN|grün ⋍ gwyrdd@cym ⋍ verd  
+𓎡 𓄿 𓅱|carun|GREEN/GRÜN| կանաչ  kanaçʰ  grün.ig @ Kanack/Karnack <<  
 
 [The Polychrome Hieroglyph Research Project](https://www.phrp.be/index.html)  
 
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
 𓐍 graun Green color chlora [𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍](𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
-[𓐍](𓐍) gray grau char kara  > color kala كحال‎ хура chrome  
+[𓐍](𓐍) [[gray]] grau char kara  > color kala كحال‎ хура chrome  
 [𓆎](𓆎) kharma chrome chemie 𓆏 nigra qerner שְׁחֹרָה‎ sh'khorá vs أَسْوَد‎ ʾaswad schwarz ash-[white](white)  
 𓐍 grau ≠ chrome chroma carne(skin/meat) 黒 kuro 灰色 haiiro hēi  
 𓎡 carun Green  
@@ -51,6 +52,8 @@ well attested color words:
 
 𓊪  pool 青 (ao) blau/green!  
 𓈙 azure wasser blue pool 𓈜 𓈛 vs 𓈙 schwatt  
+𓇯 ⲁⲩⲁⲛ airan blue(-green)  
+𓇯 ⲁⲩⲁⲛ azoren blau  
 𓆷 swamp schwatt 𓈙  
 𓈞𓈟 braune brühe Brunnen ? ⇔ blaun-braun  
 
@@ -119,7 +122,7 @@ lolo le'lun লাল lal red vs lemon
 𓐍𓋴 > kara > gray > cir 𓐍 > sahrā > siyah > schwarz أسود‎, سوداء‎ ʾaswad sawdāʾ Schwatt  
 𓐍𓋴 > kék = blue @ HUN  
 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥||lapis lazuli|caspic ore @ Caspian ⇔ azul azur أزرق 'azraq ⇔ iraq=green  
-𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|  
+𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|kaspit կապույտ kɑpujt "Caspian" casplu > blue  
 𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)|  al'bastru 𓃀 𓆓 𓂂 @Romanian  
 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue| iridescent ⇔ iris cyan? žìlas  
 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue, colour, blue mineral ?|iridescent 파리 푸른 pearl ⋍white ← mavi[t]  ???  

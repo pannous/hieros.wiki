@@ -1,6 +1,6 @@
-𓋴𓈖 [[𓂉]] 𓀁 ყნოსავს qˀnɔs ge.nose smell @ snout 
+𓋴𓈖 [[𓂉]] 𓀁 ყნოსავს qˀnɔs ge.nose smell @ snout  
 𓋴𓈖𓂉𓀁 [[sense]] सूंघना sūṅghnā [[𓌢]]𓈖𓂉  ၼူမ် nom1  
-𓋴𓈖𓂉 𓀁 smell (perfume), breathe (air), kiss @ snout 
+𓋴𓈖𓂉 𓀁 smell (perfume), breathe (air), kiss @ snout  
 𓋴 𓋴𓈖𓂉  breathe, smell  
 𓋴 𓏏 𓐎||odour, smell| stink  
 

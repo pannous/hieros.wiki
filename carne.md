@@ -14,5 +14,5 @@ carne: my [common](con) flesh:
 𓊕 𓈖 𓏏 𓈒 𓏥||carnelian|carnetit? garnet!  
 𓎛 𓅓 𓎼 𓎸||carnelian ➙ garnet!|  
 
-𓋴𓊪𓂋[[𓄭]] spare-rib spare-carne :
-𓋴𓊪𓂋[[𓄭]] sprechen s'[[preach]] *sprekaną speak s'pre.kaną super.kaną [[carne]] se.kaną sagjaną 
+𓋴𓊪𓂋[[𓄭]] spare-rib spare-carne :  
+𓋴𓊪𓂋[[𓄭]] sprechen s'[[preach]] *sprekaną speak s'pre.kaną super.kaną [[carne]] se.kaną sagjaną  

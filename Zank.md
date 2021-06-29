@@ -1,8 +1,8 @@
 Zank seems to be a preserved root:  
 
-Zank [[𓈙]]𓈖𓍿𓏏 ~ Zankᵗ [[𓍲]]𓈖𓍿𓏏 ~ Händel [[𓇉]]𓄿𓂝𓇋𓋳 strife <> [[war]] ?
+Zank [[𓈙]]𓈖𓍿𓏏 ⋍ Zankᵗ [[𓍲]]𓈖𓍿𓏏 ⋍ Händel [[𓇉]]𓄿𓂝𓇋𓋳 strife ⇔ [[war]] ?  
 
-[[𒋾]] ZAN < TIN  *tanþs, from Proto-Indo-European *h₃dónts. 
+[[𒋾]] ZAN < TIN  *tanþs, from Proto-Indo-European *h₃dónts.  
 [[𒋾]] TIN = ZAN [[arrow]] = ZANK / SANKH [[𓋹]]  
 
 1712	仗	zhang4	ZANK	battle	zhàng:仗:⿰亻丈 rén zhàng  

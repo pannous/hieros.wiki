@@ -1,4 +1,4 @@
-[𓎼](𓎼)  
+[𓎼](𓎼)  [[𓐍]] gyro  
 
 gá𒂷 geš 𒍑 Gatt/Gott  
 gi=ge=GIⁿ𒄀 cane  

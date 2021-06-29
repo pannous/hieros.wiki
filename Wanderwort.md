@@ -17,6 +17,11 @@ some prominent examples are:
 𓎛 [𓆰](𓆰) 𓈖 canna (“cane, plant”) 𒌑 šammu <?> 𒉌 šaman oil  
 𓎛 [𓆰](𓆰) 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir  
 
+𓐍 𓈖 𓂋 𓇋 𓍕 𓅪|| criminal , prisoner|Gauner գողանալ ɡɔʁɑnɑl ganove +++  
+𓐍 𓃀 𓈖 𓏏 𓏮 𓀀||criminal| εγκληματικός εcrimãticos < εcribnãticos  
+𓃀 𓈖 𓏏 𓏮 𓀀||criminal|bandit  
+
+
 𓉐𓂋𓏏𓏯𓌾𓏥 fruit פירות‎ peyrót פְּרִי‎ pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
 
 𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ jord [[Geo]]rd [[Kur]]t court ground (h)[[acre]]  
@@ -60,10 +65,10 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 Other wanderworts not attested in Egyptian: ?  
 𓌳𓍿𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  
 
-[[𒆠]]𒍇 •Türgang /takkannu, dakkannu, dukkannu/ dais/shop  דּוּכָּנָא‎ dukkānā “dais” ཚོང་ཁང tshong khang
-𒆠𒍇 Tüchtigkeit **Tech** (business) туька tykə 
+[[𒆠]]𒍇 •Türgang /takkannu, dakkannu, dukkannu/ dais/shop  דּוּכָּנָא‎ dukkānā “dais” ཚོང་ཁང tshong khang  
+𒆠𒍇 Tüchtigkeit **Tech** (business) туька tykə  
 𒆠𒍇 shop: دُكَّان‎ dukkān dükan دکان‎ dokân дюкя́н djukján  দোকান (dükan)  दुकान dukān туька tüka ду̀ћа̄н dùćān Tuktuk  
-𒆠𒍇 = 𓍿 𓅱 𓊍  <> 𓏏 𓈖 𓅷 𓊎 𓏏 𓏤
+𒆠𒍇 = 𓍿 𓅱 𓊍  ⇔ 𓏏 𓈖 𓅷 𓊎 𓏏 𓏤  
 
 
 
@@ -106,4 +111,4 @@ Because of increased [leeway](leeway) to last categories should be weighted lowl
 
 pod(leg)⇔boot⇔foot  
 
-want უნდა	undɑ
+want უნდა	undɑ  

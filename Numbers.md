@@ -279,7 +279,7 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 
 Enigma :  
 რიცხვი (ricxvi) = number rīm⇔[name](name) رقِم‎ ragim regime ριθμό rhythm  
-$# tala tell tall tæl Teil צאָל‎ tsol Zoll Zahl тоо թիվ tʿiv թիւ tʿiw aantal عَدَد‎ ʿadad getal tala(k) luku лік lik liczba helu अंक ãka [𓋹](𓋹)  
+թվել  tʰəvɛl tala tell tall tæl Teil צאָל‎ tsol Zoll Zahl тоо թիվ tʿiv թիւ tʿiw aantal عَدَد‎ ʿadad getal tala(k) luku лік lik liczba helu अंक ãka [𓋹](𓋹)  
 מִסְפָּר‎ mispár 1 [Ziffer](Ziffer)  число́ (ru) n (čisló)  
 𓂋 αριθμός arithmós πλήθος plíthos poly Teil лік lik ellipse? αρι 𓂋 θμό ⇔ sum  
 

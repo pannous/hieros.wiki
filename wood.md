@@ -1,5 +1,5 @@
-փայտ    pʰɑjt   brett > platt > pʰɑjt > wood
-փայտ    pʰɑjt  >  [[bat]] (stick)
+փայտ    pʰɑjt   brett > platt > pʰɑjt > wood  
+փայտ    pʰɑjt  >  [[bat]] (stick)  
 
 wooden cities would leave a trace: ?  
 https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps  

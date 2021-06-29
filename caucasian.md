@@ -16,7 +16,7 @@ Verb/Noun prefix ɑpʰ- abstract [[bu]]-! ubiquitous
 Verb suffix -ɑrɑ -rɑ ⇔ -ier -er [[𓂻]]  
 
 Kartvelian South_Caucasian_languages:  
-Verb prefix და- dɑ- de- (dis¬ des¬ off-)  -дан -dan [[tun]] done -dələ -dele [[do]]
+Verb prefix და- dɑ- de- (dis¬ des¬ off-)  -дан -dan [[tun]] done -dələ -dele [[do]]  
 Verb prefix გა- ga- ge-  
 Verb prefix ʃɛ- se- 𓇉 - mutual [[causative]] ?  
 Verb prefix სანა- sana- შენ ʃɛn- syn- ?  
@@ -27,13 +27,13 @@ Adjective suffix -li -ly  -tʰɛli -del (of,like)  qˀvitʰɛli quittelig (yello
 
 itˀqˀvis    out.qvis  𐌵𐌹𐍃𐍃 𐌵𐌹𐌸𐌰𐌽 say!  
 გადაიხდის   ɡɑdɑixdis   ge.tax(t).is : pay (for)  
-გამოაკეთებს ɡɑ mɔɑkˀɛtʰɛbs  ge.make.tops : make-better < makha
+გამოაკეთებს ɡɑ mɔɑkˀɛtʰɛbs  ge.make.tops : make-better < makha  
 ბანაობს bɑnɑ.ɔbs baden banyar bain baño ва́на vána < balneum βαλανεῖον balaneîon აბაზანა abazana ab-waschen @ Wanne  
 შეკრებს ʃɛkˀrɛbs    se.grabs syn?gather  
 სანახავად მიდის sɑnɑxɑvɑd midis syn.axa.meat : visit  
 აღზრდის ɑɣzrdis a'chird.is raise a chird  
-შეახებს ʃɛ.ɑx ɛbs 𓇉𓄿𓎼𓂻 touch
+შეახებს ʃɛ.ɑx ɛbs 𓇉𓄿𓎼𓂻 touch  
 
-ხმაურობს    xmɑur ɔbs   𓐍𓂋[[𓊤]]𓃭𓅱𓀁  Gemurre Klamauk
+ხმაურობს    xmɑur ɔbs   𓐍𓂋[[𓊤]]𓃭𓅱𓀁  Gemurre Klamauk  
 
 "uma Tüchle, máo.textile 毛 "  

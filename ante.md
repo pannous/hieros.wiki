@@ -1,5 +1,4 @@
-AT < [[𒀜]] ANTE 𓂜 < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to  
-
+a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to  
 
 [[𓏅]]𓈖𓏏 front, [[Kante]] > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí  
 

@@ -1,5 +1,5 @@
 UL [[𒌌]] VL flower  
 
-ყვავილი qˀvɑvili ফুল qphul qflower  гүл gül цвят cvjat گوڵ‎ gull ϩⲣⲏⲣⲓ hrēri
+ყვავილი qˀvɑvili ফুল qphul qflower  гүл gül цвят cvjat گوڵ‎ gull ϩⲣⲏⲣⲓ hrēri  
 
-ghvl > 画 が gáꜜ 画 hual 🌹 花 葩 pʰˤra *baːr “bloom, flower” *bʰleh₃- 
+ghvl > 画 が gáꜜ 画 hual 🌹 花 葩 pʰˤra *baːr “bloom, flower” *bʰleh₃-  

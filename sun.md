@@ -1,13 +1,13 @@
 [𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4  
 
-S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad) 🌞 <> 🌕 סַהֲרָא‎ sahărā ([[moon]]) √shine
+S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad) 🌞 ⇔ 🌕 סַהֲרָא‎ sahărā ([[moon]]) √shine  
 R ⵕ ⵔ Ra 𓇳 日  
 
 [[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ SUN, •saⁿaḫ saʳaḫ identified with Šamaš:  
 𒊓𒄠𒋢𒌝 śa-am-śu-um /śamśum/ Shamash sun  
-𒊓𒄠𒋢𒌝 Shamash 𒀭𒌓 𐤔𐤌𐤔 šmš ܫܡܫܐ‎ šemša שֶׁמֶשׁ‎ šemeš شمس‎ šams 𐣴𐣬𐣴 š'meš  
+𒊓𒄠𒋢𒌝 Šamaš 𒀭𒌓 𐤔𐤌𐤔 šmš ܫܡܫܐ‎ šemša שֶׁמֶשׁ‎ šemeš شمس‎ šams 𐣴𐣬𐣴 š'meš  
 
-Sumera Šamra > summer ամառ  amaɾ 
+Sumera Šamra > summer ամառ  amaɾ  
 
 [𓇳](𓇳)𒀭𒅆𒄿𒌑𒄿𒉌 Šiu̯ini = Shivini, Urartu Sun God  
 [𓇳](𓇳)Šimige, the Hurrian Sun God  
@@ -22,10 +22,11 @@ Sumera Šamra > summer ամառ  amaɾ
 
 sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]  
 
-მზე mzɛ mizra m.sun
+მზე mzɛ mizra m.sun  
 амра    ɑmrɑ    Sum.Ra  
 
-dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴𓏲𓈙𓂋𓇳  ʃr < 𓇶 Sarah 𓈙𓂋𓇳 ʃrɛ~dry
+dry = ցամաք żʰɑmɑkʰ < 𒀭𒌓 summer Šamaš  
+dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴𓏲𓈙𓂋𓇳  ʃr < 𓇶 Sarah 𓈙𓂋𓇳 ʃrɛ⋍dry  
 
 
 MORNING ашара   ɑʂɑrɑ  
@@ -43,3 +44,5 @@ MORNING ашара   ɑʂɑrɑ
 者       sir 者 sara士日  
 
 𓇳 circle ⇔ square [[𒌓]] 日 [[𒄴]]  
+
+YELLOW  դեղին   dɛɣin   dejaune 🌞  

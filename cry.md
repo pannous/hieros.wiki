@@ -5,7 +5,7 @@
 𓎡𓇋𓀁 cry out | [𐌵𐌹𐍃𐍃](chat)  
 𓐍𓂋[[𓊤]]𓃭𓅱𓀁 voice, noise|cry  
 𓐍𓂋𓊤 ყვირის qˀviris cry, shout  
-𓐍𓂋𓊤𓆑𓏮 says (he) Gerede 
+𓐍𓂋𓊤𓆑𓏮 says (he) Gerede  
 𓐍𓂋𓊤 𓋴𓈖𓏥 so say they  
 𓎛𓅱𓏮𓀁 proclaim ⋍ κηρύσσω (kērússō) √cry  
 𓎛𓅨𓂋𓅱𓀁 speak ill?, decry?  
