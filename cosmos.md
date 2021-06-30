@@ -24,6 +24,13 @@ Some hieroglyps/concepts look a bit like puzzle pieces for children:
 [󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign)  
 [[𓃹]] كَوْن‎  kawn (Cosmos / Sein / Sank [[𓃶]])  
 
+The duality of 𓇯 air and earth 𓇯𓏏 is perfectly captured in these forms:
+1. 𓇯 <>  𓇯𓏏
+2. air <> [[earth]]
+3. երկինք  jɛɾkin  <> երկիր jɛɾkir 󴃙 = 𓇯𓏏 earth  երկաթ      <> ɑʐəɥɑn
+4. 𓇯 air <> հող  hɔʁ earth
+
+
 [[𓊖]] cities built "reproducing the model of the [universe](kur)" as described in the Vedas and the Avesta!  
 
 [[𒄭]] GAL > hole whole [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) [[𒆸]] [[口]] kou [[𓎟]] Kuhle vs 🌍 Kugel?  
