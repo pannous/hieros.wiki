@@ -1,5 +1,11 @@
 [Notes](https://github.com/pannous/hieros/blob/master/abc.txt) should be written back to the master table  
 
+In Unicode, Egyptian Hieroglyph Gardiner signs come IN TWO SEPARATE BLOCKS!!!
+0x13000 𓀀… and 
+0xF3000 󳀀… (private, barely used with DUPLICATE signs to first range and other rare signs ) :
+The mirrored version of air 𓇯 is earth 󴃙 = 𓇯𓏏 0xF40D9 but I can't find the font any more;)
+
+
 For most common signs see  ["The Alphabet"](Alphabet)  
 
 You can enter and search those signs with the online [Keyboard/Dictionary](http://hieros.pannous.com/)  
@@ -1094,6 +1100,10 @@ Aa29| [𓐫](𓐫) | |
 Aa30| [𓐬](𓐬) | |  
 Aa31| [𓐭](𓐭) | |  
 Aa32| [𓐮](𓐮) | |  
+
+
+ Egyptian Hieroglyph Format Controls enable full formatting of quadrats
+U+1343x 	 𓐰  	 𓐱  	 𓐲  	 𓐳  	 𓐴  	 𓐵  	 𓐶  	 𓐷  	 𓐸  	
 
 
 󳈐  
