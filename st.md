@@ -1,7 +1,7 @@
 [[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
 [[𓆖]] stur < s'[[dure]] धीर dhīra  
-[[𓊨]] stand still stell stasis sit [[𓃩]][[𓃫]][[𓐣]]𓀭 seth set steh stuck gestaag  
-[[𓊍]] stair step stapel stack stow store aside  
+[[𓊨]] stand гӏант ɣənt still stell stasis sit [[𓃩]][[𓃫]][[𓐣]]𓀭 seth set steh stuck gestaag  
+[[𓊍]] stair (chair) step stapel stack stow store aside  
 
 ⇔ stock stick stab staff [[stamp]] | pound 𓊪𓂧𓋴𓀜 [[reverse]]  
 𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  

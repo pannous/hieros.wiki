@@ -81,6 +81,8 @@ Because of human lazyness and the tendency to save energy, the usual direction o
 Todo: link [list of exceptions](sound-hardening)  
 Once a word is (almost completely) worn down, in extreme cases to a single vowel (aqua => eau => 'o'), it will commonly be recombined with specifications (eau-mineral) and ultimately replaced with specifications, grammatical variants, different roots or reset to older versions of the words roots. It can also be re-imported through (un)grammatical variants of neighbor languages.  
 
+# ablauts
+While ablauts in nouns are often free and devoid of semantic patterns, ä,ö,ü,y sometimes derive from clusters (ag/ar…)
 
 kh θ th => real sound change!  
 BONE ոսկոր  ʋɔskɔɾ voskeor (Fuß 𓃀 ʋɔtkʰ) ostheo  ὀστέον  

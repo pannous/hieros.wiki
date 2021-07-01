@@ -11,8 +11,9 @@
 𓍲 𓈖 𓆭	tree(n)  *dréwom δροόν droón strong, stramm Stamm  [[dura]]m 𒋫𒀀𒊒 tāru दारु dā́ru “wood” द्रु drú “tree  
 
 <<<<<<< HEAD  
+tree < [[timber]]i [[amber]]
 TR/DR persian R1b branch  
-𓋴𓆭 TREE    ծառ żaɾ ծaree ⇔ LEAF    տերեւ   tɛɾɛv   treeof  
+𓋴𓆭 TREE    ծառ żaɾ ծaree ⇔ LEAF    տերեւ   tɛɾɛv   tree.of  
 𓋴𓆭 BIRCH   ցարասի  żʰɑɾɑsi  
 𓋴𓆭 PINE    սոճի    sɔçi  
 

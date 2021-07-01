@@ -1,12 +1,19 @@
 CON megaroot represented as 𓎛𓈖𓂝 and [𓊃](𓊃) / [𓍿](𓍿) / [[𓍱]]  in Egyptian  
 
-todo: merge into 𓊃  
+todo: merge into 𓊃, but also other roots:
+
+[[𓊃]] [[SYN]] 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...    
+𓎷 cone stone : c̣ona = weight (𓌳𓏏𓎷 [[measure]] granite > gram)  
+[[𓊌]] سنگ‎ (sang, “stone”) ծանր żanɾ  
+𓂧𓈖𓋴𓍖𓊌  წონა čˀɔnɑ… ծանր canr წონა c̣ona (•con…?) <> dense سنگین sangin <!>
+𓋩𓏤𓊌||seal|signet (weight and value of a twelfth of one deben) sankett 
+𓋩𓐍𓏏𓏜 contract
+
 
 [[comme]]  
 [[KUM]] 𒈪𒅍𒆪𒌝 mi-íl-ku-um mit-ihr-com (with her)  𒉺𒊏𒀝𒅗𒄠 para.kom together  
 [[KUM]]  𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !  
 [[KIN]] [[𒆠]]𒈠 KIM [[𒄯]] KÍN  [[same]]; corresponding (to one another); like (one another)  
-SYN 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
 Xûn 血 хаан къан qan кан kan gan goni gunî خوێن‎ xwén  xwîn @[Kurdish](Kurdish)  
 [[TWIN]] [[𓌢]] [2](2) 𒄷𒄭 dāmu ደም däm adam דָּם‎ dam vs արյուն aryun 𐎄𐎎 d-m dame [don](don)  
 [[TAN]] [ton](pronouns) 𒆠𒇲𒋫𒀭 ki-lá-ta-an 𓎟𓏏 ᵏalle [zusammen](con) / both => 同  

@@ -27,7 +27,7 @@ Some hieroglyps/concepts look a bit like puzzle pieces for children:
 The duality of 𓇯 air and earth 𓇯𓏏 is perfectly captured in these forms:
 1. 𓇯 <>  𓇯𓏏
 2. air <> [[earth]]
-3. երկինք  jɛɾkin  <> երկիր jɛɾkir 󴃙 = 𓇯𓏏 earth  երկաթ      <> ɑʐəɥɑn
+3. երկինք  j[[ɛ]]ɾkin  <> երկիր jɛɾkir 󴃙 = 𓇯𓏏 earth  երկաթ      <> ɑʐəɥɑn
 4. 𓇯 air <> հող  hɔʁ earth
 
 

@@ -25,6 +25,9 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 𓎛 [[𓌴]] 𓏏 𓈒 𓏥 salt|halltu@cym Halaitz ἁλίζ αλάτι aláti ἅλς háls  
 [[𓎛]] [[𓌴]] 𓏏 𓈒 𓏥 salt|𓋴• shalis saletz ال.صلت=salt Salz  塩 しお shio(l) [[石]] só suola соль сіль नुन sol  
 
+
+Some forms might have arisen through S>Š>H>° erosion
+
 part ⇨ separate  
 peek ⇨ spectate, spy  
 cut ⇨ sect…  
@@ -36,8 +39,10 @@ Haar/hair 𓎛 ⇨Schär [[𒋠]] [[𓁸]]  scher
 Bach => sebach(im) سابحة = swim / sich baden  
 Halt ⇨ shelter  
 Hut ⇨ Schutz (protection)  
+Trasse ⇨ Strasse
 halt ⇨ shelter / shield / Schuld?  
-guild/gold/Geld =>  skéltis Schuld  
+hut 𓉗 => shed
+guild/gold/Geld => skéltis Schuld  
 Himmel ⇨ schimmer => shine <= Son™ ??  
 dreel(wheel) ⇨ control  
 creel 𓐍𓈖𓏛 ⇨ 𓋴𓈖 𓐍𓈖𓏛 control ©  
@@ -103,7 +108,6 @@ acha (rule) ⇨ sachem
 acra? ⇨ sacra  
 guitar ⇨ sagittarius ƒ  
 
-Some forms might have arisen through S>Š>H>° erosion  
 
 𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 

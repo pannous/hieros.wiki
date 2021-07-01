@@ -1,11 +1,16 @@
 [𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4  
 
+cardinal
+South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭𒌓 [[mizraim]] 
+
 S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad) 🌞 ⇔ 🌕 סַהֲרָא‎ sahărā ([[moon]]) √shine  
 R ⵕ ⵔ Ra 𓇳 日  
 
 [[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ SUN, •saⁿaḫ saʳaḫ identified with Šamaš:  
 𒊓𒄠𒋢𒌝 śa-am-śu-um /śamśum/ Shamash sun  
 𒊓𒄠𒋢𒌝 Šamaš 𒀭𒌓 𐤔𐤌𐤔 šmš ܫܡܫܐ‎ šemša שֶׁמֶשׁ‎ šemeš شمس‎ šams 𐣴𐣬𐣴 š'meš  
+
+
 
 Sumera Šamra > summer ամառ  amaɾ  
 

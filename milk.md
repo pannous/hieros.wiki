@@ -1,3 +1,4 @@
+[𓏇](𓏇) მილაკი  milɑkˀi tube
 [𓏇](𓏇) milk mi.like galac  𓏇≠𓄡  
 
 𓇋[[𓁹]]𓏏𓏏𓏊 a'MIRt ⇔ MILk  

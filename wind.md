@@ -17,6 +17,8 @@
 𓊡 #TA[w](w) Tauen 𓏲   ⇔ [𓍲](𓍲)𓈖𓍢 schnur  
 𓊡 #TA[w](w) storm-wind  𒂈 DUN4 (wind; north; storm)  
 
+𓊖 [[cardinal]] 𓊖 coordinates directions <> 4 [[wind]]s coort@LAT
+𓊖 гӏуркх ɣu͡ʊrq pole <> [[circle]]  
 
 
 

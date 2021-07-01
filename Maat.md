@@ -1,8 +1,11 @@
 C10 𓁦 Maat 𓁧 "justice"  Ma`at [[𓁦]]  
 [W](mw)ahrheit 𓅓[[𓌷]]𓂝𓏏𓆄𓏛𓏥 truly truthfully true  
 Math mathematics "law" "rules" "truth" systematics ճշմարտություն çəʃmɑɾtutʰjun  ⋍ sysmartition  
+სიმართლე  simɑrtʰlɛ  sym.arta sym.maat  (𐎠𐎼𐎫 /arta/ <> аиаша ɑiɑʂɑ assure azura) => smart  
+systhematics => ճշմարտություն   t͡ʃəʃmɑɾtutʰjun sys.Mathe.tion 𓌴𓐙𓂝𓏏𓏯𓏜 𓁦 [[reanalysis]]
 Math™e [[𓋬]][[Ω]][[𓌄]][[𓌅]] Demeter teadma@Urlaic truth.mak  
 Meter Maß ⇦ ܡܛܪܐ‎ meṭrā מָטָר‎ matár مطر‎ mwater Wasser [[𓇲]] / Regen Stand  
+Maß <> амзыз   ɑmzɨz       მიზეზი  mizɛzi (reason)
 Meter [[𓍰]]𓏏 measure مؤسسة ! 𓌓𓏏𓏤 Maß 𓏠𓈖𓏴𓏌 [[Menge]] [[𓍅]] 𓍆 (Vollmaß) 𓎔𓏛𓅓 corn-measure 𓋾𓈎𓏏𓌽 = 𓌿  
 Maß 𓅓𓂝𓆼𓄿𓏏𓌙𓌙𓍝 balance Mathat ⇔ ⲙⲁϣⲓ muwazana  
 Mother [𓅐](𓅐)  
