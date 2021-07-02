@@ -1,0 +1,33 @@
+# bind  
+
+bind < bin.[[do]] < bi [[2]] ⇔ combine [[part]]ner but very productive root on its own ⇔ [[box]] [[pack]]  
+
+92  本   ben3    BAND √ BIND     BIN√/roots or stems of plants/origin/source/this/the current/root/foundation/basis/(a measure word) běn:本:⿻木一 mù yī  
+858 编   bian1   BIND BAND   weave/plait/organize/group/arrange/edit/compile/write/compose/fabricate biān:编:⿰纟扁 mì biǎn  
+141 并   bing4   bi.ang 2*1 both bindge  and/furthermore/(not) at all/simultaneously/also/together with/to combine/to join/to merge/amalgamate/combine/and/also/together with    bīng:并:⿱丷开,⿱䒑廾 bā kaī yì cǎo gǒng  
+2978    绷   beng1/beng3 Bind ++     to bind/to have a taut face|to stretch/taut/to tie/ bēng:绷:⿰纟朋 mì péng  ⇔ band  
+2421    绑   bang3   BIÑDge  to tie/bind or fasten together  bǎng:绑:⿰纟邦 mì bāng  
+1298    伴   ban4    BANDE BIND  a partner/companion or associate/to accompany/comrade   bàn:伴:⿰亻半 rén bàn  
+3749    鬓   bin4    Bind-hair   hair on the temples bìn:鬓:⿱髟宾 biāo bīn  Schläfe  
+1267    闭   bi4 bind    to close/stop up/shut/obstruct  bì:闭:⿵门才 mén caí  
+3647    弼   bi4 bind ⋍ 帮 bang    assist  bì:弼:⿲弓百弓 gōng baǐ gōng  
+2577    缚   fu2 < pʰɨo fu⋍bund to bind/to tie  fú:缚:⿰纟尃 mì bo/fu ⇔ pa̍k  
+
+მიაბამს miɑbɑms    mob.am / me.bin.de (bind)  
+
+Questionable:  
+3965    殡   bin4    Bye / Binde / beende    a funeral/to encoffin a corpse/to carry to burial   bìn:殡:⿰歹宾 daǐ bīn  
+3570    拌   ban4    B2 com.bind to mix/mix in/to toss (a salad) bàn:拌:⿰扌半 shǒu bàn  
+
+
+bind ⇔ [[cord]]  
+
+3764    箍   gu1 Gurt g’hoop hoop/bind with hoops    gū:箍:⿱⺮㧜 zhú ?  
+
+[[syn]] [[zusam]] zam ∑  
+1411    扎   za1/zha1/zha2   ZAM ∑   to tie/to bind/tie with string or ribbon/bind with rope or cord/to stop/to prick/to run or stick (a needle/etc.) into/penetrating (as of cold)/struggle zhā:扎:⿰扌乚 shǒu yǐ  
+998 束   shu4    ∑   bunch/(a measure word)/to bind/to control   shù:束:⿻木口 mù koǔ  
+
+[[join]] [[tie]] [[tread]]  
+236 结   jie1/jie2   TIE     knot/sturdy/to bear (fruit)/bond/to tie/to bind jiē:结:⿰纟吉 mì jí  
+216 系   xi4 tie?    be/connection/relation/tie up/bind/be/system/to tie/department/faculty/connect/to tie   xì:系:⿱丿糸 piě mì  
