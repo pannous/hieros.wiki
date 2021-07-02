@@ -1,13 +1,13 @@
 [Notes](https://github.com/pannous/hieros/blob/master/abc.txt) should be written back to the master table  
 
-In Unicode, Egyptian Hieroglyph Gardiner signs come IN TWO SEPARATE BLOCKS!!!
-0x13000 𓀀… and 
-0xF3000 󳀀… (barely used, DUPLICATE signs to first range and other rare signs ) :
-The second block can be displayed using the [Aegyptus](fonts/Aegyptus.otf) font and can be tested [here](http://rhbarnhart.net/Aegyptus_character_list.html) .
+In Unicode, Egyptian Hieroglyph Gardiner signs come IN TWO SEPARATE BLOCKS!!!  
+0x13000 𓀀… and  
+0xF3000 󳀀… (barely used, DUPLICATE signs to first range and other rare signs ) :  
+The second block can be displayed using the [Aegyptus](fonts/Aegyptus.otf) font and can be tested [here](http://rhbarnhart.net/Aegyptus_character_list.html) .  
 
-𓀀~󳀀 is not displayed correctly in firefox even if Aegyptus is installed! Maybe because it is private font.
+𓀀⋍󳀀 is not displayed correctly in firefox even if Aegyptus is installed! Maybe because it is private font.  
 
-The mirrored version of air 𓇯 is earth 󴃙 = 𓇯𓏏 0xF40D9 
+The mirrored version of air 𓇯 is earth 󴃙 = 𓇯𓏏 0xF40D9  
 
 
 For most common signs see  ["The Alphabet"](Alphabet)  
@@ -1106,8 +1106,8 @@ Aa31| [𓐭](𓐭) | |
 Aa32| [𓐮](𓐮) | |  
 
 
- Egyptian Hieroglyph Format Controls enable full formatting of quadrats
-U+1343x 	 𓐰  	 𓐱  	 𓐲  	 𓐳  	 𓐴  	 𓐵  	 𓐶  	 𓐷  	 𓐸  	
+ Egyptian Hieroglyph Format Controls enable full formatting of quadrats  
+U+1343x 	 𓐰  	 𓐱  	 𓐲  	 𓐳  	 𓐴  	 𓐵  	 𓐶  	 𓐷  	 𓐸  
 
 
 󳈐  

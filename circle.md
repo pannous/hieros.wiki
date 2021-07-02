@@ -5,42 +5,42 @@
 𓃉 𓋪 κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos, “ring” (ri/ri swap)  
 𓃉 𓋪 Kreis *krītaną “to scratch; carve”  
 
-## krumm worm
-𓎡𓄿𓂓𓏤𓆙 karka <> ҡорт qort ʋɔɾtʰ
-Kvar.ma GVRM Gewürm worm https://en.wiktionary.org/wiki/worm#Translations
+## krumm worm  
+𓎡𓄿𓂓𓏤𓆙 karka ⇔ ҡорт qort ʋɔɾtʰ  
+Kvar.ma GVRM Gewürm worm https://en.wiktionary.org/wiki/worm#Translations  
 
 
 ## circle  
-စကြာ ca.kra chakra
-چرخ‎ čarx
-𐫝𐫍𐫡‎‎ čahr (char<>Schnörkel!)
-•kurbas > ክብ kəb
-кръг krǎg
-круг kruh
-kör
-xirr خڕ‎ 
-го  ɡō  gyr!    
-წრე čˀrɛ    gyr!    
-агьагьа ɑ ɡʲeɡʲel ~ circle  
-կես kɛs Kreis kružnica
-ديرة‎ dayira dairə > turn,dreh > yira < •da.gyra
-tserclju circle 
-serke(sic) 
-སྒོར་སྒོར sgor-sgor
+စကြာ ca.kra chakra  
+چرخ‎ čarx  
+𐫝𐫍𐫡‎‎ čahr (char⇔Schnörkel!)  
+•kurbas > ክብ kəb  
+кръг krǎg  
+круг kruh  
+kör  
+xirr خڕ‎  
+го  ɡō  gyr!  
+წრე čˀrɛ    gyr!  
+агьагьа ɑ ɡʲeɡʲel ⋍ circle  
+կես kɛs Kreis kružnica  
+ديرة‎ dayira dairə > turn,dreh > yira < •da.gyra  
+tserclju circle  
+serke(sic)  
+སྒོར་སྒོར sgor-sgor  
 •snor-gor 𓈙𓈖𓍶 Schnörkel sirkel  
-κύκλος kúklos cyclos
+κύκλος kúklos cyclos  
 מַעְגָּל‎ ma'agál < ma.gvl > गोल gol cylch حلقه‎ halqe  
-מַעְגָּל‎ ma'agál < ma.gyro > 丸 まる, maru
-•kurung Kring •cringe hringur
-•kurung •krong ກົງ kong
-gvrn gvn 𓈙𓈖𓍶 원 won
-dçyrgl > دۈگلەك‎ düglek
-dçyrgl > •dçyngl > dongle
-ديرة‎ dayira dairəⁿ > turn đường tròn 
+מַעְגָּל‎ ma'agál < ma.gyro > 丸 まる, maru  
+•kurung Kring •cringe hringur  
+•kurung •krong ກົງ kong  
+gvrn gvn 𓈙𓈖𓍶 원 won  
+dçyrgl > دۈگلەك‎ düglek  
+dçyrgl > •dçyngl > dongle  
+ديرة‎ dayira dairəⁿ > turn đường tròn  
 dāyrá دايره‎ | rudè, rudi Rad [[reverse]]  
 
-# Out of tree words:
-𓎫 مندل‎ mandal <> מַעְגָּל‎ ma'agál mandel
+# Out of tree words:  
+𓎫 مندل‎ mandal ⇔ מַעְגָּל‎ ma'agál mandel  
 
 [[kur]] vs square, [[karo]]  
 𓂓𓂓𓌨𓌨[[𓊖]][[𓊖]] Kerker = dungeon 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆 𓐍𓈖𓌰 төңөлүк töngöl tangle  
@@ -114,7 +114,7 @@ avrundad rundad rund
 redondo  
 rotondo (plump)  
 գուլ    ɡul (blunt)  
-χείρ ձեռք ձɛrkʰ chirog 𓂧 <> 𓐍𓈖𓂧 (round/flat hand)
+χείρ ձեռք ձɛrkʰ chirog 𓂧 ⇔ 𓐍𓈖𓂧 (round/flat hand)  
 
 # round (complete)  
 regolare regular rōnaki  
@@ -171,6 +171,6 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 <???> STIR  խառնել  χɑrnɛl  
 <???> RINSE   ողողել  ʋɔʁɔʁɛl  
 
-𓐍 ~ 𓆇 Eggr ?
-акəтаӷь ɑkʼətʼɑʁʲ
-კვერცხი kˀvɛrčʰxi
+𓐍 ⋍ 𓆇 Eggr ?  
+акəтаӷь ɑkʼətʼɑʁʲ  
+კვერცხი kˀvɛrčʰxi  

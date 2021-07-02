@@ -5,11 +5,11 @@ https://en.wikipedia.org/wiki/South_Caucasian_languages :
 https://en.wikipedia.org/wiki/Kartvelian_languages  
 https://github.com/pannous/hieros/blob/master/dicts/swadesh/caucasian.tsv  
 
- The centrality of [[CHG]] in the spread of PIE is evident in that often all roots are represented in the 3 Caucasian families (plus Armenian)                         
+ The centrality of [[CHG]] in the spread of PIE is evident in that often all roots are represented in the 3 Caucasian families (plus Armenian)  
 
-ma.skin <> ka.skin kašiⁿ կաշ [[𒋢]] KUŚ   
+ma.skin ⇔ ka.skin kašiⁿ կաշ [[𒋢]] KUŚ  
 mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  
-masken մաշկ  mɑʃka 𓄟𓂓𓄛      
+masken մաշկ  mɑʃka 𓄟𓂓𓄛  
 
 
 PIE: [[armenian]]  

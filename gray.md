@@ -4,7 +4,7 @@ Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)
 
 [[𓐍]] gray ⋍ char-coal-black @ Turk (хура,кiр,kirli), Slavic(černý), Mongolian (хар), Japanese (黒 くろ kuro), Hindi काला kālā, Bantu (**[umu](µ)**kara)  
 
-𓐍 kako = black
+𓐍 kako = black  
 𓐍 gray grey  
 𓐍 գորշ  ɡɔɾʃ  
 𓐍 կեղտոտ kɛʁtɔt dirty  

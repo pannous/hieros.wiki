@@ -5,12 +5,12 @@
 
 [[𓍲]] 𓈖	ⲧⲱⲛ,tṛ́ṇa,χλόη,turn,trenn,tṇṛ́a,tundra,thunder,tornado,Taur > thalassa स्तन stana𓏏𓏏,ocean,don,zank,χειμ,σχοιν,σεισμ, sinew  
 𓍲 𓈖 𓆭   δένδρον déndron : tree [[symmetry]]  !  
-𓍲 𓈖 𓆭	tree(n)  *dréwom δροόν droón strong, stramm Stamm  [[dura]]m 
+𓍲 𓈖 𓆭	tree(n)  *dréwom δροόν droón strong, stramm Stamm  [[dura]]m  
 
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  
-𒋫𒀀𒊒 tāru 
-दारु dā́ru “wood” 
+𒋫𒀀𒊒 tāru  
+दारु dā́ru “wood”  
 द्रु drú “tree  
 𐬛𐬁𐬎𐬭𐬎‎ dāuru  
 𐎭𐎠𐎽𐎢𐎺 d-a-ru-u-v /dāruv/ دار‎ (dår دو‎ (do) δʾr  [[Tocharian]] or “wood” [[朵]] duo *doːlʔ “Hanging from a tree”  
@@ -22,7 +22,7 @@ truncate tree-cut *twerḱ- (“to cut”) σάρξ sárx
 
 Tree 𓂧 𓄿 𓃀 𓆳 [Traube](fruit) tropf trophe 𒋫𒊒𒌒𒍣 ta-ru-up-zi /tarupzi/ “collect“ [[tragen]] trap tarp ⇔ trip troop  
 
-tree < [[timber]]i [[amber]]
+tree < [[timber]]i [[amber]]  
 TR/DR persian R1b branch  
 𓋴𓆭 TREE    ծառ żaɾ ծaree ⇔ LEAF    տերեւ   tɛɾɛv   tree.of  
 𓋴𓆭 BIRCH   ցարասի  żʰɑɾɑsi  

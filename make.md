@@ -7,8 +7,8 @@ see [[ma]].[[ge]] [[𓋴]] causative prefixes
 -μαι mai moi suffix ἕζομαι (neuter=>me in Persian)  
 meg- rare hungarian verb prefix:  megüt, üt = (make) hit    /  megöl öl  make-ill kill  
 
-1. 𒉡𒊻𒍣 nu-uz-zi Nutzen
-2. 𒉡𒊻𒍣 mu-c-ce make (suffix)
+1. 𒉡𒊻𒍣 nu-uz-zi Nutzen  
+2. 𒉡𒊻𒍣 mu-c-ce make (suffix)  
 
-1. 𒉡𒍣 nu-zi Nutzen
-2. 𒉡𒍣 mu-ce make (suffix)
+1. 𒉡𒍣 nu-zi Nutzen  
+2. 𒉡𒍣 mu-ce make (suffix)  

@@ -1,4 +1,4 @@
-[𓍕](𓍕)  [[𓐠]]  [[𓐟]]  букъ  bu͡ʊqʼ back bug : [[bend]]
+[𓍕](𓍕)  [[𓐠]]  [[𓐟]]  букъ  bu͡ʊqʼ back bug : [[bend]]  
 
 [[𓄪]]  ⋍ [[𓄩]] ⋍ [[𓄦]] in posterior posture [[spine]] (back)  
 

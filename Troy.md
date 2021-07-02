@@ -1,4 +1,4 @@
-𒋫𒊒𒄿𒊭 Truwisa Troy ! ( [[𒌷]][[𒃾]]𒇻𒊭 Wilusa)
+𒋫𒊒𒄿𒊭 Truwisa Troy ! ( [[𒌷]][[𒃾]]𒇻𒊭 Wilusa)  
 
 
  the Troy VIIb 2 city was destroyed by fire, an event at least contemporary to that in Hattusas. The existence of a new pottery (Knobbed Ware) of north Balkanic origin29 in the destruction level  

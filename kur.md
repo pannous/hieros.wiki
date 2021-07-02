@@ -21,7 +21,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 
 [𓊖](𓊖) Gorod го́род قريت 𓊖𓏏𓏤 ⋍ city quarters [4](4)  
 [𓊖](𓊖) court כְּפַר 거리 hoard hOrt 京 Kyo® 서울  *KarBait > юрт yurt urbis, orbit, Kürbis ...  
-[[𓊖]] coordinates => [[cardinal]] 𓊖 
+[[𓊖]] coordinates => [[cardinal]] 𓊖  
 [𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  𒁲 𒊑 zaqāru “to build high” 𒅆𒂍𒉪 ziggurat  
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Goth) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
 [𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير‎ [[𓅆]]  
@@ -112,9 +112,9 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 𓌨 KUR 𒆠 country, lower 𓌨, down below kar-dan  
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ ⚫ [𓐍](𓐍) Gyro  
 
-🗻 KUR kor гӏоро  ɣoro > [cool](https://en.wiktionary.org/wiki/snow#Translations) gelato  freeze vereise იყინება iqˀin-ɛbɑ iceing    
-🗻 KAR аҵаара ɑ čʼɑɑrɑ <> սառչել  sɑrçʰɛl sꜣrꜣq 𓐠 𓏤 𓂋 𓏤 𓏘 𓅱 𓇲 𓏤𓏤𓏤 [snow](https://en.wiktionary.org/wiki/snow#Translations)
-🗻 tell 𓏏𓈋 => تلج‎ talg
+🗻 KUR kor гӏоро  ɣoro > [cool](https://en.wiktionary.org/wiki/snow#Translations) gelato  freeze vereise იყინება iqˀin-ɛbɑ iceing  
+🗻 KAR аҵаара ɑ čʼɑɑrɑ ⇔ սառչել  sɑrçʰɛl sꜣrꜣq 𓐠 𓏤 𓂋 𓏤 𓏘 𓅱 𓇲 𓏤𓏤𓏤 [snow](https://en.wiktionary.org/wiki/snow#Translations)  
+🗻 tell 𓏏𓈋 => تلج‎ talg  
 
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
@@ -225,10 +225,10 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
 [[𒉽]] KUR [[𓏴]] Kreuz / cross  
 [[𒆜]] KASKAL  •cross •calla de camino (road)  
 [[𒆜]] [caravan](http://www.sumer.grazhdani.eu/index.php)  
-[[𒄯]] 1. kursan slave  ⇔ Kerker = Kur ⇔ court 2. equal 
-[[𒄯]] 𒄯𒊕 ḪUR.SAG  [[Kur]]Schan mountains 𓈋𓏤
+[[𒄯]] 1. kursan slave  ⇔ Kerker = Kur ⇔ court 2. equal  
+[[𒄯]] 𒄯𒊕 ḪUR.SAG  [[Kur]]Schan mountains 𓈋𓏤  
 [[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz EARTH ⇔ [[half]]  
-[[𒌴]] UR harvest, gather, grab < [[KUR]]
+[[𒌴]] UR harvest, gather, grab < [[KUR]]  
 [[𒊹]] šar ŠÁRA schwarz [𒈪](𒈪)  𒅎 šāru:wind/clay/im.  
 [𓈉](𓈉)𓈊 ⋍ land [𓌨](𓌨) Kuras 𐎘𐎍𐎘 Circ 4/3 𒆳 Third Terra [𓇾](𓇾)  
 [𓉗](𓉗) quarters quartier qhats hut  

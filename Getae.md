@@ -26,12 +26,12 @@ Notably Most of them have origins in the mountainous regions around [[Sumer]].
 
 Several [Kassite](https://en.wikipedia.org/wiki/Kassites) leaders may have borne Indo-European names, and they may have had an Indo-European elite similar to the Mitanni  
 
-Keteaian > Hatti because 𒀭𒋼𒂊𒇷𒁉𒉡𒌑 Te-e-li-pí-nu-ú Telipinu 🐬 > Telephos
+Keteaian > Hatti because 𒀭𒋼𒂊𒇷𒁉𒉡𒌑 Te-e-li-pí-nu-ú Telipinu 🐬 > Telephos  
 𓐍𓏏𓍔𓄿𓌙 [[𒄩]]𒋾 ḫatti חִתִּי‎ (ḫītī)  ხეთი (xeti) @ Anatolia Hattia Hittites [[𓄂]]  
 Hittites = 𒉈𒅆𒇷 nešili @ Nesa Cilici Nysa (Dionysos) [[nagar]] Nathal?  
 𓅓 𓂠 𓍿 𓈖 𓈉 Mitanni: [[𒈨]][[𒋫]][[𒉌]] Me-ta-ni [[𒈪]][[𒋫]][[𒀭]][[𒉌]] mi-ta-an-ni[[𒌷]]  
 
-[Hittite King list](https://web.archive.org/web/20130729215948/http://www.hittites.info/history.aspx?text=history%2FMiddle+Empire.htm)
+[Hittite King list](https://web.archive.org/web/20130729215948/http://www.hittites.info/history.aspx?text=history%2FMiddle+Empire.htm)  
 
 𓄂𓃠𓃬𓃒𓃾𓄀 The earliest evidence of **cattle herding** in south Asia comes from the Indus River Valley site of [Mehrgarh](Mehrgarh) and is dated to 7,000 YBP.  
 

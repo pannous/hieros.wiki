@@ -1,8 +1,8 @@
 FOX ⇔ Wolf, jackal, lion/Löwe, Räuber rw ...  
 
-[[𒈜]] LUPo
+[[𒈜]] LUPo  
 
-𐍆𐌰𐌿𐌷𐍉 fauhō Faucher
+𐍆𐌰𐌿𐌷𐍉 fauhō Faucher  
 
 狐狸 fù-lì wolf  աղվես [w]ałves  
 狐狸 fù-lì foxl  

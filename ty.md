@@ -1,7 +1,7 @@
 [𓍔](𓍔) [𓍘](𓍘)𓏤 Tiegel (kiln/pestle) ≠ [𓍑](𓍑) 𓍒 𓏙 𓐬 𓐭 𓐢 𓐡  𓍓  
 
--ութիւն -utʿiwn -ություն -utʰjun
--ition *-tyon -ity -ety ty
+-ութիւն -utʿiwn -ություն -utʰjun  
+-ition *-tyon -ity -ety ty  
 -𓌙 tion -tang -𓏏𓅱𓍱 -[[𓏛]]  
 
 

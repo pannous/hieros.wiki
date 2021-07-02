@@ -1,7 +1,7 @@
 # bat beat < 𓀧 pound 𓊪𓂧𓋴𓀜 | stab [[reverse]]  
 
 bat beat [[battle]] fight  
-алаба   ɑlɑbɑ   al'bat
+алаба   ɑlɑbɑ   al'bat  
 beater= [[father]] :  
 պատերազմ  pɑtɛɾɑzm [[bat]]tle (of fathers/brothers)  
 

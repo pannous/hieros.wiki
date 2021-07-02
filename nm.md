@@ -1,5 +1,5 @@
-# nm
+# nm  
 
-n <> m is a frequent [[sound change]]  
+n ⇔ m is a frequent [[sound change]]  
 
-German -n suffix corresponds to Gothic -m 
+German -n suffix corresponds to Gothic -m  

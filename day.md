@@ -1,6 +1,6 @@
 di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag  
 
-दिहाड़ा di[hāṛā](hour) houra < 𓋴𓅱𓇳𓏥 sahra օր ɔɾ 𓇳 ray ruz
+दिहाड़ा di[hāṛā](hour) houra < 𓋴𓅱𓇳𓏥 sahra օր ɔɾ 𓇳 ray ruz  
 
 𓇋 𓏏 𓂋 𓇳 iteration, [[dura]]tion, time ⇔ [[water]]s  
 𓇋 𓍿 𓂋 𓅱 𓆴 seasons, iterations  

@@ -1,2 +1,2 @@
-[𓏠](𓏠)  gammon
-ɑχəmɑrrɑ a gamer
+[𓏠](𓏠)  gammon  
+ɑχəmɑrrɑ a gamer  

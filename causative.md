@@ -14,14 +14,14 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 [𓂦](𓂦) secret  𓏴 ⇨  
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  
 
-In Cuneiform it may be expressed via 𒋗 šu® or the «generator» GUNU ~ 𒆦 ligature
-𒅆 IGI Auge eye
-𒅊 IGI{GUNU} be bright, shine, see 
-𒄩  kud : cod-fish => 
+In Cuneiform it may be expressed via 𒋗 šu® or the «generator» GUNU ⋍ 𒆦 ligature  
+𒅆 IGI Auge eye  
+𒅊 IGI{GUNU} be bright, shine, see  
+𒄩  kud : cod-fish =>  
 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
-In Akkadian the Š-stem is formed by adding a prefix š-, and these forms are mostly causatives. 
-Causative or intensive forms are also formed with the doubled D-stem. გა [[DO]] (Tat) 
+In Akkadian the Š-stem is formed by adding a prefix š-, and these forms are mostly causatives.  
+Causative or intensive forms are also formed with the doubled D-stem. გა [[DO]] (Tat)  
 
 𓐍𓂋𓀒𓂝 crumble,fall down  => 𓊃 𓐍 𓂋 𓀒 𓂝 screw/throw down  
 
@@ -31,7 +31,7 @@ Causative or intensive forms are also formed with the doubled D-stem. გა [[D
 [[𓎛]] [[𓌴]] 𓏏 𓈒 𓏥 salt|𓋴• shalis saletz ال.صلت=salt Salz  塩 しお shio(l) [[石]] só suola соль сіль नुन sol  
 
 
-Some forms might have arisen through S>Š>H>° erosion
+Some forms might have arisen through S>Š>H>° erosion  
 
 part ⇨ separate  
 peek ⇨ spectate, spy  
@@ -44,9 +44,9 @@ Haar/hair 𓎛 ⇨Schär [[𒋠]] [[𓁸]]  scher
 Bach => sebach(im) سابحة = swim / sich baden  
 Halt ⇨ shelter  
 Hut ⇨ Schutz (protection)  
-Trasse ⇨ Strasse
+Trasse ⇨ Strasse  
 halt ⇨ shelter / shield / Schuld?  
-hut 𓉗 => shed
+hut 𓉗 => shed  
 guild/gold/Geld => skéltis Schuld  
 Himmel ⇨ schimmer => shine <= Son™ ??  
 dreel(wheel) ⇨ control  
@@ -120,8 +120,8 @@ guitar ⇨ sagittarius ƒ
 
 ge-…  german prefix (Gesicht, Gehör, Glaube)  
 be-…  german prefix (Begriff, believe)  
-q’…  q’nosva 𓂉 ყნოსვა q̇nosva (smell) 𓐍.[[nose]]𓂉
-𓐍…   𓐍𓈖[[𓌰]]𓂉𓏥   q’nosva 𓂉 ყნოსვა q̇nosva (smell) QED   
+q’…  q’nosva 𓂉 ყნოსვა q̇nosva (smell) 𓐍.[[nose]]𓂉  
+𓐍…   𓐍𓈖[[𓌰]]𓂉𓏥   q’nosva 𓂉 ყნოსვა q̇nosva (smell) QED  
 
-Compare passive/abstract marker
+Compare passive/abstract marker  
 be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  

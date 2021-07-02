@@ -1,8 +1,8 @@
 # skin  
 
-ma.skin <> kaskin kašiⁿ կաշ [[𒋢]] KUŚ  
-mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]
-masken մաշկ  mɑʃka 𓄟𓂓𓄛    
+ma.skin ⇔ kaskin kašiⁿ կաշ [[𒋢]] KUŚ  
+mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  
+masken մաշկ  mɑʃka 𓄟𓂓𓄛  
 
 
 [𓄛](𓄛)  

@@ -1,4 +1,4 @@
-𓊃𓅨𓂋𓏊 ажəра  ɑ-ʐərɑ (ver)zehren
+𓊃𓅨𓂋𓏊 ажəра  ɑ-ʐərɑ (ver)zehren  
 𓋴[[𓅨]]𓂋 slurp s-r-p [[sirup]] > soup  
 𓋴𓅨𓂋 სმა smaʳ soma?  
 𓋴𓅨𓂋 aqvr 𒅘 = 𒀀+𒅗 A+KA  
@@ -16,8 +16,8 @@ TO [[SWALLOW]]:
 𓋴𓅨𓂋 schluck < šl.uk slurp  
 
 καταπίνω katapínō ⇔ HINDI  
-fear
-мала mələ miel : beer boire
+fear  
+мала mələ miel : beer boire  
 
 eat  
 𒅘 = 𒀀+𒅗 water + mouth = drink  

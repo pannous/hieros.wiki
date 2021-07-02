@@ -1,7 +1,7 @@
 [𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4  
 
-cardinal
-South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭𒌓 [[mizraim]] 
+cardinal  
+South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭𒌓 [[mizraim]]  
 
 S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad) 🌞 ⇔ 🌕 סַהֲרָא‎ sahărā ([[moon]]) √shine  
 R ⵕ ⵔ Ra 𓇳 日  

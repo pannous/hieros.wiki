@@ -24,11 +24,11 @@ Some hieroglyps/concepts look a bit like puzzle pieces for children:
 [󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign)  
 [[𓃹]] كَوْن‎  kawn (Cosmos / Sein / Sank [[𓃶]])  
 
-The duality of 𓇯 air and earth 𓇯𓏏 is perfectly captured in these forms:
-1. 𓇯 <>  𓇯𓏏
-2. air <> [[earth]]
-3. երկինք  j[[ɛ]]ɾkin  <> երկիր jɛɾkir 󴃙 = 𓇯𓏏 earth  երկաթ      <> ɑʐəɥɑn
-4. 𓇯 air <> հող  hɔʁ earth
+The duality of 𓇯 air and earth 𓇯𓏏 is perfectly captured in these forms:  
+1. 𓇯 ⇔  𓇯𓏏  
+2. air ⇔ [[earth]]  
+3. երկինք  j[[ɛ]]ɾkin  ⇔ երկիր jɛɾkir 󴃙 = 𓇯𓏏 earth  երկաթ      ⇔ ɑʐəɥɑn  
+4. 𓇯 air ⇔ հող  hɔʁ earth  
 
 
 [[𓊖]] cities built "reproducing the model of the [universe](kur)" as described in the Vedas and the Avesta!  

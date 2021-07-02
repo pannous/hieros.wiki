@@ -2,13 +2,13 @@ Possible ethnonyms of [PIE](PIE) pioneer kinship/nations (already devided at thi
 
 𓀘 Heros Hieros < Gero… :  
 𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian  
-𓀘 Aryan (blood) արյուն  aɾjun <> jeun արիւն ariwn արեան- arean- @Arterien?  
-𓐮 Archaer archer  ашьа  ɑʃɑ (blood) <> цӏий čɪɪ̆ xue
+𓀘 Aryan (blood) արյուն  aɾjun ⇔ jeun արիւն ariwn արեան- arean- @Arterien?  
+𓐮 Archaer archer  ашьа  ɑʃɑ (blood) ⇔ цӏий čɪɪ̆ xue  
 𓐮 Tocharian 𓌖  
 𓐮 Shoten Scott Sachsen Saxon [Saka](Saka) Massagatae ⇔ [Goth](Goth) Scythian [𓌳](𓌳) [𓄝](𓄝)  
 𓐮 Scythian 𓋴 𓄝 𓅂 𓌙 𓀀 Shootan vs Sudan 𓐮 Boateng  
 𓐮 Schotten 𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐  
-𓐮 სისხლი  sisxli Sax (blood <> Soße)
+𓐮 სისხლი  sisxli Sax (blood ⇔ Soße)  
 𓅡𓌙 Barathian Britain Barden  BarBar 𓂝 𓊪 𓅱 𓂋 𓏤 a'Peru Barat=Bethlehem!  
 𓃭 kHatti [Getae](Getae) Panter vs Parther Perser  
 [𓃗](𓃗) Perser Pferder BeRitten Prut Preußen bRossian  ⋍ Russian Brosche preschen  
@@ -19,7 +19,7 @@ Possible ethnonyms of [PIE](PIE) pioneer kinship/nations (already devided at thi
 Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite ⇔ 𓆼 𓃭 𓈉 ?  
 Shirkan Schurken Syrian  
 𓌙 Tan Don Danes -tian  
-𓀘 Deutscher 𓂧𓈙𓂋𓅱𓏯 (red/blood) Dutch þeudō توده‎ tōda total toutes 𒌅𒍖𒍣𒅖? strong? [[tat]]=>[[do]] 
+𓀘 Deutscher 𓂧𓈙𓂋𓅱𓏯 (red/blood) Dutch þeudō توده‎ tōda total toutes 𒌅𒍖𒍣𒅖? strong? [[tat]]=>[[do]]  
 𓌙𓌙 Teutones Titanes 𓏏 𓏏 𓈉|the West| Teutania  𓋫 𓏏 𓏏 𓅂 𓌙 𓏪 'Asiatic' Titans?  
 𓊩 Troyan @ Taur ⋍ AnaTol  
 𓂓 Kartan vs Tarkan Göc-Turk  
@@ -162,9 +162,9 @@ Punt Punit Phoenician [Ship](ship)onit
 𓐧 𓀀|priest  
 𓂝 𓆑 𓏏 𓀩|brewer ⇔ 𓂝 𓆑 𓏮 𓆤 bee  
 
-𓂧 𓈙 𓂋 𓅱 𓏯||blood|drescher_
-𓂧 𓈙 𓂋 𓅱 𓏯||blood|dasherud (dash=red) / dasmu? damual? (dam=red @ SEM)
+𓂧 𓈙 𓂋 𓅱 𓏯||blood|drescher_  
+𓂧 𓈙 𓂋 𓅱 𓏯||blood|dasherud (dash=red) / dasmu? damual? (dam=red @ SEM)  
 
 
-𓊃 𓈖 𓆑 𓂐 𓏥||blood|sangue +++ snám syn.𓆑𓅱𓂐 Sängermanen
-𓊃 𓈖 𓆑 𓅱 𓂐||blood|δanu ⇔ dyn.astie dam=blood@SEM 
+𓊃 𓈖 𓆑 𓂐 𓏥||blood|sangue +++ snám syn.𓆑𓅱𓂐 Sängermanen  
+𓊃 𓈖 𓆑 𓅱 𓂐||blood|δanu ⇔ dyn.astie dam=blood@SEM  

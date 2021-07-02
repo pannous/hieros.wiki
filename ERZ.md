@@ -3,21 +3,21 @@
 [[𓈔]]𓏤𓈓𓏸  
 [[𒆬]] pure [[bronze]]  
 
-ORE 𓂂
-ORE1 𓈒
-ORE2 𓃊
-ORE3 𓃋
+ORE 𓂂  
+ORE1 𓈒  
+ORE2 𓃊  
+ORE3 𓃋  
 
-𓏌 𓎛 𓍢 band (of metal) > ores
-𓎘 𓎛 𓊮||cast (metal)|
-𓎘 𓎛 𓉿||door of cast metal|
+𓏌 𓎛 𓍢 band (of metal) > ores  
+𓎘 𓎛 𓊮||cast (metal)|  
+𓎘 𓎛 𓉿||door of cast metal|  
 
-երկինք  jɛɾkin sky  𓇯 air <> horizon gün 𓇳 ɑʐəɥɑn a'skyⁿ
-երկիր   jɛɾkir 󴃙 = 𓇯𓏏 earth հող  hɔʁ [[geo]]r [♁](kur)
-երկաթ   jɛɾkit [[erz]] iron  ɑiχɑ ɑiχɑn Eisen რკინა ᴱrkˀinɑ Erz эчиг
+երկինք  jɛɾkin sky  𓇯 air ⇔ horizon gün 𓇳 ɑʐəɥɑn a'skyⁿ  
+երկիր   jɛɾkir 󴃙 = 𓇯𓏏 earth հող  hɔʁ [[geo]]r [♁](kur)  
+երկաթ   jɛɾkit [[erz]] iron  ɑiχɑ ɑiχɑn Eisen რკინა ᴱrkˀinɑ Erz эчиг  
 
-Erze <> [Erden](earth) <> argent
-𓉻 𓏏 𓊌 || metal | Ard~Erz धातु dhātu just 
+Erze ⇔ [Erden](earth) ⇔ argent  
+𓉻 𓏏 𓊌 || metal | Ard⋍Erz धातु dhātu just  
 
 
 Metals are part of a syllable carousel, revolving around roots for 'shine':  
@@ -41,7 +41,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 
 ἄρ ⇔ BAR ⇔ bronze 𓃀𓈞𓄑 ⇔ 𓃀𓂧𓈒𓏥  
 
-𓆓 𓂝 𓏏 𓐎 𓏥||vein (of ore)|žílat , žilka / slot
-𓍬 𓏏 𓏏 𓈇 𓏤||aroura (of land), sheet (of metal)|
-𓍬 𓏏 𓏏 𓊌||aroura (of land), sheet (of metal)|~winzer?
-𓋴[[𓌇]]||work (metal)|smith? s'erz_? / ⇔ Schatz
+𓆓 𓂝 𓏏 𓐎 𓏥||vein (of ore)|žílat , žilka / slot  
+𓍬 𓏏 𓏏 𓈇 𓏤||aroura (of land), sheet (of metal)|  
+𓍬 𓏏 𓏏 𓊌||aroura (of land), sheet (of metal)|⋍winzer?  
+𓋴[[𓌇]]||work (metal)|smith? s'erz_? / ⇔ Schatz  

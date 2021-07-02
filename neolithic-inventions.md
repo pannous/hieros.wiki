@@ -144,7 +144,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 3500 BC: **Cylinder Seal** **emblem** in Uruk and Susa after stamp seals in the Halaf culture  
 * 3400-3100 BC: **tattoos** in southern Europe, after [[Ubaid]] and likely Upper Paleolithic  
 * 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)  
-* 3000 BC: Internationally Standardized weights!
+* 3000 BC: Internationally Standardized weights!  
 * 2800 BC: copper [**mirror**](https://en.wikipedia.org/wiki/Keros-Syros_culture#/media/File:Frying_pan_080714.jpg) or earlier  
 
 Standardized specialized [[professions]]  

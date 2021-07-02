@@ -1,8 +1,8 @@
 [𓇯](𓇯) air/area⇔Urea  
 
-երկինք  jɛɾkin sky  𓇯 air <> horizon gün 𓇳 ɑʐəɥɑn a'skyⁿ
-երկիր   jɛɾkir 󴃙 = 𓇯𓏏 earth հող  hɔʁ [[geo]]r [♁](kur)
-երկաթ   jɛɾkit [[erz]] iron  ɑiχɑ ɑiχɑn Eisen რკინა ᴱrkˀinɑ Erz эчиг
+երկինք  jɛɾkin sky  𓇯 air ⇔ horizon gün 𓇳 ɑʐəɥɑn a'skyⁿ  
+երկիր   jɛɾkir 󴃙 = 𓇯𓏏 earth հող  hɔʁ [[geo]]r [♁](kur)  
+երկաթ   jɛɾkit [[erz]] iron  ɑiχɑ ɑiχɑn Eisen რკინა ᴱrkˀinɑ Erz эчиг  
 
 
 𓈎𓂋𓂋𓊡 ქარი kʰɑri > ჰაერი hɑɛri [[air]]  

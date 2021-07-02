@@ -1,9 +1,9 @@
-𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ gunû <> 𒋗 šu 
+𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ gunû ⇔ 𒋗 šu  
 
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
-𒅆 IGI Auge eye
-𒅊 IGI{GUNU} be bright, shine, see 
+𒅆 IGI Auge eye  
+𒅊 IGI{GUNU} be bright, shine, see  
 
 Sign | Root | Base | meaning  
 -|-|-|-  
@@ -47,18 +47,18 @@ Sign | Root | Base | meaning
 𒌙	|	UD GUNU | [[𒌓]] | Mond=>Middle moon murub?  
 𒌧	|	UN GUNU | [[𒌦]] | ane,on,one,me  
 
-Hypothisis: Ablaut?
+Hypothisis: Ablaut?  
 
-Hypothisis: causative 𒋗 šu ?
-𒅆 IGI Auge eye
-𒅊 IGI{GUNU} be bright, shine, see 
+Hypothisis: causative 𒋗 šu ?  
+𒅆 IGI Auge eye  
+𒅊 IGI{GUNU} be bright, shine, see  
 
-Hypothisis: Softening ?
-𒊭 ša < tha < 𒋗 šu + TA 𒋫 
+Hypothisis: Softening ?  
+𒊭 ša < tha < 𒋗 šu + TA 𒋫  
 
 Hypothisis: add round 'R' sound? gunûr grunû ?  
 KIR 𒄫 cry <= [[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]  
 𒅊 IGI-gunû = AGAR4 green (eye) [[𒅆]][[𒆦]]  
 [[𒁺]]𒆦 => 𒁼  Saat => source  
 
-for R Hypothisis see -[[er]] -ier verb suffix
+for R Hypothisis see -[[er]] -ier verb suffix  

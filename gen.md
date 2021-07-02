@@ -1,2 +1,2 @@
 [𓃛](𓃛)  
-[[genitive]]
+[[genitive]]  
