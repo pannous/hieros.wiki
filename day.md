@@ -1,6 +1,6 @@
 di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag  
 
-दिहाड़ा di[hāṛā](hour)  
+दिहाड़ा di[hāṛā](hour) houra < 𓋴𓅱𓇳𓏥 sahra օր ɔɾ 𓇳 ray ruz
 
 𓇋 𓏏 𓂋 𓇳 iteration, [[dura]]tion, time ⇔ [[water]]s  
 𓇋 𓍿 𓂋 𓅱 𓆴 seasons, iterations  
@@ -9,7 +9,7 @@ di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐌳𐌰𐌲
 
 𒀭𒌋𒌋𒌋 Sun 三 [[Sin]] [[☾☾☾]] 3 moon тян **[[turn]]s** [[𓇶]] ⇔ train Träume Tränen [[𓁿]][[𓇲]]  
 [[𒌋𒌋𒌋]] Three weeks of [[ten]] days  = month  
-𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 …ra 日 ri ruz रोज़ roz रोज roj rays [[𓇶]] @ [[saRah]]  rana ⇔ run [[Rad]]  
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 Sundra Sahvra 日 ri ruz रोज़ roz रोज roj rays [[𓇶]] @ [[saRah]]  rana ⇔ run [[Rad]]  
 
 [[𒌓]] UTU ⋍ [[𐎏]] DHALta Δ D 𐤃 𓏏𓂧 D δ  
 [[𒌓]] UTU ⋍ [[𐎏]] DHA ضَوْء‎ ḍawʾ day-[[light]]  

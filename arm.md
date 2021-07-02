@@ -1,1 +1,18 @@
-[𓂝](𓂝)  [[𒀉]]  
+[[𓂦]] 𒂅 SAĜ sacred ⇔ 𓋹 sankh:  
+[[𓂡]] [[𒀉]]<> 𓂝+𓋴 ~ 𒁕+[[𒊺]] ŠE 𐀮 se <> 手 shǒu [[𒋗]] šu hand 𒅆 ši  VERSUS ⚠ :
+[[𓂝]] [[𒀉]]  Letter Á AR Arm 𒀀[[𒄷]] aḫu, áhi meaning: arm [𓂝](𓂝) < brachiom  
+[[𓂠]] ~ 𓂋𓂝 reach, reich, carry [[𒂵]] GA  
+[[𓂞]] [[𒁕]] DA DON IDUM idû [[𓂧]] [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?
+[[𓂡]]? [[𒂆]] ṭa [[TU]] [[DO]] > 𓋴 [[Ɣ]]amma Γ Gamma ?
+[[𓂢]] [[𒆷]] LA Elle left  
+? [[𒆏]]𒁍  kappu carpe 𓎼𓄿𓃀𓂢 [[grab]] right arm [[TU]]  <?> 𓎼𓂋𓍅𓏛
+[[𓂡]] [[𒀉]]<> 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
+
+The correspondences are clearly shifted!
+One would expect 𓂝~𒂅, but 𒂅 is rarely used and clearly corresponds to 𓂦
+
+The S component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could also be explained via AMS=arm (todo)
+The Ɣ component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could also be explained via [[𐌾𐌰𐌽]] [[gone]] ?
+
+* 𒄿𒁺 (idu) youd [[又]] <  
+* 𒆏𒁍 kappu Hand:Kappe ⇔ carpe,grap  𓆑𓐍𓂝[[𓂬]] packe- fetch Faust fist

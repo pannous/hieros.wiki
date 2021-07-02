@@ -1,6 +1,7 @@
-salt is old [[causative]] of halt(bar) halltu, alt-bar (old-preserving, durable)  
+🜙 🜘 🜔 salt is old [[causative]] of halt(bar) halltu, alt-bar (old-preserving, durable)  
 
 𓎛 [[𓌴]] 𓏏 𓈒 𓏥 salt|halltu@cym Halaitz ἁλίζ αλάτι aláti ἅλς háls shalis saletz ال.صلت=salt Salz  塩 しお shio(l) [[石]] só, suola соль сіль नुन sol  
+
 
 (při)solit@CES ⇔ na'solený  
 

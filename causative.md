@@ -1,22 +1,27 @@
 All languages have ways to express causation but differ in the means. Most, if not all, languages have lexical causative forms.  
 English:  
- rise → raise, lie → lay, sit → set (make s.th. sit)  
+ rise → raise, lie → lay, sit → set (make something sit)  
  saint ⇨ sanctify (faire=do)  
  glad  ⇨ gladden (dan,done,do)  
 
 Related to perfective completive  
-
 
 In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 𓇋𓀁(faire)  
 
 𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ  
 𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
 
-𓐍𓈖[[𓌰]]𓂉𓏥   q’nosva 𓂉 ყნოსვა q̇nosva (smell) QED  
-
-
 [𓂦](𓂦) secret  𓏴 ⇨  
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  
+
+In Cuneiform it may be expressed via 𒋗 šu® or the «generator» GUNU ~ 𒆦 ligature
+𒅆 IGI Auge eye
+𒅊 IGI{GUNU} be bright, shine, see 
+𒄩  kud : cod-fish => 
+𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
+
+In Akkadian the Š-stem is formed by adding a prefix š-, and these forms are mostly causatives. 
+Causative or intensive forms are also formed with the doubled D-stem. გა [[DO]] (Tat) 
 
 𓐍𓂋𓀒𓂝 crumble,fall down  => 𓊃 𓐍 𓂋 𓀒 𓂝 screw/throw down  
 
@@ -109,8 +114,14 @@ acra? ⇨ sacra
 guitar ⇨ sagittarius ƒ  
 
 
+
+
 𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
 ge-…  german prefix (Gesicht, Gehör, Glaube)  
 be-…  german prefix (Begriff, believe)  
-[[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  
+q’…  q’nosva 𓂉 ყნოსვა q̇nosva (smell) 𓐍.[[nose]]𓂉
+𓐍…   𓐍𓈖[[𓌰]]𓂉𓏥   q’nosva 𓂉 ყნოსვა q̇nosva (smell) QED   
+
+Compare passive/abstract marker
+be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  

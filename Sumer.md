@@ -2,7 +2,7 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akka
 
  According to some data, the Sumerians are associated with the Hurrians and Urartians, and the Caucasus is considered their homeland.[26](https://scientificrussia.ru/articles/shumery-imeli-svjazi-na-kavkaze)[27](https://cdli.ucla.edu/pubs/cdlj/2014/cdlj2014_004.html)[28](https://unesdoc.unesco.org/ark:/48223/pf0000186004), coming via the [Samarra culture](https://en.wikipedia.org/wiki/Samarra_culture).  
 
-[[𒋗]][[𒈨]][[𒊒]]  Šumeru (Akkadian)  Hand of the Maru/Swamp/Reed  
+[[𒋗]][[𒈨]][[𒊒]]  Šumeru (Akkadian)  [Hand](ante) of the Maru/Swamp/Reed  
 [[𒅴]][[𒄀]] [[Sumerian]] eme.gi7   Pheme Gir 𓂋𓏤[[𒂠]]  
 
 [[𓌢]] 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר‎ [Šinʿar](china), and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.  

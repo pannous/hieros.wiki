@@ -1,5 +1,8 @@
-1. [[genitive]] marker  
+1. [[genitive]] / possessive marker  
 2. [[𐀤]] qe, καί kaí, [[und]] auch, aussie, [[and]]  
+
+𒆤 KE4 -[[que]] < [[quod]]
+𒆤 kid > [[𒆧]]𒆠𒆤 Kiš-ke4 of Kish
 
     Bohairic: ⲕⲁⲓ (kai), ⲕⲉ (ke), ⲛⲉⲙ (nem), ⲟⲩⲟϩ (ouoh)  
     Sahidic: ⲕⲁⲓ (kai), ⲕⲉ (ke), ⲙⲛ (mn), ⲁⲩⲱ (auō)  

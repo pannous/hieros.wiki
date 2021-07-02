@@ -112,6 +112,10 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 𓌨 KUR 𒆠 country, lower 𓌨, down below kar-dan  
 𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ ⚫ [𓐍](𓐍) Gyro  
 
+🗻 KUR kor гӏоро  ɣoro > [cool](https://en.wiktionary.org/wiki/snow#Translations) gelato  freeze vereise იყინება iqˀin-ɛbɑ iceing    
+🗻 KAR аҵаара ɑ čʼɑɑrɑ <> սառչել  sɑrçʰɛl sꜣrꜣq 𓐠 𓏤 𓂋 𓏤 𓏘 𓅱 𓇲 𓏤𓏤𓏤 [snow](https://en.wiktionary.org/wiki/snow#Translations)
+🗻 tell 𓏏𓈋 => تلج‎ talg
+
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
 [𓊖](𓊖) KurRad 𓋪𐀏𐃏𐀤〇𓊕  Kreis Quarter 𓊖 vs Quadrad 𒆠  

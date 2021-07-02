@@ -1,7 +1,7 @@
 [mb](mb) [𓅱](𓅱)[𓅓](𓅓)  
 
 [[𓈋]] the [[peculiar]] ambivalent dual is captured in one word for [[𓈋]]~bridge : *qʷəmbər- “beam” [qʷ](pq)[[ambi]]
-[[𓈋]] [[timber]] [[amber]]
+[[𓈋]]  𓆭 tree [[timber]] [[amber]]
 
 
 

@@ -6,3 +6,5 @@ bound
 bend  
 bhoun  
 houn'(!) [𓅱](𓅱)  
+
+𒀭𒈾[[𒊒]]𒋾 Narundi 
