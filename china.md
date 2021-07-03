@@ -48,6 +48,9 @@ As isolated as the Anau seal are the caucasian [Xiaohe mummies](https://en.m.wik
 ![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
 Majiayao / 半山 Bànshān culture.  
 
+![](https://upload.wikimedia.org/wikipedia/commons/7/7f/EuropoidMaskLopNurChina2000-1000BCE.jpg)  
+Europoid mask, Lop Nur China
+
 Such enormous influence on the Chinese, though part of Chinese mythological tradition, is becoming politically unpopular in an increasingly nationalistic country. Still many scholars take the sane approach of assuming just [such](https://www.reddit.com/r/IndoEuropean/comments/du4igp/christopher_beckwith_on_the_indoeuropean/)  
 
 The Shimao site is the first in china introducing [[goat]]s! https://academic.oup.com/mbe/article/37/7/2099/5824306  
