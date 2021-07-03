@@ -42,7 +42,7 @@ The bronze kings fully arrived about 2300 BC in Shaanxi, when they built the exc
 The [Oxus](Oxus) civilization '[Anau seal](http://www.sino-platonic.org/complete/spp124_anau_niya_seals.pdf)' has five markings which are very similar to Chinese "small seal" characters  
 ![image](https://user-images.githubusercontent.com/516118/58876149-c3e43f80-86bc-11e9-979d-9fe852972037.png)  
 
-As isolated as the Anau seal are the caucasus [Xiaohe mummies](https://en.m.wikipedia.org/wiki/Xiaohe_Cemetery)  
+As isolated as the Anau seal are the caucasian [Xiaohe mummies](https://en.m.wikipedia.org/wiki/Xiaohe_Cemetery)  
 ![](https://static.wikia.nocookie.net/mummipedia/images/d/dd/Xiaoche.jpg/revision/latest/scale-to-width-down/210?cb=20150605001259)
 
 ![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
