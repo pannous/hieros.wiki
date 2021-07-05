@@ -43,13 +43,13 @@ The [Oxus](Oxus) civilization '[Anau seal](http://www.sino-platonic.org/complete
 ![image](https://user-images.githubusercontent.com/516118/58876149-c3e43f80-86bc-11e9-979d-9fe852972037.png)  
 
 As isolated as the Anau seal are the caucasian [Xiaohe mummies](https://en.m.wikipedia.org/wiki/Xiaohe_Cemetery)  
-![](https://static.wikia.nocookie.net/mummipedia/images/d/dd/Xiaoche.jpg/revision/latest/scale-to-width-down/210?cb=20150605001259)
+![](https://static.wikia.nocookie.net/mummipedia/images/d/dd/Xiaoche.jpg/revision/latest/scale-to-width-down/210?cb=20150605001259)  
 
 ![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
 Majiayao / 半山 Bànshān culture.  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/7/7f/EuropoidMaskLopNurChina2000-1000BCE.jpg)  
-Europoid mask, Lop Nur China
+Europoid mask, Lop Nur China  
 
 Such enormous influence on the Chinese, though part of Chinese mythological tradition, is becoming politically unpopular in an increasingly nationalistic country. Still many scholars take the sane approach of assuming just [such](https://www.reddit.com/r/IndoEuropean/comments/du4igp/christopher_beckwith_on_the_indoeuropean/)  
 
