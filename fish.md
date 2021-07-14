@@ -19,7 +19,11 @@
 [[𒀏]] NINA [[𒈾]] NANŠE  [[𓆛]]‎ 𒀀𒈾𒈾 ܢܘܢܐ‎ nūnā (fish)  
 
 𓊠 𓂝 𓏏 𓆛||fish | [[𒄩]] cod-fish [[𒄩]] KU6 COY Karpfen [[𒄫]] GIR  
-[[𒄫]] GIR⋍HA Gräte?  
+
+[[𒄩]] KUD cod fish
+[[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]  
+[[𒄫]] KIR > Karpfen [[𒄩]] KU/ḪA®
+[[𒄫]] GIR⋍HA Gräte?   
 [[𓆢]] Catfish = [[Narmer]] ⇔ [[Min]] [[Menes]]  
 
 
@@ -35,14 +39,11 @@ KISIM_5 [[𒆨]] Phishim ,FISH vs 𒉏 NIM naum [[n]]armer
 KISIM [[𒆨]] ⇔ salmon? ⇔ salamander?  
 
 <?>  
-<<<<<<< HEAD  
 MEDICINE    դեղ dɛɣ doc ≠  
 Duck ⇔ ձուկ δuk דאג 𓅭 𓆛 𓏥 Dorsch  !  
 𓎛 𓃀 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
-=======  
 Duck ⇔ [dʰǵʰu](https://en.m.wiktionary.org/wiki/ձուկ#Armenian) דָּג‎ dag 𓅭 𓆛 𓏥 Dorsch ⇔ Tauch  
 
->>>>>>> 16db816b4f9603ad8e29b3935d733c0f2c20b288  
 𓎛 𓃀 𓎲 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
 𓎛 𓎱 𓃀 𓅭 𓏥 𓆛 𓏥||catch (of fish and fowl)|harvest  
 𓇉 𓄿 𓅓 𓅻 𓂡||catch (fish), fish (waters)|  

@@ -4,6 +4,8 @@ Trinity [𓈉](𓈉)[𓇾](𓇾)
 4-ness [𓊖](𓊖)[𓊽](𓊽)  𓉽 𓉽 𓉽 𓉽 four posts of the sky  
 [Cosm](zusam)os [[𓊃]] togetherness  
 All-ness [𓎟](𓎟) were important.  
+Totality 𓏏𓍃𓅓 <> [[Dome]] Tummeln tumult tumulus [temp](time)ora [[𓊃]][[𓊪]][[𓊗]]  tout [[total]] (completeness)
+
 
 also see [numbers](Numbers)  
 
@@ -18,10 +20,11 @@ also see [numbers](Numbers)
 Some hieroglyps/concepts look a bit like puzzle pieces for children:  
 [𓇯](𓇯) air, the word for air is simply written as Air [𓄿](𓄿)  
 [𓎟](𓎟) all, the word for all is related to [𓎡](𓎡) kalla=all@Hebrew Kelle=jug@german  
-[𓈋](𓈋) dval, dual for tell(hill) and Tal(vale) vs [𓏏](𓏏) tell Delle  
+[𓈋](𓈋) dval, dual for tell(hill) and Tal(vale) vs  
+[[𓏏]] tell Delle  
 [[𓊃]] zəmin ज़मीन zamīn zusammen-[zimmern](Bretter die die Welt bedeuten): ground, floor  
 [𓇾](𓇾) ter, terra, terrain: earth  
-[󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign)  
+[󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign, 𓇯 180• turned)  
 [[𓃹]] كَوْن‎  kawn (Cosmos / Sein / Sank [[𓃶]])  
 
 The duality of 𓇯 air and earth 𓇯𓏏 is perfectly captured in these forms:  
@@ -97,6 +100,8 @@ sym… commun… ?
 
    Lady of Heaven   𓎟  𓏏  𓆗  𓊪  𓏏  𓇯  
 (k)Alith?, companion of 𓊪𓏏𓇯  
+
+𒂍𒊬𒀀 E-sara  "House of the Universe" (square) <> [[𒆧]]𒆠 kish  
 
 "Naram-Sin, King of the four regions (of the World)"[7]  
 𒀭𒈾𒊏𒄠𒀭𒂗𒍪 𒈗 𒆠𒅁𒊏𒁴 𒅈𒁀𒅎  

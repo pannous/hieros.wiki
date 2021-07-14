@@ -6,6 +6,7 @@
 𓃉 𓋪 Kreis *krītaną “to scratch; carve”  
 
 ## krumm worm  
+𓐍𓆼𓄿𓅓𓂢 bend (arm in respect), bow down
 𓎡𓄿𓂓𓏤𓆙 karka ⇔ ҡорт qort ʋɔɾtʰ  
 Kvar.ma GVRM Gewürm worm https://en.wiktionary.org/wiki/worm#Translations  
 
@@ -174,3 +175,5 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 𓐍 ⋍ 𓆇 Eggr ?  
 акəтаӷь ɑkʼətʼɑʁʲ  
 კვერცხი kˀvɛrčʰxi  
+
+ყელი    qˀɛli   Kehle < Gurgel 𓐍𓐍𓄈 (cylinder)

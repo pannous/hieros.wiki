@@ -1,3 +1,5 @@
+𒄩𒋾 Ḫatti = 𓐍𓏏𓍔𓄿𓌙 [[Goth]] [[Kurd]]i [[Crete]]s 
+
 [[𓀩]] [[𓅻]] Gatherers Visci[[Goth]]  
 
 [5.3] The Thracians are the most populous nation in the world, except the Indians.  
@@ -26,6 +28,7 @@ Notably Most of them have origins in the mountainous regions around [[Sumer]].
 
 Several [Kassite](https://en.wikipedia.org/wiki/Kassites) leaders may have borne Indo-European names, and they may have had an Indo-European elite similar to the Mitanni  
 
+[[𒄖]] Guti 𒄖𒋾𒅎
 Keteaian > Hatti because 𒀭𒋼𒂊𒇷𒁉𒉡𒌑 Te-e-li-pí-nu-ú Telipinu 🐬 > Telephos  
 𓐍𓏏𓍔𓄿𓌙 [[𒄩]]𒋾 ḫatti חִתִּי‎ (ḫītī)  ხეთი (xeti) @ Anatolia Hattia Hittites [[𓄂]]  
 Hittites = 𒉈𒅆𒇷 nešili @ Nesa Cilici Nysa (Dionysos) [[nagar]] Nathal?  

@@ -4,6 +4,8 @@
 
 𓐍 𓂋 𓊤 𓇋 𓇋 𓏏 𓀜||war|Guerret Streit  
 
+guerre < courir •𓐍𓂻 < [[circle]] 
+
 𓋴 𓂋 𓃱 𓀁 𓂚 𓀜||challenge to battle|guerre!  
 
 

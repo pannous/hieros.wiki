@@ -12,13 +12,19 @@
 Hieroglyphic names are **not** suitable for language familiy identification!  
 Apart from [[Phono-semantic matching]], because of lacking vowels there is just too much leeway, given a few consonants!  
 
+Claiming a name is "purely Akkadian" when there is infinite insecureity in the pronunciation.
+𒉌𒉌𒅖𒈠𒉌   Ili-ishmani (𒉌𒉌𒅖𒈠𒉌 i3-li2-isz-ma-ni) was a ruler of Elam around 2200 BCE. ("purely Akkadian name")
+𒉌𒉌𒅖𒈠𒉌   Ninis.man (very Persian name) …
+
 mongolian	name нэр (ner) 𓂋𓈖  [[reverse]]  
 korean	name 	이름 	iɾɯ̽m 	ireum	𓂋 𓈖  a’REIM	++++!	民名  
 kartvelian	name	გვარი gvariⁿ 𓂋  
-Tupian	name 	𓂋  (téra, réra, héra)  
-BANTU	name erinnya! 𓂋 𓈖 eliira  
-CELTIC	name	*anman		𓂋 𓈖  hanow 	enw	ainmm	ainm	ainm	ennym	anuana 	anv  
+BANTU	name erînnya! 𓂋 𓈖 eliira  
+CELTIC	name	®anman		𓂋 𓈖  hanow 	enw	ainmm	ainm	ainm	ennym	anuana 	anv  
 tibeto-burman	name 	အမည်, နာမည် 	a myi, na me 	Armyañ 𓂋𓈖 མིང 	ming 	མིང 	meng /meŋ˩/  
+Tupian	name 	𓂋  (héra,réra,téra)  
+
+𒉡 𒈨𒌍  NU.MEŠ “nomes“ figures  
 
 Nameh in Persian means [book](https://de.wikipedia.org/wiki/Gandschn%C4%81me)  
 Sumero means número  
@@ -32,4 +38,5 @@ Sumero means número
 
 [[professions]]  
 
-𒉡 𒈨𒌍  NU.MEŠ “nomes“ figures  
+
+𓇋𓏠𓈖 𓇿𓈖[[𓍯]]𓍘 Amun Tanwty => Tanwetamani royal name orthography

@@ -1,4 +1,4 @@
-𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ gunû ⇔ 𒋗 šu  
+𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ gunû ⇔ 𒋗 šu 𒀼
 
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
@@ -62,3 +62,7 @@ KIR 𒄫 cry <= [[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]
 [[𒁺]]𒆦 => 𒁼  Saat => source  
 
 for R Hypothisis see -[[er]] -ier verb suffix  
+
+𒆦 ≠ 𒀾
+𒀾 AŠ₂ AŠ2 ASH₂ ASH2
+𒀾 > 𒐺 ᵛáš : wish

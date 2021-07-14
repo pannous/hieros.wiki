@@ -452,6 +452,10 @@ Kai vs Kain
 Kira vs Kain  
 Adele	vs Abel  
 
+Jan Jeannet
+Jens Jennifer
+Joseph Josephine
+
 Prince Princess  
 Actor	Actress  
 Kater	Katze  

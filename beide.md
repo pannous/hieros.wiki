@@ -1,4 +1,6 @@
-𓉐 Beith [[beide]] 2 podi 𓃀𓃀 < [[part]] δῐπλόω (diplóō, “I double”) [[symmetry]] bi/di vs  poly  
+[[𒀊]] <> [[both]] [[beide]]
+
+𓉐 Beith [[beide]] abode 2 podi 𓃀𓃀 < [[part]] δῐπλόω (diplóō, “I double”) [[symmetry]] bi/di vs  poly  
 
 𓉐 𐌰𐌽𐌳𐌱𐌰𐌷𐍄𐌹 andbahti embassy Amt ambactus servant  
 

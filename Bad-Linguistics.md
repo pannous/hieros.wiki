@@ -118,3 +118,12 @@ ts=c/q BAD orthography in [[Tocharian]] : unnecessarily alienates sister languag
 https://www.reddit.com/r/etymology/comments/nz5avj/today_i_learned_that_jubilee_and/?utm_source=share&utm_medium=ios_app&utm_name=iossmf  
 
 बूर्यते būryate ब्रूयते brūyate  ब्रू brū < *mlewH- “[[say]]” ܐܡܪ‎ 'émar ambira WTH  
+
+
+Hieroglyphic [[name]]s are **not** suitable for language familiy identification!  
+Apart from [[Phono-semantic matching]], because of lacking vowels there is just too much leeway, given a few consonants!  
+
+Claiming a name is "purely Akkadian" when there is infinite insecureity in the pronunciation:
+𒉌𒉌𒅖𒈠𒉌   Ili-ishmani (𒉌𒉌𒅖𒈠𒉌 i3-li2-isz-ma-ni) was a ruler of Elam around 2200 BCE. ("purely Akkadian name")
+𒉌𒉌𒅖𒈠𒉌   Ninis.man (very Persian name) …
+

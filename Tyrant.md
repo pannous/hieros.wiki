@@ -103,3 +103,5 @@ Giving rise to new religions and new philosophies!
 𓃒  Taur.torro 𓏏𓊪𓇋𓅱𓃒 ⇔ 𓃾 𓃿 𓄀  Tepir ⇔ [[Cephal]]? The Pallus 𓏏 𓊪𓇋𓅱𓃒  [[Alpha]]llus?  
 
 A similar important icon is the [Hoofed Horned Warrior](https://en.wikipedia.org/wiki/Horned_God)  
+
+𒄡 [[Tyrant]] 𒈗 Lugal •Lugard [[Lord]] LeutGuard ƒ  
