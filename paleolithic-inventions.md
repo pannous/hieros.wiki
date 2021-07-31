@@ -12,6 +12,7 @@ Three different innovation events relating to **fire**:
 * c. 700 ka:  Acheulean hand axes (or 300ka?)  
 
 * c. 320 ka: **trade** and **long-distance transportation** of resources (e.g. obsidian), use of pigments  
+* c. 300 ka: Cultural spread of the Levallois technique across hominin subpopulations  
 * 279 ka: Early **stone-tipped projectile weapons** in Ethiopia[23]  
 * 250 ka: small **[flake-tools](https://en.wikipedia.org/wiki/Levallois_technique)**  
 * c. 200 ka: **grass sleeping mats**, their ash as **insecticide**, Border Cave workshop near fire  
