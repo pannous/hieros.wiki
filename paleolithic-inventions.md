@@ -4,6 +4,11 @@ Middle Paleolithic
 
 The dawn of homo sapiens around 300 ka coincides with the start of the Middle Paleolithic period. Towards the middle of this 250,000-year period, humans begin to migrate out of Africa, and the later part of the period shows the beginning of long-distance trade, religious rites and other behavior associated with Behavioral modernity.  
 
+Three different innovation events relating to **fire**:
+**Usage of fire**: early middle paleolithic?
+**Guarding of fire**: [Middle pleistocene?](https://www.pnas.org/content/118/31/e2101108118) with global cultural spread 400k-250k ago
+**Making of fire**: Upper paleolithic?
+
 * c. 700 ka:  Acheulean hand axes (or 300ka?)  
 
 * c. 320 ka: **trade** and **long-distance transportation** of resources (e.g. obsidian), use of pigments  
