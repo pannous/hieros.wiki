@@ -2,6 +2,9 @@
 While permutations themselves can simply be genetic mutations of words, something deeper seems to go on.  
  One reason for perfectly reversed orthography might be that during the foundation period of writing the reading order of phrases and compound signs was not set in stone. Between cultures there might have been confusion between left to right and [right to left](right-to-left) readings.  
 
+𓄙 Re reverse ferse
+𓄙 re רֶגֶל‎ régel [[leg]]@[[rind]] [[reverse]]
+
 ma  acted as a [[reverse]] reading direction marker :  
 𒋢 [[kuš]] կաշ kaši cushion [[reverse]]:  
 𒋢 mašku[n] 𓄟𓂓𓄛 skin մաշկ mašk مَسْك‎ mask 𐎶𐏁𐎣𐎠 mussuck [[µ]].Sack [[𓎅]]  
