@@ -19,3 +19,6 @@ noun prefix 'um' : a, an, ein, one
 may-I = Frage partikel [𓅓](𓅓) «[ma](ma)?» 吗 ⇔ mama 妈 mā [𓅐](𓅐) 鸟 niǎo, ne? genau? gnost?  
 
 ⇔ ghost: guest+host?  
+
+𓏪 [[𓏥]] 𓏼  
+-𒀀𒀀𒄑𒍣 •-a-a-iz-zi •mas (noun marker) [[𒈨𒌍]] MES 

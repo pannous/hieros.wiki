@@ -7,7 +7,12 @@ with the same [Terminus](Terminus) symbols and [Determinants](Determinants)
 
 There is very little conjugation and declination, only [dual](Dual) and [plural](Plural) for nouns.  
 
-[𓏤](𓏤) -ein -one -eines -ness -mas -os  
+[𓏤](𓏤) -ein -one -ing -eines -ness -mas -os  
+
+-𓏌𓅱𓏏𓂻 ?
+
+𓋴𓐪𓂧      sail
+𓋴𓐪𓂧𓏌𓅱𓏏𓂻 sailing
 
 𓎡 𓏏 𓏏 𓅪 cute/petit  
 𓎡 𓏏 𓏤 𓅪 pettiness  

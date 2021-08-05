@@ -1,4 +1,4 @@
-[𓊨](𓊨) sit [[set]] [[stand]] vs [[cess]] related megaroots  
+[𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] related megaroots  
 
 𓎛 [[𓈞]] 𓋴 [[𓀉]] hinsetzen זיצן‎ هنیشتن‎ hëništen نشستن‎ nešastan  նստել n[stel](stell)  
 𓎛 𓆑 𓂧 𓀉 hinsetzen ⇔ هنیشتن‎ hëništen حنش‎ ħanaš(ter) [[𓆙]]  

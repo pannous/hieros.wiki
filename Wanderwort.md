@@ -12,6 +12,9 @@ In fact most known ancient Wanderwords have a representative in the Egyptian lan
 
 some prominent examples are:  
 
+𓊅 Burg πύργος púrgos बुर्ज burj бӏов bʿow ܒܘܪܓܐ‎ burgāʾ برج‎ burg بُرْج‎ burj ბურჯი burǯi  બુરજ buraj  برج‎ birc <>  দুর্গ durg tower
+[[𓊅]] Burg պուրճ purč պուրջ purǰ бүрҹ / bürc / بۆرج‎ buokšts
+
 𓎛 𓆰 𓈖 𓏌 𓏲 𓈗 𓈘 	canal	 ➙  канал الق.  
 𓎛 [𓆰](𓆰) 𓈖 canna (“cane, reed”), κάννα “reed”, Akkadian [[𒄀]] (qanû, “reed”), Sumerian 𒄀𒈾 (gi.na)  
 𓎛 [𓆰](𓆰) 𓈖 canna (“cane, plant”) 𒌑 šammu <?> 𒉌 šaman oil  

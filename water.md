@@ -74,6 +74,17 @@ Unsorted formations
             Old Church Slavonic: вапа (vapa)  
 
 
+𓃀 𓂝 𓎛 𓅌||inundation, flood|बाढ़ bāṛh +++ Bach alBug ~~ flood <> Berg:Welle प्लावन plāvan
+𓃀 𓂝 𓎛 𓅤||inundation, flood|по́відь (póvidʹ) пото́п (potóp) по́вінь (póvinʹ)  დატბორვა daṭ.borva zá.plava
+𓃀 𓂝 𓎛 𓅤||inundation, flood|përmbytje বানপানী (banpani), বান (ban)  povodeň (cs) záplava (cs) potopa מַבּוּל‎ ma.búl 
+𓃀 𓂝 𓎛 𓅤 𓈗||inundation, flood|banjir топан to.pan तूफान tūphān 
+𓃀 𓂝 𓎛 𓅱 𓈗||inundation, flood|प्लुति pluti plūdi pali potvynis m, poplūdis פֿאַרפֿלייצונג‎ <> water
+𓃀 𓂝 𓎛 𓈗 𓅤||abundance|beaucoup bohermer ⇔ boheme?
+𓃀 𓂝 𓎛 𓅭 𓏳||abundance|√poly floher ➙ / flower, flour, flood
+
+𓃀 𓂧 𓂧 𓅱 𓂓 𓂸 𓆰 𓏥||water melon|ফুটি phuṭi-瓜 koe/瓜guā ++ WATER~𓃀𓂧𓂧  بِطِّيخ‎ biṭṭīḵ paṭṭīḥā petêx ++++
+𓃀 𓂧 𓂧 𓅱 𓂸 𓅱 𓆰 𓏥||water-melon|battich@AR אֲבַטִּיחַ‎ በጢሕ / water bottich botefles !=FlaschenKuerbis
+𓃀 𓂧 𓂧 𓅱 𓂸 𓅱 𓆰 𓏥||water-melon|Water Ding 𓂸 甜瓜 (zh) (tiánguā) ~ диња (dinja) !! ແຕງ (tǣng)  squash? <<< +++
 
 ABU 🐃  
 AVA 🌊  

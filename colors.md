@@ -57,29 +57,36 @@ well attested color words:
 𓆷 swamp schwatt 𓈙  
 𓈞𓈟 braune brühe Brunnen ? ⇔ blaun-braun  
 
-𓌈  𓏏 mwhite mweißel  
 𓎗 white #wD word writ weavt reeft mwoD mot@French  
 𓋑  wHUT white hat (#HDT)  
+𓌈 𓏏 mwhite mweißel  
 𓌉 white rute #HD  
+[[𓌈]] S-P-T / S-P-R  𓋴𓈙𓊪𓇳 سپید‎ sapêd/saphir 𓌉 <> 𓋴 ṣafrāʾ ʾáṣfar red/yellow safran!  (صَفْرَاء/أصفر‎)
+[[𓌌]] ~ 𓋴𓌈𓆓𓇳
 
 𓅱 Huhn 🐤 huáng 黄黃焕  𓏲 🌔  
 𓄣 men 💛 moon 🌔 🍋 𓏠  
-𓇺 Iahn Janus jaune (yellow-silver) ⇔ argent  
+𓇺 Iahn Janus jaune (yellow-silver) > ⲁⲟⲩⲓⲛ (aouin)! ⇔ argent  
 𓇹 𓇺 🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold  
 𓇹 𓇺 🌔 zeleno Selen = moon (silent) żółty  
 🍋 lemon le moon (yellow color) vs  
+🌞 sarı шара šara ژېړ‎ žeṛ زرد‎ zard (>zeit?)
+🍋 κίτρινος kítrinos = ξανθός xanthós(sic?) ?
 🍋 lemon = harbor ⇔ almond (shape+color) ≠ 𓂋 red orange  
+𓍑 𓍒 Zund <> jaune?
 𓌀 𓌁 𓋾 giraffe cepter ⇨ yellow chryo  hexa vs 赤  
-𓆓 Djungelb jaune (yellow) 𓆑  
+𓆓 Djungelb 𓌌 jaune (yellow-white) 𓆑  
 𓄝 shot ⇔ scot?  (vs 𓄛𓄜 ??)  
 
-𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン [charm](charm) 🔴⚫ Kirsch-Rot  
+𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン [charm](charm) 🔴⚫ 🌸Kirsch-Rot 🌹 rose
+𓅟𓏏𓈉  desert 🏜 𓐕𓏏𓈉 dashred 𓂧𓈙𓂋𓏯 < desperate  𓋾𓅱𓏏𓃙𓏥 𓈉𓏏𓏤 
 𓂓 kar Körper-Rot [𓆣](𓆣) 𓂓 καρκίνος 🦀  
 𓇳 [red](red) sun-rad 🔴  vs 🌞 Sára/sary@Turk,Ural,Sem > žǎlt > geld  
 𓍃 Schlitten tan den = oxi ⋍ 赤 aka rot⇔not  
 𓂝 dan 丹 tan tain dar der(red)  
 𓂧 dar der(red) ^^  
 𓂧 'chir kir 🔴 🍎 vs 𓐍 kara/gry  
+𓇨 fRuit 🍎 𓍁𓂋𓏏  (faire-red)
 𓃓 taurind (red) vs 𓄛𓄜?  
 𓆱 ast ⋍ 赤 aka®  
 𓆱 ast ⋍ ocker ocre  
@@ -87,9 +94,10 @@ well attested color words:
 𓎼 axe 🔺 𓎼 赤 aka® vs 𓆈 Echse (green?)  
 𓊃 kymson ⋍ crimson / zafran 𓋴 Red   𓎭𓎆𓎅?  
 𓋴 červen ⇔ KIR Red ⇔ 𓋴 Sofa Kissen  
-𓋴 ṣafrāʾ ʾáṣfar red/yellow safran!  
+𓋴 ṣafrāʾ ʾáṣfar red/yellow/[[white]] safran 𓋴𓈙𓊪𓇳!  
+𓊮 pyrot 𓏴𓏏𓊮 bright fire 𓍑 𓍒 🔥 
 𓏲 warqu = red/yellow safran  
-🍎 gourd  果 red karim kirsche kırmızı 𓍿𓅓𓋴𓏞 果水 guǒrshui  
+🍎 gourd 果 goured karim kirsche kırmızı 𓍿𓅓𓋴𓏞 果水 guǒrshui  
 💗 cared cardi coeur carne(skin/meat) kırmızı 𓍿𓅓𓋴𓏞 肉 ròu.de red ⇔ tan 卵  
 lolo le'lun লাল lal red vs lemon  
 𓂋 orange? ≠ mandel 🔸 ⇨ red  

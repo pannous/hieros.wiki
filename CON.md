@@ -1,4 +1,5 @@
 CON megaroot represented as 𓎛𓈖𓂝 and [𓊃](𓊃) / [𓍿](𓍿) / [[𓍱]]  in Egyptian  
+CON 𓋴𓇬𓈖 syn/sym symmetry zusammen
 
 todo: merge into 𓊃, but also other roots:  
 

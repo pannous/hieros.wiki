@@ -49,3 +49,5 @@ Father with M : Hausa:mahaifi motua/tamai@Malay…
 比 bi wie misma  
 
 木剌由 (Bok-la-yu or Mok-la-yu)  
+
+мунара munara <> бурана burana  Mauer/Bau (tower,menara,burg)
