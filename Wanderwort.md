@@ -24,6 +24,8 @@ some prominent examples are:
 𓐍 𓃀 𓈖 𓏏 𓏮 𓀀||criminal| εγκληματικός εcrimãticos < εcribnãticos  
 𓃀 𓈖 𓏏 𓏮 𓀀||criminal|bandit  
 
+𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ~ chin çənə чана čana סַנְטֵר‎ santér 𒅾 sum چەناگە‎ çenage ჩენგე čenge zenî Kinn ຄາງ khāng <> 𒂅
+
 
 𓉐𓂋𓏏𓏯𓌾𓏥 fruit פירות‎ peyrót פְּרִי‎ pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
 

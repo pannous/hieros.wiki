@@ -177,3 +177,6 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 კვერცხი kˀvɛrčʰxi  
 
 ყელი    qˀɛli   Kehle < Gurgel 𓐍𓐍𓄈 (cylinder)
+
+𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | Krug? 
+𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | caraffe? √𓐍 circle

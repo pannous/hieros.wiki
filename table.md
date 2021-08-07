@@ -3,6 +3,8 @@ R2  [[𓊰]]   Tafel       table with slices of bread
 R3  [[𓊲]]   table       low table with offerings        tab tb tbl  
 Q2  [[𓊩]]   stool   Stuhl   portable seat       stl stul  
 
+𓏏 𓏤 | altar | al𓏤TAR𓏏 ! table? pitar Bitter
+𓊵 𓏏 𓊪 | altar | та́р : алта́р altár •al Tarp? tabru <> table
 
 
 𒄑 𒍎 𒉌 BANŠUR 𐌱𐌹𐌿𐌸𐍃 bench, table ⇔ bordh bed ≠ porch  

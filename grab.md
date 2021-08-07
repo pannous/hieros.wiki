@@ -1,5 +1,11 @@
 # grab  
 
+𓂬 𓂫 𓂪
+𓂬 χούφτα 𓐍𓆑𓂝𓂬𓏤 (fist)
+𓂬 γροθιά 𓐍𓆑𓂝𓂬𓏤 (fist)
+𓂬 אגרוף 𓐍𓆑𓂝𓂬𓏤 (fist)
+𓂬 g-r-p grab carpe capture
+
 grab ⇔ greif  
 grab ⇔ grave (dig,chop)  
 

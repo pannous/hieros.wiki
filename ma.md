@@ -22,3 +22,6 @@ may-I = Frage partikel [𓅓](𓅓) «[ma](ma)?» 吗 ⇔ mama 妈 mā [𓅐](�
 
 𓏪 [[𓏥]] 𓏼  
 -𒀀𒀀𒄑𒍣 •-a-a-iz-zi •mas (noun marker) [[𒈨𒌍]] MES 
+
+
+ma (being) => mätön -ma-ton dont-be! ≠ment  (kärsiä.‎mätön) un¬gedultig

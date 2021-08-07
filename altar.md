@@ -1,8 +1,9 @@
 𓊲  𓊳  𓊴 𓊰 𓊵 𓊯  
 
-󴔫 𓏏 𓉐 𓏥||altar-chamber  
-
+𓐍 𓆼 𓄿 𓅱 𓏏| altar | խորան xoran™ @ PERSI > 𓉔 hall, church <> ground +++
 𓐍 𓆼 𓄿 𓅂||altar|  
+
+󴔫 𓏏 𓉐 𓏥||altar-chamber  
 
 𓏏 𓏤||altar| al𓏤TAR𓏏  
 
@@ -17,7 +18,7 @@
 𓌥 𓃀 𓅱 𓏪||altars?  
 
 𓆩 𓏏 𓊯||altar| al Tar?  
-𓆼 𓐍 𓏏 𓏏 𓊰||altar| …crete  
+𓆼 𓐍 𓏏 𓏏 𓊰||altar| …crete  kill? kilo(1000…)?
 𓆼 𓄿 𓇋 𓇋 𓏏||altar |al tyr 𓏏𓇋𓇋𓄿 [[reverse]]  
 
 𓄑 𓏏 𓊵||altar| ⇔ [[set]] [[stand]]  

@@ -4,17 +4,19 @@
 
 band  
 Bande 班帮般 [[𓏅]]  
-Bund 班 [[𓏅]]  
-bunt 斑驳 𓆜 𓃀𓏏𓆙
+Bund 班 [[𓏅]] 𓇩   
+bunt 斑驳 𓆜 𓃀𓏏[[𓆙]]
 Bandi < [[part]]ner 分 partrn  
-Band  
-band [[wand]] [[𓍲]]𓈖𓏏𓍢𓀁, 𓋳 Gewand 扮 [[bandit]] husband 夫  
+Band 𓇩 
+band [[wand]] [[𓍲]]𓈖𓏏𓍢𓀁, 𓋳 Gewand 扮 husband 夫  
+[[bandit]] 𓐍 𓃀 𓈖 𓏏 𓏮 𓏴 𓅪
 [[bind]] [[wind]] 𓊡𓏲  
 bend [[wend]] 𓈄[[𓃀]] ([[turn]],[[PAN]]) 𓆙 <> [m](mb)eand 𓈖 
 bond [[wound]] 𓍬 𓏲 𓍢 𓆙   
 bündel 本 bunch  
-bangs 𓃇 pony 𓈖𓃀𓂧𓏏[[𓁸]] ein(ge)bindet:tress  
-𓇩  
+bangs 𓃇 pony 𓈖𓃀𓂧𓏏[[𓁸]] ein(ge)bindet:tress    
+
+𓇋 𓈖 𓏏 𓍢 | fetter | Band !!! +++ < πέδη pẽdē 𓃀
 
 
 137,tie ,绑,bǎng ,band!,++,綁 ,绑,verb ,pɑŋ˨˩˦ ,,,,,,,,,,,,,,,,  

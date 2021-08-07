@@ -15,8 +15,9 @@ see rank/[race](race)
 rəng reňk renk rengarenk 𐭫𐭭𐭢‎ (Rang) রং (rông) رنگ‎ (Rang)  
 ... orange naranga tauranga ኣረንጓዴ (ʾarängʷade) = har'ranga=green ⇔ hari<sari<sahari<gari<kari>kaji...  
 
-වර්ණ (varṇa) <<  
-barba, barva, Farbe!!  
+වර්ණ (varṇa) << barba, barva, Farbe!!  
+𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue, colour, blue mineral ?|färbt
+
 Many hieroglyphs are coloured, though the paint has worn off most stone inscriptions. Colors vary, but many glyphs are predominantly one colour or another, or a particular combination (such as red on the top and blue on the bottom). In some cases, two graphically similar glyphs may be distinguished solely by colour, though in other cases it's not known if the choice of colour had any meaning.  
 
 well attested color words:  

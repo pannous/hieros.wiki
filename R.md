@@ -15,7 +15,7 @@ RI2		|  [[𒌷]] | uRise
 RE2		|  [[𒌷]] | arise  
 RE6		|  [[𒁺]] | rise 𓂻 Ir < gir 𒁽  
 RE7		|  [[𒁻]] | rise  
-RI		|  [[𒊑]] | rip  
+RI		|  [[𒊑]] | rip rib  
 RI8		|  [[𒈶]] | [[𒈲]]  
 RIB		|  [[𒆗]] | rabi:great  
 RID		|  [[𒈩]] | reed,read,write  
