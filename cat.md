@@ -1,6 +1,6 @@
 [𓄂](𓄂) a cat اسد כדול  
 
-[𓏇](𓏇)[𓇋](𓇋)[𓅱](𓅱)𓃠 Miw Miau Minkat ⲉⲙⲱⲟⲩⲓ ↔ ⲉⲙⲟⲩ 	 cats  
+[𓏇](𓏇)[𓇋](𓇋)[𓅱](𓅱)[[𓃠]] Miw Miau Minkat ⲉⲙⲱⲟⲩⲓ ↔ ⲉⲙⲟⲩ 	 cats  
 𓏇𓇋𓇋𓏏𓄛 Mietze Katze ￩ MiceCatch / [Muse](Musen)Catch Mouser @ [[Mizraim]]   
 𓎡𓏏𓏏[𓅪](𓅪) cute CatFood & Tit[Mouse](Musen) (Meise)  
 
