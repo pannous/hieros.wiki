@@ -7,6 +7,9 @@
 
 -მენდს -mɛnds rare verb suffix -(in-the-)manner  
 
+### 𓄣𓏤 heart.ek > -artig (adjective suffix)
+𓃾𓄣𓏤 bosartig vs vache[[ment]]
+
 𓏠 𓏌 𓏌 𓏌 monument  
 𓏠 𓈖 𓏌 𓅂 monument  
 

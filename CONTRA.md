@@ -1,5 +1,7 @@
 [[ANTE]] < հանդի hɑntʰi < CONTRA 𓐍 𓈖 𓂧 𓂾 𒃰𒋼𒊏𒀸 katteraš κατά katá “downwards, towards” [[𓌨]]𓊀𓃆𓂢𓂣𓀡𓀒  
 
+𓎛𓆰𓈖𓎨 hinder,encumber,obstruct < contra… <> Kante, Schranke?
+
 CONTRA 𓐍 𓈖 𓂧 𓂾  tread down @ ground counter  
 CONTRA 𓎝 𓎛 𓏜 !?  
 

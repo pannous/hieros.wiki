@@ -15,7 +15,9 @@ Coudée-turin Lineal (ruler)
 [𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شماره‎ šomâre 数目 shùmù szám ∑ [sum](CON) संख्या saṃkhyā сан san  
 [𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شنبه‎ [šambe](sambet) december  
 [𓍿](𓍿)[𓈖](𓈖) Zahl թիւ Teil tʿiw  
-
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < ha.safár סָפַר‎ < 𐎒𐎔𐎗 spr  ++++ <> Ziffer spare super sprech …? <<<
+ 
+sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎
 sumber⇔number  
 sumero⇔numero  
 
