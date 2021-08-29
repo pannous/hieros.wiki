@@ -142,12 +142,15 @@ Sumerian Grammatical suffixes
 ud- at the time (temporal ante)  
 ud...ta from the days/time  
 
--mu my  va name? BUT id-da-sú ba-an-sum-mu  into the river they shall throw him  
+-mu my  
 -zu thy  
 -na -ni -bi (ihn,den, his) obscure  
 -ne -me plural  
 -  
 -ene 'their  -bi (von)  
+
+va name?  
+BUT id-da-sú ba-an-sum-mu  into the river they shall throw him  
 
 -dé  
 -ta de (des,of,von)  𒋫 TA? 𒋬 TA*? 𒂆 ṭa?  
