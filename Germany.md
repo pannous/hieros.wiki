@@ -1,6 +1,6 @@
 Three big waves of neolithic people reached Germany, as distinguished by genomic clusters:
 First the early Anatolian Farmers
-Then the Corded Ware with close Step ancestry and 
-the Únětice with mixed ancestry from the south
+Then the Corded Ware with close Steppe ancestry and 
+the Únětice with mixed ancestry from the Danubian bronze age 
 
 the Únětice culture has been cited as a pan-European cultural phenomenon[20] whose influence covered large areas due to intensive exchange, with Únětice pottery and bronze artefacts found from Ireland to Scandinavia, the Italian Peninsula, and the Balkans.[21] As such, it is candidate for a community connecting a continuum of already scattered, late Indo-European languages, ancestral to the Italo-Celtic, Germanic, and perhaps Balto–Slavic groups, between which words were frequently exchanged, and a common lexicon, as well as regional isoglosses were shared.[22]
