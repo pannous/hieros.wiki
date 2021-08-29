@@ -5,6 +5,12 @@ the Únětice with mixed ancestry from the Danubian bronze age and the south/wes
 
 ![](https://github.com/pannous/images/blob/5a7a5403047d6721d5915e15c59470860c85541a/European%20neolithic.jpg?raw=true)
 
+1. The Anatolians:
+high genetic homogeneity among all Middle Neolithic individuals, with a large majority exhibiting either no or low Western hunter-gatherer ancestry introgression at p > 0.01 (given multiple testing) and no significant differences between burial rites
+
+2. The mixed sons of the steppe 
+
+3. The mixed cultures of europe
 the Únětice culture has been cited as a pan-European cultural phenomenon[20] whose influence covered large areas due to intensive exchange, with Únětice pottery and bronze artefacts found from Ireland to Scandinavia, the Italian Peninsula, and the Balkans.[21] As such, it is candidate for a community connecting a continuum of already scattered, late Indo-European languages, ancestral to the Italo-Celtic, Germanic, and perhaps Balto–Slavic groups, between which words were frequently exchanged, and a common lexicon, as well as regional isoglosses were shared.[22]
 
 The first wave was an (almost) complete substitution of previous hunter gatherer societies:
