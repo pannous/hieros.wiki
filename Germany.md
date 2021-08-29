@@ -6,3 +6,6 @@ the Únětice with mixed ancestry from the Danubian bronze age and the south/wes
 ![](https://github.com/pannous/images/blob/5a7a5403047d6721d5915e15c59470860c85541a/European%20neolithic.jpg?raw=true)
 
 the Únětice culture has been cited as a pan-European cultural phenomenon[20] whose influence covered large areas due to intensive exchange, with Únětice pottery and bronze artefacts found from Ireland to Scandinavia, the Italian Peninsula, and the Balkans.[21] As such, it is candidate for a community connecting a continuum of already scattered, late Indo-European languages, ancestral to the Italo-Celtic, Germanic, and perhaps Balto–Slavic groups, between which words were frequently exchanged, and a common lexicon, as well as regional isoglosses were shared.[22]
+
+The first wave was an (almost) complete substitution of previous hunter gatherer societies:
+"We were able to model Croatia_North-East_MN as a mixture of 2.4 ± 1% WHG and 97.6 ± 1% Anatolia_N, and even a 100% Anatolia_N model fits the data (p = 0.11), which is congruent with previous studies that show very low WHG introgression in the Balkans and Hungarian Neolithic. Using Iron Gates hunter-gatherers instead of WHG produced very similar results 
