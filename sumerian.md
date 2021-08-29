@@ -43,7 +43,7 @@ Notably in [[Sumerian]] the micro etymology of compound characters reads [right 
 
 -GE 𒄀 𒆤 𒈪 𒀺 𒀹 (rectus)  
 -KA 𒅗 𒆍  (obliquus)  
--क -que -𓆑 -כ c/k/q = क -כ ⋍ c ⋍ с = s -ש š ⋍ -'s [[se] ⋍ δe ⇔ [[de]]  
+-क -que -𓆑 -כ c/k/q = क -כ ⋍ c ⋍ с = s -ש š ⋍ -'s [[se]] ⋍ δe ⇔ [[de]]  
 
 á zid da lugal zag ge  
 at the side of thy regal king.  
