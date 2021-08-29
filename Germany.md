@@ -3,4 +3,6 @@ First the early Anatolian Farmers
 Then the Corded Ware with close Steppe ancestry and 
 the Únětice with mixed ancestry from the Danubian bronze age and the south/west (The preceding pan european "Beaker phenomenon" seems to have originated in portugal)
 
+![](https://github.com/pannous/images/blob/5a7a5403047d6721d5915e15c59470860c85541a/European%20neolithic.jpg?raw=true)
+
 the Únětice culture has been cited as a pan-European cultural phenomenon[20] whose influence covered large areas due to intensive exchange, with Únětice pottery and bronze artefacts found from Ireland to Scandinavia, the Italian Peninsula, and the Balkans.[21] As such, it is candidate for a community connecting a continuum of already scattered, late Indo-European languages, ancestral to the Italo-Celtic, Germanic, and perhaps Balto–Slavic groups, between which words were frequently exchanged, and a common lexicon, as well as regional isoglosses were shared.[22]
