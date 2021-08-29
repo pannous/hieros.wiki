@@ -6,7 +6,7 @@ the Únětice with mixed ancestry from the Danubian bronze age and the south/wes
 ![](https://github.com/pannous/images/blob/5a7a5403047d6721d5915e15c59470860c85541a/European%20neolithic.jpg?raw=true)
 
 1. The Anatolians:
-high genetic homogeneity among all Middle Neolithic individuals, with a large majority exhibiting either no or low Western hunter-gatherer ancestry introgression at p > 0.01 (given multiple testing) and no significant differences between burial rites
+high genetic homogeneity among all Middle Neolithic individuals (haplogroup G2), with a large majority exhibiting either no or low Western hunter-gatherer ancestry introgression  (haplogroups C,I,N1) and no significant differences between burial rites
 
 2. The mixed sons of the steppe 
 
