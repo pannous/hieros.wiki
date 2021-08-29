@@ -88,7 +88,7 @@ at the quay of Nippur  [[𒃸]] [[𒋼𒀀]]?
 
 ### dual  
 Suffix -esses aš-aš easily confounded with the sign HAL2.  
-[[𒐀]] DIDLI [[dual]] Tüttel  1 Haus =>2 Häuser  
+[[𒐀]] DIDLI [[dual]] Tüttel denoting Ablaut:  1 Haus =>2 Häuser  
 (both [[being]])  
 
 𒐀 indicates the plural in  
