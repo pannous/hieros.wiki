@@ -12,4 +12,4 @@ The first wave was an (almost) complete substitution of previous hunter gatherer
 
 Steppe-related ancestry absent in the Neolithic but found widely among Eurasian Copper and Bronze Age populations.
 
-Genetic transformation following the Bronze Age. In Croatia neither Bronze Age groups approximate present-day populations from the region in PCA space, indicating that further significant population changes have since occurred. In Croatia a broadly present-day genetic signature had already formed by Roman times, and any further population turnovers were not as significant as previous ones.
+Genetic transformation following the Bronze Age. In Croatia neither Bronze Age groups approximate present-day populations from the region in PCA space, indicating that further significant population changes have since occurred, or that the mixed fringe populations began to dominate the old Anatolian ancestry. In Croatia a broadly present-day genetic signature had already formed by Roman times, and any further population turnovers were not as significant as previous ones.
