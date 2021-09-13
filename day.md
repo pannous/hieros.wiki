@@ -1,4 +1,8 @@
-di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag  
+di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹𐌽 दिन diná dienà 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag  
+
+天 Theon *deywós “god” 帝 dì 天主 天神 老天
+
+𓇳 𐍃𐌹𐌽𐍄𐌴𐌹𐌽𐍃 daily <> [[syn]] sun turn 
 
 दिहाड़ा di[hāṛā](hour) houra < 𓋴𓅱𓇳𓏥 sahra օր ɔɾ 𓇳 ray ruz  
 
