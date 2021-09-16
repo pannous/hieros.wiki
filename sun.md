@@ -1,5 +1,8 @@
 [𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4  
 
+Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ 
+Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day
+
 cardinal  
 South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭𒌓 [[mizraim]]  
 
