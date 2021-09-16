@@ -15,4 +15,4 @@ Mutter Erde : mud mother earth
 
 [[𓊃]] ज़मीन zamīn  
 
-ⲓⲧⲉⲛ earthen
+ⲓⲧⲉⲛ earthen  

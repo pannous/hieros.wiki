@@ -47,7 +47,7 @@ The first person form is irregular with variants of
 [𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,ich,eghwo,wogo, ĝu𒈬,ĝa𒂷,𐎀𐎐𐎋, an'ich, nik, nga 我 < ante.yo  QED!  
 𓅱[𓀀](𓀀) own wo 我 we ma म moi,মই,mon,мань, man, мин min,mine,manch,mich,moi,ⲙⲙⲟ⳼ … 𐎀𐎐 ^^  
 𓅱[𓀀](𓀀) ami 𐤠𐤪𐤰 amu 𐊚𐊎𐊒 ẽmu 𐎀𐎐 AnI unë  እኔ (ʾəne) أَنَا‎ ʾanā æna אנא‎ inā ܐܢܐ‎ naya an-yo Ente.I [ante](ante)-I [AmBi](ambi)  
-𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ ⲙⲙⲟ⳼ (my)self <> mono, mine, moi
+𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ ⲙⲙⲟ⳼ (my)self ⇔ mono, mine, moi  
 
 Ente 𓅱 ĝuĝa𒈬𒂷 𓅱 𐊚𐊎𐊒 ẽmu 𓆂 niǎo 鸟 𓈖𓇋𓅱𓅦  !  
 

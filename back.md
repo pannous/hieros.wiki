@@ -1,4 +1,4 @@
-ⲫⲁϩⲟⲩ back, behind, backward, past
+ⲫⲁϩⲟⲩ back, behind, backward, past  
 
 [𓍕](𓍕)  [[𓐠]]  [[𓐟]]  букъ  bu͡ʊqʼ back bug : [[bend]]  
 

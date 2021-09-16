@@ -12,4 +12,4 @@ A similar ligature turnes [𓆄](𓆄)Shu into 𓆅Fea together 𓆅𓆄FeaShur 
 
 na 𒉈 𒉋 neu,neo,new  
 
-ligatures are ubiquitous in [[Sumerian]]
+ligatures are ubiquitous in [[Sumerian]]  

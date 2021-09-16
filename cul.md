@@ -5,10 +5,10 @@ four similar signs
 1. GVAL [𓅪](𓅪)[𓅫](𓅫) -full foul/evil/cul(small) k-lein -ling  
 2. GWøR [𓅨](𓅨)[𓅩](𓅩) -faire very great vs  voll, full, viel vs gewaltig  
 
-cult
-𓋴 𓂓 󳂷 Hsekiu|Seka ("cultivator") Predynastic Pharao 
-𓋴 𓂓 𓍁 𓌻 𓂡||cultivate, plough|skat-hoe / scot hauer / ga_mer
-𓋴 𓂓 𓏏 𓍁 𓈇 𓏥|
-𓌤 𓅱 𓅂 𓂡 𓏥||(pl.) cultivators|
-[[𓌤]] 𓏏 𓀀||cultivator|
-𓌤 𓏏 𓈇 𓀀||cultivator|
+cult  
+𓋴 𓂓 󳂷 Hsekiu|Seka ("cultivator") Predynastic Pharao  
+𓋴 𓂓 𓍁 𓌻 𓂡||cultivate, plough|skat-hoe / scot hauer / ga_mer  
+𓋴 𓂓 𓏏 𓍁 𓈇 𓏥|  
+𓌤 𓅱 𓅂 𓂡 𓏥||(pl.) cultivators|  
+[[𓌤]] 𓏏 𓀀||cultivator|  
+𓌤 𓏏 𓈇 𓀀||cultivator|  

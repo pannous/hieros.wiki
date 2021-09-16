@@ -12,9 +12,9 @@
 Hieroglyphic names are **not** suitable for language familiy identification!  
 Apart from [[Phono-semantic matching]], because of lacking vowels there is just too much leeway, given a few consonants!  
 
-Claiming a name is "purely Akkadian" when there is infinite insecureity in the pronunciation.
-𒉌𒉌𒅖𒈠𒉌   Ili-ishmani (𒉌𒉌𒅖𒈠𒉌 i3-li2-isz-ma-ni) was a ruler of Elam around 2200 BCE. ("purely Akkadian name")
-𒉌𒉌𒅖𒈠𒉌   Ninis.man (very Persian name) …
+Claiming a name is "purely Akkadian" when there is infinite insecureity in the pronunciation.  
+𒉌𒉌𒅖𒈠𒉌   Ili-ishmani (𒉌𒉌𒅖𒈠𒉌 i3-li2-isz-ma-ni) was a ruler of Elam around 2200 BCE. ("purely Akkadian name")  
+𒉌𒉌𒅖𒈠𒉌   Ninis.man (very Persian name) …  
 
 mongolian	name нэр (ner) 𓂋𓈖  [[reverse]]  
 korean	name 	이름 	iɾɯ̽m 	ireum	𓂋 𓈖  a’REIM	++++!	民名  
@@ -39,4 +39,4 @@ Sumero means número
 [[professions]]  
 
 
-𓇋𓏠𓈖 𓇿𓈖[[𓍯]]𓍘 Amun Tanwty => Tanwetamani royal name orthography
+𓇋𓏠𓈖 𓇿𓈖[[𓍯]]𓍘 Amun Tanwty => Tanwetamani royal name orthography  

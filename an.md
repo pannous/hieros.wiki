@@ -1,4 +1,4 @@
-𓈖 ⲛ- an, in … [[preposition]] 
+𓈖 ⲛ- an, in … [[preposition]]  
 
 [[𒀭]] [𓇼](𓇼) ⇔ [[ante]]  
 

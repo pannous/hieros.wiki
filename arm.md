@@ -8,10 +8,10 @@
 [[𓂢]] [[𒆏]] 1. LA Elle left  
 [[𓂢]] [[𒆏]] 2. GÚB grab 𓎼𓄿𓃀𓂢 [[𒆏]]𒁍 kappu carpe 𓎼𓄿𓃀𓂢 [[grab]] right arm [[TU]]  <?> 𓎼𓂋𓍅𓏛  
 [[𓂡]] [[𒀉]]⇔ 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
-[[𓂟]] [[manu]] 𓏠𓈖𓇋𓄿𓂢 a part of the arm [𓂜](𓂜) μάρη márē = arm
-[[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]]
+[[𓂟]] [[manu]] 𓏠𓈖𓇋𓄿𓂢 a part of the arm [𓂜](𓂜) μάρη márē = arm  
+[[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]]  
 
-𒀳 URU: furrow trench 𓍁
+𒀳 URU: furrow trench 𓍁  
 𒀳 ḥaraθ < [[Kar]] @ [[Acker ]]  
 𒀳 (erēšu) [APIN (ENGAR)] ackern:  
 

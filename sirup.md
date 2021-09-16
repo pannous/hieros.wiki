@@ -3,8 +3,8 @@ surpa : sourpa@LAT! чорпа  t͡ʃorpə սուպ sup სუფი supʰi ас
 syrup : thick liquid sorbet  
 slurp : شرب‎ širib 𓋴𓅨𓂋 drink, absorb, sorbere > harbi(drunk) > arbi@Armenian (sur.bare)  
 saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ⋍[[ph]])  
-şarap: wine  𓋴𓏌𓎸  ⋍ sirup [[juice]] ⇔ [[beer]]    
-carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp 
+şarap: wine  𓋴𓏌𓎸  ⋍ sirup [[juice]] ⇔ [[beer]]  
+carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp  
 
 𓇋 𓂋 𓊪 𓏉||wine|•phth-r-p / j-r-p > s-r-p > ᶠherb > irp > irvine > wine  
 𓊃 𓅨 𓂋 𓏏||drink-supply ?|sirup.ty šakrā  

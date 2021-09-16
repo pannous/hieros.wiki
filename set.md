@@ -1,5 +1,5 @@
-# set
+# set  
 
--> sit steh
+⇨ sit steh  
 
-𓋴𓈎𓌇 set up …
+𓋴𓈎𓌇 set up …  

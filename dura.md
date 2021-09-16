@@ -4,7 +4,7 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 [𓇳](𓇳)[𓇳](𓇳) duran churn [𓎛](𓎛) turn dawn drehen [𓎛](𓎛)dHR devas tion[𓄲](𓄲) 𓏏𓍃𓊃𓂻  
 𓊖 UR ⇔ 🕓 Uhr 𓊗 hour [𓇳](𓇳) jour  
 
-𓎛 𓁷 𓂋 𓈐 | distant | दूर dūr дур dur دور‎ dūr 
+𓎛 𓁷 𓂋 𓈐 | distant | दूर dūr дур dur دور‎ dūr  
 
 
 [𓉔](𓉔)𓂋𓅱𓇳𓏤 ⇔ [dura](dura)tion[𓄲](𓄲) dawn 𓇼𓄿𓅱𓇳  

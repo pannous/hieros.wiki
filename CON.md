@@ -1,5 +1,5 @@
 CON megaroot represented as 𓎛𓈖𓂝 and [𓊃](𓊃) / [𓍿](𓍿) / [[𓍱]]  in Egyptian  
-CON 𓋴𓇬𓈖 syn/sym symmetry zusammen
+CON 𓋴𓇬𓈖 syn/sym symmetry zusammen  
 
 todo: merge into 𓊃, but also other roots:  
 
@@ -23,7 +23,7 @@ CHAIN ZONE [𓊃](𓊃) 串
 չուանել çʰuɑn: TIE ⇔ con join  
 COMMON commune most  
 SYM  
-SIN 𓇳 𐍃𐌹𐌽𐍄𐌴𐌹𐌽𐍃 daily
+SIN 𓇳 𐍃𐌹𐌽𐍄𐌴𐌹𐌽𐍃 daily  
 SYS [zusammen](zusammen)  
 SUM [Numbers](Numbers) ∑  shín 十 shén 什 10 = X χin [add](add)  
 CENTER 𓏶 中 zhong centipede = cenpod𓊃𓊪𓅮 ZOON ζωή 虫 chóng  
@@ -81,18 +81,18 @@ possible old rood:
 [[𓎀]] thong 同 [tong](con)  
 
 
-ever, everlasting, continual, perpetual
-sintrendel ― round, ever turning
-sinwealt ― round, ever rolling
-sindrēam ― everlasting joy
-singrēne ― evergreen
-huge, immense; exceedingly, very
-sinhere ― huge/immense army
-singrim ― exceedingly fierce
-sinīeþe ― very gentle
+ever, everlasting, continual, perpetual  
+sintrendel ― round, ever turning  
+sinwealt ― round, ever rolling  
+sindrēam ― everlasting joy  
+singrēne ― evergreen  
+huge, immense; exceedingly, very  
+sinhere ― huge/immense army  
+singrim ― exceedingly fierce  
+sinīeþe ― very gentle  
 
 and / or … with **you**  
 [[KUM]] 𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !  
 
-syn vs sonder (ohne) *sundraz (“isolated, particular, alone”) सनितुर् sanitúr 𐬵𐬀𐬥𐬀𐬭𐬆‎ hanarə
-syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundraz (“isolated
+syn vs sonder (ohne) *sundraz (“isolated, particular, alone”) सनितुर् sanitúr 𐬵𐬀𐬥𐬀𐬭𐬆‎ hanarə  
+syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundraz (“isolated  

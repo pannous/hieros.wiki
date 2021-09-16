@@ -1,5 +1,5 @@
 [[𓍛]] 'Hermes' Meißel [[Mace]]  
-[[𓌂]]𓅓𓏏 𓏥 Macht <> [[Machete]] 
-[[𓍊]]𓅓𓆓𓏏 Metz Meißel 𓍐 
+[[𓌂]]𓅓𓏏 𓏥 Macht ⇔ [[Machete]]  
+[[𓍊]]𓅓𓆓𓏏 Metz Meißel 𓍐  
 [[𓌹]] hamour Hammer  𓄿𓄟𓋴[[𓌄]]  
 [[𒈮]] MUG [[mace]] [[𓍛]][[𓌉]][[𓌈]][[𓌇]][[𓍊]][[𓌆]]𓏤  

@@ -12,8 +12,8 @@ In fact most known ancient Wanderwords have a representative in the Egyptian lan
 
 some prominent examples are:  
 
-𓊅 Burg πύργος púrgos बुर्ज burj бӏов bʿow ܒܘܪܓܐ‎ burgāʾ برج‎ burg بُرْج‎ burj ბურჯი burǯi  બુરજ buraj  برج‎ birc <>  দুর্গ durg tower
-[[𓊅]] Burg պուրճ purč պուրջ purǰ бүрҹ / bürc / بۆرج‎ buokšts
+𓊅 Burg πύργος púrgos बुर्ज burj бӏов bʿow ܒܘܪܓܐ‎ burgāʾ برج‎ burg بُرْج‎ burj ბურჯი burǯi  બુરજ buraj  برج‎ birc ⇔  দুর্গ durg tower  
+[[𓊅]] Burg պուրճ purč պուրջ purǰ бүрҹ / bürc / بۆرج‎ buokšts  
 
 𓎛 𓆰 𓈖 𓏌 𓏲 𓈗 𓈘 	canal	 ➙  канал الق.  
 𓎛 [𓆰](𓆰) 𓈖 canna (“cane, reed”), κάννα “reed”, Akkadian [[𒄀]] (qanû, “reed”), Sumerian 𒄀𒈾 (gi.na)  
@@ -24,7 +24,7 @@ some prominent examples are:
 𓐍 𓃀 𓈖 𓏏 𓏮 𓀀||criminal| εγκληματικός εcrimãticos < εcribnãticos  
 𓃀 𓈖 𓏏 𓏮 𓀀||criminal|bandit  
 
-𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ~ chin çənə чана čana סַנְטֵר‎ santér 𒅾 sum چەناگە‎ çenage ჩენგე čenge zenî Kinn ຄາງ khāng <> 𒂅
+𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר‎ santér 𒅾 sum چەناگە‎ çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 
 
 𓉐𓂋𓏏𓏯𓌾𓏥 fruit פירות‎ peyrót פְּרִי‎ pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  

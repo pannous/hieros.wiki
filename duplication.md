@@ -3,8 +3,8 @@ One orthographic rule of Egyptian/[[Sumerian]] seems to be stretched vowels via 
 𓎡 𓎛 𓎡 𓎛 𓀗             ghiero : gero γέρων Greis  
 
 
-𓃀 𓂝 𓃀 𓂝 𓀢||drink|bebe bibo@Lat 
-𓃀 𓂝 𓃀 𓂝 𓈗||drink|boire 
+𓃀 𓂝 𓃀 𓂝 𓀢||drink|bebe bibo@Lat  
+𓃀 𓂝 𓃀 𓂝 𓈗||drink|boire  
 
 𓇋 𓄿 𓄿 𓏏 𓇣||rod, reeds, rushes| yair't  
 

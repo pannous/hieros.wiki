@@ -9,7 +9,7 @@ Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > �
 
 Move to [Kur](kur) if 𓎼 < gvr established  
 
-𓂝 ⋆Carp! > 𓂝𓃀𓅡𓌂𓂡 | command < govern [guper](guber)naut
+𓂝 ⋆Carp! > 𓂝𓃀𓅡𓌂𓂡 | command < govern [guper](guber)naut  
 
 [𓊶](𓊶) cover 𓈔𓏤𓈓copper  
 𓆗 Copra 𓎟𓋹𓈖𓐍𓀿 sarcophagus ⇔ necro-food?  

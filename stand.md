@@ -14,7 +14,7 @@
 𓆓 𓏏 𓇾||eternity, for ever|STEADY™  schtändig / schterra ⇔ stare  
 𓆓 𓏏 𓏤 𓆓 𓏏 𓇾||for ever|STEADY  
 𓆓 𓂧 𓊽||stable, enduring|steady stetig  
-𓋴𓈎𓌇 set up / strike …
+𓋴𓈎𓌇 set up / strike …  
 
 
 𓊨 𓏏[[𓊖]] city Stätte Städte  

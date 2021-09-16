@@ -1,4 +1,4 @@
-[[𒀕]] [[beith]] < [[bau]]t 𒀊 [[abode]] [[𓉔]][[𓉐]] [[Bett]]
+[[𒀕]] [[beith]] < [[bau]]t 𒀊 [[abode]] [[𓉔]][[𓉐]] [[Bett]]  
 [[𓉔]] Beith > [[Hut]] / House  
 𓉔 𓅱 𓏏 𓊮 burned  
 𓍋 𓃀 𓏏 𓋭 family √beith  

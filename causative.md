@@ -91,7 +91,7 @@ pious ⇨ sapience
 arg ⇨ Sarg (sarcophagus)  
 Tyre ⇨ satire  
 pike ⇨ Spitze ⇨ Spaß  
-pike ⇨ špička  𓋴𓐟𓄿𓎛𓃃𓄹𓏤 (toe) @CES
+pike ⇨ špička  𓋴𓐟𓄿𓎛𓃃𓄹𓏤 (toe) @CES  
 Affe ⇨ safe  
 Kläph(dog) ⇨ scalp  
 calibrate ⇨ scale  

@@ -4,19 +4,19 @@
 
 band  
 Bande 班帮般 [[𓏅]]  
-Bund 班 [[𓏅]] 𓇩   
-bunt 斑驳 𓆜 𓃀𓏏[[𓆙]]
+Bund 班 [[𓏅]] 𓇩  
+bunt 斑驳 𓆜 𓃀𓏏[[𓆙]]  
 Bandi < [[part]]ner 分 partrn  
-Band 𓇩 
+Band 𓇩  
 band [[wand]] [[𓍲]]𓈖𓏏𓍢𓀁, 𓋳 Gewand 扮 husband 夫  
-[[bandit]] 𓐍 𓃀 𓈖 𓏏 𓏮 𓏴 𓅪
+[[bandit]] 𓐍 𓃀 𓈖 𓏏 𓏮 𓏴 𓅪  
 [[bind]] [[wind]] 𓊡𓏲  
-bend [[wend]] 𓈄[[𓃀]] ([[turn]],[[PAN]]) 𓆙 <> [m](mb)eand 𓈖 
-bond [[wound]] 𓍬 𓏲 𓍢 𓆙   
+bend [[wend]] 𓈄[[𓃀]] ([[turn]],[[PAN]]) 𓆙 ⇔ [m](mb)eand 𓈖  
+bond [[wound]] 𓍬 𓏲 𓍢 𓆙  
 bündel 本 bunch  
-bangs 𓃇 pony 𓈖𓃀𓂧𓏏[[𓁸]] ein(ge)bindet:tress    
+bangs 𓃇 pony 𓈖𓃀𓂧𓏏[[𓁸]] ein(ge)bindet:tress  
 
-𓇋 𓈖 𓏏 𓍢 | fetter | Band !!! +++ < πέδη pẽdē 𓃀
+𓇋 𓈖 𓏏 𓍢 | fetter | Band !!! +++ < πέδη pẽdē 𓃀  
 
 
 137,tie ,绑,bǎng ,band!,++,綁 ,绑,verb ,pɑŋ˨˩˦ ,,,,,,,,,,,,,,,,  
@@ -28,7 +28,7 @@ bangs 𓃇 pony 𓈖𓃀𓂧𓏏[[𓁸]] ein(ge)bindet:tress
 858 编   bian1   BIND BAND   weave/plait/organize/group/arrange/edit/compile/write/compose/fabricate biān:编:⿰纟扁 mì biǎn  
 810 版   ban3    BAND   an edition/version/page/a register/a block of printing/ bǎn:版:⿰片反 piān fǎn  
 769 帮   bang1   BANDE    gang/party/to assist/to support/to help/group/   bāng:帮:⿱邦巾 bāng jīn  
-882 朋   peng2   BAND friend  péng:朋:⿰月月 yuè yuè  2 both班 ban1 bande <> bone 月   
+882 朋   peng2   BAND friend  péng:朋:⿰月月 yuè yuè  2 both班 ban1 bande ⇔ bone 月  
 629 般   ban1    BANDE wayn     class/way/sort/kind/manner  bān:般:⿰舟殳 zhoū shū  
 2671    阀   fa2 fa:bande    clique/valve    fá:阀:⿵门伐 mén fá  
 2201    匪   fei3    failed thief  bandit  fěi:匪:⿷匚非 fāng feī  

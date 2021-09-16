@@ -223,4 +223,4 @@ Manes : Manicheans [[Menes]] [voynych](http://lcweb2.loc.gov/service/gdc/scd0001
 
 [[Turk]] [[Uralic]] [[Hun]] [[han]] Korean : man>[[han]]  
 
-سَمَّان • (sammān)  سَمَّانُون‎ sammānūn butter-dealer(s) Sahm-Mann <> [[men]]
+سَمَّان • (sammān)  سَمَّانُون‎ sammānūn butter-dealer(s) Sahm-Mann ⇔ [[men]]  

@@ -14,7 +14,7 @@
 
 => 𒍼 GIG sick  
 
-𓎛𓆰 𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 bed (…night)  ⇔ ناموسية‎ nāmūsiyya? [[reanalysis]]!
+𓎛𓆰 𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 bed (…night)  ⇔ ناموسية‎ nāmūsiyya? [[reanalysis]]!  
 𓎛𓆰𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 bed বিছানা bichana[kit]?  
 𓎛𓆰𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 bed > 𓎛𓆰night > ᎦᏂᏟ ganitli >  
 𓎛𓆰𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 bed 床 chhn̂g™  

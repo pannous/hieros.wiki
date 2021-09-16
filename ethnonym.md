@@ -1,6 +1,6 @@
 Possible ethnonyms of [PIE](PIE) pioneer kinship/nations (already devided at this time) :  
 
-See [[name]]s
+See [[name]]s  
 
 𓀘 Heros Hieros < Gero… :  
 𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian  

@@ -4,4 +4,4 @@ see [gir](gir) [gene](gene) [con](CON) [goto](goto)
 
 𒁺𒈾 done/be **gone** Go!  
 
-𓏱 ⇔ [[march]] past, parted 𒁁 𒍗 [gone](gehen) 
+𓏱 ⇔ [[march]] past, parted 𒁁 𒍗 [gone](gehen)  

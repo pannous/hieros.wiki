@@ -1,6 +1,6 @@
 # bind  
 
-=> band
+=> band  
 
 bind < bin.[[do]] < bi [[2]] ⇔ combine [[part]]ner but very productive root on its own ⇔ [[box]] [[pack]]  
 
@@ -34,4 +34,4 @@ bind ⇔ [[cord]]
 236 结   jie1/jie2   TIE     knot/sturdy/to bear (fruit)/bond/to tie/to bind jiē:结:⿰纟吉 mì jí  
 216 系   xi4 tie?    be/connection/relation/tie up/bind/be/system/to tie/department/faculty/connect/to tie   xì:系:⿱丿糸 piě mì  
 
-𒁁 BÀD '**part** separate un[[bind]] 
+𒁁 BÀD '**part** separate un[[bind]]  

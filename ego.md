@@ -1,7 +1,7 @@
 [[𒂷]]𒂊 ĝá-e Gwo Ego 我 [[eigen]] < [[hegen]] @ [[𓀂]] hacke  
 
-𓀁 ᶥⲕᶥ EGO ich 
-𓀁 क qui que ki 
+𓀁 ᶥⲕᶥ EGO ich  
+𓀁 क qui que ki  
 
 [[𒌑]][[𒊌]] (ú-uk, “I”) Ich, ego  
 

@@ -15,7 +15,7 @@ Elam /ˈiːləm/
 Unfortunately neither Elamaite nor Harappan/Indus script currently have unicode blocks.  
 Many Elamite signs are familiar from other systems:  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Puzur-Shushinak.jpg/240px-Puzur-Shushinak.jpg)  
-[[𒅤]][[𒊭]][[𒀭]][[𒈹]] [[𒂞]] puzur𒀭šušinak = 𒌋𒌋𒀭𒈹𒂞 
+[[𒅤]][[𒊭]][[𒀭]][[𒈹]] [[𒂞]] puzur𒀭šušinak = 𒌋𒌋𒀭𒈹𒂞  
 PU ⋍ Փ ⋍ ɸ ⋍ B ⋍ 𐊷𐎔 [[bi]][[part]] ⇔ 𐀟? 𐙐?  
 zu ⋍ ZA	[[𐎕]] Zain [[𐎑]] ZU Śade [[𐏂]] SSA  [[𒍝]] ZA ⇔ [[𒌉]] ⇔ 𓊃  
 R ⋍ 𓎫 ⋍ [[𓂋]]  

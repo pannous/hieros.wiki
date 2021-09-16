@@ -1,5 +1,5 @@
-# Being
+# Being  
 
-[𓃹](𓃹) HaBen / HaSein
+[𓃹](𓃹) HaBen / HaSein  
 
-[[BE]]
+[[BE]]  

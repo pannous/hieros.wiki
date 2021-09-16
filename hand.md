@@ -1,4 +1,4 @@
-[𓂧](𓂧)  [[𒁕]]
+[𓂧](𓂧)  [[𒁕]]  
 HAND 汉汗 < KANTE > [[𒋗]] qātu > get > yòud ㄡ又  
 HAND 汉汗 < KANTE > quant, count 𓋴[[ante]]?  
 χανδάνω = get (khandan.wo)  

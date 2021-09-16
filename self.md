@@ -20,7 +20,7 @@ sadiri selber [[bd]]
 𓆓𓋴  עצמי‎ (g)atzmi сам 𓆓𓊃 आत्मन् ātmán خود‎ xod.[[men]] idem ident  
 خود‎ xod sat: satellite = self-elected select surrounding elite ⇔ ख़ुद xud खुद khud  
 
-𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ ⲙⲙⲟ⳼ (my)self <> mono, mine, moi
-me
-ⲙⲙⲓⲛ ⲙⲙⲟ⳼ , ⲙⲙⲓⲛⲉ               emphasizing preceding pron. mostly poss.; own, proper, self
-ⲙⲙⲓⲛⲉ ↔ ⲙⲙⲓⲛ     self
+𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ ⲙⲙⲟ⳼ (my)self ⇔ mono, mine, moi  
+me  
+ⲙⲙⲓⲛ ⲙⲙⲟ⳼ , ⲙⲙⲓⲛⲉ               emphasizing preceding pron. mostly poss.; own, proper, self  
+ⲙⲙⲓⲛⲉ ↔ ⲙⲙⲓⲛ     self  

@@ -20,10 +20,10 @@
 
 𓊠 𓂝 𓏏 𓆛||fish | [[𒄩]] cod-fish [[𒄩]] KU6 COY Karpfen [[𒄫]] GIR  
 
-[[𒄩]] KUD cod fish
+[[𒄩]] KUD cod fish  
 [[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]  
-[[𒄫]] KIR > Karpfen [[𒄩]] KU/ḪA®
-[[𒄫]] GIR⋍HA Gräte?   
+[[𒄫]] KIR > Karpfen [[𒄩]] KU/ḪA®  
+[[𒄫]] GIR⋍HA Gräte?  
 [[𓆢]] Catfish = [[Narmer]] ⇔ [[Min]] [[Menes]]  
 
 

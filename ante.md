@@ -1,6 +1,6 @@
 a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to  
 
-[[𓏅]]𓈖𓏏 front [[Kante]] > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí, 𒀭𒋫 AN.TA (upper)
+[[𓏅]]𓈖𓏏 front [[Kante]] > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí, 𒀭𒋫 AN.TA (upper)  
 
 
 𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
@@ -25,11 +25,11 @@ The similarity of being/not being may have arisen through constructs such as
 
 The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akkadian:  
 
-𓈖 ⲛ- an, in … [[preposition]]
-ⲛⲥⲁ- ⲛⲥⲱ⳼ nach,ante : against
-ⲛⲧⲉⲛ- , ⲛⲧⲉ-     prep. in, by hand of, by,with, beside, from; with for; through,because of, from, away from; to
-ⲉⲧⲉⲛ- , ⲉⲧⲟⲧ⳼ , ⲉⲧⲉⲛⲑⲏⲛⲟⲩ        prep. to hand of, to
-ⲉⲃⲟⲗ ⲛⲧⲉⲛ-       prep. from
+𓈖 ⲛ- an, in … [[preposition]]  
+ⲛⲥⲁ- ⲛⲥⲱ⳼ nach,ante : against  
+ⲛⲧⲉⲛ- , ⲛⲧⲉ-     prep. in, by hand of, by,with, beside, from; with for; through,because of, from, away from; to  
+ⲉⲧⲉⲛ- , ⲉⲧⲟⲧ⳼ , ⲉⲧⲉⲛⲑⲏⲛⲟⲩ        prep. to hand of, to  
+ⲉⲃⲟⲗ ⲛⲧⲉⲛ-       prep. from  
 
 
 𒀭𒉌 an.ni an.I : [[ante]] me  

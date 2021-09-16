@@ -3,8 +3,8 @@ Uralic languages are clearly distantly related with [Eurasian](Eurasian):
 Minun nimeni on Adam  
 my name is Adam  
 
-The language family spread together with PIE either via Corded Ware or the Seima Turbino complex (or both):
-https://genomebiology.biomedcentral.com/articles/10.1186/s13059-018-1522-1
+The language family spread together with PIE either via Corded Ware or the Seima Turbino complex (or both):  
+https://genomebiology.biomedcentral.com/articles/10.1186/s13059-018-1522-1  
 
 [Pronouns](Pronouns)  
 

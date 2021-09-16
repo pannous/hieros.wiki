@@ -1,5 +1,5 @@
-# Universe
+# Universe  
 
-[[cosmos]]
+[[cosmos]]  
 
-𓏏𓍃𓅓 <> [[Dome]] Tummeln tumult tumulus tout [[total]]
+𓏏𓍃𓅓 ⇔ [[Dome]] Tummeln tumult tumulus tout [[total]]  

@@ -20,9 +20,9 @@ irrigation crop hexaploid bread wheat became predominant during the Chalcolithic
 
 Models of two-wheeled carts from c. 3000 BC found at Altyn-Depe are the earliest complete evidence of wheeled transport in Central Asia, pulled by oxen. camels were domesticated within the BMAC.  
 
-no oxus paradise
+no oxus paradise  
 
-in prehistoric southern Turkmenistan, rain-fed cultivation of cereals was impossible, as it is at present. for p. dolukhanov (1981: 375) the seasonal moisture regime of the Neolithic and Chalcolithic periods did not differ significantly from that of today, even if in the past annual precipitation was greater and spring floods more substantial. The earliest cultivators of the djeitun Neolithic (c. 6000–5000 Bc) depended on irrigation and/or groundwater in order to ripen the crops. intensive research at djeitun (lisizyna 1965, 1969, 1978; harris and gosden 1996; harris et al. 1996; harris 2010) confirmed this hypothesis.
+in prehistoric southern Turkmenistan, rain-fed cultivation of cereals was impossible, as it is at present. for p. dolukhanov (1981: 375) the seasonal moisture regime of the Neolithic and Chalcolithic periods did not differ significantly from that of today, even if in the past annual precipitation was greater and spring floods more substantial. The earliest cultivators of the djeitun Neolithic (c. 6000–5000 Bc) depended on irrigation and/or groundwater in order to ripen the crops. intensive research at djeitun (lisizyna 1965, 1969, 1978; harris and gosden 1996; harris et al. 1996; harris 2010) confirmed this hypothesis.  
 
 Writing: [Anau seal](http://www.sino-platonic.org/complete/spp124_anau_niya_seals.pdf) five markings which are similar to Chinese "small seal" characters  
 ![image](https://user-images.githubusercontent.com/516118/58876149-c3e43f80-86bc-11e9-979d-9fe852972037.png)  

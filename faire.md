@@ -3,8 +3,8 @@
 2. gir=go [𓅪](𓅪)[𓅫](𓅫) [𓂻](𓂻)  
 
 
-[[BE]] bar [[bear]] > [[faire]]
-Turkish: var (tr)
-Norwegian: vera (nn), vere (nn)
-Ladin: vester [[IST]]
+[[BE]] bar [[bear]] > [[faire]]  
+Turkish: var (tr)  
+Norwegian: vera (nn), vere (nn)  
+Ladin: vester [[IST]]  
 
