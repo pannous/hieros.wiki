@@ -1,0 +1,21 @@
+# dunkel > dark  
+
+𓇱 ≠ 𓇰  
+𓏏 𓏤 | shadow, shade | ?? dunkel? tenebre  vs shade 𓆄𓏏𓇳 𓋺  𓋻  𓋼  𓋺𓏏𓏤 shade  
+𓏏 𓈖 𓌰 𓅓 𓅱 𓇰 | darkness, gloom | tenebre IT doom dunk!! ← +++++++ (𓅓𓅱bird:dommel) / tinieblas ES / tamsybė / temnota  
+𓏏 𓈖 𓌰 𓅓 𓅱 𓂻 | darkness, gloom | Dunkel… 𓏏𓈖𓌰 +++  
+𓂧 𓈖 𓋴 𓍖 𓊌 •dunged > 𒂂 DUGUD [124x] = heavy, important ⇔ dank [[dunkel]]  
+𓏏 𓐍 𓏌 𓀜 | be drunk | ⲑⲁϧⲓ ↔ ⲑⲓqⲓ to be drunk  be'TAKELT ⇔ tequilla ⇔ torkeln / shikkowr +++ ⇔ liquor tiquor tequilla --  
+𓏏 𓐍 𓏏 𓏌 | drunkenness | dunked ➙ dun(betrunken), drunk ⇔ dunkel! / tunk ➙ Trunk trink trunken / ticket / ←= liquor / ⇔  
+𓏏 𓐍 𓃀 𓈗 | immerse, irrigate | dunk! tunk ➙ tree trunk! / Dinkel / Deich dung / dun, dune, dung, dunk, / düngen dunkel=immersed donkey?  
+𓏏 𓐍 𓈗 | drink deep | taker tequilla dunkel ⋍ drunk ⋍ drink: +++ ← ⇔ tauchen?  
+𓏏 𓐍 𓅱 𓏌 𓀀 | drunkard |  𓏏𓐍𓅱⋍drunk !!! +++  
+𓏏 𓈖 𓌰 𓅓 𓏲 𓏌 𓏥 | beer | Dunkel…[Bier 𓏌]  
+𓏏 𓈖 𓍿 𓅚 | spur-winged plover (lapwing) | dunkel+weiß  
+𓂧 𓈖 𓏌 𓅱 𓏜 | flaw (in stone) | dunkel[stelle]?  
+𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dnergh > dwergh [[dwarf]]  
+𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dunkel √negro ⇔ dwindle?  ⇔ гном gnom  
+𓏏𓈖𓌰𓅓𓅱𓇰 | dunkel  
+𓊃 𓈖 𓎡 | darkness, obscurity | sunk Dunkel ⇔ Zank ⇔ sunker⇔secure  
+
+dunkel > dark germanic [[nr]]/[[rn] [[shift]]  

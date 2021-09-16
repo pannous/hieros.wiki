@@ -1,6 +1,6 @@
 a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to  
 
-[[𓏅]]𓈖𓏏 front [[Kante]] > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí, 𒀭𒋫 AN.TA (upper)  
+[[𓏅]]𓈖𓏏 front [[Kante]] > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí, ⲁⲑ 𓂜 𒀭𒋫 AN.TA (upper)  
 
 
 𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
