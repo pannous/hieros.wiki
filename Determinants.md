@@ -25,7 +25,7 @@ Schnur𓏲Haar
 3) Schnur := Haar  
 
 Because of this ambiguity it is not always certain what the true reading of a determinant is, and we assume that many readings of determinants in the current literature about pharaonic Egyptian are confused:  
-We have the suspicion that the value of determinants is usually assumed to be known and the letter of proceeding them mostly act as qualifiers:  
+We have the suspicion that the value of determinants is usually assumed to be known and the letters or signs proceeding them mostly act as qualifiers:  
 
 [𓄛](𓄛) Tier deer der (leather) :  
 * 𓍋𓃀𓏲𓄛𓏪 L'BanTier
