@@ -23,6 +23,7 @@ CHAIN ZONE [𓊃](𓊃) 串
 չուանել çʰuɑn: TIE ⇔ con join  
 COMMON commune most  
 SYM  
+SIN 𓇳 𐍃𐌹𐌽𐍄𐌴𐌹𐌽𐍃 daily
 SYS [zusammen](zusammen)  
 SUM [Numbers](Numbers) ∑  shín 十 shén 什 10 = X χin [add](add)  
 CENTER 𓏶 中 zhong centipede = cenpod𓊃𓊪𓅮 ZOON ζωή 虫 chóng  
@@ -79,6 +80,16 @@ possible old rood:
 [[𓍿]] [[syn]] 綱 ちな china [[con]] 綱 つな tsuna ⇔ Strang, Saum (rope)  
 [[𓎀]] thong 同 [tong](con)  
 
+
+ever, everlasting, continual, perpetual
+sintrendel ― round, ever turning
+sinwealt ― round, ever rolling
+sindrēam ― everlasting joy
+singrēne ― evergreen
+huge, immense; exceedingly, very
+sinhere ― huge/immense army
+singrim ― exceedingly fierce
+sinīeþe ― very gentle
 
 and / or … with **you**  
 [[KUM]] 𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !  

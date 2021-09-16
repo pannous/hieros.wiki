@@ -19,7 +19,10 @@ Whatever 𒂠 G̃IR15, 𒆪 KU® (guerre) … might have meant, pheme.[géro](hi
 
 because of the multiple languages spoken in the reason of Sumer and Babylon there is much confusion in the reconstructed phonology of the signs.  
 
+On the other hand even complicated words such as Gilgamesh are sometimes corobated by historical records:
+Aelian (second century CE) gave a narrative about a certain Babylonian king Γιλγαμος, which may derive from Berossus or some other Hellenistic source, with the baby Gilgamesh being saved from death by an eagle snatching him from a fall off the city wall.  Matthew Goff's "Gilgamesh the Giant: The Qumran Book of Giants' Appropriation of Gilgamesh Motifs" in DSD, 2009 has a thorough discussion of this topic.  The name גלגמיס appears in the Book of Giants (4Q530 II 2, 4Q531 Frag. 17 12) in the Enochic corpus, alongside other named characters linked to the Gilgamesh cycle. 
 
+### Prose and poetry
 The literature of the classical period may be divided into three classes, historical, commercial and religious. Documents of the third type are extremely rare in this period. If the Sumerians composed hynms, liturgies, epics and mythologies before 2500 B.C. none have survived.  
 
 The semantic reading is often easier but sometimes also the phonetic one is cohesive and makes sense.  
@@ -40,7 +43,7 @@ Notably in [[Sumerian]] the micro etymology of compound characters reads [right 
 
 -GE 𒄀 𒆤 𒈪 𒀺 𒀹 (rectus)  
 -KA 𒅗 𒆍  (obliquus)  
--क -que -𓆑 -כ c/k/q = क -כ ⋍ c ⋍ с = s -ש š ⋍ -'s [[se] ⋍ δe ⇔ [[de]]  
+-क -que -𓆑 -כ c/k/q = क -כ ⋍ c ⋍ с = s -ש š ⋍ -'s [[se]] ⋍ δe ⇔ [[de]]  
 
 á zid da lugal zag ge  
 at the side of thy regal king.  
@@ -85,7 +88,7 @@ at the quay of Nippur  [[𒃸]] [[𒋼𒀀]]?
 
 ### dual  
 Suffix -esses aš-aš easily confounded with the sign HAL2.  
-[[𒐀]] DIDLI [[dual]] Tüttel  1 Haus =>2 Häuser  
+[[𒐀]] DIDLI [[dual]] Tüttel denoting Ablaut:  1 Gans  => 2 Gänse   
 (both [[being]])  
 
 𒐀 indicates the plural in  
@@ -139,12 +142,15 @@ Sumerian Grammatical suffixes
 ud- at the time (temporal ante)  
 ud...ta from the days/time  
 
--mu my  va name? BUT id-da-sú ba-an-sum-mu  into the river they shall throw him  
+-mu my  
 -zu thy  
 -na -ni -bi (ihn,den, his) obscure  
 -ne -me plural  
 -  
 -ene 'their  -bi (von)  
+
+va name?  
+BUT id-da-sú ba-an-sum-mu  into the river they shall throw him  
 
 -dé  
 -ta de (des,of,von)  𒋫 TA? 𒋬 TA*? 𒂆 ṭa?  

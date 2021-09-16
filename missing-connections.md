@@ -31,3 +31,12 @@ If words from language familie(s) with historic [close contact](wanderwords) loo
 شرم • šarm სირცხვილი sircxvili 耻辱 chǐrǔ shame ( perhaps ;)  
 
 Pilz βωλίτης bōlítēs lettuce/ https://en.m.wiktionary.org/wiki/porcini < pork  
+
+Even worse than obvious missing connections are those which were rejected later:
+mm, true!
+wiktionary says:
+
+" сорокъ (sorokŭ, “a bunch of 40 sable pelts; forty”), 
+Further etymology is unclear. In the past regarded as borrowed from Byzantine Greek σαράκοντα (sarákonta, “40”), but this etymology is dubious for phonetic and semantic reasons. The older meaning is a bunch of sable pelts. May be related to соро́чка (soróčka); compare Old Norse serkr (“shirt; 200 furs”), 
+
+The problem here is asserting "The older meaning"
