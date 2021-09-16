@@ -9,12 +9,6 @@ New York City
 
 Even though they are not always spoken we postulate that they had always one or more phonetic values.  
 
-Most ubiquitous abstract terminal symbols are:  
-[𓏛](𓏛) 'ter' general terminal symbol for nouns, verbs,etc see  
-[𓏥](𓏥) III Terminal symbol for [plural](Plural) nouns, verbs etc see [numbers](Numbers)  
-[𓇾](𓇾) Terminal symbol for ‘ter’(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar  
-
-
 It is not always evident whether the determinants repeat the foregoing letters or complement them:  
 
 𓍲 𓈖 𓏌 𓏲 [𓁸](𓁸)  
@@ -44,8 +38,12 @@ we see how Determinants can also act to *complete* the previous letters.
 
 Terminal symbols of [nouns](Nouns)  
 
-[dual](Dual) [plural](Plural)  
+Most ubiquitous abstract terminal symbols are:  
+[𓏛](𓏛) 'ter' general terminal symbol for nouns, verbs,etc see  
+[𓏥](𓏥) III Terminal symbol for [plural](Plural) nouns, verbs etc see [numbers](Numbers)  
+[𓇾](𓇾) Terminal symbol for ‘ter’(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar  
+
+also see [dual](Dual) [plural](Plural)  [[grammar]] suffixes
 
 
-
-𓋴 𓂋 𓅾 1. Graugans 2. Grainz> [Gans](gans) 3. 𓋴 𓂋 goose [𓋴=gamma 𓂋=os]  
+𓋴 𓂋 𓅾 1. Graugans 2. Grangst > [Gans](gans) 3. 𓋴 𓂋 goose [𓋴=gamma 𓂋=os]  
