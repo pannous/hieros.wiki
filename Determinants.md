@@ -28,12 +28,12 @@ Because of this ambiguity it is not always certain what the true reading of a de
 We have the suspicion that the value of determinants is usually assumed to be known and the letter of proceeding them mostly act as qualifiers:  
 
 [𓄛](𓄛) Tier deer der (leather) :  
-*) 𓍋𓃀𓏲𓄛𓏪 L'BanTier
-*) 𓍋𓃀𓏲𓃮 el Panther  
-*) 𓍋𓃀𓅱𓃰 El'phanter  
+* 𓍋𓃀𓏲𓄛𓏪 L'BanTier
+* 𓍋𓃀𓏲𓃮 el Panther  
+* 𓍋𓃀𓅱𓃰 El'phanter  
 
-Preterminants are also spoken in Chinese  
-一只老虎 🐅 𓍋𓃀𓏲𓃮 （𓄜 只）  
+Preterminants are also spoken in Chinese, where 𓄜 ~ 只:  
+一只老虎 🐅   𓍋𓃀𓏲𓃮
 ZEW Zähleinheitswort  
 
 we see how Determinants can also act to *complete* the previous letters.  
