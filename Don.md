@@ -1,5 +1,7 @@
 [[𓂜]] [[𓈖]] [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦  
 
+𓇮 𓏙 𓏏𓏏 𒁷 DON (give) 𓂞 dual
+
 
 Don < दरिया dariyān > [[Rhein]]  
 Don = PIE Water God @Damaskus?  

@@ -1,5 +1,8 @@
 [[ANTE]] < հանդի hɑntʰi < CONTRA 𓐍 𓈖 𓂧 𓂾 𒃰𒋼𒊏𒀸 katteraš κατά katá “downwards, towards” [[𓌨]]𓊀𓃆𓂢𓂣𓀡𓀒  
 
+𓂝 <> [[𓂜]] in negation :
+𓂝 𓃂 𓅱 impurity (𓂝 a¬ am¬ im¬ anti¬ [[𓂜]]𓏏 [[contra]]? )
+
 𓎛𓆰𓈖𓎨 hinder,encumber,obstruct < contra… <> Kante, Schranke?
 
 CONTRA 𓐍 𓈖 𓂧 𓂾  tread down @ ground counter  

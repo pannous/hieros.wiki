@@ -82,3 +82,6 @@ possible old rood:
 
 and / or … with **you**  
 [[KUM]] 𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !  
+
+syn vs sonder (ohne) *sundraz (“isolated, particular, alone”) सनितुर् sanitúr 𐬵𐬀𐬥𐬀𐬭𐬆‎ hanarə
+syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundraz (“isolated

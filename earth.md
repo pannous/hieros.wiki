@@ -13,5 +13,6 @@ Mutter Erde : mud mother earth
 
 زمین‎ zamín Saum ⇔ Saal  
 
-
 [[𓊃]] ज़मीन zamīn  
+
+ⲓⲧⲉⲛ earthen

@@ -25,6 +25,12 @@ The similarity of being/not being may have arisen through constructs such as
 
 The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akkadian:  
 
+𓈖 ⲛ- an, in … [[preposition]]
+ⲛⲥⲁ- ⲛⲥⲱ⳼ nach,ante : against
+ⲛⲧⲉⲛ- , ⲛⲧⲉ-     prep. in, by hand of, by,with, beside, from; with for; through,because of, from, away from; to
+ⲉⲧⲉⲛ- , ⲉⲧⲟⲧ⳼ , ⲉⲧⲉⲛⲑⲏⲛⲟⲩ        prep. to hand of, to
+ⲉⲃⲟⲗ ⲛⲧⲉⲛ-       prep. from
+
 
 𒀭𒉌 an.ni an.I : [[ante]] me  
 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ (ʾānôḵî) and Phoenician 𐤀𐤍𐤊‎ (ʾnk, “I”) / 𐤀𐤍𐤊𐤉‎ (ʾnky, “I”)  

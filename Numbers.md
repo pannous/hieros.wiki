@@ -37,22 +37,24 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 
 [[𓂋]] part fraction remainder 𓂋 𓏠 𓈖 𓂢 𓈇 [[side]], [[half]] [[𓐛]]  
 [[0]] none [𓂜](𓂜)𓈖  nile nulla 𓄤𓈖𓆑𓂋 normal null  
-1 wa'  [𓅱](𓅱)[𓂝](𓂝) uno [[𓏤]]  
-2 tvi [𓍘](𓍘)[𓇋](𓇋) = 𓏮 ⋍ [𓈇](𓈇) = tawi  
-3 cird [𓐍](𓐍)[𓏏](𓏏) thirdh 𐎘𐎍𐎘 shams  
+1 wa'  [𓅱](𓅱)[𓂝](𓂝) uno [[𓏤]] ⲟⲩⲁ uoaⁿ <> [[ego]]ⁿ [[ⲟ]] [[ⲩ]][[ⲁ]] first  
+2 tvi [𓍘](𓍘)[𓇋](𓇋) = 𓏮 ⋍ [𓈇](𓈇) = tawin [[𓌢]] twinᵗʳ ⲥⲛⲁⲩ shnai zwei 
+3 cird [𓐍](𓐍)[𓏏](𓏏) ⲅϯ thirdh 𐎘𐎍𐎘 shams ϣⲟⲙⲛ̄ⲧ 山𓈉 some/amount   
 4 ƒeaThDur  [𓇋](𓇋)[𓆑](𓆑)[𓂧](𓂧) ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [𓊖](𓊖)𓏴  
-5 phntiu? [𓏆](𓏆)[𓈖](𓈖)[𓏏](𓏏) qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab   𓎼𓈖𓄡𓏏𓇼  
-6 sis	[𓋴](𓋴)[𓇋](𓇋)[𓋴](𓋴) 			greek:shexa		cooyg@[coptic](coptic)   šeššet@Akkad  seta@Arab  
-7 sevHwn [𓋴](𓋴)[𓆑](𓆑)[𓎛](𓎛)[𓅱](𓅱)	 	greek:sebta?	七 qība seba@Arab  ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥  sephthen: sebt/cept 𓁶  
-8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony  八丷♉𓃾𐂍 ثَمَانِيَة‎ ṯamāniya ṯ⋍f! 'samānā@Akkad  
-9 Poseidonon? [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓) #psD(w) pseudo-9 𓇸𓌳𓈖𓈗 noon/new/nau/neun  
-10 µTen 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent [𓏏](𓏏) ten [𒌋](Akkadian) "DON" dah@persi ma.dan მეათე 1/10  
-20 µTwenty! 𓎆𓎆  ϫⲟⲩⲱⲧ! m#d[w](wn)tj 10*[[2]] 2*10 30maabe 40qvame? 50djjw  
-60 sisin  
-70 sevhjn 80 8mene 90 psdjw   ?  
+5 phntiu? [𓏆](𓏆)[𓈖](𓈖)[𓏏](𓏏) qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab [[ϯ]]ⲟⲩ  𓎼𓈖𓄡𓏏𓇼  
+6 sis	[𓋴](𓋴)[𓇋](𓇋)[𓋴](𓋴) ⲥⲟ[[ⲉ]]	ⲥⲟⲟ[[ⲩ]] cooyg@[coptic](coptic)		greek:shexa	   šeššet@Akkad  seta@Arab  
+7 sevHwn [𓋴](𓋴)[𓆑](𓆑)[𓎛](𓎛)[𓅱](𓅱)	 ϣⲁϣϥⲉ svᵗšve 	greek:sebta?	七 qība seba@Arab  ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥  sephthen: sebt/cept 𓁶  
+8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة‎ ṯamāniya ṯ⋍f! 'samānā@Akkad  
+9 Poseidonon? [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓) #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
+10 µTen [[ⲓ]] 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 ⲙⲏⲧ 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent [𓏏](𓏏) ten [𒌋](Akkadian) "DON" dah@persi ma.dan მეათე 1/10  
+20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??
+60 sisin ⲥ[[ⲉ]] ⲝ
+70 sevhjn ϣϥⲉ 80 8mene 90 psdjw ^  
 100 cent ϢⲎⲦ #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
-1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱   Ϣⲟ@Coptic  
-
+1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱 Ϣⲟ@Coptic <> sun?    
+10,000  𓆓𓃀𓂝𓂭  Dba ⲧⲃⲁ (tba) <> [[top]] Tauᵇsend
+1,000,000 ϩⲁϩ hah hoch 𓎛𓄿[[𓁨]] [Ḥ3](https://en.wikipedia.org/wiki/Ha_(mythology))  "many" million <> milan 𓀠 [Ḥeḥ](https://en.wikipedia.org/w/index.php?title=Hauhet)  
+![](https://de.wikipedia.org/w/extensions/wikihiero/img/hiero_R12.png?03a57)
 
 0 none [𓂜](𓂜)𓈖  
 0 null nile 𓂜[𓈖](𓈖)  
@@ -286,3 +288,15 @@ Enigma :
 𓂋 αριθμός arithmós πλήθος plíthos poly Teil лік lik ellipse? αρι 𓂋 θμό ⇔ sum  
 
 𒍣𒈨𒌍 napišātum [☾☾☾](☾☾☾) 𒌍 šeššig 30 thirthyg dreißig|3☾ drei-si vs 60!!  
+
+
+1   ⲁ   ⲁϯ  erst    
+2   ⲃ   ⲃϯ  bit
+3   ⲅ   ⲅϯ  ⲅird
+4   ⲇ   ⲇϯ  teth
+5   ⲉ   ⲉϯ  pent
+6   ⲋ   ⲋϯ  sit
+7   ⲍ   ⲍϯ  zept
+8   ⲏ   ⲏϯ  huit
+9   ⲑ   ⲑϯ  …  <> ⲯⲓⲧⲉ [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓) #psD(w) 
+10      ⲓ   ⲓϯ  zaint

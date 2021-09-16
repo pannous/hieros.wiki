@@ -1,5 +1,7 @@
 Egypt ⇔ [hÉ](𓉔) 𒂍 Copt  
 
+Coptic [Keyboard](https://www.branah.com/coptic)
+
 The Coptic language is most important for the study of ancient Egyptian.  
 [Černý's Coptic Etymological Dictionary](https://archive.org/details/CopticEtymologicalDictionary.pdf)  
 
@@ -66,3 +68,147 @@ q	Ϧ	ϧ	khai chei C x ↔ dh
 ƒ Ⲋ	ⲋ σ ƒTH!  ↔ Ⲫ	ⲫ	500	Fi	Φ, φ	ph / p' [pʰ] ↔ ƒⲦ ? Ⲝ	ⲝ	60	Gsi	Ξ, ξ	ks??  
 
 𐍅 Strange epsilon letter between Y,V,W,R,G! 𐌰𐌹𐍅=ever (𐍅:VR/WG:ⲩ) 𐌰𐌹𐍅=ewig in gothic  
+
+
+### Coptic prefixes 
+à- ⲉ-  to
+er- ⲉ-  to
+zu- ⲉ-  to
+ ⲉⲧⲟⲟⲧ⳼      into the handsof
+ ⲉϩⲣⲉⲛ-  against, meet
+ⲛⲧⲁ⳼     that which is mine (ante I)
+ⲛⲧⲉ- , ⲧⲉ-             prfx of conjunctive
+up-to- ⲉⲡϣⲱⲓ   up, go up
+upon- ⲉϫⲉⲛ-   upon
+upon- ϩⲓϫⲉⲛ-      up to; upon
+an- ⲛ-  to (of persons)
+ante- ⲛⲥⲁ-    after, 
+ante…ϩⲣⲉⲛ  ⲛⲁϩⲣⲉⲛ-     into the presence of, before, 
+ ⲟⲩⲃⲉ    against
+zu- ϣⲁ-     to
+at- ϩⲁ-     to
+[[super]]- ⲉⲃⲟⲗ-
+über-  ⲉⲃⲟⲗ-
+upon-  ⲉⲃⲟⲗ-
+ ϧⲁⲧⲉⲛ-      up to, near to
+ ⲉⲃⲟⲗ    forth
+ ⲉⲃⲟⲗ ⲉ-     forth to
+ ⲉⲃⲟⲗ ϧⲉⲛ-   forth from
+ ⲉⲃⲟⲗ ϩⲓⲧⲉⲛ-     forth from, through
+ ⲉⲑⲏ     forward, progress
+ ⲉⲡⲉⲥⲏⲧ  down
+ ⲉϧⲣⲏⲓ   down, descend
+ ⲉϧⲟⲩⲛ   in, enter
+ ⲉϫⲉⲛ-   upon, up upon, reach
+ϣⲧⲉⲙ-           𓏏𓍃𓅓𓂜 negative prefix of the infinitive, conjuctive, causative, conditional, temporal
+
+Coptic prefixes are often related to 
+### Coptic prepositions and conjunctions
+ⲁⲗⲗⲁ     🇬🇷 but, alas
+ⲁⲣⲁ      🇬🇷 since, thence: aber doch 'a'
+ⲁⲛⲧⲓ     🇬🇷 opposite, against, in placeof, for the sake of
+ⲁⲧϭⲛⲉ , ⲁϭⲛⲉ- , ⲁⲧϭⲛⲟⲩ⳼                 without ⲁϭⲛⲉ~OHNE ++  ⲁⲧ-[[syn]]e
+ⲉ- , ⲉⲣⲟ⳼ , (2ⲛⲇ pl. ⲉⲣⲱ⳼ )             i. dative:         to, for, according to, as regards, à, zu
+ⲉⲣⲁⲧ⳼    to foot of, to (<> ⲣⲁⲧ⳼ foot ⲫⲁⲧ [[𓃀]])
+ϧⲁⲧⲁⲣ⳼   under foot, beneath
+ⲡⲩⲣⲡⲟϣ ⲉ         for, in order to; about, becauseof; from, by means of; direction:
+ⲉⲡⲉⲓⲇⲏ ↔ ⲉⲡⲓⲇⲏ   after ~ apheder ⲉⲡⲉⲓⲇⲏ +++++  QED
+ⲉⲡⲓⲇⲏ , ⲉⲡⲉⲓⲇⲏ , ⲉⲡⲓⲇⲉ   🇬🇷 after, that, since, when; whereas ↔ EPI.SU/SO/DA/DOWN <<<
+ⲉϣⲱⲡ     if it befall, if, when
+ⲉⲧⲓ      🇬🇷 after, after which, andduring, as
+ⲉⲑⲃⲉ- , ⲉⲑⲃⲏⲧ⳼          because of,concerning, ⲉⲑⲃⲏⲧ⳼ especially … ⲉⲑⲃⲉ AS BE …
+ⲉⲑⲃⲉϫⲉ-  as/because +++           'especial'
+ⲉⲑⲃⲉⲫⲁⲓ          wherefore: as'be quoi / as where fore ⲉⲑ.ⲃⲉ.ⲫⲁⲓ
+ⲉⲑⲃⲉⲟⲩ ↔ ⲟⲩ      why?
+ⲓⲥϫⲉ , ⲓⲥϫⲉⲕ            if , as if, as it were
+ⲕⲁⲓ , ⲕⲉ         🇬🇷 and [[que]]
+ⲕⲁⲓⲥⲓ ↔ ⲕⲱⲥ      🇬🇷 and indeed, and further, and yet (que aussie)
+ⲕⲁⲧⲁ     🇬🇷 in accordance with, inanswer to
+ⲙⲉⲛϩⲏ⳼ ↔ ⲙⲉⲛϩⲏ   after
+ⲙⲏⲡⲟⲧⲉ   🇬🇷 never, on no account,perhaps; lest ever
+ⲙⲏⲡⲱⲥ    🇬🇷 so that, lest; perhaps.m/r shore or bank; to the other side
+ⲙⲏⲡⲟⲧⲉ   🇬🇷 never, on no account,perhaps; lest ever
+ⲙⲏϯ             f. middle
+ⲉⲧⲙⲏϯ    to, into midst, between
+ⲛⲉⲙ- , ⲛⲉⲙⲁ⳼            with; conj and <> ⲉⲙ [[sym]] ⲙⲁ⳼ [[mit]]
+ⲟⲩⲟϩ            conj.; and  [[or]]
+ϣⲁⲛ             or
+ⲟⲛ      conj.; moreover, further, and (weiter-)hin [[syn]]
+ϫⲉⲭⲁⲥ , ⲭⲁⲥ             that is, inorder that
+ⲉⲑⲃⲉ- , ⲉⲑⲃⲏⲧ⳼          because of,concerning, ⲉⲑⲃⲏⲧ⳼ especially … ⲉⲑⲃⲉ AS BE …
+ⲉⲓϫⲉ     🇬🇷 then, for, if
+ⲍⲁⲣ      🇬🇷 for, because, car, gar 
+ϧⲁⲑⲟⲩⲉⲛ-ⲭ ϧⲁⲑⲟⲩⲱ⳼        beside, at, with
+ϩⲓⲑⲟⲩⲱ⳼          beside, next
+ⲓⲥϫⲉⲛ           from, since
+ⲙⲙⲓⲛ ⲙⲙⲟ⳼ , ⲙⲙⲓⲛⲉ               emphasizing preceding pron. mostly poss.; own ,proper, self
+ⲙⲙⲓⲛⲉ ↔ ⲙⲙⲓⲛ     self <> [[𓎛]][[𓄹]]𓄹𓄹[[𓀀]] ego … myself [[𓀀]] mine mone
+ⲙⲉⲛⲉⲥⲁ- , ⲙⲉⲛⲉⲛⲥⲱ⳼       after (of time)
+ⲙⲉⲛⲉⲛⲥⲁ ⲉⲃⲟⲗ     after, beyond,henceforth; same as icjen ebol 
+ⲛ- , ⲙⲙⲟ⳼              part. of; indicating direct object; as, for
+ⲛ-             in, to, fromw/ ebol , cabol from, from out; in, on, with, by!
+ⲛ- , ⲛⲁ⳼            of dative, to for
+ⲛⲥⲁ- , ⲛⲥⲱ⳼      against (nach, ante)
+ⲛⲧⲉⲛ- , ⲛⲧⲉ-     in, by hand of, by,with, beside, from; with for; through,because of, from, away from; to
+ⲛ ϧⲏⲧ⳼          in , at, on; (of time) in, at, on; by, with  
+ϧⲉⲛ       *DRIN in, at, on; (of time) in, at, on; by, with        
+ⲛⲟⲩⲉϣⲉⲛ without 𓂜𓈖 <> 𓂜𓈖 ⲁⲧϭⲛⲉ without 𓂜𓏏 ⲁⲧ-
+ⲉⲧⲉⲛ- , ⲉⲧⲟⲧ⳼ , ⲉⲧⲉⲛⲑⲏⲛⲟⲩ        to hand of, to
+ⲉⲃⲟⲗ ⲛⲧⲉⲛ-       from
+ⲥⲁⲧⲟⲧ⳼   out of hand, forthwith
+ϧⲁⲧⲉⲛ-   under the hand ofbeside, with
+ϩⲓⲧⲉⲛ-   by hand of, through, by,from
+ⲡⲗⲏⲛ     🇬🇷 except, save; besides, inaddition; but
+ϧⲁⲧⲁⲣ⳼ under 𓌨 <> [[ante]]
+ⲙⲏϯ             f. middle!
+ⲉⲧⲙⲏϯ    to, into midst, between
+ⲉⲣⲱ⳼     to mouth of; to upon(mostly with verbs of motion)
+ϩⲓⲣⲉⲛ- , ϩⲓⲣⲱ⳼   at mouth, door of; at, upon
+ⲉⲥⲕⲉⲛ    beside <> Ecken!
+ⲟⲩⲃⲉ- , ⲉⲟⲩⲃⲉ , ⲟⲩⲃⲏ⳼           opposite, toward, against
+ⲟⲩⲧⲉ- , ⲟⲩⲧⲱ⳼           between,among
+ⲉⲃⲟⲗ ⲟⲩⲧⲉ-       from among, between
+ⲫⲁϩⲟⲩ back , behind, backward
+ⲉ.ⲫⲁϩⲟⲩ   to back, backward
+ⲥⲁ.ⲫⲁϩⲟⲩ          behind, after
+ⲛⲥⲁ.ⲫⲁϩⲟⲩ         behind, from behind
+ϩⲓ.ⲫⲁϩⲟⲩ          behind, after, before
+ⲉⲣϩⲓⲫⲁϩⲟⲩ        be behind,follow after
+ⲭⲱⲣⲓⲥ    without ?
+ϣⲁ , ϣⲁⲣⲟ⳼              to, toward(persons); to, at (of places, things etc.)till, at, by, for (time); up to, to length ofin reckoning
+ϣⲁⲧⲉⲛ    short of, excepting,minus
+ϧⲁ-     down(wards)  (ϧⲁ             m. heel, mark of heel)  
+ϧⲁ- , ϧⲁⲣⲟ⳼                 under , in,at; for, in respect of, on behalf of; for (ofprice); against
+ⲉⲃⲟⲗ ϧⲁ          away from
+ϩⲁ , ϩⲁⲣⲟ⳼              to, toward
+ⲉⲃⲟⲗ ϩⲁ-         from
+ⲉⲑⲏ      to the front, forwards
+ⲥⲁⲧϩⲏ    before, formerly, after-ward, henceforth
+ⲙⲉⲉⲧⲑϩⲁⲑⲏ        in front of, before
+ϩⲓⲑⲏ     to, at front, forward
+
+ϩⲓⲱⲧ⳼    (643b)on, at, in; concering; with; fromout of; under, in time of, in presence ofat time of; and, or
+ϩⲓⲛⲁⲓ    thus
+ⲉϩⲣⲉⲛ- , ⲉϩⲣⲁ⳼   toward faceof, to, among
+ⲉϧⲟⲩⲛ ⲉ-        in toward,before
+ϩⲟⲧⲉ            (w/preceding e- ) be-yond, more than, when
+ϩⲟⲧⲡ⳼ ↔ ϩⲱⲧⲡ     to join
+ϩⲣⲏⲓ , ϩⲣⲉ              m. upper part
+ⲉϩⲣⲏⲓ    to, above, upward
+ⲛϩⲣⲏⲓ    upward, above
+ ϩⲁ      up to
+ ϧⲉⲛ     up from
+ⲉϫⲉⲛ , ⲉϫⲱ⳼      upon, over; for, onaccount of; against; to; in addition to,after
+ⲃⲟⲗ     fore…, buten (vs binnen)
+ⲙⲃⲟⲗ     outside, without; spreadabroad, famed; extant, in existance
+ⲥⲁⲃⲟⲗ    outside of,beyond, away from; outside, without
+ϣⲁⲉⲃⲟⲗ   to the outside of, outof; henceforth; to the end, forever,outwards, finally, utterly, at all
+ⲉⲃⲟⲗ ⲉϫⲉⲛ        out upon
+ⲉⲃⲟⲗ ϩⲓϫⲉⲛ       from upon
+ⲉⲃⲟⲗ ϫⲉ-         because, for ~ ⲂⲞⲖ <<<<< for shar car gar γάρ
+ϧⲁϫⲉⲛ- , ϧⲁϫⲱ⳼   before
+ⲓⲥϫⲉⲛ ϧⲁϫⲱ⳼      since before
+ϩⲓϫⲉⲛ , ϩⲓϫⲱ⳼    lit. on head ofupon, over
+ⲙⲏⲧⲓⲍⲉ   let alone, much less, notto mention
+ⲙⲏⲡⲱⲥ    🇬🇷 so that, lest; perhaps.m/r shore or bank; to the other side
+ϫⲉⲭⲁⲥ , ⲭⲁⲥ             that is, inorder that <> c'est

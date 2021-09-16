@@ -1,4 +1,5 @@
-[[𓆳]] ja [[𓆴]] [[𓆵]] Jahr year < tjahri տարի tɑɾi [[𓆵]] ⇔ [[turn]]  
+[[𓆳]] ja [[[𓆵]] Jahr year < tjahri տարի tɑɾi [[𓆴]] [𓆵]] ⇔ [[turn]]    
+[[𓆵]] ⲣⲟⲙⲡⲓ ~ [[Ra]]'[[ambi]] 𓇋𓆵𓇳 #rnpt ⲣⲟⲙⲡⲉ  ⲗⲁⲙⲡⲓ (Fayyumic) <> lampion  
 [𓇹](𓇹) 多 DiarMunDuo 🌗 aMount 𓏠  
 𓇺 JAHR i'ḥ Iah ⇔ YHWH iAh.moses Ammon  
 𓇺 JAHRum 여름 = Summer 🌣 𓇳 𓈌 𓈍  

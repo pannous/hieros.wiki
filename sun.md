@@ -15,8 +15,6 @@ R ⵕ ⵔ Ra 𓇳 日
 
 
 
-Sumera Šamra > summer ամառ  amaɾ  
-
 [𓇳](𓇳)𒀭𒅆𒄿𒌑𒄿𒉌 Šiu̯ini = Shivini, Urartu Sun God  
 [𓇳](𓇳)Šimige, the Hurrian Sun God  
 [𓇳](𓇳)Sandra  

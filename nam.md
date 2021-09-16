@@ -10,23 +10,19 @@ nam nämliche(s) : this
 𒅅 GAL 𒆥 GUR ཟོརཝ zorw сърп sǎrp ураҡ uraq 𐌲𐌹𐌻𐌸𐌰 gilþa sickle:  
 ნამგალი [[nam]]gali (sickle) !!  
 
-This may also be a “scribal loan“: If the [[noun]] marker 'nam' was in truth silent in Sumerian, but translators translated it because it was called nam.  
+𒉆𒁷 nehme deem make decisions  
+𒈾[[𒁷]] na.[[don]] give (orders)  
+𓂝 𐌲𐌰 [[Ge]]ben <> Nehmen
+[𓂜](𓂜)  manu <> [[NAM]] (nomen prefix:)
+𓂝 𓃀 𓅱 𓄐 | purification, purity | (𓂝)pwrⁿ~pure 𓄐?
 
-Usually in Sumerian verbs and nouns are inflected via e/i⇨a/o change:  
-gebe=>Gabe  
-lege=>Lage  
-sing=>Song  
-…  
-gir⇨gar 𓂻  
-sir⇨sar 𓇶  
-sir⇨sar 🎶  
-sim⇨sam 🎶  
 
+This may also be a “scribal loan“:  
+If the [[noun]] marker 'nam' was in truth silent in Sumerian, but translators translated it because it was called nam.  
+It may have been an abstract [[ablaut]] marker.
 
 𒉆 nam ⇔ [[nome]] / [[name]] [[numbers]] numero = sumero [[𒋗]][[𒈬]]  
 
-𒉆𒁷 nehme deem make decisions  
-𒈾𒁷 na.don give (orders)  
 
 ⇔ 𓃀𓍢 [[bu]] [[being]]- [[pro]]- -ung  
 ⇔ [[𒁴]] -tim ⋍ [[𒌈]] -tum abstract noun suffix ⇔ -tion -ty (Reichtum, freedom…)  
