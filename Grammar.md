@@ -8,7 +8,7 @@ Feminine suffix [𓏏](𓏏)  -t ⋍ **-tha** ⋍ -σα -ss [[𐍉]]⋍[[𓍲]] 
 [Adjectives](Adjectives) via suffix **-y** ‎ ـِيّ‎ -iyy -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny (-ial) (-ful) (-voll) (-faire) [[𓅫]][[𓅪]][[𓅩]]  
 [Adjectives](Adjectives) via suffix **-ty** [𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
 [Verbs](Verbs) conjugation past+passive  [𓅱](𓅱) **-w** [𓈖](𓈖) **-n** : see-saw-seen  
-[Verbs](Verbs) conjugation past+passive  [𓏏](𓏏) **-t:** -ed -ty  walk-walked  
+[Verbs](Verbs) conjugation past+passive  [𓏏](𓏏) **-t** -ed : walk-walked  
 [[Past]] / passive markers -ed -en [𓏏](𓏏) [𓈖](𓈖) 𒁲 𒅔 :  𒋫 𒀜 𒋫 𒁲 𒅔 ta-at-ta-di-in   donated  
 [Nouns](Nouns) and [Determinants](Determinants)  
 [Quantors](Quantors) 𓎡[𓎟](𓎟)kAlle 𓇋𓈖 ∃n/ein [𓃹](𓃹)san [𓂜](𓂜)non/null/not [𓆈](𓆈)𓏥exa many[𓏠](𓏠)  
