@@ -20,7 +20,7 @@ Feminine [[suffix]] [𓏏](𓏏)  -t ⋍ **-tha** ⋍ -σα -ss [[𐍉]]⋍[[�
 Conjunction 1 implicit 𓅓𓅱𓏏𓅐 𓇋𓏏𓆑𓀀  Muta 𓇋atav :  Mother (and) Father  
 Conjunction 2 explicit 𓅓𓅱𓏏𓅐 𓎛𓈖𓂝 𓇋𓏏𓆑𓀀 … Muta ḫand Fatav   Mother and/con Father …  
 Gerund prefix 𓅓 **im** Tanze —> danc**ing**  
-[Particles](Particles)  
+[Particles](Particles) and [[Interjections]] 𓄿	ah! 𓎛 𓄿	ha! ...  
 [Plural](Plural) [𓅱](𓅱) ‘w’ wə ⋍ ən marche=>marchons⋍marchə ⋍ Sonne⇨Sonnen  
 Todo suffixes 𓅱𓏏𓏪 -ness -mes -tum -tion -ter  
 
