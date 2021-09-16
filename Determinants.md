@@ -24,7 +24,7 @@ Schnur𓏲Haar
 2) Schnur Haar = string cord  
 3) Schnur := Haar  
 
-Because of this ambiguity it is not always certain what the true reading of a determinant is.  
+Because of this ambiguity it is not always certain what the true reading of a determinant is, and we assume that many readings of determinants in the current literature about pharaonic Egyptian are confused:  
 We have the suspicion that the value of determinants is usually assumed to be known and the letter of proceeding them mostly act as qualifiers:  
 
 [𓄛](𓄛) Tier deer der (leather) :  
