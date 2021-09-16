@@ -5,7 +5,7 @@ Coptic [Keyboard](https://www.branah.com/coptic)
 The Coptic language is most important for the study of ancient Egyptian.  
 [Černý's Coptic Etymological Dictionary](https://archive.org/details/CopticEtymologicalDictionary.pdf)  
 
-Ⲁ Ⲃ Ⲥ Ⲇ Ⲉ Ⲋ Ⲅ Ϩ Ϫ Ⲓ Ϧ Ⲗ Ⲙ Ⲛ Ⲟ Ⲡ Ϥ ⳁ Ϭ Ϯ Ⲩ Ⲫ Ⲱ Ⲝ Ⲯ Ⳉ Ⲑ Ϣ Ⲋ Ⲝ  
+[[Ⲁ]] [[Ⲃ]] [[Ⲥ]] [[Ⲇ]] [[Ⲉ]] [[Ⲋ]] [[Ⲅ]] [[Ϩ]] [[Ϫ]] [[Ⲓ]] [[Ϧ]] [[Ⲗ]] [[Ⲙ]] [[Ⲛ]] [[Ⲟ]] [[Ⲡ]] [[Ϥ]] [[ⳁ]] [[Ϭ]] [[Ϯ]] [[Ⲩ]] [[Ⲫ]] [[Ⲱ]] [[Ⲝ]] [[Ⲯ]] [[Ⳉ]] [[Ⲑ]] [[Ϣ]] [[Ⲋ]] [[Ⲝ]]   
 ⲁ ⲃ ⲥ ⲇ ⲉ ⲋ ⲅ ϩ ϫ ⲓ ϧ ⲗ ⲙ ⲛ ⲟ ⲡ ϥ ⳁ ϭ ϯ ⲩ ⲫ ⲱ ⲝ ⲯ ⳉ ⲑ ϣ ⲋ ⲝ  
 
 Majuscule	Minuscule	Numeric value	Name	Greek equivalent	Translit. (IPA)  
