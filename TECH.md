@@ -7,6 +7,8 @@ This specific root has a very large tree, techn… and dukan(shop) is a widespre
 𒆠𒍇 [[TECH]]nik τέχνη საქმე > sɑkʰmɛ Sache (shop/business/products in its **widest sense**) ⇔ [[Sack]] (Niesche?)  
 𒆠𒍇 [[TECH]]nik τέχνη tehnik > [[thing]] [[Ding]] [[think]] [[denk]]?  
 
+𒆠𒍇 TECH Dach (home, shop, workshop, [tech, tig](https://www.reddit.com/r/MapPorn/comments/ppun89/how_to_say_home_in_1000_ad_europe/)
+
 𒆠𒍇 τυγχάνω tunkhánō τεύχω teúkhō, “produce” > *dʰewgʰ (missing n!)  
 τεῦχος teûkhos Zeugs (any cloth) [[Tuch]] textile ध्वज dhvajá  
 Erzeugnis tools (any vessel) Teile(ƒ) < dual τιτύσκομαι titúskomai utility! [[TAT]]  توانا‎ twana  
