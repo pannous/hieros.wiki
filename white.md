@@ -12,3 +12,5 @@ see
  valg valk <> ak akvit cwayt white ? 
 
 Balkan Black baltic white : northern ambivalence between endless white nights and [[black]] days
+<> Dusk dawn Dual? :
+<> [[negro]] [[nekro]] night noir vs nuhr: light
