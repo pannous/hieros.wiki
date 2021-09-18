@@ -39,5 +39,6 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
  valg valk <> ak akvit cwayt white ? 
 
 Balkan Black baltic white : northern ambivalence between endless white nights and [[black]] days
+<> 𓋴 𓌉 𓆓 𓇶 S-P-T sapêd <> [[schwarz]]
 <> Dusk dawn Dual? :
 <> [[negro]] [[nekro]] night noir vs nuhr: light
