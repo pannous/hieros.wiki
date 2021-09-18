@@ -10,3 +10,5 @@ see
 ⲉⲣⲟⲩⲱⲃϣ white ⇔ ivory ebony?  
 
  valg valk <> ak akvit cwayt white ? 
+
+Balkan Black baltic white : northern ambivalence between endless white nights and [[black]] days
