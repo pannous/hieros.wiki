@@ -14,7 +14,7 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 𓋴 𓈙 𓊪 𓇳 S-P-R saphir… 𓋴 𓃀 𓄿 [[𓇼]] 𓇳 [s](causative)-pyro  
 𓋴 𓈙 𓊪 𓇶||be white, be bright| سپید‎ sapêd spyt સફેદ saphed श्वेत śveta swhite سفید‎ safid सफ़ेद safed сафед   
 𓋴 𓈙 𓊪 𓇳||be white, be bright| •sysphyro ⇔  :   
-𓋴 𓈙 𓊪 𓇶||be white, be bright| ⇔ aspen espen™ (Pappel) 
+𓋴 𓈙 𓊪 𓇶||be white, be bright| ⇔ aspen espen™   
 𓋴 𓈙 𓊪 𓇳||be white, be bright| ⇔ sheep saphir safran    𓋴𓃀𓄿𓇼 serb? zuri[bu] ဖြူ ˢhpru шурӑ šură ☼  
 𓋴 𓈙 𓊪 𓇶||be white, be bright| 𓇼 սպիտակ spitak +++  
 𓋴 𓈙 𓊪 𓇳||be white, be bright| scheph ⇔ 𑜁𑜧 khaw  
