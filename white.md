@@ -2,8 +2,8 @@ see
  
 [[𓊮]][[𓍑]] fired pyro > φιαρός phiarós > בהיר‎ bahyr בהירה‎ behira պայծառ paycaṙ  
 𓃀𓈎[[𓆭]] [[bright]] B-R-T > B-L-T balt bald > beyaz (turk) abyat (semitic) 白的 baide white  
-(Al)L-B.[T](de)/[Q](de) > [[levante]] levkos lykos light lacu valk valg  
-(Al)L-B > alp alba albin Elbe ebony [[𓃀]] [[bone]] Lebanon  
+aL-B.[T](de)/[Q](de) > [[levante]] levkos lykos light lacu valk valg  
+aL-B > alp alba albin Elbe ebony [[𓃀]] [[bone]] Lebanon  
 [𓌉](𓌉)  B-L-T > B-T B-L L-B > V-T L-V  
 [[𓌈]]  [S-](causative)P-R S-P-T 
 [𓆭](𓆭) aspen 𓋴𓈙𓇶 ashes?
