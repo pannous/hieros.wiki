@@ -1,3 +1,5 @@
+𓃀 𓈎 𓆭	bright/light:  
+
 [[bright]] B-R-T > B-L-T balt bald > beyaz (turk) abyat (semitic) 白的 baide white  
 (Al)L-B.[T](de)/[Q](de) > [[levante]] levkos lykos light lacu valk valg
 (Al)L-B > alp alba 
