@@ -32,7 +32,7 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 𓋴 𓈙 𓊪 𓇳||be white, be bright | <> ghost 𓋴𓈙 spuk 𓋴𓈙𓊪𓇳 ?
 
 [[𓌌]] ⋍ 𓋴𓌈𓆓𓇳  
-ⲉⲣⲟⲩⲱⲃϣ white ⇔ ivory ebony?  
+[[ⲉ]][[ⲣ]]ⲟⲩⲱⲃϣ white ⇔ ivory ebony?  
 
 [𓇎](𓇎) boreal 𓃀𓈎[[𓆭]] bright [𓆰](𓆰)[arbor](herb)  <> birch bagum Baum <> white wood  
 
