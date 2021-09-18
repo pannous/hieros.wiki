@@ -1,13 +1,38 @@
 see  
  
-[[bright]] B-R-T > B-L-T balt bald > beyaz (turk) abyat (semitic) 白的 baide white  
-(Al)L-B.[T](de)/[Q](de) > [[levante]] levkos lykos light lacu valk valg
-(Al)L-B > alp alba 
+[[𓊮]][[𓍑]] fired pyro > φιαρός phiarós > בהיר‎ bahyr בהירה‎ behira պայծառ paycaṙ  
+𓃀𓈎[[𓆭]] [[bright]] B-R-T > B-L-T balt bald > beyaz (turk) abyat (semitic) 白的 baide white  
+(Al)L-B.[T](de)/[Q](de) > [[levante]] levkos lykos light lacu valk valg  
+(Al)L-B > alp alba albin Elbe ebony [[𓃀]] [[bone]] Lebanon  
 [𓌉](𓌉)  B-L-T > B-T B-L L-B > V-T L-V  
-[[𓌈]]  [S-](causative)P-R S-P-T  𓋴𓈙𓊪𓇳 سپید‎ sapêd/saphir [𓆭](𓆭) aspen 
-[𓇎](𓇎) boreal 𓃀𓈎[[𓆭]] bright [𓆰](𓆰)[arbor](herb)  <> birch bagum Baum <> white wood  
+[[𓌈]]  [S-](causative)P-R S-P-T 
+[𓆭](𓆭) aspen 𓋴𓈙𓇶 ashes?
+
+𓋴 𓈙 𓊪 𓇶 S-P-T sapêd…  
+𓋴 𓈙 𓊪 𓇳 S-P-R saphir… sh-pyro
+𓋴 𓈙 𓊪 𓇶||be white, be bright| سپید‎ sapêd spyt સફેદ saphed श्वेत śveta swhite سفید‎ safid सफ़ेद safed сафед +++  
+𓋴 𓈙 𓊪 𓇳||be white, be bright|•sysphyro ⇔  +++ se'phyro : 
+𓋴 𓈙 𓊪 𓇶||be white, be bright| ⇔ aspen espen™ (Pappel) 
+𓋴 𓈙 𓊪 𓇳||be white, be bright| ⇔ sheep saphir safran    𓋴𓃀𓄿𓇼 serb? zuri[bu] ဖြူ ˢhpru шурӑ šură ☼  
+𓋴 𓈙 𓊪 𓇶||be white, be bright| 𓇼 սպիտակ spitak +++  
+𓋴 𓈙 𓊪 𓇳||be white, be bright| scheph ⇔ 𑜁𑜧 khaw  
+𓋴 𓈙 𓊪 𓇳||be white, be bright| άσπρος ˢáspro +++  
+𓋴 𓈙 𓊪 𓇳||be white, be bright| saphed > shvets 𐍈𐌴𐌹𐍄𐍃 ƕeits ⇔ schweißen svetlý сві́тлий svítlyj  
+𓋴 𓈙 𓊪 𓇳||be white, be bright| સફેદ saphed  سپید‎ sapêd > светъл svetǎl slavic *světьlъ. > سَاطِع‎ sāṭiʿ  
+𓋴 𓈙 𓊪 𓇶||make bright, lighten|  
+𓋴 𓈙 𓊪 𓇶||light|⇔ shine? ⇔  
+𓋴 𓈙 𓊪 𓇶||light|sapêd > ἅπτω ˢháptō  
+𓋴 𓈙 𓊪 𓇶||light|saphir > הבעיר‎ ˢhevʾír  √fire/pyro  
+𓋴 𓈙 𓊪 𓇶||light|sapêd > श्वेत śveta  > הדליק‎ ˢhidlík הצית‎ hitsít 𓌉 ḥḏ 𓌊 ʷḥḏ white  
+
+𓋴 ṣafrāʾ ʾáṣfar red/yellow/bright safran!  
+
+𓋴 𓈙 𓊪 𓇳||be white, be bright | <> ghost 𓋴𓈙 spuk 𓋴𓈙𓊪𓇳 ?
+
 [[𓌌]] ⋍ 𓋴𓌈𓆓𓇳  
 ⲉⲣⲟⲩⲱⲃϣ white ⇔ ivory ebony?  
+
+[𓇎](𓇎) boreal 𓃀𓈎[[𓆭]] bright [𓆰](𓆰)[arbor](herb)  <> birch bagum Baum <> white wood  
 
  valg valk <> ak akvit cwayt white ? 
 
