@@ -1,16 +1,16 @@
 see  
  
-[[𓊮]][[𓍑]] fired pyro > φιαρός phiarós > בהיר‎ bahyr בהירה‎ behira պայծառ paycaṙ  
-B-R-T 𓃀𓈎[[𓆭]] [[bright]]  
-B-L-T balt bald > abyat (semitic) beyaz (turk)  白的 baide white  
+[[𓊮]][[𓍑]] fired pyro > φιαρός phiarós > 
+B-R-T 𓃀𓈎[[𓆭]] [[bright]] > պայծառ paycaṙ  בהיר‎ bahyr בהירה‎ behira 
+B-L-T balt փայլել pʿaylel bald > abyat (semitic) beyaz (turk)  白的 baide white  
 L-B-[T](de) > [[levante]]  
-L-B-[Q](que) levkos lykos light lacu valk valg 𓃀𓈎[[𓆭]]   
-aL-B > alp alba albin Elbe ebony [[𓃀]] [[bone]] Lebanon  
+L-B-[Q](que) levkos lykos light لَقّ‎ lagg 𓃀𓈎[[𓆭]] lacu llucir valk valg lyse
+aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[𓇶]] (shining)  
 [𓌉](𓌉)  B-L-T > B-T B-L L-B > V-T L-V  
 [[𓌈]]  [S-](causative)P-R S-P-T 
 [𓆭](𓆭) aspen 𓋴𓈙𓇶 ashes?
 
-𓋴 𓈙 𓊪 𓇶 S-P-T sapêd…  
+𓋴 𓌉 𓆓 𓇶 S-P-T sapêd… [ash](causative)-white  
 𓋴 𓈙 𓊪 𓇳 S-P-R saphir… sh-pyro
 𓋴 𓈙 𓊪 𓇶||be white, be bright| سپید‎ sapêd spyt સફેદ saphed श्वेत śveta swhite سفید‎ safid सफ़ेद safed сафед +++  
 𓋴 𓈙 𓊪 𓇳||be white, be bright|•sysphyro ⇔  +++ se'phyro : 
