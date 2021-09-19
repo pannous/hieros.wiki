@@ -1,11 +1,12 @@
 Even though the exact pronunciation fluctuated significantly over dialects and centuries, we have a quite stable core in many Egyptian and [[Akkadian]] words:  
 
 In general the more syllables a recorded word has, the greater the confidence in a relative continuity of the pronunciation:  
-[[𓃀]] ⋍ pod  
-[[𓄏]] [[𒋛]] qarnu [[horn]]  
-[[𓅓]]𓏏𓂂 | الموت al moupt (own)  
+word | meaning | preserved variants  
+--|---|--- 
+[[𓃀]] | foot / pod | ⲫⲁⲧ  
+[[𓄏]] [[𒋛]] | [[horn]] | qarnu
 𓄿 [[𓋴]] [[𓐎]] | viscera | > ahscha ال أحشا  
-𓎛 [[𓃀]] [[𓅱]] 𓃒 | to tie up, to bind | y'herbut يربط AR++ ⇔ [[bind]]  
+𓎛 [[𓃀]] [[𓅱]] 𓃒 | to bind | y'herbut يربط 
 [[𓈖]] [[𓊪]] [[𓂋]] 𓇋 𓇡 | grain | نَفَقَ‎ nafaqa => 𐭭𐭠𐭯𐭪‎ nāfag = Nabel  
 [[𓂧]] [[𓈖]] [[𓎛]] [[𓆃]] wing ⲧⲉⲛϩ ডানা ḍana ⇔ down  
 𓂧 𓊪 𓇋 𓇋 [[𓆊]] | crocodile | champsai t.msahh ⇔ 𓅓 𓊃 𓎛 𓆊  
@@ -13,6 +14,7 @@ In general the more syllables a recorded word has, the greater the confidence in
 𓂧 [[𓏇]] 𓇋 𓊳 | (ornamental) fruit dish | thamar @AR  
 [[𓃀]] [[𓂧]] 𓂧 𓅱 𓂸 𓅱 𓆰 𓏥 | water-melon | battich@AR אֲבַטִּיחַ‎ በጢሕ => Bottich  
 𓃀 𓂧 𓂧 𓅱 𓂓 𓂸 𓆰 𓏥 | water melon | ফুটি phuṭi-瓜 koe/瓜guā 𓃀𓂧𓂧  بِطِّيخ‎ biṭṭīḵ paṭṭīḥā petêx     
+[[𓃀]] [[𓃀]] [[𓂋]] | Babylon |
 [[𓅓]] [[𓂝]] [[𓈙]] [[𓂋]] 𓅱 𓇰 | evening | المساء  masar > Messe  
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة ⇔ [[march]]  
 𓏠 𓈖 𓐍 𓏏 𓍊 | willingness (of heart) | مُنْيَة‎ munya ?  
