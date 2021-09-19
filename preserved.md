@@ -20,13 +20,30 @@ word | meaning | preserved variants
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة ⇔ [[march]]  
 𓏠 𓈖 𓐍 𓏏 𓍊 | willingness (of heart) | مُنْيَة‎ munya ?  
 [[𓋴]] [[𓎛]] [[𓏏]] [[𓍃]] 𓅪 | destroy, shatter | shatim حطّم  
+𓋴 𓉔 𓄿 𓇋 𓇋 𓏏 𓂻 | (v. infinitive) bring down, make to fall | shachah@HEB   
 𓈎 𓂝 𓎛 𓂢 | elbow, arm, shoulder | ⇔ الكتف al kahteph  ?  
 [[𓈖]] 𓌰 [[𓅓]] 𓂝 𓁀 | go to sleep | نام‎ nām ⇔ [[night]]  
 [[𓈖]] [[𓍇]] [[𓏌]] 𓁹 | see, look | nadzar نَظَرَ‎ naẓara …  
 𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vulva,  | sparte <> shphat الشفة AR <> Scheide [[𓄞]]𓂧𓊌  
 𓅓𓏱𓏏|death, mortal…|  مهرگ … מות‎ māweṯ م[[و]]ت‎ mawt  الموت մահ  
 [[𓐍]] 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪 | (pl.) strange, queer | qəribə غَرِيب‎ ḡarīb -𐌱𐌰  
-[[𓐍]] [[𓏏]] [[𓊮]] | fire | ቃጥሎ ḳaṭlo <> [[heat]]
+[[𓐍]] [[𓏏]] [[𓊮]] | fire | ቃጥሎ ḳaṭlo => qâdach קדח … [[𓊮]]  
+𓐝 𓂝 𓎼 𓄿 𓄝 | skirmisher | Mnauisha مناوشة (?)  
+𓐣 𓅱 𓂝 𓏏 𓏯 | shell (to hold ink ?) | davat@Hindi,Persi,Arab  
+𓂋 𓐍 𓏏 𓂝 | wash (clothes) | rachats@HEB 
+𓂧 𓇬 𓈖 𓌒 | stretch (bow) | מיד tâmîyd ?  
+𓃀 𓅡 𓂓 𓇼 | morning | bvaka Sanscrit/ HEB <> wake   
+𓇋 𓏠 𓈖 𓊿 | right (-hand), right-side, the West | yamiyn@HEB! <> manual[[𓂝]][[𓂜]]  
+𓈖 𓆱 𓐍 𓏏 𓀜 𓁷 𓏤 | violent | nadach@HEB ?  
+𓊪 𓈎 𓏏 𓆀 𓋳 𓏥 | fine linen | פשתן‎ pishtán 
+𓊪 𓈙 𓊃 𓏴 𓏛 | divide | פיצל‎ pitz@HEB pass<[[part]]>poszt@HUN! pažnel@Armenian  раздел  
+[[𓊶]] 𓊪 𓊋 𓀀 | cover | kâphâ חפף  
+𓊶 𓊪 𓏏 𓊮 | Kyphi incense | कपि kapi incense ⇔ καπνός smoke ⇔  Kaffee
+𓐍 𓆑 𓂝 [[𓂬]] 𓏤 | fist | χούφτα > γροθιά אגרוף g-r-p <> grab carpe capture   
+
+
+  
+
 
 also see [[wanderwort]] 
 
