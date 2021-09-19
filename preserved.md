@@ -1,8 +1,9 @@
 Even though the exact pronunciation fluctuated significantly over dialects and centuries, we have a quite stable core in many Egyptian and [[Akkadian]] words:  
 
 In general the more syllables a recorded word has, the greater the confidence in a relative continuity of the pronunciation:  
+
 word | meaning | preserved variants  
---|---|--- 
+--|---|---  
 [[𓃀]] | foot / pod | ⲫⲁⲧ  
 [[𓄏]] [[𒋛]] | [[horn]] | qarnu
 𓄿 [[𓋴]] [[𓐎]] | viscera | > ahscha ال أحشا  
