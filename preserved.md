@@ -9,7 +9,7 @@ word | meaning | preserved variants
 𓄿 [[𓋴]] [[𓐎]] | viscera | > ahscha ال أحشا  
 𓎛 [[𓃀]] [[𓅱]] 𓃒 | to bind | y'herbut يربط 
 [[𓈖]] [[𓊪]] [[𓂋]] 𓇋 𓇡 | grain | نَفَقَ‎ nafaqa => 𐭭𐭠𐭯𐭪‎ nāfag = Nabel  
-[[𓂧]] [[𓈖]] [[𓎛]] [[𓆃]] wing ⲧⲉⲛϩ ডানা ḍana ⇔ down  
+[[𓂧]] [[𓈖]] [[𓎛]] [[𓆃]] |wing| ⲧⲉⲛϩ ডানা ḍana ⇔ down  
 𓂧 𓊪 𓇋 𓇋 [[𓆊]] | crocodile | champsai t.msahh ⇔ 𓅓 𓊃 𓎛 𓆊  
 [[𓂧]] [[𓊪]] [[𓏏]] 𓊛 | ship | ال سفينتين ship/boat@phønicia    
 𓂧 [[𓏇]] 𓇋 𓊳 | (ornamental) fruit dish | thamar @AR  
