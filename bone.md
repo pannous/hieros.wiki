@@ -4,7 +4,7 @@
 
 bone 뼈 ǂàã ba.one pa.on bone 骨 ほね hone  
 
-**Кость** > Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁‎ 𒄩𒀀𒀸𒊭 ḫāssa (ƒ)  
+**Кость** > עצם etzem Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁‎ 𒄩𒀀𒀸𒊭 ḫāssa  
 **ⲕⲁⲥ** = Кость ⇔ Csont ⇔ süňk?  
 Кость > ghost, ghoul 鬼 guī Geist gé 骼 骷 skeleton skull loú:髅  
 Кость > 骨 gǔ @ gou = dog  
