@@ -3,7 +3,7 @@
 [[𓃉]] [[𓋪]] [[𓐍]] [[𓍶]] [[𓊖]] [[𓏖]] [[𓏗]]  
 
 𓃉 𓋪 κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos, “ring” (ri/ri swap)  
-𓃉 𓋪 Kreis *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel
+𓃉 𓋪 Kreis *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
 
 ## krumm worm  
 𓐍𓆼𓄿𓅓𓂢 bend (arm in respect), bow down  

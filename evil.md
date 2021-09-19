@@ -10,7 +10,7 @@ Persian: بدکار‎  (badkâr)
 Esperanto: malbona (eo)  
 Estonian: paha  
 
-𓃀 𓅱 𓎛 𓂋 𓅨 𓅱 𓅪 | evil |  paha pahantahtoinen  pirullinen 
+𓃀 𓅱 𓎛 𓂋 𓅨 𓅱 𓅪 | evil |  paha pahantahtoinen  pirullinen  
 
 [𓅫](𓅫) foul / 煞 shā 刹 shā [SAR](SAR) չար čʿar зъл  
 [𓅫](𓅫) [[ϩ]]ⲟⲟ[[ⲩ]] sour شرور‎ šarur شرير‎ šarīr (evil)  

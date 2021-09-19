@@ -1,23 +1,24 @@
 see  
- 
+
 [[𓊮]][[𓍑]] fired pyro > φιαρός phiarós >  
 B-R-T 𓃀𓈎[[𓆭]] [[bright]] > պայծառ paycaṙ  בהיר‎ bahyr בהירה‎ behira  
 B-L-T փայլել pʿaylel bald balt > abyat (semitic) beyaz (turk)  白的 baide white  
 L-B-[T](de) > [[levante]]  
 L-B-[Q](que) levkos lykos light لَقّ‎ lagg 𓃀𓈎[[𓆭]] lacu llucir valk valg lyse  
 aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[𓇶]] (shining)  
-[𓌉](𓌉)  B-L-T > B-T B-L L-B > V-T L-V   
+[𓌉](𓌉)  B-L-T > B-T B-L L-B > V-T L-V  
 [[𓌈]]  [S-](causative)P-R S-P-T  
 [𓆭](𓆭) aspen 𓋴𓈙𓇶 ashes?  
 
-𓋴 𓌉 𓆓 𓇶 S-P-T sapêd… [ash](causative)-white shining strahlend   
+𓋴 𓌉 𓆓 𓇶 S-P-T sapêd… [ash](causative)-white shining strahlend  
 𓋴 𓈙 𓊪 𓇳 S-P-R saphir… 𓋴 𓃀 𓄿 [[𓇼]] 𓇳 [s](causative)-pyro  
-𓋴 𓈙 𓊪 𓇶||be white, be bright| سپید‎ sapêd spyt સફેદ saphed श्वेत śveta swhite سفید‎ safid सफ़ेद safed сафед   
-𓋴 𓈙 𓊪 𓇳||be white, be bright| •sysphyro ⇔  :   
-𓋴 𓈙 𓊪 𓇶||be white, be bright| ⇔ aspen espen™   
+𓋴 𓈙 𓊪 𓇶||be white, be bright| سپید‎ sapêd spyt સફેદ saphed श्वेत śveta swhite سفید‎ safid सफ़ेद safed сафед  
+𓋴 𓈙 𓊪 𓇳||be white, be bright| • sysphyra  
+𓋴 𓈙 𓊪 𓇶||be white, be bright| ⇔ aspen espen™  
+𓋴 𓈙 𓊪 𓇳||be white, be bright| ⇔ sheep Schaf Schwan swan savant = weise  
 𓋴 𓈙 𓊪 𓇳||be white, be bright| ⇔ sheep saphir safran    𓋴𓃀𓄿𓇼 serb? zuri[bu] ဖြူ ˢhpru шурӑ šură ☼  
 𓋴 𓈙 𓊪 𓇶||be white, be bright| 𓇼 սպիտակ spitak +++  
-𓋴 𓈙 𓊪 𓇳||be white, be bright| scheph ⇔ 𑜁𑜧 khaw  
+𓋴 𓈙 𓊪 𓇳||be white, be bright| scheph ⇔ 𑜁𑜧 khaw ?  
 𓋴 𓈙 𓊪 𓇳||be white, be bright| άσπρος ˢáspro +++  
 𓋴 𓈙 𓊪 𓇳||be white, be bright| saphed > shvets 𐍈𐌴𐌹𐍄𐍃 ƕeits ⇔ schweißen svetlý сві́тлий svítlyj  
 𓋴 𓈙 𓊪 𓇳||be white, be bright| સફેદ saphed  سپید‎ sapêd > светъл svetǎl slavic *světьlъ. > سَاطِع‎ sāṭiʿ  
@@ -29,16 +30,18 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 
 𓋴 ṣafrāʾ ʾáṣfar red/yellow/bright safran!  
 
-𓋴 𓈙 𓊪 𓇳||be white, be bright | <> ghost 𓋴𓈙 spuk 𓋴𓈙𓊪𓇳 ?
+𓋴 𓈙 𓊪 𓇳||be white, be bright | ⇔ ghost 𓋴𓈙 spuk 𓋴𓈙𓊪𓇳 ?  
 
 [[𓌌]] ⋍ 𓋴𓌈𓆓𓇳  
 [[ⲉ]][[ⲣ]]ⲟⲩⲱⲃϣ white ⇔ ivory ebony?  
 
-[𓇎](𓇎) boreal 𓃀𓈎[[𓆭]] bright [𓆰](𓆰)[arbor](herb)  <> birch bagum Baum <> white wood  
+[𓇎](𓇎) boreal 𓃀𓈎[[𓆭]] bright [𓆰](𓆰)[arbor](herb)  ⇔ birch bagum Baum ⇔ white wood  
 
- valg valk <> ak akvit cwayt white ? 
+ valg valk ⇔ ak akvit cwayt white ?  
+Although 'k' is absent in most forms, it may be noteworthy that they [[𓊶]] Kaba(n)t = levante  
 
-Balkan Black baltic white : northern ambivalence between endless white nights and [[black]] days
-<> 𓋴 𓌉 𓆓 𓇶 S-P-T sapêd <> [[schwarz]]
-<> Dusk dawn Dual? :
-<> [[negro]] [[nekro]] night noir vs nuhr: light
+
+Balkan Black baltic white : northern ambivalence between endless white nights and [[black]] days  
+⇔ 𓋴 𓌉 𓆓 𓇶 S-P-T sapêd ⇔ [[schwarz]]  
+⇔ Dusk dawn Dual? :  
+⇔ [[negro]] [[nekro]] night noir vs nuhr: light  

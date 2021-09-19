@@ -1,25 +1,25 @@
-Even though the exact pronunciation fluctuated significantly over dialects and centuries, we have a quite stable core in many Egyptian and [[Akkadian]] words:
+Even though the exact pronunciation fluctuated significantly over dialects and centuries, we have a quite stable core in many Egyptian and [[Akkadian]] words:  
 
-In general the more syllables a recorded word has, the greater the confidence in a relative continuity of the pronunciation:
-[[𓃀]] ~ pod  
-[[𓄏]] [[𒋛]] qarnu [[horn]]
-[[𓅓]]𓏏𓂂 | الموت al moupt (own)
-𓄿 𓋴 𓐎 | viscera | > ahscha ال أحشا 
-𓎛 𓃀 𓅱 𓃒 | to tie up, to bind | y'herbut يربط AR++ <> [[bind]]
+In general the more syllables a recorded word has, the greater the confidence in a relative continuity of the pronunciation:  
+[[𓃀]] ⋍ pod  
+[[𓄏]] [[𒋛]] qarnu [[horn]]  
+[[𓅓]]𓏏𓂂 | الموت al moupt (own)  
+𓄿 𓋴 𓐎 | viscera | > ahscha ال أحشا  
+𓎛 𓃀 𓅱 𓃒 | to tie up, to bind | y'herbut يربط AR++ ⇔ [[bind]]  
 𓈖 𓊪 𓂋 𓇋 𓇡 | grain | نَفَقَ‎ nafaqa => 𐭭𐭠𐭯𐭪‎ nāfag = Nabel  
-𓂧 𓈖 𓎛 [[𓆃]] wing ⲧⲉⲛϩ ডানা ḍana <> down
-𓂧 𓊪 𓇋 𓇋 [[𓆊]] | crocodile | champsai t.msahh <> 𓅓 𓊃 𓎛 𓆊   
-𓂧 𓊪 𓏏 𓊛 | ship | ال سفينتين ship/boat
-𓂧 𓏇 𓇋 𓊳 | (ornamental) fruit dish | damir ➙ thamar @AR +++
+𓂧 𓈖 𓎛 [[𓆃]] wing ⲧⲉⲛϩ ডানা ḍana ⇔ down  
+𓂧 𓊪 𓇋 𓇋 [[𓆊]] | crocodile | champsai t.msahh ⇔ 𓅓 𓊃 𓎛 𓆊  
+𓂧 𓊪 𓏏 𓊛 | ship | ال سفينتين ship/boat  
+𓂧 𓏇 𓇋 𓊳 | (ornamental) fruit dish | damir ➙ thamar @AR +++  
 𓃀 𓂧 𓂧 𓅱 𓂸 𓅱 𓆰 𓏥 | water-melon | battich@AR אֲבַטִּיחַ‎ በጢሕ => Bottich  
-𓃀 𓂧 𓂧 𓅱 𓂓 𓂸 𓆰 𓏥 | water melon | ফুটি phuṭi-瓜 koe/瓜guā 𓃀𓂧𓂧  بِطِّيخ‎ biṭṭīḵ paṭṭīḥā petêx ++++
-𓅓 𓂝 𓈙 𓂋 𓅱 𓇰 | evening | المساء  masar > Messe
-𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة <> [[march]]  
-𓏠 𓈖 𓐍 𓏏 𓍊 | willingness (of heart) | مُنْيَة‎ munya ?
+𓃀 𓂧 𓂧 𓅱 𓂓 𓂸 𓆰 𓏥 | water melon | ফুটি phuṭi-瓜 koe/瓜guā 𓃀𓂧𓂧  بِطِّيخ‎ biṭṭīḵ paṭṭīḥā petêx ++++  
+𓅓 𓂝 𓈙 𓂋 𓅱 𓇰 | evening | المساء  masar > Messe  
+𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة ⇔ [[march]]  
+𓏠 𓈖 𓐍 𓏏 𓍊 | willingness (of heart) | مُنْيَة‎ munya ?  
 𓋴 𓎛 𓏏 𓍃 𓅪 | destroy | shatim حطّم  
-𓈎 𓂝 𓎛 𓂢 | elbow, arm, shoulder | ⇔ الكتف al kahteph  ?
-𓈖 𓌰 𓅓 𓂝 𓁀 | go to sleep | نام‎ nām <> [[night]]
-𓈖 𓍇 𓏌 𓁹 | see, look | nadzar نَظَرَ‎ naẓara …
+𓈎 𓂝 𓎛 𓂢 | elbow, arm, shoulder | ⇔ الكتف al kahteph  ?  
+𓈖 𓌰 𓅓 𓂝 𓁀 | go to sleep | نام‎ nām ⇔ [[night]]  
+𓈖 𓍇 𓏌 𓁹 | see, look | nadzar نَظَرَ‎ naẓara …  
 
 
 
