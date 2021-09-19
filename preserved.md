@@ -25,7 +25,8 @@ word | meaning | preserved variants
 [[𓈖]] [[𓍇]] [[𓏌]] 𓁹 | see, look | nadzar نَظَرَ‎ naẓara …  
 𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vulva,  | sparte <> shphat الشفة AR <> Scheide [[𓄞]]𓂧𓊌  
 𓅓𓏱𓏏|death, mortal…|  مهرگ … מות‎ māweṯ م[[و]]ت‎ mawt  الموت մահ  
- 
+[[𓐍]] 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪 | (pl.) strange, queer | qəribə غَرِيب‎ ḡarīb -𐌱𐌰  
+
 also see [[wanderwort]] 
 
 
