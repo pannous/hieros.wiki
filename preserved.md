@@ -4,15 +4,15 @@ In general the more syllables a recorded word has, the greater the confidence in
 [[𓃀]] ⋍ pod  
 [[𓄏]] [[𒋛]] qarnu [[horn]]  
 [[𓅓]]𓏏𓂂 | الموت al moupt (own)  
-𓄿 𓋴 𓐎 | viscera | > ahscha ال أحشا  
-𓎛 𓃀 𓅱 𓃒 | to tie up, to bind | y'herbut يربط AR++ ⇔ [[bind]]  
-𓈖 𓊪 𓂋 𓇋 𓇡 | grain | نَفَقَ‎ nafaqa => 𐭭𐭠𐭯𐭪‎ nāfag = Nabel  
-𓂧 𓈖 𓎛 [[𓆃]] wing ⲧⲉⲛϩ ডানা ḍana ⇔ down  
+𓄿 [[𓋴]] [[𓐎]] | viscera | > ahscha ال أحشا  
+𓎛 [[𓃀]] [[𓅱]] 𓃒 | to tie up, to bind | y'herbut يربط AR++ ⇔ [[bind]]  
+[[𓈖]] [[𓊪]] [[𓂋]] 𓇋 𓇡 | grain | نَفَقَ‎ nafaqa => 𐭭𐭠𐭯𐭪‎ nāfag = Nabel  
+[[𓂧]] [[𓈖]] [[𓎛]] [[𓆃]] wing ⲧⲉⲛϩ ডানা ḍana ⇔ down  
 𓂧 𓊪 𓇋 𓇋 [[𓆊]] | crocodile | champsai t.msahh ⇔ 𓅓 𓊃 𓎛 𓆊  
-𓂧 𓊪 𓏏 𓊛 | ship | ال سفينتين ship/boat  
-𓂧 𓏇 𓇋 𓊳 | (ornamental) fruit dish | damir ➙ thamar @AR +++  
+[[𓂧]] [[𓊪]] [[𓏏]] 𓊛 | ship | ال سفينتين ship/boat@phønicia    
+𓂧 [[𓏇]] 𓇋 𓊳 | (ornamental) fruit dish | thamar @AR
 𓃀 𓂧 𓂧 𓅱 𓂸 𓅱 𓆰 𓏥 | water-melon | battich@AR אֲבַטִּיחַ‎ በጢሕ => Bottich  
-𓃀 𓂧 𓂧 𓅱 𓂓 𓂸 𓆰 𓏥 | water melon | ফুটি phuṭi-瓜 koe/瓜guā 𓃀𓂧𓂧  بِطِّيخ‎ biṭṭīḵ paṭṭīḥā petêx ++++  
+𓃀 𓂧 𓂧 𓅱 𓂓 𓂸 𓆰 𓏥 | water melon | ফুটি phuṭi-瓜 koe/瓜guā 𓃀𓂧𓂧  بِطِّيخ‎ biṭṭīḵ paṭṭīḥā petêx     
 𓅓 𓂝 𓈙 𓂋 𓅱 𓇰 | evening | المساء  masar > Messe  
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة ⇔ [[march]]  
 𓏠 𓈖 𓐍 𓏏 𓍊 | willingness (of heart) | مُنْيَة‎ munya ?  
