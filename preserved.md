@@ -23,7 +23,9 @@ word | meaning | preserved variants
 𓈎 𓂝 𓎛 𓂢 | elbow, arm, shoulder | ⇔ الكتف al kahteph  ?  
 [[𓈖]] 𓌰 [[𓅓]] 𓂝 𓁀 | go to sleep | نام‎ nām ⇔ [[night]]  
 [[𓈖]] [[𓍇]] [[𓏌]] 𓁹 | see, look | nadzar نَظَرَ‎ naẓara …  
-
+𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vulva,  | sparte <> shphat الشفة AR <> Scheide [[𓄞]]𓂧𓊌  
+𓅓𓏱𓏏|death, mortal…|  مهرگ mauri mori…   מות‎ māweṯ م[[و]]ت‎ mawt  الموت մահ  
+ 
 also see [[wanderwort]] 
 
 
