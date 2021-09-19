@@ -16,10 +16,11 @@ In general the more syllables a recorded word has, the greater the confidence in
 𓅓 𓂝 𓈙 𓂋 𓅱 𓇰 | evening | المساء  masar > Messe  
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة ⇔ [[march]]  
 𓏠 𓈖 𓐍 𓏏 𓍊 | willingness (of heart) | مُنْيَة‎ munya ?  
-[[𓋴]] [[𓎛]] [[𓏏]] [[𓍃]] 𓅪 | destroy | shatim حطّم  
+[[𓋴]] [[𓎛]] [[𓏏]] [[𓍃]] 𓅪 | destroy, shatter | shatim حطّم  
 𓈎 𓂝 𓎛 𓂢 | elbow, arm, shoulder | ⇔ الكتف al kahteph  ?  
 [[𓈖]] 𓌰 [[𓅓]] 𓂝 𓁀 | go to sleep | نام‎ nām ⇔ [[night]]  
 [[𓈖]] [[𓍇]] [[𓏌]] 𓁹 | see, look | nadzar نَظَرَ‎ naẓara …  
 
+also see [[wanderwort]] 
 
 
