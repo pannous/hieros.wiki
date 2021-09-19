@@ -10,7 +10,7 @@ In general the more syllables a recorded word has, the greater the confidence in
 [[𓂧]] [[𓈖]] [[𓎛]] [[𓆃]] wing ⲧⲉⲛϩ ডানা ḍana ⇔ down  
 𓂧 𓊪 𓇋 𓇋 [[𓆊]] | crocodile | champsai t.msahh ⇔ 𓅓 𓊃 𓎛 𓆊  
 [[𓂧]] [[𓊪]] [[𓏏]] 𓊛 | ship | ال سفينتين ship/boat@phønicia    
-𓂧 [[𓏇]] 𓇋 𓊳 | (ornamental) fruit dish | thamar @AR
+𓂧 [[𓏇]] 𓇋 𓊳 | (ornamental) fruit dish | thamar @AR  
 𓃀 𓂧 𓂧 𓅱 𓂸 𓅱 𓆰 𓏥 | water-melon | battich@AR אֲבַטִּיחַ‎ በጢሕ => Bottich  
 𓃀 𓂧 𓂧 𓅱 𓂓 𓂸 𓆰 𓏥 | water melon | ফুটি phuṭi-瓜 koe/瓜guā 𓃀𓂧𓂧  بِطِّيخ‎ biṭṭīḵ paṭṭīḥā petêx     
 𓅓 𓂝 𓈙 𓂋 𓅱 𓇰 | evening | المساء  masar > Messe  
