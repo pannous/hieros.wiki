@@ -26,6 +26,7 @@ word | meaning | preserved variants
 𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vulva,  | sparte <> shphat الشفة AR <> Scheide [[𓄞]]𓂧𓊌  
 𓅓𓏱𓏏|death, mortal…|  مهرگ … מות‎ māweṯ م[[و]]ت‎ mawt  الموت մահ  
 [[𓐍]] 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪 | (pl.) strange, queer | qəribə غَرِيب‎ ḡarīb -𐌱𐌰  
+[[𓐍]] [[𓏏]] [[𓊮]] | fire | ቃጥሎ ḳaṭlo <> [[heat]]
 
 also see [[wanderwort]] 
 
