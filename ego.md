@@ -1,6 +1,6 @@
-[[𒂷]]𒂊 ĝá-e Gwo Ego 我 [[eigen]] < [[hegen]] @ [[𓀂]] hacke  
+[[𒂷]]𒂊 ĝá-e Ego Gwo 我 ngo5 [[eigen]]  < [[hegen]] @ [[𓀂]] hacke  
 
-𓀁 ᶥⲕᶥ EGO ich  
+𓀁 ᶥⲕᶥ EGO ich [[pronouns]]
 𓀁 क qui que ki  
 
 [[𒌑]][[𒊌]] (ú-uk, “I”) Ich, ego  
