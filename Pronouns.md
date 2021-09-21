@@ -19,10 +19,10 @@ The differend casi are related to [[numbers]] :
 3. [[𒋗]] su/er … some  
 
 The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in  
-Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > ego Ick, Ich, wez (us,our)  
+Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > [[ego]] Ick, Ich, wez (us,our)  
 
 In it's old reading 𓏌 nur > urn 𓏌 it reads as :  
-𓏌𓎡[[𓍢]] urnkwo > anaku 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ (ʾānôḵî) and Phoenician 𐤀𐤍𐤊‎ (ʾnk, “I”) / 𐤀𐤍𐤊𐤉‎ (ʾnky, “I”) 𓇋𓀀 𒁹𒆪 Ĩku  
+𓏌𓎡[[𓍢]] urnkwo > anaku 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ ʾānôḵî 我 ngo5 and Phoenician 𐤀𐤍𐤊‎ ʾnk 𐤀𐤍𐤊𐤉‎ ʾnky “I” 𓇋𓀀 𒁹𒆪 Ĩku  
 
 Astonishingly the second person is perfectly attested in [[Gothic]]: [𓎡](𓎡)𓏏𓍢 [[𐌾]]𐌿𐍄 ᵏyou two  
 
