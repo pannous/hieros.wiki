@@ -51,6 +51,7 @@ guild/gold/Geld => skéltis Schuld
 Himmel ⇨ schimmer => shine <= Son™ ??  
 dreel(wheel) ⇨ control  
 creel 𓐍𓈖𓏛 ⇨ 𓋴𓈖 𓐍𓈖𓏛 control ©  
+moot ⇨ [[smooth]] 𓋴 𓈖 𓂝 𓂝 𓏞 𓏛
 way ⇨ convey  
 way [𓍑](𓍑)𓄿  ⇨ 𓋴𓅱 𓍑𓄿𓂻 convey  
 bend ⇨ serpent ⇔  ἕρπω (hérpō) [harpy](harpy)!  
