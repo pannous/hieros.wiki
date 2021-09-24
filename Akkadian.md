@@ -1,48 +1,80 @@
+Semitic dialects Akkadian, Babylonian and Assyrian versus [[Sumerian]]  
+
+[Syllabary](https://en.wikipedia.org/wiki/Cuneiform#Syllabary)  
+
 https://en.wiktionary.org/wiki/Category:Cuneiform_block  
 https://en.m.wiktionary.org/wiki/Category:Sumerian_lemmas  
 https://en.m.wiktionary.org/wiki/Category:Akkadian_lemmas  
+http://oracc.museum.upenn.edu/rinap/rinap5/Q003705/cuneified  
+computer-generated from a transliteration. looks nothing like original!  
+So much lost in modern transliteration, please add unicode block close to original!  
+
+"The cuneiform characters Unicode displays by default do not accurately represent the original script. To view the correct characters install the proper fonts at www.hethport.uni-wuerzburg.de." Wiki  
+
 
 Just as the latin alphabet was not merely used to write the latin language, Akkadian was used to wright foreign languages as well, including Elamite and Hittite.  
 
-The Akkadian syllabary and the Egyptian proto-[[alphabet]] converged to the first known true alphabet in [[Ugaritic]] about 1400BC.  
+The Akkadian syllabary and the Egyptian proto-[alphabet](Alphabet) converged to the first known true alphabet in [Ugaritic](Ugaritic) about 1400BC.  
+
+There is an astonishing continuity to this day:  
+Akkadian  
+Nom.: bētu  
+Acc.: bēta  
+Gen.: bēti  
+literary Arabic  
+Nom.: بَيْتُ (baytu)  
+Acc.: بَيْتَ (bayta)  
+Gen.: بَيْتِ (bayti)  
+
+[[𒌵]][[𒆤]]  URI-ke Uruk / Akkade  
+[[𒆠]]𒌵  land of Akka[de](2) “ki-uri“  
+
+
+Sargon of Akkad (/ˈsɑːrɡɒn/; Akkadian: [[𒊬]][[𒊒]][[𒄀]] Šar-ru-gi),[3] also known as Sargon the Great,[4] was the first ruler of the Akkadian Empire, known for his conquests of the Sumerian city-states in the 24th to 23rd centuries BC  
+Rimush (or Rimuš, [[𒌷]][[𒈬]][[𒍑]] Ri-mu-uš) was the second king of the Akkadian Empire. Hormuz?  
+
+The Mesopotamian Sprachbund resulted in a mess! If you think you know the phonetic value of the simple sign 𒌋, test yourself on Akkadian words like  
+[𒌋𒅗](https://en.wiktionary.org/wiki/%F0%92%8C%8B%F0%92%85%97#Akkadian)  
+[𒌋](https://en.wiktionary.org/wiki/%F0%92%8C%8B%F0%92%80%9C#Akkadian)  
+[𒌋𒈫](https://en.wiktionary.org/wiki/%F0%92%8C%8B%F0%92%88%AB#Akkadian)  
 
 ically by the tip of the stylus. The signs exemplary of these basic wedges are  
 
-Five strokes 𒀸 𒁹 𒀹 𒀺 𒌋  and 45• tilt  
+Five strokes 𒀸 𒁹 𒀹 𒀺 𒌋  and 45 degrees tilt'ed  
 
 A layman's alignment of Akkadian and Egyptian signs:  
 
-ä|[𓄿](𓄿) |𒀀| eau| note  
+ä|[𓄿](𓄿) |[[𒀀]]| eau| note  
 |-----|----|-|---|---------|  
-A|[𓂝](𓂝)|𒀉| á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo AN 𒀭  
-b|[𓃀](𓃀)|𒁇|𒍗𒁁bad/pod  𒈦bar 𒁁⋍𒉽𒄬PaDemi|UB𒌒 Hittite:𒉺𒋫 pata 2𒋰𒋻part 𒁀⋍𒀊abu am/be𒈨  
-c|[𓍿](𓍿)|𒄑| 'CIS' GIŠ|cypress cedar 口 kǒu  𐎣 Ka 𓂓  𒆪 ku qú tu  
-D|[𓏏](𓏏)|𐎚𒀸|del 𒆕DÙ double𒋰|𒀸àš 𓈖ina 𓂋rù/rum  
-δ|[𓂧](𓂧)|𒋗| šú semi⇔[demi](demi) |手shǒu cheiro  
-E|[𓇋](𓇋)|𒂊|hay/say vs 𓆑 |𒂍Heim/hall/hill(levee) (p)hort𓉐 ⇨ 𓉔 H/Pr  
-F|[𓇋](𓇋)[𓆑](𓆑)|𒉺𒄿| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
-G|[𓎼](𓎼)[𓐍](𓐍)|𒆬|KUG+GI ⋍ GUŠKIN |pure gold  
-Ĝ|[[𓎡]][[𓍢]]|𒂷|ego icke|me,mine see c⋍𓍿⋍𒄑 𒂵 GA 𒂆 𒆷  
-h|[𓉔](𓉔)|𒂍| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
-I|[𓇋](𓇋)  |𒄿| fia5|  
-J|[𓆓](𓆓)|𒐊|𒅆 eye vs 𒉿 ear  
-K|[𓎡](𓎡)|𒋡|kaf/cup|𓍿)|𐎣 Ka 𓂓 𒄑 CIS 𒋡 SILA 1l ⇔ kilo  
-L|[𓏯](𓏯) |𒇲| LAL  𒇳 |little tüttel?  
-M|[𓅓](𓅓)|𒈹|𒄷 [Musen](Musen)| 𒅎 IM  
-M|[𓈗](𓈗)|𒈠|𒈠 Mar Meer Mwather|flow/land +-  
-N|[𓈖](𓈖)|𒈾|nun/naur|navi/fish| 𒀸ina/as/del/rum  
-ϱ|[𓍢](𓍢)[𓍯](𓍯)|𒊒|raus  
-P|[𓊪](𓊪) |𒇥𒁀⋍𒀊| PÚ bù PÙ BA⋍AB(u) 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph  
-Q|[𓏘](𓏘)|𒋡 𒌒 𒆪 𒌆| (q)up| qvart 𒆠 [[KUR]]u 𒌷 qaqqaru 𒇥 quell/pool  
-R|[𓂋](𓂋)|𒊑|à:Ort rad𒋥𓊖 |reich:give 𓂋⋍𒊑 rib!  
-S|[𓋴](𓋴)|𒋙 𒋗| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
-T|[𓏏](𓏏) |𒁹| tish/dash|𐎚 𒋙 𒀹 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as 𒈦𒄘𒃼=Tigris  
-U|[𓅱](𓅱)[𓍢](𓍢)|𒌋| und vs 𓂝 𒄷 Huhn  
-V|[𓆑](𓆑) | 𒌋 | 𒎙  
-W|[𓅳](𓅳) |𒑱 𒉿|a'wear𓄕vtz wissen  𒉼 *VAN |𒉼 PAN  
-X|[𓎛](𓎛) |𐎃𒋧| USHX  | kill  1000? aus-- /die--  
-Y|[𓏭](𓏭)|𒐊| Y  
-Z|𓊃|𒍝|zain:Zahn 𓄑𓍿𓊃𓏏|thy:dein 𒁹𒁹 𒄑  
+A|[𓂝](𓂝)|[[𒀉]]| á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo AN 𒀭  
+b|[𓃀](𓃀)|[[𒁇]]|[[𒍗]][[𒁁]]bad/pod  𒈦bar 𒁁⋍[[𒉽]][[𒄬]]PaDemi|UB𒌒 Hittite:𒉺𒋫 pata 2𒋰𒋻part 𒁀⋍𒀊abu am/be𒈨  
+c|[𓍿](𓍿)|[[𒄑]]| 'CIS' GIŠ|cypress cedar 口 kǒu [[𒂷]] 𐎣 Ka 𓂓  𒆪 ku qú tu  
+D|[𓏏](𓏏)|[[𐎚𒀸]]|del 𒆕DÙ double𒋰|𒀸àš 𓈖ina 𓂋rù/rum  
+δ|[𓂧](𓂧)|[[𒋗]]| šú semi⇔[demi](demi) |手shǒu cheiro  
+E|[𓇋](𓇋)|[[𒂊]]|hay/say vs 𓆑 |𒂍Heim/hall/hill(levee) (p)hort𓉐 ⇨ 𓉔 H/Pr  
+F|[𓇋](𓇋)[𓆑](𓆑)|[[𒉺]][[𒄿]]| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
+G|[𓎼](𓎼)[𓐍](𓐍)|[[𒆬]]|KUG+GI ⋍ GUŠKIN |pure gold  
+Ĝ|[𓎡](𓎡)[𓍢](𓍢)|[[𒂷]]|ego icke|me,mine see c⋍𓍿⋍𒄑 𒂵 GA 𒂆 𒆷  
+h|[𓉔](𓉔)|[[𒂍]]| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
+I|[𓇋](𓇋)  |[[𒄿]]| fia5|  
+J|[𓆓](𓆓)|[[𒐊]]|[[𒅆]] eye vs [[𒉿]] ear  
+K|[𓎡](𓎡)|[[𒋡]]|kaf/cup|𓍿)|[[𐎣]] Ka 𓂓 [[𒄑]] CIS [[𒋡]] SILA 1l ⇔ kilo  
+L|[𓏯](𓏯) |[[𒇲]]| LAL  [[𒇳]] |little tüttel?  
+M|[𓅓](𓅓)|[[𒈹]]|[[𒄷]] [Musen](Musen)| 𒅎 IM  
+M|[𓈗](𓈗)|[[𒈠]]|𒈠 [[𒈬]] Mar Meer Mwather|flow/land +-  
+N|[𓈖](𓈖)|[[𒈾]]|nun/naur|navi/fish| 𒀸ina/as/del/rum  
+ϱ|[𓍢](𓍢)[𓍯](𓍯)|[[𒊒]]|raus  
+P|[𓊪](𓊪) |[[𒇥]][[𒁀]]⋍[[𒀊]]| PÚ bù PÙ BA⋍AB(u) 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph  
+Q|[𓏘](𓏘)|[[𒋡]] [[𒌒]] [[𒆪]] [[𒌆]]| (q)up| qvart 𒆠 [KUR](kur)u 𒌷 qaqqaru 𒇥 quell/pool  
+R|[𓂋](𓂋)|[[𒊑]]|à:Ort rad𒋥𓊖 |reich:give 𓂋⋍𒊑 rib!  
+S|[𓋴](𓋴)|[[𒋙]] [[𒋗]]| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --  
+T|[𓏏](𓏏) |[[𒁹]]| tish/dash|𐎚 𒋙 𒀹 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as 𒈦𒄘𒃼=Tigris  
+U|[𓅱](𓅱)[𓍢](𓍢)|[[𒌋]]| und vs 𓂝 𒄷 Huhn  
+V|[𓆑](𓆑) | [[𒌋]] | 𒎙  
+W|[𓅳](𓅳) |[[𒑱]] [[𒉿]]|a'wear𓄕vtz wissen  𒉼 *VAN |𒉼 PAN  
+X|[𓎛](𓎛) |[[𐎃]][[𒋧]]| USHX  | kill  1000? aus-- /die--  
+Y|[𓏭](𓏭)|[[𒐊]]| Y  
+Z|𓊃|[[𒍝]]|zain:Zahn 𓄑𓍿𓊃𓏏|thy:dein 𒁹𒁹 𒄑  
 Z|[𓊃](𓊃)|𒁴|bind|DIM⋍sym  𐎕𒍝𐩸 zone  
 SH|[𓈙](𓈙) |𒀊|ab abyssea|[𒌍](☾☾☾)30 𒐁 𒊺  
 AT|𓄿𓏏𓇳𓏤|𒌓|late / at time|𓄿𓂾𓁐 tiumbe time UTU 🌣 USU [𒌍](☾☾☾)  
@@ -56,7 +88,7 @@ SHAR|𓐍|𒊹|schwarz kara gray color|black a’swat
 SHE||𒊺|Seggen| grain / barley  
 še'um||𒊺|December/Februar 10/2=12th month |Schwämmer  
 SUM||𒋧|schwarm 10*10=100 swim|garlic *θūm Don:give  
-IMIN|[[𓏠]]|𒅓|Gemenge|семн[[7]][[8]]восемн 𒈫  
+IMIN|[𓏠](𓏠)|𒅓|Gemenge|семн[7](7)[8](8)восемн 𒈫  
 GU,GUD|𓄱𓃒|𒄞𒌌|cow/cattle/goat/aged|𒄞 alpu ⇔ 𒁉BIr  
 AB|𓃓|𒀖|cow|apis al'pha bull!?  
 iBURU|𓃔|𒀫|calf|  𓇋𓃀𓃔iBara 𐎛𐎁𐎗 Hüpfer ỉbr 𒁇⇔𓃀 𓄑𓊃𓃔  
@@ -65,13 +97,13 @@ Mar/BURU|𓃒𓃓|𒀭𒀫𒌓Marduk Baal |𐎛𐎁𐎗 ỉbr>alpha hyper-bull +
 TA|𓃒𓃓|𒋫|Taur|Stier bull  
 Ultu||𒋫|Ultima from/since|ištu  
 AK/AQ|𓀜𓀙|𒀝|act|do/ak duck? Decim? 10+8+m  
-KU(r)|𓎡?𓏘|𒌆|Letter K/Tug|  
+KU(R)|𓎡?𓏘|𒌆|Letter K/Tug|  
 BI|𓏊|𒁉|beer|𓎛𓈎𓏏𓏊 heqat 𒄞𓄱! ⇔ 𒉺 + 𒄞 Cow : GU = *Bull  ⋍ BI  𒄞 alpu!!  
-BI|𓏮|𒁉|beide 𓃀𓃀|[[2]] bi-[[dual]]  
+BI|𓏮|𒁉|beide 𓃀𓃀|[2](2) bi-[dual](Dual)  
 IB…EP|𓉔𐤁ב?|𒅁|oval? corner?|𓉐?  
 IG|𓉻|𒅅| Arc/daltur|door! 𓉿 *acha  
 U|𒌋|𒅇|Und/Oder|Aber! 𒁳⋍𓂝:grasp  
-BAG…PAK|[[𓅓]]|𒄷|bird|पखेरू pakherū papagei Bog.al>Vogel  
+BAG…PAK|[𓅓](𓅓)|𒄷|bird|पखेरू pakherū papagei Bog.al>Vogel  
 HU|[𓅱](𓅱)|𒄷|Huhn  
 mušen|[𓅓](𓅓)|𒄷|[Musen](Musen)  
 IN||𒅔|*nine! 9| bin Poseidon 𓊪𓋴𓆓 9  
@@ -103,10 +135,10 @@ GUD|𓃶|𒇇|goat/sheep|even ewe
 LU/MAS|𓃙𓃚|𒇻| Lämmers |𒇻⋍𒈦Mas sheep  
 UDU|𓃙𓃚|𒇻| (K)urdu? Goaty?|𒈦Mas+𒆸bock=sheep => 𒁳 DAB double  
 LU/UDU*2||𒇻𒇻𒁉|Lullubi|LU<Luwian/Hatti<UDU ?  
-ZA,sà,ṣa|[[4]]|𒍝𒐼|Zhar char cār (चार) qvart|four (Zahl?) SAR  
-MA|𓈗𓂣|𒈠|manu/ham⋍hand : and| 𒈦Mas⋍[Mus](Mus)-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma  
-MAḪ|[[𓌳]][[𓅱]]𓃬|𒈤|𒌨𒈤 Puma  
-lābu|[[𓌳]][[𓅱]]𓃬|𒊊|Löwe,lion|*labiʾ PIRIG⇔ (leo)[parther](parther)  
+ZA,sà,ṣa|[4](4)|𒍝𒐼|Zhar char cār (चार) qvart|four (Zahl?) SAR  
+MA|𓈗𓂣|𒈠|manu/ham⋍hand : and| 𒈦Mas⋍[Mus](MUS)-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma  
+MAḪ|[𓌳](𓌳)[𓅱](𓅱)𓃬|𒈤|𒌨𒈤 Puma  
+lābu|[𓌳](𓌳)[𓅱](𓅱)𓃬|𒊊|Löwe,lion|*labiʾ PIRIG⇔ (leo)[parther](parther)  
 ME|𓃹𓏶|𒈨|AM/BE𓃀 +++  
 mūšu|𓅓𓐍|𒈪|*maš- mid-night  
 šinā|𓌢|𒈫| ꜩwin|2 [MIN](MIN)| twin zwein kin ++   𐤔𐤍𐤌‎ 𐎘𐎐 תְּרֵין‎  
@@ -158,7 +190,7 @@ ištēn||𒁹| 1st|ersten ++| 𒀸AŠ 1𓏏
 GIM||𒁶|gim:comme=wie  
 DIŠ||𒁹|dash  
 pu||𒁍| pull|sír zieher| ++ full⇔long?  
-(q)up|[𓏘](𓏘)|𒋡 𒌒 𒆪| qvart corner cover | *qpvl 𒆠 [[KUR]] qaqqaru 𒇥 quell/pool <<  
+(q)up|[𓏘](𓏘)|𒋡 𒌒 𒆪| qvart corner cover | *qpvl 𒆠 [KUR](kur) qaqqaru 𒇥 quell/pool <<  
 DA/ṭa|𓏏𓇿|𒁕|𓇿Tau:line 𓇾tear 𓏛termi𓏥  | e.g. in (v)ad-da = father, dad ++  
 DAM/DOM||𒁮| dame/dom|spouse| 2.mutu  aššatu 𐎎𐎚  
 DARA4||𒁱| dashRed! |red++/wild+/sheep-?|  
@@ -185,13 +217,13 @@ RU||𒊒|re runter šub|++--
 ŠAR||𒊹|3600 Schar ⋍ [𓅩](𓅩)| schwarm ∑ sum|schwarz  
 SHE||𒊺|[𓇔](𓇔)southern barley|Schwämmer? Februar 彡巛川三山 chu shu shān 𓏅?[𓇗](𓇗) --  
 aḫu||𒋀|Achim |**[Arn](Arn)** kin brother  
-ŠEŠ||𒋀|𓌢𓏏 sister| [gyneth](Genesis) Genesis  
+ŠEŠ||[[𒋀]]|[[𓌢]]𓏏 sister| [gyneth](Genesis) Genesis  
 qarnu|[𓄌](𓄌)|𒋛|qHorn |⇔]]corner]] | ܩܪܢܐ‎ (qarnā), Ugaritic 𐎖𐎗𐎐 (qrn), Arabic قرن‎ (qarn) ker.as  
 qarnu|[𓄏](𓄏)𓂷|𒋛| finGern𓂭𓏤||𓂷𓈒𓏥 grains ⇔ carne 𓂓𓄿𓏲𓏳𓏥 eat/food  
-SI|𓄋|𒋛|σiΓ 𒈣=ship⇔𒈠| [𓏶](𓏶)[𓇬](𓇬)[𓏏](𓏏)[𓀁](𓀁) Essen| Sieden sé=ZI⇔ziegen? 𓄋ψ⇔speer?  
-būdu|𓊅|𒋞|abode Baut|brick build...  
-MURGU|[𓏠](𓏠)|𒋞|[𓏠](𓏠)! GeMauern 𓌻  
-SIG4|𓊅|𒋞 |Ziegel|𓊅6? shoulders 2?  
+SI|[[𓄋]]|𒋛|σiΓ 𒈣=ship⇔𒈠| [𓏶](𓏶)[𓇬](𓇬)[𓏏](𓏏)[𓀁](𓀁) Essen| Sieden sé=ZI⇔ziegen? 𓄋ψ⇔speer?  
+būdu|[[𓊅]]|𒋞|abode Baut|brick build...  
+MURGU|[𓏠](𓏠)|[[𒋞]]|[𓏠](𓏠)! GeMauern 𓌻  
+SIG4|[[𓊅]]|𒋞 |Ziegel|𓊅6? shoulders 2?  
 SÍK|[𓋳](𓋳)|𒋠| Zeugs| ⇔SIG4𒋞𓏠Zug!  
 šārtu|𓎛|𒋠|sHaar hair|Schär-Wolle|⇔𒊹  
 nadānu||𒋧| נָתַן‎ nāṯan| give| donner?  
@@ -234,7 +266,7 @@ Sankara?|𓋹|𒍟|Za*Kur square?|++
 ZÍZ||𒍩|emmer/wheat?|6?| work team?  
 ĝa|𓎡𓅱|𒂷|ego icke|me,mine|man,men[𒂷](𒂷)!  
 ZA|𓏏𓎡𓍿|𒍝|thy zain|your  
-RAŠ|[[𓈐]]|𒆜|road [[𓍯]][[𓏏]][[𓈐]][[𓈘]]|path 𒉽𒉽*pati  
+RAŠ|[𓈐](𓈐)|𒆜|road [𓍯](𓍯)[𓏏](𓏏)[𓈐](𓈐)[𓈘](𓈘)|path 𒉽𒉽*pati  
 PAP|𓇋|𒉽|papa/pater/abba𒀋/𒀊ab'|father𒉽 path𒉽𒉽 pod 𒉽𒄬  
 AB'|𓁷|𒀊|Opa/OBer/ObMann/official| Abdul?:  
 AB'|𓍏|𒀊|open(ing):window aptu|2. 𒀊=𒀋 abba : father  
@@ -252,12 +284,12 @@ wr||𒌋|war
 ptr||𒌋|petra:stone,batterl,further  
 KIŠ|𓅐|𒆧|Geos,Gaia,Geier,Geb|earth 𓎼[𓃀](𓃀)𓃀𓀭 (mother/papa) 𒆧⋍𒌋𒋰𒌍  
 
-.ĝa [𒂷] - my (1sg sent., gen & loc)  
-.za [𒍝] -  (s) (2sg sent., gen & loc)  
-.(ps)ana [𒀀𒈾] - his/her (3sg sent., gen & loc)  
-.bi.a [𒁉𒀀] or .ba - its (3sg non-sent., gen & loc)  
+.ĝa [[𒂷]] - my (1sg sent., gen & loc)  
+.za [[𒍝]] -  (s) (2sg sent., gen & loc)  
+.(ps)ana [[𒀀]][[𒈾]] - his/her (3sg sent., gen & loc)  
+.bi.a [[𒁉]][[𒀀]] or .ba - its (3sg non-sent., gen & loc)  
 
 𒈦𒄘𒃼 Tigugar=Tigris  
 𓍿  
 
-different readings for the same sign 𓉔 House 𒋛 Si:Fill/Horn 𒂍 hEi(m)  
+different readings for the same sign 𓉔 House 𒋛 Si:Fill/Horn [[𒂍]] hEi(m)  

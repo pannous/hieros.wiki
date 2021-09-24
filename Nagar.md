@@ -1,20 +1,28 @@
-Nagar 𒀱 𓃶 aN[[Kar]] ⚓ [[𓋹]]𓈖𓐍 ankaras cross 🕂  
+[𓊖](𓊖) Nagar = Sahar [𓊖](𓊖) sacred holy court!  'Niwt' (sic)  
 
-Nagar = Sahar [[𓊖]] sacred holy court!  
+[[𒉄]] NAGAR [[𓋹]][[𓈖]][[𓐍]]  
+
+[Nagar](https://en.wikipedia.org/wiki/N%C3%BCwa) [[Nature]] [[Mother]] [[Vulture]]/Eagle  
+
+[[Nagar]] 𒀱 𓃶 aN[Kar](kar) ⚓ [𓋹](𓋹)𓈖𓐍 ankaras cross 🕂  
+
+𓈖 [[𓂋]] [[𓄫]] 𓏲 𓄀||ibex|•nagargross αίγαγρος  
+
+
 
 [𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury  
 [𓊹](𓊹)𓌨𓂋𓈉 Negro  netherworld khell⇔kill?  
 𓌨 𒆠 country, lower 𓌨, down below  
-[[Nagar]] Neger ⇔ 𒂗 𒄀 N-GIr = [[Sumer]] Black-Headed people  
-DioNYS ⇔ God/Enlil@[[Nippur]]  
+[Nagar](Nagar) Neger ⇔ 𒂗 𒄀 N-GIr = [Sumer](Sumer) Black-Headed people  
+DioNYS ⇔ God/Enlil@[Nippur](Nippur)  
 
 NAG   𒅘  
-NAGA  𒉀  
+NAGA  [[𒉀]] 1. Grain / NordKorn 2. nager:swim  
 NAGAR   𒉄  
 NAGGA   𒀭𒈾 *  
 NAGGAX  𒀭  
 NAĜ 𒅘  
-
+unug 𒀔𒆠  nagar 𓊖 (Uruk)  
 𒉁   U+12241   NAGA inverted  
 𒉂   U+12242   NAGA×ŠU tenû  294  
 𒉃   U+12243   NAGA opposing NAGA  
@@ -25,3 +33,5 @@ Tell Brak (Nagar, Nawar) @ Hasakah
 *NIAH.GWAR Na.QVAR : Na.Kar ancient form nice!!  
 Nagar ⇔ Našar ⇔ Nys / Ašar !?!  
 East of the mound lies a dried lake named "Khatuniah" which was recorded as "Lacus Beberaci" (the lake of Brak) Khatti Barbari yes!  
+
+𒈔 4*LU ⇔ [[Kur]]u? ([[𒇽]] Lu = Leute / •Roman?)  

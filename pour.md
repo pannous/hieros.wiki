@@ -1,5 +1,9 @@
+[[𓀆]]  
 [𓀆](𓀆)  
 [𓃂](𓃂) [pour](pour)  
 [𓇅](𓇅) papyr  
 
-vs [[schütt]]en
+[[𓇲]] باران‎ bârân [[pour]]on [[bu]].rain [[bach]][[rhein]] Bahrain : Waters  
+[[𓇲]] ਬਾਰਸ਼ bāraś   [[pour]]os @ boreal? beriesel?  
+
+vs [schütt](schütt)en  

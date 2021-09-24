@@ -1,4 +1,4 @@
-see [[con]] [[and]] [[add]] creation genesis root and [[PIE]] for gene haplogroups.  
+see [con](CON) [and](and) [add](add) creation genesis root and [PIE](PIE) for gene haplogroups.  
 
 51	干	3	gan	gān	guard:shield,dry,ganges(bank),root,stem,main  
 352	根	gen1	GENE!	radical (chem.)/root/basis  
@@ -19,4 +19,4 @@ Genie 'Venus' Gvyn Queen Gyne:
 娼	3578	chang1	GENIE	prostitute  
 辰	7	chen	chén	morning		gen ian chen ♀sankt	𓋹	辱,農, 長 (镸) cháng = lang	thần/thìn  
 
-4239	埂	geng3		[[channel]] for irrigation  
+4239	埂	geng3		[channel](channel) for irrigation  

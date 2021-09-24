@@ -1,26 +1,31 @@
-Possible ethnonyms of [[PIE]] pioneer nations (already devided at this time) :  
+Possible ethnonyms of [PIE](PIE) pioneer kinship/nations (already devided at this time) :  
+
+See [[name]]s  
 
 𓀘 Heros Hieros < Gero… :  
 𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian  
-𓐮 Archaer archer  
+𓀘 Aryan (blood) արյուն  aɾjun ⇔ jeun արիւն ariwn արեան- arean- @Arterien?  
+𓐮 Archaer archer  ашьа  ɑʃɑ (blood) ⇔ цӏий čɪɪ̆ xue  
 𓐮 Tocharian 𓌖  
-𓐮 Shoten Scott Sachsen Saxon [[Saka]] Massagatae ⇔ [[Goth]] Scythian [[𓌳]] [[𓄝]]  
+𓐮 Shoten Scott Sachsen Saxon [Saka](Saka) Massagatae ⇔ [Goth](Goth) Scythian [𓌳](𓌳) [𓄝](𓄝)  
 𓐮 Scythian 𓋴 𓄝 𓅂 𓌙 𓀀 Shootan vs Sudan 𓐮 Boateng  
 𓐮 Schotten 𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐  
+𓐮 სისხლი  sisxli Sax (blood ⇔ Soße)  
 𓅡𓌙 Barathian Britain Barden  BarBar 𓂝 𓊪 𓅱 𓂋 𓏤 a'Peru Barat=Bethlehem!  
-𓃭 kHatti [[Getae]] Panter vs Parther Perser  
-[[𓃗]] Perser Pferder BeRitten Prut Preußen bRossian  ⋍ Russian Brosche preschen  
-[[𓃗]] 𓈖 𓉔 𓂋 𓈖 𓏮 𓀘|Nahrin| Mnaurian Mariner Marianna™  
+𓃭 kHatti [Getae](Getae) Panter vs Parther Perser  
+[𓃗](𓃗) Perser Pferder BeRitten Prut Preußen bRossian  ⋍ Russian Brosche preschen  
+[𓃗](𓃗) 𓈖 𓉔 𓂋 𓈖 𓏮 𓀘|Nahrin| Mnaurian Mariner Marianna™  
 𓐍 𓏏 𓍔 𓄿 𓈉|(locality) Hatti|  
-𓂓𓂜 Karman > German [[Human]] Khemen 𓐍𓊖  
-𓂓𓌙 Kartan > Kurden 𓋫 𓍿 𓏏 𓈉 Kartae Kulter Kelten Celt  [[Getae]]  
+𓂓𓂜 Karman > German [Human](Human) Khemen 𓐍𓊖  
+𓂓𓌙 Kartan > Kurden 𓋫 𓍿 𓏏 𓈉 Kartae Kulter Kelten Celt  [Getae](Getae)  
 Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite ⇔ 𓆼 𓃭 𓈉 ?  
 Shirkan Schurken Syrian  
 𓌙 Tan Don Danes -tian  
+𓀘 Deutscher 𓂧𓈙𓂋𓅱𓏯 (red/blood) Dutch þeudō توده‎ tōda total toutes 𒌅𒍖𒍣𒅖? strong? [[tat]]=>[[do]]  
 𓌙𓌙 Teutones Titanes 𓏏 𓏏 𓈉|the West| Teutania  𓋫 𓏏 𓏏 𓅂 𓌙 𓏪 'Asiatic' Titans?  
 𓊩 Troyan @ Taur ⋍ AnaTol  
 𓂓 Kartan vs Tarkan Göc-Turk  
-[[𓃗]] Assassin 𓋴 𓋴 𓅓 𓏏 𓃗 סוס马 𓃘 Asian  
+[𓃗](𓃗) Assassin 𓋴 𓋴 𓅓 𓏏 𓃗 סוס马 𓃘 Asian  
 
 Ethnonyms of semitic pioneers:  
 
@@ -30,7 +35,7 @@ glyph|meaning|note
 𓉻 𓂝 𓅓 𓌙 𓀏 | Asian| Asiam 𓉻arm  asiamare 𓃘  
 𓉻 𓂸 𓃘 |Asian| Ass 𓁇 Asiatic  
 𓉻 𓂸 𓃘 |Hebrew|Hybrid  𓂝 𓊪 𓅱 𓂋 𓏤 aPeru Iberi  
-𓉻 𓂝 𓅓 𓌙 [[𓀏]]| Asiatic| Damaskurs > Semite?  
+𓉻 𓂝 𓅓 𓌙 [𓀏](𓀏)| Asiatic| Damaskurs > Semite?  
 𓉿 𓅓 𓀭|Asiatic| Semitan @ Damaskus?  
 𓉿 𓅓 𓏏 𓁐|Asiatic woman|Dames.kure?  
 𓋫 𓍿 𓏏 𓈉|Asiatics|Asiatics 𓋫 𓍿 𓏏 𓈉  
@@ -41,12 +46,12 @@ glyph|meaning|note
 
 𓐮 Bowtan Boateng Boten  𓐮 𓏏 𓈉 𓌙 𓀀 𓈓 Nubians @ Sudan 𓐮 𓏏 / 𓄝 𓏏 𓅂 𓌙 vs Schott  
 
-The country [[𓈉]] and nation [[𓌙]] / people 𓌙 𓀀 𓁐 determinants are often interchanged.  
+The country [𓈉](𓈉) and nation [𓌙](𓌙) / people 𓌙 𓀀 𓁐 determinants are often interchanged.  
 
 glyph|meaning|note  
 -----|-------|----  
 𓈙 𓏤 𓈉|garden| ?  
-𓈙 𓈉|foreigners|xeno ⋍ san [[𓈉]]  
+𓈙 𓈉|foreigners|xeno ⋍ san [𓈉](𓈉)  
 𓈉 𓅂 𓏏 𓀏 𓏪|foreigners, desert-dwellers|(des)Sataner  
 𓈉 𓏏 𓅂 𓌙 𓀀 𓏥|foreigners, desert-dwellers|  
 𓈉 𓏏 𓏤|hill country, foreign land, desert|  
@@ -64,7 +69,7 @@ glyph|meaning|note
 𓃀 𓅡 𓄿 𓄡 𓅱 𓁺 𓈉|(originally West of Egypt, later on, the East)|West⇨Vostok! ++  
 -----|-------|----  
 [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉)|Babylonia| b.b.l.[1](Numbers)(𓈉land) (or b.b.r) ⲃⲁⲃⲩⲗⲱⲛ  
-𓐠 𓈖 𓎼 𓂋 𓏤 𓈉|(locality) Babylonia|𓐠𓈖 Babylon [GOROD](KUR) ≠ Bengali :  
+𓐠 𓈖 𓎼 𓂋 𓏤 𓈉|(locality) Babylonia|𓐠𓈖 Babylon [GOROD](kur) ≠ Bengali :  
 𓐠 𓏤 𓈖 𓏥 𓎼 𓂋 𓈉|(locality) Babylonia|𓐠 Barbel™ (note duplication)  
 𓌢 𓎼 𓂋 𓈉|(locality) Babylonia|Tigris (2-river schweiger)  
 -----|-------|----  
@@ -74,7 +79,7 @@ glyph|meaning|note
 𓐍𓆼𓋴𓏏𓈉|far-east?|Karsax خاور‎ խաւար xawar xâvar=east/sun/west(obsolete) lol ;)  
 𓐕 𓏏 𓈉|desert, necropolis|  
 𓐕 𓏏 𓊖|estate|  
-𓐎 𓏏 𓌙 𓈉|oasis, oasis region| [[𓐎]] osteo (bone) ⇔ oasis  
+𓐎 𓏏 𓌙 𓈉|oasis, oasis region| [𓐎](𓐎) osteo (bone) ⇔ oasis  
 𓐎 𓏏 𓅂 𓌙 𓀀 𓁐 𓏥 𓈉|oasis-dwellers|  
 𓃀 𓄑 𓈞 𓅱 𓏥 𓈉|mining region, a mine|Byzantin > bronzen Prince@Persia?  
 𓏅 𓈖 𓏏 𓅂 𓈇|foreland, south, southern part|Front < Punt/Kante  
@@ -98,7 +103,7 @@ glyph|meaning|note
 𓊻 𓂋 𓈉|necropolis|Indra Interior?  
 𓊹 𓈉|necropolis|Indra Interior?  
 𓊃 𓏏 𓈉 𓀀 𓏤|necropolis worker|al'Zander Sünder Shinti Hindi ⇔ 𓊹 Indra  
-𓇋 𓅱 𓎼 𓂋 𓏏 𓈉|realm of the dead|…court ⇔ [[kur]]  
+𓇋 𓅱 𓎼 𓂋 𓏏 𓈉|realm of the dead|…court ⇔ [kur](kur)  
 𓍿 𓊃 𓋭 𓏏 𓈉|ridge, range|Küste  
 𓋾 𓅱 𓏏 𓃙 𓏥 𓈉 𓏏 𓏤|desert game|  
 𓌻 𓂋 𓅱 𓈉|desert|Mauretanian  
@@ -116,7 +121,7 @@ glyph|meaning|note
 𓈖 𓉔 𓂋 𓈖 𓄿 𓈘 𓈉|Naharinarod| Nairi  Նայիրի Assyrian name ( KUR Na-i-ri) for a tribe in Armenia  
 𓈖 𓉔 𓂋 𓏮 𓀘|noble of Nahrin| Mnaurian Mariner Marianna™ (Horse Kings)  
 𓅓 𓂝 𓏏 𓈖 𓈉|(locality) Mitanni|++ Martin / Marsen! / ⇔  
-𓅓 𓂠 𓂧 𓎛 𓌏 𓂡|hew (timber), build (ships)|martern masten [[Metz]] Maritim <<< ⇔  
+𓅓 𓂠 𓂧 𓎛 𓌏 𓂡|hew (timber), build (ships)|martern masten [Metz](Metz) Maritim <<< ⇔  
 𓅓 𓂠 𓍿 𓈖 𓈉|(locality) Mitanni|++ ⇔ Perser  
 𓅓 𓂠 𓅱 𓈖 𓆑 𓀀 𓏥|garrison, (palace) guard, protector (of poor)|  
 𓅓 𓂠 𓂧 𓎛 𓌏 𓂡|hew (timber), build (ships)| mporther ⇔ shipboat!?   port⇔built?  
@@ -124,7 +129,7 @@ glyph|meaning|note
 𓐝 𓂟 𓊄 𓃀 𓏏 𓏤|bring, present|0.mettre 1. emport 2. port  
 𓐝 𓂠 𓎯|skirmisher?|  
 𓅓 𓍑 𓄿 𓅱 𓈉|(locality) Medja|Paris  
-𓅓 𓂝 𓍑 𓄿 𓇋 𓇋 𓏲 𓌙 𓏥 𓀀|Medjay, Police|𓅓 [[ambi]]valence  
+𓅓 𓂝 𓍑 𓄿 𓇋 𓇋 𓏲 𓌙 𓏥 𓀀|Medjay, Police|𓅓 [ambi](ambi)valence  
 𓅓 𓂝 𓍑 𓅱 𓌙 𓈉 𓏥|(locality) Medja|Mazuan ⋍ Medja  
 𓊃 𓅓 𓏏 𓈉 𓏥|owners of a desert tomb|Semites Zombies spirit saints?  
 𓊃 𓅓 𓏏 𓈉|desert, necropolis|sand  
@@ -153,8 +158,15 @@ glyph|meaning|note
 Archaically, ethnonyms, confessions and professions were intertwined:  
 Jews jewels  
 Smiths Semites? √Schnitt smite 𓋴 𓏇 𓇋 𓄛 𓏤 𓀝 (whip/punish)  
-Punt Punit Phoenician [[Ship]]onit  
+Punt Punit Phoenician [Ship](ship)onit  
 
-[[Professions]]  
+[Professions](Professions)  
 𓐧 𓀀|priest  
 𓂝 𓆑 𓏏 𓀩|brewer ⇔ 𓂝 𓆑 𓏮 𓆤 bee  
+
+𓂧 𓈙 𓂋 𓅱 𓏯||blood|drescher_  
+𓂧 𓈙 𓂋 𓅱 𓏯||blood|dasherud (dash=red) / dasmu? damual? (dam=red @ SEM)  
+
+
+𓊃 𓈖 𓆑 𓂐 𓏥||blood|sangue +++ snám syn.𓆑𓅱𓂐 Sängermanen  
+𓊃 𓈖 𓆑 𓅱 𓂐||blood|δanu ⇔ dyn.astie dam=blood@SEM  

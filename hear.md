@@ -1,14 +1,35 @@
-[[𓄔]]  
+[𓄔](𓄔)  
+
+𓄔 аҳара ɑħɑrɑ a'hear < 𓇥𓂋𓆓𓄔 Ohr < yuri <  ყური qˀuri ყერი q̇eri Gehör, Ohr  
+
+𓋴 𓅓 𓄔 semaⁿᵗ hear/sense ისმენს [is](causative)[mɛns](ment) ⇔ σῆμα sêma, “mark, sign, token”  
+𓋴 𓅓 𓄔 [[𒅆]][[𒈨]][[𒂊]] šimee [[sense]]/[[hear]]  
+𓋴 𓅓 𓄔 [[𒊺]][[𒈠]][[𒀀]] sema hear/sense ⇔ se[mant](mind)ic  
+𓋴 𓅓 𓄔  𒄿𒊺𒈪 i-še-mi listen/sense  
+𓋴 𓅓 𓄔 𒊺 ⇔ sounds ⇔ [[sing]]  [l](al)'[[ism]] = listen  
+
+
 hear: 𓋴𓂸𓏏𓄔 sentir @ Catalan +++ > শোনা (śona) sonar ++  
 hear: 𓋴𓂸𓏏𓄔 sent:oir @ Catalan < hear𓄔  
-hear: 𓋴𓂸𓏏𓄔 sent> eşit.mek  
+hear: 𓋴𓂸𓏏𓄔 sent> eşit.[[mek]]  
 hear: 𓋴𓂸𓏏𓄔 sent/sonate < sound  
-hear: 𓋴𓂸𓏏𓄔 सुनना (hi) (sunnā) ⇔ sinnen ⋍  
-hear: 𓋴𓅓𓂸𓏏𓄔 שָׁמַע‎ (he) (shamá') ⇔ shame [[𓂸]]  
-hear: 𓋴𓅓𓂸𓏏𓄔 > чу́вам (čúvam) > ሰማ (säma)  
+hear: 𓋴𓂸𓏏𓄔 सुनना sunnā ⇔ sinnen ⋍  
+hear: 𓋴𓅓𓂸𓏏𓄔 שָׁמַע‎ shamá' ⇔ shame [𓂸](𓂸)  
+hear: 𓋴𓅓𓂸𓏏𓄔 > чу́вам čúvam > ሰማ säma  
 hear: 𓋴𓅓𓂸𓏏𓄔 > 𓊃𓆓𓅓𓄔 | ⲥⲱⲧⲉⲙ ⋍ sentem?  
+hear: 𓋴𓅓𓂸𓏏𓄔 شنیدن‎ šenidan  
+
+
+
 
 QED  
+
+𓌢𓈖𓂉 smell/sense  
+𓋴 𓋴 𓂉 breathe, smell|sense  
+𓋴 𓋴 𓈖 𓃀 𓏜 sanib : sane ⇔ sense  
+
+[[𓊸]] [[incense]] Geweihrauch  1. kindle 2. in-sense  
+
 
 deprecated:  
 𓋴 𓆷 𓄿 𓀃||pray (to)|spähen ⇔ spy  
@@ -16,5 +37,5 @@ deprecated:
 𓋴𓅓𓂸𓏏𓄔 Szameit? Schmidt esprit  
 𓋴𓅓𓂸𓏏𓄔 > чу́вам (čúvam) ⇔ Schwanen? 𓂸  
 sent ⇔ sondieren  
-<?> σημαίνω(sēmaínō) sema:sign/[[mano]] <?> σχῆμα (skhêma, “form, shape”)  
-<?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 (stibna, “voice”) στόμα (stóma, “mouth”) > stumm!  
+<?> σημαίνω(sēmaínō) sema:sign/[mano](mano) <?> σχῆμα (skhêma, “form, shape”)  
+<?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 (stibna, “voice”) στόμα (stóma, “mouth”) Stephane phone > stumm!  

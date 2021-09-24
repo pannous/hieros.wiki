@@ -1,0 +1,68 @@
+𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ gunû ⇔ 𒋗 šu 𒀼  
+
+Gunification = add gunu to sign to modify/intensify/derive meaning:  
+
+𒅆 IGI Auge eye  
+𒅊 IGI{GUNU} be bright, shine, see  
+
+Sign | Root | Base | meaning  
+-|-|-|-  
+𒀕	|	AB GUNU|𒀊| /unug/ [[Nagar]] 𒀔 «The [[City]]» eg 𒌷𒀕 Uruk 𒀕𒆠  
+𒀌	|	AB × DUN3 GUNU|[[𒀊]] [[𒂅]]  
+𒀐	|	AB × IGI GUNU|𒀊  𒅆  
+𒀆	|	A × LAGAR GUNU|[[𒀀]] [[𒇬]]  
+𒁌	|	BI × IGI GUNU|[[𒁉]][[𒁊]]  
+𒁸|	DIN KASKAL U-GUNU DISH|𒁷𒆜𒆦𒌋𒁹|  
+𒁼	|	DU GUNU | [[𒁺]]|source : root  
+𒂆	|	DUN3 GUNU | [[𒂅]] | [[Don]] (prince)  
+𒂇	|	DUN3 GUNU GUNU | [[𒂆]] | 1.crown 2.shekel?  
+𒂧	|	EZEN × DUN3 GUNU  |𒂡𒂆  
+𒂨	|	EZEN × DUN3 GUNU GUNU |𒂡 𒂇  
+𒂪	|	EZEN × HA GUNU  |𒂡𒄫  
+𒂫	|	EZEN × IGI GUNU  |𒂡  
+𒂶	|	GA GUNU | [[𒂵]]| [[𒃼]] GAR carry  𒈦𒄘[[𒃼]] Tiger? 𒂵𒃲  
+𒃖	|	GA2 × IGI GUNU|[[𒂷]][[𒅆]] Gesehen?  
+𒄉	|	GIR2 GUNU|[[𒄈]]|GirSu𓊖 KIŠI17𓊖 AD5 𒌑𒄉  
+𒄚	|	GU2 × KAK × IGI GUNU|𒄘|Gurgel…?  
+𒄝	|	GU2 GUNU|[[𒄘]]|Gurgel  
+𒄾	|	HUL/LIK GUNU | [[𒌨]]? | hull:cover  
+𒄫	|	HA GUNU | [[𒄩]] | KIR 𒄫 [[cry]] 2. generate a lot  
+𒅊	|	IGI GUNU | [[𒅆]] | be bright  
+𒅊	|	IGI GUNU = SIG7 | [[𒅆]] | see,sehen,𐍃𐌰𐌹𐍈𐌰𐌽 ⇔ 𒋜  
+𒆖	|	KAK × IGI GUNU|𒆕|  
+𒆱	|	KUL GUNU |[[𒆰]]|  
+𒇋	|	LAGAB × IGI GUNU| [[𒆸]]𒅊𒅆  
+𒇯	|	LAGAR GUNU| [[𒇬]]|𒇰  
+[[𒈢]]	|	MA GUNU |[[𒈠]]| alma, mer, μῆλον mêlon, mazana : apple  
+𒈯	|	MUG GUNU | 𒈮| MUNSUB ⇔ [[monk]]  zadim; za-dim2 [128x] stone-cutter; bow-maker  
+𒈽	|	MUSH3 GUNU | [[𒄷]]|| 𓅓 [[Musen]] big bird  
+𒉲	|	NUNUZ AB2 × IGI GUNU |𒉭𒀖𒅊  
+𒋍	|	SHIM × IGI GUNU |Soma(⋍beer) 𒋆𒅊 ⇔ 𒋋  
+𒋜	|	SI GUNU| [[𒋛]] | see,sehen,𐍃𐌰𐌹𐍈𐌰𐌽 ⇔ 𒅊  
+𒎖	|	SAG × IGI GUNU | [[𒊕]][[𒊔]]𒅆|seh?  
+𒊨	| SAG gunû | [[𒊕]][[𒊔]] | sag: DUL3 𒊨 tell,  KUŠ2	𒊨 quoth SUMUR	𒊨 summon SUR2  
+𒋯	|	TA GUNU |[[𒋫]][[𒋖]]|  
+𒋽	|	TE GUNU |[[𒋼]]  
+𒌘	|	UD × U PLUS U PLUS U GUNU  
+𒌙	|	UD GUNU | [[𒌓]] | Mond=>Middle moon murub?  
+𒌧	|	UN GUNU | [[𒌦]] | ane,on,one,me  
+
+Hypothisis: Ablaut?  
+
+Hypothisis: causative 𒋗 šu ?  
+𒅆 IGI Auge eye  
+𒅊 IGI{GUNU} be bright, shine, see  
+
+Hypothisis: Softening ?  
+𒊭 ša < tha < 𒋗 šu + TA 𒋫  
+
+Hypothisis: add round 'R' sound? gunûr grunû ?  
+KIR 𒄫 cry <= [[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]  
+𒅊 IGI-gunû = AGAR4 green (eye) [[𒅆]][[𒆦]]  
+[[𒁺]]𒆦 => 𒁼  Saat => source  
+
+for R Hypothisis see -[[er]] -ier verb suffix  
+
+𒆦 ≠ 𒀾  
+𒀾 AŠ₂ AŠ2 ASH₂ ASH2  
+𒀾 > 𒐺 ᵛáš : wish  

@@ -1,0 +1,6 @@
+# quod  
+
+what which ⇔ [[genitive]] / possessive marker [[que]]  
+
+𒆤 KE4 -[[que]] < [[quod]]  
+𒆤 kid > [[𒆧]]𒆠𒆤 Kiš-ke4 of Kish  

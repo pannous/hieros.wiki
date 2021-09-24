@@ -1,4 +1,6 @@
-See [[Getae]]  
+[[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Kurd) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
+
+See [Getae](Getae) [[Gothic]]  [[𒍑]]  
 
 Experts of proto-indo-european say that the word GOD comes from gush  
 

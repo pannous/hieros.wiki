@@ -1,5 +1,5 @@
-Wandering loanword = Wanderwort ~
-Cultural trade word = Kulturwort
+Wandering loanword = Wanderwort ⋍  
+Cultural trade word = Kulturwort  
 
 http://en.wikipedia.org/wiki/Wanderwort, 18 Febr. 2007:  
 
@@ -12,36 +12,70 @@ In fact most known ancient Wanderwords have a representative in the Egyptian lan
 
 some prominent examples are:  
 
+𓊅 Burg πύργος púrgos बुर्ज burj бӏов bʿow ܒܘܪܓܐ‎ burgāʾ برج‎ burg بُرْج‎ burj ბურჯი burǯi  બુરજ buraj  برج‎ birc ⇔  দুর্গ durg tower  
+[[𓊅]] Burg պուրճ purč պուրջ purǰ бүрҹ / bürc / بۆرج‎ buokšts  
+
 𓎛 𓆰 𓈖 𓏌 𓏲 𓈗 𓈘 	canal	 ➙  канал الق.  
-𓎛 [[𓆰]] 𓈖 canna (“cane, reed”), κάννα “reed”, Akkadian 𒄀 (qanû, “reed”), Sumerian 𒄀𒈾 (gi.na)  
-𓎛 [[𓆰]] 𓈖 canna (“cane, plant”) 𒌑 šammu <?> 𒉌 šaman oil  
-𓎛 [[𓆰]] 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir  
-𓇋 [[𓆛]] 𓈖 𓋴 𓏏 ᵛanisette [anise](https://en.wiktionary.org/wiki/anise#Translations) vs :  
-𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 incense ⋍ inSenther 薫香 くんこう kunkō խունկ xunk 香 xiāng <> Ginger 姜 jiāng  
+𓎛 [𓆰](𓆰) 𓈖 canna (“cane, reed”), κάννα “reed”, Akkadian [[𒄀]] (qanû, “reed”), Sumerian 𒄀𒈾 (gi.na)  
+𓎛 [𓆰](𓆰) 𓈖 canna (“cane, plant”) 𒌑 šammu <?> 𒉌 šaman oil  
+𓎛 [𓆰](𓆰) 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir  
+
+𓐍 𓈖 𓂋 𓇋 𓍕 𓅪|| criminal , prisoner|Gauner գողանալ ɡɔʁɑnɑl ganove +++  
+𓐍 𓃀 𓈖 𓏏 𓏮 𓀀||criminal| εγκληματικός εcrimãticos < εcribnãticos  
+𓃀 𓈖 𓏏 𓏮 𓀀||criminal|bandit  
+
+𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר‎ santér 𒅾 sum چەناگە‎ çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
+
+
+𓉐𓂋𓏏𓏯𓌾𓏥 fruit פירות‎ peyrót פְּרִי‎ pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
+
+𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ jord [[Geo]]rd [[Kur]]t court ground (h)[[acre]]  
+
+corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥  
+
+𓊨 qursi 𒄑[[𒄖]]𒍝 GU.ZA kussī chaise כורסיא‎ kursəyā कुर्सी kursī كرسي καρέκλα karékla **chair**  
+𓎛 𓊨 𓏏 𓆱  cadira / [[kur]][seat](sit) θᾶκος sthâkos [sit](sit)[[al]]  Stuhl стол  
+
+[[𒁼]] source : 𓍯𓄿𓃀𓆰 ⲣⲉⲧⲛⲟⲩⲛⲓ : root 𓂋𓂧𓇟𓏤 shoot (of tree) 𓇜 raise ⇔ 𓂸𓏏𓏯 ?  
+
+𒂵𒈬𒉡 kamūnu **cumin** Hungarian, caraway seeds are called köménymag, keménymag  
+
+
+𓇋 [𓆛](𓆛) 𓈖 𓋴 𓏏 ᵛanisette [anise](https://en.wiktionary.org/wiki/anise#Translations) vs :  
+𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 incense ⋍ inSenther 薫香 くんこう kunkō խունկ xunk 香 xiāng ⇔ Ginger 姜 jiāng  
 𓇔 𓌽 [sugar](https://en.wiktionary.org/wiki/sugar#Translations) (su'ger: Süd-Gerste = southern barley/grains)  
-𓇓 𓇗 sesame σησάμη שושמא‎ šūššmā שומשומא‎ šumššumā  Akkadian 𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ 👍  “oil plant” compound of 𒉌 (/šaman/, “oil”) and 𒌑 (/šammu/, “plant”). ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  🌣 ☼ Samas=Sun  
-[[𓐍]]𓐍 [kara](𓐍) char-coal-gray/black ⇔  
+𓇓 𓇗 sesame σησάμη שושמא‎ šūššmā שומשומא‎ šumššumā  
+𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ 👍  “oil plant” compound of 𒉌 (/šaman/, “oil”) and 𒌑 (/šammu/, “plant”). ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  🌣 ☼ Samas=Sun  
+[𓐍](𓐍)𓐍 [kara](𓐍) char-coal-gray/black ⇔  
 𓐍 [karon](𓐍) 𓎡𓄿𓅱 gray-green  
-[[𓅬]] Ganter 𓋴𓏠𓈖𓅭 Gans Ganza Gwaz goose …
-[[𓄛]][[𓄜]] deer [[der]] θηρίον/Tier/deer/δέρμα/derma/עוֹר/тиреtire/leather  
+𓎛 𓊨 𓏏 𓆱 Kurseat [[chair]]  
+[𓅬](𓅬) Ganter 𓋴𓏠𓈖𓅭 Gans Ganza Gwaz goose …  
+[𓄛](𓄛)[𓄜](𓄜) deer [der](der) θηρίον/Tier/deer/δέρμα/derma/עוֹר/тиреtire/leather  
 
 𓇋 𓃀 𓎛 𓄑 𓏤 ivory   𓇋:i 𓃀:bv 𓎛:hair 𓏤:y ibhairy⋍ivory  
-𓍋 𓃀 𓅱 𓌟 ivory  𓍋:e… 𓃀:bv 𓅱:wr [[𓌟]]:?
-𓋴 𓃀 𓂧 𓈒 𓏥 [[schwarz]] سَوْدَاء‎ sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd  
+𓍋 𓃀 𓅱 𓌟 ivory  𓍋:e… 𓃀:bv 𓅱:wr [𓌟](𓌟):?  
+𓋴 𓃀 𓂧 𓈒 𓏥 [schwarz](schwarz) سَوْدَاء‎ sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd  
+𓋴[[𓐠]]𓄿𓉔𓅱𓏏 serpentine!  
 𓆓 𓈖 𓏏 dent / [zahn](https://en.wiktionary.org/wiki/tooth#Translations) Nager nga.chǐ[n] (tooth)  
 𓎼 𓎛 𓋴 𓃲 gazelle ⇔ gracil = غ ز ل‎ ḡ-z-l  
 𓋴 𓂋 𓏮 𓃱 giraffe ( 𓋴 as soft Γ gamma like in 'gym' 'giro italia' … )  
-[[𓃭]] lion ⲗⲉⲱⲛ Löwen Löwe лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث‎ layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
+[𓃭](𓃭) lion ⲗⲉⲱⲛ Löwen Löwe лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث‎ layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
 𓆙 sNake 𓈖 𓇋 𓎡 𓆙 नाग nāga נחש‎ nâħâš nake/nyóka/…@ BANTU!  
 𓆙 Natter 𓈖 𓂝 𓅱 𓆙 Nun@Arab < 蟒 mǎng > могой  งู ŋuu nau*⇔mar@sumer  
-[[𓈟]][[𓏏]]𓁐 لِيدِي‎ lēdī lady лейди lejdi λαίδη laídi?  
+[𓈟](𓈟)[𓏏](𓏏)𓁐 لِيدِي‎ lēdī lady лейди lejdi λαίδη laídi?  
 𓋴 𓐟 𓄿 𓇋 𓂋 𓌗 𓀜||need|ضرورت‎ zarurat@PERs צורך \ צֹרֶךְ‎ tsórekh ضَرُورَة‎ ḍarūra@AR darben bedürfen tarve@FIN  
 
 𓏉  
 
-Other wanderworts not attested in Egyptian: ? 
+Other wanderworts not attested in Egyptian: ?  
 𓌳𓍿𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  
- 
+
+[[𒆠]]𒍇 •Türgang /takkannu, dakkannu, dukkannu/ dais/shop  דּוּכָּנָא‎ dukkānā “dais” ཚོང་ཁང tshong khang  
+𒆠𒍇 Tüchtigkeit **Tech** (business) туька tykə  
+𒆠𒍇 shop: دُكَّان‎ dukkān dükan دکان‎ dokân дюкя́н djukján  দোকান (dükan)  दुकान dukān туька tüka ду̀ћа̄н dùćān Tuktuk  
+𒆠𒍇 = 𓍿 𓅱 𓊍  ⇔ 𓏏 𓈖 𓅷 𓊎 𓏏 𓏤  
+
+
 
 "One of the characteristics of these  
 modern wandering words is that we can observe them rapidly spreading  
@@ -53,28 +87,33 @@ have no sound-laws to guide us."
 Later products, Wanderworts after the pharaos  
 ginger  
 cumin  
+soap  
+meter (maß)  
 green tea (not yet)  
 
+mine 𐎎𐎐 mn μνᾶ mina مَنْجَم‎ manjam  
 
 An alternative denomination for these kinds of words is  
 internationalisms, although some prefer to reserve the latter term for  
 technical innovations from the 19 th and 20 th century only, such as  
 telephone, automobile and computer.  
 
-Suggested measurements:
+Suggested measurements:  
 
 Wanderworthyness shall be a weighted sum of these sub-heuristics:  
 
-Percentage of main word usage **near identical** (inter)regionally to one [[superroot]]  
-Percentage of main word usage **simmilar** (inter)regionally to one [[superroot]]  
-Percentage of main word usage **traceable** (inter)regionally to one [[superroot]]  
-Percentage of secondary word usage **near identical** (inter)regionally to one [[superroot]]  
-Percentage of secondary word usage **simmilar** (inter)regionally to one [[superroot]]  
-Percentage of secondary word usage **traceable** (inter)regionally to one [[superroot]]  
-Percentage of related words **near identical** (inter)regionally to one [[superroot]]  
-Percentage of related words usage **simmilar** (inter)regionally to one [[superroot]]  
-Percentage of related words usage **traceable** (inter)regionally to one [[superroot]]  
+Percentage of main word usage **near identical** (inter)regionally to one [superroot](superroot)  
+Percentage of main word usage **simmilar** (inter)regionally to one [superroot](superroot)  
+Percentage of main word usage **traceable** (inter)regionally to one [superroot](superroot)  
+Percentage of secondary word usage **near identical** (inter)regionally to one [superroot](superroot)  
+Percentage of secondary word usage **simmilar** (inter)regionally to one [superroot](superroot)  
+Percentage of secondary word usage **traceable** (inter)regionally to one [superroot](superroot)  
+Percentage of related words **near identical** (inter)regionally to one [superroot](superroot)  
+Percentage of related words usage **simmilar** (inter)regionally to one [superroot](superroot)  
+Percentage of related words usage **traceable** (inter)regionally to one [superroot](superroot)  
 
-Because of increased [[leeway]] to last categories should be weighted lowly and/or treated carefully.
+Because of increased [leeway](leeway) to last categories should be weighted lowly and/or treated carefully.  
 
-pod(leg)<>boot<>foot
+pod(leg)⇔boot⇔foot  
+
+want უნდა	undɑ  

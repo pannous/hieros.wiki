@@ -1,47 +1,64 @@
 NUMBERS  
 
+![](https://upload.wikimedia.org/wikipedia/commons/b/bc/Coud%C3%A9e-turin.jpg)  
+Coudée-turin Lineal (ruler)  
+
+العداد [[il]]adad [[total]] 𓏏𓏏𓏝 = number#  [[reverse]]  
+
+𓏏 𓈖 𓏌 𓅱 𓏛 𓏥	(pl.) number    tantamount tenure?  
+
 [𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
-[𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count, [com](con)pute[𓅯](𓅯)  
+[𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count, [com](CON)pute[𓅯](𓅯)  
 
 [𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱)  Numero = lumero @ Aragonese  
 [𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Numbirds နံပါတ် nampat  
-[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شماره‎ šomâre 数目 shùmù szám ∑ [sum](con) संख्या saṃkhyā сан san  
-[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شنبه‎ šambe december  
+[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شماره‎ šomâre 数目 shùmù szám ∑ [sum](CON) संख्या saṃkhyā сан san  
+[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شنبه‎ [šambe](sambet) december  
 [𓍿](𓍿)[𓈖](𓈖) Zahl թիւ Teil tʿiw  
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < ha.safár סָפַר‎ < 𐎒𐎔𐎗 spr  ++++ ⇔ Ziffer spare super sprech …? <<<  
 
+sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎  
 sumber⇔number  
 sumero⇔numero  
 
-[[𓋹]] संख्या saṅkhyā अंक aṅk = $#  
+[𓋹](𓋹) संख्या saṅkhyā अंक aṅk = $#  
 
-[𓆎](𓆎) [𓅓](𓅓) [𓏜](𓏜) ∑ **[[com]]pute** : total up, amount to, complete, put an end to, pay (to), profit, duty  
+[𓆎](𓆎) [𓅓](𓅓) [𓏜](𓏜) ∑ **[com](com)pute** : total up, amount to, complete, put an end to, pay (to), profit, duty  
 ∑ compute, comme, kommt zu ... macht Zusam[men](Menge), Summe, count, compter ⇔ censor  
-[[𓎸]] common Kommun Khnum (unite)  
+[𓎸](𓎸) common Kommun Khnum (unite)  
 
-𓊃𓊪[[𓊗]] ⇔ [compute](Numbers) > count  
-𓊃𓊪𓊗 simpel<temp πτωμα ptoma (time) symptom [[sambet]] [[7]] septime [[10]]?  
+compute ⇔ [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic)  حَاسُوب‎ ḥāsūb חָשַׁב հաշիւ ha.[saper](savoir) 数 shu ⇔  
 
+𓊃𓊪[𓊗](𓊗) ⇔ [compute](Numbers) > count 计算 jìsuàn  
+𓊃𓊪[𓊗](𓊗) ⇔ 𓎛 𓋴𓃀𓐎 okubala,kubara 𓁹.𓐎𓏛  
+𓊃𓊪𓊗 simpel<temp πτωμα ptoma (time) symptom [sambet](sambet) [7](7) septime [10](10)?  
 
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history, they seem to be similar to familiar European roots:  
 
-0 none [𓂜](𓂜)𓈖  nile nulla  
-1 wa'  [[𓅱]][[𓂝]]  
-2 tvi [[𓍘]][[𓇋]] = 𓏮 ⋍ [[𓈇]] = tawi  
-3 cird [𓐍](𓐍)[[𓏏]] thirdh 𐎘𐎍𐎘 shams  
-4 ƒeaThDur  [[𓇋]][[𓆑]][[𓂧]] ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [[𓊖]]𓏴  
-5 phntiu? [[𓏆]][[𓈖]][[𓏏]] qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab   𓎼𓈖𓄡𓏏𓇼  
-6 sis	[[𓋴]][[𓇋]][[𓋴]] 			greek:shexa		cooyg@[[coptic]]   šeššet@Akkad  seta@Arab  
-7 sevHwn [[𓋴]][[𓆑]][[𓎛]][[𓅱]]	 	greek:sebta?	七 qība seba@Arab  ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥  sephthen: sebt/cept 𓁶  
-8 ach.many [[𓎛]][[𓏠]][[𓈖]][[𓅱]] < восьмой ⋍ bosmony  八丷♉𓃾𐂍	  'samānā@Akkad  
-9 Poseidonon? [[𓊪]][[𓋴]][[𓆓]] #psD(w) pseudo-9 𓇸𓌳𓈖𓈗 noon/new/nau/neun  
-10 µTen 𓎆 #mDν ⲘⲦⲈ@copt	umpteen=1x10  tent 𓎆 ი dent [𓏏](𓏏) ten [𒌋](Akkadian) "DON" dah@persi ma.dan მეათე  
-20 µTwenty! 𓎆𓎆 #md[w](wn)tj 2*10 30maabe 40qvame? 50djjw 60sisin 70sevhjn 80 8mene 90 psdjw  
-100 cent ϢⲎⲦ #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[[𓊃]]𓊪𓅮!!  
-1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱   Ϣⲟ@Coptic  
-
+[[𓂋]] part fraction remainder 𓂋 𓏠 𓈖 𓂢 𓈇 [[side]], [[half]] [[𓐛]]  
+[[0]] none [𓂜](𓂜)𓈖  nile nulla 𓄤𓈖𓆑𓂋 normal null  
+1 wa'  [𓅱](𓅱)[𓂝](𓂝) uno [[𓏤]] ⲟⲩⲁ uoaⁿ ⇔ [[ego]]ⁿ [[ⲟ]] [[ⲩ]][[ⲁ]] first  
+2 tvi [𓍘](𓍘)[𓇋](𓇋) = 𓏮 ⋍ [𓈇](𓈇) = tawin [[𓌢]] twinᵗʳ ⲥⲛⲁⲩ shnai zwei  
+3 cird [𓐍](𓐍)[𓏏](𓏏) ⲅϯ thirdh 𐎘𐎍𐎘 shams ϣⲟⲙⲛ̄ⲧ 山𓈉 some/amount  
+4 ƒeaThDur  [𓇋](𓇋)[𓆑](𓆑)[𓂧](𓂧) ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [𓊖](𓊖)𓏴  
+5 phntiu? [𓏆](𓏆)[𓈖](𓈖)[𓏏](𓏏) qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab [[ϯ]]ⲟⲩ  𓎼𓈖𓄡𓏏𓇼  
+6 sis	[𓋴](𓋴)[𓇋](𓇋)[𓋴](𓋴) ⲥⲟ[[ⲉ]]	ⲥⲟⲟ[[ⲩ]] cooyg@[coptic](coptic)		greek:shexa	   šeššet@Akkad  seta@Arab  
+7 sevHwn [𓋴](𓋴)[𓆑](𓆑)[𓎛](𓎛)[𓅱](𓅱)	 ϣⲁϣϥⲉ svᵗšve 	greek:sebta?	七 qība seba@Arab  ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥  sephthen: sebt/cept 𓁶  
+8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة‎ ṯamāniya ṯ⋍f! 'samānā@Akkad  
+9 Poseidonon? [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓) #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
+10 µTen [[ⲓ]] 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 ⲙⲏⲧ 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent [𓏏](𓏏) ten [𒌋](Akkadian) "DON" dah@persi ma.dan მეათე 1/10  
+20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
+60 sisin ⲥ[[ⲉ]] ⲝ  
+70 sevhjn ϣϥⲉ 80 8mene 90 psdjw ^  
+100 cent ϢⲎⲦ #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
+1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱 Ϣⲟ@Coptic ⇔ sun?  
+10,000  𓆓𓃀𓂝𓂭  Dba ⲧⲃⲁ (tba) ⇔ [[top]] Tauᵇsend  
+1,000,000 ϩⲁϩ hah hoch 𓎛𓄿[[𓁨]] [Ḥ3](https://en.wikipedia.org/wiki/Ha_(mythology))  "many" million ⇔ milan 𓀠 [Ḥeḥ](https://en.wikipedia.org/w/index.php?title=Hauhet)  
+![](https://de.wikipedia.org/w/extensions/wikihiero/img/hiero_R12.png?03a57)  
 
 0 none [𓂜](𓂜)𓈖  
 0 null nile 𓂜[𓈖](𓈖)  
+0 normal null 𓄤𓈖𓆑𓂋 never nirvana  
 0 nula nile 𓂜[𓈖](𓈖) => semitic la ¬  
 0 [𓅓](𓅓) manu@celtic 𓂜 empty hand  
 0 𓅓𓐍 mnacht = nought,nix, new-moon  
@@ -64,16 +81,16 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 1 whone  𓅱𓂝  
 1 phoone   𓌡		T21 [har]poon  1 𓌠 bone [𓄹](𓄹) vs 𓌟  2  
 1 protho 𓇋 փետուր pʿetur  
-1 first בראשית  𓇋 = رِيش‎ rīš ⇔ rise, 𐇒[[𓁶]]  
+1 first בראשית  𓇋 = رِيش‎ rīš ⇔ rise, 𐇒[𓁶](𓁶)  
 1 first 𓇋 перо́  پر‎ par пъ́рви pǎ́rvi birinci@Turk ...  
 1 pirmā 𓇋𓀁  पर्ण parṇá  
 1 fither 𓇋  
-1 first  išten@Akkad ersten vs fist 𓂬  
+1 first  išten@Akkad ersten vs fist 𓂬  
 1 first 𓌡 pierce  
-1 ቀዳማይ ḳädamay 𓏌𓎡𓀀 (I,ego,adam-I,pirmā, moi[[𓀁]]) vs kedd=2 𓎡𓀀 (second cut, yougo 𓎡)  
+1 ቀዳማይ ḳädamay 𓏌𓎡𓀀 (I,ego,adam-I,pirmā, moi[𓀁](𓀁)) vs kedd=2 𓎡𓀀 (second cut, yougo 𓎡)  
 1 einz < ünc  
 1 𓏌𓎡𓀀 ikinsi Ik/wir 𓇋𓀀 birinci (first-one) vs !!  
-2  𓎡𓀀 ikinci  youg 𓎡𓀀 kaksi  [[𓀀]]⋍[[sir]]/Sie/sensai second-one  
+2  𓎡𓀀 ikinci  youg 𓎡𓀀 kaksi  [𓀀](𓀀)⋍[sir](sir)/Sie/sensai second-one  
 2 ★cecünci ⋍ second  
 2 tawi 𓈇 two lands  
 2 ta'owm = twin  
@@ -81,9 +98,10 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2 tei/tou 𓏮 = 𓏏  
 2 toe  𓃅  (toe=Zeh!)  
 2 toe  𓌟 T19 toe,two,thun  𓌟  
-2 ta 𓌟 = 𓏏𓂝  
+2 ta 𓌟 = 𓏏𓂝  to/te (𓂝Orm/𓂝Elle)  
+2 ti 𓌟     𓈎 𓋴 𓌟 кость kostĭ (bone binary)  
 2 𓈙𓈖𓅱𓇋 sνnui ⋍ zwein  ⇔ twin  
-2 𓈙𓈖𓅱𓇋 snuni šina@Akkat  eth'nen@Arab  
+2 𓈙𓈖𓅱𓇋 snuni šina@Akkat  eth'nen@Arab  
 2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT cn snw/ßwn@EGY son Sohn çun@Albany zwon kin(D) չin ɕin च𐋆  
 2 tzwein	𓊃 	同 tong2 vs min/men 门門  
 2 duo 𓏮 	多 duō duan 𓌢 down = two  
@@ -96,10 +114,10 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2 šphēr⋍zweier 	2er 𓏮𓏌𓏛 ϣⲫⲏⲣ/ϣⲃⲏⲣ šphēr sõber sepra[n] sfer.on (friend…) ⇔ 2st=dost 2er seura care cara kaaro ընկեր ənker  
 2 swo 𓏮𓏌𓏛 सुहृद suhṛda सखि sakhi second (friend) साथी sāthī zweiter 𓏮𓏌𓏛 ϣⲫⲏⲣ > zweier 2er  
 2	twya 亚   ? 丫yā:fork  
-2 tawi 𓈇𓈃 dawlant(AR)=state tián 田 vs län.[[DER|𓇾]]  
+2 tawi 𓈇𓈃 dawlant(AR)=state tián 田 vs län.[DER|𓇾](DER|𓇾)  
 2 men 𒋰𒈫 MIN 门 門 mén zusammen [𓊃](𓊃)  𒋰dab double  
 2 nier 𐦊 2✕2@Sin > ńila  𐦊𐦊 4/0  
-2 zwei 𓊃 dzwo  𓊃 𓎡 𓂋 𓆭 ⋍= decor/zier/יטר‎[[ע]]/ditcor  
+2 zwei 𓊃 dzwo  𓊃 𓎡 𓂋 𓆭 ⋍= decor/zier/יטר‎[ע](ע)/ditcor  
 2/½ dis 𓊃 sys ≠ syn ++  
 ½ demi 𓊃 semi ʤemi ≠ sym same ++ 𓄡≠𓏇 𓊃≠𓍿  
 3 𓏪 𓏥 𓏼 𓏨 S'men	-ismn -isn  some somne ☾☾☾ 三 sān  
@@ -109,7 +127,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 3'rd order cent=100 ⇔ 𓐍kreis:pi[𓂸] 3.14 ⇔ [𓂸]  
 3 Samen [𓇡](𓇡) 三 AS/'EŠ' 𒀼 '3' 𒐁 ≠ 𒌍 30 𒑋 𒐗 vs 7,8  
 3 Saat 𓇡 säh se  
-3 tala'ta@Arab taraita 3 šalaš@Akkad   TH-L-TH 𐎘𐎍𐎘  
+3 tala'ta@Arab taraita 3 šalaš@Akkad   TH-L-TH 𐎘𐎍𐎘  
 3 terra'san 𓈉 shan 山 shān Ξ ξan san 三 sān vs Σan  shankura[𓈉](𓈉)  
 3 tra   𓈓 			N33a  𓈓 3 DRA  
 3 ter 𓇡 vs ger		ganter𓇡,mutter,bruder ⇔ samen 'EŠ' 𒀼 '3' 𒐁 ≠ 𒌍 30 𒑋 𒐗  
@@ -132,49 +150,53 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 5 ⲡⲓⲉ  
 5 phnt	𓏅 𓏆𓈖𓏏	Pfund,front,pent,πέντε… 𓏺𓏺𓏺𓏺𓏺   Ⲧⲟⲩ ƒoyf  
 5 punch 𓏅 punsch panj  
-5 punch [[𓂬]] πυγμή pugmḗ pugno panj πέντ[[ε]] بونية‎ bonia  
+5 punch [𓂬](𓂬) πυγμή pugmḗ pugno panj πέντ[ε](ε) بونية‎ bonia  
 5 point 𓂧 𓇋 𓏏  [sic] 𓇼 χoit 𓂭 point 5th order pent planet phunfth 5 五 wǔ 	PAN-theon 𓇼 = 5 AN 𓇻  
-5 chanith 𓂧𓇋𓏏 #dwj ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 djw dqujen 5 ?  'HandKante'  
+5 chanith 𓂧𓇋𓏏 #dwj ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 djw dqujen 5 ?  'HandKante'  
 5 ⲧⲓⲟⲩ 'djw' ψyn?	fünf/pent  which 'd'? ƭ <<< Ⲧoɣ Ϯo  ⇔ pstuan𓇼  
-5 quīnque khamsa@Arab  
-5 [[ⲉ]] psi'on  
-6 sis	𓋴𓇋𓋴 			greek:shexa		ce/cooyg@copt   šeššet@Akkad  seta@Arab  
+5 quīnque khamsa@Arab  
+5 [ⲉ](ⲉ) psi'on  
+6 sis	𓋴𓇋𓋴 			greek:shexa		ce/cooyg@copt   šeššet@Akkad  seta@Arab  
 7 sevhen 𓋴𓆑𓎛𓅱	 	sephthen: sebt 𓁶 cept=stool=𓋴𓃀𓏏 greek:sebta?	七 qība seba@Arab  
 7 ßevHen 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 seven "sankt 7"?		 sebe@Akkad   ⇔ 𓋴𓆑𓐍sevHe:Kurzform  
 7 sphere:7stars?  𓋴𓃀𓄿𓇼𓇳 7?  saban=night@pers  𓋴𓃀𓃀 sebb=serve/school sevene ⇔ spine?  
 7 Toth s'Ibis 𓅞		Thoth=Thepth? 𓇼𓏮 5+2 = 6+1=si+en=7  1/7=𓊏S'Pn sieben,span  
 7 seitsemän साथ𓊃 Zusammen ⇔ semaine sambe  
-8 oshn 𓍵?				𓋴|𓋴? 	greek:oxta  
+7 sep 𓊏 𓊪 𓇹  šzep ϣⲟⲡ šop (1/7ᵗʰ)  
+8 oshn 𓍵?	𓋴|𓋴? 	greek:oxta  
 8 Ogdoad	𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓇋𓇋𓅱𓀭𓏪 	8 Gods vs En'Nead 9 Gods  
-8 oshamana #Hmnw ! 𓎛𓏠𓈖𓅱? 	Akkadian 'samānā shamanu tmanya  8-menno @ coptic  minor? vs  3 𓇡 Samen 'EŠ'𓐍𓂸𓏏 vs 7  
+8 oshamana #Hmnw ! 𓎛𓏠𓈖𓅱? 	Akkadian 'samānā shamanu tmanya  8-menno @ coptic  minor? vs  3 𓇡 Samen 'EŠ'𓐍𓂸𓏏 vs 7  
+8 Acha.many [[𓎛]]𓏠𓈖𓅱 𓎛⋍8  
 8 Has'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 𓃹𓏌𓊖 + 𓏠𓈖𓂝[𓊖]  Ḫmnw : Ashmunein الأشمونين‎‎ Ϣⲙⲟⲩⲛⲉⲓⲛ   ÀŠ (6) 𒐋+ MIN(2)𒋰𒈫 sASH  
 8 hast.emen  acht.iemen @PERS  
 8 kahdeksan 2-10  yhdeksän = 1-10  vs seitsemän साथ𓊃 = 7 + 1? ≠ 𓋴𓏠𓈖 8  
 9 kadesh=neu/neun: 𓇷𓏏𓀭𓏥 Ennead (9 gods) 𓇷𓈖 new moon  
 9 #psD(w) 𓊪𓋴𓆓 Poseidon? ψ coptic ⲮⲒⲤ fish = 𓈖 naun <=> neun … a strech, but *postulated* in [paper](http://www.academia.edu/16403755/Phoenician_origins_of_numerals)  
-9 #psD(w) 𓊪𓋴𓆓 phthiδ phthis𓆑snake ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra sHindra  𓊽𐤎  
+9 #psD(w) 𓊪𓋴𓆓 phthiδ phthis𓆑snake ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra sHindra  𓊽𐤎  
 9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu 9 Ennead(9-Gods greekƒ!) ⇔ pvasser: duan 2x5 𓇽 = 10 ? 𓇷 Anubis? ⇔  
 9 yhdeksän = 1-10  
-9 དགུ dgu ⵜⵥⴰ tisʿa = 10-1 ⋍ 𑁣 = 90 (nein-ten;) negen++ 九 kiú [[kur]] kilenc 10-1  
+9 དགུ dgu ⵜⵥⴰ tisʿa = 10-1 ⋍ 𑁣 = 90 (nein-ten;) negen++ 九 kiú [kur](kur) kilenc 10-1  
 10 𓎆 dash das dix تسعة‎ tisʿa = 10-1  
+10 Ashera [[𒀭]] yishi 一十  
 10 Shin ⵜ vs sir 𑀓 = 4 @Brahmi  
 10 tent 𓎆   2nd order  [𓏏](𓏏) ten @ sumer ("DON")  
 10 dent 𓎆 'zahn' Zehn vs Zehen dah@persi  ma.dan :  
 10 µTen 𓎆 #mDw vs #mDj  ⲘⲎⲦ / ⲘⲦⲈ @copt umpteen µ⋍1x10 khamsa*twin 5x2 decim 2x5 µtwon:  ⲘⲎⲦ⋍Ten backwards  
-10 µTen 𓎆 umpteen pathun பத்து [[the]] ten  
+10 µTen 𓎆 umpteen pathun பத்து [the](the) ten  
 20 µTwenty! 𓎆𓎆 #mdwtj ! 10*2 / 2*10 30maabe 40qvame? 50djjw 60sisin 70sevhjn 80 8mene 90 poseidón psdjw  
 100 cent 𓍢 #št #šnt shund' 𓊃 centipede=cenpod𓊃𓊪𓅮!!   ϢⲎⲦ = ShmHt ShHnT = cent  
 100 hund-taut 𓅱𓍢 100 𓃡𓍢 chien 100 犬 quǎn czien 𓌕 ⇦ ḫunt cent ṣādē 𐤑 ?    whun𓍢dreht/wound𓍢thread  
 1000 𓆼 xilia KILO 𓆼calla #kha 千 1.000 qiān 𓐍𓆼𓄿𓅱     kHazar@Armenian saHasra@Sanskrit   ! vs milia!  Ϣⲟ@Coptic  
 1000 (FRüh)Tow-Zehn 𓍢x𓎆=𓆼  (Tow-cien-tent-oan-nuacht 1111.0 vs 1001 nights)  
-1000 līmi @ Akkad  mille@Ro Lilie𓆼 ⇔ limes   (k?)alif@Arab,Beja xilili@GR lily=sosan. Susan Tausend viel wie Sand?  
+1000 līmi @ Akkad  mille@Ro Lilie𓆼 ⇔ limes   (k?)alif@Arab,Beja xilili@GR lily=sosan. Susan Tausend viel wie Sand?  
 10000 𓆓𓃀𓂝𓂭  Dba tba@copt Tva tau? egal  
-10000 ešer-līmi @ Akkad xiliami@Gr/Ro  exa-līmi   LTR!!  
-1000000 līm @ Akkad ⇔ MiLlioM   εκα-τομ-μύριο myrio millio million@Beja!  
+10000 ešer-līmi @ Akkad xiliami@Gr/Ro  exa-līmi   LTR!!  
+1000000 līm @ Akkad ⇔ MiLlioM   εκα-τομ-μύριο myrio millio million@Beja!  
 𐋠 	𐋡 	𐋢 	𐋣 	𐋤 	𐋥 	𐋦 	𐋧 	𐋨 	𐋩  
 
 There was and still is significant confusing weather counting should start with 0 or 1.  
-𓈒𓏸[𓆇](𓆇)𓇳 solo 0 vs 1 mono, single, lonely: being one vs having no-one  
+𓈒𓏸[𓆇](𓆇)𓇳 solo 🌤 0 vs 1 🌘mono, 🌕single, 🌒lonely: being one vs having no-one  
+Article: [[number-shift]]  
 
 
 Extra:  
@@ -234,6 +256,10 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 [𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
 [𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count  
 [𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) qwn.nu.un.ter / [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) nu.mw.ba ?  
+𓎛 𓋴 𓃀 𓏴 fracture, fraction, [Count](https://en.m.wiktionary.org/wiki/حسب#Arabic), recon, think, break down  
+𓎛 𓋴 𓃀 𓏴 > hisz(p) credit cost:  
+𓎛 𓋴 𓃀 𓏴 > χρέωση chréosi charge חיוב‎ khiuv  
+𓋴 𓃀 𓏴 sumptus 𓃀 𓋴 𓏴 price reversed  
 
 𒇻 𒈦 𒈧 goat ⇔ quat count / quadrat  
 𒈦 mas = more «+» MASH / maš [1452x] = interest  
@@ -253,10 +279,26 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 
 森 	もり 	mori  multi 𒀯  
 
+[أعد](https://en.m.wiktionary.org/wiki/أعد) [[ready]] hott count  
+
 Enigma :  
-რიცხვი (ricxvi) = number rīm⇔[[name]] رقِم‎ ragim regime ριθμό rhythm  
-$# tala tell tall tæl Teil צאָל‎ tsol Zoll Zahl тоо թիվ tʿiv թիւ tʿiw aantal عَدَد‎ ʿadad getal tala(k) luku лік lik liczba helu अंक ãka [[𓋹]]  
-מִסְפָּר‎ mispár 1 [[Ziffer]]  число́ (ru) n (čisló)  
+რიცხვი (ricxvi) = number rīm⇔[name](name) رقِم‎ ragim regime ριθμό rhythm  
+թվել  tʰəvɛl tala tell tall tæl Teil צאָל‎ tsol Zoll Zahl тоо թիվ tʿiv թիւ tʿiw aantal عَدَد‎ ʿadad getal tala(k) luku лік lik liczba helu अंक ãka [𓋹](𓋹)  
+מִסְפָּר‎ mispár 1 [Ziffer](Ziffer)  число́ (ru) n (čisló)  
 𓂋 αριθμός arithmós πλήθος plíthos poly Teil лік lik ellipse? αρι 𓂋 θμό ⇔ sum  
 
 𒍣𒈨𒌍 napišātum [☾☾☾](☾☾☾) 𒌍 šeššig 30 thirthyg dreißig|3☾ drei-si vs 60!!  
+
+
+1   ⲁ   ⲁϯ  erst  
+2   ⲃ   ⲃϯ  bit  
+3   ⲅ   ⲅϯ  ⲅird  
+4   ⲇ   ⲇϯ  teth  
+5   ⲉ   ⲉϯ  pent  
+6   ⲋ   ⲋϯ  sit  
+7   ⲍ   ⲍϯ  zept  
+8   ⲏ   ⲏϯ  huit  
+9   ⲑ   ⲑϯ  …  ⇔ ⲯⲓⲧⲉ [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓) #psD(w)  
+10      ⲓ   ⲓϯ  zaint  
+
+[𓇑](𓇑)[[𓇓]][[𓇔]] naTUR (uNa.Two.Ri) 1

@@ -4,20 +4,36 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 
 |	Person	| Sign	| Suffix 	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
-1st s. 		|[𓇋](𓇋)	|-ı͗ 	|[[𓏌]][[𓎡]][[𓍢]] urkwo, 𓍢𓇋 wı͗  |I,je,ich,ego,eghwo we,wo,[𓅱](𓅱),my,me,𒈨  
-2nd s.m. 	|[𓎡](𓎡)	|-qu 	|𓏏𓍢 tu 		|you / thou,tu,Du,thou⋍cou⋍zu𒍪  
-2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,thyn,Deine, 𒌆tu  
-3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|phe,phis,son,sein,su[𓍢](𓍢),𒋗su  
+1st s. 		|[𓇋](𓇋)	|-ı͗ 	|[𓏌](𓏌)[𓎡](𓎡)[𓍢](𓍢) urkwo, 𓍢𓇋 wı͗  |I,je,ich,[[ego]],•eghwo,we,wo,[𓅱](𓅱),my,me,𒈨  
+2nd s.m. 	|[𓎡](𓎡)	|-qu 	|𓏏𓍢 tu 		|you / thou,tu,Du,thou⋍cou⋍𓍿⋍[[𒍪]] zu [[𒅗]] ka [[𒆪]] ku [[𒆠]] kī  
+2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,ton,thyn,Deine, [[𒌆]]tu,  
+3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|who,phe,phis,son,sein,su[𓍢](𓍢),[[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
 3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si,𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
-1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏤𓏤𓏤 nu 		|nu[𓍢](𓍢),nous,uns,on,𒉡,𐎵Nu  
-2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine, …  
+1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏤𓏤𓏤 nu 		|nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu  
+2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine, [[𒆪]][[𒉡]] τιμή …  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
-Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤  
+The differend casi are related to [[numbers]] :  
+1. [[𒆪]] ek  
+2. [[𒌆]] tu  
+3. [[𒋗]] su/er … some  
 
-Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** or 𓈖𓈖  'anna' as directional **[An](Prepositions)**rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
+The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in  
+Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > [[ego]] Ick, Ich, wez (us,our)  
 
-Later ante was simplified to 'taii/tau ⋍ to :  
+In it's old reading 𓏌 nur > urn 𓏌 it reads as :  
+𓏌𓎡[[𓍢]] urnkwo > anaku 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ ʾānôḵî 我 ngo5 and Phoenician 𐤀𐤍𐤊‎ ʾnk 𐤀𐤍𐤊𐤉‎ ʾnky “I” 𓇋𓀀 𒁹𒆪 Ĩku  
+
+Astonishingly the second person is perfectly attested in [[Gothic]]: [𓎡](𓎡)𓏏𓍢 [[𐌾]]𐌿𐍄 ᵏyou two  
+
+The compound form 𓏏 𓅱 𓎡 Dich ⋍ تك tak combines t&k [𓏏](𓏏)&[𓎡](𓎡),  
+as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 ( Du Dein / Dir Dein / die Deinigen... )  
+
+Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤 (Straßen… children…) -𒉈𒉈 (seine…)  
+
+Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
+
+Later ante was simplified to 'taii/tau ⋍ to/de :  
 
 EG| |EN|note  
 --|-|-|--  
@@ -25,10 +41,13 @@ EG| |EN|note
 𓏏 𓄿 𓇋 𓇋 𓆑||(pos. adj.) his|TO svun (dessen)  
 𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou (Dich)  
 
+These forms also occur in arabic  
+
 The first person form is irregular with variants of  
 [𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,ich,eghwo,wogo, ĝu𒈬,ĝa𒂷,𐎀𐎐𐎋, an'ich, nik, nga 我 < ante.yo  QED!  
-𓅱[𓀀](𓀀) we wo 我 ma म moi,মই,mon,мань, man, мин min,mine,manch,mich,… 𐎀𐎐 ^^  
-𓅱[𓀀](𓀀) ami 𐤠𐤪𐤰 amu 𐊚𐊎𐊒 ẽmu 𐎀𐎐 AnI unë  እኔ (ʾəne) أَنَا‎ ʾanā æna אנא‎ inā ܐܢܐ‎ naya an-yo Ente.I [[ante]]-I [[AmBi]]  
+𓅱[𓀀](𓀀) own wo 我 we ma म moi,মই,mon,мань, man, мин min,mine,manch,mich,moi,ⲙⲙⲟ⳼ … 𐎀𐎐 ^^  
+𓅱[𓀀](𓀀) ami 𐤠𐤪𐤰 amu 𐊚𐊎𐊒 ẽmu 𐎀𐎐 AnI unë  እኔ (ʾəne) أَنَا‎ ʾanā æna אנא‎ inā ܐܢܐ‎ naya an-yo Ente.I [ante](ante)-I [AmBi](ambi)  
+𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ ⲙⲙⲟ⳼ (my)self ⇔ mono, mine, moi  
 
 Ente 𓅱 ĝuĝa𒈬𒂷 𓅱 𐊚𐊎𐊒 ẽmu 𓆂 niǎo 鸟 𓈖𓇋𓅱𓅦  !  
 
@@ -64,7 +83,7 @@ person|english|Mehri|EG|IE
 3rd sg. fem. 	|"she" 	 	|-(A)s  |𓋴|she  
 1st pl.		 |"we" 	|nḥah -an	|𓈖𓏪|nous uns  
 2nd pl. fem. 	|"you" 	|tān -kan	|𓍿𓏪|thine  
-3rd pl. fem. 	|"they" 	|sān -san|𓋴𓏪|them  
+3rd pl. fem. 	|"they" 	|sān -san|𓋴𓏪|them, seine  
 
 This paradigma has an astonishing alignment with the Egyptian pronouns, and with english / ‘European’ pronouns for that matter! It also reflects the t/c/k 𓏏𓍿𓎡 shift for 'thy'.  
 Mehri sounded foreign ‘barbaric’ to al-Hamdani, a well versed Arabic geographer -945 A.D, suggesting that it was not Northwest-Semitic.  
@@ -92,10 +111,10 @@ In the context of Maykop, the central new puzzle-piece in the formation of urban
 note the second person plural 𓏏𓎡𓈖𓏪 tkven, being the perfect intermediate between Egyptian 𓏏𓈖𓏪 and 𓎡𓈖𓏤𓏤𓏤.  
 
 Is it possible that Kartvelian languages belong to the same superfamily?  
-Through intense contact, people of different genetical and linguistic background can adopt not just loanwords and [[wanderwords]] but even grammatical features. We propose that PIE and Semitic were both heavily influenced by the pioneers of the copper revolution, with their early centers in Varna and Maykop, Caucasia.  
+Through intense contact, people of different genetical and linguistic background can adopt not just loanwords and [wanderwords](wanderwords) but even grammatical features. We propose that PIE and Semitic were both heavily influenced by the pioneers of the copper revolution, with their early centers in Varna and Maykop, Caucasia.  
 
 [𓏏](𓏏)[𓍿](𓍿) as th/c is forgivably cose to 'sh'  
-Also note the [pluralis maiestatis](https://en.wikipedia.org/wiki/Royal_we)​  
+Also note the [pluralis maiestatis](https://en.wikipedia.org/wiki/Royal_we)  
 We [𓅱](𓅱) 我  
 Dein 𓏏𓈖 𓍿[𓈖](𓈖) Shenǐ 你  
 
@@ -107,4 +126,10 @@ Oddity: compare Berber natta - هو  with 𓆑 φ pthn⋍s*n:  φίδιn python 
 
 𓏏 𓄿  der / dlar : reflexive 'that'  
 
-Next: [Interrogatives](Interrogatives) / [Reflexives](Reflexives)  
+Next: [Interrogatives](Question) / [Reflexives](Reflexives)  
+
+The second person has strong connections to "[Your](https://github.com/pannous/hieros/wiki/%F0%92%86%AA) [honor](https://en.wiktionary.org/wiki/honor#Translations) / my esteemed" ⇔ Timo deem τιμή  German 'Anerkennung' might preserve or reflect old forms as [[𒆪]][[𒉡]]  
+
+The transition between the slightly xenotic second person Du Tu Cu and French vous is perfectly captured in arabian  ظر which is transcribed as DHuu but pronounced more like vous.  
+
+𓆑 who/[[𒀀]][[𒉌]]/wen/wem/whose 𓊪𓍢 he/his … [[𓆑]] -sein [[𒋗]][[𒉡]] -šunu [[𒅆]][[𒈾]] -šina !  

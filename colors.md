@@ -1,24 +1,37 @@
 https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian  
 
-Rang/range = color  
-see rank/[[race]]  
+Herodotus on Ecbatana(currently overbuilt by modern Hamadân)  
+the first circle the battlements are ****white****,  
+of the second **black**,  
+of the third **crimson**,  
+of the fourth **blue**,  
+of the fifth **red** ... two last have their battlements  
+one of them overlaid with **silver**  
+and the other with **gold**  
 
-rəng reňk renk rengarenk 𐭫𐭭𐭢‎ (rang) রং (rông) رنگ‎ (rang)  
+Rang/range = color  
+see rank/[race](race)  
+
+rəng reňk renk rengarenk 𐭫𐭭𐭢‎ (Rang) রং (rông) رنگ‎ (Rang)  
 ... orange naranga tauranga ኣረንጓዴ (ʾarängʷade) = har'ranga=green ⇔ hari<sari<sahari<gari<kari>kaji...  
 
-වර්ණ (varṇa) <<  
-barba, barva, Farbe!!  
+වර්ණ (varṇa) << barba, barva, Farbe!!  
+𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue, colour, blue mineral ?|färbt  
+
 Many hieroglyphs are coloured, though the paint has worn off most stone inscriptions. Colors vary, but many glyphs are predominantly one colour or another, or a particular combination (such as red on the top and blue on the bottom). In some cases, two graphically similar glyphs may be distinguished solely by colour, though in other cases it's not known if the choice of colour had any meaning.  
 
 well attested color words:  
 
 𓍿 𓅓 𓋴 𓏞|kırmızı|red, ruddy, violet| kırmızı ⇔ Kirsch karmir karim chroma carnelian (skin/meat)  
 𓎡 𓄿 𓅱|carun|GREEN/GRÜN|grün ⋍ gwyrdd@cym ⋍ verd  
+𓎡 𓄿 𓅱|carun|GREEN/GRÜN| կանաչ  kanaçʰ  grün.ig @ Kanack/Karnack <<  
+
+[The Polychrome Hieroglyph Research Project](https://www.phrp.be/index.html)  
 
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
-𓐍 graun Green color chlora [[𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍]]  
-[[𓐍]] gray grau char kara  > color kala كحال‎ хура chrome  
-[[𓆎]] kharma chrome chemie 𓆏 nigra qerner שְׁחֹרָה‎ sh'khorá vs أَسْوَد‎ ʾaswad schwarz ash-[[white]]  
+𓐍 graun Green color chlora [𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍](𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
+[𓐍](𓐍) [[gray]] grau char kara  > color kala كحال‎ хура chrome  
+[𓆎](𓆎) kharma chrome chemie 𓆏 nigra qerner שְׁחֹרָה‎ sh'khorá vs أَسْوَد‎ ʾaswad schwarz ash-[white](white)  
 𓐍 grau ≠ chrome chroma carne(skin/meat) 黒 kuro 灰色 haiiro hēi  
 𓎡 carun Green  
 𓎟 calla 𓎡 chlor color (green)  
@@ -40,32 +53,41 @@ well attested color words:
 
 𓊪  pool 青 (ao) blau/green!  
 𓈙 azure wasser blue pool 𓈜 𓈛 vs 𓈙 schwatt  
+𓇯 ⲁⲩⲁⲛ airan blue(-green)  
+𓇯 ⲁⲩⲁⲛ azoren blau  
 𓆷 swamp schwatt 𓈙  
 𓈞𓈟 braune brühe Brunnen ? ⇔ blaun-braun  
 
-𓌈  𓏏 mwhite mweißel  
 𓎗 white #wD word writ weavt reeft mwoD mot@French  
 𓋑  wHUT white hat (#HDT)  
+𓌈 𓏏 mwhite mweißel  
 𓌉 white rute #HD  
+[[𓌈]] S-P-T / S-P-R  𓋴𓈙𓊪𓇳 سپید‎ sapêd/saphir 𓌉 ⇔ 𓋴 ṣafrāʾ ʾáṣfar red/yellow safran!  (صَفْرَاء/أصفر‎)  
+[[𓌌]] ⋍ 𓋴𓌈𓆓𓇳  
 
 𓅱 Huhn 🐤 huáng 黄黃焕  𓏲 🌔  
 𓄣 men 💛 moon 🌔 🍋 𓏠  
-𓇺 Iahn Janus jaune (yellow-silver) ⇔ argent  
+𓇺 Iahn Janus jaune (yellow-silver) > ⲁⲟⲩⲓⲛ (aouin)! ⇔ argent  
 𓇹 𓇺 🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold  
 𓇹 𓇺 🌔 zeleno Selen = moon (silent) żółty  
 🍋 lemon le moon (yellow color) vs  
+🌞 sarı шара šara ژېړ‎ žeṛ زرد‎ zard (>zeit?)  
+🍋 κίτρινος kítrinos = ξανθός xanthós(sic?) ?  
 🍋 lemon = harbor ⇔ almond (shape+color) ≠ 𓂋 red orange  
+𓍑 𓍒 Zund ⇔ jaune?  
 𓌀 𓌁 𓋾 giraffe cepter ⇨ yellow chryo  hexa vs 赤  
-𓆓 Djungelb jaune (yellow) 𓆑  
+𓆓 Djungelb 𓌌 jaune (yellow-white) 𓆑  
 𓄝 shot ⇔ scot?  (vs 𓄛𓄜 ??)  
 
-𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン [[charm]] 🔴⚫ Kirsch-Rot  
-𓂓 kar Körper-Rot [[𓆣]] 𓂓 καρκίνος 🦀  
-𓇳 [[red]] sun-rad 🔴  vs 🌞 Sára/sary@Turk,Ural,Sem > žǎlt > geld  
+𓍿𓅓𓋴𓏞 crimson kırmızı クリムゾン [charm](charm) 🔴⚫ 🌸Kirsch-Rot 🌹 rose  
+𓅟𓏏𓈉  desert 🏜 𓐕𓏏𓈉 dashred 𓂧𓈙𓂋𓏯 < desperate  𓋾𓅱𓏏𓃙𓏥 𓈉𓏏𓏤  
+𓂓 kar Körper-Rot [𓆣](𓆣) 𓂓 καρκίνος 🦀  
+𓇳 [red](red) sun-rad 🔴  vs 🌞 Sára/sary@Turk,Ural,Sem > žǎlt > geld  
 𓍃 Schlitten tan den = oxi ⋍ 赤 aka rot⇔not  
 𓂝 dan 丹 tan tain dar der(red)  
 𓂧 dar der(red) ^^  
 𓂧 'chir kir 🔴 🍎 vs 𓐍 kara/gry  
+𓇨 fRuit 🍎 𓍁𓂋𓏏  (faire-red)  
 𓃓 taurind (red) vs 𓄛𓄜?  
 𓆱 ast ⋍ 赤 aka®  
 𓆱 ast ⋍ ocker ocre  
@@ -73,9 +95,10 @@ well attested color words:
 𓎼 axe 🔺 𓎼 赤 aka® vs 𓆈 Echse (green?)  
 𓊃 kymson ⋍ crimson / zafran 𓋴 Red   𓎭𓎆𓎅?  
 𓋴 červen ⇔ KIR Red ⇔ 𓋴 Sofa Kissen  
-𓋴 ṣafrāʾ ʾáṣfar red/yellow safran!  
+𓋴 ṣafrāʾ ʾáṣfar red/yellow/[[white]] safran 𓋴𓈙𓊪𓇳!  
+𓊮 pyrot 𓏴𓏏𓊮 bright fire 𓍑 𓍒 🔥  
 𓏲 warqu = red/yellow safran  
-🍎 gourd  果 red karim kirsche kırmızı 𓍿𓅓𓋴𓏞 果水 guǒrshui  
+🍎 gourd 果 goured karim kirsche kırmızı 𓍿𓅓𓋴𓏞 果水 guǒrshui  
 💗 cared cardi coeur carne(skin/meat) kırmızı 𓍿𓅓𓋴𓏞 肉 ròu.de red ⇔ tan 卵  
 lolo le'lun লাল lal red vs lemon  
 𓂋 orange? ≠ mandel 🔸 ⇨ red  
@@ -108,7 +131,7 @@ lolo le'lun লাল lal red vs lemon
 𓐍𓋴 > kara > gray > cir 𓐍 > sahrā > siyah > schwarz أسود‎, سوداء‎ ʾaswad sawdāʾ Schwatt  
 𓐍𓋴 > kék = blue @ HUN  
 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥||lapis lazuli|caspic ore @ Caspian ⇔ azul azur أزرق 'azraq ⇔ iraq=green  
-𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|  
+𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|kaspit կապույտ kɑpujt "Caspian" casplu > blue  
 𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)|  al'bastru 𓃀 𓆓 𓂂 @Romanian  
 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue| iridescent ⇔ iris cyan? žìlas  
 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue, colour, blue mineral ?|iridescent 파리 푸른 pearl ⋍white ← mavi[t]  ???  
@@ -117,8 +140,8 @@ lolo le'lun লাল lal red vs lemon
 
 
 SuRa[𓇳](𓇳) Suri=yellow ⇔ sur:yellow-green sar:green azur:green-blue!  
-zař زهڕ gold  
-zeř ڕز gold  
+zař زهڕ gold  
+zeř ڕز gold  
 cyron 𐬰𐬀𐬭𐬀𐬦𐬌𐬌𐬀 (zarańiia-)  vs chrome chroma aroma  
 Sanskrit हिरण्य (hiraṇya)  
 𐎭𐎼𐎴𐎹 (daraniya) n gold  
@@ -130,7 +153,7 @@ gul.de 𓃾 calf
 Sonne 𓇳 Jaune (yellow)  
 kala = black color </> chlor  
 彩料cǎi.liào 彩色 sè  
-kúkku  black, dark  
+kúkku  black, dark  
 kaka 𓎡𓎡 khim khem kem com chemie dark  
 orangatan tain [Ton](https://de.wikipedia.org/wiki/Farbton) [Ton](https://de.wikipedia.org/wiki/Ton_(Bodenart)) 铜 tóng tin taint ton tan dan 丹 dān (red)𓆇 vs yolk 𓆇 yellow  
 𓃀𓈞𓄑||bronze brazzen brunnze|⇔ braun, rot, coppered  
@@ -154,7 +177,7 @@ bai.rang bölang “white” blank белый blanco bílá bílé
 lu luna helena leuko Leuchten  
 le-u-ko-nu-ka  
 𐀩 𐀄 𐀒 𐀝 𐀏  
-ιεπθόλπρα  
+ιεπθόλπρα  
 lefkonyha (levkos= white)  
 
 Schwan swan gwen = white  

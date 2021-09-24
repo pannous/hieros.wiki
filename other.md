@@ -1,0 +1,18 @@
+
+𓎡 𓏏 𓐍 𓏏 𓏛 𓀀 𓏥 others > 𓎡 𓏏 cetera [[etc]] ceteri 𓎡 𓇋 𓇋 > hetero > other …  
+
+𓐍 𓏏 𓆑||enemy|χθρός cetervi *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ'thù@Viet  𓐍𓏏𓆑  
+𓐍 𓏏 𓍔 𓄿 𓈉||(locality) Hatti  
+𓎡 𓆑 𓍘 𓅱 𓈉||(locality) Crete !|Koufonisi (island) ⇔ Phoenitia !  
+𓊤 𓇋 𓇋 𓀜 𓀏 enemy ⇔ opponent [[contra]]hent:  
+
+𓐍 𓏏 𓆑 𓁷 𓏤||in front of, in the presence of|κᾰτᾰ́  (against, towards, into … ) ⋍court  
+𓐍 𓏏 𓆑||(adv.) accordingly|καθό according съответно sǎotvetno соотве́тственно sootvétstvenno  
+
+𓎡 𓏏 𓆑  ?  
+𓎡 𓆑 𓏏  
+
+
+[𓍉](𓍉)  
+
+xeno  

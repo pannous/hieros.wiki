@@ -1,0 +1,28 @@
+[[𓂋]] [[𒊒]] [[𒌋]]  
+[[𓍯]] RHO rogue  
+[[𓏌]] urn  
+
+[[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
+
+phone|sign|meaning  
+--|------|--------  
+RA2		|  [[𒁺]] | raise  
+RA		|  [[𒊏]] | raw(up) bad/beat  
+RAB		|  [[𒊐]] | {clamp}  
+RAK		|  [[𒊩]] | Rock ♀  
+RE		|  [[𒊑]] | rest re à 𓂋  
+RI2		|  [[𒌷]] | uRise  
+RE2		|  [[𒌷]] | arise  
+RE6		|  [[𒁺]] | rise 𓂻 Ir < gir 𒁽  
+RE7		|  [[𒁻]] | rise  
+RI		|  [[𒊑]] | rip rib  
+RI8		|  [[𒈶]] | [[𒈲]]  
+RIB		|  [[𒆗]] | rabi:great  
+RID		|  [[𒈩]] | reed,read,write  
+RIG2		|  [[𒍮]] | rescue  
+RIM4		|  [[𒁽]] | run! rim @ [[road]]  
+RIN		|  [[𒆸]] | ring  
+RU		|  [[𒊒]] | round  
+RU6		|  [[𒂔]] | ruin EDEN  
+RU12		|  [[𒂗]] | Ruler/Rex/Regent  
+IR 		|  [[𒅕]] | arse [[𓂋]]  

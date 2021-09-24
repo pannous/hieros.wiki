@@ -1,0 +1,28 @@
+nam nämliche(s) : this  
+
+𓈖𓆑𓄿 	那 nà  นั่น nán = 𓆑  QED  
+𓈖𓍇𓏌𓅱  nämlich-diese √nehmen  
+𓈖𓈟𓅓𓂝𓈖 (non enclitic part.) surely, assuredly | nämlich!  
+𓈖𓅓𓂝  (int.) who ?, what ?|nam.who? nämlich-wer? nur@Basque nǎ 哪 … ?  
+
+[[𒉆]] Nomen, nam as an abstract noun/pronoun prefix attested in [[Georgian]] :  
+
+𒅅 GAL 𒆥 GUR ཟོརཝ zorw сърп sǎrp ураҡ uraq 𐌲𐌹𐌻𐌸𐌰 gilþa sickle:  
+ნამგალი [[nam]]gali (sickle) !!  
+
+𒉆𒁷 nehme deem make decisions  
+𒈾[[𒁷]] na.[[don]] give (orders)  
+𓂝 𐌲𐌰 [[Ge]]ben ⇔ Nehmen  
+[𓂜](𓂜)  manu ⇔ [[NAM]] (nomen prefix:)  
+𓂝 𓃀 𓅱 𓄐 | purification, purity | (𓂝)pwrⁿ⋍pure 𓄐?  
+
+
+This may also be a “scribal loan“:  
+If the [[noun]] marker 'nam' was in truth silent in Sumerian, but translators translated it because it was called nam.  
+It may have been an abstract [[ablaut]] marker.  
+
+𒉆 nam ⇔ [[nome]] / [[name]] [[numbers]] numero = sumero [[𒋗]][[𒈬]]  
+
+
+⇔ 𓃀𓍢 [[bu]] [[being]]- [[pro]]- -ung  
+⇔ [[𒁴]] -tim ⋍ [[𒌈]] -tum abstract noun suffix ⇔ -tion -ty (Reichtum, freedom…)  

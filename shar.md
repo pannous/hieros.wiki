@@ -1,1 +1,16 @@
-[[𓇓]]  
+shar < [𓇓](𓇓)𓏏 > sultan  
+
+𒊬[[𒊑]] šar-ri [[shar]]:[[zar]]\king ([[𒋗]][[𒉡]] šu-nu [[sein]]/their )  
+𒊬[[𒊏]][[𒊍]] šar-ra-as ⇔ цари́ца caríca cȁrica (queen) [E](silent)rika ⇔ [kor](kar)al Karl Carol  
+[[𒀭]]𒊬 [[𒂵]]𒉌 𒈗𒌷 Shar-kali-Sharri king of [[all]] kings  
+
+SAḤAR dust ≠ 𓊃𓀀𓏤	[[𒅖]] sir syrer herr  
+
+ش ر ف sharif honor, noble => [[sir]] ≠ sheriff (scīrġerēfa shire +‎ ġerēfa:Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
+
+SAR [[𒊬]]|[[shar]] 👑 [[𓈙]]𓏤𓈉 garden [[𓋓]]  
+
+𒈗𒌓 lugal.ud legality / sovereignty **šarrūtiya**  
+
+𒌋𒌋 •caesar quasir xerxes [[shar]]² (king of kings) ⇔ 𐏎 Ashur  
+![](https://upload.wikimedia.org/wikipedia/commons/8/8e/Assurbanipal_King_of_Assyria_%28Sumero-Akkadian_and_Neo-Babylonian_scripts%29.jpg)  

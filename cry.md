@@ -1,0 +1,24 @@
+𓐍𓂋[[𓊤]] “cry“, abundant root, related to [[call]] and [[howl]] and [[kuon]] 犬 quǎn (dog,wolf) and [[口]]丂 koǔ (+[[cow]])  
+
+𓎡𓉔𓄿𓀁𓂡 cry  
+𓎡𓉔𓄿𓏝 raise (the voice)  
+𓎡𓇋𓀁 cry out | [𐌵𐌹𐍃𐍃](chat)  
+𓐍𓂋[[𓊤]]𓃭𓅱𓀁 voice, noise|cry  
+𓐍𓂋𓊤 ყვირის qˀviris cry, shout  
+𓐍𓂋𓊤𓆑𓏮 says (he) Gerede  
+𓐍𓂋𓊤 𓋴𓈖𓏥 so say they  
+𓎛𓅱𓏮𓀁 proclaim ⋍ κηρύσσω (kērússō) √cry  
+𓎛𓅨𓂋𓅱𓀁 speak ill?, decry?  
+
+𓋴𓃀𓎛𓄑𓀁 cry out|speak/sprech!  
+
+𓈎𓄿𓅱𓀠||height, top (of voice)|cry! [[kur]]ie kyrie  
+
+𓊹[[𓌨]] curse ⲥⲁϩⲟⲩⲓ 𓅱𓉻𓂝𓄿𓀁 ⲥϩⲟⲩⲱⲣ⳼ ϩⲱⲟⲩϣ ⲥⲁϩⲟⲩⲓ ⲥϩⲟⲩⲉⲣ  
+
+号 haó [[HOWL]]  
+呼 hū howl,hoot,…  
+哭 kū cry  
+夸 kuā 'quatsch': boast  
+
+𒍣𒄫 zi-kir > decree > [[dice]] !  

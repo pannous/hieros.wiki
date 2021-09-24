@@ -1,0 +1,1 @@
+Femal companion of [[Asshur]] ⇔ [[Isis]]  

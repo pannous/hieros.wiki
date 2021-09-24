@@ -1,0 +1,74 @@
+## CUT ⇔ [[CHOP]]  
+√CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
+over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] language families.  
+
+𓍬 *(s)ker “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]]  
+
+Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel  
+
+CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut  
+
+[[CHOP]] 𓋴𓍿𓊪𓍉𓏛   [[𓄗]][[𓄘]]  
+chop կոտորել kɔtɔɾɛl  
+CHOP 𓈙𓂝𓀜 copper𓈕 𓎡𓃀𓁸 cephal 𓂓𓄿𓇋𓁸 Schopf  
+[[short]] 𓋴 𓎛 𓅱 𓂝 𓅪 shorten ϣⲁⲧⲉⲛ shatim حطّم  
+Schote [[𓇛]] छोटा choṭā/short/shao/少/cha/小xiao  
+SECT …  [[𓆱]]?  
+SICKLE 𓌛𓌜  
+scalp 𓋴𓌳𓁸 side  
+…  
+cheat [[𓂿]]  
+Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ⋍ 𓌪 semit/2? /三?  
+SHEAR 𓊃𓐍𓌪  => [[hair]]  
+Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]]  
+
+ħað  حاد‎  
+qata' 	כרת‎  
+qáṭaʿa  قطع‎  
+ɡɑt͡ʃˀris გაჭრის  
+কাটা kaṭa  
+काटना kāṭnā  
+ਕੱਟਣਾ   کاٹنا kāṭnā  
+cut  കോത് /koːt̪ɨ̆/  కోయు kōyu    வெட்டு ᶝveṭṭu koithu  
+Çatalhöyük ⋍ [[ge]][[teil]]ter Hügel Cut-Tal-Hügel (cut/fork [through] hill)  
+KtLL ⇨ kill qátala qatel קטל‎  
+küt  
+kud  
+kytỹ  
+
+CHOP  
+kupür  
+copt	🗸 ?	κόβω  
+crosscut çapraz  
+
+cutlery	çatal  
+küçük  
+kuchuy  
+karsti  
+
+CNT schneid shinel  
+SCHOPF 𓁸 vs SCHER/sHAIR  
+CUT [𓌪](𓌪) vs [[𓎡]] CUP  
+
+SUBFAMILIE  
+CUT ⇨ CUTE(short,small)  
+chutu  
+𓎡 𓏏 𓏏 𓅪  
+cute	🗸	छोटा choṭā 	کوچک kuchak 	ছোট choṭo 	picino	🗸?	cino 	хурд 	biçûk پچوک pechuk 	ਛੋਟਾ 	چھوٹا choṭā 	सानो 	qıtek  
+short 	cut, skort, kurtx	🗸	संक्षिप्त sankshipt 	کوتاه kutåh 	বেঠে beṭhe 	Short, kurtx	🗸🗸	skurto 	кӯтоҳ 	kurt 	کال kal 	ਮਧਰਾ 	مختصر mukhtsar 	छोटो 	kılm  
+bite 	cut	⋍🗸	काटना kāṭnā 	گزیدن gazidan 	কামড়ানো kamṛano 			dindalel 	газидан 	gestin 	دَئیشتِن da'ishten 	ਵੱਢਣਾ 	کترنا kaṭarnā 	टोक्नु 	baziten  
+small 	cute, shorta, niao!	alpa 		choṭā 			choṭā 	nānũ 	lahān 	xoru 	choṭ 	cino  
+short 	cute, short	hrasvá 		choṭā 			madharā 	ṭū̃kũ 	choṭā 	suti, sapor, somu as 	beṭhe 				skurto  
+to cut 	kaṭṭaṇā kappen	kṛntáti 		kāṭnā 			kaṭṭaṇā 	kāpvũ 	kāpṇe 	kota 	kaṭa 				shinel  
+to dig 	<cut	khánati 		khodnā 			puṭṭaṇā 	khodvũ 	khodṇe 	khonda 	khoṁṛa hunavel  
+Uralic leikata  
+SLAVIC sekať ciąć, ťať, rezať síci 𓌛  
+Ktt 𓐍 𓏏 𓏏 pluck, cut  
+
+
+⇨ TEX, tek, taş, diş, keth, кас, кыс, kesmek, kesici, kıs, çık, caka, cu’uc kuruk 切る きる 	kiru काट्नु -cıra kerdene  
+
+Sectio secundo second 2 vs  
+Sectio sex sechs six 6 六 VS Lösen [[LYS]] 六 reissen?  
+
+cut 切 qie ⇔ kou 口 carve 刻 ke 口 kuhle hole  

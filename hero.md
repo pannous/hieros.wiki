@@ -1,0 +1,29 @@
+[[𓀗]] Hiero (old man [[senior]])  
+[𓀘](𓀘)  [Hero](https://www.reddit.com/r/IndoEuropean/comments/lmzok0/did_protoindoeuropeans_refer_to_themselves_as/?)  
+[[𓀙]]	Arier  
+[[𓄿]] Aarier  
+[[𓄿]] 𒄩𒀀𒊏𒀸 ḫāras eagle ⇔ horus [[𓅃]]  
+[[𓄿]] h₃érō (“eagle, large bird”) hawk < Hierakon  
+[[𓀪]] [[Ger]]os at [cir](kur)cus  
+[Heraldry](stamp)  
+
+[[Kurd]] [[ethnonym]]  
+
+[[𒄥]][[𒁲]] qur-di heroic acts  
+
+Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals during the late [[Ubaid]] and early [[Uruk]] period in [[Susa]]  
+![](https://raw.githubusercontent.com/pannous/images/main/susa_stamp_seals.jpg)  
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Blau_Monuments_Priest_King.jpg/170px-Blau_Monuments_Priest_King.jpg) Sumerian  
+![](https://upload.wikimedia.org/wikipedia/commons/c/c2/Gebel_el-Arak_Knife_ivory_handle_%28front_top_part_detail%29.jpg)  
+
+"Tamer of two beasts" 𓀪 𓀫 𓀬 [[Tyrant]]  [[𒌨]][[𒊕]] hur-saĝ Lion-Sager [[saxa]]  
+
+1) 𓏠𓈖 Menagerie Manege management [[MAN]]=[king](hero) [[Min]] [[Menes]] [[Amun]] ⇔  
+ [[𓊕]]𓈖𓊖 Noah  ninurta Nimrod  
+
+[[𔐃]] [[Netz-Rock-Mann]]  
+
+ⲉⲣⲟⲓⲕⲟⲛⲟⲙⲓⲛ 	 manage  
+𓅖𓐍𓈖||manager/master of the King|Makron? ⇔ Mark>Malik=King @ crown  
+𓌴 𓐙 𓂝 𓏏 𓁦||rightness, orderly management|Maat™  

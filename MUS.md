@@ -1,1 +1,1 @@
-杉 [[Mus-tree]]  
+杉 [Mus-tree](Mus-tree)  

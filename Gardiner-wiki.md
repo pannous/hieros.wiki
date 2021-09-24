@@ -928,7 +928,7 @@
 |-  
 | <hiero>H5</hiero> || H5 || U+13183 || &#x13183; || a.-djnḥ<br>b.-dnḥ  || wing  || wing  
 |-  
-| <hiero>H6</hiero> || H6 || U+13184 || &#x13184; || '''(Sh)u-Šu'''  || ([Maat](Maat)'s)<br>Shu<br>feather  
+| <hiero>H6</hiero> || H6 || U+13184 || &#x13184; || '''(sh)u-Šu'''  || ([Maat](Maat)'s)<br>Shu<br>feather  
   || Goddess '''Shu'''; [Maat](Maat)'s Shu feather  
 
 |-  
@@ -1562,7 +1562,7 @@
 | <hiero>R3B</hiero> || R3B || U+132B4 || &#x132B4; ||   ||   ||  
 |-  
 | <hiero>R4</hiero> || R4 || U+132B5 || &#x132B5; || '''ḥtp'''  || '''[hotep](hotep)'''<br>offering-tablet  
-  || (see [Hotep](Hotep)-'''offering-tablet''')  
+  || (see [Hotep](hotep)-'''offering-tablet''')  
 
 |-  
 | <hiero>R5</hiero> || R5 || U+132B6 || &#x132B6; ||   ||   ||  

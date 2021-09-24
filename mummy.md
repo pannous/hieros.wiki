@@ -32,4 +32,4 @@ The radiocarbon dates from one of the skeletons were older than the dates obtain
 ### Mexico  
 Intentional mummification in pre-Columbian Mexico was practiced by the Aztec culture. These bodies are collectively known as Aztec mummies.  
 
-See [[PIE]] for red haired mummies in egypt.  
+See [PIE](PIE) for red haired mummies in egypt.  

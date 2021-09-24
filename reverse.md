@@ -1,12 +1,42 @@
-[[Wanderwords]] and Kulturwords often exhibit extended matches with permutated consonants.
-While permutations themselves can simply be genetic mutations of words, something deeper seems to go on.
- One reason for perfectly reversed orthography might be that during the foundation period of writing the reading order of phrases and compound signs was not set in stone. Between cultures there might have been confusion between left to right and [[right to left]] readings.
+[Wanderwords](wanderwords) and Kulturwords often exhibit extended matches with permutated consonants.  
+While permutations themselves can simply be genetic mutations of words, something deeper seems to go on.  
+ One reason for perfectly reversed orthography might be that during the foundation period of writing the reading order of phrases and compound signs was not set in stone. Between cultures there might have been confusion between left to right and [right to left](right-to-left) readings.  
 
-One example c-n-b | b-n-g in
+𓄙 Re reverse ferse  
+𓄙 re רֶגֶל‎ régel [[leg]]@[[rind]] [[reverse]]  
 
-𓆰 cannabis κάνναβος 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir
-भाङ्ग (bhāṅga) بنگ‎ (bang), the "[[reversed]]" forms of it (due to a taboo)
+ma  acted as a [[reverse]] reading direction marker :  
+𒋢 [[kuš]] կաշ kaši cushion [[reverse]]:  
+𒋢 mašku[n] 𓄟𓂓𓄛 skin մաշկ mašk مَسْك‎ mask 𐎶𐏁𐎣𐎠 mussuck [[µ]].Sack [[𓎅]]  
+Note how both forms are in use in Armenian  
 
-https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
+Slightly different reversion:  
+𓄟𓂓𓄛 चर्म carmis < dermis [[𓄛]] @ Moschus μόσχος musketeer  
 
+Notably in [[Sumerian]] the micro etymology of compound characters reads right to left, even though the general reading direction is the opposite! Of the many examples here are some:  
 
+YA 𒅀 = Y+A [[𒄿]]+[[𒀀]] < MY  𒀀 mu 𒄿 y  
+
+𒍪𒀊 ZU.AB [Abzu](https://en.wikipedia.org/wiki/Abzu) abyss  
+𒊑𒅆 IKI.RI ⲕⲁⲣⲁ kara krye kokë ϫⲁϫ čač cephal < IKI.paRI корта korta ϫⲱ čōv < ⲕⲉⲫⲁⲗⲏ (head)  
+𒀭𒂗[[𒍪]] SU.EN Sîn [can](moon) candra  
+𒈗 = [[𒃲]] + [[𒇽]] Gal+lu Gallu / Lugal (crowned king)  
+TIM 𒁴 totem with 𒈨 'me' on the right end  
+US [[𒊻]] = [[𒄷]][[𒊺]] ᵍHU-ŠE  [[goose]] [[𓅾]]  
+MAŠ2	𒈧 Dam+mas maš𒈦 Dammwild [[deer]]  
+[[𒈗]] Legal Lugal Regent = [[𒃲]] GAL < great [[𒇽]]  LÚ Leute  : King(s), Gallier  
+
+One example c-n-b | b-n-g in  
+
+𓆰 cannabis κάνναβος 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir  
+भाङ्ग (bhāṅga) بنگ‎ (bang), the "[reversed](reversed)" forms of it (due to a taboo)  
+
+https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek  
+
+𓂧 𓄿 𓃀 𓆳 Traube	t-r-b | ph-r-t Fruit 𓉐 𓂋 𓏏 𓍁 𓈓  (drop|pear)  
+𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]] 𓇋 𓂋 𓊪 𓏉 | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
+𓋴 𓏌 𓎸 Sirup | Tropfen (Wein) ferment 𓇋 𓂋 𓊪 𓏉  
+
+كيس‎ kīs 𓎡 Taschen | šanṭa شَنْطَة‎  çantë  
+
+Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or per word.  

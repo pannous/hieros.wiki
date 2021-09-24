@@ -1,2 +1,2 @@
-color [[range]] rank renk  
-[[orange]]  
+color [range](range) rank renk  
+[orange](orange)  

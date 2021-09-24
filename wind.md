@@ -1,10 +1,26 @@
-𓊡𓏲 [wind ](vent)  
+𓍬 wound 𓏲 𓍢 wirbel vɛɾkʰ wirk werk wrack  
 
-𓈎 𓄿 𓃀 𓍢 𓍢 𓍢|Kurven|windings  
-𓈎 𓂋 𓊡 storm, storm-cloud|  KUR@Akkad coort@LAT cort>cloud  
+𓊡𓏲 [wind ](vent) < PAN  
 
-𓊡 #TA[[w]] Taue 𓏲   ⇔ [[𓍲]]𓈖𓍢 schnur  
-𓊡 #TA[[w]] storm-wind  
+𓊡[[𓅱]] [[𒅎]] IM  
+
+𓈎 𓄿 𓃀 𓍢 𓍢 𓍢 |Kurven|windings| [kur](circle)[[bend]]  
+𓈎 𓂋 𓊡 storm, storm-cloud|  KUR@Akkad coort@LAT cort>cloud  𓊡 𒅮 KA®IM  
+𓈎 𓂋 𓊡 ქარი kʰɑri (wind) ქრის kʰris (blow) ქუხს kʰuxs (thunder) ქუხილი kʰuxili (thunder)  
+𓈎 𓂋 𓊡 qvrot > coort որոտ  ʋɔɾɔt  
+𓋴 𓅱 𓎛 𓊡 wind < swirl < shwrh < 𓋴[[𓅱]]𓎛𓊡 < ქარი kʰɑri  
+
+𓅱 𓂧 𓃀 𓄲 𓂻|WEND++|turn back, revert|  
+𓅱 𓂧 𓃀 𓄲 𓂻|wend++|fold over, turn (away from), turn back, revert (to)|fold  
+𓅱 𓂧 𓃀 𓄲 𓂻|(ab)wend++|divert (illness)|  
+
+𓊡 #TA[w](w) Tauen 𓏲   ⇔ [𓍲](𓍲)𓈖𓍢 schnur  
+𓊡 #TA[w](w) storm-wind  𒂈 DUN4 (wind; north; storm)  
+
+𓊖 [[cardinal]] 𓊖 coordinates directions ⇔ 4 [[wind]]s coort@LAT  
+𓊖 гӏуркх ɣu͡ʊrq pole ⇔ [[circle]]  
+
+
 
 宛	 wan3	wind!  
 𠘨 (风風)	fēng  

@@ -1,0 +1,182 @@
+# circle  
+
+[[𓃉]] [[𓋪]] [[𓐍]] [[𓍶]] [[𓊖]] [[𓏖]] [[𓏗]]  
+
+𓃉 𓋪 κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos, “ring” (ri/ri swap)  
+𓃉 𓋪 Kreis *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
+
+## krumm worm  
+𓐍𓆼𓄿𓅓𓂢 bend (arm in respect), bow down  
+𓎡𓄿𓂓𓏤𓆙 karka ⇔ ҡорт qort ʋɔɾtʰ  
+Kvar.ma GVRM Gewürm worm https://en.wiktionary.org/wiki/worm#Translations  
+
+
+## circle  
+စကြာ ca.kra chakra  
+چرخ‎ čarx  
+𐫝𐫍𐫡‎‎ čahr (char⇔Schnörkel!)  
+•kurbas > ክብ kəb  
+кръг krǎg  
+круг kruh  
+kör  
+xirr خڕ‎  
+го  ɡō  gyr!  
+წრე čˀrɛ    gyr!  
+агьагьа ɑ ɡʲeɡʲel ⋍ circle  
+կես kɛs Kreis kružnica  
+ديرة‎ dayira dairə > turn,dreh > yira < •da.gyra  
+tserclju circle  
+serke(sic)  
+སྒོར་སྒོར sgor-sgor  
+•snor-gor 𓈙𓈖𓍶 Schnörkel sirkel  
+κύκλος kúklos cyclos  
+מַעְגָּל‎ ma'agál < ma.gvl > गोल gol cylch حلقه‎ halqe  
+מַעְגָּל‎ ma'agál < ma.gyro > 丸 まる, maru  
+•kurung Kring •cringe hringur  
+•kurung •krong ກົງ kong  
+gvrn gvn 𓈙𓈖𓍶 원 won  
+dçyrgl > دۈگلەك‎ düglek  
+dçyrgl > •dçyngl > dongle  
+ديرة‎ dayira dairəⁿ > turn đường tròn  
+dāyrá دايره‎ | rudè, rudi Rad [[reverse]]  
+
+# Out of tree words:  
+𓎫 مندل‎ mandal ⇔ מַעְגָּל‎ ma'agál mandel  
+
+[[kur]] vs square, [[karo]]  
+𓂓𓂓𓌨𓌨[[𓊖]][[𓊖]] Kerker = dungeon 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆 𓐍𓈖𓌰 төңөлүк töngöl tangle  
+
+Ring :  
+𓐍 [[kur]] 고리 gori karika gyűrű évgyűrű kör cringe 𓐍𓈖 hring riņķis  
+𓐍 [[kur]] •kurgan кру̑г Krug gear year jar Jahr  
+𓐍 karika > •khalka > кольцо́ kolʹcó > halka حلقه‎ halqe  
+𓐍𓈖[[𓌰]] چنبره‎ čanbare 𓐍ānulus anus anel anneau annual rings < yahren  
+𓐍𓈖𓌰 төңөлүк töñölük 𓍲𓈖lock 𓍲𓈖Loch  
+𓐍𓈖𓌰 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆  
+𓐍𓈖𓌰 төңөлүк töñölük 𓐍ānulus 𓈙ānulus 𓈙𓈖𓍶  
+[[𓍶]] Schnur 𓍲𓈖𓏌𓅱𓍶 שnur > [[ա]]նուր anur > ānulus  
+
+circle > Kugel  
+
+
+# curve  
+
+# circular object  
+круг kruh  
+кръг krǎg ⇔ Krug, Kreis  
+circolo (it) m, cerchio  
+çember ⇔ chamber (old house form)  
+
+# ground  
+
+# round •Gerundung  𓐍𓈖𓂧  
+గుండ్రని guṇḍrani  
+գնդաձև gndajew  
+crwn ⇔ crown cringe  
+current > round rodó roto [[RAD]]  
+radund rotund rotunno tunno ⇔ [[turn]]  
+гирд gird  
+گرد‎ gerd ګرد‎ gërd  
+körkörös kör alakú kerek  
+küresel ⇔ Kreisel  
+كُرَوِيّ‎ kurawiyy  
+cirklala cirkla  
+წრიული c̣riuli (⇔ creole crayons?)  
+кру́глый krúglyj > Kugel  
+кру́глий krúhlyj  
+кружен kružen > Kreis  
+горга gorga  
+округол okrugol  
+okrągły  
+կլոր  kəlɔɾ  
+globōsus  
+giloverr  
+cilíndrico ⇔ cylinder  
+ঘূৰণীয়া ghuronia গোল gül  
+구체의 guche'ui ⇔ Kutsche  
+Armenian: կլոր (hy) (klor),  
+kulatý  
+kullert  
+خِڕ‎ xirr  
+•gvyr > yuvarlak  
+thyr ⇔ pyöreä ⇔ pyro?  
+тырыкы tırıkı ⇔ return redondo redundant  
+tròn ⇔ [[turn]] > tundhu tondo tunnu  << deep root  
+둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆 𓐍𓈖𓌰 төңөлүк töngöl tangle  
+둥근 dunggeun ⇔ 𓂓𓂓𓌨𓌨[[𓊖]][[𓊖]] Kerker = dungeon  
+•GWN > 圆 yuán  
+
+# round (no sharp angles)  
+غونډ‎ (ps) (ǧunḍ), ګرد‎ (gërd)  
+kulatý glatt  
+cruinn, crom  
+abgerundet ⇔ •Gerundung  
+avrundad rundad rund  
+redondo  
+rotondo (plump)  
+գուլ    ɡul (blunt)  
+χείρ ձեռք ձɛrkʰ chirog 𓂧 ⇔ 𓐍𓈖𓂧 (round/flat hand)  
+
+# round (complete)  
+regolare regular rōnaki  
+rund  
+cruinn  
+•GWN > 圆 yuán  
+ganz  
+kerek ⇔ Gerecht?  
+кру́глый krúglyj (round number)  
+mayogl מעוגל‎  = arrondi  
+yuvarlak  
+
+# curse (circular round)  
+kierros  
+giro  
+varv vakaa  
+Gehweg weg way?  
+
+cricket (or alternatively, grasshopper) ⇔ stapel  
+
+# OUT of place vocab! <<  
+Turn ⇔ دایره‎ dâyire, دور‎ dowr (circular object)  
+ma.turn : مدور‎ modavvar مُسْتَدِير‎ mustadīr  
+ma.rund : 丸い まるい marui ⇔ marble  
+gömbölyű gamble bowl  
+
+շիջանակ ʃiçʰɑnɑk  𓐍𓈖𓌰 ʃəɾçʰɑn circan⋍circul  (-chen=-cul)  
+շիջանակ ʃiçʰɑnɑk  < Susana?  
+
+κύκλος kúklos cyclos  
+
+pierścień 𓂭𓈙𓈖𓍶 finger-ring ⇔ δακτύλιος daktýlios טַבַּעַת‎ tabá'at? tab[[Rad]]  
+
+kucke [[𓏖]] [[𓏗]] look  
+
+[[𓌇]][[𓌈]]  ᶜERZ ARZ < quartz  
+
+[𓋪](𓋪)  στρογγύλος 𓈙𓈖[[𓍶]] strongúlos (round)  
+[𓋪](𓋪)  զնգալ   zŋkʰɑl 𓈙𓈖𓍶 Senkel > ci[r](rn)cle RING  
+[[𓍶]] SchnUr/Schnörkel 𓍲𓈖𓏌𓅱𓍶  
+[[𓍶]] 𓍲𓈖𓏌𓅱𓍶 שnur > [[ա]]նուր anur  
+[[𒉭]] RÍN ring/egg shape  
+
+𓀠𓀠 երկարություն  jɛɾkɑɾu.[[tion]] length, circumference  
+
+Often connected to other strong root [[Band]] [[Bend]]  
+[[𓏜]] գիրք  ɡiɾkʰ Werk ⇔ [[Band]] [Encyclo](circle)pedia  
+
+𓐍𓋴[[𓍙]] spin yarn ⇔ Kreis?  
+
+charm 𓐍𓅓𓊮 घर्म gharma warm  
+charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma  
+
+<???> STIR  խառնել  χɑrnɛl  
+<???> RINSE   ողողել  ʋɔʁɔʁɛl  
+
+𓐍 ⋍ 𓆇 Eggr ?  
+акəтаӷь ɑkʼətʼɑʁʲ  
+კვერცხი kˀvɛrčʰxi  
+
+ყელი    qˀɛli   Kehle < Gurgel 𓐍𓐍𓄈 (cylinder)  
+
+𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | Krug?  
+𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | caraffe? √𓐍 circle  

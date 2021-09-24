@@ -1,1 +1,6 @@
-[𓊵](𓊵) 𓊵 𓊪 𓏏 sip=peas (old english)  
+[𓊵](𓊵) hotep  
+𓊵 𓏏 𓊪 sip : peas [[reverse]] 𓊵 𓊪 𓏏 peace (old english)  
+
+𒌑𒊺𒅁𒁉 ú-šeˡ-ebᵐ-bi hú-theⁿ-eb-bi hútheb' hotep [𓊵](𓊵)  
+𒊓𒇷𒈨 sa.li.me Salam  
+[[𒁲]] [[Salam]] ☮ 𒁲 šul-mu 𓇺 calm 𒁲 šilim سَلَام‎ salām silence  

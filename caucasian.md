@@ -1,0 +1,46 @@
+https://en.wikipedia.org/wiki/Northeast_Caucasian_languages NOT PIE ≠  
+https://en.wikipedia.org/wiki/Northwest_Caucasian_languages SOME PIE ≠  
+https://en.wikipedia.org/wiki/South_Caucasian_languages :  
+[[Kartvelian]] : [[Georgian]]   VERY PIE!  
+https://en.wikipedia.org/wiki/Kartvelian_languages  
+https://github.com/pannous/hieros/blob/master/dicts/swadesh/caucasian.tsv  
+
+ The centrality of [[CHG]] in the spread of PIE is evident in that often all roots are represented in the 3 Caucasian families (plus Armenian)  
+
+ma.skin ⇔ ka.skin kašiⁿ կաշ [[𒋢]] KUŚ  
+mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  
+masken մաշկ  mɑʃka 𓄟𓂓𓄛  
+
+
+PIE: [[armenian]]  
+
+Pontic Northwest_Caucasian_languages  
+Verb suffix -та do [[𓂡]] -дан -dən tun  
+Verb suffix -а -ːə -ə ⋍ -er -en -ω -o  
+
+Caspic Caspian Northeast_Caucasian_languages  
+Verb/Noun prefix ɑpʰ- abstract [[bu]]-! ubiquitous  
+Verb suffix -ɑrɑ -rɑ ⇔ -ier -er [[𓂻]]  
+
+Kartvelian South_Caucasian_languages:  
+Verb prefix და- dɑ- de- (dis¬ des¬ off-)  -дан -dan [[tun]] done -dələ -dele [[do]]  
+Verb prefix გა- ga- ge-  
+Verb prefix ʃɛ- se- 𓇉 - mutual [[causative]] ?  
+Verb prefix სანა- sana- შენ ʃɛn- syn- ?  
+Verb prefix mɔ- m- im- [[µ]]- [[ma]]-  miɑ- miɛ-  
+Verb suffix -ება -ɛbɑ аҧ- ɑpʰ- up- ab- аҧы- epi- -[[ba]] -ɛbs [[opus]] -[[𓈐]] pass -ubis bist > -be -va -vis > -ავს -vs -is  (-dis?)  
+Noun suffix -li მატყლი Tüchle  
+Adjective suffix -li -ly  -tʰɛli -del (of,like)  qˀvitʰɛli quittelig (yellow)  ʃɑvitʰɛli schwatt  
+
+itˀqˀvis    out.qvis  𐌵𐌹𐍃𐍃 𐌵𐌹𐌸𐌰𐌽 say!  
+გადაიხდის   ɡɑdɑixdis   ge.tax(t).is : pay (for)  
+გამოაკეთებს ɡɑ mɔɑkˀɛtʰɛbs  ge.make.tops : make-better < makha  
+ბანაობს bɑnɑ.ɔbs baden banyar bain baño ва́на vána < balneum βαλανεῖον balaneîon აბაზანა abazana ab-waschen @ Wanne  
+შეკრებს ʃɛkˀrɛbs    se.grabs syn?gather  
+სანახავად მიდის sɑnɑxɑvɑd midis syn.axa.meat : visit  
+აღზრდის ɑɣzrdis a'chird.is raise a chird  
+შეახებს ʃɛ.ɑx ɛbs 𓇉𓄿𓎼𓂻 touch  
+
+ხმაურობს    xmɑur ɔbs   𓐍𓂋[[𓊤]]𓃭𓅱𓀁  Gemurre Klamauk  
+
+"uma Tüchle, máo.textile 毛 "  

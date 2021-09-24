@@ -1,0 +1,35 @@
+[𓊪](𓊪) [𓃀](𓃀)  
+
+sound | sign | meaning  
+--|------|--------  
+PA	| [[𒉺]] |𒀀 𒉺:bat, branch, phyto- ⇔ 𒄑 bush  ⇔  [[𓃀]]  
+PA5	| [[𒉽𒂊]] |  
+PAB	| [[𒉽]] | papa / primus / brother ⇔  [[𓃀]]  
+PAD	| [[𒉻]] | paṭ : pierce into bits  2. plant vs [[𒃻]][[𓆰]]  
+PAD3	| [[𒅆𒊒]] |  
+PALIL	| [[𒅆𒁺]] |  
+PAN	| [[𒉼]] | bow'n'arrow  
+PAP	| [[𒉽]] |  papa / primus / brother ⇔  [[𓃀]]  
+PAR3	| [[𒁖]] | [[port]] [[𓉐]]  
+PE	| [[𒄫]] | pheme / kir:cry  
+PEL	| [[𒉈]] | pyro paḫḫur 𒉺𒀪𒄯 fire  
+PEL2	| [[𒉋]] | pyro : fire  
+PEŠ2	| [[𒉾]] | pico ποντικός pontikós : mouse  
+PEŠ3	| [[𒈠]] | •pas…? •fisher  
+PEŠ4	| [[𒊯]] |  
+PEŠ6	| [[𒆓]] | 1. fish 2. KAD : gather  
+PEŠ13	| [[𒊴]] | ŠA×TUR  
+PI	| [[𒉿]] | lip ⇔ 𐬀𐬞‎ ap < αββο  < 𒉿𒀀𒋻 ⋍ 𓎛 𓃀 𓃀 𓏏 𓈗 [[💧]]  
+PI4	| [[𒅗]] | person pe.raš / parle  
+PU3	| [[𒅤]] | person pe.raš / parle ⇔ lip  
+PIL	| [[𒉈]] | pyro : fire  
+PIR2	| [[𒎕]] |  vier 4 𒄷𒎕 Viecher : birds & flatter-vieh  
+PIRIG	| [[𒊊]] | bear  
+PIRIĜ	| [[𒊊]] | bear  
+PIRIĜ3	| [[𒊌]] | bear  
+PIRIĜ2	| [[𒌓]] | (sic)  
+PISAĜ	| [[𒂷]] | (sic)  
+PISAĜ3	| [[𒋄]] | piece/zack/ecke  
+PISAN3	| [[𒊿]] | pischer-bucket  
+PU	| [[𒁍]] | pull  
+PU2	| [[𒇥]] | [PUR] pool [[𓊪]]  

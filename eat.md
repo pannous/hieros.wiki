@@ -1,0 +1,14 @@
+# eat ⇔ [[drink]]  
+𓏶 com ჭამა č̣ama comer kumeza かむん kamun ⇔ mange [[𓏠]] 口𓂋 Mund vs famine  
+𓏶 [[ma]].eat meat meet messe 𓏶𓏛 𐌼𐌰𐍄𐌾𐌰𐌽 matjan ⇔ measure mitte manger 𓏶𓅓𓀁  
+𓏶𓅓𓀁 𒂊𒀉𒈪 e-id-mi შეჭამს ʃɛt͡ʃˀɑms sodomy? s'eat [seat](sit) setzen σιτέω sitéō ἐσθίω esthíō ἔδω édō  
+ʾEAT খান अत्ति atti jȅsti  <?> 𓆈  
+
+口 кхалла  qəlːə Kehle: كل‎ kal אָכַל occul 𓁹 গেলা gela : 𓅨 [[swallow]] gulp голта 𓋴𓅨𓂋  
+口-लेना kǒu-lenā खाना khānā kaon [[carne]] 𓊔 ખાવું khāvũ kauen 𓃖 𓏳  
+
+τρώγω trṓgō ⇔ Trog, troph ⇔ kʼrɨf  
+ergreifen? акрыфара kʼrɨf greif? fetch фара ⇔ φαγέω phagéō fresse  
+
+𓏶𓀁 essen ⇔ Esel 𓉻𓂸𓃘 أَكَلَ‎ ʾakala  
+𓏶 com ჭამა č̣ama comer ⇔ 𓄙𓅓𓃘 kHu.Mar الحمار al hhemar ⇔ szamár χmārā mare! ⇔ 毛驴 máol  

@@ -1,1 +1,1 @@
-[[canal]]  
+[canal](canal)  

@@ -1,7 +1,7 @@
 The Turk language family is an oddity which can still be linked to the superfamily  
 
 "Turk" was often more of a loconym than an etnonym, as was "Tartar".  
-The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Europeans](PIE) like [[Tocharian]]s surely lead to some confusion, but also to genetic, cultural and linguistic interbreeding. See [abc](https://github.com/pannous/hieros/blob/master/abc/turkic.abc) and [[oxus]]  
+The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Europeans](PIE) like [Tocharian](Tocharian)s surely lead to some confusion, but also to genetic, cultural and linguistic interbreeding. See [abc](https://github.com/pannous/hieros/blob/master/abc/turkic.abc) and [oxus](Oxus)  
 
 Some scientist even connect the Turk language family to the [root of PIE](https://www.nature.com/news/a-turkish-origin-for-indo-european-languages-1.11270)  
 
@@ -17,8 +17,8 @@ http://laktoz.yogurtcultures.org/?subject=Abbas&case=dative&predicate=A%C5%9F%C4
 
 Turk|PIE|note  
 ---|-----|---  
-beni/eyim |	bin ich / I am !  |  
-seni 	| Er/Du sein | shen@[[kartvelian]]  
+beni/eyim |	bin ich / I am !  |  -yam [[persian]]  
+seni 	| Er/Du sein |thine shen@[kartvelian](Kartvelian) [[Uralic]]  
 onu/-sin | 	on | man@french  [𓆑](𓆑)  
 bizi |	wir sind? | note -zi plural  
 sizi |	sie sind! | note -zi plural  
@@ -26,7 +26,9 @@ onları |  on/leur | note -lar plural
 
 grammatical forms are very mixed but can still be recognised  
 
-Conditional  -se 	"if only" ⇔ si, whether [𓇋](𓇋)𓂋 währe fir for…  
+[[Adjectives]] -[[ty]] күшті küşti -tüü күчтүү kräftig күштүг küştüg -tig -ig -y  
+Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏‎ küčlüg  كۈچلۈك‎ küchlük -ig -y  
+Conditional  -se 	"if only" ⇔ si sei... whether [𓇋](𓇋)𓂋 währe fir for…  
 Inferential  -miş "seems" [𓏇](𓏇)  
 Past 	-di "walk**ed**"  
 Positive 	-ier 𓂻 有 yor are 𓍘𓏲𓀁 sein [𓃹](𓃹)𓈖 being [𓃀](𓃀)  
@@ -40,3 +42,21 @@ This is not meant to be evidence of a Nostratic ancestral language, just for lin
 However the [Eurasian](Eurasian) pool of common syllables and patterns is astonishingly coherent.  
 
 drag, trag, track, דרך ⇔ Turk? Taurus=Mountain  
+
+
+
+Reverse sentence order:  
+bin gün büyük dönmek me.  
+(Me)I make turn the big sun for me.  
+
+More correct:  
+
+Ben büyük güneşi döndürü yorum  
+I am turning the big sun.  
+
+Benim büyük güneşi döndürü yorum  
+I am turning my big sun.  
+
+Interesting sound shift ör⇨ö  
+Döner < drehn turn  
+mögen < mörgen [[𓌸]]  

@@ -1,0 +1,67 @@
+𓋴𓆭 GIŠ 𒄑 > 𓋴𓆭 ash Esche espe ⇔ spear  
+
+[[𒄑]][[𒂞]] GIŠ EREN ⋍  
+𓆭 abre arbra  
+
+[[𓍲]] 𓈖	ⲧⲱⲛ,tṛ́ṇa,χλόη,turn,trenn,tṇṛ́a,tundra,thunder,tornado,Taur > thalassa स्तन stana𓏏𓏏,ocean,don,zank,χειμ,σχοιν,σεισμ, sinew  
+𓍲 𓈖 𓆭   δένδρον déndron : tree [[symmetry]]  !  
+𓍲 𓈖 𓆭	tree(n)  *dréwom δροόν droón strong, stramm Stamm  [[dura]]m  
+
+𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
+𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  
+𒋫𒀀𒊒 tāru  
+दारु dā́ru “wood”  
+द्रु drú “tree  
+𐬛𐬁𐬎𐬭𐬎‎ dāuru  
+𐎭𐎠𐎽𐎢𐎺 d-a-ru-u-v /dāruv/ دار‎ (dår دو‎ (do) δʾr  [[Tocharian]] or “wood” [[朵]] duo *doːlʔ “Hanging from a tree”  
+տորգ torg, “wooden framework“ => [[door]]? [[dura]] (holz ist geduldig）  
+dar̂va (“tar”) slavic  
+dȇrvo tree (as plant) wood, twig, trunk Synonyms: *xvojь, *xujь Alternative  *drъvo  
+truncate tree-cut *twerḱ- (“to cut”) σάρξ sárx  
+[[Turk]]? torque tear  
+
+Tree 𓂧 𓄿 𓃀 𓆳 [Traube](fruit) tropf trophe 𒋫𒊒𒌒𒍣 ta-ru-up-zi /tarupzi/ “collect“ [[tragen]] trap tarp ⇔ trip troop  
+
+tree < [[timber]]i [[amber]]  
+TR/DR persian R1b branch  
+𓋴𓆭 TREE    ծառ żaɾ ծaree ⇔ LEAF    տերեւ   tɛɾɛv   tree.of  
+𓋴𓆭 BIRCH   ցարասի  żʰɑɾɑsi  
+𓋴𓆭 PINE    սոճի    sɔçi  
+
+
+[[朵]] duo dangle dongle @ jungle  
+挆	*toːlʔ tolerance  
+剁   toːl [[Teil]]en  
+躲 hider ( hide hinter tree)?  
+垛 stack ⇔ stock ⇔ stark strong strang  
+
+
+耳朶 lobe ⇔ laub leaves blätter foliage  
+
+𓏠 𓏌 𓏌 𓏌 𓆭 𓆭 𓆭||trees, plantation| many trees [[3]]  
+𓏠 𓏌 𓏌 𓏌 [[𓆮]]||trees, plantation| threes  
+𓏠 𓈖 𓏌 𓅱 𓆭||trees, plantation|  
+𓏅 𓏏 𓈙 𓏤 𓈅||garden (with trees)|  
+𓍲 𓈖 𓆓 𓏏 𓆭||Nile acacia tree|  δένδρον déndron “tree" ⇔ denture dendritic  
+𓍲 𓈖 𓂧 𓏏 𓆭||Nile acacia tree| Zander  
+𓍘 𓀼 𓆱||Cinnamon, a tree, (and its) spice ?|  
+
+
+1. Egge ዕፅ ʿəṣ́ 𒄑 iṣu 𐎓𐎕 ʿṣ [[Esche]] עֵץ‎ 'etz < agaç  
+2. ニ ni 0.1.2 =>  
+2. ニ bi > birch 𐌱𐌰𐌲𐌼𐍃 bagms Baum pemë plum pa'm palm bishiyā̀ Busch bush पेड़ peṛ pear ⇔ [[fruit]] peach persea tree  
+3 tree three terek@[[track]] (Tatar!) дирахт درخت‎ daraxt > रूख rūkh, Rute  
+
+from locative:  
+Syria:  شْيَرَة‎ šyara  
+Persia: persea ⇔ palm plum  
+Iran/Elam:  אילנא‎ īlānā ?  
+Siberia: silva®  
+Akkadia: acacia @ academy (grove of trees) agaç (Turk!) गच्छ gaccha ଗଛ gôchô 𒄑 GIŠ  
+Kur 𓊖 ծառ caṙ [[3]]  
+Sagar [[𓊖]] : شجرة‎ šagara  
+
+Mongolian: мод mod > wood 木的  
+
+
+אילנא‎ ’īlānā’ @ Iran Liane  

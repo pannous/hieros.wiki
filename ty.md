@@ -1,7 +1,41 @@
-[𓍔](𓍔) [[𓍘]] Tiegel (kiln/pestle) ≠ [[𓍑]] 𓍒 𓏙 𓐬 𓐭 𓐢 𓐡  𓍓  
+[𓍔](𓍔) [𓍘](𓍘)𓏤 Tiegel (kiln/pestle) ≠ [𓍑](𓍑) 𓍒 𓏙 𓐬 𓐭 𓐢 𓐡  𓍓  
 
-[Adjectives](Adjectives) via suffix **-ty** -[[𓍘]]𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
-[Adjectives](Adjectives) via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny  
+-ութիւն -utʿiwn -ություն -utʰjun  
+-ition *-tyon -ity -ety ty  
+-𓌙 tion -tang -𓏏𓅱𓍱 -[[𓏛]]  
+
+
+күчтүү κρατύς kräftig  
+
+[Adjectives](Adjectives) via suffix **-tive** тү[[ү]] -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
+[Adjectives](Adjectives) via suffix **-ty** түү -tig -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
+[Adjectives](Adjectives) via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny 一二  
+
+𒁉𒊏𒀀[[𒋾]] gaš-ra-a-ti gross(artig)/great  
+𒈠𒀠𒅗𒀀[[𒋾]] ma-al-ka-a-ti markant √[[malik]]  
+[[𒄷𒄭]][[𒋰]]𒁉𒆷[[𒀜]] mut-tab-bi-la-[at](ty) metal-bearing (wielding weapons)  
+
 -地 de/dì -的 de/dì/dí  
--दार (-dār) 	adjective-forming suffix, denoting "having, possessing"  
+-दार (-dār) 	adjective-forming suffix, denoting "having, possessing" ⇔ [[do]]  
 DE = VON  
+
+(female) [[Noun]] suffix  
+-ity tranquil => tranquility, obscure obscurity  
+-th heal heil حال health healthy < hale, whole  
+-tse @ Tocharian -cce -[[ce]] -[[que]] -ique -ig -ich <?> lich [[like]] -ka @Tocharian  
+-त्व -tva: ‎गुरु (guru, “grave, heavy”) → ‎गुरुत्व (gurutva, “gravity, heft”)  
+-[[𒋾]] [[ter]] [[ture]] [[tion]] [[𒁴]] -tim ⋍ [[𒌈]] -[[tum]] -[[dom]]  
+-[[𒋾]] tieh ⋍ heit [[reverse]] :  
+[[𒅅]][[𒇷]][[𒋾]] (dun)ek-le-ti dunkelheit 𓎡 𓎡 [[𓇰]] darkness  
+
+Soft S/G -us -ish -isch -ig affix:  
+𐌰𐍆𐌲𐌿𐌸𐍃 	 abguƌs	off-guƒs 	abgöttig/abgöttisch  
+𐌰𐍆𐌷𐌰𐌹𐌼𐌴𐌹𐍃 	 abḫaιmeιs	abheimig/abheimisch  
+𐌱𐌰𐌹𐍂𐌷𐍄𐍃 	 bright(ish/ig)  
+𐌲𐌰𐌽𐍉𐌷𐍃 	 genuḫs	genug! enough (𐌷𐍃=g whichever provides it)  
+
+
+Noun [[gerund]] suffix -ing: dancing as prefix [[𒉆]] [[nam]]... ⋍ [[im]] Tanze  
+
+[[𒀀]][[𒋾]] suggest old reading [[ment]] > [[matter]], [[manner]]  
+

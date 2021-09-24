@@ -1,10 +1,17 @@
 Human race 𐀪 人 ris  𓂋𓍿𓏏𓀀𓏥  
 
-Adam Ris 𐀪 (Linear B)  
+𒀊𒊏𒀀𒌈 ab-ra-a-tum Abrahami  
+
+𒉌𒅆 ni-ši insan Menschen  
+
+Adam Ris 𐀪 (Linear B) 𓅚 𓇋 𓇋 𓏏 <  
+Ritter  𓂋  𓍿  𓏏  𓀀  𓏥  Erectus  
 Recke = Warrior +++  
 Rekka@Edda (hero)  
+ru-h, RUH.MEŠ @ [[Elam]] ⇔ 𒇽𒀸 LÚ-as  
 Rassana@Etruskan ⇔ Ross 🐎  
 rag raġel رجل‎ rájul rmṯ @ Semitic!!  
+
 
 
 𓂋𓍿𓏏𓀀𓏥 𐩹𐩫𐩧‎ 𐎏𐎋𐎗 ḏkr [mirrored](mirrored) !  
@@ -56,6 +63,7 @@ Ramosser ++ <⇔> 𓂋 ⋍ Raman Ramund (pre?)Ramses? ⇔ Misraim
    (collective n.) man, men, mankind, Egyptians   𓂋  𓏏  𓀀  𓏥  𓁐  
 Recke = Warrior +++  
 Rekka@Edda (hero)  
+ru-h, RUH.MEŠ @ [[Elamn]]  
 Rassana@Etruskan ⇔ Ross 🐎  
 Rosster Röter Ritter  
 Riten ⇔ Schlitten 𓍃  
@@ -107,4 +115,3 @@ camel?
 Ritter Riten ⇔ [Britten](Ba)  
 
 Hopeless endevour. The only thing pretty certain is that these words have seemingly little to do with «Egyptian», but something with 𓂋𓅓𓍿 Ra[moses](Moses) and Misraim 𓅓𓍿𓂋, 𓈖𓂋𓀀.  
-

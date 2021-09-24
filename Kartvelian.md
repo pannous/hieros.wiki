@@ -1,19 +1,23 @@
 Kartvelian languages belong to the [Eurasian](Eurasian) superfamily :  
 
-Pronouns  
+[Georgian](https://github.com/pannous/hieros/blob/master/dicts/swadesh/georgian.tsv) Pronouns  
 
 |	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
 1st s. 		|𓇋 I	|me 	| 	[𓅱](𓅱)	|I,je,ich,we,wo,[𓅱](𓅱),me,my  
-2nd s.m. 	|𓎡 c	|shen 	|𓏏[𓍢](𓍢) thə 		|thou,tu,Du  
+2nd s.m. 	|𓎡 c	|shen 	|𓏏[𓍢](𓍢) thə 		|thou,tu,Du,Dein,Sie,Seine Hoheit,sen  
 2nd s.f. 	|𓏏 th	|shen 	|𓏏𓈖 th.n 		|ta,tien,Deine  
-3rd s.m. 	|[𓆑](𓆑) phs	|es 	|𓇓𓍢 su		|phs,son,sein,su,es  
+3rd s.m. 	|[𓆑](𓆑) phs	|es 	|𓇓𓍢 su		|phs,son,sein,su,es,is,his  
 3rd s.f. 	|𓋴 s	|es,eg 	|𓋴,Γ	 		|she, sie, es  (soft Γamma as gym)  
 1st p. 		|𓈖𓏪 νn	|chven 	|𓈖𓏤𓏤𓏤 νn 		|nu[𓍢](𓍢),nous,uns,on  
 2nd p. 		|𓏏𓈖𓏪 tνn|tkven 	|𓏏𓈖𓏤𓏤𓏤 t'n𓏤𓏤𓏤 		|ton,thine  
 3rd p. 		|𓋴𓈖𓏪 sνn |eseni	|𓋴𓈖𓏤𓏤𓏤 s'n𓏤𓏤𓏤 		|semn⋍them (their)  
 
-note the second person 𓏏𓎡𓈖𓏪 tkven !  
+note the second person 𓏏𓎡𓈖𓏪 tkven!  
+This perfectly capsules the alternating Egyptian orthography between 𓏏&𓎡 t&k [[𐌶]]𐍅&[[𐌲]][[𐌵]]!!  
+𐌹𐌶𐍅𐌰𐍂 𐌹𐌲𐌵𐌰𐍂 >Euch,Euer  
+
+
 𓏏𓍿 as th/c is forgivably cose to 'sh'  
 
 reading 𓈖 as νn : ν greek is n latin  (victor⇔niktor) also 𓈖 is the genetive *gvn: von  
@@ -37,8 +41,8 @@ compare 4,5 with
 восемь  ("vo-syem")  
 Old double system: x, wo+x = one±x  
 
-Kartvelian has some connections to Anatolian and [[Turk]] languages.  
-Kartvelian has very remote [Eurasian](Eurasian) connections to [Tamil](Dravidian) [[numbers]] :  
+Kartvelian has some connections to Anatolian and [Turk](Turk) languages.  
+Kartvelian has very remote [Eurasian](Eurasian) connections to [Tamil](Dravidian) [numbers](Numbers) :  
 
 1 one (onnu) ஒன்று  one  
 2 two (இendu) இரண்டு second / ir 儿 二 èr  

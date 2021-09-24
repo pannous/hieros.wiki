@@ -1,38 +1,63 @@
 All languages have ways to express causation but differ in the means. Most, if not all, languages have lexical causative forms.  
 English:  
- rise → raise, lie → lay, sit → set (make s.th. sit)  
+ rise → raise, lie → lay, sit → set (make something sit)  
  saint ⇨ sanctify (faire=do)  
  glad  ⇨ gladden (dan,done,do)  
 
 Related to perfective completive  
 
-
 In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 𓇋𓀁(faire)  
 
 𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ  
-𓋴- Γ- s- causative :  
+𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
 
 [𓂦](𓂦) secret  𓏴 ⇨  
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  
 
+In Cuneiform it may be expressed via 𒋗 šu® or the «generator» GUNU ⋍ 𒆦 ligature  
+𒅆 IGI Auge eye  
+𒅊 IGI{GUNU} be bright, shine, see  
+𒄩  kud : cod-fish =>  
+𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
+
+In Akkadian the Š-stem is formed by adding a prefix š-, and these forms are mostly causatives.  
+Causative or intensive forms are also formed with the doubled D-stem. გა [[DO]] (Tat)  
+
+𓐍𓂋𓀒𓂝 crumble,fall down  => 𓊃 𓐍 𓂋 𓀒 𓂝 screw/throw down  
+
+[[salt]] is the optional [[causative]] of halt(bar) halltu, alt-bar (old-preserving, durable)  
+
+𓎛 [[𓌴]] 𓏏 𓈒 𓏥 salt|halltu@cym Halaitz ἁλίζ αλάτι aláti ἅλς háls  
+[[𓎛]] [[𓌴]] 𓏏 𓈒 𓏥 salt|𓋴• shalis saletz ال.صلت=salt Salz  塩 しお shio(l) [[石]] só suola соль сіль नुन sol  
+
+
+Some forms might have arisen through S>Š>H>° erosion  
+
 part ⇨ separate  
+peek ⇨ spectate, spy  
 cut ⇨ sect…  
 elect ⇨ select  
 lune ⇨ selene,  
-Reihe(row) ⇨ serie  
-Haar/hair⇨Schär 𒋠  
+Reihe(row) ⇨ Serie serial  
+tall => [[stell]] ⲧⲁⲗⲉ  
+Haar/hair 𓎛 ⇨Schär [[𒋠]] [[𓁸]]  scher  
+Bach => sebach(im) سابحة = swim / sich baden  
 Halt ⇨ shelter  
 Hut ⇨ Schutz (protection)  
+Trasse ⇨ Strasse  
 halt ⇨ shelter / shield / Schuld?  
-guild/gold/Geld =>  skéltis Schuld  
+hut 𓉗 => shed  
+guild/gold/Geld => skéltis Schuld  
 Himmel ⇨ schimmer => shine <= Son™ ??  
 dreel(wheel) ⇨ control  
 creel 𓐍𓈖𓏛 ⇨ 𓋴𓈖 𓐍𓈖𓏛 control ©  
+moot ⇨ [[smooth]] 𓋴 𓈖 𓂝 𓂝 𓏞 𓏛
 way ⇨ convey  
 way [𓍑](𓍑)𓄿  ⇨ 𓋴𓅱 𓍑𓄿𓂻 convey  
 bend ⇨ serpent ⇔  ἕρπω (hérpō) [harpy](harpy)!  
 𓅡 𓈎 bright ⇨ 𓋴 𓅡 𓈎 𓆭 cleanse  
 guard,wehr ⇨ gewähr (guarantee, warranty)  
+fahrt => safari (travel)  
 semen ⇨ sesame  
 lone ⇨ silence  
 Kante ⇨ Secante  
@@ -52,6 +77,7 @@ frage⋍pregunta⋍pray⋍prege ⇨ s'prage = Sprache
 laufen ⇨ Schlaufe  
 leib/loaf/love ⇨ (bei)Schlafen  
 nobel, nob (gold) ⇨ snob  
+neige,neve ⇨ snow (Niesel)  
 alt, halten ⇨ salt [preserve]  
 lemon ⇨ salmon [harbor/preserve]  
 achor ⚓𓋹 ⇨ 𓋩 senk/sankt/sanct/saint  
@@ -65,7 +91,8 @@ duce ⇨ seduce (dictum)
 pious ⇨ sapience  
 arg ⇨ Sarg (sarcophagus)  
 Tyre ⇨ satire  
-Spitze ⇨ Spaß  
+pike ⇨ Spitze ⇨ Spaß  
+pike ⇨ špička  𓋴𓐟𓄿𓎛𓃃𓄹𓏤 (toe) @CES  
 Affe ⇨ safe  
 Kläph(dog) ⇨ scalp  
 calibrate ⇨ scale  
@@ -87,3 +114,16 @@ Bett/beth/bath/bad/beten ⇨ sabbath
 acha (rule) ⇨ sachem  
 acra? ⇨ sacra  
 guitar ⇨ sagittarius ƒ  
+
+
+
+
+𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
+
+ge-…  german prefix (Gesicht, Gehör, Glaube)  
+be-…  german prefix (Begriff, believe)  
+q’…  q’nosva 𓂉 ყნოსვა q̇nosva (smell) 𓐍.[[nose]]𓂉  
+𓐍…   𓐍𓈖[[𓌰]]𓂉𓏥   q’nosva 𓂉 ყნოსვა q̇nosva (smell) QED  
+
+Compare passive/abstract marker  
+be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  

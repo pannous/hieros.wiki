@@ -2,14 +2,19 @@ It appears that the duplication of letters served to indicate full/prolongued/sp
 
 Unlike German, which has a similar rule, the whole word or syllable is repeated, not just the vowel.  
 
-𓈖 𓆑 𓈖 𓆑 𓈖 𓍢  unwind 𓆑𓈖[[𓊡]] [[𓍬]] vs nvnvn 'unroll'  𓆑𓏲𓏏𓊡  
-𓎡 𓏏 𓎡 𓏏 quiet!  quuiieet vs cutcut / chute.chute  
-𓃀 𓂋 𓃀 𓂋 𓊮||boil|boil vs burn  
+𓎡 𓏏 𓎡 𓏏 quiet!  quuiieet vs chute-chute  
+𓃀 𓂋 𓃀 𓂋 𓊮 boil vs burn फोड़ा phoṛā 𑀨𑁄𑀟 phoḍa फुंसी phunsī pustola פוּרוּנְקֶל‎ furúnkel furie  
+𓈖 𓆑 𓈖 𓆑 𓈖 𓍢  unwind 𓆑𓈖[𓊡](𓊡) [𓍬](𓍬) vs nvnvn 'unroll'  𓆑𓏲𓏏𓊡  
 
-somehow this doubling also encourages a 'ti'/'[di](dual)' syllable :  
+somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :  
 𓈖 𓆓 𓊃 𓆓 𓊃 𓊮||burn|incendiar ?  
+𓃀 𓂋 𓃀 𓂋 𓊮 boil pustola (𓂋=os in latin) ⇔ δοθιήν dothiḗn ?  
 𓈖 𓇋 𓈖 𓇋 Greeting! namasTe na.du  
-𓈖 𓊪 𓈖 𓊪 𓏏 𓋳||hem|Naht  
+𓈖 𓊪 𓈖 𓊪 𓏏 𓋳||hem|Naht ⇔ Nabel?  
+𓅓 𓅓 𓇋 𓈒 𓈒 𓈒 =  
+𓅓 𓏮 𓈓 =  
+𓅓 𓏏 𓂺 𓅱 𓏏  
+QED  
 
 𓈖 𓌰 𓈖 𓅓 𓌰 𓅓 𓂻||quake, quiver, go to and fro|meander < nean.Mean.do  
 𓏠 𓈖 𓏠 𓈖 𓂻||(earth)quake|meander vs ⇔ za‘za‘a : quake @AR  
@@ -20,3 +25,6 @@ somehow this doubling also encourages a 'ti'/'[di](dual)' syllable :
 
 𓅓𓂝𓅓𓂝𓄛 MaMa ⇔ 马⻢ καμηλοπάρδαλις kamēlopárdalis Kamel-Pferd@Afrikaans  
 𓅓𓂝𓅓𓂝𓄛 shiraapher=𓋴𓂋𓃱 ? [mirrored](mirrored) and [𓄛](𓄛)shir(kan) and 𓅓br and doubling  
+
+𒀀𒀀𒋻 µWater [[𓈗]]  [[doubling]]  
+

@@ -18,4 +18,3 @@ Proto-Germanic *frankô (“javelin”).
 
 𓍲 𓈖 𓏏 𓏮 𓅣||heron|  
 𓎛 𓃀 𓅡 𓄿 𓃀 𓅡 𓄿 𓂻 waddle ←?  ⇔ Heron  
-

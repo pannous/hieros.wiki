@@ -1,0 +1,20 @@
+𓂀 Horus eye = Osiris  
+[[𓊩]] 𓁹 [[Tyrant]] Horseyer = Osiris  
+[[𓄺]] 𓂋 𓀭||(divinity) Osiris|  Qursai ⋍ Quasiris  
+𓊨 𓁹||Osiris|Astair / Maystair / Maysit / Sitmoy / Mayosit / Mayost / Mayosti vs Mayest, Mayesty, Hermaiesti  
+𓊨 𓁹 𓀭||Osiris| Stier Stigma  
+𓁹 𓊩||(divinity) Osiris  
+[[𓄺]] 𓂋 𓀭||(divinity) Osiris| ⇔ [Osteo](bone)r Australis  
+𓉪 𓏏 𓏏||the shrouded one (of Osiris)(title of Vizier)|  
+
+𓂀 Osiris cut into pieces by brother [[Seth]]  
+𓂀 Ymir, killed by brothers Odin, Vili and Vé  
+𓂀 Tamasa (Thomas) twin of Manu/Amun मानव (IAST: mānava) means 'of Manu' or 'children of Manu' => human  
+
+𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) vs Nippur 𓋞  
+
+[Asura Mazda](https://en.wikipedia.org/wiki/Ahura_Mazda) assurer of [[Maat]] usherer of [Asha](https://en.wikipedia.org/wiki/Asha)  
+
+[Ashur](https://en.wikipedia.org/wiki/Ashur) (אַשּׁוּר) was the second son of Shem, the son of Noah. Ashur's brothers were Elam, Arphaxad, Lud, and Aram. Father of the [Assyrians](https://en.wikipedia.org/wiki/Assyrian_people)  
+
+[Azra](https://en.wikipedia.org/wiki/Azrael)el archangel of death (1/4) many eyed. 𓊨 𓁹  

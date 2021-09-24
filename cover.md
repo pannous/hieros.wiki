@@ -1,16 +1,48 @@
 *cover* is a [Eurasian](PIE) super root  
 
+𓎡 𓄿 𓊪 𓄿 𓊪 𓇮||cover| חפז châpha  
+𓍿 𓊪 𓎛 𓏏𓉐		cavern | cyphert covert  
+
 cover in english and semitic languages are almost the same word, either very old cognates or a loan word.  
 However the semitic branch is much broader and at its center is the word  
-𓎼𓄿𓃀𓂢 kaf = arm  
+
+𓎼 𓄿 𓃀 𓂢 kaf = arm  
+𓂝 𓆑 𓈖 𓀜 𓏛 cover  
+
+𓀄 cover ⇔ kauern  
+
+𓎛 𓃀 𓋴 𓋳 garment, clothes, clothing, cloth, covering|Covers < cHeBers  
+𓎛 𓃀 𓋴 𓋳 𓁶 𓏤||cover the head|  
+𓎛 𓃀 𓋴 𓋳 𓁷 𓏤||be inaccessible to pleas (cover the face)|  
+𓎛 𓃀 𓋴 𓏏 𓅱||cloth|covas ⇔ chevans  חפף kâphâ : COVER ++ I18N ENDE SEM  
+𓎛 𓃀 𓋴 𓏏 𓅱 || Herbst™| harvest cover  
+𓎛 𓃀 𓋴 𓏲 𓋳 𓏥 𓏤||deception ?|  
+
+𓎡 𓄿 𓊪 𓏏 𓆳||covers|copheth ++ ⇔ Kappen  
+𓎡 𓄿 𓊪 𓐡 𓉐||hut, hide (of fowler)|cover ⇔ carpet?  
+𓊶 𓊪 𓊋 𓀀||cover, roof over, hide oneself, take cover, droop (of eyebrows)|cover  
+𓈎 𓃀 𓎛 𓏂 𓈗||sky| qbH 𓎡𓈓 √COVER  ⇔ халлаан ciel? CURBAH? ουρανός ⇔ clouds  
+
+
+
 
 Words on the English branch:  
 ```  
 cover  
-covert  
+couvert  
 cave  
 cavern  
 …?  
+𓎡 𓆑 𓏛  uncover  
+𓎡 𓆑 𓄿 𓄖 𓏛||be discreet| << cover  
+Koffer  
 ```  
 [Caveat emptor](https://en.wikipedia.org/wiki/Caveat_emptor)  
 [𓆣](𓆣)?  
+
+cover itself is part of the cyper/[[super]] root,  
+meaning high(est) head:cephal over above.  
+[[Super]]-Dachung > Cover-Dachung > Überdachung  
+
+Schatz < Schutz < Schultz < Schildh 𐍃𐌺𐌹𐌻𐌳𐌿𐍃 s'gilde  s'keyt  < sCOVERT > shed Halde Schale shell hall  
+

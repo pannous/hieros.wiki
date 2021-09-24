@@ -1,1 +1,1 @@
-[[ε]] [[greek]] [[silence]]  
+[ε](ε) [greek](greek) [silence](silence)  

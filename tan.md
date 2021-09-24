@@ -1,1 +1,1 @@
-[[𓌙]] tan [[tian]] [[con]]
+[𓌙](𓌙) tan [tian](tian) [con](CON)  

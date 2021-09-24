@@ -6,18 +6,29 @@ sense, scent, zünd, kindle 𓌢  θυμ
 (In)Senϩⲉⲛ  1.ϣⲟϩⲉⲛ 	 	m. incense (coptic)  
 (i)na-izi: incense('incense'+'fire').  
 
-[[𓊹]] [[𓌢]] [[𓏏]] [[𓂋]] [[𓆴]] [[𓈒]] [[𓏥]]  
+[𓊹](𓊹) [𓌢](𓌢) [𓏏](𓏏) [𓂋](𓂋) [𓆴](𓆴) [𓈒](𓈒) [𓏥](𓏥)  
 
 𓌢  𓏏  𓂋  𓆴  
 𒆪 𒌓 𒊑 𒉏  
-Qn δ r  
+Qn δ r num  Qutrēnum  
 
-𒆪 𒌓 QnD ⋍ Qad/Qat/Kat= Hand…  vs 𒋗  
+któyres  קטורת‎ incense kadilo  
+
+𓊹 𓌢 𓏏 𓂋 𓆴 𓈒 𓏥 =  
+  𒋻 𒆸 𒉡  
+qut-rin-nu  
+šut 𓌢𓏏 ⋍ 𒋻 qut  
+grain 𓂋 > 𒆸 rin  
+
+𓊹𓂨𓂋𓊸 ⇔ 𓎡𓊪[[𓊶]]  
 
 𒉿 𒄿 𒆪 𒌓 𒊑 𒉏  
 𓊹 I(n)qn d r num   "Qutrēnum"  
+⇔ kadidlo (incense)  
 ⇔ pia, pious  
 
+
+𒆪 𒌓 QnD ⋍ Qad/Qat/Kat= Hand…  vs 𒋗  
 
 θυμίαμα   «thymian» incense  (naljutiti tamjan)  
 λίβανος   «Lebanon» incense  

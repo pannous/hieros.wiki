@@ -1,4 +1,8 @@
 𓁹 *mvoyer  
+
+𓌵𓁹 mire ⇔ admire  
+𒄠𒊒 𒍮  am-ru-ṣu behold(s)  
+
 1) oye = eye  
 2) voye = see  
 3) moye = möge = like [𓏇](𓏇)mi  
@@ -10,6 +14,8 @@
 眸眼  móuyǎn = eye  
 眉méi = 𓂃 LOOK LIN  
 
+𓁹 = 𒃲𒄭𒀀𒅖 = Auge  (GAL/IGI.ḪI.A.-is) AugenHöle eye, hole (of a sieve or needle?)  
+𓁹 = 𒃲 Meister (superior, chief, highest ranking) Magier/Mogul/Mayor/µ.Augur/Augeneral ?  
 
 D5  [g]rey   𓁺  stare stair weye  
 D6  𓁻 weyn  𓁼  reyn   𓁿    feyn  𓂀 mystery   faire=do=mey  

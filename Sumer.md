@@ -1,6 +1,30 @@
-𒆠 KIr  𒂗 EN 𒄀 GIrδ  
-𒆠 KIr  𒂗 EN 𒄀 REed  
-Land of Grass/Reed Enlil/Inri [[𓊹]] God! 𓇔 Adam Ries?  
+Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akkadian).  
+
+ According to some data, the Sumerians are associated with the Hurrians and Urartians, and the Caucasus is considered their homeland.[26](https://scientificrussia.ru/articles/shumery-imeli-svjazi-na-kavkaze)[27](https://cdli.ucla.edu/pubs/cdlj/2014/cdlj2014_004.html)[28](https://unesdoc.unesco.org/ark:/48223/pf0000186004), coming via the [Samarra culture](https://en.wikipedia.org/wiki/Samarra_culture).  
+
+[[𒋗]][[𒈨]][[𒊒]]  Šumeru (Akkadian)  [Hand](ante) of the Maru/Swamp/Reed  
+[[𒅴]][[𒄀]] [[Sumerian]] eme.gi7   Pheme Gir 𓂋𓏤[[𒂠]]  
+
+[[𓌢]] 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר‎ [Šinʿar](china), and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.  
+
+𓌢 𓎼 𓂋 𓈉  micro semantic: [Black/Silent](𓎼𓂋) [Twins/Brothers/Kin](𓌢)?  
+𓌢 𓎼 𓂋 𓈉  [Tigris](Tiger) [[𒄑]][[𒂞]]  
+𓌢 𓎼 𓂋 𓈉  Sunger = Sumer  
+
+[[𒄑]] [[𒋗]][[𒌫]][[𒌋𒌋]]  ŠU.ÚR.[MÌN](2) = Euphrates ⇔ Sumer ?  
+
+The geographical term mat.eme.KU, or land of the Sumerian language also occurs in the late period  
+
+Kengir, the 'Country of the noble lords' (𒆠𒂗𒄀, k-en-gi(-r), lit. 'country' + 'lords' + 'noble')  
+
+𒂗𒄀 Engir Negro ⇔ Egyptian Sngr=Sumer  
+𒊕[[𒈪]] saĝ-gíg  'head' + 'black' [[schwarz]]  
+
+[[𒆠]] [KIr](kur)  [[𒂗]] EN [[𒄀]] [GIrδ](ger)  / [[REed ]]  
+Land of Grass/Reed Enlil/Inri [𓊹](𓊹) God! [[𓇔]]  
+
+𒆠𒂗𒄀𒊏 Kingira = Kalama(all lands), Matu(land), irsitu(earth)  
+𒆠𒂗𒄀𒊏 Khmer > Šumer  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Samarra_bowl.jpg/340px-Samarra_bowl.jpg)  
 
@@ -9,31 +33,42 @@ Sumeria
 Semiramis 𓁹𓂍𓇳𓄟  
 Sa'Mariah?  
 𒆠 SAr KIr (city)  
-𒂗 Meyr (Master)  
+𒂗 Sam/Sir/Meyr (Master)  
 𒄀 Reed  
 
-KI-EN-GI = Sumer [𒆠 KIr land + 𒂗 EN lord + 𒄀 GI {not gir15! see notes}] 𒆠Sa 𒂗Ma 𒄀Re  
-[[Nagar]] the Black Headed  
+
+
+KI-EN-GI = Sumer 𒆠 KIr land + 𒂗 EN lord + 𒄀 GI {not gir15 see notes}  
+𒆠Sa 𒂗Sam/Ma 𒄀Re Sumer/Syria  
+N-GIr [Nagar](Nagar) the Black Headed  
+𒄀 Gir ⇔ [[sir]] sharif (noble)  
 
 𒆠 country, lower 𓌨, down below 𓌨| determinative &ki; after place names | KI (gi5) [32379xxx!] = cosmic (under)world (cf ABZU) earth, land, place, ground, toward 𓇾 𓇾 𓂋 𓐍 𓏏 𓊖 𓏏 𓈉 𓏏 𓏤  
 
-[[𓏇]]𓇒𓇓𓇔 simil=white flour = samidu@Sumer!  
+[𓏇](𓏇)𓇒𓇓𓇔 simil=white flour = samidu@Sumer!  
 𒄀 Reisig riese? sixty⋍geštu ge-eš-tu = 60 (or 600?) [𒄀 gi 𒌍 eš 30 + 𒌅 tu small]  
 
-In sumerian similar-sounding words such as "life" [til] and "arrow" [ti] were written with the same symbol 𓋹 @ Horus [[𓂚]]  
-!()[https://camo.githubusercontent.com/c0e44a089676e5f57bbbf58fdfd453162e2aea80/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f7468756d622f632f63372f476c617a6564466961656e636556657373656c467261676d656e744e616d654f664168612d427269746973684d757365756d2d41756775737432312d30382e6a70672f32323070782d476c617a6564466961656e636556657373656c467261676d656e744e616d654f664168612d427269746973684d757365756d2d41756775737432312d30382e6a7067]  
-矢	 shǐ=thỉ santi shoot shieß  
-生=𠂉土_tǔ 生身世 身体 sheng shen shi shenti  
-𓌖 sendi 2 zen  
-𓌕 zen@Persian samn sahm@SEMite  
-𓋴𓃹𓈖𓌕 Sühne $  
-𓋴𓃹𓈖𓏏𓌕𓏛 Sünde 'send' cent$  
-[[𓌕]] #zin #zwn zoon:  
-[[𓋹]] sank 生桩 shēng-zhuāng shank!(Schaft)  
+In sumerian the similar-sounding words "life" [til] and "arrow" [ti] were written with the same symbol [[𒋾]] ⋍ [[𓋹]] @ Horus [𓂚](𓂚)  
+![](https://camo.githubusercontent.com/c0e44a089676e5f57bbbf58fdfd453162e2aea80/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f7468756d622f632f63372f476c617a6564466961656e636556657373656c467261676d656e744e616d654f664168612d427269746973684d757365756d2d41756775737432312d30382e6a70672f32323070782d476c617a6564466961656e636556657373656c467261676d656e744e616d654f664168612d427269746973684d757365756d2d41756775737432312d30382e6a7067)  
 
-𓌕 𒉼 tir 𓄛 矢 thỉ 体⋍生=𠂉土 tǔ 𓃹tù 兔 免 zhǔ  
+[Phrases](https://tatoeba.org/eng/sentences/search?query=&from=sux&to=und&page=3)  
 
-生:𠂉土<屮 “bud” vs vita Seien  
+𒄑 𒅅 𒍝 𒇻 close the door / Lock the door  
 
-𓊃𓈙𓂋𓌕 Schießer  
-𓍱𓋴𓂋𓌕 ! ḫunt⋍cent ⇔ 志 zhì 旨 zhǐ Ziel!  
+Todo: compare genders  
+[[𒅎]] Der Thor, der Sturm, der Ton  
+
+Most important cities:  
+Kish northern, semitic since 3000BC(?)  
+Nippur center of religion  
+Akkad destroyed by [[Guti]]  
+Ur,Uruk,Eridu south harbors  
+
+Lagash&Umma fighting  
+[[Susa]] [[Elam]]ite partner/adversary  
+
+Some 90% of the hundreds of thousands of tablets found in ancient cities such as Nippur and Girsu remain untranslated.  
+
+Early Sumerian epics indicate an unusually intimate relationship between Sumer and an otherwise unknown land called [Aratta](https://en.wikipedia.org/wiki/Aratta).  
+
+[CORPUS](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=all#)  

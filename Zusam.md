@@ -1,1 +1,1 @@
-[[𓍿]][[𓊃]] [[con]] [[com]] [[sym]] zusammen  
+[𓍿](𓍿)[𓊃](𓊃) [con](CON) [com](com) [sym](sym) zusammen  

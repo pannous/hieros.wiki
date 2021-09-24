@@ -1,5 +1,23 @@
 [Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European_language) is the consensus Theory in which many of the commonly spoken languages in the world from English to Hindi derive from pioneering groups of 'settlers' who conquered the world with horses some ⋍5000 years ago.  
 
+[Lexicon](https://lrc.la.utexas.edu/lex/master)  
+
+In pre-state societies, languages are thought to spread primarily through the movements of people.  
+
+After the last ice age the lineages of Eurasia, quite separately clustered at that time, entered an age of great genetic mixing.  
+
+The (most dominant) root of the PIE language likely formed when three people met and mixed north of the black sea:  
+1. caucasian potters  
+2. early european farmers and coppersmiths  
+3. nordic shamans (EHG)  
+
+In this process PIE was formed by components of other proto languages:  
+* **semitic** from the mesopotamian roots of agriculture (J1,J2)  
+* maybe proto PIE from the **megalithic** societies spreading from Göbleki Tepe  (H,T,R)  
+* picking up **caucasian** by the northern spread before 4000 BC  (G)  
+* **turk** from the steppes  (Q,C)  
+* **uralic** from the northern borders (I,N)  
+
 Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the gates of Sumeria and Egypt, but that they went straight through them. Either by forming the founding brotherhood of the international elite (which is depicted in Egyptian or Armana letters), or at the very least being in continuous strong contact with the ancient superpowers, leaving tremendous marks on all languages of Eurasia [and Egypt](Highlights).  
 
 Genetic studies revolutionize the fields of history and archaeology. While at the end of last century big migration theories (Völkerwanderungen) came largely out of vogue, thanks to modern DNA sequencing techniques, we now know that indeed Neolithic and Chalcolithic founding populations often almost completely replaced their Mesolithic anchestors. An interesting hotspot was around the Black Sea, where the last big replacement wave arose.  
@@ -12,23 +30,24 @@ A Adam @ Africa (west)
 B Bimbo/Pygmy  
 C Kazakh Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) ⇨ Q  
 [D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) old Andaman&Japan! Ainu C1a1,C2,D & Jomon N9b 90% replaced by O ⋍300BC  
-[E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) Africa E3b Elba+Greek+Lybia E1b1b1b 2ⁿᵈ wave European subclade 3-5% Sopot culture  
+[E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) Ethiopian Africa E1b1b Natufians! E3b Elba+Greek+Lybia E1b1b1b 2ⁿᵈ wave EU  
 [F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Father Fakirs Pakistan Oman & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) F>GHIJK>MNOPQRSLT  vs µF  
-[G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia & Mesolithic Europe  
+[G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia, Mesolithic & Megalithic Europe [[EEF]]!  
 [H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) historic Eurasia, Harappan (Dravidian) mtDNA  < N  HV Danube+Mesopotamia (Sicily,Jordan)  
-[I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK)  
+[I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK) & [[EEF]]!  
 J Jews J1 Semitic J2 Caucasian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Eurasian founders! Elba⇨Harappa J2b [Iran](https://public.tableau.com/profile/vagheesh)  
 K Costal Kashmir ⇨ Oceania C  
 L Lost 25k BP Harappan Maykop! (with J2a) Balochistan 28% L mtDNA Eve @ Africa  
 M maternal mitochondrial mtDNA @ India  
 N Nordic Sibiria | mtDNA @ Eurasia  
 O Oceania & Ost-Asien (Han…)  
-P Paleo Pakistan ⇨ Q,R  
+P Paleo Pakistan ⇨ Q,R!  
 Q Queer Turk, Inuit, Oceania, Americas  Aurignacian (with N, R + M, U) ⇨ Q1a Huns@EU  
 [R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-[Iran…](https://public.tableau.com/profile/vagheesh) µR > U  R0>HV  
 S mtDNA @Australia  
-[T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) [Tigris](https://public.tableau.com/profile/vagheesh)&Troy [µT](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) mtDNA Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
-[U] mtDNA @ Gravettian ⇨ U5b Uyghur BMAC Paleolithic Europe U4 25% Corded Ware & Catacomb culture  
+[T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Titans in [Thebes](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png) and [Tigris](https://public.tableau.com/profile/vagheesh) & Troy  
+[µT](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) mtDNA Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
+U mtDNA @ Gravettian ⇨ U5b Uyghur BMAC Paleolithic Europe U4 25% Corded Ware & Catacomb culture  
 V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia (Danube,Jordan) almost exclusively! > K < R  
 [V](https://www.eupedia.com/europe/Haplogroup_V_mtDNA.shtml) EU North Pole, not Finnic ;)  
 [W](https://www.eupedia.com/europe/Haplogroup_W_mtDNA.shtml) Old Finnic  
@@ -37,6 +56,8 @@ V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia 
 
 
 [Indo-European_vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary)  
+
+![](https://cache.eupedia.com/images/content/Early_Middle_Neolithic_map.png)  
 
 Genetic homeland:  
 ![image](https://user-images.githubusercontent.com/516118/34798436-5a1743aa-f65c-11e7-94a8-0f7ecaf3addf.png)  
@@ -50,7 +71,7 @@ These genetic traits were carried by the Copper Kings:
 [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) seafaring Mediteran, Caucasian, Turk, Kura-Araxes, Minoan, Jewish, Harappan! civilisations! cattle, goats, wine,oil & metal [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
 R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/) Second wave cattle herders, [Ashkenazim](https://en.wikipedia.org/wiki/Genetic_studies_on_Jews#Y-DNA_of_Ashkenazi_Jews), Chad!  
 R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/) Second wave: horse riders herding cattle  
-T2 rare but very Caucasian (+Alps) T1a=semitic shepherds with Scythian G1 and Berber E-V13  
+T2 titans rare in europe but very Egyptian & Caucasian (+Alps) T1a=semitic shepherds with Scythian G1 and Berber E-V13  
 Q-L56 L595 Lost Maykop-Oxus-China Lineage, maybe not proper PIE, but pre-Turk/Dravidian  
 
 Old lineages C1a2, H2 and I* are virtually extinct anywhere nowadays, and several others are now very rare in Europe (I2c, R1b-V88). G2a-L140 survived in IE elites from Scandinavia to India.  
@@ -107,7 +128,7 @@ There are three main aspects of DNA studies:
 Each person has up to 2^30 = 1 billion anchestor within 600 years:  
 Every human is related if you go back some centuries or millenia!  
 
-[[Moral]]:  
+[Moral](moral):  
 Famous DNA researcher David [Reich](https://www.theatlantic.com/science/archive/2018/03/ancient-dna-history/554798/?single_page=true) once had German collaborators drop out of a study when the findings seemed to mirror too closely Nazi propaganda about the Aryan race.  
 
 A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a [golden eye implant](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). The first predynastic mummy in Egyptian Gebelein had [red hair](https://en.wikipedia.org/wiki/Gebelein_predynastic_mummies) too.  
@@ -153,7 +174,7 @@ Y-DNA
 * [Haplogroup Q](https://www.eupedia.com/europe/Haplogroup_Q_Y-DNA.shtml) Sweden, Sicilly! Lyon/Genf!?  
 * [Haplogroup R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Poland+Russia (Slaves)  
 * R0⋍H R1a-Z93 Hindukush!  Z283:Germanic(Corded Ware) Z94:Iran+Mittani  
-* [Haplogroup T](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Tigris, Syria, Southern Europe (≠T1)  
+* [Haplogroup T](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Titans in [Thebes](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png) and Tigris, Syria, Southern Europe (≠T1)  
 * [Haplogroup R1b](https://www.eupedia.com/europe/Haplogroup_R1b_Y-DNA.shtml) West Europe, Ireland, east of Ural, Sahel!, Red Hair (Ramses, Usermontu, Gebelein mummy, …?)  
 
 [Three waves of European settlement](https://www.nationalgeographic.com/culture/2019/07/first-europeans-immigrants-genetic-testing-feature/)  
@@ -164,7 +185,7 @@ We are all [human](Human)
 Next up: The famous "[Tamer of two beasts](Tyrant)" 𓀪 𓀫 𓀬 in Jirof & Indus:  
 ![](https://res.cloudinary.com/dk-find-out/image/upload/q_80,w_1440,f_auto/MA_00515492_11_lp8bso.jpg)  
 ![](https://i.ytimg.com/vi/ugvxB86biCU/maxresdefault.jpg)  
-Better trace symbol than the [[swastika]]  
+Better trace symbol than the [swastika](swastika)  
 
 <!-- About 5,400 years ago, everything changed. All across Europe, thriving Neolithic settlements shrank or disappeared altogether. The dramatic decline has puzzled archaeologists for decades. “There’s less stuff, less material, less people, less sites,” Krause says. “Without some major event, it’s hard to explain.” But there’s no sign of mass conflict or war.  
 

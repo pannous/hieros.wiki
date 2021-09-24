@@ -1,8 +1,16 @@
 Standard reading:  
 
-Plural w 𓅱 -wouns  
-[Dual](Dual) j 𓏭 [𓏮](𓏮)  
-[Determinant](Determinant) [𓏥](𓏥) or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
+Plural [[𓅱]] w < -wn -wouns -**wren** -wr > -er > -[ae](alumnae) > [i](alumni)/[a](medium-media)  
+[Dual](Dual) ᵗj 𓏭 [𓏮](𓏮)  
+[Determinant](determinant) [𓏥](𓏥) or  𓏪 𓏤𓏤𓏤 𓏼 𓏨  
+
+[[Dual]] => Plural wn 𓅱[[𓏌]] 𓏌[[𓏲]] see greco-[[saxon]]ic [plural marker](https://en.wikipedia.org/wiki/English_plurals#Plurals_in_-(e)n) **-n** 𓈖𓏤𓏤𓏤 used in [[Pronouns]] vs (oxen… Augen… )  
+
+Plural wr 𓅱 see [[saxon]]ic plural marker **-er** : Haus ⇨ Häuser  
+
+Plural wren 𓅱 see atypical form child ⇨ child**ren**  
+
+Plural -η –ες -es not attested in Egypt (?)  
 
 Following our [Axioms](Axioms) we try to determine earlier more complete forms  
 
@@ -14,15 +22,32 @@ Standard reading of feminine plural swaps the letters 𓅱 and 𓏏:
 sister ⇨ sister*s* 𓏏𓏥  𓏏[𓅱](𓅱)  «-wt»  
 
 Again the most ancient reading of [𓅱](𓅱) might have been -*mwn* -mun -men  
-[plural](Plural) [𓅱](𓅱) manche much many [menge](Menge)  [𓏠](𓏠)𓈖 vs  
+[plural](Plural) [𓅱](𓅱) manche much many [menge](Menge) •mengān  [𓏠](𓏠)𓈖 gān:  
+[plural](Plural) [𓅱](𓅱) •wren > gān > yān > ān > hā > ā  
 [dual](Dual) 𒋰 dubi double  
 [dual](Dual) 𒈫 MIN 门 門 mén  
 
 In Arabic, bahr**ayn** is the [dual](Dual) form of bahr ("sea")  
 The late reading of 𓏭 𓇌 [𓇋](𓇋)𓇋 **ay** is consistent with the Arabic bahrayn  
 
+Was there once a distinction between •Augum 𒅆 Ein Auge עַיִן Ayin Augen (two eyes) and •Auger (some eyes)?  
+
+Interestingly 𒅆 Ein Auge has readings 𒅆 īnu⋍ayin and 𒅆 IGI⋍Auge  
+Interestingly 𒅆 Ein Eyen connects Elamite 𒀀𒈾𒈾 anana and Hindu नैना a'nainā !  
+Interestingly 🥚𓆇 Aug⋍egg has no dual, but plural Eier!  
+
 New reading:  
 suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [𓇋](𓇋)𓇋  
 
 Ein Arm ⇨ 2 Hände  
 Ein Bein ⇨ 2 Podi  
+
+Connection between [[𓅱]], old plural -ler and -er ?  
+Connection between -ler and combined plural+actor marker -en.er > -ner : Redner 𓏌𓏲 Tischler !?  
+
+Maybe the dual was lost because of graphical confusion between [[𓏲]] & [[𓍢]] wn/wr : egg-Augen-Eier (dual/plural)  
+
+𒌑 -w [[plural]] marker?  
+𒁀𒉡𒌑 𒃮𒊏 ba-nu-ú qab-ra : bone grab-à : progenitors in the grave  
+
+سَمَّان sammān Sahm-Mann => سَمَّانُون‎ sammānūn butter-dealers  

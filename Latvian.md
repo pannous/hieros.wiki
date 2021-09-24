@@ -1,6 +1,6 @@
-The [[Latvian]] languages are renowned among linguists for preserving some features of [[PIE]] especially well.  
+The [Latvian](Latvian) languages are renowned among linguists for preserving some features of [PIE](PIE) especially well.  
 
-Some forms of Egyptian also seem closer to [[Latvian]] than other languages:  
+Some forms of Egyptian also seem closer to [Latvian](Latvian) than other languages:  
 
 𓋴 𓐍 𓏏 𓏮 𓂻||run|skriet@LAT+++ spurt/scourt/escort courant scout (courier) ⇔ Schritte𓂻  
 
@@ -16,10 +16,10 @@ dgert ⇔ durst
 to live: Gyventi > GENE ...  
 to know:  ism < išmanyti < wis.man.do / wisdom < weise.tun / Waīstun <3 !!!  
 
-𓋳 Garment matches fine 𓋴+[[𓏠]]+𓈖+[[𓏏]], however Latvian offers a different reading:  
-𓋳 suknelė : s+gmn+nil < [[𓋴]]+[[𓏠]]+[[𓈖]].  We have yet another totally different order in a similar word  
+𓋳 Garment matches fine 𓋴+[𓏠](𓏠)+𓈖+[𓏏](𓏏), however Latvian offers a different reading:  
+𓋳 suknelė : s+gmn+nil < [𓋴](𓋴)+[𓏠](𓏠)+[𓈖](𓈖).  We have yet another totally different order in a similar word  
 𓏠𓈖𓐍𓏏𓋳 Mönchskutte? same signs  
 
 These may be puns, dialectic readings, or just different words with the same 'root' letters.  
 
-Also see [[https://github.com/pannous/hieros/tree/master/dicts/swadesh/BALTIC.csv]]  
+Also see [https://github.com/pannous/hieros/tree/master/dicts/swadesh/BALTIC.csv](https://github.com/pannous/hieros/tree/master/dicts/swadesh/BALTIC.csv)  

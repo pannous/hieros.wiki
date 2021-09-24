@@ -1,24 +1,32 @@
-𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [[𓊨]][[𓏣]]  < ♀[[𓋹]] Θankh > Zink / אָנְכָא‎‎ ānḵā नाग > nāgá [[𓊖]]  
+Bronzen alloys developed slowly and gradually by first selecting harder [[copper]], then by (sub)conciously adding arsene and finnaly by adding **tin**. We suggest that this development is responsible for linguistic connections between old words for copper and tin.  
 
-𒁷 TIN [[𓍿]] [[CON]] cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [[Scythian]]  
+Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [[𒋾]] since ancient times.  
+
+𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [𓊨](𓊨)[𓏣](𓏣)  < ♀[𓋹](𓋹) Θankh > Zink > אָנְכָא‎‎ ānḵā नाग 𒀭𒈾 anaku > nāgá [𓊖](𓊖) [[nagar]]  
+
+𒁷 TIN [𓍿](𓍿) [CON](CON) cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [Scythian](Scythian)  
 
 ![](https://user-images.githubusercontent.com/516118/72071637-2735f000-32e4-11ea-88b7-cfbb2635d15a.png)  
 DinGir Stern:stanna 𒀭𒈾 anna ón  
+
+There seems to be a persistent connection to the [Divine twins](https://en.wikipedia.org/wiki/Divine_twins) and diwós [[god]] him/herself.  
+
+♀♀ The Janus/[[Venus]] [[dual]]ity comes from the important discovery that morning star and evening star are actually aspects of the same star.  
 
 ♀ 单 DON dān Devane Ivonne Venus water/river goddess of copper/tin  
 ♀ 单 Ister (Donau) Ištar /  goddess of metallurgy…  
 
 Gir ⇔ chrome калај kalaj chalco ≠ clay  
 
-Tin and [[copper]] have to be investigated together, as silver and gold.  
+Tin and [copper](copper) have to be investigated together, as silver and gold.  
 
-金 ⇔ Zinke [[Zahn]] [[cone]]  
+金 ⇔ Zinke [Zahn](Zahn) [cone](cone)  
 
 Tin was more valuable than gold in the Bronze age.  
 
-High shining tin 金 (釒⻐) jīn > gold 天 Tian Dayn Theon (Main god 帝 dì Deus) [[𓏙]][[𓏚]]太大  
-[[RED]] tin 丹 dān δn 🔴 taint ≠ Ton 陶 ⻐≠ 屯/缶/巾/土/田  
-[[RED]] tin chrome 𓍿𓅓色  🔴 crimson Zinn-ober  
+High shining tin 金 (釒⻐) jīn > gold 天 Tian Dayn Theon (Main god 帝 dì Deus) [𓏙](𓏙)[𓏚](𓏚)太大  
+[RED](red) tin 丹 dān δn 🔴 taint ≠ Ton 陶 ⻐≠ 屯/缶/巾/土/田  
+[RED](red) tin chrome 𓍿𓅓色  🔴 crimson Zinn-ober  
 ORANGE tin 🔶 铜色 tongsè (copper)  
 ORANGE tin 🔶 橙色 zhongsè ⇔ BronZe ZinnZen  
 FIREY tin ⇔ ♀ 单 dān / Prs ⇔ πυρός phyros pers !! / πυρός fire-colored / πυρράζ phyred = red  
@@ -45,10 +53,12 @@ versus
 钛	tai4	Ti	titanium	taì:钛:⿰钅太 jīn taì  
 铁	tie3	🔥 tiet 🜂 tyran	iron 然⋍热 ♂	tiě:铁:⿰钅失 jīn shī  
 ```  
-Θankh > zwinkern twinkle 🌟[[𓇼]]  
+Θankh > zwinkern twinkle 🌟[𓇼](𓇼)  
 Θankh > Dianka Diana Devas Venus  
 Θankh > dongle 单 > single  
 
 ⲑⲣⲁⲛ त्रपु trapun  
 
 בְּדִיל‎ b’dil ⇔ Abteil (separate Spart Span ⲑⲣⲁ)  
+
+🜩 [[jupiter]] vs salpeter  

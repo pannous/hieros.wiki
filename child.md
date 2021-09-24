@@ -1,7 +1,10 @@
 infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child  
 
-𓐍𓇋𓇋𓀔 chi𓀔 child  
-[𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child  
+𓀔 [[𐎄]] बेटा beṭā बेटी beṭī born bambino  
+𓐍𓇋𓇋𓀔 gyerek chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child,  𐎊𐎍𐎄 yld > הlad יֶלֶד‎  
+𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī scird ѥti [[kid]]  
+[𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child ⇔ Marien 𓆣  
+𓄟𓋴𓏯 child  «Mäuschen» Maise / Mose / µNaisser / Messil / ಮಗು magu / منداڵ‎ mindall  
 𓐍[𓈖](𓈖)𓀔𓀀 kinner  
 𓐍 𓈖 𓏌 𓅱 𓀔 Kinneren Kinder  
 𓎛 𓉻 𓂝 𓄿 𓀔 𓀀 𓏥 Hxaai𓀔 child[ren](ren)𓀀𓏥  
@@ -22,7 +25,15 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
   child, young man   𓎛  𓉻   𓂝  𓄿  𓀔  𓀀  𓏥  
   child, young man   𓎛  𓃹  𓈖  𓇬  𓀔  
 ```  
-
 [𓋴](𓋴) [𓆓](𓆓) 𓏏 𓀔 Gast guest , foster child  
+
+person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā bint ben [[bone]] bin παῖς  
+παῖς paîs fils παίδιον paídion paedo pedo pedi παιδί paidí потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן‎ béten बेटा beṭā  
+
+𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chiredja 𓐍𓇋𓇋𓀔 gyerek երեխա erexa ילד ро́жба róžba Rotzbengel, Racker, Bursche ⇔ Bauch  
+𓐍𓇋𓇋𓀔 gyer[[mek]] [[𓄡]] round-belly-make ⇔ потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן‎ béten बेटा beṭā  
+𓐍𓇋𓇋𓀔 gyer[[mek]] mac mes 𓄟 [[Maisen]] Mäuse 𓄟𓋴𓅂 offspring 𓆣𓂋	Marien  
+
+
 
 [Genesis](Genesis) [𓅬](𓅬)[𓅭](𓅭)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)𓄠𓋤[Moses](Moses)  

@@ -1,14 +1,15 @@
-[[𓇋]][[𓂋]]  
+[𓇋](𓇋)[𓂋](𓂋) [[conditional]] if ⲓⲥϫⲉ , ⲓⲥϫⲉⲕ, ⲉϣⲱⲡ, ⲉⲓϫⲉ either  
 
-ار‎ (ar) Bakhtiari: Persian! < اگر‎ (agar)
+ار‎ (ar) Bakhtiari: Persian! < اگر‎ (agar)  
 
-Turkish: eğer WANDERWORD!
-Persian: اگر‎ (fa) (agar)
-Hindi: अगर (hi) (agar)
-Russian: егер eger > ко́ли kóli kalau
-Pashto: که چېرې‎ (ka čere), که‎ (ps) (ka)
-Balkan: а́ко (bg) 
-ruguo ruo若 < ROCK/Agade
+Turkish: eğer WANDERWORD!  
+Persian: اگر‎ (fa) (agar)  
+Hindi: अगर (hi) (agar)  
+Russian: егер eger > ко́ли kóli kalau  
+Pashto: که چېرې‎ (ka čere), که‎ (ps) (ka)  
+Balkan: а́ко (bg)  
+ruguo ruo若 < ROCK/Agade  
 
-whether < feather
-wäre … gar
+[𓇋](𓇋)[𓂋](𓂋)  either < whether … weder < feather ⇔ entweder wieder  
+[𓇋](𓇋)[𓂋](𓂋)  wäre verily … gar ghar far for(if) falls ġefeall  
+𓇋𓂋 ⇔ [[part]] [[either]] [[or]] / [[and]]  

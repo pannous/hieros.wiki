@@ -1,12 +1,12 @@
-𓆩 [[shell]] shelter shield [shoulder](https://en.wiktionary.org/wiki/shoulder#English) [[Good Linguistics]]  
+𓆩 [shell](shell) shelter shield [shoulder](https://en.wiktionary.org/wiki/shoulder#English) [Good Linguistics](Good Linguistics)  
 
 scales@scallop ⇔ 𓄋 1. open 2. devide vs *(s)kelH  
 
 |glyph|meaning|note|  
 |---------|-------|----|  
-𓊪 𓈎 𓏏 𓂂|shell|shell (of turtle, of [[skull]])  
+𓊪 𓈎 𓏏 𓂂|shell|shell (of turtle, of [skull](skull))  
 𓊪 𓈎 𓏏 𓂂|shell|bokrá@Nepal petxina pˀatˀyan@ARM parsteha@HITTI blaosc  
-𓊪 𓈎 𓏏 𓂂|shell|贝壳 bèiké 𓈎.𓊪 car.pa>… !! खोल kuori [[cowry]]! kónxa pū  
+𓊪 𓈎 𓏏 𓂂|shell|贝壳 bèiké 𓈎.𓊪 car.pa>… !! खोल kuori [cowry](cowry)! kónxa pū  
 𓊪 𓈎 𓏏 𓂂|shell|па́шка (cara)páška па́нцыр páncyr panssari karp⋍𓈎𓊪 kilpi  
 𓊪 𓈎 𓏏 𓂂|shell|skull:penglog@Welsh puŋkluw bræg(en)panne pūniu por'cek bü 'esür  
 𓊪 𓈎 𓇋 𓇋 𓏏 𓊌|potsherd|⋍ 𓊪𓏏.𓈎𓇋𓇋𓏏 ++ 𓊪=pad QED padellàs  
@@ -53,7 +53,7 @@ MuCels myKe'ⲥ ⲙⲓⲁⲕⲏⲥ ??
 
 ⲙⲓⲁⲕⲏⲥ 	 	pl. shells, pearl-shells   MUSCHEL  
 
-# [[Cowry]]  
+# [Cowry](cowry)  
 CORI < pũ.car / car.pu = (s)kal skull / shell ⇔ cranial koncha Geröll  
 
 Albanian: guaskë (sq) f  
@@ -116,5 +116,3 @@ Turkish: kabuk (tr)
 Turkmen: gabyk  
 Ukrainian: черепа́шка f (čerepáška), па́нцер m (páncer), па́нцир m (páncyr)  
 Welsh: cragen (cy) f  
-
-

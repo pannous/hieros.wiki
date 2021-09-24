@@ -1,8 +1,11 @@
-In the Egyptian cosmos and geography,  
+In the Egyptian [cosmos](kish) and geography,  
 duality [𓈋](𓈋)[𓈇](𓈇)[𓅒](𓅒)  
 Trinity [𓈉](𓈉)[𓇾](𓇾)  
 4-ness [𓊖](𓊖)[𓊽](𓊽)  𓉽 𓉽 𓉽 𓉽 four posts of the sky  
+[Cosm](zusam)os [[𓊃]] togetherness  
 All-ness [𓎟](𓎟) were important.  
+Totality 𓏏𓍃𓅓 ⇔ [[Dome]] Tummeln tumult tumulus [temp](time)ora [[𓊃]][[𓊪]][[𓊗]]  tout [[total]] (completeness)  
+
 
 also see [numbers](Numbers)  
 
@@ -10,32 +13,45 @@ also see [numbers](Numbers)
 1) Erst Air [𓄿](𓄿) [𓇯](𓇯) [𓉔](𓉔)𓄿𓏏𓇯 haute photair first  
 2) Dual [𓈋](𓈋) *dval valley Tal tell(hill) 𓈋 devil dvelling [𓈇](𓈇)taui II lands  
 3) Trinity [𓈉](𓈉)[𓇾](𓇾) Terra terrain territory  
+4) zəmin [[𓊃]] ज़मीन zamīn zemin chan saran (Zimmer<timber-floor)  
 4) Four quarters [𓊖](𓊖) KurOrt Center Court [𓊖](𓊖) 4 cardinal corners of cities, earth and sky:ciel  
-∞) 𓅘𓎛𓇳𓎛 eternal ∞ 𓎛[𓎛](𓎛)[𓇳](𓇳) dura vs 𓆓𓂧𓊽 steady 𓆓𓏏𓏤𓆓𓏏𓇾  [𓊨](𓊨)[𓊖](𓊖)  
+8) ∞ 𓅘𓎛𓇳𓎛 eternal ∞ 𓎛[𓎛](𓎛)[𓇳](𓇳) dura vs 𓆓𓂧𓊽 steady 𓆓𓏏𓏤𓆓𓏏𓇾  [𓊨](𓊨)[𓊖](𓊖)  
 
 Some hieroglyps/concepts look a bit like puzzle pieces for children:  
 [𓇯](𓇯) air, the word for air is simply written as Air [𓄿](𓄿)  
 [𓎟](𓎟) all, the word for all is related to [𓎡](𓎡) kalla=all@Hebrew Kelle=jug@german  
-[𓈋](𓈋) dval, dual for tell(hill) and Tal(vale) vs [𓏏](𓏏) tell Delle  
+[𓈋](𓈋) dval, dual for tell(hill) and Tal(vale) vs  
+[[𓏏]] tell Delle  
+[[𓊃]] zəmin ज़मीन zamīn zusammen-[zimmern](Bretter die die Welt bedeuten): ground, floor  
 [𓇾](𓇾) ter, terra, terrain: earth  
-[󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign)  
+[󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign, 𓇯 180• turned)  
+[[𓃹]] كَوْن‎  kawn (Cosmos / Sein / Sank [[𓃶]])  
+
+The duality of 𓇯 air and earth 𓇯𓏏 is perfectly captured in these forms:  
+1. 𓇯 ⇔  𓇯𓏏  
+2. air ⇔ [[earth]]  
+3. երկինք  j[[ɛ]]ɾkin  ⇔ երկիր jɛɾkir 󴃙 = 𓇯𓏏 earth  երկաթ      ⇔ ɑʐəɥɑn  
+4. 𓇯 air ⇔ հող  hɔʁ earth  
+
+
+[[𓊖]] cities built "reproducing the model of the [universe](kur)" as described in the Vedas and the Avesta!  
+
+[[𒄭]] GAL > hole whole [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) [[𒆸]] [[口]] kou [[𓎟]] Kuhle vs 🌍 Kugel?  
+
+The division of the world into four quarters and Cardinal points is a core part of the Copper King believe system, featuring especially prominently on [painted bowls](swastika)  
+ ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/C_Group_bowl.jpg/220px-C_Group_bowl.jpg)  
 
 As in [PIE](PIE) religions, we have a duality between a potent father sky 𓊪𓏏𓇯 and mother earth [𓅐](𓅐)𓏏𓁐, although both often have partners (dom,dame) or even switch roles 𓏌𓏏𓇯𓁐 Nut(Air) vs Mut(thea) 𓅐𓏏𓁐 Nun & Naunet.  
-
-
 Air 𓇯 vs Erde 𓇯𓏏  
 
 𓏌𓏏𓇯𓁐 Nut(Air) Mother sky vs Mut(terr)𓅐 Mother earth  
 
-Mother Nature 𓈖𓏏𓂋𓏯𓅐  ⲛⲟϣⲉⲣ = vulture ⇔ nurture vs male andro 'nTr' [𓊹](𓊹)  
-Mother Gaia 𓈖𓏏𓂋𓏯𓅐   (Geier=vulture in German) see 'geo'  
+[[Mother]] [[Nature]] 𓈖𓏏𓂋𓏯𓅐  ⲛⲟϣⲉⲣ = vulture ⇔ nurture vs male andro 'nTr' [𓊹](𓊹)  
+Mother Gaia 𓈖𓏏𓂋𓏯𓅐   (Geier=vulture in German) vs '[[geo]]' patrida gaian Vaterland!  
 Mother Earth «Mut»[𓇾](𓇾)  [𓅐](𓅐)𓏏𓁐 𓅓𓂠𓏏𓁐 [𓄟](𓄟)𓋴𓏏𓁒 Midgar ("Middle Guard")  
 Maat 𓅐𓋬𓊖  𓍝 Mata Matter Materie [𓍅](𓍅) Maß & Ordnung : Order 𓊖 ground [𓍅](𓍅)  
 nature  𓈖𓇑𓇑𓏏𓇳 an-terra = 𓈖𓏏𓊖 antur  𓏌𓏏𓇯𓀭  "Nut"+air  
 natura "lower heaven"   𓇑𓇑𓈖𓏏𓇯  ante-air "lower heaven"  
-
-
-
    sky, heaven   𓊪  𓏏  𓇯 𓀭  
 ƥotair Photo Pater Petrus Protheus?  
 
@@ -84,6 +100,15 @@ sym… commun… ?
 
    Lady of Heaven   𓎟  𓏏  𓆗  𓊪  𓏏  𓇯  
 (k)Alith?, companion of 𓊪𓏏𓇯  
+
+𒂍𒊬𒀀 E-sara  "House of the Universe" (square) ⇔ [[𒆧]]𒆠 kish  
+
+"Naram-Sin, King of the four regions (of the World)"[7]  
+𒀭𒈾𒊏𒄠𒀭𒂗𒍪 𒈗 𒆠𒅁𒊏𒁴 𒅈𒁀𒅎  
+https://en.m.wikipedia.org/wiki/King_of_the_Four_Corners  
+
+"King of [[Kish]]" prestigious title came to mean:  
+šar kiššatim ("King of Everything" or "King of the Universe")  
 
 
 𓉔 𓇋𓇋 𓏏 𓇯  portal  (All⋍Air!)  

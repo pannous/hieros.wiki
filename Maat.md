@@ -1,20 +1,33 @@
-Ma`at  
-[W](mw)ahrheit  
-Math™e  
-Mother [[𓅐]]  
-[[Master]]  
+C10 𓁦 Maat 𓁧 "justice"  Ma`at [[𓁦]]  
+[W](mw)ahrheit 𓅓[[𓌷]]𓂝𓏏𓆄𓏛𓏥 truly truthfully true  
+Math mathematics "law" "rules" "truth" systematics ճշմարտություն çəʃmɑɾtutʰjun  ⋍ sysmartition  
+სიმართლე  simɑrtʰlɛ  sym.arta sym.maat  (𐎠𐎼𐎫 /arta/ ⇔ аиаша ɑiɑʂɑ assure azura) => smart  
+systhematics => ճշմարտություն   t͡ʃəʃmɑɾtutʰjun sys.Mathe.tion 𓌴𓐙𓂝𓏏𓏯𓏜 𓁦 [[reanalysis]]  
+Math™e [[𓋬]][[Ω]][[𓌄]][[𓌅]] Demeter teadma@Urlaic truth.mak  
+Meter Maß ⇦ ܡܛܪܐ‎ meṭrā מָטָר‎ matár مطر‎ mwater Wasser [[𓇲]] / Regen Stand  
+Maß ⇔ амзыз   ɑmzɨz       მიზეზი  mizɛzi (reason)  
+Meter [[𓍰]]𓏏 measure مؤسسة ! 𓌓𓏏𓏤 Maß 𓏠𓈖𓏴𓏌 [[Menge]] [[𓍅]] 𓍆 (Vollmaß) 𓎔𓏛𓅓 corn-measure 𓋾𓈎𓏏𓌽 = 𓌿  
+Maß 𓅓𓂝𓆼𓄿𓏏𓌙𓌙𓍝 balance Mathat ⇔ ⲙⲁϣⲓ muwazana  
+Mother [𓅐](𓅐)  
+Mati [[𒆤]][[𒋾]] ⋍ 𐎫𒋾 Truth ⇔ Mata 𐎶𐎠𐎫𐎠  
+[Master](Master)  
 Martha  
-[[Order]]  
+[uma](ma)[Order](Order)  
 Arta  
 Rta  & truth  
-Right [[𓁦]]  
+Right [𓁦](𓁦)  
 Raha, Rex  
 real  
 𓌴𓐙𓂝𓏜  
-[[𓌳]] 𓏥 𓀀 Seer  
-𓅨 𓂋 [[𓌕]] 𓏌 𓅱 𓏪 𓀀||master physician|  
+[𓌳](𓌳) 𓏥 𓀀 Seer  
+𓅨 𓂋 [𓌕](𓌕) 𓏌 𓅱 𓏪 𓀀||master physician|  
 𓅨 𓂋 𓌳 𓏥 𓀀||Greatest of Seers  
-𓆓 𓅓 [[𓋬]] 𓂧 𓏛  unite (lands), join (someone) << [[Zusammen]]  
+𓆓 𓅓 [𓋬](𓋬) 𓂧 𓏛  unite (lands), join (someone) << [Zusammen](Zusammen)  
+
+![](https://i.redd.it/4y2drhjkqfk61.jpg)  
+Maat ⇔ [[machete]] ⇔ Macht  
+
+𓊹 [𓍛](𓍛) 𓆄||Prophet of Maat| ⇔ Hermes?  
 
 
-𓊹 [[𓍛]] 𓆄||Prophet of Maat| ⇔ Hermes?  
+[[ma]].TRUTH  ճշմարտություն  çəʃmɑɾtutʰjun   c'est 𓌴𓐙𓂝𓏏𓏯𓏜 𓁦  -[[𐌾]]𐌰𐌽 ⋍ -[[tion]]  

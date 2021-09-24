@@ -1,0 +1,47 @@
+[𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] related megaroots  
+
+𓎛 [[𓈞]] 𓋴 [[𓀉]] hinsetzen זיצן‎ هنیشتن‎ hëništen نشستن‎ nešastan  նստել n[stel](stell)  
+𓎛 𓆑 𓂧 𓀉 hinsetzen ⇔ هنیشتن‎ hëništen حنش‎ ħanaš(ter) [[𓆙]]  
+𓎛 𓆑 𓂧 𓀉 قعد‎ gaʿad seat sofaᵗ יָשַׁב  
+𓋴 𓇛 𓅓 𓀼||sit, be seated|sweat⋍seat snatem? ⋍> sitting  
+𓍿 𓋴 𓀉||sit|[[sess]] session [[𒊭]][[𒀸]] ša-aš ⇔ cease cushion  
+
+seated sedated сѣдѣти sedět सीदति sīdati  
+⇔ stop stand steady still stell [[steh]] stetig stay = ৱসতি vasati  
+⇔ stottern stammeln  
+sedatiq … > суух suukh duduk  
+
+𒊭𒀸 𒅗𒄠 𒋢𒌑𒅆  
+ša-aš ka-am su-ú-ši  
+[[sit]]:kneel before her  
+
+
+𒍑 𒊭𒀊  uš-ša-ab sesse ab : sit down  
+𒉿 𒅆𒅁   wa-ši-ib who sits ob  
+𒅆 sit < sight  
+
+set ⋍ ist ⋍ ištuda istuma ჯდომა ǯdoma ⋍ [[ism]]/[[tum]]  
+
+앉다 [anda](ante) “to sit”  
+
+坐 soi/zuò™ ⇔ 坐 soi 土 tǔ duo  
+
+
+𓎛 [[𓈞]] 𓋴 [[𓀉]] sit ⇔ جلس‎ jalas   𓎛𓈞 •hjal  
+
+seat < قعد‎ gaʿad qagħad čokkáđ @ couch chukuy kukaa hocke crouch < κάθημαι káthēmai [[κᾰτᾰ]]- [[kata]] [[kartam]] [[𓀒]] 𓀋 car 𓌝 [[𓌨]] kârakar 𓂡 kardan [[𓂓]] kartan 𓀠 kur 𓊕 𓍷 𓀜 உட்கார் uṭkār (sit) 𓊖 kur cer čer 🪑 chair [[𓀻]] sèire sedere  
+
+seat ⇔ stätte [[city]] 𓊖 ⇔ xAst 𓈉  
+
+𓀉 ⇔ [[𓀊]] swear  
+
+отыру otırw [[𓅂]] ултырыу ultïrïw олтурмакъ oltur[maq](make) ⇔ alt ultimatum? / duduk @ duck?  
+
+𓎛 [[𓈞]] 𓋴 [[𓀉]] [[ἕ]]ζομαι hézomai < setze.[me](mek)  
+𓎛 [[𓈞]] 𓋴 ⇔  húŋ hunch? noho نشستن‎ nešastan  बैठा होना baiṭhā honā (hin-betten) :  
+abide бадын badyn बैठना baiṭhnā [[bett]]en @bottom બેસવું besvũ ৱসতি vasati বসা bôśa™  বস্ bos ꠛꠃꠣ boua  ⇔ ambos?  
+
+stop [[𐎊]]𐎘𐎁 ᶻyṯb > יָשַׁב‎ yasháv chef Scheff  
+stop 𐎊𐎘𐎁 Kitab : (Buch)Staben  
+
+𓊨 sit 𓊍 step stair 𓊎 steig stieg  

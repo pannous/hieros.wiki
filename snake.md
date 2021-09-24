@@ -1,0 +1,44 @@
+[[𓆓]] [𓆑](𓆑) [[𓆙]] [[𓆚]] [[𓆘]] [[𓋵]]  ϩⲟϥ snoq snake  
+𓎛 𓆑 𓄫 𓅱 𓆙||snake|  
+𓎛 𓆑 𓄿 𓅂||snake|hsnatter  
+𓎛 𓆑 𓄿 𓅂||snake|curve [[KUR]] ⇔ python!  
+𓈎 𓄿 𓃀 𓅱 𓄲 𓏥||coils (of snake)| Kurven ⋍ coils  
+𓈎 𓄿 𓃀 𓅱 𓆙 𓆙 𓆙||coils (of snake)|quair.bent3 > serpent  
+𓍿 𓊪 𓎛 𓏏 𓉐||cavern, hole (of snake)|covert : cavern ++  
+
+𓈖 𓊃 𓂋 𓏏 𓆘||royal serpent|Nacar𓏏 > natter, nagar=snake@I18N +++  
+𓈖 𓋴 𓂋||royal serpent|snákur Nager=snake@PIE नाग nāgá נָחָשׁ‎ nakhásh nyoka@Bantu anguis  
+𓈖 𓆑 𓄿 𓆑||creep|>near>nahen < naha=snake! schleichen<Schlei+++ q.e.d.  
+
+
+
+
+𓋴 𓄜 𓃀 𓆓 𓏏||particoloured snake| [[serpent]] +++ (ser=tier++:)  
+𓋴 𓍋 𓃀 𓏏 𓆙||particoloured snake|gypt ⇔ Egypt !?! ←  
+𓋴 𓃀 𓈖 𓂻||glide away (of snakes), steer off course, diverge|spin < serpent  
+𓋴 𓃀 𓈖 𓆛 𓂻||glide away (of snakes), steer off course, diverge|spin  
+𓊃 𓃀 𓈖||glide away (of snakes), steer off course, diverge|spin schweben  
+
+𓋆 𓏏 𓊖||(locality) Theben|Thuban polar star 2kBC ⇔ α Draconis ثُعْبَان ṯuʿbān 'snake'  
+
+𓆑 v < phyt/phowm <  𐍅𐌰𐌿𐍂𐌼𐍃 wur[mus](mes) > ver  
+𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|𓅓𓅱𓏪  𒈲 MUŠ 𒈳 (а)маҭ 𒈶 MUSH 𒈷 MARSH مار mâr@pers mrwe gewürm meander  
+𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|ウェンペサニ wempesani⇔ python ὄφις амаҭ āmāt  مار‎ már  madu Made Mamba   ⇔zmíja  
+𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|𓅓𓅱𓏪 mogvei могой@Mongol  𐍅𐌰𐌿𐍂𐌼𐍃 (waurms) Wurm ⇔ mrwe (mother)  
+𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|käärme ⇔ krumm KAR.MUŠ 𒈲  калм kalm  vs נָחָשׁ‎ नाग nāg warna^^ wuž  
+𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|mboîa  𓏶:ambi Boa / ^^^ schlange < kəlaŋa krayi кылаӈа  
+
+𓆓 𓂧 𓆑 𓏏 𓆙||snake, (internal bodily) worm|Schchnathe ^^ shnace / hhanash : snake ++  
+𓆓 𓂧 𓆑 𓏏 𓆙||snake, (internal bodily) worm|Ddvt Sdvnt  <<<  
+
+𓆑 𓈖 𓍿 𓆙||(n. and v.) snake, (intestinal) worm, become maggoty|serpent 𓆑𓈖𓍿  
+𓆑 𓈖 𓍿 𓆙||(n. and v.) snake, (intestinal) worm, become maggoty|ƒnake 𓆑𓈖𓍿 snake  
+𓆑 𓈖 𓏏 𓆑||(n. and v.) (intestinal) worm, become maggoty|phnte⇔phyton  serpent  
+
+𓅭 𓇾 𓆙||snake|son.acker = snake!!  
+𓅭 𓇾 𓆙||snake|son.nature = (s)natter  
+𓅭 𓇾 𓆙||snake|son.ter = (s)natter  
+
+𓃹 𓈖 𓈙 [[𓍄]]||sledge|sanish < snake (in Altai) szán  
+
+𓂋 𓂋 𓎡 𓎡 𓆙||snake|(sic) [[ortho]] 𓂋=os 𓂋𓂋=osn (plural) ⋍ syn  

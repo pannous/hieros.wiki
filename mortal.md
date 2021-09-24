@@ -1,0 +1,1 @@
+[[mort]]al ⋍ [[common]] [[human]] [[man]] mard مرد admin  

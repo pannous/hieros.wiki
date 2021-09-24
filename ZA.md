@@ -1,0 +1,4 @@
+# ZA  
+
+𒍝 ZA  
+𒍞   ZA tenû = AD (add+zu)  

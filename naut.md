@@ -1,4 +1,4 @@
-[[𓈖]]  
+[𓈖](𓈖)  
 VNAU NVI  
 𓈖 𓍇 𓏌 𓏲 𓈗||water| NVATZER ⇨ Nass Wasser  
 𓈖 𓍇 𓏌 𓏲 𓈗||water, flood, pool|  

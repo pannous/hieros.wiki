@@ -42,5 +42,3 @@ of 120 # in length,
 27 𓋴 𓐪 𓂧 𓀜 𓀀 𓍢 𓎆 𓎆 𓇋 𓅓 𓋴 	 ((whunda'twin-tent))  
 27  𓋴𓐪𓂧𓀜𓀀 squader  𓍢𓎆𓎆 120  𓇋𓅓 im 𓋴 es  
 a squad [of] 120 in it.  
-
-

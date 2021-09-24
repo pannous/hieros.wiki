@@ -1,19 +1,99 @@
-[𓏏](𓏏) Dell/Tell [[dual]]  
-[Δ](Δ) deltal  
+[𓏏](𓏏) Dell/Tell [dual](Dual)  
+[Δ](δ) deltal  
 [𓇮](𓇮) dorn / thorn  
-[𓏙](𓏙) Diu / [[Ding]]ir / Don™ ⇔ [𓂞](𓂞) dar [[dual]]  
+[𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
+[𓂞](𓂞) dar ذِرَاع‎ ḏirāʿ dharm [[𒆕]] DU do!  
+[𓂧](𓂧) δar dast[𓂞](𓂞) Daumen [dual](Dual)  
+[𓆓](𓆓) Djungle 𓆔 Dschlange  
+[𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏  
 [𓉴](𓉴) pyramidon  
-[𓂧](𓂧) δar dast[[𓂞]] Daumen [[dual]]  
-[[𓆓]] Djungle 𓆔 Dschlange  
-[[𓈋]] [[Dual]] Tal 𓈌 𓏏  
+[[𓊽]] Djet  
+[[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
+
+[[𒄭]] DU 𒌷𒄭 ERIDU 𒉣[[𒆠]] ⇔ [[𒁲]] DI [[𒉌]] DIG [[𒆕]] DU [[𒌇]] DO [[𒌌]] DUʳ [[𒌓]] day [[𒐀]] DIDLI [[𒀸]] DILI [[𒁹]] DASH 𒁍 DUR  
 
 🌙 TAL 달 tal タta 多 duor dyear 月 yuèri 曰yuē 日rì  于 Yú  
-☽ tal tell 𓇹 𓇺 [[dual]] 𓈋  
-多 MunDuo 🌗 a[Mount](Menge) [[𓇹]] 𓇺  🌑🌒🌓🌔🌕🌖🌗🌘🌙🌚🌛 🌜[[𓇸]][[𓇷]]  
+☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋  
+多 MunDuo 🌗 a[Mount](Menge) [𓇹](𓇹) 𓇺  🌑🌒🌓🌔🌕🌖🌗🌘🌙🌚🌛 🌜[𓇸](𓇸)[𓇷](𓇷)  
 歹 dai = die  
 +D a'Dagger Dolch  🗡 ᛞ Δ Ⲇ	*dagaz Day  
 𐀅 DA TA ト TO ㅅ tho = but ⺊卜 DI/BI:DIVINE DE¬BÙ 不  
 斗 dou:duell 刀dao刂  
+
+D | Sign | Meaning  
+--|------|---------  
+DA	|	[[𒁕]]  | derechia / yad  
+DA2	|	[[𒋫]]  | de (von,aus)  
+DA3	|	[[𒆕]]  | do  
+DAB	|	[[𒁳]]  | grab  
+DAB5	|	[[𒆪]]  | trust  
+DAB6	|	[[𒍏]]  | [[Tin]] < TUB 	𒁾  
+DADAG	|	[[𒌓𒌓]]  | duo-dayg  
+DAG	|	[[𒁖]]  | Dach dwelling  
+DAG3	|	[[𒍴]]  |  
+DAGRIM	|	[[𒇑]]  
+DAḪ	|	[[𒈭]]  | add! ++  
+DAL	|	[[𒊑]]  | [[𓏛]] : 𒂊𒊑 enter  
+DALLA	|	[[𒈦𒄘𒃼]]  
+DAM	|	[[𒁮]]  | Dame  
+DAN3	|	[[𒃩]]  
+DAN4	|	[[𒃋]]  
+DAR	|	[[𒁯]]  | [[𓂞]]  
+DAR3	|	[[𒁰]]  | deer  
+DE2	|	[[𒌤]]  
+DE3	|	[[𒉈]]  | der ⇔ ante  
+DE6	|	[[𒁺]]  |  
+DI	|	[[𒁲]]  | 𓋹 shen-ti 𒋾 ⇔ Day 𒌓  
+DI4	|	[[𒌉]]  
+DIB	|	[[𒁳]]  | dig  
+DID	|	[[𒅎]]  | < Thor  
+DIDLI	|	[[𒐀]]  | •double  
+DIG	|	[[𒉌]]  | oil/time  •dig! Dich  
+DIĜIR	|	[[𒀭]]  | Dinger [[𓋹]] [[Duan]] 𓇼 stern  
+DILI	|	[[𒀸]]  | •Teiler  
+DILIM2	|	[[𒇺]]  | {spoon, balance pan, bowl}  
+DILMUN	|	[[𒉌𒌇]]  
+DIM	|	[[𒁴]]  | [[sym]]:knot,pole,plant?  
+DIM2	|	[[𒁶]] | Doing  
+DIN	|	[[𒁷]]  | train (car)  
+DINGIR  |       [[𒀭]]|  
+DIR	|	[[𒋛𒀀]]  | Horn  
+DIŠ	|	[[𒁹]]  | dash  
+DU	|	[[𒁺]]  | Take  
+DU2	|	[[𒌅]]  | Du  
+DU3	|	[[𒆕]]  | do  
+DU6	|	[[𒇯]]  |  
+DU7	|	[[𒌌]] | 𒌓 day: distant time  
+DU8	|	[[𒂃]]  | duo 𓏏𓏏 tits  
+DUḪ	|	[[𒂃]] |  
+DU11	|	[[𒅗]]  | dice  
+DU12	|	[[𒌇]]  | stark ⇔ 𒆕 do  
+DU17	|	[[𒉈]]  | der ⇔ [[ante]]  
+DUB	|	[[𒁾]]  | tablet  
+DUB2	|	[[𒂀]]  
+DUB3	|	[[𒄭]]  | top++  
+DUG3	|	[[𒄭]]  
+DUBUR2	|	[[𒄶]] | top…  
+DUG	|	[[𒂁]]  | djug 𓎡 !  
+DUG4	|	[[𒅗]]  | Talk  
+DUGUD	|	[[𒂂]] |dough, due ƒ  
+DUL	|	[[𒌋𒌆]]  
+DUL3	|	[[𒊨]]  | Tell  
+DUL7	|	[[𒊕]]  | Tell  
+DULX	|	[[𒌨𒀀]]  | [[Tier]]!  
+DUMU	|	[[𒌉]]  | Sohn  
+DUN	|	[[𒂄]]  | ŠUL suhlen! ↔ Sau 𒋚 ŠAḪUL  
+DUN3	|	[[𒂅]]  |𓊋 duken:cover  
+DUR	|	[[𒄙]] |  
+DUR2	|	[[𒂉]]  | θ ⇔ •tetra Tur⇔Kur  
+DUR3	|	[[𒀲𒀴]]  
+DUR7	|	[[𒁍]] |tear!  
+DUR10	|	[[𒊿]]  
+DURU2	|	[[𒆪]]  
+DURU5	|	[[𒀀]] | iter [[𓈘]]  
+DURUN	|	[[𒂉]] | •turn  
+DURUNX	|	[[𒆪𒆪]]  
+DUSU2	|	[[𒀲]]𒅆𒂠 | Dussel > Esel !  
 
 Other signs with possible d components:  
 
@@ -84,7 +164,7 @@ S10	𓋜	mDH
 S11	𓋝	wsx	wreath breadth breast-collar/Kette  
 S15	𓋣	THn	cherno = radiant  
 S19	𓋨	sDAw	seal? -  
-S23	𓋬	dmD	thematic Mathematik		(Ma)TheMaThi[k]  
+S23	𓋬	dmD	thematic Mathematik		(ma)TheMaThi[k]  
 S26	𓋯	Sndyt  
 S3	𓋓	dSrt  
 S41	𓌁	Dam  

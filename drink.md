@@ -1,0 +1,37 @@
+𓊃𓅨𓂋𓏊 ажəра  ɑ-ʐərɑ (ver)zehren  
+𓋴[[𓅨]]𓂋 slurp s-r-p [[sirup]] > soup  
+𓋴𓅨𓂋 სმა smaʳ soma?  
+𓋴𓅨𓂋 aqvr 𒅘 = 𒀀+𒅗 A+KA  
+𓋴𓂋𓅓𓏏𓈓 სვამს svɑms  [[drink]]  •swarmed 𓊃𓅨𓂋𓏊 swear ⇔ thermat?  
+𓋴𓂋𓅓𓏏𓈓 sermat < seramith ceramic > soma/med/mead  
+𓋴𓂋𓅓𓏏𓈓 sirambit  
+
+TO [[SWALLOW]]:  
+𓋴𓅨𓂋 √Gier √Geier गिरति girati  
+𓋴𓅨𓂋 गिरति girati [[ge]].ryti سَرَطَ‎ saraṭa جَرَعَ‎ jaraʿa  ⇔ [[sirup]] سرط‎ sraṭ залгих zalgikh  
+𓋴𓅨𓂋 গিলা gila গেলা gela կուլ տալ kul tal => gloti  ყლაპავს q̇laṗavs ყლაპვა q̇laṗva نگلنا‎ nigalnā  
+𓋴𓅨𓂋 голта golta гъ́лтам gǎ́ltam glutton,glut > กลืน glʉʉn gùtati жутуу cutuu жұту jutw 삼키다 samkida  
+𓋴𓅨𓂋 къурдбан qu͡ʊrd.bən (swallow) ⇔ [[eat]]  
+𓋴𓅨𓂋 tragar τρώγω trṓgō  
+𓋴𓅨𓂋 schluck < šl.uk slurp  
+
+καταπίνω katapínō ⇔ HINDI  
+fear  
+мала mələ miel : beer boire  
+
+eat  
+𒅘 = 𒀀+𒅗 water + mouth = drink  
+AxKA aqua agwer  𓋴 𓅨 𓂋 drink / KA x WA  
+
+𒅘 naĝ nag drink @ Napf  
+
+𒅘 šatû [[schütt]]en (drink)  
+𒅘 šatû ⇔ saturated  
+𒅘 𓋴𓅨𓂋 širib شرب‎ [slurp](sirup) drink  
+
+saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ) drink  
+
+
+vs 𓏏 𓐍 𓏌||be drunk, drink deep|  
+
+𒅘 = 𒀀+𒅗  pít,pita⇔pina पीना pīnā boire beber pisan 𓐪𓂧𓏌 pot 𓊪 Fass vessel 𓎾𓎻 wasser  

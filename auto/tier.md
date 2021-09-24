@@ -1,9 +1,0 @@
-Tier [𓄛](𓄛) θήρ / [[𓅂]] ty[[w]]® طير‎ (ṭīr) [🐦 bird](bird)  
-tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
-
-𓄿 𓊪 𓂧 𓅬 Apit > [[avis]] ዖፍ (ʿof) עוף \ עוֹף 𓄿𓅮 !  
-
-πετεινόν piteri ɸatar പറവ పిట్ట (piṭṭa®) putnys Puten Puter bird 𓊪Tier Opteri(x) ob.Tree 	 
-
-[[𓅂]] tyw طير‎ (ṭīr) ܛܝܪܐ‎ (ṭayrâ) طَائِر‎ (ṭāʾir) тиртя (tirtya) 鳥 とり tori Tier = bird >  
-tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu 驼 tuo(r) chirp  

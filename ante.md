@@ -1,2 +1,56 @@
-𓈖 𓏏 ante, a [[Pronouns]] building particle  
-"Anrede" vs [[achter]]  
+a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to  
+
+[[𓏅]]𓈖𓏏 front [[Kante]] > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí, ⲁⲑ 𓂜 𒀭𒋫 AN.TA (upper)  
+
+
+𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
+𓈖 𓏏 ante an+to apposite anti 𐌰𐌽𐌳𐍅𐌰𐌹𐍂𐌸𐌹 versus face 𐌰𐌽𐌳𐌰𐌿𐌲𐌹 antagonist countenance  
+𓈖 𓏏 ante > an : 𐌰𐌽𐌳𐌽𐌹𐌼𐌰𐌽 andniman > annehmen  
+𓈖 𓏏 ante ⇔ andere 𐌰𐌽𐌸𐌰𐍂 (anþar) second 2ⁿᵈ 2-ander  
+𓈖 𓏏 ante 𐌰𐌽𐌳𐌰[[𐍅]]𐌻𐌴𐌹𐌶𐌽 unter gleichen 𐌻𐌿𐌳𐌾𐌰 (Ant)Litz 𐍅𐌻𐌹𐍄𐍃  
+𓈖 𓏏 ante < hande < [[Kante]] < grant > antaa andua : give  
+𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: hold,had,has,have,عِنْدَ‎ ʿinda [|](reverse) tener 𓏏 𓈖  
+𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: 有 yǒu 又 YAD 🖑 YUD™ yòu 右 友 手 乍  
+𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: heben,hebûn,𐌷𐌰𐌱𐌰𐌽,haben,habeō,have [[𓃹]]  
+𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: hold, هل, है, have  
+𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: nehmend име́ть imétʹ = having  
+𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: имѣти iměti 𓈖 𓏏  
+𓈖 𓏏 ante ⋍ iměti ⋍ nmte ⋍ имт ⋍ 𓈖𓏏  
+
+𓈖 𓏏 عندي hand-I ابتِ änti   I have, you have > انا Ene I'm  
+
+𓈖𓏏 or 𓂜, that is the question  
+The similarity of being/not being may have arisen through constructs such as  
+عندي شيء I have things => I aint time  
+
+The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akkadian:  
+
+𓈖 ⲛ- an, in … [[preposition]]  
+ⲛⲥⲁ- ⲛⲥⲱ⳼ nach,ante : against  
+ⲛⲧⲉⲛ- , ⲛⲧⲉ-     prep. in, by hand of, by,with, beside, from; with for; through,because of, from, away from; to  
+ⲉⲧⲉⲛ- , ⲉⲧⲟⲧ⳼ , ⲉⲧⲉⲛⲑⲏⲛⲟⲩ        prep. to hand of, to  
+ⲉⲃⲟⲗ ⲛⲧⲉⲛ-       prep. from  
+
+
+𒀭𒉌 an.ni an.I : [[ante]] me  
+𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ (ʾānôḵî) and Phoenician 𐤀𐤍𐤊‎ (ʾnk, “I”) / 𐤀𐤍𐤊𐤉‎ (ʾnky, “I”)  
+𒁹𒆪 Ego Ich icke anaku 𒂷𒂊 ĝá-e  
+𒆪𒉡 Thine (icke-not)  
+
+ante ⇔ [[𒂊]][[𒋼]][[𒂖]] e-te-el  
+
+ubiquitous prefix later in [[gothic]]:  
+𐌰𐌽𐌳𐌰𐍅𐌰𐌿𐍂𐌳𐌴 	 antawaurde	anti-vaurde 	Antwort +++	 answer   [[𓅱]] 𓈙 𓃀 𓀁  
+𐌰𐌽𐌳𐌱𐌹𐌽𐌳𐌰𐌽 	 entbenden	anti-bιnde 	entbinden, unbind ++	 unbind,loose,release  𓅱 𓎛 𓏮 𓂝 𓊞  
+𐌰𐌽𐌳𐌷𐌿𐌻𐌾𐌰𐌽 	 entḫulɕen	anti-ḫvrle 	enthüllen++, uncover	 uncover,reveal  𓎡 𓆑 𓂡  
+𐌰𐌽𐌳𐌽𐌹𐌼𐌰𐌽 	 entnιmen	anti-nιme 	annehmen!	 	 accept,adopt,receive 𓊏 𓊪 𓂡 ?  
+
+
+"Anrede" vs [achter](achter) after  
+
+𒀭 vocative ᾰ̓́νᾰ (ána) is only used in the phrases ὦ ἄνα (ô ána, “O king”) or ὦνα (ôna), and Ζεῦ ἄνα (Zeû ána, “O Zeus”), and always as an address to gods:  
+
+Tocharian A [nātäk](ntr) (“lord”) (female counterpart nāśi (“queen”); cf. ᾰ̓́νασσᾰ (ánassa)), from a Proto-Indo-European *w(n̥)nákts (“lord”)  
+
+
+앉다 [anda](ante) “to [[sit]]”  

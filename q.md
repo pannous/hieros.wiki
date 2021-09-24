@@ -1,10 +1,23 @@
-[[𓏘]] qur cairn  
-[[𓊖]] [[kur]] [[gorod]]  
-[[𓐍]] kreis circle  
-[[𓎡]] cup  
-[[𓎼]] giebel  
-[[𓆓]] dqju ?  
+[𓏘](𓏘) qur cairn  
+[𓊖](𓊖) [kur](kur) [gorod](gorod)  
+[𓐍](𓐍) kreis circle  
+[𓎡](𓎡) cup  
+[𓎼](𓎼) giebel  
+[𓆓](𓆓) dqju ?  
 
+Q was a complex sound now simplified to C/K:  
+ტკივილი tˀkˀivili  Qual (pain)  
+
+There were two variants: QP and TQ  
+
+sound | sign | meaning  
+--|------|--------  
+QA	| [[𒋡]] | K:kilo⋍1l [[𒄥]] Kor [[𒄖]][[𒌑]] qû  
+QA2	| [[𒂵]] | carry  
+QAR	| [[𒃼]] | 𒈦𒄘𒃼 Tiger  
+QI2	| [[𒆠]] | Geo [[Kur]]  
+QI4	| [[𒄄]] |gyr: go/turn  
+QUM	| [[𒄣]] |kill⇔umkommen  
 
 A38	𓀫	qiz	Qus ↔ magic?  
 D56	𓂾	sbq	Podes  

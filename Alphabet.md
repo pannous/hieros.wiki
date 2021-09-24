@@ -1,14 +1,20 @@
+As the Sumerian and Egyptian early dynasties share common origins, the writing system initially looked rather similar:  
+![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Tableta_con_trillo.png)  
+Kish tablet 3500 BC  
+
 These are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [Gardinger signs](Gardiner-signs). You can search and enter those signs with the online [Dictionary/Keyboard](http://hieros.pannous.com/)  
+
+[[Akkadian]] [[Greek]] [[Coptic]] [[Gothic]] alphabets show similar traces of [[silent]] components.  
 
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.  
 
-This is the work in progress version of the alphabet. For a more conservative version go [Home](Home).  
+Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc) are derived from the Egyptian syllable-extended alphabet and/or the pure [[Ugaritic]] alphabet of 1400BC. The brilliance of the Egyptian alphabet is that they uses common Sumerian signs and applied them in a free standing, non [[determinant]] way.  
 
 The coherence of signs, meaning and 'cognate' sounds is striking, but if nothing else these are excelent mnemonics (for Germans):  
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger-signs) | comment |  
 |-----|--|--|-------|  
-a|[𓄿](𓄿)|Aar|[Air](Air) al'pha[𓃾](𓃾)  
+a|[𓄿](𓄿)|Aar|[Air](Air) al'pha[𓃾](𓃾) earn=ea[gle](gul)  
 A|[𓂝](𓂝)|Arm|á 𒀉 PIE *h₂erm haraṇa (hand)  A&O𓂣דראע𐤂 अस aṃs dharma  etc  
 b|[𓃀](𓃀)|Bein|پَا 𒉽𒄬pap-half/pa-demi/ƥođ/ƥleɠ𓂾jambone𓄹𓄻 [𓋁](𓋁)  𒁇bar/par 𒈦ban  
 c|[𓍿](𓍿)|Ceh Z𓊃S𓋴| ⵛappa[𓏘](𓏘)[𓎡](𓎡)𓍿 TS/ST  ⵛ toe Tau? 𒄑  
@@ -63,3 +69,17 @@ In some cases both approaches seem legitimate, in others it seems more natural t
 * 𓍋[𓃀](𓃀)[𓏲](𓏲)[𓄛](𓄛)[𓏪](𓏪) L'Ban[ther](𓄛)  
 * 𓍋𓃀𓅱𓃰 El'Phan(ter)  
 * 𓍋𓃀𓏲𓃮 El Panther  
+
+
+Through contract with demotic priests, medieval Arabian scholars Al-Idrisi (Anwar: 100f) and Al-Qalqashandi (Subh 3: 20) knew that the ancient Egyptians, whom they call al-qibt al-awal, had 32 to 36 letters in their alphabet. They both referred also to the fact that Coptic was linked to the ancient Egyptian language by calling the latter al-qibitiyah al-ula (the First Coptic). Source: [ancient-egypt-in-medieval-arabic-writings](https://www.pdfdrive.com/egyptology-the-missing-millennium-ancient-egypt-in-medieval-arabic-writings-d167831329.html)  
+
+
+
+Signs which appear outside their deterministic context and are thus used as letters or syllables are listed in the [[extended alphabet]].  
+
+
+The use of the Egyptian extended alphabet surely led to shifts in the spoken languages via phenomena such as https://en.m.wikipedia.org/wiki/Spelling_pronunciation  
+
+Recent research shows that knowledge of the Egyptian alphabet and its phonetic values was never completely lost and European scholars in the 19ths century might have drawn on Arabian sources:  
+
+![IMG_2060](https://user-images.githubusercontent.com/516118/93327368-7d1b4a00-f81a-11ea-8d78-b0a74ec4bb51.jpeg)  
