@@ -35,11 +35,13 @@ bangs 𓃇 pony 𓈖𓃀𓂧𓏏[[𓁸]] ein(ge)bindet:tress
 377 夫   fu1 PA/PO*  porter/husband/man  fū:夫:⿻二人 èr rén  
 92  本   ben3    BAND √ BIND     BIN√/roots or stems of plants/origin/source/this/the current/root/foundation/basis/(a measure word) běn:本:⿻木一 mù yī  
 
-wěi 委 "bent" Wakoku 倭国 japan 本 逶 "winding" ǎi 矮 wò 臥
+wěi 委 "bent" Wakoku 倭国 japan 本 和 balance 逶 "winding" ǎi 矮 wò 臥
 
 𓍬 wound 𓏲 𓍢 wirbel vɛɾkʰ wirk werk wrack  
 
 ⇔ [[jux]] [[join]] [[gang]] ⇔ [[bank]]  
+
+penis ?
 
 𓊪 𓈖 𓈎||bail out (a boat)|panic @ banque  +++ / bank : `ufern` ⋍ abspringen  
 𓊪 𓈖 𓈎||bale out (sic water)|bale 𓊪𓈖 wende ⋍⋍  
