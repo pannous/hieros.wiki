@@ -13,6 +13,8 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine, [[𒆪]][[𒉡]] τιμή …  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
 
+3rd neutrum 𓋴𓏏 cet [[that]]
+
 The differend casi are related to [[numbers]] :  
 1. [[𒆪]] ek  
 2. [[𒌆]] tu  

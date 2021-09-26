@@ -10,6 +10,7 @@ A Wanderwort for 'black' (spot):
 
 שחורה \ שְׁחֹרָה‎ sh'khorá bridges the other Wanderwort for 'black':  
 [𓐍](𓐍) 🌑 kara 柴chai char-coal-color-gray > 柴chai > 色 shai3/se4/ 黑hei > 阂 he  
+𓎡 𓎡 𓅱 𓇰   darkness
 
 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|𓐍 kar=black  Kar-Schwarz  
 𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)|Kar-Schwartz  
@@ -21,3 +22,16 @@ black water [𓈙](𓈙)[𓆷](𓆷)[𓇏](𓇏)[𓇐](𓇐) swamp/shad
 
 
 Black=Sabbath 𓋴 𓃀 𓂧 [[7]]th color? spät 􀆴 ☀ ?  
+
+
+𓃩  
+
+𓇓 𓅱 𓏏 𓏮 𓁣 Seth <> [[schwarz]] :
+
+𓇋 𓀁          Oh
+𓇓 𓅱 𓏏 𓏮 𓁣   Seth
+𓎟 𓈖        Lord of ...
+𓎡 𓎡 𓅱 𓇰   darkness
+𓇋 𓀁          oh
+𓇋 𓋴 𓆑 𓏏 𓏮 𓅪 𓀀    evildoer
+𓅭 𓀁 𓅭 𓃀 𓀭       son of Geb

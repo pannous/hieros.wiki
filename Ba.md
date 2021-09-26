@@ -1,5 +1,7 @@
 [[𓃀]] [[b]]  
 [[𓅽]] Ba bird bard breath Bote 魄 po4 псэ psă  
+𐌱𐌰 Gothic pre- and -suffix for [[be]] (do)
+
 
 Ba's were the souls of the deceased: birds acting as singing [𓅓](𓅓)[mes](Musen)sanger Sänger angles(Boten).  
 ___ 𓎻𓅡[𓏱](𓏱) Mind  

@@ -40,7 +40,10 @@ word | meaning | preserved variants
 [[𓊶]] 𓊪 𓊋 𓀀 | cover | kâphâ חפף  
 𓊶 𓊪 𓏏 𓊮 | Kyphi incense | कपि kapi incense ⇔ καπνός smoke ⇔  Kaffee
 𓐍 𓆑 𓂝 [[𓂬]] 𓏤 | fist | χούφτα > γροθιά אגרוף g-r-p <> grab carpe capture   
+𓎡 𓆑 𓄿 𓄖 | back, (be)hind | خَلْفَ ḵalfa <> خ ل ف‎ ḵ-l-f •ḫalap halb 𓄂…𓄖
 
+
+    
 
   
 

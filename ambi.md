@@ -51,3 +51,6 @@ Father with M : Hausa:mahaifi motua/tamai@Malay…
 木剌由 (Bok-la-yu or Mok-la-yu)  
 
 мунара munara ⇔ бурана burana  Mauer/Bau (tower,menara,burg)  
+
+bein<>jaMB
+𓃀 𓎛 𓊃 𓄑 𓃔 | calf | ⲙⲁⲥⲉ mᴮase  𒀫 būru™   

@@ -65,7 +65,8 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 [𓈟](𓈟)[𓏏](𓏏)𓁐 لِيدِي‎ lēdī lady лейди lejdi λαίδη laídi?  
 𓋴 𓐟 𓄿 𓇋 𓂋 𓌗 𓀜||need|ضرورت‎ zarurat@PERs צורך \ צֹרֶךְ‎ tsórekh ضَرُورَة‎ ḍarūra@AR darben bedürfen tarve@FIN  
 
-𓏉  
+Wanderwords not familiar to the english ear:
+𓃀 𓎛 𓊃 𓄑 𓃔 | calf | becerro 𐰉𐰆𐰕𐰍𐰆‎ buzaɣu borjú > 𒀫 būru™
 
 Other wanderworts not attested in Egyptian: ?  
 𓌳𓍿𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  

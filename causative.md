@@ -127,3 +127,6 @@ q’…  q’nosva 𓂉 ყნოსვა q̇nosva (smell) 𓐍.[[nose]]𓂉
 
 Compare passive/abstract marker  
 be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  
+
+𓄋 𓊪 𓀁 | judge(ing) | 
+𓄋 𓊪 𓏏 𓏛 | judgement | päätös ++ päättää pää~𓄋~𓁷 ttää~tu/[[do]] causative <> [[tion]]

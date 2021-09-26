@@ -23,6 +23,8 @@ However the semitic branch is much broader and at its center is the word
 𓊶 𓊪 𓊋 𓀀||cover, roof over, hide oneself, take cover, droop (of eyebrows)|cover  
 𓈎 𓃀 𓎛 𓏂 𓈗||sky| qbH 𓎡𓈓 √COVER  ⇔ халлаан ciel? CURBAH? ουρανός ⇔ clouds  
 
+𓎡 𓆑 𓄖 𓏛 | uncover, unclothe, deprive, despoil | √[[COVER]] ! إكشف करि  पर्दा ~ दूर 
+
 
 
 

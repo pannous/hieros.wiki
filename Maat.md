@@ -1,4 +1,13 @@
-C10 𓁦 Maat 𓁧 "justice"  Ma`at [[𓁦]]  
+C10 𓁦 Maat 𓁧 "justice"  Ma`at [[𓁦]] truce
+Math mathematics אמת‎ emét!
+[W](mw)ahrheit 𓅓[[𓌷]]𓂝𓏏𓆄𓏛𓏥 truly truthfully true  
+
+𐎠𐎼𐎫 a-r-t /arta/ [[ortho]]
+
+𓃀 𓏤 𓌷 𓂝 𓏜 | truth | bèrdat > veridad
+𓃀 𓏤 𓌷 𓂝 𓏜 | truth | [bu]maath µb.mꜣꜥt phlegmao [[being]][[math]]
+
+
 [W](mw)ahrheit 𓅓[[𓌷]]𓂝𓏏𓆄𓏛𓏥 truly truthfully true  
 Math mathematics "law" "rules" "truth" systematics ճշմարտություն çəʃmɑɾtutʰjun  ⋍ sysmartition  
 სიმართლე  simɑrtʰlɛ  sym.arta sym.maat  (𐎠𐎼𐎫 /arta/ ⇔ аиаша ɑiɑʂɑ assure azura) => smart  

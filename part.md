@@ -1,4 +1,5 @@
 [𓐝](𓐝)  [[𓉐]]  
+[[𓄋]]𓊪𓏲𓏏𓏴𓀁 [[part]] apart > aber, but
 
 [[𒁀]] ba [[part]] [divide](2), distribute, [[ge]]**be** > give  
 𒁀 ba [[portion]], apportion  
