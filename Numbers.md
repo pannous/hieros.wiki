@@ -42,7 +42,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 3 cird [𓐍](𓐍)[𓏏](𓏏) ⲅϯ thirdh 𐎘𐎍𐎘 shams ϣⲟⲙⲛ̄ⲧ 山𓈉 some/amount  
 4 ƒeaThDur  [𓇋](𓇋)[𓆑](𓆑)[𓂧](𓂧) ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [𓊖](𓊖)𓏴  
 5 phntiu? [𓏆](𓏆)[𓈖](𓈖)[𓏏](𓏏) qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab [[ϯ]]ⲟⲩ  𓎼𓈖𓄡𓏏𓇼  
-6 sis	[𓋴](𓋴)[𓇋](𓇋)[𓋴](𓋴) ⲥⲟ[[ⲉ]]	ⲥⲟⲟ[[ⲩ]] cooyg@[coptic](coptic)		greek:shexa	   šeššet@Akkad  seta@Arab  
+6 sis	[𓋴](𓋴)[𓇋](𓇋)[𓋴](𓋴) ⲥⲟ[[ⲉ]]	ⲥⲟⲟ[[ⲩ]] cooyg@[coptic](coptic)		greek:shexa	 𒐋 šeššet@Akkad  seta@Arab  
 7 sevHwn [𓋴](𓋴)[𓆑](𓆑)[𓎛](𓎛)[𓅱](𓅱)	 ϣⲁϣϥⲉ svᵗšve 	greek:sebta?	七 qība seba@Arab  ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥  sephthen: sebt/cept 𓁶  
 8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة‎ ṯamāniya ṯ⋍f! 'samānā@Akkad  
 9 Poseidonon? [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓) #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  

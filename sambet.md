@@ -7,7 +7,7 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃𓊪𓊗
 8 'samānā@Akkad 8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة‎  ṯamāniya ṯ⋍f! 
 
 𓇼 the five stars are the missing days in the calendar year of 360+5 days 
-360 = 6×60 = 3([[Season]]s)×120 = 30×12 (months with 3 weeks à 10 days) = 10 × 36 decan constallations  
+360 = 6×60 = 3([[Season]]s)×120 = 30×12 (months with 3 weeks à 10 days) = 10 × 36 decan constallations  10
 
 𐌳𐌰𐌲𐍃 𐌰𐍆𐌰𐍂𐍃𐌰𐌱𐌱𐌰𐍄𐌴  
 đags afarsabbate  
@@ -19,7 +19,7 @@ sâmbătă Romanian
 szombat Hungarian  
 šambat Parthian šmbt  
 шәмбе (šämbe)  
-şembî @ Kurd  
+şembî @ Kurd   
 ишемби (ky) (işembi)  
 Σάββατο sabato/sambato  
 შაბათი (ka) (šabati)  
