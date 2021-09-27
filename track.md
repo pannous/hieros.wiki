@@ -19,11 +19,6 @@ MURGU [[𒈱]][[𒋞]] ⇔ मार्ग mārga (road) [[march]] ⇔ Meer?
 MA.EGIR [[𒈱]] 길 gil ڕێگە‎ rêge орук oruk < سڑک‎ saṛak [[street]]  
 [[𓈘]] = maroadan [𓐝](𓐝) 𓂝 𓏏 𓈖 𓌙 [𓈐](𓈐) 𓂻  ⇔ 𓈘𓊢𓏏𓉐=𓅓𓊢𓏏𓉐 mastaba  
 
-
-
-
-
-
 road rodh [[𓈘]] रोड roḍ raster रास्ता rāstā  
 
 Xeno branches:  

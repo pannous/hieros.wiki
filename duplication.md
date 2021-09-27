@@ -1,7 +1,8 @@
+Merge with [[doubling]]
+
 One orthographic rule of Egyptian/[[Sumerian]] seems to be stretched vowels via **duplication**:  
 𓎡 𓏏 𓎡 𓏏 𓀁		quiet  
 𓎡 𓎛 𓎡 𓎛 𓀗             ghiero : gero γέρων Greis  
-
 
 𓃀 𓂝 𓃀 𓂝 𓀢||drink|bebe bibo@Lat  
 𓃀 𓂝 𓃀 𓂝 𓈗||drink|boire  
@@ -24,3 +25,8 @@ vs:
 𓋴 𓋴 𓐟 𓅱 𓀁 | satisfaction 
 𓋴 𓋴 𓐟 𓄿 𓏊 𓏐 𓏳 | sustenance 
 √[[sess]]<[[sit]]
+
+𓎡 𓊃 𓎡 𓊃 𓀤 | dance | czczm [[duplication]] dancing 
+𓎡 𓊃 𓎡 𓊃 𓀤 | dance | cupz > кафт kaft [[duplication]]
+
+𓎡 𓏏 𓎡 𓏏 𓀁 | quiet | quiet! / chut-chut

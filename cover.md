@@ -9,6 +9,9 @@ However the semitic branch is much broader and at its center is the word
 𓎼 𓄿 𓃀 𓂢 kaf = arm  
 𓂝 𓆑 𓈖 𓀜 𓏛 cover  
 
+𓎡 𓆑 𓏛 | strip away (of sail), clear (of sky), gather (flowers) | cut / clear
+𓎡 𓆑 𓏛 | uncover, unclothe, doff (clothes), strip, deprive, despoil | √cover
+
 𓀄 cover ⇔ kauern  
 
 𓎛 𓃀 𓋴 𓋳 garment, clothes, clothing, cloth, covering|Covers < cHeBers  

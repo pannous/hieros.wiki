@@ -98,3 +98,5 @@ syn vs sonder (ohne) *sundraz (“isolated, particular, alone”) सनित�
 syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundraz (“isolated  
 
 𓋴 Strick   𓎛 𓆰 𓈖 𓋴 𓅪 constricted  
+
+𓎡 𓊃 𓎡 𓊃 𓀤 | dance | czczm [[duplication]] zusammen dancing [[con]]
