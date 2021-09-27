@@ -6,3 +6,5 @@ quack duck?
 wolf (whoul.[fair](fair))  
 
 [List_of_onomatopoeias](https://en.wikipedia.org/wiki/List_of_onomatopoeias)  
+
+https://en.m.wikipedia.org/wiki/Bouba/kiki_effect
