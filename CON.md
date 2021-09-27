@@ -96,3 +96,5 @@ and / or … with **you**
 
 syn vs sonder (ohne) *sundraz (“isolated, particular, alone”) सनितुर् sanitúr 𐬵𐬀𐬥𐬀𐬭𐬆‎ hanarə  
 syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundraz (“isolated  
+
+𓋴 Strick   𓎛 𓆰 𓈖 𓋴 𓅪 constricted  

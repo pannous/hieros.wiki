@@ -114,9 +114,8 @@ Bett/beth/bath/bad/beten ⇨ sabbath
 acha (rule) ⇨ sachem  
 acra? ⇨ sacra  
 guitar ⇨ sagittarius ƒ  
-
-
-
+photo => 𓋴𓈙𓊪𓇳 سپید‎ sapêd/saphir [𓁽](𓁽)   [[causative]]
+AN [[𒀭]] [𓇼](𓇼) => 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳 
 
 𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
