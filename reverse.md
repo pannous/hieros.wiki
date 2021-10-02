@@ -2,6 +2,13 @@
 While permutations themselves can simply be genetic mutations of words, something deeper seems to go on.  
  One reason for perfectly reversed orthography might be that during the foundation period of writing the reading order of phrases and compound signs was not set in stone. Between cultures there might have been confusion between left to right and [right to left](right-to-left) readings.  
 
+[[𓌸]]𓂋 [amore](amur) : **roma**nce 𓂋𓌹 reverse forms:
+𒊏𒅎 ra-im beloved 𓂋𓌹
+𒊏𒈬𒌑 ra-mu-ú loveliness 𓂋𓌹
+𒄿𒊑𒈬 i-ri-mu resplendent 𓂋𓌸
+𒊏𒄿𒈪 𒄿𒆠 ra-i-mi-i-ki loves you 𓂋𓌸𓎡
+𒊑𒈪𒉡 𒌑 re-mé-nu-ú compasionate
+
 𓄙 Re reverse ferse  
 𓄙 re רֶגֶל‎ régel [[leg]]@[[rind]] [[reverse]]  
 
