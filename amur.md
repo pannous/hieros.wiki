@@ -54,7 +54,7 @@ vs 𓍁 eke, Egge אַקער‎ m (aker) Acker ?
 𒀀𒈠𒊍𒍝 a-ma-as-sà aimée[d](grammar) loved, respected  
 [[𒈨]][[𒇷]][[𒍢]][[𒅎]] me-li-ṣi-im emoʳción emotion/excitement  
 
-𓌸𓂋 amore:**romance** 𓂋𓌹 reverse forms:  
+𓌸𓂋 amore : **roma**nce 𓂋𓌹 [[reverse]] forms:  
 𒊏𒅎 ra-im  beloved  𓂋𓌹  
 𒊏𒈬𒌑 ra-mu-ú loveliness 𓂋𓌹  
 𒄿𒊑𒈬 i-ri-mu resplendent 𓂋𓌸  
