@@ -1,3 +1,5 @@
+[[ma]]  acted as a [[reverse]] reading direction [[mark]]er :  
+
 Superroot connected to binding contracts, marriages, markets, meters and [[word]]s  
 
 𓅓 𓂝 𓎡||‘behold’| mark!? moyg:look  ויאמר qve yō·mer… "And said:"  
@@ -8,17 +10,17 @@ Superroot connected to binding contracts, marriages, markets, meters and [[word]
 𓅓 𓂝 𓐍 𓂋 𓉐||buyer/customer|merchand ++++  
 
 𓅓 𓂝 𓎡 𓋴||container (for documents)|marks  
-𓅓 𓂝 𓐍 𓏏||balance|⇔ Markt … DE++  ? => oreka  میزان‎ (mizân)  
-𓅓 𓂝 𓌨 𓂋 𓉐||storehouse, barn|Markt, Markurt ☿ court/guard/care/Garage  
+𓅓 𓂝 𓐍 𓏏||balance| Mark $ ⇔ Markt …  => [ma]oreka  میزان‎ (mizân)  
+𓅓 𓂝 𓌨 𓂋 𓉐||storehouse, barn|Markt, Markurt (Handels)Merkur ☿ court/guard/care/Garage  
 
 𓅓 𓂝 𓈖 𓆓 𓅱 𓏏 𓊞||day barque (of sun god)|mare.Nautic  
 
 𓅓 𓂝 𓌨 𓂋 𓅱 𓏥 𓏛||dealings, business, ordinance, arrangement (of building)|⋍marché! ⇔ TaMerika:?  
 
-𓅓 𓂝 𓌨 𓂋 𓈇 𓏤||low lying land| ⋍marsh / Mark ++  
-𓅓 𓂝 𓌨 𓂋 𓈇 𓏲||a low place|⋍marsh / Mark & Flur ++  
+𓅓 𓂝 𓌨 𓂋 𓈇 𓏤||low lying land| ⋍ [[marsh]] / Mark ++  
+𓅓 𓂝 𓌨 𓂋 𓈇 𓏲||a low place| ⋍ marsh / Mark & Flur ++  
 
-𓅓 𓂝 𓏏 𓈖 𓌙 𓅯 𓏛 𓀀||sheikh|Martin™ Markan ⇔ Malik, Kahn  
+𓅓 𓂝 𓏏 𓈖 𓌙 𓅯 𓏛 𓀀||sheikh| Martin™ Markan ⇔ Malik...[[Tan]] , Kahn  
 𓅓 𓂝 𓎡 𓀜||guard, protect, look after (horse)| mark/lock/look lambda  
 𓅓 𓂝 𓎡 𓀜 𓐍 𓅱 𓂤 𓏛||guarded and protected| mark/lock  
 𓅓 𓂝 𓍑 𓄿 𓇋 𓇋 𓏲 𓌙 𓏥 𓀀||Medjay, Police|  
