@@ -5,7 +5,7 @@
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  
 [𓌸](𓌸) Hammer [𓍁](𓍁) Hoe#mer merit, مِحْرَاث‎ miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
 𓌸 Hebel  أَحَبَّ‎ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love  
-𓌸 Hacke ma.hacken 𓌸𓂋 mögen  
+𓌸 Hacke ma.hacken 𓌸𓂋 [mögen](moye)    
 𓌸 plough 𓌸𓂋 polygamous (gram [[𓂋]])  
 
 Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://github.com/pannous/hieros/wiki/%F0%93%8A%96)  
