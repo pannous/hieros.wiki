@@ -8,7 +8,7 @@
 𓌸 Hacke ma.hacken 𓌸𓂋 [mögen](moye)    
 𓌸 plough 𓌸𓂋 polygamous (gram [[𓂋]])  
 
-Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://github.com/pannous/hieros/wiki/%F0%93%8A%96)  
+Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://camo.githubusercontent.com/316fe59307f5c2ff98338e8d2170276bc02385583f86001b9371b2cf761edc68/687474703a2f2f7777772e656779707470726976617465746f757267756964652e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30352f416e6369656e742d456779707469616e2d6172742d7468652d4c696279616e2d70616c65747465322e706e67)
 
 𓌸 (thAU')MER 𓌸 𓌹 𓌺 𓌻[𓌼](𓌼) M/B  
 𓌸 (S)mer @[PIE](PIE) QED ++  
