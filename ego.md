@@ -5,6 +5,8 @@
 
 [[𒌑]][[𒊌]] (ú-uk, “I”) Ich, ego  
 
+waga 我が "my; our" and ware 我 "I; oneself; thou" [[are]]
+
 𒌑𒆠𒂖 (ú-ke-el, “myself”) 𓎛 𓄹 𓄹 𓄹 𓀀  
 𒌑𒆠𒆷 (ú-ki-la, “myself”) 𓎛 𓄹 𓄹 𓄹 𓀀  
 
