@@ -37,3 +37,5 @@ table: "to discuss a topic at a meeting" (British English) or "to postpone discu
 
 附 fù add  : 负 fù subtract (fehl, Fuhre)
 父 fù father : 妇 fù woman : 夫 fū partner
+
+𓂸 𓏏 𓁐 | mother | parent pennt cunt

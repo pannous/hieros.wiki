@@ -15,6 +15,9 @@ bind < bin.[[do]] < bi [[2]] ⇔ combine [[part]]ner but very productive root on
 3647    弼   bi4 bind ⋍ 帮 bang    assist  bì:弼:⿲弓百弓 gōng baǐ gōng  
 2577    缚   fu2 < pʰɨo fu⋍bund to bind/to tie  fú:缚:⿰纟尃 mì bo/fu ⇔ pa̍k  
 
+𓎛 𓏏 𓂋 [[𓃒]] | yoke (of oxen) | boyinturuq boyunduruk bind 𓃀𓏴 [[reanalysis]]
+
+
 მიაბამს miɑbɑms    mob.am / me.bin.de (bind)  
 
 Questionable:  

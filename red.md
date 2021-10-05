@@ -2,9 +2,10 @@ Red [colors](colors)
 
 The following signs where consistently painted red:  
 
+
 𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם‎ adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint > ແດງ dǣng  
-𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis > qırmızı :  
-𓍿𓅓𓋴𓏞 ⋍ crimson kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴  
+𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis qırmızı :  
+𓍿𓅓𓋴𓏞 ⋍ crimson 𓍘 𓅓 𓋴 𓏞 kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴  
 𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[green](green) 𓎡𓄿⋍chroma/chlora  
 𓍃 Schlitten tan den = oxi ⋍ 赤 aka rot⇔not  
 𓂝 dan 丹 tan tain dar der(red)  
@@ -39,5 +40,11 @@ lolo le'lun লাল lal red vs lemon
 𓏏 𓅓 𓎛 𓌆 [Libyans](Libyans) ⇔ .T.M.Hr aDaMaH? TiMoor? @ Mali<Moor < 𓅓𓎛 < Miger > Niger  
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| ⇔ Timber, Timbuktu ⵜⵏⴱⴾⵜⵓ, ⵜⵉⵏⴱⵓⴽⵜⵓ bâkhtàr باختر = Sun-Set vs 旦 dan4 = dawn  
 𓍿𓅓𓋴𓏞 ⋍ crimson kırmızı クリムゾン 🔴⚫  
+
+Tyrrhenian Etruscans = Rasenna Rosen < Rot
+Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσις à [[Troy]]
+
+<> ἐρυθρός erythros 
+
 
 QED  

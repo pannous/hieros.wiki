@@ -48,3 +48,6 @@ UD5	| [[𒍚]] | uzud⋍αἶγες ([[goat]])
 UDU	| [[𒇻]] | Eud < gut/goat  
 
 αἶγες ⇔ phaigs ⇔ Bock ⇔ fuck? (αἶγες ⇔ geile sau?)  
+
+Instruments: guitar, gaita ? 
+https://en.wiktionary.org/wiki/gaita#Portuguese

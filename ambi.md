@@ -54,3 +54,9 @@ Father with M : Hausa:mahaifi motua/tamai@Malay…
 
 bein<>jaMB
 𓃀 𓎛 𓊃 𓄑 𓃔 | calf | ⲙⲁⲥⲉ mᴮase  𒀫 būru™   
+
+
+𓎛 𓏏 𓂋 𓃒 | yoke (of oxen) | boyinturuq boyunduruk  Bo𓏥 drag
+𓎛 𓏏 𓂋 𓃒 | yoke (of oxen) | моюнтурук moyunturuq  𓏠𓈖𓏏𓃒𓏪  moyun™ “Muh𓏥” track
+
+𓂧 𓎼 𓅓 𓏪 𓀀 𓁐 | be speechless | dugmbi 𓏪 dymber 𐌳𐌿𐌼𐌱𐍃 dumbs

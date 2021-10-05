@@ -1,4 +1,4 @@
-[𓆓](𓆓)𓂧 Dice [[𒅗]] DUG talk tongue ⇔ [[song]] = [[𒊕]] saĝ sagen  
+[𓆓](𓆓)𓂧 Dice 𓂧𓌪 [[𒅗]] DUG talk tongue ⇔ [[song]] = [[𒊕]] saĝ sagen  
 [𓆓](𓆓)𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / [[𒆠]] 𒉈 𒈠 qí-bí-ma :  
 [𓆓](𓆓)𓂧 quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  ⇔  Hadith  
 [𓆓](𓆓)𓂧 θātiy (old persian)  
@@ -59,3 +59,6 @@ write დაწერს  dɑ t͡sˀɛrs  dice touch do.scri.ban ⇔ яздан 
 
 ზომავს  zɔm ɑvs 𓋴𓈖𓍿𓍰  zome ⇔ sym 𓍰 𓏏  𓌓𓏏𓏤  
 VOICE   ձայն    δɑjn    "sayin ⇔ տոն     tɔn   Ton"  
+
+𓂧 𓌪 | pronounce, proclaim (name), mention (by name), be renowned (of office) | decry decret? decut ? ←
+𓂸 𓏏 𓂋 𓌙 𓌙 𓏛 𓏥 | fame, renown | δόξα dóxa 

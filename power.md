@@ -4,6 +4,9 @@
 [[𓄇]] Powⁿᵗer potenza 
 [[𓄈]] boss basileo <> bos [[𓃾]][[𓃒]] bull
 [[𓄊]] 
+[[𓅜]] 𓐍 𓏛 ἀρχή arkhḗ …archy (authority, power) Wache
+[[𓅜]] 𓐍 𓏛 κρατία kratía “power, rule”
+
 𓃀  di:walk direction al[[akt]]u act in-di [[ante]]  
 𓃀  pota > potenza potis ⋍ [[𓄇]] panther paw [[power]] 𐀤𐀊  
 𓂝 brachio > force, power  

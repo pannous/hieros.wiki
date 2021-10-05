@@ -11,3 +11,5 @@
 𓇸 neu new nián 年 년 NYEARN  
 
 𓏠𓈖 内hi'nèi=herein內 入  午wǔn:noon⋍牛:niú⋍年:nián:nyearn! Ochsen Zählung  
+
+ᛡ ᛄ [Gēr](ger) <> year ᛃ ᛅ ᛆ 𓆳
