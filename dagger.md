@@ -1,0 +1,111 @@
+# dagger
+
+Important [[wanderwort]] as it was used as a Letter in many early alphabets (source?)
+
+Also related to articles and word separator [[𒁹]] [[dash]] 
+
+𓂧 𓋴 𓌪 | knife | dagger Degen dague dāo 刀 thikë dācus @ Dacian? older! 
+
+dagger Dolch dork dirk (knife) <> dick [[𓂸]][𓂭](𓂭) zeigen tick [[causative]] sTick  *(s)teyg- 
+
+Also according to ancient traditions, knife was an ethnonym for Saxons Massagetes Germans:
+
+大戈  da.gē 个 gèr Ger : spear, halberd             成,式,弐,戦
+
+[[𒄉]] 𒄈 GIR2, GIŠ, GÍR [198x] = knife, dagger, razor, sword | UL4.GAL = sword  
+
+[[Gwer]] guard wehr 我  wo3 WE/WIR
+
+ᛡ ᛄ Gēr <> year ᛃ ᛅ ᛆ 𓆳
+
+[𓏏](𓏏) Dell/Tell [dual](Dual)  
+[Δ](δ) deltal  
+[𓇮](𓇮) dorn / thorn  
+[𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
+
+𐀅
+
+DAC [[reverse]] of CUT 𓈙 𓂝 𓏏 𓄬 𓌪
+
+𒌓𒌓 DAG Tag
+𒁖
+𒍴   DAG3
+
+𒂼 dagal [745x] = (to be) wide / broad; width, breadth  
+
+dash <> 𓏏 𓈙 𓃀 𓏴 smash 
+
+<> dài 袋 Tasche ? 
+
+𓌪 𓏏 𓏤 | knife | cutto
+
+T30 𓌪   knife   cut combination of  T30 and  T28                  
+T31 𓌫   Schnitt snt knife                   
+T32 𓌬   escort      knife-sharpener                 
+T33 𓌮           knife-sharpener of butcher                  
+T34 𓌰   knife   Messer  'butcher''s knife'                  
+T35 𓌱   knif    mess    'butcher''s knife'                  
+
+𓎛 𓅓 𓅓 𓈔 𓏤 | surgeon's knife ? |
+
+
+𓈙 𓂝 𓌪 | cut off, cut up, cut down, hew (ship) | 
+𓈙 𓂝 𓏏 𓄬 𓌪 | knife | <> cut / <> spade
+𓈙 𓂝 𓏏 𓄬 𓏛 𓌪 | knife | cut <> off?
+
+
+𓋴 𓆑 𓏏 𓌪 | knife | *Svitcian savik@Norse wetzen
+𓋴 𓆑 𓏏 𓌪 | knife | SNT,CVT,SVK,CVK SAX сэ     seax šastrī! savik סַכִּין scian@Irish skin sowu@Paraguay
+𓋴 𓆑 𓏏 𓌪 | knife | Schnitt,knaiv…++ Sachsen سِكِّين‎ sikkīn<>sickle^^ चाक़ू CVT>couteau cãtsut 𓋴𓆑 Sensen
+
+Stechen (s)Tick
+    *(s)tig-yé-ti (ye-present)[2]
+        Proto-Hellenic: *stiďďō
+            Ancient Greek: στίζω (stízō)
+    *(s)téyg-e-ti
+        Proto-Indo-Iranian: *táyǰati
+            Proto-Indo-Aryan: *táyȷ́ati
+                Sanskrit: तेजते (téjate)
+        Proto-Italic: *steigō[5]
+            Latin: (īn-)stīgō
+    *(s)tig-e-ti[6]
+        Proto-Germanic: *stikaną
+    *(s)téyg-os ~ *(s)téyg-es-os
+        Proto-Indo-Iranian: *táyǰas
+            Proto-Indo-Aryan: *táyȷ́as
+                Sanskrit: तेजस् (téjas)
+    *(s)tig-tó-s
+        Proto-Indo-Iranian: *tiktás
+            Proto-Indo-Aryan: *tiktás
+                Sanskrit: तिक्त (tiktá)
+    *(s)tig-mó-s
+        Proto-Indo-Iranian: *tigmás
+            Proto-Indo-Aryan: *tigmás
+                Sanskrit: तिग्म (tigmá)
+    *(s)tig-ró-s
+        Proto-Indo-Iranian: *tigrás
+            Proto-Iranian: *tigráh
+                Avestan: 𐬙𐬌𐬖𐬭𐬀‎ (tiγra)
+                Old Persian: 𐎫𐎡𐎥𐎼 (t-i-g-r /tigra/)
+    *(s)téyg-yōs ~ *(s)tig-is-és
+        Proto-Indo-Iranian: *táyǰyas
+            Proto-Indo-Aryan: *táyȷ́yas
+                Sanskrit: तेजीयस् (téjīyas)
+            Proto-Iranian: *táyǰyah[7]
+                Middle Persian: [script needed] (tyc /tēz/)
+                    Persian: تیز‎ (tiz)
+                Kurdish:
+
+                    Northern Kurdish: tîj, tûj‎ (tûj)
+                    Central Kurdish: تیژ‎ (tîj), تێژ‎
+
+    (s)téyg-mn̥ ~ *(s)tig-mén-s
+        Proto-Hellenic: [Term?]
+            Ancient Greek: στῐ́γμᾰ (stígma)
+
+Unsorted formations
+
+    Proto-Germanic: *þistilaz
+    Proto-Indo-Iranian: *tikšnás
+        Proto-Indo-Aryan: *tikṣṇás
+            Sanskrit: तीक्ष्ण (tīkṣṇá)
