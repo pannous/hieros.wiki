@@ -8,6 +8,8 @@ universal PIE noun suffix with recognizable variants
 
 [[𓄺]] Cera scare skele[ton](tion)
 
+-tion < -[[ting]] -[[Ding]] -[[doing]] -tung  > [[tun]] -ung
+
 մեծություն  mɛżutʰjun  
 suffix see [[ty]] [[on]] [[ter]]  
 
