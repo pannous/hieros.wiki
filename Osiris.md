@@ -1,6 +1,6 @@
 𓂀 Horus eye = Osiris  
 [[𓊩]] 𓁹 [[Tyrant]] Horseyer = Osiris  
-𓊨 𓁹||Osiris|Astair > 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) 
+𓊨 𓁹||Osiris|Astair 𓇼𓇽 > 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) 
 𓊨 𓁹 𓀭||Osiris| Stier Stigma  
 𓄺 𓂋 𓀭||(divinity) Osiris| ⇔ Osteor
 𓄺 𓂋 𓀭||(divinity) Osiris| Quasiris Кость Kostkar
