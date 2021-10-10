@@ -1,16 +1,17 @@
 Georbis  Γη  Γῆ Gêᵒⁿ orbis  
 
+♁ gaia⋍geo⋍gu古gǔ⋍ge⋍ki⋍'earthu ⏚ ⼟  
+
 [[𓎤]] 𓃀 𓃀 𓈅 𓏥||earth|𓎤-b-br-𓈅 Corbis  Жер Cer [Kur](kur)beith q'habit  Sh-b-bn-𓈅  
 𓅬 𓃀 𓀭||(divinity) [Geb](geb) (the Earth god)| Ge.Buddha? Gupta 𓎤 𓃀 𓃀  
 𓅭 𓃀 𓀭	  [Geb](https://en.wikipedia.org/wiki/Geb)  Seb of serpents, 
-𓅬 𓃀 𓀭||(divinity) [Geb](geb) (the Earth god)| Originally Keb Cheop Coptos [Kur](kur)beith?
+𓅬 𓃀 𓀭||(divinity) [Geb](geb) (the Earth god)| Originally Keb Cheop Coptos [Kur](kur)beith? 
 𓎤 𓃀 𓅂 𓊖||(locality) Koptos|  
 𓎤 𓃀 𓅂 𓊖 𓈺||Koptos @ ! (Herui) The two falcons|Gebtwo! (Coptos) Qift  
-𓅭 𓏏 𓏮 𓅭 𓃀 𓀭||son of Geb|  
+𓅭 𓈖 𓏮 𓅭 𓃀 𓀭||son of Geb|  
+𓅭 𓏏 𓏮 𓅭 𓃀 𓀭||son of Geb| Kind o Kanibalt?
 
 [𓋹](𓋹)  
-
-♁ gaia⋍geo⋍gu古gǔ⋍ge⋍ki⋍'earthu ⏚ ⼟  
 
 Earth:  
 𓇯𓏏 Air.d 𐌰𐌹𐍂𐌸𐌰 airþa earth אֶרֶץ‎ 'érets  
