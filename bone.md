@@ -1,4 +1,4 @@
-[[𓌟]] [[𓄻]] [[𓄹]] bone 𓊃𓊪𓄻 spine  [[𓐎]] pain 𓄯 [[born]]
+[[𓌟]] [[𓄻]] [[𓄹]] bone 𓊃𓊪𓄻 spine  [[𓐎]] pain Bein [[𓃀]] bone [[𓄯]] [[born]] 
 
 𒁀𒉡[[𒌑]] 𒃮𒊏 ba-nu-ú qab-ra : bone grab-à : progenitor(s) in the grave  
 
