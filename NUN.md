@@ -8,7 +8,7 @@
 
 # NIN  femiNine  
 𓌢 𓈖 𓏏 𓁐 | sister |  𒈾𒀀𒈾𒀸𒊑𒅖 (si)nānatris  
-𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ niño new youth  
+𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ niños niñas new youth  
 [[UM]] [[𒌝]]⋍[[𒉒]] [[NIN]]DA ⇔ [[Dame]]  
 [[𒊩𒈠]] NIN  nu nun niña   (feminine)  
 𓈖𓈗 naine = dwarf < [naine](nun) “woman, wife” ⇔ [[gyne]] 𓈖𓈗 Ne[ger](slave)  
