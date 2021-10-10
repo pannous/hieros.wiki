@@ -1,7 +1,12 @@
 -𓌙 tion -tang -𓏏𓅱𓍱 -[[𓏛]]  
 -ition *-tyon -ity -ety ty  
 -ութիւն -utʿiwn -ություն -utʰjun  
--et[[ism]] -etion -ition  
+-et[[ism]] -etion -ition   
+-ton -[[tum]] -[[dom]] 
+
+universal PIE noun suffix with recognizable variants
+
+[[𓄺]] Cera scare skele[ton](tion)
 
 մեծություն  mɛżutʰjun  
 suffix see [[ty]] [[on]] [[ter]]  
