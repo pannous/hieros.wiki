@@ -1,7 +1,8 @@
 Articles in the egyptian language are a late invention and are represented by:
+𓇑 [[nam]] nämlicher 那 
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀   
-[[𓅮]] of [[who]]??
-[[𓃀]] [[bu]]
+[[𓅮]] of [[who]] which
+𓃀𓍢𓇩 [[bu]] what wer 𓃀𓍢 being- -पनि / भाव bhāva
 
 Many words in [PIE](PIE) and Semitic are suffixed and prefixed with ma (suffixed especially in greek).  
 
