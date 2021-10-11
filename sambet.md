@@ -6,6 +6,8 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃𓊪𓊗
 7 𐍃𐌰𐌼𐌰𐌸 gesammt samst(tag) SAMBET(Tag) semaine(week) vs 𓁶 𓏤 𓇳 𓎆 ten day week  
 8 'samānā@Akkad 8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة‎  ṯamāniya ṯ⋍f!  
 
+𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star |  צַפְרָא‎ ṣap̄rā > صَبَاح‎ ṣabāḥ (𓂧 𓍯 𓅱 diva / star )
+
 𓇼 the five stars are the missing days in the calendar year of 360+5 days  
 360 = 6×60 = 3([[Season]]s)×120 = 30×12 (months with 3 weeks à 10 days) = 10 × 36 decan constallations  10  
 

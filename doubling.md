@@ -1,3 +1,5 @@
+See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 𓄿 
+
 It appears that the duplication of letters served to indicate full/prolongued/special pronunciation:  
 
 Unlike German, which has a similar rule, the whole word or syllable is repeated, not just the vowel.  

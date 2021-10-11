@@ -1,11 +1,30 @@
 [[𓊵]] hotep هَادِئ‎ hādiʾ  
-[[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜 ¬[[guerre]] secuream?  
-salam solemn silent  
+𓎼 𓂋 𓀁 | silence | Grimm & خرس‎ ḵiris Gram & Groll / ϱro➙ Ruh! ⇔ DE/SEM++ / qarar @ SEM! ← / 
+[[𒁲]] [[salam]] ☮ < Garam 𓎼 𓂋 𓀁 
+[[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜 ¬[[guerre]] secuream?  > salamt >  صَمْت‎ ṣamt sanft 沉默 chénmò
+[[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜  σιγή sigḗ®.[am](ma) Schweigerim <> Sieger?
+𓋴 𓎼 𓂋 𓎛 𓏜  secret שקט‎ shéket سُكُوت‎ sukūt سکوت‎ sokut sükut@Turk ησυχία ἡσυχία [hē](h)sukhía 静けさ shizukesa 静寂 seijaku
+𓋴 𓎼 𓂋 𓎛 𓏜  Schweigert secret <> secluded سَكَتَ‎ sakata √sect,[[cut]]-off  سكت • skat سَكَّتَ‎ (sakkata) …
+[[𒁲]] salam solemn silent Stille < S-R-M ? < Gram 
 𓆎 [calm](salam), complete, perfect  
 [[𓆎]] 𓅓 𓏜  कामिल kāmil комил komil کامل‎ kâmel  ⇔ 𓏏 [[𓍃]] 𓅓 تَمَام‎ tamām  ⇔ langsam  
 [[𒁲]]𒈠𒃶𒈨𒂗 šilim-ma hé-me-en: (lit. "may you be healthy/prosperous") => Welcome, farewell  
 [[𓋹 𓍑 𓋴]] [[LPH]]  
 
+𓎼 𓂋 𓅱 𓀁 𓀀 | the silent man | Grimmer 
+𓎼 𓂋 𓀁 | silence | Grimm > kimya
+
 𓋴 𓈖 𓂝 𓂝 𓏞 𓏛 𓄣 𓏤||© soothe, calm|smooth ➙ soothe +++  
 𓋴 𓈖 𓂝 𓂝 𓏞 𓏛 𓄣 𓏤||© soothe, calm|salam > calm +++  
 
+𓎼 𓂋 𓎛 𓂢 𓏛 | end, cessation | ~grind / grend➙end!! / ⇔ grein,gram++
+
+
+𓐍 𓂝 𓅓 𓄈 𓄹 | throat |  garon גָּרוֹן‎ gurgel gueille cram? <> cry! gram 
+𓐍 𓂝 𓅓 𓏲 𓄈 𓄹 | throat | gurgel גָּרוֹן‎ garon *geromino гъ̀рло गला galā gueille gorge coug* cougher coug-vern  +++
+𓐍 𓅓 𓀨 𓂡 | harm (someone) |
+
+𓎼 𓂋 𓀁 qarar güài' quiet ++
+
+
+דממה‎ (he) (dmamá)  침묵 (ko) chimmuk grimmig

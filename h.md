@@ -1,7 +1,7 @@
 [𓎛](𓎛 )  
 [[𒄩]]  
 [[𓉔]]  
-[[ה]] ha < the  
+[[ה]] ha < the  article
 
 H is the final destination (before ø) of many sound change erosions over time,  
 see [[x]], [[ch]], [[sh]], [[s]], [[g]], [[d]] and [[p]]>[[ph]]>[[h]]  
