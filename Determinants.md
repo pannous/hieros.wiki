@@ -48,5 +48,5 @@ also see [dual](Dual) [plural](Plural)  [[grammar]] suffixes
 
 𓋴 𓂋 𓅾 1. Graugans 2. Grangst > [Gans](gans) 3. 𓋴 𓂋 goose [𓋴=gamma 𓂋=os]  
 
-Possible confusions of specifiers with word reading:
-𓃀 𓎡 𓎡 𓁸 | hair | back/black-hair? 
+Possible confusions of specifiers with word reading:  
+𓃀 𓎡 𓎡 𓁸 | hair | back/black-hair?  

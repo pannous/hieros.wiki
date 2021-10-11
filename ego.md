@@ -1,11 +1,11 @@
 [[𒂷]]𒂊 ĝá-e Ego Gwo 我 ngo5 [[eigen]]  < [[hegen]] @ [[𓀂]] hacke  
 
-𓀁 ᶥⲕᶥ EGO ich [[pronouns]]
+𓀁 ᶥⲕᶥ EGO ich [[pronouns]]  
 𓀁 क qui que ki  
 
 [[𒌑]][[𒊌]] (ú-uk, “I”) Ich, ego  
 
-waga 我が "my; our" and ware 我 "I; oneself; thou" [[are]]
+waga 我が "my; our" and ware 我 "I; oneself; thou" [[are]]  
 
 𒌑𒆠𒂖 (ú-ke-el, “myself”) 𓎛 𓄹 𓄹 𓄹 𓀀  
 𒌑𒆠𒆷 (ú-ki-la, “myself”) 𓎛 𓄹 𓄹 𓄹 𓀀  
@@ -14,7 +14,7 @@ The complicated form for "I" 𓏌𓎡𓍢 urkwoʳ is echoed in
 Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > ego Ick, Ich, wez (us,our)  
 
 In it's old reading 𓏌 nur > urn 𓏌 it reads as :  
-𓏌𓎡[[𓍢]] urnkwo > anaku 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ ʾānôḵî 我 ngo5 and Phoenician 𐤀𐤍𐤊‎ ʾnk 𐤀𐤍𐤊𐤉‎ ʾnky “I” 𓇋𓀀 𒁹𒆪 Ĩku 
+𓏌𓎡[[𓍢]] urnkwo > anaku 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ ʾānôḵî 我 ngo5 and Phoenician 𐤀𐤍𐤊‎ ʾnk 𐤀𐤍𐤊𐤉‎ ʾnky “I” 𓇋𓀀 𒁹𒆪 Ĩku  
 
 The r component becomes evident in the reading and meaning of [[𒊌]] as •URS (bear) => ours!  
 

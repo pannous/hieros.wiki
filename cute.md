@@ -1,6 +1,6 @@
-𓎡 𓏏 𓏏 [𓅪](𓅪) छोटा choṭā short
-𓎡 𓏏 𓅪  pettiness 
-𓎡 𓏏 𓎡 𓏏  | little dog? | Köter कुत्ता kuttā 
+𓎡 𓏏 𓏏 [𓅪](𓅪) छोटा choṭā short  
+𓎡 𓏏 𓅪  pettiness  
+𓎡 𓏏 𓎡 𓏏  | little dog? | Köter कुत्ता kuttā  
 
 cute is a [wanderword](Wanderword) meaning small/short (𓋴 𓏏 𓎡 𓈖 𓂻)  
 derived from the megaroot √[cut](cut)  

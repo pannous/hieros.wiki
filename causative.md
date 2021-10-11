@@ -51,7 +51,7 @@ guild/gold/Geld => skéltis Schuld
 Himmel ⇨ schimmer => shine <= Son™ ??  
 dreel(wheel) ⇨ control  
 creel 𓐍𓈖𓏛 ⇨ 𓋴𓈖 𓐍𓈖𓏛 control ©  
-moot ⇨ [[smooth]] 𓋴 𓈖 𓂝 𓂝 𓏞 𓏛
+moot ⇨ [[smooth]] 𓋴 𓈖 𓂝 𓂝 𓏞 𓏛  
 way ⇨ convey  
 way [𓍑](𓍑)𓄿  ⇨ 𓋴𓅱 𓍑𓄿𓂻 convey  
 bend ⇨ serpent ⇔  ἕρπω (hérpō) [harpy](harpy)!  
@@ -114,8 +114,8 @@ Bett/beth/bath/bad/beten ⇨ sabbath
 acha (rule) ⇨ sachem  
 acra? ⇨ sacra  
 guitar ⇨ sagittarius ƒ  
-photo => 𓋴𓈙𓊪𓇳 سپید‎ sapêd/saphir [𓁽](𓁽)   [[causative]]
-AN [[𒀭]] [𓇼](𓇼) => 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳 
+photo => 𓋴𓈙𓊪𓇳 سپید‎ sapêd/saphir [𓁽](𓁽)   [[causative]]  
+AN [[𒀭]] [𓇼](𓇼) => 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳  
 
 𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
@@ -127,5 +127,5 @@ q’…  q’nosva 𓂉 ყნოსვა q̇nosva (smell) 𓐍.[[nose]]𓂉
 Compare passive/abstract marker  
 be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  
 
-𓄋 𓊪 𓀁 | judge(ing) | 
-𓄋 𓊪 𓏏 𓏛 | judgement | päätös ++ päättää pää~𓄋~𓁷 ttää~tu/[[do]] causative <> [[tion]]
+𓄋 𓊪 𓀁 | judge(ing) |  
+𓄋 𓊪 𓏏 𓏛 | judgement | päätös ++ päättää pää⋍𓄋⋍𓁷 ttää⋍tu/[[do]] causative ⇔ [[tion]]  

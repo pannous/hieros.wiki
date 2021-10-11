@@ -45,8 +45,8 @@ itˀqˀvis    out.qvis  𐌵𐌹𐍃𐍃 𐌵𐌹𐌸𐌰𐌽 say!
 
 "uma Tüchle, máo.textile 毛 "  
 
-Darginian, Avar and Chechen are closets related to [[Yamnaya]]
+Darginian, Avar and Chechen are closets related to [[Yamnaya]]  
 
-![](https://external-preview.redd.it/A3BlUILB57bNe-JTKansx06y7sERa8v6SgRr7EP7BkA.png?auto=webp&s=d4826b0c5add20a5dac076fdd1434730631dc03c)
+![](https://external-preview.redd.it/A3BlUILB57bNe-JTKansx06y7sERa8v6SgRr7EP7BkA.png?auto=webp&s=d4826b0c5add20a5dac076fdd1434730631dc03c)  
 
-![](https://upload.wikimedia.org/wikipedia/commons/4/4a/Northeast_Caucasus_languages_map_en.svg)
+![](https://upload.wikimedia.org/wikipedia/commons/4/4a/Northeast_Caucasus_languages_map_en.svg)  

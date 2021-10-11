@@ -12,4 +12,4 @@
 
 𓏠𓈖 内hi'nèi=herein內 入  午wǔn:noon⋍牛:niú⋍年:nián:nyearn! Ochsen Zählung  
 
-ᛡ ᛄ [Gēr](ger) <> year ᛃ ᛅ ᛆ 𓆳
+ᛡ ᛄ [Gēr](ger) ⇔ year ᛃ ᛅ ᛆ 𓆳  

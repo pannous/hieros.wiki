@@ -152,9 +152,10 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 5 punch 𓏅 punsch panj  
 5 punch [𓂬](𓂬) πυγμή pugmḗ pugno panj πέντ[ε](ε) بونية‎ bonia  
 5 point 𓂧 𓇋 𓏏  [sic] 𓇼 χoit 𓂭 point 5th order pent planet phunfth 5 五 wǔ 	PAN-theon 𓇼 = 5 AN 𓇻  
-5 chanith 𓂧𓇋𓏏 #dwj ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 djw dqujen 5 ?  'HandKante'  
+5 quīnque •qⲓmq khamsa@Arab  
+5 chanith 𓂧𓇋𓏏 ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 djw dqujen 5 ?  'HandKante'  
+5 #dwj (sic) 𓂧𓇋𓏏  
 5 ⲧⲓⲟⲩ 'djw' ψyn?	fünf/pent  which 'd'? ƭ <<< Ⲧoɣ Ϯo  ⇔ pstuan𓇼  
-5 quīnque khamsa@Arab  
 5 [ⲉ](ⲉ) psi'on  
 6 sis	𓋴𓇋𓋴 			greek:shexa		ce/cooyg@copt   šeššet@Akkad  seta@Arab  
 7 sevhen 𓋴𓆑𓎛𓅱	 	sephthen: sebt 𓁶 cept=stool=𓋴𓃀𓏏 greek:sebta?	七 qība seba@Arab  
@@ -181,7 +182,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 10 Shin ⵜ vs sir 𑀓 = 4 @Brahmi  
 10 tent 𓎆   2nd order  [𓏏](𓏏) ten @ sumer ("DON")  
 10 dent 𓎆 'zahn' Zehn vs Zehen dah@persi  ma.dan :  
-10 µTen 𓎆 #mDw vs #mDj  ⲘⲎⲦ / ⲘⲦⲈ @copt umpteen µ⋍1x10 khamsa*twin 5x2 decim 2x5 µtwon:  ⲘⲎⲦ⋍Ten backwards  
+10 µTen 𓎆 #mDw vs #mDj  ⲘⲎⲦ / ⲘⲦⲈ @copt umpteen 5x2 µ⋍1x10 5x2 decim 2x5 µtwon:  ⲘⲎⲦ⋍Ten backwards  
 10 µTen 𓎆 umpteen pathun பத்து [the](the) ten  
 20 µTwenty! 𓎆𓎆 #mdwtj ! 10*2 / 2*10 30maabe 40qvame? 50djjw 60sisin 70sevhjn 80 8mene 90 poseidón psdjw  
 100 cent 𓍢 #št #šnt shund' 𓊃 centipede=cenpod𓊃𓊪𓅮!!   ϢⲎⲦ = ShmHt ShHnT = cent  
@@ -301,4 +302,4 @@ Enigma :
 9   ⲑ   ⲑϯ  …  ⇔ ⲯⲓⲧⲉ [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓) #psD(w)  
 10      ⲓ   ⲓϯ  zaint  
 
-[𓇑](𓇑)[[𓇓]][[𓇔]] naTUR (uNa.Two.Ri) 1
+[𓇑](𓇑)[[𓇓]][[𓇔]] naTUR (uNa.Two.Ri) 1  

@@ -47,9 +47,11 @@ EG||meaning|note
 𓊪 𓈖 𓂝 𓊛||turn upside down, turn (the eyes against someone)|wenden pöör̃ama  
 𓊜||turn upside down|  
 
+𓆱 𓐍 𓏏 𓂽||retire, retreat|υποχώρηση ypochórisi  
+𓆱 𓐍 𓏏 𓂻||retire, retreat, (re)turn, reverse  |cretire @ Krete? < contra(ire) ?  
 
 𓐍 𓏏 𓆑 𓁷 𓏤||in front of, in the presence of|κᾰτᾰ́ 𓆑 [[of]]/[[von]]  
 𓐍 𓏏 𓆑||enemy|χθρός cetervi *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet!  
 𓐍 𓏏 𓆑||enemy|opponent, contrahent, [[con]]+‎trahō (“drag”)  
 𓎡 𓏏 𓐍 𓏏 𓏛 𓀀 𓏥 others > 𓎡 𓏏 cetera etc ceteri 𓎡 𓇋 𓇋 > hetero > [[other]] …  
-𓎡 𓈖 𓏏 𓅪  𓏥 | dislike (of someone) |  contra …
+𓎡 𓈖 𓏏 𓅪  𓏥 | dislike (of someone) |  contra …  

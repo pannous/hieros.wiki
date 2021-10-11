@@ -60,6 +60,6 @@ write დაწერს  dɑ t͡sˀɛrs  dice touch do.scri.ban ⇔ яздан 
 ზომავს  zɔm ɑvs 𓋴𓈖𓍿𓍰  zome ⇔ sym 𓍰 𓏏  𓌓𓏏𓏤  
 VOICE   ձայն    δɑjn    "sayin ⇔ տոն     tɔn   Ton"  
 
-𓂧 𓌪 | pronounce, proclaim (name), mention (by name), be renowned (of office) | decry decret? decut ? ←
-𓂸 𓏏 𓂋 𓌙 𓌙 𓏛 𓏥 | fame, renown | δόξα dóxa <> dice dick
+𓂧 𓌪 | pronounce, proclaim (name), mention (by name), be renowned (of office) | decry decret? decut ? ←  
+𓂸 𓏏 𓂋 𓌙 𓌙 𓏛 𓏥 | fame, renown | δόξα dóxa ⇔ dice dick  
 

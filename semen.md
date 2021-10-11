@@ -9,9 +9,9 @@
 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥||seed, posterity|seed<deed  
 
 
-𓂸 𓏏 𓅱 𓏏 𓏥 | semen | θορός thorós √turn,stir <>  θρῴσκω thrṓiskō spring <> offspring
-𓂸 𓏏 𓅱 𓏏 𓏥 | semen | θορός thorós <> retas रेतस् √turn,stirred causative s-dreht
-𓂸 𓏏 𓅱 𓏏 𓏥 | semen |  თესლი tesli @ testicles
+𓂸 𓏏 𓅱 𓏏 𓏥 | semen | θορός thorós √turn,stir ⇔  θρῴσκω thrṓiskō spring ⇔ offspring  
+𓂸 𓏏 𓅱 𓏏 𓏥 | semen | θορός thorós ⇔ retas रेतस् √turn,stirred causative s-dreht  
+𓂸 𓏏 𓅱 𓏏 𓏥 | semen |  თესლი tesli @ testicles  
 𓂸 𓏏 𓅱 𓏏 𓏥 |semen | start > זֶרַע sart > Saat 씨앗 ⇔ [[𒋠]] šārtu šar 𒊬[[𓆰]][[𓇇]][[𓇐]] theRoot 𒆰 zēru  
 
 𓂸 𓏏 𓏲 𓏏 𓂺 𓏥||semen, seed, progeny, poison, ill- will|susar@Persia! ⇔ essence Soße!  

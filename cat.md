@@ -5,3 +5,7 @@
 𓎡𓏏𓏏[𓅪](𓅪) cute CatFood & Tit[Mouse](Musen) (Meise)  
 
 𓏇𓇋𓇋𓏏𓄛 Mincat Maneki-neko (招き猫) [manu](manu)  
+
+<p style="font: 20.0px Aegyptus">  
+󳤪 󳤫 󳤬 󳤭 󳤮 󳤯 󳤰 󳤱  
+</p>  

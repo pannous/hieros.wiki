@@ -41,10 +41,10 @@ lolo le'lun লাল lal red vs lemon
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| ⇔ Timber, Timbuktu ⵜⵏⴱⴾⵜⵓ, ⵜⵉⵏⴱⵓⴽⵜⵓ bâkhtàr باختر = Sun-Set vs 旦 dan4 = dawn  
 𓍿𓅓𓋴𓏞 ⋍ crimson kırmızı クリムゾン 🔴⚫  
 
-Tyrrhenian Etruscans = Rasenna Rosen < Rot
-Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσις à [[Troy]]
+Tyrrhenian Etruscans = Rasenna Rosen < Rot  
+Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσις à [[Troy]]  
 
-<> ἐρυθρός erythros 
+⇔ ἐρυθρός erythros  
 
 
 QED  

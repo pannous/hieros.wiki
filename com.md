@@ -83,9 +83,9 @@ possible old rood:
 [[𓍿]] [[syn]] 綱 ちな china [[con]] 綱 つな tsuna ⇔ Strang, Saum (rope)  
 [[𓎀]] thong 同 [tong](con)  
 
-Maybe the Eurasian [[COM]] prefix is represented in Egyptian
-𓂧 [[𓋬]] 𓅓 commune, … 
-𓂧 𓏇 𓇋 𓀜 | be joined (to) |
+Maybe the Eurasian [[COM]] prefix is represented in Egyptian  
+𓂧 [[𓋬]] 𓅓 commune, …  
+𓂧 𓏇 𓇋 𓀜 | be joined (to) |  
 
 ever, everlasting, continual, perpetual  
 sintrendel ― round, ever turning  
@@ -105,4 +105,4 @@ syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundra
 
 𓋴 Strick   𓎛 𓆰 𓈖 𓋴 𓅪 constricted  
 
-𓎡 𓊃 𓎡 𓊃 𓀤 | dance | czczm [[duplication]] zusammen dancing [[con]]
+𓎡 𓊃 𓎡 𓊃 𓀤 | dance | czczm [[duplication]] zusammen dancing [[con]]  

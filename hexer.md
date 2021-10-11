@@ -1,7 +1,7 @@
 [[𓋾]] Hekair 𓎛 𓂓 𓄿 𓀁 𓏪 Hexer, Herrscher  
 PIE *H4eğ- ‘mener, guider’ (a well-established root)  
 
-𓄖 𓊾 | (divinity) god of Magic | Hexart ® / gallow, Galgen ⇔ Galle? Kibitz Flapwing
+𓄖 𓊾 | (divinity) god of Magic | Hexart ® / gallow, Galgen ⇔ Galle? Kibitz Flapwing  
 
 
 [𓌿](𓌿) H4ew *awiğ Heu Hafer oats avena  

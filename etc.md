@@ -4,7 +4,7 @@
 [𓆖](𓆖) steady  
 https://en.wikipedia.org/wiki/Sanxing_(deities)  
 
-𓎡 𓇋 𓇋 𓂧 𓆓 | otherwise said | cetera … dit/dice/chat/ que dschat ƒalsch rum !? / kitsch ++?
-𓎡 𓏏 | (fem.) other another | etc ceteri
-𓎡 𓏏 𓐍 𓏏 𓏛 𓀀 𓏥 | others | ceteri
-𓎡 𓏏 𓐍 𓏮 𓀀 𓏥 𓁐 | others | ceteri
+𓎡 𓇋 𓇋 𓂧 𓆓 | otherwise said | cetera … dit/dice/chat/ que dschat ƒalsch rum !? / kitsch ++?  
+𓎡 𓏏 | (fem.) other another | etc ceteri  
+𓎡 𓏏 𓐍 𓏏 𓏛 𓀀 𓏥 | others | ceteri  
+𓎡 𓏏 𓐍 𓏮 𓀀 𓏥 𓁐 | others | ceteri  
