@@ -1,3 +1,11 @@
+Articles in the egyptian language are a late invention and are represented by:
+𓇑 [[nam]] nämlicher 那 
+𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀   
+[[𓅮]] of [[who]] which
+𓃀𓍢𓇩 [[bu]] what wer 𓃀𓍢 being- -पनि / भाव bhāva
+
+𓇋 𓋴 𓏏	noneclitic particle <> [[ist]] just 𓋴 𓍘	cet c'est ...
+
 Many words in [PIE](PIE) and Semitic are suffixed and prefixed with ma (suffixed especially in greek).  
 
 The standard explanation for these bound-articles is 'an' '-ing' '-one' '-ness' or 'make'  

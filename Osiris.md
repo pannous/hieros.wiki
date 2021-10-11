@@ -1,10 +1,15 @@
 𓂀 Horus eye = Osiris  
-[[𓊩]] 𓁹 [[Tyrant]] Horseyer = Osiris  
-[[𓄺]] 𓂋 𓀭||(divinity) Osiris|  Qursai ⋍ Quasiris  
-𓊨 𓁹||Osiris|Astair / Maystair / Maysit / Sitmoy / Mayosit / Mayost / Mayosti vs Mayest, Mayesty, Hermaiesti  
+[[𓊩]] 𓁹 Horseyer = Osiris  
+𓁹 𓊩 (divinity) Osiris as[[Tyrant]]  
+𓊨 𓁹||Osiris|Astair 𓇼𓇽 > 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29)  
 𓊨 𓁹 𓀭||Osiris| Stier Stigma  
-𓁹 𓊩||(divinity) Osiris  
 [[𓄺]] 𓂋 𓀭||(divinity) Osiris| ⇔ [Osteo](bone)r Australis  
+𓄺 𓂋 𓀭||(divinity) Osiris| Quasiris Кость Kostkar  
+[[𓄺]] 𓂋 𓀭||(divinity) Osiris|  Qursai ⋍ K[[horn]]ed   
+𓊨 𓁹||Osiris|Astair / Maystair / Maysit / Sitmoy / Mayosit / Mayost / Mayosti vs Mayesty, Hermaiesti  
+
+
+
 𓉪 𓏏 𓏏||the shrouded one (of Osiris)(title of Vizier)|  
 
 𓂀 Osiris cut into pieces by brother [[Seth]]  
