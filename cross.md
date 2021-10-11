@@ -1,0 +1,11 @@
+# cross  
+
+[[𓏴]] [[𓏵]] [[𓏶]] 𓐍[[𓊖]]  
+
+𓎼 𓋴 𓐟 𓄿 𓊊 | tilt | crossbar  
+𓎼 𓅱 𓈙 𓏴 𓅪 | become askew, bent, twisted, turn away, abandon  
+
+𓎛 𓊪 𓏏 𓅱 𓂘 𓆱 𓏥 | cross-timber  
+
+𓍑 𓄿 𓏴 𓊛 | ferry (one across), cross (sky)  
+𓋴 𓍋 𓃀 𓏛 𓀜 | © cross (water) |  
