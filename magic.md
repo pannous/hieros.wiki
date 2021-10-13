@@ -1,13 +1,14 @@
 𓆎𓅓𓏏𓊖 Chemic Cometeor ⲙⲧⲁⲩ  
 ⲙⲧⲁⲩ (coptic ⋍ medjay) magic medicine  
-heka Hexer 𓎛 𓂓 𓄿 𓀁 𓏪  (magician)  
+ⲙⲁⲍⲟⲥ ↔ ⲙⲁⲍⲓⲁ    magician
+ⲉⲣⲙⲁⲍⲓⲛ ↔ ⲙⲁⲍⲓⲁ      to [[charm]] (•charmazin)
+
+heka Hexer 𓎛 𓂓 𓄿 𓀁 𓏪  (magician) < trick 𓎛 𓂓
 [𓋾](𓋾) Herrscher Häscher  (ruler pursuer)  
 𓋾 Maga / Hexa ⇔ mega, maha, exa  
 [𓎂](𓎂)  
 
 [[𒆧]][[𒁍]] kiš-pu ghost-spell witchcraft?  
-
-
 
 𒊒𒅆 •spreche 𓂋𓂠 :  𒊒𒅆 … 𒀸 spreche … in ⋍ let…be…in, create!  
 𒊒𒅆 •reiche 𓂋𓂠𓂟𓂞 let-be, create!   'šub-ši'(sic)  
