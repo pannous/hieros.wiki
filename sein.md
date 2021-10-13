@@ -4,3 +4,6 @@
 [[𓃹]][[𓃺]] Wesen [[𒄷]][[𒍑]] ḫu-uš hen हूं 𒀀𒀭 < [[𒂗]] EN  
 [[𓃹]][[𓃺]] Being < 𒂗 [[𓆤]] 𓆥  
 [[𓆑]] [[𒁉]] Be Being, Es Bist  
+
+Ⰵ   Jestu   Jestu   Є, Е, Э, Ё  /ɛ/     Jestъ   Yest    is/exists   Possibly Samaritan īy ࠄ‎ or Greek sampi ϡ[30]
+Ⰹ, Ⰺ    I, Izhe     Izhe    Ι, Ї    /i/, /j/    Iže     Izhe    which is/the    <?> upsilon Y[35] or iota ϊ[30]

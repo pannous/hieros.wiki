@@ -186,3 +186,5 @@ X8	𓏙	di	deus
 X8	𓏙	rdi	reach  
 Y1	𓏛	mDAt  
 Y3	𓏞	mnhd  
+
+Ⰴ   Dobro   Д   /d/     Dobro   kindness/good   Δ 

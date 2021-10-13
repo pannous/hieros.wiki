@@ -2,7 +2,7 @@ see
 
 [[𓊮]][[𓍑]] fired pyro > φιαρός phiarós >  
 B-R-T 𓃀𓈎[[𓆭]] [[bright]] > պայծառ paycaṙ  בהיר‎ bahyr בהירה‎ behira  
-B-L-T փայլել pʿaylel bald balt > abyat (semitic) beyaz (turk)  白的 baide white  
+B-L-T փայլել pʿaylel bald balt > abyat (semitic) beyaz (turk)  白的 baide white  𓄿 𓏏 𓀜
 L-B-[T](de) > [[levante]]  
 L-B-[Q](que) levkos lykos light لَقّ‎ lagg 𓃀𓈎[[𓆭]] lacu llucir valk valg lyse  
 aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[𓇶]] (shining)  

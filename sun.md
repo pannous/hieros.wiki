@@ -13,7 +13,7 @@ R ⵕ ⵔ Ra 𓇳 日
 𒊓𒄠𒋢𒌝 śa-am-śu-um /śamśum/ Shamash sun  
 𒊓𒄠𒋢𒌝 Šamaš 𒀭𒌓 𐤔𐤌𐤔 šmš ܫܡܫܐ‎ šemša שֶׁמֶשׁ‎ šemeš شمس‎ šams 𐣴𐣬𐣴 š'meš  
 
-
+𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | asman @ Persia! / shamanurz ++
 
 [𓇳](𓇳)𒀭𒅆𒄿𒌑𒄿𒉌 Šiu̯ini = Shivini, Urartu Sun God  
 [𓇳](𓇳)Šimige, the Hurrian Sun God  
@@ -33,7 +33,7 @@ sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]
 
 dry = ցամաք żʰɑmɑkʰ < 𒀭𒌓 summer Šamaš  
 dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴𓏲𓈙𓂋𓇳  ʃr < 𓇶 Sarah 𓈙𓂋𓇳 ʃrɛ⋍dry  
-
+dry > day Tag •track 
 
 MORNING ашара   ɑʂɑrɑ  
 
@@ -52,3 +52,14 @@ MORNING ашара   ɑʂɑrɑ
 𓇳 circle ⇔ square [[𒌓]] 日 [[𒄴]]  
 
 YELLOW  դեղին   dɛɣin   dejaune 🌞  
+
+
+[[𒌓]] UD white / day  
+
+𒌓 [[Sun]] "Uta"  
+
+𓂸 𓏏 𓏏 𓇳 𓏤 | exact moment | … Tit 𓇳 !! Zeit𓇳[punkt](Tüttel) point[[𓂸]]-in-time (𓏏𓇳timera τήμερον)  
+𓂸 𓏏 𓏏 𓇳 𓏤 | exact moment | instant < 𓎛𓆰𓈖[[𓂸]]𓏏𓏏 hinc.stanca <> अधुना adhunā 𓏏𓂸 reverse
+𓄿 𓏏 𓄇 | moment, instant, time (in general) | HEUTE hoc-diem   
+𓄿 𓏏 𓇳 𓏤 | moment, instant, time (in general) | à τώρα tora <> today
+𓄿 𓏏 𓇳 𓏤 | moment, instant, time (in general) | hither? <> [ether](𓇯) 𓇯

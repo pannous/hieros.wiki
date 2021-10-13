@@ -1,0 +1,8 @@
+# proto protho first bereshid [[1]]
+
+𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ~poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS 
+𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Protheus? !!! Pater Vater Petrus++++ <<
+
+[𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 Father proto Peter 
+
+𓇯 air < āēr ἀήρ aḗr ουρανός ouranós <>  αὔρᾱ aúrā aurōra <> früh πρωΐ prōḯ [[proto]] [𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 

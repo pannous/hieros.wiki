@@ -43,10 +43,7 @@ word | meaning | preserved variants
 𓐍 𓆑 𓂝 [[𓂬]] 𓏤 | fist | χούφτα > γροθιά אגרוף g-r-p ⇔ grab carpe capture  
 𓎡 𓆑 𓄿 𓄖 | back, (be)hind | خَلْفَ ḵalfa ⇔ خ ل ف‎ ḵ-l-f •ḫalap halb 𓄂…𓄖  
 𓃀 𓂓 𓇳 𓏭 | tomorrow, morning | •bvokara בֹּקֶר / בוקר‎ bóker bwaker Wecker wake  
-
-
-
-
+𓊪 𓂧 𓋴 𓏏 𓈒 | pellet | pe…t < projectile!?
 
 
 

@@ -8,6 +8,9 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 ϣⲉ 	 	m. wood Espe aspen  
 ⲁⲣⲟ 	 	n. cyperus (tree, or wood) ⇔rush,rosen=Bush  
 
+𓋴 𓆭 Ⰼ   Gjerv   Gjerv   Ꙉ, Ћ, Ђ     /d͡ʑ/   Djervь, ǵervь   Cherv, Djerv    tree/wood   
+𒄑  ⲥⲟⲓ  mf. wood beam  
+
 
 [𓇫](𓇫)			piece of wood ([𓆩](𓆩) chip ϫⲉⲡⲓ vs chop [𓈔](𓈔)[𓈕](𓈕) copper) 𓌛 𓌜 "Khopesh"  
 [𓍉](𓍉)	adze on wood  
@@ -117,7 +120,7 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 𓊪 𓈙 𓈖 𓏴||(bones), separate (combatants), slice (bread)| potködlɩnɩ@Uralic ɨpetyaka pecete@Peru  
 𓈙 𓎡 𓂋 𓇋 𓇋 𓆭 𓀀||coiffeur|Scuri? ⇔ run:escort?  
 
- ⲥⲟⲓ 	 	mf. wood beam  
+ⲥⲟⲓ 	 	mf. wood beam  
 ⲥⲡⲟⲛⲇⲩⲗⲟⲥ , ⲥⲫⲟⲛⲇⲩⲗⲟⲥ 	 🇬🇷 m. atype of wood  
 ⲗⲁⲃⲟⲥ ↔ ⲗⲁⲃⲁⲥ 	 aloe wood  
 ⲕⲉⲗⲉⲗⲓ 	 	f. snorous wooden boardstruck to assemble congregation  

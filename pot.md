@@ -3,6 +3,7 @@
 𓂧 𓃀 𓏏 𓄛 hippopotamus 𓃯  
 𓂾 𓏏 𓈇 part > pod 𓃀  
 𓃀 𓇋 𓏏 vase (in oval form) pot Bottich ⇔ ZinnPot 𓊃 𓈖 𓃀 𓏏 𓎿 jar  
+𓊪 𓅮 𓊃 [[𓏋]] | water pot | POß > Wasser Fass flask  
 𓅮 𓄿 𓊃 [[water]] pot > vase  
 𓆹 𓆸 bud botanic @ [[𓎿]]  
 𓎿   pot > vase > FAss fazék => face faience pentola pignatta  

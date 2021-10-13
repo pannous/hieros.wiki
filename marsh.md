@@ -15,3 +15,8 @@ mashi@PER
 𒀀𒂵𒈬𒌝 a-ga-mu-um ⇔ مانداب‎ mândâb مرداب‎ mordâb (marsh,Moor/marim)  ⇔ 𓏠/𓏱/𓈗  
 𒀂 = 𒀀𒁁/𒀀𒍗 AGAM, A×BAD) agammum (“ [[marsh]] ”) ⇔ marsh 𒁁 𒍗 𓏱  
 
+
+marsh <> march :
+
+𓋴 𓐍 𓏏 𓏮 𓂻 | run | skriet@LAT Schritt/scourt/escort courant scout correr 
+𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | Scots s'courtry

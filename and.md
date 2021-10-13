@@ -7,11 +7,12 @@ END! used at the end of a list to indicate the last item
 ![](https://user-images.githubusercontent.com/516118/114433073-adb13f80-9bc1-11eb-9a64-9681a2fadf03.png)  
 𒌑 U ú vs [[aug]] [[𒅇]] u. & आणि āṇi and  
 
+Ⰻ   I   I   И   /i/, /j/    I/ižei  I/izhey     and     Possibly shape of a fish[35]
 
+[𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) және jäne han ... see жана [CON](CON) megaroot  
 
 Words for 'and' are often semantically and (in lists) **phonetically close** to words for '[with](with)', match, all, also, as well as, equal, yet, end, finish, close, connection, next, together, twin, simmilar.  
 
-[𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) және jäne han ... see жана [CON](CON) megaroot  
 
 A E I O U J Y [و](و)‎ אי‎ وە‎  
 C auch och og hag [con](CON) жана cana ac also que ga gar च ca ⲕⲉ ⲕⲁⲓ ⲕⲉⲧⲓⲍⲉ ⲕⲁⲓⲧⲟⲓ ⲕⲁⲓⲥⲓ ⲕⲱⲥ  

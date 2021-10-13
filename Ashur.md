@@ -8,4 +8,7 @@
 𓇯 air < āēr ἀήρ aḗr ουρανός ouranós <>  αὔρᾱ aúrā aurōra <> früh πρωΐ prōḯ [[proto]] [𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 
 𓇯 air, the word for air is often simply written as Air [𓄿](𓄿)  
 
+𓇯 : 𓄿 𓊃 𓂋 𓏏 𓇯 𐌀𐌉𐌈𐌕𐌓𐌀 aiθtra† ether™  (turned earth:)
+󴃙 :  𓄿 𓎡 𓂋  Aker (divinity) , the earth, earth-gods | Acker +++++ AGRO agrar
+
 𓁷 𓂋 𓏏 𓏏 Azurit <> azure (blue) lapis l'azuli <> [petra](stone)

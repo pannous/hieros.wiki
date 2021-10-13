@@ -40,3 +40,5 @@ Maat ⇔ [[machete]] ⇔ Macht
 
 
 [[ma]].TRUTH  ճշմարտություն  çəʃmɑɾtutʰjun   c'est 𓌴𓐙𓂝𓏏𓏯𓏜 𓁦  -[[𐌾]]𐌰𐌽 ⋍ -[[tion]]  
+
+Ⱅ   Tvrido  Т   /t/     Tvrьdo  Tverdo  solid/hard/surely/truly <>  tau τ [[2]]

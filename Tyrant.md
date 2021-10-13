@@ -1,3 +1,11 @@
+𓋴 𓐍 𓂋 𓇋 𓇋 𓏛 𓀀 | captain (of ship) | skhrvein > سروان‎ sarvân > סֶרֶן‎ séren +++ << šarawanaš ?
+Hittite tarawanaš ~ šarawanaš 
+τῠ́ραννος túrannos
+𐤈𐤓𐤍 tyrant 
+Philistine 𐤈𐤓𐤍 (“lord, ruler”)
+Etruscan 𐌕𐌖𐌓𐌏𐌍 (turon, “mistress, lady”), a surname of Venus! which is probably related
+
+
 ⋍10000 BC Invention of Taming and [[Domestication]] (after unconcious domestication of the dog)  
 ⋍4400 BC [Invention of Kingship](https://en.wikipedia.org/wiki/Varna_Necropolis) (and slavery), extending (old) matrial dominance to patriarchic complete control  
 

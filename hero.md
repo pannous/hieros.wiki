@@ -27,3 +27,5 @@ Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals durin
 ⲉⲣⲟⲓⲕⲟⲛⲟⲙⲓⲛ 	 manage  
 𓅖𓐍𓈖||manager/master of the King|Makron? ⇔ Mark>Malik=King @ crown  
 𓌴 𓐙 𓂝 𓏏 𓁦||rightness, orderly management|Maat™  
+
+Ⱈ   Heru    Heru    Х   /x/     Xěrъ    Kher        Unknown, similar to glagoli Ⰳ and Latin h[30]

@@ -13,8 +13,12 @@ Rassana@Etruskan ⇔ Ross 🐎
 rag raġel رجل‎ rájul rmṯ @ Semitic!!  
 
 
+𒇽   LÚ Leute  "people" < 𓂋𓍿𓏏𓀀𓏥 
+𒇽   LÚ Ljudie Ⰾ  Л, Љ  /l/, /ʎ/   Lyudi "people"   <?> lambda λ[30]
+𒇽   LÚ λαός laós  
+𒇽   LÚ लोग log™  
 
-𓂋𓍿𓏏𓀀𓏥 𐩹𐩫𐩧‎ 𐎏𐎋𐎗 ḏkr [mirrored](mirrored) !  
+𓂋𓍿𓏏[[𓀀]]𓏥 𐩹𐩫𐩧‎ 𐎏𐎋𐎗 ḏkr [mirrored](mirrored) !  
 
 ĝa 𒂷 [𓎡](𓎡)𓍢/𓎡𓅱 ego icke : me mine ⇔ man,men [𓀀](𓀀) 𒂷 ⇔ gamma?  
 ĝa 𒂷 ⇔ lu[gal](gal)  

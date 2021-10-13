@@ -4,4 +4,4 @@
 
 [[丁]] s[[Ting]] 叮 dīng
 
-sti > cì 刺 朿刂 dāo 啬 靳 斤 
+sti > cì 刺 朿刂 [dāo](dagger) 啬 靳 斤 

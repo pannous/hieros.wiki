@@ -8,7 +8,7 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 2nd s.m. 	|[𓎡](𓎡)	|-qu 	|𓏏𓍢 tu 		|you / thou,tu,Du,thou⋍cou⋍𓍿⋍[[𒍪]] zu [[𒅗]] ka [[𒆪]] ku [[𒆠]] kī  
 2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,ton,thyn,Deine, [[𒌆]]tu,  
 3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|who,phe,phis,son,sein,su[𓍢](𓍢),[[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
-3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si,𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
+3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si 𓋴𓏮, 𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
 1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏤𓏤𓏤 nu 		|nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu  
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine, [[𒆪]][[𒉡]] τιμή …  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
@@ -135,3 +135,6 @@ The second person has strong connections to "[Your](https://github.com/pannous/h
 The transition between the slightly xenotic second person Du Tu Cu and French vous is perfectly captured in arabian  ظر which is transcribed as DHuu but pronounced more like vous.  
 
 𓆑 who/[[𒀀]][[𒉌]]/wen/wem/whose 𓊪𓍢 he/his … [[𓆑]] -sein [[𒋗]][[𒉡]] -šunu [[𒅆]][[𒈾]] -šina !  
+
+𓈖𓏤𓏤𓏤 NOUS => Ⱀ   Našь ,Nashi   Н, Њ    /n/, /ɲ/    Našь    Nash    ours 
+𓆑](𓆑) -φ/sn => Ⱁ   Onu     Onu     О   /ɔ/     Onъ     On  he 

@@ -11,6 +11,8 @@ ubiquitous noun-prefix and suffix µ ⇔ ma  ⇔ [[mes]] ⇔ [[ism]]
 ‎[mi](ma)zhelet מִזְחֶלֶת > sledge [[𓍃]]𓅓𓏏𓆱  
 [[µ]]HAND > [[𓂜]] MANU [[main]]  
 [[µ]] **umu**kara = 𓐍 (black@Bantu)  
+Sanskrit संस्कृत sáṃskṛta- sáṃ:[[sym]] zusammen kṛta 𓂓 (sic) nominally संस्कृतम्, saṃskṛtam
+
 
 noun prefix 'um' : a, an, ein, one  
 

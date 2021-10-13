@@ -59,8 +59,6 @@ KUR
 𓈎 𓂋 𓊡||storm, storm - cloud|coort@LAT!!   KUR@Akkad   cort>cloud ++  
 𓈎 𓂋 𓇋 𓃫 𓀜||storm, storm - cloud|coort@LAT!! ++ / Kuri / churn / current / carry / Kurrain ⇔ koun(dog)?  
 
-
-
 𓊡 𓅱 𓈒 𓏥||air|  
 
 𓌷 𓂝 𓅱 𓊡 breeze  
@@ -78,3 +76,11 @@ KUR
 绕	rao4	'round!	go around/to wind (around)  
 飕	sou1		blow (as of wind)/sound of wind  
 飒	sa4		declining/sound of wind  
+
+
+𓊪 𓈖 𓂝 𓇋 𓇋 | reversal | ܦܢܐ‎ pna פָּנָה‎ pānâ (turn, return) Wende 
+
+𓅱 𓂧 𓃀 𓄲 𓂻|WEND++|turn back, revert|  
+𓅱 𓂧 𓃀 𓄲 𓂻|wend++|fold over, turn (away from), turn back, revert (to)|fold  
+𓅱 𓂧 𓃀 𓄲 𓂻|(ab)wend++|divert (illness)|  
+

@@ -1,3 +1,10 @@
+1. baren
+
+𓄿 𓍿 𓊪 𓀋 | load | a'товар à top'ar <<++? > بار‎ bar bare *bʰer- [[bear]] ппар p̄ar բեռ beṙ φόρημα phórē
+
+
+2. Bären
+
 Faroese: bjørn  
 Bär بالو‎ m (bālǔ) ⋍ bvlv ⋍ wolf  
 Bengali: ভালুক (bn) (bhaluk)  
@@ -47,3 +54,5 @@ Votic: karu
 Võro: kahr  
 Vietnamese: gấu (vi)  
 Korean: 곰 (ko) (gom)  
+
+𓎛 𓃀 𓊃 𓋳 𓂡 | bear (flabellum) |

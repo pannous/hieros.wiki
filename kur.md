@@ -95,7 +95,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓁷](𓁷) Geber G-B-R ⇔ C-P-R-t Super Duper > Cyber > Hyper > Über > [para](para),pro,vor,fore, 𓁷 [VIR](VIR)  [Super](Super) roots  
 [[𓏜]] գիրք  ɡiɾkʰ Werk ⇔ [[Band]] [Encyclo](circle)pedia  
 
-[𓆙](𓆙) KAR™ 𓎡 𓄿 𓂓 𓏤 𓆙 worm qurd キキㇼ ҡорт (qort) (kikir) krimb   ትል (təl) +++  
+[𓆙](𓆙) KAR™ 𓎡 𓄿 𓂓 𓏤 𓆙 worm qurd キキㇼ ҡорт (qort) (kikir) krimb  Ⱍ Chrivi Ч Џ 𓆑 Cherv  ትል (təl) +++  
 [𓆙](𓆙) curve ⇔ [cover](cover) krumm+kraus! garaushum! 𓎼𓄿𓍯𓄿𓈙𓍢 🔴  [kirmis](red)  
 [𓀘](𓀘) 𓎡 𓎛 [𓀘](𓀘) Gero Greis Krumm curved:bent cough  
 [𓂋](𓂋) core/corn/grain ⇨ ghair עִיר ⇨ UR ⇨ 'R' ⇔ (pi)rinç, oriz, rice चावल 쌀 ≠ [saat](saat)  
@@ -350,3 +350,5 @@ Karduniak = Babylonia
 [swastika](swastika) on Samarra bowl (ca. 4000 BC) Mesopotamia  
 And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri  
 𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖  
+
+Ⱈ   Heru    Heru    Х   /x/     Xěrъ    Kher        Unknown, similar to glagoli Ⰳ and Latin h[30]

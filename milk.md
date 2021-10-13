@@ -1,6 +1,12 @@
 [𓏇](𓏇) მილაკი  milɑkˀi tube  
 [𓏇](𓏇) milk mi.like galac  𓏇≠𓄡  
 
+𓅓 𓉔 𓂋 𓏊 | milk jar | MhøłKann ⇔ milk-can ENDE ++++
+
+𓏠 𓈖 𓂧 𓂒 | breast | Mammal Mmntit ⇔ Ammen 
+𓏠 𓈖 𓂧 𓂒 | breast | ňadra@CES [nurture](nature) 
+𓏠 𓈖 𓂧 𓂒 | breast | gymnaδ ?
+
 𓇋[[𓁹]]𓏏𓏏𓏊 a'MIRt ⇔ MILk  
 𓇋𓂋𓍿𓏏 ferment:[[cheese]]  
 
@@ -16,16 +22,24 @@ Tajik: шир (tg) (šir)
 γάλα (jaira) ⇔ quirl  
 Assamese: গাখীৰ gakhir  
 
+𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Käse! ++ / ⇔ Gänse :)
+𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Šīr (شیر) ^^ dough :(
+
 𓊃 𓄡 𓂋 𓂒 milk	شیر‎ šir шура šura შურ šur саар saar < сағарға (sağarğa খিৰোৱা (khirüa)  
 𓊃 𓄡 𓂋 𓂒 sağarğa খিৰোৱা khirüa > curdle ⇔ yoghurt *jog-urt  <=> یوغمق‎ yuğmak, “to thicken, curdle, clot”  
 𓊃 𓄡 𓂋 𓂒  > semilk sēmḑa ṣ̌oma Sahm⇔Sahne esumyiŋk ksamˀesk kSiiram Rahm  
 𓊃 𓄡 𓂋 𓂒   sēmḑa < symdud 𓂒𓂒 [[tit]]  
 
+𓋴 𓄡 𓂋 𓏏 𓏥 | milking |
+
 შურ šur < दुरु duru ⇔ dud?  
 
 ⲉⲣⲱϯ шура [shirba](sirup) ⇔ chilb 𐎈𐎍𐎁 ḥlb  ⇔ child 𓐍𓏤[[𓀔]]  
 
-Zitzer 𓊃𓄡𓂋𓂒𓂒  Tits  
+𓋆 𓏏 𓏏 𓏌 | milk, cream | latte@tit [[𓂑]]𓂑 leche@Luxor=𓋆
+𓏏 𓏏 𓏋 | milk, cream | tej@HUN < toya=tit 𓏏𓏏 (breast) QED
+𓏏 𓏏 𓏌 | milk, cream | दूध dūdh
+Zitzer 𓊃𓄡𓂋𓂒𓂒  Tits 𓏏 𓏏 
 Awadhi: दूध (dūdh)  
 Gujarati: દૂધ n (dūdh)  
 Hindi: दूध (hi) m (dūdh)  

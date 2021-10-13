@@ -63,3 +63,8 @@ VOICE   ձայն    δɑjn    "sayin ⇔ տոն     tɔn   Ton"
 𓂧 𓌪 | pronounce, proclaim (name), mention (by name), be renowned (of office) | decry decret? decut ? ←  
 𓂸 𓏏 𓂋 𓌙 𓌙 𓏛 𓏥 | fame, renown | δόξα dóxa ⇔ dice dick  
 
+Ⰳ   Glagolu     Г, Ґ    /ɡ/     Glagoli     Glagoli do/to speak  Possibly cursive Greek gamma γ
+Ⱃ  Rici  Rici  Р  /r/   Rьci  Rtsi  Speak!/ Pronounce!   Possibly Greek rho ρ[30]  𒊕 riš (SAG)
+Ⱄ  Slovo    Slovo    С  /s/   Slovo    Slovo    word/speech 
+
+

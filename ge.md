@@ -4,6 +4,9 @@
 𐌲𐌰𐌻𐌴𐌹𐌺𐍃 ge.like gleich, alike  
 𐌲𐌰𐍆𐍂𐌹𐌸𐍉𐌽 GeFriedung reconciliation  
 
+𐌲𐌰- GA- 𓄿- A' [[article]] prefix <> Geo Geier [[𓄿]] ?
+𐌲𐌰- GA- 𓄿- A- [[Hero]] [[ה]] ha article prefix?
+
 [[go]] 𐌲𐌰- 𐍅𐌰- გა- ga- 𓋴𓏲- oku- 𓌴- [[𓁹]]- 𓌴𓁹- verb prefix  
 
 𐌲𐌰𐍆𐌰𐌷	gefaḫ	gefetch, gefasst, gefangen <<	catch,caught  
