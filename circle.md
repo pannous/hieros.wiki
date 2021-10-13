@@ -180,3 +180,6 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 
 𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | Krug?  
 𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | caraffe? √𓐍 circle  
+
+𓋴 𓐍 𓏏 𓌦 𓂡 | snare | scurta > cursă <> Kreis
+𓋴 𓐍 𓏏 𓌦 𓂡 | snare | [[𓍶]] SchnUr/Schnörkel 𓍲𓈖𓏌𓅱𓍶  

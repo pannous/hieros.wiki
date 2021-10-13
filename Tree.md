@@ -20,7 +20,9 @@ dȇrvo tree (as plant) wood, twig, trunk Synonyms: *xvojь, *xujь Alternative  
 truncate tree-cut *twerḱ- (“to cut”) σάρξ sárx  
 [[Turk]]? torque tear  
 
-Tree 𓂧 𓄿 𓃀 𓆳 [Traube](fruit) tropf trophe 𒋫𒊒𒌒𒍣 ta-ru-up-zi /tarupzi/ “collect“ [[tragen]] trap tarp ⇔ trip troop  
+Tree 𓂧 𓄿 𓃀 𓆳 [Traube](fruit) tropf trophe 𒋫𒊒𒌒𒍣 ta-ru-up-zi /tarupzi/ “collect“ [[tragen]] trap tarp ⇔ trip troop
+
+TREE 𓆱 𓏜  =  𓆓 𓂝 𓂋 𓆱 𓂻 search, seek (branch?)
 
 tree < [[timber]]i [[amber]]  
 TR/DR persian R1b branch  
