@@ -1,4 +1,4 @@
-# machete ⲙⲁⲭⲉⲣⲁ Messer [[ma]]Schere  
+# machete ⲙⲁⲭⲉⲣⲁ Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]])
 
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)
 𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | (shoulder) blade | ma.shoulder 𓈙 𓂝 𓏏 𓍜 > نصلة‎ naṣla

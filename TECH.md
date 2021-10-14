@@ -43,7 +43,7 @@ Takelage (rig) tack'ing tissue tistre texere thread tevnker zwirn?
 
 Tekeln > Hekeln > Arabic حياك‎ ḥayyāk
 
-Astonishing wanderwort Tekeln,Tech,Tuch-Machen :
+Astonishing wanderwort Thekeln,Tech,Tuch-Machen :
 
     Aragonese: teixidor
     Azerbaijani: toxucu
