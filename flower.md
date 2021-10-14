@@ -1,4 +1,4 @@
-UL [[𒌌]] VL flower  
+UL [[𒌌]] VL flower 𓆸 
 
 ყვავილი qˀvɑvili ফুল qphul qflower  гүл gül цвят cvjat گوڵ‎ gull ϩⲣⲏⲣⲓ hrēri  
 

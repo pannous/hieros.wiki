@@ -110,3 +110,5 @@ Unsorted formations
     Proto-Indo-Iranian: *tikšnás  
         Proto-Indo-Aryan: *tikṣṇás  
             Sanskrit: तीक्ष्ण (tīkṣṇá)  
+
+Irish: dochar = harm            

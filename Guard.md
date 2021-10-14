@@ -4,3 +4,17 @@ guard ⇔ [[se]]cure
 √cure ხურავს  xurɑvs  secure বন্ধ করা bôndh kôra סָגַר‎ sagár 𐎒𐎂𐎗 sera къовла  qʼɔ͡ʊlə     аркра   ɑrkʼrɑ SHUT  
 
 bind  
+
+𓐍 𓂤 𓏛 𓏮 𓅱 | protect | guard +++
+𓐍 𓂤 𓏏 𓏛 𓏥 | protection | guard +++
+𓐍 𓂤 𓅱 𓏛 𓏥 | protection | guarding
+𓐍 𓂤 𓏏 𓉐 | sanctuary | garden guarder csanctor 
+𓈖 𓐍 𓂡 | succour, protect, protection | 𓂡𓐍𓈖  הֵגֵן‎ hegén hegen reverse … करना karnā chronić *xorniti
+𓈖 𓐍 𓈇 | succour, protect, protection | an.guardi  𓎃 𓎂
+𓈖 𓉔 𓏏 𓏛 𓏥 | (magical) protection | ^^ Nöter
+𓅓 𓂝 𓎡 𓏏 𓏛 | protection | magicat ma.guard?
+𓈖 𓉔 𓅱 | the protection (of king's arm) | 
+
+
+𓃀 𓎂 𓄿 | protect
+𓅓 𓂝 𓎡 𓏏 𓏛 | protection | (𓅓 bird 𓂞 da ) => proto

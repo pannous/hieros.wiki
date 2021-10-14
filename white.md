@@ -44,4 +44,4 @@ Although 'k' is absent in most forms, it may be noteworthy that they [[𓊶]] Ka
 Balkan Black baltic white : northern ambivalence between endless white nights and [[black]] days  
 ⇔ 𓋴 𓌉 𓆓 𓇶 S-P-T sapêd ⇔ [[schwarz]]  
 ⇔ Dusk dawn Dual? :  
-⇔ [[negro]] [[nekro]] night noir vs nuhr: light  
+⇔ [[negro]] [[necro]] night noir vs nuhr: light  

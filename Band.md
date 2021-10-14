@@ -46,3 +46,5 @@ penis ?
 𓊪 𓈖 𓈎||bail out (a boat)|panic @ banque  +++ / bank : `ufern` ⋍ abspringen  
 𓊪 𓈖 𓈎||bale out (sic water)|bale 𓊪𓈖 wende ⋍⋍  
 𓊪 𓈖 𓈎||bail out (a boat)|kentern @ punt/punk  
+
+បណ្ដាញ bɑndaañ net

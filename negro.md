@@ -1,0 +1,49 @@
+# negro 𓐍 > night <> [[𓌰]] Ink
+
+[[𒉌]][[𒆳]] ni-kar negro black (ṣal-mat Sumer sic! wth!)  
+
+Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
+
+𓐍 чёрный chernuigh
+
+𓈖 𓂋 𓐍 𓅓 | black-fear | √necro √negro ~noir
+ 
+𓈖 [[𓅘]] 𓎛 𓀏 | Negro | Nubian
+𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubian | Negro  
+𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
+
+𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dnergh > dwergh [[dwarf]] dwindle?
+𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dunkel √negro <> dengue dinga(hot)   <> гном gnom
+
+[𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury  
+[𓊹](𓊹)𓌨𓂋𓈉 Negro  netherworld > nTr nighter
+[𓊹](𓊹)𓌨𓂋𓈉 Grab negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  
+
+𓌨𓂋𓈉 Grab khell ⇔ kill? 
+
+
+[Nagar](Nagar) Neger ⇔ 𒂗 𒄀 N-GIr = [Sumer](Sumer) Black-Headed people  
+
+𒂗𒄀 Engir Negro ⇔ Egyptian Sngr=Sumer  
+
+[𓊖](𓊖) Nagar = Sahar [𓊖](𓊖) sacred holy court!  'Niwt' (sic)  
+
+[[𒉄]] NAGAR [[𓋹]][[𓈖]][[𓐍]]  <> 	[[𓆎]]
+
+
+𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
+𓎡𓎡𓇰 < [[𒈪]] kako [[𓐍]] ([[black]]/[[night]])  
+𓎡𓎡𓇰 = night ⇔ negro : black  ([[Γ]]Γ=NG orthography!)  
+𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
+𓎡𓎡𓇰 ⇔ čʰəɑz knarz  
+
+
+𓈖 𓎟 𓃀 𓈗 nager ⋍ Negerbaden  
+𓈖 𓋞 𓃀 𓈗 nager ⋍ negro-poden black-feet  
+
+
+𓌰  Ink / CN / NlK NKl NEGRO / NrC / NtrC? 𓈖𓌰 ⇔ [[night]] 𓈖𓌰𓅓 neµbre > numb  
+T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN! 
+
+
+[[Track]] Dreck Dark մութ  mutʰ mute  𓅓𓏱𓏏 mugert negrid? <> [[necro]] ?

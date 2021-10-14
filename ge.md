@@ -5,7 +5,7 @@
 𐌲𐌰𐍆𐍂𐌹𐌸𐍉𐌽 GeFriedung reconciliation  
 
 𐌲𐌰- GA- 𓄿- A' [[article]] prefix <> Geo Geier [[𓄿]] ?
-𐌲𐌰- GA- 𓄿- A- [[Hero]] [[ה]] ha article prefix?
+𐌲𐌰- GA- 𓄿- A- [[Hero]] [[ה]] ha article prefix? 𓎼𓄿- ?
 
 [[go]] 𐌲𐌰- 𐍅𐌰- გა- ga- 𓋴𓏲- oku- 𓌴- [[𓁹]]- 𓌴𓁹- verb prefix  
 
@@ -26,3 +26,12 @@ similar: бе- be- ба- bə-
 
 compare: -ra -rɑ -iere  
 
+
+
+𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | susaba-blatt (𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus)
+𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | сэбирдэх sebirdex >  li'safu
+𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | 𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus)
+
+Definative reanalysis between bud, पत्ता pattā पत्ती pattī (Blatt,phyth) and 𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus) !
+
+𓎼 𓄿 𓃀 𓏏 | leaf | [[Ge]]Blätt

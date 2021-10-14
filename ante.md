@@ -2,7 +2,7 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 
 [[𓏅]]𓈖𓏏 front [[Kante]] > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí, ⲁⲑ 𓂜 𒀭𒋫 AN.TA (upper)  
 
-
+𓈖 𓏏 | to | ante ~ anto ~ onto meta ?
 𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
 𓈖 𓏏 ante an+to apposite anti 𐌰𐌽𐌳𐍅𐌰𐌹𐍂𐌸𐌹 versus face 𐌰𐌽𐌳𐌰𐌿𐌲𐌹 antagonist countenance  
 𓈖 𓏏 ante > an : 𐌰𐌽𐌳𐌽𐌹𐌼𐌰𐌽 andniman > annehmen  
@@ -31,6 +31,7 @@ The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akk
 ⲉⲧⲉⲛ- , ⲉⲧⲟⲧ⳼ , ⲉⲧⲉⲛⲑⲏⲛⲟⲩ        prep. to hand of, to  
 ⲉⲃⲟⲗ ⲛⲧⲉⲛ-       prep. from  
 
+𓈖 𓏏 | (genitival adj. fem.) of, belonging to | an-to / ante / ⇔ nach' 
 
 𒀭𒉌 an.ni an.I : [[ante]] me  
 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ (ʾānôḵî) and Phoenician 𐤀𐤍𐤊‎ (ʾnk, “I”) / 𐤀𐤍𐤊𐤉‎ (ʾnky, “I”)  

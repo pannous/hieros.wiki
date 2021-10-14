@@ -76,7 +76,7 @@ Wanderwords not familiar to the english ear:
 𓄿 𓏏 𓆑 | be crowned| تاج‎ tac attire:  עֲטָרָה‎ 'atará עטרה‎ atore <> [[Tuch]] تاج‎ a'táj  ताज tāj тид tid таж taž  ዘውድ zäwd 
 𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | विचार चिन्ता  ˢvicāra cintā ++++ 
 𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | विचार ˢvicāra Arabic فِكْر‎ fikr ƒĩk وچار pikir фикир fikir پىكىر‎ pikiran အကြံ ˢa.kram 
-
+𓈖 𓏏 𓋔 | Crown | עֲטָרָה‎ ⁿatará <> attire √trag > tāg թագ tʿag taj тәж تاج تاج‎  таж taž
 
 Other wanderworts not attested in Egyptian: ?  
 𓌳𓍿𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  

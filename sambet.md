@@ -89,3 +89,5 @@ vs ቀዳም (ti) (ḳädam) :
 𓊃𓊪𓊗 ⇔ compute > count  
 𓊃𓊪𓊗 simpel<temp πτωμα ptoma (time) symptom sambet 7 septime 10?  
 𓊃𓊪𓊗 ἑβδομάς sebdomás 7-times/dayns > επταήμερο eptaḯmero  
+
+𓈖 𓎟 𓃀 𓏏 𓍮 | basket | …𓃀𓏏𓍮 پتاړ‎ patãṛ  سبد‎ sabad <> sambet ?
