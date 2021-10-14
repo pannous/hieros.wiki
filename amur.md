@@ -1,4 +1,4 @@
-Ti-𓌹MUR ♡ ⲙⲉ amore  
+Ti-𓌹MUR ♡ ⲙⲉ amore < amicare <> [[measure]] ?
 
 [[𓌹]][[𓌸]][[𓌻]][[𓍁]]  
 

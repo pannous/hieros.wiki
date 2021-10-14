@@ -18,3 +18,14 @@ bind
 
 𓃀 𓎂 𓄿 | protect
 𓅓 𓂝 𓎡 𓏏 𓏛 | protection | (𓅓 bird 𓂞 da ) => proto
+
+
+
+𓈘 𓈇 𓀀 𓏥 𓁐 | weavers | √rotor?
+𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     weavers, servants, underlings 
+𓌻 𓂋 𓂋 𓏏 𓉕 𓉐  [[ma]]road street  
+
+𓈘 ~ 𓌻 𓂋 𓏏 ~ road 
+
+𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     weavers, servants, underlings 
+𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     gérdios γέρδιος “chorder” weavers @ [[guard]]

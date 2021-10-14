@@ -24,12 +24,12 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 
 [Nagar](Nagar) Neger ⇔ 𒂗 𒄀 N-GIr = [Sumer](Sumer) Black-Headed people  
 
-𒂗𒄀 Engir Negro ⇔ Egyptian Sngr=Sumer  
 
 [𓊖](𓊖) Nagar = Sahar [𓊖](𓊖) sacred holy court!  'Niwt' (sic)  
 
 [[𒉄]] NAGAR [[𓋹]][[𓈖]][[𓐍]]  <> 	[[𓆎]]
 
+𒂗𒄀 Engir Negro ⇔ Egyptian Sngr=Sumer   𒄀 GI® <> 𒈪
 
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
 𓎡𓎡𓇰 < [[𒈪]] kako [[𓐍]] ([[black]]/[[night]])  
@@ -46,4 +46,5 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN! 
 
 
-[[Track]] Dreck Dark մութ  mutʰ mute  𓅓𓏱𓏏 mugert negrid? <> [[necro]] ?
+[[Track]] Dreck [[Dark]] :
+ մութ  mutʰ mute  𓅓𓏱𓏏 mugert negrid? <> [[necro]] ?

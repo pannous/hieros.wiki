@@ -42,3 +42,9 @@ Maat ⇔ [[machete]] ⇔ Macht
 [[ma]].TRUTH  ճշմարտություն  çəʃmɑɾtutʰjun   c'est 𓌴𓐙𓂝𓏏𓏯𓏜 𓁦  -[[𐌾]]𐌰𐌽 ⋍ -[[tion]]  
 
 Ⱅ   Tvrido  Т   /t/     Tvrьdo  Tverdo  solid/hard/surely/truly <>  tau τ [[2]]
+
+
+𓌴 𓐙 𓂝 𓏜 | real | mwahr ⇔ Maat / ⇔ esta … so
+
+𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה‎ khozé[m]  qad.ma ~ عَقْد‎ ʿaqd ~ akt ackord'maat?
+𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti[m]  契約 gyeyak 계약
