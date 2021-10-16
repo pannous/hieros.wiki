@@ -4,7 +4,7 @@ Articles in the egyptian language are a late invention and are represented by:
 [[𓅮]] of [[who]] which  
 𓃀𓍢𓇩 [[bu]] what wer 𓃀𓍢 being- -पनि / भाव bhāva
 
-[[𓍋]] article h[[ה]] < el < hel del al ar < der [[dura]] 𓍋 2[[ra]]
+[[𓍋]] article h[[ה]] < el < hel del al ar < der 
 𓍋𓃀𓀁 hope  ἐλπίζω elpízō     امیدوار بودن‎ omidvâr budan  
 
 
