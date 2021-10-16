@@ -27,7 +27,7 @@ may-I = Frage partikel [𓅓](𓅓) «[ma](ma)?» 吗 ⇔ mama 妈 mā [𓅐](�
 ma (being) => mätön -ma-ton dont-be! ≠ment  (kärsiä.‎mätön) un¬gedultig  
 
 
-The standard explanation for these ma bound-articles is 'an' '-ing' '-one' '-ness' or 'make'  
+The standard explanation for these ma bound-articles is 'an' '-ing' '-one' '-ness' or '[[make]]'  
 
 Some known (and tentative) examples:  
 
