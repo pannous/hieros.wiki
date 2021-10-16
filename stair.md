@@ -6,3 +6,15 @@
 Japanese: 階段 (ja) (かいだん, kaidan)  
 Khmer: កាំជណ្ដើរ (kam cŭəndaə)  
 Korean: 계단 (ko) (gyedan)  
+
+
+𓂋 𓂧 𓌗 𓊍 | stairway | > stair 𓂧 𓌗 𓊍 ~ 𓋴 𓂋 𓂧 𓇟  [[reverse]] permutation or omission
+
+𓂋 𓂧 𓌗 𓇟 𓏜 | prosperous, prosper | rich, reach
+𓂋 𓂧 𓌗 𓊍 | stairway | reach <> [[road]] ? < portaat
+𓂋 𓅱 𓂧 𓊍 | stairway | rappuset @ Uralic > rvδi > 楼梯 lóutī
+𓂋 𓂧 𓌗 | grow | rise
+
+𓋴 𓇟 𓂋 𓂧 𓌗 | growth > rise 
+𓋴 𓇟 𓂋 𓂧 𓌗 | Sart > [[Saat]]
+𓋴 𓂋 𓂧 𓇟 | erect (monuments) | surgere surge erguer-se +++ go-rise

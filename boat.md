@@ -1,10 +1,14 @@
 [𓊛](𓊛)  
 
-Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[Egypt]])  (Gummi-Boot;)  
 𓂧 𓊪 𓏏 𓊛  chipot ship/boat   ++  
+
+# Boat 배 bae (boat / belly) < πορθμεῖον porthmeîon ?
+
 shophan 𓊣𓅱[[𓊝]]𓏥 [[𓊝]] shâphoina ال سفينة ship.boat ⇔ 𓊡 phoenix𓆄𓅷𓅠 𓅮fleet  
 
-𓄿 𓏏 𓊪 𓇋 𓇋 𓏏 𓀋 | cargo | ad.phoid ⇔ φόρη [[port]] @ [[boat]]
+Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[Egypt]])  (Gummi-Boot;)  
+
+𓄿 𓏏 𓊪 𓇋 𓇋 𓏏 𓀋 | cargo | ad.phoid ⇔ φόρη [[port]] @ [[boat]] πορθμεῖον porthmeîon 
 
 𓅓 𓆞 𓄿 𓊛 | a boat | µButa ~ ein boat <> barge βάρκα πλοίο~Floß ferry φέριμποτ! pot
 
@@ -13,3 +17,12 @@ shophan 𓊣𓅱[[𓊝]]𓏥 [[𓊝]] shâphoina ال سفينة ship.boat ⇔ �
 
 υπερωκεάνιο hyper-oceanio=liner
 ιστιοπλοϊκό sailboat 
+
+𓌻 𓂋 𓏏 𓊠 | a type of boat | [[𓈗]] maritim 𓌻rowed  
+𓌻 𓂋 𓏏 𓊠 | a type of boat | <> מעבורת \ מַעְבֹּרֶת‎ ma'bóret 
+𓅓 𓂙 𓈖 𓏏 𓊠 | ferry boat | [[ma]]bonaut <> מעבורת \ מַעְבֹּרֶת‎ ma'bóret 
+𓅓 𓂙 𓈖 𓏏 𓊠 | ferry boat | <>  나룻배 narutbae (𓈖  نهرnahr nāru) !
+
+πορθμεῖον porthmeîon > πέραμα pérama > ferry(ma)
+
+<> 𓄡 𓂂 𓏏  ϧⲏⲧ⳼  ?

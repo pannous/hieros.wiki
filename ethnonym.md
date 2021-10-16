@@ -2,19 +2,22 @@ Possible ethnonyms of [PIE](PIE) pioneer kinship/nations (already devided at thi
 
 See [[name]]s  
 
-𓀘 Heros Hieros < Gero… :  
-𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian  
+𓀘 Heros Hieros < [[Gero]]… :  
+𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian [[GER]][[MAN]]
 𓀘 Aryan (blood) արյուն  aɾjun ⇔ jeun արիւն ariwn արեան- arean- @Arterien?  
+𓃭 אַרְיָא‎ [[ma]]ʾaryā Arier ⴰⵢⵔⴰⴷ ayrad առիւծ aṙiwc арыҫлан arïθlan aristocracy
+𓃭 Marians Marianna™ Mariner Marines
+[𓃗](𓃗) 𓈖 𓉔 𓂋 𓈖 𓏮 𓀘|Nahrin| Mnaurian Mariner Marianna™  
+𓅡𓌙 Parthian Barathian Britain Barden BarBar 𓂝 𓊪 𓅱 𓂋 𓏤 a'Peru Barat=Bethlehem!  
+𓃭 ⲃⲉⲗⲑⲱⲛ belthōn <> Briton Barath [[ethnonym]] <> אַרְיָא‎ ʾaryā Basileo 𒂗 𓄈 𒅔𒋛 [[𓆥]]  
 𓐮 Archaer archer  ашьа  ɑʃɑ (blood) ⇔ цӏий čɪɪ̆ xue  
 𓐮 Tocharian 𓌖  
 𓐮 Shoten Scott Sachsen Saxon [Saka](Saka) Massagatae ⇔ [Goth](Goth) Scythian [𓌳](𓌳) [𓄝](𓄝)  
 𓐮 Scythian 𓋴 𓄝 𓅂 𓌙 𓀀 Shootan vs Sudan 𓐮 Boateng  
 𓐮 Schotten 𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐  
 𓐮 სისხლი  sisxli Sax (blood ⇔ Soße)  
-𓅡𓌙 Barathian Britain Barden  BarBar 𓂝 𓊪 𓅱 𓂋 𓏤 a'Peru Barat=Bethlehem!  
 𓃭 kHatti [Getae](Getae) Panter vs Parther Perser  
 [𓃗](𓃗) Perser Pferder BeRitten Prut Preußen bRossian  ⋍ Russian Brosche preschen  
-[𓃗](𓃗) 𓈖 𓉔 𓂋 𓈖 𓏮 𓀘|Nahrin| Mnaurian Mariner Marianna™  
 𓐍 𓏏 𓍔 𓄿 𓈉|(locality) Hatti|  
 𓂓𓂜 Karman > German [Human](Human) Khemen 𓐍𓊖  
 𓂓𓌙 Kartan > Kurden 𓋫 𓍿 𓏏 𓈉 Kartae Kulter Kelten Celt  [Getae](Getae)  
@@ -22,7 +25,7 @@ Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite ⇔ 𓆼 𓃭 𓈉 ?
 Shirkan Schurken Syrian  
 𓌙 Tan Don Danes -tian  
 𓀘 Deutscher 𓂧𓈙𓂋𓅱𓏯 (red/blood) Dutch þeudō توده‎ tōda total toutes 𒌅𒍖𒍣𒅖? strong? [[tat]]=>[[do]]  
-𓌙𓌙 Teutones Titanes 𓏏 𓏏 𓈉|the West| Teutania  𓋫 𓏏 𓏏 𓅂 𓌙 𓏪 'Asiatic' Titans?  
+𓌙𓌙 Teutones Titanes 𓏏 𓏏 𓈉 | the West| Teutania  𓋫 𓏏 𓏏 𓅂 𓌙 𓏪 'Asiatic' Titans?  
 𓊩 Troyan @ Taur ⋍ AnaTol  
 𓂓 Kartan vs Tarkan Göc-Turk  
 [𓃗](𓃗) Assassin 𓋴 𓋴 𓅓 𓏏 𓃗 סוס马 𓃘 Asian  

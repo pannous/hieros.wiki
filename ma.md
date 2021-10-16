@@ -27,3 +27,5 @@ may-I = Frage partikel [𓅓](𓅓) «[ma](ma)?» 吗 ⇔ mama 妈 mā [𓅐](�
 
 
 ma (being) => mätön -ma-ton dont-be! ≠ment  (kärsiä.‎mätön) un¬gedultig  
+
+𓈙 𓈙 𓀁 | mix, mingle with, confuse (message, words) | sys… sym… µsch : mischen

@@ -1,5 +1,7 @@
 C10 𓁦 Maat 𓁧 "justice"  Ma`at [[𓁦]] truce  
-Math mathematics אמת‎ emét!  
+
+𓈗 precision, exactness …? <> [[Math]] measure metric mathematics אמת‎ emét (truth) ! 
+
 [W](mw)ahrheit 𓅓[[𓌷]]𓂝𓏏𓆄𓏛𓏥 truly truthfully true  
 
 𐎠𐎼𐎫 a-r-t /arta/ [[ortho]]  

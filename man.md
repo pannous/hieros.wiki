@@ -5,6 +5,10 @@
 𓀀 man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human  
 
+𓍘 𓇋 𓅆  …tor …tian (s)tan ton
+𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman |
+
+
 Geber ࠂࠁࠓࠀ‎ gabra גֶּבֶר‎ géver gŵr(Welsh) > wir/vir  
 
 [[Human]] [[race]]  

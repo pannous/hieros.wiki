@@ -10,9 +10,12 @@
 𓍁 𓂋 𓏏||fruit, seed, (in sense of offspring, posterity)|fruit EN++ fur.ḫoe furrow  
 𓍁 𓏏 𓈒 𓏥||fruit, seed, (in sense of offspring, posterity)| [[SART]] => SAAT seed ⇔?  
 
-𓅓𓂝𓉔𓇋𓍢𓏭||fruit|moren mari μούρο moúro malve مېۋە‎ mëwe میوه‎ エマウリ emawri mango 莓果 méiguǒ  
-𓅓𓂝𓉔𓇋𓍢𓏭||fruit|makrone a'korn 𓇨 𐌰𐌺𐍂𐌰𐌽 [[𓂋]] @ Acker 𓂝𓉔𓇋𓍢  καρπός karpós ⇔ corpus körper  
-𓅓𓂝𓉔𓇋𓍢𓏭||fruit|[mb](ambi)erry  
+𓅓 𓂝 𓂋 𓇟 𓏜 | success | µphor <> fructus fortunate 𓇟 [[fruit]] 
+
+𓅓 𓂝 𓉔 𓇋 𓍢 𓏭||fruit|moren mari μούρο moúro malve مېۋە‎ mëwe میوه‎ エマウリ emawri mango 莓果 méiguǒ  
+𓅓 𓂝 𓉔 𓇋 𓍢 𓏭||fruit|makrone a'korn 𓇨 𐌰𐌺𐍂𐌰𐌽 [[𓂋]] @ Acker 𓂝𓉔𓇋𓍢  καρπός karpós ⇔ corpus körper  
+𓅓 𓂝 𓉔 𓇋 𓍢 𓏭||fruit|[mb](ambi)erry  
+
 
 𓇨 𓉔 𓉐 𓂋 ⇔ גַרגֵר‎ gargar ! ῥάξ rháx  
 
