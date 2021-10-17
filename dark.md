@@ -13,6 +13,8 @@
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
 𓎡𓎡𓇰 ⇔ čʰəɑz knarz  
 
+𓇋 𓅱 𓐍 𓐍 𓇰 𓏥 | twilight, dusk | 
+
 𓎡 𓎡 𓇰 | darkness | gēče night gece@Turk  
 𓎡 𓎡 𓇰 | darkness | char-coal color  
 𓎡 𓎡 𓇰 | darkness | kala=[[black]] κακός kakós “bad” +++  

@@ -30,3 +30,5 @@ Norwegian: vera (nn), vere (nn)
 Ladin: vester [[IST]]  
 
 有 yǒu < 月 yuè < péng 朋 [[bone]] [[being]] /*ɢʷɯʔ/ [[ego]] ([[sic]])  
+
+𓇋 𓅱 | is, are | iu eo ← LATin? old : [[BU]] > be
