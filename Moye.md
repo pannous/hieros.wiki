@@ -1,7 +1,7 @@
 𓁹 *mvoyer  
 
-𓌵𓁹 mire ⇔ admire  ὄμμα an eye 
-𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | mirati
+𓌵𓁹 mire ⇔ admire  ὄμμα an eye  
+𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | mirati  
 𒄠𒊒 𒍮  am-ru-ṣu behold(s)  
 
 

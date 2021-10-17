@@ -1,5 +1,9 @@
 𓃀 𓈎 [[𓆭]]	bright ⇔ birch (bagum Baum)  
 
+𓅡 𓈎 | bright |  
+𓅱 𓃀 𓐍 𓏴 𓏛 | be bright | mBright  
+𓅱 𓃀 𓐍 𓏴 𓋳 | be bright | ⋍be bright  
+
 [[bright]] B-R-T > B-L-T balt bald > beyaz (turk) abyat (semitic) 白的 baide white  
 (Al)L-B.[T](de)/[Q](de) > [[levante]] levkos lykos light lacu 𓃀𓈎𓆭 valk valg black bleach...  
 (Al)L-B > alp alba  

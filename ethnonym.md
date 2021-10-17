@@ -3,13 +3,13 @@ Possible ethnonyms of [PIE](PIE) pioneer kinship/nations (already devided at thi
 See [[name]]s  
 
 𓀘 Heros Hieros < [[Gero]]… :  
-𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian [[GER]][[MAN]]
+𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian [[GER]][[MAN]]  
 𓀘 Aryan (blood) արյուն  aɾjun ⇔ jeun արիւն ariwn արեան- arean- @Arterien?  
-𓃭 אַרְיָא‎ [[ma]]ʾaryā Arier ⴰⵢⵔⴰⴷ ayrad առիւծ aṙiwc арыҫлан arïθlan aristocracy
-𓃭 Marians Marianna™ Mariner Marines
+𓃭 אַרְיָא‎ [[ma]]ʾaryā Arier ⴰⵢⵔⴰⴷ ayrad առիւծ aṙiwc арыҫлан arïθlan aristocracy  
+𓃭 Marians Marianna™ Mariner Marines  
 [𓃗](𓃗) 𓈖 𓉔 𓂋 𓈖 𓏮 𓀘|Nahrin| Mnaurian Mariner Marianna™  
 𓅡𓌙 Parthian Barathian Britain Barden BarBar 𓂝 𓊪 𓅱 𓂋 𓏤 a'Peru Barat=Bethlehem!  
-𓃭 ⲃⲉⲗⲑⲱⲛ belthōn <> Briton Barath [[ethnonym]] <> אַרְיָא‎ ʾaryā Basileo 𒂗 𓄈 𒅔𒋛 [[𓆥]]  
+𓃭 ⲃⲉⲗⲑⲱⲛ belthōn ⇔ Briton Barath [[ethnonym]] ⇔ אַרְיָא‎ ʾaryā Basileo 𒂗 𓄈 𒅔𒋛 [[𓆥]]  
 𓐮 Archaer archer  ашьа  ɑʃɑ (blood) ⇔ цӏий čɪɪ̆ xue  
 𓐮 Tocharian 𓌖  
 𓐮 Shoten Scott Sachsen Saxon [Saka](Saka) Massagatae ⇔ [Goth](Goth) Scythian [𓌳](𓌳) [𓄝](𓄝)  
@@ -173,3 +173,35 @@ Punt Punit Phoenician [Ship](ship)onit
 
 𓊃 𓈖 𓆑 𓂐 𓏥||blood|sangue +++ snám syn.𓆑𓅱𓂐 Sängermanen  
 𓊃 𓈖 𓆑 𓅱 𓂐||blood|δanu ⇔ dyn.astie dam=blood@SEM  
+
+<!-- ![](https://upload.wikimedia.org/wikipedia/commons/8/89/Darius_I_statue_subject_countries.jpg) -->  
+![](https://upload.wikimedia.org/wikipedia/commons/7/74/Darius_I_statue_group_of_subject_countries.jpg)  
+
+The bad quality of the image is not intrinsic:  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Darius_I_statue_Sattagydia.jpg/192px-Darius_I_statue_Sattagydia.jpg)  
+
+Darius I statue subject countries ( 𐎭𐎠𐎼𐎹𐎺𐎢𐏁 דָּרְיָוֶשׁ ‎Darəyaveš c. 550 - 486 BCE)  
+𓉔 𓃭 𓍯 𓈉		| Aria  
+𓊪 𓃭 𓐠 𓈉 		| Persia  
+𓊪 𓃭 𓍯 𓍘 𓇋 𓈉 	| Parthia  
+𓆲 𓂧 𓇋𓇋 𓈉 	| Media  
+𓅡 𓐍 𓍿 𓃭 𓈉 	| Bactria  
+𓐠 𓏘 𓂧 𓇋𓇋 𓈉  	| Sogdia  
+𓐠 𓃭 𓈖 𓎼 𓈉 	| Drangiana  
+𓉔 𓃭 𓐍 𓂧 𓇋𓇋 𓈉 | Arachosia  
+𓉻 𓂝 𓇋𓇋 𓃭 𓅓 𓈉 | Elam  
+𓐠 𓂧 𓎼 𓍯 𓍒 𓈉 	| Sattagydia | 𐎰𐎫𐎦𐎢𐏁 Thataguš "hundred cows"  
+𓆼 𓃭 𓐠 𓆲 𓈉  		| Chorasmia  | 𐎢𐎺𐎠𐎼𐏀𐎷𐎡𐎹 (h)uvarazmiya Chorasmia   خوارزم (Xwârazm)  
+𓐠 𓎼 𓄖 𓋴 𓎛 𓎡 𓆱 	| Saka²  
+𓉔 𓈖 𓂧 𓍯 𓇋 𓇋 𓈉  	| Hindi®  
+𓅡 𓅡 𓃭 | Babylonia  
+𓄿 𓃭 𓆲 𓇋 𓇋 𓈖 𓄿 | Armenia  
+𓐠 𓊪 𓃭 𓍿 𓄿 | Lydia / “Sprata” !?  
+𓎼 𓂧 𓊪 𓂧 𓂓 𓇋 𓇋 | Capadocia  (interesting orthography)  
+𓐠 𓂓 𓍿 𓃭 𓄿 | Skudra  
+𓄿 𓆷 𓍯 𓃭  	| Assyria  
+𓉔 𓎼 𓃭 | Arabia | Hagr?  
+𓇿 𓈅 𓊪 𓍿 𓅓 𓎛 𓅱 | Libya | Satrap Timhw /  
+𓇿 𓈅 𓊪 𓍿 𓅓 𓎛 𓅱 | Libya | Terra 𐎱𐎢𐎫𐎠𐎹𐎠 p-u-t-a-y-a (-mahw)  
+𓇿 𓈅 𓊪 𓅘 𓎛 𓋴 | Nubia | Satrap Nubhes?  
+𓅓 𓂝 𓎼 | Maka | 𐎶𐎣  

@@ -1,4 +1,4 @@
-Ti-𓌹MUR ♡ ⲙⲉ amore < amicare <> [[measure]] ?
+Ti-𓌹MUR ♡ ⲙⲉ amore < amicare ⇔ [[measure]] ?  
 
 [[𓌹]][[𓌸]][[𓌻]][[𓍁]]  
 
@@ -11,14 +11,14 @@ Ti-𓌹MUR ♡ ⲙⲉ amore < amicare <> [[measure]] ?
 Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://camo.githubusercontent.com/316fe59307f5c2ff98338e8d2170276bc02385583f86001b9371b2cf761edc68/687474703a2f2f7777772e656779707470726976617465746f757267756964652e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30352f416e6369656e742d456779707469616e2d6172742d7468652d4c696279616e2d70616c65747465322e706e67)  
 
 1. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 ה phil plow plough плуг plug phallus < פרי > fruit [𓂸](𓂸)[𓂺](𓂺)[𓂹](𓂹) vs  
-2. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 Hebel hobel أَحَبَّ‎ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love 
+2. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 Hebel hobel أَحَبَّ‎ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love  
 3. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 ['mir](amur) مِحْرَاث‎ miḥrāṯ = plow  
 
 𓌸 מעדר‎ má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. ♡  
 𓌸 מעדר‎ má'der => Stier 𓌻  
-𓌸 מעדר‎ má'der <> mutual motherly amur ♡ ?
-𓌸 מעדר‎ má'der (hoe) ⇔ murder 𓌻 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 | crocodiles | Mörder 𓏱
-𓌸 (thAU')MER 𓆊 màrà < মগৰ mogor 𓆊 تِمْسَاح‎ timsāḥ 
+𓌸 מעדר‎ má'der ⇔ mutual motherly amur ♡ ?  
+𓌸 מעדר‎ má'der (hoe) ⇔ murder 𓌻 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 | crocodiles | Mörder 𓏱  
+𓌸 (thAU')MER 𓆊 màrà < মগৰ mogor 𓆊 تِمْسَاح‎ timsāḥ  
 𓌸 (thAU')MER 𓌸 𓌹 𓌺 𓌻[𓌼](𓌼) M/B  
 𓌸 (S)mer @[PIE](PIE) QED ++  
 𓌸 marry merry Marie 𓁒  მხიარული mxiɑruli [Santa](Santa) Maria ♀ vs ☿ Merkur?  
@@ -41,7 +41,7 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𓌸 mariam ⋍ [[𒈾]][[𒊏]][[𒄠]] naram:  
 𒀭𒈾𒊏𒄠𒀭𒂗𒍪: Na-ra-am DSîn, meaning "Beloved of the Moon God Sîn"  
 
-𓌻 𓂋 𓍢 𓂡 | bind | amarrar amarrer from Dutch aanmeren moor <> मव्यति mavyati 
+𓌻 𓂋 𓍢 𓂡 | bind | amarrar amarrer from Dutch aanmeren moor ⇔ मव्यति mavyati  
 𓌻 𓂋 𓍢 𓋳 | bind | atar aptar aptāre täuen  
 
 
@@ -81,5 +81,5 @@ vs 𓍁 eke, Egge אַקער‎ m (aker) Acker ?
 
 Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://github.com/pannous/hieros/wiki/%F0%93%8A%96)  
 
-[[𓌻]] möger > মগৰ mogor :
-𓌻 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 | (collective n.) crocodiles | màrà < মগৰ mogor > ঘঁৰিয়াল ghõrial™  কুমীর kumir 
+[[𓌻]] möger > মগৰ mogor :  
+𓌻 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 | (collective n.) crocodiles | màrà < মগৰ mogor > ঘঁৰিয়াল ghõrial™  কুমীর kumir  

@@ -1,4 +1,4 @@
-See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 𓄿 
+See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 𓄿  
 
 It appears that the duplication of letters served to indicate full/prolongued/special pronunciation:  
 

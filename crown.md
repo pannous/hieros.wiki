@@ -4,8 +4,8 @@ CROWN
 𓋓𓋘 crown ⲁⲛϫⲱϫ AnKuron 円𐘮⋍京 !!! *KRAŊ=京  
 
 
-𓈖 𓏏 𓋔 | Crown | עֲטָרָה‎ ⁿatará Tora <> attire √trag >
-Wanderwort : Taj тәж تاج تاج‎ tāg թագ tʿag таж taž
+𓈖 𓏏 𓋔 | Crown | עֲטָרָה‎ ⁿatará Tora ⇔ attire √trag >  
+Wanderwort : Taj тәж تاج تاج‎ tāg թագ tʿag таж taž  
 
 𓋑  
 𓋒  

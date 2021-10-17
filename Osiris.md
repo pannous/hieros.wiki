@@ -5,7 +5,7 @@
 𓊨 𓁹 𓀭||Osiris| Stier Stigma  
 [[𓄺]] 𓂋 𓀭||(divinity) Osiris| ⇔ [Osteo](bone)r Australis  
 𓄺 𓂋 𓀭||(divinity) Osiris| Quasiris Кость Kostkar  
-[[𓄺]] 𓂋 𓀭||(divinity) Osiris|  Qursai ⋍ K[[horn]]ed   
+[[𓄺]] 𓂋 𓀭||(divinity) Osiris|  Qursai ⋍ K[[horn]]ed  
 𓊨 𓁹||Osiris|Astair / Maystair / Maysit / Sitmoy / Mayosit / Mayost / Mayosti vs Mayesty, Hermaiesti  
 
 

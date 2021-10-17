@@ -187,4 +187,4 @@ X8	𓏙	rdi	reach
 Y1	𓏛	mDAt  
 Y3	𓏞	mnhd  
 
-Ⰴ   Dobro   Д   /d/     Dobro   kindness/good   Δ 
+Ⰴ   Dobro   Д   /d/     Dobro   kindness/good   Δ  

@@ -1,7 +1,7 @@
 [𓊝](𓊝) [[𓊞]] [𓊛](𓊛) [𓊜](𓊜) [𓊠](𓊠) [[𓏝]]? [[𓊡]][𓅱](𓅱)  
-SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at
+SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at  
 
-𓊪 𓈖 𓏏 | (seagoing) ship | phønit / ⇔ سفينة sphynea ⇔ shipphointea !! / sawdust C /
+𓊪 𓈖 𓏏 | (seagoing) ship | phønit / ⇔ سفينة sphynea ⇔ shipphointea !! / sawdust C /  
 
 𓋴 𓍋 𓃀 𓏛 𓀜 | © cross (water) | SHIP  
 

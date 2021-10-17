@@ -10,7 +10,7 @@ dagger Dolch dork dirk (knife) ⇔ dick [[𓂸]][𓂭](𓂭) zeigen tick [[causa
 
 Also according to ancient traditions, knife was an ethnonym for Saxons Massagetes Germans:  
 
-刂戈  dao.gē dagger Dolch 大个 da.gèr Ger : [[spear]] halberd             成,式,弐,戦,個, 固 OC *kaːs  kˤa[r]-s
+刂戈  dao.gē dagger Dolch 大个 da.gèr Ger : [[spear]] halberd             成,式,弐,戦,個, 固 OC *kaːs  kˤa[r]-s  
 
 [[𒄉]] 𒄈 GIR2, GIŠ, GÍR [198x] = knife, dagger, razor, sword | UL4.GAL = sword  
 
@@ -22,7 +22,7 @@ Also according to ancient traditions, knife was an ethnonym for Saxons Massagete
 [Δ](δ) deltal  
 [𓇮](𓇮) dorn / thorn  
 [𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
-[[刂]] [dāo](dagger)
+[[刂]] [dāo](dagger)  
 
 𐀅  
 
@@ -111,4 +111,4 @@ Unsorted formations
         Proto-Indo-Aryan: *tikṣṇás  
             Sanskrit: तीक्ष्ण (tīkṣṇá)  
 
-Irish: dochar = harm            
+Irish: dochar = harm  

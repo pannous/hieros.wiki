@@ -1,6 +1,6 @@
 NUMBERS  
 
-𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 primaeval (god) | Protheus 1 [[proto]] protho 𓇋 փետուր pʿetur be[reshid](𒅗) בראשית first [[𓇯]]𓀭   
+𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 primaeval (god) | Protheus 1 [[proto]] protho 𓇋 փետուր pʿetur be[reshid](𒅗) בראשית first [[𓇯]]𓀭  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/b/bc/Coud%C3%A9e-turin.jpg)  
 Coudée-turin Lineal (ruler)  
@@ -84,7 +84,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 1 phoone   𓌡		T21 [har]poon  1 𓌠 bone [𓄹](𓄹) vs 𓌟  2  
 1 [[proto]] protho 𓇋 փետուր pʿetur   𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 primaeval (god) | Protheus [[𓇯]]𓀭 be[reshid](𒅗) בראשית first  
 1 first 𓇋 перо́  پر‎ par пъ́рви pǎ́rvi birinci@Turk ...  
-1 first בראשית  𓇋 = رِيش‎ rīš ⇔ rise, 𐇒[𓁶](𓁶)  𒅗 [[raš]] רֹאשׁ‎ rósh ration : head Fresse (vulgar) 
+1 first בראשית  𓇋 = رِيش‎ rīš ⇔ rise, 𐇒[𓁶](𓁶)  𒅗 [[raš]] רֹאשׁ‎ rósh ration : head Fresse (vulgar)  
 1 first [[𓇯]]𓏏 erst [[󴃙]]  
 1 pirmā 𓇋𓀁  पर्ण parṇá  
 1 fither 𓇋  

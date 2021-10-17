@@ -2,9 +2,9 @@
 
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
 
-𓌦 𓏏 𓐍 𓏴 𓀜 | weave | √TECH √[[Tuch]] textile ткать TUKU5 𒋳 TAG 
+𓌦 𓏏 𓐍 𓏴 𓀜 | weave | √TECH √[[Tuch]] textile ткать TUKU5 𒋳 TAG  
 
-𓋴 𓐍 𓏏 𓌦 | weave | < сотка́ть sotkátʹ > kutoja ткать …
+𓋴 𓐍 𓏏 𓌦 | weave | < сотка́ть sotkátʹ > kutoja ткать …  
 
 [[𒆠]]𒍇 = 𓍿𓅱𓊍 [[TECH]]nik / [takkannu](https://en.wiktionary.org/wiki/%D8%AF%D9%83%D8%A7%D9%86#Arabic) Türgang  
 This specific root has a very large tree, techn… and dukan(shop) is a widespread [[wanderword]] τέχνη  
@@ -27,56 +27,56 @@ Erzeugnis tools (any vessel) Teile(ƒ) < dual τιτύσκομαι titúskomai u
 
 TECH ⇔ [[TUCH]] [[𒌆]] TÚG² textile ⇔ 𓏏𓍔𓄿𓇋𓇋𓏏𓆗 goddess of weaving (industry)  
 
-𓃀[[𓎂]]𓄿 protect ⇔ [[guard]] [[tech]] [[Tuch]]  <> [[track]] ?
+𓃀[[𓎂]]𓄿 protect ⇔ [[guard]] [[tech]] [[Tuch]]  ⇔ [[track]] ?  
 
-𓈘 ~ 𓌻 𓂋 𓏏 ~ road 
+𓈘 ⋍ 𓌻 𓂋 𓏏 ⋍ road  
 
-𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     gérdios γέρδιος “chorder” weavers @ [[guard]]
-𓌻 𓂋 𓂋 𓏏 𓉕 𓉐  [[ge]]road : street  (<> EGIR [[𒈱]] 길 gil ڕێگە‎ rêge орук oruk طْريق‎ ṭrīq track )
+𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     gérdios γέρδιος “chorder” weavers @ [[guard]]  
+𓌻 𓂋 𓂋 𓏏 𓉕 𓉐  [[ge]]road : street  (⇔ EGIR [[𒈱]] 길 gil ڕێگە‎ rêge орук oruk طْريق‎ ṭrīq track )  
 
-𓈘 𓈇 𓀀 𓏥 𓁐 | weavers | √rotor?
+𓈘 𓈇 𓀀 𓏥 𓁐 | weavers | √rotor?  
 
-N36 𓈘   river   weave   canal                   
-V24 𓎗   fold    weave   cord on stick   
+N36 𓈘   river   weave   canal  
+V24 𓎗   fold    weave   cord on stick  
 
-Takelage (rig) tack'ing tissue tistre texere thread tevnker zwirn?
+Takelage (rig) tack'ing tissue tistre texere thread tevnker zwirn?  
 
-Tekeln > Hekeln > Arabic حياك‎ ḥayyāk
+Tekeln > Hekeln > Arabic حياك‎ ḥayyāk  
 
-Astonishing wanderwort Thekeln,Tech,Tuch-Machen :
+Astonishing wanderwort Thekeln,Tech,Tuch-Machen :  
 
-    Aragonese: teixidor
-    Azerbaijani: toxucu
-    Belarusian: ткач m (tkač), тка́лля f (tkállja)
-    Bulgarian: тъка́ч m (tǎkáč), тъка́чка f (tǎkáčka)
-    Catalan: teixidor (ca) m
-    Czech: tkadlec (cs) m, tkadlena f
-    French: tisserand (fr) m, tisserande (fr) f, tisseur (fr) m, tisseuse (fr) f
-    Galician: tecedor (gl), tecelán (gl)
-    Hungarian: szövő (hu), (female) szövőnő, takács (hu)
-    Italian: tessitore (it) m, tessitrice f
-    Japanese: 織工 (しょっこう, shokkō), 織子 (おりこ, oriko), 幡屋 (はたや, hataya)
-    Kazakh: тоқушы (toqwşı), тоқымашы (toqımaşı)
-    Northern Kurdish: tevnker (ku), tevnrês
-    Kyrgyz: токуучу (ky) (toquuçu)
-    Latin: textor m, textrīx f
-    Latvian: audējs m, audēja f
-    Lithuanian: audėjas m, audėja f
-    Macedonian: ткајач m (tkajač), ткајачка f (tkajačka)
-    Malayalam: നെയ്‌ത്തുകാരന്‍ (ney‌ttukāran‍)
-    Polabian: tåkăc m
-    Polish: tkacz (pl) m, tkaczka (pl) f
-    Portuguese: tecelão (pt) m, tecelã f
-    Romanian: țesător (ro) m, țesătoare (ro) f
-    Russian: ткач (ru) m (tkač), ткачи́ха (ru) f (tkačíxa)
-    Serbo-Croatian: tkalac (sh) m, tkač (sh) m
-    Slovak: tkáč m, tkáčka f
-    Slovene: tkalec m, tkalka f
-    Spanish: tejedor m, tejedora (es) f
-    Tagalog: tagahabi
-    Thai: ผู้ทอ
-    Turkish: dokumacı (tr)
-    Turkmen: dokmaçy
-    Ukrainian: ткач m (tkač), тка́ля f (tkálja)
-    Uyghur: توقۇمىچى‎ (toqumichi)
-    Uzbek: toʻquvchi (uz), toʻqimachi 
+    Aragonese: teixidor  
+    Azerbaijani: toxucu  
+    Belarusian: ткач m (tkač), тка́лля f (tkállja)  
+    Bulgarian: тъка́ч m (tǎkáč), тъка́чка f (tǎkáčka)  
+    Catalan: teixidor (ca) m  
+    Czech: tkadlec (cs) m, tkadlena f  
+    French: tisserand (fr) m, tisserande (fr) f, tisseur (fr) m, tisseuse (fr) f  
+    Galician: tecedor (gl), tecelán (gl)  
+    Hungarian: szövő (hu), (female) szövőnő, takács (hu)  
+    Italian: tessitore (it) m, tessitrice f  
+    Japanese: 織工 (しょっこう, shokkō), 織子 (おりこ, oriko), 幡屋 (はたや, hataya)  
+    Kazakh: тоқушы (toqwşı), тоқымашы (toqımaşı)  
+    Northern Kurdish: tevnker (ku), tevnrês  
+    Kyrgyz: токуучу (ky) (toquuçu)  
+    Latin: textor m, textrīx f  
+    Latvian: audējs m, audēja f  
+    Lithuanian: audėjas m, audėja f  
+    Macedonian: ткајач m (tkajač), ткајачка f (tkajačka)  
+    Malayalam: നെയ്‌ത്തുകാരന്‍ (ney‌ttukāran‍)  
+    Polabian: tåkăc m  
+    Polish: tkacz (pl) m, tkaczka (pl) f  
+    Portuguese: tecelão (pt) m, tecelã f  
+    Romanian: țesător (ro) m, țesătoare (ro) f  
+    Russian: ткач (ru) m (tkač), ткачи́ха (ru) f (tkačíxa)  
+    Serbo-Croatian: tkalac (sh) m, tkač (sh) m  
+    Slovak: tkáč m, tkáčka f  
+    Slovene: tkalec m, tkalka f  
+    Spanish: tejedor m, tejedora (es) f  
+    Tagalog: tagahabi  
+    Thai: ผู้ทอ  
+    Turkish: dokumacı (tr)  
+    Turkmen: dokmaçy  
+    Ukrainian: ткач m (tkač), тка́ля f (tkálja)  
+    Uyghur: توقۇمىچى‎ (toqumichi)  
+    Uzbek: toʻquvchi (uz), toʻqimachi  

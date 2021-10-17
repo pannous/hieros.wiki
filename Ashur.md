@@ -1,14 +1,14 @@
 # Ashur  
 [[𒀸]] [[𒐼]] AS+SAR = [[𒋩]] Ashur / Assyr 𒃻  
 [[𒉻]] Sukulente  
-[[𓊩]] 𓁹  Ashurᵘˢ ~ Osiris <> Horse 𓃗
-[[𓅆]]  Horus <> Ashurᵘˢ
+[[𓊩]] 𓁹  Ashurᵘˢ ⋍ Osiris ⇔ Horse 𓃗  
+[[𓅆]]  Horus ⇔ Ashurᵘˢ  
 [[𓇳]] اَلسَّاعَة ‎Assura Ashur Ašur Aššur Assyr Sarah  
-𓇯 𐌀𐌉𐌈𐌕𐌓𐌀 𓄿 𓊃 𓂋 𓏏 𓇯 aiθtra† ether™ 𓄿 𓊃 𓂋 𓏏 𓇯  Azurit => [[Ashur]] : heaven, sky <> Istra 𓊨 𓏏 [[𓁐]] 𓅆 
-𓇯 air < āēr ἀήρ aḗr ουρανός ouranós <>  αὔρᾱ aúrā aurōra <> früh πρωΐ prōḯ [[proto]] [𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 
+𓇯 𐌀𐌉𐌈𐌕𐌓𐌀 𓄿 𓊃 𓂋 𓏏 𓇯 aiθtra† ether™ 𓄿 𓊃 𓂋 𓏏 𓇯  Azurit => [[Ashur]] : heaven, sky ⇔ Istra 𓊨 𓏏 [[𓁐]] 𓅆  
+𓇯 air < āēr ἀήρ aḗr ουρανός ouranós ⇔  αὔρᾱ aúrā aurōra ⇔ früh πρωΐ prōḯ [[proto]] [𓊪](𓊪)[𓏏](𓏏)𓇯𓀭  
 𓇯 air, the word for air is often simply written as Air [𓄿](𓄿)  
 
-𓇯 : 𓄿 𓊃 𓂋 𓏏 𓇯 𐌀𐌉𐌈𐌕𐌓𐌀 aiθtra† ether™  (turned earth:)
-󴃙 :  𓄿 𓎡 𓂋  Aker (divinity) , the earth, earth-gods | Acker +++++ AGRO agrar
+𓇯 : 𓄿 𓊃 𓂋 𓏏 𓇯 𐌀𐌉𐌈𐌕𐌓𐌀 aiθtra† ether™  (turned earth:)  
+󴃙 :  𓄿 𓎡 𓂋  Aker (divinity) , the earth, earth-gods | Acker +++++ AGRO agrar  
 
-𓁷 𓂋 𓏏 𓏏 Azurit <> azure (blue) lapis l'azuli <> [petra](stone)
+𓁷 𓂋 𓏏 𓏏 Azurit ⇔ azure (blue) lapis l'azuli ⇔ [petra](stone)  

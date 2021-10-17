@@ -1,3 +1,3 @@
-# vulture
+# vulture  
 
-𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | nvulture@SEM ++  ⇔ Mutter [[nature]] 
+𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | nvulture@SEM ++  ⇔ Mutter [[nature]]  

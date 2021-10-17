@@ -13,8 +13,8 @@ Rassana@Etruskan ⇔ Ross 🐎
 rag raġel رجل‎ rájul rmṯ @ Semitic!!  
 
 
-𒇽   LÚ Leute  "people" < 𓂋𓍿𓏏𓀀𓏥 
-𒇽   LÚ Ljudie Ⰾ  Л, Љ  /l/, /ʎ/   Lyudi "people"   <?> lambda λ[30]
+𒇽   LÚ Leute  "people" < 𓂋𓍿𓏏𓀀𓏥  
+𒇽   LÚ Ljudie Ⰾ  Л, Љ  /l/, /ʎ/   Lyudi "people"   <?> lambda λ[30]  
 𒇽   LÚ λαός laós  
 𒇽   LÚ लोग log™  
 

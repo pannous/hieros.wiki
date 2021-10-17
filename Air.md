@@ -1,5 +1,5 @@
 [𓇯](𓇯) air/area⇔Urea  
-[𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 Father proto Peter 
+[𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 Father proto Peter  
 
 երկինք  jɛɾkin sky  𓇯 air ⇔ horizon gün 𓇳 ɑʐəɥɑn a'skyⁿ  
 երկիր   jɛɾkir 󴃙 = 𓇯𓏏 earth հող  hɔʁ [[geo]]r [♁](kur)  

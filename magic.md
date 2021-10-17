@@ -1,9 +1,9 @@
 𓆎𓅓𓏏𓊖 Chemic Cometeor ⲙⲧⲁⲩ  
 ⲙⲧⲁⲩ (coptic ⋍ medjay) magic medicine  
-ⲙⲁⲍⲟⲥ ↔ ⲙⲁⲍⲓⲁ    magician
-ⲉⲣⲙⲁⲍⲓⲛ ↔ ⲙⲁⲍⲓⲁ      to [[charm]] (•charmazin)
+ⲙⲁⲍⲟⲥ ↔ ⲙⲁⲍⲓⲁ    magician  
+ⲉⲣⲙⲁⲍⲓⲛ ↔ ⲙⲁⲍⲓⲁ      to [[charm]] (•charmazin)  
 
-heka Hexer 𓎛 𓂓 𓄿 𓀁 𓏪  (magician) < trick 𓎛 𓂓
+heka Hexer 𓎛 𓂓 𓄿 𓀁 𓏪  (magician) < trick 𓎛 𓂓  
 [𓋾](𓋾) Herrscher Häscher  (ruler pursuer)  
 𓋾 Maga / Hexa ⇔ mega, maha, exa  
 [𓎂](𓎂)  

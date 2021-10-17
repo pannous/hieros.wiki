@@ -181,8 +181,8 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | Krug?  
 𓐍 𓆼 𓄿 𓎸 𓏤 | bowl | caraffe? √𓐍 circle  
 
-𓋴 𓐍 𓏏 𓌦 𓂡 | snare | scurta > cursă <> Kreis
+𓋴 𓐍 𓏏 𓌦 𓂡 | snare | scurta > cursă ⇔ Kreis  
 𓋴 𓐍 𓏏 𓌦 𓂡 | snare | [[𓍶]] SchnUr/Schnörkel 𓍲𓈖𓏌𓅱𓍶  
 
-⚸ kll | khr 𓆼 Ϧ x   𓐍 𓆼 𓄿 … kraus, curly, kräuseln! :
-𓈖 𓐍 𓆼 𓄿 𓐍 𓆼 𓄿 𓐍 𓂻 | ruffle (hair) | kräuseln 𓐍 𓆼 𓄿 𓐍  ~~~ sträuben 2 zerzausen 
+⚸ kll | khr 𓆼 Ϧ x   𓐍 𓆼 𓄿 … kraus, curly, kräuseln! :  
+𓈖 𓐍 𓆼 𓄿 𓐍 𓆼 𓄿 𓐍 𓂻 | ruffle (hair) | kräuseln 𓐍 𓆼 𓄿 𓐍  ⋍⋍⋍ sträuben 2 zerzausen  

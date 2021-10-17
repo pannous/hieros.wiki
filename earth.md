@@ -6,11 +6,11 @@ Mutter Erde : mud mother earth [[cosmos]]
 𓎛 𓄿 𓏏 𓈅 𓏥 earth धरित्री dharitrī धरा dharā [[terra]] 土壤 tǔrǎng ⇔ [[dreh]] 地 dì  
 Mutter Erde : mud mother earth  
 
-𓄿 𓎡 𓂋 | (divinity) Aker, the earth, earth-gods | Acker +++++ AGRO agrar
-𓄿 𓎡 𓂋 𓆙 | earth-gods | Archaer <> Acker,ACRE 𓄿𓎡𓂋 ++++  
-𓄿 𓎡 𓂋 𓀭 𓏪 | earth-gods | AGROs / Acre city 𓄿 Gaiar 𓎡𓂋𓀭 [[Geo]]
-𓄿 𓎡 𓂋 𓆙 | earth-gods | Aiker- / 
-𓄿 𓎛 𓏏 𓈇 | field, arable land, earth, mound | aHrth~acres  / fld: field
+𓄿 𓎡 𓂋 | (divinity) Aker, the earth, earth-gods | Acker +++++ AGRO agrar  
+𓄿 𓎡 𓂋 𓆙 | earth-gods | Archaer ⇔ Acker,ACRE 𓄿𓎡𓂋 ++++  
+𓄿 𓎡 𓂋 𓀭 𓏪 | earth-gods | AGROs / Acre city 𓄿 Gaiar 𓎡𓂋𓀭 [[Geo]]  
+𓄿 𓎡 𓂋 𓆙 | earth-gods | Aiker- /  
+𓄿 𓎛 𓏏 𓈇 | field, arable land, earth, mound | aHrth⋍acres  / fld: field  
 
 
 𒅕𒁉𒂊 er-bé-e uribis > earth < [[yard]] jørðin [[garden]]  

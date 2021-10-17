@@ -1,25 +1,25 @@
-# negro 𓐍 > night <> [[𓌰]] Ink
+# negro 𓐍 > night ⇔ [[𓌰]] Ink  
 
 [[𒉌]][[𒆳]] ni-kar negro black (ṣal-mat Sumer sic! wth!)  
 
-Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
+Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)  
 
-𓐍 чёрный chernuigh
+𓐍 чёрный chernuigh  
 
-𓈖 𓂋 𓐍 𓅓 | black-fear | √necro √negro ~noir
- 
-𓈖 [[𓅘]] 𓎛 𓀏 | Negro | Nubian
+𓈖 𓂋 𓐍 𓅓 | black-fear | √necro √negro ⋍noir  
+
+𓈖 [[𓅘]] 𓎛 𓀏 | Negro | Nubian  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubian | Negro  
 𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
 
-𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dnergh > dwergh [[dwarf]] dwindle?
-𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dunkel √negro <> dengue dinga(hot)   <> гном gnom
+𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dnergh > dwergh [[dwarf]] dwindle?  
+𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dunkel √negro ⇔ dengue dinga(hot)   ⇔ гном gnom  
 
 [𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury  
-[𓊹](𓊹)𓌨𓂋𓈉 Negro  netherworld > nTr nighter
+[𓊹](𓊹)𓌨𓂋𓈉 Negro  netherworld > nTr nighter  
 [𓊹](𓊹)𓌨𓂋𓈉 Grab negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  
 
-𓌨𓂋𓈉 Grab khell ⇔ kill? 
+𓌨𓂋𓈉 Grab khell ⇔ kill?  
 
 
 [Nagar](Nagar) Neger ⇔ 𒂗 𒄀 N-GIr = [Sumer](Sumer) Black-Headed people  
@@ -27,9 +27,9 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 
 [𓊖](𓊖) Nagar = Sahar [𓊖](𓊖) sacred holy court!  'Niwt' (sic)  
 
-[[𒉄]] NAGAR [[𓋹]][[𓈖]][[𓐍]]  <> 	[[𓆎]]
+[[𒉄]] NAGAR [[𓋹]][[𓈖]][[𓐍]]  ⇔ 	[[𓆎]]  
 
-𒂗𒄀 Engir Negro ⇔ Egyptian Sngr=Sumer   𒄀 GI® <> 𒈪
+𒂗𒄀 Engir Negro ⇔ Egyptian Sngr=Sumer   𒄀 GI® ⇔ 𒈪  
 
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
 𓎡𓎡𓇰 < [[𒈪]] kako [[𓐍]] ([[black]]/[[night]])  
@@ -43,8 +43,8 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 
 
 𓌰  Ink / CN / NlK NKl NEGRO / NrC / NtrC? 𓈖𓌰 ⇔ [[night]] 𓈖𓌰𓅓 neµbre > numb  
-T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN! 
+T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN!  
 
 
-[[Track]] Dreck [[Dark]] :
- մութ  mutʰ mute  𓅓𓏱𓏏 mugert negrid? <> [[necro]] ?
+[[Track]] Dreck [[Dark]] :  
+ մութ  mutʰ mute  𓅓𓏱𓏏 mugert negrid? ⇔ [[necro]] ?  

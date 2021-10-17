@@ -2,8 +2,8 @@
 *   nvlture [𓈖](𓈖)𓏏𓂋𓏯𓅭  ⲛⲟϣⲉⲣ = vulture 𓅐  n-sh-r 𓅐  
 *   nattura 𓈖𓇑𓇑𓏏[𓇳](𓇳)  (𐦌NE 𓇓shu  出chū 屮chè 子zi 𓇑𓇑ttu:[dual](Dual))  
 *   nature 𓈖𓏏[𓊖](𓊖) ⇔ [[Nagar]] •Nau[[Kur]]  
-*   nature 𓈖 𓏏 𓊖 | lower heaven | 𓋞 ante Ur
-*   Neith 𓈖 𓏏 𓋋 𓆗 goddess of weaving <> Naht Nähen 𓋌 
+*   nature 𓈖 𓏏 𓊖 | lower heaven | 𓋞 ante Ur  
+*   Neith 𓈖 𓏏 𓋋 𓆗 goddess of weaving ⇔ Naht Nähen 𓋌  
 *   nature ნადირი  nɑdiri  na.Tiere дийнат Tier.nat  
 *   nature & Indra 𓈖𓏏𓂋[[𓊹]]  
 *   nurture 𓅐(protectea) 𓈖𓉔𓏏𓉐 Nottor = shelter, hort [𓉞](𓉞)[𓉗](𓉗) Hut  

@@ -136,5 +136,5 @@ The transition between the slightly xenotic second person Du Tu Cu and French vo
 
 𓆑 who/[[𒀀]][[𒉌]]/wen/wem/whose 𓊪𓍢 he/his … [[𓆑]] -sein [[𒋗]][[𒉡]] -šunu [[𒅆]][[𒈾]] -šina !  
 
-𓈖𓏤𓏤𓏤 NOUS => Ⱀ   Našь ,Nashi   Н, Њ    /n/, /ɲ/    Našь    Nash    ours 
-𓆑](𓆑) -φ/sn => Ⱁ   Onu     Onu     О   /ɔ/     Onъ     On  he 
+𓈖𓏤𓏤𓏤 NOUS => Ⱀ   Našь ,Nashi   Н, Њ    /n/, /ɲ/    Našь    Nash    ours  
+𓆑](𓆑) -φ/sn => Ⱁ   Onu     Onu     О   /ɔ/     Onъ     On  he  

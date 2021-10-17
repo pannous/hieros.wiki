@@ -8,7 +8,7 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 ϣⲉ 	 	m. wood Espe aspen  
 ⲁⲣⲟ 	 	n. cyperus (tree, or wood) ⇔rush,rosen=Bush  
 
-𓋴 𓆭 Ⰼ   Gjerv   Gjerv   Ꙉ, Ћ, Ђ     /d͡ʑ/   Djervь, ǵervь   Cherv, Djerv    tree/wood   
+𓋴 𓆭 Ⰼ   Gjerv   Gjerv   Ꙉ, Ћ, Ђ     /d͡ʑ/   Djervь, ǵervь   Cherv, Djerv    tree/wood  
 𒄑  ⲥⲟⲓ  mf. wood beam  
 
 

@@ -6,4 +6,4 @@
 𓐍 𓊪 𓈙||battle-axe|Kerbs > kirves+ kapak+++ chopper   чер (čer) > ger <<<+++ < топо́р topór تبر‎ tabar  
 𓐍 𓊪 𓈙||battle-axe|Kerbaxt > Kerbbeil •Ker-beil = 𐎣𐎠𐎼 Kar-Beil =  guerrebeil  +++  
 
-𓐍 𓊪 𓇋 𓇋 𓏏 𓀐 corpse / chopped 𓀐
+𓐍 𓊪 𓇋 𓇋 𓏏 𓀐 corpse / chopped 𓀐  

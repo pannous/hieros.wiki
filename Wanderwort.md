@@ -69,21 +69,21 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | dapht > dvad > طات‎ дад dad > tat ⇔ taste +++ @ Turk  
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δaphat ⇔ સ્વાદ svād स्वाद svād® ⇔ savôr ++  
 
-𓌦 𓏏 𓐍 𓏴 𓀜 | weave | √[[Tuch]] textile √[[TECH]] ткать TUKU5 𒋳 TAG 
+𓌦 𓏏 𓐍 𓏴 𓀜 | weave | √[[Tuch]] textile √[[TECH]] ткать TUKU5 𒋳 TAG  
 
-𒋻 TAR track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh सड़क  *dorga доро́га doróha 道路 どうろ dōro 도로 doro [[road]] reversed
+𒋻 TAR track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh सड़क  *dorga доро́га doróha 道路 どうろ dōro 도로 doro [[road]] reversed  
 
 
 Wanderwords not familiar to the english ear:  
 𓃀 𓎛 𓊃 𓄑 𓃔 | calf | becerro 𐰉𐰆𐰕𐰍𐰆‎ buzaɣu borjú > 𒀫 būru™  
 𓏏 𓍯 𓄿 𓀁 | claim | दावा dāvā® دَعْوَى‎ daʿwā < [[darben]] bedarfen > দাবী dabī դաւի dawi դավա dava @ Turk, ARAB etc  
-𓄿 𓏏 𓆑 | be crowned| թագ tʿag tāg@Parthian 𐫟𐫀𐫡𐫤𐫀𐫃‎ xʾrtʾg /xārtāg/ “crown of thorns” PIE ˢteg- “to cover” (versteck)
-𓄿 𓏏 𓆑 | be crowned| تاج‎ tac attire:  עֲטָרָה‎ 'atará עטרה‎ atore <> [[Tuch]] تاج‎ a'táj  ताज tāj тид tid таж taž  ዘውድ zäwd 
-𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | विचार चिन्ता  ˢvicāra cintā ++++ 
-𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | विचार ˢvicāra Arabic فِكْر‎ fikr ƒĩk وچار pikir фикир fikir پىكىر‎ pikiran အကြံ ˢa.kram 
-𓈖 𓏏 𓋔 | Crown | עֲטָרָה‎ ⁿatará <> attire √trag > tāg թագ tʿag taj тәж تاج تاج‎  таж taž
+𓄿 𓏏 𓆑 | be crowned| թագ tʿag tāg@Parthian 𐫟𐫀𐫡𐫤𐫀𐫃‎ xʾrtʾg /xārtāg/ “crown of thorns” PIE ˢteg- “to cover” (versteck)  
+𓄿 𓏏 𓆑 | be crowned| تاج‎ tac attire:  עֲטָרָה‎ 'atará עטרה‎ atore ⇔ [[Tuch]] تاج‎ a'táj  ताज tāj тид tid таж taž  ዘውድ zäwd  
+𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | विचार चिन्ता  ˢvicāra cintā ++++  
+𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | विचार ˢvicāra Arabic فِكْر‎ fikr ƒĩk وچار pikir фикир fikir پىكىر‎ pikiran အကြံ ˢa.kram  
+𓈖 𓏏 𓋔 | Crown | עֲטָרָה‎ ⁿatará ⇔ attire √trag > tāg թագ tʿag taj тәж تاج تاج‎  таж taž  
 𒈱𒋞 MURGU ⇔ मार्ग mārga (road) [[mall]] 马路 mǎlù  
-𒈱𒋞 MURGU MA.EGIR [[𒈱]] 𓌻 𓂋 𓂋 𓏏 𓉕 𓉐 [[ma]]road
+𒈱𒋞 MURGU MA.EGIR [[𒈱]] 𓌻 𓂋 𓂋 𓏏 𓉕 𓉐 [[ma]]road  
 
 
 

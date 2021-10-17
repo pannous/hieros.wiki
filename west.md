@@ -10,9 +10,9 @@
 [[𓋀]]𓏏 𓆅Fe+𓋴S+𓏏T > West < rav𓇳set > (r)occid  
 [[𓋅]]  
 
-𓏏 𓏏 𓈉 | the West | Teutania Deutsch <<<<<!!! <?>
-𓏏 𓏏 𓏌 | milk, cream | दूध dūdh
-𓏏 𓏏 𓏋 | milk, cream | tej@HUN < toya=tit 𓏏𓏏 (breast) QED
+𓏏 𓏏 𓈉 | the West | Teutania Deutsch <<<<<!!! <?>  
+𓏏 𓏏 𓏌 | milk, cream | दूध dūdh  
+𓏏 𓏏 𓏋 | milk, cream | tej@HUN < toya=tit 𓏏𓏏 (breast) QED  
 
 𓆅𓆅 feather versus 'easter 𓇋 = رِيش‎ rīš rise ላባ laba levant 羽 өд öd  
 west vs vostok восто́к = [[east]]  

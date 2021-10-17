@@ -38,3 +38,5 @@ bind ⇔ [[cord]]
 216 系   xi4 tie?    be/connection/relation/tie up/bind/be/system/to tie/department/faculty/connect/to tie   xì:系:⿱丿糸 piě mì  
 
 𒁁 BÀD '**part** separate un[[bind]]  
+
+𓅓 𓂝 𓆭 | make fast, bind | 1. [[mend]] 2. bind  

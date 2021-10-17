@@ -1,4 +1,4 @@
-[𓋴](𓋴)  
+[𓋴](𓋴) [[𓈙]] [[𓐠]] (late latter S against ambivalence) vs [[𓊃]] Z  
 
 S | sign | meaning  
 --|------|---------  

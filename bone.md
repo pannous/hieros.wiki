@@ -1,5 +1,5 @@
-[[𓌟]] [[𓄻]] [[𓄹]] bone [[𓐎]] pain Bein [[𓃀]] bone [[𓄯]] [[born]] 
-𓊃𓊪𓄻 [[spine]] [[se]]-pine
+[[𓌟]] [[𓄻]] [[𓄹]] bone [[𓐎]] pain Bein [[𓃀]] bone [[𓄯]] [[born]]  
+𓊃𓊪𓄻 [[spine]] [[se]]-pine  
 
 𒁀𒉡[[𒌑]] 𒃮𒊏 ba-nu-ú qab-ra : bone grab-à : progenitor(s) in the grave  
 

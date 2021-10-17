@@ -42,7 +42,7 @@ Reihe(row) ⇨ Serie serial
 tall => [[stell]] ⲧⲁⲗⲉ  
 Haar/hair 𓎛 ⇨Schär [[𒋠]] [[𓁸]]  scher  
 Bach => sebach(im) سابحة = swim / sich baden  
-blow => Spiel (s'*bʰleh₁) 𓋴 𓃀 𓇋 𓅱 𓀁 𓀀 (Flöten) Spieler (flautist)   
+blow => Spiel (s'*bʰleh₁) 𓋴 𓃀 𓇋 𓅱 𓀁 𓀀 (Flöten) Spieler (flautist)  
 Halt ⇨ shelter  
 Hut ⇨ Schutz (protection)  
 Trasse ⇨ Strasse  
@@ -58,7 +58,7 @@ way [𓍑](𓍑)𓄿  ⇨ 𓋴𓅱 𓍑𓄿𓂻 convey
 bend ⇨ serpent ⇔  ἕρπω (hérpō) [harpy](harpy)!  
 𓅡 𓈎 bright ⇨ 𓋴 𓅡 𓈎 𓆭 cleanse  
 guard,wehr ⇨ gewähr (guarantee, warranty)  
-fahrt => safari 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 (travel) < caporeía 𓐍 𓊪 𓂻 = travel <> [[curve]]
+fahrt => safari 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 (travel) < caporeía 𓐍 𓊪 𓂻 = travel ⇔ [[curve]]  
 semen ⇨ sesame  
 lone ⇨ silence, [[salam]]  
 Kante ⇨ Secante  
@@ -91,11 +91,11 @@ edge ⇨ sedge
 duce ⇨ seduce (dictum)  
 pious ⇨ sapience  
 arg ⇨ Sarg (sarcophagus)  
-Tyre ⇨ satire 𓈙 𓇾 𓍔 𓄿 𓏴   
+Tyre ⇨ satire 𓈙 𓇾 𓍔 𓄿 𓏴  
 pike ⇨ Spitze ⇨ Spaß  𓋴 𓃀 𓍿 𓄑 𓀁  
 pike ⇨ špička  𓋴𓐟𓄿𓎛𓃃𓄹𓏤 (toe) @CES  
 Affe ⇨ safe  
-Kläph(dog) ⇨ scalp ?   
+Kläph(dog) ⇨ scalp ?  
 calibrate ⇨ scale  
 Klopp ⇨ scallop  
 pod ⇨ spatzieren  
@@ -131,4 +131,4 @@ be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat
 𓄋 𓊪 𓀁 | judge(ing) |  
 𓄋 𓊪 𓏏 𓏛 | judgement | päätös ++ päättää pää⋍𓄋⋍𓁷 ttää⋍tu/[[do]] causative ⇔ [[tion]]  
 
-𓋴 𓂧 𓈙 𓂋 𓅱 𓅪  𓏥 | reddening | se'dasher (causative)
+𓋴 𓂧 𓈙 𓂋 𓅱 𓅪  𓏥 | reddening | se'dasher (causative)  

@@ -127,4 +127,4 @@ Claiming a name is "purely Akkadian" when there is infinite insecureity in the p
 𒉌𒉌𒅖𒈠𒉌   Ili-ishmani (𒉌𒉌𒅖𒈠𒉌 i3-li2-isz-ma-ni) was a ruler of Elam around 2200 BCE. ("purely Akkadian name")  
 𒉌𒉌𒅖𒈠𒉌   Ninis.man (very Persian name) …  
 
- *falsō, from Proto-Indo-European *(s)gʷʰh₂el- (“to stumble”) gefälle gvall fallen
+ *falsō, from Proto-Indo-European *(s)gʷʰh₂el- (“to stumble”) gefälle gvall fallen  

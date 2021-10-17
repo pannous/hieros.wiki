@@ -1,40 +1,40 @@
-# lotus
+# lotus  
 
-𓆼 lotus plant
+𓆼 lotus plant  
 
-𓊃 𓈙 𓈖 𓆰 Susanna ~ thousand 1000
-𓊃 𓈙 𓈖 𓆰 Susanna = lotus @ Susa (emblem) 
+𓊃 𓈙 𓈖 𓆰 Susanna ⋍ thousand 1000  
+𓊃 𓈙 𓈖 𓆰 Susanna = lotus @ Susa (emblem)  
 
-𓊃 𓈙 𓈖 𓆸 | lotus | Susan™ Seshen Zesch'n ⇔ Tuschen! zeichnen!? /
-𓊃 𓈙 𓈙 𓈖 𓆸 | lotus |  Silily Laila Lilie / ciCylon / Sicily
+𓊃 𓈙 𓈖 𓆸 | lotus | Susan™ Seshen Zesch'n ⇔ Tuschen! zeichnen!? /  
+𓊃 𓈙 𓈙 𓈖 𓆸 | lotus |  Silily Laila Lilie / ciCylon / Sicily  
 
 
 𓆹 bud Blüte 𓆸 phyto [[𓆰]] Blatt plant  
- 
+
 𓎛𓃀𓏏𓆰 [[herb]]s [[reanalysis]] :  
 
-𓈖 𓎛 𓃀 𓏏  lotus bud sceptre 
+𓈖 𓎛 𓃀 𓏏  lotus bud sceptre  
 [[𓅘]]𓎛 𓃀𓏏𓆰  lotus bud  
 𓅘𓎛 𓃀𓏏[[𓆹]] lotus bud  
 𓅘𓎛 𓃀𓏏[[𓆸]] lotus bud  
-𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | susaba-blatt (𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus)
-𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | сэбирдэх sebirdex >  li'safu
-𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | ҫулҫӑ śulś̬ă- 𓊪𓏏𓆰 
+𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | susaba-blatt (𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus)  
+𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | сэбирдэх sebirdex >  li'safu  
+𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | ҫулҫӑ śulś̬ă- 𓊪𓏏𓆰  
 
-Definative reanalysis between 
-* bud bouton botão *bottōnem (button,pimple) бөрө börö
-* botany, plant, phyth, βοτάνη (botánē, “herb, pasture”) 
-* Blatt पत्ता pattā पत्ती pattī (Blatt,phyth) πέταλον pétalon φύλλον phúllon foliage (bio?)
-* Flower
-* 𓃀𓏏𓆸, 𓃀𓏏𓆹, 𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus) !
+Definative reanalysis between  
+* bud bouton botão *bottōnem (button,pimple) бөрө börö  
+* botany, plant, phyth, βοτάνη (botánē, “herb, pasture”)  
+* Blatt पत्ता pattā पत्ती pattī (Blatt,phyth) πέταλον pétalon φύλλον phúllon foliage (bio?)  
+* Flower  
+* 𓃀𓏏𓆸, 𓃀𓏏𓆹, 𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus) !  
 
-𓎼 𓄿 𓃀 𓏏 | leaf | [[Ge]]Blätt <>  
-𓇥 𓂋 𓆓 𓄔 | leaf | برگ‎ (fa) (barg) पत्र patra पर्ण parṇá (Blatt,foliage) ?
-𓇥 𓂋 𓆓 𓄔 | leaf | horti(culture) hoja Ḫard(Laub)  葉 はー hā / 葉 ふぁー fā folio foil ⵉⴼⴻⵔ ifer[k]:
-𓇥 𓂋 𓆓 𓄔 | leaf | BlattWerk werqa وَرَقَة‎ waraqa 𓇥𓂋𓆓 အရွက် a.rwak ravina япраҡ yapraq برگ‎ barg Blatt 
-𓂝 𓂋 𓇋 𓇋 𓏏 𓆱 | leaf (of double door) | Arret oryt:
-𓄔 𓏤 | leaf | 'ear' ++ / Ähre, Ohr
-𓄔 𓏤 | ear | 
+𓎼 𓄿 𓃀 𓏏 | leaf | [[Ge]]Blätt ⇔  
+𓇥 𓂋 𓆓 𓄔 | leaf | برگ‎ (fa) (barg) पत्र patra पर्ण parṇá (Blatt,foliage) ?  
+𓇥 𓂋 𓆓 𓄔 | leaf | horti(culture) hoja Ḫard(Laub)  葉 はー hā / 葉 ふぁー fā folio foil ⵉⴼⴻⵔ ifer[k]:  
+𓇥 𓂋 𓆓 𓄔 | leaf | BlattWerk werqa وَرَقَة‎ waraqa 𓇥𓂋𓆓 အရွက် a.rwak ravina япраҡ yapraq برگ‎ barg Blatt  
+𓂝 𓂋 𓇋 𓇋 𓏏 𓆱 | leaf (of double door) | Arret oryt:  
+𓄔 𓏤 | leaf | 'ear' ++ / Ähre, Ohr  
+𓄔 𓏤 | ear |  
 
-𓊃 𓈙 𓈖 𓏴 𓀜 | © weave | spinnen?
-𓊃 𓈙 𓈖 𓏴 𓍢 𓏥 | ropes, cordage | 'sehrschön' <> Lotus
+𓊃 𓈙 𓈖 𓏴 𓀜 | © weave | spinnen?  
+𓊃 𓈙 𓈖 𓏴 𓍢 𓏥 | ropes, cordage | 'sehrschön' ⇔ Lotus  

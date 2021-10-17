@@ -6,7 +6,9 @@ saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ⋍[[ph]])
 şarap: wine  𓋴𓏌𓎸  ⋍ sirup [[juice]] ⇔ [[beer]]  
 carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp  
 
-𓇋 𓂋 𓊪 𓏉||wine|•phth-r-p / j-r-p > s-r-p > ᶠherb > irp > irvine > wine  
+𓋴 𓏌 𓎸 | wine of Pelusium | saraph +++++ sirup@caraffe  
+
+𓇋 𓂋 𓊪 𓏉|| wine |•phth-r-p / j-r-p > s-r-p > ᶠherb > irp > irvine > wine  
 𓊃 𓅨 𓂋 𓏏||drink-supply ?|sirup.ty šakrā  
 𓋴 𓂋 𓆑 𓊮||hot|scharf! +++ serpent  
 𓋴𓂋𓅓𓏏𓈓 სვამს svɑms [[drink]]  •swarmed 𓊃𓅨𓂋𓏊 swear  

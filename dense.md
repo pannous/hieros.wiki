@@ -3,6 +3,15 @@
 𓂧 𓈖 𓋴 𓍖 𓊌 dense δασύς деза [[𓎛]][[𓎛]] hairy, hoarse hair 𓁸 ?  
 𓂧 𓈖 𓋴 𓍖 𓊌 •dunged > 𒂂 DUGUD [124x] = heavy, important ⇔ dank [[dunkel]]  
 
+𓅱 𓂧 𓃀 𓄲 𓂻 | WEND++ | fold over, turn back, revert |  
+𓅱 𓂧 𓃀 𓄲 𓂻 | (ab)wend++ | divert (illness) |  
+𓅱 𓂧 𓆑 𓅭 𓂻 | wart | delay |  
+𓅱 𓂧 𓆑 𓂻 | wait++ | delay |  
+𓅱 𓂧 𓊪 𓅱 𓏌 | Waiter++ | butler, cook | küchef.ener ? / küchoner  
+𓅱 𓂧 𓈖 𓍖 𓏛 | weigh (on someone, of affairs) | weighting  
+𓅱 𓂧 𓈖 𓍖 𓈒 𓏥 | weightens | be heavy | weighting ⇔ EN: dense ++  
+𓅱 𓂧 𓈖 𓍖 𓊌 | be heavy, weigh, become difficult |  
+𓅱 𓂧 𓈖 𓏏 𓍘 𓊌 | heavy block of stone |  
 
 
 𓅱 𓂸 𓏏 𓏛	thick ??? ⋍dick;) phat™	?  

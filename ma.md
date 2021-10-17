@@ -11,7 +11,7 @@ ubiquitous noun-prefix and suffix µ ⇔ ma  ⇔ [[mes]] ⇔ [[ism]]
 ‎[mi](ma)zhelet מִזְחֶלֶת > sledge [[𓍃]]𓅓𓏏𓆱  
 [[µ]]HAND > [[𓂜]] MANU [[main]]  
 [[µ]] **umu**kara = 𓐍 (black@Bantu)  
-Sanskrit संस्कृत sáṃskṛta- sáṃ:[[sym]] zusammen kṛta 𓂓 (sic) nominally संस्कृतम्, saṃskṛtam
+Sanskrit संस्कृत sáṃskṛta- sáṃ:[[sym]] zusammen kṛta 𓂓 (sic) nominally संस्कृतम्, saṃskṛtam  
 
 
 noun prefix 'um' : a, an, ein, one  
@@ -28,4 +28,59 @@ may-I = Frage partikel [𓅓](𓅓) «[ma](ma)?» 吗 ⇔ mama 妈 mā [𓅐](�
 
 ma (being) => mätön -ma-ton dont-be! ≠ment  (kärsiä.‎mätön) un¬gedultig  
 
-𓈙 𓈙 𓀁 | mix, mingle with, confuse (message, words) | sys… sym… µsch : mischen
+<<<<<<< HEAD  
+𓈙 𓈙 𓀁 | mix, mingle with, confuse (message, words) | sys… sym… µsch : mischen  
+=======  
+
+The standard explanation for these ma bound-articles is 'an' '-ing' '-one' '-ness' or '[[make]]'  
+
+Some known (and tentative) examples:  
+
+τάγμα tag => tagging, rank  
+στίγμα stick => stigma (Stech-Marke)  
+σχῆμα schein/schön => appearance  
+στράτευμα Streit => strategem (army)  
+στερέωμα [steh](𓊢)reo 𓊢 => steadfastness  
+χρίσμα crys⋍gloss crysma=an anointing / make glossy,shiny,...  
+πτύσμα spit => spittle  
+πόμα boire => a drink  
+ποίημα   a thing made  
+περίσσευμα prassen => √poly: abundence  
+ὀφείλημα Fehlen => offense, debt  
+ὁρμά hurry => hurrying  
+ὄμμα eye ὄ => an eye  
+νόημα know => noema (mind)  
+μνῆμα mur? => monument  
+μίασμα Mist/mies => miasma  
+μίγμα mix => mixture  
+λιμά ? => why?  
+κτίσμα create => creature  
+κρίμα cry/decree => verdict  
+κήρυγμα cry@[Kur](kur) => proclamation  
+κοιμάο Koie => Koma  
+κάλυμμα  column => veil ?  
+πάθημα   pain => passion  
+ἱεράτευμα hierat(holy priest) => act of priesthood  
+θέλημα tell => wish  
+θαῦμα sight? => marvel  
+ζημία ζη? => damage (make dzaη…)  
+
+As prefix  
+ματαιολογία talk => mathaiοlοgia (foolish talking)  
+μαστίζ stick => flog, scourge  
+μαραίν ruin ῥῆγμα => die/marode √mar!  
+μωραίν ? => moron  
+μαμωνᾶς money => Mammon  
+μαλακία lax => mal(sick)  
+μακράν grand/currant => makro  
+μαγεύ manna? => magic  
+μυελός 肉? => marrow  
+μεθύσκ toxic => metaxa (make drunk)  
+μεγαλύν [gal](gal)<[gvr](kur) => megalo, magnify  
+μάχαιρα Schere/sword => Machete √cut  
+μάκελλον ⋍carne/⋍sell? => market  
+Μακεδονία [getae](Getae) => Macedonia (ma semitic: Land(of))  
+μακαρίζ care/glad => blessed  
+μαθητεύ tutor? => make disciples  
+
+>>>>>>> f71fa19861754ba6475b8df0171cc5f279bd1351  

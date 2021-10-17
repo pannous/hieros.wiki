@@ -2,9 +2,9 @@ Spreu sperma serum սերմ  sɛɾm [sārm](https://en.wiktionary.org/wiki/s%C4%
 Sart זרע	Saát [[𓇡]] Saat seed < śäktālye  
 𒆰 KUL ⇔ [[𓇡]] corn [[3]] 𓂋 [[shekel]] 𓎡  
 
-𓋴 𓇟 𓂋 𓂧 𓌗 | growth > rise 
-𓋴 𓇟 𓂋 𓂧 𓌗 | Sart > [[Saat]]
-𓋴 𓂋 𓂧 𓇟 | erect (monuments) | surgere surge +++ go-rise erguer-se 
+𓋴 𓇟 𓂋 𓂧 𓌗 | growth > rise  
+𓋴 𓇟 𓂋 𓂧 𓌗 | Sart > [[Saat]]  
+𓋴 𓂋 𓂧 𓇟 | erect (monuments) | surgere surge +++ go-rise erguer-se  
 
 
 𓄝 𓏏 𓇋 𓇋 𓈗||pour (water)|shyt: Schütt, shoot, shed ++ / anάchυs.ις ana.chys ⇔ Schüssel  

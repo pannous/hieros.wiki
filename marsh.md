@@ -16,7 +16,7 @@ mashi@PER
 𒀂 = 𒀀𒁁/𒀀𒍗 AGAM, A×BAD) agammum (“ [[marsh]] ”) ⇔ marsh 𒁁 𒍗 𓏱  
 
 
-marsh <> march :
+marsh ⇔ march :  
 
-𓋴 𓐍 𓏏 𓏮 𓂻 | run | skriet@LAT Schritt/scourt/escort courant scout correr 
-𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | Scots s'courtry
+𓋴 𓐍 𓏏 𓏮 𓂻 | run | skriet@LAT Schritt/scourt/escort courant scout correr  
+𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | Scots s'courtry  

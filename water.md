@@ -13,6 +13,9 @@ See [𓈗](𓈗) for egyptian variants
 𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖||the Delta marshes|√water 𓅱 𓇇 𓆰 marsh?  
 𓇋 𓂧 𓃀 𓈅 𓈅||river-bank, riparian land, shore (of flood)|water-bank 𓃀 𓈅 𓈅  
 𓇋 𓂝 𓈗 wash   1. vasea 2. vta  
+𓅱 𓂧 𓎛  | pour out, pour off | water  
+
+
 
 𓊪 𓅮 𓊃 𓏋||water pot|POᵗZa > Wasser Fass phoze / vase ⇔ poti² flask  
 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥||primaeval god| PROTHEUS phoδeru.teye ⋍ Petrus weather water.theï  

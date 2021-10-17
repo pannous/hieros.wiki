@@ -127,4 +127,4 @@ standing-chief? 主 zhǔ sir 住
 Stunde vs dhoura:  
 [[DURA]] দাঁড়ানো (dãṛano) durmaq dayanmaq (az) stur  
 
-𓋴 𓏏 𓍯 | © hold up | √stop steh stand
+𓋴 𓏏 𓍯 | © hold up | √stop steh stand  

@@ -1,6 +1,6 @@
 [[𓍃]] tum don't मत mat 𓅓𓍃 mnot [[𓂜]]  
 
-We use '™' as abbrevation for TUM
+We use '™' as abbrevation for TUM  
 
 [[𒁴]] -tim ⋍ 𒌈 -tum  
 𒌈 -tum abstract noun suffix ⇔ -[[tion]] -[[ty]]  

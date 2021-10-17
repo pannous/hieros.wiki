@@ -1,6 +1,12 @@
 C10 𓁦 Maat 𓁧 "justice"  Ma`at [[𓁦]] truce  
 
-𓈗 precision, exactness …? <> [[Math]] measure metric mathematics אמת‎ emét (truth) ! 
+𓅓 𓂝 𓆼 | balance | MAß ⲙⲁϣⲓ muwazana +++ ⋍ weight  mantol Aze muvazinet, Per mowazane, Tur muvazene  
+𓅓 𓂝 𓆼 | balance | Sem w-z-n Mal wizen, Heb moznaim (balance), BAram m’znym, Amh wezzene (weigh), mizen (balance), Uga mznm  
+𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance | Mathat ⇔ MAß ⲙⲁϣⲓ muwazana  
+
+𓆷 𓄿 𓏲 𓄹 𓏥 | weight, worth, value |  
+
+𓈗 precision, exactness …? ⇔ [[Math]] measure metric mathematics אמת‎ emét (truth) !  
 
 [W](mw)ahrheit 𓅓[[𓌷]]𓂝𓏏𓆄𓏛𓏥 truly truthfully true  
 
@@ -43,10 +49,15 @@ Maat ⇔ [[machete]] ⇔ Macht
 
 [[ma]].TRUTH  ճշմարտություն  çəʃmɑɾtutʰjun   c'est 𓌴𓐙𓂝𓏏𓏯𓏜 𓁦  -[[𐌾]]𐌰𐌽 ⋍ -[[tion]]  
 
-Ⱅ   Tvrido  Т   /t/     Tvrьdo  Tverdo  solid/hard/surely/truly <>  tau τ [[2]]
+Ⱅ   Tvrido  Т   /t/     Tvrьdo  Tverdo  solid/hard/surely/truly ⇔  tau τ [[2]]  
 
 
-𓌴 𓐙 𓂝 𓏜 | real | mwahr ⇔ Maat / ⇔ esta … so
+𓌴 𓐙 𓂝 𓏜 | real | mwahr ⇔ Maat / ⇔ esta … so  
 
-𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה‎ khozé[m]  qad.ma ~ عَقْد‎ ʿaqd ~ akt ackord'maat?
-𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti[m]  契約 gyeyak 계약
+𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה‎ khozé[m]  qad.ma ⋍ عَقْد‎ ʿaqd ⋍ akt ackord'maat?  
+𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti[m]  契約 gyeyak 계약  
+
+𓆑 𓄿 | weigh |  
+𓆑 𓄿 𓂡 | weigh |  
+𓆑 𓄿 𓇋 𓆭 | weight ? |  
+𓆑 𓄿 𓀋 𓂡 | raise, lift up, carry, support, weigh, present, deliver (taxes, tribute) |  

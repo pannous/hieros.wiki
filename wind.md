@@ -14,6 +14,13 @@
 𓅱 𓂧 𓃀 𓄲 𓂻|wend++|fold over, turn (away from), turn back, revert (to)|fold  
 𓅱 𓂧 𓃀 𓄲 𓂻|(ab)wend++|divert (illness)|  
 
+𓅱 𓂝 𓆑 𓀜 | bend  
+𓅱 𓂧 𓆑 𓂻 | wait  
+𓅱 𓂧 𓃀 𓄲 𓂻 | wend  
+𓅱 𓃀 𓇱 | wound  
+𓅱 𓃀 𓈖 𓏌 𓌙 𓉐 | wound | ← bane, pain, bend  
+
+
 𓊡 #TA[w](w) Tauen 𓏲   ⇔ [𓍲](𓍲)𓈖𓍢 schnur  
 𓊡 #TA[w](w) storm-wind  𒂈 DUN4 (wind; north; storm)  
 
@@ -78,7 +85,7 @@ KUR
 飒	sa4		declining/sound of wind  
 
 
-𓊪 𓈖 𓂝 𓇋 𓇋 | reversal | ܦܢܐ‎ pna פָּנָה‎ pānâ (turn, return) Wende 
+𓊪 𓈖 𓂝 𓇋 𓇋 | reversal | ܦܢܐ‎ pna פָּנָה‎ pānâ (turn, return) Wende  
 
 𓅱 𓂧 𓃀 𓄲 𓂻|WEND++|turn back, revert|  
 𓅱 𓂧 𓃀 𓄲 𓂻|wend++|fold over, turn (away from), turn back, revert (to)|fold  

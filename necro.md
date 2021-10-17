@@ -1,3 +1,3 @@
-# necro <> [[negro]] [[night]] ?
+# necro ⇔ [[negro]] [[night]] ?  
 
-[[𓊻]] necropolis
+[[𓊻]] necropolis  

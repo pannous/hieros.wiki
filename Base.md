@@ -1,2 +1,2 @@
 [𓎿](𓎿)  
-𓃀 pod πούς poús βάσις| Greek (basis, Fuß)
+𓃀 pod πούς poús βάσις| Greek (basis, Fuß)  

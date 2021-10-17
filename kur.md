@@ -351,4 +351,4 @@ Karduniak = Babylonia
 And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri  
 𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖𓊖  
 
-Ⱈ   Heru    Heru    Х   /x/     Xěrъ    Kher        Unknown, similar to glagoli Ⰳ and Latin h[30]
+Ⱈ   Heru    Heru    Х   /x/     Xěrъ    Kher        Unknown, similar to glagoli Ⰳ and Latin h[30]  

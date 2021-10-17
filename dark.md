@@ -1,9 +1,22 @@
-# dark [[𓐍]]  
+# dark [[𓐍]] Grau ⇔ Kerker  
 
+𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ⋍ σκοτία darkness ⋍ scοtia ! GR+++  
+𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | kikilia!!  
+
+𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ  
+𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
+𓎡𓎡𓇰 < [[𒈪]] kako [[𓐍]] ([[black]]/[[night]])  
+𓎡𓎡𓇰 = night ⇔ negro : black  ([[Γ]]Γ=NG orthography!)  
+𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
+𓎡𓎡𓇰 ⇔ čʰəɑz knarz  
+
+𓎡 𓎡 𓇰 | darkness | gēče night gece@Turk  
+𓎡 𓎡 𓇰 | darkness | char-coal color  
+𓎡 𓎡 𓇰 | darkness | kala=[[black]] κακός kakós “bad” +++  
 𓎡 𓎡 𓇰 | be dark (of child about to be born?) |  
-𓎡 𓎡 𓇰 | darkness | kaka=bad  kala= [[black]]  +++  
 𓎡 𓎡 𓅱 𓇰 | darkness | kala=black kaka=bad  +++  
 𓎡 𓎡 𓅱 𓇰 𓄥 𓅱 𓇰 | twilight | ⇔ quiet 𓎡 𓏏 𓎡 𓏏  
+
 
 𓎼 𓂋 𓎛 𓇰 | night | gray gloomy ⇔ dark khem ⇔ quiet  
 

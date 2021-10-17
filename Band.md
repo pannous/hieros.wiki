@@ -47,4 +47,6 @@ penis ?
 𓊪 𓈖 𓈎||bale out (sic water)|bale 𓊪𓈖 wende ⋍⋍  
 𓊪 𓈖 𓈎||bail out (a boat)|kentern @ punt/punk  
 
-បណ្ដាញ bɑndaañ net
+បណ្ដាញ bɑndaañ net  
+
+𓅱 𓂧 𓈖 | record (royal titulary) | ⋍writing ⇔ Band ™  

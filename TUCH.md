@@ -8,12 +8,12 @@
 
 Whirl Wool Holle Eilei-Thyia Wakahirume  
 
-Spinat Neit (goddess of weaving II) Naht nähen tenun നെയ്യുക neyyuka  niseġ tumnun (menenun [[mend]] )
+Spinat Neit (goddess of weaving II) Naht nähen tenun നെയ്യുക neyyuka  niseġ tumnun (menenun [[mend]] )  
 
 
-𓋴 𓐍 𓏏 𓌦 | weave | scert < тӗрт tĕrt √turn > teixir tech tex тъкати tŭkati tisser @ tissue Tuch
-тукырга tuqırga  tejer བཏགས (btags  ถัก (th) (tàk), ทอ (th) (tɔɔ), توقۇماق‎ (toqumaq) токуу (ky) (toquu)  ຕ່ຳ (tam), ຖັກ (thak), ທໍ (thǭ), ສານ (lo) (sān) тоқу (toqw) 
+𓋴 𓐍 𓏏 𓌦 | weave | scert < тӗрт tĕrt √turn > teixir tech tex тъкати tŭkati tisser @ tissue Tuch  
+тукырга tuqırga  tejer བཏགས (btags  ถัก (th) (tàk), ทอ (th) (tɔɔ), توقۇماق‎ (toqumaq) токуу (ky) (toquu)  ຕ່ຳ (tam), ຖັກ (thak), ທໍ (thǭ), ສານ (lo) (sān) тоқу (toqw)  
 tumnun [[mend]] menenun tenun nähen Naht Neith (goddess of weaving II) 𓋌 𓋋 𓏏 𓁐  
 
-สาน (th) (sǎan) <> Saum
+สาน (th) (sǎan) ⇔ Saum  
 
