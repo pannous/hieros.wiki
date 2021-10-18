@@ -44,7 +44,7 @@ word | meaning | preserved variants
 𓎡 𓆑 𓄿 𓄖 | back, (be)hind | خَلْفَ ḵalfa ⇔ خ ل ف‎ ḵ-l-f •ḫalap halb 𓄂…𓄖  
 𓃀 𓂓 𓇳 𓏭 | tomorrow, morning | •bvokara בֹּקֶר / בוקר‎ bóker bwaker Wecker wake  
 𓊪 𓂧 𓋴 𓏏 𓈒 | pellet | pe…t < projectile!?  
-
+𓃹 𓈖 𓃀 𓆰 | flower, plant | نَبَات‎ [na](article)bāt <> 𓅘𓎛𓃀𓏏𓆸 bud 𓆹
 
 
 also see [[wanderwort]]  

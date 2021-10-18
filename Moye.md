@@ -28,3 +28,4 @@ D7  𓁿 creye rain rayn rays
 
 
 𓅓 𓂟|mo!lo!|(non-enclitic) behold| mvoi! ja mai! 目 mù!  mvidio𓅓[𓂟](𓂟)  
+

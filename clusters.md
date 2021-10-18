@@ -1,3 +1,5 @@
+See [[fruit]] and [[plant]] for prime Examples of Eurasian clusters
+
  Hittites, Hattians, Hurrians Ur'artians  => Hatrians ! Kathrin Katharina Hadrians wall! ↔ Haryans! Artisans?  
 
 Orion:Hunter (+constallation) Boeotia ↔ dog day death  
@@ -3462,6 +3464,8 @@ Definative reanalysis between
 * Blatt पत्ता pattā पत्ती pattī (Blatt,phyth) πέταλον pétalon φύλλον phúllon foliage (bio?)  
 * 𓃀𓏏𓆸, 𓃀𓏏𓆹, 𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus) !  
 
+𓆹 bud Blüte 𓆸 phyto Blatt [[𓆰]] plant  
+
 𓎼 𓄿 𓃀 𓏏 | leaf | [[Ge]]Blätt ⇔  
 𓇥 𓂋 𓆓 𓄔 | leaf | برگ‎ (fa) (barg) पत्र patra पर्ण parṇá (Blatt,foliage) ?  
 𓇥 𓂋 𓆓 𓄔 | leaf | horti(culture) hoja Ḫard(Laub)  葉 はー hā / 葉 ふぁー fā folio foil ⵉⴼⴻⵔ ifer[k]:  
@@ -3469,4 +3473,5 @@ Definative reanalysis between
 𓂝 𓂋 𓇋 𓇋 𓏏 𓆱 | leaf (of double door) | Arret oryt:  
 𓄔 𓏤 | leaf | 'ear' ++ / Ähre, Ohr  
 𓄔 𓏤 | ear |  
+
 

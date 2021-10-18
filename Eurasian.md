@@ -41,3 +41,4 @@ It will be fascinating to link these features to genetically clusters such as ea
 
 Eurasian languages have in common that b/p is not a grammatical suffix, with the exception of 3rd person [[who]].  
 
+See [[fruit]] and [[plant]] for prime Examples of Eurasian word [[clusters]]
