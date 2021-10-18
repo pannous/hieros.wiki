@@ -2,9 +2,9 @@
 
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | kikilia!!  
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ⋍ σκοτία darkness ⋍ scοtia ! GR+++  
-𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | <> obscure
-𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | 2•sk : dusk
-𓋴 𓈖 𓎡 𓎡 𓅱 𓇰 |  darkness | 🌞 sinking
+𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ⇔ obscure  
+𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | 2•sk : dusk  
+𓋴 𓈖 𓎡 𓎡 𓅱 𓇰 |  darkness | 🌞 sinking  
 
 𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ  
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
@@ -13,7 +13,7 @@
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
 𓎡𓎡𓇰 ⇔ čʰəɑz knarz  
 
-𓇋 𓅱 𓐍 𓐍 𓇰 𓏥 | twilight, dusk | 
+𓇋 𓅱 𓐍 𓐍 𓇰 𓏥 | twilight, dusk |  
 
 𓎡 𓎡 𓇰 | darkness | gēče night gece@Turk  
 𓎡 𓎡 𓇰 | darkness | char-coal color  

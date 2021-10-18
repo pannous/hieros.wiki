@@ -50,7 +50,7 @@ MORNING ашара   ɑʂɑrɑ
 者       sir 者 sara士日  
 
 𓇳 circle ⇔ square [[𒌓]] 日 [[𒄴]]  
-𓇳 sara ⇔ 0 [[zero]] : 星期日 xīngqīrì day 0 ([[ring]])
+𓇳 sara ⇔ 0 [[zero]] : 星期日 xīngqīrì day 0 ([[ring]])  
 
 YELLOW  դեղին   dɛɣin   dejaune 🌞  
 

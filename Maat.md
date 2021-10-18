@@ -1,13 +1,15 @@
 C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] truce  
 
-𓁦 מְצִיאוּת‎ metzi'út ma[[seid]] 𓋬 <> Dasein (reality)
-𓁦 מְצִיאוּת‎ metzi'út ממשות‎ mamashút mathematics
+𓁦 מְצִיאוּת‎ metzi'út ma[[seid]] 𓋬 ⇔ Dasein (reality)  
+𓁦 מְצִיאוּת‎ metzi'út ממשות‎ mamashút mathematics  
 
-𓅠 𓅓 מְצִיאָה‎ metsi'á, “find”
+𓅠 𓅓 מְצִיאָה‎ metsi'á, “find”  
 
 𓅓 𓂝 𓆼 | balance | MAß ⲙⲁϣⲓ muwazana +++ ⋍ weight  mantol Aze muvazinet, Per mowazane, Tur muvazene  
 𓅓 𓂝 𓆼 | balance | Sem w-z-n Mal wizen, Heb moznaim (balance), BAram m’znym, Amh wezzene (weigh), mizen (balance), Uga mznm  
 𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance | Mathat ⇔ MAß ⲙⲁϣⲓ muwazana  
+
+وَاقِع‎ wāqiʿ Wachen Wahrheit (reality)
 
 𓈗 precision, exactness …? ⇔ [[Math]] measure metric mathematics אמת‎ emét (truth) !  
 
@@ -15,7 +17,7 @@ C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] truce
 
 𐎠𐎼𐎫 a-r-t /arta/ [[ortho]]  
 
-𓃀 𓏤 𓌷 𓂝 𓏜 | truth | bèrdat > veridad <> realidad 𓃹 𓈖 𓌷 𓂝 𓏜 
+𓃀 𓏤 𓌷 𓂝 𓏜 | truth | bèrdat > veridad ⇔ realidad 𓃹 𓈖 𓌷 𓂝 𓏜  
 𓃀 𓏤 𓌷 𓂝 𓏜 | truth | [bu]maath µb.mꜣꜥt phlegmao [[being]][[math]]  
 
 

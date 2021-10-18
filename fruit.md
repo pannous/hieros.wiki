@@ -1,11 +1,11 @@
 [𓇨](𓇨)  
-[[𓇟]] 𓅓𓂝𓂋𓇟𓏜 
+[[𓇟]] 𓅓𓂝𓂋𓇟𓏜  
 [[𓇜]] bien.root  
 [[𓇛]] nuts/nasch  
 
-P-R berry
-P-R-[[ma]] pruma plum
-P-R-[ta](de) fruit
+P-R berry  
+P-R-[[ma]] pruma plum  
+P-R-[ta](de) fruit  
 
 𓉐 𓂋 𓏏 𓍁 𓈓 | fruit|  PR-R-T FRUIT פירות‎ ++  
 𓉐 𓂋 𓏏 𓍁 𓈓 𓏥 | fruit | < [[port]] > [[bear]] פרי berry बेरी berī เบอร์รี bəə-rîi berġe [Bier](beer)  
@@ -21,7 +21,7 @@ P-R-[ta](de) fruit
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|makrone a'korn 𓇨 𐌰𐌺𐍂𐌰𐌽 [[𓂋]] @ Acker 𓂝𓉔𓇋𓍢  καρπός karpós ⇔ corpus körper  
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|[mb](ambi)erry  
 
-𓆹 bud Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant <> [[fruit]] <> plumage?
+𓆹 bud Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
 
 
 𓇨 𓉔 𓉐 𓂋 ⇔ גַרגֵר‎ gargar ! ῥάξ rháx  

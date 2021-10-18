@@ -1,4 +1,4 @@
-See [[fruit]] and [[plant]] for prime Examples of Eurasian clusters
+See [[fruit]] and [[plant]] for prime Examples of Eurasian clusters  
 
  Hittites, Hattians, Hurrians Ur'artians  => Hatrians ! Kathrin Katharina Hadrians wall! ↔ Haryans! Artisans?  
 

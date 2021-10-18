@@ -39,7 +39,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 
 [[𓂋]] part fraction remainder 𓂋 𓏠 𓈖 𓂢 𓈇 [[side]], [[half]] [[𓐛]]  
 [[0]] none [𓂜](𓂜)𓈖  nile nulla 𓄤𓈖𓆑𓂋 normal null  
-0 [[zero]] 𓊃𓊪[𓊗](𓊗) Ziffero 𓇳 sara星期日 xīngqīrì
+0 [[zero]] 𓊃𓊪[𓊗](𓊗) Ziffero 𓇳 sara星期日 xīngqīrì  
 1 wa'  [𓅱](𓅱)[𓂝](𓂝) uno [[𓏤]] ⲟⲩⲁ uoaⁿ ⇔ [[ego]]ⁿ [[ⲟ]] [[ⲩ]][[ⲁ]] first  
 2 tvi [𓍘](𓍘)[𓇋](𓇋) = 𓏮 ⋍ [𓈇](𓈇) = tawin [[𓌢]] twinᵗʳ ⲥⲛⲁⲩ shnai zwei  
 3 cird [𓐍](𓐍)[𓏏](𓏏) ⲅϯ thirdh 𐎘𐎍𐎘 shams ϣⲟⲙⲛ̄ⲧ 山𓈉 some/amount  

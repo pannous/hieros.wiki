@@ -1,32 +1,32 @@
-SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖𓂝 and :
+SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖𓂝 and :  
 
-[𓊃](𓊃) zam cym sym سَوِيًّا‎ sawiyyan [[𓊃]] zusammen (iconic sys-symmetry and duplication)
-[[𓋭]] 𓊃 𓏲 𓂡  join, unite
+[𓊃](𓊃) zam cym sym سَوِيًّا‎ sawiyyan [[𓊃]] zusammen (iconic sys-symmetry and duplication)  
+[[𓋭]] 𓊃 𓏲 𓂡  join, unite  
 [𓋉](𓋉) cym Khmn Khem=Min [[com]] con  
 [[𓊃]] [[SYN]] 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
 [[𓍿]] [[𓎀]] tau[[ma] > šama sīma@OEN ገመድ gämäd   σχοινί shoini  綱 ちな china 綱 つな tsuna ⇔ Strang, Saum (rope)  
-[[𓂧]] 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com <> common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ
-[[𓂧]] 𓏇 𓇋 𓏜 | be joined (to) |  δymi > Sym, chymi > cym, com  <> 𓎛𓈖𓂝 ᴴand
-𓆓 𓅓 𓋬 𓂧 𓏛 | unite | Djym > Sym !
-𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 | unite, join | [[SYM]]
-𓎸 𓅓 𓏛 | be united | •jugum
+[[𓂧]] 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
+[[𓂧]] 𓏇 𓇋 𓏜 | be joined (to) |  δymi > Sym, chymi > cym, com  ⇔ 𓎛𓈖𓂝 ᴴand  
+𓆓 𓅓 𓋬 𓂧 𓏛 | unite | Djym > Sym !  
+𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 | unite, join | [[SYM]]  
+𓎸 𓅓 𓏛 | be united | •jugum  
 [[𓊌]] سنگ‎ (sang, “stone”) ծանր żanɾ  
-[[𓊃]] 𓌳 𓄥 | join, unite |  <> 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ⋍ QAR 𓏘) !
-[[𓊃]] 𓌳 𓄥 | join, unite |  <> 𓇋 𓆛 𓈖 𓈎 𓂷 𓂡 | unite
-𓉽 𓃀 | join unite | 𓇋 𓂝 𓃀 𓎸 | ver[bunden](band) <>
-𓍋 UN <> AL 𓍋 𓃀 𓐍 𓂝 | unite, join |  𓍋 𓐍 𓃀 𓏴 𓏛 
-𓃹 𓈖 
+[[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ⋍ QAR 𓏘) !  
+[[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓆛 𓈖 𓈎 𓂷 𓂡 | unite  
+𓉽 𓃀 | join unite | 𓇋 𓂝 𓃀 𓎸 | ver[bunden](band) ⇔  
+𓍋 UN ⇔ AL 𓍋 𓃀 𓐍 𓂝 | unite, join |  𓍋 𓐍 𓃀 𓏴 𓏛  
+𓃹 𓈖  
 𓎷 cone stone : c̣ona = weight (𓌳𓏏𓎷 [[measure]] granite > gram)  
 𓂧 𓈖 𓋴 𓍖 𓊌  წონა čˀɔnɑ… ծանր canr წონა c̣ona (•con…?) ⇔ dense سنگین sangin <!>  
 𓋩 𓐍 𓏏 𓏜 contract  
 𓋩 𓏤 𓊌 |seal| signet (weight and value of a twelfth of one deben) sankett  
-𓋹 sank
-[[𓌷]] com <> sicle ma ?
-[[𓆀]] cormorant
+𓋹 sank  
+[[𓌷]] com ⇔ sicle ma ?  
+[[𓆀]] cormorant  
 [𓅧](𓅧)  
 [[𓍱]]  
-𓄥 𓄿 𓏛 𓇾 | unite
-𓋴 𓇬 𓈖 syn/sym symmetry zusammen CON 
+𓄥 𓄿 𓏛 𓇾 | unite  
+𓋴 𓇬 𓈖 syn/sym symmetry zusammen CON  
 
 [[comme]]  
 [[KUM]] 𒈪𒅍𒆪𒌝 mi-íl-ku-um mit-ihr-com (with her)  𒉺𒊏𒀝𒅗𒄠 para.kom together  
@@ -121,4 +121,4 @@ syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundra
 
 𓎡 𓊃 𓎡 𓊃 𓀤 | dance | czczm [[duplication]] zusammen dancing [[con]]  
 
-𓋬 𓂧 𓏛 𓀀 𓁐 𓏥 | crowd | many! / ⇔ manus
+𓋬 𓂧 𓏛 𓀀 𓁐 𓏥 | crowd | many! / ⇔ manus  

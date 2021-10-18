@@ -11,7 +11,7 @@ Ti-𓌹MUR ♡ ⲙⲉ amore < amicare ⇔ [[measure]] ?
 Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://camo.githubusercontent.com/316fe59307f5c2ff98338e8d2170276bc02385583f86001b9371b2cf761edc68/687474703a2f2f7777772e656779707470726976617465746f757267756964652e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30352f416e6369656e742d456779707469616e2d6172742d7468652d4c696279616e2d70616c65747465322e706e67)  
 
 1. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 ה phil plow plough плуг plug phallus < פרי > fruit [𓂸](𓂸)[𓂺](𓂺)[𓂹](𓂹) vs  
-2. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 Hebel hobel أَحَبَّ‎ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love < Turkic *seb > l'ib [[𓄣]]
+2. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 Hebel hobel أَحَبَّ‎ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love < Turkic *seb > l'ib [[𓄣]]  
 3. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 ['mir](amur) مِحْرَاث‎ miḥrāṯ = plow  
 
 𓌸 מעדר‎ má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. ♡  
@@ -84,4 +84,4 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 [[𓌻]] möger > মগৰ mogor :  
 𓌻 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 | (collective n.) crocodiles | màrà < মগৰ mogor > ঘঁৰিয়াল ghõrial™  কুমীর kumir  
 
-𓃹 𓈖 𓆑 𓋳 | be joyful | sevinc sevmək sevinən +++  Turkic *seb- “to love, like” > la'heb (love)  𓄣[[𓍁]]𓌹𓌸𓌻
+𓃹 𓈖 𓆑 𓋳 | be joyful | sevinc sevmək sevinən +++  Turkic *seb- “to love, like” > la'heb (love)  𓄣[[𓍁]]𓌹𓌸𓌻  

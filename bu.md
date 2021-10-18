@@ -2,7 +2,7 @@
 
 𓃀𓍢 **being-** -पनि / भाव (bhāva)  
 
-𓃀𓍢 as [[article]] developed into coptic π pi <> pthe <> bder
+𓃀𓍢 as [[article]] developed into coptic π pi ⇔ pthe ⇔ bder  
 
 pro- greek prefix  
 per- latin prefix  

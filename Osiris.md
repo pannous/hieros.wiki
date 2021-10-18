@@ -8,7 +8,7 @@
 [[𓄺]] 𓂋 𓀭||(divinity) Osiris|  Qursai ⋍ K[[horn]]ed  
 𓊨 𓁹||Osiris|Astair / Maystair / Maysit / Sitmoy / Mayosit / Mayost / Mayosti vs Mayesty, Hermaiesti  
 
-𓃹 𓈖 𓈖 𓄤 𓅱 𓀭 | Onnophris (a name of Osiris) | Schöner Paris ;)
+𓃹 𓈖 𓈖 𓄤 𓅱 𓀭 | Onnophris (a name of Osiris) | Schöner Paris ;)  
 
 𓉪 𓏏 𓏏||the shrouded one (of Osiris)(title of Vizier)|  
 

@@ -1,3 +1,3 @@
-# sword
+# sword  
 
-see [[machete]] [[knife]]
+see [[machete]] [[knife]]  
