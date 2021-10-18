@@ -1,5 +1,10 @@
 # machete ⲙⲁⲭⲉⲣⲁ Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]])  
 
+[𓌜](𓌜) scimitar sword ?
+[[𓌳]] sickle
+[[𓌴]]
+[[𓌷]] machete
+
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  
 𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | (shoulder) blade | ma.shoulder 𓈙 𓂝 𓏏 𓍜 > نصلة‎ naṣla  
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers | ma.soldier ^^  
