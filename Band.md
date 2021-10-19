@@ -22,6 +22,11 @@ bangs 𓃇 pony 𓈖𓃀𓂧𓏏[[𓁸]] ein(ge)bindet:tress
 𓂝 𓎸 𓃀 | unite, present | أَلَّفَ‎ ʾallafa 𓃀 balön birleştir förena 𓂝𓎸=1 𓃀=1/faire  
 𓉽 𓃀 | join unite | 𓇋 𓂝 𓃀 𓎸 | ver[bunden](band)  
 
+𓈖 𓃀 𓂧 𓁸 | band (doors with metal) | an-beinde [[bind]] 
+𓈖 𓃀 𓂧 𓁸 | plait, wrap up | …Band ⇔ HaarNetz?
+𓈖 𓃀 𓂧 𓏏 𓁸 | tress (of hair) | Bund ENDE++
+
+
 137,tie ,绑,bǎng ,band!,++,綁 ,绑,verb ,pɑŋ˨˩˦ ,,,,,,,,,,,,,,,,  
 2978    绷   beng3 Bind ++     to bind/to have a taut face|to stretch/taut/to tie/ bēng:绷:⿰纟朋 mì péng  ⇔ band  
 3714    瘢   ban1    wound   mark/scar on the skin   bān:瘢:⿸疒般 nè bān  
