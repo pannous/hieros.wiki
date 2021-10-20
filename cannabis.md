@@ -11,3 +11,5 @@
 𓈖 𓃀 [[𓆰]] bang/bhańga/mang 麻 ma mariuana
 
 大麻 dama(Ba) ⇔ dampen dämmen
+
+[[𓃹]] 𓈖 𓃀 𓆰 > sap Sieb [[Sirup]] 
