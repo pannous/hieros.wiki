@@ -7,7 +7,7 @@
 
 汉麻 hanma hemp of the [[han]]s
 胡麻 huma hemp of foreigners
-火麻 huoma help of fire
+火麻 huoma hemp of fire (real standing expression)
 
 [[𓇬]] 𓈖 𓃀 𓆰 „cannabis“ [flower](https://en.m.wiktionary.org/wiki/flower) 𓃀 𓆰  Blume  
 [[𓃹]] 𓈖 𓃀 𓆰 „cannabis“ [[flower]]  <> Hassassin legend  
