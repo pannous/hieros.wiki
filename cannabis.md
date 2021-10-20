@@ -27,3 +27,5 @@ God associated with that drink: ...
 [[𓃹]] 𓃀 𓆰 <> sap Sieb [[Sirup]] 
 
 𓈖 𓃀 [[𓆰]] nebtar [[nectar]]
+
+<>  firing braziers pyraunos burners <> [[incense]]
