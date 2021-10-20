@@ -26,6 +26,7 @@ Shirkan Schurken Syrian
 𓌙 Tan Don Danes -tian  
 𓀘 Deutscher 𓂧𓈙𓂋𓅱𓏯 (red/blood) Dutch þeudō توده‎ tōda total toutes 𒌅𒍖𒍣𒅖? strong? [[tat]]=>[[do]]  
 𓌙𓌙 Teutones Titanes 𓏏 𓏏 𓈉 | the West| Teutania  𓋫 𓏏 𓏏 𓅂 𓌙 𓏪 'Asiatic' Titans?  
+𓐮 Tocharian 𓌖  Thracian Dacien  
 𓊩 Troyan @ Taur ⋍ AnaTol  
 𓂓 Kartan vs Tarkan Göc-Turk  
 [𓃗](𓃗) Assassin 𓋴 𓋴 𓅓 𓏏 𓃗 סוס马 𓃘 Asian  
