@@ -8,4 +8,6 @@
 [[𓃹]] 𓈖 𓃀 𓆰 „cannabis“ [[flower]]  <> Hassassin legend  
 花匕 huanbi flower  
 
+𓈖 𓃀 [[𓆰]] bang/mang 麻 ma mariuana
+
 大麻 dama(Ba) ⇔ dampen dämmen
