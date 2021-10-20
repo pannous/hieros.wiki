@@ -12,7 +12,7 @@ carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp
 𓊃 𓅨 𓂋 𓏏||drink-supply ?|sirup.ty šakrā  
 𓋴 𓂋 𓆑 𓊮||hot|scharf! +++ serpent  
 𓋴𓂋𓅓𓏏𓈓 სვამს svɑms [[drink]]  •swarmed 𓊃𓅨𓂋𓏊 swear  
-𓋴𓂋𓅓𓏏𓈓 sermat > soma/med/mead  
+𓋴𓂋𓅓𓏏𓈓 sermat > soma/med/mead 疏麻 Shuma
 𓋴𓂋𓅓𓏏𓈓 sirambit > s-r-p  
 𓋴 𓂋 𓆑 𓊮||hot|scharf! +++ [[serpent]]  
 𓋴 𓏌 𓎸||wine of Pelusium|saraph +++++ sirup@caraffe  
