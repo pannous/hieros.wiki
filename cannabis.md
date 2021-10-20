@@ -13,6 +13,8 @@
 [[𓃹]] 𓈖 𓃀 𓆰 „cannabis“ [[flower]]  <> Hassassin legend  
 花匕 huanbi flower  
 
+קנה בשם qeneh boshem : aromatic reed 
+
 𓈖 𓃀 [[𓆰]] bang/bhańga/mang 麻 ma mariuana
 
 𓋴𓂋𓅓𓏏𓈓 sirambit > s-r-p > [[sirup]]  
