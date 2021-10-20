@@ -5,6 +5,8 @@
 𓎛 𓈖 [𓆰](𓆰) cannabis κάνναβος 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir Hanf hemp    
 𓎛 𓈖 𓆰 hong 红 [🌹](flower) huang 黄 麻 （ephedra)
 
+huma 胡麻 hemp of foreigners
+
 [[𓇬]] 𓈖 𓃀 𓆰 „cannabis“ [flower](https://en.m.wiktionary.org/wiki/flower) 𓃀 𓆰  Blume  
 [[𓃹]] 𓈖 𓃀 𓆰 „cannabis“ [[flower]]  <> Hassassin legend  
 花匕 huanbi flower  
