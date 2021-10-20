@@ -16,3 +16,5 @@
 大麻 dama(Ba) ⇔ dampen dämmen
 
 [[𓃹]] 𓃀 𓆰 <> sap Sieb [[Sirup]] 
+
+𓈖 𓃀 [[𓆰]] nebtar [[nectar]]
