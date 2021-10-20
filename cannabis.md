@@ -29,3 +29,6 @@ God associated with that drink: ...
 𓈖 𓃀 [[𓆰]] nebtar [[nectar]]
 
 <>  firing braziers pyraunos burners <> [[incense]]
+
+The ancient readings of the letters in [[𓎛]] 𓆰 [[𓈖]] dictate a form similar to trauma/dreaming.  
+The m/n component is now unfamiliar in words such as thread or [[cord]], only in the much corroded form hemp/Hanf. And of cause the root 𓎛 [[turn]]
