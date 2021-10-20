@@ -10,6 +10,9 @@
 
 𓈖 𓃀 [[𓆰]] bang/bhańga/mang 麻 ma mariuana
 
+𓋴𓂋𓅓𓏏𓈓 sirambit > s-r-p > [[sirup]]  
+𓋴𓂋𓅓𓏏𓈓 სვამს svɑms [[drink]]  •swarmed 𓊃𓅨𓂋𓏊 swear  
+𓋴𓂋𓅓𓏏𓈓 sermat > soma/med/mead 疏麻 Shuma
 大麻 dama(Ba) ⇔ dampen dämmen
 
-[[𓃹]] 𓈖 𓃀 𓆰 > sap Sieb [[Sirup]] 
+[[𓃹]] 𓃀 𓆰 <> sap Sieb [[Sirup]] 
