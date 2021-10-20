@@ -15,6 +15,8 @@
 𓋴𓂋𓅓𓏏𓈓 sermat > soma/med/mead 疏麻 Shuma
 大麻 dama(Ba) ⇔ dampen dämmen
 
+God associated with that drink: ...
+
 [[𓃹]] 𓃀 𓆰 <> sap Sieb [[Sirup]] 
 
 𓈖 𓃀 [[𓆰]] nebtar [[nectar]]
