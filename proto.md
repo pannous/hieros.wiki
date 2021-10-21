@@ -8,3 +8,6 @@
 𓇯 air < āēr ἀήρ aḗr ουρανός ouranós ⇔  αὔρᾱ aúrā aurōra ⇔ früh πρωΐ prōḯ [[proto]] [𓊪](𓊪)[𓏏](𓏏)𓇯𓀭  
 
 𓅓 𓂝 𓎡 𓏏 𓏛 | protection | (𓅓 bird 𓂞 da ) => proto vs guard 𓐍 𓂤 𓏏 𓏛 𓏥  
+
+
+𓏗 𓏏 | primaeval time | [[proto]] [[past]] posterior / abysee / aychae  

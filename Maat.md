@@ -9,7 +9,7 @@ C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] truce
 𓅓 𓂝 𓆼 | balance | Sem w-z-n Mal wizen, Heb moznaim (balance), BAram m’znym, Amh wezzene (weigh), mizen (balance), Uga mznm  
 𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance | Mathat ⇔ MAß ⲙⲁϣⲓ muwazana  
 
-وَاقِع‎ wāqiʿ Wachen Wahrheit (reality)
+وَاقِع‎ wāqiʿ Wachen Wahrheit (reality)  
 
 𓈗 precision, exactness …? ⇔ [[Math]] measure metric mathematics אמת‎ emét (truth) !  
 

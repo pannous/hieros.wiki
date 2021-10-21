@@ -6,6 +6,11 @@ Examples:
 [[guest]] : host  
 balt : black  
 vostok : west  
+[[ante]] :[[anti]]  
+
+𓈖𓏏 or 𓂜, Ante or [[Anti]], that is the question  
+The similarity of [[opposites]] being/not being may have arisen through constructs such as  
+عندي شيء I have things => I aint time  
 
 
 # auto-antonyms  
@@ -34,6 +39,8 @@ ravel: "to separate" (e.g. threads in cloth) or "entangle".
 sanction: "approve" or "penalize".  
 table: "to discuss a topic at a meeting" (British English) or "to postpone discussion of a topic" (American English)  
 
+# near contronyms  
+appealing vs appalling  
 
 附 fù add  : 负 fù subtract (fehl, Fuhre)  
 父 fù father : 妇 fù woman : 夫 fū partner  

@@ -19,7 +19,7 @@ bind
 𓃀 𓎂 𓄿 | protect  
 𓅓 𓂝 𓎡 𓏏 𓏛 | protection | (𓅓 bird 𓂞 da ) => proto  
 
-
+𓂋 𓋴 𓌘 𓁹 | wake, be watchful, vigilant | regardful : à [[guard]]  
 
 𓈘 𓈇 𓀀 𓏥 𓁐 | weavers | √rotor?  
 𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     weavers, servants, underlings  

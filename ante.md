@@ -19,17 +19,25 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 
 𓈖 𓏏 عندي hand-I ابتِ änti   I have, you have > انا Ene I'm  
 
-𓈖𓏏 or 𓂜, that is the question  
-The similarity of being/not being may have arisen through constructs such as  
-عندي شيء I have things => I aint time  
+𓈖 𓏏  ANTE reanalysis:  
+
+Papa ante [[port]]as 𓉐  
+father on the portal (door)  
+Herr Opi an der Pforte  
+Al Abi aind al bab 𓉐  
+الأب عند الباب  
 
 The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akkadian:  
 
 𓈖 ⲛ- an, in … [[preposition]]  
-ⲛⲥⲁ- ⲛⲥⲱ⳼ nach,ante : against  
+ⲛⲥⲁ- ⲛⲥⲱ⳼       against: nach, ante  
 ⲛⲧⲉⲛ- , ⲛⲧⲉ-     prep. in, by hand of, by,with, beside, from; with for; through,because of, from, away from; to  
-ⲉⲧⲉⲛ- , ⲉⲧⲟⲧ⳼ , ⲉⲧⲉⲛⲑⲏⲛⲟⲩ        prep. to hand of, to  
+ⲉⲧⲉⲛ- , ⲉⲧⲟⲧ⳼    prep. to hand of, to  
+ⲉⲧⲉⲛⲑⲏⲛⲟⲩ        prep. to hand of, to  
 ⲉⲃⲟⲗ ⲛⲧⲉⲛ-       prep. from  
+ⲛ ϧⲏⲧ⳼      prep. in, at, on; (of time) in, at, on; by, with  
+
+[[𓈖]] ϧⲉⲛ       prep. *DRIN in, at, on; (of time) in, at, on; by, with  (𓈖 = DON)  
 
 𓈖 𓏏 | (genitival adj. fem.) of, belonging to | an-to / ante / ⇔ nach'  
 
@@ -39,6 +47,10 @@ The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akk
 𒆪𒉡 Thine (icke-not)  
 
 ante ⇔ [[𒂊]][[𒋼]][[𒂖]] e-te-el  
+
+𓈖𓏏 or 𓂜, Ante or [[Anti]], that is the question  
+The similarity of [[opposites]] being/not being may have arisen through constructs such as  
+عندي شيء I have things => I aint time  
 
 ubiquitous prefix later in [[gothic]]:  
 𐌰𐌽𐌳𐌰𐍅𐌰𐌿𐍂𐌳𐌴 	 antawaurde	anti-vaurde 	Antwort +++	 answer   [[𓅱]] 𓈙 𓃀 𓀁  
@@ -52,6 +64,5 @@ ubiquitous prefix later in [[gothic]]:
 𒀭 vocative ᾰ̓́νᾰ (ána) is only used in the phrases ὦ ἄνα (ô ána, “O king”) or ὦνα (ôna), and Ζεῦ ἄνα (Zeû ána, “O Zeus”), and always as an address to gods:  
 
 Tocharian A [nātäk](ntr) (“lord”) (female counterpart nāśi (“queen”); cf. ᾰ̓́νασσᾰ (ánassa)), from a Proto-Indo-European *w(n̥)nákts (“lord”)  
-
 
 앉다 [anda](ante) “to [[sit]]”  

@@ -1,3 +1,9 @@
-safari  
+# safari  
+
+𓊄 𓃀 𓏮 𓂻 | travel, pass (time)| safari  
+
+𓐍 𓊪 𓅱 𓂻 𓏥 | journeys | caporeía  سفرية‎ safareya سفر‎ safari πορεία kurfahrt fahria-ho  
+𓐍 𓊪 𓂻 | travel | 𐍈𐌰𐌹𐍂𐌱𐌰𐌽 karaβαίν > karavan 𐎣𐎠𐎼  •hwerbaną 'Kurven'  
+
 [[causative]] of fahren  
 sa'fahren = travel  
