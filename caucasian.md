@@ -50,3 +50,5 @@ Darginian, Avar and Chechen are closets related to [[Yamnaya]]
 ![](https://external-preview.redd.it/A3BlUILB57bNe-JTKansx06y7sERa8v6SgRr7EP7BkA.png?auto=webp&s=d4826b0c5add20a5dac076fdd1434730631dc03c)  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4a/Northeast_Caucasus_languages_map_en.svg)  
+
+From the first Eneolithic farmers who appeared at Unakozovskaya in the northwest Caucasus about 4600 BC to the Maikop culture, all of them had significant CHG ancestry, on a cline of 28-60%. But the other 72-40% of their ancestry can be modeled as an admixture of Anatolian Farmer (the great majority), Levantine Neolithic, and Ganj-Dareh-type Iranian Farmer ancestries
