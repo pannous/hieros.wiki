@@ -29,7 +29,7 @@ Verb prefix ʃɛ- se- 𓇉 - mutual [[causative]] ?
 Verb prefix სანა- sana- შენ ʃɛn- syn- ?  
 Verb prefix mɔ- m- im- [[µ]]- [[ma]]-  miɑ- miɛ-  
 Verb suffix -ება -ɛbɑ аҧ- ɑpʰ- up- ab- аҧы- epi- -[[ba]] -ɛbs [[opus]] -[[𓈐]] pass -ubis bist > -be -va -vis > -ავს -vs -is  (-dis?)  
-Noun suffix -li მატყლი Tüchle  
+Noun suffix -li მატყლი Tüchle <> -erle -[[al]] <>
 Adjective suffix -li -ly  -tʰɛli -del (of,like)  qˀvitʰɛli quittelig (yellow)  ʃɑvitʰɛli schwatt  
 
 itˀqˀvis    out.qvis  𐌵𐌹𐍃𐍃 𐌵𐌹𐌸𐌰𐌽 say!  
