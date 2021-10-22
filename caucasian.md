@@ -62,4 +62,8 @@ Without any doubt, a CHG population that was not admixed with Anatolian Farmers 
 After 5000 BC domesticated animals appeared in these same sites in the lower Volga, and in new ones, and in grave sacrifices at Khvalynsk 
 
 among 48 individuals with whole-genome aDNA from 16 Neolithic and Copper Age cemeteries in Bulgaria and Romania dated 5800-4300 BC, only three showed any ancestry from a steppe mating network (Mathieson et al. 2018). Around 95% of the southeastern European farmer population tested had no steppe relatives over a period of 1500 years. They must have actively avoided marriage with steppe people, a rule broken only among the elite towards the end of the Eneolithic.
-All three of the steppe-admixed exceptions were from the Varna region (Mathieson et al. 2018). One of them was the famous “golden man’ at Varna (Krause et al. 2016),
+All three of the steppe-admixed exceptions were from the Varna region (Mathieson et al. 2018). One of them was the famous “golden man’ at Varna (Krause et al. 2016).
+
+After this 4300-4200 BC event, Anatolian Farmer ancestry began to pop up in the steppes. The currently- oldest sample with Anatolian Farmer ancestry in the steppes in an individual at Aleksandriya, a Sredni Stog cemetery on the Donets in eastern Ukraine. 
+
+Reuniting old Anatolian Iranian CHG herders with old Anatolian European WHG farmers in EHG land.
