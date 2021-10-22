@@ -58,3 +58,5 @@ the Y-chromosome haplogroups of the Eneolithic Meshoko and Maikop men were typic
 The variety of CHG that constituted more than half of Yamnaya ancestry could have been the Mesolithic/Early Neolithic variety, like Hotu Cave or Kotias Cave, not yet admixed with Anatolian Farmer ancestry. If the CHG element in Yamnaya came from a non-admixed CHG population of this kind, they could have walked into the steppes from northwestern Iran/Azerbaijan at any time before about 5000 BC—before admixture with Anatolian Farmers began.
 
 Without any doubt, a CHG population that was not admixed with Anatolian Farmers mated with EHG populations in the Volga steppes and in the North Caucasus steppes before 4500 BC. 
+
+After 5000 BC domesticated animals appeared in these same sites in the lower Volga, and in new ones, and in grave sacrifices at Khvalynsk 
