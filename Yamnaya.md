@@ -12,3 +12,6 @@ https://indo-european.eu/2018/08/on-the-origin-of-haplogroup-r1b-l51-in-late-rep
 
 While iranian and [[caucasian]] copper kings where closely related, the [[yamnaya]] where a different people, maybe strongly influenced by [[varna]]/[[maykop]] elites:  
 ![](https://indo-european.eu/wp-content/uploads/2018/08/PCA-r1b-l51.png?x37279)  
+
+
+https://academia.edu/resource/work/39985565
