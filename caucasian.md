@@ -67,3 +67,5 @@ All three of the steppe-admixed exceptions were from the Varna region (Mathieson
 After this 4300-4200 BC event, Anatolian Farmer ancestry began to pop up in the steppes. The currently- oldest sample with Anatolian Farmer ancestry in the steppes in an individual at Aleksandriya, a Sredni Stog cemetery on the Donets in eastern Ukraine. 
 
 Reuniting old Anatolian Iranian CHG herders with old Anatolian European WHG farmers in EHG land.
+
+In short: the closer one looks the more complicated and detailed the myriad paths of history become.
