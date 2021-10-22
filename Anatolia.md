@@ -8,3 +8,5 @@ It was an irrigation economy fed by the swampy Kasamba river , the dried up plai
 
 Secondary burial and scull plastering was widespread from Turkey to Ain Gazel in PPN. One substructure in Çayönü was a repository of sculls. Large amount of non human blood poured over pile (significance? not much)  
 Headless figures accompanied by vultures. Only very select Bodies beneath floors or within walls, see Shimao, normal bodies burned in middens or disposed otherwise (river?)  
+
+The 10-18% Anatolian Farmer ancestry that was widespread in Yamnaya was missed in the earliest applications of whole genome analysis 2015
