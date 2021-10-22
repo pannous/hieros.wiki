@@ -56,3 +56,5 @@ From the first Eneolithic farmers who appeared at Unakozovskaya in the northwest
 the Y-chromosome haplogroups of the Eneolithic Meshoko and Maikop men were typical Anatolian- Iranian Neolithic haplogroups (L, J2, and G2) unlike the paternal haplogroups of the steppes. Yamnaya men were almost exclusively R1b, and pre-Yamnaya Eneolithic Volga-Caspian- Caucasus steppe men were principally R1b, with a significant Q1a minority. Maikop men did not father a significant number of Yamnaya males.
 
 The variety of CHG that constituted more than half of Yamnaya ancestry could have been the Mesolithic/Early Neolithic variety, like Hotu Cave or Kotias Cave, not yet admixed with Anatolian Farmer ancestry. If the CHG element in Yamnaya came from a non-admixed CHG population of this kind, they could have walked into the steppes from northwestern Iran/Azerbaijan at any time before about 5000 BC—before admixture with Anatolian Farmers began.
+
+Without any doubt, a CHG population that was not admixed with Anatolian Farmers mated with EHG populations in the Volga steppes and in the North Caucasus steppes before 4500 BC. 
