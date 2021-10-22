@@ -52,3 +52,5 @@ Darginian, Avar and Chechen are closets related to [[Yamnaya]]
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4a/Northeast_Caucasus_languages_map_en.svg)  
 
 From the first Eneolithic farmers who appeared at Unakozovskaya in the northwest Caucasus about 4600 BC to the Maikop culture, all of them had significant CHG ancestry, on a cline of 28-60%. But the other 72-40% of their ancestry can be modeled as an admixture of Anatolian Farmer (the great majority), Levantine Neolithic, and Ganj-Dareh-type Iranian Farmer ancestries
+
+the Y-chromosome haplogroups of the Eneolithic Meshoko and Maikop men were typical Anatolian- Iranian Neolithic haplogroups (L, J2, and G2) unlike the paternal haplogroups of the steppes. Yamnaya men were almost exclusively R1b, and pre-Yamnaya Eneolithic Volga-Caspian- Caucasus steppe men were principally R1b, with a significant Q1a minority. Maikop men did not father a significant number of Yamnaya males.
