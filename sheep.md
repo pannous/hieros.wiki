@@ -7,16 +7,21 @@ chaperon Schäfer shepherd sheepherder
 capo (“head”) ⇔ Schopf ⇔ sheep/Schaf  
 caprice ⇔ surprise rise  
 
-𒃢 SILA₄(PA𒉺) > sheep  
+𒃢 SILA₄(PA𒉺) > sheep <> sleep 
 
-𓋴 [[𓃜]] 𓃛||sheep  / EWE |g+bos ⇔ כֶּבֶשׂ‎ kéḇeś  ⇔ cows  
-𓋴 [[𓃜]] 𓃛||sheep  / EWE |sheeps : s+bos ⇔ s'ewe  
-𓊃 𓂋 𓃜||ram, sheep|crp capri sheep? syrer? zyram?  
+𓂧 𓃀 𓄏  | horn (of animal) | •δabhur shabbur > שופֿר שׁוֹפָר‎ shofár sheep/Schaf-horn 𒀉𒌋𒆤 /sappartu/ 
 
-𓌙 𓏲 𓏏 𓏯 𓏥||small cattle, sheep, goats| [[cute]] goat𓏯 > cattle  
-𓌙 𓏲 𓏏 𓏯 𓏥||small cattle, sheep, goats| ⇔ angle 𓌙 capricorner  
+𓋴 [[𓃜]] 𓃛||sheep  / ewe |g+bos ⇔ כֶּבֶשׂ‎ kéḇeś  ⇔ cows  
+𓋴 [[𓃜]] 𓃛||sheep  / ewe |sheeps : s+bos ⇔ s'ewe  
+𓊃 𓂋 𓃜||ram, sheep|crp capri sheep? syrer? zyram? serb? 
+𓊃 𓂋 𓃜 ||ram, sheep|zrm the ram syram [[bu]]ram <> бара́н barán
 
 
 𓇋 𓃀 𓏡 𓅱 𓃲||Barbary sheep|ewe ƒheep ≠ sheep  𓃀𓏡𓅱𓃀𓏡𓅱 Barbary  
 𓇋 𓃀 𓄫 𓅱 𓄛 𓏤||Barbary sheep|  
 𓇋 𓁺||Barbary sheep|a'black  
+
+
+𓌙 𓏲 𓏏 𓏯 𓏥||small cattle, sheep, goats| [[cute]] goat𓏯 > cattle  
+𓌙 𓏲 𓏏 𓏯 𓏥||small cattle, sheep, goats| ⇔ angle 𓌙 capricorner  
+

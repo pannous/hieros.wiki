@@ -11,6 +11,9 @@ Explicit articles in the egyptian language are a late invention and are represen
 𓊪 𓅮 𓄿 |  'past tense' marker | poδer past passée ++ FR/EN/2 ?? ← / qua?  
 ⲡ , pi  definite article m.; theas vocative = o  
 
+𓊃 𓂋 𓃜 the ram:
+[[bu]]ram бара́н barán भेड़ा bheṛā ([[amBi]]-valent) :
+[[ma]]ram marrà maran मेंढ़ा mẽṛhā (ram [[reverse]] )
 
 [[𓍋]] article h[[ה]] < el < hel del al ar < der  
 𓍋𓃀𓀁 hope  ἐλπίζω elpízō     امیدوار بودن‎ omidvâr budan  
