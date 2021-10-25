@@ -70,6 +70,9 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | dapht > dvad > طات‎ дад dad > tat ⇔ taste +++ @ Turk  
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δaphat ⇔ સ્વાદ svād स्वाद svād® ⇔ savôr ++  
 
+
+𓎼 𓂋 𓍅 𓀁 | falsehood, error, transgression, lie| Gerede греша́ grešá خَرَسَ ḵarasa ცრუ cruˣ > glitch غَلَط‎ ḡalaṭ гӏалат ġalat għelt ღალატი ɣalaṭi ղալաթ ग़लत ġalat galat@Turk 거짓 geojit 
+
 𓌦 𓏏 𓐍 𓏴 𓀜 | weave | √[[Tuch]] textile √[[TECH]] ткать TUKU5 𒋳 TAG  
 
 𒋻 TAR track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh सड़क  *dorga доро́га doróha 道路 どうろ dōro 도로 doro [[road]] reversed  

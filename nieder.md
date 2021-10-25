@@ -5,5 +5,15 @@
 𓈖 𓆓 𓀀 𓁐 𓏏 [underling](slave) 𓌨[[𓂋]] ⇔ 𓈖𓌰𓅓 Neger 𓈖𓈗 dwarf nano νᾶνος נַנָּס‎ [naine](nun) (“woman, wife”)  
 𓈖 𓇋 𓇋||throw down (an enemy)|√nieder-werfen 𓇋𓇋  
 𓈖 𓇋 𓇋 𓏲 𓂢 𓂡||shrink (from)|mini* √nieder  
+𓈖 𓆓 𓀀 𓁐 𓏏 | serf, serfs | √nieder
+𓈖 𓆓 𓏏 𓏤 | serf, serfs | Nietsche √nieder
+𓈖 𓆓 𓋴 𓅪 | little / small (of size), dim (of eyes), dull (of ears), poor (of appetite) | 
+𓈖 𓆓 𓋴 𓅪 𓀀 | commoner, citizen, good fellow (in half contemptuous address) | ~Nichts-Nutz  
+𓈖 𓆓 𓐩 𓋴 𓅪  𓀀 | commoner, citizen |  netizen ;) 
+𓈖 𓆓 𓐩 𓋴 𓅪  𓀀 | commoner, citizen |  normal 𓈖𓆓𓀀 - 𓐩𓋴𓅪𓀀 Bürger?
+𓈖 𓆓 𓋴 𓅱 𓅪  𓏥 | low estate | Niesche ++  
+
+𓈖 𓇋 𓇋 𓏲 𓂢 𓂡 | shrink (from) | mini* √nieder
+𓈖 𓇋 𓇋 | throw down (an enemy) | √nieder
 
 𓊃 𓈖 𓌰 𓄿 | be sad | sunk? ⚫ se'negro [[causative]] s'[[nieder]]

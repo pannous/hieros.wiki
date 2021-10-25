@@ -8,3 +8,5 @@
 
 𓉐 PORᵗᵅ Pforte,Port > [[𒆍]] باب‎ bāb.t ⇔ Beith!? TOR/Tür/Dar/door…  
 𓉐 DOOR תרעא‎ ܬܪܥܐ‎ tar‘ā’ դուռ duṙ  দুৱাৰ duar дуар dwar  
+
+𓉐 𓏤 𓆤 𓏏 Palace of King of Lower Egypt <> Beith  

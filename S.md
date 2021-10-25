@@ -1,5 +1,7 @@
 [𓋴](𓋴) [[𓈙]] [[𓐠]] (late latter S against ambivalence) vs [[𓊃]] Z  
 
+𐂑 spice = s+beith 𓉔  
+
 S | sign | meaning  
 --|------|---------  
 SA	|	[[𒊓]] | sinews ⇔ Seile?  

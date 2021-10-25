@@ -7,6 +7,8 @@ Unlike German, which has a similar rule, the whole word or syllable is repeated,
 𓎡 𓏏 𓎡 𓏏 quiet!  quuiieet vs chute-chute  
 𓃀 𓂋 𓃀 𓂋 𓊮 boil vs burn फोड़ा phoṛā 𑀨𑁄𑀟 phoḍa फुंसी phunsī pustola פוּרוּנְקֶל‎ furúnkel furie  
 𓈖 𓆑 𓈖 𓆑 𓈖 𓍢  unwind 𓆑𓈖[𓊡](𓊡) [𓍬](𓍬) vs nvnvn 'unroll'  𓆑𓏲𓏏𓊡  
+𓊃 𓊃 𓆑 𓂉 | © soothe | syyssin ~ soothing [[doublication]] BUT:
+𓊃 𓊃 𓊮 | ashes 
 
 somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :  
 𓈖 𓆓 𓊃 𓆓 𓊃 𓊮||burn|incendiar ?  

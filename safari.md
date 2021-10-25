@@ -1,5 +1,7 @@
 # safari  
 
+𓊃 𓊪 𓊗 | venture | [[Safari]]
+
 𓊄 𓃀 𓏮 𓂻 | travel, pass (time)| safari  
 
 𓐍 𓊪 𓅱 𓂻 𓏥 | journeys | caporeía  سفرية‎ safareya سفر‎ safari πορεία kurfahrt fahria-ho  

@@ -132,3 +132,8 @@ be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat
 𓄋 𓊪 𓏏 𓏛 | judgement | päätös ++ päättää pää⋍𓄋⋍𓁷 ttää⋍tu/[[do]] causative ⇔ [[tion]]  
 
 𓋴 𓂧 𓈙 𓂋 𓅱 𓅪  𓏥 | reddening | se'dasher (causative)  
+
+
+𓈖 𓆑 𓏏 𓊡 𓏲 | breath | naut? ( atem [[reverse]] )  =>
+𓊃 𓈖 𓆑 𓏮 [[𓊡]] | © make to breathe | շունչ   ʃunçʰ  Schwung <> Zunge BREATH 
+

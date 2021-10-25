@@ -68,3 +68,6 @@ Maat ⇔ [[machete]] ⇔ Macht
 𓆑 𓄿 𓀋 𓂡 | raise, lift up, carry, support, weigh, present, deliver (taxes, tribute) |  
 
 𓆷 𓄿 𓏲 𓄹 𓏥 | weight, worth, value |  
+
+
+maat music mystic?

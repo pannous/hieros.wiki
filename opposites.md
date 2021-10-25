@@ -7,7 +7,9 @@ Examples:
 balt : black  
 vostok : west  
 [[ante]] :[[anti]]  
-dys ↔ : sys →←  𓊃𓈙 disk / Schüssel
+deed : misdeed 𓊃 𓊪 𓊗 (?)
+
+dys ↔ : sys →←  [[𓊃]]𓈙 disk / Schüssel
 
 śym 𓊃 ⋍ 𓍿𓊃[[𓋭]] sys  
 
