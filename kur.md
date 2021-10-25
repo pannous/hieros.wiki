@@ -203,7 +203,8 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
  ⇨ large larga largus lard lardum laetus (fat) улуг (ulug) vs büyük = big biga=god  
 
 [[𒆳]] KUR land, mountain [[𓈉]] [[3]]  
-[[𒉽]] KÚR  𓐍 𓂋 𓀒 | enemy ⇔ [[slave]]  
+[[𒉽]] KÚR  𓐍 𓂋 𓀒 | enemy ⇔ [[slave]] ⇔ curse  
+[[𒉽]] KÚRᵒˢ cross <> course [[𒆜]] KASKAL  
 [[𒆠]] KI kurth 𒆠𒁴 (k)earth ⇔ kerker 𓊻 netherworld qvter:terra [𓇾](𓇾)  
 [[𒆠]] kUR/KIr  𒌵𒆠 Urkidu akkadû uruki iraq  
 [[𒆠]] (k)UR n+ur=𒈾 naur vs [𓏌](𓏌) [𓊖](𓊖)  

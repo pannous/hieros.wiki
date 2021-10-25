@@ -45,6 +45,10 @@ dj
 𓌻 𓂋 𓍢 𓂡 | bind | amarrar amarrer from Dutch aanmeren moor ⇔ मव्यति mavyati  
 𓌻 𓂋 𓍢 𓋳 | bind | atar aptar aptāre täuen  
 
+𓌸𓂋 amicare <> [[µ]][[CARE]]
+𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  wish, desire | craved greed
+𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  favour | cared greatings 𓆊 …
+𓐍 𓈖 𓌰 𓅓 𓋴 𓏏 | friend | conmesseat
 
 Home<Kammer<chamber Hammer<Kummer<champsai :  
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  

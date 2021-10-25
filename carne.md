@@ -12,6 +12,10 @@ carne: my [common](con) flesh:
 𒆠𒂊𒉡 carne > ke-e-nu kēnu kin Kind (true heir)  
 
 
+𓐍 𓂋 𓇋 𓇋 𓏏 𓃒 𓏥 | butchery | carneficina
+𓐍 𓂋 𓇋 𓇋 𓏏 𓃒 𓏥 | butchery | crucidatio🕆@crete? trucīdātiō
+𓐍 𓂋 𓇋 𓇋 𓏏 𓃒 𓏥 | butchery | [[ma]]ssacro
+
 𓎡 𓎛 𓄿 𓏐 ||a meal|√cook carne comida ჭამა č̣ama 餐 cān  
 
 𓎛 𓌳 𓄿 𓏏 𓎼 𓏥 𓈒||carnelian, garnet|carnetit  

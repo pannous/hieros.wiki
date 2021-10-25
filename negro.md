@@ -1,4 +1,4 @@
-# negro 𓐍 > night ⇔ [[𓌰]] Ink  
+# negro 𓐍 [[na]]kara > night ⇔ [[𓌰]] Ink  
 
 [[𒉌]][[𒆳]] ni-kar negro black (ṣal-mat Sumer sic! wth!)  
 

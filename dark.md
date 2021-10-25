@@ -5,6 +5,7 @@
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ⇔ obscure  
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | 2•sk : dusk  
 𓋴 𓈖 𓎡 𓎡 𓅱 𓇰 |  darkness | 🌞 sinking  
+𓊃 𓈖 𓎡 | darkness, obscurity | Dunkel sunk 
 
 𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ  
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  

@@ -1,9 +1,15 @@
 care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]  
 
 [[𓐍]] 𓂋  care(of) [[preposition] :  with, near, under (a king), speak (to), by (of agent)  
-[[𓂋]] à [[preposition] : to, of, …  
+[[𓂋]] à according [[preposition] : to, of, …  
 [[𓏌]] 𓏤 'o'  (masc. pl.) of, belonging to  ⇔ [[𓂋]] care  
-[[𓌨]]  
+[[𓌨]] ground   
+
+𓌸𓂋 amicare <> [[µ]][[CARE]]
+𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  wish, desire | craved greed
+𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  favour | cared greatings 𓆊 …
+𓐍 𓈖 𓌰 𓅓 𓋴 𓏏 | friend | conmesseat
+
 
 miscēre = mix, e.g. [miscegenation](https://en.wiktionary.org/wiki/miscegenation)  
 

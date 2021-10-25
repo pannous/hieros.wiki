@@ -5,6 +5,8 @@
 [[𓊢]] Stamm [[stand]] then dann  
 [[𓊨]] [[stand]] гӏант ɣənt still stell stasis [[sit]] [[𓃩]][[𓃫]][[𓐣]]𓀭 [[seth]] [[set]] steh stuck gestaag  
 [[𓊍]] [[stair]] (chair) [[step]] stapel stack stow store aside  
+[[𓊃]] ⋍ zu 之在住隹 [shut](stand) steingja stänga √Stange  *stegʰ sting stiff
+[[𓅹]] 𐍃𐌹𐍄𐌻𐍃 sead@Irish settle Sitz sitas stilt  (with S [[𓈙]])  
 𓏏𓅱𓏏[[𓀾]] statue [[totem]] [[title]]  
 𓈙𓏏𓍔 (ver)steckt (ver)staut ⇔ stored ⇔ stories mysterious מֻסְתָּר‎ mustar ma.star 𓇼  
 ⇔ stock stick [[stab]] staff [[stamp]]  

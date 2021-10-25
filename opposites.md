@@ -7,6 +7,9 @@ Examples:
 balt : black  
 vostok : west  
 [[ante]] :[[anti]]  
+dys ↔ : sys →←  𓊃𓈙 disk / Schüssel
+
+śym 𓊃 ⋍ 𓍿𓊃[[𓋭]] sys  
 
 𓈖𓏏 or 𓂜, Ante or [[Anti]], that is the question  
 The similarity of [[opposites]] being/not being may have arisen through constructs such as  
@@ -46,3 +49,10 @@ appealing vs appalling
 父 fù father : 妇 fù woman : 夫 fū partner  
 
 𓂸 𓏏 𓁐 | mother | parent pennt cunt  
+
+KUR Mountain <>
+𓐍 𓂋 𓅱 𓀒 𓈇 𓏤 𓏪 | low-lying land | acro-core <> 𓃭 mark
+𓐍 𓂋 𓀒 | enemy | Karier? << Kardvan? …
+𓐍 𓂋 𓅱 𓀒 | enemy | Crete Kurwa
+
+

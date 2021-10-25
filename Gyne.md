@@ -8,4 +8,6 @@ Female syllable ⇔ [[con]]sort [[kin]]
 𓐍 𓈖 𓌰 𓅓 𓏏 𓁕||nurse|  Kinders-Mutter q’nutrice-mother  
 𓐍 𓈖 𓌰 𓅓 𓏏 𓁕||nurse| •gynomate > negovatèljica  
 
+𓊃 𓈙 𓏮 𓅹 | nest | zhnízdo @ CES > гнездо́ gnezdó > घोंसला ghonslā  ⇔ [[gyne]]shto!!
+
 gymne •gymene sym-[[man]]  
