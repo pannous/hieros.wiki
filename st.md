@@ -2,12 +2,12 @@
 
 [[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
 [[𓆖]] stur < [s](causative)'[[dure]] धीर dhīra  
+[[𓊢]] Stamm [[stand]] then dann  
 [[𓊨]] [[stand]] гӏант ɣənt still stell stasis [[sit]] [[𓃩]][[𓃫]][[𓐣]]𓀭 [[seth]] [[set]] steh stuck gestaag  
 [[𓊍]] [[stair]] (chair) [[step]] stapel stack stow store aside  
-𓈙𓏏𓍔 | hidden| 𓄿steckt (ver)steckt (ver)staut ⇔ stored ⇔ stories mysterious מֻסְתָּר‎ mustar ma.star 𓇼  
-𓈙𓏏𓍃𓅓𓅯𓀁 | hostility | hהstilitum > hostility ⇔ aufStand quarrel  
-
-⇔ stock stick stab staff [[stamp]] | pound 𓊪𓂧𓋴𓀜 [[reverse]]  
+𓏏𓅱𓏏[[𓀾]] statue [[totem]] [[title]]
+𓈙𓏏𓍔 (ver)steckt (ver)staut ⇔ stored ⇔ stories mysterious מֻסְתָּר‎ mustar ma.star 𓇼  
+⇔ stock stick [[stab]] staff [[stamp]]
 𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  
 
 [[𓐓]] strike 𓋴𓐓𓌇 struck straighten vs 𓋴𓈎𓂋𓐓𓋹𓀏 escord [[slave]]  
@@ -28,3 +28,5 @@ hinstell նստել n[stel](stell) 𐎐[[𐎌]]𐎀 nšᵗả ასწევს
 𓋴 𓈎 𓐓 𓌇||knead (dough), get rid of (something), offer, present|  
 𓋴 𓈎 𓐓 𓌇||step out (of feet in dance), work (metal), set up (stairway)|  
 𓋴 𓈎 𓐓 𓌇||strike, strike down, clap (hands), grasp (hand)|  
+
+𓈙𓏏𓍃𓅓𓅯𓀁 | hostility | h[[ה]]stilitum > hostility ⇔ aufStand   
