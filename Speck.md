@@ -1,3 +1,3 @@
-[𓆌](𓆌) Sobek 
+[𓆌](𓆌) Sobek  
 
-peek ⇨ spectate, spy, späh, spick 
+peek ⇨ spectate, spy, späh, spick  

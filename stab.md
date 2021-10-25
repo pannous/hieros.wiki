@@ -1,5 +1,5 @@
 [𓌃](𓌃)  
 
-[[ST]] stick stock 
+[[ST]] stick stock  
 
-stab <> pound 𓊪𓂧𓋴𓀜 [[reverse]]  
+stab ⇔ pound 𓊪𓂧𓋴𓀜 [[reverse]]  

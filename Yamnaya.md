@@ -14,8 +14,8 @@ While iranian and [[caucasian]] copper kings where closely related, the [[yamnay
 ![](https://indo-european.eu/wp-content/uploads/2018/08/PCA-r1b-l51.png?x37279)  
 
 
-https://academia.edu/resource/work/39985565
+https://academia.edu/resource/work/39985565  
 
-A scenario consistent with the archaeological and genetic evidence presented here, is that there were two phases of interference from Caucasian languages in two periods. 
-The first, perhaps responsible for some of the basic morphological and phonological traits **Bomhard** detected, could have occurred in the fifth millennium BC and involved archaic Caucasian languages that had moved to the lower Volga steppes with CHG people, where they intermarried with Samara-based EHG pre-Uralic people to create early PIE and the Khvalynsk culture and a new EHG/CHG genetic admixture; and 
-the second phase, which left a Northwest Caucasian imprint over late PIE, perhaps more superficial (lexical) than the earlier interference, could have been during the Maikop period, but without a major genetic exchange between Maikop and Yamnaya.
+A scenario consistent with the archaeological and genetic evidence presented here, is that there were two phases of interference from Caucasian languages in two periods.  
+The first, perhaps responsible for some of the basic morphological and phonological traits **Bomhard** detected, could have occurred in the fifth millennium BC and involved archaic Caucasian languages that had moved to the lower Volga steppes with CHG people, where they intermarried with Samara-based EHG pre-Uralic people to create early PIE and the Khvalynsk culture and a new EHG/CHG genetic admixture; and  
+the second phase, which left a Northwest Caucasian imprint over late PIE, perhaps more superficial (lexical) than the earlier interference, could have been during the Maikop period, but without a major genetic exchange between Maikop and Yamnaya.  

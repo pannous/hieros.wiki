@@ -1,4 +1,4 @@
-# Copt
-𓆎 Khemet > Copt
-𓆎 comput > Copt
-𓆊𓆌𓆎 champsai > Copt
+# Copt  
+𓆎 Khemet > Copt  
+𓆎 comput > Copt  
+𓆊𓆌𓆎 champsai > Copt  

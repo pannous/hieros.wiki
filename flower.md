@@ -1,13 +1,13 @@
-UL [[𒌌]] VL flower [[𓆸]]  ⇔ Blatt phylo Blüte phyte plant pod biotic
+UL [[𒌌]] VL flower [[𓆸]]  ⇔ Blatt phylo Blüte phyte plant pod biotic  
 
 𓁷 𓂋 𓂋 𓏏 𓆰 | flower | ⇔ [[fruit]]  
 
-𓎛 𓈖 𓆰 „cannabis“ [🌹](flower) hong 红 huang 黄 麻 （ephedra)
+𓎛 𓈖 𓆰 „cannabis“ [🌹](flower) hong 红 huang 黄 麻 （ephedra)  
 𓇬 𓈖 𓃀 𓆰 „cannabis“ flower 𓃀 𓆰 Blume Blüte  
-𓃹 𓈖 𓃀 𓆰 „cannabis“ flower <> Hassassin legend  
-花匕 huanbi flower
+𓃹 𓈖 𓃀 𓆰 „cannabis“ flower ⇔ Hassassin legend  
+花匕 huanbi flower  
 
- 
+
 
 𓆼 𓏤 𓆰 𓏥 | plants, flowers |  
 𓆼 𓅱 𓆰 𓏥 | plants, flowers | kharun 1000… ⇔  

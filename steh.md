@@ -1,2 +1,2 @@
-[[ST]] [[sit]] / [[stand]]
+[[ST]] [[sit]] / [[stand]]  
 

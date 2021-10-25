@@ -1,7 +1,7 @@
-# bock
+# bock  
 
-[[ram]] :
-Archi баӏкӏ (baˤk')
-Aromanian: birbec 
+[[ram]] :  
+Archi баӏкӏ (baˤk')  
+Aromanian: birbec  
 
-كَبْش‎ m (kabš)  bock reverse
+كَبْش‎ m (kabš)  bock reverse  

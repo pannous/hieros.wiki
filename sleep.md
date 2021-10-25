@@ -1,3 +1,3 @@
-# sleep
+# sleep  
 
-𒃢 SILA₄(PA𒉺) > sheep <> sleep <> snoring s'[[night]]
+𒃢 SILA₄(PA𒉺) > sheep ⇔ sleep ⇔ snoring s'[[night]]  

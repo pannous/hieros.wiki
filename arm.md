@@ -1,7 +1,7 @@
 [[𓂝]] [[𒀉]]  Letter Á AR Arm 𒀀[[𒄷]] aḫu, áhi meaning: arm [𓂝](𓂝) < μάρη márē brachiom  
 [[𓂞]] [[𒁕]] ⇔ [[𓏙]]𓂝 DA DON IDUM idû [[𓂧]] [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
 [[𓂡]] [[𒀉]] ⇔ 𓋴𓂝 ⋍ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši  VERSUS ⚠ :  
-[[𓂠]] ⋍ 𓂋𓂝 [[𓏌]]𓂝 reach, reich, carry 𓂋[𓂞](𓂞) [[𒂵]] GA  又 YAD 𓂞 ~ 及 jí  
+[[𓂠]] ⋍ 𓂋𓂝 [[𓏌]]𓂝 reach, reich, carry 𓂋[𓂞](𓂞) [[𒂵]] GA  又 YAD 𓂞 ⋍ 及 jí  
 [[𓂦]] [[𒂅]] SAĜ sacred ⇔ 𓋹 sankh:  
 [[𓂡]] [[𒂆]] ṭa [[TU]] [[DO]] > 𓋴 [[Ɣ]]amma Γ Gamma ?  
 [[𓂢]] [[𒆷]] LA Elle left  

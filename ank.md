@@ -1,2 +1,2 @@
-[𓋹](𓋹) Young   
-[[ᛄ]] Yngvi Anglo-Saxon ᛝ
+[𓋹](𓋹) Young  
+[[ᛄ]] Yngvi Anglo-Saxon ᛝ  

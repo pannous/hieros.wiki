@@ -7,14 +7,14 @@ chaperon Schäfer shepherd sheepherder
 capo (“head”) ⇔ Schopf ⇔ sheep/Schaf  
 caprice ⇔ surprise rise  
 
-𒃢 SILA₄(PA𒉺) > sheep <> sleep 
+𒃢 SILA₄(PA𒉺) > sheep ⇔ sleep  
 
-𓂧 𓃀 𓄏  | horn (of animal) | •δabhur shabbur > שופֿר שׁוֹפָר‎ shofár sheep/Schaf-horn 𒀉𒌋𒆤 /sappartu/ 
+𓂧 𓃀 𓄏  | horn (of animal) | •δabhur shabbur > שופֿר שׁוֹפָר‎ shofár sheep/Schaf-horn 𒀉𒌋𒆤 /sappartu/  
 
 𓋴 [[𓃜]] 𓃛||sheep  / ewe |g+bos ⇔ כֶּבֶשׂ‎ kéḇeś  ⇔ cows  
 𓋴 [[𓃜]] 𓃛||sheep  / ewe |sheeps : s+bos ⇔ s'ewe  
-𓊃 𓂋 𓃜||ram, sheep|crp capri sheep? syrer? zyram? serb? 
-𓊃 𓂋 𓃜 ||ram, sheep|zrm the ram syram [[bu]]ram <> бара́н barán
+𓊃 𓂋 𓃜||ram, sheep|crp capri sheep? syrer? zyram? serb?  
+𓊃 𓂋 𓃜 ||ram, sheep|zrm the ram syram [[bu]]ram ⇔ бара́н barán  
 
 
 𓇋 𓃀 𓏡 𓅱 𓃲||Barbary sheep|ewe ƒheep ≠ sheep  𓃀𓏡𓅱𓃀𓏡𓅱 Barbary  
