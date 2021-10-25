@@ -1,4 +1,6 @@
-[ right to left ]( right to left )  [reverse](reverse)d  
+Todo merge :
+[[RTL]] [[right-to-left]] [[mirrored]]  [reverse](reverse)d  
+
 
 Meso/semi misma/[similar](similar)  
 𒈦 maš vs 𒈨 MES Meso: Half 𒈦 Akk. mišlu = middle 𒈦 ša/mas=semi mirrored  

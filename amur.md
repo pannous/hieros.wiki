@@ -1,11 +1,12 @@
-Ti-𓌹MUR ♡ ⲙⲉ amore < amicare ⇔ [[measure]] ?  
+Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare ⇔ [[measure]] ?  
 
 [[𓌹]][[𓌸]][[𓌻]][[𓍁]]  
 
-𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  
+𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]] > [[care]] 
 [𓌸](𓌸) Hammer [𓍁](𓍁) Hoe#mer merit, مِحْرَاث‎ miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
 𓌸 Hebel  أَحَبَّ‎ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love  
-𓌸 Hacke ma.hacken 𓌸𓂋 [mögen](moye)  
+𓌸 Hacke 𓌸𓂋 [[ha]][q̇war](https://en.wiktionary.org/wiki/%E1%83%A1%E1%83%98%E1%83%A7%E1%83%A3%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98) < ፍቅር fəḳr affection
+𓌸 Hacke ma.hacken [mögen](moye) 𓌸 מעדר‎ má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. ♡    
 𓌸 plough 𓌸𓂋 polygamous (gram [[𓂋]])  
 
 Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://camo.githubusercontent.com/316fe59307f5c2ff98338e8d2170276bc02385583f86001b9371b2cf761edc68/687474703a2f2f7777772e656779707470726976617465746f757267756964652e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30352f416e6369656e742d456779707469616e2d6172742d7468652d4c696279616e2d70616c65747465322e706e67)  
@@ -13,8 +14,8 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 1. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 ה phil plow plough плуг plug phallus < פרי > fruit [𓂸](𓂸)[𓂺](𓂺)[𓂹](𓂹) vs  
 2. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 Hebel hobel أَحَبَّ‎ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love < Turkic *seb > l'ib [[𓄣]]  
 3. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 ['mir](amur) مِحْرَاث‎ miḥrāṯ = plow  
-
-𓌸 מעדר‎ má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. ♡  
+dj
+𓌸 מעדר‎ má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. amigo <  amicare ♡  
 𓌸 מעדר‎ má'der => Stier 𓌻  
 𓌸 מעדר‎ má'der ⇔ mutual motherly amur ♡ ?  
 𓌸 מעדר‎ má'der (hoe) ⇔ murder 𓌻 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 | crocodiles | Mörder 𓏱  

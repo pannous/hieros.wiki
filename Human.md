@@ -1,17 +1,21 @@
-Human race 𐀪 人 ris  𓂋𓍿𓏏𓀀𓏥  
+Human race 𐀪 人 ris  𓂋 𓍿 𓀀
+
+𓂋 𓍿 𓀀 | man, men, mankind, Egyptians, humans | ⇔ race
+𓂋 𓍿 | Retenu (Syria) | 
+𓊃 𓀀 | Man | Sir 𓀙 𓄊
 
 𒀊𒊏𒀀𒌈 ab-ra-a-tum Abrahami  
 
 𒉌𒅆 ni-ši insan Menschen  
 
 Adam Ris 𐀪 (Linear B) 𓅚 𓇋 𓇋 𓏏 <  
-Ritter  𓂋  𓍿  𓏏  𓀀  𓏥  Erectus  
-Recke = Warrior +++  
+Ritter  𓂋  𓍿  𓏏  𓀀  𓏥  Erectus (homo) 
+Recke = Warrior
 Rekka@Edda (hero)  
 ru-h, RUH.MEŠ @ [[Elam]] ⇔ 𒇽𒀸 LÚ-as  
 Rassana@Etruskan ⇔ Ross 🐎  
-rag raġel رجل‎ rájul rmṯ @ Semitic!!  
-
+rag raġel رجل‎ rájul rmṯ @ Semitic!!   "walker"  𒊑𒅅𒇻 riglum 𓂻 𓂾
+Rex
 
 𒇽   LÚ Leute  "people" < 𓂋𓍿𓏏𓀀𓏥  
 𒇽   LÚ Ljudie Ⰾ  Л, Љ  /l/, /ʎ/   Lyudi "people"   <?> lambda λ[30]  

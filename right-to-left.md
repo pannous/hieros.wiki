@@ -1,3 +1,6 @@
+Todo: merge [[RTL]] [[right-to-left]] [[mirrored]]  [reverse](reverse)d  
+
+
 Many words are cognate if they are read right to left  
 𓊪 𓂧 𓋴 𓂾  podes𓃀stamp  
 𓇋 𓏏 𓆑 (f)atav | father  
