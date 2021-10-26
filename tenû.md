@@ -1,3 +1,3 @@
 # tenû  
 
-[[tenu]] turned  
+[[tenu]] [[turn]]ed  

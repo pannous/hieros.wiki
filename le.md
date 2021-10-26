@@ -7,4 +7,6 @@ Algebra اَلْجَبْر al-jabr ⇔ [[𓂝]] geber?
 
 Semites often don't distinguish between le and al and just write [[ל]]  
 
+link = le.nexus *hlank(iz) “ring” <> anchor
+
 [[𓂋]] re à (abstract locative pointative?)  

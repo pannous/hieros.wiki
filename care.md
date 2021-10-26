@@ -5,6 +5,8 @@ care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]
 [[𓏌]] 𓏤 'o'  (masc. pl.) of, belonging to  ⇔ [[𓂋]] care  
 [[𓌨]] ground   
 
+𓁹 𓉔 𓂋 𓏜 | take care! 
+
 𓌸𓂋 amicare <> [[µ]][[CARE]]
 𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  wish, desire | craved greed
 𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  favour | cared greatings 𓆊 …

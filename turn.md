@@ -1,8 +1,12 @@
 [𓄲](𓄲)  
 
+𒁹 dash turned 
+𒀹 DIŠ [tenû](tenu) 𒀺  
+
 turn ⇔ [[churn]]  
 
-torque ⇔ Turkic,Arabic,Persian,Mongolian: тэрс tərs ترس‎ թարս tʿars  (reverse) ⇔ тиреҫ tireθ “north/opposite” ⇔ [[thai]] (north-east)  
+torque ⇔ Turkic,Arabic,Persian,Mongolian: 
+тэрс tərs ترس‎ թարս tʿars  (reverse) ⇔ тиреҫ tireθ “north/opposite” ⇔ [[thai]] (north-east)  
 
 𓆱 𓐍 𓏏 𓂻|||√⋍turn 退/褪 ⇔ *cr-t-ir(n) (ac)(c)retire ⇔ achter? ⇔ torque  
 𓆱 𓐍 𓏏 𓂻||(preposition) through, throughout, pervading|⇔ echt.tir>through ! ←  
@@ -19,3 +23,5 @@ Transposition / turning may be related to letter 𓏏:
 The mirrored version of air 𓇯 is earth 󴃙 = 𓇯𓏏 (Gardiner #N50, 0xF40D9)  
 
 see 𓊛 vs 𓊜 [[back]] barkasse  
+
+turned ≠ [[gunu]]

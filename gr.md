@@ -6,3 +6,5 @@ G-GH-GR-R see CH and semitic حخ غعغع
 [[Kr]] [[𓐍]]  
 [[Gyro]]	𓐍  
 [[G]]	[[𓎼]]  
+
+greek

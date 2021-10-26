@@ -1,5 +1,7 @@
 [𓋴](𓋴) [[𓈙]] [[𓐠]] (late latter S against ambivalence) vs [[𓊃]] Z  
 
+s' [[causative]]
+
 𐂑 spice = s+beith 𓉔  
 
 S | sign | meaning  

@@ -51,3 +51,9 @@ Duck ⇔ [dʰǵʰu](https://en.m.wiktionary.org/wiki/ձուկ#Armenian) דָּג
 𓋴𓂋||grab / grasp !?|← گِرِفْتَن grab/grib/гра́бить > cat:catch  
 
 K1 [[𓆛]]	K2 [[𓆜]]	K3 [[𓆝]]	K4 [[𓆞]]	K5 [[𓆟]]	K6 [[𓆠]]	K7 [[𓆡]]	K8 [[𓆢]]  
+
+
+
+bunt  barsch bartsch
+punite > vincer vnike phoniter fnisher fisher
+libyen= Le Byen (Fish) <> Lebanon 

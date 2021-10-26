@@ -13,12 +13,17 @@ Taurᵘˢ Pan-Eurasian wanderword and mega root (Stier Torrero Minotaur, ...)
 
 Interestingly but unsurprisingly, Egyptian has the longest roots:  
 
-𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > tavr > Taur > 𒋗𒌑𒊒 šūru  
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > tavr > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > ta phallus > al phallus > alpu bull बैल bail віл  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > team-pair  
 𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  Tapaïn > boyinturuq boyunduruk  
 
 𓋴 𓌳 𓃒 | wild bull | Stier [[𓂹]]  
+
+𓁹 𓂋 𓅱 𓏛 𓏥 | cattle-tax | Steuer < Stier/stier/stare! 𓁹  skattur > cattle !
+𓁹 𓂋 𓅱 𓏛 𓏥 | cattle-tax | հարկ hark <  տուրք turkʿ Taur.que > tax टैक्स ṭaiks  តាក់ tak
+
+
 𓈘 𓈇 𓃒 𓏥 | bulls | 𓈘 Tauri  
 𓏏 𓉐 𓃒 𓏥 | stalled cattle | Taur ⋍ Tor [[𓉐]]  
 𓇬 𓈋 𓃒 𓏥 | short-horned cattle | centaur?  
@@ -49,6 +54,7 @@ Unusual consistent reading 𓌻 AmaTa ?
 
 
 𓐍 𓆼 𓄿 𓅱 𓏏 𓄛 | hide (of animal) | ⇔ der  
+
 
 
 𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  
