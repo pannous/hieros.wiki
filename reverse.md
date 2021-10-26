@@ -46,6 +46,8 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]] 𓇋 𓂋 𓊪 𓏉 | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
 𓋴 𓏌 𓎸 Sirup | Tropfen (Wein) ferment 𓇋 𓂋 𓊪 𓏉  
 
+𓈙 𓊪 𓏏 𓁹 | blindness | слепота slepota@sleep < τυφλός thuphlós 𓈙 𓊪 𓏏 𓁹 [[reverse]]
+
 𓊃 𓊪 𓊗 √separate [[s']][[part]] > portion porzione porção [[reverse]]
 
 كيس‎ kīs 𓎡 Taschen | šanṭa شَنْطَة‎  çantë  

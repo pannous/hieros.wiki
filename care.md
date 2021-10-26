@@ -22,4 +22,7 @@ miscēre = mix, e.g. [miscegenation](https://en.wiktionary.org/wiki/miscegenatio
 
 𓈖 𓉔 𓊪 𓀁||care (for)| ⇔ nah,next,near  
 
+
+ कृपा kṛpā caring cared chird [[child]] kind 𐍃𐌴𐌻𐍃 sēls s'carino ?
+
 Japanese: 気にする (ja) (ki ni suru), 気にかける (ki ni kakeru) care

@@ -69,3 +69,4 @@ VOICE   ձայն    δɑjn    "sayin ⇔ տոն     tɔn   Ton"
 Ⱄ  Slovo    Slovo    С  /s/   Slovo    Slovo    word/speech  
 
 
+𓈙 𓊪 𓏏 𓆡 𓄣 𓏤 | discontent, anger| spite Spott despite dispute Sprotten 𓆝  
