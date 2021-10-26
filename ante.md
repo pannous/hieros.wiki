@@ -41,6 +41,11 @@ The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akk
 
 𓈖 𓏏 | (genitival adj. fem.) of, belonging to | an-to / ante / ⇔ nach'  
 
+
+Aromanian: nãnti, ninti, nãinti (ante:avante!!before/pro/in/ob/zu/que)
+Tatar: aldı, aldında წინათ c̣inat innanzi
+
+
 𒀭𒉌 an.ni an.I : [[ante]] me  
 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ (ʾānôḵî) and Phoenician 𐤀𐤍𐤊‎ (ʾnk, “I”) / 𐤀𐤍𐤊𐤉‎ (ʾnky, “I”)  
 𒁹𒆪 Ego Ich icke anaku 𒂷𒂊 ĝá-e  

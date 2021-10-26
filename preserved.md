@@ -45,6 +45,8 @@ word | meaning | preserved variants
 𓃀 𓂓 𓇳 𓏭 | tomorrow, morning | •bvokara בֹּקֶר / בוקר‎ bóker bwaker Wecker wake  
 𓊪 𓂧 𓋴 𓏏 𓈒 | pellet | pe…t < projectile!?  
 𓃹 𓈖 𓃀 𓆰 | flower, plant | نَبَات‎ [na](article)bāt ⇔ 𓅘𓎛𓃀𓏏𓆸 bud 𓆹  
+𓈖 𓊪 𓂋 𓇋 𓇡 | grain | نَفَقَ‎ nafaqa! AR++++ => 𐭭𐭠𐭯𐭪‎ nāfag = Nabel 𓂋 PIE+++ 
+𓈖 𓊪 𓅮 𓄿 𓅱 𓏥 𓏲 | umbilical cord | 𐭭𐭠𐭯𐭪‎ nāfag नाभि nā́bhi Nabel𓏲 PIE: h₃nobh-ilos 
 
 
 also see [[wanderwort]]  

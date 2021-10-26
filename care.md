@@ -19,3 +19,5 @@ miscēre = mix, e.g. [miscegenation](https://en.wiktionary.org/wiki/miscegenatio
 [[𓂋]] 𓈖 𓇑 𓇑||caress|cariño carness caress  
 
 𓈖 𓉔 𓊪 𓀁||care (for)| ⇔ nah,next,near  
+
+Japanese: 気にする (ja) (ki ni suru), 気にかける (ki ni kakeru) care

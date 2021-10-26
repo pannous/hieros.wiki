@@ -141,3 +141,5 @@ Because of increased [leeway](leeway) the last categories should be weighted low
 pod(leg)⇔boot⇔foot  
 
 want უნდა	undɑ  
+
+See also persistently [[preserved]] words
