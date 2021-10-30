@@ -26,3 +26,12 @@ RU		|  [[𒊒]] | round
 RU6		|  [[𒂔]] | ruin EDEN  
 RU12		|  [[𒂗]] | Ruler/Rex/Regent  
 IR 		|  [[𒅕]] | arse [[𓂋]]  
+ARA         |  [[𒊭]]    | her < cheir
+ARA3        |  [[𒄯]]    |  ḫar < ḫur HURE < [[𒆳]]𒊩! < [[kur]] 𒄯[[𒃻]][[𒌋𒌋]] 
+ARAD        |  [[𒀴]]    | artist √Arbeit  
+ARAD2       |  [[𒀵]]    | 𒀴
+ARAḪ3       |  [[𒃥]]    |
+ARALIX      |  [[𒌽]]    |
+ARATTA      |  [[𒇶]]    |
+BARA2       |  [[𒁈]]    | •barack [[bu]]regent •body •bag [[baut]]
+

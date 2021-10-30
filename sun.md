@@ -9,22 +9,22 @@ South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭�
 S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad) 🌞 ⇔ 🌕 סַהֲרָא‎ sahărā ([[moon]]) √shine  
 R ⵕ ⵔ Ra 𓇳 日  
 
-[[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ SUN, •saⁿaḫ saʳaḫ identified with Šamaš:  
-𒊓𒄠𒋢𒌝 śa-am-śu-um /śamśum/ Shamash sun  
-𒊓𒄠𒋢𒌝 Šamaš 𒀭𒌓 𐤔𐤌𐤔 šmš ܫܡܫܐ‎ šemša שֶׁמֶשׁ‎ šemeš شمس‎ šams 𐣴𐣬𐣴 š'meš  
-
-𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | asman @ Persia! / shamanurz ++  
-
 [𓇳](𓇳)𒀭𒅆𒄿𒌑𒄿𒉌 Šiu̯ini = Shivini, Urartu Sun God  
 [𓇳](𓇳)Šimige, the Hurrian Sun God  
 [𓇳](𓇳)Sandra  
-[𓇳](𓇳)Xander > Indra  
+[𓇳](𓇳)Xander > [Indra](ntr) [[𓊹]]
 [𓇳](𓇳)𓁛	Sahara  
 [𓇳](𓇳)𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš QED  
 [𓇳](𓇳) Sarah [[𒊓]][[𒄴]] [sa-aḫ](https://en.wiktionary.org/wiki/%F0%92%8A%93%F0%92%84%B4#Kassite)  
 [𓇳](𓇳) SoRa < серло serlo > solar > Sol year  
 [𓇳](𓇳) RaSul Rays ruz (days) ray ri 日  
 [[𒀭]][[𒊹]] [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) austral astra star vs [Nippur](https://en.wikipedia.org/wiki/Nippur)  
+
+[[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ SUN, •saⁿaḫ saʳaḫ identified with Šamaš:  
+𒊓𒄠𒋢𒌝 śa-am-śu-um /śamśum/ Shamash sun  
+𒊓𒄠𒋢𒌝 Šamaš 𒀭𒌓 𐤔𐤌𐤔 šmš ܫܡܫܐ‎ šemša שֶׁמֶשׁ‎ šemeš شمس‎ šams 𐣴𐣬𐣴 š'meš  
+
+𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | asman @ Persia! / shamanurz ++  
 
 sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]  
 
@@ -53,6 +53,14 @@ MORNING ашара   ɑʂɑrɑ
 𓇳 sara ⇔ 0 [[zero]] : 星期日 xīngqīrì day 0 ([[ring]])  
 
 YELLOW  դեղին   dɛɣin   dejaune 🌞  
+
+𐍃𐌰𐌲𐌲𐍅𐍃 songs 唱 chàng  
+𐍃𐌹𐌲𐌲𐍅𐌰𐌽 [[sing]] 唱歌 chànggē  
+choire saýra söyle 🌣 Solo Hel-Sänger Helsinki  
+
+[[𓇗]] šmḫ 𐎌𐎎𐎃 /šamiḫa/  rejoice שָׂמַח‎ (śāmaḥ) 
+[[𓇔]] Sur Süden Sudan south Sand Summer Sumer   
+[[𓇓]]
 
 
 [[𒌓]] UD white / day  

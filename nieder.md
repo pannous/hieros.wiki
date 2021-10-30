@@ -17,3 +17,5 @@
 𓈖 𓇋 𓇋 | throw down (an enemy) | √nieder
 
 𓊃 𓈖 𓌰 𓄿 | be sad | sunk? ⚫ se'negro [[causative]] s'[[nieder]]
+
+𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | [𓂧](ge)neig' <> √[[nieder]]

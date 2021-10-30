@@ -1,20 +1,18 @@
-WOLF  
+𓃧 WOLF  < börü <> perro 𓃡
 
 ديب‎ m (dīb) Dieb ⇔ Räuber = fox  
-דאבא‎ c (de’vā’) devil?  
-זְאֵב‎ (he) m (z'év)  
-… ?  
+דאבא‎ c (de’vā’) devil?  < זְאֵב‎  (z'év) <> Schäfer?
 
 וואָלף‎ m (volf) wuf wuff  
 úlfur Icelandic  
 vulghar = wolfer  
-varg ⇔  
+varg ⇔ [[𒌑]][[𒂠]][[𒊏]] ugira (dog!)
 Ingush: борз (borz)  
 भेड़िया (hi) bheṛiyā  
 Karachay-Balkar: бёрю (börü)  
 Khakas: пӱӱр (püür)  
-Punjabi: ਬਘਿਆੜ (pa) (baghiāṛ) ⇔ бага (bāgā) = FOX  
-воўк (be) m (voŭk) ⇔ FOX  
+Punjabi: ਬਘਿਆੜ (pa) (baghiāṛ) ⇔ бага (bāgā) = [[FOX]]  
+воўк (be) m (voŭk) ⇔ [[FOX]]  
 vilkas Welke (dog)  
 ورگ‎ (vërg) ^^  
 वृक (hi) m (vŕk)  

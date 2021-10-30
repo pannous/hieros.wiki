@@ -8,3 +8,4 @@ Turkish: var (tr)
 Norwegian: vera (nn), vere (nn)  
 Ladin: vester [[IST]]  
 
+𓋴 𓈖 𓃀 𓏜 sane.bar <> wunderbar *-bēriz -bearing faire <> -able, -ible

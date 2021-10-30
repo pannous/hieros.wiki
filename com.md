@@ -122,3 +122,5 @@ syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundra
 𓎡 𓊃 𓎡 𓊃 𓀤 | dance | czczm [[duplication]] zusammen dancing [[con]]  
 
 𓋬 𓂧 𓏛 𓀀 𓁐 𓏥 | crowd | many! / ⇔ manus  
+
+𓍿𓊃𓅓[[𓃡]] czm chien <> compagnon?

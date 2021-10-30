@@ -13,3 +13,5 @@ The proto-Indo-Europeans, i.e. the Yamnaya people and the related cultures, seem
 
 Contradiction:  
 By the middle bronze age 2600BC individuals from the northern Aegean were considerably different: they shared half of their DNA with the Caspian Steppe  
+
+Caucasian Hunter-Gatherer (CHG) carried 36% [[ANE]]-derived admixture, while the rest of their ancestry is derived from the Dzudzuana cave individual dated ~26 kya, which lacked ANE-admixture.

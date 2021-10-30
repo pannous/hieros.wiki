@@ -2,7 +2,7 @@
 𓋴 𓈖 𓃀 𓏜 šumbrači шумбрачи [[sans]]Bruch sym.bri’út בְּרִיאוּת‎  
 𓋴 𓈖 𓃀 𓏜 health	sanfte sanimbty sanity 身体 shēntǐ sanità salute:  
 𓋴 𓈖 𓃀 𓏜 seelig (wegen leg) saalık sağlıq  
-
+𓋴 𓈖 𓃀 𓏜 sane.bar <> wunderbar *-bēriz -bearing faire <> -able, -ible
 
 𓋴 𓅱 𓍑 𓄿 𓏜 make healthy, keep safe, calm (fear)  
 

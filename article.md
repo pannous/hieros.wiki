@@ -10,6 +10,8 @@ Explicit articles in the egyptian language are a late invention and are represen
 𓊪 𓅮 𓄿 |  'past tense' marker | whoair ➙ WERE! EN++ /  
 𓊪 𓅮 𓄿 |  'past tense' marker | poδer past passée ++ FR/EN/2 ?? ← / qua?  
 ⲡ , pi  definite article m.; theas vocative = o  
+[[π]] pi <> the ( article <> 𓃀𓍢𓇩 bu being )
+
 
 𓏶 𓅓 | who is in, which is in | quam>whom ⇔ [[com]] …  
 𓏶 | who is in, which is in | qui,que,qun@Hindi!  …  

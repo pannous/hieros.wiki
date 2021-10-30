@@ -29,3 +29,6 @@ bind
 
 𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     weavers, servants, underlings  
 𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     gérdios γέρδιος “chorder” weavers @ [[guard]]  
+
+𒉿𒊏𒀀𒉌    (wa-ra-a-ni)    v.r.ä.n b.r.ä.n' < πῦρ… burn < pyro Proto-Indo-European *wer-: vàrît  wārús վառեմ • (vaṙem)
+𒉿𒀀[[𒋻]] (wa-a-tar)  water  Luwian: 𒉿𒀀𒅈𒊭 (wārsa)  ⇔ AP,OB = Water! ⇔ WARD [[guard]] !!  

@@ -8,3 +8,4 @@ German -n suffix corresponds to Gothic -m
 [𓏠](𓏠) gammon Amun number min Menge  
 [𓈖](𓈖) memn nem meander  
 
+mn consonant cluster or as [one phoneme](https://www.reddit.com/r/linguistics/comments/q97jq2/phonetic_mn/)

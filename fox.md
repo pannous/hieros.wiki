@@ -1,4 +1,4 @@
-FOX ⇔ Wolf, jackal, lion/Löwe, Räuber rw ...  
+FOX ⇔ voŭk : [[Wolf]] , [[jackal]] , [[lion]] /Löwe, Räuber rw ...  
 
 [[𒈜]] LUPo  
 
@@ -6,11 +6,13 @@ FOX ⇔ Wolf, jackal, lion/Löwe, Räuber rw ...
 
 狐狸 fù-lì wolf  աղվես [w]ałves  
 狐狸 fù-lì foxl  
-狐狸 húlí ⇔ hound ?  
+狐狸 húlí ⇔ [[hound]] ?  
 
-vulpeya wolf  
+[[𒌑]][[𒂠]][[𒊏]] ugira (dog) ⇔ varg [[wolf]] ورگ‎ (vërg)  वृक (hi) m (vŕk)  верьгиз (verʹgiz)  воўк (voŭk) ⇔ [[fox]]  
+
+vulpeya wolf <> Welpe 
 Aromanian: vulpi  
-Prussian de lape the lupus  
+Prussian de lape the lupus •[[bu]]lupus  
 
 تعلب taʿlab Prussian lape lupus  
 תעלא taʿlā (fox)tail  
@@ -37,13 +39,15 @@ Sami: rieban
 Köter cotal cocal coḳal:  
 Bats: ცოკალ (coḳal) jackal  
 vos jakkals  
-Fox FOXA Fuchs  
+Fox FOXA Fuchs fuchsig   
 Adyghe: баджэ (bāǯ̍ă)  
 Abaza: бага (bāgā)  
+Punjabi: ਬਘਿਆੜ (baghiāṛ) [[wolf]] 
+[[wolf]] воўк (voŭk) ⇔ FOX
 
-Norman: r'nard m (Jersey) ronald?  
+Norman: r'nard m (Jersey) ronald? <>  Ragnarök ?
 
-лисица f lisica ? listig?  
+лисица f lisica ? listig? <> schlau sly  
 Belarusian: ліса́ f (lisá), ліс m (lis)  
 лиғс (liǧs) Luchs = wolf :  
 Greek: λύκος (el) m (lýkos) light  
@@ -52,6 +56,11 @@ Gilaki: ورگ‎ (varg) … :
 Hungarian: farkas (hu) fox⋍wolf⋍  
 Latgalian: vylks fox⋍wolf⋍  
 Greek: λύκος (el) m (lýkos) light ⇔ lupos  
+
+[[𒌨]][[𒌆]] TÚG ⋍ dog 𓃡 <> 犬 ~ 大 da.ge ~ 太 tülgü tilkü тӱлгӱ [[𓃥]] <> Tücke tricky Turk?  
+[[𒌨]] ḪUL <> Töle ತೋಳ tōḷa تعلب taʿlab תעלא taʿlā <> (fox)[[tail]] / Tier? 太 ~ 大 ~ 犬  
+
+tilkü [[𓃥]] tollkühn Tollwut <> chāng 猖 kuáng 狂 krank(mad)
 
 Abenaki: ôkwses, wôkwses  
 Arapaho: wox = Bär ⋍ Fox  

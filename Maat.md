@@ -1,5 +1,7 @@
 C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] truce  
 
+[[𒈦]]𒈦 mašmaššu (magician) <> [[math]] [[magic]] [[charm]]
+
 𓁦 מְצִיאוּת‎ metzi'út ma[[seid]] 𓋬 ⇔ Dasein (reality)  
 𓁦 מְצִיאוּת‎ metzi'út ממשות‎ mamashút mathematics  
 

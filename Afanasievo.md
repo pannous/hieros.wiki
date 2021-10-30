@@ -32,3 +32,11 @@ Europe and China; and through extension: contributed to the formation of the chi
 By 200BC, the Tarim Basin / XinJiang 新疆 populations where still mostly R1b/Q1a, indicating that they were remnants of the first wave, instead of the [[Oxus]] civilization “BMAC” which peaked 2400-1900 BC but had a different genetic setup:  
 E1b1a 1/18, E1b1b 1/18, G 2/18, J* 2/18, J1 1/18, J2 4/18, L 2/18, R* 1/18, R1b 1/18, R2 2/18, and T 1/18.  
 
+Tarim Mummies surprisingly [found](https://www.science.org/content/article/western-china-s-mysterious-mummies-were-local-descendants-ice-age-ancestors) to be Holocene ANE relics with (near) zero influx of [BMAC](Oxus) or [[Afanasievo]] ancestry!
+
+On the other hand Afanasievo contributed 70-90% to neighboring [Dzungaria](https://en.wikipedia.org/wiki/Junggar_Basin) EBA1 populations.
+
+准噶尔盆地
+![](https://upload.wikimedia.org/wikipedia/commons/1/1f/Dzungaria.png)
+
+Since the Afanasievo cultural is found lake Baikal, its easy to postulate another PIE culture in Kyrgyzstan.

@@ -9,6 +9,7 @@ vostok : west
 [[ante]] :[[anti]]  
 deed : misdeed 𓊃 𓊪 𓊗 (?)
 𓂭 𓂝 wrong, cursed  : 𓂝 𓈎 𓄿 𓂭 𓂭 accurate, correct !
+[[𓃡]] growl / 𓐍𓂋[[𓊤]] [[cry]] <> [[𓎼]]𓂋𓀁 Gris=Gram 
 
 dys ↔ : sys →←  [[𓊃]]𓈙 disk / Schüssel
 

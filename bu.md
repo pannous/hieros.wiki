@@ -1,6 +1,6 @@
 [abstract](abstract) [𓃀𓍢](𓃀𓍢)𓇩 [bu](bu)ch to turn adjectives into verbs [nouns](Nouns)  
 
-𓃀𓍢 **being-** -पनि / भाव (bhāva)  
+𓃀𓍢𓇩 **being-** -पनि / भाव (bhāva)  
 
 𓃀𓍢 as [[article]] developed into coptic π pi ⇔ pthe ⇔ bder  
 
@@ -21,3 +21,5 @@ naked>nude⋍𓇉𓄿<nauth/nord=𓇉 vs Neger?
 ⇔ [[𒁴]] -tim ⋍ [[𒌈]] -tum abstract noun suffix (Reichtum, freedom…) ⇔ -[[tion]] -[[ty]] -[[de]]  
 
 𓋭 𓊃 𓏛||used as a prefix to form abstracts|  sys-  
+
+•[[bu]]lupus  > [[wolf]] / de lape تعلب taʿlab תעלא taʿlā ([[fox]])[[tail]]  

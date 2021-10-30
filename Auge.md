@@ -1,6 +1,17 @@
 # Auge  
 
 [[𒅆]] IGI  
-[[𓁹]] meyg  
-[[𓁿]] raye  
-[[𓂀]]  
+[[𓁹]] meyg / meyr  
+[[𓁿]] raye / rain <> [[cry]] 
+[[𓂀]] HORUS_EYE
+[[𒉺]] ugula : overseer’s     𒇽𒉺 (LU₂.UGULA)
+[[𒉺]][[𒈝]] UGULA-lum : overseer’s     
+[[𒉿]][[𒀝]][[𒈝]] wa-ak-lum Wache !
+
+    
+
+
+𓀺 𓐍 𓏏 𓏛 𓏥 [[guard]] augur™ overseer
+
+𓅓 𓂋 𓆼 Meyer overseer (of herds, [[cattle]], [[taur]], 1000 aleph [𓃾](𓃾) α alpha alp-vieh )
+

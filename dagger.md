@@ -23,6 +23,7 @@ Also according to ancient traditions, knife was an ethnonym for Saxons Massagete
 [𓇮](𓇮) dorn / thorn  
 [𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
 [[刂]] [dāo](dagger)  
+[[大]] [dàgr](dagger) <> [[dog]] /der 𓄛 
 
 𐀅  
 
