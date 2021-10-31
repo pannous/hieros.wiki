@@ -43,3 +43,5 @@ if a native community has no preference for competing words than foreign communi
 A very useful contribution is the collection of corpora:  
 corpus of linear A https://sigla.phis.me/#doc:HT%2012  
 demotic  
+
+Agade good kyau.de kyau.ma mai kyau make [[eu]]

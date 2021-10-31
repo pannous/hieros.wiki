@@ -1,5 +1,6 @@
 𓊃𓅨𓂋𓏊 ажəра  ɑ-ʐərɑ (ver)zehren  
-𓋴[[𓅨]]𓂋 slurp s-r-p [[sirup]] > soup  
+𓋴[[𓅨]]𓂋 slurp s-r-p [[sirup]] > soup > sip > suw > su @ Berber 
+𓋴[[𓅨]]𓂋 sha @ Hausa < Schar 𓅨  
 𓋴𓅨𓂋 სმა smaʳ soma?  
 𓋴𓅨𓂋 aqvr 𒅘 = 𒀀+𒅗 A+KA  
 𓋴𓂋𓅓𓏏𓈓 სვამს svɑms  [[drink]]  •swarmed 𓊃𓅨𓂋𓏊 swear ⇔ thermat?  

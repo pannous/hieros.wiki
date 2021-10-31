@@ -14,6 +14,7 @@ Wanderwort
 
 𓈖 𓈖 𓏏 𓏏 | because | nun-da that nan-de/de-nan denn nam.ty ńâ:n  <> nämlich < nam 𓈖 𓈖 ++++?
 
+𓏏 𓅱 ɗaya@[[Hausa]] ([[the]]) one [[1]] 
 
 𓏏 𓅱 | (dependent prn.) you, your | tu
 𓏏 𓅱 | (demon.) this, that | tun, den, dem, denn

@@ -1,6 +1,10 @@
 [[𒈣]] MArine  
 [[𒈬]] MU, moi, me  
 
+ma.[[ge]] [[make]] 𓅓[[𓁹]]
+
+mai- Hausa adjective prefix:  mai dauɗa = dirty   
+
 ma  acted as a [[reverse]] reading direction marker in a world confused by left to right / right to left readings:  
 𒋢 [[kuš]] կաշ kaši cushion [[reverse]] [[ma]]:  
 𒋢 mašku[n] 𓄟𓂓𓄛 skin մաշկ mašk مَسْك‎ mask 𐎶𐏁𐎣𐎠 mussuck [[µ]].Sack  
@@ -28,9 +32,7 @@ may-I = Frage partikel [𓅓](𓅓) «[ma](ma)?» 吗 ⇔ mama 妈 mā [𓅐](�
 
 ma (being) => mätön -ma-ton dont-be! ≠ment  (kärsiä.‎mätön) un¬gedultig  
 
-<<<<<<< HEAD  
 𓈙 𓈙 𓀁 | mix, mingle with, confuse (message, words) | sys… sym… µsch : mischen  
-=======  
 
 The standard explanation for these ma bound-articles is 'an' '-ing' '-one' '-ness' or '[[make]]'  
 
@@ -83,4 +85,8 @@ As prefix
 μακαρίζ care/glad => blessed  
 μαθητεύ tutor? => make disciples  
 
->>>>>>> f71fa19861754ba6475b8df0171cc5f279bd1351  
+
+𓌴 [[ma]] make?
+
+𓁹 [[ma]].iri > •µvoyr [[𓌵]]  
+𓁹 ma.occur [[𓌴]]𓁹𓄿 

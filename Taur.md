@@ -1,5 +1,7 @@
 # Taurᵘˢ  
 
+𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]] [[𒄞]] gudeal үгеҙ ügeð  
+
 Taur:  
 Proto-Indo-European *táwros “bull, ox”  
 Proto-Semitic *ṯawr > 𐎘𐎗 ṯr 𐩻𐩥𐩧 ṯwr תורא‎ tawrā ثَوْر‎ ṯawr ሶር sor  שׁוֹר‎ šor 𒋗𒌑𒊒 šūrum  𒄞[[𒌉]] GU4.TUR šu-lum تاول‎ tāvel ثور‎ ṯōr  
@@ -10,6 +12,8 @@ Taurᵘˢ Pan-Eurasian wanderword and mega root (Stier Torrero Minotaur, ...)
 𓈋 dual [[𓏏]]𓏏 dvał duo dos 2 多 🌙 dale Tal valley  
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]] [[𒄞]] gudeal үгеҙ ügeð  
 𓏏 [[Teil]] 𐌲𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽 geteilt [[Çatalhöyük]] çatal "fork" [[cut]]  
+
+[[𓇼]] tauraro stern <> Stier taur 𓃾
 
 Interestingly but unsurprisingly, Egyptian has the longest roots:  
 

@@ -1,5 +1,5 @@
-𓌢𓈖𓂉 smell/sense  
-𓋴 𓋴 𓂉 breathe, smell|sense  
+𓌢𓈖𓂉 smell/sense  sansana @ Hausa
+𓋴 𓋴 𓂉 breathe, smell|sense @ nose
 
 𓋴 𓅓 𓄔 sema hear/sense  
 [[𒅆]][[𒈨]][[𒂊]] šimee [[sense]]/[[hear]]  

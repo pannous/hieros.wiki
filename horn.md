@@ -3,6 +3,8 @@
 𓎛𓆰𓈖𓄏 قرن‎ ʾarn < horn < corn (capricorn, triceratops…) 𒋛 •sérn < 𒋛 قَرْن‎ qarn •kernt > ቀንድ ḳänd > قرن‎ garn  
 𓎛𓆱𓈖𓏌𓏏 horn…  
 
+horn <> [[bone]] : 
+𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость** > עצם etzem Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁‎ 𒄩𒀀𒀸𒊭 ḫāssa …
 
 horn < korn κέρας ⇔ corner [[𓊋]] is a very strong PIE root,  
 probably with old Semitic linkage [[cover]]n  

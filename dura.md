@@ -6,6 +6,8 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 
 𓎛 𓁷 𓂋 𓈐 | distant | दूर dūr дур dur دور‎ dūr  
 
+[[𓃡]] dogo @ Hausa <> 𓎝 𓎛 𓏜 [[dura]] ([[long]])
+
 
 [𓉔](𓉔)𓂋𓅱𓇳𓏤 ⇔ [dura](dura)tion[𓄲](𓄲) dawn 𓇼𓄿𓅱𓇳  
 [[𓉐]] dura door: dwell  

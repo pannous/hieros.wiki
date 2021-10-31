@@ -1,4 +1,4 @@
-See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 𓄿  
+True duplication via [[𓏮]]  ([[𓅱]]𓏮 how  yaya@[[Hausa]])
 
 It appears that the duplication of letters served to indicate full/prolongued/special pronunciation:  
 
@@ -32,3 +32,4 @@ QED
 
 𒀀𒀀𒋻 µWater [[𓈗]]  [[doubling]]  
 
+See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 𓄿  

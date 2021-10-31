@@ -2,7 +2,9 @@
 
 𓃀𓍢𓇩 **being-** -पनि / भाव (bhāva)  
 
-𓃀𓍢 as [[article]] developed into coptic π pi ⇔ pthe ⇔ bder  
+𓃀𓍢 as [[article]] developed into coptic :
+
+π pi ⇔ p[[the]] ⇔ bder  [[pi]]noqio [[𓂊]]
 
 pro- greek prefix  
 per- latin prefix  

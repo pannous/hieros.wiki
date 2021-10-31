@@ -14,6 +14,9 @@ Geber ࠂࠁࠓࠀ‎ gabra גֶּבֶר‎ géver gŵr(Welsh) > wir/vir
 [[Human]] [[race]]  
 
 𓀀 mard muerto 𓅓 𓏏 𓀐 mortal 𓏱 die 𒁁 teuton þeudō pseudo bad [[𒁁]]  
+ɗan Adam mutum = man (adult male) @ Hausa 𓏱 muare > male
+
+𓀀 argaz   > aryaz@Tarifit
 
 𒊩𒈗𒀸 MUNUS... Minne queen  
 

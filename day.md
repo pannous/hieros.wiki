@@ -15,7 +15,7 @@ di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹
 [[𒌋𒌋𒌋]] Three weeks of [[ten]] days  = month  
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 Sundra Sahvra 日 ri ruz रोज़ roz रोज roj rays [[𓇶]] @ [[saRah]]  rana ⇔ run [[Rad]]  
 
-[[𒌓]] UTU ⋍ [[𐎏]] DHALta Δ D 𐤃 𓏏𓂧 D δ  
+[[𒌓]] UTU ⋍ [[𐎏]] DHALta Δ D 𐤃 𓏏𓂧 D δ ≠ iḍ (night)
 [[𒌓]] UTU ⋍ [[𐎏]] DHA ضَوْء‎ ḍawʾ day-[[light]]  
 
 

@@ -1,5 +1,7 @@
 [𓄲](𓄲)  
 
+𓇳 rad² > radiate 𓇶  da’ira [[turn]] round  
+
 𒁹 dash turned 
 𒀹 DIŠ [tenû](tenu) 𒀺  
 

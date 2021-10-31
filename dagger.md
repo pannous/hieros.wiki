@@ -12,6 +12,8 @@ Also according to ancient traditions, knife was an ethnonym for Saxons Massagete
 
 刂戈  dao.gē dagger Dolch 大个 da.gèr Ger : [[spear]] halberd             成,式,弐,戦,個, 固 OC *kaːs  kˤa[r]-s  
 
+long = dogo @[[Hausa]] 大 dàge 犬 [[𓃡]]  
+
 [[𒄉]] 𒄈 GIR2, GIŠ, GÍR [198x] = knife, dagger, razor, sword | UL4.GAL = sword  
 
 [[Gwer]] guard wehr 我  wo3 WE/WIR  

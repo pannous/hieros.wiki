@@ -1,6 +1,6 @@
 [𓇅](𓇅)  
 
-𓎡 𓄿 𓅱|carun|GREEN/GRÜN|kore κρῑ́νω 𒊬kiri 𒊬šar/sharun [[𒅊]]  
+𓎡 𓄿 𓅱|carun|GREEN/GRÜN|kore@Hausa κρῑ́νω 𒊬kiri 𒊬šar/sharun [[𒅊]]  
 𓂋 𓈖 𓊪 𓇋 𓇋 𓏏||herbs, vegetables|green-phyto! < corn-pit  
 𓇆||(adj.) green|shreen [[shar]]a sharon... [[yellow]]  
 𓋴 𓋴 𓂋 𓂧 𓇝||© plant (garden)|garden ss:gg [[duplication]] 𒊬šar  

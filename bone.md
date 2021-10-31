@@ -5,10 +5,11 @@
 
 bone 뼈 ǂàã ba.one pa.on bone 骨 ほね hone  
 
-**Кость** > עצם etzem Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁‎ 𒄩𒀀𒀸𒊭 ḫāssa  
-**ⲕⲁⲥ** = Кость ⇔ Csont ⇔ süňk?  
+𓈎 𓋴 𓌟 qrs™ **Кость** > עצם etzem Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁‎ 𒄩𒀀𒀸𒊭 ḫāssa  
+𓈎 𓋴 𓌟 **ⲕⲁⲥ** = Кость ⇔ Csont ⇔ süňk?  
 Кость > ghost, ghoul 鬼 guī Geist gé 骼 骷 skeleton skull loú:髅  
 Кость > 骨 gǔ @ gou = dog  
+Кость > ƙashi @ Hausa  
 Кость > Kost = Speise …  
 Кость ⇔ corpse ⲕⲱⲥ , ⲕⲉⲥ- , ⲕⲟⲥ⳼ , ⲕⲏⲥ  prepare corpse for burial  
 Кость > cursed 𓈎 𓋴 𓌟 𓈖 𓏏 𓅪  𓏥 trouble  
@@ -18,6 +19,11 @@ bone 뼈 ǂàã ba.one pa.on bone 骨 ほね hone
 Кость > cursed burial 𓊭 𓂝 𓊃 𓏏 ⇔ Host + Gast 𐌿𐍃𐍆𐌹𐌻𐌷  
 Кость > cushion 𓋴[[𓊭]] cuishon  
 Кость > crossed / curved 𓎡 𓋴 𓎡 𓋴 𓀁 (bent⇔bones)  
+
+𓈎 𓋴 𓌟||BONE|Кость > iɣes ixṣ
+𓈎 𓋴 𓌟||BONE|qurs ⇔ keros = horn! quras⇨kaulas@Prus  
+𓈎 𓋴 𓌟||BONE|qurs ⋍ corpus/carbone 𓎛𓂝𓄻𓏥 körper! 𓐍𓊪𓂋𓅱𓏛𓏥 𓆣  > √grave √curve √bent Bein! 𓂿 𓃀 𓃁  
+
 
 [[𓄺]] 𓂋 𓀭||(divinity) Osiris| ⇔ [Osteo](bone)r  
 [[𓄺]] 𓂋 𓀭||(divinity) Osiris| Quasiris Кость  
@@ -30,8 +36,6 @@ bone 뼈 ǂàã ba.one pa.on bone 骨 ほね hone
 𓌟 𓏤||bone| bi-2-bein-2-bone ⇨ pain QED  
 𓌟 𓈖 𓅪||painful, painfully, irksome, troubled, difficult, dangerous, wretched|  
 𓌞 𓏏 𓅱 𓏥||(collective n.) following, suite| abide?  
-𓈎 𓋴 𓌟||BONE|qurs ⇔ keros = horn! quras⇨kaulas@Prus  
-𓈎 𓋴 𓌟||BONE|qurs ⋍ corpus/carbone 𓎛𓂝𓄻𓏥 körper! 𓐍𓊪𓂋𓅱𓏛𓏥 𓆣  > √grave √curve √bent Bein! 𓂿 𓃀 𓃁  
 𓈎 𓊃 𓈖 𓌟||pain, troubling (by foes)|curse ⇔ kratzen / kitzeln?  
 𓄿 𓅓 𓂝 𓏏 𓂝||ramus (of jaw), fork (of bone), hinged bone|  
 𓂝 𓃀 𓂝 𓃀 𓇋 𓇋 𓏏||region of collar-bone|Obobit  

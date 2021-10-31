@@ -5,3 +5,5 @@ DOING 当 dang1/dang4
 In Akkadian causative or intensive forms are also formed with the doubled D-stem and Š-stem.demotic  
 
 𓂝𓏙 𓂞 გა [[DO]] (Tat)  
+
+yi = to do @ Hausa

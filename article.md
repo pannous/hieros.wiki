@@ -3,6 +3,15 @@ Explicit articles in the egyptian language are a late invention and are represen
 𓇑 [[nam]] nämlicher 那  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
 𓏏 𓄿 the, this (demon. and def. art.) ⇔ [[that]]  
+𓏏 𓅱 ɗaya@[[Hausa]] ([[the]]) one [[1]] 
+
+𓊪𓅱/𓏏𓅱 wihin, tihin @ Berber
+𓊪𓅱/𓏏𓅱 way, tai (this)
+𓊪𓅱/𓏏𓅱 win, tin (that)
+𓊪𓅱/𓏏𓅱 wan, tan 
+𓅱 ayin [[one]]
+
+
 [[𓅮]] of [[who]] which  
 𓃀𓍢𓇩 [[bu]] what wer 𓃀𓍢 being- -पनि / भाव bhāva  
 𓊪 𓅮 𓄿 | (demon. and def. art.) this, the | whoδer : wessen welcher / what was der the  
@@ -10,8 +19,9 @@ Explicit articles in the egyptian language are a late invention and are represen
 𓊪 𓅮 𓄿 |  'past tense' marker | whoair ➙ WERE! EN++ /  
 𓊪 𓅮 𓄿 |  'past tense' marker | poδer past passée ++ FR/EN/2 ?? ← / qua?  
 ⲡ , pi  definite article m.; theas vocative = o  
-[[π]] pi <> the ( article <> 𓃀𓍢𓇩 bu being )
-
+π ⋍ ת < [[π]]ti  bt͡ʃˀɛ port 𓉐 pylon pillar
+[[π]] pi <> the ( article <> 𓃀𓍢𓇩 bu being ) > he > ha ה
+[[π]] pi > pho [[who]] > ha ה
 
 𓏶 𓅓 | who is in, which is in | quam>whom ⇔ [[com]] …  
 𓏶 | who is in, which is in | qui,que,qun@Hindi!  …  
@@ -20,9 +30,12 @@ Explicit articles in the egyptian language are a late invention and are represen
 [[bu]]ram бара́н barán भेड़ा bheṛā ([[amBi]]-valent) :  
 [[ma]]ram marrà maran मेंढ़ा mẽṛhā (ram [[reverse]] )  
 
-[[𓍋]] article h[[ה]] < el < hel del al ar < der  
+[[𓍋]] article ha h[[ה]] < el < hel del al ar < der  
 𓍋𓃀𓀁 hope  ἐλπίζω elpízō     امیدوار بودن‎ omidvâr budan  
 
+𓏏 𓅱 / 𓏏 𓄿 der / THE :
+𓈖 𓄓 𓋴 𓄻 [[the]]onge = tongue :
+𓊃 𓈖 𓎡 𓄓 Zunge (tongue) 𐍄𐌿𐌲𐌲𐍉
 
 
 ϩⲁⲛ-        pl. art. some.  
@@ -43,3 +56,4 @@ Many words in [PIE](PIE) and Semitic are suffixed and prefixed with [[ma]] (suff
 
 The ubiquitous suffix [[𓏮]] is represented in arabic ال Il corresponds to **an** article  
 The ubiquitous suffix [[𓏮]] is represented in sumeric [[min]] [[men]]  
+

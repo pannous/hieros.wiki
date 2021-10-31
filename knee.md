@@ -1,6 +1,5 @@
 Three of the I18N roots for 'knee' are attested in cuneiform:  
-
-[[𒄭]] GAL гола gola ⲕⲁⲗ ⲕⲉⲗⲓ keli **knee** “Kehle” kuli koleno •HEL ḪI כָּרַע‎ kara •karo 𒄭  
+[[𒄭]] GAL гола gola ⲕⲁⲗ ⲕⲉⲗⲓ keli **knee** “Kehle” kuli koleno •HEL ḪI כָּרַע‎ kara •karo 𒄭 gwiwa @ Hausa <> [[gon]]  
 [[𒄭]] DÙG (good) घुट ghuṭa 𓅮𓄿𓂧𓁺 ngjut 𓌳𓋴𓏏𓂾 knee-cap (top)  
 [[𒄭]] DUB top 👌 ṭābu 𐩷𐩺𐩨‎ ṭyb טוֹב‎ ṭōḇ **top** [[𐎉]][[𐎁]] ṭb très bien (gut)  
 [[𒄭]] DUB topïq тубыҡ tubïq knee QED  

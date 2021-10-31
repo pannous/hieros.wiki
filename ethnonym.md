@@ -3,6 +3,7 @@ Possible ethnonyms of [PIE](PIE) pioneer kinship/nations (already devided at thi
 See [[name]]s  
 
 𓀘 Heros Hieros < [[Gero]]… :  
+𓀀 argaz  > aryaz@Tarifit (man) amdan [[Adam]] afgan  
 𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian [[GER]][[MAN]]  
 𓀘 Aryan (blood) արյուն  aɾjun ⇔ jeun արիւն ariwn արեան- arean- @Arterien?  
 𓃭 אַרְיָא‎ [[ma]]ʾaryā Arier ⴰⵢⵔⴰⴷ ayrad առիւծ aṙiwc арыҫлан arïθlan aristocracy  

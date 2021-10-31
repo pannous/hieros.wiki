@@ -1,5 +1,8 @@
 # dark [[𓐍]] Grau ⇔ Kerker  
 
+dark < dreck < [[track]]
+dare = dark night [[𓇰]] @ Hausa <> dusk dawn 
+
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | kikilia!!  
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ⋍ σκοτία darkness ⋍ scοtia ! GR+++  
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ⇔ obscure  

@@ -7,6 +7,9 @@
 𓍲 𓈖 𓆭   δένδρον déndron : tree [[symmetry]]  !  
 𓍲 𓈖 𓆭	tree(n)  *dréwom δροόν droón strong, stramm Stamm  [[dura]]m  
 
+𓋴𓆭 ssəžžāŧ < taddagt ?
+𓋴𓆭 asklu < axlijj ?
+
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  
 𒋫𒀀𒊒 tāru  

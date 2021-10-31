@@ -202,6 +202,7 @@ grēot grit geos:earth! great گت‎ (gat) gede  كَبِير‎ kabīr
 gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγάλος mega मह maha mare malaki  
  ⇨ large larga largus lard lardum laetus (fat) улуг (ulug) vs büyük = big biga=god  
 
+[[𒆳]] kraḍ ŧřaŧa = third [[3]] @ Berber <> kraḍ 𓐍 rad 𓇳  
 [[𒆳]] KUR land, mountain [[𓈉]] [[3]]  
 [[𒉽]] KÚR  𓐍 𓂋 𓀒 | enemy ⇔ [[slave]] ⇔ curse  
 [[𒉽]] KÚRᵒˢ cross <> course [[𒆜]] KASKAL  

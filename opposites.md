@@ -6,6 +6,9 @@ Examples:
 [[guest]] : host  
 balt : black  
 vostok : west  
+drag : trag : tura (push) tear   
+day [[𒌓]] : iḍ (night)   
+zzifi f day vs zzifi m night vs 
 [[ante]] :[[anti]]  
 deed : misdeed 𓊃 𓊪 𓊗 (?)
 𓂭 𓂝 wrong, cursed  : 𓂝 𓈎 𓄿 𓂭 𓂭 accurate, correct !

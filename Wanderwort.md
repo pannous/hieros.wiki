@@ -27,7 +27,6 @@ some prominent examples are:
 
 𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר‎ santér 𒅾 sum چەناگە‎ çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 
-
 𓉐𓂋𓏏𓏯𓌾𓏥 fruit פירות‎ peyrót פְּרִי‎ pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
 
 𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ jord [[Geo]]rd [[Kur]]t court ground (h)[[acre]]  
@@ -78,7 +77,7 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 𒋻 TAR track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh सड़क  *dorga доро́га doróha 道路 どうろ dōro 도로 doro [[road]] reversed  
 
 
-Wanderwords not familiar to the english ear:  
+Wanderwords not directly familiar to the english ear:  
 𓃀 𓎛 𓊃 𓄑 𓃔 | calf | becerro 𐰉𐰆𐰕𐰍𐰆‎ buzaɣu borjú > 𒀫 būru™  
 𓏏 𓍯 𓄿 𓀁 | claim | दावा dāvā® دَعْوَى‎ daʿwā < [[darben]] bedarfen > দাবী dabī դաւի dawi դավա dava @ Turk, ARAB etc  
 𓄿 𓏏 𓆑 | be crowned| թագ tʿag tāg@Parthian 𐫟𐫀𐫡𐫤𐫀𐫃‎ xʾrtʾg /xārtāg/ “crown of thorns” PIE ˢteg- “to cover” (versteck)  
@@ -88,8 +87,8 @@ Wanderwords not familiar to the english ear:
 𓈖 𓏏 𓋔 | Crown | עֲטָרָה‎ ⁿatará ⇔ attire √trag > tāg թագ tʿag taj тәж تاج تاج‎  таж taž  
 𒈱𒋞 MURGU ⇔ मार्ग mārga (road) [[mall]] 马路 mǎlù  
 𒈱𒋞 MURGU MA.EGIR [[𒈱]] 𓌻 𓂋 𓂋 𓏏 𓉕 𓉐 [[ma]]road  
-
-
+𓊃𓈖𓆑𓅱𓂐 δanu ⇔ dyn.astie damn dam=blood@SEM <> Adam [[man]]
+𓊃𓈖𓆑𓅱𓂐 хун xun xuèn 血 цӏий čʼɪɪ̆ jini  хун xwên خون khun 𐭧𐭥𐭭‎ goni <> [[gene]]sis цус 心 KIN ♡
 
 Other wanderworts not attested in Egyptian: ?  
 𓌳𓍿𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  

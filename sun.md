@@ -1,7 +1,8 @@
-[𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4  
+[𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4 rana@ Hausa 
 
-Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
-Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
+𓊃𓅱𓇳 #zw sun 
+𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
+𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
 
 cardinal  
 South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭𒌓 [[mizraim]]  
@@ -10,6 +11,9 @@ S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad) 🌞 ⇔ 🌕 סַהֲרָא‎ sahărā ([[mo
 R ⵕ ⵔ Ra 𓇳 日  
 
 [𓇳](𓇳)𒀭𒅆𒄿𒌑𒄿𒉌 Šiu̯ini = Shivini, Urartu Sun God  
+[𓇳](𓇳) Sun [[gyne]] gün [[gene]]   
+[𓇳](𓇳) Sun gün yini@Hausa Juni?
+[𓇳](𓇳) Sun gün > gān 干 dry
 [𓇳](𓇳)Šimige, the Hurrian Sun God  
 [𓇳](𓇳)Sandra  
 [𓇳](𓇳)Xander > [Indra](ntr) [[𓊹]]
@@ -30,6 +34,7 @@ sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]
 
 მზე mzɛ mizra m.sun  
 амра    ɑmrɑ    Sum.Ra  
+
 
 dry = ցամաք żʰɑmɑkʰ < 𒀭𒌓 summer Šamaš  
 dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴𓏲𓈙𓂋𓇳  ʃr < 𓇶 Sarah 𓈙𓂋𓇳 ʃrɛ⋍dry  
@@ -72,3 +77,5 @@ choire saýra söyle 🌣 Solo Hel-Sänger Helsinki
 𓄿 𓏏 𓄇 | moment, instant, time (in general) | HEUTE hoc-diem  
 𓄿 𓏏 𓇳 𓏤 | moment, instant, time (in general) | à τώρα tora ⇔ today  
 𓄿 𓏏 𓇳 𓏤 | moment, instant, time (in general) | hither? ⇔ [ether](𓇯) 𓇯  
+
+azal:sol solar : day

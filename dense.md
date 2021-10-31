@@ -2,6 +2,9 @@
 𓂧 𓈖 𓋴 𓍖 𓊌 heavy, dense سنگین sangin < [[𓊌]] سنگ‎ (sang, “stone”) ծանր żanɾ vs  
 𓂧 𓈖 𓋴 𓍖 𓊌 dense δασύς деза [[𓎛]][[𓎛]] hairy, hoarse hair 𓁸 ?  
 𓂧 𓈖 𓋴 𓍖 𓊌 •dunged > 𒂂 DUGUD [124x] = heavy, important ⇔ dank [[dunkel]]  
+𓂧 𓈖 𓋴 𓍖 𓊌 zinzer @ Berber <> dank •đinqəř > đqəř schwer
+
+heavy   mai nauyi   <> 𓂧 𓈖𓋴  ma.ce naugi <> Neige nieder
 
 𓅱 𓂧 𓃀 𓄲 𓂻 | WEND++ | fold over, turn back, revert |  
 𓅱 𓂧 𓃀 𓄲 𓂻 | (ab)wend++ | divert (illness) |  

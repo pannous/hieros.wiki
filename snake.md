@@ -1,5 +1,5 @@
 [[𓆓]] [𓆑](𓆑) [[𓆙]] [[𓆚]] [[𓆘]] [[𓋵]]  ϩⲟϥ snoq snake  
-𓎛 𓆑 𓄫 𓅱 𓆙||snake|  
+𓎛 𓆑 𓄫 𓅱 𓆙||snake|  fiɣer Fiecher 
 𓎛 𓆑 𓄿 𓅂||snake|hsnatter  
 𓎛 𓆑 𓄿 𓅂||snake|curve [[KUR]] ⇔ python!  
 𓈎 𓄿 𓃀 𓅱 𓄲 𓏥||coils (of snake)| Kurven ⋍ coils  
@@ -22,6 +22,10 @@
 𓋆 𓏏 𓊖||(locality) Theben|Thuban polar star 2kBC ⇔ α Draconis ثُعْبَان ṯuʿbān 'snake'  
 
 𓆑 v < phyt/phowm <  𐍅𐌰𐌿𐍂𐌼𐍃 wur[mus](mes) > ver  
+
+𒈲 MUŠ < могой mogoi maciji @ Hausa ⇔ [ḥa](ה)naš ‎naḥš nāg njoka 𑜂𑜥 nguu naka neke nākahi noha natter  
+𒈲 MUŠ •[[MARSH]] 𓆙  مار‎ mâr مر‎ mor@PERSIA 𓆙𓆑𓆓 𓆗  <> [[MES]] 𓄟 tree  
+
 𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|𓅓𓅱𓏪  𒈲 MUŠ 𒈳 (а)маҭ 𒈶 MUSH 𒈷 MARSH مار mâr@pers mrwe gewürm meander  
 𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|ウェンペサニ wempesani⇔ python ὄφις амаҭ āmāt  مار‎ már  madu Made Mamba   ⇔zmíja  
 𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|𓅓𓅱𓏪 mogvei могой@Mongol  𐍅𐌰𐌿𐍂𐌼𐍃 (waurms) Wurm ⇔ mrwe (mother)  

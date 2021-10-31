@@ -27,6 +27,9 @@ See [𓈗](𓈗) for egyptian variants
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ יבדל abteil (separate)  
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ rapids, raptures  
 
+𓄞 𓂧 𓄛 fata = (water-)skin @ Hausa
+𓄞 𓂧 𓐏 fat
+
 [h₂ep-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82ep-) < [[𓈖]] 𓊪 𓅯 𓈗 (wet) > naß  
 
     water, body of water  

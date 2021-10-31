@@ -21,3 +21,5 @@ mozhe eye lash
 ettefaq incident wtfaq ;)  
 mive malve  
 hamkelāsi com-class mate  
+
+≠ persistent: [[preserved]]

@@ -1,4 +1,4 @@
-UL [[𒌌]] VL flower [[𓆸]]  ⇔ Blatt phylo Blüte phyte plant pod biotic  
+UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte plant pod biotic  
 
 𓁷 𓂋 𓂋 𓏏 𓆰 | flower | ⇔ [[fruit]]  
 
