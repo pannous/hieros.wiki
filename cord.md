@@ -1,4 +1,8 @@
-[[𓎛]]  
+cord, chord, chorda, χορδά 
+Doric Ancient Greek χορδά khordá, “string of gut, the string of a lyre”, Ionic χορδή khordḗ
+
+yarn garn 
+[[𓎛]]  hernia
 [𓄪](𓄪)  
 [[𓄩]]  𓇋 𓌳 𓐍 𓄩 𓏤 | spinal cord | 𓐍 𓄩 𓏤 cord  
 [[𓌗]] 𓂋 𓎗 𓅱 𓌗 cord, [[hard]] [[rigid]] [[rope]] , bow-string  

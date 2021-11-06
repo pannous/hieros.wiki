@@ -7,11 +7,10 @@
 
 [[𒆳]] kraḍ ŧřaŧa = third [[3]] @ Berber <> kraḍ 𓐍 rad 𓇳  
 
-## krumm worm  
-𓐍𓆼𓄿𓅓𓂢 bend (arm in respect), bow down  
-𓎡𓄿𓂓𓏤𓆙 karka ⇔ ҡорт qort ʋɔɾtʰ  
-Kvar.ma GVRM Gewürm worm https://en.wiktionary.org/wiki/worm#Translations  
-
+## krumm [[worm]] Gewürm
+𓐍 𓆼 𓄿 𓅓 𓂢  bend (arm in respect), bow down  
+𓎡 𓋴 𓎡 𓋴 𓀁 | bend | 
+𓎡 𓄿 𓂓 𓏤 𓆙 karka ⇔ ҡорт qort ʋɔɾtʰ  KAR™ qurd キキㇼ kikir krimb 
 
 ## circle  
 စကြာ ca.kra chakra  
@@ -42,6 +41,8 @@ dçyrgl > •dçyngl > dongle
 ديرة‎ dayira dairəⁿ > turn đường tròn  
 dāyrá دايره‎ | rudè, rudi Rad [[reverse]]  
 
+churn <> turn <> travel through
+
 # Out of tree words:  
 𓎫 مندل‎ mandal ⇔ מַעְגָּל‎ ma'agál mandel  
 
@@ -60,8 +61,9 @@ Ring :
 
 circle > Kugel  
 
-
 # curve  
+[[𓏘]] curve Kerbe <> [[carve]]
+[[𓎼]] ?
 
 # circular object  
 круг kruh  
@@ -69,9 +71,17 @@ circle > Kugel
 circolo (it) m, cerchio  
 çember ⇔ chamber (old house form)  
 
-# ground  
+# cwrl : quirl
 
-# round •Gerundung  𓐍𓈖𓂧  
+𓌗 [[cord]] <> Garn > yarn 
+[[𓎛]] hernia
+
+# [[churn]]
+
+𓍱 | GN/GrN | [[Garn]] 𓍱 ~ corn 𓌽
+𓍲 | XrN=Rin(d) | 𓍲 CHrN churn ~ Corn/Grain 𓍱γ 𓂋 𓎫 
+
+# round 𓂋 𓎫 •Gerundung  𓐍𓈖𓂧  
 గుండ్రని guṇḍrani  
 գնդաձև gndajew  
 crwn ⇔ crown cringe  
@@ -130,13 +140,28 @@ kerek ⇔ Gerecht?
 mayogl מעוגל‎  = arrondi  
 yuvarlak  
 
-# curse (circular round)  
+# course (circular round)  
 kierros  
 giro  
 varv vakaa  
 Gehweg weg way?  
-
 cricket (or alternatively, grasshopper) ⇔ stapel  
+
+𓐍 𓊪 𓂻  kar'βαίν 𐍈𐌰𐌹𐍂𐌱𐌰𐌽 caravan 𐎣𐎠𐎼 •Kurfahren <> [[safari]]  (travel)
+
+# ≠ curse 
+𓍲 𓈖 𓏮 𓀁 | curse | shun? ⇔ schimpfen
+𓈎 𓂋 𓋴 𓌟 𓀄 | burial | curse™
+𓎡 𓋴 𓎡 𓋴 𓀁 | bend | cursed:curved ϥⲉⲛⲧ worm ⲁⲕⲓⲛⲟⲥ ⲁⲯⲓⲛ
+𓊹 𓌨 | curse 
+
+# [[ground]]  
+
+𓈎 𓄿 𓇋 𓇋 𓏏 𓈇 𓏤 | high ground, arable land |  
+𓄤 𓂋 𓅱 | ground level, base | [[zero]](un)ᵈᵉ > ground :  
+𓐍 𓈖 𓏏 𓈙 𓂉 𓈘 | orchard ? | ground ⋍ green garden  
+[[𓌨]] 𓂋 𓅱 𓈇 𓏤 
+
 
 # OUT of place vocab! <<  
 Turn ⇔ دایره‎ dâyire, دور‎ dowr (circular object)  
@@ -188,6 +213,8 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 
 ⚸ kll | khr 𓆼 Ϧ x   𓐍 𓆼 𓄿 … kraus, curly, kräuseln! :  
 𓈖 𓐍 𓆼 𓄿 𓐍 𓆼 𓄿 𓐍 𓂻 | ruffle (hair) | kräuseln 𓐍 𓆼 𓄿 𓐍  ⋍⋍⋍ sträuben 2 zerzausen  
+
+krumm <> cramp shrimp
 
 
 Excessive PIE root *(s)ker- “turn” <>  circus “[[circle]]” and curvus (“curve”). 
