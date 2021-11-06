@@ -90,3 +90,6 @@ As prefix
 
 𓁹 [[ma]].iri > •µvoyr [[𓌵]]  
 𓁹 ma.occur [[𓌴]]𓁹𓄿 
+
+Even the word “mother”, one of the best preserved words of PIE / Eurasian can be derived via 'ma':
+mother < ma.eidher 𐌰𐌹𐌸𐌴𐌹 aiþei ma.Eide alte eit äiti 𐌀𐌕𐌉 ati eiða  Finno-Karelian/Etruscan/Norse!

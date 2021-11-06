@@ -5,8 +5,10 @@
 𓇺 ~ 𓁹 🌝 🌚 aggur agur ayyur yua yr “sky-eye®”     
 🌙 TAL 달 tal タtar tjahr 多 duor dyear 多 Day Taλ  
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋 🌙 TAL Teller Teil 10tel 10er 𓂌𓂍  
+☽ dayax dags 𐌳𐌰𐌲𐍃 <> day! duo 多  
 [[☾☾☾]] ☽☽☽ տարի tari  three seasons = year! iteration!  
 [𓐍](𓐍) चन्द्रमाि [𓊹](𓊹)xandre-mai  (mah=moon@Persia)  
+
 
 
 𒀭𒂗𒍪 EN.ZU Sîn [[reverse]]  

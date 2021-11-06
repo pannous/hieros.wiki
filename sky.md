@@ -2,4 +2,4 @@
 𓊪 𓏏 𓇯 𓀭 Petrus > weather दिवि ftvi > [[ि]] divi [[deus]]  
 
 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | asman @ Persia! ažənna ajenna igenni @ Berber
-𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | sama@Hausa shimmel הימל‎ 𐌷𐌹𐌼𐌹𐌽𐍃 sky[[men]] shamash
+𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | sama@Hausa samo@Kush shimmel הימל‎ 𐌷𐌹𐌼𐌹𐌽𐍃 sky[[men]] shamash

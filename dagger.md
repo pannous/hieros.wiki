@@ -115,3 +115,4 @@ Unsorted formations
             Sanskrit: तीक्ष्ण (tīkṣṇá)  
 
 Irish: dochar = harm  
+Kush: dagaal = fight

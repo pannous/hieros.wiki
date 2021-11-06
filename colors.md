@@ -20,14 +20,23 @@ rəng reňk renk rengarenk 𐭫𐭭𐭢‎ (Rang) রং (rông) رنگ‎ (Rang
 
 Many hieroglyphs are coloured, though the paint has worn off most stone inscriptions. Colors vary, but many glyphs are predominantly one colour or another, or a particular combination (such as red on the top and blue on the bottom). In some cases, two graphically similar glyphs may be distinguished solely by colour, though in other cases it's not known if the choice of colour had any meaning.  
 
-well attested color words:  
-
-𓍿 𓅓 𓋴 𓏞|kırmızı|red, ruddy, violet| kırmızı ⇔ Kirsch karmir karim chroma carnelian (skin/meat)  
-𓎡 𓄿 𓅱|carun|GREEN/GRÜN|grün ⋍ gwyrdd@cym ⋍ verd  
-𓎡 𓄿 𓅱|carun|GREEN/GRÜN| կանաչ  kanaçʰ  grün.ig @ Kanack/Karnack <<  
-
 [The Polychrome Hieroglyph Research Project](https://www.phrp.be/index.html)  
 
+well attested color words:  
+
+
+𓈎 𓈖 𓇋 𓇋 𓐏 | be yellow (of eyes) | ~ ξανθός (xanthós) Ξανθός <> citron κίτρινος ˈcitrinos +++
+𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 | a yellow pigment, orpiment | ξαν ~ jaune [Sonne🌞] gün 𓇳  qrnit <> GRÜN! Granit?
+𓈎 𓈖 𓇋 𓏏 𓁹 | yellowness (of eyes) | grain? <> migraine? <> κρανίον (kraníon, “skull”)
+𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | a yellow pigment, orpiment | quince yellow !!!! das Quittegelb +++ / quinsy Mandelentzündung?
+𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | yellow, gold| kholid > gold color, kholbid > gelb  (𓈖 as L)
+𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | yellow, gold| qenƒt > Senf ?
+
+🟥 𓍿 𓅓 𓋴 𓏞 | kırmızı|red, ruddy, violet| kırmızı ⇔ Kirsch karmir karim chroma carnelian (skin/meat)  
+🟩 𓎡 𓄿 𓅱 | carun|GREEN/grün ⋍ gwyrdd@cym ⋍ verd   կանաչ  kanaçʰ  grün.ig <> qrnit Granit :
+🟨 𓈎 𓈖 𓇋 𓇋 𓐏 | ~jaune  🟨  yellow [Sonne🌞] Günne [[𓇳]] gün 
+🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 |  ~ ξανθός xanthós Ξανθός <> citron κίτρινος ˈcitrinos +++
+🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | kholid > gold / kholbid > gelb
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
 𓐍 graun Green color chlora [𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍](𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
 [𓐍](𓐍) [[gray]] grau char kara  > color kala كحال‎ хура chrome  
@@ -50,6 +59,7 @@ well attested color words:
 𓆅 verd first 𓇋 fur 𓇌  vs 𓆄 schu:  
 𓆄 shu yellow+green schur/jaun ^^  
 𓇌 𓇋 [green 𓆅] vs 𓏭 baby blue flieder fiedern  
+
 
 𓊪  pool 青 (ao) blau/green!  
 𓈙 azure wasser blue pool 𓈜 𓈛 vs 𓈙 schwatt  

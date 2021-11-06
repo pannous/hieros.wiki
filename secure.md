@@ -2,7 +2,7 @@
 
 𓋴 𓌗 𓂋 𓎗 𓅱 𓆓 𓏛 secure!  
 
-[[causative]] of [[care]] < 𓌗 chord [[guard]] > [[right]]  
+[[causative]] of [[care]] < 𓌗 cord chord [[guard]] > [[right]]  
 
 𓈎 𓂋 𓏏 𓆱 | door-bolt | guard кључ qutch chomáč  
 

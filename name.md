@@ -1,7 +1,7 @@
+𓂋 [[𓈖]] [[𓍷]] 'Reimen' Ruhm renommiert renominated name  
 𓂋 𓈖 [[ⲣ]]ⲁⲛ (ran) (Sahidic, Bohairic Coptic) <> reign 
 𓂋 𓈖 suna @ Hausa (𓂋⋍os) <> [[ⲗ]][[ⲉ]]ⲛ (len) (Fayyumic Coptic)  
 𓂋 𓈖 [[ⲗ]][[ⲉ]]ⲛ (len) (Fayyumic Coptic) •le'sun 𓂋 𓈖 suna <> Lesung
-𓂋 [[𓈖]] [[𓍷]]  'Reimen' renommiert renominated name  
 𓂋 𓈖 [[𓍷]]  Erinner.. Erinnerung [rinn](Rhein)  
 𓂋 𓈖 regnum raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
 

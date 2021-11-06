@@ -1,0 +1,11 @@
+# strong
+
+𓋴 𓋴 [[𓌂]] 𓅓 strong <> Kraft
+
+𓋴 𓄊 𓂋 𓂡 strengthen ( make strong, powerful)  𓋴s𓄊t𓂋r𓂡
+
+𓋴 𓌗 𓂋 𓎗 𓅱 𓆓 𓏛 strengthen <> 𓌗 STRing 𓋴 𓂋 𓌌 𓌗 strap strong
+
+𓋴 𓌗 𓂋 𓎗 𓅱 𓆓 𓏛 secure!  
+
+𓄊 𓋴 𓂋 𓂡 •Kraft (strong, strength, power)

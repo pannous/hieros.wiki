@@ -9,7 +9,12 @@ Unlike German, which has a similar rule, the whole word or syllable is repeated,
 𓈖 𓆑 𓈖 𓆑 𓈖 𓍢  unwind 𓆑𓈖[𓊡](𓊡) [𓍬](𓍬) vs nvnvn 'unroll'  𓆑𓏲𓏏𓊡  
 𓊃 𓊃 𓆑 𓂉 | © soothe | syyssin ~ soothing [[doublication]] BUT:
 𓊃 𓊃 𓊮 | ashes 
-
+𓏘  𓏘  𓀁 | eat | കഴിക്കുക kaḻikkuka !
+𓏘  𓏘  𓀁 | eat | كل‎ kal 𒅥 akālu
+𓏘  𓏘  𓀁 | eat | خردن‎ xarden
+𓏘  𓏘  𓀁 | eat | [[carne]] <> comar kuman chamo [[2]]:[[min]] mangià magnà  
+𓏘  𓏘  𓀁 | eat | খা kha kauen kaon кваназе kwanaze खाणौ khāṇau खाणे (khāṇe) ماکن [[ma]]kan ᦂᦲᧃ (k̇iin)
+ուտել (hy) (utel)
 somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :  
 𓈖 𓆓 𓊃 𓆓 𓊃 𓊮||burn|incendiar ?  
 𓃀 𓂋 𓃀 𓂋 𓊮 boil pustola (𓂋=os in latin) ⇔ δοθιήν dothiḗn ?  

@@ -16,6 +16,7 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 𓎛 𓃹 𓈖 𓀔 child ⇔ ben [𓃹](𓃹)  
 
 𓈖𓐍𓈖[𓀔](𓀔)𓀀 Ahn-Kinder (ancestors)  
+𓋴𓈖𓐍𓈖𓀔 cunug = Kind genes child @ Somali
 𓋴𓈖𓐍𓈖𓀔 snug nuckeln/nurse/nurture 𓀔  
 𓋴𓂧𓈖  𓋴𓆓𓈖𓈖𓍖 carry (child)  seeden Schienen --  
 

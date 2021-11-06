@@ -4,14 +4,15 @@
 [[𓌳]] sickle  
 [[𓌴]]  
 [[𓌷]] machete  
+[[𓌂]] 𓅓 𓏏 𓏥 Macht (power) ⇔ [[mace]]  
+[[𓄫]] μῆκος mêkos measure machete 𓄫 𓅱 𓏏 [[𓌪]] (long-knife) Messer  
+
 
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  
 𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | (shoulder) blade | ma.shoulder 𓈙 𓂝 𓏏 𓍜 > نصلة‎ naṣla  
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers | ma.soldier ^^  
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة AR++% ! ⇔ [[march]]  
 
-[[𓄫]] μῆκος mêkos measure machete 𓄫 𓅱 𓏏 [[𓌪]] (long-knife) Messer  
-[[𓌂]]𓅓𓏏 𓏥 Macht ⇔ Machete  
 
 𓈖 𓐍 𓆼 𓄿 𓌈 | knife | ⋍knife / [[machete]]ioau ⇔  
 

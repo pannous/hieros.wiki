@@ -6,6 +6,8 @@
 horn <> [[bone]] : 
 𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость** > עצם etzem Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁‎ 𒄩𒀀𒀸𒊭 ḫāssa …
 
+[[𓄙]] carn खुर khur ក្រចក krɑcɑɑk K(Hufe) 𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость ჩლიქი 
+
 horn < korn κέρας ⇔ corner [[𓊋]] is a very strong PIE root,  
 probably with old Semitic linkage [[cover]]n  
 korn > crown < 𓈎𓃀𓄿𓏏𓄏 𓏤 crown (of head) < [[cover]]ed  

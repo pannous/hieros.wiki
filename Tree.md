@@ -1,6 +1,6 @@
 𓋴𓆭 GIŠ 𒄑 > 𓋴𓆭 ash Esche espe ⇔ spear  
 
-[[𒄑]][[𒂞]] GIŠ EREN ⋍  
+[[𒄑]][[𒂞]] GIŠ geed EREN ⋍  
 𓆭 abre arbra  
 
 [[𓍲]] 𓈖	ⲧⲱⲛ,tṛ́ṇa,χλόη,turn,trenn,tṇṛ́a,tundra,thunder,tornado,Taur > thalassa स्तन stana𓏏𓏏,ocean,don,zank,χειμ,σχοιν,σεισμ, sinew  

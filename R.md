@@ -1,5 +1,5 @@
 [[𓂋]] [[𒊒]] [[𒌋]]  
-[[𓂋]] round [[𓇳]] [[rad]]  
+[[𓂋]] round [[rad]] [[𓇳]] 
 [[𓇳]] Ra Re 日 rì रवि ravi ray rana  
 [[𓍯]] RHO rogue  
 [[𓏌]] urn  
