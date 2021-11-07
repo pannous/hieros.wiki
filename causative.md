@@ -14,6 +14,8 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 [𓂦](𓂦) secret  𓏴 ⇨  
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  
 
+𓈎 𓋴 𓌟 [[kraft]] … <> causa cause [[𓋴]] 𓏙 
+
 In Cuneiform it may be expressed via 𒋗 šu® or the «generator» GUNU ⋍ 𒆦 ligature  
 𒅆 IGI Auge eye  
 𒅊 IGI{GUNU} be bright, shine, see  
@@ -30,6 +32,13 @@ Causative or intensive forms are also formed with the doubled D-stem. გა [[D
 𓎛 [[𓌴]] 𓏏 𓈒 𓏥 salt|halltu@cym Halaitz ἁλίζ αλάτι aláti ἅλς háls  
 [[𓎛]] [[𓌴]] 𓏏 𓈒 𓏥 salt|𓋴• shalis saletz ال.صلت=salt Salz  塩 しお shio(l) [[石]] só suola соль сіль नुन sol  
 
+𓊣 stand => 𓋴 𓊣 cause to stand
+𓋾 rule => 𓋴 𓋾 𓈎 𓏛 cause to rule
+𓈍 appear => 𓋴 𓈍 cause to appear 
+𓄲 whirl => 𓋴 𓄲 𓂋 𓂻 cause to circulate
+𓍯 𓄿 𓐎 rot => 𓋴 𓂝 𓍯 𓄿 𓐎 cause to go bad
+𓂝 𓂋 𓏮 𓈐 𓂻 arise => 𓋴 𓂝 𓂋 𓏮 𓈐 𓂻 cause to ascend, approach, rise
+𓁹 (ad)mire => 𓊃 𓅠 𓅓 𓎛 𓁹 | cause to see
 
 Some forms might have arisen through S>Š>H>° erosion  
 

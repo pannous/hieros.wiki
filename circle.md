@@ -71,10 +71,15 @@ circle > Kugel
 circolo (it) m, cerchio  
 çember ⇔ chamber (old house form)  
 
-# cwrl : quirl
-
+# curl cwrl : quirl
 𓌗 [[cord]] <> Garn > yarn 
 [[𓎛]] hernia
+𓎛 *kert- (“to weave, twist together”)
+𓎛 crātis (“wickerwork”). 
+
+completly eroded letter:  
+curl > [𓏲](𓏲) wrl > wr > w [𓍢](𓍢) > و w/v/u > vowel e
+
 
 # [[churn]]
 
@@ -219,4 +224,6 @@ krumm <> cramp shrimp
 
 Excessive PIE root *(s)ker- “turn” <>  circus “[[circle]]” and curvus (“curve”). 
 Excessive PIE root *(s)ker “to cut” carve scar scrap scrape
+
+kräftig <> "rund" ?
 

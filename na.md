@@ -1,6 +1,6 @@
 # na  
 
-[[Article]] [[𓇑]] na 那  
+[[Article]] [[𓇑]] na 那 أَنَّ‎ ʾanna <> [[∃]] 𓇋𓏲 ien إنّه‎ ʔinno
 
 [[𓇑]] [[nam]] nämlicher 那  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  

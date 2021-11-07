@@ -18,3 +18,11 @@ ruguo ruo若 < ROCK/Agade
 [𓇋](𓇋)[𓂋](𓂋)  either < whether … weder < feather ⇔ entweder wieder  
 [𓇋](𓇋)[𓂋](𓂋)  wäre verily … gar ghar far for(if) falls ġefeall  
 𓇋𓂋 ⇔ [[part]] [[either]] [[or]] / [[and]]  
+
+𓇋𓂋 wäre 𓇋𓏲 wenn [[when]]
+
+𐌾𐌰𐌱𐌰𐌹 given > 𐌹𐌱𐌰𐌹 > when / even [[if]]  
+𐌹𐌱𐌰𐌹 > إِنْ when (if) > ʾin > ∃
+
+كإنّـ‎ (ka-ʔinn-, “as if”)
+لإنّـ‎ (la-ʔinn-, “because”)

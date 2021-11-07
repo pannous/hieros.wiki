@@ -2,7 +2,7 @@
 
 Wanderwort
 
-𓈖 𓏏 𓏏 | that | ante-it anthat [[na]]that
+𓈖 𓏏 𓏏 | that | ante-it anthat [[na]]that <> 𓏏 𓏏 datum [[𓂞]] given
 
 𓈖 𓆑 𓄿 | (demon.) that, those | nam nämlich √nehmen	那 nà  นั่น 	nán = 𓆑 q.e.d. +++ next:nager
 𓈖 𓆑 | (demon.) that, those | nam nämlich √nehmen	那 nà  นั่น 	nán = 𓆑 q.e.d. +++ next:nager
@@ -12,7 +12,8 @@ Wanderwort
 𓈖 𓏏 𓏏 | that | anthat
 𓈖 𓏏 𓊪 𓏲 | it is the fact that... | ante when
 
-𓈖 𓈖 𓏏 𓏏 | because | nun-da that nan-de/de-nan denn nam.ty ńâ:n  <> nämlich < nam 𓈖 𓈖 ++++?
+𓈖 𓈖 𓏏 𓏏 | because | nun-da now-that nan-de/de-nan denn nam.ty ńâ:n  <> nämlich < nam 𓈖 𓈖 ++++?
+𓈖 𓈖 𓏏 𓏏 | because | la'inn [[that]] لإنّـ‎ 
 
 𓏏 𓅱 ɗaya@[[Hausa]] ([[the]]) one [[1]] 
 

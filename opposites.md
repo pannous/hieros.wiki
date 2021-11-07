@@ -3,6 +3,7 @@
 opposites are often related, because in all other semantic dimensions they are identical, as can often be seen in the synthesis.  
 
 Examples:  
+𓂜𓈖 ein إِنْ ʾin  vs إِنْ 𓃹 ∃ 
 [[guest]] : host  
 balt : black  
 vostok : west  
