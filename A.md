@@ -1,5 +1,7 @@
 [𓂝](𓂝) And & Or [𓂣](𓂣)   𒀉  
 [𓂝](𓂝) Arm & Elle 𓂢  
+[[𓄿]] Aar, air
+
 [[𓀁]] am(I)  
 
 𒀀 𓇋 WA VA FA PA  

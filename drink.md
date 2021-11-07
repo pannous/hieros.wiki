@@ -1,4 +1,6 @@
 𓊃𓅨𓂋𓏊 ажəра  ɑ-ʐərɑ (ver)zehren  
+𓋴𓅨𓂋𓇋𓈗𓀁 | drink | شَرَاب‎ šarāb… 𓋴𓂋𓅓 
+𓋴𓅨𓂋 absorb ش ر ب‎ š-r-b
 𓋴[[𓅨]]𓂋 slurp s-r-p [[sirup]] > soup > sip > suw > su @ Berber 
 𓋴[[𓅨]]𓂋 sha @ Hausa < Schar 𓅨  
 𓋴𓅨𓂋 სმა smaʳ soma?  
@@ -7,7 +9,7 @@
 𓋴𓂋𓅓𓏏𓈓 sermat < seramith ceramic > soma/med/mead  
 𓋴𓂋𓅓𓏏𓈓 sirambit  
 
-TO [[SWALLOW]]:  
+TO [[SWALLOW]] 𓅨:  
 𓋴𓅨𓂋 √Gier √Geier गिरति girati  
 𓋴𓅨𓂋 गिरति girati [[ge]].ryti سَرَطَ‎ saraṭa جَرَعَ‎ jaraʿa  ⇔ [[sirup]] سرط‎ sraṭ залгих zalgikh  
 𓋴𓅨𓂋 গিলা gila গেলা gela կուլ տալ kul tal => gloti  ყლაპავს q̇laṗavs ყლაპვა q̇laṗva نگلنا‎ nigalnā  
@@ -15,6 +17,8 @@ TO [[SWALLOW]]:
 𓋴𓅨𓂋 къурдбан qu͡ʊrd.bən (swallow) ⇔ [[eat]]  
 𓋴𓅨𓂋 tragar τρώγω trṓgō  
 𓋴𓅨𓂋 schluck < šl.uk slurp  
+
+<> 𓇋 𓂋 𓊪 𓏊 𓏥 irvine wine
 
 καταπίνω katapínō ⇔ HINDI  
 fear  

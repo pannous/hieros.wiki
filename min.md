@@ -8,3 +8,7 @@
 [[𒉌]]𒉌 nan = man 男 male  
 
 [[menge]]  
+
+plural 
+
+𓄿 𓈎 𓏲 𓅪  𓏥 | ruin, misfortune | خَرَاب‎ a'ḵarāb => iɣrman ighrman (ruins) +++

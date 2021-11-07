@@ -1,7 +1,8 @@
 *cover* is a [Eurasian](PIE) super root  
 
 𓎡 𓄿 𓊪 𓄿 𓊪 𓇮||cover| חפז châpha  
-𓍿 𓊪 𓎛 𓏏𓉐		cavern | cyphert covert  
+𓎡 𓄿 𓊪 𓏏 𓆳 covered
+𓍿 𓊪 𓎛 𓏏 𓉐 cavern | cyphert covert  
 
 cover in english and semitic languages are almost the same word, either very old cognates or a loan word.  
 However the semitic branch is much broader and at its center is the word  

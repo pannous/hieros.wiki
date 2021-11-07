@@ -2,6 +2,11 @@
 
 𒄈 GÍR 个 gèr [[𒄉]] [[dagger]]  
 
+𓄿 𓈎 𓎛 𓅱 | battle-axe | arqrhr aqHu axe  <> 𓈎 𓎛 𓅱 GER !
+
+𓎼 𓂋 𓀁 | silence | خَرِسَ ḵarisa خرس ḵiris <> خَرَسَ ḵarasa 𓎼 𓂋 𓍅 𓀁 lie 
+
+
 [𓌾](𓌾)  The syllable Ger has a couple of ([mostly related](kur)) meanings in Germanic languages, most notoriously :  
 
 𐃆 𓄢 𓊤 𓊧  个儿 [gèr](https://en.wiktionary.org/wiki/geirr) 个[[man]] 𓂙  

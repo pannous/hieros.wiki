@@ -89,6 +89,10 @@ Wanderwords not directly familiar to the english ear:
 𒈱𒋞 MURGU MA.EGIR [[𒈱]] 𓌻 𓂋 𓂋 𓏏 𓉕 𓉐 [[ma]]road  
 𓊃𓈖𓆑𓅱𓂐 δanu ⇔ dyn.astie damn dam=blood@SEM <> Adam [[man]]
 𓊃𓈖𓆑𓅱𓂐 хун xun xuèn 血 цӏий čʼɪɪ̆ jini  хун xwên خون khun 𐭧𐭥𐭭‎ goni <> [[gene]]sis цус 心 KIN ♡
+𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care <> ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر‎ kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
+𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care <> ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ‎ kheresh کھڕ‎ khirr @Kurd gehörlos (PSM) κωφός  ⲣ~ωφ phr ?
+𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care <> kerr, guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd
+
 
 Other wanderworts not attested in Egyptian: ?  
 𓌳𓍿𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  

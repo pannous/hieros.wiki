@@ -8,6 +8,22 @@ carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp
 
 𓋴 𓏌 𓎸 | wine of Pelusium | saraph +++++ sirup@caraffe  
 
+
+𓇋 𓂋 𓊪 𓏊 𓏥 jrp >  شَرَاب‎ šarāb (wine) <> 𓏉 socks!?
+→ Azerbaijani: şərab
+→ Kazakh: шарап (şarap)
+→ Middle Armenian: շարաբ (šarab), շարապ (šarap), շէրապ (šērap)
+→ Persian: شراب‎ (šarâb)
+    → Bengali: শরাব (śôrab)
+    → Northern Luri: شرۏ‎ (šerö)
+    → Hindustani:
+        Hindi: शराब (śarāb)
+        Urdu: شراب‎ (śarāb)
+    → English: sharab
+→ Ottoman Turkish: شراب‎ (şarab)
+    Turkish: şarap
+
+𓇋 𓂋 𓊪 𓏊 𓏥 jrp >  شَرَاب‎ šarāb (wine)
 𓇋 𓂋 𓊪 𓏉|| wine |•phth-r-p / j-r-p > s-r-p > ᶠherb > irp > irvine > wine  
 𓊃 𓅨 𓂋 𓏏||drink-supply ?|sirup.ty šakrā  
 𓋴 𓂋 𓆑 𓊮||hot|scharf! +++ serpent  
@@ -22,3 +38,7 @@ carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp
 𒅘 šatû ⇔ saturated  
 
 [[trunk]] ⇔ 𓏏 𓐍 𓏌||be drunk, drink deep|  
+
+𓇋 𓂋 𓏉 <> ferment
+𓇋 𓂋 𓊪 𓏊 𓏥 irvine wine
+𓇋 𓂋 𓊪 𓏉|| wine |•phth-r-p water-ruby Rubin>irvine>wine

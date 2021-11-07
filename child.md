@@ -1,6 +1,5 @@
 infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child  
 
-
 𓀔 [[𐎄]] बेटा beṭā बेटी beṭī born bambino  
 𓐍𓇋𓇋𓀔 gyerek chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child,  𐎊𐎍𐎄 yld > הlad יֶלֶד‎  
 𓐍𓇋𓇋𓀔 a child agrud  ahyuy arrac, aḥzaw   aħənžia, řƀəẓẓ lɛil, arba, iširri afrux
@@ -38,5 +37,13 @@ person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā 
 𓐍𓇋𓇋𓀔 gyer[[mek]] mac mes 𓄟 [[Maisen]] Mäuse 𓄟𓋴𓅂 offspring 𓆣𓂋	Marien  
 
 
+Egyptian pun, association or greek misunderstanding:  
+Ἁρποκράτης Har-pa-khered "Horus the Child" God of SILENCE:  
+khered <> 𓎼 𓂋 𓀁  خَرِسَ ḵarisa خرس ḵiris <> خَرَسَ ḵarasa 𓎼 𓂋 𓍅 𓀁 lie 
+𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care <> ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر‎ kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen
+𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care <> ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ‎ kheresh کھڕ‎ khirr @Kurd gehörlos (PSM) κωφός  ⲣ~ωφ phr ?
+𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care <> kerr (ku), guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd
+
+𓐍𓇋𓇋𓀔 gyerek chired <> [[care]]
 
 [Genesis](Genesis) [𓅬](𓅬)[𓅭](𓅭)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)𓄠𓋤[Moses](Moses)  

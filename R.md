@@ -2,7 +2,10 @@
 [[𓂋]] round [[rad]] [[𓇳]] 
 [[𓇳]] Ra Re 日 rì रवि ravi ray rana  
 [[𓍯]] RHO rogue  
+[[𓏲]] whirl
 [[𓏌]] urn  
+[[𓄿]] Aar
+[[𓂝]] arm
 
 
 [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  

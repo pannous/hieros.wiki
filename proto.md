@@ -1,4 +1,4 @@
-# proto protho first bereshid [[1]]  
+# proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”
 
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ⋍poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS  
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Protheus? !!! Pater Vater Petrus++++ <<  
@@ -11,3 +11,5 @@
 
 
 𓏗 𓏏 | primaeval time | [[proto]] [[past]] posterior / abysee / aychae  
+
+<> πρό pró pre- “before” vor <> pro : für for per par [[para]]

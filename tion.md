@@ -14,3 +14,5 @@ universal PIE noun suffix with recognizable variants
 suffix see [[ty]] [[on]] [[ter]]  
 
 𓐍𓈖𓏛 [[𓄤]]𓆑𓂋  
+
+tion rarely via 𓎡 (old Teller)

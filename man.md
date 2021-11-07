@@ -8,6 +8,11 @@
 𓍘 𓇋 𓅆  …tor …tian (s)tan ton  
 𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman |  
 
+men=vir
+man=wir
+Mensch=Warrior
+mensch=worry
+𓏠 𓈖 𓈙 
 
 Geber ࠂࠁࠓࠀ‎ gabra גֶּבֶר‎ géver gŵr(Welsh) > wir/vir  
 

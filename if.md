@@ -1,4 +1,4 @@
-𓇋 ifr 𓆃 @ Berber 
+𓇋𓂋 ifr 𓆃 @ Berber 
 
 [𓇋](𓇋)[𓂋](𓂋) [[conditional]] if ⲓⲥϫⲉ , ⲓⲥϫⲉⲕ, ⲉϣⲱⲡ, ⲉⲓϫⲉ either  
 
@@ -26,3 +26,5 @@ ruguo ruo若 < ROCK/Agade
 
 كإنّـ‎ (ka-ʔinn-, “as if”)
 لإنّـ‎ (la-ʔinn-, “because”)
+
+𓇋𓏲 𓇋𓈖 𓇋𓂋 even if when one ever

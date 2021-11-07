@@ -9,9 +9,9 @@ Verb suffixes [𓏏](𓏏) -tu -[[do]] [[𓂻]] -ir  [[𓉐]]𓏏𓂻  partir (t
 [Adjectives](Adjectives) via suffix **-y** ‎ ـِيّ‎ -iyy -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny (-ial) (-ful) (-voll) (-faire) [[𓅫]][[𓅪]][[𓅩]]  
 [Adjectives](Adjectives) via suffix **-ty** [𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
 [Verbs](Verbs) conjugation past+passive  [𓅱](𓅱) **-w** [𓈖](𓈖) **-n** : see-saw-seen  
-[Verbs](Verbs) conjugation past+passive  [𓏏](𓏏) **-t** -ed : walk-walked  
+[Verbs](Verbs) conjugation past+passive  [𓏏](𓏏) **-t** -ed : walk-walked [[𓍿]] cover-covered 𓎛𓃀𓋳𓍿 
 [[Past]] / passive markers -ed -en [𓏏](𓏏) [𓈖](𓈖) 𒁲 𒅔 :  𒋫 𒀜 𒋫 𒁲 𒅔 ta-at-ta-di-in   donated  
-[Nouns](Nouns) and [Determinants](Determinants)  
+[Nouns](Nouns) and [Determinants](Determinant) [[𓏛]]   
 [Quantors](Quantors) 𓎡[𓎟](𓎟)kAlle 𓇋𓈖 ∃n/ein [𓃹](𓃹)san [𓂜](𓂜)non/null/not [𓆈](𓆈)𓏥exa many[𓏠](𓏠)  
 [Numbers](Numbers) 𓈋[dual](Dual) **-di** 𓏮 = 𓍘𓇋 twi𓈇 3. 𓐍𓏏 cird 4. 𓆑𓂧𓅱четꙑр 6 𓋴𓇋𓋴 sis 7 𓋴𓆑𓎛𓅱 sevhen […](Numbers)  
 [Pronouns](Pronouns) singular ante* [𓇋](𓇋)=I [𓎡](𓎡)=kyou [𓆑](𓆑)=φhe [𓋴](𓋴)she/es  
@@ -23,7 +23,9 @@ Conjunction explicit 𓅓𓅱𓏏𓅐 𓎛𓈖𓂝 𓇋𓏏𓆑𓀀 … Muta ḫ
 Gerund prefix 𓅓 **im** Tanze —> danc**ing**  
 [Particles](Particles) and Interjections 𓄿 ah!   𓎛 𓄿 ha! ...  
 [Plural](Plural) [𓅱](𓅱) ‘w’ wə ⋍ ən marche=>marchons⋍marchə ⋍ Sonne⇨Sonnen  
-Todo suffixes 𓅱𓏏𓏪 -ness -mes -tum -tion -ter  
+[Plural](Plural) [𓏲](𓏲)/[[𓍢]] •wr/wn 
+
+Todo suffixes 𓅱𓏏𓏪 -ness -[[mes]] -[[tum]] -[[tion]] -ter [[𓏛]]
 
 Some authors, notoriously James P. Allen, project 'a few' more grammatical categories on the very limited set of suffixes, but the set given above covers approximately 95% of all texts.  
 
