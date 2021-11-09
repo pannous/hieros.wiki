@@ -18,7 +18,9 @@ TO [[SWALLOW]] 𓅨:
 𓋴𓅨𓂋 tragar τρώγω trṓgō  
 𓋴𓅨𓂋 schluck < šl.uk slurp  
 
-<> 𓇋 𓂋 𓊪 𓏊 𓏥 irvine wine
+<> 
+𓇋 𓂋 𓊪 𓏊 𓏥 irvine wine
+𓇋 𓂋 𓊪 𓏊 𓏥 jrp 
 
 καταπίνω katapínō ⇔ HINDI  
 fear  

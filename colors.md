@@ -222,7 +222,7 @@ Watercolors shuiro>水色 se/iro = color/range/jronj/
 クリムゾン (kurimuzon) crimson ⋍ 紅色 (kurenaiiro)  
 赤 (aka/chì) RED ^^ ;  
 深紅 (shinku) zink  shēn.ku deep red/yellow :  
-紅色 (beniiro) brown/[b]hóng  
+紅色 (beniiro) brown/[b]hóng بُنِّيّ‎ (bunniyy, “brown”)  بُنّ‎ (bunn, “coffee bean”)
 
 
 Conclusion: Colors are strongly linked with metals, fruites, ores and celestial bodies.  

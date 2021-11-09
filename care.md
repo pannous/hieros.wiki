@@ -7,7 +7,7 @@ care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]
 
 𓁹 𓉔 𓂋 𓏜 | take care! 
 
-𓌸𓂋 amicare <> [[µ]][[CARE]]
+𓌸 𓂋 amicare <> [[µ]][[CARE]]
 𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  wish, desire | craved greed
 𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  favour | cared greatings 𓆊 …
 𓐍 𓈖 𓌰 𓅓 𓋴 𓏏 | friend | conmesseat
@@ -20,8 +20,10 @@ miscēre = mix, e.g. [miscegenation](https://en.wiktionary.org/wiki/miscegenatio
 𓎔 𓂝 𓀁||care|  
 [[𓂋]] 𓈖 𓇑 𓇑||caress|cariño carness caress  
 
-𓈖 𓉔 𓊪 𓀁||care (for)| ⇔ nah,next,near  
+𓈖 𓉔 𓊪 𓀁||care (for)| ⇔ nah,next,near <> 𓉔 𓊪 𓀁 habit?
 
+
+𓌸 𓂋 care <> 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird
 
  कृपा kṛpā caring cared chird [[child]] kind 𐍃𐌴𐌻𐍃 sēls s'carino ?
 

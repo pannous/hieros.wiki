@@ -27,4 +27,4 @@ ruguo ruo若 < ROCK/Agade
 كإنّـ‎ (ka-ʔinn-, “as if”)
 لإنّـ‎ (la-ʔinn-, “because”)
 
-𓇋𓏲 𓇋𓈖 𓇋𓂋 even if when one ever
+𓇋𓏲 𓇋𓈖 𓇋𓂋 even if [[when]] [[one]] ever

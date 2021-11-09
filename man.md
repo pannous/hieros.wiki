@@ -11,8 +11,7 @@
 men=vir
 man=wir
 Mensch=Warrior
-mensch=worry
-𓏠 𓈖 𓈙 
+mensch=worry (𓏠 𓈖 𓈙 𓐎 𓏤)
 
 Geber ࠂࠁࠓࠀ‎ gabra גֶּבֶר‎ géver gŵr(Welsh) > wir/vir  
 

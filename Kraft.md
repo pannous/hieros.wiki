@@ -28,7 +28,9 @@
 
 𓍯 𓄿 𓈙 𓀠 | strong | [[reverse]]
 
+
 𓋴 𓄊 𓂋 𓂡 strengthen ( make strong, powerful)  𓋴s𓄊t𓂋re𓂡then
+𓋴 𓄊 𓂋 𓂡 strength <> strike 𓀜 hit
 𓋴 𓄊 𓂋 𓂡 strong stark > sərt শক্ত śôkt erőszak सहस् sahas >  sila
 𓄊 𓋴 𓂋 𓂡 •Kraft
 

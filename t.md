@@ -3,9 +3,11 @@ c 	[[𓍿]]
 D 	[[𓏏]]  Delle/Tell  
 δ 	[[𓂧]]  dast/cheiro  
 t       𓏏 Tell/Delle/citadel [[𓊘]]  
+ta  [[𓏝]] [[𓇿]] <> ter 𓇾 [[3]]
+two [𓈇](𓈇) tawi [𓏮](𓏮) [[2]]
 tz      𓏏 tits 𓏏𓏏[[𓂑]][[𓂒]] ••  
 th⇨s 	𓏏  
-tc⇨k   𓎟  
+tc⇨k   [[𓎡]] 𓎟  
 tz⇔dz  𓄑 𓂎  
 ƒyt	𓆑  
 ƒit	𓇋  
@@ -14,7 +16,7 @@ tai 台	𓍔  (table/theke/desk/stage/station…) ⇔ 𓊨 stair/stand 𓊢 then
 tan     𓌙 <?> 𓌘  
 eidan?  𓆇  
 tag/end 𓏴  
-turn/dreh 𓎛 > hair  
+turn/dreh [[𓎛]] > hair  
 st      [[𓂑]] ⋍ Büste bust 𓃀𓏏𓄹 brust breast  
 [[2]] 	[[𓏮]] [[𓈋]] 𓏏𓏏[[𓂑]]  
 [[3]]   treen>teen>san 𓆷𓈉𓈗 thalasea  

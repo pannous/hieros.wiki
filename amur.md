@@ -1,4 +1,4 @@
-Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare ⇔ [[measure]] ?  
+Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר‎ má'ger möger ⇔ [[measure]] ?  
 
 [[𓌹]][[𓌸]][[𓌻]][[𓍁]]  
 
@@ -49,6 +49,9 @@ dj
 𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  wish, desire | craved greed
 𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  favour | cared greatings 𓆊 …
 𓐍 𓈖 𓌰 𓅓 𓋴 𓏏 | friend | conmesseat
+
+𓐍 𓇋 𓇋 𓀔 gyerek chired <> [[care]]
+
 
 Home<Kammer<chamber Hammer<Kummer<champsai :  
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  

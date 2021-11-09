@@ -4,7 +4,7 @@
 
 𓈖 vn ~ when one “von” <> donde 𓏏 𓈖 𓏮 𓌙 𓅯 𓈐  whence ? where ?
 
-𓇋𓏲 𓇋𓈖 <> even if ever
+𓇋𓏲 𓇋𓈖 <> even if when one ever
 
 [[𒉕]] gen / gan / [[𒃶]]/[[𒃷]]? [[𒂷]] ga [[𒂵]] **given** ᵍwhen  
 

@@ -65,9 +65,12 @@ q	Ϧ	ϧ	khai chei C x ↔ dh
 
 
 ### Coptic prefixes  
+zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
-zu- ⲉ-  to  
+ⲉⲣ- er-   ⲕⲟⲩⲣ:deaf => ⲉⲣⲕⲟⲩⲣ become deaf [[causative]]
+ⲉⲣ- ver-  
+ⲉⲣ- zer-
  ⲉⲧⲟⲟⲧ⳼   into the handsof  
  ⲉϩⲣⲉⲛ-  against, meet  
 ⲛⲧⲁ⳼      that which is mine (ante I)  
