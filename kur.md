@@ -2,7 +2,7 @@ KUR international mega root cluster of urbanization (and Egyptian variants)
 
 It was of outmost importance to Indo-**Ger**manic pioneers.  
 
-[[𓊖]] √QVRt⁴ ⊕  < G-B-R كبير 🏔 > G-R-B-ᵀ [𓅨](𓅨) > ᶜorbit 𖥕 [[𓇽]]  
+[[𓊖]] √QVRt⁴ ⊕  < G-B-R كبير баир bayır 🏔 > G-R-B-ᵀ [𓅨](𓅨) > ᶜorbit 𖥕 [[𓇽]]  
 [[𓐍]]𓇳𓇶 [KARAD](Kurd) Kreis car عربية circle  
 [[𓏴]] cross [[χ]] [[𒉽]] ⇔ γροθ ⇔ [[Kreis]] [[𓐍]] [[kur]] [[𓊖]] !  
 
@@ -91,6 +91,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓂚](𓂚) guerre/archer ܩܪܒܐ‎ qarbā® 𓊤𓏲𓇋𓇋𓏱 gwar 𓀍 kwarrior 𓎡𓆑𓂝𓁹 𓀐  
 [𓀗](𓀗) 𓎡𓎛[𓎡𓎛](duplication) γέρω gero hiero greis (high age)  
 [𓅨](𓅨) ḡurāb غُرَاب‎ = Rabe = herb, very great [𓅨](𓅨)𓂋𓏏 √gVrt [𓊿](𓊿)  
+[[𓅙]]𓃀𓏏𓊌 кирбес kirbes кирпич kirpič (chert bricks) <> Kiebitz, 𒍏 Quartz  
 [𓁷](𓁷) Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf  
 [𓁷](𓁷) Geber G-B-R ⇔ C-P-R-t Super Duper > Cyber > Hyper > Über > [para](para),pro,vor,fore, 𓁷 [VIR](VIR)  [Super](Super) roots  
 [[𓏜]] գիրք  ɡiɾkʰ Werk ⇔ [[Band]] [Encyclo](circle)pedia  
@@ -247,7 +248,7 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
 [[𒃲]] *Gur [𓅨](𓅨) Gul ⇔ 𒐼 Šar ⇔ 𒆳 KÚR ⇔ 𒃼 Gar  
 [[𒌷]] Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters Γ𒂅𒂆 Gammas  
 [[𒂡]] KESH/KEŠ casa 𒆟 Kreuz! 𓋹 ancearth 𒀭𒆠𒁴 𓃶  
-[[𒍏]] urud Erz (pures) քար kʿar chert kʰɑɾ(z) Quartz stone !!  
+[[𒍏]] urud Erz (pures) քար kʿar chert kʰɑɾ(z) Quartz stone gur@Albanian !!  
 [[𒊬]] SAR garden / scribe  
 [[𒆸]] [GUR](gur)4 (KUR4) (BIG|GAP!!)  𒆼 Gar HA …  
 𒆸𒆹𒆺𒆻𒆼𒆽𒆾𒆿𒇀𒇁𒇂𒇃𒇄𒇅𒇆𒇇𒇈𒇉𒇊𒇋𒇌𒇍𒇎𒇏𒇐𒇑𒇒𒇓𒇔𒇕𒇖𒇗𒇘𒇙𒇚𒇛𒇜𒇝𒇞𒇟𒇠𒇡𒇢𒇣𒇤𒇥𒇦𒇧𒇨𒇩𒇪  

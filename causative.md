@@ -11,6 +11,11 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ  
 𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
 
+𓁹 ⲓⲉⲣ ~ ⲓⲣⲓ [[faire]] > ver… [[re]]-… [[ⲉⲣ]]- er-…  ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new
+
+Ubiquitous prefixes in IE languages.
+Contrast the repetitive component of re- versus the causative component of german er ir- *uʀ- ver… <> over [[faire]]
+
 [𓂦](𓂦) secret  𓏴 ⇨  
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  
 
@@ -74,6 +79,7 @@ Kante ⇨ Secante
 greg ⇨ segregate  
 ism ⇨ seism ?  
 midi ⇨ semi  
+mind => 𓄣𓏤 𐌼𐌿𐌽𐌰𐌽 munan => smaoinich [[ver]]meinen
 hand ⇨ send  
 equal ⇨ sequel ?  
 quest ⇨ sequester  

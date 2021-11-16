@@ -2,14 +2,23 @@
 
 [𓇋](𓇋)[𓂋](𓂋) [[conditional]] if ⲓⲥϫⲉ , ⲓⲥϫⲉⲕ, ⲉϣⲱⲡ, ⲉⲓϫⲉ either  
 
-ار‎ (ar) Bakhtiari: Persian! < اگر‎ (agar)  
+𓄣 | think, suppose | #JB given > if 
+𓇋 𓃀 𓀁 | think, suppose | IF / OB … / fthpoδ suppose !!
+𓇋 𓃀 𓃙 𓀁 | suppose, think | if … 
+𓇋 𓃀 𓃙 𓀁 | suppose | if … اِفْتَرَضَ‎ iftaraḍa
+𓇋 𓃀 𓃙 𓀁 | suppose | if … прыпусці́ць prypuscícʹ 𓃙 p-r предпола́гам predpolágam
+𓇋 𓃀 𓃔 𓀁 | think, suppose | 
+𓇋 𓃀 𓃔 𓇋 𓏊 | ladanum ? | 
+𓇋 𓃀 𓂋 𓎯 𓏋 𓏥 | ladanum | 
 
-Turkish: eğer WANDERWORD!  
-Persian: اگر‎ (fa) (agar)  
-Hindi: अगर (hi) (agar)  
+𓇋 𓂋 ار‎ ar @Persian! < اگر‎ agar  
+
+Turkish: eğer [[WANDERWORT]]  
+Persian: اگر‎ (fa) (agar)  
+Hindi: अगर (hi) (agar)  
 Russian: егер eger > ко́ли kóli kalau  
-Pashto: که چېرې‎ (ka čere), که‎ (ps) (ka)  
-Balkan: а́ко (bg)  
+Pashto: که چېرې‎ (ka čere), که‎ (ps) (ka)  
+Balkan: а́ко (bg)  
 ruguo ruo若 < ROCK/Agade  
 
 𓇋𓂋 iɣ @ Berber <> 𓂋 ɣer > àr

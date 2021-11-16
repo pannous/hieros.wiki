@@ -1,8 +1,8 @@
-C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] truce  
+C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] merito µWahrheit <> worthy(ness)
 
 [[𒈦]]𒈦 mašmaššu (magician) <> [[math]] [[magic]] [[charm]]
 
-𓁦 מְצִיאוּת‎ metzi'út ma[[seid]] 𓋬 ⇔ Dasein (reality)  
+𓁦 מְצִיאוּת‎ metzi'út ma[[seid]] 𓋬 ⇔ Dasein (reality; existence)  
 𓁦 מְצִיאוּת‎ metzi'út ממשות‎ mamashút mathematics  
 
 𓅠 𓅓 מְצִיאָה‎ metsi'á, “find”  
@@ -71,5 +71,7 @@ Maat ⇔ [[machete]] ⇔ Macht
 
 𓆷 𓄿 𓏲 𓄹 𓏥 | weight, worth, value |  
 
+merit
+mirë = good@Albanian
 
 maat music mystic?

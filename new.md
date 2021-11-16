@@ -1,1 +1,20 @@
 [𓇷](𓇷)  
+[[𓌴]] 𓏛 new  <> nau™ 𓈖 
+𓌳 𓏏 𓏛 | a new thing 
+𓌳 𓅱 | (adj. and v.) new | neuer
+𓌳 𓅱 𓃬 | (pl.) lions | NL shift
+
+ⲕⲉⲛⲏ, ⲕⲉⲛⲟⲥ ↔ ⲕⲁⲓⲛⲟⲥ  ⲕⲉ/ⲕⲁⲓ? new
+
+ⲍⲉⲛⲉⲁ   🇬🇷 f. race, family, generation ↔ genos, kin
+ⲍⲉⲛⲉⲁ   🇬🇷 f. new, recent : genea [[ge]]new genial
+
+ⲇⲓⲁⲑⲏⲕⲏ  Diatheke: the new testament
+
+ⲃⲉⲣⲓ        adj. new, (very) young; n. new thing,young person ↔ BORN ↔ cheri! <<<
+ⲙⲃⲉⲣⲓ    adv. newly, recently
+ⲓⲣⲓ ⲛⲃⲉⲣⲓ    make new, renew
+ⲉⲣⲃⲉⲣⲓ   ↔ to become new
+ⲙⲉⲧⲃⲉⲣⲓ  f. newness, youth (mit.früh <> [[meta]] [[proto]])
+
+ⲓⲣⲓ ⲛⲃⲉⲣⲓ    [[re]]new 

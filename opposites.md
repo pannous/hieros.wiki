@@ -14,6 +14,8 @@ zzifi f day vs zzifi m night vs
 deed : misdeed 𓊃 𓊪 𓊗 (?)
 𓂭 𓂝 wrong, cursed  : 𓂝 𓈎 𓄿 𓂭 𓂭 accurate, correct !
 [[𓃡]] growl / 𓐍𓂋[[𓊤]] [[cry]] <> [[𓎼]]𓂋𓀁 Gris=Gram 
+bien/bono : bane(ruin,curse) 
+𓃀 𓇋 𓈞 𓄑 𓀁 | good deed : 𓃀 𓇋 𓈖 𓅪 | evil 
 
 dys ↔ : sys →←  [[𓊃]]𓈙 disk / Schüssel
 

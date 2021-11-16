@@ -3,6 +3,11 @@
 𓀁 ᶥⲕᶥ EGO ich [[pronouns]]  
 𓀁 क qui que ki  
 
+[[𓁹]] me=ego/eye/I
+[[𓁹]] -oj Albanian verb suffix 
+
+
+
 [[𒌑]][[𒊌]] (ú-uk, “I”) Ich, ego  
 
 waga 我が "my; our" and ware 我 "I; oneself; thou" [[are]]  

@@ -10,7 +10,7 @@
 𒆷𒀀𒈠𒀭  'nāma'  [𒆷=NA¬](𓂜)  
 𓂋 𓈖 kwan55 @ Kra-Dai (𓂋⋍Korn)  
 
-[[𓈖]] [[𓏮]] [nam](name)  = nämlich 𓈖[[𓇋𓇋]]  
+[[𓈖]] [[𓏮]] [[nam]]  = nämlich 𓈖[[𓇋𓇋]]  
 
 Hieroglyphic names are **not** suitable for language familiy identification!  
 Apart from [[Phono-semantic matching]], because of lacking vowels there is just too much leeway, given a few consonants!  

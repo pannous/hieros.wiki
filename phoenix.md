@@ -1,8 +1,44 @@
-ⲃⲏⲛⲓ , ⲃⲉⲛⲓ  
-𓃀 𓈖 𓏌 [𓅂](𓅂) heron ⋍ bennurang  
-𓃀 𓈖 𓏌 [𓅱](𓅱) 𓅣 heron ben.huron  
+# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)
 
-鹏 peng2	phoenix!  
+𓃀 𓈖 𓂋 𓇋 𓏏 𓇜  ᴾboinritia > Phønitia
+𓊪 𓃹 𓈖 𓏏 [[Punt]] > Phønitia > Phoenicia > LeBanon > levante
+
+ⲃⲏⲛⲓ , ⲃⲉⲛⲓ  
+𓃀 𓈖 𓏌 [𓅂](𓅂) heron ⋍ bennurang “Bennu” bird
+𓃀 𓈖 𓏌 [𓅱](𓅱) 𓅣 heron ben.huron <> phoenix 𓅡 pyro.niao ?
+𓃀 𓈖 𓏌 [𓅂](𓅂) •[[ה]]brn he'bronze he'brown > hebron > Hebrew, heron
+𓍲 𓈖 𓏏 𓏮 𓅣||heron| bunt? ᵠheronit? <> pyro [[fire]]
+
+𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | ⲃⲉⲗϩⲱⲗ belhōl بلحة‎ balaḥa <
+𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | φοῖνιξ phoînix 𐀡𐀛𐀐 po-ni-ke 𐀡𐀛𐀑𐀠 po-ni-ki-pi (𐀠:[[fruit]]?)
+𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine | palmula@Latin
+
+φοῖνῐξ • (phoînix) m (genitive φοίνῑκος); third declension
+    1. purple or crimson 
+    2. palm tree 
+    3. date (the fruit of the date palm)
+    4. phoenix, the mythical bird derived from Egyptian mythology
+    5. (music) A guitar-like instrument invented by the Phoenicians 
+
+Most interestingly almost all forms are already present in Egyptian, including 5.) :
+𓃀 𓈖 𓏏 𓆱 | harp | φοῖνῐξ : phoînix, a guitar-like instrument 
+
+«The relationship in the sense of 'mythical bird' and Egyptian bnw (“phoenix, Bennu bird”) is clear.»
+
+𓃀 𓅡 𓄿 𓎛 𓂺 penis  <> [[phoenix]] 𓅡 <> phallus, Bacchus  
+𓃀 𓈖 𓈖 𓂺 | become erect (of male), overflow | boner <> penis 𓂸 
+
+𓃀 𓈖 𓂋 𓇋 𓇋 𓏏 𓏮 𓇜 𓀜 𓀀 𓏥 | confectioners | panchrestārius => panchre > באַקן‎ backen <> pan:bread fouângner : bake
+
+πάγχρηστος (pánkhrēstos, “good for all work”)
+
+
+Phoenix <> Murex [[𒈲]] MUŠ   
+In Sanskrit, a snail-shell is called भूनाग bhūnāga which literally means bhū (earth) + nāga (serpent). ⲛϭⲏϫⲓ purple
+
+According to Herodotus early Phoenician settlers “came via the red sea”, which makes the Punt connection credible.
+
+鹏 peng2 phoenix!  
 凤 feng4  
 凰 huang2 (red-horange-yellow  fire-bird)  
 网 wǎng fang 𓅂 fangs  
@@ -15,6 +51,31 @@ Proto-Germanic *frankô (“javelin”).
 [𓆄](𓆄) Shu ⇔ FeaShur 𓆅𓆄 βeta 𓇋Feather ⲃⲏⲛⲓ , ⲃⲉⲛⲓ phoenix  
 
 𓅣 ⋍ 𓅥 notice "ph" ligature  
-
-𓍲 𓈖 𓏏 𓏮 𓅣||heron|  
+ 
 𓎛 𓃀 𓅡 𓄿 𓃀 𓅡 𓄿 𓂻 waddle ←?  ⇔ Heron  
+
+<> פֻוָ֕ה‎ (p̄u·wāh, “a clan's name”) & Arabic فُوَّه‎ (fuwwah, “madder”), a plant whose root yields purple-red dye. 
+
+→ Latin: phoenīx
+→ Old Armenian: փիւնիկ (pʿiwnik), փիւնիկս (pʿiwniks), փիւնիկոս (pʿiwnikos), փիւնիքս (pʿiwnikʿs), փոնիքս (pʿonikʿs)
+    → Armenian: փյունիկ (pʿyunik) 
+    → Old Georgian: ფუვინკაჲ (puvinḳay)
+→ Old Georgian: ფჳნიქსი (pwiniksi)
+
+
+𓆼 𓈖 𓈖 𓏏 | variety of date-palm | <> ተምር tämər ?
+
+ϫⲁⲫⲁⲧ       pl. fibers of palm tree <> date / ⲫⲁⲧ phnait?
+ϩⲛⲁⲩ        m. flowering branch of palm
+ϣⲑⲱⲧ        f. rope of palm fibres
+ⲭⲁⲡϣⲟ       m. immature thorns on palm leaves
+ⲥⲉⲣⲃⲛⲛⲉ      thorn of date palm : ⲥⲉⲣⁿ @ ⲃⲛⲛⲉ ~ Palme > palmula ⲃⲉⲗϩⲱⲗ belhōl بلحة‎ balaḥa (date)
+
+תמרתה‎ Tamerita, red tumartā תּוּמַרְתָּא‎ (date)
+
+𓍘 𓅓 𓋴 𓏞 crimson ϭⲏϫⲓ ⲛϭⲏϫⲓ
+
+𓃀 𓈖 𓏏 𓏢 | harp | bent Band (Gummi) / banjo bandore bandurria
+𓃀 𓈖 𓏏 𓏢 | harp | Latin pandura, pandurium, a musical instrument of three strings
+𓃀 𓈖 𓏏 𓏢 | harp | Ancient Greek πανδοῦρα (pandoûra, “three-stringed lute”). Compare pandore, banjo, mandolin <> 
+𓃀 𓈖 𓏏 𓆱 | harp | φοῖνῐξ : phoînix, a guitar-like instrument invented by the Phoenicians

@@ -20,7 +20,7 @@ N : NG M L ain on vn nv
 O : A E I O U H on or  
 P : B PH F V W  
 Q : KU CU G KV GV QR KR GR  
-R : A E L air  
+R : A Ä E L [GH](gr) air  
 S : Š Z C CH SH ⇨ G J … δ TH ⇨ T D  
 T : D TH TZ δ ⇨ S …  
 U : A E I O U V W phu bu  
