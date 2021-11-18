@@ -78,8 +78,8 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 
 
 Wanderwords not directly familiar to the english ear:  
-𓃹 𓈖 𓈙 𓍄 чана çana санки sanki sáňky@Czech,Chechen сань Proto-Slavic *sanь. + Tatar / Turkmen
 𓃹 𓈖 𓈙 𓍄 սահնակ sahnak (sledge מִזְחֶלֶת‎ [mi](ma)zhelet) шейни́чка šejníčka >  са́нкі sánki, са́ні sáni  
+𓃹 𓈖 𓈙 𓍄 чана çana санки sanki sáňky@Czech,Chechen сань Proto-Slavic *sanь. + Tatar / Turkmen
 𓃀 𓎛 𓊃 𓄑 𓃔 | calf | becerro 𐰉𐰆𐰕𐰍𐰆‎ buzaɣu borjú > 𒀫 būru™  
 𓏏 𓍯 𓄿 𓀁 | claim | दावा dāvā® دَعْوَى‎ daʿwā < [[darben]] bedarfen > দাবী dabī դաւի dawi դավա dava @ Turk, ARAB etc  
 𓄿 𓏏 𓆑 | be crowned| թագ tʿag tāg@Parthian 𐫟𐫀𐫡𐫤𐫀𐫃‎ xʾrtʾg /xārtāg/ “crown of thorns” PIE ˢteg- “to cover” (versteck)  

@@ -1,5 +1,8 @@
 # proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”
 
+Excessive prefix in myriad similar forms and meanings:
+[[proto]] protho first fore vor for pre per für par [[para]]
+
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ⋍poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS  
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Protheus? !!! Pater Vater Petrus++++ <<  
 

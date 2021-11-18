@@ -20,6 +20,7 @@ contrast VERSUS
 
 𓎛𓆰𓈖𓎨 hinder,encumber,obstruct < contra… ⇔ Kante, Schranke?  
 
+𓇋 𓍿 𓈖 𓏌 𓅱 𓂡 | opponent | <> 𓃀 𓍿 𓈖 𓏌 𓅱 𓂝 𓀀 | rebel | √back?
 
 ⲕⲟⲣϫ⳼ ↔ ⲕⲱⲣϫ [[cut]] down  ⇔ kurz, kürzen [[core]] [[ground]]  
 

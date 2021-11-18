@@ -3,7 +3,8 @@
 
 𒁀𒉡[[𒌑]] 𒃮𒊏 ba-nu-ú qab-ra : bone grab-à : progenitor(s) in the grave  
 
-bone 뼈 ǂàã ba.one pa.on bone 骨 ほね hone  
+[[𓃀]] bone 뼈 ppyeo ǂàã ba.one pa.on bone 骨 ふに, funi 骨 ほね hone  Bein, Gebein
+[[𓃀]] пакарь pakarʹ ракьа ᴾrakḷa  [[р]] [[pro]]
 
 𓈎 𓋴 𓌟 qrs™ **Кость** > עצם etzem Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁‎ 𒄩𒀀𒀸𒊭 ḫāssa  
 𓈎 𓋴 𓌟 **ⲕⲁⲥ** = Кость ⇔ Csont ⇔ süňk?  

@@ -12,9 +12,9 @@ F : V B PH P E W
 G : CH K Z DJ Š C Q [R](gr)  
 H : * A E I O U HR CH K G  
 I : A E I O U ain air il vi wi fi  
-J : I G DJ Š  
+J : I Y G DJ Š LL? 
 K : C CH G Z [[DG]]  
-L : R N LL Y I A …  
+L : R N Y J I A …  
 M : N MW MB lam  
 N : NG M L ain on vn nv  
 O : A E I O U H on or  
