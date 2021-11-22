@@ -4,6 +4,9 @@
 
 𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ (xratu) ([[α]]:alPha!)  
 
+𓂧 𓄿 𓇋  χειρόομαι kheiróo[mai](make) (subdue) 
+𓂧 𓄿 𓇋 𓂋 𓌗 𓀜  կառավարել kaṙavarel (control)  <> κρατέω kratéō √[[car]]
+
 [[𓌂]] 𓐍 𓏏 κρατία < Kraft > …cracy ⇔ 𓈎 𓋴 𓌟 causa cause [[𓋴]] 𓏙 causative  
 
 𓋴 𓋾 𓈎 𓏛 | cause to rule, install as ruler |  

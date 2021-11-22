@@ -2,6 +2,8 @@
 
 [[𓂧]]- αντ- αντι- anti- “counter”  
 
+𓌢 𓈖 𓏌 𓏲 𓀀 𓀀 counterpart contestants companion <> twin
+
 𓍲 𓈖 𓏏 √[[contra]]?  
 𓍲 𓈖 𓏏 𓀜 contradict ⇔ 𓈖 𓏏 anti  
 

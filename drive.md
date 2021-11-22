@@ -29,6 +29,9 @@ Treiben < 𓃒 [[Taur]][[ben]]
 𓐍 𓊃 𓂋 𓎝 𓀜 | dispel, drive away ( evil etc ), clear (a road), remove (dirt) |  
 𓐍 𓊃 𓂸 𓏏 𓃒 | cow | gras? [[cattle]] / Kaspien [[Taur]] 𓏏 𓃒  
 
+# drive <> control (tribes!)
+𓂧 𓄿 𓇋 𓂋 𓌗 𓀜 | control (a tribe)| 
+
 chase ⇔ cattle  
 Treiben < 𓃒 [[Taur]][[ben]]  
 
