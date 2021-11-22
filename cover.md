@@ -1,13 +1,13 @@
 *cover* is a [Eurasian](PIE) super root  
 
 𓎡 𓄿 𓊪 𓄿 𓊪 𓇮||cover| חפז châpha  
-𓎡 𓄿 𓊪 𓏏 𓆳 covered
+𓎡 𓄿 𓊪 𓏏 𓆳 covered  
 𓍿 𓊪 𓎛 𓏏 𓉐 cavern | cyphert covert  
 
 cover in english and semitic languages are almost the same word, either very old cognates or a loan word.  
 However the semitic branch is much broader and at its center is the word  
 
-Altaic: k[ā]p'á to cover, sack: Tung. *kup-; Mong. *kab-t-; Turk. *Kāp; Jpn. *kàmpú-. PTung. *kup-
+Altaic: k[ā]p'á to cover, sack: Tung. *kup-; Mong. *kab-t-; Turk. *Kāp; Jpn. *kàmpú-. PTung. *kup-  
 
 𓎼 𓄿 𓃀 𓂢 kaf = arm  
 𓂝 𓆑 𓈖 𓀜 𓏛 cover  

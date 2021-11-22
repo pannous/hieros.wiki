@@ -2,7 +2,7 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 
 𓀔 [[𐎄]] बेटा beṭā बेटी beṭī born bambino  
 𓐍𓇋𓇋𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child,  𐎊𐎍𐎄 yld > הlad יֶלֶד‎  
-𓐍 𓇋 𓇋 𓀔 a child agrud  ahyuy arrac, aḥzaw   aħənžia, řƀəẓẓ lɛil, arba, iširri afrux
+𓐍 𓇋 𓇋 𓀔 a child agrud  ahyuy arrac, aḥzaw   aħənžia, řƀəẓẓ lɛil, arba, iširri afrux  
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī scird ѥti [[kid]]  
 [𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child ⇔ Marien 𓆣  
 𓄟𓋴𓏯 child  «Mäuschen» Maise / Mose / µNaisser / Messil / ಮಗು magu / منداڵ‎ mindall  
@@ -14,17 +14,17 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 𓎛 𓇬 𓈖 child  
 𓎛 𓃹 𓈖 𓀔 child ⇔ ben [𓃹](𓃹)  
 
-𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : 𓇋-[[child]] ( [[𓇋𓇋]] Y < LL)
-𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : child > יַלְדָּה‎ yaldá  <> [[lad]] יֶלֶד‎ yéled  
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : 𓇋-[[child]] ( [[𓇋𓇋]] Y < LL)  
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : child > יַלְדָּה‎ yaldá  ⇔ [[lad]] יֶלֶד‎ yéled  
 
-𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 child < chird ([[𓇋𓇋]]𓏏 reeds)
-𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 יֶלֶד‎ yéled < yaro™ > уол uol oğul уул oglan™ <> ייִנגל‎ yingl (Germanic [[rn]] shift )
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 child < chird ([[𓇋𓇋]]𓏏 reeds)  
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 יֶלֶד‎ yéled < yaro™ > уол uol oğul уул oglan™ ⇔ ייִנגל‎ yingl (Germanic [[rn]] shift )  
 
-# ‘chinese’ reconstruction
-𓇋 𓇋 𓏏 𓀔 •rands > 𓇋 𓇋 𓏏 𓀔 -lands -𐌻𐌴𐌳𐍃 -𐌻𐌴𐌸𐍃 (e.g. Heiland Heliand)
+# ‘chinese’ reconstruction  
+𓇋 𓇋 𓏏 𓀔 •rands > 𓇋 𓇋 𓏏 𓀔 -lands -𐌻𐌴𐌳𐍃 -𐌻𐌴𐌸𐍃 (e.g. Heiland Heliand)  
 
 𓈖𓐍𓈖[𓀔](𓀔)𓀀 Ahn-Kinder (ancestors)  
-𓋴𓈖𓐍𓈖𓀔 cunug = Kind genes child @ Somali
+𓋴𓈖𓐍𓈖𓀔 cunug = Kind genes child @ Somali  
 𓋴𓈖𓐍𓈖𓀔 snug nuckeln/nurse/nurture 𓀔  
 𓋴𓂧𓈖  𓋴𓆓𓈖𓈖𓍖 carry (child)  seeden Schienen --  
 
@@ -48,11 +48,11 @@ person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā 
 
 Egyptian pun, association or greek misunderstanding:  
 Ἁρποκράτης Har-pa-khered "Horus the Child" God of SILENCE:  
-khered <> 𓎼 𓂋 𓀁  خَرِسَ ḵarisa خرس ḵiris <> خَرَسَ ḵarasa 𓎼 𓂋 𓍅 𓀁 lie 
-𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care <> ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر‎ kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen
-𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care <> ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ‎ kheresh کھڕ‎ khirr @Kurd gehörlos (PSM) κωφός  ⲣ~ωφ phr ?
-𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care <> kerr (ku), guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd
+khered ⇔ 𓎼 𓂋 𓀁  خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ ḵarasa 𓎼 𓂋 𓍅 𓀁 lie  
+𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر‎ kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
+𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ‎ kheresh کھڕ‎ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  
+𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ kerr (ku), guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd  
 
-𓐍𓇋𓇋𓀔 gyerek chired <> [[care]]
+𓐍𓇋𓇋𓀔 gyerek chired ⇔ [[care]]  
 
 [Genesis](Genesis) [𓅬](𓅬)[𓅭](𓅭)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)𓄠𓋤[Moses](Moses)  

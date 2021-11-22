@@ -3,21 +3,21 @@
 opposites are often related, because in all other semantic dimensions they are identical, as can often be seen in the synthesis.  
 
 Examples:  
-𓂜𓈖 ein إِنْ ʾin  vs إِنْ 𓃹 ∃ 
+𓂜𓈖 ein إِنْ ʾin  vs إِنْ 𓃹 ∃  
 [[guest]] : host  
 balt : black  
 vostok : west  
-drag : trag : tura (push) tear   
-day [[𒌓]] : iḍ (night)   
-zzifi f day vs zzifi m night vs 
+drag : trag : tura (push) tear  
+day [[𒌓]] : iḍ (night)  
+zzifi f day vs zzifi m night vs  
 [[ante]] :[[anti]]  
-deed : misdeed 𓊃 𓊪 𓊗 (?)
-𓂭 𓂝 wrong, cursed  : 𓂝 𓈎 𓄿 𓂭 𓂭 accurate, correct !
-[[𓃡]] growl / 𓐍𓂋[[𓊤]] [[cry]] <> [[𓎼]]𓂋𓀁 Gris=Gram 
-bien/bono : bane(ruin,curse) 
-𓃀 𓇋 𓈞 𓄑 𓀁 | good deed : 𓃀 𓇋 𓈖 𓅪 | evil 
+deed : misdeed 𓊃 𓊪 𓊗 (?)  
+𓂭 𓂝 wrong, cursed  : 𓂝 𓈎 𓄿 𓂭 𓂭 accurate, correct !  
+[[𓃡]] growl / 𓐍𓂋[[𓊤]] [[cry]] ⇔ [[𓎼]]𓂋𓀁 Gris=Gram  
+bien/bono : bane(ruin,curse)  
+𓃀 𓇋 𓈞 𓄑 𓀁 | good deed : 𓃀 𓇋 𓈖 𓅪 | evil  
 
-dys ↔ : sys →←  [[𓊃]]𓈙 disk / Schüssel
+dys ↔ : sys →←  [[𓊃]]𓈙 disk / Schüssel  
 
 śym 𓊃 ⋍ 𓍿𓊃[[𓋭]] sys  
 
@@ -60,9 +60,9 @@ appealing vs appalling
 
 𓂸 𓏏 𓁐 | mother | parent pennt cunt  
 
-KUR Mountain <>
-𓐍 𓂋 𓅱 𓀒 𓈇 𓏤 𓏪 | low-lying land | acro-core <> 𓃭 mark
-𓐍 𓂋 𓀒 | enemy | Karier? << Kardvan? …
-𓐍 𓂋 𓅱 𓀒 | enemy | Crete Kurwa
+KUR Mountain ⇔  
+𓐍 𓂋 𓅱 𓀒 𓈇 𓏤 𓏪 | low-lying land | acro-core ⇔ 𓃭 mark  
+𓐍 𓂋 𓀒 | enemy | Karier? << Kardvan? …  
+𓐍 𓂋 𓅱 𓀒 | enemy | Crete Kurwa  
 
 

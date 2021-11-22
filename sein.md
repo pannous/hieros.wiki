@@ -5,7 +5,7 @@
 [[𓃹]][[𓃺]] Being < 𒂗 [[𓆤]] 𓆥  
 [[𓆑]] [[𒁉]] Be Being, Es Bist  
 
-𓂜𓈖 ein إِنْ ʾin ≠ إِنْ ʾin 𓃹 ∃    sein ≠ sans [[opposites]]
+𓂜𓈖 ein إِنْ ʾin ≠ إِنْ ʾin 𓃹 ∃    sein ≠ sans [[opposites]]  
 
 
 Ⰵ   Jestu   Jestu   Є, Е, Э, Ё  /ɛ/     Jestъ   Yest    is/exists   Possibly Samaritan īy ࠄ‎ or Greek sampi ϡ[30]  

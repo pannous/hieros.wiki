@@ -1,2 +1,2 @@
-[𓄲](𓄲) over > 𓏲 vr
-over < [[super]]
+[𓄲](𓄲) over > 𓏲 vr  
+over < [[super]]  

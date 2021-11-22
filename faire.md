@@ -2,14 +2,14 @@
 1. faire [𓅨](𓅨)[𓅩](𓅩)  
 2. gir=go [𓅪](𓅪)[𓅫](𓅫) [𓂻](𓂻)  
 
-[Verbs](Verbs) often have prefix:
-𓁹 ⲓⲉⲣ ~ ⲓⲣⲓ <> [[faire]] > [[re]]-… [[ⲉⲣ]]- er-… ver… [faire](causative)
+[Verbs](Verbs) often have prefix:  
+𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ [[faire]] > [[re]]-… [[ⲉⲣ]]- er-… ver… [faire](causative)  
 
-ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new
+ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
 
-From Middle High German ver-, from Old High German far-, from a mixture of Proto-Germanic *firi-, *fra-, *furi- and other similar particles. Cognate with English for-, Dutch ver-, Yiddish פֿאַר־‎ (far-), Gothic 𐍆𐌰𐌹𐍂- (fair-), 𐍆𐌰𐌿𐍂- (faur-), 𐍆𐍂𐌰- (fra-), Latin per-. 
+From Middle High German ver-, from Old High German far-, from a mixture of Proto-Germanic *firi-, *fra-, *furi- and other similar particles. Cognate with English for-, Dutch ver-, Yiddish פֿאַר־‎ (far-), Gothic 𐍆𐌰𐌹𐍂- (fair-), 𐍆𐌰𐌿𐍂- (faur-), 𐍆𐍂𐌰- (fra-), Latin per-.  
 
-It belongs to the Eurasian [[Proto]] pro per for für … preposition cluster with slightly different connotations <> fore
+It belongs to the Eurasian [[Proto]] pro per for für … preposition cluster with slightly different connotations ⇔ fore  
 
 
 
@@ -18,4 +18,4 @@ Turkish: var (tr)
 Norwegian: vera (nn), vere (nn)  
 Ladin: vester [[IST]]  
 
-𓋴 𓈖 𓃀 𓏜 sane.bar <> wunderbar *-bēriz -bearing faire <> -able, -ible
+𓋴 𓈖 𓃀 𓏜 sane.bar ⇔ wunderbar *-bēriz -bearing faire ⇔ -able, -ible  

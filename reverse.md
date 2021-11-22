@@ -5,7 +5,7 @@ While permutations themselves can simply be genetic mutations of words, somethin
  One reason for perfectly reversed orthography might be that during the foundation period of writing the reading order of phrases and compound signs was not set in stone. Between cultures there might have been confusion between left to right and [right to left](right-to-left) readings.  
 
 𓂋 𓅱 𓏏 [[𓊀]] [[door]] : •𓊀𓏏𓅱𓂋 door rotated / reversed  
-𓂋 𓅱 𓏏 [[𓊀]] door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃 haurds ⲣⲟ™ [[𓉐]] [[ⲣ]]ⲟ •ports 
+𓂋 𓅱 𓏏 [[𓊀]] door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃 haurds ⲣⲟ™ [[𓉐]] [[ⲣ]]ⲟ •ports  
 
 [[𓌸]]𓂋 [amore](amur) : **roma**nce 𓂋𓌹 reverse forms:  
 𒊏𒅎 ra-im beloved 𓂋𓌹  
@@ -18,10 +18,10 @@ While permutations themselves can simply be genetic mutations of words, somethin
 𓄙 re רֶגֶל‎ régel [[leg]]@[[rind]] [[reverse]]  
 
 
-𓇋 𓃀 𓀤 | dance | ib hip hop hüpf < چاپ‎ cáp
-𓇋 𓃀 𓀤 | dance | [[hyper]] > պար par
-𓇋 𓃀 𓀤 | dance | би bï бийе biye бије biǰe@Altai бейеү beyew бити “beat” / to be
-𓇋 𓃀 𓀤 | dance | bóie <  baile < ballō βαλλίζω (ballízō, “throw”) bailarico, baileco, balada, festa, Ball <> διαbαin  
+𓇋 𓃀 𓀤 | dance | ib hip hop hüpf < چاپ‎ cáp  
+𓇋 𓃀 𓀤 | dance | [[hyper]] > պար par  
+𓇋 𓃀 𓀤 | dance | би bï бийе biye бије biǰe@Altai бейеү beyew бити “beat” / to be  
+𓇋 𓃀 𓀤 | dance | bóie <  baile < ballō βαλλίζω (ballízō, “throw”) bailarico, baileco, balada, festa, Ball ⇔ διαbαin  
 
 [[ma]]  acted as a [[reverse]] reading direction [[mark]]er :  
 𒋢 [[kuš]] կաշ kaši cushion [[reverse]]:  
@@ -54,14 +54,14 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 𓂧 𓄿 𓃀 𓆳 Traube	t-r-b | ph-r-t Fruit 𓉐 𓂋 𓏏 𓍁 𓈓  (drop|pear)  
 𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]] 𓇋 𓂋 𓊪 𓏉 | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
 𓋴 𓏌 𓎸 Sirup | Tropfen (Wein) ferment 𓇋 𓂋 𓊪 𓏉  
-𓂧 𓂋 𓆑 𓏯 𓏜 | writing | script / writ 𓆑𓂋𓂧  [[reverse]]
+𓂧 𓂋 𓆑 𓏯 𓏜 | writing | script / writ 𓆑𓂋𓂧  [[reverse]]  
 
-𓈙 𓊪 𓏏 𓁹 | blindness | слепота slepota@sleep < τυφλός thuphlós 𓈙 𓊪 𓏏 𓁹 [[reverse]]
+𓈙 𓊪 𓏏 𓁹 | blindness | слепота slepota@sleep < τυφλός thuphlós 𓈙 𓊪 𓏏 𓁹 [[reverse]]  
 
-𓊃 𓊪 𓊗 √separate [[s']][[part]] > portion porzione porção [[reverse]]
+𓊃 𓊪 𓊗 √separate [[s']][[part]] > portion porzione porção [[reverse]]  
 
 كيس‎ kīs 𓎡 Taschen | šanṭa شَنْطَة‎  çantë  
 
-[[track]] *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro [[road]] [[reverse]]d
+[[track]] *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro [[road]] [[reverse]]d  
 
 Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or per word.  

@@ -5,9 +5,9 @@ As [[article]] , like the Spanish and Romanian el Latin ille (“that one”) th
 Noun suffix -li მატყლი Tüchle ⇔ -erle -al ⇔ Adjective suffix -li -ly -tʰɛli -del (of,like) qˀvitʰɛli quittelig (yellow) ʃɑvitʰɛli schwatt  
 
 [[𓈒]] HEL AL -ile mineral  
-[[𓏴]] terminal [[AL]] < Halt End
-𓏴 Tur <> Kur 𒉽 ?
+[[𓏴]] terminal [[AL]] < Halt End  
+𓏴 Tur ⇔ Kur 𒉽 ?  
 
-AL < -ful FULL -voll  see [𓃾](𓃾) [[α]] al'pha !
+AL < -ful FULL -voll  see [𓃾](𓃾) [[α]] al'pha !  
 
-𓃴 gazelle غَزَال‎ ḡazāl < gracefull
+𓃴 gazelle غَزَال‎ ḡazāl < gracefull  

@@ -1,21 +1,21 @@
 [𓄲](𓄲)  
 
-[[𓍍]] drill
+[[𓍍]] drill  
 [𓈅](𓈅)  
-[[𓈄]] [[turn]]  #trn tongue of land <> trenn <>  [[terrain]] 𓇾
-[[𓈄]] 𓃀 | turn (to) | [[wend]]en
-[[𓎙]] 𓏤 𓆱 | spool, reel | √dreh? √circ √rad? 
-𓂝 𓎙 𓂧 𓆱 | reel | во́рот vórot √rad +++ =>
-𓂧 𓈖 𓂧 𓈖 𓂻 | traverse (a place, a way) | ziehen ! ++ ← / drehn
+[[𓈄]] [[turn]]  #trn tongue of land ⇔ trenn ⇔  [[terrain]] 𓇾  
+[[𓈄]] 𓃀 | turn (to) | [[wend]]en  
+[[𓎙]] 𓏤 𓆱 | spool, reel | √dreh? √circ √rad?  
+𓂝 𓎙 𓂧 𓆱 | reel | во́рот vórot √rad +++ =>  
+𓂧 𓈖 𓂧 𓈖 𓂻 | traverse (a place, a way) | ziehen ! ++ ← / drehn  
 
 𓇳 rad² > radiate 𓇶  da’ira [[turn]] round  
 
-𒁹 dash turned 
+𒁹 dash turned  
 𒀹 DIŠ [tenû](tenu) 𒀺  
 
 turn ⇔ [[churn]]  
 
-torque ⇔ Turkic,Arabic,Persian,Mongolian: 
+torque ⇔ Turkic,Arabic,Persian,Mongolian:  
 тэрс tərs ترس‎ թարս tʿars  (reverse) ⇔ тиреҫ tireθ “north/opposite” ⇔ [[thai]] (north-east)  
 
 𓆱 𓐍 𓏏 𓂻|||√⋍turn 退/褪 ⇔ *cr-t-ir(n) (ac)(c)retire ⇔ achter? ⇔ torque  
@@ -34,4 +34,4 @@ The mirrored version of air 𓇯 is earth 󴃙 = 𓇯𓏏 (Gardiner #N50, 0xF40D
 
 see 𓊛 vs 𓊜 [[back]] barkasse  
 
-turned ≠ [[gunu]]
+turned ≠ [[gunu]]  

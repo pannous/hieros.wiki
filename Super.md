@@ -2,7 +2,7 @@
 
 Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > ⲉⲃⲟⲗ over,para,pro,bar,vor,fore,for,ver,er.....  
 
-𓊗 SIEB <> SUPER 𓊃 𓊪 𓊗 Super… ? < Zymper Temper time
+𓊗 SIEB ⇔ SUPER 𓊃 𓊪 𓊗 Super… ? < Zymper Temper time  
 
 𓁷 Geber=man G-B-R ⇔ gubernaut C-P-R-t Super 𓁷 VIR root  
 𓎼 𓃀 𓃀 𓀭||(divinity) Geb (the Earth god)| Cheops Khufus Geos Qos  

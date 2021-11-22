@@ -1,6 +1,6 @@
 ⲫⲁϩⲟⲩ back, behind, backward, past  
 
-back baya @ [[Hausa]]
+back baya @ [[Hausa]]  
 
 [𓍕](𓍕)  [[𓐠]]  [[𓐟]]  букъ  bu͡ʊqʼ back bug : [[bend]]  
 

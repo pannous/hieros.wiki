@@ -1,15 +1,15 @@
-𓇋𓂋 ifr 𓆃 @ Berber 
+𓇋𓂋 ifr 𓆃 @ Berber  
 
 [𓇋](𓇋)[𓂋](𓂋) [[conditional]] if ⲓⲥϫⲉ , ⲓⲥϫⲉⲕ, ⲉϣⲱⲡ, ⲉⲓϫⲉ either  
 
-𓄣 | think, suppose | #JB given > if 
-𓇋 𓃀 𓀁 | think, suppose | IF / OB … / fthpoδ suppose !!
-𓇋 𓃀 𓃙 𓀁 | suppose, think | if … 
-𓇋 𓃀 𓃙 𓀁 | suppose | if … اِفْتَرَضَ‎ iftaraḍa
-𓇋 𓃀 𓃙 𓀁 | suppose | if … прыпусці́ць prypuscícʹ 𓃙 p-r предпола́гам predpolágam
-𓇋 𓃀 𓃔 𓀁 | think, suppose | 
-𓇋 𓃀 𓃔 𓇋 𓏊 | ladanum ? | rockrose raisin, prefume
-𓇋 𓃀 𓂋 𓎯 𓏋 𓏥 | ladanum | •perfume  λήδανον lḗdanon “gum” λήδον lḗdon “rockrose” 𒆷𒁷𒉡 ladinnu 
+𓄣 | think, suppose | #JB given > if  
+𓇋 𓃀 𓀁 | think, suppose | IF / OB … / fthpoδ suppose !!  
+𓇋 𓃀 𓃙 𓀁 | suppose, think | if …  
+𓇋 𓃀 𓃙 𓀁 | suppose | if … اِفْتَرَضَ‎ iftaraḍa  
+𓇋 𓃀 𓃙 𓀁 | suppose | if … прыпусці́ць prypuscícʹ 𓃙 p-r предпола́гам predpolágam  
+𓇋 𓃀 𓃔 𓀁 | think, suppose |  
+𓇋 𓃀 𓃔 𓇋 𓏊 | ladanum ? | rockrose raisin, prefume  
+𓇋 𓃀 𓂋 𓎯 𓏋 𓏥 | ladanum | •perfume  λήδανον lḗdanon “gum” λήδον lḗdon “rockrose” 𒆷𒁷𒉡 ladinnu  
 
 𓇋 𓂋 ار‎ ar @Persian! < اگر‎ agar  
 
@@ -21,19 +21,19 @@ Pashto: که چېرې‎ (ka čere), که‎ (ps) (ka)
 Balkan: а́ко (bg)  
 ruguo ruo若 < ROCK/Agade  
 
-𓇋𓂋 iɣ @ Berber <> 𓂋 ɣer > àr
-𓇋𓂋 ifr @ Hausa > if for… as for…
-𓇋𓂋 ifr > if ever…
+𓇋𓂋 iɣ @ Berber ⇔ 𓂋 ɣer > àr  
+𓇋𓂋 ifr @ Hausa > if for… as for…  
+𓇋𓂋 ifr > if ever…  
 [𓇋](𓇋)[𓂋](𓂋)  either < whether … weder < feather ⇔ entweder wieder  
 [𓇋](𓇋)[𓂋](𓂋)  wäre verily … gar ghar far for(if) falls ġefeall  
 𓇋𓂋 ⇔ [[part]] [[either]] [[or]] / [[and]]  
 
-𓇋𓂋 wäre 𓇋𓏲 wenn [[when]]
+𓇋𓂋 wäre 𓇋𓏲 wenn [[when]]  
 
 𐌾𐌰𐌱𐌰𐌹 given > 𐌹𐌱𐌰𐌹 > when / even [[if]]  
-𐌹𐌱𐌰𐌹 > إِنْ when (if) > ʾin > ∃
+𐌹𐌱𐌰𐌹 > إِنْ when (if) > ʾin > ∃  
 
-كإنّـ‎ (ka-ʔinn-, “as if”)
-لإنّـ‎ (la-ʔinn-, “because”)
+كإنّـ‎ (ka-ʔinn-, “as if”)  
+لإنّـ‎ (la-ʔinn-, “because”)  
 
-𓇋𓏲 𓇋𓈖 𓇋𓂋 even if [[when]] [[one]] ever
+𓇋𓏲 𓇋𓈖 𓇋𓂋 even if [[when]] [[one]] ever  

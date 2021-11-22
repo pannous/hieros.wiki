@@ -1,9 +1,9 @@
-𓂧 𓈖 𓋴 𓍖 𓊌 þyngd дэнс dense = weight(y) <> жин jin težina тегло́ tegló dagsen ?
-𓂧 𓈖 𓋴 𓍖 𓏜  წონა čˀɔnɑ… ծանր canr წონა c̣ona (•con…?) ⇔ 𓎷 cone stone cân nặng trọng lượng 重量
+𓂧 𓈖 𓋴 𓍖 𓊌 þyngd дэнс dense = weight(y) ⇔ жин jin težina тегло́ tegló dagsen ?  
+𓂧 𓈖 𓋴 𓍖 𓏜  წონა čˀɔnɑ… ծանր canr წონა c̣ona (•con…?) ⇔ 𓎷 cone stone cân nặng trọng lượng 重量  
 𓂧 𓈖 𓋴 𓍖 𓊌 heavy, dense سنگین sangin < [[𓊌]] سنگ‎ (sang, “stone”) ծանր żanɾ vs  
 𓂧 𓈖 𓋴 𓍖 𓊌 dense δασύς деза [[𓎛]][[𓎛]] hairy, hoarse hair 𓁸 ?  
 𓂧 𓈖 𓋴 𓍖 𓊌 •dunged > 𒂂 DUGUD [124x] = heavy, important ⇔ dank [[dunkel]]  
-𓂧 𓈖 𓋴 𓍖 𓊌 zinzer @ Berber <> dank •đinqəř > đqəř schwer
+𓂧 𓈖 𓋴 𓍖 𓊌 zinzer @ Berber ⇔ dank •đinqəř > đqəř schwer  
 
 𓅱 𓂧 𓈖 𓍖 𓏛 | weigh (on someone, of affairs) | weighting  
 𓅱 𓂧 𓈖 𓍖 𓈒 𓏥 | weightens | be heavy | weighting ⇔ EN: dense ++  
@@ -21,4 +21,4 @@
 𓃀 𓅡 𓄿 𓎼 𓈗		thick [[π]]αχύς pakhús packed  
 
 
-heavy mai nauyi   <> 𓂧 𓈖𓋴  ma.ce naugi <> Neige nieder
+heavy mai nauyi   ⇔ 𓂧 𓈖𓋴  ma.ce naugi ⇔ Neige nieder  

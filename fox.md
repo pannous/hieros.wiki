@@ -10,7 +10,7 @@ FOX ⇔ voŭk : [[Wolf]] , [[jackal]] , [[lion]] /Löwe, Räuber rw ...
 
 [[𒌑]][[𒂠]][[𒊏]] ugira (dog) ⇔ varg [[wolf]] ورگ‎ (vërg)  वृक (hi) m (vŕk)  верьгиз (verʹgiz)  воўк (voŭk) ⇔ [[fox]]  
 
-vulpeya wolf <> Welpe 
+vulpeya wolf ⇔ Welpe  
 Aromanian: vulpi  
 Prussian de lape the lupus •[[bu]]lupus  
 
@@ -39,15 +39,15 @@ Sami: rieban
 Köter cotal cocal coḳal:  
 Bats: ცოკალ (coḳal) jackal  
 vos jakkals  
-Fox FOXA Fuchs fuchsig   
+Fox FOXA Fuchs fuchsig  
 Adyghe: баджэ (bāǯ̍ă)  
 Abaza: бага (bāgā)  
-Punjabi: ਬਘਿਆੜ (baghiāṛ) [[wolf]] 
-[[wolf]] воўк (voŭk) ⇔ FOX
+Punjabi: ਬਘਿਆੜ (baghiāṛ) [[wolf]]  
+[[wolf]] воўк (voŭk) ⇔ FOX  
 
-Norman: r'nard m (Jersey) ronald? <>  Ragnarök ?
+Norman: r'nard m (Jersey) ronald? ⇔  Ragnarök ?  
 
-лисица f lisica ? listig? <> schlau sly  
+лисица f lisica ? listig? ⇔ schlau sly  
 Belarusian: ліса́ f (lisá), ліс m (lis)  
 лиғс (liǧs) Luchs = wolf :  
 Greek: λύκος (el) m (lýkos) light  
@@ -57,10 +57,10 @@ Hungarian: farkas (hu) fox⋍wolf⋍
 Latgalian: vylks fox⋍wolf⋍  
 Greek: λύκος (el) m (lýkos) light ⇔ lupos  
 
-[[𒌨]][[𒌆]] TÚG ⋍ dog 𓃡 <> 犬 ~ 大 da.ge ~ 太 tülgü tilkü тӱлгӱ [[𓃥]] <> Tücke tricky Turk?  
-[[𒌨]] ḪUL <> Töle ತೋಳ tōḷa تعلب taʿlab תעלא taʿlā <> (fox)[[tail]] / Tier? 太 ~ 大 ~ 犬  
+[[𒌨]][[𒌆]] TÚG ⋍ dog 𓃡 ⇔ 犬 ⋍ 大 da.ge ⋍ 太 tülgü tilkü тӱлгӱ [[𓃥]] ⇔ Tücke tricky Turk?  
+[[𒌨]] ḪUL ⇔ Töle ತೋಳ tōḷa تعلب taʿlab תעלא taʿlā ⇔ (fox)[[tail]] / Tier? 太 ⋍ 大 ⋍ 犬  
 
-tilkü [[𓃥]] tollkühn Tollwut <> chāng 猖 kuáng 狂 krank(mad)
+tilkü [[𓃥]] tollkühn Tollwut ⇔ chāng 猖 kuáng 狂 krank(mad)  
 
 Abenaki: ôkwses, wôkwses  
 Arapaho: wox = Bär ⋍ Fox  

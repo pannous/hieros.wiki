@@ -3,8 +3,8 @@
 𓀁 ᶥⲕᶥ EGO ich [[pronouns]]  
 𓀁 क qui que ki  
 
-[[𓁹]] me=ego/eye/I
-[[𓁹]] -oj Albanian verb suffix 
+[[𓁹]] me=ego/eye/I  
+[[𓁹]] -oj Albanian verb suffix  
 
 
 

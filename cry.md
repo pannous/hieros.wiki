@@ -1,6 +1,6 @@
 𓐍𓂋[[𓊤]] “cry“, abundant root, related to [[call]] and [[howl]] and [[kuon]] 犬 quǎn (dog,wolf) and [[口]]丂 koǔ (+[[cow]])  
 
-cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ huàn 
+cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ huàn  
 
 𓎡𓉔𓄿𓀁𓂡 cry  
 𓎡𓉔𓄿𓏝 raise (the voice)  
@@ -28,4 +28,4 @@ cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ hu
 吼   hou3    HOWL    roar (of a lion)    hǒu:吼:⿰口孔 koǔ kǒng  
 
 
-[[𓁿]] raye / rain <> [[cry]] 
+[[𓁿]] raye / rain ⇔ [[cry]]  

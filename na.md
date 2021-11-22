@@ -1,15 +1,15 @@
 # na  
 
-[[Article]] [[𓇑]] na 那 أَنَّ‎ ʾanna <> [[∃]] 𓇋𓏲 ien إنّه‎ ʔinno
+[[Article]] [[𓇑]] na 那 أَنَّ‎ ʾanna ⇔ [[∃]] 𓇋𓏲 ien إنّه‎ ʔinno  
 
 [[𓇑]] [[nam]] nämlicher 那  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
 
-𓈖 𓏏 𓏏 | that | ante-it anthat [[na]][[that]]
-𓈖 𓆑 𓄿 | (demon.) that, those | nam nämlich √nehmen  那 nà  นั่น  nán = 𓆑 q.e.d. +++ next:nager
-𓈖 𓈖 𓏏 𓏏 | because | nun-da that thus nan-de/de-nan denn nam.ty ńâ:n  <> nämlich < nam 𓈖 𓈖 ++++?
-𓈖 𓇋 𓇋 | therefore, for it, because of it | now…
-𓂋 𓍿 𓈖 | (enclitic part.) now, but | right:now…
+𓈖 𓏏 𓏏 | that | ante-it anthat [[na]][[that]]  
+𓈖 𓆑 𓄿 | (demon.) that, those | nam nämlich √nehmen  那 nà  นั่น  nán = 𓆑 q.e.d. +++ next:nager  
+𓈖 𓈖 𓏏 𓏏 | because | nun-da that thus nan-de/de-nan denn nam.ty ńâ:n  ⇔ nämlich < nam 𓈖 𓈖 ++++?  
+𓈖 𓇋 𓇋 | therefore, for it, because of it | now…  
+𓂋 𓍿 𓈖 | (enclitic part.) now, but | right:now…  
 
 𒈾   NA  
 𒈿   NA2  

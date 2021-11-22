@@ -91,7 +91,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓂚](𓂚) guerre/archer ܩܪܒܐ‎ qarbā® 𓊤𓏲𓇋𓇋𓏱 gwar 𓀍 kwarrior 𓎡𓆑𓂝𓁹 𓀐  
 [𓀗](𓀗) 𓎡𓎛[𓎡𓎛](duplication) γέρω gero hiero greis (high age)  
 [𓅨](𓅨) ḡurāb غُرَاب‎ = Rabe = herb, very great [𓅨](𓅨)𓂋𓏏 √gVrt [𓊿](𓊿)  
-[[𓅙]]𓃀𓏏𓊌 кирбес kirbes кирпич kirpič (chert bricks) <> Kiebitz, 𒍏 Quartz  
+[[𓅙]]𓃀𓏏𓊌 кирбес kirbes кирпич kirpič (chert bricks) ⇔ Kiebitz, 𒍏 Quartz  
 [𓁷](𓁷) Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf  
 [𓁷](𓁷) Geber G-B-R ⇔ C-P-R-t Super Duper > Cyber > Hyper > Über > [para](para),pro,vor,fore, 𓁷 [VIR](VIR)  [Super](Super) roots  
 [[𓏜]] գիրք  ɡiɾkʰ Werk ⇔ [[Band]] [Encyclo](circle)pedia  
@@ -203,10 +203,10 @@ grēot grit geos:earth! great گت‎ (gat) gede  كَبِير‎ kabīr
 gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγάλος mega मह maha mare malaki  
  ⇨ large larga largus lard lardum laetus (fat) улуг (ulug) vs büyük = big biga=god  
 
-[[𒆳]] kraḍ ŧřaŧa = third [[3]] @ Berber <> kraḍ 𓐍 rad 𓇳  
+[[𒆳]] kraḍ ŧřaŧa = third [[3]] @ Berber ⇔ kraḍ 𓐍 rad 𓇳  
 [[𒆳]] KUR land, mountain [[𓈉]] [[3]]  
 [[𒉽]] KÚR  𓐍 𓂋 𓀒 | enemy ⇔ [[slave]] ⇔ curse  
-[[𒉽]] KÚRᵒˢ cross <> course [[𒆜]] KASKAL  
+[[𒉽]] KÚRᵒˢ cross ⇔ course [[𒆜]] KASKAL  
 [[𒆠]] KI kurth 𒆠𒁴 (k)earth ⇔ kerker 𓊻 netherworld qvter:terra [𓇾](𓇾)  
 [[𒆠]] kUR/KIr  𒌵𒆠 Urkidu akkadû uruki iraq  
 [[𒆠]] (k)UR n+ur=𒈾 naur vs [𓏌](𓏌) [𓊖](𓊖)  

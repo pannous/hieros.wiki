@@ -3,7 +3,7 @@ A Wanderwort for 'black' (spot):
 [schwarz](schwarz)  
 
 𓋴 𓃀 𓂧 𓈒 𓏥 swarthy سَوْدَاء‎ sawdāʾ svartur შავი šavi[[de]] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd scot = dark!  
-𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|𓐍 kar=black(𓃀𓂧)  Kar-Schwarz(𓋴𓃀𓆓)
+𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|𓐍 kar=black(𓃀𓂧)  Kar-Schwarz(𓋴𓃀𓆓)  
 𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)|Kar-Schwartz  
 
 

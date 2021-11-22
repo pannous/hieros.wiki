@@ -2,7 +2,7 @@
 
 [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
 
-R
+R  
 phone|sign|meaning  
 --|------|--------  
 RA2     |  [[𒁺]] | raise  

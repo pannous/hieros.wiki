@@ -1,6 +1,6 @@
 # Taurᵘˢ  
 
-𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]] [[𒄞]] gudeal үгеҙ ügeð  𓃖 𓃕
+𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]] [[𒄞]] gudeal үгеҙ ügeð  𓃖 𓃕  
 
 Taur:  
 Proto-Indo-European *táwros “bull, ox”  
@@ -13,21 +13,21 @@ Taurᵘˢ Pan-Eurasian wanderword and mega root (Stier Torrero Minotaur, ...)
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]] [[𒄞]] gudeal үгеҙ ügeð  
 𓏏 [[Teil]] 𐌲𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽 geteilt [[Çatalhöyük]] çatal "fork" [[cut]]  
 
-[[𓇼]] tauraro stern <> Stier taur 𓃾
+[[𓇼]] tauraro stern ⇔ Stier taur 𓃾  
 
 Interestingly but unsurprisingly, Egyptian has the longest roots:  
 
-𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > tavr > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > tavr > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > ta phallus > al phallus > alpu bull बैल bail віл  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > team-pair  
 𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  Tapaïn > boyinturuq boyunduruk  
 
 𓋴 𓌳 𓃒 | wild bull | Stier [[𓂹]]  
 
-𓌻 dear ≠ 𓌸 (ami)care
+𓌻 dear ≠ 𓌸 (ami)care  
 
-𓁹 𓂋 𓅱 𓏛 𓏥 | cattle-tax | Steuer < Stier/stier/stare! 𓁹  skattur > cattle !
-𓁹 𓂋 𓅱 𓏛 𓏥 | cattle-tax | հարկ hark <  տուրք turkʿ Taur.que > tax टैक्स ṭaiks  តាក់ tak
+𓁹 𓂋 𓅱 𓏛 𓏥 | cattle-tax | Steuer < Stier/stier/stare! 𓁹  skattur > cattle !  
+𓁹 𓂋 𓅱 𓏛 𓏥 | cattle-tax | հարկ hark <  տուրք turkʿ Taur.que > tax टैक्स ṭaiks  តាក់ tak  
 
 
 𓈘 𓈇 𓃒 𓏥 | bulls | 𓈘 Tauri  

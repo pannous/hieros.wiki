@@ -152,11 +152,11 @@ These results were [challenged](https://eurogenes.blogspot.com/2021/03/how-shire
 Formal stats have the problem that the Central Asian ancestry dampens the Early European Farmer ([[EEF]]) signal in the Sintashta-related ancestry. This is an artifact that once caused scientists at Harvard to believe that Central Asian Scythians and present-day South Asians lacked Sintashta-related ancestry.  
 
 
-Tarim Mummies surprisingly [found](https://www.science.org/content/article/western-china-s-mysterious-mummies-were-local-descendants-ice-age-ancestors) to be Holocene [[ANE]] relics with (near) zero influx of [BMAC](Oxus) or [[Afanasievo]] ancestry!
+Tarim Mummies surprisingly [found](https://www.science.org/content/article/western-china-s-mysterious-mummies-were-local-descendants-ice-age-ancestors) to be Holocene [[ANE]] relics with (near) zero influx of [BMAC](Oxus) or [[Afanasievo]] ancestry!  
 
-On the other hand Afanasievo contributed 70-90% to neighboring [Dzungaria](https://en.wikipedia.org/wiki/Junggar_Basin) Early Bronze Age populations, and the Inner Asian Mountain Corridor between Tian Shan and Altai, connected to the 甘肃/河西 Gansu/Hexi Corridor. 
+On the other hand Afanasievo contributed 70-90% to neighboring [Dzungaria](https://en.wikipedia.org/wiki/Junggar_Basin) Early Bronze Age populations, and the Inner Asian Mountain Corridor between Tian Shan and Altai, connected to the 甘肃/河西 Gansu/Hexi Corridor.  
 
-准噶尔 盆地
-![](https://upload.wikimedia.org/wikipedia/commons/1/1f/Dzungaria.png)
+准噶尔 盆地  
+![](https://upload.wikimedia.org/wikipedia/commons/1/1f/Dzungaria.png)  
 
-Connecting Kyrgistan to Western China via Urumchi Turpan (Korla?) Hami Yumen Xining. That corridor was greener before the fragile environment was over exploited.
+Connecting Kyrgistan to Western China via Urumchi Turpan (Korla?) Hami Yumen Xining. That corridor was greener before the fragile environment was over exploited.  

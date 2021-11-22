@@ -3,8 +3,8 @@
 𓃀 𓆛 𓅱 Barsch?  
 𓃀 𓆛 𓅱 lox Lachs wegen legs (𓅱 dual)  
 
-𓊠 𓂝 𓏏 𓆛 | fish | [[butt]]
-𓊠 𓂝 𓆛 𓏥 𓀀 | fisherman, fowler | Booter 
+𓊠 𓂝 𓏏 𓆛 | fish | [[butt]]  
+𓊠 𓂝 𓆛 𓏥 𓀀 | fisherman, fowler | Booter  
 
 𓆑 𓏏 𓏏 𓅱||(pl.) fish|fiththen > Fische*  
 𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 𓏥  Butt fish  +++ ENDE  
@@ -12,32 +12,32 @@
 𓆑 𓏏 𓏏 𓅱||(pl.) fish| ⇔ trout  
 𓆑 𓏏 𓏏 𓅱||(pl.) fish| fetter, [[water]] , ptari psari  
 
-𓂋 𓅓 𓆛 𓂻     fish    ⲣⲁⲙⲓ rami yiram > arrain @ Rhein    
-𓂋 𓅓 𓆛 𓂻     fish    rhimba  ри́ба ríba @ river  (𓅓 ambi)    
-𓂋 𓅓 𓆛 𓂻     fish    Alamblak: yiram < pira(m) / reverse 
+𓂋 𓅓 𓆛 𓂻     fish    ⲣⲁⲙⲓ rami yiram > arrain @ Rhein  
+𓂋 𓅓 𓆛 𓂻     fish    rhimba  ри́ба ríba @ river  (𓅓 ambi)  
+𓂋 𓅓 𓆛 𓂻     fish    Alamblak: yiram < pira(m) / reverse  
 
-𓋴 𓃀 𓈖 𓏌 | fish | salmon <> ⴰⵙⵍⵎ aslem (𓃀 as leg/reg…) <> سمك‎ samak 
-𓋴 𓃀 𓈖 𓏌 | fish | aslem 
-𓋴 𓃀 𓈖 𓏌 | fish | asřəm 1.remu ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻
+𓋴 𓃀 𓈖 𓏌 | fish | salmon ⇔ ⴰⵙⵍⵎ aslem (𓃀 as leg/reg…) ⇔ سمك‎ samak  
+𓋴 𓃀 𓈖 𓏌 | fish | aslem  
+𓋴 𓃀 𓈖 𓏌 | fish | asřəm 1.remu ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻  
 
 𓈙 𓊪 𓏏 𓆡 |  a Nile fish | •spike sprotten  
-𓈙 𓊪 𓏏 𓆡 | a Nile fish (Tetrodon fahaka) | ~Kolcobrzuch ?
+𓈙 𓊪 𓏏 𓆡 | a Nile fish (Tetrodon fahaka) | ⋍Kolcobrzuch ?  
 
 
-𓎔 𓏏 𓆛 𓏥 | (collective n.) fish | 
-𓎔 𓎛 𓇋 𓇋 𓏏 𓆛 𓏥 | (collective n.) fish | 
+𓎔 𓏏 𓆛 𓏥 | (collective n.) fish |  
+𓎔 𓎛 𓇋 𓇋 𓏏 𓆛 𓏥 | (collective n.) fish |  
 
-𓍋 𓃀 𓈋 𓅱 𓆛 𓏤 | a fish | a'bvdv𓅱 <> Butt 
-𓋁 𓃀 𓈋 𓅱 𓆛 | a fish | beluga@Turk Bury…²²²
+𓍋 𓃀 𓈋 𓅱 𓆛 𓏤 | a fish | a'bvdv𓅱 ⇔ Butt  
+𓋁 𓃀 𓈋 𓅱 𓆛 | a fish | beluga@Turk Bury…²²²  
 
 [[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
-[[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  魚 鱼 nyie4 ငါး (my) (nga:) ыннээн (ynnėėn
-[[𓆛]] Narmer  𓈖 𓂝 𓂋 𓆛 | cat-fish | Naur = Fish ™ ⇔ Nord(see) / 
+[[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  魚 鱼 nyie4 ငါး (my) (nga:) ыннээн (ynnėėn  
+[[𓆛]] Narmer  𓈖 𓂝 𓂋 𓆛 | cat-fish | Naur = Fish ™ ⇔ Nord(see) /  
 [[𓆛‎]] namak @Aguaruna [[𒉏]] NIM nemo narmer makrele  
 [[𒀏]] NINA [[𒈾]] NANŠE  [[𓆛]]‎ 𒀀𒈾𒈾 ܢܘܢܐ‎ nūnā (fish)  
 🐟🐠🐡 minu nuun [[𒄩]] nūnu 𓆛 NA 𒈾‎ 魚 na (Old Japanese)  
 
-[[𒈾]] namak سمك‎ samak মচ্ছ maccha mackerel Makrele Sanskrit মৎস্য (mátsya) *mátsyas Matjes  ꠝꠣꠍ (masó), Assamese মাছ (mas), Oriya ମାଛ (machô), Hindi मच्छ (macch), Punjabi ਮੱਛ (maccha), Sindhi مَڇُ‎ / मछु (machu), Marathi मासा (māsā). মৎস্য (motšo).  𐬨𐬀𐬯𐬫𐬀‎ (masya) ماہی‎ (máhí), ماہیگ‎ (máhíg) masik
+[[𒈾]] namak سمك‎ samak মচ্ছ maccha mackerel Makrele Sanskrit মৎস্য (mátsya) *mátsyas Matjes  ꠝꠣꠍ (masó), Assamese মাছ (mas), Oriya ମାଛ (machô), Hindi मच्छ (macch), Punjabi ਮੱਛ (maccha), Sindhi مَڇُ‎ / मछु (machu), Marathi मासा (māsā). মৎস্য (motšo).  𐬨𐬀𐬯𐬫𐬀‎ (masya) ماہی‎ (máhí), ماہیگ‎ (máhíg) masik  
 
 
 
@@ -77,11 +77,11 @@ K1 [[𓆛]]	K2 [[𓆜]]	K3 [[𓆝]]	K4 [[𓆞]]	K5 [[𓆟]]	K6 [[𓆠]]	K7 [[�
 
 
 
-bunt  barsch bartsch
-punite > vincer vnike phoniter fnisher fisher
-libyen= Le Byen (Fish) <> Lebanon 
+bunt  barsch bartsch  
+punite > vincer vnike phoniter fnisher fisher  
+libyen= Le Byen (Fish) ⇔ Lebanon  
 
 
-𓈖 𓈙 𓅓 𓅱 𓏏 𓏥 𓈒 | scales (of fish) | Nau𓆞𓆠squāma>śëme 𓈙𓅓𓅱 ~ Scmwt… cennyn  שופּ Schµppe +++
-𓈖 𓈙 𓅓 𓇋 𓇋 𓏏 𓆛 𓏥 | scales (of fish) | unahi@Austronesian … 𓈙𓅓𓅱 suomu/śëme@Uralic +++
-𓈖 𓈙 𓅓 𓇋 𓇋 𓏏 𓆛 𓏥 | scales (of fish) | 𒈾 ña 鱼 ngṳ̀ مِيزَان‎ mīzān
+𓈖 𓈙 𓅓 𓅱 𓏏 𓏥 𓈒 | scales (of fish) | Nau𓆞𓆠squāma>śëme 𓈙𓅓𓅱 ⋍ Scmwt… cennyn  שופּ Schµppe +++  
+𓈖 𓈙 𓅓 𓇋 𓇋 𓏏 𓆛 𓏥 | scales (of fish) | unahi@Austronesian … 𓈙𓅓𓅱 suomu/śëme@Uralic +++  
+𓈖 𓈙 𓅓 𓇋 𓇋 𓏏 𓆛 𓏥 | scales (of fish) | 𒈾 ña 鱼 ngṳ̀ مِيزَان‎ mīzān  

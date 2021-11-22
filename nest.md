@@ -6,7 +6,7 @@
 𓈙 𓈙 𓅸||nest | 𓈙 = [[𒎎]] NA(Tᶥ) [[𒉌]][[𒌓]] NI+zT nît ⇔ nation  
 𓈙 𓈙 𓉐||nest | petr(stone) :  
 𓅸𓉐||nest|ბუდე Bude [[𓉐]] pesä আবাস abaś բույն buyn (nest)  
-𓅸𓉐||nest| ⲃⲏⲃ m. cave, hole, den, nest << Bab(ilon)
+𓅸𓉐||nest| ⲃⲏⲃ m. cave, hole, den, nest << Bab(ilon)  
 
 
 ⲙⲟϩ 	 	m. nest, brood of young, *MNəst ⇔ Mose  
@@ -14,7 +14,7 @@
 
 
 
-[[𓌳]]𓅱 new niǎo 𓌳𓌈𓃲 niú 牛 
+[[𓌳]]𓅱 new niǎo 𓌳𓌈𓃲 niú 牛  
 
 
 𓇋 𓂧 𓎛 𓅱 𓅹 𓉐||marsh - nest|[[Wasser]] nest vidrheru  ⇔ vita  

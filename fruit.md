@@ -45,5 +45,5 @@ Hurrian pugl- ‘(?) to gather, collect, pluck’ (< *bhrūğ-) 𓍁  breech bee
 With cluster simplication in Hurrian (*β < *bhr-)  
 
 
-𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | φοῖνιξ phoînix 𐀡𐀛𐀐 po-ni-ke 𐀡𐀛𐀑𐀠 po-ni-ki-pi (𐀠:[[fruit]]?)
-𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine | 
+𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | φοῖνιξ phoînix 𐀡𐀛𐀐 po-ni-ke 𐀡𐀛𐀑𐀠 po-ni-ki-pi (𐀠:[[fruit]]?)  
+𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine |  

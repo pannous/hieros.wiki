@@ -8,19 +8,19 @@
 𓍘 𓇋 𓅆  …tor …tian (s)tan ton  
 𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman |  
 
-men=vir
-man=wir
-Mensch=Warrior
-mensch=worry (𓏠 𓈖 𓈙 𓐎 𓏤)
+men=vir  
+man=wir  
+Mensch=Warrior  
+mensch=worry (𓏠 𓈖 𓈙 𓐎 𓏤)  
 
 Geber ࠂࠁࠓࠀ‎ gabra גֶּבֶר‎ géver gŵr(Welsh) > wir/vir  
 
 [[Human]] [[race]]  
 
 𓀀 mard muerto 𓅓 𓏏 𓀐 mortal 𓏱 die 𒁁 teuton þeudō pseudo bad [[𒁁]]  
-ɗan Adam mutum = man (adult male) @ Hausa 𓏱 muare > male
+ɗan Adam mutum = man (adult male) @ Hausa 𓏱 muare > male  
 
-𓀀 argaz   > aryaz@Tarifit
+𓀀 argaz   > aryaz@Tarifit  
 
 𒊩𒈗𒀸 MUNUS... Minne queen  
 

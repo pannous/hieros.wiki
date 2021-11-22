@@ -1,7 +1,7 @@
 𓊃𓅨𓂋𓏊 ажəра  ɑ-ʐərɑ (ver)zehren  
-𓋴𓅨𓂋𓇋𓈗𓀁 | drink | شَرَاب‎ šarāb… 𓋴𓂋𓅓 
-𓋴𓅨𓂋 absorb ش ر ب‎ š-r-b
-𓋴[[𓅨]]𓂋 slurp s-r-p [[sirup]] > soup > sip > suw > su @ Berber 
+𓋴𓅨𓂋𓇋𓈗𓀁 | drink | شَرَاب‎ šarāb… 𓋴𓂋𓅓  
+𓋴𓅨𓂋 absorb ش ر ب‎ š-r-b  
+𓋴[[𓅨]]𓂋 slurp s-r-p [[sirup]] > soup > sip > suw > su @ Berber  
 𓋴[[𓅨]]𓂋 sha @ Hausa < Schar 𓅨  
 𓋴𓅨𓂋 სმა smaʳ soma?  
 𓋴𓅨𓂋 aqvr 𒅘 = 𒀀+𒅗 A+KA  
@@ -18,9 +18,9 @@ TO [[SWALLOW]] 𓅨:
 𓋴𓅨𓂋 tragar τρώγω trṓgō  
 𓋴𓅨𓂋 schluck < šl.uk slurp  
 
-<> 
-𓇋 𓂋 𓊪 𓏊 𓏥 irvine wine
-𓇋 𓂋 𓊪 𓏊 𓏥 jrp 
+⇔  
+𓇋 𓂋 𓊪 𓏊 𓏥 irvine wine  
+𓇋 𓂋 𓊪 𓏊 𓏥 jrp  
 
 καταπίνω katapínō ⇔ HINDI  
 fear  

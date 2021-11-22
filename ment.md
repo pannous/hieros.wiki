@@ -1,24 +1,24 @@
-[[𓄣]]𓏤 mind ⇔ heart 
+[[𓄣]]𓏤 mind ⇔ heart  
 𓄣𓏤 -ment adjective suffix  
 𓄣𓏤 -ment -𐌼𐌿𐌽𐌹 ⇔ •[umni](https://en.wiktionary.org/wiki/-%F0%90%8C%BC%F0%90%8C%BF%F0%90%8C%BD%F0%90%8C%B9#Gothic) -𐌿𐌱𐌽𐌹 -ubni lieben ♡ 𓄣 -ung  
 𒀀[[𒋾]]  
 
-𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan mendoj @ Albanian
-𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan > smaoinich [[causative]]
-𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan <> vermeinen, vermuten, annehmen הֵנִיחַ‎ heníakh  förmoda
-𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan > 念 niàn 谂 [[nam]]
-𓄣𓏤  | suppose | imaginer !?  imāgō (“a copy, likeness, image”)
-𓄣𓏤  | think   | ment > meditor meditate
-𓄣𓏤  | think   | ment > miettiä <> ду́мати dúmaty уду́мати udúmaty обду́мывать obdúmyvat обду́мать obdúmat <> deem !!
-𓄣𓏤  | think   | mensar <> pensar  via [[mb]] ?
-𓄣𓏤  | think   | <> მოფიქრება mopikreba ?  mukapapanthi --
+𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan mendoj @ Albanian  
+𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan > smaoinich [[causative]]  
+𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan ⇔ vermeinen, vermuten, annehmen הֵנִיחַ‎ heníakh  förmoda  
+𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan > 念 niàn 谂 [[nam]]  
+𓄣𓏤  | suppose | imaginer !?  imāgō (“a copy, likeness, image”)  
+𓄣𓏤  | think   | ment > meditor meditate  
+𓄣𓏤  | think   | ment > miettiä ⇔ ду́мати dúmaty уду́мати udúmaty обду́мывать obdúmyvat обду́мать obdúmat ⇔ deem !!  
+𓄣𓏤  | think   | mensar ⇔ pensar  via [[mb]] ?  
+𓄣𓏤  | think   | ⇔ მოფიქრება mopikreba ?  mukapapanthi --  
 
-𓐣 𓌃 𓂧 𓅱 𓀁 𓏪  judge[[ment]] > [[mot]] <> মুঞ্চিফ muñsiph
-𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 | (dual) judgements 
+𓐣 𓌃 𓂧 𓅱 𓀁 𓏪  judge[[ment]] > [[mot]] ⇔ মুঞ্চিফ muñsiph  
+𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 | (dual) judgements  
 
-𓅓 𓄔 𓀀 𓏪 | judge | #sḏmw <>  estimate [[deem]]
+𓅓 𓄔 𓀀 𓏪 | judge | #sḏmw ⇔  estimate [[deem]]  
 
-𓄣𓏤 mind > Mut mood 
+𓄣𓏤 mind > Mut mood  
 
 [[𓏥]] [[𒈨𒌍]] [[MEŠ]] < [[MENT]]S 𓏛𓏥 :  𓇋𓊪𓅱𓏛𓏥 payments  
 

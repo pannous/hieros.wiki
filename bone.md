@@ -3,8 +3,8 @@
 
 𒁀𒉡[[𒌑]] 𒃮𒊏 ba-nu-ú qab-ra : bone grab-à : progenitor(s) in the grave  
 
-[[𓃀]] bone 뼈 ppyeo ǂàã ba.one pa.on bone 骨 ふに, funi 骨 ほね hone  Bein, Gebein
-[[𓃀]] пакарь pakarʹ ракьа ᴾrakḷa  [[р]] [[pro]]
+[[𓃀]] bone 뼈 ppyeo ǂàã ba.one pa.on bone 骨 ふに, funi 骨 ほね hone  Bein, Gebein  
+[[𓃀]] пакарь pakarʹ ракьа ᴾrakḷa  [[р]] [[pro]]  
 
 𓈎 𓋴 𓌟 qrs™ **Кость** > עצם etzem Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁‎ 𒄩𒀀𒀸𒊭 ḫāssa  
 𓈎 𓋴 𓌟 **ⲕⲁⲥ** = Кость ⇔ Csont ⇔ süňk?  
@@ -21,7 +21,7 @@
 Кость > cushion 𓋴[[𓊭]] cuishon  
 Кость > crossed / curved 𓎡 𓋴 𓎡 𓋴 𓀁 (bent⇔bones)  
 
-𓈎 𓋴 𓌟||BONE|Кость > iɣes ixṣ
+𓈎 𓋴 𓌟||BONE|Кость > iɣes ixṣ  
 𓈎 𓋴 𓌟||BONE|qurs ⇔ keros = horn! quras⇨kaulas@Prus  
 𓈎 𓋴 𓌟||BONE|qurs ⋍ corpus/carbone 𓎛𓂝𓄻𓏥 körper! 𓐍𓊪𓂋𓅱𓏛𓏥 𓆣  > √grave √curve √bent Bein! 𓂿 𓃀 𓃁  
 

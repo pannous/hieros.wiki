@@ -5,16 +5,16 @@
 [[𓄊]]  
 [[𓅜]] 𓐍 𓏛 ἀρχή arkhḗ …archy (authority, power) Wache  
 [[𓅜]] 𓐍 𓏛 κρατία kratía “power, rule” [[𓄂]]  
-[[𓄇]] Powⁿᵗer potenza 
+[[𓄇]] Powⁿᵗer potenza  
 
-𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE +++
-𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| poter > poher > power +++
+𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE +++  
+𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| poter > poher > power +++  
 
-𓊠 𓂝 𓀁 𓄣 𓏤 | capable, skilled | potent <> [[boat]] ?
-𓏠 𓈖 𓐍 𓍊 𓏛 | potent | <> mannigfaltig [mächtig](Macht)
+𓊠 𓂝 𓀁 𓄣 𓏤 | capable, skilled | potent ⇔ [[boat]] ?  
+𓏠 𓈖 𓐍 𓍊 𓏛 | potent | ⇔ mannigfaltig [mächtig](Macht)  
 
-[Serpopard symbol of power](https://en.wikipedia.org/wiki/Serpopard)
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Cylinder_seal_lions_Louvre_MNB1167_n2.jpg/222px-Cylinder_seal_lions_Louvre_MNB1167_n2.jpg)
+[Serpopard symbol of power](https://en.wikipedia.org/wiki/Serpopard)  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Cylinder_seal_lions_Louvre_MNB1167_n2.jpg/222px-Cylinder_seal_lions_Louvre_MNB1167_n2.jpg)  
 
 
 

@@ -1,4 +1,4 @@
-e < v
+e < v  
 [𓇋](𓇋) ether < feather [𓇋](𓇋)  
 
 E | sign | meaning  

@@ -1,9 +1,9 @@
 [[𒈣]] MArine  
 [[𒈬]] MU, moi, me  
 
-ma.[[ge]] [[make]] 𓅓[[𓁹]]
+ma.[[ge]] [[make]] 𓅓[[𓁹]]  
 
-mai- Hausa adjective prefix:  mai dauɗa = dirty   
+mai- Hausa adjective prefix:  mai dauɗa = dirty  
 
 ma  acted as a [[reverse]] reading direction marker in a world confused by left to right / right to left readings:  
 𒋢 [[kuš]] կաշ kaši cushion [[reverse]] [[ma]]:  
@@ -85,13 +85,13 @@ As prefix
 μακαρίζ care/glad => blessed  
 μαθητεύ tutor? => make disciples  
 
-𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | муҷозот [mu](ma)jozot сазо (sazo) ҷазо (jazo) (chastise)
+𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | муҷозот [mu](ma)jozot сазо (sazo) ҷазо (jazo) (chastise)  
 
 
-𓌴 [[ma]] make?
+𓌴 [[ma]] make?  
 
 𓁹 [[ma]].iri > •µvoyr [[𓌵]]  
-𓁹 ma.occur [[𓌴]]𓁹𓄿 
+𓁹 ma.occur [[𓌴]]𓁹𓄿  
 
-Even the word “mother”, one of the best preserved words of PIE / Eurasian can be derived via 'ma':
-mother < ma.eidher 𐌰𐌹𐌸𐌴𐌹 aiþei ma.Eide alte eit äiti 𐌀𐌕𐌉 ati eiða  Finno-Karelian/Etruscan/Norse!
+Even the word “mother”, one of the best preserved words of PIE / Eurasian can be derived via 'ma':  
+mother < ma.eidher 𐌰𐌹𐌸𐌴𐌹 aiþei ma.Eide alte eit äiti 𐌀𐌕𐌉 ati eiða  Finno-Karelian/Etruscan/Norse!  

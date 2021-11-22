@@ -1,19 +1,19 @@
-𓁹 ⲓⲣⲓ [[faire]]
+𓁹 ⲓⲣⲓ [[faire]]  
 𓅓[[𓁹]] make machen mācerō macer μάσσω mássō mögen mäugen moyen μαι 目眼 mùyǎn  
 [عمل](https://en.m.wiktionary.org/wiki/ع_م_ل#Arabic) • (ʿ-m-l) < 𓁹 imir make  
 see [[ma]] .[[ge]] [[𓋴]] causative prefixes  
--μαι greek verb suffix <> moi [[Pronouns]]
+-μαι greek verb suffix ⇔ moi [[Pronouns]]  
 -mak -mek turkish verb suffix ⋍ make/[[do]]/[[kar]][[tam]] 𓅓𓆓  
 -մուկ  -muk աղմուկ  aɣmuk   noiɣ.make Armenian import of Turk?  
 -մեղ -mɛɣ համեղ   hamɛɣ  yum.mek  Armenian import of Turk?  
 -μαι mai moi suffix ἕζομαι (neuter=>me in Persian)  
 meg- rare hungarian verb prefix:  megüt, üt = (make) hit    /  megöl öl  make-ill kill  
-mai- Hausa adjective prefix:  mai dauɗa = dirty   
-[marr](https://en.wiktionary.org/wiki/marr#Albanian)
+mai- Hausa adjective prefix:  mai dauɗa = dirty  
+[marr](https://en.wiktionary.org/wiki/marr#Albanian)  
 
-marr frymë  ~ make breath <> πνεῦμα  [[RN]]
+marr frymë  ⋍ make breath ⇔ πνεῦμα  [[RN]]  
 
-https://en.wiktionary.org/wiki/marr_frym%C3%AB
+https://en.wiktionary.org/wiki/marr_frym%C3%AB  
 
 1. 𒉡𒊻𒍣 nu-uz-zi Nutzen  
 2. 𒉡𒊻𒍣 mu-c-ce make (suffix)  

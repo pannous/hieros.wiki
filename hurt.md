@@ -1,1 +1,1 @@
-# hit [[𓀝]] < [[𓀜]] hurt <> [[Kraft]]
+# hit [[𓀝]] < [[𓀜]] hurt ⇔ [[Kraft]]  

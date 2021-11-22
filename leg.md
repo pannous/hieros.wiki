@@ -7,7 +7,7 @@ Coptic: ϭⲁⲗⲁⲩϫ calauč
 Finnish: jalka  
 Estonian: jalg leg  
 
-لنگ leng leg limb limp lug@ Kush 
+لنگ leng leg limb limp lug@ Kush  
 लङ्ग laṅga “lame" => [[long]] langsam  
 𓂾 laṅga > l'[[angle]] ankle  
 

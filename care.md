@@ -3,14 +3,14 @@ care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]
 [[𓐍]] 𓂋  care(of) [[preposition] :  with, near, under (a king), speak (to), by (of agent)  
 [[𓂋]] à according [[preposition] : to, of, …  
 [[𓏌]] 𓏤 'o'  (masc. pl.) of, belonging to  ⇔ [[𓂋]] care  
-[[𓌨]] ground   
+[[𓌨]] ground  
 
-𓁹 𓉔 𓂋 𓏜 | take care! 
+𓁹 𓉔 𓂋 𓏜 | take care!  
 
-𓌸 𓂋 amicare <> [[µ]][[CARE]]
-𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  wish, desire | craved greed
-𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  favour | cared greatings 𓆊 …
-𓐍 𓈖 𓌰 𓅓 𓋴 𓏏 | friend | conmesseat
+𓌸 𓂋 amicare ⇔ [[µ]][[CARE]]  
+𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  wish, desire | craved greed  
+𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  favour | cared greatings 𓆊 …  
+𓐍 𓈖 𓌰 𓅓 𓋴 𓏏 | friend | conmesseat  
 
 
 miscēre = mix, e.g. [miscegenation](https://en.wiktionary.org/wiki/miscegenation)  
@@ -20,11 +20,11 @@ miscēre = mix, e.g. [miscegenation](https://en.wiktionary.org/wiki/miscegenatio
 𓎔 𓂝 𓀁||care|  
 [[𓂋]] 𓈖 𓇑 𓇑||caress|cariño carness caress  
 
-𓈖 𓉔 𓊪 𓀁||care (for)| ⇔ nah,next,near <> 𓉔 𓊪 𓀁 habit?
+𓈖 𓉔 𓊪 𓀁||care (for)| ⇔ nah,next,near ⇔ 𓉔 𓊪 𓀁 habit?  
 
 
-𓌸 𓂋 care <> 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird
+𓌸 𓂋 care ⇔ 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird  
 
- कृपा kṛpā caring cared chird [[child]] kind 𐍃𐌴𐌻𐍃 sēls s'carino ?
+ कृपा kṛpā caring cared chird [[child]] kind 𐍃𐌴𐌻𐍃 sēls s'carino ?  
 
-Japanese: 気にする (ja) (ki ni suru), 気にかける (ki ni kakeru) care
+Japanese: 気にする (ja) (ki ni suru), 気にかける (ki ni kakeru) care  

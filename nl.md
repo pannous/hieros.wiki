@@ -10,7 +10,7 @@ Through the nulla [[𓂜]][[𓈖]] [[dual]] (no = la)
 Examples are very numerous:  
 
 ϣⲁⲗ Shal [⇔](nl) [[Shan]] سنة‎ sanna Zahn  
-[[𓂹]] penis <> φαλλός phallós 
+[[𓂹]] penis ⇔ φαλλός phallós  
 
 [[𓏳]] ⋍ [[山]]  
 

@@ -1,7 +1,7 @@
-The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 <> 𓊚 
-𓇯 air
-𓇯𓏏 air.[de](tenu)
-󴃙 earth 
+The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ 𓊚  
+𓇯 air  
+𓇯𓏏 air.[de](tenu)  
+󴃙 earth  
 
 [[𒆠]]𒅁𒊏𒀜 𒅕𒁉𒂊 ki-ib-ra-at er-bé-e-em 𓎟 urbis & orbis > kur पृथिवी pṛthivī [whole](pan) earth  
 
@@ -25,7 +25,7 @@ Mutter Erde : mud mother earth
 
 زمین‎ zamín Saum ⇔ Saal  
 
-[[𓊃]] ज़मीन zamīn <> 𓊃𓊪[[𓊗]] <> 𓊚
+[[𓊃]] ज़मीन zamīn ⇔ 𓊃𓊪[[𓊗]] ⇔ 𓊚  
 
 ⲓⲧⲉⲛ earthen  
 

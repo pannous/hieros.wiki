@@ -1,6 +1,6 @@
 # negro 𓐍 [[na]]kara > night ⇔ [[𓌰]] Ink  
 
-𒉌 •nail •Nagel <> [[negro]] [[𒉌]][[𒆳]] !
+𒉌 •nail •Nagel ⇔ [[negro]] [[𒉌]][[𒆳]] !  
 
 [[𒉌]][[𒆳]] ni-kar negro black (ṣal-mat Sumer [[schwarz]] sic! wth!)  
 

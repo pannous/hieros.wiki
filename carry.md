@@ -7,7 +7,7 @@
 𓈎 𓂋 𓇋 𓂾 𓂻  draw near, attend  carry?  
 
 
-Bellum gerere ― to wage war
-gerere : gebären <>
+Bellum gerere ― to wage war  
+gerere : gebären ⇔  
 
-𓈎 𓈖 𓇋 𓎅 | birthing-stool | Gynaith! genesis
+𓈎 𓈖 𓇋 𓎅 | birthing-stool | Gynaith! genesis  

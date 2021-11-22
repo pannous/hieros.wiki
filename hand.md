@@ -2,7 +2,7 @@
 HAND hannu @ Hausa  
 HAND 汉汗 < KANTE > [[𒋗]] qātu > get > yòud ㄡ又  
 HAND 汉汗 < KANTE > quant, count 𓋴[[ante]]?  
-HAND 汉汗 < KANTE > kàn 看 gani ku.kan gucken
+HAND 汉汗 < KANTE > kàn 看 gani ku.kan gucken  
 χανδάνω = get (khandan.wo)  
 CHYÃÕD ㄡ[[又]]YOUDj ⋍ JUDGE RECHT  
 SHOUND [[𒋗]]手ㄡ又 SHU=shǒu shoulder shuāng 双 zwo-hand  

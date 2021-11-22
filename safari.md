@@ -1,8 +1,8 @@
 # safari  
 
-𓊃 𓊪 𓊗 | venture | [[Safari]]
-𓊃 𓊪 𓊗 | success | सफल saphala > सफलता saphaltā सफ़लता safaltā (se'√[[fruit]])
-𓊃 𓊪 𓊗 | chance | Zufall
+𓊃 𓊪 𓊗 | venture | [[Safari]]  
+𓊃 𓊪 𓊗 | success | सफल saphala > सफलता saphaltā सफ़लता safaltā (se'√[[fruit]])  
+𓊃 𓊪 𓊗 | chance | Zufall  
 
 
 𓊄 𓃀 𓏮 𓂻 | travel, pass (time)| safari  

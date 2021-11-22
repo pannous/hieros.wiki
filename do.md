@@ -1,10 +1,10 @@
 [[𓂞]] [[𒁕]] ⇔ [[𓏙]]𓂝 DA DON IDUM idû [[𓂧]] [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
 [[𓂡]] [[𒀉]]⇔ [idû](do) 又 YAD yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
-[[𓀜]]
+[[𓀜]]  
 
 
 DO [[𓂡]][[𓂞]] [[𓂦]] [𓀝](𓀝) 𓂩 𓂫 𓂧 done [[don]] [[tun]] [[𓂓]][[tum]] kartam suffix vs [[make]]  
-DONE~ -ed -id suffix @ Kush 𓂞 DO
+DONE⋍ -ed -id suffix @ Kush 𓂞 DO  
 DOING 当 dang1/dang4  
 дан dən @ Caspian [[Caucasian]]  
 
@@ -12,4 +12,4 @@ In Akkadian causative or intensive forms are also formed with the doubled D-stem
 
 𓂝𓏙 𓂞 გა [[DO]] (Tat)  
 
-yi = to do @ Hausa
+yi = to do @ Hausa  

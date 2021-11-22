@@ -45,12 +45,12 @@ dj
 𓌻 𓂋 𓍢 𓂡 | bind | amarrar amarrer from Dutch aanmeren moor ⇔ मव्यति mavyati  
 𓌻 𓂋 𓍢 𓋳 | bind | atar aptar aptāre täuen  
 
-𓌸𓂋 amicare <> [[µ]][[CARE]]
-𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  wish, desire | craved greed
-𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  favour | cared greatings 𓆊 …
-𓐍 𓈖 𓌰 𓅓 𓋴 𓏏 | friend | conmesseat
+𓌸𓂋 amicare ⇔ [[µ]][[CARE]]  
+𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  wish, desire | craved greed  
+𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤  favour | cared greatings 𓆊 …  
+𓐍 𓈖 𓌰 𓅓 𓋴 𓏏 | friend | conmesseat  
 
-𓐍 𓇋 𓇋 𓀔 gyerek chired <> [[care]]
+𓐍 𓇋 𓇋 𓀔 gyerek chired ⇔ [[care]]  
 
 
 Home<Kammer<chamber Hammer<Kummer<champsai :  

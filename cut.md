@@ -73,4 +73,4 @@ Sectio sex sechs six 6 六 VS Lösen [[LYS]] 六 reissen?
 
 cut 切 qie ⇔ kou 口 carve 刻 ke 口 kuhle hole  
 
-ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] <> quit?
+ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔ quit?  

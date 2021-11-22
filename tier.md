@@ -1,8 +1,8 @@
 Tier [𓄛](𓄛) θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu / [[𓅂]] ty[[w]]® طير‎ (ṭīr) [🐦 bird](bird)  
 tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
-𓄛 deer ma.der : amuder @ Berber 
+𓄛 deer ma.der : amuder @ Berber  
 
-𓀫 ɗaura = tie @ Hausa <> [[dura]] 
+𓀫 ɗaura = tie @ Hausa ⇔ [[dura]]  
 
 𓌕 = [[𒋾]] TI 𒈧 تیر তীর tīr ⋍ [[𓄝]] ⋍ [[𓄜]] ⋍ Tier < Tiger ⋍ 𐭲𐭢𐭫‎ tigr = 𓌕  
 

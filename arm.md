@@ -1,4 +1,4 @@
-[[𓂝]] [[𒀉]]  Letter Á AR Arm 𒀀[[𒄷]] aḫu, áhi meaning: arm [𓂝](𓂝) < μάρη márē brachiom    
+[[𓂝]] [[𒀉]]  Letter Á AR Arm 𒀀[[𒄷]] aḫu, áhi meaning: arm [𓂝](𓂝) < μάρη márē brachiom  
 [[𓂞]] [[𒁕]] ⇔ [[𓏙]]𓂝 DA DON IDUM idû [[𓂧]] [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
 [[𓂡]] [[𒀉]]⇔ [idû](do) 又 YAD yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
 [[𓂡]] [[𒀉]] ⇔ 𓋴𓂝 ⋍ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši  VERSUS ⚠ :  
@@ -11,7 +11,7 @@
 [[𓂟]] [[manu]] 𓏠𓈖𓇋𓄿𓂢 a part of the arm [𓂜](𓂜) μάρη márē = arm  
 [[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]]  
 
-[𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) [[Hand]] and yet again
+[𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) [[Hand]] and yet again  
 
 𒀳 URU: furrow trench 𓍁  
 𒀳 ḥaraθ < [[Kar]] @ [[Acker ]]  

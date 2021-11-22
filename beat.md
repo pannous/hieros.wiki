@@ -1,5 +1,5 @@
-ut < hit < weṭ < wwəŧ < beat @ Berber
-ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 <> [[cut]] quit! 
+ut < hit < weṭ < wwəŧ < beat @ Berber  
+ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 ⇔ [[cut]] quit!  
 
 brutal : arm  
 

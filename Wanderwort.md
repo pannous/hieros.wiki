@@ -70,7 +70,7 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δaphat ⇔ સ્વાદ svād स्वाद svād® ⇔ savôr ++  
 
 
-𓎼 𓂋 𓍅 𓀁 | falsehood, error, transgression, lie| Gerede греша́ grešá خَرَسَ ḵarasa ცრუ cruˣ > glitch غَلَط‎ ḡalaṭ гӏалат ġalat għelt ღალატი ɣalaṭi ղալաթ ग़लत ġalat galat@Turk 거짓 geojit 
+𓎼 𓂋 𓍅 𓀁 | falsehood, error, transgression, lie| Gerede греша́ grešá خَرَسَ ḵarasa ცრუ cruˣ > glitch غَلَط‎ ḡalaṭ гӏалат ġalat għelt ღალატი ɣalaṭi ղալաթ ग़लत ġalat galat@Turk 거짓 geojit  
 
 𓌦 𓏏 𓐍 𓏴 𓀜 | weave | √[[Tuch]] textile √[[TECH]] ткать TUKU5 𒋳 TAG  
 
@@ -79,7 +79,7 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 
 Wanderwords not directly familiar to the english ear:  
 𓃹 𓈖 𓈙 𓍄 սահնակ sahnak (sledge מִזְחֶלֶת‎ [mi](ma)zhelet) шейни́чка šejníčka >  са́нкі sánki, са́ні sáni  
-𓃹 𓈖 𓈙 𓍄 чана çana санки sanki sáňky@Czech,Chechen сань Proto-Slavic *sanь. + Tatar / Turkmen
+𓃹 𓈖 𓈙 𓍄 чана çana санки sanki sáňky@Czech,Chechen сань Proto-Slavic *sanь. + Tatar / Turkmen  
 𓃀 𓎛 𓊃 𓄑 𓃔 | calf | becerro 𐰉𐰆𐰕𐰍𐰆‎ buzaɣu borjú > 𒀫 būru™  
 𓏏 𓍯 𓄿 𓀁 | claim | दावा dāvā® دَعْوَى‎ daʿwā < [[darben]] bedarfen > দাবী dabī դաւի dawi դավա dava @ Turk, ARAB etc  
 𓄿 𓏏 𓆑 | be crowned| թագ tʿag tāg@Parthian 𐫟𐫀𐫡𐫤𐫀𐫃‎ xʾrtʾg /xārtāg/ “crown of thorns” PIE ˢteg- “to cover” (versteck)  
@@ -89,11 +89,11 @@ Wanderwords not directly familiar to the english ear:
 𓈖 𓏏 𓋔 | Crown | עֲטָרָה‎ ⁿatará ⇔ attire √trag > tāg թագ tʿag taj тәж تاج تاج‎  таж taž  
 𒈱𒋞 MURGU ⇔ मार्ग mārga (road) [[mall]] 马路 mǎlù  
 𒈱𒋞 MURGU MA.EGIR [[𒈱]] 𓌻 𓂋 𓂋 𓏏 𓉕 𓉐 [[ma]]road  
-𓊃𓈖𓆑𓅱𓂐 δanu ⇔ dyn.astie damn dam=blood@SEM <> Adam [[man]]
-𓊃𓈖𓆑𓅱𓂐 хун xun xuèn 血 цӏий čʼɪɪ̆ jini  хун xwên خون khun 𐭧𐭥𐭭‎ goni <> [[gene]]sis цус 心 KIN ♡
-𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care <> ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر‎ kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
-𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care <> ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ‎ kheresh کھڕ‎ khirr @Kurd gehörlos (PSM) κωφός  ⲣ~ωφ phr ?
-𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care <> kerr, guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd
+𓊃𓈖𓆑𓅱𓂐 δanu ⇔ dyn.astie damn dam=blood@SEM ⇔ Adam [[man]]  
+𓊃𓈖𓆑𓅱𓂐 хун xun xuèn 血 цӏий čʼɪɪ̆ jini  хун xwên خون khun 𐭧𐭥𐭭‎ goni ⇔ [[gene]]sis цус 心 KIN ♡  
+𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر‎ kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
+𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ‎ kheresh کھڕ‎ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  
+𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ kerr, guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd  
 
 
 Other wanderworts not attested in Egyptian: ?  
@@ -147,4 +147,4 @@ pod(leg)⇔boot⇔foot
 
 want უნდა	undɑ  
 
-See also persistently [[preserved]] words
+See also persistently [[preserved]] words  

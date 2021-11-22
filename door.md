@@ -2,7 +2,7 @@
 [[𓉐]]  
 [[𓉻]]  
 
-Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)
+Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)  
 
 [[𓉐]] [[ⲣ]]ⲟ •ports vs  
 𓂋 𓏤 ⲣⲟ ro ! 口 kour krou?  
@@ -16,51 +16,51 @@ Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)
 
 
 
-[[𓉐]] DOOR > уйкэ Proto-Tungusic *ura- уркэ urkə
+[[𓉐]] DOOR > уйкэ Proto-Tungusic *ura- уркэ urkə  
 
-[[𓉐]] DOOR  θύρα f (thúra)
-Aramaic  תרעא‎ tar‘ā’, tar‘o’  ܬܪܥܐ 
-Armenian դուռ duṙ դուռն duṙn <> [[turn]]
-Assamese: দুৱাৰ n (duar), দৰ্জা (dorza)
-Belarusian: дзве́ры f pl (dzvjéry)
-Burmese: ဒွာရ (dwara.)
-Cimbrian: tüar f
-Czech: dveře (cs) f pl
-Hebrew: דֶּלֶת‎ (he) f (délet) <> Diele
-Ugaritic: [[𐎄]]𐎍𐎚 (dlt)
-Hindi: दरवाज़ा (hi) m (darvāzā), द्वार (hi) m (dvār), दरवाजा (hi) m (darvājā), दर (hi) m (dar), प्रवेश (hi) m (praveś)
-Japanese: 戸 (ja) (と, to), 扉 (ja) (とびら, tobira), 戸口 (ja) (toguchi), ドア (ja) (doa)
-Khmer: ទ្វារ (km) (tviə)
-Kurdish: دەرگا‎ (ku) (derga)  derî (ku) m, dergeh (ku) 
-Latvian: durvis f pl, (rarer) duris (lv) f pl
-Limburgish: däör (li) f
-Lithuanian: durys (lt)
-Manchu: ᡩᡠᡴᠠ (duka)
-Manx: dorrys m
-Maori: tatau
-Marathi: दरवाजा (mr) (darvājā), दार (dār)
-Miyako: 宿 (やどぅ, yadu)
-Mongolian: үүд (mn) (üüd)
-Navajo: dáádílkał
-Nepali: द्वार (dwār), ढोका (ḍhokā)
-Slavonic: двьри f pl (dvĭri)
-Old English: duru
-Okinawan: はし戸 (はしる) [[ha]]shiru <>  宿 やど yado®
+[[𓉐]] DOOR  θύρα f (thúra)  
+Aramaic  תרעא‎ tar‘ā’, tar‘o’  ܬܪܥܐ  
+Armenian դուռ duṙ դուռն duṙn ⇔ [[turn]]  
+Assamese: দুৱাৰ n (duar), দৰ্জা (dorza)  
+Belarusian: дзве́ры f pl (dzvjéry)  
+Burmese: ဒွာရ (dwara.)  
+Cimbrian: tüar f  
+Czech: dveře (cs) f pl  
+Hebrew: דֶּלֶת‎ (he) f (délet) ⇔ Diele  
+Ugaritic: [[𐎄]]𐎍𐎚 (dlt)  
+Hindi: दरवाज़ा (hi) m (darvāzā), द्वार (hi) m (dvār), दरवाजा (hi) m (darvājā), दर (hi) m (dar), प्रवेश (hi) m (praveś)  
+Japanese: 戸 (ja) (と, to), 扉 (ja) (とびら, tobira), 戸口 (ja) (toguchi), ドア (ja) (doa)  
+Khmer: ទ្វារ (km) (tviə)  
+Kurdish: دەرگا‎ (ku) (derga)  derî (ku) m, dergeh (ku)  
+Latvian: durvis f pl, (rarer) duris (lv) f pl  
+Limburgish: däör (li) f  
+Lithuanian: durys (lt)  
+Manchu: ᡩᡠᡴᠠ (duka)  
+Manx: dorrys m  
+Maori: tatau  
+Marathi: दरवाजा (mr) (darvājā), दार (dār)  
+Miyako: 宿 (やどぅ, yadu)  
+Mongolian: үүд (mn) (üüd)  
+Navajo: dáádílkał  
+Nepali: द्वार (dwār), ढोका (ḍhokā)  
+Slavonic: двьри f pl (dvĭri)  
+Old English: duru  
+Okinawan: はし戸 (はしる) [[ha]]shiru ⇔  宿 やど yado®  
 
 [[GATE]]    դարպաս  dɑɾpɑs  doorpass  
 
-T < D < DJ > G < K
+T < D < DJ > G < K  
 
-𒅅 GÁL گلو‎ galo **door!** < qapı Georgian: კარი (ḳari)
+𒅅 GÁL گلو‎ galo **door!** < qapı Georgian: კარი (ḳari)  
 𒅅 GÁL 𓂋𓏤 gueule ⇔ guard 𐌷𐌰𐌿𐍂𐌳𐍃 ḫørds (door)  
 
-Gothic: 𐌳𐌰𐌿𐍂 n (daur), 𐌷𐌰𐌿𐍂𐌳𐍃 f (haurds) < врата f (vrata) rotate √[[Rad]]
-Faroese: dyr (fo) f pl, 
-Faroese: hurð (fo) f
-Even: уркэ (urkə) Proto-Tungusic *ura уйкэ
-Macedonian: врата f (vrata) <> Malagasy: varavarambe
+Gothic: 𐌳𐌰𐌿𐍂 n (daur), 𐌷𐌰𐌿𐍂𐌳𐍃 f (haurds) < врата f (vrata) rotate √[[Rad]]  
+Faroese: dyr (fo) f pl,  
+Faroese: hurð (fo) f  
+Even: уркэ (urkə) Proto-Tungusic *ura уйкэ  
+Macedonian: врата f (vrata) ⇔ Malagasy: varavarambe  
 
-Oromo: baibala
+Oromo: baibala  
 
 ᛞᛗ DORMEN = 鬥門 dǒurmen dol[[men]]!!  
 

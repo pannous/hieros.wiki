@@ -4,4 +4,4 @@
 
 𓈗 precision, exactness …? ⇔ [[Math]] measure metric !?  
 
-[[𒈦]]𒈦 mašmaššu (magician) <> [[math]] [[magic]] [[charm]]
+[[𒈦]]𒈦 mašmaššu (magician) ⇔ [[math]] [[magic]] [[charm]]  

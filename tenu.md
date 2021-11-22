@@ -2,11 +2,11 @@
 
 In late forms 𒊺 1+3 ⋍ 𒄭 𒀪 3+1 [[tenu]]  
 
-𓇯 air
-𓇯𓏏 air¬[de](tenu) 
-󴃙 earth 
+𓇯 air  
+𓇯𓏏 air¬[de](tenu)  
+󴃙 earth  
 
-𒃸 GAN tenu = 𒃷 GAN [[gunu]] < 𒃰 GAN
+𒃸 GAN tenu = 𒃷 GAN [[gunu]] < 𒃰 GAN  
 
 
 𒀹	73785	𒀹	12039	CUNEIFORM SIGN ASH ZIDA TENU  
@@ -21,4 +21,4 @@ In late forms 𒊺 1+3 ⋍ 𒄭 𒀪 3+1 [[tenu]]
 𒍧	74599	𒍧	12367	CUNEIFORM SIGN ZIB KABA TENU  
 
 
-TUN3  [[𒂅]]  <> dont ¬
+TUN3  [[𒂅]]  ⇔ dont ¬  

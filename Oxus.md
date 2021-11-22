@@ -44,4 +44,4 @@ See Andronovo / Afanasevo
 
 See [Mergar](Mergar)/Mehrghar for Harappan civilization, [Turk](Turk)/Tocharian at Tarim basin and [China](china)  
 
-Tarim Mummies surprisingly [found](https://www.science.org/content/article/western-china-s-mysterious-mummies-were-local-descendants-ice-age-ancestors) to be Holocene [[ANE]] relics with (near) zero influx of [BMAC](Oxus) or [[Afanasievo]] ancestry!
+Tarim Mummies surprisingly [found](https://www.science.org/content/article/western-china-s-mysterious-mummies-were-local-descendants-ice-age-ancestors) to be Holocene [[ANE]] relics with (near) zero influx of [BMAC](Oxus) or [[Afanasievo]] ancestry!  

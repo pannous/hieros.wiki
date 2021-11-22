@@ -8,7 +8,7 @@ word | meaning | preserved variants
 [[𓄏]] [[𒋛]] | [[horn]] | qarnu  
 𓄿 [[𓋴]] [[𓐎]] | viscera | > ahscha ال أحشا  
 𓎛 [[𓃀]] [[𓅱]] 𓃒 | to bind | y'herbut يربط  
-𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count | ħseb @ Berber <> [[7]] sieben sieve Ziffer 0 safár סָפַר‎ < 𐎒𐎔𐎗 spr  
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count | ħseb @ Berber ⇔ [[7]] sieben sieve Ziffer 0 safár סָפַר‎ < 𐎒𐎔𐎗 spr  
 [[𓈖]] [[𓊪]] [[𓂋]] 𓇋 𓇡 | grain | نَفَقَ‎ nafaqa => 𐭭𐭠𐭯𐭪‎ nāfag = Nabel  
 [[𓂧]] [[𓈖]] [[𓎛]] [[𓆃]] |wing| ⲧⲉⲛϩ ডানা ḍana ⇔ down  
 𓂧 𓊪 𓇋 𓇋 [[𓆊]] | crocodile | champsai t.msahh ⇔ 𓅓 𓊃 𓎛 𓆊  
@@ -46,8 +46,8 @@ word | meaning | preserved variants
 𓃀 𓂓 𓇳 𓏭 | tomorrow, morning | •bvokara בֹּקֶר / בוקר‎ bóker bwaker Wecker wake  
 𓊪 𓂧 𓋴 𓏏 𓈒 | pellet | pe…t < projectile!?  
 𓃹 𓈖 𓃀 𓆰 | flower, plant | نَبَات‎ [na](article)bāt ⇔ 𓅘𓎛𓃀𓏏𓆸 bud 𓆹  
-𓈖 𓊪 𓂋 𓇋 𓇡 | grain | نَفَقَ‎ nafaqa! AR++++ => 𐭭𐭠𐭯𐭪‎ nāfag = Nabel 𓂋 PIE+++ 
-𓈖 𓊪 𓅮 𓄿 𓅱 𓏥 𓏲 | umbilical cord | 𐭭𐭠𐭯𐭪‎ nāfag नाभि nā́bhi Nabel𓏲 PIE: h₃nobh-ilos 
+𓈖 𓊪 𓂋 𓇋 𓇡 | grain | نَفَقَ‎ nafaqa! AR++++ => 𐭭𐭠𐭯𐭪‎ nāfag = Nabel 𓂋 PIE+++  
+𓈖 𓊪 𓅮 𓄿 𓅱 𓏥 𓏲 | umbilical cord | 𐭭𐭠𐭯𐭪‎ nāfag नाभि nā́bhi Nabel𓏲 PIE: h₃nobh-ilos  
 
 
 also see [[wanderwort]]  

@@ -12,7 +12,7 @@ F : V B PH P E W
 G : CH K Z DJ Š C Q [R](gr)  
 H : * A E I O U HR CH K G  
 I : A E I O U ain air il vi wi fi  
-J : I Y G DJ Š LL? 
+J : I Y G DJ Š LL?  
 K : C CH G Z [[DG]]  
 L : R N Y J I A …  
 M : N MW MB lam  

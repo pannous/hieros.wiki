@@ -7,4 +7,4 @@ G-GH-GR-R see CH and semitic حخ غعغع
 [[Gyro]]	𓐍  
 [[G]]	[[𓎼]]  
 
-greek
+greek  

@@ -2,11 +2,11 @@
 
 [𓀯](𓀯)  
 
-[[𒀭]] devine ᴰAN 
+[[𒀭]] devine ᴰAN  
 
 [[𓅐]]𓊹 ⲙⲁⲥ.ⲛⲟⲩϯ 	  mother of god, Mother  ⲙⲁⲥ:Mother [[NATURE]] ⲛⲟⲩϯ  
 
-𓊹 ⲛⲟⲩϯ 	 	[pater](father) NOSTER ⲛⲟⲩⲧⲉ Nefer Indra … <> all mighty 𓈖 𓆱 𓐍 𓏏 𓀜 ! 
+𓊹 ⲛⲟⲩϯ 	 	[pater](father) NOSTER ⲛⲟⲩⲧⲉ Nefer Indra … ⇔ all mighty 𓈖 𓆱 𓐍 𓏏 𓀜 !  
 
 𐌼𐌰𐌲𐌰𐌸𐍃 Magd = virgin Maria Gottes 𐌲𐌿𐌸  
 

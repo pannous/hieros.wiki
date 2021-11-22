@@ -1,64 +1,64 @@
-# Kraft
+# Kraft  
 
-𓐍 𓊪 𓈙 𓄗 Kraft ( strength, power, strong arm, foreleg, thigh, arm ) ⋆Carpus  [[𓂡]] [[𓂝]]  <> [[grab]]
+𓐍 𓊪 𓈙 𓄗 Kraft ( strength, power, strong arm, foreleg, thigh, arm ) ⋆Carpus  [[𓂡]] [[𓂝]]  ⇔ [[grab]]  
 
-𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ (xratu) ([[α]]:alPha!)
+𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ (xratu) ([[α]]:alPha!)  
 
-[[𓌂]] 𓐍 𓏏 κρατία < Kraft > …cracy <> 𓈎 𓋴 𓌟 causa cause [[𓋴]] 𓏙 causative
+[[𓌂]] 𓐍 𓏏 κρατία < Kraft > …cracy ⇔ 𓈎 𓋴 𓌟 causa cause [[𓋴]] 𓏙 causative  
 
-𓋴 𓋾 𓈎 𓏛 | cause to rule, install as ruler |
+𓋴 𓋾 𓈎 𓏛 | cause to rule, install as ruler |  
 
-𓇥 𓂋 𓇋 𓂡 | strong (of staff), strongly | [[force]] ḫar'd hard !
-
-
-# Kraft kräftig <> [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ (xratu)
-
-𓂋 𓅱 𓂧 𓌗 | hard | [[ה]]rigid < [kräftig](Kraft) (𓂋 corn)
-
-𓈎 𓋴 𓌟 keras = hard <> κέρας horn
-𓈎 𓋴 𓌟 цврст cvrst = hard <> тврд tvrd [[dura]]™ 𓈎
-
-𓈎 𓋴 𓌟 kraft… <>
-
-𓈎 𓈖 𓏮 𓂡| (adj. and v.) strong | •kravon •crong > strong
-
-𓈎 𓈖 𓏮 𓂡 | brave | KÜHN
-
-𓍿 𓌳 𓂝 strong-armed
-
-𓍯 𓄿 𓈙 𓀠 | strong | [[reverse]]
+𓇥 𓂋 𓇋 𓂡 | strong (of staff), strongly | [[force]] ḫar'd hard !  
 
 
-𓋴 𓄊 𓂋 𓂡 strengthen ( make strong, powerful)  𓋴s𓄊t𓂋re𓂡then
-𓋴 𓄊 𓂋 𓂡 strength <> strike 𓀜 hit
-𓋴 𓄊 𓂋 𓂡 strong stark > sərt শক্ত śôkt erőszak सहस् sahas >  sila
-𓄊 𓋴 𓂋 𓂡 •Kraft
+# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ (xratu)  
 
-𓆱 𓐍 𓏏 𓀜  •Kraft =>
-𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | νῑ́κη (nī́kē, “victory”)  nvictory
-𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | ~mächtig nɨxɨta@Nenets Uralic ~ mebʸeta q.e.d ;) :( ++?
-𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | nextor    nerthol √NAR naš   nyaɓi nan 难
-𓈖 𓆱 𓐍 𓏏 𓀜 𓂝 𓏤 | strong of arm, adult, champion | nexus nicht...?
-𓈖 𓆱 𓐍 𓏏 𓀜 𓀀 | strong man, champion | <> mächtig ~ Meister < Mast 𓈖𓆱
-𓈖 𓆱 𓐍 𓏏 𓀜 𓁷 𓏤 | violent | nadach@HEB +++?
+𓂋 𓅱 𓂧 𓌗 | hard | [[ה]]rigid < [kräftig](Kraft) (𓂋 corn)  
 
-nike
-𒉌𒅅𒄖𒆷𒇻𒋢 (ni-ik-ku-la-lu-su)
+𓈎 𓋴 𓌟 keras = hard ⇔ κέρας horn  
+𓈎 𓋴 𓌟 цврст cvrst = hard ⇔ тврд tvrd [[dura]]™ 𓈎  
 
-𓋴 𓄊 𓂋 𓂡 <> си́ла síla сила sila
-𓋴 𓄊 𓂋 𓂡 <> زەبر‎ zebir : force 
-𓋴 𓄊 𓂋 𓂡 <> զորություն zorutʿyun  •zorition
+𓈎 𓋴 𓌟 kraft… ⇔  
+
+𓈎 𓈖 𓏮 𓂡| (adj. and v.) strong | •kravon •crong > strong  
+
+𓈎 𓈖 𓏮 𓂡 | brave | KÜHN  
+
+𓍿 𓌳 𓂝 strong-armed  
+
+𓍯 𓄿 𓈙 𓀠 | strong | [[reverse]]  
 
 
-Kraft > قُوَّات‎ quwwāt قُوَّة‎ [quwwa™ ](https://en.wiktionary.org/wiki/%D9%82%D9%88%D8%A9#Arabic)
-→ Azerbaijani: qüvvət
-→ Ottoman Turkish: قوت‎
-    Turkish: kuvvet
-→ Persian: قوت‎
-    → Gujarati: કુવ્વત (kuvvat), કૌવત (kauvat)
-    → Hindustani:
-        Hindi: क़ुव्वत (quvvat)
-        Urdu: قوت‎ (quvvat)
-    → Marathi: कुवत (kuvat)
-→ Uzbek: quvvat
-→ Indonesian: kuat
+𓋴 𓄊 𓂋 𓂡 strengthen ( make strong, powerful)  𓋴s𓄊t𓂋re𓂡then  
+𓋴 𓄊 𓂋 𓂡 strength ⇔ strike 𓀜 hit  
+𓋴 𓄊 𓂋 𓂡 strong stark > sərt শক্ত śôkt erőszak सहस् sahas >  sila  
+𓄊 𓋴 𓂋 𓂡 •Kraft  
+
+𓆱 𓐍 𓏏 𓀜  •Kraft =>  
+𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | νῑ́κη (nī́kē, “victory”)  nvictory  
+𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | ⋍mächtig nɨxɨta@Nenets Uralic ⋍ mebʸeta q.e.d ;) :( ++?  
+𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | nextor    nerthol √NAR naš   nyaɓi nan 难  
+𓈖 𓆱 𓐍 𓏏 𓀜 𓂝 𓏤 | strong of arm, adult, champion | nexus nicht...?  
+𓈖 𓆱 𓐍 𓏏 𓀜 𓀀 | strong man, champion | ⇔ mächtig ⋍ Meister < Mast 𓈖𓆱  
+𓈖 𓆱 𓐍 𓏏 𓀜 𓁷 𓏤 | violent | nadach@HEB +++?  
+
+nike  
+𒉌𒅅𒄖𒆷𒇻𒋢 (ni-ik-ku-la-lu-su)  
+
+𓋴 𓄊 𓂋 𓂡 ⇔ си́ла síla сила sila  
+𓋴 𓄊 𓂋 𓂡 ⇔ زەبر‎ zebir : force  
+𓋴 𓄊 𓂋 𓂡 ⇔ զորություն zorutʿyun  •zorition  
+
+
+Kraft > قُوَّات‎ quwwāt قُوَّة‎ [quwwa™ ](https://en.wiktionary.org/wiki/%D9%82%D9%88%D8%A9#Arabic)  
+→ Azerbaijani: qüvvət  
+→ Ottoman Turkish: قوت‎  
+    Turkish: kuvvet  
+→ Persian: قوت‎  
+    → Gujarati: કુવ્વત (kuvvat), કૌવત (kauvat)  
+    → Hindustani:  
+        Hindi: क़ुव्वत (quvvat)  
+        Urdu: قوت‎ (quvvat)  
+    → Marathi: कुवत (kuvat)  
+→ Uzbek: quvvat  
+→ Indonesian: kuat  

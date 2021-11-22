@@ -68,9 +68,9 @@ q	Ϧ	ϧ	khai chei C x ↔ dh
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
-ⲉⲣ- er-   ⲕⲟⲩⲣ:deaf => ⲉⲣⲕⲟⲩⲣ become deaf [[causative]]
+ⲉⲣ- er-   ⲕⲟⲩⲣ:deaf => ⲉⲣⲕⲟⲩⲣ become deaf [[causative]]  
 ⲉⲣ- ver-  
-ⲉⲣ- zer-
+ⲉⲣ- zer-  
  ⲉⲧⲟⲟⲧ⳼   into the handsof  
  ⲉϩⲣⲉⲛ-  against, meet  
 ⲛⲧⲁ⳼      that which is mine (ante I)  

@@ -1,10 +1,10 @@
-nam nämliche(s) : this <> name 
+nam nämliche(s) : this ⇔ name  
 
 𓈖𓆑𓄿 	那 nà  นั่น nán = 𓆑  QED  
 𓈖𓍇𓏌𓅱  nämlich-diese √nehmen  
 𓈖𓈟𓅓𓂝𓈖 (non enclitic part.) surely, assuredly | nämlich!  
 𓈖𓅓𓂝  (int.) who ?, what ?|nam.who? nämlich-wer? nur@Basque nǎ 哪 … ?  
-𓈖 𓇋 𓇋 | therefore, for it, because of it | now… nam nämlich enim namely
+𓈖 𓇋 𓇋 | therefore, for it, because of it | now… nam nämlich enim namely  
 
 [[𒉆]] Nomen, nam as an abstract noun/pronoun prefix attested in [[Georgian]] :  
 

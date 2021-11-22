@@ -22,4 +22,4 @@ ettefaq incident wtfaq ;)
 mive malve  
 hamkelāsi com-class mate  
 
-≠ persistent: [[preserved]]
+≠ persistent: [[preserved]]  

@@ -1,7 +1,7 @@
 𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ  
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
 𓎡𓎡𓇰 < [[𒈪]] kako [[𓐍]] ([[black]]/[[night]])  
-𓎡𓎡𓇰 ǧǧiřəŧ @ Berber [[𓐍]] <> 𓎡 𓏏 𓎡 𓏏 quiet  
+𓎡𓎡𓇰 ǧǧiřəŧ @ Berber [[𓐍]] ⇔ 𓎡 𓏏 𓎡 𓏏 quiet  
 𓎡𓎡𓇰 = night ⇔ negro : black  ([[Γ]]Γ=NG orthography!)  
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
 𓎡𓎡𓇰 ⇔ čʰəɑz knarz  
@@ -13,8 +13,8 @@
 𓎡𓈖𓌰𓅓𓇰 ⇔ knarzen kʰɑnčʰ ɛbɑ, հոգնել  hɔɡnɛl (get tired)  
 𓎡𓈖𓎛𓅱𓇰 knacha 𓐍𓆼  night  
 
-dusk dawn 
-dare = dark night @ Hausa
+dusk dawn  
+dare = dark night @ Hausa  
 
 => 𒍼 GIG sick  
 

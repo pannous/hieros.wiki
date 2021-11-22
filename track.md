@@ -8,7 +8,7 @@ dice [[duce]] dào 道 doceō teach docket **docu**ment [[token]] < [[take]] < *
 track *dorga  доро́га doróha 도로 doro [[road]] reversed  
 
 tract ⇔ direct [[𓂧]] 𓏏 𓏤  
-[[track]] طُرُق‎ ṭuruq سكّة‎ sekka सड़क saṛak Strecke <> straight   
+[[track]] طُرُق‎ ṭuruq سكّة‎ sekka सड़क saṛak Strecke ⇔ straight  
 track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh “[[road]]” सड़क  
 [[track]] ^trogma δρόμος drómos droga доро́га doróha 도로 doro 道路 どうろ dōro [[road]] راه‎ râh rue ル ru lu!  
 

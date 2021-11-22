@@ -2,11 +2,11 @@
 
 𓃀𓍢𓇩 **being-** -पनि / भाव (bhāva)  
 
-𓃀𓍢𓎟 all people <> poly pan
+𓃀𓍢𓎟 all people ⇔ poly pan  
 
-𓃀𓍢 as [[article]] developed into coptic :
+𓃀𓍢 as [[article]] developed into coptic :  
 
-π pi ⇔ p[[the]] ⇔ bder  [[pi]]noqio [[𓂊]]
+π pi ⇔ p[[the]] ⇔ bder  [[pi]]noqio [[𓂊]]  
 
 pro- greek prefix  
 per- latin prefix  

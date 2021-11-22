@@ -1,11 +1,11 @@
 [[𓂋]] [[𒊒]] [[𒌋]]  
-[[𓂋]] round [[rad]] [[𓇳]] 
+[[𓂋]] round [[rad]] [[𓇳]]  
 [[𓇳]] Ra Re 日 rì रवि ravi ray rana  
 [[𓍯]] RHO rogue  
-[[𓏲]] whirl
+[[𓏲]] whirl  
 [[𓏌]] urn  
-[[𓄿]] Aar
-[[𓂝]] arm
+[[𓄿]] Aar  
+[[𓂝]] arm  
 
 
 [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
@@ -32,12 +32,12 @@ RU		|  [[𒊒]] | round
 RU6		|  [[𒂔]] | ruin EDEN  
 RU12		|  [[𒂗]] | Ruler/Rex/Regent  
 IR 		|  [[𒅕]] | arse [[𓂋]]  
-ARA         |  [[𒊭]]    | her < cheir
-ARA3        |  [[𒄯]]    |  ḫar < ḫur HURE < [[𒆳]]𒊩! < [[kur]] 𒄯[[𒃻]][[𒌋𒌋]] 
+ARA         |  [[𒊭]]    | her < cheir  
+ARA3        |  [[𒄯]]    |  ḫar < ḫur HURE < [[𒆳]]𒊩! < [[kur]] 𒄯[[𒃻]][[𒌋𒌋]]  
 ARAD        |  [[𒀴]]    | artist √Arbeit  
-ARAD2       |  [[𒀵]]    | 𒀴
-ARAḪ3       |  [[𒃥]]    |
-ARALIX      |  [[𒌽]]    |
-ARATTA      |  [[𒇶]]    |
-BARA2       |  [[𒁈]]    | •barack [[bu]]regent •body •bag [[baut]]
+ARAD2       |  [[𒀵]]    | 𒀴  
+ARAḪ3       |  [[𒃥]]    |  
+ARALIX      |  [[𒌽]]    |  
+ARATTA      |  [[𒇶]]    |  
+BARA2       |  [[𒁈]]    | •barack [[bu]]regent •body •bag [[baut]]  
 

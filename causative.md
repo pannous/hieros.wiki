@@ -11,15 +11,15 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ  
 𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
 
-𓁹 ⲓⲉⲣ ~ ⲓⲣⲓ [[faire]] > ver… [[re]]-… [[ⲉⲣ]]- er-…  ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new
+𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ [[faire]] > ver… [[re]]-… [[ⲉⲣ]]- er-…  ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
 
-Ubiquitous prefixes in IE languages.
-Contrast the repetitive component of re- versus the causative component of german er ir- *uʀ- ver… <> over [[faire]]
+Ubiquitous prefixes in IE languages.  
+Contrast the repetitive component of re- versus the causative component of german er ir- *uʀ- ver… ⇔ over [[faire]]  
 
 [𓂦](𓂦) secret  𓏴 ⇨  
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  
 
-𓈎 𓋴 𓌟 [[kraft]] … <> causa cause [[𓋴]] 𓏙 
+𓈎 𓋴 𓌟 [[kraft]] … ⇔ causa cause [[𓋴]] 𓏙  
 
 In Cuneiform it may be expressed via 𒋗 šu® or the «generator» GUNU ⋍ 𒆦 ligature  
 𒅆 IGI Auge eye  
@@ -37,13 +37,13 @@ Causative or intensive forms are also formed with the doubled D-stem. გა [[D
 𓎛 [[𓌴]] 𓏏 𓈒 𓏥 salt|halltu@cym Halaitz ἁλίζ αλάτι aláti ἅλς háls  
 [[𓎛]] [[𓌴]] 𓏏 𓈒 𓏥 salt|𓋴• shalis saletz ال.صلت=salt Salz  塩 しお shio(l) [[石]] só suola соль сіль नुन sol  
 
-𓊣 stand => 𓋴 𓊣 cause to stand
-𓋾 rule => 𓋴 𓋾 𓈎 𓏛 cause to rule
-𓈍 appear => 𓋴 𓈍 cause to appear 
-𓄲 whirl => 𓋴 𓄲 𓂋 𓂻 cause to circulate
-𓍯 𓄿 𓐎 rot => 𓋴 𓂝 𓍯 𓄿 𓐎 cause to go bad
-𓂝 𓂋 𓏮 𓈐 𓂻 arise => 𓋴 𓂝 𓂋 𓏮 𓈐 𓂻 cause to ascend, approach, rise
-𓁹 (ad)mire => 𓊃 𓅠 𓅓 𓎛 𓁹 | cause to see
+𓊣 stand => 𓋴 𓊣 cause to stand  
+𓋾 rule => 𓋴 𓋾 𓈎 𓏛 cause to rule  
+𓈍 appear => 𓋴 𓈍 cause to appear  
+𓄲 whirl => 𓋴 𓄲 𓂋 𓂻 cause to circulate  
+𓍯 𓄿 𓐎 rot => 𓋴 𓂝 𓍯 𓄿 𓐎 cause to go bad  
+𓂝 𓂋 𓏮 𓈐 𓂻 arise => 𓋴 𓂝 𓂋 𓏮 𓈐 𓂻 cause to ascend, approach, rise  
+𓁹 (ad)mire => 𓊃 𓅠 𓅓 𓎛 𓁹 | cause to see  
 
 Some forms might have arisen through S>Š>H>° erosion  
 
@@ -79,7 +79,7 @@ Kante ⇨ Secante
 greg ⇨ segregate  
 ism ⇨ seism ?  
 midi ⇨ semi  
-mind => 𓄣𓏤 𐌼𐌿𐌽𐌰𐌽 munan => smaoinich [[ver]]meinen
+mind => 𓄣𓏤 𐌼𐌿𐌽𐌰𐌽 munan => smaoinich [[ver]]meinen  
 hand ⇨ send  
 equal ⇨ sequel ?  
 quest ⇨ sequester  
@@ -91,7 +91,7 @@ urge ⇨ search
 close, cloud ⇨ seclude  
 frage⋍pregunta⋍pray⋍prege ⇨ s'prage = Sprache  
 laufen ⇨ Schlaufe  
-loop => •s'loop > Schlaufe 
+loop => •s'loop > Schlaufe  
 leib/loaf/love ⇨ (bei)Schlafen  
 nobel, nob (gold) ⇨ snob  
 neige,neve ⇨ snow (Niesel)  
@@ -138,9 +138,9 @@ AN [[𒀭]] [𓇼](𓇼) => 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
-ⲉⲣ- er-   ⲕⲟⲩⲣ:deaf => ⲉⲣⲕⲟⲩⲣ become deaf [[causative]]
+ⲉⲣ- er-   ⲕⲟⲩⲣ:deaf => ⲉⲣⲕⲟⲩⲣ become deaf [[causative]]  
 ⲉⲣ- ver-  
-ⲉⲣ- zer-
+ⲉⲣ- zer-  
 
 
 𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
@@ -159,7 +159,7 @@ be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat
 𓋴 𓂧 𓈙 𓂋 𓅱 𓅪  𓏥 | reddening | se'dasher (causative)  
 
 
-𓈖 𓆑 𓏏 𓊡 𓏲 | breath | naut? ( atem [[reverse]] )  =>
-𓊃 𓈖 𓆑 𓏮 [[𓊡]] | © make to breathe | շունչ   ʃunçʰ  Schwung <> Zunge BREATH 
+𓈖 𓆑 𓏏 𓊡 𓏲 | breath | naut? ( atem [[reverse]] )  =>  
+𓊃 𓈖 𓆑 𓏮 [[𓊡]] | © make to breathe | շունչ   ʃunçʰ  Schwung ⇔ Zunge BREATH  
 
-yi tsammani 𓋴.[[ment]]
+yi tsammani 𓋴.[[ment]]  

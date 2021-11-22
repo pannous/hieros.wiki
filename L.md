@@ -5,7 +5,7 @@
 [[𓏸]] líng [[𓋪]] 〇 ring  
 [[𓇷]] lune [[𓇸]] moon  
 
-[[le]] article
+[[le]] article  
 
 L [[𒁇]] [[𒇲]] [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
 

@@ -45,5 +45,5 @@ Whether Petrus* brings watery weather?
 
 𒀀𒊏𒍪 ᵛa-rá-zu Frage ⇔ [[savoir]] survey [[search]]  
 
-[𓆓](𓆓)𓂧 [discuss](dice) / qais / quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽 
+[𓆓](𓆓)𓂧 [discuss](dice) / qais / quoth / quest / quatschen / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  
 

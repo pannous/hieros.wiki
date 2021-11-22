@@ -1,6 +1,6 @@
-[𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4 rana@ Hausa 
+[𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4 rana@ Hausa  
 
-𓊃𓅱𓇳 #zw sun 
+𓊃𓅱𓇳 #zw sun  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
 
@@ -11,12 +11,12 @@ S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad) 🌞 ⇔ 🌕 סַהֲרָא‎ sahărā ([[mo
 R ⵕ ⵔ Ra 𓇳 日  
 
 [𓇳](𓇳)𒀭𒅆𒄿𒌑𒄿𒉌 Šiu̯ini = Shivini, Urartu Sun God  
-[𓇳](𓇳) Sun [[gyne]] gün [[gene]]   
-[𓇳](𓇳) Sun gün yini@Hausa Juni?
-[𓇳](𓇳) Sun gün > gān 干 dry
+[𓇳](𓇳) Sun [[gyne]] gün [[gene]]  
+[𓇳](𓇳) Sun gün yini@Hausa Juni?  
+[𓇳](𓇳) Sun gün > gān 干 dry  
 [𓇳](𓇳)Šimige, the Hurrian Sun God  
 [𓇳](𓇳)Sandra  
-[𓇳](𓇳)Xander > [Indra](ntr) [[𓊹]]
+[𓇳](𓇳)Xander > [Indra](ntr) [[𓊹]]  
 [𓇳](𓇳)𓁛	Sahara  
 [𓇳](𓇳)𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš QED  
 [𓇳](𓇳) Sarah [[𒊓]][[𒄴]] [sa-aḫ](https://en.wiktionary.org/wiki/%F0%92%8A%93%F0%92%84%B4#Kassite)  
@@ -63,9 +63,9 @@ YELLOW  դեղին   dɛɣin   dejaune 🌞
 𐍃𐌹𐌲𐌲𐍅𐌰𐌽 [[sing]] 唱歌 chànggē  
 choire saýra söyle 🌣 Solo Hel-Sänger Helsinki  
 
-[[𓇗]] šmḫ 𐎌𐎎𐎃 /šamiḫa/  rejoice שָׂמַח‎ (śāmaḥ) 
-[[𓇔]] Sur Süden Sudan south Sand Summer Sumer   
-[[𓇓]]
+[[𓇗]] šmḫ 𐎌𐎎𐎃 /šamiḫa/  rejoice שָׂמַח‎ (śāmaḥ)  
+[[𓇔]] Sur Süden Sudan south Sand Summer Sumer  
+[[𓇓]]  
 
 
 [[𒌓]] UD white / day  
@@ -78,4 +78,4 @@ choire saýra söyle 🌣 Solo Hel-Sänger Helsinki
 𓄿 𓏏 𓇳 𓏤 | moment, instant, time (in general) | à τώρα tora ⇔ today  
 𓄿 𓏏 𓇳 𓏤 | moment, instant, time (in general) | hither? ⇔ [ether](𓇯) 𓇯  
 
-azal:sol solar : day
+azal:sol solar : day  

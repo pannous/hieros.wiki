@@ -1,6 +1,6 @@
 𓃀 𓈎 [[𓆭]]	bright ⇔ birch (bagum Baum)  
 
-𓃀 𓈎 𓆭 bright® +++ ( 𓃀 perna پیر‎ pair 발 bal पैर pair פָּרַס‎ parsa )
+𓃀 𓈎 𓆭 bright® +++ ( 𓃀 perna پیر‎ pair 발 bal पैर pair פָּרַס‎ parsa )  
 
 𓅡 𓈎 | bright |  
 𓅱 𓃀 𓐍 𓏴 𓏛 | be bright | mBright  

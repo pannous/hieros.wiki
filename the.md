@@ -2,13 +2,13 @@
 
 see [[Article]]  
 
-𓏏𓅱 ɗaya@[[Hausa]] [[the]] (one) <> [[that]]
-𓊪𓅱/𓏏𓅱 wihin, tihin @ Berber
-𓊪𓅱/𓏏𓅱 win, tin
-𓊪𓅱/𓏏𓅱 wan, tan 
-𓅱 ayin one
+𓏏𓅱 ɗaya@[[Hausa]] [[the]] (one) ⇔ [[that]]  
+𓊪𓅱/𓏏𓅱 wihin, tihin @ Berber  
+𓊪𓅱/𓏏𓅱 win, tin  
+𓊪𓅱/𓏏𓅱 wan, tan  
+𓅱 ayin one  
 
-π pi ⇔ p[[the]] [[ת]] ⇔ bder  [[pi]]noqio [[𓂊]] [[bu]]
+π pi ⇔ p[[the]] [[ת]] ⇔ bder  [[pi]]noqio [[𓂊]] [[bu]]  
 
-𓈖 𓄓 𓋴 𓄻 [[the]]onge = tongue :
-𓊃 𓈖 𓎡 𓄓 Zunge (tongue) 𐍄𐌿𐌲𐌲𐍉
+𓈖 𓄓 𓋴 𓄻 [[the]]onge = tongue :  
+𓊃 𓈖 𓎡 𓄓 Zunge (tongue) 𐍄𐌿𐌲𐌲𐍉  

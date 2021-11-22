@@ -123,4 +123,4 @@ syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundra
 
 𓋬 𓂧 𓏛 𓀀 𓁐 𓏥 | crowd | many! / ⇔ manus  
 
-𓍿𓊃𓅓[[𓃡]] czm chien <> compagnon?
+𓍿𓊃𓅓[[𓃡]] czm chien ⇔ compagnon?  

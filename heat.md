@@ -1,3 +1,3 @@
-# heat
+# heat  
 
-𓐍 𓏏 [[𓊮]] | fire | ቃጥሎ ḳaṭlo > heat 
+𓐍 𓏏 [[𓊮]] | fire | ቃጥሎ ḳaṭlo > heat  

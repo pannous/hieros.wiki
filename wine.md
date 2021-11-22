@@ -1,6 +1,6 @@
 wine & wool : secondary products revolution 4000BC  
 
-𓃀 𓈖 𓇋 𓏲 𓏌 𓏥 date-wine
+𓃀 𓈖 𓇋 𓏲 𓏌 𓏥 date-wine  
 
 The earliest evidence of a grape-based fermented drink was found in China (c. 7000 BC), true wine (Vitis vinifera) Georgia from 6000 BC,[21][22][23] Iran from 5000 BC,[6] and Sicily from 4000 BC.[8]  
 

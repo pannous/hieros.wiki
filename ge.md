@@ -1,6 +1,6 @@
 [[Geo]] [[Geb]] [[𓅠]] ge- 𐌲𐌰- გა- 𐍅𐌰- ver ubiquitive [[causative]] prefix  
 
-[[ma]].[[ge]] <> 𓅓[[𓁹]] [[make]]
+[[ma]].[[ge]] ⇔ 𓅓[[𓁹]] [[make]]  
 
 𐌲𐌰𐌻𐌰𐌿𐍆𐍃 geliebt loved  
 𐌲𐌰𐌻𐌴𐌹𐌺𐍃 ge.like gleich, alike  
@@ -14,7 +14,7 @@
 
 𐌲𐌰𐍆𐌰𐌷	gefaḫ	gefetch, gefasst, gefangen <<	catch,caught  
 გაშრება ɡɑ.ʃr.ɛbɑ [[𓋴]]𓏲𓈙𓂋𓇳  ʃr < 𓇶  ʃrɛ⋍dry  
-გაკონტროლება gaḳonṭroleba განკარგვა ganḳargva (go control haben)
+გაკონტროლება gaḳonṭroleba განკარგვა ganḳargva (go control haben)  
 
 
 

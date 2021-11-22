@@ -1,15 +1,15 @@
--[[𓍼]]
--[[𓏝]]
--[[𓏛]] -[[𓏜]] 
--[[𓌙]] tion -tang -𓏏𓅱𓍱 
+-[[𓍼]]  
+-[[𓏝]]  
+-[[𓏛]] -[[𓏜]]  
+-[[𓌙]] tion -tang -𓏏𓅱𓍱  
 -ition *-tyon -ity -ety ty  
 -ութիւն -utʿiwn -ություն -utʰjun  
 -et[[ism]] -etion -ition  
 -ton -[[tum]] -[[dom]]  
 
 
-𓎘 𓅱 𓏝 | inscription | 
-𓎘 𓅱 𓍼 | inscription | 
+𓎘 𓅱 𓏝 | inscription |  
+𓎘 𓅱 𓍼 | inscription |  
 
 universal PIE noun suffix with recognizable variants  
 
@@ -22,4 +22,4 @@ suffix see [[ty]] [[on]] [[ter]]
 
 𓐍𓈖𓏛 [[𓄤]]𓆑𓂋  
 
-tion rarely via 𓎡 (old Teller)
+tion rarely via 𓎡 (old Teller)  

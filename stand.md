@@ -16,7 +16,7 @@
 𓆓 𓂧 𓊽||stable, enduring|steady stetig  
 𓋴𓈎𓌇 set up / strike …  
 
-𓊨 𓏏[[𓊖]] Beith bedd  ƀədd  bdd bidd : bide, abide @ podest (stand)
+𓊨 𓏏[[𓊖]] Beith bedd  ƀədd  bdd bidd : bide, abide @ podest (stand)  
 
 𓊨 𓏏[[𓊖]] city Stätte Städte  
 [[𓎼]]𓈖 dgurma დგომა (dgoma) עַמד Ge'ez: ቆመ (ḳomä) στώμιξ 𓊖  

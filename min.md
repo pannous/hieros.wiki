@@ -9,6 +9,6 @@
 
 [[menge]]  
 
-plural 
+plural  
 
-𓄿 𓈎 𓏲 𓅪  𓏥 | ruin, misfortune | خَرَاب‎ a'ḵarāb => iɣrman ighrman (ruins) +++
+𓄿 𓈎 𓏲 𓅪  𓏥 | ruin, misfortune | خَرَاب‎ a'ḵarāb => iɣrman ighrman (ruins) +++  
