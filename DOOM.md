@@ -1,1 +1,1 @@
-<=> DON / [[DOM]] deem (judge)(ment)
+<=> DON / [[DOM]] deem (judge)(ment)  

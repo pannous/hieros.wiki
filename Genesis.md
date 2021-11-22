@@ -66,7 +66,7 @@ Gneiss [𓈙](𓈙) gnost 𓈙𓈙𓉐 nest / know
 𓋴 𓈖 𓉔 𓊪 𓂻  generate  vs nmove 𓈖𓉔𓊪  
 𓊃 𓈖 𓉔 𓇋 𓇋 𓀁 ⇔ senior kin ... --  
 
-𓈎 𓈖 𓇋 𓎅 | birthing-stool | Gynaith! <> gerere : [[carry]] gebären
+𓈎 𓈖 𓇋 𓎅 | birthing-stool | Gynaith! ⇔ gerere : [[carry]] gebären  
 
 
 [𓅬](𓅬)[𓅭](𓅭)[𓅐](𓅐)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)[Moses](Moses)[𓄿](𓄿)  

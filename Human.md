@@ -1,6 +1,6 @@
 Human race 𐀪 人 ris  𓂋 𓍿 𓀀  
 
-𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits, Regiment / Rechter / Rackers / Rookies / rect-pers?
+𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits, Regiment / Rechter / Rackers / Rookies / rect-pers?  
 
 𓂋 𓍿 𓀀 | man, men, mankind, Egyptians, humans | ⇔ race  
 𓂋 𓍿 | Retenu (Syria) |  

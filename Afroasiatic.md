@@ -1,8 +1,8 @@
-# Afroasiatic
+# Afroasiatic  
 
-https://en.wikipedia.org/wiki/Afroasiatic_languages
+https://en.wikipedia.org/wiki/Afroasiatic_languages  
 
-Neolithic languages family with estimates ranging from 10000BC to 18kya. Since the Neolithic spread only in the last 10k years, this might be a bit on the high end. But ancient elements might have split earlier than updates of later populations. [[Good Linguistics]]
+Neolithic languages family with estimates ranging from 10000BC to 18kya. Since the Neolithic spread only in the last 10k years, this might be a bit on the high end. But ancient elements might have split earlier than updates of later populations. [[Good Linguistics]]  
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Interrelations_between_branches_of_Afro-Asiatic.svg/600px-Interrelations_between_branches_of_Afro-Asiatic.svg.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Interrelations_between_branches_of_Afro-Asiatic.svg/600px-Interrelations_between_branches_of_Afro-Asiatic.svg.png)  
 

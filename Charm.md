@@ -73,6 +73,6 @@ cherno
 [[𒌆]] TÚG² => Tuch տաք tɑkʰ warm wool  
 
 
-𒈦𒈦 mašmaššu (magician) <> [[math]] [[magic]] [[charm]]
-𒈦𒈦 āšipu MAŠ.MAŠ  Hebrew אַשָּׁף‎ ʾaššāp̄ ܐܫܦܐ 
-[[𒈦]] Asu : Arzt
+𒈦𒈦 mašmaššu (magician) ⇔ [[math]] [[magic]] [[charm]]  
+𒈦𒈦 āšipu MAŠ.MAŠ  Hebrew אַשָּׁף‎ ʾaššāp̄ ܐܫܦܐ  
+[[𒈦]] Asu : Arzt  

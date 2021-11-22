@@ -3,7 +3,7 @@
 𓌨[[𓂋]] core Kern ядро́ jadró центр centre [[Center]] середи́на seredína  
 [[𓌨]]𓂋[[𓂋]] grain corn Kern χοῖρ χόνδρ ядро́ jadró осе́рдя osérdja Sart Saat seed  
 
-𓄣 c-r-t <> c-n-t central 𓁷 𓄣 𓏏  xīn™ 心 
+𓄣 c-r-t ⇔ c-n-t central 𓁷 𓄣 𓏏  xīn™ 心  
 
 centipede = cenpod[𓊃](𓊃)𓊪𓅮!  
 [𓊃](𓊃) [con](CON)  

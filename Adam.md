@@ -1,7 +1,7 @@
 1. Tan = [red](red)  
 2. ad.[min](min) @ Hindi  
 3. Erden earth אֶרֶץ‎ éretz ⇔ אֲדָמָה‎ adamá  
-5. iđammən idammn  idamn blood
+5. iđammən idammn  idamn blood  
 4. [DON](DON) = lord  
 
 man = amdan @ Berber  
@@ -10,4 +10,4 @@ Edom (/ˈiːdəm/;[1][2] Edomite: 𐤀𐤃𐤌 ’Edām; Hebrew: אֱדוֹם ʼ
 
 𒌑𒁺𒈠𒀀𒀀 Uduma ⇔ dum=son/adam  
 
-𓊃 𓈖 𓆑 𓅱 𓂐 δanu ⇔ dynastie damn dam=blood@SEM <> Adam [[man]]
+𓊃 𓈖 𓆑 𓅱 𓂐 δanu ⇔ dynastie damn dam=blood@SEM ⇔ Adam [[man]]  

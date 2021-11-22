@@ -1,19 +1,19 @@
 [[ANTE]] ⲁⲛⲧⲓ < հանդի hɑntʰi < CONTRA  𒃰𒋼𒊏𒀸 katteraš κατά katá “downwards, towards” [[𓌨]]𓊀𓃆𓂢𓂣𓀡𓀒  
 
-[[𓂧]]- αντ- αντι- anti- “counter”
+[[𓂧]]- αντ- αντι- anti- “counter”  
 
-𓍲 𓈖 𓏏 √[[contra]]?
-𓍲 𓈖 𓏏 𓀜 contradict <> 𓈖 𓏏 anti
+𓍲 𓈖 𓏏 √[[contra]]?  
+𓍲 𓈖 𓏏 𓀜 contradict ⇔ 𓈖 𓏏 anti  
 
-𓐍 𓈖  √[[contra]]?  *komteros [cum](com) + tra <> intra extra
-𓐍 𓈖 𓆑 contra… combatant enemy
+𓐍 𓈖  √[[contra]]?  *komteros [cum](com) + tra ⇔ intra extra  
+𓐍 𓈖 𓆑 contra… combatant enemy  
 𓐍 𓈖 𓂧 𓂾 tread down @ ground counter  
 
-contrast VERSUS 
+contrast VERSUS  
 
-𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה‎ khozé[m]  qad.ma ~ عَقْد‎ ʿaqd ~ akt ackord'maat?
-𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti[m]  契約 gyeyak 계약
-𓐍 𓏏 𓅓 𓏏 𓏛 | contract | catomt~kasund +++ co'tramt ~ contract  قرارداد‎ qerârdâd ~ 𓐍𓏏𓅓𓏏 qerrdamd
+𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה‎ khozé[m]  qad.ma ⋍ عَقْد‎ ʿaqd ⋍ akt ackord'maat?  
+𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti[m]  契約 gyeyak 계약  
+𓐍 𓏏 𓅓 𓏏 𓏛 | contract | catomt⋍kasund +++ co'tramt ⋍ contract  قرارداد‎ qerârdâd ⋍ 𓐍𓏏𓅓𓏏 qerrdamd  
 
 𓎝 𓎛 𓏜 CONTRA!?  
 
@@ -22,7 +22,7 @@ contrast VERSUS
 
 𓎛𓆰𓈖𓎨 hinder,encumber,obstruct < contra… ⇔ Kante, Schranke?  
 
-𓇋 𓍿 𓈖 𓏌 𓅱 𓂡 | opponent | <> 𓃀 𓍿 𓈖 𓏌 𓅱 𓂝 𓀀 | rebel | √back?
+𓇋 𓍿 𓈖 𓏌 𓅱 𓂡 | opponent | ⇔ 𓃀 𓍿 𓈖 𓏌 𓅱 𓂝 𓀀 | rebel | √back?  
 
 ⲕⲟⲣϫ⳼ ↔ ⲕⲱⲣϫ [[cut]] down  ⇔ kurz, kürzen [[core]] [[ground]]  
 
@@ -71,7 +71,7 @@ EG||meaning|note
 𓐍 𓏏 𓆑||enemy|opponent, contrahent, [[con]]+‎trahō (“drag”)  
 𓎡 𓏏 𓐍 𓏏 𓏛 𓀀 𓏥 others > 𓎡 𓏏 cetera etc ceteri 𓎡 𓇋 𓇋 > hetero > [[other]] …  
 𓎡 𓈖 𓏏 𓅪  𓏥 | dislike (of someone) |  contra …  
-𓍲 𓈖 𓏏 𓀜 contradict
+𓍲 𓈖 𓏏 𓀜 contradict  
 
-ⲁⲛⲧⲓ anti vulgar reading
-ⲁⲛⲧⲓ •dntr “downthru” old reading > contra
+ⲁⲛⲧⲓ anti vulgar reading  
+ⲁⲛⲧⲓ •dntr “downthru” old reading > contra  

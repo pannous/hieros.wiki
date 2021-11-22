@@ -5,7 +5,7 @@ Gunification = add gunu to sign to modify/intensify/derive meaning:
 𒅆 IGI Auge eye  
 𒅊 IGI{GUNU} be bright, shine, see  
 
-𒃸 GAN tenu < 𒃷 GAN [[gunu]] < 𒃰 GAN
+𒃸 GAN tenu < 𒃷 GAN [[gunu]] < 𒃰 GAN  
 
 
 Sign | Root | Base | meaning  

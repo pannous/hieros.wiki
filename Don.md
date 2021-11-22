@@ -1,6 +1,6 @@
 [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦  
 
-[[𓂜]] [[𓈖]]
+[[𓂜]] [[𓈖]]  
 
 𓇮 𓏙 𓏏𓏏 𒁷 DON (give) 𓂞 dual  
 
@@ -19,4 +19,4 @@ Ingulz : Anglo-Saxon homeland
 
 [[𓋹]] 𓈖 𓐍 dangle/danken ϫⲓⲛϣⲉⲡϩⲙⲟⲧ m. thanksgiving  
 
-DON => DEEM / DOOM
+DON => DEEM / DOOM  
