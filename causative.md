@@ -51,6 +51,7 @@ part ⇨ separate  𓐝 ⇨ 𓐛 𓈈 𓊒 𓄇 𓄂 𓄖
 part ⇨ separate  𓉐 ⇨ 𓏙 𓉐 𓂋 𓂻 
 part ⇨ depart 𓍼 𓂻  
 part ⇨ fruit 𓍁𓈓𓏯𓌾𓏥 
+[[metz]] => [[smite]]
 blade => split, spalt 𓋴 𓆑 𓏏 𓌪 sword Sebel™ 
 peek ⇨ spectate, spy, späh  
 cut ⇨ sect…  

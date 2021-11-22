@@ -21,6 +21,8 @@
 𓂧 𓅓 𓏏 𓌪 𓏤 | knife | ϭⲟⲣⲧⲉ corte < corµte √krumm (e.g. Krummsebel)
 𓂧 𓅓 𓏏 𓌪 𓏤 | knife | ϭⲟⲣⲧⲉ corte cortial cortèƚo > छुरी churī cultellus cultedda cultella <> cuttlery ಕತ್ತಿ katti [[cut]]
 
+𓂧 𓅁 𓌪 𓂡 | cut off (heads) | <> smite
+
 𓋴 𓆑 𓏏 𓌪 | •blade | شَفْرَة‎ šafra™ sayr շեղբ šełb <> sharp™ Sebel čepel [[chop]]'d
 
 𓊃 𓆑 𓏏 𓌪 | [[sword]] | ⲥⲏϥⲉ 

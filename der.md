@@ -1,2 +1,2 @@
 [𓄛](𓄛)  
-[[skin]]  
+[[skin]]  σκύλος <> [[skull]] Schale <> cwd (“scrotum”)
