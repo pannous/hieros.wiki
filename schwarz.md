@@ -3,6 +3,10 @@ A Wanderwort for 'black' (spot):
 [schwarz](schwarz)  
 
 𓋴 𓃀 𓂧 𓈒 𓏥 swarthy سَوْدَاء‎ sawdāʾ svartur შავი šavi[[de]] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd scot = dark!  
+𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|𓐍 kar=black(𓃀𓂧)  Kar-Schwarz(𓋴𓃀𓆓)
+𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)|Kar-Schwartz  
+
+
 
 𓆓 𓂝 [[𓌠]] 𓃀  Šj.ar.ti ⋍ charred-swarthy(bileg) coal-black  
 
@@ -12,8 +16,6 @@ A Wanderwort for 'black' (spot):
 [𓐍](𓐍) 🌑 kara 柴chai char-coal-color-gray > 柴chai > 色 shai3/se4/ 黑hei > 阂 he  
 𓎡 𓎡 𓅱 𓇰   darkness  
 
-𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|𓐍 kar=black  Kar-Schwarz  
-𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)|Kar-Schwartz  
 
 A third root is dunkel > dun > hun > hu/un,an  
 

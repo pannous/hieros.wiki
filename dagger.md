@@ -57,12 +57,17 @@ T35 𓌱   knif    mess    'butcher''s knife'
 𓈙 𓂝 𓏏 𓄬 𓌪 | knife | ⇔ cut / ⇔ spade  
 𓈙 𓂝 𓏏 𓄬 𓏛 𓌪 | knife | cut ⇔ off?  
 
+# 𓇮 dirk > dagger
 
-𓋴 𓆑 𓏏 𓌪 | knife | *Svitcian savik@Norse wetzen  
+   thorn, spine   𓋴  𓂋  𓏏  𓇮  
+sarit > שית‎ shayit 
+sarit > strî @ Kurd <> dirrî™ دِڕوو‎ dirrû  دِڕِگ‎ dirrig  دِڕک‎ dirrk dirk = [[dagger]]
+sarit <> šastrī
+𓋴 𓆑 𓏏 𓌪 | knife | *Svitcian > Schweiz Swizz savik@Norse wetzen  
 𓋴 𓆑 𓏏 𓌪 | knife | SNT,CVT,SVK,CVK SAX сэ     seax šastrī! savik סַכִּין scian@Irish skin sowu@Paraguay  
 𓋴 𓆑 𓏏 𓌪 | knife | Schnitt,knaiv…++ Sachsen سِكِّين‎ sikkīn⇔sickle^^ चाक़ू CVT>couteau cãtsut 𓋴𓆑 Sensen  
 
-Stechen (s)Tick  
+# stechen stick (s)Tick  
     *(s)tig-yé-ti (ye-present)[2]  
         Proto-Hellenic: *stiďďō  
             Ancient Greek: στίζω (stízō)  

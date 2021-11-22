@@ -85,6 +85,8 @@ As prefix
 μακαρίζ care/glad => blessed  
 μαθητεύ tutor? => make disciples  
 
+𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | муҷозот [mu](ma)jozot сазо (sazo) ҷазо (jazo) (chastise)
+
 
 𓌴 [[ma]] make?
 

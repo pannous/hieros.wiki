@@ -1,5 +1,7 @@
 [[𓃀]] πᾶν ⇔ Bein  
 
+[[𓃀𓍢]]𓎟 all people, every[[one]] <> pan poly …
+
  𓈄[[𓃀]] pan bend Wende 𓅱𓂧𓃀𓄲𓂻 [[turn]]  
 
 𓊜 pan 𓊪𓈖𓂝𓈖𓂝𓊜 turn over and over > panning > wenden wanken (up-n-down) schwenken  

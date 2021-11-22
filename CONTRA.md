@@ -1,5 +1,7 @@
 [[ANTE]] ⲁⲛⲧⲓ < հանդի hɑntʰi < CONTRA  𒃰𒋼𒊏𒀸 katteraš κατά katá “downwards, towards” [[𓌨]]𓊀𓃆𓂢𓂣𓀡𓀒  
 
+[[𓂧]]- αντ- αντι- anti- “counter”
+
 𓍲 𓈖 𓏏 √[[contra]]?
 𓍲 𓈖 𓏏 𓀜 contradict <> 𓈖 𓏏 anti
 

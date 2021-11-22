@@ -11,6 +11,8 @@ DOM doom deem “judge”[[ment]] думать dúmat 𐌳𐍉𐌼𐍃 dums dōm
 
 DOM/DON/Deen = Judge
 
+𐎏𐎐 /d-n/ "judgment, case, sentence" [[DOOM]],[[deem]],[[deen]],[[don]] **𐌳𐍉𐌼**𐌾𐌰𐌽  
+
 Akkadian: 𒁕𒀀𒀀𒉡𒌝 m (dayyānum)
 Arabic: (indefinite) قَاضٍ‎ m (qāḍin)
 Armenian: դատավոր (hy) (datavor) <> datum !?
@@ -29,6 +31,11 @@ Macedonian: судија sudija[[ma]]  <> sḏmw
 Kyrgyz: судья sudʹya  
 Turkmen: sudýa,
 Uyghur: قازى‎ sodiye
+
+
+𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | chastise = 𓏏 𓍚 दण्ड daṇḍa दम dama दण्ड daṇḍ DON denā = punish
+𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | karistus > ка́раˢ káraˢ <> karista : shake?
+
 
 Egyptian: # sḏmw > Schimpfer > Schöffe® ?
 
@@ -49,3 +56,10 @@ Greek: δικάζομαι (dikázomai)
 Arabic: حَكَمَ‎ (ar) (ḥakama)  حْكم‎ (ḥkəm)
 
 𐌱𐌹𐌳𐍉𐌼𐌾𐌰𐌽 to judge ~ [[be]]denken [[𓄣]]𓏤 
+
+𓄿 𓂋 𓌗 | drive away, oppress | ~ arch?
+𓄿 𓂋 𓏏 𓇯 | heaven, sky | airs ! / air-to-air / airrytair / ryt ⇔ morning
+--
+𓇋 𓂋 𓊪 𓇭 | wine | 
+𓇋 𓂋 𓌗 | drive away (from) | 'irve<drive ?
+𓇋 𓂋 𓌗 𓂡 | drive away | ~fähren

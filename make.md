@@ -1,7 +1,8 @@
 𓁹 ⲓⲣⲓ [[faire]]
-𓅓[[𓁹]] make machen mācerō macer μάσσω mássō mögen mäugen moyen 目眼 mùyǎn  
+𓅓[[𓁹]] make machen mācerō macer μάσσω mássō mögen mäugen moyen μαι 目眼 mùyǎn  
 [عمل](https://en.m.wiktionary.org/wiki/ع_م_ل#Arabic) • (ʿ-m-l) < 𓁹 imir make  
 see [[ma]] .[[ge]] [[𓋴]] causative prefixes  
+-μαι greek verb suffix <> moi [[Pronouns]]
 -mak -mek turkish verb suffix ⋍ make/[[do]]/[[kar]][[tam]] 𓅓𓆓  
 -մուկ  -muk աղմուկ  aɣmuk   noiɣ.make Armenian import of Turk?  
 -մեղ -mɛɣ համեղ   hamɛɣ  yum.mek  Armenian import of Turk?  

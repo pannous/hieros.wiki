@@ -8,8 +8,8 @@
 𓇋 𓃀 𓃙 𓀁 | suppose | if … اِفْتَرَضَ‎ iftaraḍa
 𓇋 𓃀 𓃙 𓀁 | suppose | if … прыпусці́ць prypuscícʹ 𓃙 p-r предпола́гам predpolágam
 𓇋 𓃀 𓃔 𓀁 | think, suppose | 
-𓇋 𓃀 𓃔 𓇋 𓏊 | ladanum ? | 
-𓇋 𓃀 𓂋 𓎯 𓏋 𓏥 | ladanum | 
+𓇋 𓃀 𓃔 𓇋 𓏊 | ladanum ? | rockrose raisin, prefume
+𓇋 𓃀 𓂋 𓎯 𓏋 𓏥 | ladanum | •perfume  λήδανον lḗdanon “gum” λήδον lḗdon “rockrose” 𒆷𒁷𒉡 ladinnu 
 
 𓇋 𓂋 ار‎ ar @Persian! < اگر‎ agar  
 

@@ -9,6 +9,7 @@ See [𓈗](𓈗) for egyptian variants
 𓎘 𓎛 𓏌 𓂝 wat[urn](urn) (pour out, pour off) [𓋫](𓋫) 𓈗  
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 dew, pouring rain | water ⇔ wett-rain Wettern weather  
 𓇋 𓏏 𓂋 𓈘||river|√water  > ⋍Eider, Oder, ⋍iΘter : Ister! iterate +++  
+𓇋 𓂧 𓏏 𓇲 | pouring rain | √water
 𓇋 𓂧 𓎛 𓅱 𓈇||the Delta marshes|√water [[𒀀]] 𓂧 delta?  
 𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖||the Delta marshes|√water 𓅱 𓇇 𓆰 marsh?  
 𓇋 𓂧 𓃀 𓈅 𓈅||river-bank, riparian land, shore (of flood)|water-bank 𓃀 𓈅 𓈅  

@@ -32,6 +32,9 @@ well attested color words:
 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | yellow, gold| kholid > gold color, kholbid > gelb  (𓈖 as L)
 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | yellow, gold| qenƒt > Senf ?
 
+𓐍 𓋴 𓃀 𓂧 𓈒 𓏥 | blue, blue-black (of hair) | 𓐍 kar=black  Kar-[[Schwarz]]
+𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 | lapis lazuli | 1. caspian 2. quartz petra 𓃀 𓆓 𓈒 𓏥 <> blue
+
 🟥 𓍿 𓅓 𓋴 𓏞 | kırmızı|red, ruddy, violet| kırmızı ⇔ Kirsch karmir karim chroma carnelian (skin/meat)  
 🟩 𓎡 𓄿 𓅱 | carun|GREEN/grün ⋍ gwyrdd@cym ⋍ verd   կանաչ  kanaçʰ  grün.ig <> qrnit Granit :
 🟨 𓈎 𓈖 𓇋 𓇋 𓐏 | ~jaune  🟨  yellow [Sonne🌞] Günne [[𓇳]] gün 

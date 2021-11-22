@@ -1,1 +1,1 @@
-[Super](Super)  
+Hyper 𓇋 𓃀 𓀤  < [Super](Super) < چاپ‎ cáp

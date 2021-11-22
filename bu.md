@@ -2,6 +2,8 @@
 
 𓃀𓍢𓇩 **being-** -पनि / भाव (bhāva)  
 
+𓃀𓍢𓎟 all people <> poly pan
+
 𓃀𓍢 as [[article]] developed into coptic :
 
 π pi ⇔ p[[the]] ⇔ bder  [[pi]]noqio [[𓂊]]

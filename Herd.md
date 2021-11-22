@@ -6,4 +6,11 @@
 
 strong Indo-Germanic root! ⇔ HERD/[[RISE]] Right and [[Order]]  
 
+# [[drive]] courir herd corruption ?
+𓂧 𓂋 𓀜 | drive away | drive ++
+𓄿 𓂋 𓌗 | drive away, oppress | < قَهَرَ‎ qahara √courir < ჩაგვრა čagvra
+𓇋 𓂋 𓌗 | drive away (from) | 
+
+
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%83erd%CA%B0-  
+

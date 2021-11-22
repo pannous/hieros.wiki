@@ -1,7 +1,7 @@
 infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child  
 
 𓀔 [[𐎄]] बेटा beṭā बेटी beṭī born bambino  
-𓐍𓇋𓇋𓀔 gyerek chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child,  𐎊𐎍𐎄 yld > הlad יֶלֶד‎  
+𓐍𓇋𓇋𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child,  𐎊𐎍𐎄 yld > הlad יֶלֶד‎  
 𓐍 𓇋 𓇋 𓀔 a child agrud  ahyuy arrac, aḥzaw   aħənžia, řƀəẓẓ lɛil, arba, iširri afrux
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī scird ѥti [[kid]]  
 [𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child ⇔ Marien 𓆣  
@@ -13,6 +13,15 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 𓎛 𓉼 [𓄿](𓄿) [𓅁](𓅁) children;charδair -gar/-lair ⇔ tod-ler  
 𓎛 𓇬 𓈖 child  
 𓎛 𓃹 𓈖 𓀔 child ⇔ ben [𓃹](𓃹)  
+
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : 𓇋-[[child]] ( [[𓇋𓇋]] Y < LL)
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : child > יַלְדָּה‎ yaldá  <> [[lad]] יֶלֶד‎ yéled  
+
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 child < chird ([[𓇋𓇋]]𓏏 reeds)
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 יֶלֶד‎ yéled < yaro™ > уол uol oğul уул oglan™ <> ייִנגל‎ yingl (Germanic [[rn]] shift )
+
+# ‘chinese’ reconstruction
+𓇋 𓇋 𓏏 𓀔 •rands > 𓇋 𓇋 𓏏 𓀔 -lands -𐌻𐌴𐌳𐍃 -𐌻𐌴𐌸𐍃 (e.g. Heiland Heliand)
 
 𓈖𓐍𓈖[𓀔](𓀔)𓀀 Ahn-Kinder (ancestors)  
 𓋴𓈖𓐍𓈖𓀔 cunug = Kind genes child @ Somali

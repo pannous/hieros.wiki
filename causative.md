@@ -91,6 +91,7 @@ urge ⇨ search
 close, cloud ⇨ seclude  
 frage⋍pregunta⋍pray⋍prege ⇨ s'prage = Sprache  
 laufen ⇨ Schlaufe  
+loop => •s'loop > Schlaufe 
 leib/loaf/love ⇨ (bei)Schlafen  
 nobel, nob (gold) ⇨ snob  
 neige,neve ⇨ snow (Niesel)  

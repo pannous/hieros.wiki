@@ -18,3 +18,5 @@
 ⲙⲉⲧⲃⲉⲣⲓ  f. newness, youth (mit.früh <> [[meta]] [[proto]])
 
 ⲓⲣⲓ ⲛⲃⲉⲣⲓ    [[re]]new 
+
+𓂋 𓈖 𓇋 𓇋 𓃔 | calf |[[ren]]il / re[[new]]  

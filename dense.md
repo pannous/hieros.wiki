@@ -1,22 +1,24 @@
-𓂧 𓈖 𓋴 𓍖 𓏜  წონა čˀɔnɑ… ծանր canr წონა c̣ona (•con…?) ⇔ 𓎷 cone stone  
+𓂧 𓈖 𓋴 𓍖 𓊌 þyngd дэнс dense = weight(y) <> жин jin težina тегло́ tegló dagsen ?
+𓂧 𓈖 𓋴 𓍖 𓏜  წონა čˀɔnɑ… ծանր canr წონა c̣ona (•con…?) ⇔ 𓎷 cone stone cân nặng trọng lượng 重量
 𓂧 𓈖 𓋴 𓍖 𓊌 heavy, dense سنگین sangin < [[𓊌]] سنگ‎ (sang, “stone”) ծանր żanɾ vs  
 𓂧 𓈖 𓋴 𓍖 𓊌 dense δασύς деза [[𓎛]][[𓎛]] hairy, hoarse hair 𓁸 ?  
 𓂧 𓈖 𓋴 𓍖 𓊌 •dunged > 𒂂 DUGUD [124x] = heavy, important ⇔ dank [[dunkel]]  
 𓂧 𓈖 𓋴 𓍖 𓊌 zinzer @ Berber <> dank •đinqəř > đqəř schwer
 
-heavy   mai nauyi   <> 𓂧 𓈖𓋴  ma.ce naugi <> Neige nieder
-
+𓅱 𓂧 𓈖 𓍖 𓏛 | weigh (on someone, of affairs) | weighting  
+𓅱 𓂧 𓈖 𓍖 𓈒 𓏥 | weightens | be heavy | weighting ⇔ EN: dense ++  
+𓅱 𓂧 𓈖 𓍖 𓊌 | be heavy, weigh, become difficult |  
+𓅱 𓂧 𓈖 𓏏 𓍘 𓊌 | heavy block of stone |  
 𓅱 𓂧 𓃀 𓄲 𓂻 | WEND++ | fold over, turn back, revert |  
 𓅱 𓂧 𓃀 𓄲 𓂻 | (ab)wend++ | divert (illness) |  
 𓅱 𓂧 𓆑 𓅭 𓂻 | wart | delay |  
 𓅱 𓂧 𓆑 𓂻 | wait++ | delay |  
 𓅱 𓂧 𓊪 𓅱 𓏌 | Waiter++ | butler, cook | küchef.ener ? / küchoner  
-𓅱 𓂧 𓈖 𓍖 𓏛 | weigh (on someone, of affairs) | weighting  
-𓅱 𓂧 𓈖 𓍖 𓈒 𓏥 | weightens | be heavy | weighting ⇔ EN: dense ++  
-𓅱 𓂧 𓈖 𓍖 𓊌 | be heavy, weigh, become difficult |  
-𓅱 𓂧 𓈖 𓏏 𓍘 𓊌 | heavy block of stone |  
 
 
 𓅱 𓂸 𓏏 𓏛	thick ??? ⋍dick;) phat™	?  
 𓃀 𓅡 𓄿 𓎼 𓈗		thick (of fluids) þaig *þek Estonian: paks bthick تخين‎ taḵīn  
 𓃀 𓅡 𓄿 𓎼 𓈗		thick [[π]]αχύς pakhús packed  
+
+
+heavy mai nauyi   <> 𓂧 𓈖𓋴  ma.ce naugi <> Neige nieder

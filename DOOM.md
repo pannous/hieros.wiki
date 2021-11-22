@@ -1,1 +1,1 @@
-𐎏𐎐 /d-n/ "judgment, case, sentence" [[DOOM]],[[deem]],[[deen]],[[don]] **𐌳𐍉𐌼**𐌾𐌰𐌽  
+<=> DON / [[DOM]] deem (judge)(ment)

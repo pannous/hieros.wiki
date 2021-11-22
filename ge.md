@@ -9,10 +9,12 @@
 𐌲𐌰- GA- 𓄿- A' [[article]] prefix ⇔ Geo Geier [[𓄿]] ?  
 𐌲𐌰- GA- 𓄿- A- [[Hero]] [[ה]] ha article prefix? 𓎼𓄿- ?  
 
+
 [[go]] 𐌲𐌰- 𐍅𐌰- გა- ga- 𓋴𓏲- oku- 𓌴- [[𓁹]]- 𓌴𓁹- verb prefix  
 
 𐌲𐌰𐍆𐌰𐌷	gefaḫ	gefetch, gefasst, gefangen <<	catch,caught  
-გაშრება ɡɑ.ʃr.ɛbɑ 𓋴𓏲𓈙𓂋𓇳  ʃr < 𓇶  ʃrɛ⋍dry  
+გაშრება ɡɑ.ʃr.ɛbɑ [[𓋴]]𓏲𓈙𓂋𓇳  ʃr < 𓇶  ʃrɛ⋍dry  
+გაკონტროლება gaḳonṭroleba განკარგვა ganḳargva (go control haben)
 
 
 

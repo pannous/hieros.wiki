@@ -4,7 +4,6 @@
 
 𓇮 𓏙 𓏏𓏏 𒁷 DON (give) 𓂞 dual  
 
-
 Don < दरिया dariyān > [[Rhein]]  
 Don = PIE Water God @Damaskus?  
 Donau Don.Venus Danube [[𓋞]][[𓋟]] Don.Ister ♀ 𖧂 POON pons?  
@@ -19,3 +18,5 @@ Ingulz : Anglo-Saxon homeland
 𓂜𓈖 denial Donau/Nile 2*Nein  
 
 [[𓋹]] 𓈖 𓐍 dangle/danken ϫⲓⲛϣⲉⲡϩⲙⲟⲧ m. thanksgiving  
+
+DON => DEEM / DOOM
