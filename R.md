@@ -14,7 +14,7 @@ phone|sign|meaning
 --|------|--------  
 RA2		|  [[𒁺]] | raise  
 RA		|  [[𒊏]] | raw(up) bad/beat  
-RAB		|  [[𒊐]] | {clamp}  
+RAB		|  [[𒊐]] | •grab {clamp}  
 RAK		|  [[𒊩]] | Rock ♀  
 RE		|  [[𒊑]] | rest re à 𓂋  
 RI2		|  [[𒌷]] | uRise  

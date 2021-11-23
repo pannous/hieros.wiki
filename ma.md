@@ -89,7 +89,7 @@ As prefix
 
 𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | муҷозот [mu](ma)jozot сазо (sazo) ҷазо (jazo) (chastise)  
 
-ma- Austronesian verb prefix:
+ma- Austronesian verb prefix (vs -ín sipsipín ~ sippen )
 makita  mak.ⲓⲁⲧ⳼ ido 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 matá (gucken)
 marinig, (makiníg) ma.hearing ma.sense
 mag-isíp make-sophie 𓋴[𓐟](𓐟)𓄿𓇋[[𓋷]]𓀁 sapiens (think)

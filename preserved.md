@@ -11,8 +11,8 @@ word | meaning | preserved variants
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count | ħseb @ Berber ⇔ [[7]] sieben sieve Ziffer 0 safár סָפַר‎ < 𐎒𐎔𐎗 spr  
 [[𓈖]] [[𓊪]] [[𓂋]] 𓇋 𓇡 | grain | نَفَقَ‎ nafaqa => 𐭭𐭠𐭯𐭪‎ nāfag = Nabel  
 [[𓂧]] [[𓈖]] [[𓎛]] [[𓆃]] |wing| ⲧⲉⲛϩ ডানা ḍana ⇔ down  
-𓂧 𓊪 𓇋 𓇋 [[𓆊]] | crocodile | champsai t.msahh ⇔ 𓅓 𓊃 𓎛 𓆊  
-[[𓂧]] [[𓊪]] [[𓏏]] 𓊛 | ship | ال سفينتين ship/boat@phønicia  
+𓂧 𓊪 𓇋 𓇋 [[𓆊]] | crocodile | champsai [t](the)msahh ⇔ 𓅓 𓊃 𓎛 𓆊  
+[[𓂧]] [[𓊪]] [[𓏏]] 𓊛 | ship | ال سفينتين ship/boat@[phoenicia](phoenix)
 𓂧 [[𓏇]] 𓇋 𓊳 | (ornamental) fruit dish | thamar @AR  
 [[𓃀]] [[𓂧]] 𓂧 𓅱 𓂸 𓅱 𓆰 𓏥 | water-melon | battich@AR אֲבַטִּיחַ‎ በጢሕ => Bottich  
 𓃀 𓂧 𓂧 𓅱 𓂓 𓂸 𓆰 𓏥 | water melon | ফুটি phuṭi-瓜 koe/瓜guā 𓃀𓂧𓂧  بِطِّيخ‎ biṭṭīḵ paṭṭīḥā petêx  

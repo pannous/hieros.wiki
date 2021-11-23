@@ -1,6 +1,6 @@
 # Main paradoxon of archaeogenetics:  
 
-## After no more than 2000 years, every human is related.  
+## After no more than a couple of millenia years, every human is related.  
 
 **Proof**:  
 
@@ -14,7 +14,7 @@
 * The "total number of people who have ever lived" is in the order of 100 billion ⋍ 10^11  
 * Therefore to come to 10^24 combinatorial anchestors, the vast mayority of parents need to appear in several paths  
 
-If nothing else, this should give you a feeling of how incredibly dense the forest (network!) of anchestry becomes after two millenia. Going back 2000 years one has about as many anchestors as there are [grains of sand in the Sahara](https://www.why.is/svar.php?id=4803).  
+If nothing else, this should give a sense of how incredibly dense the forest (network!) of anchestry becomes after two millenia. Going back 2000 years one has about as many anchestors as there are [grains of sand in the Sahara](https://www.why.is/svar.php?id=4803).  
 
 ## Induction  
 
@@ -24,13 +24,13 @@ If nothing else, this should give you a feeling of how incredibly dense the fore
 
 The argument has been made for the whole of Europe by [others](https://www.sarahwoodbury.com/were-all-descended-from-charlemagne-and-related-to-each-other/) in [more detail](https://journals.plos.org/plosbiology/article/info%3Adoi%2F10.1371%2Fjournal.pbio.1001555)  
 
-The specific choice of Charlemagne is a bit misleading since it may suggest that his high procreativity leads to the property of all related, which is entirely false: Any reproduction rate bigger than zero (which does not fizzle out) leads to this property: If after some generations one member of and inbreeding small community mates with an outsider, all offspring naturally inhabit the larger anchestry tree of the outsider; and so on.  
+The specific choice of Charlemagne is a bit misleading since it may suggest that his high procreativity leads to the property of all-relatedness, which is entirely false: Any reproduction rate bigger than zero (which does not fizzle out) leads to this property: If after some generations one member of and inbreeding small community mates with an outsider, all offspring naturally inhabit the larger anchestry tree of the outsider; and so on.  
 
 "By 1,000 years ago everyone (who left descendants) would be an ancestor of every present-day European."  
-Is the [correct way](https://journals.plos.org/plosbiology/article/info%3Adoi%2F10.1371%2Fjournal.pbio.1001555) of phrasing the above observations.  
+This is the [correct way](https://journals.plos.org/plosbiology/article/info%3Adoi%2F10.1371%2Fjournal.pbio.1001555) of phrasing the above observations.  
 
 ### India and China  
-In order for the Caesear anchestry (property) to spread to remote places, it suffices to note that this utterly comprehensive gene-flow can jump from one population / gene-pool to another with a **single newcomer** / outsider **halfway**. So if by 1000BC "Every single 'native' human in Europe was related to Caesar" (the calculations above yield numbers sufficiently large), then one of these Europeans traveling to China/India/America (and breeding) set off the same chain reaction: This newcomer acts as the new local Caesear. In practice there were already many Caesears in India/China before 1000BC and certainly many travelers after.  
+In order to spread the all-relatedness property to remote places, it suffices to note that this utterly comprehensive gene-flow can jump from one population / gene-pool to another with a **single newcomer** / outsider **halfway**. So if by 1000AD "Every single 'native' human in Europe was related to Caesar", then one of these Europeans traveling to China/India/America (and breeding) set off the same chain reaction: This newcomer acts as the new local Caesear. In practice there were already many Caesears in India/China before 1000AD and certainly many travelers after.  
 
 ### America  
 For the numbers to be large enough to spread all over America, the 500 years since Columbus might be a bit terse (this is an excercise), however if one accepts the likelyhood of one **single outsider** reaching America around 1000BC, the argument is obvious. (Lost sailor/ undocumented Chinese / Viking expedition etc).  
@@ -60,15 +60,15 @@ Modern concepts of races should be more like a flux balance of clusters in PCA c
 
 
 
-Corollary:  
+Corollaries:  
 
 # anchestors without gene  
 
-parents-without-a-trace-paradoxon: With 10^24 combinatorial anchestors, some of them might not have left a single base pair in your DNA, which has ⋍ 6,2 × 10^9 base pairs.  
+parents-without-a-trace-paradoxon: With 10^24 combinatorial anchestors, some of them might not have left a single base pair in your DNA, which has only about 6,2 × 10^9 base pairs.  
 
 # caesar-paradoxon  
 
-Every living human is related to Caesar  
+Every living human is related to Caesar  (implicit assumtion: successful leaders are very likely to procreate)
 
 # aborigines-paradoxon  
 
