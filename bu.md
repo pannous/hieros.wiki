@@ -1,6 +1,11 @@
 [abstract](abstract) [𓃀𓍢](𓃀𓍢)𓇩 [bu](bu)ch to turn adjectives into verbs [nouns](Nouns)  
 
+
 𓃀𓍢𓇩 **being-** -पनि / भाव (bhāva)  
+
+𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness | beauty
+
+𓃀 𓅱 | place | 
 
 𓃀𓍢𓎟 all people ⇔ poly pan  
 

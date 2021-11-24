@@ -1,12 +1,20 @@
+# “fist” 𓆑𓐍𓂝[[𓂬]] 
+𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | pugnale √pūgnus “[[fist]]” poniard punhal  +++?
+𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | bodež бодеж pistoda <> fist
+𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | µbagsun® դաշույն ᵇdašuyn دشنه‎ dašne
+𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | Beil battle-axe балта  balta <> beak 𓃀 𓇋 𓎡 𓅅 𓆀 𓆁 back
+𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | •bvgsu 匕首 bǐshǒu <> back běi:北 bèi:背 <> back-stab?  匕 “spoon” + 首 “neck” reanalysis
+𓃀 𓅡 𓎼 𓇓 𓏲 𓈔 | dagger | poignard <> pugnus “fist” 𓆑𓐍𓂝[[𓂬]] 
+
 # dagger  
-
-Important [[wanderwort]] as it was used as a Letter in many early alphabets (source?)  
-
-Also related to articles and word separator [[𒁹]] [[dash]]  
 
 𓂧 𓋴 𓌪 | knife | dagger Degen dague dāo 刀 thikë dācus @ Dacian? older!  
 
 dagger Dolch dork dirk (knife) ⇔ dick [[𓂸]][𓂭](𓂭) zeigen tick [[causative]] sTick  *(s)teyg-  
+
+Important [[wanderwort]] as it was used as a Letter in many early alphabets (source?)  
+
+Also related to articles and word separator [[𒁹]] [[dash]]  
 
 Also according to ancient traditions, knife was an ethnonym for Saxons Massagetes Germans:  
 

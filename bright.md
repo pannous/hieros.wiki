@@ -2,6 +2,9 @@
 
 𓃀 𓈎 𓆭 bright® +++ ( 𓃀 perna پیر‎ pair 발 bal पैर pair פָּרַס‎ parsa )  
 
+𓃀 𓅡 𓄿 𓈎 bright, oily <>
+𓃀 𓅡 𓂓 𓇼 morning |  בוקר‎ bvakar
+
 𓅡 𓈎 | bright |  
 𓅱 𓃀 𓐍 𓏴 𓏛 | be bright | mBright  
 𓅱 𓃀 𓐍 𓏴 𓋳 | be bright | ⋍be bright  

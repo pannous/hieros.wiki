@@ -16,6 +16,9 @@
 [Serpopard symbol of power](https://en.wikipedia.org/wiki/Serpopard)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Cylinder_seal_lions_Louvre_MNB1167_n2.jpg/222px-Cylinder_seal_lions_Louvre_MNB1167_n2.jpg)  
 
+𓃀 𓅡 𓄿 | virility | Pfauer [[Power]] Párdar <> Potence
+𓃀 𓅡 𓄿 𓄛 | leopard | [[Le]]'Parder Panther PawTier
+𓃀 𓅡 𓄇 𓄛 | (leopard) skin | Perser(cat) > PELT Pelz Fell > wool ++++
 
 
 𓃀  di:walk direction al[[akt]]u act in-di [[ante]]  

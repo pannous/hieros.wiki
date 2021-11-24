@@ -22,6 +22,19 @@ C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] merito µWahrheit ⇔ worthy(ne
 𓃀 𓏤 𓌷 𓂝 𓏜 | truth | bèrdat > veridad ⇔ realidad 𓃹 𓈖 𓌷 𓂝 𓏜  
 𓃀 𓏤 𓌷 𓂝 𓏜 | truth | [bu]maath µb.mꜣꜥt phlegmao [[being]][[math]]  
 
+𓃀 𓅱 𓌴 𓐙 | truth | #bu.ma'at be®math > אמת‎ emét
+𓃀 𓅱 𓌴 𓐙 | truth | bėn_maa / being-mwahr / pan-maathe / bon+sicher!
+𓃀 𓅱 𓌴 𓐙 | truth | pravda <> 𐎠𐎼𐎫 ᵂa-r-t /arta/ ortho
+𓃀 𓅱 𓌴 𓐙 | truth | oprechtheid
+𓃀 𓅱 𓌴 𓐙 | truth | vēritās veridat בﬞירדאדﬞ vs verimat vs waarheid vs věrnost !! (𓌴=neu)
+𓃀 𓅱 𓌴 𓐙 | truth | věrnost vs fírinne, from fír (“true”) (see fíor). 
+𓃀 𓅱 𓌴 𓐙 | truth | 保真度 (zh) (bǎozhēndù)
+𓃀 𓅱 𓌴 𓐙 | truth | patiesība
+𓃀 𓅱 𓌴 𓐙 | truth | prowda@Silesian <> proof!?
+𓃀 𓅱 𓌴 𓐙 | truth | empreṃ@Tocharian !
+
+
+
 
 [W](mw)ahrheit 𓅓[[𓌷]]𓂝𓏏𓆄𓏛𓏥 truly truthfully true  
 Math mathematics "law" "rules" "truth" systematics ճշմարտություն çəʃmɑɾtutʰjun  ⋍ sysmartition  

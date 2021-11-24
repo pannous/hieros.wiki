@@ -18,6 +18,9 @@ bien/bono : bane(ruin,curse)
 𓃀 𓇋 𓈞 𓄑 𓀁 | good deed : 𓃀 𓇋 𓈖 𓅪 | evil  
 𓂧 𓏇 𓇋 𓂛 𓀜 cleave | 𓂧 𓏇 𓇋 𓀜 joined    schnitt vs symit?
 
+𓃀 𓅱 | detest | <> bad VERSUS
+𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness |
+
 dys ↔ : sys →←  [[𓊃]]𓈙 disk / Schüssel  
 
 śym 𓊃 ⋍ 𓍿𓊃[[𓋭]] sys  
