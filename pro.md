@@ -2,3 +2,18 @@
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  
+
+𓉐 𓂋 𓂻 | [[PRO]] … |
+𓉐 𓂋 𓂻 | procession |
+𓉐 𓂋 𓂻 | outcome | prōventus, проистека́ть proistekátʹ ++++
+𓉐 𓂋 𓂻 | result | проистека́ть proistekátʹ
+𓉐 𓂋 𓂻 | motion | BEwegung?
+𓉐 𓂋 𓂻 | be subtracted (mathematical) | ἀφαιρέω aphairéō 
+𓉐 𓂋 𓂻 | ascend |  բարձրանալ (hy) (barjranal)
+𓉐 𓂋 𓂻 𓂝 𓏤 | be active | πρακτικός praktikós
+𓉐 𓂋 𓅱 𓀁 𓈖 𓂋 𓏤 | utterance | parler@POR +++  
+𓉐 𓂋 𓇋 𓇋 𓏏 𓉐 𓏥 | (collective n.) houses | Portas 
+𓉐 𓂋 𓂻 𓉔 𓄿 𓂻 𓆑 | a popular resort, thronging crowds | party?
+𓉐 𓂋 𓏏 𓂻 𓂋 𓊤 𓅱 𓏳 𓏥 | invocation offerings | presents à [[cry]]…
+𓉐 𓂋 𓏏 𓂺 𓈓 | fruit 
+𓉐 𓂋 𓏏 𓂻 𓅓 𓂋 | from ...to | prej protho *promo- παρά pará -অৰ পৰা -or pora ἀπό apó ពី pii? frae 𓅓 𓂋 marh > nach?

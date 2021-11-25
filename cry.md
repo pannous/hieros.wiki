@@ -1,4 +1,4 @@
-𓐍𓂋[[𓊤]] “cry“, abundant root, related to [[call]] and [[howl]] and [[kuon]] 犬 quǎn (dog,wolf) and [[口]]丂 koǔ (+[[cow]])  
+𓐍𓂋[[𓊤]] “cry“, abundant root, related to [[call]] [[howl]] [[kuon]] 犬 quǎn (dog,wolf) [[口]]丂 koǔ (+[[cow]])  
 
 cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ huàn  
 

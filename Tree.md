@@ -33,7 +33,6 @@ TR/DR persian R1b branch
 𓋴𓆭 BIRCH   ցարասի  żʰɑɾɑsi  
 𓋴𓆭 PINE    սոճի    sɔçi  
 
-
 [[朵]] duo dangle dongle @ jungle  
 挆	*toːlʔ tolerance  
 剁   toːl [[Teil]]en  
