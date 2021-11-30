@@ -7,6 +7,10 @@ We use '™' as abbrevation for TUM
 𒌈 tum e.g. Reichtum  
 𒌈 dom e.g. freedom  > [[ism]]  
 
+[[𒉆]] SÍN šīm
+[[𒉆]] SIM < TUM ?
+[[𒉆]] šīmtum (“fate”) QED
+
 [تمام](https://en.m.wiktionary.org/wiki/تمام) en[tirety](ter) [[𓊃]] [[com]]pleteness  
 
 𒁀𒀸𒌈 bosstum⋍dignity ⇔ Baat & Baal  

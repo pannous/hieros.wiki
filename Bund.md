@@ -14,13 +14,24 @@ strong PIE [[Eurasian]] root for group affinity
 𓎛 𓃀 𓋴 𓅱 𓐡 | bundle ? | ~Korb? <> cloth
 
 𓆷 𓄿 𓇋 𓍢 𓇋 𓏏 𓏛 𓏥 | bundle ? (of flax) | 
+𓆷 𓄿 𓇋 𓍢 𓇋 𓏏 𓏛 𓏥 | bundle ? (of flax) | Schar™ > ϣⲟⲗ bundle
+
 
 𓊵 𓏏 𓊪 𓏏 𓆰 | bundle (of herbs) | 
 𓊵 𓏏 𓊪 𓊹 𓏐 𓏊 𓏳 | god's offerings, divine offerings | 
 
-𓈖 𓃀 𓂧 𓏏 𓁸 | tress (of hair) | ana-… braid  бөҙрә böðrä прядь prjadʹ  Bund ENDE++
-𓈖 𓃀 𓅡 𓄿 𓁸 | wig ? | ^^ tress=Bund 
+𓈖 𓃀 𓂧 𓏏 𓁸 | tress (of hair) | ana-… ana-braid  бөҙрә böðrä прядь prjadʹ  Bund ENDE++
+𓈖 𓃀 𓅡 𓄿 𓁸 | wig ? | ^^ tress=Bund < θρίξ thríx “[[hair]]” [[𓎛]]
 
-𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | nature-Bund? <> 𓅱 𓈅 𓏤 district?
+𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | nature-Bund? <> နယ်မြေ nai-mre
+
+
+
+𓅱 𓈅 𓏤 district
 
 𓃀 𓂝 𓈖 𓏏 𓅿 | neck | Bund/boyun@Turk neck… 𓈖𓅘𓎛𓃀𓄹𓏏 nḥbt 𓅘
+
+[[𓇩]] PAN 本夫半书  𓇩 VS Y1V 𓏜 卜 bu, 𓃀 𓅱 𓈅 𓏥 bund 办
+
+ⲙⲟⲣⲥ     f. bundle, girdle used as purse mBörse
+ⲙⲏⲓⲣⲓ, ⲙⲟⲩⲣ  f. bundle
