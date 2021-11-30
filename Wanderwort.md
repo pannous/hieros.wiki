@@ -76,9 +76,9 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 
 𒋻 TAR track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh सड़क  *dorga доро́га doróha 道路 どうろ dōro 도로 doro [[road]] reversed  
 
-Excessive continuum:
-𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا‎ dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר‎ agúr
-𓍑 𓏏 𓊌 𓅭 | crane | dzērve … 鶴 つる, tsuru … žeriav <> ज़रूरत zarūrat צורך צֹרֶךְ‎ tsórekh (rock<>need) सारस sāras
+Excessive continuum:  
+𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا‎ dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר‎ agúr  
+𓍑 𓏏 𓊌 𓅭 | crane | dzērve … 鶴 つる, tsuru … žeriav ⇔ ज़रूरत zarūrat צורך צֹרֶךְ‎ tsórekh (rock⇔need) सारस sāras  
 
 Wanderwords not directly familiar to the english ear:  
 𓃹 𓈖 𓈙 𓍄 սահնակ sahnak (sledge מִזְחֶלֶת‎ [mi](ma)zhelet) шейни́чка šejníčka >  са́нкі sánki, са́ні sáni  

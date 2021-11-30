@@ -1,6 +1,6 @@
-𓃀 𓂝 𓃀 𓂝 𓏜 | drink | bebér 
-𓃀 𓂝 𓃀 𓂝 𓀢 | drink | bebér bibo@Lat ++++
-𓃀 𓂝 𓃀 𓂝 𓈗 | drink | boire [[duplication]]
+𓃀 𓂝 𓃀 𓂝 𓏜 | drink | bebér  
+𓃀 𓂝 𓃀 𓂝 𓀢 | drink | bebér bibo@Lat ++++  
+𓃀 𓂝 𓃀 𓂝 𓈗 | drink | boire [[duplication]]  
 
 
 𓊃𓅨𓂋𓏊 ажəра  ɑ-ʐərɑ (ver)zehren  

@@ -1,24 +1,24 @@
 # script ⇔ [[writ]]  
 
-𓆭 ⋍ 𓐬 script <> (s)kreybʰ *(s)ker “to cut” scratch <> Schere <> Schnitt  
+𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
 
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | graph γραφή γράφω gráphō “scratch, carve”  
 
-𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| δecoratre* > decorate decoratus decorare <> dignity <> derechia (right) *déḱos deḱ take
+𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| δecoratre* > decorate decoratus decorare ⇔ dignity ⇔ derechia (right) *déḱos deḱ take  
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| ⋍ զարդարել zardarel 𓊃𓎡⋍zc⋍ch⋍𓊃⋍z  
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| 'zcier' : zieren  
 𓈙 𓎡 𓂋 𓆭 𓏪  ||panoply| decorate, Schicker ++ DE > sieren@Dutch  
 𓄡 𓎡 𓂋 𓐬 𓐬 𓐬||panoply, insignia, ornaments| δkr sacred scripts  
 
-𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | uscar @ Irish +++
+𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | uscar @ Irish +++  
 𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | •scart (ver)ziert զարդ zard > art  
-𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | •scart <> koriste, у́крас úkras <> uscar 
-𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | διακόσμηση <> dia-cosmetic
+𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | •scart ⇔ koriste, у́крас úkras ⇔ uscar  
+𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | διακόσμηση ⇔ dia-cosmetic  
 
-𓈙 𓎡 𓂋 𓇋 𓇋 𓆭 𓀀 | coiffeur | 
-𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur | 
+𓈙 𓎡 𓂋 𓇋 𓇋 𓆭 𓀀 | coiffeur |  
+𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur |  
 
-𓌨 𓂋 𓏏 𓂝 𓏛 𓏥 | writing materials | scrit < [[script]] graphit   
+𓌨 𓂋 𓏏 𓂝 𓏛 𓏥 | writing materials | scrit < [[script]] graphit  
 
 𓂧 𓂋 𓊪 𓂡 | make offering | darbieten drop…  
 

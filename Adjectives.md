@@ -3,9 +3,9 @@ Adjectives and adverbs are not fully developed, but rather used nominatively, ye
 Adjectives via suffix **-tig** -[𓍘](𓍘)𓏤 түг tüg tek түү tig tique < Tiegel 𓍘  
 Adjectives via suffix **-ty** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) [[的]] -түү -다 high => haugh*ty* -os -ös  
 Adjectives via suffix **-tive** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
-Adjectives via suffix **-t…** -[[𓏜]] -de -的  pregnant = 𓃀 𓂓 𓁑 [[𓏜]] **-tī** *-tia**
+Adjectives via suffix **-t…** -[[𓏜]] -de -的  pregnant = 𓃀 𓂓 𓁑 [[𓏜]] **-tī** *-tia**  
 Adjectives via suffix **-ti** -[[𒋾]] ⇔ -[[𒌅]] [[tu]]  ⇔ -[[tion]]  
-Adjectives via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny  -wie -ji -ij -ig -ious -ish 𒍑 uš -US -𐌰𐍃 -id
+Adjectives via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny  -wie -ji -ij -ig -ious -ish 𒍑 uš -US -𐌰𐍃 -id  
 Adjectives via suffix **-ia**  -ية faranchia french -ial -al  
 Adjectives via suffix **-ich** -ig -lig -lich -[[like]] ly-  
 
@@ -82,6 +82,6 @@ Two distinct forms tig/lig might have arisen or been reanalyzed from
 
 𒍑 uš -US -𐌰𐍃 noun/adjective suffix  
 𒋾 [[ty]] noun/adjective suffix ⇔ tion  
-𓃀 𓂓 𓁑 [[𓏜]] | be pregnant | bir.ka.nun[[𓁑]].te[[𓏜]]
+𓃀 𓂓 𓁑 [[𓏜]] | be pregnant | bir.ka.nun[[𓁑]].te[[𓏜]]  
 
 [mai](make) @ Hausa  

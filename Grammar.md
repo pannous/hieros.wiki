@@ -9,7 +9,7 @@ Verb suffixes [𓏏](𓏏) -tu -[[do]] [[𓂻]] -ir  [[𓉐]]𓏏𓂻  partir (t
 [[Adjectives]] via suffix **-y** ـِيّ‎ -iyy -[𓇋𓇋](𓇋𓇋) -𓏮 fun => funny -ial -ly -ful -voll -[[faire]] [[𓅫]][[𓅪]][[𓅩]]  
 [[Adjectives]] via suffix **-ty** [𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  **-tive** rime => primi*tive*  
 [[Adjectives]] via suffix **-tig** -[𓍘](𓍘)𓏤 түг tüg tek түү tig tique < Tiegel 𓍘  
-[[Adjectives]] via suffix **-t…** -[[𓏜]] -de -的  pregnant = 𓃀 𓂓 𓁑 [[𓏜]] **-tī** *-tia**
+[[Adjectives]] via suffix **-t…** -[[𓏜]] -de -的  pregnant = 𓃀 𓂓 𓁑 [[𓏜]] **-tī** *-tia**  
 
 [Verbs](Verbs) conjugation past+passive  [𓅱](𓅱) **-w** [𓈖](𓈖) **-n** : see-saw-seen  
 [Verbs](Verbs) conjugation past+passive  [𓏏](𓏏) **-t** -ed : walk-walked [[𓍿]] cover-covered 𓎛𓃀𓋳𓍿  

@@ -3,7 +3,7 @@
 𓃀 𓆛 𓅱 Barsch?  
 𓃀 𓆛 𓅱 lox Lachs wegen legs (𓅱 dual)  
 
-𓍑 𓄿 𓃀 𓎛 𓅱 𓂝 𓀀 | type of fisherman |  <> 𓃀 𓎛 𓅱 pithcer > fisher ? <<<
+𓍑 𓄿 𓃀 𓎛 𓅱 𓂝 𓀀 | type of fisherman |  ⇔ 𓃀 𓎛 𓅱 pithcer > fisher ? <<<  
 
 𓊠 𓂝 𓏏 𓆛 | fish | [[butt]]  
 𓊠 𓂝 𓆛 𓏥 𓀀 | fisherman, fowler | Booter  

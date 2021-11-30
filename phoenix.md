@@ -1,6 +1,6 @@
 # 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)  
 
-𓃀 𓅡 बक baka ( crane ) <> 𓍑 𓏏 𓊌 𓅭 | crane | trane
+𓃀 𓅡 बक baka ( crane ) ⇔ 𓍑 𓏏 𓊌 𓅭 | crane | trane  
 
 𓃀 𓈖 𓂋 𓇋 𓏏 𓇜  ᴾboinritia > Phønitia  
 𓊪 𓃹 𓈖 𓏏 [[Punt]] > Phønitia > Phoenicia > LeBanon > levante  
@@ -11,7 +11,7 @@
 𓃀 𓈖 𓏌 [𓅂](𓅂) •[[ה]]brn he'bronze he'brown > hebron > Hebrew, heron  
 𓍲 𓈖 𓏏 𓏮 𓅣||heron| bunt? ᵠheronit? ⇔ pyro [[fire]]  
 
-𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | ⲃⲉⲗϩⲱⲗ belhōl بلحة‎ balaḥa <> [[ball]]  
+𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | ⲃⲉⲗϩⲱⲗ belhōl بلحة‎ balaḥa ⇔ [[ball]]  
 𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | φοῖνιξ phoînix 𐀡𐀛𐀐 po-ni-ke 𐀡𐀛𐀑𐀠 po-ni-ki-pi (𐀠:[[fruit]]?)  
 𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine | palmula@Latin  
 
@@ -40,10 +40,10 @@ In Sanskrit, a snail-shell is called भूनाग bhūnāga which literally m
 
 According to Herodotus early Phoenician settlers “came via the red sea”, which makes the Punt connection credible.  
 
-𓃀 𓇋 𓄿 𓇋 𓇋 | wonder, marvel (at) | प्रातिहार्य pāṭihāriya ++++
-𓃀 𓇋 𓄿 𓇋 𓇋 | wonder | bvẽtari ~ wonder ++? 
-𓃀 𓇋 𓇋 𓍄 𓏛 fantasia:φαντασία@punt
-𓃀 𓇋 𓅱 𓈄 | heaven, firmament | 
+𓃀 𓇋 𓄿 𓇋 𓇋 | wonder, marvel (at) | प्रातिहार्य pāṭihāriya ++++  
+𓃀 𓇋 𓄿 𓇋 𓇋 | wonder | bvẽtari ⋍ wonder ++?  
+𓃀 𓇋 𓇋 𓍄 𓏛 fantasia:φαντασία@punt  
+𓃀 𓇋 𓅱 𓈄 | heaven, firmament |  
 
 鹏 peng2 phoenix!  
 凤 feng4  
@@ -88,11 +88,11 @@ Proto-Germanic *frankô (“javelin”).
 𓃀 𓈖 𓏏 𓆱 | harp | φοῖνῐξ : phoînix, a guitar-like instrument invented by the Phoenicians  
 
 
-𓈆 ~ 𓈄 ~ 𓈞 [[𓈅]] ~ 𓈞 [[𓄑]] in
+𓈆 ⋍ 𓈄 ⋍ 𓈞 [[𓈅]] ⋍ 𓈞 [[𓄑]] in  
 
-𓃀 𓇋 𓅱 𓈆 | heaven, firmament 
-𓃀 𓇋 𓅱 𓈄 | heaven, firmament 
-𓃀 𓇋 𓄿 𓈞 𓈅 𓈒 𓏥 | heaven, firmament 
-𓃀 𓇋 𓈞 𓄑 | heaven, firmament 
+𓃀 𓇋 𓅱 𓈆 | heaven, firmament  
+𓃀 𓇋 𓅱 𓈄 | heaven, firmament  
+𓃀 𓇋 𓄿 𓈞 𓈅 𓈒 𓏥 | heaven, firmament  
+𓃀 𓇋 𓈞 𓄑 | heaven, firmament  
 
-𓃀 𓇋 𓈞 𓄑 𓈉 | mining region, a mine | <> [[bronze]] <> Punt Prussia ??
+𓃀 𓇋 𓈞 𓄑 𓈉 | mining region, a mine | ⇔ [[bronze]] ⇔ Punt Prussia ??  

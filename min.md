@@ -9,7 +9,7 @@
 
 [[menge]]  
 
-𓌨 𓂋 𓅱 𓀀 𓏥 | men | andro (2.nd) (Ander=[[2]])
+𓌨 𓂋 𓅱 𓀀 𓏥 | men | andro (2.nd) (Ander=[[2]])  
 
 
 plural  

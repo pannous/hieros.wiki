@@ -16,10 +16,10 @@ deed : misdeed 𓊃 𓊪 𓊗 (?)
 [[𓃡]] growl / 𓐍𓂋[[𓊤]] [[cry]] ⇔ [[𓎼]]𓂋𓀁 Gris=Gram  
 bien/bono : bane(ruin,curse)  
 𓃀 𓇋 𓈞 𓄑 𓀁 | good deed : 𓃀 𓇋 𓈖 𓅪 | evil  
-𓂧 𓏇 𓇋 𓂛 𓀜 cleave | 𓂧 𓏇 𓇋 𓀜 joined    schnitt vs symit?
+𓂧 𓏇 𓇋 𓂛 𓀜 cleave | 𓂧 𓏇 𓇋 𓀜 joined    schnitt vs symit?  
 
-𓃀 𓅱 | detest | <> bad VERSUS
-𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness |
+𓃀 𓅱 | detest | ⇔ bad VERSUS  
+𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness |  
 
 dys ↔ : sys →←  [[𓊃]]𓈙 disk / Schüssel  
 

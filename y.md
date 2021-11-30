@@ -11,4 +11,4 @@ y ⋍ λ (ii⋍ll in Lloret, [[child]] )
 𐰱	IC *YPC Ypsilon psi  
 ь ybsilent  
 
-Adjectives
+Adjectives  

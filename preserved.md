@@ -48,7 +48,7 @@ word | meaning | preserved variants
 𓃹 𓈖 𓃀 𓆰 | flower, plant | نَبَات‎ [na](article)bāt ⇔ 𓅘𓎛𓃀𓏏𓆸 bud 𓆹  
 𓈖 𓊪 𓂋 𓇋 𓇡 | grain | نَفَقَ‎ nafaqa! AR++++ => 𐭭𐭠𐭯𐭪‎ nāfag = Nabel 𓂋 PIE+++  
 𓈖 𓊪 𓅮 𓄿 𓅱 𓏥 𓏲 | umbilical cord | 𐭭𐭠𐭯𐭪‎ nāfag नाभि nā́bhi Nabel𓏲 PIE: h₃nobh-ilos  
-𓃀 𓅮 𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋 | lake | bairkati Arabic 'Birket' !! بركة vs البحيرة +++(-?) very shallow reading!
+𓃀 𓅮 𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋 | lake | bairkati Arabic 'Birket' !! بركة vs البحيرة +++(-?) very shallow reading!  
 
 
 also see [[wanderwort]]  

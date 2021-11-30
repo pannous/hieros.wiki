@@ -1,10 +1,10 @@
-# “fist” 𓆑𓐍𓂝[[𓂬]] 
-𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | pugnale √pūgnus “[[fist]]” poniard punhal  +++?
-𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | bodež бодеж pistoda <> fist
-𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | µbagsun® դաշույն ᵇdašuyn دشنه‎ dašne
-𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | Beil battle-axe балта  balta <> beak 𓃀 𓇋 𓎡 𓅅 𓆀 𓆁 back
-𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | •bvgsu 匕首 bǐshǒu <> back běi:北 bèi:背 <> back-stab?  匕 “spoon” + 首 “neck” reanalysis
-𓃀 𓅡 𓎼 𓇓 𓏲 𓈔 | dagger | poignard <> pugnus “fist” 𓆑𓐍𓂝[[𓂬]] 
+# “fist” 𓆑𓐍𓂝[[𓂬]]  
+𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | pugnale √pūgnus “[[fist]]” poniard punhal  +++?  
+𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | bodež бодеж pistoda ⇔ fist  
+𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | µbagsun® դաշույն ᵇdašuyn دشنه‎ dašne  
+𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | Beil battle-axe балта  balta ⇔ beak 𓃀 𓇋 𓎡 𓅅 𓆀 𓆁 back  
+𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | •bvgsu 匕首 bǐshǒu ⇔ back běi:北 bèi:背 ⇔ back-stab?  匕 “spoon” + 首 “neck” reanalysis  
+𓃀 𓅡 𓎼 𓇓 𓏲 𓈔 | dagger | poignard ⇔ pugnus “fist” 𓆑𓐍𓂝[[𓂬]]  
 
 # dagger  
 

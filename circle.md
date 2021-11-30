@@ -1,9 +1,9 @@
-# circle  ח-ג-ג chag ⇔ cruise course [[go]] 
+# circle  ח-ג-ג chag ⇔ cruise course [[go]]  
 
 [[𓃉]] [[𓋪]] [[𓐍]] [[𓍶]] [[𓊖]] [[𓏖]] [[𓏗]]  
 
 𓃉 𓋪 κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos, “ring” (ri/ri swap)  
-𓃉 𓋪 Kreis *(s)ker- “to bend, turn” *ᵏwreyt- “to turn” <> [[wend]] [[bend]]
+𓃉 𓋪 Kreis *(s)ker- “to bend, turn” *ᵏwreyt- “to turn” ⇔ [[wend]] [[bend]]  
 vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
 
 [[𒆳]] kraḍ ŧřaŧa = third [[3]] @ Berber ⇔ kraḍ 𓐍 rad 𓇳  

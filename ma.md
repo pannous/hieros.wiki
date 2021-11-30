@@ -4,7 +4,7 @@
 ma.[[ge]] [[make]] 𓅓[[𓁹]]  
 
 mai- Hausa adjective prefix:  mai dauɗa = dirty  
-ma- Austronesian adjective prefix:  malakí  = long / mega, maiklî = klein
+ma- Austronesian adjective prefix:  malakí  = long / mega, maiklî = klein  
 
 
 ma  acted as a [[reverse]] reading direction marker in a world confused by left to right / right to left readings:  
@@ -89,17 +89,17 @@ As prefix
 
 𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | муҷозот [mu](ma)jozot сазо (sazo) ҷазо (jazo) (chastise)  
 
-ma- Austronesian verb prefix (vs -ín sipsipín ~ sippen )
-makita  mak.ⲓⲁⲧ⳼ ido 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 matá (gucken)
-marinig, (makiníg) ma.hearing ma.sense
-mag-isíp make-sophie 𓋴[𓐟](𓐟)𓄿𓇋[[𓋷]]𓀁 sapiens (think)
+ma- Austronesian verb prefix (vs -ín sipsipín ⋍ sippen )  
+makita  mak.ⲓⲁⲧ⳼ ido 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 matá (gucken)  
+marinig, (makiníg) ma.hearing ma.sense  
+mag-isíp make-sophie 𓋴[𓐟](𓐟)𓄿𓇋[[𓋷]]𓀁 sapiens (think)  
 magbiyák make-bi2  [[s']]plit  
-matulog to sleep (liegen)
-mabuhay √vita
-[[ma]]matáy to die, [[ma]]táy 𓏱 √mute < muert
-maglakád make-leg הָלַךְ‎ [[ha]]lákh walk
-magbigáy make-give [[reverse]]
-magtalì  make-tail / [[tie]] [[𓍿]]
+matulog to sleep (liegen)  
+mabuhay √vita  
+[[ma]]matáy to die, [[ma]]táy 𓏱 √mute < muert  
+maglakád make-leg הָלַךְ‎ [[ha]]lákh walk  
+magbigáy make-give [[reverse]]  
+magtalì  make-tail / [[tie]] [[𓍿]]  
 
 𓌴 [[ma]] make?  
 

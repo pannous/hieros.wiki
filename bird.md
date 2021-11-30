@@ -12,10 +12,10 @@ see [Bard](Ba) / [Musen](Musen) 🎶 [[𒄷]] 🎝
 יפור \ צִפּוֹר‎ (he) f (tsipór) tchirper פּוֹרצִ the.birdz  
 
 Note the interchangeability of birds in these words:  
-𓃀 𓂝 𓎛 [[𓅌]] | inundation, flood | बाढ़ bāṛh 
-𓃀 𓂝 𓎛 [[𓅤]] | inundation, flood | बाढ़ bāṛh 
-𓃀 𓂝 𓎛 [[𓅱]] 𓈗 | inundation, flood | <> Bach(Rhein)
-𓃀 𓂝 𓎛 [[𓅭]] 𓏳 | abundance | √poly  <> प्लुति pluti plūdi pali flood
+𓃀 𓂝 𓎛 [[𓅌]] | inundation, flood | बाढ़ bāṛh  
+𓃀 𓂝 𓎛 [[𓅤]] | inundation, flood | बाढ़ bāṛh  
+𓃀 𓂝 𓎛 [[𓅱]] 𓈗 | inundation, flood | ⇔ Bach(Rhein)  
+𓃀 𓂝 𓎛 [[𓅭]] 𓏳 | abundance | √poly  ⇔ प्लुति pluti plūdi pali flood  
 
 BIRD  
 πετεινόν n (peteinón)  
@@ -60,12 +60,12 @@ G18	|[𓅔](𓅔)	|mm	|Musen
 G2	|[𓅀](𓅀)	|AA	|Arier  
 G21	|[𓅘](𓅘)	|nH	|neck, Neck, Nacken  
 G22	|[𓅙](𓅙)	|Db	|Depp  
-G23	|[𓅚](𓅚)	|rxyt	|Racke/Ralle ƒ  <> recruits, Regiment, Rechter
+G23	|[𓅚](𓅚)	|rxyt	|Racke/Ralle ƒ  ⇔ recruits, Regiment, Rechter  
 G25	|[𓅜](𓅜)	|Ax	|Axa: Maxa, [Hier]archie, Achaer  
 G27	|[𓅟](𓅟)	|dSr	|dash[[red]]  
 G28	|[𓅠](𓅠)	|gm	|find  
 G29	|[𓅡](𓅡)	|bA	|Pfau, Puter, power  
-G32	|[𓅤](𓅤)	|baHi	|bHeron  [[phoenix]]
+G32	|[𓅤](𓅤)	|baHi	|bHeron  [[phoenix]]  
 G35	|[𓅧](𓅧)	|aq	|shag  
 G36	|[𓅨](𓅨)	|wr	|very  
 G37	|[𓅪](𓅪)	|nDs|nieds  

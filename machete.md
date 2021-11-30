@@ -1,4 +1,4 @@
-# machete ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]]) <> [[Metz]] 
+# machete ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]]) ⇔ [[Metz]]  
 
 [𓌜](𓌜) scimitar sword ?  
 [[𓌳]] sickle  
@@ -13,22 +13,22 @@
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers | ma.soldier ^^  
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة AR++% ! ⇔ [[march]]  
 
-𓂧 𓅓 𓏏 𓌪 𓏤 | knife | កាំបិត kambət <> wetzen <> gavit  𓋴 𓆑 𓏏 𓌪 knife 
-𓂧 𓅓 𓏏 𓌪 𓏤 | knife | Damastkus de'Mether das Messer 𐌼𐌰𐌹𐍄𐌰𐌽 mātre مُدْيَة‎ mudya! <> sharp (≠dumb)
-𓂧 𓅓 𓏏 𓌪 𓏤 | knife | Damask > դանակ danak > დანა dana धार dhār dirk [[dagger]] khariña™ talim™ ?
-𓂧 𓅓 𓏏 𓌪 𓏤 | knife | ᴰamesheta motšėške ᒨᐦᑯᒫᓐ moohkomaan
-𓂧 𓅓 𓏏 𓌪 𓏤 | knife | 刀[[子]] dāoµzi
-𓂧 𓅓 𓏏 𓌪 𓏤 | knife | ϭⲟⲣⲧⲉ corte < corµte √krumm (e.g. Krummsebel)
-𓂧 𓅓 𓏏 𓌪 𓏤 | knife | ϭⲟⲣⲧⲉ corte cortial cortèƚo > छुरी churī cultellus cultedda cultella <> cuttlery ಕತ್ತಿ katti [[cut]]
+𓂧 𓅓 𓏏 𓌪 𓏤 | knife | កាំបិត kambət ⇔ wetzen ⇔ gavit  𓋴 𓆑 𓏏 𓌪 knife  
+𓂧 𓅓 𓏏 𓌪 𓏤 | knife | Damastkus de'Mether das Messer 𐌼𐌰𐌹𐍄𐌰𐌽 mātre مُدْيَة‎ mudya! ⇔ sharp (≠dumb)  
+𓂧 𓅓 𓏏 𓌪 𓏤 | knife | Damask > դանակ danak > დანა dana धार dhār dirk [[dagger]] khariña™ talim™ ?  
+𓂧 𓅓 𓏏 𓌪 𓏤 | knife | ᴰamesheta motšėške ᒨᐦᑯᒫᓐ moohkomaan  
+𓂧 𓅓 𓏏 𓌪 𓏤 | knife | 刀[[子]] dāoµzi  
+𓂧 𓅓 𓏏 𓌪 𓏤 | knife | ϭⲟⲣⲧⲉ corte < corµte √krumm (e.g. Krummsebel)  
+𓂧 𓅓 𓏏 𓌪 𓏤 | knife | ϭⲟⲣⲧⲉ corte cortial cortèƚo > छुरी churī cultellus cultedda cultella ⇔ cuttlery ಕತ್ತಿ katti [[cut]]  
 
-𓂧 𓅁 𓌪 𓂡 | cut off (heads) | <> smite
+𓂧 𓅁 𓌪 𓂡 | cut off (heads) | ⇔ smite  
 
-𓋴 𓆑 𓏏 𓌪 | •blade | شَفْرَة‎ šafra™ sayr շեղբ šełb <> sharp™ Sebel čepel [[chop]]'d
+𓋴 𓆑 𓏏 𓌪 | •blade | شَفْرَة‎ šafra™ sayr շեղբ šełb ⇔ sharp™ Sebel čepel [[chop]]'d  
 
-𓊃 𓆑 𓏏 𓌪 | [[sword]] | ⲥⲏϥⲉ 
-𓋴 𓆑 𓏏 𓌪 | sword, knife | Sebel™ <> spalten causative of •blade 𓆑 𓏏 𓌪 
-𓋴 𓆑 𓏏 𓌪 | knife | •sabit <> •chambət : 𓂧 𓅓 𓏏 𓌪 𓏤 កាំបិត kambət <> combat
-𓋴 𓆑 𓏏 𓌪 | knife | •sabit savik@Norse 
+𓊃 𓆑 𓏏 𓌪 | [[sword]] | ⲥⲏϥⲉ  
+𓋴 𓆑 𓏏 𓌪 | sword, knife | Sebel™ ⇔ spalten causative of •blade 𓆑 𓏏 𓌪  
+𓋴 𓆑 𓏏 𓌪 | knife | •sabit ⇔ •chambət : 𓂧 𓅓 𓏏 𓌪 𓏤 កាំបិត kambət ⇔ combat  
+𓋴 𓆑 𓏏 𓌪 | knife | •sabit savik@Norse  
 Bohairic: ⲥⲏϥⲓ f (sēfi) סַיִף‎ sáyif  sword < sputa spatha σπάθη spáthē σπαθί spathí ⇔ Spalt @ Sparta  
 Sahidic: ⲥⲏϥⲉ f (sēfe) sword < סיפא‎ / ܣܝܦܐ‎ (saypā), Arabic سَيْف‎ (sayf),  
 Safaitic 𐪊𐪐‎ (s¹f /sayp/), Amharic ሰይፍ (säyf), Ancient Greek ξίφος (xíphos) saber  
@@ -44,7 +44,7 @@ Korean: 사브르 (sabeureu)
 
 ⇔ German *spadô, Hittite išpatar, “spear” [[spear]]  
 
-𓆑 𓏏 𓌪 | •blade | ब्लेड bleḍ pilta@Tocharian bilah penge <> causative spalten
+𓆑 𓏏 𓌪 | •blade | ब्लेड bleḍ pilta@Tocharian bilah penge ⇔ causative spalten  
 
 𓈖 𓐍 𓆼 𓄿 𓌈 | knife | ⋍knife / [[machete]]ioau ⇔  
 

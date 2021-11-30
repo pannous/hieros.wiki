@@ -61,9 +61,9 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
 * ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
 * ? medicine => 5000BC amputation France  
-* ? food preservation and conservation Drying, smoking, fermenting, salting, pickling, etc. , adding honey (for sugar)
+* ? food preservation and conservation Drying, smoking, fermenting, salting, pickling, etc. , adding honey (for sugar)  
 * ? fire => hearth => oven brewery kiln furnace  
-* 
+*  
 * 14 ka Shubayqa Jordan **baked bread**  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 13 ka: dentistry in italy (bitumen fillings) ⇨ 7000 BC in Baluchistan drill  
@@ -82,16 +82,16 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
 * 9000 BC: **Square Houses**, explosive rapid growth of the use of cereals in near East  
 * 9000 BC: **Mudbricks**, and **clay mortar** in Jericho.  
-* 9000 BC: **rammed** earth **walls** in Fertile Crescent, later stabilized with lime or blood!
+* 9000 BC: **rammed** earth **walls** in Fertile Crescent, later stabilized with lime or blood!  
 * 8500 BC: **millet** cultivation 南庄头 Nánzhuāngtóu (& pottery)  
 * 8000 BC: polished granite and [alabaster jars](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_B) (in Near East before pottery)  
 * 8000 BC: [Gesher](https://en.wikipedia.org/wiki/Gesher_(archaeological_site)) basalt axes and various other tools, exported  
 * 8000 BC Byblos arrowheads replaced the Mureybetian types, and other technological improvements  
 * 8000–7500 BC: **Proto-city** – large permanent settlements, such as [Tell es-Sultan](https://en.wikipedia.org/wiki/Tell+es-Sultan) (Jericho) and Çatalhöyük, Turkey.  
 * 8000 BC: Patriarchic society [Aşıklı Höyük](https://en.wikipedia.org/wiki/Aşıklı+Höyük)??  
-* 8000 BC: **Oversea** settlement of Mediteranian islands 
-* 8th millennium bark cloth Çatalhöyük bast fibers from oak => **barkcloth** Guangxi ~5900 BC => [[Austronesia]] 3000 BC
-* 7900 BC: **deep sea fishing** (tuna), [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... see Whaling 
+* 8000 BC: **Oversea** settlement of Mediteranian islands  
+* 8th millennium bark cloth Çatalhöyük bast fibers from oak => **barkcloth** Guangxi ⋍5900 BC => [[Austronesia]] 3000 BC  
+* 7900 BC: **deep sea fishing** (tuna), [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... see Whaling  
 * 7500 BC: **planned** hunt & work camp : **trading outpost**(Umm Dabaghiya)  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding  
 * 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo)  
@@ -111,7 +111,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 6200 BC **Hip roof**, clay mixed with hay over thatch  (todo: older!)  
 * 6200 BC spindle **whorls** for spinning **wool**, Nea Nikomedeia, Greece & Iran! =>  
 * 6200 BC woolen threads, ropes, lines, **leashes**! (woolen cloth and laces only 2000 years later!)  
-* 6000 BC: **Whaling** in Korea, Mediteranian, Basques and a bit later France (<> Megaliths!)
+* 6000 BC: **Whaling** in Korea, Mediteranian, Basques and a bit later France (⇔ Megaliths!)  
 * 6000 BC: Pottery [**Kiln**](https://en.m.wikipedia.org/wiki/Kiln) in Mesopotamia [Yarim Tepe](https://en.wikipedia.org/wiki/Yarim_Tepe)(Iraq) after oven, metal furnace later  
 * 6th Millennium: **lead smelting** and hot copper hammering in Anatolia and [Yarim Tepe](https://en.wikipedia.org/wiki/Yarim_Tepe)(Iraq)  
 * 6000–4800 BC [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) irrigation: Choga Mami 4700 BC 🗲 [[channel]]s, [[flax]]?  

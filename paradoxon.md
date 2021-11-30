@@ -68,7 +68,7 @@ parents-without-a-trace-paradoxon: With 10^24 combinatorial anchestors, some of 
 
 # caesar-paradoxon  
 
-Every living human is related to Caesar  (implicit assumtion: successful leaders are very likely to procreate)
+Every living human is related to Caesar  (implicit assumtion: successful leaders are very likely to procreate)  
 
 # aborigines-paradoxon  
 

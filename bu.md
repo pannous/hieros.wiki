@@ -3,9 +3,9 @@
 
 𓃀𓍢𓇩 **being-** -पनि / भाव (bhāva)  
 
-𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness | beauty
+𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness | beauty  
 
-𓃀 𓅱 | place | 
+𓃀 𓅱 | place |  
 
 𓃀𓍢𓎟 all people ⇔ poly pan  
 

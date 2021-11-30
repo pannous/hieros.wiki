@@ -1,3 +1,3 @@
-# court
+# court  
 
-see [[KUR]] [[𓊖]]
+see [[KUR]] [[𓊖]]  

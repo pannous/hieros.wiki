@@ -4,8 +4,8 @@
 
 𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ (xratu) ([[α]]:alPha!)  
 
-𓂧 𓄿 𓇋  χειρόομαι kheiróo[mai](make) (subdue) 
-𓂧 𓄿 𓇋 𓂋 𓌗 𓀜  կառավարել kaṙavarel (control)  <> κρατέω kratéō √[[car]]
+𓂧 𓄿 𓇋  χειρόομαι kheiróo[mai](make) (subdue)  
+𓂧 𓄿 𓇋 𓂋 𓌗 𓀜  կառավարել kaṙavarel (control)  ⇔ κρατέω kratéō √[[car]]  
 
 [[𓌂]] 𓐍 𓏏 κρατία < Kraft > …cracy ⇔ 𓈎 𓋴 𓌟 causa cause [[𓋴]] 𓏙 causative  
 
@@ -13,7 +13,7 @@
 
 𓇥 𓂋 𓇋 𓂡 | strong (of staff), strongly | [[force]] ḫar'd hard !  
 
-[[𓍖]] κρατέρωμα kratérōma χαλκός khalkós ကြေး kre  青铜 qīngtóng 
+[[𓍖]] κρατέρωμα kratérōma χαλκός khalkós ကြေး kre  青铜 qīngtóng  
 
 Adjectives -[[ty]] күшті küşti -tüü күчтүү kräftig күштүг küştüg -tig -ig -y  
 Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏‎ küčlüg  كۈچلۈك‎ küchlük -ig -y  

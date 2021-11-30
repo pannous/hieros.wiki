@@ -1,12 +1,12 @@
 [𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4 rana@ Hausa  
 
-𓊃𓅱𓇳 #zw sun ⵙⵉⵏ sin [[ⵙ]]
+𓊃𓅱𓇳 #zw sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
 
 [[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ (SUN), identified with Šamaš:  
 [[𒊓]][[𒄠]][[𒋢]][[𒌝]] śa-am-śu-um /śamśum/ Shamash [[sun]]  
-[[𒊓]][[𒄠]][[𒋢]][[𒌝]] [Shamash](https://en.wikipedia.org/wiki/Utu) 
+[[𒊓]][[𒄠]][[𒋢]][[𒌝]] [Shamash](https://en.wikipedia.org/wiki/Utu)  
 
 [[𒀭]][[𒌓]]  𐤔𐤌𐤔 šmš ܫܡܫܐ‎ šemša שֶׁמֶשׁ‎ šemeš شمس‎ šams 𐣴𐣬𐣴 š'meš  
 

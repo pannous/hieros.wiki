@@ -10,9 +10,9 @@
 [[𓋀]]𓏏 𓆅Fe+𓋴S+𓏏T > West < rav𓇳set > (r)occid  
 [[𓋅]]  
 
-𓃀 𓅡 𓄿 𓄡 𓅱 𓁺 𓈉 | originally West of Egypt, later on, the East | West -> Vostok Bactria <<<
+𓃀 𓅡 𓄿 𓄡 𓅱 𓁺 𓈉 | originally West of Egypt, later on, the East | West ⇨ Vostok Bactria <<<  
 
-𓏏 𓏏 𓈉 | the West | Teutonia Deutsch <<< !
+𓏏 𓏏 𓈉 | the West | Teutonia Deutsch <<< !  
 𓏏 𓏏 𓏌 | milk, cream | दूध dūdh  
 𓏏 𓏏 𓏋 | milk, cream | tej@HUN < toya=tit 𓏏𓏏 (breast) QED  
 

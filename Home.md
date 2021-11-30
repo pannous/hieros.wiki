@@ -35,14 +35,14 @@ It is important to note that after the [[inventions]] of rowing and [[sailing]] 
 
 ![https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)  
 
-5000BC - 3000BC
-A brief summary of the two millenia leading to historic dynastic civilization.
+5000BC - 3000BC  
+A brief summary of the two millenia leading to historic dynastic civilization.  
 
-After some millenia of cold hammering metals, around 5000BC the Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture) pioneered advanced copper technology. The spread of this smelting technology spread so fast through the Black Sea trade corridor, that the origin might as well have been anywhere else on or near the axis from the Danube to [[Susa]]. In 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artifacts than all other sites of that time combined, turning a formerly egalitarian society into a more violent one lead by an elite. We have less evidence of the evolution of wooden construction, but a detailed chronology of the architectural development in the Near East of the [[Ubaid]] period. As noted in [Beyond The Ubaid](https://www.amazon.com/Beyond-Ubaid-Transformation-Integration-Civilizations/dp/188592366X/ref=sr_1_1?keywords=Beyond+The+Ubaid) the “Ubaid” phenomenon was a polycentral network of overlapping cultures and technologies, not at all restricted or centered around Southern Mesopotamia (where it was first discovered).
+After some millenia of cold hammering metals, around 5000BC the Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture) pioneered advanced copper technology. The spread of this smelting technology spread so fast through the Black Sea trade corridor, that the origin might as well have been anywhere else on or near the axis from the Danube to [[Susa]]. In 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artifacts than all other sites of that time combined, turning a formerly egalitarian society into a more violent one lead by an elite. We have less evidence of the evolution of wooden construction, but a detailed chronology of the architectural development in the Near East of the [[Ubaid]] period. As noted in [Beyond The Ubaid](https://www.amazon.com/Beyond-Ubaid-Transformation-Integration-Civilizations/dp/188592366X/ref=sr_1_1?keywords=Beyond+The+Ubaid) the “Ubaid” phenomenon was a polycentral network of overlapping cultures and technologies, not at all restricted or centered around Southern Mesopotamia (where it was first discovered).  
 
-We cannot know much about the languages of these people but it is certain that they strongly influenced the arising Proto-Indo-European and Semitic languages. After all, [all humans are related after a couple millenia](paradoxon); the most important [[paradoxon]] of history to keep in mind. In this continuum of genetic flow, some clusters warrents special heedfulness: The Anatolians giving rise to Early European Farmers and [Caucasian](CHG) Hunter-Gatherers, the latter being a misnomer since by 4000BC they were no longer hunter-gatherers and not restricted to the Caucasus, but instead contributed the majority of the gene pool in the Yamnaya and Iranian bronze age. Before the invention of modern states, the correlation between genes and languages presumably was still even higher than it is today.
+We cannot know much about the languages of these people but it is certain that they strongly influenced the arising Proto-Indo-European and Semitic languages. After all, [all humans are related after a couple millenia](paradoxon); the most important [[paradoxon]] of history to keep in mind. In this continuum of genetic flow, some clusters warrents special heedfulness: The Anatolians giving rise to Early European Farmers and [Caucasian](CHG) Hunter-Gatherers, the latter being a misnomer since by 4000BC they were no longer hunter-gatherers and not restricted to the Caucasus, but instead contributed the majority of the gene pool in the Yamnaya and Iranian bronze age. Before the invention of modern states, the correlation between genes and languages presumably was still even higher than it is today.  
 
-5000 years after the Neolithic revolution, this urbanized mobilized revolution of the Chalcolithic (Copper Age) would soon transform the planet in an ever growing wave. The first(?) big city of 50000 specialists in the [Cucuteni culture](https://en.wikipedia.org/wiki/Cucuteni%E2%80%93Trypillia_culture) would soon become the norm. The exact date for the invention of the wheel is still debated, but by the end of the 4th millenium there were already intercontinental trade routes from the Balkans to Afghanistan and to an emerging Egypt. This timing is cruical and the authors generally discard theories of 'independent' inventions when there are plausible pathways for (technological/cultural) transmission. The sail boat is of vital importance to the early spread of technology: In America the [Old Copper Culture](https://en.wikipedia.org/wiki/Old_Copper_Complex) began to produce metal tools about 4000BC but it dwindled afterwards. This **small world theory** states that sometime in the last 10000 years mobility increased to such levels that one has to be very careful to assume _local developments_ when there are conceivable routes of (one way) transfer. 
+5000 years after the Neolithic revolution, this urbanized mobilized revolution of the Chalcolithic (Copper Age) would soon transform the planet in an ever growing wave. The first(?) big city of 50000 specialists in the [Cucuteni culture](https://en.wikipedia.org/wiki/Cucuteni%E2%80%93Trypillia_culture) would soon become the norm. The exact date for the invention of the wheel is still debated, but by the end of the 4th millenium there were already intercontinental trade routes from the Balkans to Afghanistan and to an emerging Egypt. This timing is cruical and the authors generally discard theories of 'independent' inventions when there are plausible pathways for (technological/cultural) transmission. The sail boat is of vital importance to the early spread of technology: In America the [Old Copper Culture](https://en.wikipedia.org/wiki/Old_Copper_Complex) began to produce metal tools about 4000BC but it dwindled afterwards. This **small world theory** states that sometime in the last 10000 years mobility increased to such levels that one has to be very careful to assume _local developments_ when there are conceivable routes of (one way) transfer.  
 
  <!-- increasing tide.   -->  
 
@@ -50,12 +50,12 @@ Varna King, Romania ⋍4000BC [R1b-V88](PIE)
 ![](https://user-images.githubusercontent.com/516118/34747926-924bb1ba-f59a-11e7-90ab-0b95a206ff58.png)  
 
 
-Only recently has the Caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artifacts from Sumer than the rest of the whole Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. The Maykop culture united two genetically distinguishable clusters which may have given rise to a Sprachbund. 
+Only recently has the Caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artifacts from Sumer than the rest of the whole Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. The Maykop culture united two genetically distinguishable clusters which may have given rise to a Sprachbund.  
 
 
 # Inventions  
 
-Central to the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) were a bag of [inventions](inventions), including metallurgy, brewing, proto-writing, kingship and the sail boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first carts pulled by bulls, donkeys or horses appeared about the same time. 
+Central to the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) were a bag of [inventions](inventions), including metallurgy, brewing, proto-writing, kingship and the sail boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first carts pulled by bulls, donkeys or horses appeared about the same time.  
 Trade exploded in the so called [secondary products revolution](https://en.wikipedia.org/wiki/Secondary_products_revolution): Industrial milk, wool wheel and wine production, the first leather shoes in Europe and Armenia…  
 This earth transforming metamorphosis reached Egypt comparatively late, in the 4th millennium, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. History often progresses in rising tides, but sometimes it spills over the world like a tsunami. Still this new dramatic wave reached remote [China](china) a thousand years later, the real push there came with the [Seima-Turbino_phenomenon](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and chariots after 2000BC.  
 
@@ -85,7 +85,7 @@ If nothing else, the little introduction above demonstrates how well the world w
 
 Here, we investigate how deeply the roots go and how the Egyptian system, its [cosmology](cosmos) and language are intertwined with our own:  
 
-# Hieroglyphics and Alphabets
+# Hieroglyphics and Alphabets  
 
 The Egyptian Hieroglyphic writing system started as a syllabary[➾](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [determinants](Determinants) (like [𓈉](𓈉) for land).  
 
@@ -95,9 +95,9 @@ Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) 
 
 Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons with the derived Coptic and demotic languages, as well as comparisons to Greek and Semitic languages.  
 
-# The Egyptian 'Alphabet'
+# The Egyptian 'Alphabet'  
 
-Open collection of most frequent signs
+Open collection of most frequent signs  
 
 (The mnemonics can be ignored if knowledge of German is absent)  
 
@@ -140,31 +140,31 @@ With this alphabet, which linguist deciphered 200 years ago, and which received 
 
 One cognate match might be coincidence, especially one with so few syllables, a whole cluster of words hints at connections which need refreshed investigations:  
 
-# [[preserved]] roots
+# [[preserved]] roots  
 
 We subscribe to the [idea](Eurasian) that central words of frequent use and large semantic clusters have a much lower probability of mutating than other words, similar to ultra-conserved genes. Especially if they are codefied as those words that had a glyph of their own.  
 
-One of the most recognizable roots on earth is
-M-R-T > M-W-T > M-T
-[[𓅓]][[𓏱]][[𓏏]] death, mortal…, martial…  مهرگ … מות‎ māweṯ م[[و]]ت‎ mawt الموت մահ  <> murder… [maka](make)mate …
+One of the most recognizable roots on earth is  
+M-R-T > M-W-T > M-T  
+[[𓅓]][[𓏱]][[𓏏]] death, mortal…, martial…  مهرگ … מות‎ māweṯ م[[و]]ت‎ mawt الموت մահ  ⇔ murder… [maka](make)mate …  
 
-One ubiquitous phenomenon of [[wanderwort]]s is that they exhibit reanalysis in different language families, so that it is often **impossible to establish its original etymology**, or even its original language. Quite different readings are still consitent with the assumed phonetic values of the root consonants:
+One ubiquitous phenomenon of [[wanderwort]]s is that they exhibit reanalysis in different language families, so that it is often **impossible to establish its original etymology**, or even its original language. Quite different readings are still consitent with the assumed phonetic values of the root consonants:  
 
-[[𓐍]] [[𓆑]] [[𓂝]] 𓂬 𓏤 | fist | χούφτα <> γροθιά <> אגרוף <> g-r-p <> [[grab]]
+[[𓐍]] [[𓆑]] [[𓂝]] 𓂬 𓏤 | fist | χούφτα ⇔ γροθιά ⇔ אגרוף ⇔ g-r-p ⇔ [[grab]]  
 
-Since much [[sound-change]] can be assumed over the three millenia of hieroglyphic history, Egyptian words cannot be subjected to _precise_ comparative linguistic analysis, but rather [[cluster-analysis]] and the observation that the number of potential cognates is much higher than random cognates would yield, thus permitting an in “dubio pro relatio” approach which is otherwise forbidden.
+Since much [[sound-change]] can be assumed over the three millenia of hieroglyphic history, Egyptian words cannot be subjected to _precise_ comparative linguistic analysis, but rather [[cluster-analysis]] and the observation that the number of potential cognates is much higher than random cognates would yield, thus permitting an in “dubio pro relatio” approach which is otherwise forbidden.  
 
-To quote the great egyptologist Frank Kammerzell:
+To quote the great egyptologist Frank Kammerzell:  
 
-“Da die Vokalisation ägyptischen Sprachmaterials aus vorkoptischer Zeit nicht annähernd vollständig zu rekonstruieren ist, hat es sich eingebürgert, eine künstlich konstruierte Hilfsaussprache zu benutzen, die keinerlei sprachhistorischen Eigenwert besitzt. 
+“Da die Vokalisation ägyptischen Sprachmaterials aus vorkoptischer Zeit nicht annähernd vollständig zu rekonstruieren ist, hat es sich eingebürgert, eine künstlich konstruierte Hilfsaussprache zu benutzen, die keinerlei sprachhistorischen Eigenwert besitzt.  
 
-Selbst die in den allermeisten Fällen jegliche Authentizität entbehrende Aussprache einiger Zeichen als Vokale reichte nicht aus, zu bewirken, daß sich etwa in der Umschrift nur solche Lautfolgen ergäben, die von Gelehrten romanischer, slavischer,  semitischer oder germanischer Zunge zwanglos hätten benutzt werden können.”
+Selbst die in den allermeisten Fällen jegliche Authentizität entbehrende Aussprache einiger Zeichen als Vokale reichte nicht aus, zu bewirken, daß sich etwa in der Umschrift nur solche Lautfolgen ergäben, die von Gelehrten romanischer, slavischer,  semitischer oder germanischer Zunge zwanglos hätten benutzt werden können.”  
 
-Since the vocalization of Egyptian linguistic material from pre-Coptic times is not nearly completely reconstructable,  it has become common practice to create an artificial constructed auxiliary pronunciation that has no linguistic historically intrinsic value.
+Since the vocalization of Egyptian linguistic material from pre-Coptic times is not nearly completely reconstructable,  it has become common practice to create an artificial constructed auxiliary pronunciation that has no linguistic historically intrinsic value.  
 
-Even the pronunciation of some characters as vowels, which in the vast majority of cases lacks authenticity, was not sufficient to ensure that, for example, only those phonetic sequences would occur in the transcription that could have been used effortlessly by scholars of Romanesque, Slavic, Semitic or Germanic tongues.
+Even the pronunciation of some characters as vowels, which in the vast majority of cases lacks authenticity, was not sufficient to ensure that, for example, only those phonetic sequences would occur in the transcription that could have been used effortlessly by scholars of Romanesque, Slavic, Semitic or Germanic tongues.  
 
-# Order in chaos
+# Order in chaos  
 
 Sumerian / Akkadian cuneiform is notorious for having sometimes half a dozen reconstructed and assumed readings for a single sign. Fortunately, in Egypt, there are fewer signs with ambiguous readings, which makes interpretation much less arbitrary, and much less error-prone.  
 
@@ -174,7 +174,7 @@ Glyphs|letters|cognate|meaning
 --|--|--|--|  
 [𓂧](𓂧)[𓈙](𓈙)[𓂋](𓂋)[𓏏](𓏏)[𓈉](𓈉)|d.š.r.t|desert|desert/dashred(red-stones)  
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋)|[𓌹](𓌹)+M+R|Amur marry|admire, love …  
-[𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨 |b+i/e+𓅱[𓆤](𓆤)|Biene|bee deBora
+[𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨 |b+i/e+𓅱[𓆤](𓆤)|Biene|bee deBora  
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) |b+𓇜+n| bien ⇔ bonbon|sweet/good  
 𓃀 𓇋 𓈖 𓅪|b+ei+n|bane|evil,pain?  
 [𓎛](𓎛)𓆰𓈖𓄏|Ḫ+𓆰+n |horn,κέρας,शृङ्ग (śṛṅga)|horn  

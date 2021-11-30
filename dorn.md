@@ -1,6 +1,6 @@
-# dorn <> corner <> [[horn]]  
+# dorn ⇔ corner ⇔ [[horn]]  
 
-[[𓇮]] [[𓆰]]
+[[𓇮]] [[𓆰]]  
 
    thorn, spine   𓋴  𓂋  𓏏  𓇮  
 sarit > שית‎ shayit +++  

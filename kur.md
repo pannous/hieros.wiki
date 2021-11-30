@@ -95,8 +95,8 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓁷](𓁷) Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf  
 [𓁷](𓁷) Geber G-B-R ⇔ C-P-R-t Super Duper > Cyber > Hyper > Über > [para](para),pro,vor,fore, 𓁷 [VIR](VIR)  [Super](Super) roots  
 [[𓏜]] գիրք  ɡiɾkʰ Werk ⇔ [[Band]] [Encyclo](circle)pedia  
-[[𓉯]] shrine 𓎡 𓄿 𓂋 𓉯 
-[[𓎡]] 𓂋 𓊪 𓂷 𓂡 scrape (inscriptions) carve graph γράφω gráphō “scratch” <> [[scar]] [[script]] *(s)ker “to cut”
+[[𓉯]] shrine 𓎡 𓄿 𓂋 𓉯  
+[[𓎡]] 𓂋 𓊪 𓂷 𓂡 scrape (inscriptions) carve graph γράφω gráphō “scratch” ⇔ [[scar]] [[script]] *(s)ker “to cut”  
 [𓆙](𓆙) KAR™ 𓎡 𓄿 𓂓 𓏤 𓆙 worm qurd キキㇼ ҡорт (qort) (kikir) krimb  Ⱍ Chrivi Ч Џ 𓆑 Cherv  ትል (təl) +++  
 [𓆙](𓆙) curve ⇔ [cover](cover) krumm+kraus! garaushum! 𓎼𓄿𓍯𓄿𓈙𓍢 🔴  [kirmis](red)  
 [𓀘](𓀘) 𓎡 𓎛 [𓀘](𓀘) Gero Greis Krumm curved:bent cough  

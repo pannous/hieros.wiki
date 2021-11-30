@@ -1,3 +1,3 @@
-# VERSUS
+# VERSUS  
 
-[[opposites]]
+[[opposites]]  

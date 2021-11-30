@@ -1,6 +1,6 @@
 [[𓃀]] πᾶν ⇔ Bein  
 
-[[𓎟]] Pan (Pfanne) as in 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | •Pankal QED
+[[𓎟]] Pan (Pfanne) as in 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | •Pankal QED  
 
 [[𓃀𓍢]]𓎟 all people, every[[one]] ⇔ pan poly …  
 

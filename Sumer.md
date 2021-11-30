@@ -73,4 +73,4 @@ Early Sumerian epics indicate an unusually intimate relationship between Sumer a
 
 [CORPUS](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=all#)  
 
-≠ Kanacke < hawaiisch kanaka für Mensch
+≠ Kanacke < hawaiisch kanaka für Mensch  

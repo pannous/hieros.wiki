@@ -45,11 +45,11 @@ Most ubiquitous abstract terminal symbols are:
 
 also see [dual](Dual) [plural](Plural)  [[grammar]] suffixes  
 
-# Complement rule
-It appears as if words are often spelled out with different readings to the determinant:
+# Complement rule  
+It appears as if words are often spelled out with different readings to the determinant:  
 
-𓃀 𓇋 𓅱 𓆤 𓏨 | wasp | Biene ! +++ DE ← / biün / bien see [[𓅱]]
-𓃀 𓅡 𓄿 𓇋 𓇋 𓊗 𓏮 𓏲 𓅭 | wasp | bvásp vespa (𓊃𓊪𓊗 spät)  QED <> bee <> 𓅭ben/bint/bat (son/daughter) 
+𓃀 𓇋 𓅱 𓆤 𓏨 | wasp | Biene ! +++ DE ← / biün / bien see [[𓅱]]  
+𓃀 𓅡 𓄿 𓇋 𓇋 𓊗 𓏮 𓏲 𓅭 | wasp | bvásp vespa (𓊃𓊪𓊗 spät)  QED ⇔ bee ⇔ 𓅭ben/bint/bat (son/daughter)  
 
 𓃀 𓅡 𓄿 𓎛 𓂺 phallus, penis 𓂸  ⇔ [[phoenix]] 𓅡  
 
