@@ -5,7 +5,7 @@ yà 亚 业 yè
 -y < ig < lig < like > lich  
 支丫 zhiYa zweiGe  
 
-y < 𐎊 < 𓐍 𓎛
+y < 𐎊 < 𓐍 𓎛  
 
 y ⋍ λ (ii⋍ll in Lloret, [[child]] )  
 

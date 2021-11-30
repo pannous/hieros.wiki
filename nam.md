@@ -1,9 +1,9 @@
 nam nämliche(s) : this ⇔ name  
 
-𒉆𒁉𒂠 nam bi.še₃ = nämlich = because of this
+𒉆𒁉𒂠 nam bi.še₃ = nämlich = because of this  
 
 𓈖𓆑𓄿 	那 nà  นั่น nán = 𓆑  QED  
-𓈖𓍇𓏌𓅱  nämlich-diese √nehmen = 𒉆 nam 
+𓈖𓍇𓏌𓅱  nämlich-diese √nehmen = 𒉆 nam  
 𓈖𓈟𓅓𓂝𓈖 (non enclitic part.) surely, assuredly | nämlich!  
 𓈖𓅓𓂝  (int.) who ?, what ?|nam.who? nämlich-wer? nur@Basque nǎ 哪 … ?  
 𓈖 𓇋 𓇋 | therefore, for it, because of it | now… nam nämlich enim namely  

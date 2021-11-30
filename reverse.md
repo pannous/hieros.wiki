@@ -55,7 +55,7 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]] 𓇋 𓂋 𓊪 𓏉 | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
 𓋴 𓏌 𓎸 Sirup | Tropfen (Wein) ferment 𓇋 𓂋 𓊪 𓏉  
 𓂧 𓂋 𓆑 𓏯 𓏜 | writing | script / writ 𓆑𓂋𓂧  [[reverse]]  
-𓂧 𓈙 𓂋 𓅟 𓁷 𓏤 | furious | яростен járostь <> rasend [[reverse]] +++
+𓂧 𓈙 𓂋 𓅟 𓁷 𓏤 | furious | яростен járostь ⇔ rasend [[reverse]] +++  
 
 𓈙 𓊪 𓏏 𓁹 | blindness | слепота slepota@sleep < τυφλός thuphlós 𓈙 𓊪 𓏏 𓁹 [[reverse]]  
 

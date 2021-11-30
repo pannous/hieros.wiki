@@ -20,7 +20,7 @@
 
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | [𓂧](ge)neig' ⇔ √[[nieder]]  
 
-𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | <> ⁿέδαφος édafos √[[nieder]] (bottom, foundation, base, floor, ground)
+𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | ⇔ ⁿέδαφος édafos √[[nieder]] (bottom, foundation, base, floor, ground)  
 
 
 Zu Neige gehen:  

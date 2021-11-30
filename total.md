@@ -1,4 +1,4 @@
-𓎟𓆴 πάντοτε always, at all times <> [[tit]]
+𓎟𓆴 πάντοτε always, at all times ⇔ [[tit]]  
 
 [[𓏏]] [[𓏏]] [[𓏝]] total  
 العداد iladad [[total]] = [[numbers]]  

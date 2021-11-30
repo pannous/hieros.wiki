@@ -4,4 +4,4 @@
 𓍲𓈖𓏌𓏲𓍢 Schnur  
 
 𓈖 𓃀 𓂧 𓏏 𓁸 | tress (of hair) | ana-… ana-braid  бөҙрә böðrä прядь prjadʹ Bund (b+hand)  
-𓈖 𓃀 𓅡 𓄿 𓁸 | wig ? | ^^ tress=Bund < θρίξ thríx “[[hair]]” [[𓎛]]
+𓈖 𓃀 𓅡 𓄿 𓁸 | wig ? | ^^ tress=Bund < θρίξ thríx “[[hair]]” [[𓎛]]  

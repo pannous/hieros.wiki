@@ -1,6 +1,6 @@
 [𓊮](𓊮)  [[𓍑]] ƑAi! fire 🔥  𓍑    U29  [[𓍒]]  => U32  faience [[𓍘]]𓎛𓈖𓏏𓈒𓏥  
-[[𓅟]] purpur (red) <> 𓂧 𓈙 𓂋 𓅱 𓏯 blood 
-[[𓅟]] furious <> 𓂧 𓈙 𓂋 𓏏 𓏯 …wrath
+[[𓅟]] purpur (red) ⇔ 𓂧 𓈙 𓂋 𓅱 𓏯 blood  
+[[𓅟]] furious ⇔ 𓂧 𓈙 𓂋 𓏏 𓏯 …wrath  
 
 𒉺𒀪𒄯 pa-aḫ-ḫur /paḫḫur/ fire  
 𒉺𒄴𒄯 paḫḫur pyro, fire, fever πῦρ (pûr), Old Armenian հուր (hur),  Tocharian B puwar  

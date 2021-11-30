@@ -10,8 +10,8 @@
 𒄸 ḪUB 𓄙 hoof < حافِر‎ ḥāfir  < ha.Ferse פַּרְסָה‎ parsa √[[part]]  
 𒄸 ḪUB 𓄙 hoof < حافِر‎ ḥāfir  < خُفّ‎ ḵuff < PIE *ḱoph₂ós Kufe 𓃘  
 
-# PAIR <> PART
-𓃀 ⲫⲁⲧ ~ ⲣⲁⲧ [p](ⲣ)rat  
+# PAIR ⇔ PART  
+𓃀 ⲫⲁⲧ ⋍ ⲣⲁⲧ [p](ⲣ)rat  
 𓃀 پیر‎ pair | Urdu  
 𓃀 पैर [[pair]] | Hindi  
 𓃀 perna Latin  => pierna Spanish  

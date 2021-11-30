@@ -1,11 +1,11 @@
-e < w < v vowel
-e < [[𓍢]] [𓏲](𓏲) •wound [[و]] wāw
-e <> Ə Schwa :
-ε < [[∑]] 
-E < [[∑]]
+e < w < v vowel  
+e < [[𓍢]] [𓏲](𓏲) •wound [[و]] wāw  
+e ⇔ Ə Schwa :  
+ε < [[∑]]  
+E < [[∑]]  
 
-end < Wende 
-Ende < [[ε]]nde < Schwinde
+end < Wende  
+Ende < [[ε]]nde < Schwinde  
 
 [𓇋](𓇋) ether < feather [𓇋](𓇋)  
 

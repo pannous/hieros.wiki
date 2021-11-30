@@ -1,4 +1,4 @@
-[[𓏠]] main remain 𓏠 𓈖 𓏛  per**man**ent permanência permanent 
+[[𓏠]] main remain 𓏠 𓈖 𓏛  per**man**ent permanência permanent  
 
 𓏠 𓈖 𓏛||remain|'main  gemein?  
 𓏠 𓈖 𓏛||be firm, established, enduring (of king)|ment,mend:fix  

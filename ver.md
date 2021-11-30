@@ -4,4 +4,4 @@ ver- German [[causative]] prefix ⇔ [[faire]] [[er]]- ⇔ [[zer]]-
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ [[faire]] > [[re]]-… [[ⲉⲣ]]- er-… ver… ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ > [[re]]-… [[ver]]- [[ⲉⲣ]]- er-…  ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
 
-𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ [[voir]] [[faire]] < 𓃀 𓂋 𓂂 𓂂  бер ⲃⲁⲗ > ver- be- be
+𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ [[voir]] [[faire]] < 𓃀 𓂋 𓂂 𓂂  бер ⲃⲁⲗ > ver- be- be  

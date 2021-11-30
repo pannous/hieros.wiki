@@ -4,11 +4,11 @@ Sart זרע	Saát [[𓇡]] Saat seed < śäktālye
 
 𓋴 𓇟 𓂋 𓂧 𓌗 | growth > rise  
 𓋴 𓇟 𓂋 𓂧 𓌗 | Sart > [[Saat]]  
-𓋴 𓇟 𓂋 𓂧 𓌗 | Sart > [[child]]
+𓋴 𓇟 𓂋 𓂧 𓌗 | Sart > [[child]]  
 𓋴 𓂋 𓂧 𓇟 | erect (monuments) | surgere surge +++ go-rise erguer-se  
 
-𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏 
-Kurdish zurryet “progeny” <> ذُرِّيَّة‎ ḏurriyya @ Arabic “progeny” <> ذَرارِي‎ ḏarārī, “children”
+𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏  
+Kurdish zurryet “progeny” ⇔ ذُرِّيَّة‎ ḏurriyya @ Arabic “progeny” ⇔ ذَرارِي‎ ḏarārī, “children”  
 
 𓄝 𓏏 𓇋 𓇋 𓈗||pour (water)|shyt: Schütt, shoot, shed ++ / anάchυs.ις ana.chys ⇔ Schüssel  
 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥||seed, posterity|seed<deed  
