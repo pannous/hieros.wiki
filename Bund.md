@@ -18,7 +18,7 @@ strong PIE [[Eurasian]] root for group affinity
 𓊵 𓏏 𓊪 𓏏 𓆰 | bundle (of herbs) | 
 𓊵 𓏏 𓊪 𓊹 𓏐 𓏊 𓏳 | god's offerings, divine offerings | 
 
-𓈖 𓃀 𓂧 𓏏 𓁸 | tress (of hair) | ana- бөҙрә böðrä прядь prjadʹ  Bund ENDE++
+𓈖 𓃀 𓂧 𓏏 𓁸 | tress (of hair) | ana-… braid  бөҙрә böðrä прядь prjadʹ  Bund ENDE++
 𓈖 𓃀 𓅡 𓄿 𓁸 | wig ? | ^^ tress=Bund 
 
 𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | nature-Bund? <> 𓅱 𓈅 𓏤 district?
