@@ -5,6 +5,8 @@ dom : [[DON]] 𓂞 doing
 dom : [[DON]] *dʰóh₁mos put  
 [[doing]] see [[tum]]  
 
+DOM ~ DON : Lord
+
 DOM doom deem “judge”[[ment]] думать dúmat 𐌳𐍉𐌼𐍃 dums dōms 𐌳𐍉𐌼𐌾𐌰𐌽 dumɕen dōme  
 
 𓐣 𓌃 𓂧 𓅱 𓀁 𓏪  judge[[ment]] > mot  

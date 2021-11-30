@@ -5,7 +5,9 @@
 [[𓏸]] líng [[𓋪]] 〇 ring  
 [[𓇷]] lune [[𓇸]] moon  
 
-[[le]] article  
+[[le]] [[al]] [[𐎍]] [[article]] / noun prefix:
+* 𓃀 𓏏 𓊌 brick 𐎍𐎁𐎐𐎚 [[l]]bnt! > 𒋞 libittu ܠܒܬܐ‎ ləḇettā bata
+
 
 L [[𒁇]] [[𒇲]] [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
 

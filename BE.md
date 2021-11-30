@@ -1,5 +1,7 @@
 # BE  
 
+𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ [[voir]] [[faire]] < 𓃀 𓂋 𓂂 𓂂  бер ⲃⲁⲗ > [[ver]]- be- 
+
 Perso-Germanic root of existence  
 Belarusian: быць bycʹ  
 Cornish: bos  
@@ -19,6 +21,9 @@ Hindi: होना honā < [[𓃹]] wnna
 Ukrainian: бу́ти (uk) (búty)  
 
 𒁉 BI = [[BE]] ⋍ [[𒁁]]𒁁 BÀD in Akkadian font  
+
+[[abode]] [[baut]] بَيْت‎ bayt বাড়ি baṛi banesë <> 𐌱𐌰𐌿𐌰𐌹𐌽𐍃 √*bhō̆u “to [[be]]”
+
 
 быць (be) (bycʹ)  
 

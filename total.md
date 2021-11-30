@@ -1,3 +1,5 @@
+𓎟𓆴 πάντοτε always, at all times <> [[tit]]
+
 [[𓏏]] [[𓏏]] [[𓏝]] total  
 العداد iladad [[total]] = [[numbers]]  
 𒁕𒀜𒈪 da-ad-mi  
