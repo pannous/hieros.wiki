@@ -10,3 +10,5 @@ y ⋍ λ (ii⋍ll in Lloret, [[child]] )
 Ⲯ 	ⲯ 	700 	Epsi 	Ψ, ψ psi vs Ypsilon  
 𐰱	IC *YPC Ypsilon psi  
 ь ybsilent  
+
+Adjectives

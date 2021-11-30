@@ -72,3 +72,5 @@ Some 90% of the hundreds of thousands of tablets found in ancient cities such as
 Early Sumerian epics indicate an unusually intimate relationship between Sumer and an otherwise unknown land called [Aratta](https://en.wikipedia.org/wiki/Aratta).  
 
 [CORPUS](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=all#)  
+
+≠ Kanacke < hawaiisch kanaka für Mensch

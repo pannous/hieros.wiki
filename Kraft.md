@@ -13,6 +13,10 @@
 
 𓇥 𓂋 𓇋 𓂡 | strong (of staff), strongly | [[force]] ḫar'd hard !  
 
+[[𓍖]] κρατέρωμα kratérōma χαλκός khalkós ကြေး kre  青铜 qīngtóng 
+
+Adjectives -[[ty]] күшті küşti -tüü күчтүү kräftig күштүг küştüg -tig -ig -y  
+Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏‎ küčlüg  كۈچلۈك‎ küchlük -ig -y  
 
 # Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ (xratu)  
 

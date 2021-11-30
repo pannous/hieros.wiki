@@ -9,6 +9,9 @@
 
 [[menge]]  
 
+𓌨 𓂋 𓅱 𓀀 𓏥 | men | andro (2.nd) (Ander=[[2]])
+
+
 plural  
 
 𓄿 𓈎 𓏲 𓅪  𓏥 | ruin, misfortune | خَرَاب‎ a'ḵarāb => iɣrman ighrman (ruins) +++  

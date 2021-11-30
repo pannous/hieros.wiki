@@ -6,6 +6,22 @@ Human race 𐀪 人 ris  𓂋 𓍿 𓀀
 𓂋 𓍿 | Retenu (Syria) |  
 𓊃 𓀀 | Man | Sir 𓀙 𓄊  
 
+
+𓂋 𓍿 𓀀 reverse:
+
+𓌨 𓂋 𓅱 𓀀 𓏥 | men | Kuren! / Carriener
+
+𓌨 𓂋 𓅱 | testicles |  ყვერი q̇veri კვერცხი ḳvercxi კუერცხი ḳuercxi  *ḳwerc₁x-. 
+𓌨 𓂋 𓅱 | testicles | чуурга çuurga@Tuvan
+𓌨 𓂋 𓅱 | testicles | carreg@Welsh खर khara “hard” քար kʿar, “stone” 
+𓌨 𓂋 𓅱 | testicles |  •ker < зирх zirχ@Chechen > here@HUN  hêlik@Kurd
+𓌨 𓂋 𓅱 | testicles |  •ker > #ẖrwj[[tum]] herdhe@Albanian (خوټه‎ xwëṭa caid Hoden) PIE *h₃erǵʰi- > ὄρχις órkhis որձիք orjikʿ
+𓌨 𓂋 𓅱 | testicles |  •ker > κολεός koleós > cōleus caill kell  √[[kur]]=Kugel (ball)
+
+𓌨 𓂋 under
+𓌨 𓂋 𓅱 𓀀 𓏥 | men | andro (2.nd)
+𓌨 𓂋 𓅱 | testicles | अंड aṇḍ® <>
+
 𒀊𒊏𒀀𒌈 ab-ra-a-tum Abrahami  
 
 𒉌𒅆 ni-ši insan Menschen  

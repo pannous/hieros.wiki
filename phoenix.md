@@ -1,5 +1,7 @@
 # 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)  
 
+𓃀 𓅡 बक baka ( crane ) <> 𓍑 𓏏 𓊌 𓅭 | crane | trane
+
 𓃀 𓈖 𓂋 𓇋 𓏏 𓇜  ᴾboinritia > Phønitia  
 𓊪 𓃹 𓈖 𓏏 [[Punt]] > Phønitia > Phoenicia > LeBanon > levante  
 

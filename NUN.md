@@ -7,11 +7,12 @@
 [[UM]] [[𒌝]] woman [[𒌝]]𒈠 Oma  
 
 # NIN  femiNine  
-𓌢 𓈖 𓏏 𓁐 | sister |  𒈾𒀀𒈾𒀸𒊑𒅖 (si)nānatris  
-𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ niños niñas [[new]] youth [[generation]]s  
+𓌢 𓈖 𓏏 𓁐 | sister | sinānatris <> 𒈾𒀀𒈾𒀸𒊑𒅖  /nānasris/ <> [[nun]]  
+𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ niños niñas [[new]] youth [[generation]]s  <> [[necro]]n
 [[UM]] [[𒌝]]⋍[[𒉒]] [[NIN]]DA ⇔ [[Dame]]  
 [[𒊩𒈠]] NIN  nu nun niña   (feminine)  
 𓈖𓈗 naine = dwarf < [naine](nun) “woman, wife” ⇔ [[gyne]] 𓈖𓈗 Ne[ger](slave)  
+𓃀 𓂓 𓁑 𓏜 | be pregnant | bir.ka.nun[[𓁑]].t[[𓏜]]
 
 # NU  
 nǚ [[女]] nú nő nej -ine -ina -in  

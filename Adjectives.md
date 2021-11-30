@@ -1,14 +1,17 @@
 Adjectives and adverbs are not fully developed, but rather used nominatively, yet often marked with these suffixes:  
 
 Adjectives via suffix **-tig** -[𓍘](𓍘)𓏤 түг tüg tek түү tig tique < Tiegel 𓍘  
-Adjectives via suffix **-tive** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
 Adjectives via suffix **-ty** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) [[的]] -түү -다 high => haugh*ty* -os -ös  
-Adjectives via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny  -wie -ji -ij -ig -ious  -ish  
+Adjectives via suffix **-tive** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
+Adjectives via suffix **-t…** -[[𓏜]] -de -的  pregnant = 𓃀 𓂓 𓁑 [[𓏜]] **-tī** *-tia**
+Adjectives via suffix **-ti** -[[𒋾]] ⇔ -[[𒌅]] [[tu]]  ⇔ -[[tion]]  
+Adjectives via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny  -wie -ji -ij -ig -ious -ish 𒍑 uš -US -𐌰𐍃 -id
 Adjectives via suffix **-ia**  -ية faranchia french -ial -al  
 Adjectives via suffix **-ich** -ig -lig -lich -[[like]] ly-  
 
+
 These forms are perfectly preserved in [[Turk]]ish:  
-Adjectives -[[ty]] күшті küşti -tüü күчтүү kräftig күштүг küştüg -tig -ig -y  
+Adjectives -[[ty]] күшті küşti -tüü күчтүү [kräftig](Kraft) күштүг küştüg -tig -ig -y  
 Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏‎ küčlüg  كۈچلۈك‎ küchlük -ig -y  
 
 
@@ -65,7 +68,7 @@ Adjectives verbs and nomen are often interchangable
 𓋴 𓅱 𓋴 𓐍 𓎸 𓏛 spacious  
 𓋴 𓃀 𓈎 𓂾  splendid  
 [𓌴](𓌴) 𓏛  new (adj. and v.) neuern  
-𓌷 𓂝 𓏜||(adj. and v.) true  
+𓌷 𓂝 𓏜 ||(adj. and v.) true  
 𓍋 𓅓 𓂋 𓅪||(adj.) sick  
 𓍯 𓆓 𓇆||(adj.) fortunate  
 𓊃 𓈙 𓏏 𓍔 𓄿 𓅱 𓏜 secretly  vs 𓊃 𓈙 𓏏 𓍔 𓏜  
@@ -75,3 +78,10 @@ Adjectives verbs and nomen are often interchangable
 Two distinct forms tig/lig might have arisen or been reanalyzed from  
 𓏤 ek (-one)  
 [[de]]-ek (-the-one) and [[al]]-ek (-of-one)  
+
+
+𒍑 uš -US -𐌰𐍃 noun/adjective suffix  
+𒋾 [[ty]] noun/adjective suffix ⇔ tion  
+𓃀 𓂓 𓁑 [[𓏜]] | be pregnant | bir.ka.nun[[𓁑]].te[[𓏜]]
+
+[mai](make) @ Hausa  

@@ -6,8 +6,11 @@ Feminine suffix [𓏏](𓏏)  -t ⋍ **-tha** ⋍ -σα -ss [[𐍉]]⋍[[𓍲]] 
 Verb suffixes [𓏏](𓏏) -tu -[[do]] [[𓂻]] -ir  [[𓉐]]𓏏𓂻  partir (to part)  
 [Prepositions](Prepositions) [𓈖](𓈖) in, an, on, ina𒀸 [𓅓](𓅓) im, mi⋍mit=with, [𓂋](𓂋) r:à, re-, [𓏏](𓏏) to, at …  
 [Comparatives](Comparatives) via suffix [𓂋](𓂋) -r hard —> harder  𐌷𐌰𐍂𐌳𐌹𐌶𐌰 hard.osa [[𓂋]] -𐍉𐌶𐌰 größer  
-[Adjectives](Adjectives) via suffix **-y** ‎ ـِيّ‎ -iyy -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny (-ial) (-ful) (-voll) (-faire) [[𓅫]][[𓅪]][[𓅩]]  
-[Adjectives](Adjectives) via suffix **-ty** [𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
+[[Adjectives]] via suffix **-y** ـِيّ‎ -iyy -[𓇋𓇋](𓇋𓇋) -𓏮 fun => funny -ial -ly -ful -voll -[[faire]] [[𓅫]][[𓅪]][[𓅩]]  
+[[Adjectives]] via suffix **-ty** [𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  **-tive** rime => primi*tive*  
+[[Adjectives]] via suffix **-tig** -[𓍘](𓍘)𓏤 түг tüg tek түү tig tique < Tiegel 𓍘  
+[[Adjectives]] via suffix **-t…** -[[𓏜]] -de -的  pregnant = 𓃀 𓂓 𓁑 [[𓏜]] **-tī** *-tia**
+
 [Verbs](Verbs) conjugation past+passive  [𓅱](𓅱) **-w** [𓈖](𓈖) **-n** : see-saw-seen  
 [Verbs](Verbs) conjugation past+passive  [𓏏](𓏏) **-t** -ed : walk-walked [[𓍿]] cover-covered 𓎛𓃀𓋳𓍿  
 [[Past]] / passive markers -ed -en [𓏏](𓏏) [𓈖](𓈖) 𒁲 𒅔 :  𒋫 𒀜 𒋫 𒁲 𒅔 ta-at-ta-di-in   donated  

@@ -4,7 +4,6 @@
 
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | graph γραφή γράφω gráphō “scratch, carve”  
 
-
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| δecoratre* > decorate decoratus decorare <> dignity <> derechia (right) *déḱos deḱ take
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| ⋍ զարդարել zardarel 𓊃𓎡⋍zc⋍ch⋍𓊃⋍z  
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| 'zcier' : zieren  
@@ -18,6 +17,8 @@
 
 𓈙 𓎡 𓂋 𓇋 𓇋 𓆭 𓀀 | coiffeur | 
 𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur | 
+
+𓌨 𓂋 𓏏 𓂝 𓏛 𓏥 | writing materials | scrit < [[script]] graphit   
 
 𓂧 𓂋 𓊪 𓂡 | make offering | darbieten drop…  
 

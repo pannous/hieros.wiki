@@ -5,23 +5,28 @@
 𓅂 tyw طير‎ (ṭīr) ܛܝܪܐ‎ (ṭayrâ) طَائِر‎ (ṭāʾir) тиртя (tirtya) 鳥 とり tori  [Tier](Tier) = bird >  
 tɕiau चिड़िया (ciṛiyā)  鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu > guirá madár  
 
-
 see [Bard](Ba) / [Musen](Musen) 🎶 [[𒄷]] 🎝  
 
-Obviously [Tier](Tier) (bird) is a [Wanderword](Wanderword)  
+[Tier](Tier) (bird) is a [Wanderword](Wanderword)  
 
 יפור \ צִפּוֹר‎ (he) f (tsipór) tchirper פּוֹרצִ the.birdz  
+
+Note the interchangeability of birds in these words:  
+𓃀 𓂝 𓎛 [[𓅌]] | inundation, flood | बाढ़ bāṛh 
+𓃀 𓂝 𓎛 [[𓅤]] | inundation, flood | बाढ़ bāṛh 
+𓃀 𓂝 𓎛 [[𓅱]] 𓈗 | inundation, flood | <> Bach(Rhein)
+𓃀 𓂝 𓎛 [[𓅭]] 𓏳 | abundance | √poly  <> प्लुति pluti plūdi pali flood
 
 BIRD  
 πετεινόν n (peteinón)  
 برطال‎ (bɘrṭāl)  
 পাখী (pakhī)  
-પનખિદ (pankhid)  
-पंछी (hi) f (pañchī),  
+पखेरू (hi) m (pakherū)  
 पक्षी (hi) m (pakṣī),  
 परन्दा (hi) m (parandā),  
-पखेरू (hi) m (pakherū)  
 பறவை (ta) (paṟavai)  
+પનખિદ (pankhid)  
+पंछी (hi) f (pañchī),  
 پرنده‎ (paranda)  
 парранда (tg) (parranda)  
 папа (papa)  
@@ -55,12 +60,12 @@ G18	|[𓅔](𓅔)	|mm	|Musen
 G2	|[𓅀](𓅀)	|AA	|Arier  
 G21	|[𓅘](𓅘)	|nH	|neck, Neck, Nacken  
 G22	|[𓅙](𓅙)	|Db	|Depp  
-G23	|[𓅚](𓅚)	|rxyt	|Racke/Ralle ƒ  
+G23	|[𓅚](𓅚)	|rxyt	|Racke/Ralle ƒ  <> recruits, Regiment, Rechter
 G25	|[𓅜](𓅜)	|Ax	|Axa: Maxa, [Hier]archie, Achaer  
 G27	|[𓅟](𓅟)	|dSr	|dash[[red]]  
 G28	|[𓅠](𓅠)	|gm	|find  
 G29	|[𓅡](𓅡)	|bA	|Pfau, Puter, power  
-G32	|[𓅤](𓅤)	|baHi	|bHeron  
+G32	|[𓅤](𓅤)	|baHi	|bHeron  [[phoenix]]
 G35	|[𓅧](𓅧)	|aq	|shag  
 G36	|[𓅨](𓅨)	|wr	|very  
 G37	|[𓅪](𓅪)	|nDs|nieds  

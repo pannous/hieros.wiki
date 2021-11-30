@@ -1,5 +1,6 @@
 2 dvał [𓈋](𓈋) dual duo dos 2 多 🌙 dale Tal valley  
 dual [[𓏏]]𓏏 [[Teil]] 𓄜 𓄛 < [[tear]] [[track]] [[drag]]  
+dual vs duan 𓌢 𓈖 𓏌 𓏲 𓀀 𓀀 counterpart contestants companion <> twin [[𓌢]] [[2]] [[dual]] ↔
 
 
 A grammatical form between singular and [plural](Plural),  

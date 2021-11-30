@@ -1,3 +1,8 @@
+𓃀 𓂝 𓃀 𓂝 𓏜 | drink | bebér 
+𓃀 𓂝 𓃀 𓂝 𓀢 | drink | bebér bibo@Lat ++++
+𓃀 𓂝 𓃀 𓂝 𓈗 | drink | boire [[duplication]]
+
+
 𓊃𓅨𓂋𓏊 ажəра  ɑ-ʐərɑ (ver)zehren  
 𓋴𓅨𓂋𓇋𓈗𓀁 | drink | شَرَاب‎ šarāb… 𓋴𓂋𓅓  
 𓋴𓅨𓂋 absorb ش ر ب‎ š-r-b  

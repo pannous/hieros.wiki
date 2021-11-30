@@ -1,12 +1,12 @@
-[𓋴](𓋴) [[𓈙]] [[𓐠]] (late latter S against ambivalence) vs [[𓊃]] Z  
+[𓋴](𓋴) [[𓈙]] [[𓐠]] (late letter S against ambivalence) vs [[𓊃]] Z  
 
 s' [[causative]]  
 
-𐂑 spice = s+beith 𓉔  
+𐂑 spice = s+beith 𓉔  s+bái:白 
 
 S | sign | meaning  
 --|------|---------  
-SA	|	[[𒊓]] | sinews ⇔ Seile?  
+SA	|	[[𒊓]] | sinews ⇔ Seile?  4/8?
 SA2	|	[[𒁲]] | Sa:Stadt  
 SA6	|	[[𒊷]]  
 SA11	|	[[𒋜]] | sa:she,her  
