@@ -1,6 +1,6 @@
 # Main paradoxon of archaeogenetics:  
 
-## After no more than a couple of millenia years, every human is related.  
+## After a couple of millenia, every human is related.  
 
 **Proof**:  
 
