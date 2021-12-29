@@ -1,15 +1,15 @@
 # Main paradoxon of archaeogenetics:  
 
-## After no more than a couple of millenia years, every human is related.  
+## After a couple of millenia, every human is related.  
 
 **Proof**:  
 
 * Every person has two biological parents  
 * All parents had two parents  
 * The average age of mothers at birth was ⋍20-33 years  
-* On everage anchestry goes 3-5 generations per century deep  
+* Each century yields about 3-5 generations  
 * There are 20 centuries since Caesear  
-* Therefore there are ⋍60-80 generations since 0BC  
+* Therefore there are ⋍ 60-80 generations since 0BC  
 * Therefore you have roughly 2 to the 60-80 combinatorial anchestors going back two millenia ⋍ 10^24  
 * The "total number of people who have ever lived" is in the order of 100 billion ⋍ 10^11  
 * Therefore to come to 10^24 combinatorial anchestors, the vast mayority of parents need to appear in several paths  
