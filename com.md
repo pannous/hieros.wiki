@@ -30,6 +30,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 𓋴 𓇬 𓈖 syn/sym symmetry zusammen CON  
 𓋴 𓎛 𓏮 𓅱 𓅯 𓏛 | join, collect, assemble| ⇔ syn sym?  
 𓋴 [[𓎝]] SYN / [[SYM]] ?  
+[[𓍲]] #sni syn <> sys 𓍱 #šs 𓊃
 
 
 [[comme]]  

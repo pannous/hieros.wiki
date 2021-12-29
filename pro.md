@@ -23,3 +23,5 @@ Excessive prefix in myriad similar forms and meanings:
 𓉐 𓂋 𓏏 𓂻 𓂋 𓊤 𓅱 𓏳 𓏥 | invocation offerings | presents à [[cry]]…  
 𓉐 𓂋 𓏏 𓂺 𓈓 | fruit  
 𓉐 𓂋 𓏏 𓂻 𓅓 𓂋 | from ...to | prej protho *promo- παρά pará -অৰ পৰা -or pora ἀπό apó ពី pii? frae 𓅓 𓂋 marh > nach?  
+
+𓄡 [[PRO]]creation
