@@ -11,8 +11,8 @@
 [[𒁲]]𒈠𒃶𒈨𒂗 šilim-ma hé-me-en: (lit. "may you be healthy/prosperous") => Welcome, farewell  
 [[𓋹 𓍑 𓋴]] [[LPH]]  
 
-𓋴 𓎼 𓂋 𓀁 | (causative v. and n.) silence | þegir@Rune <> schweiger 
-𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence <> salam calm (causative)
+𓋴 𓎼 𓂋 𓀁 | (causative v. and n.) silence | þegir@Rune ⇔ schweiger  
+𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence ⇔ salam calm (causative)  
 
 𓎼 𓂋 𓀁 | silence | Grimm > kimya  
 𓎼 𓂋 𓅱 𓀁 𓀀 | the silent man | Grimmer  

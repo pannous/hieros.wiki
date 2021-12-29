@@ -70,8 +70,8 @@ Kraft > قُوَّات‎ quwwāt قُوَّة‎ [quwwa™ ](https://en.wiktion
 → Uzbek: quvvat  
 → Indonesian: kuat  
 
-ⲙⲉⲧϫⲱⲣⲓ ϫⲱⲣⲓ? f. strength, prowess,feat
+ⲙⲉⲧϫⲱⲣⲓ ϫⲱⲣⲓ? f. strength, prowess,feat  
 
-𓐍 𓊪 𓈙 𓄗 𓀜 | strong arm, strength, power | CEPS [[Kraft]]
-𓐍 𓊪 𓈙 | battle-axe | Kerbs > kirvis@Balt kapak +++ chopper чер čer > [[ger]] <> топо́р topór تبر‎ tabar
-𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | "Haxe~AXE" axe<>ursa? <> Krebs ♋? ^^ Cepsus Grapis? 
+𓐍 𓊪 𓈙 𓄗 𓀜 | strong arm, strength, power | CEPS [[Kraft]]  
+𓐍 𓊪 𓈙 | battle-axe | Kerbs > kirvis@Balt kapak +++ chopper чер čer > [[ger]] ⇔ топо́р topór تبر‎ tabar  
+𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | "Haxe⋍AXE" axe⇔ursa? ⇔ Krebs ♋? ^^ Cepsus Grapis?  

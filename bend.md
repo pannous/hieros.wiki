@@ -24,4 +24,4 @@
 𓎡 𓊃 𓀓 | bend down, bow down, be prostrate | ⇔ kreis?  
 𓎡 𓊃 𓀓 𓂢 | bend down, bow down, be prostrate |  
 
-𓈎 𓈖 𓃀 𓏏 𓊋 | corner | corn-bend®
+𓈎 𓈖 𓃀 𓏏 𓊋 | corner | corn-bend®  

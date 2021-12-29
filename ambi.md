@@ -59,4 +59,4 @@ bein⇔jaMB
 
 𓂧 𓎼 𓅓 𓏪 𓀀 𓁐 | be speechless | dugmbi 𓏪 dymber 𐌳𐌿𐌼𐌱𐍃 dumbs  
 
-𓋴 𓍿 𓈖 𓌰 𓅓 𓂽 | confusion | scyn(fusion) <> [[ambi]] 𓌰 𓅓 𓂽 
+𓋴 𓍿 𓈖 𓌰 𓅓 𓂽 | confusion | scyn(fusion) ⇔ [[ambi]] 𓌰 𓅓 𓂽  

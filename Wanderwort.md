@@ -76,8 +76,8 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 
 𒋻 TAR track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh सड़क  *dorga доро́га doróha 道路 どうろ dōro 도로 doro [[road]] reversed  
 
-𓂧 𓃀 𓏏 𓆱 | casket | depot ⲧⲁⲓⲃⲉ taibe demotic #tbyt #dbt #tbt
-𓂧 𓃀 𓏏 𓆱 | casket | ܝܒܘܬܐ‎ tēḇūṯā Ge'ez ታቦት tabot תיבה‎ تَابُوه‎ թափուտ тобут ताबूत tābūt
+𓂧 𓃀 𓏏 𓆱 | casket | depot ⲧⲁⲓⲃⲉ taibe demotic #tbyt #dbt #tbt  
+𓂧 𓃀 𓏏 𓆱 | casket | ܝܒܘܬܐ‎ tēḇūṯā Ge'ez ታቦት tabot תיבה‎ تَابُوه‎ թափուտ тобут ताबूत tābūt  
 
 Excessive continuum:  
 𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا‎ dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר‎ agúr  

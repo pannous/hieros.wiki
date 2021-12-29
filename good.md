@@ -1,80 +1,80 @@
-# good < grand / great < akkurat 
+# good < grand / great < akkurat  
 
-𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 accurate, accordingly 
+𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 accurate, accordingly  
 
-𓐍 𓈖 𓏛 𓄤 | good | grand <> great 𓐍 𓅜 𓏏 𓏥 
-𓐍 𓈖 𓏛 𓄤 | good | [[con]][[fair]] 𓄤 𓆑 𓂋
+𓐍 𓈖 𓏛 𓄤 | good | grand ⇔ great 𓐍 𓅜 𓏏 𓏥  
+𓐍 𓈖 𓏛 𓄤 | good | [[con]][[fair]] 𓄤 𓆑 𓂋  
 
-𓐍 𓅜 𓏏 𓏥 | what is good, profitable, useful | great  > GUT agade ⲁⲅⲁⲑⲟⲥ agathos अच्छा acchā (m)ächtig [[Macht]]
-𓐍 𓏏 | all well and good | GUT < GREAT < akkurat ++
-𓐍 𓏏 𓆑 | with,according,… | κᾰτᾰ́  (against, towards, into … ) ~court <> gratia… ?
+𓐍 𓅜 𓏏 𓏥 | what is good, profitable, useful | great  > GUT agade ⲁⲅⲁⲑⲟⲥ agathos अच्छा acchā (m)ächtig [[Macht]]  
+𓐍 𓏏 | all well and good | GUT < GREAT < akkurat ++  
+𓐍 𓏏 𓆑 | with,according,… | κᾰτᾰ́  (against, towards, into … ) ⋍court ⇔ gratia… ?  
 
-𓄤 𓂋 𓏏 | good things | 
+𓄤 𓂋 𓏏 | good things |  
 
-𓐩 𓏌 𓀁 𓁷 𓏤 | greet | 
-𓐩 𓏌 𓀁 𓐍 𓂋 𓏏 𓏛 𓏥 | greeting ! |  𓐩 𓏌 𓀁 greatings! 𓐍 𓂋 𓏏 𓏛 𓏥 spelled out +++
-𓐩 𓏌 𓂝 | guard, make good| 
-
-
-𓁹 𓃀 𓇋 𓈞 𓄑 𓏛 𓏥 | set a good example | > besser best = good@Persian
-
-𓃀 𓇋 𓈞 𓄑 𓀁 | good deed | bienice BONITO VS BANE 𓃀 𓇋 𓈖𓅪
-𓃀 𓈖 𓇋 𓏏 𓇜 𓏛 | sweetness | bhine ⇔ bien / fine!
-𓃀 𓈖 𓂋 | sweet, pleasant | bener / beiner / biener / GOOD
-𓃀 𓇜 𓈖 | sweet, pleasant | bien / bon / bene +++
-
-𓃀 𓅱 𓄤 𓆑 𓂋 beauty 
-𓃀 𓄤 | good | bonito bona bunã bun bom
-𓃀 𓄤 | good | باهي‎ bāhi
-𓃀 𓄤 | good | բարի bari добъ́р dobǎ́r до́бры dóbry <> top 𓏏 𓀜 !
-𓃀 𓄤 | good | ভাল bhal
-𓃀 𓄤 | good | µbah <> 𓌴 𓐙 𓂝 #mꜣꜥ (good)
-
-𓊹 𓄤 | the good god | 𓊹 𓄤
+𓐩 𓏌 𓀁 𓁷 𓏤 | greet |  
+𓐩 𓏌 𓀁 𓐍 𓂋 𓏏 𓏛 𓏥 | greeting ! |  𓐩 𓏌 𓀁 greatings! 𓐍 𓂋 𓏏 𓏛 𓏥 spelled out +++  
+𓐩 𓏌 𓂝 | guard, make good|  
 
 
-𓄤 𓏤 | beauty, good, kindness, goodness, happiness, good fortune | 
+𓁹 𓃀 𓇋 𓈞 𓄑 𓏛 𓏥 | set a good example | > besser best = good@Persian  
 
-𓄤 𓆑 𓂋 | good, fair | 𓄤 guts > αγαθός agathós good 
+𓃀 𓇋 𓈞 𓄑 𓀁 | good deed | bienice BONITO VS BANE 𓃀 𓇋 𓈖𓅪  
+𓃀 𓈖 𓇋 𓏏 𓇜 𓏛 | sweetness | bhine ⇔ bien / fine!  
+𓃀 𓈖 𓂋 | sweet, pleasant | bener / beiner / biener / GOOD  
+𓃀 𓇜 𓈖 | sweet, pleasant | bien / bon / bene +++  
 
-𓄤 𓆑 𓂋 𓏏 𓏛 𓏥 | good things, good, what is good, kindness | Güter!
+𓃀 𓅱 𓄤 𓆑 𓂋 beauty  
+𓃀 𓄤 | good | bonito bona bunã bun bom  
+𓃀 𓄤 | good | باهي‎ bāhi  
+𓃀 𓄤 | good | բարի bari добъ́р dobǎ́r до́бры dóbry ⇔ top 𓏏 𓀜 !  
+𓃀 𓄤 | good | ভাল bhal  
+𓃀 𓄤 | good | µbah ⇔ 𓌴 𓐙 𓂝 #mꜣꜥ (good)  
 
-𓄤 𓆑 𓂋 𓈖 | it is well with | guten / good an
+𓊹 𓄤 | the good god | 𓊹 𓄤  
 
-𓃶 𓀀 | noble, dignitary | αἰγάδ a'goat agade GOOD 
 
-𓐍 𓅱 𓂧 𓊋 𓏛 | rich, wealthy | kaya(de)
+𓄤 𓏤 | beauty, good, kindness, goodness, happiness, good fortune |  
+
+𓄤 𓆑 𓂋 | good, fair | 𓄤 guts > αγαθός agathós good  
+
+𓄤 𓆑 𓂋 𓏏 𓏛 𓏥 | good things, good, what is good, kindness | Güter!  
+
+𓄤 𓆑 𓂋 𓈖 | it is well with | guten / good an  
+
+𓃶 𓀀 | noble, dignitary | αἰγάδ a'goat agade GOOD  
+
+𓐍 𓅱 𓂧 𓊋 𓏛 | rich, wealthy | kaya(de)  
 𓐍 𓅱 𓂧 𓊋 𓏛 | rich, wealthy | giàu.de gudt good gut quartiert gut betucht  
-𓐍 𓅱 𓂧 𓊋 𓏛 | rich, wealthy | 𐌲𐌰𐌱𐌹𐌲𐍃 (gabigs)
+𓐍 𓅱 𓂧 𓊋 𓏛 | rich, wealthy | 𐌲𐌰𐌱𐌹𐌲𐍃 (gabigs)  
 
-𓏏 𓀜 | what is good, profitable, useful | TOP! טוֹב‎ tob tov <> खूब khūb ख़ूब (xūb)
-<?>
-𓎛 𓊵 𓏏 𓊪 | peace, contentment, good pleasure | 
+𓏏 𓀜 | what is good, profitable, useful | TOP! טוֹב‎ tob tov ⇔ खूब khūb ख़ूब (xūb)  
+<?>  
+𓎛 𓊵 𓏏 𓊪 | peace, contentment, good pleasure |  
 
-𓐍 𓈖 𓏛 𓄤 | good |
-<?>
-𓎛 𓆰 𓈖 𓏌 𓅱 𓏛 𓏥 | (pl.) goods, chattels, possessions | 
+𓐍 𓈖 𓏛 𓄤 | good |  
+<?>  
+𓎛 𓆰 𓈖 𓏌 𓅱 𓏛 𓏥 | (pl.) goods, chattels, possessions |  
 
 
-𓎔 𓏛 𓄤 𓆑 𓂋 | render good account |  ?
+𓎔 𓏛 𓄤 𓆑 𓂋 | render good account |  ?  
 
-𓉲 𓇋 𓇋 𓀀 | man of good counsel |
+𓉲 𓇋 𓇋 𓀀 | man of good counsel |  
 
-𓈖 𓆓 𓋴 𓅪 𓀀 | commoner, citizen, good fellow (in half contemptuous address) | 
+𓈖 𓆓 𓋴 𓅪 𓀀 | commoner, citizen, good fellow (in half contemptuous address) |  
 
-𓁹 𓏠 𓈖 𓐍 𓏏 𓍊 𓏥 𓏛 | do good |
+𓁹 𓏠 𓈖 𓐍 𓏏 𓍊 𓏥 𓏛 | do good |  
 
-𓁹 𓀀 | doer (of good) | 
+𓁹 𓀀 | doer (of good) |  
 
-𓁷 𓏤 𓋴 𓍑 𓄿 𓋴 𓏝 𓏥 | being in good state | 
-𓁷 𓏤 𓋴 𓍑 𓋴 𓏝 | being in good state | 
+𓁷 𓏤 𓋴 𓍑 𓄿 𓋴 𓏝 𓏥 | being in good state |  
+𓁷 𓏤 𓋴 𓍑 𓋴 𓏝 | being in good state |  
 
-𓁶 𓏤 𓄤 | a good beginning | 
+𓁶 𓏤 𓄤 | a good beginning |  
 
-𓇋 𓈎 𓂋 𓏛 | wealth, virtue, excellence | aquired accuired akur'ter <> accurate
+𓇋 𓈎 𓂋 𓏛 | wealth, virtue, excellence | aquired accuired akur'ter ⇔ accurate  
 
-𓂸 𓏏 𓌙 𓌙 𓏜 | straight, precise | straight stratum / ⇔    accurate / 
+𓂸 𓏏 𓌙 𓌙 𓏜 | straight, precise | straight stratum / ⇔    accurate /  
 
-𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 | precise, accurate, go straight forward, progress | 
+𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 | precise, accurate, go straight forward, progress |  
 
-𓂝 𓈎 𓂭 𓂭 𓏜 | (adj.) precise, accurate | 
+𓂝 𓈎 𓂭 𓂭 𓏜 | (adj.) precise, accurate |  

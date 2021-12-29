@@ -29,8 +29,8 @@ See [𓈗](𓈗) for egyptian variants
 𓄞 𓂧 𓄛 fata = (water-)skin @ Hausa  
 𓄞 𓂧 𓐏 fat  
 
-𓈎 𓃀 𓎛 𓅱 𓏁 𓈗 | cold water | < 🏔 [qur](kur) bvather <> 
-𓈎 𓃀 𓏲 𓏁 𓈗 𓊡 𓏪 | cool breeze | qur breeze (𓈎 Qur full reading!) 
+𓈎 𓃀 𓎛 𓅱 𓏁 𓈗 | cold water | < 🏔 [qur](kur) bvather ⇔  
+𓈎 𓃀 𓏲 𓏁 𓈗 𓊡 𓏪 | cool breeze | qur breeze (𓈎 Qur full reading!)  
 
 
 [h₂ep-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82ep-) < [[𓈖]] 𓊪 𓅯 𓈗 (wet) > naß  

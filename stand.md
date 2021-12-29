@@ -6,7 +6,7 @@
 𓊣 𓅱 𓀭||stand-by  
 𓊢 𓏤 𓊌 stela  
 [[𓀾]] statut [[title]]  
-[[𓊨]] stāre = stand <> stare star 𓇼 starr
+[[𓊨]] stāre = stand ⇔ stare star 𓇼 starr  
 [[𓊨]]  oSiT(stair) 𓊨𓏏𓉐 #ś.t Stätte sadd سد:barrier=>Sudd@sudan vs खड़ा khaṛā stand  ⇔  𓏏𓍃 sTm  
 𓊨 𓏏 𓁐 Isis Ister Esther  
 [[𓊩]] sDURA tUr/tyr/taur-horse-seat 𓊩𓁹Horseye=Osiris𓂀;) thorseat⇔Troy  

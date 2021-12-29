@@ -4,7 +4,7 @@
 [[𓆖]] stur < [s](causative)'[[dure]] धीर dhīra  
 [[𓊢]] Stamm [[stand]] then dann  
 [[𓊨]] [[stand]] гӏант ɣənt still stell stasis [[sit]] [[𓃩]][[𓃫]][[𓐣]]𓀭 [[seth]] [[set]] steh stuck gestaag  
-[[𓊨]] stāre = stand <> stare star 𓇼 starr
+[[𓊨]] stāre = stand ⇔ stare star 𓇼 starr  
 [[𓊍]] [[stair]] (chair) [[step]] stapel stack stow store aside  
 [[𓊃]] ⋍ zu 之在住隹 [shut](stand) steingja stänga √Stange  *stegʰ sting stiff  
 [[𓅹]] 𐍃𐌹𐍄𐌻𐍃 sead@Irish settle Sitz sitas stilt  (with S [[𓈙]])  
@@ -34,9 +34,9 @@ hinstell նստել n[stel](stell) 𐎐[[𐎌]]𐎀 nšᵗả ასწევს
 
 𓈙𓏏𓍃𓅓𓅯𓀁 | hostility | h[[ה]]stilitum > hostility ⇔ aufStand  
 
-𓋴 𓇋 𓆛 𓈖 𓂧 𓅪 | make miserable | schinden DE +++
-𓋴 𓇋 𓆛 𓈖 𓂢 𓂻 | wait (for) | stand <> stenna استنى‎ GE/AR!! 等dang δanɠ 站zhàn ចាំ  +++ 
-𓋴 𓇋 𓆛 𓈖 𓂻 | wait (for) | schinden (Zeit) DE ++ / ⇔
+𓋴 𓇋 𓆛 𓈖 𓂧 𓅪 | make miserable | schinden DE +++  
+𓋴 𓇋 𓆛 𓈖 𓂢 𓂻 | wait (for) | stand ⇔ stenna استنى‎ GE/AR!! 等dang δanɠ 站zhàn ចាំ  +++  
+𓋴 𓇋 𓆛 𓈖 𓂻 | wait (for) | schinden (Zeit) DE ++ / ⇔  
 
-𓋴 𓈎 𓌇 set up …   ( 𓈎 TAR ⋍ QAR 𓏘 )
-𓋴 𓍊 𓏛 set in order, settle (endowment), confirm
+𓋴 𓈎 𓌇 set up …   ( 𓈎 TAR ⋍ QAR 𓏘 )  
+𓋴 𓍊 𓏛 set in order, settle (endowment), confirm  

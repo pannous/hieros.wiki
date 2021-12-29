@@ -2,10 +2,10 @@
 
 𓆭 ⋍ 𓏏 [[tree]] in  
 𓇋 𓈙 𓂧 𓆭 =  
-𓇋 𓈙 𓂧 𓏏
+𓇋 𓈙 𓂧 𓏏  
 
-𓍿 𓂋 𓏏 𓆭 willow : ṯreet / treec / 𒋫𒀀𒊒 tāru™ víðir Weide®
-𓍿 𓂋 𓏏 𓆭 | willow | treec >  ტირიფი ṭiripi trogalleiro тал tal  <<
+𓍿 𓂋 𓏏 𓆭 willow : ṯreet / treec / 𒋫𒀀𒊒 tāru™ víðir Weide®  
+𓍿 𓂋 𓏏 𓆭 | willow | treec >  ტირიფი ṭiripi trogalleiro тал tal  <<  
 
 [[𒄑]][[𒂞]] GIŠ geed EREN ⋍  
 𓆭 abre arbra  

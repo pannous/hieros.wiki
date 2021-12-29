@@ -7,7 +7,7 @@ yà 亚 业 yè
 
 य [[y]] < ğ < g  
 
-𓇌 y < ʒ  in yori jɔri ʒəri žəri ǯur d͡ʒur (two 2 二 ji/èr ) 
+𓇌 y < ʒ  in yori jɔri ʒəri žəri ǯur d͡ʒur (two 2 二 ji/èr )  
 
 y < 𐎊 < 𓐍 𓎛  
 
@@ -17,7 +17,7 @@ y ⋍ λ (ii⋍ll in Lloret, [[child]] )
 𐰱	IC *YPC Ypsilon psi  
 ь ybsilent  
 
-𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence
+𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence  
 
 
 𓐍 𓇋 𓇋 𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child  𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד‎  

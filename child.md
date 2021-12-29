@@ -4,7 +4,7 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 𓐍 𓇋 𓇋 𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child  𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד‎  
 𓐍 𓇋 𓇋 𓀔 a child agrud  ahyuy arrac, aḥzaw   aħənžia, řƀəẓẓ lɛil, arba, iširri afrux  
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī زارۆک‎ zarok zurryet! scird ѥti [[kid]]  
-𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 kreatura kriatura@Ladino 
+𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 kreatura kriatura@Ladino  
 𓅭 𓇳 Sarah [[𓇳]] > 𓅭𓇳 ϣⲉⲣⲓ šeri ϣⲉⲉⲣⲉ šeere soeure chérie  
 𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏 (daughter)  
 [𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child ⇔ Marien 𓆣  
@@ -60,6 +60,6 @@ khered ⇔ 𓎼 𓂋 𓀁  خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ
 𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ‎ kheresh کھڕ‎ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  
 𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ kerr (ku), guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd  
 
-𓐍𓇋𓇋𓀔 gyerek chired ⇔ [[care]] chérie @crib   
+𓐍𓇋𓇋𓀔 gyerek chired ⇔ [[care]] chérie @crib  
 
 [Genesis](Genesis) [𓅬](𓅬)[𓅭](𓅭)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)𓄠𓋤[Moses](Moses)  

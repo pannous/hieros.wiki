@@ -6,7 +6,7 @@
 𓈎 [[𓌚]] 𓏜      kümmern, carry out, create  
 𓈎 𓂋 𓇋 𓂾 𓂻  draw near, attend  carry?  
 
-𓋴 𓍬 𓍿 𓄿 𓂻 | drag | גָּרַר‎ garár جَرَّ‎ jarra <> carry
+𓋴 𓍬 𓍿 𓄿 𓂻 | drag | גָּרַר‎ garár جَرَّ‎ jarra ⇔ carry  
 
 
 Bellum gerere ― to wage war  

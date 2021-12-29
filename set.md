@@ -1,6 +1,6 @@
 # set  
 
-⇨ sit steh ST 
+⇨ sit steh ST  
 
 𓋴 𓈎 𓌇 set up …  
-𓋴 𓍊 𓏛 set in order, settle (endowment), confirm
+𓋴 𓍊 𓏛 set in order, settle (endowment), confirm  

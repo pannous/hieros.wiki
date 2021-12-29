@@ -1,6 +1,6 @@
 [𓊵](𓊵)  
 
-𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence <> salam calm
+𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence ⇔ salam calm  
 
 
 [[War]] and peace  

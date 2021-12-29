@@ -29,7 +29,7 @@ word | meaning | preserved variants
 𓅓𓏱𓏏|death, mortal…|  مهرگ … מות‎ māweṯ م[[و]]ت‎ mawt  الموت մահ  
 [[𓐍]] 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪 | (pl.) strange, queer | qəribə غَرِيب‎ ḡarīb -𐌱𐌰  
 [[𓐍]] [[𓏏]] [[𓊮]] | fire | ቃጥሎ ḳaṭlo => qâdach קדח … [[𓊮]]  
-𓐍 𓏏 𓅓 𓋩 𓂡 | seal | חותם‎ khotam  خَتْم‎ ḵatm Ketten <> 𓋴 𓍑 𓏏 𓅱 𓋩 signet
+𓐍 𓏏 𓅓 𓋩 𓂡 | seal | חותם‎ khotam  خَتْم‎ ḵatm Ketten ⇔ 𓋴 𓍑 𓏏 𓅱 𓋩 signet  
 𓐝 𓂝 𓎼 𓄿 𓄝 | skirmisher | Mnauisha مناوشة (?)  
 𓋴 𓐍 𓈖 𓏮 𓅯 | © alight, rest, dwell | سْكن‎ skən שכן سَكَنَ‎ sakana, “to reside, inhabit” ⇔ నివసించు nivasiñcu  
 𓐣 𓅱 𓂝 𓏏 𓏯 | shell (to hold ink ?) | davat@Hindi,Persi,Arab  

@@ -1,6 +1,6 @@
 SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖𓂝 and :  
 
-[[𓄥]] soma 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 unite, join   
+[[𓄥]] soma 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 unite, join  
 [𓊃](𓊃) zam cym sym سَوِيًّا‎ sawiyyan [[𓊃]] zusammen (iconic sys-symmetry and duplication)  
 [[𓋭]] 𓊃 𓏲 𓂡  join, unite  
 [𓋉](𓋉) cym Khmn Khem=Min [[com]] con  
@@ -28,8 +28,8 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓍱]]  
 𓄥 𓄿 𓏛 𓇾 | unite  
 𓋴 𓇬 𓈖 syn/sym symmetry zusammen CON  
-𓋴 𓎛 𓏮 𓅱 𓅯 𓏛 | join, collect, assemble| <> syn sym?
-𓋴 [[𓎝]] SYN / [[SYM]] ?
+𓋴 𓎛 𓏮 𓅱 𓅯 𓏛 | join, collect, assemble| ⇔ syn sym?  
+𓋴 [[𓎝]] SYN / [[SYM]] ?  
 
 
 [[comme]]  
@@ -124,7 +124,7 @@ syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundra
 𓋴 Strick   𓎛 𓆰 𓈖 𓋴 𓅪 constricted  
 
 𓋴 𓎝 𓎡 𓇋 𓇋 𓅪 | destroy | sunaikinti > zničit  
-𓋴 𓎝 𓏏 𓍃 𓅓 𓅪 | destroy | 𐎕𐎎𐎚 ṣmt smite  𓋴 𓏇 𓇋 𓊤 𓀜 / 𓋴 𓌳 𓄿 𓌪 𓅓 𓌪 𓂝   < 𒋗𒅆𒌨 
+𓋴 𓎝 𓏏 𓍃 𓅓 𓅪 | destroy | 𐎕𐎎𐎚 ṣmt smite  𓋴 𓏇 𓇋 𓊤 𓀜 / 𓋴 𓌳 𓄿 𓌪 𓅓 𓌪 𓂝   < 𒋗𒅆𒌨  
 𓋴 𓌳 𓄿 𓌪 𓅓 𓌪 𓂝 | kill, destroy | 𐎕𐎎𐎚 ṣmt smite , smack  
 
 𓎡 𓊃 𓎡 𓊃 𓀤 | dance | czczm [[duplication]] zusammen dancing [[con]]  

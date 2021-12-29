@@ -2,8 +2,8 @@ Spreu sperma serum սերմ  sɛɾm [sārm](https://en.wiktionary.org/wiki/s%C4%
 Sart זרע Saát [[𓇡]] Saat seed < śäktālye  
 𒆰 KUL ⇔ [[𓇡]] corn [[3]] 𓂋 [[shekel]] 𓎡  
 
-𓋴 𓍿 | strew, scatter | scatter, streu:
-𓋴 𓍿 𓅱 | sower | √seed Saat (Sämann,Streuer>Säher) zaeræ الزّارع 
+𓋴 𓍿 | strew, scatter | scatter, streu:  
+𓋴 𓍿 𓅱 | sower | √seed Saat (Sämann,Streuer>Säher) zaeræ الزّارع  
 
 𓋴 𓇟 𓂋 𓂧 𓌗 | growth > rise  
 𓋴 𓇟 𓂋 𓂧 𓌗 | Sart > [[Saat]]  

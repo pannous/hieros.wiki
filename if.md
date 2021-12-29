@@ -1,6 +1,6 @@
 𓇋𓂋 ifr 𓆃 @ Berber  
 
-𓂋𓇋 sei… sī si (𓂋=os late wrong reading)
+𓂋𓇋 sei… sī si (𓂋=os late wrong reading)  
 
 [𓇋](𓇋)[𓂋](𓂋) [[conditional]] if ⲓⲥϫⲉ , ⲓⲥϫⲉⲕ, ⲉϣⲱⲡ, ⲉⲓϫⲉ either  
 

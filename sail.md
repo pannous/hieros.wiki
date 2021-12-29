@@ -1,14 +1,14 @@
-# sail  [[𓊝]] [[𓊡]]
+# sail  [[𓊝]] [[𓊡]]  
 
 One of the biggest [[inventions]] of urbanization!  
 
 𓐢 𓐢 𓐢 𓀀 𓀀 𓀀 | sailors |  
-𓐢 𓂋 𓅱 𓀀 𓏥 | sailors, workmen | <> prow flotar *plew- πλέω float / sail <> 𓂋 𓅱 row?
+𓐢 𓂋 𓅱 𓀀 𓏥 | sailors, workmen | ⇔ prow flotar *plew- πλέω float / sail ⇔ 𓂋 𓅱 row?  
 
 
-𓄂 𓏏 𓏤 | forepart (of animal), prow | քիթ kʿitʿ <> paw
+𓄂 𓏏 𓏤 | forepart (of animal), prow | քիթ kʿitʿ ⇔ paw  
 
-𓂝 𓊪 𓂋 [[𓐢]] 𓏜 | provide |
+𓂝 𓊪 𓂋 [[𓐢]] 𓏜 | provide |  
 
 
 𓏅 𓈖 𓏏 𓊝 | sail upstream, travel southward |  
@@ -26,4 +26,4 @@ One of the biggest [[inventions]] of urbanization!
 
 𓐍 𓆑 𓐍 𓆑 𓏯 𓈗 | flood | c̣q̇al Quell? > Schwall > सैल sail 𓆑  сел sel > су sw  
 
-𓍿 𓂋 𓏏 𓆭 | willow | carts > saltse sarga saltsi (𓋴𓆭) > salce salgueru > sail (willow)
+𓍿 𓂋 𓏏 𓆭 | willow | carts > saltse sarga saltsi (𓋴𓆭) > salce salgueru > sail (willow)  

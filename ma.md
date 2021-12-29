@@ -5,10 +5,10 @@ ma.[[ge]] [[make]] 𓅓[[𓁹]]
 
 mai- Hausa adjective prefix:  mai dauɗa = dirty  
 ma- Austronesian adjective prefix:  malakí  = long / mega, maiklî = klein  
-ma- Arabic noun prefix =>
-ma- Turk noun prefix
+ma- Arabic noun prefix =>  
+ma- Turk noun prefix  
 
-<!-- todo: better example L:) -->
+<!-- todo: better example L:) -->  
 𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة‎ কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  
 
 

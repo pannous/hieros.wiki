@@ -1,27 +1,27 @@
 𓍬 wound 𓏲 𓍢 wirbel vɛɾkʰ wirk werk wrack  
 
-Wind strong Romance / Germanic root
+Wind strong Romance / Germanic root  
 
-𓊡[[𓏲]] ventᵘˢ [[wind]] < પવન pavan पवन pavana [[PAN]](gale) @ [[PUNT]] bend
-𓊡[[𓏲]] wind фын fɨn пӣӈӈк pīŋŋk@Sami! pangai 风 feng > 风 hŭng hangin angin
-𓊡[[𓏲]] ventᵘˢ [[wind]] < PAN(gale) @ [[PUNT]] > বতাহ botah во̄т vōt feth@Irish wiater <> water <?> warri  
-𓊡[[𓏲]] vent > گوات‎ gwát gáeth gaoth@Irish gust
-𓊡[[𓏲]] vent > andu' эдын ədin ⴰⴹⵓ aḍu 
+𓊡[[𓏲]] ventᵘˢ [[wind]] < પવન pavan पवन pavana [[PAN]](gale) @ [[PUNT]] bend  
+𓊡[[𓏲]] wind фын fɨn пӣӈӈк pīŋŋk@Sami! pangai 风 feng > 风 hŭng hangin angin  
+𓊡[[𓏲]] ventᵘˢ [[wind]] < PAN(gale) @ [[PUNT]] > বতাহ botah во̄т vōt feth@Irish wiater ⇔ water <?> warri  
+𓊡[[𓏲]] vent > گوات‎ gwát gáeth gaoth@Irish gust  
+𓊡[[𓏲]] vent > andu' эдын ədin ⴰⴹⵓ aḍu  
 
-other root:
-𓊡[[𓏲]] हवा havā هوا‎ hawa < पवन pavana ?
-𓊡[[𓏲]] हवा havā هوا‎ hawa < thawa #ṯꜣw ? тӧв töv@Uralic
-𓊡[[𓏲]] वारा vārā warri > aire erë [[air]] رِيح‎ rīḥ رياح‎ riyāḥ  レラ rera רוּחַ‎ rúakh <> Rauch
+other root:  
+𓊡[[𓏲]] हवा havā هوا‎ hawa < पवन pavana ?  
+𓊡[[𓏲]] हवा havā هوا‎ hawa < thawa #ṯꜣw ? тӧв töv@Uralic  
+𓊡[[𓏲]] वारा vārā warri > aire erë [[air]] رِيح‎ rīḥ رياح‎ riyāḥ  レラ rera רוּחַ‎ rúakh ⇔ Rauch  
 
 𓈎𓂋𓂋𓊡 ქარი kʰɑri > കാറ്റ് kāṟṟŭ kari ჰაერი hɑɛri aire [[air]]  
-𓈎𓂋𓂋𓊡 ქარი kʰɑri कोहरा kohrād coort@LAT گوات‎ gwát gáeth кытэг Gewitter <> 風 かぜ kaze ?
-𓈎𓂋𓂋𓊡 ქარი kʰɑri > കാറ്റ് kāṟṟŭ kari > గాలి gāli gale kial ខ្យល់ khyɑl > чил çil > жел jel
+𓈎𓂋𓂋𓊡 ქარი kʰɑri कोहरा kohrād coort@LAT گوات‎ gwát gáeth кытэг Gewitter ⇔ 風 かぜ kaze ?  
+𓈎𓂋𓂋𓊡 ქარი kʰɑri > കാറ്റ് kāṟṟŭ kari > గాలి gāli gale kial ខ្យល់ khyɑl > чил çil > жел jel  
 
-Other words for wind:
-𓊡[[𓏲]] ventura > #ṯꜣw √[[turn]] tuul Karelian: tuuli
-քամի (hy) (kʿami)
-мух muχ mahli @ [[mar]]e
-ἄνεμος m (ánemos)
+Other words for wind:  
+𓊡[[𓏲]] ventura > #ṯꜣw √[[turn]] tuul Karelian: tuuli  
+քամի (hy) (kʿami)  
+мух muχ mahli @ [[mar]]e  
+ἄνεμος m (ánemos)  
 
 
 𓊡[[𓅱]] [[𒅎]] IM  
