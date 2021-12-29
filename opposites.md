@@ -2,20 +2,29 @@
 
 opposites are often related, because in all other semantic dimensions they are identical, as can often be seen in the synthesis.  
 
+opposites are often related, because the 'sign' is irrelevant in questions:
+how cold is it? = how warm(caldus) is it?
+
 Examples:  
 𓂜𓈖 ein إِنْ ʾin  vs إِنْ 𓃹 ∃  
 [[guest]] : host  
 balt : black  
+caldus(warm) : cold
 vostok : west  
 drag : trag : tura (push) tear  
 day [[𒌓]] : iḍ (night)  
 zzifi f day vs zzifi m night vs  
 [[ante]] :[[anti]]  
 deed : misdeed 𓊃 𓊪 𓊗 (?)  
+pull : pellere, pulsāre > push
 𓂭 𓂝 wrong, cursed  : 𓂝 𓈎 𓄿 𓂭 𓂭 accurate, correct !  
 [[𓃡]] growl / 𓐍𓂋[[𓊤]] [[cry]] ⇔ [[𓎼]]𓂋𓀁 Gris=Gram  
-bien/bono : bane(ruin,curse)  
-𓃀 𓇋 𓈞 𓄑 𓀁 | good deed : 𓃀 𓇋 𓈖 𓅪 | evil  
+
+bien/bono/bonito : bane(ruin,curse)  
+𓃀 𓈖 𓇋 𓏏 𓇜 𓏛 sweet : 𓃀 𓇋 𓈖 𓅪 •foul
+𓃀 𓇋 𓈞 𓄑 𓀁 good deed : 𓃀 𓇋 𓈖 𓅪 evil  
+𓃀 𓅱 𓄤 𓆑 𓂋 beauty / goodness : 𓃀 𓇋 𓈖 𓅪 evil  
+
 𓂧 𓏇 𓇋 𓂛 𓀜 cleave | 𓂧 𓏇 𓇋 𓀜 joined    schnitt vs symit?  
 
 𓃀 𓅱 | detest | ⇔ bad VERSUS  

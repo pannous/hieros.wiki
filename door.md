@@ -1,6 +1,8 @@
 [𓉿](𓉿)  
 [[𓉐]]  
 [[𓉻]]  
+[[𓈎]] 𓄿 𓂋 𓏏 | door-bolt | √Tür!arret 𓈎 TAR ⋍ QAR 𓏘
+
 
 Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)  
 

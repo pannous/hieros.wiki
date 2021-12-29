@@ -25,10 +25,11 @@ word | meaning | preserved variants
 𓈎 𓂝 𓎛 𓂢 | elbow, arm, shoulder | ⇔ الكتف al kahteph  ?  
 [[𓈖]] 𓌰 [[𓅓]] 𓂝 𓁀 | go to sleep | نام‎ nām ⇔ [[night]]  
 [[𓈖]] [[𓍇]] [[𓏌]] 𓁹 | see, look | nadzar نَظَرَ‎ naẓara …  
-𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vulva,  | sparte ⇔ shphat الشفة AR ⇔ Scheide [[𓄞]]𓂧𓊌  
+𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vulva,  | shphat الشفة AR ⇔ sparte Spalt Scheide [[𓄞]]𓂧𓊌  
 𓅓𓏱𓏏|death, mortal…|  مهرگ … מות‎ māweṯ م[[و]]ت‎ mawt  الموت մահ  
 [[𓐍]] 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪 | (pl.) strange, queer | qəribə غَرِيب‎ ḡarīb -𐌱𐌰  
 [[𓐍]] [[𓏏]] [[𓊮]] | fire | ቃጥሎ ḳaṭlo => qâdach קדח … [[𓊮]]  
+𓐍 𓏏 𓅓 𓋩 𓂡 | seal | חותם‎ khotam  خَتْم‎ ḵatm Ketten <> 𓋴 𓍑 𓏏 𓅱 𓋩 signet
 𓐝 𓂝 𓎼 𓄿 𓄝 | skirmisher | Mnauisha مناوشة (?)  
 𓋴 𓐍 𓈖 𓏮 𓅯 | © alight, rest, dwell | سْكن‎ skən שכן سَكَنَ‎ sakana, “to reside, inhabit” ⇔ నివసించు nivasiñcu  
 𓐣 𓅱 𓂝 𓏏 𓏯 | shell (to hold ink ?) | davat@Hindi,Persi,Arab  

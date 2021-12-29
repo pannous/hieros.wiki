@@ -6,7 +6,10 @@
 երկաթ   jɛɾkit [[erz]] iron  ɑiχɑ ɑiχɑn Eisen რკინა ᴱrkˀinɑ Erz эчиг  
 
 
-𓈎𓂋𓂋𓊡 ქარი kʰɑri > ჰაერი hɑɛri [[air]]  
+𓊡𓏲 [wind](vent) < PAN  
+𓊡𓏲 aire [[air]]
+
+𓈎𓂋𓂋𓊡 ქარი kʰɑri > ჰაერი hɑɛri aire [[air]]  
 𓈎𓂋𓂋𓊡 ქარი kʰɑri कोहरा kohrād coort@LAT گوات‎ gwát gáeth кытэг Gewitter  
 
 Written as [𓄿](𓄿)[Aar](Aar)/Air  

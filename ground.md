@@ -34,8 +34,9 @@
 𓐍 𓆼 𓄿 𓅱 𓏏| altar | խորան xoran™ @ PERSI > 𓉔 hall, church ⇔ ground +++  
 𓐍 𓆼 𓄿 𓅱 𓏏| altar | Grotte ⇔ Gruft?  
 
-
 𓐍 𓃀 𓏴 𓌸 | reduce, lessen | ⇔ ground 𓌨𓀡𓀒 queer 減る へる heru  
+
+𓈎 𓈖 𓊃 | bury |[[ground]]az  ⇔ corpse ⇔ choral
 
 𓍅 | // #GRG #GRnd grab furnish (waste lands with veg) ground, grind |  
 

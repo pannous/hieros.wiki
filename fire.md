@@ -1,6 +1,6 @@
 [𓊮](𓊮)  [[𓍑]] ƑAi! fire 🔥  𓍑    U29  [[𓍒]]  => U32  faience [[𓍘]]𓎛𓈖𓏏𓈒𓏥  
 [[𓅟]] purpur (red) ⇔ 𓂧 𓈙 𓂋 𓅱 𓏯 blood  
-[[𓅟]] furious ⇔ 𓂧 𓈙 𓂋 𓏏 𓏯 …wrath  
+[[𓅟]] furious ⇔ 𓂧 𓈙 𓂋 𓏏 𓏯 …wrath <> *wer
 
 𒉺𒀪𒄯 pa-aḫ-ḫur /paḫḫur/ fire  
 𒉺𒄴𒄯 paḫḫur pyro, fire, fever πῦρ (pûr), Old Armenian հուր (hur),  Tocharian B puwar  
@@ -8,12 +8,20 @@
 Caucasian Hungarian Manchu Dravidian  
 🔥 амца  ɑmt͡sʰɑ am.thyssa   ცეცხლი  t͡sʰɛt͡sʰxli Tűz tɔɣɔ цӏе t͡sʼe թեժ tʰɛʒ  
 🔥 thyss heiss hotüz (fire) => heizen,brennen:  տեսնել  tɛsnɛl დაწვავს  dɑt͡sˀv შეწვავს  ʃɛ't͡sˀv cook  
+🔥 հուր hur 火 huǒr <> huǒ[t](de) [[heat]]
 
 Tűz > தீ thee   തീ t̪iː => tee chai? ⇔ ot hot 火 (p)huǒt thài-iông = SUN  
+
+
+Proto-Indo-European *gʷʰer[[ma]] (“warm, hot”), θερμός (thermós), Latin formus, Sanskrit घर्म (gharma) < péh₂wr̥
+Proto-Indo-European *wer- (“to burn”), Hittite  (warnuzi) Slavonic варити (variti) <> fire  
+
+𓈎 𓂋 𓂋 𓊮 | fire (pottery), broil (food) | grill / garen / kocher <> kuchen <> cook <> ceramik !! +++
+𓈎 𓂋 𓂋 𓍔 | fire (pottery), broil (food) | qur@Thai  qvire > fire 
 
 *[[Ge]]feuer > gʷʰer >  *wer- (“to burn”) warnuzi варити variti  
 *gʷʰer.ma charm = PIE for warm  
 charm = Semitic for warm  
 
-charm 𓐍𓅓𓊮 घर्म gharma warm  
+charm 𓐍𓅓𓊮 घर्म gharma [[warm]]  
 charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma  

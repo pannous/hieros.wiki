@@ -45,6 +45,9 @@ Most ubiquitous abstract terminal symbols are:
 
 also see [dual](Dual) [plural](Plural)  [[grammar]] suffixes  
 
+# Duplication / spelled out
+𓐩 𓏌 𓀁 greet <> 𓐩 𓏌 𓀁 𓐍 𓂋 𓏏 𓏛 𓏥 | greeting ! |   𓐍 𓂋 𓏏 𓏛 𓏥 spelled out +++
+
 # Complement rule  
 It appears as if words are often spelled out with different readings to the determinant:  
 

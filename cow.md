@@ -3,3 +3,5 @@
 𓇋𓎛𓃾 OX Viech  
 
 𓎡𓄿𓅱𓃾 cow!  
+
+𓋴 𓌳 𓃒 گاو نر‎ gâv-e nar <> 

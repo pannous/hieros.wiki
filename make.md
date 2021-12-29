@@ -11,6 +11,9 @@ meg- rare hungarian verb prefix:  megüt, üt = (make) hit    /  megöl öl  mak
 mai- Hausa adjective prefix:  mai dauɗa = dirty  
 [marr](https://en.wiktionary.org/wiki/marr#Albanian)  
 
+- 𓅱 𓍢 𓂡 𓏥 suffix ~ μός ~ make / [[𒈨𒌍]] MES ?
+𓈎 𓄿 𓋴 𓅱 𓍢 𓂡 𓏥 | bonds | •taras > ties <> δεσμός ἀρθμός
+
 marr frymë  ⋍ make breath ⇔ πνεῦμα  [[RN]]  
 
 https://en.wiktionary.org/wiki/marr_frym%C3%AB  

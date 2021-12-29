@@ -16,6 +16,9 @@ The resemblance goes a lot deeper, even More so if one allows for small orthogra
 
 Both पि पी and should be transcribed as fi and fi, namely fphi and phfi or fi+p and p+fi, similar to the f in physics.  
 
+The lost nature of पि is evident in 
+𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr > चूतड़ चूतर cūtaṛ  कटि कटी kaṭi (sic)
+
 
 Sanskrit शरीर (śarīra, “body„)  
 Alternative orthographic transcription: शरीर = Çorfir [Körper](Körper) < [vir](vir)  

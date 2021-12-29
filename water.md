@@ -16,8 +16,6 @@ See [𓈗](𓈗) for egyptian variants
 𓇋 𓂝 𓈗 wash   1. vasea 2. vta  
 𓅱 𓂧 𓎛  | pour out, pour off | water  
 
-
-
 𓊪 𓅮 𓊃 𓏋||water pot|POᵗZa > Wasser Fass phoze / vase ⇔ poti² flask  
 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥||primaeval god| PROTHEUS phoδeru.teye ⋍ Petrus weather water.theï  
 𓃀 𓂧 𓂧 𓅱 𓂸 𓅱 𓆰 𓏥||water-melon|battich@AR אֲבַטִּיחַ‎ በጢሕ / water Bottich  
@@ -26,10 +24,14 @@ See [𓈗](𓈗) for egyptian variants
 𓎛 𓃀 𓃀 𓏏 𓈗||water|Hwabbter  
 
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ יבדל abteil (separate)  
-𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ rapids, raptures  
+𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ rapids, raptures, drippings  
 
 𓄞 𓂧 𓄛 fata = (water-)skin @ Hausa  
 𓄞 𓂧 𓐏 fat  
+
+𓈎 𓃀 𓎛 𓅱 𓏁 𓈗 | cold water | < 🏔 [qur](kur) bvather <> 
+𓈎 𓃀 𓏲 𓏁 𓈗 𓊡 𓏪 | cool breeze | qur breeze (𓈎 Qur full reading!) 
+
 
 [h₂ep-](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%82ep-) < [[𓈖]] 𓊪 𓅯 𓈗 (wet) > naß  
 

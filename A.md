@@ -1,5 +1,5 @@
-[𓂝](𓂝) And & Or [𓂣](𓂣)   𒀉  
-[𓂝](𓂝) Arm & Elle 𓂢  
+[[𓂝]] And & Or [[𓂣]]   𒀉  
+[[𓂝]] Arm & Elle 𓂢  
 [[𓄿]] Aar, air  
 
 [[𓀁]] am(I)  

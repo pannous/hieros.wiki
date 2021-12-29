@@ -4,6 +4,8 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 
 𓍬 *(s)ker “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]]  
 
+𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur | √sker = cut
+
 Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel  
 
 CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut  

@@ -3,8 +3,18 @@
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
 
 𓌦 𓏏 𓐍 𓏴 𓀜 | weave | √TECH √[[Tuch]] textile ткать TUKU5 𒋳 TAG  
+𓌦 𓏏 𓐍 𓏴 𓀜 | weave | tkać tecer ткае tkae texō tech
+𓌦 𓏏 𓐍 𓏴 𓀜 | weave | texō tejer tech dokumak ຖັກ thak токуу toquu тоқу toqw ถัก tàk тукырга tuqırga
 
 𓋴 𓐍 𓏏 𓌦 | weave | < сотка́ть sotkátʹ > kutoja ткать …  
+
+𓋴 𓍿 𓍬 | weave, spin (yarn) | сотка́ть sotkátʹ tkać tecer ткае tkae texō tech <> ქსოვა ksova
+𓋴 𓍿 𓍬 | weave, spin (yarn) | сотка́ть sotkátʹ <> stecken sticken stricken
+𓋴 𓍿 𓍬 | weave, spin (yarn) | Sack… δec texō 
+𓋴 𓍿 𓍬 | weave, spin (yarn) | tsas@Aromanian texō țese, țes
+𓋴 𓍿 𓍬 | weave, spin (yarn) | sző@Hungarian
+𓋴 𓍿 𓍬 | weave, spin (yarn) | <> ^^skip 𓋴 𓍿 𓊪 𓂻 <> ὑφαίνω huphaínō
+
 
 [[𒆠]]𒍇 = 𓍿𓅱𓊍 [[TECH]]nik / [takkannu](https://en.wiktionary.org/wiki/%D8%AF%D9%83%D8%A7%D9%86#Arabic) Türgang  
 This specific root has a very large tree, techn… and dukan(shop) is a widespread [[wanderword]] τέχνη  

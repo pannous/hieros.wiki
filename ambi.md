@@ -3,8 +3,6 @@
 [[𓈋]] the [[peculiar]] ambivalent dual is captured in one word for [[𓈋]]⋍bridge : *qʷəmbər- “beam” [qʷ](pq)[[ambi]]  
 [[𓈋]]  𓆭 tree [[timber]] [[amber]]  
 
-
-
 In South Arabic, the language in use in the southern portion of the Arabian Peninsula at the time of Muhammad, the b and m were interchangeable.  
 
 45	fish	𓂋 𓅓 𓆛 𓂻		fish  	rhimba  ри́ба ríba @ river  (𓅓 ambi)  
@@ -60,3 +58,5 @@ bein⇔jaMB
 𓎛 𓏏 𓂋 𓃒 | yoke (of oxen) | моюнтурук moyunturuq  𓏠𓈖𓏏𓃒𓏪  moyun™ “Muh𓏥” track  
 
 𓂧 𓎼 𓅓 𓏪 𓀀 𓁐 | be speechless | dugmbi 𓏪 dymber 𐌳𐌿𐌼𐌱𐍃 dumbs  
+
+𓋴 𓍿 𓈖 𓌰 𓅓 𓂽 | confusion | scyn(fusion) <> [[ambi]] 𓌰 𓅓 𓂽 

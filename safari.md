@@ -1,14 +1,21 @@
 # safari  
 
-𓊃 𓊪 𓊗 | venture | [[Safari]]  
+[[causative]] of far/fahr(fair), see [[part]] 
+
+far => safari  𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 journey  <> 𓍯 𓄿 𓈐 far
+fahr => safari 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 (travel) < caporeía 𓐍 𓊪 𓂻 = travel ⇔ [[curve]]  
+
+sa'fahren = travel <> separate depart bear(bore,born)
+
+𓊃 𓊪 𓊗 | venture | Safari  
 𓊃 𓊪 𓊗 | success | सफल saphala > सफलता saphaltā सफ़लता safaltā (se'√[[fruit]])  
 𓊃 𓊪 𓊗 | chance | Zufall  
 
+𓋴 𓍑 𓄿 𓂻 | travel, depart (in sense of die) | safari <> 𓍑 pyro πορεία 
+
+𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 | journey | safari™  <> 𓍯 𓄿 𓈐 far
 
 𓊄 𓃀 𓏮 𓂻 | travel, pass (time)| safari  
 
 𓐍 𓊪 𓅱 𓂻 𓏥 | journeys | caporeía  سفرية‎ safareya سفر‎ safari πορεία kurfahrt fahria-ho  
 𓐍 𓊪 𓂻 | travel | 𐍈𐌰𐌹𐍂𐌱𐌰𐌽 karaβαίν > karavan 𐎣𐎠𐎼  •hwerbaną 'Kurven'  
-
-[[causative]] of fahren  
-sa'fahren = travel  

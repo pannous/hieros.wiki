@@ -16,3 +16,5 @@
 𓈖 𓈙 𓈖 𓀜||rage, storm, foul weather, disaster|Anstehendes / Einstein  
 𓈖 𓈙 𓈖 𓃫||rage, storm, foul weather, disaster|  
 𓈖 𓈙 𓈖 𓏮 𓃫||rage, storm, foul weather, disaster|√nauth anfa 	anemo'θiela  
+
+𓋴 𓌳 𓄿 𓅓 𓃒 | wild bull | 𒄞𒌉 šulum  <> Sturm/storm

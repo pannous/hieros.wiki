@@ -6,6 +6,8 @@
 𓐍 𓋴 𓆑 𓍙 𓀜 | drive away, ward off, oppose, repel, repress (crime), redress (wrong) | √course curse courier  
 
 𓐛 𓊃 𓏏 𓂻 | course | ⇔ Marsch  
+[[𓐝]] 𓂝  𓏏  𓈖  𓌙  𓈐  𓂻  course | •cardan? [[𓊖]] camina cammīnus “way” (other readings possible)
+
 
 𓎤 𓏤 𓏛 𓏥 | things, actions, course, manner (of action) |  
 𓍱 𓊃 𓂋 𓅱 𓏛 𓏥 | things, actions, course, manner (of action) |  

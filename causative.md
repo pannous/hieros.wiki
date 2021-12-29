@@ -48,11 +48,13 @@ Causative or intensive forms are also formed with the doubled D-stem. გა [[D
 Some forms might have arisen through S>Š>H>° erosion  
 
 part ⇨ separate  𓐝 ⇨ 𓐛 𓈈 𓊒 𓄇 𓄂 𓄖  
-part ⇨ separate  𓉐 ⇨ 𓏙 𓉐 𓂋 𓂻  
+part ⇨ separate  𓉐 ⇨ 𓏙 𓉐 𓂋 𓂻 depart   
+part ⇨ separate Sparte Spalt 𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vulva)  | shphat الشفة AR ⇔ Scheide [[𓄞]]𓂧𓊌  
 part ⇨ depart 𓍼 𓂻  
 part ⇨ fruit 𓍁𓈓𓏯𓌾𓏥  
-[[metz]] => [[smite]]  
 blade => split, spalt 𓋴 𓆑 𓏏 𓌪 sword Sebel™  
+Beil балта balta 𓌏  => spalt  
+[[metz]] => [[smite]]  
 peek ⇨ spectate, spy, späh  
 cut ⇨ sect…  
 elect ⇨ select  
@@ -77,7 +79,8 @@ way [𓍑](𓍑)𓄿  ⇨ 𓋴𓅱 𓍑𓄿𓂻 convey
 bend ⇨ serpent ⇔  ἕρπω (hérpō) [harpy](harpy)!  
 𓅡 𓈎 bright ⇨ 𓋴 𓅡 𓈎 𓆭 cleanse  
 guard,wehr ⇨ gewähr (guarantee, warranty)  
-fahrt => safari 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 (travel) < caporeía 𓐍 𓊪 𓂻 = travel ⇔ [[curve]]  
+fahr => safari 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 (travel) < caporeía 𓐍 𓊪 𓂻 = travel ⇔ [[curve]]  
+far => safari  𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 journey  <> 𓍯 𓄿 𓈐 far
 semen ⇨ sesame  
 lone ⇨ silence, [[salam]]  
 Kante ⇨ Secante  
@@ -111,6 +114,7 @@ date,daur? ⇨ sedate
 edge ⇨ sedge  
 duce ⇨ seduce (dictum)  
 pious ⇨ sapience  
+nivis naiv neve … ⇨ snow (Neuschnee)
 arg ⇨ Sarg (sarcophagus)  
 Tyre ⇨ satire 𓈙 𓇾 𓍔 𓄿 𓏴  
 pike ⇨ Spitze ⇨ Spaß  𓋴 𓃀 𓍿 𓄑 𓀁  
@@ -121,6 +125,7 @@ calibrate ⇨ scale
 Klopp ⇨ scallop  
 pod ⇨ spatzieren  
 pace ⇨ space  (1/)  
+πηδάω pēdáō πετάγομαι petágomai => ξεπετάγομαι xepetágomai 𓋴 𓍿 𓊪 𓂻 jump
 cab ⇨ scab, scalp  
 cut/cat ⇨ scatter  
 cold ⇨ scald ƒ  
@@ -132,12 +137,18 @@ plane ⇨ planet
 turn ⇨ Saturn (planet)  
 tree ⇨ satyr (god of woods)  
 fire ⇨ sapphire (red vs blue!)  
+muert 𓅓𓏱𓏏 => schmerz 𓋴 𓍋 𓅓 𓂋 𓅪 (cause pain)
 Bett/beth/bath/bad/beten ⇨ sabbath  
 acha (rule) ⇨ sachem  
 acra? ⇨ sacra  
+Agni अग्नि ignite => 𓋴 𓍑 𓏏 𓅱 𓋩 | seal | signet signum “stigma/sign” 𓍑 (Brandmal, sinetti)
 guitar ⇨ sagittarius ƒ  
 photo => 𓋴𓈙𓊪𓇳 سپید‎ sapêd/saphir [𓁽](𓁽)   [[causative]]  
 AN [[𒀭]] [𓇼](𓇼) => 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳  
+
+### Egyptian causative forms without known correspondance:
+𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new
+𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?
 
 ### Coptic prefixes  
 zu- ⲉ-  to  

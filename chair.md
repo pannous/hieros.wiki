@@ -3,6 +3,8 @@
 𓊨 qari stand [𓊢](𓊢)[𓊾](𓊾)  
 [[𓊨]] [qur](kur) Stätte  
 
+𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy tqar <> chair
+
 chair [wanderword](Wanderword) :  
 
 Albanian: karrige (sq)  

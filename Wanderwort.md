@@ -72,9 +72,12 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 
 𓎼 𓂋 𓍅 𓀁 | falsehood, error, transgression, lie| Gerede греша́ grešá خَرَسَ ḵarasa ცრუ cruˣ > glitch غَلَط‎ ḡalaṭ гӏалат ġalat għelt ღალატი ɣalaṭi ղալաթ ग़लत ġalat galat@Turk 거짓 geojit  
 
-𓌦 𓏏 𓐍 𓏴 𓀜 | weave | √[[Tuch]] textile √[[TECH]] ткать TUKU5 𒋳 TAG  
+[[𓌦]] 𓏏 𓐍 𓏴 𓀜 | weave | √[[Tuch]] textile √[[TECH]] ткать TUKU5 𒋳 TAG  
 
 𒋻 TAR track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh सड़क  *dorga доро́га doróha 道路 どうろ dōro 도로 doro [[road]] reversed  
+
+𓂧 𓃀 𓏏 𓆱 | casket | depot ⲧⲁⲓⲃⲉ taibe demotic #tbyt #dbt #tbt
+𓂧 𓃀 𓏏 𓆱 | casket | ܝܒܘܬܐ‎ tēḇūṯā Ge'ez ታቦት tabot תיבה‎ تَابُوه‎ թափուտ тобут ताबूत tābūt
 
 Excessive continuum:  
 𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا‎ dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר‎ agúr  
@@ -97,6 +100,8 @@ Wanderwords not directly familiar to the english ear:
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر‎ kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ‎ kheresh کھڕ‎ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ kerr, guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd  
+𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة‎ কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  
+
 
 
 Other wanderworts not attested in Egyptian: ?  

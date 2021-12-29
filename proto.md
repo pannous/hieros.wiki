@@ -4,6 +4,10 @@ Excessive prefix in myriad similar forms and meanings:
 [[proto]] protho first fore vor for [[pro]] [[𓉐]] 𓂋  
 ⇔ πρό pró pre- be“fore” vor ⇔ pro : für for per par [[para]]  
 
+[[𓄂]] πρό pró “(be)fore” forepart прамац pramac πρῷρα prôira pruva prow <> paw  
+𓄂 𓏏 𓏤  •[[PROTO]] πρῶτος בראשית fore-part (leo)pard ⇔ panter front  [[𒊕]] 𒆗  
+
+
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ⋍poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS  
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Protheus? !!! Pater Vater Petrus++++ <<  
 

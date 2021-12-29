@@ -1,5 +1,8 @@
 [𓊵](𓊵)  
 
+𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence <> salam calm
+
+
 [[War]] and peace  
 Inventions of 11000BC / 4200 BC [massacre](war) (State organized)  
 

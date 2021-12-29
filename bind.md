@@ -1,6 +1,4 @@
-# bind  
-
-=> band  
+# bind  => [[band]]  wend
 
 bind < bin.[[do]] < bi [[2]] ⇔ combine [[part]]ner but very productive root on its own ⇔ [[box]] [[pack]]  
 

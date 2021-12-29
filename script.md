@@ -15,7 +15,7 @@
 𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | •scart ⇔ koriste, у́крас úkras ⇔ uscar  
 𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | διακόσμηση ⇔ dia-cosmetic  
 
-𓈙 𓎡 𓂋 𓇋 𓇋 𓆭 𓀀 | coiffeur |  
+𓈙 𓎡 𓂋 𓇋 𓇋 𓆭 𓀀 | coiffeur | √sker = [[cut]] 
 𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur |  
 
 𓌨 𓂋 𓏏 𓂝 𓏛 𓏥 | writing materials | scrit < [[script]] graphit  

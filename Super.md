@@ -2,6 +2,8 @@
 
 Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > ⲉⲃⲟⲗ over,para,pro,bar,vor,fore,for,ver,er.....  
 
+𓋴 𓍿 𓊪 𓂻 | leap up | •scoip skip hop hüpfen hypätä hyper
+
 𓊗 SIEB ⇔ SUPER 𓊃 𓊪 𓊗 Super… ? < Zymper Temper time  
 
 𓁷 Geber=man G-B-R ⇔ gubernaut C-P-R-t Super 𓁷 VIR root  

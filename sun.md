@@ -1,4 +1,4 @@
-[𓇳](𓇳) *RA < Xander > Sandra > SunRay > SaRah [𓇳](𓇳) Rai 日 ri4 rana@ Hausa  
+[[𓇳]] *RA < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa  
 
 𓊃𓅱𓇳 #zw sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
@@ -16,19 +16,39 @@ South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭�
 S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad) 🌞 ⇔ 🌕 סַהֲרָא‎ sahărā ([[moon]]) √shine  
 R ⵕ ⵔ Ra 𓇳 日  
 
-[𓇳](𓇳)𒀭𒅆𒄿𒌑𒄿𒉌 Šiu̯ini = Shivini, Urartu Sun God  
-[𓇳](𓇳) Sun [[gyne]] gün [[gene]]  
-[𓇳](𓇳) Sun gün yini@Hausa Juni?  
-[𓇳](𓇳) Sun gün > gān 干 dry  
-[𓇳](𓇳)Šimige, the Hurrian Sun God  
-[𓇳](𓇳)Sandra  
-[𓇳](𓇳)Xander > [Indra](ntr) [[𓊹]]  
-[𓇳](𓇳)𓁛	Sahara  
-[𓇳](𓇳)𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš QED  
-[𓇳](𓇳) Sarah [[𒊓]][[𒄴]] [sa-aḫ](https://en.wiktionary.org/wiki/%F0%92%8A%93%F0%92%84%B4#Kassite)  
-[𓇳](𓇳) SoRa < серло serlo > solar > Sol year  
-[𓇳](𓇳) RaSul Rays ruz (days) ray ri 日  
+[[𓇳]]𒀭𒅆𒄿𒌑𒄿𒉌 Šiu̯ini = Shivini, Urartu Sun God  
+[[𓇳]] Sun [[gyne]] gün [[gene]]  
+[[𓇳]] Sun gün yini@Hausa Juni?  
+[[𓇳]] Sun gün > gān 干 dry  
+[[𓇳]] Sun gün <> 星 xīng : 𓎼 𓈖 𓄡 𓏏 𓇼 | star | [gün](gyne) [cstarn](child) “sun child” <> 星 ~ 日生 !!
+[[𓇳]]Šimige, the Hurrian Sun God  
+[[𓇳]]Sandra  
+[[𓇳]]Xander > [Indra](ntr) [[𓊹]]  
+[[𓇳]]𓁛	Sahara  
+[[𓇳]]𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš QED  
+[[𓇳]] Sarah [[𒊓]][[𒄴]] [sa-aḫ](https://en.wiktionary.org/wiki/%F0%92%8A%93%F0%92%84%B4#Kassite)  
+[[𓇳]] SoRal > sorelh! серло serlo > soleil solar > sōl  Sol year  
+[[𓇳]] Sarah > արևայի ᴴareway > ἡλια ἥλιος hḗlio helio <> hell
+[[𓇳]] RaSul Rays ruz (days) ray ri 日  
 [[𒀭]][[𒊹]] [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) austral astra star vs [Nippur](https://en.wikipedia.org/wiki/Nippur)  
+
+
+Solar:
+[[𓇳]]  सौर saur <> star
+[[𓇳]] שִׁמְשִׁי‎ (shimshi)
+[[𓇳]] күн (kk) (kün)
+[[𓇳]] sončen сончев (sončev
+[[𓇳]] со́лнечный sólnečnyj slnečný 
+[[𓇳]] شَمسِي‎ (Shamsee)
+[[𓇳]] sunlīċ
+[[𓇳]]  suria syamsi @Malay
+[[𓇳]]  sōlāris
+[[𓇳]]  მზიური [m](ma)ziuri <> messiah!?
+[[𓇳]]  ἡλιακός hēliakós > ηλιακός iliakós
+[[𓇳]]  արևայի ᴴareway > ἡλια ἥλιος hḗlio
+[[𓇳]]  Re > արևային arewayin արեգակնային (hy) (aregaknayin) <<<
+
+
 
 [[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ SUN, •saⁿaḫ saʳaḫ identified with Šamaš:  
 𒊓𒄠𒋢𒌝 śa-am-śu-um /śamśum/ Shamash sun  

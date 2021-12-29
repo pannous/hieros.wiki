@@ -1,5 +1,6 @@
 SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖𓂝 and :  
 
+[[𓄥]] soma 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 unite, join   
 [𓊃](𓊃) zam cym sym سَوِيًّا‎ sawiyyan [[𓊃]] zusammen (iconic sys-symmetry and duplication)  
 [[𓋭]] 𓊃 𓏲 𓂡  join, unite  
 [𓋉](𓋉) cym Khmn Khem=Min [[com]] con  
@@ -8,7 +9,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓂧]] 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
 [[𓂧]] 𓏇 𓇋 𓏜 | be joined (to) |  δymi > Sym, chymi > cym, com  ⇔ 𓎛𓈖𓂝 ᴴand  
 𓆓 𓅓 𓋬 𓂧 𓏛 | unite | Djym > Sym !  
-𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 | unite, join | [[SYM]]  
+𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 | unite, join | [[SYM]] 𓋴 𓌳 𓄿 𓄥 𓏜  
 𓎸 𓅓 𓏛 | be united | •jugum  
 [[𓊌]] سنگ‎ (sang, “stone”) ծանր żanɾ  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ⋍ QAR 𓏘) !  
@@ -27,6 +28,9 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓍱]]  
 𓄥 𓄿 𓏛 𓇾 | unite  
 𓋴 𓇬 𓈖 syn/sym symmetry zusammen CON  
+𓋴 𓎛 𓏮 𓅱 𓅯 𓏛 | join, collect, assemble| <> syn sym?
+𓋴 [[𓎝]] SYN / [[SYM]] ?
+
 
 [[comme]]  
 [[KUM]] 𒈪𒅍𒆪𒌝 mi-íl-ku-um mit-ihr-com (with her)  𒉺𒊏𒀝𒅗𒄠 para.kom together  
@@ -118,6 +122,10 @@ syn vs sonder (ohne) *sundraz (“isolated, particular, alone”) सनित�
 syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundraz (“isolated  
 
 𓋴 Strick   𓎛 𓆰 𓈖 𓋴 𓅪 constricted  
+
+𓋴 𓎝 𓎡 𓇋 𓇋 𓅪 | destroy | sunaikinti > zničit  
+𓋴 𓎝 𓏏 𓍃 𓅓 𓅪 | destroy | 𐎕𐎎𐎚 ṣmt smite  𓋴 𓏇 𓇋 𓊤 𓀜 / 𓋴 𓌳 𓄿 𓌪 𓅓 𓌪 𓂝   < 𒋗𒅆𒌨 
+𓋴 𓌳 𓄿 𓌪 𓅓 𓌪 𓂝 | kill, destroy | 𐎕𐎎𐎚 ṣmt smite , smack  
 
 𓎡 𓊃 𓎡 𓊃 𓀤 | dance | czczm [[duplication]] zusammen dancing [[con]]  
 
