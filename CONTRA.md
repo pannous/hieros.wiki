@@ -77,3 +77,7 @@ EG||meaning|note
 
 ⲁⲛⲧⲓ anti vulgar reading  
 ⲁⲛⲧⲓ •dntr “downthru” old reading > contra  
+
+
+𓂜 νέμω nehmen=geben in PIE  
+[𓇋](𓇋)𓐝[𓅓](𓅓)[𓂝](𓂝) (imperative) give!  

@@ -1,6 +1,7 @@
 [𓄱](𓄱) [[𓄰]] [[𓃒]] 𓃾𓃿𓄀  
 
 GU4 [[𒄞]] [[cow]] GUD cattle  
+<> goat کَٹھ‎ kaṭh
 
 𓈞 𓏏 𓄰 | cow | [[cattle]]  
 𓈞𓏏𓏯 cattle 𓃾 𓈞𓏏𓄰 ⇔ kettle 𓈞  

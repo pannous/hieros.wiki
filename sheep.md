@@ -16,9 +16,10 @@ caprice ⇔ surprise rise
 𓊃 𓂋 𓃜||ram, sheep|crp capri sheep? syrer? zyram? serb?  
 𓊃 𓂋 𓃜 ||ram, sheep|zrm the ram syram [[bu]]ram ⇔ бара́н barán  
 
+Punic: 𐤔‎ s (sheep)
 
 𓇋 𓃀 𓏡 𓅱 𓃲||Barbary sheep|ewe ƒheep ≠ sheep  𓃀𓏡𓅱𓃀𓏡𓅱 Barbary  
-𓇋 𓃀 𓄫 𓅱 𓄛 𓏤||Barbary sheep|  
+𓇋 𓃀 𓄫 𓅱 𓄛 𓏤||Barbary sheep| <> spine 𓄫 
 𓇋 𓁺||Barbary sheep|a'black  
 
 
