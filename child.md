@@ -9,7 +9,7 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏 (daughter)  
 [𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child ⇔ Marien 𓆣  
 𓄟 𓋴 𓏯 child  «Mäuschen» Maise / Mose / [[𓄟]] µNaisser / Messil / ಮಗು magu@Kannada / منداڵ‎ mindall@Kurdish  
-𓐍 𓈖 𓀔 𓀀 Kind < 𓈖 𓐍 𓈖 𓀔 𓀀 Ahnen-Kind (child)  
+𓐍 𓈖 𓀔 𓀀 Kind < 𓈖 𓐍 𓈖 𓀔 𓀀 Nachkommen Ahnen-Kind (child) maanak child-rich 
 𓐍 𓈖 𓀔 𓀀 [[Kin]](der) 𓌢 ⲥⲟⲛ ⇔ crann [[𓌢]] brataí Brut  
 𓐍 𓈖 𓏌 𓅱 𓀔 Kinneren Kinder ⇔ 𓈖 𓐍 𓈖 𓀔 youth ⇔ [[necro]] next newcommers?  
 𓎛 𓉻 𓂝 𓄿 𓀔 𓀀 𓏥 Hxaai𓀔 child[ren](ren)𓀀𓏥  

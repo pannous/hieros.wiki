@@ -7,6 +7,7 @@ UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte
 𓃹 𓈖 𓃀 𓆰 „cannabis“ flower ⇔ Hassassin legend  
 花匕 huanbi flower  
 
+𓃀 𓆰 Blume Blüte bulak bleuñv ပန်း pan: burak ফুল (bn) (phul) ბუბუკ (bubuḳ) پل‎ (pull) エプィケ (epuyke), エプィゲ (epuyge) አበባ (ʾäbäba) вава (vava) Butte bitte wvt وَرد‎ ward
 
 
 𓆼 𓏤 𓆰 𓏥 | plants, flowers |  
@@ -21,6 +22,11 @@ UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte
 
 𓅱 𓇉 𓄿 𓆰 | pluck (flowers) |  
 
+𓇬 𓈖 <> cocoon? kukka
+
+𓇬 𓈖 𓃀 𓆰  > #wn > 𓇬 𓈖  ἄνθος ánthos ( 𓇬 + “and”)
+𓃹 𓈖 𓃀 𓆰 > #wn > 𓇬 𓈖  ἄνθος ánthos ( 𓇬 + “and”)
+
 ყვავილი qˀvɑvili ফুল qphul qflower  гүл gül цвят cvjat گوڵ‎ gull ϩⲣⲏⲣⲓ hrēri  
 
-ghvl > 画 が gáꜜ 画 hual 🌹 花 葩 pʰˤra *baːr “bloom, flower” *bʰleh₃-  
+ghvl > ყვავილი q̇vavili ծաղիկ całik 画 が gáꜜ 画 hual 🌹 花 葩 pʰˤra *baːr “bloom, flower” *bʰleh₃-  

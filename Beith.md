@@ -5,10 +5,12 @@
 𓉔 𓅱 𓏏 𓊮 burned  
 𓍋 𓃀 𓏏 𓋭 family √beith  
 
-
 𓉐 Beith [[beide]] 2 δῐπλόω (diplóō, “I double”) [[symmetry]]  
 
 𓉐 PORᵗᵅ Pforte,Port > [[𒆍]] باب‎ bāb.t ⇔ Beith!? TOR/Tür/Dar/door…  
 𓉐 DOOR תרעא‎ ܬܪܥܐ‎ tar‘ā’ դուռ duṙ  দুৱাৰ duar дуар dwar  
 
 𓉐 𓏤 𓆤 𓏏 Palace of King of Lower Egypt ⇔ Beith  
+
+𓇑 𓃀 𓏌 𓏏 | Nekhbet (goddess) | 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 Nekhbet <> 𓅒 
+𓇑 𓃀 𓏌 𓊖 | (locality) El Kab | ⲛ̀ⲭⲁⲃ Enkhab Nekheb with shrine of Nekhbet, companion city Nekhen , Kab ur 

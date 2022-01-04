@@ -8,6 +8,7 @@ see [[ma]] .[[ge]] [[𓋴]] causative prefixes
 -մեղ -mɛɣ համեղ   hamɛɣ  yum.mek  Armenian import of Turk?  
 -μαι mai moi suffix ἕζομαι (neuter=>me in Persian)  
 meg- rare hungarian verb prefix:  megüt, üt = (make) hit    /  megöl öl  make-ill kill  
+meng-, me-, mem-, men-, meny-, menge- Malayo-Polynesian *maN- 
 mai- Hausa adjective prefix:  mai dauɗa = dirty  
 [marr](https://en.wiktionary.org/wiki/marr#Albanian)  
 

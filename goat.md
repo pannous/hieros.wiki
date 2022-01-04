@@ -1,18 +1,51 @@
 𓃶 vs 𓃙  
 
+𓃵 ibex > 𓇋 𓃀 𓏡 𓅱 𓃲
+𓃶 bock boc/boz > oc/oz <> bos ox 𓃒
+𓃙 goats gat/gaz 𓃴 gazelle kaz/kat kid cattle 𓃒 𓃙 ⋍ 𓃔 cow <> gavr 𓃙 caprico
+
+
+# ibex 𓃵 > 𓃲 > 𓃶
+𓇋 𓃀 𓏡 𓅱 𓃲 | Barbary sheep | ewe ovis  
+𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ewe / ibra ibex bock 
+
+# Bock
+𓃵 ibex bok Bock באָק 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi [[goat]] 
+
+the connection between bock and bos or goat and cattle becomes apparent:
+𓇬 𓈋 𓏌 | goats | [[𒇻]] <> Gut Güter goods +
+𓇬 𓈋 𓃒 𓏥 | short-horned cattle |
+
+
 羔着 gāo-zhao koza Geiß-zoon [𓋹](𓋹) 翔  gāo-zhao2/zhe/zhu4/zhuo2  
 羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]] Semitic *gadi̯! ጃዲ ⇔ [[cattle]]  haedus <?> hēcen hoekijn  
 
+коза koza geiz 𐌲𐌰𐌹𐍄𐍃 (gaits), γίδα (el) f (gída), γίδι (el) n (gídi) Geiss geiz ziga reverse : Ziege, Geiß kecske geit 
+koza kozel казёл m (kazjól) каза́ f (kazá) kòza გაზაჼ (gazã) газа gaza ဆိတ် hcit Estonian: kits 
+κατσίκα katsíka качака (kač̬ak̬a) ქოშიკი (košiḳi) ქოშატი (košaṭi) [[ge]]ziege سخل‎ saχel ?
+
+
 着 zhao @ zhao.kur.os zagros -- Sagartians 𐎠𐎿𐎥𐎼𐎫 Asagarta  
-着 ɖɨʌ, ʈɨʌX, ʈɨʌH, ʈɨɐk̚, ɖɨɐk̚ ⇔ [[Zeug]] Yak, yī 衣 羊 ⺷ yáng [[𓃶]] 𓋹𓈖𓐍  
+着 ɖɨʌ, ʈɨʌX, ʈɨʌH, ʈɨɐk̚, ɖɨɐk̚ ⇔ [[Zeug]] Ziege Yak, yī 衣 羊 ⺷ yáng [[𓃶]] 𓋹𓈖𓐍  
 
 names of domesticated animals are often connected to capturing and head-count.  
 Following this observation, can we find goat < caput, sheep < Schopf?  
 
+𓇬 𓈋 𓏌 | goats | goayr gavr caprã chèvre Schaf 𓈉 <> 𓈋 gorge > каир kajir քաղ kʿał  
+𓇬 𓈋 𓏌 | goats | GoaTaler 𓈋 •dvl 着 ɖɨʌ ʈɨʌH дегӏен Geteilt çatal cuttlery [[cut]]
+
+
 Goat < [[kurd]] karitsa خَرُوف‎ ḵarūf gwidr 𐍅𐌹𐌸𐍂𐌿𐍃 wiþrus widder ⇔ Futter? feet?  
 Goat ⇔ [[Lamm]] Lämmer 𐎛𐎎𐎗 ỉmr  𓂋?  
 
-the wild bezoar ibex of the Zagros Mountains is the likely original ancestor of probably all domestic goats today.[6]  
+bock > αἴξ ?
+𓃵 ibex bok Bock באָק بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi 
+𓃶 αἴξ aíx այծ ayc αἶγες عنزة ʿanze 𒍚 enzu 𓇬 #wn 𓇬𓈋𓏌 𒍚 ÙZ uzud antx ahuntz@Basque! <> مَاعِز māʿiz ಮೇಕೆ mēke <> mbuzi
+𓃶 αἴξ [[ma]]uz مَاعِز‎ māʿiz עֵז ez āzis ožka ožys эчки eçki ئۆچكە‎ öchke  echki өшкү öşkü
+
+Ziege@Zagros ציג‎
+
+The wild bezoar ibex of the Zagros Mountains is the likely original ancestor of probably all domestic goats today.[6]  
 
 Neolithic farmers began to herd wild goats primarily for easy access to milk and meat, as well as to their dung, which was used as fuel; and their bones, hair, and sinew were used for clothing, building, and tools.[1] The earliest remnants of domesticated goats dating 10,000 years before present are found in Ganj Dareh in Iran. Goat remains have been found at archaeological sites in Jericho, Choga Mami,[8] Djeitun, and Çayönü, dating the domestication of goats in Western Asia at between 8,000 and 9,000 years ago. The first arrival of goat herders in [[China]] is attested at the [[Shimao]] site.  
 The genetic goat haplogroups A,B,C,D,E split very early, but mostly only A is found in early Anatolia, while A,B,C reached China and D is prevalent in India.  
@@ -44,10 +77,17 @@ Non-Indo-European root nouns in Germanic: evidence in support of the Agricultura
 
 fair enough  
 
-UD5	| [[𒍚]] | uzud⋍αἶγες ([[goat]])  
-UDU	| [[𒇻]] | Eud < gut/goat  
+UD5	| [[𒍚]] | uzud⋍αἶγες ([[goat]])  𓇬 #wn عنزة ʿanze 𒍚 enzu αἶγ
+UDU	| [[𒇻]] | Eud < gut/goat  [[goat]] ( 𓇬 + “gut”)
+
 
 αἶγες ⇔ phaigs ⇔ Bock ⇔ fuck? (αἶγες ⇔ geile sau?)  
 
 Instruments: guitar, gaita ?  
 https://en.wiktionary.org/wiki/gaita#Portuguese  
+
+boz/boc < •bozc < [[bu]]ziege <> berg part? gebirge <?> caprico
+The wild BEZOAR ibex of the Zagros Mountains is the likely original ancestor of probably all domestic goats today.[6]  
+
+𓈋 gap ġeap ġeap [[ge]]opening <> capri/corn > gavrⁿ > [[horn]] 𓈋 <> 
+𓄋 պոզ poz bock <> part 𓄋𓊪𓏲𓏏𓏴𓀁 ?

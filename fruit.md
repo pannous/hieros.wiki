@@ -1,7 +1,10 @@
 [𓇨](𓇨)  
-[[𓇟]] 𓅓𓂝𓂋𓇟𓏜  
+[[𓇟]] 𓅓𓂝𓂋𓇟𓏜  1. malve 2. µphruit
 [[𓇜]] bien.root  
+𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | ⲃⲉⲗϩⲱⲗ belhōl بلحة‎ balaḥa <
+𓃀 𓈖 𓂋 𓇋 𓇜 | dates | φοῖνιξ phoînix
 [[𓇛]] nuts/nasch  
+[[𓇭]] fruit ⇔ vine [[wine]]
 
 P-R berry  
 P-R-[[ma]] pruma plum  

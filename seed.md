@@ -53,3 +53,5 @@ Origin as always more complicated: spermium!
 𓍁 𓏏 𓈒 𓏥||fruit, seed, (in sense of offspring, posterity)|  
 
 SÍG SI+G,𒋠,𒋠,𒋠,𒋠,silk / Zeug,wool,zeug  
+
+σιτάρι sitári : sweet wheat

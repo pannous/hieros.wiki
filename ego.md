@@ -6,7 +6,8 @@
 [[𓁹]] me=ego/eye/I  
 [[𓁹]] -oj Albanian verb suffix  
 
-
+[[𓁹]] maako
+From Proto-Philippine *ʔakúʔ, from Proto-Malayo-Polynesian *(i-)aku, from Proto-Austronesian *(i-)aku. 
 
 [[𒌑]][[𒊌]] (ú-uk, “I”) Ich, ego  
 

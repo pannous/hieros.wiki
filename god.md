@@ -1,4 +1,6 @@
-[[𓊹]] 𓄤     the good God (gut & fair)  
+[[𓊹]] 𓄤  the good God (gut & fair) 
+
+GOD <> good guide ghost guʒ Guss gush <> gosh
 
 [𓀯](𓀯)  
 

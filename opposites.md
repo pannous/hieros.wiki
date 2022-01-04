@@ -10,7 +10,7 @@ Examples:
 [[guest]] : host  
 balt : black  
 caldus(warm) : cold  
-vostok : west  
+vostok : west  ([[𓋀]]𓏏𓏏𓈉 “side” < •thide 𓏏𓏏𓈉 <> tide ?)  
 drag : trag : tura (push) tear  
 day [[𒌓]] : iḍ (night)  
 zzifi f day vs zzifi m night vs  

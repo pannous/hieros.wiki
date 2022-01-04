@@ -10,6 +10,18 @@
 [[𓋀]]𓏏 𓆅Fe+𓋴S+𓏏T > West < rav𓇳set > (r)occid  
 [[𓋅]]  
 
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬‎ ymn የማን yäman يَمِين‎ yamīn يمين‎ yimīn  Proto-Afroasiatic *yamin- 
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא‎ yammīnā ܝܡܝܢܐ‎ yammīnā  יָמִין‎ yāmîn
+𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם‎ yam 𐎊𐎎 ym ܝܡܐ‎ yammāʾ 右 yòu 又 [[main]] [[manu]] [[𓂟]]
+
+𓋀𓏏𓏏𓈉 west < “side” < •thide 𓏏𓏏𓈉 <> tide ?   east~west opposites
+
+𓊿 West 𓋀 𓆄 𓋴 𓏏 ! 
+𓊿 occident 𓋀𓏏𓏏𓈉  
+𓊿 غَرْب‎ ḡarb qərb غرب‎ ğarb ғарб ġarb  garp
+𓅆 [[ma]] [[ga]]rabe مغرب‎ maǧréb ምዕራብ məʿrab מערבֿ‎ m (mayrev)
+
+
 𓃀 𓅡 𓄿 𓄡 𓅱 𓁺 𓈉 | originally West of Egypt, later on, the East | West ⇨ Vostok Bactria <<<  
 
 𓏏 𓏏 𓈉 | the West | Teutonia Deutsch <<< !  

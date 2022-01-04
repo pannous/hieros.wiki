@@ -5,6 +5,10 @@
 [[𓃹]][[𓃺]] Being < 𒂗 [[𓆤]] 𓆥  
 [[𓆑]] [[𒁉]] Be Being, Es Bist  
 
+𓇬 𓈖 𓌷 𓂝 | true being, relality | Sein Mwahrheit
+𓇬 𓌴 𓐙 | true being, relality | 
+
+
 सही sahī σωστός sostós correct  
 
 𓂜𓈖 ein إِنْ ʾin ≠ إِنْ ʾin 𓃹 ∃    sein ≠ sans [[opposites]]  

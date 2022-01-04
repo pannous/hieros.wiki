@@ -9,6 +9,9 @@ Excessive prefix in myriad similar forms and meanings:
 𓏃 4th [[PRO]] > FORe/FRo/FROm/FROnt/fourth/4th/front  vs  
 𓏅 5th #xnt quint count cans  
 
+𓇥 Korb 𓇥𓂋 KᵠR => BR/[[PRO]] [[𓇨]] fruit   => WR/VR ?
+
+
 𓉐 𓂋 𓂻 | [[PRO]] … |  
 𓉐 𓂋 𓂻 | procession |  
 𓉐 𓂋 𓂻 | outcome | prōventus, проистека́ть proistekátʹ ++++  

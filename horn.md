@@ -1,4 +1,4 @@
-𓎛𓆰𓈖[[𓄏]]𓏤 horn  
+𓎛𓆰𓈖[[𓄏]]𓏤 horn  ≠ 𓄋
 
 Δ dorn ⇔ Δ corner ⇔ cornū “[[horn]]”  
 

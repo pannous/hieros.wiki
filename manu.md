@@ -1,7 +1,14 @@
-[𓂜](𓂜) manu  
+[[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿  
 𓏠𓈖𓇋𓄿[[𓂢]] a part of the arm  
 [[𓂟]] 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓀘  =  
 𓅓 [[𓂝]] 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓌙 𓀀  
 𓀀 ⲙⲙⲓⲛⲉ ↔ ⲙⲙⲓⲛ self ⇔ mine mone  
 
+
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬‎ ymn የማን yäman يَمِين‎ yamīn يمين‎ yimīn  Proto-Afroasiatic *yamin- 
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא‎ yammīnā ܝܡܝܢܐ‎ yammīnā  יָמִין‎ yāmîn
+𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם‎ yam 𐎊𐎎 ym ܝܡܐ‎ yammāʾ
+
 Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]  
+
+𓇛 𓅓 𓂝 | question | demando
