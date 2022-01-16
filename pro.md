@@ -8,15 +8,15 @@ Excessive prefix in myriad similar forms and meanings:
 𓇭 3rd/10 vs  
 𓏃 4th [[PRO]] > FORe/FRo/FROm/FROnt/fourth/4th/front  vs  
 𓏅 5th #xnt quint count cans  
-𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern <> 𓈞 𓏏 بَعِيد‎ baʿīd
+𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد‎ baʿīd  
 
 
-[[𓃾]] [[alpha]] < al pro ? 1 vs 1000
+[[𓃾]] [[alpha]] < al pro ? 1 vs 1000  
 
-𓇥 Korb 𓇥𓂋 KᵠR => BR/[[PRO]] [[𓇨]] fruit   => WR/VR ?
+𓇥 Korb 𓇥𓂋 KᵠR => BR/[[PRO]] [[𓇨]] fruit   => WR/VR ?  
 
-[[𓅷]] [[𓄿]] [[𓅓]] >> [[𓅱]]
-𓅷 𓄿 𓅓 𓂸 | foreskin | 
+[[𓅷]] [[𓄿]] [[𓅓]] >> [[𓅱]]  
+𓅷 𓄿 𓅓 𓂸 | foreskin |  
 
 
 𓉐 𓂋 𓂻 | [[PRO]] … |  
@@ -34,10 +34,10 @@ Excessive prefix in myriad similar forms and meanings:
 𓉐 𓂋 𓏏 𓂺 𓈓 | fruit  
 𓉐 𓂋 𓏏 𓂻 𓅓 𓂋 | from ...to | prej protho *promo- παρά pará -অৰ পৰা -or pora ἀπό apó ពី pii? frae 𓅓 𓂋 marh > nach?  
 
-𓄡 [[PRO]]creation
+𓄡 [[PRO]]creation  
 
-𓃀 [[PRO]] [[be]]- prefix ?
+𓃀 [[PRO]] [[be]]- prefix ?  
 𓃀 APO ἀπο as prefix similar or distinct to 𓇋 :  
 𓃀 𓍿 𓈖 𓏌 𓅱 𓂝 𓀀 | rebel | Aufständiger ապստամբ apstamb ἀποστάτης apostátēs 𓃀 𓈙 𓏏 𓍔 𓏏 𓅂 𓀐 𓏪  
 
-𓇋 𓂝 pro / [[faire]] ver- verb prefix irregular -> xeno or ø
+𓇋 𓂝 pro / [[faire]] ver- verb prefix irregular ⇨ xeno or ø  

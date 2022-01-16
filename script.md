@@ -20,7 +20,7 @@
 
 𓌨 𓂋 𓏏 𓂝 𓏛 𓏥 | writing materials | scrit < [[script]] graphit  
 
-𓇋 I < VI < VL < fur < [[writ]] < [[reed]] > [s](causative)reed
+𓇋 I < VI < VL < fur < [[writ]] < [[reed]] > [s](causative)reed  
 
 
 𓂧 𓂋 𓊪 𓂡 | make offering | darbieten drop…  

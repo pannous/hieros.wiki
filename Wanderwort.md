@@ -1,12 +1,12 @@
 Wandering loanword = Wanderwort ⋍  
 Cultural trade word = Kulturwort  
 
-# Wanderwort
+# Wanderwort  
 
 «A word that was spread among numerous languages and cultures, usually  
 in connection with trade, so that it becomes **impossible to establish its**  
-**original etymology**, or even its original language.»
-  -- [Wikipedia](http://en.wikipedia.org/wiki/Wanderwort) 18 Febr. 2007 
+**original etymology**, or even its original language.»  
+  -- [Wikipedia](http://en.wikipedia.org/wiki/Wanderwort) 18 Febr. 2007  
 
 Due to it's 3000 year prevalence, Egyptian was central in the distribution of Wanderwords.  
 In fact most known ancient Wanderwords have a representative in the Egyptian language, and many words in the Egyptian language are themselves super-regional words, connected to wide-spread and well known word-clusters.  
@@ -83,13 +83,13 @@ Excessive continuum:
 𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا‎ dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר‎ agúr  
 𓍑 𓏏 𓊌 𓅭 | crane | dzērve … 鶴 つる, tsuru … žeriav ⇔ ज़रूरत zarūrat צורך צֹרֶךְ‎ tsórekh (rock⇔need) सारस sāras  
 
-# Xeno
+# Xeno  
 Wanderwords not directly familiar to the English ear:  
 
-𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر‎ sowdâgar სოვდაგარი sovdagari соодагер sövdəgər সওদাগর śôwdagôr <> shop 
+𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر‎ sowdâgar სოვდაგარი sovdagari соодагер sövdəgər সওদাগর śôwdagôr ⇔ shop  
 
 𓃹 𓈖 𓈙 𓍄 սահնակ sahnak (sledge מִזְחֶלֶת‎ [mi](ma)zhelet) шейни́чка šejníčka >  са́нкі sánki, са́ні sáni  
-𓃹 𓈖 𓈙 𓍄 чана çana санки sanki sáňky@Czech,Chechen сань Proto-Slavic *sanь. + Tatar / Turkmen 
+𓃹 𓈖 𓈙 𓍄 чана çana санки sanki sáňky@Czech,Chechen сань Proto-Slavic *sanь. + Tatar / Turkmen  
 
 𓃀 𓎛 𓊃 𓄑 𓃔 | calf | becerro 𐰉𐰆𐰕𐰍𐰆‎ buzaɣu borjú > 𒀫 būru™  
 𓏏 𓍯 𓄿 𓀁 | claim | दावा dāvā® دَعْوَى‎ daʿwā < [[darben]] bedarfen > দাবী dabī դաւի dawi դավա dava @ Turk, ARAB etc  

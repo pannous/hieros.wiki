@@ -9,12 +9,12 @@
 [[☾☾☾]] ☽☽☽ տարի tari  three seasons = year! iteration!  
 [𓐍](𓐍) चन्द्रमाि [𓊹](𓊹)xandre-mai  (mah=moon@Persia)  
 
-𓇋 𓂝 𓎛 | moon | IAH yuè 月⺝ < ᠪᡳᠶᠠ biya@Manchu > ай ay @ Turk <> *āń(k) < •[blank](white)
-𓇋 𓂝 𓎛 | moon | wegen 𓂟 manu 𓇋 𓂝 𓎛 a'mount 𓇹 𓇺 <?> قَمَر qamar <> 𓇋 𓂝 [[ma]] verb prefix versus [[faire]] ver-
+𓇋 𓂝 𓎛 | moon | IAH yuè 月⺝ < ᠪᡳᠶᠠ biya@Manchu > ай ay @ Turk ⇔ *āń(k) < •[blank](white)  
+𓇋 𓂝 𓎛 | moon | wegen 𓂟 manu 𓇋 𓂝 𓎛 a'mount 𓇹 𓇺 <?> قَمَر qamar ⇔ 𓇋 𓂝 [[ma]] verb prefix versus [[faire]] ver-  
 
 
 
-𒀭𒂗𒍪 EN.ZU Sîn [[reverse]] <> Turk *āń(k) 
+𒀭𒂗𒍪 EN.ZU Sîn [[reverse]] ⇔ Turk *āń(k)  
 𒀭𒂗[[𒍪]] SU.EN Sîn စန်း can चन्द्र candra  𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god)  
 𒀭𒂗𒍪 SU.EN Sîn စန်း can 月光 ngie̍t-kông (night shine)  
 𒀭𒂗𒍪 SU.EN Sîn hënë סַהֲרָא‎ sahărā ⲟⲟϩ sahrā  

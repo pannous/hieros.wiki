@@ -1,22 +1,22 @@
 [[𒈣]] MArine  
 [[𒈬]] MU, moi, me  
 
-[[𓅓]][[𓁹]] ma.[[ge]] [[make]] < [[mir]] 𓁹 
+[[𓅓]][[𓁹]] ma.[[ge]] [[make]] < [[mir]] 𓁹  
 
-[[ⲙ]] μαι ~ moi verb suffix ( < [[mir]] )
+[[ⲙ]] μαι ⋍ moi verb suffix ( < [[mir]] )  
 
-[[ⲙ]] imperative
-[[𓂟]] < [[𓂞]] : ϯ => ϯⲙ da => [[dom]] : give me 𓂟 ⲙⲟⲓ ⲙⲁ- 
+[[ⲙ]] imperative  
+[[𓂟]] < [[𓂞]] : ϯ => ϯⲙ da => [[dom]] : give me 𓂟 ⲙⲟⲓ ⲙⲁ-  
 
 mai- Hausa adjective prefix:  mai dauɗa = dirty  
 ma- Austronesian adjective prefix:  malakí  = long / mega, maiklî = klein  
 ma- Arabic noun prefix =>  
 ma- Turk noun prefix  
 
-Ma as question particle
-ⲙⲏ      🇬🇷 interrog. do?, did?; whether < “really?” “verily?” :
-ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]
-mǎ ma 吗
+Ma as question particle  
+ⲙⲏ      🇬🇷 interrog. do?, did?; whether < “really?” “verily?” :  
+ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]  
+mǎ ma 吗  
 
 <!-- todo: better example L:) -->  
 𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة‎ কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  
@@ -104,8 +104,8 @@ As prefix
 
 𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | муҷозот [mu](ma)jozot сазо (sazo) ҷазо (jazo) (chastise)  
 
-ma- Austronesian verb prefix (vs -ín sipsipín ⋍ sippen ) mit- (with)
-magrasa greasy (from Spanish < crassus)
+ma- Austronesian verb prefix (vs -ín sipsipín ⋍ sippen ) mit- (with)  
+magrasa greasy (from Spanish < crassus)  
 makita  mak.ⲓⲁⲧ⳼ ido 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 matá (gucken)  
 marinig, (makiníg) ma.hearing ma.sense  
 mag-isíp make-sophie 𓋴[𓐟](𓐟)𓄿𓇋[[𓋷]]𓀁 sapiens (think)  
@@ -116,40 +116,40 @@ mabuhay √vita
 maglakád make-leg הָלַךְ‎ [[ha]]lákh walk  
 magbigáy make-give [[reverse]]  
 magtalì  make-tail / [[tie]] [[𓍿]]  
-malinis “clean” (make-line)
-maligo “to bathe” @lake
-mabasa (“to become wet”) @ wasser
-matapos “finish” @ top
-mabasag “to break 
-maabilidád capable (neo)
-maabyad mit Arbeit
-maadhika अधिक adhika addition => ambition
-maagap awake
-maagrabyado Spanish agraviado
-maahas  full of snakes
-maaklat w/r books
-maako <> mich, [[ego]]
-maalam <> lern learmed <?> 
-maalamát legendary
-maalat < halit < salt 𓈗
-maalon wavey 浪  lang4   
-maalintana attention
-maaliwalas light
-maalriw mal-ripe? sour <> raw=bad
-maamag moldy
-maamo     mild; meek; tame; 
-maanak child-rich 𓈖 𓐍 𓈖 𓀔 𓀀
-mababa basal, low mababaw
-mabaho(l) foul
-magakgak mag.gackling
-magilas galant
-magalang galant
-magaling great
-magastos (Spanish) costly
-magatas milky √galactose
-magawa keyi √can
-maginoo gentris (noble)
-magiting <> guti:hero
+malinis “clean” (make-line)  
+maligo “to bathe” @lake  
+mabasa (“to become wet”) @ wasser  
+matapos “finish” @ top  
+mabasag “to break  
+maabilidád capable (neo)  
+maabyad mit Arbeit  
+maadhika अधिक adhika addition => ambition  
+maagap awake  
+maagrabyado Spanish agraviado  
+maahas  full of snakes  
+maaklat w/r books  
+maako ⇔ mich, [[ego]]  
+maalam ⇔ lern learmed <?>  
+maalamát legendary  
+maalat < halit < salt 𓈗  
+maalon wavey 浪  lang4  
+maalintana attention  
+maaliwalas light  
+maalriw mal-ripe? sour ⇔ raw=bad  
+maamag moldy  
+maamo     mild; meek; tame;  
+maanak child-rich 𓈖 𓐍 𓈖 𓀔 𓀀  
+mababa basal, low mababaw  
+mabaho(l) foul  
+magakgak mag.gackling  
+magilas galant  
+magalang galant  
+magaling great  
+magastos (Spanish) costly  
+magatas milky √galactose  
+magawa keyi √can  
+maginoo gentris (noble)  
+magiting ⇔ guti:hero  
 
 𓌴 [[ma]] make?  
 
@@ -159,11 +159,11 @@ magiting <> guti:hero
 Even the word “mother”, one of the best preserved words of PIE / Eurasian can be derived via 'ma':  
 mother < ma.eidher 𐌰𐌹𐌸𐌴𐌹 aiþei ma.Eide alte eit äiti 𐌀𐌕𐌉 ati eiða  Finno-Karelian/Etruscan/Norse!  
 
-𓊿 غَرْب‎ ḡarb qərb غرب‎ ğarb ғарб ġarb  garp
-𓅆 [[ma]][[ga]]rabe مغرب‎ maǧréb ምዕራብ məʿrab מערבֿ‎ m (mayrev)
+𓊿 غَرْب‎ ḡarb qərb غرب‎ ğarb ғарб ġarb  garp  
+𓅆 [[ma]][[ga]]rabe مغرب‎ maǧréb ምዕራብ məʿrab מערבֿ‎ m (mayrev)  
 
-Affirmative ma~mit 
-[me](ma)[[gal]]o vs [pi](不)colo ?
-měi 每 vs 没 meí 末 mò
+Affirmative ma⋍mit  
+[me](ma)[[gal]]o vs [pi](不)colo ?  
+měi 每 vs 没 meí 末 mò  
 
 

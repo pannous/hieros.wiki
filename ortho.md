@@ -3,11 +3,11 @@ rekt > [[right]] > ortho [orthography](orthography)
 𓂋 𓐍 𓏏 𓏛  knowledge, amount, number|rekter, reach, recht ⇔ rechnen  
 𓂋 𓂧 𓇟||grow|[[reach]]/rich/reedj  
 
-𓆄 𓅱 𓏏 𓏤 
-𓆄 𓏏 𓏤 | right-doing, righteousness | ju'ti
+𓆄 𓅱 𓏏 𓏤  
+𓆄 𓏏 𓏤 | right-doing, righteousness | ju'ti  
 
 
-[[great]] > ortho ⲁⲣⲉⲧⲏ    🇬🇷 f. goodness, virtue, valor,excellence,  ARISTO arier erst... ur first 1) ↔ Mars
+[[great]] > ortho ⲁⲣⲉⲧⲏ    🇬🇷 f. goodness, virtue, valor,excellence,  ARISTO arier erst... ur first 1) ↔ Mars  
 
 
 𓃀 𓅱 𓌴 𓐙 | truth | [[bu]]math > אמת‎ emét  

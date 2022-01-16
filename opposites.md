@@ -10,7 +10,7 @@ Examples:
 [[guest]] : host  
 balt : black  
 caldus(warm) : cold  
-vostok : west  ([[𓋀]]𓏏𓏏𓈉 “side” < •thide 𓏏𓏏𓈉 <> tide ?)  
+vostok : west  ([[𓋀]]𓏏𓏏𓈉 “side” < •thide 𓏏𓏏𓈉 ⇔ tide ?)  
 drag : trag : tura (push) tear  
 day [[𒌓]] : iḍ (night)  
 zzifi f day vs zzifi m night vs  
@@ -22,8 +22,8 @@ pull : pellere, pulsāre > push
 
 bien/bono/bonito : bane(ruin,curse)  
 
-𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad <> [[bend]]
-𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]
+𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad ⇔ [[bend]]  
+𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]  
 𓃀 𓈖 𓇋 𓏏 𓇜 𓏛 sweet : 𓃀 𓇋 𓈖 𓅪 •foul  
 𓃀 𓇋 𓈞 𓄑 𓀁 good deed : 𓃀 𓇋 𓈖 𓅪 evil  
 𓃀 𓅱 𓄤 𓆑 𓂋 beauty / goodness : 𓃀 𓇋 𓈖 𓅪 evil  

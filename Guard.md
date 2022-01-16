@@ -16,8 +16,8 @@ bind
 𓈖 𓉔 𓅱 | the protection (of king's arm) |  
 
 
-𓋾 𓈎 𓏏 | sceptre | ~? ḫapṭu > ḫaṭṭu  [[𒄑]][[𒉺]] hattu < guard
-𓋾 𓈎 𓏏 | sceptre | კვერთხი ḳvertxi √[[guard]] 𓈎 qvr
+𓋾 𓈎 𓏏 | sceptre | ⋍? ḫapṭu > ḫaṭṭu  [[𒄑]][[𒉺]] hattu < guard  
+𓋾 𓈎 𓏏 | sceptre | კვერთხი ḳvertxi √[[guard]] 𓈎 qvr  
 
 𓃀 𓎂 𓄿 | protect  
 𓅓 𓂝 𓎡 𓏏 𓏛 | protection | (𓅓 bird 𓂞 da ) => proto  

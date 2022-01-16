@@ -2,7 +2,7 @@
 𒉣𒈨 ABGAL sage  
 𒃲 Gula [[𓃡]] [[𒌨]] ḪUL ?  
 
-[[𒃲]] [golěmъ](https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/gol%C4%9Bm%D1%8A_
+[[𒃲]] [golěmъ](https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/gol%C4%9Bm%D1%8A_  
 
-me[[gal]]o ⇔ Menge mega
+me[[gal]]o ⇔ Menge mega  
 სიმაღლე simɑɣlɛ [[sym]][egalo](equal) ⇔ 𓋴𓂋𓏮𓃱 (height)  

@@ -1,6 +1,6 @@
 Kartvelian languages belong to the [Eurasian](Eurasian) superfamily :  
 
-Kartvelian languages belong to the [[Caucasian]] loanword sphere
+Kartvelian languages belong to the [[Caucasian]] loanword sphere  
 
 [Georgian](https://github.com/pannous/hieros/blob/master/dicts/swadesh/georgian.tsv) Pronouns  
 

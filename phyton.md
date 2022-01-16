@@ -15,9 +15,9 @@ python
 𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | •corsbat > 懲罰 ちょうばつ chōbatsu 処罰 しょばつ shobatsu 刑罰 けいばつ keibatsu > 처벌 cheobeol  
 
 
-indirect spelling of python via
-𓆑 𓏏 𓏏 𓄪 | lint | 
-𓊪 𓂧 𓋴 𓅱 𓄪 𓏤 | back | podγ ~ back
-𓊪 𓂧 𓋴 𓅱 𓄩 𓏤 | back, spine | 
-𓄩 𓏏 𓏤 | honour | почит počit QED 
-𓄩 𓏏 𓏤 | honour | почте́ние počténije 
+indirect spelling of python via  
+𓆑 𓏏 𓏏 𓄪 | lint |  
+𓊪 𓂧 𓋴 𓅱 𓄪 𓏤 | back | podγ ⋍ back  
+𓊪 𓂧 𓋴 𓅱 𓄩 𓏤 | back, spine |  
+𓄩 𓏏 𓏤 | honour | почит počit QED  
+𓄩 𓏏 𓏤 | honour | почте́ние počténije  

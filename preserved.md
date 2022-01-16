@@ -31,7 +31,7 @@ word | meaning | preserved variants
 [[𓐍]] [[𓏏]] [[𓊮]] | fire | ቃጥሎ ḳaṭlo => qâdach קדח … [[𓊮]]  
 𓐍 𓏏 𓅓 𓋩 𓂡 | seal | חותם‎ khotam  خَتْم‎ ḵatm Ketten ⇔ 𓋴 𓍑 𓏏 𓅱 𓋩 signet  
 𓐝 𓂝 𓎼 𓄿 𓄝 | skirmisher | Mnauisha مناوشة (?)  
-𓄿 𓊃 𓐎 | bald | أَصْلَع‎ ʾaṣlaʿ <> ash white bald [[eagle]]
+𓄿 𓊃 𓐎 | bald | أَصْلَع‎ ʾaṣlaʿ ⇔ ash white bald [[eagle]]  
 𓐣 𓅱 𓂝 𓏏 𓏯 | shell (to hold ink ?) | davat@Hindi,Persi,Arab  
 𓂋 𓐍 𓏏 𓂝 | wash (clothes) | rachats@HEB  
 𓂧 𓇬 𓈖 𓌒 | stretch (bow) | מיד tâmîyd ?  
@@ -51,8 +51,8 @@ word | meaning | preserved variants
 𓈖 𓊪 𓅮 𓄿 𓅱 𓏥 𓏲 | umbilical cord | 𐭭𐭠𐭯𐭪‎ nāfag नाभि nā́bhi Nabel𓏲 PIE: h₃nobh-ilos  
 𓃀 𓅮 𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋 | lake | bairkati Arabic 'Birket' !! بركة vs البحيرة +++(-?) very shallow reading!  
 
-preserved proper nouns:
-𓃀 𓅮𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋  lake ‘bairkati Arabic ‘Birket‘ !! بركة vs البحيرة 
+preserved proper nouns:  
+𓃀 𓅮𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋  lake ‘bairkati Arabic ‘Birket‘ !! بركة vs البحيرة  
 
 also see [[wanderwort]]  
 

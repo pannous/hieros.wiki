@@ -1,8 +1,8 @@
 [𓄟](𓄟) ⋍ 𒈩?  
 [[𓏶]]  
-[[𒈦]] MAŠ mushù ĝeš [[𒄑]]𒈦 gişşu "tree" <> mushù 木树 mes-tree  
+[[𒈦]] MAŠ mushù ĝeš [[𒄑]]𒈦 gişşu "tree" ⇔ mushù 木树 mes-tree  
 𒈦≠[[𒑏]] = 1/2 meš meso middle Mitte [[µ]]Ti [[𓏶]] [[𓄟]] Mes (Tree of life) [[𒄑]] vs  
 [[𒈨𒌍]] MES masses mehrzahl Massen  
 𓏪 [[𓏥]] 𓏼  
-[mus](https://en.wiktionary.org/wiki/-mus#Finnish) <> [[ma]]
-[mus](https://en.wiktionary.org/wiki/-mus#Finnish) <> -[[ism]]
+[mus](https://en.wiktionary.org/wiki/-mus#Finnish) ⇔ [[ma]]  
+[mus](https://en.wiktionary.org/wiki/-mus#Finnish) ⇔ -[[ism]]  

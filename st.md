@@ -8,7 +8,7 @@
 [[𓊍]] [[stair]] (chair) [[step]] stapel stack stow store aside  
 [[𓊃]] ⋍ zu 之在住隹 [shut](stand) steingja stänga √Stange  *stegʰ sting stiff  
 [[𓅹]] 𐍃𐌹𐍄𐌻𐍃 sead@Irish settle Sitz sitas stilt  (with S [[𓈙]])  
-[[𓍞]] straighten? s'raise
+[[𓍞]] straighten? s'raise  
 𓏏𓅱𓏏[[𓀾]] statue [[totem]] [[title]]  
 𓈙𓏏𓍔 (ver)steckt (ver)staut ⇔ stored ⇔ stories mysterious מֻסְתָּר‎ mustar ma.star 𓇼  
 ⇔ stock stick [[stab]] staff [[stamp]]  
@@ -16,7 +16,7 @@
 
 [[𓐓]] strike 𓋴𓐓𓌇 struck straighten vs 𓋴𓈎𓂋𓐓𓋹𓀏 escord [[slave]]  
 
-𓅱 𓍿 𓊃 𓍞 𓂡 | raise, lift up | wncza <> 𐎐𐎌𐎀 nšả nostaa@Uralic
+𓅱 𓍿 𓊃 𓍞 𓂡 | raise, lift up | wncza ⇔ 𐎐𐎌𐎀 nšả nostaa@Uralic  
 
 𓍿𓊃𓍞𓂝 raise, lift up, set up ⇔ zieh!  
 𓍼 𓂻||set out, depart (to)|ziehen  
@@ -45,4 +45,4 @@ hinstell նստել n[stel](stell) 𐎐[[𐎌]]𐎀 nšᵗả ასწევს
 𓋴 𓍊 𓏛 set in order, settle (endowment), confirm  
 
 
-set => flat, simple ?    سَادَج‎ (sādaj) *sādag ساده‎ sāda
+set => flat, simple ?    سَادَج‎ (sādaj) *sādag ساده‎ sāda  

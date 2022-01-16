@@ -61,8 +61,8 @@ Korean: 사브르 (sabeureu)
 𓋴 𓏇 𓇋 𓄛 𓏤 | whip | smiter EN مشحاطة‎ mšḥāṭa (machete?) шадд šadd μάστιξ [má](ma)stix ?  
 𓋴 𓏇 𓇋 𓄛 𓏤 | whip | •sgamitır < қамшы qamşı ≠ scimitar !!?!  
 
-𓄟 𓐍 𓅂 𓍉 | adze | mesker Messer machete > מַעֲצָד‎ ma'atad  σκέπαρνον sképarnon ---
-𓄟 𓐍 𓅂 𓍉 𓇼 | constellation of the Plough | Metzgan Haxan ← / Haxe !?!
+𓄟 𓐍 𓅂 𓍉 | adze | mesker Messer machete > מַעֲצָד‎ ma'atad  σκέπαρνον sképarnon ---  
+𓄟 𓐍 𓅂 𓍉 𓇼 | constellation of the Plough | Metzgan Haxan ← / Haxe !?!  
 
 𓌳 𓄿 𓇋 𓇋 𓐎 𓏏 𓆱 | sheath (of sword) | sheath! ⇔Ⲋϛ  
 

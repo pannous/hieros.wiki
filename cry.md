@@ -12,12 +12,12 @@ cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ hu
 𓎛𓅱𓏮𓀁 proclaim ⋍ κηρύσσω (kērússō) √cry  
 𓎛𓅨𓂋𓅱𓀁 speak ill?, decry?  
 
-𓇥 𓂋 𓇋 𓇋 𓏏 𓅭 | kite (bird) | cryd kite 
-[[𒀝]] / [[𓄿]] AK/AR h₃érō < cry 
-[[𓅥]] [[heron]] < cry 𓅣𓅤 <> crow crane kranich …
-[[𓅃]] [[Horus]] < cry
-[[𓅆]] [[Greif]] < cry
-[[𓅂]] [[Tier]] > cry ?
+𓇥 𓂋 𓇋 𓇋 𓏏 𓅭 | kite (bird) | cryd kite  
+[[𒀝]] / [[𓄿]] AK/AR h₃érō < cry  
+[[𓅥]] [[heron]] < cry 𓅣𓅤 ⇔ crow crane kranich …  
+[[𓅃]] [[Horus]] < cry  
+[[𓅆]] [[Greif]] < cry  
+[[𓅂]] [[Tier]] > cry ?  
 
 
 𓋴𓃀𓎛𓄑𓀁 cry out|speak/sprech!  

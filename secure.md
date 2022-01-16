@@ -46,5 +46,5 @@
 𓐍 𓊃 𓂋 𓎝 𓍼 𓂡 | dispel, drive away ( evil etc ), clear (a road), remove (dirt) | chaser wächt / curser whex / /securen  
 𓐓 𓋹 | captive, living prisoner | securei / _san  
 
-𓄿 𓋴 𓐍 𓌴 | sickle | a'Sichel
-𓄿 𓋴 𓐍 𓌳 | reap | a'secāre <> secure
+𓄿 𓋴 𓐍 𓌴 | sickle | a'Sichel  
+𓄿 𓋴 𓐍 𓌳 | reap | a'secāre ⇔ secure  

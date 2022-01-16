@@ -1,28 +1,28 @@
 𓃶 vs 𓃙  
 
-𓃵 ibex > 𓇋 𓃀 𓏡 𓅱 𓃲
-𓃶 bock boc/boz > oc/oz <> bos ox 𓃒
-𓃙 goats gat/gaz 𓃴 gazelle kaz/kat kid cattle 𓃒 𓃙 ⋍ 𓃔 cow <> gavr 𓃙 caprico
+𓃵 ibex > 𓇋 𓃀 𓏡 𓅱 𓃲  
+𓃶 bock boc/boz > oc/oz ⇔ bos ox 𓃒  
+𓃙 goats gat/gaz 𓃴 gazelle kaz/kat kid cattle 𓃒 𓃙 ⋍ 𓃔 cow ⇔ gavr 𓃙 caprico  
 
 
-# ibex 𓃵 > 𓃲 > 𓃶
+# ibex 𓃵 > 𓃲 > 𓃶  
 𓇋 𓃀 𓏡 𓅱 𓃲 | Barbary sheep | ewe ovis  
-𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ewe / ibra ibex bock 
+𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ewe / ibra ibex bock  
 
-# Bock
-𓃵 ibex bok Bock באָק 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi [[goat]] 
+# Bock  
+𓃵 ibex bok Bock באָק 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi [[goat]]  
 
-the connection between bock and bos or goat and cattle becomes apparent:
-𓇬 𓈋 𓏌 | goats | [[𒇻]] <> Gut Güter goods +
-𓇬 𓈋 𓃒 𓏥 | short-horned cattle |
+the connection between bock and bos or goat and cattle becomes apparent:  
+𓇬 𓈋 𓏌 | goats | [[𒇻]] ⇔ Gut Güter goods +  
+𓇬 𓈋 𓃒 𓏥 | short-horned cattle |  
 
 
 羔着 gāo-zhao koza Geiß-zoon [𓋹](𓋹) 翔  gāo-zhao2/zhe/zhu4/zhuo2  
 羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]] Semitic *gadi̯! ጃዲ ⇔ [[cattle]]  haedus <?> hēcen hoekijn  
 
-коза koza geiz 𐌲𐌰𐌹𐍄𐍃 (gaits), γίδα (el) f (gída), γίδι (el) n (gídi) Geiss geiz ziga reverse : Ziege, Geiß kecske geit 
-koza kozel казёл m (kazjól) каза́ f (kazá) kòza გაზაჼ (gazã) газа gaza ဆိတ် hcit Estonian: kits 
-κατσίκα katsíka качака (kač̬ak̬a) ქოშიკი (košiḳi) ქოშატი (košaṭi) [[ge]]ziege سخل‎ saχel ?
+коза koza geiz 𐌲𐌰𐌹𐍄𐍃 (gaits), γίδα (el) f (gída), γίδι (el) n (gídi) Geiss geiz ziga reverse : Ziege, Geiß kecske geit  
+koza kozel казёл m (kazjól) каза́ f (kazá) kòza გაზაჼ (gazã) газа gaza ဆိတ် hcit Estonian: kits  
+κατσίκα katsíka качака (kač̬ak̬a) ქოშიკი (košiḳi) ქოშატი (košaṭi) [[ge]]ziege سخل‎ saχel ?  
 
 
 着 zhao @ zhao.kur.os zagros -- Sagartians 𐎠𐎿𐎥𐎼𐎫 Asagarta  
@@ -31,30 +31,30 @@ koza kozel казёл m (kazjól) каза́ f (kazá) kòza გაზაჼ (ga
 names of domesticated animals are often connected to capturing and head-count.  
 Following this observation, can we find goat < caput, sheep < Schopf?  
 
-𓇬 𓈋 𓏌 | goats | goayr gavr caprã chèvre Schaf 𓈉 <> 𓈋 gorge > каир kajir քաղ kʿał  
-𓇬 𓈋 𓏌 | goats | GoaTaler 𓈋 •dvl 着 ɖɨʌ ʈɨʌH дегӏен Geteilt çatal cuttlery [[cut]]
+𓇬 𓈋 𓏌 | goats | goayr gavr caprã chèvre Schaf 𓈉 ⇔ 𓈋 gorge > каир kajir քաղ kʿał  
+𓇬 𓈋 𓏌 | goats | GoaTaler 𓈋 •dvl 着 ɖɨʌ ʈɨʌH дегӏен Geteilt çatal cuttlery [[cut]]  
 
-𓋴 [[𓃜]] [[𓃛]] [[sheep]] 
+𓋴 [[𓃜]] [[𓃛]] [[sheep]]  
 
 Goat < [[kurd]] karitsa خَرُوف‎ ḵarūf gwidr 𐍅𐌹𐌸𐍂𐌿𐍃 wiþrus widder ⇔ Futter? feet?  
 Goat ⇔ [[Lamm]] Lämmer 𐎛𐎎𐎗 ỉmr  𓂋?  
 
-𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ibra ewe bock > 𓃀 𓃙 berx [[lamb]]
+𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ibra ewe bock > 𓃀 𓃙 berx [[lamb]]  
 
-bock > αἴξ ?
-𓃵 ibex bok Bock באָק بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi 
-𓃶 αἴξ aíx այծ ayc αἶγες عنزة ʿanze 𒍚 enzu 𓇬 #wn 𓇬𓈋𓏌 𒍚 ÙZ uzud antx ahuntz@Basque! <> مَاعِز māʿiz ಮೇಕೆ mēke <> mbuzi
-𓃶 αἴξ [[ma]]uz مَاعِز‎ māʿiz עֵז ez āzis ožka ožys эчки eçki ئۆچكە‎ öchke  echki өшкү öşkü
-𓃙 агнѧ agnę (lamb)
-𓃶 •nagar 𓈖 𓂋 𓄫 𓏲 𓄀 ibex •aïngagross αίγαγρος <> 牛
+bock > αἴξ ?  
+𓃵 ibex bok Bock באָק بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi  
+𓃶 αἴξ aíx այծ ayc αἶγες عنزة ʿanze 𒍚 enzu 𓇬 #wn 𓇬𓈋𓏌 𒍚 ÙZ uzud antx ahuntz@Basque! ⇔ مَاعِز māʿiz ಮೇಕೆ mēke ⇔ mbuzi  
+𓃶 αἴξ [[ma]]uz مَاعِز‎ māʿiz עֵז ez āzis ožka ožys эчки eçki ئۆچكە‎ öchke  echki өшкү öşkü  
+𓃙 агнѧ agnę (lamb)  
+𓃶 •nagar 𓈖 𓂋 𓄫 𓏲 𓄀 ibex •aïngagross αίγαγρος ⇔ 牛  
 
-kid 𓄡 𓄡𓇋𓇋𓂋𓏏𓀔 [chird](child) [[PRO]]creation
+kid 𓄡 𓄡𓇋𓇋𓂋𓏏𓀔 [chird](child) [[PRO]]creation  
 
-𓃙 kid goat <>
+𓃙 kid goat ⇔  
 𓐍𓏤[[𓀔]] child  
 𓎡 𓏏 𓅪 | youth | KID 𓅪 Kindheit  
 
-Ziege@Zagros ציג‎
+Ziege@Zagros ציג‎  
 
 The wild bezoar ibex of the Zagros Mountains is the likely original ancestor of probably all domestic goats today.[6]  
 
@@ -88,8 +88,8 @@ Non-Indo-European root nouns in Germanic: evidence in support of the Agricultura
 
 fair enough  
 
-UD5	| [[𒍚]] | uzud⋍αἶγες ([[goat]])  𓇬 #wn عنزة ʿanze 𒍚 enzu αἶγ
-UDU	| [[𒇻]] | Eud < gut/goat  [[goat]] ( 𓇬 + “gut”)
+UD5	| [[𒍚]] | uzud⋍αἶγες ([[goat]])  𓇬 #wn عنزة ʿanze 𒍚 enzu αἶγ  
+UDU	| [[𒇻]] | Eud < gut/goat  [[goat]] ( 𓇬 + “gut”)  
 
 
 αἶγες ⇔ phaigs ⇔ Bock ⇔ fuck? (αἶγες ⇔ geile sau?)  
@@ -97,8 +97,8 @@ UDU	| [[𒇻]] | Eud < gut/goat  [[goat]] ( 𓇬 + “gut”)
 Instruments: guitar, gaita ?  
 https://en.wiktionary.org/wiki/gaita#Portuguese  
 
-boz/boc < •bozc < [[bu]]ziege <> berg part? gebirge <?> caprico
+boz/boc < •bozc < [[bu]]ziege ⇔ berg part? gebirge <?> caprico  
 The wild BEZOAR ibex of the Zagros Mountains is the likely original ancestor of probably all domestic goats today.[6]  
 
-𓈋 gap ġeap ġeap [[ge]]opening <> capri/corn > gavrⁿ > [[horn]] 𓈋 <> 
-𓄋 պոզ poz bock <> part 𓄋𓊪𓏲𓏏𓏴𓀁 ?
+𓈋 gap ġeap ġeap [[ge]]opening ⇔ capri/corn > gavrⁿ > [[horn]] 𓈋 ⇔  
+𓄋 պոզ poz bock ⇔ part 𓄋𓊪𓏲𓏏𓏴𓀁 ?  

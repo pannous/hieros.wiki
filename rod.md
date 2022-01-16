@@ -1,6 +1,6 @@
 [[𓈘]] rod = river in Persian  
 [[𓈐]] road 𓍯𓏏𓈐  
-[[𓏱]] rod <> rott in 𓅓𓏱𓏏 Mwrt murder <> marode
+[[𓏱]] rod ⇔ rott in 𓅓𓏱𓏏 Mwrt murder ⇔ marode  
 
 𒍏 urud erz  
 𒍐 urud copper rod  

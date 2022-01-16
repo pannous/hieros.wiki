@@ -4,7 +4,7 @@
 
 𓅐 𓏏 𓁐   mother|Mut.IA  
 𓅐 𓏏 𓁐   mother [[nature]] (vulture)  
-𓄟 𓋴 𓏏 𓁒  maestra / mesther / mother mistress  (Marista?)
+𓄟 𓋴 𓏏 𓁒  maestra / mesther / mother mistress  (Marista?)  
 𓂝 𓅓 𓂝 𓏏 𓈇 𓏥|a'MUD|mud Matsch < mulch < muldeins < 𐌼𐌿𐌻𐌳𐌴𐌹𐌽𐍃  
 𓂸 𓏏 𓁐   mother|Schamuts חָמוֹת < 𓈙 𓅓 𓏏 Schwiegermutter > ϣⲱⲙⲓ  
 𓂸 𓏏 𓁐   mother|parent > 𓂸 penith  

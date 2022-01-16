@@ -1,6 +1,6 @@
-[[𓉔]] hut house heim hall 
-[𓎛](𓎛) Ḫ 
-[[𒄩]] Ḫa > [[𒄷]] ḫū   
+[[𓉔]] hut house heim hall  
+[𓎛](𓎛) Ḫ  
+[[𒄩]] Ḫa > [[𒄷]] ḫū  
 [[ה]] ha < the  article  
 
 H is the final destination (before ø) of many sound change erosions over time,  

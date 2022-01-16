@@ -72,7 +72,7 @@ hut 𓉗 => shed
 guild/gold/Geld => skéltis Schuld  
 Himmel ⇨ schimmer => shine <= Son™ ??  
 dreel(wheel) ⇨ control  
-word => swear (answer, Antwort)
+word => swear (answer, Antwort)  
 creel 𓐍𓈖𓏛 ⇨ 𓋴𓈖 𓐍𓈖𓏛 control ©  
 moot ⇨ [[smooth]] 𓋴 𓈖 𓂝 𓂝 𓏞 𓏛  
 way ⇨ convey  

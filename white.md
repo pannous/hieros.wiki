@@ -1,7 +1,7 @@
 see  
 
-𓄿 𓏏 𓀜 | blanch | √[[white]] <> 
-𓄿 𓊃 𓐎 | bald | weiß(lich) > أَصْلَع‎ ʾaṣlaʿ 
+𓄿 𓏏 𓀜 | blanch | √[[white]] ⇔  
+𓄿 𓊃 𓐎 | bald | weiß(lich) > أَصْلَع‎ ʾaṣlaʿ  
 
 [[𓊮]][[𓍑]] fired pyro > φιαρός phiarós >  
 B-R-T 𓃀𓈎[[𓆭]] [[bright]] > պայծառ paycaṙ  בהיר‎ bahyr בהירה‎ behira  

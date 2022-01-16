@@ -1,36 +1,36 @@
 C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] merito morality µWahrheit math [[measure]]  
 
-𓁧 Ma'at 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 judgement
-𓁦 Ma'at 𓌴 𓐙 𓂝 𓏏 𓏯 𓏜     truth <> 𓅓 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 truly …
+𓁧 Ma'at 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 judgement  
+𓁦 Ma'at 𓌴 𓐙 𓂝 𓏏 𓏯 𓏜     truth ⇔ 𓅓 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 truly …  
 
-Ma'at mꜣꜥt /ˈmuʀʕat/ Wahrheit, morals …
+Ma'at mꜣꜥt /ˈmuʀʕat/ Wahrheit, morals …  
 
-Ma'at 𓁧 Justice 𓋬 Truth [[Order]] Harmony opposed [[𓁣]] [[Chaos]], lies, [[evil]] and violence "[Isfet](bad)" **
+Ma'at 𓁧 Justice 𓋬 Truth [[Order]] Harmony opposed [[𓁣]] [[Chaos]], lies, [[evil]] and violence "[Isfet](bad)" **  
 
-ⲙⲉ / ⲙⲉⲉ  "truth, justice" 
-ⲙⲏⲓ , ⲙⲉⲓ       f. truth, justice; true person
-ⲙⲏⲓ      adj. truthful, righteous; real,genuine
+ⲙⲉ / ⲙⲉⲉ  "truth, justice"  
+ⲙⲏⲓ , ⲙⲉⲓ       f. truth, justice; true person  
+ⲙⲏⲓ      adj. truthful, righteous; real,genuine  
 
 
-Ma as question particle
-ⲙⲏ      🇬🇷 interrog. do?, did?; whether < “really?” “verily?” :
-ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]
-mǎ ma 吗
+Ma as question particle  
+ⲙⲏ      🇬🇷 interrog. do?, did?; whether < “really?” “verily?” :  
+ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]  
+mǎ ma 吗  
 
-# moral
+# moral  
 
-Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during the New Kingdom of Egypt, having lost the feminine ending t.
+Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during the New Kingdom of Egypt, having lost the feminine ending t.  
 
-𓌴 𓐙 𓂝 𓏛 | good | mirë@Albanian <> moral maat
+𓌴 𓐙 𓂝 𓏛 | good | mirë@Albanian ⇔ moral maat  
 
-ⲙⲏⲓ •ה•mony Harmony 
+ⲙⲏⲓ •ה•mony Harmony  
 
 [[𒈦]]𒈦 mašmaššu (magician) ⇔ [[math]] 𓋬 mathematics [[magic]] [[charm]]  
 
-𓌴 𓐙 𓂝 𓏏 𓏯 𓏜 | truth | <> good
-𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 | (adv.) truth, right-doing, righteousness, justice, rightness, orderly management | 
+𓌴 𓐙 𓂝 𓏏 𓏯 𓏜 | truth | ⇔ good  
+𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 | (adv.) truth, right-doing, righteousness, justice, rightness, orderly management |  
 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 | (dual) judgement | maat > measure  
-𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 | (dual) judgement | deem doom reverse
+𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 | (dual) judgement | deem doom reverse  
 
 𓁦 מְצִיאוּת‎ metzi'út ma[[seid]] 𓋬 ⇔ Dasein (reality; existence)  
 𓁦 מְצִיאוּת‎ metzi'út ממשות‎ mamashút mathematics  
@@ -97,7 +97,7 @@ Maat ⇔ [[machete]] ⇔ Macht
 𓊹 [𓍛](𓍛) 𓆄||Prophet of Maat| ⇔ Hermes?  
 
 
-#math <> [[ma]].TRUTH  
+#math ⇔ [[ma]].TRUTH  
 Ⱅ   Tvrido  Т   /t/     Tvrьdo  Tverdo  solid/hard/surely/truly ⇔  tau τ [[2]]  
 ճշմարտություն  çəʃmɑɾtutʰjun   c'est 𓌴𓐙𓂝𓏏𓏯𓏜 𓁦  -[[𐌾]]𐌰𐌽 ⋍ -[[tion]]  
 
@@ -115,138 +115,138 @@ Maat ⇔ [[machete]] ⇔ Macht
 
 𓆷 𓄿 𓏲 𓄹 𓏥 | weight, worth, value |  
 
-# mortal movements? moments of truth?
+# mortal movements? moments of truth?  
 
- Maat was the goddess who personified these concepts and regulated the stars, seasons, and the actions of mortals and the deities who had brought order from chaos at the moment of creation. 
+ Maat was the goddess who personified these concepts and regulated the stars, seasons, and the actions of mortals and the deities who had brought order from chaos at the moment of creation.  
 
-𓅓𓏱𓏏 Mord <?> 𓁧 [[Maat]] mꜣꜥt /ˈmuʀʕat/ 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 judgement (at death?), moment of truth?
+𓅓𓏱𓏏 Mord <?> 𓁧 [[Maat]] mꜣꜥt /ˈmuʀʕat/ 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 judgement (at death?), moment of truth?  
 
 maat music mystic?  
 
-ⲙⲏⲓ •ה•mony Harmony <> munter?
+ⲙⲏⲓ •ה•mony Harmony ⇔ munter?  
 
-Amore 𓌹[𓌸](𓌸)[𓌻](𓌻)𓂋 ?
+Amore 𓌹[𓌸](𓌸)[𓌻](𓌻)𓂋 ?  
 
-Wahrheit <> worthy(ness)  
+Wahrheit ⇔ worthy(ness)  
 
-# Opposites
-Dual opposites of Ma'at was
+# Opposites  
+Dual opposites of Ma'at was  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | [[Chaos]] [[Bad]] [[Evil]]  
 [[Thoth]] versus [[Seth]] 𓁣 Monthu Monster  
-Later, when most goddesses were paired with a male aspect, her masculine counterpart was Thoth, as their attributes are similar. In other accounts, Thoth was paired off with Seshat, goddess of writing and measure, who is a lesser-known deity. 
+Later, when most goddesses were paired with a male aspect, her masculine counterpart was Thoth, as their attributes are similar. In other accounts, Thoth was paired off with Seshat, goddess of writing and measure, who is a lesser-known deity.  
 
-# Maria and Joseph ?
-mꜣꜥt > /ˈmuʀʕa/ ⲙⲉⲓ
-𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | [[Chaos]] [[Bad]] [[Evil]]
+# Maria and Joseph ?  
+mꜣꜥt > /ˈmuʀʕa/ ⲙⲉⲓ  
+𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | [[Chaos]] [[Bad]] [[Evil]]  
 
-# Mose ?
-mꜣꜥt > ⲙⲉⲓ [[Mose]] ?
-ⲙⲉⲉ  "truth, justice" 
+# Mose ?  
+mꜣꜥt > ⲙⲉⲓ [[Mose]] ?  
+ⲙⲉⲉ  "truth, justice"  
 
-# Murat
-Murat مُرَادْ‎ murād    A male given name from Arabic which means "the goal, the aim".
+# Murat  
+Murat مُرَادْ‎ murād    A male given name from Arabic which means "the goal, the aim".  
 
-# ≠ morast
-Murat մօրատ (mōrat), մուրատ (murat, “mud, marsh”), alternative forms of մօր (mōr). 
+# ≠ morast  
+Murat մօրատ (mōrat), մուրատ (murat, “mud, marsh”), alternative forms of մօր (mōr).  
 
-Causative forms:
-𓋴 𓐙 𓂝 𓏛 𓊤 | justify (the dead, the living) | syMaathe™ <<  vs δικαιολογώ dikaiologó
+Causative forms:  
+𓋴 𓐙 𓂝 𓏛 𓊤 | justify (the dead, the living) | syMaathe™ <<  vs δικαιολογώ dikaiologó  
 
-𓃹 𓈖 𓌷 𓂝 𓏜 | true being, reality | syn-maot maat מְצִיאוּת‎ metzi'út
+𓃹 𓈖 𓌷 𓂝 𓏜 | true being, reality | syn-maot maat מְצִיאוּת‎ metzi'út  
 
-𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti maat?  契約 gyeyak 계약 חוזה‎ khozé qad ~ عَقْد ʿaqd ~ akt 
-
-
-The 42 Laws Of Ma’at (Negative Confessions)
-
-The 42 Laws of Ma’at – Negative Confession (also known as The Declaration of Innocence) is a list of 42 sins that the soul of the deceased can honestly declare it has never committed when it stands for judgment in the afterlife. The most famous list comes from The Papyrus of Ani. This is a text of The Egyptian Book of the Dead, prepared for the priest Ani of Thebes (c. 1250 BCE).
-
-1- I have not committed sin
-2- I have not committed robbery with violence
-3- I have not stolen
-4- I have not slain men and women
-5- I have not stolen food
-6- I have not swindled offerings
-7- I have not stolen from God(s)
-8- I have not told lies
-9- I have not carried away food
-10- I have not cursed
-11- I have not closed my ears to truth
-12- I have not committed adultery
-13- I have not made anyone cry
-14- I have not felt sorrow without reason
-15- I have not assaulted anyone
-16- I am not deceitful
-17- I have not stolen anyone’s land
-18- I have not been an eavesdropper
-19- I have not falsely accused anyone
-20- I have not been angry without reason
-21- I have not seduced anyone’s wife
-22- I have not polluted myself
-23- I have not terrorized anyone
-24- I have not disobeyed the law
-25- I have not been excessively angry
-26- I have not cursed God
-27- I have not behaved with violence
-28- I have not caused disruption of peace
-29- I have not acted hastily or without thought
-30- I have not overstepped my boundaries of concern
-31- I have not exaggerated my words when speaking
-32- I have not worked evil
-33- I have not used evil thoughts, words or deeds
-34- I have not polluted the water
-35- I have not spoken angrily or arrogantly
-36- I have not cursed anyone in thought, word or deed
-37- I have not placed myself on a pedestal
-38- I have not stolen that which belongs to God
-39- I have not stolen from or disrespected the deceased
-40- I have not taken food from a child
-41- I have not acted with insolence
-42- I have not destroyed property belonging to God
+𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti maat?  契約 gyeyak 계약 חוזה‎ khozé qad ⋍ عَقْد ʿaqd ⋍ akt  
 
 
-The 42 Ideals Of Ma’at (Positive Affirmations)
+The 42 Laws Of Ma’at (Negative Confessions)  
 
-In recent years, a list of 42 Positive Ideals was compiled by a group of priestesses as a parallel to the Negative Confessions of Ma’at.
-1- I honour virtue
-2- I benefit with gratitude
-3- I am peaceful
-4- I respect the property of others
-5- I affirm that all life is sacred
-6- I give offerings that are genuine
-7- I live in truth
-8- I regard all altars with respect
-9- I speak with sincerity
-10- I consume only my fair share
-11- I offer words of good intent
-12- I relate in peace
-13- I honour animals with reverence
-14- I can be trusted
-15- I care for the earth
-16- I keep my own council
-17- I speak positively of others
-18- I remain in balance with my emotions
-19- I am trustful in my relationships
-20- I hold purity in high esteem
-21- I spread joy
-22- I do the best I can
-23- I communicate with compassion
-24- I listen to opposing opinions
-25- I create harmony
-26- I invoke laughter
-27- I am open to love in various forms
-28- I am forgiving
-29- I am kind
-30- I act respectfully of others
-31- I am accepting
-32- I follow my inner guidance
-33- I converse with awareness
-34- I do good
-35- I give blessings
-36- I keep the waters pure
-37- I speak with good intent
-38- I praise the Goddess and the God
-39- I am humble
-40- I achieve with integrity
-41- I advance through my own abilities
-42- I embrace the All
+The 42 Laws of Ma’at – Negative Confession (also known as The Declaration of Innocence) is a list of 42 sins that the soul of the deceased can honestly declare it has never committed when it stands for judgment in the afterlife. The most famous list comes from The Papyrus of Ani. This is a text of The Egyptian Book of the Dead, prepared for the priest Ani of Thebes (c. 1250 BCE).  
+
+1- I have not committed sin  
+2- I have not committed robbery with violence  
+3- I have not stolen  
+4- I have not slain men and women  
+5- I have not stolen food  
+6- I have not swindled offerings  
+7- I have not stolen from God(s)  
+8- I have not told lies  
+9- I have not carried away food  
+10- I have not cursed  
+11- I have not closed my ears to truth  
+12- I have not committed adultery  
+13- I have not made anyone cry  
+14- I have not felt sorrow without reason  
+15- I have not assaulted anyone  
+16- I am not deceitful  
+17- I have not stolen anyone’s land  
+18- I have not been an eavesdropper  
+19- I have not falsely accused anyone  
+20- I have not been angry without reason  
+21- I have not seduced anyone’s wife  
+22- I have not polluted myself  
+23- I have not terrorized anyone  
+24- I have not disobeyed the law  
+25- I have not been excessively angry  
+26- I have not cursed God  
+27- I have not behaved with violence  
+28- I have not caused disruption of peace  
+29- I have not acted hastily or without thought  
+30- I have not overstepped my boundaries of concern  
+31- I have not exaggerated my words when speaking  
+32- I have not worked evil  
+33- I have not used evil thoughts, words or deeds  
+34- I have not polluted the water  
+35- I have not spoken angrily or arrogantly  
+36- I have not cursed anyone in thought, word or deed  
+37- I have not placed myself on a pedestal  
+38- I have not stolen that which belongs to God  
+39- I have not stolen from or disrespected the deceased  
+40- I have not taken food from a child  
+41- I have not acted with insolence  
+42- I have not destroyed property belonging to God  
+
+
+The 42 Ideals Of Ma’at (Positive Affirmations)  
+
+In recent years, a list of 42 Positive Ideals was compiled by a group of priestesses as a parallel to the Negative Confessions of Ma’at.  
+1- I honour virtue  
+2- I benefit with gratitude  
+3- I am peaceful  
+4- I respect the property of others  
+5- I affirm that all life is sacred  
+6- I give offerings that are genuine  
+7- I live in truth  
+8- I regard all altars with respect  
+9- I speak with sincerity  
+10- I consume only my fair share  
+11- I offer words of good intent  
+12- I relate in peace  
+13- I honour animals with reverence  
+14- I can be trusted  
+15- I care for the earth  
+16- I keep my own council  
+17- I speak positively of others  
+18- I remain in balance with my emotions  
+19- I am trustful in my relationships  
+20- I hold purity in high esteem  
+21- I spread joy  
+22- I do the best I can  
+23- I communicate with compassion  
+24- I listen to opposing opinions  
+25- I create harmony  
+26- I invoke laughter  
+27- I am open to love in various forms  
+28- I am forgiving  
+29- I am kind  
+30- I act respectfully of others  
+31- I am accepting  
+32- I follow my inner guidance  
+33- I converse with awareness  
+34- I do good  
+35- I give blessings  
+36- I keep the waters pure  
+37- I speak with good intent  
+38- I praise the Goddess and the God  
+39- I am humble  
+40- I achieve with integrity  
+41- I advance through my own abilities  
+42- I embrace the All  

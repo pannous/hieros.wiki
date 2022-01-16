@@ -4,4 +4,4 @@
 
 𓂧 𓂋 𓆑 𓏯 𓏜 | writing | script / writ 𓆑𓂋𓂧  [[reverse]]  
 
-𓇋 I < VI < VL < fur < [[writ]] < [[reed]]
+𓇋 I < VI < VL < fur < [[writ]] < [[reed]]  

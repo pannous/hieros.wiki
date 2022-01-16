@@ -5,10 +5,10 @@
 𓀀 ⲙⲙⲓⲛⲉ ↔ ⲙⲙⲓⲛ self ⇔ mine mone  
 
 
-𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬‎ ymn የማን yäman يَمِين‎ yamīn يمين‎ yimīn  Proto-Afroasiatic *yamin- 
-𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא‎ yammīnā ܝܡܝܢܐ‎ yammīnā  יָמִין‎ yāmîn
-𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם‎ yam 𐎊𐎎 ym ܝܡܐ‎ yammāʾ
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬‎ ymn የማን yäman يَمِين‎ yamīn يمين‎ yimīn  Proto-Afroasiatic *yamin-  
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא‎ yammīnā ܝܡܝܢܐ‎ yammīnā  יָמִין‎ yāmîn  
+𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם‎ yam 𐎊𐎎 ym ܝܡܐ‎ yammāʾ  
 
 Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]  
 
-𓇛 𓅓 𓂝 | question | demando
+𓇛 𓅓 𓂝 | question | demando  

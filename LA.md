@@ -5,4 +5,4 @@
 𒇳   LAL×LAL  
 𒇲   LAL  
 
-[[le]] [[article]]
+[[le]] [[article]]  

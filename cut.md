@@ -17,10 +17,10 @@ CHOP 𓈙𓂝𓀜 copper𓈕 𓎡𓃀𓁸 cephal 𓂓𓄿𓇋𓁸 Schopf
 Schote [[𓇛]] छोटा choṭā/short/shao/少/cha/小xiao  
 SECT …  [[𓆱]]?  
 SICKLE 𓌛 𓌜  
-𓄿 𓋴 𓐍 𓌴 | sickle | a'Sichel
-𓄿 𓋴 𓐍 𓌳 | reap | a'secāre <> secure
+𓄿 𓋴 𓐍 𓌴 | sickle | a'Sichel  
+𓄿 𓋴 𓐍 𓌳 | reap | a'secāre ⇔ secure  
 scalp 𓋴𓌳𓁸 side  
-…
+…  
 cheat [[𓂿]]  
 Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ⋍ 𓌪 semit/2? /三?  
 SHEAR 𓊃𓐍𓌪  => [[hair]]  
@@ -83,8 +83,8 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 
 
 𓈘 𓈅 𓏤       canal, artificial lake  
-𓄞 𓂧 𓈘 𓈅 𓏤       artificial lake   Shad al Arab  <>
-𓄞 𓂧 𓀜       cut out, take away, remove, dig, rescue, salvage    √cut schütten / scheiden    
-𓈙 sea شط Shatt⋍river 
-𓎛 𓆰 𓈖 𓏏 𓈙       swampy lake, watercourse    chemp ~ swamp / ⇔ / Kanal! :    
-𓎛 𓆰 𓈖 𓏏 𓏯 𓈘 𓈇       swampy lake, watercourse        
+𓄞 𓂧 𓈘 𓈅 𓏤       artificial lake   Shad al Arab  ⇔  
+𓄞 𓂧 𓀜       cut out, take away, remove, dig, rescue, salvage    √cut schütten / scheiden  
+𓈙 sea شط Shatt⋍river  
+𓎛 𓆰 𓈖 𓏏 𓈙       swampy lake, watercourse    chemp ⋍ swamp / ⇔ / Kanal! :  
+𓎛 𓆰 𓈖 𓏏 𓏯 𓈘 𓈇       swampy lake, watercourse  

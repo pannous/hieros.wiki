@@ -28,7 +28,7 @@ jsamera 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 ἡμέρᾱ hēmérā
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 days/dates Stunden  
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 sjom > yom יוֹם‎  
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 güne, suns  
-𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 giorno
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 giorno  
 
 The n of døgn was essential: døgn < [dø](de)gün 𓇳 > sun  
 The n of døgn, din was (wrongfully) analyzed as plural and thus removed to day,Tag  

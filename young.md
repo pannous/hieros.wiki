@@ -19,7 +19,7 @@ niaon
 𓆼 𓄿 𓀔 𓅪  klein  
 
 
-𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh| 
-𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | fresh water | rein ᵖwater 𓊪 𓅱 𓆶 𓏝 fresh
+𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh|  
+𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | fresh water | rein ᵖwater 𓊪 𓅱 𓆶 𓏝 fresh  
 
-青
+青  

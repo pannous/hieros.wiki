@@ -1,20 +1,20 @@
 [𓇨](𓇨)  
-[[𓂋]] 𐌰𐌺𐍂𐌰𐌽 аргуц ɑrɡučʰ <> acorn, [[corn]] 
-[[𓇟]] 𓅓𓂝𓂋𓇟𓏜  1. μούρο > malve 2. µphruit 3. … roots 𓂋 𓂧 𓌗 𓇟 𓏜  carrot 𓋴 𓇟 𓂋 𓂧 𓌗 growth <> [[sirup]] ?  
-[[𓇜]] bien.root   𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | φοῖνιξ phoînix ⲃⲉⲗϩⲱⲗ belhōl بلحة‎ balaḥa dates 
-[[𓇛]] nuts/naschen  𓈖 𓆓 𓇛 𓅓 <> [[bu]]niξ φοῖνιξ ?
-[[𓇭]] fruit ⇔ vine [[wine]]
+[[𓂋]] 𐌰𐌺𐍂𐌰𐌽 аргуц ɑrɡučʰ ⇔ acorn, [[corn]]  
+[[𓇟]] 𓅓𓂝𓂋𓇟𓏜  1. μούρο > malve 2. µphruit 3. … roots 𓂋 𓂧 𓌗 𓇟 𓏜  carrot 𓋴 𓇟 𓂋 𓂧 𓌗 growth ⇔ [[sirup]] ?  
+[[𓇜]] bien.root   𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | φοῖνιξ phoînix ⲃⲉⲗϩⲱⲗ belhōl بلحة‎ balaḥa dates  
+[[𓇛]] nuts/naschen  𓈖 𓆓 𓇛 𓅓 ⇔ [[bu]]niξ φοῖνιξ ?  
+[[𓇭]] fruit ⇔ vine [[wine]]  
 
-[[𒄒]]     kib/kip, qib/qip 
-𒄒 kib <> 𓂧 𓄿 𓃀 𐀏𐀡 ka-po καρπός karpós 
+[[𒄒]]     kib/kip, qib/qip  
+𒄒 kib ⇔ 𓂧 𓄿 𓃀 𐀏𐀡 ka-po καρπός karpós  
 𒄒 [[FRUIT]] < Traube 𓂧 𓄿 𓃀 𓆳  
-𒄒 [[FRUIT]] ⇔ Bura / Purattu <>pruma plum 𒄑𒄒 šennur
-𒄒 Bura / Purattu <> Euphrat 𒀀𒇉𒌓𒄒𒉣 
-𒈦 bar/pár 𒈝 𒄧 𒊬 𒋃 𒆜 𒄒 
+𒄒 [[FRUIT]] ⇔ Bura / Purattu ⇔pruma plum 𒄑𒄒 šennur  
+𒄒 Bura / Purattu ⇔ Euphrat 𒀀𒇉𒌓𒄒𒉣  
+𒈦 bar/pár 𒈝 𒄧 𒊬 𒋃 𒆜 𒄒  
 
-P-R berry פרי բար bar ܦܐܪܐ‎ pire
+P-R berry פרי բար bar ܦܐܪܐ‎ pire  
 P-R-[[ma]] pruma plum  
-P-R-[ta](de) fruit > •ᶡourtah ~ ⲟⲩⲧⲁϩ outah (sic) <> Uta 𒌓𒄒
+P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓𒄒  
 
 𓉐 𓂋 𓏏 𓍁 𓈓 | fruit|  PR-R-T FRUIT פירות‎ ++  
 𓉐 𓂋 𓏏 𓍁 𓈓 𓏥 | fruit | < [[port]] > [[bear]] פרי berry बेरी berī เบอร์รี bəə-rîi berġe [Bier](beer)  
@@ -24,9 +24,9 @@ P-R-[ta](de) fruit > •ᶡourtah ~ ⲟⲩⲧⲁϩ outah (sic) <> Uta 𒌓𒄒
 𓍁 𓂋 𓏏 | fruit, seed, (in sense of offspring, posterity)|fruit EN++ fur.ḫoe furrow  
 𓍁 𓏏 𓈒 𓏥 | fruit, seed, (in sense of offspring, posterity)| [[SART]] => SAAT seed ⇔?  
 
-𓁷 𓂋 𓂋 𓏏 𓆰 | [[flower]] | ⇔ [[fruit]] <> flourish 
+𓁷 𓂋 𓂋 𓏏 𓆰 | [[flower]] | ⇔ [[fruit]] ⇔ flourish  
 𓅓 𓂝 𓂋 𓇟 𓏜 | success | mark? µphor ⇔ fructus fortunate fruition 𓇟 [[fruit]] εὐπραγία  
-𓅓 𓂝 𓂋 𓇟 𓏜 | success | амжилт
+𓅓 𓂝 𓂋 𓇟 𓏜 | success | амжилт  
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|moren mari μούρο moúro malve مېۋە‎ mëwe میوه‎ エマウリ emawri mango 莓果 méiguǒ  
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|makrone a'korn 𓇨 𐌰𐌺𐍂𐌰𐌽 [[𓂋]] @ Acker 𓂝𓉔𓇋𓍢  καρπός karpós ⇔ corpus körper  
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|[mb](ambi)erry  
@@ -42,7 +42,7 @@ fruit ⇔ [[tree]]
 𓂧 𓄿 𓃀 𓆳 Traube 'derb' Tropfen drop Tropen τροπή (tropḗ, “turning; solstice”)  
 𓂧 𓄿 𓃀 𓆳 Traube ⇔ trope  “a manner, style, turn, way” *dʰrew- (“grind”) ? ⇔  
 𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]]   [[sirup]] irp | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
-𓂧 𓄿 𓃀 𓆳 καρπός karpós 𐀏𐀡 ka-po  𒄑[[𒄒]] kib 
+𓂧 𓄿 𓃀 𓆳 καρπός karpós 𐀏𐀡 ka-po  𒄑[[𒄒]] kib  
 3 tree three terek@[[track]] (Tatar!) дирахт درخت‎ daraxt > रूख rūkh, Rute  
 2. ニ bi > birch 𐌱𐌰𐌲𐌼𐍃 bagms Baum pemë plum pa'm palm bishiyā̀ Busch bush पेड़ peṛ pear palm plum ⇔ [[fruit]] peach persea tree  
 
@@ -50,12 +50,12 @@ fruit ⇔ [[tree]]
 𓏙 𓈎 | fruit, fruit-tree(s)| דֶּקֶל‎ deqel @ dakar (toponym) [[𓂋]] 𐌰𐌺𐍂𐌰𐌽 𓏙𓈎 makrone 𓅓𓂝𓉔𓇋𓍢𓏭  
 𓏙 𓈎 | fruit, fruit-tree(s)| דֶּקֶל‎ deqel @ mast,pole: דֶּגֶל‎ déḡel “a flag” Segel  
 
-Other words for fruit:
+Other words for fruit:  
 
-Coptic: ⲟⲩⲧⲁϩ (outah) (Sahidic, Boharic), ⲉⲧⲁϩ (etah) (Akhmimic)
-ნაყოფი naq̇opi <> na.q̇opi 𐀏𐀡 ka-po καρπός karpós 𒄒 kib <> 𓂧 𓄿 𓃀 
-ثَمَرَة‎ ṯamara <> malve? मेवा (hi) m (mevā)
-ხილი xili
+Coptic: ⲟⲩⲧⲁϩ (outah) (Sahidic, Boharic), ⲉⲧⲁϩ (etah) (Akhmimic)  
+ნაყოფი naq̇opi ⇔ na.q̇opi 𐀏𐀡 ka-po καρπός karpós 𒄒 kib ⇔ 𓂧 𓄿 𓃀  
+ثَمَرَة‎ ṯamara ⇔ malve? मेवा (hi) m (mevā)  
+ხილი xili  
 
 plug Flug  
 PIE *bhrūğ- ‘to collect, pluck (especially fruit)’ (a scarcely attested root) IEW 173 *bhrūğ-12 ‘Frucht, genießen, gebrauchen’  
@@ -66,4 +66,4 @@ With cluster simplication in Hurrian (*β < *bhr-)
 𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | φοῖνιξ phoînix 𐀡𐀛𐀐 po-ni-ke 𐀡𐀛𐀑𐀠 po-ni-ki-pi (𐀠:[[fruit]]?)  
 𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine |  
 
-𒄒 kib <> 𐀏𐀡 ka-po καρπός karpós ὀπώρα opṓra (FRUIT) •corpora <> [[𓆣]]  
+𒄒 kib ⇔ 𐀏𐀡 ka-po καρπός karpós ὀπώρα opṓra (FRUIT) •corpora ⇔ [[𓆣]]  

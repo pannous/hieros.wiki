@@ -6,7 +6,7 @@ misery mystery
 𓂋 𓐝 𓍿 𓀀 𓁐  man, men, mankind, Egyptians: Ramesser ⇔ Mizraim  
 [[𓏇]] 𓊃 𓅱 𓏏 [[𓋒]] Mzwt/Mzrt Red Crown  (lower egypt )  
 𓏇 𓇋 𓇋 𓏏 𓄛 Mietze Katze ￩ MiceCatch Mouser @ [[Mizraim]]  
-𓏇 𓇋 𓊃 𓏏 𓏯 𓆗 | crown of Upper Egypt | Miztl? 
+𓏇 𓇋 𓊃 𓏏 𓏯 𓆗 | crown of Upper Egypt | Miztl?  
 [[𓆎]]𓅓𓏏𓊖  Khmet kur matzor 𒆳[[𒈬]][[𒀫]] [[kur]] Mu.ṣur Mizraim  
 [[𒈪]]𒄑𒊑𒄿 Miṣriʾi misraim:  מִצְרַיִם‎ mīṣrayīm 𐎎𐎕𐎗𐎎 mṣrm Egypt  
 

@@ -4,4 +4,4 @@
 
 𒍐 TABIRA the bronze bar ⇔ pura 𒆬𒌓 𒁀 Barren  
 
--bar able
+-bar able  

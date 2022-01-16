@@ -8,7 +8,7 @@
 
 𓈎 𓋴 𓌟 qrs™ **Кость** > עצם etzem Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁‎ 𒄩𒀀𒀸𒊭 ḫāssa  
 𓈎 𓋴 𓌟 **ⲕⲁⲥ** = Кость ⇔ Csont ⇔ süňk?  
-𓈎 𓋴 𓌟 **ⲕⲁⲥ**[[ma]] > عَظْم‎ ʿaẓm, “bone” 𓊃𓊪𓄻 
+𓈎 𓋴 𓌟 **ⲕⲁⲥ**[[ma]] > عَظْم‎ ʿaẓm, “bone” 𓊃𓊪𓄻  
 
 Кость > ghost, ghoul 鬼 guī Geist gé 骼 骷 skeleton skull loú:髅  
 Кость > 骨 gǔ @ gou = dog  

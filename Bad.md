@@ -1,6 +1,6 @@
 [𓏁](𓏁)  
-𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad <> [[bend]]
-𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]
+𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad ⇔ [[bend]]  
+𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]  
 
 [[Bad-Linguistics]]  
 [[𒂦]]  baut ⋍ 𓉐[[𒁁]]  in modern form  
@@ -10,16 +10,16 @@
 
 
 𓃀 𓍿 𓏏 𓏲 𓆙 | incurable (disease or person) |  
-𓃀 𓈖 | negative particle | bunaut banned bane = bad / but not / be not !
+𓃀 𓈖 | negative particle | bunaut banned bane = bad / but not / be not !  
 𓃀 𓏏 𓈖𓂉𓀜 | disobey, defy  
 
-𓊄 𓃀 𓏏 𓅁 | wrong, evil | bad
-𓊄 𓃀 𓏏 𓅁 | wrong, evil | Isfet 𓇋 𓊃 𓆑 𓏏 𓅪 , [[dual]] of [[Maat]]
-𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | #jzft #ı͗zf.t <> intifada اِنْتِفَاضَة intifāḍa <> اِنْتِفَاض‎ intifāḍ, “shaking”
-𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Injustice, Violence, Chaos <> Seth 𓊃 𓆑 𓏏 Dual of Maat
-𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Evil Disharmony Trouble Difficulty <> foreign?
-𓊄 𓏏 𓅪 | wrong, evil | 
-𓃛 𓅱 𓇋 𓇋 𓏏 𓅪  𓏥 | wrongdoing | ~Isfet 𓇋 𓊃 𓆑 𓏏 𓅪 
+𓊄 𓃀 𓏏 𓅁 | wrong, evil | bad  
+𓊄 𓃀 𓏏 𓅁 | wrong, evil | Isfet 𓇋 𓊃 𓆑 𓏏 𓅪 , [[dual]] of [[Maat]]  
+𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | #jzft #ı͗zf.t ⇔ intifada اِنْتِفَاضَة intifāḍa ⇔ اِنْتِفَاض‎ intifāḍ, “shaking”  
+𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Injustice, Violence, Chaos ⇔ Seth 𓊃 𓆑 𓏏 Dual of Maat  
+𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Evil Disharmony Trouble Difficulty ⇔ foreign?  
+𓊄 𓏏 𓅪 | wrong, evil |  
+𓃛 𓅱 𓇋 𓇋 𓏏 𓅪  𓏥 | wrongdoing | ⋍Isfet 𓇋 𓊃 𓆑 𓏏 𓅪  
 
 
-𓇋 𓊃 𓆑 𓏏 𓅪
+𓇋 𓊃 𓆑 𓏏 𓅪  

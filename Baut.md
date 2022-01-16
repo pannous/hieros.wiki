@@ -7,7 +7,7 @@
 𓃀 𓏏 𓏥 body  
 𓉔 𓍢 Web / Wende Wände 𓉖  
 
-𓇋 𓐪 𓂧 𓂂 𓀺 𓋴 𓌬 𓅓 𓏛 𓀀 | builder | 𓇋 𓐪 𓂧!
+𓇋 𓐪 𓂧 𓂂 𓀺 𓋴 𓌬 𓅓 𓏛 𓀀 | builder | 𓇋 𓐪 𓂧!  
 
 
 abode  𐌱𐌰𐌿𐌰𐌹𐌽𐍃 bauains boning Wohnung Bleibe bolig  

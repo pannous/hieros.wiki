@@ -31,7 +31,7 @@ God associated with that drink: ...
 
 𓎛 𓈖 𓆰 hong 红 [🌹](flower) huang 黄 麻 （ephedra) Hanf hemp  
 
-𓇬 𓈖 𓃀 | flower | <> cannabis
+𓇬 𓈖 𓃀 | flower | ⇔ cannabis  
 
 The ancient readings of the letters in [[𓎛]] 𓆰 [[𓈖]] dictate a form similar to trauma/dreaming.  
 The m/n component is now unfamiliar in words such as thread or [[cord]], only in the much corroded form hemp/Hanf. And of cause the root 𓎛 [[turn]]  

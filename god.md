@@ -1,9 +1,9 @@
-[[𓊹]] 𓄤  the good God (gut & fair) 
+[[𓊹]] 𓄤  the good God (gut & fair)  
 
-GOD <> good guide ghost guʒ Guss gush <> gosh
+GOD ⇔ good guide ghost guʒ Guss gush ⇔ gosh  
 
-good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬🇷 good (f)
-ⲉⲩⲁⲍⲍⲉⲗⲓⲁ        🇬🇷 f. good tidings, the gospel < godspell
+good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬🇷 good (f)  
+ⲉⲩⲁⲍⲍⲉⲗⲓⲁ        🇬🇷 f. good tidings, the gospel < godspell  
 
 
 [𓀯](𓀯)  
@@ -45,4 +45,4 @@ A53	𓀾			standing mummy
 A54	𓀿			lying mummy  
 A55	𓁀			mummy on bed  
 
-𓊹 𓄤 | the good god | 
+𓊹 𓄤 | the good god |  

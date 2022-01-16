@@ -1,10 +1,10 @@
-[[𓆄]][[𓏏]] ⋍ [[𓋀]] ⋍ 𓆄 𓋴 𓏏
+[[𓆄]][[𓏏]] ⋍ [[𓋀]] ⋍ 𓆄 𓋴 𓏏  
 
-𓆄 𓏏 𓅂 West < पश्चिम paścima batı බටහිර baṭahira barat अपरा aparā ≠ पूर्व pūrv vostok 
-𓆄 𓏏 𓅂 West vesüd [[bu]]#swt
+𓆄 𓏏 𓅂 West < पश्चिम paścima batı බටහිර baṭahira barat अपरा aparā ≠ पूर्व pūrv vostok  
+𓆄 𓏏 𓅂 West vesüd [[bu]]#swt  
 
-𓆄 𓏏 𓅂 West #šwt за́пад západ <> shop
-𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر‎ sowdâgar "shoptaker"
+𓆄 𓏏 𓅂 West #šwt за́пад západ ⇔ shop  
+𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر‎ sowdâgar "shoptaker"  
 
 𓇋𓏠𓈖 𓏏𓈉||the West|[[Immen]](https://dict.leo.org/german-english/Immen)-Tal [[Goth]] : 'Land of Beest/wasps/vest'  
 [[𓊿]] Amun #IMNT immense “west”  
@@ -12,23 +12,23 @@
 [[𓅆]] غَرْب‎ gharb “west” qərb ... ⇔  ערובה‎ ʿrōbā Europe  
 𓆄𓅱𓏏𓁸||feather| 𓆄v𓅱t𓏏3[[𓁸]] vs shoot [[𓄝]] ⇔ Scots  
 𓆄 𓏏 𓏤 feather 𓆄 𓅱 𓏏 𓆃  
-𓆄 𓏏 𓅂 west / right(side/doing)
+𓆄 𓏏 𓅂 west / right(side/doing)  
 [[𓆄]][[𓏏]]⋍𓋀 փետուր pʿetur թեպուր >  [[feather]] पश्चिम paści باختر‎ bāxtár > вест, vest > West ⇔ vast  
 [[𓆄]][[𓏏]][[𓅂]]  [[𓆅]]feathern ⋍ Westerner  
 [[𓇋]]𓏠𓈖𓏏𓈉 Feather-Mount (West-Gebirge جبل‎⋍غَرْب‎) vs hither  
 [[𓋀]]𓏏 𓆅Fe+𓋴S+𓏏T > West < rav𓇳set > (r)occid  
 [[𓋅]]  
 
-𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬‎ ymn የማን yäman يَمِين‎ yamīn يمين‎ yimīn  Proto-Afroasiatic *yamin- 
-𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא‎ yammīnā ܝܡܝܢܐ‎ yammīnā  יָמִין‎ yāmîn
-𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם‎ yam 𐎊𐎎 ym ܝܡܐ‎ yammāʾ 右 yòu 又 [[main]] [[manu]] [[𓂟]]
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬‎ ymn የማን yäman يَمِين‎ yamīn يمين‎ yimīn  Proto-Afroasiatic *yamin-  
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא‎ yammīnā ܝܡܝܢܐ‎ yammīnā  יָמִין‎ yāmîn  
+𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם‎ yam 𐎊𐎎 ym ܝܡܐ‎ yammāʾ 右 yòu 又 [[main]] [[manu]] [[𓂟]]  
 
-𓋀𓏏𓏏𓈉 west < “side” < •thide 𓏏𓏏𓈉 <> tide ?   east~west opposites
+𓋀𓏏𓏏𓈉 west < “side” < •thide 𓏏𓏏𓈉 ⇔ tide ?   east⋍west opposites  
 
-𓊿 West 𓋀 𓆄 𓋴 𓏏 ! 
+𓊿 West 𓋀 𓆄 𓋴 𓏏 !  
 𓊿 occident 𓋀𓏏𓏏𓈉  
-𓊿 غَرْب‎ ḡarb qərb غرب‎ ğarb ғарб ġarb  garp
-𓅆 [[ma]] [[ga]]rabe مغرب‎ maǧréb ምዕራብ məʿrab מערבֿ‎ m (mayrev)
+𓊿 غَرْب‎ ḡarb qərb غرب‎ ğarb ғарб ġarb  garp  
+𓅆 [[ma]] [[ga]]rabe مغرب‎ maǧréb ምዕራብ məʿrab מערבֿ‎ m (mayrev)  
 
 
 𓃀 𓅡 𓄿 𓄡 𓅱 𓁺 𓈉 | originally West of Egypt, later on, the East | West ⇨ Vostok Bactria <<<  
@@ -105,8 +105,8 @@ The modern connotations of 'Lybians' have little to do with the Egyptian [[ethno
 
 ⇔ Gerber, guard?  
 
-𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر‎ sowdâgar "shoptaker" 
-𓆄 𓏏 𓅂 | (pl.) Westerners | <> West ? チュッポㇰ (cuppok) 
-𓆄 𓏏 𓅂 | (pl.) Westerners | <?> დასავლეთი (dasavleti)? δύσις f (dúsis), δυσμή f (dusmḗ) ? ≠ दक्षिण (dakṣiṇ)
+𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر‎ sowdâgar "shoptaker"  
+𓆄 𓏏 𓅂 | (pl.) Westerners | ⇔ West ? チュッポㇰ (cuppok)  
+𓆄 𓏏 𓅂 | (pl.) Westerners | <?> დასავლეთი (dasavleti)? δύσις f (dúsis), δυσμή f (dusmḗ) ? ≠ दक्षिण (dakṣiṇ)  
 
 vakarai  

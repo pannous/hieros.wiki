@@ -54,4 +54,4 @@ Origin as always more complicated: spermium!
 
 SÍG SI+G,𒋠,𒋠,𒋠,𒋠,silk / Zeug,wool,zeug  
 
-σιτάρι sitári : sweet wheat
+σιτάρι sitári : sweet wheat  

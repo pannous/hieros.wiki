@@ -35,6 +35,6 @@ Wanderwort
 𓊪 𓆑 𓏮 | (demon.) that (yonder) | whos / pfush / of  
 𓊪 𓆑 | (demon.) that (yonder) | wessen > whose was  
 
-𓇑 𓇑 𓈝 𓄹 | spleen | 𐎉𐎈𐎍 ṭḥl <> 𓇑 𓇑 that
-𓇑 𓇑 | this, these, here, hither | sese = these / hier
-𓇑 𓇑 𓈖 | this, these, here, hither | ƒ ? <> nah?
+𓇑 𓇑 𓈝 𓄹 | spleen | 𐎉𐎈𐎍 ṭḥl ⇔ 𓇑 𓇑 that  
+𓇑 𓇑 | this, these, here, hither | sese = these / hier  
+𓇑 𓇑 𓈖 | this, these, here, hither | ƒ ? ⇔ nah?  

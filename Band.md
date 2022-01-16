@@ -25,7 +25,7 @@ bangs 𓃇 pony 𓈖𓃀𓂧𓏏[[𓁸]] ein(ge)bindet:tress
 𓈖 𓃀 𓂧 𓁸 | band (doors with metal) | an-beinde [[bind]]  
 𓈖 𓃀 𓂧 𓁸 | plait, wrap up | …Band ⇔ HaarNetz?  
 𓈖 𓃀 𓂧 𓏏 𓁸 | tress (of hair) | Bund ENDE++  
-𓂧 𓃀 𓈖 𓏏 𓁸 | lock? of hair | ᵏhair band!
+𓂧 𓃀 𓈖 𓏏 𓁸 | lock? of hair | ᵏhair band!  
 
 137,tie ,绑,bǎng ,band!,++,綁 ,绑,verb ,pɑŋ˨˩˦ ,,,,,,,,,,,,,,,,  
 2978    绷   beng3 Bind ++     to bind/to have a taut face|to stretch/taut/to tie/ bēng:绷:⿰纟朋 mì péng  ⇔ band  

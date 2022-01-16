@@ -17,7 +17,7 @@
 𓈖 𓆑 𓄿 𓆑||creep|>near>nahen < naha=snake! schleichen<Schlei+++ q.e.d.  
 
 𓅜 𓏏 𓆘 | uraeus-serpent  
-𓅜 𓐍 𓏏 𓆘 | uraes-serpent | <> 𓊃 𓂋 𓏏 𓆘  curt [[KUR]]
+𓅜 𓐍 𓏏 𓆘 | uraes-serpent | ⇔ 𓊃 𓂋 𓏏 𓆘  curt [[KUR]]  
 𓅜 𓐍 𓏏 𓁻 | eye (of god)|Achten  
 
 

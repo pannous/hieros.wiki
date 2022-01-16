@@ -10,4 +10,4 @@
 
 𓊸 (in)cense Geweihrauch  
 
-𓄟 𓋴 𓇥 𓂋 𓄔 [[ma]]sḏr 𓋴 𓂸 𓏏 𓄔 [[make]]-sentir make-hear <> ⲙⲁϣϫ mašč [[𓄔]] 
+𓄟 𓋴 𓇥 𓂋 𓄔 [[ma]]sḏr 𓋴 𓂸 𓏏 𓄔 [[make]]-sentir make-hear ⇔ ⲙⲁϣϫ mašč [[𓄔]]  

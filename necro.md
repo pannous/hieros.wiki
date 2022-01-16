@@ -3,9 +3,9 @@
 [[𓊻]] necropolis  
 
 𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ [[necro]]n niños niñas [[new]] youth [[generation]]s  
-𓇑 𓃀 𓏌 𓏏 | Nekhbet (goddess) | 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 Nekhbet <> goddess of birth 𓃀 𓏌 𓏏 
-𓇑 𓇑 𓈖 𓈖 𓇋 𓇋 𓏲 𓀉 𓏱 𓏥 | inert ones (the Dead) | assassined? <> necro?
+𓇑 𓃀 𓏌 𓏏 | Nekhbet (goddess) | 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 Nekhbet ⇔ goddess of birth 𓃀 𓏌 𓏏  
+𓇑 𓇑 𓈖 𓈖 𓇋 𓇋 𓏲 𓀉 𓏱 𓏥 | inert ones (the Dead) | assassined? ⇔ necro?  
 
-[[𓄫]] •Nahrt <> necro 𓄫 𓏲 𓏱 (death)
+[[𓄫]] •Nahrt ⇔ necro 𓄫 𓏲 𓏱 (death)  
 
-necō => necat@Latin "he kills, he murders" 
+necō => necat@Latin "he kills, he murders"  

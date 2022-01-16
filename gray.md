@@ -9,8 +9,8 @@ Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)
 𓐍 գորշ  ɡɔɾʃ  
 𓐍 կեղտոտ kɛʁtɔt dirty  
 
-𓇋 𓐍 𓐍 𓅱 𓇰 𓏥 | twilight, dusk | <> gray
-𓇋 𓐍 𓐍 𓅱 𓇶 | twilight, dusk | 
+𓇋 𓐍 𓐍 𓅱 𓇰 𓏥 | twilight, dusk | ⇔ gray  
+𓇋 𓐍 𓐍 𓅱 𓇶 | twilight, dusk |  
 
 𓐍 gir gri [[gray]] 𓐍  kalai कालाि cara կեղտոտ kɛʁtɔt (dirty) 𒊹 šar syr sir  sya sywa = BLACK char coal  
 𓐍 Sumerian: ge6, giggi (ge6), gi6, ĝi6 gig2 “black” 𒈪 Milan MES, meš3 [𓅓](𓅓)  

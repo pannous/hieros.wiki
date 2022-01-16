@@ -1,35 +1,35 @@
 [[𓌪]] see [[cup]] [[chop]]  
 
-kill კვლა ḳvla
-kill gyilkol@HUN
-kill கொல் kol
-kill कतल करना katal karnā
-kill قتلول‎ qatlawᶕl
-kill قَتَلَ‎ qatala <> cattle
+kill კვლა ḳvla  
+kill gyilkol@HUN  
+kill கொல் kol  
+kill कतल करना katal karnā  
+kill قتلول‎ qatlawᶕl  
+kill قَتَلَ‎ qatala ⇔ cattle  
 
 
-[[𓏱]] morde murder matar matèni maraigh marbaid mortigar  মাৰ (mar), মাৰি পেলা (mari pela)  maçâ 
-[[𓏱]] morde murder मार डालना (mār ḍālnā), मारना (hi) (mārnā) મારવું (mārvũ) مړه کول‎ (mṛǝ́kawǝ́l)
-[[𓏱]] موت‎ (mawwit)
-[[𓏱]] surmata
+[[𓏱]] morde murder matar matèni maraigh marbaid mortigar  মাৰ (mar), মাৰি পেলা (mari pela)  maçâ  
+[[𓏱]] morde murder मार डालना (mār ḍālnā), मारना (hi) (mārnā) મારવું (mārvũ) مړه کول‎ (mṛǝ́kawǝ́l)  
+[[𓏱]] موت‎ (mawwit)  
+[[𓏱]] surmata  
 
 "enɣ / nəɣ" end, negate s.o.  
 
 𓋴 𓎝 𓎡 𓇋 𓇋 𓅪 | destroy | sukuly > 𒋗𒅆𒌨 ŠU.ḪUL ⇔ 摧毁 cuīhuǐ ⇔ kill  
 
-𓌪 𓏏 𓏤 | knife | cutto <> قَتَلَ‎ qatala
-𓌪 𓂝 | kill, destroy |  ϧⲁⲧⲉⲃ 
+𓌪 𓏏 𓏤 | knife | cutto ⇔ قَتَلَ‎ qatala  
+𓌪 𓂝 | kill, destroy |  ϧⲁⲧⲉⲃ  
 
-𓄡 𓂧 𓃀 𓀜 | kill | ch.δ.b
-𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃ stab √sterb +++ 
-𓄡 𓂧 𓃀 𓀜 | kill | chirpa δerpa √sterb
-𓄡 𓂧 𓃀 𓀜 | kill | drepa dräpa drepe dræpæ < *drepaną “to hit, strike” <> treffen 
-𓄡 𓂧 𓃀 𓀜 | kill | zabít@Czech
-𓄡 𓂧 𓃀 𓀜 | kill | copâ copar > 𒄮 SÙR 𒄤 GAZ
-𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃ tappaa тапамс tapams
-𓄡 𓂧 𓃀 𓀜 | kill | σκοτώνω skotóno
-𓄡 𓂧 𓃀 𓀜 | kill | child.սպանել spanel
-𓄡 𓂧 𓃀 𓀜 | kill | 𐌰𐍆𐍃𐌻𐌰𐌷𐌰𐌽 𐌰𐍆𐌳𐌰𐌿𐌸𐌾𐌰𐌽 𐌱𐌻𐌹𐌲𐌲𐍅𐌰𐌽 reverse
-𓄡 𓂧 𓃀 𓌫 𓂡 | kill | ϧⲁⲧⲉ <> قَتَلَ‎ qatala قتل‎ qtal ktill kill
-  
-𓋴 𓌳 𓄿 𓌪 𓅓 𓌪 𓂝 | kill, destroy 
+𓄡 𓂧 𓃀 𓀜 | kill | ch.δ.b  
+𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃ stab √sterb +++  
+𓄡 𓂧 𓃀 𓀜 | kill | chirpa δerpa √sterb  
+𓄡 𓂧 𓃀 𓀜 | kill | drepa dräpa drepe dræpæ < *drepaną “to hit, strike” ⇔ treffen  
+𓄡 𓂧 𓃀 𓀜 | kill | zabít@Czech  
+𓄡 𓂧 𓃀 𓀜 | kill | copâ copar > 𒄮 SÙR 𒄤 GAZ  
+𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃ tappaa тапамс tapams  
+𓄡 𓂧 𓃀 𓀜 | kill | σκοτώνω skotóno  
+𓄡 𓂧 𓃀 𓀜 | kill | child.սպանել spanel  
+𓄡 𓂧 𓃀 𓀜 | kill | 𐌰𐍆𐍃𐌻𐌰𐌷𐌰𐌽 𐌰𐍆𐌳𐌰𐌿𐌸𐌾𐌰𐌽 𐌱𐌻𐌹𐌲𐌲𐍅𐌰𐌽 reverse  
+𓄡 𓂧 𓃀 𓌫 𓂡 | kill | ϧⲁⲧⲉ ⇔ قَتَلَ‎ qatala قتل‎ qtal ktill kill  
+
+𓋴 𓌳 𓄿 𓌪 𓅓 𓌪 𓂝 | kill, destroy  
