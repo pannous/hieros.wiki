@@ -1,0 +1,14 @@
+# chaos
+
+Dual of [[Maat]]
+
+𓁣 | (divinity) Seth (god) | <> Chaos
+𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | #jzft #ı͗zf.t <> intifada اِنْتِفَاضَة intifāḍa <> اِنْتِفَاض‎ intifāḍ, “shaking”
+𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Injustice, Violence, Chaos <> Seth 𓊃 𓆑 𓏏 Dual of Maat
+𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Evil Disharmony Trouble Difficulty <> foreign?
+𓊄 𓏏 𓅪 | wrong, evil | 
+𓃛 𓅱 𓇋 𓇋 𓏏 𓅪  𓏥 | wrongdoing | 
+𓄫 𓅱 𓎛 𓀜 | do violence | <> Gefahr?
+𓄫 𓏲 𓏱 | death | 
+𓌂 𓅓 𓂡 𓄣 𓏤 | stout-hearted, violent, violence | 
+
