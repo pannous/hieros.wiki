@@ -65,3 +65,5 @@ Arabic: حَكَمَ‎ (ar) (ḥakama)  حْكم‎ (ḥkəm)
 𓇋 𓂋 𓊪 𓇭 | wine |  
 𓇋 𓂋 𓌗 | drive away (from) | 'irve<drive ?  
 𓇋 𓂋 𓌗 𓂡 | drive away | ⋍fähren  
+
+𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 | (dual) judgement | deem doom reverse

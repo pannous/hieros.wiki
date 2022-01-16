@@ -1,6 +1,6 @@
-[𓎛](𓎛)  
-[[𒄩]]  
-[[𓉔]]  
+[[𓉔]] hut house heim hall 
+[𓎛](𓎛) Ḫ 
+[[𒄩]] Ḫa > [[𒄷]] ḫū   
 [[ה]] ha < the  article  
 
 H is the final destination (before ø) of many sound change erosions over time,  
@@ -9,7 +9,7 @@ see [[x]], [[ch]], [[sh]], [[s]], [[g]], [[d]] and [[p]]>[[ph]]>[[h]]
 Ḫ | sign | meaning  
 --|------|--------  
 ḪA	|	[[𒄩]] | coy  
-ḪABRUD	|	[[𒆢]] | [Karbeit](kur) KI x BAD  
+ḪABRUD	|	[[𒆢]] | [Karbeit](kar) KI x BAD  
 ḪAD2	|	[[𒌓]] | Hel/Day  
 ḪAL	|	[[𒄬]] | halb  
 ḪAR	|	[[𒄯]] | [[Kur]]  

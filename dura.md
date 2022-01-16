@@ -21,3 +21,4 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 𓆱𓐍𓏏𓂽 ret[ur](𓂻)n [𓏲](𓏲)  
 𓏎𓇋𓇋𓏏𓀁  
 
+𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern <> 𓈞 𓏏 بَعِيد‎ baʿīd weit bādūř [[dura]] !

@@ -12,6 +12,14 @@ Linear B was universally proven to be non-IE … until it was proven to be old g
 
 Todo: remove polemics.  
 
+# Cautious is not bad
+
+*ʔuḏn- f 
+
+2. 𓃾[[𓄕]] ἀφτίον > ὠτίον <> 𐎜𐎄𐎐
+𓇋 𓂧 𓄔 #jdn ʔuḏn  𐎜𐎄𐎐 ủ.d.n אוזן ózen 'Oschen' [[𓃾]]
+𓇋 𓂧 𓄔 #ƒdn ὠτίον ōtíon ἀφτίον aphtíon 𐎜𐎄𐎐 ủ.d.n אוזן ózen (<> ‘Fotzen’ vulgar!) <> audioⁿ
+
 Linguists have good reason to be very cautious about putative etymologies: Some words exhibit such a complicated history that any '(un)educated guesses' or phonetic alignment would surely lead to completely wrong conclusions: Take the word lord<lourde<lowerd<louerd,loverd,laford<lhoaverd<hlāford < hlāfweard :  hlāf (“bread”) + weard (“guardian”) : loaf-warden if you will. Without historic background any ethymology would certainly be misguided, the correct derivation impossible to guess.  
 
 There is a gradient between words which [possibly should be connected](missing-connections) on wiktionary, but are left out because of doubt and words which should be connected but are actively rejected because of dubious arguments and "formal difficulties".  
@@ -128,3 +136,27 @@ Claiming a name is "purely Akkadian" when there is infinite insecureity in the p
 𒉌𒉌𒅖𒈠𒉌   Ninis.man (very Persian name) …  
 
  *falsō, from Proto-Indo-European *(s)gʷʰh₂el- (“to stumble”) gefälle gvall fallen  
+
+𓇋 𓃀 𓃙 𓈗 𓀜 <> Ibrahim Abraham אַב aḇ  הֲמוֹן hăˈmōn [[𓏠]] WOT
+
+# Bad Egyptology
+
+In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :
+
+Two words for sky
+sky 𓊪 𓏏 𓇯
+sky 𓁷 𓏏 𓇯
+may lead to an unwary identification of 𓁷 as 𓊪. This should never be done since it is possible that these are completely different words that just happen to have a final (middle?) 𓏏 :
+
+𓇯       sky, heaven     
+𓊪 𓏏 𓇯       sky, heaven 
+𓁷 𓏏 𓇯       sky, heaven 
+𓁷 𓂋 𓏏 𓇯     sky, heaven
+𓄿 𓂋 𓏏 𓇯     heaven, sky  
+
+This kind of identification is however rampant in the reconstruction of phonetic sign values, often because we just dont have the phonetic value for many extra alphabetic signs and [[determinants]] , which value was usually assumed to be known and rarly spelled out, e.g.
+𓋁 𓊡 east wind was known to represent the longer form 𓋁 𓃀 𓏏 𓊡  ( <> [[wind]] [[bend]] [[levante]] )
+
+Similarily, permutations may represent different states, variants or branches of a root, e.g. ‘earth’ and ‘acres’:
+𓎛 𓄿 𓏏 𓈅 𓏥        fields, arable lands, earth, mould hearth  
+𓄿 𓎛 𓏏 𓈇     field, arable land, earth, mound    

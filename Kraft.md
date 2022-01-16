@@ -2,16 +2,21 @@
 
 𓐍 𓊪 𓈙 𓄗 Kraft ( strength, power, strong arm, foreleg, thigh, arm ) ⋆Carpus  [[𓂡]] [[𓂝]]  ⇔ [[grab]]  
 
-𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ (xratu) ([[α]]:alPha!)  
+𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ xratu [[α]]
+
+𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | [[Kraft]] > great?
+𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | al-ʾakbar < كَبِير‎ kabīr כַּבִּיר‎ 
 
 𓂧 𓄿 𓇋  χειρόομαι kheiróo[mai](make) (subdue)  
 𓂧 𓄿 𓇋 𓂋 𓌗 𓀜  կառավարել kaṙavarel (control)  ⇔ κρατέω kratéō √[[car]]  
 
 [[𓌂]] 𓐍 𓏏 κρατία < Kraft > …cracy ⇔ 𓈎 𓋴 𓌟 causa cause [[𓋴]] 𓏙 causative  
 
-𓋴 𓋾 𓈎 𓏛 | cause to rule, install as ruler |  
-
 𓇥 𓂋 𓇋 𓂡 | strong (of staff), strongly | [[force]] ḫar'd hard !  
+
+𓋴 𓄊 𓂋 𓂡 strengthen <> [[grab]] [[carry]] [[𓄊]] 
+
+𓋴 𓋾 𓈎 𓏛 | cause to rule, install as ruler |  
 
 [[𓍖]] κρατέρωμα kratérōma χαλκός khalkós ကြေး kre  青铜 qīngtóng  
 

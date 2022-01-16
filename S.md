@@ -1,4 +1,6 @@
 [𓋴](𓋴) [[𓈙]] [[𓐠]] (late letter S against ambivalence) vs [[𓊃]] Z  
+[[𓆄]] ß s sh
+
 
 s' [[causative]]  
 

@@ -1,11 +1,12 @@
 Wandering loanword = Wanderwort ⋍  
 Cultural trade word = Kulturwort  
 
-http://en.wikipedia.org/wiki/Wanderwort, 18 Febr. 2007:  
+# Wanderwort
 
-A word that was spread among numerous languages and cultures, usually  
+«A word that was spread among numerous languages and cultures, usually  
 in connection with trade, so that it becomes **impossible to establish its**  
-**original etymology**, or even its original language.  
+**original etymology**, or even its original language.»
+  -- [Wikipedia](http://en.wikipedia.org/wiki/Wanderwort) 18 Febr. 2007 
 
 Due to it's 3000 year prevalence, Egyptian was central in the distribution of Wanderwords.  
 In fact most known ancient Wanderwords have a representative in the Egyptian language, and many words in the Egyptian language are themselves super-regional words, connected to wide-spread and well known word-clusters.  
@@ -21,9 +22,9 @@ some prominent examples are:
 𓎛 [𓆰](𓆰) 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir  
 𓃹 𓈖 𓃀 𓆰 | flower, plant | نَبَات‎ [na](article)bāt ⇔ 𓅘𓎛𓃀𓏏𓆸 bud 𓆹 phyto 𓆰  
 
-𓐍 𓈖 𓂋 𓇋 𓍕 𓅪|| criminal , prisoner|Gauner գողանալ ɡɔʁɑnɑl ganove +++  
-𓐍 𓃀 𓈖 𓏏 𓏮 𓀀||criminal| εγκληματικός εcrimãticos < εcribnãticos  
-𓃀 𓈖 𓏏 𓏮 𓀀||criminal|bandit  
+𓐍 𓈖 𓂋 𓇋 𓍕 𓅪 |  criminal , prisoner|Gauner գողանալ ɡɔʁɑnɑl ganove +++  
+𓐍 𓃀 𓈖 𓏏 𓏮 𓀀 | criminal| εγκληματικός εcrimãticos < εcribnãticos  
+𓃀 𓈖 𓏏 𓏮 𓀀 | criminal|bandit  
 
 𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר‎ santér 𒅾 sum چەناگە‎ çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 
@@ -63,7 +64,7 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 𓆙 sNake 𓈖 𓇋 𓎡 𓆙 नाग nāga נחש‎ nâħâš nake/nyóka/…@ BANTU!  
 𓆙 Natter 𓈖 𓂝 𓅱 𓆙 Nun@Arab < 蟒 mǎng > могой  งู ŋuu nau*⇔mar@sumer  
 [𓈟](𓈟)[𓏏](𓏏)𓁐 لِيدِي‎ lēdī lady лейди lejdi λαίδη laídi?  
-𓋴 𓐟 𓄿 𓇋 𓂋 𓌗 𓀜||need|ضرورت‎ zarurat@PERs צורך \ צֹרֶךְ‎ tsórekh ضَرُورَة‎ ḍarūra@AR darben bedürfen tarve@FIN  
+𓋴 𓐟 𓄿 𓇋 𓂋 𓌗 𓀜 | need|ضرورت‎ zarurat@PERs צורך \ צֹרֶךְ‎ tsórekh ضَرُورَة‎ ḍarūra@AR darben bedürfen tarve@FIN  
 
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | Duft < daphte > taste +++  
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | dapht > dvad > طات‎ дад dad > tat ⇔ taste +++ @ Turk  
@@ -75,7 +76,6 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 [[𓌦]] 𓏏 𓐍 𓏴 𓀜 | weave | √[[Tuch]] textile √[[TECH]] ткать TUKU5 𒋳 TAG  
 
 𒋻 TAR track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh सड़क  *dorga доро́га doróha 道路 どうろ dōro 도로 doro [[road]] reversed  
-
 𓂧 𓃀 𓏏 𓆱 | casket | depot ⲧⲁⲓⲃⲉ taibe demotic #tbyt #dbt #tbt  
 𓂧 𓃀 𓏏 𓆱 | casket | ܝܒܘܬܐ‎ tēḇūṯā Ge'ez ታቦት tabot תיבה‎ تَابُوه‎ թափուտ тобут ताबूत tābūt  
 
@@ -83,11 +83,17 @@ Excessive continuum:
 𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا‎ dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר‎ agúr  
 𓍑 𓏏 𓊌 𓅭 | crane | dzērve … 鶴 つる, tsuru … žeriav ⇔ ज़रूरत zarūrat צורך צֹרֶךְ‎ tsórekh (rock⇔need) सारस sāras  
 
-Wanderwords not directly familiar to the english ear:  
+# Xeno
+Wanderwords not directly familiar to the English ear:  
+
+𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر‎ sowdâgar სოვდაგარი sovdagari соодагер sövdəgər সওদাগর śôwdagôr <> shop 
+
 𓃹 𓈖 𓈙 𓍄 սահնակ sahnak (sledge מִזְחֶלֶת‎ [mi](ma)zhelet) шейни́чка šejníčka >  са́нкі sánki, са́ні sáni  
-𓃹 𓈖 𓈙 𓍄 чана çana санки sanki sáňky@Czech,Chechen сань Proto-Slavic *sanь. + Tatar / Turkmen  
+𓃹 𓈖 𓈙 𓍄 чана çana санки sanki sáňky@Czech,Chechen сань Proto-Slavic *sanь. + Tatar / Turkmen 
+
 𓃀 𓎛 𓊃 𓄑 𓃔 | calf | becerro 𐰉𐰆𐰕𐰍𐰆‎ buzaɣu borjú > 𒀫 būru™  
 𓏏 𓍯 𓄿 𓀁 | claim | दावा dāvā® دَعْوَى‎ daʿwā < [[darben]] bedarfen > দাবী dabī դաւի dawi դավա dava @ Turk, ARAB etc  
+
 𓄿 𓏏 𓆑 | be crowned| թագ tʿag tāg@Parthian 𐫟𐫀𐫡𐫤𐫀𐫃‎ xʾrtʾg /xārtāg/ “crown of thorns” PIE ˢteg- “to cover” (versteck)  
 𓄿 𓏏 𓆑 | be crowned| تاج‎ tac attire:  עֲטָרָה‎ 'atará עטרה‎ atore ⇔ [[Tuch]] تاج‎ a'táj  ताज tāj тид tid таж taž  ዘውድ zäwd  
 𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | विचार चिन्ता  ˢvicāra cintā ++++  

@@ -9,7 +9,12 @@ Mutter Erde : mud mother earth [[cosmos]]
 
 𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ jord [[Geo]]rd γαῖα gaîa [[Kur]]t court ground (h)[[acre]] jørðin [[garden]] γῆ gê  
 𓎛 𓄿 𓏏 𓈅 𓏥 earth धरित्री dharitrī धरा dharā [[terra]] 土壤 tǔrǎng ⇔ [[dreh]] 地 dì  
+
 Mutter Erde : mud mother earth  
+
+Permutations may represent different states, variants or branches of a root, e.g. ‘earth’ and ‘acres’:
+𓎛 𓄿 𓏏 𓈅 𓏥        fields, arable lands, earth, mould hearth  
+𓄿 𓎛 𓏏 𓈇     field, arable land, earth, mound    
 
 𓄿 𓎡 𓂋 | (divinity) Aker, the earth, earth-gods | Acker +++++ AGRO agrar  
 𓄿 𓎡 𓂋 𓆙 | earth-gods | Archaer ⇔ Acker,ACRE 𓄿𓎡𓂋 ++++  

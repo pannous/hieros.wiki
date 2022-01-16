@@ -1,6 +1,6 @@
-infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child  
+infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child 
 
-𓀔 [[𐎄]] बेटा beṭā बेटी beṭī [[born]] bambino  
+# child <> creature procreation
 𓐍 𓇋 𓇋 𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child  𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד‎  
 𓐍 𓇋 𓇋 𓀔 a child agrud  ahyuy arrac, aḥzaw   aħənžia, řƀəẓẓ lɛil, arba, iširri afrux  
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī زارۆک‎ zarok zurryet! scird ѥti [[kid]]  
@@ -21,9 +21,9 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏  
 Kurdish zurryet “progeny” ⇔ ذُرِّيَّة‎ ḏurriyya @ Arabic “progeny” ⇔ ذَرارِي‎ ḏarārī, “children”  
 
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : petite [[𐎄]] बेटा beṭā बेटी beṭī [[born]] bambino  
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : 𓇋-[[child]] ( [[𓇋𓇋]] Y < LL)  
-𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : child > יַלְדָּה‎ yaldá  ⇔ [[lad]] יֶלֶד‎ yéled  
-
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : child > she-lad יַלְדָּה‎ yaldá  ⇔ [[lad]] יֶלֶד‎ yéled  
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 child < chird ([[𓇋𓇋]]𓏏 reeds)  
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 יֶלֶד‎ yéled < yaro™ > уол uol oğul уул oglan™ ⇔ ייִנגל‎ yingl (Germanic [[rn]] shift )  
 

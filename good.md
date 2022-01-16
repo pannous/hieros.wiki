@@ -9,12 +9,32 @@
 𓐍 𓏏 | all well and good | GUT < GREAT < akkurat ++  
 𓐍 𓏏 𓆑 | with,according,… | κᾰτᾰ́  (against, towards, into … ) ⋍court ⇔ gratia… ?  
 
+𓊹 𓄤 | the good god | 
+𐌲𐍉𐌸𐍃 gōþs 𐌸𐌹𐌿𐌸𐌴𐌹𐌲𐍃 þiuþeigs <> [[Goth]] <> [[Kurd]] კარგი ḳargi
+good < agade ⲁⲅⲁⲑⲟⲥ <> ⲉⲩⲁⲍⲍⲉⲗⲓⲁ        🇬🇷 f. good tidings, the gospel < [[god]]spell
+good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬🇷 good (f) <?> ⲁⲭⲓⲟⲥ , -ⲓⲁ      🇬🇷 adj. worthy, goodly,estimable, deserving
+great > ortho ⲁⲣⲉⲧⲏ    🇬🇷 f. goodness, virtue, valor,excellence,  ARISTO arier erst... ur first 1) ↔ Mars
+good > ğⲉⲩ > εὐ > eu <> yay, joy 
+𒌵𒆤 uri-ke = uri.kid Agade / Akkat <> heureka heureux 𓎛 𓊵 𓏏 𓊪 
+
+# top
+𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb- טבא …
+טבא‎ ṭābā 
+טוב טוֹב‎ tov   (to be good)
+ܛܵܒ݂ܵܐ‎ ṭābā  
+[[𒄭]] ṭābum “pleasant” 
+𐎉𐎁 ṭb, “good”
+𐩷𐩺𐩨‎ ṭyb, “sweet-smelling”   (the unknown vocalization raises doubts)
+طَيِّب‎ ṭayyib “good, pleasant”
+𓊵 𓏏 𓊪 | peace, contentment, good pleasure | 
+
 𓄤 𓂋 𓏏 | good things |  
 
 𓐩 𓏌 𓀁 𓁷 𓏤 | greet |  
 𓐩 𓏌 𓀁 𓐍 𓂋 𓏏 𓏛 𓏥 | greeting ! |  𓐩 𓏌 𓀁 greatings! 𓐍 𓂋 𓏏 𓏛 𓏥 spelled out +++  
 𓐩 𓏌 𓂝 | guard, make good|  
 
+𓌴 𓐙 𓂝 𓏛 | good | mirë@Albanian <> moral maat
 
 𓁹 𓃀 𓇋 𓈞 𓄑 𓏛 𓏥 | set a good example | > besser best = good@Persian  
 

@@ -2,7 +2,7 @@ di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹
 
 天 Theon *deywós “god” 帝 dì 天主 天神 老天  
 
-𓇳 𐍃𐌹𐌽𐍄𐌴𐌹𐌽𐍃 daily ⇔ [[syn]] sun turn  
+𓋴 𓋴 𓋴 𓅱 𓇳 𐍃𐌹𐌽𐍄𐌴𐌹𐌽𐍃 daily ⇔ [[syn]] sun turn  
 
 दिहाड़ा di[hāṛā](hour) houra < 𓋴𓅱𓇳𓏥 sahra օր ɔɾ 𓇳 ray ruz  
 
@@ -28,6 +28,7 @@ jsamera 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 ἡμέρᾱ hēmérā
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 days/dates Stunden  
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 sjom > yom יוֹם‎  
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 güne, suns  
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 giorno
 
 The n of døgn was essential: døgn < [dø](de)gün 𓇳 > sun  
 The n of døgn, din was (wrongfully) analyzed as plural and thus removed to day,Tag  

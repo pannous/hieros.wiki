@@ -25,3 +25,8 @@
 𓎡 𓊃 𓀓 𓂢 | bend down, bow down, be prostrate |  
 
 𓈎 𓈖 𓃀 𓏏 𓊋 | corner | corn-bend®  
+
+𓃀 𓈖 𓏏 𓏮 𓂒 Brunst <> [[bend]] curved <?> 
+𓃀 𓈖 𓏏 𓏢 pandura πανδοῦρα φοῖνῐξ <> Band?
+𓃀 𓈖 𓈖 𓏏 𓈒 𓏥 | pellet | pellet (𓈖:L) 
+𓃀 𓈖 𓈖 𓈒 𓏥 | bead, pellet | bean ~ beãd ⇔ band

@@ -16,9 +16,11 @@ CHOP 𓈙𓂝𓀜 copper𓈕 𓎡𓃀𓁸 cephal 𓂓𓄿𓇋𓁸 Schopf
 [[short]] 𓋴 𓎛 𓅱 𓂝 𓅪 shorten ϣⲁⲧⲉⲛ shatim حطّم  
 Schote [[𓇛]] छोटा choṭā/short/shao/少/cha/小xiao  
 SECT …  [[𓆱]]?  
-SICKLE 𓌛𓌜  
+SICKLE 𓌛 𓌜  
+𓄿 𓋴 𓐍 𓌴 | sickle | a'Sichel
+𓄿 𓋴 𓐍 𓌳 | reap | a'secāre <> secure
 scalp 𓋴𓌳𓁸 side  
-…  
+…
 cheat [[𓂿]]  
 Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ⋍ 𓌪 semit/2? /三?  
 SHEAR 𓊃𓐍𓌪  => [[hair]]  
@@ -76,3 +78,13 @@ Sectio sex sechs six 6 六 VS Lösen [[LYS]] 六 reissen?
 cut 切 qie ⇔ kou 口 carve 刻 ke 口 kuhle hole  
 
 ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔ quit?  
+
+
+
+
+𓈘 𓈅 𓏤       canal, artificial lake  
+𓄞 𓂧 𓈘 𓈅 𓏤       artificial lake   Shad al Arab  <>
+𓄞 𓂧 𓀜       cut out, take away, remove, dig, rescue, salvage    √cut schütten / scheiden    
+𓈙 sea شط Shatt⋍river 
+𓎛 𓆰 𓈖 𓏏 𓈙       swampy lake, watercourse    chemp ~ swamp / ⇔ / Kanal! :    
+𓎛 𓆰 𓈖 𓏏 𓏯 𓈘 𓈇       swampy lake, watercourse        

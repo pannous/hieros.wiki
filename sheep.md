@@ -7,6 +7,8 @@ chaperon Schäfer shepherd sheepherder
 capo (“head”) ⇔ Schopf ⇔ sheep/Schaf  
 caprice ⇔ surprise rise  
 
+𓇬 𓈋 𓏌 | goats | goayr gavr caprã chèvre 𓈉 <> 𓈋 gorge > каир kajir քաղ kʿał  
+
 𒃢 SILA₄(PA𒉺) > sheep ⇔ sleep  
 
 𓂧 𓃀 𓄏  | horn (of animal) | •δabhur shabbur > שופֿר שׁוֹפָר‎ shofár sheep/Schaf-horn 𒀉𒌋𒆤 /sappartu/  

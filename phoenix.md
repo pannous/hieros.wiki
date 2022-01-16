@@ -34,6 +34,11 @@ Most interestingly almost all forms are already present in Egyptian, including 5
 
 πάγχρηστος (pánkhrēstos, “good for all work”)  
 
+𓅱 𓃀 𓈖 𓇳 | rise| levānte “raising” (sun) <> La Venus 𓃀 𓈖 𓇳 <> phoenix
+𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | (le)vant  < [𓅱](article)Beinurn  
+𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | levante לְבָנוֹן  <> Lebanon 𓂋𓏠𓈖𓈖𓈉 
+𓅱 𓃀 𓈖 𓇶 | glitter, shine | => alban alp elbe lbn (𐤋𐤁𐤍) meaning "white"
+𓅱 𓃀 𓈖 𓇶 | glitter, shine | <>  photon ALBAN lvhn! λευκαίν / a'λευan! λευκαίν ⇔ levkain leukon luka leucht
 
 Phoenix ⇔ Murex [[𒈲]] MUŠ  
 In Sanskrit, a snail-shell is called भूनाग bhūnāga which literally means bhū (earth) + nāga (serpent). ⲛϭⲏϫⲓ purple  

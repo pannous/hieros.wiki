@@ -2,6 +2,10 @@
 
 Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > ⲉⲃⲟⲗ over,para,pro,bar,vor,fore,for,ver,er.....  
 
+𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern <> 𓈞 𓏏 بَعِيد‎ baʿīd weit
+
+𓋴 𓅁     head of family  Super Shaman +?+    
+
 𓋴 𓍿 𓊪 𓂻 | leap up | •scoip skip hop hüpfen hypätä hyper  
 𓋴 𓏃  
 

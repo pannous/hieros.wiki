@@ -311,3 +311,25 @@ Enigma :
 [𓇑](𓇑)[[𓇓]][[𓇔]] naTUR (uNa.Two.Ri) 1  
 
 소리다 1 2 3 Seum ᵇni da®  
+
+# 3 [[season]]s three-suns
+𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
+𓏏 𓂋 𓆵 𓇳 | time, season | <>  [[turn]] [[year]] [[iteration]]
+
+# 3 seasons of the month
+The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar
+
+# year = 12 months à 30 days
+12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.
+
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans 
+The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)
+
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
+𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev
+"a square tablet strewn with dust"
+ʾābāq (אבק‎) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]
+
+The Sumerian abacus appeared between 2700–2300 BC. It held a table of successive columns which delimited the successive orders of magnitude of their sexagesimal (base 60) number system.[11] 
+
+Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that the Egyptians manipulated the pebbles from right to left, opposite in direction to the Greek left-to-right method. Archaeologists have found ancient disks of various sizes that are thought to have been used as counters. However, wall depictions of this instrument are yet to be discovered.[15] 

@@ -16,3 +16,15 @@ Estonian: paha
 [𓅫](𓅫) [[ϩ]]ⲟⲟ[[ⲩ]] sour شرور‎ šarur شرير‎ šarīr (evil)  
 [𓅫](𓅫) sour > [[𒅆]][[𒉌]] ZAL,ṣal зъл zǎl [[ε]]vil [[evil]] < Schl[ech](ig)[t](de) ⇔ schwül?  
 [𓅫](𓅫) ϩⲟⲟⲩ raw [[reverse]]  
+
+𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | #jzft #ı͗zf.t <> intifada اِنْتِفَاضَة intifāḍa <> اِنْتِفَاض‎ intifāḍ, “shaking”
+𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Injustice, Violence, Chaos <> Seth 𓊃 𓆑 𓏏 Dual of Maat
+𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Evil Disharmony Trouble Difficulty <> foreign?
+𓊄 𓃀 𓏏 𓅁 | wrong, evil | Isfet 𓇋 𓊃 𓆑 𓏏 𓅪 
+𓊄 𓃀 𓏏 𓅁 | wrong, evil | bad
+𓊄 𓏏 𓅪 | wrong, evil | 
+𓃛 𓅱 𓇋 𓇋 𓏏 𓅪  𓏥 | wrongdoing | ~Isfet 𓇋 𓊃 𓆑 𓏏 𓅪 
+
+𓋴 𓂋 𓐍 𓇋 𓇋 𓀁 𓏱 | evil spirit | Schreck! / Gry..?
+𓊨 𓏏 𓉐 𓊩 | evil case | stater Troy ⇔ ← LEGEND!
+𓊨 𓏏 𓉐 𓌟 𓈖 𓏥 | evil-case | stadt-thonder

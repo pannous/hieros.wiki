@@ -27,6 +27,6 @@ UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte
 𓇬 𓈖 𓃀 𓆰  > #wn > 𓇬 𓈖  ἄνθος ánthos ( 𓇬 + “and”)
 𓃹 𓈖 𓃀 𓆰 > #wn > 𓇬 𓈖  ἄνθος ánthos ( 𓇬 + “and”)
 
-ყვავილი qˀvɑvili ফুল qphul qflower  гүл gül цвят cvjat گوڵ‎ gull ϩⲣⲏⲣⲓ hrēri  
+ყვავილი qˀvɑvili ফুল qphul qflower гүл gül گلٍ‎ gilaa цвят cvjat گوڵ‎ gull ϩⲣⲏⲣⲓ hrēri  
 
 ghvl > ყვავილი q̇vavili ծաղիկ całik 画 が gáꜜ 画 hual 🌹 花 葩 pʰˤra *baːr “bloom, flower” *bʰleh₃-  

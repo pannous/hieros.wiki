@@ -1,27 +1,30 @@
-**Serpent** < bend,bunt :  
+**Serpent** < bend,bunt ثُعْبَان ṯuʿbān Thuban
 
 𓋴 𓄜 𓃀 [[𓆓]] 𓏏 particoloured snake  
 𓋴 𓃀 𓇋 [[𓆚]] rebel-serpent (a demon)  
 𓋴 𓂋 [[𓆑]] 𓊮 𓏜 sleep ⇔ Schlange  
 𓋴 𓂋 𓆑 𓊮 hot scharf!  ⇔ charm gvrm  
 
-𓈖 𓋴 𓂋 royal serpent : snákur Nager=[[snake]]@PIE नाग nāgá נָחָשׁ‎ nakhásh nyoka@Bantu anguis  
-𓈖 𓊃 𓂋 𓏏 𓆘|| royal serpent  | Nazareth?  
-𓈖 𓇋 𓎡 𓆙 ||a serpent demon  
-𓈖 [[𓄓]] 𓊃 𓂋 𓏏 𓆗||royal serpent|  
+𓈖 𓇋 𓎡 𓆙  | a serpent demon | > नाग nāgá 
+𓈖 𓋴 𓂋 royal serpent : Nager=[[snake]]@PIE नाग nāgá נָחָשׁ‎ nakhásh nyoka@Bantu anguis snákur  
+𓈖 𓊃 𓂋 𓏏 𓆘 |  royal serpent  | Nazareth?  <> azur (royal blue)
+𓈖 [[𓄓]] 𓊃 𓂋 𓏏 𓆗 | royal serpent|  
 
 𓈎 𓂋 𓎛 𓏏 𓆗|cobra™|serpent-spirit  
 
-𓅜 𓐍 𓏏 𓆘||uraes-serpent  
-𓅜 𓏏 𓆘||uraeus-serpent  
-𓅜 𓐍 𓏏 𓁻||eye (of god)|Achten  
+𓅜 𓐍 𓏏 𓆘 | uraes-serpent | curt <> 𓊃 𓂋 𓏏 𓆘 [[KUR]]
+𓅜 𓏏 𓆘 | uraeus-serpent  
+𓅜 𓐍 𓏏 𓁻 | eye (of god)|Achten  
 
-𓅓 𓎛 𓈖 𓏯||(n. and v.) coil (of serpents)| meander  
+𓅓 𓎛 𓈖 𓏯 | (n. and v.) coil (of serpents)| meander  
 
-𓎔 𓈖 𓆗||(n. and v.) coil (of serpents)|  
-𓎔 𓈖 𓏌||(n. and v.) coil (of serpents)|⇔  
+𓎔 𓈖 𓆗 | (n. and v.) coil (of serpents)|  
+𓎔 𓈖 𓏌 | (n. and v.) coil (of serpents)|⇔  
 
 at least they got the Š right:  
 UŠUM	| [[𒍘]] | Schlange, a [[serpent]]  
 
 SÍR 𒁍 syringe 𒋤 serpent [[𒈲]] [Mu](ma)š…  
+
+
+ثُعْبَان ṯuʿbān Thuban 𓆑 <> tube tubus tuba tībia (pipe) ?

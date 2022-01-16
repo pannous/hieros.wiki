@@ -1,8 +1,8 @@
-[𓎼](𓎼)  [[𓐍]] gyro  
+[𓎼](𓎼) [[𓐍]] gyro  ğ ĝ ǧ ɣ γ Ϫ ϫ [[𓌨]] [[𓍱]] ˀ Ѓ Г г ѓ [[𓋴]] Ղ գ Գ [[q]] [[ג]]
 
-gá𒂷 geš 𒍑 Gatt/Gott  
-gi=ge=GIⁿ𒄀 cane  
-gí=gé=KID𒆤 ghost 𒄇 gidim 𒆤 lil  
+gá 𒂷 geš 𒍑 Gatte/Gott  
+gi=ge=GIⁿ 𒄀 cane  
+gí=gé=KID 𒆤 ghost 𒄇 gidim 𒆤 lil  
 gì=gè=DIŠ𒁹 Γ dash  
 gi5=KI𒆠 [Kyr](kur)  
 gu5=KU𒆪 Kur  

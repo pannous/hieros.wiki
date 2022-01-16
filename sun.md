@@ -1,8 +1,11 @@
 [[𓇳]] *RA < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa  
 
-𓊃𓅱𓇳 #zw sun ⵙⵉⵏ sin [[ⵙ]]  
+𓊃𓅱𓇳 #zwʳᵃ #zwⁿ sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
+𓈙 𓈗 𓇳 | Summer (season) | #šmw (“Harvest”) ShaMarRa summer schumera QED [[𒌓]] Shamash  
+𓆄 𓅱 𓇳 | sun, sunlight | shuin / [[sun]] ray + / [[shine]] <> [[swine]] (rhyme)
+𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / shade QED
 
 [[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ (SUN), identified with Šamaš:  
 [[𒊓]][[𒄠]][[𒋢]][[𒌝]] śa-am-śu-um /śamśum/ Shamash [[sun]]  

@@ -12,6 +12,9 @@ Explicit articles in the egyptian language are a late invention and are represen
 𓊪𓅱/𓏏𓅱 wan, tan  
 𓅱 ayin [[one]]  
 
+𓅱 as article confirmed in 
+𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | levāntem “raising” (sun) levante לְבָנוֹן  <> Lebanon 𓂋𓏠𓈖𓈖𓈉 <> Venus 𓃀 𓈖 𓏌
+
 
 [[𓅮]] of [[who]] which  
 𓃀𓍢𓇩 [[bu]] what wer 𓃀𓍢 being- -पनि / भाव bhāva  

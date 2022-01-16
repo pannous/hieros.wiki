@@ -17,3 +17,9 @@ niaon
 𓈖 𓐍 𓈖 𓅱 𓀔||child|  
 
 𓆼 𓄿 𓀔 𓅪  klein  
+
+
+𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh| 
+𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | fresh water | rein ᵖwater 𓊪 𓅱 𓆶 𓏝 fresh
+
+青

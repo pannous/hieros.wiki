@@ -11,6 +11,7 @@ From Middle High German ver-, from Old High German far-, from a mixture of Proto
 
 It belongs to the Eurasian [[Proto]] pro per for für … preposition cluster with slightly different connotations ⇔ fore  
 
+𓇋 𓂝  verb prefix versus [[faire]] ver-  
 
 
 [[BE]] bar [[bear]] > [[faire]]  

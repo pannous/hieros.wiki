@@ -21,6 +21,18 @@ A lost dual form is related to the old plural suffix
 二 èr -er Haus => Häuser  child=>children  
 二 ni -en Straße => Strassen  
 
+
+All plural / dual forms -r -n -ti are present in Egyptian and confused:
+
+𓁹 eye   ⲓⲣⲓ,ⲓⲉⲣ 1. eyer erst / 2 Eier
+𓁹 𓏏 𓏮       eyes ⲓⲁⲧ⳼ eyeth  ido@Hausa 
+𓂝 𓈖 𓁹       eye     Auᵍen ein 1 eyen ዐይን ʿäyn yǎn 眼 𒅆 IGI / īnu 𒌋*𒈨 10*100=1000(𓆼) 
+
+All plural forms have singular variants:
+bir iri (1 eye)
+ein eyen ዐይን ʿäyn (1 eye)
+first? ⲓⲁⲧ⳼ (1. eye)
+
 bi/du/tu [𓏏](𓏏)𓏏 as syllable for duality already was present in Egypt:  
 
 1 𓌠𓏤 bone (Har)poon𓌡 vs 𓌟𓏤 boin (binary) [𓃀](𓃀)[𓃀](𓃀) [𓄹](𓄹)[𓄻](𓄻)vs  

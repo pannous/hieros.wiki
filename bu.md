@@ -9,6 +9,9 @@
 
 𓃀𓍢𓎟 all people ⇔ poly pan  
 
+𓃀 𓏤 𓌷 𓂝 𓏜 | truth | [[bu]][[maat]]h µb.mꜣꜥt phlegmao [[being]][[math]]  
+𓃀 𓏤 𓌷 𓂝 𓏜 | truth | bèrdat > veridad ⇔ realidad 𓃹 𓈖 𓌷 𓂝 𓏜  
+
 𓃀𓍢 as [[article]] developed into coptic :  
 
 π pi ⇔ p[[the]] ⇔ bder  [[pi]]noqio [[𓂊]]  

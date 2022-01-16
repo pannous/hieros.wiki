@@ -49,7 +49,10 @@ also see [dual](Dual) [plural](Plural)  [[grammar]] suffixes
 𓐩 𓏌 𓀁 greet ⇔ 𓐩 𓏌 𓀁 𓐍 𓂋 𓏏 𓏛 𓏥 | greeting ! |   𓐍 𓂋 𓏏 𓏛 𓏥 spelled out +++  
 
 # Complement rule  
-It appears as if words are often spelled out with different readings to the determinant:  
+Words are often spelled out with different readings to the determinant:  
+
+𓇥 𓂋 𓇋 𓇋 𓏏 𓅭     kite    (krait √[[cry]])
+𓇥 𓂋 𓏏 𓅃     kite    
 
 𓃀 𓇋 𓅱 𓆤 𓏨 | wasp | Biene ! +++ DE ← / biün / bien see [[𓅱]]  
 𓃀 𓅡 𓄿 𓇋 𓇋 𓊗 𓏮 𓏲 𓅭 | wasp | bvásp vespa (𓊃𓊪𓊗 spät)  QED ⇔ bee ⇔ 𓅭ben/bint/bat (son/daughter)  
@@ -61,3 +64,25 @@ It appears as if words are often spelled out with different readings to the dete
 
 Possible confusions of specifiers with word reading:  
 𓃀 𓎡 𓎡 𓁸 | hair | back/black-hair?  
+
+# [[Bad Linguistics]]
+In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :
+
+Two words for sky
+sky 𓊪 𓏏 𓇯
+sky 𓁷 𓏏 𓇯
+may lead to an unwary identification of 𓁷 as 𓊪. 
+
+This should never be done since it is possible that these are completely different words that just happen to have a final (middle?) 𓏏 :
+
+𓇯       sky, heaven     
+𓊪 𓏏 𓇯       sky, heaven 
+𓁷 𓏏 𓇯       sky, heaven 
+𓁷 𓂋 𓏏 𓇯     sky, heaven
+𓄿 𓂋 𓏏 𓇯     heaven, sky  
+
+This kind of identification is however rampant in the reconstruction of phonetic sign values, often because we just dont have the phonetic value for many extra alphabetic signs, which value was usually assumed to be known and rarly spelled out, e.g.
+𓋁 𓊡 east wind was known to represent the longer form 𓋁 𓃀 𓏏 𓊡  ( <> [[wind]] [[bend]] [[levante]] )
+
+The extra '𓃀 𓏏' could also be a specific 'kind' of east wind, could belong to 𓋁 etc…
+

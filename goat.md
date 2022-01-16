@@ -34,14 +34,25 @@ Following this observation, can we find goat < caput, sheep < Schopf?
 𓇬 𓈋 𓏌 | goats | goayr gavr caprã chèvre Schaf 𓈉 <> 𓈋 gorge > каир kajir քաղ kʿał  
 𓇬 𓈋 𓏌 | goats | GoaTaler 𓈋 •dvl 着 ɖɨʌ ʈɨʌH дегӏен Geteilt çatal cuttlery [[cut]]
 
+𓋴 [[𓃜]] [[𓃛]] [[sheep]] 
 
 Goat < [[kurd]] karitsa خَرُوف‎ ḵarūf gwidr 𐍅𐌹𐌸𐍂𐌿𐍃 wiþrus widder ⇔ Futter? feet?  
 Goat ⇔ [[Lamm]] Lämmer 𐎛𐎎𐎗 ỉmr  𓂋?  
+
+𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ibra ewe bock > 𓃀 𓃙 berx [[lamb]]
 
 bock > αἴξ ?
 𓃵 ibex bok Bock באָק بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi 
 𓃶 αἴξ aíx այծ ayc αἶγες عنزة ʿanze 𒍚 enzu 𓇬 #wn 𓇬𓈋𓏌 𒍚 ÙZ uzud antx ahuntz@Basque! <> مَاعِز māʿiz ಮೇಕೆ mēke <> mbuzi
 𓃶 αἴξ [[ma]]uz مَاعِز‎ māʿiz עֵז ez āzis ožka ožys эчки eçki ئۆچكە‎ öchke  echki өшкү öşkü
+𓃙 агнѧ agnę (lamb)
+𓃶 •nagar 𓈖 𓂋 𓄫 𓏲 𓄀 ibex •aïngagross αίγαγρος <> 牛
+
+kid 𓄡 𓄡𓇋𓇋𓂋𓏏𓀔 [chird](child) [[PRO]]creation
+
+𓃙 kid goat <>
+𓐍𓏤[[𓀔]] child  
+𓎡 𓏏 𓅪 | youth | KID 𓅪 Kindheit  
 
 Ziege@Zagros ציג‎
 

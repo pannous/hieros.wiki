@@ -1,12 +1,22 @@
 [[𒈣]] MArine  
 [[𒈬]] MU, moi, me  
 
-ma.[[ge]] [[make]] 𓅓[[𓁹]]  
+[[𓅓]][[𓁹]] ma.[[ge]] [[make]] < [[mir]] 𓁹 
+
+[[ⲙ]] μαι ~ moi verb suffix ( < [[mir]] )
+
+[[ⲙ]] imperative
+[[𓂟]] < [[𓂞]] : ϯ => ϯⲙ da => [[dom]] : give me 𓂟 ⲙⲟⲓ ⲙⲁ- 
 
 mai- Hausa adjective prefix:  mai dauɗa = dirty  
 ma- Austronesian adjective prefix:  malakí  = long / mega, maiklî = klein  
 ma- Arabic noun prefix =>  
 ma- Turk noun prefix  
+
+Ma as question particle
+ⲙⲏ      🇬🇷 interrog. do?, did?; whether < “really?” “verily?” :
+ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]
+mǎ ma 吗
 
 <!-- todo: better example L:) -->  
 𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة‎ কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  
@@ -151,4 +161,9 @@ mother < ma.eidher 𐌰𐌹𐌸𐌴𐌹 aiþei ma.Eide alte eit äiti 𐌀𐌕�
 
 𓊿 غَرْب‎ ḡarb qərb غرب‎ ğarb ғарб ġarb  garp
 𓅆 [[ma]][[ga]]rabe مغرب‎ maǧréb ምዕራብ məʿrab מערבֿ‎ m (mayrev)
+
+Affirmative ma~mit 
+[me](ma)[[gal]]o vs [pi](不)colo ?
+měi 每 vs 没 meí 末 mò
+
 

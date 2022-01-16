@@ -15,7 +15,7 @@ tz⇔dz  𓄑 𓂎
 tai 台	𓍔  (table/theke/desk/stage/station…) ⇔ 𓊨 stair/stand 𓊢 then 𓊽 djed  
 tan     𓌙 <?> 𓌘  
 eidan?  𓆇  
-tag/end 𓏴  
+tag/end 𓏴 𐤕 tāw 𒑏 Teil
 turn/dreh [[𓎛]] > hair  
 st      [[𓂑]] ⋍ Büste bust 𓃀𓏏𓄹 brust breast  
 [[2]] 	[[𓏮]] [[𓈋]] 𓏏𓏏[[𓂑]]  

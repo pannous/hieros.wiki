@@ -7,3 +7,5 @@
 𓇑 𓇑 𓈖 𓈖 𓇋 𓇋 𓏲 𓀉 𓏱 𓏥 | inert ones (the Dead) | assassined? <> necro?
 
 [[𓄫]] •Nahrt <> necro 𓄫 𓏲 𓏱 (death)
+
+necō => necat@Latin "he kills, he murders" 

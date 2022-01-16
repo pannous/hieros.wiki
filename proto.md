@@ -1,8 +1,12 @@
-# proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”  
+# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”  
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore vor for [[pro]] [[𓉐]] 𓂋  
 ⇔ πρό pró pre- be“fore” vor ⇔ pro : für for per par [[para]]  
+
+[[𓃾]] al'pha®
+
+𓃀 [[bu]]rat ⲣⲁⲧ ⲫⲁⲧ [[ⲣ]] p/ro
 
 [[𓄂]] πρό pró “(be)fore” forepart прамац pramac πρῷρα prôira pruva prow ⇔ paw  
 𓄂 𓏏 𓏤  •[[PROTO]] πρῶτος בראשית fore-part (leo)pard ⇔ panter front  [[𒊕]] 𒆗  
@@ -18,10 +22,16 @@ Excessive prefix in myriad similar forms and meanings:
 
 𓅓 𓂝 𓎡 𓏏 𓏛 | protection | (𓅓 bird 𓂞 da ) => proto vs guard 𓐍 𓂤 𓏏 𓏛 𓏥  
 
+𓃀 𓄑 𓎸 𓅱 | produce (of a mine) |
 𓃀 𓂓 𓏏 𓁑 | pregnant woman | birkart > pregnant ? / (re)becka bekkath  
 𓃀 𓂧 𓏏 [[𓇣]] protho… ? Einkorn vs Zweikorn (barley, wheat, emmer 1er)  
 𓃀 𓂓 𓇳 𓏭 | tomorrow, morning | •bvokara בֹּקֶר / בוקר‎ bóker  πρωΐα prōḯa > Frühe  
 
 𓏗 𓏏 | primaeval time | [[proto]] [[past]] posterior / abysee / aychae  
 
+𓏗 <> photo video?
+
+𓅱 as prefix is elusive  
+While 𓅱 as infix or suffix the important component is ᵂR in prefix its Wʳ < µPʳ !  
+𓅱 µPʳ>PH>B/F>V>Wʳ>U  
 

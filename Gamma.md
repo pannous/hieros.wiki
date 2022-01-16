@@ -1,1 +1,1 @@
-[𓋴](𓋴)  Letter G 𒂷 GÁ/MA' [[Gamma]] Γ  
+[𓋴](𓋴)  Letter G 𒂷 GÁ/MA' [[Gamma]] Γ [[𓄓]]

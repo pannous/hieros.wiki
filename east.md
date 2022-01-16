@@ -1,1 +1,60 @@
 [𓋁](𓋁)  
+
+𓏏 𓋁 𓏮 | east, eastern, left-hand, the East | 1. the East 2. [[Thai]] side
+
+𓅱 𓃀 𓈖 𓇳 | rise| levānte “raising” (sun) <> vaunt  La Venus 𓃀 𓈖 𓇳 <> [[phoenix]] 𓊃 𓎡 𓂋 𓏮 𓅆 
+𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | (le)vant  < [𓅱](article)Beinurn  
+𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | levante לְבָנוֹן  <> Lebanon 𓂋𓏠𓈖𓈖𓈉 
+𓅱 𓃀 𓈖 𓇶 | glitter, shine | => alban alp elbe lbn (𐤋𐤁𐤍) meaning "white"
+𓅱 𓃀 𓈖 𓇶 | glitter, shine | <>  photon ALBAN lvhn! λευκαίν / a'λευan! λευκαίν ⇔ levkain leukon luka leucht
+
+𓍋 𓃀 𓏮 𓂢 | left (hand), east, eastern, the left side of | elevant! elbow a'lefthand: :
+𓍋 𓃀 𓏲 𓐎 𓈉 | (locality) Elephantine | Elephan𓐎tine? 
+𓅱 𓃀 𓈖 𓇳 | rise| l'vant > elevator 𓍋 𓃀 𓏮 𓂢 
+
+𓇼 𓄿 𓇳 dawn, morning
+
+𓐍 𓆼 𓋴 𓏏 𓈉 | far-east? | Karsax خاور‎ խաւար xawar xâvar=east/sun/west(obsolete) ;) <> caspia?
+
+
+Lebanon 𓂋𓏠𓈖𓈖𓈉 old form Ruben? Rugammon El'Gammon > Canaan? <> Rwanda?
+
+ⲁⲛⲁⲧⲟⲗⲏ , -ⲏⲥ    🇬🇷 f. the rising of the sun or moon; east  AN`ATHON! +++ Athen ~ Eastern <<<+++
+ⲁⲛⲁⲧⲟⲗⲏⲥ ↔ ⲁⲛⲁⲧⲟⲗⲏ   east Anatolia+++ (?)
+ⲃⲁⲃⲩⲗⲱⲛ ⲛⲭⲏⲙⲓ    f. babylon egypt,lies opposite giza city east of the nile
+ⲉⲓⲉⲃⲧ ↔ ⲓⲉⲃⲧ     east ~ ieft ~ ⲓⲉⲃⲧ ~ levant +++-
+ⲓⲉⲃⲧ        m. the east
+ⲥⲁⲡⲉⲓⲉⲃⲧ     on the east side
+ⲥⲁⲡⲉⲥⲏⲧ ↔ ⲉⲥⲏⲧ   downwards  east achter?? << ⲈⲤⲎⲦ
+ⲙⲁ ⲛϣⲁⲓ      m. place of rising, east
+𓃀 𓄡 𓅱 𓁹 𓈉 | of Egypt, later on: to the East | Baschuy ➙ Bahu
+𓃀 𓅡 𓄿 𓄡 𓅱 𓁺 𓈉 | originally West of Egypt, later on, the East | West->Vostok!!!!! ++++
+𓅡 𓊌 𓁹 𓈉 | Bahu: a region (originally west of Egypt, later on, to the East) | 
+𓅡 𓊌 𓈉 | Bahu: a region (originally west of Egypt, later on, to the East) | Pfau-Stein ← YES!
+𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | (le)vant  Lebanon 𓅱Banurn  wound<>vant!!
+𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | levante לְבָנוֹן  <> Lebanon 𓂋𓏠𓈖𓈖𓈉 <> Venus 𓃀 𓈖 𓏌
+𓆷 𓇓 𓅱 𓈉 | (locality) desert North East of Egypt | evan-Suen / Suen ⇔ Suez / espan ⇔ Hispan, Espen, Españ / spasuen / Suenai / Sinai / ! ← / Suen, Swan, Schwenn, Schwämm-land … Sven Sben Spen Span / SpanSuanSpan / SuanSp ⇔ swamp / Suen ⇔ swamp
+𓇋 𓄿 𓃀 𓊡 | the east wind | eaƒt
+𓇋 𓄿 𓃀 𓍘 | east, eastern | 
+𓇋 𓄿 𓃀 𓏏 | the East | 
+𓈨    𓉐𓏤𓏏𓍃𓅓𓏏𓊖 | 8 (A-bt) Tjeku / Per-Atum! (Heroonpolis, Pithom) Tell al-Maskhuta East harpoon | 
+𓋁 | left (hand), east, eastern, the left side of | leva* liban:bind!𓋁
+𓋁 𓃀 | left (hand), east, eastern, the left side of | levhant @ Levante Libanon ⇔ *lebgon? / Leavtel
+𓋁 𓃀 𓄿 𓀀 𓁐 𓏥 | Easterners | Lebairier ⇔ Lebanon Lybiaƒ
+𓋁 𓃀 𓅂 𓈉 | the east of | 
+𓋁 𓃀 𓏏 | the east | 
+𓋁 𓃀 𓏏 𓈇 𓏏 | the East | 
+𓋁 𓃀 𓏏 𓈉 | the East | 
+𓋁 𓃀 𓏏 𓈉 | east, eastern | 
+𓋁 𓃀 𓏏 𓊌 | east, eastern | 
+𓋁 𓃀 𓏏 𓊡 | the east wind | 
+𓋁 𓃀 𓏏 𓏏 𓈉 | the East | 
+𓋁 𓃀 𓏏 𓏮 | east, eastern, left-hand | 
+𓋁 𓃀 𓏮 𓂢 | left (hand), east, eastern, left-side of | 
+𓋁 𓅂 𓈅 𓏤 | the east of | 
+𓋁 𓅂 𓏥 | Easterners | 
+𓋁 𓊡 | the east wind | 
+𓋁 𓊡 𓏏 | the east wind | 
+𓋁 𓏏 | the East | 
+𓋁 𓏏 𓃀 𓊖 𓏏 𓏤 | the East | 
+𓋁 𓏏 𓏏 | the East | Lebant / Lebanon / Levante / Steppeƒ / vs sharq ssaban : east wind Hin saba, Per ssaba

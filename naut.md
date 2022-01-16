@@ -18,3 +18,5 @@ VNAU NVI
 
 VON / IN  
 𓈖𓌸 𓂋 𓏏|||in merit = in order  
+
+𓄲 𓈖 𓏏 𓂻 | circuit (of ocean) | naut

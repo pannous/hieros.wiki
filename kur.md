@@ -35,7 +35,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
-[[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz EARTH ⇔ [[half]]  
+[[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz [[EARTH]] ⇔ [[half]]  𓄿 𓎡 𓂋 𓆙 earth-gods <> acre  Ἕρση Hérsē "dew"
 [𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
 [𓐍](𓐍) Egyptian Letter *Kr/Cr/Chr/Scr gray/char-coal-black kara  
 [𓊖](𓊖) kaRoad 𓈎 𓄿 𓎛 𓊌 𓏥 mud-plaster ⇔ Granit?  راه‎ râh ରାସ୍ତା raster streets طِريج‎ ṭɪrij  
@@ -346,6 +346,7 @@ Kur Kopper Kuppel! P=R/P
 [𓊖](𓊖) KAR = town χωριό chorió قرية‎ qarya  গ্রাম gram κώμη kṓmē  ગામ gām  ƙauye [[Gau]]  
 [𓊖](𓊖) KAR = Kuhdorf Kuhle [[𓎟]][[𓈋]]  kylä küla գյուղ gyuł  촌락 chollak  
 [𓊖](𓊖) KVR = Kuhdorf qvarter כְּפָר‎ kfar गांव gā̃v Kaff  юрт yurt < го́род  
+[𓊖](𓊖) KAR = Kuhdorf  كَفْر‎ kafr قَرْيَة‎ qarya (village)
 [𓊖](𓊖) KVR ⇔ Cephal Köpfe [[𓃗]][[𓃾]][[𓃿]][[𓄀]][[𓄄]][[𓄅]][[𓄃]][[𓄆]][[𓄂]]  
 [𓊖](𓊖) KVR = Kaff ⇔ chèvre (Schafdorf) כְּפָר‎ [[cover]] < 𐎋𐎔𐎗 kpr 𓃶𓃚[[𓃙]] [[ḫpr]]  
 

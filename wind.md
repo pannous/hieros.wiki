@@ -1,27 +1,29 @@
 𓍬 wound 𓏲 𓍢 wirbel vɛɾkʰ wirk werk wrack  
 
+𓋁 𓃀 𓏏 𓊡     the east wind       
+𓋁 𓊡 𓏏 | the east wind | le Vente @ [[Levante]]
+
 Wind strong Romance / Germanic root  
 
 𓊡[[𓏲]] ventᵘˢ [[wind]] < પવન pavan पवन pavana [[PAN]](gale) @ [[PUNT]] bend  
 𓊡[[𓏲]] wind фын fɨn пӣӈӈк pīŋŋk@Sami! pangai 风 feng > 风 hŭng hangin angin  
 𓊡[[𓏲]] ventᵘˢ [[wind]] < PAN(gale) @ [[PUNT]] > বতাহ botah во̄т vōt feth@Irish wiater ⇔ water <?> warri  
-𓊡[[𓏲]] vent > گوات‎ gwát gáeth gaoth@Irish gust  
+𓊡[[𓏲]] vent > گوات‎ gwát gáeth gaoth@Irish gust <> gale 
 𓊡[[𓏲]] vent > andu' эдын ədin ⴰⴹⵓ aḍu  
 
 other root:  
-𓊡[[𓏲]] हवा havā هوا‎ hawa < पवन pavana ?  
-𓊡[[𓏲]] हवा havā هوا‎ hawa < thawa #ṯꜣw ? тӧв töv@Uralic  
-𓊡[[𓏲]] वारा vārā warri > aire erë [[air]] رِيح‎ rīḥ رياح‎ riyāḥ  レラ rera רוּחַ‎ rúakh ⇔ Rauch  
-
-𓈎𓂋𓂋𓊡 ქარი kʰɑri > കാറ്റ് kāṟṟŭ kari ჰაერი hɑɛri aire [[air]]  
+𓊡[[𓏲]] ventura > √[[turn]] thawa #ṯꜣw тӧв töv@Uralic tuul Karelian: tuuli <> 
+𓊡[[𓏲]] #ṯꜣw thawa > हवा havā هوا‎ hawa < पवन pavana ?  
+𓊡[[𓏲]] •ṯꜣr  √[[turn]] वारा vārā warri > aire erë [[air]] رِيح rīḥ رياح‎ riyāḥ  レラ rera רוּחַ‎ rúakh ⇔ Rauch
+<>  
+𓈎𓂋𓂋𓊡 ქარი kʰɑri > കാറ്റ് kāṟṟŭ kari ჰაერი hɑɛri aire [[air]] <> [[circle]]
 𓈎𓂋𓂋𓊡 ქარი kʰɑri कोहरा kohrād coort@LAT گوات‎ gwát gáeth кытэг Gewitter ⇔ 風 かぜ kaze ?  
 𓈎𓂋𓂋𓊡 ქარი kʰɑri > കാറ്റ് kāṟṟŭ kari > గాలి gāli gale kial ខ្យល់ khyɑl > чил çil > жел jel  
+𓈎𓂋𓂋𓊡 ქარი kʰɑri > քամի kʿami  ?
 
 Other words for wind:  
-𓊡[[𓏲]] ventura > #ṯꜣw √[[turn]] tuul Karelian: tuuli  
-քամի (hy) (kʿami)  
-мух muχ mahli @ [[mar]]e  
-ἄνεμος m (ánemos)  
+мух muχ mahli @ [[mar]]e 𓈗 
+ἄνεμος (ánemos) <?> 𓂋𓏠𓈖𓈖𓈉  ? 
 
 
 𓊡[[𓅱]] [[𒅎]] IM  

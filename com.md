@@ -125,8 +125,12 @@ syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundra
 𓋴 Strick   𓎛 𓆰 𓈖 𓋴 𓅪 constricted  
 
 𓋴 𓎝 𓎡 𓇋 𓇋 𓅪 | destroy | sunaikinti > zničit  
-𓋴 𓎝 𓏏 𓍃 𓅓 𓅪 | destroy | 𐎕𐎎𐎚 ṣmt smite  𓋴 𓏇 𓇋 𓊤 𓀜 / 𓋴 𓌳 𓄿 𓌪 𓅓 𓌪 𓂝   < 𒋗𒅆𒌨  
+𓋴 𓎝 𓏏 𓍃 𓅓 𓅪 | destroy | 𐎕𐎎𐎚 ṣmt smite  shatim حطّم  𓋴 𓏇 𓇋 𓊤 𓀜 / 𓋴 𓌳 𓄿 𓌪 𓅓 𓌪 𓂝   < 𒋗𒅆𒌨  
 𓋴 𓌳 𓄿 𓌪 𓅓 𓌪 𓂝 | kill, destroy | 𐎕𐎎𐎚 ṣmt smite , smack  
+
+𓋴 𓎛 𓏮 𓅱 𓏜 | collection
+𓋴 𓎛 𓏮 𓅱 𓅯 𓏛 | join up (boundaries) | ∑HM~ 
+𓋴 𓎛 𓏲 𓅯 𓀁 | collect, asssemble | CHN 
 
 𓎡 𓊃 𓎡 𓊃 𓀤 | dance | czczm [[duplication]] zusammen dancing [[con]]  
 
