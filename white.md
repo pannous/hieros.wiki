@@ -3,6 +3,9 @@ see
 𓄿 𓏏 𓀜 | blanch | √[[white]] ⇔  
 𓄿 𓊃 𓐎 | bald | weiß(lich) > أَصْلَع‎ ʾaṣlaʿ  
 
+𓐎 <> 𓆇𓆇 بَيْض‎ bayḍ [[beide]] Eier
+𓐎 <> 𓆇𓆇 بَيَاض‎ bayāḍ “whiteness”  https://en.wiktionary.org/wiki/%D8%A8_%D9%8A_%D8%B6#Arabic
+
 [[𓊮]][[𓍑]] fired pyro > φιαρός phiarós >  
 B-R-T 𓃀𓈎[[𓆭]] [[bright]] > պայծառ paycaṙ  בהיר‎ bahyr בהירה‎ behira  
 B-L-T փայլել pʿaylel bald balt > abyat (semitic) beyaz (turk)  白的 baide white  𓄿 𓏏 𓀜  
@@ -30,6 +33,17 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 𓋴 𓈙 𓊪 𓇶||light|sapêd > ἅπτω ˢháptō  
 𓋴 𓈙 𓊪 𓇶||light|saphir > הבעיר‎ ˢhevʾír  √fire/pyro  
 𓋴 𓈙 𓊪 𓇶||light|sapêd > श्वेत śveta  > הדליק‎ ˢhidlík הצית‎ hitsít 𓌉 ḥḏ 𓌊 ʷḥḏ white  
+
+
+Thoroughly IE:
+šviẽsti (“to gleam”), 
+šviesa (“light”), Old Church Slavonic 
+свѣтъ (světŭ, “light”), 
+свѣтьлъ (světĭlŭ, “clear, bright”), 
+Persian سفید‎ (sefid), 
+Avestan 𐬯𐬞𐬀𐬉𐬙𐬀‎ (spaēta, “white”), 
+Sanskrit श्वेत (śvetá, “white, bright”). 
+
 
 𓋴 ṣafrāʾ ʾáṣfar red/yellow/bright safran!  
 

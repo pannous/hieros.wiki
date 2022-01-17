@@ -17,6 +17,9 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: имѣти iměti 𓈖 𓏏  
 𓈖 𓏏 ante ⋍ iměti ⋍ nmte ⋍ имт ⋍ 𓈖𓏏  
 
+𓈖 𓏏 enci இங்கே iṅkē (here)
+𓈖 𓏏 enci அங்கே aṅkē (there)
+
 𓈖 𓏏 عندي hand-I ابتِ änti   I have, you have > انا Ene I'm  
 
 𓈖 𓏏  ANTE reanalysis:  

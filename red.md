@@ -1,16 +1,24 @@
 Red [colors](colors)  
 
-The following signs where consistently painted red:  
+ⲙⲟⲣϣ mars ♂ [[marsh]] <> tomate thomas 𓏏 𓄟 𓋴 𓏞 𓏜, 𓍘 𓅓 𓋴 𓏞, 𓍿 𓅓 𓋴 𓏞 𓂧 𓇋 𓏇 𓋳 
+
+ⲧⲱⲣϣ tōrš     𓏏 𓄟 𓋴 𓏞 𓏜    red <> taurus?  𓄟 m/r?
+ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok) #dšr
+ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red QED 
 
 
-𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם‎ adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint > ແດງ dǣng  
-𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis qırmızı :  
-𓍿𓅓𓋴𓏞 ⋍ crimson 𓍘 𓅓 𓋴 𓏞 kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴  
+𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם‎ adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint དམརཔོ dmrpo > ແດງ dǣng “red” 
+𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis qırmızı قرمز‎ ghermez *kŕ̥miš “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל‎ karmīl “red”
+𓍿𓅓𓋴𓏞 ⋍ crimson 𓍘 𓅓 𓋴 𓏞 kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴 “red”
+𓍿𓅓𓋴𓏞 ⋍ [[charm]]s 𓐍 𓅓 𓊮 ⲭⲣⲱⲙ fire! [[𓊮]] <> घर्म gharma warmth 
+𓍿𓅓𓋴𓏞 ⋍ χρῶμα khrôma “(chrome) color” <> chromatics
 𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[green](green) 𓎡𓄿⋍chroma/chlora  
+
+The following signs where consistently painted red:  
 𓍃 Schlitten tan den = oxi ⋍ 赤 aka rot⇔not  
-𓂝 dan 丹 tan tain dar der(red)  
+𓂝 dan 丹 tan tain dar der(red) [[𓂞]] 𐎏𐎗𐎓 ḏrʿ ذِرَاع ḏirāʿ ذراع durāʿ دراع drāʿ
 𓂧 dar der(red) ^^  
-𓂧 'chir kir 🔴 🍎 vs 𓐍 kara/gry  
+𓂧 'chir kir 🔴 🍎 🍒 🌸 vs 𓐍 kara/gry  
 𓇳 red sun-rad 🔴 vs 🌞 [𓇳](𓇳)SáRa/sary@Turk,Ural,Sem > žǎlt > geld  
 𓃓 taurind (red) vs 𓄛𓄜?  
 𓆱 ast ⋍ 赤 aka®  

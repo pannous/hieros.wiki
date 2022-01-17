@@ -1,8 +1,10 @@
 [𓎃](𓎃)  
 
+
 # CHARM  
 
 charm 𓐍𓅓𓊮 घर्म gharma warm  
+charm 𓐍𓅓𓊮 ⲭⲣⲱⲙ fire! [[𓊮]]
 charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma  
 
 *[[Ge]]feuer > gʷʰer >  *wer- (“to burn”) warnuzi варити variti  

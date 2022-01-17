@@ -9,6 +9,9 @@ END! used at the end of a list to indicate the last item
 
 Ⰻ   I   I   И   /i/, /j/    I/ižei  I/izhey     and     Possibly shape of a fish[35]  
 
+𓎛𓈖𓂝 ⲛⲉⲙ [[nam]] nimm=mit ↯ <> 𓅓 𓂟 , 𓅓 𓂝 መኑ [[manu]] 
+
+
 [𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) және jäne han ... see жана [CON](CON) megaroot  
 
 Words for 'and' are often semantically and (in lists) **phonetically close** to words for '[with](with)', match, all, also, as well as, equal, yet, end, finish, close, connection, next, together, twin, simmilar.  

@@ -8,6 +8,10 @@ see [[Article]]
 𓊪𓅱/𓏏𓅱 wan, tan  
 𓅱 ayin one  
 
+it, this ఇది /idi/ itt@turk 'die[s]
+it, that అది /adi/ ott@turk 'da[s]
+
+
 π pi ⇔ p[[the]] [[ת]] ⇔ bder  [[pi]]noqio [[𓂊]] [[bu]]  
 
 𓈖 𓄓 𓋴 𓄻 [[the]]onge = tongue :  

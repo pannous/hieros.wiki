@@ -7,6 +7,8 @@
 𓆄 𓅱 𓇳 | sun, sunlight | shuin / [[sun]] ray + / [[shine]] ⇔ [[swine]] (rhyme)  
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / shade QED  
 
+zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 yellow, white, bright
+
 [[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ (SUN), identified with Šamaš:  
 [[𒊓]][[𒄠]][[𒋢]][[𒌝]] śa-am-śu-um /śamśum/ Shamash [[sun]]  
 [[𒊓]][[𒄠]][[𒋢]][[𒌝]] [Shamash](https://en.wikipedia.org/wiki/Utu)  
@@ -24,6 +26,7 @@ R ⵕ ⵔ Ra 𓇳 日
 [[𓇳]] Sun gün yini@Hausa Juni?  
 [[𓇳]] Sun gün > gān 干 dry  
 [[𓇳]] Sun gün ⇔ 星 xīng : 𓎼 𓈖 𓄡 𓏏 𓇼 | star | [gün](gyne) [cstarn](child) “sun child” ⇔ 星 ⋍ 日生 !!  
+[[𓇳]] Sun ⲁⳣⲓⲛ 𓈎 𓈖 𓇋 𓇋 𓐏 jaune (yellow)
 [[𓇳]]Šimige, the Hurrian Sun God  
 [[𓇳]]Sandra  
 [[𓇳]]Xander > [Indra](ntr) [[𓊹]]  

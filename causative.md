@@ -122,18 +122,20 @@ pike ⇨ Spitze ⇨ Spaß  𓋴 𓃀 𓍿 𓄑 𓀁
 pike ⇨ špička  𓋴𓐟𓄿𓎛𓃃𓄹𓏤 (toe) @CES  
 Affe ⇨ safe  
 Kläph(dog) ⇨ scalp ?  
-calibrate ⇨ scale  
+calibre ⇨ scale  
 Klopp ⇨ scallop  
 pod ⇨ spatzieren  
 pace ⇨ space  (1/)  
 πηδάω pēdáō πετάγομαι petágomai => ξεπετάγομαι xepetágomai 𓋴 𓍿 𓊪 𓂻 jump  
 cab ⇨ scab, scalp  
+Bad => ṣabata, ṣabaya  ጸበተ, ጸበየ 𓈖 𓋞 𓃀 𓈗 bath, swim, säubern
 cut/cat ⇨ scatter  
 cold ⇨ scald ƒ  
 column/caller ⇨ scalar ?  
 ay ⇨ say  
 allo ⇨ salut  
 plane ⇨ planet  
+grab => 𓎼 𓂋 𓍅 𓏲 𓀜 => shikâr شكار šekâr <> ϭⲱⲣϫ search, hunt
 [faire](faire) ⇨ sphere  
 turn ⇨ Saturn (planet)  
 tree ⇨ satyr (god of woods)  

@@ -1,5 +1,7 @@
 C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] merito morality µWahrheit math [[measure]]  
 
+𓆄, 𓁦, 𓆄𓆄 𓏏 𓏤   ⲧⲏϩ true <> mature 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 ?
+
 𓁧 Ma'at 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 judgement  
 𓁦 Ma'at 𓌴 𓐙 𓂝 𓏏 𓏯 𓏜     truth ⇔ 𓅓 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 truly …  
 

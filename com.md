@@ -14,6 +14,8 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓊌]] سنگ‎ (sang, “stone”) ծանր żanɾ  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ⋍ QAR 𓏘) !  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓆛 𓈖 𓈎 𓂷 𓂡 | unite  
+[[𓆛]] ⲥⲱⲙ 𓋴 𓇋 𓆛 𓈖 𓏲 𓂡 rub together <> [[sym]] zusammen <> swim? 
+
 𓉽 𓃀 | join unite | 𓇋 𓂝 𓃀 𓎸 | ver[bunden](band) ⇔  
 𓍋 UN ⇔ AL 𓍋 𓃀 𓐍 𓂝 | unite, join |  𓍋 𓐍 𓃀 𓏴 𓏛  
 𓃹 𓈖  

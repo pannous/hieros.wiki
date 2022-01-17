@@ -1,2 +1,2 @@
-[𓋹](𓋹) Young  
+[𓋹](𓋹) ⲱⲛϧ Young <> wohnung
 [[ᛄ]] Yngvi Anglo-Saxon ᛝ  

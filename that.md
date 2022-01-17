@@ -17,6 +17,10 @@ Wanderwort
 
 𓏏 𓅱 ɗaya@[[Hausa]] ([[the]]) one [[1]]  
 
+it, this ఇది /idi/ itt@turk 'die[s]
+it, that అది /adi/ ott@turk 'da[s]
+
+
 𓏏 𓅱 | (dependent prn.) you, your | tu  
 𓏏 𓅱 | (demon.) this, that | tun, den, dem, denn  
 𓏏 𓅱 | (indef. prn.) one | ton: man  
