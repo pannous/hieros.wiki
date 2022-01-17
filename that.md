@@ -17,8 +17,8 @@ Wanderwort
 
 𓏏 𓅱 ɗaya@[[Hausa]] ([[the]]) one [[1]]  
 
-it, this ఇది /idi/ itt@turk 'die[s]
-it, that అది /adi/ ott@turk 'da[s]
+it, this ఇది /idi/ itt@turk 'die[s]  
+it, that అది /adi/ ott@turk 'da[s]  
 
 
 𓏏 𓅱 | (dependent prn.) you, your | tu  

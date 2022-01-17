@@ -24,7 +24,7 @@ See [𓈗](𓈗) for egyptian variants
 𓃀 𓄑 𓈞 𓇋 𓇋 𓏏 𓈉 | firmament | ⇔ [wasser](water)  
 𓄿 𓊃 𓂋 𓏏 𓇯 | heaven, sky | ⇔ [weiß](white) [wasser](water) ⇔ 𓄿 𓊃 𓐎 bald  أَصْلَع‎ ʾaṣlaʿ ⇔ ash  
 
-𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep- <> ϩⲟⲣⲡ horp “wet” 
+𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep- ⇔ ϩⲟⲣⲡ horp “wet”  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
 𓎛 𓃀 𓃀 𓏏 𓈗 | water| Hwabbter  
 

@@ -1,4 +1,4 @@
-## CUT ⇔ [[CHOP]] ϣⲱⲡ 
+## CUT ⇔ [[CHOP]] ϣⲱⲡ  
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
 over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] language families.  
 

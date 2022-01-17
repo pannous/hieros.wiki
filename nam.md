@@ -8,12 +8,12 @@ nam nämliche(s) : this ⇔ name
 𓈖𓅓𓂝  (int.) who ?, what ?|nam.who? nämlich-wer? nur@Basque nǎ 哪 … ?  
 𓈖 𓇋 𓇋 | therefore, for it, because of it | now… nam nämlich enim namely  
 
-𓅓 𓂟, 𓅓 𓂝 መኑ  mannu “who”
-𓅓 𓂟, 𓅓 𓂝 ምንት mənt “what”
+𓅓 𓂟, 𓅓 𓂝 መኑ  mannu “who”  
+𓅓 𓂟, 𓅓 𓂝 ምንት mənt “what”  
 
-manu <> [[nam]] / nimm / nemen / nämlich
-ⲛⲓⲙ  nim  𓈖 𓅓 𓂝, 𓅓 𓂟, 𓅓 𓂝  “who/what?” 
-ⲛⲓⲙ  nim <> 𓅓 𓂟 𓅓 𓂝  ⲉⲧⲉ-, ⲉⲧⲉⲙⲙⲁⲩ, ete(mmay) (that one who)  <?> ⲁϣ, ⲩ, ⲟⲩ, ⲟⲩⲁⲓ, ⲁϧⲟ⳼
+manu ⇔ [[nam]] / nimm / nemen / nämlich  
+ⲛⲓⲙ  nim  𓈖 𓅓 𓂝, 𓅓 𓂟, 𓅓 𓂝  “who/what?”  
+ⲛⲓⲙ  nim ⇔ 𓅓 𓂟 𓅓 𓂝  ⲉⲧⲉ-, ⲉⲧⲉⲙⲙⲁⲩ, ete(mmay) (that one who)  <?> ⲁϣ, ⲩ, ⲟⲩ, ⲟⲩⲁⲓ, ⲁϧⲟ⳼  
 
 [[𒉆]] Nomen, nam as an abstract noun/pronoun prefix attested in [[Georgian]] :  
 

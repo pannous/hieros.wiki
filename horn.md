@@ -1,4 +1,4 @@
-𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋  ⲧⲁⲡ tap <> tip top
+𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋  ⲧⲁⲡ tap ⇔ tip top  
 
 Δ dorn ⇔ Δ corner ⇔ cornū “[[horn]]”  
 

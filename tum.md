@@ -21,6 +21,6 @@ We use '™' as abbrevation for TUM
 ⇔ 𒉌𒅎 ni-im -nion [[nim]]  
 
 
-𓅓 𓆑 𓂓 𓏏 𓈓  | turquoise | [[ma]]avkit <> avkit.ma 
-𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | avkit.ma <> avkit.on ⲟⲭⲓⲱⲛ okhiōn +++
-𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | avki.[[tum]] 𓏏 𓈓 𓅓 𓄿
+𓅓 𓆑 𓂓 𓏏 𓈓  | turquoise | [[ma]]avkit ⇔ avkit.ma  
+𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | avkit.ma ⇔ avkit.on ⲟⲭⲓⲱⲛ okhiōn +++  
+𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | avki.[[tum]] 𓏏 𓈓 𓅓 𓄿  

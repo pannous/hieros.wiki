@@ -1,7 +1,7 @@
 # wend 𓄲 ⇔ [[wind]] 𓊡𓏲 < pan 𓊝 < 𓋴𓊪𓈖𓂝[𓊛](𓊛) spin! 𓊜  
 
-𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm (verb and noun)
-𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake (verb and noun)
+𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm (verb and noun)  
+𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake (verb and noun)  
 
 𓊪 𓈖 𓂝 𓇋 𓇋 | reversal | ܦܢܐ‎ pna פָּנָה‎ pānâ (turn, return) Wende  
 𓊪 𓈖 𓂝 𓊛 | turn upside down, turn (the eyes against someone) | pöör̃ama  

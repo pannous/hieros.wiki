@@ -9,9 +9,9 @@ Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)
 𓐍 գորշ  ɡɔɾʃ  
 𓐍 կեղտոտ kɛʁtɔt dirty  
 
-𓐍 ϭⲱⲣ, ⲭⲣⲉⲙⲧⲥ char, khremts (smoke)
+𓐍 ϭⲱⲣ, ⲭⲣⲉⲙⲧⲥ char, khremts (smoke)  
 
-𓐍 chemo 𓆎 𓅓 𓁸 ⲭⲁⲙⲉⳕ Khem Khmer
+𓐍 chemo 𓆎 𓅓 𓁸 ⲭⲁⲙⲉⳕ Khem Khmer  
 
 𓇋 𓐍 𓐍 𓅱 𓇰 𓏥 | twilight, dusk | ⇔ gray  
 𓇋 𓐍 𓐍 𓅱 𓇶 | twilight, dusk |  

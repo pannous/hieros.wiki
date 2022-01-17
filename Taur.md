@@ -70,10 +70,10 @@ Unusual consistent reading 𓌻 AmaTa ?
 
 𓐍 𓆼 𓄿 𓅱 𓏏 𓄛 | hide (of animal) | ⇔ der  
 
-ⲧⲱⲣϣ tōrš either unrelated to taurus, or 𓄟 needs examiniation, yielding •taumrus?
-ⲧⲱⲣϣ tōrš     𓏏 𓄟 𓋴 𓏞 𓏜    red
-ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)
-ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red QED 
+ⲧⲱⲣϣ tōrš either unrelated to taurus, or 𓄟 needs examiniation, yielding •taumrus?  
+ⲧⲱⲣϣ tōrš     𓏏 𓄟 𓋴 𓏞 𓏜    red  
+ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
+ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red QED  
 
 
 

@@ -15,11 +15,11 @@ sa'fahren = travel ⇔ separate depart bear(bore,born)
 
 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 | journey | safari™  ⇔ 𓍯 𓄿 𓈐 far  
 
-𓋴 𓅱 𓅱 𓏏 𓏏 𓂻      walk about, journey, travel, go forth   spatzieren 𓅱<>𓅪𓅫 streifen <> 𓋴 𓅱 𓅱 safari?
+𓋴 𓅱 𓅱 𓏏 𓏏 𓂻      walk about, journey, travel, go forth   spatzieren 𓅱⇔𓅪𓅫 streifen ⇔ 𓋴 𓅱 𓅱 safari?  
 
 𓊄 𓃀 𓏮 𓂻 | travel, pass (time)| safari  
 
 𓐍 𓊪 𓅱 𓂻 𓏥 | journeys | caporeía  سفرية‎ safareya سفر‎ safari πορεία kurfahrt fahria-ho  
 𓐍 𓊪 𓂻 | travel | 𐍈𐌰𐌹𐍂𐌱𐌰𐌽 karaβαίν > karavan 𐎣𐎠𐎼  •hwerbaną 'Kurven'  
 
-≠ safir = [[bright]] [[white]]
+≠ safir = [[bright]] [[white]]  

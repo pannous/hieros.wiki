@@ -27,8 +27,8 @@ Move to [Kur](kur) if 𓎼 < gvr established
 
 Jumper Jumbo < •TCMPAR  
 
-𓂝 𓆑 𓈖 𓀜 𓏛 | cover | over…n… covan > [[cover]]n √𓂝 kappa < carpe ++?
-𓂝 𓆑 𓈖 𓏏 𓋳 | royal head-cloth | over… < super 𓂝shou governante
+𓂝 𓆑 𓈖 𓀜 𓏛 | cover | over…n… covan > [[cover]]n √𓂝 kappa < carpe ++?  
+𓂝 𓆑 𓈖 𓏏 𓋳 | royal head-cloth | over… < super 𓂝shou governante  
 
-120 fly 𓋴 𓁷 𓂋 𓇯      fly up      super(go) >
-120 fly 𓋴 𓁷 𓂋 𓈐 𓂻    fly up      surr / scare / surge / schreck ^^
+120 fly 𓋴 𓁷 𓂋 𓇯      fly up      super(go) >  
+120 fly 𓋴 𓁷 𓂋 𓈐 𓂻    fly up      surr / scare / surge / schreck ^^  

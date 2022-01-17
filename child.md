@@ -1,11 +1,11 @@
 infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child  
 
-ⳣⲱⲙ   ouōm  𓃹 𓈖 𓅓 𓀁!
+ⳣⲱⲙ   ouōm  𓃹 𓈖 𓅓 𓀁!  
 
 # child ⇔ creature procreation  
 𓐍 𓇋 𓇋 𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child  𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד‎  
 𓐍 𓇋 𓇋 𓀔 a child agrud  ahyuy arrac, aḥzaw   aħənžia, řƀəẓẓ lɛil, arba, iširri afrux  
-𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī زارۆک‎ zarok zurryet! scird ѥti [[kid]]  𓄡 karś  ከርሥ QED
+𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī زارۆک‎ zarok zurryet! scird ѥti [[kid]]  𓄡 karś  ከርሥ QED  
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 kreatura kriatura@Ladino  
 𓅭 𓇳 Sarah [[𓇳]] > 𓅭𓇳 ϣⲉⲣⲓ šeri ϣⲉⲉⲣⲉ šeere soeure chérie  
 𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏 (daughter)  
@@ -24,7 +24,7 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 Kurdish zurryet “progeny” ⇔ ذُرِّيَّة‎ ḏurriyya @ Arabic “progeny” ⇔ ذَرارِي‎ ḏarārī, “children”  
 
 
-𓈖 𓐍 𓈖 𓀔 𓀀 Nachkommen ⲛⲉⳕϫⲉ νεανίας √new young, fresh 
+𓈖 𓐍 𓈖 𓀔 𓀀 Nachkommen ⲛⲉⳕϫⲉ νεανίας √new young, fresh  
 
 
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : petite [[𐎄]] बेटा beṭā बेटी beṭī [[born]] bambino  

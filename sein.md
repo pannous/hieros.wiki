@@ -5,8 +5,8 @@
 [[𓃹]][[𓃺]] Being < 𒂗 [[𓆤]] 𓆥  
 [[𓆑]] [[𒁉]] Be Being, Es Bist  
 
-ⲟⲩⲛ ⲟⲩⲟⲛ     there is one
-ⲙⲙⲟⲛ ⲟⲩⲟⲛ    there is none
+ⲟⲩⲛ ⲟⲩⲟⲛ     there is one  
+ⲙⲙⲟⲛ ⲟⲩⲟⲛ    there is none  
 
 𓇬 𓈖 𓌷 𓂝 | true being, relality | Sein Mwahrheit  
 𓇬 𓌴 𓐙 | true being, relality |  

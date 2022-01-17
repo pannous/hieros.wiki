@@ -1,15 +1,15 @@
 MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos ⇔ Meer?  
 
 [𓈝](𓈝) 𓅓 𓏏 𓂻 march (der Marsch)  
-𓈝 𓅓 𓂻 ⲙⲟϣⲉ    march, move
+𓈝 𓅓 𓂻 ⲙⲟϣⲉ    march, move  
 𓈝 𓅓 𓂻 ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ⋍rh/hr ⲟ=𐤏=ס	!)  
 𓈝 𓅓 𓂻 mesziah marschier ++ المشي  
 𓈝 𓅓 𓂻 mashi@PER  
 𓈝 𓅓 𓂻 mukt@Latvian  
-𓈝 𓅓 𓂻 masha@HE  <> maṣʾa    መጽአ come
-<>
-𓅓 𓇋 𓂻 come!     move! march! 
-𓅓 𓂝 𓇋 𓂻 come ≠ 𓉐 𓂋 𓂻 partir 𓅧 𓈎 𓂻 shaqir ≠ 𓐍 𓊪 𓂋 𓆣 happer"
+𓈝 𓅓 𓂻 masha@HE  ⇔ maṣʾa    መጽአ come  
+⇔  
+𓅓 𓇋 𓂻 come!     move! march!  
+𓅓 𓂝 𓇋 𓂻 come ≠ 𓉐 𓂋 𓂻 partir 𓅧 𓈎 𓂻 shaqir ≠ 𓐍 𓊪 𓂋 𓆣 happer"  
 
 𓉔𓄿[[𓂻]] mesa.ir marschier / cursa.[[ir]]  
 

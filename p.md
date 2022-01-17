@@ -1,7 +1,7 @@
 ⰱ ([𓊪](𓊪) [𓃀](𓃀)  
-π ~ Ⲡ ⲡ ~ 𓊪 𓅮 𓄿 ~ 𓃀 𓍢 𓇩
+π ⋍ Ⲡ ⲡ ⋍ 𓊪 𓅮 𓄿 ⋍ 𓃀 𓍢 𓇩  
 
-𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat
+𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  
 
 sound | sign | meaning  
 --|------|--------  

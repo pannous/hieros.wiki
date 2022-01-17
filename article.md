@@ -61,6 +61,6 @@ Many words in [PIE](PIE) and Semitic are suffixed and prefixed with [[ma]] (suff
 The ubiquitous suffix [[𓏮]] is represented in arabic ال Il corresponds to **an** article  
 The ubiquitous suffix [[𓏮]] is represented in sumeric [[min]] [[men]]  
 
-𓅯 ⲑ/na [[article]]
-𓅯𓅯 ⲛⲑⲛⲁⲩ   “when”
-𓏏𓈖𓏮𓌙𓅯 𓈐 ⲑⲱⲛ  “donde” (where)
+𓅯 ⲑ/na [[article]]  
+𓅯𓅯 ⲛⲑⲛⲁⲩ   “when”  
+𓏏𓈖𓏮𓌙𓅯 𓈐 ⲑⲱⲛ  “donde” (where)  

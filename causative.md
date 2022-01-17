@@ -128,14 +128,14 @@ pod ⇨ spatzieren
 pace ⇨ space  (1/)  
 πηδάω pēdáō πετάγομαι petágomai => ξεπετάγομαι xepetágomai 𓋴 𓍿 𓊪 𓂻 jump  
 cab ⇨ scab, scalp  
-Bad => ṣabata, ṣabaya  ጸበተ, ጸበየ 𓈖 𓋞 𓃀 𓈗 bath, swim, säubern
+Bad => ṣabata, ṣabaya  ጸበተ, ጸበየ 𓈖 𓋞 𓃀 𓈗 bath, swim, säubern  
 cut/cat ⇨ scatter  
 cold ⇨ scald ƒ  
 column/caller ⇨ scalar ?  
 ay ⇨ say  
 allo ⇨ salut  
 plane ⇨ planet  
-grab => 𓎼 𓂋 𓍅 𓏲 𓀜 => shikâr شكار šekâr <> ϭⲱⲣϫ search, hunt
+grab => 𓎼 𓂋 𓍅 𓏲 𓀜 => shikâr شكار šekâr ⇔ ϭⲱⲣϫ search, hunt  
 [faire](faire) ⇨ sphere  
 turn ⇨ Saturn (planet)  
 tree ⇨ satyr (god of woods)  
