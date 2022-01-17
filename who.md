@@ -9,6 +9,10 @@
 tan*  
 the  
 
+𓆑 ϩⲟϥ [[who]] <> 𓈖 𓏏 [[ante]] <> 𐌼𐌰𐌸𐌰 Made
+𓆑 𓈖 𓏏 [[𓆑]] worm
+𓆑 𓈖 𓍿 [[𓆙]] snake
+
 𓈖 𓌰 𓅓 𓂟 | who ? | [[name]]? na ma?  [[𓇑]] 那马?  
 
 

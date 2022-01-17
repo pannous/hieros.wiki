@@ -1,4 +1,7 @@
-[𓋴](𓋴) [[𓈙]] [[𓐠]] (late letter S against ambivalence) vs [[𓊃]] Z  
+[𓋴](𓋴) S Γ
+[[𓈙]] Š S C 
+[[𓊃]] Z Ś
+[[𓐠]] (late letter S against ambivalence) vs 
 [[𓆄]] ß s sh  
 
 

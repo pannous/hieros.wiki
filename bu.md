@@ -1,7 +1,8 @@
 [abstract](abstract) [𓃀𓍢](𓃀𓍢)𓇩 [bu](bu)ch to turn adjectives into verbs [nouns](Nouns)  
 
+𓃀 𓍢 𓇩  ~ 𓊪 𓅮 𓄿 ~ Ⲡ ⲡ ~ [[π]] 
 
-𓃀𓍢𓇩 **being-** -पनि / भाव (bhāva)  
+𓃀 𓍢 𓇩 be- **being-** -पनि / भाव (bhāva)  
 
 𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness | beauty  
 
@@ -11,6 +12,9 @@
 
 𓃀 𓏤 𓌷 𓂝 𓏜 | truth | [[bu]][[maat]]h µb.mꜣꜥt phlegmao [[being]][[math]]  
 𓃀 𓏤 𓌷 𓂝 𓏜 | truth | bèrdat > veridad ⇔ realidad 𓃹 𓈖 𓌷 𓂝 𓏜  
+
+ብእሲ     bəʾəsi  (𓃀 𓍢 𓇩) 𓊃 𓀀
+ብእሲት    bəʾəsit (𓃀 𓍢 𓇩) 𓊃 𓏏 𓁐, 𓃀 𓂓 𓏏 𓁑
 
 𓃀𓍢 as [[article]] developed into coptic :  
 

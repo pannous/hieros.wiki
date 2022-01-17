@@ -1,13 +1,29 @@
-**Serpent** < bend,bunt ثُعْبَان ṯuʿbān Thuban  
+**Serpent** < bend,bunt ثُعْبَان ṯuʿbān Thuban ⲧϩⲟϥ ϥⲉⲛⲧ 
 
 𓋴 𓄜 𓃀 [[𓆓]] 𓏏 particoloured snake  
+𓋴 𓍋 𓃀 𓏏 𓆙 | particoloured snake 
 𓋴 𓃀 𓇋 [[𓆚]] rebel-serpent (a demon)  
-𓋴 𓂋 [[𓆑]] 𓊮 𓏜 sleep ⇔ Schlange  
-𓋴 𓂋 𓆑 𓊮 hot scharf!  ⇔ charm gvrm  
+𓋴 𓌬 𓏏 𓆗 guiding serpent (of god)
+
+# 𓋴 𓄜 
+ṣēru “snake” [[𒈲]][[𒈶]] <> θήρ [[𓄛]]
+ 
+
+# bent
+Serpent <> [[bend]] etymology obvious
+𓆑 𓈖 𓍿 𓆙 ϥⲉⲛⲧ 
+
+# bunt 
+bunt 𓃀 𓆄 𓏏, 𓃀 𓏏 𓆙, 𓃀 𓆓 𓏏 (colorful) confirmed by other usage:
+𓋴 𓍋 𓃀 𓆄 𓏏 𓏤 𓆃 𓏥 | many coloured of plummage (of Solar Horus) | 色  sè.bunt
+
+bunt <? punctus <> point?
+bunt < phantasma @ [[Punt]] 
+bunt <> panta 𓎟 poly particoloured?
 
 𓈖 𓇋 𓎡 𓆙  | a serpent demon | > नाग nāgá  
 𓈖 𓋴 𓂋 royal serpent : Nager=[[snake]]@PIE नाग nāgá נָחָשׁ‎ nakhásh nyoka@Bantu anguis snákur  
-𓈖 𓊃 𓂋 𓏏 𓆘 |  royal serpent  | Nazareth?  ⇔ azur (royal blue)  
+𓈖 𓊃 𓂋 𓏏 𓆘 |  royal serpent  | Nazareth?  ⇔ azur (royal blue/red)  
 𓈖 [[𓄓]] 𓊃 𓂋 𓏏 𓆗 | royal serpent|  
 
 𓈎 𓂋 𓎛 𓏏 𓆗|cobra™|serpent-spirit  
@@ -28,3 +44,9 @@ SÍR 𒁍 syringe 𒋤 serpent [[𒈲]] [Mu](ma)š…
 
 
 ثُعْبَان ṯuʿbān Thuban 𓆑 ⇔ tube tubus tuba tībia (pipe) ?  
+
+<?> 
+𓋴 𓆓 𓃀 𓉽 𓏝  opposition, guilt, ill-will |  ذنب‎ zanb <> ذَنْب‎ m ḏanb +++ گناه‎ gonah ?
+𓋴 𓆑 𓍿 𓎯 | oil? | ^^ Saft +++ <> s-r-p 𓆑 serpent[juice] <> [[sirup]]
+𓋴 𓂋 [[𓆑]] 𓊮 𓏜 sleep ⇔ Schlange  
+𓋴 𓂋 𓆑 𓊮 hot scharf!  ⇔ charm gvrm  

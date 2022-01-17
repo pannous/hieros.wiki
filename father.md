@@ -1,5 +1,7 @@
 𓇋𓏏𓆑 father (like feather/python) > attav UTU [[𒌓]] (sic)  
-𓊪𓏏[[𓇯]] Father Ptah pater Petrus = Saint Peter, sky father > weather  
+𓊪𓏏[[𓇯]] Father Ptah pater Petrus = Saint Peter , sky father > weather  
+
+𓇋 𓏏 𓆑 𓀀 (p)eiōt (eiote)  Pjotre
 
 The f component was consistently 'lost' amongst many branches of the alphabet:  
 
