@@ -1,5 +1,5 @@
 [[𓂋]] [[𒊒]] [[𒌋]]  
-[[𓂋]] round [[rad]] [[𓇳]]  
+[[𓂋]] ⲣⲱ⳼ round [[rad]] [[𓇳]]  
 [[𓇳]] Ra Re 日 rì रवि ravi ray rana  
 [[𓍯]] RHO rogue  
 [[𓏲]] whirl  

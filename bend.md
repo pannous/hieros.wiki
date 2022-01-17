@@ -1,5 +1,8 @@
 [[bind]] [[band]] [[wend]]  
 
+𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm (verb and noun)
+𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake (verb and noun)
+
 𓊪 𓈖 𓂝 𓇋 𓇋 | reversal | ܦܢܐ‎ pna פָּנָה‎ pānâ (turn, return)  
 
 𓅱 𓂝 𓆑 𓀜 | bend  

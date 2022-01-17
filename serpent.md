@@ -11,7 +11,8 @@
 
 # bent
 Serpent <> [[bend]] etymology obvious
-𓆑 𓈖 𓍿 𓆙 ϥⲉⲛⲧ 
+𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake (verb and noun)
+𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm (verb and noun)
 
 # bunt 
 bunt 𓃀 𓆄 𓏏, 𓃀 𓏏 𓆙, 𓃀 𓆓 𓏏 (colorful) confirmed by other usage:
@@ -50,3 +51,8 @@ SÍR 𒁍 syringe 𒋤 serpent [[𒈲]] [Mu](ma)š…
 𓋴 𓆑 𓍿 𓎯 | oil? | ^^ Saft +++ <> s-r-p 𓆑 serpent[juice] <> [[sirup]]
 𓋴 𓂋 [[𓆑]] 𓊮 𓏜 sleep ⇔ Schlange  
 𓋴 𓂋 𓆑 𓊮 hot scharf!  ⇔ charm gvrm  
+
+serpent spoil <> 𓆑 𓈖 𓏏 𓆑
+serpent spoil σήπομαι sḗpomai!  ხრწნა xrc̣na
+
+<?> rohad rothad rot

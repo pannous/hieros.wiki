@@ -9,9 +9,11 @@
 tan*  
 the  
 
-𓆑 ϩⲟϥ [[who]] <> 𓈖 𓏏 [[ante]] <> 𐌼𐌰𐌸𐌰 Made
-𓆑 𓈖 𓏏 [[𓆑]] worm
-𓆑 𓈖 𓍿 [[𓆙]] snake
+𓆑 ϩⲟϥ [[who]] <> ϥⲉⲛⲧ 𓈖 𓏏 [[ante]] <> 𐌼𐌰𐌸𐌰 Made
+𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm 
+𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake
+𓆑 𓈖 𓏏 ϥⲉⲛⲧ vonde von/de (der,den,dem) vulgar
+𓆑 𓈖 𓏏 ϥⲉⲛⲧ wessen [[π][[sein]] [[sind]] 𓆑 𓈖 𓏏
 
 𓈖 𓌰 𓅓 𓂟 | who ? | [[name]]? na ma?  [[𓇑]] 那马?  
 

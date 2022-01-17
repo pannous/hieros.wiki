@@ -2,6 +2,13 @@
 
 𒃻 [[𓆰]] GAR [[grass]] ⇔ gerste 𓌽 ঘাস ghaś gesh حَشِيش‎ ḥašīš hashish  
 
+𓁸 𓏥 ሣዕር śāʿər 𐎘𐎍𐎘 Scheer [[s]][[hair]] ⲥⲓⲙ •ćerma <> 
+
+𓍲 𓈖 𓏮 𓁸 𓏥  ⲥⲓⲙ <> sym Schnitt
+𓍲 𓈖 𓏮 𓁸 𓏥 Seggen
+
+[[𓇑]] [[𓇓]] Seggen <> 𓊃 𓈙 𓈖 𓆸 ጽጌ ṣəgé (Susan flower)   
+
 [[𓍲]]𓈖𓏌𓏲𓁸		grass	tṛ́ṇa χλόη ⇔ turn𓍲 grains!? 𓍱corn𓍱𓏤𓌽𓏥 greens  
 𓍲 𓈖 𓏌 𓏲 𓁸		grass	tṛ́ṇa трева́ trevá трава́ travá (wegen 𓈖𓏌 river)  
 𓍲 𓈖 𓏌 𓏲 𓁸		hair   τρίχα trí[[χ]]a 𐍄𐌰𐌲𐌻 tagl> tolle ⇔ tragen  
