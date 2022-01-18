@@ -1,22 +1,24 @@
-Human race 𐀪 人 ris  𓂋 𓍿 𓀀  
+Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀  
 
 𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits, Regiment / Rechter / Rackers / Rookies / rect-pers?  
 
-𓂋 𓍿 𓀀 | man, men, mankind, Egyptians, humans | ⇔ race  
+𓂋 𓍿 𓀀 | man, men, mankind, Egyptians, humans | ⇔ 𓁷 / 𓂋 𓁻 reason race raš 𐀪 人 ris
 𓂋 𓍿 | Retenu (Syria) |  
 𓊃 𓀀 | Man | Sir 𓀙 𓄊  
 
 
+[[ha]]man <> 𓁷 Mensch <> منشان‎ menšēn “because” <> [[ment]]
+
 𓂋 𓍿 𓀀 reverse:  
 
-𓌨 𓂋 𓅱 𓀀 𓏥 | men | Kuren! / Carriener  
-
+𓌨 𓂋 𓅱 𓀀 𓏥 | men | Kurer Kuren [[Kurd]] Carriener @[[Kur]] @ground @quarry @Kerker @Acre <> fallen?
 𓌨 𓂋 𓅱 | testicles |  ყვერი q̇veri კვერცხი ḳvercxi კუერცხი ḳuercxi  *ḳwerc₁x-.  
 𓌨 𓂋 𓅱 | testicles | чуурга çuurga@Tuvan  
 𓌨 𓂋 𓅱 | testicles | carreg@Welsh खर khara “hard” քար kʿar, “stone”  
 𓌨 𓂋 𓅱 | testicles |  •ker < зирх zirχ@Chechen > here@HUN  hêlik@Kurd  
-𓌨 𓂋 𓅱 | testicles |  •ker > #ẖrwj[[tum]] herdhe@Albanian (خوټه‎ xwëṭa caid Hoden) PIE *h₃erǵʰi- > ὄρχις órkhis որձիք orjikʿ  
+𓌨 𓂋 𓅱 | testicles |  *h₃erǵʰi- > ὄρχις órkhis որձիք orjikʿ  
 𓌨 𓂋 𓅱 | testicles |  •ker > κολεός koleós > cōleus caill kell  √[[kur]]=Kugel (ball)  
+𓌨 𓂋 𓅱 | testicles |  •ker > #ẖrwj[[tum]] herdhe@Albanian  خوټه xwëṭa caid Hoden
 
 𓌨 𓂋 under  
 𓌨 𓂋 𓅱 𓀀 𓏥 | men | andro (2.nd)  

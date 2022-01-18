@@ -160,3 +160,8 @@ This kind of identification is however rampant in the reconstruction of phonetic
 Similarily, permutations may represent different states, variants or branches of a root, e.g. ‘earth’ and ‘acres’:  
 𓎛 𓄿 𓏏 𓈅 𓏥        fields, arable lands, earth, mould hearth  
 𓄿 𓎛 𓏏 𓈇     field, arable land, earth, mound  
+
+
+
+# Other examples
+Garaus machen "gar austrinken" carouse <> carrousel vs √[[circle]]

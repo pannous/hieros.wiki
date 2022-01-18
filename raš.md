@@ -1,4 +1,5 @@
 [[𓁶]] [rōstrum](https://en.wiktionary.org/wiki/rostrum)@Latin face  
+[[𓁷]] 𓂋 𓁻 “because” reason <> ratio raš 
 [[𐎗]]  
 𒊕 riš (SAG)  
 𒅗 raš רֹאשׁ‎ rósh ration : head  

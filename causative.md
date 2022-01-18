@@ -93,8 +93,13 @@ hand ⇨ send
 equal ⇨ sequel ?  
 quest ⇨ sequester  
 rub ⇨ scrub  
+nose ⇨ nâšam 👃 (breath) 𓂊 
+nose نَفَا‎ nafā =>  schnief schnupf 👃
 eat ⇨ seat,sit  
 eat ⇨ seed  
+pit ⇨ spit 
+bucket ⇨ 𓃀 𓈙 𓂐 beżaq بصق ⇨ spucken
+basket ⇨ بصق báṣaqa 𓊪 𓋴 𓎼 𓂐, 𓊪 𓊃 𓎼 𓄑 𓀁 ⇨ spucken
 Aug ⇨ Such, seek  
 urge ⇨ search  
 close, cloud ⇨ seclude  
@@ -113,6 +118,7 @@ count ⇨ second  ƒ
 cure ⇨ secure  
 date,daur? ⇨ sedate  
 edge ⇨ sedge  
+ⲣⲱⲧ , ⲣⲉⲧ ⇨  sprout
 duce ⇨ seduce (dictum)  
 pious ⇨ sapience  
 nivis naiv neve … ⇨ snow (Neuschnee)  

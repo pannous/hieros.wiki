@@ -1,6 +1,8 @@
 # fear  
 
-𓋴 𓂋 𓅾 Graus  
+𓋴 𓂋 𓅾 Graus 
+𓋴 𓂋 𓅾 gorky qorxu ҡурҡыу *kork@Turk <> [[Kerker]] [𓂓](𓂓)[[𓊖]] 
+𓋴 𓂋 𓅾 ჴერლʻომ qerlʻom
 𓋴 𓂋 𓅾 кхера   qērə  
 𓋴 𓂋 𓅾 tsoro @ Hausa  
 
@@ -14,7 +16,7 @@
 𓈖 𓂋 𓅱 𓅐 𓀜 𓏪   | fear, dread, disturbance|  
 𓈖 𓂋 𓅱 𓆂 𓂡 𓏥 | fear, dread, disturbance|  
 
-ⲉⲛϩⲟⲩⲣ ⲛϩⲟⲩⲣ ⇔ ϩⲟⲩⲣ horror 𓂋 𓆂 𓂡 < terror 𓆂 𓏥  
+ⲉⲛϩⲟⲩⲣ ⲛϩⲟⲩⲣ ⇔ …ϩⲟⲩⲣ horror хӑра hăra 𓂋 𓆂 𓂡 < terror 𓆂 𓏥  
 
 ** full form with [[syn]] prefix:  
 𓊃 𓈖 𓆓 𓏏 𓅾 | fear | sandat ⋍ scanradh@Irish Schreck strax skrag sṅaṅs scare susto ⋍ sũnDto  
