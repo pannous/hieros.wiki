@@ -117,7 +117,8 @@ ancle ⇨ Senkel 𓋸𓎬𓋹 (san'dal straps )
 count ⇨ second  ƒ  
 cure ⇨ secure  
 date,daur? ⇨ sedate  
-edge ⇨ sedge  
+edge ⇨ sedge 
+ⲃⲣⲁ 𓉐 𓂋 𓏏 𓍁 𓈓 fruit, seed => ⲥⲡⲟⲣⲁ spore ⲥⲡⲉⲣⲙⲁ sperma seed
 ⲣⲱⲧ , ⲣⲉⲧ ⇨  sprout
 duce ⇨ seduce (dictum)  
 pious ⇨ sapience  
@@ -188,3 +189,5 @@ be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat
 𓊃 𓈖 𓆑 𓏮 [[𓊡]] | © make to breathe | շունչ   ʃunçʰ  Schwung ⇔ Zunge BREATH  
 
 yi tsammani 𓋴.[[ment]]  
+
+ⲁ

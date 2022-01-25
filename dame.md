@@ -1,4 +1,9 @@
-[[𒁮]] Dame (lady)  
+[[𒁮]] Dame (lady) δάμαρ dámar (wife) 
+
+𓌸 𓂋 𓏏 δάμαρ dámar (t prefixed as in ⲥϩⲓⲙⲓ ,ϩⲓⲟⲙⲓ, ϩⲓⲙⲉ = te-shime)
+
+𓊃 𓏏 γαμετή gametḗ  
+𓊃 жена́ žená жо́нка žónka dona donna 牽的 khanê συμβία symvía γαμετή gametḗ δάμαρ dámar
 
 tameṭṭut  the mother  
 tamɣart die magt  

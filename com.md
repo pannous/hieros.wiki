@@ -8,13 +8,15 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓍿]] [[𓎀]] tau[[ma] > šama sīma@OEN ገመድ gämäd   σχοινί shoini  綱 ちな china 綱 つな tsuna ⇔ Strang, Saum (rope)  
 [[𓂧]] 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
 [[𓂧]] 𓏇 𓇋 𓏜 | be joined (to) |  δymi > Sym, chymi > cym, com  ⇔ 𓎛𓈖𓂝 ᴴand  
-𓆓 𓅓 𓋬 𓂧 𓏛 | unite | Djym > Sym !  
-𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 | unite, join | [[SYM]] 𓋴 𓌳 𓄿 𓄥 𓏜  
-𓎸 𓅓 𓏛 | be united | •jugum  
+[[𓆎]] 𓅓 𓏜 complete, •compute (total up, amount to) <> 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count², quantity > ƙidaya @ Hausa  
 [[𓊌]] سنگ‎ (sang, “stone”) ծանր żanɾ  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ⋍ QAR 𓏘) !  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓆛 𓈖 𓈎 𓂷 𓂡 | unite  
 [[𓆛]] ⲥⲱⲙ 𓋴 𓇋 𓆛 𓈖 𓏲 𓂡 rub together ⇔ [[sym]] zusammen ⇔ swim?  
+
+𓆓 𓅓 𓋬 𓂧 𓏛 | unite | Djym > Sym !  
+𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 | unite, join | [[SYM]] 𓋴 𓌳 𓄿 𓄥 𓏜  
+𓎸 𓅓 𓏛 | be united | •jugum  
 
 𓉽 𓃀 | join unite | 𓇋 𓂝 𓃀 𓎸 | ver[bunden](band) ⇔  
 𓍋 UN ⇔ AL 𓍋 𓃀 𓐍 𓂝 | unite, join |  𓍋 𓐍 𓃀 𓏴 𓏛  

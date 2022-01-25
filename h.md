@@ -1,5 +1,5 @@
 [[𓉔]] hut house heim hall  
-[𓎛](𓎛) Ḫ  
+[𓎛](𓎛) Ḫ ḫ  
 [[𒄩]] Ḫa > [[𒄷]] ḫū  
 [[ה]] ha < the  article  
 

@@ -3,7 +3,9 @@
 𓂋 𓈖 suna @ Hausa (𓂋⋍os) ⇔ [[ⲗ]][[ⲉ]]ⲛ (len) (Fayyumic Coptic)  
 𓂋 𓈖 [[ⲗ]][[ⲉ]]ⲛ (len) (Fayyumic Coptic) •le'sun 𓂋 𓈖 suna ⇔ Lesung  
 𓂋 𓈖 [[𓍷]]  Erinner.. Erinnerung [rinn](Rhein)  
-𓂋 𓈖 regnum raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
+𓂋 𓈖 regnum reign raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
+
+(𓃀𓍢)𓂋𓈖𓀁 => pronoun ᴾron. ⲣⲁⲛ  [[ⲣ]]
 
 𒆷𒀀𒈠𒀭  'lāman' name  
 𒆷𒀀𒈠𒀭  'llāma' be called se llamo!  

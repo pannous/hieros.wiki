@@ -30,6 +30,8 @@ bu-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal
 2. [𓃀𓍢](𓃀𓍢)𓄤 bein'fair = beauty  
 3. नग्न naken => नग्नपनि nakedness -पनि ⋍ being 𓃀𓍢 -pean / -pion  
 
+Equivalent suffix --𓇋
+
 naked>nude⋍𓇉𓄿<nauth/nord=𓇉 vs Neger?  
 *skey:part => Schei**be**  
 

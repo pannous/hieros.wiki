@@ -1,5 +1,6 @@
 Rang/range = color  
 
+
 rəng  
 reňk  
 renk  
@@ -10,8 +11,10 @@ renk
 
 orange  
 naranga  
-tauranga  
-Amharic: ኣረንጓዴ (ʾarängʷade) = har'ranga=green ⇔ hari  
+tauranga  [[taur]] red
+pyranga = [[fire]] color
+porang = [[pure]] <> beauty
+Amharic: ኣረንጓዴ ʾarängʷade = har'ranga=green ⇔ hari  
 
 වර්ණ (varṇa) <<  
 barba, barva, Farbe!!  

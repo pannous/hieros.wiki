@@ -1,11 +1,7 @@
-[[𓁶]] [rōstrum](https://en.wiktionary.org/wiki/rostrum)@Latin face  
-[[𓁷]] 𓂋 𓁻 “because” reason <> ratio raš 
-[[𐎗]]  
-𒊕 riš (SAG)  
-𒅗 raš רֹאשׁ‎ rósh ration : head  
-[[𒅗]] person pe.raš parler  
-𒅗 raš < Fresse (vulgar) ^^  
+# raš
 
-𓇥 𓂋 𓏏 𓂧 | trunk | خُرْطُوم‎ ḵurṭūm QED trunk reverse #jrkt חֵדֶק‎ (he) m (khédek)  
-𓇥 𓂋 𓏏 𓂧 | trunk | xortum hortum kärsä শুঁৰ • (xũr)  ⇔  xortım կնճիթ (hy) (knčitʿ) 코 (ko) (ko) хонта (xonta)  
-𓇥 𓂋 𓏏 𓂧 | trunk | rostro@Ido Rüssel  
+[[𓂋]] •r̥̄s <> raš riš [[𒊕]] راس rās 𐤓𐤀𐤔 [[𒅗]] raš רֹאשׁ‎ rósh [[𓁷]] [[𓁶]] ration  𓂋𓎡[[𓄯]]   
+
+𓂋 𓈖 𓀁 regnum 𓂋 𓈖 𓍷 reign <> name
+
+𓇋 𓆵 𓇳 iteration
