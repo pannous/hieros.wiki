@@ -163,9 +163,9 @@ Similarily, permutations may represent different states, variants or branches of
 
 
 
-# Other examples
-Garaus machen "gar austrinken" carouse <> carrousel vs √[[circle]]
+# Other examples  
+Garaus machen "gar austrinken" carouse ⇔ carrousel vs √[[circle]]  
 
-[[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- (“to wish, love”). WRONG
-[[𓊅]] wohnen as verb: < 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną. boun > wohn <> [[being]]
-https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/b%C5%ABan%C4%85 reside
+[[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- (“to wish, love”). WRONG  
+[[𓊅]] wohnen as verb: < 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną. boun > wohn ⇔ [[being]]  
+https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/b%C5%ABan%C4%85 reside  

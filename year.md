@@ -10,14 +10,14 @@
 𓈖 𐦊 NAIR = ニ二NiÉr (2+2=4) 冖丶宀mian  Nil Raise  
 𓇸 neu new nián 年 년 NYEARN  
 
-[[𓆵]] ⲣⲟⲙⲡⲓ 𓂋 𓈖 𓊪 𓆳 “year”
+[[𓆵]] ⲣⲟⲙⲡⲓ 𓂋 𓈖 𓊪 𓆳 “year”  
 
-𓆳 𓏏 𓏤 | year 
+𓆳 𓏏 𓏤 | year  
 
-𓏏 𓂋 𓆵 𓇳 | time, season | √turn iteration <> [[water]]
+𓏏 𓂋 𓆵 𓇳 | time, season | √turn iteration ⇔ [[water]]  
 
 𓈖 𓂋 𓇋 𓆵 𓇳 𓂋 𓇋 𓆵 𓇳 | periodically | 年 nián nyearn  
-𓈖 𓂋 𓇋 𓆵 𓇳 | time, return of the year | 
+𓈖 𓂋 𓇋 𓆵 𓇳 | time, return of the year |  
 
 𓏠𓈖 内hi'nèi=herein內 入  午wǔn:noon⋍牛:niú⋍年:nián:nyearn! Ochsen Zählung  
 

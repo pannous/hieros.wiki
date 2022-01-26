@@ -5,7 +5,7 @@
 𓂋 𓈖 [[𓍷]]  Erinner.. Erinnerung [rinn](Rhein)  
 𓂋 𓈖 regnum reign raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
 
-(𓃀𓍢)𓂋𓈖𓀁 => pronoun ᴾron. ⲣⲁⲛ  [[ⲣ]]
+(𓃀𓍢)𓂋𓈖𓀁 => pronoun ᴾron. ⲣⲁⲛ  [[ⲣ]]  
 
 𒆷𒀀𒈠𒀭  'lāman' name  
 𒆷𒀀𒈠𒀭  'llāma' be called se llamo!  

@@ -1,10 +1,10 @@
-Proto-Indo-European *bʰúHt, from *bʰuH-. 
+Proto-Indo-European *bʰúHt, from *bʰuH-.  
 [𓊅](𓊅) Baut battlements abode bad bed beith porch?:  
 [[𒂦]] ⇔ [[𒆟]] KEŠDA Kiste casa > house  
 [[𒁈]] barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  
 
-[[𓊅]] bauen as verb: 
-Arabic بَنَى (banā) (بني (bny) root) : Hebrew בָּנָה (banah) [to posses, to build] with Sanskrit वनति (vanati) [to build, to make] : Avestan 𐬬𐬀𐬥𐬀𐬌𐬙𐬌 (vanaiti) [to establish, to make]
+[[𓊅]] bauen as verb:  
+Arabic بَنَى (banā) (بني (bny) root) : Hebrew בָּנָה (banah) [to posses, to build] with Sanskrit वनति (vanati) [to build, to make] : Avestan 𐬬𐬀𐬥𐬀𐬌𐬙𐬌 (vanaiti) [to establish, to make]  
 
-[[𓊅]] wohnen as verb: 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną.  (dwell) QED <> ναίω [[bu]]naíō 
-[[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- (“to wish, love”). [KF:doubtful/WTF] <> dwell 
+[[𓊅]] wohnen as verb: 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną.  (dwell) QED ⇔ ναίω [[bu]]naíō  
+[[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- (“to wish, love”). [KF:doubtful/WTF] ⇔ dwell  

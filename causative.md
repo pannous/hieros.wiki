@@ -12,7 +12,7 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
 
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ [[faire]] > ver… [[re]]-… [[ⲉⲣ]]- er-…  ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
-ⲟⲩⲣⲟ: king => ⲉⲣⲟⲩⲣⲟ   be king, reign vs ⲓⲣⲓ ⲛⲟⲩⲣⲟ    make king
+ⲟⲩⲣⲟ: king => ⲉⲣⲟⲩⲣⲟ   be king, reign vs ⲓⲣⲓ ⲛⲟⲩⲣⲟ    make king  
 
 Ubiquitous prefixes in IE languages.  
 Contrast the repetitive component of re- versus the causative component of german er ir- *uʀ- ver… ⇔ over [[faire]]  
@@ -94,13 +94,13 @@ hand ⇨ send
 equal ⇨ sequel ?  
 quest ⇨ sequester  
 rub ⇨ scrub  
-nose ⇨ nâšam 👃 (breath) 𓂊 
-nose نَفَا‎ nafā =>  schnief schnupf 👃
+nose ⇨ nâšam 👃 (breath) 𓂊  
+nose نَفَا‎ nafā =>  schnief schnupf 👃  
 eat ⇨ seat,sit  
 eat ⇨ seed  
-pit ⇨ spit 
-bucket ⇨ 𓃀 𓈙 𓂐 beżaq بصق ⇨ spucken
-basket ⇨ بصق báṣaqa 𓊪 𓋴 𓎼 𓂐, 𓊪 𓊃 𓎼 𓄑 𓀁 ⇨ spucken
+pit ⇨ spit  
+bucket ⇨ 𓃀 𓈙 𓂐 beżaq بصق ⇨ spucken  
+basket ⇨ بصق báṣaqa 𓊪 𓋴 𓎼 𓂐, 𓊪 𓊃 𓎼 𓄑 𓀁 ⇨ spucken  
 Aug ⇨ Such, seek  
 urge ⇨ search  
 close, cloud ⇨ seclude  
@@ -118,9 +118,9 @@ ancle ⇨ Senkel 𓋸𓎬𓋹 (san'dal straps )
 count ⇨ second  ƒ  
 cure ⇨ secure  
 date,daur? ⇨ sedate  
-edge ⇨ sedge 
-ⲃⲣⲁ 𓉐 𓂋 𓏏 𓍁 𓈓 fruit, seed => ⲥⲡⲟⲣⲁ spore ⲥⲡⲉⲣⲙⲁ sperma seed
-ⲣⲱⲧ , ⲣⲉⲧ ⇨  sprout
+edge ⇨ sedge  
+ⲃⲣⲁ 𓉐 𓂋 𓏏 𓍁 𓈓 fruit, seed => ⲥⲡⲟⲣⲁ spore ⲥⲡⲉⲣⲙⲁ sperma seed  
+ⲣⲱⲧ , ⲣⲉⲧ ⇨  sprout  
 duce ⇨ seduce (dictum)  
 pious ⇨ sapience  
 nivis naiv neve … ⇨ snow (Neuschnee)  
@@ -191,4 +191,4 @@ be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat
 
 yi tsammani 𓋴.[[ment]]  
 
-ⲁ
+ⲁ  

@@ -11,9 +11,9 @@ renk
 
 orange  
 naranga  
-tauranga  [[taur]] red
-pyranga = [[fire]] color
-porang = [[pure]] <> beauty
+tauranga  [[taur]] red  
+pyranga = [[fire]] color  
+porang = [[pure]] ⇔ beauty  
 Amharic: ኣረንጓዴ ʾarängʷade = har'ranga=green ⇔ hari  
 
 වර්ණ (varṇa) <<  

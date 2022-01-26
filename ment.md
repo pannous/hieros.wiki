@@ -1,4 +1,4 @@
-[[𓁷]] Mensch <> منشان‎ menšēn “because” <> ment
+[[𓁷]] Mensch ⇔ منشان‎ menšēn “because” ⇔ ment  
 
 [[𓄣]]𓏤 mind ⇔ heart  
 𓄣𓏤 -ment adjective suffix  

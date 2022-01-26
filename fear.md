@@ -1,8 +1,8 @@
 # fear  
 
-𓋴 𓂋 𓅾 Graus 
-𓋴 𓂋 𓅾 gorky qorxu ҡурҡыу *kork@Turk <> [[Kerker]] [𓂓](𓂓)[[𓊖]] 
-𓋴 𓂋 𓅾 ჴერლʻომ qerlʻom
+𓋴 𓂋 𓅾 Graus  
+𓋴 𓂋 𓅾 gorky qorxu ҡурҡыу *kork@Turk ⇔ [[Kerker]] [𓂓](𓂓)[[𓊖]]  
+𓋴 𓂋 𓅾 ჴერლʻომ qerlʻom  
 𓋴 𓂋 𓅾 кхера   qērə  
 𓋴 𓂋 𓅾 tsoro @ Hausa  
 

@@ -8,13 +8,13 @@ Excessive prefix in myriad similar forms and meanings:
 
 𓃀 [[bu]]rat ⲣⲁⲧ ⲫⲁⲧ [[ⲣ]] p/ro  
 
-𓍯 ~ ρ <> 
-𓏲 𓍢 letters [[ⲣ]] wr/wn 
+𓍯 ⋍ ρ ⇔  
+𓏲 𓍢 letters [[ⲣ]] wr/wn  
 
 [[𓄂]] πρό pró “(be)fore” forepart прамац pramac πρῷρα prôira pruva prow ⇔ paw  
-𓄂 𓏏 𓏤  •[[PROTO]] πρῶτος בראשית fore-part (leo)pard ⇔ panter front  [[𒊕]] 𒆗  vs [[head]]
+𓄂 𓏏 𓏤  •[[PROTO]] πρῶτος בראשית fore-part (leo)pard ⇔ panter front  [[𒊕]] 𒆗  vs [[head]]  
 
-𓄤 𓏏 𓃒 proto? par 𓄤 𓆑 𓂋 פר‎ 𓃒 > bull Fiech Vieh alpha™ vs 𓄤 ~ 牛 niú 
+𓄤 𓏏 𓃒 proto? par 𓄤 𓆑 𓂋 פר‎ 𓃒 > bull Fiech Vieh alpha™ vs 𓄤 ⋍ 牛 niú  
 
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ⋍poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS  
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Protheus? !!! Pater Vater Petrus++++ <<  

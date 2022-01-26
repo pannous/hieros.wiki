@@ -15,7 +15,7 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 [[𒄯]] Ḫar  
 [[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú  
 [[𒆸]] [GUR](gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
-[[𒆳]] KUR 𓊖
+[[𒆳]] KUR 𓊖  
 
 The central meanings of KUR were:  
 core ⇨ grain,heart,meat,center,cover⇨...  
@@ -44,10 +44,10 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman գործ ɡɔɾż Gorki …  
 [𓐍](𓐍)[𓇳](𓇳) KurRad 𐀏𐃏𐀤𓊕〇 Kreis 𒄥 kurru كُرَة‎ kura@AR! кура کره‎ kore Gyros şar chariot > 𐃏 ROTA/[Ratha](Ratha)  
 [𓐍](𓐍)[𓇳](𓇳) Circle Kugel 𒄥 GUR गोला golyó គោល kool ку́ля f kúlja 구 gu globus globula ⇔ ball  
-[[𓆇]] ~ [[𓌨]] 𓂋 𓅱 | testicles |  ყვერი q̇veri კვერცხი ḳvercxi კუერცხი ḳuercxi  *ḳwerc₁x- 𓎛 𓌳 𓄿 𓆇 ?
-[[𓆇]] ~ [[𓌨]] 𓂋 𓅱 чуурга çuurga@Tuvan  carreg@Welsh 
-[[𓊖]] <> 𓌨 𓂋 𓅱 𓀀 𓏥 men | Kurio, Kurd @ Kur …
-[[𓊌]] Quartz քար kʿar, “stone”  खर khara “hard” 
+[[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 | testicles |  ყვერი q̇veri კვერცხი ḳvercxi კუერცხი ḳuercxi  *ḳwerc₁x- 𓎛 𓌳 𓄿 𓆇 ?  
+[[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 чуурга çuurga@Tuvan  carreg@Welsh  
+[[𓊖]] ⇔ 𓌨 𓂋 𓅱 𓀀 𓏥 men | Kurio, Kurd @ Kur …  
+[[𓊌]] Quartz քար kʿar, “stone”  खर khara “hard”  
 [𓌝](𓌝)	Karbot 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 chariot 𓅨𓂋𓂋𓇋𓇋𓏏𓌝 chwarriet > 𓎡 𓄿 𓃀 𓏲 karaban caravan :  
 [𓌝](𓌝)	Karre/cart/wagon wagort ⲁϭⲟⲗϯ ⲁϫⲟⲗϯ  كارو‎ karro ጋሪ gari qerre սայլ …  עֲגָלָה‎ 車 车 chē® ठेला गाड़ी gāṛī  
 수레 sure 카트 kateu 달구지 vs caravan>araba < carabat  𒈥𒁍𒁕  

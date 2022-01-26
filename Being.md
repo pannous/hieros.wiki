@@ -4,5 +4,5 @@
 
 [[BE]]  
 
-[[𓊅]] wohnen < 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną. boun > wohn <> [[being]] <> leben > [[live]]
-[būaną](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/b%C5%ABan%C4%85) 
+[[𓊅]] wohnen < 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną. boun > wohn ⇔ [[being]] ⇔ leben > [[live]]  
+[būaną](https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/b%C5%ABan%C4%85)  

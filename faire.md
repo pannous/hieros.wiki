@@ -5,13 +5,13 @@
 
 [Verbs](Verbs) often have prefix:  
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ [[faire]] > [[re]]-… [[ⲉⲣ]]- er-… ver… [faire](causative)  
-𓁹 ⲉⲣ faire ubiquitous coptic particle / prefix / half-verb [[be]]
+𓁹 ⲉⲣ faire ubiquitous coptic particle / prefix / half-verb [[be]]  
 
-ⲟⲩⲣⲟ: king => 
-ⲉⲣⲟⲩⲣⲟ   be king, reign 
-ⲓⲣⲓ ⲛⲟⲩⲣⲟ    make king
+ⲟⲩⲣⲟ: king =>  
+ⲉⲣⲟⲩⲣⲟ   be king, reign  
+ⲓⲣⲓ ⲛⲟⲩⲣⲟ    make king  
 
-ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  (√ⲃⲉⲣⲓ pure,new)
+ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  (√ⲃⲉⲣⲓ pure,new)  
 
 
 

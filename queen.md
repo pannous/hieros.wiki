@@ -2,11 +2,11 @@
 queen ⇔ [[zar]]in [[shar]]iin  
 queen ⇔ [[gyne]]  
 
-𓇓 𓈞 𓏏 | queen | Sultan-Braut ⲟⲩⲣⲱ
-𓇓 𓈞 𓏏 𓁐 | queen |   <> ⲃⲁⲥⲓⲗⲓⲥ , -ⲓⲥⲥⲁ 
+𓇓 𓈞 𓏏 | queen | Sultan-Braut ⲟⲩⲣⲱ  
+𓇓 𓈞 𓏏 𓁐 | queen |   ⇔ ⲃⲁⲥⲓⲗⲓⲥ , -ⲓⲥⲥⲁ  
 
-ⲟⲩⲣⲱ ↔ ⲟⲩⲣⲟ      queen
-ⲟⲩⲣⲱ        m. bean
+ⲟⲩⲣⲱ ↔ ⲟⲩⲣⲟ      queen  
+ⲟⲩⲣⲱ        m. bean  
 
 Wang 王 主 huáng 皇 妻子 qizi  
 kWanax kwenigin  

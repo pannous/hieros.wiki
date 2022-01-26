@@ -13,7 +13,7 @@ track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh “[[road]]” सड़क
 [[track]] ^trogma δρόμος drómos droga доро́га doróha 도로 doro 道路 どうろ dōro [[road]] راه‎ râh rue ル ru lu!  
 
 
-• Arabic طرق (ṭrq) : Hebrew דרך (drk̠) with Sanskrit ध्रँज् (dʰrãj) (nom.sing. ध्रजस् (dʰrajas)) : Armenian Դարգ (drag) (compare : դուրգն (dourgn) "potter's wheel") [To Drag ; To Pave Way]
+• Arabic طرق (ṭrq) : Hebrew דרך (drk̠) with Sanskrit ध्रँज् (dʰrãj) (nom.sing. ध्रजस् (dʰrajas)) : Armenian Դարգ (drag) (compare : դուրգն (dourgn) "potter's wheel") [To Drag ; To Pave Way]  
 
 
 [[𒋻]] esirra :  

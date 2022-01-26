@@ -1,11 +1,11 @@
 # BE  
 
-From Proto-Indo-European *bʰuH- 
+From Proto-Indo-European *bʰuH-  
 
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ [[voir]] [[faire]] < 𓃀 𓂋 𓂂 𓂂  бер ⲃⲁⲗ > [[ver]]- be-  
 
 Perso-Germanic root of existence  
-Irish: bí
+Irish: bí  
 Belarusian: быць bycʹ  
 Cornish: bos  
 Sorbian: byś  
@@ -19,13 +19,13 @@ Gothic: 𐍅𐌹𐍃𐌰𐌽 wisan Wesen Dasein
 Egyptian: [[𓃹]]𓃺 HaBen/HaSen being > wnn  
 Kurdish: bûn (ku), hebûn (ku)  
 Greek: ὑπάρχω [hu](ה)párkhō ὑπόκειμαι [hu](ה)pókei[mai](make)  
-Greek: φύω (phúō) (Ancient)
+Greek: φύω (phúō) (Ancient)  
 Georgian: არსებობა [arse](𓃹)boba 𓃹 არსებობს arsebobs  
 Hindi: होना honā < [[𓃹]] wnna  
 Ukrainian: бу́ти (uk) (búty)  
 
 
-𓊅 *būwaną «bewohnen» “to dwell, reside”  from Proto-Indo-European *bʰúHt, from *bʰuH- “to become, grow, appear” [[bear]]
+𓊅 *būwaną «bewohnen» “to dwell, reside”  from Proto-Indo-European *bʰúHt, from *bʰuH- “to become, grow, appear” [[bear]]  
 
 𒁉 BI = [[BE]] ⋍ [[𒁁]]𒁁 BÀD in Akkadian font  
 

@@ -5,7 +5,7 @@
 [[𒌋𒌋]] man [[menes]] [[amun]]  [[admin]]  
 [[𒌋𒌋]] man ⇔ moon 𒌋  
 
-መንታ men-ta twin
+መንታ men-ta twin  
 
 [[𒉌]]𒉌 nan = man 男 male  
 
