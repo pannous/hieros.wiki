@@ -6,3 +6,6 @@
 [[𒀭]] Ding([[er]]) Theon > AN  e.g. 𒀭𒆗 Angel  
 [[𒀯]] MUL multiple 3 stars (𒀯mul-triple/𒀯mul-tuple)  
 [[𒁯]] •Star DAR/TAR: 𒌋[[𒁯]] Venus:[[Ishtar]] [[Gyne]]:GÙN/gunû  
+
+
+• Arabic ءَثْتَرْ (ʿaṯtar) : Hebrew עַשְׁתֹּרֶת (‘aštōreṯ) [Goddess Innana, Venus] with Sanskrit स्तृ (str̥) : Avestan 𐬀𐬯𐬙𐬀𐬭 (astar) [Star] (compare : Armenian աստղ առաւաւտին (astł aṙawawtin) [star-morning ; Venus])

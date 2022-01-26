@@ -12,6 +12,7 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
 
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ [[faire]] > ver… [[re]]-… [[ⲉⲣ]]- er-…  ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
+ⲟⲩⲣⲟ: king => ⲉⲣⲟⲩⲣⲟ   be king, reign vs ⲓⲣⲓ ⲛⲟⲩⲣⲟ    make king
 
 Ubiquitous prefixes in IE languages.  
 Contrast the repetitive component of re- versus the causative component of german er ir- *uʀ- ver… ⇔ over [[faire]]  

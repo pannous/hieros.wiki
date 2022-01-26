@@ -4,6 +4,8 @@
 𓌳 𓅱 | (adj. and v.) new | neuer  
 𓌳 𓅱 𓃬 | (pl.) lions | NL shift  
 
+ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  (√ⲃⲉⲣⲓ pure,new)
+
 ⲕⲉⲛⲏ, ⲕⲉⲛⲟⲥ ↔ ⲕⲁⲓⲛⲟⲥ  ⲕⲉ/ⲕⲁⲓ? new  
 
 ⲍⲉⲛⲉⲁ   🇬🇷 f. race, family, generation ↔ genos, kin  
