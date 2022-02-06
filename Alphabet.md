@@ -26,7 +26,7 @@ F|[𓇋](𓇋)|Fieder[𓆑](𓆑)|𓇏fen 𓇌Viper phython=PhSn=:ϝn φϑظ
 G|[𓎼](𓎼)|Ɠiebel[𓏘](𓏘)|Kübel piK γ,κ,Γ,g,χ [𓌨](𓌨)[𓊖](𓊖)𒆸Gur  𒂷ĝa Korb  
 H|[𓉔](𓉔)|HOuse| Hair[𓎛](𓎛)𓍢𓏲 Hundreh[𓅱](𓅱)𓏲=100 hE𒂍  
 I|[𓇋](𓇋)|fIeder|[𓏤](𓏤) (V)ι,e,a,ey,𓇌,ee=i,y  
-J|[𓆳](𓆳)|𓇋𓇋|Jahr[𓇺](𓇺)year [𓆓](𓆓)dj Ja?𓆶𓆴  
+J|[𓆳](𓆳)|𓇋𓇋|Jahr[𓇺](𓇺)year [𓆓](𓆓)dj Ja?𓆶𓆴 [Jana](Inanna)
 K|[𓎡](𓎡)|Kelle| [𓆼](𓆼) kilo k-l-l=[𓎟](𓎟) 𓎡𓎡𓇰  
 Kr|[𓐍](𓐍)|Kreis|gray[𓊖](𓊖)kur/gyr[𓌨](𓌨)*kar[𓂓](𓂓)  
 L|[𓏯](𓏯)|Leo[𓃭](𓃭)| 𓈖𓇋𓇋yλ niL 𓂅[𓍢](𓍢) 𓂢Elle  [𓌳](𓌳)ל¬laMed [𓂋](𓂋) 𓋴𓆓[𓄓](𓄓) [𓄿](𓄿)lark  
