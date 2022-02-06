@@ -4,15 +4,14 @@ Kish tablet 3500 BC
 
 The development of scripts is closely linked with the "secondary products" revolution: wool, clothing, metals, honey, bread, oil, beer, textiles, garments, rope, mats, carpets, furniture, jewelry, tools, perfume—all of these things and many more needed to be accounted for. The number of types of tokens in use ballooned to 250 by 3300 BCE.
 
-These are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [Gardinger signs](Gardiner-signs). You can search and enter those signs with the online [Dictionary/Keyboard](http://hieros.pannous.com/)  
+Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc) are derived from the Egyptian syllable-extended alphabet and/or the pure [[Ugaritic]] alphabet of 1400BC. The brilliance of the Egyptian alphabet is that they uses common Sumerian signs and applied them in a free standing, non [[determinant]] way.  
 
 [[Akkadian]] [[Greek]] [[Coptic]] [[Gothic]] alphabets show similar traces of [[silent]] components.  
 
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.  
 
-Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc) are derived from the Egyptian syllable-extended alphabet and/or the pure [[Ugaritic]] alphabet of 1400BC. The brilliance of the Egyptian alphabet is that they uses common Sumerian signs and applied them in a free standing, non [[determinant]] way.  
+The following are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [Gardinger signs](Gardiner-signs). You can search and enter those signs with the online [Dictionary/Keyboard](http://hieros.pannous.com/)  
 
-The coherence of signs, meaning and 'cognate' sounds is striking, but if nothing else these are excelent mnemonics (for Germans):  
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger-signs) | comment |  
 |-----|--|--|-------|  
@@ -48,8 +47,10 @@ Y|[𓏭](𓏭)|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 
 Z|[𓊃](𓊃)|Zone| zusam syn [𓍿](𓍿),ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑  
 Sh|[𓈉](𓈉)|Schanze|山ШшЩщ [𓆷](𓆷)swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[𓈋](𓈋)[𓈙](𓈙)  
 
+The coherence of signs, meaning and 'cognate' sounds is striking, but if nothing else these are excelent mnemonics.
+
 Each and every letter of this alphabet had an enormous influence on neighbouring countries and cultures.  
-In fact around the time of the Bronze Age collapse ⋍1200BC the convergence with [Akkadian](Akkadian) and [Ugaritic](Ugaritic) cuneiform becomes noticeable, especially [Ugaritic](Ugaritic) looks almost like the Roman/Greek alphabet put into stone.  
+In fact around the time of the Bronze Age collapse ⋍1200BC the convergence with [Akkadian](Akkadian) and [Ugaritic](Ugaritic) cuneiform becomes noticeable, especially [Ugaritic](Ugaritic) looks almost like the Phoenician alphabet put into stone.  
 
 Even in its early form, the Egyptian hieroglyphics system was 'almost alphabetic'. A quite small and easy to learn system of syllables, at least compared to Chinese.  
 The exact phonetic values are impossible to reconstruct, but comparative linguistics can give estimates for the dominant dialects. Even at the time when this language was still spoken most letters were clusters of similar sounds (see different values of 'a' in 'man','made','master',…)  
