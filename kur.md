@@ -213,11 +213,13 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
 [[𒆳]] KUR land, mountain [[𓈉]] [[3]]  
 [[𒉽]] KÚR  𓐍 𓂋 𓀒 | enemy ⇔ [[slave]] ⇔ curse  
 [[𒉽]] KÚRᵒˢ cross ⇔ course [[𒆜]] KASKAL  
+[[𒊮]] cœur še ŠÀ [heart](heart) center  
+[[𒇻]] cáera caora (Irish: sheep) *kaɸerūxs capter keyrrey ikerri ჩხური čxuri შხური šxuri
+[[𒇻]] ಕುರಿ kuri கொறி koṟi గొఱ్ఱె goṛṛe خَرُوف‎ ḵarūf > Schaf כֶּבֶשׂ Turkic *sarïk ոչխար očʿxar һарыҡ сурӑх surăh كَبْش‎ kabš < capr
 [[𒆠]] KI kurth 𒆠𒁴 (k)earth ⇔ kerker 𓊻 netherworld qvter:terra [𓇾](𓇾)  
 [[𒆠]] kUR/KIr  𒌵𒆠 Urkidu akkadû uruki iraq  
 [[𒆠]] (k)UR n+ur=𒈾 naur vs [𓏌](𓏌) [𓊖](𓊖)  
 [[𒊭]] KAR/ša 𓊖 𒌷𒄩𒀜𒌅𒊭 Ḫattuša = HattiKar Attica  
-[[𒊮]] cœur še ŠÀ [heart](heart) center  
 [[𒃼]] Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigris  
 [[𒃼]] Gar 𒀀𒃼 (a[gar](kur)) [A.GAR3] **Acker** = 𒅊 A Gar > gal 𒃲  
 [[𒆸]] *Berg / *Gebail : 𒆸 GaB 𒆸 uPQu block *PAQ 𒇇 bock (ewe) book?  
