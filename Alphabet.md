@@ -2,6 +2,8 @@ As the Sumerian and Egyptian early dynasties share common origins, the writing s
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Tableta_con_trillo.png)  
 Kish tablet 3500 BC  
 
+The development of scripts is closely linked with the "secondary products" revolution: wool, clothing, metals, honey, bread, oil, beer, textiles, garments, rope, mats, carpets, furniture, jewelry, tools, perfume—all of these things and many more needed to be accounted for. The number of types of tokens in use ballooned to 250 by 3300 BCE.
+
 These are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [Gardinger signs](Gardiner-signs). You can search and enter those signs with the online [Dictionary/Keyboard](http://hieros.pannous.com/)  
 
 [[Akkadian]] [[Greek]] [[Coptic]] [[Gothic]] alphabets show similar traces of [[silent]] components.  
