@@ -1,5 +1,7 @@
 𓍬 wound 𓏲 𓍢 wirbel vɛɾkʰ wirk werk wrack  
 
+𓊡 ~ [[𒆤]] 
+
 𓋁 𓃀 𓏏 𓊡     the east wind  
 𓋁 𓊡 𓏏 | the east wind | le Vente @ [[Levante]]  
 
@@ -114,4 +116,6 @@ KUR
 𓅱 𓂧 𓃀 𓄲 𓂻|WEND++|turn back, revert|  
 𓅱 𓂧 𓃀 𓄲 𓂻|wend++|fold over, turn (away from), turn back, revert (to)|fold  
 𓅱 𓂧 𓃀 𓄲 𓂻|(ab)wend++|divert (illness)|  
+
+𓊡 ~ 𒆤 as in Enlil 𒀭𒂗𒆤
 
