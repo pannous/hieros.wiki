@@ -1,12 +1,20 @@
+𓎼 𓂋 𓀁 | silence | ⲭⲁ ⲣⲱϥ 
+𓎼 𓂋 𓀁 | silence | خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ ḵarasa 𓎼 𓂋 𓍅 𓀁 lie  
+𓎼 𓂋 𓀁 | silence | chalāre խաղաղ xałał kluss χαλάω khaláō [[calm]] silent 
+𓎼 𓂋 𓀁 | silence | خاموشی‎ khâmuši xâmuši ख़ामोशी xāmośī
+
+𓎼 𓂋 𓀁 | silent | αθόρυβος athóryvos αθόρυβα ⲁⲑⲣⲱϥ “mouthless”
+𓎼 𓂋 𓀁 | silent | PIE *h₁rem- > آرام ârâm
+𓎼 𓂋 𓀁 | silent | चुप cup 𓂋:pa
+
+𓋴 𓎼 𓂋 𓀁 | silence | þegir@Rune *σϝίγ! schweiger σιγή (causative v. and n.) *þagjaną þǫgull “taciturn” 𐌸𐌰𐌷𐌰𐌽
+𓋴 𓎼 𓂋 𓀁 | silence | σιγή sigḗ®  σιγή sigí® ησυχία isychía *σϝίγ- *swíg-
+
 Some letters (of the Egyptian syllabary / proto-alphabet) were so much run down through the ages that they turned from assumed complex sounds into consonants into vowels in their derived alphabets/abjads.  
 
 see [𓎼](𓎼) Gha [q](q) xeno [x](x) nix [𓆱](𓆱) Acht/Ast<brachio Branch,  
 yaw® ⋍ yā 丫 丨丷 yibā  支丫 zhiYa zweiGe 枝桠 [dual](Dual) 朵 duǒ [ear](ear)s  
 [𓇌](𓇌) y / ו v / u / 羽 yǔ feather [dual](Dual) yà 亚 业 yè job  
-
-
-
-
 
 Ⲯ ⲯ 700 Epsi Ψ, ψ psi vs Ypsilon 𐰱 IC *YPC Ypsilon psi ь ybsilent  
 

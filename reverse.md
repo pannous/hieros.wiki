@@ -56,6 +56,11 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 𓋴 𓏌 𓎸 Sirup | Tropfen (Wein) ferment 𓇋 𓂋 𓊪 𓏉  
 𓂧 𓂋 𓆑 𓏯 𓏜 | writing | script / writ 𓆑𓂋𓂧  [[reverse]]  
 𓂧 𓈙 𓂋 𓅟 𓁷 𓏤 | furious | яростен járostь ⇔ rasend [[reverse]] +++  
+𓏏 𓌳 𓋬 | mat | [[reverse]]
+
+(re)turn <> rotation
+
+𒁱 DARA4 | red | dearg Celtic *dergos (“red, crimson”) PIE *dʰerg- “darken” đỏ
 
 𓈙 𓊪 𓏏 𓁹 | blindness | слепота slepota@sleep < τυφλός thuphlós 𓈙 𓊪 𓏏 𓁹 [[reverse]]  
 

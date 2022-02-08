@@ -1,6 +1,7 @@
-[𓉿](𓉿)  
-[[𓉐]]  
-[[𓉻]]  
+[𓉿](𓉿) door 
+[[𓉻]] dart
+[[𓉐]] portor 
+[[𓊀]]
 [[𓈎]] 𓄿 𓂋 𓏏 | door-bolt | √Tür!arret 𓈎 TAR ⋍ QAR 𓏘  
 
 
@@ -18,7 +19,7 @@ Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)
 
 
 
-[[𓉐]] DOOR > уйкэ Proto-Tungusic *ura- уркэ urkə  
+[[𓉿]] DOOR > уйкэ Proto-Tungusic *ura- уркэ urkə [[𓉻]] arc
 
 [[𓉐]] DOOR  θύρα f (thúra)  
 Aramaic  תרעא‎ tar‘ā’, tar‘o’  ܬܪܥܐ  

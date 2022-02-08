@@ -1,5 +1,6 @@
 [𓈉](𓈉)  ⛰️ ⇔ 𓈙  
 mount ⇔ month 𓇺 [[moon]]  
+mount ⇔ mouth [[𓂎]]
 mount ⇔ [Monument](https://www.theguardian.com/science/2021/may/28/site-in-syria-could-be-worlds-oldest-war-memorial-study-finds) [[𓏠]] 𓈖 𓏌 𓅂 mausoleum  مَقْبَرَة‎ maqbara  
 𓏱 [[mourn]] 𓍋 𓅓 𓂋 𓅪 𓈖  √MAL مُؤْلِمٌ‎ muʾlimun  
 [moun](moun) 3 @Japan 2 @Sumer [𓈋](𓈋)  

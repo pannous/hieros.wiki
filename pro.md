@@ -10,6 +10,8 @@ Excessive prefix in myriad similar forms and meanings:
 𓏅 5th #xnt quint count cans  
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد‎ baʿīd  
 
+𓂋 ⲣⲱ⳼ ⲣⲟ rō < ⲧⲁⲡⲣⲟ tapro! ⲑⲣⲱϥ?  [[pro]] [[proto]] Fresse [[ratio]] <> le'pa 𓊪 [[𓂎]] [[𓂏]]   
+
 
 [[𓃾]] [[alpha]] < al pro ? 1 vs 1000  
 

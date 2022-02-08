@@ -1,7 +1,7 @@
 1. Tan = [red](red)  
 2. ad.[min](min) @ Hindi  
 3. Erden earth אֶרֶץ‎ éretz ⇔ אֲדָמָה‎ adamá  
-5. iđammən idammn  idamn blood  
+5. iđammən ⵉⴷⴰⵎⵎⵏ m idammn idamn adam blood  
 4. [DON](DON) = lord  
 
 man = amdan @ Berber  

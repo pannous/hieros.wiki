@@ -1,19 +1,23 @@
-𓃀𓈞𓄑 𓍖𓈔𓈓		bronze ! =	⇔Punt  
+𓃀 𓈞 𓄑 𓍖 𓈔 𓈓		bronze ! =	⇔Punt  
 𓃀 𓇋 𓄿 𓈅 𓈞		metal (bronze ?, iron ?)	bronze ⇔ प्रातिहार्य prāṭihāri  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓		metal (bronze ?, iron ?)	bronze < birtza  
 𓃀 𓇋 𓈞 𓊌		metal (bronze ?, iron ?)	B'enza ⇔ Bronze R ok wegen Brünn  
 𓃀 𓈞 𓄑		consisting of bronze	brunnze = bronze QED*2 ++  
-𓃀𓈞𓄑		bronze brazzen brunnze	⇔  
+𓃀 𓈞 𓄑		bronze brazzen brunnze	⇔  
 
 𒍏 urud : **Erz** 𓋹 (copperz)  
-𒍐 urud : red-copper **rod** [[𓈘]] [[𓈐]]  
+𒍐 urud : red-copper-**[[rod]]** [[𓈘]] [[𓈐]]  
+
+𒆬𒌓𒌓 KÙ.BABBAR √[[bright]] 𒆬𒌓 kaspum (silver) [[𒆬]] [[𒅗]]
+𒌓𒅗𒁇 ZABAR = bronze (𓃀 𓈞 𓄑 reverse)
+[[𒎁]][[𒁇]]/𒆉[[𒁇]] zabar≠silber 𒁇[[bar]]…za bronze bar (alwayse [[reverse]])  
+[[𒌓]]/[[𒄞]][[𒅗]][[𒁇]] ⇔ [[𒍏]][[𒍐]] [[𓅙]][[𓃀]][[𓏏]][[𓊌]]  
+
 
 1. [[𒍏]]𒂆 urud.gín : 𓋹 Kupfer Beil [[𓈔]][[𓈕]]  
 
 [[𓅙]][[𓃀]][[𓏏]][[𓊌]] Bunt Metalle ([[bronze]]n slabs bars...)  
 
-[[𒎁]][[𒁇]]/𒆉[[𒁇]] zabar≠silber 𒁇[[bar]]…za bronze bar (alwayse [[reverse]])  
-[[𒌓]]/[[𒄞]][[𒅗]][[𒁇]] ⇔ [[𒍏]][[𒍐]] [[𓅙]][[𓃀]][[𓏏]][[𓊌]]  
 
 
 𓂙 𓈖 𓍘 𓀚		statue	bronze ⇔ brass  

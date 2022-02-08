@@ -1,6 +1,7 @@
 [Kur](kur) G-B-R > C-P-R Super roots  
 
-Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > ⲉⲃⲟⲗ over,para,pro,bar,vor,fore,for,ver,er.....  
+Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > ⲉⲃⲟⲗ 
+ἐπι,[[ε]]π[[ι]],over,para,pro,bar,vor,fore,for,ver,er.....  
 
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد‎ baʿīd weit  
 
@@ -9,8 +10,9 @@ Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > �
 𓋴 𓍿 𓊪 𓂻 | leap up | •scoip skip hop hüpfen hypätä hyper  
 𓋴 𓏃  
 
-
 𓊗 SIEB ⇔ SUPER 𓊃 𓊪 𓊗 Super… ? < Zymper Temper time  
+
+𓊃 𓊪 𓊗 epoche [[𓆶]] ἐπέχω epékhō ἐπι-ἔχω epi-ékhō “I hold up” <> [[super]]
 
 𓁷 Geber=man G-B-R ⇔ gubernaut C-P-R-t Super 𓁷 VIR root  
 𓎼 𓃀 𓃀 𓀭||(divinity) Geb (the Earth god)| Cheops Khufus Geos Qos  

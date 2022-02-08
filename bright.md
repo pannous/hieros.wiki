@@ -9,6 +9,10 @@
 𓅱 𓃀 𓐍 𓏴 𓏛 | be bright | mBright  
 𓅱 𓃀 𓐍 𓏴 𓋳 | be bright | ⋍be bright  
 
+𒌓 [[bright]] burn 𒌓𒄒𒉣 Buranun Purattu [[Euphrat]]  
+𒌓 [[bright]] BABBAR 𒆬[[𒌓]] KU₃.BABBAR Kupfer / Silber
+𒉺𒌓 pa-liḫ = peu**ra** : fear fürchtig fürchterlich
+
 [[bright]] B-R-T > B-L-T balt bald > beyaz (turk) abyat (semitic) 白的 baide white  
 (Al)L-B.[T](de)/[Q](de) > [[levante]] levkos lykos light lacu 𓃀𓈎𓆭 valk valg black bleach...  
 (Al)L-B > alp alba  
