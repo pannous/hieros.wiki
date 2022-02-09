@@ -1,3 +1,7 @@
+# Dura
+
 Prominent PIE Root  
 
-𓂋𓇥𓂋⋍𓎛𓇳𓎛 **dur**ation ⇔ **eter**nity ?  
+DUR2 [[𒂉]] <> Sarah 𓇳
+
+𓂋𓇥𓂋 ⋍ 𓎛𓇳𓎛 **dur**ation ⇔ **eter**nity ?  

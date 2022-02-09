@@ -1,5 +1,6 @@
 [𓎼](𓎼) [[𓐍]] gyro  ğ ĝ ǧ ɣ γ Ϫ ϫ [[𓌨]] [[𓍱]] ˀ Ѓ Г г ѓ [[𓋴]] Ղ գ Գ [[q]] [[ג]]  
 
+gá 𒂷 ≠ 𒄑 ≠ [[𒇬]] LAGAR  
 gá 𒂷 geš 𒍑 Gatte/Gott  
 gi=ge=GIⁿ 𒄀 cane  
 gí=gé=KID 𒆤 ghost 𒄇 gidim 𒆤 lil  
