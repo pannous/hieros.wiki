@@ -1,2 +1,5 @@
 # pap  
+[[𒉺]] 
 [[𒉽]]  
+
+𒉽𒉋 𒉺𒉋 PA.BIL PAP.PEL, papa, father, partner

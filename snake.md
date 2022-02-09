@@ -13,7 +13,7 @@
 𓊃 𓃀 𓈖||glide away (of snakes), steer off course, diverge|spin schweben  
 
 𓈖 𓊃 𓂋 𓏏 𓆘||royal serpent|Nacar𓏏 > natter, nagar=snake@I18N +++  
-𓈖 𓋴 𓂋||royal serpent|snákur Nager=snake@PIE नाग nāgá נָחָשׁ‎ nakhásh nyoka@Bantu anguis  
+𓈖 𓋴 𓂋||royal serpent|snákur Nager=snake@PIE नाग nāgá נָחָשׁ nakhásh nyoka@Bantu anguis  
 𓈖 𓆑 𓄿 𓆑||creep|>near>nahen < naha=snake! schleichen<Schlei+++ q.e.d.  
 
 𓅜 𓏏 𓆘 | uraeus-serpent  
@@ -26,13 +26,13 @@
 
 𓆑 v < phyt/phowm <  𐍅𐌰𐌿𐍂𐌼𐍃 wur[mus](mes) > ver  
 
-𒈲 MUŠ < могой mogoi maciji @ Hausa ⇔ [ḥa](ה)naš ‎naḥš nāg njoka 𑜂𑜥 nguu naka neke nākahi noha natter  
-𒈲 MUŠ •[[MARSH]] 𓆙  مار‎ mâr مر‎ mor@PERSIA 𓆙𓆑𓆓 𓆗  ⇔ [[MES]] 𓄟 tree  
+𒈲 MUŠ < могой mogoi maciji @ Hausa ⇔ [ḥa](ה)naš naḥš nāg njoka 𑜂𑜥 nguu naka neke nākahi noha natter  
+𒈲 MUŠ •[[MARSH]] 𓆙  مار mâr مر mor@PERSIA 𓆙𓆑𓆓 𓆗  ⇔ [[MES]] 𓄟 tree  
 
 𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|𓅓𓅱𓏪  𒈲 MUŠ 𒈳 (а)маҭ 𒈶 MUSH 𒈷 MARSH مار mâr@pers mrwe gewürm meander  
-𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|ウェンペサニ wempesani⇔ python ὄφις амаҭ āmāt  مار‎ már  madu Made Mamba   ⇔zmíja  
+𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|ウェンペサニ wempesani⇔ python ὄφις амаҭ āmāt  مار már  madu Made Mamba   ⇔zmíja  
 𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|𓅓𓅱𓏪 mogvei могой@Mongol  𐍅𐌰𐌿𐍂𐌼𐍃 (waurms) Wurm ⇔ mrwe (mother)  
-𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|käärme ⇔ krumm KAR.MUŠ 𒈲  калм kalm  vs נָחָשׁ‎ नाग nāg warna^^ wuž  
+𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|käärme ⇔ krumm KAR.MUŠ 𒈲  калм kalm  vs נָחָשׁ नाग nāg warna^^ wuž  
 𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤||snakes|mboîa  𓏶:ambi Boa / ^^^ schlange < kəlaŋa krayi кылаӈа  
 
 𓆓 𓂧 𓆑 𓏏 𓆙||snake, (internal bodily) worm|Schchnathe ^^ shnace / hhanash : snake ++  

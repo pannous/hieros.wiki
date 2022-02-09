@@ -10,7 +10,7 @@ phone|sign|meaning
 U | 𒌋/𒌑/𒅇 | [[sumerian]] [[conditional]] 𓇋𓂋 ار‎ ar < اگر‎ agar अगर егер eğer either [[whether]]  
 U	| [[𒌋]] |  und ve'et with 𒉿 wi  
 U3	| [[𒅇]] | [[igi]],𓇋𓎼𓂋𓀁,også,aussie,auch  
-U2	| [[𒌑]] | 1. we/I 我的 wode 2. wood 3. food 4. (bro)samen  
+U2	| [[𒌑]] | ú 1. we/I 我的 wode 2. wood 3. weed 4. food 5. with/v'et 𒌋  6. (bro)samen ~= 𒀀 _?_ seed
 U4	| [[𒌓]] | Uhr  
 U5	| [[𒄷𒋛]] | Uhu  
 U6	| [[𒅆𒂍]] | see(sic)  

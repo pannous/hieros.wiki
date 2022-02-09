@@ -1,4 +1,6 @@
 [[𓃀]] [[b]]  
+[[𒁁]] be=BAD [[𓉐]] port, part, פֶּתַח [[open]] [[𓍏]][[𓃀]]  
+[[𒁀]] BA  break [[who]] ⇔ bàd 𒂦  
 [[𓅽]] Ba bird bard breath Bote 魄 po4 псэ psă  
 𐌱𐌰 Gothic pre- and -suffix for [[be]] (do)  
 
@@ -6,9 +8,6 @@
 Ba's were the souls of the deceased: birds acting as singing [𓅓](𓅓)[mes](Musen)sanger Sänger angles(Boten).  
 ___ 𓎻𓅡[𓏱](𓏱) Mind  
 
-
-ba [[𒁀]] break [[who]] ⇔ bàd 𒂦  
-be=BAD [[𒁁]] [[𓉐]] port, part, פֶּתַח [[open]] [[𓍏]][[𓃀]]  
 
 
 ψυχή рух rux өрәк ruh रूह rūh רוחא‎ rūħā (Ruhe/Rauch) Ruhen ラマ rama arima psyche (soul)  

@@ -17,6 +17,8 @@
 𓋴𓆭 ssəžžāŧ < taddagt ?  
 𓋴𓆭 asklu < axlijj ?  
 
+# Tree
+𒌁 TIR/TER tree(s) 
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  
 𒋫𒀀𒊒 tāru  

@@ -1,5 +1,4 @@
-# na  
-
+# na 𒈾 
 
 [[Article]] [[𓇑]] na 那 أَنَّ‎ ʾanna ⇔ [[∃]] 𓇋𓏲 ien إنّه‎ ʔinno  
 

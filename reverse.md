@@ -14,6 +14,8 @@ While permutations themselves can simply be genetic mutations of words, somethin
 𒊏𒄿𒈪 𒄿𒆠 ra-i-mi-i-ki loves you 𓂋𓌸𓎡  
 𒊑𒈪𒉡 𒌑 re-mé-nu-ú compasionate  
 
+GUD 𒄞 DUG 𒂁 
+
 𓄙 [[Re]] reverse ferse  
 𓄙 re רֶגֶל‎ régel [[leg]]@[[rind]] [[reverse]]  
 

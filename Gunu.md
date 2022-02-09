@@ -52,6 +52,9 @@ Sign | Root | Base | meaning
 
 Hypothisis: Ablaut?  
 
+Hypothisis: permutation
+GUD 𒄞 <> DUG 𒂁 [[reverse]]
+
 Hypothisis: causative 𒋗 šu ?  
 𒅆 IGI Auge eye  
 𒅊 IGI{GUNU} be bright, shine, see  

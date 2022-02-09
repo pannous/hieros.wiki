@@ -1,5 +1,6 @@
 # good < grand / great < akkurat  
 
+𒆯 KU7 / KUD good
 𒄞 GUD 𒋭 good #LAL
 𒋫 TA  𒋭 [[top]] 
 
