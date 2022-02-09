@@ -1,4 +1,4 @@
-𓋴 𓐍 𓂋 𓇋 𓇋 𓏛 𓀀 | captain (of ship) | skhrvein > سروان‎ sarvân > סֶרֶן‎ séren +++ << šarawanaš ?  
+𓋴 𓐍 𓂋 𓇋 𓇋 𓏛 𓀀 | captain (of ship) | skhrvein > سروان sarvân > סֶרֶן séren +++ << šarawanaš ?  
 Hittite tarawanaš ⋍ šarawanaš  
 τῠ́ραννος túrannos  
 𐤈𐤓𐤍 tyrant  
@@ -90,7 +90,7 @@ Hippocrates "Horse-tamer" Kurator
 
 
 [[𓎛]] 8 восьмой bos vox OX bos ⇔ 八 bā  
-𓎛 8  oсьмой  𓎛𓏠𓈖𓅱  Ashmunein الأشمونين‎‎ Ϣⲙⲟⲩⲛⲉⲓⲛ @ coptic  
+𓎛 8  oсьмой  𓎛𓏠𓈖𓅱  Ashmunein الأشمونين Ϣⲙⲟⲩⲛⲉⲓⲛ @ coptic  
 𓎛 𓎛𓏠𓈖𓅱 ⇔ Akhmim [[𓋉]]𓊖 ⇔ [[Menes]] 𓍿 𓉔 𓅓 𓂻 Hunter ⲣⲉϥϫⲱⲣϫ ϫⲉⲣⲏϫ Jäger jahdata  
 
 Pygmäen (Zentralafrika): **Kmvum**, himmlischer Schöpfergott über Tiere und Pflanzen Khmun 𓋉! Ainu (Japan): Kamuy, Synonym für Gott und Bär  

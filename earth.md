@@ -25,10 +25,10 @@ Permutations may represent different states, variants or branches of a root, e.g
 
 𒅕𒁉𒂊 er-bé-e uribis > earth < [[yard]] jørðin [[garden]]  
 الأرض el-ʾarḍ  
-אֶרֶץ‎ 'érets כַּדּוּר הָאָרֶץ‎ [kadúr](kur) ha'árets  
+אֶרֶץ 'érets כַּדּוּר הָאָרֶץ [kadúr](kur) ha'árets  
 Երկիր Er[kir](kar) Γῆ Gê [[Geo]]  
 
-زمین‎ zamín Saum ⇔ Saal  
+زمین zamín Saum ⇔ Saal  
 
 [[𓊃]] ज़मीन zamīn ⇔ 𓊃𓊪[[𓊗]] ⇔ 𓊚  
 

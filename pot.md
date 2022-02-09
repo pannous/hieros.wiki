@@ -8,7 +8,7 @@
 𓆹 𓆸 bud botanic @ [[𓎿]]  
 𓎿   pot > vase > FAss fazék => face faience pentola pignatta  
 𓎻  
-𓎾	Bail earthen ware pot ⇔ 𓅟 𓏏 [[𓎼]] قِدِر‎ gidir		red pot  
+𓎾	Bail earthen ware pot ⇔ 𓅟 𓏏 [[𓎼]] قِدِر gidir		red pot  
 𓐑 ?  
 
 𓃀 𓅡 𓄿 𓍒 𓏌 > 𓊪 𓊃 [[𓎸]] > 𓃀 𓇋 𓏏 [[pot]] > 𓃀 𓋴 base > vase > FAss 𓎿  
@@ -18,7 +18,7 @@
 պոյտն poytn պուտուկ putuk փարչ pʿarčʿ बरतन bartan porcelain ⇔ [[part]] [[pork]]  
 badiye (Tartar)  
 
-𓐍𓇋𓇋[[𓀔]] gyer[[mek]] [[𓄡]] round-belly-make ⇔ потомък potomǎk ([[pot]]=belly) पेट peṭ בֶּטֶן‎ béten बेटा beṭā pedo  
+𓐍𓇋𓇋[[𓀔]] gyer[[mek]] [[𓄡]] round-belly-make ⇔ потомък potomǎk ([[pot]]=belly) पेट peṭ בֶּטֶן béten बेटा beṭā pedo  
 
 𓅘 𓎛 𓊪 𓊌		potter's wheel  
 
@@ -30,7 +30,7 @@ badiye (Tartar)
 
 [[𓎼]] G...  
 χύτρα khútra  
-قِدِر‎ gidir [[pot]]  
+قِدِر gidir [[pot]]  
 կճուճ kčuč [[pot]]  
 чакш čakš cask 𐌺𐌰𐍃 kas кәстрөл käströl ⇔ kattila kettle 𐌺𐌰𐍄𐌹𐌻𐍃 katils catillus  
 горшо́к goršók  

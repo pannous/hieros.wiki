@@ -8,7 +8,7 @@
 
 𓊿𓏏[[𓊡]]||the west wind| quravt < qaRabe𓊿  
 𓋁 𓊡||the east wind|  
-𓇔 𓊡||south-wind|Suren-wind / Sudan-wind   خَرْطُوم‎ (ḵarṭūm, “elephant trunk”)  
+𓇔 𓊡||south-wind|Suren-wind / Sudan-wind   خَرْطُوم (ḵarṭūm, “elephant trunk”)  
 𓎔𓎛 𓇋𓇋𓏏𓊡||northerner (wind)|  
 
 PIE  coordinates are directed to the EAST ⋍ ɛtʰi < astra 𓇼?  

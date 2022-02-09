@@ -4,7 +4,7 @@
 
 Taur:  
 Proto-Indo-European *táwros “bull, ox”  
-Proto-Semitic *ṯawr > 𐎘𐎗 ṯr 𐩻𐩥𐩧 ṯwr תורא‎ tawrā ثَوْر‎ ṯawr ሶር sor  שׁוֹר‎ šor 𒋗𒌑𒊒 šūrum  𒄞[[𒌉]] GU4.TUR šu-lum تاول‎ tāvel ثور‎ ṯōr  
+Proto-Semitic *ṯawr > 𐎘𐎗 ṯr 𐩻𐩥𐩧 ṯwr תורא tawrā ثَوْر ṯawr ሶር sor  שׁוֹר šor 𒋗𒌑𒊒 šūrum  𒄞[[𒌉]] GU4.TUR šu-lum تاول tāvel ثور ṯōr  
 Kartvelian ხარი xari  
 
 Taurᵘˢ Pan-Eurasian wanderword and mega root (Stier Torrero Minotaur, ...)  
@@ -30,7 +30,7 @@ Interestingly but unsurprisingly, Egyptian has the longest roots:
 𓋴 𓌳 𓃒 | wild bull | 𒀭[[𒀫]]𒌓  
 𓋴 𓌳 𓃒 | wild bull | sonni sõnn@Uralic ☉☀☼🌞 ⇔ 𓇼𓇶𓇳 Rind  
 𓋴 𓌳 𓃒 | wild bull | ষণ্ড śônḍ (𓌳 new 牛 牜⺧ niú ) centaur  
-𓋴 𓌳 𓃒 | wild bull | گاو نر‎ gâv-e nar  
+𓋴 𓌳 𓃒 | wild bull | گاو نر gâv-e nar  
 
 𓌻 dear ≠ 𓌸 (ami)care  
 
@@ -50,7 +50,7 @@ Interestingly but unsurprisingly, Egyptian has the longest roots:
 
 𓍿 𓈖 𓏏 𓏏 𓃒 𓏥 | sacred cattle | sainttaur  
 
-Taur = 𓏏 + 𓃒 Auer UR Oxe 𐌰𐌿𐌷𐍃𐌰 m (auhsa) 𐰈𐰛𐰈𐰕‎ 𐰈𐰛𐰈z /öküz/ ökör  
+Taur = 𓏏 + 𓃒 Auer UR Oxe 𐌰𐌿𐌷𐍃𐌰 m (auhsa) 𐰈𐰛𐰈𐰕 𐰈𐰛𐰈z /öküz/ ökör  
 
 
 Unusual consistent reading 𓌻 AmaTa ?  
@@ -78,10 +78,10 @@ Unusual consistent reading 𓌻 AmaTa ?
 
 
 Taur ⇔ Bauer > bull  
-bull פר‎ par ⇔ [[𒀫]] BURU: bull-calf  
+bull פר par ⇔ [[𒀫]] BURU: bull-calf  
 bull बैल bail boi  
 bull бугъа buġa > оҕус ᵇoğus ᵇochse ox  
-bull бугъа buġa býk бик bik ביק‎ bik בוהײַ‎ buhay (Yiddish)  
+bull бугъа buġa býk бик bik ביק bik בוהײַ buhay (Yiddish)  
 bull Bummal ᵇannimal ?? <?> 𐌁𐌖𐌌 bum banteng  
 bull bovulo ⇔ buffalo  
 bull βοῦς boûs bos böse  
@@ -92,7 +92,7 @@ bull ⇔ [[cow]] គោបា koo baa
 𓃾 [[α]] al’phais : bos (buffallo)  
 𓃾 α al’phal : the bull [[𒄞]] alpu α [[𓂸]][[𓂹]]  
 𓃾 α > [[𒀖]] AP 𓐑𓊪𓃒 ‘Apis’  
-alpha 𐤀𐤋𐤐‎ ʾlp al'phallos [[𓂹]]  
+alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]  
 
 𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  
 公牛 (zh) (gōngniú)  

@@ -1,6 +1,6 @@
 # na 𒈾 
 
-[[Article]] [[𓇑]] na 那 أَنَّ‎ ʾanna ⇔ [[∃]] 𓇋𓏲 ien إنّه‎ ʔinno  
+[[Article]] [[𓇑]] na 那 أَنَّ ʾanna ⇔ [[∃]] 𓇋𓏲 ien إنّه ʔinno  
 
 [[𒉈]]   ne  𓈖𓄿 na this    
 [[𓇑]] [[nam]] nämlicher 那  

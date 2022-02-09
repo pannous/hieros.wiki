@@ -6,7 +6,7 @@ shar < [𓇓](𓇓)𓏏 > sultan
 
 SAḤAR dust ≠ 𓊃𓀀𓏤	[[𒅖]] sir syrer herr  
 
-ش ر ف sharif honor, noble => [[sir]] ≠ sheriff (scīrġerēfa shire +‎ ġerēfa:Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
+ش ر ف sharif honor, noble => [[sir]] ≠ sheriff (scīrġerēfa shire + ġerēfa:Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
 
 SAR [[𒊬]]|[[shar]] 👑 [[𓈙]]𓏤𓈉 garden [[𓋓]]  
 

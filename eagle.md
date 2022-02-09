@@ -1,2 +1,2 @@
 # eagle [[𓄿]] [[𒃲]]  
-𓄿 𓊃 𓐎 | bald | أَصْلَع‎ ʾaṣlaʿ ⇔ ash white bald [[eagle]]  
+𓄿 𓊃 𓐎 | bald | أَصْلَع ʾaṣlaʿ ⇔ ash white bald [[eagle]]  

@@ -5,7 +5,7 @@ Elam /ˈiːləm/
  Cuneiform Elamite: 𒁹[[𒄬]][[𒆷]][[𒁶]][[𒋾]] 𒁹-Hal-La-tam-ti haltamti  
  Sumerian: 𒉏 𒆠 elam  
  Akkadian: 𒉏𒈠𒆠 elamtu  
- Hebrew: עֵילָם‎ ʿēlām  < gi'lam  
+ Hebrew: עֵילָם ʿēlām  < gi'lam  
  Old Persian: [[𐎢]][[𐎺]][[𐎩]] hūja  
 
 𒇽[[𒉏]]𒈠𒆠 Lu Elama.ki : Le Elamite  
@@ -52,7 +52,7 @@ rope	šama [𓍿](𓍿) [[𓎀]] sīma@OEN ገመድ gämäd  σχοινί shoin
 [[hair]]	še shair  
 nose    *šim- 𓋴𓈖𓂉𓀁 smell, sense  
 [[woman]] zana зан san gyne [[dame]] 𓊃𓏏𓁐 zante  
-[[man]] ([[human]] being)	ruh, RUH.MEŠ  𐀪 ri LU.lg racker, lugal,  rag raġel رجل‎ rájul  
+[[man]] ([[human]] being)	ruh, RUH.MEŠ  𐀪 ri LU.lg racker, lugal,  rag raġel رجل rájul  
 [[man]] ([[human]] being)   ⇔ Human race 𐀪 ri 人 ren 𓂋𓍿𓏏𓀀𓏥 Adam Ris  
 here	a-ha   𓉻 𓂝 𓈐  
 you (singular)	ni, nu (anat)  nǐ 你  

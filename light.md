@@ -18,7 +18,7 @@ French: lumière
 Hawaiian: lama, ao  
 
 # aura 𓇶𓇳 halo  
-Hebrew: אוֹרָה‎ (he) f (orá), אוֹר‎ (he) m (ór)  
+Hebrew: אוֹרָה (he) f (orá), אוֹר (he) m (ór)  
 Coptic: ⲟⲩⲱⲓⲛⲓ  
 Bengali: আলো (bn) (alo)  
 
@@ -30,8 +30,8 @@ Ancient: φῶς n (phôs), φέγγος n (phéngos), (Epic) φάος n (pháos
 Korean: 빛 (ko) (bit),  
 
  ## laila / night ≠ nuh[hārā](sun)  
-Classical Syriac: ܢܘܗܪܐ‎ m (nuhrā, nuhhārā)  
-[[𒉢]] NU ⋍ 𒉡𒊑 نُور‎ nūr : light 1/noir  
+Classical Syriac: ܢܘܗܪܐ m (nuhrā, nuhhārā)  
+[[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr : light 1/noir  
 [[𒂟]] nûru  
 нэфнэ (năfnă)  
 Evenki: ӈэри (ŋəri) ⇔ illuminare  
@@ -39,7 +39,7 @@ Bengali: নূর (nur)
 Javanese: [sunar](sun)  
 Coptic: ⲟⲩⲱⲓⲛⲓ ouōini ⇔ Uranus  
 Hungarian: fény ?  
-Judeo-Arabic: נור‎ m (nūrun)  
+Judeo-Arabic: נור m (nūrun)  
 Northern Kurdish: ronî (ku) f, ronahî (ku)  
 ⇔  
 Hindi: रौशनी (hi) f (rauśnī)  

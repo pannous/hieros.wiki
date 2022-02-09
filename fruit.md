@@ -1,7 +1,7 @@
 [𓇨](𓇨)  
 [[𓂋]] 𐌰𐌺𐍂𐌰𐌽 аргуц ɑrɡučʰ ⇔ acorn, [[corn]]  
 [[𓇟]] 𓅓𓂝𓂋𓇟𓏜  1. μούρο > malve 2. µphruit 3. … roots 𓂋 𓂧 𓌗 𓇟 𓏜  carrot 𓋴 𓇟 𓂋 𓂧 𓌗 growth ⇔ [[sirup]] ?  
-[[𓇜]] bien.root   𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | φοῖνιξ phoînix ⲃⲉⲗϩⲱⲗ belhōl بلحة‎ balaḥa dates  
+[[𓇜]] bien.root   𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | φοῖνιξ phoînix ⲃⲉⲗϩⲱⲗ belhōl بلحة balaḥa dates  
 [[𓇛]] nuts/naschen  𓈖 𓆓 𓇛 𓅓 ⇔ [[bu]]niξ φοῖνιξ ?  
 [[𓇭]] fruit ⇔ vine [[wine]]  
 
@@ -12,11 +12,11 @@
 𒄒 Bura / Purattu ⇔ Euphrat 𒀀𒇉𒌓𒄒𒉣  
 𒈦 bar/pár 𒈝 𒄧 𒊬 𒋃 𒆜 𒄒  
 
-P-R berry פרי բար bar ܦܐܪܐ‎ pire  
+P-R berry פרי բար bar ܦܐܪܐ pire  
 P-R-[[ma]] pruma plum  
 P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓𒄒  
 
-𓉐 𓂋 𓏏 𓍁 𓈓 | fruit|  PR-R-T FRUIT פירות‎ ++  
+𓉐 𓂋 𓏏 𓍁 𓈓 | fruit|  PR-R-T FRUIT פירות ++  
 𓉐 𓂋 𓏏 𓍁 𓈓 𓏥 | fruit | < [[port]] > [[bear]] פרי berry बेरी berī เบอร์รี bəə-rîi berġe [Bier](beer)  
 𓉐 𓂋 𓏏 𓍁 𓈓 | fruit| Offerte ⲟⲩⲧⲁϩ vrtah ⲉⲧⲁϩ (ətah?) Obst? οπώρα opóra [[offer]] @ Euphrat  
 𓉐 𓂋 𓏏 𓂺 𓈓 | fruit, seed, (in sense of offspring, posterity)| FRUIT! [[BRUT]] / phyto phal फल Fall obst  
@@ -27,7 +27,7 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 𓁷 𓂋 𓂋 𓏏 𓆰 | [[flower]] | ⇔ [[fruit]] ⇔ flourish  
 𓅓 𓂝 𓂋 𓇟 𓏜 | success | mark? µphor ⇔ fructus fortunate fruition 𓇟 [[fruit]] εὐπραγία  
 𓅓 𓂝 𓂋 𓇟 𓏜 | success | амжилт  
-𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|moren mari μούρο moúro malve مېۋە‎ mëwe میوه‎ エマウリ emawri mango 莓果 méiguǒ  
+𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|moren mari μούρο moúro malve مېۋە mëwe میوه エマウリ emawri mango 莓果 méiguǒ  
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|makrone a'korn 𓇨 𐌰𐌺𐍂𐌰𐌽 [[𓂋]] @ Acker 𓂝𓉔𓇋𓍢  καρπός karpós ⇔ corpus körper  
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|[mb](ambi)erry  
 
@@ -36,25 +36,25 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 𓆹 bud Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
 
 
-𓇨 𓉔 𓉐 𓂋 ⇔ גַרגֵר‎ gargar ! ῥάξ rháx  
+𓇨 𓉔 𓉐 𓂋 ⇔ גַרגֵר gargar ! ῥάξ rháx  
 
 fruit ⇔ [[tree]]  
 𓂧 𓄿 𓃀 𓆳 Traube 'derb' Tropfen drop Tropen τροπή (tropḗ, “turning; solstice”)  
 𓂧 𓄿 𓃀 𓆳 Traube ⇔ trope  “a manner, style, turn, way” *dʰrew- (“grind”) ? ⇔  
-𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]]   [[sirup]] irp | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
+𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]]   [[sirup]] irp | פרי p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
 𓂧 𓄿 𓃀 𓆳 καρπός karpós 𐀏𐀡 ka-po  𒄑[[𒄒]] kib  
-3 tree three terek@[[track]] (Tatar!) дирахт درخت‎ daraxt > रूख rūkh, Rute  
+3 tree three terek@[[track]] (Tatar!) дирахт درخت daraxt > रूख rūkh, Rute  
 2. ニ bi > birch 𐌱𐌰𐌲𐌼𐍃 bagms Baum pemë plum pa'm palm bishiyā̀ Busch bush पेड़ peṛ pear palm plum ⇔ [[fruit]] peach persea tree  
 
-𓏙 𓈎 | fruit, fruit-tree(s)| 𓏙 Dattel توتة‎ tūta (berry) (wegen 𓏙 dual 𓈎 tell)  
-𓏙 𓈎 | fruit, fruit-tree(s)| דֶּקֶל‎ deqel @ dakar (toponym) [[𓂋]] 𐌰𐌺𐍂𐌰𐌽 𓏙𓈎 makrone 𓅓𓂝𓉔𓇋𓍢𓏭  
-𓏙 𓈎 | fruit, fruit-tree(s)| דֶּקֶל‎ deqel @ mast,pole: דֶּגֶל‎ déḡel “a flag” Segel  
+𓏙 𓈎 | fruit, fruit-tree(s)| 𓏙 Dattel توتة tūta (berry) (wegen 𓏙 dual 𓈎 tell)  
+𓏙 𓈎 | fruit, fruit-tree(s)| דֶּקֶל deqel @ dakar (toponym) [[𓂋]] 𐌰𐌺𐍂𐌰𐌽 𓏙𓈎 makrone 𓅓𓂝𓉔𓇋𓍢𓏭  
+𓏙 𓈎 | fruit, fruit-tree(s)| דֶּקֶל deqel @ mast,pole: דֶּגֶל déḡel “a flag” Segel  
 
 Other words for fruit:  
 
 Coptic: ⲟⲩⲧⲁϩ (outah) (Sahidic, Boharic), ⲉⲧⲁϩ (etah) (Akhmimic)  
 ნაყოფი naq̇opi ⇔ na.q̇opi 𐀏𐀡 ka-po καρπός karpós 𒄒 kib ⇔ 𓂧 𓄿 𓃀  
-ثَمَرَة‎ ṯamara ⇔ malve? मेवा (hi) m (mevā)  
+ثَمَرَة ṯamara ⇔ malve? मेवा (hi) m (mevā)  
 ხილი xili  
 
 plug Flug  

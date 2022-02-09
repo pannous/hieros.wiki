@@ -4,4 +4,4 @@
 𓋴𓂋𓏮[[𓃱]] [[great]],long  
 [[𓄊]]𓋴𓂋𓂡   ⇔ [[Kraft]]  
 [[ma]]groß macros megalos > mega [[gal]] [[make]][[rise]]  
-[[𓅆]] Greif غَرْب ‎ḡrb غُرَاب‎ ḡurāb kolkrabe crow rabe  
+[[𓅆]] Greif غَرْب ḡrb غُرَاب ḡurāb kolkrabe crow rabe  

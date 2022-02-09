@@ -1,16 +1,16 @@
 see  
 
 𓄿 𓏏 𓀜 | blanch | √[[white]] ⇔  
-𓄿 𓊃 𓐎 | bald | weiß(lich) > أَصْلَع‎ ʾaṣlaʿ  
+𓄿 𓊃 𓐎 | bald | weiß(lich) > أَصْلَع ʾaṣlaʿ  
 
-𓐎 ⇔ 𓆇𓆇 بَيْض‎ bayḍ [[beide]] Eier  
-𓐎 ⇔ 𓆇𓆇 بَيَاض‎ bayāḍ “whiteness”  https://en.wiktionary.org/wiki/%D8%A8_%D9%8A_%D8%B6#Arabic  
+𓐎 ⇔ 𓆇𓆇 بَيْض bayḍ [[beide]] Eier  
+𓐎 ⇔ 𓆇𓆇 بَيَاض bayāḍ “whiteness”  https://en.wiktionary.org/wiki/%D8%A8_%D9%8A_%D8%B6#Arabic  
 
 [[𓊮]][[𓍑]] fired pyro > φιαρός phiarós >  
-B-R-T 𓃀𓈎[[𓆭]] [[bright]] > պայծառ paycaṙ  בהיר‎ bahyr בהירה‎ behira  
+B-R-T 𓃀𓈎[[𓆭]] [[bright]] > պայծառ paycaṙ  בהיר bahyr בהירה behira  
 B-L-T փայլել pʿaylel bald balt > abyat (semitic) beyaz (turk)  白的 baide white  𓄿 𓏏 𓀜  
 L-B-[T](de) > [[levante]]  
-L-B-[Q](que) levkos lykos light لَقّ‎ lagg 𓃀𓈎[[𓆭]] lacu llucir valk valg lyse  
+L-B-[Q](que) levkos lykos light لَقّ lagg 𓃀𓈎[[𓆭]] lacu llucir valk valg lyse  
 aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[𓇶]] (shining)  
 [𓌉](𓌉)  B-L-T > B-T B-L L-B > V-T L-V  
 [[𓌈]]  [S-](causative)P-R S-P-T  
@@ -18,7 +18,7 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 
 𓋴 𓌉 𓆓 𓇶 S-P-T sapêd… [ash](causative)-white shining strahlend  
 𓋴 𓈙 𓊪 𓇳 S-P-R saphir… 𓋴 𓃀 𓄿 [[𓇼]] 𓇳 [s](causative)-pyro  
-𓋴 𓈙 𓊪 𓇶||be white, be bright| سپید‎ sapêd spyt સફેદ saphed श्वेत śveta swhite سفید‎ safid सफ़ेद safed сафед  
+𓋴 𓈙 𓊪 𓇶||be white, be bright| سپید sapêd spyt સફેદ saphed श्वेत śveta swhite سفید safid सफ़ेद safed сафед  
 𓋴 𓈙 𓊪 𓇳||be white, be bright| • sysphyra  
 𓋴 𓈙 𓊪 𓇶||be white, be bright| ⇔ aspen espen™  
 𓋴 𓈙 𓊪 𓇳||be white, be bright| ⇔ sheep Schaf Schwan swan savant = weise  
@@ -27,12 +27,12 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 𓋴 𓈙 𓊪 𓇳||be white, be bright| scheph ⇔ 𑜁𑜧 khaw ?  
 𓋴 𓈙 𓊪 𓇳||be white, be bright| άσπρος ˢáspro +++  
 𓋴 𓈙 𓊪 𓇳||be white, be bright| saphed > shvets 𐍈𐌴𐌹𐍄𐍃 ƕeits ⇔ schweißen svetlý сві́тлий svítlyj  
-𓋴 𓈙 𓊪 𓇳||be white, be bright| સફેદ saphed  سپید‎ sapêd > светъл svetǎl slavic *světьlъ. > سَاطِع‎ sāṭiʿ  
+𓋴 𓈙 𓊪 𓇳||be white, be bright| સફેદ saphed  سپید sapêd > светъл svetǎl slavic *světьlъ. > سَاطِع sāṭiʿ  
 𓋴 𓈙 𓊪 𓇶||make bright, lighten|  
 𓋴 𓈙 𓊪 𓇶||light|⇔ shine? ⇔  
 𓋴 𓈙 𓊪 𓇶||light|sapêd > ἅπτω ˢháptō  
-𓋴 𓈙 𓊪 𓇶||light|saphir > הבעיר‎ ˢhevʾír  √fire/pyro  
-𓋴 𓈙 𓊪 𓇶||light|sapêd > श्वेत śveta  > הדליק‎ ˢhidlík הצית‎ hitsít 𓌉 ḥḏ 𓌊 ʷḥḏ white  
+𓋴 𓈙 𓊪 𓇶||light|saphir > הבעיר ˢhevʾír  √fire/pyro  
+𓋴 𓈙 𓊪 𓇶||light|sapêd > श्वेत śveta  > הדליק ˢhidlík הצית hitsít 𓌉 ḥḏ 𓌊 ʷḥḏ white  
 
 
 Thoroughly IE:  
@@ -40,8 +40,8 @@ Thoroughly IE:
 šviesa (“light”), Old Church Slavonic  
 свѣтъ (světŭ, “light”),  
 свѣтьлъ (světĭlŭ, “clear, bright”),  
-Persian سفید‎ (sefid),  
-Avestan 𐬯𐬞𐬀𐬉𐬙𐬀‎ (spaēta, “white”),  
+Persian سفید (sefid),  
+Avestan 𐬯𐬞𐬀𐬉𐬙𐬀 (spaēta, “white”),  
 Sanskrit श्वेत (śvetá, “white, bright”).  
 
 

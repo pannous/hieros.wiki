@@ -6,18 +6,18 @@ Hindi: बुरा (burā), पापी (pāpī)
 Georgian: ბოროტი (boroṭi)  
 German: böse, übel  
 Tuvan: бак (bak)  
-Persian: بدکار‎  (badkâr)  
+Persian: بدکار  (badkâr)  
 Esperanto: malbona (eo)  
 Estonian: paha  
 
 𓃀 𓅱 𓎛 𓂋 𓅨 𓅱 𓅪 | evil |  paha pahantahtoinen  pirullinen  
 
 [𓅫](𓅫) foul / 煞 shā 刹 shā [SAR](SAR) չար čʿar зъл  
-[𓅫](𓅫) [[ϩ]]ⲟⲟ[[ⲩ]] sour شرور‎ šarur شرير‎ šarīr (evil)  
+[𓅫](𓅫) [[ϩ]]ⲟⲟ[[ⲩ]] sour شرور šarur شرير šarīr (evil)  
 [𓅫](𓅫) sour > [[𒅆]][[𒉌]] ZAL,ṣal зъл zǎl [[ε]]vil [[evil]] < Schl[ech](ig)[t](de) ⇔ schwül?  
 [𓅫](𓅫) ϩⲟⲟⲩ raw [[reverse]]  
 
-𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | #jzft #ı͗zf.t ⇔ intifada اِنْتِفَاضَة intifāḍa ⇔ اِنْتِفَاض‎ intifāḍ, “shaking”  
+𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | #jzft #ı͗zf.t ⇔ intifada اِنْتِفَاضَة intifāḍa ⇔ اِنْتِفَاض intifāḍ, “shaking”  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Injustice, Violence, Chaos ⇔ Seth 𓊃 𓆑 𓏏 Dual of Maat  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Evil Disharmony Trouble Difficulty ⇔ foreign?  
 𓊄 𓃀 𓏏 𓅁 | wrong, evil | Isfet 𓇋 𓊃 𓆑 𓏏 𓅪  

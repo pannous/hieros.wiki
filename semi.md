@@ -2,7 +2,7 @@
 
 [𓏇](𓏇) 𓏏 𓏮 𓏜 **mitte** ⲙⲏϯ! [𓄟](𓄟) similar [𓏇](𓏇)  
 𓄡 mațe matsã 𓅓 𓄡 𓏏  𓅱 𓄼 (guts@Aromanian) vs  
-𓄡 מעיים‎ meáim 𓅓 𓄡 𓏏 𓅱 𓄼 אומץ‎ ómetz(guts:courage)  
+𓄡 מעיים meáim 𓅓 𓄡 𓏏 𓅱 𓄼 אומץ ómetz(guts:courage)  
 𓄡 tommy vs 𓄡 𓏏 𓏤 body [com](com)e 𓄡 𓅓 𓂝 𓂻  
 vs  
 

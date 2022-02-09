@@ -33,15 +33,15 @@
 𓊃 𓐍 𓈖 𓅯 | resting-place | securen  
 𓋴 𓈎 𓂋 𓇋 𓋹 𓈖 𓐍 | captive, living prisoner | secured escorit  
 𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 | captive, living prisoner | secured ⇔ KUR court Kerker ⇔ capture@Kerker  
-𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 | captive, living prisoner | secured > क़ैदी m qaidī قیدی‎ qaidī @ Ketten  
+𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 | captive, living prisoner | secured > क़ैदी m qaidī قیدی qaidī @ Ketten  
 𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 | captive, living prisoner | securen 囚人 >  
 𓋴 𓈎 𓃀 𓃀 𓏁 𓈗 | calm (disturbed land) | ⇔secure  
 𓋴 𓈎 𓄿 𓎛 𓂡 | © plaster | secure?  
 𓋴 𓎝 𓎛 𓏜 | © make to endure, to last, make stay (in house), lengthen (life), last long | se reaha ⇔ reach 'roady' / se waither -- / ⋍secure / schonen  
 ⇔ secure,script,scare,scarce  
-𓋴 𓐍 𓂋 𓇋 𓇋 𓏛 𓀀 | captain (of ship) | scriter? escoria ? ⇔ secure : शरण śaraṇa سرن‎ شرن  
+𓋴 𓐍 𓂋 𓇋 𓇋 𓏛 𓀀 | captain (of ship) | scriter? escoria ? ⇔ secure : शरण śaraṇa سرن شرن  
 𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | secure chirdren?  
-𓋴 𓐓 𓌇 𓋹 | captive, living prisoner | secure ⇔ court KUR գերի geri əsir يسير‎ yasīr 𓋴𓐓  
+𓋴 𓐓 𓌇 𓋹 | captive, living prisoner | secure ⇔ court KUR գերի geri əsir يسير yasīr 𓋴𓐓  
 𓎗 𓌗 𓂋 | scratch | securetch  
 𓐍 𓊃 𓂋 𓎝 𓍼 𓂡 | dispel, drive away ( evil etc ), clear (a road), remove (dirt) | chaser wächt / curser whex / /securen  
 𓐓 𓋹 | captive, living prisoner | securei / _san  

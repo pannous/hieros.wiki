@@ -5,9 +5,9 @@ four similar signs
 
 # SWALLOW ([[eat]] , [[drink]])  
 𓋴[[𓅨]]𓂋 √Gier √Geier गिरति girati  
-𓋴𓅨𓂋 गिरति girati [[ge]].ryti سَرَطَ‎ saraṭa جَرَعَ‎ jaraʿa  ⇔ [[sirup]] سرط‎ sraṭ залгих zalgikh  
+𓋴𓅨𓂋 गिरति girati [[ge]].ryti سَرَطَ saraṭa جَرَعَ jaraʿa  ⇔ [[sirup]] سرط sraṭ залгих zalgikh  
 𓋴𓅨𓂋 গিলা gila গেলা gela gulp! ყლაპავს q̇laṗavs ყლაპვა q̇laṗva  
-𓋴𓅨𓂋 গিলা gila نگلنا‎ nigalnā կուլ տալ kul tal  
+𓋴𓅨𓂋 গিলা gila نگلنا nigalnā կուլ տալ kul tal  
 𓋴𓅨𓂋 голта golta гъ́лтам gǎ́ltam glutton,glut > กลืน glʉʉn gùtati жутуу cutuu жұту jutw 삼키다 samkida  
 𓋴𓅨𓂋 къурдбан qu͡ʊrd.bən (swallow) ⇔ [[eat]]  
 𓋴𓅨𓂋 tragar τρώγω trṓgō  
@@ -15,5 +15,5 @@ four similar signs
 
 𓅨 swallow (Bird)  
 𓅨 swallow: CeR: ծիծեռն ciceṙn ծիծառն cicaṙn ҡарлуғас qarluğas qarılğaç чӏегӏардиг č̣eġardig kregždė  
-𓅨 swallow: CeL: چلچله‎ čelčele cholo swallow χελιδών khelidṓn gollan geayee  
-𓅨 swallow: მერცხალი mercxali 𓈗 MeerSchwalbe ⇔ 𐎒𐎐𐎐𐎚 סנונית‎ snunit 𓈖 naut,nature  
+𓅨 swallow: CeL: چلچله čelčele cholo swallow χελιδών khelidṓn gollan geayee  
+𓅨 swallow: მერცხალი mercxali 𓈗 MeerSchwalbe ⇔ 𐎒𐎐𐎐𐎚 סנונית snunit 𓈖 naut,nature  

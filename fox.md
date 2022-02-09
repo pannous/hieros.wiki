@@ -8,7 +8,7 @@ FOX ⇔ voŭk : [[Wolf]] , [[jackal]] , [[lion]] /Löwe, Räuber rw ...
 狐狸 fù-lì foxl  
 狐狸 húlí ⇔ [[hound]] ?  
 
-[[𒌑]][[𒂠]][[𒊏]] ugira (dog) ⇔ varg [[wolf]] ورگ‎ (vërg)  वृक (hi) m (vŕk)  верьгиз (verʹgiz)  воўк (voŭk) ⇔ [[fox]]  
+[[𒌑]][[𒂠]][[𒊏]] ugira (dog) ⇔ varg [[wolf]] ورگ (vërg)  वृक (hi) m (vŕk)  верьгиз (verʹgiz)  воўк (voŭk) ⇔ [[fox]]  
 
 vulpeya wolf ⇔ Welpe  
 Aromanian: vulpi  
@@ -30,7 +30,7 @@ guineu (ca) f, guilla (ca) f,
 Avar: цер (cer)  
 Basque: azeri  
 
-Ancient Greek δεῖρος (deîros)) ⇔ TIER ⇔ گرگ‎ (fa) (gorg) =WOLF/KUR:Mountain  
+Ancient Greek δεῖρος (deîros)) ⇔ TIER ⇔ گرگ (fa) (gorg) =WOLF/KUR:Mountain  
 
 روبا (robáh) Räuber ⇔ lion  
 Catalan: rabosa  
@@ -52,7 +52,7 @@ Belarusian: ліса́ f (lisá), ліс m (lis)
 лиғс (liǧs) Luchs = wolf :  
 Greek: λύκος (el) m (lýkos) light  
 vulgh = wolf  
-Gilaki: ورگ‎ (varg) … :  
+Gilaki: ورگ (varg) … :  
 Hungarian: farkas (hu) fox⋍wolf⋍  
 Latgalian: vylks fox⋍wolf⋍  
 Greek: λύκος (el) m (lýkos) light ⇔ lupos  

@@ -8,9 +8,9 @@
 𓄚𓈖𓋳 tent/Zelt tabernāculum tentōrium  
 𓆭𓅱𓉐 Tannentore tents šator  
 𓆭𓅱𓉐 Häute ⇔ 𓉗 huts 𓉔 𓄿 𓅱 𓏏 𓇲 𓏨  
-𓆭𓅱𓉐 تنبو‎ tanbu tent  
-[[𓆭]][[𓅓]]𓉐 ख़ैमा xaimā [[𓉔]] ກະໂຈມ ka chōm خَيْمَة‎ ḵayma Kammer  
-[[𓆭]][[𓅓]]𓉐 তামীঘৰা tamighora তম্বু tombu تنبو‎ tanbu tent ++  
+𓆭𓅱𓉐 تنبو tanbu tent  
+[[𓆭]][[𓅓]]𓉐 ख़ैमा xaimā [[𓉔]] ກະໂຈມ ka chōm خَيْمَة ḵayma Kammer  
+[[𓆭]][[𓅓]]𓉐 তামীঘৰা tamighora তম্বু tombu تنبو tanbu tent ++  
 [[𓆭]][[𓅓]]𓉐 tree.m.tor gEŠ.M  
 𓆭𓅓𓅱𓉐 Š.M.W.tor Semit  
 𓇋𓆭𓐝𓅱𓉐 al khEyma الخيمة ⇔ he'mu (tent) Q.E.D.  
@@ -24,8 +24,8 @@ IF these words are indeed similar we can relate
 Our suspicion is that these words are related, albeit representing different stages:  
 [[𓆭]][[𓅓]]𓉐 তামীঘৰা tamighora তম্বু tombu tanbu [[𓆭]][[𓅱]]𓉐 tent  
 
-The 𓉐 ঘৰা ghora კარავი ḳaravi : چادر‎ çadir reading is crystal clear  
+The 𓉐 ঘৰা ghora კარავი ḳaravi : چادر çadir reading is crystal clear  
 
-𓄚𓈖𓋳 oxen/oxel 𐎀𐎅𐎍 ảhl אוהל \ אֹהֶל‎ óhel [[𓉔]] hall ?  
+𓄚𓈖𓋳 oxen/oxel 𐎀𐎅𐎍 ảhl אוהל \ אֹהֶל óhel [[𓉔]] hall ?  
 
 𓆭𓅓𓅱𓉐 jew.br.w hebrew !! (sick reading)  

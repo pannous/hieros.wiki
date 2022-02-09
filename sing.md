@@ -9,10 +9,10 @@ choire saýra söyle 🌣 Solo Hel-Sänger Helsinki
 
 𓆓𓂧 Dice 𒅗 DUG talk [[tongue] ⇔ song = 𒊕 saĝ sagen [𓋴 𓆓 𓂧](Chat)  
 
-sun ⇔ [[shara]]שָׁר ‎shar saýra  𓋴 𓎛  
+sun ⇔ [[shara]]שָׁר shar saýra  𓋴 𓎛  
 sun ⇔ chandra chant cantare  
-sun ⇔ summer shamash ⇔ 𒍝𒈠𒅈 zamar ܙܡܪ‎ zmer 𐎇𐎎𐎗 zmr zimmer Music cimberi klimpern  
-sun < gün ⇔ गाणे gāṇe غنى‎ ḡanā ⇔ giana  
+sun ⇔ summer shamash ⇔ 𒍝𒈠𒅈 zamar ܙܡܪ zmer 𐎇𐎎𐎗 zmr zimmer Music cimberi klimpern  
+sun < gün ⇔ गाणे gāṇe غنى ḡanā ⇔ giana  
 
 唱   chang4  CHANT [[SING]]  call    chàng:唱:⿰口昌 koǔ chāng 𓇳☉☀☼🌞 [[sun]] 日曰 rì yuē   moon  
 
@@ -21,13 +21,13 @@ sun < gün ⇔ गाणे gāṇe غنى‎ ḡanā ⇔ giana
 𒀭𒂗𒍪 EN.ZU Sîn [[reverse]]  
 𒀭𒂗[[𒍪]] SU.EN Sîn စန်း can चन्द्र candra  
 𒀭𒂗𒍪 SU.EN Sîn စန်း can 月光 ngie̍t-kông (night shine)  
-𒀭𒂗𒍪 SU.EN Sîn hënë סַהֲרָא‎ sahărā ⲟⲟϩ sahrā  
+𒀭𒂗𒍪 SU.EN Sîn hënë סַהֲרָא sahărā ⲟⲟϩ sahrā  
 
 
 𓎛 𓎿 𓋴 𓀁 praise 𐌷𐌰𐌶𐌾𐌰𐌽 ha.singen  
 𓎛 𓎿 𓊃 𓏏 𓏜 praise 𐌷𐌰𐌶𐌾𐌰𐌽 / 𐌷𐌰𐌹𐍄𐌰𐌽  
 𓎛 𓋴 sing helsing™  
-𓎛 𓋴 gsanga ⇔ غَنَّى‎ ḡannā (𓎛 wegen x⋍gs/garn/qarn/corn/sérn)  
+𓎛 𓋴 gsanga ⇔ غَنَّى ḡannā (𓎛 wegen x⋍gs/garn/qarn/corn/sérn)  
 𓎛 𓋴 •trance ⇔ dance  
 
 𓎛 𓎿 𓋴 𓀁 | sing | ⇔ trubadur?  

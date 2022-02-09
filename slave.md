@@ -19,18 +19,18 @@ Cretains 𓐍𓏏𓆑𓀀 Captured 𓐍 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪 𓌡 𓂝 
 Cretes 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  
 Dutch दास dā́sa dáasa 2nd = andere  
 Dutch ethnonym Dahae found as Δάοι, Δάαι, Δαι or Δάσαι दस्यु dasyu, “[[bandit]], [[robber]]"  
-Dutch dogs 𒁕𒀝𒂵𒇻 daggālu dōʾēlu  דַּיָּילָא‎ dayyālā δοῦλος doûlos δούλη doúlē [[dual]] society  
+Dutch dogs 𒁕𒀝𒂵𒇻 daggālu dōʾēlu  דַּיָּילָא dayyālā δοῦλος doûlos δούλη doúlē [[dual]] society  
 dull doll δούλη þræll tràill travail 奴隷 どれい dorei  
-Neger 𓈖𓅘𓎛[[𓀏]] Negro Nubian 𓈖𓈗 dwarf nano νᾶνος נַנָּס‎ naine (“woman, wife”) ⇔ [[gyne]] ne¬[[Ger]] 𓌨[[𓂋]] чура [[𓂓]] 𓊖 KurWorker ᶜvergs ⇔ Zwerge 𓈖𓌰𓅓 Mini :  
-Men მონა mona ⇔ אָמָה‎ amá 𓌙𓅓𓀏  
+Neger 𓈖𓅘𓎛[[𓀏]] Negro Nubian 𓈖𓈗 dwarf nano νᾶνος נַנָּס naine (“woman, wife”) ⇔ [[gyne]] ne¬[[Ger]] 𓌨[[𓂋]] чура [[𓂓]] 𓊖 KurWorker ᶜvergs ⇔ Zwerge 𓈖𓌰𓅓 Mini :  
+Men მონა mona ⇔ אָמָה amá 𓌙𓅓𓀏  
 Mariners 𓅓 𓂝 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓌙 𓀀	 Syrian warrior	⇔ Martu 𓌻 mortal man  
 Tangier 𓌙 𓅓 𓀏 Asiatic ⇔ Salomon?  
 Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult quarters (mountain people, foreign foes)  
 Kurd 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
 Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤  
 Partisan 𓈘 𓈇 𓏲 𓀀 𓏥 𓁐  
-Pack 𓅡𓎡𓀀  מִשְׁפָּחָה‎ [mish](mesa)pakhá 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱ [household](family)  
-Spacken  שִׁפְחָה‎ (shifkhá, “female slave”)  Schiffer  
+Pack 𓅡𓎡𓀀  מִשְׁפָּחָה [mish](mesa)pakhá 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱ [household](family)  
+Spacken  שִׁפְחָה (shifkhá, “female slave”)  Schiffer  
 Serb serf servus servant schreiber schrubber  
 Slavic slaves Σκλάβος Sklábos  
 
@@ -39,26 +39,26 @@ Slavic slaves Σκλάβος Sklábos
 
 
 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
-[[𒀴]] Arbeiter  عَبْد‎ ʿabd 𓃀 𓎛 𓏮 𓂡 𓅡 𓎡 𓂡 Buckeln  
-[[𒀴]] Arbeiter ܥܒܕܐ‎ ʿaḇdā [[𐎓]]𐎁𐎄 ʿbd عَبْد‎ ʿabd 𒀴 ARAD [[𒀵]] ʿÁRAD  
+[[𒀴]] Arbeiter  عَبْد ʿabd 𓃀 𓎛 𓏮 𓂡 𓅡 𓎡 𓂡 Buckeln  
+[[𒀴]] Arbeiter ܥܒܕܐ ʿaḇdā [[𐎓]]𐎁𐎄 ʿbd عَبْد ʿabd 𒀴 ARAD [[𒀵]] ʿÁRAD  
 arbeit robot rob раб rab рабы́ня rabýnja [Rab](rabe)iner (big lie) robber = दस्यु dasyu  
 
 [[𒄄]][[𒅔]]  
 
 [[𓌨]][[𓂋]] Underlings 𓈖𓆓 𓀀 𓁐 𓏏 Untertan ⇔  
-𓌨[[𓂋]] [[Kurios]] Underlings circus escort shkarth escravo Sklaven [[slave]]s שִׁפְחָה‎ shifḥá schiava Σκλάβος 𐍃𐌺𐌰𐌻𐌺𐍃  ստրուկ struk Strutz  
-𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل‎ qul құл ग़ुलाम ġulām @ gulag 갈보 galbo ຂ້າ khā  
+𓌨[[𓂋]] [[Kurios]] Underlings circus escort shkarth escravo Sklaven [[slave]]s שִׁפְחָה shifḥá schiava Σκλάβος 𐍃𐌺𐌰𐌻𐌺𐍃  ստրուկ struk Strutz  
+𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل qul құл ग़ुलाम ġulām @ gulag 갈보 galbo ຂ້າ khā  
 𓌨[[𓂋]] чура čura Kuli ancilla ancula (“maid”) ⇔ [[kill]]  
 𓌨[[𓂋]] чура čura κόρη kórē Göre girl *ǵʰer “short” gair χρεώ khreṓ need, lack, lurki  
-𓌨[[𓂋]] чура čura κυρία kyría 𓂓𓄿𓇋𓁸 ᵏwhore  גבירה‎ gvirá +++ Frau | rouva  
-𓌨[[𓂋]] kurva *kéh₂ros “loved” whore úr[nő](nu) rouva жалап Hure عَاهِرَة‎ ʿāhira orja کاسيره‎ kāsíra 𓈉  
-𓌨[[𓂋]] kassier ⇔ porno úrnő pani penis بانو‎ bānu ben bint  
+𓌨[[𓂋]] чура čura κυρία kyría 𓂓𓄿𓇋𓁸 ᵏwhore  גבירה gvirá +++ Frau | rouva  
+𓌨[[𓂋]] kurva *kéh₂ros “loved” whore úr[nő](nu) rouva жалап Hure عَاهِرَة ʿāhira orja کاسيره kāsíra 𓈉  
+𓌨[[𓂋]] kassier ⇔ porno úrnő pani penis بانو bānu ben bint  
 𓌨𓏏𓇋 Grotte  ⇔ Kuhle 𓎟 = 𒆗  
 
 𒀴 wardum @ ward  
 
 karnik  
-کنیز‎ kaniz ကျွန် (my) (kywan), ကျွန်မ (my) (kywanma.) gyne  
+کنیز kaniz ကျွန် (my) (kywan), ကျွန်မ (my) (kywanma.) gyne  
 
 
 sužen sous saxen  
@@ -68,19 +68,19 @@ sužen sous saxen
 Dutch दास dā́sa dáasa  
 Related to Proto-Indo-Iranian *dásyuš- (“enemy, foreigner, foreign people, foreign land”), from Proto-Indo-European *des- (“enemy, foreigner”).  
 
-See also Persian ده‎, Old Avestan 𐬛𐬀𐬒𐬌𐬌𐬎‎ (dax́iiu, “country”), Younger Avestan 𐬛𐬀𐬣𐬵𐬎‎ (daŋ́hu). Ancient Greek δοῦλος (doûlos, “slave”) perhaps belongs in this group as well.[1] Related to दस्यु (dasyu, “barbarian  
+See also Persian ده, Old Avestan 𐬛𐬀𐬒𐬌𐬌𐬎 (dax́iiu, “country”), Younger Avestan 𐬛𐬀𐬣𐬵𐬎 (daŋ́hu). Ancient Greek δοῦλος (doûlos, “slave”) perhaps belongs in this group as well.[1] Related to दस्यु (dasyu, “barbarian  
 
 mug мухла muxla 𐌼𐌰𐌲𐌿𐍃 (magus, “boy”) 𐌼𐌰𐌲𐌰𐌸𐍃 magaþs Magd  
 
 [[𒀴]] 奴隸 nou4 dai6 Nutte [[nun]]  
-nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה‎ na'ará (girl)  
+nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה na'ará (girl)  
 нево́ля nevólja (unwollend?) [[reanalysis]]  
 
 
 Capture  
 𓐍 𓊪 𓊪 𓀏||"stranger"|⇔ xeno чужой chughoj / kapoo? / Kopp-ab? / Qooph / capturedƒ :  
-𓐍 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪||(pl.) strange| queer-𐌱𐌰 qəribə غَرِيب‎ ḡarīb +++ EN 70% AR 90%  queer-be/bi*2  
-𓐍 𓏏 𓆑 𓀀||enemy|Ketzner خَصْم‎ ḵaṣm عدو‎ ʿadu *qadvn Kretev  KUR𓆑!  
+𓐍 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪||(pl.) strange| queer-𐌱𐌰 qəribə غَرِيب ḡarīb +++ EN 70% AR 90%  queer-be/bi*2  
+𓐍 𓏏 𓆑 𓀀||enemy|Ketzner خَصْم ḵaṣm عدو ʿadu *qadvn Kretev  KUR𓆑!  
 𓐍 𓏏 𓆑 𓀏||enemy| 𓊤𓅱𓀐 жоо kaaway gelyn  
 𓐍 𓏏 𓆑 𓀏||enemy| դուշման dušman > tʿšnami zenemy 𓆑 敌人 dírén 2nd  
 𓊤 𓇋 𓇋 𓀜 𓀏||enemy|Other  

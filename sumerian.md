@@ -120,7 +120,7 @@ i. e., the pl. of the verb [[𒈨]] 'me': I am / to be.  Me sam : wir sind
 
 Persons and objects after numerals have no inflection for number.  
 600 lu·[[nim]]-(ki) = '600 [[Elam]]ites'.  
-5 [gar](𒃻) = 5 biscuits (gare Kuchen 𒅥 cake®) اغروم‎ aḡrum 𒃻 akalu  
+5 [gar](𒃻) = 5 biscuits (gare Kuchen 𒅥 cake®) اغروم aḡrum 𒃻 akalu  
 
 ### doubling  
 The primitive method of indicating the plural seems to have been the cumberous process of doubling the word.  

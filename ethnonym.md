@@ -6,11 +6,11 @@ See [[name]]s
 𓀀 argaz  > aryaz@Tarifit (man) amdan [[Adam]] afgan  
 𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian [[GER]][[MAN]]  
 𓀘 Aryan (blood) արյուն  aɾjun ⇔ jeun արիւն ariwn արեան- arean- @Arterien?  
-𓃭 אַרְיָא‎ [[ma]]ʾaryā Arier ⴰⵢⵔⴰⴷ ayrad առիւծ aṙiwc арыҫлан arïθlan aristocracy  
+𓃭 אַרְיָא [[ma]]ʾaryā Arier ⴰⵢⵔⴰⴷ ayrad առիւծ aṙiwc арыҫлан arïθlan aristocracy  
 𓃭 Marians Marianna™ Mariner Marines  
 [𓃗](𓃗) 𓈖 𓉔 𓂋 𓈖 𓏮 𓀘|Nahrin| Mnaurian Mariner Marianna™  
 𓅡𓌙 Parthian Barathian Britain Barden BarBar 𓂝 𓊪 𓅱 𓂋 𓏤 a'Peru Barat=Bethlehem!  
-𓃭 ⲃⲉⲗⲑⲱⲛ belthōn ⇔ Briton Barath [[ethnonym]] ⇔ אַרְיָא‎ ʾaryā Basileo 𒂗 𓄈 𒅔𒋛 [[𓆥]]  
+𓃭 ⲃⲉⲗⲑⲱⲛ belthōn ⇔ Briton Barath [[ethnonym]] ⇔ אַרְיָא ʾaryā Basileo 𒂗 𓄈 𒅔𒋛 [[𓆥]]  
 𓐮 Archaer archer  ашьа  ɑʃɑ (blood) ⇔ цӏий čɪɪ̆ xue  
 𓐮 Tocharian 𓌖  
 𓐮 Shoten Scott Sachsen Saxon [Saka](Saka) Massagatae ⇔ [Goth](Goth) Scythian [𓌳](𓌳) [𓄝](𓄝)  
@@ -25,7 +25,7 @@ See [[name]]s
 Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite ⇔ 𓆼 𓃭 𓈉 ?  
 Shirkan Schurken Syrian  
 𓌙 Tan Don Danes -tian  
-𓀘 Deutscher 𓂧𓈙𓂋𓅱𓏯 (red/blood) Dutch þeudō توده‎ tōda total toutes 𒌅𒍖𒍣𒅖? strong? [[tat]]=>[[do]]  
+𓀘 Deutscher 𓂧𓈙𓂋𓅱𓏯 (red/blood) Dutch þeudō توده tōda total toutes 𒌅𒍖𒍣𒅖? strong? [[tat]]=>[[do]]  
 𓌙𓌙 Teutones Titanes 𓏏 𓏏 𓈉 | the West| Teutania  𓋫 𓏏 𓏏 𓅂 𓌙 𓏪 'Asiatic' Titans?  
 𓐮 Tocharian 𓌖  Thracian Dacien  
 𓊩 Troyan @ Taur ⋍ AnaTol  
@@ -81,7 +81,7 @@ glyph|meaning|note
 𓐍 𓆼 𓋴 𓏏 𓈉|hill country, foreign land, desert|  
 𓏏 𓏏 𓈉|the West| Teutania  
 𓋾𓏘𓏮 𓐍𓆼𓋴𓏏𓈉|Hyksos Ὑξώς'| Hexkar𓏮 Cr.1000s.t Herrscher Herculesthai? Karytaist? [east/foreign]   …  
-𓐍𓆼𓋴𓏏𓈉|far-east?|Karsax خاور‎ խաւար xawar xâvar=east/sun/west(obsolete) lol ;)  
+𓐍𓆼𓋴𓏏𓈉|far-east?|Karsax خاور խաւար xawar xâvar=east/sun/west(obsolete) lol ;)  
 𓐕 𓏏 𓈉|desert, necropolis|  
 𓐕 𓏏 𓊖|estate|  
 𓐎 𓏏 𓌙 𓈉|oasis, oasis region| [𓐎](𓐎) osteo (bone) ⇔ oasis  
@@ -182,7 +182,7 @@ Punt Punit Phoenician [Ship](ship)onit
 The bad quality of the image is not intrinsic:  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Darius_I_statue_Sattagydia.jpg/192px-Darius_I_statue_Sattagydia.jpg)  
 
-Darius I statue subject countries ( 𐎭𐎠𐎼𐎹𐎺𐎢𐏁 דָּרְיָוֶשׁ ‎Darəyaveš c. 550 - 486 BCE)  
+Darius I statue subject countries ( 𐎭𐎠𐎼𐎹𐎺𐎢𐏁 דָּרְיָוֶשׁ Darəyaveš c. 550 - 486 BCE)  
 𓉔 𓃭 𓍯 𓈉		| Aria  
 𓊪 𓃭 𓐠 𓈉 		| Persia  
 𓊪 𓃭 𓍯 𓍘 𓇋 𓈉 	| Parthia  

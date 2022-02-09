@@ -8,7 +8,7 @@ strong Indo-Germanic root! ⇔ HERD/[[RISE]] Right and [[Order]]
 
 # [[drive]] courir herd corruption ?  
 𓂧 𓂋 𓀜 | drive away | drive ++  
-𓄿 𓂋 𓌗 | drive away, oppress | < قَهَرَ‎ qahara √courir < ჩაგვრა čagvra  
+𓄿 𓂋 𓌗 | drive away, oppress | < قَهَرَ qahara √courir < ჩაგვრა čagvra  
 𓇋 𓂋 𓌗 | drive away (from) |  
 
 

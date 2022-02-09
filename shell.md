@@ -97,7 +97,7 @@ Norman: êcale f
 Northern Sami: skálžu  
 Norwegian: skjell  
 Old English: sċiell f  
-Persian: صدف‎ (fa) (sadaf), شنج‎ (fa) (šonj)  
+Persian: صدف (fa) (sadaf), شنج (fa) (šonj)  
 Polish: skorupa (pl) f  
 Portuguese: concha (pt) f  
 Quechua: mayt'una  

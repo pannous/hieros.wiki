@@ -14,7 +14,7 @@ Linguistic axioms
 *   even if the reconstructions seem to be divergent on first examination.  
 * If words from language families with historic [close contact](wanderwords) look similar on the surface they are likely connected  
 *   if only through [[phono-semantic-matching]]  
-* enforcement: if a native community has no preference for competing words than foreign communities influence and repeatedly select the word which has the closest perceived relative in their native language. sheriff (shire +‎ reeve) ⇔ sharif Might be an example  
+* enforcement: if a native community has no preference for competing words than foreign communities influence and repeatedly select the word which has the closest perceived relative in their native language. sheriff (shire + reeve) ⇔ sharif Might be an example  
 * [[opposites]] are often related, because in all other semantic dimensions they are identical ([[guest]]⇔host …)  
 * many things can be understood just using the [Alphabet](Alphabet)  
 * the words connected with those letters were hyper conserved (changed very little)  

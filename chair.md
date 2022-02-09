@@ -8,10 +8,10 @@
 chair [wanderword](Wanderword) :  
 
 Albanian: karrige (sq)  
-Arabic: كُرْسِيّ‎ m (kursiyy)  
-Moroccan: كرْسي‎ m (kərsi)  
+Arabic: كُرْسِيّ m (kursiyy)  
+Moroccan: كرْسي m (kərsi)  
 Hindi: कुरसी (hi) f (kursī)  
-Hebrew: כורסיא‎ m (kursəyā)  
+Hebrew: כורסיא m (kursəyā)  
 Indonesian: kursi (id)  
 крэ́сла n (krésla)  
 Brunei Malay: kerusi  
@@ -21,13 +21,13 @@ Breton: kador (br) f
 Kikuyu: gete  
 Cornish: kador f ⇔  
 Melanau: keresik  
-Syriac: ܟܘܪܣܝܐ‎ m (kursəyā)  
+Syriac: ܟܘܪܣܝܐ m (kursəyā)  
 Kannada: ಕುರ್ಚಿ (kn) (kurci)  
 Galician: cadeira (gl) f  
 Dalmatian: catraida f  
 Friulian: cjadree f, čhadree f  
 French: chaise (fr) f,  
-Hebrew: כיסא \ כִּסֵּא‎ (he) m (kisé) ⇔ Kissen cushion  
+Hebrew: כיסא \ כִּסֵּא (he) m (kisé) ⇔ Kissen cushion  
 Irish: cathaoir  
 Italian: sedia ⇔ sit  
 Kurdish: kursî (ku) f, sendelî  

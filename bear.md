@@ -1,19 +1,19 @@
 1. baren  
 
-𓄿 𓍿 𓊪 𓀋 | load | a'товар à top'ar <<++? > بار‎ bar bare *bʰer- [[bear]] ппар p̄ar բեռ beṙ φόρημα phórē  
+𓄿 𓍿 𓊪 𓀋 | load | a'товар à top'ar <<++? > بار bar bare *bʰer- [[bear]] ппар p̄ar բեռ beṙ φόρημα phórē  
 
 
 2. Bären  
 
 Faroese: bjørn  
-Bär بالو‎ m (bālǔ) ⋍ bvlv ⋍ wolf  
+Bär بالو m (bālǔ) ⋍ bvlv ⋍ wolf  
 Bengali: ভালুক (bn) (bhaluk)  
-Alviri-Vidari: پورسوغ‎ (pursuğ) = Bär  
+Alviri-Vidari: پورسوغ (pursuğ) = Bär  
 Ugaritic 𐎄𐎁 1. BärB ⇔ Bird=𐎄, ...  
 Ugaritic 𐎄𐎁 (d-b) :  
-Hebrew: דבא‎ c (debā, ܕܒܐ‎ debo) = Bär ⋍ דאבא‎ c (de’vā’) = Wolf (schlau) vs  
-Hebrew: דבא‎ ድብ (dəb) debā دبّ‎ m debb Depp/Doof  
-Georgian: დათვი (datvi) ⋍ דבא‎  
+Hebrew: דבא c (debā, ܕܒܐ debo) = Bär ⋍ דאבא c (de’vā’) = Wolf (schlau) vs  
+Hebrew: דבא ድብ (dəb) debā دبّ m debb Depp/Doof  
+Georgian: დათვი (datvi) ⋍ דבא  
 
 
 Arapaho: wox = Bär ⋍ Fox  

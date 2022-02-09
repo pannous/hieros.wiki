@@ -8,7 +8,7 @@ SI19	|	[[𒆉]]  | KA×UD ENMEN SI ⇔ Mond Sichel?
 SI23	|	[[𒄢]]  | 1. sick 2. smite, smith… GUL/kúl 1. ghoul = galle = bad  2. carve  
 SIG2	|	[[𒋠]] | silk/Zeug/Scher : hair, wool  
 SIG3	|	[[𒉺]]  | Zack Zahn  
-SIG4	|	[[𒋞]] | شَارِع‎ šāriʿ street, mall, body  
+SIG4	|	[[𒋞]] | شَارِع šāriʿ street, mall, body  
 SIG7	|	[[𒅊]] |see,sehen,𐍃𐌰𐌹𐍈𐌰𐌽  
 SIG9	|	[[𒋛]]  | σ sea ship  
 SIG10	|	[[𒋧]] | •10  
@@ -20,7 +20,7 @@ SIKIL	|	[[𒂖]]
 SIL7	|	[[𒂣]] | ⇔ Ziegel, Seal  
 SILA	|	[[𒋻]] | calla: street  
 SILA3	|	[[𒋡]] | Kelle/Kilo: cup  [[𓎡]][[𓎺]]  
-SILA4	|	[[𒃢]] | 𒂷 GA 𒉺 PA كَبْش‎ kabš כֶּבֶשׂ‎ kéḇeś 𐤊𐤁𐤔‎ kbš “sheeps” capricorn !!  
+SILA4	|	[[𒃢]] | 𒂷 GA 𒉺 PA كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš “sheeps” capricorn !!  
 SILIG	|	[[𒍂]] |  
 SIM	|	[[𒉆]]  
 SIMX	|	[[𒍼]]  

@@ -5,11 +5,11 @@
 [[𓌢]] бын (byn) Boden bottom < बुध्न budhna πυθμήν puthmḗn πυθμένας pythménas  > πάτος (el) m (pátos) пыдӧс (pydös)  
 [[𓌢]] бын (byn) πύνδαξ púndax > bund bond 𐦇 𓃀 𒁁 > fundus! ⇔ ben⋍twin 底部 (dǐbù), 底端 (dǐduān)  
 🖓 Daumen?  
-🖓 תחתית‎ takhtyt (bottom)  
+🖓 תחתית takhtyt (bottom)  
 
 [[𓌨]] 𐌲𐍂𐌿𐌽𐌳𐌿𐍃 Grund vs ^^ Bund/Fund [[ante]]  
 [[𓌨]] κάτω kata- kartam κατά 𒃰𒋼𒊏𒀸 katteraš [[contra]] d͡zirs  
-[[𓌨]] قَاع‎ qāʿ قَعْر‎ qaʿr  
+[[𓌨]] قَاع qāʿ قَعْر qaʿr  
 𓌨 CR care o' carry grounder kurgan kyr vs sûr!𓀠 四​sick necro𓊹𓌨𓂋𓈉 𓌨 CR ≠KRi/KHr𓐍𓃺? gare/  
 𓌨 KERN,keh=less@P! grunter! 𓌨𓊹𓅂𓀀! ynder hinder-most! [maybe] 𓌨𓂋χόνδρ grain! Kern der Dinge = Grund! ¬cairn  
 𓉔𓂻 𓂋𓆷 下  

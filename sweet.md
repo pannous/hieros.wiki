@@ -10,7 +10,7 @@
 𓃀 𓈖 𓇋 𓏏 𓇜 𓏛 | sweetness | bhine ⇔ bien / fine!  
 𓃀 𓈖 𓂋 | sweet, pleasant | bener / beiner / biener / GOOD  
 𓃀 𓇜 𓈖 | sweet, pleasant | bien / bon / bene +++  
-𓃀 𓇜 𓏏 | sweetness |  binj بنج@KURD ⇔ بنگ‎ bang  
+𓃀 𓇜 𓏏 | sweetness |  binj بنج@KURD ⇔ بنگ bang  
 
 𓂨 𓏏 | sweet savour, fragrance | scent / light ← led  
 

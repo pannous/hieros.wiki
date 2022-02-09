@@ -13,12 +13,12 @@ zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, �
 [[𒊓]][[𒄠]][[𒋢]][[𒌝]] śa-am-śu-um /śamśum/ Shamash [[sun]]  
 [[𒊓]][[𒄠]][[𒋢]][[𒌝]] [Shamash](https://en.wikipedia.org/wiki/Utu)  
 
-[[𒀭]][[𒌓]]  𐤔𐤌𐤔 šmš ܫܡܫܐ‎ šemša שֶׁמֶשׁ‎ šemeš شمس‎ šams 𐣴𐣬𐣴 š'meš  
+[[𒀭]][[𒌓]]  𐤔𐤌𐤔 šmš ܫܡܫܐ šemša שֶׁמֶשׁ šemeš شمس šams 𐣴𐣬𐣴 š'meš  
 
 cardinal  
 South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭𒌓 [[mizraim]]  
 
-S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad) 🌞 ⇔ 🌕 סַהֲרָא‎ sahărā ([[moon]]) √shine  
+S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad) 🌞 ⇔ 🌕 סַהֲרָא sahărā ([[moon]]) √shine  
 R ⵕ ⵔ Ra 𓇳 日  
 
 [[𓇳]]𒀭𒅆𒄿𒌑𒄿𒉌 Šiu̯ini = Shivini, Urartu Sun God  
@@ -41,11 +41,11 @@ R ⵕ ⵔ Ra 𓇳 日
 
 Solar:  
 [[𓇳]]  सौर saur ⇔ star  
-[[𓇳]] שִׁמְשִׁי‎ (shimshi)  
+[[𓇳]] שִׁמְשִׁי (shimshi)  
 [[𓇳]] күн (kk) (kün)  
 [[𓇳]] sončen сончев (sončev  
 [[𓇳]] со́лнечный sólnečnyj slnečný  
-[[𓇳]] شَمسِي‎ (Shamsee)  
+[[𓇳]] شَمسِي (Shamsee)  
 [[𓇳]] sunlīċ  
 [[𓇳]]  suria syamsi @Malay  
 [[𓇳]]  sōlāris  
@@ -58,7 +58,7 @@ Solar:
 
 [[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ SUN, •saⁿaḫ saʳaḫ identified with Šamaš:  
 𒊓𒄠𒋢𒌝 śa-am-śu-um /śamśum/ Shamash sun  
-𒊓𒄠𒋢𒌝 Šamaš 𒀭𒌓 𐤔𐤌𐤔 šmš ܫܡܫܐ‎ šemša שֶׁמֶשׁ‎ šemeš شمس‎ šams 𐣴𐣬𐣴 š'meš  
+𒊓𒄠𒋢𒌝 Šamaš 𒀭𒌓 𐤔𐤌𐤔 šmš ܫܡܫܐ šemša שֶׁמֶשׁ šemeš شمس šams 𐣴𐣬𐣴 š'meš  
 
 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | asman @ Persia! / shamanurz ++  
 
@@ -95,7 +95,7 @@ YELLOW  դեղին   dɛɣin   dejaune 🌞
 𐍃𐌹𐌲𐌲𐍅𐌰𐌽 [[sing]] 唱歌 chànggē  
 choire saýra söyle 🌣 Solo Hel-Sänger Helsinki  
 
-[[𓇗]] šmḫ 𐎌𐎎𐎃 /šamiḫa/  rejoice שָׂמַח‎ (śāmaḥ)  
+[[𓇗]] šmḫ 𐎌𐎎𐎃 /šamiḫa/  rejoice שָׂמַח (śāmaḥ)  
 [[𓇔]] Sur Süden Sudan south Sand Summer Sumer  
 [[𓇓]]  
 

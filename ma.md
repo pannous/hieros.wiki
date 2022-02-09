@@ -20,17 +20,17 @@ Ma as question particle
 mǎ ma 吗  
 
 <!-- todo: better example L:) -->  
-𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة‎ কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  
+𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  
 
 
 ma  acted as a [[reverse]] reading direction marker in a world confused by left to right / right to left readings:  
 𒋢 [[kuš]] կաշ kaši cushion [[reverse]] [[ma]]:  
-𒋢 mašku[n] 𓄟𓂓𓄛 skin մաշկ mašk مَسْك‎ mask 𐎶𐏁𐎣𐎠 mussuck [[µ]].Sack  
+𒋢 mašku[n] 𓄟𓂓𓄛 skin մաշկ mašk مَسْك mask 𐎶𐏁𐎣𐎠 mussuck [[µ]].Sack  
 
 ubiquitous noun-prefix and suffix µ ⇔ ma  ⇔ [[mes]] ⇔ [[ism]]  
 [[𓂓]] Karma काम  
 [[ma]]kros [με](ma)γάλος groß [[me]]gál[[os]] [[𒃲]] [[µ]]GAL  
-‎[mi](ma)zhelet מִזְחֶלֶת > sledge [[𓍃]]𓅓𓏏𓆱  
+[mi](ma)zhelet מִזְחֶלֶת > sledge [[𓍃]]𓅓𓏏𓆱  
 [[µ]]HAND > [[𓂜]] MANU [[main]]  
 [[µ]] **umu**kara = 𓐍 (black@Bantu)  
 Sanskrit संस्कृत sáṃskṛta- sáṃ:[[sym]] zusammen kṛta 𓂓 (sic) nominally संस्कृतम्, saṃskṛtam  
@@ -48,7 +48,7 @@ may-I = Frage partikel [𓅓](𓅓) «[ma](ma)?» 吗 ⇔ mama 妈 mā [𓅐](�
 -𒀀𒀀𒄑𒍣 •-a-a-iz-zi •mas (noun marker) [[𒈨𒌍]] MES  
 
 
-ma (being) => mätön -ma-ton dont-be! ≠ment  (kärsiä.‎mätön) un¬gedultig  
+ma (being) => mätön -ma-ton dont-be! ≠ment  (kärsiä.mätön) un¬gedultig  
 
 𓈙 𓈙 𓀁 | mix, mingle with, confuse (message, words) | sys… sym… µsch : mischen  
 
@@ -114,7 +114,7 @@ magbiyák make-bi2  [[s']]plit
 matulog to sleep (liegen)  
 mabuhay √vita  
 [[ma]]matáy to die, [[ma]]táy 𓏱 √mute < muert  
-maglakád make-leg הָלַךְ‎ [[ha]]lákh walk  
+maglakád make-leg הָלַךְ [[ha]]lákh walk  
 magbigáy make-give [[reverse]]  
 magtalì  make-tail / [[tie]] [[𓍿]]  
 malinis “clean” (make-line)  
@@ -160,8 +160,8 @@ magiting ⇔ guti:hero
 Even the word “mother”, one of the best preserved words of PIE / Eurasian can be derived via 'ma':  
 mother < ma.eidher 𐌰𐌹𐌸𐌴𐌹 aiþei ma.Eide alte eit äiti 𐌀𐌕𐌉 ati eiða  Finno-Karelian/Etruscan/Norse!  
 
-𓊿 غَرْب‎ ḡarb qərb غرب‎ ğarb ғарб ġarb  garp  
-𓅆 [[ma]][[ga]]rabe مغرب‎ maǧréb ምዕራብ məʿrab מערבֿ‎ m (mayrev)  
+𓊿 غَرْب ḡarb qərb غرب ğarb ғарб ġarb  garp  
+𓅆 [[ma]][[ga]]rabe مغرب maǧréb ምዕራብ məʿrab מערבֿ m (mayrev)  
 
 Affirmative ma⋍mit  
 [me](ma)[[gal]]o vs [pi](不)colo ?  

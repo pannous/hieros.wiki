@@ -18,7 +18,7 @@ The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups o
 
 𒍨 𒈨𒌍 ITI.MEŠ times	 vs [[𒈬]]𒈨𒌍 nomes 年 nián years  
 
-𒍨 ZIG شهر‎ šahar 🌣 🌕  
+𒍨 ZIG شهر šahar 🌣 🌕  
 
 𒍨 ZIG sick scrotum [[𓄡]] lower body  
 

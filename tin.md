@@ -2,7 +2,7 @@ Bronzen alloys developed slowly and gradually by first selecting harder [[copper
 
 Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [[𒋾]] since ancient times.  
 
-𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [𓊨](𓊨)[𓏣](𓏣)  < ♀[𓋹](𓋹) Θankh > Zink > אָנְכָא‎‎ ānḵā नाग 𒀭𒈾 anaku > nāgá [𓊖](𓊖) [[nagar]]  
+𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [𓊨](𓊨)[𓏣](𓏣)  < ♀[𓋹](𓋹) Θankh > Zink > אָנְכָא ānḵā नाग 𒀭𒈾 anaku > nāgá [𓊖](𓊖) [[nagar]]  
 
 𒁷 TIN [𓍿](𓍿) [CON](CON) cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [Scythian](Scythian)  
 
@@ -35,7 +35,7 @@ WHITE tin Blech בלעך chalco Kalc
 GREEN copper : kalay chlor chalco  
 GREEN copper : Span ⲑⲣⲁ  
 BLACK copper/smiths Semites from the Blue/Black sea (Shining-black ≠ 🔴!)  
-ⲑⲣⲁⲛ قَصْدِير‎ qaṣdīrn κασσίτερος kassíteros from the **Kaspian** (Cau**casus**) just like  
+ⲑⲣⲁⲛ قَصْدِير qaṣdīrn κασσίτερος kassíteros from the **Kaspian** (Cau**casus**) just like  
 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 (Kaspian) lapis lazuli  
 𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)  
 
@@ -59,6 +59,6 @@ versus
 
 ⲑⲣⲁⲛ त्रपु trapun  
 
-בְּדִיל‎ b’dil ⇔ Abteil (separate Spart Span ⲑⲣⲁ)  
+בְּדִיל b’dil ⇔ Abteil (separate Spart Span ⲑⲣⲁ)  
 
 🜩 [[jupiter]] vs salpeter  

@@ -4,9 +4,9 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃𓊪𓊗
 7 symbols [𓊃](𓊃) ϫⲓⲛⲃⲱⲗ ⲉϭⲟⲩ  
 7-day-week: 7-moon / semi-moon / half-moon  
 7 𐍃𐌰𐌼𐌰𐌸 gesammt samst(tag) SAMBET(Tag) semaine(week) vs 𓁶 𓏤 𓇳 𓎆 ten day week  
-8 'samānā@Akkad 8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة‎  ṯamāniya ṯ⋍f!  
+8 'samānā@Akkad 8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة  ṯamāniya ṯ⋍f!  
 
-𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star |  צַפְרָא‎ ṣap̄rā > صَبَاح‎ ṣabāḥ (𓂧 𓍯 𓅱 diva / star )  
+𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star |  צַפְרָא ṣap̄rā > صَبَاح ṣabāḥ (𓂧 𓍯 𓅱 diva / star )  
 
 𓇼 the five stars are the missing days in the calendar year of 360+5 days  
 360 = 6×60 = 3([[Season]]s)×120 = 30×12 (months with 3 weeks à 10 days) = 10 × 36 decan constallations  10  
@@ -29,12 +29,12 @@ szombat Hungarian
 samdi samedi  
 Samstag (Buß&Bet-Tag)  
 cumartesi (cumber-tagys)  
-شنبه‎ (fa) (šanbe) @ Persi  
+شنبه (fa) (šanbe) @ Persi  
 şenbe @ Turk  
 शनिवार  śanivār < sanbar  
 Saturday (sept-day seventh-day 7-day)  
 
-The 'M' in the root SAMBET was not added to semitic Sabat שַׁבָּת‎ shabát,  
+The 'M' in the root SAMBET was not added to semitic Sabat שַׁבָּת shabát,  
 Sabat is a contraction of Sambet! However it was a pretty early one: 𒋗𒁀𒀜 šu-ba-at jubilations  
 
 [𓊃](𓊃)Sym was reduced to Sys/Sy-  
@@ -52,7 +52,7 @@ semaine (7=14/2) [semi](semi) = 1/2
 saba𓇼 𓋴𓃀𓄿𓇼𓇳  星期 xīngqī  
 सप्ताह (hi) m (saptāh)  
 हफ़्ता (hi) m (haftā) Hälfte 1/2  
-هفته‎ (fa) (hafte) < hebdomás < ἑβδομάς septimā𓇼 7  
+هفته (fa) (hafte) < hebdomás < ἑβδομάς septimā𓇼 7  
 
 ἑβ : epi-zyklen < sept [separate](separate) > sect  
 
@@ -70,7 +70,7 @@ Week-Days are often counted with šämbe 𓊃𓊪𓊗 :
 MONDAY  
 дүшәмбе (düšämbe) 2nd @ Tatar  
 duşenbe @ turk  
-دوشنبه‎ došanbe @ Persia  
+دوشنبه došanbe @ Persia  
 duşem  
 সোমবার (bn) (sombar)  
 সোমবাৰ (xümbar)  
@@ -90,4 +90,4 @@ vs ቀዳም (ti) (ḳädam) :
 𓊃𓊪𓊗 simpel<temp πτωμα ptoma (time) symptom sambet 7 septime 10?  
 𓊃𓊪𓊗 ἑβδομάς sebdomás 7-times/dayns > επταήμερο eptaḯmero  
 
-𓈖 𓎟 𓃀 𓏏 𓍮 | basket | …𓃀𓏏𓍮 پتاړ‎ patãṛ  سبد‎ sabad ⇔ sambet ?  
+𓈖 𓎟 𓃀 𓏏 𓍮 | basket | …𓃀𓏏𓍮 پتاړ patãṛ  سبد sabad ⇔ sambet ?  

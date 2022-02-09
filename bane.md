@@ -1,6 +1,6 @@
 𓃀 𓇋 𓈖 𓅪 bane πονηρός ponērós : evil  
 𓃀 𓇋 𓈖 𓅪 bane bad,ruin bile übel evil mbal mal malauns  
-𓃀 𓇋 𓈖 𓏏 𓅪 bãd[foul](foul) بدکار‎ badkâr böse paha@fin  
+𓃀 𓇋 𓈖 𓏏 𓅪 bãd[foul](foul) بدکار badkâr böse paha@fin  
 𓐍 𓃀 𓈖 𓏏 𓏮 𓏴 𓅪 bandit@caravan?  
 𓐍 𓃀 𓆓 bad: displeasure, hate …  
 𓐍 𓃀 𓇋 𓇋 𓏏 𓀐 𓏥||carnage|kabyt: kaputt  
@@ -12,7 +12,7 @@
 𒅅𒊑𒅁𒀭𒉌 iq-ri-ib-an-ni acri[[bane]] = evil  
 
 
-𓐍 𓃀 𓆓 > չար čʿar [𓐍](𓐍)  شرير‎ šarīr  
+𓐍 𓃀 𓆓 > չար čʿar [𓐍](𓐍)  شرير šarīr  
 
 binge "Gelage"  
 bing 病 pain/sick ⇔ cold 冰 "bien=cool" ⇔ 炳 bling!  

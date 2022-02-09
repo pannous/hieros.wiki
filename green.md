@@ -18,16 +18,16 @@
 
 𓆰 𓏏 𓏮 | cultivator | herbi / verdue?  
 
-SAR [[𒊬]] < GAR garden [[green]]s : vegetables **zard** خَضْرَاء‎ ḵaḍrāʾ > हरा harā  
+SAR [[𒊬]] < GAR garden [[green]]s : vegetables **zard** خَضْرَاء ḵaḍrāʾ > हरा harā  
 
-Pashto: زرغون‎ zarǧun 𒊬 [sar](shar)gon [[garden]] > हरित् harit.on  
+Pashto: زرغون zarǧun 𒊬 [sar](shar)gon [[garden]] > हरित् harit.on  
 Hausa: kore chlor  𓎡 𓄿 𓅱  
-Hebrew: ירוק \ יָרֹק‎ yarók  [[reverse]]  緑色の (りょくしょくの, ryokushoku no)  
+Hebrew: ירוק \ יָרֹק yarók  [[reverse]]  緑色の (りょくしょくの, ryokushoku no)  
 Svan: ჲჷრჟი yərži  
 Turkmen: ýaşyl ⇔ azure selene  
 Slovene: zelen gleen  
 
-شين‎ (ps) šin schön [[jung]] ge.[[ren]] [[se]]ren > selen  
+شين (ps) šin schön [[jung]] ge.[[ren]] [[se]]ren > selen  
 
 Kurdish: kesk (ku) 𓎡...  
 Kyrgyz: жашыл (ky) (caşıl), көк (ky) (kök)  

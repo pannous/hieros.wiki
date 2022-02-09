@@ -6,7 +6,7 @@ Feminine suffix [[𓏏]]  -t ⋍ **-tha** ⋍ -σα -ss [[𐍉]]⋍[[𓍲]]   pr
 Verb suffixes [[𓏏]] -tu -[[do]] [[𓂻]] -ir  [[𓉐]]𓏏𓂻  partir (to part)  
 [[Prepositions]] [[𓈖]] in, an, on, ina [[𒀸]] [[𓐝]] [[𓅓]] im, mi⋍mit=with, [[𓂋]] r:à, re-, [[𓏏]] to, at …  
 [[Comparatives]] via suffix [[𓂋]] -r hard —> harder  𐌷𐌰𐍂𐌳𐌹𐌶𐌰 hard.osa [[𓂋]] -𐍉𐌶𐌰 größer  
-[[Adjectives]] via suffix **-y** ـِيّ‎ -iyy -[[𓇋𓇋]] -𓏮 fun => funny -ial -ly -ful -voll -[[faire]] [[𓅫]][[𓅪]][[𓅩]]  
+[[Adjectives]] via suffix **-y** ـِيّ -iyy -[[𓇋𓇋]] -𓏮 fun => funny -ial -ly -ful -voll -[[faire]] [[𓅫]][[𓅪]][[𓅩]]  
 [[Adjectives]] via suffix **-ty** [[𓏏]][[𓏮]] -𓏏[[𓍔]] -다 high => haugh*ty*  **-tive** rime => primi*tive*  
 [[Adjectives]] via suffix **-tig** -[[𓍘]]𓏤 түг tüg tek түү tig tique < Tiegel 𓍘  
 [[Adjectives]] via suffix **-t…** -[[𓏜]] -de -的  pregnant = 𓃀 𓂓 𓁑 [[𓏜]] **-tī** *-tia**  

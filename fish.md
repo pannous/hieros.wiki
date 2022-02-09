@@ -1,4 +1,4 @@
-[[𓆜]] [[𓆝]] [[butt]] ƥüeđh fish: Butt@ƥoeđ beluga wale balık пулă балык بَلِقْ‎ balïq  
+[[𓆜]] [[𓆝]] [[butt]] ƥüeđh fish: Butt@ƥoeđ beluga wale balık пулă балык بَلِقْ balïq  
 𓃀 𓅱 𓏏 𓆜 𓏥  Butt  ⇔ 𓎛 𓃀 𓅭 𓆛 𓏥  catch (of fish and fowl)  
 𓃀 𓆛 𓅱 Barsch?  
 𓃀 𓆛 𓅱 lox Lachs wegen legs (𓅱 dual)  
@@ -18,7 +18,7 @@
 𓂋 𓅓 𓆛 𓂻     fish    rhimba  ри́ба ríba @ river  (𓅓 ambi)  
 𓂋 𓅓 𓆛 𓂻     fish    Alamblak: yiram < pira(m) / reverse  
 
-𓋴 𓃀 𓈖 𓏌 | fish | salmon ⇔ ⴰⵙⵍⵎ aslem (𓃀 as leg/reg…) ⇔ سمك‎ samak  
+𓋴 𓃀 𓈖 𓏌 | fish | salmon ⇔ ⴰⵙⵍⵎ aslem (𓃀 as leg/reg…) ⇔ سمك samak  
 𓋴 𓃀 𓈖 𓏌 | fish | aslem  
 𓋴 𓃀 𓈖 𓏌 | fish | asřəm 1.remu ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻  
 
@@ -35,11 +35,11 @@
 [[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
 [[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  魚 鱼 nyie4 ငါး (my) (nga:) ыннээн (ynnėėn  
 [[𓆛]] Narmer  𓈖 𓂝 𓂋 𓆛 | cat-fish | Naur = Fish ™ ⇔ Nord(see) /  
-[[𓆛‎]] namak @Aguaruna [[𒉏]] NIM nemo narmer makrele  
-[[𒀏]] NINA [[𒈾]] NANŠE  [[𓆛]]‎ 𒀀𒈾𒈾 ܢܘܢܐ‎ nūnā (fish)  
-🐟🐠🐡 minu nuun [[𒄩]] nūnu 𓆛 NA 𒈾‎ 魚 na (Old Japanese)  
+[[𓆛]] namak @Aguaruna [[𒉏]] NIM nemo narmer makrele  
+[[𒀏]] NINA [[𒈾]] NANŠE  [[𓆛]] 𒀀𒈾𒈾 ܢܘܢܐ nūnā (fish)  
+🐟🐠🐡 minu nuun [[𒄩]] nūnu 𓆛 NA 𒈾 魚 na (Old Japanese)  
 
-[[𒈾]] namak سمك‎ samak মচ্ছ maccha mackerel Makrele Sanskrit মৎস্য (mátsya) *mátsyas Matjes  ꠝꠣꠍ (masó), Assamese মাছ (mas), Oriya ମାଛ (machô), Hindi मच्छ (macch), Punjabi ਮੱਛ (maccha), Sindhi مَڇُ‎ / मछु (machu), Marathi मासा (māsā). মৎস্য (motšo).  𐬨𐬀𐬯𐬫𐬀‎ (masya) ماہی‎ (máhí), ماہیگ‎ (máhíg) masik  
+[[𒈾]] namak سمك samak মচ্ছ maccha mackerel Makrele Sanskrit মৎস্য (mátsya) *mátsyas Matjes  ꠝꠣꠍ (masó), Assamese মাছ (mas), Oriya ମାଛ (machô), Hindi मच्छ (macch), Punjabi ਮੱਛ (maccha), Sindhi مَڇُ / मछु (machu), Marathi मासा (māsā). মৎস্য (motšo).  𐬨𐬀𐬯𐬫𐬀 (masya) ماہی (máhí), ماہیگ (máhíg) masik  
 
 
 
@@ -53,7 +53,7 @@
 
 
 
-תפיסה‎ tfisa catch (Fisch-)Fang [[𓅻]]  ⇔  
+תפיסה tfisa catch (Fisch-)Fang [[𓅻]]  ⇔  
 𓐍 𓆑 𓂝 𓂬 𓏤||fist  
 𓐍 𓆑 𓂝 𓂬 𓏤||[[fetch]]|grab  
 𓎡 𓆑 𓂝 𓂬||captures,booty| gifts?  
@@ -67,7 +67,7 @@ KISIM [[𒆨]] ⇔ salmon? ⇔ salamander?
 MEDICINE    դեղ dɛɣ doc ≠  
 Duck ⇔ ձուկ δuk דאג 𓅭 𓆛 𓏥 Dorsch  !  
 𓎛 𓃀 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
-Duck ⇔ [dʰǵʰu](https://en.m.wiktionary.org/wiki/ձուկ#Armenian) דָּג‎ dag 𓅭 𓆛 𓏥 Dorsch ⇔ Tauch  
+Duck ⇔ [dʰǵʰu](https://en.m.wiktionary.org/wiki/ձուկ#Armenian) דָּג dag 𓅭 𓆛 𓏥 Dorsch ⇔ Tauch  
 
 𓎛 𓃀 𓎲 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
 𓎛 𓎱 𓃀 𓅭 𓏥 𓆛 𓏥||catch (of fish and fowl)|harvest  
@@ -86,4 +86,4 @@ libyen= Le Byen (Fish) ⇔ Lebanon
 
 𓈖 𓈙 𓅓 𓅱 𓏏 𓏥 𓈒 | scales (of fish) | Nau𓆞𓆠squāma>śëme 𓈙𓅓𓅱 ⋍ Scmwt… cennyn  שופּ Schµppe +++  
 𓈖 𓈙 𓅓 𓇋 𓇋 𓏏 𓆛 𓏥 | scales (of fish) | unahi@Austronesian … 𓈙𓅓𓅱 suomu/śëme@Uralic +++  
-𓈖 𓈙 𓅓 𓇋 𓇋 𓏏 𓆛 𓏥 | scales (of fish) | 𒈾 ña 鱼 ngṳ̀ مِيزَان‎ mīzān  
+𓈖 𓈙 𓅓 𓇋 𓇋 𓏏 𓆛 𓏥 | scales (of fish) | 𒈾 ña 鱼 ngṳ̀ مِيزَان mīzān  

@@ -12,7 +12,7 @@ bdough ⇔ Brot ?
 
 Arabic dh has a dangling v sound!  
 
-ذَكِيّ‎ dhakia ⋍ dᵛakia ⋍ ᵈvakia  (wach,intelligent) =  
-زكي‎ zakī (auf Zack sein)  
+ذَكِيّ dhakia ⋍ dᵛakia ⋍ ᵈvakia  (wach,intelligent) =  
+زكي zakī (auf Zack sein)  
 
 compare Duo / Two ⇔ Zwei [[2]]  

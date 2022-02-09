@@ -10,7 +10,7 @@ peek ⇨
 𓋴 𓇋 𓊪 𓏏 | inspect | 'spect aspiciō +++  
 𓋴 𓇋 𓊪 𓏏 | inspect | sight sicht? ← seephoto salvatio 1. video 𓇋𓊪𓏏 2. se'lüthe ⇔ lager  
 𓋴 𓇋 𓊪 𓏏 | investigation | selvitys < salvatio++ vyšetřování [s]έρευνα [s]érevna śledztwo  
-𓋴 𓇋 𓊪 𓏏 𓅨 𓂋 𓍼 | inventory | زاپاس‎ zapas запа́с spare space +++ scorta  
+𓋴 𓇋 𓊪 𓏏 𓅨 𓂋 𓍼 | inventory | زاپاس zapas запа́с spare space +++ scorta  
 𓋴 𓄝 𓏏 𓀜 | inspect (work)|  
 𓋴 𓄝 𓏏 𓌕 𓂡 | shoot, throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) |  
 𓋴 𓄝 𓏏 𓏏 𓁐 | (divinity) Satis (goddess) |  

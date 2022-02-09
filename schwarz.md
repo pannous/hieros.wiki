@@ -2,7 +2,7 @@ A Wanderwort for 'black' (spot):
 
 [schwarz](schwarz)  
 
-𓋴 𓃀 𓂧 𓈒 𓏥 swarthy سَوْدَاء‎ sawdāʾ svartur შავი šavi[[de]] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd scot = dark!  
+𓋴 𓃀 𓂧 𓈒 𓏥 swarthy سَوْدَاء sawdāʾ svartur შავი šavi[[de]] שחורה \ שְׁחֹרָה sh'khorá سیاه siyâh сьӧд sʹöd scot = dark!  
 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|𓐍 kar=black(𓃀𓂧)  Kar-Schwarz(𓋴𓃀𓆓)  
 𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)|Kar-Schwartz  
 
@@ -12,7 +12,7 @@ A Wanderwort for 'black' (spot):
 
 𓆓 𓂝  Šj.ar ⋍ [𓐍](𓐍) kara  काला श्याम kala shieam = color khem PIE +++ /  
 
-שחורה \ שְׁחֹרָה‎ sh'khorá bridges the other Wanderwort for 'black':  
+שחורה \ שְׁחֹרָה sh'khorá bridges the other Wanderwort for 'black':  
 [𓐍](𓐍) 🌑 kara 柴chai char-coal-color-gray > 柴chai > 色 shai3/se4/ 黑hei > 阂 he  
 𓎡 𓎡 𓅱 𓇰   darkness  
 

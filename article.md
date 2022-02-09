@@ -35,7 +35,7 @@ Explicit articles in the egyptian language are a late invention and are represen
 [[ma]]ram marrà maran मेंढ़ा mẽṛhā (ram [[reverse]] )  
 
 [[𓍋]] article ha h[[ה]] < el < hel del al ar < der  
-𓍋𓃀𓀁 hope  ἐλπίζω elpízō     امیدوار بودن‎ omidvâr budan  
+𓍋𓃀𓀁 hope  ἐλπίζω elpízō     امیدوار بودن omidvâr budan  
 
 𓏏 𓅱 / 𓏏 𓄿 der / THE :  
 𓈖 𓄓 𓋴 𓄻 [[the]]onge = tongue :  

@@ -11,7 +11,7 @@
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷 pan/parᵗ ⇔ 𓏲 𓍢 𓍬 WN/WR  
 
-𓄵 pan/parᵗ 𓊪 𓄵 𓂋||turn, turn about|pyöriä@FIN𓂾𓂽< περιστρέφομαι peristréfomai period: +++ ⇔ ܦܢܐ‎ pna wender  
+𓄵 pan/parᵗ 𓊪 𓄵 𓂋||turn, turn about|pyöriä@FIN𓂾𓂽< περιστρέφομαι peristréfomai period: +++ ⇔ ܦܢܐ pna wender  
 𓄵 pan/parᵗ 𓊪 𓄵 𓂋||turn, turn about|putar@Malay𓂾𓂽 Hungarian:forog Indonesian: berbelok  
 
 [[𓎟]] 𒉺𒀭𒆪𒍑 pa-an-ku-uš pankal pan/all 𓎟𓎡𓎢  

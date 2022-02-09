@@ -18,8 +18,8 @@ bangs 𓃇 pony 𓈖𓃀𓂧𓏏[[𓁸]] ein(ge)bindet:tress
 
 𓇋 𓈖 𓏏 𓍢 | fetter | Band !!! +++ < πέδη pẽdē 𓃀  
 
-𓂝 𓎸 𓃀 | unite, present | obediní обедини́ +++ פֿאַרבינדן‎ far𓃀bindn !! <<  
-𓂝 𓎸 𓃀 | unite, present | أَلَّفَ‎ ʾallafa 𓃀 balön birleştir förena 𓂝𓎸=1 𓃀=1/faire  
+𓂝 𓎸 𓃀 | unite, present | obediní обедини́ +++ פֿאַרבינדן far𓃀bindn !! <<  
+𓂝 𓎸 𓃀 | unite, present | أَلَّفَ ʾallafa 𓃀 balön birleştir förena 𓂝𓎸=1 𓃀=1/faire  
 𓉽 𓃀 | join unite | 𓇋 𓂝 𓃀 𓎸 | ver[bunden](band)  
 
 𓈖 𓃀 𓂧 𓁸 | band (doors with metal) | an-beinde [[bind]]  

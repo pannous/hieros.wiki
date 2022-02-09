@@ -49,7 +49,7 @@ SI23	|	[[𒄢]] | sick, sec(cut)
 SIG2,SIK2,SIKI	|	[[𒋠]]  | Zeug 𓋳  
 SIG3	|	[[𒉺]]  |  [[π]] sic  
 SIG4    |   [[𒋞]] | Ziegel  
-SIG4	|	[[𒋞]] |  सड़क saṛak شَارِع‎ šāriʿ street **Strecke** ⇔ circ [[𓊖]] Zweig/Zugang  
+SIG4	|	[[𒋞]] |  सड़क saṛak شَارِع šāriʿ street **Strecke** ⇔ circ [[𓊖]] Zweig/Zugang  
 SIG7	|	[[𒅊]]  | zeig? ziehen  
 SIG7    |   [[𒅊]]  | sart:green  
 SIG10	|	[[𒋧]]  | 🧄 ⇔ Zwiebel?  
@@ -59,7 +59,7 @@ SIKIL	|	[[𒂖]] | selber
 SIL7	|	[[𒂣]] | Saal? EZEN 𒂡  
 SILA	|	[[𒋻]]  | calla (road)  
 SILA3	|	[[𒋡]]  | Kilo ⇔ shekel  
-SILA4	|	[[𒃢]] | sheeple  𒂷 GAot 𒉺 PA capricorn  كَبْش‎ kabš כֶּבֶשׂ‎ kéḇeś 𐤊𐤁𐤔‎ kbš “sheeps”  
+SILA4	|	[[𒃢]] | sheeple  𒂷 GAot 𒉺 PA capricorn  كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš “sheeps”  
 SILIG	|	[[𒍂]] | SA + Auge  
 SIN2	|	[[𒉆]] | syn ∑ ŠE[[𒊺]]  
 SIM    |   [[𒉆]]  |sym ∑ oMEN nome! νομός NAM  
@@ -69,7 +69,7 @@ SIMUG	|	[[𒌣]]  | Schmied…?
 SIPAD	|	[[𒉺𒇻]] | sheep  
 SIR2	|	[[𒁍]]  | syringe 𒋤 => [[𒈲]] serpent  
 SIRARA  |   [[𒀏]]  | AB×ḪA AĜARINX Aqua.Rhem (fish)  
-SIRARA	|	[[𒀏]]  | NANŠE 𒈾 魚 na (Old Japanese) 𓆛‎ ܢܘܢܐ‎ nūnā  
+SIRARA	|	[[𒀏]]  | NANŠE 𒈾 魚 na (Old Japanese) 𓆛 ܢܘܢܐ nūnā  
 SIRARA  |   [[𒀏]]  | Nineveh ננוה  𒌷𒉌𒉡𒀀 /Ninuwā/ = 𒀏  
 SIRARA2	|	[[𒌓𒈣𒀏𒋓]]  
 SIRARA6	|	[[𒌓𒈣𒀏𒆠𒋳]]  

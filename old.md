@@ -9,7 +9,7 @@ dumm & dunkel > senil senior
 𓏏 𓈖 𓇋 𓀘||grow old|  
 𓏏 𓈖 𓇋 𓀘||old age|senior / seni'l  
 𓏏 𓈖 𓇋 𓌙 𓀘 𓐎||grow old|  
-𓍿 𓈖 𓇋 𓀘||old man, elder|δyni / ⇔ cyniker, gonie yasni יָשָׁן‎  
+𓍿 𓈖 𓇋 𓀘||old man, elder|δyni / ⇔ cyniker, gonie yasni יָשָׁן  
 𓍿 𓈖 𓇋 𓀘||old man| DONy ⇔ efendi  
 
 𓀗𓏏 قديم qadim ger[[dom]]  
@@ -25,6 +25,6 @@ pure?
 𒊺𒁀𒀀 seventy? senil? ϧⲉⲗⲗⲱ стар starr [[old]] ⇔ 𓋴𓃀𓄿[[𓇼]] stars = old(ones)!  
 𒊺𒁀𒀀 ძველი ʒveli ⇔ sterile  
 
-יָשָׁן‎ yashán shining seniles  
+יָשָׁן yashán shining seniles  
 
 𓈖 𓐍 𓐍||be old, old age|necro… 낡다 nakda! niage™ ⇔ nacht nioxe 年迈 niánmài / niggard / nan:hard  

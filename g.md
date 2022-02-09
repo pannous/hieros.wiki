@@ -16,7 +16,7 @@ GEN 𒃶 gene
 GA 𒂵 carry, GO 𒂵𒁺 geht  
 
 gù=KA𒅗 口 𓂋  
-gu7𒅥 kau : eat אָכַל‎ ⇔ Kohldampf  
+gu7𒅥 kau : eat אָכַל ⇔ Kohldampf  
 gu6=NAG𒅘 ^^ drink ⇔ 𒂊𒆪𒍣 √aqua?  
 
 𒃮𒊏 Grave  
@@ -37,7 +37,7 @@ GABA	|	𒃮| Grab
 GAD,GADA	|	𒃰| coat √cut  
 GAG	|	𒆕| dig?  
 GAL	|	𒃲| megalo great  
-GAL2	|	𒅅| گلو‎ galo gueule 𓂋𓏤 door  
+GAL2	|	𒅅| گلو galo gueule 𓂋𓏤 door  
 GAL4	|	𒊩| girl  
 GAL5	|	𒋼| TEĜ  
 GALA	|	𒍑𒆪|  

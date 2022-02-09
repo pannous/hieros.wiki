@@ -12,7 +12,7 @@ Adjectives via suffix **-ich** -ig -lig -lich -[[like]] ly-
 
 These forms are perfectly preserved in [[Turk]]ish:  
 Adjectives -[[ty]] күшті küşti -tüü күчтүү [kräftig](Kraft) күштүг küştüg -tig -ig -y  
-Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏‎ küčlüg  كۈچلۈك‎ küchlük -ig -y  
+Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏 küčlüg  كۈچلۈك küchlük -ig -y  
 
 
 -★hearty -artig -hath -ate -[𓄣](𓄣) ♡𓄤  (chicken-heart𓄣=fearful)  affectionate  

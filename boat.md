@@ -19,12 +19,12 @@ Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[E
 ιστιοπλοϊκό sailboat  
 
 𓌻 𓂋 𓏏 𓊠 | a type of boat | [[𓈗]] maritim 𓌻rowed  
-𓌻 𓂋 𓏏 𓊠 | a type of boat | ⇔ מעבורת \ מַעְבֹּרֶת‎ ma'bóret  
-𓅓 𓂙 𓈖 𓏏 𓊠 | ferry boat | [[ma]]bonaut ⇔ מעבורת \ מַעְבֹּרֶת‎ ma'bóret  
+𓌻 𓂋 𓏏 𓊠 | a type of boat | ⇔ מעבורת \ מַעְבֹּרֶת ma'bóret  
+𓅓 𓂙 𓈖 𓏏 𓊠 | ferry boat | [[ma]]bonaut ⇔ מעבורת \ מַעְבֹּרֶת ma'bóret  
 𓅓 𓂙 𓈖 𓏏 𓊠 | ferry boat | ⇔  나룻배 narutbae (𓈖  نهرnahr nāru) !  
 
 πορθμεῖον porthmeîon > πέραμα pérama > ferry(ma)  
 
 ⇔ 𓄡 𓂂 𓏏  ϧⲏⲧ⳼  ?  
 
-𓅓 𓂙 𓈖 𓏏 𓊠 | ferry boat | [[ma]]bonaut ⇔ מעבורת \ מַעְבֹּרֶת‎ ma'bóret (𓈖 نهرnahr) bord > boat  
+𓅓 𓂙 𓈖 𓏏 𓊠 | ferry boat | [[ma]]bonaut ⇔ מעבורת \ מַעְבֹּרֶת ma'bóret (𓈖 نهرnahr) bord > boat  

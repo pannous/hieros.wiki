@@ -27,7 +27,7 @@ This specific root has a very large tree, techn… and dukan(shop) is a widespre
 
 𒆠𒍇 τυγχάνω tunkhánō τεύχω teúkhō, “produce” > *dʰewgʰ (missing n!)  
 τεῦχος teûkhos Zeugs (any cloth) [[Tuch]] textile ध्वज dhvajá  
-Erzeugnis tools (any vessel) Teile(ƒ) < dual τιτύσκομαι titúskomai utility! [[TAT]]  توانا‎ twana  
+Erzeugnis tools (any vessel) Teile(ƒ) < dual τιτύσκομαι titúskomai utility! [[TAT]]  توانا twana  
 τεύχος téfchos (any issue) tyg "stuff, gear."  
 τύχη túkhē good deed,  fate chance?  
 <?> dukkǭ (“power, strength; muscle”) dugь (“strength, power”)  
@@ -42,7 +42,7 @@ TECH ⇔ [[TUCH]] [[𒌆]] TÚG² textile ⇔ 𓏏𓍔𓄿𓇋𓇋𓏏𓆗 godde
 𓈘 ⋍ 𓌻 𓂋 𓏏 ⋍ road  
 
 𓌻 𓂋 𓏏 𓀀 𓏥 𓁐     gérdios γέρδιος “chorder” weavers @ [[guard]]  
-𓌻 𓂋 𓂋 𓏏 𓉕 𓉐  [[ge]]road : street  (⇔ EGIR [[𒈱]] 길 gil ڕێگە‎ rêge орук oruk طْريق‎ ṭrīq track )  
+𓌻 𓂋 𓂋 𓏏 𓉕 𓉐  [[ge]]road : street  (⇔ EGIR [[𒈱]] 길 gil ڕێگە rêge орук oruk طْريق ṭrīq track )  
 
 𓈘 𓈇 𓀀 𓏥 𓁐 | weavers | √rotor?  
 
@@ -51,7 +51,7 @@ V24 𓎗   fold    weave   cord on stick
 
 Takelage (rig) tack'ing tissue tistre texere thread tevnker zwirn?  
 
-Tekeln > Hekeln > Arabic حياك‎ ḥayyāk  
+Tekeln > Hekeln > Arabic حياك ḥayyāk  
 
 Astonishing wanderwort Thekeln,Tech,Tuch-Machen :  
 
@@ -88,5 +88,5 @@ Astonishing wanderwort Thekeln,Tech,Tuch-Machen :
     Turkish: dokumacı (tr)  
     Turkmen: dokmaçy  
     Ukrainian: ткач m (tkač), тка́ля f (tkálja)  
-    Uyghur: توقۇمىچى‎ (toqumichi)  
+    Uyghur: توقۇمىچى (toqumichi)  
     Uzbek: toʻquvchi (uz), toʻqimachi  

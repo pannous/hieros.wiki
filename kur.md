@@ -27,34 +27,34 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [[𓊖]] coordinates => [[cardinal]] 𓊖  
 [𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  𒁲 𒊑 zaqāru “to build high” 𒅆𒂍𒉪 ziggurat  
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Goth) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
-[𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير‎ [[𓅆]]  
+[𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير [[𓅆]]  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
 [𓈊](𓈊) cird [[𒆳]] 𐘿 ⛼ 山 三 [3](3) vs [4](4) 𓊖 𐘾 quart 四 sìr  *hrids  
-[𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí сан սար sɑɾ cerro ܛܘܪܐ‎ kĩrĩma…)  
-[𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר‎, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
-𓈉 curves ق و س‎ q-w-s [[𓆙]] kurbent 𓐍  
+[𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí сан սար sɑɾ cerro ܛܘܪܐ kĩrĩma…)  
+[𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
+𓈉 curves ق و س q-w-s [[𓆙]] kurbent 𓐍  
 [𓊎](𓊎) cairn of grain 𓇤  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 [[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz [[EARTH]] ⇔ [[half]]  𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ acre  Ἕρση Hérsē "dew"  
-[𓊖](𓊖) KAR = city כַּרְכָּא‎ karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
+[𓊖](𓊖) KAR = city כַּרְכָּא karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
 [𓐍](𓐍) Egyptian Letter *Kr/Cr/Chr/Scr gray/char-coal-black kara  
-[𓊖](𓊖) kaRoad 𓈎 𓄿 𓎛 𓊌 𓏥 mud-plaster ⇔ Granit?  راه‎ râh ରାସ୍ତା raster streets طِريج‎ ṭɪrij  
+[𓊖](𓊖) kaRoad 𓈎 𓄿 𓎛 𓊌 𓏥 mud-plaster ⇔ Granit?  راه râh ରାସ୍ତା raster streets طِريج ṭɪrij  
 [𓂓](𓂓) kArBeit < 𓊖 *KaraBeit urban beith™  
 [𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman գործ ɡɔɾż Gorki …  
-[𓐍](𓐍)[𓇳](𓇳) KurRad 𐀏𐃏𐀤𓊕〇 Kreis 𒄥 kurru كُرَة‎ kura@AR! кура کره‎ kore Gyros şar chariot > 𐃏 ROTA/[Ratha](Ratha)  
+[𓐍](𓐍)[𓇳](𓇳) KurRad 𐀏𐃏𐀤𓊕〇 Kreis 𒄥 kurru كُرَة kura@AR! кура کره kore Gyros şar chariot > 𐃏 ROTA/[Ratha](Ratha)  
 [𓐍](𓐍)[𓇳](𓇳) Circle Kugel 𒄥 GUR गोला golyó គោល kool ку́ля f kúlja 구 gu globus globula ⇔ ball  
 [[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 | testicles |  ყვერი q̇veri კვერცხი ḳvercxi კუერცხი ḳuercxi  *ḳwerc₁x- 𓎛 𓌳 𓄿 𓆇 ?  
 [[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 чуурга çuurga@Tuvan  carreg@Welsh  
 [[𓊖]] ⇔ 𓌨 𓂋 𓅱 𓀀 𓏥 men | Kurio, Kurd @ Kur …  
 [[𓊌]] Quartz քար kʿar, “stone”  खर khara “hard”  
 [𓌝](𓌝)	Karbot 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 chariot 𓅨𓂋𓂋𓇋𓇋𓏏𓌝 chwarriet > 𓎡 𓄿 𓃀 𓏲 karaban caravan :  
-[𓌝](𓌝)	Karre/cart/wagon wagort ⲁϭⲟⲗϯ ⲁϫⲟⲗϯ  كارو‎ karro ጋሪ gari qerre սայլ …  עֲגָלָה‎ 車 车 chē® ठेला गाड़ी gāṛī  
+[𓌝](𓌝)	Karre/cart/wagon wagort ⲁϭⲟⲗϯ ⲁϫⲟⲗϯ  كارو karro ጋሪ gari qerre սայլ …  עֲגָלָה 車 车 chē® ठेला गाड़ी gāṛī  
 수레 sure 카트 kateu 달구지 vs caravan>araba < carabat  𒈥𒁍𒁕  
 [𓊖](𓊖) car गाड़ी gāṛī कार kār < cart vs sledges 𓌞[𓍃](𓍃). Modern 𓌝 chariots arriving in the Third Intermediate  
-[𓐍](𓐍) gray grau char kara  > coal [colors](colors) kala كحال‎ хура chrome [𓆎](𓆎) chemie 𓆏 nigra qerner שְׁחֹרָה‎ sh'khorá  
-[𓈒](𓈒)[𓊌](𓊌) coral גּוֹרָל‎ goral “small pebble” Arabic جَرَل‎ (ǧaral) Geröll  
-[𓎡](𓎡) carafe غُرْفَة‎ ḡurfa غَرَفَ‎ ḡarafa شَرَاب‎ šarāb => sirup(soup), jar, your, cap>ap=आप 𓎸𓃝 𓎸𓅓𓏲  
+[𓐍](𓐍) gray grau char kara  > coal [colors](colors) kala كحال хура chrome [𓆎](𓆎) chemie 𓆏 nigra qerner שְׁחֹרָה sh'khorá  
+[𓈒](𓈒)[𓊌](𓊌) coral גּוֹרָל goral “small pebble” Arabic جَرَل (ǧaral) Geröll  
+[𓎡](𓎡) carafe غُرْفَة ḡurfa غَرَفَ ḡarafa شَرَاب šarāb => sirup(soup), jar, your, cap>ap=आप 𓎸𓃝 𓎸𓅓𓏲  
 [𓇾](𓇾) 𒆳 KUR Kuhle κλίμα 𓎟 Ⲧⲏⲣ ter³ terrain territory [3](3) 𐀳 𓇾 𓈉 ≠ 𓈊 山 三 shanze sān  
 [𓌨](𓌨)𓌨 Kerker = Karzer Kur™ ⋍ gaol   vs  
 [𓌨](𓌨) Kurgan | church ⋍ care, cure  եկեղեցի jɛkɛʁɛżʰi  
@@ -67,7 +67,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓉗](𓉗) घर ghar home 𓈎[𓂋](𓂋) καμμύ καμάρα Kammer chamber  
 [𓊋](𓊋) court curved corner ⇔ 𓀄 [cover](cover)  
 [𓉬](𓉬) court/Kadi  
-[𓆣](𓆣) occur < 𓂻 gir, קָרָה‎ kará @Hindu < 𓐍𓊪𓂋𓂋𓆣 scarab 𓆫 scorpion, 𓆣 𓐍𓊪𓂋𓂋 scarab'en > happen  
+[𓆣](𓆣) occur < 𓂻 gir, קָרָה kará @Hindu < 𓐍𓊪𓂋𓂋𓆣 scarab 𓆫 scorpion, 𓆣 𓐍𓊪𓂋𓂋 scarab'en > happen  
 [𓆣](𓆣) krabbeln, graben, carve, grave գերեզման  ɡɛɾɛzman > *h₂éryeti > arable  
 [[𓍅]] Gruft 𓐍𓏏𓂷 ⇔  
 [𓊔](𓊔) carne 𓉓 খানা ⋍ food caro (“flesh”) 𓈎𓋴𓌟 (bones) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓈒 𓇠 [[3]] 𓌽 gerste  
@@ -79,7 +79,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓊹](𓊹)𓌨𓂋𓈉 Grab negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  
 [𓊭](𓊭) 𓈎𓂋𓋴𓅱𓊭 grave गृह curse™ Sarg@kurgan@Kasach qabaru qbara qboro = bury 𓏂  𓐍𓊪𓏏𓏱 [death]?  
 [𓁀](𓁀) cradle 𓊃𓇥𓂋𓇋𓇋𓏏 𓁀 vs snore  
-[𓊿](𓊿) ערב = غَرْب‎  Grab@ḡarb Greif (west𓋀) Arb = Abend-Land ⇔ [𓅨](𓅨) garb=part 𓋴𓁷𓂋𓀜?  
+[𓊿](𓊿) ערב = غَرْب  Grab@ḡarb Greif (west𓋀) Arb = Abend-Land ⇔ [𓅨](𓅨) garb=part 𓋴𓁷𓂋𓀜?  
 [𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Rabe raven (gray-bird / great-bird) [𓅆](𓅆) griffon, gryphon  
 [𓊿](𓊿) ערב = غراب ghurab ᚺᚨᚱᚨᛒᚨᚾᚨᛉ Haraba... > Horvs > [Horus](Horus) , avis  
 [[𓅐]] Geier [[Gaia]] = [[Nature]] / [[Mutter]] Erde für Germanen  
@@ -93,9 +93,9 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓇥](𓇥) Korb / cure / kerker ⇔ carpet?  
 [𓂙](𓂙) crew ⇔ 𓐑 𓏥 oar  
 [[𓊤]] crew  ⇔ [[cry]] decree [[𓊤]]𓅱𓇋𓇋𓅱𓂡𓏥 guerre  
-[𓂚](𓂚) guerre/archer ܩܪܒܐ‎ qarbā® 𓊤𓏲𓇋𓇋𓏱 gwar 𓀍 kwarrior 𓎡𓆑𓂝𓁹 𓀐  
+[𓂚](𓂚) guerre/archer ܩܪܒܐ qarbā® 𓊤𓏲𓇋𓇋𓏱 gwar 𓀍 kwarrior 𓎡𓆑𓂝𓁹 𓀐  
 [𓀗](𓀗) 𓎡𓎛[𓎡𓎛](duplication) γέρω gero hiero greis (high age)  
-[𓅨](𓅨) ḡurāb غُرَاب‎ = Rabe = herb, very great [𓅨](𓅨)𓂋𓏏 √gVrt [𓊿](𓊿)  
+[𓅨](𓅨) ḡurāb غُرَاب = Rabe = herb, very great [𓅨](𓅨)𓂋𓏏 √gVrt [𓊿](𓊿)  
 [[𓅙]]𓃀𓏏𓊌 кирбес kirbes кирпич kirpič (chert bricks) ⇔ Kiebitz, 𒍏 Quartz  
 [𓁷](𓁷) Geber=man > gar, car, aber, ob, .. particles   𐀣 Qōph 𓁶 Kopf  
 [𓁷](𓁷) Geber G-B-R ⇔ C-P-R-t Super Duper > Cyber > Hyper > Über > [para](para),pro,vor,fore, 𓁷 [VIR](VIR)  [Super](Super) roots  
@@ -109,7 +109,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓄋](𓄋) Khorn > Hörner, Höhrner = Ohren  
 [𓃖](𓃖) kýr kráva > αγελάδα calf 𓃔 ძროხა ʒroxa > गाय gāy गो go गऊ gaū cow gudea GOD  
 [[𓃗]] घोड़ा ghoṛā Gaul khuras धेड़ा horse  
-[𓃖](𓃖) kýr ⇔ sığır sıyır [tuvar](taur) Stier stallion [[𓃗]][𓃾](𓃾)[𓄚](𓄚)[𓃽](𓃽) steer ☸𐃏𐤈𓌝 بقرة‎ bagara!  
+[𓃖](𓃖) kýr ⇔ sığır sıyır [tuvar](taur) Stier stallion [[𓃗]][𓃾](𓃾)[𓄚](𓄚)[𓃽](𓃽) steer ☸𐃏𐤈𓌝 بقرة bagara!  
 [𓋁](𓋁)𓃀 甲  karb carve Keil vs 𓋹  
 [𓆉](𓆉) 🐢  ⿔⻲⻳甲羅 (こうら, kōra) 🐚 殻 から kara 甲! < carapace чарапа́шка čarapáška κέλυφος < [care](care) [guard](guard)  
 [𓆩](𓆩) [cowry](cowry) kuori koor karp kilp skallop [shell](shell) [cover](cover) ⇨ 💳 Credit Card  
@@ -123,7 +123,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 
 🗻 KUR kor гӏоро  ɣoro > [cool](https://en.wiktionary.org/wiki/snow#Translations) gelato  freeze vereise იყინება iqˀin-ɛbɑ iceing  
 🗻 KAR аҵаара ɑ čʼɑɑrɑ ⇔ սառչել  sɑrçʰɛl sꜣrꜣq 𓐠 𓏤 𓂋 𓏤 𓏘 𓅱 𓇲 𓏤𓏤𓏤 [snow](https://en.wiktionary.org/wiki/snow#Translations)  
-🗻 tell 𓏏𓈋 => تلج‎ talg  
+🗻 tell 𓏏𓈋 => تلج talg  
 
 1000 connotations but all lead to above 4 roots connected with 𓊖  
 
@@ -154,7 +154,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 区画 kukaku city quarters  
 區 qū® Kur district country cir-3 vs qvrt-4 :  
 器 qì® gear Gerät *kʰrɯd 그릇 geureut QED  
-家 jiā -ier  vs Sau/[dom](dom) طوموز‎  
+家 jiā -ier  vs Sau/[dom](dom) طوموز  
 郊 jīao® suburb  
 崔 cuī® KUR > cairn  
 崎 qi2	qi® mountainous  
@@ -175,7 +175,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 由 yóu® Ur-Sache!  
 曲 qǔ®va curved kurwa🎜 … choir…  
 古 Gǔ geo ♁ gero ghier 𓄤 gvair  
-垢 gòu 𓐍 կեղ çirk ក្រខ្វក់ krɑk كىر‎ кир kir ky'á [dirt(li)/grease] < kara/gray… > kako kack caca قَذِر‎ qaḏir  
+垢 gòu 𓐍 կեղ çirk ក្រខ្វក់ krɑk كىر кир kir ky'á [dirt(li)/grease] < kara/gray… > kako kack caca قَذِر qaḏir  
 庫 kù kurhaus kammer  
 苦 kǔ kummer(lich)  
 枯 kū karg  
@@ -197,16 +197,16 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 구르다 GURADA roll  
 키가 kiga giga ⇔ 高い たかい, takai (tall)  ठूलो (ṭhūlo)  
 
-[𓀠](𓀠) great 𓈎𓄿𓏏𓀠 <  كبير‎ kibīr.de > বড় bôṛ big  
+[𓀠](𓀠) great 𓈎𓄿𓏏𓀠 <  كبير kibīr.de > বড় bôṛ big  
 
 Karat ⋍ 1/5 Gram  
 Koh-i-Noor "Berg des Lichts" @ crown / Krone  
 
-גבוה gavóah  ג־ב־הּ 𒃮𒀪𒀀𒉌 (/gabāni/) گه‌وره‌‎ (ku) (gewre), زل‎ (ku) (zil)  
+גבוה gavóah  ג־ב־הּ 𒃮𒀪𒀀𒉌 (/gabāni/) گه‌وره‌ (ku) (gewre), زل (ku) (zil)  
 korkea! kõrge gars > ಗುರು guru háur hár gross gırd gird кугу kugu khulu cao 高 ខ្ពស់ kpʊəh  
-зур (zur) зор (zor) шӯрр (šūrr) زل‎ (zil) ⇔ tall  
-grēot grit geos:earth! great گت‎ (gat) gede  كَبِير‎ kabīr  
-gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγάλος mega मह maha mare malaki  
+зур (zur) зор (zor) шӯрр (šūrr) زل (zil) ⇔ tall  
+grēot grit geos:earth! great گت (gat) gede  كَبِير kabīr  
+gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγάλος mega मह maha mare malaki  
  ⇨ large larga largus lard lardum laetus (fat) улуг (ulug) vs büyük = big biga=god  
 
 [[𒆳]] kraḍ ŧřaŧa = third [[3]] @ Berber ⇔ kraḍ 𓐍 rad 𓇳  
@@ -215,7 +215,7 @@ gross גרויס‎ gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγ
 [[𒉽]] KÚRᵒˢ cross ⇔ course [[𒆜]] KASKAL  
 [[𒊮]] cœur še ŠÀ [heart](heart) center  
 [[𒇻]] cáera caora (Irish: sheep) *kaɸerūxs capter keyrrey ikerri ჩხური čxuri შხური šxuri
-[[𒇻]] ಕುರಿ kuri கொறி koṟi గొఱ్ఱె goṛṛe خَرُوف‎ ḵarūf > Schaf כֶּבֶשׂ Turkic *sarïk ոչխար očʿxar һарыҡ сурӑх surăh كَبْش‎ kabš < capr
+[[𒇻]] ಕುರಿ kuri கொறி koṟi గొఱ్ఱె goṛṛe خَرُوف ḵarūf > Schaf כֶּבֶשׂ Turkic *sarïk ոչխար očʿxar һарыҡ сурӑх surăh كَبْش kabš < capr
 [[𒆠]] KI kurth 𒆠𒁴 (k)earth ⇔ kerker 𓊻 netherworld qvter:terra [𓇾](𓇾)  
 [[𒆠]] kUR/KIr  𒌵𒆠 Urkidu akkadû uruki iraq  
 [[𒆠]] (k)UR n+ur=𒈾 naur vs [𓏌](𓏌) [𓊖](𓊖)  
@@ -267,7 +267,7 @@ grotto cavern > Kuhlen > Höhlen गुहा gúhā laGer > layer,lair cave ᶜ
 
 kertte ‘sword’ < IIr., cf. Avesta kərəta ‘dagger’  
 gordebhós ‘ass, onager’ > Skt gardabhá, TB kercapo  
-kira> Quila (Persian: قلعه‎), (Urdu: قلعه‎, Hindi: क़िला) castle kars.tell  
+kira> Quila (Persian: قلعه), (Urdu: قلعه, Hindi: क़िला) castle kars.tell  
 
 𒁈 *circar? sack seat king << Zar xerxes caesar sessel … ?  
 
@@ -350,12 +350,12 @@ Kur Kopper Kuppel! P=R/P
 кѫпъ (kǫpŭ, “hill, cair, island”)  
 
 
-[𓊖](𓊖) KAR = town χωριό chorió قرية‎ qarya  গ্রাম gram κώμη kṓmē  ગામ gām  ƙauye [[Gau]]  
+[𓊖](𓊖) KAR = town χωριό chorió قرية qarya  গ্রাম gram κώμη kṓmē  ગામ gām  ƙauye [[Gau]]  
 [𓊖](𓊖) KAR = Kuhdorf Kuhle [[𓎟]][[𓈋]]  kylä küla գյուղ gyuł  촌락 chollak  
-[𓊖](𓊖) KVR = Kuhdorf qvarter כְּפָר‎ kfar गांव gā̃v Kaff  юрт yurt < го́род  
-[𓊖](𓊖) KAR = Kuhdorf  كَفْر‎ kafr قَرْيَة‎ qarya (village)  
+[𓊖](𓊖) KVR = Kuhdorf qvarter כְּפָר kfar गांव gā̃v Kaff  юрт yurt < го́род  
+[𓊖](𓊖) KAR = Kuhdorf  كَفْر kafr قَرْيَة qarya (village)  
 [𓊖](𓊖) KVR ⇔ Cephal Köpfe [[𓃗]][[𓃾]][[𓃿]][[𓄀]][[𓄄]][[𓄅]][[𓄃]][[𓄆]][[𓄂]]  
-[𓊖](𓊖) KVR = Kaff ⇔ chèvre (Schafdorf) כְּפָר‎ [[cover]] < 𐎋𐎔𐎗 kpr 𓃶𓃚[[𓃙]] [[ḫpr]]  
+[𓊖](𓊖) KVR = Kaff ⇔ chèvre (Schafdorf) כְּפָר [[cover]] < 𐎋𐎔𐎗 kpr 𓃶𓃚[[𓃙]] [[ḫpr]]  
 
 Karduniak = Babylonia  
 

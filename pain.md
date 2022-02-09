@@ -1,9 +1,9 @@
-[𓐎](𓐎)𓏥 [bane](bane) bệnh бин (bin) बीमार (hi) (bīmār) بیمار‎  (bimâr), бемар (bi͡əmar) 病 bìng vs bien 邴 beteg bad больно́й (ru) (bolʹnój), 病気 (ja) (びょうき, byōki)  
+[𓐎](𓐎)𓏥 [bane](bane) bệnh бин (bin) बीमार (hi) (bīmār) بیمار  (bimâr), бемар (bi͡əmar) 病 bìng vs bien 邴 beteg bad больно́й (ru) (bolʹnój), 病気 (ja) (びょうき, byōki)  
 
 𓏠 𓈖 𓅪  𓏥 pain plane бо́лен (bólen)  
-𓏠 𓈖 𓅪  𓏥 pain ⇔ sick = نەخۆش‎ nexoş ⲛⲁⲕϩⲓ pains  
+𓏠 𓈖 𓅪  𓏥 pain ⇔ sick = نەخۆش nexoş ⲛⲁⲕϩⲓ pains  
 
-𓏲 𓐍 𓂧 𓏲 𓐎 𓏥||pain| ağrı درد dard दर्द 𓂧𓏏𓐎 > dolor  𓏲 وَجَع‎ wajaʿ Wehe  
+𓏲 𓐍 𓂧 𓏲 𓐎 𓏥||pain| ağrı درد dard दर्द 𓂧𓏏𓐎 > dolor  𓏲 وَجَع wajaʿ Wehe  
 𓏏 𓇋 𓄿 𓄑||acute pain|thier ➙ Zieher (Schmerz!)  
 𓏏 𓇋 𓄿 𓄑 𓀁||shriek|siäc shriek++  
 
@@ -20,7 +20,7 @@
 𓍋 𓅓 𓂋 𓅪||(adj.) sick, ill, diseased, painful| √mur 𓏱  mortal > mal misere! +++  
 𓍋 𓅓 𓂋 𓅪||pain, ailment|*mer*-vål / Schmerz / wimmer… ? / mere /  
 𓍋 𓅓 𓂋 𓅪  𓄣 𓏤 𓈖||sorry for|mercyful +++  
-𓍋 𓅓 𓂋 𓅪  𓈖||painful to|√mourn Schmerz smertefull 𓏱 √MAL  مُؤْلِمٌ‎ muʾlimun  
+𓍋 𓅓 𓂋 𓅪  𓈖||painful to|√mourn Schmerz smertefull 𓏱 √MAL  مُؤْلِمٌ muʾlimun  
 𓍋 𓅓 𓂋 𓏏 𓅪  𓏥||pains←|√mourn Schmerz smertefull 𓏱 √MAL maulen maō:猫矛  
 𓍋 𓅓 𓂋 𓅁||painful| ache.mourn ++?  
 
@@ -33,6 +33,6 @@
 𓈎 𓊃 𓈖 𓌟||pain, troubling (by foes)|__ / ⇔ kratzen / kitzeln? Krätze ⲧⲕⲁⲥ , ⲕⲁⲥ 	 	m. pain  
 𓇋 𓆛 𓈖 𓂧||misery|pAINed?  
 
-vs مَرِيض‎ (ar) (marīḍ) malade  
+vs مَرِيض (ar) (marīḍ) malade  
 
 άρρωστος (el) (árrostos) vs aristho  

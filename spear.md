@@ -5,21 +5,21 @@ see sword : [[machete]] μάχαιρα mákhaira ma.ǧər
 
 [[𓇼]] sphere ⇔ 𓇮 Dorn [[dagger]]  
 
-𓋴 𓂧 𓄢 | tail | stert/Sterz/ǧəratj ⋍ 𐰴𐰆𐰑𐰺𐰆𐰸‎ qudruq ҡойроҡ qoyroq𐰑 рач rač̣̄  @rat ++++  
-𓋴 𓂧 𓄢 | tail | זָנָב‎ zanáv '𓂧 as han' < spanz > पूंछ pūñch, Schwanz!, spear 𓄢 !  
+𓋴 𓂧 𓄢 | tail | stert/Sterz/ǧəratj ⋍ 𐰴𐰆𐰑𐰺𐰆𐰸 qudruq ҡойроҡ qoyroq𐰑 рач rač̣̄  @rat ++++  
+𓋴 𓂧 𓄢 | tail | זָנָב zanáv '𓂧 as han' < spanz > पूंछ pūñch, Schwanz!, spear 𓄢 !  
 
 𓋴 𓄝 𓏏 𓀜 | shoot , throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) | 𐎕[[𐎄]] ṣbr/ṣd(sic)  
 𓋴 𓄝 𓏏 𓌕 𓂡 | shoot, throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) |  
 
-𓎛 𓈖 𓇋 𓇋 𓏏 | spear |  חֲנִית‎ khanít >  नेजा nejā найза nayza նիզակ nizak ἐγχείη enkheíē +++++  
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear |  חֲנִית khanít >  नेजा nejā найза nayza նիզակ nizak ἐγχείη enkheíē +++++  
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | cannon@Canaan => khanít ⇔ 𒀉𒁍𒁕 (𒁍silent determinant?) > 𒁍 GID2-DA > җид jid  
-𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | חֲנִית‎ khanít +++  𓈖𓇋𓆰𓎛  नेजा nejā найза nayza նիզակ nizak ἐγχείη enkheíē  
+𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | חֲנִית khanít +++  𓈖𓇋𓆰𓎛  नेजा nejā найза nayza նիզակ nizak ἐγχείη enkheíē  
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | κοντάριον kontárion > δόρυ dóruµ ⇔ drome thrown  
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | thương (Gothic orthography 𓈖𓈖⋍NG) ⇔ throwing  
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | λόγχη lónkhē llança > lance! (Gothic orthography 𓈖𓈖⋍NG)  
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | လှံ hlam (xeno orthography: 𓈖=L 𓈖𓈖=MN (lambda) ) < బల్లెం balleṃ भाला bhālā > හෙල්ල hella  
-𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | حَرْبَة‎ ḥarba.رُمْح‎ rumḥ ڕم‎ rim  
-𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | ژوبین‎ žōbīn ⇔ زرد‎ zird 𓇉𓏏𓄣 > 𓎛𓄿𓏏𓏮𓄣  
+𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | حَرْبَة ḥarba.رُمْح rumḥ ڕم rim  
+𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | ژوبین žōbīn ⇔ زرد zird 𓇉𓏏𓄣 > 𓎛𓄿𓏏𓏮𓄣  
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | 𓎛 𓆰 𓈖 𓇋 𓇋 сүңгі süñgi сөнге (sönge)  
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | javelin? ⇔ cannon umkhonto hrennen ⇔  
 
@@ -28,7 +28,7 @@ see sword : [[machete]] μάχαιρα mákhaira ma.ǧər
 𓊪 𓎛 𓄖 | reach, attain, finish, end by, attack, contest, spear, hit, surround, caught | ⋍ finish?  
 𓊪 𓎛 𓄖 𓂻 | reach, attain, finish, end by, attack, contest, spear, hit, surround, caught | forciern -  
 
-𓈖 𓄓 𓊃 𓅱 𓏏 𓆱 | javelin | ἔγχος énkhos < mkondo > ἀκόντιον akóntion  חֲנִית‎ khanít κοντάριον  
+𓈖 𓄓 𓊃 𓅱 𓏏 𓆱 | javelin | ἔγχος énkhos < mkondo > ἀκόντιον akóntion  חֲנִית khanít κοντάριον  
 𓈖 𓄓 𓋴 𓏮 𓅱 𓏏 𓆱 𓏤 | javelin | ⇔ spear  
 
 𓆓 𓂝 𓌙 𓂻 | spear (fish) | sφear / spear +++  

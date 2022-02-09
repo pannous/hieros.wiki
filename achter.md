@@ -9,7 +9,7 @@ arxasında behind
 უკან uḳan behind  
 ետեւ etew behind  
 
-aħter aĩter hinter הינטער‎ hoũde 后的  
+aħter aĩter hinter הינטער hoũde 后的  
 ãħte [ante](ante) yonder end 𓆱𓏏𓏤 (Ast=Baum-Ende)  
 
 vs  

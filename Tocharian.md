@@ -4,8 +4,8 @@ letse = lece/leqe = Locke
 tsopäṃ = chop(Im)  
 orotstse = orocce große  
 śerītsi cherche? hunt  
-ktsaitstse kcaicce эски иҫке iθke ئەسكى‎ ძველი veggia  
-ktsaitstse qaidce قَدِيم‎ qadīm  
+ktsaitstse kcaicce эски иҫке iθke ئەسكى ძველი veggia  
+ktsaitstse qaidce قَدِيم qadīm  
 witsako Wurzel  
 matsi   Matte OK  
 kātso   guts  OK  
@@ -26,7 +26,7 @@ There is a continuum of regional ethnonyms in EHG territory:
 [Zakh](Zakh) @kazakhstan [Kur](kur)[Sacre](𓋹)  
 [Scythians](https://en.wikipedia.org/wiki/Scythians) from '3000 BC', historic from 800 BC  
 Σκύθοι  
-ساکا‎  
+ساکا  
 शक Śaka [𓋹](𓋹)  
 Σάκαι  
 Sai 塞 Old [Chinese](china): *sˤək  

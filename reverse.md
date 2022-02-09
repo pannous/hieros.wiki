@@ -17,17 +17,17 @@ While permutations themselves can simply be genetic mutations of words, somethin
 GUD 𒄞 DUG 𒂁 
 
 𓄙 [[Re]] reverse ferse  
-𓄙 re רֶגֶל‎ régel [[leg]]@[[rind]] [[reverse]]  
+𓄙 re רֶגֶל régel [[leg]]@[[rind]] [[reverse]]  
 
 
-𓇋 𓃀 𓀤 | dance | ib hip hop hüpf < چاپ‎ cáp  
+𓇋 𓃀 𓀤 | dance | ib hip hop hüpf < چاپ cáp  
 𓇋 𓃀 𓀤 | dance | [[hyper]] > պար par  
 𓇋 𓃀 𓀤 | dance | би bï бийе biye бије biǰe@Altai бейеү beyew бити “beat” / to be  
 𓇋 𓃀 𓀤 | dance | bóie <  baile < ballō βαλλίζω (ballízō, “throw”) bailarico, baileco, balada, festa, Ball ⇔ διαbαin  
 
 [[ma]]  acted as a [[reverse]] reading direction [[mark]]er :  
 𒋢 [[kuš]] կաշ kaši cushion [[reverse]]:  
-𒋢 mašku[n] 𓄟𓂓𓄛 skin մաշկ mašk مَسْك‎ mask 𐎶𐏁𐎣𐎠 mussuck [[µ]].Sack [[𓎅]]  
+𒋢 mašku[n] 𓄟𓂓𓄛 skin մաշկ mašk مَسْك mask 𐎶𐏁𐎣𐎠 mussuck [[µ]].Sack [[𓎅]]  
 Note how both forms are in use in Armenian  
 
 Slightly different reversion:  
@@ -48,13 +48,13 @@ MAŠ2	𒈧 Dam+mas maš𒈦 Dammwild [[deer]]
 
 One example c-n-b | b-n-g in  
 
-𓆰 cannabis κάνναβος 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir  
-भाङ्ग (bhāṅga) بنگ‎ (bang), the "[reversed](reversed)" forms of it (due to a taboo)  
+𓆰 cannabis κάνναβος 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ qnpʾ قِنَّب qinnab կանեփ kanepʿ kenevir  
+भाङ्ग (bhāṅga) بنگ (bang), the "[reversed](reversed)" forms of it (due to a taboo)  
 
 https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek  
 
 𓂧 𓄿 𓃀 𓆳 Traube	t-r-b | ph-r-t Fruit 𓉐 𓂋 𓏏 𓍁 𓈓  (drop|pear)  
-𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]] 𓇋 𓂋 𓊪 𓏉 | פרי‎ p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
+𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]] 𓇋 𓂋 𓊪 𓏉 | פרי p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
 𓋴 𓏌 𓎸 Sirup | Tropfen (Wein) ferment 𓇋 𓂋 𓊪 𓏉  
 𓂧 𓂋 𓆑 𓏯 𓏜 | writing | script / writ 𓆑𓂋𓂧  [[reverse]]  
 𓂧 𓈙 𓂋 𓅟 𓁷 𓏤 | furious | яростен járostь ⇔ rasend [[reverse]] +++  
@@ -68,7 +68,7 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 
 𓊃 𓊪 𓊗 √separate [[s']][[part]] > portion porzione porção [[reverse]]  
 
-كيس‎ kīs 𓎡 Taschen | šanṭa شَنْطَة‎  çantë  
+كيس kīs 𓎡 Taschen | šanṭa شَنْطَة  çantë  
 
 [[track]] *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro [[road]] [[reverse]]d  
 

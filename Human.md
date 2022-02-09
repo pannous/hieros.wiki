@@ -7,7 +7,7 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 𓊃 𓀀 | Man | Sir 𓀙 𓄊  
 
 
-[[ha]]man ⇔ 𓁷 Mensch ⇔ منشان‎ menšēn “because” ⇔ [[ment]]  
+[[ha]]man ⇔ 𓁷 Mensch ⇔ منشان menšēn “because” ⇔ [[ment]]  
 
 𓂋 𓍿 𓀀 reverse:  
 
@@ -34,7 +34,7 @@ Recke = Warrior
 Rekka@Edda (hero)  
 ru-h, RUH.MEŠ @ [[Elam]] ⇔ 𒇽𒀸 LÚ-as  
 Rassana@Etruskan ⇔ Ross 🐎  
-rag raġel رجل‎ rájul rmṯ @ Semitic!!   "walker"  𒊑𒅅𒇻 riglum 𓂻 𓂾  
+rag raġel رجل rájul rmṯ @ Semitic!!   "walker"  𒊑𒅅𒇻 riglum 𓂻 𓂾  
 Rex  
 
 𒇽   LÚ Leute  "people" < 𓂋𓍿𓏏𓀀𓏥  
@@ -42,7 +42,7 @@ Rex
 𒇽   LÚ λαός laós  
 𒇽   LÚ लोग log™  
 
-𓂋𓍿𓏏[[𓀀]]𓏥 𐩹𐩫𐩧‎ 𐎏𐎋𐎗 ḏkr [mirrored](mirrored) !  
+𓂋𓍿𓏏[[𓀀]]𓏥 𐩹𐩫𐩧 𐎏𐎋𐎗 ḏkr [mirrored](mirrored) !  
 
 ĝa 𒂷 [𓎡](𓎡)𓍢/𓎡𓅱 ego icke : me mine ⇔ man,men [𓀀](𓀀) 𒂷 ⇔ gamma?  
 ĝa 𒂷 ⇔ lu[gal](gal)  

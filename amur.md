@@ -1,25 +1,25 @@
-Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר‎ má'ger möger ⇔ [[measure]] ?  
+Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר má'ger möger ⇔ [[measure]] ?  
 
 [[𓌹]][[𓌸]][[𓌻]][[𓍁]]  
 
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]] > [[care]]  
-[𓌸](𓌸) Hammer [𓍁](𓍁) Hoe#mer merit, مِحْرَاث‎ miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
-𓌸 Hebel  أَحَبَّ‎ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love  
+[𓌸](𓌸) Hammer [𓍁](𓍁) Hoe#mer merit, مِحْرَاث miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
+𓌸 Hebel  أَحَبَّ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love  
 𓌸 Hacke 𓌸𓂋 [[ha]][q̇war](https://en.wiktionary.org/wiki/%E1%83%A1%E1%83%98%E1%83%A7%E1%83%A3%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98) < ፍቅር fəḳr affection  
-𓌸 Hacke ma.hacken [mögen](moye) 𓌸 מעדר‎ má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. ♡  
+𓌸 Hacke ma.hacken [mögen](moye) 𓌸 מעדר má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. ♡  
 𓌸 plough 𓌸𓂋 polygamous (gram [[𓂋]])  
 
 Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://camo.githubusercontent.com/316fe59307f5c2ff98338e8d2170276bc02385583f86001b9371b2cf761edc68/687474703a2f2f7777772e656779707470726976617465746f757267756964652e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30352f416e6369656e742d456779707469616e2d6172742d7468652d4c696279616e2d70616c65747465322e706e67)  
 
 1. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 ה phil plow plough плуг plug phallus < פרי > fruit [𓂸](𓂸)[𓂺](𓂺)[𓂹](𓂹) vs  
-2. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 Hebel hobel أَحَبَّ‎ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love < Turkic *seb > l'ib [[𓄣]]  
-3. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 ['mir](amur) مِحْرَاث‎ miḥrāṯ = plow  
+2. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 Hebel hobel أَحَبَّ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love < Turkic *seb > l'ib [[𓄣]]  
+3. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 ['mir](amur) مِحْرَاث miḥrāṯ = plow  
 dj  
-𓌸 מעדר‎ má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. amigo <  amicare ♡  
-𓌸 מעדר‎ má'der => Stier 𓌻  
-𓌸 מעדר‎ má'der ⇔ mutual motherly amur ♡ ?  
-𓌸 מעדר‎ má'der (hoe) ⇔ murder 𓌻 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 | crocodiles | Mörder 𓏱  
-𓌸 (thAU')MER 𓆊 màrà < মগৰ mogor 𓆊 تِمْسَاح‎ timsāḥ  
+𓌸 מעדר má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. amigo <  amicare ♡  
+𓌸 מעדר má'der => Stier 𓌻  
+𓌸 מעדר má'der ⇔ mutual motherly amur ♡ ?  
+𓌸 מעדר má'der (hoe) ⇔ murder 𓌻 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 | crocodiles | Mörder 𓏱  
+𓌸 (thAU')MER 𓆊 màrà < মগৰ mogor 𓆊 تِمْسَاح timsāḥ  
 𓌸 (thAU')MER 𓌸 𓌹 𓌺 𓌻[𓌼](𓌼) M/B  
 𓌸 (S)mer @[PIE](PIE) QED ++  
 𓌸 marry merry Marie 𓁒  მხიარული mxiɑruli [Santa](Santa) Maria ♀ vs ☿ Merkur?  
@@ -32,7 +32,7 @@ dj
 𓌸 mord 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 Mörder [[𓏱]]  
 𓌸𓂋𓇫 myrrh wood 𓌸 𓇋 𓇋 𓆱 木 mù  
 𓌸𓂋 mari [[𒄩]] [[𒈨]][[𒊑]][[𒄿]] [[𒊭]] her mari.ša (her married husband)  
-𓌸𓂋𓏏 marita مرات‎ mrat (married wife) Magt 𐎀𐎘𐎚 < Magrit  
+𓌸𓂋𓏏 marita مرات mrat (married wife) Magt 𐎀𐎘𐎚 < Magrit  
 𓌸[[𓂋]]𓏏 Magt > mugghieri mugere moulier  
 𓌸[[𓂋]]𓏏 ሚስት mist mistress, γαμετή gametḗ Gemahlin, δάμαρ dámar Dame ⇔ Marianik™  𓅓 𓂝 𓎛 𓆰 𓈖 𓎡 𓀀 companion मित्र mitra 𐎷𐎰𐎼  
 𓌻 mAUR [𓏠](𓏠) mun [𓃓](𓃓) vs  
@@ -59,12 +59,12 @@ Home<Kammer<chamber Hammer<Kummer<champsai :
 [[𒈥]][[𒊒]] marru hoe.mer 𓌸𓌻 ('Spaten')  
 [[𒍏]][[𒈥]] marru hoe.mer 𓌸𓌻 ⇔ metal erz  
 
-𓌹[𓌸](𓌸)[𓌻](𓌻) 'mir 𓍁 مِحْرَاث‎ miḥrāṯ = plow vs  
+𓌹[𓌸](𓌸)[𓌻](𓌻) 'mir 𓍁 مِحْرَاث miḥrāṯ = plow vs  
 𓌹[𓌸](𓌸)[𓌻](𓌻) phil 𓍁 plow plough плуг plug phallus [𓂸](𓂸)[𓂺](𓂺)[𓂹](𓂹)  
 
 vs 𓍁 [CUT](CUT) kotan кутан  գութան (hy) (gutʿan) გუთანი (gutani) гота (gota) céachta  
 vs 𓍁 'mêre : Mother [earth](earth) arado arathar ἄροτρον árotron  āre ...  
-vs 𓍁 eke, Egge אַקער‎ m (aker) Acker ?  
+vs 𓍁 eke, Egge אַקער m (aker) Acker ?  
 
 美 měi	 	 	die An[mut](mut)  
 

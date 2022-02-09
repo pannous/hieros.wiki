@@ -17,7 +17,7 @@
 𒀭𒂗𒍪 EN.ZU Sîn [[reverse]] ⇔ Turk *āń(k)  
 𒀭𒂗[[𒍪]] SU.EN Sîn စန်း can चन्द्र candra  𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god)  
 𒀭𒂗𒍪 SU.EN Sîn စန်း can 月光 ngie̍t-kông (night shine)  
-𒀭𒂗𒍪 SU.EN Sîn hënë סַהֲרָא‎ sahărā ⲟⲟϩ sahrā  
+𒀭𒂗𒍪 SU.EN Sîn hënë סַהֲרָא sahărā ⲟⲟϩ sahrā  
 
 🌣 Sun Shine 🌕 𒀭 𒌋𒌋𒌋 Sin 三 san জোন zün լուսին lusin चन्द्र candra ⇔ somnus (sleep)  
 [[𒌋𒌋]] man moon  

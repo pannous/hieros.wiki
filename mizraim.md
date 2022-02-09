@@ -8,7 +8,7 @@ misery mystery
 𓏇 𓇋 𓇋 𓏏 𓄛 Mietze Katze ￩ MiceCatch Mouser @ [[Mizraim]]  
 𓏇 𓇋 𓊃 𓏏 𓏯 𓆗 | crown of Upper Egypt | Miztl?  
 [[𓆎]]𓅓𓏏𓊖  Khmet kur matzor 𒆳[[𒈬]][[𒀫]] [[kur]] Mu.ṣur Mizraim  
-[[𒈪]]𒄑𒊑𒄿 Miṣriʾi misraim:  מִצְרַיִם‎ mīṣrayīm 𐎎𐎕𐎗𐎎 mṣrm Egypt  
+[[𒈪]]𒄑𒊑𒄿 Miṣriʾi misraim:  מִצְרַיִם mīṣrayīm 𐎎𐎕𐎗𐎎 mṣrm Egypt  
 
 
 𒈗 𒌋𒌋𒈨𒌍 𒆳𒈬𒀫 𒆳𒉺𒌅𒊑𒋛 𒆳𒆪𒋛  

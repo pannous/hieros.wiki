@@ -11,9 +11,9 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 
 𒆬 KU.BAR Kupfer 𒆬 ⇔ •[cure](kur) 4+4 curve corner [[𓊋]] ...  
 [[𒆬]]𒌓 KÙ.BABBAR Silber ብሩር bərur  
-𒆬[[𒌓]] KU₃.UTU •kvtu فِضَّة‎ fiḍḍa silver  
+𒆬[[𒌓]] KU₃.UTU •kvtu فِضَّة fiḍḍa silver  
 𒆬[[𒄀]] KU₃.GI 𓐍𓋴 Chryso gold gild GI 𒄀 vs ἄργυρος árgyros vs  
-𒆬𒌓 KU₃.UD  چاندی‎ cá̃dí (Baluchi) cándí نگرہ‎ արծաթ arcatʿ argat < argent ⇔ [güne](shine) 銀 ぎん gin / shirogane  
+𒆬𒌓 KU₃.UD  چاندی cá̃dí (Baluchi) cándí نگرہ արծաթ arcatʿ argat < argent ⇔ [güne](shine) 銀 ぎん gin / shirogane  
 [[𒆬]] Kyros Chryseo χρύσεος ⇔ γυρος Gyros 𓐍𓋴𓋞  
 𓐍𓋴𓋞  χρύσεος gold  
 𓐍𓋴𓃀𓂧𓈒𓏥 Kaspian KurSpat (lapiz lazuli)  

@@ -2,7 +2,7 @@ Band Bund
 
 strong PIE [[Eurasian]] root for group affinity  
 
-[[𓊹]] Bander > banner بنديرة‎ bandēra  
+[[𓊹]] Bander > banner بنديرة bandēra  
 [[𓇩]]   bundles ⇔ fascies  
 
 𓇋 𓂝 𓃀 𓉽 | be united | verbunden  

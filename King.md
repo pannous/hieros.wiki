@@ -19,10 +19,10 @@ Early names for this title are:
 See [[Kish]]  
 
 Basil ⇔ Battle  
-basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳‎ battos बादशाह bādśāh पादशाह pādśāh Potenza  
+basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशाह bādśāh पादशाह pādśāh Potenza  
 ንጉሥ nəguś wanax ⇔ ἄναξ ánax रण raṇa --  
-Rex,રાજા rājā ⇔ مَعْرَكَة‎ maʿraka Ränke रण raṇa (battle)  
-Malik < Mark (Graf) ⇔ Muert 𓏱  مَعْرَكَة‎ maʿraka μά[[χ]]η mákhē •makre մարտ mart (war/battle)  
-Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב‎ krav Krieg @ Kring > king  
+Rex,રાજા rājā ⇔ مَعْرَكَة maʿraka Ränke रण raṇa (battle)  
+Malik < Mark (Graf) ⇔ Muert 𓏱  مَعْرَكَة maʿraka μά[[χ]]η mákhē •makre մարտ mart (war/battle)  
+Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king  
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⋍ guerre?  
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⇔ Caesar Xerxes  

@@ -13,7 +13,7 @@ Latvian: būt
 Slovene: biti  
 Croatian: постојати, postojati  
 Sanskrit: भवति bhávati  
-Persian: بودن‎ budan [[tun]]   بیهن‎ (biyen), دأیهن‎ (dayen)  
+Persian: بودن budan [[tun]]   بیهن (biyen), دأیهن (dayen)  
 Breton: bezañ  ⇔ съм sǎm [[SEIN]]  
 Gothic: 𐍅𐌹𐍃𐌰𐌽 wisan Wesen Dasein  
 Egyptian: [[𓃹]]𓃺 HaBen/HaSen being > wnn  
@@ -29,7 +29,7 @@ Ukrainian: бу́ти (uk) (búty)
 
 𒁉 BI = [[BE]] ⋍ [[𒁁]]𒁁 BÀD in Akkadian font  
 
-[[abode]] [[baut]] بَيْت‎ bayt বাড়ি baṛi banesë ⇔ 𐌱𐌰𐌿𐌰𐌹𐌽𐍃 √*bhō̆u “to [[be]]”  
+[[abode]] [[baut]] بَيْت bayt বাড়ি baṛi banesë ⇔ 𐌱𐌰𐌿𐌰𐌹𐌽𐍃 √*bhō̆u “to [[be]]”  
 
 
 быць (be) (bycʹ)  

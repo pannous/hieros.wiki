@@ -10,15 +10,15 @@ Amun [𓀮](𓀮)
 adam ⇔ red crown  
 
 𓇋 𓏠 𓈖 𓅆 | Amun | ⇔ [[amen]] (right!) Oh Jemine / Herr Jemine  
-𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬‎ ymn የማን yäman يَمِين‎ yamīn يمين‎ yimīn  Proto-Afroasiatic *yamin-  
-𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא‎ yammīnā ܝܡܝܢܐ‎ yammīnā  יָמִין‎ yāmîn  
-𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם‎ yam 𐎊𐎎 ym ܝܡܐ‎ yammāʾ  
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
+𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ  
 𓊿 West 𓋀𓏏𓏏𓈉 ⇔ mount?  
 
 
  mayor founding figure(s) of egyptian mythology and subsequently the old testament  
 
 ⇔ [[narmer]] [[mer]]neith [Amorites](https://en.wikipedia.org/wiki/Amorites)  
-[[𒈥]][[𒌅]] MAR.TU; Akkadian Amurrūm or Tidnum; Egyptian Amar; Hebrew: אמורי‎ ʼĔmōrī; Ancient Greek: Ἀμορραῖοι  
-Mars, Martin, Matthew Ματθαῖος Matthaîos Hebrew מַתִּתְיָהוּ‎ mattiṯyāhū, literally “gift of the Lord”  
+[[𒈥]][[𒌅]] MAR.TU; Akkadian Amurrūm or Tidnum; Egyptian Amar; Hebrew: אמורי ʼĔmōrī; Ancient Greek: Ἀμορραῖοι  
+Mars, Martin, Matthew Ματθαῖος Matthaîos Hebrew מַתִּתְיָהוּ mattiṯyāhū, literally “gift of the Lord”  
 𓄫 𓏏 𓅱 𓈀 matvt Mitgift  

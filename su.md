@@ -69,7 +69,7 @@ SUŠ2	|	[[𒉌]] | sous¬sans [[no]] [[𒉡]] [[𓂜]]
 ŠUK	|	[[𒉻]] | Sukulente [[Ashur]]  
 ŠUL	|	[[𒂄]]  
 ŠUM	|	[[𒋳]]  
-ŠUM2	|	[[𒋧]] | שׁוּם‎ shum: garlic™  
+ŠUM2	|	[[𒋧]] | שׁוּם shum: garlic™  
 ŠUŠ2	|	[[𒋙]] | [[𓋴]] su,his  
 ŠUŠUR2	|	[[𒀽]] | káš : beer [[𒁉]]  
 ŠUTUM	|	[[𒄀𒈾𒀊𒌋𒄞]]  

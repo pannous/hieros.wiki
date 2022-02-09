@@ -12,7 +12,7 @@
 𓌈 | white, bright | bei.de white  
 𓌈 𓄒 𓄒 | jaw | Beißer ^^  
 
-𓅱 𓎼 𓄿 𓇋 𓆭 | jaw | wag < فَكّ‎ fakk < ပါးချိတ်ရိုး pa:hkyitrui: ⇔  panga  
+𓅱 𓎼 𓄿 𓇋 𓆭 | jaw | wag < فَكّ fakk < ပါးချိတ်ရိုး pa:hkyitrui: ⇔  panga  
 𓅱 𓎼 𓄿 𓇋 𓆭 | jaw | wag ⇔ jaw reverse  
 𓅱 𓎼 𓄿 𓇋 𓆭 | jaw | wag ⇔ uwang ⇔ คาง kaang  
 𓅱 𓎼 𓄿 𓇋 𓆭 | jaw | σιαγών siagṓn s'vagon causative?  

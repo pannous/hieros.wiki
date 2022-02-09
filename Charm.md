@@ -30,11 +30,11 @@ charm = Semitic for warm
 charm 𓐍𓅓𓊮 घर्म gharma warm  
 charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma  
 
-𓆷 𓄿 𓅓 𓊮 | be hot, burn | chemo charm חַם‎ kham गर्म [garm](warm) < thermo  θερμός  
+𓆷 𓄿 𓅓 𓊮 | be hot, burn | chemo charm חַם kham गर्म [garm](warm) < thermo  θερμός  
 𓉔 𓅓 𓊮 | be burning | Kamin chimney chemo™ charm crema…  
 𓉔 𓅱 𓏏 𓊮 | be burnt | cremated chemith ⇔ smith +++  
 𓉔 𓅱 𓏏 𓊮 | be burnt | burnt with 𓉔 as beith vs port 𓅱 as wren  
-𓉔 𓅱 𓏏 𓊮 | be burnt |  حَرْق‎ ḥarq 𓉔 𓄿 +++ ⇔ 𓌳 𓄿 𓐍 𓊮 / 𓍑 𓄿 𓆑 𓊮  ?  
+𓉔 𓅱 𓏏 𓊮 | be burnt |  حَرْق ḥarq 𓉔 𓄿 +++ ⇔ 𓌳 𓄿 𓐍 𓊮 / 𓍑 𓄿 𓆑 𓊮  ?  
 
 𓍯 𓄿 𓅓 𓊮 | bake ? | √charm@AR  
 
@@ -76,5 +76,5 @@ cherno
 
 
 𒈦𒈦 mašmaššu (magician) ⇔ [[math]] [[magic]] [[charm]]  
-𒈦𒈦 āšipu MAŠ.MAŠ  Hebrew אַשָּׁף‎ ʾaššāp̄ ܐܫܦܐ  
+𒈦𒈦 āšipu MAŠ.MAŠ  Hebrew אַשָּׁף ʾaššāp̄ ܐܫܦܐ  
 [[𒈦]] Asu : Arzt  

@@ -2,7 +2,7 @@
 
 𓂧 𓂋 𓀜 | destroy | ⋍ ⇔ [[Troy]]  
 𓂧 𓂋 𓀜 | drive away | drive ++ ⇔ 𐎄𐎍𐎍 dll (oppress)  
-𓄿 𓂋 𓌗 | drive away, oppress | < قَهَرَ‎ qahara √courir < ჩაგვრა čagvra  
+𓄿 𓂋 𓌗 | drive away, oppress | < قَهَرَ qahara √courir < ჩაგვრა čagvra  
 𓇋 𓂋 𓌗 | drive away (from) |  
 
 # drive (motivate)  
@@ -11,7 +11,7 @@ draivi
 tahto  
 
 # drive (push)  
-دَفَعَ dafaʿa =>  𓂧 𓃀 𓅡 𓄿 𓏲 | payment | دَفْع‎ dafʿ  ⇔ eintreiben  
+دَفَعَ dafaʿa =>  𓂧 𓃀 𓅡 𓄿 𓏲 | payment | دَفْع dafʿ  ⇔ eintreiben  
 
 # drive ⋍ travel through-fare  
 𓂧 𓃀 𓈖 𓂂 𓂻 | go round (a place), travel round (a region) | 𐌳𐍂𐌴𐌹𐌱𐌰𐌽 “go” treiben > travel, drive +++  

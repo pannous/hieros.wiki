@@ -7,8 +7,8 @@
 [𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
 
 [[𓇛]] Schote/छोटा choṭā/[[short]]/shao/少/cha/小xiao  
-𓇛 sorry זעורא صَغِير‎ [[ע]] ⇔ sōricī shoaric sōrex ὕραξ (shrew=mouse) shorat short shura 鼠  
-𓇛 صَغِير‎ sagir = asa¬gir  
+𓇛 sorry זעורא صَغِير [[ע]] ⇔ sōricī shoaric sōrex ὕραξ (shrew=mouse) shorat short shura 鼠  
+𓇛 صَغِير sagir = asa¬gir  
 𓇛 sargo sugar ⇔ [𓇛](𓇛) Naschen? núkc̷=sweet 𓈖𓐍[𓅪](𓅪)  
 
 short ⇔ shrew : [[mouse]] micra 𓈖𓐍𓅪 minuscule [[small]]  

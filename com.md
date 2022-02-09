@@ -1,7 +1,7 @@
 SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖𓂝 and :  
 
 [[𓄥]] soma 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 unite, join  
-[𓊃](𓊃) zam cym sym سَوِيًّا‎ sawiyyan [[𓊃]] zusammen (iconic sys-symmetry and duplication)  
+[𓊃](𓊃) zam cym sym سَوِيًّا sawiyyan [[𓊃]] zusammen (iconic sys-symmetry and duplication)  
 [[𓋭]] 𓊃 𓏲 𓂡  join, unite  
 [𓋉](𓋉) cym Khmn Khem=Min [[com]] con  
 [[𓊃]] [[SYN]] 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
@@ -9,7 +9,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓂧]] 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
 [[𓂧]] 𓏇 𓇋 𓏜 | be joined (to) |  δymi > Sym, chymi > cym, com  ⇔ 𓎛𓈖𓂝 ᴴand  
 [[𓆎]] 𓅓 𓏜 complete, •compute (total up, amount to) ⇔ 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count², quantity > ƙidaya @ Hausa  
-[[𓊌]] سنگ‎ (sang, “stone”) ծանր żanɾ  
+[[𓊌]] سنگ (sang, “stone”) ծանր żanɾ  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ⋍ QAR 𓏘) !  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓆛 𓈖 𓈎 𓂷 𓂡 | unite  
 [[𓆛]] ⲥⲱⲙ 𓋴 𓇋 𓆛 𓈖 𓏲 𓂡 rub together ⇔ [[sym]] zusammen ⇔ swim?  
@@ -44,10 +44,10 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 
 [[comme]]  
 [[KUM]] 𒈪𒅍𒆪𒌝 mi-íl-ku-um mit-ihr-com (with her)  𒉺𒊏𒀝𒅗𒄠 para.kom together  
-[[KUM]]  𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !  
+[[KUM]]  𒆪𒌝 salam alai**kum** khém יכֶם < with [you](pronouns) !  
 [[KIN]] [[𒆠]]𒈠 KIM [[𒄯]] KÍN  [[same]]; corresponding (to one another); like (one another)  
-Xûn 血 хаан къан qan кан kan gan goni gunî خوێن‎ xwén  xwîn @[Kurdish](Kurdish)  
-[[TWIN]] [[𓌢]] [2](2) 𒄷𒄭 dāmu ደም däm adam דָּם‎ dam vs արյուն aryun 𐎄𐎎 d-m dame [don](don)  
+Xûn 血 хаан къан qan кан kan gan goni gunî خوێن xwén  xwîn @[Kurdish](Kurdish)  
+[[TWIN]] [[𓌢]] [2](2) 𒄷𒄭 dāmu ደም däm adam דָּם dam vs արյուն aryun 𐎄𐎎 d-m dame [don](don)  
 [[TAN]] [ton](pronouns) 𒆠𒇲𒋫𒀭 ki-lá-ta-an 𓎟𓏏 ᵏalle [zusammen](con) / both => 同  
 tamam [تمام](https://en.m.wiktionary.org/wiki/تمام) entirety [[𓊃]] [[com]]pleteness  
 CHAIN ZONE [𓊃](𓊃) 串  
@@ -126,9 +126,9 @@ singrim ― exceedingly fierce
 sinīeþe ― very gentle  
 
 and / or … with **you**  
-[[KUM]] 𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !  
+[[KUM]] 𒆪𒌝 salam alai**kum** khém יכֶם < with [you](pronouns) !  
 
-syn vs sonder (ohne) *sundraz (“isolated, particular, alone”) सनितुर् sanitúr 𐬵𐬀𐬥𐬀𐬭𐬆‎ hanarə  
+syn vs sonder (ohne) *sundraz (“isolated, particular, alone”) सनितुर् sanitúr 𐬵𐬀𐬥𐬀𐬭𐬆 hanarə  
 syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundraz (“isolated  
 
 𓋴 Strick   𓎛 𓆰 𓈖 𓋴 𓅪 constricted  

@@ -32,7 +32,7 @@ synchronically, Turkish okul cannot be regarded as öztürkçe (pure Turkish) si
 
 I used to live with an Irish gal named Mhairi...everyone thought (from Facebook etc) her name was essentially 'Mary', but it was in fact, pronounced 'Very'.  
 
-𐌲𐌰𐌹𐌰𐌹𐌽𐌽𐌰 	 geιaιnna Gaia.Inner > γέεννα géenna > גֵּיהִנּוֹם‎	HELL גֵּיהִנּוֹם‎ gēhinnṓm Himnon Gauge  
+𐌲𐌰𐌹𐌰𐌹𐌽𐌽𐌰 	 geιaιnna Gaia.Inner > γέεννα géenna > גֵּיהִנּוֹם	HELL גֵּיהִנּוֹם gēhinnṓm Himnon Gauge  
 
 One periferal example may be the [[Wanderwort]] for pomegrenade:
 𒉡𒊏𒀭𒋾 (nu-ra-an-ti /nuranti/ •gnaranti <> grānātum "seeded" Medieval granatum "dark red" [[PSM]]

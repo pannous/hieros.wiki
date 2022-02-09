@@ -11,7 +11,7 @@
 𓃀 𓈖 𓏌 [𓅂](𓅂) •[[ה]]brn he'bronze he'brown > hebron > Hebrew, heron  
 𓍲 𓈖 𓏏 𓏮 𓅣||heron| bunt? ᵠheronit? ⇔ pyro [[fire]]  
 
-𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | ⲃⲉⲗϩⲱⲗ belhōl بلحة‎ balaḥa ⇔ [[ball]]  
+𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | ⲃⲉⲗϩⲱⲗ belhōl بلحة balaḥa ⇔ [[ball]]  
 𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | φοῖνιξ phoînix 𐀡𐀛𐀐 po-ni-ke 𐀡𐀛𐀑𐀠 po-ni-ki-pi (𐀠:[[fruit]]?)  
 𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine | palmula@Latin  
 
@@ -30,7 +30,7 @@ Most interestingly almost all forms are already present in Egyptian, including 5
 𓃀 𓅡 𓄿 𓎛 𓂺 penis  ⇔ [[phoenix]] 𓅡 ⇔ phallus, Bacchus  
 𓃀 𓈖 𓈖 𓂺 | become erect (of male), overflow | boner ⇔ penis 𓂸  
 
-𓃀 𓈖 𓂋 𓇋 𓇋 𓏏 𓏮 𓇜 𓀜 𓀀 𓏥 | confectioners | panchrestārius => panchre > באַקן‎ backen ⇔ pan:bread fouângner : bake  
+𓃀 𓈖 𓂋 𓇋 𓇋 𓏏 𓏮 𓇜 𓀜 𓀀 𓏥 | confectioners | panchrestārius => panchre > באַקן backen ⇔ pan:bread fouângner : bake  
 
 πάγχρηστος (pánkhrēstos, “good for all work”)  
 
@@ -66,7 +66,7 @@ Proto-Germanic *frankô (“javelin”).
 
 𓎛 𓃀 𓅡 𓄿 𓃀 𓅡 𓄿 𓂻 waddle ←?  ⇔ Heron  
 
-⇔ פֻוָ֕ה‎ (p̄u·wāh, “a clan's name”) & Arabic فُوَّه‎ (fuwwah, “madder”), a plant whose root yields purple-red dye.  
+⇔ פֻוָ֕ה (p̄u·wāh, “a clan's name”) & Arabic فُوَّه (fuwwah, “madder”), a plant whose root yields purple-red dye.  
 
 → Latin: phoenīx  
 → Old Armenian: փիւնիկ (pʿiwnik), փիւնիկս (pʿiwniks), փիւնիկոս (pʿiwnikos), փիւնիքս (pʿiwnikʿs), փոնիքս (pʿonikʿs)  
@@ -81,9 +81,9 @@ Proto-Germanic *frankô (“javelin”).
 ϩⲛⲁⲩ        m. flowering branch of palm  
 ϣⲑⲱⲧ        f. rope of palm fibres  
 ⲭⲁⲡϣⲟ       m. immature thorns on palm leaves  
-ⲥⲉⲣⲃⲛⲛⲉ      thorn of date palm : ⲥⲉⲣⁿ @ ⲃⲛⲛⲉ ⋍ Palme > palmula ⲃⲉⲗϩⲱⲗ belhōl بلحة‎ balaḥa (date)  
+ⲥⲉⲣⲃⲛⲛⲉ      thorn of date palm : ⲥⲉⲣⁿ @ ⲃⲛⲛⲉ ⋍ Palme > palmula ⲃⲉⲗϩⲱⲗ belhōl بلحة balaḥa (date)  
 
-תמרתה‎ Tamerita, red tumartā תּוּמַרְתָּא‎ (date)  
+תמרתה Tamerita, red tumartā תּוּמַרְתָּא (date)  
 
 𓍘 𓅓 𓋴 𓏞 crimson ϭⲏϫⲓ ⲛϭⲏϫⲓ  
 

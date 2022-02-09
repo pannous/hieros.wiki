@@ -2,7 +2,7 @@
 阝𠂤十 阜 ⻕⻖ Furt Fort [[Baut]] [[Beith]] [[Bett]] ⇔ abode  
 𓃀 𓏏 𓈇 𓊅 Baut > Hut 𓉗 𓉔  
 𓊃 𓈖 𓃀 𓏏 𓈇 𓊅 rampart, bastión бастио́н  
-𓅙 𓃀 𓏏 𓊌 brick 𐎍𐎁𐎐𐎚 lbnt > 𒋞 libittu ܠܒܬܐ‎ ləḇettā bata@Malay @ lebanon/levante?  
+𓅙 𓃀 𓏏 𓊌 brick 𐎍𐎁𐎐𐎚 lbnt > 𒋞 libittu ܠܒܬܐ ləḇettā bata@Malay @ lebanon/levante?  
 𓃀 𓏏 𓈇 [[Part]]  
 𓃀 𓏏 𓏥 body  
 𓉔 𓍢 Web / Wende Wände 𓉖  
@@ -13,19 +13,19 @@
 abode  𐌱𐌰𐌿𐌰𐌹𐌽𐍃 bauains boning Wohnung Bleibe bolig  
 abode  𐌱𐌰𐌿𐌰𐌹𐌽𐍃 Behausung  
 abode  оби́тель obítelʹ обита́лище obitálišče  
-abode : home  ቤት bet בַּיִת‎ báyit بَيْت‎ bayt ផ្ទះ phtĕəh > വീട് vīṭŭ ⇔ وَطَن‎ waṭan vita [[be]]ing  
+abode : home  ቤት bet בַּיִת báyit بَيْت bayt ផ្ទះ phtĕəh > വീട് vīṭŭ ⇔ وَطَن waṭan vita [[be]]ing  
 abode : home  banesë บ้าน bâan ບ້ານ bān ⇔ 𐌱𐌰𐌿𐌰𐌹𐌽𐍃 √*bhō̆u “to [[be]]” ⇔ barn / [[born]]  
 abode : home  বাড়ি baṛi  baile bailtí, bailtíocha ⇔ weile  
 
-abode : parents home: πατρικό patrikó בַּיִת‎ báyit penates บ้าน bâan ⇔ barndomshjem [[born]]  
+abode : parents home: πατρικό patrikó בַּיִת báyit penates บ้าน bâan ⇔ barndomshjem [[born]]  
 abode : [[𓎟]] πανοικί   with one’s whole household or family  
 
 abode : fatherland? πατρίδα patrída patria paese 母国 ぼこく, bokoku  
-abode : fatherland? وَطَن‎ waṭan vatan ⇔ domovína banesë บ้าน bâan ບ້ານ bān ⇔ wanax ἄναξ ánax ("Lord")  
+abode : fatherland? وَطَن waṭan vatan ⇔ domovína banesë บ้าน bâan ບ້ານ bān ⇔ wanax ἄναξ ánax ("Lord")  
 
 abode ⇔ abide ( wait / pause / bleibt )  
-abode قعاد‎ 'uʕād قعدة‎ 'aʕda  
-abode بَقَاء‎ baqāʾ  
+abode قعاد 'uʕād قعدة 'aʕda  
+abode بَقَاء baqāʾ  
 ⇔ wachten Warten Verweilen промедле́ние promedlénije permanência permanent ⇔ re[[main]] пребыва́ние prebyvánije  
 
 abode ⇔ pán 𓎟 Gebieter, potentate, master of a household (lord laird लार्ड lārḍ hlāford Leibwärter)  

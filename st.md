@@ -10,7 +10,7 @@
 [[𓅹]] 𐍃𐌹𐍄𐌻𐍃 sead@Irish settle Sitz sitas stilt  (with S [[𓈙]])  
 [[𓍞]] straighten? s'raise  
 𓏏𓅱𓏏[[𓀾]] statue [[totem]] [[title]]  
-𓈙𓏏𓍔 (ver)steckt (ver)staut ⇔ stored ⇔ stories mysterious מֻסְתָּר‎ mustar ma.star 𓇼  
+𓈙𓏏𓍔 (ver)steckt (ver)staut ⇔ stored ⇔ stories mysterious מֻסְתָּר mustar ma.star 𓇼  
 ⇔ stock stick [[stab]] staff [[stamp]]  
 𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  
 
@@ -22,7 +22,7 @@
 𓍼 𓂻||set out, depart (to)|ziehen  
 𓍑 𓅱 𓂻||go, set out, proceed, attain (a rank), set (of sun)|  
 
-𓎛 [[𓈞]] 𓋴 [[𓀉]] hin[setz](sit)  זיצן‎ هنیشتن‎ hëništen نشستن‎ nešastan  
+𓎛 [[𓈞]] 𓋴 [[𓀉]] hin[setz](sit)  זיצן هنیشتن hëništen نشستن nešastan  
 hinstell նստել n[stel](stell) 𐎐[[𐎌]]𐎀 nšᵗả ასწევს ɑst͡sˀ ɛvs  
 
 𓐝𓊃𓍘𓇋𓀭 [[Math]]?  
@@ -38,11 +38,11 @@ hinstell նստել n[stel](stell) 𐎐[[𐎌]]𐎀 nšᵗả ასწევს
 𓈙𓏏𓍃𓅓𓅯𓀁 | hostility | h[[ה]]stilitum > hostility ⇔ aufStand  
 
 𓋴 𓇋 𓆛 𓈖 𓂧 𓅪 | make miserable | schinden DE +++  
-𓋴 𓇋 𓆛 𓈖 𓂢 𓂻 | wait (for) | stand ⇔ stenna استنى‎ GE/AR!! 等dang δanɠ 站zhàn ចាំ  +++  
+𓋴 𓇋 𓆛 𓈖 𓂢 𓂻 | wait (for) | stand ⇔ stenna استنى GE/AR!! 等dang δanɠ 站zhàn ចាំ  +++  
 𓋴 𓇋 𓆛 𓈖 𓂻 | wait (for) | schinden (Zeit) DE ++ / ⇔  
 
 𓋴 𓈎 𓌇 set up …   ( 𓈎 TAR ⋍ QAR 𓏘 )  
 𓋴 𓍊 𓏛 set in order, settle (endowment), confirm  
 
 
-set => flat, simple ?    سَادَج‎ (sādaj) *sādag ساده‎ sāda  
+set => flat, simple ?    سَادَج (sādaj) *sādag ساده sāda  

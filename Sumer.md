@@ -5,7 +5,7 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akka
 [[𒋗]][[𒈨]][[𒊒]]  Šumeru (Akkadian)  [Hand](ante) of the Maru/Swamp/Reed  
 [[𒅴]][[𒄀]] [[Sumerian]] eme.gi7   Pheme Gir 𓂋𓏤[[𒂠]]  
 
-[[𓌢]] 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר‎ [Šinʿar](china), and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.  
+[[𓌢]] 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר [Šinʿar](china), and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.  
 
 𓌢 𓎼 𓂋 𓈉  micro semantic: [Black/Silent](𓎼𓂋) [Twins/Brothers/Kin](𓌢)?  
 𓌢 𓎼 𓂋 𓈉  [Tigris](Tiger) [[𒄑]][[𒂞]]  

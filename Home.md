@@ -146,7 +146,7 @@ We subscribe to the [idea](Eurasian) that central words of frequent use and larg
 
 One of the most recognizable roots on earth is  
 M-R-T > M-W-T > M-T  
-[[𓅓]][[𓏱]][[𓏏]] death, mortal…, martial…  مهرگ … מות‎ māweṯ م[[و]]ت‎ mawt الموت մահ  ⇔ murder… [maka](make)mate …  
+[[𓅓]][[𓏱]][[𓏏]] death, mortal…, martial…  مهرگ … מות māweṯ م[[و]]ت mawt الموت մահ  ⇔ murder… [maka](make)mate …  
 
 One ubiquitous phenomenon of [[wanderwort]]s is that they exhibit reanalysis in different language families, so that it is often **impossible to establish its original etymology**, or even its original language. Quite different readings are still consitent with the assumed phonetic values of the root consonants:  
 
@@ -233,7 +233,7 @@ Once it is accepted there is that there is a connection between Egyptian and Eur
 
 cognate|language  
 --|--  
-پَا‎ pā| Persian  
+پَا pā| Persian  
 pāy, padistān | Persian  
 𒉽𒄬Pa… | Sumerian  
 pod | Greek  

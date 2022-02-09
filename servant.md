@@ -19,7 +19,7 @@ satrap 𓈙 𓂋 𓇋 𓊅 𓂡 stop, trap
 𓄔 𓏏 𓂝 𓈙 𓀁		servant  
 𓅡 𓎡 𓀀		servant	butler@I18N! 𓃀𓅡𓄿  
 𓅡 𓎡 𓏏 𓁐		maidservant	workess  
-𓅧 𓇋 𓇋 𓏏		female servant	चाकर cākar(es) KURA 𓅧𓈎 ⋍ 𓂓 خَدَم‎ ḵaDame < kar… > servant  
+𓅧 𓇋 𓇋 𓏏		female servant	चाकर cākar(es) KURA 𓅧𓈎 ⋍ 𓂓 خَدَم ḵaDame < kar… > servant  
 𓅧 𓏏		female servant	comte  
 𓆱 𓏏 𓏏 𓉐		houseservant	Knecht  
 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤		houseservant	Grätel  

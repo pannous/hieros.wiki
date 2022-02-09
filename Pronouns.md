@@ -24,7 +24,7 @@ The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in
 Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > [[ego]] Ick, Ich, wez (us,our)  
 
 In it's old reading 𓏌 nur > urn 𓏌 it reads as :  
-𓏌𓎡[[𓍢]] urnkwo > anaku 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ ʾānôḵî 我 ngo5 and Phoenician 𐤀𐤍𐤊‎ ʾnk 𐤀𐤍𐤊𐤉‎ ʾnky “I” 𓇋𓀀 𒁹𒆪 Ĩku  
+𓏌𓎡[[𓍢]] urnkwo > anaku 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי ʾānôḵî 我 ngo5 and Phoenician 𐤀𐤍𐤊 ʾnk 𐤀𐤍𐤊𐤉 ʾnky “I” 𓇋𓀀 𒁹𒆪 Ĩku  
 
 Astonishingly the second person is perfectly attested in [[Gothic]]: [𓎡](𓎡)𓏏𓍢 [[𐌾]]𐌿𐍄 ᵏyou two  
 
@@ -48,7 +48,7 @@ These forms also occur in arabic
 The first person form is irregular with variants of  
 [𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,ich,eghwo,wogo, ĝu𒈬,ĝa𒂷,𐎀𐎐𐎋, an'ich, nik, nga 我 < ante.yo  QED!  
 𓅱[𓀀](𓀀) own wo 我 we ma म moi,মই,mon,мань, man, мин min,mine,manch,mich,moi,ⲙⲙⲟ⳼ … 𐎀𐎐 ^^  
-𓅱[𓀀](𓀀) ami 𐤠𐤪𐤰 amu 𐊚𐊎𐊒 ẽmu 𐎀𐎐 AnI unë  እኔ (ʾəne) أَنَا‎ ʾanā æna אנא‎ inā ܐܢܐ‎ naya an-yo Ente.I [ante](ante)-I [AmBi](ambi)  
+𓅱[𓀀](𓀀) ami 𐤠𐤪𐤰 amu 𐊚𐊎𐊒 ẽmu 𐎀𐎐 AnI unë  እኔ (ʾəne) أَنَا ʾanā æna אנא inā ܐܢܐ naya an-yo Ente.I [ante](ante)-I [AmBi](ambi)  
 𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ ⲙⲙⲟ⳼ (my)self ⇔ mono, mine, moi  
 
 Ente 𓅱 ĝuĝa𒈬𒂷 𓅱 𐊚𐊎𐊒 ẽmu 𓆂 niǎo 鸟 𓈖𓇋𓅱𓅦  !  

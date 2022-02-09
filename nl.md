@@ -3,13 +3,13 @@ In the PIE-Semitic sprachbund, the natural medium-probability [sound-shift](soun
 Orthographically:  
 l ⋍ ן (n)  
 ל ⋍ [[𓌳]] l:m new  
-ל ⋍ 𐩬 	 	/n/ 	𐤍‎ 	ነ  
+ל ⋍ 𐩬 	 	/n/ 	𐤍 	ነ  
 
 Through the nulla [[𓂜]][[𓈖]] [[dual]] (no = la)  
 
 Examples are very numerous:  
 
-ϣⲁⲗ Shal [⇔](nl) [[Shan]] سنة‎ sanna Zahn  
+ϣⲁⲗ Shal [⇔](nl) [[Shan]] سنة sanna Zahn  
 [[𓂹]] penis ⇔ φαλλός phallós  
 
 [[𓏳]] ⋍ [[山]]  

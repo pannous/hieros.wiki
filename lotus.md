@@ -29,9 +29,9 @@ Definative reanalysis between
 * 𓃀𓏏𓆸, 𓃀𓏏𓆹, 𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus) !  
 
 𓎼 𓄿 𓃀 𓏏 | leaf | [[Ge]]Blätt ⇔  
-𓇥 𓂋 𓆓 𓄔 | leaf | برگ‎ (fa) (barg) पत्र patra पर्ण parṇá (Blatt,foliage) ?  
+𓇥 𓂋 𓆓 𓄔 | leaf | برگ (fa) (barg) पत्र patra पर्ण parṇá (Blatt,foliage) ?  
 𓇥 𓂋 𓆓 𓄔 | leaf | horti(culture) hoja Ḫard(Laub)  葉 はー hā / 葉 ふぁー fā folio foil ⵉⴼⴻⵔ ifer[k]:  
-𓇥 𓂋 𓆓 𓄔 | leaf | BlattWerk werqa وَرَقَة‎ waraqa 𓇥𓂋𓆓 အရွက် a.rwak ravina япраҡ yapraq برگ‎ barg Blatt  
+𓇥 𓂋 𓆓 𓄔 | leaf | BlattWerk werqa وَرَقَة waraqa 𓇥𓂋𓆓 အရွက် a.rwak ravina япраҡ yapraq برگ barg Blatt  
 𓂝 𓂋 𓇋 𓇋 𓏏 𓆱 | leaf (of double door) | Arret oryt:  
 𓄔 𓏤 | leaf | 'ear' ++ / Ähre, Ohr  
 𓄔 𓏤 | ear |  

@@ -16,17 +16,17 @@ di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 Sundra Sahvra 日 ri ruz रोज़ roz रोज roj rays [[𓇶]] @ [[saRah]]  rana ⇔ run [[Rad]]  
 
 [[𒌓]] UTU ⋍ [[𐎏]] DHALta Δ D 𐤃 𓏏𓂧 D δ ≠ iḍ (night)  
-[[𒌓]] UTU ⋍ [[𐎏]] DHA ضَوْء‎ ḍawʾ day-[[light]]  
+[[𒌓]] UTU ⋍ [[𐎏]] DHA ضَوْء ḍawʾ day-[[light]]  
 
 
 დღე-ღამე dɣe-ɣame  
 saRah jara[[ma]] ⇔ Jahr  
 saRah jara[[ma]] ⇔ jourm day  
 saRah jara[[ma]] ⇔ ἡμέρᾱ hēmérā  
-დღე-ღამე dɣe-[ɣame](sun) यौम yaum יוֹם‎ yom יְמָמָה‎ yemama < [shamaim](sun)  
+დღე-ღამე dɣe-[ɣame](sun) यौम yaum יוֹם yom יְמָמָה yemama < [shamaim](sun)  
 jsamera 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 ἡμέρᾱ hēmérā  
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 days/dates Stunden  
-𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 sjom > yom יוֹם‎  
+𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 sjom > yom יוֹם  
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 güne, suns  
 𓋴 𓋴 𓋴 𓅱 𓇳 𓏥 giorno  
 

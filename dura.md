@@ -6,7 +6,7 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 [𓇳](𓇳)[𓇳](𓇳) duran churn [𓎛](𓎛) turn dawn drehen [𓎛](𓎛)dHR devas tion[𓄲](𓄲) 𓏏𓍃𓊃𓂻  
 𓊖 UR ⇔ 🕓 Uhr 𓊗 hour [𓇳](𓇳) jour  
 
-𓎛 𓁷 𓂋 𓈐 | distant | दूर dūr дур dur دور‎ dūr  
+𓎛 𓁷 𓂋 𓈐 | distant | दूर dūr дур dur دور dūr  
 
 [[𓃡]] dogo @ Hausa ⇔ 𓎝 𓎛 𓏜 [[dura]] ([[long]])  
 
@@ -21,4 +21,4 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 𓆱𓐍𓏏𓂽 ret[ur](𓂻)n [𓏲](𓏲)  
 𓏎𓇋𓇋𓏏𓀁  
 
-𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد‎ baʿīd weit bādūř [[dura]] !  
+𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit bādūř [[dura]] !  

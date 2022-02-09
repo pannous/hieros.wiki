@@ -1,8 +1,8 @@
-وَزَرَ‎ wazara, “to carry, to shoulder” (Wässerer / wasser-träger)  
+وَزَرَ wazara, “to carry, to shoulder” (Wässerer / wasser-träger)  
 wizīr, “decision, judgment”  
-𐬬𐬍𐬗𐬌𐬭𐬀‎ vīcira, “arbitrator, judge”  
+𐬬𐬍𐬗𐬌𐬭𐬀 vīcira, “arbitrator, judge”  
 
-[[𓊩]][[𓁹]] vizier We[[sir]] …Seher وَزِير‎ wazīr  < Quasir > **Osiris** 𓊩𓁹 Horseye 𓂀 𓊨𓁹𓀭 vs 𓁹𓊨𓀭 Master :  
+[[𓊩]][[𓁹]] vizier We[[sir]] …Seher وَزِير wazīr  < Quasir > **Osiris** 𓊩𓁹 Horseye 𓂀 𓊨𓁹𓀭 vs 𓁹𓊨𓀭 Master :  
 
 [[𓄈]] Merkur ☿ Merker ⇔  
 [[𓄊]] We[[sir]]/Wisser/Wealther [[𓄊]] 𓋴 𓂋 𓀀 wealthy man < [[usher]] 𓅱 𓄊 𓋴 𓂋 [[Assur]] < bosser Poser Potentat  

@@ -2,7 +2,7 @@
 
 [[𓂓]] •dvrkar / kvrkar  
 
-𓇋𓇩𓋴𓉐 workshop وَرْشَة‎ warša  
+𓇋𓇩𓋴𓉐 workshop وَرْشَة warša  
 𓇋[[𓇩]]𓊃𓉐 ἐργαστήριον ʷergastḗrion  [[werk]][statt](st)  
 
 [[𒆠]]𒍇 = corridor 𓂓𓉐𓏤 ⋍  

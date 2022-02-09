@@ -1,12 +1,12 @@
 Body parts are especially suitable to show the common origins or overlap of Semitic and Indoeuropean cultures:  
 
-Eyen عين‎ ʿayen  
+Eyen عين ʿayen  
 
-[Nose](https://en.wiktionary.org/wiki/nose/translations#Noun) nupsi  نيف‎ nīf •pe.noz پونز‎ ponz 𓆑 𓈖 𓆓 𓐩 𓂉  
+[Nose](https://en.wiktionary.org/wiki/nose/translations#Noun) nupsi  نيف nīf •pe.noz پونز ponz 𓆑 𓈖 𓆓 𓐩 𓂉  
 
-Wange [[𓅱]] 𓎼 𓄿 وَجْنَة‎ wajna ⲟⲩⲟⲛϫϥ  
+Wange [[𓅱]] 𓎼 𓄿 وَجْنَة wajna ⲟⲩⲟⲛϫϥ  
 
-Cheek gullet κάτω γνάθος káto gnáthos gad خد‎ ḵadd ... 𓎼 𓏏 𓄒  
+Cheek gullet κάτω γνάθος káto gnáthos gad خد ḵadd ... 𓎼 𓏏 𓄒  
 Cheek gills jaws  𓇋 𓆭 𓏲 𓎼 𓏏 𓄒	jagt	አገጭ ʾägäč̣ ⲟⲩⲟⲛϫϥ  
 Jaw 𓇋𓄿𓎼𓅱 Jägert   𓂝 𓂋 𓏏 𓄒 erüü @ Mongolian: эрүү үү=yd  
 
@@ -16,20 +16,20 @@ mandible
 
 
 [Arm](https://en.wiktionary.org/wiki/arm/translations#Noun) 𓂝  
-𓂝 arm < harm < dharma ذِرَاع‎ ḏirāʿ 𓂞  
+𓂝 arm < harm < dharma ذِرَاع ḏirāʿ 𓂞  
 
-breast بز‎ bezz 𓃀𓏏𓄹 bust 𓃀[[𓅌]]𓏏  B.horus.t Brust  
-tits ديد‎ dēd 𓏏𓏏  
+breast بز bezz 𓃀𓏏𓄹 bust 𓃀[[𓅌]]𓏏  B.horus.t Brust  
+tits ديد dēd 𓏏𓏏  
 
-𓈎 𓋴 𓌟	[BONE](https://en.wiktionary.org/wiki/bone/translations#Noun) кость kostĭ ⇔	qurs ⇔ keros = HORN! quras>kaulas@Prus גַּרְמָא‎ gar.mā 骨 gǔ®  
+𓈎 𓋴 𓌟	[BONE](https://en.wiktionary.org/wiki/bone/translations#Noun) кость kostĭ ⇔	qurs ⇔ keros = HORN! quras>kaulas@Prus גַּרְמָא gar.mā 骨 gǔ®  
 
 Keros > кость kostĭ > ὀστέον ostéon 𓈎 𓋴 𓌟 Christus⇔Gebein?  
 
-𓈙 𓈖 𓃀 𓏏 𓄹		breast (Scham)Büste بز‎ bezz  
+𓈙 𓈖 𓃀 𓏏 𓄹		breast (Scham)Büste بز bezz  
  𓍲 𓈖 𓃀 𓏏 𓄹		breast (sin)bust  
  𓍲 𓈖 𓃀 𓅌 𓏏  breast B.horus.t Brust  
 
-[hair](https://en.wiktionary.org/wiki/hair#Translations) شعر‎ šaʿar 𒋠 šārtu  
+[hair](https://en.wiktionary.org/wiki/hair#Translations) شعر šaʿar 𒋠 šārtu  
 
 [[𓁸]]  
 
@@ -62,15 +62,15 @@ Head [[𓄂]] 𓏏 𓏤
 𓄗 𓃾 haxe ⋍ ox  
 
 𓊃 𓈖 𓎡 𓄓		tongue Zunge < Zinke ++ زوان zawán zimân(k)  
-𓊃 𓈖 𓎡 𓄓	  gloss 𓎡𓈖𓊃 γλῶσσα  لسان‎ lisān γλῶττα glutton ⲗⲁⲥ:langue liežuvis@Lith!  
+𓊃 𓈖 𓎡 𓄓	  gloss 𓎡𓈖𓊃 γλῶσσα  لسان lisān γλῶττα glutton ⲗⲁⲥ:langue liežuvis@Lith!  
 𓍱 𓊃 𓂋 𓄓		tongue 𐍄𐌿𐌲𐌲𐍉 Zunger𓊃𓍱𓂋𓄓 uzwan  
-𓈙 𓋴 𓐟 𓄿 𓅱 𓄓 𓏤		tongue  زبان‎ zabân ++  زوان = zimân  
+𓈙 𓋴 𓐟 𓄿 𓅱 𓄓 𓏤		tongue  زبان zabân ++  زوان = zimân  
 𓈖 𓄓 𓋴 𓄻		TONGUE	NG: (Z)unge/(t)ongue/(l)ingua  
 𓈖 𓋴 𓂋 𓊮		flame	⇔ anger incenser Angi Agni Igni  
 
-chin da'Kinn ذَقْن‎ ḏaqn 𓂝 𓈖 𓂝 𓈖 𓄹 du²an دقن‎ daʾn  
-chin da'Kinn chin.ta  סַנְטֵר‎ santér  ठुड्डी ṭhuḍḍī²  
-chin چەناگە‎ çenage @ Kurd  zenî ⇔ zenith  
+chin da'Kinn ذَقْن ḏaqn 𓂝 𓈖 𓂝 𓈖 𓄹 du²an دقن daʾn  
+chin da'Kinn chin.ta  סַנְטֵר santér  ठुड्डी ṭhuḍḍī²  
+chin چەناگە çenage @ Kurd  zenî ⇔ zenith  
 chin ⋍ jin… 𓇋 𓈖 𓂝 ≠ fina  
 
 ⲙⲟⲣⲧ mort  𓂝 𓂋 𓂝 𓂋 𓄹 mentum mento(n)  𓂝 𓈖 𓂝 𓈖 𓄹 man.tu ++ ⇔ 𓇹𓇺 mound  
@@ -81,9 +81,9 @@ chin ⋍ jin… 𓇋 𓈖 𓂝 ≠ fina
 ⲧⲉϩⲛⲓ tehni™ ថ្ងាស thngah дух duh top  
 
 FRONT ⇔ [[ANTE]]  
-𓅓 𓏃 𓈖 𓏏 𓂉 um.front μέτωπον métōpon(t) meta.pont? panne پیشانی‎ pişâni  
+𓅓 𓏃 𓈖 𓏏 𓂉 um.front μέτωπον métōpon(t) meta.pont? panne پیشانی pişâni  
 𓅓 𓏃 𓈖 𓏏 𓂉	 маңдай mañday miàn 面 > ma.анда anda నుదురు nuduru 𓈖𓏏𓂉 enî  
-𓅓 𓏃 𓂉 𓏏 	माथा māthā מֵצַח‎ metsah 𒆠𒉆𒀀𒇒𒊏? מצח‎ mézax  
+𓅓 𓏃 𓂉 𓏏 	माथा māthā מֵצַח metsah 𒆠𒉆𒀀𒇒𒊏? מצח mézax  
 𓅓 𓏃 𓈖 𓏏 𓂉	 маңдай mañday 𓂧 𓉔 𓈖 𓏏 𓁶  (𓂧manu)  
 
 1. bereshit ⇔ פ׳רינטי frente frōns frontis  
@@ -97,7 +97,7 @@ Stirn stereon:broad στέρνον (stérnon, “breast, chest”) ստինք st
 𓅓 𓏃 𓈖 𓏏 𓂉	 front ⇔ breast 𓏠 𓈖 𓂧 𓂒  
 
 𓏠 𓈖 𓂧 𓂒  ⲙⲛⲟⲧ mnot Ammen mamma ⇔ Mensch?  
-𓈙 𓈖 𓃀 𓏏 𓄹		breast (Scham)Büste بز‎ bezz  
+𓈙 𓈖 𓃀 𓏏 𓄹		breast (Scham)Büste بز bezz  
  𓍲 𓈖 𓃀 𓏏 𓄹		breast (sin)bust  
  𓍲 𓈖 𓃀 𓅌 𓏏  breast B.horus.t Brust  
 𓃀 𓈖 𓏏 𓏮 𓂒 𓂒		pair of breasts, nipples  | bin²-tits 𓏏𓏏  
@@ -115,12 +115,12 @@ Womb
 𓄰 𓄻		womb, vulva, uterus³ ὑστέρα hustéra (votze³)  
 
 
-womb 𐍅𐌰𐌼𐌱𐌰 wamba Wampa والدة‎ wālda® uterus³ Euter  
+womb 𐍅𐌰𐌼𐌱𐌰 wamba Wampa والدة wālda® uterus³ Euter  
 𐎗𐎈𐎎 raḥim  
 
 
 Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹  
-𐎋𐎔 k.p kappa كَف‎ kaf ϣⲟⲡ šop ափ ˢap Schope 手 扌⺘ 龵  
+𐎋𐎔 k.p kappa كَف kaf ϣⲟⲡ šop ափ ˢap Schope 手 扌⺘ 龵  
 𐎋𐎔 ϣⲟⲡ > seventh 7  口 kou+pa   copa 𓇹𓊪  
 
 𓊪 𓇹	 palm παλάμη palámē ϩⲓⲟⲙⲉ ᵖhiome palm 𓇹⋍🌴  

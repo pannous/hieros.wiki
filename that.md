@@ -13,7 +13,7 @@ Wanderwort
 𓈖 𓏏 𓊪 𓏲 | it is the fact that... | ante when  
 
 𓈖 𓈖 𓏏 𓏏 | because | nun-da now-that nan-de/de-nan denn nam.ty ńâ:n  ⇔ nämlich < nam 𓈖 𓈖 ++++?  
-𓈖 𓈖 𓏏 𓏏 | because | la'inn [[that]] لإنّـ‎  
+𓈖 𓈖 𓏏 𓏏 | because | la'inn [[that]] لإنّـ  
 
 𓏏 𓅱 ɗaya@[[Hausa]] ([[the]]) one [[1]]  
 

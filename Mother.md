@@ -14,12 +14,12 @@
 𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Finnish: äiti Norse: eiða <?  
 𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 eiða < დედა deda daddy tata@Peru ;)  
 𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 𐌀𐌕𐌉 @Etruskan  
-𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 ⇔ Ische אשה‎ ʾiššâ aʃɪ اِشٖلارْ‎ išīlēr  
+𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 ⇔ Ische אשה ʾiššâ aʃɪ اِشٖلارْ išīlēr  
 𓂠 𓏏 𓁐   mother| ⇔ [[nun]]urta  
 
 𓈙 𓅓 𓏏 | mother-in-law | ⇔ ϣⲱⲙⲓ ↔ ϣⲟⲙ mother  
-𓈙 𓅓 𓏏 | mother-in-law | חמות חָמוֹת‎ ḫamót =  חָם khám+t𓏏 (feminine) حَمَاة ḥamāh…… حَم‎ ḥam+aᵗ/𓏏 ++++  
-𓈙 𓅓 𓏏 | mother-in-law | חמות חָמוֹת‎ ḫa.mót < Shh.mute < Schwieger-Mutter < Schwager  
+𓈙 𓅓 𓏏 | mother-in-law | חמות חָמוֹת ḫamót =  חָם khám+t𓏏 (feminine) حَمَاة ḥamāh…… حَم ḥam+aᵗ/𓏏 ++++  
+𓈙 𓅓 𓏏 | mother-in-law | חמות חָמוֹת ḫa.mót < Shh.mute < Schwieger-Mutter < Schwager  
 
 
 [Nixe](https://en.wikipedia.org/wiki/N%C3%BCwa) :  

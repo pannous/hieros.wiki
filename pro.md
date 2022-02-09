@@ -8,7 +8,7 @@ Excessive prefix in myriad similar forms and meanings:
 𓇭 3rd/10 vs  
 𓏃 4th [[PRO]] > FORe/FRo/FROm/FROnt/fourth/4th/front  vs  
 𓏅 5th #xnt quint count cans  
-𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد‎ baʿīd  
+𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd  
 
 𓂋 ⲣⲱ⳼ ⲣⲟ rō < ⲧⲁⲡⲣⲟ tapro! ⲑⲣⲱϥ?  [[pro]] [[proto]] Fresse [[ratio]] <> le'pa 𓊪 [[𓂎]] [[𓂏]]   
 

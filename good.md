@@ -23,14 +23,14 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 
 # top  
 𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb- טבא …  
-טבא‎ ṭābā  
-טוב טוֹב‎ tov   (to be good)  
-ܛܵܒ݂ܵܐ‎ ṭābā  
+טבא ṭābā  
+טוב טוֹב tov   (to be good)  
+ܛܵܒ݂ܵܐ ṭābā  
 𒋫[[𒄭]] ṭābum “pleasant”  
 [[𒋭]] top ţābu (good) 
 𐎉𐎁 ṭb, “good”  
-𐩷𐩺𐩨‎ ṭyb, “sweet-smelling”   (the unknown vocalization raises doubts)  
-طَيِّب‎ ṭayyib “good, pleasant”  
+𐩷𐩺𐩨 ṭyb, “sweet-smelling”   (the unknown vocalization raises doubts)  
+طَيِّب ṭayyib “good, pleasant”  
 𓊵 𓏏 𓊪 | peace, contentment, good pleasure |  
 
 𓄤 𓂋 𓏏 | good things |  
@@ -50,7 +50,7 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 
 𓃀 𓅱 𓄤 𓆑 𓂋 beauty  
 𓃀 𓄤 | good | bonito bona bunã bun bom  
-𓃀 𓄤 | good | باهي‎ bāhi  
+𓃀 𓄤 | good | باهي bāhi  
 𓃀 𓄤 | good | բարի bari добъ́р dobǎ́r до́бры dóbry ⇔ top 𓏏 𓀜 !  
 𓃀 𓄤 | good | ভাল bhal  
 𓃀 𓄤 | good | µbah ⇔ 𓌴 𓐙 𓂝 #mꜣꜥ (good)  
@@ -72,7 +72,7 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 𓐍 𓅱 𓂧 𓊋 𓏛 | rich, wealthy | giàu.de gudt good gut quartiert gut betucht  
 𓐍 𓅱 𓂧 𓊋 𓏛 | rich, wealthy | 𐌲𐌰𐌱𐌹𐌲𐍃 (gabigs)  
 
-𓏏 𓀜 | what is good, profitable, useful | TOP! טוֹב‎ tob tov ⇔ खूब khūb ख़ूब (xūb)  
+𓏏 𓀜 | what is good, profitable, useful | TOP! טוֹב tob tov ⇔ खूब khūb ख़ूब (xūb)  
 <?>  
 𓎛 𓊵 𓏏 𓊪 | peace, contentment, good pleasure |  
 

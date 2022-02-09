@@ -17,7 +17,7 @@
 
 𓊄 𓃀 𓏏 𓅁 | wrong, evil | bad  
 𓊄 𓃀 𓏏 𓅁 | wrong, evil | Isfet 𓇋 𓊃 𓆑 𓏏 𓅪 , [[dual]] of [[Maat]]  
-𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | #jzft #ı͗zf.t ⇔ intifada اِنْتِفَاضَة intifāḍa ⇔ اِنْتِفَاض‎ intifāḍ, “shaking”  
+𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | #jzft #ı͗zf.t ⇔ intifada اِنْتِفَاضَة intifāḍa ⇔ اِنْتِفَاض intifāḍ, “shaking”  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Injustice, Violence, Chaos ⇔ Seth 𓊃 𓆑 𓏏 Dual of Maat  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Evil Disharmony Trouble Difficulty ⇔ foreign?  
 𓊄 𓏏 𓅪 | wrong, evil |  

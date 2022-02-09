@@ -14,9 +14,9 @@ Georbis  Γη  Γῆ Gêᵒⁿ orbis
 [𓋹](𓋹)  
 
 Earth:  
-𓇯𓏏 Air.d 𐌰𐌹𐍂𐌸𐌰 airþa earth אֶרֶץ‎ 'érets  
+𓇯𓏏 Air.d 𐌰𐌹𐍂𐌸𐌰 airþa earth אֶרֶץ 'érets  
 𓇾 Terra ਧਰਤੀ dhartī > earth  
-𓊃 Země ⇔ замин زمین‎ zamin ⇔ [com](com)mune ⇔ οἰκουμένη ecumene  
+𓊃 Země ⇔ замин زمین zamin ⇔ [com](com)mune ⇔ οἰκουμένη ecumene  
 𓊃 Země ⇔ Zimmer:Boden  
 𓊃 zevî  
 𓎤 C**orbis** 𓃀 𓃀 𓈅 𓏥||earth|𓎤-b-br-𓈅   Жер Cer [Kur](kur)beith q'habit  Sh-b-bn-𓈅  

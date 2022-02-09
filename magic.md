@@ -4,7 +4,7 @@
 ⲉⲣⲙⲁⲍⲓⲛ ↔ ⲙⲁⲍⲓⲁ      to [[charm]] (•charmazin)  
 
 𒈦𒈦 mašmaššu (magician) ⇔ [[math]] [[magic]] [[charm]] shaman [[𓌕]]𓏌𓅱𓏪𓀀  
-𒈦𒈦 [āšipu](https://en.wikipedia.org/wiki/A%C5%A1ipu) MAŠ.MAŠ  Hebrew אַשָּׁף‎ ʾaššāp̄ ܐܫܦܐ  
+𒈦𒈦 [āšipu](https://en.wikipedia.org/wiki/A%C5%A1ipu) MAŠ.MAŠ  Hebrew אַשָּׁף ʾaššāp̄ ܐܫܦܐ  
 𒈦 Asu : Arzt ⇔ Asipu : [[𒈦]]𒈦 ašipu āšipu ? or  ⇔ āšipūtu [[do]] magic  
 
 

@@ -17,37 +17,37 @@ vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 
 
 ## circle  
 စကြာ ca.kra chakra  
-چرخ‎ čarx  
-𐫝𐫍𐫡‎‎ čahr (char⇔Schnörkel!)  
+چرخ čarx  
+𐫝𐫍𐫡 čahr (char⇔Schnörkel!)  
 •kurbas > ክብ kəb  
 кръг krǎg  
 круг kruh  
 kör  
-xirr خڕ‎  
+xirr خڕ  
 го  ɡō  gyr!  
 წრე čˀrɛ    gyr!  
 агьагьа ɑ ɡʲeɡʲel ⋍ circle  
 կես kɛs Kreis kružnica  
-ديرة‎ dayira dairə > turn,dreh > yira < •da.gyra  
+ديرة dayira dairə > turn,dreh > yira < •da.gyra  
 tserclju circle  
 serke(sic)  
 སྒོར་སྒོར sgor-sgor  
 •snor-gor 𓈙𓈖𓍶 Schnörkel sirkel  
 κύκλος kúklos cyclos  
-מַעְגָּל‎ ma'agál < ma.gvl > गोल gol cylch حلقه‎ halqe  
-מַעְגָּל‎ ma'agál < ma.gyro > 丸 まる, maru  
+מַעְגָּל ma'agál < ma.gvl > गोल gol cylch حلقه halqe  
+מַעְגָּל ma'agál < ma.gyro > 丸 まる, maru  
 •kurung Kring •cringe hringur  
 •kurung •krong ກົງ kong  
 gvrn gvn 𓈙𓈖𓍶 원 won  
-dçyrgl > دۈگلەك‎ düglek  
+dçyrgl > دۈگلەك düglek  
 dçyrgl > •dçyngl > dongle  
-ديرة‎ dayira dairəⁿ > turn đường tròn  
-dāyrá دايره‎ | rudè, rudi Rad [[reverse]]  
+ديرة dayira dairəⁿ > turn đường tròn  
+dāyrá دايره | rudè, rudi Rad [[reverse]]  
 
 churn ⇔ turn ⇔ travel through  
 
 # Out of tree words:  
-𓎫 مندل‎ mandal ⇔ מַעְגָּל‎ ma'agál mandel  
+𓎫 مندل mandal ⇔ מַעְגָּל ma'agál mandel  
 
 [[kur]] vs square, [[karo]]  
 𓂓𓂓𓌨𓌨[[𓊖]][[𓊖]] Kerker = dungeon 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆 𓐍𓈖𓌰 төңөлүк töngöl tangle  
@@ -55,8 +55,8 @@ churn ⇔ turn ⇔ travel through
 Ring :  
 𓐍 [[kur]] 고리 gori karika gyűrű évgyűrű kör cringe 𓐍𓈖 hring riņķis  
 𓐍 [[kur]] •kurgan кру̑г Krug gear year jar Jahr  
-𓐍 karika > •khalka > кольцо́ kolʹcó > halka حلقه‎ halqe  
-𓐍𓈖[[𓌰]] چنبره‎ čanbare 𓐍ānulus anus anel anneau annual rings < yahren  
+𓐍 karika > •khalka > кольцо́ kolʹcó > halka حلقه halqe  
+𓐍𓈖[[𓌰]] چنبره čanbare 𓐍ānulus anus anel anneau annual rings < yahren  
 𓐍𓈖𓌰 төңөлүк töñölük 𓍲𓈖lock 𓍲𓈖Loch  
 𓐍𓈖𓌰 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆  
 𓐍𓈖𓌰 төңөлүк töñölük 𓐍ānulus 𓈙ānulus 𓈙𓈖𓍶  
@@ -96,10 +96,10 @@ crwn ⇔ crown cringe
 current > round rodó roto [[RAD]]  
 radund rotund rotunno tunno ⇔ [[turn]]  
 гирд gird  
-گرد‎ gerd ګرد‎ gërd  
+گرد gerd ګرد gërd  
 körkörös kör alakú kerek  
 küresel ⇔ Kreisel  
-كُرَوِيّ‎ kurawiyy  
+كُرَوِيّ kurawiyy  
 cirklala cirkla  
 წრიული c̣riuli (⇔ creole crayons?)  
 кру́глый krúglyj > Kugel  
@@ -117,7 +117,7 @@ cilíndrico ⇔ cylinder
 Armenian: կլոր (hy) (klor),  
 kulatý  
 kullert  
-خِڕ‎ xirr  
+خِڕ xirr  
 •gvyr > yuvarlak  
 thyr ⇔ pyöreä ⇔ pyro?  
 тырыкы tırıkı ⇔ return redondo redundant  
@@ -127,7 +127,7 @@ tròn ⇔ [[turn]] > tundhu tondo tunnu  << deep root
 •GWN > 圆 yuán  
 
 # round (no sharp angles)  
-غونډ‎ (ps) (ǧunḍ), ګرد‎ (gërd)  
+غونډ (ps) (ǧunḍ), ګرد (gërd)  
 kulatý glatt  
 cruinn, crom  
 abgerundet ⇔ •Gerundung  
@@ -145,7 +145,7 @@ cruinn
 ganz  
 kerek ⇔ Gerecht?  
 кру́глый krúglyj (round number)  
-mayogl מעוגל‎  = arrondi  
+mayogl מעוגל  = arrondi  
 yuvarlak  
 
 # course (circular round)  
@@ -172,8 +172,8 @@ cricket (or alternatively, grasshopper) ⇔ stapel
 
 
 # OUT of place vocab! <<  
-Turn ⇔ دایره‎ dâyire, دور‎ dowr (circular object)  
-ma.turn : مدور‎ modavvar مُسْتَدِير‎ mustadīr  
+Turn ⇔ دایره dâyire, دور dowr (circular object)  
+ma.turn : مدور modavvar مُسْتَدِير mustadīr  
 ma.rund : 丸い まるい marui ⇔ marble  
 gömbölyű gamble bowl  
 
@@ -182,7 +182,7 @@ gömbölyű gamble bowl
 
 κύκλος kúklos cyclos  
 
-pierścień 𓂭𓈙𓈖𓍶 finger-ring ⇔ δακτύλιος daktýlios טַבַּעַת‎ tabá'at? tab[[Rad]]  
+pierścień 𓂭𓈙𓈖𓍶 finger-ring ⇔ δακτύλιος daktýlios טַבַּעַת tabá'at? tab[[Rad]]  
 
 kucke [[𓏖]] [[𓏗]] look  
 

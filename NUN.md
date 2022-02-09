@@ -23,7 +23,7 @@ e.g. Heroine Ina Inge Anna
 Nutte (sex)[[slave]]  
 níta [[𒀴]]  nitaḫ (sex)[[slave]]  
 noudai 奴隸 nou4 dai6  (sex)[[slave]]  
-nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה‎ na'ará (girl)  
+nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה na'ará (girl)  
 нево́ля nevólja (unwollend?) [[reanalysis]]  
 
 # Anne Mama Amme [[Oma]] Nüsch  

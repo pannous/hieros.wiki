@@ -14,5 +14,5 @@ Estonian: jalg leg
 𓂾 legs > *leys- (“to track, pursue; track, furrow, trace, trail”)  
 
 𓄙 Re reverse ferse  
-𓄙 re רֶגֶל‎ régel leg@[[rind]] [[reverse]]  
+𓄙 re רֶגֶל régel leg@[[rind]] [[reverse]]  
 

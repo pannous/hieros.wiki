@@ -14,20 +14,20 @@
 [[DON]] ⲧⲏⲓ⳼ ↔ ϯ 	 to give  
 [[DON]] ⲧⲏⲓⲧ⳼ ↔ ϯ 	 to give  
 
-DON > DA : أَعْطَى‎ ʾaʿṭā  آتَى‎ ʾātā  
+DON > DA : أَعْطَى ʾaʿṭā  آتَى ʾātā  
 DON > DA : dar reichen, dar@Asturian দেওয়া (deoẏa)  
-DON > देना دینا‎ denā دان‎ dan donar **donate** נָתַן‎ natán ⇔ nöten  
-DON ⇔ دادن‎ dâdan δίδωμι dídōmi дати **dativ** dot давати davati **devote** 드리다 deurida ⲉϧⲟⲩⲛ?  
+DON > देना دینا denā دان dan donar **donate** נָתַן natán ⇔ nöten  
+DON ⇔ دادن dâdan δίδωμι dídōmi дати **dativ** dot давати davati **devote** 드리다 deurida ⲉϧⲟⲩⲛ?  
 
 [[𓂝]] ||give, put, place, appoint, cause, permit, grant|  
 
 𓂝 arm ⇔ brachio, [[bear]]  
-𓂝 берүү berüü baren биэр bier [[port]] بەرمەك‎ ber[[mek]] бээр beer [[bring]] (үү⋍ng) baillier 把 ba  
+𓂝 берүү berüü baren биэр bier [[port]] بەرمەك ber[[mek]] бээр beer [[bring]] (үү⋍ng) baillier 把 ba  
 
 𓂝 arm ⇔  
 𓂝 ⲙⲟⲓ , ⲙⲁ	 , m/i= , m/it= , moit= :	give, pay, fight; q. given,being upon  
 𓂝 ⲙⲟⲓ , ⲙⲁ   may,möge (given…)  
-𓂝 مَنَحَ‎ manaḥa !  
+𓂝 مَنَحَ manaḥa !  
 𓂝 მიცემა micema ?  
 
 𓇋 𓐝 𓅓 𓂝||(imperative) give !|Gimme! 𓐝𓅓𓂝 Mach!  

@@ -1,5 +1,5 @@
 [[𒀀]]𒇉 𒌓𒄒𒉣 ÍD.Buranun/Purattu  
-→ Hebrew: פְּרָת‎  
+→ Hebrew: פְּרָת  
 → Elamite: [[𒌑]][[𒅁]][[𒊏]][[𒌅]][[𒅖]] (ú-ip-ra-tu-iš) (perhaps)  
 → Old Persian: [[𐎢]][[𐎳]][[𐎼]][[𐎠]][[𐎬]][[𐎢]] (u-f-r-a-tu-u /Ufrātu/)  
 

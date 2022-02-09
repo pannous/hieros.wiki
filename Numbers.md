@@ -16,10 +16,10 @@ Coudée-turin Lineal (ruler)
 
 [𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱)  Numero = lumero @ Aragonese  
 [𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Numbirds နံပါတ် nampat  
-[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شماره‎ šomâre 数目 shùmù szám ∑ [sum](CON) संख्या saṃkhyā сан san  
-[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شنبه‎ [šambe](sambet) december  
+[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شماره šomâre 数目 shùmù szám ∑ [sum](CON) संख्या saṃkhyā сан san  
+[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شنبه [šambe](sambet) december  
 [𓍿](𓍿)[𓈖](𓈖) Zahl թիւ Teil tʿiw  
-𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < ha.safár סָפַר‎ < 𐎒𐎔𐎗 spr  ++++ ⇔ Ziffer spare super sprech …? <<<  
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < ha.safár סָפַר < 𐎒𐎔𐎗 spr  ++++ ⇔ Ziffer spare super sprech …? <<<  
 
 sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎  
 sumber⇔number  
@@ -31,7 +31,7 @@ sumero⇔numero
 ∑ compute, comme, kommt zu ... macht Zusam[men](Menge), Summe, count, compter ⇔ censor  
 [𓎸](𓎸) common Kommun Khnum (unite)  
 
-compute ⇔ [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic)  حَاسُوب‎ ḥāsūb חָשַׁב հաշիւ ha.[saper](savoir) 数 shu ⇔  
+compute ⇔ [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic)  حَاسُوب ḥāsūb חָשַׁב հաշիւ ha.[saper](savoir) 数 shu ⇔  
 
 𓊃𓊪[𓊗](𓊗) ⇔ [compute](Numbers) > count 计算 jìsuàn  
 𓊃𓊪[𓊗](𓊗) ⇔ 𓎛 𓋴𓃀𓐎 okubala,kubara 𓁹.𓐎𓏛  
@@ -49,7 +49,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 5 phntiu? [𓏆](𓏆)[𓈖](𓈖)[𓏏](𓏏) qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab [[ϯ]]ⲟⲩ  𓎼𓈖𓄡𓏏𓇼  
 6 sis	[𓋴](𓋴)[𓇋](𓇋)[𓋴](𓋴) ⲥⲟ[[ⲉ]]	ⲥⲟⲟ[[ⲩ]] cooyg@[coptic](coptic)		greek:shexa	 𒐋 šeššet@Akkad  seta@Arab  
 7 sevHwn [𓋴](𓋴)[𓆑](𓆑)[𓎛](𓎛)[𓅱](𓅱)	 ϣⲁϣϥⲉ svᵗšve 	greek:sebta?	七 qība seba@Arab  ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥  sephthen: sebt/cept 𓁶  
-8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة‎ ṯamāniya ṯ⋍f! 'samānā@Akkad  
+8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة ṯamāniya ṯ⋍f! 'samānā@Akkad  
 9 Poseidonon? [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓) #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
 10 µTen [[ⲓ]] 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 ⲙⲏⲧ 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent [𓏏](𓏏) ten [𒌋](Akkadian) "DON" dah@persi ma.dan მეათე 1/10  
 20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
@@ -86,8 +86,8 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 1 whone  𓅱𓂝  
 1 phoone   𓌡		T21 [har]poon  1 𓌠 bone [𓄹](𓄹) vs 𓌟  2  
 1 [[proto]] protho 𓇋 փետուր pʿetur   𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 primaeval (god) | Protheus [[𓇯]]𓀭 be[reshid](𒅗) בראשית first  
-1 first 𓇋 перо́  پر‎ par пъ́рви pǎ́rvi birinci@Turk ...  
-1 first בראשית  𓇋 = رِيش‎ rīš ⇔ rise, 𐇒[𓁶](𓁶)  𒅗 [[raš]] רֹאשׁ‎ rósh ration : head Fresse (vulgar)  
+1 first 𓇋 перо́  پر par пъ́рви pǎ́rvi birinci@Turk ...  
+1 first בראשית  𓇋 = رِيش rīš ⇔ rise, 𐇒[𓁶](𓁶)  𒅗 [[raš]] רֹאשׁ rósh ration : head Fresse (vulgar)  
 1 first [[𓇯]]𓏏 erst [[󴃙]]  
 1 pirmā 𓇋𓀁  पर्ण parṇá  
 1 fither 𓇋  
@@ -123,7 +123,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2 tawi 𓈇𓈃 dawlant(AR)=state tián 田 vs län.[DER|𓇾](DER|𓇾)  
 2 men 𒋰𒈫 MIN 门 門 mén zusammen [𓊃](𓊃)  𒋰dab double  
 2 nier 𐦊 2✕2@Sin > ńila  𐦊𐦊 4/0  
-2 zwei 𓊃 dzwo  𓊃 𓎡 𓂋 𓆭 ⋍= decor/zier/יטר‎[ע](ע)/ditcor  
+2 zwei 𓊃 dzwo  𓊃 𓎡 𓂋 𓆭 ⋍= decor/zier/יטר[ע](ע)/ditcor  
 2/½ dis 𓊃 sys ≠ syn ++  
 ½ demi 𓊃 semi ʤemi ≠ sym same ++ 𓄡≠𓏇 𓊃≠𓍿  
 3 𓏪 𓏥 𓏼 𓏨 S'men	-ismn -isn  some somne ☾☾☾ 三 sān  
@@ -156,7 +156,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 5 ⲡⲓⲉ  
 5 phnt	𓏅 𓏆𓈖𓏏	Pfund,front,pent,πέντε… 𓏺𓏺𓏺𓏺𓏺   Ⲧⲟⲩ ƒoyf  
 5 punch 𓏅 punsch panj  
-5 punch [𓂬](𓂬) πυγμή pugmḗ pugno panj πέντ[ε](ε) بونية‎ bonia  
+5 punch [𓂬](𓂬) πυγμή pugmḗ pugno panj πέντ[ε](ε) بونية bonia  
 5 point 𓂧 𓇋 𓏏  [sic] 𓇼 χoit 𓂭 point 5th order pent planet phunfth 5 五 wǔ 	PAN-theon 𓇼 = 5 AN 𓇻  
 5 quīnque •qⲓmq khamsa@Arab  
 5 chanith 𓂧𓇋𓏏 ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 djw dqujen 5 ?  'HandKante'  
@@ -174,7 +174,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 8 Ogdoad	𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓇋𓇋𓅱𓀭𓏪 	8 Gods vs En'Nead 9 Gods  
 8 oshamana #Hmnw ! 𓎛𓏠𓈖𓅱? 	Akkadian 'samānā shamanu tmanya  8-menno @ coptic  minor? vs  3 𓇡 Samen 'EŠ'𓐍𓂸𓏏 vs 7  
 8 Acha.many [[𓎛]]𓏠𓈖𓅱 𓎛⋍8  
-8 Has'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 𓃹𓏌𓊖 + 𓏠𓈖𓂝[𓊖]  Ḫmnw : Ashmunein الأشمونين‎‎ Ϣⲙⲟⲩⲛⲉⲓⲛ   ÀŠ (6) 𒐋+ MIN(2)𒋰𒈫 sASH  
+8 Has'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 𓃹𓏌𓊖 + 𓏠𓈖𓂝[𓊖]  Ḫmnw : Ashmunein الأشمونين Ϣⲙⲟⲩⲛⲉⲓⲛ   ÀŠ (6) 𒐋+ MIN(2)𒋰𒈫 sASH  
 8 hast.emen  acht.iemen @PERS  
 8 kahdeksan 2-10  yhdeksän = 1-10  vs seitsemän साथ𓊃 = 7 + 1? ≠ 𓋴𓏠𓈖 8  
 9 kadesh=neu/neun: 𓇷𓏏𓀭𓏥 Ennead (9 gods) 𓇷𓈖 new moon  
@@ -183,7 +183,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu 9 Ennead(9-Gods greekƒ!) ⇔ pvasser: duan 2x5 𓇽 = 10 ? 𓇷 Anubis? ⇔  
 9 yhdeksän = 1-10  
 9 དགུ dgu ⵜⵥⴰ tisʿa = 10-1 ⋍ 𑁣 = 90 (nein-ten;) negen++ 九 kiú [kur](kur) kilenc 10-1  
-10 𓎆 dash das dix تسعة‎ tisʿa = 10-1  
+10 𓎆 dash das dix تسعة tisʿa = 10-1  
 10 Ashera [[𒀭]] yishi 一十  
 10 Shin ⵜ vs sir 𑀓 = 4 @Brahmi  
 10 tent 𓎆   2nd order  [𓏏](𓏏) ten @ sumer ("DON")  
@@ -265,7 +265,7 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 [𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) qwn.nu.un.ter / [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) nu.mw.ba ?  
 𓎛 𓋴 𓃀 𓏴 fracture, fraction, [Count](https://en.m.wiktionary.org/wiki/حسب#Arabic), recon, think, break down  
 𓎛 𓋴 𓃀 𓏴 > hisz(p) credit cost:  
-𓎛 𓋴 𓃀 𓏴 > χρέωση chréosi charge חיוב‎ khiuv  
+𓎛 𓋴 𓃀 𓏴 > χρέωση chréosi charge חיוב khiuv  
 𓋴 𓃀 𓏴 sumptus 𓃀 𓋴 𓏴 price reversed  
 
 𒇻 𒈦 𒈧 goat ⇔ quat count / quadrat  
@@ -289,9 +289,9 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 [أعد](https://en.m.wiktionary.org/wiki/أعد) [[ready]] hott count  
 
 Enigma :  
-რიცხვი (ricxvi) = number rīm⇔[name](name) رقِم‎ ragim regime ριθμό rhythm  
-թվել  tʰəvɛl tala tell tall tæl Teil צאָל‎ tsol Zoll Zahl тоо թիվ tʿiv թիւ tʿiw aantal عَدَد‎ ʿadad getal tala(k) luku лік lik liczba helu अंक ãka [𓋹](𓋹)  
-מִסְפָּר‎ mispár 1 [Ziffer](Ziffer)  число́ (ru) n (čisló)  
+რიცხვი (ricxvi) = number rīm⇔[name](name) رقِم ragim regime ριθμό rhythm  
+թվել  tʰəvɛl tala tell tall tæl Teil צאָל tsol Zoll Zahl тоо թիվ tʿiv թիւ tʿiw aantal عَدَد ʿadad getal tala(k) luku лік lik liczba helu अंक ãka [𓋹](𓋹)  
+מִסְפָּר mispár 1 [Ziffer](Ziffer)  число́ (ru) n (čisló)  
 𓂋 αριθμός arithmós πλήθος plíthos poly Teil лік lik ellipse? αρι 𓂋 θμό ⇔ sum  
 
 𒍣𒈨𒌍 napišātum [☾☾☾](☾☾☾) 𒌍 šeššig 30 thirthyg dreißig|3☾ drei-si vs 60!!  
@@ -328,7 +328,7 @@ The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups o
 # abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
-ʾābāq (אבק‎) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  
+ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  
 
 The Sumerian abacus appeared between 2700–2300 BC. It held a table of successive columns which delimited the successive orders of magnitude of their sexagesimal (base 60) number system.[11]  
 

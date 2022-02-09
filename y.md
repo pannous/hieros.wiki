@@ -20,7 +20,7 @@ y ⋍ λ (ii⋍ll in Lloret, [[child]] )
 𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence  
 
 
-𓐍 𓇋 𓇋 𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child  𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד‎  
+𓐍 𓇋 𓇋 𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child  𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד  
 
 
 Adjectives  

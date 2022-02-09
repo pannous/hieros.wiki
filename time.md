@@ -13,7 +13,7 @@ time < tempora < zämpora [[𓊃]][[𓊪]][[𓊗]] > [[sambet]] zämän ዘመ�
 𓉔 𓂋 𓅱 𓇳 𓏤 | day, daytime | hRay > [[ray]]  
 
 𓊃 𓊪 𓊗 | occasion, chance, venture, success, condition | ^^  
-𓊃 𓊪 𓊗 | (as in two TIMES a day) times, twice | zp>ps>fs fois في‎ fi    -իցս -icʿs  
+𓊃 𓊪 𓊗 | (as in two TIMES a day) times, twice | zp>ps>fs fois في fi    -իցս -icʿs  
 𓊃 𓊪 𓊗 | (as in two TIMES a day) times | [[super]]>επί/PER @LAT > epí  επί=super  
 𓊃 𓊪 𓊗 | (as in two TIMES a day) times | zpheit > zeit 𓆳 𓏏 𓊗 ⇔ tit [[𓆴]] at [[𒌓]]  
 𓊃 𓊪 𓊗 | (as in two TIMES a day) times | zphero > ziffer [[numbers]] [[sphere]] [[𓇽]]  

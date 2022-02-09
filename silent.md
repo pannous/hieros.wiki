@@ -1,7 +1,7 @@
 𓎼 𓂋 𓀁 | silence | ⲭⲁ ⲣⲱϥ 
 𓎼 𓂋 𓀁 | silence | خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ ḵarasa 𓎼 𓂋 𓍅 𓀁 lie  
 𓎼 𓂋 𓀁 | silence | chalāre խաղաղ xałał kluss χαλάω khaláō [[calm]] silent 
-𓎼 𓂋 𓀁 | silence | خاموشی‎ khâmuši xâmuši ख़ामोशी xāmośī
+𓎼 𓂋 𓀁 | silence | خاموشی khâmuši xâmuši ख़ामोशी xāmośī
 
 𓎼 𓂋 𓀁 | silent | αθόρυβος athóryvos αθόρυβα ⲁⲑⲣⲱϥ “mouthless”
 𓎼 𓂋 𓀁 | silent | PIE *h₁rem- > آرام ârâm
@@ -118,7 +118,7 @@ Keep in mind that there are and where many sounds/phonemes which are foreign to 
 
 coarse = heiser  
 घोड़ा (ghoṛā) = horse < *ghordaq? घोटक  
-סוסיא‎ m (sūsyā’)  
+סוסיא m (sūsyā’)  
 
 
 

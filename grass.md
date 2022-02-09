@@ -1,6 +1,6 @@
 # grass  
 
-𒃻 [[𓆰]] GAR [[grass]] ⇔ gerste 𓌽 ঘাস ghaś gesh حَشِيش‎ ḥašīš hashish  
+𒃻 [[𓆰]] GAR [[grass]] ⇔ gerste 𓌽 ঘাস ghaś gesh حَشِيش ḥašīš hashish  
 
 𓁸 𓏥 ሣዕር śāʿər 𐎘𐎍𐎘 Scheer [[s]][[hair]] ⲥⲓⲙ •ćerma ⇔  
 
@@ -15,10 +15,10 @@
 𓍲 𓈖 𓏌 𓏲 𓁸		hair, grass	Schnüren  
 𓍲 𓈖 𓏮 𓁸 𓏥		hair, grass	σχοινίον=cord,robe Schnitt shairen char / chaors / 𓍲grass  
 𓍲 𓈖 𓏮 𓁸 𓏥		hair, grass	σχοινίον Schnitt ⇔ tṛ́ṇa trenn  
-𓍲 𓈖 𓏮 𓁸 𓏥 چمن‎ čaman Grün үлән ülän Alm  
+𓍲 𓈖 𓏮 𓁸 𓏥 چمن čaman Grün үлән ülän Alm  
 𓍲 𓈖 𓏮 𓁸 𓏥 жоми žomi [[𓊃]] Zimmer (common earth floor)  
 𓍲 𓈖 𓏌 𓏲 𓁸 heinä [[Heu]]  
-𓍲 𓈖 𓏮 𓁸 Schnitt > geot cut խոտ xot >  sod Sode 草 chāu سبزه‎ sabze (green)  
+𓍲 𓈖 𓏮 𓁸 Schnitt > geot cut խոտ xot >  sod Sode 草 chāu سبزه sabze (green)  
 
 Akkadian: 𒌑𒇷𒀀𒊬 dīšu ⇔ dresch thresh tṛ́ṇa 𓍲𓈖𓏌𓏲𓁸  
 
@@ -27,6 +27,6 @@ Akkadian: 𒌑𒇷𒀀𒊬 dīšu ⇔ dresch thresh tṛ́ṇa 𓍲𓈖𓏌𓏲�
 unlikely relationships:  
 
 𓍲 𓈖 𓏮 𓁸 𓏥  нөтә nŭatĕ  
-𓍲 𓈖 𓏮 𓁸 𓏥  ᎧᏁᏍᎦ kanesga نجيلة‎ negila  
+𓍲 𓈖 𓏮 𓁸 𓏥  ᎧᏁᏍᎦ kanesga نجيلة negila  
 
 𓆶 𓇋 𓇋 𓏜		(adj. and v.) young, fresh (of water)	'reinphyt' : rein water ⇔ rain  

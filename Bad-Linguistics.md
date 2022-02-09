@@ -31,7 +31,7 @@ Linguists seem to have forgotten the messy nature of language and now reject the
 αἶσχος aἶskos “shame”  
 𐌰𐌹𐍅𐌹𐍃𐌺𐌹 aiviski “shame”  
 
-شرم • šarm शर्म śarma 𐭱𐭥𐭬‎ (šarm) from Avestan 𐬟𐬱𐬀𐬭𐬆𐬨𐬀‎ fšarəma shame  
+شرم • šarm शर्म śarma 𐭱𐭥𐭬 (šarm) from Avestan 𐬟𐬱𐬀𐬭𐬆𐬨𐬀 fšarəma shame  
 shame sharm Scar.mak Schaden scar.done scar.do hurt  
 شرم • šarm shame (⇔harm ok, but shame not lil)  
 
@@ -95,8 +95,8 @@ https://en.wiktionary.org/wiki/aigre#Old_French
 https://en.wiktionary.org/wiki/invective#English ok but also VOC:voice!  
 colete ժիլետ žilet < γιλέκο giléko > yelek@Turk vs (<,<)  
 
-jar < Arabic جَرَّة‎ (jarra, “earthen receptacle”) < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe  
-غُرْفَة‎ (ḡurfa, “cup or dipper”), from غَرَفَ‎ (ḡarafa, “to ladle”)  
+jar < Arabic جَرَّة (jarra, “earthen receptacle”) < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe  
+غُرْفَة (ḡurfa, “cup or dipper”), from غَرَفَ (ḡarafa, “to ladle”)  
 
 ```  
 Celtic and Germanic isoglosses are a priori suspect, because there was no independ- ent Germano-Celtic proto-language; similarities between the two branches can only indicate one of the following three relations: 1) Indo-European archaisms that were coincidentally preserved in Germanic and Celtic only; 2) borrowing from Celtic into Germanic or vice versa, and 3) shared contact with a third lan- guage.  
@@ -125,7 +125,7 @@ ts=c/q BAD orthography in [[Tocharian]] : unnecessarily alienates sister languag
 
 https://www.reddit.com/r/etymology/comments/nz5avj/today_i_learned_that_jubilee_and/?utm_source=share&utm_medium=ios_app&utm_name=iossmf  
 
-बूर्यते būryate ब्रूयते brūyate  ब्रू brū < *mlewH- “[[say]]” ܐܡܪ‎ 'émar ambira WTH  
+बूर्यते būryate ब्रूयते brūyate  ब्रू brū < *mlewH- “[[say]]” ܐܡܪ 'émar ambira WTH  
 
 
 Hieroglyphic [[name]]s are **not** suitable for language familiy identification!  

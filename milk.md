@@ -16,7 +16,7 @@ Sahidic: ⲉⲣⲱⲧⲉ m (erōte) 𓇋𓂋𓏏𓏏𓏈 > latte 𓂋𓏏𓏏�
 Sour MILK ⇔ stir?  
 Egyptian 𓊃𓄡𓂋𓂒 schir ϩⲱⲣ  
 Coptic: ⲉⲣⲱϯ шура šurote > erote  
-Persian: شیر‎ (šīr)  
+Persian: شیر (šīr)  
 Tajik: шир (tg) (šir)  
 шура (šura) ⇔ sour  
 γάλα (jaira) ⇔ quirl  
@@ -25,8 +25,8 @@ Assamese: গাখীৰ gakhir
 𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Käse! ++ / ⇔ Gänse :)  
 𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Šīr (شیر) ^^ dough :(  
 
-𓊃 𓄡 𓂋 𓂒 milk	شیر‎ šir шура šura შურ šur саар saar < сағарға (sağarğa খিৰোৱা (khirüa)  
-𓊃 𓄡 𓂋 𓂒 sağarğa খিৰোৱা khirüa > curdle ⇔ yoghurt *jog-urt  <=> یوغمق‎ yuğmak, “to thicken, curdle, clot”  
+𓊃 𓄡 𓂋 𓂒 milk	شیر šir шура šura შურ šur саар saar < сағарға (sağarğa খিৰোৱা (khirüa)  
+𓊃 𓄡 𓂋 𓂒 sağarğa খিৰোৱা khirüa > curdle ⇔ yoghurt *jog-urt  <=> یوغمق yuğmak, “to thicken, curdle, clot”  
 𓊃 𓄡 𓂋 𓂒  > semilk sēmḑa ṣ̌oma Sahm⇔Sahne esumyiŋk ksamˀesk kSiiram Rahm  
 𓊃 𓄡 𓂋 𓂒   sēmḑa < symdud 𓂒𓂒 [[tit]]  
 
@@ -49,10 +49,10 @@ Indonesian: susu (id)
 Kazakh: сүт süt [[schütt]] (drink) ⇔ Sud, [[sooth]]?  
 
 **Kalb** gelabt geleckt @ Kuh**Lab**, γάλα gála, γαλαξ, GaLax,laktose,letse,latte 𓂋𓏏𓏏𓏈 (milk)  
-Hebrew: חָלָב‎ (he) m (khaláv) half&half  
-Arabic: حَلِيب‎ (ar) m (ḥalīb), لَبَن‎ (ar) m (laban)  
-Egyptian Arabic: لبن‎ m (laban)  
-Phoenician: 𐤇𐤋𐤁‎ (ḥlb)  
+Hebrew: חָלָב (he) m (khaláv) half&half  
+Arabic: حَلِيب (ar) m (ḥalīb), لَبَن (ar) m (laban)  
+Egyptian Arabic: لبن m (laban)  
+Phoenician: 𐤇𐤋𐤁 (ḥlb)  
 Ugarit: 𐎈𐎍𐎁 ḥlb !  
 
 GaLax vs MaLax µ.leche MuhLiquor mléko 𐌼𐌹𐌻𐌿𐌺𐍃 miluks Milk  

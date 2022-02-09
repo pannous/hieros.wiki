@@ -15,7 +15,7 @@
 
 
 
-From Middle High German ver-, from Old High German far-, from a mixture of Proto-Germanic *firi-, *fra-, *furi- and other similar particles. Cognate with English for-, Dutch ver-, Yiddish פֿאַר־‎ (far-), Gothic 𐍆𐌰𐌹𐍂- (fair-), 𐍆𐌰𐌿𐍂- (faur-), 𐍆𐍂𐌰- (fra-), Latin per-.  
+From Middle High German ver-, from Old High German far-, from a mixture of Proto-Germanic *firi-, *fra-, *furi- and other similar particles. Cognate with English for-, Dutch ver-, Yiddish פֿאַר־ (far-), Gothic 𐍆𐌰𐌹𐍂- (fair-), 𐍆𐌰𐌿𐍂- (faur-), 𐍆𐍂𐌰- (fra-), Latin per-.  
 
 It belongs to the Eurasian [[Proto]] pro per for für … preposition cluster with slightly different connotations ⇔ fore  
 

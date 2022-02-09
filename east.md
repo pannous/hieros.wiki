@@ -14,7 +14,7 @@
 
 𓇼 𓄿 𓇳 dawn, morning  
 
-𓐍 𓆼 𓋴 𓏏 𓈉 | far-east? | Karsax خاور‎ խաւար xawar xâvar=east/sun/west(obsolete) ;) ⇔ caspia?  
+𓐍 𓆼 𓋴 𓏏 𓈉 | far-east? | Karsax خاور խաւար xawar xâvar=east/sun/west(obsolete) ;) ⇔ caspia?  
 
 
 Lebanon 𓂋𓏠𓈖𓈖𓈉 old form Ruben? Rugammon El'Gammon > Canaan? ⇔ Rwanda?  

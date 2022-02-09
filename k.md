@@ -1,7 +1,7 @@
 K [𓎡](𓎡) > Ϭ c > σ s  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Demotic-character-k.png/57px-Demotic-character-k.png)  
 
-Ⱌ   Ci  Ц   /t͡s/   Tsi         Final form of Hebrew tsade ץ‎[30]  
+Ⱌ   Ci  Ц   /t͡s/   Tsi         Final form of Hebrew tsade ץ[30]  
 
 [[𓊖]] [[KUR]] [[𓌨]] CHR [[𓐍]] KR ↔ Ḫ [[𓎛]] 𓎼 𓍱  
 
@@ -13,7 +13,7 @@ K [𓎡](𓎡) > Ϭ c > σ s
  ká [[𒆍]] gate [[口]] [[𓉪]] [[𓉫]] [[𓊀]]  
  ku [[𒆪]] qva? 口 karo 𓎡  
  ka [[𒅗]] kǒu 口 𓂋  
- kú/GU7 [[𒅥]] kau : eat אָכַל‎  
+ kú/GU7 [[𒅥]] kau : eat אָכַל  
  kim [[𒁶]] [[Kin]], [[com]]  
 
 phone | sign | meaning  

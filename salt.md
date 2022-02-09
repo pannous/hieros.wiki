@@ -22,8 +22,8 @@ diêm 盐 sīⁿ --
 
 皿 <?> [[𓆷]][[𓈗]] salt-pen  
 
-მარილი marili 𓈗 melħ  מלח‎ mel ملح‎ mil ⇔ 'Mehl'  
+მარილი marili 𓈗 melħ  מלח mel ملح mil ⇔ 'Mehl'  
 
-duz تُوزْ‎ tūz 'dust'  
+duz تُوزْ tūz 'dust'  
 
 உப்பு (s)uppu @ [[soup]]  

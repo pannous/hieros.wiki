@@ -22,7 +22,7 @@ PEŠ3	| [[𒈠]] | •pas…? •fisher
 PEŠ4	| [[𒊯]] |  
 PEŠ6	| [[𒆓]] | 1. fish 2. KAD : gather  
 PEŠ13	| [[𒊴]] | ŠA×TUR  
-PI	| [[𒉿]] | lip ⇔ 𐬀𐬞‎ ap < αββο  < 𒉿𒀀𒋻 ⋍ 𓎛 𓃀 𓃀 𓏏 𓈗 [[💧]]  
+PI	| [[𒉿]] | lip ⇔ 𐬀𐬞 ap < αββο  < 𒉿𒀀𒋻 ⋍ 𓎛 𓃀 𓃀 𓏏 𓈗 [[💧]]  
 PI4	| [[𒅗]] | person pe.raš / parle  
 PU3	| [[𒅤]] | person pe.raš / parle ⇔ lip  
 PIL	| [[𒉈]] | pyro : fire  

@@ -14,7 +14,7 @@ vihreä verde virtue ⇔ [g]reen=fresh,rein
 wꜣḏ wet ħadra hydro? fresh reeds rax  
 갈매 galmae green glow ⽉  
 초록 chorok  
-ירק‎ irq,warqu 1/green  
+ירק irq,warqu 1/green  
 
 glow  
 YELLOW:  

@@ -111,7 +111,7 @@ IR|𓄭|𒅕|*earth! ask|𓄭𓂋𓇋𓇋 ++ terra 3 [𓇾](𓇾)
 SAḤAR|𓊃𓀀𓏤|𒅖|'syrer': officials summer shen 𓈉 kuš7 šuš3  
 šàr|𓀭|𒈗|Zar sir schar𓊃𓆰𓏤! ++  
 DUG/TUG|𓆓𓂧|𒅗|talk++ djucheir| ⇔ 𒂊 𓌃𓂧𓏲𓏏𓏮 𓌃𓅓𓂧𓅱 mwodug  
-pû/KA||𒅗|𐎔𓊪 pho 口 kǒu mouth!| פֶּה‎ (pe) fam(outh)!  
+pû/KA||𒅗|𐎔𓊪 pho 口 kǒu mouth!| פֶּה (pe) fam(outh)!  
 GU||𒅥|GU⋍Kau! 𒅗|eat graze 𒃻aklu?  
 (pû)UŠ11|𓂸𓏏𓏲!|𒅜|poison|++  
 UŠ(pû/KA)|𓂐𓎼|𒅜|'spit/spell|Spucke+++  
@@ -141,7 +141,7 @@ MAḪ|[𓌳](𓌳)[𓅱](𓅱)𓃬|𒈤|𒌨𒈤 Puma
 lābu|[𓌳](𓌳)[𓅱](𓅱)𓃬|𒊊|Löwe,lion|*labiʾ PIRIG⇔ (leo)[parther](parther)  
 ME|𓃹𓏶|𒈨|AM/BE𓃀 +++  
 mūšu|𓅓𓐍|𒈪|*maš- mid-night  
-šinā|𓌢|𒈫| ꜩwin|2 [MIN](MIN)| twin zwein kin ++   𐤔𐤍𐤌‎ 𐎘𐎐 תְּרֵין‎  
+šinā|𓌢|𒈫| ꜩwin|2 [MIN](MIN)| twin zwein kin ++   𐤔𐤍𐤌 𐎘𐎐 תְּרֵין  
 šemu|𓊗|𒈬|time|year šumu🌣 *šim- “name” samk:live [𓋹](𓋹) 𓊃𓊪𓊗  
 šattu|𓍷|𒈬|chatulle|name|⇔ at saat time  
 Nam|𓊁|𒉆|order/testament|name?|vs rta writa++  
@@ -218,7 +218,7 @@ RU||𒊒|re runter šub|++--
 SHE||𒊺|[𓇔](𓇔)southern barley|Schwämmer? Februar 彡巛川三山 chu shu shān 𓏅?[𓇗](𓇗) --  
 aḫu||𒋀|Achim |**[Arn](Arn)** kin brother  
 ŠEŠ||[[𒋀]]|[[𓌢]]𓏏 sister| [gyneth](Genesis) Genesis  
-qarnu|[𓄌](𓄌)|𒋛|qHorn |⇔]]corner]] | ܩܪܢܐ‎ (qarnā), Ugaritic 𐎖𐎗𐎐 (qrn), Arabic قرن‎ (qarn) ker.as  
+qarnu|[𓄌](𓄌)|𒋛|qHorn |⇔]]corner]] | ܩܪܢܐ (qarnā), Ugaritic 𐎖𐎗𐎐 (qrn), Arabic قرن (qarn) ker.as  
 qarnu|[𓄏](𓄏)𓂷|𒋛| finGern𓂭𓏤||𓂷𓈒𓏥 grains ⇔ carne 𓂓𓄿𓏲𓏳𓏥 eat/food  
 SI|[[𓄋]]|𒋛|σiΓ 𒈣=ship⇔𒈠| [𓏶](𓏶)[𓇬](𓇬)[𓏏](𓏏)[𓀁](𓀁) Essen| Sieden sé=ZI⇔ziegen? 𓄋ψ⇔speer?  
 būdu|[[𓊅]]|𒋞|abode Baut|brick build...  
@@ -226,7 +226,7 @@ MURGU|[𓏠](𓏠)|[[𒋞]]|[𓏠](𓏠)! GeMauern 𓌻
 SIG4|[[𓊅]]|𒋞 |Ziegel|𓊅6? shoulders 2?  
 SÍK|[𓋳](𓋳)|𒋠| Zeugs| ⇔SIG4𒋞𓏠Zug!  
 šārtu|𓎛|𒋠|sHaar hair|Schär-Wolle|⇔𒊹  
-nadānu||𒋧| נָתַן‎ nāṯan| give| donner?  
+nadānu||𒋧| נָתַן nāṯan| give| donner?  
 ŠÚM||𒋧|⇔∑10*10:[100](100) 𓃡𓍢cent ϢⲎⲦ|onion?  
 TA|𓀾|𒋫|𓏏𓇋𓏏𓂇 Teil?Tom? |𓐝𓏤 𓐪𓂧𓏌𓏛𓏥 form 𓈎𓇋𓀾𓏜?  
 dáb|𓏮|𒋰|double| 𒈫 ꜩwin/sin DI/ṭi 𒁲 trial/𓊵𓏏𓊪  
@@ -256,11 +256,11 @@ urud|𓈔𓏤𓈓𓏸|𒍏| pures Erz++ ♀🜠🜢🜣 ⇔ bara 𖧂POON ♀Ven
 URI|𓊖| 𒌵𒆠|Urkidu akkadû| Akkadian   (+jar 𓏌urn?) ⇔ *Urdu  
 UN|𓈋|𒌦|Kar>kalam:country|country (of Sumer) 𓇾𓈉  
 ĝeš|[𓂸](𓂸)|𒍑|Geschlecht (male)|GÌŠ  NITA…  
-išaru|[𓂺](𓂺)|𒍑| ψišaru/zikaru *ðikar(sem)| 𐎏𐎋𐎗 (ḏkr) Decker دكر‎ זָכָר‎  
+išaru|[𓂺](𓂺)|𒍑| ψišaru/zikaru *ðikar(sem)| 𐎏𐎋𐎗 (ḏkr) Decker دكر זָכָר  
 ZI|𓂺|𒍣|erection 𓂺 | 𒉺+𒊺SHE⋍pišar(napištu qed)  
 ZI|𓂺|𒍣|*Essenz𓂺𓃶𓋹 ʿsanti.al| ⇔ 𓋴𓈖𓃀𓏜  
 ZI|𓃶𓋹|𒍣|𐎕𒊺⋍Ziege?  𓋹 szankti 𒋾 TI 𒁲 LIFE|𒍣healthy hals  
-enzu|[𓃶](𓃶)|𒍚|αἶγες 𐎓𐎇 ain+ze “she-goat” عَنْز‎ ʿnz|ancient 𒌌 aged goats  (U+GUD)  
+enzu|[𓃶](𓃶)|𒍚|αἶγες 𐎓𐎇 ain+ze “she-goat” عَنْز ʿnz|ancient 𒌌 aged goats  (U+GUD)  
 ZA||𒍝|4 Zahn| 𒇹⋍𒐼 SAR GAR QVAR(ter) 𒇹limmu2  
 Sankara?|𓋹|𒍟|Za*Kur square?|++  
 ZÍZ||𒍩|emmer/wheat?|6?| work team?  

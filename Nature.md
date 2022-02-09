@@ -10,9 +10,9 @@
 *   𐏏 nature =	𐎐Na 𒌍 Shur 30 /  Earth ‘eš’ 𒐁𒌍 'BUUMISH' ?  
 *   鹰鸟 ên-tiâu niao.diao 鸟雕 vulTure/eagle 𓅲[𓅂](𓅂)[𓄜](𓄜)[𓄛](𓄛)  
 *   𓅐 Nature [vulture](https://en.wiktionary.org/wiki/vulture#Translations) ⋍= 𓄿 [eagle](https://en.wiktionary.org/wiki/eagle#Translations):  
-*   𒈾𒀾𒊒 (našru) 𐎐𐎌𐎗 (nšr) نسر‎ m (nesr) נשרא‎ m (nišrā’) ንስረ (nəsrä) ⇔ [mizraim](mizraim)  
+*   𒈾𒀾𒊒 (našru) 𐎐𐎌𐎗 (nšr) نسر m (nesr) נשרא m (nišrā’) ንስረ (nəsrä) ⇔ [mizraim](mizraim)  
 *   𒀭𒈾𒀸 annaš (naut⇔mêre!) [mother]  
-*   𓅐 ≠ 𓄿 Aar.[gul](gul) արծուի (ar[cui](cui)) eagle aquila ˋⲁϧⲱⲙ عُقَاب‎ ʿuqāb? qartal دال‎ (dâl) 𓅲[𓅂](𓅂)[𓄜](𓄜)[𓄛](𓄛)  
+*   𓅐 ≠ 𓄿 Aar.[gul](gul) արծուի (ar[cui](cui)) eagle aquila ˋⲁϧⲱⲙ عُقَاب ʿuqāb? qartal دال (dâl) 𓅲[𓅂](𓅂)[𓄜](𓄜)[𓄛](𓄛)  
 *   𓅐 = Geier [[Gaia]] (Mutter Erde für [Ger](Kur)manen) Geo Geb Ki Nin.Kurshag [Earth Goddess](https://en.wikipedia.org/wiki/Earth_goddess)  
 *   Nut 𓈖𓏏𓂋𓏯[𓅐](𓅐) sky goddess!! Conflicting system see [[Kartvelian]] [[cosmos]] [[Georgian]] [[cosmology]]  
 *  Mother [Nügua](https://en.wikipedia.org/wiki/N%C3%BCwa)  
@@ -24,5 +24,5 @@ Vultures feature _very_ prominently in the iconography of Gobekli Tepe, Çatalh�
 
 [[Neolithic]] cult of exhumation! Let Mother Nature eat the flesh of ancestors.  
 
-𓈖𓉔𓏏𓆭		(sycamore) tree 	ニ ni nahtree@nature  чинар çinar چنار‎ čenâr ճանդարի čandari “plane tree” ⇔ canada  
+𓈖𓉔𓏏𓆭		(sycamore) tree 	ニ ni nahtree@nature  чинар çinar چنار čenâr ճանդարի čandari “plane tree” ⇔ canada  
 πλάτανος plátanos ⇔ platt Blatt plant  

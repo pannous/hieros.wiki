@@ -26,18 +26,18 @@ but not shell scallop skull σκληρός "hard" σκελετός σκέλλω 
 [causative](causative) of halt ⇨ s'halt : shelter / shield  
 
 
-gar(ready) gären" Garum, Vinegar ⇔ a'gjar sour sauer @ jar < Arabic جَرَّة‎ (jarra) < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe  
-غُرْفَة‎ (ḡurfa, “cup or dipper”), from غَرَفَ‎ (ḡarafa, “to ladle”)  
+gar(ready) gären" Garum, Vinegar ⇔ a'gjar sour sauer @ jar < Arabic جَرَّة (jarra) < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe  
+غُرْفَة (ḡurfa, “cup or dipper”), from غَرَفَ (ḡarafa, “to ladle”)  
 slurp Schlürfen ⇔ aQua.phore  
 S-*-r-f :  
 𓋴 𓅨 𓂋 𓇋 𓈗 𓀁||drink  
 𓋴 𓏴 𓂋 𓇋 𓈗 𓏲 𓂧 𓆑 𓂻||drink  
 
-ش ر ف sharif honor, noble @[[shar]] => [[sir]] ≠ sheriff (shire +‎ reeve < scīr ġerēfa:(Kur)Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
+ش ر ف sharif honor, noble @[[shar]] => [[sir]] ≠ sheriff (shire + reeve < scīr ġerēfa:(Kur)Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
 sounds reasonable. If not related, the term was likely **enforced** by semitic/hindi... speakers  
 
 ### enforcement  
-if a native community has no preference for competing words than foreign communities influence and select the preferred word which has the closest perceived relative in their native language. sheriff (shire +‎ reeve) ⇔ sharif Might be an example  
+if a native community has no preference for competing words than foreign communities influence and select the preferred word which has the closest perceived relative in their native language. sheriff (shire + reeve) ⇔ sharif Might be an example  
 
 ### other good linguistics:  
 A very useful contribution is the collection of corpora:  

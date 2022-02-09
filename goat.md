@@ -23,7 +23,7 @@ the connection between bock and bos or goat and cattle becomes apparent:
 
 коза koza geiz 𐌲𐌰𐌹𐍄𐍃 (gaits), γίδα (el) f (gída), γίδι (el) n (gídi) Geiss geiz ziga reverse : Ziege, Geiß kecske geit  
 koza kozel казёл m (kazjól) каза́ f (kazá) kòza გაზაჼ (gazã) газа gaza ဆိတ် hcit Estonian: kits  
-κατσίκα katsíka качака (kač̬ak̬a) ქოშიკი (košiḳi) ქოშატი (košaṭi) [[ge]]ziege سخل‎ saχel ?  
+κατσίκα katsíka качака (kač̬ak̬a) ქოშიკი (košiḳi) ქოშატი (košaṭi) [[ge]]ziege سخل saχel ?  
 
 
 着 zhao @ zhao.kur.os zagros -- Sagartians 𐎠𐎿𐎥𐎼𐎫 Asagarta  
@@ -37,7 +37,7 @@ Following this observation, can we find goat < caput, sheep < Schopf?
 
 𓋴 [[𓃜]] [[𓃛]] [[sheep]]  
 
-Goat < [[kurd]] karitsa خَرُوف‎ ḵarūf gwidr 𐍅𐌹𐌸𐍂𐌿𐍃 wiþrus widder ⇔ Futter? feet?  
+Goat < [[kurd]] karitsa خَرُوف ḵarūf gwidr 𐍅𐌹𐌸𐍂𐌿𐍃 wiþrus widder ⇔ Futter? feet?  
 Goat ⇔ [[Lamm]] Lämmer 𐎛𐎎𐎗 ỉmr  𓂋?  
 
 𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ibra ewe bock > 𓃀 𓃙 berx [[lamb]]  
@@ -45,7 +45,7 @@ Goat ⇔ [[Lamm]] Lämmer 𐎛𐎎𐎗 ỉmr  𓂋?
 bock > αἴξ ?  
 𓃵 ibex bok Bock באָק بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi  
 𓃶 αἴξ aíx այծ ayc αἶγες عنزة ʿanze 𒍚 enzu 𓇬 #wn 𓇬𓈋𓏌 𒍚 ÙZ uzud antx ahuntz@Basque! ⇔ مَاعِز māʿiz ಮೇಕೆ mēke ⇔ mbuzi  
-𓃶 αἴξ [[ma]]uz مَاعِز‎ māʿiz עֵז ez āzis ožka ožys эчки eçki ئۆچكە‎ öchke  echki өшкү öşkü  
+𓃶 αἴξ [[ma]]uz مَاعِز māʿiz עֵז ez āzis ožka ožys эчки eçki ئۆچكە öchke  echki өшкү öşkü  
 𓃙 агнѧ agnę (lamb)  
 𓃶 •nagar 𓈖 𓂋 𓄫 𓏲 𓄀 ibex •aïngagross αίγαγρος ⇔ 牛  
 
@@ -55,7 +55,7 @@ kid 𓄡 𓄡𓇋𓇋𓂋𓏏𓀔 [chird](child) [[PRO]]creation
 𓐍𓏤[[𓀔]] child  
 𓎡 𓏏 𓅪 | youth | KID 𓅪 Kindheit  
 
-Ziege@Zagros ציג‎  
+Ziege@Zagros ציג  
 
 The wild bezoar ibex of the Zagros Mountains is the likely original ancestor of probably all domestic goats today.[6]  
 
@@ -66,7 +66,7 @@ Historically, goat hide has been used for water and wine bottles in both traveli
 
 
 羊 yáng [[𓃶]] αἶγες 𓃶𓋩𓋹 ankh  
-羊着 yáng-zhao1/zhao2/zhe/zhu4/zhuo2  enzu 𒍚 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز‎ ʿnz <?> *h2eǵ hēcen  
+羊着 yáng-zhao1/zhao2/zhe/zhu4/zhuo2  enzu 𒍚 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز ʿnz <?> *h2eǵ hēcen  
 手 shǒu : Schaf(t) 𓃙  ⇔ Schäfer ⇔ √capr+√[[horn]] ? κάπρος caper gabor gafr hæfer  
 [生](生) shankh 𓋹𓃶𓋩 > zinga > ziga Ziege δίζα OE ticcen  
 𐂇 ram/bock|𐂆eve|𐀥 we⋍ovis|sheep  

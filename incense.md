@@ -12,7 +12,7 @@ sense, scent, zünd, kindle 𓌢  θυμ
 𒆪 𒌓 𒊑 𒉏  
 Qn δ r num  Qutrēnum  
 
-któyres  קטורת‎ incense kadilo  
+któyres  קטורת incense kadilo  
 
 𓊹 𓌢 𓏏 𓂋 𓆴 𓈒 𓏥 =  
   𒋻 𒆸 𒉡  

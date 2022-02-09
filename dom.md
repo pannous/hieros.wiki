@@ -16,7 +16,7 @@ DOM/DON/Deen = Judge
 𐎏𐎐 /d-n/ "judgment, case, sentence" [[DOOM]],[[deem]],[[deen]],[[don]] **𐌳𐍉𐌼**𐌾𐌰𐌽  
 
 Akkadian: 𒁕𒀀𒀀𒉡𒌝 m (dayyānum)  
-Arabic: (indefinite) قَاضٍ‎ m (qāḍin)  
+Arabic: (indefinite) قَاضٍ m (qāḍin)  
 Armenian: դատավոր (hy) (datavor) ⇔ datum !?  
 Azerbaijani: hakim (az) ?  
 Danish: dommer  
@@ -32,7 +32,7 @@ Egyptian: # sḏmw >
 Macedonian: судија sudija[[ma]]  ⇔ sḏmw  
 Kyrgyz: судья sudʹya  
 Turkmen: sudýa,  
-Uyghur: قازى‎ sodiye  
+Uyghur: قازى sodiye  
 
 
 𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | chastise = 𓏏 𓍚 दण्ड daṇḍa दम dama दण्ड daṇḍ DON denā = punish  
@@ -55,7 +55,7 @@ Gothic 𐌳𐍉𐌼𐌾𐌰𐌽 dōmjan
 Ugaritic: 𐎄𐎐 (dn)  
 
 Greek: δικάζομαι (dikázomai)  
-Arabic: حَكَمَ‎ (ar) (ḥakama)  حْكم‎ (ḥkəm)  
+Arabic: حَكَمَ (ar) (ḥakama)  حْكم (ḥkəm)  
 
 𐌱𐌹𐌳𐍉𐌼𐌾𐌰𐌽 to judge ⋍ [[be]]denken [[𓄣]]𓏤  
 

@@ -2,8 +2,8 @@
 𓅱 𓊪 [[𓄋]]||open|upen = open / cui.open ++  
 𓄋 𓊪 𓏴||open, open up, inaugurate, part, separate, divide, judge, discern, distinguish, take|  
 𓎛𓊪𓂧𓂐 apertus 𓉐 (Apparat zum Mund öffnen)  
-𒁁 BÀD باز‎ bâz բաց bacʿ 'part เปิด bpə̀ət patúakh [[open]]  
-𒁁 apart opened فتوح‎ aftūḥ offen  
+𒁁 BÀD باز bâz բաց bacʿ 'part เปิด bpə̀ət patúakh [[open]]  
+𒁁 apart opened فتوح aftūḥ offen  
 [[𒀊]] ab opening  
 𓃹 𓉿||open up| hoppen obun(ny) ++  
 𓃹 𓈖 𓉿 𓂡||open, open up, rip open|'oppen  

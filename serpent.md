@@ -24,7 +24,7 @@ bunt < phantasma @ [[Punt]]
 bunt ⇔ panta 𓎟 poly particoloured?  
 
 𓈖 𓇋 𓎡 𓆙  | a serpent demon | > नाग nāgá  
-𓈖 𓋴 𓂋 royal serpent : Nager=[[snake]]@PIE नाग nāgá נָחָשׁ‎ nakhásh nyoka@Bantu anguis snákur  
+𓈖 𓋴 𓂋 royal serpent : Nager=[[snake]]@PIE नाग nāgá נָחָשׁ nakhásh nyoka@Bantu anguis snákur  
 𓈖 𓊃 𓂋 𓏏 𓆘 |  royal serpent  | Nazareth?  ⇔ azur (royal blue/red)  
 𓈖 [[𓄓]] 𓊃 𓂋 𓏏 𓆗 | royal serpent|  
 
@@ -48,7 +48,7 @@ SÍR 𒁍 syringe 𒋤 serpent [[𒈲]] [Mu](ma)š…
 ثُعْبَان ṯuʿbān Thuban 𓆑 ⇔ tube tubus tuba tībia (pipe) ?  
 
 <?>  
-𓋴 𓆓 𓃀 𓉽 𓏝  opposition, guilt, ill-will |  ذنب‎ zanb ⇔ ذَنْب‎ m ḏanb +++ گناه‎ gonah ?  
+𓋴 𓆓 𓃀 𓉽 𓏝  opposition, guilt, ill-will |  ذنب zanb ⇔ ذَنْب m ḏanb +++ گناه gonah ?  
 𓋴 𓆑 𓍿 𓎯 | oil? | ^^ Saft +++ ⇔ s-r-p 𓆑 serpent[juice] ⇔ [[sirup]]  
 𓋴 𓂋 [[𓆑]] 𓊮 𓏜 sleep ⇔ Schlange  
 𓋴 𓂋 𓆑 𓊮 hot scharf!  ⇔ charm gvrm  

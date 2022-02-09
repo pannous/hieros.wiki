@@ -4,5 +4,5 @@
 
 ⇔  
 𒆍 bābu (door)  
-𓉐 باب‎ bāb  
+𓉐 باب bāb  
 𓅸[[𓉐]] | nest | ⲃⲏⲃ m. cave, hole, den, nest  

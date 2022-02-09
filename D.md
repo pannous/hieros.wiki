@@ -3,7 +3,7 @@
 [Δ](δ) deltal  
 [𓇮](𓇮) dorn / thorn  
 [𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
-[𓂞](𓂞) dar ذِرَاع‎ ḏirāʿ dharm [[𒆕]] DU do!  
+[𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
 [𓂧](𓂧) δar dast[𓂞](𓂞) Daumen [dual](Dual)  𓂧 yad يَد  
 [𓆓](𓆓) Djungle 𓆔 Dschlange < Q > K  
 [𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏  

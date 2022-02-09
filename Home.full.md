@@ -184,7 +184,7 @@ Once it is accepted there is that there is a connection between Egyptian and Eur
 
 cognate|language  
 --|--  
-پَا‎ pā| Persian  
+پَا pā| Persian  
 pāy, padistān | Persian  
 𒉽𒄬Pa… | Sumerian  
 pod | Greek  

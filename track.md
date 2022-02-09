@@ -1,4 +1,4 @@
-# track  طُرُق‎ ṭuruq طْريق‎ ṭrīq the.rêge ڕێگە‎  
+# track  طُرُق ṭuruq طْريق ṭrīq the.rêge ڕێگە  
 
 Central root of a many-branched linguistic tree:  
 
@@ -8,9 +8,9 @@ dice [[duce]] dào 道 doceō teach docket **docu**ment [[token]] < [[take]] < *
 track *dorga  доро́га doróha 도로 doro [[road]] reversed  
 
 tract ⇔ direct [[𓂧]] 𓏏 𓏤  
-[[track]] طُرُق‎ ṭuruq سكّة‎ sekka सड़क saṛak Strecke ⇔ straight  
-track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh “[[road]]” सड़क  
-[[track]] ^trogma δρόμος drómos droga доро́га doróha 도로 doro 道路 どうろ dōro [[road]] راه‎ râh rue ル ru lu!  
+[[track]] طُرُق ṭuruq سكّة sekka सड़क saṛak Strecke ⇔ straight  
+track ط ر ق ṭ-r-q דֶּרֶךְ dérekh “[[road]]” सड़क  
+[[track]] ^trogma δρόμος drómos droga доро́га doróha 도로 doro 道路 どうろ dōro [[road]] راه râh rue ル ru lu!  
 
 
 • Arabic طرق (ṭrq) : Hebrew דרך (drk̠) with Sanskrit ध्रँज् (dʰrãj) (nom.sing. ध्रजस् (dʰrajas)) : Armenian Դարգ (drag) (compare : դուրգն (dourgn) "potter's wheel") [To Drag ; To Pave Way]  
@@ -24,7 +24,7 @@ track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh “[[road]]” सड़क
 the.rêge vs ma.rêge [[reach]] [[regel]] [[𓂾]]:  
 
 MURGU [[𒈱]][[𒋞]] ⇔ मार्ग mārga (road) [[march]] ⇔ Meer?  
-MA.EGIR [[𒈱]] 길 gil ڕێگە‎ rêge орук oruk < سڑک‎ saṛak [[street]]  
+MA.EGIR [[𒈱]] 길 gil ڕێگە rêge орук oruk < سڑک saṛak [[street]]  
 [[𓈘]] = maroadan [𓐝](𓐝) 𓂝 𓏏 𓈖 𓌙 [𓈐](𓈐) 𓂻  ⇔ 𓈘𓊢𓏏𓉐=𓅓𓊢𓏏𓉐 mastaba  
 
 road rodh [[𓈘]] रोड roḍ raster रास्ता rāstā  

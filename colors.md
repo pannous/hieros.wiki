@@ -12,7 +12,7 @@ and the other with **gold**
 Rang/range = color  
 see rank/[race](race)  
 
-rəng reňk renk rengarenk 𐭫𐭭𐭢‎ (Rang) রং (rông) رنگ‎ (Rang)  
+rəng reňk renk rengarenk 𐭫𐭭𐭢 (Rang) রং (rông) رنگ (Rang)  
 ... orange naranga tauranga ኣረንጓዴ (ʾarängʷade) = har'ranga=green ⇔ hari<sari<sahari<gari<kari>kaji...  
 
 වර්ණ (varṇa) << barba, barva, Farbe!!  
@@ -42,8 +42,8 @@ well attested color words:
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | kholid > gold / kholbid > gelb  
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
 𓐍 graun Green color chlora [𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍](𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
-[𓐍](𓐍) [[gray]] grau char kara  > color kala كحال‎ хура chrome  
-[𓆎](𓆎) kharma chrome chemie 𓆏 nigra qerner שְׁחֹרָה‎ sh'khorá vs أَسْوَد‎ ʾaswad schwarz ash-[white](white)  
+[𓐍](𓐍) [[gray]] grau char kara  > color kala كحال хура chrome  
+[𓆎](𓆎) kharma chrome chemie 𓆏 nigra qerner שְׁחֹרָה sh'khorá vs أَسْوَد ʾaswad schwarz ash-[white](white)  
 𓐍 grau ≠ chrome chroma carne(skin/meat) 黒 kuro 灰色 haiiro hēi  
 𓎡 carun Green  
 𓎟 calla 𓎡 chlor color (green)  
@@ -83,7 +83,7 @@ well attested color words:
 𓋑  wHUT white hat (#HDT)  
 𓌈 𓏏 mwhite mweißel  
 𓌉 white rute #HD  
-[[𓌈]] S-P-T / S-P-R  𓋴𓈙𓊪𓇳 سپید‎ sapêd/saphir 𓌉 ⇔ 𓋴 ṣafrāʾ ʾáṣfar red/yellow safran!  (صَفْرَاء/أصفر‎)  
+[[𓌈]] S-P-T / S-P-R  𓋴𓈙𓊪𓇳 سپید sapêd/saphir 𓌉 ⇔ 𓋴 ṣafrāʾ ʾáṣfar red/yellow safran!  (صَفْرَاء/أصفر)  
 [[𓌌]] ⋍ 𓋴𓌈𓆓𓇳  
 
 𓅱 Huhn 🐤 huáng 黄黃焕  𓏲 🌔  
@@ -92,7 +92,7 @@ well attested color words:
 𓇹 𓇺 🌙 ye lun ⋍ yellow ⇔ yol.de ⇔ gold  
 𓇹 𓇺 🌔 zeleno Selen = moon (silent) żółty  
 🍋 lemon le moon (yellow color) vs  
-🌞 sarı шара šara ژېړ‎ žeṛ زرد‎ zard (>zeit?)  
+🌞 sarı шара šara ژېړ žeṛ زرد zard (>zeit?)  
 🍋 κίτρινος kítrinos = ξανθός xanthós(sic?) ?  
 🍋 lemon = harbor ⇔ almond (shape+color) ≠ 𓂋 red orange  
 𓍑 𓍒 Zund ⇔ jaune?  
@@ -149,7 +149,7 @@ lolo le'lun লাল lal red vs lemon
 𓊪 pao ⋍ 青 (ao) blau / lü 绿  
 𓃀𓆓𓂂 > blue  نيرو  
 𓃀𓂧 > black  
-𓐍𓋴 > kara > gray > cir 𓐍 > sahrā > siyah > schwarz أسود‎, سوداء‎ ʾaswad sawdāʾ Schwatt  
+𓐍𓋴 > kara > gray > cir 𓐍 > sahrā > siyah > schwarz أسود, سوداء ʾaswad sawdāʾ Schwatt  
 𓐍𓋴 > kék = blue @ HUN  
 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥||lapis lazuli|caspic ore @ Caspian ⇔ azul azur أزرق 'azraq ⇔ iraq=green  
 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|kaspit կապույտ kɑpujt "Caspian" casplu > blue  
@@ -188,7 +188,7 @@ orangatan tain [Ton](https://de.wikipedia.org/wiki/Farbton) [Ton](https://de.wik
 𓃀 𓈞 𓊌||heaven, firmament| ??? bluesh bonze?  
 𓎛 𓋴 𓏠 𓈖 𓍖 𓏥 𓈒||natron, bronze, amethyst ?  
 natron neutral? no color?  
-𓍖 𓈔 𓈓||bronze|brun-ze / البرونز ał brounz / χαλκίον / Schalk? / jun : color ⇔ jaun ⇔ sonne / اللون ał łoun ⇔ coloun colorn? egal! / ⇔ chlor = green! / περκνός ‎(perknós  
+𓍖 𓈔 𓈓||bronze|brun-ze / البرونز ał brounz / χαλκίον / Schalk? / jun : color ⇔ jaun ⇔ sonne / اللون ał łoun ⇔ coloun colorn? egal! / ⇔ chlor = green! / περκνός (perknós  
 𓍖 𓈖 𓂐||menstruation|  
 
 Photon white phei.de 白的 bái.de  
@@ -233,7 +233,7 @@ Watercolors shuiro>水色 se/iro = color/range/jronj/
 クリムゾン (kurimuzon) crimson ⋍ 紅色 (kurenaiiro)  
 赤 (aka/chì) RED ^^ ;  
 深紅 (shinku) zink  shēn.ku deep red/yellow :  
-紅色 (beniiro) brown/[b]hóng بُنِّيّ‎ (bunniyy, “brown”)  بُنّ‎ (bunn, “coffee bean”)  
+紅色 (beniiro) brown/[b]hóng بُنِّيّ (bunniyy, “brown”)  بُنّ (bunn, “coffee bean”)  
 
 
 Conclusion: Colors are strongly linked with metals, fruites, ores and celestial bodies.  

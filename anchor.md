@@ -3,7 +3,7 @@
 
  *h₂enk- “corner, hirn” Henkel  
 
-لنگر‎ langa / nanga / *anker / senker  
+لنگر langa / nanga / *anker / senker  
 
 𓈖 𓐍 𓃀 𓏴 𓈅 𓏤 | fresh land |  
 𓈖 𓐍 𓃀 𓏴 | open (a mine) | an.graben ἀνοίγω anoígōv “open” ++++ (ἀνα-οἴγω ana-oígō)  

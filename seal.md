@@ -12,7 +12,7 @@ Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals durin
 [[Stamp]] seals were prominent in the Halaf culture, in Anatolia and the Zagros mountains before descending into the southwest Ubaid, where they were transformed into cylinder seals  
 
 𓐍 𓏏 𓅓 𓇋 𓇋 𓏏 𓋩 𓉐||sealed chamber|guard ^^^ Court  
-𓐍 𓏏 𓅓 𓋩||seal| Kettenm  خَتْم‎ ḵatm 100% Ger/Arabic ختم xatm ख़त्म ⇔ [[cut]]  
+𓐍 𓏏 𓅓 𓋩||seal| Kettenm  خَتْم ḵatm 100% Ger/Arabic ختم xatm ख़त्म ⇔ [[cut]]  
 
 symbol 𓃒 emblem  
 

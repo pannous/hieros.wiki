@@ -95,7 +95,7 @@ equal ⇨ sequel ?
 quest ⇨ sequester  
 rub ⇨ scrub  
 nose ⇨ nâšam 👃 (breath) 𓂊 
-nose نَفَا‎ nafā =>  schnief schnupf 👃
+nose نَفَا nafā =>  schnief schnupf 👃
 eat ⇨ seat,sit  
 eat ⇨ seed  
 pit ⇨ spit 
@@ -154,7 +154,7 @@ acha (rule) ⇨ sachem
 acra? ⇨ sacra  
 Agni अग्नि ignite => 𓋴 𓍑 𓏏 𓅱 𓋩 | seal | signet signum “stigma/sign” 𓍑 (Brandmal, sinetti)  
 guitar ⇨ sagittarius ƒ  
-photo => 𓋴𓈙𓊪𓇳 سپید‎ sapêd/saphir [𓁽](𓁽)   [[causative]]  
+photo => 𓋴𓈙𓊪𓇳 سپید sapêd/saphir [𓁽](𓁽)   [[causative]]  
 AN [[𒀭]] [𓇼](𓇼) => 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳  
 
 ### Egyptian causative forms without known correspondance:  

@@ -29,7 +29,7 @@
 𓋴 𓏏 𓈙||(divinity) Seth  
 𓋴 𓏏 𓈖 𓏛 distinguish  
 𓋴 𓇋 𓆛 𓈖 𓂧 𓅪||© make miserable|schinden DE +++  
-𓋴 𓇋 𓆛 𓈖 𓂢 𓂻||© wait (for)|stand ⇔ stenna استنى‎ GE/AR!! 等dang δanɠ 站zhàn ចាំ  +++  
+𓋴 𓇋 𓆛 𓈖 𓂢 𓂻||© wait (for)|stand ⇔ stenna استنى GE/AR!! 等dang δanɠ 站zhàn ចាំ  +++  
 𓋴 𓇋 𓆛 𓈖 𓂻||© wait (for)|schinden (Zeit) DE ++ / ⇔  
 𓋴 𓐠 𓄿 𓎛 𓏏 𓃄||neighbourhood|satellite Satelit  
 𓋴 𓐠 𓂧 𓄿||a festival|Septurna [[7]] Saturnale Schalt-  
@@ -51,12 +51,12 @@ note the [[𒁁]] ziz ⋍ 𒊺𒁉𒄿 šepí šap [[𒁁]] ⋍ [[𒍗]] bad/po
 astonishing [[PIE]] [[superroot]] with many familiar branches  
 [STEH](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/steh%E2%82%82-)  
 Stau **stay** στοᾱ́ stoā́ stand  
-→ Aramaic: אסטוא‎  
+→ Aramaic: אסטוא  
 → Coptic: ⲥⲧⲟⲁ (stoa)  
 → English: stoa  
 
 [[stop]] stabulum stuff stove stopf establish stow  
-ставити (staviti) ستاوند‎ (sotâvand) स्थावर (sthāvará) तिष्ठति (sa) (tíṣṭhati)  
+ставити (staviti) ستاوند (sotâvand) स्थावर (sthāvará) तिष्ठति (sa) (tíṣṭhati)  
 stóras store stell still stall stalled halt áll  
 stur starr störrisch σταυρός (staurós) ⇔ Stier [[Taur]]!? īnstaurō restaurō restore  
 [[sit]] [[steady]] still static stative 𐌔𐌕𐌀𐌕𐌝𐌚 stasis status statue state estate estate 𐌔𐌕𐌀𐌚𐌋𐌉 σταθμός stathmós  

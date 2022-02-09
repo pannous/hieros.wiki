@@ -1,7 +1,7 @@
 𒍼 ⁿgi/tur nieder
 
 𓈖 𓆓 𓋴 𓅪 niedjes nichtig [𓂜](𓂜) niedlich niedrig nidari #NDM nizar@P nikkā nicu 𓈖𓐍𓅪 (small) mikra! নিগনি (nigoni): [[mouse]]  
-𓈖𓐍𓅪 mnikra minicule  մուկ muk مشک‎ mušk мы́шка mýška mouse 𓆓𓋴 小鼠 xiǎoshǔ  
+𓈖𓐍𓅪 mnikra minicule  մուկ muk مشک mušk мы́шка mýška mouse 𓆓𓋴 小鼠 xiǎoshǔ  
 𓅪 musen maisen = titmouse  
 
 𓈖 𓐍 [𓅪](𓅪) micro 鸟 niao3 𓅪 negrid 𓈖𓌰𓅓[𓁌](𓁌) dwarf 'Miniman'  
@@ -14,8 +14,8 @@ other words for small:
 [𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
 
 [[𓇛]] Schote/छोटा choṭā/[[short]]/shao/少/cha/小xiao  
-𓇛 sorry זעורא صَغِير‎ [[ע]] ⇔ sōricī shoaric sōrex ὕραξ (shrew=mouse) shorat short shura 鼠  
-𓇛 صَغِير‎ sagir = asa¬gir  
+𓇛 sorry זעורא صَغِير [[ע]] ⇔ sōricī shoaric sōrex ὕραξ (shrew=mouse) shorat short shura 鼠  
+𓇛 صَغِير sagir = asa¬gir  
 𓇛 sargo sugar ⇔ [𓇛](𓇛) Naschen? núkc̷=sweet 𓈖𓐍[𓅪](𓅪)  
 
 [𓎡](𓎡)𓏏𓏏𓅪 _petit<pott పొట్టి poṭṭi 𓎡ƒ  

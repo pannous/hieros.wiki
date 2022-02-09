@@ -9,7 +9,7 @@ python
 𓃀 𓍔 𓏏 𓅱 𓆙 avoid vältima hoiduma ⇔ hide  
 𓍋 𓃀 𓂻 avoid περιφεύγω peripheúgō αποφεύγω apofévgo ⇔ fugie  
 𓍋 𓃀 𓂻 avoid forbūgan ⇔ verbergen ⇔ fugie  
-𓍋 𓃀 𓂻 avoid پرهیزیدن‎ parhizidan ⇔  
+𓍋 𓃀 𓂻 avoid پرهیزیدن parhizidan ⇔  
 𓍋 𓃀 𓂻 avoid избежа́ть  izbežátʹ избега́ть izbegátʹ ⇔ s'fugie  
 
 𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | •corsbat > 懲罰 ちょうばつ chōbatsu 処罰 しょばつ shobatsu 刑罰 けいばつ keibatsu > 처벌 cheobeol  

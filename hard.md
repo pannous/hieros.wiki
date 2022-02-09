@@ -1,4 +1,4 @@
-# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- (“strong, powerful”) 𓏘 𓋴 𓌟  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ (xratu)  
+# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- (“strong, powerful”) 𓏘 𓋴 𓌟  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)  
 
 # kräftig цврст ᴷharður [[dura]] duro tvrdý sturdy  
 
@@ -14,17 +14,17 @@
 Both forms are intertwined in :  
 𓈎 𓋴 𓌟 тврд tvrd [[dura]]™ = [[hard]]  
 𓏘 𓋴 𓌟 цврст cvrst = 𐌷𐌰𐍂𐌳𐌿𐍃 hard  
-𓏘 𓋴 𓌟 κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ (xratu)  
+𓏘 𓋴 𓌟 κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)  
 
 This distinction is lost and reintroduced in the following adjusted forms for “𓈎 𓋴 𓌟”  
 
 𓏘 𓋴 𓌟 keras ⇔ მაგარი [[ma]]gari მყარი mq̇ari  
-𓏘 𓋴 𓌟 cruaidh կարծր karcr ក្រចើល krɑcaəl > کلک‎ klak  
+𓏘 𓋴 𓌟 cruaidh կարծր karcr ក្រចើល krɑcaəl > کلک klak  
 𓏘 𓋴 𓌟 цврст cvrst = hard  
-𓏘 𓋴 𓌟 kashíakh קָשִׁיחַ‎ hard قاصح‎ qāṣḥ < कठोर kaṭhor  
+𓏘 𓋴 𓌟 kashíakh קָשִׁיחַ hard قاصح qāṣḥ < कठोर kaṭhor  
 𓏘 𓋴 𓌟 σκληρός sklērós hard ⇔ skeleton 𓌟  
 
-कड़ा kaṛā™ < क्रतु krátu > कठोर kaṭhor 硬い かたい katai gaty ҡаты qatï > قاصح‎ qāṣḥ  
+कड़ा kaṛā™ < क्रतु krátu > कठोर kaṭhor 硬い かたい katai gaty ҡаты qatï > قاصح qāṣḥ  
 
 𓏘 𓋴 𓌟 strong reverse  
 𓏘 𓋴 𓌟  শক্ত śôkt ⇔ sərt  

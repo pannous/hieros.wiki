@@ -1,9 +1,9 @@
 𓃀 𓈎 [[𓆭]]	bright ⇔ birch (bagum Baum)  
 
-𓃀 𓈎 𓆭 bright® +++ ( 𓃀 perna پیر‎ pair 발 bal पैर pair פָּרַס‎ parsa )  
+𓃀 𓈎 𓆭 bright® +++ ( 𓃀 perna پیر pair 발 bal पैर pair פָּרַס parsa )  
 
 𓃀 𓅡 𓄿 𓈎 bright, oily ⇔  
-𓃀 𓅡 𓂓 𓇼 morning |  בוקר‎ bvakar  
+𓃀 𓅡 𓂓 𓇼 morning |  בוקר bvakar  
 
 𓅡 𓈎 | bright |  
 𓅱 𓃀 𓐍 𓏴 𓏛 | be bright | mBright  
@@ -17,4 +17,4 @@
 (Al)L-B.[T](de)/[Q](de) > [[levante]] levkos lykos light lacu 𓃀𓈎𓆭 valk valg black bleach...  
 (Al)L-B > alp alba  
 [𓌉](𓌉)  B-L-T > B-T B-L L-B > V-T L-V  bright/light:  
-[[𓌈]]  [S-](causative)P-R S-P-T  𓋴𓈙𓊪𓇳 سپید‎ sapêd/saphir  
+[[𓌈]]  [S-](causative)P-R S-P-T  𓋴𓈙𓊪𓇳 سپید sapêd/saphir  

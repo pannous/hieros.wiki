@@ -10,4 +10,4 @@ Noun suffix -li მატყლი Tüchle ⇔ -erle -al ⇔ Adjective suffix -l
 
 AL < -ful FULL -voll  see [𓃾](𓃾) [[α]] al'pha !  
 
-𓃴 gazelle غَزَال‎ ḡazāl < gracefull  
+𓃴 gazelle غَزَال ḡazāl < gracefull  

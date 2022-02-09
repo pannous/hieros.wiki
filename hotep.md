@@ -3,4 +3,4 @@
 
 𒌑𒊺𒅁𒁉 ú-šeˡ-ebᵐ-bi hú-theⁿ-eb-bi hútheb' hotep [𓊵](𓊵)  
 𒊓𒇷𒈨 sa.li.me Salam  
-[[𒁲]] [[Salam]] ☮ 𒁲 šul-mu 𓇺 calm 𒁲 šilim سَلَام‎ salām silence  
+[[𒁲]] [[Salam]] ☮ 𒁲 šul-mu 𓇺 calm 𒁲 šilim سَلَام salām silence  

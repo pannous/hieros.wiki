@@ -3,14 +3,14 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 ⳣⲱⲙ   ouōm  𓃹 𓈖 𓅓 𓀁!  
 
 # child ⇔ creature procreation  
-𓐍 𓇋 𓇋 𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child  𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד‎  
+𓐍 𓇋 𓇋 𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child  𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד  
 𓐍 𓇋 𓇋 𓀔 a child agrud  ahyuy arrac, aḥzaw   aħənžia, řƀəẓẓ lɛil, arba, iširri afrux  
-𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī زارۆک‎ zarok zurryet! scird ѥti [[kid]]  𓄡 karś  ከርሥ QED  
+𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī زارۆک zarok zurryet! scird ѥti [[kid]]  𓄡 karś  ከርሥ QED  
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 kreatura kriatura@Ladino  
 𓅭 𓇳 Sarah [[𓇳]] > 𓅭𓇳 ϣⲉⲣⲓ šeri ϣⲉⲉⲣⲉ šeere soeure chérie  
 𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏 (daughter)  
 [𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child ⇔ Marien 𓆣  
-𓄟 𓋴 𓏯 child  «Mäuschen» Maise / Mose / [[𓄟]] µNaisser / Messil / ಮಗು magu@Kannada / منداڵ‎ mindall@Kurdish  
+𓄟 𓋴 𓏯 child  «Mäuschen» Maise / Mose / [[𓄟]] µNaisser / Messil / ಮಗು magu@Kannada / منداڵ mindall@Kurdish  
 𓐍 𓈖 𓀔 𓀀 Kind < 𓈖 𓐍 𓈖 𓀔 𓀀 Nachkommen ⲛⲉⳕϫⲉ Ahnen-Kind (child) maanak child-rich  
 𓐍 𓈖 𓀔 𓀀 [[Kin]](der) 𓌢 ⲥⲟⲛ ⇔ crann [[𓌢]] brataí Brut  
 𓐍 𓈖 𓏌 𓅱 𓀔 Kinneren Kinder ⇔ 𓈖 𓐍 𓈖 𓀔 youth ⇔ [[necro]] next newcommers?  
@@ -19,9 +19,9 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 𓎛 𓉼 [𓄿](𓄿) [𓅁](𓅁) children;charδair -gar/-lair ⇔ tod-ler  
 𓎛 𓇬 𓈖 child  
 𓎛 𓃹 𓈖 𓀔 child ⇔ ben [𓃹](𓃹)  
- زارۆک‎ zarok > уруг urug  
+ زارۆک zarok > уруг urug  
 𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏  
-Kurdish zurryet “progeny” ⇔ ذُرِّيَّة‎ ḏurriyya @ Arabic “progeny” ⇔ ذَرارِي‎ ḏarārī, “children”  
+Kurdish zurryet “progeny” ⇔ ذُرِّيَّة ḏurriyya @ Arabic “progeny” ⇔ ذَرارِي ḏarārī, “children”  
 
 
 𓈖 𓐍 𓈖 𓀔 𓀀 Nachkommen ⲛⲉⳕϫⲉ νεανίας √new young, fresh  
@@ -29,9 +29,9 @@ Kurdish zurryet “progeny” ⇔ ذُرِّيَّة‎ ḏurriyya @ Arabic “p
 
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : petite [[𐎄]] बेटा beṭā बेटी beṭī [[born]] bambino  
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : 𓇋-[[child]] ( [[𓇋𓇋]] Y < LL)  
-𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : child > she-lad יַלְדָּה‎ yaldá  ⇔ [[lad]] יֶלֶד‎ yéled  
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : child > she-lad יַלְדָּה yaldá  ⇔ [[lad]] יֶלֶד yéled  
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 child < chird ([[𓇋𓇋]]𓏏 reeds)  
-𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 יֶלֶד‎ yéled < yaro™ > уол uol oğul уул oglan™ ⇔ ייִנגל‎ yingl (Germanic [[rn]] shift )  
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 יֶלֶד yéled < yaro™ > уол uol oğul уул oglan™ ⇔ ייִנגל yingl (Germanic [[rn]] shift )  
 
 # ‘chinese’ reconstruction  
 𓇋 𓇋 𓏏 𓀔 •rands > 𓇋 𓇋 𓏏 𓀔 -lands -𐌻𐌴𐌳𐍃 -𐌻𐌴𐌸𐍃 (e.g. Heiland Heliand)  
@@ -52,18 +52,18 @@ Kurdish zurryet “progeny” ⇔ ذُرِّيَّة‎ ḏurriyya @ Arabic “p
 [𓋴](𓋴) [𓆓](𓆓) 𓏏 𓀔 Gast guest , foster child  
 
 person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā bint ben [[bone]] bin παῖς  
-παῖς paîs fils παίδιον paídion paedo pedo pedi παιδί paidí потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן‎ béten बेटा beṭā  
+παῖς paîs fils παίδιον paídion paedo pedo pedi παιδί paidí потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן béten बेटा beṭā  
 
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chiredja 𓐍𓇋𓇋𓀔 gyerek երեխա erexa ילד ро́жба róžba Rotzbengel, Racker, Bursche ⇔ Bauch  
-𓐍𓇋𓇋𓀔 gyer[[mek]] [[𓄡]] round-belly-make ⇔ потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן‎ béten बेटा beṭā  
+𓐍𓇋𓇋𓀔 gyer[[mek]] [[𓄡]] round-belly-make ⇔ потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן béten बेटा beṭā  
 𓐍𓇋𓇋𓀔 gyer[[mek]] mac mes 𓄟 [[Maisen]] Mäuse 𓄟𓋴𓅂 offspring 𓆣𓂋	Marien  
 
 
 Egyptian pun, association or greek misunderstanding:  
 Ἁρποκράτης Har-pa-khered "Horus the Child" God of SILENCE:  
 khered ⇔ 𓎼 𓂋 𓀁  خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ ḵarasa 𓎼 𓂋 𓍅 𓀁 lie  
-𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر‎ kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
-𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ‎ kheresh کھڕ‎ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  
+𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
+𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ kheresh کھڕ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  
 𓇋 𓌻 𓂋 𓄔 | deaf | 𓌻𓂋 care ⇔ kerr (ku), guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd  
 
 𓐍𓇋𓇋𓀔 gyerek chired ⇔ [[care]] chérie @crib  

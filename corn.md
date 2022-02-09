@@ -2,7 +2,7 @@
 
 𓂋 𓎫 𓌽  𓌾  𓌿 𓍀 Gerste  
 
-𓂋 cereal > غَلَّة‎ ḡalla) =>  غَلَّ‎ ḡalla, “to yield”)  
+𓂋 cereal > غَلَّة ḡalla) =>  غَلَّ ḡalla, “to yield”)  
 
 <?> Greek  
 κεχρί kechrí  

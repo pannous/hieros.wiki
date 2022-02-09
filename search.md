@@ -41,4 +41,4 @@
 𓎛 𓎛 𓂻 search, cherche  
 
 
-𓎛 𓎛 𓂻 search, cherche, keresés खोज khoj חיפוש \ חִפּוּשׂ‎ khipús  
+𓎛 𓎛 𓂻 search, cherche, keresés खोज khoj חיפוש \ חִפּוּשׂ khipús  

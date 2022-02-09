@@ -2,7 +2,7 @@
 [[𓌇]] Arr (t)ARX  
 [[𓉻]] dAXA,ARC,ACH*,ASH,ØRX,ARZ,Arc(h),AHO: Pharaoh 𓉐𓉻 =  
 [[𓌖]] guerre  
-𓌕 = [[𒋾]] TI [[𒈧]] تیر তীর tīr ⋍ 𓄝 ⋍ 𓄜 ⋍ Tier < Tiger ⋍ 𐭲𐭢𐭫‎ tigr = 𓌕  
+𓌕 = [[𒋾]] TI [[𒈧]] تیر তীর tīr ⋍ 𓄝 ⋍ 𓄜 ⋍ Tier < Tiger ⋍ 𐭲𐭢𐭫 tigr = 𓌕  
 [[𓂚]] Teti Hor-[[Aha]]  
 तीर tīr тир Türken ⋍= Kasachen ⋍ qarsoq = sagetar QED  
 [[𒆪]] TUŠ τόξε 𓌕𓄝 𓎁𓏏𓂡 ⇔ 𓌖𓌕𓂚 τόξον Tocharian  

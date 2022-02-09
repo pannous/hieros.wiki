@@ -3,14 +3,14 @@
 Superroot connected to binding contracts, marriages, markets, meters and [[word]]s  
 
 𓅓 𓂝 𓎡||‘behold’| mark!? moyg:look  ויאמר qve yō·mer… "And said:"  
-𓅓 𓂝 𓈎 𓄿 𓏏 𓂭 𓂭||exactly!|marked! markant! m'akurat  تَمَامًا‎ tamāman / precise<𓅓𓂝𓈎 pro!  
+𓅓 𓂝 𓈎 𓄿 𓏏 𓂭 𓂭||exactly!|marked! markant! m'akurat  تَمَامًا tamāman / precise<𓅓𓂝𓈎 pro!  
 
 𓅓 𓐍 𓂋 𓅱 𓏛 𓏥||dealings, business, ordinance, arrangement (of building)|  
 𓅓 𓐍 𓂋 𓅱 𓏛 𓏥||business|marcheé market ⇔ merchand +++  
 𓅓 𓂝 𓐍 𓂋 𓉐||buyer/customer|merchand ++++  
 
 𓅓 𓂝 𓎡 𓋴||container (for documents)|marks  
-𓅓 𓂝 𓐍 𓏏||balance| Mark $ ⇔ Markt …  => [ma]oreka  میزان‎ (mizân)  
+𓅓 𓂝 𓐍 𓏏||balance| Mark $ ⇔ Markt …  => [ma]oreka  میزان (mizân)  
 𓅓 𓂝 𓌨 𓂋 𓉐||storehouse, barn|Markt, Markurt (Handels)Merkur ☿ court/guard/care/Garage  
 
 𓅓 𓂝 𓈖 𓆓 𓅱 𓏏 𓊞||day barque (of sun god)|mare.Nautic  

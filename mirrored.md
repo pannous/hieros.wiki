@@ -5,7 +5,7 @@ Todo merge :
 Meso/semi misma/[similar](similar)  
 𒈦 maš vs 𒈨 MES Meso: Half 𒈦 Akk. mišlu = middle 𒈦 ša/mas=semi mirrored  
 
-Human race 𐀪 人 ris 𓂋𓍿𓏏𓀀𓏥 = 𐩹𐩫𐩧‎ [ḏkr](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C3%B0ikar-) 𒍑  
+Human race 𐀪 人 ris 𓂋𓍿𓏏𓀀𓏥 = 𐩹𐩫𐩧 [ḏkr](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C3%B0ikar-) 𒍑  
 
   shield  𓇋 𓎡 𓅓 𓄛  
 ⲑⲁⲣⲙⲓ 	 	f. leathern shield  

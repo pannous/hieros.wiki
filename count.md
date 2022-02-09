@@ -3,7 +3,7 @@
 𓊃𓈖𓏏𓍰 measure out, count², Schnitt² [[𓍰]]>[[𓍲]] [[𓍱]] [[𓁸]]  
 [[𓆎]] 𓅓 𓏜 complete, •compute (total up, amount to)  
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count | ħseb @ Berber +++  
-𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < ha.safár סָפַר‎ < 𐎒𐎔𐎗 spr  ++++ ⇔ Ziffer spare super sprech  
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < ha.safár סָפַר < 𐎒𐎔𐎗 spr  ++++ ⇔ Ziffer spare super sprech  
 𓃀 𓅱 𓐎 𓏛  Buchung ?  
 …? <<<  
 

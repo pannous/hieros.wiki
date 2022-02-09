@@ -1,7 +1,7 @@
 # “fist” 𓆑𓐍𓂝[[𓂬]]  
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | pugnale √pūgnus “[[fist]]” poniard punhal  +++?  
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | bodež бодеж pistoda ⇔ fist  
-𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | µbagsun® դաշույն ᵇdašuyn دشنه‎ dašne  
+𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | µbagsun® դաշույն ᵇdašuyn دشنه dašne  
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | Beil battle-axe балта  balta ⇔ beak 𓃀 𓇋 𓎡 𓅅 𓆀 𓆁 back  
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | •bvgsu 匕首 bǐshǒu ⇔ back běi:北 bèi:背 ⇔ back-stab?  匕 “spoon” + 首 “neck” reanalysis  
 𓃀 𓅡 𓎼 𓇓 𓏲 𓈔 | dagger | poignard ⇔ pugnus “fist” 𓆑𓐍𓂝[[𓂬]]  
@@ -68,12 +68,12 @@ T35 𓌱   knif    mess    'butcher''s knife'
 # 𓇮 dirk > dagger  
 
    thorn, spine   𓋴  𓂋  𓏏  𓇮  
-sarit > שית‎ shayit  
-sarit > strî @ Kurd ⇔ dirrî™ دِڕوو‎ dirrû  دِڕِگ‎ dirrig  دِڕک‎ dirrk dirk = [[dagger]]  
+sarit > שית shayit  
+sarit > strî @ Kurd ⇔ dirrî™ دِڕوو dirrû  دِڕِگ dirrig  دِڕک dirrk dirk = [[dagger]]  
 sarit ⇔ šastrī  
 𓋴 𓆑 𓏏 𓌪 | knife | *Svitcian > Schweiz Swizz savik@Norse wetzen  
 𓋴 𓆑 𓏏 𓌪 | knife | SNT,CVT,SVK,CVK SAX сэ     seax šastrī! savik סַכִּין scian@Irish skin sowu@Paraguay  
-𓋴 𓆑 𓏏 𓌪 | knife | Schnitt,knaiv…++ Sachsen سِكِّين‎ sikkīn⇔sickle^^ चाक़ू CVT>couteau cãtsut 𓋴𓆑 Sensen  
+𓋴 𓆑 𓏏 𓌪 | knife | Schnitt,knaiv…++ Sachsen سِكِّين sikkīn⇔sickle^^ चाक़ू CVT>couteau cãtsut 𓋴𓆑 Sensen  
 
 # stechen stick (s)Tick  
     *(s)tig-yé-ti (ye-present)[2]  
@@ -102,7 +102,7 @@ sarit ⇔ šastrī
     *(s)tig-ró-s  
         Proto-Indo-Iranian: *tigrás  
             Proto-Iranian: *tigráh  
-                Avestan: 𐬙𐬌𐬖𐬭𐬀‎ (tiγra)  
+                Avestan: 𐬙𐬌𐬖𐬭𐬀 (tiγra)  
                 Old Persian: 𐎫𐎡𐎥𐎼 (t-i-g-r /tigra/)  
     *(s)téyg-yōs ⋍ *(s)tig-is-és  
         Proto-Indo-Iranian: *táyǰyas  
@@ -110,11 +110,11 @@ sarit ⇔ šastrī
                 Sanskrit: तेजीयस् (téjīyas)  
             Proto-Iranian: *táyǰyah[7]  
                 Middle Persian: [script needed] (tyc /tēz/)  
-                    Persian: تیز‎ (tiz)  
+                    Persian: تیز (tiz)  
                 Kurdish:  
 
-                    Northern Kurdish: tîj, tûj‎ (tûj)  
-                    Central Kurdish: تیژ‎ (tîj), تێژ‎  
+                    Northern Kurdish: tîj, tûj (tûj)  
+                    Central Kurdish: تیژ (tîj), تێژ  
 
     (s)téyg-mn̥ ⋍ *(s)tig-mén-s  
         Proto-Hellenic: [Term?]  

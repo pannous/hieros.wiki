@@ -17,7 +17,7 @@ skrývat
 
  *(s)teg- “to cover”  
  https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/(s)teg-  
-𓂧 𓎼 𓀃 | hide | ducken < درق‎ darraq  
+𓂧 𓎼 𓀃 | hide | ducken < درق darraq  
 𓂧 𓎼 𓀃 | hide | ducken decken / ➙ verstecken s+D46…  
 𓂧 𓎼 𓄿 𓇋 | hide | ducken! +++ DE / ⇔duq=look duck=walk  
 𓋴 𓂧 𓎼 𓀃 𓂻 | © conceal (from) | ge'Decke (ver)stecke +++  
@@ -28,7 +28,7 @@ skrývat
 𓋴 𓂧 𓐍 𓀓 | © conceal (from) | (ver)steck  
 𓋴 𓂧 𓏇 | © attach (to) | steckem  
 
-𓄿 𓏏 𓆑 𓋚 | be crowned|  թագ tʿag tāg@Parthian 𐫟𐫀𐫡𐫤𐫀𐫃‎ xʾrtʾg /xārtāg/ “crown of thorns” PIE ˢteg- “to cover”  
+𓄿 𓏏 𓆑 𓋚 | be crowned|  թագ tʿag tāg@Parthian 𐫟𐫀𐫡𐫤𐫀𐫃 xʾrtʾg /xārtāg/ “crown of thorns” PIE ˢteg- “to cover”  
 
 𓂧 𓎼 𓀃 gizlemek reverse?  
 

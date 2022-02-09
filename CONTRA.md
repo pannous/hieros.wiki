@@ -13,9 +13,9 @@
 
 contrast VERSUS  
 
-𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה‎ khozé[m]  qad.ma ⋍ عَقْد‎ ʿaqd ⋍ akt ackord'maat?  
+𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה khozé[m]  qad.ma ⋍ عَقْد ʿaqd ⋍ akt ackord'maat?  
 𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti[m]  契約 gyeyak 계약  
-𓐍 𓏏 𓅓 𓏏 𓏛 | contract | catomt⋍kasund +++ co'tramt ⋍ contract  قرارداد‎ qerârdâd ⋍ 𓐍𓏏𓅓𓏏 qerrdamd  
+𓐍 𓏏 𓅓 𓏏 𓏛 | contract | catomt⋍kasund +++ co'tramt ⋍ contract  قرارداد qerârdâd ⋍ 𓐍𓏏𓅓𓏏 qerrdamd  
 
 𓎝 𓎛 𓏜 CONTRA!?  
 
@@ -30,7 +30,7 @@ contrast VERSUS
 
 [[𓌨]] 𐌲𐍂𐌿𐌽𐌳𐌿𐍃 Grund  
 [[𓌨]] κάτω kartam  
-[[𓌨]] قَاع‎ qāʿ قَعْر‎ qaʿr  
+[[𓌨]] قَاع qāʿ قَعْر qaʿr  
 𓌨 CR care o' carry grounder kurgan kyr vs sûr!𓀠 四​sick necro𓊹𓌨𓂋𓈉 𓌨 CR ≠KRi/KHr𓐍𓃺? gare/  
 𓌨 KERN,keh=less@P! grunter! 𓌨𓊹𓅂𓀀! ynder hinder-most! [maybe] 𓌨𓂋χόνδρ grain! Kern der Dinge = Grund! ¬cairn  
 
@@ -54,10 +54,10 @@ EG||meaning|note
 𓊃 𓎡 𓂋 𓀓 𓂢 𓅪||© make to bow down|se'curva  
 𓎡 𓊃 𓀓||bend down, bow down, be prostrate| ^^  
 𓎛 𓈞 𓋴 𓀉||sit down|hinsetz  
-𓉔 𓄿 𓉔 𓃀 𓍁 𓀜|| descend | harhb [[𓌨]] kārp אַראָפּגיין‎  herabgehen < coborî! +++  
-𓉔 𓄿 𓉔 𓃀 𓍁 𓀜|| descend | καταβαίνω katabaínō 𓉔𓃀𓍁𓀜 هبط‎ hbaṭ  
+𓉔 𓄿 𓉔 𓃀 𓍁 𓀜|| descend | harhb [[𓌨]] kārp אַראָפּגיין  herabgehen < coborî! +++  
+𓉔 𓄿 𓉔 𓃀 𓍁 𓀜|| descend | καταβαίνω katabaínō 𓉔𓃀𓍁𓀜 هبط hbaṭ  
 𓉔 𓄿 𓉔 𓃀 𓍁 𓀜||come down, go down, descend, fall, befall (of age), drip, drop| ≠ hoch  
-𓉔 𓄿 𓂻||charge down upon (enemy), tackle (dangerous animal)|⋍hail down? 𐎊𐎗𐎄  יָרַד‎ yarád उतरना utarnā  
+𓉔 𓄿 𓂻||charge down upon (enemy), tackle (dangerous animal)|⋍hail down? 𐎊𐎗𐎄  יָרַד yarád उतरना utarnā  
 𓉔 𓄿 𓂻||charge down|𓌨 charge ចុះ coh  
 
 𓊪 𓐍 𓂧 𓀡||be turned upside down|verkehrt herum  
@@ -70,7 +70,7 @@ EG||meaning|note
 
 𓐍 𓏏 𓆑 𓁷 𓏤||in front of, in the presence of|κᾰτᾰ́ 𓆑 [[of]]/[[von]]  
 𓐍 𓏏 𓆑||enemy|χθρός cetervi *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet!  
-𓐍 𓏏 𓆑||enemy|opponent, contrahent, [[con]]+‎trahō (“drag”)  
+𓐍 𓏏 𓆑||enemy|opponent, contrahent, [[con]]+trahō (“drag”)  
 𓎡 𓏏 𓐍 𓏏 𓏛 𓀀 𓏥 others > 𓎡 𓏏 cetera etc ceteri 𓎡 𓇋 𓇋 > hetero > [[other]] …  
 𓎡 𓈖 𓏏 𓅪  𓏥 | dislike (of someone) |  contra …  
 𓍲 𓈖 𓏏 𓀜 contradict  

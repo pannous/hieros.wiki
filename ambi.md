@@ -18,28 +18,28 @@ Most ambivalent character: 𓅓 "baromfi"@Hungarian
 
 𓂋 𓏠 𓈖 𓂢 𓈇||side, half| [ambi](ambi)ent 面/边 mian/bian  
 
-G17    	𓅓 AMBU bum@PERS بُومَة‎ būma@SEM! ܒܘܡܐ բու bu ბუ bu buwo būbō@Lat baýguş পেচক  
+G17    	𓅓 AMBU bum@PERS بُومَة būma@SEM! ܒܘܡܐ բու bu ბუ bu buwo būbō@Lat baýguş পেচক  
 G17    	𓅓 AMBI pecôk = mingok  𓅓𓅓lost? घूघू ghūghū-AMBY кукумау κουκουβάγια BIG/MINI  
 
 Theory:  
 Around Göbekli, three cultures and said :  
-* mpa=father mbat=mother (t as feminine) Semitic => ma=father pa=mother @Caucasian  ‎m𓌸pa> 𐤀𐤁‎ (ʾb) um.pa!  
-* mbat=father mbata=mother (a as feminine) Semitic => Arab (see below) Shem=>Ham  እባት m ʾəbat => 𒀜 abu ‎  
+* mpa=father mbat=mother (t as feminine) Semitic => ma=father pa=mother @Caucasian  m𓌸pa> 𐤀𐤁 (ʾb) um.pa!  
+* mbat=father mbata=mother (a as feminine) Semitic => Arab (see below) Shem=>Ham  እባት m ʾəbat => 𒀜 abu   
 * pata=father mata=mother (mb split) Japhet ([PIE](PIE))  
 
 Father with M : Hausa:mahaifi motua/tamai@Malay…  
 
 𓆷 𓄿 𓅓||father-in-law|Schwäher = Schwieger Schwäger Schwager ++++ DE  
-𓆷 𓄿 𓅓||father-in-law|שווער‎ shver.mpére svärfar vs sva.sir श्वशुर śvaśura सासरा sāsrā[m]  
-𓆷 𓄿 𓅓||father-in-law|שווער‎ shver.mpére | pedar-šouhar < svigerfar 𓆷𓄿@Greif? sogro  
+𓆷 𓄿 𓅓||father-in-law|שווער shver.mpére svärfar vs sva.sir श्वशुर śvaśura सासरा sāsrā[m]  
+𓆷 𓄿 𓅓||father-in-law|שווער shver.mpére | pedar-šouhar < svigerfar 𓆷𓄿@Greif? sogro  
 𓆷 𓄿 𓅓||father-in-law|sver.shom ⲉⲣϣⲟⲙ suPére.sham ⋍ חָם ?  
 𓆷 𓄿 𓅓||father-in-law|skoonpa < ambi/ampu  schoonvader & schoonmoeder Schwéierpapp  
 𓆷 𓄿 𓅓||father-in-law|시아버지 siabeoji = Schwieger-Pa vs 시어머니 sieomeoni = Schwieger-Ma  
 𓆷 𓄿 𓅓||father-in-law|Shame/Shem ⇔ समधी (hi) SAMdhī svm.dad < संबन्धिन् saṃbandhin ⋍ skoonpa ++++  
-𓆷 𓄿 𓅓||father-in-law|Shame/Shem > სიმამრი simamri > חָם khám ሐም ḥäm حَم‎ ḥam  장인 jang-in ++++  
-𓈙 𓅓?||father-in-law|ሐም ḥäm حَم‎ ḥam חָם khám < ϣⲟⲙ : ⲉⲣϣⲟⲙ 	= be father-in-law (ⲉⲣ=be!) ++++-  
-𓈙 𓅓 𓏏||mother-in-law|חמות חָמוֹת‎ ḫamót =  חָם khám+t𓏏 (feminine) حَمَاة ḥamāh…… حَم‎ ḥam+aᵗ/𓏏 ++++  
-𓈙 𓅓 𓏏||mother-in-law|חמות חָמוֹת‎ ḫa.mót < Shh.mute < Schwieger-Mutter < Schwager  ++++  
+𓆷 𓄿 𓅓||father-in-law|Shame/Shem > სიმამრი simamri > חָם khám ሐም ḥäm حَم ḥam  장인 jang-in ++++  
+𓈙 𓅓?||father-in-law|ሐም ḥäm حَم ḥam חָם khám < ϣⲟⲙ : ⲉⲣϣⲟⲙ 	= be father-in-law (ⲉⲣ=be!) ++++-  
+𓈙 𓅓 𓏏||mother-in-law|חמות חָמוֹת ḫamót =  חָם khám+t𓏏 (feminine) حَمَاة ḥamāh…… حَم ḥam+aᵗ/𓏏 ++++  
+𓈙 𓅓 𓏏||mother-in-law|חמות חָמוֹת ḫa.mót < Shh.mute < Schwieger-Mutter < Schwager  ++++  
 𓈙 𓅓 𓏏||mother-in-law|schoonmoeder  丈姆zhang.mu / 嫂sao妈ma 姑 しゅうとめ shūtome 시어머니 sieomeoni  
 𓈙 𓅓 𓏏||mother-in-law|𓈙 > सासू sāsū/𐍃𐍅𐌰𐌹𐌷𐍂𐍉/swaihrō/socrus/սկեսուր/skesur/uošvė/husbands-mother  
 𓈙 𓅓 𓏏||mother-in-law|Schwieger-Mutter świekra svokra svärmor sami மாமியார் māmiyār Schwéiermamm  

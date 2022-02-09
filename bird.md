@@ -2,14 +2,14 @@
 
 πετεινόν **piteri** ɸatar പറവ  పిట్ట (piṭṭa®) putnys Puten Puter [bird](bird) 𓊪[Tier](Tier)  
 
-𓅂 tyw طير‎ (ṭīr) ܛܝܪܐ‎ (ṭayrâ) طَائِر‎ (ṭāʾir) тиртя (tirtya) 鳥 とり tori  [Tier](Tier) = bird >  
+𓅂 tyw طير (ṭīr) ܛܝܪܐ (ṭayrâ) طَائِر (ṭāʾir) тиртя (tirtya) 鳥 とり tori  [Tier](Tier) = bird >  
 tɕiau चिड़िया (ciṛiyā)  鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu > guirá madár  
 
 see [Bard](Ba) / [Musen](Musen) 🎶 [[𒄷]] 🎝  
 
 [Tier](Tier) (bird) is a [Wanderword](Wanderword)  
 
-יפור \ צִפּוֹר‎ (he) f (tsipór) tchirper פּוֹרצִ the.birdz  
+יפור \ צִפּוֹר (he) f (tsipór) tchirper פּוֹרצִ the.birdz  
 
 Note the interchangeability of birds in these words:  
 𓃀 𓂝 𓎛 [[𓅌]] | inundation, flood | बाढ़ bāṛh  
@@ -19,7 +19,7 @@ Note the interchangeability of birds in these words:
 
 BIRD  
 πετεινόν n (peteinón)  
-برطال‎ (bɘrṭāl)  
+برطال (bɘrṭāl)  
 পাখী (pakhī)  
 पखेरू (hi) m (pakherū)  
 पक्षी (hi) m (pakṣī),  
@@ -27,7 +27,7 @@ BIRD
 பறவை (ta) (paṟavai)  
 પનખિદ (pankhid)  
 पंछी (hi) f (pañchī),  
-پرنده‎ (paranda)  
+پرنده (paranda)  
 парранда (tg) (parranda)  
 папа (papa)  
 𒁂 BAG papagei 𒄷 Black Huhn (iṣṣūru)  

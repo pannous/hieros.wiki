@@ -6,7 +6,7 @@
 [[𓇷]] lune [[𓇸]] moon  
 
 [[le]] [[al]] [[𐎍]] [[article]] / noun prefix:  
-* 𓃀 𓏏 𓊌 brick 𐎍𐎁𐎐𐎚 [[l]]bnt! > 𒋞 libittu ܠܒܬܐ‎ ləḇettā bata  
+* 𓃀 𓏏 𓊌 brick 𐎍𐎁𐎐𐎚 [[l]]bnt! > 𒋞 libittu ܠܒܬܐ ləḇettā bata  
 
 
 L [[𒁇]] [[𒇲]] [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
@@ -80,7 +80,7 @@ LUNGA3	|	[[𒋋]] |
 𓂋 粒 lì little rice / little grain 𓂋 / granulate 𓂋 !  
 𓂋 砾 lì little grains 𓂋 米粒 millet seed 黍 shǔ 粟 su4 @ sweet süd 𓇔𓇗𓇘 vs 𓏅𓈖𓏏  
 𓂋 ⇔ [[fruit]] 𓉐 𓂋 𓏏 𓂺 𓈓   𓍁𓂋𓏏  [[fruit]] 𓅓 𓏏 𓂺 𓅱 𓏏 vs [[emmer]] 𓅓𓅓 𓏮 𓈓 𓈒 𓈒 𓈒  
-𓂋 ⇔ [[seed]]  𓋴 𓍿 𓅱 ⇔ chard זֶרַע‎ zéra[[ע]] 𒆰 ⋍ [[seed]] 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥  
+𓂋 ⇔ [[seed]]  𓋴 𓍿 𓅱 ⇔ chard זֶרַע zéra[[ע]] 𒆰 ⋍ [[seed]] 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥  
 𓂋 corn ⇔ serum սերմ serma semen sperma spreu [[essence]]  𓂸 𓏏 𓏲 𓏏 𓂺 𓏥 seed⋍thüd ⇔ [[title]] ?  
 
 LM Lamda  

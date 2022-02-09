@@ -1,10 +1,10 @@
-𓂧𓂋𓄛 Tier [𓄛](𓄛) θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu / [[𓅂]] ty[[w]]® طير‎ (ṭīr) [🐦 bird](bird)  
+𓂧𓂋𓄛 Tier [𓄛](𓄛) θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu / [[𓅂]] ty[[w]]® طير (ṭīr) [🐦 bird](bird)  
 tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
 𓄛 deer ma.der : amuder @ Berber  
 
 𓀫 ɗaura = tie @ Hausa ⇔ [[dura]]  
 
-𓌕 = [[𒋾]] TI 𒈧 تیر তীর tīr ⋍ [[𓄝]] ⋍ [[𓄜]] ⋍ Tier < Tiger ⋍ 𐭲𐭢𐭫‎ tigr = 𓌕  
+𓌕 = [[𒋾]] TI 𒈧 تیر তীর tīr ⋍ [[𓄝]] ⋍ [[𓄜]] ⋍ Tier < Tiger ⋍ 𐭲𐭢𐭫 tigr = 𓌕  
 
 [[𓀪]] [[𓀫]] 𓀬 [[Tyrant]] "Tamer of two beaster"  
 
@@ -13,7 +13,7 @@ tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher
 [𓄛](𓄛) tail = posterior պոչ 	počʿ 	Puschel 	pɔt͡ʃʰ  
 πετεινόν piteri ɸatar പറവ పిట్ట (piṭṭa®) putnys Puten Puter bird 𓊪Tier Opteri(x) ob.Tree  
 
-[[𓅂]] tyw طير‎ (ṭīr) ܛܝܪܐ‎ (ṭayrâ) طَائِر‎ (ṭāʾir) тиртя (tirtya) 鳥 とり tori Tier = bird >  
+[[𓅂]] tyw طير (ṭīr) ܛܝܪܐ (ṭayrâ) طَائِر (ṭāʾir) тиртя (tirtya) 鳥 とり tori Tier = bird >  
 tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu 驼 tuo(r) chirp  
 
 •ṭaygh ⇔ duck?  

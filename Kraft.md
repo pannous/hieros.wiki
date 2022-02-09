@@ -2,10 +2,10 @@
 
 𓐍 𓊪 𓈙 𓄗 Kraft ( strength, power, strong arm, foreleg, thigh, arm ) ⋆Carpus  [[𓂡]] [[𓂝]]  ⇔ [[grab]]  
 
-𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ xratu [[α]]  
+𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 xratu [[α]]  
 
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | [[Kraft]] > great?  
-𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | al-ʾakbar < كَبِير‎ kabīr כַּבִּיר‎  
+𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | al-ʾakbar < كَبِير kabīr כַּבִּיר  
 
 𓂧 𓄿 𓇋  χειρόομαι kheiróo[mai](make) (subdue)  
 𓂧 𓄿 𓇋 𓂋 𓌗 𓀜  կառավարել kaṙavarel (control)  ⇔ κρατέω kratéō √[[car]]  
@@ -21,9 +21,9 @@
 [[𓍖]] κρατέρωμα kratérōma χαλκός khalkós ကြေး kre  青铜 qīngtóng  
 
 Adjectives -[[ty]] күшті küşti -tüü күчтүү kräftig күштүг küştüg -tig -ig -y  
-Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏‎ küčlüg  كۈچلۈك‎ küchlük -ig -y  
+Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏 küčlüg  كۈچلۈك küchlük -ig -y  
 
-# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎‎ (xratu)  
+# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)  
 
 𓂋 𓅱 𓂧 𓌗 | hard | [[ה]]rigid < [kräftig](Kraft) (𓂋 corn)  
 
@@ -58,19 +58,19 @@ nike
 𒉌𒅅𒄖𒆷𒇻𒋢 (ni-ik-ku-la-lu-su)  
 
 𓋴 𓄊 𓂋 𓂡 ⇔ си́ла síla сила sila  
-𓋴 𓄊 𓂋 𓂡 ⇔ زەبر‎ zebir : force  
+𓋴 𓄊 𓂋 𓂡 ⇔ زەبر zebir : force  
 𓋴 𓄊 𓂋 𓂡 ⇔ զորություն zorutʿyun  •zorition  
 
 
-Kraft > قُوَّات‎ quwwāt قُوَّة‎ [quwwa™ ](https://en.wiktionary.org/wiki/%D9%82%D9%88%D8%A9#Arabic)  
+Kraft > قُوَّات quwwāt قُوَّة [quwwa™ ](https://en.wiktionary.org/wiki/%D9%82%D9%88%D8%A9#Arabic)  
 → Azerbaijani: qüvvət  
-→ Ottoman Turkish: قوت‎  
+→ Ottoman Turkish: قوت  
     Turkish: kuvvet  
-→ Persian: قوت‎  
+→ Persian: قوت  
     → Gujarati: કુવ્વત (kuvvat), કૌવત (kauvat)  
     → Hindustani:  
         Hindi: क़ुव्वत (quvvat)  
-        Urdu: قوت‎ (quvvat)  
+        Urdu: قوت (quvvat)  
     → Marathi: कुवत (kuvat)  
 → Uzbek: quvvat  
 → Indonesian: kuat  
@@ -78,5 +78,5 @@ Kraft > قُوَّات‎ quwwāt قُوَّة‎ [quwwa™ ](https://en.wiktion
 ⲙⲉⲧϫⲱⲣⲓ ϫⲱⲣⲓ? f. strength, prowess,feat  
 
 𓐍 𓊪 𓈙 𓄗 𓀜 | strong arm, strength, power | CEPS [[Kraft]]  
-𓐍 𓊪 𓈙 | battle-axe | Kerbs > kirvis@Balt kapak +++ chopper чер čer > [[ger]] ⇔ топо́р topór تبر‎ tabar  
+𓐍 𓊪 𓈙 | battle-axe | Kerbs > kirvis@Balt kapak +++ chopper чер čer > [[ger]] ⇔ топо́р topór تبر tabar  
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | "Haxe⋍AXE" axe⇔ursa? ⇔ Krebs ♋? ^^ Cepsus Grapis?  

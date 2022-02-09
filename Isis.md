@@ -1,7 +1,7 @@
 Isis Ištar [𓋹](𓋹) Oster Stern 𓊨𓏏𓅆 (Venus Twins)  
 Ištar stair 𓊨𓏣  
 
-𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna Ištar 𓊨𓏣 < ♀𓋹 Θankh > Zink / אָנְכָא‎‎ ānḵā नाग > nāgá 𓊖  
+𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna Ištar 𓊨𓏣 < ♀𓋹 Θankh > Zink / אָנְכָא ānḵā नाग > nāgá 𓊖  
 
 Alternative forms  
 

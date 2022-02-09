@@ -4,8 +4,8 @@
 
 
 𓊃𓅨𓂋𓏊 ажəра  ɑ-ʐərɑ (ver)zehren  
-𓋴𓅨𓂋𓇋𓈗𓀁 | drink | شَرَاب‎ šarāb… 𓋴𓂋𓅓  
-𓋴𓅨𓂋 absorb ش ر ب‎ š-r-b  
+𓋴𓅨𓂋𓇋𓈗𓀁 | drink | شَرَاب šarāb… 𓋴𓂋𓅓  
+𓋴𓅨𓂋 absorb ش ر ب š-r-b  
 𓋴[[𓅨]]𓂋 slurp s-r-p [[sirup]] > soup > sip > suw > su @ Berber  
 𓋴[[𓅨]]𓂋 sha @ Hausa < Schar 𓅨  
 𓋴𓅨𓂋 სმა smaʳ soma?  
@@ -16,8 +16,8 @@
 
 TO [[SWALLOW]] 𓅨:  
 𓋴𓅨𓂋 √Gier √Geier गिरति girati  
-𓋴𓅨𓂋 गिरति girati [[ge]].ryti سَرَطَ‎ saraṭa جَرَعَ‎ jaraʿa  ⇔ [[sirup]] سرط‎ sraṭ залгих zalgikh  
-𓋴𓅨𓂋 গিলা gila গেলা gela կուլ տալ kul tal => gloti  ყლაპავს q̇laṗavs ყლაპვა q̇laṗva نگلنا‎ nigalnā  
+𓋴𓅨𓂋 गिरति girati [[ge]].ryti سَرَطَ saraṭa جَرَعَ jaraʿa  ⇔ [[sirup]] سرط sraṭ залгих zalgikh  
+𓋴𓅨𓂋 গিলা gila গেলা gela կուլ տալ kul tal => gloti  ყლაპავს q̇laṗavs ყლაპვა q̇laṗva نگلنا nigalnā  
 𓋴𓅨𓂋 голта golta гъ́лтам gǎ́ltam glutton,glut > กลืน glʉʉn gùtati жутуу cutuu жұту jutw 삼키다 samkida  
 𓋴𓅨𓂋 къурдбан qu͡ʊrd.bən (swallow) ⇔ [[eat]]  
 𓋴𓅨𓂋 tragar τρώγω trṓgō  
@@ -39,7 +39,7 @@ AxKA aqua agwer  𓋴 𓅨 𓂋 drink / KA x WA
 
 𒅘 šatû [[schütt]]en (drink)  
 𒅘 šatû ⇔ saturated  
-𒅘 𓋴𓅨𓂋 širib شرب‎ [slurp](sirup) drink  
+𒅘 𓋴𓅨𓂋 širib شرب [slurp](sirup) drink  
 
 saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ) drink  
 

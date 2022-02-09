@@ -3,4 +3,4 @@
 
 -ig < -lich like ⇔ look   adjective suffix  
 
-قاصح‎ qāṣḥ => 𓏘 𓋴 𓌟 kashíakh קָשִׁיחַ‎  [[hard]]  
+قاصح qāṣḥ => 𓏘 𓋴 𓌟 kashíakh קָשִׁיחַ  [[hard]]  

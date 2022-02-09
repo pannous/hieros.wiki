@@ -38,7 +38,7 @@ Norman: êcale f
 Northern Sami: skálžu  
 Norwegian: skjell  
 Old English: sċiell f  
-Persian: صدف‎ (fa) (sadaf), شنج‎ (fa) (šonj)  ⋍ concha  
+Persian: صدف (fa) (sadaf), شنج (fa) (šonj)  ⋍ concha  
 Polish: **skorupa** (pl) f  
 Portuguese: concha (pt) f  
 Romanian: scoică (ro) f, cochilie (ro) f  
@@ -84,7 +84,7 @@ In the Zhou period, their use became more stylised with replica shells made of p
 🐚 coral cochall खोल khol concha **coins** 𓊗💰 ខ្យង kyɑɑŋ  
 🐚 scallop Schale shell ŝelo:seal<sigil  
 🐚 貝殻 かいがら, kaigara kagyló kuori cowry-shell 𓊗🌕💰 munankuori ⇔ **money** **mercure** ☿  
-🐚 čarapáška чарапа́шка κέλυφος kélyfos پوسته‎ puste búzios prize **peso** Pachisi 𓊪𓈎𓏏𓂂 / 𓊪𓅮𓄿𓈎𓏏𓂂  
+🐚 čarapáška чарапа́шка κέλυφος kélyfos پوسته puste búzios prize **peso** Pachisi 𓊪𓈎𓏏𓂂 / 𓊪𓅮𓄿𓈎𓏏𓂂  
 🐚 carapace closca 'close'  yoqschar يقشر  
 🐚 кабык kabık 조가비 jogabi  
 🐚 贝壳 bèiké kabuk 껍질 Keopjil 𓆇 Kavidi കവിടി ⇔ kaubuy kaufen  
@@ -104,11 +104,11 @@ symbol of Goddess Lakshmi and wealth, divination at Kerala
 **[count](count)**ing **coins**: [numbers](Numbers)  
 
 SELL:  
-باع‎ (bāʿ) sell  
+باع (bāʿ) sell  
 賣 卖 mài müüma māi bē bōe [ambi](ambi)valent m:b buy/sell QED^2!  
 售 shòu sell  
 বেছা besa ⇔peso  
-فروختن‎ forux.tan veräußern⋍verkoopen ?  
+فروختن forux.tan veräußern⋍verkoopen ?  
 𐍆𐍂𐌰𐌱𐌿𐌲𐌾𐌰𐌽 frabug.jan ⋍^  
 πουλάω (el) (pouláo)  
 πιπράσκω (pipráskō)  

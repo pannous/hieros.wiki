@@ -16,12 +16,12 @@ Question [[chat]] quest / qiz / quod-tun
 [[savoir]] :  
 сурвр survr survey?  
 сұрақ suraq search?  
-سوراق‎ soraq  
+سوراق soraq  
 сұрау suraw  
 сауал sawal  
 सवाल savāl swali  
-سُؤَال‎ suʾāl  
-שְׁאֵלָה‎ she'elá ⇔ [[school]]  
+سُؤَال suʾāl  
+שְׁאֵלָה she'elá ⇔ [[school]]  
 საკითხი saḳitxi კითხვა ḳitxva  kysymys questions? --  
 
 𓈖 𓌰 𓅓 𓂝 𓀁||be one-sided, partial, question  

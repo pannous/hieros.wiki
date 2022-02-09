@@ -4,9 +4,9 @@ Rang/range = color
 rəng  
 reňk  
 renk  
-𐭫𐭭𐭢‎ (Rang)  
+𐭫𐭭𐭢 (Rang)  
 রং (rông)  
-رنگ‎ (Rang)  
+رنگ (Rang)  
 ...  
 
 orange  

@@ -19,7 +19,7 @@
 
 https://en.m.wiktionary.org/wiki/family#translations  
 
-Hebrew: מִשְׁפָּחָה‎ (he) f (mishpakhá)  
+Hebrew: מִשְׁפָּחָה (he) f (mishpakhá)  
 Hindi: परिवार (hi) m (parivār), ख़ानदान m (xāndān), बाल-बच्चे m pl (bāl-bacce)  
 Hittite: 𒉺𒀭𒆪𒍑 (pa-an-ku-uš)  
 

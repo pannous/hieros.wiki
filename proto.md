@@ -14,7 +14,7 @@ Excessive prefix in myriad similar forms and meanings:
 [[𓄂]] πρό pró “(be)fore” forepart прамац pramac πρῷρα prôira pruva prow ⇔ paw  
 𓄂 𓏏 𓏤  •[[PROTO]] πρῶτος בראשית fore-part (leo)pard ⇔ panter front  [[𒊕]] 𒆗  vs [[head]]  
 
-𓄤 𓏏 𓃒 proto? par 𓄤 𓆑 𓂋 פר‎ 𓃒 > bull Fiech Vieh alpha™ vs 𓄤 ⋍ 牛 niú  
+𓄤 𓏏 𓃒 proto? par 𓄤 𓆑 𓂋 פר 𓃒 > bull Fiech Vieh alpha™ vs 𓄤 ⋍ 牛 niú  
 
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ⋍poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS  
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Protheus? !!! Pater Vater Petrus++++ <<  
@@ -30,7 +30,7 @@ Excessive prefix in myriad similar forms and meanings:
 𓃀 𓄑 𓎸 𓅱 | produce (of a mine) |  
 𓃀 𓂓 𓏏 𓁑 | pregnant woman | birkart > pregnant ? / (re)becka bekkath  
 𓃀 𓂧 𓏏 [[𓇣]] protho… ? Einkorn vs Zweikorn (barley, wheat, emmer 1er)  
-𓃀 𓂓 𓇳 𓏭 | tomorrow, morning | •bvokara בֹּקֶר / בוקר‎ bóker  πρωΐα prōḯa > Frühe  
+𓃀 𓂓 𓇳 𓏭 | tomorrow, morning | •bvokara בֹּקֶר / בוקר bóker  πρωΐα prōḯa > Frühe  
 
 𓏗 𓏏 | primaeval time | [[proto]] [[past]] posterior / abysee / aychae  
 

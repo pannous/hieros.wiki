@@ -9,7 +9,7 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 𓈖 𓏏 ante ⇔ andere 𐌰𐌽𐌸𐌰𐍂 (anþar) second 2ⁿᵈ 2-ander  
 𓈖 𓏏 ante 𐌰𐌽𐌳𐌰[[𐍅]]𐌻𐌴𐌹𐌶𐌽 unter gleichen 𐌻𐌿𐌳𐌾𐌰 (Ant)Litz 𐍅𐌻𐌹𐍄𐍃  
 𓈖 𓏏 ante < hande < [[Kante]] < grant > antaa andua : give  
-𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: hold,had,has,have,عِنْدَ‎ ʿinda [|](reverse) tener 𓏏 𓈖  
+𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: hold,had,has,have,عِنْدَ ʿinda [|](reverse) tener 𓏏 𓈖  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: 有 yǒu 又 YAD 🖑 YUD™ yòu 右 友 手 乍  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: heben,hebûn,𐌷𐌰𐌱𐌰𐌽,haben,habeō,have [[𓃹]]  
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: hold, هل, है, have  
@@ -50,7 +50,7 @@ Tatar: aldı, aldında წინათ c̣inat innanzi
 
 
 𒀭𒉌 an.ni an.I : [[ante]] me  
-𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי‎ (ʾānôḵî) and Phoenician 𐤀𐤍𐤊‎ (ʾnk, “I”) / 𐤀𐤍𐤊𐤉‎ (ʾnky, “I”)  
+𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי (ʾānôḵî) and Phoenician 𐤀𐤍𐤊 (ʾnk, “I”) / 𐤀𐤍𐤊𐤉 (ʾnky, “I”)  
 𒁹𒆪 Ego Ich icke anaku 𒂷𒂊 ĝá-e  
 𒆪𒉡 Thine (icke-not)  
 

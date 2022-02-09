@@ -1,9 +1,9 @@
 𓃧 WOLF  < börü ⇔ perro 𓃡  
 
-ديب‎ m (dīb) Dieb ⇔ Räuber = fox  
-דאבא‎ c (de’vā’) devil?  < זְאֵב‎  (z'év) ⇔ Schäfer?  
+ديب m (dīb) Dieb ⇔ Räuber = fox  
+דאבא c (de’vā’) devil?  < זְאֵב  (z'év) ⇔ Schäfer?  
 
-וואָלף‎ m (volf) wuf wuff  
+וואָלף m (volf) wuf wuff  
 úlfur Icelandic  
 vulghar = wolfer  
 varg ⇔ [[𒌑]][[𒂠]][[𒊏]] ugira (dog!)  
@@ -14,7 +14,7 @@ Khakas: пӱӱр (püür)
 Punjabi: ਬਘਿਆੜ (pa) (baghiāṛ) ⇔ бага (bāgā) = [[FOX]]  
 воўк (be) m (voŭk) ⇔ [[FOX]]  
 vilkas Welke (dog)  
-ورگ‎ (vërg) ^^  
+ورگ (vërg) ^^  
 वृक (hi) m (vŕk)  
 Erzya: верьгиз (verʹgiz)  
 vlf = Ulf ulv (Frisian/Danish)! 𐍅𐌿𐌻𐍆𐍃  
@@ -22,7 +22,7 @@ vlf = Ulf ulv (Frisian/Danish)! 𐍅𐌿𐌻𐍆𐍃
 ウルフ urufu !! (Borrowed from English wolf. ok;)  
 volfo volvo?  
 vulgh = wolf  
-Gilaki: ورگ‎ (varg) FOX  
+Gilaki: ورگ (varg) FOX  
 Hungarian: farkas (hu) FOX  
 Latgalian: vylks FOX  
 λύκος lúkos "Licht"  
@@ -33,8 +33,8 @@ Emilian: låuv m
 
 Chuvash: кашкӑр (kaškăr)  
 Oroqen: guykə  
-Persian: گرگ‎ (fa) (gorg)  
-Central Kurdish: گورگ‎ (gurg) / gur gura : mountain?  δεῖρος (deîros)). ⇔ tier ƒ  
+Persian: گرگ (fa) (gorg)  
+Central Kurdish: گورگ (gurg) / gur gura : mountain?  δεῖρος (deîros)). ⇔ tier ƒ  
 Turkmen: gurt, böri (tk), möjek  
 Turkish: kurt (tr), böri (tr) Bär?  
 
@@ -49,10 +49,10 @@ Koyraboro Senni: ganjihanŝi
 wolf wolgh valgh varg борз borz  
 भेड़िया (hi) bheṛiyā бёрю (börü) пӱӱр (püür)  
 ⇔ Bär ?  
-Bär بالو‎ m (bālǔ) ⋍ bvlv ⋍ wolf  
-Alviri-Vidari: پورسوغ‎ (pursuğ) = Bär  
-Hebrew: דבא‎ c (debā, ܕܒܐ‎ debo) = Bär ⋍ דאבא‎ c (de’vā’) = Wolf  
-Hebrew: דבא‎ ድብ (dəb) debā دبّ‎ m debb Depp/Doof  
+Bär بالو m (bālǔ) ⋍ bvlv ⋍ wolf  
+Alviri-Vidari: پورسوغ (pursuğ) = Bär  
+Hebrew: דבא c (debā, ܕܒܐ debo) = Bär ⋍ דאבא c (de’vā’) = Wolf  
+Hebrew: דבא ድብ (dəb) debā دبّ m debb Depp/Doof  
 Arapaho: wox = Bär ⋍ Fox  
 та̄лл (tāll) = Bär ⋍ Fox  
 Räuber = lion/fox ⋍ Bär  

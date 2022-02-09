@@ -11,8 +11,8 @@ derived from the megaroot √[cut](cut)
 सानो 	qıtek  
 choṭā  
 a’kitã  
-קָטָן‎ qâṭân  
-ܙܥܘܪܐ‎ (zʿōrâ) short  
+קָטָן qâṭân  
+ܙܥܘܪܐ (zʿōrâ) short  
 
 related to cute pets (petits), especially [cat](cat)s and [köter](köter) कुत्ता (kuttā)  
 კუდი (ḳudi:tail)  

@@ -25,7 +25,7 @@ Some hieroglyps/concepts look a bit like puzzle pieces for children:
 [[𓊃]] zəmin ज़मीन zamīn zusammen-[zimmern](Bretter die die Welt bedeuten): ground, floor  
 [𓇾](𓇾) ter, terra, terrain: earth  
 [󴃙](󴃙) not-air: nature  air-de: Erde air-a: aerea (rare sign, 𓇯 180• turned)  
-[[𓃹]] كَوْن‎  kawn (Cosmos / Sein / Sank [[𓃶]])  
+[[𓃹]] كَوْن  kawn (Cosmos / Sein / Sank [[𓃶]])  
 
 The duality of 𓇯 air and earth 𓇯𓏏 is perfectly captured in these forms:  
 1. 𓇯 ⇔  𓇯𓏏  

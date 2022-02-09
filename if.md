@@ -7,19 +7,19 @@
 𓄣 | think, suppose | #JB given > if  
 𓇋 𓃀 𓀁 | think, suppose | IF / OB … / fthpoδ suppose !!  
 𓇋 𓃀 𓃙 𓀁 | suppose, think | if …  
-𓇋 𓃀 𓃙 𓀁 | suppose | if … اِفْتَرَضَ‎ iftaraḍa  
+𓇋 𓃀 𓃙 𓀁 | suppose | if … اِفْتَرَضَ iftaraḍa  
 𓇋 𓃀 𓃙 𓀁 | suppose | if … прыпусці́ць prypuscícʹ 𓃙 p-r предпола́гам predpolágam  
 𓇋 𓃀 𓃔 𓀁 | think, suppose |  
 𓇋 𓃀 𓃔 𓇋 𓏊 | ladanum ? | rockrose raisin, prefume  
 𓇋 𓃀 𓂋 𓎯 𓏋 𓏥 | ladanum | •perfume  λήδανον lḗdanon “gum” λήδον lḗdon “rockrose” 𒆷𒁷𒉡 ladinnu  
 
-𓇋 𓂋 ار‎ ar @Persian! < اگر‎ agar  
+𓇋 𓂋 ار ar @Persian! < اگر agar  
 
 Turkish: eğer [[WANDERWORT]]  
-Persian: اگر‎ (fa) (agar)  
+Persian: اگر (fa) (agar)  
 Hindi: अगर (hi) (agar)  
 Russian: егер eger > ко́ли kóli kalau  
-Pashto: که چېرې‎ (ka čere), که‎ (ps) (ka)  
+Pashto: که چېرې (ka čere), که (ps) (ka)  
 Balkan: а́ко (bg)  
 ruguo ruo若 < ROCK/Agade  
 
@@ -35,7 +35,7 @@ ruguo ruo若 < ROCK/Agade
 𐌾𐌰𐌱𐌰𐌹 given > 𐌹𐌱𐌰𐌹 > when / even [[if]]  
 𐌹𐌱𐌰𐌹 > إِنْ when (if) > ʾin > ∃  
 
-كإنّـ‎ (ka-ʔinn-, “as if”)  
-لإنّـ‎ (la-ʔinn-, “because”)  
+كإنّـ (ka-ʔinn-, “as if”)  
+لإنّـ (la-ʔinn-, “because”)  
 
 𓇋𓏲 𓇋𓈖 𓇋𓂋 even if [[when]] [[one]] ever  

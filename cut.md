@@ -26,16 +26,16 @@ Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ⋍ 𓌪 semit/2? /三?
 SHEAR 𓊃𓐍𓌪  => [[hair]]  
 Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]]  
 
-ħað  حاد‎  
-qata' 	כרת‎  
-qáṭaʿa  قطع‎  
+ħað  حاد  
+qata' 	כרת  
+qáṭaʿa  قطع  
 ɡɑt͡ʃˀris გაჭრის  
 কাটা kaṭa  
 काटना kāṭnā  
 ਕੱਟਣਾ   کاٹنا kāṭnā  
 cut  കോത് /koːt̪ɨ̆/  కోయు kōyu    வெட்டு ᶝveṭṭu koithu  
 Çatalhöyük ⋍ [[ge]][[teil]]ter Hügel Cut-Tal-Hügel (cut/fork [through] hill)  
-KtLL ⇨ kill qátala qatel קטל‎  
+KtLL ⇨ kill qátala qatel קטל  
 küt  
 kud  
 kytỹ  

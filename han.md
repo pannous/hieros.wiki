@@ -16,6 +16,6 @@ yòu 又 友 yuè 大 Yuezhi 月氏 = [[Tocharian]] vs Mongol
 you 右 shi 石 [Yueshi culture](https://en.wikipedia.org/wiki/Yueshi_culture) 约束 yuēshù Zwang ?  
 [yuer](Kur) 岳 mount 🏔 vs 山 shan ⇔ 屮=手  
 
-[Goth](Getae) ка̄т 𒋗 qātu יָד‎ yad Hand Kante  
+[Goth](Getae) ка̄т 𒋗 qātu יָד yad Hand Kante  
 
 [[𓆰]] Hanf/Hemp/Har?  

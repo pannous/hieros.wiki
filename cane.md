@@ -4,8 +4,8 @@ Letter 𒄀 (GI) like
 
 [[𒄀]][[𒈾]] gi.na QANÛ cane [[cannabis]] (wegen phyth fish נפש)  
 
-→ Aramaic: קַנְיָא‎ / ܩܢܝܐ‎‎ (qanyā)  
-    → Arabic: قَنَاة‎ (qanāh)  
+→ Aramaic: קַנְיָא / ܩܢܝܐ (qanyā)  
+    → Arabic: قَنَاة (qanāh)  
 
 → Ethiopian:  
     Ge'ez: ኵናት (kʷənat), ኲናት (kʷinat)  
@@ -18,5 +18,5 @@ Letter 𒄀 (GI) like
         ⇒ Latin: *cannālis, canālis (see there for further descendants)  
 
 → Mycenaean Greek: 𐀒𐀜𐀛𐀠 (ko-no-ni-pi /konōni-pʰi/)  
-→ Hebrew: קָנֶה‎ (qānḗ, “stem, reed, cane”)  
+→ Hebrew: קָנֶה (qānḗ, “stem, reed, cane”)  
 → Ugaritic: 𐎖𐎐 (qn, “cane; arrow”)  

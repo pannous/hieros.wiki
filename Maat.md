@@ -34,18 +34,18 @@ Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during th
 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 | (dual) judgement | maat > measure  
 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 | (dual) judgement | deem doom reverse  
 
-𓁦 מְצִיאוּת‎ metzi'út ma[[seid]] 𓋬 ⇔ Dasein (reality; existence)  
-𓁦 מְצִיאוּת‎ metzi'út ממשות‎ mamashút mathematics  
+𓁦 מְצִיאוּת metzi'út ma[[seid]] 𓋬 ⇔ Dasein (reality; existence)  
+𓁦 מְצִיאוּת metzi'út ממשות mamashút mathematics  
 
-𓅠 𓅓 מְצִיאָה‎ metsi'á, “find”  
+𓅠 𓅓 מְצִיאָה metsi'á, “find”  
 
 𓅓 𓂝 𓆼 | balance | MAß ⲙⲁϣⲓ muwazana +++ ⋍ weight  mantol Aze muvazinet, Per mowazane, Tur muvazene  
 𓅓 𓂝 𓆼 | balance | Sem w-z-n Mal wizen, Heb moznaim, BAram m’znym, Amh wezzene (weigh), mizen (balance), Uga mznm  
 𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance | Mathat ⇔ MAß ⲙⲁϣⲓ muwazana  
 
-وَاقِع‎ wāqiʿ Wachen Wahrheit (reality)  
+وَاقِع wāqiʿ Wachen Wahrheit (reality)  
 
-𓈗 precision, exactness …? ⇔ [[Math]] measure metric mathematics אמת‎ emét (truth) !  
+𓈗 precision, exactness …? ⇔ [[Math]] measure metric mathematics אמת emét (truth) !  
 
 [W](mw)ahrheit 𓅓[[𓌷]]𓂝𓏏𓆄𓏛𓏥 truly truthfully true  
 
@@ -54,7 +54,7 @@ Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during th
 𓃀 𓏤 𓌷 𓂝 𓏜 | truth | bèrdat > veridad ⇔ realidad 𓃹 𓈖 𓌷 𓂝 𓏜  
 𓃀 𓏤 𓌷 𓂝 𓏜 | truth | [[bu]]maath µb.mꜣꜥt phlegmao [[being]][[math]]  
 
-𓃀 𓅱 𓌴 𓐙 | truth | #bu.ma'at be®math > אמת‎ emét  
+𓃀 𓅱 𓌴 𓐙 | truth | #bu.ma'at be®math > אמת emét  
 𓃀 𓅱 𓌴 𓐙 | truth | bėn_maa / being-mwahr / pan-maathe / bon+sicher!  
 𓃀 𓅱 𓌴 𓐙 | truth | pravda ⇔ 𐎠𐎼𐎫 ᵂa-r-t /arta/ ortho  
 𓃀 𓅱 𓌴 𓐙 | truth | oprechtheid  
@@ -73,7 +73,7 @@ Math mathematics "law" "rules" "truth" systematics ճշմարտություն ç
 სიმართლე  simɑrtʰlɛ  sym.arta sym.maat  (𐎠𐎼𐎫 /arta/ ⇔ аиаша ɑiɑʂɑ assure azura) => smart  
 systhematics => ճշմարտություն   t͡ʃəʃmɑɾtutʰjun sys.Mathe.tion 𓌴𓐙𓂝𓏏𓏯𓏜 𓁦 [[reanalysis]]  
 Math™e [[𓋬]][[Ω]][[𓌄]][[𓌅]] Demeter teadma@Urlaic truth.mak  
-Meter Maß ⇦ ܡܛܪܐ‎ meṭrā מָטָר‎ matár مطر‎ mwater Wasser [[𓇲]] / Regen Stand  
+Meter Maß ⇦ ܡܛܪܐ meṭrā מָטָר matár مطر mwater Wasser [[𓇲]] / Regen Stand  
 Maß ⇔ амзыз   ɑmzɨz       მიზეზი  mizɛzi (reason)  
 Meter [[𓍰]]𓏏 measure مؤسسة ! 𓌓𓏏𓏤 Maß 𓏠𓈖𓏴𓏌 [[Menge]] [[𓍅]] 𓍆 (Vollmaß) 𓎔𓏛𓅓 corn-measure 𓋾𓈎𓏏𓌽 = 𓌿  
 Maß 𓅓𓂝𓆼𓄿𓏏𓌙𓌙𓍝 balance Mathat ⇔ ⲙⲁϣⲓ muwazana  
@@ -107,7 +107,7 @@ Maat ⇔ [[machete]] ⇔ Macht
 
 𓌴 𓐙 𓂝 𓏜 | real | mwahr ⇔ Maat / ⇔ esta … so  
 
-𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה‎ khozé[m]  qad.ma ⋍ عَقْد‎ ʿaqd ⋍ akt ackord'maat?  
+𓐍 𓏏 𓅓 𓋩 𓏛 | contract |  חוזה khozé[m]  qad.ma ⋍ عَقْد ʿaqd ⋍ akt ackord'maat?  
 𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti[m]  契約 gyeyak 계약  
 
 𓆑 𓄿 | weigh |  
@@ -146,7 +146,7 @@ mꜣꜥt > ⲙⲉⲓ [[Mose]] ?
 ⲙⲉⲉ  "truth, justice"  
 
 # Murat  
-Murat مُرَادْ‎ murād    A male given name from Arabic which means "the goal, the aim".  
+Murat مُرَادْ murād    A male given name from Arabic which means "the goal, the aim".  
 
 # ≠ morast  
 Murat մօրատ (mōrat), մուրատ (murat, “mud, marsh”), alternative forms of մօր (mōr).  
@@ -154,9 +154,9 @@ Murat մօրատ (mōrat), մուրատ (murat, “mud, marsh”), alternative f
 Causative forms:  
 𓋴 𓐙 𓂝 𓏛 𓊤 | justify (the dead, the living) | syMaathe™ <<  vs δικαιολογώ dikaiologó  
 
-𓃹 𓈖 𓌷 𓂝 𓏜 | true being, reality | syn-maot maat מְצִיאוּת‎ metzi'út  
+𓃹 𓈖 𓌷 𓂝 𓏜 | true being, reality | syn-maot maat מְצִיאוּת metzi'út  
 
-𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti maat?  契約 gyeyak 계약 חוזה‎ khozé qad ⋍ عَقْد ʿaqd ⋍ akt  
+𓐍 𓏏 𓅓 𓏏 𓋩 𓏛 | contract | চুক্তি cukti maat?  契約 gyeyak 계약 חוזה khozé qad ⋍ عَقْد ʿaqd ⋍ akt  
 
 
 The 42 Laws Of Ma’at (Negative Confessions)  

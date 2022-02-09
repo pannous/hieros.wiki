@@ -1,4 +1,4 @@
-[[𓁷]] Mensch ⇔ منشان‎ menšēn “because” ⇔ ment  
+[[𓁷]] Mensch ⇔ منشان menšēn “because” ⇔ ment  
 
 [[𓄣]]𓏤 mind ⇔ heart  
 𓄣𓏤 -ment adjective suffix  
@@ -7,7 +7,7 @@
 
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan mendoj @ Albanian  
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan > smaoinich [[causative]]  
-𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan ⇔ vermeinen, vermuten, annehmen הֵנִיחַ‎ heníakh  förmoda  
+𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan ⇔ vermeinen, vermuten, annehmen הֵנִיחַ heníakh  förmoda  
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan > 念 niàn 谂 [[nam]]  
 𓄣𓏤  | suppose | imaginer !?  imāgō (“a copy, likeness, image”)  
 𓄣𓏤  | think   | ment > meditor meditate  
@@ -56,4 +56,4 @@
 
 𓋴 𓈎 𓃀 𓃀 𓏁 𓈗 refreshment  
 
-ma (being) => mätön -ma-ton dont-be!  (kärsiä.‎mätön) un¬gedultig  
+ma (being) => mätön -ma-ton dont-be!  (kärsiä.mätön) un¬gedultig  
