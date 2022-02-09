@@ -13,28 +13,40 @@ In fact most known ancient Wanderwords have a representative in the Egyptian lan
 
 some prominent examples are:  
 
-𓊅 Burg πύργος púrgos बुर्ज burj бӏов bʿow ܒܘܪܓܐ‎ burgāʾ برج‎ burg بُرْج‎ burj ბურჯი burǯi  બુરજ buraj  برج‎ birc ⇔  দুর্গ durg tower  
-[[𓊅]] Burg պուրճ purč պուրջ purǰ бүрҹ / bürc / بۆرج‎ buokšts  
+# nurma “pomegranate” wanderword
+𒉡𒌫𒈠 NU-UR2-MA /nurmû/ nurma "pomegranate" Sumerian
+𒉡𒊑𒅎𒁺 (nu-ri-im-du /nurimdu, nurimtu/, “pomegranate”) Akkadian 
+𒉡𒊏𒀭𒋾 (nu-ra-an-ti /nuranti/, “pomegranate” Hurrian => Armenian նուռն (nuṙn) նուռ (hy) (nuṙ) 
+𒉡𒊏𒋾 (/nurati-/) “pomegranate”  Hittite  Persian نار nâr انار anâr анар ھەنار henar अनार anār 榴 *m·ru OC
+𒉡𒌫𒈠  nurma <> Akkadian 𒄑𒈢𒆳𒊏 /armannu/  ሩማን (ruman), ሮማን (roman) رُمَّان m (rummān) רימון \ רִמּוֹן (rimmṓn), Punic *𐤓𐤌𐤍 (*rmn /rimmūn/) and Aramaic רִימֹּונָא / רִמֹּונָא (rimmōnā) / רוּמָּנָא / ܪܘܡܢܐ (rummānā)
+𒉡𒌫𒈠  nurma <> Akkadian 𒇻𒆸𒌅 (/lurmû, lurimtu, lurinnu/, “pomegranate”)  Ugaritic 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate”)
+𓈖 𓉔 𓏮 𓌴 𓁹 𓄿 𓄿 𓈒 𓏥 | pomegranate  | ~ nHmair > 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate”) ⲗⲉϩⲙⲉⲛ (lehmen) <> lemon, ᴺorange
+𓇋 𓈖 𓉔 𓏠 𓆭 | pomegranate (tree and fruit) | #jnhmn > ϩⲉⲣⲙⲁⲛ (herman, Sahidic) ⲉⲣⲙⲁⲛ (erman, Bohairic) Demotic hrnt 
+𓇋 𓆛 𓈖 𓉔 𓅓 𓂝 𓈖 𓏮 𓆭 | pomegranate (tree and fruit) | (jnhmn /alhammān/) 
+
+
+𓊅 Burg πύργος púrgos बुर्ज burj бӏов bʿow ܒܘܪܓܐ burgāʾ برج burg بُرْج burj ბურჯი burǯi  બુરજ buraj  برج birc ⇔  দুর্গ durg tower  
+[[𓊅]] Burg պուրճ purč պուրջ purǰ бүрҹ / bürc / بۆرج buokšts  
 
 𓎛 𓆰 𓈖 𓏌 𓏲 𓈗 𓈘 	canal	 ➙  канал الق.  
 𓎛 [𓆰](𓆰) 𓈖 canna (“cane, reed”), κάννα “reed”, Akkadian [[𒄀]] (qanû, “reed”), Sumerian 𒄀𒈾 (gi.na)  
 𓎛 [𓆰](𓆰) 𓈖 canna (“cane, plant”) 𒌑 šammu <?> 𒉌 šaman oil  
-𓎛 [𓆰](𓆰) 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ‎ qnpʾ قِنَّب‎ qinnab կանեփ kanepʿ kenevir  
-𓃹 𓈖 𓃀 𓆰 | flower, plant | نَبَات‎ [na](article)bāt ⇔ 𓅘𓎛𓃀𓏏𓆸 bud 𓆹 phyto 𓆰  
+𓎛 [𓆰](𓆰) 𓈖 cannabis κάνναβος Hanf hemp 𒋆𒄣𒌦𒈾𒁍 qunnapu ܩܢܦܐ qnpʾ قِنَّب qinnab կանեփ kanepʿ kenevir  
+𓃹 𓈖 𓃀 𓆰 | flower, plant | نَبَات [na](article)bāt ⇔ 𓅘𓎛𓃀𓏏𓆸 bud 𓆹 phyto 𓆰  
 
 𓐍 𓈖 𓂋 𓇋 𓍕 𓅪 |  criminal , prisoner|Gauner գողանալ ɡɔʁɑnɑl ganove +++  
 𓐍 𓃀 𓈖 𓏏 𓏮 𓀀 | criminal| εγκληματικός εcrimãticos < εcribnãticos  
 𓃀 𓈖 𓏏 𓏮 𓀀 | criminal|bandit  
 
-𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר‎ santér 𒅾 sum چەناگە‎ çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
+𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר santér 𒅾 sum چەناگە çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 
-𓉐𓂋𓏏𓏯𓌾𓏥 fruit פירות‎ peyrót פְּרִי‎ pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
+𓉐𓂋𓏏𓏯𓌾𓏥 fruit פירות peyrót פְּרִי pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
 
 𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ jord [[Geo]]rd [[Kur]]t court ground (h)[[acre]]  
 
 corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥  
 
-𓊨 qursi 𒄑[[𒄖]]𒍝 GU.ZA kussī chaise כורסיא‎ kursəyā कुर्सी kursī كرسي καρέκλα karékla **chair**  
+𓊨 qursi 𒄑[[𒄖]]𒍝 GU.ZA kussī chaise כורסיא kursəyā कुर्सी kursī كرسي καρέκλα karékla **chair**  
 𓎛 𓊨 𓏏 𓆱  cadira / [[kur]][seat](sit) θᾶκος sthâkos [sit](sit)[[al]]  Stuhl стол  
 
 [[𒁼]] source : 𓍯𓄿𓃀𓆰 ⲣⲉⲧⲛⲟⲩⲛⲓ : root 𓂋𓂧𓇟𓏤 shoot (of tree) 𓇜 raise ⇔ 𓂸𓏏𓏯 ?  
@@ -45,7 +57,7 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 𓇋 [𓆛](𓆛) 𓈖 𓋴 𓏏 ᵛanisette [anise](https://en.wiktionary.org/wiki/anise#Translations) vs :  
 𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 incense ⋍ inSenther 薫香 くんこう kunkō խունկ xunk 香 xiāng ⇔ Ginger 姜 jiāng  
 𓇔 𓌽 [sugar](https://en.wiktionary.org/wiki/sugar#Translations) (su'ger: Süd-Gerste = southern barley/grains)  
-𓇓 𓇗 sesame σησάμη שושמא‎ šūššmā שומשומא‎ šumššumā  
+𓇓 𓇗 sesame σησάμη שושמא šūššmā שומשומא šumššumā  
 𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ 👍  “oil plant” compound of 𒉌 (/šaman/, “oil”) and 𒌑 (/šammu/, “plant”). ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  🌣 ☼ Samas=Sun  
 [𓐍](𓐍)𓐍 [kara](𓐍) char-coal-gray/black ⇔  
 𓐍 [karon](𓐍) 𓎡𓄿𓅱 gray-green  
@@ -55,67 +67,67 @@ corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥
 
 𓇋 𓃀 𓎛 𓄑 𓏤 ivory   𓇋:i 𓃀:bv 𓎛:hair 𓏤:y ibhairy⋍ivory  
 𓍋 𓃀 𓅱 𓌟 ivory  𓍋:e… 𓃀:bv 𓅱:wr [𓌟](𓌟):?  
-𓋴 𓃀 𓂧 𓈒 𓏥 [schwarz](schwarz) سَوْدَاء‎ sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה‎ sh'khorá سیاه‎ siyâh сьӧд sʹöd  
+𓋴 𓃀 𓂧 𓈒 𓏥 [schwarz](schwarz) سَوْدَاء sawdāʾ svartur შავი šavi[de] שחורה \ שְׁחֹרָה sh'khorá سیاه siyâh сьӧд sʹöd  
 𓋴[[𓐠]]𓄿𓉔𓅱𓏏 serpentine!  
 𓆓 𓈖 𓏏 dent / [zahn](https://en.wiktionary.org/wiki/tooth#Translations) Nager nga.chǐ[n] (tooth)  
-𓎼 𓎛 𓋴 𓃲 gazelle ⇔ gracil = غ ز ل‎ ḡ-z-l  
+𓎼 𓎛 𓋴 𓃲 gazelle ⇔ gracil = غ ز ل ḡ-z-l  
 𓋴 𓂋 𓏮 𓃱 giraffe ( 𓋴 as soft Γ gamma like in 'gym' 'giro italia' … )  
-[𓃭](𓃭) lion ⲗⲉⲱⲛ Löwen Löwe лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث‎ layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
-𓆙 sNake 𓈖 𓇋 𓎡 𓆙 नाग nāga נחש‎ nâħâš nake/nyóka/…@ BANTU!  
+[𓃭](𓃭) lion ⲗⲉⲱⲛ Löwen Löwe лъв ⲗⲁⲃⲟ 𒊊 lābu لَيْث layṯ aslan (late) 𓃭𓏤𓇋𓏏𓂢 Levant L'Panther  
+𓆙 sNake 𓈖 𓇋 𓎡 𓆙 नाग nāga נחש nâħâš nake/nyóka/…@ BANTU!  
 𓆙 Natter 𓈖 𓂝 𓅱 𓆙 Nun@Arab < 蟒 mǎng > могой  งู ŋuu nau*⇔mar@sumer  
-[𓈟](𓈟)[𓏏](𓏏)𓁐 لِيدِي‎ lēdī lady лейди lejdi λαίδη laídi?  
-𓋴 𓐟 𓄿 𓇋 𓂋 𓌗 𓀜 | need|ضرورت‎ zarurat@PERs צורך \ צֹרֶךְ‎ tsórekh ضَرُورَة‎ ḍarūra@AR darben bedürfen tarve@FIN  
+[𓈟](𓈟)[𓏏](𓏏)𓁐 لِيدِي lēdī lady лейди lejdi λαίδη laídi?  
+𓋴 𓐟 𓄿 𓇋 𓂋 𓌗 𓀜 | need|ضرورت zarurat@PERs צורך \ צֹרֶךְ tsórekh ضَرُورَة ḍarūra@AR darben bedürfen tarve@FIN  
 
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | Duft < daphte > taste +++  
-𓂧 𓊪 𓏏 𓄓 𓀁 | taste | dapht > dvad > طات‎ дад dad > tat ⇔ taste +++ @ Turk  
+𓂧 𓊪 𓏏 𓄓 𓀁 | taste | dapht > dvad > طات дад dad > tat ⇔ taste +++ @ Turk  
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δaphat ⇔ સ્વાદ svād स्वाद svād® ⇔ savôr ++  
 
 
-𓎼 𓂋 𓍅 𓀁 | falsehood, error, transgression, lie| Gerede греша́ grešá خَرَسَ ḵarasa ცრუ cruˣ > glitch غَلَط‎ ḡalaṭ гӏалат ġalat għelt ღალატი ɣalaṭi ղալաթ ग़लत ġalat galat@Turk 거짓 geojit  
+𓎼 𓂋 𓍅 𓀁 | falsehood, error, transgression, lie| Gerede греша́ grešá خَرَسَ ḵarasa ცრუ cruˣ > glitch غَلَط ḡalaṭ гӏалат ġalat għelt ღალატი ɣalaṭi ղալաթ ग़लत ġalat galat@Turk 거짓 geojit  
 
 [[𓌦]] 𓏏 𓐍 𓏴 𓀜 | weave | √[[Tuch]] textile √[[TECH]] ткать TUKU5 𒋳 TAG  
 
-𒋻 TAR track ط ر ق‎ ṭ-r-q דֶּרֶךְ‎ dérekh सड़क  *dorga доро́га doróha 道路 どうろ dōro 도로 doro [[road]] reversed  
+𒋻 TAR track ط ر ق ṭ-r-q דֶּרֶךְ dérekh सड़क  *dorga доро́га doróha 道路 どうろ dōro 도로 doro [[road]] reversed  
 𓂧 𓃀 𓏏 𓆱 | casket | depot ⲧⲁⲓⲃⲉ taibe demotic #tbyt #dbt #tbt  
-𓂧 𓃀 𓏏 𓆱 | casket | ܝܒܘܬܐ‎ tēḇūṯā Ge'ez ታቦት tabot תיבה‎ تَابُوه‎ թափուտ тобут ताबूत tābūt  
+𓂧 𓃀 𓏏 𓆱 | casket | ܝܒܘܬܐ tēḇūṯā Ge'ez ታቦት tabot תיבה تَابُوه թափուտ тобут ताबूत tābūt  
 
 Excessive continuum:  
-𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا‎ dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר‎ agúr  
-𓍑 𓏏 𓊌 𓅭 | crane | dzērve … 鶴 つる, tsuru … žeriav ⇔ ज़रूरत zarūrat צורך צֹרֶךְ‎ tsórekh (rock⇔need) सारस sāras  
+𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר agúr  
+𓍑 𓏏 𓊌 𓅭 | crane | dzērve … 鶴 つる, tsuru … žeriav ⇔ ज़रूरत zarūrat צורך צֹרֶךְ tsórekh (rock⇔need) सारस sāras  
 
 # Xeno  
 Wanderwords not directly familiar to the English ear:  
 
-𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر‎ sowdâgar სოვდაგარი sovdagari соодагер sövdəgər সওদাগর śôwdagôr ⇔ shop  
+𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر sowdâgar სოვდაგარი sovdagari соодагер sövdəgər সওদাগর śôwdagôr ⇔ shop  
 
-𓃹 𓈖 𓈙 𓍄 սահնակ sahnak (sledge מִזְחֶלֶת‎ [mi](ma)zhelet) шейни́чка šejníčka >  са́нкі sánki, са́ні sáni  
+𓃹 𓈖 𓈙 𓍄 սահնակ sahnak (sledge מִזְחֶלֶת [mi](ma)zhelet) шейни́чка šejníčka >  са́нкі sánki, са́ні sáni  
 𓃹 𓈖 𓈙 𓍄 чана çana санки sanki sáňky@Czech,Chechen сань Proto-Slavic *sanь. + Tatar / Turkmen  
 
-𓃀 𓎛 𓊃 𓄑 𓃔 | calf | becerro 𐰉𐰆𐰕𐰍𐰆‎ buzaɣu borjú > 𒀫 būru™  
-𓏏 𓍯 𓄿 𓀁 | claim | दावा dāvā® دَعْوَى‎ daʿwā < [[darben]] bedarfen > দাবী dabī դաւի dawi դավա dava @ Turk, ARAB etc  
+𓃀 𓎛 𓊃 𓄑 𓃔 | calf | becerro 𐰉𐰆𐰕𐰍𐰆 buzaɣu borjú > 𒀫 būru™  
+𓏏 𓍯 𓄿 𓀁 | claim | दावा dāvā® دَعْوَى daʿwā < [[darben]] bedarfen > দাবী dabī դաւի dawi դավա dava @ Turk, ARAB etc  
 
-𓄿 𓏏 𓆑 | be crowned| թագ tʿag tāg@Parthian 𐫟𐫀𐫡𐫤𐫀𐫃‎ xʾrtʾg /xārtāg/ “crown of thorns” PIE ˢteg- “to cover” (versteck)  
-𓄿 𓏏 𓆑 | be crowned| تاج‎ tac attire:  עֲטָרָה‎ 'atará עטרה‎ atore ⇔ [[Tuch]] تاج‎ a'táj  ताज tāj тид tid таж taž  ዘውድ zäwd  
+𓄿 𓏏 𓆑 | be crowned| թագ tʿag tāg@Parthian 𐫟𐫀𐫡𐫤𐫀𐫃 xʾrtʾg /xārtāg/ “crown of thorns” PIE ˢteg- “to cover” (versteck)  
+𓄿 𓏏 𓆑 | be crowned| تاج tac attire:  עֲטָרָה 'atará עטרה atore ⇔ [[Tuch]] تاج a'táj  ताज tāj тид tid таж taž  ዘውድ zäwd  
 𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | विचार चिन्ता  ˢvicāra cintā ++++  
-𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | विचार ˢvicāra Arabic فِكْر‎ fikr ƒĩk وچار pikir фикир fikir پىكىر‎ pikiran အကြံ ˢa.kram  
-𓈖 𓏏 𓋔 | Crown | עֲטָרָה‎ ⁿatará ⇔ attire √trag > tāg թագ tʿag taj тәж تاج تاج‎  таж taž  
+𓋴 𓐍 𓂋 𓏜 𓄡 𓏏 𓏤 | thought | विचार ˢvicāra Arabic فِكْر fikr ƒĩk وچار pikir фикир fikir پىكىر pikiran အကြံ ˢa.kram  
+𓈖 𓏏 𓋔 | Crown | עֲטָרָה ⁿatará ⇔ attire √trag > tāg թագ tʿag taj тәж تاج تاج  таж taž  
 𒈱𒋞 MURGU ⇔ मार्ग mārga (road) [[mall]] 马路 mǎlù  
 𒈱𒋞 MURGU MA.EGIR [[𒈱]] 𓌻 𓂋 𓂋 𓏏 𓉕 𓉐 [[ma]]road  
 𓊃𓈖𓆑𓅱𓂐 δanu ⇔ dyn.astie damn dam=blood@SEM ⇔ Adam [[man]]  
-𓊃𓈖𓆑𓅱𓂐 хун xun xuèn 血 цӏий čʼɪɪ̆ jini  хун xwên خون khun 𐭧𐭥𐭭‎ goni ⇔ [[gene]]sis цус 心 KIN ♡  
-𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر‎ kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
-𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ‎ kheresh کھڕ‎ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  
+𓊃𓈖𓆑𓅱𓂐 хун xun xuèn 血 цӏий čʼɪɪ̆ jini  хун xwên خون khun 𐭧𐭥𐭭 goni ⇔ [[gene]]sis цус 心 KIN ♡  
+𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
+𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ kheresh کھڕ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ kerr, guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd  
-𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة‎ কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  
+𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  
 
 
 
 Other wanderworts not attested in Egyptian: ?  
 𓌳𓍿𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  
 
-[[𒆠]]𒍇 •Türgang /takkannu, dakkannu, dukkannu/ dais/shop  דּוּכָּנָא‎ dukkānā “dais” ཚོང་ཁང tshong khang  
+[[𒆠]]𒍇 •Türgang /takkannu, dakkannu, dukkannu/ dais/shop  דּוּכָּנָא dukkānā “dais” ཚོང་ཁང tshong khang  
 𒆠𒍇 Tüchtigkeit **Tech** (business) туька tykə  
-𒆠𒍇 shop: دُكَّان‎ dukkān dükan دکان‎ dokân дюкя́н djukján  দোকান (dükan)  दुकान dukān туька tüka ду̀ћа̄н dùćān Tuktuk  
+𒆠𒍇 shop: دُكَّان dukkān dükan دکان dokân дюкя́н djukján  দোকান (dükan)  दुकान dukān туька tüka ду̀ћа̄н dùćān Tuktuk  
 𒆠𒍇 = 𓍿 𓅱 𓊍  ⇔ 𓏏 𓈖 𓅷 𓊎 𓏏 𓏤  
 
 
@@ -134,7 +146,7 @@ soap
 meter (maß)  
 green tea (not yet)  
 
-mine 𐎎𐎐 mn μνᾶ mina مَنْجَم‎ manjam  
+mine 𐎎𐎐 mn μνᾶ mina مَنْجَم manjam  
 
 An alternative denomination for these kinds of words is  
 internationalisms, although some prefer to reserve the latter term for  

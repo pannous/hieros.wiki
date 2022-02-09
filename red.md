@@ -9,7 +9,7 @@ Red [colors](colors)
 
 𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם‎ adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint དམརཔོ dmrpo > ແດງ dǣng “red”  
 𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis qırmızı قرمز‎ ghermez *kŕ̥miš “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל‎ karmīl “red”  
-𓍿𓅓𓋴𓏞 ⋍ crimson 𓍘 𓅓 𓋴 𓏞 kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴 “red”  
+𓍿𓅓𓋴𓏞 ⋍ crimson 𓍘 𓅓 𓋴 𓏞 kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴 “red”  ក្រហម krɑhɑɑm
 𓍿𓅓𓋴𓏞 ⋍ [[charm]]s 𓐍 𓅓 𓊮 ⲭⲣⲱⲙ fire! [[𓊮]] ⇔ घर्म gharma warmth ក្រហម grəhorm 
 𓍿𓅓𓋴𓏞 ⋍ χρῶμα khrôma “(chrome) color” ⇔ chromatics  
 𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[green](green) 𓎡𓄿⋍chroma/chlora  
@@ -29,6 +29,10 @@ Red [colors](colors)
 
 [[𓄛]] deer [[𒁰]] DARA3 [[𒁯]] DAR [[𒁱]] DARA4 Rotwild wild goat 
 
+𓂧 𓈙 𓂋 𓅟 ~ 𒋜 su₄ “red, brown”
+
+𒄭𒈨𒁕 (ḫe-me-da /ḫemeda/) pink, purple <> adam
+𒄭𒄭 ḪE.ḪE **blood**  
 
 The following signs where consistently painted red:  
 𓍃 Schlitten tan den = oxi ⋍ 赤 aka rot⇔not  

@@ -6,6 +6,10 @@
 [[𓆓]]𓂧 diδe 𓆗𓆗 **dice** decir dictate justice  𓂧𓇓𓅱𓀁 call (to) : √dicer tratschen [𓆄](𓆄)𓆄𓆗𓆗  
 [[𓆓]]𓂧 дийца    dɪɪ̆t͡sə  
 [[𓆓]]𓂧 [[Ha]][dith](https://en.wikipedia.org/wiki/Hadith)  
+
+[[𒁲]] DI present participle and infinitive stem of [[𒅗]] (du₁₁, dug₄ /dug/, “to talk, speak”)
+
+
 dhikr 'remembrance'  
 
 𒍣𒄫 zi-kir > de[cree](cry) > dice !  

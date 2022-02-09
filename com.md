@@ -37,6 +37,11 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓍲]] #sni syn ⇔ sys 𓍱 #šs 𓊃  
 
 
+𒄯   KÍN [[con]] [[comme]] :  same, like
+𒁶  GIM KIM √com kin!     
+𒃶 KÁM [[com]] GAN KAN ḫé 𒃶
+
+
 [[comme]]  
 [[KUM]] 𒈪𒅍𒆪𒌝 mi-íl-ku-um mit-ihr-com (with her)  𒉺𒊏𒀝𒅗𒄠 para.kom together  
 [[KUM]]  𒆪𒌝 salam alai**kum** khém ‎יכֶם < with [you](pronouns) !  

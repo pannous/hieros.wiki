@@ -1,4 +1,4 @@
-# Taurᵘˢ  
+# Taurᵘˢ  [[𒋫]]
 
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]] [[𒄞]] gudeal үгеҙ ügeð  𓃖 𓃕  
 

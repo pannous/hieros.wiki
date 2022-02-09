@@ -7,6 +7,8 @@
 [[𒀯]] MUL multiple 3 stars (𒀯mul-triple/𒀯mul-tuple)  
 [[𒁯]] •Star DAR/TAR: 𒌋[[𒁯]] Venus:[[Ishtar]] [[Gyne]]:GÙN/gunû  
 
+𒀭𒅗𒁲𒈾𒋫 Ištaran
+
 australis : south
 •vestra : west
 •vostra : east

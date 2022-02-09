@@ -1,5 +1,8 @@
 # good < grand / great < akkurat  
 
+𒄞 GUD 𒋭 good #LAL
+𒋫 TA  𒋭 [[top]] 
+
 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 accurate, accordingly  
 
 𓐍 𓈖 𓏛 𓄤 | good | grand ⇔ great 𓐍 𓅜 𓏏 𓏥  
@@ -22,7 +25,8 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 טבא‎ ṭābā  
 טוב טוֹב‎ tov   (to be good)  
 ܛܵܒ݂ܵܐ‎ ṭābā  
-[[𒄭]] ṭābum “pleasant”  
+𒋫[[𒄭]] ṭābum “pleasant”  
+[[𒋭]] top ţābu (good) 
 𐎉𐎁 ṭb, “good”  
 𐩷𐩺𐩨‎ ṭyb, “sweet-smelling”   (the unknown vocalization raises doubts)  
 طَيِّب‎ ṭayyib “good, pleasant”  

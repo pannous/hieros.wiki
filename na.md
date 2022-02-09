@@ -21,7 +21,7 @@
 𒉅   NAM NUTILLU  
 𒉆   NAM  
 𒉇   NAM2  
-𒎎   NA4  
+𒎎   NA4  <> NI 𒉌
 𒀭𒈾  NAGGA  
 
 NA  𒈾  

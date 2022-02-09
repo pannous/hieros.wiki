@@ -3,7 +3,8 @@
 [[𓊃]] Z Ś  
 [[𓐠]] (late letter S against ambivalence) vs  
 [[𓆄]] ß s sh  
-
+[[𒋙]] ŠU2
+[[𒋛]] SI 
 
 s' [[causative]]  
 
@@ -78,9 +79,10 @@ SISKUR	|	[[𒀬]] | ⋍sacrifice 𒀫 AMAR × ŠE [[𒊺]] <<
 
 SU | sign | meaning  
 --|------|---------  
+šu | [[𒋗]] | 手 shǒu hand 𐀮 se 𒅆 ši  2. su,she,sein [[𒋙]]  
 SUr	|	[[𒋢]] | DER: [[leather]]  
 SU3	|	[[𒋤]] | serpent  
-SU4	|	[[𒋜]] |[[𒋗]] su,she,sein [[𒋙]]  
+SU4	|	[[𒋜]] | 𓂧 𓈙 𓂋 𓅟 red [[𒋗]] 
 SU6	|	[[𒅾]] | 𒅗 SU  
 SUB	|	[[𒅢]]  | 𒅗 SU  
 SU7	|	[[𒇭]] | [[𒇬]] × ŠE [[𒊺]] SUR12  

@@ -1,6 +1,8 @@
 [[𓊵]] hotep هَادِئ‎ hādiʾ  
 𓎼 𓂋 𓀁 | silence | Grimm & خرس‎ ḵiris Gram & Groll / ϱro➙ Ruh! ⇔ DE/SEM++ / qarar @ SEM! ← /  
 [[𒁲]] [[salam]] ☮ < Garam 𓎼 𓂋 𓀁  
+[[𒁲]] SILIMᵇ (peace, health, healing) 𓋴 𓈖 𓃀 𓏜  (𓈖 𓃀 limb) safe
+[[𒁲]] SILIM PIE *solh₂- “whole”  salvus “safe”
 [[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜 ¬[[guerre]] secuream?  > salamt >  صَمْت‎ ṣamt sanft 沉默 chénmò  
 [[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜  σιγή sigḗ®.[am](ma) Schweigerim ⇔ Sieger?  
 𓋴 𓎼 𓂋 𓎛 𓏜  secret שקט‎ shéket سُكُوت‎ sukūt سکوت‎ sokut sükut@Turk ησυχία ἡσυχία [hē](h)sukhía 静けさ shizukesa 静寂 seijaku  
@@ -10,6 +12,11 @@
 [[𓆎]] 𓅓 𓏜  कामिल kāmil комил komil کامل‎ kâmel  ⇔ 𓏏 [[𓍃]] 𓅓 تَمَام‎ tamām  ⇔ langsam  
 [[𒁲]]𒈠𒃶𒈨𒂗 šilim-ma hé-me-en: (lit. "may you be healthy/prosperous") => Welcome, farewell  
 [[𓋹 𓍑 𓋴]] [[LPH]]  
+
+
+𓎼 𓂋 𓀁 | silence | ⲭⲁ ⲣⲱϥ 
+𓎼 𓂋 𓀁 | silence | chalāre խաղաղ xałał kluss χαλάω khaláō calm χαλάω [[silent]] 
+𓎼 𓂋 𓀁 | silence | خاموشی‎ khâmuši xâmuši ख़ामोशी xāmośī
 
 𓋴 𓎼 𓂋 𓀁 | (causative v. and n.) silence | þegir@Rune ⇔ schweiger  
 𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence ⇔ salam calm (causative)  

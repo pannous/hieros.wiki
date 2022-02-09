@@ -7,8 +7,12 @@
 טבא‎ ṭābā  
 טוב טוֹב‎ tov   (to be good)  
 ܛܵܒ݂ܵܐ‎ ṭābā  
-[[𒄭]] ṭābum “pleasant”  
+𒋫[[𒄭]] ṭābum “pleasant”  
+[[𒋭]] top ţābu (good) 
 𐎉𐎁 ṭb, “good”  
 𐩷𐩺𐩨‎ ṭyb, “sweet-smelling”   (the unknown vocalization raises doubts)  
 طَيِّب‎ ṭayyib “good, pleasant”  
 𓊵 𓏏 𓊪 | peace, contentment, good pleasure |  
+
+𒄞 GUD 𒋭 good #LAL sweet <> 𓇛, 𓎡 𓈖 𓈖 𓆱 
+𒋫 TA  𒋭 top [[𒄭]] ṭābum “pleasant”  

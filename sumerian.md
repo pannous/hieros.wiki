@@ -1,6 +1,7 @@
 [Dictionary](http://www.sumer.grazhdani.eu/index.php)  
 [CORPUS](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=all#)  
 
+Sumerian was at one time widely held to be an Indo-European language, but that view later came to be almost universally rejected.[17]
 
 The Semites designated the old language as the lisan sumeri, or language of [[Sumer]], and their own language as akkadū or [[Akkadian]]. Sumerian was first written in pictographs, then cursive scribbles and later in the Akkadian syllabus, with its direct ancestors: the Babylonian and Assyrian cuneiform script.  
 
@@ -9,6 +10,7 @@ The Semites designated the old language as the lisan sumeri, or language of [[Su
 Sumerian ([[𒅴]]𒂠 EME.G̃IR15 "native tongue")  
 Sumerian (𒅴𒄀 EME.GI "Mouth of Sumer" 𓂋𓏤)  
 Sumerian (𒅴𒆪 EME.[[KU]] "pheme of [[Kur]]"  𒆪...𒂠 also with 2/3 middle strokes )  
+Sumerian (𒅴𒊩 [Emesal](https://en.wikipedia.org/wiki/Sumerian_language#Dialects) )
 
 Whatever 𒂠 G̃IR15, 𒆪 KU® (guerre) … might have meant, pheme.[géro](hiero) became to mean "old tongue".  
 

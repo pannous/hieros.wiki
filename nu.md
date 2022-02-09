@@ -1,5 +1,9 @@
 # nu  
 
+[[𒉡]] NU
+[[𒉢]]   NU11 nur 1/noir = light
+[[𒉣]]   NUN
+[[𒊩]]
 [[mun]] feMinine woman  
 [[nun]] femiNine  
 [Nutte](nu) 𒀴 níta, nitaḫ 奴隸 noudai (sex)[[slave]]  

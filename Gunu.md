@@ -55,6 +55,13 @@ Hypothisis: Ablaut?
 Hypothisis: causative 𒋗 šu ?  
 𒅆 IGI Auge eye  
 𒅊 IGI{GUNU} be bright, shine, see  
+𒅊 SIG₇ = IGI-[[gunû]] : green (eye) [[𒅆]][[𒆦]]  
+𒁺 RE₆ > 𒁼 root => se'root  𒁼 šuršu (source) !
+
+Hypothisis: gunu ~ con 𓎛 𓈖 𓂝 
+
+Hypothisis: something 𒋗 يَد yad > إيد ʾīd <> with & et [[𒌋]] add 𓂞 da-
+𒄉 AD₂GÍR a dagger < 𒄈 GÍR [[GER]] 个 gèr  
 
 Hypothisis: Softening ?  
 𒊭 ša < tha < 𒋗 šu + TA 𒋫  
