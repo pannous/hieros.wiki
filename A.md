@@ -8,7 +8,7 @@
 
 phone|sign|meaning  
 --|------|--------  
-A|𒀀  | eau  
+A| 𒀀  | eau  
 A'|𒄴 | 𓉔 hall •POR  
 A2|𒀉 | arm  
 A12|𒌓 | Hel  

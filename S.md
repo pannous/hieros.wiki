@@ -19,6 +19,7 @@ SA11	|	[[𒋜]] | sa:she,her
 SA12	|	[[𒊕]] | 首 shǒu shoulder/Schopf  
 SAG	|	[[𒊕]] | sag > talk 𒅗 DUG  
 SAĜ	|	[[𒊕]]  
+SAG4 |   [[𒊮]] | 
 SAGŠU	|	[[𒌋𒊕]]  
 SAĜŠU	|	[[𒌋𒊕]]  
 SAG3	|	[[𒉺]] | [[π]] sic  

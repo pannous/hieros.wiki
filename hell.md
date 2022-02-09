@@ -2,4 +2,5 @@
 
 GOING to hell, a noun so important that it formed a superroot verb?  
 
-Hel 🌣 hell (burning 'hole' in the atmosphere)  
+ḪI | [[𒄭]] | Hel 🌣 hell (burning 'hole' in the atmosphere)  
+
