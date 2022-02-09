@@ -22,7 +22,7 @@ L [[𒁇]] [[𒇲]] [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]
 E | sign | meaning  
 --|------|--------  
 LA	|	[[𒆷]] |  
-LA2 |   [[𒇲]] | low
+LA2 |   [[𒇲]] | low  
 LAG	|	[[𒋃]] |  
 LAGAB	|	[[𒆸]] | the gap  口  
 LAGAR	|	[[𒇬]] |  
@@ -32,7 +32,7 @@ LAḪ4	|	[[𒁻]] |
 LAḪŠU	|	[[𒇱]] |  
 LAḪTAN	|	[[𒉴]] |  
 LAḪTAN2	|	[[𒉶]] |  
-LAL₂ 	|	[[𒇳]] | lil little
+LAL₂ 	|	[[𒇳]] | lil little  
 LAL3	|	[[𒋭]] |  
 LAM	|	[[𒇴]] |  
 LUM |   [[𒈝]] |  

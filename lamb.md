@@ -7,4 +7,4 @@
 bock > αἴξ ?  
 𓃵 ibex bok Bock באָק بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi  
 
-𒇇 lahar Akk. lahru •Lämmer "ewe; sheep" 
+𒇇 lahar Akk. lahru •Lämmer "ewe; sheep"  

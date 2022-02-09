@@ -1,37 +1,37 @@
 Red [colors](colors)  
 
 ⲙⲟⲣϣ mars ♂ [[marsh]] ⇔ tomate thomas 𓏏 𓄟 𓋴 𓏞 𓏜, 𓍘 𓅓 𓋴 𓏞, 𓍿 𓅓 𓋴 𓏞 𓂧 𓇋 𓏇 𓋳  
-ⲙⲟⲣϣ ma.rose rouge 
+ⲙⲟⲣϣ ma.rose rouge  
 
-ⲧⲱⲣϣ tōrš     𓏏 𓄟 𓋴 𓏞 𓏜    red ⇔ taurus?  𓏏𓄟 d.m/r? •derma de.merah ! 
+ⲧⲱⲣϣ tōrš     𓏏 𓄟 𓋴 𓏞 𓏜    red ⇔ taurus?  𓏏𓄟 d.m/r? •derma de.merah !  
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok) #dšr  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red QED  
 
 𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint དམརཔོ dmrpo > ແດງ dǣng “red”  
 𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis qırmızı قرمز ghermez *kŕ̥miš “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל karmīl “red”  
-𓍿𓅓𓋴𓏞 ⋍ crimson 𓍘 𓅓 𓋴 𓏞 kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴 “red”  ក្រហម krɑhɑɑm
-𓍿𓅓𓋴𓏞 ⋍ [[charm]]s 𓐍 𓅓 𓊮 ⲭⲣⲱⲙ fire! [[𓊮]] ⇔ घर्म gharma warmth ក្រហម grəhorm 
+𓍿𓅓𓋴𓏞 ⋍ crimson 𓍘 𓅓 𓋴 𓏞 kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴 “red”  ក្រហម krɑhɑɑm  
+𓍿𓅓𓋴𓏞 ⋍ [[charm]]s 𓐍 𓅓 𓊮 ⲭⲣⲱⲙ fire! [[𓊮]] ⇔ घर्म gharma warmth ក្រហម grəhorm  
 𓍿𓅓𓋴𓏞 ⋍ χρῶμα khrôma “(chrome) color” ⇔ chromatics  
 𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[green](green) 𓎡𓄿⋍chroma/chlora  
 
-𓂧 𓈙 𓂋 𓏏 𓈉 | the Red Land, desert| [[dash]]-[[red]] ~ desert <> [[𓅟]] 𓏏 𓈉 
+𓂧 𓈙 𓂋 𓏏 𓈉 | the Red Land, desert| [[dash]]-[[red]] ⋍ desert ⇔ [[𓅟]] 𓏏 𓈉  
 
-𒁱 DARA4 | red | dearg Celtic *dergos (“red, crimson”) PIE *dʰerg- “darken” đỏ
-𒁱 DARA4 | red | δary червен červen qırmızı [crimson](red) 
-𒁱 DARA4 | red | ερυθρό erythró
-𒁱 DARA4 | red | red [[reverse]] රතු ratu
-𒁱 DARA4 | red | •derma དམར་པོ dmar po “red”
-𒁱 DARA4 | red | •DAŠRA 𓂧 𓈙 𓂋 𓅟
-𒁱 DARA4 | blood | darah@Malay ꨕꨣꩍ  Austronesian *daʀaq *zuʀuq dugo
-𒁱 DARA4 | blood | •derma > דְּמָא dəmā 𒄷𒄭 dāmu ደም däm ⵉⴷⴰⵎⵎⵏ m idammn 𐤃𐤌 [[adam]] <> αἷμα [[𓄛]] deer
-𒁱 DARA4 | blood | dhar > ἔαρ éar
-𒁱 DARA4 | blood | δary <> ⰽⱃⱏⰺ kry 
+𒁱 DARA4 | red | dearg Celtic *dergos (“red, crimson”) PIE *dʰerg- “darken” đỏ  
+𒁱 DARA4 | red | δary червен červen qırmızı [crimson](red)  
+𒁱 DARA4 | red | ερυθρό erythró  
+𒁱 DARA4 | red | red [[reverse]] රතු ratu  
+𒁱 DARA4 | red | •derma དམར་པོ dmar po “red”  
+𒁱 DARA4 | red | •DAŠRA 𓂧 𓈙 𓂋 𓅟  
+𒁱 DARA4 | blood | darah@Malay ꨕꨣꩍ  Austronesian *daʀaq *zuʀuq dugo  
+𒁱 DARA4 | blood | •derma > דְּמָא dəmā 𒄷𒄭 dāmu ደም däm ⵉⴷⴰⵎⵎⵏ m idammn 𐤃𐤌 [[adam]] ⇔ αἷμα [[𓄛]] deer  
+𒁱 DARA4 | blood | dhar > ἔαρ éar  
+𒁱 DARA4 | blood | δary ⇔ ⰽⱃⱏⰺ kry  
 
-[[𓄛]] deer [[𒁰]] DARA3 [[𒁯]] DAR [[𒁱]] DARA4 Rotwild wild goat 
+[[𓄛]] deer [[𒁰]] DARA3 [[𒁯]] DAR [[𒁱]] DARA4 Rotwild wild goat  
 
-𓂧 𓈙 𓂋 𓅟 ~ 𒋜 su₄ “red, brown”
+𓂧 𓈙 𓂋 𓅟 ⋍ 𒋜 su₄ “red, brown”  
 
-𒄭𒈨𒁕 (ḫe-me-da /ḫemeda/) pink, purple <> adam
+𒄭𒈨𒁕 (ḫe-me-da /ḫemeda/) pink, purple ⇔ adam  
 𒄭𒄭 ḪE.ḪE **blood**  
 
 The following signs where consistently painted red:  

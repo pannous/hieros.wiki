@@ -1,4 +1,4 @@
-𒍼 ⁿgi/tur nieder
+𒍼 ⁿgi/tur nieder  
 
 𓈖 𓆓 𓋴 𓅪 niedjes nichtig [𓂜](𓂜) niedlich niedrig nidari #NDM nizar@P nikkā nicu 𓈖𓐍𓅪 (small) mikra! নিগনি (nigoni): [[mouse]]  
 𓈖𓐍𓅪 mnikra minicule  մուկ muk مشک mušk мы́шка mýška mouse 𓆓𓋴 小鼠 xiǎoshǔ  
@@ -8,7 +8,7 @@
 
 
 other words for small:  
-𒍼 gi/tur giutur [[cute]]
+𒍼 gi/tur giutur [[cute]]  
 [𓎡](𓎡)𓏏𓏏[𓅪](𓅪) cute, छोटा choṭā, short, کوچک kuchak, culittle  
 [𓎡](𓎡)𓏏𓏏[𓅪](𓅪) kurz, குறு kuru[de] [𓎡](𓎡)𓏏𓏏[𓅪](𓅪), 𒆸 gud8 ⇔ [cut](cut)  
 [𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  

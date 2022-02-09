@@ -1,1 +1,1 @@
-[𓈐](𓈐) path путь putʹ путь putĭ пѫть pǫtĭ ⱂⱘⱅⱐ pǫtĭ pod 𓃀 𓂾
+[𓈐](𓈐) path путь putʹ путь putĭ пѫть pǫtĭ ⱂⱘⱅⱐ pǫtĭ pod 𓃀 𓂾  

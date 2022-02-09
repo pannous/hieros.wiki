@@ -1,4 +1,4 @@
-𒈿 NA2, NU2 √nieder lie (down) 𒀩 ALAN 
+𒈿 NA2, NU2 √nieder lie (down) 𒀩 ALAN  
 
 𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ  
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  

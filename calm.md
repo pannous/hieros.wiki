@@ -2,6 +2,6 @@
 𒁲 (šul-mu) سَلَام salām silence  
 𓐍𓂋[[𓊤]] cry vs [[𓎼]]𓂋𓀁 calm  
 
-𓎼 𓂋 𓀁 | silence | ⲭⲁ ⲣⲱϥ 
-𓎼 𓂋 𓀁 | silence | chalāre խաղաղ xałał kluss χαλάω khaláō calm χαλάω [[silent]] 
-𓎼 𓂋 𓀁 | silence | خاموشی khâmuši xâmuši ख़ामोशी xāmośī
+𓎼 𓂋 𓀁 | silence | ⲭⲁ ⲣⲱϥ  
+𓎼 𓂋 𓀁 | silence | chalāre խաղաղ xałał kluss χαλάω khaláō calm χαλάω [[silent]]  
+𓎼 𓂋 𓀁 | silence | خاموشی khâmuši xâmuši ख़ामोशी xāmośī  

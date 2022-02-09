@@ -1,2 +1,2 @@
 [𓍔](𓍔)  
-[[𒍥]] ZID seed, flour
+[[𒍥]] ZID seed, flour  

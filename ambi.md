@@ -24,7 +24,7 @@ G17    	𓅓 AMBI pecôk = mingok  𓅓𓅓lost? घूघू ghūghū-AMBY ку
 Theory:  
 Around Göbekli, three cultures and said :  
 * mpa=father mbat=mother (t as feminine) Semitic => ma=father pa=mother @Caucasian  m𓌸pa> 𐤀𐤁 (ʾb) um.pa!  
-* mbat=father mbata=mother (a as feminine) Semitic => Arab (see below) Shem=>Ham  እባት m ʾəbat => 𒀜 abu   
+* mbat=father mbata=mother (a as feminine) Semitic => Arab (see below) Shem=>Ham  እባት m ʾəbat => 𒀜 abu  
 * pata=father mata=mother (mb split) Japhet ([PIE](PIE))  
 
 Father with M : Hausa:mahaifi motua/tamai@Malay…  

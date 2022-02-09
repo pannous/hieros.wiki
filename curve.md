@@ -10,9 +10,9 @@
 𓈎 𓄿 𓃀 𓅱 𓄲 𓏥 | coils (of snake) |  
 𓈎 𓄿 𓃀 𓏏 𓄹 | breast | Kurven “curves”  
 
-𓆞 𓃀 𓍢 | curl
-𓆞 𓄿 𓃀 | crooked | 
-𓆞 𓏏 𓄿 𓀐 | corpse |
-𓆞 𓄿 𓃀 𓌳 𓂢 |crooked | PIE *gʰeub ġēap gaubti gaboj cramp < krump *krumbᵃᶻ *strambᵃᶻ gebogen
+𓆞 𓃀 𓍢 | curl  
+𓆞 𓄿 𓃀 | crooked |  
+𓆞 𓏏 𓄿 𓀐 | corpse |  
+𓆞 𓄿 𓃀 𓌳 𓂢 |crooked | PIE *gʰeub ġēap gaubti gaboj cramp < krump *krumbᵃᶻ *strambᵃᶻ gebogen  
 
 

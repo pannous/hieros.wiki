@@ -41,7 +41,7 @@ dys ↔ : sys →←  [[𓊃]]𓈙 disk / Schüssel
 The similarity of [[opposites]] being/not being may have arisen through constructs such as  
 عندي شيء I have things => I aint time  
 
-𒋝 SIG •ضَيِّق ḍayyiq •dank thin,eng narrow ≠ thick => 𓎛 𓆰 𓈖 𓋴 𓅪 ᵋeng 
+𒋝 SIG •ضَيِّق ḍayyiq •dank thin,eng narrow ≠ thick => 𓎛 𓆰 𓈖 𓋴 𓅪 ᵋeng  
 
 
 # auto-antonyms  

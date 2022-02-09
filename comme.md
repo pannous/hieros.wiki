@@ -4,12 +4,12 @@ GIN GIM 𒁶 KIM 𒆠𒈠 1. kin 2. kum- [[com]] comme ÄQUATIV
 
 𒁶𒋾𒅀 kim-ti-ia my kin, family  
 
-𒈗𒁶 lugal-gin – König-ÄQUATIV – „wie ein König“
-király-ként – König-ÄQUATIV – „wie ein König“ (Uralic)
+𒈗𒁶 lugal-gin – König-ÄQUATIV – „wie ein König“  
+király-ként – König-ÄQUATIV – „wie ein König“ (Uralic)  
 
-GIN 𒁶 > [[que]] TURK: -ca -ça -çe -ca
+GIN 𒁶 > [[que]] TURK: -ca -ça -çe -ca  
 
-kum- (Austroasiatic: Viet/Khmer …)
+kum- (Austroasiatic: Viet/Khmer …)  
 
 𓏠 𓈖 𓏏 𓏛||the like|  
 𓏜 to/do like/as?  verb/noun suffix  

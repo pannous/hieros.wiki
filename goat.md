@@ -4,7 +4,7 @@
 𓃶 bock boc/boz > oc/oz ⇔ bos ox 𓃒  
 𓃙 goats gat/gaz 𓃴 gazelle kaz/kat kid cattle 𓃒 𓃙 ⋍ 𓃔 cow ⇔ gavr 𓃙 caprico  
 
-[[𒄞]] GUD goat / [[cattle]]
+[[𒄞]] GUD goat / [[cattle]]  
 
 # ibex 𓃵 > 𓃲 > 𓃶  
 𓇋 𓃀 𓏡 𓅱 𓃲 | Barbary sheep | ewe ovis  

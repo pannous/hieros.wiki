@@ -1,18 +1,18 @@
-# Gurgel 𓐍 𓐍 𓄈
+# Gurgel 𓐍 𓐍 𓄈  
 
 𓄈 gù/KA 𒄘 Gurgel кърга  𓐍 𓐍 𓄈 (throat/neck)  
-𓄈 gù/KA 𒄘 Kehle 
-𓄈 gù/KA 𒄘 ყელი qˀɛli গলা gôla gol golo goiter   
-𓄈 gù/KA 𒄘 kerki/gurka <> 🥒
-𓄈 gù/KA 𒄘 गर्दन gardan  گردن 
-𓄈 gù/KA 𒄘 kou 口 cổ  คอ  khɔɔ gogae 
-𓄈 gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? <> ծոծրակ  čɔčɾɑk (nape of neck)
+𓄈 gù/KA 𒄘 Kehle  
+𓄈 gù/KA 𒄘 ყელი qˀɛli গলা gôla gol golo goiter  
+𓄈 gù/KA 𒄘 kerki/gurka ⇔ 🥒  
+𓄈 gù/KA 𒄘 गर्दन gardan  گردن  
+𓄈 gù/KA 𒄘 kou 口 cổ  คอ  khɔɔ gogae  
+𓄈 gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծրակ  čɔčɾɑk (nape of neck)  
 
 
-𓎼 𓍯 𓄿 𓇋 𓇋 𓏳 𓏯 𓁶      strangle-hold   Gewürge 
+𓎼 𓍯 𓄿 𓇋 𓇋 𓏳 𓏯 𓁶      strangle-hold   Gewürge  
 
-𓄈, 2. 𓐍 𓐍 𓄈, 3. 𓄊 𓏏 𓏤 𓄻  4. 𓋭 𓅿  5. 𓃀 𓂝 𓈖 𓏏 𓄻  𓅿    neck    ⲙⲁⲭ? #makh neck nexus na.xux  𓐍 𓐍 𓄈 2. ϧⲁϧ Gurgel 3. makh 𓄈 > 𓄊 ⲙⲟⲩⲧ ⲙⲟϯ mot? 4. ? 5. neckbi ⲛⲁϩⲃⲓ ↔ ⲛⲟϩⲉⲃ 𓃀 𓂝 𓈖 𓏏 𓄻 <> 𓂝 𓐍 𓅓 𓄈, throat     kəsād   ክሳድ     𓐍 𓐍 𓄈, 3. 𓄊 𓏏 𓏤 𓄻  4. 𓋭 𓅿   ϧⲁϧ, ⲙⲟⲩϯ   p-makh  𓄈   𓄈 makh <> 
+𓄈, 2. 𓐍 𓐍 𓄈, 3. 𓄊 𓏏 𓏤 𓄻  4. 𓋭 𓅿  5. 𓃀 𓂝 𓈖 𓏏 𓄻  𓅿    neck    ⲙⲁⲭ? #makh neck nexus na.xux  𓐍 𓐍 𓄈 2. ϧⲁϧ Gurgel 3. makh 𓄈 > 𓄊 ⲙⲟⲩⲧ ⲙⲟϯ mot? 4. ? 5. neckbi ⲛⲁϩⲃⲓ ↔ ⲛⲟϩⲉⲃ 𓃀 𓂝 𓈖 𓏏 𓄻 ⇔ 𓂝 𓐍 𓅓 𓄈, throat     kəsād   ክሳድ     𓐍 𓐍 𓄈, 3. 𓄊 𓏏 𓏤 𓄻  4. 𓋭 𓅿   ϧⲁϧ, ⲙⲟⲩϯ   p-makh  𓄈   𓄈 makh ⇔  
 
-<> ɣɛri kyrie?  երգել   jɛɾɡɛl  gurgel jodel / sing
+⇔ ɣɛri kyrie?  երգել   jɛɾɡɛl  gurgel jodel / sing  
 
-<?> ზურგი zurgi   𓐠 𓂋 𓏘   sꜣrꜣq “back” <> neck
+<?> ზურგი zurgi   𓐠 𓂋 𓏘   sꜣrꜣq “back” ⇔ neck  

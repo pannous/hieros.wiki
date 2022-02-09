@@ -63,14 +63,14 @@ well attested color words:
 𓆄 shu yellow+green schur/jaun ^^  
 𓇌 𓇋 [green 𓆅] vs 𓏭 baby blue flieder fiedern  
 
-# 𒍨 ZIB₂ The seven colors:
-[[𒌓]] (babbar) bright white
-[[𒈪]] (giggi) gray black
-[[𒋜]] (su₄ /su/) shining red / hand brown
-[[𒅊]] (sig₇ /sig/) shining yellow/green
-[[𒁱]] (dara₄ /dara/) red deer
-[[𒍝]][[𒆳]] (za-gin₃ /zagin/) 𒍝𒆳 za-kur azur
-[[𒄭]]𒈨𒁕 (ḫe-me-da /ḫemeda/) blood purple / pink   
+# 𒍨 ZIB₂ The seven colors:  
+[[𒌓]] (babbar) bright white  
+[[𒈪]] (giggi) gray black  
+[[𒋜]] (su₄ /su/) shining red / hand brown  
+[[𒅊]] (sig₇ /sig/) shining yellow/green  
+[[𒁱]] (dara₄ /dara/) red deer  
+[[𒍝]][[𒆳]] (za-gin₃ /zagin/) 𒍝𒆳 za-kur azur  
+[[𒄭]]𒈨𒁕 (ḫe-me-da /ḫemeda/) blood purple / pink  
 
 𓊪  pool 青 (ao) blau/green!  
 𓈙 azure wasser blue pool 𓈜 𓈛 vs 𓈙 schwatt  

@@ -1,3 +1,3 @@
-# lagab
+# lagab  
 
-[[𒆸]] la'gab / Loch
+[[𒆸]] la'gab / Loch  

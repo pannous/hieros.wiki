@@ -1,6 +1,6 @@
-[[𓆎]] #khm ខ្មៅ khmaw chemie
+[[𓆎]] #khm ខ្មៅ khmaw chemie  
 [[𓐍]] kara kala (char color)  
-[[𓐍]] kaka 𓎡𓎡 လ္စံက် kəcɔk
+[[𓐍]] kaka 𓎡𓎡 လ္စံက် kəcɔk  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubian | Negro  
 𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
 𓈖 𓅘 𓎛 𓆓 𓏏 𓄑 | tooth, tusk | Nager(dent)  

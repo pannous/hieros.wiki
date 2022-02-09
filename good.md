@@ -1,8 +1,8 @@
 # good < grand / great < akkurat  
 
-𒆯 KU7 / KUD good
-𒄞 GUD 𒋭 good #LAL
-𒋫 TA  𒋭 [[top]] 
+𒆯 KU7 / KUD good  
+𒄞 GUD 𒋭 good #LAL  
+𒋫 TA  𒋭 [[top]]  
 
 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 accurate, accordingly  
 
@@ -27,7 +27,7 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 טוב טוֹב tov   (to be good)  
 ܛܵܒ݂ܵܐ ṭābā  
 𒋫[[𒄭]] ṭābum “pleasant”  
-[[𒋭]] top ţābu (good) 
+[[𒋭]] top ţābu (good)  
 𐎉𐎁 ṭb, “good”  
 𐩷𐩺𐩨 ṭyb, “sweet-smelling”   (the unknown vocalization raises doubts)  
 طَيِّب ṭayyib “good, pleasant”  

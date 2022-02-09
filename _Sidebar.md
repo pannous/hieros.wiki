@@ -1,7 +1,7 @@
 [Home](Home)  
 [[preserved]] words  
 [PIE](PIE)  
-[[Inventions]]
+[[Inventions]]  
 [Kur](kur)  
 [Signs](Gardiner-signs)  
 [Keyboard](http://hieros.pannous.com/)  

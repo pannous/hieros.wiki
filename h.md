@@ -9,7 +9,7 @@ see [[x]], [[ch]], [[sh]], [[s]], [[g]], [[d]] and [[p]]>[[ph]]>[[h]]
 Ḫ | sign | meaning  
 --|------|--------  
 ḪA	|	[[𒄩]] | coy  
-ḪI | [[𒄭]] |
+ḪI | [[𒄭]] |  
 ḪABRUD	|	[[𒆢]] | [Karbeit](kar) KI x BAD  
 ḪAD2	|	[[𒌓]] | Hel/Day  
 ḪAL	|	[[𒄬]] | halb  

@@ -755,7 +755,7 @@ AXA ACHA AGA AKKA Orga Aѥa
 		Aachen  
 		Aggamemnon  
 		Archimedes  
-		<< A.KAR OR.KA  >>   Orient ⋍ Argent ⋍ Axa ??? Aegaes ἅγιος   
+		<< A.KAR OR.KA  >>   Orient ⋍ Argent ⋍ Axa ??? Aegaes ἅγιος  
 		Hágios “sacred, holy” Hagia Sofia  Hágipthas=egypt  
 		Hierarchie  
 		Haching		=> ACH: WASSER  Haching Valley can be traced back as far as 1100 B.C.  near MON.Ach = Munich Minga  

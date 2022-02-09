@@ -2,7 +2,7 @@ As the Sumerian and Egyptian early dynasties share common origins, the writing s
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Tableta_con_trillo.png)  
 Kish tablet 3500 BC  
 
-The development of scripts is closely linked with the "secondary products" revolution: wool, clothing, metals, honey, bread, oil, beer, textiles, garments, rope, mats, carpets, furniture, jewelry, tools, perfume—all of these things and many more needed to be accounted for. The number of types of tokens in use ballooned to 250 by 3300 BCE.
+The development of scripts is closely linked with the "secondary products" revolution: wool, clothing, metals, honey, bread, oil, beer, textiles, garments, rope, mats, carpets, furniture, jewelry, tools, perfume—all of these things and many more needed to be accounted for. The number of types of tokens in use ballooned to 250 by 3300 BCE.  
 
 Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc) are derived from the Egyptian syllable-extended alphabet and/or the pure [[Ugaritic]] alphabet of 1400BC. The brilliance of the Egyptian alphabet is that they uses common Sumerian signs and applied them in a free standing, non [[determinant]] way.  
 
@@ -26,7 +26,7 @@ F|[𓇋](𓇋)|Fieder[𓆑](𓆑)|𓇏fen 𓇌Viper phython=PhSn=:ϝn φϑظ
 G|[𓎼](𓎼)|Ɠiebel[𓏘](𓏘)|Kübel piK γ,κ,Γ,g,χ [𓌨](𓌨)[𓊖](𓊖)𒆸Gur  𒂷ĝa Korb  
 H|[𓉔](𓉔)|HOuse| Hair[𓎛](𓎛)𓍢𓏲 Hundreh[𓅱](𓅱)𓏲=100 hE𒂍  
 I|[𓇋](𓇋)|fIeder|[𓏤](𓏤) (V)ι,e,a,ey,𓇌,ee=i,y  
-J|[𓆳](𓆳)|𓇋𓇋|Jahr[𓇺](𓇺)year [𓆓](𓆓)dj Ja?𓆶𓆴 [Jana](Inanna)
+J|[𓆳](𓆳)|𓇋𓇋|Jahr[𓇺](𓇺)year [𓆓](𓆓)dj Ja?𓆶𓆴 [Jana](Inanna)  
 K|[𓎡](𓎡)|Kelle| [𓆼](𓆼) kilo k-l-l=[𓎟](𓎟) 𓎡𓎡𓇰  
 Kr|[𓐍](𓐍)|Kreis|gray[𓊖](𓊖)kur/gyr[𓌨](𓌨)*kar[𓂓](𓂓)  
 L|[𓏯](𓏯)|Leo[𓃭](𓃭)| 𓈖𓇋𓇋yλ niL 𓂅[𓍢](𓍢) 𓂢Elle  [𓌳](𓌳)ל¬laMed [𓂋](𓂋) 𓋴𓆓[𓄓](𓄓) [𓄿](𓄿)lark  
@@ -47,7 +47,7 @@ Y|[𓏭](𓏭)|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 
 Z|[𓊃](𓊃)|Zone| zusam syn [𓍿](𓍿),ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑  
 Sh|[𓈉](𓈉)|Schanze|山ШшЩщ [𓆷](𓆷)swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[𓈋](𓈋)[𓈙](𓈙)  
 
-The coherence of signs, meaning and 'cognate' sounds is striking, but if nothing else these are excelent mnemonics.
+The coherence of signs, meaning and 'cognate' sounds is striking, but if nothing else these are excelent mnemonics.  
 
 Each and every letter of this alphabet had an enormous influence on neighbouring countries and cultures.  
 In fact around the time of the Bronze Age collapse ⋍1200BC the convergence with [Akkadian](Akkadian) and [Ugaritic](Ugaritic) cuneiform becomes noticeable, especially [Ugaritic](Ugaritic) looks almost like the Phoenician alphabet put into stone.  

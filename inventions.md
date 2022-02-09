@@ -63,7 +63,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? medicine => 5000BC amputation France  
 * ? food preservation and conservation Drying, smoking, fermenting, salting, pickling, etc. , adding honey (for sugar)  
 * ? fire => hearth => oven brewery kiln furnace  
-* ? drained tent cities via shoveled ditch trenches => brick and pipe drainage
+* ? drained tent cities via shoveled ditch trenches => brick and pipe drainage  
 *  
 * 14 ka Shubayqa Jordan **baked bread**  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  

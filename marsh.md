@@ -22,4 +22,4 @@ marsh ⇔ march :
 𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | Scots s'courtry  
 𓅓 𓂝 𓐍𓈖𓈘 | low meadows | [[marsh]] < ma.[[ground]]  
 
-𓆞 𓄿 𓏏 𓈇 | marsh |  ?
+𓆞 𓄿 𓏏 𓈇 | marsh |  ?  

@@ -8,8 +8,8 @@
 𒍏 urud : **Erz** 𓋹 (copperz)  
 𒍐 urud : red-copper-**[[rod]]** [[𓈘]] [[𓈐]]  
 
-𒆬𒌓𒌓 KÙ.BABBAR √[[bright]] 𒆬𒌓 kaspum (silver) [[𒆬]] [[𒅗]]
-𒌓𒅗𒁇 ZABAR = bronze (𓃀 𓈞 𓄑 reverse)
+𒆬𒌓𒌓 KÙ.BABBAR √[[bright]] 𒆬𒌓 kaspum (silver) [[𒆬]] [[𒅗]]  
+𒌓𒅗𒁇 ZABAR = bronze (𓃀 𓈞 𓄑 reverse)  
 [[𒎁]][[𒁇]]/𒆉[[𒁇]] zabar≠silber 𒁇[[bar]]…za bronze bar (alwayse [[reverse]])  
 [[𒌓]]/[[𒄞]][[𒅗]][[𒁇]] ⇔ [[𒍏]][[𒍐]] [[𓅙]][[𓃀]][[𓏏]][[𓊌]]  
 

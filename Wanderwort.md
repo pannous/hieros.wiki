@@ -13,16 +13,16 @@ In fact most known ancient Wanderwords have a representative in the Egyptian lan
 
 some prominent examples are:  
 
-# nurma “pomegranate” wanderword
-𒉡𒌫𒈠 NU-UR2-MA /nurmû/ nurma "pomegranate" Sumerian
-𒉡𒊑𒅎𒁺 (nu-ri-im-du /nurimdu, nurimtu/, “pomegranate”) Akkadian 
-𒉡𒊏𒀭𒋾 (nu-ra-an-ti /nuranti/, “pomegranate” Hurrian => Armenian նուռն (nuṙn) նուռ (hy) (nuṙ) 
-𒉡𒊏𒋾 (/nurati-/) “pomegranate”  Hittite  Persian نار nâr انار anâr анар ھەنار henar अनार anār 榴 *m·ru OC
-𒉡𒌫𒈠  nurma <> Akkadian 𒄑𒈢𒆳𒊏 /armannu/  ሩማን (ruman), ሮማን (roman) رُمَّان m (rummān) רימון \ רִמּוֹן (rimmṓn), Punic *𐤓𐤌𐤍 (*rmn /rimmūn/) and Aramaic רִימֹּונָא / רִמֹּונָא (rimmōnā) / רוּמָּנָא / ܪܘܡܢܐ (rummānā)
-𒉡 𒌫𒈠  nurma <> Akkadian 𒇻𒆸𒌅 (/lurmû, lurimtu, lurinnu/, “pomegranate”)  Ugaritic 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate”)
-𓈖 𓉔 𓏮 𓌴 𓁹 𓄿 𓄿 𓈒 𓏥 | pomegranate  | ~ nHmair > 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate”) ⲗⲉϩⲙⲉⲛ (lehmen) <> lemon, ᴺorange
-𓇋 𓈖 𓉔 𓏠 𓆭 | pomegranate (tree and fruit) | #jnhmn > ϩⲉⲣⲙⲁⲛ (herman, Sahidic) ⲉⲣⲙⲁⲛ (erman, Bohairic) Demotic hrnt 
-𓇋 𓆛 𓈖 𓉔 𓅓 𓂝 𓈖 𓏮 𓆭 | pomegranate (tree and fruit) | (jnhmn /alhammān/) 
+# nurma “pomegranate” wanderword  
+𒉡𒌫𒈠 NU-UR2-MA /nurmû/ nurma "pomegranate" Sumerian  
+𒉡𒊑𒅎𒁺 (nu-ri-im-du /nurimdu, nurimtu/, “pomegranate”) Akkadian  
+𒉡𒊏𒀭𒋾 (nu-ra-an-ti /nuranti/, “pomegranate” Hurrian => Armenian նուռն (nuṙn) նուռ (hy) (nuṙ)  
+𒉡𒊏𒋾 (/nurati-/) “pomegranate”  Hittite  Persian نار nâr انار anâr анар ھەنار henar अनार anār 榴 *m·ru OC  
+𒉡𒌫𒈠  nurma ⇔ Akkadian 𒄑𒈢𒆳𒊏 /armannu/  ሩማን (ruman), ሮማን (roman) رُمَّان m (rummān) רימון \ רִמּוֹן (rimmṓn), Punic *𐤓𐤌𐤍 (*rmn /rimmūn/) and Aramaic רִימֹּונָא / רִמֹּונָא (rimmōnā) / רוּמָּנָא / ܪܘܡܢܐ (rummānā)  
+𒉡 𒌫𒈠  nurma ⇔ Akkadian 𒇻𒆸𒌅 (/lurmû, lurimtu, lurinnu/, “pomegranate”)  Ugaritic 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate”)  
+𓈖 𓉔 𓏮 𓌴 𓁹 𓄿 𓄿 𓈒 𓏥 | pomegranate  | ⋍ nHmair > 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate”) ⲗⲉϩⲙⲉⲛ (lehmen) ⇔ lemon, ᴺorange  
+𓇋 𓈖 𓉔 𓏠 𓆭 | pomegranate (tree and fruit) | #jnhmn > ϩⲉⲣⲙⲁⲛ (herman, Sahidic) ⲉⲣⲙⲁⲛ (erman, Bohairic) Demotic hrnt  
+𓇋 𓆛 𓈖 𓉔 𓅓 𓂝 𓈖 𓏮 𓆭 | pomegranate (tree and fruit) | (jnhmn /alhammān/)  
 
 
 𓊅 Burg πύργος púrgos बुर्ज burj бӏов bʿow ܒܘܪܓܐ burgāʾ برج burg بُرْج burj ბურჯი burǯi  બુરજ buraj  برج birc ⇔  দুর্গ durg tower  
