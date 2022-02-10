@@ -34,3 +34,5 @@ Permutations may represent different states, variants or branches of a root, e.g
 
 ⲓⲧⲉⲛ earthen  
 
+𒄑𒈿 eršu עַרְסָא‎ ʿarsā  فرش‎ farš ዐራት ʿärat 𓎛 𓏏 𓂝 𓆱 𓏤 “bed” 
+

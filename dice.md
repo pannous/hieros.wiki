@@ -9,6 +9,7 @@
 
 [[𒁲]] DI present participle and infinitive stem of [[𒅗]] (du₁₁, dug₄ /dug/, “to talk, speak”)  
 
+[[𒅗]] DUG <> [[𒊔]] SAG šogh = Schopf (enough) 𒊕 SAG > sagen 
 
 dhikr 'remembrance'  
 

@@ -25,6 +25,11 @@ somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :
 𓅓 𓏏 𓂺 𓅱 𓏏  
 QED  
 
+𒋢𒂡𒂡 /šeršer/ שַׁרְשְׁרָה šaršərā  “chains” @ Kerker
+𒉠𒂡𒂡 /šeršerratu/, “chains”  𐎌𐎌𐎗𐎚 ššrt ܫܝܫܠܬܐ šēšaltā  շղթայ šłtʿay
+𒋢𒂡𒂡 /šeršer/ зунжур zunžur zinxhir زنجیر‎ zanjir “chains” [[2]] 
+
+
 𓈖 𓌰 𓈖 𓅓 𓌰 𓅓 𓂻||quake, quiver, go to and fro|meander < nean.Mean.do  
 𓏠 𓈖 𓏠 𓈖 𓂻||(earth)quake|meander vs ⇔ za‘za‘a : quake @AR  
 𓏠 𓈖 𓏠 𓈖 𓂻||be shifted (of boundary)|mWander ⇔ move  

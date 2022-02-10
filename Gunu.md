@@ -1,4 +1,4 @@
-𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ gunû ⇔ 𒋗 šu 𒀼  
+𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ gunû ⇔ 𒋗 šu 𒀼  <> [[šešig]] [[tenu]] [[nutillu]]
 
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
@@ -40,11 +40,13 @@ Sign | Root | Base | meaning
 𒈯	|	MUG GUNU | 𒈮| MUNSUB ⇔ [[monk]]  zadim; za-dim2 [128x] stone-cutter; bow-maker  
 𒈽	|	MUSH3 GUNU | [[𒄷]]|| 𓅓 [[Musen]] big bird  
 𒉲	|	NUNUZ AB2 × IGI GUNU |𒉭𒀖𒅊  
-𒋍	|	SHIM × IGI GUNU |Soma(⋍beer) 𒋆𒅊 ⇔ 𒋋  
 𒋜	|	SI GUNU| [[𒋛]] | see,sehen,𐍃𐌰𐌹𐍈𐌰𐌽 ⇔ 𒅊  
 𒎖	|	SAG × IGI GUNU | [[𒊕]][[𒊔]]𒅆|seh?  
 𒊨	| SAG gunû | [[𒊕]][[𒊔]] | sag: DUL3 𒊨 tell,  KUŠ2	𒊨 quoth SUMUR	𒊨 summon SUR2  
 𒋯	|	TA GUNU |[[𒋫]][[𒋖]]|  
+𒋆 | ~TA gunu | SHIM / šim : smell
+𒋍	|	SHIM × IGI GUNU |Soma(⋍beer) 𒋆𒅊 ⇔ 𒋋  
+
 𒋽	|	TE GUNU |[[𒋼]]  
 𒌘	|	UD × U PLUS U PLUS U GUNU  
 𒌙	|	UD GUNU | [[𒌓]] | Mond=>Middle moon murub?  

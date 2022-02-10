@@ -1,5 +1,7 @@
 shar < [𓇓](𓇓)𓏏 > sultan  
 
+𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒃻 𒋩 𒉻 šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK
+
 𒊬[[𒊑]] šar-ri [[shar]]:[[zar]]\king ([[𒋗]][[𒉡]] šu-nu [[sein]]/their )  
 𒊬[[𒊏]][[𒊍]] šar-ra-as ⇔ цари́ца caríca cȁrica (queen) [E](silent)rika ⇔ [kor](kar)al Karl Carol  
 [[𒀭]]𒊬 [[𒂵]]𒉌 𒈗𒌷 Shar-kali-Sharri king of [[all]] kings  

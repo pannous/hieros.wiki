@@ -13,6 +13,11 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ⋍ QAR 𓏘) !  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓆛 𓈖 𓈎 𓂷 𓂡 | unite  
 [[𓆛]] ⲥⲱⲙ 𓋴 𓇋 𓆛 𓈖 𓏲 𓂡 rub together ⇔ [[sym]] zusammen ⇔ swim?  
+[[𓌢]]𓈖𓏮 kin <> 𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue (blood) 血 xuèn  
+[[𓌢]]𓈖𓏮 ⲥⲛⲁⲩ = two 2 <> ⲥⲛⲁⲩϩ ↔ ⲥⲱⲛϩ bind 𓊃 
+[[𓌳]][𓁹](𓁹) ⲛⲁⲩ <> ⲥⲛⲁⲩ
+[[𓌴]] ⲛⲁⲩ < nadzar (look, behold, watch) <> nexus
+[[𓌷]] com ⇔ sicle ma ?  
 
 𓆓 𓅓 𓋬 𓂧 𓏛 | unite | Djym > Sym !  
 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 | unite, join | [[SYM]] 𓋴 𓌳 𓄿 𓄥 𓏜  
@@ -26,7 +31,6 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 𓋩 𓐍 𓏏 𓏜 contract  
 𓋩 𓏤 𓊌 |seal| signet (weight and value of a twelfth of one deben) sankett  
 𓋹 sank  
-[[𓌷]] com ⇔ sicle ma ?  
 [[𓆀]] cormorant  
 [𓅧](𓅧)  
 [[𓍱]]  

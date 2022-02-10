@@ -1,4 +1,4 @@
-SI | sign | meaning  
+𒋛 SI | sign | meaning  
 --|------|---------  
 SI	|	[[𒋛]]  | σ sigma  
 SI11	|	[[𒋝]]  | σ sigma  

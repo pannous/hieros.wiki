@@ -9,6 +9,7 @@
 𓅱 𓃀 𓐍 𓏴 𓏛 | be bright | mBright  
 𓅱 𓃀 𓐍 𓏴 𓋳 | be bright | ⋍be bright  
 
+𒁑 = 𒁔 bulug₂ 𒁔 BÚRᵘᵍ bright
 𒌓 [[bright]] burn 𒌓𒄒𒉣 Buranun Purattu [[Euphrat]]  
 𒌓 [[bright]] BABBAR 𒆬[[𒌓]] KU₃.BABBAR Kupfer / Silber  
 𒉺𒌓 pa-liḫ = peu**ra** : fear fürchtig fürchterlich  
@@ -18,3 +19,11 @@
 (Al)L-B > alp alba  
 [𓌉](𓌉)  B-L-T > B-T B-L L-B > V-T L-V  bright/light:  
 [[𓌈]]  [S-](causative)P-R S-P-T  𓋴𓈙𓊪𓇳 سپید sapêd/saphir  
+
+
+one of these 'bar' means barig: bright  
+BAR 𒁇  
+BAR2    𒁈  
+BAR7    𒉈  
+BARA2   𒁈  
+BARGI   𒌐  

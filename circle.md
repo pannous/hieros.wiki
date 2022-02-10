@@ -46,21 +46,9 @@ dāyrá دايره | rudè, rudi Rad [[reverse]]
 
 churn ⇔ turn ⇔ travel through  
 
-# Out of tree words:  
-𓎫 مندل mandal ⇔ מַעְגָּל ma'agál mandel  
-
-[[kur]] vs square, [[karo]]  
-𓂓𓂓𓌨𓌨[[𓊖]][[𓊖]] Kerker = dungeon 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆 𓐍𓈖𓌰 төңөлүк töngöl tangle  
-
-Ring :  
-𓐍 [[kur]] 고리 gori karika gyűrű évgyűrű kör cringe 𓐍𓈖 hring riņķis  
-𓐍 [[kur]] •kurgan кру̑г Krug gear year jar Jahr  
-𓐍 karika > •khalka > кольцо́ kolʹcó > halka حلقه halqe  
-𓐍𓈖[[𓌰]] چنبره čanbare 𓐍ānulus anus anel anneau annual rings < yahren  
-𓐍𓈖𓌰 төңөлүк töñölük 𓍲𓈖lock 𓍲𓈖Loch  
-𓐍𓈖𓌰 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆  
-𓐍𓈖𓌰 төңөлүк töñölük 𓐍ānulus 𓈙ānulus 𓈙𓈖𓍶  
-[[𓍶]] Schnur 𓍲𓈖𓏌𓅱𓍶 שnur > [[ա]]նուր anur > ānulus  
+[[𒂡]] šir₃ | bind, tighten | serra zerren syr… 𓍿𓊃 <  gir₁₁ [[𒆟]] gurt girdle harness [[kur]]
+[[𒋢]]𒂡𒂡 /šeršer/, “chains“ @ [[Kerker]]
+[[𒉠]]𒂡𒂡 /šeršerratu/ “chains”
 
 circle > Kugel  
 
@@ -148,6 +136,18 @@ kerek ⇔ Gerecht?
 mayogl מעוגל  = arrondi  
 yuvarlak  
 
+
+# Ring  
+[[𒉭]] RÍN <> (eye)rings?
+𓐍 [[kur]] 고리 gori karika gyűrű évgyűrű kör cringe 𓐍𓈖 hring riņķis  
+𓐍 [[kur]] •kurgan кру̑г Krug gear year jar Jahr  
+𓐍 karika > •khalka > кольцо́ kolʹcó > halka حلقه halqe  
+𓐍𓈖[[𓌰]] چنبره čanbare 𓐍ānulus anus anel anneau annual rings < yahren  
+𓐍𓈖𓌰 төңөлүк töñölük 𓍲𓈖lock 𓍲𓈖Loch  
+𓐍𓈖𓌰 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆  
+𓐍𓈖𓌰 төңөлүк töñölük 𓐍ānulus 𓈙ānulus 𓈙𓈖𓍶  
+[[𓍶]] Schnur 𓍲𓈖𓏌𓅱𓍶 שnur > [[ա]]նուր anur > ānulus  
+
 # course (circular round)  
 kierros  
 giro  
@@ -170,8 +170,12 @@ cricket (or alternatively, grasshopper) ⇔ stapel
 𓐍 𓈖 𓏏 𓈙 𓂉 𓈘 | orchard ? | ground ⋍ green garden  
 [[𓌨]] 𓂋 𓅱 𓈇 𓏤  
 
+# Out of tree words:  
+𓎫 مندل mandal ⇔ מַעְגָּל ma'agál mandel  
 
-# OUT of place vocab! <<  
+[[kur]] vs square [[karo]]  [[𒄯]] [[𒆠]] [[𒆸]] [[口]] kǒu
+𓂓𓂓𓌨𓌨[[𓊖]][[𓊖]] Kerker = dungeon 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆 𓐍𓈖𓌰 төңөлүк töngöl tangle  
+
 Turn ⇔ دایره dâyire, دور dowr (circular object)  
 ma.turn : مدور modavvar مُسْتَدِير mustadīr  
 ma.rund : 丸い まるい marui ⇔ marble  

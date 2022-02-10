@@ -1,6 +1,7 @@
 [[𒈠]] MArine  
 [[𒈣]] MArine  
 [[𒈬]] MU, moi, me  
+[[𒈠]] -[[ma]] universal word suffix <> tum [[𒌈]]
 
 [[𓅓]][[𓁹]] ma.[[ge]] [[make]] < [[mir]] 𓁹  
 

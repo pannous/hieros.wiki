@@ -7,9 +7,11 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akka
 
 [[𓌢]] 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר [Šinʿar](china), and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.  
 
-𓌢 𓎼 𓂋 𓈉  micro semantic: [Black/Silent](𓎼𓂋) [Twins/Brothers/Kin](𓌢)?  
+micro semantic: 
+𓌢 𓎼 𓂋 𓈉  Sunger = Sumer   
+𓌢 𓎼 𓂋 𓈉  Syneger [Black/Silent](𓎼𓂋) [Twins/Brothers/Kin](𓌢) <> [[negro]] 
+𓌢 𓎼 𓂋 𓈉  S'neger [[𓆙]] [[𓆚]] [[𓆘]] [[𓋵]] ϩⲟϥ snoq snake  
 𓌢 𓎼 𓂋 𓈉  [Tigris](Tiger) [[𒄑]][[𒂞]]  
-𓌢 𓎼 𓂋 𓈉  Sunger = Sumer  
 
 [[𒄑]] [[𒋗]][[𒌫]][[𒌋𒌋]]  ŠU.ÚR.[MÌN](2) = Euphrates ⇔ Sumer ?  
 

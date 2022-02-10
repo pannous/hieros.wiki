@@ -4,11 +4,22 @@
 
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | graph γραφή γράφω gráphō “scratch, carve”  
 
+
+ŠAR 𒊬 < •[[SCAR]] (in)scribe  सब्ज़ sabz  
+
+𓂧 𓂋 𓆑 𓏯 𓏜 | script | draft √[[draw]]< [[drag]]  
+𓂧 𓂋 𓆑 𓏯 𓏜 | script | chiropt ⋍ script ⇔ скица skica Skizze sketch σχέδιος skhédios suddenly, off-hand  
+𓂧 𓂋 𓆑 𓏯 𓏜 | writing | writ 𓆑𓂋𓂧  [[reverse]]  
+𓆓 𓂋 𓏛 𓏯 𓆑 | writing, script, title deeds | srit : script  
+𓏏 𓂋 𓇋 𓆴 𓆰 | reed | ðreed ➙ thread, draft, script, read  
+
+
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| δecoratre* > decorate decoratus decorare ⇔ dignity ⇔ derechia (right) *déḱos deḱ take  
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| ⋍ զարդարել zardarel 𓊃𓎡⋍zc⋍ch⋍𓊃⋍z  
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| 'zcier' : zieren  
 𓈙 𓎡 𓂋 𓆭 𓏪  ||panoply| decorate, Schicker ++ DE > sieren@Dutch  
 𓄡 𓎡 𓂋 𓐬 𓐬 𓐬||panoply, insignia, ornaments| δkr sacred scripts  
+
 
 𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | uscar @ Irish +++  
 𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | •scart (ver)ziert զարդ zard > art  
@@ -24,12 +35,6 @@
 
 
 𓂧 𓂋 𓊪 𓂡 | make offering | darbieten drop…  
-
-𓂧 𓂋 𓆑 𓏯 𓏜 | script | draft √[[draw]]< [[drag]]  
-𓂧 𓂋 𓆑 𓏯 𓏜 | script | chiropt ⋍ script ⇔ скица skica Skizze sketch σχέδιος skhédios suddenly, off-hand  
-𓂧 𓂋 𓆑 𓏯 𓏜 | writing | writ 𓆑𓂋𓂧  [[reverse]]  
-𓆓 𓂋 𓏛 𓏯 𓆑 | writing, script, title deeds | srit : script  
-𓏏 𓂋 𓇋 𓆴 𓆰 | reed | ðreed ➙ thread, draft, script, read  
 
 𓋴 𓆓 𓂧 𓏏 𓀁 | description, tale | Geschichte  𓆓 : QUR  
 

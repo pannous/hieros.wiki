@@ -11,7 +11,7 @@
 [[𓊽]] Djet  
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
 
-[[𒄭]] DU 𒌷𒄭 ERIDU 𒉣[[𒆠]] ⇔ [[𒁲]] DI [[𒉌]] DIG [[𒆕]] DU [[𒌇]] DO [[𒌌]] DUʳ [[𒌓]] day [[𒐀]] DIDLI [[𒀸]] DILI [[𒁹]] DASH 𒁍 DUR  
+[[𒄭]] DU 𒌷𒄭 ERIDU 𒉣[[𒆠]] ⇔ [[𒁲]] DI [[𒉌]] DIG [[𒆕]] DU [[𒌇]] DO [[𒌌]] DUʳ [[𒌓]] day [[𒐀]] DIDLI [[𒀸]] DILI [[𒁹]] DASH 𒁍 DUR 𒋖 TA
 
 🌙 TAL 달 tal タta 多 duor dyear 月 yuèri 曰yuē 日rì  于 Yú  
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋  
@@ -26,20 +26,20 @@ D | Sign | Meaning
 DA	|	[[𒁕]]  | derechia / yad  
 DA2	|	[[𒋫]]  | de (von,aus)  
 DA3	|	[[𒆕]]  | do  
-DAB	|	[[𒁳]]  | grab  
-DAB5	|	[[𒆪]]  | trust  
+DAB	|	[[𒁳]]  | √dieb grab =  
+DAB5	|	[[𒆪]]  | √dieb trust = [[𒇆]] 
 DAB6	|	[[𒍏]]  | [[Tin]] < TUB 	𒁾  
 DADAG	|	[[𒌓𒌓]]  | duo-dayg  
 DAG	|	[[𒁖]]  | Dach dwelling  
 DAG3	|	[[𒍴]]  |  
 DAGRIM	|	[[𒇑]]  
-DAḪ	|	[[𒈭]]  | add! ++  
+DAḪ	|	[[𒈭]]  | add dazu ++  
 DAL	|	[[𒊑]]  | [[𓏛]] : 𒂊𒊑 enter  
 DALLA	|	[[𒈦𒄘𒃼]]  
 DAM	|	[[𒁮]]  | Dame  
 DAN3	|	[[𒃩]]  
 DAN4	|	[[𒃋]]  
-DAR	|	[[𒁯]]  | [[𓂞]]  
+DAR	|	[[𒁯]]  | DAR deer  [[𓂞]]  
 DAR3	|	[[𒁰]]  | deer  
 DE2	|	[[𒌤]]  
 DE3	|	[[𒉈]]  | der ⇔ ante  

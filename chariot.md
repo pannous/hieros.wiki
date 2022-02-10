@@ -12,6 +12,6 @@ starting from the 1st word which was identified by linguists as 'chariot' and is
 [𓂠](𓂠) carry is deduced  
 [𓅨](𓅨) very great: we already had the hypothesis of a leading g: gver which can be seen as confirmed  
 
-𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱|马…|chariot|Mare Charhippote = chariot +++  
+𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱|马/𒈥…|chariot|Mare Charhippote = chariot +++  
 𓅖 𓂋 𓏤 𓇋𓇋 𓈖 𓄿||Mariannu|Mariannar (charioteers) 'syrische' Krieger-Kaste +++  
 𓅓 𓂝 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓌙 𓀀||Syrian warrior|Mariners marines  

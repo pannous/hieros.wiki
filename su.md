@@ -5,7 +5,7 @@
 
 SU | sign | meaning  
 --|------|---------  
-SU	|	[[𒋢]]  | she/sein  
+SU	|	[[𒋢]]  | she/sein/skin  
 SU3	|	[[𒋤]] | snake/serpent  
 SU4	|	[[𒋜]]  |  she/sein  
 SU6	|	[[𒅾]] | KA×SA  
