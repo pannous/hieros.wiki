@@ -49,11 +49,10 @@ Solar:
 [[𓇳]] sunlīċ  
 [[𓇳]]  suria syamsi @Malay  
 [[𓇳]]  sōlāris  
-[[𓇳]]  მზიური [m](ma)ziuri ⇔ messiah!?  
+[[𓇳]]  მზიური [m](ma)ziuri ⇔ მზე mzɛ mizra messiah!?  
 [[𓇳]]  ἡλιακός hēliakós > ηλιακός iliakós  
 [[𓇳]]  արևայի ᴴareway > ἡλια ἥλιος hḗlio  
 [[𓇳]]  Re > արևային arewayin արեգակնային (hy) (aregaknayin) <<<  
-
 
 
 [[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ SUN, •saⁿaḫ saʳaḫ identified with Šamaš:  
@@ -66,6 +65,7 @@ sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]
 
 მზე mzɛ mizra m.sun  
 амра    ɑmrɑ    Sum.Ra  
+амра    ɑmrɑ    [[ma]]Ra  
 
 
 dry = ցամաք żʰɑmɑkʰ < 𒀭𒌓 summer Šamaš  

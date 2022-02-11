@@ -1,4 +1,4 @@
-[𓇓](𓇓)  [[sultan]] < shartan > shar zar Sargon [[𒈗]]𒁺 [[hero]]  
+[𓇓](𓇓)  [[sultan]] < shartan > shar zar Sargon [[𒈗]]𒁺 [[hero]] [[Xerxes]] 
 
 [[𓀻]] chair 🪑 •sher 𒊭 ša  
 

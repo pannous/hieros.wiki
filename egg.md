@@ -1,4 +1,5 @@
-[𓆇](𓆇) 1  
+[𓆇](𓆇) 1 ek egg IGI [[𒅆]] 
+[[𒌐]]  2 Eier
 [[𒉭]]  2 [[beide]] Augen  
 
 𓇋 𓋴 𓄯 𓏲 𓏏 𓏥 𓄹 | testicles | eista@Norse,Faroese! > Eier ⇔ ὄρχις órkhis որձիք orjikʿ  

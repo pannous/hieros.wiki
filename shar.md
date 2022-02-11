@@ -1,4 +1,4 @@
-shar < [𓇓](𓇓)𓏏 > sultan  
+[[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > sultan  
 
 𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒃻 𒋩 𒉻 šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK
 

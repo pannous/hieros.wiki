@@ -1,7 +1,7 @@
 δ  
 [𓏏](𓏏) Dell/Tell [dual](Dual)  
 [Δ](δ) deltal  
-[𓇮](𓇮) dorn / thorn  
+[𓏚](𓏚) dorn / thorn [𓇮](𓇮) 
 [𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
 [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
 [𓂧](𓂧) δar dast[𓂞](𓂞) Daumen [dual](Dual)  𓂧 yad يَد  
@@ -10,6 +10,8 @@
 [𓉴](𓉴) pyramidon  
 [[𓊽]] Djet  
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
+
+𒌇𒆕 DU 2 𓏙𓇮𓏚 DURA 3 [[dual]] 𓈋 [[𒁲]] DI [[𒉌]] DIG [[𒐀]] DIDLI
 
 [[𒄭]] DU 𒌷𒄭 ERIDU 𒉣[[𒆠]] ⇔ [[𒁲]] DI [[𒉌]] DIG [[𒆕]] DU [[𒌇]] DO [[𒌌]] DUʳ [[𒌓]] day [[𒐀]] DIDLI [[𒀸]] DILI [[𒁹]] DASH 𒁍 DUR 𒋖 TA
 
@@ -189,3 +191,5 @@ Y1	𓏛	mDAt
 Y3	𓏞	mnhd  
 
 Ⰴ   Dobro   Д   /d/     Dobro   kindness/good   Δ  
+
+[[丁]] Ting Ding sting

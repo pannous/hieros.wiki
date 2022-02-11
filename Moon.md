@@ -1,27 +1,50 @@
+𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓 
+𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô
+
+ⲉⲃⲁⲧⲉ embote sym.bⲁⲧⲉ "Iti" <> white
+ⲁⲃⲏⲧ  embnt Mond (ambi) <> ebony
+ⲉⲃⲟⲧ  embot mo't month
+
+𓇋 𓂝 𓎛 | moon | IAH #jaḫ => jubilee
+𓇋 𓂝 𓎛 | moon | IAHᵗ wegen ⲁⲃⲟⲧ ɑouːt yad 𓂞 īd 𓎛 θρίξ 𒌗 ITI
+𓇋 𓂝 𓎛 | moon | IAHⁿ wegen जुन jun 𓂝 [[hand]] => june
+𓇋 𓂝 𓎛 | moon | IAHʳ wegen 𓂝 arm 𓎛 hair => year
+𓇋 𓂝 𓎛 | moon | IAH #jaḫ YHWH yuè 月⺝ < ᠪᡳᠶᠠ biya@Manchu > ай ay @ Turk ⇔ *āń(k) < •[blank](white)  
+𓇋 𓂝 𓎛 | moon | amunh wegen 𓂟 manu 𓇋 𓂝 𓎛 a'mount [[𓇹]] [[𓇺]] 
+𓇋 𓂝 𓎛 | moon | Khonsu wegen Kante [[𓂝]] 𓎛
+
+𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | चन्द्र candra  🌑<🌕 סהרא sahrā! 
+𒀭 𒂗 𒍪   ჼʰen.ṣú Moon(god) | Sîn 𓇓 𓈖  [[reverse]]
+
+𒀭𒂗𒍪 EN.ZU ⇔ Turk *āńkᵘ
+𒀭𒂗𒍪 EN.ZU ⇔ SU.EN Sîn [[reverse]]
+𒀭𒂗𒍪 ZU.EN Sîn  জোন zün စန်း can चांद cānd चन्द्र candra  
+𒀭𒂗𒍪 SU.EN Sîn စန်း can 月光 ngie̍t-kông (night shine)  
+𒀭𒂗𒍪 SU.EN Sîn hënë סַהֲרָא sahărā ⲟⲟϩ sahrā  
+
+𒌍 ušu₃ thirty, 30 •eš₅u 𒐈×𒌋 3×10 (eš₅ “three” * 𒌋 u “ten”)  
+
+𒌓 UT <> 𒌗 = 𒌚 ITI, ITU, TI₁₀ time itud, itid Zeit 𒌓 𒌍 moon, month  => 𒌘 𒌗𒁕 (itu-da /ituda/, “monthly”)
+𓂸 𓏏 𓏏 𓇳 𓏤 | exact moment, instant | tit [𓆴](𓆴) Zeit.
+𓇋 𓏏 𓂋 𓇳 | time, season | iteration 
+
+🌣 Sun Shine σελήνη selíni 🌕 𒀭 𒌋𒌋𒌋 Sin 三 san জোন zün լուսին lusin चन्द्र candra ⇔ somnus (sleep) 
+[[𒌋𒌋]] man moon  
+
 𓇹 多 DiarMunDuo 🌗 aMount [𓏠](𓏠) TIME!  
 𓇺 Moon Mond Monthu 𓁳 Toute Mundo 🌕  [[𒌋𒌋]] man [[门]]  
-𓇺  i'ḥ Iah JAHR ⇔ YHWH iAh.moses Ammon  
+𓇺 i'ḥ Iah JAHR ⇔ YHWH iAh.moses Ammon  
 𓇺 Iah 月 yuèri ayyur [[YEAR]] yua @ Berber 曰yuē 日rì  于 Yú  
 𓇺 ⋍ 𓁹 🌝 🌚 aggur agur ayyur yua yr “sky-eye®”  
+
+# 𓇹 𓇺 mount <> tell ⛰
 🌙 TAL 달 tal タtar tjahr 多 duor dyear 多 Day Taλ  
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋 🌙 TAL Teller Teil 10tel 10er 𓂌𓂍  
 ☽ dayax dags 𐌳𐌰𐌲𐍃 ⇔ day! duo 多  
 [[☾☾☾]] ☽☽☽ տարի tari  three seasons = year! iteration!  
 [𓐍](𓐍) चन्द्रमाि [𓊹](𓊹)xandre-mai  (mah=moon@Persia)  
 
-𓇋 𓂝 𓎛 | moon | IAH yuè 月⺝ < ᠪᡳᠶᠠ biya@Manchu > ай ay @ Turk ⇔ *āń(k) < •[blank](white)  
-𓇋 𓂝 𓎛 | moon | wegen 𓂟 manu 𓇋 𓂝 𓎛 a'mount 𓇹 𓇺 <?> قَمَر qamar ⇔ 𓇋 𓂝 [[ma]] verb prefix versus [[faire]] ver-  
-
-
-
-𒀭𒂗𒍪 EN.ZU Sîn [[reverse]] ⇔ Turk *āń(k)  
-𒀭𒂗[[𒍪]] SU.EN Sîn စန်း can चन्द्र candra  𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god)  
-𒀭𒂗𒍪 SU.EN Sîn စန်း can 月光 ngie̍t-kông (night shine)  
-𒀭𒂗𒍪 SU.EN Sîn hënë סַהֲרָא sahărā ⲟⲟϩ sahrā  
-
-🌣 Sun Shine 🌕 𒀭 𒌋𒌋𒌋 Sin 三 san জোন zün լուսին lusin चन्द्र candra ⇔ somnus (sleep)  
-[[𒌋𒌋]] man moon  
-
+The week days were coupled to the faces / phases of the moon [[month]]
 🌑  
 🌒  
 🌓  
@@ -30,7 +53,9 @@
 🌖  
 🌗  
 🌘  
-⛰  
+🌑
+  
+
 
 neu     𓇸	9 neun	ichneumon  
 曰yuē speaka 𓁹𓊨 Maystar 𓂀  
@@ -52,3 +77,9 @@ moon measurement: Menge [𓏠](𓏠) 𓈖 𓏴 𓏌 ⇔ [Numbers](Numbers)
 𓅐 Mother [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)𓏯𓅐  ⲛⲟϣⲉⲣ = vulture  n-sh-r  
 𓅐 Mother [Nature](cosmos) [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)𓏯𓅐  ⲛⲟϣⲉⲣ = vulture  n-sh-r  
 Early roots of this [image](image) may go back to [Shamanism.png](Shamanism.png) and [göbekli tepe](https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe), as does [𓅐](𓅐) and the [city](http://www.egyptprivatetourguide.com/wp-content/uploads/2017/05/Ancient-Egyptian-art-the-Libyan-palette2.png) ![covenante](http://gobeklitepe.info/wp-content/uploads/Gobeklitepe_Galeri_008.jpg)  
+
+<?> قَمَر qamar ⇔ 𓇋 𓂝 [[ma]] verb prefix versus [[faire]] ver-
+
+𒌗 = 𒌚 warḫum (“month, new moon”)
+
+𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | con𓇓 symbⲁⲧⲉ ⲉⲃⲁⲧⲉ  

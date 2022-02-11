@@ -172,3 +172,14 @@ měi 每 vs 没 meí 末 mò
 𓅓 𓆑 𓂓 𓏏 𓈓  | turquoise | ma.avkit ⇔ avkit.ma  
 𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | avkit.ma ⇔ avkit.on ⲟⲭⲓⲱⲛ okhiōn +++  
 𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | avki.[[tum]] 𓏏 𓈓 𓅓 𓄿  
+
+
+arse spelled out  
+𓇋 𓂋 𓏮 𓀺 | pilot |  
+𓇋 𓂝 𓈙 𓀁 | pilot |  
+
+which led to latin reading:  
+𓂋 [[ma]]ōs (sic) “the mouth”  
+𓂋 [[ma]]rub₆ = rot (ruby<>red)
+[[𒌙]]   murub₆ mouth / middle
+[[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])

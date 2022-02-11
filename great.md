@@ -6,6 +6,8 @@
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | [[Kraft]] ⇔ great?  
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | al-ʾakbar < كَبِير kabīr כַּבִּיר  
 
+[[𒃲]] gal 𒆗𒂵 kal-ga great
+
 
 𓐍 𓈖 𓏛 𓄤 | good | grand गन्ध gandhá beauty  
 

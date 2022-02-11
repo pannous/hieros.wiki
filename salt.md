@@ -2,6 +2,7 @@
 
 𓎛 [[𓌴]] 𓏏 𓈒 𓏥 salt|halltu@cym Halaitz ἁλίζ αλάτι aláti ἅλς háls shalis saletz ال.صلت=salt Salz  塩 しお shio(l) [[石]] só, suola соль сіль नुन sol  
 
+𓋴 𓇋 𓈖 𓐎 𓈇 | clay | صَلْصَال ṣalṣāl > seal, salt, salmon < sa.rmon 𓂋 𓅓 [[𓆛]] 
 
 (při)solit@CES ⇔ na'solený  
 

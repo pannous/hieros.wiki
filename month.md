@@ -58,9 +58,20 @@ Likely borrowed from or to the Fertile Crescent in the Jemdet Nasr Period
 
 Jawzā, ‘the central one’  
 
+The week days were coupled to the faces / phases of the moon [[month]]
+🌑  
+🌒  
+🌓  
+🌔  
+🌕  
+🌖  
+🌗  
+🌘  
+🌑
+
 # Days in the 30 day lunar month  
 Days of the lunar month Day  Name  Egyptian  Meaning (if known)  
-1 𓇸 𓅂 𓎲 	Psḏtyw		"First" meaning unknown but possibly related to the Ennead; the day of the New Moon.  
+1 𓇸 𓅂 𓎲 	Psḏtyw		"First festival" meaning unknown but possibly related to the Ennead; the day of the New Moon.  
 2 𓁶 𓇹 𓇼 	Tp Ꜣbd, Ꜣbd  	"Beginning the Month" or "The Month"; the beginning of the Crescent Moon.  
 3 𓄟 𓊪 𓂋 𓎲 	Mspr  	"Arrival"  
 4 𓉐 𓂋 𓏏 𓋴 𓅓 𓎲 	Prt Sm  	"The Going Forth of the Sm", a kind of priest  

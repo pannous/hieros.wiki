@@ -1,5 +1,7 @@
 [Kur](kur) G-B-R > C-P-R Super roots  
 
+𒋗𒌒𒁉𒌍𒊭𒀸 šu-up-pé-eš-ša-aš supreme
+
 Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > ⲉⲃⲟⲗ  
 ἐπι,[[ε]]π[[ι]],over,para,pro,bar,vor,fore,for,ver,er.....  
 

@@ -53,6 +53,9 @@ Sign | Root | Base | meaning
 𒌧	|	UN GUNU | [[𒌦]] | ane,on,one,me  
 
 Hypothisis: Ablaut?  
+𒌙 mouth 
+𒌘 month 
+𒌗  moon
 
 Hypothisis: permutation  
 GUD 𒄞 ⇔ DUG 𒂁 [[reverse]]  

@@ -43,7 +43,7 @@ GAL5	|	𒋼| TEĜ
 GALA	|	𒍑𒆪|  
 GALAM	|	𒃴| 𒃲 gal.um height  
 GALGA	|	𒃌| 𒂷 𒃻   GA2×GAR EGARA  
-GAM	    |	𒃵|  
+GAM	    |	𒃵|  GHAIN [[𐎙]] kein ¬ [[𒉡]] non ⋍ 𐎙 nong = farmer 
 GAM3	|	𒉽𒈿|  
 GAN	    |	𒃶|  
 GAN2	|	𒃷|  

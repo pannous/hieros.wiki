@@ -1,5 +1,10 @@
-[𓈝](𓈝)𓅓𓏏𓂻 march (der Marsch)  
+[[𒀂]] = 𒀀𒍗 A×MUERT marsh
+[[𒀂]] = 𒀀𒁁 A×BAD AGAM agammum “Äcker,marsh”
+
 𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark ++  
+
+[𓈝](𓈝)𓅓𓏏𓂻 march (der Marsch)  
+
 
 ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ⋍rh/hr ⲟ=𐤏=ס	!)  
 mesziah marschier ++ المشي  
