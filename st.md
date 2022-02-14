@@ -14,6 +14,8 @@
 ⇔ stock stick [[stab]] staff [[stamp]]  
 𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  
 
+𓋴 𓌈 𓆓 𓏏 𓇳 𓆱 | chest (furniture) | ⲥⲧⲏⲑⲟⲥ stēthos ⲙⲉⲥⲧⲉⲛϩⲏⲧ mestenhēt
+
 [[𓐓]] strike 𓋴𓐓𓌇 struck straighten vs 𓋴𓈎𓂋𓐓𓋹𓀏 escord [[slave]]  
 
 𓅱 𓍿 𓊃 𓍞 𓂡 | raise, lift up | wncza ⇔ 𐎐𐎌𐎀 nšả nostaa@Uralic  

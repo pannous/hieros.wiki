@@ -1,3 +1,10 @@
+☽ 𒌋
+
+𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>
+𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗 𒎙 𒈫 min = [[2]]
+𒌋𒌋𒌋 many moons [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖
+![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)
+
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓 
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô
 
@@ -12,6 +19,7 @@
 𓇋 𓂝 𓎛 | moon | IAH #jaḫ YHWH yuè 月⺝ < ᠪᡳᠶᠠ biya@Manchu > ай ay @ Turk ⇔ *āń(k) < •[blank](white)  
 𓇋 𓂝 𓎛 | moon | amunh wegen 𓂟 manu 𓇋 𓂝 𓎛 a'mount [[𓇹]] [[𓇺]] 
 𓇋 𓂝 𓎛 | moon | Khonsu wegen Kante [[𓂝]] 𓎛
+𓇋 𓎛 𓅆 | moon god | aher-mon
 
 𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | चन्द्र candra  🌑<🌕 סהרא sahrā! 
 𒀭 𒂗 𒍪   ჼʰen.ṣú Moon(god) | Sîn 𓇓 𓈖  [[reverse]]

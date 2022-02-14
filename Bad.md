@@ -2,6 +2,8 @@
 𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad ⇔ [[bend]]  
 𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]  
 
+𒁁 BÀD blood
+
 [[Bad-Linguistics]]  
 [[𒂦]]  baut ⋍ 𓉐[[𒁁]]  in modern form  
 

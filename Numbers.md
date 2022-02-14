@@ -333,3 +333,16 @@ The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups o
 The Sumerian abacus appeared between 2700–2300 BC. It held a table of successive columns which delimited the successive orders of magnitude of their sexagesimal (base 60) number system.[11]  
 
 Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that the Egyptians manipulated the pebbles from right to left, opposite in direction to the Greek left-to-right method. Archaeologists have found ancient disks of various sizes that are thought to have been used as counters. However, wall depictions of this instrument are yet to be discovered.[15]  
+
+𒑏 𒑐 𒑑 𒑓
+𒑊   𒑋   𒑌   𒑍   𒑎
+
+
+
+☽ proto
+☽☽   two
+☽☽☽  three
+
+𒌋 ten
+𒎙 twin
+𒌍 thirty 

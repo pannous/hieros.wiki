@@ -1,0 +1,17 @@
+# √capre = sheep / goat
+
+caper capra •gabros •kaɸrāxs •hafraz •kápros κάπρος •kápras •káfrah •kapros PIE •kápros gabor gafr hæfer
+
+𒇻 [[KAR]][[PRO]]
+
+[[𒇻]] cáera caora (Irish: sheep) *kaɸerūxs capter keyrrey ikerri ჩხური čxuri შხური šxuri  
+[[𒇻]] ಕುರಿ kuri கொறி koṟi గొఱ్ఱె goṛṛe خَرُوف ḵarūf > Schaf כֶּבֶשׂ Turkic *sarïk ոչխար očʿxar һарыҡ сурӑх surăh كَبْش kabš 
+
+𓈋 gap ġeap ġeap [[ge]]opening ⇔ capri/corn > gavrⁿ > [[horn]] 𓈋 ⇔  
+𓇬 𓈋 𓏌 | goats | goayr gavr caprã chèvre Schaf 𓈉 ⇔ 𓈋 gorge > каир kajir քաղ kʿał  
+
+#kaparru herder chaperon Schäfer shepherd sheepherder 
+𒃮𒊏 KAB.RA gab2-ra #kaparru
+𒃮𒁇 KAB.BAR gab2-bar #kaparru 
+𒉺𒁣 gabar kapar #kaparru Keeper guard 
+

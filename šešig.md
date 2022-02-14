@@ -1,7 +1,12 @@
-# šešig 𒌋𒌋  𒌋𒌋
+# šešig SHESHIG ligature modifier 
+
+four dash 𒁹 in two pairs 𒑊 𒈫 𒐖
+or four u 𒌋 in two pairs 𒎙
+
 
 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ [[gunû]] ⇔ 𒋗 šu 𒀼  <> [[tenu]] [[nutillu]]
 
+𒌋       𒐴       BURU
 𒈱    𒋞  	SIG4
 𒁺 		𒁽  	DU šešig GIR 𓂻 RIM run
 𒈗 	𒈚  	LUGAL šešig [[shar]] 𓇑 => 𓇓 sultan

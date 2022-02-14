@@ -1,5 +1,5 @@
 [𓂋](𓂋)  [[ma]]rub₆
-[[𒌙]]   murub₆ mouth / middle
+[[𒌙]]   ma.r mur murub₆ mouth / middle
 [[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])
 
 問題, 问题 mun-thì > 问题 wèntí  

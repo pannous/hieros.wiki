@@ -1,6 +1,6 @@
 Explicit articles in the egyptian language are a late invention and are represented by:  
 
-𓇑 [[nam]] nämlicher 那  Nekheb 𓇑 𓃀 𓏌 𓊖  
+𓇑 [[nam]] nämlicher 那 [[𒉈]] Nekheb 𓇑 𓃀 𓏌 𓊖  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
 
 𓏏 𓄿 the, this (demon. and def. art.) ⇔ [[that]]  

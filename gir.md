@@ -1,2 +1,21 @@
 [𓂻](𓂻)  
+
 vs [gur](gur) [𓅨](𓅨)  
+
+[[KUR]]
+
+GIR 𒄫
+GIR2    𒄈
+GIR3    𒄊
+GIR4    𒌋𒀜
+GIR5    𒁽
+GIR6    𒁼
+GIR10   𒉈
+GIR15   𒂠
+GIRABA  𒀊𒄫
+GIRI16  𒄌
+GIRI17  𒅗
+EGIR    𒂕
+EGIR2   𒂠
+EGIR5   𒈝
+EGIR6   𒈱

@@ -3,14 +3,23 @@
 𓏠𓈖𓏏𓏲𓅆 [Montu](https://en.wikipedia.org/wiki/Montu)  
 𓐍𓈖𓇓𓅱𓅆 [[Moon]]-god [Khonsu](https://en.wikipedia.org/wiki/Khonsu) chandra  
 
+𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>
+𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]
+𒌋𒌋𒌋 many moons 𒌗 month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖
+![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)
+
+
 Three seasons:  
 𓉐 𓂋 𓏏 𓇳||the month of Peret (Winter)|Peret Partir Wintir  
 
 # 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw week, decan  
 Three weeks of ten days [[𒌋𒌋𒌋]] = month	(as in China)  
 
+
 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
+
+[[𒌍]] ušu₃ thirty, 30 •eš₅u 𒐈×𒌋 3×10 (eš₅ “three” * 𒌋 u “ten”)  
 
 [[𒀭]]𒌋𒌋𒌋 Sun 三 Sin [[☾☾☾]] [[moon]] ⇔ somnus (sleep) [[𒈨𒌍]] [messen](Measure)  
 

@@ -1,13 +1,18 @@
 [𓋊](𓋊)  
-𒌋𒌋 MAN Min/Menes/Amun/Admin: King 𒈗  
-𒌋𒌋𒌋 moons  
+
+𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>
+𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]
+𒌋𒌋𒌋 many moons month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖
+![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)
+
 𓀀 man  
-𓀀 man@Pers me,my,mein,mine  
-𓀀 𓀀 𓀀 man,men,human  
+𓀀 𓀀 men man@Pers me,my,mein,mine  
+𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠
 
 𓍘 𓇋 𓅆  …tor …tian (s)tan ton  
 𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman |  
 
+man=bir 1
 men=vir  
 man=wir  
 Mensch=Warrior  

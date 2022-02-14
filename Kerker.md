@@ -8,6 +8,9 @@
 [[𒋢]]𒂡𒂡 /šeršer/, “chains“ @ Kerker
 [[𒉠]]𒂡𒂡 /šeršerratu/ “chains”
 
+𒆠𒌵  (ki-uri /Kiuri/) Akkad , land of Akka[de](2)  <> Kerker
+
+
 <?> "Gorky" горький "bitter"  
 <?> 𓋴 𓂋 𓅾 Graus [[fear]]  
 <?> 𓋴 𓂋 𓅾 Garaus machen? carouse "gar austrinken" rly? ⇔ carrousel -- [[bad]]  

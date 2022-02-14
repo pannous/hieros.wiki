@@ -15,6 +15,9 @@ ma- Austronesian adjective prefix:  malakí  = long / mega, maiklî = klein
 ma- Arabic noun prefix =>  
 ma- Turk noun prefix  
 
+-ma akkadian suffix (oblique) [[𒌝]] um 
+𒁾𒊬 dubsar, “scribe” #ṭupšarrum 
+
 Ma as question particle  
 ⲙⲏ      🇬🇷 interrog. do?, did?; whether < “really?” “verily?” :  
 ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]  
@@ -36,6 +39,7 @@ ubiquitous noun-prefix and suffix µ ⇔ ma  ⇔ [[mes]] ⇔ [[ism]]
 [[µ]] **umu**kara = 𓐍 (black@Bantu)  
 Sanskrit संस्कृत sáṃskṛta- sáṃ:[[sym]] zusammen kṛta 𓂓 (sic) nominally संस्कृतम्, saṃskṛtam  
 
+ⲥⲧⲏⲑⲟⲥ stēthos => ⲙⲉⲥⲧⲉⲛϩⲏⲧ mestenhēt (chest, thorax)
 
 noun prefix 'um' : a, an, ein, one  
 

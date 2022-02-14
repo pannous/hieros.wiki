@@ -67,8 +67,8 @@ DU2	|	[[𒌅]]  | Du
 DU3	|	[[𒆕]]  | do  
 DU6	|	[[𒇯]]  |  
 DU7	|	[[𒌌]] | 𒌓 day: distant time  
-DU8	|	[[𒂃]]  | duo 𓏏𓏏 tits  
-DUḪ	|	[[𒂃]] |  
+DU8	|	[[𒂃]]  | duo 𓏏𓏏 
+DUḪ	|	[[𒂃]] |  dudh=tits 𓏏𓏏 
 DU11	|	[[𒅗]]  | dice  
 DU12	|	[[𒌇]]  | stark ⇔ 𒆕 do  
 DU17	|	[[𒉈]]  | der ⇔ [[ante]]  

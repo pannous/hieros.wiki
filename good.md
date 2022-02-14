@@ -1,17 +1,21 @@
-# good < grand / great < akkurat  
+# good < grand / great < akkurat  𓅜 𓐍 𓏏
 
 𒆯 KU7 / KUD good  
 𒄞 GUD 𒋭 good #LAL  
 𒋫 TA  𒋭 [[top]]  
+
+𓐍 𓅜 𓏏 𓏥 | what is good, profitable, useful | great  > GUT agade ⲁⲅⲁⲑⲟⲥ agathos अच्छा acchā (m)ächtig [[Macht]]  
+𓐍 𓏏 | all well and good | GUT < GREAT < akkurat ++  
+𓐍 𓏏 𓆑 | with,according,… | κᾰτᾰ́  (against, towards, into … ) ⋍court ⇔ gratia… ?  
 
 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 accurate, accordingly  
 
 𓐍 𓈖 𓏛 𓄤 | good | grand ⇔ great 𓐍 𓅜 𓏏 𓏥  
 𓐍 𓈖 𓏛 𓄤 | good | [[con]][[fair]] 𓄤 𓆑 𓂋  
 
-𓐍 𓅜 𓏏 𓏥 | what is good, profitable, useful | great  > GUT agade ⲁⲅⲁⲑⲟⲥ agathos अच्छा acchā (m)ächtig [[Macht]]  
-𓐍 𓏏 | all well and good | GUT < GREAT < akkurat ++  
-𓐍 𓏏 𓆑 | with,according,… | κᾰτᾰ́  (against, towards, into … ) ⋍court ⇔ gratia… ?  
+𒅆𒂟 sig₅, sag₁₀ “to be good” 𒅆 𒂟 <> 
+𓋴 𓐍 𓅱 𓂧 𓏛 𓏥 | enrich
+
 
 𓊹 𓄤 | the good god |  
 𐌲𐍉𐌸𐍃 gōþs 𐌸𐌹𐌿𐌸𐌴𐌹𐌲𐍃 þiuþeigs ⇔ [[Goth]] ⇔ [[Kurd]] კარგი ḳargi  

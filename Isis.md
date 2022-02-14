@@ -10,7 +10,7 @@ Alternative forms
     𒌋𒐊 (15)  
     𒀭𒌋𒐊 (d15)  
 
-𒀭𒈹 (dIštar) [DINGIR.INANNA]  
+𒀭𒈹 (ᴰIštar) [DINGIR.INANNA] 𒎍
 
     (logogram) Ishtar  
 

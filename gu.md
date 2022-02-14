@@ -1,0 +1,12 @@
+# gu
+
+𒄖   GU
+𒄘   GU2
+𒄞   GUD
+𒄢   GUL
+𒄣   GUM
+𒄥   GUR
+𒄧   GURUN
+𒄨   GURUŠ
+𒄦   GUR7
+

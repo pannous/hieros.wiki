@@ -1,5 +1,7 @@
 # Ashur <> [[Shar]] 
 
+𒀭𒊹 Aššur  
+
 𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒃻 𒋩 𒉻 šar Ašur [[Ashur]] 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK
 
 [[𒀸]] [[𒐼]] AS+SAR = [[𒋩]] Ashur / Assyr 𒃻  

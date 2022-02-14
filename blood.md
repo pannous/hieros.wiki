@@ -3,7 +3,7 @@
 𒄭𒈨𒁕 (ḫe-me-da /ḫemeda/) pink, purple ⇔ adam  
 𒄭𒄭 ḪE.ḪE **blood**  
 
-𓂧 𓈙 𓂋 𓂐 “blood” *ᵟésHr̥ @PIE dúšr *h₁ésh₂r̥ असृज् asṛj ēshar 𒂊𒌍𒄯 e-eš-ḫar 𒅘 úš 𒁁 uš₂ √red 𒁱
+𓂧 𓈙 𓂋 𓂐 “blood” *ᵟésHr̥ @PIE dúšr *h₁ésh₂r̥ असृज् asṛj ēshar 𒂊𒌍𒄯 e-eš-ḫar 𒅖 𒄯 𒅘 úš 𒁁 uš₂ √red 𒁱
 
 [[𒍖]] => [[𒁁]] uš₂ “blood” MUNSUB ματώνω matóno 𒄷𒄭 dāmu adam
 

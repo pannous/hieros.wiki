@@ -8,6 +8,8 @@
 [[𓍱]][[𓍶]][[𓍲]] Schnur ≠ [[𓍵]] maschen ma.ocean 𓋳 𑀫 ma  
 [[𒊺]] ŠE [[𒊬]] ŠAR  
 [[𒋁]] ŠEŠ2  
+[[𒋗]] ŠU su (she,his) 手 shǒu hand  
+[[𒋙]] ŠU2 𓋴 su zu ihm 𓆑  
 
 ŠA | sign | meaning  
 --|------|---------  

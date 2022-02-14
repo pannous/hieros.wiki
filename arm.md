@@ -25,3 +25,7 @@ The Ɣ component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could al
 
 * 𒄿𒁺 (idu) youd [[又]] <  
 * 𒆏𒁍 kappu Hand:Kappe ⇔ carpe,grap  𓆑𓐍𓂝[[𓂬]] packe- fetch Faust fist  
+
+кул kul <> knie=Kehle
+
+

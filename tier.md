@@ -17,3 +17,5 @@ tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher
 tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu 驼 tuo(r) chirp  
 
 •ṭaygh ⇔ duck?  
+
+𒌉 TUR tochter [[tier]]

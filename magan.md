@@ -1,3 +1,5 @@
+𒈣𒃶 Magan & Meluhha (𒈨𒈛𒄩)
+
 Magan : Margiana?  
 Magan : merchants from the southern seas  
 Magan : oman  (ƒ?) jeman amun ⇔ dilmun [[𒉌]]𒌇𒆠  

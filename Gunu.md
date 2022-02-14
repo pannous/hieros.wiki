@@ -1,4 +1,6 @@
-𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ gunû ⇔ 𒋗 šu 𒀼  <> [[šešig]] [[tenu]] [[nutillu]]
+𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒀼  <> [[šešig]] [[tenu]] [[nutillu]]
+
+𒑏 𒑐 𒑑 𒑓
 
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 

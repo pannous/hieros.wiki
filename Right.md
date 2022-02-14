@@ -1,7 +1,10 @@
 # right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
+[[arm]]
 
 𒍠   imittu <> [[Maat]] ™
 𒍠   imittu ܝܡܝܢܐ   yammīnâ የመን  yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west ) 
+
+𒍠 <> 𓂋 𓏠 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side |
 
 
 𓐤 𓂋 𓏤 𓇋 𓏏 𓇋 | judge | √right

@@ -32,7 +32,7 @@ phone|sign|meaning
 GA	|	𒂵| carry  
 GA14	|	𒅗| gueule kǒu 口 KU  
 GA2	|	𒂷| Gwo Ego, come  
-GAB	|	𒃮|  chest?  
+GAB	|	𒃮 |  "breast, chest; frontier"
 GABA	|	𒃮| Grab  
 GAD,GADA	|	𒃰| coat √cut  
 GAG	|	𒆕| dig?  

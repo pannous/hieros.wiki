@@ -9,7 +9,7 @@
 טבא ṭābā  
 טוב טוֹב tov   (to be good)  
 ܛܵܒ݂ܵܐ ṭābā  
-𒄭 DUB [[top]] 👌  
+𒄭 DUB [[top]] 👌 𒋼
 𒋫[[𒄭]] ṭābum “pleasant”  
 [[𒋭]] top ţābu (good)  
 𐎉𐎁 ṭb, “good”  

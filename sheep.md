@@ -1,3 +1,5 @@
+# sheep < [[capre]]
+
 [[𒃢]] = 𒉺 PA 𒂷 GA Bock (ram)  
 [[𒃢]] = 𒂷 GA 𒉺 PA كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš capricorn “sheeps” sheepl SILA4 !! <<<  
 
@@ -8,6 +10,9 @@ capo (“head”) ⇔ Schopf ⇔ sheep/Schaf
 caprice ⇔ surprise rise  
 
 𓇬 𓈋 𓏌 | goats | goayr gavr caprã chèvre 𓈉 ⇔ 𓈋 gorge > каир kajir քաղ kʿał  
+
+𒃮𒊏 KAB.RA gab2-ra #kaparru herder 
+𒃮𒁇 KAB.BAR gab2-bar #kaparru herder 
 
 𒃢 SILA₄(PA𒉺) > sheep ⇔ sleep  
 

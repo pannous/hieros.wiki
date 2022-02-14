@@ -4,6 +4,10 @@
 [[𓀜]]  
 
 
+-DO as suffix [[do]] 𓂞 𓂡 𓀜
+𒃮𒁀𒀠 ga-ba-al gabal "a fight" Akk. qablu?
+𒃮𒁀𒀠𒆕 "to be hostile, to challenge"
+
 DO [[𓂡]][[𓂞]] [[𓂦]] [𓀝](𓀝) 𓂩 𓂫 𓂧 done [[don]] [[tun]] [[𓂓]][[tum]] kartam suffix vs [[make]]  
 DONE⋍ -ed -id suffix @ Kush 𓂞 DO  
 DOING 当 dang1/dang4  

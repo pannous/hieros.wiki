@@ -1,6 +1,7 @@
 [𓇳](𓇳) ray,rad²  
 
-[[𒆷]] LA ⇔ RA [[𒊏]] [[𒋃]] ra.ṭu [[𒂆]] right, derecia
+RA [[𒊏]] <> [[𒆷]] LA 
+[[𒋃]] ra.ṭu [[𒂆]] right, derecia
 
 R  
 phone|sign|meaning  

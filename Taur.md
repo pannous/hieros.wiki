@@ -14,6 +14,7 @@ Taurᵘˢ Pan-Eurasian wanderword and mega root (Stier Torrero Minotaur, ...)
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]] [[𒄞]] gudeal үгеҙ ügeð  
 𓏏 [[Teil]] 𐌲𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽 geteilt [[Çatalhöyük]] çatal "fork" [[cut]]  
 
+
 [[𓇼]] tauraro stern ⇔ Stier taur 𓃾  
 
 Interestingly but unsurprisingly, Egyptian has the longest roots:  
@@ -22,6 +23,11 @@ Interestingly but unsurprisingly, Egyptian has the longest roots:
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > ta phallus > al phallus > alpu bull बैल bail віл  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > team-pair  
 𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  Tapaïn > boyinturuq boyunduruk  
+
+Feminine form of Taur:
+ⵜⴰⴼⵓⵏⴰⵙⵜ tafunast <> Tapir
+Hebrew: תורתא‎ f (tōrtā, tōrto) Taur+ta
+Syriac: ܬܘܪܬܐ‎ f (tōrtā, tōrto)
 
 𓋴 𓌳 𓄿 𓅓 𓃒 | wild bull | 𒄞𒌉 šulum  ⇔ Sturm / storm  
 𓋴 𓌳 𓃒 | wild bull | Stier [[𓂹]]  
