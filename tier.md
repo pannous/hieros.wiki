@@ -1,5 +1,11 @@
-𓂧𓂋𓄛 Tier [𓄛](𓄛) θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu / [[𓅂]] ty[[w]]® طير (ṭīr) [🐦 bird](bird)  
+[[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu / [[𓅂]] ty[[w]]® طير (ṭīr) [🐦 bird](bird)  
 tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
+
+[[𓅂]] tyw طير (ṭīr) ܛܝܪܐ (ṭayrâ) طَائِر (ṭāʾir) тиртя (tirtya) 鳥 とり tori Tier = bird >  
+tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu 驼 tuo(r) chirp  
+
+
+
 𓄛 deer ma.der : amuder @ Berber  
 
 𓀫 ɗaura = tie @ Hausa ⇔ [[dura]]  
@@ -13,9 +19,13 @@ tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher
 [𓄛](𓄛) tail = posterior պոչ 	počʿ 	Puschel 	pɔt͡ʃʰ  
 πετεινόν piteri ɸatar പറവ పిట్ట (piṭṭa®) putnys Puten Puter bird 𓊪Tier Opteri(x) ob.Tree  
 
-[[𓅂]] tyw طير (ṭīr) ܛܝܪܐ (ṭayrâ) طَائِر (ṭāʾir) тиртя (tirtya) 鳥 とり tori Tier = bird >  
-tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu 驼 tuo(r) chirp  
-
 •ṭaygh ⇔ duck?  
 
 𒌉 TUR tochter [[tier]]
+
+
+𒁕[[𒁯]]𒄷   da-dar mušen [[𓅂]][[𓅓]] 
+𒀀𒁯𒁯𒄷  a-dar-dar mušen 𓄿𓅂𓅂𓅓  
+𒀀𒁯𒁯𒊏𒄷 a-dar-dar-ra mušen  "a bird"
+
+𒀀𒁯𒄸𒄩  a-dar-hub2 ku6  "a fish"

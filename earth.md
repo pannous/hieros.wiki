@@ -3,6 +3,8 @@ The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ �
 𓇯𓏏 air.[de](tenu)  
 󴃙 earth  
 
+𒆠𒁴 KI.tim Kurtum > Erden ‘earth’
+
 [[𒆠]]𒅁𒊏𒀜 𒅕𒁉𒂊 ki-ib-ra-at er-bé-e-em 𓎟 urbis & orbis > kur पृथिवी pṛthivī [whole](pan) earth  
 
 Mutter Erde : mud mother earth [[cosmos]]  
@@ -23,7 +25,7 @@ Permutations may represent different states, variants or branches of a root, e.g
 𓄿 𓎛 𓏏 𓈇 | field, arable land, earth, mound | aHrth⋍acres  / fld: field  
 
 
-𒅕𒁉𒂊 er-bé-e uribis > earth < [[yard]] jørðin [[garden]]  
+𒅕𒁉𒂊 er-bé-e uribis urbis orbis > earth < [[yard]] jørðin [[garden]]  
 الأرض el-ʾarḍ  
 אֶרֶץ 'érets כַּדּוּר הָאָרֶץ [kadúr](kur) ha'árets  
 Երկիր Er[kir](kar) Γῆ Gê [[Geo]]  

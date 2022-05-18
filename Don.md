@@ -6,6 +6,9 @@
 
 𓇮 𓏙 𓏏𓏏 𒁷 DON (give) 𓂞 dual  
 
+𒁕𒄿𒉡 da.i.nu
+𒁲𒂗 di.en
+
 Don < दरिया dariyān > [[Rhein]]  
 Don = PIE Water God @Damaskus?  
 Donau Don.Venus Danube [[𓋞]][[𓋟]] Don.Ister ♀ 𖧂 POON pons?  

@@ -12,3 +12,7 @@ TAL 𒊑
 TAL2    𒉿  
 TAR2    𒁯  
 TA as feminine component in 𒊩𒌆 ⋍ 𒎏 NIN(TÚG) 𒎐 NIN9 𒊩𒆪 MUN.DUR 𒊪
+
+
+𓅭𓇳 putra पुत्र (son) => 
+𓅭𓏏𓁐 putri পুত্ৰী (daughter)

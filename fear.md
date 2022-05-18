@@ -1,5 +1,7 @@
 # fear  
 
+𒁄𒄩 pal-ḫa peur fear 怕 pà(hai)
+
 𓋴 𓂋 𓅾 Graus  
 𓋴 𓂋 𓅾 gorky qorxu ҡурҡыу *kork@Turk ⇔ [[Kerker]] [𓂓](𓂓)[[𓊖]]  
 𓋴 𓂋 𓅾 ჴერლʻომ qerlʻom  

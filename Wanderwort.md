@@ -40,11 +40,18 @@ some prominent examples are:
 
 𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר santér 𒅾 sum چەناگە çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 
-𓉐𓂋𓏏𓏯𓌾𓏥 fruit פירות peyrót פְּרִי pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
+# [[fruit]]
+𓉐 𓂋 𓏏 𓏯 𓌾 𓏥 fruit פירות peyrót פְּרִי pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
 
-𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ jord [[Geo]]rd [[Kur]]t court ground (h)[[acre]]  
+# [[Earth]]
+𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ אֶרֶץ 'érets jord [[Geo]]rd [[Kur]]t court [[ground]]
+𒅕𒁉𒂊 er-bé-e uribis urbis orbis > earth < [[yard]] jørðin [[garden]] [[guard]]
 
-corn / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥  
+# Acker ≈ [[acre]] अज्र ájra agrar ἀγρός agrós  Italic *agros *h₂éǵros Hecke  
+𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ [[KUR]]  
+𒀀𒃼 a-gar3 𒅊 agar4  𒇋  agar2  𒆻  agar3   #ugāru Acker “meadow”
+
+[[corn]] / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥  
 
 𓊨 qursi 𒄑[[𒄖]]𒍝 GU.ZA kussī chaise כורסיא kursəyā कुर्सी kursī كرسي καρέκλα karékla **chair**  
 𓎛 𓊨 𓏏 𓆱  cadira / [[kur]][seat](sit) θᾶκος sthâkos [sit](sit)[[al]]  Stuhl стол  
@@ -123,7 +130,8 @@ Wanderwords not directly familiar to the English ear:
 
 
 Other wanderworts not attested in Egyptian: ?  
-𓌳𓍿𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  
+𒌋𒀜 gir kīru > kiln vs 𓏏 𓍔 𓄿 𓉐 | kiln | áith < भट्टा bhaṭṭā / 𓏏 𓍔 | kiln | تون tun @PERS+++ < therm
+𓌳 𓍿 𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  
 
 [[𒆠]]𒍇 •Türgang /takkannu, dakkannu, dukkannu/ dais/shop  דּוּכָּנָא dukkānā “dais” ཚོང་ཁང tshong khang  
 𒆠𒍇 Tüchtigkeit **Tech** (business) туька tykə  

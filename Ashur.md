@@ -2,7 +2,12 @@
 
 𒀭𒊹 Aššur  
 
+𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻
+
 𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒃻 𒋩 𒉻 šar Ašur [[Ashur]] 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK
+
+
+𒀾𒋗𒊏𒅀 Aššūrāyu Ἀσσυρία Assuría Assyria
 
 [[𒀸]] [[𒐼]] AS+SAR = [[𒋩]] Ashur / Assyr 𒃻  
 [[𒉻]] Sukulente  

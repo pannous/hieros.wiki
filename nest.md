@@ -1,12 +1,12 @@
 [[𓅹]] [𓅸](𓅸)  
 
-𓊃 𓈙 𓈙 𓅹||nest|cynesšos knossos / knosth ⇔ genesis gneiss ⋍ kük-nester  
-𓊃𓈙𓏮𓅹 nest = zhnízdo    nestor ⇔ insel = Ei-Land / knostho⇔  
-𓊃 [[𓈙]]||nest|cynester !  
-𓈙 𓈙 𓅸||nest | 𓈙 = [[𒎎]] NA(Tᶥ) [[𒉌]][[𒌓]] NI+zT nît ⇔ nation  
-𓈙 𓈙 𓉐||nest | petr(stone) :  
-𓅸𓉐||nest|ბუდე Bude [[𓉐]] pesä আবাস abaś բույն buyn (nest)  
-𓅸𓉐||nest| ⲃⲏⲃ m. cave, hole, den, nest << Bab(ilon)  
+𓊃 𓈙 𓏮 𓅹  |  nest | zhnízdo Genist
+𓊃 𓈙 𓈙 𓅹 | nest| •cynesšos #qinnu [[𒇦]] [[𒆼]]
+𓊃 𓈙  | nest| cynester Genist 
+𓈙 𓈙 𓅸 | nest | 𓈙 = [[𒎎]] NA(Tᶥ) [[𒉌]][[𒌓]] NI+zT nît ⇔ nation  
+𓈙 𓈙 𓉐 | nest | petr(stone) :  
+𓅸𓉐 | nest|ბუდე Bude [[𓉐]] pesä আবাস abaś բույն buyn (nest)  
+𓅸𓉐 | nest| ⲃⲏⲃ m. cave, hole, den, nest << Bab(ilon)  
 
 
 ⲙⲟϩ 	 	m. nest, brood of young, *MNəst ⇔ Mose  
@@ -17,10 +17,11 @@
 [[𓌳]]𓅱 new niǎo 𓌳𓌈𓃲 niú 牛  
 
 
-𓇋 𓂧 𓎛 𓅱 𓅹 𓉐||marsh - nest|[[Wasser]] nest vidrheru  ⇔ vita  
+𓇋 𓂧 𓎛 𓅱 𓅹 𓉐 | marsh - nest|[[Wasser]] nest vidrheru  ⇔ vita  
 island = ida @ Turk 岛	dao3	⇔ dell tell tyr dyr:bird 洲	zhou1  
 
-𓈀 𓈇 𓏤||island| ⲛⲏⲥⲱⲥ ↔ ⲛⲏⲥⲟⲥ / ⲙⲟⲩⲓ Naucos/Mauri:  
-𓇉 𓄿 𓅱 𓏏 𓏥 𓎟 𓈓||(the Aegean) Islanders| Nauticallis ⇔ Naucratis  
-𓇉 𓅱 𓎟 𓎟 𓎟||(Aegean) Islanders, Isles  
+𓈀 𓈇 𓏤 | island| ⲛⲏⲥⲱⲥ ↔ ⲛⲏⲥⲟⲥ / ⲙⲟⲩⲓ Naucos/Mauri:  
+𓇉 𓄿 𓅱 𓏏 𓏥 𓎟 𓈓 | (the Aegean) Islanders| Nauticallis ⇔ Naucratis  
+𓇉 𓅱 𓎟 𓎟 𓎟 | (Aegean) Islanders, Isles  
 
+nestor ⇔ insel = Ei-Land / knostho ⇔  <?>  ! knossos / knosth ⇔ genesis gneiss  𓈙 

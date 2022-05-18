@@ -1,7 +1,38 @@
+𓎡 𓄿 𓅱 𓃾 cow!  
+
 [[𓃾]][[𓄚]][[𓃽]][𓃖](𓃖)  
 
-𓇋𓎛𓃾 OX Viech  
+𓇋 𓎛 𓃾 OX Viech  
 
-𓎡𓄿𓅱𓃾 cow!  
+𓇋 𓎛 𓏏 𓃒 | cow | oXer-Tier
 
 𓋴 𓌳 𓃒 گاو نر gâv-e nar ⇔  
+
+𓐍 𓊃 𓂸 𓏏 𓃒 | cow | gras-cattle / Kaspien
+
+𓋉 𓐍 𓏏 𓃒 | cow | 
+
+𓈞 𓏏 𓄰 | cow | gastēro@Stier <> gudea
+
+𓈞 𓏏 𓍕 | cow | 
+
+𓈞 𓏏 𓏯 | cow | cattle 
+
+𓈞 𓏏 𓃒 | cow | Stier, 𓈞 [[Taur]]
+
+𓏠 𓈖 𓂝 | milch cow | 1. gNiú 牛 / 奶 nǎi <
+𓏠 𓈖 𓂝 𓏏 | milch cow | 奶龆 nǎitiaor 牛𓄛𓃒 > taura > шура šura saure sour milch 𓏏? weak!! ---
+𓏠 𓈖 𓂝 𓏏 | milch cow | mentaur gNiútir牛𓄛 ->   <> Minurta > milch M.L.X 
+
+𓎼 𓍢 | Gw-Bull | Ka-bull/cow 𓃽𓃖𓃔 ++
+
+𓎛 𓊨 𓏏 | (divinity) a cow goddess | Hestor / Hathor / Castra / ¬Cassandra
+𓎛 𓅭 𓏏 | (divinity) a cow goddess | Hathor / Hadough Tei ?
+
+𓋴 𓄜 𓏏 𓃒 | dappled cow | Stiert≠Stute <<++?
+
+𓋴 𓃀 𓈖 𓏏 | cow in suck | ?
+
+𓄤 𓂋 𓏏 𓃒 𓏥 | cattle | parade פָּרָה pará > bull 
+𓄤 𓂋 𓏏 𓃒 𓏥 | cattle | baqara بَقَرَة   > bugh bos βοῦς boûs vacã vache busca vacow گاوَ gâva گوک gúk ગાય gāya
+𓄤 𓂋 𓏏 𓃒 𓏥 | cattle | karóva каро́ва αγελάδα > গরু (gôru) গাই (gai) ~ gut 𓄤 Gudea

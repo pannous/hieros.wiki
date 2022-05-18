@@ -4,6 +4,8 @@
 dual [[𓏏]]𓏏 [[Teil]] 𓄜 𓄛 < [[tear]] [[track]] [[drag]]  
 dual vs duan 𓌢 𓈖 𓏌 𓏲 𓀀 𓀀 counterpart contestants companion ⇔ twin [[𓌢]] [[2]] [[dual]] ↔  
 
+𓈋 dule = sky @ Fula
+
 𒌇𒆕 DU 2 𓏙𓇮𓏚 DURA 3
 
 [[𒁲]] DI [[𒉌]] DIG 

@@ -37,3 +37,5 @@ cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ hu
 
 
 [[𓁿]] raye / rain ⇔ [[cry]]  
+
+𒃰𒋺𒋛 akkil 𒀜𒆤  akkil2  "noise, cry, clamor, uproar battle cry lamentation" #ikkillu rigmu tanūqātu šīsu

@@ -2,8 +2,13 @@
 
 [[𓂓]] •dvrkar / kvrkar  
 
+𒀉𒅍 a.gur₃ worker <> 𒀀𒅍 a-gur₃ "a carrier" a.il2 (sic) 
+
+𒀉𒊨 #manahtu a2-kuš2  "toil, labor" => "weariness, fatigue"
+
 𓇋𓇩𓋴𓉐 workshop وَرْشَة warša  
 𓇋[[𓇩]]𓊃𓉐 ἐργαστήριον ʷergastḗrion  [[werk]][statt](st)  
 
 [[𒆠]]𒍇 = corridor 𓂓𓉐𓏤 ⋍  
 [[𒆠]]𒍇 = 𓍿𓅱𓊍 τέχνη [[TECH]]nik / [takkannu](https://en.wiktionary.org/wiki/%D8%AF%D9%83%D8%A7%D9%86#Arabic) Türgang  
+

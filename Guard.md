@@ -3,7 +3,10 @@ guard ⇔ [[se]]cure
 [kudurru](https://en.wikipedia.org/wiki/Kudurru) גדר gader Gatter fence ⇔ [[guard]] [[𓏘]]  
 √cure ხურავს  xurɑvs  secure বন্ধ করা bôndh kôra סָגַר sagár 𐎒𐎂𐎗 sera къовла  qʼɔ͡ʊlə     аркра   ɑrkʼrɑ SHUT  
 
-bind  
+𒀀𒌅 #wardu Wart guard worker slave @ [[Kerker]]
+
+𒄀𒀠 gi.al #kadaru fence
+
 
 𓐍 𓂤 𓏛 𓏮 𓅱 | protect | guard +++  
 𓐍 𓂤 𓏏 𓏛 𓏥 | protection | guard +++  
@@ -14,7 +17,6 @@ bind
 𓈖 𓉔 𓏏 𓏛 𓏥 | (magical) protection | ^^ Nöter  
 𓅓 𓂝 𓎡 𓏏 𓏛 | protection | magicat ma.guard?  
 𓈖 𓉔 𓅱 | the protection (of king's arm) |  
-
 
 𓋾 𓈎 𓏏 | sceptre | ⋍? ḫapṭu > ḫaṭṭu  [[𒄑]][[𒉺]] hattu < guard  
 𓋾 𓈎 𓏏 | sceptre | კვერთხი ḳvertxi √[[guard]] 𓈎 qvr  
@@ -35,3 +37,11 @@ bind
 
 𒉿𒊏𒀀𒉌    (wa-ra-a-ni)    v.r.ä.n b.r.ä.n' < πῦρ… burn < pyro Proto-Indo-European *wer-: vàrît  wārús վառեմ • (vaṙem)  
 𒉿𒀀[[𒋻]] (wa-a-tar)  water  Luwian: 𒉿𒀀𒅈𒊭 (wārsa)  ⇔ AP,OB = Water! ⇔ WARD [[guard]] !!  
+
+[[𒂼]] 𒀀𒌅  ama-a-tud ama-tu "house-born slave" #dušmû #wardu !! Wart < guard
+
+
+𒄀𒀠 gi.al "reed fencing" #kadaru  𐎂𐎄𐎗𐎚 #gdrt גָדֵר gadér Gatterᵘˢ girðing  gard √[[guard]] огра́да ográda
+𒄀𒀠 gi.al #kadaru > kerít(és) керт kert > cerca ἕρκος hérkos > Hecke Hagen
+𒄀𒀠 gi.al #kadaru > керт kert > জেওৰা  (zeüra)  سُور‎ sūr <>  çit загра zagraž žogs
+

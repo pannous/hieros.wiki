@@ -54,3 +54,5 @@
 ⲉⲡⲉⲥⲏⲧ   adv. to the ground, down-ward (epi-earthst)  
 
 [[ⲓ]]ⲧⲉⲛ        m. ground, earth, dust, rubbish  ⇔ sites  
+
+Ton Thome אֲדָמָה adamá אֶרֶץ érets [[earth]] <  gweryd [[ground]]

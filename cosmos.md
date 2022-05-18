@@ -6,7 +6,6 @@ Trinity [𓈉](𓈉)[𓇾](𓇾)
 All-ness [𓎟](𓎟) were important.  
 Totality 𓏏𓍃𓅓 ⇔ [[Dome]] Tummeln tumult tumulus [temp](time)ora [[𓊃]][[𓊪]][[𓊗]]  tout [[total]] (completeness)  
 
-
 also see [numbers](Numbers)  
 
 0) Null 𓏌 nill none mono primodial mound 'mundo' 𓏌𓏌𓏌𓇯[𓈗](𓈗) Nun𓀭 Amun?  
@@ -36,7 +35,10 @@ The duality of 𓇯 air and earth 𓇯𓏏 is perfectly captured in these forms:
 
 [[𓊖]] cities built "reproducing the model of the [universe](kur)" as described in the Vedas and the Avesta!  
 
-[[𒄭]] GAL > hole whole [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) [[𒆸]] [[口]] kou [[𓎟]] Kuhle vs 🌍 Kugel?  
+[[𒄭]] GAL > hole [whole](𓎟) [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) [[𒆸]] [[口]] kou [[𓎟]] Kuhle vs 🌍 Kugel?  
+
+𓊖 <> 𒌒𒁕 ub-da #arbatu "quarter (of the Universe) " #kibrat urbis & orbis
+
 
 The division of the world into four quarters and Cardinal points is a core part of the Copper King believe system, featuring especially prominently on [painted bowls](swastika)  
  ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/C_Group_bowl.jpg/220px-C_Group_bowl.jpg)  

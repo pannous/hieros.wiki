@@ -22,3 +22,5 @@ SAR [[𒊬]]|[[shar]] 👑 [[𓈙]]𓏤𓈉 garden [[𓋓]]
 ![](https://upload.wikimedia.org/wikipedia/commons/8/8e/Assurbanipal_King_of_Assyria_%28Sumero-Akkadian_and_Neo-Babylonian_scripts%29.jpg)  
 
 𒄊 𒀴 [Shakkanakku](https://en.wikipedia.org/wiki/Shakkanakku)
+
+šarru = Malku (king) in Kassite => [[malik]]

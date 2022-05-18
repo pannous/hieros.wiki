@@ -3,5 +3,6 @@
 [[𒊩𒈠]] NIN 
 [[MUN]] feminine  
 [[UM]] [[𒌝]] woman [[𒌝]]𒈠 Oma  
+[[𒉣]] NUN [[𒉪]] [[𒉩]] 
 
 

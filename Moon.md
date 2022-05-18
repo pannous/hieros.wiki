@@ -13,21 +13,24 @@
 ⲉⲃⲟⲧ  embot mo't month
 
 𓇋 𓂝 𓎛 | moon | IAH #jaḫ => jubilee
-𓇋 𓂝 𓎛 | moon | IAHᵗ wegen ⲁⲃⲟⲧ ɑouːt yad 𓂞 īd 𓎛 θρίξ 𒌗 ITI
-𓇋 𓂝 𓎛 | moon | IAHⁿ wegen जुन jun 𓂝 [[hand]] => june
-𓇋 𓂝 𓎛 | moon | IAHʳ wegen 𓂝 arm 𓎛 hair => year
+𓇋 𓂝 𓎛 | moon | IAHᵗ wegen ⲁⲃⲟⲧ ɑouːt yad 𓂞 īd 𓎛 θρίξ 𒌗 ITI 𓇋 feather ~ ⲉⲃⲁⲧⲉ ~ ⲁⲃⲟⲧ 
+𓇋 𓂝 𓎛 | moon | IAHʳ wegen 𓂝 arm 𓎛 hair => Jahr year ayyur@Berber ma.werzi=>mwerzi@
+𓇋 𓂝 𓎛 | moon | IAHⁿ wegen जून jūn जुन jun 𓂝 [[hand]] => june ый ėihn >
 𓇋 𓂝 𓎛 | moon | IAH #jaḫ YHWH yuè 月⺝ < ᠪᡳᠶᠠ biya@Manchu > ай ay @ Turk ⇔ *āń(k) < •[blank](white)  
 𓇋 𓂝 𓎛 | moon | amunh wegen 𓂟 manu 𓇋 𓂝 𓎛 a'mount [[𓇹]] [[𓇺]] 
-𓇋 𓂝 𓎛 | moon | Khonsu wegen Kante [[𓂝]] 𓎛
+𓇋 𓂝 𓎛 | moon | Khonsu wegen Kante [[𓂝]] 𓎛 चाँद camd
 𓇋 𓎛 𓅆 | moon god | aher-mon
 
 𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | चन्द्र candra  🌑<🌕 סהרא sahrā! 
+𓐍 𓈖 𓇓 𓅱 𓅆 | Moon-god Khonsu, tenth month of the year |
+𓏅 𓈖 𓏏 𓏮 𓆊 𓅆 | Khenti (a crocodile god) | ~ champsai <> चाँद camd
+
 𒀭 𒂗 𒍪   ჼʰen.ṣú Moon(god) | Sîn 𓇓 𓈖  [[reverse]]
 
 𒀭𒂗𒍪 EN.ZU ⇔ Turk *āńkᵘ
 𒀭𒂗𒍪 EN.ZU ⇔ SU.EN Sîn [[reverse]]
-𒀭𒂗𒍪 ZU.EN Sîn  জোন zün စန်း can चांद cānd चन्द्र candra  
-𒀭𒂗𒍪 SU.EN Sîn စန်း can 月光 ngie̍t-kông (night shine)  
+𒀭𒂗𒍪 ZU.EN Sîn জোন zün စန်း can चांद cānd चन्द्र candra  
+𒀭𒂗𒍪 SU.EN Sîn စန်း can 月光 ngie̍t-kông (night shine) 月 yuen < suen / gun
 𒀭𒂗𒍪 SU.EN Sîn hënë סַהֲרָא sahărā ⲟⲟϩ sahrā  
 
 𒌍 ušu₃ thirty, 30 •eš₅u 𒐈×𒌋 3×10 (eš₅ “three” * 𒌋 u “ten”)  

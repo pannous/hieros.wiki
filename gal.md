@@ -1,5 +1,6 @@
 [[𒃲]][𓅨](𓅨)[𓅪](𓅪)  
 𒉣𒈨 ABGAL sage  
+𒅅 GAL
 
 GAL2    [[𒅅]]  ĝal2
 GAL4    𒊩  

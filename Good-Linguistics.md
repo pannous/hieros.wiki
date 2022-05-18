@@ -45,3 +45,7 @@ corpus of linear A https://sigla.phis.me/#doc:HT%2012
 demotic  
 
 Agade good kyau.de kyau.ma mai kyau make [[eu]]  
+
+### Wave theory and feature distribution
+https://wals.info/feature e.g. 
+https://wals.info/feature/7A#2/4.9/149.8

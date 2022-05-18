@@ -2,6 +2,9 @@ opus [[𓆣]] schaffe shop opera
 
 [[𓂓]] [[Work]]-[shop](opus) 𓇋𓇩𓊃𓉐 𓇋𓇩𓋴𓉐 Werkstatt 𓅡𓎡𓂡  
 
+𒀀 opus #epēšu 𒂊𒉿𒅖
+𒀀 faire [[𒀝]] AK “act” [[do]] [[make]]
+
 [[Caucasian]] verb suffix •opera ɑpʰɑrɑ ɑpʰ ɑrɑ •apra opus ара ɑrɑ ɑpʰ  (vaire,ire)  
 ачаҧара ɑçɑpɑrɑ  at͡ʃʰɑpʰɑrɑ  
 

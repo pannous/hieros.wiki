@@ -15,7 +15,6 @@ track ط ر ق ṭ-r-q דֶּרֶךְ dérekh “[[road]]” सड़क
 
 • Arabic طرق (ṭrq) : Hebrew דרך (drk̠) with Sanskrit ध्रँज् (dʰrãj) (nom.sing. ध्रजस् (dʰrajas)) : Armenian Դարգ (drag) (compare : դուրգն (dourgn) "potter's wheel") [To Drag ; To Pave Way]  
 
-
 [[𒋻]] esirra :  
 𒋻 SILA calla  
 𒋻 TAR track  
@@ -29,6 +28,10 @@ MA.EGIR [[𒈱]] 길 gil ڕێگە rêge орук oruk < سڑک saṛak [[street]
 
 road rodh [[𓈘]] रोड roḍ raster रास्ता rāstā  
 
+drag trag crag carriage
+[[dura]] drag träge
+
 Xeno branches:  
 targa : ⋍channel  
 Tuareg  
+

@@ -6,7 +6,7 @@
 𒀺 ASH KABA TENU  
 𒍻 GE22
 𒀼   
-𒍦   
+𒍦   [[gunu]]
 𒍧   
 𒍭   
 𒀽   

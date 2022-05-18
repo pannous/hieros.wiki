@@ -10,3 +10,7 @@ Arabic بَنَى (banā) (بني (bny) root) : Hebrew בָּנָה (banah) [to 
 
 [[𓊅]] wohnen as verb: 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną.  (dwell) QED ⇔ ναίω [[bu]]naíō  
 [[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- (“to wish, love”). [KF:doubtful/WTF] ⇔ dwell  
+
+
+𒀀𒂵  a-ga •ago "rear" #arkatu ≈
+𒀀𒁀   a-ba •Anbau "a building or a part of a building"

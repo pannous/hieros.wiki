@@ -187,3 +187,6 @@ which led to latin reading:
 𓂋 [[ma]]rub₆ = rot (ruby<>red)
 [[𒌙]]   murub₆ mouth / middle
 [[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])
+
+
+مَوْعِد‎ (mawʿid, “date, appointment”) and Biblical Hebrew מוֹעֵד‎ (môʿēḏ, “

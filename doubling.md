@@ -29,6 +29,8 @@ QED
 𒉠𒂡𒂡 /šeršerratu/, “chains”  𐎌𐎌𐎗𐎚 ššrt ܫܝܫܠܬܐ šēšaltā  շղթայ šłtʿay
 𒋢𒂡𒂡 /šeršer/ зунжур zunžur zinxhir زنجیر‎ zanjir “chains” [[2]] 
 
+𒂷𒂷 ĝa2-ĝa2  = ĝar
+
 
 𓈖 𓌰 𓈖 𓅓 𓌰 𓅓 𓂻||quake, quiver, go to and fro|meander < nean.Mean.do  
 𓏠 𓈖 𓏠 𓈖 𓂻||(earth)quake|meander vs ⇔ za‘za‘a : quake @AR  

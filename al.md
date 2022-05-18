@@ -1,4 +1,4 @@
-𒀠   AL
+[[𒀠]]  AL   "(compound verb nominal element)"
 
 The semitic prefix and suffix al is very recognizable  
 
@@ -15,3 +15,7 @@ AL < -ful FULL -voll  see [𓃾](𓃾) [[α]] al'pha !
 𓃴 gazelle غَزَال ḡazāl < gracefull  
 
 𒃮𒁀𒀠 ba ga-ba-al "a fight" Akk. qablu?
+
+𒀀𒇲  a-la2  "a demon" #alû
+
+𒉄  alla "oak acorn a suppository" #allānu

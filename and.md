@@ -11,7 +11,6 @@ END! used at the end of a list to indicate the last item
 
 𓎛𓈖𓂝 ⲛⲉⲙ [[nam]] nimm=mit ↯ ⇔ 𓅓 𓂟 , 𓅓 𓂝 መኑ [[manu]]  
 
-
 [𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) және jäne han ... see жана [CON](CON) megaroot  
 
 Words for 'and' are often semantically and (in lists) **phonetically close** to words for '[with](with)', match, all, also, as well as, equal, yet, end, finish, close, connection, next, together, twin, simmilar.  
@@ -20,7 +19,7 @@ Words for 'and' are often semantically and (in lists) **phonetically close** to 
 A E I O U J Y [و](و) אי وە  
 C auch och og hag [con](CON) жана cana ac also que ga gar च ca ⲕⲉ ⲕⲁⲓ ⲕⲉⲧⲓⲍⲉ ⲕⲁⲓⲧⲟⲓ ⲕⲁⲓⲥⲓ ⲕⲱⲥ  
 D add އަދި adi + áádóó და da dan denn ⇨ et'too [2](2)  
-E e et  
+E e et 𒀀𒁲 vadi **with** add and 𓎛𓈖𓂝 
 H hen/het/hag/her -𐌿𐌷 -uh 和 hé/hām [𓁷](𓁷) ḥr [𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) ḥnꜥ ⇔ और  
 G ⇨ C  
 I ir իսկ isk ja yet 就 jiù 𐌾𐌰𐌷 jah және jäne  
@@ -34,7 +33,7 @@ R ir اور era और aur ꠀꠞ ar ᎠᎴ ale 然后 ránhòu រួចហើ�
 T て te して shite és et too [2](2) तो to と to ut  
 U [𓍢](𓍢) û un -𐌿𐌷 -uh  
 V [𓍢](𓍢) و væ וְ־ ᡳ fi *FIN  
-W [𓍢](𓍢) 𐤅 wu wie (auch) 와 wa with 및 mit  
+W [𓍢](𓍢) 𐤅 wu wie (auch) 와 wa with 및 mit 𒀀𒁲 vadi **with** add and 𓎛𓈖𓂝 
 X және jäne  
 Y y や ya 与 yǔ  
 Z zu⇨C  

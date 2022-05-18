@@ -1,6 +1,10 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who”  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
 
+𒀉𒊨 #manahtu a2-kuš2  "toil, labor" => "weariness, fatigue"
+[[𒀉]]𒁮 adam   a2-dam "domaine, habitation" #namû
+
+
 manu ⇔ [[nam]] / nimm / nemen / nämlich  
 ⲛⲓⲙ  nim  𓈖 𓅓 𓂝, 𓅓 𓂟, 𓅓 𓂝  “who/what?”  
 ⲛⲓⲙ  nim ⇔ 𓅓 𓂟 𓅓 𓂝  ⲉⲧⲉ-, ⲉⲧⲉⲙⲙⲁⲩ, ete(mmay) (that one who)  <?> ⲁϣ, ⲩ, ⲟⲩ, ⲟⲩⲁⲓ, ⲁϧⲟ⳼  

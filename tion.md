@@ -1,12 +1,12 @@
--[[𓍼]]  
--[[𓏝]]  
 -[[𓏛]] -[[𓏜]]  
+-[[𓏝]]  
 -[[𓌙]] tion -tang -𓏏𓅱𓍱  
+-[[𓍼]]  
 -ition *-tyon -ity -ety ty  
 -ութիւն -utʿiwn -ություն -utʰjun  
 -et[[ism]] -etion -ition  
 -ton -[[tum]] -[[dom]]  
-
+-th slow -> sloth
 
 𓎘 𓅱 𓏝 | inscription |  
 𓎘 𓅱 𓍼 | inscription |  

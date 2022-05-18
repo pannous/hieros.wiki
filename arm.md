@@ -5,11 +5,13 @@
 [[𓂠]] ⋍ 𓂋𓂝 [[𓏌]]𓂝 reach, reich, carry 𓂋[𓂞](𓂞) [[𒂵]] GA  又 YAD 𓂞 ⋍ 及 jí  
 [[𓂦]] [[𒂅]] SAĜ sacred ⇔ 𓋹 sankh:  
 [[𓂡]] [[𒂆]] ṭa [[TU]] [[DO]] > 𓋴 [[Ɣ]]amma Γ Gamma ?  
+[[𓂡]] [[𒂇]] AGA Ecke arc [[𓊋]] agitate
 [[𓂢]] [[𒆷]] LA Elle left  
 [[𓂢]] [[𒆏]] 1. LA Elle left  
 [[𓂢]] [[𒆏]] 2. GÚB grab 𓎼𓄿𓃀𓂢 [[𒆏]]𒁍 kappu carpe 𓎼𓄿𓃀𓂢 [[grab]] right arm [[TU]]  <?> 𓎼𓂋𓍅𓏛  
 [[𓂟]] [[manu]] 𓏠𓈖𓇋𓄿𓂢 a part of the arm [𓂜](𓂜) μάρη márē = arm  
 [[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]]  
+
 
 [𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) [[Hand]] and yet again  
 
@@ -20,7 +22,7 @@
 The correspondences are clearly shifted!  
 One would expect 𓂝⋍𒂅, but 𒂅 is rarely used and clearly corresponds to 𓂦  
 
-The S component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could also be explained via AMS=arm (todo)  
+The S component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could also be explained via 𐌰𐍂𐌼𐍃 AMS=arm (todo)  
 The Ɣ component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could also be explained via [[𐌾𐌰𐌽]] [[gone]] ?  
 
 * 𒄿𒁺 (idu) youd [[又]] <  

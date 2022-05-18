@@ -25,9 +25,15 @@ Geber ࠂࠁࠓࠀ gabra גֶּבֶר géver gŵr(Welsh) > wir/vir
 𓀀 mard muerto 𓅓 𓏏 𓀐 mortal 𓏱 die 𒁁 teuton þeudō pseudo bad [[𒁁]]  
 ɗan Adam mutum = man (adult male) @ Hausa 𓏱 muare > male  
 
+𓅓 𓏏 𓀐 mortal <> 𒇿 ≈ 𒈕 ≈ 𒎉 ≈ 𒁁𒇽 ≈ 𒇽𒃵 ≈ 𒇼 Tote(r) 𒀀𒁕𒈑𒍗 #adda
+
 𓀀 argaz   > aryaz@Tarifit  
 
 𒊩𒈗𒀸 MUNUS... Minne queen  
+
+𓀀 man https://en.wiktionary.org/wiki/man/translations#Noun
+
+ 𒁉 𒌍𒈾𒀸 pesnas •personas
 
 [[𓏠]] 門 mén [[Ménage]] manche many Maß Maat math Mathematik  
 𓆈 SalaMander Echse [[SAR]].[MAN](Menge).[[DAR]] 𓆈   門大 dà  

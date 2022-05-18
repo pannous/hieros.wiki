@@ -2,6 +2,8 @@
 
 [[𐎎]][[𐎉]][[𐎚]] mbeṭt Bett/[[Mat]]te מיטה מִטָּה  
 
+𓊏 𓊪 𓏏 𓉐 | chapel, summer-house, bedroom | … bed
+
 𓎛 𓈖 𓎡 𓏏 𓋳||bed| 𓎛night ᎦᏂᏟ ganitli Nacht…Tuch? NA2 [[𒈿]] [[nest]]?  
 
 𓎛 𓆰 𓈖 𓎡 𓇋 𓇋 𓏏 𓂢 𓋳||bed, bier|shank, Schenke > Senke sänky song 床 cong 床 chuáng !!!  

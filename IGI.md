@@ -1,5 +1,6 @@
 [[𒅆]] eye Auge IGI  
-[[𒅊]] [[gunu]]  
+[[𒅊]] IGI [[gunu]]  
+[[𒅆𒁾]] agrig "housekeeper" #abarakku
 
 -ig < -lich like ⇔ look   adjective suffix  
 

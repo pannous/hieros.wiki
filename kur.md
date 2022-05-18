@@ -15,6 +15,7 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 [[𒄯]] Ḫar  
 [[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú  
 [[𒆸]] [GUR](gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
+[[𒄥]] GUR 
 [[𒆳]] KUR 𓊖  
 
 The central meanings of KUR were:  
@@ -33,7 +34,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí сан սար sɑɾ cerro ܛܘܪܐ kĩrĩma…)  
 [𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
 𓈉 curves ق و س q-w-s [[𓆙]] kurbent 𓐍  
-[𓊎](𓊎) cairn of grain 𓇤  
+[𓊎](𓊎) cairn of grain 𓇤 𓊎 ksar قَصْر qaṣr granary / village
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
 [[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 [[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz [[EARTH]] ⇔ [[half]]  𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ acre  Ἕρση Hérsē "dew"  
@@ -87,7 +88,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓐍](𓐍) gray kara kala[de]: dark color  𓋴𓈎𓂋𓌪 scar ⇔ 𓊿𓊻  
 𓈎𓂋𓂋𓊡  storm (-cloud)|coort कोहरा kohrā.di grottig > cloudy  4 Kur-Winde™ current  
 [𓎼](𓎼)𓎼𓂋𓎛 кар (kar) deaf ⇔ 𓋴𓎼𓂋𓎛𓂢𓏛 secure  
-[𓌗](𓌗) cord,Kord ⇔ 𓋴𓌗𓂋𓎗𓅱𓆓𓏛 secure = 𓋴𓂋𓌗 ⋍ 𓊃𓐍 ⇔ 𓊃𓈎𓄿𓀏𓋹  
+[𓌗](𓌗) cord, Kord 𒆠𒂊 ⇔ 𓋴𓌗𓂋𓎗𓅱𓆓𓏛 secure = 𓋴𓂋𓌗 ⋍ 𓊃𓐍 ⇔ 𓊃𓈎𓄿𓀏𓋹  
 [𓎡](𓎡)𓄿𓀁 care / calm ϥⲁⲓⲣ ⇔ ϫⲓⲛϥⲓⲣ anxiety/thinker ⲱⲟⲩϣ worries  𓇥𓂋[𓄔](𓄔) sentir  
 [𓂝](𓂝) cheiro => care 𓂝𓍯𓂡 careful! 𓁹𓉔𓂋𓏜  𓎔? ⇔ 𓍿𓎛𓅱𓄑𓏥 ?  
 [𓇥](𓇥) Korb / cure / kerker ⇔ carpet?  
@@ -253,12 +254,16 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒆸]] GUR4 (KUR4) groß great 𓋴𓂋[𓃱](𓃱)  𓈎𓄿𓅱𓀠   gir8 (kir3)  
 [[𒋛]] horn (sé=ZI,sú=ZU šu) corner keras *keron! 𒋛 𒋝  
 [[𒌵]] URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu ⇔ 𒃻 šá  city!  
+[[𒅍]] gur₃ carry 𒂵 ga.ri 𒂆 𒊏 𒋃
+𒌋[[𒀜]] gir kīru > kiln  [[wanderwort]]
 [[𒃲]] *Gur [𓅨](𓅨) Gul ⇔ 𒐼 Šar ⇔ 𒆳 KÚR ⇔ 𒃼 Gar  
 [[𒌷]] Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters Γ𒂅𒂆 Gammas  
 [[𒂡]] KESH/KEŠ casa 𒆟 Kreuz! 𓋹 ancearth 𒀭𒆠𒁴 𓃶  
 [[𒍏]] urud Erz (pures) քար kʿar chert kʰɑɾ(z) Quartz stone gur@Albanian !!  
 [[𒊬]] SAR garden / scribe  
 [[𒆸]] [GUR](gur)4 (KUR4) (BIG|GAP!!)  𒆼 Gar HA …  
+[[𒆸]] <> 𒄀[[𒀠]] gi.al "reed fencing" #kadaru  𐎂𐎄𐎗𐎚 #gdrt גָדֵר gadér Gatterᵘˢ кашаа qaşaa √quader 囲い かこい kakoi 
+
 𒆸𒆹𒆺𒆻𒆼𒆽𒆾𒆿𒇀𒇁𒇂𒇃𒇄𒇅𒇆𒇇𒇈𒇉𒇊𒇋𒇌𒇍𒇎𒇏𒇐𒇑𒇒𒇓𒇔𒇕𒇖𒇗𒇘𒇙𒇚𒇛𒇜𒇝𒇞𒇟𒇠𒇡𒇢𒇣𒇤𒇥𒇦𒇧𒇨𒇩𒇪  
 
 𐎣𐎠𐎼 Kurgan ⇨ Kurg Krieg Guerre (k-a-r /kāra/, “army”) Heer Caravan … [ker](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ker-)  κοίρανος 𓐍𓂋𓊤𓇋𓇋𓏏𓀜 (k)war … chariot  

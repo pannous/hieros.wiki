@@ -1,4 +1,6 @@
 [[ur]][[gene]]  
+𒌫 ÚR origin
+𒀭𒌫 ᶞan-ʰur2  "horizon" [[𒀭]][[𒌫]] ʰorigin<>horizon
 
 ⲛⲟⲩⲛⲓ f. root ⇔  [[origin]]  
 [[𒇉]] NAMMA [[𓈖]]	ⲛⲟⲩⲛ (abyss)  

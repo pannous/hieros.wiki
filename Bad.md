@@ -1,11 +1,18 @@
+see [[Bad-Linguistics]]  
+
+[[𒁁]] BÀD blood
+[[𒂦]] bàd baut
 [𓏁](𓏁)  
+
+# bad ≈ bath [[baut]] [[𓊅]]
+[[𒂦]]  baut ⋍ 𓉐[[𒁁]]  in modern form  
+𒀉𒂦 a-bàd ≈ 𒀭𒁁 an-baut a shelter 
+
+# bad ≈ evil
 𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad ⇔ [[bend]]  
 𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]  
 
-𒁁 BÀD blood
 
-[[Bad-Linguistics]]  
-[[𒂦]]  baut ⋍ 𓉐[[𒁁]]  in modern form  
 
 𒌨 ḪUL evil ghoul LEMNU  
 

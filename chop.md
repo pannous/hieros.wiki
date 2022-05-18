@@ -1,5 +1,6 @@
-[𓈕](𓈕)  chop ϣⲱⲡ კეპავს  kˀɛpˀ  
+[𓈕](𓈕)  chop ϣⲱⲡ კეპავს  kˀɛpˀ Balto-Slavic *kop- PIE *(s)kep-
 
+𓋴 𓍿 𓊪 𓍉 𓏛 | cut up (animal) | chop [[𓄗]][[𓄘]]  
 
 
 𓐍 𓃀 𓊃 𓌻 𓂡||hack up (earth)|GRABENz! 𐌲𐍂𐌰𐌱𐌰𐌽 grab  

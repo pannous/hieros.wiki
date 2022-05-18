@@ -62,14 +62,29 @@ Modern concepts of races should be more like a flux balance of clusters in PCA c
 
 Corollaries:  
 
-# anchestors without gene  
+### anchestors without gene  
 
 parents-without-a-trace-paradoxon: With 10^24 combinatorial anchestors, some of them might not have left a single base pair in your DNA, which has only about 6,2 × 10^9 base pairs.  
 
-# caesar-paradoxon  
+### caesar-paradoxon  
 
 Every living human is related to Caesar  (implicit assumtion: successful leaders are very likely to procreate)  
 
-# aborigines-paradoxon  
+### aborigines-paradoxon  
 
 Every living human is related to all Australian aborigines living 2000 years ago.  
+
+# The Web of Life
+
+This bigger picture of 
+
+https://aeon.co/essays/why-evolution-is-not-a-tree-of-life-but-a-fuzzy-network
+
+Quotes:
+«Does data support the hypothesis that species don’t just separate, they also merge? The answer is a resounding yes.»
+«that process of splitting up and merging back together again, and getting a bit of DNA from here to there, that’s happening all the time, in all of the tree of life»
+‘Different pieces of DNA have different gene trees, and you just can’t represent all of that in a single diagram.’
+
+5% - 8% of human genome appears to be from [retro]virus inserts. Thats outside the tree of descent.
+
+![](https://d2e1bqvws99ptg.cloudfront.net/user_image_upload/1898/Picture-1.png)

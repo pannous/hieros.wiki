@@ -1,6 +1,7 @@
 cord, chord, chorda, χορδά  
 Doric Ancient Greek χορδά khordá, “string of gut, the string of a lyre”, Ionic χορδή khordḗ  
 
+𒆠𒂊 cord / thread
 
 yarn garn  
 [[𓎛]]  hernia  

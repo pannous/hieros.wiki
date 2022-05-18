@@ -28,3 +28,8 @@ Estonian: paha
 𓋴 𓂋 𓐍 𓇋 𓇋 𓀁 𓏱 | evil spirit | Schreck! / Gry..?  
 𓊨 𓏏 𓉐 𓊩 | evil case | stater Troy ⇔ ← LEGEND!  
 𓊨 𓏏 𓉐 𓌟 𓈖 𓏥 | evil-case | stadt-thonder  
+
+𒈝𒉌 lumni evil
+
+𒀉𒅆𒌨   a2-hulu "malice" 
+𒀉𒄾𒅅  a2-hul-ĝal2 𒀉𒄷𒌌𒅅 a2-hu-ul-ĝal2  "mistreatment"

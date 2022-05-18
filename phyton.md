@@ -1,5 +1,6 @@
 [𓆑](𓆑)  
 python  
+
 𓃀 𓍔 𓏏 𓅱 𓆙 avoid  
 𓍋 𓃀 𓂻 avoid  
 

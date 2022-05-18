@@ -27,3 +27,5 @@
 𓂧 𓂋 𓀜 | destroy | ⇔ ثبر t̠br ܬܒܪ (t̠bar) [to break, to fract] तपर tapara Persian tᵅpᵅrᵅ  տապար tapar ⇔ topòrъ  
 𓂧 𓂋 𓀜 | destroy | ⋍destroy Troy⇔Treiben! <<<  
 𓂧 𓂋 𓀜 | drive away | drive ++  
+
+𒀉𒁔 a2-bur2 ≈ 𒀊𒁔 ab-bur2 √apart "nook"  

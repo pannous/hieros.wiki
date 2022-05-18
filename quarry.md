@@ -2,3 +2,4 @@
 [[𓉗]]𓏏𓉐 quarry < quartier > 𓎛 𓍿 𓏏 𓉐 Hütte  
 𓈎𓅱𓂋𓏤 quarryman: gold miner   χρυ kyrd⋍[[gold]]  
 𓇋𓎡[[𓀗]] Icarus: quarryman  
+

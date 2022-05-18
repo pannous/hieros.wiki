@@ -123,3 +123,5 @@ ETHIOPIC SYLLABLE TZO	ፆ
 𓈌   Axt Achter horizon  
 
 𓄿 𓐍 𓄿 | stars | acra ⋍ astra !  
+
+𒀉𒋫𒀮𒃻𒉏𒈠 it-ta-nab-šá-nim-ma √iteration ‘occure repeatedly’

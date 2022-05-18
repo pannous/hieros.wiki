@@ -43,3 +43,5 @@ Excessive prefix in myriad similar forms and meanings:
 𓃀 𓍿 𓈖 𓏌 𓅱 𓂝 𓀀 | rebel | Aufständiger ապստամբ apstamb ἀποστάτης apostátēs 𓃀 𓈙 𓏏 𓍔 𓏏 𓅂 𓀐 𓏪  
 
 𓇋 𓂝 pro / [[faire]] ver- verb prefix irregular ⇨ xeno or ø  
+
+𒀭 𒈾 an-na "upper"

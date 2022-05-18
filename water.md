@@ -4,6 +4,13 @@ See [𓈗](𓈗) for egyptian variants
 
 [[𒀀]]𒀀𒋻 µwater 𓈗  
 𒀀𒇉  •iter 𓇋 𓏏 𓂋 𓈘 water (sic)  
+𒀀 𒅎 ᵕa.tu15 •water "wash, bathe"
+𒀀𒋗 𒉀 ᵕa.tu5 •water "wash, bathe"
+𒀀𒀀𒋗𒉀 ᵕa.tu17 •water "wash, bathe" 
+
+𒀀𒌤  a-de2 "flood, flood season, flooding"
+𒀀𒌤𒀀 a-de2-a  √[[water]]
+
 
 𓏲 𓂧 𓎛 𓀜 wa[tern](3) (pour out, pour off) [𓏂](𓏂) 𓈗  
 𓎘 𓎛 𓏌 𓂝 wat[urn](urn) (pour out, pour off) [𓋫](𓋫) 𓈗  
@@ -130,3 +137,6 @@ PISCES ψάρι Fishar	♓
 فِسْقِيَّة or فَسْقِيَّة fasqiyya : fountain, pond from which water gushes  
 
 𓎛 𓀝 𓇋 𓇋 𓏏 𓈗     rain        ⇔ 𓎛 𓃀 𓃀 𓏏 𓈗  
+
+
+ⲱϫⲉϥ ⲱϫⲉⲃ “frost” ϫⲁϥ 𓈗𓈉 [[maim]]@[[kur]] : [[𒈻]]  amagi AMAGI2 𒀀𒈹𒁲 AMAGI3  𒍝𒈹𒁲 AMAGIX  𒀀𒈹𒀀𒁲 “frost”  

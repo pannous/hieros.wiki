@@ -5,7 +5,7 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 |	Person	| Sign	| Suffix 	| Dependent 	| Cognates  
 |----------------|-------|---------------|---------------|---------------  
 1st s. 		|[𓇋](𓇋)	|-ı͗ 	|[𓏌](𓏌)[𓎡](𓎡)[𓍢](𓍢) urkwo, 𓍢𓇋 wı͗  |I,je,ich,[[ego]],•eghwo,we,wo,[𓅱](𓅱),my,me,𒈨  
-2nd s.m. 	|[𓎡](𓎡)	|-qu 	|𓏏𓍢 tu 		|you / thou,tu,Du,thou⋍cou⋍𓍿⋍[[𒍪]] zu [[𒅗]] ka [[𒆪]] ku [[𒆠]] kī  
+2nd s.m. 	|[𓎡](𓎡)	|-qu |𓏏𓍢 tu 		|you / thou,tu,Du,thou⋍cou⋍𓍿⋍[[𒍪]] zu [[𒅗]] ka [[𒆪]] ku [[𒆠]] kī  
 2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,ton,thyn,Deine, [[𒌆]]tu,  
 3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|who,phe,phis,son,sein,su[𓍢](𓍢),[[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
 3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si 𓋴𓏮, 𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
@@ -17,8 +17,10 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 
 The differend casi are related to [[numbers]] :  
 1. [[𒆪]] ek  
-2. [[𒌆]] tu  
+2. [[𒌆]] tu 𓏏𓈖 𒀜𒌅𒉡𒈠 attunuma 
 3. [[𒋗]] su/er … some  
+
+⚠️ 𒆪𒈠 ku.ma 𒁹𒆪 iku “anaku”  vs 𒆪𒉡 kunu 𓎡𓈖 thine 二² 
 
 The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in  
 Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > [[ego]] Ick, Ich, wez (us,our)  
@@ -32,6 +34,8 @@ The compound form 𓏏 𓅱 𓎡 Dich ⋍ تك tak combines t&k [𓏏](𓏏)&[�
 as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 ( Du Dein / Dir Dein / die Deinigen... )  
 
 Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤 (Straßen… children…) -𒉈𒉈 (seine…)  
+
+𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" 3ʳᵈ case <> 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"
 
 Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
 
@@ -140,3 +144,5 @@ The transition between the slightly xenotic second person Du Tu Cu and French vo
 𓆑](𓆑) -φ/sn => Ⱁ   Onu     Onu     О   /ɔ/     Onъ     On  he  
 
 -μαι greek verb suffix ⇔ [[make]] 𓅓[[𓁹]]  
+
+𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" <> 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"

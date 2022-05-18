@@ -6,6 +6,11 @@
 [[𓍈]] measure/nadzer  
 [𓄘](𓄘)  Haxe  
 
+𒂇 AGA axe
+𒂆 AGA3 ax
+
+𒀉𒀸𒃻 a2-aš-ĝar "an ax" a'ašĝar ax = [[axe]] (AE/BE)
+
 𓐍 𓊪 𓈙 𓄗 𓀜 | strong arm, strength, power | CEPS [[Kraft]]  
 𓐍 𓊪 𓈙 | battle-axe | Kerbs > kirvis@Balt kapak +++ chopper чер čer > [[ger]] ⇔ топо́р topór تبر tabar  
 𓐍 𓊪 𓈙 | battle-axe | Kerbaxt > Kerbbeil ⇔ carpal(hand)? •Ker-beil = 𐎣𐎠𐎼 Kar-Beil =  guerrebeil  +++  
@@ -14,7 +19,7 @@
 𓐍 𓊪 𓈙 | battle-axe | chopper kapak <?> топоръ toporŭ  تبر tabar  
 
 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | גַּרְזֶן גרזן garzen +++  
-𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | কুঠাৰ kuthar  கோடரி kōṭari (QA 𓏘 ⋍ 𓈎 TAR) ++?  
+𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | কুঠাৰ kuthar  கோடரி kōṭari [[cut]] (QA 𓏘 ⋍ 𓈎 TAR) ++?  
 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | thadër@Albanian  
 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | •Tarar <?> топоръ toporŭ  تبر tabar the.Beil balta  ⇔ 斧头 pó͘-thâu ++? <<<  
 

@@ -1,3 +1,12 @@
+[[𒌑]] úᵗ wood,food,weed,with
+
+[[𒄑]] 𒀀𒁕𒈣 ĝeš ʷa-da-ma2  "a wooden object"
+𒄑 𒀀𒁯  ĝeš a-dar "a type of wood a plant" #atartu; na-ba-zu-um
+
+𓂝 𓆱 | wooden rod | ast <> [[𓂞]] 腕 うで udé እድ ʾəd et இடது idathu īd yad
+
+𓆱 𓏏 𓏤 | wood, timber, tree, woodland, mast, stick, pole, rod (measurement) | ard <> axt, Esche, rod
+
 փայտ    pʰɑjt   brett > platt > pʰɑjt > wood  
 փայտ    pʰɑjt  >  [[bat]] (stick)  
 
@@ -10,6 +19,7 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 
 𓋴 𓆭 Ⰼ   Gjerv   Gjerv   Ꙉ, Ћ, Ђ     /d͡ʑ/   Djervь, ǵervь   Cherv, Djerv    tree/wood  
 𒄑  ⲥⲟⲓ  mf. wood beam  
+
 
 
 [𓇫](𓇫)			piece of wood ([𓆩](𓆩) chip ϫⲉⲡⲓ vs chop [𓈔](𓈔)[𓈕](𓈕) copper) 𓌛 𓌜 "Khopesh"  

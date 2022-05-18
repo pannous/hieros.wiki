@@ -1,4 +1,4 @@
-# grab  
+# grab
 
 𓂬 𓂫 𓂪  
 𓂬 χούφτα 𓐍𓆑𓂝𓂬𓏤 (fist)  
@@ -9,9 +9,10 @@
 grab ⇔ [[Greif]] 𓅆 غَرْب ḡrb 
 grab ⇔ scratch 𓄿 𓄡 𓂝 𓂷 
 grab ⇔ carve ⇔ scrit 𓆱 𓐍 𓏏 𓌫 𓂡 𓍅 
-grab ⇔ grave (dig,chop)  𓐍 𓏏 𓂷  
+grab ⇔ grave (dig, [[chop]] )  𓐍 𓏏 𓂷  
 
-𓐍 𓃀 𓊃 𓌻 𓂡||hack up (earth)|GRABENz! 𐌲𐍂𐌰𐌱𐌰𐌽 > [[chop]]  
+𓐍 𓃀 𓊃 𓌻 𓂡 | hack up (earth)| grabenz! 𐌲𐍂𐌰𐌱𐌰𐌽 > [[chop]]  
+𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓌸 | hoe | גראָבאײַזן grobayzn GrabEisen PSM
 
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δapht ⇔ perception √*keh₂p- “grab”  κάπτω káptō  
 

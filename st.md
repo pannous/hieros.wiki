@@ -48,3 +48,5 @@ hinstell նստել n[stel](stell) 𐎐[[𐎌]]𐎀 nšᵗả ასწევს
 
 
 set => flat, simple ?    سَادَج (sādaj) *sādag ساده sāda  
+
+𓄿 𓐍 𓄿 | stars | acra ⋍ astra ⋍ ⵉⵜⵔⵉ itri [[ⵉ]] •[[st]] 

@@ -40,3 +40,5 @@ wiktionary says:
 Further etymology is unclear. In the past regarded as borrowed from Byzantine Greek σαράκοντα (sarákonta, “40”), but this etymology is dubious for phonetic and semantic reasons. The older meaning is a bunch of sable pelts. May be related to соро́чка (soróčka); compare Old Norse serkr (“shirt; 200 furs”),  
 
 The problem here is asserting "The older meaning"  
+
+heute hodie hoc.[[day]]

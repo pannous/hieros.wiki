@@ -2,6 +2,8 @@
 
 See [Getae](Getae) [[Gothic]]  [[𒍑]]  
 
+𒄖𒋾𒅎     Gutiim Gutian people <> Kassite "Cissia" Susa  only a few dozen words are known <> Hurrian
+
 Experts of proto-indo-european say that the word GOD comes from gush  
 
 Egyptian offers no evidence here:  

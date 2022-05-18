@@ -8,12 +8,20 @@ vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 
 
 [[𒆳]] kraḍ ŧřaŧa = third [[3]] @ Berber ⇔ kraḍ 𓐍 rad 𓇳  
 
-## krumm [[worm]] Gewürm  
+
+Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus (“curve”).  
+Excessive PIE root *(s)ker “to cut” carve scar scrap scrape  
+
+PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
+
+## krumm krümm [[worm]] Gewürm  
 𓐍 𓆼 𓄿 𓅓 𓂢  bend (arm in respect), bow down  
 𓎡 𓋴 𓎡 𓋴 𓀁 | bend |  
 𓎡 𓄿 𓂓 𓏤 𓆙 karka ⇔ ҡорт qort ʋɔɾtʰ  KAR™ qurd キキㇼ kikir krimb  
 
 𓍬 ᴷWRK/ᴷWND < 𓏲 WR/WN  
+
+[[𒄥]] GUR gyro:turn, bend, wrap, twist, [[wind]] 𓈎𓂋𓊡  kiertää torque στρέφω stréphō 
 
 ## circle  
 စကြာ ca.kra chakra  
@@ -229,8 +237,16 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 krumm ⇔ cramp shrimp  
 
 
-Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus (“curve”).  
-Excessive PIE root *(s)ker “to cut” carve scar scrap scrape  
 
 kräftig ⇔ "rund" ?  
 
+𓐍 𓊪 𓂋 𓂋 [[𓆣]] 
+Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning with /kaɾ/ mentioned at Persian  
+خرچنگ xarčang, “crab”
+カニ kani 蟹 かに kani cancer < granchio < *kankros *karkros [[circle]] <> таңқышаян (tañqışayan)
+
+PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
+[[𓁹]] Glotz глазъ (glazŭ, “ball, eye”) PIE *gʰel 
+[[𓁹]] *köŕ “eye” <> circle
+
+ *gʰel “round, spherical, stone” 

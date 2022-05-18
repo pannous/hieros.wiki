@@ -8,3 +8,5 @@
 𓇋𓈖 𓇋𓅱 𓇋𓏲 𓇋𓂋 [[when]] [[one]] ever  
 
 [[∃]] bereshit > first be /are  
+
+𓏤 on 𒂊 𒉈 e-ne; 𒀀 𒉈  a-ne "he, she"
