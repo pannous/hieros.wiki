@@ -1,0 +1,119 @@
+# metal
+[[𒆬]] KU₃ [[Erz]] 𒍏+𒆬=𒍐 
+[[𓈕]] metal ma.teiln <> tin?
+[[𓌈]]
+
+Metals are part of a syllable carousel, revolving around roots for 'shine'
+
+# [[bronze]] <> [[bright]] vs brown
+𓃀 𓈞 𓄑 𓍖 𓈔 𓈓 
+𓃀 𓇋 𓈅 𓄑 𓊌 𓈓 
+𓃀 𓇋 𓄿 𓈅 𓈞       
+𓃀 𓇋 𓈞 𓊌     
+𓃀 𓈞 𓄑       
+
+# Erz ore 
+ἄρ ⇔ BAR ⇔ bronze 
+ORE 𓂂  
+ORE1 𓈒  
+ORE2 𓃊  
+ORE3 𓃋  
+[[𒍏]] URUDˢ  𒔁  Erz
+[[𒀜]][[𒄬]] #erûˢ Erz ad-hal "copper" Akk. erû
+𓌈 𓋞 ἄργυρος argent silver
+
+𒆬 KU.BAR Kupfer 𒆬 ⇔ •[cure](kur) 4+4 curve corner [[𓊋]] ...  
+
+# [[copper]]
+[[𒆬]] KU₃ Erz 𒍏+𒆬=𒍐  (𒆬> 𒌋 ) ≠ [[𓊋]]
+[[𓈕]] copper chop  კეპავს  kˀɛpˀ   
+[[𒆬]][[𒌓]] •KÙBAR <>
+
+# silver
+[[𒆬]][[𒌓]] KÙ.BABBAR Silber ብሩር bərur  
+𒆬𒌓 kaspum
+𓋠 silver, money 
+𓌈 𓋞 𓈓 | silver, money | bạc bai.jin 白銀 백은 (baegeun) ብሩር bərur
+𓌈 𓋞 𓈓 | silver, money | plata < bright/rupa 𒆬𒌓 kaspum <<  argent արծաթ άργυρ ⴰⵥⵕⴼ cándí نگرہ  monet мөңгн
+
+# [[gold]]
+𓐍 𓋴 𓋞 Kyros χρύσεος gold chryso christ:shine  
+𓋞  [[𒆬]] [[𒄀]] KU₃.GI  
+
+# [[lead]]
+𒀭𒈾 | anna | lead <> aqua [[𒀀]] ?
+
+𒀀 𒃼     | a-gar3    | lead | aqerloq @ Norse
+𒀀 𒈖     | a-gar5    | lead | արճիճ arčič 
+𒀀 𒁈     | a-bar2    | lead | #abārum עוֹפֶרֶת oféret <> *blīwī Blei <> blue-[[black]] :
+𒂍 𒃻     | e2-gar    | lead | qurşun қорғасын qorğasın хорһлҗн <> хар тугалга 'khar tugalga' "black tin"
+𒂍 𒋞 | e2-gar8   | lead | قورقوشم qurquşm > кургаш qurgaş > сурб surb sirb zirêç سرب sorb
+
+𒀀𒈖 𒉿 a-gug2-PI "a metal item" <> արճիճ arčič [[lead]] 
+
+…𒈖/𒁈 gar/par <> կապար kapar <> Blei 𓈔 Beil ?
+
+
+# tin
+𒀭𒈾  an-na "tin or lead" #annaku
+[[𓈕]] [cone](cone) [tin](tin) [𓆩](𓆩)  
+[[𓈕]] #tsa *tza *ts tsc sc 
+
+# iron 
+𒀭𒁇  an-bar "iron" #parzillu 𒁇…
+𒀭𒁇 𒋤  an-bar-sug4  "iron" #parzillu
+
+𓌁 𓅓 𓅱 𓋞 𓈒 𓏥 | fine gold, electrum | 
+𓌁 𓅓 𓋞 𓈒 𓏥 | fine gold, electrum |
+
+# unknown
+𒀭𒋫𒋩𒊏 an-ta-sur-ra "a metal" #antasurrû  𒀭𒋫 anta=upper
+
+
+
+N34 𓈔   scale   ingot of metal             
+W6  𓎵   vessel      metal vessel    
+
+𓏌 𓎛 𓍢 | band (of metal) | kordel
+
+𓎘 𓎛 𓉿 | door of cast metal | 
+𓎘 𓎛 𓊮 | cast (metal) | ?
+
+𓍬 𓏏 𓏏 𓊌 | sheet (of metal) | թերթ tʿertʿ <  *pter- “wing; feather”
+𓍬 𓏏 𓏏 𓊌 | sheet (of metal) | pelti plech Blech про́тивень prótivenʹ <>
+𓍬 𓏏 𓏏 𓊌 | sheet (of metal) | тава tava تابه tâbe
+
+𓋴 𓐓 𓌇 | smite (metal), set up (stairway) | set?
+𓋴 𓐓 𓌇 | strike, strike down, clap (hands), grasp (hand) | s𓐓áche ← strike streichen! stair𓐓+arc𓌇
+
+𓌁 𓅓 𓅱 𓋞 𓈒 𓏥 | fine gold, electrum | 
+𓌁 𓅓 𓋞 𓈒 𓏥 | fine gold, electrum | <> 𓅓𓋞 metal?
+
+
+Metals are part of a syllable carousel, revolving around roots for 'shine':  
+
+[𓋞](𓋞) Nobel 𒀭𒀝 Nabu  
+𓋞 Kyros [[𒆬]][[𒄀]] KU₃.GI  
+𓐍𓋴𓋞  χρύσεος gold chryso christ:shine  
+𓌈𓋞𓈓  ἄργυρος silver a-kyros => argent (money)  
+𓌈𓋞𓈓 𐀀𐀓𐀫 a-ku-ro argentum अर्जुन árjuna արծաթ arcatʿ  ἀργός  
+𓌈 ἄργ Erz [[𒍏]] URUD  
+
+𒆬 KU.BAR Kupfer 𒆬 ⇔ •[cure](kur) 4+4 curve corner [[𓊋]] ...  
+[[𒆬]]𒌓 KÙ.BABBAR Silber ብሩር bərur  
+𒆬[[𒌓]] KU₃.UTU •kvtu فِضَّة fiḍḍa silver  
+𒆬[[𒄀]] KU₃.GI 𓐍𓋴 Chryso gold vs ἄργυρος árgyros vs  
+𒆬𒌓 KU₃.UD  چاندی cá̃dí (Baluchi) cándí نگرہ արծաթ arcatʿ argat < argent ⇔ [güne](shine) 銀 ぎん gin / shirogane  
+[[𒆬]] Kyros Chryseo χρύσεος ⇔ γυρος Gyros 𓐍𓋴𓋞  
+𓐍𓋴𓋞  χρύσεος gold  
+𓐍𓋴𓃀𓂧𓈒𓏥 Kaspian KurSpat (lapiz lazuli)  
+𒆬𒌓 kaspu [[𒍝]][[𒅈]][[𒁍]] ṣarpu 𒆬[𓇳](sarah) silver  
+
+ἄρ ⇔ BAR ⇔ bronze 𓃀𓈞𓄑 ⇔ 𓃀𓂧𓈒𓏥  
+
+𓆓 𓂝 𓏏 𓐎 𓏥||vein (of ore)|žílat , žilka / slot  
+𓍬 𓏏 𓏏 𓈇 𓏤||aroura (of land), sheet (of metal)|  
+𓍬 𓏏 𓏏 𓊌||aroura (of land), sheet (of metal)|⋍winzer?  
+𓋴[[𓌇]]||work (metal)|smith? s'erz_? / ⇔ Schatz  
+
+𒀀𒈖𒉿 a-gug2-PI "a metal item"

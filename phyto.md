@@ -1,0 +1,37 @@
+# 𒇥 phyto botany biota 𒋾
+
+𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota
+
+𒋾 /bih/ vita < biota > [[bu]] TI 𒋾   (𒂗𒋾𒅋     Ebih-Il e-bih-il EN-TI-IL)
+
+𒇥 bu4 phyto botany 𒌑𒀀𒇥𒋙 “plant”
+
+𓆹 bud botany Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
+
+phyto plant :  
+𓆰 բույս buys bush  
+𓆰 بیتکی bitki  
+𓆰 نَبَات [na](article)bāt ⇔ 𓅘𓎛𓃀𓏏𓆸  
+
+𓃀 𓅡 𓄿 𓏏 𓆰 | bush, wisp (of corn) | bush ⇔ Bund!?  
+𓃀 𓅡 𓄿 𓎼 𓈗 | thick (of fluids) | ⇔ Dickicht 𓆰 !  
+𓃀 𓅡 𓄿 𓎼 𓋴 𓆰 | thorn bush ? |  
+
+𓎛𓃀𓏏𓆰 [[herb]]s [[reanalysis]] :  
+
+𓅘𓎛 𓃀𓏏𓆰  lotus bud  
+𓅘𓎛 𓃀𓏏[[𓆹]] lotus bud  
+𓅘𓎛 𓃀𓏏[[𓆸]] lotus bud  
+𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | susaba-blatt (𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus)  
+𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | сэбирдэх sebirdex >  li'safu  
+𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | ҫулҫӑ śulś̬ă- 𓊪𓏏𓆰  
+
+Definative reanalysis between  
+* bud bouton botão *bottōnem (button,pimple) бөрө börö  
+* botany, plant, phyth, βοτάνη (botánē, “herb, pasture”)  
+* Blatt पत्ता pattā पत्ती pattī (Blatt,phyth) πέταλον pétalon φύλλον phúllon foliage (bio?)  
+* Flower  
+* 𓃀𓏏𓆸, 𓃀𓏏𓆹, 𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus) !  
+
+𓅘 𓎛 𓃀 𓏏 𓆰 herbs / phyto [𓆰](𓆰)   
+
