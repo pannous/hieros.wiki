@@ -3,7 +3,7 @@ The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ �
 𓇯𓏏 air.[de](tenu)  
 󴃙 earth  
 
-𒆠𒁴 KI.tim Kurtum > Erden ‘earth’
+𒆠𒁴 KI.tim Kurtum > Erden ‘earth’  
 
 [[𒆠]]𒅁𒊏𒀜 𒅕𒁉𒂊 ki-ib-ra-at er-bé-e-em 𓎟 urbis & orbis > kur पृथिवी pṛthivī [whole](pan) earth  
 
@@ -36,5 +36,5 @@ Permutations may represent different states, variants or branches of a root, e.g
 
 ⲓⲧⲉⲛ earthen  
 
-𒄑𒈿 eršu עַרְסָא‎ ʿarsā  فرش‎ farš ዐራት ʿärat 𓎛 𓏏 𓂝 𓆱 𓏤 “bed” 
+𒄑𒈿 eršu עַרְסָא‎ ʿarsā  فرش‎ farš ዐራት ʿärat 𓎛 𓏏 𓂝 𓆱 𓏤 “bed”  
 

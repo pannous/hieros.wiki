@@ -2,9 +2,9 @@
 
 [[𓂓]] •dvrkar / kvrkar  
 
-𒀉𒅍 a.gur₃ worker <> 𒀀𒅍 a-gur₃ "a carrier" a.il2 (sic) 
+𒀉𒅍 a.gur₃ worker ⇔ 𒀀𒅍 a-gur₃ "a carrier" a.il2 (sic)  
 
-𒀉𒊨 #manahtu a2-kuš2  "toil, labor" => "weariness, fatigue"
+𒀉𒊨 #manahtu a2-kuš2  "toil, labor" => "weariness, fatigue"  
 
 𓇋𓇩𓋴𓉐 workshop وَرْشَة warša  
 𓇋[[𓇩]]𓊃𓉐 ἐργαστήριον ʷergastḗrion  [[werk]][statt](st)  

@@ -55,4 +55,4 @@
 
 [[ⲓ]]ⲧⲉⲛ        m. ground, earth, dust, rubbish  ⇔ sites  
 
-Ton Thome אֲדָמָה adamá אֶרֶץ érets [[earth]] <  gweryd [[ground]]
+Ton Thome אֲדָמָה adamá אֶרֶץ érets [[earth]] <  gweryd [[ground]]  

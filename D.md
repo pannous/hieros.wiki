@@ -1,7 +1,7 @@
 δ  
 [𓏏](𓏏) Dell/Tell [dual](Dual)  
 [Δ](δ) deltal  
-[𓏚](𓏚) dorn / thorn [𓇮](𓇮) 
+[𓏚](𓏚) dorn / thorn [𓇮](𓇮)  
 [𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
 [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
 [𓂧](𓂧) δar dast[𓂞](𓂞) Daumen [dual](Dual)  𓂧 yad يَد  
@@ -11,9 +11,9 @@
 [[𓊽]] Djet  
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
 
-𒌇𒆕 DU 2 𓏙𓇮𓏚 DURA 3 [[dual]] 𓈋 [[𒁲]] DI [[𒉌]] DIG [[𒐀]] DIDLI
+𒌇𒆕 DU 2 𓏙𓇮𓏚 DURA 3 [[dual]] 𓈋 [[𒁲]] DI [[𒉌]] DIG [[𒐀]] DIDLI  
 
-[[𒄭]] DU 𒌷𒄭 ERIDU 𒉣[[𒆠]] ⇔ [[𒁲]] DI [[𒉌]] DIG [[𒆕]] DU [[𒌇]] DO [[𒌌]] DUʳ [[𒌓]] day [[𒐀]] DIDLI [[𒀸]] DILI [[𒁹]] DASH 𒁍 DUR 𒋖 TA
+[[𒄭]] DU 𒌷𒄭 ERIDU 𒉣[[𒆠]] ⇔ [[𒁲]] DI [[𒉌]] DIG [[𒆕]] DU [[𒌇]] DO [[𒌌]] DUʳ [[𒌓]] day [[𒐀]] DIDLI [[𒀸]] DILI [[𒁹]] DASH 𒁍 DUR 𒋖 TA  
 
 🌙 TAL 달 tal タta 多 duor dyear 月 yuèri 曰yuē 日rì  于 Yú  
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋  
@@ -29,7 +29,7 @@ DA	|	[[𒁕]]  | derechia / yad
 DA2	|	[[𒋫]]  | de (von,aus)  
 DA3	|	[[𒆕]]  | do  
 DAB	|	[[𒁳]]  | √dieb grab =  
-DAB5	|	[[𒆪]]  | √dieb trust = [[𒇆]] 
+DAB5	|	[[𒆪]]  | √dieb trust = [[𒇆]]  
 DAB6	|	[[𒍏]]  | [[Tin]] < TUB 	𒁾  
 DADAG	|	[[𒌓𒌓]]  | duo-dayg  
 DAG	|	[[𒁖]]  | Dach dwelling  
@@ -67,8 +67,8 @@ DU2	|	[[𒌅]]  | Du
 DU3	|	[[𒆕]]  | do  
 DU6	|	[[𒇯]]  |  
 DU7	|	[[𒌌]] | 𒌓 day: distant time  
-DU8	|	[[𒂃]]  | duo 𓏏𓏏 
-DUḪ	|	[[𒂃]] |  dudh=tits 𓏏𓏏 
+DU8	|	[[𒂃]]  | duo 𓏏𓏏  
+DUḪ	|	[[𒂃]] |  dudh=tits 𓏏𓏏  
 DU11	|	[[𒅗]]  | dice  
 DU12	|	[[𒌇]]  | stark ⇔ 𒆕 do  
 DU17	|	[[𒉈]]  | der ⇔ [[ante]]  
@@ -192,4 +192,4 @@ Y3	𓏞	mnhd
 
 Ⰴ   Dobro   Д   /d/     Dobro   kindness/good   Δ  
 
-[[丁]] Ting Ding sting
+[[丁]] Ting Ding sting  

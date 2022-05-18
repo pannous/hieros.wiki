@@ -13,7 +13,7 @@
 𓂋 𓍿 𓈖 | (enclitic part.) now, but | right:now…  
 
 [[𒈾]]   NA  
-[[𒎎]]  NA4 <> NI.UD [[𒉌]][[𒌓]] natrum, granite
+[[𒎎]]  NA4 ⇔ NI.UD [[𒉌]][[𒌓]] natrum, granite  
 𒈿   NA2  
 𒉀   NAGA  
 𒉁   NAGA inverted  

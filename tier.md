@@ -21,11 +21,11 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 
 •ṭaygh ⇔ duck?  
 
-𒌉 TUR tochter [[tier]]
+𒌉 TUR tochter [[tier]]  
 
 
-𒁕[[𒁯]]𒄷   da-dar mušen [[𓅂]][[𓅓]] 
+𒁕[[𒁯]]𒄷   da-dar mušen [[𓅂]][[𓅓]]  
 𒀀𒁯𒁯𒄷  a-dar-dar mušen 𓄿𓅂𓅂𓅓  
-𒀀𒁯𒁯𒊏𒄷 a-dar-dar-ra mušen  "a bird"
+𒀀𒁯𒁯𒊏𒄷 a-dar-dar-ra mušen  "a bird"  
 
-𒀀𒁯𒄸𒄩  a-dar-hub2 ku6  "a fish"
+𒀀𒁯𒄸𒄩  a-dar-hub2 ku6  "a fish"  

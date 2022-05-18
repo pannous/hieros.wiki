@@ -1,8 +1,8 @@
 [[𓅹]] [𓅸](𓅸)  
 
-𓊃 𓈙 𓏮 𓅹  |  nest | zhnízdo Genist
-𓊃 𓈙 𓈙 𓅹 | nest| •cynesšos #qinnu [[𒇦]] [[𒆼]]
-𓊃 𓈙  | nest| cynester Genist 
+𓊃 𓈙 𓏮 𓅹  |  nest | zhnízdo Genist  
+𓊃 𓈙 𓈙 𓅹 | nest| •cynesšos #qinnu [[𒇦]] [[𒆼]]  
+𓊃 𓈙  | nest| cynester Genist  
 𓈙 𓈙 𓅸 | nest | 𓈙 = [[𒎎]] NA(Tᶥ) [[𒉌]][[𒌓]] NI+zT nît ⇔ nation  
 𓈙 𓈙 𓉐 | nest | petr(stone) :  
 𓅸𓉐 | nest|ბუდე Bude [[𓉐]] pesä আবাস abaś բույն buyn (nest)  
@@ -24,4 +24,4 @@ island = ida @ Turk 岛	dao3	⇔ dell tell tyr dyr:bird 洲	zhou1
 𓇉 𓄿 𓅱 𓏏 𓏥 𓎟 𓈓 | (the Aegean) Islanders| Nauticallis ⇔ Naucratis  
 𓇉 𓅱 𓎟 𓎟 𓎟 | (Aegean) Islanders, Isles  
 
-nestor ⇔ insel = Ei-Land / knostho ⇔  <?>  ! knossos / knosth ⇔ genesis gneiss  𓈙 
+nestor ⇔ insel = Ei-Land / knostho ⇔  <?>  ! knossos / knosth ⇔ genesis gneiss  𓈙  

@@ -1,6 +1,6 @@
-# zig
+# zig  
 
-ZIG 𒍨
-ZIG3    𒍣
+ZIG 𒍨  
+ZIG3    𒍣  
 
-sig 𒋞
+sig 𒋞  

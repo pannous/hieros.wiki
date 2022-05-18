@@ -4,7 +4,7 @@
 𓂧 𓈖 𓋴 𓍖 𓊌 dense δασύς деза [[𓎛]][[𓎛]] hairy, hoarse hair 𓁸 ?  
 𓂧 𓈖 𓋴 𓍖 𓊌 •dunged > 𒂂 DUGUD [124x] = heavy, important ⇔ dank [[dunkel]]  
 𓂧 𓈖 𓋴 𓍖 𓊌 zinzer @ Berber ⇔ dank •đinqəř > đqəř schwer  
-𓂧 𓈖 𓋴 𓍖 𓊌 #ditānu [[𒄋]]
+𓂧 𓈖 𓋴 𓍖 𓊌 #ditānu [[𒄋]]  
 
 𓅱 𓂧 𓈖 𓍖 𓏛 | weigh (on someone, of affairs) | weighting  
 𓅱 𓂧 𓈖 𓍖 𓈒 𓏥 | weightens | be heavy | weighting ⇔ EN: dense ++  
@@ -24,4 +24,4 @@
 
 heavy mai nauyi   ⇔ 𓂧 𓈖𓋴  ma.ce naugi ⇔ Neige nieder  
 
-𒄋 alim 𒂊𒈝 e-lum "bison; heavy, important" #ditānu kabtu kusarikku
+𒄋 alim 𒂊𒈝 e-lum "bison; heavy, important" #ditānu kabtu kusarikku  

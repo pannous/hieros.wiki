@@ -2,12 +2,12 @@
 
 𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ [[KUR]]  
 
-𒀀𒃼 a-gar3 | #ugāru Acker “meadow”
-𒅊  agar4	| #ugāru Acker “meadow”
-𒇋  agar2	| #ugāru Acker “meadow”
-𒆻  agar3	| #ugāru Acker “meadow”
+𒀀𒃼 a-gar3 | #ugāru Acker “meadow”  
+𒅊  agar4	| #ugāru Acker “meadow”  
+𒇋  agar2	| #ugāru Acker “meadow”  
+𒆻  agar3	| #ugāru Acker “meadow”  
 
-𒀀𒁕𒅈  a-da-ar "meadow" 
+𒀀𒁕𒅈  a-da-ar "meadow"  
 
 [[Wanderwort]]  
 acre Acker akal 𓎟 cal @ Berber  

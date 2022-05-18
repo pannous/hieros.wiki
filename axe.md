@@ -6,10 +6,10 @@
 [[𓍈]] measure/nadzer  
 [𓄘](𓄘)  Haxe  
 
-𒂇 AGA axe
-𒂆 AGA3 ax
+𒂇 AGA axe  
+𒂆 AGA3 ax  
 
-𒀉𒀸𒃻 a2-aš-ĝar "an ax" a'ašĝar ax = [[axe]] (AE/BE)
+𒀉𒀸𒃻 a2-aš-ĝar "an ax" a'ašĝar ax = [[axe]] (AE/BE)  
 
 𓐍 𓊪 𓈙 𓄗 𓀜 | strong arm, strength, power | CEPS [[Kraft]]  
 𓐍 𓊪 𓈙 | battle-axe | Kerbs > kirvis@Balt kapak +++ chopper чер čer > [[ger]] ⇔ топо́р topór تبر tabar  

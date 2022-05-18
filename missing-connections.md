@@ -41,4 +41,4 @@ Further etymology is unclear. In the past regarded as borrowed from Byzantine Gr
 
 The problem here is asserting "The older meaning"  
 
-heute hodie hoc.[[day]]
+heute hodie hoc.[[day]]  

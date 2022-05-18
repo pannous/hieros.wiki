@@ -8,8 +8,8 @@
 # 𓋴 𓄜  
 ṣēru “snake” [[𒈲]][[𒈶]] ⇔ θήρ [[𓄛]]  
 
-SÍR 𒁍 serpent 𒋤 [[𒈲]] 𒉽𒀸𒑓 AŠ.PAB.BAN2 𒉽𒍗𒑓 PAB.BADᵒⁿ python
-UŠUM 𒍘 serpent / natter  𒀸𒌇𒍗  (𒀸 aš/una 𒌇 du 𒍗 uš/bad )
+SÍR 𒁍 serpent 𒋤 [[𒈲]] 𒉽𒀸𒑓 AŠ.PAB.BAN2 𒉽𒍗𒑓 PAB.BADᵒⁿ python  
+UŠUM 𒍘 serpent / natter  𒀸𒌇𒍗  (𒀸 aš/una 𒌇 du 𒍗 uš/bad )  
 
 # bent  
 Serpent ⇔ [[bend]] etymology obvious  

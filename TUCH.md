@@ -1,8 +1,8 @@
 [𓋳](𓋳)  
-𒌆~𒉇 TÚG² Tuch textile [tex](tech)tile 𓄥𓏏𓉻𓏏 Samt?  
-[[𒌆]]~[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
-[[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati
-[[𒋸]] tibir₄ < 𒋳 TAG + 𒉇/𒌆 TUG₂
+𒌆⋍𒉇 TÚG² Tuch textile [tex](tech)tile 𓄥𓏏𓉻𓏏 Samt?  
+[[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
+[[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati  
+[[𒋸]] tibir₄ < 𒋳 TAG + 𒉇/𒌆 TUG₂  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Tayt, the goddess of weaving  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Habetrot (English goddess of weaving) Tatsuta-Hime (Japan)  
 𓌧 𓏏 𓏏 𓁷 𓏤 Tarantular ⇔ ᵀArachne (greek goddess of weaving)  

@@ -1,1 +1,1 @@
-[[𓅭]] [[𓅘]] [[𓅡]] poter opter bird
+[[𓅭]] [[𓅘]] [[𓅡]] poter opter bird  

@@ -6,7 +6,7 @@
 -ութիւն -utʿiwn -ություն -utʰjun  
 -et[[ism]] -etion -ition  
 -ton -[[tum]] -[[dom]]  
--th slow -> sloth
+-th slow ⇨ sloth  
 
 𓎘 𓅱 𓏝 | inscription |  
 𓎘 𓅱 𓍼 | inscription |  

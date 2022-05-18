@@ -1,4 +1,4 @@
-# grab
+# grab  
 
 𓂬 𓂫 𓂪  
 𓂬 χούφτα 𓐍𓆑𓂝𓂬𓏤 (fist)  
@@ -6,23 +6,23 @@
 𓂬 אגרוף 𓐍𓆑𓂝𓂬𓏤 (fist)  
 𓂬 g-r-p grab [[carpe]] capture  
 
-grab ⇔ [[Greif]] 𓅆 غَرْب ḡrb 
-grab ⇔ scratch 𓄿 𓄡 𓂝 𓂷 
-grab ⇔ carve ⇔ scrit 𓆱 𓐍 𓏏 𓌫 𓂡 𓍅 
+grab ⇔ [[Greif]] 𓅆 غَرْب ḡrb  
+grab ⇔ scratch 𓄿 𓄡 𓂝 𓂷  
+grab ⇔ carve ⇔ scrit 𓆱 𓐍 𓏏 𓌫 𓂡 𓍅  
 grab ⇔ grave (dig, [[chop]] )  𓐍 𓏏 𓂷  
 
 𓐍 𓃀 𓊃 𓌻 𓂡 | hack up (earth)| grabenz! 𐌲𐍂𐌰𐌱𐌰𐌽 > [[chop]]  
-𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓌸 | hoe | גראָבאײַזן grobayzn GrabEisen PSM
+𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓌸 | hoe | גראָבאײַזן grobayzn GrabEisen PSM  
 
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δapht ⇔ perception √*keh₂p- “grab”  κάπτω káptō  
 
-# Gabeln
+# Gabeln  
 [[𓂝]] ⋆Carp ⲕⲁϩ ⇔ 𓂝 χέρι chéri  
 
-[[𒃮]] •Gabeln Celtic *gablā *gʰeh₁bʰ- √[[grab]] 
-𓂝 𓃀 𓃀 𓄏 𓂣 gabeln "use the pitchfork"
-𓂝 𓃀 𓏏 𓉽 | abt | forked staff | 
-[[𒃮]] •Schafsgabe? <?> 𓃀 𓃀 𓏏 𓆰 𓏥 | herb (inula gravedens) |
+[[𒃮]] •Gabeln Celtic *gablā *gʰeh₁bʰ- √[[grab]]  
+𓂝 𓃀 𓃀 𓄏 𓂣 gabeln "use the pitchfork"  
+𓂝 𓃀 𓏏 𓉽 | abt | forked staff |  
+[[𒃮]] •Schafsgabe? <?> 𓃀 𓃀 𓏏 𓆰 𓏥 | herb (inula gravedens) |  
 
 
-https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/gabulu
+https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/gabulu  

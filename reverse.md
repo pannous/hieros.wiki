@@ -13,7 +13,7 @@ While permutations themselves can simply be genetic mutations of words, somethin
 𒄿𒊑𒈬 i-ri-mu resplendent 𓂋𓌸  
 𒊏𒄿𒈪 𒄿𒆠 ra-i-mi-i-ki loves you 𓂋𓌸𓎡  
 𒊑𒈪𒉡 𒌑 re-mé-nu-ú compasionate  
-𒇯𒁺 DU6×RE₆ = 𒁺 𒌗 RE₆.UD×U³ arādu arise 
+𒇯𒁺 DU6×RE₆ = 𒁺 𒌗 RE₆.UD×U³ arādu arise  
 
 GUD 𒄞 DUG 𒂁  
 

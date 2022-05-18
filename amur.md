@@ -94,5 +94,5 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 
 𓃹 𓈖 𓆑 𓋳 | be joyful | sevinc sevmək sevinən +++  Turkic *seb- “to love, like” > la'heb (love)  𓄣[[𓍁]]𓌹𓌸𓌻  
 
-𒂼𒀀𒅆𒊏  ama-er2-ra "mourner" #amairrû
+𒂼𒀀𒅆𒊏  ama-er2-ra "mourner" #amairrû  
 

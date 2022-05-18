@@ -14,7 +14,7 @@
 ⇔ stock stick [[stab]] staff [[stamp]]  
 𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  
 
-𓋴 𓌈 𓆓 𓏏 𓇳 𓆱 | chest (furniture) | ⲥⲧⲏⲑⲟⲥ stēthos ⲙⲉⲥⲧⲉⲛϩⲏⲧ mestenhēt
+𓋴 𓌈 𓆓 𓏏 𓇳 𓆱 | chest (furniture) | ⲥⲧⲏⲑⲟⲥ stēthos ⲙⲉⲥⲧⲉⲛϩⲏⲧ mestenhēt  
 
 [[𓐓]] strike 𓋴𓐓𓌇 struck straighten vs 𓋴𓈎𓂋𓐓𓋹𓀏 escord [[slave]]  
 
@@ -49,4 +49,4 @@ hinstell նստել n[stel](stell) 𐎐[[𐎌]]𐎀 nšᵗả ასწევს
 
 set => flat, simple ?    سَادَج (sādaj) *sādag ساده sāda  
 
-𓄿 𓐍 𓄿 | stars | acra ⋍ astra ⋍ ⵉⵜⵔⵉ itri [[ⵉ]] •[[st]] 
+𓄿 𓐍 𓄿 | stars | acra ⋍ astra ⋍ ⵉⵜⵔⵉ itri [[ⵉ]] •[[st]]  

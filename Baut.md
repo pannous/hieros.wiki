@@ -1,9 +1,9 @@
-[𓉨](𓉨) 
-[[𓉧]] 
+[𓉨](𓉨)  
+[[𓉧]]  
 [[𓊅]] > Hut 𓉗 𓉔  
-[[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]] 
-[[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]] 
-𒀉𒂦 baut < protect 𒀉𒂦𒅅 ?
+[[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]]  
+[[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
+𒀉𒂦 baut < protect 𒀉𒂦𒅅 ?  
 
 阝𠂤十 阜 ⻕⻖ Furt Fort [[Baut]] [[Beith]] [[Bett]] ⇔ abode  
 𓃀 𓏏 𓈇 𓊅 Baut > Hut 𓉗 𓉔  

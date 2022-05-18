@@ -1,5 +1,5 @@
 [[𓇳]] *RA < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa  
-𓇳 sundra <> 𒀭 starn
+𓇳 sundra ⇔ 𒀭 starn  
 
 𒄭 ḪI •HEL 𒄭 ŠAR2 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60 [[𓐍]] CHR •circle  KUR [[𓊖]] …  
 

@@ -1,6 +1,6 @@
 [[𒈝]] Rhein ⋍ river √rennen renner [wate](water)**ren**  
 
-𓆛 ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ Rhein Rhône Rinnsal
+𓆛 ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ Rhein Rhône Rinnsal  
 
 𒀀𒇉 ÍD.r 𓇋 𓏏 𓂋 𓈘 water  
 [[𒀀]][[𒉿]][[𒈝]] awīlum VIR:MAN  

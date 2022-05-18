@@ -1,5 +1,5 @@
 𓅜 𐌰𐌷𐌰 aḫa spirit, mind, reason  
-𓅜 𐌰𐌷𐌼𐌰 ahma Atem spirit (breath [[𓅡]]) ma.achat Macht
+𓅜 𐌰𐌷𐌼𐌰 ahma Atem spirit (breath [[𓅡]]) ma.achat Macht  
 𓅜 𓐍 𓏛 ἀρχή arkhḗ …archy  (authority, [[power]] [[𓅢]]) κρατία kratía  
 
 Aha 𓂚 Archer Arrows!  

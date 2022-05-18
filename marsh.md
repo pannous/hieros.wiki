@@ -1,5 +1,5 @@
-[[𒀂]] = 𒀀𒍗 A×MUERT marsh
-[[𒀂]] = 𒀀𒁁 A×BAD AGAM agammum “Äcker,marsh”
+[[𒀂]] = 𒀀𒍗 A×MUERT marsh  
+[[𒀂]] = 𒀀𒁁 A×BAD AGAM agammum “Äcker,marsh”  
 
 𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark ++  
 

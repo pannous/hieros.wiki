@@ -125,7 +125,7 @@ The sea-way at this time was quicker than the river-way:
 
 [Money](cowrie) Urbanization preceded metallurgy (or they did not find much ore on the Yangtze) :  
 
-良渚文化 Liangzhu wenhua, canal city 3300BC entered its prime around 2500 BC @ Yángzǐ 揚子
+良渚文化 Liangzhu wenhua, canal city 3300BC entered its prime around 2500 BC @ Yángzǐ 揚子  
 
 The **Liangzhu** culture (/ˈljɑːŋˈdʒuː/; 3400–2250 BC) was the last Neolithic jade culture in the Yangtze River Delta of China. The culture was highly stratified, as jade, silk, ivory and lacquer artifacts were found exclusively in elite burials, while pottery was more commonly found in the burial plots of poorer individuals. This division of class indicates that the Liangzhu period was an early state. A 2007 analysis of the DNA recovered from human remains shows high frequencies of [Haplogroup O1](https://upload.wikimedia.org/wikipedia/commons/4/46/Geographic_distributions_of_Y_chromosome_haplogroups_O_in_East_Asia.png) in Liangzhu culture linking this culture to modern Austronesian populations. It is believed that the Liangzhu are ancestral to Austronesian speakers.  
 

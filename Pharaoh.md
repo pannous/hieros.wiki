@@ -1,3 +1,3 @@
-# Pharaoh
+# Pharaoh  
 
-[[𓉐]][[𓉻]] mighty house
+[[𓉐]][[𓉻]] mighty house  

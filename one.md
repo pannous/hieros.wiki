@@ -9,4 +9,4 @@
 
 [[∃]] bereshit > first be /are  
 
-𓏤 on 𒂊 𒉈 e-ne; 𒀀 𒉈  a-ne "he, she"
+𓏤 on 𒂊 𒉈 e-ne; 𒀀 𒉈  a-ne "he, she"  

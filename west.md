@@ -1,8 +1,8 @@
 [[𓆄]][[𓏏]] ⋍ [[𓋀]] ⋍ 𓆄 𓋴 𓏏  
 
 𓇋 𓏠 𓈖  𓏏𓈉||the West|[[Immen]](https://dict.leo.org/german-english/Immen)-Tal [[Goth]] : 'Land of Beest/wasps/vest'  
-[[𒍠]] <> 𓂋 𓏠 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side |
-𒍠   imittu ܝܡܝܢܐ   yammīnâ የመን  yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )   <> [[Maat]] ™
+[[𒍠]] ⇔ 𓂋 𓏠 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side |  
+𒍠   imittu ܝܡܝܢܐ   yammīnâ የመን  yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )   ⇔ [[Maat]] ™  
 
 
 𓆄 𓏏 𓅂 West < पश्चिम paścima batı බටහිර baṭahira barat अपरा aparā ≠ पूर्व pūrv vostok  

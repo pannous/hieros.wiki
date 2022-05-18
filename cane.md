@@ -21,4 +21,4 @@ Letter 𒄀 (GI) like
 → Hebrew: קָנֶה (qānḗ, “stem, reed, cane”)  
 → Ugaritic: 𐎖𐎐 (qn, “cane; arrow”)  
 
-𒊑 RI <> 𒄀 GI  𓎛 𓆰 𓈖 [[cane]] <> reed
+𒊑 RI ⇔ 𒄀 GI  𓎛 𓆰 𓈖 [[cane]] ⇔ reed  

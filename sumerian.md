@@ -320,6 +320,6 @@ DLU2-KU-ra / en-sha3-kush2-an-na / en ki-en-gi / lugal kalam-ma / dumu e2-li-li-
 [[conditional]] den dé.en [[𒉈]] sei [[sein]] [[denn]]  
 [[conditional]] den ⇔ [[𒌋]] 10  
 
-# Fully phonetic spellings:
-𒀭𒁕𒅅 an-da-ĝal2  "exalted" #elû šaqû
-𒀭𒋫𒅅  an-ta-ĝal2  "exalted"
+# Fully phonetic spellings:  
+𒀭𒁕𒅅 an-da-ĝal2  "exalted" #elû šaqû  
+𒀭𒋫𒅅  an-ta-ĝal2  "exalted"  

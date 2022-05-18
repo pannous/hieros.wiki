@@ -9,9 +9,9 @@ Examples:
 𓂜𓈖 ein إِنْ ʾin  vs إِنْ 𓃹 ∃  
 [[guest]] : host  
 balt : black  
-𒅆𒌨 ḪUL evil (eye)  𒄷𒉿𒀊𒉺𒀸 huwappa-, “evil, badness”  *upo 
+𒅆𒌨 ḪUL evil (eye)  𒄷𒉿𒀊𒉺𒀸 huwappa-, “evil, badness”  *upo  
 
-hypo *h₃ewp “down”  | hyper *h₃ewp  “up, over”
+hypo *h₃ewp “down”  | hyper *h₃ewp  “up, over”  
 caldus(warm) : cold  
 vostok : west  ([[𓋀]]𓏏𓏏𓈉 “side” < •thide 𓏏𓏏𓈉 ⇔ tide ?)  
 drag : trag : tura (push) tear  

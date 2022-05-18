@@ -22,7 +22,7 @@ UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte
 
 𓅱 𓇉 𓄿 𓆰 | pluck (flowers) |  
 
-𓇬 𓈖 ⇔ NÍNDA 𒉒 flower, bushel 𓃀 𓆰
+𓇬 𓈖 ⇔ NÍNDA 𒉒 flower, bushel 𓃀 𓆰  
 𓇬 𓈖 ⇔ cocoon? kukka  
 
 𓇬 𓈖 𓃀 𓆰  > #wn > 𓇬 𓈖  ἄνθος ánthos ( 𓇬 + “and”)  

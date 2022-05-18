@@ -5,7 +5,7 @@ mahaba long ⇔ maha
 magaling great  
 სიმაღლე simɑɣlɛ [[sym]][egalo](equal) : height ⇔ 𓋴𓂋𓏮𓃱  
 
-𒂼 daĝal de.gal 𒃲 damᵉgal 𒁮𒃲 𒁕𒈠𒀠 damaᵍal 𒁲𒄠𒂷𒀠 DI.AM.GA.ᵍAL gal[[tum]] megalo gigalo γίγας 
+𒂼 daĝal de.gal 𒃲 damᵉgal 𒁮𒃲 𒁕𒈠𒀠 damaᵍal 𒁲𒄠𒂷𒀠 DI.AM.GA.ᵍAL gal[[tum]] megalo gigalo γίγας  
 
  𐎎𐎂𐎄𐎍 mgdl מִגְדָּל migdal ma.godol megatall maketall < გოდოლი godoli կոթող kotʿoł ⇔ 𓋴𓇬𓈖𓏌𓊅𓉐 tower  
 

@@ -7,4 +7,4 @@
 
 𓏏𓏏 Zitze 𓂒𓂒 čižži ⲕⲓϥⲓ कुच kuca ⲕⲓϥⲓ 𓂒𓂒  
 
-𒇖 akkan akan "nipple, teat, udder" Akk. şertu
+𒇖 akkan akan "nipple, teat, udder" Akk. şertu  

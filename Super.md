@@ -1,16 +1,16 @@
 [Kur](kur) G-B-R > C-P-R Super roots  
 
-𒋗𒌒𒁉𒌍𒊭𒀸 šu-up-pé-eš-ša-aš supreme
+𒋗𒌒𒁉𒌍𒊭𒀸 šu-up-pé-eš-ša-aš supreme  
 
 Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > ⲉⲃⲟⲗ  
 ἐπι,[[ε]]π[[ι]],over,para,pro,bar,vor,fore,for,ver,er.....  
 
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit  
 
-[[opposites]]
-sub | super
-hypo | hyper
-hypo *h₃ewp “down”  | hyper *h₃ewp  “up, over” =>  𒄷𒉿𒀊𒉺𒀸 huwappa- Übel 1. over date 2. down <> hop
+[[opposites]]  
+sub | super  
+hypo | hyper  
+hypo *h₃ewp “down”  | hyper *h₃ewp  “up, over” =>  𒄷𒉿𒀊𒉺𒀸 huwappa- Übel 1. over date 2. down ⇔ hop  
 
 𓋴 𓅁     head of family  Super Shaman +?+  
 

@@ -1,11 +1,11 @@
-[[𒌑]] úᵗ wood,food,weed,with
+[[𒌑]] úᵗ wood,food,weed,with  
 
-[[𒄑]] 𒀀𒁕𒈣 ĝeš ʷa-da-ma2  "a wooden object"
-𒄑 𒀀𒁯  ĝeš a-dar "a type of wood a plant" #atartu; na-ba-zu-um
+[[𒄑]] 𒀀𒁕𒈣 ĝeš ʷa-da-ma2  "a wooden object"  
+𒄑 𒀀𒁯  ĝeš a-dar "a type of wood a plant" #atartu; na-ba-zu-um  
 
-𓂝 𓆱 | wooden rod | ast <> [[𓂞]] 腕 うで udé እድ ʾəd et இடது idathu īd yad
+𓂝 𓆱 | wooden rod | ast ⇔ [[𓂞]] 腕 うで udé እድ ʾəd et இடது idathu īd yad  
 
-𓆱 𓏏 𓏤 | wood, timber, tree, woodland, mast, stick, pole, rod (measurement) | ard <> axt, Esche, rod
+𓆱 𓏏 𓏤 | wood, timber, tree, woodland, mast, stick, pole, rod (measurement) | ard ⇔ axt, Esche, rod  
 
 փայտ    pʰɑjt   brett > platt > pʰɑjt > wood  
 փայտ    pʰɑjt  >  [[bat]] (stick)  

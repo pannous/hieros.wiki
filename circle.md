@@ -12,7 +12,7 @@ vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 
 Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus (“curve”).  
 Excessive PIE root *(s)ker “to cut” carve scar scrap scrape  
 
-PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
+PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
 
 ## krumm krümm [[worm]] Gewürm  
 𓐍 𓆼 𓄿 𓅓 𓂢  bend (arm in respect), bow down  
@@ -21,7 +21,7 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 
 𓍬 ᴷWRK/ᴷWND < 𓏲 WR/WN  
 
-[[𒄥]] GUR gyro:turn, bend, wrap, twist, [[wind]] 𓈎𓂋𓊡  kiertää torque στρέφω stréphō 
+[[𒄥]] GUR gyro:turn, bend, wrap, twist, [[wind]] 𓈎𓂋𓊡  kiertää torque στρέφω stréphō  
 
 ## circle  
 စကြာ ca.kra chakra  
@@ -54,9 +54,9 @@ dāyrá دايره | rudè, rudi Rad [[reverse]]
 
 churn ⇔ turn ⇔ travel through  
 
-[[𒂡]] šir₃ | bind, tighten | serra zerren syr… 𓍿𓊃 <  gir₁₁ [[𒆟]] gurt girdle harness [[kur]]
-[[𒋢]]𒂡𒂡 /šeršer/, “chains“ @ [[Kerker]]
-[[𒉠]]𒂡𒂡 /šeršerratu/ “chains”
+[[𒂡]] šir₃ | bind, tighten | serra zerren syr… 𓍿𓊃 <  gir₁₁ [[𒆟]] gurt girdle harness [[kur]]  
+[[𒋢]]𒂡𒂡 /šeršer/, “chains“ @ [[Kerker]]  
+[[𒉠]]𒂡𒂡 /šeršerratu/ “chains”  
 
 circle > Kugel  
 
@@ -146,7 +146,7 @@ yuvarlak
 
 
 # Ring  
-[[𒉭]] RÍN <> (eye)rings?
+[[𒉭]] RÍN ⇔ (eye)rings?  
 𓐍 [[kur]] 고리 gori karika gyűrű évgyűrű kör cringe 𓐍𓈖 hring riņķis  
 𓐍 [[kur]] •kurgan кру̑г Krug gear year jar Jahr  
 𓐍 karika > •khalka > кольцо́ kolʹcó > halka حلقه halqe  
@@ -181,7 +181,7 @@ cricket (or alternatively, grasshopper) ⇔ stapel
 # Out of tree words:  
 𓎫 مندل mandal ⇔ מַעְגָּל ma'agál mandel  
 
-[[kur]] vs square [[karo]]  [[𒄯]] [[𒆠]] [[𒆸]] [[口]] kǒu
+[[kur]] vs square [[karo]]  [[𒄯]] [[𒆠]] [[𒆸]] [[口]] kǒu  
 𓂓𓂓𓌨𓌨[[𓊖]][[𓊖]] Kerker = dungeon 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆 𓐍𓈖𓌰 төңөлүк töngöl tangle  
 
 Turn ⇔ دایره dâyire, دور dowr (circular object)  
@@ -240,13 +240,13 @@ krumm ⇔ cramp shrimp
 
 kräftig ⇔ "rund" ?  
 
-𓐍 𓊪 𓂋 𓂋 [[𓆣]] 
+𓐍 𓊪 𓂋 𓂋 [[𓆣]]  
 Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning with /kaɾ/ mentioned at Persian  
-خرچنگ xarčang, “crab”
-カニ kani 蟹 かに kani cancer < granchio < *kankros *karkros [[circle]] <> таңқышаян (tañqışayan)
+خرچنگ xarčang, “crab”  
+カニ kani 蟹 かに kani cancer < granchio < *kankros *karkros [[circle]] ⇔ таңқышаян (tañqışayan)  
 
-PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
-[[𓁹]] Glotz глазъ (glazŭ, “ball, eye”) PIE *gʰel 
-[[𓁹]] *köŕ “eye” <> circle
+PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
+[[𓁹]] Glotz глазъ (glazŭ, “ball, eye”) PIE *gʰel  
+[[𓁹]] *köŕ “eye” ⇔ circle  
 
- *gʰel “round, spherical, stone” 
+ *gʰel “round, spherical, stone”  

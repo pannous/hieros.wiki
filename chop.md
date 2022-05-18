@@ -1,4 +1,4 @@
-[𓈕](𓈕)  chop ϣⲱⲡ კეპავს  kˀɛpˀ Balto-Slavic *kop- PIE *(s)kep-
+[𓈕](𓈕)  chop ϣⲱⲡ კეპავს  kˀɛpˀ Balto-Slavic *kop- PIE *(s)kep-  
 
 𓋴 𓍿 𓊪 𓍉 𓏛 | cut up (animal) | chop [[𓄗]][[𓄘]]  
 

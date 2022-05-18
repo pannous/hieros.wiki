@@ -57,8 +57,8 @@ Sanskrit श्वेत (śvetá, “white, bright”).
  valg valk ⇔ ak akvit cwayt white ?  
 Although 'k' is absent in most forms, it may be noteworthy that they [[𓊶]] Kaba(n)t = levante  
 
-𓃀 white ebony funfun levante lebanon
-𓃀 ɓɛ́ɛna, footi : right (correct)
+𓃀 white ebony funfun levante lebanon  
+𓃀 ɓɛ́ɛna, footi : right (correct)  
 
 Balkan Black baltic white : northern ambivalence between endless white nights and [[black]] days  
 ⇔ 𓋴 𓌉 𓆓 𓇶 S-P-T sapêd ⇔ [[schwarz]]  

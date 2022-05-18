@@ -3,7 +3,7 @@ Female syllable ⇔ youth, gymnasium
 Female syllable ⇔ [[con]]sort [[kin]]  
 
 
-𒂼𒃶 ama-gan √[[gyne]] "breeding female animal child-bearing mother" #ummu walittu
+𒂼𒃶 ama-gan √[[gyne]] "breeding female animal child-bearing mother" #ummu walittu  
 𒂼 ≈ [[𒂷]]+[[𒀭]] GY+AN gyne gvyne Giana Gyne **queen**  > Anika Anna нана nana / ummu : Mother  
 
 

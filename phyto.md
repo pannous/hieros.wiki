@@ -1,10 +1,10 @@
-# 𒇥 phyto botany biota 𒋾
+# 𒇥 phyto botany biota 𒋾  
 
-𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota
+𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota  
 
-𒋾 /bih/ vita < biota > [[bu]] TI 𒋾   (𒂗𒋾𒅋     Ebih-Il e-bih-il EN-TI-IL)
+𒋾 /bih/ vita < biota > [[bu]] TI 𒋾   (𒂗𒋾𒅋     Ebih-Il e-bih-il EN-TI-IL)  
 
-𒇥 bu4 phyto botany 𒌑𒀀𒇥𒋙 “plant”
+𒇥 bu4 phyto botany 𒌑𒀀𒇥𒋙 “plant”  
 
 𓆹 bud botany Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
 
@@ -33,5 +33,5 @@ Definative reanalysis between
 * Flower  
 * 𓃀𓏏𓆸, 𓃀𓏏𓆹, 𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus) !  
 
-𓅘 𓎛 𓃀 𓏏 𓆰 herbs / phyto [𓆰](𓆰)   
+𓅘 𓎛 𓃀 𓏏 𓆰 herbs / phyto [𓆰](𓆰)  
 

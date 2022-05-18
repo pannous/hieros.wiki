@@ -5,7 +5,7 @@ C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] merito morality µWahrheit math
 𓁧 Ma'at 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 judgement  
 𓁦 Ma'at 𓌴 𓐙 𓂝 𓏏 𓏯 𓏜     truth ⇔ 𓅓 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 truly …  
 
-[[𒍠]]  imittu ܝܡܝܢܐ yammīnâ የመን yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )
+[[𒍠]]  imittu ܝܡܝܢܐ yammīnâ የመን yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )  
 
 Ma'at mꜣꜥt /ˈmuʀʕat/ Wahrheit, morals …  
 

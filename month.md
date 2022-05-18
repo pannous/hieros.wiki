@@ -3,10 +3,10 @@
 𓏠𓈖𓏏𓏲𓅆 [Montu](https://en.wikipedia.org/wiki/Montu)  
 𓐍𓈖𓇓𓅱𓅆 [[Moon]]-god [Khonsu](https://en.wikipedia.org/wiki/Khonsu) chandra  
 
-𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>
-𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]
-𒌋𒌋𒌋 many moons 𒌗 month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖
-![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)
+𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>  
+𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  
+𒌋𒌋𒌋 many moons 𒌗 month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
+![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
 
 
 Three seasons:  
@@ -67,7 +67,7 @@ Likely borrowed from or to the Fertile Crescent in the Jemdet Nasr Period
 
 Jawzā, ‘the central one’  
 
-The week days were coupled to the faces / phases of the moon [[month]]
+The week days were coupled to the faces / phases of the moon [[month]]  
 🌑  
 🌒  
 🌓  
@@ -76,7 +76,7 @@ The week days were coupled to the faces / phases of the moon [[month]]
 🌖  
 🌗  
 🌘  
-🌑
+🌑  
 
 # Days in the 30 day lunar month  
 Days of the lunar month Day  Name  Egyptian  Meaning (if known)  

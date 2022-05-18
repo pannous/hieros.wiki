@@ -17,10 +17,10 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 
 The differend casi are related to [[numbers]] :  
 1. [[𒆪]] ek  
-2. [[𒌆]] tu 𓏏𓈖 𒀜𒌅𒉡𒈠 attunuma 
+2. [[𒌆]] tu 𓏏𓈖 𒀜𒌅𒉡𒈠 attunuma  
 3. [[𒋗]] su/er … some  
 
-⚠️ 𒆪𒈠 ku.ma 𒁹𒆪 iku “anaku”  vs 𒆪𒉡 kunu 𓎡𓈖 thine 二² 
+⚠️ 𒆪𒈠 ku.ma 𒁹𒆪 iku “anaku”  vs 𒆪𒉡 kunu 𓎡𓈖 thine 二²  
 
 The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in  
 Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > [[ego]] Ick, Ich, wez (us,our)  
@@ -35,7 +35,7 @@ as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 (
 
 Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤 (Straßen… children…) -𒉈𒉈 (seine…)  
 
-𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" 3ʳᵈ case <> 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"
+𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" 3ʳᵈ case ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  
 
 Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
 
@@ -145,4 +145,4 @@ The transition between the slightly xenotic second person Du Tu Cu and French vo
 
 -μαι greek verb suffix ⇔ [[make]] 𓅓[[𓁹]]  
 
-𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" <> 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"
+𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  

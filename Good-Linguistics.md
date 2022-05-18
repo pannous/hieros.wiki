@@ -46,6 +46,6 @@ demotic
 
 Agade good kyau.de kyau.ma mai kyau make [[eu]]  
 
-### Wave theory and feature distribution
-https://wals.info/feature e.g. 
-https://wals.info/feature/7A#2/4.9/149.8
+### Wave theory and feature distribution  
+https://wals.info/feature e.g.  
+https://wals.info/feature/7A#2/4.9/149.8  

@@ -4,7 +4,7 @@
 5. iđammən ⵉⴷⴰⵎⵎⵏ m idammn idamn adam blood  
 4. [DON](DON) = lord  
 
-[[ADAMIN]] [[𒈓]] Adamen = Leute² [[𒇽]]𒇽 admin@Hindu “[[man]]” آدَم ʾādam, “Adam”
+[[ADAMIN]] [[𒈓]] Adamen = Leute² [[𒇽]]𒇽 admin@Hindu “[[man]]” آدَم ʾādam, “Adam”  
 
 man = amdan @ Berber  
 

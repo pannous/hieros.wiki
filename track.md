@@ -28,8 +28,8 @@ MA.EGIR [[𒈱]] 길 gil ڕێگە rêge орук oruk < سڑک saṛak [[street]
 
 road rodh [[𓈘]] रोड roḍ raster रास्ता rāstā  
 
-drag trag crag carriage
-[[dura]] drag träge
+drag trag crag carriage  
+[[dura]] drag träge  
 
 Xeno branches:  
 targa : ⋍channel  

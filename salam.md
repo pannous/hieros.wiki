@@ -13,7 +13,7 @@
 [[𒁲]]𒈠𒃶𒈨𒂗 šilim-ma hé-me-en: (lit. "may you be healthy/prosperous") => Welcome, farewell  
 [[𓋹 𓍑 𓋴]] [[LPH]]  
 
-𒃻 𒆷𒀀𒈬  šá-la-a-mu   𓋴 𓈖 𓃀 𓏜 sanity, well being
+𒃻 𒆷𒀀𒈬  šá-la-a-mu   𓋴 𓈖 𓃀 𓏜 sanity, well being  
 
 𓎼 𓂋 𓀁 | silence | ⲭⲁ ⲣⲱϥ  
 𓎼 𓂋 𓀁 | silence | chalāre խաղաղ xałał kluss χαλάω khaláō calm χαλάω [[silent]]  

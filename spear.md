@@ -4,7 +4,7 @@ see sword : [[machete]] μάχαιρα mákhaira ma.ǧər
 
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 spear ⇔ [[𓂺]] sperma !  
 
-𒀉𒁍𒁕  a2-gid2-da #ariktu "spear" 
+𒀉𒁍𒁕  a2-gid2-da #ariktu "spear"  
 
 
 [[𓇼]] sphere ⇔ 𓇮 Dorn [[dagger]]  

@@ -11,14 +11,14 @@ Elam /ˈiːləm/
 𒇽[[𒉏]]𒈠𒆠 Lu Elama.ki : Le Elamite  
 𒇽𒂊𒆷𒈬𒌑 Lu Elamuu : Le Elamite  
 
-Susa 𒈹𒂞𒆠 šušin 𐏂𐎢𐏁𐎠 Çūšā
-𒈝 LUM <> Elam / Susa (I swear I saw Susa being written 𒈝𒈝)
-𒈝 NUM 𒉏 NIM Elam
+Susa 𒈹𒂞𒆠 šušin 𐏂𐎢𐏁𐎠 Çūšā  
+𒈝 LUM ⇔ Elam / Susa (I swear I saw Susa being written 𒈝𒈝)  
+𒈝 NUM 𒉏 NIM Elam  
 
-𒈹𒂞𒆠 MUŠ.EREN Mother 𒂞 Eren <> Elam  𒄑𒂞 : Ced.EREN = cedern 
-𒈹𒂞 šušin Susanna > Inanna nin-an-ak "Lady of Heaven" 𒊩𒌆𒀭 unattested 
-𒈹𒂞 šušin Susanna < ˢIshtarⁿᵃ
-𒈹 MUŠᵃⁿⁿᵃ <> Mizraim 𒈪𒄑𒊑𒄿 Miṣriʾi 
+𒈹𒂞𒆠 MUŠ.EREN Mother 𒂞 Eren ⇔ Elam  𒄑𒂞 : Ced.EREN = cedern  
+𒈹𒂞 šušin Susanna > Inanna nin-an-ak "Lady of Heaven" 𒊩𒌆𒀭 unattested  
+𒈹𒂞 šušin Susanna < ˢIshtarⁿᵃ  
+𒈹 MUŠᵃⁿⁿᵃ ⇔ Mizraim 𒈪𒄑𒊑𒄿 Miṣriʾi  
 
 Unfortunately neither Elamaite nor Harappan/Indus script currently have unicode blocks.  
 Many Elamite signs are familiar from other systems:  

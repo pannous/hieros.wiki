@@ -24,10 +24,10 @@ Interestingly but unsurprisingly, Egyptian has the longest roots:
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > team-pair  
 𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  Tapaïn > boyinturuq boyunduruk  
 
-Feminine form of Taur:
-ⵜⴰⴼⵓⵏⴰⵙⵜ tafunast <> Tapir
-Hebrew: תורתא‎ f (tōrtā, tōrto) Taur+ta
-Syriac: ܬܘܪܬܐ‎ f (tōrtā, tōrto)
+Feminine form of Taur:  
+ⵜⴰⴼⵓⵏⴰⵙⵜ tafunast ⇔ Tapir  
+Hebrew: תורתא‎ f (tōrtā, tōrto) Taur+ta  
+Syriac: ܬܘܪܬܐ‎ f (tōrtā, tōrto)  
 
 𓋴 𓌳 𓄿 𓅓 𓃒 | wild bull | 𒄞𒌉 šulum  ⇔ Sturm / storm  
 𓋴 𓌳 𓃒 | wild bull | Stier [[𓂹]]  

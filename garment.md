@@ -1,5 +1,5 @@
 [𓋳](𓋳)  
 
-𒀉𒃻  a2-ĝar "part of garment"
+𒀉𒃻  a2-ĝar "part of garment"  
 
-𒀉𒄞𒄷𒌝  a2-gu4-hu-um aguhum "an item of clothing, sash?, blanket?" #patinnu
+𒀉𒄞𒄷𒌝  a2-gu4-hu-um aguhum "an item of clothing, sash?, blanket?" #patinnu  

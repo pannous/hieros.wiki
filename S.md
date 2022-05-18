@@ -8,7 +8,7 @@
 
 s' [[causative]]  
 
-@s [[šešig]]  @g [[gunu]]
+@s [[šešig]]  @g [[gunu]]  
 
 𐂑 spice = s+beith 𓉔  s+bái:白  
 

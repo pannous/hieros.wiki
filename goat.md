@@ -105,14 +105,14 @@ The wild BEZOAR ibex of the Zagros Mountains is the likely original ancestor of 
 𓄋 պոզ poz bock ⇔ part 𓄋𓊪𓏲𓏏𓏴𓀁 ?  
 
 
-𒃢 GAZI cheese
+𒃢 GAZI cheese  
 
-𒂵 galac milk (liquid@cow) #šizbu
-𒂵𒋩 GA.sur to milk
-𒂵𒌙 gamur cheese (𒂵 galac milk)
-𒂵𒄯  ga'ar cheese (𒂵 galac milk) ḫaMUR 𓏇
-𒂵𒄯𒃢 ga.ar.zi a dairy product
-𒂵𒃢 gazi cheese
+𒂵 galac milk (liquid@cow) #šizbu  
+𒂵𒋩 GA.sur to milk  
+𒂵𒌙 gamur cheese (𒂵 galac milk)  
+𒂵𒄯  ga'ar cheese (𒂵 galac milk) ḫaMUR 𓏇  
+𒂵𒄯𒃢 ga.ar.zi a dairy product  
+𒂵𒃢 gazi cheese  
 
-𒂵𒃢 <> goat
-𒂵𒃢 <> Ziege
+𒂵𒃢 ⇔ goat  
+𒂵𒃢 ⇔ Ziege  

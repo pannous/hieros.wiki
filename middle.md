@@ -1,29 +1,29 @@
-# middle me.[[teil]]
+# middle me.[[teil]]  
 
-𓏶 𓅓 𓏏 a'mid amid midst
-𓏶 𓅓 𓏮 𓏏 𓏲 inmitten, in the midst of
-𓇋 𓏶 𓏏 𓅱 | between, in the midst of 
+𓏶 𓅓 𓏏 a'mid amid midst  
+𓏶 𓅓 𓏮 𓏏 𓏲 inmitten, in the midst of  
+𓇋 𓏶 𓏏 𓅱 | between, in the midst of  
 
-𒌙   ma.utu mouth / middle
-𒌙   murub₆ mouth / middle
+𒌙   ma.utu mouth / middle  
+𒌙   murub₆ mouth / middle  
 
-𒌙 mouth 
-𒌘 month 
-𒌗  moon
+𒌙 mouth  
+𒌘 month  
+𒌗  moon  
 
-𓁷 𓄣 | in the middle, midst of | obmind > amid
+𓁷 𓄣 | in the middle, midst of | obmind > amid  
 
-# [[center]] [[core]] [[𓄣]] 𒊮 𒆠𒅕 couer 
-𓏶 𓅓 𓏏 cemta central center
-𓈎 𓄿 𓃀 𓄲 𓄹 | intestine, interior, middle (of land) | core… van? 
-𓈎 𓄿 𓃀 𓄲 𓈇 𓏤 | interior, middle (of land) | 
-𓈎 𓃀 𓄷 𓏛 | interior, middle (of land) | CORE.bad 𓃀𓄷𓏛
-
-
-
-𓍋 𓅓 𓂋 𓉴 | pyramid 
+# [[center]] [[core]] [[𓄣]] 𒊮 𒆠𒅕 couer  
+𓏶 𓅓 𓏏 cemta central center  
+𓈎 𓄿 𓃀 𓄲 𓄹 | intestine, interior, middle (of land) | core… van?  
+𓈎 𓄿 𓃀 𓄲 𓈇 𓏤 | interior, middle (of land) |  
+𓈎 𓃀 𓄷 𓏛 | interior, middle (of land) | CORE.bad 𓃀𓄷𓏛  
 
 
-𓇋 𓄿 𓏏 𓄦 𓏏 | back, spine (of man, animal), middle (of river, lake) | 
 
-𓂸 𓏏 𓂋 𓏏 𓇳 | midday | pointer tora ←+
+𓍋 𓅓 𓂋 𓉴 | pyramid  
+
+
+𓇋 𓄿 𓏏 𓄦 𓏏 | back, spine (of man, animal), middle (of river, lake) |  
+
+𓂸 𓏏 𓂋 𓏏 𓇳 | midday | pointer tora ←+  

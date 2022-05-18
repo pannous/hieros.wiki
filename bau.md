@@ -2,7 +2,7 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [𓊅](𓊅) Baut battlements abode bad bed beith porch?:  
 [[𒂦]] ⇔ [[𒆟]] KEŠDA Kiste casa > house  
 [[𒁈]] barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  
-[[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]
+[[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  
 
 
 [[𓊅]] bauen as verb:  
@@ -12,5 +12,5 @@ Arabic بَنَى (banā) (بني (bny) root) : Hebrew בָּנָה (banah) [to 
 [[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- (“to wish, love”). [KF:doubtful/WTF] ⇔ dwell  
 
 
-𒀀𒂵  a-ga •ago "rear" #arkatu ≈
-𒀀𒁀   a-ba •Anbau "a building or a part of a building"
+𒀀𒂵  a-ga •ago "rear" #arkatu ≈  
+𒀀𒁀   a-ba •Anbau "a building or a part of a building"  

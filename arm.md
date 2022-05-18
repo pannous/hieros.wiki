@@ -5,7 +5,7 @@
 [[𓂠]] ⋍ 𓂋𓂝 [[𓏌]]𓂝 reach, reich, carry 𓂋[𓂞](𓂞) [[𒂵]] GA  又 YAD 𓂞 ⋍ 及 jí  
 [[𓂦]] [[𒂅]] SAĜ sacred ⇔ 𓋹 sankh:  
 [[𓂡]] [[𒂆]] ṭa [[TU]] [[DO]] > 𓋴 [[Ɣ]]amma Γ Gamma ?  
-[[𓂡]] [[𒂇]] AGA Ecke arc [[𓊋]] agitate
+[[𓂡]] [[𒂇]] AGA Ecke arc [[𓊋]] agitate  
 [[𓂢]] [[𒆷]] LA Elle left  
 [[𓂢]] [[𒆏]] 1. LA Elle left  
 [[𓂢]] [[𒆏]] 2. GÚB grab 𓎼𓄿𓃀𓂢 [[𒆏]]𒁍 kappu carpe 𓎼𓄿𓃀𓂢 [[grab]] right arm [[TU]]  <?> 𓎼𓂋𓍅𓏛  
@@ -28,6 +28,6 @@ The Ɣ component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could al
 * 𒄿𒁺 (idu) youd [[又]] <  
 * 𒆏𒁍 kappu Hand:Kappe ⇔ carpe,grap  𓆑𓐍𓂝[[𓂬]] packe- fetch Faust fist  
 
-кул kul <> knie=Kehle
+кул kul ⇔ knie=Kehle  
 
 

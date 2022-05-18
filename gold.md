@@ -9,7 +9,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 
 𓌁𓅓𓋞𓈒𓏥 Amber (Gold)  
 
-𓈎 𓅱 𓂋 𓏤 | gold miner | 𓐍 𓋴 𓋞  χρύσεος kyrd>gold χρυ ⇔ quarry
+𓈎 𓅱 𓂋 𓏤 | gold miner | 𓐍 𓋴 𓋞  χρύσεος kyrd>gold χρυ ⇔ quarry  
 
 𒆬 KU.BAR Kupfer 𒆬 ⇔ •[cure](kur) 4+4 curve corner [[𓊋]] ...  
 [[𒆬]]𒌓 KÙ.BABBAR Silber ብሩር bərur  

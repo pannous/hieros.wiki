@@ -1,4 +1,4 @@
-𒈣𒃶 Magan & Meluhha (𒈨𒈛𒄩)
+𒈣𒃶 Magan & Meluhha (𒈨𒈛𒄩)  
 
 Magan : Margiana?  
 Magan : merchants from the southern seas  

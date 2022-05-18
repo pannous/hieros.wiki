@@ -2,7 +2,7 @@
 
 bind < bin.[[do]] < bi [[2]] ⇔ combine [[part]]ner but very productive root on its own ⇔ [[box]] [[pack]]  
 
-Akk. ebēţu ‘bind’
+Akk. ebēţu ‘bind’  
 
 92  本   ben3    BAND √ BIND     BIN√/roots or stems of plants/origin/source/this/the current/root/foundation/basis/(a measure word) běn:本:⿻木一 mù yī  
 858 编   bian1   BIND BAND   weave/plait/organize/group/arrange/edit/compile/write/compose/fabricate biān:编:⿰纟扁 mì biǎn  

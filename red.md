@@ -34,9 +34,9 @@ Red [colors](colors)
 𒄭𒈨𒁕 (ḫe-me-da /ḫemeda/) pink, purple ⇔ adam  
 𒄭𒄭 ḪE.ḪE **blood**  
 
-[𓂋](𓂋)  [[ma]]rub₆ = rot (ruby<>red)
-[[𒌙]]   murub₆ mouth / middle
-[[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])
+[𓂋](𓂋)  [[ma]]rub₆ = rot (ruby⇔red)  
+[[𒌙]]   murub₆ mouth / middle  
+[[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])  
 
 
 The following signs where consistently painted red:  

@@ -7,7 +7,7 @@ tɕiau चिड़िया (ciṛiyā)  鳥類 ちょうるい, chōrui թռչ
 
 see [Bard](Ba) / [Musen](Musen) 🎶 [[𒄷]] 🎝  
 
-𒉢 𒁓 𒄀𒄷 buru4-sig17 mušen "a bird"
+𒉢 𒁓 𒄀𒄷 buru4-sig17 mušen "a bird"  
 
 [Tier](Tier) (bird) is a [Wanderword](Wanderword)  
 
@@ -84,4 +84,4 @@ G47	|[𓅷](𓅷)	|TA	|phain.chick (man)
 G54	|[𓅾](𓅾)	|snD	|Ganter  
 H2	|[𓆀](𓆀)	|pq	|beak  
 
-𒇻𒁍𒌓𒉣𒄷 udu-bu-adab [[mušen]] “a bird”
+𒇻𒁍𒌓𒉣𒄷 udu-bu-adab [[mušen]] “a bird”  

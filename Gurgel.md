@@ -8,8 +8,8 @@
 𓄈 gù/KA 𒄘 kou 口 cổ  คอ  khɔɔ gogae  
 𓄈 gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծրակ  čɔčɾɑk (nape of neck)  
 
-𒃮 GABA < kilp < •Karba thorax 𓇥𓂋 Grenze krūškurvis կրծքավանդակ krckʿavandak կուրծք kurckʿ Gurgel
-𒃮 GABA thorax, chest, breast, front
+𒃮 GABA < kilp < •Karba thorax 𓇥𓂋 Grenze krūškurvis կրծքավանդակ krckʿavandak կուրծք kurckʿ Gurgel  
+𒃮 GABA thorax, chest, breast, front  
 
 𓎼 𓍯 𓄿 𓇋 𓇋 𓏳 𓏯 𓁶      strangle-hold   Gewürge  
 

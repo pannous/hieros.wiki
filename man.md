@@ -1,18 +1,18 @@
 [𓋊](𓋊)  
 
-𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>
-𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]
-𒌋𒌋𒌋 many moons month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖
-![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)
+𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>  
+𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  
+𒌋𒌋𒌋 many moons month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
+![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
 
 𓀀 man  
 𓀀 𓀀 men man@Pers me,my,mein,mine  
-𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠
+𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
 
 𓍘 𓇋 𓅆  …tor …tian (s)tan ton  
 𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman |  
 
-man=bir 1
+man=bir 1  
 men=vir  
 man=wir  
 Mensch=Warrior  
@@ -25,15 +25,15 @@ Geber ࠂࠁࠓࠀ gabra גֶּבֶר géver gŵr(Welsh) > wir/vir
 𓀀 mard muerto 𓅓 𓏏 𓀐 mortal 𓏱 die 𒁁 teuton þeudō pseudo bad [[𒁁]]  
 ɗan Adam mutum = man (adult male) @ Hausa 𓏱 muare > male  
 
-𓅓 𓏏 𓀐 mortal <> 𒇿 ≈ 𒈕 ≈ 𒎉 ≈ 𒁁𒇽 ≈ 𒇽𒃵 ≈ 𒇼 Tote(r) 𒀀𒁕𒈑𒍗 #adda
+𓅓 𓏏 𓀐 mortal ⇔ 𒇿 ≈ 𒈕 ≈ 𒎉 ≈ 𒁁𒇽 ≈ 𒇽𒃵 ≈ 𒇼 Tote(r) 𒀀𒁕𒈑𒍗 #adda  
 
 𓀀 argaz   > aryaz@Tarifit  
 
 𒊩𒈗𒀸 MUNUS... Minne queen  
 
-𓀀 man https://en.wiktionary.org/wiki/man/translations#Noun
+𓀀 man https://en.wiktionary.org/wiki/man/translations#Noun  
 
- 𒁉 𒌍𒈾𒀸 pesnas •personas
+ 𒁉 𒌍𒈾𒀸 pesnas •personas  
 
 [[𓏠]] 門 mén [[Ménage]] manche many Maß Maat math Mathematik  
 𓆈 SalaMander Echse [[SAR]].[MAN](Menge).[[DAR]] 𓆈   門大 dà  

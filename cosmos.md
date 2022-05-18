@@ -37,7 +37,7 @@ The duality of 𓇯 air and earth 𓇯𓏏 is perfectly captured in these forms:
 
 [[𒄭]] GAL > hole [whole](𓎟) [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) [[𒆸]] [[口]] kou [[𓎟]] Kuhle vs 🌍 Kugel?  
 
-𓊖 <> 𒌒𒁕 ub-da #arbatu "quarter (of the Universe) " #kibrat urbis & orbis
+𓊖 ⇔ 𒌒𒁕 ub-da #arbatu "quarter (of the Universe) " #kibrat urbis & orbis  
 
 
 The division of the world into four quarters and Cardinal points is a core part of the Copper King believe system, featuring especially prominently on [painted bowls](swastika)  

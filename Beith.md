@@ -2,8 +2,8 @@
 [[𓏘]] QAR[Beith](𓉐) 𓋴 𓂋 𓈎 𓏏 [[𓆫]] •sarıḳərbit  ⇔ curve 𓏘  
 [[𒀕]] [[beith]] < [[bau]]t 𒀊 [[abode]] [[𓉔]][[𓉐]] [[Bett]]  
 [[𓉔]] Beith > [[Hut]] / House  
-[[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]] 
-[[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]] 
+[[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]]  
+[[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
 
 𓉔 𓅱 𓏏 𓊮 burned  
 𓍋 𓃀 𓏏 𓋭 family √beith  

@@ -2,14 +2,14 @@
 
 [𓊜](𓊜) top vs boat [[𓊛]]  
 
-𓁶𓊪 top 𒄭 DUB 👌 super hyper over [[𒌒]] UB •UP OB 𓁷 
+𓁶𓊪 top 𒄭 DUB 👌 super hyper over [[𒌒]] UB •UP OB 𓁷  
 
 # top = good  
 𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb- טבא …  
 טבא ṭābā  
 טוב טוֹב tov   (to be good)  
 ܛܵܒ݂ܵܐ ṭābā  
-𒄭 DUB [[top]] 👌 𒋼
+𒄭 DUB [[top]] 👌 𒋼  
 𒋫[[𒄭]] ṭābum “pleasant”  
 [[𒋭]] top ţābu (good)  
 𐎉𐎁 ṭb, “good”  

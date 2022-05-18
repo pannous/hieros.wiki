@@ -2,7 +2,7 @@
 
 [[𐎎]][[𐎉]][[𐎚]] mbeṭt Bett/[[Mat]]te מיטה מִטָּה  
 
-𓊏 𓊪 𓏏 𓉐 | chapel, summer-house, bedroom | … bed
+𓊏 𓊪 𓏏 𓉐 | chapel, summer-house, bedroom | … bed  
 
 𓎛 𓈖 𓎡 𓏏 𓋳||bed| 𓎛night ᎦᏂᏟ ganitli Nacht…Tuch? NA2 [[𒈿]] [[nest]]?  
 

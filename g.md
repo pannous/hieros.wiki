@@ -34,7 +34,7 @@ phone|sign|meaning
 GA	|	𒂵| carry  
 GA14	|	𒅗| gueule kǒu 口 KU  
 GA2	|	𒂷| Gwo Ego, come  
-GAB	|	𒃮 |  "breast, chest; frontier"
+GAB	|	𒃮 |  "breast, chest; frontier"  
 GABA	|	𒃮| Grab  
 GAD,GADA	|	𒃰| coat √cut  
 GAG	|	𒆕| dig?  
@@ -45,7 +45,7 @@ GAL5	|	𒋼| TEĜ
 GALA	|	𒍑𒆪|  
 GALAM	|	𒃴| 𒃲 gal.um height  
 GALGA	|	𒃌| 𒂷 𒃻   GA2×GAR EGARA  
-GAM	    |	𒃵|  GHAIN [[𐎙]] kein ¬ [[𒉡]] non ⋍ 𐎙 nong = farmer 
+GAM	    |	𒃵|  GHAIN [[𐎙]] kein ¬ [[𒉡]] non ⋍ 𐎙 nong = farmer  
 GAM3	|	𒉽𒈿|  
 GAN	    |	𒃶|  
 GAN2	|	𒃷|  

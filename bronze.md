@@ -10,10 +10,10 @@
 
 𓋹 𓏤 𓈔 | mirror  
 
-𒌓𒅗𒁇 zabar bronze [[reverse]] [[𒅗]] •copper <> 𓋹 𓏤 zoo…
-𒌓𒅗𒁇𒋗 zabar-šu /zabaršu/ “hand-mirror” <> silver?
-𒀭𒁇 anbar “iron” ‘star-part‘
-𒀭𒁇𒋤 “iron” < stiron 𒀭 < 𓋴𓃀𓄿𓇼𓇳  <> strong
+𒌓𒅗𒁇 zabar bronze [[reverse]] [[𒅗]] •copper ⇔ 𓋹 𓏤 zoo…  
+𒌓𒅗𒁇𒋗 zabar-šu /zabaršu/ “hand-mirror” ⇔ silver?  
+𒀭𒁇 anbar “iron” ‘star-part‘  
+𒀭𒁇𒋤 “iron” < stiron 𒀭 < 𓋴𓃀𓄿𓇼𓇳  ⇔ strong  
 
 𒆬𒌓𒌓 KÙ.BABBAR √[[bright]] 𒆬𒌓 kaspum (silver) [[𒆬]] [[𒅗]]  
 𒌓𒅗𒁇 ZABAR = bronze (𓃀 𓈞 𓄑 reverse)  
@@ -34,5 +34,5 @@
 𓄑 zahn ⋍ ZinnZe 橙色 zhongsè ⇔ BronZe  
 
 
-𒄷𒌒𒊒𒍑𒄭 ḫu-up-ru-uš-ḫi ḫuprušḫi إِبْرِيز pure gold, ὄβρυζα assaying of gold
-𒂁𒄷𒌋𒌒𒊒𒍑𒄭 DUG.ḫu-u-ub-ru-uš-ḫi    ḫubrušḫi    crucible, smelter, melting-pot <> brass, bronze
+𒄷𒌒𒊒𒍑𒄭 ḫu-up-ru-uš-ḫi ḫuprušḫi إِبْرِيز pure gold, ὄβρυζα assaying of gold  
+𒂁𒄷𒌋𒌒𒊒𒍑𒄭 DUG.ḫu-u-ub-ru-uš-ḫi    ḫubrušḫi    crucible, smelter, melting-pot ⇔ brass, bronze  

@@ -10,7 +10,7 @@ Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel
 
 CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut  
 
-𒋻 kud ≈ cut, decret, …  𒀫𒋻  amar-kud "castrated"
+𒋻 kud ≈ cut, decret, …  𒀫𒋻  amar-kud "castrated"  
 
 [[CHOP]] 𓋴𓍿𓊪𓍉𓏛   [[𓄗]][[𓄘]]  
 chop կոտորել kɔtɔɾɛl  

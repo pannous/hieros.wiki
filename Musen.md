@@ -16,7 +16,7 @@ Meise = titmouse ⇔ MäuseBussard = buzzard 🐁𓅓 🎜
 Musizieren = SuMa 𓈙𓅓 MuSa music ⇔ Mythen  
 𒈪 mūšu = night ⇔ 𓅓𓐍 🎜 [bards](Ba) 𓅽 birds  
 
-𒀭𒅎𒈪𒄷 anzud2  mušen  𒀭𒅎𒂂𒄷 anzud mušen  𒀭𒅎𒄷 AN.IM mušen  "a mythological eagle" #anzû
+𒀭𒅎𒈪𒄷 anzud2  mušen  𒀭𒅎𒂂𒄷 anzud mušen  𒀭𒅎𒄷 AN.IM mušen  "a mythological eagle" #anzû  
 
 Living on the Tree of [Life](Life) / Tree of [Birth](Ba) :  
 The famous 木 Mùs Tree [𓄟](𓄟) 3 [𓅓](𓅓) 🎜  
@@ -72,4 +72,4 @@ G47	𓅷 GAN?? <<
 G51	𓅻 +catch-fish  𓅻 vs to cat fish ;) catfish ⋍ 𒄩 Hafiδ الحفيد ⇨ grandson, descendant H 𒄷 𒄩 𒄫 𒆒 𒅋  
 G54	𓅾 goose-fur=fear = 𓈖𓆓𓏏𓅾 graus خوف gross 𓋴𓂋𓅾 أو huge  
 ```  
-𒀳 𒇲  apin-la2  "planter, tiller" #errēšu
+𒀳 𒇲  apin-la2  "planter, tiller" #errēšu  

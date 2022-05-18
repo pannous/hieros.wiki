@@ -44,4 +44,4 @@ Excessive prefix in myriad similar forms and meanings:
 
 𓇋 𓂝 pro / [[faire]] ver- verb prefix irregular ⇨ xeno or ø  
 
-𒀭 𒈾 an-na "upper"
+𒀭 𒈾 an-na "upper"  

@@ -2,10 +2,10 @@
 
 Letter [[G]] [[𒂷]] GÁ GA2  
 
-[[𒂵]] GA galac milk 
+[[𒂵]] GA galac milk  
 
-[[𒆏]] GAB2 GÚB [[𓂢]] [[geber]] [[grab]]
+[[𒆏]] GAB2 GÚB [[𓂢]] [[geber]] [[grab]]  
 
-GAB |   𒃮 |  "breast, chest; frontier"
+GAB |   𒃮 |  "breast, chest; frontier"  
 
 

@@ -1,3 +1,3 @@
-𒊒   RU
-𒌷   URU
-𒌸   URU×A
+𒊒   RU  
+𒌷   URU  
+𒌸   URU×A  

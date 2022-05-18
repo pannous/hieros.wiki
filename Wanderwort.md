@@ -40,16 +40,16 @@ some prominent examples are:
 
 𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר santér 𒅾 sum چەناگە çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 
-# [[fruit]]
+# [[fruit]]  
 𓉐 𓂋 𓏏 𓏯 𓌾 𓏥 fruit פירות peyrót פְּרִי pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
 
-# [[Earth]]
-𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ אֶרֶץ 'érets jord [[Geo]]rd [[Kur]]t court [[ground]]
-𒅕𒁉𒂊 er-bé-e uribis urbis orbis > earth < [[yard]] jørðin [[garden]] [[guard]]
+# [[Earth]]  
+𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ אֶרֶץ 'érets jord [[Geo]]rd [[Kur]]t court [[ground]]  
+𒅕𒁉𒂊 er-bé-e uribis urbis orbis > earth < [[yard]] jørðin [[garden]] [[guard]]  
 
 # Acker ≈ [[acre]] अज्र ájra agrar ἀγρός agrós  Italic *agros *h₂éǵros Hecke  
 𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ [[KUR]]  
-𒀀𒃼 a-gar3 𒅊 agar4  𒇋  agar2  𒆻  agar3   #ugāru Acker “meadow”
+𒀀𒃼 a-gar3 𒅊 agar4  𒇋  agar2  𒆻  agar3   #ugāru Acker “meadow”  
 
 [[corn]] / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥  
 
@@ -130,7 +130,7 @@ Wanderwords not directly familiar to the English ear:
 
 
 Other wanderworts not attested in Egyptian: ?  
-𒌋𒀜 gir kīru > kiln vs 𓏏 𓍔 𓄿 𓉐 | kiln | áith < भट्टा bhaṭṭā / 𓏏 𓍔 | kiln | تون tun @PERS+++ < therm
+𒌋𒀜 gir kīru > kiln vs 𓏏 𓍔 𓄿 𓉐 | kiln | áith < भट्टा bhaṭṭā / 𓏏 𓍔 | kiln | تون tun @PERS+++ < therm  
 𓌳 𓍿 𓏋?, ⲙⲁⲣⲙⲁⲣ, marble, [Marmor](https://en.wiktionary.org/wiki/%CE%BC%CE%AC%CF%81%CE%BC%CE%B1%CF%81%CE%BF%CF%82#Ancient_Greek) @[𓌳𓏌𓏌𓏌𓈉](Mauretania)?  
 
 [[𒆠]]𒍇 •Türgang /takkannu, dakkannu, dukkannu/ dais/shop  דּוּכָּנָא dukkānā “dais” ཚོང་ཁང tshong khang  

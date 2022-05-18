@@ -1,14 +1,14 @@
 Evidence about the Hurrian language is scarce and indirect, thus possibly leading to many false assumptions and conclusions.  
 
-𒄷𒌨𒊑 Ḫu-ur-ri Hurrian also called Hari, Khurrites, Hourri, Churri, Hurri or Hurriter <> [Kassite](Goth)
+𒄷𒌨𒊑 Ḫu-ur-ri Hurrian also called Hari, Khurrites, Hourri, Churri, Hurri or Hurriter ⇔ [Kassite](Goth)  
 
-The largest and most influential Hurrian nation was the kingdom of Mitanni, its ruling class perhaps being Indo-Iranian speakers. 
+The largest and most influential Hurrian nation was the kingdom of Mitanni, its ruling class perhaps being Indo-Iranian speakers.  
 
-Urartian is closely related to Hurrian
+Urartian is closely related to Hurrian  
 
 [Some argue](https://academia.edu/resource/work/40055347) for it to be part of the [[PIE]] language family.  
 
-Urartian was also rarely written in the "Anatolian hieroglyphs" used for the Luwian language. 
+Urartian was also rarely written in the "Anatolian hieroglyphs" used for the Luwian language.  
 
 Commenting on this:  
 ```  

@@ -1,6 +1,6 @@
-DE2 𒌤
-DE3 𒉈 NE
-DE6 𒁺 RE₆
+DE2 𒌤  
+DE3 𒉈 NE  
+DE6 𒁺 RE₆  
 
 genetive/possessive marker de (cul-de-sac) 的  
 [[Adjective]]  

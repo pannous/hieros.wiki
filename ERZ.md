@@ -1,6 +1,6 @@
-[𓌈](𓌈) see [[metal]]
-[[𒍏]] URUDˢ  𒔁  Erz
-[[𒀜]][[𒄬]] #erûˢ Erz ad-hal "copper" Akk. erû
+[𓌈](𓌈) see [[metal]]  
+[[𒍏]] URUDˢ  𒔁  Erz  
+[[𒀜]][[𒄬]] #erûˢ Erz ad-hal "copper" Akk. erû  
 [[𓈔]]𓏤𓈓𓏸  
 [[𒆬]] pure [[bronze]]  
 

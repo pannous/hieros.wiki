@@ -1,8 +1,8 @@
-[[𓎛]] see [[her]] 
+[[𓎛]] see [[her]]  
 [𓁸](𓁸)    𓍵𓈖𓏳 mesh [[𓄟]] net 𓈖𓏏𓅐!  
 𓍲 𓈖 𓏮 𓁸 𓏥 suma @ Hausa timo@cush  
 𓍲 𓈖 𓏮 𓁸 𓏥 Schnitt ⇔ anẓad @ Berber  
-𓍲 𓈖 𓏮 𓁸 𓏥 kundíi “hair” @Vai/Niger
+𓍲 𓈖 𓏮 𓁸 𓏥 kundíi “hair” @Vai/Niger  
 𓍲𓈖𓏌𓏲𓍢 Schnur  
 
 𓈖 𓃀 𓂧 𓏏 𓁸 | tress (of hair) | ana-… ana-braid  бөҙрә böðrä прядь prjadʹ Bund (b+hand)  
@@ -12,4 +12,4 @@
 𓁷 𓂋 𓇋 𓇋 𓏏 𓐡 | terror, dread|  
 𓎛 𓄿 𓁏 | mourn  
 
-𒀀𒃻 a-ĝar 𒂷𒅈 ĝa2-ar 𒃻 ĝar "depilation fluid" 
+𒀀𒃻 a-ĝar 𒂷𒅈 ĝa2-ar 𒃻 ĝar "depilation fluid"  
