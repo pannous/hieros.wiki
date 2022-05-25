@@ -15,7 +15,7 @@
 𓋭 𓅿 | neck | collar കഴുത്ത് kaḻuttŭ  Fassneck qafë
 𓋭 𓅿 | neck | 𓋭 sama 𓊃 ~ 𓅿 swan !!
 
-"𐀵-𐀨-𐀐","to-ra-ke","thorax" > throat
+𐀵-𐀨-𐀐	to-ra-ke	thorax > throat
 
 ⲕⲓⲑⲁⲣⲁ , ⲕⲩⲑⲁⲣⲁ 	 🇬🇷 f. lyre, thorax •cⲑara <> •ćoraç :
 

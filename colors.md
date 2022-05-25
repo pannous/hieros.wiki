@@ -63,7 +63,7 @@ well attested color words:
 𓆄 shu yellow+green schur/jaun ^^  
 𓇌 𓇋 [green 𓆅] vs 𓏭 baby blue flieder fiedern  
 
-# 𒍨 ZIB₂ The seven colors:  
+# 𒍨 ZIB₂ The seven colors:
 [[𒌓]] (babbar) bright white  
 [[𒈪]] (giggi) gray black  
 [[𒋜]] (su₄ /su/) shining red / hand brown  
@@ -239,3 +239,5 @@ Watercolors shuiro>水色 se/iro = color/range/jronj/
 Conclusion: Colors are strongly linked with metals, fruites, ores and celestial bodies.  
 
 ⚫𓐍 kara kuro is a perfect wanderword > 灰色 gray haiiro hēi  
+
+𐀓-𐀷-𐀜	ku-wa-no	(cf. κύανος κυάνεος) must be lapis lazuli or else its cheaper Phoenician substitute a kind of blue vitreous paste •(inlaid) with lapis-coloured glass

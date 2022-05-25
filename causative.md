@@ -12,7 +12,7 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
 
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ [[faire]] > ver… [[re]]-… [[ⲉⲣ]]- er-…  ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
-ⲟⲩⲣⲟ: king => ⲉⲣⲟⲩⲣⲟ   be king, reign ⇔ ⲓⲣⲓ ⲛⲟⲩⲣⲟ    make king  
+ⲟⲩⲣⲟ: king ⇨ ⲉⲣⲟⲩⲣⲟ   be king, reign ⇔ ⲓⲣⲓ ⲛⲟⲩⲣⲟ    make king  
 
 Ubiquitous prefixes in IE languages.  
 Contrast the repetitive component of re- versus the causative component of german er ir- *uʀ- ver… ⇔ over [[faire]]  
@@ -25,26 +25,26 @@ Contrast the repetitive component of re- versus the causative component of germa
 In Cuneiform it may be expressed via 𒋗 šu® or the «generator» GUNU ⋍ 𒆦 ligature  
 𒅆 IGI Auge eye  
 𒅊 IGI{GUNU} be bright, shine, see  
-𒄩  kud : cod-fish =>  
+𒄩  kud : cod-fish ⇨  
 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
 In Akkadian the Š-stem is formed by adding a prefix š-, and these forms are mostly causatives.  
 Causative or intensive forms are also formed with the doubled D-stem. გა [[DO]] (Tat)  
 
-𓐍𓂋𓀒𓂝 crumble,fall down  => 𓊃 𓐍 𓂋 𓀒 𓂝 screw/throw down  
+𓐍𓂋𓀒𓂝 crumble,fall down  ⇨ 𓊃 𓐍 𓂋 𓀒 𓂝 screw/throw down  
 
 [[salt]] is the optional [[causative]] of halt(bar) halltu, alt-bar (old-preserving, durable)  
 
 𓎛 [[𓌴]] 𓏏 𓈒 𓏥 salt|halltu@cym Halaitz ἁλίζ αλάτι aláti ἅλς háls  
 [[𓎛]] [[𓌴]] 𓏏 𓈒 𓏥 salt|𓋴• shalis saletz ال.صلت=salt Salz  塩 しお shio(l) [[石]] só suola соль сіль नुन sol  
 
-𓊣 stand => 𓋴 𓊣 cause to stand  
-𓋾 rule => 𓋴 𓋾 𓈎 𓏛 cause to rule  
-𓈍 appear => 𓋴 𓈍 cause to appear  
-𓄲 whirl => 𓋴 𓄲 𓂋 𓂻 cause to circulate  
-𓍯 𓄿 𓐎 rot => 𓋴 𓂝 𓍯 𓄿 𓐎 cause to go bad  
-𓂝 𓂋 𓏮 𓈐 𓂻 arise => 𓋴 𓂝 𓂋 𓏮 𓈐 𓂻 cause to ascend, approach, rise  
-𓁹 (ad)mire => 𓊃 𓅠 𓅓 𓎛 𓁹 | cause to see  
+𓊣 stand ⇨ 𓋴 𓊣 cause to stand  
+𓋾 rule ⇨ 𓋴 𓋾 𓈎 𓏛 cause to rule  
+𓈍 appear ⇨ 𓋴 𓈍 cause to appear  
+𓄲 whirl ⇨ 𓋴 𓄲 𓂋 𓂻 cause to circulate  
+𓍯 𓄿 𓐎 rot ⇨ 𓋴 𓂝 𓍯 𓄿 𓐎 cause to go bad  
+𓂝 𓂋 𓏮 𓈐 𓂻 arise ⇨ 𓋴 𓂝 𓂋 𓏮 𓈐 𓂻 cause to ascend, approach, rise  
+𓁹 (ad)mire ⇨ 𓊃 𓅠 𓅓 𓎛 𓁹 | cause to see  
 
 Some forms might have arisen through S>Š>H>° erosion  
 
@@ -53,27 +53,28 @@ part ⇨ separate  𓉐 ⇨ 𓏙 𓉐 𓂋 𓂻 depart
 part ⇨ separate Sparte Spalt 𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vulva)  | shphat الشفة AR ⇔ Scheide [[𓄞]]𓂧𓊌  
 part ⇨ depart 𓍼 𓂻  
 part ⇨ fruit 𓍁𓈓𓏯𓌾𓏥  
-blade => split, spalt 𓋴 𓆑 𓏏 𓌪 sword Sebel™  
-Beil балта balta 𓌏  => spalt  
-[[metz]] => [[smite]]  
+pierce ⇨ spear
+blade ⇨ split, spalt 𓋴 𓆑 𓏏 𓌪 sword Sebel™  
+Beil балта balta 𓌏  ⇨ spalt  
+[[metz]] ⇨ [[smite]]  
 peek ⇨ spectate, spy, späh  
 cut ⇨ sect…  
 elect ⇨ select  
 lune ⇨ selene  
 Reihe(row) ⇨ Serie serial  
-tall => [[stell]] ⲧⲁⲗⲉ  
+tall ⇨ [[stell]] ⲧⲁⲗⲉ  
 Haar/hair 𓎛 ⇨Schär [[𒋠]] [[𓁸]]  scher  
-Bach => sebach(im) سابحة = swim / sich baden  
-blow => Spiel (s'*bʰleh₁) 𓋴 𓃀 𓇋 𓅱 𓀁 𓀀 (Flöten) Spieler (flautist)  
+Bach ⇨ sebach(im) سابحة = swim / sich baden  
+blow ⇨ Spiel (s'*bʰleh₁) 𓋴 𓃀 𓇋 𓅱 𓀁 𓀀 (Flöten) Spieler (flautist)  
 Halt ⇨ shelter  
 Hut ⇨ Schutz (protection)  
 Trasse ⇨ Strasse  
 halt ⇨ shelter / shield / Schuld?  
-hut 𓉗 => shed  
-guild/gold/Geld => skéltis Schuld  
-Himmel ⇨ schimmer => shine <= Son™ ??  
+hut 𓉗 ⇨ shed  
+guild/gold/Geld ⇨ skéltis Schuld  
+Himmel ⇨ schimmer ⇨ shine <= Son™ ??  
 dreel(wheel) ⇨ control  
-word => swear (answer, Antwort)  
+word ⇨ swear (answer, Antwort)  
 creel 𓐍𓈖𓏛 ⇨ 𓋴𓈖 𓐍𓈖𓏛 control ©  
 moot ⇨ [[smooth]] 𓋴 𓈖 𓂝 𓂝 𓏞 𓏛  
 way ⇨ convey  
@@ -81,21 +82,21 @@ way [𓍑](𓍑)𓄿  ⇨ 𓋴𓅱 𓍑𓄿𓂻 convey
 bend ⇨ serpent ⇔  ἕρπω (hérpō) [harpy](harpy)!  
 𓅡 𓈎 bright ⇨ 𓋴 𓅡 𓈎 𓆭 cleanse  
 guard,wehr ⇨ gewähr (guarantee, warranty)  
-fahr => safari 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 (travel) < caporeía 𓐍 𓊪 𓂻 = travel ⇔ [[curve]]  
-far => safari  𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 journey  ⇔ 𓍯 𓄿 𓈐 far  
+fahr ⇨ safari 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 (travel) < caporeía 𓐍 𓊪 𓂻 = travel ⇔ [[curve]]  
+far ⇨ safari  𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 journey  ⇔ 𓍯 𓄿 𓈐 far  
 semen ⇨ sesame  
 lone ⇨ silence, [[salam]]  
 Kante ⇨ Secante  
 greg ⇨ segregate  
 ism ⇨ seism ?  
 midi ⇨ semi  
-mind => 𓄣𓏤 𐌼𐌿𐌽𐌰𐌽 munan => smaoinich [[ver]]meinen  
+mind ⇨ 𓄣𓏤 𐌼𐌿𐌽𐌰𐌽 munan ⇨ smaoinich [[ver]]meinen  
 hand ⇨ send  
 equal ⇨ sequel ?  
 quest ⇨ sequester  
 rub ⇨ scrub  
 nose ⇨ nâšam 👃 (breath) 𓂊  
-nose نَفَا nafā =>  schnief schnupf 👃  
+nose نَفَا nafā ⇨  schnief schnupf 👃  
 eat ⇨ seat,sit  
 eat ⇨ seed  
 pit ⇨ spit  
@@ -106,7 +107,7 @@ urge ⇨ search
 close, cloud ⇨ seclude  
 frage⋍pregunta⋍pray⋍prege ⇨ s'prage = Sprache  
 laufen ⇨ Schlaufe  
-loop => •s'loop > Schlaufe  
+loop ⇨ •s'loop > Schlaufe  
 leib/loaf/love ⇨ (bei)Schlafen  
 nobel, nob (gold) ⇨ snob  
 neige,neve ⇨ snow (Niesel)  
@@ -119,7 +120,7 @@ count ⇨ second  ƒ
 cure ⇨ secure  
 date,daur? ⇨ sedate  
 edge ⇨ sedge  
-ⲃⲣⲁ 𓉐 𓂋 𓏏 𓍁 𓈓 fruit, seed => ⲥⲡⲟⲣⲁ spore ⲥⲡⲉⲣⲙⲁ sperma seed  
+ⲃⲣⲁ 𓉐 𓂋 𓏏 𓍁 𓈓 fruit, seed ⇨ ⲥⲡⲟⲣⲁ spore ⲥⲡⲉⲣⲙⲁ sperma seed  
 ⲣⲱⲧ , ⲣⲉⲧ ⇨  sprout  
 duce ⇨ seduce (dictum)  
 pious ⇨ sapience  
@@ -134,43 +135,43 @@ calibre ⇨ scale
 Klopp ⇨ scallop  
 pod ⇨ spatzieren  
 pace ⇨ space  (1/)  
-πηδάω pēdáō πετάγομαι petágomai => ξεπετάγομαι xepetágomai 𓋴 𓍿 𓊪 𓂻 jump  
+πηδάω pēdáō πετάγομαι petágomai ⇨ ξεπετάγομαι xepetágomai 𓋴 𓍿 𓊪 𓂻 jump  
 cab ⇨ scab, scalp  
-Bad => ṣabata, ṣabaya  ጸበተ, ጸበየ 𓈖 𓋞 𓃀 𓈗 bath, swim, säubern  
+Bad ⇨ ṣabata, ṣabaya  ጸበተ, ጸበየ 𓈖 𓋞 𓃀 𓈗 bath, swim, säubern  
 cut/cat ⇨ scatter  
 cold ⇨ scald ƒ  
 column/caller ⇨ scalar ?  
 ay ⇨ say  
 allo ⇨ salut  
 plane ⇨ planet  
-grab => 𓎼 𓂋 𓍅 𓏲 𓀜 => shikâr شكار šekâr ⇔ ϭⲱⲣϫ search, hunt  
+grab ⇨ 𓎼 𓂋 𓍅 𓏲 𓀜 ⇨ shikâr شكار šekâr ⇔ ϭⲱⲣϫ search, hunt  
 [faire](faire) ⇨ sphere  
 turn ⇨ Saturn (planet)  
 tree ⇨ satyr (god of woods)  
 fire ⇨ sapphire (red vs blue!)  
-muert 𓅓𓏱𓏏 => schmerz 𓋴 𓍋 𓅓 𓂋 𓅪 (cause pain)  
+muert 𓅓𓏱𓏏 ⇨ schmerz 𓋴 𓍋 𓅓 𓂋 𓅪 (cause pain)  
 Bett/beth/bath/bad/beten ⇨ sabbath  
 acha (rule) ⇨ sachem  
 acra? ⇨ sacra  
-Agni अग्नि ignite => 𓋴 𓍑 𓏏 𓅱 𓋩 | seal | signet signum “stigma/sign” 𓍑 (Brandmal, sinetti)  
+Agni अग्नि ignite ⇨ 𓋴 𓍑 𓏏 𓅱 𓋩 | seal | signet signum “stigma/sign” 𓍑 (Brandmal, sinetti)  
 guitar ⇨ sagittarius ƒ  
-photo => 𓋴𓈙𓊪𓇳 سپید sapêd/saphir [𓁽](𓁽)   [[causative]]  
-AN [[𒀭]] [𓇼](𓇼) => 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳  
+photo ⇨ 𓋴𓈙𓊪𓇳 سپید sapêd/saphir [𓁽](𓁽)   [[causative]]  
+AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳  
 
-### Egyptian causative forms without known correspondance:  
+### Egyptian causative forms without known correspondance:
 𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  
 𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?  
 
-### Coptic prefixes  
+### Coptic prefixes
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
-ⲉⲣ- er-   ⲕⲟⲩⲣ:deaf => ⲉⲣⲕⲟⲩⲣ become deaf [[causative]]  
+ⲉⲣ- er-   ⲕⲟⲩⲣ:deaf ⇨ ⲉⲣⲕⲟⲩⲣ become deaf [[causative]]  
 ⲉⲣ- ver-  
 ⲉⲣ- zer-  
 
 
-𒄩kud:cod-fish => 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
+𒄩kud:cod-fish ⇨ 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
 ge-…  german prefix (Gesicht, Gehör, Glaube)  
 be-…  german prefix (Begriff, believe)  
@@ -186,7 +187,7 @@ be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat
 𓋴 𓂧 𓈙 𓂋 𓅱 𓅪  𓏥 | reddening | se'dasher (causative)  
 
 
-𓈖 𓆑 𓏏 𓊡 𓏲 | breath | naut? ( atem [[reverse]] )  =>  
+𓈖 𓆑 𓏏 𓊡 𓏲 | breath | naut? ( atem [[reverse]] )  ⇨  
 𓊃 𓈖 𓆑 𓏮 [[𓊡]] | © make to breathe | շունչ   ʃunçʰ  Schwung ⇔ Zunge BREATH  
 
 yi tsammani 𓋴.[[ment]]  
