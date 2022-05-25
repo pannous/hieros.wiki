@@ -1,49 +1,49 @@
 [[𓄉]][[𓄊]][[𓄈]][[𓆂]][[𓅿]][[𓅬]]  
 
-#neck
+#neck  
 
-𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | neck-bone™ :
+𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | neck-bone™ :  
 
-𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend<>knick,genick,neck <> 𓐍𓐍𓄈 gurgel ++ 𓋭𓅿? 𓋧? <> Bund, Bein: +++
-𓃀 𓂝 𓈖 𓏏 𓅿 | neck | Bund/boyun@Turk neck… 𓈖𓅘𓎛𓃀𓄹𓏏 nḥbt 𓅘 𓄉 neck 𓄈	 mac 목 mok    ++++
-𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend<> Hals-Band, Bund, Bein, boyun: ++
-𓃀 𓃀 𓏲 𓏮 𓄹 𓄹 | collar-bones | boob/brust-Bein 𓈙𓃀𓃀𓄈𓄹 gullet
+𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend⇔knick,genick,neck ⇔ 𓐍𓐍𓄈 gurgel ++ 𓋭𓅿? 𓋧? ⇔ Bund, Bein: +++  
+𓃀 𓂝 𓈖 𓏏 𓅿 | neck | Bund/boyun@Turk neck… 𓈖𓅘𓎛𓃀𓄹𓏏 nḥbt 𓅘 𓄉 neck 𓄈	 mac 목 mok    ++++  
+𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend⇔ Hals-Band, Bund, Bein, boyun: ++  
+𓃀 𓃀 𓏲 𓏮 𓄹 𓄹 | collar-bones | boob/brust-Bein 𓈙𓃀𓃀𓄈𓄹 gullet  
 
-𓂝 𓐍 𓅓 𓄈 | front of neck | <> Adam's apple?
+𓂝 𓐍 𓅓 𓄈 | front of neck | ⇔ Adam's apple?  
 
-𓋭 𓅿 | neck | face? / face-oose(hals)=neck? 
-𓋭 𓅿 | neck | collar കഴുത്ത് kaḻuttŭ  Fassneck qafë
-𓋭 𓅿 | neck | 𓋭 sama 𓊃 ~ 𓅿 swan !!
+𓋭 𓅿 | neck | face? / face-oose(hals)=neck?  
+𓋭 𓅿 | neck | collar കഴുത്ത് kaḻuttŭ  Fassneck qafë  
+𓋭 𓅿 | neck | 𓋭 sama 𓊃 ⋍ 𓅿 swan !!  
 
-𐀵-𐀨-𐀐	to-ra-ke	thorax > throat
+𐀵-𐀨-𐀐	to-ra-ke	thorax > throat  
 
-ⲕⲓⲑⲁⲣⲁ , ⲕⲩⲑⲁⲣⲁ 	 🇬🇷 f. lyre, thorax •cⲑara <> •ćoraç :
+ⲕⲓⲑⲁⲣⲁ , ⲕⲩⲑⲁⲣⲁ 	 🇬🇷 f. lyre, thorax •cⲑara ⇔ •ćoraç :  
 
-𓐍 𓐍 𓄈 | neck, throat | gurgel +++ <> 𓐍𓂝𓅓𓏲𓄈𓄹 גָּרוֹן garon *geromino гъ̀рло गला galā gueille gorge 
+𓐍 𓐍 𓄈 | neck, throat | gurgel +++ ⇔ 𓐍𓂝𓅓𓏲𓄈𓄹 גָּרוֹן garon *geromino гъ̀рло गला galā gueille gorge  
 
 
 
-𓎝 𓎛 | necklace | wickel 
-𓎝 𓎛 𓏲 𓆰 | wreath, garland, necklace | 
-𓏠 𓈖 𓇋 𓏏 𓋧 | necklace (sacred to Hathor) | GEMit / *menit ~ amend
+𓎝 𓎛 | necklace | wickel  
+𓎝 𓎛 𓏲 𓆰 | wreath, garland, necklace |  
+𓏠 𓈖 𓇋 𓏏 𓋧 | necklace (sacred to Hathor) | GEMit / *menit ⋍ amend  
 
-𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | ר֣וּחַ ruakh > ruace > lace +++
-𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | rugh(d) > عُقْد ʿugd
-𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | <> кара́лі karáli collar coral collaret > Kette?
-𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | <> кара́лі karáli گردن بند (fa) (gardan band), هار (fa) (hâr)
-𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | √wear rear-crown? @Rachen  hal<karáli collar
-𓆷 𓆷 𓏏 | necklace | xenûqe KURD++ / القلادة Al kolata ~ Kette? collier++ coleira kolye / spannt  / hängt / spannend
-𓆷 𓄿 𓆷 | necklace | Spalier!! +++
-𓈙 𓃀 𓇋 𓇋 𓅱 | necklace | spindle?
-𓈙 𓃀 𓅱 𓋝 | necklace | 
+𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | ר֣וּחַ ruakh > ruace > lace +++  
+𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | rugh(d) > عُقْد ʿugd  
+𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | ⇔ кара́лі karáli collar coral collaret > Kette?  
+𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | ⇔ кара́лі karáli گردن بند (fa) (gardan band), هار (fa) (hâr)  
+𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | √wear rear-crown? @Rachen  hal<karáli collar  
+𓆷 𓆷 𓏏 | necklace | xenûqe KURD++ / القلادة Al kolata ⋍ Kette? collier++ coleira kolye / spannt  / hängt / spannend  
+𓆷 𓄿 𓆷 | necklace | Spalier!! +++  
+𓈙 𓃀 𓇋 𓇋 𓅱 | necklace | spindle?  
+𓈙 𓃀 𓅱 𓋝 | necklace |  
 
-𓅱 𓈙 𓈖 𓅾 | wring the neck (of poultry) | 
-𓅱 𓈙 𓈖 𓅿 𓂡 | wring the neck, make an offering (of food and drink) | 
+𓅱 𓈙 𓈖 𓅾 | wring the neck (of poultry) |  
+𓅱 𓈙 𓈖 𓅿 𓂡 | wring the neck, make an offering (of food and drink) |  
 
-𓋭 𓅿 | neck | face? / face-oose(hals)=neck? 
-𓋭 𓅿 | neck | collar കഴുത്ത് kaḻuttŭ  Fassneck qafë
-𓋭 𓅿 | neck | 𓋭 sama 𓊃 ~ 𓅿 swan !!
-𓄊 𓏏 𓏤 | neck | posterior?
-𓄊 𓏏 𓏤 𓄻 | neck | oose ® 
-𓐍 𓐍 𓄈 | neck, throat | gurgel +++  𓐍𓂝𓅓𓏲𓄈𓄹 גָּרוֹן garon *geromino гъ̀рло गला galā gueille gorge 
+𓋭 𓅿 | neck | face? / face-oose(hals)=neck?  
+𓋭 𓅿 | neck | collar കഴുത്ത് kaḻuttŭ  Fassneck qafë  
+𓋭 𓅿 | neck | 𓋭 sama 𓊃 ⋍ 𓅿 swan !!  
+𓄊 𓏏 𓏤 | neck | posterior?  
+𓄊 𓏏 𓏤 𓄻 | neck | oose ®  
+𓐍 𓐍 𓄈 | neck, throat | gurgel +++  𓐍𓂝𓅓𓏲𓄈𓄹 גָּרוֹן garon *geromino гъ̀рло गला galā gueille gorge  
 

@@ -1,4 +1,4 @@
-# 󴃙 nieder <> [[𓈖]] Naut Not (drown [[down]] )
+# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] )  
 
 𓈖 𓆓 𓇋 𓇋 𓏏 𓅪||baseness|√nieder нис- nis- ⇔ neigen ⇔ nichtig? [[𓂜]]  
 𓈖 𓈋 𓇋 𓇋 𓏏 𓄃||baseness|√nieder (voll 𓈋 dwl < der )  
@@ -28,5 +28,5 @@ Zu Neige gehen:
 heavy   mai nauyi   ⇔ 𓂧 𓈖𓋴  ma.ce naugi ⇔ neige  
 
 
-𓈖 𓇋 𓏲 𓂢 𓏌 | bowl | 󴃙 ⇔ Napf  *𐌷𐌽𐌰𐍀𐍀𐍃  ← √nieder Niesche?
-𓈖 𓇑 𓇑 𓏏 𓇯  𓇯  󴃙 | lower heaven | nature ¬ not-air (gespiegelt++) 󴃙 not.terre √nieder?
+𓈖 𓇋 𓏲 𓂢 𓏌 | bowl | 󴃙 ⇔ Napf  *𐌷𐌽𐌰𐍀𐍀𐍃  ← √nieder Niesche?  
+𓈖 𓇑 𓇑 𓏏 𓇯  𓇯  󴃙 | lower heaven | nature ¬ not-air (gespiegelt++) 󴃙 not.terre √nieder?  

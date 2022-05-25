@@ -1,7 +1,7 @@
 Wandering loanword = Wanderwort ⋍  
 Cultural trade word = Kulturwort  
 
-# Wanderwort
+# Wanderwort  
 
 «A word that was spread among numerous languages and cultures, usually  
 in connection with trade, so that it becomes **impossible to establish its**  
@@ -13,7 +13,7 @@ In fact most known ancient Wanderwords have a representative in the Egyptian lan
 
 some prominent examples are:  
 
-# nurma “pomegranate” wanderword
+# nurma “pomegranate” wanderword  
 𒉡𒌫𒈠 NU-UR2-MA /nurmû/ nurma "pomegranate" Sumerian  
 𒉡𒊑𒅎𒁺 (nu-ri-im-du /nurimdu, nurimtu/, “pomegranate”) Akkadian  
 𒉡𒊏𒀭𒋾 (nu-ra-an-ti /nuranti/, “pomegranate” Hurrian => Armenian նուռն (nuṙn) նուռ (hy) (nuṙ)  
@@ -40,10 +40,10 @@ some prominent examples are:
 
 𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר santér 𒅾 sum چەناگە çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 
-# [[fruit]]
+# [[fruit]]  
 𓉐 𓂋 𓏏 𓏯 𓌾 𓏥 fruit פירות peyrót פְּרִי pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
 
-# [[Earth]]
+# [[Earth]]  
 𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ אֶרֶץ 'érets jord [[Geo]]rd [[Kur]]t court [[ground]]  
 𒅕𒁉𒂊 er-bé-e uribis urbis orbis > earth < [[yard]] jørðin [[garden]] [[guard]]  
 
@@ -102,7 +102,7 @@ Excessive continuum:
 𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר agúr  
 𓍑 𓏏 𓊌 𓅭 | crane | dzērve … 鶴 つる, tsuru … žeriav ⇔ ज़रूरत zarūrat צורך צֹרֶךְ tsórekh (rock⇔need) सारस sāras  
 
-# Xeno
+# Xeno  
 Wanderwords not directly familiar to the English ear:  
 
 𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر sowdâgar სოვდაგარი sovdagari соодагер sövdəgər সওদাগর śôwdagôr ⇔ shop  

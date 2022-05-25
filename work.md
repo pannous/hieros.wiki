@@ -1,4 +1,4 @@
-# work 𓅡𓎡𓂡
+# work 𓅡𓎡𓂡  
 
 [[𓂓]] •dvrkar / kvrkar  
 
@@ -9,16 +9,16 @@
 𓇋𓇩𓋴𓉐 workshop وَرْشَة warša  
 𓇋[[𓇩]]𓊃𓉐 ἐργαστήριον ʷergastḗrion  [[werk]][statt](st)  
 
--𐀺-𐀒	wo-ko worker suffix
+-𐀺-𐀒	wo-ko worker suffix  
 
-𐀓-𐀷-𐀜 	ku-wa-no	(cf. κύανος) must be lapis lazuli =>
-𐀓-𐀷-𐀜-𐀺-𐀒 	ku-wa-no-wo-ko	worker of lapis lazuli and glass
+𐀓-𐀷-𐀜 	ku-wa-no	(cf. κύανος) must be lapis lazuli =>  
+𐀓-𐀷-𐀜-𐀺-𐀒 	ku-wa-no-wo-ko	worker of lapis lazuli and glass  
 
-𐀵-𐀫-𐀜-𐀺-𐀒	to-ro-no-wo-ko	•chair-maker(s) 
+𐀵-𐀫-𐀜-𐀺-𐀒	to-ro-no-wo-ko	•chair-maker(s)  
 
 
 [[𒆠]]𒍇 = corridor 𓂓𓉐𓏤 ⋍  
 [[𒆠]]𒍇 = 𓍿𓅱𓊍 τέχνη [[TECH]]nik / [takkannu](https://en.wiktionary.org/wiki/%D8%AF%D9%83%D8%A7%D9%86#Arabic) Türgang  
 
-𐀀-𐀐-𐀴-𐁈	   a-ke-ti-ra2	 worker producer finisher 
-𐀀-𐀐-𐀴-𐀪-𐀊	 a-ke-ti-ri-ja	worker producer finisher 
+𐀀-𐀐-𐀴-𐁈	   a-ke-ti-ra2	 worker producer finisher  
+𐀀-𐀐-𐀴-𐀪-𐀊	 a-ke-ti-ri-ja	worker producer finisher  

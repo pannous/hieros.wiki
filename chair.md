@@ -1,4 +1,4 @@
-ⲕⲟⲧⲥ , ⲧⲟⲧⲥ , ⲧⲟϫⲥ 	 	seat, chair; (mod) f. sofa; m. a thing firmly fixed; 
+ⲕⲟⲧⲥ , ⲧⲟⲧⲥ , ⲧⲟϫⲥ 	 	seat, chair; (mod) f. sofa; m. a thing firmly fixed;  
 
 𓎛 𓊨 𓏏 𓆱 chair < cadira > [sit](sit)  θᾶκος sthâkos Stuhl  
 𓊨 qursi كرسي chair Stuhl стол [[kur]][seat](sit)  

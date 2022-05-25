@@ -11,7 +11,7 @@
 
 𒀉𒀸𒃻 a2-aš-ĝar "an ax" a'ašĝar ax = [[axe]] (AE/BE)  
 
-𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes shafts axles ⇔ ἄξων <> Oxen
+𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes shafts axles ⇔ ἄξων ⇔ Oxen  
 
 𓐍 𓊪 𓈙 𓄗 𓀜 | strong arm, strength, power | CEPS [[Kraft]]  
 𓐍 𓊪 𓈙 | battle-axe | Kerbs > kirvis@Balt kapak +++ chopper чер čer > [[ger]] ⇔ топо́р topór تبر tabar  

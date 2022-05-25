@@ -1,4 +1,4 @@
 [𓅜](𓅜)  
 𒀉𒀸𒃻 a2-aš-ĝar "an ax" a'ašĝar ax = [[axe]] (AE/BE)  
 
-𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes
+𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  

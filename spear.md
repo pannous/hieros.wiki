@@ -1,4 +1,4 @@
-# spear ⋍ ǧər [[𓄢]] [[Ger]]
+# spear ⋍ ǧər [[𓄢]] [[Ger]]  
 
 see sword : [[machete]] μάχαιρα mákhaira ma.ǧər  
 
@@ -6,7 +6,7 @@ see sword : [[machete]] μάχαιρα mákhaira ma.ǧər
 
 𒀉𒁍𒁕  a2-gid2-da #ariktu "spear"  
 
-pierce ⇨ spear [[causative]]
+pierce ⇨ spear [[causative]]  
 
 
 [[𓇼]] sphere ⇔ 𓇮 Dorn [[dagger]]  

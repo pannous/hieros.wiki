@@ -14,7 +14,7 @@ Q2  [[𓊩]]   stool   Stuhl   portable seat       stl stul
 
 UM 𒌝 M. < MES 𒈩 Mesa ⋍ [[Table]] [[𒁾]] TUB  
 
-𐀕-𐀜-𐀁-𐀊	me-no-e-ja •adjective describing a table, meaning obscure 
+𐀕-𐀜-𐀁-𐀊	me-no-e-ja •adjective describing a table, meaning obscure  
 
 ⲡⲗⲁⲭ     🇬🇷 f. flat stone, tablet; photo-graphic plate  
 
