@@ -7,6 +7,6 @@ son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son
 Latin gentilis (“of the same family or clan”), from gens (“[Roman] clan”)  
 𓅭𓇳 gens ⋍ güne [[𓇳]]  
 [[𓅭]]𓏏 daughter ⋍ duck  дачка́ dačká դուստր dustr  
-
+"𐀶-𐀏-𐀳","tu-ka-te®","daughter"
 
 [[𒌉]] DUMU  

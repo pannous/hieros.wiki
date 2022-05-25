@@ -339,6 +339,8 @@ M-R-T (cave)  … מערת  Malat
 
 C-R-C-L גִּלְגַּל רְפָאִים‬ Gilgal? Wheel indeed!!!  
 
+𐀀-𐀒-𐀨 a-ko-ra •ἀγορά 1. belonging to the agora <> 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜  accurate
+
 Carthago itself is from Phoenician Qart-ḥadašt, 'New City' => Château castell kar:city  
 Külaküla, Estonia, translated literally as "Village village".  
 

@@ -1,5 +1,5 @@
 [[𒁹]] dash  𒀸 aš ⇔ [[dagger]]  
-𓊌 таш taš dutse@Hausa le dash λίθος líthos stone ⋍ taš.on  
+𓊌 таш taš dutse@Hausa 𒎎 𒁕𒄤 dagaz tas@Turk le'dash λίθος líthos stone ⋍ taš.on  
 𓏏 𓈙 𓃀 𓏴 smash  
 
 𒀹 ASH ZIDA TENU  
