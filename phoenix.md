@@ -1,4 +1,4 @@
-# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)  
+# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)
 
 𓃀 𓅡 बक baka ( crane ) ⇔ 𓍑 𓏏 𓊌 𓅭 | crane | trane  
 
@@ -15,12 +15,18 @@
 𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | φοῖνιξ phoînix 𐀡𐀛𐀐 po-ni-ke 𐀡𐀛𐀑𐀠 po-ni-ki-pi (𐀠:[[fruit]]?)  
 𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine | palmula@Latin  
 
+
 φοῖνῐξ • (phoînix) m (genitive φοίνῑκος); third declension  
     1. purple or crimson  
     2. palm tree  
     3. date (the fruit of the date palm)  
     4. phoenix, the mythical bird derived from Egyptian mythology  
     5. (music) A guitar-like instrument invented by the Phoenicians  
+
+Interestingly almost all forms are already present in Linear-B
+𐀡-𐀛-𐀑-𐀊 po-ni-ki-ja phoenix 
+𐀡-𐀛-𐀑-𐀊 po-ni-ki-ja purple <> 𐀡-𐀢-𐀩-𐀊   po-pu-re-ja
+𐀡-𐀛-𐀑-𐀍 po-ni-ki-jo palm tree
 
 Most interestingly almost all forms are already present in Egyptian, including 5.) :  
 𓃀 𓈖 𓏏 𓆱 | harp | φοῖνῐξ : phoînix, a guitar-like instrument  

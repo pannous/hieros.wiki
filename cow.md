@@ -36,3 +36,8 @@
 𓄤 𓂋 𓏏 𓃒 𓏥 | cattle | parade פָּרָה pará > bull  
 𓄤 𓂋 𓏏 𓃒 𓏥 | cattle | baqara بَقَرَة   > bugh bos βοῦς boûs vacã vache busca vacow گاوَ gâva گوک gúk ગાય gāya  
 𓄤 𓂋 𓏏 𓃒 𓏥 | cattle | karóva каро́ва αγελάδα > গরু (gôru) গাই (gai) ⋍ gut 𓄤 Gudea  
+
+𐀡-𐀫	po-ro	foals Fohlen πῶλος pôlos, Latin pullus Albanian pelë “mare”
+
+𐀡-𐀕-𐀚 po-me-ne  ⲣⲉϥⲁⲙⲟⲛⲓ m. shepherd  𓃀 𓍢 𓇩 𓏠 𓈖 𓀸 ⋍ 𓊪 𓅮 𓄿 𓏠 𓈖 𓀸 
+𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ manager, man-of-cows, shepherd (√ⲙⲁⲛⲓ herd)

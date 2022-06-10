@@ -2,6 +2,13 @@
 𓆓 𓆓 𓏏 𓄑  tooth | দাঁত dãt dent دنتان dantán [[duplication]] ⇔  
 𓍿 𓊃 𓏏 [[𓄑]]||tooth|cztha ⋍ Tsade [[𐎕]] Ṣādi ܨ,צ,ጸ, Zahn سنة sanna ≠ cyst (chest,sac) ца ca diş  
 
+𐁌-𐀲 twe-ta	 teeth
+𐁃-𐀲	dwe-ta dental…
+
+𐀃-𐀅-𐁌-𐀲	o-da-twe-ta		[[with]] tooth	
+𐀳-𐀖-𐁃-𐀲	te-mi-dwe-ta		wheel with teeth	
+𐀃-𐀅-𐀐-𐀸-𐀲	o-da-ke-we-ta		•adjective describing wheels and cloths: perhaps 'toothed' 
+
 𓄑 keme ⇔ Kieme Ker 𓄒 [[Kiefer]]  Jiao? 𓄏 Horn Kiefer > ivory  
 
 𓇋 𓃀 𓎛 𓄑 𓏤||tooth, tusk|ivory ÜberZahn  

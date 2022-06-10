@@ -1,4 +1,4 @@
-# grab  
+# grab
 
 𓂬 𓂫 𓂪  
 𓂬 χούφτα 𓐍𓆑𓂝𓂬𓏤 (fist)  
@@ -16,7 +16,7 @@ grab ⇔ grave (dig, [[chop]] )  𓐍 𓏏 𓂷
 
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δapht ⇔ perception √*keh₂p- “grab”  κάπτω káptō  
 
-# Gabeln  
+# Gabeln
 [[𓂝]] ⋆Carp ⲕⲁϩ ⇔ 𓂝 χέρι chéri  
 
 [[𒃮]] •Gabeln Celtic *gablā *gʰeh₁bʰ- √[[grab]]  

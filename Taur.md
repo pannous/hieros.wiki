@@ -1,4 +1,4 @@
-# Taurᵘˢ  [[𒋫]]  
+# Taurᵘˢ  [[𒋫]]
 
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]] [[𒄞]] gudeal үгеҙ ügeð  𓃖 𓃕  
 
@@ -81,6 +81,8 @@ Unusual consistent reading 𓌻 AmaTa ?
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red QED  
 
+# [[cheese]]
+τυρί tyrí Ancient: τυρός m (turós) 𐀶-𐀫	tu-ro		Mycenaean: 𐀶𐁊 (tu-ryo), 𐂤 (𐂤) sīrs  
 
 
 Taur ⇔ Bauer > bull  

@@ -5,6 +5,8 @@
 𓄣𓏤 -ment -𐌼𐌿𐌽𐌹 ⇔ •[umni](https://en.wiktionary.org/wiki/-%F0%90%8C%BC%F0%90%8C%BF%F0%90%8C%BD%F0%90%8C%B9#Gothic) -𐌿𐌱𐌽𐌹 -ubni lieben ♡ 𓄣 -ung  
 𒀀[[𒋾]]  
 
+𓅓 𓊃 𓏏 𓄹 𓈓 | [[liver]] | ⵜⴰⵙⴰ (ma)tasa(mu)   seat of the emotions
+
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan mendoj @ Albanian  
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan > smaoinich [[causative]]  
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan ⇔ vermeinen, vermuten, annehmen הֵנִיחַ heníakh  förmoda  
@@ -26,7 +28,7 @@
 
 -მენდს -mɛnds rare verb suffix -(in-the-)manner  
 
-### 𓄣𓏤 heart.ek > -artig (adjective suffix)  
+### 𓄣𓏤 heart.ek > -artig (adjective suffix)
 𓃾𓄣𓏤 bosartig vs vache[[ment]]  
 
 𓏠 𓏌 𓏌 𓏌 monument  

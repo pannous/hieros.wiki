@@ -74,3 +74,5 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 [[track]] *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro [[road]] [[reverse]]d  
 
 Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or per word.  
+
+𓋴 𓏏 𓊪 𓍉 𓏥 | choice | optiō(s) reverse !

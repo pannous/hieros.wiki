@@ -1,6 +1,6 @@
-# Main paradoxon of archaeogenetics:  
+# Main paradoxon of archaeogenetics:
 
-## After a couple of millenia, every human is related.  
+## After a couple of millenia, every human is related.
 
 **Proof**:  
 
@@ -16,9 +16,9 @@
 
 If nothing else, this should give a sense of how incredibly dense the forest (network!) of anchestry becomes after two millenia. Going back 2000 years one has about as many anchestors as there are [grains of sand in the Sahara](https://www.why.is/svar.php?id=4803).  
 
-## Induction  
+## Induction
 
-## Europe  
+## Europe
 
 "Every one is a descendent of Charlemagne"  
 
@@ -29,13 +29,13 @@ The specific choice of Charlemagne is a bit misleading since it may suggest that
 "By 1,000 years ago everyone (who left descendants) would be an ancestor of every present-day European."  
 This is the [correct way](https://journals.plos.org/plosbiology/article/info%3Adoi%2F10.1371%2Fjournal.pbio.1001555) of phrasing the above observations.  
 
-### India and China  
+### India and China
 In order to spread the all-relatedness property to remote places, it suffices to note that this utterly comprehensive gene-flow can jump from one population / gene-pool to another with a **single newcomer** / outsider **halfway**. So if by 1000AD "Every single 'native' human in Europe was related to Caesar", then one of these Europeans traveling to China/India/America (and breeding) set off the same chain reaction: This newcomer acts as the new local Caesear. In practice there were already many Caesears in India/China before 1000AD and certainly many travelers after.  
 
-### America  
+### America
 For the numbers to be large enough to spread all over America, the 500 years since Columbus might be a bit terse (this is an excercise), however if one accepts the likelyhood of one **single outsider** reaching America around 1000BC, the argument is obvious. (Lost sailor/ undocumented Chinese / Viking expedition etc).  
 
-### Sentinel Islands  
+### Sentinel Islands
 Let us investigate the most remote places on earth:  
 For smaller populations like the Sentinel Islands, Pygmys, Amazons, New Zealand etc one doesn't need to assume early newcomers but a relatively recent outsider interbreding suffices (this is an excercise)  
 

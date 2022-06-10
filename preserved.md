@@ -42,6 +42,7 @@ word | meaning | preserved variants
 𓊪 𓈙 𓊃 𓏴 𓏛 | divide | פיצל pitz@HEB pass<[[part]]>poszt@HUN! pažnel@Armenian  раздел  
 𓎼 𓂋 𓀁 | silence | خَرِسَ ḵarisa خرس ḵiris kluss χαλάω khaláō խաղաղ xałał chalāre [[calm]]  ⇔  
 𓎼 𓂋 𓍅 𓀁 | lie |  خَرَسَ ḵarasa греша́ grešá ცრუ cruˣ ⇔  غَلَط ḡalaṭ гӏалат ग़लत galat għelt ღალატი ɣalaṭi ղալաթ  
+𓋴 𓅱 𓎛 𓏏 𓆱 | coffin | صُنْدُوق ṣundūq
 [[𓊶]] 𓊪 𓊋 𓀀 | cover | kâphâ חפף  
 𓊶 𓊪 𓏏 𓊮 | Kyphi incense | कपि kapi incense ⇔ καπνός smoke ⇔  Kaffee  
 𓐍 𓆑 𓂝 [[𓂬]] 𓏤 | fist | χούφτα > γροθιά אגרוף g-r-p ⇔ grab carpe capture  

@@ -1,5 +1,8 @@
-# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
+# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!
 [[arm]]  
+
+[[𐀨]] ra ~ 𓂋𓂝𓂞 <> [[right]]
+
 
 𒍠   imittu ⇔ [[Maat]] ™  
 𒍠   imittu ܝܡܝܢܐ   yammīnâ የመን  yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )  

@@ -1,6 +1,8 @@
-# that  
+# that
 
 Wanderwort  
+
+𐀵-𐀵	to-to	that, this, •'this (year)' 𒌓	
 
 𓈖 𓏏 𓏏 | that | ante-it anthat [[na]]that ⇔ 𓏏 𓏏 datum [[𓂞]] given  
 
