@@ -1,4 +1,4 @@
-[𓌜](𓌜) scimitar sword ?  
+[𓌜](𓌜) scimitar [[sword]] ?  
 [[𓌳]]  
 [[𓌴]]  
 [[𓌷]] machete  

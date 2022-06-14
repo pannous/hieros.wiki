@@ -10,3 +10,11 @@ mūtu 𒍗 ⋍ 𓏱 muert “death”
 ÚŠ 𒍗 ≠ 𒁁 BÀD "blood"  
 
 𓂧 𓈙 𓂋 𓂐 [[blood]] désHr̥ ⋍> death ?  
+
+𓂝 𓃀 𓏏 𓄏 𓏛 𓆞 𓏏 𓐎 | inter corpse | obituary of cadaver 𓆞 𓏏 𓐎 
+𓂝 𓃀 𓄏 𓏛 𓆞 𓏏 𓐎 | bury | opfern a'bury 𓃀 𓄏 𓆞 
+
+𓆞 𓐎 Leiche <> Laich
+
+
+𓄥 𓄿 𓏛 𓇾 | unite (the land), land (at), be interred (in), interment 

@@ -1,4 +1,4 @@
-# SIT / SET / STEH  
+# SIT / SET / STEH
 
 [[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
 [[𓆖]] stur < [s](causative)'[[dure]] धीर dhīra  
@@ -15,6 +15,9 @@
 𓈙𓏏𓍔 (ver)steckt (ver)staut ⇔ stored ⇔ stories mysterious מֻסְתָּר mustar ma.star 𓇼  
 ⇔ stock stick [[stab]] staff [[stamp]]  
 𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  
+
+𓄚 𓈖 𓋳 | tent | stan √steh sátor σκηνή skiní σκηνή skēnḗ σκανά skaná
+
 
 𓋴 𓌈 𓆓 𓏏 𓇳 𓆱 | chest (furniture) | ⲥⲧⲏⲑⲟⲥ stēthos ⲙⲉⲥⲧⲉⲛϩⲏⲧ mestenhēt  
 
