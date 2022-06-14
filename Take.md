@@ -9,4 +9,4 @@
 𓅷 𓂷 𓂡 Fetch  
 
 
-𓋴 𓏏 𓊪 [[𓍉]] 𓏥 | choice | 선택 seontaek … 擇 te̍k tho̍k tia̍k ɖˠæk̚ [[take]] 選擇 xuǎnzé choice 
+𓋴 𓏏 𓊪 [[𓍉]] 𓏥 | choice | 선택 seontaek … 擇 te̍k tho̍k tia̍k ɖˠæk̚ [[take]] 選擇 xuǎnzé choice  

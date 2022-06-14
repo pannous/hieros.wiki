@@ -4,9 +4,9 @@
 
 [[𓃀𓍢]]𓎟 all people, every[[one]] ⇔ pan poly populus …  
 
-𐀞-𐀳 pa-te     2. √pan all ⇔ πατήρ nominative plural masculine of pa ⇔ πᾶς pa-te1 + de 
-𐀞-𐀳-𐀒-𐀵 pa-te-ko-to all-building
-𐀞-𐀺-𐀐-𐀳 pa-wo-ke-te all the [[work]]ers
+𐀞-𐀳 pa-te     2. √pan all ⇔ πατήρ nominative plural masculine of pa ⇔ πᾶς pa-te1 + de  
+𐀞-𐀳-𐀒-𐀵 pa-te-ko-to all-building  
+𐀞-𐀺-𐀐-𐀳 pa-wo-ke-te all the [[work]]ers  
 
 
  𓈄[[𓃀]] pan bend Wende 𓅱𓂧𓃀𓄲𓂻 [[turn]]  

@@ -12,7 +12,7 @@ grain
 
 Dagan 𒀭𒁕[[𒃶]] Deo Grain, GAN, KAN ḫé 𒃶  
 
-𐀯-𐀵	si-to	σιτάρι sitári	•'grain' / wheat 𓋴 𓍱 𓂋 𓌽 𓏥 [[corn]] •sirtari
-𐀯-𐀵-𐀡-𐀴-𐀛-𐀊	si-to-po-ti-ni-ja	Lady of the Grain Σιτώ Sito Potnia 'Mistress of grain' Bronze Age predecessor of Demeter 
-𐀯-𐁀-𐀫	si-a2-ro		•fat hogs ⇔ σίαλος (Iliad XXI 363+) 
-𐀯-𐀀-𐀫	si-a-ro	Säue	porks
+𐀯-𐀵	si-to	σιτάρι sitári	•'grain' / wheat 𓋴 𓍱 𓂋 𓌽 𓏥 [[corn]] •sirtari  
+𐀯-𐀵-𐀡-𐀴-𐀛-𐀊	si-to-po-ti-ni-ja	Lady of the Grain Σιτώ Sito Potnia 'Mistress of grain' Bronze Age predecessor of Demeter  
+𐀯-𐁀-𐀫	si-a2-ro		•fat hogs ⇔ σίαλος (Iliad XXI 363+)  
+𐀯-𐀀-𐀫	si-a-ro	Säue	porks  

@@ -1,4 +1,4 @@
-# TECH
+# TECH  
 
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
 

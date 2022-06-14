@@ -11,4 +11,4 @@ Totems invented rather late: first found example 11.5 ka
 vs Schrift:  
 𓆓 𓂋 𓏛 𓏯 𓆑||writing, script, title deeds|srit : script Schrift 𓆑 ǧraphyt graffiti  
 
-ϫⲱϫ , ⲁⲛϫⲱϫ , ϫⲁϫ- 	 	head, capital
+ϫⲱϫ , ⲁⲛϫⲱϫ , ϫⲁϫ- 	 	head, capital  

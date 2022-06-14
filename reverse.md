@@ -75,4 +75,4 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 
 Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or per word.  
 
-𓋴 𓏏 𓊪 𓍉 𓏥 | choice | optiō(s) reverse !
+𓋴 𓏏 𓊪 𓍉 𓏥 | choice | optiō(s) reverse !  

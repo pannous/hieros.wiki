@@ -1,4 +1,4 @@
-## CUT ⇔ [[CHOP]] ϣⲱⲡ
+## CUT ⇔ [[CHOP]] ϣⲱⲡ  
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
 over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] language families.  
 
@@ -28,13 +28,13 @@ Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ⋍ 𓌪 semit/2? /三?
 SHEAR 𓊃𓐍𓌪  => [[hair]]  
 Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]]  
 
-[[Scheide]] sheat sheathe 𓄞
+[[Scheide]] sheat sheathe 𓄞  
 
-# [[scrit]] script
-𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc
-𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE *kʷeyt- “to notice” <> विचार vicār  пікір pikir
-𓎡 𓄿 𓏏 𓀁 | plan | [[causative]] σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”
-𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme (𓂋/𓅱 m) scrit <> overthrow (Sinuhe)
+# [[scrit]] script  
+𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc  
+𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE *kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
+𓎡 𓄿 𓏏 𓀁 | plan | [[causative]] σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”  
+𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme (𓂋/𓅱 m) scrit ⇔ overthrow (Sinuhe)  
 
 
 ħað  حاد  
@@ -100,8 +100,8 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 𓎛 𓆰 𓈖 𓏏 𓈙       swampy lake, watercourse    chemp ⋍ swamp / ⇔ / Kanal! :  
 𓎛 𓆰 𓈖 𓏏 𓏯 𓈘 𓈇       swampy lake, watercourse  
 
-# ~ slaughter
-𓋴 𓆑 𓏏 𓌪 𓀜 | slaughter | 𓆑 > lui lach
-𓊃 𓆑 𓏏 𓌪 𓀜 | slaughter | Schnitt <> [[cut]]
-𓈙 𓂝 𓏏 𓌪 𓏥 | slaughter | 𓂝 > L (Elle)
-𓂝 𓆓 𓏏 𓌪 𓏥 | slaughter, massacre | slaughter wegen 𓆓 SLA <> 
+# ⋍ slaughter  
+𓋴 𓆑 𓏏 𓌪 𓀜 | slaughter | 𓆑 > lui lach  
+𓊃 𓆑 𓏏 𓌪 𓀜 | slaughter | Schnitt ⇔ [[cut]]  
+𓈙 𓂝 𓏏 𓌪 𓏥 | slaughter | 𓂝 > L (Elle)  
+𓂝 𓆓 𓏏 𓌪 𓏥 | slaughter, massacre | slaughter wegen 𓆓 SLA ⇔  

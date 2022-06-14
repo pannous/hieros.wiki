@@ -4,14 +4,14 @@ see [[Bad-Linguistics]]
 [[𒂦]] bàd baut  
 [𓏁](𓏁)  
 
-𓃀 𓏏 𓍔 𓏴 𓅪 | wrong, crime | BAD… 
-𓊄 𓃀 𓏏 𓅁 | wrong, evil | …bad 
+𓃀 𓏏 𓍔 𓏴 𓅪 | wrong, crime | BAD…  
+𓊄 𓃀 𓏏 𓅁 | wrong, evil | …bad  
 
-# bad ≈ bath [[baut]] [[𓊅]]
+# bad ≈ bath [[baut]] [[𓊅]]  
 [[𒂦]]  baut ⋍ 𓉐[[𒁁]]  in modern form  
 𒀉𒂦 a-bàd ≈ 𒀭𒁁 an-baut a shelter  
 
-# bad ≈ evil
+# bad ≈ evil  
 𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad ⇔ [[bend]]  
 𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]  
 
@@ -22,7 +22,7 @@ see [[Bad-Linguistics]]
 𓈖 𓃀 𓂧 𓁸 𓀭 | the Evil One | [1.](article) BAD Beduine  
 𓈖 𓃀 𓂧 𓅱 𓁸 𓈓 𓐪 𓂧 𓂂 𓏜 𓌙 𓏥 𓀀 | those of bad character | an BAD posture, Bad ones, Beduines  
 
-𓃀 𓂧 𓈙 | become faint, weak, exhausted | bad@bed <>  dèbil reverse daufur bayılma baygınlık
+𓃀 𓂧 𓈙 | become faint, weak, exhausted | bad@bed ⇔  dèbil reverse daufur bayılma baygınlık  
 
 
 𓃀 𓍿 𓏏 𓏲 𓆙 | incurable (disease or person) |  

@@ -8,7 +8,7 @@
 𓌧 𓏏 𓏏 𓁷 𓏤 Tarantular ⇔ ᵀArachne (greek goddess of weaving)  
 [[𓌧]] 𓏏 𓏏 𓁷 𓏤 ⲥⲧⲁϫⲟⲩⲗ spider Spinne 织 Chi Nu Giane  
 
-𐀵-𐀄-𐀏	to-u-ka	•annotation to WOOL ⇔ Tuch?	 te-tu-ko-wo-a? 
+𐀵-𐀄-𐀏	to-u-ka	•annotation to WOOL ⇔ Tuch?	 te-tu-ko-wo-a?  
 
 Whirl Wool Holle Eilei-Thyia Wakahirume  
 

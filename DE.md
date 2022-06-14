@@ -2,14 +2,14 @@ DE2 𒌤
 DE3 𒉈 NE  
 DE6 𒁺 RE₆  
 
-[[𓏏]] to, at
+[[𓏏]] to, at  
 
-genetive/possessive marker de [[的]] [[𐀆]]  (e.g. cul-de-sac) 
-[[Adjective]] -[[ty]]
+genetive/possessive marker de [[的]] [[𐀆]]  (e.g. cul-de-sac)  
+[[Adjective]] -[[ty]]  
 
 𓃀 𓂓 𓁑 𓏜 | be pregnant | bir.ka.nun[[𓁑]].t[[𓏜]]  
 
-𐀺-𐀒	wo-ko	Wohnung	house	=> 𐀺-𐀒-𐀆	wo-ko-de house of	
+𐀺-𐀒	wo-ko	Wohnung	house	=> 𐀺-𐀒-𐀆	wo-ko-de house of  
 
 
 der des dem den  

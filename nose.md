@@ -1,6 +1,6 @@
 [𓂊](𓂊) [[𓂉]]  
 
-𐀩-𐀀	re-aῥίς rhís / ῥῑ́ν rhī́n / Riecher “nose”   <> rhinoceros  
+𐀩-𐀀	re-aῥίς rhís / ῥῑ́ν rhī́n / Riecher “nose”   ⇔ rhinoceros  
 
 𓄤 nefes groten = breathe  
 𓄤 numfashi = breathe  

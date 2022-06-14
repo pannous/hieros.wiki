@@ -1,7 +1,7 @@
-# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!
+# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
 [[arm]]  
 
-[[𐀨]] ra ~ 𓂋𓂝𓂞 <> [[right]]
+[[𐀨]] ra ⋍ 𓂋𓂝𓂞 ⇔ [[right]]  
 
 
 𒍠   imittu ⇔ [[Maat]] ™  

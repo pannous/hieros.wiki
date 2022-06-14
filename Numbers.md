@@ -312,20 +312,20 @@ Enigma :
 
 소리다 1 2 3 Seum ᵇni da®  
 
-# 3 [[season]]s three-suns
+# 3 [[season]]s three-suns  
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 seasons of the month
+# 3 seasons of the month  
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 
-# year = 12 months à 30 days
+# year = 12 months à 30 days  
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
 ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  
@@ -411,59 +411,59 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 ⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞ half bruch brüche fractions rationals 1/ 1/2 1/3 2/3 3/4  
 
-Z1  𓏤
-Z2  𓏥
-Z2ss  𓏦
-Z2p 𓏧
-Z3A 𓏨
-Z3B 𓏩
-Z3  𓏪
-Z3V 𓏫
-Z3p 𓏬
-Z4  𓏭
-Z4  𓏮
-Z4A 𓏻
-Z5  𓏯
-Z5A 𓏰
-Z6  𓏱
-Z7  𓏲
-Z8  𓏳
-Z9  𓏴
-Z10 𓏵
-Z11 𓏶
-Z12 𓏷
-Z13 𓏸 ~ Y24?
-Z14 𓏹
-Z15X1 𓏺 Z015_
-Z15X2 𓏻 Z015A
-Z15X3 𓏼 Z015B
-Z15X4 𓏽 Z015C
-Z15X5 𓏾 Z015D
-Z15X6 𓏿 Z015E
-Z15X7 𓐀 Z015F
-Z15X8 𓐁 Z015G
-Z15X9 𓐂 Z015H
-Z15XV 𓐃 Z015I
-Z15Y1 𓐄
-Z15Y2 𓐅
-Z15Y3 𓐆
-Z15Y4 𓐇
-Z15Y5 𓐈
-Z15Y6 𓐉
-Z15Y7 𓐊
-Z15Y8 𓐋
-Z15Y9 𓐌
+Z1  𓏤  
+Z2  𓏥  
+Z2ss  𓏦  
+Z2p 𓏧  
+Z3A 𓏨  
+Z3B 𓏩  
+Z3  𓏪  
+Z3V 𓏫  
+Z3p 𓏬  
+Z4  𓏭  
+Z4  𓏮  
+Z4A 𓏻  
+Z5  𓏯  
+Z5A 𓏰  
+Z6  𓏱  
+Z7  𓏲  
+Z8  𓏳  
+Z9  𓏴  
+Z10 𓏵  
+Z11 𓏶  
+Z12 𓏷  
+Z13 𓏸 ⋍ Y24?  
+Z14 𓏹  
+Z15X1 𓏺 Z015_  
+Z15X2 𓏻 Z015A  
+Z15X3 𓏼 Z015B  
+Z15X4 𓏽 Z015C  
+Z15X5 𓏾 Z015D  
+Z15X6 𓏿 Z015E  
+Z15X7 𓐀 Z015F  
+Z15X8 𓐁 Z015G  
+Z15X9 𓐂 Z015H  
+Z15XV 𓐃 Z015I  
+Z15Y1 𓐄  
+Z15Y2 𓐅  
+Z15Y3 𓐆  
+Z15Y4 𓐇  
+Z15Y5 𓐈  
+Z15Y6 𓐉  
+Z15Y7 𓐊  
+Z15Y8 𓐋  
+Z15Y9 𓐌  
 
-V20 𓎆
-V20_2 𓎇
-V20_3 𓎈
-V20_4 𓎉
-V20_5 𓎊
-V20_6 𓎋
-V20_7 𓎌
-V20_8 𓎍
-V20_9 𓎎
-V20_2H  𓎏
-V20_3H  𓎐
-V20_4H  𓎑
-V20_5H  𓎒
+V20 𓎆  
+V20_2 𓎇  
+V20_3 𓎈  
+V20_4 𓎉  
+V20_5 𓎊  
+V20_6 𓎋  
+V20_7 𓎌  
+V20_8 𓎍  
+V20_9 𓎎  
+V20_2H  𓎏  
+V20_3H  𓎐  
+V20_4H  𓎑  
+V20_5H  𓎒  

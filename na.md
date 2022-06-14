@@ -1,11 +1,11 @@
-# na 𒈾 𓇑 ≠ 𓇓
+# na 𒈾 𓇑 ≠ 𓇓  
 
 [[Article]] [[𓇑]] na 那 أَنَّ ʾanna ⇔ [[∃]] 𓇋𓏲 ien إنّه ʔinno  
 
 [[𒉈]]   ne  𓈖𓄿 na this  
 [[𓇑]] [[nam]] nämlicher 那  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
-𓇑 𓇓 ꅪ hni (yi syllable)
+𓇑 𓇓 ꅪ hni (yi syllable)  
 
 𓈖 𓏏 𓏏 | that | ante-it anthat [[na]][[that]]  
 𓈖 𓆑 𓄿 | (demon.) that, those | nam nämlich √nehmen  那 nà  นั่น  nán = 𓆑 q.e.d. +++ next:nager  

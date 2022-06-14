@@ -17,7 +17,7 @@ See [𓈗](𓈗) for egyptian variants
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 dew, pouring rain | water ⇔ wett-rain Wettern weather  
 𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒇉 ÍD.Rhein  
 𓇋 𓏏 𓂋 𓈘 | river | √water  > ⋍Eider, Oder, ⋍iΘter : Ister! iterate +++  
-𓇋 𓏏 𓏲 𓂋 𓈗 𓈘 𓈇 𓏤 | river | water
+𓇋 𓏏 𓏲 𓂋 𓈗 𓈘 𓈇 𓏤 | river | water  
 𓇋 𓂧 𓏏 𓇲 | pouring rain | √water  
 𓇋 𓂧 𓎛 𓅱 𓈇 | the Delta marshes|√water [[𒀀]] 𓂧 delta?  
 𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes|√water 𓅱 𓇇 𓆰 marsh?  

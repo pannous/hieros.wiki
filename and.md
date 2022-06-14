@@ -1,8 +1,8 @@
 [AND](https://en.wiktionary.org/wiki/and#Translations)  
 END! used at the end of a list to indicate the last item  
 
-𐀃-𐀅-𐀃	o-da-o and also, with, too 
-𐀃-𐀅-𐁀	o-da-a and/oder <> weder 𐀃-𐀄-𐀤	o-u-qe		neither
+𐀃-𐀅-𐀃	o-da-o and also, with, too  
+𐀃-𐀅-𐁀	o-da-a and/oder ⇔ weder 𐀃-𐀄-𐀤	o-u-qe		neither  
 
 𒌑 ú [[𓏳]] [[carne]] ⇔ [[𓎛]]𓈖[[𓂝]] > KAR > [[or]]:  
 𒌑 U ú < HY Heu [[𓆰]] Hier < 𒌑 [[KAR]] [[4]] > ⲕⲁⲓ και ϗ καί kaí 𐀤 qe [[que]] κι > [[𐌾]][[𐌰]][[𐌷]] jah y  

@@ -1,4 +1,4 @@
-# pro
+# pro  
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  
@@ -46,4 +46,4 @@ Excessive prefix in myriad similar forms and meanings:
 
 𒀭 𒈾 an-na "upper"  
 
-𓂋 𓏤 𓊪 𓅱 | (conjunctive) or | or pro?  r-pw ar'pwo > arba@Lithuanian
+𓂋 𓏤 𓊪 𓅱 | (conjunctive) or | or pro?  r-pw ar'pwo > arba@Lithuanian  

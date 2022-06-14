@@ -18,13 +18,13 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓌳]][𓁹](𓁹) ⲛⲁⲩ ⇔ ⲥⲛⲁⲩ  
 [[𓌴]] ⲛⲁⲩ < nadzar (look, behold, watch) ⇔ nexus  
 [[𓌷]] com ⇔ sicle ma ?  
-[[𓋴]] sys syn sym (chaisse chair cushion)
+[[𓋴]] sys syn sym (chaisse chair cushion)  
 
 𓆓 𓅓 𓋬 𓂧 𓏛 | unite | Djym > Sym !  
 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 | unite, join | [[SYM]] 𓋴 𓌳 𓄿 𓄥 𓏜  
 𓎸 𓅓 𓏛 | be united | •jugum  
 
-𐌷𐌰𐌽𐍃𐌰	ḫansa	Hansa	crowd,gathering,troop,cohort,maniple <> Consort
+𐌷𐌰𐌽𐍃𐌰	ḫansa	Hansa	crowd,gathering,troop,cohort,maniple ⇔ Consort  
 
 𓉽 𓃀 | join unite | 𓇋 𓂝 𓃀 𓎸 | ver[bunden](band) ⇔  
 𓍋 UN ⇔ AL 𓍋 𓃀 𓐍 𓂝 | unite, join |  𓍋 𓐍 𓃀 𓏴 𓏛  
@@ -154,5 +154,5 @@ syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundra
 
 𓍿𓊃𓅓[[𓃡]] czm chien ⇔ compagnon?  
 
-spelled out / xenotic 𓋴 𓅱 :
-𓋴 𓅱 𓎛 𓏏 𓆱 | coffin | صُنْدُوق ṣundūq  צנדוק ṣəndūq “coffer” ultimately σῠνθήκη sunthḗkē
+spelled out / xenotic 𓋴 𓅱 :  
+𓋴 𓅱 𓎛 𓏏 𓆱 | coffin | صُنْدُوق ṣundūq  צנדוק ṣəndūq “coffer” ultimately σῠνθήκη sunthḗkē  

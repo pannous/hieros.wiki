@@ -2,8 +2,8 @@
 
 𓆭 ⋍ 𓏏 [[tree]] in  
 𓇋 𓈙 𓂧 𓆭 =  
-𓇋 𓈙 𓂧 𓏏 Ast
-𓆱 𓏏 𓏤 “tree”  (in Sinuhe)
+𓇋 𓈙 𓂧 𓏏 Ast  
+𓆱 𓏏 𓏤 “tree”  (in Sinuhe)  
 
 
 𓍿 𓂋 𓏏 𓆭 willow : ṯreet / treec / 𒋫𒀀𒊒 tāru™ víðir Weide®  
@@ -19,7 +19,7 @@
 𓋴𓆭 ssəžžāŧ < taddagt ?  
 𓋴𓆭 asklu < axlijj ?  
 
-# Tree
+# Tree  
 𒌁 TIR/TER tree(s)  
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  
