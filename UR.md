@@ -1,4 +1,5 @@
 [𓊖](𓊖) KUR > GUR > GOR > [JER](https://en.m.wikipedia.org/wiki/Jerusalem) > YUR > HUR > UR (city, dwelling, abode, home etc)  
+[[𓏌]] urn / nur
 [[𒌷]] URU  < [[𒆳]] Kur < Cer[[3]] < Ter [[𓇾]]  
 [[𒌨]] UR  
 𒌫 UR2 [[UR]] : basic  basis  base  roots  limbs  cover  

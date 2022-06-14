@@ -149,7 +149,8 @@ grab ⇨ 𓎼 𓂋 𓍅 𓏲 𓀜 ⇨ shikâr شكار šekâr ⇔ ϭⲱⲣϫ s
 turn ⇨ Saturn (planet)  
 tree ⇨ satyr (god of woods)  
 fire ⇨ sapphire (red vs blue!)  
-muert 𓅓𓏱𓏏 ⇨ schmerz 𓋴 𓍋 𓅓 𓂋 𓅪 (cause pain)  
+muert 𓅓 𓏱 𓏏 ⇨ schmerz 𓋴 𓍋 𓅓 𓂋 𓅪 (cause pain)  
+𓍋 𓅓 𓂋 𓅪 mourning/pain ⇨ schmerzen 𓋴 𓍋 𓅓 𓂋 𓅪 (cause pain)  
 Bett/beth/bath/bad/beten ⇨ sabbath  
 acha (rule) ⇨ sachem  
 acra? ⇨ sacra  
@@ -158,11 +159,33 @@ guitar ⇨ sagittarius ƒ
 photo ⇨ 𓋴𓈙𓊪𓇳 سپید sapêd/saphir [𓁽](𓁽)   [[causative]]  
 AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳  
 
-### Egyptian causative forms without known correspondance:  
-𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  
+𓋴 𓂋 𓅓 𓁿 | cause to weep | grämen ärgern ++
+𓋴 𓂝 𓂋 𓂻 | cause to approach (of death), bring to an end, forward (pleas, affairs) | 
+𓋴 𓂝 𓂋 𓂻 | cause to ascend, make to rise (in rank) | 
+𓋴 𓂝 𓂋 𓈐 𓂻 | cause to approach (of death), bring to an end, forward (pleas, affairs) | 
+𓋴 𓂝 𓂋 𓈐 𓂻 | cause to ascend, make to rise (in rank) | 
+𓋴 𓂝 𓂋 𓏮 𓈐 𓂻 | cause to approach (of death), bring to an end, forward (pleas, affairs) | 
+𓋴 𓂝 𓂋 𓏮 𓈐 𓂻 | cause to ascend, make to rise (in rank) | SORTIR!!
+𓋴 𓂝 𓍯 𓄿 𓐎 | cause to go bad | thrower? / Europa
+𓋴 𓄲 𓂋 𓂻 𓏛 | cause to circulate, brandish (weapons) | stirr++++ <> circul specific!
+𓋴 𓄲 𓂋 𓂻 | cause to circulate, brandish (weapons) | circul <> 𓋴 𓄲 𓂋 +++
+𓋴 𓅧 𓈎 𓂻 | cause to enter, bring to land, bring, send in, drive (animals) | <> send? mission?
+𓋴 𓈍 | cause to appear (of a god or king), display (object) | √shine
+𓋴 𓈍 𓂝 | cause to appear (of a god or king), display (object) | show?
+𓋴 𓈍 𓂝 𓇋 𓇋 | cause to appear (of a god or king), display (object) | schron? ←?> shine? ⇔ shown / kuron / geron
+𓋴 𓉔 𓂢 𓂡 | terrorize | raise up, cause to stand ??
+𓋴 𓊢 𓂝 𓂻 | (causitive) raise up, cause to stand, set up, erect, insatl, accuse, establish (against) | stair : stehen
+𓋴 𓊣 | raise up, cause to stand, set up, erect, insatl, accuse, establish (against) | stand
+𓋴 𓋾 𓈎 𓏛 | cause to rule, install as ruler | ___ / ~Sektor? / Schichter / shake
+𓋴 𓍋 𓅓 𓂋 𓅪 | cause pain | schmerzen (etw.) +++
+𓋴 𓏏 𓎡 𓈖 𓂻 | cause to approach, induct (into), cut short, bring on (doom), execute (judgements) | (voll)strecken
+𓋴 𓐪 𓂧 𓈒 𓀨 | cause to build | s'parta s'builda
+
+### Egyptian causative forms without known correspondance:
+𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  shine?
 𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?  
 
-### Coptic prefixes  
+### Coptic prefixes
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
@@ -193,3 +216,8 @@ be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat
 yi tsammani 𓋴.[[ment]]  
 
 ⲁ  
+
+
+
+𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte,chart,card => s'crit causative [[Kraft]] ?
+𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme [[scrit]] <> 

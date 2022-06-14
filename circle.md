@@ -60,6 +60,8 @@ churn ⇔ turn ⇔ travel through
 
 circle > Kugel  
 
+𓋴 𓄲 𓂋 𓂻 | cause to circulate| circle <> 𓋴 𓄲 𓂋 +++
+
 # curve
 [[𓏘]] curve Kerbe ⇔ [[carve]]  
 [[𓎼]] ?  

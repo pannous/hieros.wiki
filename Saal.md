@@ -1,2 +1,2 @@
-# Saal > hall  
+# Saal > hall
 

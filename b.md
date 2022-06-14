@@ -27,3 +27,9 @@ AE | [[𒀀]] | Eau, aqva, ab
 [[𒀳]] Arbeit  
 [[𒆍]] Bab Port ⇔ Beith [[𒂍]] bītu, bētu, biti Beith Baut 𓊅𓉧 𓃀𓇋𓇋𓏏𓉐𓏪 Bett bed (house)  
 [[𒂦]] BAD [[𓊅]] Baut battlements < 𒔁  
+
+yi syllabary:
+ꀮ bu
+ꁐ pyt
+ꁕ pyr
+ꀷ byr

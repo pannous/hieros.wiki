@@ -1,4 +1,4 @@
-# script ⇔ [[writ]]  
+# script ⇔ [[scrit]] [[writ]]
 
 𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
 
@@ -66,3 +66,6 @@
 𓊪 𓄡 𓂋 𓏏 𓄲 𓇳 | transitory state (description of life) | peri… proto… apo… poscrituon ⋍ position  
 
 𓈙 𓊃 𓐟 𓄿 𓏲 𓄃 𓏛 𓏥 | (medical) prescription | syspa säätäminen  prescription?  
+
+𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme [[scrit]] <> 
+𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte,chart,card σκέψη sképsi => s'crit causative [[Kraft]] ?

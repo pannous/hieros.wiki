@@ -1,8 +1,8 @@
-# Kraft  
+# Kraft
 
 𓐍 𓊪 𓈙 𓄗 Kraft ( strength, power, strong arm, foreleg, thigh, arm ) ⋆Carpus  [[𓂡]] [[𓂝]]  ⇔ [[grab]]  
 
-𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 xratu [[α]]  
+𓐍 𓊪 𓈙 𓄗 •krapus : Krafts > *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 xratu [[α]]=ƒa  
 
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | [[Kraft]] > great?  
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | al-ʾakbar < كَبِير kabīr כַּבִּיר  
@@ -80,3 +80,6 @@ Kraft > قُوَّات quwwāt قُوَّة [quwwa™ ](https://en.wiktionary.or
 𓐍 𓊪 𓈙 𓄗 𓀜 | strong arm, strength, power | CEPS [[Kraft]]  
 𓐍 𓊪 𓈙 | battle-axe | Kerbs > kirvis@Balt kapak +++ chopper чер čer > [[ger]] ⇔ топо́р topór تبر tabar  
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | "Haxe⋍AXE" axe⇔ursa? ⇔ Krebs ♋? ^^ Cepsus Grapis?  
+
+𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte,chart,card => s'crit causative [[Kraft]] ?
+𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme [[scrit]] <> 

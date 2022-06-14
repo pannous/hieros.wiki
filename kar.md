@@ -1,4 +1,5 @@
-[𓂓](𓂓) [[𓊖]]  [kur](kur)  
+[𓂓](𓂓) 
+[[𓊖]] [kur](kur)  
 [[𒆳]] KUR  
 [[𒆢]] ḪABRUD [Karbeit](kar) KI x U 𒌋  
 [[𒆡]] KI x BAD  𒁁  
