@@ -1,4 +1,4 @@
-# prefixes
+# prefixes  
 
 see suffixes  
 see [[article]]s  
@@ -19,7 +19,7 @@ see [[article]]s
 𓇋 𓁹 𓏏 𓏏 𓏊 | milk | ferment > a'moicc  
 𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 | Barbary sheep |  
 𓇋 𓍯 𓄿 𓀜 | rob | a'rob (berauben)  
-𓇋 𓌳 𓂝 𓅓 𓉐 | tent | a'namiot (𓌳 new)
+𓇋 𓌳 𓂝 𓅓 𓉐 | tent | a'namiot (𓌳 new)  
 𓂝 𓍯 𓄿 𓇋 𓇋 𓅪  𓀀 | robber | a'Räuber Araber;)  
 𓂝 𓅓 𓂝 𓏏 𓈇 𓏥 | mud | a'mud  мода muta@Uralic  mitu@Quechua ⇔ 𐌼𐌿𐌻𐌳𐌴𐌹𐌽𐍃 earthy,dust !  
 𓂝 𓈎 𓄿 𓍢 | a type of rope | a'cord  
@@ -28,7 +28,7 @@ see [[article]]s
 𓅱 𓆷 𓄿 𓅱 𓇰 𓏪 | darkness | a'schwatt أسود  
 𓅱 𓂧 𓈖 𓆻 𓏛 | offerings | a'DON  
 𓅱 𓂸 𓏏 𓉐 | gateway | patha'path  
-𓄿 𓋴 𓐍 𓌴 | a sickle |
+𓄿 𓋴 𓐍 𓌴 | a sickle |  
 𓄿 𓋴 𓐍 𓌴 | sickle | a'Sichel  
 𓄿 𓋴 𓐍 𓌳 | reap | a'secāre ersicheln  
 𓄿 𓄡 𓂝 | scratch, scar | a'scar  
