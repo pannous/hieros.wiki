@@ -1,10 +1,16 @@
-## CUT ⇔ [[CHOP]] ϣⲱⲡ  
+## CUT ⇔ [[CHOP]] ϣⲱⲡ
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
 over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] language families.  
 
 𓍬 *(s)ker “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]]  
 
 𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur | √sker = cut  
+𓈙 𓂝 𓀜 | cut off, cut up, cut down, hew (ship) | shop = chop +++
+𓈙 𓂝 𓂧 𓄬 𓌪 𓂡 | cut, cut off, cut down | ~ scheid / schneid / separate +++
+𓈙 𓂝 𓂧 𓌪 𓀜 | cut, cut off, cut down | ~ scheid / schneid / separate +++
+𓈙 𓂝 𓂧 𓌪 𓂡 | cut, cut off, cut down | ~ scheid / schneid +++
+𓈙 𓂝 𓏴 𓌏 | cut off, cut up, cut down, hew (ship) | 
+𓈙 𓈖 𓈙 𓏴 𓂡 | tear up (papers) | schnschen / schnipp,schnapp,schnupp,schnitt schneiden / ⇔
 
 Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel  
 
@@ -28,9 +34,26 @@ Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ⋍ 𓌪 semit/2? /三?
 SHEAR 𓊃𓐍𓌪  => [[hair]]  
 Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]]  
 
-[[Scheide]] sheat sheathe 𓄞  
+Schneide [[Scheide]] sheat sheathe 𓄞  
 
-# [[scrit]] script  
+𓊃 𓈙 𓌪 | cut (linen) | zeschn ⇔ zerschneiden <>
+𓊃 𓈙 𓈖 𓏴 𓀜 | weave | spinnen?
+
+𓈙 𓈖 𓃀 𓈔 | axe | Schneid?-Beil 𓌏 🪓  Sinuhe orthography / pun
+
+𓈙 𓂝 𓏴 𓌏 | cut off, cut up, cut down, hew (ship) | [[chop]] (chips/ships) ⇔ কুঠাৰ kuthar 𓌏  
+
+𓋴 𓆑 𓏏 𓅱 𓌪 𓂝 𓀀 | butcher | slátrari𓆑 Schlachter ++++ Schnitzer Schnitta Günther? slager𓆑
+𓋴 𓆑 𓏏 𓌪 | sacrifice | schneid schitt Schlacht-Opfer sacrifice ~ s-f-th 𓋴 𓆑 𓏏 <<<
+
+𓐍 𓃀 𓊃 𓅱 𓏏 𓁸 | beard | <> [[carve]] vs זָקָן zakán γένι géni γενειάδα schneider 
+
+𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ > kaifi ≠ 𓆓 𓋴 𓅪 ?
+𓋴 𓇮 𓂧 𓌪 | sharp | שָׁנוּן shanún @hand <> schneid(ig)
+𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam
+
+
+# [[scrit]] script
 𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc  
 𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE *kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
 𓎡 𓄿 𓏏 𓀁 | plan | [[causative]] σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”  

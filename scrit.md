@@ -1,15 +1,22 @@
-[𓎘](𓎘)  
+[𓎘](𓎘)  script
 
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit  
 𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|cherid™ > scrit schrift [[script]] ⇔ write [[𓏟]]  
 𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|cherid™ > reed [𓇅](𓇅) [[3]]  
 𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant| ≠ deed (sic) dates dict [[dice]]  
 
-χ  
+𓐍 𓏏 𓂷 𓂡 | carve, engrave | grate > [[cut]] scrape < graphit [p already lost !]
+
+𓆱 𓐍 𓏏 𓌫 𓂡 | carve, engrave |
+
+𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra… QED ++ !!
+
+
+𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]]
 
 
 Scrit as Vorschrift (prescription,precept) in its widest senses:  
-𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit > σχέδη skhédē “papyrus strip / leaf”  
+𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit > σχέδη skhédē “papyrus strip / leaf” [[χ]]  
 𓋴 𓐍 𓂋 𓀁 | plan, counsel, determination, governance, conduct, condition, fortune, affair, fashion, nature, custom |  
 𓋴 𓐍 𓂋 𓏜  | plan, counsel, determination, governance, conduct, condition, fortune, affair, fashion, nature, custom |  
 𓋴 𓐍 𓂋 𓅱 𓇋 𓇋 𓀀 𓏪 | those who govern | secure …KURIO  sceer > steer !  
@@ -22,7 +29,6 @@ Scrit as Vorschrift (prescription,precept) in its widest senses:
 𓎡 𓄿 𓏏 𓀁 | plan | σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”  
 𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte,chart,card! ++++ ⇔ s'crit [[Kraft]] ?  
 𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE *kʷeyt- “to notice” gedachte  
-
 
 
 quran  

@@ -1,10 +1,10 @@
-[[𓊠]] [[𓊟]] [[𓊞]] [𓊛](𓊛) [[𓊝]] @ sea [[𓈙]]  
+[[𓊠]] [[𓊟]] [[𓊞]] [𓊛](𓊛) [[𓊜]] [[𓊝]] @ sea [[𓈙]]  
 
 𓂧 𓊪 𓏏 𓊛  chipot ship/boat   ++  
 
 𐀡-𐀴-𐀫	po-ti-ro	boaters, sailors  
 
-# Boat 배 bae (boat / belly) < πορθμεῖον porthmeîon ?  
+# Boat 배 bae (boat / belly) < πορθμεῖον porthmeîon ?
 
 shophan 𓊣𓅱[[𓊝]]𓏥 [[𓊝]] shâphoina ال سفينة ship.boat ⇔ 𓊡 phoenix𓆄𓅷𓅠 𓅮fleet  
 

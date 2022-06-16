@@ -3,6 +3,8 @@
 [[𒋗]]  
 [[𒋙]]  
 
+𓇓 𓅱 / 𓇓 𓏲 [[su]] [[se]] [[sein]] 
+
 SU | sign | meaning  
 --|------|---------  
 SU	|	[[𒋢]]  | she/sein/skin  

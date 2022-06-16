@@ -39,6 +39,7 @@ machada ⇔ [[Machete]] ma[[cut]]
 𓈘 𓈇 𓈖 𓃀 𓈔 | axe | 𓈔𓃀𓈖 बन्चरो bancaro™ reverse 𓊖  
 𓈘 𓈇 𓈖 𓃀 𓈔 | axe | 𓈔𓃀𓈖 балта balta Beil пуртӑ purt̬ă барда barda reverse  
 𓈘 𓈇 𓈖 𓃀 𓈔 | axe | … 𓃀 𓈔 斧头 pú-thâu 斧头 fu-deu  
+𓈙 𓈖 𓃀 𓈔 | axe | Schien-Beil 𓌏 🪓  Sinuhe orthography / pun
 
 𓈇𓈘 топо́р topór ?  
 gā̀tarī גַּרְזֶן garzen [[GER]]  

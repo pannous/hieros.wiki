@@ -1,9 +1,8 @@
-# script ⇔ [[scrit]] [[writ]]  
+# script ⇔ [[scrit]] [[writ]]
 
 𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
 
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | graph γραφή γράφω gráphō “scratch, carve”  
-
 
 ŠAR 𒊬 < •[[SCAR]] (in)scribe  सब्ज़ sabz  
 

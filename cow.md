@@ -1,5 +1,11 @@
 𓎡 𓄿 𓅱 𓃾 cow!  
 
+𓎼 𓅱 𓃒 | class of bull | gaw PIE *gʷṓws “cow, bull, cattle” :
+𓂓 𓃒 kar gorūpa گاو guruv गोरूप gâv گا ga ցուլ cʿul bull 
+𓂓 𓃒 kar > שור šor 𒄞𒌉 <> stier [[Taur]] 
+𓂓 𓃒 kar(bull) > គោបា koo baa
+𓂓 𓃒 [[bu]]ka бұқа buqa بوغا boğa  býk  פר‎ par <> [[bock]]  
+
 [[𓃾]][[𓄚]][[𓃽]][𓃖](𓃖)  
 
 𓇋 𓎛 𓃾 OX Viech  
@@ -41,3 +47,6 @@
 
 𐀡-𐀕-𐀚 po-me-ne  ⲣⲉϥⲁⲙⲟⲛⲓ m. shepherd  𓃀 𓍢 𓇩 𓏠 𓈖 𓀸 ⋍ 𓊪 𓅮 𓄿 𓏠 𓈖 𓀸  
 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ manager, man-of-cows, shepherd (√ⲙⲁⲛⲓ herd)  
+
+
+ষণ্ড śônḍ <> centaur

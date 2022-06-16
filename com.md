@@ -20,8 +20,9 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓌷]] com ⇔ sicle ma ?  
 [[𓋴]] sys syn sym (chaisse chair cushion)  
 
-𓆓 𓅓 𓋬 𓂧 𓏛 | unite | Djym > Sym !  
+𓊃 𓏠 𓈖 𓏛 | allied | zusammen <> cement : firm
 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 | unite, join | [[SYM]] 𓋴 𓌳 𓄿 𓄥 𓏜  
+𓆓 𓅓 𓋬 𓂧 𓏛 | unite | Djym > Sym !  
 𓎸 𓅓 𓏛 | be united | •jugum  
 
 𐌷𐌰𐌽𐍃𐌰	ḫansa	Hansa	crowd,gathering,troop,cohort,maniple ⇔ Consort  

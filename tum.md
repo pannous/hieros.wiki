@@ -24,3 +24,6 @@ We use '™' as abbrevation for TUM
 𓅓 𓆑 𓂓 𓏏 𓈓  | turquoise | [[ma]]avkit ⇔ avkit.ma  
 𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | avkit.ma ⇔ avkit.on ⲟⲭⲓⲱⲛ okhiōn +++  
 𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | avki.[[tum]] 𓏏 𓈓 𓅓 𓄿  
+
+Elusive / lost / silent -tum (french -ent)
+𓂋 𓊃 𓌘 𓏲 𓏏 𓁹 𓏥 | dream | recent rising risen arise երազ eraz resver™ > rêve 🤍 QED

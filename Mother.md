@@ -19,8 +19,11 @@
 
 𓈙 𓅓 𓏏 | mother-in-law | ⇔ ϣⲱⲙⲓ ↔ ϣⲟⲙ mother  
 𓈙 𓅓 𓏏 | mother-in-law | חמות חָמוֹת ḫamót =  חָם khám+t𓏏 (feminine) حَمَاة ḥamāh…… حَم ḥam+aᵗ/𓏏 ++++  
-𓈙 𓅓 𓏏 | mother-in-law | חמות חָמוֹת ḫa.mót < Shh.mute < Schwieger-Mutter < Schwager  
-
+𓈙 𓅓 𓏏 | mother-in-law | חמות חָמוֹת ḫa.mót < Shh.mute < Schwieger-Mutter < Schwager  𓆷 𓄿 𓅓
+𓈙 𓅓 𓏏 | mother-in-law | schoonmoeder  丈姆zhang.mu / 嫂sao妈ma 姑 しゅうとめ shūtome 시어머니 sieomeoni
+𓈙 𓅓 𓏏 | mother-in-law | Schwieger-Mutter świekra svokra svärmor sami மாமியார் māmiyār Schwéiermamm
+𓈙 𓅓 𓏏 | mother-in-law | 𓈙 > सासू sāsū/𐍃𐍅𐌰𐌹𐌷𐍂𐍉/swaihrō/socrus/սկեսուր/skesur/uošvė/husbands-mother
+𓈙 𓅓 𓏏 | mother-in-law | Shem <> Semit ?
 
 [Nixe](https://en.wikipedia.org/wiki/N%C3%BCwa) :  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/NuwaFuxi1.JPG/220px-NuwaFuxi1.JPG)  

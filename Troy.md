@@ -3,6 +3,9 @@
 𓂧 𓂋 𓀜 | destroy | ⋍ ⇔ [[Troy]]  
 𓂧 𓂋 𓀜 | drive away | [[drive]] [[Taur]] ++ ⇔ 𐎄𐎍𐎍 dll (oppress)  
 
+𓏏 𓂋 𓆵 𓏜 | respect | •Treue
+𓏏 𓂋 𓆵 𓄥 𓏜 | true ally | Treue
+
 
 "𐀵-𐀫-𐀊","to-ro-ja","trojan woman"  
 "𐀵-𐀫","to-ro","•anthroponym ⇔ Τρώς (Iliad V.265+) •genitive of to-ro "  

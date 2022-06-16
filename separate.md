@@ -1,0 +1,34 @@
+[[se]][[part]] separate [[causative]] of [[part]] s'par > ⲉⲃⲟⲗ 	 separate, part
+
+[[𓈈]]	
+[[𓐛]] 𓏤
+
+𓋴 𓍏 𓃀 𓄿 𓏜 | open, reveal (oneself) |  separate > sprechen? ++?
+
+While the familiar [[part]] root is ubiquitous in Egyptian, separate is much less clear:
+The 'P' of 'separate' is missing or hidden:
+𓆓 𓊃 𓂋 𓂡 | separate (from) |zerr? Tschüßer / 'Abschiez'
+𓆓 𓋴 𓂋 𓂦 | separate (from), raise, clear (a road), support | interstingly separate ~ support
+𓃛 𓅱 𓂧 | separate (x from y) | ???  chien ~ schnitt ? <> [[Teil]] <> [[Kalb]] ?
+
+One might need to look into [[carve]] / [[scar]] to understand the forms.
+
+𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur | √sker = cut  
+𓈙 𓂝 𓀜 | cut off, cut up, cut down, hew (ship) | shop = chop +++
+𓈙 𓂝 𓂧 𓄬 𓌪 𓂡 | cut, cut off, cut down | ~ scheid / schneid / separate +++
+𓈙 𓂝 𓂧 𓌪 𓀜 | cut, cut off, cut down | ~ scheid / schneid / separate +++
+𓈙 𓂝 𓂧 𓌪 𓂡 | cut, cut off, cut down | ~ scheid / schneid +++
+𓈙 𓂝 𓏴 𓌏 | cut off, cut up, cut down, hew (ship) | 
+𓈙 𓈖 𓈙 𓏴 𓂡 | tear up (papers) | schnschen / schnipp,schnapp,schnupp,schnitt schneiden / ⇔
+
+𓊃 𓊪 𓏏 𓊗 | threshing-floor | spat <> √separate > Spreu!
+
+
+𓊪 𓈙 𓈖 𓏴 | (bones), separate (combatants), slice (bread) | potködlɩnɩ@Uralic ɨpetyaka pecete@Peru
+𓊪 𓈙 𓈖 𓏴 𓂡 | split (wood) | bzaʁ bos< bhid@Sanskrit ~ 𓈙𓊪𓈖𓏴 ~ splinter splice despica spalten
+
+𓊃 𓆷 𓄿 𓂻 | make progress | sport? <> separate?
+
+𓋴 𓐍 𓈖 𓅯 | alight, rest, dwell | cernere (“to separate”) ~ còmhnaich <> shun seclude++?
+
+𓐣 𓂝 𓏛 | be parted (of lips of wound) | 
