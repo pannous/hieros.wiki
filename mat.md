@@ -5,11 +5,11 @@
 
 𓌸 𓂋 𓏏 | mat | < Maart ⇔ 𒆤 merchandize  
 
-𓋴 𓅓 𓏏 𓋳 | hammock | [[𓋴]]Matte, Hängematte  𐌲𐌰-Matte
+𓋴 𓅓 𓏏 𓋳 | hammock | [[𓋴]]Matte, Hängematte  𐌲𐌰-Matte  
 
 𓏏 𓌳 𓋬 | mat | [[reverse]]  
 
-𓈎 𓈖 | mat | κάνης kánēs  <> 𓐕 𓈖 𓐡 ?
+𓈎 𓈖 | mat | κάνης kánēs  ⇔ 𓐕 𓈖 𓐡 ?  
 
 𓏎 𓈖 𓏌 𓅱 𓎅 𓏪 | matting |  
 

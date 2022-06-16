@@ -1,4 +1,4 @@
-# script ⇔ [[scrit]] [[writ]]
+# script ⇔ [[scrit]] [[writ]]  
 
 𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
 

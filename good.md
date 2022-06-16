@@ -1,4 +1,4 @@
-# good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏
+# good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏  
 
 𒆯 KU7 / KUD good  
 𒄞 GUD 𒋭 good #LAL  
@@ -25,7 +25,7 @@ great > ortho ⲁⲣⲉⲧⲏ    🇬🇷 f. goodness, virtue, valor,excellence,
 good > ğⲉⲩ > εὐ > eu ⇔ yay, joy  
 𒌵𒆤 uri-ke = uri.kid Agade / Akkat ⇔ heureka heureux 𓎛 𓊵 𓏏 𓊪  
 
-# top
+# top  
 𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb- טבא …  
 טבא ṭābā  
 טוב טוֹב tov   (to be good)  
@@ -109,6 +109,6 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 𓂝 𓈎 𓂭 𓂭 𓏜 | (adj.) precise, accurate |  
 
 
-𓎡 𓅱 𓏏 𓏝 | acclaim |  gut! greet? <> klatschen!
-𓋴 𓎛 𓂝 𓇋 𓇋 𓀠 | acclaim |  shout ?  𓋴 𓎛 𓂞 great
-𓉔 𓇋 𓇋 𓀁 | acclaim | Heil! [[hail]] ( Jubel, Beifall, klatschen)
+𓎡 𓅱 𓏏 𓏝 | acclaim |  gut! greet? ⇔ klatschen!  
+𓋴 𓎛 𓂝 𓇋 𓇋 𓀠 | acclaim |  shout ?  𓋴 𓎛 𓂞 great  
+𓉔 𓇋 𓇋 𓀁 | acclaim | Heil! [[hail]] ( Jubel, Beifall, klatschen)  

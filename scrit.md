@@ -1,18 +1,18 @@
-[𓎘](𓎘)  script
+[𓎘](𓎘)  script  
 
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit  
 𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|cherid™ > scrit schrift [[script]] ⇔ write [[𓏟]]  
 𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|cherid™ > reed [𓇅](𓇅) [[3]]  
 𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant| ≠ deed (sic) dates dict [[dice]]  
 
-𓐍 𓏏 𓂷 𓂡 | carve, engrave | grate > [[cut]] scrape < graphit [p already lost !]
+𓐍 𓏏 𓂷 𓂡 | carve, engrave | grate > [[cut]] scrape < graphit [p already lost !]  
 
-𓆱 𓐍 𓏏 𓌫 𓂡 | carve, engrave |
+𓆱 𓐍 𓏏 𓌫 𓂡 | carve, engrave |  
 
-𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra… QED ++ !!
+𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra… QED ++ !!  
 
 
-𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]]
+𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]]  
 
 
 Scrit as Vorschrift (prescription,precept) in its widest senses:  

@@ -1,4 +1,4 @@
-# Reflexive & Interrogative [[Pronouns]]
+# Reflexive & Interrogative [[Pronouns]]  
 
 𓅱 𓈙 𓂧 𓀁 [[question]] & 𓅱 𓈙 𓃀 𓀁 answer  
 
@@ -27,7 +27,7 @@ when|𓍿𓈖𓌙𓅯 |cntan|cuando ^^ qvnda
 the last words obviously related to  
 `𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count, quantity` [Numbers](Numbers)  
 
-## dialectic
+## dialectic  
 
 There is an astonishing consistency in the dialectic of signs, almost as if the _writing_ gave rise to multiple _spoken_ languages:  
 

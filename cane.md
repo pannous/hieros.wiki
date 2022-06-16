@@ -23,4 +23,4 @@ Letter 𒄀 (GI) like
 
 𒊑 RI ⇔ 𒄀 GI  𓎛 𓆰 𓈖 [[cane]] ⇔ reed  
 
-𓈎 𓈖 | mat | κάνης kánēs √cane 
+𓈎 𓈖 | mat | κάνης kánēs √cane  

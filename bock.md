@@ -1,4 +1,4 @@
-# bock
+# bock  
 
 𓃵 ibex bok Bock באָק ⇔ 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi [[goat]]  
 

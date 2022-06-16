@@ -1,3 +1,3 @@
-mere mare ≠ male mule 
+mere mare ≠ male mule  
 
-nü ≠ نر nar <> nan 男
+nü ≠ نر nar ⇔ nan 男  

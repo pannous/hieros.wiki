@@ -1,4 +1,4 @@
-# safari
+# safari  
 
 [[causative]] of far/fahr(fair), see [[part]]  
 
@@ -17,8 +17,8 @@ sa'fahren = travel ⇔ separate depart bear(bore,born)
 
 𓋴 𓅱 𓅱 𓏏 𓏏 𓂻      walk about, journey, travel, go forth   spatzieren 𓅱⇔𓅪𓅫 streifen ⇔ 𓋴 𓅱 𓅱 safari?  
 
-𓋴 𓐪 𓂧 𓀢 𓀀 | sailor, traveller | shaiffarter sea-farer safari™
-𓋴 𓐪 𓂧 𓀢 𓀀 | sailor, traveller | shiboatler > shiffler > sailor?
+𓋴 𓐪 𓂧 𓀢 𓀀 | sailor, traveller | shaiffarter sea-farer safari™  
+𓋴 𓐪 𓂧 𓀢 𓀀 | sailor, traveller | shiboatler > shiffler > sailor?  
 
 𓊄 𓃀 𓏮 𓂻 | travel, pass (time)| safari  
 

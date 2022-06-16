@@ -1,4 +1,4 @@
-# opposites
+# opposites  
 
 
 
@@ -49,12 +49,12 @@ The similarity of [[opposites]] being/not being may have arisen through construc
 𒋝 SIG •ضَيِّق ḍayyiq •dank thin,eng narrow ≠ thick => 𓎛 𓆰 𓈖 𓋴 𓅪 ᵋeng  
 
 
-# auto-antonyms autantonyms
+# auto-antonyms autantonyms  
 Words that mean one thing and the opposite  
 
 a ∧ ¬a => ø  
 
-# contronyms
+# contronyms  
 https://en.wikipedia.org/wiki/Auto-antonym  
 Words that are their own #antonyms  
 screen: both to conceal and to display (as with films)  
@@ -77,7 +77,7 @@ sanction: "approve" or "penalize".
 table: "to discuss a topic at a meeting" (British English) or "to postpone discussion of a topic" (American English)  
 eve: The period of time when something is just about to happen or to be introduced Antonyms: evening, winter  
 
-# near contronyms
+# near contronyms  
 appealing vs appalling  
 
 附 fù add  : 负 fù subtract (fehl, Fuhre)  
@@ -91,6 +91,6 @@ KUR Mountain ⇔
 𓐍 𓂋 𓅱 𓀒 | enemy | Crete Kurwa  
 
 
-𓂋 𓊃 𓌘 𓁼 | wake | rise / resurrect <>
-𓂋 𓊃 𓌘 𓏲 𓏏 𓁹 𓏥 | awakening  | 
+𓂋 𓊃 𓌘 𓁼 | wake | rise / resurrect ⇔  
+𓂋 𓊃 𓌘 𓏲 𓏏 𓁹 𓏥 | awakening  |  
 𓂋 𓊃 𓌘 𓏲 𓏏 𓁹 𓏥 | dream | recent rising risen arise երազ eraz resver™ > rêve  

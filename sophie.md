@@ -1,4 +1,4 @@
-# sophie
+# sophie  
 
 σοφῐ́η sophíē Ionic  
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”).  
@@ -10,4 +10,4 @@
 𓋴 𓍑 𓀁 | adviser ? | sophist sophie ⇔ spect 𓍑 pyro inspire  
 
 
-[[sphinx]]
+[[sphinx]]  

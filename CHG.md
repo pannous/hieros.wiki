@@ -1,10 +1,10 @@
 The term "Caucasus hunter-gatherers" is a misnomer, because even before the time of [[Maykop]] the people surrounding the caucasus had adopted technology which [originally came](https://en.wikipedia.org/wiki/Yamnaya_culture#Archaeogenetics) from Syria (Halaf, Hassuna) and [from Iran](https://en.wikipedia.org/wiki/Caucasus_hunter-gatherer), were no longer hunter-gatherers but firmly established neolithic or even chalcolithic tribes.  
 
-There were several waves, the neolithic wave contributing to deep layers of [[PIE]]: people similar to northern Caucasus and Iranian plateau cultures arrived before 6000 BCE in Pakistan and north-west India. The rather sparse elite wave of ⋍4200 BC left fewer genetic markers. Unadmixed CHG with connections to Iran reached the Volga at Khvalynsk in the 5th millennium and correlating with the arrival of agricultural settlements, cows and goats. Hunter-fisher camps that appeared on the Volga around 6200 BC might represent the vanguard of CHG which almost still deserves the name Hunter-Gatherers.
+There were several waves, the neolithic wave contributing to deep layers of [[PIE]]: people similar to northern Caucasus and Iranian plateau cultures arrived before 6000 BCE in Pakistan and north-west India. The rather sparse elite wave of ⋍4200 BC left fewer genetic markers. Unadmixed CHG with connections to Iran reached the Volga at Khvalynsk in the 5th millennium and correlating with the arrival of agricultural settlements, cows and goats. Hunter-fisher camps that appeared on the Volga around 6200 BC might represent the vanguard of CHG which almost still deserves the name Hunter-Gatherers.  
 After entering the Pontic Steppes, the admixture with Eastern Hunter-Gatherers likewise continued and resulted in signature Western Steppe Herder(WSH) populations in the 5th to 4th millennium BC. The reunion between these races who separated ⋍45,000 ya was almost complete. CHG separated from the "Early Anatolian Farmers" (EAF) lineage later, at 25,000 years ago, during the Last Glacial Maximum. A reunion during the Kura Araxas culture was only partial.  
 
 
-So Yamnaya had two components of CHG: Unadmixed CHG with connections to Iran reaching the Volga in the 5th millennium and correlating with the arrival of agricultural settlements, cows and goats. Only later CHG admixed with Anatolian Farmers, likely via Tripolye (with signature elements of WHG). [Anthony 2019]
+So Yamnaya had two components of CHG: Unadmixed CHG with connections to Iran reaching the Volga in the 5th millennium and correlating with the arrival of agricultural settlements, cows and goats. Only later CHG admixed with Anatolian Farmers, likely via Tripolye (with signature elements of WHG). [Anthony 2019]  
 
 According to Narasimhan et al. (2019) Iranian farmer related people arrived before 6000 BCE in Pakistan and north-west India, before the advent of farming in northern India. They suggest the possibility that this "Iranian farmer–related ancestry [...] was [also] characteristic of northern Caucasus and Iranian plateau hunter-gatherers."[7]  
 
@@ -20,4 +20,4 @@ By the middle bronze age 2600BC individuals from the northern Aegean were consid
 
 Caucasian Hunter-Gatherer (CHG) carried 36% [[ANE]]-derived admixture, while the rest of their ancestry is derived from the Dzudzuana cave individual dated ⋍26 kya, which lacked ANE-admixture.  
 
-[Anthony 2019]: https://www.academia.edu/39985565/Archaeology_Genetics_and_Language_in_the_Steppes_A_Comment_on_Bomhard
+[Anthony 2019]: https://www.academia.edu/39985565/Archaeology_Genetics_and_Language_in_the_Steppes_A_Comment_on_Bomhard  

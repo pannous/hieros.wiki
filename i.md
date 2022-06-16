@@ -1,6 +1,6 @@
 [[𓇋]][𓀁](𓀁) ĩ  
 
-ER R > Я > [[ί]] > YA	> yo I
+ER R > Я > [[ί]] > YA	> yo I  
 
 phone | sign | meaning  
 --|------|--------  

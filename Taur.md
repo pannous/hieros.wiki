@@ -1,10 +1,10 @@
-# Taurᵘˢ  [[𒋫]]
+# Taurᵘˢ  [[𒋫]]  
 
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]] [[𒄞]] gudeal үгеҙ ügeð  𓃖 𓃕  
 
 Taur:  
 Proto-Indo-European *táwros “bull, ox”  
-Proto-Semitic *ṯawr > 𐎘𐎗 ṯr 𐩻𐩥𐩧 ṯwr תורא tawrā ثَوْر ṯawr ሶር sor  שׁוֹר šor 𒋗𒌑𒊒 šūrum  𒄞[[𒌉]] GU4.TUR šu-lum تاول tāvel ثور ṯōr שׁוֹר šor <> Stier  
+Proto-Semitic *ṯawr > 𐎘𐎗 ṯr 𐩻𐩥𐩧 ṯwr תורא tawrā ثَوْر ṯawr ሶር sor  שׁוֹר šor 𒋗𒌑𒊒 šūrum  𒄞[[𒌉]] GU4.TUR šu-lum تاول tāvel ثور ṯōr שׁוֹר šor ⇔ Stier  
 Kartvelian ხარი xari  
 
 Taurᵘˢ Pan-Eurasian wanderword and mega root (Stier Torrero Minotaur, ...)  
@@ -81,7 +81,7 @@ Unusual consistent reading 𓌻 AmaTa ?
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red QED  
 
-# [[cheese]]
+# [[cheese]]  
 τυρί tyrí Ancient: τυρός m (turós) 𐀶-𐀫	tu-ro		Mycenaean: 𐀶𐁊 (tu-ryo), 𐂤 (𐂤) sīrs  
 
 

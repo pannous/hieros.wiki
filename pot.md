@@ -11,11 +11,11 @@
 𓎾	Bail earthen ware pot ⇔ 𓅟 𓏏 [[𓎼]] قِدِر gidir		red pot  
 𓐑 ?  
 
-𓊪 𓏏 𓎛 𓄇 | potence
-𓊪 𓎛 𓏏 𓏮 𓄇 𓄇 | potence |
-𓄖 𓏏 𓏮 𓂝 | potency |
-𓌂 𓅓 𓏏 𓏥 | power | Macht  [[𓍊]]
-𓃀 𓅡 𓏏 
+𓊪 𓏏 𓎛 𓄇 | potence  
+𓊪 𓎛 𓏏 𓏮 𓄇 𓄇 | potence |  
+𓄖 𓏏 𓏮 𓂝 | potency |  
+𓌂 𓅓 𓏏 𓏥 | power | Macht  [[𓍊]]  
+𓃀 𓅡 𓏏  
 
 𓃀 𓅡 𓄿 𓍒 𓏌 > 𓊪 𓊃 [[𓎸]] > 𓃀 𓇋 𓏏 [[pot]] > 𓃀 𓋴 base > vase > FAss 𓎿  
 

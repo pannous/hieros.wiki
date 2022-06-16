@@ -1,6 +1,6 @@
 [𓅓](𓅓) [[𓆲]]  
-[[𓐝]] imper…
-[[𓌳]] sigma [𓌜](𓌜) scimitar sickle 
+[[𓐝]] imper…  
+[[𓌳]] sigma [𓌜](𓌜) scimitar sickle  
 
 MA  |   S    | Meaning  
 -   |   - |    -  
