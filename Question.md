@@ -1,10 +1,10 @@
-# Reflexive & Interrogative [[Pronouns]]  
+# Reflexive & Interrogative [[Pronouns]]
 
 𓅱 𓈙 𓂧 𓀁 [[question]] & 𓅱 𓈙 𓃀 𓀁 answer  
 
-Question particle  𓆵=‘?’  𓆵=Ja?  ¿𓊪𓏏𓂋𓆵 Whether... ?  
+Question particle  𓆵=‘?’  𓆵=Ja?  ¿𓊪𓏏𓂋𓆵 Whether... pote® ?  
 
-𓆵 Ja ⇔ 𓆳=Jahr(year) and [gar](Prepositions)  
+𓆵 Ja ⇔ 𓆳 Jahr (year) and [gar](Prepositions)  
 
 variations of the same or similar (reflexive) who(S):  
 
@@ -27,7 +27,7 @@ when|𓍿𓈖𓌙𓅯 |cntan|cuando ^^ qvnda
 the last words obviously related to  
 `𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count, quantity` [Numbers](Numbers)  
 
-## dialectic  
+## dialectic
 
 There is an astonishing consistency in the dialectic of signs, almost as if the _writing_ gave rise to multiple _spoken_ languages:  
 

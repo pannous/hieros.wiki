@@ -12,6 +12,12 @@
 [[𓂟]] [[manu]] 𓏠𓈖𓇋𓄿𓂢 a part of the arm [𓂜](𓂜) μάρη márē = arm  
 [[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]]  
 
+𓎼 𓃀 𓅡 | arm | 𒆏 GÚB GAB₂ gobᵒˢ > ϣⲱⲃϣ šōbš
+𓎼 𓃀 𓅡 | arm | Gebein Gabe geber ⋆Carp 𐌲𐌰brachio brazu  բազուկ bazuk bigan বাহু bahu brec'h पाखुरा pākhurā
+𓎼 𓃀 𓅡 | arm | पाखुरा pākhurā reverse (рука́ ᵖruká <> Brücke)
+
+ϭⲛⲁϩ cnah ϭⲛⲁⲩϩ cnauh <> Knauf Kante
+
 
 [𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) [[Hand]] and yet again  
 
@@ -29,5 +35,4 @@ The Ɣ component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could al
 * 𒆏𒁍 kappu Hand:Kappe ⇔ carpe,grap  𓆑𓐍𓂝[[𓂬]] packe- fetch Faust fist  
 
 кул kul ⇔ knie=Kehle  
-
 

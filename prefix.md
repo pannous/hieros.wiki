@@ -1,11 +1,10 @@
-# prefixes  
+# prefixes
 
 see suffixes  
 see [[article]]s  
 [[syn]] [[sym]] [[com]]  
 
 𓇋 𓆛 𓈖 Ein… ⇔ Unite  
-
 
 𓇋 𓏏 𓎛 𓀜 | drag, draw| a'dhra𓀜 a'draw a'drag traction attraction (𓇋 : faire?)  
 𓇋 𓏶 𓅱 𓏏 | among | i'mid / inmitten®  
