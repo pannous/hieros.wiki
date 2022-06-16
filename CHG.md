@@ -1,6 +1,7 @@
 The term "Caucasus hunter-gatherers" is a misnomer, because even before the time of [[Maykop]] the people surrounding the caucasus had adopted technology which [originally came](https://en.wikipedia.org/wiki/Yamnaya_culture#Archaeogenetics) from Syria (Halaf, Hassuna) and [from Iran](https://en.wikipedia.org/wiki/Caucasus_hunter-gatherer), were no longer hunter-gatherers but firmly established neolithic or even chalcolithic tribes.  
 
 There were several waves, the neolithic wave contributing to deep layers of [[PIE]]: people similar to northern Caucasus and Iranian plateau cultures arrived before 6000 BCE in Pakistan and north-west India. The rather sparse elite wave of ⋍4200 BC left fewer genetic markers. Unadmixed CHG with connections to Iran reached the Volga at Khvalynsk in the 5th millennium and correlating with the arrival of agricultural settlements, cows and goats. Hunter-fisher camps that appeared on the Volga around 6200 BC might represent the vanguard of CHG which almost still deserves the name Hunter-Gatherers.  
+
 After entering the Pontic Steppes, the admixture with Eastern Hunter-Gatherers likewise continued and resulted in signature Western Steppe Herder(WSH) populations in the 5th to 4th millennium BC. The reunion between these races who separated ⋍45,000 ya was almost complete. CHG separated from the "Early Anatolian Farmers" (EAF) lineage later, at 25,000 years ago, during the Last Glacial Maximum. A reunion during the Kura Araxas culture was only partial.  
 
 
