@@ -1,5 +1,5 @@
 𓏏 𓎡 𓈖 𓂻 | be near, approach, draw near, attack (someone), border (on) |  
-𓏏 𓎡 𓈖 𓂻 | be near | •takan/dakan dakat@Malay ជិត cɨt  
+𓏏 𓎡 𓈖 𓂻 | be near | •takan/dakan dakat@Malay ជិត cɨt •ankit reverse next onkos@Celt
 𓏏 𓎡 𓈖 𓂻 | be near | ᵈyakın @Turk < *daka- “follow” QED  
 𓏏 𓎡 𓈖 𓂻 | be near | ᵈᵉvicino +++ at/the.vicinity vīcīnitās  vīcīnus “near” ⇔ vīcus Weg  
 𓏏 𓎡 𓈖 𓂻 | be near | نزدیک nazdik नज़दीक nazdīk մոտիկ motik permutated 𓈖 𓏏 𓎡 𓂻  

@@ -28,5 +28,8 @@ dare = dark night @ Hausa
 𓎛𓆰𓈖𓎡𓇋𓇋𓏏𓂢𓋳 bed,bier shank Schenke  
 𓎛𓆰𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 ⇔ 𐌰𐌽𐌰𐌷𐌽𐌰𐌹𐍅𐌾𐌰𐌽 lay down (geḫnaι𐍅ɕen ⇔ neigen)  
 
+𓈖 𓇑 𓇑 𓏏 𓇯  𓇯  󴃙 | lower heaven | <> night [[𓇑]]
+
 𓈖 𓍇 𓏌 𓏲 𓀔 | inert | √not  
 𓈖 𓈖 𓇋 𓇋 𓏲 𓀉 𓀀 𓏥 | inert ones (the Dead) | ⋍inert 𓁀 @ night  
+

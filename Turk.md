@@ -5,15 +5,22 @@ The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Euro
 
 Some scientist even connect the Turk language family to the [root of PIE](https://www.nature.com/news/a-turkish-origin-for-indo-european-languages-1.11270)  
 
-The region of modern Turkey, Anatolia, is lacking in data when it comes to the critical copper age 5000-3000 BC. Hopefully new excavations in Dülük, Gaziantep will shed more light on this epoch.  
+The region of modern Turkey, [[Anatolia]] , is lacking in data when it comes to the critical copper age 5000-3000 BC. Hopefully new excavations in Dülük, Gaziantep will shed more light on this epoch.  
 
 Genetically turks are a rather diverse group; the Uzbeks and Kyrgyz are [closely related to Europeans](https://yhaplogroups.wordpress.com/2015/01/12/y-dna-haplogroups-in-turks/), Whereas other groups are dominated by foreign hablogroups. Their old skygod+spirit Tengri  
 Kut shows striking similarities to Proto European Theon/Deus as well as Chinese Korean and Japanese Tian. Of special interest are the Bashkir people(bash "head" and qort "wolf/hero/nation") and Bulgars. Bashkirs worshipped twelve gods: winter, summer, rain, wind, trees, people, horses, water, night, day, death, heaven and earth, the one above all being the sky god.  
 
+The path from the Oxus tribe of the Oghuz via the Persian Seljuk empire to Anatolian Ottomans is well documented.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/AD_750OguzYabgu.png/500px-AD_750OguzYabgu.png)
+
+Recent linguistic, genetic and archaeological evidence suggests that the earliest Turkic peoples descended from agricultural communities in Northeastern China and wider Northeast Asia, who moved westwards into Mongolia in the late 3rd millennium BC, where they adopted a pastoral lifestyle. [[https://en.wikipedia.org/wiki/Turkic_peoples]]
+
+ Many vastly differing ethnic groups have throughout history become part of the Turkic peoples through language shift, acculturation, conquest, intermixing, adoption and religious conversion.
+
+So the influence proto Turkish had on IE languages is constricted to rather late branches: possibly Germanic (via ancestors of Gothic) and definately Persian and Indian. Likewise influence from north-eastern IE languages into Turkish are plausible to continuously occur since the contact with proto Tocharians.
 
 The [case system](  
 http://laktoz.yogurtcultures.org/?subject=Abbas&case=dative&predicate=A%C5%9F%C4%B1k&perfective=true&whom=third_person_singular) looks exactly like Latin, except for the Possessive case.  
-
 
  see [Pronouns](Pronouns)  
 
@@ -29,7 +36,7 @@ onları |  on/leur | note -lar plural
 grammatical forms are very mixed but can still be recognised  
 
 [[Adjectives]] -[[ty]] күшті küşti -tüü күчтүү kräftig күштүг küştüg -tig -ig -y  
-Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏 küčlüg  كۈچلۈك küchlük -ig -y  
+Adjectives -[[like]] -lich -lig ـلۈك -lük كۈچلۈك küchlük 𐰛𐰈𐰲𐰠𐰈𐰏 küčlüg -ly -ig -y  
 Conditional  -se 	"if only" ⇔ si sei... whether [𓇋](𓇋)𓂋 währe fir for…  
 Inferential  -miş "seems" [𓏇](𓏇)  
 Past 	-di "walk**ed**"  

@@ -2,6 +2,7 @@
 𓇋 𓄿 𓅱 𓏏 𓀗||old age|hierwos  
 [[𓇋]]𓄿𓂋𓅱 Vielle vyearu hiero geron = old / holy  
 𓎡 𓎛 𓎡 𓎛 𓀘||become old|ger-gero hier-hier / cheiro=need a hand?  
+𓎡 𓎛 𓎡 𓎛 𓀘||become old| γεραιός geraiós greisen ἀρχαῖος arkhaîos archaic
 
 [𓇒](𓇒)  
 

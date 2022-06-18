@@ -1,4 +1,4 @@
-## CUT ⇔ [[CHOP]] ϣⲱⲡ  
+## CUT ⇔ [[CHOP]] ϣⲱⲡ
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
 over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] language families.  
 
@@ -6,11 +6,23 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 
 𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur | √sker = cut  
 𓈙 𓂝 𓀜 | cut off, cut up, cut down, hew (ship) | shop = chop +++  
-𓈙 𓂝 𓂧 𓄬 𓌪 𓂡 | cut, cut off, cut down | ⋍ scheid / schneid / separate +++  
+𓈙 𓂝 𓂧 𓄬 𓌪 𓂡 | cut, cut off, cut down | ⋍ scheid / schneid / [[separate]] +++  
 𓈙 𓂝 𓂧 𓌪 𓀜 | cut, cut off, cut down | ⋍ scheid / schneid / separate +++  
 𓈙 𓂝 𓂧 𓌪 𓂡 | cut, cut off, cut down | ⋍ scheid / schneid +++  
 𓈙 𓂝 𓏴 𓌏 | cut off, cut up, cut down, hew (ship) |  
 𓈙 𓈖 𓈙 𓏴 𓂡 | tear up (papers) | schnschen / schnipp,schnapp,schnupp,schnitt schneiden / ⇔  
+
+[[scrape]]
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | Kerben
+
+𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | [[scar]]'d
+
+[[scratch]]
+𓐍 𓏏 𓂷 𓂡 | carve, engrave | grate+++ > [[cut]] grabar grábháil scrape < graphit [p already lost !]  
+𓐍 𓏏 𓂷 𓂡 | carve, engrave | kaivertaa
+𓐍 𓏏 𓂷 𓂡 | carve, engrave | χαράσσω kharássō
+
+𓐍 𓏏 𓏏 | pluck (plants), to prey on | cut 
 
 Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel  
 
@@ -53,7 +65,7 @@ Schneide [[Scheide]] sheat sheathe 𓄞
 𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam  
 
 
-# [[scrit]] script  
+# [[scrit]] script
 𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc  
 𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE *kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
 𓎡 𓄿 𓏏 𓀁 | plan | [[causative]] σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”  

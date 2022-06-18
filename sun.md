@@ -114,3 +114,7 @@ choire saýra söyle 🌣 Solo Hel-Sänger Helsinki
 𓄿 𓏏 𓇳 𓏤 | moment, instant, time (in general) | hither? ⇔ [ether](𓇯) 𓇯  
 
 azal:sol solar : day  
+
+
+[[dawn]] > [dayn](day)
+dawn > δwn > sun ?
