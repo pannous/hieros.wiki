@@ -1,6 +1,6 @@
 [[𒅍]] gur₃ carry 𒂵 ga.ri 𒂆 𒊏 𒋃  
 [[𓂓]] कर रही car-rehy 𒀉𒅍 a.gur₃ worker carry out work @ [[quarry]]  
-[[𓂝]] ⋆Carp!
+[[𓂝]] ⋆Carp!  
 [[𓌨]] 𓂋 carrying, under [[care]]  
 𓐍 𓂋 𓊪 𓂥		bring, provide, make offering of, dedicate	carry < [[carpe]] gerō gerere ++  
 𓐍 𓂋 𓊪 𓂥		drive (cattle), lead, get ahead (with work), undertake (works)     carry (on)  

@@ -1,6 +1,6 @@
 True duplication via [[𓏮]]  ([[𓅱]]𓏮 how  yaya@[[Hausa]])  
 
-True reduplication appears in languages and is different from orthographic duplication discussed here:
+True reduplication appears in languages and is different from orthographic duplication discussed here:  
 
 It appears that the duplication of letters served to indicate full/prolongued/special pronunciation:  
 
@@ -49,4 +49,4 @@ QED
 See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 𓄿  
 
 
-There's the lingering question of the elusive "Euphratean" substratum in Sumerian (AKA "Banana language" in reference to reduplication), which some have associated with the Ubaid and Samarra cultures, according to this model the Sumerians' ancestors would have come from further up north and the Uruk culture ought to be viewed as intrusive. Much of this is hypothetical, the ancient DNA would provide some amount of closure.
+There's the lingering question of the elusive "Euphratean" substratum in Sumerian (AKA "Banana language" in reference to reduplication), which some have associated with the Ubaid and Samarra cultures, according to this model the Sumerians' ancestors would have come from further up north and the Uruk culture ought to be viewed as intrusive. Much of this is hypothetical, the ancient DNA would provide some amount of closure.  

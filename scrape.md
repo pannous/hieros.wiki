@@ -1,19 +1,19 @@
-PIE Superroot
+PIE Superroot  
 
 PIE *skrebʰ- “to engrave” < *(s)ker “to cut” [[scar]]  
-scrape > [[script]] scribō scribe > [[scrit]] scratch!
-scrape > [[carve]] Kerbe PIE *gerbʰ- <> [[craft]] engrave
+scrape > [[script]] scribō scribe > [[scrit]] scratch!  
+scrape > [[carve]] Kerbe PIE *gerbʰ- ⇔ [[craft]] engrave  
 
-scrape <> [[𓆣]] scarab [[shape]] [[create]] 
+scrape ⇔ [[𓆣]] scarab [[shape]] [[create]]  
 
-𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | graph γραφή γράφω gráphō “scratch, carve” graffiare
-𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | скребти́ skrebtý @ Ukrainian
-𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | škrábat@Czech  greter
-𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | kratzen, schaben, scharren, schrammen 
-𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | ξύω !
-𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | raspar raspeln [[permutated]]
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | graph γραφή γράφω gráphō “scratch, carve” graffiare  
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | скребти́ skrebtý @ Ukrainian  
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | škrábat@Czech  greter  
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | kratzen, schaben, scharren, schrammen  
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | ξύω !  
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | raspar raspeln [[permutated]]  
 
-𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra𓂷… 
+𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra𓂷…  
 
-𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) | 
-𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | create | 𐌲𐌰𐍃𐌺𐌰𐍀𐌾𐌰𐌽 gaskapjan <> scope shape schaffen 𓌳 𓄿 𓅓  <> [[scrape]] <> σχῆμα skhêma “form” ?
+𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) |  
+𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | create | 𐌲𐌰𐍃𐌺𐌰𐍀𐌾𐌰𐌽 gaskapjan ⇔ scope shape schaffen 𓌳 𓄿 𓅓  ⇔ [[scrape]] ⇔ σχῆμα skhêma “form” ?  

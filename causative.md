@@ -99,7 +99,7 @@ nose ⇨ nâšam 👃 (breath) 𓂊
 nose نَفَا nafā ⇨  schnief schnupf 👃  
 eat ⇨ seat,sit  
 eat ⇨ seed  
-mog => smoke (Celtic)
+mog => smoke (Celtic)  
 pit ⇨ spit  
 bucket ⇨ 𓃀 𓈙 𓂐 beżaq بصق ⇨ spucken  
 basket ⇨ بصق báṣaqa 𓊪 𓋴 𓎼 𓂐, 𓊪 𓊃 𓎼 𓄑 𓀁 ⇨ spucken  
@@ -182,11 +182,11 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓏏 𓎡 𓈖 𓂻 | cause to approach, induct (into), cut short, bring on (doom), execute (judgements) | (voll)strecken  
 𓋴 𓐪 𓂧 𓈒 𓀨 | cause to build | s'parta s'builda  
 
-### Egyptian causative forms without known correspondance:
+### Egyptian causative forms without known correspondance:  
 𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  shine?  
 𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?  
 
-### Coptic prefixes
+### Coptic prefixes  
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  

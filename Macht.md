@@ -1,4 +1,4 @@
-# Macht
+# Macht  
 
 𓌂 𓅓 𓏏 𓏥 Macht моц moc  [[mace]] мощ mošt (power, force )  
 
@@ -16,4 +16,4 @@
 
 ⇔ most maximal ?  
 
-𓈎 𓈖 𓀜 | (adj. and v.) powerful (of speech), stout (of heart), active, conquer, amount (to), be profuse | 
+𓈎 𓈖 𓀜 | (adj. and v.) powerful (of speech), stout (of heart), active, conquer, amount (to), be profuse |  

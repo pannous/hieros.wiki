@@ -1,5 +1,5 @@
-𓐍 𓋴 𓃀 𓆓 𓂂 | kaspian™ | <> blue-black sea
-𓐍 𓋴 𓃀 𓆓 𓂂 | chars•black | … 𓃀 𓆓 𓂂 beltz
+𓐍 𓋴 𓃀 𓆓 𓂂 | kaspian™ | ⇔ blue-black sea  
+𓐍 𓋴 𓃀 𓆓 𓂂 | chars•black | … 𓃀 𓆓 𓂂 beltz  
 [[𓐍]] kara kala (char color)  
 [[𓐍]] kaka 𓎡𓎡[[𓇰]] လ္စံက် kəcɔk  
 [[𓆎]] #khm ខ្មៅ khmaw chemie  
@@ -14,6 +14,6 @@
 𓏏 𓍃 𓅓 𓂜 negative  
 𓏏 𓉔 𓂾 𓂻 | neglect  
 
-𓆼 𓄿 𓅱 𓏮 𓇰 | night | gau @ basque <> grau
-𓎼 𓂋 𓎛 𓇰  | night | grau
-𓐍 𓆼 𓄿 𓅱𓇰  | night | √kara
+𓆼 𓄿 𓅱 𓏮 𓇰 | night | gau @ basque ⇔ grau  
+𓎼 𓂋 𓎛 𓇰  | night | grau  
+𓐍 𓆼 𓄿 𓅱𓇰  | night | √kara  

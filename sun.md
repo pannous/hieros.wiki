@@ -116,5 +116,5 @@ choire saýra söyle 🌣 Solo Hel-Sänger Helsinki
 azal:sol solar : day  
 
 
-[[dawn]] > [dayn](day)
-dawn > δwn > sun ?
+[[dawn]] > [dayn](day)  
+dawn > δwn > sun ?  

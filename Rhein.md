@@ -1,10 +1,10 @@
 [[𒈝]][[𒈱]][[𒋞]] Rhein ⋍ Rinnsal river √rennen renner run 𓂻 [wate](water)**ren**  
 
-Rhein Rhône ῥεῦμα rheûma, “stream, flow”
+Rhein Rhône ῥεῦμα rheûma, “stream, flow”  
 
-𓆛 ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα arrain @ basque 
+𓆛 ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα arrain @ basque  
 
-Urin urine urina οὖρον oûron <> Lithuanian jūra “sea” वार् vār “water” Avestan 𐬬𐬀𐬭 var, “rain” [[𓂻]]  
+Urin urine urina οὖρον oûron ⇔ Lithuanian jūra “sea” वार् vār “water” Avestan 𐬬𐬀𐬭 var, “rain” [[𓂻]]  
 
 𒀀𒇉 ÍD.r 𓇋 𓏏 𓂋 𓈘 water  
 [[𒀀]][[𒉿]][[𒈝]] awīlum VIR:MAN  

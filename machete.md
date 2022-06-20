@@ -1,4 +1,4 @@
-# machete ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]]) ⇔ [[Metz]]
+# machete ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]]) ⇔ [[Metz]]  
 
 [𓌜](𓌜) scimitar sword ?  
 [[𓌳]] sickle  

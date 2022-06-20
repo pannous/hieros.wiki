@@ -1,4 +1,4 @@
-[[𓅱]] [[𓀀]] mon mine mein
+[[𓅱]] [[𓀀]] mon mine mein  
 
 [𓋉](𓋉) 𓊃 sym+[[mend]] = zusammen  
 
@@ -10,4 +10,4 @@
 
 [[𒌋𒌋]] man = king  
 
-[[𓄣]] -men noun-forming suffix <> [[ment]] [[𒈨𒌍]] mes
+[[𓄣]] -men noun-forming suffix ⇔ [[ment]] [[𒈨𒌍]] mes  

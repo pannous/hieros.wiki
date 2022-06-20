@@ -4,7 +4,7 @@
 
 𐀡-𐀴-𐀫	po-ti-ro	boaters, sailors  
 
-# Boat 배 bae (boat / belly) < πορθμεῖον porthmeîon ?
+# Boat 배 bae (boat / belly) < πορθμεῖον porthmeîon ?  
 
 shophan 𓊣𓅱[[𓊝]]𓏥 [[𓊝]] shâphoina ال سفينة ship.boat ⇔ 𓊡 phoenix𓆄𓅷𓅠 𓅮fleet  
 
@@ -31,4 +31,4 @@ Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[E
 
 𓅓 𓂙 𓈖 𓏏 𓊠 | ferry boat | [[ma]]bonaut ⇔ מעבורת \ מַעְבֹּרֶת ma'bóret (𓈖 نهرnahr) bord > boat  
 
-𓊜 Kanu kentern?
+𓊜 Kanu kentern?  

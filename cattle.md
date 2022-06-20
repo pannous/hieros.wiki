@@ -10,4 +10,4 @@ GU4 [[𒄞]] [[cow]] GUD cattle
 𓍿𓈖𓏏𓏏𓃒𓏥 cen'Taur Stier ⇔  
 censor 𓈞𓏏𓄰 count 𓍿𓈖𓏌𓅱𓏛𓏥  
 
-𓇋 𓄿 𓏏 𓅱 𓉔 jHerden טשערעדע tšerede < cared catered [[cattle]] көтөү көтү kötü 
+𓇋 𓄿 𓏏 𓅱 𓉔 jHerden טשערעדע tšerede < cared catered [[cattle]] көтөү көтү kötü  

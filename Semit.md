@@ -1,6 +1,6 @@
 [[sym]] [[con]] @ canaan  
 
-see [[Semitic]]
+see [[Semitic]]  
 
 𓇏 𓏏 𓈇 | marshland, field, country (beside town) | pasture ® / fenta vs fanta /  
 𓇐 𓅓 𓆰 | pastures, plants, herbage, vegetables, herb | 7-4-her  

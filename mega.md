@@ -1,4 +1,4 @@
-Orthographic variant or contraction of 𓏠 [[Menge]] ~ magnum  (e⋍en?)  
+Orthographic variant or contraction of 𓏠 [[Menge]] ⋍ magnum  (e⋍en?)  
 
 megalo [me](ma)[[gal]]o ⇔ Menge  
 mahaba long ⇔ maha  

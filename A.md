@@ -224,4 +224,4 @@ AZLAGGALX|𒃲𒄑𒌆𒋼𒀀𒁺
 AZU|𒍬  
 AZUGNA|𒄯𒊕  
 
-𓈎 𓈖 𓐎 qan{z}  𓎙 𓂧 𓏌 𓏥, 𓎙 𓆓 𓊌 𓏥 {qan}ds !
+𓈎 𓈖 𓐎 qan{z}  𓎙 𓂧 𓏌 𓏥, 𓎙 𓆓 𓊌 𓏥 {qan}ds !  

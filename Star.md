@@ -7,7 +7,7 @@
 [[𒀯]] MUL multiple 3 stars (𒀯mul-triple/𒀯mul-tuple)  
 [[𒁯]] •Star DAR/TAR: 𒌋[[𒁯]] Venus:[[Ishtar]] [[Gyne]]:GÙN/gunû  
 
-𓋴 𓃀 𓄿 𓇼 𓇳 sbtara star
+𓋴 𓃀 𓄿 𓇼 𓇳 sbtara star  
 
 𓄿 𓐍 𓄿 | stars | acra ⋍ astra  
 

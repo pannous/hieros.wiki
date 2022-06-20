@@ -1,4 +1,4 @@
-# jambe
+# jambe  
 
 [[𓃀]] [[ambivalent]] old reading m/b of [[𓃀]]  
 

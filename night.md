@@ -9,9 +9,9 @@
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
 𓎡𓎡𓇰 ⇔ čʰəɑz knarz  
 
-𓆼 𓄿 𓅱 𓏮 𓇰 | night | gau @ basque <> grau
-𓎼 𓂋 𓎛 𓇰  | night | grau
-𓐍 𓆼 𓄿 𓅱𓇰  | night | √kara [[black]]
+𓆼 𓄿 𓅱 𓏮 𓇰 | night | gau @ basque ⇔ grau  
+𓎼 𓂋 𓎛 𓇰  | night | grau  
+𓐍 𓆼 𓄿 𓅱𓇰  | night | √kara [[black]]  
 
 𓎡𓌰𓅓𓇰 ɣɑmɛ !! (night)  
 𓎡𓌰𓅓𓇰 քնել kʰənɛl sleep  
@@ -32,7 +32,7 @@ dare = dark night @ Hausa
 𓎛𓆰𓈖𓎡𓇋𓇋𓏏𓂢𓋳 bed,bier shank Schenke  
 𓎛𓆰𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 ⇔ 𐌰𐌽𐌰𐌷𐌽𐌰𐌹𐍅𐌾𐌰𐌽 lay down (geḫnaι𐍅ɕen ⇔ neigen)  
 
-𓈖 𓇑 𓇑 𓏏 𓇯  𓇯  󴃙 | lower heaven | <> night [[𓇑]]
+𓈖 𓇑 𓇑 𓏏 𓇯  𓇯  󴃙 | lower heaven | ⇔ night [[𓇑]]  
 
 𓈖 𓍇 𓏌 𓏲 𓀔 | inert | √not  
 𓈖 𓈖 𓇋 𓇋 𓏲 𓀉 𓀀 𓏥 | inert ones (the Dead) | ⋍inert 𓁀 @ night  

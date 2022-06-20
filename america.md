@@ -1,4 +1,4 @@
-[[𓌹]]MUR amicare
+[[𓌹]]MUR amicare  
 
 if this article is correct and in North America there was  cold copper hammering 7500BC that would change a lot  
 

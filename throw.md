@@ -1,6 +1,6 @@
-[[𓌙]] 𓅯 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) | 
+[[𓌙]] 𓅯 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) |  
 
-𓀒 <> [[𓀢]]
+𓀒 ⇔ [[𓀢]]  
 
 𓋴 𓐍 𓀒 | throw | ⋍ •scrow  
 𓋴 𓐍 𓀒 | throw | •sqir >  швыря́ть švyrjátʹ  
@@ -15,23 +15,23 @@
 𓋴 𓐍 𓀒 | throw | ⇔ vrći werfen weorpan verpa varpa warp ⇔ weapon  
 𓋴 𓐍 𓀒 | throw | кхосса qossa [[reverse]] ⇔ toss [schuss][shot] [[𓄝]]  
 
-𓋴 𓅱 𓉔 𓈖 | throw down (building) | thrown 
+𓋴 𓅱 𓉔 𓈖 | throw down (building) | thrown  
 
-𓋴 𓄝 𓏏 𓀜 | shoot, throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) | <> [[𓄝]] [[𓌕]]
-𓋴 𓄝 𓏏 𓌕 𓂡 | shoot, throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) | 
-𓋴 𓄝 𓏏 𓀜 | throw | chetañ *kat-yo- @ Celtic
+𓋴 𓄝 𓏏 𓀜 | shoot, throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) | ⇔ [[𓄝]] [[𓌕]]  
+𓋴 𓄝 𓏏 𓌕 𓂡 | shoot, throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) |  
+𓋴 𓄝 𓏏 𓀜 | throw | chetañ *kat-yo- @ Celtic  
 
 
-# Elusive
-𓈎 𓌙 𓏜 | create, carry out, throw | ok 𓈎:QR/TR   BUT inexplicible suffix/component:
-𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) | 
-𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw | क्षिपति kṣipati  <> 𓌳 sickle 𓋴 𓐍 𓀒 <> 
-𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw | <> 𓌳 𓄿 𓅓 schmeissen <> schemati σχῆμα skhêma “form” ?
-𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | create | 𐌲𐌰𐍃𐌺𐌰𐍀𐌾𐌰𐌽 gaskapjan <> scope shape schaffen 𓌳 𓄿 𓅓  <> [[scrape]]
-𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | hammer | < qhmam' qhammer 𓈎 𓌚 𓏜 @ Kammer 𓉔 ?
-𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw | <> 𓌙 𓅓 | throwstick | qumerang  
-𓈎 𓌚 𓏜  				| throw |  =>
-𓅓 𓂝 𓄿 𓌚 | stick | makila @ basque [[kill]] <> [[mace]]
+# Elusive  
+𓈎 𓌙 𓏜 | create, carry out, throw | ok 𓈎:QR/TR   BUT inexplicible suffix/component:  
+𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) |  
+𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw | क्षिपति kṣipati  ⇔ 𓌳 sickle 𓋴 𓐍 𓀒 ⇔  
+𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw | ⇔ 𓌳 𓄿 𓅓 schmeissen ⇔ schemati σχῆμα skhêma “form” ?  
+𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | create | 𐌲𐌰𐍃𐌺𐌰𐍀𐌾𐌰𐌽 gaskapjan ⇔ scope shape schaffen 𓌳 𓄿 𓅓  ⇔ [[scrape]]  
+𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | hammer | < qhmam' qhammer 𓈎 𓌚 𓏜 @ Kammer 𓉔 ?  
+𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw | ⇔ 𓌙 𓅓 | throwstick | qumerang  
+𓈎 𓌚 𓏜  				| throw |  =>  
+𓅓 𓂝 𓄿 𓌚 | stick | makila @ basque [[kill]] ⇔ [[mace]]  
 
 G readings  
 𓋴 𓐍 𓀒 | throw | jogar  
@@ -39,9 +39,9 @@ G readings
 𓋴 𓐍 𓀒 | throw | გადაგდება gadagdeba  geheien ⇔ (ge)heittää  
 𓋴 𓐍 𓀒 | throw | gettare > jet ject хаях khayakh! 𓊜  
 
-𓋴 𓉔 𓄿 𓂻 | bring down, make to fall | => 𓀒
+𓋴 𓉔 𓄿 𓂻 | bring down, make to fall | => 𓀒  
 
-𓋴 𓊪 𓎛 𓍢 𓂡 | lasso | ~Spuhle? 
+𓋴 𓊪 𓎛 𓍢 𓂡 | lasso | ⋍Spuhle?  
 
 trahere “drag, pull”  
 teurel truar 投じる とうじる tōjiru  طرح tarh طَرْح ṭarḥ “throw”  terv tewlel towl- towel 投 tóu ⇔ topple  
@@ -61,14 +61,14 @@ tir ⇔ [[𓌕]] arrow, projectile
 βάλλω bállō ball ⇔ ballistic Beil ⇔ “pull” trahere => throw trajectory ⇔ [[drag]]  
 ῥίπτω rhíptō ?  
 
-𓎛 𓀝 𓀜 | thresh (corn),throw (against), tread (road etc..), roam (the earth) | 
-𓎛 𓀜 𓂡 | surge up, overflow |
+𓎛 𓀝 𓀜 | thresh (corn),throw (against), tread (road etc..), roam (the earth) |  
+𓎛 𓀜 𓂡 | surge up, overflow |  
 
-𓎛 𓂧 𓃀 𓀒 𓂡 | overthrow, be prostrate | <> herab down push?
+𓎛 𓂧 𓃀 𓀒 𓂡 | overthrow, be prostrate | ⇔ herab down push?  
 
 ⇔ [[spear]]  
-𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | κοντάριον kontárion > δόρυ dóruµ <> drome thrown 
-𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | thương (Gothic orthography 𓈖𓈖~NG) <> throwing  
+𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | κοντάριον kontárion > δόρυ dóruµ ⇔ drome thrown  
+𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | thương (Gothic orthography 𓈖𓈖⋍NG) ⇔ throwing  
 
-𓌶 𓂝 𓏛 | lead, guide, direct, send, despatch, throw out, steer, extend, paddle, set out |
-𓌴 𓐙 𓂝 𓂻 | lead, guide, direct, send, despatch, throw out (rope from ship) |
+𓌶 𓂝 𓏛 | lead, guide, direct, send, despatch, throw out, steer, extend, paddle, set out |  
+𓌴 𓐙 𓂝 𓂻 | lead, guide, direct, send, despatch, throw out (rope from ship) |  

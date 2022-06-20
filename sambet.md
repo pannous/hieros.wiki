@@ -8,7 +8,7 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃 𓊪 𓊗
 
 𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star |  צַפְרָא ṣap̄rā > صَبَاح ṣabāḥ (𓂧 𓍯 𓅱 diva / star )  
 
-𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | [[sane]]… [[SAMBET]] [[PSM]] !
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | [[sane]]… [[SAMBET]] [[PSM]] !  
 
 
 𓇼 the five stars are the missing days in the calendar year of 360+5 days  

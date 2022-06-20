@@ -11,19 +11,19 @@ dumm & dunkel > senil senior
 𓀗𓏏 قديم qadim ger[[dom]]  
 
 grau gero  
-𓎡 𓎛 𓎡 𓎛 𓀘||old man|Greis +++ 𓎡 𓋴 𓀓   
-𓎡 𓎛 𓎡 𓎛 𓀘 | old | zahar •cahar gero [[doubling]]
+𓎡 𓎛 𓎡 𓎛 𓀘||old man|Greis +++ 𓎡 𓋴 𓀓  
+𓎡 𓎛 𓎡 𓎛 𓀘 | old | zahar •cahar gero [[doubling]]  
 𓎡 𓋴 𓅱 𓀘||bowings|Xun ξον ksun ⇔ *kzenit τόξον = bow ⇔ ξ  
 [[古]]い ふるい furui  𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 fairneis!  
 
-pure? proto!   
+pure? proto!  
 पुराना purānā > 古い ふるい furui  
-पुराण purāṇa <> 𐀞𐀨𐀍 pa-ra-jo paleo ᵖalt bald  παλαιός palaiós <> palast? πάλαι pálai “long ago” <> poly? (many years)
-    παλιός paliós former <> proto
+पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo paleo ᵖalt bald  παλαιός palaiós ⇔ palast? πάλαι pálai “long ago” ⇔ poly? (many years)  
+    παλιός paliós former ⇔ proto  
 
-𓇋 𓋴 𓇑 | old | эски eski@Altai 
-𓇋 𓋴 𓇑 | old | aged 𓀗 < 𓇋 𓇩 𓋴 𓆰 𓏛 ancient
-𓇋 𓋴 𓇑 | old | παλιός paliós (excessive reading)
+𓇋 𓋴 𓇑 | old | эски eski@Altai  
+𓇋 𓋴 𓇑 | old | aged 𓀗 < 𓇋 𓇩 𓋴 𓆰 𓏛 ancient  
+𓇋 𓋴 𓇑 | old | παλιός paliós (excessive reading)  
 
 
 𒊺𒁀𒀀 seventy? senil? ϧⲉⲗⲗⲱ стар starr [[old]] ⇔ 𓋴𓃀𓄿[[𓇼]] stars = old(ones)!  

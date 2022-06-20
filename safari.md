@@ -1,4 +1,4 @@
-# safari
+# safari  
 
 [[causative]] of far/fahr(fair), see [[part]]  
 
@@ -27,4 +27,4 @@ sa'fahren = travel ⇔ separate depart bear(bore,born)
 
 ≠ safir = [[bright]] [[white]]  
 
-𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •sane Fahrt <> safari < synpharit
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •sane Fahrt ⇔ safari < synpharit  

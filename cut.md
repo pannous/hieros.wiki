@@ -1,4 +1,4 @@
-## CUT ⇔ [[CHOP]] ϣⲱⲡ
+## CUT ⇔ [[CHOP]] ϣⲱⲡ  
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
 over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] language families.  
 
@@ -12,17 +12,17 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 𓈙 𓂝 𓏴 𓌏 | cut off, cut up, cut down, hew (ship) |  
 𓈙 𓈖 𓈙 𓏴 𓂡 | tear up (papers) | schnschen / schnipp,schnapp,schnupp,schnitt schneiden / ⇔  
 
-[[scrape]]
-𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | Kerben
+[[scrape]]  
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | Kerben  
 
-𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | [[scar]]'d
+𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | [[scar]]'d  
 
-[[scratch]]
+[[scratch]]  
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | grate+++ > [[cut]] grabar grábháil scrape < graphit [p already lost !]  
-𓐍 𓏏 𓂷 𓂡 | carve, engrave | kaivertaa
-𓐍 𓏏 𓂷 𓂡 | carve, engrave | χαράσσω kharássō
+𓐍 𓏏 𓂷 𓂡 | carve, engrave | kaivertaa  
+𓐍 𓏏 𓂷 𓂡 | carve, engrave | χαράσσω kharássō  
 
-𓐍 𓏏 𓏏 | pluck (plants), to prey on | cut 
+𓐍 𓏏 𓏏 | pluck (plants), to prey on | cut  
 
 Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel  
 
@@ -30,10 +30,10 @@ CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut
 
 𒋻 kud ≈ cut, decret, …  𒀫𒋻  amar-kud "castrated"  
 
-կոտորել kɔtɔɾɛl կտրել 	kətɾɛl   
+կոտորել kɔtɔɾɛl կտրել 	kətɾɛl  
 
 [[CHOP]] 𓋴𓍿𓊪𓍉𓏛   [[𓄗]][[𓄘]]  
-chop 
+chop  
 CHOP 𓈙𓂝𓀜 copper𓈕 𓎡𓃀𓁸 cephal 𓂓𓄿𓇋𓁸 Schopf  
 [[short]] 𓋴 𓎛 𓅱 𓂝 𓅪 shorten ϣⲁⲧⲉⲛ shatim حطّم  
 Schote [[𓇛]] छोटा choṭā/short/shao/少/cha/小xiao  
@@ -46,7 +46,7 @@ scalp 𓋴𓌳𓁸 side
 cheat [[𓂿]]  
 Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ⋍ 𓌪 semit/2? /三?  
 SHEAR 𓊃𓐍𓌪  => [[hair]]  
-Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]] <> moztu metz [[mace]]  
+Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]] ⇔ moztu metz [[mace]]  
 
 Schneide [[Scheide]] sheat sheathe 𓄞  
 
@@ -67,7 +67,7 @@ Schneide [[Scheide]] sheat sheathe 𓄞
 𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam  
 
 
-# [[scrit]] script
+# [[scrit]] script  
 𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc  
 𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE *kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
 𓎡 𓄿 𓏏 𓀁 | plan | [[causative]] σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”  
@@ -144,4 +144,4 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 𓂝 𓆓 𓏏 𓌪 𓏥 | slaughter, massacre | slaughter wegen 𓆓 SLA ⇔  
 
 
-կծել	kəčɛl катoха kətoxə | eat|	kau… cut		
+կծել	kəčɛl катoха kətoxə | eat|	kau… cut  
