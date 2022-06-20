@@ -1,4 +1,7 @@
 [[𓆜]] [[𓆝]] [[butt]] ƥüeđh fish: Butt@ƥoeđ beluga wale balık пулă балык بَلِقْ balïq  
+𓃀 𓋴 𓆝 bury @ Sinuhe pohřbít θάπτω tháptō
+𓃀 𓋴 𓆝 fish <> Fuß basket pisces *ɸēskos ψάρι Fischerei <> *piťa (“food”), Sanskrit पितु (pitu, “food”)
+𓃀 𓋴 𓆝 fish <> Fuß food ὀψάριον opsárion diminutive of ὄψον ópson, “delicacy”
 𓃀 𓅱 𓏏 𓆜 𓏥  Butt  ⇔ 𓎛 𓃀 𓅭 𓆛 𓏥  catch (of fish and fowl)  
 𓃀 𓆛 𓅱 Barsch?  
 𓃀 𓆛 𓅱 lox Lachs wegen legs (𓅱 dual)  

@@ -1,4 +1,7 @@
-# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”  
+# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”
+
+1. 𓇼 •vostra : east   first αριστερό aristeró erst [[side]]
+
 
 𓁶 𓊪 𓏏 proto  
 

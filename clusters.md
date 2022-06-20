@@ -1262,7 +1262,7 @@ procter ⇨ pro-tect
 erect regnum regĕre rechnen reichen reach raise direction (vs esquare=left ) Rektor Regent Recht  
 Rache ist hartes REcht  
 
-From Middle English adressen “to raise erect, adorn”, from Old French adrecier “to straighten, address” (modern French adresser), from a- (Latin ad “to”) + drecier (modern French dresser “to straighten, arrange”) < Vulgar Latin *directiāre, from Latin directus “straight or right”, from the verb dīrigĕre, itself from regĕre “to govern, to rule”.  
+From Middle English adressen “to raise erect, adorn”, from Old French adrecier “to straighten, address” (modern French adresser), from a- (Latin ad “to” + drecier (modern French dresser “to straighten, arrange” < Vulgar Latin *directiāre, from Latin directus “straight or right”, from the verb dīrigĕre, itself from regĕre “to govern, to rule”.  
 
 nicht BASAL?  
 to brace	absteifen verankern aussteifen abstützen bügeln stärken anspannen befestigen gurten abspannen abspreizen abstreben brassen  
@@ -1651,7 +1651,7 @@ Niphther niger Neger Nejr Nejl Nil black river 𓈖N𓈖!!!
 // ojo achten Achtung Macht↔AXA! ojeh je ⇨ sieh an see sehen Seen vs mar ↔ moir noir mohr  
 D4	eigen,  nature: eigen-art eigen-tum Euter Eid vermeid++  
 D4	Oy.see.rise=Osiris vs Ast.air/Styer⇨Stier? Machen vs shen⇨gen.esis /  (m/v)øyr⇨faire  
-moy,moi,mich,me,meyn,mein,mine (mey-an)   mayseen⇨maishen⇨machen,ma.gen  Styer⇨steuer,steer,stern(nāvis+agō “ship”+“do”)  
+moy,moi,mich,me,meyn,mein,mine (mey-an)   mayseen⇨maishen⇨machen,ma.gen  Styer⇨steuer,steer,stern(nāvis+agō “ship”+“do”  
 Meyers Mühle / Meyers Muh: Meylk/Muhlk-liquid  Mayor,mögen  sea,ocea(n) Osir.an See see seh si!  Meyster Meister misster Misseth  
 Messter Mether Meter Meta O'sir Auf-seher Astair Mastur.ba'te (zwerg Astern,Oster,Ostiris) Stern stern Ost-Star ⇦> Sthar/Har.bicht  
 Meyer, Mayer Meier, Maier Major Mayor Mirko Meyrka A.merika Ameriko=Ammer-rich? Merita? mirror  ⇦> Maur Moor Moores law  
@@ -2498,7 +2498,7 @@ The use of ten to represent a perfect specimen derives from the practice of rank
 ƒƒƒ From Middle English tenden, from Old English tendan “to kindle, set on fire” (usually in compounds ātendan, fortendan, ontendan), from Proto-Germanic *tandijaną “to kindle”, of unknown origin. Cognate with Danish tænde “to kindle”, Swedish tända “to kindle”, Gothic 𐍄𐌰𐌽𐌳𐌾𐌰𐌽 (tandjan, “to kindle”, Icelandic tendra “to ignite”, German zünden “to light, ignite, fire”. Related to tinder.  
 
 DUCK:  
-From Middle English *dukken, from Old English *ducan, *duccan “to duck”, related to Scots dulk “to duck”, Middle Dutch ducken “to duck”, Low German ducken “to duck”, German ducken “to duck”, Danish dukke, dykke “to dive”; a secondary verb akin to Middle English duken, douken “to duck, plunge under water, submerge”, from Old English *dūcan “to dip, dive, duck”, from Proto-Germanic *dūkaną “to dip, dive, bend down, stoop, duck”, probably from Proto-Indo-European *dʰewb- “deep, hollow” (whence Proto-Germanic *dūbaną “to dive”). Related also to Scots dook, douk “to bathe, drench, soak, baptise”, West Frisian dûke “to plunge, dive”, Dutch duiken “to dive, plunge, duck”, Low German duken “to duck, dive, stoop”, German tauchen “to dive, plunge, immerse, duck”, Swedish dyka “to dive, submerge”.  
+From Middle English *dukken, from Old English *ducan, *duccan “to duck”, related to Scots dulk “to duck”, Middle Dutch ducken “to duck”, Low German ducken “to duck”, German ducken “to duck”, Danish dukke, dykke “to dive”; a secondary verb akin to Middle English duken, douken “to duck, plunge under water, submerge”, from Old English *dūcan “to dip, dive, duck”, from Proto-Germanic *dūkaną “to dip, dive, bend down, stoop, duck”, probably from Proto-Indo-European *dʰewb- “deep, hollow” (whence Proto-Germanic *dūbaną “to dive”. Related also to Scots dook, douk “to bathe, drench, soak, baptise”, West Frisian dûke “to plunge, dive”, Dutch duiken “to dive, plunge, duck”, Low German duken “to duck, dive, stoop”, German tauchen “to dive, plunge, immerse, duck”, Swedish dyka “to dive, submerge”.  
 <!?!> duck duken ? dick! [mast Gans] Docht ↔ duck [fat/dive:tauchen] lead↔licht-- dux il duce  
 
 ↔ Albanian thuk “I press, thicken, make dense”, Old Irish tiug “thick” and Welsh tew “thick”.  
@@ -2548,7 +2548,7 @@ b vs v feather
 BRTh = carry !! +++  
 1) complex out of simple  
 2) simple out of complex (ƒalsch! at least here!!!)  
-PIE *bʰértis ƒƒ bear, burden, Russian бремя (bremja) ("burden"), брать (bratʹ) ("to take"), Sanskrit भृति (bhṛti, “carrying”), derivative of *bʰer-, whence also Latin ferō “bring, carry”.  
+PIE *bʰértis ƒƒ bear, burden, Russian бремя (bremja) ("burden"), брать (bratʹ) ("to take"), Sanskrit भृति (bhṛti, “carrying”, derivative of *bʰer-, whence also Latin ferō “bring, carry”.  
 Geburt bord border[carry?] board Borte Brett Pritsche price !! +++  brunt=Last  
 brought [bring] bronto[heavy] baryon bridger, broad [carrying?]  ⇨ bruit = verbreiten [carry]  
 brute:force brute:Schwer:Brutto ↔ Berg?  

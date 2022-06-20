@@ -7,15 +7,19 @@
 [[𒀯]] MUL multiple 3 stars (𒀯mul-triple/𒀯mul-tuple)  
 [[𒁯]] •Star DAR/TAR: 𒌋[[𒁯]] Venus:[[Ishtar]] [[Gyne]]:GÙN/gunû  
 
+4 cardinal directions
+4 [[side]]s sidere sīdus “star; constellation” <> [[set]] [[sit]] [[steh]] Stunden
+
+
 𓋴 𓃀 𓄿 𓇼 𓇳 sbtara star  
 
 𓄿 𓐍 𓄿 | stars | acra ⋍ astra  
 
+𓇼 australis : south  
+𓇼 •vestra : west  
+𓇼 •vostra : east  
+𓇼 nostra?
 
 𒀭𒅗𒁲𒈾𒋫 Ištaran  
-
-australis : south  
-•vestra : west  
-•vostra : east  
 
 • Arabic ءَثْتَرْ (ʿaṯtar) : Hebrew עַשְׁתֹּרֶת (‘aštōreṯ) [Goddess Innana, Venus] with Sanskrit स्तृ (str̥) : Avestan 𐬀𐬯𐬙𐬀𐬭 (astar) [Star] (compare : Armenian աստղ առաւաւտին (astł aṙawawtin) [star-morning ; Venus])  

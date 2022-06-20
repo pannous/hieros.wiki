@@ -1,12 +1,11 @@
-# machete ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]]) ⇔ [[Metz]]  
+# machete ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]]) ⇔ [[Metz]]
 
 [𓌜](𓌜) scimitar sword ?  
 [[𓌳]] sickle  
 [[𓌴]]  
 [[𓌷]] machete  
-[[𓌂]] 𓅓 𓏏 𓏥 Macht (power) ⇔ [[mace]]  
+[[𓌂]] 𓅓 𓏏 𓏥 Macht (power) ⇔ [[mace]] [[𓍛]]  
 [[𓄫]] μῆκος mêkos measure machete 𓄫 𓅱 𓏏 [[𓌪]] (long-knife) Messer  
-
 
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  
 𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | (shoulder) blade | ma.shoulder 𓈙 𓂝 𓏏 𓍜 > نصلة naṣla  

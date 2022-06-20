@@ -2,6 +2,9 @@
 
 see [[Semitic]]  
 
+𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | aSiatan Semiten?
+
+
 𓇏 𓏏 𓈇 | marshland, field, country (beside town) | pasture ® / fenta vs fanta /  
 𓇐 𓅓 𓆰 | pastures, plants, herbage, vegetables, herb | 7-4-her  
 𓋴 𓅓 𓅱 𓆰 𓏥 | pastures, plants, herbage, vegetables, herbs | 𐍃𐌼𐌰𐌺𐌺𐌰  смокꙑ smoky “fig” < 𐍃𐌼𐌰𐌺𐌺𐌰𐌱𐌰𐌲𐌼𐍃 sycomore  
