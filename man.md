@@ -114,7 +114,7 @@ B9 𓁙 woman holding  Y8 GITB:801-690-370, R. Hannig (1995):96
 ```  
 
 ```  
-蒙古 měnggǔ ManGauls монгол#Mongolian монг (mong, “brave”). ↔  
+蒙古 měnggǔ ManGauls монгол#Mongolian монг (mong, “brave”. ↔  
 忙 [忙] máng	 	 	eilig, betriebsam (fast&busy)  
 慢 [慢] màn	 	 	langsam  Adj.  
 满 [滿] mǎn	 	 	hochmütig  Adj.  
@@ -137,7 +137,7 @@ Verben
  	 		 	命 [命] mìng	 	 	anordnen  transitiv  | ordnete an, angeordnet |  
  	 		 	命 [命] mìng	 	 	befehlen  transitiv  | befahl, befohlen |  
 
-θεός (theós, “god”) ⇦> thiot "people" Deutsch Teuton Titan  
+θεός (theós, “god” ⇦> thiot "people" Deutsch Teuton Titan  
 GOD	⇦> Goth (Deus) Gae'tan Galli Celtic ↔ Gaw:Taur=Stier? Kuh khwâ خوا God! 𓇳𓈋𓊖𐀏𐃏𐀤 4-cure!  semi Ethnonym  
 KHWÂ ḥâfîz GOOD-bye; 		↔ SHALAM ☮ ( make good ) quwm cgullah rkuwsh kishrown koscher chaciyd checed <?> chazaq tuwb  
 1408 Gad gad  ⋍ 1409; Fortune (GOOD!), a Babylonian deity Gudea  

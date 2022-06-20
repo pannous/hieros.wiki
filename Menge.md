@@ -165,7 +165,7 @@ menopause / manic:
 慢​火 [慢​火] màn huǒ [KULIN.]		 	kleine Flamme (minor)  
 
 ManGauls монгол#Mongolian 蒙古 měnggǔ  
-монг (mong, “brave”). ↔  
+монг (mong, “brave”. ↔  
 
 
 POLY ⇔ [bird](bird)  

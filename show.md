@@ -1,7 +1,7 @@
 𓋴 𓂋 𓂻||show (something, someone)| share! showr⋍gir@Lith!  +++  
 𓋴 𓂋 𓃱 𓂻||show (something, someone)| share! gir@Lith!  
 
-teach	zeig : *deyḱ- (“to show”) dīcō Diktat δείκνυμι  
+teach	zeig : *deyḱ- “to show” dīcō Diktat δείκνυμι  
 𓏏 𓅨 𓂋 𓇋 𓌟 𓏜||show respect to|  
 𓏏 𓂋 𓇋 𓇋 𓀢||show respect|  
 𓍘 𓅨 𓂋||show respect to|swear  / schwör auf  

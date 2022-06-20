@@ -71,7 +71,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓆣](𓆣) occur < 𓂻 gir, קָרָה kará @Hindu < 𓐍𓊪𓂋𓂋𓆣 scarab 𓆫 scorpion, 𓆣 𓐍𓊪𓂋𓂋 scarab'en > happen  
 [𓆣](𓆣) krabbeln, graben, carve, grave գերեզման  ɡɛɾɛzman > *h₂éryeti > arable  
 [[𓍅]] Gruft 𓐍𓏏𓂷 ⇔  
-[𓊔](𓊔) carne 𓉓 খানা ⋍ food caro (“flesh”) 𓈎𓋴𓌟 (bones) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓈒 𓇠 [[3]] 𓌽 gerste  
+[𓊔](𓊔) carne 𓉓 খানা ⋍ food caro “flesh” 𓈎𓋴𓌟 (bones) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓈒 𓇠 [[3]] 𓌽 gerste  
 [𓇤](𓇤) cairn [𓊎](𓊎) to [[secure]] grain in [[𓊘]] grainery  
 [𓇏](𓇏)  χώρα χωρίον ἀγρός Acker acre agro akura ⲕⲟⲓ scot? 𓐍𓏏[𓇏](𓇏)𓈅 𐀏𐁀  
 [𓆷](𓆷)𓈇𓏤 𐀀𐀒𐀫𐀸 a-ko-ro-we γεώργιον georgion ⲓⲟϩⲓⲭ  
@@ -143,8 +143,8 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange  
 〇 clear pure bei.de Hei vs Hel  
 
-C-R > C-L > H-L  
-𓈎 𓈍 𓈋 Latin collis “a hill” celsus “high” κολοφών kolophṓn “top, summit” culmen “height, top, crown” column 𓆎 𓆈 𓏠  
+C-R > C-L > H-L
+𓈎 𓈍 𓈋 Latin collis “a hill” celsus “high” κολοφών kolophṓn “top, summit” culmen “height, top, crown” column 𓆎 𓆈 𓏠
 
 
 口 kǒu®  [𓂋](𓂋)  
@@ -270,7 +270,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 
 𒆸𒆹𒆺𒆻𒆼𒆽𒆾𒆿𒇀𒇁𒇂𒇃𒇄𒇅𒇆𒇇𒇈𒇉𒇊𒇋𒇌𒇍𒇎𒇏𒇐𒇑𒇒𒇓𒇔𒇕𒇖𒇗𒇘𒇙𒇚𒇛𒇜𒇝𒇞𒇟𒇠𒇡𒇢𒇣𒇤𒇥𒇦𒇧𒇨𒇩𒇪  
 
-𐎣𐎠𐎼 Kurgan ⇨ Kurg Krieg Guerre (k-a-r /kāra/, “army”) Heer Caravan … [ker](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ker-)  κοίρανος 𓐍𓂋𓊤𓇋𓇋𓏏𓀜 (k)war … chariot  
+𐎣𐎠𐎼 Kurgan ⇨ Kurg Krieg Guerre (k-a-r /kāra/, “army” Heer Caravan … [ker](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ker-)  κοίρανος 𓐍𓂋𓊤𓇋𓇋𓏏𓀜 (k)war … chariot  
 
 grotto cavern > Kuhlen > Höhlen गुहा gúhā laGer > layer,lair cave ᶜvault hollow hole  
 
@@ -359,7 +359,7 @@ Pendleton Hill = (Hill Hill Hill Hill) or ton=town
 
 har = cardō “hinge” Scharnier 閃 shǎn shine ⇔ henge?  
 Kur Kopper Kuppel! P=R/P  
-кѫпъ (kǫpŭ, “hill, cair, island”)  
+кѫпъ (kǫpŭ, “hill, cair, island”  
 
 
 [𓊖](𓊖) KAR = town χωριό chorió قرية qarya  গ্রাম gram κώμη kṓmē  ગામ gām  ƙauye [[Gau]]  

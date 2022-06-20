@@ -1,6 +1,6 @@
 True duplication via [[𓏮]]  ([[𓅱]]𓏮 how  yaya@[[Hausa]])  
 
-True reduplication appears in languages and is different from orthographic duplication discussed here:  
+True reduplication appears in languages and is different from orthographic duplication discussed here:
 
 It appears that the duplication of letters served to indicate full/prolongued/special pronunciation:  
 
@@ -10,7 +10,7 @@ Unlike German, which has a similar rule, the whole word or syllable is repeated,
 𓃀 𓂋 𓃀 𓂋 𓊮 boil vs burn फोड़ा phoṛā 𑀨𑁄𑀟 phoḍa फुंसी phunsī pustola פוּרוּנְקֶל furúnkel furie  
 𓈖 𓆑 𓈖 𓆑 𓈖 𓍢  unwind 𓆑𓈖[𓊡](𓊡) [𓍬](𓍬) vs nvnvn 'unroll'  𓆑𓏲𓏏𓊡  
 𓊃 𓊃 𓆑 𓂉 | © soothe | syyssin ⋍ soothing [[doublication]] BUT:  
-𓊃 𓊃 𓊮 | ashes  
+𓊃 𓊃 𓊮 | ashes |  
 𓏘  𓏘  𓀁 | eat | കഴിക്കുക kaḻikkuka !  
 𓏘  𓏘  𓀁 | eat | كل kal 𒅥 akālu  
 𓏘  𓏘  𓀁 | eat | خردن xarden  
@@ -49,4 +49,4 @@ QED
 See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 𓄿  
 
 
-There's the lingering question of the elusive "Euphratean" substratum in Sumerian (AKA "Banana language" in reference to reduplication), which some have associated with the Ubaid and Samarra cultures, according to this model the Sumerians' ancestors would have come from further up north and the Uruk culture ought to be viewed as intrusive. Much of this is hypothetical, the ancient DNA would provide some amount of closure.  
+There's the lingering question of the elusive "Euphratean" substratum in Sumerian (AKA "Banana language" in reference to reduplication), which some have associated with the Ubaid and Samarra cultures, according to this model the Sumerians' ancestors would have come from further up north and the Uruk culture ought to be viewed as intrusive. Much of this is hypothetical, the ancient DNA would provide some amount of closure.

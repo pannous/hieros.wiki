@@ -1,4 +1,4 @@
-# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)  
+# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)
 
 𓃀 𓅡 बक baka ( crane ) ⇔ 𓍑 𓏏 𓊌 𓅭 | crane | trane  
 
@@ -31,14 +31,14 @@ Interestingly almost all forms are already present in Linear-B
 Most interestingly almost all forms are already present in Egyptian, including 5.) :  
 𓃀 𓈖 𓏏 𓆱 | harp | φοῖνῐξ : phoînix, a guitar-like instrument  
 
-«The relationship in the sense of 'mythical bird' and Egyptian bnw (“phoenix, Bennu bird”) is clear.»  
+«The relationship in the sense of 'mythical bird' and Egyptian bnw “phoenix, Bennu bird” is clear.»  
 
 𓃀 𓅡 𓄿 𓎛 𓂺 penis  ⇔ [[phoenix]] 𓅡 ⇔ phallus, Bacchus  
 𓃀 𓈖 𓈖 𓂺 | become erect (of male), overflow | boner ⇔ penis 𓂸  
 
 𓃀 𓈖 𓂋 𓇋 𓇋 𓏏 𓏮 𓇜 𓀜 𓀀 𓏥 | confectioners | panchrestārius => panchre > באַקן backen ⇔ pan:bread fouângner : bake  
 
-πάγχρηστος (pánkhrēstos, “good for all work”)  
+πάγχρηστος (pánkhrēstos, “good for all work”  
 
 𓅱 𓃀 𓈖 𓇳 | rise| levānte “raising” (sun) ⇔ La Venus 𓃀 𓈖 𓇳 ⇔ phoenix  
 𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | (le)vant  < [𓅱](article)Beinurn  
@@ -64,7 +64,7 @@ According to Herodotus early Phoenician settlers “came via the red sea”, whi
 
 
 heron ⇔ [frank](frank) ± 𓃀𓈖𓏌𓅂  
-Proto-Germanic *frankô (“javelin”).  
+Proto-Germanic *frankô “javelin”.  
 
 [𓆄](𓆄) Shu ⇔ FeaShur 𓆅𓆄 βeta 𓇋Feather ⲃⲏⲛⲓ , ⲃⲉⲛⲓ phoenix  
 
@@ -72,7 +72,7 @@ Proto-Germanic *frankô (“javelin”).
 
 𓎛 𓃀 𓅡 𓄿 𓃀 𓅡 𓄿 𓂻 waddle ←?  ⇔ Heron  
 
-⇔ פֻוָ֕ה (p̄u·wāh, “a clan's name”) & Arabic فُوَّه (fuwwah, “madder”), a plant whose root yields purple-red dye.  
+⇔ פֻוָ֕ה (p̄u·wāh, “a clan's name” & Arabic فُوَّه (fuwwah, “madder”, a plant whose root yields purple-red dye.  
 
 → Latin: phoenīx  
 → Old Armenian: փիւնիկ (pʿiwnik), փիւնիկս (pʿiwniks), փիւնիկոս (pʿiwnikos), փիւնիքս (pʿiwnikʿs), փոնիքս (pʿonikʿs)  
@@ -95,7 +95,7 @@ Proto-Germanic *frankô (“javelin”).
 
 𓃀 𓈖 𓏏 𓏢 | harp | bent Band (Gummi) / banjo bandore bandurria  
 𓃀 𓈖 𓏏 𓏢 | harp | Latin pandura, pandurium, a musical instrument of three strings  
-𓃀 𓈖 𓏏 𓏢 | harp | Ancient Greek πανδοῦρα (pandoûra, “three-stringed lute”). Compare pandore, banjo, mandolin ⇔  
+𓃀 𓈖 𓏏 𓏢 | harp | Ancient Greek πανδοῦρα (pandoûra, “three-stringed lute”. Compare pandore, banjo, mandolin ⇔  
 𓃀 𓈖 𓏏 𓆱 | harp | φοῖνῐξ : phoînix, a guitar-like instrument invented by the Phoenicians  
 
 

@@ -19,7 +19,7 @@ According to Wikipedia Some [reverse](reverse)d forms may have arisen from taboo
 resemble 𓈖 𓁷 𓂋 near ⲓⲁⲗ mirror  
 
 𓏇|𒁲|equal|𒁲 sá@Sumer gleich g'equal g'like  𓏇𓏏𓏲𓏛𓀀 hamtag@Pers  𒃮 si-sá:right?  [Sem g-l-b = catch<grab]  
-𓏇||equal|𓏇 = 𓅓𓂝𓄿𓌙𓌙𓀁 misme mesimilar   vs 𓏮𓏌 ταὐτός (tautós, “the same”)  
+𓏇||equal|𓏇 = 𓅓𓂝𓄿𓌙𓌙𓀁 misme mesimilar   vs 𓏮𓏌 ταὐτός (tautós, “the same”  
 
 
 𓎸 𓎹  

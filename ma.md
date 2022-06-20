@@ -124,7 +124,7 @@ magbigáy make-give [[reverse]]
 magtalì  make-tail / [[tie]] [[𓍿]]  
 malinis “clean” (make-line)  
 maligo “to bathe” @lake  
-mabasa (“to become wet”) @ wasser  
+mabasa “to become wet” @ wasser  
 matapos “finish” @ top  
 mabasag “to break  
 maabilidád capable (neo)  
@@ -191,4 +191,4 @@ which led to latin reading:
 [[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])  
 
 
-مَوْعِد‎ (mawʿid, “date, appointment”) and Biblical Hebrew מוֹעֵד‎ (môʿēḏ, “  
+مَوْعِد‎ (mawʿid, “date, appointment” and Biblical Hebrew מוֹעֵד‎ (môʿēḏ, “  

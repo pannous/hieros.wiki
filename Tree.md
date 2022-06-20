@@ -23,7 +23,7 @@ ast
 𓋴𓆭 ssəžžāŧ < taddagt ?  
 𓋴𓆭 asklu < axlijj ?  
 
-# Tree  
+# Tree
 𒌁 TIR/TER tree(s)  
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  
@@ -33,9 +33,9 @@ ast
 𐬛𐬁𐬎𐬭𐬎 dāuru  
 𐎭𐎠𐎽𐎢𐎺 d-a-ru-u-v /dāruv/ دار (dår دو (do) δʾr  [[Tocharian]] or “wood” [[朵]] duo *doːlʔ “Hanging from a tree”  
 տորգ torg, “wooden framework“ => [[door]]? [[dura]] (holz ist geduldig）  
-dar̂va (“tar”) slavic  
+dar̂va “tar” slavic  
 dȇrvo tree (as plant) wood, twig, trunk Synonyms: *xvojь, *xujь Alternative  *drъvo  
-truncate tree-cut *twerḱ- (“to cut”) σάρξ sárx  
+truncate tree-cut *twerḱ- “to cut” σάρξ sárx  
 [[Turk]]? torque tear  
 
 Tree 𓂧 𓄿 𓃀 𓆳 [Traube](fruit) tropf trophe 𒋫𒊒𒌒𒍣 ta-ru-up-zi /tarupzi/ “collect“ [[tragen]] trap tarp ⇔ trip troop  

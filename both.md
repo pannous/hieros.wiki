@@ -1,11 +1,11 @@
-# both  
+# both
 
 𒀊 ⇔ [[both]] [[beide]]  
 
 [[𓃀]]𓃀𓏲𓏮 bab𓉐 / bath𓏁  
 𓋴𓈎 𓃀𓃀𓏲𓏮𓏁𓈗 𓉐||bathroom| badkamer חדר ־אמ בטיה kheder-am-bat'ia  
 
-𓉐 Beith [[beide]] abode 2 podi 𓃀𓃀 < [[part]] δῐπλόω (diplóō, “I double”) [[symmetry]] bi/di vs  poly  
+𓉐 Beith [[beide]] abode 2 podi 𓃀𓃀 < [[part]] δῐπλόω (diplóō, “I double” [[symmetry]] bi/di vs  poly  
 
 𓉐 𐌰𐌽𐌳𐌱𐌰𐌷𐍄𐌹 andbahti embassy Amt ambactus servant  
 
@@ -14,7 +14,7 @@
 [[𓏏]] 𓏮 | (enclitic part.) forsooth, pray | beide beten both bitte but 𓏏 𓏮 danken  
 
 
-# binary  
+# binary
 
 𓃀 𓈖 𓏏 𓏮 | two baboons (which greet the morning sun) | Viannas +++ ⇔ Venus! bonobos (dual)  
 𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) |  

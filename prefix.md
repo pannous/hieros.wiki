@@ -1,4 +1,4 @@
-# prefixes  
+# prefixes
 
 see suffixes  
 see [[article]]s  
@@ -13,7 +13,7 @@ see [[article]]s
 𓇋 𓅓 𓇋 𓇋 | belongs to (me) | a'for-I  
 𓇋 𓄟 𓋴 𓀁 | misstatement | a'miss  
 𓇋 𓃀 𓏏 𓌦 | bird-trap | a'bird𓌦  
-𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | a'pathadh @Gaelic pathaidh ⇔  pōtō (“I drink”)  
+𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | a'pathadh @Gaelic pathaidh ⇔  pōtō “I drink”  
 𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | διψά δίψος dípsos reverse ⇔ dipsy tipsy (drunk)  
 𓇋 𓁹 𓏏 𓏏 𓏊 | milk | ferment > a'moicc  
 𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 | Barbary sheep |  

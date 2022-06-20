@@ -18,7 +18,7 @@ mashi@PER
 
 𒀀𒂵𒈬𒌝 a-ga-mu-um 𒀀𒂵𒄠 agammum “marsh/pond” 𒀂 agam : Aqua mess,Moor,morast,marsh  
 𒀀𒂵𒈬𒌝 a-ga-mu-um ⇔ مانداب mândâb مرداب mordâb (marsh,Moor/marim)  ⇔ 𓏠/𓏱/𓈗  
-𒀂 = 𒀀𒁁/𒀀𒍗 AGAM, A×BAD) agammum (“ [[marsh]] ”) ⇔ marsh 𒁁 𒍗 𓏱  
+𒀂 = 𒀀𒁁/𒀀𒍗 AGAM, A×BAD) agammum “ [[marsh]] ” ⇔ marsh 𒁁 𒍗 𓏱  
 
 
 marsh ⇔ march :  

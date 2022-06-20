@@ -6,11 +6,11 @@
 
 [[𒄞]] GUD goat / [[cattle]]  
 
-# ibex 𓃵 > 𓃲 > 𓃶  
+# ibex 𓃵 > 𓃲 > 𓃶
 𓇋 𓃀 𓏡 𓅱 𓃲 | Barbary sheep | ewe ovis  
 𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ewe / ibra ibex bock  
 
-# Bock  
+# Bock
 𓃵 ibex bok Bock באָק 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi [[goat]]  
 
 the connection between bock and bos or goat and cattle becomes apparent:  
@@ -91,7 +91,7 @@ Non-Indo-European root nouns in Germanic: evidence in support of the Agricultura
 fair enough  
 
 UD5	| [[𒍚]] | uzud⋍αἶγες ([[goat]])  𓇬 #wn عنزة ʿanze 𒍚 enzu αἶγ  
-UDU	| [[𒇻]] | Eud < gut/goat  [[goat]] ( 𓇬 + “gut”)  
+UDU	| [[𒇻]] | Eud < gut/goat  [[goat]] ( 𓇬 + “gut”  
 
 
 αἶγες ⇔ phaigs ⇔ Bock ⇔ fuck? (αἶγες ⇔ geile sau?)  

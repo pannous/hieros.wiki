@@ -47,7 +47,7 @@ sitz [[sit]] [[set]] [[stand]] [[cess]] [[cede]] a-[[stanza]]
 
 note the [[𒁁]] ziz ⋍ 𒊺𒁉𒄿 šepí šap [[𒁁]] ⋍ [[𒍗]] bad/pod [[𓃀]] determinant  
 
-# stand  
+# stand
 astonishing [[PIE]] [[superroot]] with many familiar branches  
 [STEH](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/steh%E2%82%82-)  
 Stau **stay** στοᾱ́ stoā́ stand  
@@ -76,8 +76,8 @@ shut(away) 𓋴 𓃀 𓐍 𓉧  speichern𓊃  ϩⲟϫⲡ⳼ ϩⲟⲡⲧ
 **stay** (s)dāi:呆 (s)dài:待 stehn (s)dān 耽 (s)xián 闲 chǔ:处  
 
 VERSUS  
-𓋴 𓏏 𓅱 𓏏 𓂻 strata schreiten sternō (“spread out”) strecken stretch  
-strip strap στροφή (strophḗ, “a turn, bend, twist”) …  
+𓋴 𓏏 𓅱 𓏏 𓂻 strata schreiten sternō “spread out” strecken stretch  
+strip strap στροφή (strophḗ, “a turn, bend, twist” …  
 
 vs 企 (kiê) खड़ा होना (khaṛā honā)  
 

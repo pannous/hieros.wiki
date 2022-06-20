@@ -6,7 +6,7 @@
 𓊃𓅱𓇳 #zwʳᵃ #zwⁿ sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
-𓈙 𓈗 𓇳 | Summer (season) | #šmw (“Harvest”) ShaMarRa summer schumera QED [[𒌓]] Shamash  
+𓈙 𓈗 𓇳 | Summer (season) | #šmw “Harvest” ShaMarRa summer schumera QED [[𒌓]] Shamash  
 𓆄 𓅱 𓇳 | sun, sunlight | shuin / [[sun]] ray + / [[shine]] ⇔ [[swine]] (rhyme)  
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / shade QED  
 
@@ -116,5 +116,5 @@ choire saýra söyle 🌣 Solo Hel-Sänger Helsinki
 azal:sol solar : day  
 
 
-[[dawn]] > [dayn](day)  
-dawn > δwn > sun ?  
+[[dawn]] > [dayn](day)
+dawn > δwn > sun ?

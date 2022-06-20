@@ -39,8 +39,8 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 𓇨 𓉔 𓉐 𓂋 ⇔ גַרגֵר gargar ! ῥάξ rháx  
 
 fruit ⇔ [[tree]]  
-𓂧 𓄿 𓃀 𓆳 Traube 'derb' Tropfen drop Tropen τροπή (tropḗ, “turning; solstice”)  
-𓂧 𓄿 𓃀 𓆳 Traube ⇔ trope  “a manner, style, turn, way” *dʰrew- (“grind”) ? ⇔  
+𓂧 𓄿 𓃀 𓆳 Traube 'derb' Tropfen drop Tropen τροπή (tropḗ, “turning; solstice”  
+𓂧 𓄿 𓃀 𓆳 Traube ⇔ trope  “a manner, style, turn, way” *dʰrew- “grind” ? ⇔  
 𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]]   [[sirup]] irp | פרי p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
 𓂧 𓄿 𓃀 𓆳 καρπός karpós 𐀏𐀡 ka-po  𒄑[[𒄒]] kib  
 3 tree three terek@[[track]] (Tatar!) дирахт درخت daraxt > रूख rūkh, Rute  

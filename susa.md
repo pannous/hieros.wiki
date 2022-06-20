@@ -70,7 +70,7 @@ InŠuši[nak](nik): [[𓂺]] fertility god
 Napiriša: earth (consort:)  
 Kiriša: mother mistress  
 Hutran: war  
-Simut: guardian over Elam (Semit? Smith?) Samut (“Son of Mut”) Egyptian Second Prophet of Amun  
+Simut: guardian over Elam (Semit? Smith?) Samut “Son of Mut” Egyptian Second Prophet of Amun  
 Eight Deities of Food(rations): Nap-ratep  
 
 Awan Dynasty 2340 BC +- 100y.  

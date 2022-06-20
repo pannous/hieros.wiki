@@ -33,9 +33,9 @@
 𒀭𒂗𒍪 SU.EN Sîn စန်း can 月光 ngie̍t-kông (night shine) 月 yuen < suen / gun  
 𒀭𒂗𒍪 SU.EN Sîn hënë סַהֲרָא sahărā ⲟⲟϩ sahrā  
 
-𒌍 ušu₃ thirty, 30 •eš₅u 𒐈×𒌋 3×10 (eš₅ “three” * 𒌋 u “ten”)  
+𒌍 ušu₃ thirty, 30 •eš₅u 𒐈×𒌋 3×10 (eš₅ “three” * 𒌋 u “ten”  
 
-𒌓 UT ⇔ 𒌗 = 𒌚 ITI, ITU, TI₁₀ time itud, itid Zeit 𒌓 𒌍 moon, month  => 𒌘 𒌗𒁕 (itu-da /ituda/, “monthly”)  
+𒌓 UT ⇔ 𒌗 = 𒌚 ITI, ITU, TI₁₀ time itud, itid Zeit 𒌓 𒌍 moon, month  => 𒌘 𒌗𒁕 (itu-da /ituda/, “monthly”  
 𓂸 𓏏 𓏏 𓇳 𓏤 | exact moment, instant | tit [𓆴](𓆴) Zeit.  
 𓇋 𓏏 𓂋 𓇳 | time, season | iteration  
 
@@ -48,7 +48,7 @@
 𓇺 Iah 月 yuèri ayyur [[YEAR]] yua @ Berber 曰yuē 日rì  于 Yú  
 𓇺 ⋍ 𓁹 🌝 🌚 aggur agur ayyur yua yr “sky-eye®”  
 
-# 𓇹 𓇺 mount ⇔ tell ⛰  
+# 𓇹 𓇺 mount ⇔ tell ⛰
 🌙 TAL 달 tal タtar tjahr 多 duor dyear 多 Day Taλ  
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋 🌙 TAL Teller Teil 10tel 10er 𓂌𓂍  
 ☽ dayax dags 𐌳𐌰𐌲𐍃 ⇔ day! duo 多  
@@ -77,7 +77,7 @@ neu     𓇸	9 neun	ichneumon
 𓅓𓐍 Mu*  
 𓋊 Menes Amon amen Moon Monthu  
 𓀭 Amun “moon god” 𓀭 DON aDAMon!  Highest of Min  
-♢ ἀδάμας (ⲁⲇⲁⲙⲁⲥ adámas/adáman, “a diamond”) Highest of Ores ⋄❖♢♦⛋🔶🔷🔸🔹  
+♢ ἀδάμας (ⲁⲇⲁⲙⲁⲥ adámas/adáman, “a diamond” Highest of Ores ⋄❖♢♦⛋🔶🔷🔸🔹  
 [[𒌋𒌋]] man admin  
 
 la lune  
@@ -91,6 +91,6 @@ Early roots of this [image](image) may go back to [Shamanism.png](Shamanism.png)
 
 <?> قَمَر qamar ⇔ 𓇋 𓂝 [[ma]] verb prefix versus [[faire]] ver-  
 
-𒌗 = 𒌚 warḫum (“month, new moon”)  
+𒌗 = 𒌚 warḫum “month, new moon”  
 
 𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | con𓇓 symbⲁⲧⲉ ⲉⲃⲁⲧⲉ  

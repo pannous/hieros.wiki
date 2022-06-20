@@ -24,7 +24,7 @@ GUD 𒄞 DUG 𒂁
 𓇋 𓃀 𓀤 | dance | ib hip hop hüpf < چاپ cáp  
 𓇋 𓃀 𓀤 | dance | [[hyper]] > պար par  
 𓇋 𓃀 𓀤 | dance | би bï бийе biye бије biǰe@Altai бейеү beyew бити “beat” / to be  
-𓇋 𓃀 𓀤 | dance | bóie <  baile < ballō βαλλίζω (ballízō, “throw”) bailarico, baileco, balada, festa, Ball ⇔ διαbαin  
+𓇋 𓃀 𓀤 | dance | bóie <  baile < ballō βαλλίζω (ballízō, “throw” bailarico, baileco, balada, festa, Ball ⇔ διαbαin  
 
 [[ma]]  acted as a [[reverse]] reading direction [[mark]]er :  
 𒋢 [[kuš]] կաշ kaši cushion [[reverse]]:  
@@ -63,7 +63,7 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 
 (re)turn ⇔ rotation  
 
-𒁱 DARA4 | red | dearg Celtic *dergos (“red, crimson”) PIE *dʰerg- “darken” đỏ  
+𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE *dʰerg- “darken” đỏ  
 
 𓈙 𓊪 𓏏 𓁹 | blindness | слепота slepota@sleep < τυφλός thuphlós 𓈙 𓊪 𓏏 𓁹 [[reverse]]  
 
@@ -77,4 +77,4 @@ Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or
 
 𓋴 𓏏 𓊪 𓍉 𓏥 | choice | optiō(s) reverse !  
 
-𓈖 𓂝 𓂋 𓆛 | fish | nauer ⇔ [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
+𓈖 𓂝 𓂋 𓆛 | fish | nauer <> [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque 

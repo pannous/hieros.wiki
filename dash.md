@@ -36,7 +36,7 @@
 
 𒑏 𒑐 𒑑 𒑓 𒑒 𒑔  
 
-𒐞  GESHU 600 𒐕 g̃eš₂  “sixty”) 𒌋 u “ten” i.e. 60×10.  
+𒐞  GESHU 600 𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10.  
 𒐞  𒐟 𒐠 𒐡 𒐢 … 3000  
 
 𒊹 ŠAR₂ 3600 𓎟 “all”  

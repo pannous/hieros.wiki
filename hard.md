@@ -1,4 +1,4 @@
-# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- (“strong, powerful”) 𓏘 𓋴 𓌟  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)  
+# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- “strong, powerful” 𓏘 𓋴 𓌟  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)  
 
 # kräftig цврст ᴷharður [[dura]] duro tvrdý sturdy  
 

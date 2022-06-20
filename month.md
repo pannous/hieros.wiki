@@ -12,14 +12,14 @@
 Three seasons:  
 𓉐 𓂋 𓏏 𓇳||the month of Peret (Winter)|Peret Partir Wintir  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw week, decan  
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw week, decan
 Three weeks of ten days [[𒌋𒌋𒌋]] = month	(as in China)  
 
 
 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-[[𒌍]] ušu₃ thirty, 30 •eš₅u 𒐈×𒌋 3×10 (eš₅ “three” * 𒌋 u “ten”)  
+[[𒌍]] ušu₃ thirty, 30 •eš₅u 𒐈×𒌋 3×10 (eš₅ “three” * 𒌋 u “ten”  
 
 [[𒀭]]𒌋𒌋𒌋 Sun 三 Sin [[☾☾☾]] [[moon]] ⇔ somnus (sleep) [[𒈨𒌍]] [messen](Measure)  
 
@@ -32,20 +32,20 @@ The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups o
 𒍨 ZIG sick scrotum [[𓄡]] lower body  
 
 
-# year = 12 months à 30 days  
+# year = 12 months à 30 days
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 3 [[season]]s three-suns  
+# 3 [[season]]s three-suns
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 decans per month  
+# 3 decans per month
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 
 During the Nineteenth Dynasty and the Twentieth Dynasty the last two days of each decan were usually treated as a kind of weekend for the royal craftsmen, with royal artisans free from work.  
 
-# Conflicting systems within Egypt  
+# Conflicting systems within Egypt
 
 https://en.wikipedia.org/wiki/Egyptian_calendar  
 
@@ -55,7 +55,7 @@ The Coptic calendar is arguably the oldest calendar system that is still in wide
 
 Until the closing of Egypt's polytheist temples under the Byzantines, the lunar calendar continued to be used as the liturgical year of various cults.[15] The lunar calendar divided the month into four weeks, reflecting each quarter of the lunar phases. (versus decans!!)  
 
-# civil calendar  
+# civil calendar
 The civil calendar was established at some early date in or before the Old Kingdom, with probable evidence of its use early in the reign of Shepseskaf (c. 2510 BC, Dynasty IV) and certain attestation during the reign of Neferirkare (mid-25th century BC, Dynasty V)  
 
 It was probably based upon astronomical observations of Sirius[13] whose reappearance in the sky closely corresponded to the average onset of the Nile flood through the 5th and 4th millennium BC.  
@@ -78,7 +78,7 @@ The week days were coupled to the faces / phases of the moon [[month]]
 🌘  
 🌑  
 
-# Days in the 30 day lunar month  
+# Days in the 30 day lunar month
 Days of the lunar month Day  Name  Egyptian  Meaning (if known)  
 1 𓇸 𓅂 𓎲 	Psḏtyw		"First festival" meaning unknown but possibly related to the Ennead; the day of the New Moon.  
 2 𓁶 𓇹 𓇼 	Tp Ꜣbd, Ꜣbd  	"Beginning the Month" or "The Month"; the beginning of the Crescent Moon.  
@@ -111,7 +111,7 @@ Days of the lunar month Day  Name  Egyptian  Meaning (if known)
 29 𓊢 𓀸 𓎲 Ꜥḥꜥ  	Unknown  
 30 𓉐 𓂋  𓏏 𓂻  𓊃 𓊾 𓏏 𓏭  𓎲 	Prt Mn  	"The Going Forth of Min" [𓋉](𓋉) sic??  
 
-# Months in the Coptic Calendar  
+# Months in the Coptic Calendar
 Months (Coptic / Arabic) à 30 days  
 1st month	ⲑⲱⲟⲩⲧ		Tout / Tūt  
 2nd month	ⲡⲁⲱⲡⲓ		Paopi / Bābah > february  
@@ -129,7 +129,7 @@ Pi Kogi Enavot / Nasī’	5 or 6 days
 
 ⲑⲱⲟⲩⲧ Tout / Tūt ⇔ moon god Thoth in the Middle Kingdom or Khonsu in the Ptolemaic era  
 
-# Fixed months (doubtable!)  
+# Fixed months (doubtable!)
 1st Month 	Thoth	beginning August 29  
 2nd Month 	Paophus	beginning September 28  
 3rd Month 	Athyr	beginning 28 October  
@@ -160,7 +160,7 @@ Month 12 = Jupiter? 𓇋 𓊪 𓏏 𓄛 𓁐||Twelfth month (name and festival)|
 
 𓂋 𓈖 𓏲 𓏏 𓏏 𓆗||Renenutet (the Harvest- goddess)|"also transliterated Ernūtet" … / Erntet ++++!  
 
-𓈙 𓆑 𓇣 𓏏 𓏤||the sixth month|Σεβαστός (Sebastós, “august, venerable”) august=6/8 december=10/12 ←  
+𓈙 𓆑 𓇣 𓏏 𓏤||the sixth month|Σεβαστός (Sebastós, “august, venerable” august=6/8 december=10/12 ←  
 𓈙 𓆑 𓇣 𓏏 𓏤||the sixth month|Junit < Schvnvit / Schnitt ? S…ix?  
 
 𓏏 𓇋 𓇋||devotee of Hathor|ibex / first day of the month (and its Festival)  

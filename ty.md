@@ -23,12 +23,12 @@ DE = VON
 -ity tranquil => tranquility, obscure obscurity  
 -th heal heil حال health healthy < hale, whole  
 -tse @ Tocharian -cce -[[ce]] -[[que]] -ique -ig -ich <?> lich [[like]] -ka @Tocharian  
--त्व -tva: गुरु (guru, “grave, heavy”) → गुरुत्व (gurutva, “gravity, heft”)  
+-त्व -tva: गुरु (guru, “grave, heavy” → गुरुत्व (gurutva, “gravity, heft”  
 -[[𒋾]] [[ter]] [[ture]] [[tion]] [[𒁴]] -tim ⋍ [[𒌈]] -[[tum]] -[[dom]]  
 -[[𒋾]] tieh ⋍ heit [[reverse]] :  
 [[𒅅]][[𒇷]][[𒋾]] (dun)ek-le-ti dunkelheit 𓎡 𓎡 [[𓇰]] darkness  
 
-Middle English -th, -t, from Old English -þ, -t, -þu, -tu, -þo, -to (“-th”, abstract nominal suffix), from Proto-Germanic *-iþō, from Proto-Indo-European *-iteh₂. Cognate with Scots -th, West Frisian -te, Dutch -te, Danish -de, Swedish -d, Icelandic -ð, -d, Gothic -𐌹𐌸𐌰 (-iþa), Latin -itās (“-ty, -ity”). See -ity, -t.  
+Middle English -th, -t, from Old English -þ, -t, -þu, -tu, -þo, -to “-th”, abstract nominal suffix), from Proto-Germanic *-iþō, from Proto-Indo-European *-iteh₂. Cognate with Scots -th, West Frisian -te, Dutch -te, Danish -de, Swedish -d, Icelandic -ð, -d, Gothic -𐌹𐌸𐌰 (-iþa), Latin -itās “-ty, -ity”. See -ity, -t.  
 
 Used to form nouns from verbs of action:  
         berth, birth, blowth, drawth, flowth, growth, sight, spilth, stealth, theft, weight  

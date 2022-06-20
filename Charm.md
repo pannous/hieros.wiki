@@ -1,20 +1,20 @@
 [𓎃](𓎃)  
 
 
-# CHARM  
+# CHARM
 
 charm 𓐍𓅓𓊮 घर्म gharma warm  
 charm 𓐍𓅓𓊮 ⲭⲣⲱⲙ fire! [[𓊮]]  
 charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma  
 
-*[[Ge]]feuer > gʷʰer >  *wer- (“to burn”) warnuzi варити variti  
+*[[Ge]]feuer > gʷʰer >  *wer- “to burn” warnuzi варити variti  
 *gʷʰer.ma charm = PIE for warm  
 [[Getic]]: garma [[𓐍]] 𓅓 [[𓊮]] warm  
 charm = Semitic for warm  
 
 
-    Proto-Indo-European *gʷʰer- (“warm, hot”), θερμός (thermós), Latin formus, Sanskrit घर्म (gharma).  
-    Proto-Indo-European *wer- (“to burn”), Hittite  (warnuzi) Slavonic варити (variti).  
+    Proto-Indo-European *gʷʰer- “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma).  
+    Proto-Indo-European *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti).  
 
 
 𓋴 𓐍 𓅓 𓅓 | © make warm | ← charm hhmm@ARAB  
@@ -23,7 +23,7 @@ charm = Semitic for warm
 𓈙 𓅓 𓅓 𓊮 | be warm, hot, have fever, become feverish | schamm ⋍ chwarm  
 𓈙 𓅓 𓅓 𓏏 𓊮 | fever, inflammation | sHHMM : hot@AR +++ ⇔ charm  
 
-*[[Ge]]feuer > gʷʰer >  *wer- (“to burn”) warnuzi варити variti  
+*[[Ge]]feuer > gʷʰer >  *wer- “to burn” warnuzi варити variti  
 *gʷʰer.ma charm = PIE for warm  
 charm = Semitic for warm  
 

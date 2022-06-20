@@ -10,12 +10,12 @@
 [[𓁹]] maako  
 From Proto-Philippine *ʔakúʔ, from Proto-Malayo-Polynesian *(i-)aku, from Proto-Austronesian *(i-)aku.  
 
-[[𒌑]][[𒊌]] (ú-uk, “I”) Ich, ego  
+[[𒌑]][[𒊌]] (ú-uk, “I” Ich, ego  
 
 waga 我が "my; our" and ware 我 "I; oneself; thou" [[are]]  
 
-𒌑𒆠𒂖 (ú-ke-el, “myself”) 𓎛 𓄹 𓄹 𓄹 𓀀  
-𒌑𒆠𒆷 (ú-ki-la, “myself”) 𓎛 𓄹 𓄹 𓄹 𓀀  
+𒌑𒆠𒂖 (ú-ke-el, “myself” 𓎛 𓄹 𓄹 𓄹 𓀀  
+𒌑𒆠𒆷 (ú-ki-la, “myself” 𓎛 𓄹 𓄹 𓄹 𓀀  
 
 The complicated form for "I" 𓏌𓎡𓍢 urkwoʳ is echoed in  
 Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > ego Ick, Ich, wez (us,our)  

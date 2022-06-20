@@ -35,7 +35,7 @@ ruguo ruo若 < ROCK/Agade
 𐌾𐌰𐌱𐌰𐌹 given > 𐌹𐌱𐌰𐌹 > when / even [[if]]  
 𐌹𐌱𐌰𐌹 > إِنْ when (if) > ʾin > ∃  
 
-كإنّـ (ka-ʔinn-, “as if”)  
-لإنّـ (la-ʔinn-, “because”)  
+كإنّـ (ka-ʔinn-, “as if”  
+لإنّـ (la-ʔinn-, “because”  
 
 𓇋𓏲 𓇋𓈖 𓇋𓂋 even if [[when]] [[one]] ever  

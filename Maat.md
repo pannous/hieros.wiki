@@ -5,7 +5,7 @@ C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] merito morality µWahrheit math
 𓁧 Ma'at 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 judgement  
 𓁦 Ma'at 𓌴 𓐙 𓂝 𓏏 𓏯 𓏜     truth ⇔ 𓅓 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 truly …  
 
-mat "good" @Celtic !  
+mat "good" @Celtic !
 
 [[𒍠]]  imittu ܝܡܝܢܐ yammīnâ የመን yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )  
 
@@ -23,7 +23,7 @@ Ma as question particle
 ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]  
 mǎ ma 吗  
 
-# moral  
+# moral
 
 Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during the New Kingdom of Egypt, having lost the feminine ending t.  
 
@@ -63,7 +63,7 @@ Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during th
 𓃀 𓅱 𓌴 𓐙 | truth | pravda ⇔ 𐎠𐎼𐎫 ᵂa-r-t /arta/ ortho  
 𓃀 𓅱 𓌴 𓐙 | truth | oprechtheid  
 𓃀 𓅱 𓌴 𓐙 | truth | vēritās veridat בﬞירדאדﬞ vs verimat vs waarheid vs věrnost !! (𓌴=neu)  
-𓃀 𓅱 𓌴 𓐙 | truth | věrnost vs fírinne, from fír (“true”) (see fíor).  
+𓃀 𓅱 𓌴 𓐙 | truth | věrnost vs fírinne, from fír “true” (see fíor).  
 𓃀 𓅱 𓌴 𓐙 | truth | 保真度 (zh) (bǎozhēndù)  
 𓃀 𓅱 𓌴 𓐙 | truth | patiesība  
 𓃀 𓅱 𓌴 𓐙 | truth | prowda@Silesian ⇔ proof!?  
@@ -121,7 +121,7 @@ Maat ⇔ [[machete]] ⇔ Macht
 
 𓆷 𓄿 𓏲 𓄹 𓏥 | weight, worth, value |  
 
-# mortal movements? moments of truth?  
+# mortal movements? moments of truth?
 
  Maat was the goddess who personified these concepts and regulated the stars, seasons, and the actions of mortals and the deities who had brought order from chaos at the moment of creation.  
 
@@ -135,25 +135,25 @@ Amore 𓌹[𓌸](𓌸)[𓌻](𓌻)𓂋 ?
 
 Wahrheit ⇔ worthy(ness)  
 
-# Opposites  
+# Opposites
 Dual opposites of Ma'at was  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | [[Chaos]] [[Bad]] [[Evil]]  
 [[Thoth]] versus [[Seth]] 𓁣 Monthu Monster  
 Later, when most goddesses were paired with a male aspect, her masculine counterpart was Thoth, as their attributes are similar. In other accounts, Thoth was paired off with Seshat, goddess of writing and measure, who is a lesser-known deity.  
 
-# Maria and Joseph ?  
+# Maria and Joseph ?
 mꜣꜥt > /ˈmuʀʕa/ ⲙⲉⲓ  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | [[Chaos]] [[Bad]] [[Evil]]  
 
-# Mose ?  
+# Mose ?
 mꜣꜥt > ⲙⲉⲓ [[Mose]] ?  
 ⲙⲉⲉ  "truth, justice"  
 
-# Murat  
+# Murat
 Murat مُرَادْ murād    A male given name from Arabic which means "the goal, the aim".  
 
-# ≠ morast  
-Murat մօրատ (mōrat), մուրատ (murat, “mud, marsh”), alternative forms of մօր (mōr).  
+# ≠ morast
+Murat մօրատ (mōrat), մուրատ (murat, “mud, marsh”, alternative forms of մօր (mōr).  
 
 Causative forms:  
 𓋴 𓐙 𓂝 𓏛 𓊤 | justify (the dead, the living) | syMaathe™ <<  vs δικαιολογώ dikaiologó  

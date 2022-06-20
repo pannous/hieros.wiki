@@ -1,4 +1,4 @@
-Linguists have good reason to be very cautious about putative etymologies: Some words exhibit such a complicated history that any '(un)educated guesses' or phonetic alignment would surely lead to completely wrong conclusions: Take the word lord<lourde<lowerd<louerd,loverd,laford<lhoaverd<hlāford < hlāfweard :  hlāf (“bread”) + weard (“guardian”) : loaf-warden if you will. Without historic background any ethymology would certainly be misguided, the correct derivation impossible to guess.  
+Linguists have good reason to be very cautious about putative etymologies: Some words exhibit such a complicated history that any '(un)educated guesses' or phonetic alignment would surely lead to completely wrong conclusions: Take the word lord<lourde<lowerd<louerd,loverd,laford<lhoaverd<hlāford < hlāfweard :  hlāf “bread” + weard “guardian” : loaf-warden if you will. Without historic background any ethymology would certainly be misguided, the correct derivation impossible to guess.  
 
 azerbaijan Āturpātākān Atropates,[32][33] a Persian[34][35][36] satrap  
 
@@ -27,7 +27,7 @@ but not shell scallop skull σκληρός "hard" σκελετός σκέλλω 
 
 
 gar(ready) gären" Garum, Vinegar ⇔ a'gjar sour sauer @ jar < Arabic جَرَّة (jarra) < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe  
-غُرْفَة (ḡurfa, “cup or dipper”), from غَرَفَ (ḡarafa, “to ladle”)  
+غُرْفَة (ḡurfa, “cup or dipper”, from غَرَفَ (ḡarafa, “to ladle”  
 slurp Schlürfen ⇔ aQua.phore  
 S-*-r-f :  
 𓋴 𓅨 𓂋 𓇋 𓈗 𓀁||drink  
@@ -36,16 +36,16 @@ S-*-r-f :
 ش ر ف sharif honor, noble @[[shar]] => [[sir]] ≠ sheriff (shire + reeve < scīr ġerēfa:(Kur)Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
 sounds reasonable. If not related, the term was likely **enforced** by semitic/hindi... speakers  
 
-### enforcement  
+### enforcement
 if a native community has no preference for competing words than foreign communities influence and select the preferred word which has the closest perceived relative in their native language. sheriff (shire + reeve) ⇔ sharif Might be an example  
 
-### other good linguistics:  
+### other good linguistics:
 A very useful contribution is the collection of corpora:  
 corpus of linear A https://sigla.phis.me/#doc:HT%2012  
 demotic  
 
 Agade good kyau.de kyau.ma mai kyau make [[eu]]  
 
-### Wave theory and feature distribution  
+### Wave theory and feature distribution
 https://wals.info/feature e.g.  
 https://wals.info/feature/7A#2/4.9/149.8  

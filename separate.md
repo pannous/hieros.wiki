@@ -29,6 +29,6 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 
 𓊃 𓆷 𓄿 𓂻 | make progress | sport? ⇔ separate?  
 
-𓋴 𓐍 𓈖 𓅯 | alight, rest, dwell | cernere (“to separate”) ⋍ còmhnaich ⇔ shun seclude++?  
+𓋴 𓐍 𓈖 𓅯 | alight, rest, dwell | cernere “to separate” ⋍ còmhnaich ⇔ shun seclude++?  
 
 𓐣 𓂝 𓏛 | be parted (of lips of wound) |  

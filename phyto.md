@@ -1,4 +1,4 @@
-# 𒇥 phyto botany biota 𒋾  
+# 𒇥 phyto botany biota 𒋾
 
 𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota  
 
@@ -28,7 +28,7 @@ phyto plant :
 
 Definative reanalysis between  
 * bud bouton botão *bottōnem (button,pimple) бөрө börö  
-* botany, plant, phyth, βοτάνη (botánē, “herb, pasture”)  
+* botany, plant, phyth, βοτάνη (botánē, “herb, pasture”  
 * Blatt पत्ता pattā पत्ती pattī (Blatt,phyth) πέταλον pétalon φύλλον phúllon foliage (bio?)  
 * Flower  
 * 𓃀𓏏𓆸, 𓃀𓏏𓆹, 𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus) !  

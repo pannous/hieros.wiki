@@ -92,7 +92,7 @@ FRONT ⇔ [[ANTE]]
 
 lobes  лоб m (lob)  
 
-Stirn stereon:broad στέρνον (stérnon, “breast, chest”) ստինք stinkʿ  
+Stirn stereon:broad στέρνον (stérnon, “breast, chest” ստինք stinkʿ  
 
 𓅓 𓏃 𓈖 𓏏 𓂉	 front ⇔ breast 𓏠 𓈖 𓂧 𓂒  
 

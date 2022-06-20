@@ -9,7 +9,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓂧]] 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
 [[𓂧]] 𓏇 𓇋 𓏜 | be joined (to) |  δymi > Sym, chymi > cym, com  ⇔ 𓎛𓈖𓂝 ᴴand  
 [[𓆎]] 𓅓 𓏜 complete, •compute (total up, amount to) ⇔ 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count², quantity > ƙidaya @ Hausa  
-[[𓊌]] سنگ (sang, “stone”) ծանր żanɾ  
+[[𓊌]] سنگ (sang, “stone” ծանր żanɾ  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ⋍ QAR 𓏘) !  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓆛 𓈖 𓈎 𓂷 𓂡 | unite  
 [[𓆛]] ⲥⲱⲙ 𓋴 𓇋 𓆛 𓈖 𓏲 𓂡 rub together ⇔ [[sym]] zusammen ⇔ swim?  
@@ -17,7 +17,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓌢]]𓈖𓏮 ⲥⲛⲁⲩ = two 2 ⇔ ⲥⲛⲁⲩϩ ↔ ⲥⲱⲛϩ bind 𓊃  
 [[𓌳]][𓁹](𓁹) ⲛⲁⲩ ⇔ ⲥⲛⲁⲩ  
 [[𓌴]] ⲛⲁⲩ < nadzar (look, behold, watch) ⇔ nexus  
-[[𓌷]] com حكم ḥukum •schema  ⇔  [𓌜](𓌜) scimitar sicle scimitar [[𓌴]] [[𓌳]]  
+[[𓌷]] com حكم ḥukum •schema  ⇔  [𓌜](𓌜) scimitar sicle scimitar [[𓌴]] [[𓌳]]
 [[𓋴]] sys syn sym (chaisse chair cushion)  
 
 𓊃 𓏠 𓈖 𓏛 | allied | zusammen ⇔ cement : firm  
@@ -136,8 +136,8 @@ sinīeþe ― very gentle
 and / or … with **you**  
 [[KUM]] 𒆪𒌝 salam alai**kum** khém יכֶם < with [you](pronouns) !  
 
-syn vs sonder (ohne) *sundraz (“isolated, particular, alone”) सनितुर् sanitúr 𐬵𐬀𐬥𐬀𐬭𐬆 hanarə  
-syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundraz (“isolated  
+syn vs sonder (ohne) *sundraz “isolated, particular, alone” सनितुर् sanitúr 𐬵𐬀𐬥𐬀𐬭𐬆 hanarə  
+syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundraz “isolated  
 
 𓋴 Strick   𓎛 𓆰 𓈖 𓋴 𓅪 constricted  
 
@@ -160,5 +160,5 @@ spelled out / xenotic 𓋴 𓅱 :
 
 
 𓌢 [[sys]] Schwester siblings  
-𓌢 𓌢 𓏜 | associate | ᵃsysiate  
-𓌢 𓌢 𓈖 𓏛 𓏥 | associate | •associonter  
+𓌢 𓌢 𓏜 | associate | ᵃsysiate 
+𓌢 𓌢 𓈖 𓏛 𓏥 | associate | •associonter

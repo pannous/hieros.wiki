@@ -1,4 +1,4 @@
-# TECH  
+# TECH
 
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
 
@@ -33,7 +33,7 @@ This specific root has a very large tree, techn… and dukan(shop) is a widespre
 Erzeugnis tools (any vessel) Teile(ƒ) < dual τιτύσκομαι titúskomai utility! [[TAT]]  توانا twana  
 τεύχος téfchos (any issue) tyg "stuff, gear."  
 τύχη túkhē good deed,  fate chance?  
-<?> dukkǭ (“power, strength; muscle”) dugь (“strength, power”)  
+<?> dukkǭ “power, strength; muscle” dugь “strength, power”  
 ⇔ दुग्ध dugdhá [[drag]] (milk) Zug  
 
 𒆠[[𒍇]] corridor  

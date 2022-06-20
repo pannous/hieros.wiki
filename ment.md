@@ -11,7 +11,7 @@
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan > smaoinich [[causative]]  
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan ⇔ vermeinen, vermuten, annehmen הֵנִיחַ heníakh  förmoda  
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan > 念 niàn 谂 [[nam]]  
-𓄣𓏤  | suppose | imaginer !?  imāgō (“a copy, likeness, image”)  
+𓄣𓏤  | suppose | imaginer !?  imāgō “a copy, likeness, image”  
 𓄣𓏤  | think   | ment > meditor meditate  
 𓄣𓏤  | think   | ment > miettiä ⇔ ду́мати dúmaty уду́мати udúmaty обду́мывать obdúmyvat обду́мать obdúmat ⇔ deem !!  
 𓄣𓏤  | think   | mensar ⇔ pensar  via [[mb]] ?  
@@ -25,16 +25,16 @@
 𓄣𓏤 mind > Mut mood  
 
 
-# [[manner]]  
-Latin suffix -menta in collective nouns like armenta (“herd, flock”). Latin -menta is from Proto-Indo-European *-mn̥teh₂ (*-mn̥ + *-teh₂).[1]  
+# [[manner]]
+Latin suffix -menta in collective nouns like armenta “herd, flock”. Latin -menta is from Proto-Indo-European *-mn̥teh₂ (*-mn̥ + *-teh₂).[1] 
 
-instrument, medium, or result of; e.g. monumentum  
+instrument, medium, or result of; e.g. monumentum
 
 -men noun-forming suffix [[𓏥]] [[𒈨𒌍]] [[MEŠ]] < [[MENT]]S 𓏛𓏥 :  𓇋𓊪𓅱𓏛𓏥 payments  
 
 -მენდს -mɛnds rare verb suffix -(in-the-)manner  
 
-### 𓄣𓏤 heart.ek > -artig (adjective suffix)  
+### 𓄣𓏤 heart.ek > -artig (adjective suffix)
 𓃾𓄣𓏤 bosartig vs vache[[ment]]  
 
 𓏠 𓏌 𓏌 𓏌 monument  
