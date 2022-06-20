@@ -1,4 +1,4 @@
-# Bad Linguistics  
+# Bad Linguistics
 
 Opposite of [Good Linguistics](Good-Linguistics)  
 
@@ -12,7 +12,7 @@ Linear B was universally proven to be non-IE … until it was proven to be old g
 
 Todo: remove polemics.  
 
-# Cautious is not bad  
+# Cautious is not bad
 
 *ʔuḏn- f  
 
@@ -139,7 +139,7 @@ Claiming a name is "purely Akkadian" when there is infinite insecureity in the p
 
 𓇋 𓃀 𓃙 𓈗 𓀜 ⇔ Ibrahim Abraham אַב aḇ  הֲמוֹן hăˈmōn [[𓏠]] WOT  
 
-# Bad Egyptology  
+# Bad Egyptology
 
 In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :  
 
@@ -163,9 +163,12 @@ Similarily, permutations may represent different states, variants or branches of
 
 
 
-# Other examples  
+# Other examples
 Garaus machen "gar austrinken" carouse ⇔ carrousel vs √[[circle]]  
 
 [[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- “to wish, love”. WRONG  
 [[𓊅]] wohnen as verb: < 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną. boun > wohn ⇔ [[being]]  
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/b%C5%ABan%C4%85 reside  
+
+
+[[7]] seven PIE *septḿ̥ and PS *s¹abˁ- “there is no way those two are related unless we completely revise the sequence of sound changes in both families”
