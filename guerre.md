@@ -1,4 +1,4 @@
-# guerre
+# guerre  
 
 𓇉𓂝𓏮[[𓅪]] gvar > war  
 

@@ -1,8 +1,8 @@
-Basque astun 𓊌 ~ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖𓋴𓍘𓏜
+Basque astun 𓊌 ⋍ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖𓋴𓍘𓏜  
 
 𓂧 𓈖 𓋴 𓍖 𓊌 þyngd дэнс dense = weight(y) ⇔ жин jin težina тегло́ tegló dagsen ?  
 𓂧 𓈖 𓋴 𓍖 𓏜  წონა čˀɔnɑ… ծանր canr წონა c̣ona (•con…?) Armenian ∈ PIE ⇔ 𓎷 cone stone cân nặng trọng lượng 重量  
-𓂧 𓈖 𓋴 𓍖 𓊌 χensa < ахьанҭа	ɑχʲentʰɑ << all Caucasian >>
+𓂧 𓈖 𓋴 𓍖 𓊌 χensa < ахьанҭа	ɑχʲentʰɑ << all Caucasian >>  
 𓂧 𓈖 𓋴 𓍖 𓊌 dense δασύς деза [[𓎛]][[𓎛]] hairy, hoarse hair 𓁸 ?  
 𓂧 𓈖 𓋴 𓍖 𓊌 heavy, dense سنگین sangin < [[𓊌]] سنگ (sang, “stone” ծանր żanɾ vs  
 𓂧 𓈖 𓋴 𓍖 𓊌 •dunged > 𒂂 DUGUD [124x] = heavy, important ⇔ dank [[dunkel]]  

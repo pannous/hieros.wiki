@@ -172,7 +172,7 @@ into
 nobody	xx  
 again|auch ein?  
 
-### unresolved
+### unresolved  
 there must be a better partner?:  
 die	tot  
 soon	Sonne?  

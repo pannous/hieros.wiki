@@ -1,4 +1,4 @@
-# sheep < [[capre]]
+# sheep < [[capre]]  
 
 [[𒃢]] = 𒉺 PA 𒂷 GA Bock (ram)  
 [[𒃢]] = 𒂷 GA 𒉺 PA كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš capricorn “sheeps” sheepl SILA4 !! <<<  

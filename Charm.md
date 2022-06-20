@@ -1,7 +1,7 @@
 [𓎃](𓎃)  
 
 
-# CHARM
+# CHARM  
 
 charm 𓐍𓅓𓊮 घर्म gharma warm  
 charm 𓐍𓅓𓊮 ⲭⲣⲱⲙ fire! [[𓊮]]  

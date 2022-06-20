@@ -1,4 +1,4 @@
-# nike
+# nike  
 
 𓈖 𓆱 𓐍 𓏏 𓀜 | victorious, strong, stiff, hard | ne¬krumm ? ⇔ [[Kraft]]  
 

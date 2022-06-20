@@ -11,7 +11,7 @@ The phonology of Etruscan is known through the alternation of Greek and Etruscan
 
 [Etruscan mythology](https://en.wikipedia.org/wiki/Etruscan_mythology)  
 
-### Etrusca Disciplina
+### Etrusca Disciplina  
 Libri Haruspicini, containing the theory and rules of divination from animal entrails**  
 Libri Fulgurales, describing divination from lightning strikes;  
 Libri Acherontici, dealing with the hereafter;  
@@ -31,7 +31,7 @@ pavatarchies / avl tarchunus
 pava ⋍ 'Bube' puer : son  
 
 
-### Tarchis
+### Tarchis  
 GOD / prophet / founder  
 Tarchis ⇔ Tarsis https://en.wikipedia.org/wiki/Tarshish  
 Tyrrhenus arator ("a Tyrrhenian ploughman") Terra Earthgod  
@@ -66,7 +66,7 @@ Aitas wife is **Persipnei**, the Etruscan equivalent to the Greek **Persephone**
 
 On one ash urn appears humanized Aita, bearded and fur-capped, about to lead away into the Underworld the man whose ashes were inside the box, and whose spirit is seen on the outside passing through the portal to the world beyond. He wears the pointed metal cap of a haruspex (Horusphex), a **seer**.[4]  
 
-### Charun Xarun Xaru [Cherub](https://en.wikipedia.org/wiki/Cherub) 𓐍𓂋𓉐
+### Charun Xarun Xaru [Cherub](https://en.wikipedia.org/wiki/Cherub) 𓐍𓂋𓉐  
 Xaru ⋍ Thor guarding HimmelsTor with Hammer, ferrying the dead (with oar)  
  pointed ears, snakes around his arms, and a blueish coloration symbolizing the decay of death.  
 𓌨𓊹𓅂𓀀 [Charun](https://en.wikipedia.org/wiki/Charun) 𓊻𓂋𓈉 ⋍ Seth Dog? 𓋴 𓏏 𓅓 𓐕 𓏏 𓈉  
@@ -83,7 +83,7 @@ comparable to the Greeks' Thanatos, the Erinyes, and the Keres, Caronte in Itali
 
 The Charon of Vergil in the Aeneid is particularly cruel; "Vergil's Charon is not only the Greek ferryman of Aristophanes [in The Frogs], but a torturing death-devil, no ferryman at all."  
 
-### Vanth ( [Fai](http://ukdataexplorer.com/european-translator/?word=fairy) Venus)
+### Vanth ( [Fai](http://ukdataexplorer.com/european-translator/?word=fairy) Venus)  
 possession of a torch, key, or scroll, and she is shown often to be bare-chested with cross-straps across her breast, adorned with fur boots, a rolled short chiton, and sometimes with unattached sleeves. In fact her dress has been attributed by Scheffer as specifically the dress of a huntress.  
 interpreted as a goddess of fate (thus scroll)  
 common types associate her presence with occasions of slaughter and murder, including scenes from the Trojan cycle. Occasionally she is shown rising up out of the ground in such contexts, as seen on an ash urn.  
@@ -96,13 +96,13 @@ Etruscan Chthonic (or underworld) figures include Charun, Vanth, Calu, Phersipna
 
 
 
-#### FOUR Charun (Horsemen)
+#### FOUR Charun (Horsemen)  
 Charun Chunchules, the heavily blistered  
 Charun Huths (Hatti)  
 Charun Lufe (Luwi)  
 Charun xxx  
 
-#### [These]https://en.wikipedia.org/wiki/Theseus] Tys
+#### [These]https://en.wikipedia.org/wiki/Theseus] Tys  
 These and his friend Peirithous are playing a board game, attended by Tuchulcha, Charuns Gorgon.  
 
 Liver with regions:  

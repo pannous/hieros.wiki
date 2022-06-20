@@ -1,4 +1,4 @@
-# room
+# room  
 
 𓉔 HE < *Heim < humus “ground” home ḫoom room CHAMber Camera  'DJ/Q/CH' : 𓄿 𓉔 𓐎 𓅪 ache,itch  
 𓉔 𓈖 𓉬 | box, chest | r̃ind < ḫ.n.d 𓉔𓈖𓉬 (𓉔room)  

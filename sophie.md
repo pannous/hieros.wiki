@@ -1,4 +1,4 @@
-# sophie
+# sophie  
 
 σοφῐ́η sophíē Ionic  
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  

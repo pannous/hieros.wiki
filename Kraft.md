@@ -1,4 +1,4 @@
-# Kraft
+# Kraft  
 
 𓐍 𓊪 𓈙 𓄗 Kraft ( strength, power, strong arm, foreleg, thigh, arm ) ⋆Carpus  [[𓂡]] [[𓂝]]  ⇔ [[grab]]  
 

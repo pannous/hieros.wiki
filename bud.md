@@ -1,4 +1,4 @@
-# bud 𓆹
+# bud 𓆹  
 
 
 𓎛𓃀𓏏𓆰 [[herb]]s [[reanalysis]] :  

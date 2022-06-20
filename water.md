@@ -123,14 +123,14 @@ wasser
 water  
 nwter naut navi  
 
-water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
-[[𓂻]]𓇲  [[𒈝]] [[Rhein]] ⋍ Rinnsal river √rennen renner run 𓂻 [wate](water)**ren** [[𓆛]] ῥεῦμα rheûma, “stream, flow”
-[[𓂻]]𓇲  jūra@Lithuanian “sea” 
-[[𓂻]]𓇲  वार् vār “ water ” Avestan 𐬬𐬀𐬭 var, “rain”
+water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var  
+[[𓂻]]𓇲  [[𒈝]] [[Rhein]] ⋍ Rinnsal river √rennen renner run 𓂻 [wate](water)**ren** [[𓆛]] ῥεῦμα rheûma, “stream, flow”  
+[[𓂻]]𓇲  jūra@Lithuanian “sea”  
+[[𓂻]]𓇲  वार् vār “ water ” Avestan 𐬬𐬀𐬭 var, “rain”  
 
-[[𒌶]] URIN URIM ῥεῦμα rheûma 𒈝
-[[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque 
-[[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn <> [[nur]] 𓈖 𓂝 𓂋 𓆛
+[[𒌶]] URIN URIM ῥεῦμα rheûma 𒈝  
+[[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
+[[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
 FISH  
 🐟 🐠 🐡  

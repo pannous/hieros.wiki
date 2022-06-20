@@ -53,7 +53,7 @@ MuCels myKe'ⲥ ⲙⲓⲁⲕⲏⲥ ??
 
 ⲙⲓⲁⲕⲏⲥ 	 	pl. shells, pearl-shells   MUSCHEL  
 
-# [Cowry](cowry)
+# [Cowry](cowry)  
 CORI < pũ.car / car.pu = (s)kal skull / shell ⇔ cranial koncha Geröll  
 
 Albanian: guaskë (sq) f  

@@ -36,16 +36,16 @@ S-*-r-f :
 ش ر ف sharif honor, noble @[[shar]] => [[sir]] ≠ sheriff (shire + reeve < scīr ġerēfa:(Kur)Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
 sounds reasonable. If not related, the term was likely **enforced** by semitic/hindi... speakers  
 
-### enforcement
+### enforcement  
 if a native community has no preference for competing words than foreign communities influence and select the preferred word which has the closest perceived relative in their native language. sheriff (shire + reeve) ⇔ sharif Might be an example  
 
-### other good linguistics:
+### other good linguistics:  
 A very useful contribution is the collection of corpora:  
 corpus of linear A https://sigla.phis.me/#doc:HT%2012  
 demotic  
 
 Agade good kyau.de kyau.ma mai kyau make [[eu]]  
 
-### Wave theory and feature distribution
+### Wave theory and feature distribution  
 https://wals.info/feature e.g.  
 https://wals.info/feature/7A#2/4.9/149.8  

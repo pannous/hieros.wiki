@@ -1,4 +1,4 @@
-# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] )
+# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] )  
 
 𓈖 𓆓 𓇋 𓇋 𓏏 𓅪||baseness|√nieder нис- nis- ⇔ neigen ⇔ nichtig? [[𓂜]]  
 𓈖 𓈋 𓇋 𓇋 𓏏 𓄃||baseness|√nieder (voll 𓈋 dwl < der )  
