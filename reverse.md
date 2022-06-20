@@ -76,3 +76,5 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or per word.  
 
 𓋴 𓏏 𓊪 𓍉 𓏥 | choice | optiō(s) reverse !  
+
+𓈖 𓂝 𓂋 𓆛 | fish | nauer <> [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque 

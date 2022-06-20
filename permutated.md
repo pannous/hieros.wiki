@@ -16,3 +16,6 @@ An extended class is permutation
 
 𓋴 𓐍 𓈖 𓏏 𓉽 𓏪 | (the four) posts (of the sky) | 𓐍𓏏𓈖𓏏𓋴 coordinates (permutation) <<  souřadnice
 𓋴 𓐍 𓈖 𓏏 𓉽 𓏪 | (the four) posts (of the sky) | 𓋴𓈖𓏏𓉽𓏪 συντεταγμένη syntetagméni (permutation) 
+
+𓋴 𓅱 𓎛 𓏏 𓆇 | egg | sadáf 𓋴 𓎛 𓏏 𓅱 𓆇 صدف 
+𓈙 𓂋 𓏏 𓂉 𓄹 | nose | srut/snut 𓈙 𓏏 𓂋 𓂉 𓄹 sudur @ basque

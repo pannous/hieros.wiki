@@ -24,11 +24,17 @@
 
 𓄣𓏤 mind > Mut mood  
 
-[[𓏥]] [[𒈨𒌍]] [[MEŠ]] < [[MENT]]S 𓏛𓏥 :  𓇋𓊪𓅱𓏛𓏥 payments  
+
+# [[manner]]
+Latin suffix -menta in collective nouns like armenta (“herd, flock”). Latin -menta is from Proto-Indo-European *-mn̥teh₂ (*-mn̥ + *-teh₂).[1] 
+
+instrument, medium, or result of; e.g. monumentum
+
+-men noun-forming suffix [[𓏥]] [[𒈨𒌍]] [[MEŠ]] < [[MENT]]S 𓏛𓏥 :  𓇋𓊪𓅱𓏛𓏥 payments  
 
 -მენდს -mɛnds rare verb suffix -(in-the-)manner  
 
-### 𓄣𓏤 heart.ek > -artig (adjective suffix)  
+### 𓄣𓏤 heart.ek > -artig (adjective suffix)
 𓃾𓄣𓏤 bosartig vs vache[[ment]]  
 
 𓏠 𓏌 𓏌 𓏌 monument  

@@ -11,7 +11,8 @@ dumm & dunkel > senil senior
 𓀗𓏏 قديم qadim ger[[dom]]  
 
 grau gero  
-𓎡 𓎛 𓎡 𓎛 𓀘||old man|Greis +++ 𓎡 𓋴 𓀓  
+𓎡 𓎛 𓎡 𓎛 𓀘||old man|Greis +++ 𓎡 𓋴 𓀓   
+𓎡 𓎛 𓎡 𓎛 𓀘 | old | zahar •cahar gero [[doubling]]
 𓎡 𓋴 𓅱 𓀘||bowings|Xun ξον ksun ⇔ *kzenit τόξον = bow ⇔ ξ  
 [[古]]い ふるい furui  𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 fairneis!  
 

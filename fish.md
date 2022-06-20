@@ -34,7 +34,7 @@
 
 [[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
 [[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  魚 鱼 nyie4 ငါး (my) (nga:) ыннээн (ynnėėn  
-[[𓆛]] Narmer  𓈖 𓂝 𓂋 𓆛 | cat-fish | Naur = Fish ™ ⇔ Nord(see) /  
+[[𓆛]] Narmer  𓈖 𓂝 𓂋 𓆛 | cat-fish | [[𓆢]] Naur = Fish ™ ⇔ Nord(see) /  
 [[𓆛]] namak @Aguaruna [[𒉏]] NIM nemo narmer makrele  
 [[𒀏]] NINA [[𒈾]] NANŠE  [[𓆛]] 𒀀𒈾𒈾 ܢܘܢܐ nūnā (fish)  
 🐟🐠🐡 minu nuun [[𒄩]] nūnu 𓆛 NA 𒈾 魚 na (Old Japanese)  

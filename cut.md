@@ -30,8 +30,10 @@ CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut
 
 𒋻 kud ≈ cut, decret, …  𒀫𒋻  amar-kud "castrated"  
 
+կոտորել kɔtɔɾɛl կտրել 	kətɾɛl   
+
 [[CHOP]] 𓋴𓍿𓊪𓍉𓏛   [[𓄗]][[𓄘]]  
-chop կոտորել kɔtɔɾɛl  
+chop 
 CHOP 𓈙𓂝𓀜 copper𓈕 𓎡𓃀𓁸 cephal 𓂓𓄿𓇋𓁸 Schopf  
 [[short]] 𓋴 𓎛 𓅱 𓂝 𓅪 shorten ϣⲁⲧⲉⲛ shatim حطّم  
 Schote [[𓇛]] छोटा choṭā/short/shao/少/cha/小xiao  
@@ -44,7 +46,7 @@ scalp 𓋴𓌳𓁸 side
 cheat [[𓂿]]  
 Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ⋍ 𓌪 semit/2? /三?  
 SHEAR 𓊃𓐍𓌪  => [[hair]]  
-Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]]  
+Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]] <> moztu metz [[mace]]  
 
 Schneide [[Scheide]] sheat sheathe 𓄞  
 
@@ -140,3 +142,6 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 𓊃 𓆑 𓏏 𓌪 𓀜 | slaughter | Schnitt ⇔ [[cut]]  
 𓈙 𓂝 𓏏 𓌪 𓏥 | slaughter | 𓂝 > L (Elle)  
 𓂝 𓆓 𓏏 𓌪 𓏥 | slaughter, massacre | slaughter wegen 𓆓 SLA ⇔  
+
+
+կծել	kəčɛl катoха kətoxə | eat|	kau… cut		

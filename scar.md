@@ -1,4 +1,4 @@
-# scar ⇔ [[curve]]
+# scar
 
 Excessive PIE root *(s)ker “to cut” carve scar scrap scrape  
 Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus (“ curve ”).  
@@ -9,7 +9,7 @@ PIE *skrebʰ- “to engrave” < *(s)ker “to cut” [[scar]]
 scrape > [[script]] scribō scribe > [[scrit]] scratch!
 scrape > [[carve]] Kerbe PIE *gerbʰ- <> [[craft]] engrave
 
-𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | PIE *(s)ker “to cut” 
+𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | PIE *(s)ker “to cut” Scharte scratch 
 𓋴 𓂓 𓄿 𓍁 𓂝 | cultivate, plough | charrue +++ scar-plough  (𓍁=prui:fruit) <> garden
 
 𓈙 𓎡 𓂋 𓇋 𓇋 𓆭 𓀀 | coiffeur |  
@@ -22,7 +22,11 @@ scrape > [[carve]] Kerbe PIE *gerbʰ- <> [[craft]] engrave
 𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | •scart ⇔ koriste, у́крас úkras ⇔ uscar  
 𓈙 𓎡 𓂋 𓐬 𓏛 𓏥 | ornaments | διακόσμηση ⇔ dia-cosmetic  
 
-[[scorpion]]  
-crab carcer cancer  
+𓆣 [[scorpion]] scarab crab carcer cancer  
 
 ⇔ grab  
+
+[𓈉](𓈉) Шkара KORShān 𐎅𐎗𐎒̌𐎐 hršn "mountain" 山Ш  
+𓈉 𓏏 𓏤 Karst 
+
+⇔ [[curve]]

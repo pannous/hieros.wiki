@@ -1,6 +1,6 @@
-Orthographic variant or contraction of [[Menge]] (e⋍en?)  
+Orthographic variant or contraction of 𓏠 [[Menge]] ~ magnum  (e⋍en?)  
 
-[me](ma)[[gal]]o ⇔ Menge  
+megalo [me](ma)[[gal]]o ⇔ Menge  
 mahaba long ⇔ maha  
 magaling great  
 სიმაღლე simɑɣlɛ [[sym]][egalo](equal) : height ⇔ 𓋴𓂋𓏮𓃱  

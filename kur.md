@@ -143,6 +143,10 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange  
 〇 clear pure bei.de Hei vs Hel  
 
+C-R > C-L > H-L
+𓈎 𓈍 𓈋 Latin collis “a hill” celsus “high” κολοφών kolophṓn “top, summit” culmen “height, top, crown” column 𓆎 𓆈 𓏠
+
+
 口 kǒu®  [𓂋](𓂋)  
 古 Gǔ ♁ geo gero ⊕ gaia ghier [𓄤](𓄤) gvair  
 曲 qū® curve… circle …  

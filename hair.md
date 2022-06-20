@@ -13,3 +13,7 @@
 𓎛 𓄿 𓁏 | mourn  
 
 𒀀𒃻 a-ĝar 𒂷𒅈 ĝa2-ar 𒃻 ĝar "depilation fluid"  
+
+# [[Hair]] 𓄟 <> 𓄟 𓂓 [[𓄛]] derma "skin"
+մազ   mɑz  мас   məs   mesh, ma.shair <> 𓄟𓂓𓄛
+თმა   tʰmɑ  tʰ𓄟 therma derma 𓄛 Tolle.ma 𐍄𐌰𐌲𐌻 tagl τρίχα trícha.ma    

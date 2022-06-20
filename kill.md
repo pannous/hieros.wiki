@@ -7,6 +7,9 @@ kill कतल करना katal karnā
 kill قتلول qatlawᶕl  
 kill قَتَلَ qatala ⇔ cattle  
 
+𓈎 𓌚 𓏜  				| throw |  =>
+𓅓 𓂝 𓄿 𓌚 | stick | makila @ basque [[kill]] <> [[mace]]
+
 
 [[𓏱]] morde murder matar matèni maraigh marbaid mortigar  মাৰ (mar), মাৰি পেলা (mari pela)  maçâ  
 [[𓏱]] morde murder मार डालना (mār ḍālnā), मारना (hi) (mārnā) મારવું (mārvũ) مړه کول (mṛǝ́kawǝ́l)  

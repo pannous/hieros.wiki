@@ -9,6 +9,10 @@
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
 𓎡𓎡𓇰 ⇔ čʰəɑz knarz  
 
+𓆼 𓄿 𓅱 𓏮 𓇰 | night | gau @ basque <> grau
+𓎼 𓂋 𓎛 𓇰  | night | grau
+𓐍 𓆼 𓄿 𓅱𓇰  | night | √kara [[black]]
+
 𓎡𓌰𓅓𓇰 ɣɑmɛ !! (night)  
 𓎡𓌰𓅓𓇰 քնել kʰənɛl sleep  
 𓎡𓈖𓌰𓅓𓏏𓇰 knighm[[ty]]?  

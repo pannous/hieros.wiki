@@ -30,6 +30,8 @@
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | create | 𐌲𐌰𐍃𐌺𐌰𐍀𐌾𐌰𐌽 gaskapjan <> scope shape schaffen 𓌳 𓄿 𓅓  <> [[scrape]]
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | hammer | < qhmam' qhammer 𓈎 𓌚 𓏜 @ Kammer 𓉔 ?
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw | <> 𓌙 𓅓 | throwstick | qumerang  
+𓈎 𓌚 𓏜  				| throw |  =>
+𓅓 𓂝 𓄿 𓌚 | stick | makila @ basque [[kill]] <> [[mace]]
 
 G readings  
 𓋴 𓐍 𓀒 | throw | jogar  

@@ -11,7 +11,6 @@ See [𓈗](𓈗) for egyptian variants
 𒀀𒌤  a-de2 "flood, flood season, flooding"  
 𒀀𒌤𒀀 a-de2-a  √[[water]]  
 
-
 𓏲 𓂧 𓎛 𓀜 wa[tern](3) (pour out, pour off) [𓏂](𓏂) 𓈗  
 𓎘 𓎛 𓏌 𓂝 wat[urn](urn) (pour out, pour off) [𓋫](𓋫) 𓈗  
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 dew, pouring rain | water ⇔ wett-rain Wettern weather  
@@ -123,6 +122,15 @@ mvsha
 wasser  
 water  
 nwter naut navi  
+
+water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
+[[𓂻]]𓇲  [[𒈝]] [[Rhein]] ⋍ Rinnsal river √rennen renner run 𓂻 [wate](water)**ren** [[𓆛]] ῥεῦμα rheûma, “stream, flow”
+[[𓂻]]𓇲  jūra@Lithuanian “sea” 
+[[𓂻]]𓇲  वार् vār “ water ” Avestan 𐬬𐬀𐬭 var, “rain”
+
+[[𒌶]] URIN URIM ῥεῦμα rheûma 𒈝
+[[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque 
+[[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn <> [[nur]] 𓈖 𓂝 𓂋 𓆛
 
 FISH  
 🐟 🐠 🐡  
