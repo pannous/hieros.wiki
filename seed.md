@@ -5,10 +5,12 @@ Sart זרע Saát [[𓇡]] Saat seed < śäktālye
 𓋴 𓍿 | strew, scatter | scatter, streu:  
 𓋴 𓍿 𓅱 | sower | √seed Saat (Sämann,Streuer>Säher) zaeræ الزّارع  
 
-𓋴 𓇟 𓂋 𓂧 𓌗 | growth > rise  
-𓋴 𓇟 𓂋 𓂧 𓌗 | Sart > [[Saat]]  
-𓋴 𓇟 𓂋 𓂧 𓌗 | Sart > [[child]]  
+𓋴 𓇟 𓂋 𓂧 𓌗 | seed | growth > rise  
+𓋴 𓇟 𓂋 𓂧 𓌗 | seed | Sart > [[Saat]]  
+𓋴 𓇟 𓂋 𓂧 𓌗 | seed | Sart > [[child]]  
 𓋴 𓂋 𓂧 𓇟 | erect (monuments) | surgere surge +++ go-rise erguer-se  
+
+𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári seed 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat 
 
 𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏  
 Kurdish zurryet “progeny” ⇔ ذُرِّيَّة ḏurriyya @ Arabic “progeny” ⇔ ذَرارِي ḏarārī, “children”  

@@ -78,3 +78,6 @@ Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or
 𓋴 𓏏 𓊪 𓍉 𓏥 | choice | optiō(s) reverse !  
 
 𓈖 𓂝 𓂋 𓆛 | fish | nauer ⇔ [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
+
+𓋴 𓃀 𓂻 | overstep | spill spoil ⲥⲁⲃⲟⲗ  “overstep”
+𓋴 𓃀 𓂻 | overstep | [[super]]step > переступа́ть perestupátʹ <> ultra-passar  𓂻 𓃀 𓋴  reverse

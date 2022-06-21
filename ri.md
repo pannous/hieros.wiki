@@ -9,3 +9,7 @@ RID 𒈩 read
 RIG2    𒍮  
 RIM4    𒁽  
 RIN 𒆸  
+
+rì 日 𓇳
+
+𓂋 𓂝 𓇳 𓏤 | sun | RA, Re, Ray, Roi, ri 日

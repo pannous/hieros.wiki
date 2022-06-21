@@ -2,6 +2,8 @@
 
 [[𒀀𒇉]] íd Diglath 𒈦𒄘𒃼 Tigris  
 
+𓇋 𓏏 𓂋 𓈘 ídr [[water]]
+
 𒋾𒅅𒊏 tiigra  
 𐎫𐎡𐎥𐎼𐎠 t-i-g-r-a /tigrā/ @Elamite  
 [[𒈦]][[𒄘]][[𒃼]] Tigugar = Tigris 𐎫𐎡𐎥𐎼𐎠 Tigrā > Tigla:  

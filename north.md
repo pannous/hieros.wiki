@@ -1,12 +1,15 @@
 [𓎔](𓎔) [𓇊](𓇊)  
 [[𓇇]]𓆤 HorNeith, Symbol of North  
 
+𓎔 #mḥ® mnor => norde
+𓎔 𓏏 𓅂 𓈇 𓌙 𓀀 𓏥 mḥtj > northerner
+
 𓋋 Neith 𓋌 MaNeithu  ⇔ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun  
 𓋋 Neisse North 𓋌 harnes! IO.Hannes?  
 𓎔 𓏏||North|North / Flood  
 𓎔 𓏏 𓅂 𓈇 𓌙 𓀀 𓏥||northerners|  
-𓎔 𓏏 𓆛 𓏥||(collective n.) fish| 1. Naut 2. Balt 3. Phith  
-𓎔 𓏏 𓇇||(locality) the Delta marshes|North / Flood  
+𓎔 𓏏 𓆛 𓏥||(collective n.) fish| 1. Naut 2. Balt 3. Phith 4. mḥt  
+𓎔 𓏏 𓇇||(locality) the Delta marshes| mḥth mud- marsh North / Flood  
 𓎔 𓏏 𓈗||flood waters|flood / flasche vs scheid  
 𓎔 𓏏 𓊡||north wind|Schinder Scheider  
 𓎔 𓏏 𓋺||fan ?|  

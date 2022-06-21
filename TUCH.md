@@ -20,3 +20,4 @@ tumnun [[mend]] menenun tenun nähen Naht Neith (goddess of weaving II) 𓋌 �
 
 สาน (th) (sǎan) ⇔ Saum  
 
+𓋴 𓅱 𓎛 𓏏 𓍱 | shroud | Schurz = Leichentuch ( 𓏏 𓍱 = Tuch 𓋳 ) loincloth

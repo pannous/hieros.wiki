@@ -24,6 +24,10 @@ Linguists have good reason to be very cautious about putative etymologies: Some 
 
 There is a gradient between words which [possibly should be connected](missing-connections) on wiktionary, but are left out because of doubt and words which should be connected but are actively rejected because of dubious arguments and "formal difficulties".  
 
+Therefore if two similar words in related languages have different but similar reconstructed roots, as is the case with flow and fluō (Latin), instead of writing "not cognate" the correct formulation should be 'not a proven cognate', or specified thus:
+
+'flow' is not cognate with Latin fluō despite similarity, UNLESS the PIE roots *plew- “to fly, flow”, *bʰlewH- “to overflow” and or *bʰleh₁- “to swell, blow” are themselves related. 
+
 For example the words for [[shame]]:  
 
 Linguists seem to have forgotten the messy nature of language and now reject the most likely (if not obvious) cognates / loanwords due to "formal difficulties":  
@@ -170,5 +174,6 @@ Garaus machen "gar austrinken" carouse ⇔ carrousel vs √[[circle]]
 [[𓊅]] wohnen as verb: < 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną. boun > wohn ⇔ [[being]]  
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/b%C5%ABan%C4%85 reside  
 
+flow “not cognate with Latin fluō despite similarity”
 
 [[7]] seven PIE *septḿ̥ and PS *s¹abˁ- “there is no way those two are related unless we completely revise the sequence of sound changes in both families”

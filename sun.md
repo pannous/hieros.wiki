@@ -118,3 +118,5 @@ azal:sol solar : day
 
 [[dawn]] > [dayn](day)  
 dawn > δwn > sun ?  
+
+𓍲 𓈖 𓍢 𓂡 | encircle, enclose, surround | <> Sun šnnt

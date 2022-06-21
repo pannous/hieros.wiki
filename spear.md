@@ -1,4 +1,4 @@
-# spear ⋍ ǧər [[𓄢]] [[Ger]]  
+# spear ⋍ ǧər [[𓄢]] [[Ger]] <> [[spit]]z
 
 see sword : [[machete]] μάχαιρα mákhaira ma.ǧər  
 

@@ -10,6 +10,7 @@ why is amber (burning stone) so consistently mixed up with electrum (shining sto
 𓌁 𓅓 𓅱 𓋞 𓈒 𓏥 | ambergris | -gris χρυσ [[𓋞]]
 𓌁 𓅓 𓅱 𓋞 𓈒 𓏥 | electrum | el κεχριμπάρι kechrimpári  إلكتروم al quatrum  elektrum  
 𓌁 𓅓 𓅱 𓋞 𓈒 𓏥 | electrum | 𓋞 κεχρι 𓌁 𓅓 𓅱 μπάρι amber-gris : χρυσ 𓋞
+𓈞 𓃀 𓊌 | a mineral (not metal) | •amber um.bir.𓊌 μπάρι
 
 琥珀金 hupo {jin} amber/electrum 호박금 hobakgeum ≠ [[soma]] 
 

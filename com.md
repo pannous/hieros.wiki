@@ -19,7 +19,6 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓌴]] ⲛⲁⲩ < nadzar (look, behold, watch) ⇔ nexus  
 [[𓌷]] com حكم ḥukum •schema  ⇔  [𓌜](𓌜) scimitar sicle scimitar [[𓌴]] [[𓌳]]  
 [[𓋴]] sys syn sym (chaisse chair cushion)  
-
 𓊃 𓏠 𓈖 𓏛 | allied | zusammen ⇔ cement : firm  
 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 | unite, join | [[SYM]] 𓋴 𓌳 𓄿 𓄥 𓏜  
 𓆓 𓅓 𓋬 𓂧 𓏛 | unite | Djym > Sym !  
@@ -162,3 +161,5 @@ spelled out / xenotic 𓋴 𓅱 :
 𓌢 [[sys]] Schwester siblings  
 𓌢 𓌢 𓏜 | associate | ᵃsysiate  
 𓌢 𓌢 𓈖 𓏛 𓏥 | associate | •associonter  
+
+𓂧 𓌳 𓇦 | bind together | δym [[sym]] δescim 

@@ -2,6 +2,9 @@
 
 [[𓀻]] chair 🪑 •sher 𒊭 ša  
 
+ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen Horus hier? •[[Sir]] (ⲟ=𐤏) <> Zar [[syrer]]
+
+
 𒊬[[𒊑]] šar-ri [[shar]]:king ([[𒋗]][[𒉡]] šu-nu [[sein]]/their )  
 𒊬[[𒊏]][[𒊍]] šar-ra-as ⇔ цари́ца caríca cȁrica (queen)  ⇔ [kor](kar)al Karl Carol  
 

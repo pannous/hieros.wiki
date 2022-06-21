@@ -2,7 +2,7 @@
 
 'Catfish' Founding father ⇔ [[Min]] [[Menes]]  
 
-[[𓆛]] namak 𒉏 NIM 🐟🐠🐡 minu  
+[[𓆛]] namak  𓆢 𒉏 NIM 🐟🐠🐡 minu  
 [[𓆛]] NA 𒈾 Old Japanese: 魚 (na)  
 [[𓆛]] ܢܘܢܐ (nūnā)  נוּנָא  
 
