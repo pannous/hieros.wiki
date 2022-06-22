@@ -22,6 +22,11 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 
 𓈖 𓏏 عندي hand-I ابتِ änti   I have, you have > انا Ene I'm  
 
+𓈖 𓏏  ANTE in [[Pronouns]]
+𓈖 𓏏 𓆑 	ntof m, nətta m @ Tarifiyt Berber 
+𓈖 𓏏 𓋴 	 	ntos f, nəttaŧ f @ Tarifiyt Berber  	
+
+
 𓈖 𓏏  ANTE reanalysis:  
 
 Papa ante [[port]]as 𓉐  
@@ -50,7 +55,7 @@ Tatar: aldı, aldında წინათ c̣inat innanzi
 
 
 𒀭𒉌 an.ni an.I : [[ante]] me  
-𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי (ʾānôḵî) and Phoenician 𐤀𐤍𐤊 (ʾnk, “I”) / 𐤀𐤍𐤊𐤉 (ʾnky, “I”)  
+𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי (ʾānôḵî) and Phoenician 𐤀𐤍𐤊 (ʾnk, “I” / 𐤀𐤍𐤊𐤉 (ʾnky, “I”  
 𒁹𒆪 Ego Ich icke anaku 𒂷𒂊 ĝá-e  
 𒆪𒉡 Thine (icke-not)  
 
@@ -69,14 +74,14 @@ ubiquitous prefix later in [[gothic]]:
 
 "Anrede" vs [achter](achter) after  
 
-𒀭 vocative ᾰ̓́νᾰ (ána) is only used in the phrases ὦ ἄνα (ô ána, “O king”) or ὦνα (ôna), and Ζεῦ ἄνα (Zeû ána, “O Zeus”), and always as an address to gods:  
+𒀭 vocative ᾰ̓́νᾰ (ána) is only used in the phrases ὦ ἄνα (ô ána, “O king” or ὦνα (ôna), and Ζεῦ ἄνα (Zeû ána, “O Zeus”, and always as an address to gods:  
 
-Tocharian A [nātäk](ntr) (“lord”) (female counterpart nāśi (“queen”); cf. ᾰ̓́νασσᾰ (ánassa)), from a Proto-Indo-European *w(n̥)nákts (“lord”)  
+Tocharian A [nātäk](ntr) “lord” (female counterpart nāśi “queen”; cf. ᾰ̓́νασσᾰ (ánassa)), from a Proto-Indo-European *w(n̥)nákts “lord”  
 
 앉다 [anda](ante) “to [[sit]]”  
 
 
-# di [[2]] [[anti]] [[ander]]=2 < contra  
+# di [[2]] [[anti]] [[ander]]=2 < contra
 𒀀𒁕 a-da "fight, dispute? word riddle?" ⇔ 𓂝 𓎛 𓄿 / 𓇋 𓎛 𓄿 𓂡  
 𒀀𒁕𒈫   a-da-min3 #teşētu [[2]] dash [[𒁹]] ≈  
 𒀀𒁕𒌋𒌋  a-da-min "dispute, debate" ≈  

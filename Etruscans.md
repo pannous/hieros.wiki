@@ -52,7 +52,7 @@ No public event was conducted without the netsvis, the haruspex, or his female e
 
 A special magistrate, the cechase, looked after the cecha or rath, sacred things.  
 Rights Rat **rath** res publica!!  
-Cecha check Czech Old Persian 𐏋 (XŠ /xšāyaθiya/, “king”),  
+Cecha check Czech Old Persian 𐏋 (XŠ /xšāyaθiya/, “king”,  
 
 religious responsibilities, which were expressed in an **alumnathe** or **slecaches**, a sacred society.  
 Allumni alumnathe illuminate srsly?  

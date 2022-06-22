@@ -8,4 +8,4 @@
 𓅓 𓄔 𓀀 𓏪 | judge, hearers | [[Dom]]™  
 𓊃 𓆓 𓅓 𓄔 | ⲥⲱⲧⲉⲙ | hear  
 
-𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 | (dual) judgement | deem doom reverse  
+𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 | (dual) judgement | deem doom 𐌳𐍉𐌼𐍃 dōms reverse  

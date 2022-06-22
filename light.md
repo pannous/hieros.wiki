@@ -47,7 +47,7 @@ Bengali: রৌশনী (rouśni) ⇔ [roz](ra)
 
 # sweet white ≠ schwatt  
 Bulgarian: светлина́ (bg) f (svetliná)  
-světъ, from Proto-Indo-European *ḱweytos (“bright; shine”).  
+světъ, from Proto-Indo-European *ḱweytos “bright; shine”.  
 श्वेत śvetá, “white, bright”  
 Old English hwīt (English white).  
 

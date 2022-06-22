@@ -13,7 +13,7 @@
 wooden cities would leave a trace: ?  
 https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps  
 
-ⲃⲱ  f. tree ↔ bux Buche wood ⇔ beech fāgus φηγός (phēgós, “oak”), бук (buk) Lithuanian bukas Birke birch  
+ⲃⲱ  f. tree ↔ bux Buche wood ⇔ beech fāgus φηγός (phēgós, “oak”, бук (buk) Lithuanian bukas Birke birch  
 ϣⲉ 	 	m. wood Espe aspen  
 ⲁⲣⲟ 	 	n. cyperus (tree, or wood) ⇔rush,rosen=Bush  
 

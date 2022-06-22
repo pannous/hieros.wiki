@@ -3,4 +3,4 @@
 [[𒅆]] IGI  
 [[𐀊]] (i)ja  
 
-kuck PIE *kʷeḱ- (“to see, look”) چشم čáćšma eye / sight  चाक्ष्म (cākṣmá, “seer”)  
+kuck PIE *kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक्ष्म (cākṣmá, “seer”  

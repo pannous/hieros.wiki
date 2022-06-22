@@ -480,7 +480,7 @@ rid	roden!
 flight	flüchte  
 grow	groß  
 smoke	Smog (neu aber ok)  
-sad	satt haben!! Old English sæd (“sated, full”)  
+sad	satt haben!! Old English sæd “sated, full”  
 doubt	dubios  
 plenty	vielen…  
 guilty	schuldig!!  

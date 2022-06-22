@@ -18,7 +18,7 @@ PIE *H4eğ- ‘mener, guider’ (a well-established root)
 𓎂||magician|charm ⇔ / chartom khar-tome' *hechatom ⇔ charlatan? / ܐܪܡ =2748: magician.  
 
 ϩⲓⲕ 	 	m. magic  ma.gic (sem ma⋍ greek -ma)  
-ⲙⲧⲁⲩ 	 	n. wizardry, magic, litwords "medjay" ⇨ medicin  ⇔ medeor (“I heal”) metheor=khemt chemie  
+ⲙⲧⲁⲩ 	 	n. wizardry, magic, litwords "medjay" ⇨ medicin  ⇔ medeor “I heal” metheor=khemt chemie  
 ϫⲉ ⲙⲧⲁⲩ 	 speak magic  (ϫⲉ⋍say)  
 ⲣⲉϥϫⲉ ⲙⲧⲁⲩ 	 m. magician  
 ⲙⲉⲧⲣⲉϥϫⲉ ⲙⲧⲁⲩ 	 f. magic   maitresse?  

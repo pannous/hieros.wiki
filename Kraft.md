@@ -2,7 +2,7 @@
 
 𓐍 𓊪 𓈙 𓄗 Kraft ( strength, power, strong arm, foreleg, thigh, arm ) ⋆Carpus  [[𓂡]] [[𓂝]]  ⇔ [[grab]]  
 
-𓐍 𓊪 𓈙 𓄗 •krapus : Krafts > *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 xratu [[α]]=ƒa  
+𓐍 𓊪 𓈙 𓄗 •krapus : Krafts > *kret- “strong, powerful”  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 xratu [[α]]=ƒa  
 
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | [[Kraft]] > great?  
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | al-ʾakbar < كَبِير kabīr כַּבִּיר  
@@ -23,7 +23,7 @@
 Adjectives -[[ty]] күшті küşti -tüü күчтүү kräftig күштүг küştüg -tig -ig -y  
 Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏 küčlüg  كۈچلۈك küchlük -ig -y  
 
-# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)  
+# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- “strong, powerful”  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)  
 
 𓂋 𓅱 𓂧 𓌗 | hard | [[ה]]rigid < [kräftig](Kraft) (𓂋 corn)  
 
@@ -47,7 +47,7 @@ Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏 küčlüg  كۈچل
 𓄊 𓋴 𓂋 𓂡 •Kraft  
 
 𓆱 𓐍 𓏏 𓀜  •Kraft =>  
-𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | νῑ́κη (nī́kē, “victory”)  nvictory  
+𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | νῑ́κη (nī́kē, “victory”  nvictory  
 𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | ⋍mächtig nɨxɨta@Nenets Uralic ⋍ mebʸeta q.e.d ;) :( ++?  
 𓈖 𓆱 𓐍 𓏏 𓀜 | strong, victorious, stiff, hard | nextor    nerthol √NAR naš   nyaɓi nan 难  
 𓈖 𓆱 𓐍 𓏏 𓀜 𓂝 𓏤 | strong of arm, adult, champion | nexus nicht...?  

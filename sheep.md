@@ -6,7 +6,7 @@
 Since both the -r and the -s in the suffix of kabš/capr are loaded in PIE languages, the derived forms are corrupted:  
 
 chaperon Schäfer shepherd sheepherder  
-capo (“head”) ⇔ Schopf ⇔ sheep/Schaf  
+capo “head” ⇔ Schopf ⇔ sheep/Schaf  
 caprice ⇔ surprise rise  
 
 𓇬 𓈋 𓏌 | goats | goayr gavr caprã chèvre 𓈉 ⇔ 𓈋 gorge > каир kajir քաղ kʿał  

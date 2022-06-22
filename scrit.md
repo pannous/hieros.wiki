@@ -1,4 +1,4 @@
-[𓎘](𓎘)  script  
+[𓎘](𓎘)  script scratch  
 
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit  
 𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|cherid™ > scrit schrift [[script]] ⇔ write [[𓏟]]  

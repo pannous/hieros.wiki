@@ -36,13 +36,13 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 
 
 Thoroughly IE:  
-šviẽsti (“to gleam”),  
-šviesa (“light”), Old Church Slavonic  
-свѣтъ (světŭ, “light”),  
-свѣтьлъ (světĭlŭ, “clear, bright”),  
+šviẽsti “to gleam”,  
+šviesa “light”, Old Church Slavonic  
+свѣтъ (světŭ, “light”,  
+свѣтьлъ (světĭlŭ, “clear, bright”,  
 Persian سفید (sefid),  
-Avestan 𐬯𐬞𐬀𐬉𐬙𐬀 (spaēta, “white”),  
-Sanskrit श्वेत (śvetá, “white, bright”).  
+Avestan 𐬯𐬞𐬀𐬉𐬙𐬀 (spaēta, “white”,  
+Sanskrit श्वेत (śvetá, “white, bright”.  
 
 
 𓋴 ṣafrāʾ ʾáṣfar red/yellow/bright safran!  

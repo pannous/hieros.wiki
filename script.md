@@ -68,3 +68,5 @@
 
 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme [[scrit]] ⇔  
 𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte,chart,card σκέψη sképsi => s'crit causative [[Kraft]] ?  
+
+𓄡 𓂝 𓂝 𓅱 𓈒 𓏥 | measure, allowance (of milk) | scraaw ⇔ scribe ? √cow +?+ scoon / ⇔ spoon, scoop  

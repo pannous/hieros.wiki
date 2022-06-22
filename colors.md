@@ -27,7 +27,7 @@ well attested color words:
 
 𓈎 𓈖 𓇋 𓇋 𓐏 | be yellow (of eyes) | ⋍ ξανθός (xanthós) Ξανθός ⇔ citron κίτρινος ˈcitrinos +++  
 𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 | a yellow pigment, orpiment | ξαν ⋍ jaune [Sonne🌞] gün 𓇳  qrnit ⇔ GRÜN! Granit?  
-𓈎 𓈖 𓇋 𓏏 𓁹 | yellowness (of eyes) | grain? ⇔ migraine? ⇔ κρανίον (kraníon, “skull”)  
+𓈎 𓈖 𓇋 𓏏 𓁹 | yellowness (of eyes) | grain? ⇔ migraine? ⇔ κρανίον (kraníon, “skull”  
 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | a yellow pigment, orpiment | quince yellow !!!! das Quittegelb +++ / quinsy Mandelentzündung?  
 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | yellow, gold| kholid > gold color, kholbid > gelb  (𓈖 as L)  
 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | yellow, gold| qenƒt > Senf ?  
@@ -233,7 +233,7 @@ Watercolors shuiro>水色 se/iro = color/range/jronj/
 クリムゾン (kurimuzon) crimson ⋍ 紅色 (kurenaiiro)  
 赤 (aka/chì) RED ^^ ;  
 深紅 (shinku) zink  shēn.ku deep red/yellow :  
-紅色 (beniiro) brown/[b]hóng بُنِّيّ (bunniyy, “brown”)  بُنّ (bunn, “coffee bean”)  
+紅色 (beniiro) brown/[b]hóng بُنِّيّ (bunniyy, “brown”  بُنّ (bunn, “coffee bean”  
 
 
 Conclusion: Colors are strongly linked with metals, fruites, ores and celestial bodies.  

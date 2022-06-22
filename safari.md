@@ -26,3 +26,5 @@ sa'fahren = travel ⇔ separate depart bear(bore,born)
 𓐍 𓊪 𓂻 | travel | 𐍈𐌰𐌹𐍂𐌱𐌰𐌽 karaβαίν > karavan 𐎣𐎠𐎼  •hwerbaną 'Kurven'  
 
 ≠ safir = [[bright]] [[white]]  
+
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •sane Fahrt ⇔ safari < synpharit  

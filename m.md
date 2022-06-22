@@ -1,6 +1,9 @@
 [𓅓](𓅓) [[𓆲]]  
-[[𓐝]] imper…  
-[[𓌳]] sigma [𓌜](𓌜) scimitar sickle  
+[[𓐝]] #M imper…  
+[[𓐛]] #im  
+[[𓐙]]	#mAa  
+[[𓆎]]	 #km  
+[[𓌳]] sigma [𓌜](𓌜) scimitar sickle  [[𓌴]]  [[𓌷]] •schema حكم ḥukum  
 
 MA  |   S    | Meaning  
 -   |   - |    -  

@@ -1,4 +1,4 @@
-# Macht  
+# Macht
 
 𓌂 𓅓 𓏏 𓏥 Macht моц moc  [[mace]] мощ mošt (power, force )  
 
@@ -10,8 +10,10 @@
 
 𓅜 𐌰𐌷𐌼𐌰 ahma Atem spirit (breath [[𓅡]]) ma.achat Macht  
 
-𓅜 𓐍 𓏛 ἀρχή arkhḗ …archy  (authority, [[power]] [[𓅢]]) κρατία kratía  
+𓅜 𓐍 𓏛 ἀρχή arkhḗ …archy 𐀀-𐀐-𐀄	a-ke-u (authority, [[power]] [[𓅢]]) κρατία kratía  
 
 𓌂 ⇔ Machete  
 
 ⇔ most maximal ?  
+
+𓈎 𓈖 𓀜 | (adj. and v.) powerful (of speech), stout (of heart), active, conquer, amount (to), be profuse |  

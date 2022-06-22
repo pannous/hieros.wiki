@@ -11,7 +11,7 @@ Estonian: jalg leg
 लङ्ग laṅga “lame" => [[long]] langsam  
 𓂾 laṅga > l'[[angle]] ankle  
 
-𓂾 legs > *leys- (“to track, pursue; track, furrow, trace, trail”)  
+𓂾 legs > *leys- “to track, pursue; track, furrow, trace, trail”  
 
 𓄙 Re reverse ferse  
 𓄙 re רֶגֶל régel leg@[[rind]] [[reverse]]  

@@ -1,4 +1,4 @@
-Linguists have good reason to be very cautious about putative etymologies: Some words exhibit such a complicated history that any '(un)educated guesses' or phonetic alignment would surely lead to completely wrong conclusions: Take the word lord<lourde<lowerd<louerd,loverd,laford<lhoaverd<hlāford < hlāfweard :  hlāf (“bread”) + weard (“guardian”) : loaf-warden if you will. Without historic background any ethymology would certainly be misguided, the correct derivation impossible to guess.  
+Linguists have good reason to be very cautious about putative etymologies: Some words exhibit such a complicated history that any '(un)educated guesses' or phonetic alignment would surely lead to completely wrong conclusions: Take the word lord<lourde<lowerd<louerd,loverd,laford<lhoaverd<hlāford < hlāfweard :  hlāf “bread” + weard “guardian” : loaf-warden if you will. Without historic background any ethymology would certainly be misguided, the correct derivation impossible to guess.  
 
 azerbaijan Āturpātākān Atropates,[32][33] a Persian[34][35][36] satrap  
 
@@ -27,7 +27,7 @@ but not shell scallop skull σκληρός "hard" σκελετός σκέλλω 
 
 
 gar(ready) gären" Garum, Vinegar ⇔ a'gjar sour sauer @ jar < Arabic جَرَّة (jarra) < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe  
-غُرْفَة (ḡurfa, “cup or dipper”), from غَرَفَ (ḡarafa, “to ladle”)  
+غُرْفَة (ḡurfa, “cup or dipper”, from غَرَفَ (ḡarafa, “to ladle”  
 slurp Schlürfen ⇔ aQua.phore  
 S-*-r-f :  
 𓋴 𓅨 𓂋 𓇋 𓈗 𓀁||drink  

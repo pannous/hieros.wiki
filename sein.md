@@ -5,6 +5,8 @@
 [[𓃹]][[𓃺]] Being < 𒂗 [[𓆤]] 𓆥  
 [[𓆑]] [[𒁉]] Be Being, Es Bist  
 
+𓃹 𓏤 [[izan]] @ basque  
+
 ⲟⲩⲛ ⲟⲩⲟⲛ     there is one  
 ⲙⲙⲟⲛ ⲟⲩⲟⲛ    there is none  
 

@@ -1,6 +1,4 @@
-# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”  
-
-𓁶 𓊪 𓏏 proto  
+# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore vor for [[pro]] [[𓉐]] 𓂋  
@@ -9,6 +7,8 @@ Excessive prefix in myriad similar forms and meanings:
 [[𓃾]] al'pha®  
 
 𓃀 [[bu]]rat ⲣⲁⲧ ⲫⲁⲧ [[ⲣ]] p/ro  
+
+𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed
 
 𓍯 ⋍ ρ ⇔  
 𓏲 𓍢 letters [[ⲣ]] wr/wn  
@@ -42,3 +42,4 @@ Excessive prefix in myriad similar forms and meanings:
 While 𓅱 as infix or suffix the important component is ᵂR in prefix its Wʳ < µPʳ !  
 𓅱 µPʳ>PH>B/F>V>Wʳ>U  
 
+1. 𓇼 •vostra : east   first αριστερό aristeró erst [[side]]

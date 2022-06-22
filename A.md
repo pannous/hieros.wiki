@@ -1,9 +1,9 @@
-ꜥ ꜣ  
+ꜥ ꜣ Ꜥ ʿ ꜂
 [[𒀀]] A [[𒂊]] E  
 [[𒀉]] Arm  
 [[𓂝]] And & Or [[𓂣]]  
 [[𓂝]] Arm & Elle 𓂢  
-[[𓄿]] Aar, air  
+[[𓄿]] Aar, air, Arn  
 
 [[𓀁]] am(I)  
 
@@ -223,3 +223,5 @@ AZLAG7|𒈐
 AZLAGGALX|𒃲𒄑𒌆𒋼𒀀𒁺  
 AZU|𒍬  
 AZUGNA|𒄯𒊕  
+
+𓈎 𓈖 𓐎 qan{z}  𓎙 𓂧 𓏌 𓏥, 𓎙 𓆓 𓊌 𓏥 {qan}ds !  

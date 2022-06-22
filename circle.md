@@ -11,7 +11,7 @@ vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 
 𓇽 sphere 𓋴 𓃀 𓇼 𓏤 spircle > circle ?  
 
 
-Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus (“curve”).  
+Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus “curve”.  
 Excessive PIE root *(s)ker “to cut” carve scar scrap scrape  
 
 PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
@@ -78,8 +78,8 @@ circolo (it) m, cerchio
 # curl cwrl : quirl  
 𓌗 [[cord]] ⇔ Garn > yarn  
 [[𓎛]] hernia  
-𓎛 *kert- (“to weave, twist together”)  
-𓎛 crātis (“wickerwork”).  
+𓎛 *kert- “to weave, twist together”  
+𓎛 crātis “wickerwork”.  
 
 completly eroded letter:  
 curl > [𓏲](𓏲) wrl > wr > w [𓍢](𓍢) > و w/v/u > vowel e  
@@ -251,7 +251,7 @@ Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning w
 カニ kani 蟹 かに kani cancer < granchio < *kankros *karkros [[circle]] ⇔ таңқышаян (tañqışayan)  
 
 PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
-[[𓁹]] Glotz глазъ (glazŭ, “ball, eye”) PIE *gʰel  
+[[𓁹]] Glotz глазъ (glazŭ, “ball, eye” PIE *gʰel  
 [[𓁹]] *köŕ “eye” ⇔ circle  
 
  *gʰel “round, spherical, stone”  

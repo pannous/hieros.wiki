@@ -18,8 +18,8 @@ Letter 𒄀 (GI) like
         ⇒ Latin: *cannālis, canālis (see there for further descendants)  
 
 → Mycenaean Greek: 𐀒𐀜𐀛𐀠 (ko-no-ni-pi /konōni-pʰi/)  
-→ Hebrew: קָנֶה (qānḗ, “stem, reed, cane”)  
-→ Ugaritic: 𐎖𐎐 (qn, “cane; arrow”)  
+→ Hebrew: קָנֶה (qānḗ, “stem, reed, cane”  
+→ Ugaritic: 𐎖𐎐 (qn, “cane; arrow”  
 
 𒊑 RI ⇔ 𒄀 GI  𓎛 𓆰 𓈖 [[cane]] ⇔ reed  
 

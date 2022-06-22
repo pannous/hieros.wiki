@@ -4,7 +4,10 @@
 [[𓈔]]𓏤𓈓𓏸  
 [[𒆬]] pure [[bronze]]  
 
-
+stone	[[Erz]] haitz @ basque stone age:  
+knife	aizto  
+hoe	aitzur  
+axe	aizkora  
 
 ORE 𓂂  
 ORE1 𓈒  

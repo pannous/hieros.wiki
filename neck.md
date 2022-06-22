@@ -1,8 +1,8 @@
 [[𓄉]][[𓄊]][[𓄈]][[𓆂]][[𓅿]][[𓅬]]  
 
-#neck  
+#neck…  
 
-𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | neck-bone™ :  
+𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | [[𓅘]] neck-bone™ :  
 
 𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend⇔knick,genick,neck ⇔ 𓐍𓐍𓄈 gurgel ++ 𓋭𓅿? 𓋧? ⇔ Bund, Bein: +++  
 𓃀 𓂝 𓈖 𓏏 𓅿 | neck | Bund/boyun@Turk neck… 𓈖𓅘𓎛𓃀𓄹𓏏 nḥbt 𓅘 𓄉 neck 𓄈	 mac 목 mok    ++++  
@@ -47,3 +47,7 @@
 𓄊 𓏏 𓏤 𓄻 | neck | oose ®  
 𓐍 𓐍 𓄈 | neck, throat | gurgel +++  𓐍𓂝𓅓𓏲𓄈𓄹 גָּרוֹן garon *geromino гъ̀рло गला galā gueille gorge  
 
+
+𓈖 𓅘 𓎛 𓈉 | Nubians | [[Negro]]s
+𓈖 𓅘 𓎛 𓃀 𓈉 | •[[Nubia]] | •Nughbia #Nḥst (sic) <> Negro
+𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | neck-bone™

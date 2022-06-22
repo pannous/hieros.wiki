@@ -1,4 +1,4 @@
-# Bad Linguistics  
+# Bad Linguistics
 
 Opposite of [Good Linguistics](Good-Linguistics)  
 
@@ -12,7 +12,7 @@ Linear B was universally proven to be non-IE … until it was proven to be old g
 
 Todo: remove polemics.  
 
-# Cautious is not bad  
+# Cautious is not bad
 
 *ʔuḏn- f  
 
@@ -20,9 +20,13 @@ Todo: remove polemics.
 𓇋 𓂧 𓄔 #jdn ʔuḏn  𐎜𐎄𐎐 ủ.d.n אוזן ózen 'Oschen' [[𓃾]]  
 𓇋 𓂧 𓄔 #ƒdn ὠτίον ōtíon ἀφτίον aphtíon 𐎜𐎄𐎐 ủ.d.n אוזן ózen (⇔ ‘Fotzen’ vulgar!) ⇔ audioⁿ  
 
-Linguists have good reason to be very cautious about putative etymologies: Some words exhibit such a complicated history that any '(un)educated guesses' or phonetic alignment would surely lead to completely wrong conclusions: Take the word lord<lourde<lowerd<louerd,loverd,laford<lhoaverd<hlāford < hlāfweard :  hlāf (“bread”) + weard (“guardian”) : loaf-warden if you will. Without historic background any ethymology would certainly be misguided, the correct derivation impossible to guess.  
+Linguists have good reason to be very cautious about putative etymologies: Some words exhibit such a complicated history that any '(un)educated guesses' or phonetic alignment would surely lead to completely wrong conclusions: Take the word lord<lourde<lowerd<louerd,loverd,laford<lhoaverd<hlāford < hlāfweard :  hlāf “bread” + weard “guardian” : loaf-warden if you will. Without historic background any ethymology would certainly be misguided, the correct derivation impossible to guess.  
 
 There is a gradient between words which [possibly should be connected](missing-connections) on wiktionary, but are left out because of doubt and words which should be connected but are actively rejected because of dubious arguments and "formal difficulties".  
+
+Therefore if two similar words in related languages have different but similar reconstructed roots, as is the case with flow and fluō (Latin), instead of writing "not cognate" the correct formulation should be 'not a proven cognate', or specified thus:
+
+'flow' is not cognate with Latin fluō despite similarity, UNLESS the PIE roots *plew- “to fly, flow”, *bʰlewH- “to overflow” and or *bʰleh₁- “to swell, blow” are themselves related. 
 
 For example the words for [[shame]]:  
 
@@ -95,8 +99,8 @@ https://en.wiktionary.org/wiki/aigre#Old_French
 https://en.wiktionary.org/wiki/invective#English ok but also VOC:voice!  
 colete ժիլետ žilet < γιλέκο giléko > yelek@Turk vs (<,<)  
 
-jar < Arabic جَرَّة (jarra, “earthen receptacle”) < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe  
-غُرْفَة (ḡurfa, “cup or dipper”), from غَرَفَ (ḡarafa, “to ladle”)  
+jar < Arabic جَرَّة (jarra, “earthen receptacle” < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe  
+غُرْفَة (ḡurfa, “cup or dipper”, from غَرَفَ (ḡarafa, “to ladle”  
 
 ```  
 Celtic and Germanic isoglosses are a priori suspect, because there was no independ- ent Germano-Celtic proto-language; similarities between the two branches can only indicate one of the following three relations: 1) Indo-European archaisms that were coincidentally preserved in Germanic and Celtic only; 2) borrowing from Celtic into Germanic or vice versa, and 3) shared contact with a third lan- guage.  
@@ -119,7 +123,7 @@ https://www.reddit.com/r/etymologymaps/comments/kextkw/the_word_father_and_its_m
 
 get⇔prehendō ? "get … Cognate with {{cog|la|prehendō}}." just NO!  
 
-Proto-Germanic *bragną (“brain”), from Proto-Indo-European *mregʰnom (“skull, brain”), from Proto-Indo-European *mregʰ- (“marrow) WTH  
+Proto-Germanic *bragną “brain”, from Proto-Indo-European *mregʰnom “skull, brain”, from Proto-Indo-European *mregʰ- “marrow) WTH  
 
 ts=c/q BAD orthography in [[Tocharian]] : unnecessarily alienates sister languages!  
 
@@ -135,11 +139,11 @@ Claiming a name is "purely Akkadian" when there is infinite insecureity in the p
 𒉌𒉌𒅖𒈠𒉌   Ili-ishmani (𒉌𒉌𒅖𒈠𒉌 i3-li2-isz-ma-ni) was a ruler of Elam around 2200 BCE. ("purely Akkadian name")  
 𒉌𒉌𒅖𒈠𒉌   Ninis.man (very Persian name) …  
 
- *falsō, from Proto-Indo-European *(s)gʷʰh₂el- (“to stumble”) gefälle gvall fallen  
+ *falsō, from Proto-Indo-European *(s)gʷʰh₂el- “to stumble” gefälle gvall fallen  
 
 𓇋 𓃀 𓃙 𓈗 𓀜 ⇔ Ibrahim Abraham אַב aḇ  הֲמוֹן hăˈmōn [[𓏠]] WOT  
 
-# Bad Egyptology  
+# Bad Egyptology
 
 In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :  
 
@@ -163,9 +167,13 @@ Similarily, permutations may represent different states, variants or branches of
 
 
 
-# Other examples  
+# Other examples
 Garaus machen "gar austrinken" carouse ⇔ carrousel vs √[[circle]]  
 
-[[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- (“to wish, love”). WRONG  
+[[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- “to wish, love”. WRONG  
 [[𓊅]] wohnen as verb: < 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną. boun > wohn ⇔ [[being]]  
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/b%C5%ABan%C4%85 reside  
+
+flow “not cognate with Latin fluō despite similarity”
+
+[[7]] seven PIE *septḿ̥ and PS *s¹abˁ- “there is no way those two are related unless we completely revise the sequence of sound changes in both families”

@@ -5,6 +5,8 @@ C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] merito morality µWahrheit math
 𓁧 Ma'at 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 judgement  
 𓁦 Ma'at 𓌴 𓐙 𓂝 𓏏 𓏯 𓏜     truth ⇔ 𓅓 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 truly …  
 
+mat "good" @Celtic !  
+
 [[𒍠]]  imittu ܝܡܝܢܐ yammīnâ የመን yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )  
 
 Ma'at mꜣꜥt /ˈmuʀʕat/ Wahrheit, morals …  
@@ -61,7 +63,7 @@ Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during th
 𓃀 𓅱 𓌴 𓐙 | truth | pravda ⇔ 𐎠𐎼𐎫 ᵂa-r-t /arta/ ortho  
 𓃀 𓅱 𓌴 𓐙 | truth | oprechtheid  
 𓃀 𓅱 𓌴 𓐙 | truth | vēritās veridat בﬞירדאדﬞ vs verimat vs waarheid vs věrnost !! (𓌴=neu)  
-𓃀 𓅱 𓌴 𓐙 | truth | věrnost vs fírinne, from fír (“true”) (see fíor).  
+𓃀 𓅱 𓌴 𓐙 | truth | věrnost vs fírinne, from fír “true” (see fíor).  
 𓃀 𓅱 𓌴 𓐙 | truth | 保真度 (zh) (bǎozhēndù)  
 𓃀 𓅱 𓌴 𓐙 | truth | patiesība  
 𓃀 𓅱 𓌴 𓐙 | truth | prowda@Silesian ⇔ proof!?  
@@ -151,7 +153,7 @@ mꜣꜥt > ⲙⲉⲓ [[Mose]] ?
 Murat مُرَادْ murād    A male given name from Arabic which means "the goal, the aim".  
 
 # ≠ morast  
-Murat մօրատ (mōrat), մուրատ (murat, “mud, marsh”), alternative forms of մօր (mōr).  
+Murat մօրատ (mōrat), մուրատ (murat, “mud, marsh”, alternative forms of մօր (mōr).  
 
 Causative forms:  
 𓋴 𓐙 𓂝 𓏛 𓊤 | justify (the dead, the living) | syMaathe™ <<  vs δικαιολογώ dikaiologó  

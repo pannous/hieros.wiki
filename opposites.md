@@ -15,6 +15,7 @@ balt : black
 
 hypo *h₃ewp “down”  | hyper *h₃ewp  “up, over”  
 caldus(warm) : cold  
+[[top]] : tabu  
 vostok : west  ([[𓋀]]𓏏𓏏𓈉 “side” < •thide 𓏏𓏏𓈉 ⇔ tide ?)  
 drag : trag : tura (push) tear  
 day [[𒌓]] : iḍ (night)  
@@ -47,6 +48,11 @@ The similarity of [[opposites]] being/not being may have arisen through construc
 عندي شيء I have things => I aint time  
 
 𒋝 SIG •ضَيِّق ḍayyiq •dank thin,eng narrow ≠ thick => 𓎛 𓆰 𓈖 𓋴 𓅪 ᵋeng  
+
+
+[[set]] up ⇔ set down  
+lie ստել		əstɛl		a¬stell a'stell  
+sit նստել	nəstɛl	ne¬stell hin'stell : set sit [[steh]]  
 
 
 # auto-antonyms autantonyms  

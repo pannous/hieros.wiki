@@ -41,3 +41,26 @@ One periferal example may be the [[Wanderwort]] for pomegrenade:
 green-yellow : sar ser cer kir kar : black (kala)  
 https://i.imgur.com/myAP5W8.png  
 
+
+𓋴 𓈖 𓃀 𓏜 | (adj.) healthy | [[sane]]… sanibus sanft šumbra шумбра somber …  
+
+
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | … 𓃀 𓏏 𓊗 √pod path Fahrt part time [[SAMBET]] !  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •sanibus Latin sānābilis PIE *swā-n  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | synpathio ⇔ sympathy  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | salvatio 𓈖 N⇨L  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | ⇔ Sinbad! sanib…time sayn bad zoit? / sayn betzoit? ⇔ better? / sayn bye bye  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •šāyna potha ܦܘܿܫ ܒܫܲܝܢܵܐ poš b-šāyna  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •sehn-better ⇔ wieder sehen PSM ⇔ ber sechen ens  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •beta-san ⇔ وَدَاعًا wadāʿan  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •san-badta ⇔ وَدَاع wadāʿ “farewell” ≠ [[bad]]  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •salam-beta  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | بالسلامة b-es-slāma  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | selamat tinggal !!! +++  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | sampai jumpa ⋍ (see you later)  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | sbohem  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | (syn)αποχαιρετισμός apochairetismós << !!!  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | {se}mirupafshim  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | {se}mnakʿ baryav մնաք բարյավ  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | {sehn}абзиараҙы abziaraźə  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •sane Fahrt ⇔ safari < synpharit  

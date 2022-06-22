@@ -31,16 +31,16 @@ https://en.wiktionary.org/wiki/MuSchel (shell) with “little mouse” instead o
 https://en.wiktionary.org/wiki/shell#English and shelter  
 
 
-Latin silex (“pebble, flint”), siliqua (“pod”), Old Church Slavonic сколика (skolika, “shell”).  
+Latin silex “pebble, flint”, siliqua “pod”, Old Church Slavonic сколика (skolika, “shell”.  
 
 konhylos = con-shell  ⇔ ko-ku-ro 𐀒 𐀓 𐀫 cocoon?  
 *(s)kelH-[1][2] ⇔ Schälen Schale 1 + 2 ⇔ skull ⇔ scalp ⇔ scallop ⇔ skeleton  
     to cut  
     to split, to separate  
 
-From Ancient Greek σκελετός (skeletós, “dried up, withered, dried body, parched, mummy”),  
-from σκέλλω (skéllō, “dry, dry up, make dry, parch”),  
-from Proto-Indo-European *(s)kelh₁- (“to parch, wither”);  
+From Ancient Greek σκελετός (skeletós, “dried up, withered, dried body, parched, mummy”,  
+from σκέλλω (skéllō, “dry, dry up, make dry, parch”,  
+from Proto-Indo-European *(s)kelh₁- “to parch, wither”;  
 compare Greek **σκληρός** "hard". !!!  
 
 *MarSchel/MurSchel ⇨ MuSchel anyone? ⇔ morsch : reiben Marsch ⇔ Mare mahlen (steine) ! [coral](coral)  

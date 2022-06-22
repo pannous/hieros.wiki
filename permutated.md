@@ -1,3 +1,28 @@
-# permutated  
+# permutated
 
-𓄿 𓈙 𓂋 𓏏 𓄹 | roast | 𓂋 𓄿 𓈙 𓏏 𓄹 [[permutated]]  
+Many words of Egyptian have matches in Semitic and PIE languages if one allows for reverse right-to-left reading of the signs. These are not neccessary to assert broad matches in the dictionary and might be due to [[chance]], but since permutation is a proven mechanism of language evolution, and some forms migth factually (but unprovably) be related through permutation, we leave them here. In any case they can serve as mnemonics.  
+
+An extended class is permutation  
+
+[[𓌷]] meter ⇔ merit  
+
+𓄿 𓈙 𓂋 𓏏 𓄹 | roast | 𓂋 𓄿 𓈙 𓏏 𓄹 permutated  
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | [[scrape]] 𓂋 𓎡 𓊪 𓂷 𓂡 raspar raspeln *hrespaną ⇔ reissen ⇔ 𓐍 𓏏 𓏏 | pluck ?  
+𓏏 𓎡 𓈖 𓂻 | be near | •diknaˢ dicht نزدیک nazdik नज़दीक nazdīk permutated 𓈖 𓏏 𓎡 𓂻 մոտիկ motik  
+𓋴 𓏠 𓈖 𓅂 𓀦 | emissaries | send ⇔ 𓏠𓋴𓈖 mission permutation ++? <<  
+𓋴 𓈖 𓎡 𓈖 𓂾 | injure, damage | ⇔ नुक़सान nuqsān نُقْصَان nuqṣān < senken!!! +++ [[reverse]]/[[permutation]]  
+𓊪 𓈙 𓈖 𓌫 𓆱 | split | ⇔ possen passen … … … ≠ --?   despărți  separar permutated  
+𓄿 𓏏 𓊪 𓀋 | load (a ship) | ad.port burden ⇔ borden ++ RTL/permute  
+
+𓋴 𓐍 𓈖 𓏏 𓉽 𓏪 | (the four) posts (of the sky) | 𓐍𓏏𓈖𓏏𓋴 coordinates (permutation) <<  souřadnice  
+𓋴 𓐍 𓈖 𓏏 𓉽 𓏪 | (the four) posts (of the sky) | 𓋴𓈖𓏏𓉽𓏪 συντεταγμένη syntetagméni (permutation)  
+
+𓋴 𓅱 𓎛 𓏏 𓆇 | egg | sadáf 𓋴 𓎛 𓏏 𓅱 𓆇 صدف  
+𓈙 𓂋 𓏏 𓂉 𓄹 | nose | srut/snut 𓈙 𓏏 𓂋 𓂉 𓄹 sudur @ basque  
+
+𓅓 𓍑 𓏏 𓍐  Meißel إِزْمِيل ʾizmīl (chisel)  
+𓂋 𓂞 𓅓 𓄣 𓏤 | determine | 𓂞 𓂞 𓂋 𓅓 𓄣 𓏤 
+𓂋 𓂞 𓂝 𓏤 𓈖 | give a hand to, help | reich arm an <> 𓂝 𓏤 𓂞 𓂋 עדר adar aider guarder “help”  
+
+𓊍 טיפס tipés step 𓊨𓃀𓂾 @ tip, top (climb)  
+𓊍 טיפס tipés t.pas pass 

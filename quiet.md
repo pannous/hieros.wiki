@@ -6,4 +6,4 @@
 𓎼 𓂋 𓀁 | be silent, be quiet, be still, cease, desist (from) |  
 
 
-gaudium (“quiet, inner joy”) g¬audium ?  
+gaudium “quiet, inner joy” g¬audium ?  

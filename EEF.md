@@ -55,3 +55,5 @@ the Poljanica group, c. 6300–5200 BCE, northeast Bulgaria;
 and the West Bulgarian Painted Ware culture, c. 6200–5200 BCE, western Bulgaria.  
 
 Some of these cultures gave rise to the exceptional [[vinca]] culture, defining the hallmarks of the new Chalcolithic age: proto-writing, metallurgy and other [[inventions]]  
+
+[[Basque]] language isolate may be one of the rare surviving relatively closest proxies of [[Anatolian]] Farmers and early European farmers [[EEF]]. Genetically EEF is closest to modern Sardinians / Portuguese, but how about Basques themselves?  

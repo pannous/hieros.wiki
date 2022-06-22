@@ -11,7 +11,6 @@ See [𓈗](𓈗) for egyptian variants
 𒀀𒌤  a-de2 "flood, flood season, flooding"  
 𒀀𒌤𒀀 a-de2-a  √[[water]]  
 
-
 𓏲 𓂧 𓎛 𓀜 wa[tern](3) (pour out, pour off) [𓏂](𓏂) 𓈗  
 𓎘 𓎛 𓏌 𓂝 wat[urn](urn) (pour out, pour off) [𓋫](𓋫) 𓈗  
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 dew, pouring rain | water ⇔ wett-rain Wettern weather  
@@ -57,7 +56,7 @@ See also
 
 Descendants  
 
-    Tocharian: *āp (“water, river”)  
+    Tocharian: *āp “water, river”  
         Tocharian A: āp  
         Tocharian B: āp  
 
@@ -67,16 +66,16 @@ Terms derived from the PIE root *h₂ep-
     *h₂ṓp-s ⋍ *h₂óp-s  
         Indo-Iranian: *Hā́ps (see there for further descendants)  
     *h₂ép-h₃ō ⋍ *h₂p-h₃nés  
-        Anatolian: [Term?] (“river”)  
+        Anatolian: [Term?] “river”  
             Hittite: 𒄩𒉺𒀸 (ḫa-pa-aš, “river”, nom.sg.)  
             Luwian: 𒄩𒀀𒉿 (ha-a-pi /hāpi-, hāpa-/), 𒄩𒀀𒉿𒅔𒉌 (ha-a-pi-in-ni /hāpinna, hāpinni, habinni/)  
-            Lycian: 𐊜𐊂𐊀 (χba), 𐊜𐊂𐊀𐊆 (χbai, “to irrigate”)  
+            Lycian: 𐊜𐊂𐊀 (χba), 𐊜𐊂𐊀𐊆 (χbai, “to irrigate”  
             Palaic: 𒄩𒀀𒀊𒈾𒀸 (ḫa-a-ap-na-aš /hāpna-/)  
-        Celtic: *abū (“river”) (see there for further descendants)  
-        Germanic: *apô (“water sprite” → “ape, monkey”) (possibly) (see there for further descendants)  
+        Celtic: *abū “river” (see there for further descendants)  
+        Germanic: *apô “water sprite” → “ape, monkey” (possibly) (see there for further descendants)  
         ⇒ *h₂ph₃n-éh₂  
             Albanian: *abnā  
-                Albanian: amë (“spring, source of spring”)  
+                Albanian: amë “spring, source of spring”  
         ⇒ *h₂ph₃n-í-s  
             Italic: *abnis  
                 Latin: amnis  
@@ -89,8 +88,8 @@ Terms derived from the PIE root *h₂ep-
 Unsorted formations  
 
     Balto-Slavic: [Term?]  
-        Latvian: upe (“brook, river”)  
-        Lithuanian: ùpė (“brook, river”)  
+        Latvian: upe “brook, river”  
+        Lithuanian: ùpė “brook, river”  
         Old Prussian: ape (< *apiā̃)  
         Slavic: [Term?]  
             Old Church Slavonic: вапа (vapa)  
@@ -123,6 +122,15 @@ mvsha
 wasser  
 water  
 nwter naut navi  
+
+water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var  
+[[𓂻]]𓇲  [[𒈝]] [[Rhein]] ⋍ Rinnsal river √rennen renner run 𓂻 [wate](water)**ren** [[𓆛]] ῥεῦμα rheûma, “stream, flow”  
+[[𓂻]]𓇲  jūra@Lithuanian “sea”  
+[[𓂻]]𓇲  वार् vār “ water ” Avestan 𐬬𐬀𐬭 var, “rain”  
+
+[[𒌶]] URIN URIM ῥεῦμα rheûma 𒈝  
+[[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
+[[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
 FISH  
 🐟 🐠 🐡  

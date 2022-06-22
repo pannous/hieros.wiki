@@ -5,7 +5,7 @@
 [[𓃀]]𓃀𓏲𓏮 bab𓉐 / bath𓏁  
 𓋴𓈎 𓃀𓃀𓏲𓏮𓏁𓈗 𓉐||bathroom| badkamer חדר ־אמ בטיה kheder-am-bat'ia  
 
-𓉐 Beith [[beide]] abode 2 podi 𓃀𓃀 < [[part]] δῐπλόω (diplóō, “I double”) [[symmetry]] bi/di vs  poly  
+𓉐 Beith [[beide]] abode 2 podi 𓃀𓃀 < [[part]] δῐπλόω (diplóō, “I double” [[symmetry]] bi/di vs  poly  
 
 𓉐 𐌰𐌽𐌳𐌱𐌰𐌷𐍄𐌹 andbahti embassy Amt ambactus servant  
 

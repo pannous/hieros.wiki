@@ -1,12 +1,11 @@
-# machete ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]]) ⇔ [[Metz]]  
+# machete ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]]) ⇔ [[Metz]]
 
 [𓌜](𓌜) scimitar sword ?  
 [[𓌳]] sickle  
 [[𓌴]]  
 [[𓌷]] machete  
-[[𓌂]] 𓅓 𓏏 𓏥 Macht (power) ⇔ [[mace]]  
+[[𓌂]] 𓅓 𓏏 𓏥 Macht (power) ⇔ [[mace]] [[𓍛]]  
 [[𓄫]] μῆκος mêkos measure machete 𓄫 𓅱 𓏏 [[𓌪]] (long-knife) Messer  
-
 
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  
 𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | (shoulder) blade | ma.shoulder 𓈙 𓂝 𓏏 𓍜 > نصلة naṣla  
@@ -32,7 +31,7 @@
 Bohairic: ⲥⲏϥⲓ f (sēfi) סַיִף sáyif  sword < sputa spatha σπάθη spáthē σπαθί spathí ⇔ Spalt @ Sparta  
 Sahidic: ⲥⲏϥⲉ f (sēfe) sword < סיפא / ܣܝܦܐ (saypā), Arabic سَيْف (sayf),  
 Safaitic 𐪊𐪐 (s¹f /sayp/), Amharic ሰይፍ (säyf), Ancient Greek ξίφος (xíphos) saber  
-French sabre, from German Säbel, from Polish szabla, from Hungarian szablya. Cognate with Danish sabel, Russian са́бля (sáblja), Serbo-Croatian сабља.   *sele (“iron”).[2] Compare Mongolian сэлэм (selem)  
+French sabre, from German Säbel, from Polish szabla, from Hungarian szablya. Cognate with Danish sabel, Russian са́бля (sáblja), Serbo-Croatian сабља.   *sele “iron”.[2] Compare Mongolian сэлэм (selem)  
 ша́бля f (šáblja) са́бя (bg) f (sábja)  
 सेबर m (sebar)  
 sveðja  

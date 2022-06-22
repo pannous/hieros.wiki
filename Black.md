@@ -1,6 +1,8 @@
-[[𓆎]] #khm ខ្មៅ khmaw chemie  
+𓐍 𓋴 𓃀 𓆓 𓂂 | kaspian™ | ⇔ blue-black sea  
+𓐍 𓋴 𓃀 𓆓 𓂂 | chars•black | … 𓃀 𓆓 𓂂 beltz  
 [[𓐍]] kara kala (char color)  
-[[𓐍]] kaka 𓎡𓎡 လ္စံက် kəcɔk  
+[[𓐍]] kaka 𓎡𓎡[[𓇰]] လ္စံက် kəcɔk  
+[[𓆎]] #khm ខ្មៅ khmaw chemie  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubian | Negro  
 𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
 𓈖 𓅘 𓎛 𓆓 𓏏 𓄑 | tooth, tusk | Nager(dent)  
@@ -11,3 +13,7 @@
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, [[dwarf]] | dunkel √negro  
 𓏏 𓍃 𓅓 𓂜 negative  
 𓏏 𓉔 𓂾 𓂻 | neglect  
+
+𓆼 𓄿 𓅱 𓏮 𓇰 | night | gau @ basque ⇔ grau  
+𓎼 𓂋 𓎛 𓇰  | night | grau  
+𓐍 𓆼 𓄿 𓅱𓇰  | night | √kara  

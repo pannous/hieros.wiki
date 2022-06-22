@@ -48,7 +48,7 @@ Interpretation: Southern Caucasus was either a backwash island missing out on ne
 
 It is interesting that the next wave of  
 precious metals (gold, silver and tin-bronze as well) appeared at the end of the 4 th mill. BC: most  
-of the time these were spiral-rings (“Locken-/Schläfenringe”), a type that interconnects many  
+of the time these were spiral-rings “Locken-/Schläfenringe”, a type that interconnects many  
 societies especially in the 3 rd millennium as a symbol (Primas 1995); spiral-rings of this shape  
 are not known from the Near East but there is a considerable concentration in Transcaucasia  
 (Fig. 7-8, see also catalogue), in the North Caucasus and furthermore in *Eurasia* and **East Europe**  

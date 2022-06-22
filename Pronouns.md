@@ -28,9 +28,13 @@ Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > [[e
 In it's old reading 𓏌 nur > urn 𓏌 it reads as :  
 𓏌𓎡[[𓍢]] urnkwo > anaku 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי ʾānôḵî 我 ngo5 and Phoenician 𐤀𐤍𐤊 ʾnk 𐤀𐤍𐤊𐤉 ʾnky “I” 𓇋𓀀 𒁹𒆪 Ĩku  
 
-Astonishingly the second person is perfectly attested in [[Gothic]]: [𓎡](𓎡)𓏏𓍢 [[𐌾]]𐌿𐍄 ᵏyou two  
+𓈖 𓏏  [[ANTE]] in Pronouns
+𓈖 𓏏 𓆑   ntof m, nətta m @ Tarifiyt Berber 
+𓈖 𓏏 𓋴     ntos f, nəttaŧ f @ Tarifiyt Berber  
 
-The compound form 𓏏 𓅱 𓎡 Dich ⋍ تك tak combines t&k [𓏏](𓏏)&[𓎡](𓎡),  
+Astonishingly the second person is perfectly attested in [[Gothic]]: [𓎡](𓎡)𓏏𓍢 [[𐌾]]𐌿𐍄 ᵏyou-two  
+
+The compound form 𓏏 𓅱 𓎡 Dich ⋍ դուք  dukʰ ⋍ تك tak combines t&k [𓏏](𓏏)&[𓎡](𓎡),  
 as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 ( Du Dein / Dir Dein / die Deinigen... )  
 
 Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤 (Straßen… children…) -𒉈𒉈 (seine…)  

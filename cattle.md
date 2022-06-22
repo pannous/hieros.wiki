@@ -9,3 +9,5 @@ GU4 [[𒄞]] [[cow]] GUD cattle
 𓄤𓏏𓃒𓏥 cattle ⇔ harte-beast heart : 𓄤 𓄣  
 𓍿𓈖𓏏𓏏𓃒𓏥 cen'Taur Stier ⇔  
 censor 𓈞𓏏𓄰 count 𓍿𓈖𓏌𓅱𓏛𓏥  
+
+𓇋 𓄿 𓏏 𓅱 𓉔 jHerden טשערעדע tšerede < cared catered [[cattle]] көтөү көтү kötü  

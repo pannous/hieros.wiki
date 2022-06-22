@@ -1,7 +1,7 @@
 # 𒀭𒌍 sin  
 
 𒌍 (ušu₃ /ušu/) thirty, 30  
-𒐈 (eš₅ /eš/, “three”) +‎ 𒌋 (u, “ten”), i.e. 3×10  
+𒐈 (eš₅ /eš/, “three” +‎ 𒌋 (u, “ten”, i.e. 3×10  
 
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
@@ -9,4 +9,4 @@
 
 Sumerograms     BA₃, EŠ, UŠU₃  
 Phonetic values     eš  
-Logogram  𒌍 BA₃    Akkadogram of amūtum (“sheep liver”)  
+Logogram  𒌍 BA₃    Akkadogram of amūtum “sheep liver”  

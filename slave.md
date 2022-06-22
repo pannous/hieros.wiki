@@ -21,7 +21,7 @@ Dutch दास dā́sa dáasa 2nd = andere
 Dutch ethnonym Dahae found as Δάοι, Δάαι, Δαι or Δάσαι दस्यु dasyu, “[[bandit]], [[robber]]"  
 Dutch dogs 𒁕𒀝𒂵𒇻 daggālu dōʾēlu  דַּיָּילָא dayyālā δοῦλος doûlos δούλη doúlē [[dual]] society  
 dull doll δούλη þræll tràill travail 奴隷 どれい dorei  
-Neger 𓈖𓅘𓎛[[𓀏]] Negro Nubian 𓈖𓈗 dwarf nano νᾶνος נַנָּס naine (“woman, wife”) ⇔ [[gyne]] ne¬[[Ger]] 𓌨[[𓂋]] чура [[𓂓]] 𓊖 KurWorker ᶜvergs ⇔ Zwerge 𓈖𓌰𓅓 Mini :  
+Neger 𓈖𓅘𓎛[[𓀏]] Negro Nubian 𓈖𓈗 dwarf nano νᾶνος נַנָּס naine “woman, wife” ⇔ [[gyne]] ne¬[[Ger]] 𓌨[[𓂋]] чура [[𓂓]] 𓊖 KurWorker ᶜvergs ⇔ Zwerge 𓈖𓌰𓅓 Mini :  
 Men მონა mona ⇔ אָמָה amá 𓌙𓅓𓀏  
 Mariners 𓅓 𓂝 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓌙 𓀀	 Syrian warrior	⇔ Martu 𓌻 mortal man  
 Tangier 𓌙 𓅓 𓀏 Asiatic ⇔ Salomon?  
@@ -30,7 +30,7 @@ Kurd 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge
 Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤  
 Partisan 𓈘 𓈇 𓏲 𓀀 𓏥 𓁐  
 Pack 𓅡𓎡𓀀  מִשְׁפָּחָה [mish](mesa)pakhá 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱ [household](family)  
-Spacken  שִׁפְחָה (shifkhá, “female slave”)  Schiffer  
+Spacken  שִׁפְחָה (shifkhá, “female slave”  Schiffer  
 Serb serf servus servant schreiber schrubber  
 Slavic slaves Σκλάβος Sklábos  
 
@@ -48,7 +48,7 @@ arbeit robot rob раб rab рабы́ня rabýnja [Rab](rabe)iner (big lie) ro
 [[𓌨]][[𓂋]] Underlings 𓈖𓆓 𓀀 𓁐 𓏏 Untertan ⇔  
 𓌨[[𓂋]] [[Kurios]] Underlings circus escort shkarth escravo Sklaven [[slave]]s שִׁפְחָה shifḥá schiava Σκλάβος 𐍃𐌺𐌰𐌻𐌺𐍃  ստրուկ struk Strutz  
 𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل qul құл ग़ुलाम ġulām @ gulag 갈보 galbo ຂ້າ khā  
-𓌨[[𓂋]] чура čura Kuli ancilla ancula (“maid”) ⇔ [[kill]]  
+𓌨[[𓂋]] чура čura Kuli ancilla ancula “maid” ⇔ [[kill]]  
 𓌨[[𓂋]] чура čura κόρη kórē Göre girl *ǵʰer “short” gair χρεώ khreṓ need, lack, lurki  
 𓌨[[𓂋]] чура čura κυρία kyría 𓂓𓄿𓇋𓁸 ᵏwhore  גבירה gvirá +++ Frau | rouva  
 𓌨[[𓂋]] kurva *kéh₂ros “loved” whore úr[nő](nu) rouva жалап Hure عَاهِرَة ʿāhira orja کاسيره kāsíra 𓈉  
@@ -66,11 +66,11 @@ sužen sous saxen
 
 
 Dutch दास dā́sa dáasa  
-Related to Proto-Indo-Iranian *dásyuš- (“enemy, foreigner, foreign people, foreign land”), from Proto-Indo-European *des- (“enemy, foreigner”).  
+Related to Proto-Indo-Iranian *dásyuš- “enemy, foreigner, foreign people, foreign land”, from Proto-Indo-European *des- “enemy, foreigner”.  
 
-See also Persian ده, Old Avestan 𐬛𐬀𐬒𐬌𐬌𐬎 (dax́iiu, “country”), Younger Avestan 𐬛𐬀𐬣𐬵𐬎 (daŋ́hu). Ancient Greek δοῦλος (doûlos, “slave”) perhaps belongs in this group as well.[1] Related to दस्यु (dasyu, “barbarian  
+See also Persian ده, Old Avestan 𐬛𐬀𐬒𐬌𐬌𐬎 (dax́iiu, “country”, Younger Avestan 𐬛𐬀𐬣𐬵𐬎 (daŋ́hu). Ancient Greek δοῦλος (doûlos, “slave” perhaps belongs in this group as well.[1] Related to दस्यु (dasyu, “barbarian  
 
-mug мухла muxla 𐌼𐌰𐌲𐌿𐍃 (magus, “boy”) 𐌼𐌰𐌲𐌰𐌸𐍃 magaþs Magd  
+mug мухла muxla 𐌼𐌰𐌲𐌿𐍃 (magus, “boy” 𐌼𐌰𐌲𐌰𐌸𐍃 magaþs Magd  
 
 [[𒀴]] 奴隸 nou4 dai6 Nutte [[nun]]  
 nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה na'ará (girl)  

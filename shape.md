@@ -1,1 +1,1 @@
-[[𓆣]]  
+[[𓆣]]  scrape ⇔ [[shape]] [[create]] !  

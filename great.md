@@ -2,7 +2,7 @@
 [𓅨](𓅨)  
 𓋴𓂋[𓃱](𓃱)  
 [[𓄊]]𓋴𓂋𓂡   ⇔ [[Kraft]]  
-𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- (“strong, powerful”)  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu) [[α]]!  
+𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- “strong, powerful”  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu) [[α]]!  
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | [[Kraft]] ⇔ great?  
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | al-ʾakbar < كَبِير kabīr כַּבִּיר  
 

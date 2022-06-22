@@ -5,7 +5,7 @@ There were several waves, the neolithic wave contributing to deep layers of [[PI
 After entering the Pontic Steppes, the admixture with Eastern Hunter-Gatherers likewise continued and resulted in signature Western Steppe Herder(WSH) populations in the 5th to 4th millennium BC. The reunion between these races who separated ⋍45,000 ya was almost complete. CHG separated from the "Early Anatolian Farmers" (EAF) lineage later, at 25,000 years ago, during the Last Glacial Maximum. A reunion during the Kura Araxas culture was only partial.  
 
 
-So Yamnaya had two components of CHG: Unadmixed CHG with connections to Iran reaching the Volga in the 5th millennium and correlating with the arrival of agricultural settlements, cows and goats. Only later CHG admixed with Anatolian Farmers, likely via Tripolye (with signature elements of WHG). [Anthony 2019]  
+So Yamnaya had two components of CHG: Unadmixed CHG with connections to Iran reaching the Volga in the 5th millennium and correlating with the arrival of agricultural settlements, cows and goats. Only later CHG admixed with Anatolian Farmers, likely via [[Tripolye]] (with signature elements of WHG). [Anthony 2019]  
 
 According to Narasimhan et al. (2019) Iranian farmer related people arrived before 6000 BCE in Pakistan and north-west India, before the advent of farming in northern India. They suggest the possibility that this "Iranian farmer–related ancestry [...] was [also] characteristic of northern Caucasus and Iranian plateau hunter-gatherers."[7]  
 

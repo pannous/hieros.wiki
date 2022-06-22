@@ -9,7 +9,7 @@ We use '™' as abbrevation for TUM
 
 [[𒉆]] SÍN šīm  
 [[𒉆]] SIM < TUM ?  
-[[𒉆]] šīmtum (“fate”) QED  
+[[𒉆]] šīmtum “fate” QED  
 
 [تمام](https://en.m.wiktionary.org/wiki/تمام) en[tirety](ter) [[𓊃]] [[com]]pleteness  
 

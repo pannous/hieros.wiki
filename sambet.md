@@ -1,4 +1,4 @@
-SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃𓊪𓊗  
+SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃 𓊪 𓊗  
 [7](7) stars (5 planets 𓇻 + 𓇳 𓇹 )  
 7 simple times 𓊃𓊪𓊗  
 7 symbols [𓊃](𓊃) ϫⲓⲛⲃⲱⲗ ⲉϭⲟⲩ  
@@ -7,6 +7,9 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃𓊪𓊗
 8 'samānā@Akkad 8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة  ṯamāniya ṯ⋍f!  
 
 𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star |  צַפְרָא ṣap̄rā > صَبَاح ṣabāḥ (𓂧 𓍯 𓅱 diva / star )  
+
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | [[sane]]… [[SAMBET]] [[PSM]] !  
+
 
 𓇼 the five stars are the missing days in the calendar year of 360+5 days  
 360 = 6×60 = 3([[Season]]s)×120 = 30×12 (months with 3 weeks à 10 days) = 10 × 36 decan constallations  10  

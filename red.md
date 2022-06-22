@@ -16,7 +16,7 @@ Red [colors](colors)
 
 𓂧 𓈙 𓂋 𓏏 𓈉 | the Red Land, desert| [[dash]]-[[red]] ⋍ desert ⇔ [[𓅟]] 𓏏 𓈉  
 
-𒁱 DARA4 | red | dearg Celtic *dergos (“red, crimson”) PIE *dʰerg- “darken” đỏ  
+𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE *dʰerg- “darken” đỏ  
 𒁱 DARA4 | red | δary червен červen qırmızı [crimson](red)  
 𒁱 DARA4 | red | ερυθρό erythró  
 𒁱 DARA4 | red | red [[reverse]] රතු ratu  

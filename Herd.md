@@ -1,8 +1,11 @@
 [𓏋](𓏋)  
 
-𓋾𓅱𓏏𓃙  herd > հոտ hɔt [[Hut]] [[𓉗]]  
-𓎛𓅱𓂸𓃒 𓏥 cattle herd  
-[[𓎪]]𓂋𓃒𓈓 herd  
+
+𓇋 𓄿 𓏏 𓅱 𓉔 jHerden טשערעדע tšerede < cared catered [[cattle]] көтөү көтү kötü  
+𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier  
+𓋾 𓅱 𓏏 𓃙  herd > հոտ hɔt [[Hut]] [[𓉗]]  
+𓎛 𓅱 𓂸 𓃒 𓏥 cattle herd  
+𓎪 𓂋 𓃒 𓈓 herd   [[𓎪]]  
 
 strong Indo-Germanic root! ⇔ HERD/[[RISE]] Right and [[Order]]  
 

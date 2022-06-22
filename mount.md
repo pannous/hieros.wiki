@@ -11,3 +11,5 @@ mount ⇔ [Monument](https://www.theguardian.com/science/2021/may/28/site-in-syr
 [Shan](shan) 山 ⛰️ 3 三  
 
 [𓈉](𓈉)  ⛰️ babban [[2]] dutse 𓈙 𓊌 таш taš.on  
+
+ⲣⲉⲙⲛⲧⲱⲟⲩ  mountain man  

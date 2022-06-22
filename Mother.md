@@ -25,6 +25,12 @@
 𓈙 𓅓 𓏏 | mother-in-law | 𓈙 > सासू sāsū/𐍃𐍅𐌰𐌹𐌷𐍂𐍉/swaihrō/socrus/սկեսուր/skesur/uošvė/husbands-mother  
 𓈙 𓅓 𓏏 | mother-in-law | Shem ⇔ Semit ?  
 
+[[𓌸]] < amicare < •m.d.r < mother  
+
+my.dear teuer 𓌹 𓌸 𓌻 עָדַר 'adár hoe מעדר má'der 𓌸 מ[[ע]]דר má'ɠer [[ma]]care 𓌸 amicare “möger” 𓌸 amur  
+
+
+
 [Nixe](https://en.wikipedia.org/wiki/N%C3%BCwa) :  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/NuwaFuxi1.JPG/220px-NuwaFuxi1.JPG)  
 

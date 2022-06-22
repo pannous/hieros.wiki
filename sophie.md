@@ -1,7 +1,7 @@
 # sophie  
 
 σοφῐ́η sophíē Ionic  
-σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”).  
+σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  
 σοφός sophós “skilled, clever”  
 
 [[𒇴]] ešēbu; uššubu  

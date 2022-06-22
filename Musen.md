@@ -37,7 +37,7 @@ G3  𓅁 -Lair Tisch-ler … -gair -gar -ger -er	 -mer -mair: merity Mayor Sir c
 G4	𓅂 1. #tyw tian taner⇨𓋀𓅂 Westerner  
 G4	𓅂 2. AhnFANg VAN Fin[gk] END CoreVANgen UrAhnen 'Añ-fange  𓅂 vs 𓅐  𓄿  
 G5	𓅃 Horus Har.bicht    𓅃    𓅅    𓅊    𓅌  G12 𓅎 Har.ty?  
-G7  𓅆 Greif [god]Ray right 𓅆𓏏𓏮    غَرْب (ḡrb, “west”) ⇔ West 𓋀 𓊿  
+G7  𓅆 Greif [god]Ray right 𓅆𓏏𓏮    غَرْب (ḡrb, “west” ⇔ West 𓋀 𓊿  
 G14	𓅐 𓂋𓅱𓅐 *MRT   𓅓𓏱𓏏murdar@PERS aL'Mut+++ Vultier (vol/woll/fall(k)) 𓅐vulva⋍mumu Mutti 𓅐  𓅑 GAIA  
 G16 𓅒 'nebty' 𓋞2   𓅒  Nepthun vs shubit  
 G17 𓅓 BR(D) בְּ־ bei 𓅓 FR MNWoo עם מ- מן וְ־ im wie mit coMN manner   Wu 𓅖="who?" !!  

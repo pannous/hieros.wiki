@@ -35,6 +35,8 @@
 
 𓋴 𓈙 𓏏 𓍔 𓏛 𓏥 | secret  
 
+𓊃 𓐍 𓂋 𓀒 𓏛 | fell | (with axe )  
+
 𓋴 𓎝 𓎡 𓆱 | fell (trees) | √sect = cut  
 𓋴 𓎝 𓎡 𓆱 | fell (trees) | schlagen  
 𓋴 𓎝 𓎡 𓆱 | fell (trees) | skácet @ Czech (West Slavic) +++  

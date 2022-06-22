@@ -6,11 +6,23 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 
 𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur | √sker = cut  
 𓈙 𓂝 𓀜 | cut off, cut up, cut down, hew (ship) | shop = chop +++  
-𓈙 𓂝 𓂧 𓄬 𓌪 𓂡 | cut, cut off, cut down | ⋍ scheid / schneid / separate +++  
+𓈙 𓂝 𓂧 𓄬 𓌪 𓂡 | cut, cut off, cut down | ⋍ scheid / schneid / [[separate]] +++  
 𓈙 𓂝 𓂧 𓌪 𓀜 | cut, cut off, cut down | ⋍ scheid / schneid / separate +++  
 𓈙 𓂝 𓂧 𓌪 𓂡 | cut, cut off, cut down | ⋍ scheid / schneid +++  
 𓈙 𓂝 𓏴 𓌏 | cut off, cut up, cut down, hew (ship) |  
 𓈙 𓈖 𓈙 𓏴 𓂡 | tear up (papers) | schnschen / schnipp,schnapp,schnupp,schnitt schneiden / ⇔  
+
+[[scrape]]  
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | Kerben  
+
+𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | [[scar]]'d  
+
+[[scratch]]  
+𓐍 𓏏 𓂷 𓂡 | carve, engrave | grate+++ > [[cut]] grabar grábháil scrape < graphit [p already lost !]  
+𓐍 𓏏 𓂷 𓂡 | carve, engrave | kaivertaa  
+𓐍 𓏏 𓂷 𓂡 | carve, engrave | χαράσσω kharássō  
+
+𓐍 𓏏 𓏏 | pluck (plants), to prey on | cut  
 
 Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel  
 
@@ -18,8 +30,10 @@ CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut
 
 𒋻 kud ≈ cut, decret, …  𒀫𒋻  amar-kud "castrated"  
 
+կոտորել kɔtɔɾɛl կտրել 	kətɾɛl  
+
 [[CHOP]] 𓋴𓍿𓊪𓍉𓏛   [[𓄗]][[𓄘]]  
-chop կոտորել kɔtɔɾɛl  
+chop  
 CHOP 𓈙𓂝𓀜 copper𓈕 𓎡𓃀𓁸 cephal 𓂓𓄿𓇋𓁸 Schopf  
 [[short]] 𓋴 𓎛 𓅱 𓂝 𓅪 shorten ϣⲁⲧⲉⲛ shatim حطّم  
 Schote [[𓇛]] छोटा choṭā/short/shao/少/cha/小xiao  
@@ -32,7 +46,7 @@ scalp 𓋴𓌳𓁸 side
 cheat [[𓂿]]  
 Schnitt 𓍲𓈖𓏌𓏲𓁸 #snt 𓌫 ⋍ 𓌪 semit/2? /三?  
 SHEAR 𓊃𓐍𓌪  => [[hair]]  
-Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]]  
+Schere 𓌫 shear [marschier](𓌬) [[𓌬]][[𓈝]][[𓊄]] ⇔ moztu metz [[mace]]  
 
 Schneide [[Scheide]] sheat sheathe 𓄞  
 
@@ -128,3 +142,6 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 𓊃 𓆑 𓏏 𓌪 𓀜 | slaughter | Schnitt ⇔ [[cut]]  
 𓈙 𓂝 𓏏 𓌪 𓏥 | slaughter | 𓂝 > L (Elle)  
 𓂝 𓆓 𓏏 𓌪 𓏥 | slaughter, massacre | slaughter wegen 𓆓 SLA ⇔  
+
+
+կծել	kəčɛl катoха kətoxə | eat|	kau… cut  

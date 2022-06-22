@@ -1,9 +1,15 @@
 [[𓆜]] [[𓆝]] [[butt]] ƥüeđh fish: Butt@ƥoeđ beluga wale balık пулă балык بَلِقْ balïq  
+𓃀 𓋴 𓆝 | bury | @ Sinuhe obsequi bestatten beerdigen pohřbít θάπτω tháptō
+𓃀 𓋴 𓆝 •fish <> Fuß basket pisces *ɸēskos ψάρι Fischerei <> *piťa (“food”), Sanskrit पितु (pitu, “food”)
+𓃀 𓋴 𓆝 fish <> Fuß food ὀψάριον opsárion diminutive of ὄψον ópson, “delicacy”
 𓃀 𓅱 𓏏 𓆜 𓏥  Butt  ⇔ 𓎛 𓃀 𓅭 𓆛 𓏥  catch (of fish and fowl)  
 𓃀 𓆛 𓅱 Barsch?  
 𓃀 𓆛 𓅱 lox Lachs wegen legs (𓅱 dual)  
 
 𓍑 𓄿 𓃀 𓎛 𓅱 𓂝 𓀀 | type of fisherman |  ⇔ 𓃀 𓎛 𓅱 pithcer > fisher ? <<<  
+
+𓋁 𓃀 𓈋 𓅱 𓆛 | a fish | beluga@Turk Bury…²²²
+𓋁 𓃀 𓅱 𓈓 𓌟 | ivory |
 
 𓊠 𓂝 𓏏 𓆛 | fish | [[butt]]  
 𓊠 𓂝 𓆛 𓏥 𓀀 | fisherman, fowler | Booter  
@@ -34,7 +40,7 @@
 
 [[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
 [[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  魚 鱼 nyie4 ငါး (my) (nga:) ыннээн (ynnėėn  
-[[𓆛]] Narmer  𓈖 𓂝 𓂋 𓆛 | cat-fish | Naur = Fish ™ ⇔ Nord(see) /  
+[[𓆛]] Narmer  𓈖 𓂝 𓂋 𓆛 | cat-fish | [[𓆢]] Naur = Fish ™ ⇔ Nord(see) /  
 [[𓆛]] namak @Aguaruna [[𒉏]] NIM nemo narmer makrele  
 [[𒀏]] NINA [[𒈾]] NANŠE  [[𓆛]] 𒀀𒈾𒈾 ܢܘܢܐ nūnā (fish)  
 🐟🐠🐡 minu nuun [[𒄩]] nūnu 𓆛 NA 𒈾 魚 na (Old Japanese)  

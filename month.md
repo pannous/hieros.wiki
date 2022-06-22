@@ -19,7 +19,7 @@ Three weeks of ten days [[𒌋𒌋𒌋]] = month	(as in China)
 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-[[𒌍]] ušu₃ thirty, 30 •eš₅u 𒐈×𒌋 3×10 (eš₅ “three” * 𒌋 u “ten”)  
+[[𒌍]] ušu₃ thirty, 30 •eš₅u 𒐈×𒌋 3×10 (eš₅ “three” * 𒌋 u “ten”  
 
 [[𒀭]]𒌋𒌋𒌋 Sun 三 Sin [[☾☾☾]] [[moon]] ⇔ somnus (sleep) [[𒈨𒌍]] [messen](Measure)  
 
@@ -160,7 +160,7 @@ Month 12 = Jupiter? 𓇋 𓊪 𓏏 𓄛 𓁐||Twelfth month (name and festival)|
 
 𓂋 𓈖 𓏲 𓏏 𓏏 𓆗||Renenutet (the Harvest- goddess)|"also transliterated Ernūtet" … / Erntet ++++!  
 
-𓈙 𓆑 𓇣 𓏏 𓏤||the sixth month|Σεβαστός (Sebastós, “august, venerable”) august=6/8 december=10/12 ←  
+𓈙 𓆑 𓇣 𓏏 𓏤||the sixth month|Σεβαστός (Sebastós, “august, venerable” august=6/8 december=10/12 ←  
 𓈙 𓆑 𓇣 𓏏 𓏤||the sixth month|Junit < Schvnvit / Schnitt ? S…ix?  
 
 𓏏 𓇋 𓇋||devotee of Hathor|ibex / first day of the month (and its Festival)  

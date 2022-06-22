@@ -63,7 +63,7 @@ ORE3 𓃋
 𒀭𒁇  an-bar "iron" #parzillu 𒁇…  
 𒀭𒁇 𒋤  an-bar-sug4  "iron" #parzillu  
 
-𓌁 𓅓 𓅱 𓋞 𓈒 𓏥 | fine gold, electrum |  
+𓌁 𓅓 𓅱 𓋞 𓈒 𓏥 | fine gold, electrum | al.ectrum  
 𓌁 𓅓 𓋞 𓈒 𓏥 | fine gold, electrum |  
 
 # unknown  

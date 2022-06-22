@@ -37,5 +37,5 @@ deprecated:
 𓋴𓅓𓂸𓏏𓄔 Szameit? Schmidt esprit  
 𓋴𓅓𓂸𓏏𓄔 > чу́вам (čúvam) ⇔ Schwanen? 𓂸  
 sent ⇔ sondieren  
-<?> σημαίνω(sēmaínō) sema:sign/[mano](mano) <?> σχῆμα (skhêma, “form, shape”)  
-<?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 (stibna, “voice”) στόμα (stóma, “mouth”) Stephane phone > stumm!  
+<?> σημαίνω(sēmaínō) sema:sign/[mano](mano) <?> σχῆμα (skhêma, “form, shape”  
+<?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 (stibna, “voice” στόμα (stóma, “mouth” Stephane phone > stumm!  

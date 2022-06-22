@@ -2,6 +2,8 @@
 
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]] [[𒄞]] gudeal үгеҙ ügeð  𓃖 𓃕  
 
+𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier [[Tier]] [Taur  
+
 Taur:  
 Proto-Indo-European *táwros “bull, ox”  
 Proto-Semitic *ṯawr > 𐎘𐎗 ṯr 𐩻𐩥𐩧 ṯwr תורא tawrā ثَوْر ṯawr ሶር sor  שׁוֹר šor 𒋗𒌑𒊒 šūrum  𒄞[[𒌉]] GU4.TUR šu-lum تاول tāvel ثور ṯōr שׁוֹר šor ⇔ Stier  

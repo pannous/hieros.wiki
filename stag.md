@@ -17,9 +17,9 @@ hǰer.os : Hirsch ⇔ hurt, Gyros?
 𒀉𒇻𒅆 | stag | deer > cervo > hjörtur  Hirsch  
 𒀉𒇻𒅆 | stag | •Ha₂.ru.še₃ Hirsch  
 
-λάφι n (láfi, “deer”) (colloquial)  
-ελαφίνα f (elafína, “doe”)  
-ελαφάκι n (elafáki, “fawn”)  
-ελαφηβόλος m or f (elafivólos, “deer hunter”)  
+λάφι n (láfi, “deer” (colloquial)  
+ελαφίνα f (elafína, “doe”  
+ελαφάκι n (elafáki, “fawn”  
+ελαφηβόλος m or f (elafivólos, “deer hunter”  
 ελαφήσιος (elafísios, adjective)  
-αλαφιάζω (alafiázo, “to panic, to stampede”)  
+αλαφιάζω (alafiázo, “to panic, to stampede”  
