@@ -2,6 +2,11 @@
 
 peek ⇨  
 𓌵 spectate ⇔ spy, späh, spick  
+
+*spéḱyeti
+
+Cognates include Ancient Greek σκέπτομαι (sképtomai), Avestan 𐬯𐬞𐬀𐬯𐬫𐬈𐬌𐬙𐬌‎ (spasyeiti), and Sanskrit पश्यति páśyati
+
 𓌴 𓁹 𓅱 𓏥 aspect  
 𓋴 𓃀 𓇼 | surveying instrument | spectro… +++  
 𓋴 𓊪 𓏝 | inspection | √SPECT 𓋴 𓊪 𓏝 +++ :  
