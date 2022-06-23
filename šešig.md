@@ -1,4 +1,4 @@
-# šešig SHESHIG ligature modifier  
+# šešig SHESHIG ligature modifier
 
 four dash 𒁹 in two pairs 𒑊 𒈫 𒐖  
 or four u 𒌋 in two pairs 𒎙  
@@ -22,3 +22,7 @@ or four u 𒌋 in two pairs 𒎙
 
 [[𓈘]] [[𓈐]] [[rod]] / [[road]]  
 [[𒈱]][[𒋞]] mall / mārga  
+
+𒋂	ŠEŠLAM
+𒋀	ŠEŠ
+𒋁	ŠEŠ2

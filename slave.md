@@ -1,11 +1,14 @@
-Although there is sometimes overlap, the words slave and servant need to be treated separately, because officials are often attributed as [[servant]]s to gods/society.  
+𒊩 SAL slave <> schilf Schlifka שִׁפְחָה shifkhá “female slave”
+𒊩 SAL Slavic slaves Σκλάβος Sklábos Serbs serves
+
+Although there is some phonetic and semantic overlap, the words slave and servant need to be treated separately, because officials are often attributed as [[servant]]s to gods/society.  
 
 Since kings treated their people as slaves, and neighboring nations treated their enemies as slaves, the words for slaves, underlings, foreigners and many ethnicities are often related.  
 Since everyone is affected, one should not dismiss such connections due to political correctness ( or [[bad linguistics]]), even though words involved often have negative connotations.  
 
 Often these words are also related to sex workers, man and women, boys and girls  
 
-Arier orja  
+Arier orja  “slave” probably from *áryas “Aryan” ori уре ure вар var <> whore  
 Andro ἀνδράποδον andrápodon "human [feet](servant)" 𓃀 𓎛 𓏮 𓂡  нево́ля nevólja  
 Andere ἀνδράποδον andrápodon [Unter](nieder)tan 𓈖𓆓 𓀀 𓁐 𓏏 serf, serfs, underling  √[[nieder]]𓏏 ⇔  
 Asians 𓃘 asiamar [[𒀲]]𒋙 Imerišú asin 𓃘 ass 𓋫𓍿𓏏𓈉 Asiatics 𓉻𓂝𓅓𓌙𓀏  
@@ -13,10 +16,11 @@ Ammorites [[𓌻]] 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐	weavers, servants, underli
 Armenians ? 𓎛 𓌼 𓈖 𓏌 𓏲 𓏏 𓏮 𓀀 servant Hamenurites  
 Courtesan 𓐍 𓏏 𓏏 [[𓉐]] 𓏤		house-servant	 ⋍ guard  
 Courtesan 𓐩 𓏌 𓏏 𓏮 𓁐 𓏪		maidservants  
-Damasci 𓍘𓄟𓊃𓏘𓅱𓈉 𓌙𓅓𓀏  @ Damascus 𒀲𒋙 𒁲𒈦𒋡 Dimasqa, 𒁲𒈦𒀸𒄀 Dimàsqì, and 𒁲𒈦𒀸𒋡 Dimàsqa דמשק > 𐩦𐩱𐩣  
-Damasci 𓉻𓂝𓅓𓌙𓀏 < Dorma d.r [[door]] [[𓉐]]  Darmeśeq דרמשק Darmsûq ܕܪܡܣܘܩ तंतुवाय taṃtuvāya ⇔ Thutmose  
+Courtesan 𓂓 𓄿 𓇋 𓁸 | whore | Kuria@GR 𓐍 𓈖 𓌰 𓅓 𓏏 𓂉 𓁐 | prostitute | 
 Cretains 𓐍𓏏𓆑𓀀 Captured 𓐍 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪 𓌡 𓂝 𓏏 𓀏 captives  
 Cretes 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  
+Damasci 𓍘𓄟𓊃𓏘𓅱𓈉 𓌙𓅓𓀏  @ Damascus 𒀲𒋙 𒁲𒈦𒋡 Dimasqa, 𒁲𒈦𒀸𒄀 Dimàsqì, and 𒁲𒈦𒀸𒋡 Dimàsqa דמשק > 𐩦𐩱𐩣  
+Damasci 𓉻𓂝𓅓𓌙𓀏 < Dorma d.r [[door]] [[𓉐]]  Darmeśeq דרמשק Darmsûq ܕܪܡܣܘܩ तंतुवाय taṃtuvāya ⇔ Thutmose  
 Dutch दास dā́sa dáasa 2nd = andere  
 Dutch ethnonym Dahae found as Δάοι, Δάαι, Δαι or Δάσαι दस्यु dasyu, “[[bandit]], [[robber]]"  
 Dutch dogs 𒁕𒀝𒂵𒇻 daggālu dōʾēlu  דַּיָּילָא dayyālā δοῦλος doûlos δούλη doúlē [[dual]] society  
@@ -34,8 +38,14 @@ Spacken  שִׁפְחָה (shifkhá, “female slave”  Schiffer
 Serb serf servus servant schreiber schrubber  
 Slavic slaves Σκλάβος Sklábos  
 
+[[Work]]er whores
 
+Female servants
+𓐍 𓈖 𓌰 𓅓 𓏏 𓂉 𓁐 | prostitute | √[[gyne]]
 
+Workers in the [[dark]] / [[night]]
+
+Nutte 𓐍 𓈖 𓌰 𓅓 𓏏 𓂉 𓁐 | prostitute |   nōte (“nut”) in the sense of “vulva, vagina” 
 
 
 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  

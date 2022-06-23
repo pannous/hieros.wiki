@@ -4,7 +4,7 @@
 𓂓 𓃒 kar gorūpa گاو guruv गोरूप gâv گا ga ցուլ cʿul bull  
 𓂓 𓃒 kar > שור šor 𒄞𒌉 ⇔ stier [[Taur]]  
 𓂓 𓃒 kar(bull) > គោបា koo baa  
-𓂓 𓃒 [[bu]]ka бұқа buqa بوغا boğa  býk  פר‎ par ⇔ [[bock]]  
+𓂓 𓃒 [[bu]]ka бұқа buqa بوغا boğa  býk  פר par ⇔ [[bock]]  
 
 [[𓃾]][[𓄚]][[𓃽]][𓃖](𓃖)  
 

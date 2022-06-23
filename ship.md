@@ -1,9 +1,15 @@
 [𓊝](𓊝) [[𓊞]] [𓊛](𓊛) [𓊜](𓊜) [𓊠](𓊠) [[𓏝]]? [[𓊡]][𓅱](𓅱)  
 SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at  
 
-𓊪 𓈖 𓏏 | (seagoing) ship | phønit / ⇔ سفينة sphynea ⇔ shipphointea !! / sawdust C /  
+𓋴 𓍋 𓃀 𓏛 𓀜 | © cross (water) | SHIP
 
-𓋴 𓍋 𓃀 𓏛 𓀜 | © cross (water) | SHIP  
+𓋴 𓃀 𓇼 𓏤  [starboard](side) @ [[ship]]
+
+𓋴 𓃀 𓏏 𓆇 𓆱 | shipbuilding
+
+𓐠 𓏤 𓃀 𓏲 𓇋 𓇋 𓏴 𓀜 | shipbuilder | Schiffbauer
+
+𓊪 𓈖 𓏏 | (seagoing) ship | phønit / ⇔ سفينة sphynea ⇔ shipphointea !! / sawdust C /  
 
 [[𒈠]] MA® [[𓈗]] marine =>  
 𒄑𒈠 ship 𓏮 𓏮 𓏮 𓏮 𓌵 𓊠 𓊝  

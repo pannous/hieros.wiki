@@ -43,7 +43,7 @@ guard ⇔ [[se]]cure
 
 𒄀𒀠 gi.al "reed fencing" #kadaru  𐎂𐎄𐎗𐎚 #gdrt גָדֵר gadér Gatterᵘˢ girðing  gard √[[guard]] огра́да ográda  
 𒄀𒀠 gi.al #kadaru > kerít(és) керт kert > cerca ἕρκος hérkos > Hecke Hagen  
-𒄀𒀠 gi.al #kadaru > керт kert > জেওৰা  (zeüra)  سُور‎ sūr ⇔  çit загра zagraž žogs  
+𒄀𒀠 gi.al #kadaru > керт kert > জেওৰা  (zeüra)  سُور sūr ⇔  çit загра zagraž žogs  
 
 𓆊 𓆌 𓆋 𓆎 alligator  el lagarto “the lizard” lacertus “lizard” influenced by unrelated alligator “one who binds”  
 𓆊 𓆌 𓆋 𓆎 al/le [[guard]]er ⇔ greedy ⇔ liegen ⇔ select ?  

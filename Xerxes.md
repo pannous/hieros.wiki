@@ -1,4 +1,4 @@
-# Xerxes  
+# Xerxes
 
 Nominative singular of *Xšayā-r̥šān- literally “ruling over heroes”[1], from *xšay- literally “to rule” + *r̥šān- hero  
 from Proto-Indo-European *tek- “to take, obtain” and Proto-Indo-European *wérsēn “male”.  
@@ -87,11 +87,11 @@ Descendants
     ḫšꜣyꜣrwšꜣ,  
     xA  SA  i   i   A   rw  SA  A  
     ḫꜣšꜣyꜣrwšꜣ[1]  
-    → Imperial Aramaic: 𐡀𐡇𐡔𐡉𐡓𐡔‎ ʾḥšyrš  
-        𐡇𐡔𐡉𐡀𐡓𐡔‎ ḥšyʾrš  
-        𐡇𐡔𐡉𐡓𐡔‎ ḥšyrš[1]  
+    → Imperial Aramaic: 𐡀𐡇𐡔𐡉𐡓𐡔 ʾḥšyrš  
+        𐡇𐡔𐡉𐡀𐡓𐡔 ḥšyʾrš  
+        𐡇𐡔𐡉𐡓𐡔 ḥšyrš[1]  
     → Ancient Greek: Ξέρξης Xérxēs  
-        → Arabic: خَرْخَس‎ ḵarḵas  
+        → Arabic: خَرْخَس ḵarḵas  
         → Georgian: ქსერქსე kserkse  
         Greek: Ξέρξης Xérxis  
         → Russian: Ксеркс Kserks  
@@ -109,9 +109,9 @@ Descendants
             → Portuguese: Xerxes  
             → Spanish: Jerjes  
                 → Tagalog: Jerjes  
-    → Arabic: خْشَايَارْشَا‎ ḵšāyāršā  
-    → Hebrew: חשיארש‎  
-        See also: אֲחַשְׁוֵרוֹשׁ‎ Akhashverósh  
+    → Arabic: خْشَايَارْشَا ḵšāyāršā  
+    → Hebrew: חשיארש  
+        See also: אֲחַשְׁוֵרוֹשׁ Akhashverósh  
             → Indonesian: Ahasyweros  
             → Dutch: Ahasveros  
                 Afrikaans: Ahasveros  
@@ -135,12 +135,12 @@ Descendants
             → Spanish: Asuero  
                 → Tagalog: Asuero  
             → Welsh: Ahasferws, Ahasfferus  
-        → Persian: اَحَشْوِروش‎  
-            → Urdu: اخسویرس‎  
+        → Persian: اَحَشْوِروش  
+            → Urdu: اخسویرس  
     → Hindi: क्षयार्षा kṣayārṣā  
     → Hungarian: Khsajársá  
-    → Persian: خشایارشا‎ xašâyâršâ  
-        خشایار‎ xašâyâr  
+    → Persian: خشایارشا xašâyâršâ  
+        خشایار xašâyâr  
         → Marathi: खशायर khaśāyar  
 
 https://en.wiktionary.org/wiki/%F0%90%8E%A7%F0%90%8F%81%F0%90%8E%B9%F0%90%8E%A0%F0%90%8E%BC%F0%90%8F%81%F0%90%8E%A0  

@@ -32,3 +32,6 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 𓋴 𓐍 𓈖 𓅯 | alight, rest, dwell | cernere “to separate” ⋍ còmhnaich ⇔ shun seclude++?  
 
 𓐣 𓂝 𓏛 | be parted (of lips of wound) |  
+
+𓋴 𓐟 𓄿 𓎛 𓃃 𓄹 𓏤 | toe | إصبع القدم isbaiłqdem AR! ~Speiche Spalt Spreitzeh / Shabahhn (bein) / Schienbein?
+𓊪 𓈙 𓈙 𓏴 | straddle, spread (spreizen) | 𓈙𓊪𓏴𓈙 ~ spreizen  

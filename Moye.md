@@ -9,6 +9,7 @@
 2) voye = [[see]] 𒅆𒍣  
 3) moye = möge = like [𓏇](𓏇)mi amicare > [[amur]]  
 4) maye = [[make]]  ⲙⲟⲩⲛⲕ  
+5) µvoyen examine  *exagmen, ex- + agō + -men <> augmen augmentum augere  increase
 5) Meyer = 𓌵 observer='Aufseher' major …  
 5) Mayor 𓌴 𓁹 𓄿 𓄿 overseer major ⇔ [[𒃲]]  
 6) Meister = 𓁹 [𓊨](𓊨) 𓀭 (m)'Osir' Master easter? 𓁺 stare stair star  ⲙⲁⲛⲕ=maker  

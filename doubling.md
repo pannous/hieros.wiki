@@ -29,7 +29,7 @@ QED
 
 𒋢𒂡𒂡 /šeršer/ שַׁרְשְׁרָה šaršərā  “chains” @ Kerker  
 𒉠𒂡𒂡 /šeršerratu/, “chains”  𐎌𐎌𐎗𐎚 ššrt ܫܝܫܠܬܐ šēšaltā  շղթայ šłtʿay  
-𒋢𒂡𒂡 /šeršer/ зунжур zunžur zinxhir زنجیر‎ zanjir “chains” [[2]]  
+𒋢𒂡𒂡 /šeršer/ зунжур zunžur zinxhir زنجیر zanjir “chains” [[2]]  
 
 𒂷𒂷 ĝa2-ĝa2  = ĝar  
 

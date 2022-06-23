@@ -26,3 +26,5 @@ An extended class is permutation
 
 𓊍 טיפס tipés step 𓊨𓃀𓂾 @ tip, top (climb)  
 𓊍 טיפס tipés t.pas pass 
+
+𓋴 𓅱 𓏏 𓊡 | force (of wind) | swath <> Sturm 𓋴 𓏏 𓅱 𓊡 Wind-Stoß

@@ -1,3 +1,13 @@
 mùshù 木树 / 木杉 ⇔ [[Musen]]  
 [Mus-tree](Mus-tree) ⇔ [[phoenix]]  
-[[𒈲]] MUŠ ⇔ Murex ⇔ [[phoenix]]  
+[[𒈲]] MUŠ 𒈶 MUSH ⇔ Murex ⇔ [[phoenix]]  
+
+
+𒈹  MUŠ3 Inanna (City standard in early Uruk <> NUN 𒉣)
+𒈹  MUSH3 / MUŠ3 = [107x] face, appearance; [81x] flat space, holy area; [3x] curdle | sed6 (šed12) [11x 
+𒈺  MUSH3 / MUŠ3 x A | se24, sed3, še12, šed9 = winter, hibernate, rest, be content  
+
+MUSSA	𒊩𒍑𒁲
+
+A x MUSH; 𒀈 
+~ x MUSH; 𒇛 

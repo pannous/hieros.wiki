@@ -4,6 +4,8 @@
 
 ⰱ 𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  
 
+[[հ]]
+
 sound | sign | meaning  
 --|------|--------  
 PA	| [[𒉺]] |𒀀 𒉺:bat, branch, phyto- ⇔ 𒄑 bush  ⇔  [[𓃀]]  

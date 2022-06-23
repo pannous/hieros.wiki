@@ -4,11 +4,14 @@ Opposite of [Good Linguistics](Good-Linguistics)
 
 Bad Linguists speak of certainty and impossibilities, when in truth most etymology is a question of probability and plausibility. As with many Arabic words, etymology is often obscure, because in clusters with dozens or hundreds of related words it can be impossible to reconstruct the earliest original form(s).  
 
+No absolute truth outside mathematics
+Everything in linguistics outside the realm of epistemological corpora is conjection and surjection.
+
 In general Linguists often have very strong opinions on very weak evidence which leads to lots of unneccessary toxidity and confident rejections of facts:  
 
 Laryngeal Theory was **savagely attacked** by many leading linguists of the time, including some seniorfaculty members of the Leipzig University, which was the acknowledged leader in Indo-European linguistics studies in 19th century.  Because of this rejection,the theory was more or less forgotten for the next fifty years.  
 
-Linear B was universally proven to be non-IE … until it was proven to be old greek.  
+Linear B was universally 'proven' to be non-IE … until it was proven to be old greek.  
 
 Todo: remove polemics.  
 

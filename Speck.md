@@ -1,6 +1,6 @@
 [𓆌](𓆌) Sobek  
 
-peek ⇨  
+peek ⇨ spick causative ⇨
 𓌵 spectate ⇔ spy, späh, spick  
 𓌴 𓁹 𓅱 𓏥 aspect  
 𓋴 𓃀 𓇼 | surveying instrument | spectro… +++  

@@ -3,7 +3,10 @@ four similar signs
 1. GVAL [𓅪](𓅪)[𓅫](𓅫) -full foul/evil/cul(small) k-lein -ling  
 2. GWøR [𓅨](𓅨)[𓅩](𓅩) -faire very great vs  voll, full, viel vs gewaltig  
 
-# SWALLOW ([[eat]] , [[drink]])  
+𓋴𓅨𓂋 svr > swallow 𓅨 (a bird)
+
+# SWALLOW ([[eat]] , [[drink]])
+𓋴 𓅨 𓂋 | drink | 
 𓋴[[𓅨]]𓂋 √Gier √Geier गिरति girati  
 𓋴𓅨𓂋 गिरति girati [[ge]].ryti سَرَطَ saraṭa جَرَعَ jaraʿa  ⇔ [[sirup]] سرط sraṭ залгих zalgikh  
 𓋴𓅨𓂋 গিলা gila গেলা gela gulp! ყლაპავს q̇laṗavs ყლაპვა q̇laṗva  
@@ -12,6 +15,9 @@ four similar signs
 𓋴𓅨𓂋 къурдбан qu͡ʊrd.bən (swallow) ⇔ [[eat]]  
 𓋴𓅨𓂋 tragar τρώγω trṓgō  
 𓋴𓅨𓂋 schluck < šl.uk slurp  
+
+𓋴 𓅨 𓂋 𓇋 𓈗 𓀁 | drink | شَرَاب šarāb… see 𓋴 𓂋 𓅓 [[sirup]]
+𓋴 𓏴 𓂋 𓇋 𓈗 𓏲 𓂧 𓆑 𓂻 | drink |
 
 𓅨 swallow (Bird)  
 𓅨 swallow: CeR: ծիծեռն ciceṙn ծիծառն cicaṙn ҡарлуғас qarluğas qarılğaç чӏегӏардиг č̣eġardig kregždė  

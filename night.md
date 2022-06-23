@@ -9,16 +9,19 @@
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
 𓎡𓎡𓇰 ⇔ čʰəɑz knarz  
 
+𒀭𒈹[[𒆳]]   KUR secret invisible Venus at night
+
 𓆼 𓄿 𓅱 𓏮 𓇰 | night | gau @ basque ⇔ grau  
 𓎼 𓂋 𓎛 𓇰  | night | grau  
 𓐍 𓆼 𓄿 𓅱𓇰  | night | √kara [[black]]  
+𓎡 𓎡 𓇰  | night | ku.er (plural)
 
-𓎡𓌰𓅓𓇰 ɣɑmɛ !! (night)  
-𓎡𓌰𓅓𓇰 քնել kʰənɛl sleep  
-𓎡𓈖𓌰𓅓𓏏𓇰 knighm[[ty]]?  
-𓎡𓈖𓌰𓅓𓏏𓇰 քուն մտնել  kʰun mtnɛl : fall asleep  
-𓎡𓈖𓌰𓅓𓇰 ⇔ knarzen kʰɑnčʰ ɛbɑ, հոգնել  hɔɡnɛl (get tired)  
-𓎡𓈖𓎛𓅱𓇰 knacha 𓐍𓆼  night  
+𓎡 𓌰 𓅓 𓇰   ღამე ɣɑmɛ ღამჱ ɣamē “night” @ Georgian
+𓎡 𓌰 𓅓 𓇰   քնել kʰənɛl sleep  
+𓎡 𓈖 𓌰 𓅓 𓏏 𓇰 knighm[[ty]]?  
+𓎡 𓈖 𓌰 𓅓 𓏏 𓇰 քուն մտնել  kʰun mtnɛl : fall asleep  
+𓎡 𓈖 𓌰 𓅓 𓇰  ⇔ knarzen kʰɑnčʰ ɛbɑ, հոգնել  hɔɡnɛl (get tired)  
+𓎡 𓈖 𓎛 𓅱 𓇰  knacha 𓐍𓆼  night  
 
 dusk dawn  
 dare = dark night @ Hausa  

@@ -1,4 +1,4 @@
-# curse ≠ [course](circle)  
+# curse ≠ [course](circle)
 
 𓍲 𓈖 𓏮 𓀁 | curse | shun? ⇔ schimpfen  
 𓊹 𓌨 | curse  

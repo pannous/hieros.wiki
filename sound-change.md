@@ -1,6 +1,8 @@
 [[sound shift]]  
 [[sound shift or root]]  
 
+See [[alphabetic-change]]: wholesale shift of phonetic sign interpretation
+
 Universal vocal affinities independent of specific regional sound changes:  
 
 A : A E I O U H R l m n : ain air al aph pha va av agh  
@@ -42,7 +44,7 @@ There is no simple solution to this narrow path: All changes within the above cl
 
 Fortunately if one takes a step back and treats all potential word pairs as an un¬opinionated collections of probabilities of relatives (if a contact between languages is reasonable plausible) the situation is less dire: With the methods of mutational similarity, we might get better insights into relationship trees and can compare connected languages which are traditionally not considered to be related.  
 
-### Application of the previous general observations to specific questions  
+### Application of the previous general observations to specific questions
 
 The languages of the [[Neolithic]] homeland are of outmost interest: It seems very plausible that at the time of Gobleki Tepe, the tower of Jericho and Jerusalem, people in the fertile crescent (including Turkey, South Caucasus and Iran) spoke languages which had at least some impact on slightly later proto languages: Proto-Semitic, Proto-Caucasian and [Proto-Indo-European](PIE).  
 
@@ -63,12 +65,12 @@ V and F have mostly identical values in German.
 
 Some languages exhibit sound changes in transition, such as the [[ambivalence]] of μβ as m or b, or مطر as mbetar or mnepar or mlepar or mnetar or mletar  
 
-### Partners  
+### Partners
 Less often indirect sound changes occur through partners.  
 N Ñ NG  ⇨ G  
 R RW WR ⇨ W [[𓍢]] root,wurzel < WRZ/RWTS •wz[[erl]]  
 Q KW W  ⇨ V (lux,lupo,wolf<georg) [[PIE]] [[peculiar]]ity  
-G [GH](fg) ⇨ F (enough)  
+G [GH](fg) ⇨ F (enough)  pheygh five  
 T δ ⇨ S  
 K C ⇨ S (centum/satem)  
 
@@ -81,7 +83,7 @@ Because of human lazyness and the tendency to save energy, the usual direction o
 Todo: link [list of exceptions](sound-hardening)  
 Once a word is (almost completely) worn down, in extreme cases to a single vowel (aqua => eau => 'o'), it will commonly be recombined with specifications (eau-mineral) and ultimately replaced with specifications, grammatical variants, different roots or reset to older versions of the words roots. It can also be re-imported through (un)grammatical variants of neighbor languages.  
 
-# ablauts  
+# ablauts
 While ablauts in nouns are often free and devoid of semantic patterns, ä,ö,ü,y sometimes derive from clusters (ag/ar…)  
 
 kh θ th => real sound change!  

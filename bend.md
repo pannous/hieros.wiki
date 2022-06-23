@@ -1,5 +1,7 @@
 [[bind]] [[band]] [[wend]]  
 
+𓄲 𓄳 𓄴 𓄵 𓄶 𓄷
+
 𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm (verb and noun)  
 𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake (verb and noun)  
 

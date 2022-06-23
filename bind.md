@@ -1,5 +1,7 @@
 # bind  => [[band]]  wend
 
+𓄲 𓄳 𓄴 𓄵 𓄶 𓄷
+
 bind < bin.[[do]] < bi [[2]] ⇔ combine [[part]]ner but very productive root on its own ⇔ [[box]] [[pack]]  
 
 Akk. ebēţu ‘bind’  

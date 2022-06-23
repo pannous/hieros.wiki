@@ -15,10 +15,10 @@ Wanderwort
 
 Select targeted languages  
 
-    Arabic: كَمُّون‎ m (kammūn)  
+    Arabic: كَمُّون m (kammūn)  
 
-        Egyptian Arabic: كمون‎ m (kammūn)  
-        Moroccan Arabic: كمون‎ (kamūn)  
+        Egyptian Arabic: كمون m (kammūn)  
+        Moroccan Arabic: كمون (kamūn)  
 
     Armenian: քիմիոն (hy) (kʿimion), չաման (hy) (čʿaman)  
     Bulgarian: кимион m (kimion)  
@@ -43,7 +43,7 @@ Select targeted languages
         Ancient: κύμινον n (kúminon)  
         Mycenaean: 𐀓𐀖𐀜 (ku-mi-no)  
 
-    Hebrew: כמון‎ (he) m (kamon)  
+    Hebrew: כמון (he) m (kamon)  
     Hindi: ज़ीरा (zīrā), जीरा (hi) (jīrā)  
     Hungarian: kömény (hu), római kömény (hu)  
     Ido: kumino (io)  
@@ -59,7 +59,7 @@ Select targeted languages
     Maltese: kemmun m  
     Mongolian: гоньд (mn) (gonid)  
     Norwegian: karve (no), spisskarve, spisskummen  
-    Persian: زیره‎ (fa) (zire)  
+    Persian: زیره (fa) (zire)  
     Polish: kmin rzymski (pl) m  
     Portuguese: cominho m  
     Romanian: chimion (ro) m  
