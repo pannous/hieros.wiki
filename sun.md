@@ -41,6 +41,7 @@ R ⵕ ⵔ Ra 𓇳 日
 [[𓇳]] RaSul Rays ruz (days) ray ri 日  
 [[𒀭]][[𒊹]] [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) austral astra star vs [Nippur](https://en.wikipedia.org/wiki/Nippur)  
 
+[[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star <> [[sun]]
 
 Solar:  
 [[𓇳]]  सौर saur ⇔ star  

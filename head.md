@@ -1,3 +1,4 @@
+capital > Haupt > head
 
 𓂧 𓊪 𓏏 𓋴 𓁶 | headgear | chapits capital cephal caput *kaput 𐌷𐌰𐌿𐌱𐌹𐌸 > Haupt > hēafod > Hööft > hoofd > head  
 [[𓁶]] 1. Top ᵗSchopf Zopf Schöpfer [Cover](cover) cephal Kopf  
@@ -7,5 +8,5 @@
 
 
 
-ϫⲱϫ , ⲁⲛϫⲱϫ , ϫⲁϫ- 	 	head, capital  
+ϫⲱϫ , ⲁⲛϫⲱϫ , ϫⲁϫ- 	 	head, capital 𐌷𐌰𐌿𐌱𐌹𐌸 Schopfs <> djvd dutt djead > head
 

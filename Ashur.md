@@ -1,8 +1,9 @@
-# Ashur ⇔ [[Shar]]  
+# Ashur Assur ⇔ [[Shar]]
 
 𒀭𒊹 Aššur  
-
+𒀭𒀸𒋩 Assur   
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
+Assyria Syria
 
 𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒃻 𒋩 𒉻 šar Ašur [[Ashur]] 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
 

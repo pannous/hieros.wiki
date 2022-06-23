@@ -1,6 +1,8 @@
 nam nämliche(s) : this ⇔ name  
 
-𒉆𒁉𒂠 nam bi.še₃ = nämlich = because of this  
+𒉆 > 𒉅
+
+𒉆 𒁉𒂠 nam bi.še₃ = nämlich = because of this  
 
 𓈖𓆑𓄿 	那 nà  นั่น nán = 𓆑  QED  
 𓈖𓍇𓏌𓅱  nämlich-diese √nehmen = 𒉆 nam  

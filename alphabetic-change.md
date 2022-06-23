@@ -1,4 +1,4 @@
-# alphabetic change  
+# alphabetic change
 
 wholesale shift of phonetic sign interpretation  
 
@@ -10,6 +10,8 @@ While this does not have too many repercussions on the vocabulary (yet), such ch
 This precondition is exuberated in reconstructed liturgal languages. In isolated alphabets (such as Armenian ) such changes can remain undetected for a long time.  
 
 Fortunately grammarians give hints when and when not such changes occured. If grammarians clearly and unmistakenly lable a character as vowel, its possible consonatic ancestry is lost at that stage. Such sources would lose all meaning if there is any chance that they were altered in the process of scribal copying: If Aristoteles original grammar was copied by monks 1000 years later they would surely imprint their own bias onto the original work. Only literally original sources can be consulted.  
+
+Alphabetic Change can often be traced back through ancestral alphabets and historic contexts. On the other hand, alphabetic changes can reflect back on ancestral alphabets so that the 'errors' of modern scholars extend to previous alphabetic, perpetuating modern readings to false reconstructions of older readings. The comparative method can reveal relative connections better than absolute positions of millenium old linguistic constellations.
 
 Known cases of alphabetic change:  
 [[𓎡]] ⋍t > k (probably)  

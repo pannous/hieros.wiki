@@ -16,6 +16,8 @@ K [𓎡](𓎡) > Ϭ c > σ s
  kú/GU7 [[𒅥]] kau : eat אָכַל  
  kim [[𒁶]] [[Kin]], [[com]]  
 
+𓂓 KA 𒋡 KA 𒆐 kad2 𒆑  kad3 
+
 phone | sign | meaning  
 --|------|--------  
 KA	|	[[𒅗]] |  

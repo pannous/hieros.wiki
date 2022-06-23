@@ -1,6 +1,6 @@
 [𓅝](𓅝)  
 
-see [[Article]]  
+see [[Article]] [[𓅮]] of [[who]] which  
 
 𓏏𓅱 ɗaya@[[Hausa]] [[the]] (one) ⇔ [[that]]  
 𓊪𓅱/𓏏𓅱 wihin, tihin @ Berber  

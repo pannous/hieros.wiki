@@ -8,6 +8,10 @@
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓  
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
+𒌚 month 𒌓𒌍 ~ 𒌚 ITI, ITU, TI₁₀ time [[𒌓]] UTU  
+
+[[𒈬]] MU reminiscent of [tally](moon) stick 𒌍
+
 ⲉⲃⲁⲧⲉ embote sym.bⲁⲧⲉ "Iti" ⇔ white  
 ⲁⲃⲏⲧ  embnt Mond (ambi) ⇔ ebony  
 ⲉⲃⲟⲧ  embot mo't month  
@@ -48,7 +52,7 @@
 𓇺 Iah 月 yuèri ayyur [[YEAR]] yua @ Berber 曰yuē 日rì  于 Yú  
 𓇺 ⋍ 𓁹 🌝 🌚 aggur agur ayyur yua yr “sky-eye®”  
 
-# 𓇹 𓇺 mount ⇔ tell ⛰  
+# 𓇹 𓇺 mount ⇔ tell ⛰
 🌙 TAL 달 tal タtar tjahr 多 duor dyear 多 Day Taλ  
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋 🌙 TAL Teller Teil 10tel 10er 𓂌𓂍  
 ☽ dayax dags 𐌳𐌰𐌲𐍃 ⇔ day! duo 多  

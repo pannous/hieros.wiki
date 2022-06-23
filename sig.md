@@ -1,9 +1,9 @@
-# sig  
+# sig
 
 SIG	𒋝 σ sigma  
 SIG2	𒋠  
 SIG3	𒉺  
-SIG4	𒋞  
+SIG4	𒋞  síg
 SIG7	𒅊  
 SIG9	𒋛  
 SIG10	𒋧  
