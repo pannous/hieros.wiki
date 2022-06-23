@@ -2,6 +2,8 @@ Kartvelian languages belong to the [Eurasian](Eurasian) superfamily :
 
 Kartvelian languages belong to the [[Caucasian]] loanword sphere  
 
+Kartvelian belong to [[CHG]] which contributed 50% to [[Yamnaya]] ancestry and is today linked to [[PIE]] languages.  
+
 [Georgian](https://github.com/pannous/hieros/blob/master/dicts/swadesh/georgian.tsv) Pronouns  
 
 |	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  

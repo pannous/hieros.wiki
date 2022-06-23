@@ -2,7 +2,7 @@
 
 see [[Semitic]]  
 
-𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | aSiatan Semiten?
+𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | aSiatan Semiten?  
 
 
 𓇏 𓏏 𓈇 | marshland, field, country (beside town) | pasture ® / fenta vs fanta /  

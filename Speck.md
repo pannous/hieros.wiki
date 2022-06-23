@@ -1,11 +1,11 @@
 [𓆌](𓆌) Sobek  
 
-peek ⇨ spick causative ⇨
+peek ⇨ spick causative ⇨  
 𓌵 spectate ⇔ spy, späh, spick  
 
-*spéḱyeti
+*spéḱyeti  
 
-Cognates include Ancient Greek σκέπτομαι (sképtomai), Avestan 𐬯𐬞𐬀𐬯𐬫𐬈𐬌𐬙𐬌‎ (spasyeiti), and Sanskrit पश्यति páśyati
+Cognates include Ancient Greek σκέπτομαι (sképtomai), Avestan 𐬯𐬞𐬀𐬯𐬫𐬈𐬌𐬙𐬌‎ (spasyeiti), and Sanskrit पश्यति páśyati  
 
 𓌴 𓁹 𓅱 𓏥 aspect  
 𓋴 𓃀 𓇼 | surveying instrument | spectro… +++  

@@ -3,15 +3,15 @@
 War and [[peace]].  
 [[Inventions]] of 11000BC / [5300 BC Pyrenees massacre ](https://www.realclearscience.com/quick_and_clear_science/2020/02/10/archaeologists_uncover_a_7300-year-old_neolithic_massacre_in_the_mountains_of_spain.html) /  [4200 BC Croatia massacre](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0247332)  (State organized)  
 
-War between:
-Families (feuds)
-Houses  (extended feuds) house
-Nations (extended ancestry)
-Casts
-Institutions
-Ethnic groups (sharing ancestors, style, traditions, believe, religion, locations, languages etc)
-Cities (mixed groups ^^)
-States (multi-institutional, multinational organisations)
+War between:  
+Families (feuds)  
+Houses  (extended feuds) house  
+Nations (extended ancestry)  
+Casts  
+Institutions  
+Ethnic groups (sharing ancestors, style, traditions, believe, religion, locations, languages etc)  
+Cities (mixed groups ^^)  
+States (multi-institutional, multinational organisations)  
 
 •KVR>[[KUR]],[[GUERRE]] [[𓇉]]𓄿𓂝𓇋𓋳 ,war ⇔ Heer  
 [[𓇉]]𓂝𓏮[[𓅪]] gvar > [[guerre]] , [[war]], [[Gefahr]]  

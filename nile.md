@@ -1,27 +1,27 @@
 [𓈖](𓈖)  
 
-The name nile is surely related to readings of [[𓈖]] n…
+The name nile is surely related to readings of [[𓈖]] n…  
 𓈖 नाला nālā नाडी nāḍī ravine  
-𓈖 نهر nahr nāru 𐎐𐎅𐎗 nhr נהרא ܢܲܗܪܵܐ nahrā נהר nahar 𒀀𒇉 nārum  “river”
+𓈖 نهر nahr nāru 𐎐𐎅𐎗 nhr נהרא ܢܲܗܪܵܐ nahrā נהר nahar 𒀀𒇉 nārum  “river”  
 
-Other names:
-𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | «Therapy»
+Other names:  
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | «Therapy»  
 
-If biblical Pishon is identical to the nile and there exists a phonetic connection to 𓎛 𓊪 𓈘 / 𓎛 𓂝 𓊪 𓈗 there are two explanations:
+If biblical Pishon is identical to the nile and there exists a phonetic connection to 𓎛 𓊪 𓈘 / 𓎛 𓂝 𓊪 𓈗 there are two explanations:  
 
-1. 𓎛 𓊪 𓈘 has to be read in reverse, as was the case with King names: 𓈘 𓊪 𓎛 Piḫoⁿ ~ Pichon ~ Pishon  
-2. 𓎛 𓂝 𓊪 𓏮 𓈘 has to be analyzed with regional prefixes and suffixes:
- a. [Ha](ה) being a semitic article, as also used in Hiddekel •[Ha](ה)Dicle < Tigriˢ QED
- b1. The unexplained 'shon' in _may_ be a combination of endings 𓏮 𓈘 -s -on similar IE noun markers
- b2. The unexplained 'shon' in Pishon _may_ be a phonetic component 𓈘 ~ 水河 shuiⁿ ~ 江 gong Ganges kong jiang shon   
-  𓈙 ⋍ 𓏯 𓈘 𓈇 QED !?
+1. 𓎛 𓊪 𓈘 has to be read in reverse, as was the case with King names: 𓈘 𓊪 𓎛 Piḫoⁿ ⋍ Pichon ⋍ Pishon  
+2. 𓎛 𓂝 𓊪 𓏮 𓈘 has to be analyzed with regional prefixes and suffixes:  
+ a. [Ha](ה) being a semitic article, as also used in Hiddekel •[Ha](ה)Dicle < Tigriˢ QED  
+ b1. The unexplained 'shon' in _may_ be a combination of endings 𓏮 𓈘 -s -on similar IE noun markers  
+ b2. The unexplained 'shon' in Pishon _may_ be a phonetic component 𓈘 ⋍ 水河 shuiⁿ ⋍ 江 gong Ganges kong jiang shon  
+  𓈙 ⋍ 𓏯 𓈘 𓈇 QED !?  
 
-Pishon <> one of these forms for [[fish]] :
-𓃀 𓋴 𓆝 | bury | •fish <> Fuß basket pisces *ɸēskos ψάρι Fischerei <> *piťa (“food”), Sanskrit पितु (pitu, “food”)
-𓃀 𓋴 𓆝 fish <> Fuß food ὀψάριον opsárion diminutive of ὄψον ópson, “delicacy”
+Pishon ⇔ one of these forms for [[fish]] :  
+𓃀 𓋴 𓆝 | bury | •fish ⇔ Fuß basket pisces *ɸēskos ψάρι Fischerei ⇔ *piťa (“food”), Sanskrit पितु (pitu, “food”)  
+𓃀 𓋴 𓆝 fish ⇔ Fuß food ὀψάριον opsárion diminutive of ὄψον ópson, “delicacy”  
 𓃀 𓅱 𓏏 𓆜 𓏥  Butt  ⇔ 𓎛 𓃀 𓅭 𓆛 𓏥  catch (of fish and fowl)  
 𓃀 𓆛 𓅱 Barsch?  
 
 
-Pish <> Fluss *plew- “to fly, flow”  <> fluō *bʰlewH- “to overflow” possibly *bʰleh₁- “to swell, blow”
-Cognate with Ancient Greek φλέω phléō, “to abound” φλύω phlúō “to boil over”
+Pish ⇔ Fluss *plew- “to fly, flow”  ⇔ fluō *bʰlewH- “to overflow” possibly *bʰleh₁- “to swell, blow”  
+Cognate with Ancient Greek φλέω phléō, “to abound” φλύω phlúō “to boil over”  

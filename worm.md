@@ -1,4 +1,4 @@
-# [worm](https://en.wiktionary.org/wiki/worm#Translations)
+# [worm](https://en.wiktionary.org/wiki/worm#Translations)  
 
 strong PIE wanderword see [[KUR]]  
 

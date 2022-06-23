@@ -1,38 +1,38 @@
-[[𓃀]] <> bones
+[[𓃀]] ⇔ bones  
 
-𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everybody, everyone |
+𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everybody, everyone |  
 
-𓁷 𓏤 𓎟 𓀀 𓏥 𓁐 | everyone, everybody |
+𓁷 𓏤 𓎟 𓀀 𓏥 𓁐 | everyone, everybody |  
 
-𓄡 𓏏 𓏤 | belly, womb, body, sole (of foot) | 
+𓄡 𓏏 𓏤 | belly, womb, body, sole (of foot) |  
 
-𓍯 𓄿 𓃀 𓏏 𓏥 | body of the Red Crown | ro™ 𓍯 𓄿 - 𓃀 𓏏 𓏥 body 
+𓍯 𓄿 𓃀 𓏏 𓏥 | body of the Red Crown | ro™ 𓍯 𓄿 - 𓃀 𓏏 𓏥 body  
 
-𓎛 𓂝 𓄻 𓏥 | body | khorbone : Körper DE+++
-𓎛 𓂝 𓄻 𓏥 | body | thorax?
-𓎛 𓂝 𓄻 𓃒 | all people | Heer her=khAlle? ^^ kho?body ?
-𓎛 𓂝 𓄻 𓃒 | all people | Taur > Total <> troops 3
+𓎛 𓂝 𓄻 𓏥 | body | khorbone : Körper DE+++  
+𓎛 𓂝 𓄻 𓏥 | body | thorax?  
+𓎛 𓂝 𓄻 𓃒 | all people | Heer her=khAlle? ^^ kho?body ?  
+𓎛 𓂝 𓄻 𓃒 | all people | Taur > Total ⇔ troops 3  
 
-𓆓 𓏏 𓏤 | body, … | 身体	shēntǐ 生 shēng	  <> status:
-𓆓 𓏏 𓏤 | body, image, bodily form (statues) | <> 𓏏 𓅱 𓏏 𓀾 tattoo, state, statue, statute 𓏏 𓇋 𓏏 𓂇 title
-𓆓 𓏏 𓏤 | self | Sst~selbst 𓆓 𓆑 / 𓆓 𓋴 / 𓆓 𓊃  
+𓆓 𓏏 𓏤 | body, … | 身体	shēntǐ 生 shēng	  ⇔ status:  
+𓆓 𓏏 𓏤 | body, image, bodily form (statues) | ⇔ 𓏏 𓅱 𓏏 𓀾 tattoo, state, statue, statute 𓏏 𓇋 𓏏 𓂇 title  
+𓆓 𓏏 𓏤 | self | Sst⋍selbst 𓆓 𓆑 / 𓆓 𓋴 / 𓆓 𓊃  
 
-𓂝 𓏏 𓄹 | limb, member (of body) | 
+𓂝 𓏏 𓄹 | limb, member (of body) |  
 
-𓊃 𓀀 𓏤 𓎟 | everyone, everybody | sirs
-𓋴 𓂋 𓏏 𓀙 | (collective n.) body of magistrates | Syrter™ 
+𓊃 𓀀 𓏤 𓎟 | everyone, everybody | sirs  
+𓋴 𓂋 𓏏 𓀙 | (collective n.) body of magistrates | Syrter™  
 
-𓅓 𓆱 𓐍 𓏏 𓀎 | member of the bodyguard | µbody 𓅓 𓆱 - guard 𓐍 𓏏 𓀎 
+𓅓 𓆱 𓐍 𓏏 𓀎 | member of the bodyguard | µbody 𓅓 𓆱 - guard 𓐍 𓏏 𓀎  
 
-𓃀 𓅱 𓏏 𓆜 𓏥  | Butt | 
-𓃀 𓅱 𓏏 𓆛 | detest | √[[bad]]
-𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | [[𓅱]] mina
-𓆞 𓏏 𓄿 𓀐 | corpse | body <> verwest
-𓂝 𓃀 𓄏 𓏛 𓆞 𓏏 𓐎 | inter, bury | opfern ^^
-𓂝 𓃀 𓏏 𓄏 𓏛 𓆞 𓏏 𓐎 | inter corpse | obituary of cadaver 𓆞 𓏏 𓐎  <>
-𓃀 𓋴 𓆝 | bury | @ Sinuhe obsequi bestatten beerdigen pohřbít θάπτω tháptō
+𓃀 𓅱 𓏏 𓆜 𓏥  | Butt |  
+𓃀 𓅱 𓏏 𓆛 | detest | √[[bad]]  
+𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | [[𓅱]] mina  
+𓆞 𓏏 𓄿 𓀐 | corpse | body ⇔ verwest  
+𓂝 𓃀 𓄏 𓏛 𓆞 𓏏 𓐎 | inter, bury | opfern ^^  
+𓂝 𓃀 𓏏 𓄏 𓏛 𓆞 𓏏 𓐎 | inter corpse | obituary of cadaver 𓆞 𓏏 𓐎  ⇔  
+𓃀 𓋴 𓆝 | bury | @ Sinuhe obsequi bestatten beerdigen pohřbít θάπτω tháptō  
 
 
-𓃀 𓋴 𓆝 bury @ Sinuhe pohřbít θάπτω tháptō
-𓃀 𓋴 𓆝 fish <> Fuß basket pisces *ɸēskos ψάρι Fischerei <> *piťa (“food”), Sanskrit पितु (pitu, “food”)
-𓃀 𓋴 𓆝 fish <> Fuß food ὀψάριον opsárion diminutive of ὄψον ópson, “delicacy”
+𓃀 𓋴 𓆝 bury @ Sinuhe pohřbít θάπτω tháptō  
+𓃀 𓋴 𓆝 fish ⇔ Fuß basket pisces *ɸēskos ψάρι Fischerei ⇔ *piťa (“food”), Sanskrit पितु (pitu, “food”)  
+𓃀 𓋴 𓆝 fish ⇔ Fuß food ὀψάριον opsárion diminutive of ὄψον ópson, “delicacy”  

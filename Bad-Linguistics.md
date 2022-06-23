@@ -1,11 +1,11 @@
-# Bad Linguistics
+# Bad Linguistics  
 
 Opposite of [Good Linguistics](Good-Linguistics)  
 
 Bad Linguists speak of certainty and impossibilities, when in truth most etymology is a question of probability and plausibility. As with many Arabic words, etymology is often obscure, because in clusters with dozens or hundreds of related words it can be impossible to reconstruct the earliest original form(s).  
 
-No absolute truth outside mathematics
-Everything in linguistics outside the realm of epistemological corpora is conjection and surjection.
+No absolute truth outside mathematics  
+Everything in linguistics outside the realm of epistemological corpora is conjection and surjection.  
 
 In general Linguists often have very strong opinions on very weak evidence which leads to lots of unneccessary toxidity and confident rejections of facts:  
 
@@ -15,7 +15,7 @@ Linear B was universally 'proven' to be non-IE … until it was proven to be old
 
 Todo: remove polemics.  
 
-# Cautious is not bad
+# Cautious is not bad  
 
 *ʔuḏn- f  
 
@@ -27,9 +27,9 @@ Linguists have good reason to be very cautious about putative etymologies: Some 
 
 There is a gradient between words which [possibly should be connected](missing-connections) on wiktionary, but are left out because of doubt and words which should be connected but are actively rejected because of dubious arguments and "formal difficulties".  
 
-Therefore if two similar words in related languages have different but similar reconstructed roots, as is the case with flow and fluō (Latin), instead of writing "not cognate" the correct formulation should be 'not a proven cognate', or specified thus:
+Therefore if two similar words in related languages have different but similar reconstructed roots, as is the case with flow and fluō (Latin), instead of writing "not cognate" the correct formulation should be 'not a proven cognate', or specified thus:  
 
-'flow' is not cognate with Latin fluō despite similarity, UNLESS the PIE roots *plew- “to fly, flow”, *bʰlewH- “to overflow” and or *bʰleh₁- “to swell, blow” are themselves related. 
+'flow' is not cognate with Latin fluō despite similarity, UNLESS the PIE roots *plew- “to fly, flow”, *bʰlewH- “to overflow” and or *bʰleh₁- “to swell, blow” are themselves related.  
 
 For example the words for [[shame]]:  
 
@@ -146,7 +146,7 @@ Claiming a name is "purely Akkadian" when there is infinite insecureity in the p
 
 𓇋 𓃀 𓃙 𓈗 𓀜 ⇔ Ibrahim Abraham אַב aḇ  הֲמוֹן hăˈmōn [[𓏠]] WOT  
 
-# Bad Egyptology
+# Bad Egyptology  
 
 In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :  
 
@@ -170,13 +170,13 @@ Similarily, permutations may represent different states, variants or branches of
 
 
 
-# Other examples
+# Other examples  
 Garaus machen "gar austrinken" carouse ⇔ carrousel vs √[[circle]]  
 
 [[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- “to wish, love”. WRONG  
 [[𓊅]] wohnen as verb: < 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną. boun > wohn ⇔ [[being]]  
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/b%C5%ABan%C4%85 reside  
 
-flow “not cognate with Latin fluō despite similarity”
+flow “not cognate with Latin fluō despite similarity”  
 
-[[7]] seven PIE *septḿ̥ and PS *s¹abˁ- “there is no way those two are related unless we completely revise the sequence of sound changes in both families”
+[[7]] seven PIE *septḿ̥ and PS *s¹abˁ- “there is no way those two are related unless we completely revise the sequence of sound changes in both families”  

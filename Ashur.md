@@ -1,4 +1,4 @@
-# Ashur ⇔ [[Shar]]
+# Ashur ⇔ [[Shar]]  
 
 𒀭𒊹 Aššur  
 

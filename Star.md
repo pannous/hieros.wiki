@@ -7,8 +7,8 @@
 [[𒀯]] MUL multiple 3 stars (𒀯mul-triple/𒀯mul-tuple)  
 [[𒁯]] •Star DAR/TAR: 𒌋[[𒁯]] Venus:[[Ishtar]] [[Gyne]]:GÙN/gunû  
 
-4 cardinal directions
-4 [[side]]s sidere sīdus “star; constellation” <> [[set]] [[sit]] [[steh]] Stunden
+4 cardinal directions  
+4 [[side]]s sidere sīdus “star; constellation” ⇔ [[set]] [[sit]] [[steh]] Stunden  
 
 
 𓋴 𓃀 𓄿 𓇼 𓇳 sbtara star  
@@ -18,7 +18,7 @@
 𓇼 australis : south  
 𓇼 •vestra : west  
 𓇼 •vostra : east  
-𓇼 nostra?
+𓇼 nostra?  
 
 𒀭𒅗𒁲𒈾𒋫 Ištaran  
 

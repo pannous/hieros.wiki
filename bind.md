@@ -1,16 +1,16 @@
-# bind  => [[band]]  wend
+# bind  => [[band]]  wend  
 
-𓄲 𓄳 𓄴 𓄵 𓄶 𓄷
+𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
 bind < bin.[[do]] < bi [[2]] ⇔ combine [[part]]ner but very productive root on its own ⇔ [[box]] [[pack]]  
 
 Akk. ebēţu ‘bind’  
 
-𓅡𓎡𓀀 Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ- peg pick => spike
-baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτρον (báktron, “staff, walking stick”). Related to beak. 
+𓅡𓎡𓀀 Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ- peg pick => spike  
+baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτρον (báktron, “staff, walking stick”). Related to beak.  
 
-पाशयति pāśáyati
-pactum (“settlement”)
+पाशयति pāśáyati  
+pactum (“settlement”)  
 
 92  本   ben3    BAND √ BIND     BIN√/roots or stems of plants/origin/source/this/the current/root/foundation/basis/(a measure word) běn:本:⿻木一 mù yī  
 858 编   bian1   BIND BAND   weave/plait/organize/group/arrange/edit/compile/write/compose/fabricate biān:编:⿰纟扁 mì biǎn  

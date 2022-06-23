@@ -1,6 +1,6 @@
 https://en.wikipedia.org/wiki/Northeast_Caucasian_languages NOT PIE (mountain, little Dagestan coast) ≠  
 https://en.wikipedia.org/wiki/Northwest_Caucasian_languages SOME PIE (mountain and Abkhazia)≠  
-https://en.wikipedia.org/wiki/South_Caucasian_languages  VERY PIE  [[Georgian]] [[Kartvelian]] 
+https://en.wikipedia.org/wiki/South_Caucasian_languages  VERY PIE  [[Georgian]] [[Kartvelian]]  
 https://en.wikipedia.org/wiki/Kartvelian_languages  
 https://github.com/pannous/hieros/blob/master/dicts/swadesh/caucasian.tsv  
 
@@ -18,7 +18,7 @@ Verb suffix -та do [[𓂡]] -дан -dən tun
 Verb suffix -а -ːə -ə ⋍ -er -en -ω -o  
 
 Caspic Caspian Northeast_Caucasian_languages  
-“Not descendants of Neolithic farmers” Bulayeva 2003b (slightly revised?)
+“Not descendants of Neolithic farmers” Bulayeva 2003b (slightly revised?)  
 Verb/Noun prefix ɑpʰ- abstract [[bu]]-! ubiquitous  
 Verb suffix -ɑrɑ -rɑ ⇔ -ier -er [[𓂻]]  
 
@@ -29,7 +29,7 @@ Verb prefix ʃɛ- se- 𓇉 - mutual [[causative]] ?
 Verb prefix სანა- sana- შენ ʃɛn- syn- ?  
 Verb prefix mɔ- m- im- [[µ]]- [[ma]]-  miɑ- miɛ-  
 Verb suffix -ება -ɛbɑ аҧ- ɑpʰ- up- ab- аҧы- epi- -[[ba]] -ɛbs [[opus]] -[[𓈐]] pass -ubis bist > -be -va -vis > -ავს -vs -is  (-dis?)  
-Noun suffix -li მატყლი Tüchle ⇔ -erle -[[al]] ⇔ ler 
+Noun suffix -li მატყლი Tüchle ⇔ -erle -[[al]] ⇔ ler  
 Adjective suffix -li -ly  -tʰɛli -del (of,like)  qˀvitʰɛli quittelig (yellow)  ʃɑvitʰɛli schwatt  
 
 itˀqˀvis    out.qvis  𐌵𐌹𐍃𐍃 𐌵𐌹𐌸𐌰𐌽 say!  

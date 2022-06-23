@@ -1,8 +1,8 @@
-# curve ⇔ [[circle]] [[kur]][[beith]]
+# curve ⇔ [[circle]] [[kur]][[beith]]  
 
-𓄲 𓄳 𓄴 𓄵 𓄶 𓄷
+𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
-𓋴 𓄲 𓂋 | Abschrift | [[script]]
+𓋴 𓄲 𓂋 | Abschrift | [[script]]  
 
 [[𓏘]] Kerbe ⇔ curve  
 

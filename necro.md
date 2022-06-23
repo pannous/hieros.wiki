@@ -1,4 +1,4 @@
-# necro ⇔ [[negro]] [[night]] ?
+# necro ⇔ [[negro]] [[night]] ?  
 
 [[𓊻]] necropolis  
 
@@ -10,4 +10,4 @@
 
 necō => necat@Latin "he kills, he murders"  
 
-ναρκό narkó “put to sleep” [[causative]] as¬narko : 𓋴 𓋹 𓈖 𓐍 Schnörkel
+ναρκό narkó “put to sleep” [[causative]] as¬narko : 𓋴 𓋹 𓈖 𓐍 Schnörkel  

@@ -1,8 +1,8 @@
 [𓎔](𓎔) [𓇊](𓇊)  
 [[𓇇]]𓆤 HorNeith, Symbol of North  
 
-𓎔 #mḥ® mnor => norde
-𓎔 𓏏 𓅂 𓈇 𓌙 𓀀 𓏥 mḥtj > northerner
+𓎔 #mḥ® mnor => norde  
+𓎔 𓏏 𓅂 𓈇 𓌙 𓀀 𓏥 mḥtj > northerner  
 
 𓋋 Neith 𓋌 MaNeithu  ⇔ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun  
 𓋋 Neisse North 𓋌 harnes! IO.Hannes?  

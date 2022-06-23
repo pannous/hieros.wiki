@@ -1,2 +1,2 @@
-[[𓉼]] #ꜥꜣ augere a'grow vergrößern
-[[𓉻]]
+[[𓉼]] #ꜥꜣ augere a'grow vergrößern  
+[[𓉻]]  

@@ -6,8 +6,8 @@
 𒉺𒀪𒄯 pa-aḫ-ḫur /paḫḫur/ fire  
 𒉺𒄴𒄯 paḫḫur pyro, fire, fever πῦρ (pûr), Old Armenian հուր (hur),  Tocharian B puwar  
 
-𓍑 ⋍ 𓍒  🔥 Feu' pyr' fire 𓄿 𓆑 𓂋 𓇋 𓇋 'fry faire (drill)
-𓍑 ⋍ 𓍒 𒉋 PEL pyro brazier 𒉋 BIL 불 bul, ACHTUALLY: phyr! 
+𓍑 ⋍ 𓍒  🔥 Feu' pyr' fire 𓄿 𓆑 𓂋 𓇋 𓇋 'fry faire (drill)  
+𓍑 ⋍ 𓍒 𒉋 PEL pyro brazier 𒉋 BIL 불 bul, ACHTUALLY: phyr!  
 𓃀 𓂋 𓃀 𓂋 𓊮 | boil | vs burn फोड़ा phoṛā 𑀨𑁄𑀟 phoḍa फुंसी phunsī pustola פוּרוּנְקֶל furúnkel furie [[doubling]]  
 
 Caucasian Hungarian Manchu Dravidian  

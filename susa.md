@@ -1,7 +1,7 @@
 Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible  
 
 𒂞	EREN Iran < Elam  
-𒂞	𒋁	ŠEŠ4 ~ ŠEŠ2 Susa < ZATU-499 (proto-cuneiform)  
+𒂞	𒋁	ŠEŠ4 ⋍ ŠEŠ2 Susa < ZATU-499 (proto-cuneiform)  
 
 
 Susa known as Royal City  

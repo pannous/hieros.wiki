@@ -1,4 +1,4 @@
-# ben
+# ben  
 
 verb suffix (reanalysed ⇨ -en)  
 verb suffix 1. person singular ⋍ Ich bin  

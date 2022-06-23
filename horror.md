@@ -1,1 +1,1 @@
-𒋫𒊒𒄴𒍣 • (ta-ru-ḫu-zi) to overpower, *terror?
+𒋫𒊒𒄴𒍣 • (ta-ru-ḫu-zi) to overpower, *terror?  

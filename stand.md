@@ -47,7 +47,7 @@ sitz [[sit]] [[set]] [[stand]] [[cess]] [[cede]] a-[[stanza]]
 
 note the [[𒁁]] ziz ⋍ 𒊺𒁉𒄿 šepí šap [[𒁁]] ⋍ [[𒍗]] bad/pod [[𓃀]] determinant  
 
-# stand
+# stand  
 astonishing [[PIE]] [[superroot]] with many familiar branches  
 [STEH](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/steh%E2%82%82-)  
 Stau **stay** στοᾱ́ stoā́ stand  
@@ -133,5 +133,5 @@ Stunde vs dhoura:
 
 
 
-𒌶 𒋀 [[𓌢]] URIN / ŠEŠ “standard” <> (adels) Stand status rank     
-𒂞	𒋁	EREN ŠEŠ2 Elam / Susa 
+𒌶 𒋀 [[𓌢]] URIN / ŠEŠ “standard” ⇔ (adels) Stand status rank  
+𒂞	𒋁	EREN ŠEŠ2 Elam / Susa  

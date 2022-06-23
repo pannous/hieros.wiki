@@ -1,6 +1,6 @@
-## Traces of Old Egyptian in Eurasian languages
+## Traces of Old Egyptian in Eurasian languages  
 
-### Historical Context
+### Historical Context  
 
 To linguists in the 19th centuries, it came as a revelation when they discovered that the old Persian and Sanskrit words for family members were virtually identical to [European](PIE) variants:  
 
@@ -53,7 +53,7 @@ Varna King, Romania ⋍4000BC [R1b-V88](PIE)
 Only recently has the Caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artifacts from Sumer than the rest of the whole Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. The Maykop culture united two genetically distinguishable clusters which may have given rise to a Sprachbund.  
 
 
-# Inventions
+# Inventions  
 
 Central to the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) were a bag of [inventions](inventions), including metallurgy, brewing, proto-writing, kingship and the sail boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first carts pulled by bulls, donkeys or horses appeared about the same time.  
 Trade exploded in the so called [secondary products revolution](https://en.wikipedia.org/wiki/Secondary_products_revolution): Industrial milk, wool wheel and wine production, the first leather shoes in Europe and Armenia…  
@@ -85,7 +85,7 @@ If nothing else, the little introduction above demonstrates how well the world w
 
 Here, we investigate how deeply the roots go and how the Egyptian system, its [cosmology](cosmos) and language are intertwined with our own:  
 
-# Hieroglyphics and Alphabets
+# Hieroglyphics and Alphabets  
 
 The Egyptian Hieroglyphic writing system started as a syllabary[➾](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [determinants](Determinants) (like [𓈉](𓈉) for land).  
 
@@ -95,7 +95,7 @@ Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) 
 
 Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons with the derived Coptic and demotic languages, as well as comparisons to Greek and Semitic languages.  
 
-# The Egyptian 'Alphabet'
+# The Egyptian 'Alphabet'  
 
 Open collection of most frequent signs  
 
@@ -140,7 +140,7 @@ With this alphabet, which linguist deciphered 200 years ago, and which received 
 
 One cognate match might be coincidence, especially one with so few syllables, a whole cluster of words hints at connections which need refreshed investigations:  
 
-# [[preserved]] roots
+# [[preserved]] roots  
 
 We subscribe to the [idea](Eurasian) that central words of frequent use and large semantic clusters have a much lower probability of mutating than other words, similar to ultra-conserved genes. Especially if they are codefied as those words that had a glyph of their own.  
 
@@ -164,7 +164,7 @@ Since the vocalization of Egyptian linguistic material from pre-Coptic times is 
 
 Even the pronunciation of some characters as vowels, which in the vast majority of cases lacks authenticity, was not sufficient to ensure that, for example, only those phonetic sequences would occur in the transcription that could have been used effortlessly by scholars of Romanesque, Slavic, Semitic or Germanic tongues.  
 
-# Order in chaos
+# Order in chaos  
 
 Sumerian / Akkadian cuneiform is notorious for having sometimes half a dozen reconstructed and assumed readings for a single sign. Fortunately, in Egypt, there are fewer signs with ambiguous readings, which makes interpretation much less arbitrary, and much less error-prone.  
 

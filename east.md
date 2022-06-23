@@ -2,11 +2,11 @@
 
 𓏏 𓋁 𓏮 | east, eastern, left-hand, the East | 1. the East 2. [[Thai]] side  
 
-𓇿 𓅨 𓋫 | larboard | αριστερό aristeró ≠ stern ≠ starboard !
-𓋫 𓍿 𓏏 𓈉 | Asiatics | ἀριστερός aristerós easter [[East]] “left” 
-𓉻 𓂝 𓄿 𓄿 | Asiatic | Achaeans , Achaear, Aegear Αἰγαῖος <> αἶγες aîges, “waves” 
-𓉻 𓂝 𓄿 𓏜 | greatness |  ἄριστος áristos, “best” <> aristocracy
-𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | AʳSiatan  שָׂטָן satán <> opponents
+𓇿 𓅨 𓋫 | larboard | αριστερό aristeró ≠ stern ≠ starboard !  
+𓋫 𓍿 𓏏 𓈉 | Asiatics | ἀριστερός aristerós easter [[East]] “left”  
+𓉻 𓂝 𓄿 𓄿 | Asiatic | Achaeans , Achaear, Aegear Αἰγαῖος ⇔ αἶγες aîges, “waves”  
+𓉻 𓂝 𓄿 𓏜 | greatness |  ἄριστος áristos, “best” ⇔ aristocracy  
+𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | AʳSiatan  שָׂטָן satán ⇔ opponents  
 
 
 𓅱 𓃀 𓈖 𓇳 | rise| levānte “raising” (sun) ⇔ vaunt  La Venus 𓃀 𓈖 𓇳 ⇔ [[phoenix]] 𓊃 𓎡 𓂋 𓏮 𓅆  

@@ -28,8 +28,8 @@ Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > [[e
 In it's old reading 𓏌 nur > urn 𓏌 it reads as :  
 𓏌𓎡[[𓍢]] urnkwo > anaku 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי ʾānôḵî 我 ngo5 and Phoenician 𐤀𐤍𐤊 ʾnk 𐤀𐤍𐤊𐤉 ʾnky “I” 𓇋𓀀 𒁹𒆪 Ĩku  
 
-𓈖 𓏏  [[ANTE]] in Pronouns
-𓈖 𓏏 𓆑   ntof m, nətta m @ Tarifiyt Berber 
+𓈖 𓏏  [[ANTE]] in Pronouns  
+𓈖 𓏏 𓆑   ntof m, nətta m @ Tarifiyt Berber  
 𓈖 𓏏 𓋴     ntos f, nəttaŧ f @ Tarifiyt Berber  
 
 Astonishingly the second person is perfectly attested in [[Gothic]]: [𓎡](𓎡)𓏏𓍢 [[𐌾]]𐌿𐍄 ᵏyou-two  

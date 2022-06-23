@@ -1,8 +1,8 @@
-# set
+# set  
 
 ⇨ sit steh ST  
 
 𓋴 𓈎 𓌇 set up …  
 𓋴 𓍊 𓏛 set in order, settle (endowment), confirm  
 
-𒀭𒈹[[𒋝]]  SIG setting [[Venus]] Evening Star
+𒀭𒈹[[𒋝]]  SIG setting [[Venus]] Evening Star  

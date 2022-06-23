@@ -1,34 +1,34 @@
-4 cardinal directions, steerings
+4 cardinal directions, steerings  
 
-sides sidere  sīdus “star; constellation” directions dīrectus dīrigō “lay straight; direct; distribute”
+sides sidere  sīdus “star; constellation” directions dīrectus dīrigō “lay straight; direct; distribute”  
 
-1. 𓇼 •vostra : east   first αριστερό aristeró erst [[proto]] larboard “port” (left)
-2. 𓇼 australis : south zweit 𓋴 𓏃 𓈖 𓏏 𓊛 sunder sudan
-3. 𓇼 •vestra : west  third droit right crc starboard tribordo dritta! 
-4. 𓇼 nostra? : north tetra
+1. 𓇼 •vostra : east   first αριστερό aristeró erst [[proto]] larboard “port” (left)  
+2. 𓇼 australis : south zweit 𓋴 𓏃 𓈖 𓏏 𓊛 sunder sudan  
+3. 𓇼 •vestra : west  third droit right crc starboard tribordo dritta!  
+4. 𓇼 nostra? : north tetra  
 5. 𓇼 “ether”  𐌀𐌉𐌈𐌕𐌓𐌀 𓄿 𓊃 𓂋 𓏏 𓇯 aiθtra† αἰθήρ, αἰθέρος aithḗr aithéros  
 
-Four 2+2 [[side]]s [[𒂡]] festivals or aspects of [[Venus]] [[Ishtar]] [[𒀭]] [[𒈹]]
+Four 2+2 [[side]]s [[𒂡]] festivals or aspects of [[Venus]] [[Ishtar]] [[𒀭]] [[𒈹]]  
 
-𒀭𒈹𒉣   NUN noon : visible aspect of [[Venus]] at zenith 𓄋 𓏏 𓏤  at noon, morning and evening
-𒀭𒈹𒆳   KUR secret invisible aspect of Venus at night
-𒀭𒈹𒌓  shining/rising Venus: Morning Star
-𒀭𒈹𒋝  setting Venus: Evening Star
+𒀭𒈹𒉣   NUN noon : visible aspect of [[Venus]] at zenith 𓄋 𓏏 𓏤  at noon, morning and evening  
+𒀭𒈹𒆳   KUR secret invisible aspect of Venus at night  
+𒀭𒈹𒌓  shining/rising Venus: Morning Star  
+𒀭𒈹𒋝  setting Venus: Evening Star  
 
-𓋴 𓃀 𓇼 𓏤 <> starboard ?
+𓋴 𓃀 𓇼 𓏤 ⇔ starboard ?  
 
-𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | A'Siatan ≠ Schotten scots
-𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐 | Asiatics | 
-𓋫 𓏏 𓅂 𓏥 | Asiatics | 
-𓋫 𓍿 𓏏 𓈉 | Asiatics | 
+𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | A'Siatan ≠ Schotten scots  
+𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐 | Asiatics |  
+𓋫 𓏏 𓅂 𓏥 | Asiatics |  
+𓋫 𓍿 𓏏 𓈉 | Asiatics |  
 
 
-𓇿 𓅨 𓋫 | larboard, port | αριστερό aristeró ≠ stern 1/starboard !
-𓋫 𓍿 𓏏 𓈉 | Asiatics | ἀριστερός aristerós easter [[East]] “left” 
-𓉻 𓂝 𓄿 𓄿 | Asiatic | Achaeans , Achaear, airgaier Aegear +++
-𓉻 𓂝 𓄿 𓏜 | greatness |  ἄριστος áristos, “best” <> aristocracy
-𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | AʳSiatan  שָׂטָן satán <> opponents
+𓇿 𓅨 𓋫 | larboard, port | αριστερό aristeró ≠ stern 1/starboard !  
+𓋫 𓍿 𓏏 𓈉 | Asiatics | ἀριστερός aristerós easter [[East]] “left”  
+𓉻 𓂝 𓄿 𓄿 | Asiatic | Achaeans , Achaear, airgaier Aegear +++  
+𓉻 𓂝 𓄿 𓏜 | greatness |  ἄριστος áristos, “best” ⇔ aristocracy  
+𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | AʳSiatan  שָׂטָן satán ⇔ opponents  
 
-𓏶 𓅨 𓂋 | the West | Al'Garba <> 𓅨=Guraba=RABE!!
-𓏶 𓅓 𓅨 𓂋 𓏏 | starboard (of ship) | 𓏶𓅓 astrom-board=𓅨𓂋𓏏 
-𓏶 𓅓 𓅨 𓂋 𓏏 | starboard (of ship) | 右舷 yòuxián
+𓏶 𓅨 𓂋 | the West | Al'Garba ⇔ 𓅨=Guraba=RABE!!  
+𓏶 𓅓 𓅨 𓂋 𓏏 | starboard (of ship) | 𓏶𓅓 astrom-board=𓅨𓂋𓏏  
+𓏶 𓅓 𓅨 𓂋 𓏏 | starboard (of ship) | 右舷 yòuxián  

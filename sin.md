@@ -1,4 +1,4 @@
-# 𒀭𒌍 sin
+# 𒀭𒌍 sin  
 
 𒌍 (ušu₃ /ušu/) thirty, 30  
 𒐈 (eš₅ /eš/, “three” + 𒌋 (u, “ten”, i.e. 3×10  

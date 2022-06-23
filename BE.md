@@ -1,4 +1,4 @@
-# BE
+# BE  
 
 From Proto-Indo-European *bʰuH-  
 

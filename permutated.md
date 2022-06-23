@@ -1,4 +1,4 @@
-# permutated
+# permutated  
 
 Many words of Egyptian have matches in Semitic and PIE languages if one allows for reverse right-to-left reading of the signs. These are not neccessary to assert broad matches in the dictionary and might be due to [[chance]], but since permutation is a proven mechanism of language evolution, and some forms migth factually (but unprovably) be related through permutation, we leave them here. In any case they can serve as mnemonics.  
 
@@ -21,10 +21,10 @@ An extended class is permutation
 𓈙 𓂋 𓏏 𓂉 𓄹 | nose | srut/snut 𓈙 𓏏 𓂋 𓂉 𓄹 sudur @ basque  
 
 𓅓 𓍑 𓏏 𓍐  Meißel إِزْمِيل ʾizmīl (chisel)  
-𓂋 𓂞 𓅓 𓄣 𓏤 | determine | 𓂞 𓂞 𓂋 𓅓 𓄣 𓏤 
-𓂋 𓂞 𓂝 𓏤 𓈖 | give a hand to, help | reich arm an <> 𓂝 𓏤 𓂞 𓂋 עדר adar aider guarder “help”  
+𓂋 𓂞 𓅓 𓄣 𓏤 | determine | 𓂞 𓂞 𓂋 𓅓 𓄣 𓏤  
+𓂋 𓂞 𓂝 𓏤 𓈖 | give a hand to, help | reich arm an ⇔ 𓂝 𓏤 𓂞 𓂋 עדר adar aider guarder “help”  
 
 𓊍 טיפס tipés step 𓊨𓃀𓂾 @ tip, top (climb)  
-𓊍 טיפס tipés t.pas pass 
+𓊍 טיפס tipés t.pas pass  
 
-𓋴 𓅱 𓏏 𓊡 | force (of wind) | swath <> Sturm 𓋴 𓏏 𓅱 𓊡 Wind-Stoß
+𓋴 𓅱 𓏏 𓊡 | force (of wind) | swath ⇔ Sturm 𓋴 𓏏 𓅱 𓊡 Wind-Stoß  

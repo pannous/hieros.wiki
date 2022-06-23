@@ -1,8 +1,8 @@
 see [[susa]] Todo: restore from git!?!?  
 
-𒋁 ŠEŠ2 Susa
-𒂞 ŠEŠ4  Susa 
-𒂞 EREN Iran / Elam 
+𒋁 ŠEŠ2 Susa  
+𒂞 ŠEŠ4  Susa  
+𒂞 EREN Iran / Elam  
 
 Elam /ˈiːləm/  
  Linear Elamite: ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ha-ta-m-ti.jpg/180px-Ha-ta-m-ti.jpg) Hatamti  

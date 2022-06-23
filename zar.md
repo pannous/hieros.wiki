@@ -2,7 +2,7 @@
 
 [[𓀻]] chair 🪑 •sher 𒊭 ša  
 
-ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen Horus hier? •[[Sir]] (ⲟ=𐤏) <> Zar [[syrer]]
+ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen Horus hier? •[[Sir]] (ⲟ=𐤏) ⇔ Zar [[syrer]]  
 
 
 𒊬[[𒊑]] šar-ri [[shar]]:king ([[𒋗]][[𒉡]] šu-nu [[sein]]/their )  

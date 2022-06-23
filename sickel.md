@@ -1,4 +1,4 @@
-sic! => [[sickle]] todo delete!
+sic! => [[sickle]] todo delete!  
 
 [𓌛](𓌛)  
 [𓌜](𓌜) scimitar [[sword]] ?  

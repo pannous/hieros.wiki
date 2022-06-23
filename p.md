@@ -4,7 +4,7 @@
 
 ⰱ 𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  
 
-[[հ]]
+[[հ]]  
 
 sound | sign | meaning  
 --|------|--------  

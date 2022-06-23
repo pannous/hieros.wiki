@@ -43,6 +43,6 @@ carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp
 𓇋 𓂋 𓊪 𓏊 𓏥 irvine wine  
 𓇋 𓂋 𓊪 𓏉|| wine |•phth-r-p water-ruby Rubin>irvine>wine  
 
-𓋴 𓆑 𓏏 𓏊 | oil, conifer resin ? | Saft sāp “amber, resin, pomade” 
+𓋴 𓆑 𓏏 𓏊 | oil, conifer resin ? | Saft sāp “amber, resin, pomade”  
 
-𓈎 𓏇 𓇋 𓇋 𓏏 𓈓 | gum, resin | gummi™
+𓈎 𓏇 𓇋 𓇋 𓏏 𓈓 | gum, resin | gummi™  

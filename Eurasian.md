@@ -18,8 +18,8 @@ As such, Eurasian was not an actual lingua franca, but is a bag of very recogniz
 
 Our Eurasian hypothesis, which is strongly linked to neolithic and [[chalcolithic]] paleogenetics differs from:  
 
-"Eurasiatic" family, promoted by Greenberg etc
-https://en.wikipedia.org/wiki/Eurasiatic_languages
+"Eurasiatic" family, promoted by Greenberg etc  
+https://en.wikipedia.org/wiki/Eurasiatic_languages  
 
 [Eurasiatic](https://en.wikipedia.org/wiki/Eurasiatic_languages) resembles Nostratic in including Uralic, Indo-European, and Altaic, but differs from it in excluding the South Caucasian languages, Dravidian, and Afroasiatic and including Chukotko-Kamchatkan, Nivkh, Ainu, and Eskimo–Aleut. It was propounded by Joseph Greenberg in 2000–2002. Subsequently it was met with many objections by linguists (as usual).  
 

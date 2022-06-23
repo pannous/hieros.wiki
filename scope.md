@@ -1,9 +1,9 @@
-𓋴 𓐍 𓅱 𓎸 breadth : scope space = width  <?>
-𓋴 𓅱 𓊃 𓐍 𓌤 | widen, make wide, make spacious, extend (boundaries) | s'widen ?
+𓋴 𓐍 𓅱 𓎸 breadth : scope space = width  <?>  
+𓋴 𓅱 𓊃 𓐍 𓌤 | widen, make wide, make spacious, extend (boundaries) | s'widen ?  
 
-[[𓌵]] [[scope]] 𓄿 𓋴 𓐍 [[𓌴]] κοπέω skopéō inspect
+[[𓌵]] [[scope]] 𓄿 𓋴 𓐍 [[𓌴]] κοπέω skopéō inspect  
 
-=> [spectate](speck)
+=> [spectate](speck)  
 
 see [[measure]]  
 
