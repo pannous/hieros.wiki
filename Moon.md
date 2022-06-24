@@ -8,9 +8,17 @@
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓  
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
+𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)
+𒌗 סהרא sahrā
+
+
 𒌚 month 𒌓𒌍 ~ 𒌚 ITI, ITU, TI₁₀ time [[𒌓]] UTU  
 
+𓇋𓂝𓎛 𐎊𐎗𐎃 yrḫ ⲓⲟϩ ioh 𐌕𐌉𐌖𐌓 tiur [[3]] 𒌗 Itir סהרא sahrā 𒌍 moon
+
 [[𒈬]] MU reminiscent of [tally](moon) stick 𒌍
+
+
 
 ⲉⲃⲁⲧⲉ embote sym.bⲁⲧⲉ "Iti" ⇔ white  
 ⲁⲃⲏⲧ  embnt Mond (ambi) ⇔ ebony  
@@ -24,6 +32,8 @@
 𓇋 𓂝 𓎛 | moon | amunh wegen 𓂟 manu 𓇋 𓂝 𓎛 a'mount [[𓇹]] [[𓇺]]  
 𓇋 𓂝 𓎛 | moon | Khonsu wegen Kante [[𓂝]] 𓎛 चाँद camd  
 𓇋 𓎛 𓅆 | moon god | aher-mon  
+
+Montu monad "nomad" = Khonsu
 
 𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | चन्द्र candra  🌑<🌕 סהרא sahrā!  
 𓐍 𓈖 𓇓 𓅱 𓅆 | Moon-god Khonsu, tenth month of the year |  
