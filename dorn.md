@@ -2,6 +2,8 @@
 
 [[𓇮]] [[𓆰]]  
 
+𓊹 𓂧 𓍯 𓅱 𓇼 | morning star | [[dawn]]  
+
    thorn, spine   𓋴  𓂋  𓏏  𓇮  
 sarit > שית shayit +++  
 sarit > strî™ @ Kurd ⇔ dirrî™ دِڕوو dirrû  دِڕِگ dirrig  دِڕک dirrk dirk = [[dagger]]  

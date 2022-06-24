@@ -10,7 +10,13 @@ Sart זרע Saát [[𓇡]] Saat seed < śäktālye
 𓋴 𓇟 𓂋 𓂧 𓌗 | seed | Sart > [[child]]  
 𓋴 𓂋 𓂧 𓇟 | erect (monuments) | surgere surge +++ go-rise erguer-se  
 
-𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári seed 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat 
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | 𐍃𐍅𐌰𐍂𐌳𐌿𐍃 صدفة ṣadafa Schwarte > Schutz Schale™  
+
+𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári seed 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat  
+𓊃 𓏏 𓏏 𓇠 | wheat |  
+
+𓋴 𓃀 𓈖 | inseminate | sobhen schöpfen sow sehen 𐍃𐌰𐌹𐌰𐌽 √sperma ⇔  
+𓋴 𓏏 𓄝 𓂺 | impregnate, eejaculate | √seed  
 
 𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏  
 Kurdish zurryet “progeny” ⇔ ذُرِّيَّة ḏurriyya @ Arabic “progeny” ⇔ ذَرارِي ḏarārī, “children”  

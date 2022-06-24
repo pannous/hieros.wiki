@@ -22,9 +22,9 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 
 𓈖 𓏏 عندي hand-I ابتِ änti   I have, you have > انا Ene I'm  
 
-𓈖 𓏏  ANTE in [[Pronouns]]
-𓈖 𓏏 𓆑 	ntof m, nətta m @ Tarifiyt Berber 
-𓈖 𓏏 𓋴 	 	ntos f, nəttaŧ f @ Tarifiyt Berber  	
+𓈖 𓏏  ANTE in [[Pronouns]]  
+𓈖 𓏏 𓆑 	ntof m, nətta m @ Tarifiyt Berber  
+𓈖 𓏏 𓋴 	 	ntos f, nəttaŧ f @ Tarifiyt Berber  
 
 
 𓈖 𓏏  ANTE reanalysis:  
@@ -81,7 +81,7 @@ Tocharian A [nātäk](ntr) “lord” (female counterpart nāśi “queen”; cf
 앉다 [anda](ante) “to [[sit]]”  
 
 
-# di [[2]] [[anti]] [[ander]]=2 < contra
+# di [[2]] [[anti]] [[ander]]=2 < contra  
 𒀀𒁕 a-da "fight, dispute? word riddle?" ⇔ 𓂝 𓎛 𓄿 / 𓇋 𓎛 𓄿 𓂡  
 𒀀𒁕𒈫   a-da-min3 #teşētu [[2]] dash [[𒁹]] ≈  
 𒀀𒁕𒌋𒌋  a-da-min "dispute, debate" ≈  

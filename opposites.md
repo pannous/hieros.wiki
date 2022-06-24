@@ -18,6 +18,7 @@ caldus(warm) : cold
 [[top]] : tabu  
 vostok : west  ([[𓋀]]𓏏𓏏𓈉 “side” < •thide 𓏏𓏏𓈉 ⇔ tide ?)  
 drag : trag : tura (push) tear  
+slave σκλάβος sklábos : salva (solve,save)  
 day [[𒌓]] : iḍ (night)  
 zzifi f day vs zzifi m night vs  
 [[ante]] :[[anti]]  

@@ -48,6 +48,6 @@
 𓐍 𓐍 𓄈 | neck, throat | gurgel +++  𓐍𓂝𓅓𓏲𓄈𓄹 גָּרוֹן garon *geromino гъ̀рло गला galā gueille gorge  
 
 
-𓈖 𓅘 𓎛 𓈉 | Nubians | [[Negro]]s
-𓈖 𓅘 𓎛 𓃀 𓈉 | •[[Nubia]] | •Nughbia #Nḥst (sic) <> Negro
-𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | neck-bone™
+𓈖 𓅘 𓎛 𓈉 | Nubians | [[Negro]]s  
+𓈖 𓅘 𓎛 𓃀 𓈉 | •[[Nubia]] | •Nughbia #Nḥst (sic) ⇔ Negro  
+𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | neck-bone™  

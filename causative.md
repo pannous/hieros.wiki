@@ -218,6 +218,10 @@ yi tsammani 𓋴.[[ment]]
 
 ⲁ  
 
+[[ה]] ha 𓎛 <> 𓋴 nominal prefix article
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel < [[ha]]safár סָפַר 
+• 𓋴 𓃀 𓅱 𓐎    | sumbero > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎 separte סָפַר safár “count” [numbero](numbers)
+maybe double causative of • 𓃀 𓅱 𓐎 𓏛 počítat “count” <> Posten палічы́ць paličýc
 
 
 𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte,chart,card => s'crit causative [[Kraft]] ?  

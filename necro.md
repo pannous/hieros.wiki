@@ -9,3 +9,5 @@
 [[𓄫]] •Nahrt ⇔ necro 𓄫 𓏲 𓏱 (death)  
 
 necō => necat@Latin "he kills, he murders"  
+
+ναρκό narkó “put to sleep” [[causative]] as¬narko : 𓋴 𓋹 𓈖 𓐍 Schnörkel  

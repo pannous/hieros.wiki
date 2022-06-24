@@ -1,9 +1,9 @@
 [[𒌒]] UB •UP OB 𓁷 ὤψ ṓps [[opus]] < QOOPH Kopf cephal 𓁶  
 
-opus [[𓆣]] schaffe shop opera opfer operation    
+opus [[𓆣]] schaffe shop opera opfer operation  
 
-𓅡𓎡𓀀 das Pack, der Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ- peg  *bak- (“stick”)
-baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτρον (báktron, “staff, walking stick”). Related to beak. βάκτρον (báktron), βακτηρία (baktēría) •ƒpακτ <> “stick” <> pack
+𓅡𓎡𓀀 das Pack, der Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ- peg  *bak- (“stick”)  
+baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτρον (báktron, “staff, walking stick”). Related to beak. βάκτρον (báktron), βακτηρία (baktēría) •ƒpακτ ⇔ “stick” ⇔ pack  
 
 
 [[𓂓]] [[Work]]-[shop](opus) 𓇋𓇩𓊃𓉐 𓇋𓇩𓋴𓉐 Werkstatt 𓅡𓎡𓂡  

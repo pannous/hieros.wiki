@@ -47,6 +47,8 @@ Y|[𓏭](𓏭)|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 
 Z|[𓊃](𓊃)|Zone| zusam syn [𓍿](𓍿),ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑  
 Sh|[𓈉](𓈉)|Schanze|山ШшЩщ [𓆷](𓆷)swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[𓈋](𓈋)[𓈙](𓈙)  
 
+see [[π]] forms  
+
 The coherence of signs, meaning and 'cognate' sounds is striking, but if nothing else these are excelent mnemonics.  
 
 Each and every letter of this alphabet had an enormous influence on neighbouring countries and cultures.  

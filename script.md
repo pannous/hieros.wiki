@@ -12,6 +12,7 @@
 𓆓 𓂋 𓏛 𓏯 𓆑 | writing, script, title deeds | srit : script  
 𓏏 𓂋 𓇋 𓆴 𓆰 | reed | ðreed ➙ thread, draft, script, read  
 
+𓋴 𓄲 𓂋 | Abschrift | [[script]]  
 
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| δecoratre* > decorate decoratus decorare ⇔ dignity ⇔ derechia (right) *déḱos deḱ take  
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| ⋍ զարդարել zardarel 𓊃𓎡⋍zc⋍ch⋍𓊃⋍z  

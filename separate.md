@@ -5,6 +5,9 @@
 
 𓋴 𓍏 𓃀 𓄿 𓏜 | open, reveal (oneself) |  separate > sprechen? ++?  
 
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel < ha.safár סָפַר 
+sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎 separte סָפַר safár “count”
+
 While the familiar [[part]] root is ubiquitous in Egyptian, separate is much less clear:  
 The 'P' of 'separate' is missing or hidden:  
 𓆓 𓊃 𓂋 𓂡 | separate (from) |zerr? Tschüßer / 'Abschiez'  
@@ -32,3 +35,6 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 𓋴 𓐍 𓈖 𓅯 | alight, rest, dwell | cernere “to separate” ⋍ còmhnaich ⇔ shun seclude++?  
 
 𓐣 𓂝 𓏛 | be parted (of lips of wound) |  
+
+𓋴 𓐟 𓄿 𓎛 𓃃 𓄹 𓏤 | toe | إصبع القدم isbaiłqdem AR! ⋍Speiche Spalt Spreitzeh / Shabahhn (bein) / Schienbein?  
+𓊪 𓈙 𓈙 𓏴 | straddle, spread (spreizen) | 𓈙𓊪𓏴𓈙 ⋍ spreizen  

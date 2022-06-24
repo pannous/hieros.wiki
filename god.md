@@ -46,3 +46,5 @@ A54	𓀿			lying mummy
 A55	𓁀			mummy on bed  
 
 𓊹 𓄤 | the good god |  
+
+𒄴𒈨 gudu₄ god-priest, lustration priest, purification priest “pašīšum”@Akkat big-man 𒄴 ᴮAḪ ⇔ بغ bağ god  

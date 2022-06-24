@@ -6,11 +6,11 @@
 
 [[𒄞]] GUD goat / [[cattle]]  
 
-# ibex 𓃵 > 𓃲 > 𓃶
+# ibex 𓃵 > 𓃲 > 𓃶  
 𓇋 𓃀 𓏡 𓅱 𓃲 | Barbary sheep | ewe ovis  
 𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ewe / ibra ibex bock  
 
-# Bock
+# Bock  
 𓃵 ibex bok Bock באָק 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi [[goat]]  
 
 the connection between bock and bos or goat and cattle becomes apparent:  
@@ -20,9 +20,9 @@ the connection between bock and bos or goat and cattle becomes apparent:
 
 𐁁-𐀼	ai-za αἶγες •aincs [[𓋹]]𓈖𓐍  
 
-𓃶 Αἰγαῖος
-𓉻 𓂝 𓄿 𓄿 | Asiatic | Achaeans , Achaear, Aegear Αἰγαῖος <> αἶγες aîges, “waves” 
-𓉻 𓂝 𓄿 𓏜 | greatness |  ἄριστος áristos, “best” <> aristocracy
+𓃶 Αἰγαῖος  
+𓉻 𓂝 𓄿 𓄿 | Asiatic | Achaeans , Achaear, Aegear Αἰγαῖος ⇔ αἶγες aîges, “waves”  
+𓉻 𓂝 𓄿 𓏜 | greatness |  ἄριστος áristos, “best” ⇔ aristocracy  
 
 羔着 gāo-zhao koza Geiß-zoon [𓋹](𓋹) 翔  gāo-zhao2/zhe/zhu4/zhuo2  
 羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]] Semitic *gadi̯! ጃዲ ⇔ [[cattle]]  haedus <?> hēcen hoekijn  

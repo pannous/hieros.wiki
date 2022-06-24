@@ -22,3 +22,7 @@ or four u 𒌋 in two pairs 𒎙
 
 [[𓈘]] [[𓈐]] [[rod]] / [[road]]  
 [[𒈱]][[𒋞]] mall / mārga  
+
+𒋂	ŠEŠLAM  
+𒋀	ŠEŠ  
+𒋁	ŠEŠ2  

@@ -2,21 +2,21 @@ KUR international mega root cluster of urbanization (and Egyptian variants)
 
 It was of outmost importance to Indo-**Ger**manic pioneers.  
 
-[[𓊖]] √QVRt⁴ ⊕  < G-B-R كبير баир bayır 🏔 > G-R-B-ᵀ [𓅨](𓅨) > ᶜorbit 𖥕 [[𓇽]]  
+[[𓊖]] √QVRbt⁴ ⊕  < G-B-R كبير баир bayır 🏔 > G-R-B-ᵀ [𓅨](𓅨) > ᶜorbit 𖥕 [[𓇽]]  
 [[𓐍]]𓇳𓇶 [KARAD](Kurd) Kreis car عربية circle  
-[[𓏴]] cross [[χ]] [[𒉽]] ⇔ γροθ ⇔ [[Kreis]] [[𓐍]] [[kur]] [[𓊖]] !  
+[[𓏴]] cross [[𒉽]] KUR₂ [[χ]]  ⇔ γροθ ⇔ [[Kreis]] [[𓐍]] [[kur]] [[𓊖]] !  
 
 𐊨 CARIAN LETTER Q  
 𐀏 LINEAR-B SYLLABLE KA  
 𐀤 LINEAR-B SYLLABLE QE  
-[[𒉽]] Akkadian KUR (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
+𒉽 Akkadian KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 𑀓 BRAHMI LETTER KA = 4 (quarte)  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
 [[𒄯]] Ḫar  
 [[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú  
 [[𒆸]] [GUR](gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
 [[𒄥]] GUR  
-[[𒆳]] KUR 𓊖  
+[[𒆳]] KUR 𓊖 𒉽 KUR₂  
 
 The central meanings of KUR were:  
 core ⇨ grain,heart,meat,center,cover⇨...  

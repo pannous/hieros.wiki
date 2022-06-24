@@ -3,7 +3,7 @@
 
 𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark ++  
 
-𓎔 𓏏 𓇇 | Delta marshes| #mḥt mud-marsh <> [[North]] / Flood  
+𓎔 𓏏 𓇇 | Delta marshes| #mḥt mud-marsh ⇔ [[North]] / Flood  
 
 [𓈝](𓈝)𓅓𓏏𓂻 march (der Marsch)  
 

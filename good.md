@@ -1,4 +1,4 @@
-# good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏
+# good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏  
 
 𒆯 KU7 / KUD good  
 𒄞 GUD 𒋭 good #LAL  
@@ -13,8 +13,8 @@
 𓐍 𓈖 𓏛 𓄤 | good | grand ⇔ great 𓐍 𓅜 𓏏 𓏥  
 𓐍 𓈖 𓏛 𓄤 | good | [[con]][[fair]] 𓄤 𓆑 𓂋  
 
-𓉻 𓂝 𓄿 𓏜 | greatness |  ἄριστος áristos, “best” <> aristocracy <> 𓋫 𓍿 𓏏 𓈉 Asiatics
-𓅜 𓐍 𓏛 ἀρχή arkhḗ …archy 𐀀-𐀐-𐀄	a-ke-u (authority, [[power]] [[𓅢]]) κρατία kratía  [[macht]]
+𓉻 𓂝 𓄿 𓏜 | greatness |  ἄριστος áristos, “best” ⇔ aristocracy ⇔ 𓋫 𓍿 𓏏 𓈉 Asiatics  
+𓅜 𓐍 𓏛 ἀρχή arkhḗ …archy 𐀀-𐀐-𐀄	a-ke-u (authority, [[power]] [[𓅢]]) κρατία kratía  [[macht]]  
 
 𒅆𒂟 sig₅, sag₁₀ “to be good” 𒅆 𒂟 ⇔  
 𓋴 𓐍 𓅱 𓂧 𓏛 𓏥 | enrich  
@@ -28,7 +28,7 @@ great > ortho ⲁⲣⲉⲧⲏ    🇬🇷 f. goodness, virtue, valor,excellence,
 good > ğⲉⲩ > εὐ > eu ⇔ yay, joy  
 𒌵𒆤 uri-ke = uri.kid Agade / Akkat ⇔ heureka heureux 𓎛 𓊵 𓏏 𓊪  
 
-# top
+# top  
 𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb- טבא …  
 טבא ṭābā  
 טוב טוֹב tov   (to be good)  

@@ -1,5 +1,7 @@
 # safari  
 
+𓊄 𓃀 𓂻 𓏭 | travel | safari  
+
 [[causative]] of far/fahr(fair), see [[part]]  
 
 far => safari  𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 journey  ⇔ 𓍯 𓄿 𓈐 far  

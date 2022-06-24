@@ -24,6 +24,15 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 
 𓐍 𓏏 𓏏 | pluck (plants), to prey on | cut  
 
+𓋴 𓆑 𓏏 𓇋 𓇋 𓀁 | a greeting | servus/salvatio > salut ⇔ swear  
+
+𓋴 𓆑 𓏏 𓌪 | Schwert | sword  
+𓊃 𓆑 𓍿 … | schlachten | ⇔ serve  
+𓋴 𓆑 𓍿 … | Schlacht… | < svrot Schrot @ Schafott scaffold ?  
+𓋴 𓆑 𓏏 𓌪 | Schlacht… Schlachtung Schlachter Schlacht-Opfer Schlacht-Platz …|  
+𓋴 𓆑 𓏏 𓏲 𓌪 | cutting |  
+
+
 Cut < Ge[[teil]]t? Çatalhöyük = geteilter Hügel  
 
 CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut  

@@ -21,9 +21,9 @@ Coudée-turin Lineal (ruler)
 [𓍿](𓍿)[𓈖](𓈖) Zahl թիւ Teil tʿiw  
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < ha.safár סָפַר < 𐎒𐎔𐎗 spr  ++++ ⇔ Ziffer spare super sprech …? <<<  
 
-sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎  
-sumber⇔number  
-sumero⇔numero  
+sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎 separate סָפַר safár ziffero
+sumber ⇔ number  
+sumero ⇔ numero  
 
 [𓋹](𓋹) संख्या saṅkhyā अंक aṅk = $#  
 
@@ -273,8 +273,8 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 
 [𓆎](𓆎) kamm ⇔ 𒆚 kám ordinal marker  ⇔ 𓏠𓈖 gMen [Menge](Menge) ⇔ min,men ⇔ number?  
 
-𐩿	number seperator numb[𓏠](𓏠)min [moyn](moyn)  
-𐩽	word seperator (ein… / al / a…!)  
+𐩿	number separator numb[𓏠](𓏠)min [moyn](moyn)  
+𐩽	word separator (ein… / al / a…!)  
 𐩽	1  
 𐩭	5	kheth(quinq --)  
 𐩲 10	(z)ayn  
@@ -312,20 +312,20 @@ Enigma :
 
 소리다 1 2 3 Seum ᵇni da®  
 
-# 3 [[season]]s three-suns  
+# 3 [[season]]s three-suns
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 seasons of the month  
+# 3 seasons of the month
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 
-# year = 12 months à 30 days  
+# year = 12 months à 30 days
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
 ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  

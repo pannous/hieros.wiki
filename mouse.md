@@ -4,7 +4,7 @@
 
 𒉾 ποντικός pontikós pelė (lt) f, pelėnas m  
 
-𒉾 •µuš μῦς mûs mouse مشک‎ mişk ми̏ш mȉš  [[µ]] ambi  
+𒉾 •µuš μῦς mûs mouse مشک mişk ми̏ш mȉš  [[µ]] ambi  
 
 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 shrew | omo[[mes]] [[duplication]]= long vowel  
 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 shrew | minimas (mouse) musaranha  
@@ -15,6 +15,6 @@
 𓈖 𓐍 [[𓅪]] নিগনি nigoni “mouse” *𑀦𑀺𑀓𑁆𑀔𑀦𑀻 *nikkhanī  *নিঃখনিকা (niḥkhanikā, “rat” নেকনাই neknai …  
 
 
-עַכְבָּר‎ (he) m (akhbár egér  
+עַכְבָּר (he) m (akhbár egér  
 
 فار fār(at) bu.rat rodent ratolí  

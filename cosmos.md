@@ -117,3 +117,18 @@ https://en.m.wikipedia.org/wiki/King_of_the_Four_Corners
 𓉔 𓄿 𓏏 𓇯 hOrtair? ceiling⇔ciel⇔kAll ≠ parterre ≠ 𓊪𓏏[𓇯](𓇯)𓀭  
 𓉔 𓏏 𓉸 portal  
 𓋴 𓃀 𓇼 𓄿 𓉐 door ?  
+
+
+
+Families (feuds)  
+Houses  (extended feuds)  
+Nations (extended ancestry)  
+Professions  
+Institutions  
+Guilds  
+Casts  
+Ethnic groups (sharing ancestors, style, traditions, believe, religion, locations, languages etc)  
+Cities (mixed groups ^^)  
+States (multi-institutional, multinational organisations)  
+
+Uruk-period worldview: water enables agriculture and animal husbandry, thus feeding people and providing the means for them to fulfill the main duty of their existence: to feed and care for the gods.  

@@ -130,3 +130,8 @@ Stunde vs dhoura:
 [[DURA]] দাঁড়ানো (dãṛano) durmaq dayanmaq (az) stur  
 
 𓋴 𓏏 𓍯 | © hold up | √stop steh stand  
+
+
+
+𒌶 𒋀 [[𓌢]] URIN / ŠEŠ “standard” ⇔ (adels) Stand status rank  
+𒂞	𒋁	EREN ŠEŠ2 Elam / Susa  

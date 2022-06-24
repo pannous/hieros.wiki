@@ -16,6 +16,6 @@
 ⇔ [𓁷](𓁷) 𓂋 Super Ober Herr  
 
 
-ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader
+ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader  
 
-ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen Horus hier? •[[Sir]] (ⲟ=𐤏) <> [[Zar]]
+ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen Horus hier? •[[Sir]] (ⲟ=𐤏) ⇔ [[Zar]]  

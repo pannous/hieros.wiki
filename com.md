@@ -162,4 +162,4 @@ spelled out / xenotic 𓋴 𓅱 :
 𓌢 𓌢 𓏜 | associate | ᵃsysiate  
 𓌢 𓌢 𓈖 𓏛 𓏥 | associate | •associonter  
 
-𓂧 𓌳 𓇦 | bind together | δym [[sym]] δescim 
+𓂧 𓌳 𓇦 | bind together | δym [[sym]] δescim  

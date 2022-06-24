@@ -6,9 +6,16 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 𓂋 𓍿 𓀀 | humans | Rotte ⇔ род rod : 𓅱 𓎛 𓇋 𓇋 𓏏 | tribe | from PIE *(H)rodʰ-éye-ti “to give birth”  
 𓂋 𓍿 𓀀 | humans | @raj king ?  
 𓂋 𓍿 𓀀 | underlings | [[𒀴]] ARAD 𒀵 ÁRAD slaves "rats"  
+𓂋 𓍿 𓀀 | underlings | under… 𓀀 𓍿 𓂋 [[reverse]]  
+𓂋 𓍿 𓀀 | man | andro 𓀀 𓍿 𓂋 on.t.ro [[reverse]]  
+𓂋 𓍿 𓀀 [[reverse]] :  
+𓍿 𓂋 𓀀 𓁐 𓏥 | (collective n.) man, men, mankind, Egyptians | [[court]]ship "Hof"  
+𓌨 𓂋 𓅱 𓀀 𓏥 | men | Kurer Kuren [[Kurd]] Kurios Carriener @[[Kur]] @ground @quarry @Kerker @Acre ⇔ fallen?  
+𓌨 𓂋 𓀀 𓁐 𓏥 | men | underlings Κυλλύριοι кулут kulut ⇔ 𓀒 𓐍 𓂋 𓀒 | enemy |  
 
 𓂋 𓍿 | Retenu (Syria) |  
 𓊃 𓀀 | Man | Sir 𓀙 𓄊  
+
 
 
 [[ha]]man ⇔ 𓁷 Mensch ⇔ منشان menšēn “because” ⇔ [[ment]]  

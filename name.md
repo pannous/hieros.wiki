@@ -1,11 +1,18 @@
+[[𒉆]][[𒈬]]  [[NAM]][[MU]] name <> [[mot]]
+𓂋 𓈖 անուն 	àˈnun @ Armenian
 𓂋 [[𓈖]] [[𓍷]] 'Reimen' Ruhm renommiert renominated name  
 𓂋 𓈖 [[ⲣ]]ⲁⲛ (ran) (Sahidic, Bohairic Coptic) ⇔ reign  
 𓂋 𓈖 suna @ Hausa (𓂋⋍os) ⇔ [[ⲗ]][[ⲉ]]ⲛ (len) (Fayyumic Coptic)  
 𓂋 𓈖 [[ⲗ]][[ⲉ]]ⲛ (len) (Fayyumic Coptic) •le'sun 𓂋 𓈖 suna ⇔ Lesung  
 𓂋 𓈖 [[𓍷]]  Erinner.. Erinnerung [rinn](Rhein)  
-𓂋 𓈖 regnum reign raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
+𓂋 𓈖 regnum reign regency raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
 𓂋 𓈖  名 	meŋ míng (wegen 𓂋 Mund)  
 𓂋 𓈖  rememnon ⇔ remember  
+
+# name <> year
+𓂋 𓈖 𓊪 ⲣⲟⲙⲡⲓ 𓆵 𓆶 <> 𒈬 MU months, name, year, [[season]] 𒊑 demotic  rnpt 
+𓂋 𓈖 𓊪 𓅱 𓆴 𓀔 renew
+𓆵 𓆶, 𓇋 𓆵 𓇳 , 𓏏 𓂋 𓇋 𓆵 𓇳, 𓈖 𓂋 𓇋 𓆵 𓇳, 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔, 𓆶, 𓆳 regnal year ⲗⲁⲙⲡⲓ 
 
 (𓃀𓍢)𓂋𓈖𓀁 => pronoun ᴾron. ⲣⲁⲛ  [[ⲣ]]  
 
@@ -47,3 +54,12 @@ Sumero means número
 
 
 𓇋𓏠𓈖 𓇿𓈖[[𓍯]]𓍘 Amun Tanwty => Tanwetamani royal name orthography  
+
+
+
+# FAME
+There are hundreds of euphemism for this 𓂸 delicate object.  
+
+𒈬 MU wood 木	 mù [[𓄟]] <>
+𒈬 MU man's [[𓂸]] fame (vulgar) <>
+𒈬 Šatti 𓋴𓂸𓏏𓄔 (Semitic)

@@ -150,7 +150,7 @@ M-R-T > M-W-T > M-T
 
 One ubiquitous phenomenon of [[wanderwort]]s is that they exhibit reanalysis in different language families, so that it is often **impossible to establish its original etymology**, or even its original language. Quite different readings are still consitent with the assumed phonetic values of the root consonants:  
 
-[[𓐍]] [[𓆑]] [[𓂝]] 𓂬 𓏤 | fist | χούφτα ⇔ γροθιά ⇔ אגרוף ⇔ g-r-p ⇔ [[grab]]  
+[[𓐍]] [[𓆑]] [[𓂝]] 𓂬 𓏤 | fist | χούφτα ⇔ γροθιά [[𓂞]] ⇔ אגרוף ⇔ g-r-p ⇔ [[grab]]  
 
 Since much [[sound-change]] can be assumed over the three millenia of hieroglyphic history, Egyptian words cannot be subjected to _precise_ comparative linguistic analysis, but rather [[cluster-analysis]] and the observation that the number of potential cognates is much higher than random cognates would yield, thus permitting an in “dubio pro relatio” approach which is otherwise forbidden.  
 

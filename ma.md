@@ -191,4 +191,4 @@ which led to latin reading:
 [[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])  
 
 
-مَوْعِد‎ (mawʿid, “date, appointment” and Biblical Hebrew מוֹעֵד‎ (môʿēḏ, “  
+مَوْعِد (mawʿid, “date, appointment” and Biblical Hebrew מוֹעֵד (môʿēḏ, “  

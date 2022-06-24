@@ -1,0 +1,1 @@
+see [[Kartvelian]], south [[Caucasian]] and [[Maykop]]  

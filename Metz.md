@@ -1,7 +1,7 @@
-# Metz
+# Metz  
 
 [[𓍊]]  Meißel meissel ⇔ mason  
 [[𓍐]]  [[machete]]  
-[[𓌃]] mots ma.tz 𓍑 #ḏ dz.ma zimmern
+[[𓌃]] mots ma.tz 𓍑 #ḏ dz.ma zimmern  
 
-𓅓 𓍑 𓏏 𓍐  Meißel إِزْمِيل ʾizmīl (chisel)  [[permutated]]
+𓅓 𓍑 𓏏 𓍐  Meißel إِزْمِيل ʾizmīl (chisel)  [[permutated]]  

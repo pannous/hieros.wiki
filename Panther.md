@@ -6,6 +6,8 @@
 𓍋𓃀𓏲𓃮 le'panther   𓋁=lebanon,levante  
 𓋁𓃀𓏲𓄛𓏪 leopard  
 
+𓄂 𓏏 𓏤  front < [[panther]] pronto  > [[proto]]  
+
 
 𓎡𓇋𓇋𓃷𓄛 Chimpanther  vs  
 𓎼𓅱𓆑𓃷 Qoõphen Gibbon gApen Affen 𐡒𐤒 𐩤𐭒  

@@ -3,14 +3,14 @@
 
 𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
 𓈖 [[𓅘]] 𓎛 𓀏 | [[Negro]] | Nubian  
-𓈖 𓅘 𓎛 𓃀 𓄹  | neck | neck-bone™
-𓈖 𓅘 𓎛 𓃀 𓈉 | •Nubia | •Nughbiast  <> Negro.Beith ?
+𓈖 𓅘 𓎛 𓃀 𓄹  | neck | neck-bone™  
+𓈖 𓅘 𓎛 𓃀 𓈉 | •Nubia | •Nughbiast  ⇔ Negro.Beith ?  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
-𓈖 𓎛 𓊃 𓏏    | Nubia | #Nḥst  strange corruption, explainable as two components:
-𓊃 𓏏 𓐮 𓇿 𓈉 | Setia | Sudan Ta-seti “Nubia”
-𓇿 𓏏 𓐮 𓇿 𓈉 | Setiu | Ta-seti
-𓊃 𓏏 𓐮 𓇿 𓈉 𓀀 𓏼 | Setian | Sudanese Ta-setis “Nubians” Satan s ~ Opponents
-𓇿 𓈅 𓊪 𓅘 𓎛 𓋴 | Nubia | strange mix of above
+𓈖 𓎛 𓊃 𓏏    | Nubia | #Nḥst  strange corruption, explainable as two components:  
+𓊃 𓏏 𓐮 𓇿 𓈉 | Setia | Sudan Ta-seti “Nubia”  
+𓇿 𓏏 𓐮 𓇿 𓈉 | Setiu | Ta-seti  
+𓊃 𓏏 𓐮 𓇿 𓈉 𓀀 𓏼 | Setian | Sudanese Ta-setis “Nubians” Satan s ⋍ Opponents  
+𓇿 𓈅 𓊪 𓅘 𓎛 𓋴 | Nubia | strange mix of above  
 
 
 𓇑 𓃀 𓏌 𓏏 | Nekhbet (goddess) | Nekhebit patron of Upper Egypt 𓇗 ⇔ Nubia 𓋟 ?  

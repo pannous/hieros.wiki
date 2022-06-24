@@ -1,6 +1,8 @@
 [[sound shift]]  
 [[sound shift or root]]  
 
+See [[alphabetic-change]]: wholesale shift of phonetic sign interpretation  
+
 Universal vocal affinities independent of specific regional sound changes:  
 
 A : A E I O U H R l m n : ain air al aph pha va av agh  
@@ -68,7 +70,7 @@ Less often indirect sound changes occur through partners.
 N Ñ NG  ⇨ G  
 R RW WR ⇨ W [[𓍢]] root,wurzel < WRZ/RWTS •wz[[erl]]  
 Q KW W  ⇨ V (lux,lupo,wolf<georg) [[PIE]] [[peculiar]]ity  
-G [GH](fg) ⇨ F (enough)  
+G [GH](fg) ⇨ F (enough)  pheygh five  
 T δ ⇨ S  
 K C ⇨ S (centum/satem)  
 

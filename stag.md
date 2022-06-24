@@ -11,7 +11,7 @@ Ruled for many millelia.
 hǰer.os : Hirsch ⇔ hurt, Gyros?  
 
 𒀉𒇻𒅆  a₂.lu.lim; Alulim 'stag';  Ἄλωρος first 'king' whose name appears first on numerous Sumerian King Lists  
-𒀉𒇻𒅆 | stag |  𐎓𐎊𐎍 ʿyl אַיָּל‎ ayál  
+𒀉𒇻𒅆 | stag |  𐎓𐎊𐎍 ʿyl אַיָּל ayál  
 𒀉𒇻𒅆 | stag | ελάφι eláfi ἐλάφιον eláphion diminutive of ἔλαφος élaphos  
 𒀉𒇻𒅆 | stag | αρσενικό arsenikó  
 𒀉𒇻𒅆 | stag | deer > cervo > hjörtur  Hirsch  

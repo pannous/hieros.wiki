@@ -1,5 +1,9 @@
 # curve ⇔ [[circle]] [[kur]][[beith]]  
 
+𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
+
+𓋴 𓄲 𓂋 | Abschrift | [[script]]  
+
 [[𓏘]] Kerbe ⇔ curve  
 
 𓎡 𓋴 𓎡 𓋴 𓀁 | bend | cursed:curved ϥⲉⲛⲧ worm ⲁⲕⲓⲛⲟⲥ ⲁⲯⲓⲛ  

@@ -11,6 +11,10 @@ vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 
 𓇽 sphere 𓋴 𓃀 𓇼 𓏤 spircle > circle ?  
 
 
+𓋴 𓋹 𓈖 𓐍 Schnörkel  
+𓋴 𓐍 𓏏 𓌦 𓂡 | snare |  
+𓍲 𓈖 𓏌 𓅱 𓍶 | circle | [[𓍶]] Schnur  
+
 Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus “curve”.  
 Excessive PIE root *(s)ker “to cut” carve scar scrap scrape  
 
