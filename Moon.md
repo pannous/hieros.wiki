@@ -33,8 +33,8 @@
 𓇋 𓂝 𓎛 | moon | Khonsu wegen Kante [[𓂝]] 𓎛 चाँद camd  
 𓇋 𓎛 𓅆 | moon god | aher-mon  
 
-Montu monad "nomad" = Khonsu
-
+Montu monad "nomad" ≠ Khonsu
+𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | Khenzu 𒁹𒀭𒂗𒍪 Enzu 𓐍~𒀭Enzu *Kranzler consul
 𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | चन्द्र candra  🌑<🌕 סהרא sahrā!  
 𓐍 𓈖 𓇓 𓅱 𓅆 | Moon-god Khonsu, tenth month of the year |  
 𓏅 𓈖 𓏏 𓏮 𓆊 𓅆 | Khenti (a crocodile god) | ⋍ champsai ⇔ चाँद camd  
