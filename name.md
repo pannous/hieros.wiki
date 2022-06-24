@@ -1,4 +1,4 @@
-[[𒉆]][[𒈬]]  [[NAM]][[MU]] name <> [[mot]]
+[[𒉆]][[𒈬]]  [[NAM]][[MU]] name <> [[mot]] 
 𓂋 𓈖 անուն 	àˈnun @ Armenian
 𓂋 [[𓈖]] [[𓍷]] 'Reimen' Ruhm renommiert renominated name  
 𓂋 𓈖 [[ⲣ]]ⲁⲛ (ran) (Sahidic, Bohairic Coptic) ⇔ reign  
@@ -8,6 +8,9 @@
 𓂋 𓈖 regnum reign regency raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
 𓂋 𓈖  名 	meŋ míng (wegen 𓂋 Mund)  
 𓂋 𓈖  rememnon ⇔ remember  
+
+𓂋 𓈖  ism (latin os + mn ) *šim- Proto-Afroasiatic *sim- "name" [[semit]]
+
 
 # name <> year
 𓂋 𓈖 𓊪 ⲣⲟⲙⲡⲓ 𓆵 𓆶 <> 𒈬 MU months, name, year, [[season]] 𒊑 demotic  rnpt 

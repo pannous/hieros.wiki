@@ -9,6 +9,8 @@
 𒌋𒌋𒌋 many moons 𒌗 month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
 ![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
 
+[[𒈨𒌍]] meš moons
+
 # 3 [[season]]s à 4 [[month]]s 𒌗 𒌚
 𓉐 𓂋 𓏏 𓇳||the month of Peret (Winter)|Peret Partir Wintir  
 
