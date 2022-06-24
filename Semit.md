@@ -5,6 +5,20 @@ see [[Semitic]]
 𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | aSiatan Semiten?  
 
 
+Semit < Semint ?
+1. miner 
+2. moon worship amen
+3. montu = nomad
+4. 𓊃 𓃹 𓈖 𓏏 𓌕 <> 𓋴 𓄝 𓅂 𓌙 𓀀 ...!
+5. shaman 𓋴 𓅓 𓀀
+6. south? 𓋴 𓏃 𓈖 𓏏 𓊛  (exonym from anatolian, caucasian perspective)
+7. semantic semiotic? (study of signs and symbols)
+8. shem שֵׁם shém שׁ־ו־ם š-w-m *šim- *sim- اسم‎ ism, "name" [[𓂋 𓈖]] mund > [[mot]]
+
+
+ 
+Semit @ [[swamp]] שׁ־ו־ם š-w-m 𓋴 𓇐 𓅓
+
 𓇏 𓏏 𓈇 | marshland, field, country (beside town) | pasture ® / fenta vs fanta /  
 𓇐 𓅓 𓆰 | pastures, plants, herbage, vegetables, herb | 7-4-her  
 𓋴 𓅓 𓅱 𓆰 𓏥 | pastures, plants, herbage, vegetables, herbs | 𐍃𐌼𐌰𐌺𐌺𐌰  смокꙑ smoky “fig” < 𐍃𐌼𐌰𐌺𐌺𐌰𐌱𐌰𐌲𐌼𐍃 sycomore  
@@ -18,7 +32,7 @@ see [[Semitic]]
 
 𓋴 𓅓 𓀀 | a priest | Shaman++++ Semit Sumera SuMa GuMa vs MaGi  
 
-𓋴 𓅓 𓂧 𓏏 𓀀 𓏥 𓁐 | (collective n.) subjects, subordinates, compulsary labour | Semiten su[b]mit  
+𓋴 𓅓 𓂧 𓏏 𓀀 𓏥 𓁐 | (collective n.) subjects, subordinates, compulsary labour | Semiten su[b]mit
 
 𓋴 𓏃 𓈖 𓏏 𓊛 | take southward | SUND⇔SUDAN? > süden semit summit? +++  
 
