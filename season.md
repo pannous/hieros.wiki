@@ -1,5 +1,13 @@
 # 3 seasons à 4 [[month]]s 𒌗 𒌚 <> 𒌓 [[year]]
 
+𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | trime three suns
+𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
+𓏏 𓂋 𓆵 𓇳 | time, season | turn <> khuriega year
+𓏏 𓂋 𓅱 𓆵 | (dual) seasons | 
+𓏏 𓂋 𓅱 | (pl.) seasons  | 
+
+[[𒈬]] Šatti Zeit
+
 [[𒈬]] name, reign, year, season, šatti, third [[3]]
 
 𓄿 𓆷 𓐍 𓏏 𓇳 | Inundation-season | #Ꜣḫt 𓍯 𓄿 𓐍 𓇇  
