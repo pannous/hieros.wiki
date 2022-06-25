@@ -7,6 +7,8 @@
 
 [[ⲙ]] μαι ⋍ moi verb suffix ( < [[mir]] )  
 
+ma ⲙⲉⲧ- meta e.g. ⲙⲉⲧⲛⲏⲃ lordship √ 𓎟 ⲛⲏⲃ
+
 [[ⲙ]] imperative  
 [[𓂟]] < [[𓂞]] : ϯ => ϯⲙ da => [[dom]] : give me 𓂟 ⲙⲟⲓ ⲙⲁ-  
 
@@ -192,3 +194,220 @@ which led to latin reading:
 
 
 مَوْعِد (mawʿid, “date, appointment” and Biblical Hebrew מוֹעֵד (môʿēḏ, “  
+
+
+ⲙⲉⲧ- ⲙⲉⲧⲁ- matter ('über') ↔ .μός .μος .mos .μα
+	ⲙⲉⲧⲁⲗⲟⲩ 	 f. time of youth,youthfulness
+	ⲙⲉⲧⲣⲉϥϧⲁⲧⲉⲃⲁⲗⲟⲩ 	 m. child-slaying !!
+ⲙⲉⲧⲁⲧⲁⲙⲁϩⲓ 	 f. uncontrolled-ness, incontinence
+ⲁⲙⲉⲧⲣⲏⲧⲏ ↔ ⲁⲙⲉⲧⲣⲏⲧⲟⲥ 	 immense ~ aiⲯmetros +++
+ⲁⲙⲉⲧⲣⲏⲧⲏⲥ ↔ ⲁⲙⲉⲧⲣⲏⲧⲟⲥ 	 immense
+ⲁⲙⲉⲧⲣⲏⲧⲟⲥ 	 🇬🇷 adj. unmeasured,unmeasurable, immense, unnumbered,countless, exhaustless
+ⲁⲙⲉⲧⲣⲏⲧⲏ , -ⲏⲥ 	 same meaning
+ⲙⲉⲧⲁⲧϣⲁⲙⲟⲛⲓ ⲛⲧⲉⲛ- 	 f. un-controlledness, intemperance
+ⲙⲉⲧⲣⲉϥⲁⲙⲟⲛⲓ ⲛⲧⲉⲛ- 	 f. endu-rance
+ⲙⲉⲧⲁⲙⲣⲉ 	 f. art or process of baking
+	ⲙⲉⲧⲣⲁⲛⲁϥ 	 pleasing
+	ⲙⲉⲧⲣⲉϥⲣⲁⲛⲁ⳼ 	 pleasing
+ⲙⲉⲧⲣⲉϥϯⲁⲛⲁϣ 	 🇬🇷 f. a swearing
+ⲙⲉⲧⲁⲡⲁⲥ 	 f. oldness
+ⲙⲉⲧⲣⲉϥⲁⲣⲉϩ 	 f. watchfulness meta.reϥ.ape
+ⲙⲉⲧⲀⲢⲬⲎ 	 f. leadership, authority,government 1) meta.arche (matter)
+ⲙⲉⲧⲁⲥⲉⲃⲏⲥ 	 f. ungodliness, profanity
+ⲙⲉⲧⲁⲧϯⲁⲥⲟ 	 f. unrestrainedness
+ⲙⲉⲧⲁⲧ- 	 forming f. n
+ⲙⲉⲧⲁⲧⲁⲫⲉ 	 f. headlessness
+ⲙⲉⲧⲁⲭⲱ 	 f. magic +++??
+ⲙⲉⲧⲁϣⲁⲓ 	 f. number, multitude
+ⲙⲉⲧⲁϥϫⲓⲣ 	 f. greed of shamfule gain ;)
+ⲥ. ϣⲟⲙⲉⲧⲓⲙⲉϣ ⲥⲉ 	 more emphatic,contradictory, answers m/ ,d. with conditional icje or eswp , if so,if indeed,e. verily, well then, indeed,f. introduces questions
+ⲙⲉⲧϣⲁⲣⲁϩⲓ 	 f. short life   ⲁϩⲓ↔ankhⲓ !?
+ⲙⲉⲧⲁⲧⲁϭⲛⲓ 	 f. stainlessness
+ⲙⲉⲧⲣⲉϥⲃⲉⲃⲓ 	 f. outpouring
+ⲙⲉⲧ.ⲃⲉⲗⲗⲉ	 f. blind.ness
+ⲙⲉⲧⲃⲉⲣⲓ	 f. newness, youth
+ⲙⲉⲧⲃⲱⲕ	 f. servitude, slavery
+ⲙⲉⲧⲃⲁⲗ ⲙⲃⲱⲕ 	 f. eye service
+ⲙⲉⲧⲉⲃⲓⲏⲛ	 f. misery
+ⲙⲉⲧⲉⲃⲟ	 f. dumbness
+ⲙⲉⲧⲁⲧⲉⲙⲓ	 f. ignorant, innocence
+ⲉⲙⲥⲟⲃⲓ , ⲙⲉⲧⲥⲟⲃⲓ 	 	f. large needle
+ⲉⲣⲙⲉⲧⲁⲛⲓⲛ ↔ ⲙⲉⲧⲁⲛⲟⲓⲁ 	 to repent
+ⲉⲣⲙⲉⲧⲁⲛⲟⲓⲛ ↔ ⲙⲉⲧⲁⲛⲟⲓⲁ 	 to repent
+ⲉⲣⲙⲏⲧⲁⲣⲓⲟⲛ , ⲉⲣⲙⲉⲧⲁⲣⲓⲟⲛ 	 🇬🇷 m. atool or gadget used in torture
+ⲙⲉⲧⲉⲥⲓⲉ	 f. drowning
+ⲙⲉⲧⲉⲫⲗⲏⲟⲩ	 f. vanity, emptiness
+ⲙⲉⲧⲣⲉⲙϧⲉⲛⲏⲓ	 f. kinship
+ⲙⲉⲧⲣⲉϥⲑⲁⲙⲓⲉ- 	 making
+ⲙⲉⲧⲑⲓⲃⲥ 	 f. among courier's tools
+ⲙⲉⲧⲑⲟqⲧⲉϧ	 f. intercourse, society
+ⲙⲉⲧⲑⲁⲧ-	 f. confirmation
+(ⲁⲣⲉ) + ⲡⲉⲣϣⲟⲛⲁⲗ ⲡⲣⲟⲛⲟⲩⲛⲑⲙⲉⲧⲛⲁⲓⲁⲧ⳼ 	 f. blessedness
+ⲙⲉⲧⲣⲉϥⲓⲣⲓ 	 f. doing, making
+ⲙⲉⲧⲁϣⲓⲣⲓ	 f. activity, diligence
+ⲙⲉⲧⲓⲟⲣϩ	 f. sagacity
+ⲙⲉⲧⲓⲱⲧ	 f. family, fatherhood
+ⲙⲉⲧϣⲁⲣⲓⲱϯ	 f. poverty of dew
+ⲙⲉⲧⲁⲧⲕⲁϯ	 f. ignorance
+ⲙⲉⲧⲕⲁⲧϩⲏⲧ	 f. understanding
+ⲙⲉⲧⲕⲉⲣϩⲉ	 f. baldness
+ⲙⲉⲧⲕⲟⲩϫⲓ ⲛϩⲏⲧ 	 f. discourage-ornament; ment
+ⲙⲉⲧⲕⲟⲩⲣ 	 f. deafness
+ⲙⲉⲧⲕⲟⲩϫⲓ 	 f. smallness, youth
+ⲙⲉⲧⲕⲱⲗϫ	 f. crookedness
+ⲙⲉⲧⲕⲱⲧ	 m. building
+ⲙⲉⲧⲥⲁⲛⲕⲱϯ	 f. crookedness,dishonesty
+ⲙⲉⲧⲗⲁϫⲓ 	 f. impudence, persistence
+ⲙⲉⲧⲣⲉϥⲗⲉⲗⲉ ⲉⲃⲟⲗ 	 f. wanderingabout
+ⲙⲉⲧⲗⲁⲙⲁϧⲧ 	 f. gluttony
+ⲙⲉⲧⲗⲁϥⲥϩⲓⲙⲓ	 f. greed, hunger;oi nlafchimi greedy
+ⲙⲉⲧⲗⲓⲑⲟⲍⲣⲁⲫⲟⲥ 	 f. engravingliyogravoc ↔ liyogravion -engraver
+ⲙⲉⲧⲗⲏⲕ	 f. softness, freshness
+ⲙⲉⲧⲙⲁⲧⲟⲓ 	 f. soldiery, warfare
+ⲙⲉⲧϣⲁⲛⲑⲙⲁϧⲧ 	 m. compassion
+ⲙⲉⲧⲁⲧϯⲙⲁϯ 	 f. unacceptableness
+ⲙⲉⲑⲁⲓⲟ , ⲙⲉⲧⲁⲓⲱ 	 	n. carthamus,safflower
+ⲙⲉⲧⲙⲉⲑⲣⲉ 	 f. testimony
+ⲙⲉⲧⲙⲁⲓ- 	 n. love of
+ⲙⲉⲧ- , ⲙⲉⲑ- 	 	prfx. forming abstract mestwl = me[twl - tower
+ⲙⲉϣⲫⲱⲛⲓ , ⲙⲉⲧϣⲫⲱⲛⲓ 	 	mf. ulcer,nouns
+ⲙⲉⲧ	 ↔ m/t 
+ⲙⲉⲧⲁⲓⲱ ↔ ⲙⲉⲑⲁⲓⲟ 	 safflower
+ⲙⲉⲧⲁⲛⲓⲁ ↔ ⲙⲉⲧⲁⲛⲟⲓⲁ 	 repentance
+ⲙⲉⲧⲁⲛⲟⲓⲁ , -ⲛⲓⲁ , ⲙⲁⲧⲁⲛⲓⲁ 	 🇬🇷 fchange of mind or heart; repentance,regret
+ⲉⲣⲙⲉⲧⲁⲛⲟⲓⲛ , -ⲛⲓⲛ 	 repent,regret, to be sorry
+ⲙⲉⲧⲥⲟⲃⲓ ↔ ⲉⲙⲥⲟⲃⲓ 	 large needle
+ⲙⲉⲧⲫⲱⲛⲓ ↔ ⲙⲉϣⲫⲱⲛⲓ 	 ulcer
+ⲙⲉⲧⲁⲧⲙⲉⲩⲓ 	 adj. absence of thought
+ⲙⲉⲧⲣⲉϥⲉⲣⲫⲙⲉⲩⲓ 	 f. remembrance
+ⲙⲏⲧ , ϥ. ⲙⲏϯ ⲑ ⲙⲉⲧ- , ⲙⲏⲧ- 	 	thenumeral ⲯ10`
+ⲙⲉⲧϣⲟⲣⲡ ⲙ ⲙⲓⲥⲓ 	 n. right or position offirst born
+ⲙⲉⲧⲁⲧⲙⲓⲥⲓ 	 f. barrenness
+ⲙⲉⲧⲣⲉϥⲙⲟⲩ 	 f. mortality
+ⲙⲉⲧⲣⲉϥⲙⲱⲟⲩⲧ 	 m. deadness
+ⲙⲉⲧⲁⲑⲙⲟⲩ 	 f. deathlessness, im-mortality
+ⲙⲉⲧⲁⲧⲙⲟⲩϣⲧ 	 f. thoughtlessness
+ⲙⲉⲧⲁⲧⲙⲟⲩϫⲧ 	 f. unmixedness
+ⲙⲉⲧⲁⲧⲙⲡϣⲁ 	 f. unworthiness
+ⲙⲉⲧⲣⲉϥϫⲉ ⲙⲧⲁⲩ 	 f. magic
+ⲙⲉⲧⲙⲟⲧⲉⲛ 	 f. ease
+ⲙⲉⲧⲣⲉϥϭⲓⲙⲱⲓⲧ 	 f. leading,guidance
+ⲙⲉⲧⲁⲑⲙⲱⲟⲩ 	 f. drought
+ⲙⲉⲧⲁⲧⲛⲁⲓ 	 f. pitilessness
+ⲙⲉⲧ- , ⲙⲉⲑⲛⲁⲓ 	 f. pity, charity
+ϣⲁⲧⲙⲉⲧⲛⲁⲓ 	 ask pity,charity; n. one asking charity
+ϯⲙⲉⲧⲛⲁⲏⲧ 	 give charity
+ⲙⲉⲧⲣⲉϥⲉⲣⲡⲉⲑⲛⲁⲛⲉ	 :fbeneficence
+ⲙⲉⲧⲁⲑⲛⲁⲩ ⲙⲃⲟⲗ 	 f. sightlessness
+ⲙⲉⲧⲛⲁϩϯ 	 f. faith
+ⲙⲉⲧⲁⲧⲛⲁϩϯ 	 f. unbelief
+ⲙⲉⲧⲛⲏⲃ 	 f. lordship
+ⲙⲉⲧⲛⲓϣϯ 	 f. greatness, seniority
+ⲙⲉⲧⲉⲣⲛⲓϣϯ 	 f. greatness
+ⲙⲉⲧⲁⲧⲛⲟⲃⲓ 	 f. sinlessness
+ⲙⲉⲧⲣⲉϥϯⲛⲟⲙϯ 	 f. comfort, en-couragement
+ⲙⲉⲧⲛⲟⲩϯ 	 f. divinity
+ⲙⲉⲧⲙⲁⲓⲛⲟⲩϯ 	 f. godliness, piety
+ⲙⲉⲧϣⲁⲙϣⲉⲛⲟⲩϯ 	 f. god-service,piety
+ⲙⲉⲧⲛⲟϥⲣⲓ 	 f. good things
+ⲙⲉⲧⲁⲧⲛⲟϥⲣⲓ 	 adj. unprofitable-ness
+ⲙⲉⲧⲛⲁϣⲧⲛⲁϩⲃⲓ 	 f. obstinacy
+ⲙⲉⲧⲛⲱⲓⲕ 	 f. adultery
+ⲙⲉⲧⲛⲉϣⲧⲉ 	 f. roughness
+ⲙⲉⲧⲟϫⲓ 	 f. iniquity
+ⲙⲉⲧⲣⲉⲙⲣⲁⲟⲩⲏ 	 f. neighborhood
+ⲙⲉⲧⲣⲉⲙⲣⲁⲩϣ 	 f. gentleness
+ⲙⲉⲧⲣⲉⲙϩⲉ 	 f. freedom
+ⲙⲉⲧⲣⲱⲙⲓ 	 f. humanity
+ⲙⲉⲧⲣⲁⲙⲁⲟ 	 f. riches, wealth
+ⲙⲉⲧϥⲁⲓⲣⲱⲟⲩϣ 	 f. care, provi-dence
+ⲙⲉⲧⲥⲁⲃⲉ 	 f. wisdom
+ⲁⲧⲥⲃⲱ , ⲙⲉⲧⲁⲧⲥⲃⲱ 	 adj. without teaching, ignorant
+ⲙⲉⲧⲣⲉϥϯⲥⲃⲱ 	 f. teaching matter'ϥ'ϯⲥⲃⲱ
+ⲙⲉⲧⲥⲉⲃ 	 f. craftiness, guile
+ⲙⲉⲧⲥⲃⲟⲩⲓ 	 f. state of pupilage
+ⲙⲉⲧⲥⲁⲓⲉ 	 f. beauty
+	ⲙⲉⲧⲁⲧⲥⲉⲃⲓ 	 f. uncircumcisedness
+ⲙⲉⲧⲥⲏⲓⲛⲓ 	 f. physician's craft, skill,
+ⲙⲉⲧⲥⲓⲛⲱⲟⲩⲓ 	 f. robber's trade
+ⲙⲉⲧⲥⲟⲩⲧⲱⲛ 	 f. rectification
+ⲙⲉⲧⲥⲟϫ 	 f. foolishness, folly
+ⲙⲉⲧⲁⲧⲥⲟϭⲛⲓ 	 f. state of being
+ⲙⲉⲧⲁⲧⲥⲣⲟϥⲧ 	 f. lack of leisure
+ⲙⲉⲧⲥⲁⲩ- 	 f. drinking
+ⲙⲉⲧⲥⲱⲓⲧ 	 f. fame
+ⲙⲉⲧⲁⲧⲥⲱⲟⲩⲛ 	 f. ignorance
+ⲙⲉⲧⲁⲧⲥⲱⲧⲉⲙ 	 f. disobedienceeratcwtem :vbtobedisobedient
+ⲙⲉⲧⲣⲉϥⲥⲱⲧⲉⲙ 	 f. obedience
+ⲙⲉⲧⲥⲱⲧⲡ 	 f. election, choice, super-iority
+ⲙⲉⲧⲣⲉϥⲥⲱϧⲓ 	 f. weaving
+ⲙⲉⲧⲥϧⲁⲓ 	 f. writing
+ⲙⲉⲧⲥⲁϧ 	 f. skill
+	ⲙⲉⲧⲁⲧⲧⲁⲕⲟ 	 f. incorruption
+ⲙⲉⲧⲁⲧⲧⲁϩⲟ⳼ 	 f. incomprehensi-bility
+ⲙⲉⲧⲧⲟⲩⲃⲟ 	 f. purity
+ⲙⲉⲧⲣⲉϥϯⲧⲟⲧ⳼ 	 f. help
+ⲙⲉⲧⲟⲩⲏⲃ 	 f. priesthood
+ⲙⲉⲧⲟⲩⲁⲓ 	 f. unity
+ⲙⲉⲧⲟⲩⲉⲓⲛⲓⲛ 	 f. greek (language)
+ⲙⲉⲧⲟⲩⲣⲟ 	 f. kingdom
+ⲙⲉⲧⲁⲑⲟⲩⲱⲙ 	 f. foodlessness
+ⲙⲉⲧⲁⲧⲟⲩⲱϯ ⲉⲃⲟⲗ	 f. not beingseparate
+ⲙⲉⲧⲁⲧⲟⲩϫⲁⲓ 	 f unsoundness.v 
+ⲙⲉⲧⲣⲉϥϯⲫⲁϧⲣⲓ 	 f. magic, wi-zardly
+ⲙⲉⲧⲣⲉⲙⲛⲭⲏⲙⲓ 	 f. egyptiannationality or speech
+ⲙⲉⲧⲭⲣⲏⲥⲧⲟⲥ 	 f. goodness, kindness
+ⲙⲉⲧⲁⲧⲭⲣⲟϥ 	 f. guilelessness;er,rof 
+ⲙⲉⲧϥⲓⲱⲡ 	 f. reckoning
+ⲙⲉⲧⲣⲉϥϯⲱⲟⲩ 	 f. glorification
+ⲙⲉⲧϣⲁⲓⲣⲓ 	 f. concubitus
+ⲙⲉⲧⲣⲉϥϣⲱⲣ 	 f. devilry
+ⲙⲉⲧϣⲁⲩ 	 f. usefulness, propriety, mo-desty
+ⲙⲉⲧⲁⲧϣⲁⲩ 	 f. worthlessness
+ⲙⲉⲧⲁⲧϣⲁϣⲛⲓ 	 f. unattainedness
+ⲙⲉⲧϣⲁϩϣⲉϩ 	 f. harshness, severity
+ⲙⲉⲧϩⲁⲙϣⲉ 	 f. carpenter's craft,carpentary
+ⲙⲉⲧϣⲟⲃⲓ 	 f. hypocrisy
+ⲙⲉⲧⲡⲁⲧϣⲉⲗⲉⲧ 	 f. condition of
+ⲙⲉⲧϣⲉⲙⲙⲟ 	 f. condition of stranger,strangeness
+ⲙⲉⲧⲣⲉϥϣⲉⲙϣⲓ 	 f. service
+ⲙⲉⲧϣⲏⲣⲓ 	 f. sonship
+ⲙⲉⲧⲁⲧϣⲑⲟⲣⲧⲉⲣ 	 f. tranquility
+ⲙⲉⲧϣⲑⲟⲩⲓⲧ 	 f. accusation
+ⲙⲉⲧⲣⲉϥϯϣⲑⲟⲩⲓⲧ 	 f. accusation
+ⲙⲉⲧϣⲫⲓⲏϯ 	 f. modesty
+ⲙⲉⲧⲁⲧϣⲓⲡⲓ 	 f. shamelessness
+ⲙⲉⲧϣⲫⲏⲣ 	 f. friendship, community
+ⲙⲉⲧⲁⲧϣϥⲁⲓ 	 f. impatience
+ⲙⲉⲧⲉⲣϧⲁⲉ 	 f. want
+ⲙⲉⲧϧⲉⲗⲗⲟ 	 f. old age
+ⲙⲉⲧⲙⲁⲓϧⲓⲥⲓ 	 f. love of toil
+ⲙⲉⲧⲣⲉϥϣⲉⲡϧⲓⲥⲓ 	 f. suffering
+ⲙⲉⲧⲁⲧϧⲟⲧϧⲉⲧ 	 f. unquestion-ingness
+ⲙⲉⲧⲁⲧϧⲣⲉ 	 f. lack of food
+ⲙⲉⲧϧⲉⲣⲱⲟⲩ 	 f. boastfulness
+ⲙⲉⲧⲣⲉϥϧⲁⲧⲉⲃ 	 f. slaughter,murder
+ⲙⲉⲧϩⲏⲧ 	 f. unianimity
+ ⲛⲱⲛⲓ , ⲙⲉⲧ- 	 mf. stony-heartedness
+ⲙⲉⲧⲭⲁϩⲏⲧ 	 f. reason, sense
+ⲙⲉⲧⲁⲧϯϩⲧⲏϥ 	 f. heedlessness
+ⲙⲉⲧϣⲉⲛϩⲏⲧ 	 f. pity, mercy
+ⲙⲉⲧⲁⲧϩⲓⲧϥ 	 f. undauntness
+ⲙⲉⲧϩⲏⲕⲓ 	 f. poverty
+ⲙⲉⲧϩⲟⲣⲧϥ 	 f. appearance
+ⲙⲉⲧⲁⲧϩⲟϯ 	 f. fearlessness, impu-dence
+ⲙⲉⲧϩⲟⲩⲟ 	 f. abundance, superfluity
+ⲙⲉⲧϩⲟⲗⲕ 	 f. twisting ( of cord &c)
+ⲙⲉⲧⲣⲉϥϩⲱⲥ 	 f. singing
+ⲙⲉⲧϩⲱⲧⲡ 	 f. union
+ⲙⲉⲧⲁⲧⲡⲉⲧϩⲱⲟⲩ 	 f. innocence
+ⲙⲉⲧϫⲁⲓⲉ 	 f. ugliness, disgrace
+ⲙⲉⲧϫⲁϫⲓ 	 f. enmity
+ⲙⲉⲧϫⲓⲙⲓ 	 f. existence
+ⲙⲉⲧϫⲫⲓⲏⲧ 	 f. shame facedness, mo-desty
+ⲙⲉⲧϫⲱⲃ 	 f. weakness, folly
+ⲙⲉⲧⲣⲉϥϭⲛⲁⲩ 	 f. delay, sloth
+ⲙⲉⲧϭⲟⲓⲥ 	 f. lordship
+ⲙⲉⲧϫⲱⲣⲓ 	 f. strength, prowess,feat
+ⲙⲉⲧⲣⲉϥϯⲟⲩⲃⲉ 	 f. oppo-sition
+ⲙⲉⲧⲣⲉϥϯ 	 f. generosity, charity

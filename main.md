@@ -12,6 +12,8 @@
 𓏠 𓈖 𓄤 𓆑 𓂋 𓉴 𓊖||(locality) Memphis|Main Port  
 𓏠 𓈖 𓄤 𓆑 𓂋 𓉴 𓊖||(locality) Memphis|Memn-fairs (white walls) < Gemäuern-bairo  
 
+[[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ 	 m. arrest, restrain 
+
 𐌱𐌹𐌻𐌴𐌹𐌱𐌰𐌽	bιleιben	leιbe	bleiben, leave	remain  
 𐌰𐍆𐌻𐌹𐍆𐌽𐌰𐌽	ablιfnen	off-lιfne	ab√leave	remain,abide  
 𐌻𐌰𐌹𐌱𐌰	laιba	laιba	leave	remainder  

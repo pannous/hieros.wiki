@@ -1,4 +1,4 @@
-# ⋍ slaughter  
+# ⋍ slaughter
 𓋴 𓆑 𓏏 𓌪 𓀜 | slaughter | 𓆑 > lui lach  
 𓊃 𓆑 𓏏 𓌪 𓀜 | slaughter | Schnitt ⇔ [[cut]]  
 𓈙 𓂝 𓏏 𓌪 𓏥 | slaughter | 𓂝 > L (Elle)  

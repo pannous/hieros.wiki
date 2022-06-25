@@ -1,3 +1,9 @@
+𒂗 EN < [[DON]] < dornen [[thorn]] [[throne]] [[tyrant]] 𒀭𒂗
+
+𓁷 𓂋 𓇋 𓇋 𓏏 𓐡 𓂡 𓏥 | terror, dread, respect |
+𓎛 𓁷 𓂋 𓐡 | terror, dread | > horror
+𒋫𒊒𒄴𒍣 • (ta-ru-ḫu-zi) to overpower, *terror?  
+
 𓋴 𓐍 𓂋 𓇋 𓇋 𓏛 𓀀 | captain (of ship) | skhrvein > سروان sarvân > סֶרֶן séren +++ << šarawanaš ?  
 Hittite tarawanaš ⋍ šarawanaš  
 τῠ́ραννος túrannos  

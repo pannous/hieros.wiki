@@ -1,18 +1,18 @@
-# metal  
+# metal
 [[𒆬]] KU₃ [[Erz]] 𒍏+𒆬=𒍐  
 [[𓈕]] metal ma.teiln ⇔ tin?  
 [[𓌈]]  
 
 Metals are part of a syllable carousel, revolving around roots for 'shine'  
 
-# [[bronze]] ⇔ [[bright]] vs brown  
+# [[bronze]] ⇔ [[bright]] vs brown
 𓃀 𓈞 𓄑 𓍖 𓈔 𓈓  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓  
 𓃀 𓇋 𓄿 𓈅 𓈞  
 𓃀 𓇋 𓈞 𓊌  
 𓃀 𓈞 𓄑  
 
-# Erz ore  
+# Erz ore
 ἄρ ⇔ BAR ⇔ bronze  
 ORE 𓂂  
 ORE1 𓈒  
@@ -24,23 +24,23 @@ ORE3 𓃋
 
 𒆬 KU.BAR Kupfer 𒆬 ⇔ •[cure](kur) 4+4 curve corner [[𓊋]] ...  
 
-# [[copper]]  
+# [[copper]]
 [[𒆬]] KU₃ Erz 𒍏+𒆬=𒍐  (𒆬> 𒌋 ) ≠ [[𓊋]]  
 [[𓈕]] copper chop  კეპავს  kˀɛpˀ  
 [[𒆬]][[𒌓]] •KÙBAR ⇔  
 
-# silver  
+# silver
 [[𒆬]][[𒌓]] KÙ.BABBAR Silber ብሩር bərur  
 𒆬𒌓 kaspum  
 𓋠 silver, money  
 𓌈 𓋞 𓈓 | silver, money | bạc bai.jin 白銀 백은 (baegeun) ብሩር bərur  
 𓌈 𓋞 𓈓 | silver, money | plata < bright/rupa 𒆬𒌓 kaspum <<  argent արծաթ άργυρ ⴰⵥⵕⴼ cándí نگرہ  monet мөңгн  
 
-# [[gold]]  
+# [[gold]]
 𓐍 𓋴 𓋞 Kyros χρύσεος gold chryso christ:shine  
 𓋞  [[𒆬]] [[𒄀]] KU₃.GI  
 
-# [[lead]]  
+# [[lead]]
 𒀭𒈾 | anna | lead ⇔ aqua [[𒀀]] ?  
 
 𒀀 𒃼     | a-gar3    | lead | aqerloq @ Norse  
@@ -54,19 +54,19 @@ ORE3 𓃋
 …𒈖/𒁈 gar/par ⇔ կապար kapar ⇔ Blei 𓈔 Beil ?  
 
 
-# tin  
+# tin
 𒀭𒈾  an-na "tin or lead" #annaku  
 [[𓈕]] [cone](cone) [tin](tin) [𓆩](𓆩)  
 [[𓈕]] #tsa *tza *ts tsc sc  
 
-# iron  
+# iron
 𒀭𒁇  an-bar "iron" #parzillu 𒁇…  
 𒀭𒁇 𒋤  an-bar-sug4  "iron" #parzillu  
 
 𓌁 𓅓 𓅱 𓋞 𓈒 𓏥 | fine gold, electrum | al.ectrum  
 𓌁 𓅓 𓋞 𓈒 𓏥 | fine gold, electrum |  
 
-# unknown  
+# unknown
 𒀭𒋫𒋩𒊏 an-ta-sur-ra "a metal" #antasurrû  𒀭𒋫 anta=upper  
 
 

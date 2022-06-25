@@ -16,3 +16,6 @@ RE2 [[𒌷]] URU Reich
 RE6 [[𒁺]] regula regen : walk 𓃀𓂾𒁁 regel (an 𒀭)  
 RE6 [[𒁺]] kin kühn ĝen gehen ⇔ [[𓏱]] [[gone]]  (gün 𒀭)  
 RE7 [[𒁻]] rex : king,  
+
+RE- as reflexive prefix attested in
+𒌷𒁀 eri.ba erība replace  

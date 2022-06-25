@@ -6,6 +6,10 @@
 𓃀 𓆛 𓅱 Barsch?  
 𓃀 𓆛 𓅱 lox Lachs wegen legs (𓅱 dual)  
 
+ψ Ψ Poseidon
+𓈙 𓊪 𓏏 𓆡 𓄣 𓏤 | anger | spite 𓆡 spike?
+
+
 𓍑 𓄿 𓃀 𓎛 𓅱 𓂝 𓀀 | type of fisherman |  ⇔ 𓃀 𓎛 𓅱 pithcer > fisher ? <<<  
 
 𓋁 𓃀 𓈋 𓅱 𓆛 | a fish | beluga@Turk Bury…²²²  

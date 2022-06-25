@@ -1,6 +1,8 @@
 [Kur](kur) G-B-R > C-P-R Super roots  
 
-# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob  
+[[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-
+
+# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob
 
 𒋗𒌒𒁉𒌍𒊭𒀸 šu-up-pé-eš-ša-aš supreme  
 

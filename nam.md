@@ -1,4 +1,6 @@
-nam nämliche(s) : this ⇔ name  
+𒉆  nam nämliche(s) : this ⇔ name  
+
+𒉆 NAM- … -ness -ing -ung ϫⲓⲛ
 
 𒉆 > 𒉅
 

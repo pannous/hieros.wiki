@@ -13,7 +13,10 @@ Andro ἀνδράποδον andrápodon "human [feet](servant)" 𓃀 𓎛 𓏮 �
 Andere ἀνδράποδον andrápodon [Unter](nieder)tan 𓈖𓆓 𓀀 𓁐 𓏏 serf, serfs, underling  √[[nieder]]𓏏 ⇔  
 Asians 𓃘 asiamar [[𒀲]]𒋙 Imerišú asin 𓃘 ass 𓋫𓍿𓏏𓈉 Asiatics 𓉻𓂝𓅓𓌙𓀏  
 Ammorites [[𓌻]] 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐	weavers, servants, underlings	mauriter  
-Armenians ? 𓎛 𓌼 𓈖 𓏌 𓏲 𓏏 𓏮 𓀀 servant Hamenurites  
+Armenians ? 𓎛 𓌼 𓈖 𓏌 𓏲 𓏏 𓏮 𓀀 servant Hamenurites  •𓎛𓌼 [[Troy]] Druids ?
+Bukar? 𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ
+Bürger? 𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ
+Bulgar? 𓅡 𓎡 𓂡 | WORK, work (for someone), pay taxes, work (horses), carry out (a task), enslave |
 Courtesan 𓐍 𓏏 𓏏 [[𓉐]] 𓏤		house-servant	 ⋍ guard  
 Courtesan 𓐩 𓏌 𓏏 𓏮 𓁐 𓏪		maidservants  
 Courtesan 𓂓 𓄿 𓇋 𓁸 | whore | Kuria@GR 𓐍 𓈖 𓌰 𓅓 𓏏 𓂉 𓁐 | prostitute |  

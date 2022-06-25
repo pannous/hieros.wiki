@@ -193,6 +193,12 @@ er- ⲉ-  to
 ⲉⲣ- er-   ⲕⲟⲩⲣ:deaf ⇨ ⲉⲣⲕⲟⲩⲣ become deaf [[causative]]  
 ⲉⲣ- ver-  
 ⲉⲣ- zer-  
+ϫⲓⲛ- ~ -ing see [[syn]]
+
+[[main]] => remain
+main => [[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ   arrest, restrain 
+
+
 
 
 𒄩kud:cod-fish ⇨ 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  

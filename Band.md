@@ -1,4 +1,4 @@
-# Band [[2]] ⇔ [[PAN]]  
+# Band [[2]] ⇔ [[PAN]]
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷 [[pan]]/[[par]]ᵗ/[[band]] ⇔ 𓏲 𓍢 𓍬 wr/wn/wnd  
 

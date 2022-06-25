@@ -6,6 +6,14 @@
 
 𓇮 𓏙 𓏏𓏏 𒁷 DON (give) 𓂞 dual  
 
+𒀭𒂗 ᴰen Don “lord” e.g. 𒀭𒂗𒆠 ᴰen-ki “Enki”
+
+𓎟 𓀭 𓏏 𓍃 𓅓 | Lord-of-All | Al domaine ultimo 
+
+𓍿 𓈖 𓇋 𓀘 | old man | <> don senior consul
+𓏏 𓈖 𓇋 𓀘 old age, tenor > senior  
+
+
 𒁕𒄿𒉡 da.i.nu  
 𒁲𒂗 di.en  
 

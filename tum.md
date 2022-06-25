@@ -1,6 +1,8 @@
+[[𓏛]] term > tum
+
 [[𓍃]] tum don't मत mat 𓅓𓍃 mnot [[𓂜]]  
 
-We use '™' as abbrevation for TUM  
+We use '™' as abbrevation for TUM < terminal [[𓏛]]   
 
 [[𒁴]] -tim ⋍ 𒌈 -tum  
 𒌈 -tum abstract noun suffix ⇔ -[[tion]] -[[ty]]  
@@ -27,3 +29,6 @@ We use '™' as abbrevation for TUM
 
 Elusive / lost / silent -tum (french -ent)  
 𓂋 𓊃 𓌘 𓏲 𓏏 𓁹 𓏥 | dream | recent rising risen arise երազ eraz resver™ > rêve 🤍 QED  
+
+
+Mahātmā  Mahā.tmā "great-souled" "venerable"

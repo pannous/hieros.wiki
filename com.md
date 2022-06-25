@@ -24,6 +24,8 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 𓆓 𓅓 𓋬 𓂧 𓏛 | unite | Djym > Sym !  
 𓎸 𓅓 𓏛 | be united | •jugum  
 
+ϫⲓⲛ -ing [[𓅓]]
+
 𐌷𐌰𐌽𐍃𐌰	ḫansa	Hansa	crowd,gathering,troop,cohort,maniple ⇔ Consort  
 
 𓉽 𓃀 | join unite | 𓇋 𓂝 𓃀 𓎸 | ver[bunden](band) ⇔  

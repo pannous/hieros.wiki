@@ -27,3 +27,5 @@ manu ⇔ [[nam]] / nimm / nemen / nämlich
 Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]  
 
 𓇛 𓅓 𓂝 | question | demando  
+
+𓅓 mantis μάντις  : 𓐪 𓂧 𓏌 𓏏 𓅓 | praying mantis | [[𓐪]] 𓂧 𓏌 𓏏 дәуіт däwit <> David 𓐪𓇼  !

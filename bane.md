@@ -9,6 +9,8 @@
 𓅱 𓃀 𓇱 wound ⇔ bent  
 𓅱 𓃀 𓈖 𓇳 levant  
 
+𓇋 𓆛 𓈖 𓂧 | misery | ⲉⲃⲓⲏⲛ  a poor, miserable, wretched (person) <> ⲙⲉⲧⲉⲃⲓⲏⲛ	 f. misery
+
 𒅅𒊑𒅁𒀭𒉌 iq-ri-ib-an-ni acri[[bane]] = evil  
 
 

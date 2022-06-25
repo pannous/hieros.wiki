@@ -24,3 +24,24 @@ Assyria Syria
 󴃙 :  𓄿 𓎡 𓂋  Aker (divinity) , the earth, earth-gods | Acker +++++ AGRO agrar  
 
 𓁷 𓂋 𓏏 𓏏 Azurit ⇔ azure (blue) lapis l'azuli ⇔ [petra](stone)  
+
+
+Aššūr
+
+    Assur (political capital of Assyria from the XIV to the IX centuries BCE)
+
+𒀀𒈾𒆪   𒁹𒀭  𒊹  𒆕 𒀀   𒈗  𒃲  𒈗  𒃩𒉡   𒈗  𒋙   𒈗 𒆳   𒀸𒋩𒆠
+a-na-ku mAN.ŠAR₂-DU₃-A LUGAL GAL LUGAL dan-nu LUGAL ŠÚ LUGAL KUR aš-šurki
+/anāku, Aššur-bani-apli, šarru rabû, šarru dannu, šarru kiššati, šarru māt Aššūr/
+I, Ashurbanipal, great king, strong king, king of the world, king of Assyria
+
+Cuneiform spellings Logograms 	Phonetic
+    𒁄𒌀𒆠 (BAL.TILki)
+    𒁄𒋾𒆷𒆠 (BAL.TI.LAki)
+    𒀭𒊹𒆠 (AN.ŠAR₂ki)
+    𒀭𒊹 (AN.ŠAR₂)
+    𒊮𒌷 (ŠA₃.URU)
+    𒀭𒀸 (dAŠ)
+    𒀸𒋩𒆠 (aš-šurki)
+    𒀸𒋩 (aš-šur)
+    𒀀𒋩 (a-šur)
