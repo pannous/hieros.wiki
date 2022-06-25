@@ -18,8 +18,7 @@ zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, �
 
 [[𒀭]][[𒌓]]  𐤔𐤌𐤔 šmš ܫܡܫܐ šemša שֶׁמֶשׁ šemeš شمس šams 𐣴𐣬𐣴 š'meš  
 
-cardinal  
-South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭𒌓 [[mizraim]]  
+cardinal South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭𒌓 [[mizraim]]  
 
 S ⵙ ⵚ Sa ☉ Sarah (Sonn'rad) 🌞 ⇔ 🌕 סַהֲרָא sahărā ([[moon]]) √shine  
 R ⵕ ⵔ Ra 𓇳 日  
@@ -90,6 +89,7 @@ MORNING ашара   ɑʂɑrɑ
 伞	san3	shun sun : shade [3](3)  
 者       sir 者 sara士日  
 
+𓈍 corona crown 
 𓇳 circle ⇔ square [[𒌓]] 日 [[𒄴]]  
 𓇳 sara ⇔ 0 [[zero]] : 星期日 xīngqīrì day 0 ([[ring]])  
 
@@ -121,3 +121,4 @@ azal:sol solar : day
 dawn > δwn > sun ?  
 
 𓍲 𓈖 𓍢 𓂡 | encircle, enclose, surround | ⇔ Sun šnnt  
+

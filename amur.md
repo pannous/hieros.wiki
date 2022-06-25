@@ -2,7 +2,7 @@
 
 Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר má'ger möger ⇔ [[measure]] ?  
 
-[[𓌹]][[𓌸]][[𓌻]][[𓍁]]  
+[[𓌹]] [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]]  
 
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]] > [[care]]  
 [𓌸](𓌸) Hammer [𓍁](𓍁) Hoe#mer merit, مِحْرَاث miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  

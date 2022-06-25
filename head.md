@@ -6,6 +6,7 @@ capital > Haupt > head
 [[𓁷]] caput>car/put/'op   корта	kortə kopta (sic)  
 𓉔 𓂧 𓀁 bregma “head”  Scheitel point on skull where coronal suture is intersected by the sagittal suture  
 
+𓂋 𓊪 𓏏 | presiding goddess (of city) | > capital [[head]]
 
 
 ϫⲱϫ , ⲁⲛϫⲱϫ , ϫⲁϫ- 	 	head, capital 𐌷𐌰𐌿𐌱𐌹𐌸 Schopfs <> djvd dutt djead > head

@@ -5,7 +5,14 @@
 𓊨 qari stand [𓊢](𓊢)[𓊾](𓊾)  
 [[𓊨]] [qur](kur) Stätte  
 
-𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy tqar ⇔ chair  
+𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy ( 𓈎 TAR ⋍ QAR 𓏘 )  
+[[𓏘]] QAR ⋍ [[𓈎]] TAR  
+[[𒆪]] KUR ≠ [[𒂉]] DUR ⚠️  
+[[𓈍]] crown [[𓎝]] ≠ throne 𒄑𒆪  tânj tâj taç تاج tag tiara 
+
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s כורסיא kursəyā कुर्सी kursī كُرْسِيّ καρέκλα karékla  
+𒄑𒆪 KURˢ  throne كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑𒄖𒍝 kussī 
+𒄑𒆪 KURᵒⁿ crown 𓈍
 
 chair [wanderword](Wanderword) :  
 

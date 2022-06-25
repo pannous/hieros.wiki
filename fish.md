@@ -6,6 +6,10 @@
 𓃀 𓆛 𓅱 Barsch?  
 𓃀 𓆛 𓅱 lox Lachs wegen legs (𓅱 dual)  
 
+𒄫 piš <> 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish )
+
+𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋 
+
 ψ Ψ Poseidon
 𓈙 𓊪 𓏏 𓆡 𓄣 𓏤 | anger | spite 𓆡 spike?
 

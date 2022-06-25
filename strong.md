@@ -1,4 +1,4 @@
-# strong  
+# strong
 
 𓋴 𓋴 [[𓌂]] 𓅓 strong ⇔ Kraft  
 
