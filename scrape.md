@@ -17,3 +17,8 @@ scrape ⇔ [[𓆣]] scarab [[shape]] [[create]]
 
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) |  
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | create | 𐌲𐌰𐍃𐌺𐌰𐍀𐌾𐌰𐌽 gaskapjan ⇔ scope shape schaffen 𓌳 𓄿 𓅓  ⇔ [[scrape]] ⇔ σχῆμα skhêma “form” ?  
+
+[[𓄡]] scrotum <> corpus (body scraped from clay) 𓎡 𓂋 𓊪 𓂷 𓂡 
+
+karab <> katab [[cut]]ab
+Semitic *katab- "to prick, cut, scratch, scrape", secondary: kitab

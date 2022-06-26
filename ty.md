@@ -22,6 +22,7 @@ DE = VON
 (female) [[Noun]] suffix  
 -ity tranquil => tranquility, obscure obscurity  
 -th heal heil حال health healthy < hale, whole  
+-ate derive => derivate  -ātus, -āta,  -ātum [[tum]]
 -tse @ Tocharian -cce -[[ce]] -[[que]] -ique -ig -ich <?> lich [[like]] -ka @Tocharian  
 -त्व -tva: गुरु (guru, “grave, heavy” → गुरुत्व (gurutva, “gravity, heft”  
 -[[𒋾]] [[ter]] [[ture]] [[tion]] [[𒁴]] -tim ⋍ [[𒌈]] -[[tum]] -[[dom]]  

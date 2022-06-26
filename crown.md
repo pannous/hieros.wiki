@@ -1,6 +1,8 @@
 CROWN  
 
-𒆪 KUR ≠ [[𒂉]] DUR ⚠️ [[crown]] ≠ [[throne]] 𒄑𒆪  
+𒆪 KUR ≠ [[𒂉]] DUR ⚠️ [[crown]] ≠ [[throne]] 𒄑𒆪 
+
+[[𓈍]] הִכְתִּיר hikhtír synthesis כ־ת־ר k-t-r kéter, “crown” 
 
 [[𓋞]] χρύσεο kyrias kyrion
 

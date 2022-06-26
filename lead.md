@@ -1,4 +1,4 @@
-# lead  [[metal]]  
+# lead  [[metal]]
 
 𒀭𒈾 | anna | lead ⇔ aqua [[𒀀]] ?  
 

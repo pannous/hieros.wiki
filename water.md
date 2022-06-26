@@ -132,6 +132,11 @@ water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
 [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 [[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
+# Gewässer
+כ־ב־ס =>
+כְּבִיסָה a washing, A laundering
+
+
 FISH  
 🐟 🐠 🐡  
 yu™ ⿂ ⻥ ti  

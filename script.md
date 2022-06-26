@@ -1,4 +1,4 @@
-# script ⇔ [[scrit]] [[writ]]  
+# script ⇔ [[scrit]] [[writ]]
 
 𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
 
@@ -6,13 +6,20 @@
 
 ŠAR 𒊬 < •[[SCAR]] (in)scribe  सब्ज़ sabz  
 
+The ft/pt ending is matched in διφθ ~ script [[ι]] ?
+𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” 𐀇𐁇𐀨 di-pte-ra  διψάρα dipsára 
+𓅷 𓅱 𓍼 | book | पुस्तक pustaka <  𐎱𐎺𐎿𐎫𐎠 pavastā पवस्त pavasta
+
+
+𓋴 𓄲 𓂋 | Abschrift | scrit [[super]]
+𓋴 𓃀 𓇼 | scolars | script? speculators sophists specialist √spectate [[sophie]] speaking speech ⇔ savoir savant  
+
 𓂧 𓂋 𓆑 𓏯 𓏜 | script | draft √[[draw]]< [[drag]]  
 𓂧 𓂋 𓆑 𓏯 𓏜 | script | chiropt ⋍ script ⇔ скица skica Skizze sketch σχέδιος skhédios suddenly, off-hand  
 𓂧 𓂋 𓆑 𓏯 𓏜 | writing | writ 𓆑𓂋𓂧  [[reverse]]  
 𓆓 𓂋 𓏛 𓏯 𓆑 | writing, script, title deeds | srit : script  
 𓏏 𓂋 𓇋 𓆴 𓆰 | reed | ðreed ➙ thread, draft, script, read  
 
-𓋴 𓄲 𓂋 | Abschrift | [[script]]  
 
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| δecoratre* > decorate decoratus decorare ⇔ dignity ⇔ derechia (right) *déḱos deḱ take  
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| ⋍ զարդարել zardarel 𓊃𓎡⋍zc⋍ch⋍𓊃⋍z  
@@ -30,6 +37,7 @@
 𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur |  
 
 𓌨 𓂋 𓏏 𓂝 𓏛 𓏥 | writing materials | scrit < [[script]] graphit  
+𓌨 𓂋 𓏏 𓂝 𓏛 𓏥 | writing materials | kreiden ! ++
 
 𓇋 I < VI < VL < fur < [[writ]] < [[reed]] > [s](causative)reed  
 

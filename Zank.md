@@ -2,6 +2,9 @@ Zank seems to be a preserved root:
 
 Zank [[𓈙]]𓈖𓍿𓏏 ⋍ Zankᵗ [[𓍲]]𓈖𓍿𓏏 ⋍ Händel [[𓇉]]𓄿𓂝𓇋𓋳 strife ⇔ [[war]] ?  
 
+𓊃 𓎡 𓇱 | embroil (in quarrels) | zick zynk Zank  !
+
+
 [[𒋾]] ZAN < TIN  *tanþs, from Proto-Indo-European *h₃dónts.  
 [[𒋾]] TIN = ZAN [[arrow]] = ZANK / SANKH [[𓋹]]  
 

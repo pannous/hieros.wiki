@@ -26,3 +26,5 @@
 𓊵 𓏏 𓊪 | ل ط ف l-ṭ-f | kind, mild, soft, pleasing, favour ⇔ [[top]]  لطفا lotfan “please”  
 𓊵 𓏏 𓊪 | grace | lütuf letafet ++ لُطْف luṭf लुत्फ़ lutf ل ط ف l-ṭ-f لَطَفَ laṭafa  …  
 𓏏 𓅱 𓏏 𓀾 𓏜 | be pleased, assembled, united, be in accord, full, entire, complete |  
+
+𓏛 𓏏 𓏤  | book | [[kitab]] : 𓏛 que/qui 𓏏 𓏤 [[top]] 

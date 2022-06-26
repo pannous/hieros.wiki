@@ -12,6 +12,8 @@
 𓍘 𓇋 𓅆  …tor …tian (s)tan ton  
 𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman |  
 
+[[𓏛]] < nomen > [[NAM]] 𒉆 omen [[name]]
+
 man=bir 1  
 men=vir  
 man=wir  

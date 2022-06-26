@@ -1,4 +1,4 @@
-see  
+bat > [[𓇅]] [[𓌉]] [[𓌌]] [[𓌈]] ⋍  وَتِد watid “stake, peg, rod” white
 
 𓄿 𓏏 𓀜 | blanch | √[[white]] ⇔  
 𓄿 𓊃 𓐎 | bald | weiß(lich) > أَصْلَع ʾaṣlaʿ  
@@ -15,6 +15,14 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 [𓌉](𓌉)  B-L-T > B-T B-L L-B > V-T L-V  
 [[𓌈]]  [S-](causative)P-R S-P-T  
 [𓆭](𓆭) aspen 𓋴𓈙𓇶 ashes?  
+
+𓌈 | white, bright | bei.de white
+𓌈 𓂂 | white (of the eye) | 
+𓌈 𓆓 𓇳 𓋳 | white clothes | 
+𓌈 𓆓 𓇶 | white, bright | 
+𓌈 𓆓 𓇳 | white, bright | 
+𓌈 𓆓 𓆓 𓅱 𓏏 𓇶 𓏪 | brightness | 
+𓌈 𓇳 | white, bright | 
 
 𓋴 𓌉 𓆓 𓇶 S-P-T sapêd… [ash](causative)-white shining strahlend  
 𓋴 𓈙 𓊪 𓇳 S-P-R saphir… 𓋴 𓃀 𓄿 [[𓇼]] 𓇳 [s](causative)-pyro  
@@ -33,7 +41,9 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 𓋴 𓈙 𓊪 𓇶||light|sapêd > ἅπτω ˢháptō  
 𓋴 𓈙 𓊪 𓇶||light|saphir > הבעיר ˢhevʾír  √fire/pyro  
 𓋴 𓈙 𓊪 𓇶||light|sapêd > श्वेत śveta  > הדליק ˢhidlík הצית hitsít 𓌉 ḥḏ 𓌊 ʷḥḏ white  
+𓊏 𓊪 𓇳 | (adj.) white, bright |
 
+𓎛 𓌈 𓆓 𓇶 | white, bright | hell dhr𓌈dj?
 
 Thoroughly IE:  
 šviẽsti “to gleam”,  
@@ -64,3 +74,10 @@ Balkan Black baltic white : northern ambivalence between endless white nights an
 ⇔ 𓋴 𓌉 𓆓 𓇶 S-P-T sapêd ⇔ [[schwarz]]  
 ⇔ Dusk dawn Dual? :  
 ⇔ [[negro]] [[necro]] night noir vs nuhr: light  
+
+𓌈 𓏏 𓋒 | the white crown | 
+𓌈 𓏏 𓏮 𓋸 𓋸 | white sandals | white sanduals
+𓌈 𓏏 𓏯 𓍱 𓏨 | white linen | white l…𓍱
+𓌈 𓏏 𓋳 | white linen | 
+𓌉 𓏏 𓋑 | the White Crown | White Crown ®
+𓌉 𓏏 𓋳 | white linen | white Tuch

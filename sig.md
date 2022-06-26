@@ -4,10 +4,18 @@ SIG	𒋝 σ sigma
 SIG2	𒋠  
 SIG3	𒉺  
 SIG4	𒋞  síg
+SIG₅ 𒂟 sag₁₀ Zug ZÁLAG  𓇓 
 SIG7	𒅊  
 SIG9	𒋛  
 SIG10	𒋧  
 SIG17	𒄀  
+ZIG 	𒍨  
+ZIG3  𒍣  
+
+𓌢 𓌢 𓌢 𓇱 | <>
+𓊃 𓎡 𓇱 | embroil (in quarrels) | zick zack 𓌢 zynk Zank  
+
+
 
 𒋝 SIG σ sigma [[𒋛]] si  
 𒋝 SIG •ضَيِّق ḍayyiq •dank thin narrow, 𒀭𒈹𒋝  Setting [[Venus]]  

@@ -1,6 +1,8 @@
-# necro ⇔ [[negro]] [[night]] ?  
+# necro ⇔ [[negro]] [[night]] ?
 
 [[𓊻]] necropolis  
+
+𓅱 𓊃 𓇱 | die out (of a race) | uz…[[necro]] aussterben
 
 𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ [[necro]]n niños niñas [[new]] youth [[generation]]s  
 𓇑 𓃀 𓏌 𓏏 | Nekhbet (goddess) | 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 Nekhbet ⇔ goddess of birth 𓃀 𓏌 𓏏  
@@ -9,5 +11,6 @@
 [[𓄫]] •Nahrt ⇔ necro 𓄫 𓏲 𓏱 (death)  
 
 necō => necat@Latin "he kills, he murders"  
+
 
 ναρκό narkó “put to sleep” [[causative]] as¬narko : 𓋴 𓋹 𓈖 𓐍 Schnörkel  

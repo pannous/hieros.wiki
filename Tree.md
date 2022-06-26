@@ -1,14 +1,15 @@
 𓋴𓆭 GIŠ 𒄑 > 𓋴𓆭 ash Esche espe ⇔ spear  
 
+
 𓆭 ⋍ 𓏏 [[tree]] in  
 𓇋 𓈙 𓂧 𓆭 =  
 𓇋 𓈙 𓂧 𓏏 Ast  
 𓆱 𓏏 𓏤 “tree”  (in Sinuhe)  
 
-𓅡 𓈎 𓆭 | tree, moringa arabica | 𐌱𐌰𐌲𐌼𐍃 Borkum Birke birch  
+𓅡 𓈎 𓆭 | tree, moringa arabica | 𐌱𐌰𐌲𐌼𐍃 Borkum Birke birch <> [[book]]
 𓃀 𓅡 𓄿 𓈎 𓆭 | tree, olive tree | 𐌱𐌰𐌲𐌼𐍃 Borkum Birke birch  
 
-ast  
+𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ~ tree (PIE *dóru) < trewą Trieb struppe Gestrüpp strap strophe see [[book]] 
 
 𓍿 𓂋 𓏏 𓆭 willow : ṯreet / treec / 𒋫𒀀𒊒 tāru™ víðir Weide®  
 𓍿 𓂋 𓏏 𓆭 | willow | treec >  ტირიფი ṭiripi trogalleiro тал tal  <<  
@@ -23,7 +24,7 @@ ast
 𓋴𓆭 ssəžžāŧ < taddagt ?  
 𓋴𓆭 asklu < axlijj ?  
 
-# Tree  
+# Tree
 𒌁 TIR/TER tree(s)  
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  

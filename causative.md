@@ -232,3 +232,6 @@ maybe double causative of • 𓃀 𓅱 𓐎 𓏛 počítat “count” <> Poste
 
 𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte,chart,card => s'crit causative [[Kraft]] ?  
 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme [[scrit]] ⇔  
+
+Hebrew [[ה]] letter h < ch < the? ₪  causative from nouns / article for nouns
+[[𓈍]] הִכְתִּיר hikhtír coronate <= כ־ת־ר k-t-r kéter “crown” 

@@ -3,10 +3,14 @@
 [[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
 [[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati  
 [[𒋸]] tibir₄ < 𒋳 TAG + 𒉇/𒌆 TUG₂  
+𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓋳 Totentuch shroud textile? 
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Tayt, the goddess of weaving  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Habetrot (English goddess of weaving) Tatsuta-Hime (Japan)  
 𓌧 𓏏 𓏏 𓁷 𓏤 Tarantular ⇔ ᵀArachne (greek goddess of weaving)  
 [[𓌧]] 𓏏 𓏏 𓁷 𓏤 ⲥⲧⲁϫⲟⲩⲗ spider Spinne 织 Chi Nu Giane  
+𓄥 𓏏 𓉻 𓏏 | a textile fabric | √text… 
+
+𓋳 [[𓋷]]	[[𓏝]] tex.tiles [[𓐚]] 
 
 𐀵-𐀄-𐀏	to-u-ka	•annotation to WOOL ⇔ Tuch?	 te-tu-ko-wo-a?  
 
@@ -21,3 +25,7 @@ tumnun [[mend]] menenun tenun nähen Naht Neith (goddess of weaving II) 𓋌 �
 สาน (th) (sǎan) ⇔ Saum  
 
 𓋴 𓅱 𓎛 𓏏 𓍱 | shroud | Schurz = Leichentuch ( 𓏏 𓍱 = Tuch 𓋳 ) loincloth  
+
+𓅷 𓅱 𓍼 | book | पुस्तक pustaka book <  *pōstaka 𐼔𐼇𐼑𐼚𐼀𐼋 𐫛𐫇𐫘𐫤𐫃 pwstg /pōstag/, “book, pergament”
+
+𓏛 𓏏 𓏤  | book | <> Tuch [[tex]] text maybe?

@@ -1,3 +1,1 @@
-# scribe  
-
-[[script]]  
+# scribe [[scrape]] [[script]]

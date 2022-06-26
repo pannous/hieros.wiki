@@ -1,12 +1,13 @@
-𒂗 EN < [[DON]] < dornen [[thorn]] θρόνος thrónos [[throne]] > [[tyrant]]
-
+[[𓊩]] 𒂗 EN < [[DON]] < dornen [[thorn]] θρόνος thrónos [[throne]] > [[tyrant]]
 
 𓊨 𓏏 𓉐 | seat, throne, place, grounds (of house), department, office, storehouse, position, rank of official | 
 𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy ( 𓈎 TAR ⋍ QAR 𓏘 )  
 
 [[𓏘]] QAR ⋍ [[𓈎]] TAR  
 [[𒆪]] KUR ≠ [[𒂉]] DUR ⚠️  
-[[𓈍]] crown [[𓎝]] ≠ throne 𒄑𒆪  tânj tâj taç تاج tag tiara 
+[[𓈍]] crown [[𓎝]] ≠ throne [[𓊩]] 𒄑𒆪  tânj tâj taç تاج tag tiara כ־ת־ר k-t-r kéter, “crown” 
+[[𓈍]] הִכְתִּיר hikhtír synthesis
+
 
 𒄑𒆪 KURᵒⁿ crown
 𒄑𒆪 KURˢ  throne كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑 𒄖 𒍝 kussī  𓋴 cushion:

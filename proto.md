@@ -12,6 +12,7 @@ Excessive prefix in myriad similar forms and meanings:
 
 [[𒁇]][[𒈬]]  ~ 𓉐 𓂋 𓏏 𓇳 ( Mišil Šatti, [first](proto) [[season]] <> [[proto]] )
 
+𓌃 𓏤 bar <> proto parler paleo 𓌃 𓀘 𓀀
 
 𓍯 ⋍ ρ ⇔  
 𓏲 𓍢 letters [[ⲣ]] wr/wn  

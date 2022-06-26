@@ -1,3 +1,7 @@
+[[CUT]] < CHOP < cut[[up]] CUT-AB
+
+Semitic *katab- "to prick, cut, scratch, scrape", secondary: kitab
+
 [𓈕](𓈕)  chop ϣⲱⲡ კეპავს  kˀɛpˀ Balto-Slavic *kop- PIE *(s)kep-  
 [[𓌪]] PIE *(s)kep- or *(s)kap- “to hew, cut, shovel” +++  
 

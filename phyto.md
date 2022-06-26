@@ -1,4 +1,4 @@
-# 𒇥 phyto botany biota 𒋾  
+# 𒇥 phyto botany biota 𒋾 bionta? 本 běn{ter} plant
 
 𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota  
 
@@ -35,3 +35,10 @@ Definative reanalysis between
 
 𓅘 𓎛 𓃀 𓏏 𓆰 herbs / phyto [𓆰](𓆰)  
 
+# Band 本 [[plant]]
+𓊹 𓏜 | god's book | Banter <> der Band [[bind]] 𓃀 𓏏 𓎱
+𓎛 𓃀 𓏏 𓎱 𓍼 | ritual book | HGebet! ≠ 𓃀𓃀 bible 
+𓎲 𓏏 𓏛 | ritual book | ← 𓃀 𓏏 𓎱 => fest passat…
+
+# bud > wood
+𒇥 bu4 “wood”

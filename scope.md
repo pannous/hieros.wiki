@@ -5,5 +5,8 @@
 
 => [spectate](speck)  
 
+[[𓌈]] scepter 𓋴 𓌈 𓆓 𓏏
+
+
 see [[measure]]  
 

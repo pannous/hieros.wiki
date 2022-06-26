@@ -1,4 +1,4 @@
-[[scrape]] ⇔ [[𓆣]] scarab [[shape]] [[create]] 𓈎 𓇋 𓀾 𓏜  [[corpus]] 𓈎 𓋴 𓌟  
+[[𓄡]] scrotum 𓎡 𓂋 𓊪 𓂷 𓂡 [[scrape]] ⇔ [[𓆣]] scarab [[shape]] [[create]] 𓈎 𓇋 𓀾 𓏜  [[corpus]] 𓈎 𓋴 𓌟  
 
 𓆣 **Käfer** 𓐍𓊪𓂋𓂋𓆣 #k-ph-r-r > κάραβος kárabos “beetle”  ⇔ [[body]]  
 
@@ -10,7 +10,7 @@
 𓍯 𓄿 𓃀 𓏏 𓏥 | body of the Red Crown | ro™ 𓍯 𓄿 - 𓃀 𓏏 𓏥 body ! +++ <<<  
 
 
-# corpse  
+# corpse
 
 𓁀 | corpse | ⇔ curse 𓊭 Kuros 𓈎𓂋𓋴𓅱 𓐍𓂋𓉐  𓊹𓌨𓏏 court ⇔ 𓍲𓈖𓏏𓍢𓀁 ?  𓈎𓂋𓋴𓌟𓀜 burial  
 

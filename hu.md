@@ -14,3 +14,6 @@
 ḪUR	|	[[𒄯]] | [[Kur]]  
 ḪUŠ	|	[[𒄭𒄊]] | ghouls  
 ḪUŠ(LAK240)	|	[[𒍽]] | ghouls  
+
+𓅱 huhn
+𓅲 hundert

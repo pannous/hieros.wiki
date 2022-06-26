@@ -4,7 +4,8 @@ Terminal symbols
 [𓏛](𓏛) -𒀀𒀀𒋻 -aatar  
 [[𓏝]] -ø -ta -[[ty]] < -𐌸𐌰 -ter -[[tion]] -[[tum]] -dom -tiness -𐌸𐍃 -𐌸𐍅𐌰  
 [𓇾](𓇾) Terminal symbol for 'ter'(terra,terrain) see [𓇿](𓇿)TA/ter, al𓏛TER altair altar  
-
+𒈨𒌍 Terminal : ter=[[moon]] ☽ 𒌋
+☽ տարի tari
 [[tum]] 
 
 𓏮 [[𒋾]] TI ty [[𒁴]] -tim ⋍ [[𒌈]] -tum -dom  

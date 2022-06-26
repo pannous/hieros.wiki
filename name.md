@@ -1,6 +1,6 @@
 [[𒉆]][[𒈬]]  [[NAM]][[MU]] name <> [[mot]] 
-𓂋 𓈖 անուն 	àˈnun @ Armenian
-𓂋 [[𓈖]] [[𓍷]] 'Reimen' Ruhm renommiert renominated name  
+𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun 
+𓂋 [[𓈖]] [[𓍷]] 'Reimen' Ruhm renommiert renominated name reknown ≠ renounce    
 𓂋 𓈖 [[ⲣ]]ⲁⲛ (ran) (Sahidic, Bohairic Coptic) ⇔ reign  
 𓂋 𓈖 suna @ Hausa (𓂋⋍os) ⇔ [[ⲗ]][[ⲉ]]ⲛ (len) (Fayyumic Coptic)  
 𓂋 𓈖 [[ⲗ]][[ⲉ]]ⲛ (len) (Fayyumic Coptic) •le'sun 𓂋 𓈖 suna ⇔ Lesung  

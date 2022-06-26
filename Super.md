@@ -9,6 +9,9 @@
 Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > ⲉⲃⲟⲗ  
 ἐπι,[[ε]]π[[ι]],over,para,pro,bar,vor,fore,for,ver,er.....  
 
+𓋴 𓄲 𓂋 | Abschrift | scrit [[super]] <> kopier
+𓋴 𓃀 𓇼 | scolars | script? speculators sophists specialist √spectate [[sophie]] speaking speech ⇔ savoir savant  
+
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit  
 
 [[opposites]]  

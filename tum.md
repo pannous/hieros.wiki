@@ -1,6 +1,8 @@
-[[𓏛]] term > tum
+[[𓏛]] term > -ātum tum [[ty]][[ma]]
+𓏛 𓏏 𓏤  | book | •tčōm ϫⲱⲙ čōm [[tum]] tu[[ma]]
 
 [[𓍃]] tum don't मत mat 𓅓𓍃 mnot [[𓂜]]  
+
 
 We use '™' as abbrevation for TUM < terminal [[𓏛]]   
 

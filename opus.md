@@ -24,3 +24,18 @@ baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτ�
 
 ⇔ faz potentat fait effekt able ⇔ beetle [[𓆣]]  
 ⇔ [[bear]] [[being]] 𒁀𒉌  
+
+# semi unfamiliar suffix -up : [[cut]][[up]] …
+ר־כ־ב r-c-b •rück[[up]]
+ר־כ־ב r-c-b Arabic رَكِبَ rakiba, “to embark” and Ugaritic 𐎗𐎋𐎁 rkb, “to ride, to mount”
+רָכַב rakháv    
+		to ride @ Rücken <> ridge rück[[up]] 
+רֶכֶב rékhev 
+    vehicle
+    A team (of horses or the like)
+    Cavalry •rékheval
+    A rider => an upper millstone
+
+
+𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱		horse chariot | 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/ Cannanean: markabti Akkadian: narkabtu 
+𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱		horse chariot | մարտակառք martakaṙkʿ… מֶרְכָּבָה merkāḇā <> مَرْكَب markab, “ship, saddle”

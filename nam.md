@@ -1,10 +1,12 @@
-𒉆  nam nämliche(s) : this ⇔ name  
+𒉆  nam nämliche(s) : this ⇔ [[name]] nomen   
 
 𒉆 NAM- … -ness -ing -ung ϫⲓⲛ
 
 𒉆 > 𒉅
 
 𒉆 𒁉𒂠 nam bi.še₃ = nämlich = because of this  
+
+[[𓏛]] [[MAN]] < nomen > [[NAM]] 𒉆 omen name
 
 𓈖𓆑𓄿 	那 nà  นั่น nán = 𓆑  QED  
 𓈖𓍇𓏌𓅱  nämlich-diese √nehmen = 𒉆 nam  

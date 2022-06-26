@@ -1,4 +1,4 @@
-☽ 𒌋  
+☾ 𒌋  
 
 𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗 𒎙 𒈫 min = [[2]]  
@@ -11,6 +11,7 @@
 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)
 𒌗 סהרא sahrā
 
+☽ տարի tari 𒋫 [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ 
 
 𒌚 month 𒌓𒌍 ~ 𒌚 ITI, ITU, TI₁₀ time [[𒌓]] UTU  
 
