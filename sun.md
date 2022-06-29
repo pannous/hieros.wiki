@@ -40,7 +40,7 @@ R ⵕ ⵔ Ra 𓇳 日
 [[𓇳]] RaSul Rays ruz (days) ray ri 日  
 [[𒀭]][[𒊹]] [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) austral astra star vs [Nippur](https://en.wikipedia.org/wiki/Nippur)  
 
-[[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star <> [[sun]]
+[[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
 
 Solar:  
 [[𓇳]]  सौर saur ⇔ star  
@@ -89,7 +89,7 @@ MORNING ашара   ɑʂɑrɑ
 伞	san3	shun sun : shade [3](3)  
 者       sir 者 sara士日  
 
-𓈍 corona crown 
+𓈍 corona crown  
 𓇳 circle ⇔ square [[𒌓]] 日 [[𒄴]]  
 𓇳 sara ⇔ 0 [[zero]] : 星期日 xīngqīrì day 0 ([[ring]])  
 
@@ -123,6 +123,6 @@ dawn > δwn > sun ?
 𓍲 𓈖 𓍢 𓂡 | encircle, enclose, surround | ⇔ Sun šnnt  
 
 
-<> soon
-𒀀𒁲𒋩𒊑 	a-di sur-ri
-𒀀𒁲𒋩𒊑 	forthwith, soon
+⇔ soon  
+𒀀𒁲𒋩𒊑 	a-di sur-ri  
+𒀀𒁲𒋩𒊑 	forthwith, soon  

@@ -1,7 +1,7 @@
-χάρτης khártēs, “paper, papyrus”
+χάρτης khártēs, “paper, papyrus”  
 
-𓐍 𓆼 𓄿 𓅱 𓏏 𓄛 | hide (of animal) | card ⇔ der 
+𓐍 𓆼 𓄿 𓅱 𓏏 𓄛 | hide (of animal) | card ⇔ der  
 
-related to books !
+related to books !  
 
-χάρτη <> kitab •[[kar]][[tab]] [[𒁾]] ?
+χάρτη ⇔ kitab •[[kar]][[tab]] [[𒁾]] ?  

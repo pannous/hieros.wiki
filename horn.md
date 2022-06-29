@@ -1,8 +1,8 @@
-☽ տարի tari 𐌕𐌉𐌖𐌓 tiur [[𒋫]] [[taur]]ᵒⁿ > corn > horn
+☽ տարի tari 𐌕𐌉𐌖𐌓 tiur [[𒋫]] [[taur]]ᵒⁿ > corn > horn  
 
-☽ σελήνη selḗnē סַהַר sáhar.mḗnē μήνη 𒌋 MAN [[moon]] 𓏠 𓃽 <> nin [[𒊩]]
+☽ σελήνη selḗnē סַהַר sáhar.mḗnē μήνη 𒌋 MAN [[moon]] 𓏠 𓃽 ⇔ nin [[𒊩]]  
 
-𒋡 cow 𒋫 Taur 𒊭 Saurus
+𒋡 cow 𒋫 Taur 𒊭 Saurus  
 
 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋  ⲧⲁⲡ tap ⇔ tip top  
 

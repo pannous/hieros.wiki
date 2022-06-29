@@ -1,9 +1,9 @@
-# dunkel > dark
+# dunkel > dark  
 
 𓇱 ≠ 𓇰  
 𓏏 𓏤 | shadow, shade | tenebre? dunkel? 𓏤.𓏏 sha.de  vs shade 𓆄𓏏𓇳 𓋺  𓋻  𓋼  𓋺𓏏𓏤 shade  
-𓏏 𓈖 𓌰 𓅓 𓅱 𓇰 | darkness, gloom | tenebre IT doom dunk!! / tinieblas ES / tamsybė / temnota 
-𓏏 𓈖 𓌰 𓅓 𓅱 𓂻 | darkness, gloom | Dunkel… 𓏏𓈖𓌰 +++  𓅓𓅱 bird : dommel
+𓏏 𓈖 𓌰 𓅓 𓅱 𓇰 | darkness, gloom | tenebre IT doom dunk!! / tinieblas ES / tamsybė / temnota  
+𓏏 𓈖 𓌰 𓅓 𓅱 𓂻 | darkness, gloom | Dunkel… 𓏏𓈖𓌰 +++  𓅓𓅱 bird : dommel  
 𓂧 𓈖 𓋴 𓍖 𓊌 •dunged > 𒂂 DUGUD [124x] = heavy, important ⇔ dank [[dunkel]]  
 𓏏 𓐍 𓏌 𓀜 | be drunk | ⲑⲁϧⲓ ↔ ⲑⲓqⲓ to be drunk  be'TAKELT ⇔ tequilla ⇔ torkeln / shikkowr +++ ⇔ liquor tiquor tequilla --  
 𓏏 𓐍 𓏏 𓏌 | drunkenness | dunked ➙ dun(betrunken), drunk ⇔ dunkel! / tunk ➙ Trunk trink trunken / ticket / ←= liquor / ⇔  
@@ -21,4 +21,4 @@
 dunkel > dark germanic [[nr]]/[[rn] [[shift]]  
 
 
-𓏏 𓈖 𓇋 [[𓀘]] | old age, grow old | > [[senior]] [[dunkel]] ~ [[gray]] ?
+𓏏 𓈖 𓇋 [[𓀘]] | old age, grow old | > [[senior]] [[dunkel]] ⋍ [[gray]] ?  

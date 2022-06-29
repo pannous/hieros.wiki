@@ -5,8 +5,8 @@
 
 𓋴 𓍏 𓃀 𓄿 𓏜 | open, reveal (oneself) |  separate > sprechen? ++?  
 
-𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel < ha.safár סָפַר 
-sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎 separte סָפַר safár “count”
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel < ha.safár סָפַר  
+sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎 separte סָפַר safár “count”  
 
 While the familiar [[part]] root is ubiquitous in Egyptian, separate is much less clear:  
 The 'P' of 'separate' is missing or hidden:  

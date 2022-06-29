@@ -1,4 +1,4 @@
-# GA₂ 𒂷
+# GA₂ 𒂷  
 
 Letter [[G]] [[𒂷]] GÁ GA2  
 

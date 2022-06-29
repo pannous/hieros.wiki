@@ -11,13 +11,13 @@
 [𓉴](𓉴) pyramidon  
 [[𓊽]] Djet  
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
-[[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir”
+[[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir”  
 
-# DU
+# DU  
 𓏙  𓏚  
-𒌇 𒆕 
+𒌇 𒆕  
 
-𒀉𒁺 	ed-du •edgy	pointed 
+𒀉𒁺 	ed-du •edgy	pointed  
 
 𒌇𒆕 DU 2 𓏙𓇮𓏚 DURA 3 [[dual]] 𓈋 [[𒁲]] DI [[𒉌]] DIG [[𒐀]] DIDLI  
 

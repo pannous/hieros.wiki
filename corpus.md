@@ -10,7 +10,7 @@
 𓍯 𓄿 𓃀 𓏏 𓏥 | body of the Red Crown | ro™ 𓍯 𓄿 - 𓃀 𓏏 𓏥 body ! +++ <<<  
 
 
-# corpse
+# corpse  
 
 𓁀 | corpse | ⇔ curse 𓊭 Kuros 𓈎𓂋𓋴𓅱 𓐍𓂋𓉐  𓊹𓌨𓏏 court ⇔ 𓍲𓈖𓏏𓍢𓀁 ?  𓈎𓂋𓋴𓌟𓀜 burial  
 

@@ -23,7 +23,7 @@ Verb suffixes [[𓏏]] -tu -[[do]] [[𓂻]] -ir  [[𓉐]]𓏏𓂻  partir (to pa
 [[Imperative]] / Subjunctive  𓅖𓈙𓂻 𓋴 marche-she! She (should/may/...) go!  
 [[Conjunction]] implicit 𓅓𓅱𓏏𓅐 𓇋𓏏𓆑𓀀  Muta 𓇋atav :  Mother (and) Father  
 Conjunction explicit 𓅓𓅱𓏏𓅐 𓎛𓈖𓂝 𓇋𓏏𓆑𓀀 … Muta ḫand Fatav   Mother and/con Father …  
-[[Gerund]] prefix 𓅓 **am** Tanzen / **im** Tanze —> danc**ing**  present participle
+[[Gerund]] prefix 𓅓 **am** Tanzen / **im** Tanze —> danc**ing**  present participle  
 [[Particles]] and Interjections 𓄿 ah!   𓎛 𓄿 ha! ...  
 [[Plural]] [[𓅱]] ‘w’ wə ⋍ ən marche=>marchons⋍marchə ⋍ Sonne⇨Sonnen  
 [[Plural]] [[𓏲]]/[[𓍢]] •wr/wn  

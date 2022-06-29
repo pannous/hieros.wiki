@@ -1,8 +1,8 @@
 Bronzen alloys developed slowly and gradually by first selecting harder [[copper]], then by (sub)conciously adding arsene and finnaly by adding **tin**. We suggest that this development is responsible for linguistic connections between old words for copper and tin.  
 
 𒀭 ⲑⲣⲁ •DRAᵒⁿ  𓇳 sundra ⇔ 𒀭 starn [[𓇼]]  
-𒀭𒈾 ⲑⲣⲁⲛ [[tin]] <> stern
-𒀭𒈾 ᴰna tina “tin” < ⲑⲣⲁⲛ ! <> DINGIR dinar?
+𒀭𒈾 ⲑⲣⲁⲛ [[tin]] ⇔ stern  
+𒀭𒈾 ᴰna tina “tin” < ⲑⲣⲁⲛ ! ⇔ DINGIR dinar?  
 
 Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [[𒋾]] since ancient times.  
 

@@ -63,7 +63,7 @@ well attested color words:
 𓆄 shu yellow+green schur/jaun ^^  
 𓇌 𓇋 [green 𓆅] vs 𓏭 baby blue flieder fiedern  
 
-# 𒍨 ZIB₂ The seven colors:
+# 𒍨 ZIB₂ The seven colors:  
 [[𒌓]] (babbar) bright white  
 [[𒈪]] (giggi) gray black  
 [[𒋜]] (su₄ /su/) shining red / hand brown  
@@ -244,5 +244,5 @@ Conclusion: Colors are strongly linked with metals, fruites, ores and celestial 
 
 
 
-𒀀𒊏𒄣 	a-ra-qu √iraq=green ירוק \ יָרֹק yarók
-𒀀𒊏𒄣 	pale, to be(come) green-yellow
+𒀀𒊏𒄣 	a-ra-qu √iraq=green ירוק \ יָרֹק yarók  
+𒀀𒊏𒄣 	pale, to be(come) green-yellow  

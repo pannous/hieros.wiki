@@ -1,17 +1,17 @@
 [[𓇋]] afā  
 [[𓇋]] abzzir, a feather  
-[[𓇋]] feather 𒁁𒋻 pattar [[𓆄]] pter 
+[[𓇋]] feather 𒁁𒋻 pattar [[𓆄]] pter  
 [[𓇋]] πτερόν pterón [[𓆃]]  
 
 
 𓊪 𓅮 𓄿 𓆃  | fly | πτερό < [[π]]ṭāra  طار (ṭār) < [[𓅂]] ty[[w]]® طير (ṭīr)  
-𓊪 𓅮 𓄿 𓆃  | fly | πετῶ petô #pꜣj phlai ⇔ πτερό opter 
+𓊪 𓅮 𓄿 𓆃  | fly | πετῶ petô #pꜣj phlai ⇔ πτερό opter  
 𓄿 𓊪 𓂧 𓅬 | bird | avis avi… (aviation):  
 𓄿 𓊪 𓂧 𓅬 | duck | ⇔ 𓂋 𓊪 𓅯 Erpel @ [[Air]]ped/pod  
 𓂝 𓆑 𓆑 𓅭 | fly off | עף 'af !  
 𓂝 𓊪 𓆃      | fly up |  
 
-𓅷 𓅱 𓍼 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” 𓏛 𓏏 𓏤𓏤 | book 
-𓅷 𓅱 𓍼 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā  <> 𓇋 feather pen
+𓅷 𓅱 𓍼 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” 𓏛 𓏏 𓏤𓏤 | book  
+𓅷 𓅱 𓍼 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā  ⇔ 𓇋 feather pen  
 
 feather = gashin tsuntsu goose 𓅂𓅂 隹隹  

@@ -6,16 +6,16 @@
 𓃀 𓆛 𓅱 Barsch?  
 𓃀 𓆛 𓅱 lox Lachs wegen legs (𓅱 dual)  
 
-𒄫 piš <> 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish )
+𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish )  
 
-# butt, Butt, Heilbutt, halibut
-𒀀𒁍𒌅 	a-bu-tu
-𒀀𒁍𒌅 	a fish 
+# butt, Butt, Heilbutt, halibut  
+𒀀𒁍𒌅 	a-bu-tu  
+𒀀𒁍𒌅 	a fish  
 
-𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋 
+𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋  
 
-ψ Ψ Poseidon
-𓈙 𓊪 𓏏 𓆡 𓄣 𓏤 | anger | spite 𓆡 spike?
+ψ Ψ Poseidon  
+𓈙 𓊪 𓏏 𓆡 𓄣 𓏤 | anger | spite 𓆡 spike?  
 
 
 𓍑 𓄿 𓃀 𓎛 𓅱 𓂝 𓀀 | type of fisherman |  ⇔ 𓃀 𓎛 𓅱 pithcer > fisher ? <<<  
@@ -107,5 +107,5 @@ libyen= Le Byen (Fish) ⇔ Lebanon
 𓈖 𓈙 𓅓 𓇋 𓇋 𓏏 𓆛 𓏥 | scales (of fish) | 𒈾 ña 鱼 ngṳ̀ مِيزَان mīzān  
 
 
-𒀀𒃻𒂵𒊒 	a-gar-ga-ru
-𒀀𒃻𒂵𒊒 	(kind of fish(-spawn))
+𒀀𒃻𒂵𒊒 	a-gar-ga-ru  
+𒀀𒃻𒂵𒊒 	(kind of fish(-spawn))  

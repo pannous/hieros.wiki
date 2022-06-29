@@ -5,11 +5,11 @@
 𒄠𒊒 𒍮  am-ru-ṣu behold(s)  
 
 
-𒀀𒈠𒊒 	a-ma-ru
-𒀀𒈠𒊒 	to see
-<>
-𒀀𒈠𒌅 	a-ma-tu
-𒀀𒈠𒌅 	matter, word
+𒀀𒈠𒊒 	a-ma-ru  
+𒀀𒈠𒊒 	to see  
+⇔  
+𒀀𒈠𒌅 	a-ma-tu  
+𒀀𒈠𒌅 	matter, word  
 
 
 1) oye = eye Auge 𒅆 IGI ⋍ 𒆠  

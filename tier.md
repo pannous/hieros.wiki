@@ -1,9 +1,9 @@
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
 [[𓅂]] ty[[w]]® طير ṭīr < πTier ptero [[𓆃]] [🐦 bird](bird)  
 [[𓆞]] #xa® чӏара	çʼərə  
-[[☽]] 𐌕𐌉𐌖𐌓 tiur տարի tari [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn
+[[☽]] 𐌕𐌉𐌖𐌓 tiur տարի tari [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 
-𒇻 TU Tier in 𒆷𒈦𒇻 Lamaštu [[𒇻]] suffix for animals: 𒉿𒇻, 𒇻𒇷𒈬, 𒀝𒂵𒇻, 𓄃 deer 
+𒇻 TU Tier in 𒆷𒈦𒇻 Lamaštu [[𒇻]] suffix for animals: 𒉿𒇻, 𒇻𒇷𒈬, 𒀝𒂵𒇻, 𓄃 deer  
 
 tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
 

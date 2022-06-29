@@ -27,8 +27,8 @@ Other words for wind:
 мух muχ mahli @ [[mar]]e 𓈗  
 ἄνεμος (ánemos) <?> 𓂋𓏠𓈖𓈖𓈉  ?  
 
-𒍣𒆥𒄣 	zi-qi-qu?
-𒍣𒆥𒄣 	wind
+𒍣𒆥𒄣 	zi-qi-qu?  
+𒍣𒆥𒄣 	wind  
 
 
 𓊡[[𓅱]] [[𒅎]] IM  

@@ -1,6 +1,6 @@
 (non) enclitic Particles Interjections  
 
-many bound [[prefix]]es can also be seen as unbound Particles, e.g. [[Gerund]] forms
+many bound [[prefix]]es can also be seen as unbound Particles, e.g. [[Gerund]] forms  
 
 |glyph|phon|meaning|note|  
 |-----|----|-------|----|  

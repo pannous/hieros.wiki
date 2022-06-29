@@ -4,10 +4,10 @@ Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר má'ger möger ⇔ [[
 
 [[𓌹]] [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]]  
 
-𒈥 mar = 𓌻 amore
-𒈥 mar = 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 [[𓃗]][[𓌝]] <> amicare 
+𒈥 mar = 𓌻 amore  
+𒈥 mar = 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 [[𓃗]][[𓌝]] ⇔ amicare  
 
-𓌸𓂋 𒀠𒇻 	al-lu 	hoe, pickaxe
+𓌸𓂋 𒀠𒇻 	al-lu 	hoe, pickaxe  
 
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]] > [[care]]  
 [𓌸](𓌸) Hammer [𓍁](𓍁) Hoe#mer merit, مِحْرَاث miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
@@ -49,7 +49,7 @@ dj
 𓌸 mariam ⋍ [[𒈾]][[𒊏]][[𒄠]] naram:  
 𒀭𒈾𒊏𒄠𒀭𒂗𒍪: Na-ra-am DSîn, meaning "Beloved of the Moon God Sîn"  
 
-ⲙⲉⲧⲉⲣϧⲁⲉ “want” late [[PSM]]
+ⲙⲉⲧⲉⲣϧⲁⲉ “want” late [[PSM]]  
 
 𓏠 𓈖 𓇋 𓐪 𓊛 | moor (ship), marry (to), attach (to), endow (with) | mend marnel = mooring ⋍ marrying  
 𓌻 𓂋 𓍢 𓂡 | bind | amarrar amarrer from Dutch aanmeren moor ⇔ मव्यति mavyati  
@@ -107,5 +107,5 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 
 𒂼𒀀𒅆𒊏  ama-er2-ra "mourner" #amairrû  
 
-𒀀𒄯𒊓𒉡 	a-mur-sa-nu
-𒀀𒄯𒊓𒉡 	wild pigeon <> peace + love!
+𒀀𒄯𒊓𒉡 	a-mur-sa-nu  
+𒀀𒄯𒊓𒉡 	wild pigeon ⇔ peace + love!  

@@ -1,6 +1,6 @@
 [𓍔](𓍔) [𓍘](𓍘)𓏤 Tiegel (kiln/pestle) ≠ [𓍑](𓍑) 𓍒 𓏙 𓐬 𓐭 𓐢 𓐡  𓍓  
 
-𒌅 TU -[[ty]] -[[tum]] 𒀊𒁍𒌅       ab-bu-tu  fatherhood
+𒌅 TU -[[ty]] -[[tum]] 𒀊𒁍𒌅       ab-bu-tu  fatherhood  
 
 -ութիւն -utʿiwn -ություն -utʰjun  
 -ition *-tyon -ity -ety ty  
@@ -24,7 +24,7 @@ DE = VON
 (female) [[Noun]] suffix  
 -ity tranquil => tranquility, obscure obscurity  
 -th heal heil حال health healthy < hale, whole  
--ate derive => derivate  -ātus, -āta,  -ātum [[tum]]
+-ate derive => derivate  -ātus, -āta,  -ātum [[tum]]  
 -tse @ Tocharian -cce -[[ce]] -[[que]] -ique -ig -ich <?> lich [[like]] -ka @Tocharian  
 -त्व -tva: गुरु (guru, “grave, heavy” → गुरुत्व (gurutva, “gravity, heft”  
 -[[𒋾]] [[ter]] [[ture]] [[tion]] [[𒁴]] -tim ⋍ [[𒌈]] -[[tum]] -[[dom]]  

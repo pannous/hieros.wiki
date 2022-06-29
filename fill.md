@@ -1,3 +1,3 @@
-fill < pull (out) < [[pour]] (out) 
+fill < pull (out) < [[pour]] (out)  
 [𓎕](𓎕)  
-𒉺𒇻 	pa-lu pour (out) <> pull, fill
+𒉺𒇻 	pa-lu pour (out) ⇔ pull, fill  

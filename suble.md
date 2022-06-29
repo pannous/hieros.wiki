@@ -1,4 +1,4 @@
-# suble
+# suble  
 
 Egyptian is full of [[subleties]] :  
 𓃹 ≠ 𓃺 Hasen ≠ Haben  

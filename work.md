@@ -1,17 +1,17 @@
-# work 𓅡𓎡𓂡
+# work 𓅡𓎡𓂡  
 
 [[𓂓]] •dvrkar / kvrkar  
 
-𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ
-𓅡 𓎡 𓂡 | WORK, work (for someone), pay taxes, work (horses), carry out (a task), enslave |
+𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ  
+𓅡 𓎡 𓂡 | WORK, work (for someone), pay taxes, work (horses), carry out (a task), enslave |  
 
-𓃀 𓎛 𓀜 𓏜 | forced labour | (tra)baher ⇔ buckeln puck pain@greece / trabaher travailler
+𓃀 𓎛 𓀜 𓏜 | forced labour | (tra)baher ⇔ buckeln puck pain@greece / trabaher travailler  
 
-𒀀𒁀𒊩𒆪 	a-ba-rak-ku
-𒀀𒁀𒊩𒆪 	steward
+𒀀𒁀𒊩𒆪 	a-ba-rak-ku  
+𒀀𒁀𒊩𒆪 	steward  
 
-𒀀𒁀𒆪 	a-ba-ku
-𒀀𒁀𒆪 	to [[lead]] away
+𒀀𒁀𒆪 	a-ba-ku  
+𒀀𒁀𒆪 	to [[lead]] away  
 
 𒀉𒅍 a.gur₃ worker ⇔ 𒀀𒅍 a-gur₃ "a carrier" a.il2 (sic)  
 

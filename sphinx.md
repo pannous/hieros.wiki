@@ -23,5 +23,5 @@
 
 
 
-𒀊𒊓𒋢 	ap-sa-su
-𒀊𒊓𒋢 	(a myth. animal with the body of a cow), (an exotic bovid), sphinx
+𒀊𒊓𒋢 	ap-sa-su  
+𒀊𒊓𒋢 	(a myth. animal with the body of a cow), (an exotic bovid), sphinx  

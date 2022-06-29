@@ -1,5 +1,5 @@
 ŠAR 𒊬 < •[[SCAR]] (in) scribe  सब्ज़ sabz  
-ḪI | [[𒄭]] | ≠ [[𒆸]] 
+ḪI | [[𒄭]] | ≠ [[𒆸]]  
 
 [[𒆪]] KU/[[Kur]]  
 [[𒄩]] KU cod 魚 GU YU ⻥  

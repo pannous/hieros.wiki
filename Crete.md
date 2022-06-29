@@ -1,4 +1,4 @@
-# Crete
+# Crete  
 
 𓐍 𓏏 𓍔 𓄿 𓌙 was once an ethnonym or broad loconym rather than a specific name for an island  
 

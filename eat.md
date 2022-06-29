@@ -1,4 +1,4 @@
-# eat ⇔ [[drink]]
+# eat ⇔ [[drink]]  
 
 𓏘 𓏘 𓀁 | eat | kīkā@CELTIC kau@ SUMER! ← 口 kǒu karu@Guaraní +++ Kaon/mangar@Austronesian  kuw-/meog-@Altaic  
 𓏘 𓏘 𓀁 | eat | ուտել utel ⇔ 𓏘 tell 𓏏 (sic) eatell идэх idekh  
@@ -13,14 +13,14 @@ eat eţ ečč šš essen @ Berber
 口 кхалла  qəlːə Kehle: كل kal אָכַל occul 𓁹 গেলা gela : 𓅨 [[swallow]] gulp голта 𓋴𓅨𓂋  
 口-लेना kǒu-lenā खाना khānā kaon [[carne]] 𓊔 ખાવું khāvũ kauen 𓃖 𓏳  
 
-𒀀𒅗𒇻 	a-ka-lu
-𒀀𒅗𒇻 	bread, food , loaf, to eat
+𒀀𒅗𒇻 	a-ka-lu  
+𒀀𒅗𒇻 	bread, food , loaf, to eat  
 
-𒌋𒆰𒇻 	u-kul-lu
-𒌋𒆰𒇻 	provisions, subsistence
+𒌋𒆰𒇻 	u-kul-lu  
+𒌋𒆰𒇻 	provisions, subsistence  
 
-𒈠𒅗𒇻 	ma-ka-lu
-𒈠𒅗𒇻 	abode, domicile, dwelling, food, meal
+𒈠𒅗𒇻 	ma-ka-lu  
+𒈠𒅗𒇻 	abode, domicile, dwelling, food, meal  
 
 τρώγω trṓgō ⇔ Trog, troph ⇔ kʼrɨf  
 ergreifen? акрыфара kʼrɨf greif? fetch фара ⇔ φαγέω phagéō fresse  

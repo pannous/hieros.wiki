@@ -1,6 +1,6 @@
-# wildcard fallacy
+# wildcard fallacy  
 
-## one sign generating all words 'PTRM=VCLN'
+## one sign generating all words 'PTRM=VCLN'  
 
 TODO: rewrite  
 
@@ -12,8 +12,8 @@ Look at the cluster Pod-Pfote-bein-boot-foot-ferse ... covering everything from 
 
 after 3000 years in the Egyptian language we can suspect many such broad traces *combined* :  
 
-Unfortunately [[sound-change]] and even [[alphabetic-change]] are very real, we just need to be very careful.
-Linguists today are very careful, which is good. Unfortunately this carefulness might go too far and result in [[Bad-Linguistics]] of the second kind: Highly plausible connections get rejected due to some dubious sound change law, as if language strictly abides to laws at all times. 
+Unfortunately [[sound-change]] and even [[alphabetic-change]] are very real, we just need to be very careful.  
+Linguists today are very careful, which is good. Unfortunately this carefulness might go too far and result in [[Bad-Linguistics]] of the second kind: Highly plausible connections get rejected due to some dubious sound change law, as if language strictly abides to laws at all times.  
 
 D-DT-T  
 T-TH-S-C  

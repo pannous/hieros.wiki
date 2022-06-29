@@ -1,4 +1,4 @@
-𒄣𒇻 	qu-lu(m) 	silence  (𒇻 = lamb)
+𒄣𒇻 	qu-lu(m) 	silence  (𒇻 = lamb)  
 
 [[𒁲]] (šul-mu) 𓇺 calm  
 𒁲 (šul-mu) سَلَام salām silence  

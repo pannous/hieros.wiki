@@ -12,7 +12,7 @@
 𓈎 𓋴 𓌟 **ⲕⲁⲥ** = Кость ⇔ Csont ⇔ süňk?  
 𓈎 𓋴 𓌟 **ⲕⲁⲥ**[[ma]] > عَظْم ʿaẓm, “bone” 𓊃𓊪𓄻  
 
-<> ⲁⲕⲟⲛⲏ 	 🇬🇷 f. whetstone, bone ?
+⇔ ⲁⲕⲟⲛⲏ 	 🇬🇷 f. whetstone, bone ?  
 
 Кость > ghost, ghoul 鬼 guī Geist gé 骼 骷 skeleton skull loú:髅  
 Кость > 骨 gǔ @ gou = dog  

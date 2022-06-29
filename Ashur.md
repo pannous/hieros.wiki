@@ -1,9 +1,9 @@
-# Ashur Assur ⇔ [[Shar]]
+# Ashur Assur ⇔ [[Shar]]  
 
 𒀭𒊹 Aššur  
-𒀭𒀸𒋩 Assur   
+𒀭𒀸𒋩 Assur  
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
-Assyria Syria
+Assyria Syria  
 
 𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒃻 𒋩 𒉻 šar Ašur [[Ashur]] 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
 
@@ -26,22 +26,22 @@ Assyria Syria
 𓁷 𓂋 𓏏 𓏏 Azurit ⇔ azure (blue) lapis l'azuli ⇔ [petra](stone)  
 
 
-Aššūr
+Aššūr  
 
-    Assur (political capital of Assyria from the XIV to the IX centuries BCE)
+    Assur (political capital of Assyria from the XIV to the IX centuries BCE)  
 
-𒀀𒈾𒆪   𒁹𒀭  𒊹  𒆕 𒀀   𒈗  𒃲  𒈗  𒃩𒉡   𒈗  𒋙   𒈗 𒆳   𒀸𒋩𒆠
-a-na-ku mAN.ŠAR₂-DU₃-A LUGAL GAL LUGAL dan-nu LUGAL ŠÚ LUGAL KUR aš-šurki
-/anāku, Aššur-bani-apli, šarru rabû, šarru dannu, šarru kiššati, šarru māt Aššūr/
-I, Ashurbanipal, great king, strong king, king of the world, king of Assyria
+𒀀𒈾𒆪   𒁹𒀭  𒊹  𒆕 𒀀   𒈗  𒃲  𒈗  𒃩𒉡   𒈗  𒋙   𒈗 𒆳   𒀸𒋩𒆠  
+a-na-ku mAN.ŠAR₂-DU₃-A LUGAL GAL LUGAL dan-nu LUGAL ŠÚ LUGAL KUR aš-šurki  
+/anāku, Aššur-bani-apli, šarru rabû, šarru dannu, šarru kiššati, šarru māt Aššūr/  
+I, Ashurbanipal, great king, strong king, king of the world, king of Assyria  
 
-Cuneiform spellings Logograms 	Phonetic
-    𒁄𒌀𒆠 (BAL.TILki)
-    𒁄𒋾𒆷𒆠 (BAL.TI.LAki)
-    𒀭𒊹𒆠 (AN.ŠAR₂ki)
-    𒀭𒊹 (AN.ŠAR₂)
-    𒊮𒌷 (ŠA₃.URU)
-    𒀭𒀸 (dAŠ)
-    𒀸𒋩𒆠 (aš-šurki)
-    𒀸𒋩 (aš-šur)
-    𒀀𒋩 (a-šur)
+Cuneiform spellings Logograms 	Phonetic  
+    𒁄𒌀𒆠 (BAL.TILki)  
+    𒁄𒋾𒆷𒆠 (BAL.TI.LAki)  
+    𒀭𒊹𒆠 (AN.ŠAR₂ki)  
+    𒀭𒊹 (AN.ŠAR₂)  
+    𒊮𒌷 (ŠA₃.URU)  
+    𒀭𒀸 (dAŠ)  
+    𒀸𒋩𒆠 (aš-šurki)  
+    𒀸𒋩 (aš-šur)  
+    𒀀𒋩 (a-šur)  

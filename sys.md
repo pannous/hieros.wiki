@@ -5,5 +5,5 @@
 
 𓊃 𓈖 𓂉 𓀁 | kissing | cyssin' sys  
 
-ϫⲓⲛϣⲁϣⲛⲓ 	 m. attainment
-ϫⲓⲛϣⲁⲛϣ 	 m. nourishment
+ϫⲓⲛϣⲁϣⲛⲓ 	 m. attainment  
+ϫⲓⲛϣⲁⲛϣ 	 m. nourishment  

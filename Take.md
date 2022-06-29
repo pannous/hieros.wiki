@@ -11,4 +11,4 @@
 
 𓋴 𓏏 𓊪 [[𓍉]] 𓏥 | choice | 선택 seontaek … 擇 te̍k tho̍k tia̍k ɖˠæk̚ [[take]] 選擇 xuǎnzé choice  
 
-𐍄𐌹𐌿𐌷𐌰𐌽 ziehen “lead” take
+𐍄𐌹𐌿𐌷𐌰𐌽 ziehen “lead” take  

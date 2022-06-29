@@ -48,7 +48,7 @@ Sign | Root | Base | meaning
 𒋯	|	TA GUNU |[[𒋫]][[𒋖]]|  
 𒋆 | ⋍TA gunu | SHIM / šim : smell  
 𒋍	|	SHIM × IGI GUNU |Soma(⋍beer) 𒋆𒅊 ⇔ 𒋋  
-𒂊 | E ~ A-gunu 𒆦𒀀 | in old grapheme
+𒂊 | E ⋍ A-gunu 𒆦𒀀 | in old grapheme  
 
 𒋽	|	TE GUNU |[[𒋼]]  
 𒌘	|	UD × U PLUS U PLUS U GUNU  

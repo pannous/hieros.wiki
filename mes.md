@@ -1,4 +1,4 @@
-meso < medi
+meso < medi  
 [𓄟](𓄟) ⋍ 𒈩?  
 [[𓏶]]  
 [[𒈦]] MAŠ mushù ĝeš [[𒄑]]𒈦 gişşu "tree" ⇔ mushù 木树 mes-tree  
@@ -8,4 +8,4 @@ meso < medi
 [mus](https://en.wiktionary.org/wiki/-mus#Finnish) ⇔ [[ma]]  
 [mus](https://en.wiktionary.org/wiki/-mus#Finnish) ⇔ -[[ism]]  
 
-𒈩𒇻 	miš-lu  half meso.al
+𒈩𒇻 	miš-lu  half meso.al  

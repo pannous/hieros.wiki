@@ -182,21 +182,21 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓏏 𓎡 𓈖 𓂻 | cause to approach, induct (into), cut short, bring on (doom), execute (judgements) | (voll)strecken  
 𓋴 𓐪 𓂧 𓈒 𓀨 | cause to build | s'parta s'builda  
 
-### Egyptian causative forms without known correspondance:
+### Egyptian causative forms without known correspondance:  
 𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  shine?  
 𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?  
 
-### Coptic prefixes
+### Coptic prefixes  
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
 ⲉⲣ- er-   ⲕⲟⲩⲣ:deaf ⇨ ⲉⲣⲕⲟⲩⲣ become deaf [[causative]]  
 ⲉⲣ- ver-  
 ⲉⲣ- zer-  
-ϫⲓⲛ- ~ -ing see [[syn]]
+ϫⲓⲛ- ⋍ -ing see [[syn]]  
 
-[[main]] => remain
-main => [[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ   arrest, restrain 
+[[main]] => remain  
+main => [[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ   arrest, restrain  
 
 
 
@@ -224,14 +224,14 @@ yi tsammani 𓋴.[[ment]]
 
 ⲁ  
 
-[[ה]] ha 𓎛 <> 𓋴 nominal prefix article
-𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel < [[ha]]safár סָפַר 
-• 𓋴 𓃀 𓅱 𓐎    | sumbero > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎 separte סָפַר safár “count” [numbero](numbers)
-maybe double causative of • 𓃀 𓅱 𓐎 𓏛 počítat “count” <> Posten палічы́ць paličýc
+[[ה]] ha 𓎛 ⇔ 𓋴 nominal prefix article  
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel < [[ha]]safár סָפַר  
+• 𓋴 𓃀 𓅱 𓐎    | sumbero > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎 separte סָפַר safár “count” [numbero](numbers)  
+maybe double causative of • 𓃀 𓅱 𓐎 𓏛 počítat “count” ⇔ Posten палічы́ць paličýc  
 
 
 𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte,chart,card => s'crit causative [[Kraft]] ?  
 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme [[scrit]] ⇔  
 
-Hebrew [[ה]] letter h < ch < the? ₪  causative from nouns / article for nouns
-[[𓈍]] הִכְתִּיר hikhtír coronate <= כ־ת־ר k-t-r kéter “crown” 
+Hebrew [[ה]] letter h < ch < the? ₪  causative from nouns / article for nouns  
+[[𓈍]] הִכְתִּיר hikhtír coronate <= כ־ת־ר k-t-r kéter “crown”  

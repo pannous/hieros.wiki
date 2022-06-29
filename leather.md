@@ -5,7 +5,7 @@
 𓈙 𓋴 𓅓 𓈗 𓄛 leather roll ⇔ shism?  
 𓆞 𓄿 𓂋 𓎅 𓏤 sack, leather bag  
 
-𓏛 𓏏 𓏤  | book | tira diri derua “[[book]]” @ Africa <> takarda “book” <> [[card]] 
-𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” <> θέρᾱ !
-𓏛 𓏏 𓏤 | book | διψάρα dipsára “writing-tablet; piece of leather” 𒋢! Mycenaean Greek 𐀇𐁇𐀨 di-pte-ra
+𓏛 𓏏 𓏤  | book | tira diri derua “[[book]]” @ Africa ⇔ takarda “book” ⇔ [[card]]  
+𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” ⇔ θέρᾱ !  
+𓏛 𓏏 𓏤 | book | διψάρα dipsára “writing-tablet; piece of leather” 𒋢! Mycenaean Greek 𐀇𐁇𐀨 di-pte-ra  
 

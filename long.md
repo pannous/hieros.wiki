@@ -7,5 +7,5 @@
 拉长 lācháng  
 
 
-𒀀𒊏𒆪 	a-ra-ku <> jɛɾkɑɾ
-𒀀𒊏𒆪 	to be long <> arc
+𒀀𒊏𒆪 	a-ra-ku ⇔ jɛɾkɑɾ  
+𒀀𒊏𒆪 	to be long ⇔ arc  

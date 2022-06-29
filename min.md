@@ -7,8 +7,8 @@
 [[𒌋𒌋]] man [[menes]] [[amun]]  [[admin]]  
 [[𒌋𒌋]] man ⇔ moon 𒌋  
 
- 𒈫 𒐖 𒑖 𒋰 𒋰 𒐀 𒑊 𒑲
- 
+ 𒈫 𒐖 𒑖 𒋰 𒋰 𒐀 𒑊 𒑲  
+
 መንታ men-ta twin  
 
 [[𒉌]]𒉌 nan = man 男 male  

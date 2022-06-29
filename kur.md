@@ -12,7 +12,7 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 𒉽 Akkadian KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 𑀓 BRAHMI LETTER KA = 4 (quarte)  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
-[[𒄯]] Ḫar Ḫur UR [[𓊖]]
+[[𒄯]] Ḫar Ḫur UR [[𓊖]]  
 [[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú  
 [[𒆸]] [GUR](gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
 [[𒄥]] GUR  
@@ -361,7 +361,7 @@ har = cardō “hinge” Scharnier 閃 shǎn shine ⇔ henge?
 Kur Kopper Kuppel! P=R/P  
 кѫпъ (kǫpŭ, “hill, cair, island”  
 
-kraken क्रॅकन krĕkan кра́кен kráken *krankaz (“crooked”)
+kraken क्रॅकन krĕkan кра́кен kráken *krankaz (“crooked”)  
 
 [𓊖](𓊖) KAR = town χωριό chorió قرية qarya  গ্রাম gram κώμη kṓmē  ગામ gām  ƙauye [[Gau]]  
 [𓊖](𓊖) KAR = Kuhdorf Kuhle [[𓎟]][[𓈋]]  kylä küla գյուղ gyuł  촌락 chollak  
@@ -379,4 +379,4 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 
 Ⱈ   Heru    Heru    Х   /x/     Xěrъ    Kher        Unknown, similar to glagoli Ⰳ and Latin h[30]  
 
-𒅕𒆗𒇻   ir-kal-lu   underworld
+𒅕𒆗𒇻   ir-kal-lu   underworld  

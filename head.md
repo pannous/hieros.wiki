@@ -1,4 +1,4 @@
-capital > Haupt > head
+capital > Haupt > head  
 
 𓂧 𓊪 𓏏 𓋴 𓁶 | headgear | chapits capital cephal caput *kaput 𐌷𐌰𐌿𐌱𐌹𐌸 > Haupt > hēafod > Hööft > hoofd > head  
 [[𓁶]] 1. Top ᵗSchopf Zopf Schöpfer [Cover](cover) cephal Kopf  
@@ -6,8 +6,8 @@ capital > Haupt > head
 [[𓁷]] caput>car/put/'op   корта	kortə kopta (sic)  
 𓉔 𓂧 𓀁 bregma “head”  Scheitel point on skull where coronal suture is intersected by the sagittal suture  
 
-𓂋 𓊪 𓏏 | presiding goddess (of city) | > capital [[head]]
+𓂋 𓊪 𓏏 | presiding goddess (of city) | > capital [[head]]  
 
 
-ϫⲱϫ , ⲁⲛϫⲱϫ , ϫⲁϫ- 	 	head, capital 𐌷𐌰𐌿𐌱𐌹𐌸 Schopfs <> djvd dutt djead > head
+ϫⲱϫ , ⲁⲛϫⲱϫ , ϫⲁϫ- 	 	head, capital 𐌷𐌰𐌿𐌱𐌹𐌸 Schopfs ⇔ djvd dutt djead > head  
 

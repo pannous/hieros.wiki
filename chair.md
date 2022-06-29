@@ -10,13 +10,13 @@
 𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy ( 𓈎 TAR ⋍ QAR 𓏘 )  
 [[𓏘]] QAR ⋍ [[𓈎]] TAR  
 [[𒆪]] KUR ≠ [[𒂉]] DUR ⚠️  
-[[𓈍]] crown [[𓎝]] ≠ throne 𒄑𒆪  tânj tâj taç تاج tag tiara 
+[[𓈍]] crown [[𓎝]] ≠ throne 𒄑𒆪  tânj tâj taç تاج tag tiara  
 
-𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”
-𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s 
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”  
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kursəyā כורסיא  कुर्सी kursī كُرْسِيّ καρέκλα karékla  
-𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑𒄖𒍝 kussī 
-𒀀𒄖 KURᵒⁿ “crown” [[𓈍]]
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑𒄖𒍝 kussī  
+𒀀𒄖 KURᵒⁿ “crown” [[𓈍]]  
 𒊭 ša •sher 🪑 chair [[𓀻]] > ARA  
 
 chair [wanderword](Wanderword) :  

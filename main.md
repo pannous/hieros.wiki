@@ -1,4 +1,4 @@
-𒌋𒌋𒌆𒇻 	main herdsman [[𒌋𒌋]] 𓏠
+𒌋𒌋𒌆𒇻 	main herdsman [[𒌋𒌋]] 𓏠  
 
 [[𓏠]] main remain 𓏠 𓈖 𓏛  per**man**ent permanência permanent  
 
@@ -14,7 +14,7 @@
 𓏠 𓈖 𓄤 𓆑 𓂋 𓉴 𓊖||(locality) Memphis|Main Port  
 𓏠 𓈖 𓄤 𓆑 𓂋 𓉴 𓊖||(locality) Memphis|Memn-fairs (white walls) < Gemäuern-bairo  
 
-[[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ 	 m. arrest, restrain 
+[[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ 	 m. arrest, restrain  
 
 𐌱𐌹𐌻𐌴𐌹𐌱𐌰𐌽	bιleιben	leιbe	bleiben, leave	remain  
 𐌰𐍆𐌻𐌹𐍆𐌽𐌰𐌽	ablιfnen	off-lιfne	ab√leave	remain,abide  

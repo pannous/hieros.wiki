@@ -1,1 +1,1 @@
-capital > Haupt > head
+capital > Haupt > head  

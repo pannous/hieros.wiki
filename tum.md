@@ -1,17 +1,17 @@
-[[𓏛]] term > -ātum tum [[ty]][[ma]]
-𓏛 𓏏 𓏤  | book | •tčōm ϫⲱⲙ čōm [[tum]] tu[[ma]]
+[[𓏛]] term > -ātum tum [[ty]][[ma]]  
+𓏛 𓏏 𓏤  | book | •tčōm ϫⲱⲙ čōm [[tum]] tu[[ma]]  
 
 [[𓍃]] tum don't मत mat 𓅓𓍃 mnot [[𓂜]]  
 
 
-We use '™' as abbrevation for TUM < terminal [[𓏛]]   
+We use '™' as abbrevation for TUM < terminal [[𓏛]]  
 
 [[𒁴]] -tim ⋍ 𒌈 -tum  
 𒌈 -tum abstract noun suffix ⇔ -[[tion]] -[[ty]]  
 𒌈 tum e.g. Reichtum  
 𒌈 dom e.g. freedom  > [[ism]]  
 
-𒌅 TU -[[ty]] -[[tum]] 𒀊𒁍𒌅 	ab-bu-tu  fatherhood
+𒌅 TU -[[ty]] -[[tum]] 𒀊𒁍𒌅 	ab-bu-tu  fatherhood  
 
 
 [[𒉆]] SÍN šīm  
@@ -36,4 +36,4 @@ Elusive / lost / silent -tum (french -ent)
 𓂋 𓊃 𓌘 𓏲 𓏏 𓁹 𓏥 | dream | recent rising risen arise երազ eraz resver™ > rêve 🤍 QED  
 
 
-Mahātmā  Mahā.tmā "great-souled" "venerable"
+Mahātmā  Mahā.tmā "great-souled" "venerable"  

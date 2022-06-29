@@ -5,5 +5,5 @@ sic! => [[sickle]] todo delete!
 [[𓌳]]  
 [[𓌴]]  
 [[𓌷]] machete  
-[[☽]] σελήνη selḗnē סַהַר sáhar.mḗnē μήνη <> nin [[𒊩]]
+[[☽]] σελήνη selḗnē סַהַר sáhar.mḗnē μήνη ⇔ nin [[𒊩]]  
 

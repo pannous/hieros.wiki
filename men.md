@@ -12,5 +12,5 @@
 
 [[𓄣]] -men noun-forming suffix ⇔ [[ment]] [[𒈨𒌍]] mes  
 
-𒈨𒁲𒇻 	me-de-lu
-𒈨𒁲𒇻 	bar, bolt
+𒈨𒁲𒇻 	me-de-lu  
+𒈨𒁲𒇻 	bar, bolt  

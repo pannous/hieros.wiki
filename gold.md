@@ -1,7 +1,7 @@
 Metals are part of a syllable carousel, revolving around roots for 'shine':  
 
 [𓋞](𓋞) Nubian Nobel 𒀭𒀝 Nabu numismatic  
-𓋞 Kyros [[𒆬]][[𒄀]] KU₃.GI  hurāṣu
+𓋞 Kyros [[𒆬]][[𒄀]] KU₃.GI  hurāṣu  
 𓐍 𓋴 𓋞  χρύσεος gold chryso christ:shine  
 𓌈𓋞𓈓  ἄργυρος silver a-kyros => argent (money)  
 𓌈𓋞𓈓 𐀀𐀓𐀫 a-ku-ro argentum अर्जुन árjuna արծաթ arcatʿ  ἀργός  

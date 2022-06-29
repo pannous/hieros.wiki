@@ -1,6 +1,6 @@
 𓅓𓅱𓅭 Musen 🎜 Meisen  
 
-𓅓  𒄷𒄭 mut   (𒀉𒌀𒄿𒄷𒄭 	it-til i-mut “an owl”)
+𓅓  𒄷𒄭 mut   (𒀉𒌀𒄿𒄷𒄭 	it-til i-mut “an owl”)  
 
 [[𒄷]] mušen Mus/Hen Huhn = Bird  
 [𓄿](𓄿) [Har](Har)[bingers](Ba) Häher Heron  

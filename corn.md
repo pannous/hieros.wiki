@@ -1,7 +1,7 @@
-# corn ⇔ grown
+# corn ⇔ grown  
 
 
-☽ տարի tari 𒋫 [[taur]]ᵒⁿ > 𒋡 cowr corn > [[horn]]
+☽ տարի tari 𒋫 [[taur]]ᵒⁿ > 𒋡 cowr corn > [[horn]]  
 
 𓂋 𓎫 𓌽  𓌾  𓌿 𓍀 Gerste  
 

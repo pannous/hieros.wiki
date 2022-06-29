@@ -1,15 +1,15 @@
 [Kur](kur) G-B-R > C-P-R Super roots  
 
-[[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-
+[[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-  
 
-# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob
+# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob  
 
 𒋗𒌒𒁉𒌍𒊭𒀸 šu-up-pé-eš-ša-aš supreme  
 
 Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > ⲉⲃⲟⲗ  
 ἐπι,[[ε]]π[[ι]],over,para,pro,bar,vor,fore,for,ver,er.....  
 
-𓋴 𓄲 𓂋 | Abschrift | scrit [[super]] <> kopier
+𓋴 𓄲 𓂋 | Abschrift | scrit [[super]] ⇔ kopier  
 𓋴 𓃀 𓇼 | scolars | script? speculators sophists specialist √spectate [[sophie]] speaking speech ⇔ savoir savant  
 
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit  
@@ -49,16 +49,16 @@ Jumper Jumbo < •TCMPAR
 120 fly 𓋴 𓁷 𓂋 𓇯      fly up      super(go) >  
 120 fly 𓋴 𓁷 𓂋 𓈐 𓂻    fly up      surr / scare / surge / schreck ^^  
 
-𒉺𒅁𒇻 	šap-lu
-𒉺𒅁𒇻 	low(er)
+𒉺𒅁𒇻 	šap-lu  
+𒉺𒅁𒇻 	low(er)  
 
-𒈲𒉺𒇻 	muš-pa-lu
-𒈲𒉺𒇻 	depression, depth
+𒈲𒉺𒇻 	muš-pa-lu  
+𒈲𒉺𒇻 	depression, depth  
 
-𒈬𒇻 	mu-lu
-𒈬𒇻 	height
+𒈬𒇻 	mu-lu  
+𒈬𒇻 	height  
 
-𒆳𒇻 	šad-lu
-𒆳𒇻 	broad, spacious
-𒆷𒇻 	la-lu
-𒆷𒇻 	exuberance, plenty
+𒆳𒇻 	šad-lu  
+𒆳𒇻 	broad, spacious  
+𒆷𒇻 	la-lu  
+𒆷𒇻 	exuberance, plenty  

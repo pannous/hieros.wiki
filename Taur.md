@@ -1,8 +1,8 @@
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 𒋫 [[Taur]]/[[cattle]] [[𒄞]] gudeal [[cow]]® үгеҙ ügeð  𓃖 𓃕  
 
-# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]
+# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]  
 
-[[☽]] տարի tari 𒋫 [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn
+[[☽]] տարի tari 𒋫 [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 
 
 𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier [[Tier]] [Taur  
@@ -79,14 +79,14 @@ Unusual consistent reading 𓌻 AmaTa ?
 𓈞 𓏏 𓄰 | cow | [[cattle]]  
 
 
-𓐍 𓆼 𓄿 𓅱 𓏏 𓄛 | hide (of animal) | ⇔ der card
+𓐍 𓆼 𓄿 𓅱 𓏏 𓄛 | hide (of animal) | ⇔ der card  
 
 ⲧⲱⲣϣ tōrš either unrelated to taurus, or 𓄟 needs examiniation, yielding •taumrus?  
 ⲧⲱⲣϣ tōrš     𓏏 𓄟 𓋴 𓏞 𓏜    red  
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red QED  
 
-# [[cheese]]
+# [[cheese]]  
 τυρί tyrí Ancient: τυρός m (turós) 𐀶-𐀫	tu-ro		Mycenaean: 𐀶𐁊 (tu-ryo), 𐂤 (𐂤) sīrs  
 
 

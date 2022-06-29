@@ -58,5 +58,5 @@
 Ton Thome אֲדָמָה adamá אֶרֶץ érets [[earth]] <  gweryd [[ground]]  
 
 
-𒀀𒂵𒉡 	a-ga-run-nu
-𒀀𒂵𒉡 	cella
+𒀀𒂵𒉡 	a-ga-run-nu  
+𒀀𒂵𒉡 	cella  

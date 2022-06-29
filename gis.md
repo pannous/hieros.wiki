@@ -1,4 +1,4 @@
 [[𒄑]]  
-[[𒆸]] giš gish (old grapheme?)
+[[𒆸]] giš gish (old grapheme?)  
 
 

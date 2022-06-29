@@ -9,8 +9,8 @@
 𒂇 AGA axe  
 𒂆 AGA3 ax  
 
-𒀀𒂵𒊓𒋃𒆪 	a-ga-sa-lak-ku
-𒀀𒂵𒊓𒋃𒆪 	(kind of ax)
+𒀀𒂵𒊓𒋃𒆪 	a-ga-sa-lak-ku  
+𒀀𒂵𒊓𒋃𒆪 	(kind of ax)  
 
 𒀉𒀸𒃻 a2-aš-ĝar "an ax" a'ašĝar ax = [[axe]] (AE/BE)  
 

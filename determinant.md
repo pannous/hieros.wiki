@@ -9,7 +9,7 @@ New York City
 
 Even though they are not always spoken we postulate that they had always one or more phonetic values.  
 
-# [[complement]]s
+# [[complement]]s  
 It is not always evident whether the determinants repeat the foregoing letters or complement them:  
 
 𓍲 𓈖 𓏌 𓏲 [𓁸](𓁸)  
@@ -46,10 +46,10 @@ Most ubiquitous abstract terminal symbols are:
 
 also see [dual](Dual) [plural](Plural)  [[grammar]] suffixes  
 
-# Duplication / spelled out
+# Duplication / spelled out  
 𓐩 𓏌 𓀁 greet ⇔ 𓐩 𓏌 𓀁 𓐍 𓂋 𓏏 𓏛 𓏥 | greeting ! |   𓐍 𓂋 𓏏 𓏛 𓏥 spelled out +++  
 
-# Complement rule
+# Complement rule  
 Words are often spelled out with different readings to the determinant:  
 
 𓇥 𓂋 𓇋 𓇋 𓏏 𓅭     kite    (krait √[[cry]])  
@@ -66,7 +66,7 @@ Words are often spelled out with different readings to the determinant:
 Possible confusions of specifiers with word reading:  
 𓃀 𓎡 𓎡 𓁸 | hair | back/black-hair?  
 
-# [[Bad Linguistics]]
+# [[Bad Linguistics]]  
 In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :  
 
 Two words for sky  

@@ -4,10 +4,10 @@
 [[𓇻]] δwA: star δuan : stern  
 [[𓇼]] tauraro stern ⇔ Stier taur  
 [[𒀭]] Ding([[er]]) Theon > AN  e.g. 𒀭𒆗 Angel  
-[[𒀭]]𒈾 ⲑⲣⲁⲛ [[tin]] <> stern
+[[𒀭]]𒈾 ⲑⲣⲁⲛ [[tin]] ⇔ stern  
 [[𒀯]] MUL multiple 3 stars (𒀯mul-triple/𒀯mul-tuple)  
 [[𒁯]] •Star DAR/TAR: 𒌋[[𒁯]] Venus:[[Ishtar]] [[Gyne]]:GÙN/gunû  
-[[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star <> [[sun]]
+[[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
 4 cardinal directions  
 4 [[side]]s sidere sīdus “star; constellation” ⇔ [[set]] [[sit]] [[steh]] Stunden  
 

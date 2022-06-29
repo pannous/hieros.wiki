@@ -2,7 +2,7 @@
 𒉣𒈨 ABGAL sage  
 𒅅 GAL  
 
-GAL2    [[𒅅]]  ĝal2  gál
+GAL2    [[𒅅]]  ĝal2  gál  
 GAL4    𒊩  
 GAL5    𒋼  
 GALA    𒍑𒆪  

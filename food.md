@@ -10,4 +10,4 @@
 
 口 кхалла  qəlːə Kehle: كل kal אָכַל occul 𓁹 গেলা gela : 𓅨 [[swallow]] gulp голта 𓋴𓅨𓂋  
 口-लेना kǒu-lenā खाना khānā kaon [[carne]] 𓊔 ખાવું khāvũ kauen 𓃖 𓏳  
-𒀀𒅗𒇻 	a-ka-lu  bread, food, loaf, to eat
+𒀀𒅗𒇻 	a-ka-lu  bread, food, loaf, to eat  

@@ -19,11 +19,11 @@ QUOTH < [[𒅗]][[𒆤]] kiti <
 [𒆠𒁉𒋾](kur) qí-bi-ti **Gebot** 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 𒆠𒉈𒈠 qí-bí-ma [quoth](chat)  
 
-# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :
+# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :  
 𓌃 𓂧 𓏏 𓏜  MATTER  
-𓌃 𓂧 𓏏 𓏜 | matter, affair |
-𓌃 𓂧 𓏏 𓈓 | 𐌼𐌰𐌸𐌻𐌴𐌹𐌽 “speech,discourse” | [[mouth]]eln mauscheln  masln <> [quasseln](chat)
-𓌃 𓂧 𓏏 𓏥 | speak, address (someone), speech, word, plea | 
+𓌃 𓂧 𓏏 𓏜 | matter, affair |  
+𓌃 𓂧 𓏏 𓈓 | 𐌼𐌰𐌸𐌻𐌴𐌹𐌽 “speech,discourse” | [[mouth]]eln mauscheln  masln ⇔ [quasseln](chat)  
+𓌃 𓂧 𓏏 𓏥 | speak, address (someone), speech, word, plea |  
 
 Vast spectrum of derived words:  
 dice [[duce]] doceō teach docket **docu**ment [[token]] < [[take]] < **[[track]]** trag > [[𓈍]] [[tag]] 𓏴 > ✓ tick ticket ⇔ [[title]] [[tablet]] 𓇼 𓏏 𓇳 Tag [[𒌓]]?  

@@ -1,4 +1,4 @@
-### Power
+### Power  
 
 [𓅢](𓅢) Pfau  
 [[𓄈]] boss basileo ⇔ bos [[𓃾]][[𓃒]] bull  

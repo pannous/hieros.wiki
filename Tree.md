@@ -5,10 +5,10 @@
 𓇋 𓈙 𓂧 𓏏 Ast  
 𓆱 𓏏 𓏤 “tree”  (in Sinuhe)  
 
-𓅡 𓈎 𓆭 | tree, moringa arabica | 𐌱𐌰𐌲𐌼𐍃 Borkum Birke birch <> [[book]]
+𓅡 𓈎 𓆭 | tree, moringa arabica | 𐌱𐌰𐌲𐌼𐍃 Borkum Birke birch ⇔ [[book]]  
 𓃀 𓅡 𓄿 𓈎 𓆭 | tree, olive tree | 𐌱𐌰𐌲𐌼𐍃 Borkum Birke birch  
 
-𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ~ tree (PIE *dóru) < trewą Trieb struppe Gestrüpp strap strophe see [[book]] 
+𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ⋍ tree (PIE *dóru) < trewą Trieb struppe Gestrüpp strap strophe see [[book]]  
 
 𓍿 𓂋 𓏏 𓆭 willow : ṯreet / treec / 𒋫𒀀𒊒 tāru™ víðir Weide®  
 𓍿 𓂋 𓏏 𓆭 | willow | treec >  ტირიფი ṭiripi trogalleiro тал tal  <<  
@@ -16,8 +16,8 @@
 [[𒄑]][[𒂞]] GIŠ geed EREN ⋍  
 𓆭 abre arbra  
 
-𒀀𒁕𒊒 	a-da-ru
-𒀀𒁕𒊒 	a tree
+𒀀𒁕𒊒 	a-da-ru  
+𒀀𒁕𒊒 	a tree  
 
 [[𓍲]] 𓈖	ⲧⲱⲛ,tṛ́ṇa,χλόη,turn,trenn,tṇṛ́a,tundra,thunder,tornado,Taur > thalassa स्तन stana𓏏𓏏,ocean,don,zank,χειμ,σχοιν,σεισμ, sinew  
 𓍲 𓈖 𓆭   δένδρον déndron : tree [[symmetry]]  !  
@@ -26,7 +26,7 @@
 𓋴𓆭 ssəžžāŧ < taddagt ?  
 𓋴𓆭 asklu < axlijj ?  
 
-# Tree
+# Tree  
 𒌁 TIR/TER tree(s)  
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  

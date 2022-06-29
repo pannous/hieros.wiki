@@ -1,4 +1,4 @@
-𓇋 𓏠 𓈖 𓅆 
+𓇋 𓏠 𓈖 𓅆  
 Amun [𓀮](𓀮)  
 [[min]]  
 [[menes]]  
@@ -9,9 +9,9 @@ Amun [𓀮](𓀮)
 [[admin]] men  
 [[adam]] [[don]]  
 adam ⇔ red crown  
- ⇔ [[moon]] ?
+ ⇔ [[moon]] ?  
 
-𒌋𒌋 •[[Amun]] [[shar]]²
+𒌋𒌋 •[[Amun]] [[shar]]²  
 
 𓇋 𓏠 𓈖 𓅆 | Amun | ⇔ [[amen]] (right!) Oh Jemine / Herr Jemine  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  

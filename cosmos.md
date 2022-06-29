@@ -11,7 +11,7 @@ also see [numbers](Numbers)
 0) Null 𓏌 nill none mono primodial mound 'mundo' 𓏌𓏌𓏌𓇯[𓈗](𓈗) Nun𓀭 Amun?  
 1) Erst Air [𓄿](𓄿) [𓇯](𓇯) [𓉔](𓉔)𓄿𓏏𓇯 haute photair first  
 2) Dual [𓈋](𓈋) *dval valley Tal tell(hill) 𓈋 devil dvelling [𓈇](𓈇)taui II lands  
-3) tertial product revolution [[𓏛]] 𓏏 𓏤 
+3) tertial product revolution [[𓏛]] 𓏏 𓏤  
 3) Trinity [𓈉](𓈉)[𓇾](𓇾) Terra terrain territory  
 4) zəmin [[𓊃]] ज़मीन zamīn zemin chan saran (Zimmer<timber-floor)  
 4) Four quarters [𓊖](𓊖) KurOrt Center Court [𓊖](𓊖) 4 cardinal corners of cities, earth and sky:ciel  

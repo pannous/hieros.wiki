@@ -1,8 +1,8 @@
 Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀  
 
-[[VIR]] wir [[man]]
+[[VIR]] wir [[man]]  
 
-𒀀𒉿𒇻𒌅  a-wi-lu-tu  •a'viraty humanity (Lamm<ram)  •viramtion <> virality
+𒀀𒉿𒇻𒌅  a-wi-lu-tu  •a'viraty humanity (Lamm<ram)  •viramtion ⇔ virality  
 
 
 𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits, Regiment / Rechter / Rackers / Rookies / rect-pers?  
@@ -21,10 +21,10 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 𓂋 𓍿 | Retenu (Syria) |  
 𓊃 𓀀 | Man | Sir 𓀙 𓄊  
 
-ר־כ־ב rkb < 𐎗𐎋𐎁 rkb primary, or from [[𓌝]]
-ר־כ־ב rkb > “ride” 𓂋 𓃗-c-b equipe, cheval 
-רֶכֶב rékhev Recke (rider warrior) <> Ritter
-ר־כ riče <> ride 
+ר־כ־ב rkb < 𐎗𐎋𐎁 rkb primary, or from [[𓌝]]  
+ר־כ־ב rkb > “ride” 𓂋 𓃗-c-b equipe, cheval  
+רֶכֶב rékhev Recke (rider warrior) ⇔ Ritter  
+ר־כ riče ⇔ ride  
 
 [[ha]]man ⇔ 𓁷 Mensch ⇔ منشان menšēn “because” ⇔ [[ment]]  
 

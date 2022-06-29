@@ -11,5 +11,5 @@
 
 
 
-𒀀𒋛𒊒 	a-si-ru
-𒀀𒋛𒊒 	captive, prisoner of war
+𒀀𒋛𒊒 	a-si-ru  
+𒀀𒋛𒊒 	captive, prisoner of war  

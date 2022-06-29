@@ -1,28 +1,28 @@
-𒋛𒀀 (ligature)
+𒋛𒀀 (ligature)  
 
-𒋛𒀀 (DIRI)
+𒋛𒀀 (DIRI)  
 
-    Sumerogram of watārum (“to exceed”)
+    Sumerogram of watārum (“to exceed”)  
 
-Sumerian
-Noun
+Sumerian  
+Noun  
 
-𒋛𒀀 • (diri, dirig /dirig/)
+𒋛𒀀 • (diri, dirig /dirig/)  
 
-    excess
+    excess  
 
-Verb
+Verb  
 
-𒋛𒀀 • (diri, dirig /dirig/)
+𒋛𒀀 • (diri, dirig /dirig/)  
 
-    to exceed, surpass
-    to be big, huge, abundant
-    to be excellent, supreme
-    to be powerful, competent
+    to exceed, surpass  
+    to be big, huge, abundant  
+    to be excellent, supreme  
+    to be powerful, competent  
 
-Etymology 2
-Verb
+Etymology 2  
+Verb  
 
-𒋛𒀀 • (diri, dirig /dirig/)
+𒋛𒀀 • (diri, dirig /dirig/)  
 
-    to float, glide
+    to float, glide  

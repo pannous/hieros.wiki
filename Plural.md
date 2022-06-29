@@ -49,7 +49,7 @@ suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [𓇋](𓇋)𓇋
 Ein Arm ⇨ 2 Hände  
 Ein Bein ⇨ 2 Podi  
 
-Connection between [[𓅱]], old turkish plural -ler and -er ?  Sport => Sportler vs Sattler Ziegler
+Connection between [[𓅱]], old turkish plural -ler and -er ?  Sport => Sportler vs Sattler Ziegler  
 Connection between -ler and combined plural+actor marker -en.er > -ner : Redner 𓏌𓏲 Tischler !?  
 
 Maybe the dual was lost because of graphical confusion between [[𓏲]] & [[𓍢]] wn/wr : egg-Augen-Eier (dual/plural)  

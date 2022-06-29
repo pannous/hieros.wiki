@@ -9,5 +9,5 @@
 
 [[𓌢]]𓈖𓂉 smell/sense @ nose sansana @ Hausa  
 
-𒀊𒁍 	ap-pu <<
-𒀊𒁍 	nose
+𒀊𒁍 	ap-pu <<  
+𒀊𒁍 	nose  

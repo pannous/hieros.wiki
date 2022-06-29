@@ -1,9 +1,9 @@
-# as
+# as  
 
 𒀸 aš  
 𒍗 uš  
 𒀾 aš ASH2 eš ⇔ 𒁹 𒋗  
-𒐋 aš [[6]] numbers
+𒐋 aš [[6]] numbers  
 
 AS  𒊍  
 AS4 𒍞  

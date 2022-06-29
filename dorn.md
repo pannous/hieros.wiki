@@ -1,8 +1,8 @@
-# dorn ⇔ corner ⇔ [[horn]]
+# dorn ⇔ corner ⇔ [[horn]]  
 
 [[𓇮]] [[𓆰]]  
 
-[[𓐪]] Dorn ⇔ corner 
+[[𓐪]] Dorn ⇔ corner  
 
 𓊹 𓂧 𓍯 𓅱 𓇼 | morning star | [[dawn]]  
 

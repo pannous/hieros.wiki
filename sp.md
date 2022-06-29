@@ -1,1 +1,1 @@
-[[𓐪]] sporn? π[[dorn]] ?
+[[𓐪]] sporn? π[[dorn]] ?  
