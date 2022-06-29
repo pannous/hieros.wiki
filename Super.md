@@ -48,3 +48,17 @@ Jumper Jumbo < •TCMPAR
 
 120 fly 𓋴 𓁷 𓂋 𓇯      fly up      super(go) >  
 120 fly 𓋴 𓁷 𓂋 𓈐 𓂻    fly up      surr / scare / surge / schreck ^^  
+
+𒉺𒅁𒇻 	šap-lu
+𒉺𒅁𒇻 	low(er)
+
+𒈲𒉺𒇻 	muš-pa-lu
+𒈲𒉺𒇻 	depression, depth
+
+𒈬𒇻 	mu-lu
+𒈬𒇻 	height
+
+𒆳𒇻 	šad-lu
+𒆳𒇻 	broad, spacious
+𒆷𒇻 	la-lu
+𒆷𒇻 	exuberance, plenty

@@ -122,3 +122,7 @@ dawn > δwn > sun ?
 
 𓍲 𓈖 𓍢 𓂡 | encircle, enclose, surround | ⇔ Sun šnnt  
 
+
+<> soon
+𒀀𒁲𒋩𒊑 	a-di sur-ri
+𒀀𒁲𒋩𒊑 	forthwith, soon

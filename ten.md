@@ -2,3 +2,4 @@
 [[𓎆]] [[𓎭]] [[𒌋]] 10 [[𒀹]] tenû (turned)  
 [[𐏓]] ⋍ [[𓌙]] tian  
 [[𒋧]] ŠÚM [[10]] shén 什 十 shí  
+[[𒀭]] 𒀭𒈾 [[tin]] <> dēnārius dinar dēnī (“ten each”) ? 

@@ -27,3 +27,5 @@ PIE *H4eğ- ‘mener, guider’ (a well-established root)
 
 [Hexer](hero) hatten Hakennasen:  
 ![](https://raw.githubusercontent.com/pannous/images/main/susa_stamp_seals.jpg)  
+
+𒀀𒅆𒁍 	magician, sorcerer

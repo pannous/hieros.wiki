@@ -1,4 +1,4 @@
-# ag  
+# ag
 
 aĝ2  
 
@@ -25,7 +25,7 @@ AGRIG   𒅆𒁾
 AĜRIG   [[𒅆𒁾]]  
 AGRUN   𒂍 𒉣 "cella; bedroom"  
 
-# aĝarin #agarinnu  "matrix, mother-creator / beer mash, beer bread crucible"  
+# aĝarin #agarinnu  "matrix, mother-creator / beer mash, beer bread crucible"
 𒂼𒋆 aĝarin4  
 𒂼𒂆  aĝarin3  
 𒂼𒋋 aĝarin5  

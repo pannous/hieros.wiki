@@ -1,9 +1,11 @@
-# alphabetic change
+# alphabetic-change
 
 wholesale shift of phonetic sign interpretation  
 
 Imagine a world where instead of 'h' people say 'h'. Huh?  
 Point in case, Americans pronounce the letter 'h' as 'hage' whereas Brittish pronounce 'h' as 'age'.  
+
+Wide spread homophonic readings. If the whole continent reads one word similarily, how can it have had a different pronunciation 2000 years ago? Other than early sound change at the root, and the very strong influence of the biblical canon one mechanism which surely transformed the whole landscape is ‘phonetic infection’ through [[alphabetic-change]]. Say a very letter of the alphabet surely but slowly shifts from P->PH/PF->F->H in the age of written words and liturgies this can (and will and had) catastrophic effects on the stability of languages. The invention of the alphabet thus acted in two opposite ways: On the one hand it guaranteed a millennial reinforcing stability of the dictionary. On the other hand, if things shifted (or broke), the whole corpus changed. While generally counteracting lexical and sound changes, if things changed, they changed on steroids. 
 
 While this does not have too many repercussions on the vocabulary (yet), such changes in alphabetic pronounciations often have wholesale [[sound-changes]] throughout the language as a result. (Compare French hamburger = 'amburger')  
 
@@ -11,24 +13,52 @@ This precondition is exuberated in reconstructed liturgal languages. In isolated
 
 Fortunately grammarians give hints when and when not such changes occured. If grammarians clearly and unmistakenly lable a character as vowel, its possible consonatic ancestry is lost at that stage. Such sources would lose all meaning if there is any chance that they were altered in the process of scribal copying: If Aristoteles original grammar was copied by monks 1000 years later they would surely imprint their own bias onto the original work. Only literally original sources can be consulted.  
 
-Alphabetic Change can often be traced back through ancestral alphabets and historic contexts. On the other hand, alphabetic changes can reflect back on ancestral alphabets so that the 'errors' of modern scholars extend to previous alphabetic, perpetuating modern readings to false reconstructions of older readings. The comparative method can reveal relative connections better than absolute positions of millenium old linguistic constellations.
+Alphabetic Change can often be traced back through ancestral alphabets and historic contexts. On the other hand, alphabetic changes can reflect back on ancestral alphabets so that the 'errors' of modern scholars extend to previous alphabets, perpetuating modern readings to false reconstructions of older readings. The comparative method can reveal relative connections better than absolute positions of millenium old linguistic constellations.
 
 Known cases of alphabetic change:  
 [[𓎡]] ⋍t > k (probably)  
 
 split of a sign 'van' intwo vν = ոn (no change, this equality is valid today!)  
 
+There is a wide range of familiar and unfamiliar consonants humans can produce, much more than common alphabets of less than 30 signs could map:
+
+Nasal								 	  m̥ 	m 		ɱ 		n̼ 			n̥ 	n 			ɳ̊ 	ɳ 	ɲ̊ 	ɲ 	ŋ̊ 	ŋ 		ɴ 				
+Plosive 							  p 	b 	p̪ 	b̪ 	t̼ 	d̼ 			t 	d 			ʈ 	ɖ 	c 	ɟ 	k 	ɡ 	q 	ɢ 	ʡ 		ʔ 	
+Sibilant affricate 		  ts 	dz 	t̠ʃ 	d̠ʒ 	ʈʂ 	ɖʐ 	tɕ 	dʑ 								
+Non-sibilant affricate 	pɸ 	bβ 	p̪f 	b̪v 			t̪θ 	d̪ð 	tɹ̝̊ 	dɹ̝ 	t̠ɹ̠̊˔ 	d̠ɹ̠˔ 			cç 	ɟʝ 	kx 	ɡɣ 	qχ 	ɢʁ 		ʡʢ 	ʔh 	
+Sibilant fricative 			s 	z 	ʃ 	ʒ 	ʂ 	ʐ 	ɕ 	ʑ 								
+Non-sibilant fricative 	ɸ 	β 	f 	v 	θ̼ 	ð̼ 	θ 	ð 	θ̠ 	ð̠ 	ɹ̠̊˔ 	ɹ̠˔ 		ɻ˔ 	ç 	ʝ 	x 	ɣ 	χ 	ʁ 	ħ 	ʕ 	h 	ɦ
+Approximant 						ʋ 						ɹ 				ɻ 		j 		ɰ 						ʔ̞
+Tap/flap 								ⱱ̟ 		ⱱ 		ɾ̼ 			ɾ̥ 	ɾ 			ɽ̊ 	ɽ 						ɢ̆ 		ʡ̆ 		
+Trill 									ʙ̥ 	ʙ 							r̥ 	r 			ɽ̊r̥ 	ɽr 					ʀ̥ 	ʀ 	ʜ 	ʢ 		
+Lateral affricate 			tɬ 	dɮ 			ʈɭ̊˔ 	ɖɭ˔ 	cʎ̝̊ 	ɟʎ̝ 	kʟ̝̊ 	ɡʟ̝ 						
+Lateral fricative 			ɬ 	ɮ 			ɭ̊˔ 	ɭ˔ 	ʎ̝̊ 	ʎ̝ 	ʟ̝̊ 	ʟ̝ 						
+Lateral approximant 		l 				ɭ 		ʎ 		ʟ 		ʟ̠ 				
+Lateral tap/flap 				ɺ̥ 	ɺ 			ɭ̥̆ 	ɭ̆ 		ʎ̆ 		ʟ̆ 		
+
+The following sometimes only hints to affinity of sounds without representing the true english pendant.
+
 Candidates for such fundamental shifts in mapping characters to sounds are:  
+[[𓎛]] H < Ḫ ḫ ḥ < HR < TR
+[[ϩ]] R > Ḫ > H
 [[հ]] ᵖh>h  
-[[ե]] ˢj/ᶜj/ᵗʰ > j  ( ե ⋍ tj)  
 [[յ]] ᵗʸ > j  
 [[ա]] ˢa/ᵟa > a  
+[[ե]] ˢj/ᶜj/ᵗʰ > j  ( ե ⋍ tj)  
 [[ո]] [[𐌿]] ⋍ vu > vɔ/ɔ (ok որոշ = vɔˈɾɔʃ)  
 [[α]] pha>a  
-[[y]]  
-[[𐍅]]  
-[[𐌾]]  
-[[𐍈]]  
+[[y]] γ /ʒ/ > y
+[[𐍅]] γʳ > ᵞv > v
+[[ⲩ]] γʳ > ᵞu > u
+[[𐌾]] Gj > ɕj > j
+[[𐍈]] Q® > ƕʍ > wvo > w
+[[ⲏ]] Н N > hn > η /ɑ̃ⁿ/ > E Eh < Ēta < •hĒta < •henta < •hemnta 
+[[Н]] ⲏ N > hn > η /ɑ̃ⁿ/ > H Ha < Han < •henta < •hemnta 
+[[η]] η > hn > ɑ̃ⁿ > eⁿ < ēta < •hēta < •henta < •hemnta 
+[[Я]] R > yɻ yɺ̥ yɺ yɾ̼ yɾ̥ yɾ yɽ̊ yɽ ? > YA 
+
+
+Most modern letters that look familiar don't just do it superficially, they mostly have a common history and thus common pending sounds. 
 
 A radical conjecture, which would take years to ingest, is that some of our very familiar letters had (slightly) different readings 2000 years ago. The confusion arises when different stages of the letter are mixed at different times. If the letter 'i' was read as 'r' at some stage it surely was not at other stages or dialects. If all branches of languages switched from one reading to another, the original reading could nearly be forgotten.  
 
@@ -52,3 +82,75 @@ New Armenian հուր  hur ⋍ huo 火
 հաստ 	hast  feist (fat, thick)  
 հայր 	hayr  père vatr (father)  
 հետ տալ het tal phathal πτύω փսխել pʿsxel 	𓃀 𓈙 𓅱 𓂐 𓏥  (spittle)  
+
+
+
+Problem:
+Wide spread homophonic readings. If the whole continent reads one word similarily, how can it have had a different pronunciation 2000 years ago? 
+
+Problem:
+# Redundancy
+why would one postulate 
+ⲏ~N when we already have ⲛ
+ⲉ~∑ when we already have Ϣ	ϣ Ϭϭ Ⲥⲥ Ⲅⲅ Ⲋⲋ
+ⲩ~r when we already have 𓍱~ⲩ~γ~g 
+
+Solution:
+There is a wide range of familiar and unfamiliar consonants humans can produce, much more than an alphabet of less than 30 signs could map.
+
+Additionally single signs can represent consonant clusters : z=ts ψ=ps q=kw … [[todo]] more
+
+On the other hand alphabetic (false) consonant clusters can truely represent a single sound: sch = ʃ …
+
+Solution:
+Other than early sound change at the root, and the very strong influence of the biblical canon one mechanism which surely transformed the whole landscape is ‘phonetic infection’ through [[alphabetic-change]]. 
+
+Problems:
+Interchangability of “vowels”
+ⲏ ↔ ⲓ   N <> R  
+ⲏ ↔ ⲟ  N <> S
+
+Solution:
+N <> R are similar if using indian-like semivowels
+May be different grammatical forms completely lost.
+Expected ⲏ ↔ _ ~ ung
+
+Solution:
+# Imperfect orthography.
+As today, there was surely not a one to one mapping between characters and sounds.  
+There may have been orthographic rules when clustering signs, or some readings may just have been out of band for no (good) reason. Just browse through the modern english dictionary if you are not a bored or nodding linguist.
+
+Solution:
+# Redundancy
+μήνη mḗnē m.mn.vn.hn
+ⲍⲉⲛⲏⲥ zonos is really z.s.n.hn.s
+ⲍⲉⲛⲏⲥ genus is really g.s.n.hn.s
+ⲏⲛ ⲛⲏ (difference stress nN Nn => EN NE!)
+
+Since the spelling of [[Coptic]] is often transparent with the greek 🇬🇷 cognates, possible reconstructions of dialectic pronunciation may extend to greek words. It is conceivable that the letters ⲏ Н N > hn > η were read as •hemnta > Ēta at the same time. Since many of the greek words are part of our english vocabulary, we are heavily biased and resistant to attach new vocalizations to accustomed sequences of characters.
+
+
+σελήνη selḗnē [[☽]] סַהַר sáhar.mḗnē μήνη 𒌋 MAN [[moon]] 𓏠 𓃽 <> nin [[𒊩]]
+
+ἥλιος hḗlios “sun” in the reconstruction would yield something similar to ἥλι Nelir or Neri
+While such a form would be completly unfamiliar to us, and contradict a connection ἥλιος <> solarius,
+ἥλι Nelirᵒˢ or Neriᵒⁿ (λι rr redundancy/clarification) might find a home in  
+наран naran ⲣⲏ ܢܘܗܪܐ nuhrā, nuhhārā, [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr light[[𒂟]] nûru нэфнэ năfnă? Evenki: ӈэри ŋəri Bengali: নূর nur  ⇔ illuminare and finally could have a synthesis in Javanese: [sunar](sun)
+An inverted reading Neri ἥλι Inri would raise eyebrows (not only of scepticism but of strange intimacy):
+If one believes the strong “sun” background of the whole Christ saga,  ἥλι Inri suddenly becomes almost obvious, especially if it is a bound [[article]] form ἥλι < [[µ]] λι < [[RI]] rì 日 <> 𓂋 𓂝 𓇳 𓏤 ray, ra, re
+
+Inri acronym reading of "Jesus Nazareth King Jews." may be [[PSM]].
+
+Suddenly 𓂋𓇳 ⲣⲏ reflects back the R<>S change of [[𓂋]] ar arse os “mouth”
+𓂋𓇳 ⲣⲏ •RUNᵈ / SUN / KÜN (𓂋 ~ 口 kǒu)  or even
+𓂋𓇳 ⲣⲏ <> пие päiväⁿ 𓂋 ⲣⲟ pù 𒅤 mouth  
+
+This quickly yields to a feeling of "the whole system falls apart".
+The trick is to observe the direct connections one at a time.
+Then the utter state of confusion yields invaluable insights, however exactly the pathing between the connectios might have arisen.
+
+Naturally we are adversed to matching a fractional core λι in ἥλιος with 3/5~60% 'packaging' to known roots.
+However there is much precedence:
+ⲁⲍⲁⲑⲟⲥ agados ⲁ.ⲍⲁⲑ.ⲟⲥ ⲍⲁⲑ > GAD > good
+
+On the other hands it would not surprise, in fact should be expected, that other subunits of ⲁⲍⲁⲑⲟⲥ 'good' read slightly differently would yield other words for 'good' in the Eurasian language tree. While this is quickly reminiscent of the [[wildcard-fallacy]], logically it makes sense to derive many short words from one long root.

@@ -11,3 +11,6 @@
 [[𒌋𒌋]] man = king  
 
 [[𓄣]] -men noun-forming suffix ⇔ [[ment]] [[𒈨𒌍]] mes  
+
+𒈨𒁲𒇻 	me-de-lu
+𒈨𒁲𒇻 	bar, bolt

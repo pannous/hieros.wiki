@@ -1,5 +1,4 @@
-𓋴𓆭 GIŠ 𒄑 > 𓋴𓆭 ash Esche espe ⇔ spear  
-
+𓋴𓆭 GIŠ 𒄑 > 𓋴𓆭 ash Esche 𒀀𒋗𒄷 	a-šu-ḫu espe ⇔ spear  
 
 𓆭 ⋍ 𓏏 [[tree]] in  
 𓇋 𓈙 𓂧 𓆭 =  
@@ -16,6 +15,9 @@
 
 [[𒄑]][[𒂞]] GIŠ geed EREN ⋍  
 𓆭 abre arbra  
+
+𒀀𒁕𒊒 	a-da-ru
+𒀀𒁕𒊒 	a tree
 
 [[𓍲]] 𓈖	ⲧⲱⲛ,tṛ́ṇa,χλόη,turn,trenn,tṇṛ́a,tundra,thunder,tornado,Taur > thalassa स्तन stana𓏏𓏏,ocean,don,zank,χειμ,σχοιν,σεισμ, sinew  
 𓍲 𓈖 𓆭   δένδρον déndron : tree [[symmetry]]  !  

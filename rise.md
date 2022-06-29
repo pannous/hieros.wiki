@@ -60,3 +60,5 @@ causative form:
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | •µ.g.b.®  •gobeti ko'êtî ?
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | изгрев izgrev opposite : مَغْرِب maḡrib غُرَاب ḡurāb <> شُرُوق šurūq (aš-šams) 
 
+𒂊𒇻 	e-lu
+𒂊𒇻 	arise, exalted, high, tall, to be high, to cross over, to go up

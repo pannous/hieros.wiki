@@ -12,7 +12,7 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 𒉽 Akkadian KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 𑀓 BRAHMI LETTER KA = 4 (quarte)  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
-[[𒄯]] Ḫar  
+[[𒄯]] Ḫar Ḫur UR [[𓊖]]
 [[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú  
 [[𒆸]] [GUR](gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
 [[𒄥]] GUR  
@@ -379,3 +379,4 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 
 Ⱈ   Heru    Heru    Х   /x/     Xěrъ    Kher        Unknown, similar to glagoli Ⰳ and Latin h[30]  
 
+𒅕𒆗𒇻   ir-kal-lu   underworld

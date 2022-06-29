@@ -4,6 +4,11 @@ Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר má'ger möger ⇔ [[
 
 [[𓌹]] [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]]  
 
+𒈥 mar = 𓌻 amore
+𒈥 mar = 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 [[𓃗]][[𓌝]] <> amicare 
+
+𓌸𓂋 𒀠𒇻 	al-lu 	hoe, pickaxe
+
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]] > [[care]]  
 [𓌸](𓌸) Hammer [𓍁](𓍁) Hoe#mer merit, مِحْرَاث miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
 𓌸 Hebel  أَحَبَّ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love  
@@ -102,3 +107,5 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 
 𒂼𒀀𒅆𒊏  ama-er2-ra "mourner" #amairrû  
 
+𒀀𒄯𒊓𒉡 	a-mur-sa-nu
+𒀀𒄯𒊓𒉡 	wild pigeon <> peace + love!

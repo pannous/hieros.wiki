@@ -8,14 +8,18 @@
 [[𓈍]] crown [[𓎝]] ≠ throne [[𓊩]] 𒄑𒆪  tânj tâj taç تاج tag tiara כ־ת־ר k-t-r kéter, “crown” 
 [[𓈍]] הִכְתִּיר hikhtír synthesis
 
+[[𒊭]] ša •sher 🪑 [[chair]] [[𓀻]] <> 𒄑𒄖𒍝 kussī 
+[[𒊭]] TA [[𒋫]] taur throne
 
-𒄑𒆪 KURᵒⁿ crown
-𒄑𒆪 KURˢ  throne كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑 𒄖 𒍝 kussī  𓋴 cushion:
-𒄑𒆪 KURˢ  chairs 𒄑[[𒄖]]𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s כורסיא kursəyā कुर्सी kursī كُرْسِيّ καρέκλα karékla  
-𒄑𒆪 DURᵒⁿ throne
-𒄑𒆪 DURˢ dais
-𒄑𒆪𒈨𒌍 daises 
-𒄑𒆪 TUKUL تَخْت taḵt تاج tag taç tâj [[𓈍]]
+[[𒄖]]
+
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s kyrios [[𓋞]] 
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kursəyā כורסיא  कुर्सी kursī كُرْسِيّ καρέκλα karékla  
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑𒄖𒍝 kussī 
+𒀀𒄖 a-gu KURᵒⁿ “crown” [[𓈍]]
+
+𒄖𒍝𒇻 	gu-za-lu® 	throne-bearer
 
 𓐍 𓈖 𓂧 𓅂 | throne | crownd Ghandi गडी gaḍī գահ سریر sarir cathaoir ríoga 玉座 ぎょくざ gyokuza
 𓐍 𓈖 𓂧 𓊍 | throne | Kanda… chandelier ← ㅈcrowned

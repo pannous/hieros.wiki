@@ -1,3 +1,5 @@
+𒄯 ḫar < ḫur < [[kur]] 𒄯[[𒃻]][[𒌋𒌋]] mountains (•murntwin/moontwin/•KurSchanZen) 𒄯𒊕 ḪUR.SAG  
+
 [𓈉](𓈉)  ⛰️ ⇔ 𓈙  
 mount ⇔ month 𓇺 [[moon]]  
 mount ⇔ mouth [[𓂎]]  

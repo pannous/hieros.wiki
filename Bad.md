@@ -2,10 +2,18 @@ see [[Bad-Linguistics]]
 
 [[𒁁]] BÀD blood  
 [[𒂦]] bàd baut  
-[𓏁](𓏁)  
+[𓏁](𓏁) bath  
 
-𓃀 𓏏 𓍔 𓏴 𓅪 | wrong, crime | BAD…  
+بەد bed @ Kurdish (not a loan?)
+بد  bëd @ Persian
+بد  bad 
+վատ vat (Old Armenian)
+
 𓊄 𓃀 𓏏 𓅁 | wrong, evil | …bad  
+𓃀 𓏏 𓍔 𓏴 𓅪 | wrong, crime | BAD…  
+𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | *ɸowtus fuath fuathaich ⇔ fear PIE *pew ᵖodiar ōdī hate  
+
+maybe derived from some kind of misstep [[𓃀]] <> pity
 
 # bad ≈ bath [[baut]] [[𓊅]]
 [[𒂦]]  baut ⋍ 𓉐[[𒁁]]  in modern form  
@@ -46,3 +54,10 @@ see [[Bad-Linguistics]]
 
 
 𓇋 𓊃 𓆑 𓏏 𓅪  
+
+[[BAD]] <> [[MOON]] !?
+bad <> ⲉⲃⲁⲧⲉ ⲁⲃⲏⲧ ⲉⲃⲟⲧ “moon” 
+bad <> ominous abominiation
+яман yaman <> 𓇋 𓏠 𓈖 𓅆
+ϩⲟⲟⲩ <> σελήνη <> 
+ϩⲟⲟⲩ <> ⲟⲟϩ ⲓⲟϩ IOH 𓇋 𓂝 𓎛

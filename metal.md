@@ -24,6 +24,10 @@ ORE3 𓃋
 
 𒆬 KU.BAR Kupfer 𒆬 ⇔ •[cure](kur) 4+4 curve corner [[𓊋]] ...  
 
+# ore.on Iron
+𒌓𒉣𒇻 	par-zil-lu
+𒌓𒉣𒇻 	iron
+
 # [[copper]]
 [[𒆬]] KU₃ Erz 𒍏+𒆬=𒍐  (𒆬> 𒌋 ) ≠ [[𓊋]]  
 [[𓈕]] copper chop  კეპავს  kˀɛpˀ  
@@ -41,23 +45,50 @@ ORE3 𓃋
 𓋞  [[𒆬]] [[𒄀]] KU₃.GI  
 
 # [[lead]]
+𒀭𒈾𒆪 	an-na-ku  	lead, tin  <> D-N-T
 𒀭𒈾 | anna | lead ⇔ aqua [[𒀀]] ?  
 
-𒀀 𒃼     | a-gar3    | lead | aqerloq @ Norse  
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | duktar [[duce]] 𒅗 𒂵 DU.GA command  
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | قَادَ qāda < ق و د q-w-d <> guide
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | jhead > לead > lead VS
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | johda johdattaa@Uralic *johtadak !
+𓂧 𓎛 𓏏 𓏮 𓈓 | lead | dvéret <>  עוֹפֶרֶת oféret  <> 𒀀 𒁈 abaru(tum)
+
+𒀀 𒁈     | a-bar2    | lead | #abāru > *blīwī Blei ⇔ blue-[[black]] :  
+𒀀 𒁀 𒀸   |	a-ba-rum | lead | #abārum #abāru™ עוֹפֶרֶת oféret  
+𒀀 𒁀 𒀸   |	a-ba-rum | lead | •(ab)führen büuran
+𒀀 𒁀 𒆪 		| a-ba-ku  | to lead away !
+𒀀 𒃼    | a-gar3    | lead | aqerloq @ Norse  
 𒀀 𒈖     | a-gar5    | lead | արճիճ arčič  
-𒀀 𒁈     | a-bar2    | lead | #abārum עוֹפֶרֶת oféret ⇔ *blīwī Blei ⇔ blue-[[black]] :  
 𒂍 𒃻     | e2-gar    | lead | qurşun қорғасын qorğasın хорһлҗн ⇔ хар тугалга 'khar tugalga' "black tin"  
 𒂍 𒋞 | e2-gar8   | lead | قورقوشم qurquşm > кургаш qurgaş > сурб surb sirb zirêç سرب sorb  
 
-𒀀𒈖 𒉿 a-gug2-PI "a metal item" ⇔ արճիճ arčič [[lead]]  
+… 𒈖 / 𒁈 gar/par ⇔ կապար kapar ⇔ Blei 𓈔 Beil ?  
 
-…𒈖/𒁈 gar/par ⇔ կապար kapar ⇔ Blei 𓈔 Beil ?  
+‘to lead’ and ‘lead (metal)’ are connected since ancient times: 𒀀 𒁀 𒀸 / 𒀀 𒁀 𒆪 !
+
+leiden leiten 𐍄𐌹𐌿𐌷𐌰𐌽 ziehen
+
+𒀀𒈖 𒉿 a-gug2-PI "a metal item" ⇔ արճիճ arčič [[lead]]  
 
 
 # tin
+tin < ⲑⲣⲁⲛ !
+𒀭𒈾𒆪 an-na-ku  	lead, tin  ⇔ aqua [[𒀀]] ?  
 𒀭𒈾  an-na "tin or lead" #annaku  
+𒀭𒈾 ᴰna *dinom *tiną tina tin ☑ 
+𒀭𒈾 ⲑⲣⲁⲛ <> stern star
+
+𒀭𒈾 <> dēnārius dinar dēnī (“ten each”) ? 
+
 [[𓈕]] [cone](cone) [tin](tin) [𓆩](𓆩)  
 [[𓈕]] #tsa *tza *ts tsc sc  
+
+Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [[𒋾]] since ancient times.  
+
+𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [𓊨](𓊨)[𓏣](𓏣)  < ♀[𓋹](𓋹) Θankh > Zink > אָנְכָא ānḵā नाग 𒀭𒈾 anaku > nāgá [𓊖](𓊖) [[nagar]]  
+
+𒁷 TIN [𓍿](𓍿) [CON](CON) 
 
 # iron
 𒀭𒁇  an-bar "iron" #parzillu 𒁇…  

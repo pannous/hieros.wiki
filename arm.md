@@ -37,3 +37,5 @@ The Ɣ component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could al
 
 кул kul ⇔ knie=Kehle  
 
+𒀀𒄷 	a-ḫu
+𒀀𒄷 	a priest, arm, bank, bathed’, brother, side

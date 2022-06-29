@@ -1,0 +1,32 @@
+
+𓈖 𓇋 𓇋 | therefore, for it, because of it | now… 
+𓈖 𓏮 | (adv. used after an imperative) therefore, for it, because of it | now, nun
+𓈖 𓏮 | now … |
+𓈖 𓏮 | now … | 𒁲 maritime ~ ma-ti-ma
+
+# maintenant <> en ce moment <> [[manu]] [[tend]]
+
+𒀀𒁲𒈠𒋾𒈠 	a-di ma-ti-ma
+𒀀𒁲𒈠𒋾𒈠 	until now
+
+𒀀𒉏𒈠 	a-num-ma
+𒀀𒉏𒈠 	now
+
+𓎼 𓂋 𓏏 | (enclitic part.) moreover, now | 
+
+𓈖 𓆑 𓄿 𓊪 𓏏 𓁸 | thus it was | now…
+
+𓇋 𓂋 𓍿 𓈖 | (enclitic part.) now, but | ergon
+𓇋 𓂋 𓎡 | (enclitic part.) but, now | ergo 'right
+𓇋 𓂋 𓏏 | (enclitic part.) now, but | fürs / first / fort / art! / ert / äh / vs just
+
+𓇋 𓎼 𓂋 𓏏 | moreover, now | y¬
+
+𓂋 𓍿 𓇱 | (int.) whither ? | right?… «man!» ^^
+𓂋 𓍿 | (enclitic part.) now, but | right! … res +-+ / esse / erth / erst! ere? / est-ce … / V13➙ST
+𓂋 𓍿 𓈖 | (enclitic part.) now, but | right now! right, now…  re then / reason / raison
+
+<> soon
+
+𒀀𒁲𒋩𒊑 	a-di sur-ri
+𒀀𒁲𒋩𒊑 	forthwith, soon

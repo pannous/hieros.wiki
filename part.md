@@ -2,6 +2,9 @@
 [[𓄋]]𓊪𓏲𓏏𓏴𓀁 [[part]] apart > aber, but  
 [[𓐣]] 𓂝 𓏛  
 
+𓄛 ~ 𐁇 pte <> [[part]] pelt peltis spalten 
+𓄛 ~ 𐁇 in 𐀇𐁇𐀨 di-pte-ra /diptera/ διφθέρᾱ 𓅷 𓅱 𓍼 / 𓏛 𓏏 𓏤 𓏤
+
 [[𒁀]] ba [[part]] [divide](2), distribute, [[ge]]**be** > give  
 𒁀 ba [[portion]], apportion  
 𒁀 ba [[pass]] 𓊪 𓊃 𓈙 𓏴 (divide)  ⇔ post, paste, piece, putk- (Tocharian B)  
@@ -11,16 +14,16 @@
 𒄸 ḪUB 𓄙 hoof < حافِر ḥāfir  < ha.Ferse פַּרְסָה parsa √[[part]]  
 𒄸 ḪUB 𓄙 hoof < حافِر ḥāfir  < خُفّ ḵuff < PIE *ḱoph₂ós Kufe 𓃘  
 
-# PAIR ⇔ PART  
+# PAIR ⇔ PART
 𓃀 ⲫⲁⲧ ⋍ ⲣⲁⲧ [p](ⲣ)rat  
 𓃀 پیر pair | Urdu  
 𓃀 पैर [[pair]] | Hindi  
 𓃀 perna Latin  => pierna Spanish  
 
-# PART => separate [[causative]]  
+# PART => separate [[causative]]
 𐀭-𐀞-𐀝-𐀺-𐀕-𐀜	 sa-pa-nu-wo-me-no •separated  
 
-# break, fract, fork  
+# break, fract, fork
 
 • Arabic فلق (flq) [to split] with Sanskrit परशु (paraśu) [Axe], probably related to PIIr paraću. Also, πέλεκυς (pélekys) [Axe] but it is probably from Pre-Greek βέλεκκος [Pulse] influenced by the semitic pronounciation.  
 

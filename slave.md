@@ -12,6 +12,7 @@ Arier orja  “slave” probably from *áryas “Aryan” ori уре ure вар 
 Andro ἀνδράποδον andrápodon "human [feet](servant)" 𓃀 𓎛 𓏮 𓂡  нево́ля nevólja  
 Andere ἀνδράποδον andrápodon [Unter](nieder)tan 𓈖𓆓 𓀀 𓁐 𓏏 serf, serfs, underling  √[[nieder]]𓏏 ⇔  
 Asians 𓃘 asiamar [[𒀲]]𒋙 Imerišú asin 𓃘 ass 𓋫𓍿𓏏𓈉 Asiatics 𓉻𓂝𓅓𓌙𓀏  
+Asyrians  𒀀𒋛𒊒 	a-si-ru  captive, prisoner of war
 Ammorites [[𓌻]] 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐	weavers, servants, underlings	mauriter  
 Armenians ? 𓎛 𓌼 𓈖 𓏌 𓏲 𓏏 𓏮 𓀀 servant Hamenurites  •𓎛𓌼 [[Troy]] Druids ?
 Bukar? 𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ

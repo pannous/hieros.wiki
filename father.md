@@ -19,6 +19,8 @@ Likely it was just an orthographic convention: al'pha = [pha](alpha) at beginnin
 [[𒀊]] abbe < papa  
 
 
+𒀀𒁍 	a-pu
+𒀀𒁍 	1. father 2. open , hole, opening in the ground
 
 𒀜𒁕 [[𒍪]] [[𒈨]] [[𒂗]]  
 Vadda thy me han.  

@@ -1,4 +1,4 @@
-[𓃾](𓃾) α  
+[𓃾](𓃾) α 
 
 The first letter 'alpha' in modern [Alphabet](Alphabet)s  
 
@@ -8,14 +8,25 @@ This is reflected in the Futhark, the rune alphabet:
 
 The Fe rune ᚠ (Old Norse fé; Old English feoh) represents the f-sound in the Younger Futhark and Futhorc alphabets. It cognates to English fee, wealth, fee with the original meaning of Vieh : "sheep" or "cattle" (Dutch Vee, German Vieh, Latin pecum, Sanskrit pashu).  
 
+[𓃾](𓃾) α  ἄλφα 𐤀 ʾ “aleph” 
+
+𒀠 𒁍 	al-pu 	bull ox
+
+𒀠𒁍 	al eph ef eƒ e ~ a/o
+
+⇔ 𒀖   AP [[Apis]] [[alpha]] [[bull]] [[𓃒]] water-buffalo  
+
+𐤀𐤋𐤐 ʾlp, “bull, ox, head of cattle”
+
 [𓃾](𓃾) α  al'pha : das Vieh,  
 [𓃾](𓃾) α  al'phal : the bull  
-[𓃾](𓃾) α  al'phais : bos (buffallo)  𓐑𓊪[𓃒](𓃒) '[Apis](Apis)' Bull  
+[𓃾](𓃾) α  al'par פר : the bull  
+[𓃾](𓃾) α  al'phais : bos (buffallo)  𓐑𓊪[𓃒](𓃒) '[Apis](Apis)' Bull  < bos < boc < byk:  
+[𓃾](𓃾) α  al'byk : der Bock “bull” Proto-Slavic *bykъ. Proto-Turkic *buka “bull” bika буга 
+<> bucêt “to sound, to buzz” Latvian bukti “to moo” bukas “bittern” Welsh bugad “lowing, bellowing”
 
 𒀀 [[alpha]] < al.pal  ⇔ [[Apis]] [[bull]] late reading:  
 𒀭𒊹𒆕𒀀 Assurbanipal ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Ashurbanipal_in_Akkadian.png/59px-Ashurbanipal_in_Akkadian.png) Aššur-bāni-apli or Aššur-bāni-habal  
-
-
 
 compare  
 Letter 'A' [𓄿](𓄿) Aar = eagle / [air](Air)  
@@ -41,3 +52,5 @@ The f component was consistently 'lost' amongst many branches of the alphabet:
 Likely it was just an orthographic convention: al'pha = [pha](alpha) at beginning of word.  
 
 [[𒀊]] abbe < papa  
+
+𓃒 𐤀𐤋𐤐 ʾlp <> help  PIE *ḱelb-, *ḱelp- <> [[kalb]]

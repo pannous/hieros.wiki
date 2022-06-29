@@ -1,16 +1,21 @@
-# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
+# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!
 [[arm]]  
 
 [[𐀨]] ra ⋍ 𓂋𓂝𓂞 ⇔ [[right]]  
 
+𓐤 𓂋 𓏤 𓇋 𓏏 𓇋 | judge | √right  
+𓐣 𓂝 𓏛 𓂋 𓇋 𓇋 𓏏 𓏛 | judge | ⇔ do-right, [[writ]]
 
 𒍠   imittu ⇔ [[Maat]] ™  
-𒍠   imittu ܝܡܝܢܐ   yammīnâ የመን  yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )  
+𒍠 al'imittu limit !
+𒍠 imittu 𓇋 𓏠 𓈖 𓏏 𓈉  ܝܡܝܢܐ yammīnâ የመን yaman Yemen ( right side west )  
+𒍠     ⇔ 𓂋 𓏠 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side |  
+
 
 𒍠 ⇔ 𓂋 𓏠 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side |  
 
+𒍠 zak[[µ]] 𐎘𐎋𐎎 ṯkm “shoulder” <> rücken / right
 
-𓐤 𓂋 𓏤 𓇋 𓏏 𓇋 | judge | √right  
 
 𓅆 Greift 𓅆 𓏏 𓏮    غَرْب ḡrb “west” ⇔ West 𓋀 𓊿  
 
@@ -22,3 +27,5 @@
 𓌷 𓂝 𓏜 | (adj. and v.) rightful (of property), rightly belong (to)  
 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 | (adv.) truth, right-doing, righteousness, justice, rightness, orderly management |  
 𓌷 𓂝 𓅂 𓁦 𓏥 | just men, the righteous (the blessed dead) |  
+
+𓄛 ~ 𐁇 in 𐀇𐁇𐀨 di-pte-ra /diptera/ διφθέρᾱ 

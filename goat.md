@@ -4,13 +4,18 @@
 𓃶 bock boc/boz > oc/oz ⇔ bos ox 𓃒  
 𓃙 goats gat/gaz 𓃴 gazelle kaz/kat kid cattle 𓃒 𓃙 ⋍ 𓃔 cow ⇔ gavr 𓃙 caprico  
 
+# goat
 [[𒄞]] GUD goat / [[cattle]]  
+𓋾 𓅱 𓏏 𓃙 | herds | Heqrds  
+𓋾 𓅱 𓏏 𓃙 | goats | goad 𓋾 [[goat]] <> guide
+𒁍 gid₂ •goad <> [[𓋾]] ϫⲟⲩⲕϩ “goad” 
+𒁍 gid₂ guide <> 𒁍 PU pull <> zug Ziege!
 
-# ibex 𓃵 > 𓃲 > 𓃶  
+# ibex 𓃵 > 𓃲 > 𓃶
 𓇋 𓃀 𓏡 𓅱 𓃲 | Barbary sheep | ewe ovis  
 𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ewe / ibra ibex bock  
 
-# Bock  
+# Bock
 𓃵 ibex bok Bock באָק 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi [[goat]]  
 
 the connection between bock and bos or goat and cattle becomes apparent:  
@@ -127,3 +132,6 @@ The wild BEZOAR ibex of the Zagros Mountains is the likely original ancestor of 
 𐀀-𐀐-𐀩	a-ke-re	•'he collects (goats)' ⇔ ἀγείρω  
 𐀀-𐀑-𐀪-𐀊	a-ki-ri-ja	•'wild creatures' describing goats ⇔ ἄγριος ⇔ anger?  
 𐀀-𐀑-𐀴-𐀪-𐀊	a-ki-ti-ri-ja	wild ⇔ tier  
+
+
+ϫⲟⲩⲕϩ “goad” ϫⲟⲕϩ⳼ ↔ ϫⲟⲩⲕϩ “bite”

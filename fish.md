@@ -8,6 +8,10 @@
 
 𒄫 piš <> 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish )
 
+# butt, Butt, Heilbutt, halibut
+𒀀𒁍𒌅 	a-bu-tu
+𒀀𒁍𒌅 	a fish 
+
 𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋 
 
 ψ Ψ Poseidon
@@ -101,3 +105,7 @@ libyen= Le Byen (Fish) ⇔ Lebanon
 𓈖 𓈙 𓅓 𓅱 𓏏 𓏥 𓈒 | scales (of fish) | Nau𓆞𓆠squāma>śëme 𓈙𓅓𓅱 ⋍ Scmwt… cennyn  שופּ Schµppe +++  
 𓈖 𓈙 𓅓 𓇋 𓇋 𓏏 𓆛 𓏥 | scales (of fish) | unahi@Austronesian … 𓈙𓅓𓅱 suomu/śëme@Uralic +++  
 𓈖 𓈙 𓅓 𓇋 𓇋 𓏏 𓆛 𓏥 | scales (of fish) | 𒈾 ña 鱼 ngṳ̀ مِيزَان mīzān  
+
+
+𒀀𒃻𒂵𒊒 	a-gar-ga-ru
+𒀀𒃻𒂵𒊒 	(kind of fish(-spawn))

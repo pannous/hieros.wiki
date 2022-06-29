@@ -1,6 +1,21 @@
-☾ 𒌋  
+☾ 𒌋 YHWH 𓇋 𓂝 𓎛 jꜥḥ ⲓⲟϩ IOH ⲟⲟϩ ый ıy ай ay 𒀭𒂗𒍪 *āńk
 
-𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>  
+shining round sickle sick old ominous lunatic somnambulic mean main menstrual monthly moon
+
+𒌙 mouth / middle (ma.utu 𒌙  murub₆)
+𒌘 month  
+𒌗  moon  
+
+𓇋 𓏠 𓈖 𓅆 Ammon Amun ⲁⲙⲟⲩⲛ Ἄμμων Ámmōn Ἅμμων Hámmōn [[main]] god of some, amen   
+
+☽ σελήνη selḗnē סַהַר sáhar.mḗnē μήνη 𒀭𒂗𒍪 <> nin [[𒊩]]
+
+
+☽ 𒊩 🌓 MUNUS meso [[middle]]
+
+𒌋 mono vs lone luna < לְבָנָה l'vaná [[µ]]vaná νη! μήνη mḗnē [[η]]
+
+𒌋 MAN mono [[moon]] μήνη mḗnē [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗 𒎙 𒈫 min = [[2]]  
 𒌋𒌋𒌋 many moons [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
 ![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
@@ -8,10 +23,10 @@
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓  
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
-𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)
-𒌗 סהרא sahrā
 
-☽ տարի tari 𒋫 [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ 
+𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)
+𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!) < 
+☽ տարի tari 𐌕𐌉𐌖𐌓 tiur [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ 
 
 𒌚 month 𒌓𒌍 ~ 𒌚 ITI, ITU, TI₁₀ time [[𒌓]] UTU  
 
@@ -20,7 +35,7 @@
 [[𒈬]] MU reminiscent of [tally](moon) stick 𒌍
 
 
-
+ⲉⲃⲁⲧⲉ #ebate бяг ʙẹg
 ⲉⲃⲁⲧⲉ embote sym.bⲁⲧⲉ "Iti" ⇔ white  
 ⲁⲃⲏⲧ  embnt Mond (ambi) ⇔ ebony  
 ⲉⲃⲟⲧ  embot mo't month  
@@ -96,11 +111,17 @@ neu     𓇸	9 neun	ichneumon
 ♢ ἀδάμας (ⲁⲇⲁⲙⲁⲥ adámas/adáman, “a diamond” Highest of Ores ⋄❖♢♦⛋🔶🔷🔸🔹  
 [[𒌋𒌋]] man admin  
 
+# LUNA
 la lune  
 le moon 🍋lemon (yellow [color](color))  
+luna Old Latin losna, Proto-Italic *louksnā, PIE *lówksneh₂  *lewk- light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)
+лѹна luna Old Church Slavonic 
+σελήνη selḗnē סַהַר sáhar.mḗnē μήνη <> nin [[𒊩]]
+σελήνη selḗnē  selas-nā σέλας sélas  *swelō (“dazzling light, a glare”) [[shine]]
 
 moon measurement: Menge [𓏠](𓏠) 𓈖 𓏴 𓏌 ⇔ [Numbers](Numbers)  
 
+# Mother / Father moon ? ⲉⲃⲁⲧⲉ / empathy
 𓅐 Mother [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)𓏯𓅐  ⲛⲟϣⲉⲣ = vulture  n-sh-r  
 𓅐 Mother [Nature](cosmos) [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)𓏯𓅐  ⲛⲟϣⲉⲣ = vulture  n-sh-r  
 Early roots of this [image](image) may go back to [Shamanism.png](Shamanism.png) and [göbekli tepe](https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe), as does [𓅐](𓅐) and the [city](http://www.egyptprivatetourguide.com/wp-content/uploads/2017/05/Ancient-Egyptian-art-the-Libyan-palette2.png) ![covenante](http://gobeklitepe.info/wp-content/uploads/Gobeklitepe_Galeri_008.jpg)  
@@ -110,3 +131,20 @@ Early roots of this [image](image) may go back to [Shamanism.png](Shamanism.png)
 𒌗 = 𒌚 warḫum “month, new moon”  
 
 𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | con𓇓 symbⲁⲧⲉ ⲉⲃⲁⲧⲉ  
+
+𓍖 𓂐 | menstruate | bronze/red <> menekşe 🌝𓇺𒌍  طَمْث ṭamṯ <> adam (blood) قمر qamar
+
+
+# [[BAD]] <> [[MOON]] !?
+bad <> ⲉⲃⲁⲧⲉ ⲁⲃⲏⲧ ⲉⲃⲟⲧ “moon” 
+bad <> ominous abominiation
+яман yaman <> moon
+ϩⲟⲟⲩ <> σελήνη 
+ϩⲟⲟⲩ <> ⲟⲟϩ ⲓⲟϩ IOH 𓇋 𓂝 𓎛
+
+
+𒂊𒉡𒊭𒀀 	e-nu ša Ea
+𒂊𒉡𒊭𒀀 	lord of Ea
+
+𒂊𒉡𒊭𒌍 	e-nu ša Sin
+𒂊𒉡𒊭𒌍 	lord of Suen

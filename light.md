@@ -1,35 +1,33 @@
-# light  
+# light
 
-
-
-## light  
+## light
 Abkhaz: алашара (alašara) la'[sara](sun)  
 Aromanian: lunjinã ⇔ lune  
 Mandarin: 光亮 [guāng](sun)liàng  
 Armenian: լույս (hy) (luys)  
 Gothic: 𐌻𐌹𐌿𐌷𐌰𐌸 n (liuhaþ)  
 
-# ge.licht  
+# ge.licht
 Cornish: golow  ⇔ glow  
 
-# illuminare  
+# illuminare
 Bengali: আলো (bn) (alo)  
 French: lumière  
 Hawaiian: lama, ao  
 
-# aura 𓇶𓇳 halo  
+# aura 𓇶𓇳 halo
 Hebrew: אוֹרָה (he) f (orá), אוֹר (he) m (ór)  
 Coptic: ⲟⲩⲱⲓⲛⲓ  
 Bengali: আলো (bn) (alo)  
 
-## bright ⇔ fire  
+## bright ⇔ fire
 Gujarati: પ્રકાશ (gu) m (prakāś)  
 Amharic: ብርሃን (bərhan)  
 Assamese: পোহৰ (pühor)  
 Ancient: φῶς n (phôs), φέγγος n (phéngos), (Epic) φάος n (pháos)  
 Korean: 빛 (ko) (bit),  
 
- ## laila / night ≠ nuh[hārā](sun)  
+ ## laila / night ≠ nuh[hārā](sun)
 Classical Syriac: ܢܘܗܪܐ m (nuhrā, nuhhārā)  
 [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr : light 1/noir  
 [[𒂟]] nûru  
@@ -45,13 +43,13 @@ Northern Kurdish: ronî (ku) f, ronahî (ku)
 Hindi: रौशनी (hi) f (rauśnī)  
 Bengali: রৌশনী (rouśni) ⇔ [roz](ra)  
 
-# sweet white ≠ schwatt  
+# sweet white ≠ schwatt
 Bulgarian: светлина́ (bg) f (svetliná)  
 světъ, from Proto-Indo-European *ḱweytos “bright; shine”.  
 श्वेत śvetá, “white, bright”  
 Old English hwīt (English white).  
 
-## sun shine [[𓋹]] ⇔ gün  
+## sun shine [[𓋹]] ⇔ gün
 Thai: แสง (th) (sɛ̌ɛng)  
 Georgian: სინათლე (sinatle)  
 Korean: 광 (ko) (gwang)  

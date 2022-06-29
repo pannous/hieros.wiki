@@ -3,3 +3,6 @@
 ⇔ [[sheep]] 𓋴 [[𓃜]] [[𓃛]]  
 ⇔ [[sank]] 𓃶 [[bock]]  
 ⇔ ramp [[𓐘]] [[𓐜]] [[𓐞]]  
+
+𒀀𒌅𒁺   a-tu-du << wae-t-dur vædder Widder
+𒀀𒌅𒁺   ram, wild sheep

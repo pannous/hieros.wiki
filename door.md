@@ -69,3 +69,6 @@ Oromo: baibala
 
 𐌳𐌰𐌿𐍂𐌰𐍅𐌰𐍂𐌳𐌰 	 dørawerda	Tür-wärter +++	 porter,gatekeeper  
 𐌳𐌰𐌿𐍂𐍉𐌽𐍃 	 daurōns 	Twor 2-doors !!!	 double gate  
+
+𒀀𒇧𒇻 	a-bul-lu (sic!) a'por™
+𒀀𒇧𒇻 	gate

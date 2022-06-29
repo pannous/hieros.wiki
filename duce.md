@@ -2,6 +2,26 @@ duce = dictate, talk, lead, command (seduce)
 [[dice]] chat  
 𒅗 𒂵 DU.GA command  
 
+𓂧 𓎛 𓏏 𓏮 𓈓 | lead | duktar [[duce]]
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | duktar [[duce]]
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | قَادَ qāda < ق و د q-w-d <> guide
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | jhead > לead > lead VS
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | johda johdattaa@Uralic *johtadak !
+𓂧 𓎛 𓏏 𓏮 𓈓 | lead | •dvhret <>  עוֹפֶרֶת oféret  <> 𒀀 𒁈 abaru(tum)
+
 ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader  
 
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen Horus hier? •[[Sir]] (ⲟ=𐤏)  
+
+𐍄𐌹𐌿𐌷𐌰𐌽 ziehen “lead” take
+
+𐌰𐌹𐍂𐌶𐌾𐌰𐌽	aιrzɕen	aιrshe	~urge	delude,mislead
+𐌱𐌹𐌳𐌾𐌰𐌽	bedɕen	de	bitten, beg < plead, pledge	request,ask,pray,beg
+𐌱𐌹𐍄𐌹𐌿𐌷𐌰𐌽	betιuḫen	tιuḫe	beziehen (Länder…) ~through?	traverse,move,through,go,about,lead,around,take,along,through
+𐌱𐍂𐌹𐌲𐌲𐌰𐌽	brιngen	brιnge	bringen	bring,lead,conduct,make,render,become
+𐌿𐍃𐍄𐌹𐌿𐌷𐌰𐌽	austιuḫen	tιuḫe	aus~ziehen aus…tücken?	lead,drive,out,finish,fulfil
+𐍄𐌹𐌿𐌷𐌰𐌽	tιuḫen	tιuḫe	ziehen till tear traction…	pull,draw,drag,lead
+𐌱𐌹𐌳𐌰	beda	bida	Bitte, plead	request,plea,prayer
+𐍃𐍅𐌽𐌰𐌲𐍉𐌲𐌰𐍆𐌰𐌸𐍃	swnagugafaƌs	svnagōgafaƒs	synagogue	leader,synagogue
+𐍆𐌰𐌿𐍂𐌰𐌼𐌰𐌸𐌻𐌴𐌹𐍃	vormaƌleιs	fore-maƒleιs	VorMädel;)	leader,chief
+𐍆𐌰𐌿𐍂𐌰𐌼𐌰𐌸𐌻𐌹	vormaƌlι	fore-maƒlι	VorMädel;)	leadership,rulership

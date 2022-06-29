@@ -146,6 +146,11 @@ Claiming a name is "purely Akkadian" when there is infinite insecureity in the p
 
 𓇋 𓃀 𓃙 𓈗 𓀜 ⇔ Ibrahim Abraham אַב aḇ  הֲמוֹן hăˈmōn [[𓏠]] WOT  
 
+# Onomatopoeia everywhere
+Though there is no doubt that onomatopoeia forms a fundamental part of human speech, what linguists often overlook is that there are hundreds of plausibile sounds connected to entities. In the example of cow its "moo, boo, hoo, …, …".
+So if neigboring languages use similar words for animals, onomatopoeia is no carte blanche to dismiss relatedness.
+Point in case: [[bull]]
+
 # Bad Egyptology
 
 In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :  

@@ -165,3 +165,6 @@ spelled out / xenotic 𓋴 𓅱 :
 𓌢 𓌢 𓈖 𓏛 𓏥 | associate | •associonter  
 
 𓂧 𓌳 𓇦 | bind together | δym [[sym]] δescim  
+
+𓋴 𓌫 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ !
+𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ !

@@ -15,6 +15,24 @@ Chinese has a large number of homo/heterotonal homophonous morphemes, which woul
 
 合羽 (kappa) for the Portuguese capa, a kind of raincoat. The characters can mean "wings coming together", as the pointed capa resembles a bird with wings folded together.  
 
+# acronym readings
+Acronym readings are an extreme form of PSM and can yield almost anything, any connection in any language.
+
+# subunit matching
+This is why in the analysis of words in the dictionary corpus, splitting long sequences of signs into short meaning-lets instantly yields absurd connections at the scholars volition. Most of them likely wrong. Under all circumstances must a most exhaustive matching be preferred to a subunit matching. Prime example being 
+
+𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱 [[𓌝]] horse chariot
+Even though splitting the word into components (lion-hunter / horse-car) might be completly reasonable, 
+the best etymology is no etymology at all:
+𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱 | horse chariot | 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/ 
+
+On the other hand [[alphabetic-change]] can broaden the possibile associations even further.
+This quickly results in the [[wildcard-fallacy]]
+𓎛 𓇳 𓎛 | forever eternal | √[[DURA]]
+
+# calques
+
+
 Icelandic  DANGER: PIE!  
 
 eyðni, meaning "AIDS", is a PSM of the English acronym AIDS, using the pre-existent Icelandic verb eyða, meaning "to destroy"  

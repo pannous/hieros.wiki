@@ -8,3 +8,6 @@
 𓂊 nâšam 👃 nšam ʾanfasa تنفس   náffasa napāšu  አንፈሰ    arr nnəfs   yí númfáashíi neefso (breathe)  
 
 [[𓌢]]𓈖𓂉 smell/sense @ nose sansana @ Hausa  
+
+𒀊𒁍 	ap-pu <<
+𒀊𒁍 	nose

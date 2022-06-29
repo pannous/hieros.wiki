@@ -6,10 +6,13 @@
 [[𓃀]] bone 뼈 ppyeo ǂàã ba.one pa.on bone 骨 ふに, funi 骨 ほね hone  Bein, Gebein  
 [[𓃀]] пакарь pakarʹ ракьа ᴾrakḷa  [[р]] [[pro]]  
 
+
 𓈎 𓋴 𓌟 qrs™ **Кость** > עצם etzem  𒄩𒀀𒀸𒊭 •h₃ésth₁ 𒄩𒀀𒀸𒊭 ḫāssa  
 𓈎 𓋴 𓌟 qrs™ **Кость** > Osteo ὀστέον  
 𓈎 𓋴 𓌟 **ⲕⲁⲥ** = Кость ⇔ Csont ⇔ süňk?  
 𓈎 𓋴 𓌟 **ⲕⲁⲥ**[[ma]] > عَظْم ʿaẓm, “bone” 𓊃𓊪𓄻  
+
+<> ⲁⲕⲟⲛⲏ 	 🇬🇷 f. whetstone, bone ?
 
 Кость > ghost, ghoul 鬼 guī Geist gé 骼 骷 skeleton skull loú:髅  
 Кость > 骨 gǔ @ gou = dog  

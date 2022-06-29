@@ -46,6 +46,15 @@ Explicit articles in the egyptian language are a late invention and are represen
 ⲟ    def. art. m. in greek words only  
 ⲟⲩ-      indefinite article; a  
 
+## article 𓊪 𓅮 𓄿 pha > α ~ 𒀀 > ⲟⲩ > AL > a' …  <>
+
+𒀀𒃵𒈬 	a-gam-mu •al-gaamu 
+𒀀𒃵𒈬 	lagoon
+
+𒀀𒍪𒉿𒊒 	a-zu-pi-ru  !
+𒀀𒍪𒉿𒊒 	saffron
+
+
 
 𓇋 𓋴 𓏏	noneclitic particle ⇔ [[ist]] just 𓋴 𓍘	cet c'est ...  
 

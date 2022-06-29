@@ -11,6 +11,9 @@ We use '™' as abbrevation for TUM < terminal [[𓏛]]
 𒌈 tum e.g. Reichtum  
 𒌈 dom e.g. freedom  > [[ism]]  
 
+𒌅 TU -[[ty]] -[[tum]] 𒀊𒁍𒌅 	ab-bu-tu  fatherhood
+
+
 [[𒉆]] SÍN šīm  
 [[𒉆]] SIM < TUM ?  
 [[𒉆]] šīmtum “fate” QED  

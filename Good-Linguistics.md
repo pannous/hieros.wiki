@@ -49,3 +49,8 @@ Agade good kyau.de kyau.ma mai kyau make [[eu]]
 ### Wave theory and feature distribution
 https://wals.info/feature e.g.  
 https://wals.info/feature/7A#2/4.9/149.8  
+
+The balance between false (folk) etymologies on the one hand and false rejections on the other hand is extremely delicate. On elucidation of this eternal problem could be [[cluster-analysis]] and unbiased alignment. Even though some connections may forever be unprovable, it doesn't harm to put two similar forms next to each other, if there is a probable historic cause to them being related or at least influenced after all. 
+
+Point in case:  
+Linguistics spent decades extracting seemingly  different roots for English flow and Latin fluvio, Latin Theus and Greek Deus/Zeus. It's time for a new generation of Linguists to reconnect these different roots further down in the tree.

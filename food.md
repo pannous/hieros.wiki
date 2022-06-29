@@ -6,3 +6,8 @@
 [[𓏶]] 𐌼𐌰𐍄𐌹𐌳 Mast 𓏶𓃒 𐎎𐎏 meat mange Mahl ماكلة mākla מָזוֹן mazón  
 
 [[𓏳]] ⇔ [[𓏏]] طَعَام ṭaʿām TART 𓊔 ⇔ [[𓇾]]  
+
+
+口 кхалла  qəlːə Kehle: كل kal אָכַל occul 𓁹 গেলা gela : 𓅨 [[swallow]] gulp голта 𓋴𓅨𓂋  
+口-लेना kǒu-lenā खाना khānā kaon [[carne]] 𓊔 ખાવું khāvũ kauen 𓃖 𓏳  
+𒀀𒅗𒇻 	a-ka-lu  bread, food, loaf, to eat

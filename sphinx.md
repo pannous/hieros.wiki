@@ -20,3 +20,8 @@
 
 𓈈 | s'fence, spencer,sphinx |  
 𓈈 | (divinity) the desert-god |  
+
+
+
+𒀊𒊓𒋢 	ap-sa-su
+𒀊𒊓𒋢 	(a myth. animal with the body of a cow), (an exotic bovid), sphinx
