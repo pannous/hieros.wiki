@@ -2,6 +2,12 @@
 
 AMBI [[𓌰]] [[𓅓]] ύπι > [[PRO]] > BR / FR ?  
 
+[[𓌴]] 𓁹 𓄿 𓅱 / [[𓌳]] 𓄿 𓅱
+[[ambi]]valent
+ⲙⲃⲉⲣⲓ    newly, recently  
+ⲛⲃⲉⲣⲓ    (ⲓⲣⲓ make) new , renew  
+
+
 [[𓈋]] the [[peculiar]] ambivalent dual is captured in one word for [[𓈋]]⋍bridge : *qʷəmbər- “beam” [qʷ](pq)[[ambi]]  
 [[𓈋]]  𓆭 tree [[timber]] [[amber]]  
 

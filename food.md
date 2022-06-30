@@ -7,6 +7,8 @@
 
 [[𓏳]] ⇔ [[𓏏]] طَعَام ṭaʿām TART 𓊔 ⇔ [[𓇾]]  
 
+𓎡 𓎛 𓄿 𓏐 	| a meal | אֹכֶל ᶜókhel √cook carne comida ჭამა č̣ama 餐 cān  
+𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 
 口 кхалла  qəlːə Kehle: كل kal אָכַל occul 𓁹 গেলা gela : 𓅨 [[swallow]] gulp голта 𓋴𓅨𓂋  
 口-लेना kǒu-lenā खाना khānā kaon [[carne]] 𓊔 ખાવું khāvũ kauen 𓃖 𓏳  

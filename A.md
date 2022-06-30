@@ -7,6 +7,8 @@
 
 [[𓀁]] am(I)  
 
+a'… [[ge]]…
+
 𒀀 𓇋 WA VA FA PA  
 
 phone|sign|meaning  

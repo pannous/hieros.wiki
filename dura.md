@@ -8,6 +8,13 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 
 𓎛 𓁷 𓂋 𓈐 | distant | दूर dūr дур dur دور dūr  
 
+𒁺𒊒 	du-ru
+𒁺𒊒 	eternity, (city) wall, bitumen, bundle of reeds, permanence, pitch, rampart
+
+𓎛 𓇳 𓎛 | eternity | dura > hurrah > #ḫrḫ <> hora [[hour]]
+
+𓆓 𓏏 𓇾 | eternity, for ever |
+
 [[𓃡]] dogo @ Hausa ⇔ 𓎝 𓎛 𓏜 [[dura]] ([[long]])  
 
 

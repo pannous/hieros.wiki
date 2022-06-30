@@ -35,3 +35,5 @@ The mirrored version of air 𓇯 is earth 󴃙 = 𓇯𓏏 (Gardiner #N50, 0xF40D
 see 𓊛 vs 𓊜 [[back]] barkasse  
 
 turned ≠ [[gunu]]  
+
+𒁲𒉺𒊒   torch  •*torca [torque](turn) (ƒ)

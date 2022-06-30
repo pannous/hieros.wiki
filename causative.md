@@ -22,11 +22,17 @@ Contrast the repetitive component of re- versus the causative component of germa
 
 𓈎 𓋴 𓌟 [[kraft]] … ⇔ causa cause [[𓋴]] 𓏙  
 
+TO [[DO]] semitic prefix [[causative]]
+תראה t'ira to'voire   let the … be seen
+
+𒁲𒋗  de-šu   to sprout 
+
 In Cuneiform it may be expressed via 𒋗 šu® or the «generator» GUNU ⋍ 𒆦 ligature  
 𒅆 IGI Auge eye  
 𒅊 IGI{GUNU} be bright, shine, see  
 𒄩  kud : cod-fish ⇨  
 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
+
 
 In Akkadian the Š-stem is formed by adding a prefix š-, and these forms are mostly causatives.  
 Causative or intensive forms are also formed with the doubled D-stem. გა [[DO]] (Tat)  
@@ -182,11 +188,11 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓏏 𓎡 𓈖 𓂻 | cause to approach, induct (into), cut short, bring on (doom), execute (judgements) | (voll)strecken  
 𓋴 𓐪 𓂧 𓈒 𓀨 | cause to build | s'parta s'builda  
 
-### Egyptian causative forms without known correspondance:  
+### Egyptian causative forms without known correspondance:
 𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  shine?  
 𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?  
 
-### Coptic prefixes  
+### Coptic prefixes
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  

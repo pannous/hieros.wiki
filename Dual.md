@@ -10,7 +10,6 @@ dual vs duan 𓌢 𓈖 𓏌 𓏲 𓀀 𓀀 counterpart contestants companion ⇔
 
 [[𒁲]] DI [[𒉌]] DIG  
 
-
 A grammatical form between singular and [plural](Plural),  
 the dual is preseved in some [european](PIE) languages.  
 In Egyptian it is written as 𓏮 𓏭 𓇌 𓇋𓇋, read as ee,ei,ii,j  

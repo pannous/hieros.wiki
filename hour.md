@@ -4,12 +4,16 @@
 𓉔 𓄿 𓏛 𓏥||time|hour  
 𓉔 𓄿 𓅱 𓏛 𓏥||life-time| era < houra  
 
-𒌨𒊏 ur-ra Uhr [hora](https://en.wikipedia.org/wiki/Horae) hour 🌣𓇳: day time  
+𒌨 𒊏 ur-ra Uhr [hora](https://en.wikipedia.org/wiki/Horae) hour 🌣𓇳: day time  
 
 [[𓇼]] 𓏏 𓏤 hour: Stunde ⇔ start  
 𓇼 𓇋 𓇋||hour watcher, astronomer|Späher 𓋴 𓃀 𓄿 𓇼 𓇳  ⇔ 𓋴𓃀𓇼 student ?  
 𓇼 𓇋 𓇋||hour watcher, astronomer|astro… star'er  skope  
 𓇼 𓏏 𓇳||hour|  
+
+[[𓇼]] dawn.de <> [[𓇼]] stern.de [[𓇼]] [[stand]]de Stunde
+
+𓎛 𓇳 𓎛 | eternity | dura > hurrah > #ḫrḫ <> hora [[hour]]
 
 
 𓉔 𓄿 𓇳 𓏥 life-time | (d)houra > era ერა Ära დრო dro  

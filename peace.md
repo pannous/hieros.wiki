@@ -1,5 +1,7 @@
 [𓊵](𓊵)  
 
+𓊵 𓏏 𓊪 𒁾𒌅 	ṭub-tu	peace
+
 𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence ⇔ salam calm  
 
 

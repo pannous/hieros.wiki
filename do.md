@@ -2,7 +2,7 @@
 [[𓂞]] [[𒁕]] ⇔ [[𓏙]]𓂝 DA DON IDUM idû [[𓂧]] [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
 [[𓂡]] [[𒀉]]⇔ [idû](do) 又 YAD yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
 [[𓀜]]  
-
+[[𒁲]] DI do?  
 
 -DO as suffix [[do]] 𓂞 𓂡 𓀜  
 𒃮𒁀𒀠 ga-ba-al gabal "a fight" Akk. qablu?  
@@ -18,3 +18,8 @@ In Akkadian causative or intensive forms are also formed with the doubled D-stem
 𓂝𓏙 𓂞 გა [[DO]] (Tat)  
 
 yi = to do @ Hausa  
+
+TO semitic prefix [[causative]]
+תראה t'ira to'voire   let the … be seen
+
+𒁲𒋗 	de-šu 	to sprout 

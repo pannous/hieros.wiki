@@ -1,4 +1,4 @@
-# dark [[𓐍]] Grau ⇔ Kerker  
+# dark [[𓐍]] Grau ⇔ Kerker
 
 dark < dreck < [[track]]  
 dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn  
@@ -15,7 +15,8 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 𓎡𓎡𓇰 < [[𒈪]] kako [[𓐍]] ([[black]]/[[night]])  
 𓎡𓎡𓇰 = night ⇔ negro : black  ([[Γ]]Γ=NG orthography!)  
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
-𓎡𓎡𓇰 ⇔ čʰəɑz knarz  
+𓎡𓎡𓇰 ⇔ čʰəɑz חשך חושך khóshekh  חֹשֶׁךְ “dark” 
+𓎡𓎡𓇰 ⇔ עֲלָטָה ᶜalatá [[2]] “darkness” <> late
 𓎡𓎡𓇰 ⇔ 𒂊𒆠𒇻 	e-ke-lu be(come) dark  
 
 𓇋 𓅱 𓐍 𓐍 𓇰 𓏥 | twilight, dusk |  
@@ -27,6 +28,12 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 𓎡 𓎡 𓅱 𓇰 | darkness | kala=black kaka=bad  +++  
 𓎡 𓎡 𓅱 𓇰 𓄥 𓅱 𓇰 | twilight | ⇔ quiet 𓎡 𓏏 𓎡 𓏏  
 
+𓎡𓎡 T-K shift:
+𓎡𓎡 kako
+𓎡𓎡 dreck
+𓎡𓎡 dirt
+
+
 
 𓎼 𓂋 𓎛 𓇰 | night | gray gloomy ⇔ dark khem ⇔ quiet  
 
@@ -37,3 +44,16 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 𓏏 𓈖 𓌰 𓅓 𓅱 𓂻 | darkness, gloom | Dunkel… 𓏏𓈖𓌰 +++  
 
 dark ⇔ Dreck @ [[track]]  
+
+𒁺 	RE₆ birthmark | •error  ἐλαία < 𐀁𐀨𐀷 e-ra-wa QED •eraira խալ xal  եւղ ewł oil! ma.ele mole מוּלָד mulad (siman)
+𒁺 	RE₆ birthmark | радзі́мка radzímka ira@Maori  <> scar
+𒁺 	RE₆ birthmark | [[ma]]rek mark > *melw- “dark, dirty” melo… melano… vs [[da]]rek dark
+
+𒂄 	ŠUL suhlen! ↔ Sau 𒋚 ŠAḪUL 𓃟 
+𒂄 	DUN dunkel dark
+
+𒂄𒈬 	šul-mu
+𒂄𒈬 	black spot, black wood, blackness, completeness
+
+𒂄𒇻 	šul-lu
+𒂄𒇻 	wart, pockmark?

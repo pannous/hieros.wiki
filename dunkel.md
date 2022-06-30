@@ -1,4 +1,4 @@
-# dunkel > dark  
+# dunkel > dark
 
 𓇱 ≠ 𓇰  
 𓏏 𓏤 | shadow, shade | tenebre? dunkel? 𓏤.𓏏 sha.de  vs shade 𓆄𓏏𓇳 𓋺  𓋻  𓋼  𓋺𓏏𓏤 shade  
@@ -17,6 +17,9 @@
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dunkel √negro ⇔ dwindle?  ⇔ гном gnom  
 𓏏𓈖𓌰𓅓𓅱𓇰 | dunkel  
 𓊃 𓈖 𓎡 | darkness, obscurity | sunk Dunkel ⇔ Zank ⇔ sunker⇔secure  
+
+𒂄 	ŠUL suhlen! ↔ Sau 𒋚 ŠAḪUL 𓃟 
+𒂄 	DUN dunkel dark
 
 dunkel > dark germanic [[nr]]/[[rn] [[shift]]  
 

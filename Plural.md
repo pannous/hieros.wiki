@@ -58,3 +58,8 @@ Maybe the dual was lost because of graphical confusion between [[𓏲]] & [[𓍢
 𒁀𒉡𒌑 𒃮𒊏 ba-nu-ú qab-ra : bone grab-à : progenitors in the grave  
 
 سَمَّان sammān Sahm-Mann => سَمَّانُون sammānūn butter-dealers  
+
+
+Hungarian
+Suffix -k (plural suffix) -s, -es
+        hajó (“ship”) → hajók (“ships”)

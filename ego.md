@@ -36,3 +36,12 @@ ego vs siego > zu Euch 𒍣𒄿𒅅 zi-i-ik, “you”
 1. ek 2. second person  
 
 ego ⇔ eyo eje ezome : https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-Aryan/a%C5%BA%CA%B0%C3%A1m  
+
+
+Hungarian ego:
+    ír (“to write”) →
+        írok (“I write, I am writing”)
+        írnék (“I would write”)
+        írjak (“I should write”)
+
+https://en.wiktionary.org/wiki/Appendix:Hungarian_possessive_suffixes        

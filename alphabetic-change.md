@@ -1,4 +1,4 @@
-# alphabetic-change  
+# alphabetic-change
 
 wholesale shift of phonetic sign interpretation  
 
@@ -54,17 +54,40 @@ Candidates for such fundamental shifts in mapping characters to sounds are:
 [[𐍈]] Q® > ƕʍ > wvo > w  
 [[ⲏ]] Н N > hn > η /ɑ̃ⁿ/ > E Eh < Ēta < •hĒta < •henta < •hemnta  
 [[Н]] ⲏ N > hn > η /ɑ̃ⁿ/ > H Ha < Han < •henta < •hemnta  
-[[η]] η > hn > ɑ̃ⁿ > eⁿ < ēta < •hēta < •henta < •hemnta  
+[[η]] η > hn > ɑ̃ⁿ > eⁿ < ēta < •hēta < •henta < •hemnta / hengta ŋƞɲɳ   
+[[ի]] ի > hn > iⁿ > i (as in ether)
 [[Я]] R > yɻ yɺ̥ yɺ yɾ̼ yɾ̥ yɾ yɽ̊ yɽ ? > YA  
-
+[[𐎅]] H > E ~ 𐎅 ~ 𒂍 É ~ 𒂊 E
+[[𐎅]] HE < ḪE < Heim / Chamber / 𒊓 Saal < 𒂍 Kallu
 
 Most modern letters that look familiar don't just do it superficially, they mostly have a common history and thus common pending sounds.  
 
-A radical conjecture, which would take years to ingest, is that some of our very familiar letters had (slightly) different readings 2000 years ago. The confusion arises when different stages of the letter are mixed at different times. If the letter 'i' was read as 'r' at some stage it surely was not at other stages or dialects. If all branches of languages switched from one reading to another, the original reading could nearly be forgotten.  
+# Complex forms
+One reason why non-alphabetic sign systems with some history show surprisingly complex forms is that the original form was subject to [[sound-change]] and to prefer the original sound, a more periferal form is used:
+
+E.g. [[𓐠]] vs 𓈙 for the sound "S" in Darius inscriptions, presumably because other signs such as 𓋴 had become too ambivalent:  
+
+𓐠 𓏘 𓂧 𓇋𓇋 𓈉    | Sogdia  
+𓊪 𓃭 𓐠 𓈉       | Persia
+…
+
+𒊓 Saal  > hall 𒂍 É ⋍ 𒂊 E
+𒂍 Kallu > hall 𒂍 É ⋍ 𒂊 E
+
+On the other hand simplified forms often have more entropic sounds:
+𒂍 É ⋍ 𒂊 E
+𒀸 aš > 𐎀 a 
+
+# Roman alphabet
+The Roman alphabet took the Phoenician and Greek approach one step further by being fully abstract and not being reminiscent of the words which once gave rise to the letters.
+[[E]] < FE < Beith < [[Port]] (historic values not present upon symbol creation)
+
+However there were possibly still some changes of the alphabet over 2500 years:
+
+A radical conjecture, which would take years to ingest, is that some of our very familiar letters had (slightly) different readings 2000 years ago. If all branches of languages switched from one reading to another, the original reading could nearly be forgotten.  
 
 So the following proposed changes must be analyzed only with original sources, and rarely with transmitted or transcribed texts:  
 
-Latin  
 i:r  
 e:v  
 u:v (just backreading Latin u=v)  
@@ -72,6 +95,7 @@ o:s (only very early stages of Latin)
 
 ER R > Я > [[ί]] > YA	> yo I  
 
+The confusion arises when different stages of the letter are mixed at different times. If the letter 'i' was read as 'r' at some stage it surely was not at other stages or dialects. 
 
 Gothic  
 
@@ -89,7 +113,7 @@ Problem:
 Wide spread homophonic readings. If the whole continent reads one word similarily, how can it have had a different pronunciation 2000 years ago?  
 
 Problem:  
-# Redundancy  
+# Redundancy
 why would one postulate  
 ⲏ⋍N when we already have ⲛ  
 ⲉ⋍∑ when we already have Ϣ	ϣ Ϭϭ Ⲥⲥ Ⲅⲅ Ⲋⲋ  
@@ -116,12 +140,12 @@ May be different grammatical forms completely lost.
 Expected ⲏ ↔ _ ⋍ ung  
 
 Solution:  
-# Imperfect orthography.  
+# Imperfect orthography.
 As today, there was surely not a one to one mapping between characters and sounds.  
 There may have been orthographic rules when clustering signs, or some readings may just have been out of band for no (good) reason. Just browse through the modern english dictionary if you are not a bored or nodding linguist.  
 
 Solution:  
-# Redundancy  
+# Redundancy
 μήνη mḗnē m.mn.vn.hn  
 ⲍⲉⲛⲏⲥ zonos is really z.s.n.hn.s  
 ⲍⲉⲛⲏⲥ genus is really g.s.n.hn.s  
@@ -154,3 +178,5 @@ However there is much precedence:
 ⲁⲍⲁⲑⲟⲥ agados ⲁ.ⲍⲁⲑ.ⲟⲥ ⲍⲁⲑ > GAD > good  
 
 On the other hands it would not surprise, in fact should be expected, that other subunits of ⲁⲍⲁⲑⲟⲥ 'good' read slightly differently would yield other words for 'good' in the Eurasian language tree. While this is quickly reminiscent of the [[wildcard-fallacy]], logically it makes sense to derive many short words from one long root.  
+
+

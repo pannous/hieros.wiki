@@ -1,4 +1,6 @@
-# script ⇔ [[scrit]] [[writ]]  
+# script ⇔ [[scrit]] [[writ]]
+
+𓍿 𓂋 𓏏 𓆭 | willow | [[𒁍]] willow 𒁍 SÍR [[𒁾]]𒁍 	
 
 𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
 
@@ -79,3 +81,34 @@ The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?
 𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte,chart,card σκέψη sképsi => s'crit causative [[Kraft]] ?  
 
 𓄡 𓂝 𓂝 𓅱 𓈒 𓏥 | measure, allowance (of milk) | scraaw ⇔ scribe ? √cow +?+ scoon / ⇔ spoon, scoop  
+
+𒁾𒊬𒊒 	tup-šar-ru
+𒁾𒊬𒊒 	scribe  <> 
+𒁾[[𒁍]] SÍR  	
+
+
+
+𓎼 | scribe? | 
+𓎼 𓐛 𓍘 𓇋 | (scribe's) palette | 
+𓋴 𓉻 𓂝 𓄿 | gunwale | write, inscribe, paint, draw, / scrit / scrit
+𓏞 𓀀 | scribe | 
+𓏞 𓏛 | write, inscribe, paint, draw, enrol (troops) | draught>drwt/dwrt > write, author
+𓏞 𓀀 𓂧 𓈖 𓄔 𓏏 𓏜 | scribe of distribution | 
+𓏠 𓈖 𓉔 𓂧 𓏞 | scribe's palette | gamut, gamma di colori (range) ++?  <> note ”G”
+𓏠 𓈖 𓉔 𓆓 𓏞 | scribe's palette | ⇔ ← column? <> 𓉔𓂧 scrit?
+𓐛 𓊃 𓍘 | (scribe's) palette | pasti ⇔ paste
+𓐛 𓊃 𓏏 𓆱 | (scribe's) palette | palezte ➙ palette ++
+𓐛 𓏤 𓍘 𓇋 𓆱 | (scribe's) palette | 
+𓐝 𓊃 𓍘 𓇋 𓀭 | (one of the Four sons of Horus) Imseti |   (also transcribed Imseti, Amset, Amsety, Mesti, and Mesta)
+𓈖 𓏘 … | notch/ink | inscribe | 
+
+ⲍⲣⲁⲫⲏ , ⲕⲣⲁⲫⲏ 	 🇬🇷 f. the holy 'scripture', book, writing
+
+ⲛⲟⲧⲁⲣⲓⲟⲥ 	 notary, scribe, registrar
+ⲉϧⲟⲩⲛ 	 write in (to palace); inscribe, register
+ⲉϧⲟⲩⲛ 	 give in,inscribe name
+
+𓇓 𓏏 𓈖 𓂝 𓈖 𓏞 𓀀 | king's record scribe | 
+𓊃 𓈙 𓏜 | scribe | ~scribe / Zeichner
+𓊃 𓈙 𓏞 𓏝 | write, inscribe, paint, draw, enrol (troops) | 
+𓊵 𓏏 𓊪 𓅱 𓏛 𓏥 | | pashahu pshakha to be at rest, *PEACE! / nihtu = peace/rest / nixtu / "Hotep" is a commonly used greeting in Afrocentric circles. / A term with negative connotation used to describe individuals who infuse Afrocentric teachings with pseudoscience, sexism, and homophobia. lolwut?

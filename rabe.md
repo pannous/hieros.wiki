@@ -5,4 +5,13 @@
 
 𒀀𒊑𒁍 	a-ri-bu Rabe “crow”  
 
+𒀳𒄖 	pin-guᶥⁿ ;)
+𒀳𒄖 	a bird
+
+𒀀𒄖 	a-gu
+𒀀𒄖 	crown, flood, tiara, wall, wave
+
+𒀀𒊑𒁍 	a-ri-bu Rabe
+𒀀𒊑𒁍 	crow, jackdaw, raven, rook
+
 unagga (musen) = garibu, 'raven'  

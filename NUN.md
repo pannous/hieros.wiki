@@ -2,11 +2,11 @@
 [[𓈖]] 𐦊𓌳  
 [[𓆛]]  
 
-# [[MUN]]  feMinine  
+# [[MUN]]  feMinine
 [[𒊩]] feminine, woman, Minne  
 [[UM]] [[𒌝]] woman [[𒌝]]𒈠 Oma  
 
-# NIN  femiNine  
+# NIN  femiNine
 [[𒎏]] [NIN](nun)  
 [[𒊩𒈠]] NIN  nu nun niña   (feminine)  
 𓌢 𓈖 𓏏 𓁐 | sister | sinānatris ⇔ 𒈾𒀀𒈾𒀸𒊑𒅖  /nānasris/ ⇔ [[nun]]  
@@ -15,18 +15,20 @@
 𓈖𓈗 naine = dwarf < [naine](nun) “woman, wife” ⇔ [[gyne]] 𓈖𓈗 Ne[ger](slave)  
 𓃀 𓂓 𓁑 𓏜 | be pregnant | bir.ka.nun[[𓁑]].t[[𓏜]]  
 
-# NU  
+# NU
 nǚ [[女]] nú nő nej -ine -ina -in  
 e.g. Heroine Ina Inge Anna  
 
-# [[mother]] [[nature]]  
+nő (“woman”) → nők (“women”) (Hungarian)
+
+# [[mother]] [[nature]]
 Nutte (sex)[[slave]]  
 níta [[𒀴]]  nitaḫ (sex)[[slave]]  
 noudai 奴隸 nou4 dai6  (sex)[[slave]]  
 nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה na'ará (girl)  
 нево́ля nevólja (unwollend?) [[reanalysis]]  
 
-# Anne Mama Amme [[Oma]] Nüsch  
+# Anne Mama Amme [[Oma]] Nüsch
 
 [[mother]] 	anya 	muamo, anja	mama, anne, Anja äiti 	muamo emä 	ema Emma	(тиринь) ава 	тядя 	мам 	oma 	eadni 	е̄ннҍ (jēnnʹ) Jenna ⇔ gyne  
 
@@ -43,7 +45,7 @@ woman ,эмэгтэй (emegtej),"MAGT, oma.ta"
 
 𐌰𐍅𐍉  
 
-# [[gyne]]  
+# [[gyne]]
 𓎼 𓂜 𓈖 𓀉||weak|gwan @ Breton kangy gyenge gyönge@HUN  
 𓎼 𓂜 𓈖 𓀉||weak|gwan ⇔ gyne 𓎼𓈖 kein 𓂜𓈖𓀉 Cain & Abel 𓌤 & 𓐑𓊪𓃒  
 [[gene]] [[genesis]] [[ge]][[nu]] [[genie]] [[venus]]  

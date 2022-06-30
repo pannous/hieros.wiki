@@ -4,9 +4,16 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [[𒁈]] barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  
 [[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  
 
-
 [[𓊅]] bauen as verb:  
 Arabic بَنَى (banā) (بني (bny) root) : Hebrew בָּנָה (banah) [to posses, to build] with Sanskrit वनति (vanati) [to build, to make] : Avestan 𐬬𐬀𐬥𐬀𐬌𐬙𐬌 (vanaiti) [to establish, to make]  
+
+𒁀𒉡   ba-nu •bauen
+𒁀𒉡 	to create
+
+𒁀𒁍 	ba-bu
+𒁀𒁍 	door, gate
+
+<> ben, bin … son, offspring
 
 [[𓊅]] wohnen as verb: 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną.  (dwell) QED ⇔ ναίω [[bu]]naíō  
 [[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- “to wish, love”. [KF:doubtful/WTF] ⇔ dwell  

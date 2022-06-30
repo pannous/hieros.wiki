@@ -20,7 +20,10 @@
 ϭⲛⲁϩ cnah ϭⲛⲁⲩϩ cnauh ⇔ Knauf Kante Schienbein  
 
 
+
 [𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) [[Hand]] and yet again  
+
+𒀀𒊒 	a-ru 	branch
 
 𒀳 URU: furrow trench 𓍁  
 𒀳 ḥaraθ < [[Kar]] @ [[Acker ]]  

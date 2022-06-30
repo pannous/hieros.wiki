@@ -1,10 +1,15 @@
-capital > Haupt > head  
+capital > cephal > Kopf™ > Haupt > head  
+
+𒁺𒋗 	kub-šu √Kopf cephal [[𓁷]] 
+𒁺𒋗 	headcloth, quartz, turban
 
 𓂧 𓊪 𓏏 𓋴 𓁶 | headgear | chapits capital cephal caput *kaput 𐌷𐌰𐌿𐌱𐌹𐌸 > Haupt > hēafod > Hööft > hoofd > head  
 [[𓁶]] 1. Top ᵗSchopf Zopf Schöpfer [Cover](cover) cephal Kopf  
 [[𓄂]]𓏏𓏤 head  
 [[𓁷]] caput>car/put/'op   корта	kortə kopta (sic)  
 𓉔 𓂧 𓀁 bregma “head”  Scheitel point on skull where coronal suture is intersected by the sagittal suture  
+
+
 
 𓂋 𓊪 𓏏 | presiding goddess (of city) | > capital [[head]]  
 

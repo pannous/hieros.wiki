@@ -11,3 +11,6 @@ DE ⇔ QE adjective suffix
 -ique -que -ak -ակ -ɑk -açʰ -աչ -ig -ich -y  
 կանաչ   kanaçʰ grünig  
     սպիտակ  əspitɑk  
+
+"JA"
+https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/g%CA%B0e

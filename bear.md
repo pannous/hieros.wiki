@@ -2,6 +2,8 @@
 
 𓄿 𓍿 𓊪 𓀋 | load | a'товар à top'ar <<++? > بار bar bare *bʰer- [[bear]] ппар p̄ar բեռ beṙ φόρημα phórē  
 
+𒁀𒁀𒇻 	ba-ba-lu | bring, leader, to carry | √ bear
+
 
 2. Bären  
 

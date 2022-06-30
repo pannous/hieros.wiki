@@ -1,4 +1,4 @@
-# BE  
+# BE
 
 From Proto-Indo-European *bʰuH-  
 
@@ -44,3 +44,7 @@ Ladin: vester [[IST]]
 有 yǒu < 月 yuè < péng 朋 [[bone]] [[being]] /*ɢʷɯʔ/ [[ego]] ([[sic]])  
 
 𓇋 𓅱 | is, are | iu eo ← LATin? old : [[BU]] > be  
+
+
+_𒁀𒋗 	(nal)ba-šu
+_𒁀𒋗 	exist, to be (at hand)

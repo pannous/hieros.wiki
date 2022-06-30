@@ -1,3 +1,3 @@
-# savant  
+# savant
 
 [[sophie]]  

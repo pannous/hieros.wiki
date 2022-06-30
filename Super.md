@@ -2,9 +2,10 @@
 
 [[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-  
 
-# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob  
+# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob
 
 𒋗𒌒𒁉𒌍𒊭𒀸 šu-up-pé-eš-ša-aš supreme  
+𒀀𒊓𒁍 	a-sa-bu | increase, to add
 
 Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > ⲉⲃⲟⲗ  
 ἐπι,[[ε]]π[[ι]],over,para,pro,bar,vor,fore,for,ver,er.....  
@@ -48,6 +49,9 @@ Jumper Jumbo < •TCMPAR
 
 120 fly 𓋴 𓁷 𓂋 𓇯      fly up      super(go) >  
 120 fly 𓋴 𓁷 𓂋 𓈐 𓂻    fly up      surr / scare / surge / schreck ^^  
+
+𒀀𒊓𒁍 	a-sa-bu <<< √ super ?
+𒀀𒊓𒁍 	increase, to add
 
 𒉺𒅁𒇻 	šap-lu  
 𒉺𒅁𒇻 	low(er)  

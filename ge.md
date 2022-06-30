@@ -1,5 +1,7 @@
 [[Geo]] [[Geb]] [[𓅠]] ge- 𐌲𐌰- გა- 𐍅𐌰- ver ubiquitive [[causative]] prefix  
 
+[[𒂊]] e' [[a']]
+
 [[ma]].[[ge]] ⇔ 𓅓[[𓁹]] [[make]]  
 
 𐌲𐌰𐌻𐌰𐌿𐍆𐍃 geliebt loved  

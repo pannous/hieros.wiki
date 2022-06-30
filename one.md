@@ -10,3 +10,13 @@
 [[∃]] bereshit > first be /are  
 
 𓏤 on 𒂊 𒉈 e-ne; 𒀀 𒉈  a-ne "he, she"  
+
+alone <> solo <> apart <> getrennt entzwei <> [[dual]]
+
+𒂊𒁲𒉡 	e-di-nu alone 单 dan1
+𓌡 𓏤 | be alone | 
+
+𒂊𒁺 	e-du alone, single, sole, to know
+
+𒂊𒁹𒋗 	e-diš-šu
+𒂊𒁹𒋗 	he, you (etc.) alone

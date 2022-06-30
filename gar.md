@@ -7,6 +7,8 @@ Soft gamma
 [[𒇬]]   LAGAR  
 [[𒋞]] gar8  
 𒂷𒂷 ĝar < ĝa2-ĝa2  
+𓅨 𓅩 
+𓅪 𓅫 
 
 𒀀 𒃼     | a-gar3    | lead | aqerloq @ Norse  
 𒀀 𒈖     | a-gar5    | lead | արճիճ arčič  

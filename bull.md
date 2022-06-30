@@ -7,6 +7,7 @@ see [[alpha]] [[cow]] [[taur]]
 
 𒁍 púʳ pull ⇔ [[pour]]  
 𒁍 púʳ par פר  bull in 𒀠𒁍  
+𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]
 𒁍 bu  bull in 𒀠𒁍  
 𒀠𒁍 	al-pu 	bull, ox [[𓃓]]   ( 𒀠 al ☑ )  
 

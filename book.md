@@ -9,7 +9,7 @@
 𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “tablet”  
 𓅷 𓅱 𓍼 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet”  
 
-# le der letter  
+# le der letter
 𓏛 𓏏 𓏤𓏤𓏤  | letters| le'ter t.𓏤𓏤𓏤  
 𓏛 𓏏 𓏤  | book | tira diri derua  
 𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ⋍ tree  
@@ -25,11 +25,11 @@
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| ≠ deed (sic) dates dict [[dice]]  
 
 
-# tree  
+# tree
 𓏛 𓏏 𓏤  | book | tira diri ⇔ bark 𐌱𐍉𐌺𐌰 *bōkō “beech” beechbark-writing, unlike birchbark-writing! 𐌱𐌰𐌹𐍂𐌰𐌱𐌰𐌲𐌼𐍃  
 𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | [[reversed]] [[turn]]ed  
 
-# reed  
+# reed
 𓏛 𓏏 𓏤  | papyrus roll | reed read rotulāre > roll ⇔ scrit ?  
 𓁹 𓏛 𓏏 𓏤 | read a book aloud | iri.der reader  
 𓄞 𓂧 𓀁   read, read aloud, recite | (re)der, (re)cite > read ⇔ rota roll 𓏛 𓏏 𓏤  
@@ -37,7 +37,7 @@
 
 s'reed [[causative]] :  
 
-# scrit script scratch scritab?  
+# scrit script scratch scritab?
 [𓎘](𓎘)  
 𓏛 𓏏 𓏤 𓈔 | chisel | छेनी chenī 끌 kkeul Keule kalts@Latvian  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit s'card χάρτης khártēs “paper, papyrus”  
@@ -48,9 +48,9 @@ s'reed [[causative]] :
 
 𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra… QED ++ !!  
 
-# s'carve s'carta  
+# s'carve s'carta
 
-# card  
+# card
 𓐍 𓆼 𓄿 𓅱 𓏏 𓄛 | hide (of animal) | card ⇔ der  
 𓐍 𓂋 𓏏 𓍼 𓏤 | •papyrus | χάρτης khártēs, “paper, papyrus”  
 
@@ -60,7 +60,7 @@ s'reed [[causative]] :
 
 
 
-# scritab > kitab ?  
+# scritab > kitab ?
 [[𒋰]] double  
 [[𒁾]] tab tablet book  
 
@@ -69,7 +69,7 @@ rip, tear
 tarpaulin > tarp dervà “pinewood, resin” @ tree  
 kitab < kitarp ?  
 
-# script ⇔ strip  
+# script ⇔ strip
 𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | Trieb struppe Gestrüpp  strophe see [[book]]  
 𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | Trieb > trewą ⋍ tree (PIE *dóru)  
 
@@ -77,6 +77,7 @@ kitab < kitarp ?
 στροφή (strophḗ, “a turn, bend, twist”) PIE *strebʰ- ⇔ sterb  
 strophe στρόφος stróphos “twisted band” στρέφω stréphō “to twist”  
 
+ⲍⲣⲁⲫⲏ , ⲕⲣⲁⲫⲏ 	 🇬🇷 f. the holy 'scripture', book, writing
 
 s'rippe ?  
 
@@ -89,13 +90,13 @@ Originally the extra t was explicit :
 
 while 𓏛 does not represent [[tex]]tiles per se, there seems to have been some overlap through common products of writing.  
 
-# names  
+# names
 𓏛 NAM 𒉆 :  
 𓏛 𓏏 𓏤 nwomta nwed “book” (‘cloth print’) 𓋳  ᠨᠣᠮᡠᠨ nomun  
 
 𓏛 ter book!!! ⇔ le'der = book in african languages  
 
-# post poster besteck  
+# post poster besteck
 𓅷 𓅱 𓍼 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” 𓏛 𓏏 𓏤𓏤 | book  
 𓅷 𓅱 𓍼 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā  ⇔ feather opter  
 𓅷 𓅱 𓍼 | book | पुस्तक pustaka book <  
@@ -108,7 +109,7 @@ From Proto-Indo-Aryan *pōstaka, *pustaka. Compare Sogdian 𐼔𐼇𐼑𐼚𐼀�
 𓅷 𓅱 𓍼 | book | χάρτης > [[card]] 𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤  |  Carthamos | 𓂓 𓏤 𓅷 𓏤 𓍘 𓇋 𓍱 𓏪 | carpet  
 𓅷 𓅱 𓍼 | book | Binder ⇔ *Bibu ⇔ Bibel ⇔ Fibel, Fabel  
 
-# paper Byblos Bible  
+# paper Byblos Bible
 M13	𓇅	(g)rein	reed	papyrus  
 M15	𓇇		har	clump of papyrus with buds  
 M16	𓇉		hor	clump of papyrus  
@@ -116,12 +117,12 @@ V17	𓎃	Schutz	shou	shelter of papyrus
 V17	𓎃	Charm	sharm	shelter of papyrus  
 V18	𓎄	Schelter	shal	shelter of papyrus			Schale  
 
-# Band 本 [[plant]]  
+# Band 本 [[plant]]
 𓊹 𓏜 | god's book | Banter ⇔ der Band [[bind]] 𓃀 𓏏 𓎱  
 𓎛 𓃀 𓏏 𓎱 𓍼 | ritual book | HGebet! ≠ 𓃀𓃀 bible  
 𓎲 𓏏 𓏛 | ritual book | ← 𓃀 𓏏 𓎱 => fest passat…  
 
-# [[phyt]] [[writ]] [[white]] ⇔ kreide  
+# [[phyt]] [[writ]] [[white]] ⇔ kreide
 ᠪᡳᡨᡥᡝ bithe ⇔ ᠴᠠᡤᠠᠨ cagan ᠴᠠᠭᠠᠨ čaɣan, “white”  
 𘭃𘱚 bitegi  
 𐰋𐰃𐱅𐰏 bitig  
@@ -129,7 +130,7 @@ V18	𓎄	Schelter	shal	shelter of papyrus			Schale
 
 𓆎 𓅓 𓇋 𓇋 𓏏 𓍼 𓏤 | conclusion (of book) | commit co-message [[com]] 𓍼 ⋍ clusio ?  
 
-# God-spells  
+# God-spells
 𓁹 𓃀 𓇋 𓈞 𓄑 𓏛 𓏥 | set a good example | augood Beispiel! 𓃀 𓇋 𓈞 𓄑!  
 𓊃 𓈙 𓂻 | play | Spiel  
 
@@ -140,7 +141,7 @@ V18	𓎄	Schelter	shal	shelter of papyrus			Schale
 ϭⲓⲡⲥ 	 	m. wrinkle on skin, bark  
 ⲁⲥⲁϥ 	 	n. a plant explained as `bark,rind of caper root`  
 
-# Kitab  
+# Kitab
 𓏛 𓏏 𓏤  | book | 𓏛 que 𓏏 𓏤 [[top]] [[𒁾]]  
 𓏛 𓏏 𓏤  | book | Kitav > 𐎈 HOTA Häute ?  
 
@@ -149,7 +150,7 @@ From Proto-West Semitic *katab- "to prick, cut, scratch, scrape", secondary:
 кьтап (k̍tap)  
 
 
-# tabula Tabelle  
+# tabula Tabelle
 𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “tablet” ⇔ διφθ script  
 𓏛 𓏏 𓏤 | book | тхылъ txəł  
 [[𒋰]] TAB double  
@@ -162,7 +163,7 @@ From Proto-West Semitic *katab- "to prick, cut, scratch, scrape", secondary:
 𐎈 HOTA Häute hides Kalb 𐎈𐎍𐎁 ḥlb [[milk]] ⇔ γαλαξ  
 
 
-# Knigge  
+# Knigge
 книга kniga kenning Kennung 𐌺𐌿𐌽𐌽𐌰𐌽 √know knick  
 книга kniga kunukkum (“seal-cylinder”) or kanīkum (“sealed object: document, sack bulla, etc.”)  
 книга kniga Old Armenian կնիք knikʿ, “seal”  
@@ -174,7 +175,7 @@ könyv (“book”)   @Hungarian
 卷 kɣiuᴇnX, kɣiuᴇnH < Old Chinese *krorʔ (“to roll up”), *kror-s (“scroll”),  
 (as true paper was invented in China around the 1st century AD)  
 
-# other roots  
+# other roots
 апхьага apx̍aga  
 
 Strongly suspected affinity to [[𓏥]] terminal plural because:  

@@ -14,3 +14,7 @@
 𓋭 𓊃 𓏛 𓊪 𓂋 𓇋 𓈅 𓏤 | fighting | যুঁজা zũza 𓋭𓊃 тэмцэх temtseh  
 
 𓈙 𓆑 𓂝 𓂡 | fight | ⇔ chassen sparta  
+
+
+𒀸𒂵𒄖 	aš-ga-gu •ƒi-ga-gu
+𒀸𒂵𒄖 	fight <> √Gegner 

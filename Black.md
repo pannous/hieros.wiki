@@ -17,3 +17,5 @@
 𓆼 𓄿 𓅱 𓏮 𓇰 | night | gau @ basque ⇔ grau  
 𓎼 𓂋 𓎛 𓇰  | night | grau  
 𓐍 𓆼 𓄿 𓅱𓇰  | night | √kara  
+
+𒂊𒄖 	e-gu kohl <> [kala](black) [char](𓐍) 𓐍

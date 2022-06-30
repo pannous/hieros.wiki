@@ -8,3 +8,4 @@
 seid 살다 salda  
 
 [[𒇻]][[𒌒]][[𒂁]] lu-ub-luṭ lebet lebte [[𓃶]]  
+𒁀 𒆷 𒌅 	ba-la-ṭu belebt to live

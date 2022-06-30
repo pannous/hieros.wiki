@@ -130,3 +130,6 @@ Secured @ Kerker = [[Kur]]
 𓉻 𓂝 𓅓 𓌙 𓀏||Asiatic|Dom : Dons=dam=Dominos:kings@Damaskos (Dominos: Song dynasty AD) / Throm  
 
 The last example shows that slaves often had a respectful status: like the defeated in a sports match.  
+
+𒀸𒁄𒌅 	aš-pal-tu
+𒀸𒁄𒌅 	social inferior
