@@ -6,7 +6,7 @@
 𓏏 Körperteil extreme [[top]] < taurpart > karpar
 𓏏 Deckel > Dach  
 
-𓎛 𓂝 𓄻 𓏥 | body | khor[[bone]] •corpon [[corpus]] Körper 
+𓎛 𓂝 𓄻 𓏥 | body | khor[[bone]] •corpon [[corpus]] Körper Brust[[korb]]
 𓎛 𓂝 𓄻 𓃒 | all people | [[herd]] <> [[head]]s / bodies 
 
 # cop < [[corpus]] 𓃾 𓃿 carpar 𓃒 <> 𓃶 𓃙 [[capre]] carput capital Schädel
