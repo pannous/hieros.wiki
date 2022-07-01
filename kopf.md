@@ -1,0 +1,18 @@
+[𓄋](𓄋) capital  
+𓃾 𓃿 α al.Phal < kai.bull < cow[[bull]] < karpar > cephal [[cop]]
+𓁷 [[super]] > cephalo  
+𓁶 kai = head @ Hausa  
+𓅿 goose ⇔ Kopf?  
+𓏏 Körperteil extreme [[top]] < taurpart > karpar
+𓏏 Deckel > Dach  
+
+𓎛 𓂝 𓄻 𓏥 | body | khor[[bone]] •corpon [[corpus]] Körper 
+𓎛 𓂝 𓄻 𓃒 | all people | [[herd]] <> [[head]]s / bodies 
+
+# cop < [[corpus]] 𓃾 𓃿 carpar 𓃒 <> 𓃶 𓃙 [[capre]] carput capital Schädel
+•scorp > skalp > Schopf skull > [[Kopf]] (parallel)
+secondary: scope sapiens science [[sophie]] school
+secondary: scrape sculpture shave Schorf 𓃙 scorbut scurvier scurvy
+secondary: scrotum [[𓄡]] scratch child <> crotch 
+secondary: cephal > [[se]][[fall]] = kar (parallel!)
+Köpfen [[CHOP]] 𓈙 𓂝 𓀜 copper 𓈕 𓎡𓃀 𓁸 cephal 𓂓 𓄿 𓇋 𓁸 Schopf        𓏏 Deckel > Dach <> dank denke thank thought  <> tank trunk thorax throat?

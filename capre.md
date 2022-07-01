@@ -1,4 +1,4 @@
-# √capre = sheep / goat  
+# √capre = sheep / goat  𓃶 vs 𓃙  
 
 caper capra •gabros •kaɸrāxs •hafraz •kápros κάπρος •kápras •káfrah •kapros PIE •kápros gabor gafr hæfer  
 
