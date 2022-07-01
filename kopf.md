@@ -1,9 +1,9 @@
 [𓄋](𓄋) capital  
-𓃾 𓃿 α al.Phal < kai.bull < cow[[bull]] < karpar > cephal [[cop]]
+𓃾 𓃿 α al.Phal < kai.bull < cow[[bull]] < karpar > cephal [[cop]] > ops  [[up]]  
 𓁷 [[super]] > cephalo  
-𓁶 kai = head @ Hausa  
+𓁶 kai = head @ Hausa  <> xi? maximus  
 𓅿 goose ⇔ Kopf?  
-𓏏 Körperteil extreme [[top]] < taurpart > karpar
+𓏏 [[top]] Körperteil extreme optimus < taurpart > karpar  
 𓏏 Deckel > Dach  
 
 𓎛 𓂝 𓄻 𓏥 | body | khor[[bone]] •corpon [[corpus]] Körper Brust[[korb]]
@@ -12,7 +12,14 @@
 # cop < [[corpus]] 𓃾 𓃿 carpar 𓃒 <> 𓃶 𓃙 [[capre]] carput capital Schädel
 •scorp > skalp > Schopf skull > [[Kopf]] (parallel)
 secondary: scope sapiens science [[sophie]] school
+secondary: schöpfen schaffen ops <> [[opus]] (make) happen 𓆣
 secondary: scrape sculpture shave Schorf 𓃙 scorbut scurvier scurvy
 secondary: scrotum [[𓄡]] scratch child <> crotch 
 secondary: cephal > [[se]][[fall]] = kar (parallel!)
-Köpfen [[CHOP]] 𓈙 𓂝 𓀜 copper 𓈕 𓎡𓃀 𓁸 cephal 𓂓 𓄿 𓇋 𓁸 Schopf        𓏏 Deckel > Dach <> dank denke thank thought  <> tank trunk thorax throat?
+Köpfen [[CHOP]] 𓈙 𓂝 𓀜 copper 𓈕 𓎡𓃀 𓁸 cephal 𓂓 𓄿 𓇋 𓁸 Schopf        
+
+𓏏 Deckel > Dach <> dank denke thank thought  <> tank trunk thorax throat?
+
+# cop > HABEN
+Ops (“the goddess of earth's riches and fertility”)
+ops > अप्नस् ápnas, “property, possession” <?> ὄμπνη ómpnē, “food”
