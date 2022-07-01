@@ -1,22 +1,26 @@
 dura < [[drag]] [[trage]] (hold firm, keep) > tage  
 
+𒁕𒊒 	da-ru [[dura]] eternal, lasting 
+𒁺𒊒 	du-ru dura 	eternity, permanence
+
+𓎛 𓇳 𓎛 | eternity | dura > hurrah > #ḫrḫ <> hora [[hour]]
+
+𓎛 𓁷 𓂋 𓈐 | distant | दूर dūr дур dur دور dūr  
+
+# derived :
+Dauer दूर dūrá, “distant, far, long” δηρός dērós, “long” *dweh₂- “far, long”
+duration dūrātiō  enduring dūrō dūrus (“hard”) stur dörr *deru-, *drew- (“hard, fast” Lithuanian drū́tas “firm, strong” trum “trim, strong, firm” Sanskrit ध्रुव dhruva, “firm, fixed”
+der < ter : aeternus “eternal”  aeviternus  *h₂eyu- ewig-[[turn]]ing
+
+𓆓 𓏏 𓇾 | eternity, for ever |
+
 [[𓈎]] 𓋴 𓌟 тврд tvrd [[dura]]™ = [[hard]]  
 [[𓊽]] 𓊽 𒁕 𒀀 𒊑 da-a-ri dura ⇔ [[steady]] [[𓆖]]  
 [[𓎝]] 𓎛 𓏜 [[𒁕]][[𒊑]][[𒀀]][[𒄠]] da-ri-a-am dauernd ⇔ [[𒅈]][[𒅗]] archae  
 [𓇳](𓇳)[𓇳](𓇳) duran churn [𓎛](𓎛) turn dawn drehen [𓎛](𓎛)dHR devas tion[𓄲](𓄲) 𓏏𓍃𓊃𓂻  
 𓊖 UR ⇔ 🕓 Uhr 𓊗 hour [𓇳](𓇳) jour  
 
-𓎛 𓁷 𓂋 𓈐 | distant | दूर dūr дур dur دور dūr  
-
-𒁺𒊒 	du-ru
-𒁺𒊒 	eternity, (city) wall, bitumen, bundle of reeds, permanence, pitch, rampart
-
-𓎛 𓇳 𓎛 | eternity | dura > hurrah > #ḫrḫ <> hora [[hour]]
-
-𓆓 𓏏 𓇾 | eternity, for ever |
-
 [[𓃡]] dogo @ Hausa ⇔ 𓎝 𓎛 𓏜 [[dura]] ([[long]])  
-
 
 [𓉔](𓉔)𓂋𓅱𓇳𓏤 ⇔ [dura](dura)tion[𓄲](𓄲) dawn 𓇼𓄿𓅱𓇳  
 [[𓉐]] dura door: dwell  

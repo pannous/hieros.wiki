@@ -4,6 +4,8 @@
 [[𓀜]]  
 [[𒁲]] DI do?  
 
+
+
 -DO as suffix [[do]] 𓂞 𓂡 𓀜  
 𒃮𒁀𒀠 ga-ba-al gabal "a fight" Akk. qablu?  
 𒃮𒁀𒀠𒆕 "to be hostile, to challenge"  
@@ -22,4 +24,8 @@ yi = to do @ Hausa
 TO semitic prefix [[causative]]
 תראה t'ira to'voire   let the … be seen
 
-𒁲𒋗 	de-šu 	to sprout 
+𒁲𒋗 	תדשא totše Tat to do produce [[duce]]
+𒁲𒋗 	de-šu 	to sprout  ^^
+
+𒂊𒁲𒋗 	ᵏe-de-šu חָדָשׁ khadásh 
+𒂊𒁲𒋗 	to be(come) new  | [[ge]]tāzā ताज़ा ! керда kerdas getusche? תדשא

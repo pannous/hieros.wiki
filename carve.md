@@ -5,6 +5,8 @@ scrape > carve Kerbe PIE *gerbʰ- “to scratch” [[scrit]] [[script]]
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | kaivertaa  
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | χαράσσω kharássō  
 
+[[𒂊]] <> carve > cave ?
+
 
 𓌪 PIE *(s)kep- or *(s)kap- “to hew, cut, shovel”  
 

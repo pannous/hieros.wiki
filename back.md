@@ -6,5 +6,7 @@ back baya @ [[Hausa]]
 
 [[𓄪]]  ⋍ [[𓄩]] ⋍ [[𓄦]] in posterior posture [[spine]] (back)  椎 zhui  
 
-𓋴𓐠𓂋𓏘 zurück! ზურგი zurgi=back #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
+𓋴 𓐠 𓂋 𓏘 zurück! ზურგი zurgi=back #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
 
+𒁍𒄣 	pu-qu •[[back]] Bug @ bock
+𒁍𒄣 	cleft, defile, human ‘cleavage’ at rear, of sheep

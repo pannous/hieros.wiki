@@ -149,6 +149,11 @@ mꜣꜥt > /ˈmuʀʕa/ ⲙⲉⲓ
 mꜣꜥt > ⲙⲉⲓ [[Mose]] ?  
 ⲙⲉⲉ  "truth, justice"  
 
+# good
+𒁕𒈠𒄣   da-ma-qu > dimka > дика dika  [[и]]
+𒁕𒈠𒄣   to be(come) good <> dick? danken? mega?  mꜣꜥ maatu
+
+
 # Murat
 Murat مُرَادْ murād    A male given name from Arabic which means "the goal, the aim".  
 
@@ -256,3 +261,4 @@ In recent years, a list of 42 Positive Ideals was compiled by a group of prieste
 40- I achieve with integrity  
 41- I advance through my own abilities  
 42- I embrace the All  
+

@@ -18,3 +18,14 @@ see [[alpha]] [[cow]] [[taur]]
 [𓃾](𓃾) α  al'byk : der [[Bock]] “bull” Proto-Slavic *bykъ. Proto-Turkic *buka “bull” bika буга  
 
 ⇔ bucêt “to sound, to buzz” Latvian bukti “to moo” bukas “bittern” Welsh bugad “lowing, bellowing”  
+
+𒁉𒊒 	gaš-ru / bi-ru <> par פר <> power
+𒁉𒊒 	bull calf, powerful, very strong
+
+𒁍𒇻 	•puᵏ-ru pecuāria “livestock”
+𒁍𒇻 	•bu-ru livestock პირუტყვი ṗiruṭq̇vi 𓄛 ṭq̇vi [[tier]]
+𒁍𒇻 	bu-ru livestock  بهايم bhāyim 𐎁𐎅𐎎𐎚 bhmt 𓏠
+𒁍𒇻 	bu-lu livestock бы́дла býdla bétail 
+𒁍𒇻 	bu-lu livestock bestiar bestie beast 
+𒁍𒇻 	bu-lu livestock búfé 
+𒁍𒇻 	bu-lu  animals, livestock <> poly

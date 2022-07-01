@@ -1,9 +1,12 @@
-# work 𓅡𓎡𓂡  
+# work 𓅡𓎡𓂡
 
 [[𓂓]] •dvrkar / kvrkar  
 
 𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ  
 𓅡 𓎡 𓂡 | WORK, work (for someone), pay taxes, work (horses), carry out (a task), enslave |  
+
+𒁓𒊭𒉡 	bur-ša-nu •[Bursche](work)
+𒁓𒊭𒉡 	servant
 
 𓃀 𓎛 𓀜 𓏜 | forced labour | (tra)baher ⇔ buckeln puck pain@greece / trabaher travailler  
 

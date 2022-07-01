@@ -37,3 +37,13 @@ agyt ⋍ acrt Semitic pharyngal sound (xenotic foreign?)
 𓅱 𓎼 𓄿 𓇋 𓆭 | jaw | 𓅱 gab™ ⇔ 𓎼 𓅱 ყბა q̇ba Kiefer 𓆭  
 
 𓅱 𓎼 𓄿 𓇋 𓆭 | jaw | o'Keifer 𓆭 Kiefer ⇔ keifen  
+
+# 𓆭 Kiefer
+𒁉𒉡 	bi-nu •pine
+𒁉𒉡 	tamarisk  <> کِفر Kiefer 𐎓𐎗𐎓𐎗   ʿrʿr
+
+𓇋 𓊃 𓂋 | tamarisk tree | azrl > أَثْل ʾaṯl
+𓇋 𓊃 𓂋 | tamarisk tree | tamar𓆭risk𓂋𓇋𓊃  (𒋫𒀀𒊒 tāru<tamar tree)
+𓇋 𓊃 𓂋 | tamarisk tree | μυρίκη tāru.muríkē
+
+𓇋 𓋴 𓂋 𓆭 𓆱 | tamarisk | reverse! 𓆭𓂋tamar

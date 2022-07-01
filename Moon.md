@@ -1,7 +1,10 @@
 ☾ 𒌋 YHWH 𓇋 𓂝 𓎛 jꜥḥ ⲓⲟϩ IOH ⲟⲟϩ ый ıy ай ay 𒀭𒂗𒍪 *āńk  
 
-🌑 [[𓐍]] antimony 𒂊𒄣 ᵏe-qu  = 𒂊𒄖 ᵏe-gu “kohl”  
+𓇋 𓂝 𓎛 | moon | VArH 𒁇𒄷 	war-ḫu 	the moon <> 
 
+[[𓂋]] mund
+
+🌑 [[𓐍]] antimony 𒂊𒄣 ᵏe-qu  = 𒂊𒄖 ᵏe-gu “kohl”  
 🌕 shining round sickle sick old ominous lunatic somnambulic mean main menstrual monthly moon  
 
 𒌙 mouth / middle (ma.utu 𒌙  murub₆)  
@@ -47,7 +50,7 @@
 𓇋 𓂝 𓎛 | moon | IAHʳ wegen 𓂝 arm 𓎛 hair => Jahr year ayyur@Berber ma.werzi=>mwerzi@  
 𓇋 𓂝 𓎛 | moon | IAHⁿ wegen जून jūn जुन jun 𓂝 [[hand]] => june ый ėihn >  
 𓇋 𓂝 𓎛 | moon | IAH #jaḫ YHWH yuè 月⺝ < ᠪᡳᠶᠠ biya@Manchu > ай ay @ Turk ⇔ *āń(k) < •[blank](white)  
-𓇋 𓂝 𓎛 | moon | amunh wegen 𓂟 manu 𓇋 𓂝 𓎛 a'mount [[𓇹]] [[𓇺]]  
+𓇋 𓂝 𓎛 | moon | amunh wegen 𓂟 manu 𓇋 𓂝 𓎛 a'mount [[𓇹]] [[𓇺]] [[𓈏]] 
 𓇋 𓂝 𓎛 | moon | Khonsu wegen Kante [[𓂝]] 𓎛 चाँद camd  
 𓇋 𓎛 𓅆 | moon god | aher-mon  
 

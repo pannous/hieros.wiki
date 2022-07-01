@@ -19,6 +19,13 @@
 𒅆𒂟 sig₅, sag₁₀ “to be good” 𒅆 𒂟 ⇔  
 𓋴 𓐍 𓅱 𓂧 𓏛 𓏥 | enrich  
 
+𒂊𒋼𒊒 	ᵍe-ṭe-ru ge[[tear]] <> Güter
+𒂊𒋼𒊒 	save, to take away
+
+# [[pro]] +
+𒁍𒋗 	bu-šu •pros “property, goods”
+𒁉𒋗 	bi-šu böse “bad”
+𒁁𒋗 	BÀD-šu be-ʾəd be-šu böse “bad”  
 
 𓊹 𓄤 | the good god |  
 𐌲𐍉𐌸𐍃 gōþs 𐌸𐌹𐌿𐌸𐌴𐌹𐌲𐍃 þiuþeigs ⇔ [[Goth]] ⇔ [[Kurd]] კარგი ḳargi  
@@ -121,3 +128,7 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 𓉔 𓇋 𓇋 𓀁 | acclaim | Heil! [[hail]] ( Jubel, Beifall, klatschen)  
 
 gaudium “quiet, inner joy” g¬audium ?  
+
+
+𒁕𒈠𒄣 	da-ma-qu  > dimka > дика dika  [[и]]
+𒁕𒈠𒄣 	to be(come) good

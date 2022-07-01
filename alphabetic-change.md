@@ -52,6 +52,7 @@ Candidates for such fundamental shifts in mapping characters to sounds are:
 [[ⲩ]] γʳ > ᵞu > u  
 [[𐌾]] Gj > ɕj > j  
 [[𐍈]] Q® > ƕʍ > wvo > w  
+[[и]] NI > I
 [[ⲏ]] Н N > hn > η /ɑ̃ⁿ/ > E Eh < Ēta < •hĒta < •henta < •hemnta  
 [[Н]] ⲏ N > hn > η /ɑ̃ⁿ/ > H Ha < Han < •henta < •hemnta  
 [[η]] η > hn > ɑ̃ⁿ > eⁿ < ēta < •hēta < •henta < •hemnta / hengta ŋƞɲɳ   

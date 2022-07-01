@@ -4,6 +4,12 @@
 𒀀 faire [[𒀝]] AK “act” [[do]] [[make]]  
 
 𒂊𒄫 e-piš [opus](oracc.museum.upenn.edu/rinap/rinap5/sig?☣%40rinap%2Frinap5%25akk%3Ae-peš%3Depēšu[do%2F%2Fperforming]V´N%24epēš)  
+𒂊𒉿𒋗  e-pe-šu build, make, to do
+𒂊𒉿𒋗  [[ge]]pos <> ge[[baut]] potentat
+
+𒂊𒁍  e-pu  𒁍 buᵏ bake 𒁍 buˡ “full”
+𒂊𒁍  to bake, to be thick <> Gebäck bulk
+
 
 opus [[𓆣]] schaffe shop opera opfer operation  
 
@@ -25,7 +31,7 @@ baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτ�
 ⇔ faz potentat fait effekt able ⇔ beetle [[𓆣]]  
 ⇔ [[bear]] [[being]] 𒁀𒉌  
 
-# semi unfamiliar suffix -up : [[cut]][[up]] …  
+# semi unfamiliar suffix -up : [[cut]][[up]] …
 ר־כ־ב r-c-b •rück[[up]]  
 ר־כ־ב r-c-b Arabic رَكِبَ rakiba, “to embark” and Ugaritic 𐎗𐎋𐎁 rkb, “to ride, to mount”  
 רָכַב rakháv  

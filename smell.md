@@ -1,3 +1,6 @@
+𒂊𒋛𒉡 	ᵍe-se-nu
+𒂊𒋛𒉡 	to smell
+
 𓋴𓈖 [[𓂉]] 𓀁 ყნოსავს qˀnɔs ge.nose smell @ snout  
 𓋴𓈖𓂉𓀁 [[sense]] सूंघना sūṅghnā [[𓌢]]𓈖𓂉  ၼူမ် nom1  
 𓋴𓈖𓂉 𓀁 smell (perfume), breathe (air), kiss @ snout  

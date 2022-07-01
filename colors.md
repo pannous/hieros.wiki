@@ -248,3 +248,7 @@ Conclusion: Colors are strongly linked with metals, fruites, ores and celestial 
 
 𒀀𒊏𒄣 	a-ra-qu √iraq=green ירוק \ יָרֹק yarók  
 𒀀𒊏𒄣 	pale, to be(come) green-yellow  
+
+
+𒁇𒈬 	bar-mu
+𒁇𒈬 	multicolored, variegated

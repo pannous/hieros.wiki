@@ -114,3 +114,6 @@ alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]
 
 𒁲𒋫𒉡 	di-ta-nu
 𒁲𒋫𒉡 	bison
+
+𒁕𒁕𒊒 	da-da-ru •the Taurus
+𒁕𒁕𒊒 	(a foetid plant, phps.) centaury 

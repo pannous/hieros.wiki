@@ -1,4 +1,4 @@
-𓃧 WOLF  < börü ⇔ perro 𓃡  
+𓃤 𓃧 𓃢 WOLF < varg < börü ⇔ perro 𓃡 𒁇𒁀𒊒 	bar-ba-ru wolf   
 
 ديب m (dīb) Dieb ⇔ Räuber = fox  
 דאבא c (de’vā’) devil?  < זְאֵב  (z'év) ⇔ Schäfer?  
@@ -58,3 +58,7 @@ Arapaho: wox = Bär ⋍ Fox
 Räuber = lion/fox ⋍ Bär  
 Armenian: արջ (hy) (arǰ) ⋍ Arian=Lion ƒ <  
 Aromanian: ursâ f < ἄρκτος f (árktos) !  
+
+𓋴 𓄜 𓃀 𓃤 Serbe Sterbe stirpa … ?
+
+𓃢 𒁇𒁀𒊒 	bar-ba-ru <> humbaba 𒄷𒉿𒉿 𒄷𒌝𒁀𒁀 Huwawa  <> Bes 𓁲 

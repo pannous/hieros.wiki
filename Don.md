@@ -35,3 +35,9 @@ Ingulz : Anglo-Saxon homeland
 
 [[𓋹]] 𓈖 𓐍 dangle/danken ϫⲓⲛϣⲉⲡϩⲙⲟⲧ m. thanksgiving  
 
+
+𒁲𒉡𒃵𒊒 	di-nu di-nu gam-ru
+𒁲𒉡𒃵𒊒 	completed case << 𒃵𒊒 [[com]] ++
+
+𒁲𒉡𒁕𒉡 	di-nu da-nu •[[don]]
+𒁲𒉡𒁕𒉡 	to pass verdict

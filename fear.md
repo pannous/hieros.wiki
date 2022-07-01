@@ -1,6 +1,10 @@
-# fear  
+# fear
 
 𒁄𒄩 pal-ḫa peur fear 怕 pà(hai)  
+
+𒁍 𒈛 𒌅 	pu-luḫ-tu •Flucht < •Furcht
+𒁍𒈛𒌅 	fear(someness) <> beast 𒁍𒇻 	•puᵏ-ru
+
 
 𓋴 𓂋 𓅾 Graus  
 𓋴 𓂋 𓅾 gorky qorxu ҡурҡыу *kork@Turk ⇔ [[Kerker]] [𓂓](𓂓)[[𓊖]]  
@@ -26,3 +30,6 @@
 𓆂 𓏥, 𓅾 𓏏 𓏤 , 𓆓, 𓊃 𓈖 𓆓 𓏏 𓅾 2. 𓈖 𓂋 𓂡 𓈖 𓂋 𓅱 𓅐 𓀜 𓏪,  𓈖 𓂋 𓅱 𓆂 𓂡 𓏥 3. 𓈖 𓅐 𓂝 4. 𓋴 𓂋 𓅾  
 
 𓈖 𓂋 𓅱 𓅐 𓀜 𓏪 | disturb | nerven nörgeln annoy 𐌿𐌽𐍅𐌴𐍂𐌾𐌰𐌽 unwerken/umwerfen  
+
+𒁍𒈛𒋫 𒊏𒈬 	pu-luḫ-ta ra-mu •Flucht machen
+𒁍𒈛𒋫 𒊏𒈬 	to inspire fear •Furcht machen

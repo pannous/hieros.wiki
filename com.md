@@ -175,3 +175,5 @@ spelled out / xenotic 𓋴 𓅱 :
 
 Slavic
 kъ(n) to, towards √con [[com]] 
+
+𒂊𒈬  ᵏe-mu חָם khám ʱe-mu حَم ḥam חמא  father-in-law  <> [[com]] Heim-Vater?

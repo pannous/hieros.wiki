@@ -8,3 +8,7 @@ IEW 111–12 *bhāt-, *bhāu- ‘schlagen, stoßen’ Hurrian βah- ‘to destro
 Cf. Substratic Armenian բախել baḫ-el ‘to strike, beat’  
 
 bat 把 ba  
+
+𒁕𒆪 	da-ku tög > düg > döymək “beat (up)” @ Turk
+𒁕𒆪 	da-ku <> attack
+𒁕𒆪 	to beat  <> batec [[bu]]tackle ضَرْبَة ḍarba

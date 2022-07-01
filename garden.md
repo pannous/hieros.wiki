@@ -12,3 +12,5 @@
 𐌰𐌿𐍂𐍄𐌹𐌲𐌰𐍂𐌳𐍃 	 ørtιgards	aurtιgards 	ørtιgard: orchard,garden, horticulture :	 orchard,garden  
 𐌰𐌿𐍂𐍄𐌾𐌰 	 ørtɕa	aurtɕa 	Hort < ϩⲟⲟⲩⲧ < Kurt court(isan)	 husbandman,tenant,farmer,vineyard  
 
+𒂊𒁲𒉡 	e-di-nu “Eden” < ᵍeʳ-di-nu Garden
+𒂊𒁲𒉡 	alone, desert, steppe

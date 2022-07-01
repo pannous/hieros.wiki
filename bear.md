@@ -5,7 +5,15 @@
 𒁀𒁀𒇻 	ba-ba-lu | bring, leader, to carry | √ bear
 
 
+𒂟𒁉𒇻 	zab-bi-lu
+𒂟𒁉𒇻 	(used to) bearing, basket, bearer
+
+
 2. Bären  
+
+𒁍 buʳ bear in 𒁕𒁍 	da-buʳ the Bear דבא debā 大 !
+
+𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | 𓐍 great 𓊪 𓈙 𓄗 •pursa > ursa  پورسوغ pursuğ QED!
 
 Faroese: bjørn  
 Bär بالو m (bālǔ) ⋍ bvlv ⋍ wolf  
@@ -13,9 +21,9 @@ Bengali: ভালুক (bn) (bhaluk)
 Alviri-Vidari: پورسوغ (pursuğ) = Bär  
 Ugaritic 𐎄𐎁 1. BärB ⇔ Bird=𐎄, ...  
 Ugaritic 𐎄𐎁 (d-b) :  
-Hebrew: דבא c (debā, ܕܒܐ debo) = Bär ⋍ דאבא c (de’vā’) = Wolf (schlau) vs  
-Hebrew: דבא ድብ (dəb) debā دبّ m debb Depp/Doof  
-Georgian: დათვი (datvi) ⋍ דבא  
+Hebrew: דבא debā ܕܒܐ debo ድብ dəb  = Bär ⋍ דאבא (de’vā’) = Wolf (schlau) vs  
+Hebrew: דבא debā دبّ m debb Depp/Doof  
+Georgian: დათვი datvi ⋍ דבא  
 
 
 Arapaho: wox = Bär ⋍ Fox  

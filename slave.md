@@ -17,6 +17,7 @@ Ammorites [[𓌻]] 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐	weavers, servants, underli
 Armenians ? 𓎛 𓌼 𓈖 𓏌 𓏲 𓏏 𓏮 𓀀 servant Hamenurites  •𓎛𓌼 [[Troy]] Druids ?  
 Bukar? 𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ  
 Bürger? 𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ  
+Burschen 𒁓𒊭𒉡 	bur-ša-nu •[Bursche](work)  𓅡 ≠ 𒁓 servant
 Bulgar? 𓅡 𓎡 𓂡 | WORK, work (for someone), pay taxes, work (horses), carry out (a task), enslave |  
 Courtesan 𓐍 𓏏 𓏏 [[𓉐]] 𓏤		house-servant	 ⋍ guard  
 Courtesan 𓐩 𓏌 𓏏 𓏮 𓁐 𓏪		maidservants  
@@ -43,6 +44,10 @@ Serb serf servus servant schreiber schrubber
 Slavic slaves Σκλάβος Sklábos  
 
 [[Work]]er whores  
+
+𒁇𒁺 	war-du •ward
+𒁇𒁺 	servant, slave 
+
 
 Female servants  
 𓐍 𓈖 𓌰 𓅓 𓏏 𓂉 𓁐 | prostitute | √[[gyne]]  

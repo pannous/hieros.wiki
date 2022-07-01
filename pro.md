@@ -12,6 +12,11 @@ Excessive prefix in myriad similar forms and meanings:
 
 𓂋 ⲣⲱ⳼ ⲣⲟ rō < ⲧⲁⲡⲣⲟ tapro! ⲑⲣⲱϥ?  [[pro]] [[proto]] Fresse [[ratio]] ⇔ le'pa 𓊪 [[𓂎]] [[𓂏]]  
 
+𒁍𒋗 	bu-šu •pros “property, goods”
+𒁉𒋗 	bi-šu böse “bad”
+𒁁𒋗 	BÀD-šu be-ʾəd be-šu böse “bad”  
+
+
 𓇋 𓐝 𓅓 𓂝 | (imperative) give ! | lemme! gimme! emit! 𓂞  
 
 [[𓃾]] [[alpha]] < al pro ? 1 vs 1000  

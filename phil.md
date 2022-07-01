@@ -2,3 +2,7 @@
 𓌹[𓌸](𓌸)[𓌻](𓌻) 'mir 𓍁 مِحْرَاث miḥrāṯ = plow see [amur](amur) amore aimer  
 
 Example of [ligature](ligature) [atom](atom) [atomization](atomization)  
+
+
+𒂊𒀳𒉡 	e-pin-nu
+𒂊𒀳𒉡 	(seed) plough <> [[phil]] <> fine !

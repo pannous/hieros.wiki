@@ -12,6 +12,8 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 𓈙 𓂝 𓏴 𓌏 | cut off, cut up, cut down, hew (ship) |  
 𓈙 𓈖 𓈙 𓏴 𓂡 | tear up (papers) | schnschen / schnipp,schnapp,schnupp,schnitt schneiden / ⇔  
 
+𓎡 𓆑 𓄿 𓄖 | back, (be)hind | 𒁇 𒅗𒌅 (war)ka-tu  <> [[𓄂]] cut 𓄖 
+
 [[scrape]]  
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | Kerben  
 

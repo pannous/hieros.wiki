@@ -1,6 +1,7 @@
-son ⋍ [[Zahn]] [in sumerian](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
+[[𓌢]] son ⋍ [[Zahn]] [in sumerian](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
 son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son  
 
+𓅭𓇳 sœur 𒈬𒊒 seḫ-ru swésōr Geschwist
 𓅭𓇳 son ⋍ sun  
 𓅬 𓅭 Ganter *GentiRa 𓅭𓇳  
 𓅬 𓅭 gentil “high-born, noble” genese genesis  
@@ -10,3 +11,12 @@ Latin gentilis “of the same family or clan”, from gens “[Roman] clan”
 "𐀶-𐀏-𐀳","tu-ka-te®","daughter"  
 
 [[𒌉]] DUMU  
+
+
+𒂊𒈬  ᵏe-mu חָם khám ʱe-mu حَم ḥam חמא  father-in-law  <> [[com]] Heim®-Vater?
+
+𒂊𒈬𒊏𒁍 	ʱe-mu ra-bu  חָם khám rabi
+𒂊𒈬𒊏𒁍 	father-in-law <>  Hammurabi 𒄩𒄠𒈬𒊏𒁉
+
+𒂊𒈬_𒊒 	ʱe-mu seḫ-ru 
+𒂊𒈬_𒊒 	son-in-law  Heim sœur ( swésōr Geschwist) 

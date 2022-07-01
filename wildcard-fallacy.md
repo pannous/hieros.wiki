@@ -59,5 +59,9 @@ TODO: rewrite
 Usually splitting words into components is the epitome of the wildcard-fallacy, yielding almost any desired reading.
 Thus whole word comparison must be preffered under all circumstances even if compartmentization seems very plausible as in the case of [[chariot]] [[𓌝]].
 
+One must not overemphasize or misinterpret the direct translations either.
+Even thouth 𓌝 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/ is a perfect match, it could still be a loan with secondary connections.
+𒁍 buʳ bear in 𒁕𒁍 da-buʳ the [[Bear]] דבא debā 大 !
+
 In some cases a split reading is strongly supported by [[Coptic]], but even this might be some kind of [[PSM]] :
 𓂋 𓈖 𓊪 𓆶 𓆰 renew   ⲓⲣⲓ ⲛⲃⲉⲣⲓ

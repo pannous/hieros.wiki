@@ -13,3 +13,5 @@
 𒁱 DARA4 | blood | •derma > דְּמָא dəmā 𒄷𒄭 dāmu ደም däm ⵉⴷⴰⵎⵎⵏ m idammn 𐤃𐤌 [[adam]] ⇔ αἷμα [[𓄛]] deer > ἔαρ éar  
 𒁱 DARA4 | blood | •DAŠRA 𓂧 𓈙 𓂋 𓅟  
 
+𒁕𒈬 	da-mu •doom
+𒁕𒈬 	blood, dark

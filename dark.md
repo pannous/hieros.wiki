@@ -4,6 +4,7 @@ dark < dreck < [[track]]
 dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn  
 
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | kikilia!!  
+𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | 𒂊𒌅𒌅 	ᵍe-ṭu-tu !
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ⋍ σκοτία darkness ⋍ scοtia ! GR+++  
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ⇔ obscure  
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | 2•sk : dusk  
@@ -12,12 +13,14 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 
 𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ  
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
+𓎡𓎡𓇰 < 𒈪 kako 𒂊𒆠𒇻 ᵏe-ke-lu “dark”
 𓎡𓎡𓇰 < [[𒈪]] kako [[𓐍]] ([[black]]/[[night]])  
 𓎡𓎡𓇰 = night ⇔ negro : black  ([[Γ]]Γ=NG orthography!)  
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
 𓎡𓎡𓇰 ⇔ čʰəɑz חשך חושך khóshekh  חֹשֶׁךְ “dark” 
 𓎡𓎡𓇰 ⇔ עֲלָטָה ᶜalatá [[2]] “darkness” <> late
 𓎡𓎡𓇰 ⇔ 𒂊𒆠𒇻 	e-ke-lu be(come) dark  
+
 
 𓇋 𓅱 𓐍 𓐍 𓇰 𓏥 | twilight, dusk |  
 
@@ -28,22 +31,28 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 𓎡 𓎡 𓅱 𓇰 | darkness | kala=black kaka=bad  +++  
 𓎡 𓎡 𓅱 𓇰 𓄥 𓅱 𓇰 | twilight | ⇔ quiet 𓎡 𓏏 𓎡 𓏏  
 
+# 𓎡 K<>T change
+
 𓎡𓎡 T-K shift:
 𓎡𓎡 kako
 𓎡𓎡 dreck
 𓎡𓎡 dirt
 
-
-
-𓎼 𓂋 𓎛 𓇰 | night | gray gloomy ⇔ dark khem ⇔ quiet  
+𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | 𒂊𒌅𒌅 	ᵍe-ṭu-tu !
 
 𓎡 𓈖 𓇋 𓀁 | sullenness | ⇔ суморан sumoran sombrío  
 𓎡 𓈖 𓎛 𓇰 | darkness | KMER = DARK = χμηρ = χmer = Schimmer !  
+𓏏 𓈖 𓌰 𓅓 𓅱 𓇰 | darkness, gloom | tenebre doom  (𓅓𓅱bird:dommel) / tinieblas ES / tamsybė / temnota  
+𓏏 𓈖 𓌰 𓅓 𓅱 𓂻 | darkness, gloom | Dunkel… 𓏏𓈖𓌰 
 
-𓏏 𓈖 𓌰 𓅓 𓅱 𓇰 | darkness, gloom | tenebre IT doom dunk!! ← +++++++ (𓅓𓅱bird:dommel) / tinieblas ES / tamsybė / temnota  
-𓏏 𓈖 𓌰 𓅓 𓅱 𓂻 | darkness, gloom | Dunkel… 𓏏𓈖𓌰 +++  
+𓎼 𓂋 𓎛 𓇰 | night | gray gloomy ⇔ dark khem ⇔ quiet  
+𓎼 𓂋 𓎛 𓇰 | night | 𒂊𒆠𒇻 ᵏe-ke-lu “dark” <> ekel? un.eger?
 
 dark ⇔ Dreck @ [[track]]  
+
+𒁕𒈬 	da-mu •doom
+𒁕𒈬 	blood , dark	
+
 
 𒁺 	RE₆ birthmark | •error  ἐλαία < 𐀁𐀨𐀷 e-ra-wa QED •eraira խալ xal  եւղ ewł oil! ma.ele mole מוּלָד mulad (siman)
 𒁺 	RE₆ birthmark | радзі́мка radzímka ira@Maori  <> scar

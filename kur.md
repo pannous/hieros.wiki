@@ -293,7 +293,8 @@ Other famous Kars 𓊖 (cities):
 [Ankara](Ankara)  
 [Kuru](https://en.wikipedia.org/wiki/Kuru_Kingdom) (Sanskrit: कुरु) etc etc … ...  
 
-Somehow in India Kara became Pura [𓉐](𓉐) ⇨ Singapure (kar.port ⇨ harbor?)  
+Somehow Kara became Pura [𓉐](𓉐) ⇨ Singapure Jaipur Nagpur … (kar.port ⇨ harbor?)  
+𒃼 gar => 𒁓 bur <> pura with 5 (penta!) strokes 𒆠 𓊖 
 
 قاعدة Qaida = basis / fundament  
 [Nyssa](Nyssa)  

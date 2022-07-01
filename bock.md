@@ -19,3 +19,33 @@ bock > αἴξ ?
 
 [𓃾](𓃾) α  al'byk : der Bock “bull” Proto-Slavic *bykъ. Proto-Turkic *buka “bull” bika буга  
 ⇔ bucêt “to sound, to buzz” Latvian bukti “to moo” bukas “bittern” Welsh bugad “lowing, bellowing”  
+
+
+
+# 𒁍 [[bock]]
+
+𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]
+
+𒁍𒄩𒇻 	pu-ḫa-lu •bock'l
+𒁍𒄩𒇻 	male animal, stud 
+
+𒁍𒄩𒁺 	pu-ḫa-du 
+𒁍𒄩𒁺 	lamb  <> [[π]]he goat
+
+𒁍𒃵𒌅 	bu-qam-tu
+𒁍𒃵𒌅 	ewe lamb
+
+𒁍 buᵏ 𒂊𒁍 	e-pu to bake
+
+𒁍𒇷𒇻 	buᵏ-li-lu
+𒁍𒇷𒇻 	boxthorn berry
+
+𒁍𒇻 	bu-lu
+𒁍𒇻 	animals, livestock <> poly
+
+𒁍𒇻 	•puᵏ-ru pecuāria “livestock”
+𒁍𒇻 	bu-ru livestock პირუტყვი ṗiruṭq̇vi 𓄛 ṭq̇vi [[tier]]
+𒁍𒇻 	bu-ru livestock  بهايم bhāyim 𐎁𐎅𐎎𐎚 bhmt 𓏠
+𒁍𒇻 	bu-lu livestock бы́дла býdla bétail 
+𒁍𒇻 	bu-lu livestock bestiar bestie beast 
+𒁍𒇻 	bu-lu livestock búfé 

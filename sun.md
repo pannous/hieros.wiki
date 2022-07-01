@@ -126,3 +126,7 @@ dawn > δwn > sun ?
 ⇔ soon  
 𒀀𒁲𒋩𒊑 	a-di sur-ri  
 𒀀𒁲𒋩𒊑 	forthwith, soon  
+
+
+𒂊𒆗𒌑𒅆 	e-reb šam-ši 𓅆   
+𒂊𒆗𒌑𒅆 	sunset

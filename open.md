@@ -12,6 +12,10 @@
 𓋴 𓃹 𓈖 𓉿 𓂡 | © open| sesame? shoppen?  
 𓍏 𓃀 𓏏 𓏛 | opening|  
 
+𓄋 𓊪 𓏴  <> 𒁍𒉿𒌅
+𓎛 𓊪 𓂧 𓂐 | open (mouth) | •heʳpetu 𒁍𒉿𒌅 puʳ-pe-tu open the mouth
+𓇉 𓄿 𓊪 𓂧 | open (mouth) | •haʳpetu 𒁍𒉿𒌅 puʳ-pe-tu open the mouth
+
 𓈖 𓐍 𓃀 𓏴 | open (a mine)| … 𓃀 𓏴  break <> 𓃀 𓇋 𓈞 𓈉 mine “Bruch” <> Bergbau
 𓊪 𓎼 𓇷 𓂡 | open | <>  bruch broken ? 1/pochen 1/peg pun?  
 𓊪 𓎼 𓇋 𓀁 | be open (of wounds)|  

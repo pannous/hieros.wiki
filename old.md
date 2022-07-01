@@ -20,6 +20,8 @@ pure? proto!
 पुराना purānā > 古い ふるい furui  
 पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo paleo ᵖalt bald  παλαιός palaiós ⇔ palast? πάλαι pálai “long ago” ⇔ poly? (many years)  
     παλιός paliós former ⇔ proto  
+𒁓𒋗𒈬     pur-šu-mu <> paleos
+𒁓𒋗𒈬     old (man, woman)
 
 𓇋 𓋴 𓇑 | old | эски eski@Altai  
 𓇋 𓋴 𓇑 | old | aged 𓀗 < 𓇋 𓇩 𓋴 𓆰 𓏛 ancient  

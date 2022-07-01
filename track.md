@@ -37,3 +37,7 @@ Tuareg
 
 𒁲𒀀𒋗   di-a-šu
 𒁲𒀀𒋗   to tread down
+
+draw < drag trag ⇔ [[track]] <> treib
+𒁕𒇻 	da-ru
+𒁕𒇻 	draw (a needle or pin), water drawer, roam around, to move

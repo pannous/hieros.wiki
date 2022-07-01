@@ -33,6 +33,7 @@ In Cuneiform it may be expressed via 𒋗 šu® or the «generator» GUNU ⋍ �
 𒄩  kud : cod-fish ⇨  
 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
+[[𒂊]] ᵍe ʱe ᵏe ᵞe' [[a']] > 𓋴 causative
 
 In Akkadian the Š-stem is formed by adding a prefix š-, and these forms are mostly causatives.  
 Causative or intensive forms are also formed with the doubled D-stem. გა [[DO]] (Tat)  

@@ -15,3 +15,7 @@
 𒀀𒊑𒁍 	crow, jackdaw, raven, rook
 
 unagga (musen) = garibu, 'raven'  
+
+
+𒂊 𒆗𒌑𒅆 	e-reb šam-ši
+𒂊𒆗𒌑𒅆 	sunset

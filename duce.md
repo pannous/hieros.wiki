@@ -2,6 +2,8 @@ duce = dictate, talk, lead, command (seduce)
 [[dice]] chat  
 𒅗 𒂵 DU.GA command  
 
+תדשא totše Tat to do produce [[duce]]
+
 𓂧 𓎛 𓏏 𓏮 𓈓 | lead | duktar [[duce]]  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | duktar [[duce]]  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | قَادَ qāda < ق و د q-w-d ⇔ guide  

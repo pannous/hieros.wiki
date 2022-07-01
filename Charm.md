@@ -1,11 +1,18 @@
 [𓎃](𓎃)  
+[[𓊮]] | be warm, hot, have fever, become feverish |
 
-
-# CHARM  
+# CHARM
 
 charm 𓐍𓅓𓊮 घर्म gharma warm  
 charm 𓐍𓅓𓊮 ⲭⲣⲱⲙ fire! [[𓊮]]  
 charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma  
+
+𒂊𒈨𒈬     ᵏʱe-me-mu <> घर्म gharma
+𒂊𒈨𒈬     to be(come) hot
+
+𓋴 𓂋 𓆑 𓊮 | hot | scharf! 
+
+𓐍 𓏏 𓏏 𓊮 | (fem.) fiery | hot
 
 *[[Ge]]feuer > gʷʰer >  *wer- “to burn” warnuzi варити variti  
 *gʷʰer.ma charm = PIE for warm  

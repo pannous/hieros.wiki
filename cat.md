@@ -1,4 +1,7 @@
-[𓄂](𓄂) a cat اسد כדול  
+[𓄂](𓄂) a cat اسد כדול 𓃭 
+
+
+𓄂 [[𓄖]] 𒁇𒅗𒌅 	war-ka-tu rear 
 
 [𓏇](𓏇)[𓇋](𓇋)[𓅱](𓅱)[[𓃠]] Miw Miau Minkat ⲉⲙⲱⲟⲩⲓ ↔ ⲉⲙⲟⲩ 	 cats  
 𓏇𓇋𓇋𓏏𓄛 Mietze Katze ￩ MiceCatch / [Muse](Musen)Catch Mouser @ [[Mizraim]]  
@@ -9,3 +12,4 @@
 <p style="font: 20.0px Aegyptus">  
 󳤪 󳤫 󳤬 󳤭 󳤮 󳤯 󳤰 󳤱  
 </p>  
+

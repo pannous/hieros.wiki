@@ -3,8 +3,15 @@
 [[𒄩]] Ḫa > [[𒄷]] ḫū  
 [[ה]] ha < the  article  
 
-H is the final destination (before ø) of many sound change erosions over time,  
+H is the final destination (before aeiou => ø) of many sound change erosions over time,  
 see [[x]], [[ch]], [[sh]], [[s]], [[g]], [[d]] and [[p]]>[[ph]]>[[h]]  
+
+𒂊 E < 𒂍 É < HEim < Kammer
+𒂊 E < 𒂍 É < hall < calla (street, saloon) [[𓉔]]
+
+𒂊𒆗𒇻 	ʱe-kal-lu  𐎅𐎋𐎍 hkl /hêkal/  “palace” [[𓉐]]
+𒂊𒁲𒋗  ᵏe-de-šu חָדָשׁ khadásh [[ge]]tāzā ताज़ा керда kerdas “[[new]]”
+
 
 Ḫ | sign | meaning  
 --|------|--------  
