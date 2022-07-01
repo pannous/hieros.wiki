@@ -4,7 +4,9 @@
 
 𒋡 cow 𒋫 Taur 𒊭 Saurus  
 
-𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋  ⲧⲁⲡ tap ⇔ tip top  
+𒃼𒉡 	qar-nu horn
+
+𓎛 𓆰 𓈖 [[𓄏]] 𓏤 horn  ቀርን  qarn ≠ 𓄋  ⲧⲁⲡ tap ⇔ tip top  
 
 Δ dorn ⇔ Δ corner ⇔ cornū “[[horn]]”  
 

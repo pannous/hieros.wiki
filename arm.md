@@ -19,6 +19,7 @@
 
 ϭⲛⲁϩ cnah ϭⲛⲁⲩϩ cnauh ⇔ Knauf Kante Schienbein  
 
+𒄠𒈠𒌅 	am-ma-tu  forearm <> Armaturen
 
 
 [𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) [[Hand]] and yet again  
@@ -40,5 +41,10 @@ The Ɣ component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could al
 
 кул kul ⇔ knie=Kehle  
 
+~𒄷 	ḫu hand
+
+𒄑𒄷 	iz-ḫu
+𒄑𒄷 	arm, belt, fin
+
 𒀀𒄷 	a-ḫu  
-𒀀𒄷 	a priest, arm, bank, bathed’, brother, side  
+𒀀𒄷 	arm, bank, side, bathed’, brother, a priest

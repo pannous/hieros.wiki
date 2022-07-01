@@ -1,7 +1,7 @@
 [𓎃](𓎃)  
 [[𓊮]] | be warm, hot, have fever, become feverish |  
 
-# CHARM  
+# CHARM
 
 charm 𓐍𓅓𓊮 घर्म gharma warm  
 charm 𓐍𓅓𓊮 ⲭⲣⲱⲙ fire! [[𓊮]]  
@@ -23,12 +23,16 @@ charm = Semitic for warm
     Proto-Indo-European *gʷʰer- “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma).  
     Proto-Indo-European *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti).  
 
-
 𓋴 𓐍 𓅓 𓅓 | © make warm | ← charm hhmm@ARAB  
 𓋴 𓄿 𓅓 𓊮 | © burn up | cham@Sem ⇔ charm **  
 𓋴 𓂋 𓆑 𓊮 | charm | warm, warmth, temperature, inflammation, fever, mood |  
 𓈙 𓅓 𓅓 𓊮 | be warm, hot, have fever, become feverish | schamm ⋍ chwarm  
 𓈙 𓅓 𓅓 𓏏 𓊮 | fever, inflammation | sHHMM : hot@AR +++ ⇔ charm  
+
+𓎡 𓎛 𓄿 𓏐     | a meal | אֹכֶל ᶜókhel √cook carne comida ჭამა č̣ama 餐 cān  
+𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
+𒃲𒃲𒇻     qal-qal-lu •kokeln köchern cook “burn, to roast” <> char
+
 
 *[[Ge]]feuer > gʷʰer >  *wer- “to burn” warnuzi варити variti  
 *gʷʰer.ma charm = PIE for warm  

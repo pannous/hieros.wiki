@@ -39,3 +39,9 @@ abode بَقَاء baqāʾ
 abode ⇔ pán 𓎟 Gebieter, potentate, master of a household (lord laird लार्ड lārḍ hlāford Leibwärter)  
 Father patrón patriarch δεσπότης despótēs ⇔[[DOM]] дом dóm …  dono  
 húsbóndi husbond poon Hausherr  𐍆𐍂𐌰𐌿𐌾𐌰 ⇔ сто́пан stópan ?  
+
+𒂍𒆪𒄯𒊑 	bit ku-mur-re  Bett-Kammer 𓉐 𓉔
+𒂍𒆪𒄯𒊑 	storehouse 
+
+𒂍𒋃𒋾 	bit šit-ti : bäud-sit / bath-shit  𓉐 𓅱 𓊃 𓈙 𓏏 𓂺 𓈗 𓐎 𓏥 
+𒂍𒋃𒋾 	excrement house

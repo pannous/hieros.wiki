@@ -1,4 +1,4 @@
-# work 𓅡𓎡𓂡  
+# work 𓅡𓎡𓂡
 
 [[𓂓]] •dvrkar / kvrkar  
 
@@ -9,6 +9,11 @@
 𒁓𒊭𒉡 	servant  
 
 𓃀 𓎛 𓀜 𓏜 | forced labour | (tra)baher ⇔ buckeln puck pain@greece / trabaher travailler  
+
+Pack Esel [[𓃘]] 𓎤 𓊪 <>
+
+𒂵𒁀𒃲𒇻 	ga-ba-gal-lu •Gepäck(el)
+𒂵𒁀𒃲𒇻 	(part of chariot, phps.) box
 
 𒀀𒁀𒊩𒆪 	a-ba-rak-ku  
 𒀀𒁀𒊩𒆪 	steward  

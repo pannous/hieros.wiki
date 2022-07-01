@@ -7,6 +7,7 @@ guard ⇔ [[se]]cure
 
 𒄀𒀠 gi.al #kadaru fence  
 
+𒃼𒁺 qar-du gerade Garde heroic guard !
 
 𓐍 𓂤 𓏛 𓏮 𓅱 | protect | guard +++  
 𓐍 𓂤 𓏏 𓏛 𓏥 | protection | guard +++  

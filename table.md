@@ -47,3 +47,5 @@ UM 𒌝 M. < MES 𒈩 Mesa ⋍ [[Table]] [[𒁾]] TUB
 ⲫⲟⲣϣⲓ ↔ ⲫⲱⲣϣ     f. spread table  
 
 ⲥⲟⲕⲙⲁϫⲓ         m. long table  
+
+𒄑𒋰𒁍 	giš-tap-pu 	footstool

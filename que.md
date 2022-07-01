@@ -15,6 +15,6 @@ DE ⇔ QE adjective suffix
 "JA"  
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/g%CA%B0e  
 
-# Question  
+# Question
 𒂊𒉡𒈠     ᵏe-nu-ma 𓍿 𓈖 𓌙 𓅯 | whence | quand  
 𒂊𒉡𒈠     when  

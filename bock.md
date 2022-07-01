@@ -1,6 +1,10 @@
-# bock  
+# bock 𓃵 𓃶 𓃒 𓃘
 
-𓃵 ibex bok Bock באָק ⇔ 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi [[goat]]  
+𓃶 Old Irish boc, poc, pocc “he-goat” goat
+𓃵 ibex bok Bock באָק ⇔ 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi [[goat]]
+𓃵 ibex > 𓇋 𓃀 𓏡 𓅱 𓃲  
+
+𓃶 bock < bank 𓋹 𓈖 𓐍 bonk
 
 The wild BEZOAR ibex of the Zagros Mountains is the likely original ancestor of probably all domestic goats today.[6]  
 
@@ -22,9 +26,9 @@ bock > αἴξ ?
 
 
 
-# 𒁍 [[bock]]  
+# 𒁍 [[bock]]
 
-𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]  
+𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]] 𓃒 
 
 𒁍𒄩𒇻 	pu-ḫa-lu •bock'l  
 𒁍𒄩𒇻 	male animal, stud  

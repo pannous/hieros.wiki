@@ -19,8 +19,8 @@
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑𒄖𒍝 kussī  
 𒀀𒄖 a-gu KURᵒⁿ “crown” [[𓈍]]  
 
-𒄖𒍝𒇻 	gu-za-lu® 	throne-bearer  
-
+𒄖𒍝𒇻 	gu-za-lu®  •Kanzler	throne-bearer   
+𓐍 𓈖 𓇓 𓅱 𓅆 | Khonsuˡ | •Kanzler consultan
 𓐍 𓈖 𓂧 𓅂 | throne | crownd Ghandi गडी gaḍī գահ سریر sarir cathaoir ríoga 玉座 ぎょくざ gyokuza  
 𓐍 𓈖 𓂧 𓊍 | throne | Kanda… chandelier ← ㅈcrowned  
 𓐍 𓈖 𓂧 𓅱 | throne | Krnten / Kan daen / Kanten / Kernten / Krönten / ⇔ ƒƒƒ Kandelaber, Kandare, candor  

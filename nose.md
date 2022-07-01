@@ -20,6 +20,8 @@
 𒀮𒉺𒋗 	nap-pa-šu  
 𒀮𒉺𒋗 	air hole, venthole of an oven  
 
-𒂵𒈾𒋢 	  wrinkle nose, to lift nose  
+𒂵𒈾𒋢 	ga-na-su ge.nose <> geniest sneeze 
+𒂵𒈾𒋢 	wrinkle o.’s nose, to lift nose
+
 𒆷𒁀𒉡𒊭𒀊𒉿 	as gesture of submission, to stroke the nose  
 𒋤𒊑𒌅 	leading rope, nose-rope !  

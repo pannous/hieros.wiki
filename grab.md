@@ -1,4 +1,4 @@
-# grab  
+# grab
 
 [[𓂝]] 𓂥  ⋆Carp ⲕⲁϩ χέρι  
 
@@ -21,13 +21,17 @@ grab ⇔ Kraft
 
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δapht ⇔ perception √*keh₂p- “grab”  κάπτω káptō  
 
-# Gabeln  
+# Gabeln
 [[𓂝]] ⋆Carp ⲕⲁϩ ⇔ 𓂝 χέρι chéri  
 
 [[𒃮]] •Gabeln Celtic *gablā *gʰeh₁bʰ- √[[grab]]  
 𓂝 𓃀 𓃀 𓄏 𓂣 gabeln "use the pitchfork"  
 𓂝 𓃀 𓏏 𓉽 | abt | forked staff |  
 [[𒃮]] •Schafsgabe? <?> 𓃀 𓃀 𓏏 𓆰 𓏥 | herb (inula gravedens) |  
+
+# graph <> [[scrape]]
+Gerber = Scratcher ? tanner girder  garbiar curtidor kožar <> בורסקאי bursekai Färber βυρσοδέψης bursodépsēs
+
 
 
 https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/gabulu  

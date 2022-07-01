@@ -1,8 +1,15 @@
-Letter 𒄀 (GI) like  
+Letter 𒄀 GIᵒⁿ like  
 
 [[𓎛]] 𓆰 𓈖 |cane, [[reed]]] | κάννα from  
 
 [[𒄀]][[𒈾]] gi.na QANÛ cane [[cannabis]] (wegen phyth fish נפש)  
+
+𒋡 𒉡  qa-nu  cane, reed, an insect (moth?)
+
+𒃶 qan “[[cane]]” in   𒃶𒊭𒆷𒇻  qan ša-la-lu  a reed [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]]  
+
+𒃶𒁾𒉿 qan ṭup-pi cane-tip “pen” 钢笔 gāngbǐ
+𒄀 𒁾𒉿 Griffel@[[tablet]] : graphical stylus  
 
 → Aramaic: קַנְיָא / ܩܢܝܐ (qanyā)  
     → Arabic: قَنَاة (qanāh)  
@@ -18,8 +25,8 @@ Letter 𒄀 (GI) like
         ⇒ Latin: *cannālis, canālis (see there for further descendants)  
 
 → Mycenaean Greek: 𐀒𐀜𐀛𐀠 (ko-no-ni-pi /konōni-pʰi/)  
-→ Hebrew: קָנֶה (qānḗ, “stem, reed, cane”  
-→ Ugaritic: 𐎖𐎐 (qn, “cane; arrow”  
+→ Hebrew: קָנֶה qānḗ, “stem, reed, cane”  
+→ Ugaritic: 𐎖𐎐 qn, “cane; arrow”  
 
 𒊑 RI ⇔ 𒄀 GI  𓎛 𓆰 𓈖 [[cane]] ⇔ reed  
 

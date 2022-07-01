@@ -6,7 +6,7 @@
 
 [[𓌥]] ظُفْر ẓufr Zopferl  < *ṯ̣upr- or *ṯ̣ipr- nail claw  𒌢 ṣuprum  
 
-# top = good  
+# top = good
 𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb- טבא …  
 טבא ṭābā  
 טוב טוֹב tov   (to be good)  
@@ -28,3 +28,7 @@
 𓏏 𓅱 𓏏 𓀾 𓏜 | be pleased, assembled, united, be in accord, full, entire, complete |  
 
 𓏛 𓏏 𓏤  | book | [[kitab]] : 𓏛 que/qui 𓏏 𓏤 [[top]]  
+
+# top <> tip
+𒃶𒁾𒉿 	qan ṭup-pi
+𒃶𒁾𒉿 	stylus, writing reed 𒄀 kí=GI 𒃶 •karám 𐌲𐌰𐍂𐌳𐌰 garda  karsina

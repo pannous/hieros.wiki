@@ -14,6 +14,11 @@
 
 קנה בשם qeneh boshem : aromatic reed  
 
+𒃶 qan “[[cane]]” in   𒃶𒊭𒆷𒇻  qan ša-la-lu  a reed [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]]  
+
+𒃶𒁾𒉿 qan ṭup-pi cane-tip “pen” 钢笔 gāngbǐ
+
+
 𓈖 𓃀 [[𓆰]] bang/bhańga/mang 麻 ma mariuana  
 
 𓋴𓂋𓅓𓏏𓈓 sirambit > s-r-p > [[sirup]]  

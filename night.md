@@ -23,6 +23,8 @@
 𓎡 𓈖 𓌰 𓅓 𓇰  ⇔ knarzen kʰɑnčʰ ɛbɑ, հոգնել  hɔɡnɛl (get tired)  
 𓎡 𓈖 𓎛 𓅱 𓇰  knacha 𓐍𓆼  night  
 
+𓋹 𓈖 𓐍 Bianka Bianca bianco “white” blank blanch < [[bright]] [[night]]
+
 dusk dawn  
 dare = dark night @ Hausa  
 

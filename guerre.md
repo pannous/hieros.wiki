@@ -1,4 +1,8 @@
-# guerre  
+# guerre
+
+𒄀𒊒 	ge-ru guerre 	attack, to be hostile to <> gir 𓂻
+𒃼 𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior
+
 
 𓇉𓂝𓏮[[𓅪]] gvar > war  
 

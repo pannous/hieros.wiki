@@ -14,3 +14,5 @@ yarn garn
 𓂝 𓈎 𓄿 [[𓂭]] 𓂭 [[𓍢]] 𓏤 a type of rope| a'cord (di 𓂭𓂭 digit)  
 
 შეკრავს ʃɛ kˀr ɑvs = tie  
+
+[[𒄣]] KUM QUM GUM 𓊃 𓍿 𓎀 string, thread <> [[cord]] [[com]]

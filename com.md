@@ -45,10 +45,10 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 𓋴 [[𓎝]] SYN / [[SYM]] ?  
 [[𓍲]] #sni syn ⇔ sys 𓍱 #šs 𓊃  
 
-
-𒄯   KÍN [[con]] [[comme]] :  same, like  
-𒁶  GIM KIM √com kin!  
-𒃶 KÁM [[com]] GAN KAN ḫé 𒃶  
+[[𒄣]] KUM QUM GUM 𓊃 𓍿 𓎀 string, thread <> cord [[com]] 𓋭 
+[[𒄯]]   KÍN [[con]] [[comme]] :  same, like  
+[[𒁶]]  GIM KIM √com kin!  
+[[𒃶]] KÁM [[com]] GAN KAN ḫé 𒃶  
 
 
 [[comme]]  

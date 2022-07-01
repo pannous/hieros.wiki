@@ -29,3 +29,6 @@ see [[alpha]] [[cow]] [[taur]]
 𒁍𒇻 	bu-lu livestock bestiar bestie beast  
 𒁍𒇻 	bu-lu livestock búfé  
 𒁍𒇻 	bu-lu  animals, livestock ⇔ poly  
+
+
+βυρσοδέψης bursodépsēs Färber / Gerber!

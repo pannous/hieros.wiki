@@ -7,6 +7,11 @@
 [[𓀪]] [[Ger]]os at [cir](kur)cus  
 [Heraldry](stamp)  
 
+𒃼𒁺 qar-du gerade Garde heroic guard !
+
+𒃼𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior
+
+
 𔐃 Netz-Rock-Mann (netted-shirt-shaman/deity) 𔐃  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Sumerio_orante_%28M.A.N._Madrid_Inv.2001-110-1%29_01.jpg/440px-Sumerio_orante_%28M.A.N._Madrid_Inv.2001-110-1%29_01.jpg)  
 

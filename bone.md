@@ -12,6 +12,8 @@
 𓈎 𓋴 𓌟 **ⲕⲁⲥ** = Кость ⇔ Csont ⇔ süňk?  
 𓈎 𓋴 𓌟 **ⲕⲁⲥ**[[ma]] > عَظْم ʿaẓm, “bone” 𓊃𓊪𓄻  
 
+𓈎 𓋴 𓌟 ⲕⲁⲥ <> 𒄑𒋗 	giš-šu  hip-bone
+
 ⇔ ⲁⲕⲟⲛⲏ 	 🇬🇷 f. whetstone, bone ?  
 
 Кость > ghost, ghoul 鬼 guī Geist gé 骼 骷 skeleton skull loú:髅  

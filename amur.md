@@ -1,4 +1,4 @@
-𓌹MUR amur < amicare [[care]] coeur [[𓄣]] quiero ♡  
+𓌹MUR ⲙⲁⲓ amur < amicare [[care]] coeur [[𓄣]] quiero ♡  
 
 Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר má'ger möger ⇔ [[measure]] ?  
 
@@ -111,6 +111,6 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𒀀𒄯𒊓𒉡 	wild pigeon ⇔ peace + love!  
 
 
-# philie ⇔  
+# philie ⇔
 𒂊𒀳𒉡 	e-pin-nu  
 𒂊𒀳𒉡 	(seed) plough  

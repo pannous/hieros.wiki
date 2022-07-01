@@ -28,3 +28,8 @@ Basque astun 𓊌 ⋍ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖�
 heavy mai nauyi   ⇔ 𓂧 𓈖𓋴  ma.ce naugi ⇔ Neige nieder  
 
 𒄋 alim 𒂊𒈝 e-lum "bison; heavy, important" #ditānu kabtu kusarikku  
+
+# baryo
+𒄖𒁀𒊒 	gu-ba-ru (copper) bar
+𒄖𒁀𒊒 	(metal) bar, ingot
+

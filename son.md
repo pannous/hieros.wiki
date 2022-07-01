@@ -10,6 +10,8 @@ Latin gentilis “of the same family or clan”, from gens “[Roman] clan”
 [[𓅭]]𓏏 daughter ⋍ duck  дачка́ dačká դուստր dustr  
 "𐀶-𐀏-𐀳","tu-ka-te®","daughter"  
 
+𒄑𒋢𒊒 	is'su-ru “bird” ge-Tier at'Tier as'Syr <> 𓅭𓇳 sœur
+
 [[𒌉]] DUMU  
 
 
