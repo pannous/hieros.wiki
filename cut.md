@@ -45,7 +45,7 @@ CUT [𓌪](𓌪) 𓐍𓏏𓏏 pluck, cut
 
 [[CHOP]] 𓋴𓍿𓊪𓍉𓏛   [[𓄗]][[𓄘]]  
 chop  
-CHOP 𓈙𓂝𓀜 copper𓈕 𓎡𓃀𓁸 cephal 𓂓𓄿𓇋𓁸 Schopf  
+CHOP 𓈙𓂝𓀜 copper𓈕 𓎡𓃀 𓁸 cephal 𓂓𓄿𓇋𓁸 Schopf  
 [[short]] 𓋴 𓎛 𓅱 𓂝 𓅪 shorten ϣⲁⲧⲉⲛ shatim حطّم  
 Schote [[𓇛]] छोटा choṭā/short/shao/少/cha/小xiao  
 SECT …  [[𓆱]]?  

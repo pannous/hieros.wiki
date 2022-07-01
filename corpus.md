@@ -1,4 +1,5 @@
-[[𓄡]] scrotum 𓎡 𓂋 𓊪 𓂷 𓂡 [[scrape]] ⇔ [[𓆣]] scarab [[shape]] [[create]] 𓈎 𓇋 𓀾 𓏜  [[corpus]] 𓈎 𓋴 𓌟  
+[[𓄡]] scrotum 𓎡 𓂋 𓊪 𓂷 𓂡 [[scrape]] ⇔ [[𓆣]] scarab [[shape]] [[create]] 
+𓈎 𓇋 𓀾 𓏜  [[corpus]] 𓈎 𓋴 𓌟  
 
 𓆣 **Käfer** 𓐍𓊪𓂋𓂋𓆣 #k-ph-r-r > κάραβος kárabos “beetle”  ⇔ [[body]]  
 
@@ -8,6 +9,12 @@
 𓎛 𓂝 𓄻 𓃒 | all people | Taur > Total ⇔ troops 3  
 
 𓍯 𓄿 𓃀 𓏏 𓏥 | body of the Red Crown | ro™ 𓍯 𓄿 - 𓃀 𓏏 𓏥 body ! +++ <<<  
+
+# [[cop]] < corp 𓃶 𓃙 <> [[capre]]
+scorp > skalp > Schopf skull > [[Kopf]] Schädel 𓏏 (parallel)
+secondary: scope sapiens science [[sophie]] school
+secondary: scrape scratch shave Schorf ?  scurvier scurvy
+secondary: scrotum [[𓄡]] child 
 
 
 # corpse  
