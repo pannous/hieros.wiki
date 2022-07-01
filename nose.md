@@ -1,9 +1,9 @@
 [𓂊](𓂊) [[𓂉]]  
 
-𓂉  nose <> Venus 𒈹 “face” MUŠ
+𓂉  nose ⇔ Venus 𒈹 “face” MUŠ  
 
 
-𒅯 KA x KAK, KIR14 = nose •kirhis :
+𒅯 KA x KAK, KIR14 = nose •kirhis :  
 
 𐀩-𐀀	re-aῥίς rhís / ῥῑ́ν rhī́n / Riecher “nose”   ⇔ rhinoceros PSM  
 
@@ -17,9 +17,9 @@
 𒀊𒁍 	ap-pu <<  
 𒀊𒁍 	nose  
 
-𒀮𒉺𒋗 	nap-pa-šu
-𒀮𒉺𒋗 	air hole, venthole of an oven
+𒀮𒉺𒋗 	nap-pa-šu  
+𒀮𒉺𒋗 	air hole, venthole of an oven  
 
-𒂵𒈾𒋢 	  wrinkle nose, to lift nose
-𒆷𒁀𒉡𒊭𒀊𒉿 	as gesture of submission, to stroke the nose
-𒋤𒊑𒌅 	leading rope, nose-rope !
+𒂵𒈾𒋢 	  wrinkle nose, to lift nose  
+𒆷𒁀𒉡𒊭𒀊𒉿 	as gesture of submission, to stroke the nose  
+𒋤𒊑𒌅 	leading rope, nose-rope !  

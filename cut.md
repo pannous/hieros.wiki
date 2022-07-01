@@ -1,4 +1,4 @@
-## CUT ⇔ [[CHOP]] ϣⲱⲡ
+## CUT ⇔ [[CHOP]] ϣⲱⲡ  
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
 over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] language families.  
 
@@ -12,7 +12,7 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 𓈙 𓂝 𓏴 𓌏 | cut off, cut up, cut down, hew (ship) |  
 𓈙 𓈖 𓈙 𓏴 𓂡 | tear up (papers) | schnschen / schnipp,schnapp,schnupp,schnitt schneiden / ⇔  
 
-𓎡 𓆑 𓄿 𓄖 | back, (be)hind | 𒁇 𒅗𒌅 (war)ka-tu  <> [[𓄂]] cut 𓄖 
+𓎡 𓆑 𓄿 𓄖 | back, (be)hind | 𒁇 𒅗𒌅 (war)ka-tu  ⇔ [[𓄂]] cut 𓄖  
 
 [[scrape]]  
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | Kerben  
@@ -78,7 +78,7 @@ Schneide [[Scheide]] sheat sheathe 𓄞
 𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam  
 
 
-# [[scrit]] script
+# [[scrit]] script  
 𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc  
 𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE *kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
 𓎡 𓄿 𓏏 𓀁 | plan | [[causative]] σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”  

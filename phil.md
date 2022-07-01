@@ -4,5 +4,5 @@
 Example of [ligature](ligature) [atom](atom) [atomization](atomization)  
 
 
-𒂊𒀳𒉡 	e-pin-nu
-𒂊𒀳𒉡 	(seed) plough <> [[phil]] <> fine !
+𒂊𒀳𒉡 	e-pin-nu  
+𒂊𒀳𒉡 	(seed) plough ⇔ [[phil]] ⇔ fine !  

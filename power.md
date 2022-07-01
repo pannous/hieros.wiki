@@ -1,4 +1,4 @@
-### Power
+### Power  
 
 [𓅢](𓅢) Pfau  
 [[𓄈]] boss basileo ⇔ bos [[𓃾]][[𓃒]] bull  
@@ -33,5 +33,5 @@
 
 𐎓𐎕𐎎	vîzm  
 
-𒁉𒊒 	gaš-ru / bi-ru <> par פר <> power
-𒁉𒊒 	bull calf, powerful, very strong
+𒁉𒊒 	gaš-ru / bi-ru ⇔ par פר ⇔ power  
+𒁉𒊒 	bull calf, powerful, very strong  

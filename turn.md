@@ -36,4 +36,4 @@ see 𓊛 vs 𓊜 [[back]] barkasse
 
 turned ≠ [[gunu]]  
 
-𒁲𒉺𒊒   torch  •*torca [torque](turn) (ƒ)
+𒁲𒉺𒊒   torch  •*torca [torque](turn) (ƒ)  

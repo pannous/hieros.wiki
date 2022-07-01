@@ -1,4 +1,4 @@
-# pro
+# pro  
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  
@@ -12,8 +12,8 @@ Excessive prefix in myriad similar forms and meanings:
 
 𓂋 ⲣⲱ⳼ ⲣⲟ rō < ⲧⲁⲡⲣⲟ tapro! ⲑⲣⲱϥ?  [[pro]] [[proto]] Fresse [[ratio]] ⇔ le'pa 𓊪 [[𓂎]] [[𓂏]]  
 
-𒁍𒋗 	bu-šu •pros “property, goods”
-𒁉𒋗 	bi-šu böse “bad”
+𒁍𒋗 	bu-šu •pros “property, goods”  
+𒁉𒋗 	bi-šu böse “bad”  
 𒁁𒋗 	BÀD-šu be-ʾəd be-šu böse “bad”  
 
 

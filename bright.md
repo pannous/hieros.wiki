@@ -14,9 +14,9 @@
 𒌓 [[bright]] BABBAR 𒆬[[𒌓]] KU₃.BABBAR Kupfer / Silber  
 𒉺𒌓 pa-liḫ = peu**ra** : fear fürchtig fürchterlich  
 
-𒁀𒊏𒄣 	ba-ra-qu brighten, to lighten, shine
-𒁀𒊑𒊒 	ba-ri-ru √bright	glitter, radiance
-𒁀𒊒 	ba-ru 	diviner, look at, to see
+𒁀𒊏𒄣 	ba-ra-qu brighten, to lighten, shine  
+𒁀𒊑𒊒 	ba-ri-ru √bright	glitter, radiance  
+𒁀𒊒 	ba-ru 	diviner, look at, to see  
 
 [[bright]] B-R-T > B-L-T balt bald > beyaz (turk) abyat (semitic) 白的 baide white  
 (Al)L-B.[T](de)/[Q](de) > [[levante]] levkos lykos light lacu 𓃀𓈎𓆭 valk valg black bleach...  

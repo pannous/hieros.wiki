@@ -2,20 +2,20 @@
 [[𒌙]]   ma.r mur murub₆ mouth / middle  
 [[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])  
 
-# [[π]]rund <> front
+# [[π]]rund ⇔ front  
 
-# π𓂋 [[π]]rund  φάρυγξ phárunx, “throat” բերան beran burnà “mouth” frūmen “larynx, throat” > فَمّ famm
+# π𓂋 [[π]]rund  φάρυγξ phárunx, “throat” բերան beran burnà “mouth” frūmen “larynx, throat” > فَمّ famm  
 
-# [[π]]mouth / pu[[ma]] pheme فَمّ famm famous
+# [[π]]mouth / pu[[ma]] pheme فَمّ famm famous  
 
-le PUᵏ > lip
-𒅗 pû “mouth” بق boʿ 
-𓊪 𓎼 𓂘 𓈅 | mouth (of valley) | Bach! piemond pota-mund (rebus) 
-𓄋 𓊪 𓏴  <> 𒁍𒉿𒌅
-𓎛 𓊪 𓂧 𓂐 | open (mouth) | •heʳpetu 𒁍𒉿𒌅 puʳ-pe-tu open the mouth
-𓇉 𓄿 𓊪 𓂧 | open (mouth) | •haʳpetu 𒁍𒉿𒌅 puʳ-pe-tu open the mouth
-<>
-𓁶 𒁍𒌅 	pu-tu •front 	forehead, brow 
+le PUᵏ > lip  
+𒅗 pû “mouth” بق boʿ  
+𓊪 𓎼 𓂘 𓈅 | mouth (of valley) | Bach! piemond pota-mund (rebus)  
+𓄋 𓊪 𓏴  ⇔ 𒁍𒉿𒌅  
+𓎛 𓊪 𓂧 𓂐 | open (mouth) | •heʳpetu 𒁍𒉿𒌅 puʳ-pe-tu open the mouth  
+𓇉 𓄿 𓊪 𓂧 | open (mouth) | •haʳpetu 𒁍𒉿𒌅 puʳ-pe-tu open the mouth  
+⇔  
+𓁶 𒁍𒌅 	pu-tu •front 	forehead, brow  
 𓁶 𓊪 𓏏 [[proto]] בראשית bereshid first!  
 
 問題, 问题 mun-thì > 问题 wèntí  

@@ -1,10 +1,10 @@
 [[𓈔]] [[𓍜]] [[part]]  
 
 
-[[𓍜]]  (shoulder) blade 𒁍𒁺 	pu-du •[[blade]] 
-[[𓍜]]  shoulder (blade) 𒁍𒁺 	pu-du плечо plečo плешка pleška épaule spatule s[[part]] (s)páthē
+[[𓍜]]  (shoulder) blade 𒁍𒁺 	pu-du •[[blade]]  
+[[𓍜]]  shoulder (blade) 𒁍𒁺 	pu-du плечо plečo плешка pleška épaule spatule s[[part]] (s)páthē  
 
-# 𓐟 SP 𓈙 old reading or already lost?
+# 𓐟 SP 𓈙 old reading or already lost?  
 
 𓈙 𓂝 𓏏 𓈎 𓍜 shoulder blade  
 𓈙 𓂝 𓏏 𓈎 𓍜 σπάθη spáthē “any broad blade” Spaten spalt [[separate]] “any broad blade”  

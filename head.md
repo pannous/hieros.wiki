@@ -1,7 +1,7 @@
 capital > cephal > Kopf™ > Haupt > head  
 
-𒁺𒋗 	kub-šu √Kopf cephal [[𓁷]] 
-𒁺𒋗 	headcloth, quartz, turban
+𒁺𒋗 	kub-šu √Kopf cephal [[𓁷]]  
+𒁺𒋗 	headcloth, quartz, turban  
 
 𓂧 𓊪 𓏏 𓋴 𓁶 | headgear | chapits capital cephal caput *kaput 𐌷𐌰𐌿𐌱𐌹𐌸 > Haupt > hēafod > Hööft > hoofd > head  
 [[𓁶]] 1. Top ᵗSchopf Zopf Schöpfer [Cover](cover) cephal Kopf  

@@ -1,4 +1,4 @@
-# gray
+# gray  
 
 Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)  
 
@@ -18,7 +18,7 @@ Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)
 𓇋 𓐍 𓐍 𓅱 𓇰 𓏥 | twilight, dusk | ⇔ gray  
 𓇋 𓐍 𓐍 𓅱 𓇶 | twilight, dusk |  
 
-𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ  חושך khóshekh 
+𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ  חושך khóshekh  
 
 𓐍 gir gri [[gray]] 𓐍  kalai कालाि cara կեղտոտ kɛʁtɔt (dirty) 𒊹 šar syr sir  sya sywa = BLACK char coal  
 𓐍 Sumerian: ge6, giggi (ge6), gi6, ĝi6 gig2 “black” 𒈪 Milan MES, meš3 [𓅓](𓅓)  
@@ -26,6 +26,6 @@ Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)
 𒊹 𐍃𐍅𐌰𐍂𐍄𐍃 swarts  swart   zwart   swart   swatt   zjwart  schwatz, schwarz    schwaarz         שוואַרץ (shvarts)   sort    svartsvartur     svart   𐍃𐍅𐌰𐍂𐍄𐍃 (swarts)  
 
 𓐍𓐍 çuçq dirt ⇔ kako կեղտոտ kɛʁtɔt  
-𓐍𓐍 Koks
+𓐍𓐍 Koks  
 
-𒂊𒄣 ᵏe-qu  = 𒂊𒄖 ᵏe-gu “kohl” <> [kala](black) [char](𓐍) 𓐍 [[gray]] antimony 
+𒂊𒄣 ᵏe-qu  = 𒂊𒄖 ᵏe-gu “kohl” ⇔ [kala](black) [char](𓐍) 𓐍 [[gray]] antimony  

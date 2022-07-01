@@ -11,15 +11,15 @@ General historical axioms
 
 Linguistic axioms  
 * There is a high (but not perfect) correlation between languages and genes  
-* Paleogenetic and modern data will yield hints towards language developments.
-* The 'tree' metaphor for languages is inadequate and should be replaced with modern 'flow' theories.
-* There are different kinds of relatedness, all denoted by '[[>]]' here
-* The exact nature of [[relatedness]] between Egyptian words and modern reflections is (almost) never certain.
+* Paleogenetic and modern data will yield hints towards language developments.  
+* The 'tree' metaphor for languages is inadequate and should be replaced with modern 'flow' theories.  
+* There are different kinds of relatedness, all denoted by '[[>]]' here  
+* The exact nature of [[relatedness]] between Egyptian words and modern reflections is (almost) never certain.  
 * If words from the same language family look similar on the surface they are most likely related:  
 *   even if the reconstructions seem to be divergent on first examination.  
 * If words from language families with historic close contact look similar on the surface they are likely [connected](relatedness)  
 *   if only through [[phono-semantic-matching]]  
-* enforcement: if a native community has several synonyms, foreign communities influence and repeatedly select the word which has the closest perceived relative in their native language. sheriff (shire + reeve) ⇔ sharif Might be an example 
+* enforcement: if a native community has several synonyms, foreign communities influence and repeatedly select the word which has the closest perceived relative in their native language. sheriff (shire + reeve) ⇔ sharif Might be an example  
 * [[opposites]] are often related, because in a orthogonal semantic dimension they are identical ([[guest]]⇔host …)  
 * many things can be understood just using the [Alphabet](Alphabet)  
 *  words connected with those letters were hyper conserved (changed very little)  
@@ -28,11 +28,11 @@ Linguistic axioms
 * For many [Gardinger signs](Gardinger-signs) we use some different readings, based on the corpus and rules of [[determinant]]s  
 * The phonetic readings reconstructed are an echo of a more complicated history  
 * By its very nature the pronunciation can always only be a cluster approximation  
-* Any 'precise' vocalisation of Egyptian is complete speculation and bears no authority.
-* Any linguistic method or argument relying precise vocalisation is invalid
-* Large scale comparisons and [[cluster analysis]] akin to universal [[sound-change]] are valid
-* Connecting individual words outside [[Coptic]] remains thus forever tentative
-* On the other hand tentatively [connecting](relatedness) individual words outside [[Coptic]] cannot be dismissed via 'formal arguments' but should be subject to historic plausibility. 
+* Any 'precise' vocalisation of Egyptian is complete speculation and bears no authority.  
+* Any linguistic method or argument relying precise vocalisation is invalid  
+* Large scale comparisons and [[cluster analysis]] akin to universal [[sound-change]] are valid  
+* Connecting individual words outside [[Coptic]] remains thus forever tentative  
+* On the other hand tentatively [connecting](relatedness) individual words outside [[Coptic]] cannot be dismissed via 'formal arguments' but should be subject to historic plausibility.  
 * Most [Gardinger signs](Gardinger-signs) assumed to be silent receive a pronounciation.  
 * [Determinants](Determinants) often had a vocalisation which was optional: akin to New York (city).  
 * Puns and the rebus principle lead to wrong etymologies  
@@ -53,11 +53,11 @@ Linguistic axioms
 * Deus, Theus and Zeus are related period. Anyone who thinks differently must stop reading  
 * The Egyptian language and [Grammar](Grammar) is rather simple.  
 * Over the course of three millenia, most universal [[sound changes]] did occur  
-* Many signs exhibited a quantum state: the reading would flip with the context. Two completly different but harmonious readings might have occasionally occured.
-* After the last dynasty the Egyptian system was already riddled with ambiguities, corruption, confusion and dialectic readings, not just in the modern meaning but truely literally dialectic (see [[Sumerian]] signs).
+* Many signs exhibited a quantum state: the reading would flip with the context. Two completly different but harmonious readings might have occasionally occured.  
+* After the last dynasty the Egyptian system was already riddled with ambiguities, corruption, confusion and dialectic readings, not just in the modern meaning but truely literally dialectic (see [[Sumerian]] signs).  
 
-The reconstructed [[Alphabet]] is the most crucial part of Egyptology
+The reconstructed [[Alphabet]] is the most crucial part of Egyptology  
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the letters  
-With some minor shifts and with the exception of 
+With some minor shifts and with the exception of  
 'v' letters:  [𓇋](𓇋) as fE, 𓍢𓅱 as wə with dangling 'on', [𓆑](𓆑) as vhe or [φhethn](wildcard-fallacy)  
 

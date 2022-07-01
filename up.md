@@ -1,6 +1,6 @@
-𓁷 [[Top]] > Cop > [[Super]] Duper Hyper über over [[up]] [[ob]]
+𓁷 [[Top]] > Cop > [[Super]] Duper Hyper über over [[up]] [[ob]]  
 
-# semi unfamiliar suffix -up -ab [[part]]
+# semi unfamiliar suffix -up -ab [[part]]  
 [[cut]] [[up]] [[chop]] …  
 
 כ־א־ב suffer @ cephal?  

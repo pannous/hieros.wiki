@@ -73,4 +73,4 @@ Oromo: baibala
 𒀀𒇧𒇻 	a-bul-lu (sic!) a'por™  
 𒀀𒇧𒇻 	gate  
 
-𒁖𒃶𒉡 	dak-kan-nu  doorway ( dagh ~ door )
+𒁖𒃶𒉡 	dak-kan-nu  doorway ( dagh ⋍ door )  

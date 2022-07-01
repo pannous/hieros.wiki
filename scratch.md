@@ -7,5 +7,5 @@
 𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | PIE *(s)ker “to cut” carucate Scharte [[scratch]]  
 
 
-𒂊𒆠𒆪 	e-ke-ku •ᵍ-kar-çu
-𒂊𒆠𒆪 	to scratch
+𒂊𒆠𒆪 	e-ke-ku •ᵍ-kar-çu  
+𒂊𒆠𒆪 	to scratch  

@@ -11,9 +11,9 @@
 𓇼 𓇋 𓇋||hour watcher, astronomer|astro… star'er  skope  
 𓇼 𓏏 𓇳||hour|  
 
-[[𓇼]] dawn.de <> [[𓇼]] stern.de [[𓇼]] [[stand]]de Stunde
+[[𓇼]] dawn.de ⇔ [[𓇼]] stern.de [[𓇼]] [[stand]]de Stunde  
 
-𓎛 𓇳 𓎛 | eternity | dura > hurrah > #ḫrḫ <> hora [[hour]]
+𓎛 𓇳 𓎛 | eternity | dura > hurrah > #ḫrḫ ⇔ hora [[hour]]  
 
 
 𓉔 𓄿 𓇳 𓏥 life-time | (d)houra > era ერა Ära დრო dro  

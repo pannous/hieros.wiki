@@ -11,15 +11,15 @@
 
 𓏤 on 𒂊 𒉈 e-ne; 𒀀 𒉈  a-ne "he, she"  
 
-𓌡 𓏤 | be alone | 
+𓌡 𓏤 | be alone |  
 
-alone <> solo <> apart <> getrennt entteilt entzwei twine <> [[dual]]
+alone ⇔ solo ⇔ apart ⇔ getrennt entteilt entzwei twine ⇔ [[dual]]  
 
-𒂊𒁲𒉡 	e-di-nu alone 单 dan1
- 𒁲𒇻  	de-lu  	single, unique
+𒂊𒁲𒉡 	e-di-nu alone 单 dan1  
+ 𒁲𒇻  	de-lu  	single, unique  
 
-𒂊𒁺 	e-du alone, single, sole, to know
+𒂊𒁺 	e-du alone, single, sole, to know  
 
-𒂊𒁹𒋗 	e-diš-šu
-𒂊𒁹𒋗 	he, you (etc.) alone
+𒂊𒁹𒋗 	e-diš-šu  
+𒂊𒁹𒋗 	he, you (etc.) alone  
 

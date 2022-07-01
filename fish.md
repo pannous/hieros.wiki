@@ -8,7 +8,7 @@
 
 𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish )  
 
-# butt, Butt, Heilbutt, halibut
+# butt, Butt, Heilbutt, halibut  
 𒀀𒁍𒌅 	a-bu-tu  
 𒀀𒁍𒌅 	a fish  
 
@@ -110,5 +110,5 @@ libyen= Le Byen (Fish) ⇔ Lebanon
 𒀀𒃻𒂵𒊒 	a-gar-ga-ru  
 𒀀𒃻𒂵𒊒 	(kind of fish(-spawn))  
 
-𒁍𒊏𒁺 	pu-ra-du
-𒁍𒊏𒁺 	a large type of carp “Burade”
+𒁍𒊏𒁺 	pu-ra-du  
+𒁍𒊏𒁺 	a large type of carp “Burade”  

@@ -5,7 +5,7 @@ four similar signs
 1. GVAL [𓅪](𓅪)[𓅫](𓅫) -full foul/evil/cul(small) k-lein -ling  
 2. GWøR [𓅨](𓅨)[𓅩](𓅩) -faire very great vs  voll, full, viel vs gewaltig  
 
-𓎡 𓏏 𓏏 𓅪  𒁖𒆥𒆥 	daq-qi-qi  very tiny  ( 𒆥 GUR  𓎡 𓏏 k <> t flipped !)
+𓎡 𓏏 𓏏 𓅪  𒁖𒆥𒆥 	daq-qi-qi  very tiny  ( 𒆥 GUR  𓎡 𓏏 k ⇔ t flipped !)  
 
 
 cult  

@@ -128,5 +128,5 @@ dawn > δwn > sun ?
 𒀀𒁲𒋩𒊑 	forthwith, soon  
 
 
-𒂊𒆗𒌑𒅆 	e-reb šam-ši 𓅆   
-𒂊𒆗𒌑𒅆 	sunset
+𒂊𒆗𒌑𒅆 	e-reb šam-ši 𓅆  
+𒂊𒆗𒌑𒅆 	sunset  

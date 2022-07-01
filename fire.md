@@ -3,9 +3,9 @@
 [[𓅟]] furious ⇔ 𓂧 𓈙 𓂋 𓏏 𓏯 …wrath ⇔ *wer  
 [[𒎕]] PIR •pyro ⇔ 𒌓 BABBAR [[bright]]  
 
-# Tűz Pyro
-𒁲𒉺𒊒 	di-pa-ru
-𒁲𒉺𒊒 	torch
+# Tűz Pyro  
+𒁲𒉺𒊒 	di-pa-ru  
+𒁲𒉺𒊒 	torch  
 
 𒉺𒀪𒄯 pa-aḫ-ḫur /paḫḫur/ fire  
 𒉺𒄴𒄯 paḫḫur pyro, fire, fever πῦρ (pûr), Old Armenian հուր (hur),  Tocharian B puwar  

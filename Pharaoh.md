@@ -1,4 +1,4 @@
-# Pharaoh
+# Pharaoh  
 
 [[𓉐]][[𓉻]] mighty house  
 
@@ -9,8 +9,8 @@
 ⲣ̄ⲣⲟ ⇔ π.roy ⲟⲩⲣⲟ rex regal regent raj  
 
 
-palace
-Greek: παλάτι (el) n (paláti)
-Ancient: βασίλειον n (basíleion)
-<> 
-[[king]]
+palace  
+Greek: παλάτι (el) n (paláti)  
+Ancient: βασίλειον n (basíleion)  
+⇔  
+[[king]]  

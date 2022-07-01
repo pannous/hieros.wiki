@@ -26,7 +26,7 @@
 𓋴𓆭 ssəžžāŧ < taddagt ?  
 𓋴𓆭 asklu < axlijj ?  
 
-# Tree
+# Tree  
 𒌁 TIR/TER tree(s)  
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  
@@ -88,11 +88,11 @@ Mongolian: мод mod > wood 木的
 
 אילנא ’īlānā’ @ Iran Liane  
 
-𒁍𒊏𒋗 	bu-ra-šu
-𒁍𒊏𒋗 	juniper
+𒁍𒊏𒋗 	bu-ra-šu  
+𒁍𒊏𒋗 	juniper  
 
 
-𒂊𒊑𒉡 	ᵞe-re-nu† 𒄑 𒂞 GIŠ.ERIN /ᵞerēnu/ 
-𒂊𒊑𒉡 	cedar <> Schreiner shrine ᵞerēn <> ᵞerēs אֶרֶז ʾérez
-𒂊𒊑𒉡 	c-re-nautar > cedar
-𒂊𒊑𒉡 	c-red-nar > cedar
+𒂊𒊑𒉡 	ᵞe-re-nu† 𒄑 𒂞 GIŠ.ERIN /ᵞerēnu/  
+𒂊𒊑𒉡 	cedar ⇔ Schreiner shrine ᵞerēn ⇔ ᵞerēs אֶרֶז ʾérez  
+𒂊𒊑𒉡 	c-re-nautar > cedar  
+𒂊𒊑𒉡 	c-red-nar > cedar  

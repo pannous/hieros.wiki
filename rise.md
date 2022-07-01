@@ -39,7 +39,7 @@ causative form:
 
 𓂋 𓂧 𓇟 | grow | rithe rise [[reach]] growth  
 
-# lebanon levānte levitate
+# lebanon levānte levitate  
 𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | levante לְבָנוֹן  ⇔ Lebanon 𓂋𓏠𓈖𓈖𓈉 ⇔ Venus 𓃀 𓈖 𓏌  
 𓅱 𓃀 𓈖 𓇳 | rise, shine, glitter, appear, overflow, be excessive | levānte “raising” (sun) ⇔ levante ^^ +++  
 𓅱 𓃀 𓈖 𓇶 | rise, shine, glitter, appear, overflow, be excessive | mwaban / mæ'an :لمعان le mæ'an ! /  

@@ -1,11 +1,11 @@
 [𓋭](𓋭)  [𓁶](𓁶)  [𓁷](𓁷)  ὤψ ṓps ophas a'face [[opus]]  
 
-𒁍𒉡 	bu-nu | face | פני p'néi (false plural)
-𒁍𒉡 	bu-nu | face | פָּנִים paním (false singular)
-𒁍𒉡 	bu-nu | face | ponem @Dutch from  Yiddish פּנים ponem, “face”
-𒁍𒉡 	bu-nu | face | פָּנָה paná (to face)
-𒁍𒉡 	bu-nu | face | ⲡⲣⲟⲥⲟⲡⲟⲛ prosopon > פַּרְצוּף partsúf
-𒁍𒉡 	bu-nu | face | enep reverse @ 
+𒁍𒉡 	bu-nu | face | פני p'néi (false plural)  
+𒁍𒉡 	bu-nu | face | פָּנִים paním (false singular)  
+𒁍𒉡 	bu-nu | face | ponem @Dutch from  Yiddish פּנים ponem, “face”  
+𒁍𒉡 	bu-nu | face | פָּנָה paná (to face)  
+𒁍𒉡 	bu-nu | face | ⲡⲣⲟⲥⲟⲡⲟⲛ prosopon > פַּרְצוּף partsúf  
+𒁍𒉡 	bu-nu | face | enep reverse @  
 
 face ⇔ facade  
 mian ⇔ mauern  

@@ -2,7 +2,7 @@
 𒈹 MUŠ Mother (Maria Venus)  
 𒈹 MUŠ Ma'Ishtar Mistress  
 
-𓂉 nose <> Venus 𒈹 “face” MUŠ
+𓂉 nose ⇔ Venus 𒈹 “face” MUŠ  
 
 𒎏𒀭 NIN.AN Queen of Heaven  •Qvenus  
 

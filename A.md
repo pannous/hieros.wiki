@@ -7,7 +7,7 @@
 
 [[𓀁]] am(I)  
 
-a'… [[ge]]…
+a'… [[ge]]…  
 
 𒀀 𓇋 WA VA FA PA  
 

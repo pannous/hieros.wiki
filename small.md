@@ -14,7 +14,7 @@ other words for small:
 [𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
 
 
-𓎡 𓏏 𓏏 𓅪  𒁖𒆥𒆥 	daq-qi-qi  very tiny  ( 𓎡 𓏏 k <> t flipped !)
+𓎡 𓏏 𓏏 𓅪  𒁖𒆥𒆥 	daq-qi-qi  very tiny  ( 𓎡 𓏏 k ⇔ t flipped !)  
 
 [[𓇛]] Schote/छोटा choṭā/[[short]]/shao/少/cha/小xiao  
 𓇛 sorry זעורא صَغِير [[ע]] ⇔ sōricī shoaric sōrex ὕραξ (shrew=mouse) shorat short shura 鼠  

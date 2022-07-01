@@ -1,6 +1,6 @@
 [𓊵](𓊵) hotep  
 
-𓊵 𓏏 𓊪 𒁾𒌅 	ṭub-tu	peace
+𓊵 𓏏 𓊪 𒁾𒌅 	ṭub-tu	peace  
 𓊵 𓏏 𓊪 𐀲-𐀟-𐀊 	ta-pe-ja tapis carpets ⇔ 𐀵-𐀞	to-pa	τάρπη	basket  
 𓊵 𓏏 𓊪 sip : peas [[reverse]] 𓊵 𓊪 𓏏 peace (old english)  
 𓋴 𓊵 𓏏 𓊪 satisfy  

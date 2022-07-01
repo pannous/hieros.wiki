@@ -98,29 +98,29 @@ KUŠU2	|	[[𒆵]] |
 KUŠU4	|	[[𒊨]] |  
 KUŠUM4	|	[[𒌋𒊊]] |  
 
--k [[que]] [[go]]   (obsolete, no longer productive) A suffix found in words of Middle English, Old English, usually with an intensive or frequentative effect.
+-k [[que]] [[go]]   (obsolete, no longer productive) A suffix found in words of Middle English, Old English, usually with an intensive or frequentative effect.  
 
-        tale, talk; steal, stalk; smile, smirk; mire, mirk; hear, hark; fare, firk; yare, yark
+        tale, talk; steal, stalk; smile, smirk; mire, mirk; hear, hark; fare, firk; yare, yark  
 
-Basque
-Suffix -k Ergative indefinite suffix.
-Alternative forms -ek (after consonants)
-≠ adverbial suffixes -ki and -ka.[1]
+Basque  
+Suffix -k Ergative indefinite suffix.  
+Alternative forms -ek (after consonants)  
+≠ adverbial suffixes -ki and -ka.[1]  
 
-Uralic
--k (genitive -ku, partitive -kut) -kko -kki -uk
-    Derives nouns from verbs, or sometimes from other nominals. The derivations can express the following:
-    minema (“to go”) → minek (“a going”)
-    sõitma (“to drive”) → sõiduk (“vehicle”)
-    hõljuma (“to hover”) → hõljuk (“hovercraft”)
-    tõstma (“to raise”) → tõstuk (“lift”)
-    saama (“to receive”) → saak (“yield”)
+Uralic  
+-k (genitive -ku, partitive -kut) -kko -kki -uk  
+    Derives nouns from verbs, or sometimes from other nominals. The derivations can express the following:  
+    minema (“to go”) → minek (“a going”)  
+    sõitma (“to drive”) → sõiduk (“vehicle”)  
+    hõljuma (“to hover”) → hõljuk (“hovercraft”)  
+    tõstma (“to raise”) → tõstuk (“lift”)  
+    saama (“to receive”) → saak (“yield”)  
 
 
-Hungarian
-Suffix -k ( plural suffix) -s, -es
-    nő (“woman”) →‎ nők (“women”)
-	hajó (“ship”) → hajók (“ships”)
+Hungarian  
+Suffix -k ( plural suffix) -s, -es  
+    nő (“woman”) →‎ nők (“women”)  
+	hajó (“ship”) → hajók (“ships”)  
 
-Slavic
-kъ(n) ke, ku |  to, towards | √con [[com]] 
+Slavic  
+kъ(n) ke, ku |  to, towards | √con [[com]]  

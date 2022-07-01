@@ -19,8 +19,8 @@
 𐌲𐌰𐌳𐍂𐌰𐌿𐍃𐌾𐌰𐌽	gedrøsɕen	drause	⇔ ⋍drüsen™ dösen?	cast down  
 <?> trachten 𐌳𐍂𐌰𐌿𐌷𐍄𐌹𐌽𐍉𐌽 wage war  
 
-𒁲𒀀𒋗   di-a-šu
-𒁲𒀀𒋗   to tread down
+𒁲𒀀𒋗   di-a-šu  
+𒁲𒀀𒋗   to tread down  
 
 ⲕⲟⲣϫ⳼ ↔ ⲕⲱⲣϫ [[cut]] down  ⇔ kurz, kürzen [[core]] [[ground]]  
 kzr 𓎡𓊃𓂋𓀓  

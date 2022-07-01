@@ -14,11 +14,11 @@
 𓏏 𓈖 𓇋 𓀘 old age, tenor > senior  
 
 DON => dean dekan / DEEM / DOOM  
-𒁲𒉡 	di-nu
-𒁲𒉡 	decision, legal deeming
+𒁲𒉡 	di-nu  
+𒁲𒉡 	decision, legal deeming  
 
 𒁕𒄿𒉡 da.i.nu  
-𒁲𒂗 di.en  deen
+𒁲𒂗 di.en  deen  
 
 Don < दरिया dariyān > [[Rhein]]  
 Don = PIE Water God @Damaskus?  
@@ -36,8 +36,8 @@ Ingulz : Anglo-Saxon homeland
 [[𓋹]] 𓈖 𓐍 dangle/danken ϫⲓⲛϣⲉⲡϩⲙⲟⲧ m. thanksgiving  
 
 
-𒁲𒉡𒃵𒊒 	di-nu di-nu gam-ru
-𒁲𒉡𒃵𒊒 	completed case << 𒃵𒊒 [[com]] ++
+𒁲𒉡𒃵𒊒 	di-nu di-nu gam-ru  
+𒁲𒉡𒃵𒊒 	completed case << 𒃵𒊒 [[com]] ++  
 
-𒁲𒉡𒁕𒉡 	di-nu da-nu •[[don]]
-𒁲𒉡𒁕𒉡 	to pass verdict
+𒁲𒉡𒁕𒉡 	di-nu da-nu •[[don]]  
+𒁲𒉡𒁕𒉡 	to pass verdict  

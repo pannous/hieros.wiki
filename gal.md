@@ -2,7 +2,7 @@
 𒉣𒈨 ABGAL sage  
 𒅅 GAL  
 
-GU  [[𒄖]]
+GU  [[𒄖]]  
 GAL2    [[𒅅]]  ĝal2  gál  
 GAL4    𒊩  
 GAL5    𒋼  
@@ -11,14 +11,14 @@ GALAM   𒃴  [[𒃲]] gal.um height
 GALGA   𒃌  
 ĜIŠGAL  𒍇  
 
-𒀳𒄖 	pin-guᶥⁿ ;)
-𒀳𒄖 	a bird
+𒀳𒄖 	pin-guᶥⁿ ;)  
+𒀳𒄖 	a bird  
 
-𒀀𒄖 	a-gu
-𒀀𒄖 	crown, flood, tiara, wall, wave
+𒀀𒄖 	a-gu  
+𒀀𒄖 	crown, flood, tiara, wall, wave  
 
-𒀀𒊑𒁍 	a-ri-bu Rabe
-𒀀𒊑𒁍 	crow, jackdaw, raven, rook
+𒀀𒊑𒁍 	a-ri-bu Rabe  
+𒀀𒊑𒁍 	crow, jackdaw, raven, rook  
 
 𒃲 Gula [[𓃡]] [[𒌨]] ḪUL ?  
 

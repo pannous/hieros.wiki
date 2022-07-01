@@ -12,8 +12,8 @@ cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ hu
 𓎛𓅱𓏮𓀁 proclaim ⋍ κηρύσσω (kērússō) √cry  
 𓎛𓅨𓂋𓅱𓀁 speak ill?, decry?  
 
-𒂊𒄫𒊒 	ᵍe-gir-ru
-𒂊𒄫𒊒 	(ominous) utterance √cry Geschrei <> gurren 𓅨 𓅪 …
+𒂊𒄫𒊒 	ᵍe-gir-ru  
+𒂊𒄫𒊒 	(ominous) utterance √cry Geschrei ⇔ gurren 𓅨 𓅪 …  
 
 𓇥 𓂋 𓇋 𓇋 𓏏 𓅭 | kite (bird) | cryd kite  
 [[𒀝]] / [[𓄿]] AK/AR h₃érō < cry  
@@ -43,5 +43,5 @@ cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ hu
 
 𒃰𒋺𒋛 akkil 𒀜𒆤  akkil2  "noise, cry, clamor, uproar battle cry lamentation" #ikkillu rigmu tanūqātu šīsu  
 
-𒁀𒆪  ba-ku •be•[[cry]]
-𒁀𒆪  to weep
+𒁀𒆪  ba-ku •be•[[cry]]  
+𒁀𒆪  to weep  

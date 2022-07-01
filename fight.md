@@ -16,5 +16,5 @@
 𓈙 𓆑 𓂝 𓂡 | fight | ⇔ chassen sparta  
 
 
-𒀸𒂵𒄖 	aš-ga-gu •ƒi-ga-gu
-𒀸𒂵𒄖 	fight <> √Gegner 
+𒀸𒂵𒄖 	aš-ga-gu •ƒi-ga-gu  
+𒀸𒂵𒄖 	fight ⇔ √Gegner  

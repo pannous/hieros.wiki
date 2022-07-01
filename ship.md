@@ -9,8 +9,8 @@ SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at
 
 𓐠 𓏤 𓃀 𓏲 𓇋 𓇋 𓏴 𓀜 | shipbuilder | Schiffbauer  
 
-𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper?
-𒂊𒈜𒁍 	boat, ship @Aleppo?
+𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper?  
+𒂊𒈜𒁍 	boat, ship @Aleppo?  
 
 𓊪 𓈖 𓏏 | (seagoing) ship | phønit / ⇔ سفينة sphynea ⇔ shipphointea !! / sawdust C /  
 

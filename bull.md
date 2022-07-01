@@ -7,7 +7,7 @@ see [[alpha]] [[cow]] [[taur]]
 
 𒁍 púʳ pull ⇔ [[pour]]  
 𒁍 púʳ par פר  bull in 𒀠𒁍  
-𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]
+𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]  
 𒁍 bu  bull in 𒀠𒁍  
 𒀠𒁍 	al-pu 	bull, ox [[𓃓]]   ( 𒀠 al ☑ )  
 
@@ -19,13 +19,13 @@ see [[alpha]] [[cow]] [[taur]]
 
 ⇔ bucêt “to sound, to buzz” Latvian bukti “to moo” bukas “bittern” Welsh bugad “lowing, bellowing”  
 
-𒁉𒊒 	gaš-ru / bi-ru <> par פר <> power
-𒁉𒊒 	bull calf, powerful, very strong
+𒁉𒊒 	gaš-ru / bi-ru ⇔ par פר ⇔ power  
+𒁉𒊒 	bull calf, powerful, very strong  
 
-𒁍𒇻 	•puᵏ-ru pecuāria “livestock”
-𒁍𒇻 	•bu-ru livestock პირუტყვი ṗiruṭq̇vi 𓄛 ṭq̇vi [[tier]]
-𒁍𒇻 	bu-ru livestock  بهايم bhāyim 𐎁𐎅𐎎𐎚 bhmt 𓏠
-𒁍𒇻 	bu-lu livestock бы́дла býdla bétail 
-𒁍𒇻 	bu-lu livestock bestiar bestie beast 
-𒁍𒇻 	bu-lu livestock búfé 
-𒁍𒇻 	bu-lu  animals, livestock <> poly
+𒁍𒇻 	•puᵏ-ru pecuāria “livestock”  
+𒁍𒇻 	•bu-ru livestock პირუტყვი ṗiruṭq̇vi 𓄛 ṭq̇vi [[tier]]  
+𒁍𒇻 	bu-ru livestock  بهايم bhāyim 𐎁𐎅𐎎𐎚 bhmt 𓏠  
+𒁍𒇻 	bu-lu livestock бы́дла býdla bétail  
+𒁍𒇻 	bu-lu livestock bestiar bestie beast  
+𒁍𒇻 	bu-lu livestock búfé  
+𒁍𒇻 	bu-lu  animals, livestock ⇔ poly  

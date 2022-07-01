@@ -169,11 +169,11 @@ spelled out / xenotic 𓋴 𓅱 :
 𓋴 𓌫 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ !  
 𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ !  
 
-𒃵𒊒 	gam-ru complete in
-𒁲𒉡𒃵𒊒 	di-nu gam-ru
-𒁲𒉡𒃵𒊒 	completed case (𒁲𒉡 [[deem]]ing )
+𒃵𒊒 	gam-ru complete in  
+𒁲𒉡𒃵𒊒 	di-nu gam-ru  
+𒁲𒉡𒃵𒊒 	completed case (𒁲𒉡 [[deem]]ing )  
 
-Slavic
-kъ(n) to, towards √con [[com]] 
+Slavic  
+kъ(n) to, towards √con [[com]]  
 
-𒂊𒈬  ᵏe-mu חָם khám ʱe-mu حَم ḥam חמא  father-in-law  <> [[com]] Heim-Vater?
+𒂊𒈬  ᵏe-mu חָם khám ʱe-mu حَم ḥam חמא  father-in-law  ⇔ [[com]] Heim-Vater?  

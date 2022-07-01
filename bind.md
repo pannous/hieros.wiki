@@ -1,11 +1,11 @@
-# bind  => [[band]]  wend
+# bind  => [[band]]  wend  
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
 bind < bin.[[do]] < bi [[2]] ⇔ combine [[part]]ner but very productive root on its own ⇔ [[box]] [[pack]]  
 
-Akk. 𒂊𒁁𒌅 	e'be-ṭu ebēţu ‘bind’   (𒁁 Bein [[𓃀]] )
-<>   𒂊𒁉𒄷 	e-bi-ḫu a rope or girdle
+Akk. 𒂊𒁁𒌅 	e'be-ṭu ebēţu ‘bind’   (𒁁 Bein [[𓃀]] )  
+⇔   𒂊𒁉𒄷 	e-bi-ḫu a rope or girdle  
 
 
 𓅡𓎡𓀀 Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ- peg pick => spike  

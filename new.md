@@ -5,18 +5,18 @@
 𓌳 𓅱 𓃬 | (pl.) lions | NL shift  
 𓌳 𓏏 𓏛 | a new thing  
 
-[[𓌴]] 𓁹 𓄿 𓅱 / [[𓌳]] 𓄿 𓅱
-[[ambi]]valent
+[[𓌴]] 𓁹 𓄿 𓅱 / [[𓌳]] 𓄿 𓅱  
+[[ambi]]valent  
 ⲙⲃⲉⲣⲓ    newly, recently  
 ⲛⲃⲉⲣⲓ    (ⲓⲣⲓ make) new , renew  
 
-𓂋 𓈖 𓊪 𓆶 𓆰 renew
+𓂋 𓈖 𓊪 𓆶 𓆰 renew  
 ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  (√ⲃⲉⲣⲓ pure,new)  
 
 
-𒂊𒁲𒋗 	| new | ᵏe-de-šu חָדָשׁ khadásh [[ge]]tāzā ताज़ा керда kerdas !
+𒂊𒁲𒋗 	| new | ᵏe-de-šu חָדָשׁ khadásh [[ge]]tāzā ताज़ा керда kerdas !  
 
-ⲕⲉⲛⲏ, ⲕⲉⲛⲟⲥ ↔ ⲕⲁⲓⲛⲟⲥ  ⲕⲉ/ⲕⲁⲓ? new  <<>>
+ⲕⲉⲛⲏ, ⲕⲉⲛⲟⲥ ↔ ⲕⲁⲓⲛⲟⲥ  ⲕⲉ/ⲕⲁⲓ? new  <⇔>  
 ⲍⲉⲛⲉⲁ   🇬🇷 f. new, recent : genea [[ge]]new genial  
 ⲍⲉⲛⲉⲁ   🇬🇷 f. race, family, generation ↔ genos, kin  
 

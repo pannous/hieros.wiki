@@ -32,7 +32,7 @@ Shirkan Schurken Syrian
 𓂓 Kartan vs Tarkan Göc-Turk  
 [𓃗](𓃗) Assassin 𓋴 𓋴 𓅓 𓏏 𓃗 סוס马 𓃘 Asian  
 
-[[𓃧]] 𒁇𒁀𒊒 	bar-ba-ru wolf Barbarians not purely onomatopoeic!
+[[𓃧]] 𒁇𒁀𒊒 	bar-ba-ru wolf Barbarians not purely onomatopoeic!  
 
 Ethnonyms of semitic pioneers:  
 

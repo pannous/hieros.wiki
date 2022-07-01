@@ -1,4 +1,4 @@
-# gate
+# gate  
 
 GATE    դարպաս  dɑɾpɑs  [[door]]pass  
 𓊀 გადის ɡɑdis gates Gat[ter](door) < guard [[2]] [[dual]]  
@@ -12,5 +12,5 @@ GATE    դարպաս  dɑɾpɑs  [[door]]pass
 𓂝𓂋𓂋𓅱𓏏𓊋 gate < guard  
 𓂋𓅱𓏏𓊀 route 𓈘 ge.rod guard ⇔ gerade  
 
-[[𒁀]]𒁍 	ba-bu 	door, gate @ Babel
+[[𒁀]]𒁍 	ba-bu 	door, gate @ Babel  
 

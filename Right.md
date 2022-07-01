@@ -1,4 +1,4 @@
-# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!
+# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
 [[arm]]  
 
 [[𐀨]] ra ⋍ 𓂋𓂝𓂞 ⇔ [[right]]  
@@ -31,5 +31,5 @@
 𓄛 ⋍ 𐁇 in 𐀇𐁇𐀨 di-pte-ra /diptera/ διφθέρᾱ  
 
 
-𒀀𒋆𒌅 	a-rik-tu <<
-𒀀𒋆𒌅 	(yoke-)shaft, a kind of spear, length
+𒀀𒋆𒌅 	a-rik-tu <<  
+𒀀𒋆𒌅 	(yoke-)shaft, a kind of spear, length  

@@ -151,8 +151,8 @@ The transition between the slightly xenotic second person Du Tu Cu and French vo
 
 𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  
 
-Hungarian ego:
-    ír (“to write”) →
-        írok (“I write, I am writing”)
-        írnék (“I would write”)
-        írjak (“I should write”)
+Hungarian ego:  
+    ír (“to write”) →  
+        írok (“I write, I am writing”)  
+        írnék (“I would write”)  
+        írjak (“I should write”)  

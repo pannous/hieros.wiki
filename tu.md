@@ -1,4 +1,4 @@
-# tu
+# tu  
 
 𒌅   TU  
 𒌆   TUG2  
@@ -11,4 +11,4 @@ TU11    𒄸
 TU15    𒅎  
 TU17    𒀀𒋗𒉀  
 
-תדשא totše Tat [[to]] [[do]]
+תדשא totše Tat [[to]] [[do]]  

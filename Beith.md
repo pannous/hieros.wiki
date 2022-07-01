@@ -5,7 +5,7 @@
 [[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]]  
 [[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
 
-𒁁𒊒𒌅 	be-ru-tu “Berg, mound” > [[beith]]
+𒁁𒊒𒌅 	be-ru-tu “Berg, mound” > [[beith]]  
 
 𓉔 𓅱 𓏏 𓊮 burned  
 𓍋 𓃀 𓏏 𓋭 family √beith  

@@ -9,5 +9,5 @@ Vest < bast :
 𓇋 𓆑 𓂧 𓊌 𓋳 | cloth | ပိတ် pit > ift / Fƒth ⇔ flth Faser, Vest Flusen ⋍ cloth  
 
 
-𒁀𒊭𒈬 	ba-ša-mu
-𒁀𒊭𒈬 	sackcloth
+𒁀𒊭𒈬 	ba-ša-mu  
+𒁀𒊭𒈬 	sackcloth  

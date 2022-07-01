@@ -1,9 +1,9 @@
 [[Geo]] [[Geb]] [[𓅠]] ge- 𐌲𐌰- გა- 𐍅𐌰- ver ubiquitive [[causative]] prefix  
 
-[[𒂊]] ᵍe ʱe ᵏe ᵞe' [[a']] > 𓋴 causative
+[[𒂊]] ᵍe ʱe ᵏe ᵞe' [[a']] > 𓋴 causative  
 
-𒂊𒁲𒋗 	ᵏe-de-šu חָדָשׁ khadásh 
-𒂊𒁲𒋗 	to be(come) new  | [[ge]]tāzā ताज़ा керда kerdas
+𒂊𒁲𒋗 	ᵏe-de-šu חָדָשׁ khadásh  
+𒂊𒁲𒋗 	to be(come) new  | [[ge]]tāzā ताज़ा керда kerdas  
 
 [[ma]].[[ge]] ⇔ 𓅓[[𓁹]] [[make]]  
 

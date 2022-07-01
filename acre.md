@@ -1,4 +1,4 @@
-# acre
+# acre  
 
 𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ [[KUR]]  
 
@@ -7,7 +7,7 @@
 𒇋  agar2		| #ugāru Acker “meadow”  
 𒆻  agar3		| #ugāru Acker “meadow”  
 
-𒂊 eg₂ •Ecke Egge 𒂊𒈬 Hecke Hagen •hark hergian harrow @ [[acre]]
+𒂊 eg₂ •Ecke Egge 𒂊𒈬 Hecke Hagen •hark hergian harrow @ [[acre]]  
 
 𒀀𒁕𒅈  a-da-ar "meadow"  
 

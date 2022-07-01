@@ -1,4 +1,4 @@
-# good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏
+# good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏  
 
 𒆯 KU7 / KUD good  
 𒄞 GUD 𒋭 good #LAL  
@@ -19,12 +19,12 @@
 𒅆𒂟 sig₅, sag₁₀ “to be good” 𒅆 𒂟 ⇔  
 𓋴 𓐍 𓅱 𓂧 𓏛 𓏥 | enrich  
 
-𒂊𒋼𒊒 	ᵍe-ṭe-ru ge[[tear]] <> Güter
-𒂊𒋼𒊒 	save, to take away
+𒂊𒋼𒊒 	ᵍe-ṭe-ru ge[[tear]] ⇔ Güter  
+𒂊𒋼𒊒 	save, to take away  
 
-# [[pro]] +
-𒁍𒋗 	bu-šu •pros “property, goods”
-𒁉𒋗 	bi-šu böse “bad”
+# [[pro]] +  
+𒁍𒋗 	bu-šu •pros “property, goods”  
+𒁉𒋗 	bi-šu böse “bad”  
 𒁁𒋗 	BÀD-šu be-ʾəd be-šu böse “bad”  
 
 𓊹 𓄤 | the good god |  
@@ -35,7 +35,7 @@ great > ortho ⲁⲣⲉⲧⲏ    🇬🇷 f. goodness, virtue, valor,excellence,
 good > ğⲉⲩ > εὐ > eu ⇔ yay, joy  
 𒌵𒆤 uri-ke = uri.kid Agade / Akkat ⇔ heureka heureux 𓎛 𓊵 𓏏 𓊪  
 
-# top
+# top  
 𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb- טבא …  
 טבא ṭābā  
 טוב טוֹב tov   (to be good)  
@@ -57,9 +57,9 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 
 𓁹 𓃀 𓇋 𓈞 𓄑 𓏛 𓏥 | set a good example | > besser best = good@Persian  
 
-# bene bien bon
-𒁀𒉡   ba-nu 
-𒁀𒉡 	beautiful, begetter, brick mold, build, creator, engender, good, to be(come) good, to create
+# bene bien bon  
+𒁀𒉡   ba-nu  
+𒁀𒉡 	beautiful, begetter, brick mold, build, creator, engender, good, to be(come) good, to create  
 
 𓃀 𓇋 𓈞 𓄑 𓀁 | good deed | bienice BONITO VS BANE 𓃀 𓇋 𓈖𓅪  
 𓃀 𓈖 𓇋 𓏏 𓇜 𓏛 | sweetness | bhine ⇔ bien / fine!  
@@ -130,5 +130,5 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 gaudium “quiet, inner joy” g¬audium ?  
 
 
-𒁕𒈠𒄣 	da-ma-qu  > dimka > дика dika  [[и]]
-𒁕𒈠𒄣 	to be(come) good
+𒁕𒈠𒄣 	da-ma-qu  > dimka > дика dika  [[и]]  
+𒁕𒈠𒄣 	to be(come) good  

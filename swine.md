@@ -4,4 +4,4 @@
 
 󳈙  
 
-𒁇𒋗 	war-šu 	dirty <> 𒁁𒋗 bad <> [sau](swine) schlecht 
+𒁇𒋗 	war-šu 	dirty ⇔ 𒁁𒋗 bad ⇔ [sau](swine) schlecht  

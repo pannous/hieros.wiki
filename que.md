@@ -12,9 +12,9 @@ DE ⇔ QE adjective suffix
 կանաչ   kanaçʰ grünig  
     սպիտակ  əspitɑk  
 
-"JA"
-https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/g%CA%B0e
+"JA"  
+https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/g%CA%B0e  
 
-# Question
-𒂊𒉡𒈠     ᵏe-nu-ma 𓍿 𓈖 𓌙 𓅯 | whence | quand
-𒂊𒉡𒈠     when
+# Question  
+𒂊𒉡𒈠     ᵏe-nu-ma 𓍿 𓈖 𓌙 𓅯 | whence | quand  
+𒂊𒉡𒈠     when  

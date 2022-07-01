@@ -2,18 +2,18 @@
 
 𓄿 𓍿 𓊪 𓀋 | load | a'товар à top'ar <<++? > بار bar bare *bʰer- [[bear]] ппар p̄ar բեռ beṙ φόρημα phórē  
 
-𒁀𒁀𒇻 	ba-ba-lu | bring, leader, to carry | √ bear
+𒁀𒁀𒇻 	ba-ba-lu | bring, leader, to carry | √ bear  
 
 
-𒂟𒁉𒇻 	zab-bi-lu
-𒂟𒁉𒇻 	(used to) bearing, basket, bearer
+𒂟𒁉𒇻 	zab-bi-lu  
+𒂟𒁉𒇻 	(used to) bearing, basket, bearer  
 
 
 2. Bären  
 
-𒁍 buʳ bear in 𒁕𒁍 	da-buʳ the Bear דבא debā 大 !
+𒁍 buʳ bear in 𒁕𒁍 	da-buʳ the Bear דבא debā 大 !  
 
-𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | 𓐍 great 𓊪 𓈙 𓄗 •pursa > ursa  پورسوغ pursuğ QED!
+𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | 𓐍 great 𓊪 𓈙 𓄗 •pursa > ursa  پورسوغ pursuğ QED!  
 
 Faroese: bjørn  
 Bär بالو m (bālǔ) ⋍ bvlv ⋍ wolf  

@@ -10,5 +10,5 @@
 𓏛 𓏏 𓏤 | book | διψάρα dipsára “writing-tablet; piece of leather” 𒋢! Mycenaean Greek 𐀇𐁇𐀨 di-pte-ra  
 
 
-𒀸𒅗𒁍 	aš-ka-pu
-𒀸𒅗𒁍 	leatherworker
+𒀸𒅗𒁍 	aš-ka-pu  
+𒀸𒅗𒁍 	leatherworker  

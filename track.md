@@ -1,4 +1,4 @@
-# track  طُرُق ṭuruq طْريق ṭrīq the.rêge ڕێگە
+# track  طُرُق ṭuruq طْريق ṭrīq the.rêge ڕێگە  
 
 Central root of a many-branched linguistic tree:  
 
@@ -35,9 +35,9 @@ Xeno branches:
 targa : ⋍channel  
 Tuareg  
 
-𒁲𒀀𒋗   di-a-šu
-𒁲𒀀𒋗   to tread down
+𒁲𒀀𒋗   di-a-šu  
+𒁲𒀀𒋗   to tread down  
 
-draw < drag trag ⇔ [[track]] <> treib
-𒁕𒇻 	da-ru
-𒁕𒇻 	draw (a needle or pin), water drawer, roam around, to move
+draw < drag trag ⇔ [[track]] ⇔ treib  
+𒁕𒇻 	da-ru  
+𒁕𒇻 	draw (a needle or pin), water drawer, roam around, to move  

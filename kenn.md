@@ -1,1 +1,1 @@
-[𓋷](𓋷)  ⲥⲱⲟⲩⲛ  know <> sophie
+[𓋷](𓋷)  ⲥⲱⲟⲩⲛ  know ⇔ sophie  

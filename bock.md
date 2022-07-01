@@ -1,4 +1,4 @@
-# bock
+# bock  
 
 𓃵 ibex bok Bock באָק ⇔ 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi [[goat]]  
 
@@ -22,30 +22,30 @@ bock > αἴξ ?
 
 
 
-# 𒁍 [[bock]]
+# 𒁍 [[bock]]  
 
-𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]
+𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]  
 
-𒁍𒄩𒇻 	pu-ḫa-lu •bock'l
-𒁍𒄩𒇻 	male animal, stud 
+𒁍𒄩𒇻 	pu-ḫa-lu •bock'l  
+𒁍𒄩𒇻 	male animal, stud  
 
-𒁍𒄩𒁺 	pu-ḫa-du 
-𒁍𒄩𒁺 	lamb  <> [[π]]he goat
+𒁍𒄩𒁺 	pu-ḫa-du  
+𒁍𒄩𒁺 	lamb  ⇔ [[π]]he goat  
 
-𒁍𒃵𒌅 	bu-qam-tu
-𒁍𒃵𒌅 	ewe lamb
+𒁍𒃵𒌅 	bu-qam-tu  
+𒁍𒃵𒌅 	ewe lamb  
 
-𒁍 buᵏ 𒂊𒁍 	e-pu to bake
+𒁍 buᵏ 𒂊𒁍 	e-pu to bake  
 
-𒁍𒇷𒇻 	buᵏ-li-lu
-𒁍𒇷𒇻 	boxthorn berry
+𒁍𒇷𒇻 	buᵏ-li-lu  
+𒁍𒇷𒇻 	boxthorn berry  
 
-𒁍𒇻 	bu-lu
-𒁍𒇻 	animals, livestock <> poly
+𒁍𒇻 	bu-lu  
+𒁍𒇻 	animals, livestock ⇔ poly  
 
-𒁍𒇻 	•puᵏ-ru pecuāria “livestock”
-𒁍𒇻 	bu-ru livestock პირუტყვი ṗiruṭq̇vi 𓄛 ṭq̇vi [[tier]]
-𒁍𒇻 	bu-ru livestock  بهايم bhāyim 𐎁𐎅𐎎𐎚 bhmt 𓏠
-𒁍𒇻 	bu-lu livestock бы́дла býdla bétail 
-𒁍𒇻 	bu-lu livestock bestiar bestie beast 
-𒁍𒇻 	bu-lu livestock búfé 
+𒁍𒇻 	•puᵏ-ru pecuāria “livestock”  
+𒁍𒇻 	bu-ru livestock პირუტყვი ṗiruṭq̇vi 𓄛 ṭq̇vi [[tier]]  
+𒁍𒇻 	bu-ru livestock  بهايم bhāyim 𐎁𐎅𐎎𐎚 bhmt 𓏠  
+𒁍𒇻 	bu-lu livestock бы́дла býdla bétail  
+𒁍𒇻 	bu-lu livestock bestiar bestie beast  
+𒁍𒇻 	bu-lu livestock búfé  

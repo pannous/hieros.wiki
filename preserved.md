@@ -53,8 +53,8 @@ word | meaning | preserved variants
 𓈖 𓊪 𓂋 𓇋 𓇡 | grain | نَفَقَ nafaqa! AR++++ => 𐭭𐭠𐭯𐭪 nāfag = Nabel 𓂋 PIE+++  
 𓈖 𓊪 𓅮 𓄿 𓅱 𓏥 𓏲 | umbilical cord | 𐭭𐭠𐭯𐭪 nāfag नाभि nā́bhi Nabel𓏲 PIE: h₃nobh-ilos  
 𓃀 𓅮 𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋 | lake | bairkati Arabic 'Birket' !! بركة vs البحيرة +++(-?) very shallow reading!  
-𒁕𒁍 | da-buʳ | the [[Bear]] | דבא debā
-𒂊𒋛𒇻 |	ᵍe-se-lu | أَشَلَّ ʾašalla | paralyze
+𒁕𒁍 | da-buʳ | the [[Bear]] | דבא debā  
+𒂊𒋛𒇻 |	ᵍe-se-lu | أَشَلَّ ʾašalla | paralyze  
 
 preserved proper nouns:  
 𓃀 𓅮𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋  lake ‘bairkati Arabic ‘Birket‘ !! بركة vs البحيرة  

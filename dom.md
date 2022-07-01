@@ -11,15 +11,15 @@ DOM doom deem “judge”[[ment]] думать dúmat 𐌳𐍉𐌼𐍃 dums dōm
 
 𓐣 𓌃 𓂧 𓅱 𓀁 𓏪  judge[[ment]] > mot  
 
-DOM/DON/Dean = Judge  decan 20 𒁲
+DOM/DON/Dean = Judge  decan 20 𒁲  
 
 
 DON => deen / DEEM / DOOM  
-𒁲𒉡 	di-nu
-𒁲𒉡 	decision, legal deeming
+𒁲𒉡 	di-nu  
+𒁲𒉡 	decision, legal deeming  
 
 𒁕𒄿𒉡 da.i.nu  
-𒁲𒂗 di.en  deen
+𒁲𒂗 di.en  deen  
 
 𐎏𐎐 /d-n/ "judgment, case, sentence" [[DOOM]],[[deem]],[[deen]],[[don]] **𐌳𐍉𐌼**𐌾𐌰𐌽  
 

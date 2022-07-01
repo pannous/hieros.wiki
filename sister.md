@@ -5,7 +5,7 @@
 𒀀𒄩𒌅 	a-ḫa-tu ⇔ achim  
 𒀀𒄩𒌅 	sister  
 
-𒀸𒊭𒌅 	aš-ša-tu
-𒀸𒊭𒌅 	wife
+𒀸𒊭𒌅 	aš-ša-tu  
+𒀸𒊭𒌅 	wife  
 
-𒁮 aššatu
+𒁮 aššatu  

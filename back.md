@@ -8,5 +8,5 @@ back baya @ [[Hausa]]
 
 𓋴 𓐠 𓂋 𓏘 zurück! ზურგი zurgi=back #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
 
-𒁍𒄣 	pu-qu •[[back]] Bug @ bock
-𒁍𒄣 	cleft, defile, human ‘cleavage’ at rear, of sheep
+𒁍𒄣 	pu-qu •[[back]] Bug @ bock  
+𒁍𒄣 	cleft, defile, human ‘cleavage’ at rear, of sheep  

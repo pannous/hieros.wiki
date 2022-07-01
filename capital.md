@@ -1,3 +1,3 @@
-capital > cephal [[Kopf]] 
+capital > cephal [[Kopf]]  
 capital > Haupt > head  
-capital <> capitare capture
+capital ⇔ capitare capture  

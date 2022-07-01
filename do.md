@@ -21,11 +21,11 @@ In Akkadian causative or intensive forms are also formed with the doubled D-stem
 
 yi = to do @ Hausa  
 
-TO semitic prefix [[causative]]
-תראה t'ira to'voire   let the … be seen
+TO semitic prefix [[causative]]  
+תראה t'ira to'voire   let the … be seen  
 
-𒁲𒋗 	תדשא totše Tat to do produce [[duce]]
-𒁲𒋗 	de-šu 	to sprout  ^^
+𒁲𒋗 	תדשא totše Tat to do produce [[duce]]  
+𒁲𒋗 	de-šu 	to sprout  ^^  
 
-𒂊𒁲𒋗 	ᵏe-de-šu חָדָשׁ khadásh 
-𒂊𒁲𒋗 	to be(come) new  | [[ge]]tāzā ताज़ा ! керда kerdas getusche? תדשא
+𒂊𒁲𒋗 	ᵏe-de-šu חָדָשׁ khadásh  
+𒂊𒁲𒋗 	to be(come) new  | [[ge]]tāzā ताज़ा ! керда kerdas getusche? תדשא  
