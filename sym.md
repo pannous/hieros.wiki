@@ -7,3 +7,5 @@
 
 𓋴 [[𓎝]] SYN / [[SYM]]  
 𓋴 𓌳 𓄿 𓄥 𓏜 | unite, join (a company), associate (with), arrive (in) |  
+
+[[𓋵]] 𓇳 σήμερον sḗmeron yesterday

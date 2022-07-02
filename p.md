@@ -8,6 +8,8 @@
 
 [[𓊹]] ⲫⲛⲟⲩϯ
 
+[[𒌒]]
+
 sound | sign | meaning  
 --|------|--------  
 PA	| [[𒉺]] |𒀀 𒉺:bat, branch, phyto- ⇔ 𒄑 bush  ⇔  [[𓃀]]  

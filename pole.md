@@ -1,0 +1,54 @@
+[[𓌇]] [[𓉻]] [[𓉼]] [[𓇅]]  [[𓇕]] 𓌣 [[𓍋]] [[𓌢]]  
+
+[[𓌢]] [[𒋀]] šeš sister, geschwist  
+
+𒄑𒋀𒆪 	giš-šaš-ku
+𒄑𒋀𒆪 	a pole
+
+𓊹 banter 
+𓆐 tadpole
+𓉲 festival fest[[pole]] [[𓇅]] 
+𓋄 𓋁 east
+
+bipolar [[bear]]
+
+
+
+𒀀𒆪 	a-ku
+𒀀𒆪 	mooring pole?
+
+--
+𒂵𒍝𒈠𒉡 	ga-za-ma-nu  杆子門 gānzimen •geZammen 
+𒂵𒍝𒈠𒉡 	A pole  Großer-Mann ;)
+𒂵𒍝𒈠𒉡 	ga-za-ma-nu <> κοντός kontós κάμαξ kámax
+--
+𒄑𒋀𒆪 	giš-šaš-ku
+𒄑𒋀𒆪 	a pole
+
+--
+𒄷𒄭𒌅 	mut-tu
+𒄷𒄭𒌅 	(a pole)
+
+--
+𒆪 	mek-ku
+𒆪 	(a pole)?, a reed sieve, a tool, drumstick, harness part, hoop stick
+
+--
+𒈠𒆪𒌅 	ma-ku-tu
+𒈠𒆪𒌅 	pole, post, staff
+
+--
+𒈬𒁺𒇻 	mu-du-lu
+𒈬𒁺𒇻 	a pole?
+
+--
+𒊩𒌆𒁕𒉡 	nin-da-nu
+𒊩𒌆𒁕𒉡 	as a measure of length 12-14 cubits, pole, rod
+
+--
+𒊻𒄩𒈬 	us-ḫa-mu
+𒊻𒄩𒈬 	(a pole for boats)
+
+--
+𒋻𒆰𒇻 	tar-kul-lu
+𒋻𒆰𒇻 	pole, wooden post

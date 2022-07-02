@@ -83,3 +83,5 @@ Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or
 𓋴 𓃀 𓂻 | overstep | [[super]]step > переступа́ть perestupátʹ ⇔ ultra-passar  𓂻 𓃀 𓋴  reverse  
 
 𓋴 𓄜 𓃀 𓃤 | hyena | 𒁍𒋢 bu-su “hyena”  reversed  
+
+𓋴 𓈖 𓂉 𓀁 | kiss | 𒈾𒊭𒄣  na-ša-qu  kiss “nose”  נישק nishék 𐎐𐎌𐎖 našaq 𓈖 𓌢 𓂉 reverse

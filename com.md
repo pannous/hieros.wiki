@@ -177,3 +177,5 @@ Slavic
 kъ(n) to, towards √con [[com]]  
 
 𒂊𒈬  ᵏe-mu חָם khám ʱe-mu حَم ḥam חמא  father-in-law  ⇔ [[com]] Heim-Vater?  
+
+𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ 𒀉𒁀𒊒 ᵐit-ba-ru 𓅓 𓋴 𓁒 𓀀  ⲙⲉⲧϣⲫⲏⲣ  +++

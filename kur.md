@@ -35,7 +35,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
 𓈉 curves ق و س q-w-s [[𓆙]] kurbent 𓐍  
 [𓊎](𓊎) cairn of grain 𓇤 𓊎 ksar قَصْر qaṣr granary / village  
-[𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns  
+[𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns 𒄥𒊒𒉡   gur-ru-nu   heap, pile 
 [[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 [[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz [[EARTH]] ⇔ [[half]]  𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ acre  Ἕρση Hérsē "dew"  
 [𓊖](𓊖) KAR = city כַּרְכָּא karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
@@ -224,6 +224,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒆠]] KI kurth 𒆠𒁴 (k)earth ⇔ kerker 𓊻 netherworld qvter:terra [𓇾](𓇾)  
 [[𒆠]] kUR/KIr  𒌵𒆠 Urkidu akkadû uruki iraq  
 [[𒆠]] (k)UR n+ur=𒈾 naur vs [𓏌](𓏌) [𓊖](𓊖)  
+[[𒄥]] gur 𒄥𒊒𒉡  gur-ru-nu “cairn” 𓈎 𓄿 𓇋 𓇋 𓊎  
 [[𒊭]] KAR/ša 𓊖 𒌷𒄩𒀜𒌅𒊭 Ḫattuša = HattiKar Attica  
 [[𒃼]] Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigris  
 [[𒃼]] Gar 𒀀𒃼 (a[gar](kur)) [A.GAR3] **Acker** = 𒅊 A Gar > gal 𒃲  

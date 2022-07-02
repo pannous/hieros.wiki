@@ -10,6 +10,7 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃 𓊪 𓊗
 
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | [[sane]]… [[SAMBET]] [[PSM]] !  
 
+[[𓋵]] 𓇳 σήμερον sḗmeron yesterday
 
 𓇼 the five stars are the missing days in the calendar year of 360+5 days  
 360 = 6×60 = 3([[Season]]s)×120 = 30×12 (months with 3 weeks à 10 days) = 10 × 36 decan constallations  10  

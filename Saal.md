@@ -1,4 +1,4 @@
-# 𒊓 Saal > hall 𒂍  
+# 𒊓 Saal > hall 𒂍
 
 𒂍 ⋍ [[𒊓]] ca**sa** 𒂍 house 𒂍  
 𒂍 ⋍ [[𒊓]] Saal > Haal 𒂍  

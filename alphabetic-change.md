@@ -181,4 +181,11 @@ However there is much precedence:
 
 On the other hands it would not surprise, in fact should be expected, that other subunits of ⲁⲍⲁⲑⲟⲥ 'good' read slightly differently would yield other words for 'good' in the Eurasian language tree. While this is quickly reminiscent of the [[wildcard-fallacy]], logically it makes sense to derive many short words from one long root.  
 
+# Reconstructed readings
+If for some reasons ancient 'holy' scripts are to be read back in attemtps to revive a forgotten language, based on the reconstructed alphabet, so much can be lost or shifted that two completely different, yet mysteriously 'correct' readings can appear:
+
+𓋴 𓊪 𓂧 𓏏 𓇮 “spitz”  sharp at one end, pointed 𓊪 𓂧 𓏏 𓇮
+𓋴 𓊪 𓂧 𓏏 𓇮  •'ǧypdotos > ἀκιδωτός akidōtós   
+
+This is the case with so many Egyptian words that a true suspicion arises that indeed at some stage in its history an attempt was made to read the holy texts in a new religious liturgy.
 

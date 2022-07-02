@@ -1,4 +1,4 @@
-𓃮  
+𓃮  ≠ πnTr [[𓊹]] Bander 
 
 [𓍋](𓍋)[𓃀](𓃀)[𓏲](𓏲)[𓄛](𓄛)𓏪 L’Banther:  
 𓍋𓃀𓅱𓃰 El’phanter  elefant  

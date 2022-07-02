@@ -42,3 +42,6 @@
 
 
 דממה (he) (dmamá)  침묵 (ko) chimmuk grimmig  
+
+𒈲𒆷𒇻 	mus-la-lu 	midday, siesta <> salam
+𒄠𒊭𒇷 	am-ša-li أَمْسِ ʾamsi  yesterday 

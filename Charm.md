@@ -33,7 +33,6 @@ charm = Semitic for warm
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 𒃲𒃲𒇻     qal-qal-lu •kokeln köchern cook “burn, to roast” <> char
 
-
 *[[Ge]]feuer > gʷʰer >  *wer- “to burn” warnuzi варити variti  
 *gʷʰer.ma charm = PIE for warm  
 charm = Semitic for warm  
@@ -89,3 +88,9 @@ cherno
 𒈦𒈦 mašmaššu (magician) ⇔ [[math]] [[magic]] [[charm]]  
 𒈦𒈦 āšipu MAŠ.MAŠ  Hebrew אַשָּׁף ʾaššāp̄ ܐܫܦܐ  
 [[𒈦]] Asu : Arzt  
+
+
+𒅗𒊏𒊒     ka-ra-ru     midday heat
+
+𒅎𒈬  ʱim-mu® •hemera ἡμέρᾱ ἦμαρ êmar “day” <> mere part, the morrow |
+𒅎𒈬  daytime, heat (of day) <> [[charm]]

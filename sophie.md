@@ -1,4 +1,4 @@
-# sophie 𓐟 𓐠 𓋷  
+# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf
 
 σοφῐ́η sophíē Ionic  
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  
@@ -11,3 +11,6 @@
 
 
 [[sphinx]]  
+
+𒌝𒈬𒄣     um-mu-qu
+𒌝𒈬𒄣     deep-thinking im-[[kopf]];)
