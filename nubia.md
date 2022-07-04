@@ -1,5 +1,6 @@
-[𓋟](𓋟)  
+[[𓋞]] [𓋟](𓋟)  
 
+𓈖 𓋞 𓃀 𓈉 •Nubia ⇔ Libya/Lybia Λιβύη Libúē  ሊቢያ 𐤋𐤁𐤉   
 
 𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
 𓈖 [[𓅘]] 𓎛 𓀏 | [[Negro]] | Nubian  
@@ -30,3 +31,8 @@
 𓂧 𓂧 𓅱 𓊖 | (locality) Busiris | Deden™ Aphroditopolis  
 
 𓂉 𓏏 𓏮 𓈒 𓏥 | Nubian mineral (ochre ?) |  
+
+
+Madīnat un-Nabī "City of the Prophet" (Medina)  
+Nabataean No[m](ambi)ad @ Nabatene: Arabian borderland that stretched from the Euphrates to the Red Sea.  
+Assyrians listed a group with the name of "Nabatu" as one of several rebellious Arab tribes in the region (of Hejaz?)  A people called the "Nabaiti" who were defeated by the Assyrian king Ashurbanipal and described as living "in a far off desert where there are no wild animals and not even the birds build their nests", had similar names and images, identified with the Nebaioth of the Hebrew Bible, the descendants of Ishmael, Abraham's son  

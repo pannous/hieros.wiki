@@ -1,1 +1,14 @@
+𓎛 𓁷 𓂋 𓐡 horror, terror, dread
+
 𒋫𒊒𒄴𒍣 • (ta-ru-ḫu-zi) to overpower, *terror?  
+
+𒄯𒁀𒋗 	ḫur-ba-šu | horror fear | 𓎛 𓁷 𓂋 𓐡 base? frost ~ fear
+𒄯𒁀𒋗 	ḫur-baʳ-šu | hoar frost |  +++ PIE *prews
+𒄯𒁀𒋗 	ḫur-ba-šu | hoar frost | ҡырау qïrawᵘˢ
+𒄯𒁀𒋗 	ḫur-ba-šu | hoar frost | kuura(bus) <>  barrug reverse
+𒄯𒁀𒋗 	ḫur-ba-šu | hoar frost | ϫⲁϥ / ⲱϫⲉⲃ ⲱϫⲉϥ ⲟϫⲉⲃ 	<<
+𒄯𒁀𒋗 	frost, terror
+
+𒄯 𒁀 𒋗 	ḫur-ba-šu | horror fear 
+𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost 
+𓎛  𓁷 𓂋 ḫair-ob-arse | horror / fear 

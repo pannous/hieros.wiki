@@ -46,3 +46,5 @@ carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp
 𓋴 𓆑 𓏏 𓏊 | oil, conifer resin ? | Saft sāp “amber, resin, pomade”  
 
 𓈎 𓏇 𓇋 𓇋 𓏏 𓈓 | gum, resin | gummi™  
+
+𒅆𒅗𒊑 ši-ka-ri 𒁉 šikaru™ ⋍ 𓎛 𓏘 𓏏 “beer”  scirup > sirup

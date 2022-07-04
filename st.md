@@ -1,4 +1,4 @@
-# SIT / SET / STEH  
+# SIT / SET / STEH
 
 [[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
 [[𓆖]] stur < [s](causative)'[[dure]] धीर dhīra  
@@ -61,3 +61,5 @@ hinstell նստել n[stel](stell) 𐎐[[𐎌]]𐎀 nšᵗả ასწევს
 set => flat, simple ?    سَادَج (sādaj) *sādag ساده sāda  
 
 𓄿 𓐍 𓄿 | stars | acra ⋍ astra ⋍ ⵉⵜⵔⵉ itri [[ⵉ]] •[[st]]  
+
+[[𓍡]] [[𓉽]] [[𓏱]] Marterpfahl [[pole]] [[post]] 𓅓 𓊃 𓏏 𓉽 Mast •marzt [[st]]

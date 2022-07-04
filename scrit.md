@@ -1,4 +1,4 @@
-[𓎘](𓎘)  script scratch  
+[𓎘](𓎘)  script [[scratch]]  
 
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit  
 𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|cherid™ > scrit schrift [[script]] ⇔ write [[𓏟]]  
@@ -13,7 +13,6 @@
 
 
 𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]]  
-
 
 Scrit as Vorschrift (prescription,precept) in its widest senses:  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit > σχέδη skhédē “papyrus strip / leaf” [[χ]]  
@@ -35,3 +34,11 @@ quran
 sūrah scripture  
 
 Sanskrit संस्कृत sáṃskṛta- sáṃ:[[sym]] zusammen kṛta 𓂓 (sic)  
+
+
+
+𒄭𒊒 	ḫe-ru carve
+𒄭𒊒 	to dig
+<>
+𒄭𒊑𒌅 	ḫi-ri-tu
+𒄭𒊑𒌅 	an ornament, channel, ditch

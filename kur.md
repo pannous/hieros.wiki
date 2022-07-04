@@ -12,7 +12,7 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 𒉽 Akkadian KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 𑀓 BRAHMI LETTER KA = 4 (quarte)  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
-[[𒄯]] Ḫar Ḫur UR [[𓊖]]  
+[[𒄯]] Ḫar Ḫur UR [[𓊖]] 𒄯𒊒  ḫur-ru hole < Kuhle < KUR
 [[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú  
 [[𒆸]] [GUR]⁴(gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
 [[𒄥]] GUR⁴  
@@ -30,9 +30,9 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓀠](𓀠) great 𓈎𓄿𓏏𓀠 height চওরা  𒁲 𒊑 zaqāru “to build high” 𒅆𒂍𒉪 ziggurat  
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Goth) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
 [𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير [[𓅆]]  
-[𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR 𓈉 ≠ 𓈊 山  
+[𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR [[𓈉]] ≠ 𓈊 山  
 [𓈊](𓈊) cird [[𒆳]] 𐘿 ⛼ 山 三 [3](3) vs [4](4) 𓊖 𐘾 quart 四 sìr  *hrids  
-[𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí сан սար sɑɾ cerro ܛܘܪܐ kĩrĩma…)  
+[𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí 𐎙𐎗 ġr сан սար sɑɾ cerro ܛܘܪܐ kĩrĩma…)  
 [𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
 𓈉 curves ق و س q-w-s [[𓆙]] kurbent 𓐍  
 [𓊎](𓊎) cairn of grain 𓇤 𓊎 ksar قَصْر qaṣr granary / village  

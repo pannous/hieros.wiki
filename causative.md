@@ -60,6 +60,7 @@ part ⇨ separate  𓉐 ⇨ 𓏙 𓉐 𓂋 𓂻 depart
 part ⇨ separate Sparte Spalt 𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vulva)  | shphat الشفة AR ⇔ Scheide [[𓄞]]𓂧𓊌  
 part ⇨ depart 𓍼 𓂻  
 part ⇨ fruit 𓍁𓈓𓏯𓌾𓏥  
+βαρύς barús, “heavy” => s'bar schwer *swer- “heavy, grave, serious”  <> super ?
 pierce ⇨ spear  
 blade ⇨ split, spalt 𓋴 𓆑 𓏏 𓌪 sword Sebel™  
 Beil балта balta 𓌏  ⇨ spalt  

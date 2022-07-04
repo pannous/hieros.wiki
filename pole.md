@@ -1,4 +1,8 @@
+pole <> [[post]]
+
 [[𓌇]] [[𓉻]] [[𓉼]] [[𓇅]]  [[𓇕]] 𓌣 [[𓍋]] [[𓌢]]  
+
+[[𓏱]] [[𓍡]] [[𓉽]] Marterpfahl
 
 [[𓌢]] [[𒋀]] šeš sister, geschwist  
 
@@ -52,3 +56,5 @@ bipolar [[bear]]
 --
 𒋻𒆰𒇻 	tar-kul-lu
 𒋻𒆰𒇻 	pole, wooden post
+
+DIM	|	[[𒁴]]  | [[sym]]:knot, pole, plant?  

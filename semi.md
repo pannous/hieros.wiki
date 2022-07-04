@@ -6,6 +6,8 @@
 𓄡 tommy vs 𓄡 𓏏 𓏤 body [com](com)e 𓄡 𓅓 𓂝 𓂻  
 vs  
 
+𒄷𒄭𒋫𒌅 	mut-ta-tu mitte “middle, half”
+
 scrotum / corpus 𓈎 𓄿 𓃀 𓄲 𓈇 (interior)  
 
 δ := dz/dth/ɖ/ds/ß   ↔ 𐌱:=bδ beta: bin/son  

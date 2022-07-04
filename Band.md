@@ -1,4 +1,4 @@
-# Band [[2]] ⇔ [[PAN]]  
+# Band [[2]] ⇔ [[PAN]]
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷 [[pan]]/[[par]]ᵗ/[[band]] ⇔ 𓏲 𓍢 𓍬 wr/wn/wnd  
 
@@ -59,3 +59,4 @@ penis ?
 
 𓅱 𓂧 𓈖 | record (royal titulary) | ⋍writing ⇔ Band ™  
 
+𓅓 𓐍 𓏏 𓃀 𓏏 𓊌 | an ornament (of gold) | Makrit-Band ?  << specific! 

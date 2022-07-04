@@ -5,7 +5,7 @@ wholesale shift of phonetic sign interpretation
 Imagine a world where instead of 'h' people say 'h'. Huh?  
 Point in case, Americans pronounce the letter 'h' as 'hage' whereas Brittish pronounce 'h' as 'age'.  
 
-Wide spread homophonic readings. If the whole continent reads one word similarily, how can it have had a different pronunciation 2000 years ago? Other than early sound change at the root, and the very strong influence of the biblical canon one mechanism which surely transformed the whole landscape is ‘phonetic infection’ through [[alphabetic-change]]. Say a very letter of the alphabet surely but slowly shifts from P⇨PH/PF⇨F⇨H in the age of written words and liturgies this can (and will and had) catastrophic effects on the stability of languages. The invention of the alphabet thus acted in two opposite ways: On the one hand it guaranteed a millennial reinforcing stability of the dictionary. On the other hand, if things shifted (or broke), the whole corpus changed. While generally counteracting lexical and sound changes, if things changed, they changed on steroids.  
+Wide spread homophonic readings. If the whole continent reads one word similarily, how can it have had a different pronunciation 2000 years ago? Other than early sound change at the root, and the very strong influence of the biblical canon one mechanism which surely transformed the whole landscape is ‘phonetic infection’ through [[alphabetic-change]]. Say a very letter of the [[alphabet]] surely but slowly shifts from P⇨PH/PF⇨F⇨H in the age of written words and liturgies this can (and will and had) catastrophic effects on the stability of languages. The invention of the [[alphabet]] thus acted in two opposite ways: On the one hand it guaranteed a millennial reinforcing stability of the dictionary. On the other hand, if things shifted (or broke), the whole corpus changed. While generally counteracting lexical and sound changes, if things changed, they changed on steroids.  
 
 While this does not have too many repercussions on the vocabulary (yet), such changes in alphabetic pronounciations often have wholesale [[sound-changes]] throughout the language as a result. (Compare French hamburger = 'amburger')  
 
@@ -80,7 +80,7 @@ On the other hand simplified forms often have more entropic sounds:
 𒂍 É ⋍ 𒂊 E  
 𒀸 aš > 𐎀 a  
 
-# Roman alphabet
+# Roman [[alphabet]]
 The Roman alphabet took the Phoenician and Greek approach one step further by being fully abstract and not being reminiscent of the words which once gave rise to the letters.  
 [[E]] < FE < Beith < [[Port]] (historic values not present upon symbol creation)  
 [[e]] < wo < qv   ( all < ealle = whole < 𓎟 kʷəll keh₂i-lom )

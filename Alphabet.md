@@ -87,6 +87,6 @@ The use of the Egyptian extended alphabet surely led to shifts in the spoken lan
 
 Recent research shows that knowledge of the Egyptian alphabet and its phonetic values was never completely lost and European scholars in the 19ths century might have drawn on Arabian sources:  
 
-See [[Subtleties]] for ever so slightly different signs.  
+See [[Subtleties]] for **series** of ever so slightly different signs.  
 
 ![IMG_2060](https://user-images.githubusercontent.com/516118/93327368-7d1b4a00-f81a-11ea-8d78-b0a74ec4bb51.jpeg)  

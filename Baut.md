@@ -5,7 +5,11 @@
 [[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
 𒀉𒂦 baut < protect 𒀉𒂦𒅅 ?  
 
+see [[wall]] [[house]]
+
 𒁉𒌅 	bi-tu Baut Beith Bett “house”  
+
+𒄵𒌅 	bir-tu > “fort, castle” baut
 
 阝𠂤十 阜 ⻕⻖ Furt Fort [[Baut]] [[Beith]] [[Bett]] ⇔ abode  
 𓃀 𓏏 𓈇 𓊅 Baut > Hut 𓉗 𓉔  
