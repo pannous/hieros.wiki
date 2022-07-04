@@ -1,4 +1,4 @@
-# curse ≠ [course](circle)  
+# curse ≠ [course](circle)
 
 𓍲 𓈖 𓏮 𓀁 | curse | shun? ⇔ schimpfen  
 𓊹 𓌨 | curse  
@@ -13,3 +13,6 @@
 𓋴 𓐍 𓏏 𓌦 𓂡 | snare | Schlinge™  
 𓋴 𓐍 𓏏 𓌦 𓂡 | snare | scurta > cursă ⇔ Kreis circle  
 𓋴 𓐍 𓏏 𓌦 𓂡 | snare | [[𓍶]] SchnUr/Schnörkel 𓍲𓈖𓏌𓅱𓍶  
+
+𒄯𒋢 	mur-su 	disease, illness [[𓏱]] (sic)
+𒄯𒋢 	•cur-su •curse 

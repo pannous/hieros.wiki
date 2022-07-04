@@ -1,4 +1,4 @@
-# 𒇥 phyto botany biota 𒋾 bionta? 本 běn{ter} plant
+# 𒇥 phyto botany biota 𒋾 bionta? 本 běn{ter} plant  
 
 𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota  
 
@@ -35,23 +35,23 @@ Definative reanalysis between
 
 𓅘 𓎛 𓃀 𓏏 𓆰 herbs / phyto [𓆰](𓆰)  
 
-# Band 本 [[plant]]
+# Band 本 [[plant]]  
 𓊹 𓏜 | god's book | Banter ⇔ der Band [[bind]] 𓃀 𓏏 𓎱  
 𓎛 𓃀 𓏏 𓎱 𓍼 | ritual book | HGebet! ≠ 𓃀𓃀 bible  
 𓎲 𓏏 𓏛 | ritual book | ← 𓃀 𓏏 𓎱 => fest passat…  
 
-# bud > wood
+# bud > wood  
 𒇥 bu4 “wood”  
 
 
-padule (Italian)  Romanian pădure palūs, palūdem *pëýll, *pëdyll “forest, wood”  <> phyto
+padule (Italian)  Romanian pădure palūs, palūdem *pëýll, *pëdyll “forest, wood”  ⇔ phyto  
 
-pelkė “marsh” connected?
+pelkė “marsh” connected?  
 
-palūs palūdis  swamp, marsh, morass, bog, fen, pool
+palūs palūdis  swamp, marsh, morass, bog, fen, pool  
 
-πηλός pēlós, “mud, earth, clay”
+πηλός pēlós, “mud, earth, clay”  
 
-pelce “puddle” Lithuanian 
+pelce “puddle” Lithuanian  
 
-पल्वल palvala, “pool, pond”  𓊪   
+पल्वल palvala, “pool, pond”  𓊪  

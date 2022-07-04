@@ -4,7 +4,7 @@
 [[𒎕]] PIR •pyro ⇔ 𒌓 BABBAR [[bright]]  
 
 
-# Tűz Pyro
+# Tűz Pyro  
 𒁲𒉺𒊒 	di-pa-ru  
 𒁲𒉺𒊒 	torch  
 
@@ -23,8 +23,8 @@ Caucasian Hungarian Manchu Dravidian
 Tűz > தீ thee   തീ t̪iː => tee chai? ⇔ ot hot 火 (p)huǒt thài-iông = SUN  
 
 
-# charm
-𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  [[doubling]]
+# charm  
+𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  [[doubling]]  
 
 Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma) < péh₂wr̥  
 Proto-Indo-European *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti) ⇔ fire  
@@ -42,18 +42,18 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 𓎡 𓎛 𓄿 𓏐 	| a meal | אֹכֶל ᶜókhel √cook carne comida ჭამა č̣ama 餐 cān  
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 
-𒄫 KIR⁴ kiln culīna “kitchen”  *kokʷlīna kokeln 
+𒄫 KIR⁴ kiln culīna “kitchen”  *kokʷlīna kokeln  
 
-𒃲𒃲𒇻 	qal-qal-lu •kokeln köchern cook “burn, to roast” <> char
+𒃲𒃲𒇻 	qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
 
-𓆓 𓂝 char/coal
+𓆓 𓂝 char/coal  
 
-𓆓 𓂝 𓃀 𓏏 𓈒 𓏥 | charcoal, soot | ϫⲉⲃⲥ coal
-𓆓 𓂝 𓌠 𓃀 | coal-black |
-𓆓 𓂝 𓏏 𓐎 𓏥 | vein (of ore) | žílat , žilka / slot > soot
+𓆓 𓂝 𓃀 𓏏 𓈒 𓏥 | charcoal, soot | ϫⲉⲃⲥ coal  
+𓆓 𓂝 𓌠 𓃀 | coal-black |  
+𓆓 𓂝 𓏏 𓐎 𓏥 | vein (of ore) | žílat , žilka / slot > soot  
 
-charcoal was a main trade item in wood deplored centers, as it carries a much higer energy per weight ratio and can thus be brought much more easily from the periferal.
+charcoal was a main trade item in wood deplored centers, as it carries a much higer energy per weight ratio and can thus be brought much more easily from the periferal.  
 
-𒄫𒈤𒄷 	kir-maḫ-ḫu
-𒄫𒈤𒄷 	kiln, large oven
+𒄫𒈤𒄷 	kir-maḫ-ḫu  
+𒄫𒈤𒄷 	kiln, large oven  
 

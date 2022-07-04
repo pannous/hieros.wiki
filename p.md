@@ -6,9 +6,9 @@
 
 [[հ]]  
 
-[[𓊹]] ⲫⲛⲟⲩϯ
+[[𓊹]] ⲫⲛⲟⲩϯ  
 
-[[𒌒]]
+[[𒌒]]  
 
 sound | sign | meaning  
 --|------|--------  
@@ -31,7 +31,7 @@ PEŠ6	| [[𒆓]] | 1. fish 2. KAD : gather
 PEŠ13	| [[𒊴]] | ŠA×TUR  
 PI	| [[𒉿]] | lip ⇔ 𐬀𐬞 ap < αββο  < 𒉿𒀀𒋻 ⋍ 𓎛 𓃀 𓃀 𓏏 𓈗 [[💧]]  
 PI4	| [[𒅗]] | person pe.raš / parle  
-PU3	| [[𒅤]] | bù=PÙ pheme π.mouth 𒂖 𓊪
+PU3	| [[𒅤]] | bù=PÙ pheme π.mouth 𒂖 𓊪  
 PIL	| [[𒉈]] | pyro : fire  
 PIR2	| [[𒎕]] |  vier 4 𒄷𒎕 Viecher : birds & flatter-vieh  
 PIRIG	| [[𒊊]] | bear  

@@ -2,11 +2,11 @@
 
 πετεινόν **piteri** ɸatar പറവ  పిట్ట (piṭṭa®) putnys Puten Puter [bird](bird) 𓊪[Tier](Tier)  
 
-# Tier
+# Tier  
 𓅂 tyw طير (ṭīr) ܛܝܪܐ (ṭayrâ) طَائِر (ṭāʾir) тиртя (tirtya) 鳥 とり tori  [Tier](Tier) = bird >  
 tɕiau चिड़िया (ciṛiyā)  鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu > guirá madár  
 
-𒄑𒋢𒊒 	is'su-ru “bird” ge-Tier at'Tier as'Syr
+𒄑𒋢𒊒 	is'su-ru “bird” ge-Tier at'Tier as'Syr  
 
 
 see [Bard](Ba) / [Musen](Musen) 🎶 [[𒄷]] 🎝  

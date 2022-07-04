@@ -1,6 +1,6 @@
-hier hiero < gero ~ grey
+hier hiero < gero ⋍ grey  
 
-todo : merge hier hiero
+todo : merge hier hiero  
 
 𓇋 𓄿 𓅱 𓀀||old man|hieren(er)  
 𓇋 𓄿 𓅱 𓏏 𓀗||old age|hierwos  
@@ -24,6 +24,6 @@ vs
 𓍿 𓈖 𓇋 𓀘||old man|  
 𓍿 𓈖 𓇋 𓀘||old man, elder|δyni / ⇔ cyniker, gonie  
 
-𒄯𒁀𒋗 	ḫur-baʳ-šu | hoar frost | PIE *prews- 
+𒄯𒁀𒋗 	ḫur-baʳ-šu | hoar frost | PIE *prews-  
 
-From Middle English hor, hore, from Old English hār (“hoar, hoary, grey, old”), from Proto-Germanic *hairaz (“grey”), from Proto-Indo-European *(s)ḱeh₃- (“grey, dark”). Cognate with German hehr (“noble, sublime”), Herr (“sir, gentleman”), Scottish Gaelic ciar (“dusky”), and Russian се́рый (séryj, “grey”). 
+From Middle English hor, hore, from Old English hār (“hoar, hoary, grey, old”), from Proto-Germanic *hairaz (“grey”), from Proto-Indo-European *(s)ḱeh₃- (“grey, dark”). Cognate with German hehr (“noble, sublime”), Herr (“sir, gentleman”), Scottish Gaelic ciar (“dusky”), and Russian се́рый (séryj, “grey”).  

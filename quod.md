@@ -1,6 +1,6 @@
-# quod
+# quod  
 
-quote quiz chat
+quote quiz chat  
 
 what which ⇔ [[genitive]] / possessive marker [[que]] [[𓆑]]  
 

@@ -1,4 +1,4 @@
-# grab
+# grab  
 
 [[𓂝]] 𓂥  ⋆Carp ⲕⲁϩ χέρι  
 
@@ -21,7 +21,7 @@ grab ⇔ Kraft
 
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δapht ⇔ perception √*keh₂p- “grab”  κάπτω káptō  
 
-# Gabeln
+# Gabeln  
 [[𓂝]] ⋆Carp ⲕⲁϩ ⇔ 𓂝 χέρι chéri  
 
 [[𒃮]] •Gabeln Celtic *gablā *gʰeh₁bʰ- √[[grab]]  
@@ -29,18 +29,18 @@ grab ⇔ Kraft
 𓂝 𓃀 𓏏 𓉽 | abt | forked staff |  
 [[𒃮]] •Schafsgabe? <?> 𓃀 𓃀 𓏏 𓆰 𓏥 | herb (inula gravedens) |  
 
-# graph <> [[scrape]]
-Gerber = Scratcher ? tanner girder  garbiar curtidor kožar <> בורסקאי bursekai Färber βυρσοδέψης bursodépsēs
+# graph ⇔ [[scrape]]  
+Gerber = Scratcher ? tanner girder  garbiar curtidor kožar ⇔ בורסקאי bursekai Färber βυρσοδέψης bursodépsēs  
 
 
-𒄩𒊏𒊒 	ḫa-ra-ru
-𒄩𒊏𒊒 	deduct, hollow out, to break off, to dig
+𒄩𒊏𒊒 	ḫa-ra-ru  
+𒄩𒊏𒊒 	deduct, hollow out, to break off, to dig  
 
 
-𒄩_𒉡 	ḫa-zan-nu “Hassan” 𓄂 𓂝 𓀀 kḫatzhan  𒅗 zan?
-𒄩_𒉡 	mayor, village headman, a thorny plant
-𒄩_𒉡 	mayor  𓅓 𓂋 [[𓁹]] mir <> “Hussein” Husayn حُسَيْن ḥusayn √sehen ح س ن ḥ-s-n goodness…
-𒄩_𒉡 	ḫa-zan-nu <> Haxen 𓄗 𓇼 𓀭 Ursa Mayor
+𒄩_𒉡 	ḫa-zan-nu “Hassan” 𓄂 𓂝 𓀀 kḫatzhan  𒅗 zan?  
+𒄩_𒉡 	mayor, village headman, a thorny plant  
+𒄩_𒉡 	mayor  𓅓 𓂋 [[𓁹]] mir ⇔ “Hussein” Husayn حُسَيْن ḥusayn √sehen ح س ن ḥ-s-n goodness…  
+𒄩_𒉡 	ḫa-zan-nu ⇔ Haxen 𓄗 𓇼 𓀭 Ursa Mayor  
 
 
 https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/gabulu  

@@ -13,9 +13,9 @@ Early names for this title are:
 𒌋𒌋 •caesar quasir xerxes [[shar]]² (king of kings) ⇔ 𐏎 Ashur  
 ![](https://upload.wikimedia.org/wikipedia/commons/8/8e/Assurbanipal_King_of_Assyria_%28Sumero-Akkadian_and_Neo-Babylonian_scripts%29.jpg)  
 
-𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kursəyā כורסיא  कुर्सी kursī “throne”
-𒄖𒍝 𒇻 	gu-za-lu®  •Kanzler	throne-bearer “Gonzales” 
-𓐍 𓈖 𓇓 𓅱 𓅆 | Khonsuˡ | •Kanzler consultan 
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kursəyā כורסיא  कुर्सी kursī “throne”  
+𒄖𒍝 𒇻 	gu-za-lu®  •Kanzler	throne-bearer “Gonzales”  
+𓐍 𓈖 𓇓 𓅱 𓅆 | Khonsuˡ | •Kanzler consultan  
 
 [[𒌋𒌋]] 20 both Basil [[𒁁]][[𒂖]] Ba'al Boss [[bu]].[sul](sultan) [[Wesir]]  
 

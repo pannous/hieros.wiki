@@ -31,4 +31,4 @@ see [[alpha]] [[cow]] [[taur]]
 𒁍𒇻 	bu-lu  animals, livestock ⇔ poly  
 
 
-βυρσοδέψης bursodépsēs Färber / Gerber!
+βυρσοδέψης bursodépsēs Färber / Gerber!  

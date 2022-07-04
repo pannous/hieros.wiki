@@ -49,7 +49,7 @@ stop 𐎊𐎘𐎁 Kitab : (Buch)Staben
 
 𓊨 sit 𓊍 step stair 𓊎 steig stieg  
 
-residue => rest
+residue => rest  
 
-𒂍 𒋃𒋾 	bit šit-ti : bäud-sit / bath-shit
-𒂍𒋃𒋾 	excrement house
+𒂍 𒋃𒋾 	bit šit-ti : bäud-sit / bath-shit  
+𒂍𒋃𒋾 	excrement house  

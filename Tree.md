@@ -26,7 +26,7 @@
 𓋴𓆭 ssəžžāŧ < taddagt ?  
 𓋴𓆭 asklu < axlijj ?  
 
-# Tree
+# Tree  
 𒌁 TIR/TER tree(s)  
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  
@@ -97,9 +97,9 @@ Mongolian: мод mod > wood 木的
 𒂊𒊑𒉡 	c-re-nautar > cedar  
 𒂊𒊑𒉡 	c-red-nar > cedar  
 
-𒄬𒁍 	ḫal-pu   palūs palūdem [[reverse]] < •parus park > forest
-𒄬𒁍 	forest, frost, ice  # forest ~ frost <> cold
+𒄬𒁍 	ḫal-pu   palūs palūdem [[reverse]] < •parus park > forest  
+𒄬𒁍 	forest, frost, ice  # forest ⋍ frost ⇔ cold  
 
-𒄬𒁍 	ḫal-pu > •gḫalpa > غَابَة ḡāba “forest”  ጫካ
+𒄬𒁍 	ḫal-pu > •gḫalpa > غَابَة ḡāba “forest”  ጫካ  
 
-𒀀𒌁 qištu “forest”
+𒀀𒌁 qištu “forest”  

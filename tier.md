@@ -13,7 +13,7 @@ tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher
 [[𓅂]] tyw طير (ṭīr) ܛܝܪܐ (ṭayrâ) طَائِر (ṭāʾir) тиртя (tirtya) 鳥 とり tori Tier = bird >  
 tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu 驼 tuo(r) chirp  
 
-𒄑𒋢𒊒 	is'su-ru “bird” ge-Tier at'Tier as'Syr <> 𓅭𓇳 sœur
+𒄑𒋢𒊒 	is'su-ru “bird” ge-Tier at'Tier as'Syr ⇔ 𓅭𓇳 sœur  
 
 𓄿 𓊪 𓂧 𓅬 | duck, bird | arbid > bird avis #apd optero [[𓆃]] [[𓇋]] [[π]]ṭīr !  
 𓄿 𓊪 𓂧 𓅬 | duck, bird |  Apit > [[avis]] ዖፍ (ʿof) עוף \ עוֹף 𓄿𓅮 !  

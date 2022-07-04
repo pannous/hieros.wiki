@@ -60,7 +60,7 @@ part ⇨ separate  𓉐 ⇨ 𓏙 𓉐 𓂋 𓂻 depart
 part ⇨ separate Sparte Spalt 𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vulva)  | shphat الشفة AR ⇔ Scheide [[𓄞]]𓂧𓊌  
 part ⇨ depart 𓍼 𓂻  
 part ⇨ fruit 𓍁𓈓𓏯𓌾𓏥  
-βαρύς barús, “heavy” => s'bar schwer *swer- “heavy, grave, serious”  <> super ?
+βαρύς barús, “heavy” => s'bar schwer *swer- “heavy, grave, serious”  ⇔ super ?  
 pierce ⇨ spear  
 blade ⇨ split, spalt 𓋴 𓆑 𓏏 𓌪 sword Sebel™  
 Beil балта balta 𓌏  ⇨ spalt  
@@ -190,11 +190,11 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓏏 𓎡 𓈖 𓂻 | cause to approach, induct (into), cut short, bring on (doom), execute (judgements) | (voll)strecken  
 𓋴 𓐪 𓂧 𓈒 𓀨 | cause to build | s'parta s'builda  
 
-### Egyptian causative forms without known correspondance:
+### Egyptian causative forms without known correspondance:  
 𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  shine?  
 𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?  
 
-### Coptic prefixes
+### Coptic prefixes  
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  

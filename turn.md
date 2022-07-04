@@ -13,7 +13,7 @@
 𒁹 dash turned  
 𒀹 DIŠ [tenû](tenu) 𒀺  
 
-𒌉𒊒 tur-ru return (a favor …)
+𒌉𒊒 tur-ru return (a favor …)  
 
 turn ⇔ [[churn]]  
 

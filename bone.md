@@ -12,7 +12,7 @@
 𓈎 𓋴 𓌟 **ⲕⲁⲥ** = Кость ⇔ Csont ⇔ süňk?  
 𓈎 𓋴 𓌟 **ⲕⲁⲥ**[[ma]] > عَظْم ʿaẓm, “bone” 𓊃𓊪𓄻  
 
-𓈎 𓋴 𓌟 ⲕⲁⲥ <> 𒄑𒋗 	giš-šu  hip-bone
+𓈎 𓋴 𓌟 ⲕⲁⲥ ⇔ 𒄑𒋗 	giš-šu  hip-bone  
 
 ⇔ ⲁⲕⲟⲛⲏ 	 🇬🇷 f. whetstone, bone ?  
 

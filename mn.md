@@ -1,4 +1,4 @@
-𓏠𓈖
+𓏠𓈖  
 
 n ⇔ m is a frequent [[sound change]]  
 

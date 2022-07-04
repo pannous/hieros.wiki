@@ -11,9 +11,9 @@ magaling great
 
 [me](ma)[[gal]]o vs [pi](不)colo ?  
 
-מהיר mahír quick
+מהיר mahír quick  
 
-𒈤𒄷 maḫ-ḫu in
+𒈤𒄷 maḫ-ḫu in  
 
-𒄫𒈤𒄷   kir-maḫ-ḫu
-𒄫𒈤𒄷   kiln, large oven
+𒄫𒈤𒄷   kir-maḫ-ḫu  
+𒄫𒈤𒄷   kiln, large oven  

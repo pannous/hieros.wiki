@@ -16,15 +16,15 @@
 𓋭 𓅿 | neck | 𓋭 sama 𓊃 ⋍ 𓅿 swan !!  
 
 𐀵-𐀨-𐀐	to-ra-ke	thorax > throat  
-𒄘 𒆪 	tik-ku •tir'ku thorax
-𒄘𒆪 	neck <> think?
+𒄘 𒆪 	tik-ku •tir'ku thorax  
+𒄘𒆪 	neck ⇔ think?  
 
 ⲕⲓⲑⲁⲣⲁ , ⲕⲩⲑⲁⲣⲁ 	 🇬🇷 f. lyre, thorax •cⲑara ⇔ •ćoraç :  
 
-# Gurgel
+# Gurgel  
 𓐍 𓐍 𓄈 | neck, throat | gurgel +++ ⇔ 𓐍𓂝𓅓𓏲𓄈𓄹 גָּרוֹן garon *geromino гъ̀рло गला galā gueille gorge  
 
-𒄘𒆪 	•gù-ku Gurkel “neck”
+𒄘𒆪 	•gù-ku Gurkel “neck”  
 
 gù/KA 𒄘 Gurgel кърга  𓐍 𓐍 𓄈 (throat/neck)  
 gù/KA 𒄘 Kehle  
@@ -35,10 +35,10 @@ gù/KA 𒄘 kou 口 cổ  คอ  khɔɔ gogae
 gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծրակ  čɔčɾɑk (nape of neck)  
 
 𐀵-𐀨-𐀐	to-ra-ke	thorax > throat  
-𒄘𒆪 	•tir'ku thorax “neck”
-𒄘𒆪 	tik-ku “neck” (sic) <> think?
+𒄘𒆪 	•tir'ku thorax “neck”  
+𒄘𒆪 	tik-ku “neck” (sic) ⇔ think?  
 
-# other
+# other  
 
 𓎝 𓎛 | necklace | wickel  
 𓎝 𓎛 𓏲 𓆰 | wreath, garland, necklace |  

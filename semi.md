@@ -6,7 +6,7 @@
 𓄡 tommy vs 𓄡 𓏏 𓏤 body [com](com)e 𓄡 𓅓 𓂝 𓂻  
 vs  
 
-𒄷𒄭𒋫𒌅 	mut-ta-tu mitte “middle, half”
+𒄷𒄭𒋫𒌅 	mut-ta-tu mitte “middle, half”  
 
 scrotum / corpus 𓈎 𓄿 𓃀 𓄲 𓈇 (interior)  
 

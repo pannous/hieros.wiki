@@ -41,6 +41,6 @@ Semit @ [[swamp]] שׁ־ו־ם š-w-m 𓋴 𓇐 𓅓
 𓈙 𓅓 𓏏 | mother-in-law | Shem ⇔ Semit ?  
 
 
-𓋴 𓌫 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ <> Schnitt
-𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ Semit √wit
+𓋴 𓌫 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ ⇔ Schnitt  
+𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ Semit √wit  
 

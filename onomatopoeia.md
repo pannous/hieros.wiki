@@ -1,8 +1,8 @@
-# onomatopoeia
+# onomatopoeia  
 
-The question of onomatopoeia is near orthogonal to the question of relatedness: 
+The question of onomatopoeia is near orthogonal to the question of relatedness:  
 
-scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root *(s)ker “to cut” <> scrape [[script]] …
+scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root *(s)ker “to cut” ⇔ scrape [[script]] …  
 
 There are hundreds of plausibile sounds connected to entities. If the whole planet uses different sounds to describe an object and (as an example) two neigboring languages use “pop” there is a high chance that these two “pop” are related, onomatopoetic or not.  
 
@@ -17,4 +17,4 @@ wolf (whoul.[fair](fair))
 
 https://en.m.wikipedia.org/wiki/Bouba/kiki_effect  
 
-squabble •s'quabble ~ quarrel
+squabble •s'quabble ⋍ quarrel  

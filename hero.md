@@ -7,9 +7,9 @@
 [[𓀪]] [[Ger]]os at [cir](kur)cus  
 [Heraldry](stamp)  
 
-𒃼𒁺 qar-du gerade Garde heroic guard !
+𒃼𒁺 qar-du gerade Garde heroic guard !  
 
-𒃼𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior
+𒃼𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  
 
 
 𔐃 Netz-Rock-Mann (netted-shirt-shaman/deity) 𔐃  

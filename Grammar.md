@@ -13,7 +13,7 @@ Verb suffixes [[𓏏]] -tu -[[do]] [[𓂻]] -ir  [[𓉐]]𓏏𓂻  partir (to pa
 
 [[Verbs]] conjugation past+passive  [[𓅱]] **-w** [[𓈖]] **-n** : see-saw-seen  
 [[Verbs]] conjugation past+passive  [[𓏏]] **-t** -ed : walk-walked [[𓍿]] cover-covered 𓎛𓃀𓋳𓍿  
-[[Past]] / passive markers -ed -en [[𓏏]] [[𓈖]] 𒁲 𒅔 :  𒋫 𒀜 𒋫 𒁲 𒅔 ta-at-ta-di-in donated た -ta   
+[[Past]] / passive markers -ed -en [[𓏏]] [[𓈖]] 𒁲 𒅔 :  𒋫 𒀜 𒋫 𒁲 𒅔 ta-at-ta-di-in donated た -ta  
 [[Nouns]] and [[Determinants]] [[𓏛]]  
 [[Quantors]] 𓎡[[𓎟]]kAlle 𓇋𓈖 ∃n/ein [[𓃹]]san [[𓂜]]non/null/not [[𓆈]]𓏥exa many[[𓏠]]  
 [[Numbers]] 𓈋[[dual]] **-di** 𓏮 = 𓍘𓇋 twi𓈇 3. 𓐍𓏏 cird 4. 𓆑𓂧𓅱четꙑр 6 𓋴𓇋𓋴 sis 7 𓋴𓆑𓎛𓅱 sevhen […](Numbers)  

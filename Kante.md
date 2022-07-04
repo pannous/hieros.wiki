@@ -1,4 +1,4 @@
-[[𓂝]] Kante > [[Hand]] quant count quaddel 𒂠 ḫun™ 
+[[𓂝]] Kante > [[Hand]] quant count quaddel 𒂠 ḫun™  
 
 𓈎 𓈖 [[𓊋]] ⋍ [[𒂅]] chin ⇔ EcKen [[𓂝]] Kante  
 
@@ -13,12 +13,12 @@ HAND 汉汗 < KANTE > 𒂵𒋾 qá-ti Quaddeln
 HAND 汉汗 < KANTE > kàn 看 gani ku.kan gucken  
 HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त hásta < *ȷ́ʰásta *ǵʰés-to- Geste  
 
-𒋡𒌅 	qa-tu 	hand, end, to come to an end, finish
+𒋡𒌅 	qa-tu 	hand, end, to come to an end, finish  
 
 𓈖 𓎡 𓈖 𓌫 𓏤 | sword | An.Kante 𓎡 𓈖 𓌫 𓏤  
 𓈖 𓎡 𓈖 𓌫 𓏤 | sword | φάςγανα > ᵛankana > 𐀷𐀏𐀙 φᾰ́σγᾰνον phásganon  (⇔ vinci/niki/𐀷𐀏𐀙 wanax (king)  
 𓈖 𓎡 𓈖 𓌫 𓏤 | sword | [mnechana](machete)? ⋍ 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤  ?  
 
-𒂠 EŠ ⋍ [[𒋗]] ŠU  手 shǒu 𐀮 se 𒅆 ši ≠ 𒂠 EŠ ≠ 𒍵 ≠ 𒅖 iš   
-𒂠 ḫun ~ hands in  𒂠𒍪  ḫun-zu 
-𒂠 ḫun ~ [[𓃹]] [[sein]]
+𒂠 EŠ ⋍ [[𒋗]] ŠU  手 shǒu 𐀮 se 𒅆 ši ≠ 𒂠 EŠ ≠ 𒍵 ≠ 𒅖 iš  
+𒂠 ḫun ⋍ hands in  𒂠𒍪  ḫun-zu  
+𒂠 ḫun ⋍ [[𓃹]] [[sein]]  

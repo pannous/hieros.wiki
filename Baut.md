@@ -5,11 +5,11 @@
 [[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
 𒀉𒂦 baut < protect 𒀉𒂦𒅅 ?  
 
-see [[wall]] [[house]]
+see [[wall]] [[house]]  
 
 𒁉𒌅 	bi-tu Baut Beith Bett “house”  
 
-𒄵𒌅 	bir-tu > “fort, castle” baut
+𒄵𒌅 	bir-tu > “fort, castle” baut  
 
 阝𠂤十 阜 ⻕⻖ Furt Fort [[Baut]] [[Beith]] [[Bett]] ⇔ abode  
 𓃀 𓏏 𓈇 𓊅 Baut > Hut 𓉗 𓉔  
@@ -44,8 +44,8 @@ abode ⇔ pán 𓎟 Gebieter, potentate, master of a household (lord laird ल�
 Father patrón patriarch δεσπότης despótēs ⇔[[DOM]] дом dóm …  dono  
 húsbóndi husbond poon Hausherr  𐍆𐍂𐌰𐌿𐌾𐌰 ⇔ сто́пан stópan ?  
 
-𒂍𒆪𒄯𒊑 	bit ku-mur-re  Bett-Kammer 𓉐 𓉔
-𒂍𒆪𒄯𒊑 	storehouse 
+𒂍𒆪𒄯𒊑 	bit ku-mur-re  Bett-Kammer 𓉐 𓉔  
+𒂍𒆪𒄯𒊑 	storehouse  
 
-𒂍𒋃𒋾 	bit šit-ti : bäud-sit / bath-shit  𓉐 𓅱 𓊃 𓈙 𓏏 𓂺 𓈗 𓐎 𓏥 
-𒂍𒋃𒋾 	excrement house
+𒂍𒋃𒋾 	bit šit-ti : bäud-sit / bath-shit  𓉐 𓅱 𓊃 𓈙 𓏏 𓂺 𓈗 𓐎 𓏥  
+𒂍𒋃𒋾 	excrement house  

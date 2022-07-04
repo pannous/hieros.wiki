@@ -45,7 +45,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 𓋴 [[𓎝]] SYN / [[SYM]] ?  
 [[𓍲]] #sni syn ⇔ sys 𓍱 #šs 𓊃  
 
-[[𒄣]] KUM QUM GUM 𓊃 𓍿 𓎀 string, thread <> cord [[com]] 𓋭 
+[[𒄣]] KUM QUM GUM 𓊃 𓍿 𓎀 string, thread ⇔ cord [[com]] 𓋭  
 [[𒄯]]   KÍN [[con]] [[comme]] :  same, like  
 [[𒁶]]  GIM KIM √com kin!  
 [[𒃶]] KÁM [[com]] GAN KAN ḫé 𒃶  
@@ -178,10 +178,10 @@ kъ(n) to, towards √con [[com]]
 
 𒂊𒈬  ᵏe-mu חָם khám ʱe-mu حَم ḥam חמא  father-in-law  ⇔ [[com]] Heim-Vater?  
 
-𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ 𒀉𒁀𒊒 ᵐit-ba-ru 𓅓 𓋴 𓁒 𓀀  ⲙⲉⲧϣⲫⲏⲣ  +++
+𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ 𒀉𒁀𒊒 ᵐit-ba-ru 𓅓 𓋴 𓁒 𓀀  ⲙⲉⲧϣⲫⲏⲣ  +++  
 
-𒄩𒈠𒈬 	ḫa-ma-mu √com / sammeln shromáždit koguma safna συνάγω synago < syma ∑ 集める atsumeru assemble 
-𒄩𒈠𒈬 	collect, to gather
+𒄩𒈠𒈬 	ḫa-ma-mu √com / sammeln shromáždit koguma safna συνάγω synago < syma ∑ 集める atsumeru assemble  
+𒄩𒈠𒈬 	collect, to gather  
 
-𓋴 𓌫 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ <> Schnitt
-𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ Semit √wit sym:with ⲱⲓⲧ < Wart < Guard > guide
+𓋴 𓌫 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ ⇔ Schnitt  
+𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ Semit √wit sym:with ⲱⲓⲧ < Wart < Guard > guide  

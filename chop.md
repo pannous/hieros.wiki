@@ -30,5 +30,5 @@ Semitic *katab- "to prick, cut, scratch, scrape", secondary: kitab
 𓋴 𓂓 𓄿 𓍁 𓂝 | cultivate, plough | scar -plough charrue “plough” +++ (𓍁=prui:fruit)  
 
 
-𒄩𒋗 	ḫa-šu •crush
-𒄩𒋗 	crush, chop
+𒄩𒋗 	ḫa-šu •crush  
+𒄩𒋗 	crush, chop  

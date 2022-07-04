@@ -16,7 +16,7 @@
 
 𒃶 qan “[[cane]]” in   𒃶𒊭𒆷𒇻  qan ša-la-lu  a reed [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]]  
 
-𒃶𒁾𒉿 qan ṭup-pi cane-tip “pen” 钢笔 gāngbǐ
+𒃶𒁾𒉿 qan ṭup-pi cane-tip “pen” 钢笔 gāngbǐ  
 
 
 𓈖 𓃀 [[𓆰]] bang/bhańga/mang 麻 ma mariuana  
@@ -44,4 +44,4 @@ The m/n component is now unfamiliar in words such as thread or [[cord]], only in
 𓈎 𓈖 | mat | κάνης kánēs √cane  
 
 
-𒄩𒈾𒁍 	ḫa-na-bu 	flourish, to sprout •con.phyt
+𒄩𒈾𒁍 	ḫa-na-bu 	flourish, to sprout •con.phyt  

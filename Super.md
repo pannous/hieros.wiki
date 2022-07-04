@@ -2,7 +2,7 @@
 
 [[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-  
 
-# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob
+# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob  
 
 𒋗𒌒𒁉𒌍𒊭𒀸 šu-up-pé-eš-ša-aš supreme  
 𒀀𒊓𒁍 	a-sa-bu | increase, to add  
@@ -67,4 +67,4 @@ Jumper Jumbo < •TCMPAR
 𒆷𒇻 	la-lu  
 𒆷𒇻 	exuberance, plenty  
 
-βαρύς barús, “heavy” => s'bar > *swer- “heavy, grave, serious” schwer <> super ?
+βαρύς barús, “heavy” => s'bar > *swer- “heavy, grave, serious” schwer ⇔ super ?  

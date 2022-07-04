@@ -1,4 +1,4 @@
-# front
+# front  
 
 𓄂 𓏏 𓏤 [[head]] határ / front < [[panther]] pronto  > [[proto]]  
 
@@ -8,7 +8,7 @@
 𒁍𒌅 	pu-tu “front”  
 𒁍𒌅 	forehead, brow ⇔ [[proto]]  
 
-# [[π]]𓂋 [[π]]rund ⇔ front pu[[ma]] [[bu]][mund](mouth) ⇔
+# [[π]]𓂋 [[π]]rund ⇔ front pu[[ma]] [[bu]][mund](mouth) ⇔  
 
 𒁍𒉡 	bu-nu | face | ponem @Dutch from  Yiddish פּנים ponem, “face”  
 𒁍𒉡 	bu-nu | face | ⲡⲣⲟⲥⲟⲡⲟⲛ prosopon pro.[schopf](cop)  

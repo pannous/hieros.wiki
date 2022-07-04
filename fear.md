@@ -1,22 +1,22 @@
-# fear
+# fear  
 
 𒁄𒄩 pal-ḫa peur fear 怕 pà(hai)  
 
 𒁍 𒈛 𒌅 	pu-luḫ-tu •Flucht < •Furcht  
 𒁍𒈛𒌅 	fear(someness) ⇔ beast 𒁍𒇻 	•puᵏ-ru  
 
-𒄯 𒁀 𒋗 ḫur-ba-šu | [[horror]] fear 
-𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost 
-𓎛  𓁷 𓂋 ḫair-ob-arse | horror / fear / terror / dread
+𒄯 𒁀 𒋗 ḫur-ba-šu | [[horror]] fear  
+𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost  
+𓎛  𓁷 𓂋 ḫair-ob-arse | horror / fear / terror / dread  
 
-𒄯 𒁀 𒋗 	ˢḫur-ba-šu  | 𓋴 𓂋 𓅾 | fear
-𒄯 𒁀 𒋗 	ᵍḫur-ba-šu  | 𓋴 𓂋 𓅾 | Graus
+𒄯 𒁀 𒋗 	ˢḫur-ba-šu  | 𓋴 𓂋 𓅾 | fear  
+𒄯 𒁀 𒋗 	ᵍḫur-ba-šu  | 𓋴 𓂋 𓅾 | Graus  
 
 𓋴 𓂋 𓅾 Graus <  
 𓋴 𓂋 𓅾 gorky qorxu ҡурҡыу *kork@Turk ⇔ [[Kerker]] [𓂓](𓂓)[[𓊖]]  
 𓋴 𓂋 𓅾 ჴერლʻომ qerlʻom  
 𓋴 𓂋 𓅾 кхера   qērə  
-𓋴 𓂋 𓅾 tsoro @ Hausa +++
+𓋴 𓂋 𓅾 tsoro @ Hausa +++  
 
 𓅾 𓏏 𓏤  kṣuḍ ϩⲟϯ, (ⲉⲣ) ϩⲟⲧⲉ ggʷd ⇔ Ganter [[goose]].the  
 

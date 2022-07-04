@@ -5,7 +5,7 @@
 
 𓋴 𓍏 𓃀 𓄿 𓏜 | open, reveal (oneself) |  separate > sprechen? ++?  
 
-𓋴 𓐟 𓄿 𓏏 𓊅 | wall | separate
+𓋴 𓐟 𓄿 𓏏 𓊅 | wall | separate  
 
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel < ha.safár סָפַר  
 sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎 separte סָפַר safár “count”  

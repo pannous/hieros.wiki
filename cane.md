@@ -4,11 +4,11 @@ Letter 𒄀 GIᵒⁿ like
 
 [[𒄀]][[𒈾]] gi.na QANÛ cane [[cannabis]] (wegen phyth fish נפש)  
 
-𒋡 𒉡  qa-nu  cane, reed, an insect (moth?)
+𒋡 𒉡  qa-nu  cane, reed, an insect (moth?)  
 
 𒃶 qan “[[cane]]” in   𒃶𒊭𒆷𒇻  qan ša-la-lu  a reed [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]]  
 
-𒃶𒁾𒉿 qan ṭup-pi cane-tip “pen” 钢笔 gāngbǐ
+𒃶𒁾𒉿 qan ṭup-pi cane-tip “pen” 钢笔 gāngbǐ  
 𒄀 𒁾𒉿 Griffel@[[tablet]] : graphical stylus  
 
 → Aramaic: קַנְיָא / ܩܢܝܐ (qanyā)  

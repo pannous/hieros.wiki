@@ -1,8 +1,8 @@
 [[𒁇]] BAR [[𓃀]]  
 
-[[bear]] √baryo weight < •barght <> embark [[port]] *weǵʰ- “to move; pull; draw; drive” 
+[[bear]] √baryo weight < •barght ⇔ embark [[port]] *weǵʰ- “to move; pull; draw; drive”  
 
-βαρύς barús “heavy” => s'bar schwer *swer- “heavy, grave, serious”  <> super ?
+βαρύς barús “heavy” => s'bar schwer *swer- “heavy, grave, serious”  ⇔ super ?  
 
 
 𓃀 [balance](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
@@ -12,8 +12,8 @@
 -bar able  
 
 
-𒄷𒇧𒇻 	ḫu-bul-lu >  obolus ὀβελός obelós ὀβολός obolós obligation 
-𒄷𒇧𒇻 	debt
+𒄷𒇧𒇻 	ḫu-bul-lu >  obolus ὀβελός obelós ὀβολός obolós obligation  
+𒄷𒇧𒇻 	debt  
 
 
  2551  PIE *bʰértis bear, burden, Russian бремя (bremja) ("burden"), брать (bratʹ) ("to take"), Sanskrit भृति (bhṛti, “carrying”, derivative of *bʰer-, whence also Latin ferō “bring, carry”.  
@@ -22,6 +22,6 @@
  2554  brute:force brute:Schwer:Brutto ↔ Berg?  
  2555  Preis $ ↔ Rand $  
 
- βρέμω brémō  *bʰrem- fremō  bremen breme “famous; tempestuous”  roar (of waves) clash (of arms) shout, rage (of men)
+ βρέμω brémō  *bʰrem- fremō  bremen breme “famous; tempestuous”  roar (of waves) clash (of arms) shout, rage (of men)  
 
- ὑψιβρεμέτης hupsibremétēs the high-thundering one (epithet of Zeus)
+ ὑψιβρεμέτης hupsibremétēs the high-thundering one (epithet of Zeus)  

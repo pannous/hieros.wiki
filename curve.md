@@ -1,4 +1,4 @@
-# curve ⇔ [[circle]] [[kur]][[beith]]
+# curve ⇔ [[circle]] [[kur]][[beith]]  
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
@@ -20,7 +20,7 @@
 𓆞 𓄿 𓃀 𓌳 𓂢 |crooked | PIE *gʰeub ġēap gaubti gaboj cramp < krump *krumbᵃᶻ *strambᵃᶻ gebogen  
 
 
-𒄣𒊒 quᵖru  curve
-𒄣𒊒 qu-ruᵇ curve  чӏакъв č'aq'w
+𒄣𒊒 quᵖru  curve  
+𒄣𒊒 qu-ruᵇ curve  чӏакъв č'aq'w  
 
 

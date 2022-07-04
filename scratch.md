@@ -1,6 +1,6 @@
-scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root *(s)ker “to cut” 
+scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root *(s)ker “to cut”  
 
-[[scrit]] [[script]][[scrape]] graphit  kratta “to rake” kratzen scar   
+[[scrit]] [[script]][[scrape]] graphit  kratta “to rake” kratzen scar  
 
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | grate+++ > [[cut]] grabar grábháil scrape < graphit [p already lost !]  
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | kaivertaa  
@@ -15,8 +15,8 @@ scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root 
 𒂊𒆠𒆪 	e-ke-ku •ᵍ-kar-çu  
 𒂊𒆠𒆪 	to scratch  
 
-𒄭𒊑𒌅 	ḫi-ri-tu <> scratch
-𒄭𒊑𒌅 	an ornament, channel, ditch
-<>
-𒄭𒊒 	ḫe-ruᵛ carve
-𒄭𒊒 	to dig
+𒄭𒊑𒌅 	ḫi-ri-tu ⇔ scratch  
+𒄭𒊑𒌅 	an ornament, channel, ditch  
+⇔  
+𒄭𒊒 	ḫe-ruᵛ carve  
+𒄭𒊒 	to dig  

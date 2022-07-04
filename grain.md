@@ -17,5 +17,5 @@ Dagan 𒀭𒁕[[𒃶]] Deo Grain, GAN, KAN ḫé 𒃶
 𐀯-𐁀-𐀫	si-a2-ro		•fat hogs ⇔ σίαλος (Iliad XXI 363+)  
 𐀯-𐀀-𐀫	si-a-ro	Säue	porks  
 
-𒋡𒊑𒌅 	qa-ri-tu ~ grain …
-𒋡𒊑𒌅 	grain-store
+𒋡𒊑𒌅 	qa-ri-tu ⋍ grain …  
+𒋡𒊑𒌅 	grain-store  

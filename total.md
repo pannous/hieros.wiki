@@ -5,7 +5,7 @@
 𒁕𒀜𒈪 da-ad-mi  
 𒁕𒄉𒈨 da-ád-me  
 
-[[𓇥]]𓂋 ḏ#ḏr totar > total
+[[𓇥]]𓂋 ḏ#ḏr totar > total  
 
 𒃻𒊒𒌨 [[𒆗]] 𒁕𒄉𒈨  
 šá-ru-ur kal da-ád-me  

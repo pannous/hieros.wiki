@@ -1,6 +1,6 @@
 [[𓋞]] [𓋟](𓋟)  
 
-𓈖 𓋞 𓃀 𓈉 •Nubia ⇔ Libya/Lybia Λιβύη Libúē  ሊቢያ 𐤋𐤁𐤉   
+𓈖 𓋞 𓃀 𓈉 •Nubia ⇔ Libya/Lybia Λιβύη Libúē  ሊቢያ 𐤋𐤁𐤉  
 
 𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
 𓈖 [[𓅘]] 𓎛 𓀏 | [[Negro]] | Nubian  

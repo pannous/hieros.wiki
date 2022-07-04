@@ -10,11 +10,11 @@
 𓎡 𓎛 𓄿 𓏐 	| a meal | אֹכֶל ᶜókhel √cook carne comida ჭამა č̣ama 餐 cān  
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 
-𒃲𒃲𒇻 	qal-qal-lu •kokeln köchern cook “burn, to roast” <> char
+𒃲𒃲𒇻 	qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
 
 口 кхалла  qəlːə Kehle: كل kal אָכַל occul 𓁹 গেলা gela : 𓅨 [[swallow]] gulp голта 𓋴𓅨𓂋  
 口-लेना kǒu-lenā खाना khānā kaon [[carne]] 𓊔 ખાવું khāvũ kauen 𓃖 𓏳  
 𒀀𒅗𒇻 	a-ka-lu  bread, food, loaf, to eat  
 
 
-𓐍 [[𓎡]] Korb 🗑 🧺
+𓐍 [[𓎡]] Korb 🗑 🧺  

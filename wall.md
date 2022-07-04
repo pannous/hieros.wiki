@@ -1,39 +1,39 @@
-𓊋 𒌷 𒁁
+𓊋 𒌷 𒁁  
 𓉕  
-𓈋 dívál দেৱাল dewal “wall”
-𓊆 𓏤  wall 
-𓉨
-𓉧
-𓊅 𒂦
-𓊅 bauᵃˡ > wall > hall 𓉔
-𓊅 baut > պատ pat “wall” <> pit
-𓊊 bauᵒⁿ пен pen “wall” [[bend]]
-𓉐 part > barı বেৰ ber “wall”
-𓉐 part > պատ pat “wall” > beith > 
-𓉔 حيط ḥēṭ حيط ḥayṭ ḥīṭ “wall” <> hedge <> hecke
-𓉔 حيط ḥēṭ <> 𓅱 𓂸 𓏏 cazzo
+𓈋 dívál দেৱাল dewal “wall”  
+𓊆 𓏤  wall  
+𓉨  
+𓉧  
+𓊅 𒂦  
+𓊅 bauᵃˡ > wall > hall 𓉔  
+𓊅 baut > պատ pat “wall” ⇔ pit  
+𓊊 bauᵒⁿ пен pen “wall” [[bend]]  
+𓉐 part > barı বেৰ ber “wall”  
+𓉐 part > պատ pat “wall” > beith >  
+𓉔 حيط ḥēṭ حيط ḥayṭ ḥīṭ “wall” ⇔ hedge ⇔ hecke  
+𓉔 حيط ḥēṭ ⇔ 𓅱 𓂸 𓏏 cazzo  
 
-𓇋 𓆛 𓈖 𓃀 𓊅 | wall (a place) | (Ein)Baut/Bauen 𓃀 𓊅 <> 𓇋 𓆛 𓈖 Bunt(barsch)
-𓇋 𓆛 𓈖 𓃀 𓊅 𓂡 | wall of  | 𓇋 𓆛 𓈖 𓊅 ~  Wand <> 𓃀 bhand
+𓇋 𓆛 𓈖 𓃀 𓊅 | wall (a place) | (Ein)Baut/Bauen 𓃀 𓊅 ⇔ 𓇋 𓆛 𓈖 Bunt(barsch)  
+𓇋 𓆛 𓈖 𓃀 𓊅 𓂡 | wall of  | 𓇋 𓆛 𓈖 𓊅 ⋍  Wand ⇔ 𓃀 bhand  
 
-𓇥 𓂋 𓇋 𓏏 𓆱 | wall | corridor
-𓇥 𓂋 𓅱 𓅱 𓈒 | wall | Wehr > wall 
-𓇥 𓂋 𓇋 𓇋 𓏏 𓉐 | hall | Korridor+++ / Währ ⇔ Wallhalla
+𓇥 𓂋 𓇋 𓏏 𓆱 | wall | corridor  
+𓇥 𓂋 𓅱 𓅱 𓈒 | wall | Wehr > wall  
+𓇥 𓂋 𓇋 𓇋 𓏏 𓉐 | hall | Korridor+++ / Währ ⇔ Wallhalla  
 
-𓊅 𓈅 𓏤 | rampart |
+𓊅 𓈅 𓏤 | rampart |  
 
-𒄷𒁄𒇻 	ḫu-bal-lu ballung <> wall
-𒄷𒁄𒇻 	pit, trench
+𒄷𒁄𒇻 	ḫu-bal-lu ballung ⇔ wall  
+𒄷𒁄𒇻 	pit, trench  
 
-𓋴 𓐟 𓄿 𓏏 𓊅 | wall | [[separate]] > part > պատ pat “wall”
-𓋴 𓐟 𓄿 𓏏 𓊅 | wall | [[separate]]
+𓋴 𓐟 𓄿 𓏏 𓊅 | wall | [[separate]] > part > պատ pat “wall”  
+𓋴 𓐟 𓄿 𓏏 𓊅 | wall | [[separate]]  
 
-𓏠 𓈖 Mauern mur “wall”
-𓅱 𓂸 𓏏 𓏮 𓌙 𓌙 𓉐 | thick wall | > حيط ḥēṭ
-𓅱 𓂸 𓏏 𓏏 𓌙 𓌙 | thick wall | Maurt <> Mörtel, moot  
+𓏠 𓈖 Mauern mur “wall”  
+𓅱 𓂸 𓏏 𓏮 𓌙 𓌙 𓉐 | thick wall | > حيط ḥēṭ  
+𓅱 𓂸 𓏏 𓏏 𓌙 𓌙 | thick wall | Maurt ⇔ Mörtel, moot  
 
-𓋴 𓆓 
-𓋴 𓆓 𓏴 
-𓊃 𓂧 𓏴 
-𓋴 𓂧 𓈅 𓏴 𓂡 
-𓋴 𓂧 𓄑 𓏴 𓂡 | break, break into, invade, breach (wall), break open (way) | steinen ? 
+𓋴 𓆓  
+𓋴 𓆓 𓏴  
+𓊃 𓂧 𓏴  
+𓋴 𓂧 𓈅 𓏴 𓂡  
+𓋴 𓂧 𓄑 𓏴 𓂡 | break, break into, invade, breach (wall), break open (way) | steinen ?  

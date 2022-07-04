@@ -37,8 +37,8 @@ Sanskrit संस्कृत sáṃskṛta- sáṃ:[[sym]] zusammen kṛta �
 
 
 
-𒄭𒊒 	ḫe-ru carve
-𒄭𒊒 	to dig
-<>
-𒄭𒊑𒌅 	ḫi-ri-tu
-𒄭𒊑𒌅 	an ornament, channel, ditch
+𒄭𒊒 	ḫe-ru carve  
+𒄭𒊒 	to dig  
+⇔  
+𒄭𒊑𒌅 	ḫi-ri-tu  
+𒄭𒊑𒌅 	an ornament, channel, ditch  

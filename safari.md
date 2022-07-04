@@ -1,4 +1,4 @@
-# safari
+# safari  
 
 𓊄 𓃀 𓂻 𓏭 | travel | safari  
 
@@ -31,8 +31,8 @@ sa'fahren = travel ⇔ separate depart bear(bore,born)
 
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •sane Fahrt ⇔ safari < synpharit  
 
-𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ 𒀉𒁀𒊒 ᵐit-ba-ru 𓅓 𓋴 𓁒 𓀀  ⲙⲉⲧϣⲫⲏⲣ  +++
+𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ 𒀉𒁀𒊒 ᵐit-ba-ru 𓅓 𓋴 𓁒 𓀀  ⲙⲉⲧϣⲫⲏⲣ  +++  
 
-ⲙⲉⲧϣⲫⲏⲣ mit-safari / met'shaphar  “friendship” Mitschaffen…
-ⲛϣⲫⲏⲣ hmn-shaphar  “friend” ϣⲫⲏⲣ <> Špor <> Sportler ≠ [[Separate]]
+ⲙⲉⲧϣⲫⲏⲣ mit-safari / met'shaphar  “friendship” Mitschaffen…  
+ⲛϣⲫⲏⲣ hmn-shaphar  “friend” ϣⲫⲏⲣ ⇔ Špor ⇔ Sportler ≠ [[Separate]]  
 

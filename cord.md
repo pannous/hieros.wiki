@@ -15,4 +15,4 @@ yarn garn
 
 შეკრავს ʃɛ kˀr ɑvs = tie  
 
-[[𒄣]] KUM QUM GUM 𓊃 𓍿 𓎀 string, thread <> [[cord]] [[com]]
+[[𒄣]] KUM QUM GUM 𓊃 𓍿 𓎀 string, thread ⇔ [[cord]] [[com]]  
