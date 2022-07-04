@@ -7,3 +7,5 @@ Cometeor = "Khemt", name of Egypt
 𓆊 chomet = lizard ⋍@HEB ⚕  
 𓆎  charm = warm  
 𓅓𓊃𓎛𓆊 Messer Messiah RaMesses Mathe ...  
+
+𒄩𒈬 	ḫa-mu chaff, raft, rubbish √khem:[[black]]/dirt

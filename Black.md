@@ -1,6 +1,12 @@
-𓐍 𓋴 𓃀 𓆓 𓂂 | kaspian™ | ⇔ blue-black sea  
+𓐍 𓐍 kara/kala > char/coal 𓆓 𓂝
+
+𓆓 𓂝 𓃀 𓏏 𓈒 𓏥 | charcoal, soot | ϫⲉⲃⲥ coal
+𓆓 𓂝 𓌠 𓃀 | coal-black |
+𓆓 𓂝 𓏏 𓐎 𓏥 | vein (of ore) | žílat , žilka / slot > soot
+
+ 𓋴 𓃀 𓆓 𓂂 | kaspian™ | ⇔ blue-black sea  
 𓐍 𓋴 𓃀 𓆓 𓂂 | chars•black | … 𓃀 𓆓 𓂂 beltz  
-[[𓐍]] kara kala (char color)  
+[[𓐍]] kara kala char color  
 [[𓐍]] kaka 𓎡𓎡[[𓇰]] လ္စံက် kəcɔk  
 [[𓆎]] #khm ខ្មៅ khmaw chemie  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubian | Negro  
@@ -19,3 +25,7 @@
 𓐍 𓆼 𓄿 𓅱𓇰  | night | √kara  
 
 𒂊𒄖 	e-gu kohl ⇔ [kala](black) [char](𓐍) 𓐍  
+𒄩𒇻 	ḫa-lu  (black) mole on skin
+
+char <> [[charm]]
+𒄩𒈬 	ḫa-mu chaff, raft, rubbish √khem:[[black]]/dirt

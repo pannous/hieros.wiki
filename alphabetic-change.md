@@ -58,6 +58,7 @@ Candidates for such fundamental shifts in mapping characters to sounds are:
 [[η]] η > hn > ɑ̃ⁿ > eⁿ < ēta < •hēta < •henta < •hemnta / hengta ŋƞɲɳ  
 [[ի]] ի > hn > iⁿ > i (as in ether)  
 [[Я]] R > yɻ yɺ̥ yɺ yɾ̼ yɾ̥ yɾ yɽ̊ yɽ ? > YA  
+[[𒄩]] H < HA < Ḫa < KHA KU₆ KUD COD GU > yú 鱼  
 [[𐎅]] H > E ⋍ 𐎅 ⋍ 𒂍 É ⋍ 𒂊 E  
 [[𐎅]] HE < ḪE < Heim / Chamber / 𒊓 Saal < 𒂍 Kallu  
 

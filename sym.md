@@ -9,3 +9,7 @@
 𓋴 𓌳 𓄿 𓄥 𓏜 | unite, join (a company), associate (with), arrive (in) |  
 
 [[𓋵]] 𓇳 σήμερον sḗmeron yesterday
+
+
+𓋴 𓌫 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ <> Schnitt
+𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ Semit √wit sym:with

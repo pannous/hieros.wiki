@@ -13,6 +13,9 @@
 
 opus [[𓆣]] schaffe shop opera opfer operation  
 
+𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” κουνούπι kounoúpi [[𓌰]]
+𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | con[[opus]] ~ comrade 
+
 𓅡𓎡𓀀 das Pack, der Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ- peg  *bak- (“stick”)  
 baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτρον (báktron, “staff, walking stick”). Related to beak. βάκτρον (báktron), βακτηρία (baktēría) •ƒpακτ ⇔ “stick” ⇔ pack  
 
@@ -31,7 +34,7 @@ baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτ�
 ⇔ faz potentat fait effekt able ⇔ beetle [[𓆣]]  
 ⇔ [[bear]] [[being]] 𒁀𒉌  
 
-# semi unfamiliar suffix -up : [[cut]][[up]] …  
+# semi unfamiliar suffix -up : [[cut]][[up]] …
 ר־כ־ב r-c-b •rück[[up]]  
 ר־כ־ב r-c-b Arabic رَكِبَ rakiba, “to embark” and Ugaritic 𐎗𐎋𐎁 rkb, “to ride, to mount”  
 רָכַב rakháv  

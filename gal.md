@@ -1,4 +1,4 @@
-[[𒃲]][𓅨](𓅨)[𓅪](𓅪)  
+[[𒃲]] [𓅨](𓅨)[𓅪](𓅪)  
 𒉣𒈨 ABGAL sage  
 𒅅 GAL  
 
@@ -10,6 +10,9 @@ GALA    𒍑𒆪
 GALAM   𒃴  [[𒃲]] gal.um height  
 GALGA   𒃌  
 ĜIŠGAL  𒍇  
+
+𒄫𒄀𒇻 	gir-gi-lu
+𒄫𒄀𒇻 	a bird
 
 𒀳𒄖 	pin-guᶥⁿ ;)  
 𒀳𒄖 	a bird  

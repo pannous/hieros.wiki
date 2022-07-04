@@ -1,4 +1,4 @@
-# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
+# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!
 [[arm]]  
 
 [[𐀨]] ra ⋍ 𓂋𓂝𓂞 ⇔ [[right]]  
@@ -33,3 +33,6 @@
 
 𒀀𒋆𒌅 	a-rik-tu <<  
 𒀀𒋆𒌅 	(yoke-)shaft, a kind of spear, length  
+
+𒄭𒀀𒌅 	ḫi-a-ṭu √critique <> right 𒄭
+𒄭𒀀𒌅 	check, to supervise, weigh (out)

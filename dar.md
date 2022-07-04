@@ -4,3 +4,4 @@
 [[𒁯]] DAR deer ⇔ [[der]] 𓄛 Rotwild  
 [[𒂉]] DUR2 [[dura]]  
 
+[[𓍑]] 𓄿 𓂋 ḏꜣr darben “need”

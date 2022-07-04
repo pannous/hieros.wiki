@@ -1,6 +1,8 @@
 True duplication via [[𓏮]]  ([[𓅱]]𓏮 how  yaya@[[Hausa]])  
 
-True reduplication appears in languages and is different from orthographic duplication discussed here:  
+True reduplication appears in languages and is different from orthographic duplication discussed here.  
+
+There's the lingering question of the elusive "Euphratean" substratum in Sumerian (AKA "Banana language" in reference to reduplication), which some have associated with the Ubaid and Samarra cultures, according to this model the Sumerians' ancestors would have come from further up north and the Uruk culture ought to be viewed as intrusive. Much of this is hypothetical, the ancient DNA would provide some amount of closure.  
 
 It appears that the duplication of letters served to indicate full/prolongued/special pronunciation:  
 
@@ -49,4 +51,11 @@ QED
 See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 𓄿  
 
 
-There's the lingering question of the elusive "Euphratean" substratum in Sumerian (AKA "Banana language" in reference to reduplication), which some have associated with the Ubaid and Samarra cultures, according to this model the Sumerians' ancestors would have come from further up north and the Uruk culture ought to be viewed as intrusive. Much of this is hypothetical, the ancient DNA would provide some amount of closure.  
+𒄥𒄥𒊒 	qur-qur-ru χαλκεύς khalkeús calderero  
+𒄥𒄥𒊒 	esp. coppersmith, metal-worker
+𒄥𒄥𒊒 	•l'gab-qur-ru < LAGAB •cop-qur-ru •qurᵇᶥ-ru  [[doublication]] 
+
+•𒄥𒈨𒌍 <>  мыскер mısker مسگر mesgar مِسگەر  coppersmiths
+
+𒄩𒊏𒊒 	ḫa-ra-ru <> √grab 𒄩 KU₆-ra-bi doubling
+𒄩𒊏𒊒 	deduct, hollow out, to break off, to dig

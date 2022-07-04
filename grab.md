@@ -33,5 +33,14 @@ grab ⇔ Kraft
 Gerber = Scratcher ? tanner girder  garbiar curtidor kožar <> בורסקאי bursekai Färber βυρσοδέψης bursodépsēs
 
 
+𒄩𒊏𒊒 	ḫa-ra-ru
+𒄩𒊏𒊒 	deduct, hollow out, to break off, to dig
+
+
+𒄩_𒉡 	ḫa-zan-nu “Hassan” 𓄂 𓂝 𓀀 kḫatzhan  𒅗 zan?
+𒄩_𒉡 	mayor, village headman, a thorny plant
+𒄩_𒉡 	mayor  𓅓 𓂋 [[𓁹]] mir <> “Hussein” Husayn حُسَيْن ḥusayn √sehen ح س ن ḥ-s-n goodness…
+𒄩_𒉡 	ḫa-zan-nu <> Haxen 𓄗 𓇼 𓀭 Ursa Mayor
+
 
 https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/gabulu  

@@ -1,6 +1,9 @@
 [𓇥](𓇥) ϫⲱⲃⲉ  
 [[𓎦]] ⇔ [[bag]] [[𓎤]]  
-𓈎𓂋𓆑𓋳 bag KORB  
+[[𓐍]] [[𓎡]] Korb 🗑 🧺 (from side / above)
+
+
+𓈎 𓂋 𓆑 𓋳 bag KORB  
 
 [[𒄒]] •καρπό 𐀏𐀡  
 

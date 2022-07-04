@@ -48,3 +48,7 @@ guard ⇔ [[se]]cure
 
 𓆊 𓆌 𓆋 𓆎 alligator  el lagarto “the lizard” lacertus “lizard” influenced by unrelated alligator “one who binds”  
 𓆊 𓆌 𓆋 𓆎 al/le [[guard]]er ⇔ greedy ⇔ liegen ⇔ select ?  
+
+
+𓋴 𓌫 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ <> Schnitt
+𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ Semit √wit sym:with ⲱⲓⲧ < Wart < Guard > guide

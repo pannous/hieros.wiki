@@ -179,3 +179,9 @@ kъ(n) to, towards √con [[com]]
 𒂊𒈬  ᵏe-mu חָם khám ʱe-mu حَم ḥam חמא  father-in-law  ⇔ [[com]] Heim-Vater?  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ 𒀉𒁀𒊒 ᵐit-ba-ru 𓅓 𓋴 𓁒 𓀀  ⲙⲉⲧϣⲫⲏⲣ  +++
+
+𒄩𒈠𒈬 	ḫa-ma-mu √com / sammeln shromáždit koguma safna συνάγω synago < syma ∑ 集める atsumeru assemble 
+𒄩𒈠𒈬 	collect, to gather
+
+𓋴 𓌫 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ <> Schnitt
+𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ Semit √wit sym:with ⲱⲓⲧ < Wart < Guard > guide

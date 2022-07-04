@@ -31,6 +31,9 @@ Red [colors](colors)
 
 𓂧 𓈙 𓂋 𓅟 ⋍ 𒋜 su₄ “red, brown”  
 
+𒄭𒄊𒋗 	ruš-šu
+𒄭𒄊𒋗 	red
+
 𒄭𒈨𒁕 (ḫe-me-da /ḫemeda/) pink, purple ⇔ adam  
 𒄭𒄭 ḪE.ḪE **blood**  
 

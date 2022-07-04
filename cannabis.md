@@ -42,3 +42,6 @@ The ancient readings of the letters in [[𓎛]] 𓆰 [[𓈖]] dictate a form sim
 The m/n component is now unfamiliar in words such as thread or [[cord]], only in the much corroded form hemp/Hanf. And of cause the root 𓎛 [[turn]]  
 
 𓈎 𓈖 | mat | κάνης kánēs √cane  
+
+
+𒄩𒈾𒁍 	ḫa-na-bu 	flourish, to sprout •con.phyt

@@ -73,9 +73,8 @@ Subtleties can serve in representing two words with very similar meanings but di
 [[𓌇]] [[𓉻]] [[𓉼]] [[𓇕]] 𓌣 [[𓍋]] [[𓌢]]  
 [[𓐓]] [[𓐔]]  
 𓌒 𓌓 𓌔  
-𓌪 𓌫 𓌭 𓌮 𓌯  
-𓌰  
-𓌱  
+𓇪 𓐪 𓊧 𓌱 𓌰 
+𓊧 𓌱 𓌪 𓌫 𓌭 𓌮 𓌯   
 𓋾 𓋿 𓌀 𓌁  
 𓌄 𓌅  
 𓌽  

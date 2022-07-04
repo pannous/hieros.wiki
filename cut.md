@@ -5,6 +5,9 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 𒀊𒆠𒋢 	ap-ki-su <> خط ḵaṭ cut
 𒀊𒆠𒋢 	furrow
 
+𒄩𒁕𒁺 	ḫa-da-du cut(deep)
+𒄩𒁕𒁺 	to incise deeply
+
 𓍬 *(s)ker “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]]  
 
 𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur | √sker = cut  
@@ -159,3 +162,6 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 
 
 կծել	kəčɛl катoха kətoxə | eat|	kau… cut  
+
+𒄩𒊓𒁍 	ḫa-sa-bu  keskeytyä katketa √cut keski “mid”
+𒄩𒊓𒁍 	to break off

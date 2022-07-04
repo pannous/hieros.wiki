@@ -14,9 +14,10 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
 [[𒄯]] Ḫar Ḫur UR [[𓊖]]  
 [[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú  
-[[𒆸]] [GUR](gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
-[[𒄥]] GUR  
+[[𒆸]] [GUR]⁴(gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
+[[𒄥]] GUR⁴  
 [[𒆳]] KUR 𓊖 𒉽 KUR₂  
+[[𒄫]] KIR⁴ 
 
 The central meanings of KUR were:  
 core ⇨ grain,heart,meat,center,cover⇨...  
@@ -225,6 +226,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒆠]] kUR/KIr  𒌵𒆠 Urkidu akkadû uruki iraq  
 [[𒆠]] (k)UR n+ur=𒈾 naur vs [𓏌](𓏌) [𓊖](𓊖)  
 [[𒄥]] gur 𒄥𒊒𒉡  gur-ru-nu “cairn” 𓈎 𓄿 𓇋 𓇋 𓊎  
+[[𒄫]] KIR⁴ kiln culīna “kitchen”  *kokʷlīna kokeln 𓈎 𓂋 𓂋 𓊮
 [[𒊭]] KAR/ša 𓊖 𒌷𒄩𒀜𒌅𒊭 Ḫattuša = HattiKar Attica  
 [[𒃼]] Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigris  
 [[𒃼]] Gar 𒀀𒃼 (a[gar](kur)) [A.GAR3] **Acker** = 𒅊 A Gar > gal 𒃲  
@@ -382,3 +384,4 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 Ⱈ   Heru    Heru    Х   /x/     Xěrъ    Kher        Unknown, similar to glagoli Ⰳ and Latin h[30]  
 
 𒅕𒆗𒇻   ir-kal-lu   underworld  
+
