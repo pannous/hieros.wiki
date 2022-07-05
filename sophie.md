@@ -1,4 +1,8 @@
-# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf  
+# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf
+
+𒄿𒄀𒃲𒇻 	ˢi-gi-gal-lu •sage-gallius √ groß
+𒄿𒄀𒃲𒇻 	ˢi-gi saigho => sough  σοφός sophie sapiens
+𒄿𒄀𒃲𒇻 	wisdom, wise man
 
 σοφῐ́η sophíē Ionic  
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  

@@ -1,3 +1,4 @@
+𓁹 <> 𒄿𒉡 	eye, job
 𓁹 ⲓⲣⲓ [[faire]]  
 𓅓[[𓁹]] make machen mācerō macer μάσσω mássō mögen mäugen moyen μαι 目眼 mùyǎn  
 [عمل](https://en.m.wiktionary.org/wiki/ع_م_ل#Arabic) • (ʿ-m-l) < 𓁹 imir make  

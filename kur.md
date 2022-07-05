@@ -385,3 +385,5 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 
 𒅕𒆗𒇻   ir-kal-lu   underworld  
 
+𒄿𒆪  i-kuʳ Acker acre 
+𒄿𒆪  field, a measure of area, ditch, dyke

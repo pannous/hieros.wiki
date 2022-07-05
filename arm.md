@@ -1,9 +1,14 @@
-[[𓂝]] [[𒀉]]  Letter Á AR Arm 𒀀[[𒄷]] ע aḫu, áhi meaning: arm [𓂝](𓂝) < μάρη márē brachiom  
-[[𓂞]] [[𒁕]] ⇔ [[𓏙]]𓂝 DA DON IDUM idû [[𓂧]] [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
-[[𓂡]] [[𒀉]]⇔ [idû](do) 又 YAD yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
-[[𓂡]] [[𒀉]] ⇔ 𓋴𓂝 ⋍ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši  VERSUS ⚠ :  
+[[𓂝]] [[𒀉]]  Letter Á AR Arm 𐌰𐍂𐌼𐍃 𒀀[[𒄷]] ע aḫu, áhi meaning: arm [𓂝](𓂝) < μάρη márē brachiom  
+[[𓂞]] [[𒁕]] ⇔ [[𓏙]]𓂝 DA DAR DON IDUM idû [[𓂧]] دست даст dast! [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
+[[𓂞]] [[𒁕]]  دراع derāʿ ذراع durā [[dura]] ذِرَاع ḏirāʿ direction ܕܪܥܢܐ draʿnā dar-reichen זרוע zró‘a throw
+[[𓂞]] [[𒁕]]⇔ [idû](do) 又 YAD 𒄿𒁺 	i-du yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
+[[𓂞]] [[𓏙]] 	թև tʿew <> [[top]]
+[[𓂡]] [[𒀉]] ⇔ 𓋴𓂝 ⋍ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši 𒄿𒁺 
+[[𓂡]] [[𒀉]] ϣⲱⲃϣ šōbš s'[[opus]]
+[[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm
 [[𓂠]] ⋍ 𓂋𓂝 [[𓏌]]𓂝 reach, reich, carry 𓂋[𓂞](𓂞) [[𒂵]] GA  又 YAD 𓂞 ⋍ 及 jí  
-[[𓂦]] [[𒂅]] SAĜ sacred ⇔ 𓋹 sankh:  
+[[𓂦]] [[𒂅]] SAĜ sacred ⇔ 𓋹 sankh   
+[[𓂡]] [[𒀉]] [[𒂇]] gacan@Somali 𓎛 𓈖 𓂝 ϭⲛⲁϩ cnah ϭⲛⲁⲩϩ cnauh ⇔ Knauf Kante ≠ Schienbein  
 [[𓂡]] [[𒂆]] ṭa [[TU]] [[DO]] > 𓋴 [[Ɣ]]amma Γ Gamma ?  
 [[𓂡]] [[𒂇]] AGA Ecke arc [[𓊋]] agitate ע  
 [[𓂢]] [[𒆷]] LA Elle left  
@@ -17,14 +22,12 @@
 𓎼 𓃀 𓅡 | arm | Gebein Gabe geber ⋆Carp 𐌲𐌰brachio brazu  բազուկ bazuk bigan বাহু bahu brec'h पाखुरा pākhurā  
 𓎼 𓃀 𓅡 | arm | पाखुरा pākhurā reverse (рука́ ᵖruká ⇔ Brücke)  
 
-ϭⲛⲁϩ cnah ϭⲛⲁⲩϩ cnauh ⇔ Knauf Kante Schienbein  
 
 𒄠𒈠𒌅 	am-ma-tu  forearm ⇔ Armaturen  
 
-
-[𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) [[Hand]] and yet again  
-
 𒀀𒊒 	a-ru 	branch  
+
+[[𓎛]] [[𓈖]] [[𓂝]] [[Hand]] and yet again  
 
 𒀳 URU: furrow trench 𓍁  
 𒀳 ḥaraθ < [[Kar]] @ [[Acker ]]  

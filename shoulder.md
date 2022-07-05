@@ -1,2 +1,6 @@
 [[𓍜]]  (shoulder) blade 𒁍𒁺 	pu-du •[[blade]]  
 [[𓍜]]  shoulder (blade) 𒁍𒁺 	pu-du плечо plečo плешка pleška épaule spatule s[[part]]  
+
+[[𓂞]] [[𒁕]]⇔ [idû](do) 又 YAD 𒄿𒁺 i-du yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
+[[𓂡]] [[𒀉]] ⇔ 𓋴 𓂝 ⋍ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši 𒄿𒁺 
+[[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm

@@ -1,5 +1,7 @@
 [[𓌙]] 𓅯 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) |  
 
+[[𓂞]] [[𒁕]]  دراع derāʿ ذراع durā [[dura]] ذِرَاع ḏirāʿ direction ܕܪܥܢܐ draʿnā dar-reichen זרוע zró‘a throw
+
 𓀒 ⇔ [[𓀢]]  
 
 𓋴 𓐍 𓀒 | throw | ⋍ •scrow  
@@ -22,7 +24,7 @@
 𓋴 𓄝 𓏏 𓀜 | throw | chetañ *kat-yo- @ Celtic  
 
 
-# Elusive  
+# Elusive
 𓈎 𓌙 𓏜 | create, carry out, throw | ok 𓈎:QR/TR   BUT inexplicible suffix/component:  
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) |  
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw | क्षिपति kṣipati  ⇔ 𓌳 sickle 𓋴 𓐍 𓀒 ⇔  

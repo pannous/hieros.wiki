@@ -1,16 +1,14 @@
-[[𓈉]] <<<  
-
-[[𓈉]] ⲧⲟⲟⲩ toou  
+[[𓈉]] [[KUR]] 𒄯 гара́ hará  
+[[𓈉]] TUR طُور ṭūr ⲧⲟⲟⲩ toou 𓈋 #ḏw ደብር däbr dağ tērag טוּרָא ṭūrā 𓈉  
+[[𓈉]] gairi ደብር däbr •dǧebr gebirge جبل gabal !
 
 [mount](mount)  
 
 [[KUR]] gairi “[[mountain]]”  
 
-𒄯 гара́ hará  
 
-𒄯𒊓𒉡 	ḫur-sa-nu KurShanᶻ 山  
-𒄯𒊓𒉡 	mountain  
+
+𒄯𒊓𒉡 	ḫur-sa-nu KurShanᶻ 山 mountain    
+𒄯𒊓𒉡 	ḫur-sa-nu KurShanᶻ > къушъхьэ q°ŝḥă  
 
 𒄯𒊕  ḪUR.SAG [[kur]] mountain 𒊓𒌅 (SA.TU) 𒊭𒁺𒌝 (ša-du-um) 𒃻𒁺𒌋 (ša₂-du-u)  
-
-𒄯𒊓𒉡 	ḫur-sa-nu KurShanᶻ > къушъхьэ q°ŝḥă  

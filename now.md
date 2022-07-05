@@ -1,16 +1,18 @@
-
 𓈖 𓇋 𓇋 | therefore, for it, because of it | now…  
 𓈖 𓏮 | (adv. used after an imperative) therefore, for it, because of it | now, nun  
 𓈖 𓏮 | now … |  
 𓈖 𓏮 | now … | 𒁲 maritime ⋍ ma-ti-ma  
 
-# maintenant ⇔ en ce moment ⇔ [[manu]] [[tend]]  
+𒄿𒋀𒈾 	i-nan-na 
+𒄿𒋀𒈾 	now (genau nun)
+
+𒀀𒉏𒈠 	a-num-ma  
+𒀀𒉏𒈠 	now  
 
 𒀀𒁲𒈠𒋾𒈠 	a-di ma-ti-ma  
 𒀀𒁲𒈠𒋾𒈠 	until now  
 
-𒀀𒉏𒈠 	a-num-ma  
-𒀀𒉏𒈠 	now  
+# maintenant ⇔ en ce moment ⇔ [[manu]] [[tend]]
 
 𓎼 𓂋 𓏏 | (enclitic part.) moreover, now |  
 

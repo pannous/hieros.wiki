@@ -4,7 +4,7 @@
 [[𒎕]] PIR •pyro ⇔ 𒌓 BABBAR [[bright]]  
 
 
-# Tűz Pyro  
+# Tűz Pyro
 𒁲𒉺𒊒 	di-pa-ru  
 𒁲𒉺𒊒 	torch  
 
@@ -23,7 +23,7 @@ Caucasian Hungarian Manchu Dravidian
 Tűz > தீ thee   തീ t̪iː => tee chai? ⇔ ot hot 火 (p)huǒt thài-iông = SUN  
 
 
-# charm  
+# charm
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  [[doubling]]  
 
 Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma) < péh₂wr̥  
@@ -57,3 +57,6 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 𒄫𒈤𒄷 	kir-maḫ-ḫu  
 𒄫𒈤𒄷 	kiln, large oven  
 
+𒄿𒊭𒌅 	ᶜi-ša-tu <> Tűz
+𒄿𒊭𒌅 	ʱi-ša-tu <> heiss
+𒄿𒊭𒌅 	fire

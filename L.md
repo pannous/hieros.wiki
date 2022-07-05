@@ -1,9 +1,23 @@
-[𓏯](𓏯)  
+[𓏯](𓏯) not often (foreign?)  
+
+Other L's
+
+[[𓈖]] niL  ¬ ł/Ր/r 0 nulla NO=LA EU/SEM  
+[[𓈖]] NiLa 0,ø [[𓂜]][[𓈖]] Null=La 𓌳𐤋לlL [[lys]]  
 [[𓂋]] Reis/Leis [[𓎫]]  
 [[𓂋]] Reuse/weir/creel [[𓎫]]  
-[[𓈖]] NiLa 0,ø [[𓂜]][[𓈖]] Null=La 𓌳𐤋לlL [[lys]]  
 [[𓏸]] líng [[𓋪]] 〇 ring  
 [[𓇷]] lune [[𓇸]] moon  
+[[𓌳]] ל lamed=goad(TR?)  
+[[𓃭]] leo (as in cleopathra)  
+[[𓂅]] Locke  
+[[𓍢]] [[𓏲]] lunte land vs  
+[[𓂋]] lip L/R common  
+[[𓄓]] 𓋴 langue  
+[[𓇌]] λ⇦y  
+[[𓂢]] Elle  
+[[𓄿]] Lär   لا  ل as in ءمل armen : work عَمَل ʿamal  
+
 
 [[le]] [[al]] [[𐎍]] [[article]] / noun prefix:  
 * 𓃀 𓏏 𓊌 brick 𐎍𐎁𐎐𐎚 [[l]]bnt! > 𒋞 libittu ܠܒܬܐ ləḇettā bata  

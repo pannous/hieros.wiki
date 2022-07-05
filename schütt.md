@@ -15,3 +15,9 @@ compare spit [𓂐](𓂐) [pour](pour) [𓃂](𓃂)
 𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐 | Asiatics |  
 𓋫 𓏏 𓅂 𓏥 | Asiatics |  
 𓋫 𓍿 𓏏 𓈉 | Asiatics |  
+
+𓅱 𓋴 𓈙 𓏏 | urine | us-shit aus-schütten שֶׁתֶן aus-schied  
+𓅱 𓊃 𓈙 𓏏 𓂺 𓈗 𓐎 𓏥 | urine | uz-shit aus-schied  
+𒄿𒊭𒊒 	ᶴi-ša-ru™ 	penis <> schütt
+
+[[shit]] ~ schütt!
