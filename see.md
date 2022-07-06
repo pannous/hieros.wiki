@@ -13,4 +13,19 @@
 𓁹 Glotz глазъ (glazŭ, “ball, eye” PIE  *gʰel [[circle]]  
 
 𒄩𒉡 	ḫa-zan-nu “Hassan” 𓄂 𓂝 𓀀 kḫatzhan ⇔ 𓄗 𓇼 𓀭  
-𒄩𒉡 	mayor  𓅓 𓂋 [[𓁹]] mir ⇔ “Hussein” Husayn حُسَيْن ḥusayn √sehen ح س ن ḥ-s-n goodness…  
+𒄩𒉡 	mayor  𓅓 𓂋 [[𓁹]] mir emir ⇔ “Hussein” Husayn حُسَيْن ḥusayn √sehen ح س ن ḥ-s-n goodness…  
+
+𓌴 𓁹 𓄿 𓄿 <>
+𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar نَظَر naẓar nazar (Semit, Turk, Malay!)  נשר nesher
+𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar nattoraliusaq <> nattoralik (“eagle”) @ Greenlandic
+<>
+𓈖 𓍇 𓏌 𓁹 | see, sea  | See=Nazareth נָצְרַת <> naked nature 
+𓈖 𓍇 𓏌 𓁹 | see, look | nadzar : sight, look نَظَرَ naẓara
+
+nazar 1.  look, gaze, eye, evil eye
+
+favor
+ نظارت nezaret نِظَارَة niẓāra
+
+nezaret (definite accusative nezareti, plural nezaretler)
+    supervision, administration; inspection

@@ -1,9 +1,16 @@
-# sheep < [[capre]]  
+# sheep < [[capre]]
 
 [[𒃢]] = 𒉺 PA 𒂷 GA Bock (ram)  
 [[𒃢]] = 𒂷 GA 𒉺 PA كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš capricorn “sheeps” sheepl SILA4 !! <<<  
 
 Since both the -r and the -s in the suffix of kabš/capr are loaded in PIE languages, the derived forms are corrupted:  
+
+
+𒅆𒉺𒌅 	ši-pa-tu sheep-tex
+𒅆𒉺𒌅 	ši'pa-tu բուրդ burd •peltis capela pile felpa Fell™ fleece 
+𒅆𒉺𒌅 	fleece, sheep wool 
+
+cappella “little cloak; chapel” cappa “cloak, cape” πόκος pókos reverse
 
 chaperon Schäfer shepherd sheepherder  
 capo “head” ⇔ Schopf ⇔ sheep/Schaf  
@@ -32,4 +39,15 @@ Punic: 𐤔 s (sheep)
 
 𓌙 𓏲 𓏏 𓏯 𓏥||small cattle, sheep, goats| [[cute]] goat𓏯 > cattle  
 𓌙 𓏲 𓏏 𓏯 𓏥||small cattle, sheep, goats| ⇔ angle 𓌙 capricorner  
+
+
+𒅎𒂇𒌅 	im-mer-tu  <>  αμνάδα amnáda भेड़ µbheṛ մաքի makʿi مێ mê
+𒅎𒂇𒌅 	ewe
+<>
+𒇻 ᵡimmeru χίμαιρα khímaira “female goat ” from χίμαρος khímaros goat 
+𒇻 ᵡimmeru “sheep”
+𒇻 •morthu PIE *moysós “sheep, skin of sheep”  मेष meṣá میش miš “Mähs” 
+
+𒅎𒈨𒊑 𒊭𒁲 	im-me-ri ša-di  ( 𓃵 𓈉 χίμαιρα šat #ḫst خطه xatte)
+𒅎𒈨𒊑 𒊭𒁲 	mountain/wild [[sheep]]
 

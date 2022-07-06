@@ -1,5 +1,8 @@
 [𓄥](𓄥) σῶμα (sôma, “body”  
 [[𒋢]]𒈬 soma: my body  
+𒍮 𒊒 	zum-ru somar “body” …mere 
+
+
 
 Soma: famous serum ⇔ blood?  
 

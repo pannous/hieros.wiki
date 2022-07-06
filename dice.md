@@ -1,3 +1,5 @@
+𒊕 SAĜ •SAKA < •DUKA 𒅗 DUG/KA δ!
+
 [𓆓](𓆓)𓂧 Dice 𓂧𓌪 [[𒅗]] DUG talk tongue ⇔ [[song]] = [[𒊕]] saĝ sagen  
 [𓆓](𓆓)𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / [[𒆠]] 𒉈 𒈠 qí-bí-ma :  
 [𓆓](𓆓)𓂧 discuss / qais/ quoth / quest / quatschen / cwæd / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  ⇔  Hadith  
@@ -19,7 +21,7 @@ QUOTH < [[𒅗]][[𒆤]] kiti <
 [𒆠𒁉𒋾](kur) qí-bi-ti **Gebot** 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 𒆠𒉈𒈠 qí-bí-ma [quoth](chat)  
 
-# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :  
+# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :
 𓌃 𓂧 𓏏 𓏜  MATTER  
 𓌃 𓂧 𓏏 𓏜 | matter, affair |  
 𓌃 𓂧 𓏏 𓈓 | 𐌼𐌰𐌸𐌻𐌴𐌹𐌽 “speech,discourse” | [[mouth]]eln mauscheln  masln ⇔ [quasseln](chat)  
@@ -50,6 +52,10 @@ Derived forms with [[𓅓]] [[𓂋]], and [[𓋴]] (all grammatically clear in E
 𓆓 𓂧 𓐝 𓌪||sting, incite|  
 𓆓 𓂧 𓎛 𓍢 𓂡||shut up, imprison|schd: shut her'einen ++/2  
 𓆓 𓂧 𓎡 𓅱 𓈗 𓈘||canal, channel|Tschadt chennel  
+
+𒅆𒌋𒌆𒌅 	ši-tul-tu chat ~ sultation <> pact
+𒅆𒌋𒌆𒌅 	consultation, discussion
+
 
 𐍄𐍅𐌹𐍃𐍃𐍄𐌰𐍃𐍃 (Zwist/Zweistanz) διχοστασία ? dispute …  
 

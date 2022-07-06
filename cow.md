@@ -50,3 +50,7 @@
 
 
 ষণ্ড śônḍ ⇔ centaur  
+
+
+𒆪𒊓𒋆𒆪 	ku-sa-rik-ku
+𒆪𒊓𒋆𒆪 	bison

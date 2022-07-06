@@ -1,4 +1,4 @@
-# ablaut  
+# ablaut
 
 In an alphabetic system where vocals are not explicitly written, vocalic and other modifications of stems can be realized by determinants  
 

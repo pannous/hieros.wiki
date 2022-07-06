@@ -19,12 +19,18 @@
 𒄘 𒆪 	tik-ku •tir'ku thorax  
 𒄘𒆪 	neck ⇔ think?  
 
-ⲕⲓⲑⲁⲣⲁ , ⲕⲩⲑⲁⲣⲁ 	 🇬🇷 f. lyre, thorax •cⲑara ⇔ •ćoraç :  
+ⲕⲓⲑⲁⲣⲁ , ⲕⲩⲑⲁⲣⲁ 	 🇬🇷 f. lyre, thorax ~ ⲑⲁⲣⲁˣ •cⲑara ⇔ •ćoraç dry
 
-# Gurgel  
-𓐍 𓐍 𓄈 | neck, throat | gurgel +++ ⇔ 𓐍𓂝𓅓𓏲𓄈𓄹 גָּרוֹן garon *geromino гъ̀рло गला galā gueille gorge  
+𒆠𒊭𒁺 	ki-ša-du ⲕⲓⲑⲁⲣⲁ kithara / kithadara ⲁ
+𒆠𒊭𒁺 	bank, neck
 
-𒄘𒆪 	•gù-ku Gurkel “neck”  
+
+# Gurgel
+𓐍 𓐍 𓄈 | neck, throat | gurgel ⇔ 
+𓐍 𓂝 𓅓 𓏲 𓄈 𓄹 | גָּרוֹן *geromino garon gorge гъ̀рло gueille गला galā Kehle 
+
+𒄘𒆪 	•gù-ku Gurkul Gurgel “neck”  
+𒆠𒊭 kiʳ-ša
 
 gù/KA 𒄘 Gurgel кърга  𓐍 𓐍 𓄈 (throat/neck)  
 gù/KA 𒄘 Kehle  
@@ -38,7 +44,7 @@ gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծ
 𒄘𒆪 	•tir'ku thorax “neck”  
 𒄘𒆪 	tik-ku “neck” (sic) ⇔ think?  
 
-# other  
+# other
 
 𓎝 𓎛 | necklace | wickel  
 𓎝 𓎛 𓏲 𓆰 | wreath, garland, necklace |  

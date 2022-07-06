@@ -1,7 +1,11 @@
 [𓏜](𓏜)  
 [[𓏃]] ⋍ [[𓏄]]  
 
-It belongs to the Eurasian [[Proto]] pro per for für … preposition cluster with slightly different connotations.  
+It belongs to the Eurasian [[PROTO]] pro per for für … preposition cluster with slightly different connotations.  
+
+[[proto]] [[PRE]] fore <> 𐍆𐍂𐌰𐌼𐌰𐌻𐌳𐍂𐍉𐌶𐌰 formaldrōza (𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 formals) > aldrōz 𐌰𐌻𐌸𐌴𐌹𐍃 “alt” !!
+
+𒁍 púʳ [[pre]] पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍 	ši-bu senior •sophist  
 
 𓏅 𓈖 𓏏 𓅱 𓏜  Foreign fronture  (pronto ⇔ proto ⇔  posterior )  
 
@@ -79,3 +83,4 @@ F23 𓄗   leg hax foreleg of ox
 
 
 𓇋 𓐍 𓏛 | then, therefore, what ? | echt? ← •ƒcra 𓇋'car  
+

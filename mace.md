@@ -8,11 +8,13 @@
 [[𓌹]] hamour Hammer  𓄿𓄟𓋴[[𓌄]]  
 [[𒈮]] MUG [[mace]] [[𓍛]][[𓌉]][[𓌈]][[𓌇]][[𓍊]][[𓌆]]𓏤  
 
+[[𓌃]] ມົດ mot 🐜 ant Ameise formīca [[𓍊]] مورچانه murčāne μύρμηξ  μυρμήγκι myrmígki múrmēx մրջիւն mrǰiwn ҡырмыҫҡа qırmısqa qïrmïθqa <> Keil <> ϭⲁϫⲓϥ cačif [[cut]] કીડી kīḍī
+
+
 _𒂵𒊒 	mag-ga-ru •macer chisel, cream ⇔  
-𒂵𒊏𒁍 [[scrape]]  
+_𒂵𒊏𒁍 [[scrape]]  
 
 𓅓 𓂝 𓆓 𓂧 𓐦 𓂡 | hit, strike | ⇔ MACE  
-
 
 𒄑𒋻𒋗 	giš-ḫaš-šu  
 𒄑𒋻𒋗 	wooden mace  

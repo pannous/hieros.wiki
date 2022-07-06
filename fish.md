@@ -8,11 +8,14 @@
 
 𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish )  
 
-# butt, Butt, Heilbutt, halibut  
+
+# butt, Butt, Heilbutt, halibut
 𒀀𒁍𒌅 	a-bu-tu  
 𒀀𒁍𒌅 	a fish  
 
-𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋  
+𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋 Karpfen 𒅈𒁍  ᶜar-sup-pu  carp > cod 
+
+
 
 ψ Ψ Poseidon  
 𓈙 𓊪 𓏏 𓆡 𓄣 𓏤 | anger | spite 𓆡 spike?  

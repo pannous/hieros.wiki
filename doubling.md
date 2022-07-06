@@ -59,3 +59,5 @@ See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 �
 
 𒄩𒊏𒊒 	ḫa-ra-ru ⇔ √grab 𒄩 KU₆-ra-bi doubling  
 𒄩𒊏𒊒 	deduct, hollow out, to break off, to dig  
+
+𒍣𒆥 zi-qi => syukʿ / zepʿyu / spe  doubling

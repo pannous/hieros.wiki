@@ -133,3 +133,7 @@ Cities (mixed groups ^^)
 States (multi-institutional, multinational organisations)  
 
 Uruk-period worldview: water enables agriculture and animal husbandry, thus feeding people and providing the means for them to fulfill the main duty of their existence: to feed and care for the gods.  
+
+
+𒆥𒆗𒊭𒈨  qe-reb ša-me
+𒆥𒆗𒊭𒈨  the interior of heaven

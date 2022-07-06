@@ -12,6 +12,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 [[𓀀]] ⋍ [[𓀂]]  
 [[𓅨]] 𓅩  Ɣwal/Ɣver swallow  
 [[𓅪]] 𓅫  ⲭⲏⲗ ⇔ cul  smaller sparrow spare  
+[[𓌢]] [[𓄥]] kin con ⲥⲛⲁⲩ syn sym soma scam  
 [[𓍿]] [[𓎀]] c /tse/ t /toe/  
 [[𓌳]] [[𓌴]] maw mew new  
 [[𓌻]] [[𓌼]] #mr #m  
@@ -75,6 +76,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 [[𓍎]] [[𓍍]] [[𓍏]] [[𓍐]] [[𓋺]]  
 [[𓋽]] [[𓌂]] [[𓇅]] [[𓍙]] [[𓌉]] [[𓎗]] [[𓎘]]  
 [[𓌇]] [[𓉻]] [[𓉼]] [[𓇕]] [[𓄥]] [[𓌣]] [[𓍋]] [[𓌢]]  
+[[𓉶]] [[𓉺]] [[𓎨]] pillar palace flute polis pole post 
 [[𓐓]] [[𓐔]]  
 [[𓍡]] [𓉽] [[𓏱]]  
 𓌒 𓌓 𓌔  
@@ -95,6 +97,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 [[𓇐]] [[𓃃]] [[𓃄]] [[𓃅]]  
 [[𓃡]] [[𓃥]] [[𓃦]]	[[𓃢]] [[𓃫]] [[𓃩]]  
 [[𓃮]] [[𓃬]] [[𓃭]]  
+𓃘 𓃙 𓃚 𓃶 𓃵 𓃲 𓃴 χmārā szamár 𐎈𐎎𐎗 ḥmr ܚܡܪܐ ḥmārā 𒄿𒈨𒊒 ᶜi-me-ru χίμαιρα χίμαρος chimera
 𓄿 𓅀 𓅁 𓅂 𓅃 𓅄 𓅅 𓅆 𓅇 𓅈 𓅉 𓅊  
 𓅌 𓅎 𓅏  
 𓅐 𓅑 𓅒  

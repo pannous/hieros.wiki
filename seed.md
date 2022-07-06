@@ -2,6 +2,12 @@ Spreu sperma serum սերմ  sɛɾm [sārm](https://en.wiktionary.org/wiki/s%C4%
 Sart זרע Saát [[𓇡]] Saat seed < śäktālye  
 𒆰 KUL ⇔ [[𓇡]] corn [[3]] 𓂋 [[shekel]] 𓎡  
 
+seed <> [[wheat]] 𓋴 𓅱 𓏏  𓇠 | wheat | σιτάρι sitári
+
+𒍣𒊒 	ze-ruᵗ  Sart™ seed(s)
+𒍣𒊒 	ze-ruᵐ  serum seed(s)
+𒍣𒊒 	zpe-ruᵐ sperma seed(s)
+
 𓋴 𓍿 | strew, scatter | scatter, streu:  
 𓋴 𓍿 𓅱 | sower | √seed Saat (Sämann,Streuer>Säher) zaeræ الزّارع  
 
@@ -34,7 +40,7 @@ Origin as always more complicated: spermium!
 𓋴 Essence 𓂺	𓂹 Seed 𐀯𐀵 samen	𐀟𐀔 sperma Demeter 𐀡𐀴𐀛𐀊 Potnia 𓂺  
 𓇓𓏲𓇋𓏏𓇢 SWheat wheat 𐀯𐀵 seed @Süd  
 
-𓅖𓇋𓇋𓅱𓈗	semen, seed of [man](min)  
+𓅖 𓇋𓇋 𓅱 𓈗 	semen, seed of [man](min)  <> [[emmer]] 𓅓 𓅓 𓈒 𓈒 𓈒
 
 
 |glyph|phon|meaning|note|  
@@ -65,3 +71,8 @@ SÍG SI+G,𒋠,𒋠,𒋠,𒋠,silk / Zeug,wool,zeug
 σιτάρι sitári : sweet wheat  
 
 saama (“to receive”) → saak (“yield”) Uralic  
+
+𒆤𒇻 	saḫ-ru™ < serum, sard
+𒆤𒇻 	cress? seed
+𒆤𒇻 	kit-lu seed(ler)
+

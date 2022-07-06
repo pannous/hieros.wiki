@@ -63,3 +63,10 @@ guard ⇔ [[se]]cure
 𓇥 𓂋 𓇋 𓏏 𓆱 | wall | corridor  
 𓇥 𓂋 𓅱 𓅱 𓈒 | wall | Wehr > wall  
 𓇥 𓂋 𓇋 𓇋 𓏏 𓉐 | hall | Korridor+++ / Währ ⇔ Wallhalla  
+
+
+𒆠𒊭𒁺 	ki-ša-du •kursit √guard?
+𒆠𒊭𒁺 	bank 
+<>
+𒆠𒊭𒁺 	ki-ša-du ⲕⲓⲑⲁⲣⲁ kithara / kithadra ⲁ
+𒆠𒊭𒁺 	neck

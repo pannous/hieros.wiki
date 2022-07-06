@@ -7,6 +7,10 @@
 
 [[𓇥]]𓂋 ḏ#ḏr totar > total  
 
+𒆰𒆷𒌅 	kul-la-tu [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam [[𒆰]]
+𒆰𒆷𒌅 	all of..., totality
+
+
 𒃻𒊒𒌨 [[𒆗]] 𒁕𒄉𒈨  
 šá-ru-ur kal da-ád-me  
 [sarah](🌣) [kall](𓎟) totame  

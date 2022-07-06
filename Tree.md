@@ -14,6 +14,8 @@
 𓍿 𓂋 𓏏 𓆭 willow : ṯreet / treec / 𒋫𒀀𒊒 tāru™ víðir Weide®  
 𓍿 𓂋 𓏏 𓆭 | willow | treec >  ტირიფი ṭiripi trogalleiro тал tal  <<  
 
+𒄑 GIŠ 𒋢 KUŠ 𒆧 QIŠ 𒆧𒌅 KIS-TU forest @ coast
+
 [[𒄑]][[𒂞]] GIŠ geed EREN ⋍  
 𓆭 abre arbra  
 
@@ -104,3 +106,6 @@ Mongolian: мод mod > wood 木的
 𒄬𒁍 	ḫal-pu > •gḫalpa > غَابَة ḡāba “forest”  ጫካ  
 
 𒀀𒌁 qištu “forest”  
+
+𒄿𒋢 	i-su •joshua
+𒄿𒋢 	jaw, tree

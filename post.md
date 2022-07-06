@@ -10,4 +10,8 @@ pole ⇔ post  [[𓌇]] [[𓉻]] [[𓉼]] [[𓇅]]  [[𓇕]] 𓌣 [[𓍋]] [[�
 [[𓍞]]  
 [[𓍟]]  
 
+[[𒁴]] DIM Turm = post, pillar, pole; binding, knot, bond; plant 
+[[𒋻]] TAR tower in 𒋻𒆰𒇻 	tar-kul-lu  pole, wooden post
+[[𒆰]] Keil 
+
 𓊵 𓊪 𓏏 'peace' pāx pact 1900 BC all good [[top]] *peh₂ḱ- “fasten, place” ⇔ post bind  

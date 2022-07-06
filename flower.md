@@ -1,5 +1,12 @@
 UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte plant pod biotic  
 
+𒁍 púʳ פְּרִי pri puri in 𒅔𒁍 in-buʳ berry, fruit, flower 
+
+𒅔𒁍  ᶴin-buʳ| flower 
+𓇬 𓈖 𓃀 ᶴ'n-bʳ | flower 
+
+𓊃 𓈙 𓈖 𓆸 Susan™ > schön 
+
 𓁷 𓂋 𓂋 𓏏 𓆰 | flower | ⇔ [[fruit]]  
 
 𓎛 𓈖 𓆰 „cannabis“ [🌹](flower) hong 红 huang 黄 麻 （ephedra)  

@@ -1,3 +1,5 @@
+[[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿  
+
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who”  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
 
@@ -13,7 +15,6 @@ manu ⇔ [[nam]] / nimm / nemen / nämlich
 
 𓎛𓈖𓂝 ⲛⲉⲙ [[nam]] nimm=mit ↯  
 
-[[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿  
 𓏠 𓈖 𓇋 𓄿 [[𓂢]] a part of the arm  
 [[𓂟]] 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓀘  =  
 𓅓 [[𓂝]] 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓌙 𓀀  

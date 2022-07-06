@@ -1,39 +1,58 @@
-# drive treiben ⇔ [[dreh]] ⇔  
+# drive treiben ⇔ [[dreh]] ⇔
 
-𓂧 𓂋 𓀜 | destroy | ⋍ ⇔ [[Troy]]  
-𓂧 𓂋 𓀜 | drive away | drive ++ ⇔ 𐎄𐎍𐎍 dll (oppress)  
+𓂧 𓂋 𓀜 | drive away | drive ++ ⇔ 𐎄𐎍 𐎍 dll •drr (oppress) <> [[terror]]
 𓄿 𓂋 𓌗 | drive away, oppress | < قَهَرَ qahara √courir < ჩაგვრა čagvra  
 𓇋 𓂋 𓌗 | drive away (from) |  
+𓂧 𓂋 𓀜 | destroy | ⋍ ⇔ [[Troy]]  
 
-# drive (motivate)  
+# drive (motivate)
 tarmo @Fin/Karelian Ugric *tärmä  þarmr Swedish tarm ⇔ thermo 𓏏 𓍔 𓄿 𓊮  
 draivi  
 tahto  
 
-# drive (push)  
+# drive (push)
 دَفَعَ dafaʿa =>  𓂧 𓃀 𓅡 𓄿 𓏲 | payment | دَفْع dafʿ  ⇔ eintreiben  
 
-# drive ⋍ travel through-fare  
+# drive ⋍ travel through-fare
 𓂧 𓃀 𓈖 𓂂 𓂻 | go round (a place), travel round (a region) | 𐌳𐍂𐌴𐌹𐌱𐌰𐌽 “go” treiben > travel, drive +++  
 
-# drive (herd animals)  
+# drive (herd animals)
 Trieb, Treiben  
 terelés@Hungarian  
 Treiben < 𓃒 [[Taur]][[ben]]  
 
-# drive ⇔ drift  
+# drive ⇔ drift
 
-# drive ⇔ chase  
+# drive ⇔ chase
 𓐍 𓋴 𓆑 𓍙 𓀜 | drive away |  
 𓐍 𓋴 𓆑 𓍙 𓀜 | chastise |  
 𓐍 𓊃 𓂋 𓎝 𓀜 | dispel, drive away ( evil etc ), clear (a road), remove (dirt) |  
 𓐍 𓊃 𓂸 𓏏 𓃒 | cow | gras? [[cattle]] / Kaspien [[Taur]] 𓏏 𓃒  
 
-# drive ⇔ control (tribes!)  
+# drive ⇔ control (tribes!)
 𓂧 𓄿 𓇋 𓂋 𓌗 𓀜 | control (a tribe)|  
 
 chase ⇔ cattle  
 Treiben < 𓃒 [[Taur]][[ben]]  
 
+# [[hold]] < kel “drive” < care < [[carpe]]
 
+𒆰𒇻 	kul-lu 
+𒆰𒇻 	to hold < herd < PIE *kel- drive कलयति kalayati κέλλω kéllō Tocharian B käl- <> cattle
 
+𒆰𒇷𒍪 	kul-li-zu
+𒆰𒇷𒍪 	ox-driver 
+
+𓋴 𓎛 𓁷 𓂋 𓐡 𓈐 | drive away | scare *(s)ker [[cut]] 
+<>
+𓐍 𓋴 𓆑 𓍙 𓀜 | drive away | √course curse courier
+𓐍 𓋴 𓂋 𓂡 | dispel, drive away | chaser <> kehren !
+𓐍 𓂋 𓊪 𓂥 | drive (cattle), lead | carry < [[carpe]] 
+
+𓎛 𓅱 𓀜 | drive off (cattle) | hw! hu! hau! hüh! chase off hw!
+𓎛 𓀝 𓀜 | drive in, gather (crops) | <> Heu holen haul *kelh₁- (“to call, cry, summon”)
+
+𓍚 𓀜 | drive (cattle), drive away, ward off, oppose, repel | 
+
+𓋴 𓐟 𓄿 𓐍 𓆱 | forcibly drive (into) | ~ spakr ? σπάω (spáō, “to draw out, pull out”)
+𓋴 𓐟 𓄿 𓋴 | drive back, repel, force (ship over), apply (oil) | <> spasm σπασμός ^^

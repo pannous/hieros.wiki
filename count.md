@@ -7,6 +7,7 @@
 𓃀 𓅱 𓐎 𓏛  Buchung ?  
 …? <<<  
 
-
+𒆪𒄯𒊒 	ku-mur-ru +more
+𒆪𒄯𒊒 	addition
 
 [numbers](Numbers)  

@@ -1,5 +1,10 @@
 [𓋊](𓋊)  
 
+[[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿  
+
+𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who”  
+𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
+
 𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  
 𒌋𒌋𒌋 many moons month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
@@ -8,6 +13,8 @@
 𓀀 man  
 𓀀 𓀀 men man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
+
+𓅖 𓇋𓇋 𓅱 𓈗  semen, [[seed]] of [man](min)  <> [[emmer]] 𓅓 𓅓 𓈒 𓈒 𓈒
 
 𓍘 𓇋 𓅆  …tor …tian (s)tan ton  
 𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman |  

@@ -1,4 +1,4 @@
-[[𓇷]] [[𓇸]] [[𓇹]] [[𓇺]]
+[[𓇷]] [[𓇸]] [[𓇹]] [[𓇺]] <> 𓏠 𓈖 𓃒 [[𓄏]] [[𓄋]] [taur]
 
 ☾ 𒌋 YHWH 𓇋 𓂝 𓎛 jꜥḥ ⲓⲟϩ IOH ⲟⲟϩ ый ıy ай ay 𒀭𒂗𒍪 *āńk  
 
@@ -17,7 +17,6 @@
 
 ☽ σελήνη selḗnē סַהַר sáhar.mḗnē μήνη 𒀭𒂗𒍪 ⇔ nin [[𒊩]]  
 
-
 ☽ 𒊩 🌓 MUNUS meso [[middle]]  
 
 𒌋 mono vs lone luna < לְבָנָה l'vaná [[µ]]vaná νη! μήνη mḗnē [[η]]  
@@ -30,10 +29,13 @@
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓  
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
-
+[taur]:
 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  
 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!) <  
 ☽ տարի tari 𐌕𐌉𐌖𐌓 tiur [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ  
+<>
+𓇹 arcu 𒅈𒄷 	ar-ḫu cow, the moon 𓏠 𓈖 𓃒 <>  [[𓄏]] 𓄋 k[[horn]]
+
 
 𒌚 month 𒌓𒌍 ⋍ 𒌚 ITI, ITU, TI₁₀ time [[𒌓]] UTU  
 
@@ -155,3 +157,5 @@ bad ⇔ ominous abominiation
 
 𒂊𒉡𒊭𒌍 	e-nu ša Sin  
 𒂊𒉡𒊭𒌍 	lord of Suen  
+
+𓇹 𓇼 𓂧 𓎲 | monthly festival | •M.AN.D <> Monat

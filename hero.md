@@ -25,6 +25,14 @@ Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals durin
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Blau_Monuments_Priest_King.jpg/170px-Blau_Monuments_Priest_King.jpg) Sumerian  
 ![](https://upload.wikimedia.org/wikipedia/commons/c/c2/Gebel_el-Arak_Knife_ivory_handle_%28front_top_part_detail%29.jpg)  
 
+
+
+𒆠𒍪    ki-zu coach コーチ kōchi 코치 kochi <> կառք kaṙkʿ carriage
+𒆠𒍪    animal-trainer < 𒆠 Kir θήρ Tier 𓄛 @ court zoo
+𒆠𒍪    animal-tamer   <> dompteur domō trainer 
+
+𒆠𒍪    ki-zu ~ 𒌨𒊕 hur-saĝ 
+
 "Tamer of two beasts" 𓀪 𓀫 𓀬 [[Tyrant]]  [[𒌨]][[𒊕]] hur-saĝ Lion-Sager [[saxa]]  
 
 1) 𓏠𓈖 Menagerie Manege management [[MAN]]=[king](hero) [[Min]] [[Menes]] [[Amun]] ⇔  

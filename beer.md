@@ -2,8 +2,10 @@
 
 [𓏊](𓏊)  
 
+𒁉 šikaru 𒅆𒅗𒊑 ši-ka-ri 𒅆𒅗𒊒 	ši-ka-ru ⲥⲕⲟⲣⲕⲉⲣ skorker s'√gär gar 
+
 𒄷𒁍𒊒 	ḫu-bu-ru ha.beer  
-𒄷𒁍𒊒 	a beer jar  
+𒄷𒁍𒊒 	a beer jar
 
 𒁉 BIʳ Bier **beer** [[𓎸]] ⇔ 𓃀 𓈞 𓏏 𓎸 ⇔ 𓈎 𓃀 𓇋 𓇋 𓏊  ⇔ 𓈙 𓃀 𓃀 𓏏 𓏴 𓏳 𓏥  
 𒁉 KAŠ 𓈎 𓃀 𓇋 𓇋 𓏊 Kistenbier ;)  
@@ -19,6 +21,7 @@
 2. jug    𒂁 DUG 𓎹 𓎡 𒁉 ≈ 𒄞𒉺 gud k  
 3. tripod 𒂀 tremble 𓀪  
 
+𒅆𒅗𒊒 	•myg-ka-ru ϩⲉⲙⲕⲓ hemki [[ha]]myco immiaq मद्य madya मदिरा  madirā "met" mowa ᎤᏬᎩᎵ uwogili
 
 𒄯𒈝𒆳𒈨 	ḫur-ḫum-mat me  
 𒄯𒈝𒆳𒈨 	scum, water foam  
@@ -26,4 +29,10 @@
 𒄯𒈝𒆳𒅆𒅗𒊑 	ḫur-ḫum-mat ši-ka-ri <<  
 𒄯𒈝𒆳𒅆𒅗𒊑 	beer foam  
 
+𒅆𒅗𒊒 ši-ka-ru <> шар айраг shar airag
 𒅆𒅗𒊑 ši-ka-ri 𒁉 šikaru™ ⋍ 𓎛 𓏘 𓏏 “beer”  scirp > sirup  
+
+𒅆𒅗𒊒 	…ka-ru գարեջուր gareǰur cerveza “beer”
+
+
+𓎛 𓏘 𓏊 ekaburoro @ Nauruan

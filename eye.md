@@ -9,6 +9,8 @@
 [[𐀊]] (i)ja  
 𒄿𒉡 	eye, job <<
 
+𒀀𒈾𒈾 #anana eyen as in “ayn ghazal” 
+
 D4: '𓁹',
 D5: '𓁺',
 D6: '𓁻',

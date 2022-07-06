@@ -44,3 +44,7 @@ Semit @ [[swamp]] שׁ־ו־ם š-w-m 𓋴 𓇐 𓅓
 𓋴 𓌫 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ ⇔ Schnitt  
 𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ Semit √wit  
 
+
+𒍝𒁴𒈬 	za-dim-mu <<<
+𒍝𒁴𒈬 	lapidary (gem cutter, deemer, dealer …)  lapidārius “of stones” <> lapis “stone”
+

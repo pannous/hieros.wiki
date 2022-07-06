@@ -1,4 +1,4 @@
-## CUT ⇔ [[CHOP]] ϣⲱⲡ  
+## CUT ⇔ [[CHOP]] ϣⲱⲡ
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
 over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] language families.  
 
@@ -19,6 +19,7 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 𓈙 𓈖 𓈙 𓏴 𓂡 | tear up (papers) | schnschen / schnipp,schnapp,schnupp,schnitt schneiden / ⇔  
 
 𓎡 𓆑 𓄿 𓄖 | back, (be)hind | 𒁇 𒅗𒌅 (war)ka-tu  ⇔ [[𓄂]] cut 𓄖  
+
 
 [[scrape]]  
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | Kerben  
@@ -84,7 +85,7 @@ Schneide [[Scheide]] sheat sheathe 𓄞
 𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam  
 
 
-# [[scrit]] script  
+# [[scrit]] script
 𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc  
 𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE *kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
 𓎡 𓄿 𓏏 𓀁 | plan | [[causative]] σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”  
@@ -129,7 +130,7 @@ bite 	cut	⋍🗸	काटना kāṭnā 	گزیدن gazidan 	কামড়
 small 	cute, shorta, niao!	alpa 		choṭā 			choṭā 	nānũ 	lahān 	xoru 	choṭ 	cino  
 short 	cute, short	hrasvá 		choṭā 			madharā 	ṭū̃kũ 	choṭā 	suti, sapor, somu as 	beṭhe 				skurto  
 to cut 	kaṭṭaṇā kappen	kṛntáti 		kāṭnā 			kaṭṭaṇā 	kāpvũ 	kāpṇe 	kota 	kaṭa 				shinel  
-to dig 	<cut	khánati 		khodnā 			puṭṭaṇā 	khodvũ 	khodṇe 	khonda 	khoṁṛa hunavel  
+to dig 	 < cut	khánati 		khodnā 			puṭṭaṇā 	khodvũ 	khodṇe 	khonda 	khoṁṛa hunavel  
 Uralic leikata  
 SLAVIC sekať ciąć, ťať, rezať síci 𓌛  
 Ktt 𓐍 𓏏 𓏏 pluck, cut  
@@ -154,7 +155,7 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 𓎛 𓆰 𓈖 𓏏 𓈙       swampy lake, watercourse    chemp ⋍ swamp / ⇔ / Kanal! :  
 𓎛 𓆰 𓈖 𓏏 𓏯 𓈘 𓈇       swampy lake, watercourse  
 
-# ⋍ slaughter  
+# ⋍ slaughter
 𓋴 𓆑 𓏏 𓌪 𓀜 | slaughter | 𓆑 > lui lach  
 𓊃 𓆑 𓏏 𓌪 𓀜 | slaughter | Schnitt ⇔ [[cut]]  
 𓈙 𓂝 𓏏 𓌪 𓏥 | slaughter | 𓂝 > L (Elle)  
@@ -165,3 +166,5 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 
 𒄩𒊓𒁍 	ḫa-sa-bu  keskeytyä katketa √cut keski “mid”  
 𒄩𒊓𒁍 	to break off  
+
+𓋴 𓎛 𓁷 𓂋 𓐡 𓈐 | drive away | scare *(s)ker [[cut]] 

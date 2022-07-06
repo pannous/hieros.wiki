@@ -9,7 +9,8 @@
 𓅱 𓃀 𓐍 𓏴 𓏛 | be bright | mBright  
 𓅱 𓃀 𓐍 𓏴 𓋳 | be bright | ⋍be bright  
 
-𒁑 = 𒁔 bulug₂ 𒁔 BÚRᵘᵍ bright  
+𒁔 BÚR [[bright]], [[break]], [[part]], release  
+𒁑 = 𒁔 bulug₂ light 𒁔 BÚRᵘᵍ bright 
 𒌓 [[bright]] burn 𒌓𒄒𒉣 Buranun Purattu [[Euphrat]]  
 𒌓 [[bright]] BABBAR 𒆬[[𒌓]] KU₃.BABBAR Kupfer / Silber  
 𒉺𒌓 pa-liḫ = peu**ra** : fear fürchtig fürchterlich  

@@ -9,3 +9,6 @@
 
 face ⇔ facade  
 mian ⇔ mauern  
+
+𒍣𒈬 	zi-mu √seam Schein
+𒍣𒈬 	appearance, face

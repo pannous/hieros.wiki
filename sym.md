@@ -13,3 +13,8 @@
 
 𓋴 𓌫 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ ⇔ Schnitt  
 𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ Semit √wit sym:with  
+
+
+[[𓇲]] बारिश bāriś beriesel QED :
+𓋴 𓇋 𓅓 𓇲 | smoke, fog, mist | 𒅎𒁀𒊒 ᵡim-ba-ru  [[𒅎]] •µbaruⁿ nubrina nebulo nebula 
+𓋴 𓇋 𓅓 𓇲 | smoke, fog, mist | 𒅎𒁀𒊒 im-ba-ru •µbaruⁿ µboira parruma breu boreās βορέᾱς boreāⁿ borrina •forgh fog

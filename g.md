@@ -2,16 +2,16 @@
 
 @g [[gunu]] @s [[šešig]]  
 
-gá 𒂷 ≠ 𒄑 ≠ [[𒇬]] LAGAR  
-gá 𒂷 geš 𒍑 g.uš Gatte/Gott  
-gi=ge=GIⁿ 𒄀 cane  
-gí=gé=KID 𒆤 ghost 𒄇 gidim 𒆤 lil  
-gì=gè=DIŠ𒁹 Γ dash  
-gi5=KI𒆠 [Kyr](kur)  
-gu5=KU𒆪 Kur  
-gu𒄖 cord ⋍ 𒁔  
-gú𒄘 gun2 Genick  
-gu4𒄞 cow GUD cattle  
+𒂷 gá 𒂷 ≠ 𒄑 ≠ [[𒇬]] LAGAR  
+𒍑 gá 𒂷 geš 𒍑 g.uš Gatte/Gott  
+𒄀 gi=ge=GIⁿ 𒄀 cane  
+𒆤 gí=gé=KID 𒆤 ghost 𒄇 gidim 𒆤 lil  
+𒁹   gì=gè=DIŠ 𒁹 Γ dash  
+𒆠 gi5=KI 𒆠 [Kyr](kur)  
+𒆪  gu5=KU 𒆪 Kur  
+𒄖 g u𒄖 cord ⋍ 𒁔  
+𒄘 gú 𒄘 gun2 Genick  
+𒄞 gu4 𒄞 cow GUD cattle  
 
 ĜIŠ 𒄑 GEsche 𓆭  
 GEN 𒃶 gene  

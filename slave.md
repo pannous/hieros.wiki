@@ -115,6 +115,15 @@ Secured @ Kerker = [[Kur]]
 𓈖 𓅘 𓎛 𓋴 𓀏||Nubian|  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀||Nubian|Niger/Neger ⇔ Nachbarn next  
 
+Unfortunately there were strong (linguistic) connections between [[child]] and serf / [[slave]]
+
+𒅈𒁺 	ʸar-du
+𒅈𒁺 	servant, slave  “yard guard”
+
+𒅈𒁕𒌅 	ʸar-da-tu > יַלְדָּה yaldá(ta)
+𒅈𒁕𒌅 	ᵍar-da-tu •girlita
+𒅈𒁕𒌅 	girl𓏏 vs Kerl 
+
 
 𓉺 𓏏 𓏤 𓏪||tribesmen|  
 𓉺 𓏤 𓏥 𓌙 𓀏 𓏥||tribesmen|  
@@ -138,3 +147,10 @@ The last example shows that slaves often had a respectful status: like the defea
 
 𒀸𒁄𒌅 	aš-pal-tu  
 𒀸𒁄𒌅 	social inferior  
+
+Greek coine:
+ⲇⲟⲩⲗⲟⲥ   🇬🇷 m. slave, bondman
+
+
+𒆪𒈬 	duš-mu <> domus
+𒆪𒈬 	slave born in the house

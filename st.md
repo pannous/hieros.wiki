@@ -66,5 +66,9 @@ set => flat, simple ?    سَادَج (sādaj) *sādag ساده sāda
 
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm
 
+𒄿𒌅𒇻 	ˢi-tu-lu settle
+𒄿𒌅𒇻 	to lie down
+
 𒄿𒋃𒌅 	i-šit-tuʳ
 𒄿𒋃𒌅 	storeroom, treasury
+

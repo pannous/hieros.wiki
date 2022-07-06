@@ -26,24 +26,30 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 
 𓋴 𓌉 𓆓 𓇶 S-P-T sapêd… [ash](causative)-white shining strahlend  
 𓋴 𓈙 𓊪 𓇳 S-P-R saphir… 𓋴 𓃀 𓄿 [[𓇼]] 𓇳 [s](causative)-pyro  
-𓋴 𓈙 𓊪 𓇶||be white, be bright| سپید sapêd spyt સફેદ saphed श्वेत śveta swhite سفید safid सफ़ेद safed сафед  
-𓋴 𓈙 𓊪 𓇳||be white, be bright| • sysphyra  
-𓋴 𓈙 𓊪 𓇶||be white, be bright| ⇔ aspen espen™  
-𓋴 𓈙 𓊪 𓇳||be white, be bright| ⇔ sheep Schaf Schwan swan savant = weise  
-𓋴 𓈙 𓊪 𓇳||be white, be bright| ⇔ sheep saphir safran    𓋴𓃀𓄿𓇼 serb? zuri[bu] ဖြူ ˢhpru шурӑ šură ☼  
-𓋴 𓈙 𓊪 𓇶||be white, be bright| 𓇼 սպիտակ spitak +++  
-𓋴 𓈙 𓊪 𓇳||be white, be bright| scheph ⇔ 𑜁𑜧 khaw ?  
-𓋴 𓈙 𓊪 𓇳||be white, be bright| άσπρος ˢáspro +++  
-𓋴 𓈙 𓊪 𓇳||be white, be bright| saphed > shvets 𐍈𐌴𐌹𐍄𐍃 ƕeits ⇔ schweißen svetlý сві́тлий svítlyj  
-𓋴 𓈙 𓊪 𓇳||be white, be bright| સફેદ saphed  سپید sapêd > светъл svetǎl slavic *světьlъ. > سَاطِع sāṭiʿ  
-𓋴 𓈙 𓊪 𓇶||make bright, lighten|  
-𓋴 𓈙 𓊪 𓇶||light|⇔ shine? ⇔  
-𓋴 𓈙 𓊪 𓇶||light|sapêd > ἅπτω ˢháptō  
-𓋴 𓈙 𓊪 𓇶||light|saphir > הבעיר ˢhevʾír  √fire/pyro  
-𓋴 𓈙 𓊪 𓇶||light|sapêd > श्वेत śveta  > הדליק ˢhidlík הצית hitsít 𓌉 ḥḏ 𓌊 ʷḥḏ white  
+𓋴 𓈙 𓊪 𓇶 | be white, be bright| سپید sapêd spyt સફેદ saphed श्वेत śveta swhite سفید safid सफ़ेद safed сафед  
+𓋴 𓈙 𓊪 𓇳 | be white, be bright| • sysphyra  
+𓋴 𓈙 𓊪 𓇶 | be white, be bright| ⇔ aspen espen™  
+𓋴 𓈙 𓊪 𓇳 | be white, be bright| ⇔ sheep Schaf Schwan swan savant = weise  
+𓋴 𓈙 𓊪 𓇳 | be white, be bright| ⇔ sheep saphir safran    𓋴𓃀𓄿𓇼 serb? zuri[bu] ဖြူ ˢhpru шурӑ šură ☼  
+𓋴 𓈙 𓊪 𓇶 | be white, be bright| 𓇼 սպիտակ spitak +++  
+𓋴 𓈙 𓊪 𓇳 | be white, be bright| scheph ⇔ 𑜁𑜧 khaw ?  
+𓋴 𓈙 𓊪 𓇳 | be white, be bright| άσπρος ˢáspro +++  
+𓋴 𓈙 𓊪 𓇳 | be white, be bright| saphed > shvets 𐍈𐌴𐌹𐍄𐍃 ƕeits ⇔ schweißen svetlý сві́тлий svítlyj  
+𓋴 𓈙 𓊪 𓇳 | be white, be bright| સફેદ saphed  سپید sapêd > светъл svetǎl slavic *světьlъ. > سَاطِع sāṭiʿ  
+𓋴 𓈙 𓊪 𓇶 | make bright, lighten|  
+𓋴 𓈙 𓊪 𓇶 | light|⇔ shine? ⇔  
+𓋴 𓈙 𓊪 𓇶 | light|sapêd > ἅπτω ˢháptō  
+𓋴 𓈙 𓊪 𓇶 | light|saphir > הבעיר ˢhevʾír  √fire/pyro  
+𓋴 𓈙 𓊪 𓇶 | light|sapêd > श्वेत śveta  > הדליק ˢhidlík הצית hitsít 𓌉 ḥḏ 𓌊 ʷḥḏ white  
 𓊏 𓊪 𓇳 | (adj.) white, bright |  
 
 𓎛 𓌈 𓆓 𓇶 | white, bright | hell dhr𓌈dj?  
+
+𓋴 𓈙 𓊪 𓇶 | be white, be bright| ⇔ aspen espen™  
+𒅋𒁖𒆪   ˢᵖil-dak-ku   shpel derek   سپیدار sepidârᵏ 
+𒅋𒁖𒆪    (a type of) poplar ( терек то́поль 𓇶 𓇳 derek vs dark ! )
+
+
 
 Thoroughly IE:  
 šviẽsti “to gleam”,  
@@ -57,7 +63,7 @@ Sanskrit श्वेत (śvetá, “white, bright”.
 
 𓋴 ṣafrāʾ ʾáṣfar red/yellow/bright safran!  
 
-𓋴 𓈙 𓊪 𓇳||be white, be bright | ⇔ ghost 𓋴𓈙 spuk 𓋴𓈙𓊪𓇳 ?  
+𓋴 𓈙 𓊪 𓇳 | be white, be bright | ⇔ ghost 𓋴𓈙 spuk 𓋴𓈙𓊪𓇳 ?  
 
 [[𓌌]] ⋍ 𓋴𓌈𓆓𓇳  
 [[ⲉ]][[ⲣ]]ⲟⲩⲱⲃϣ white ⇔ ivory ebony?  

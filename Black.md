@@ -29,3 +29,5 @@
 
 char ⇔ [[charm]]  
 𒄩𒈬 	ḫa-mu chaff, raft, rubbish √khem:[[black]]/dirt  
+
+"περκνός" perknos, meaning "blue-black"

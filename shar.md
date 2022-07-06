@@ -1,6 +1,10 @@
-[[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > sultan  
+[[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > [[sultan]]  
 
 𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒃻 𒋩 𒉻 šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
+
+𓇓 𓏏 𓈖 sultan < šartan :
+𓇓 𓏏 	ⲟⲩⲣⲟ  sharos    ♂
+𓇓 𓈞 𓏏 ⲟⲩⲣⲱ shariš(a) ♀
 
 𒊬[[𒊑]] šar-ri [[shar]]:[[zar]]\king ([[𒋗]][[𒉡]] šu-nu [[sein]]/their )  
 𒊬[[𒊏]][[𒊍]] šar-ra-as ⇔ цари́ца caríca cȁrica (queen) [E](silent)rika ⇔ [kor](kar)al Karl Carol  

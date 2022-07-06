@@ -171,9 +171,10 @@ may lead to an unwary identification of 𓁷 as 𓊪. This should never be done 
 This kind of identification is however rampant in the reconstruction of phonetic sign values, often because we just dont have the phonetic value for many extra alphabetic signs and [[determinants]] , which value was usually assumed to be known and rarly spelled out, e.g.  
 𓋁 𓊡 east wind was known to represent the longer form 𓋁 𓃀 𓏏 𓊡  ( ⇔ [[wind]] [[bend]] [[levante]] )  
 
-Similarily, permutations may represent different states, variants or branches of a root, e.g. ‘earth’ and ‘acres’:  
+Similarily, permutations may represent different states, stages, variants or branches of a root, 
+e.g. ‘earth’ and ‘acres’:  
 𓎛 𓄿 𓏏 𓈅 𓏥        fields, arable lands, earth, mould hearth  
-𓄿 𓎛 𓏏 𓈇     field, arable land, earth, mound  
+𓄿 𓎛 𓏏 𓈇          field, arable land, earth, mound    ahert
 
 
 
@@ -187,3 +188,19 @@ https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/b%C5%ABan%C4%85 res
 flow “not cognate with Latin fluō despite similarity”  
 
 [[7]] seven PIE *septḿ̥ and PS *s¹abˁ- “there is no way those two are related unless we completely revise the sequence of sound changes in both families”  
+
+
+https://en.wiktionary.org/wiki/%CE%B1%E1%BC%B0%CE%B3%CF%85%CF%80%CE%B9%CF%8C%CF%82#Ancient_Greek
+
+"influence of αἰγυπιός “vulture” by γύψ gúps, “vulture” seems unlikely"
+…
+…
+…
+
+…
+
+
+…
+
+
+…

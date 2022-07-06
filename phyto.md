@@ -1,4 +1,4 @@
-# 𒇥 phyto botany biota 𒋾 bionta? 本 běn{ter} plant  
+# 𒇥 phyto botany biota 𒋾 bionta? 本 běn{ter} plant
 
 𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota  
 
@@ -35,13 +35,26 @@ Definative reanalysis between
 
 𓅘 𓎛 𓃀 𓏏 𓆰 herbs / phyto [𓆰](𓆰)  
 
-# Band 本 [[plant]]  
+# Band 本 [[plant]]
 𓊹 𓏜 | god's book | Banter ⇔ der Band [[bind]] 𓃀 𓏏 𓎱  
 𓎛 𓃀 𓏏 𓎱 𓍼 | ritual book | HGebet! ≠ 𓃀𓃀 bible  
 𓎲 𓏏 𓏛 | ritual book | ← 𓃀 𓏏 𓎱 => fest passat…  
 
-# bud > wood  
+# bud > wood
 𒇥 bu4 “wood”  
+
+# berry ~ [[fruit]] ~ flower™
+𒁍 púʳ פְּרִי pri in 𒅔𒁍 in-buʳ berry, fruit, flower 𓇬 𓈖 𓃀 | flower ( 𒅔 ~ 
+
+𓊃 𓈙 𓈖 𓆸   | flower | Susan™ 𓆸 > schön 
+𓇬 𓈖 𓃀 ᶴ'n-bʳ | flower | 𓇬 śysyn zusammen [[doubling]] 
+𒅔𒁍  ᶴin-buʳ | flower | 𓆸 ⋍ 𒅔 
+
+[[𓆸]] flower phylo [[phyto]] bio … component not silent!
+
+
+
+
 
 
 padule (Italian)  Romanian pădure palūs, palūdem *pëýll, *pëdyll “forest, wood”  ⇔ phyto  

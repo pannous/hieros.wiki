@@ -1,5 +1,7 @@
 scrape > carve Kerbe PIE *gerbʰ- “to scratch” [[scrit]] [[script]]  
 
+[[𒆰]] Keil cull
+
 [[scratch]]  
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | grate+++ > cut grabar grábháil scrape < graphit [p already lost !]  
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | kaivertaa  

@@ -1,5 +1,23 @@
-[𓇓](𓇓)𓏏 sultan => [[zar]]tan  
-𓋴 𓌬 𓏏 𓏛 scout/escort  
-[[𒊬]][[𒊑]] šar-ri [[shar]]>sultan  
+𓇓 𓏏 𓈖 sultan < šartan < [[shar]][[don]] < [[zar]][[don]]
+𓇓 𓏏 	ⲟⲩⲣⲟ  shouros    ♂
+𓇓 𓈞 𓏏 ⲟⲩⲣⲱ shouriš(a) ♀
 
-𒃶 qan “[[cane]]” in   𒃶𒊭𒆷𒇻  qan ša-la-lu  a reed [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]]  
+[𓇓](𓇓)𓏏 sultan => [[zar]]tan  
+
+𓇓 𓏏 𓈖 “nesut“ honorary permutation
+
+[[𒊬]][[𒊑]] šar-ri [[shar]]>sul[[tan]]
+
+𓋴 𓌬 𓏏 𓏛 scout/escort  
+
+Usually 𓏏 𓈖 tan is written with special sign 𓌙 but not for kings. Either because 𓌙 has teutan 'people' associations or because 𓏏 𓈖 emphasizes [[Don]] “king”.
+
+sultan ~ ša-la-lu in 𒊭𒆷𒇻  :
+𒃶 qan “[[cane]]” in   𒃶𒊭𒆷𒇻  qan ša-la-lu  a reed 
+[[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]]  
+
+
+𓆤 | king of Lower Egypt | ⲃⲁⲥⲓⲗⲉⲩⲥ ~ bee.lower <> [[Baal]]
+
+
+While the distinction between king and queen in coptic (as in english) was merely an ablaut, originally it was voiced 𓈞 𓏏 ḥmt hemet <> himness <> 𓐍 𓈖 𓌰 𓅓 𓋴  [[friend]]

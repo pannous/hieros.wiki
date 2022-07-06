@@ -3,6 +3,10 @@ Mycenaean 𐁁𐀓𐀠𐀴𐀍 ai-ku-pi-ti-jo (egyptian)
 Αἴγυπτος Aíguptos  
 [[𒄭]][[𒆪]][[𒌒]][[𒋫]][[𒀪]] ḫikuptaḫ  
 
+𒍣𒁍  zi-bu γύψ gúps αἰγυπιός aigupiós “vulture” @ Egypt
+𒍣𒁍  zbi-bu სვავი svavi “vulture” 
+𒍣𒁍  (designation of locust), vulture 𓄿 𓅐
+
 Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠) [Magan](https://en.wikipedia.org/wiki/Magan_(civilization)) 𒈣𒃶 Mekkan Mecca  
 [[mergar]] 𒈨𒈛𒄩𒆠 Melukhkha ⇔ [[merika]] [[tamerika]] 𓇿 𓌻 𓂋 𓏮 𓇜 𓊖 [[egypt]]  
 

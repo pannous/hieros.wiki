@@ -1,8 +1,16 @@
-𓃶 vs 𓃙  
+𓃶 vs 𓃙 𓃚 𓃵 𓃘 𓃲 𓃴 
 
 𓃵 ibex > 𓇋 𓃀 𓏡 𓅱 𓃲  
 𓃶 bock boc/boz > oc/oz ⇔ bos ox 𓃒  
 𓃙 goats gat/gaz 𓃴 gazelle kaz/kat kid cattle 𓃒 𓃙 ⋍ 𓃔 cow ⇔ gavr 𓃙 caprico  
+
+# chimera
+chimera  monstrous creature with parts from multiple animals pun of [[χ]] + μέρος méros “part”
+
+𓃙 χίμαιρα khímaira “female goat ” from 
+𓃶 χίμαρος khímaros goat ” PIE *ǵʰey-. 
+𓃙 ᵡimmeru 𒅎 𒈨𒊒 ᵡim-me-ru sheep
+𓃘 χmārā ᶜimēra 𓄙 𓅓 𓃘 [[𒀲]] imērum < *ḥimār “donkey” 𐎈𐎎𐎗 ḥmr ܚܡܪܐ ḥmārā < 𒄿𒈨𒊒 ᶜi-me-ru gomar 
 
 # goat
 [[𒄞]] GUD goat / [[cattle]]  

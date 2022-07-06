@@ -1,10 +1,14 @@
-# CHARM  
+# CHARM
 
 [𓎃](𓎃)  
 [[𓊮]] | be warm, hot, have fever, become feverish |  
 
 Proto-Indo-European *gʷʰer- “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma).  
 Proto-Indo-European *gʷʰer- *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti) garen  
+
+𒅎𒈬 	im-mu  PIE  ἦμαρ êmar “day” *h₂eh₃mr̥ “heat”
+𒅎𒈬 	daytime, heat (of day)
+
 
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 

@@ -1,9 +1,27 @@
-# fear  
+# fear
 
 𒁄𒄩 pal-ḫa peur fear 怕 pà(hai)  
 
-𒁍 𒈛 𒌅 	pu-luḫ-tu •Flucht < •Furcht  
+𒅆 •PAK во́ка begi πAug աչք ačʿkʿ আঁখি ãkhi okulo <  во́ка vóka begi @Basque < бӏаьрг bʿärg !!! > ⲃⲁⲗ bal
+
+𒅆𒌅 	•pak-ḫit-tu פָּחַד pákhad “fear”
+𒅆𒌅 	•bärg-ḫit-tu ፍርሃት fərhat 𐍆𐌰𐌿𐍂𐌷𐍄𐌴𐌹 faurḫtei feared Furcht™ frygt paüra peur 
+𒅆𒌅 	fear <> φόβος phóbia <> во́ка <> verbergen! *bʰergʰ бере́чь beréčʹ *berťi <> wart <> guard
+
+𒄯𒁀𒋗 ᵠḫur-ba φόβος phóboς < •phurbia™ phobie
+
+𒁍𒈛𒌅 	pu-luḫ-tu •Flucht < •Furcht  
+𒁍𒈛𒌅 	pu-ruḫ-tu •Flucht < •Furcht  
 𒁍𒈛𒌅 	fear(someness) ⇔ beast 𒁍𒇻 	•puᵏ-ru  
+
+# •GVR
+𒅆  ҡурҡыу qurqïw “fear” 
+
+𓋴 𓂋 𓅾 Graus <  
+𓋴 𓂋 𓅾 gorky qorxu ҡурҡыу *kork@Turk ⇔ [[Kerker]] [𓂓](𓂓)[[𓊖]]  
+𓋴 𓂋 𓅾 ჴერლʻომ qerlʻom  
+𓋴 𓂋 𓅾 кхера   qērə  
+𓋴 𓂋 𓅾 tsoro @ Hausa +++  
 
 𒄯 𒁀 𒋗 ḫur-ba-šu | [[horror]] fear  
 𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost  
@@ -12,11 +30,6 @@
 𒄯 𒁀 𒋗 	ˢḫur-ba-šu  | 𓋴 𓂋 𓅾 | fear  
 𒄯 𒁀 𒋗 	ᵍḫur-ba-šu  | 𓋴 𓂋 𓅾 | Graus  
 
-𓋴 𓂋 𓅾 Graus <  
-𓋴 𓂋 𓅾 gorky qorxu ҡурҡыу *kork@Turk ⇔ [[Kerker]] [𓂓](𓂓)[[𓊖]]  
-𓋴 𓂋 𓅾 ჴერლʻომ qerlʻom  
-𓋴 𓂋 𓅾 кхера   qērə  
-𓋴 𓂋 𓅾 tsoro @ Hausa +++  
 
 𓅾 𓏏 𓏤  kṣuḍ ϩⲟϯ, (ⲉⲣ) ϩⲟⲧⲉ ggʷd ⇔ Ganter [[goose]].the  
 

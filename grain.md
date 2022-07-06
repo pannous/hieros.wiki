@@ -19,3 +19,6 @@ Dagan 𒀭𒁕[[𒃶]] Deo Grain, GAN, KAN ḫé 𒃶
 
 𒋡𒊑𒌅 	qa-ri-tu ⋍ grain …  
 𒋡𒊑𒌅 	grain-store  
+
+𒆥𒈬 	qeʳ-mu  ~ grain
+𒆥𒈬 	flour, to grind
