@@ -3,7 +3,7 @@
 [[𓈈]]  
 [[𓐛]] 𓏤  
 
-𓋴 𓃀 𓏏 𓏮 𓈙 𓈅 𓏤 | enclosure | separate(ion) se'períbolos περίβολος 
+𓋴 𓃀 𓏏 𓏮 𓈙 𓈅 𓏤 | enclosure | separate(ion) se'períbolos περίβολος  
 
 𓋴 𓍏 𓃀 𓄿 𓏜 | open, reveal (oneself) |  separate > sprechen? ++?  
 

@@ -1,4 +1,4 @@
-# set
+# set  
 
 ⇨ sit steh ST  
 
@@ -7,5 +7,5 @@
 
 𒀭𒈹[[𒋝]]  SIG setting [[Venus]] Evening Star  
 
-𒊺𒌅 	še-tu
-𒊺𒌅 	to be, leave remaining < set
+𒊺𒌅 	še-tu  
+𒊺𒌅 	to be, leave remaining < set  

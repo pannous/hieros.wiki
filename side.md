@@ -2,7 +2,7 @@
 [[𓂡]] [[𒀉]] ⇔ 𓋴 𓂝 ⋍ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši 𒄿𒁺  
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du side [[shoulder]], arm  
 
-𒁕 idû < šidu 𒋃𒁺 šid-du **side** , edge
+𒁕 idû < šidu 𒋃𒁺 šid-du **side** , edge  
 
 4 cardinal directions, steerings  
 

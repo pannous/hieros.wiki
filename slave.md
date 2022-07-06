@@ -155,8 +155,8 @@ Greek coine:
 𒆪𒈬 	duš-mu ⇔ domus  
 𒆪𒈬 	slave born in the house  
 
-𒆳𒃻𒊒 	kur-gar-ru Kurios
-𒆳𒃻𒊒 	(male cultic prostitute)
+𒆳𒃻𒊒 	kur-gar-ru Kurios  
+𒆳𒃻𒊒 	(male cultic prostitute)  
 
-𒁓𒊭𒉡 	bur-ša-nu Burschen
-𒁓𒊭𒉡 	servant
+𒁓𒊭𒉡 	bur-ša-nu Burschen  
+𒁓𒊭𒉡 	servant  

@@ -1,6 +1,6 @@
 [[𓃀]] πᾶν ⇔ Bein  
 
-[[𒉼]] PAN 𒌀𒉺𒉡   til-pa-nu “bow”
+[[𒉼]] PAN 𒌀𒉺𒉡   til-pa-nu “bow”  
 
 [[𓎟]] Pan (Pfanne) as in 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | •Pankal QED  
 

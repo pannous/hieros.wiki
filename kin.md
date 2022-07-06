@@ -1,5 +1,5 @@
 [𓌢](𓌢)  
-[[𒁶]]𒋾 kimtu  𒁶𒌅 	kim-tu common kin'dom “family”
+[[𒁶]]𒋾 kimtu  𒁶𒌅 	kim-tu common kin'dom “family”  
 [[syn]] [[com]] [[gyne]]  οικογένεια oikogéneia  
 
 
