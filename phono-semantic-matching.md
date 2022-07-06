@@ -1,6 +1,6 @@
 Phono-semantic matching  
 
-Stronger than soft [[alignment]]
+Stronger than soft [[alignment]]  
 
 [[Wanderwords]] which are adopted phonetically but reinterpreted beyond [[reanalysis]] undergo so called Phono-semantic matching: e.g.  
 
@@ -17,10 +17,10 @@ Chinese has a large number of homo/heterotonal homophonous morphemes, which woul
 
 合羽 (kappa) for the Portuguese capa, a kind of raincoat. The characters can mean "wings coming together", as the pointed capa resembles a bird with wings folded together.  
 
-# acronym readings
+# acronym readings  
 Acronym readings are an extreme form of PSM and can yield almost anything, any connection in any language.  
 
-# subunit matching
+# subunit matching  
 This is why in the analysis of words in the dictionary corpus, splitting long sequences of signs into short meaning-lets instantly yields absurd connections at the scholars volition. Most of them likely wrong. Under all circumstances must a most exhaustive matching be preferred to a subunit matching. Prime example being  
 
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱 [[𓌝]] horse chariot  
@@ -32,7 +32,7 @@ On the other hand [[alphabetic-change]] can broaden the possibile associations e
 This quickly results in the [[wildcard-fallacy]]  
 𓎛 𓇳 𓎛 | forever eternal | √[[DURA]]  
 
-# calques
+# calques  
 
 
 Icelandic  DANGER: PIE!  

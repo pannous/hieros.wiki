@@ -1,4 +1,4 @@
-# SIT / SET / STEH
+# SIT / SET / STEH  
 
 [[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
 [[𓆖]] stur < [s](causative)'[[dure]] धीर dhīra  
@@ -64,11 +64,11 @@ set => flat, simple ?    سَادَج (sādaj) *sādag ساده sāda
 
 [[𓍡]] [[𓉽]] [[𓏱]] Marterpfahl [[pole]] [[post]] 𓅓 𓊃 𓏏 𓉽 Mast •marzt [[st]]  
 
-[[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm
+[[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm  
 
-𒄿𒌅𒇻 	ˢi-tu-lu settle
-𒄿𒌅𒇻 	to lie down
+𒄿𒌅𒇻 	ˢi-tu-lu settle  
+𒄿𒌅𒇻 	to lie down  
 
-𒄿𒋃𒌅 	i-šit-tuʳ
-𒄿𒋃𒌅 	storeroom, treasury
+𒄿𒋃𒌅 	i-šit-tuʳ  
+𒄿𒋃𒌅 	storeroom, treasury  
 

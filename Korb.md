@@ -1,12 +1,12 @@
 [𓇥](𓇥) ϫⲱⲃⲉ  
 [[𓎦]] ⇔ [[bag]] [[𓎤]]  
 [[𓐍]] [[𓎡]] Korb 🗑 🧺 (from side / above)  
-[[𒄽]]𒁍 	ḫup-pu •Kurp-pu Korb “a basket”
+[[𒄽]]𒁍 	ḫup-pu •Kurp-pu Korb “a basket”  
 
-𓈎 𓂋 𓆑 𓋳 bag KORB <> 
+𓈎 𓂋 𓆑 𓋳 bag KORB ⇔  
 
-𓐍 cratis crātis  wickerwork, bundle of brush, fascine, hurdle
-Possibly from Proto-Indo-European *kr̥tis from root *kert- (“to weave, twist together”), but according to Michiel de Vaan, unlikely. If so, compare Latin crassus, Sanskrit कृत् (kṛt, “to spin”) and, according to Michael Witzel, Sanskrit कवि (kavi, “reins, ladle”). The connection with Ancient Greek κύρτος (kúrtos, “weel”) has also been dismissed by R. S. P. Beekes.[1] Alternatively from *kréh₂-tis; compare Proto-Germanic *hurdiz.
+𓐍 cratis crātis  wickerwork, bundle of brush, fascine, hurdle  
+Possibly from Proto-Indo-European *kr̥tis from root *kert- (“to weave, twist together”), but according to Michiel de Vaan, unlikely. If so, compare Latin crassus, Sanskrit कृत् (kṛt, “to spin”) and, according to Michael Witzel, Sanskrit कवि (kavi, “reins, ladle”). The connection with Ancient Greek κύρτος (kúrtos, “weel”) has also been dismissed by R. S. P. Beekes.[1] Alternatively from *kréh₂-tis; compare Proto-Germanic *hurdiz.  
 
 
 [[𒄒]] •καρπό 𐀏𐀡  

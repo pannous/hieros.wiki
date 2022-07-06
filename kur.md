@@ -34,7 +34,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓈊](𓈊) cird [[𒆳]] 𐘿 ⛼ 山 三 [3](3) vs [4](4) 𓊖 𐘾 quart 四 sìr  *hrids  
 [𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí 𐎙𐎗 ġr сан սար sɑɾ cerro ܛܘܪܐ kĩrĩma…)  
 [𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
-𓈉 [[curve]]s 𓈎 𓃀 𓄲 𓏛 ق و س q-w-s [[𓆙]] kurbent 𓐍  curve Kurven <> [[kur]][[bend]]/[[wind]]
+𓈉 [[curve]]s 𓈎 𓃀 𓄲 𓏛 ق و س q-w-s [[𓆙]] kurbent 𓐍  curve Kurven ⇔ [[kur]][[bend]]/[[wind]]  
 [𓊎](𓊎) cairn of grain 𓇤 𓊎 ksar قَصْر qaṣr granary / village  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns 𒄥𒊒𒉡   gur-ru-nu   heap, pile  
 [[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
@@ -385,5 +385,5 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 
 𒅕𒆗𒇻   ir-kal-lu   underworld  
 
-𒄿𒆪  i-kuʳ Acker acre 
-𒄿𒆪  field, a measure of area, ditch, dyke
+𒄿𒆪  i-kuʳ Acker acre  
+𒄿𒆪  field, a measure of area, ditch, dyke  

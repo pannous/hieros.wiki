@@ -13,7 +13,7 @@
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
 [[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir”  
 
-# DU
+# DU  
 𓏙  𓏚  
 𒌇 𒆕  
 

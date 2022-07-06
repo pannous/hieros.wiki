@@ -6,7 +6,7 @@
 
 𓅱 𓊃 𓈙 𓏏 𓂺 𓈗 𓐎 𓏥 | urine | uz-shit aus-schied  
 
-𒄿𒊭𒊒 	ᶴi-ša-ru 	penis <> schütt
+𒄿𒊭𒊒 	ᶴi-ša-ru 	penis ⇔ schütt  
 
 
 𒂍𒋃𒋾 	bit šit-ti : bäud-sit / bath-shit +++  

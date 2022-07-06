@@ -1,15 +1,15 @@
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 𒋫 [[Taur]]/[[cattle]] [[𒄞]] gudeal [[cow]]® үгеҙ ügeð  𓃖 𓃕  
 
-# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]
+# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]  
 
 [[☽]] տարի tari 𒋫 [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 
 
-𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier [[Tier]] 
+𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier [[Tier]]  
 
 Taur:  
 Proto-Indo-European *táwros “bull, ox”  
-Proto-Semitic       *ṯawr > 
+Proto-Semitic       *ṯawr >  
 
 Taur 𐎘𐎗 ṯr 𐩻𐩥𐩧 ṯwr תורא tawrā ثَوْر ṯawr ሶር sor  שׁוֹר šor 𒋗𒌑𒊒 šūrum  
 𒄞[[𒌉]] GU4.TUR Getier šu-lum تاول tāvel ثور ṯōr שׁוֹר šor ⇔ Stier  
@@ -89,7 +89,7 @@ Unusual consistent reading 𓌻 AmaTa ?
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red QED  
 
-# [[cheese]]
+# [[cheese]]  
 τυρί tyrí τυρός turós 𐀶-𐀫	tu-ro	Mycenaean: 𐀶𐁊 tu-ryo 𐂤 sīrs  
 
 Taur ⇔ Bauer > bull  
@@ -103,11 +103,11 @@ bull βοῦς boûs bos böse
 bull ⇔ [[cow]] គោបា koo baa  
 
 
-𓏏 𓊪 𓇋 𓅱 𓃒 | ox | Tapir > ταῦρος  => 𒋫 Taur vs Bauer 𒁍 púʳ par פר [[bull]]
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox | Tapir > ταῦρος  => 𒋫 Taur vs Bauer 𒁍 púʳ par פר [[bull]]  
 
-[[𒋫]] [[ⲁ]] ⋍ [[𐌳]] dha ALTA al𐌸a ≠ alpha pha [[α]] [[𒁍]] 
+[[𒋫]] [[ⲁ]] ⋍ [[𐌳]] dha ALTA al𐌸a ≠ alpha pha [[α]] [[𒁍]]  
 
-1000 𓆼 Kilo Cow Ϧ 1000 Taursend 1000 אלפא ’alpā’
+1000 𓆼 Kilo Cow Ϧ 1000 Taursend 1000 אלפא ’alpā’  
 
 
 [𓃾](𓃾) [α](alpha) al’phai : das Alp Vieh  

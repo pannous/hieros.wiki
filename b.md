@@ -4,7 +4,7 @@
 [[𒁁]] be=BAD:  [[𓉐]] port, part, פֶּתַח [[open]] [[𓍏]][[𓃀]]  
 [[𒁀]] ba    :  break [[who]]  
 [[𒁉]] bé=bi :  beer  
-[[𒉺]] bá=PA :  páttar feather [[𓇋]] 𒁁𒋻 
+[[𒉺]] bá=PA :  páttar feather [[𓇋]] 𒁁𒋻  
 [[𒉈]] bí=NE :   pyro paḫḫur 𒉺𒀪𒄯 fire  
 [[𒉿]] bì=PI :  W uðn [[𓄔]] wisdom 𓇋 𓂧 𓈖 [[𓄔]] 𐍅𐌰𐌻𐌳𐌰𐌽 walten  
 [[𒁍]] bu    :  pull  

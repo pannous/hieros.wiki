@@ -46,8 +46,8 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 𓎛 𓌈 𓆓 𓇶 | white, bright | hell dhr𓌈dj?  
 
 𓋴 𓈙 𓊪 𓇶 | be white, be bright| ⇔ aspen espen™  
-𒅋𒁖𒆪   ˢᵖil-dak-ku   shpel derek   سپیدار sepidârᵏ 
-𒅋𒁖𒆪    (a type of) poplar ( терек то́поль 𓇶 𓇳 derek vs dark ! )
+𒅋𒁖𒆪   ˢᵖil-dak-ku   shpel derek   سپیدار sepidârᵏ  
+𒅋𒁖𒆪    (a type of) poplar ( терек то́поль 𓇶 𓇳 derek vs dark ! )  
 
 
 

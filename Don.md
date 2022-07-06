@@ -42,5 +42,5 @@ Ingulz : Anglo-Saxon homeland
 𒁲𒉡𒁕𒉡 	di-nu da-nu •[[don]]  
 𒁲𒉡𒁕𒉡 	to pass verdict  
 
-𒄿𒁷𒉡 	ᶜi-tin-nuᵗ سازنده sâzande  <<?>> строител҄ь stroitelʹĭ  (telʹĭ ~ DON give)
-𒄿𒁷𒉡 	builder בַּנַּאי banai Bauner [[bau]] 𒁷
+𒄿𒁷𒉡 	ᶜi-tin-nuᵗ سازنده sâzande  <<?>> строител҄ь stroitelʹĭ  (telʹĭ ⋍ DON give)  
+𒄿𒁷𒉡 	builder בַּנַּאי banai Bauner [[bau]] 𒁷  

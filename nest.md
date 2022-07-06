@@ -8,18 +8,18 @@
 𓅸𓉐 | nest|ბუდე Bude [[𓉐]] pesä আবাস abaś բույն buyn (nest)  
 𓅸𓉐 | nest| ⲃⲏⲃ m. cave, hole, den, nest << Bab(ilon)  
 
-•cynesšos #qinnu [[𒇦]] [[𒆼]] <> [[kin]] kinder
-𒆥𒉡 	qin-nu
-𒆥𒉡 	nest
-<>
-𒆥𒈾𒋡𒈾𒉡 	qin-na qa-na-nu
-𒆥𒈾𒋡𒈾𒉡 	to build a nest ++
-<>
-𒆥𒁓𒊒 	kin-bur-ru burrow ! <> bury birth
-𒆥𒁓𒊒 	a nest
+•cynesšos #qinnu [[𒇦]] [[𒆼]] ⇔ [[kin]] kinder  
+𒆥𒉡 	qin-nu  
+𒆥𒉡 	nest  
+⇔  
+𒆥𒈾𒋡𒈾𒉡 	qin-na qa-na-nu  
+𒆥𒈾𒋡𒈾𒉡 	to build a nest ++  
+⇔  
+𒆥𒁓𒊒 	kin-bur-ru burrow ! ⇔ bury birth  
+𒆥𒁓𒊒 	a nest  
 
-𒆥𒁁𒊒 	qe-be-ru
-𒆥𒁁𒊒 	to bury  !!
+𒆥𒁁𒊒 	qe-be-ru  
+𒆥𒁁𒊒 	to bury  !!  
 
 
 ⲙⲟϩ 	 	m. nest, brood of young, *MNəst ⇔ Mose  

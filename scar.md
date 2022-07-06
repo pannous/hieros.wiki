@@ -1,13 +1,13 @@
-# scar
+# scar  
 
 Excessive PIE root *(s)ker “to cut” carve scar scrap scrape  
 Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus “ curve ”.  
 
 𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ scratch ⇔ Schere ⇔ schnitt  
 
-𓋴 𓂋 𓈎 𓏏 𓆫 •sorqvioth skorpiós
-𒍪𒋡𒆥𒁍 	zu-qaʳqiʳpu  scorpion σκορπιός skorpiós 
-𒀯 𒄈 𒋰  Zuqaqīpu Scorpio •S-GÍR-PU (sic!) 
+𓋴 𓂋 𓈎 𓏏 𓆫 •sorqvioth skorpiós  
+𒍪𒋡𒆥𒁍 	zu-qaʳqiʳpu  scorpion σκορπιός skorpiós  
+𒀯 𒄈 𒋰  Zuqaqīpu Scorpio •S-GÍR-PU (sic!)  
 
 PIE *skrebʰ- “to engrave” < *(s)ker “to cut” [[scar]]  
 scrape > [[script]] scribō scribe > [[scrit]] scratch!  

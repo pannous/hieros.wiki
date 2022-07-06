@@ -1,4 +1,4 @@
-# dark [[𓐍]] Grau ⇔ Kerker
+# dark [[𓐍]] Grau ⇔ Kerker  
 
 dark < dreck < [[track]]  
 dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn  
@@ -31,7 +31,7 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 𓎡 𓎡 𓅱 𓇰 | darkness | kala=black kaka=bad  +++  
 𓎡 𓎡 𓅱 𓇰 𓄥 𓅱 𓇰 | twilight | ⇔ quiet 𓎡 𓏏 𓎡 𓏏  
 
-# 𓎡 K⇔T change
+# 𓎡 K⇔T change  
 
 𓎡𓎡 T-K shift:  
 𓎡𓎡 kako  

@@ -3,8 +3,8 @@
 𓈖 𓏮 | now … |  
 𓈖 𓏮 | now … | 𒁲 maritime ⋍ ma-ti-ma  
 
-𒄿𒋀𒈾 	i-nan-na 
-𒄿𒋀𒈾 	now (genau nun)
+𒄿𒋀𒈾 	i-nan-na  
+𒄿𒋀𒈾 	now (genau nun)  
 
 𒀀𒉏𒈠 	a-num-ma  
 𒀀𒉏𒈠 	now  
@@ -12,7 +12,7 @@
 𒀀𒁲𒈠𒋾𒈠 	a-di ma-ti-ma  
 𒀀𒁲𒈠𒋾𒈠 	until now  
 
-# maintenant ⇔ en ce moment ⇔ [[manu]] [[tend]]
+# maintenant ⇔ en ce moment ⇔ [[manu]] [[tend]]  
 
 𓎼 𓂋 𓏏 | (enclitic part.) moreover, now |  
 

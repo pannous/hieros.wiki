@@ -40,4 +40,4 @@
 [𓄥](𓄥) σῶμα sôma “body”  
 [[𒋢]]𒈬    soma my body  
 𒍮𒊒 zum-ru •somar “body”  
-𒍮𒊒 zum-ru •somar (mar~mere~μέρος méros [[part]] > body ) 
+𒍮𒊒 zum-ru •somar (mar⋍mere⋍μέρος méros [[part]] > body )  

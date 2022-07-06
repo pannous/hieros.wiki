@@ -7,8 +7,8 @@
 
 [[𓇥]]𓂋 ḏ#ḏr totar > total  
 
-𒆰𒆷𒌅 	kul-la-tu [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam [[𒆰]]
-𒆰𒆷𒌅 	all of..., totality
+𒆰𒆷𒌅 	kul-la-tu [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam [[𒆰]]  
+𒆰𒆷𒌅 	all of..., totality  
 
 
 𒃻𒊒𒌨 [[𒆗]] 𒁕𒄉𒈨  

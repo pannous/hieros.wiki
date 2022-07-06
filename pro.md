@@ -1,4 +1,4 @@
-# pro
+# pro  
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  
@@ -12,7 +12,7 @@ Excessive prefix in myriad similar forms and meanings:
 
 𓂋 ⲣⲱ⳼ ⲣⲟ rō < ⲧⲁⲡⲣⲟ tapro! ⲑⲣⲱϥ?  [[pro]] [[proto]] Fresse [[ratio]] ⇔ le'pa 𓊪 [[𓂎]] [[𓂏]]  
 
-# PRO as verb !
+# PRO as verb !  
 amīcōs parāre ― befriend ⇔  pariō “to produce” and properus “ready”  
 PIE *per- “produce, procure, bring forward, bring forth” prepare provide furnish comparo apparō purpose  
 

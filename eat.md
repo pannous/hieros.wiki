@@ -1,4 +1,4 @@
-# eat ⇔ [[drink]]
+# eat ⇔ [[drink]]  
 
 𓏘 𓏘 𓀁 | eat | kīkā@CELTIC kau@ SUMER! ← 口 kǒu karu@Guaraní +++ Kaon/mangar@Austronesian  kuw-/meog-@Altaic  
 𓏘 𓏘 𓀁 | eat | ուտել utel ⇔ 𓏘 tell 𓏏 (sic) eatell идэх idekh  

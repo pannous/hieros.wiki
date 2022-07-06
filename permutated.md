@@ -1,4 +1,4 @@
-# permutated
+# permutated  
 
 Many words of Egyptian have matches in Semitic and PIE languages if one allows for reverse right-to-left reading of the signs. These are not neccessary to assert broad matches in the dictionary and might be due to [[chance]], but since permutation is a proven mechanism of language evolution, and some forms migth factually (but unprovably) be related through permutation, we leave them here. In any case they can serve as mnemonics.  
 
@@ -32,4 +32,4 @@ An extended class is permutation
 𓇋 𓂋 𓎡 | but, now | ⇔  
 𓇋 𓎼 𓂋 𓏏 | moreover, now |  
 
-𒆪𒁕𒉡 ku-da-nu “mule” kudna kunga 𓉻 𓂸 𓃘 <>  𒁕𒉡𒆪  da-nu-ku donkey permutated
+𒆪𒁕𒉡 ku-da-nu “mule” kudna kunga 𓉻 𓂸 𓃘 ⇔  𒁕𒉡𒆪  da-nu-ku donkey permutated  

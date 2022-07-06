@@ -2,7 +2,7 @@
 [[𒁶]]𒋾 kimtu  
 [[syn]] [[com]] [[gyne]]  οικογένεια oikogéneia  
 
-𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative |  [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]]
+𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative |  [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]]  
 
 
 𓀊 𓀀 𓁐 𓏥		associates, family  

@@ -86,4 +86,4 @@ Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or
 
 𓋴 𓈖 𓂉 𓀁 | kiss | 𒈾𒊭𒄣  na-ša-qu  kiss “nose”  נישק nishék 𐎐𐎌𐎖 našaq 𓈖 𓌢 𓂉 reverse  
 
-𒆰𒁀𒁍   kul-ba-bu “ant” <> पिपीलिका pipīlikā 
+𒆰𒁀𒁍   kul-ba-bu “ant” ⇔ पिपीलिका pipīlikā  

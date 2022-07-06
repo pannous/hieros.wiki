@@ -54,19 +54,19 @@ guard ⇔ [[se]]cure
 𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ Semit √wit sym:with ⲱⲓⲧ < Wart < Guard > guide  
 
 
-𒄿𒂵𒊒 	i-ga-ru √guard gwr wehr 𓇥 𓂋 𓅱 𓅱 𓈒 
-𒄿𒂵𒊒 	ˢi-ga-ru™ <> ziggurat   𓇥 𓂋 𓇋 𓏏 𓆱
-𒄿𒂵𒊒 	wall
+𒄿𒂵𒊒 	i-ga-ru √guard gwr wehr 𓇥 𓂋 𓅱 𓅱 𓈒  
+𒄿𒂵𒊒 	ˢi-ga-ru™ ⇔ ziggurat   𓇥 𓂋 𓇋 𓏏 𓆱  
+𒄿𒂵𒊒 	wall  
 
 𓇥 𓂋 𓇋 𓏏 𓆱 | wall | i-ga-ruᶥ™  
-𓇥 𓂋 𓅱 𓅱 𓈒 | wall | i-ga-ruᵘᵛʷ
+𓇥 𓂋 𓅱 𓅱 𓈒 | wall | i-ga-ruᵘᵛʷ  
 𓇥 𓂋 𓇋 𓏏 𓆱 | wall | corridor  
 𓇥 𓂋 𓅱 𓅱 𓈒 | wall | Wehr > wall  
 𓇥 𓂋 𓇋 𓇋 𓏏 𓉐 | hall | Korridor+++ / Währ ⇔ Wallhalla  
 
 
-𒆠𒊭𒁺 	ki-ša-du •kursit √guard?
-𒆠𒊭𒁺 	bank 
-<>
-𒆠𒊭𒁺 	ki-ša-du ⲕⲓⲑⲁⲣⲁ kithara / kithadra ⲁ
-𒆠𒊭𒁺 	neck
+𒆠𒊭𒁺 	ki-ša-du •kursit √guard?  
+𒆠𒊭𒁺 	bank  
+⇔  
+𒆠𒊭𒁺 	ki-ša-du ⲕⲓⲑⲁⲣⲁ kithara / kithadra ⲁ  
+𒆠𒊭𒁺 	neck  

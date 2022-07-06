@@ -3,11 +3,11 @@
 [[𒉭]]  2 [[beide]] Augen  
 [[𒉭]]  2 [[beide]] nuts 𒁉𒉌𒌅 	bi-ni-tu “egg“s  
 
-[[𒅆]] IGI Aug
-[[𒅆]] + [[𒊑]] IGI + RI Augur
-[[𒅈]] = [[𒅆]] + [[𒊑]] IGI + IR  Äuger > 
+[[𒅆]] IGI Aug  
+[[𒅆]] + [[𒊑]] IGI + RI Augur  
+[[𒅈]] = [[𒅆]] + [[𒊑]] IGI + IR  Äuger >  
 
-𓁹 𓁹 eye® Eier IRI > יָרֹק yar 
+𓁹 𓁹 eye® Eier IRI > יָרֹק yar  
 
 𓇋 𓋴 𓄯 𓏲 𓏏 𓏥 𓄹 | testicles | eista@Norse,Faroese! > Eier ⇔ ὄρχις órkhis որձիք orjikʿ  
 𓇋 𓈖 𓋴 𓅱 | testicles | өндгн öndgn < अंडकोष aṇḍkoṣ++ ⇔ endegvei  > antg انڈا ãṇḍā@Ente  > EGG s +++ 𒉭 #(en)swḥt  

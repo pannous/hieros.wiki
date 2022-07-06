@@ -2,11 +2,11 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 
 ⳣⲱⲙ   ouōm  𓃹 𓈖 𓅓 𓀁!  
 
-# child ⇔ creature procreation
+# child ⇔ creature procreation  
 
 𓐍 𓇋 𓇋 𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child  𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד  
 𓐍 𓇋 𓇋 𓀔 Göre  𐀥-𐀨  qi-ra cry baby jɛɾɛˈχɑ chiredx ≠ jɛɾkɑɾ  𓋴 𓂋 𓏮 𓃱  
-𓐍 𓇋 𓇋 𓀔 Göre  𒅈𒁕𒌅   ʸar-da-tu > יַלְדָּה yaldá(ta) girl𓏏 vs Kerl 
+𓐍 𓇋 𓇋 𓀔 Göre  𒅈𒁕𒌅   ʸar-da-tu > יַלְדָּה yaldá(ta) girl𓏏 vs Kerl  
 𓐍 𓇋 𓇋 𓀔 a child agrud  ahyuy arrac, aḥzaw   aħənžia, řƀəẓẓ lɛil, arba, iširri afrux  
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī زارۆک zarok zurryet! scird ѥti [[kid]]  𓄡 karś  ከርሥ QED  
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 kreatura kriatura@Ladino  
@@ -27,15 +27,15 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 Kurdish zurryet “progeny” ⇔ ذُرِّيَّة ḏurriyya @ Arabic “progeny” ⇔ ذَرارِي ḏarārī, “children”  
 
 
-[[𒇦]] [[𒆼]] #qinnu  𒆥𒉡 qin-nu  [[nest]] <> mast [[𓄟]]
+[[𒇦]] [[𒆼]] #qinnu  𒆥𒉡 qin-nu  [[nest]] ⇔ mast [[𓄟]]  
 
-𒅈𒁕𒌅   ʸar-da-tu > יַלְדָּה yaldá(ta)
-𒅈𒁕𒌅   ᵍar-da-tu <> •girlita
-𒅈𒁕𒌅   girl𓏏 vs Kerl 
+𒅈𒁕𒌅   ʸar-da-tu > יַלְדָּה yaldá(ta)  
+𒅈𒁕𒌅   ᵍar-da-tu ⇔ •girlita  
+𒅈𒁕𒌅   girl𓏏 vs Kerl  
 
-Unfortunately there were strong (linguistic) connections between child and serf / [[slave]]
+Unfortunately there were strong (linguistic) connections between child and serf / [[slave]]  
 
-# early semitic divergence
+# early semitic divergence  
 𒀀𒆷𒁺   a-la-du יַלְדָּה yaldá hilad child, lad  
 𒀀𒆷𒁺   to give birth (to) ⇔ load?  
 
@@ -48,7 +48,7 @@ Unfortunately there were strong (linguistic) connections between child and serf 
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 child < chird ([[𓇋𓇋]]𓏏 reeds)  
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 יֶלֶד yéled < yaro™ > уол uol oğul уул oglan™ ⇔ ייִנגל yingl (Germanic [[rn]] shift )  
 
-# ‘chinese’ reconstruction
+# ‘chinese’ reconstruction  
 𓇋 𓇋 𓏏 𓀔 •rands > 𓇋 𓇋 𓏏 𓀔 -lands -𐌻𐌴𐌳𐍃 -𐌻𐌴𐌸𐍃 (e.g. Heiland Heliand)  
 
 𓈖𓐍𓈖[𓀔](𓀔)𓀀 Ahn-Kinder (ancestors)  

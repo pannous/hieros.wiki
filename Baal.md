@@ -3,4 +3,4 @@
 
 lord ⇔ [[en]] 𒂗  
 
-[[𓆤]] | king of Lower Egypt | ⲃⲁⲥⲓⲗⲉⲩⲥ ~ bee.lower/rex <> Baal
+[[𓆤]] | king of Lower Egypt | ⲃⲁⲥⲓⲗⲉⲩⲥ ⋍ bee.lower/rex ⇔ Baal  

@@ -1,3 +1,3 @@
-[[𓆧]]
+[[𓆧]]  
 
-𒅕𒁍 	ir-bu | locust | אַרְבֶּה arbé  (straight forward!)
+𒅕𒁍 	ir-bu | locust | אַרְבֶּה arbé  (straight forward!)  

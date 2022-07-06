@@ -6,9 +6,9 @@
 𓊣 𓅱 𓀭||stand-by  
 𓊢 𓏤 𓊌 stela  
 [[𓀾]] statut [[title]]  
-[[𓊨]] stāre = stand ⇔ stare star 
+[[𓊨]] stāre = stand ⇔ stare star  
 [[𓊨]]  oSiT(stair) 𓊨𓏏𓉐 #ś.t Stätte sadd سد:barrier=>Sudd@sudan vs खड़ा khaṛā stand  ⇔  𓏏𓍃 sTm  
-[[𓇼]] starr <> Stunde 🕟   
+[[𓇼]] starr ⇔ Stunde 🕟  
 𓊨 𓏏 𓁐 Isis Ister Esther  
 [[𓊩]] sDURA tUr/tyr/taur-horse-seat 𓊩𓁹Horseye=Osiris𓂀;) thorseat⇔Troy  
 [[𓊽]]𐤎 (S)Djed 𓊽𓏤  
@@ -19,13 +19,13 @@
 𓋴𓈎𓌇 set up / strike …  
 
 
-𒄿𒍪 	ˢi-zuz-zu  “to stand” seas@Irish seisuo seisoa seisma seistä @Uralic,Karelian 
+𒄿𒍪 	ˢi-zuz-zu  “to stand” seas@Irish seisuo seisoa seisma seistä @Uralic,Karelian  
 
-stand: ἵστημι hístēmi hin.stämmen stamm™ 
-stand: уштак uštak stock 
-stand: сылыны sylyny 
-stand: истодан istodan 
-stand: (s)durmak stur [[dura]] beständig ständig steady
+stand: ἵστημι hístēmi hin.stämmen stamm™  
+stand: уштак uštak stock  
+stand: сылыны sylyny  
+stand: истодан istodan  
+stand: (s)durmak stur [[dura]] beständig ständig steady  
 
 𓊨 𓏏[[𓊖]] Beith bedd  ƀədd  bdd bidd : bide, abide @ podest (stand)  
 
@@ -57,7 +57,7 @@ sitz [[sit]] [[set]] [[stand]] [[cess]] [[cede]] a-[[stanza]]
 
 note the [[𒁁]] ziz ⋍ 𒊺𒁉𒄿 šepí šap [[𒁁]] ⋍ [[𒍗]] bad/pod [[𓃀]] determinant  
 
-# stand
+# stand  
 astonishing [[PIE]] [[superroot]] with many familiar branches  
 [STEH](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/steh%E2%82%82-)  
 Stau **stay** στοᾱ́ stoā́ stand  

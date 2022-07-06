@@ -19,7 +19,7 @@
 
 𓐍 [[𓎡]] Korb 🗑 🧺  
 
-[[𓎲]] [[season]] <> [[food]]
+[[𓎲]] [[season]] ⇔ [[food]]  
 
-𒄿𒌍𒉡   ˢi-sin-nu  season
-𒄿𒌍𒉡   festival
+𒄿𒌍𒉡   ˢi-sin-nu  season  
+𒄿𒌍𒉡   festival  

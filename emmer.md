@@ -4,7 +4,7 @@
 𒂗𒉌𒉡 	en-ni-nu  
 𒂗𒉌𒉡 	a kind of cereal | emmer ?  
 
-𒆪𒈾𒋗 	ku-na-šu •kanaδom گندم دودانه gandom-e dodāne 
-𒆪𒈾𒋗 	emmer
+𒆪𒈾𒋗 	ku-na-šu •kanaδom گندم دودانه gandom-e dodāne  
+𒆪𒈾𒋗 	emmer  
 
-grain : corn зерне́ zjernjé အဆန် hcan धान्य dhānya дән dän дон don
+grain : corn зерне́ zjernjé အဆန် hcan धान्य dhānya дән dän дон don  

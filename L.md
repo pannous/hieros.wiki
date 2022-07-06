@@ -1,6 +1,6 @@
 [𓏯](𓏯) not often (foreign?)  
 
-Other L's
+Other L's  
 
 [[𓈖]] niL  ¬ ł/Ր/r 0 nulla NO=LA EU/SEM  
 [[𓈖]] NiLa 0,ø [[𓂜]][[𓈖]] Null=La 𓌳𐤋לlL [[lys]]  

@@ -1,7 +1,7 @@
 Peculiar change between  
 CP cinque penj [[5]]  
-[[𒄿]] 
-[[𓄙]] CRY/PHR 
+[[𒄿]]  
+[[𓄙]] CRY/PHR  
 
 GB  
 QV quod > what OK  

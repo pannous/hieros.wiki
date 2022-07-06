@@ -1,10 +1,10 @@
-# prefixes
+# prefixes  
 
-[[µ]]
-[[ma]]
-[[pro]] …
+[[µ]]  
+[[ma]]  
+[[pro]] …  
 
-𒅎 TUM > [[SYM]]- [[prefix]] ?
+𒅎 TUM > [[SYM]]- [[prefix]] ?  
 
 see suffixes  
 see [[article]]s  

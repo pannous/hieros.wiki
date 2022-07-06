@@ -12,7 +12,7 @@
 𒄒 Bura / Purattu ⇔ Euphrat 𒀀𒇉𒌓𒄒𒉣  
 𒈦 bar/pár 𒈝 𒄧 𒊬 𒋃 𒆜 𒄒  
 
-𒁍 púʳ פְּרִי pri puri in 𒅔𒁍 in-buʳ berry, fruit, flower
+𒁍 púʳ פְּרִי pri puri in 𒅔𒁍 in-buʳ berry, fruit, flower  
 
 P-R berry פרי բար bar ܦܐܪܐ pire  
 P-R-[[ma]] pruma plum  

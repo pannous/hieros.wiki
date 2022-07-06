@@ -1,40 +1,40 @@
-# wheat
+# wheat  
 
-𓃀 𓂧 𓏏 [[𓇣]] [[Proto]]… ? Einkorn vs Zweikorn barley, wheat <> [[bright]]
-𓃀 𓂧 𓏏 𓇣 | emmer | •pucda búza пуғдай puğday buğda бойҙай boyðay бидай bïday 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 > wheat <> white <> ble
-𓃀 𓂧 𓏏 𓇣 | emmer | •pucda > ភោជ្ជសាលី phoocsaaləy
+𓃀 𓂧 𓏏 [[𓇣]] [[Proto]]… ? Einkorn vs Zweikorn barley, wheat ⇔ [[bright]]  
+𓃀 𓂧 𓏏 𓇣 | emmer | •pucda búza пуғдай puğday buğda бойҙай boyðay бидай bïday 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 > wheat ⇔ white ⇔ ble  
+𓃀 𓂧 𓏏 𓇣 | emmer | •pucda > ភោជ្ជសាលី phoocsaaləy  
 
-# sweet wheat 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 •žwyt… *gʷeyh₃tom 
+# sweet wheat 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 •žwyt… *gʷeyh₃tom  
 
-𐀯-𐀵	si-to	σιτάρι sitári	σιτηρά sitirá [[seed]] •'grain'  σιτάριον sitárion “wheat”  στάρι stári > starch
+𐀯-𐀵	si-to	σιτάρι sitári	σιτηρά sitirá [[seed]] •'grain'  σιτάριον sitárion “wheat”  στάρι stári > starch  
 
-𓋴 𓅱 𓏏  𓇠 | wheat | σιτάρι sitári seed Saat! שדד שדה Zentner 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat σιτάριον ++++
-𓊃 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári 𓇠3 +++ Saat! > tarwe žíto šobdi gaidis ➙Zentner? Stärke? <<<
-𓊃 𓏏 𓏏 𓇠 | wheat | חטתא 𐎈 𐎉 𐎚 ḥṭt “wheat”
-𒍝𒌅 	za-tu | “a type of flour” | жи́то žíto “grain” Slavic *žito “grain, corn” 𐀯-𐀵	si-to	σιτάρι sitári 
+𓋴 𓅱 𓏏  𓇠 | wheat | σιτάρι sitári seed Saat! שדד שדה Zentner 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat σιτάριον ++++  
+𓊃 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári 𓇠3 +++ Saat! > tarwe žíto šobdi gaidis ➙Zentner? Stärke? <<<  
+𓊃 𓏏 𓏏 𓇠 | wheat | חטתא 𐎈 𐎉 𐎚 ḥṭt “wheat”  
+𒍝𒌅 	za-tu | “a type of flour” | жи́то žíto “grain” Slavic *žito “grain, corn” 𐀯-𐀵	si-to	σιτάρι sitári  
 
-𓍲 𓏌 𓏏 𓊘 | granary | σιτα ⇔ Schnitt شُونَة šūna Schoner
-𓍲 𓏌 𓏏 𓊘 | granary | σιταποθήκη (apothíki) σιτοβολώνας sitovolónas “granary” barn < βολών
-𓍲 𓏌 𓏏 𓊘 | granary | жы́тніца žýtnica
-𓍲 𓏌 𓏏 𓊘 | granary | շտեմարան štemaran сві́ран svíran
-𓊘 𓏏 𓉐 | granary |
+𓍲 𓏌 𓏏 𓊘 | granary | σιτα ⇔ Schnitt شُونَة šūna Schoner  
+𓍲 𓏌 𓏏 𓊘 | granary | σιταποθήκη (apothíki) σιτοβολώνας sitovolónas “granary” barn < βολών  
+𓍲 𓏌 𓏏 𓊘 | granary | жы́тніца žýtnica  
+𓍲 𓏌 𓏏 𓊘 | granary | շտեմարան štemaran сві́ран svíran  
+𓊘 𓏏 𓉐 | granary |  
 
-𓋴 𓍱 𓂋 𓌽 𓏥 | [[corn]] | ~ sugaryn sitári •sirtari σιτηρά sitirá “cereals” cornal kernel :
+𓋴 𓍱 𓂋 𓌽 𓏥 | [[corn]] | ⋍ sugaryn sitári •sirtari σιτηρά sitirá “cereals” cornal kernel :  
 
 𒄒𒌅 	qip-tu √kept गंव gauva חיטה חִיטָּה khitá  ܚܛܬܐ σιτάρι sitári 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 ƕaiteis  
-𒄒𒌅 	loan, wheat ⇔ kopf kauf  qiptu @gyptus ?
+𒄒𒌅 	loan, wheat ⇔ kopf kauf  qiptu @gyptus ?  
 
 ZÍZ||𒍩|emmer/wheat?|6?| work team?  
 
 
-𓋴 𓅱 𓏏 𓅱 𓏏 𓂻 | forth | soweit sodann
+𓋴 𓅱 𓏏 𓅱 𓏏 𓂻 | forth | soweit sodann  
 
 
-root ܚ-ܘ-ܛ‎ (ḥ-w-ṭ) related to sewing. 
-Compare Arabic خَيَّاطَة ḵayyāṭa and Hebrew חַיָּטָה ħayyāṭâ
+root ܚ-ܘ-ܛ‎ (ḥ-w-ṭ) related to sewing.  
+Compare Arabic خَيَّاطَة ḵayyāṭa and Hebrew חַיָּטָה ħayyāṭâ  
 
-Arabic has the most unusual form with حِنْطَة ḥinṭa, “wheat” <<< <> schwind winter ⇔ Schnitt above
+Arabic has the most unusual form with حِنْطَة ḥinṭa, “wheat” <<< ⇔ schwind winter ⇔ Schnitt above  
 
-קֶמַח (kémakh) flour (ground cereal grains) קַמְחָא qamḥā “flour” and Arabic قَمْح qamḥ, “wheat”
+קֶמַח (kémakh) flour (ground cereal grains) קַמְחָא qamḥā “flour” and Arabic قَمْح qamḥ, “wheat”  
 
-𓇬 𓏏 𓀁 𓏐 𓏒 𓏥 | food, fodder | > wheat? > food?
+𓇬 𓏏 𓀁 𓏐 𓏒 𓏥 | food, fodder | > wheat? > food?  

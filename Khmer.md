@@ -8,7 +8,7 @@ Black Chemie/Magie Kummer ⇔  char 𓌨 care 𓐍 khr 𓐍 Gray ⇔ Kala = blac
 [𓌻](𓌻)𓁷 hmer: black stork  
 𓈖𓂋𓐍𓅓 narkom: black-fear  
 
-[[𒀲]] imērum < *ḥimār “donkey” 𐎈𐎎𐎗 ḥmr ܚܡܪܐ ḥmārā < 𒄿𒈨𒊒 ᶜi-me-ru gomar χmārā szamár زمال zmāl @ Somalia
+[[𒀲]] imērum < *ḥimār “donkey” 𐎈𐎎𐎗 ḥmr ܚܡܪܐ ḥmārā < 𒄿𒈨𒊒 ᶜi-me-ru gomar χmārā szamár زمال zmāl @ Somalia  
 
 Asche [𓆈](𓆈) Echse 𓆎[𓅓](𓅓) Egypt  
 

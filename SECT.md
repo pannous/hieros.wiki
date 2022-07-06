@@ -1,4 +1,4 @@
-# SECT
+# SECT  
 
 
 [se](causative)'[[cut]]  
@@ -9,7 +9,7 @@ SICKLE 𓌛 𓌜
 
 scalp 𓋴 𓌳 𓁸 side  
 
-𒄿𒄀𒋼𒉏 	ˢi-gi-ten-num •section (trennung?)
-𒄿𒄀𒋼𒉏 	fraction
+𒄿𒄀𒋼𒉏 	ˢi-gi-ten-num •section (trennung?)  
+𒄿𒄀𒋼𒉏 	fraction  
 
-second 2ⁿᵈ [[2]]
+second 2ⁿᵈ [[2]]  

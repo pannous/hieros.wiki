@@ -1,22 +1,22 @@
-# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf
+# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf  
 
 σοφῐ́η sophíē Ionic  
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  
 σοφός sophós “skilled, clever”  
 
-𓋴 𓃀 𓇼 | scolars |  sophists [[sophie]] <> 
+𓋴 𓃀 𓇼 | scolars |  sophists [[sophie]] ⇔  
 𓋴 𓃀 𓇼 | scolars | speculators [[script]] sophists specialist √spectate speaking speech ⇔ savoir savant  
 𓋴 𓃀 𓇼 𓏤 | surveying instrument | spectroskope  
 𓋴 𓃀 𓇼 𓏤 |  spéir "sky" @Celtic  
 
-ⲫⲏⲣ philie <> sophier ϣⲫⲏⲣ
+ⲫⲏⲣ philie ⇔ sophier ϣⲫⲏⲣ  
 
-𓋴 𓁒 𓀀 ϣⲫⲏⲣ šphēr ϣⲃⲏⲣ šbēr “[[friend]]” •šopher (mit)Schöpfer [[super]]  <> Schöpfung
-𓋴 𓁒 𓀀 ϣⲫⲏⲣ <> 𒅁𒊒  ip-ruⁿᵈ ⲫⲏⲣᵒⁿ friend
+𓋴 𓁒 𓀀 ϣⲫⲏⲣ šphēr ϣⲃⲏⲣ šbēr “[[friend]]” •šopher (mit)Schöpfer [[super]]  ⇔ Schöpfung  
+𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ 𒅁𒊒  ip-ruⁿᵈ ⲫⲏⲣᵒⁿ friend  
 
-𒄿𒄀𒃲𒇻 	ˢi-gi-gal-lu •sage-gallius √ groß
-𒄿𒄀𒃲𒇻 	ˢi-gi saigho => sough  σοφός sophie sapiens
-𒄿𒄀𒃲𒇻 	wisdom, wise man
+𒄿𒄀𒃲𒇻 	ˢi-gi-gal-lu •sage-gallius √ groß  
+𒄿𒄀𒃲𒇻 	ˢi-gi saigho => sough  σοφός sophie sapiens  
+𒄿𒄀𒃲𒇻 	wisdom, wise man  
 
 
 [[𒇴]] ešēbu; uššubu  

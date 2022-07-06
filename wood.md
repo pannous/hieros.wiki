@@ -1,6 +1,6 @@
 [[𒌑]] úᵗ wood,food,weed,with  
 
-𒄑 GIŠ 𒋢 KUŠ 𒆧 QIŠ 𒆧𒌅 KIS-TU forest @ coast
+𒄑 GIŠ 𒋢 KUŠ 𒆧 QIŠ 𒆧𒌅 KIS-TU forest @ coast  
 
 [[𒄑]] 𒀀𒁕𒈣 ĝeš ʷa-da-ma2  "a wooden object"  
 𒄑 𒀀𒁯  ĝeš a-dar "a type of wood a plant" #atartu; na-ba-zu-um  

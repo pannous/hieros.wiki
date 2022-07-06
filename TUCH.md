@@ -16,13 +16,13 @@
 
 Whirl Wool Holle Eilei-Thyia Wakahirume  
 
-Νηΐθ Ninurta
+Νηΐθ Ninurta  
 Spin't Neit Neith (goddess of weaving II) Naht nähen tenun നെയ്യുക neyyuka  niseġ tumnun (menenun [[mend]] )  
-Νηΐθ She was the goddess of the cosmos, fate, wisdom, water, weaving, war, rivers, mothers, childbirth, hunting WAT? 
+Νηΐθ She was the goddess of the cosmos, fate, wisdom, water, weaving, war, rivers, mothers, childbirth, hunting WAT?  
 
-𒅆𒉺𒌅 	ši-pa-tu sheep-tex
-𒅆𒉺𒌅 	ši'pa-tu բուրդ burd •peltis capela pile felpa Fell™ fleece 
-𒅆𒉺𒌅 	fleece, sheep wool 
+𒅆𒉺𒌅 	ši-pa-tu sheep-tex  
+𒅆𒉺𒌅 	ši'pa-tu բուրդ burd •peltis capela pile felpa Fell™ fleece  
+𒅆𒉺𒌅 	fleece, sheep wool  
 
 𓋴 𓐍 𓏏 𓌦 | weave | scert < тӗрт tĕrt √turn > teixir tech tex тъкати tŭkati tisser @ tissue Tuch  
 тукырга tuqırga  tejer བཏགས (btags  ถัก (th) (tàk), ทอ (th) (tɔɔ), توقۇماق (toqumaq) токуу (ky) (toquu)  ຕ່ຳ (tam), ຖັກ (thak), ທໍ (thǭ), ສານ (lo) (sān) тоқу (toqw)  

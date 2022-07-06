@@ -1,4 +1,4 @@
-# opposites
+# opposites  
 
 Egyptians love subtleties  
 [[𓀀]] ⋍ [[𓀂]]  
@@ -15,8 +15,8 @@ Examples:
 balt : black  
 𒅆𒌨 ḪUL evil (eye)  𒄷𒉿𒀊𒉺𒀸 huwappa-, “evil, badness”  *upo  
 
-x 🆚 y
-macro : micro
+x 🆚 y  
+macro : micro  
 hypo *h₃ewp “down”  : hyper *h₃ewp  “up, over”  
 caldus(warm) : cold  
 [[top]] : tabu  
@@ -31,8 +31,8 @@ pull : pellere, pulsāre > push
 𓂭 𓂝 wrong, cursed  : 𓂝 𓈎 𓄿 𓂭 𓂭 accurate, correct !  
 [[𓃡]] growl / 𓐍𓂋[[𓊤]] [[cry]] ⇔ [[𓎼]]𓂋𓀁 Gris=Gram  
 
-𓋞 Nebel : 𓋞 нєбо heaven, sky 𓇯 Nabᵒ = sun!
-𓋞 [[amber]] ⚠️ [[𒅎]]𒁀𒊒  im-ba-ru •µbaruⁿ “cloud, mist” 
+𓋞 Nebel : 𓋞 нєбо heaven, sky 𓇯 Nabᵒ = sun!  
+𓋞 [[amber]] ⚠️ [[𒅎]]𒁀𒊒  im-ba-ru •µbaruⁿ “cloud, mist”  
 
 
 bien/bono/bonito : bane(ruin,curse)  
@@ -64,12 +64,12 @@ lie ստել		əstɛl		a¬stell a'stell
 sit նստել	nəstɛl	ne¬stell hin'stell : set sit [[steh]]  
 
 
-# auto-antonyms autantonyms
+# auto-antonyms autantonyms  
 Words that mean one thing and the opposite  
 
 a ∧ ¬a => ø  
 
-# contronyms
+# contronyms  
 https://en.wikipedia.org/wiki/Auto-antonym  
 Words that are their own #antonyms  
 screen: both to conceal and to display (as with films)  
@@ -92,7 +92,7 @@ sanction: "approve" or "penalize".
 table: "to discuss a topic at a meeting" (British English) or "to postpone discussion of a topic" (American English)  
 eve: The period of time when something is just about to happen or to be introduced Antonyms: evening, winter  
 
-# near contronyms
+# near contronyms  
 appealing vs appalling  
 
 附 fù add  : 负 fù subtract (fehl, Fuhre)  

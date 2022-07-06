@@ -3,6 +3,6 @@
 The complement reading of 𓈎 𓍜 can be inferred:  
 𓈎 𓂝 𓎛 𓂢 𓄹 | elbow, arm, shoulder |  
 
-# very strong Aᵐ M [[complement]] dialectic
-𒀉𒄣𒊒 •šōb-qu-ru ~  Schöpfkelle  “spoon” < ϣⲱⲃ šōbᵒⁿ
+# very strong Aᵐ M [[complement]] dialectic  
+𒀉𒄣𒊒 •šōb-qu-ru ⋍  Schöpfkelle  “spoon” < ϣⲱⲃ šōbᵒⁿ  
 𒀉𒄣𒊒    ᵐ-qu-ru ⇔ مغرفة mḡarfa  “spoon”  чӏакъв č'aq'w  

@@ -1,4 +1,4 @@
-pole ⇔ [[post]] pillar 𓉶 𓉺 𓎨 
+pole ⇔ [[post]] pillar 𓉶 𓉺 𓎨  
 
 [[𓌇]] [[𓉻]] [[𓉼]] [[𓇅]]  [[𓇕]] 𓌣 [[𓍋]] [[𓌢]]  
 
@@ -9,9 +9,9 @@ pole ⇔ [[post]] pillar 𓉶 𓉺 𓎨
 𒄑𒋀𒆪 	giš-šaš-ku  
 𒄑𒋀𒆪 	a pole  
 
-[[𒁴]] DIM Turm = post, pillar, pole; binding, knot, bond; plant 
-[[𒋻]] TAR tower in 𒋻𒆰𒇻 	tar-kul-lu  pole, wooden post
-[[𒆰]] Keil 
+[[𒁴]] DIM Turm = post, pillar, pole; binding, knot, bond; plant  
+[[𒋻]] TAR tower in 𒋻𒆰𒇻 	tar-kul-lu  pole, wooden post  
+[[𒆰]] Keil  
 
 
 𓊹 banter  

@@ -1,4 +1,4 @@
-# gan
+# gan  
 
 𒃷   GAN2  
 𒃸   GAN2 tenû  

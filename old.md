@@ -1,16 +1,16 @@
 Hiero  
 
-# [[pre]] [[fore]]  pale paleo
+# [[pre]] [[fore]]  pale paleo  
 𒁍 púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
 
-𐍆𐍂𐌰𐌼𐌰𐌻𐌳𐍂𐍉𐌶𐌰 formaldrōza (𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 formals) > aldrōz 𐌰𐌻𐌸𐌴𐌹𐍃 alt ?
+𐍆𐍂𐌰𐌼𐌰𐌻𐌳𐍂𐍉𐌶𐌰 formaldrōza (𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 formals) > aldrōz 𐌰𐌻𐌸𐌴𐌹𐍃 alt ?  
 
-𒅆𒄵𒊒    ši-bir-ru •shepherd’s
-𒅆𒄵𒊒     shepherd’s staff
+𒅆𒄵𒊒    ši-bir-ru •shepherd’s  
+𒅆𒄵𒊒     shepherd’s staff  
 
-# dumm & dunkel tenebre > senil senior
+# dumm & dunkel tenebre > senil senior  
 𓏏 𓈖 𓀘||old age|Don senior / seni'l   陈	chen2 vs 旧	jiu4 gero gu , 叟	sou3 ⇔ SIR  
-𓏏 𓈖 𓇋 𓀘||grow old| 𒅆𒁍𒌅  ši-bu-tu Siechtum 
+𓏏 𓈖 𓇋 𓀘||grow old| 𒅆𒁍𒌅  ši-bu-tu Siechtum  
 𓏏 𓈖 𓇋 𓀘||old age|senior / seni'l  
 𓏏 𓈖 𓇋 𓌙 𓀘 𓐎||grow old|  
 𓍿 𓈖 𓇋 𓀘||old man, elder|δyni / ⇔ cyniker, gonie yasni יָשָׁן  
@@ -21,17 +21,17 @@ Hiero
 
 𒅆𒁍  ši-bu senior 70 •sophist  
 
-# [[gray]] grau gero
+# [[gray]] grau gero  
 𓎡 𓎛 𓎡 𓎛 𓀘||old man|Greis +++ 𓎡 𓋴 𓀓  
 𓎡 𓎛 𓎡 𓎛 𓀘 | old | zahar •cahar gero [[doubling]]  
 𓎡 𓋴 𓅱 𓀘||bowings|Xun ξον ksun ⇔ *kzenit τόξον = bow ⇔ ξ  
 [[古]]い ふるい furui  𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 fairneis!  
 
-𒅆𒁍  ši-bu  <> senior 𒁍 पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo 𓋴 𓃀 sophist
-𒅆𒁍  elder, old (person)
-<<<<> 
-𒅆𒁍  ši-bu √spec [[see]] saksi Zeuge cajgnys свиде́тельство
-𒅆𒁍 witness <> 𓋴 𓃀 saphad  شَهَادَة šahāda
+𒅆𒁍  ši-bu  ⇔ senior 𒁍 पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo 𓋴 𓃀 sophist  
+𒅆𒁍  elder, old (person)  
+<<<⇔  
+𒅆𒁍  ši-bu √spec [[see]] saksi Zeuge cajgnys свиде́тельство  
+𒅆𒁍 witness ⇔ 𓋴 𓃀 saphad  شَهَادَة šahāda  
 
 
 pure? proto!  

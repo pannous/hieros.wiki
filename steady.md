@@ -1,4 +1,4 @@
-√[[stand]]
+√[[stand]]  
 [𓆖](𓆖) steady  
 𓆓 𓏏 𓇾||eternity, for ever|  static [stasis](stand)  
 𓆓 𓂧 𓊽||stable, enduring|stetig  
@@ -11,10 +11,10 @@
 
 𓆓 𓏏 𓇾 ⇔ durati ⇔ ṣir-ti 𒈲𒋾 ?  
 
-𒆤𒌅 	kit-tu 𓆓 𓏏 𓇾
-𒆤𒌅 	kit-tu <> getreu certain steady 
-𒆤𒌅 	steadiness, truth, reliability
-𒆤𒌅 	•mat-tu maat math <> ἀμυγδάλη amygdale
+𒆤𒌅 	kit-tu 𓆓 𓏏 𓇾  
+𒆤𒌅 	kit-tu ⇔ getreu certain steady  
+𒆤𒌅 	steadiness, truth, reliability  
+𒆤𒌅 	•mat-tu maat math ⇔ ἀμυγδάλη amygdale  
 
 [[etc]]  
 

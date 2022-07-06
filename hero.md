@@ -27,11 +27,11 @@ Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals durin
 
 
 
-𒆠𒍪    ki-zu coach コーチ kōchi 코치 kochi <> կառք kaṙkʿ carriage
-𒆠𒍪    animal-trainer < 𒆠 Kir θήρ Tier 𓄛 @ court zoo
-𒆠𒍪    animal-tamer   <> dompteur domō trainer 
+𒆠𒍪    ki-zu coach コーチ kōchi 코치 kochi ⇔ կառք kaṙkʿ carriage  
+𒆠𒍪    animal-trainer < 𒆠 Kir θήρ Tier 𓄛 @ court zoo  
+𒆠𒍪    animal-tamer   ⇔ dompteur domō trainer  
 
-𒆠𒍪    ki-zu ~ 𒌨𒊕 hur-saĝ 
+𒆠𒍪    ki-zu ⋍ 𒌨𒊕 hur-saĝ  
 
 "Tamer of two beasts" 𓀪 𓀫 𓀬 [[Tyrant]]  [[𒌨]][[𒊕]] hur-saĝ Lion-Sager [[saxa]]  
 

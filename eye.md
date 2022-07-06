@@ -1,28 +1,28 @@
-𓁹 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅
-[[𓁹]]
-[[𓁺]]
-[[𓁻]]
-[[𓁼]]
-[[𓂂]] [[𓂋]] iris
+𓁹 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅  
+[[𓁹]]  
+[[𓁺]]  
+[[𓁻]]  
+[[𓁼]]  
+[[𓂂]] [[𓂋]] iris  
 [[𓏗]]𓏗 iris [[eye]]r/n  
 [[𒅆]] IGI  
 [[𐀊]] (i)ja  
-𒄿𒉡 	eye, job <<
+𒄿𒉡 	eye, job <<  
 
-𒀀𒈾𒈾 #anana eyen as in “ayn ghazal” 
+𒀀𒈾𒈾 #anana eyen as in “ayn ghazal”  
 
-D4: '𓁹',
-D5: '𓁺',
-D6: '𓁻',
-D7: '𓁼',
-D8: '𓁽',
-D8A: '𓁾',
-D9: '𓁿',
-D10: '𓂀',
+D4: '𓁹',  
+D5: '𓁺',  
+D6: '𓁻',  
+D7: '𓁼',  
+D8: '𓁽',  
+D8A: '𓁾',  
+D9: '𓁿',  
+D10: '𓂀',  
 
 
-𓊹 𓏏 𓂋 𓏏 𓂀 | divine eye | 
-𓋹 𓂀 | eye (of deity) | 
+𓊹 𓏏 𓂋 𓏏 𓂀 | divine eye |  
+𓋹 𓂀 | eye (of deity) |  
 
 𒀝𒇻 	ak-lu √ocul  
 𒀝𒇻 	inspector, overseer  
