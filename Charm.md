@@ -134,3 +134,7 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 
 𒄫𒈤𒄷     kir-maḫ-ḫu  
 𒄫𒈤𒄷     kiln, large oven  
+
+𒋼𒌅 	ḫim-ṭe-tu √charm  
+𒋼𒌅 	burning, heartburn?  
+

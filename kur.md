@@ -388,4 +388,4 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 𒄿𒆪  i-kuʳ Acker acre  
 𒄿𒆪  field, a measure of area, ditch, dyke  
 
-çukur pit, hole
+çukur çal چاله čâle കുഴി kuḻi Kuhle hole “pit” Grube •Gurber

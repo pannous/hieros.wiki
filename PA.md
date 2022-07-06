@@ -6,3 +6,6 @@
 
 𒉽𒉈 father…  
 𒉺 𒉈 partner  
+
+[[𒉼]] PAN	𒌀𒉺𒉡 	til-pa-nu “bow”  
+

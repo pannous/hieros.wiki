@@ -1,5 +1,5 @@
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
-[[𓅂]] tyw® طير ṭīr < πTier ptero [[𓆃]] [🐦 bird](bird)  
+[[𓅂]] tyw® طير ṭīr 𒋻𒊒 tar-ru < πTier ptero [[𓆃]] [🐦 bird](bird)  
 [[𓆞]] #xa® чӏара	çʼərə  
 [[☽]] 𐌕𐌉𐌖𐌓 tiur տարի tari [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 

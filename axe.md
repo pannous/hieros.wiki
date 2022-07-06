@@ -47,3 +47,9 @@ machada ⇔ [[Machete]] ma[[cut]]
 𓈇𓈘 топо́р topór ?  
 gā̀tarī גַּרְזֶן garzen [[GER]]  
 
+𒋻𒌍𒉡 	ḫas-sin-nu 𒍏𒄩𒍣𒅔 ḫaṣṣinnu 𒍏 {ARD} 𒄩 Ḫa 𒍣 ZIⁿ 𒅔 NIⁿ
+𒋻𒌍𒉡 	axe
+
+
+
+

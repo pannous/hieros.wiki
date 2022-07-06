@@ -57,6 +57,16 @@ penis ?
 
 បណ្ដាញ bɑndaañ net  
 
+
+𒋆𒋢 	rik-su rigging PIE *reyg- “to bind”  
+𒋆𒋢 	binding, bond, knot  
+
+𒋆𒌅 rik-tu √rect <<<<  
+𒋆𒌅 	appropriate symbol, characteristic, destiny, fate, mark, testament, token, what is fixed, will  
+
+𒋆𒌅 rik-tu ⋍ right ⇔ writ?  
+𒋆𒌅 	will  
+⇔  
 𓅱 𓂧 𓈖 | record (royal titulary) | ⋍writing ⇔ Band ™  
 
 𓅓 𓐍 𓏏 𓃀 𓏏 𓊌 | an ornament (of gold) | Makrit-Band ?  << specific!  

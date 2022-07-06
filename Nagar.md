@@ -1,6 +1,6 @@
 [𓊖](𓊖) Nagar = Sahar [𓊖](𓊖) sacred holy court!  'Niwt' (sic)  
 
-𓊖 𒉄 ~ 𒈾𒄖 na-guʳ [[NAGAR]] Novgorod [[𓊖]]
+𓊖 𒉄 ⋍ 𒈾𒄖 na-guʳ [[NAGAR]] Novgorod [[𓊖]]  
 
 [[𒉄]] NAGAR [[𓋹]][[𓈖]][[𓐍]]  
 

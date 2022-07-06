@@ -159,3 +159,6 @@ bad ⇔ ominous abominiation
 𒂊𒉡𒊭𒌍 	lord of Suen  
 
 𓇹 𓇼 𓂧 𓎲 | monthly festival | •M.AN.D ⇔ Monat  
+
+𒋆𒁉𒍣𒁺 	šim-bi-zi-du sym.bⲁⲧⲉ paste <<<<  
+𒋆𒁉𒍣𒁺 	antimony paste  

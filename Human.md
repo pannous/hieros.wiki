@@ -2,7 +2,7 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 
 [[VIR]] wir [[man]]  
 
-𒀀𒉿𒇻𒌅  a-wi-lu-tu  •a'viraty humanity (Lamm<ram)  •viramtion ⇔ virality  
+𒀀𒉿𒇻𒌅  a-wi-lu-tu  •a'viraty humanity (Lamm < ram)  •viramtion ⇔ virality  
 
 
 𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits, Regiment / Rechter / Rackers / Rookies / rect-pers?  
@@ -18,7 +18,7 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 𓌨 𓂋 𓅱 𓀀 𓏥 | men | Kurer Kuren [[Kurd]] Kurios Carriener @[[Kur]] @ground @quarry @Kerker @Acre ⇔ fallen?  
 𓌨 𓂋 𓀀 𓁐 𓏥 | men | underlings Κυλλύριοι кулут kulut ⇔ 𓀒 𓐍 𓂋 𓀒 | enemy |  
 
-𓂋 𓍿 | Retenu (Syria) |  
+𓂋 𓍿 | Retenu (Syria) |  𒋼𒉈𒊺𒌅  te-ne-še-tu “human kind”  
 𓊃 𓀀 | Man | Sir 𓀙 𓄊  
 
 ר־כ־ב rkb < 𐎗𐎋𐎁 rkb primary, or from [[𓌝]]  

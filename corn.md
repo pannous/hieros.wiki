@@ -1,4 +1,4 @@
-# corn ⇔ grown  
+# corn ⇔ grown
 
 
 ☽ տարի tari 𒋫 [[taur]]ᵒⁿ > 𒋡 cowr corn > [[horn]]  

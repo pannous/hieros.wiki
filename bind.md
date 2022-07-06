@@ -1,4 +1,4 @@
-# bind  => [[band]]  wend  
+# bind  => [[band]]  wend
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
@@ -50,3 +50,13 @@ bind ⇔ [[cord]]
 𒁁 BÀD '**part** separate un[[bind]]  
 
 𓅓 𓂝 𓆭 | make fast, bind | 1. [[mend]] 2. bind  
+
+
+𒋆𒋢 	rik-su rigging PIE *reyg- “to bind”
+𒋆𒋢 	binding, bond, knot
+
+𒋆𒌅 rik-tu √rect <<<<
+𒋆𒌅 	appropriate symbol, characteristic, destiny, fate, mark, testament, token, what is fixed, will
+
+𒋆𒌅 rik-tu ~ right <> writ?
+𒋆𒌅 	will

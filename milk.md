@@ -1,15 +1,20 @@
+𓅓 𓉔 𓂋 𓏊 | milk jar | MhøłKann ⇔ milk-can ENDE ++++  
+
 [𓏇](𓏇) მილაკი  milɑkˀi tube  
 [𓏇](𓏇) milk mi.like galac  𓏇≠𓄡  
 [[𓏇]] 𒋆𒈬 	sim-mu “milk” (𒆠 kiʳ ⋍ sour)  
+[[𓏇]] 𒋀 𒁍 	šiz-buʳ  “milk” @ [[tit]]/breast
 
-𓅓 𓉔 𓂋 𓏊 | milk jar | MhøłKann ⇔ milk-can ENDE ++++  
+𒋀𒁍 šiᶻbur > 𓊃 𓄡 𓂋 𓂒 schir ϩⲱⲣ 𒁍 SÍR 
 
 𓏠 𓈖 𓂧 𓂒 | breast | Mammal Mmntit ⇔ Ammen  
 𓏠 𓈖 𓂧 𓂒 | breast | ňadra@CES [nurture](nature)  
 𓏠 𓈖 𓂧 𓂒 | breast | gymnaδ ?  
 
+
 𓇋[[𓁹]]𓏏𓏏𓏊 a'MIRt ⇔ MILk  
 𓇋𓂋𓍿𓏏 ferment:[[cheese]]  
+
 
 Bohairic: ⲉⲣⲱϯ m (erōti) 𓇋𓂋𓍿𓏏 milk  
 Sahidic: ⲉⲣⲱⲧⲉ m (erōte) 𓇋𓂋𓏏𓏏𓏈 > latte 𓂋𓏏𓏏𓏈  

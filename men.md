@@ -4,6 +4,8 @@
 
 [𓏠](𓏠) Gamen [Menge](Menge)  [[Numbers]]  
 
+[[𒃞]] MEN •gmen g+m+en
+
 [[min]] / [[men]] 门門  [[dual]]  
 
 [[𒈫]] MIN 门 門 [[menge]] [[2]]  

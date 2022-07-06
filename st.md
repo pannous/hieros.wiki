@@ -66,9 +66,27 @@ set => flat, simple ?    سَادَج (sādaj) *sādag ساده sāda
 
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm  
 
+𒋃 ŠID ~ 𓊨 seat ≠ 𓊋
+
+𒋃𒁺 	šid-du
+𒋃𒁺 	edge, side
+
+𒋃𒌅 	šit-tu 
+𒋃𒌅 	remainder, remnant, sleep
+<>
 𒄿𒌅𒇻 	ˢi-tu-lu settle  
 𒄿𒌅𒇻 	to lie down  
 
+𒋃𒌈 	šit-tum
+𒋃𒌈 	remnant
+
 𒄿𒋃𒌅 	i-šit-tuʳ  
 𒄿𒋃𒌅 	storeroom, treasury  
+
+𒄿𒋃𒌅 	i-šit-tuʳ  
+𒄿𒋃𒌅 	storeroom, treasury  
+
+
+𒊺𒌅 	še-tu
+𒊺𒌅 	(hunting) net, leave remaining, to be
 

@@ -1,4 +1,11 @@
+Pot 𓃀 𓇋 𓏏 Topf deep [[reverse]]  
+
 [𓊛](𓊛) boat  
+[[𓎿]]   pot > vase > FAss fazék => face faience pentola pignatta  
+𓎯 𓏏 𓏏		(divinity) Bastet Ⲟⲩⲃⲁⲥⲧⲉ [[𓎯]] 
+
+𒋼𒀀 𒉺𒌅 	kar   pa-tu
+𒋼𒀀 𒉺𒌅 	(clay) pot
 
 𓂧 𓃀 𓏏 𓄛 hippopotamus 𓃯  
 𓂾 𓏏 𓈇 part > pod 𓃀  
@@ -6,7 +13,6 @@
 𓊪 𓅮 𓊃 [[𓏋]] | water pot | POß > Wasser Fass flask  
 𓅮 𓄿 𓊃 [[water]] pot > vase  
 𓆹 𓆸 bud botanic @ [[𓎿]]  
-𓎿   pot > vase > FAss fazék => face faience pentola pignatta  
 𓎻  
 𓎾	Bail earthen ware pot ⇔ 𓅟 𓏏 [[𓎼]] قِدِر gidir		red pot  
 𓐑 ?  
@@ -19,7 +25,6 @@
 
 𓃀 𓅡 𓄿 𓍒 𓏌 > 𓊪 𓊃 [[𓎸]] > 𓃀 𓇋 𓏏 [[pot]] > 𓃀 𓋴 base > vase > FAss 𓎿  
 
-𓎯 𓏏 𓏏		(divinity) Bastet Ⲟⲩⲃⲁⲥⲧⲉ  
 
 պոյտն poytn պուտուկ putuk փարչ pʿarčʿ बरतन bartan porcelain ⇔ [[part]] [[pork]]  
 badiye (Tartar)  
@@ -43,5 +48,3 @@ badiye (Tartar)
 चरु caru  
 锅 guō  
 garnek ⇔ garen  
-
-Pot 𓃀 𓇋 𓏏 Topf deep [[reverse]]  

@@ -1,4 +1,4 @@
-# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)  
+# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)
 
 𓃀 𓅡 बक baka ( crane ) ⇔ 𓍑 𓏏 𓊌 𓅭 | crane | trane  
 
@@ -107,3 +107,8 @@ Proto-Germanic *frankô “javelin”.
 𓃀 𓇋 𓈞 𓄑 | heaven, firmament  
 
 𓃀 𓇋 𓈞 𓄑 𓈉 | mining region, a mine | ⇔ [[bronze]] ⇔ Punt Prussia ??  
+
+
+𒌋𒉌𒄣     u-ni-qu
+𒌋𒉌𒄣     female kid
+
