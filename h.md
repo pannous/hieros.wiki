@@ -2,6 +2,7 @@
 [𓎛](𓎛) Ḫ ḫ ḥ  
 [[𒄩]] Ḫa > [[𒄷]] ḫū  
 [[ה]] ha < the  article  
+[[𒄭]] Hel < Sol < 𒄭 ŠAR₂
 
 H is the final destination (before aeiou => ø) of many sound change erosions over time,  
 see [[x]], [[ch]], [[sh]], [[s]], [[g]], [[d]] and [[p]]>[[ph]]>[[h]]  

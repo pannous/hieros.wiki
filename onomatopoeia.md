@@ -1,4 +1,4 @@
-# onomatopoeia  
+# onomatopoeia
 
 The question of onomatopoeia is near orthogonal to the question of relatedness:  
 

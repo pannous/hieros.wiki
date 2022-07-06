@@ -139,7 +139,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [colors](colors) colours  
 ⚫ kara kala : black color [𓐍](𓐍)  scr>svr  
 𓐍 grau ≠ chrome chroma carne(skin/meat)  
-🍏 gouron 果 grün ⇔ grass *range  
+🍏 gouron 果 grün ⇔ grass range  
 🍎 gourd  果 red karim kirsche 果水 guǒrshui cardi coeur 💗  赤 あか aka® ocre @ acre  
 🔸 'ourange 果 ⿈ 虫 chóng 紅 红 hóng vs gong 노랑 norange  
 〇 clear pure bei.de Hei vs Hel  
@@ -354,7 +354,7 @@ Carthago itself is from Phoenician Qart-ḥadašt, 'New City' => Château castel
 Külaküla, Estonia, translated literally as "Village village".  
 
 Garmendia: Garr- Mendi(a) (mount-mountain) fossil & modern Basque!  
-Montcuq cuq<Kurq   vs Fall Filefjell fellsfjall fadja  
+Montcuq cuq < Kurq   vs Fall Filefjell fellsfjall fadja  
 Maunganui = Mount Big  
 Ōyaman = Ōya Mount  
 "Kirinyaga", 'white mountain' ⇨ "Kenya" is from Kikuyu  
@@ -387,3 +387,5 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 
 𒄿𒆪  i-kuʳ Acker acre  
 𒄿𒆪  field, a measure of area, ditch, dyke  
+
+çukur pit, hole

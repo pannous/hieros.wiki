@@ -7,7 +7,12 @@
 𓃀 𓅱 𓐎 𓏛  Buchung ?  
 …? <<<  
 
+𒌋𒌆𒌅 	tul-tu √tilt ትል təl دُودَة dūda “worm”          <> tell
+𒌋𒌆𒌅 ~ •𒆪𒌅 কীট kiṭ ~ quod < quant ϥⲉⲛⲧ 𓆑 𓈖 𓍿 𓆙 <> count
+
 𒆪𒄯𒊒 	ku-mur-ru +more  
 𒆪𒄯𒊒 	addition  
 
 [numbers](Numbers)  
+
+𒍦

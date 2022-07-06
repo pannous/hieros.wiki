@@ -1,4 +1,14 @@
-# [worm](https://en.wiktionary.org/wiki/worm#Translations)  
+# [worm](https://en.wiktionary.org/wiki/worm#Translations)
+
+𓆑 ƒ < who < ver < wer < worm
+𓆑 [[de]] < del < der  reflexive pronound :
+
+𓆑 𓈖 𓍿 𓆙 vonder <
+𓆑 𓈖 𓍿 𓆙 donde > 
+𓆑 𓈖 𓍿 𓆙 deltu 𒌋𒌆𒌅 tul-tu √tilt ትል təl دُودَة dūda “worm” <> 𓆑 [[de]]
+
+𒌋𒌆𒌅 	tul-tu √tilt ትል təl دُودَة dūda “worm”
+𒌋𒌆𒌅 ~ •𒆪𒌅 কীট kiṭ ~ quod
 
 strong PIE wanderword see [[KUR]]  
 

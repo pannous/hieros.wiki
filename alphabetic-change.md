@@ -1,9 +1,18 @@
-# alphabetic-change  
+# alphabetic-change
 
 wholesale shift of phonetic sign interpretation  
 
+Ideographic logographic and syllabic sign systems such as Chinese and Cuneiform often have polyvalent readings
+𒆳𒁁𒌅 	kur-mit-tu® Schmetterling
+𒆳𒁁𒌅 	kur-BÀD-tu® butterfly 
+
+In the case of reduced syllabic systems and (extended)alphabetic systems such as Egyptian, there is much more stability.
+
+However, as we shall see, even the Greek and Roman alphabets are not free of phonetic drift…
+
 Imagine a world where instead of 'h' people say 'h'. Huh?  
-Point in case, Americans pronounce the letter 'h' as 'hage' whereas Brittish pronounce 'h' as 'age'.  
+Point in case, Americans pronounce the letter 'h' as 'hage' whereas British utter 'h' as 'age'.  
+French people articulate Hamburg as 'amburg. British people have a tendency to drop middle 't's : Bri'ish…
 
 Wide spread homophonic readings. If the whole continent reads one word similarily, how can it have had a different pronunciation 2000 years ago? Other than early sound change at the root, and the very strong influence of the biblical canon one mechanism which surely transformed the whole landscape is ‘phonetic infection’ through [[alphabetic-change]]. Say a very letter of the [[alphabet]] surely but slowly shifts from P⇨PH/PF⇨F⇨H in the age of written words and liturgies this can (and will and had) catastrophic effects on the stability of languages. The invention of the [[alphabet]] thus acted in two opposite ways: On the one hand it guaranteed a millennial reinforcing stability of the dictionary. On the other hand, if things shifted (or broke), the whole corpus changed. While generally counteracting lexical and sound changes, if things changed, they changed on steroids.  
 
@@ -64,7 +73,7 @@ Candidates for such fundamental shifts in mapping characters to sounds are:
 
 Most modern letters that look familiar don't just do it superficially, they mostly have a common history and thus common pending sounds.  
 
-# Complex forms  
+# Complex forms
 One reason why non-alphabetic sign systems with some history show surprisingly complex forms is that the original form was subject to [[sound-change]] and to prefer the original sound, a more periferal form is used:  
 
 E.g. [[𓐠]] vs 𓈙 for the sound "S" in Darius inscriptions, presumably because other signs such as 𓋴 had become too ambivalent:  
@@ -80,7 +89,7 @@ On the other hand simplified forms often have more entropic sounds:
 𒂍 É ⋍ 𒂊 E  
 𒀸 aš > 𐎀 a  
 
-# Roman [[alphabet]]  
+# Roman [[alphabet]]
 The Roman alphabet took the Phoenician and Greek approach one step further by being fully abstract and not being reminiscent of the words which once gave rise to the letters.  
 [[E]] < FE < Beith < [[Port]] (historic values not present upon symbol creation)  
 [[e]] < wo < qv   ( all < ealle = whole < 𓎟 kʷəll keh₂i-lom )  
@@ -116,7 +125,7 @@ Problem:
 Wide spread homophonic readings. If the whole continent reads one word similarily, how can it have had a different pronunciation 2000 years ago?  
 
 Problem:  
-# Redundancy  
+# Redundancy
 why would one postulate  
 ⲏ⋍N when we already have ⲛ  
 ⲉ⋍∑ when we already have Ϣ	ϣ Ϭϭ Ⲥⲥ Ⲅⲅ Ⲋⲋ  
@@ -143,12 +152,12 @@ May be different grammatical forms completely lost.
 Expected ⲏ ↔ _ ⋍ ung  
 
 Solution:  
-# Imperfect orthography.  
+# Imperfect orthography.
 As today, there was surely not a one to one mapping between characters and sounds.  
 There may have been orthographic rules when clustering signs, or some readings may just have been out of band for no (good) reason. Just browse through the modern english dictionary if you are not a bored or nodding linguist.  
 
 Solution:  
-# Redundancy  
+# Redundancy
 μήνη mḗnē m.mn.vn.hn  
 ⲍⲉⲛⲏⲥ zonos is really z.s.n.hn.s  
 ⲍⲉⲛⲏⲥ genus is really g.s.n.hn.s  
@@ -182,7 +191,7 @@ However there is much precedence:
 
 On the other hands it would not surprise, in fact should be expected, that other subunits of ⲁⲍⲁⲑⲟⲥ 'good' read slightly differently would yield other words for 'good' in the Eurasian language tree. While this is quickly reminiscent of the [[wildcard-fallacy]], logically it makes sense to derive many short words from one long root.  
 
-# Reconstructed readings  
+# Reconstructed readings
 If for some reasons ancient 'holy' scripts are to be read back in attemtps to revive a forgotten language, based on the reconstructed alphabet, so much can be lost or shifted that two completely different, yet mysteriously 'correct' readings can appear:  
 
 𓋴 𓊪 𓂧 𓏏 𓇮 “spitz”  sharp at one end, pointed 𓊪 𓂧 𓏏 𓇮  

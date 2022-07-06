@@ -5,4 +5,6 @@
 𒄷𒄭𒋫𒌅 	mut-ta-tu mitte “middle, half”  
 
 
+𒇷𒈪𒌅 	li-mi-tu limit “enclosure” 𓇥 𓂋 
+
 [[𒌙]] ma.utu mouth / [[middle]] moon 𒌗 / month 𒌘  

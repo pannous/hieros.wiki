@@ -1,6 +1,6 @@
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 𒋫 [[Taur]]/[[cattle]] [[𒄞]] gudeal [[cow]]® үгеҙ ügeð  𓃖 𓃕  
 
-# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]  
+# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]
 
 [[☽]] տարի tari 𒋫 [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 
@@ -89,7 +89,7 @@ Unusual consistent reading 𓌻 AmaTa ?
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red QED  
 
-# [[cheese]]  
+# [[cheese]]
 τυρί tyrí τυρός turós 𐀶-𐀫	tu-ro	Mycenaean: 𐀶𐁊 tu-ryo 𐂤 sīrs  
 
 Taur ⇔ Bauer > bull  
@@ -107,7 +107,8 @@ bull ⇔ [[cow]] គោបា koo baa
 
 [[𒋫]] [[ⲁ]] ⋍ [[𐌳]] dha ALTA al𐌸a ≠ alpha pha [[α]] [[𒁍]]  
 
-1000 𓆼 Kilo Cow Ϧ 1000 Taursend 1000 אלפא ’alpā’  
+1000 𓆼 Kilo Cow Ϧ 1000 Taursend 1000 אלפא ’alpā’  1000  𒇷𒈬 li-mu 𒇻 Lamm
+
 
 
 [𓃾](𓃾) [α](alpha) al’phai : das Alp Vieh  

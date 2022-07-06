@@ -15,8 +15,12 @@
 
 alone ⇔ solo ⇔ apart ⇔ getrennt entteilt entzwei twine ⇔ [[dual]]  
 
+
+𒁲𒇻  de-lu √teil 2
+𒁲𒇻  single, unique
+
 𒂊𒁲𒉡 	e-di-nu alone 单 dan1  
- 𒁲𒇻  	de-lu  	single, unique  
+ 𒁲𒇻  	  de-lu single, unique  
 
 𒂊𒁺 	e-du alone, single, sole, to know  
 

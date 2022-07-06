@@ -1,6 +1,8 @@
 [𓇯](𓇯) air/area⇔Urea  
 [𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 Father proto Peter  
 
+𓊪 𓏏 𓇯 𓀭
+
 երկինք  jɛɾkin sky  𓇯 air ⇔ horizon gün 𓇳 ɑʐəɥɑn a'skyⁿ  
 երկիր   jɛɾkir 󴃙 = 𓇯𓏏 earth հող  hɔʁ [[geo]]r [♁](kur)  
 երկաթ   jɛɾkit [[erz]] iron  ɑiχɑ ɑiχɑn Eisen რკინა ᴱrkˀinɑ Erz эчиг  
@@ -19,6 +21,8 @@ Written as [𓄿](𓄿)[Aar](Aar)/Air
 𓇯𓏏=Erde   (tomb garden  𓈙 𓈇 𓁷 𓂋 𓇯 𓏏)  
 ⇔ 1/pitair  
 
+
+𒅕𒉿𒌅 	ᵇer-pe-tu  perpetu  cloud @ 𓊪 𓏏 𓇯 𓀭
 
 
 𓄿𓊪𓂧𓅬 bird ⇔ avis++ opther 'airpod' bird  

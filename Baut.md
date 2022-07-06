@@ -5,6 +5,9 @@
 [[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
 𒀉𒂦 baut < protect 𒀉𒂦𒅅 ?  
 
+𓇋 𓈖 𓂋 𓊌 | stone | πέτνρ petner < pétra πέτρα < [[baut]]
+
+
 see [[wall]] [[house]]  
 
 𒁉𒌅 	bi-tu Baut Beith Bett “house”  

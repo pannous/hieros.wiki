@@ -14,6 +14,8 @@ s' [[causative]]
 
 𐂑 spice = s+beith 𓉔  s+bái:白  
 
+<> SH
+
 S | sign | meaning  
 --|------|---------  
 SA	|	[[𒊓]] | sinews ⇔ Seile?  4/8?  

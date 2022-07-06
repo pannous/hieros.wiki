@@ -1,4 +1,4 @@
-# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”  
+# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore vor for [[pro]] [[𓉐]] 𓂋  

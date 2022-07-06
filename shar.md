@@ -12,6 +12,10 @@
 [[𒈗]]𒌷  Shar / Sharri (Akkadian)  
 
 
+𒁹𒋡𒊒 	tiz-qa-ru de'šahīr شَهِير  <> shar  سرشناس saršenâs
+𒁹𒋡𒊒 	exalted, prominent
+
+
 SAḤAR dust ≠ 𓊃𓀀𓏤	[[𒅖]] sir syrer herr  
 
 ش ر ف sharif honor, noble => [[sir]] ≠ sheriff (scīrġerēfa shire + ġerēfa:Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
