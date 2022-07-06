@@ -8,6 +8,6 @@ hold < kel < care < [[carpe]]
 
 see [[drive]]  
 
-<>
-𒋗𒃲𒇻𒇻 	šu-qal-lu-lu <> segel(n)
-𒋗𒃲𒇻𒇻 	to hang (down) <> LAL 𒇳 𒇲  
+⇔  
+𒋗𒃲𒇻𒇻 	šu-qal-lu-lu ⇔ segel(n)  
+𒋗𒃲𒇻𒇻 	to hang (down) ⇔ LAL 𒇳 𒇲  

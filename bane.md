@@ -1,4 +1,4 @@
-# bane
+# bane  
 
 𓃀 𓇋 𓈖 𓅪 ⲃⲱⲛ [[bu]][[no]] ≠ bon bueno  
 𓃀 𓇋 𓈖 𓅪 πονηρός ponērós : evil  
@@ -12,11 +12,11 @@
 𓅱 𓃀 𓇱 wound ⇔ bent  
 𓅱 𓃀 𓈖 𓇳 levant  
 
-𓃀 𓇋 𓈖 𓅪 | πονηρός ponērós @ punic phoenicia Φοινίκη Phoiníkē [[phoenix]] [[Punt]] 
+𓃀 𓇋 𓈖 𓅪 | πονηρός ponērós @ punic phoenicia Φοινίκη Phoiníkē [[phoenix]] [[Punt]]  
 
-[[𓁹]] | evil eye | 𒅆𒉡  во́ка.nu ⲃⲁⲗⲃⲱⲛ (ⲃⲁⲗ ball) 
+[[𓁹]] | evil eye | 𒅆𒉡  во́ка.nu ⲃⲁⲗⲃⲱⲛ (ⲃⲁⲗ ball)  
 
-𓈋 𓏴 𓅪 
+𓈋 𓏴 𓅪  
 
 𓇋 𓆛 𓈖 𓂧 | misery | ⲉⲃⲓⲏⲛ  a poor, miserable, wretched (person) ⇔ ⲙⲉⲧⲉⲃⲓⲏⲛ	 f. misery  
 
@@ -32,4 +32,4 @@ bèn 笨 bane bad/stupid ⋍
 wán 顽 vain? playin'   mischievous/obstinate/to play/stupid/stubborn/naughty  
 bude 坏 bad huài de hate 恨 hèn [shun](shun)  
 
-𓈋 𓅱 𓏮 evil  ϩⲟⲟⲩ (hoou) [[horror]] / hass
+𓈋 𓅱 𓏮 evil  ϩⲟⲟⲩ (hoou) [[horror]] / hass  

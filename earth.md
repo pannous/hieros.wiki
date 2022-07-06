@@ -3,7 +3,7 @@ The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ �
 𓇯𓏏 air.[de](tenu)  
 󴃙 earth  
 
-𒅕𒋛𒌅 	er-se-tu earth[[tum]] Erden
+𒅕𒋛𒌅 	er-se-tu earth[[tum]] Erden  
 
 𒆠𒁴 KI.tim Kurtum > Erden ‘earth’  
 

@@ -188,4 +188,4 @@ kъ(n) to, towards √con [[com]]
 𓋴 𓌫 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ ⇔ Schnitt  
 𓊃 𓌬 𓅓 𓂻 | lead, guide | ϭⲓⲙⲱⲓⲧ ϩⲉⲙⲓ Semit √wit sym:with ⲱⲓⲧ < Wart < Guard > guide  
 
-𒋆𒁺 	sim-du 	(yoke-)team, bandage, belt, binding
+𒋆𒁺 	sim-du 	(yoke-)team, bandage, belt, binding  

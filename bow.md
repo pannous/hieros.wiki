@@ -1,4 +1,4 @@
-[[𒉼]] PAN	𒌀𒉺𒉡 	til-pa-nu “bow”
+[[𒉼]] PAN	𒌀𒉺𒉡 	til-pa-nu “bow”  
 [𓌔](𓌔)𓏏 𓏤 𓆱  τόξον Tocharian  
 [𓌔](𓌔)𓏏 𓏤 𓎡𓎡𓏏 𐎋𐎛𐎏  curved  [[𓄏]]+ [[𓌕]]  
 [[𓉺]] 𓏏 𓌔 bolt vs bow & Pfeil  

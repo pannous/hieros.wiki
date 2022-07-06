@@ -14,7 +14,7 @@ s' [[causative]]
 
 𐂑 spice = s+beith 𓉔  s+bái:白  
 
-<> SH
+⇔ SH  
 
 S | sign | meaning  
 --|------|---------  

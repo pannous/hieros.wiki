@@ -7,7 +7,7 @@
 𒆪𒈾𒋗 	ku-na-šu •kanaδom گندم دودانه gandom-e dodāne  
 𒆪𒈾𒋗 	emmer  
 
-𒆲𒋗 	kun-šu •kemmer…
-𒆲𒋗 	emmer
+𒆲𒋗 	kun-šu •kemmer…  
+𒆲𒋗 	emmer  
 
 grain : corn зерне́ zjernjé အဆန် hcan धान्य dhānya дән dän дон don  
