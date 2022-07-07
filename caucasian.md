@@ -10,6 +10,10 @@ ma.skin ⇔ ka.skin kašiⁿ կաշ [[𒋢]] KUŚ
 mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  
 masken մաշկ  mɑʃka 𓄟𓂓𓄛  
 
+Vocabulary of Göbekli Tepe:
+𒊺𒇷𒁍   še'le-bu تعلب taʿlab de'lape@Prussian/Lithuanian vulpe “[[fox]]” !! <>  lupus!
+
+
 
 PIE: [[armenian]]  
 

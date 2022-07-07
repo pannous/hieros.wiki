@@ -14,7 +14,9 @@ vulpeya wolf ⇔ Welpe
 Aromanian: vulpi  
 Prussian de lape the lupus •[[bu]]lupus  
 
-تعلب taʿlab Prussian lape lupus  
+
+𒊺 𒇷𒁍 	še-le-bu
+تعلب taʿlab Prussian the lape lupus  
 תעלא taʿlā (fox)tail  
 Kannada: ತೋಳ (kn) (tōḷa) Töle = Wolf!  
 Turkic: tilkü (tilkü)  

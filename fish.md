@@ -1,60 +1,49 @@
-[[𓆜]] [[𓆝]] [[butt]] ƥüeđh fish: Butt@ƥoeđ beluga wale balık пулă балык بَلِقْ balïq  
-𓃀 𓋴 𓆝 | bury | @ Sinuhe obsequi bestatten beerdigen pohřbít θάπτω tháptō  
-𓃀 𓋴 𓆝 •fish ⇔ Fuß basket pisces *ɸēskos ψάρι Fischerei ⇔ *piťa (“food”), Sanskrit पितु (pitu, “food”)  
-𓃀 𓋴 𓆝 fish ⇔ Fuß food ὀψάριον opsárion diminutive of ὄψον ópson, “delicacy”  
-𓃀 𓅱 𓏏 𓆜 𓏥  Butt  ⇔ 𓎛 𓃀 𓅭 𓆛 𓏥  catch (of fish and fowl)  
-𓃀 𓆛 𓅱 Barsch?  
-𓃀 𓆛 𓅱 lox Lachs wegen legs (𓅱 dual)  
+# fish < butt [[𓆜]] [[𓆝]] [[𓆛]] bass barse perch Barsch
 
 𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish )  
 
+𓃀 𓋴 𓆝 | bury  | 𓃀 𓋴 𓆝 bestatten (√stout 𓋴 𓆝) •bʰergʰ [[𓋴]]~Γ 𓃀 𓋴 𓆝 obsequies 
+𓃀 𓋴 𓆝 |⇔bass  | < barse perch 𓆛 Barsch  
+𓃀 𓋴 𓆝 |⇔pisces| 𓆝 ɸēskos ψάρι “fish”
+𓃀 𓅱 𓏏 𓆜 𓏥 | [[bad]] |
+𓃀 𓅱 𓏏 𓆜 𓏥 |⇔ butt   | 
+𓊠 𓂝 𓏏 𓆛  | fish | [[butt]] <> [[boat]] 𓊠 𓊟
+𓊠 𓂝 𓆛 𓏥 𓀀 | fisherman, fowler | boatsman
+𓃀 𓆛 𓅱 |ᵠἰχθύς| secret image (of god) <> picture  
 
-# butt, Butt, Heilbutt, halibut  
-𒀀𒁍𒌅 	a-bu-tu  
+𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	fiththe > Fische* ≠ Fittiche [[𓇋]]
+𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	𓃀 𓅱 𓏏 𓆜 𓏥  Butt fish  +++ ENDE  
+𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	𓃀 𓅱 𓏏 𓆜 < PottWal  𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish  
+𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	 ⇔ [[π]]trout  
+𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	 fetter, [[water]] ptari psari  ψάρι
+
+ψ Ψ Poseidon <> 𓈙 𓊪 𓏏 𓆡 spite 
+
+𒀀𒁍𒌅 	a-bu-tu  •Butt, Heilbutt, halibut
 𒀀𒁍𒌅 	a fish  
 
+# [[bad]] fish ~ butt
+
+𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | ɸowtus fuath fuathaich ⇔ fear PIE *pew ᵖodiar ōdī hate Pfuiteufel!
+
+𓃀 𓋴 𓆝 •fish ⇔ 𓎯 basket
+𓃀 𓋴 𓆝 •fish ⇔ 𓆝 pisces ɸēskos ψάρι Fischerei ⇔ piťa “food” Sanskrit पितु pitu, “food”
+𓃀 𓋴 𓆝 •fish ⇔ 𓊔 [[food]] ὀψάριον opsárion diminutive of ὄψον ópson, “delicacy”  
+𓃀 𓋴 𓆝 •fish ⇔ 𓃀 foot Füß rebus paralell throughout PIE
+
+𓃀 𓋴 𓆝 •fish [[𓋴]]~Γ  بَلِقْ balïq beluga balık пулă балык “fish” <> 𓃀 𓅱 𓏏 𓆜 Pott-Wal 
+
+# carp cod
 𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋 Karpfen 𒅈𒁍  ᶜar-sup-pu  carp > cod  
 
-
-
-ψ Ψ Poseidon  
-𓈙 𓊪 𓏏 𓆡 𓄣 𓏤 | anger | spite 𓆡 spike?  
-
-
-𓍑 𓄿 𓃀 𓎛 𓅱 𓂝 𓀀 | type of fisherman |  ⇔ 𓃀 𓎛 𓅱 pithcer > fisher ? <<<  
-
-𓋁 𓃀 𓈋 𓅱 𓆛 | a fish | beluga@Turk Bury…²²²  
-𓋁 𓃀 𓅱 𓈓 𓌟 | ivory |  
-
-𓊠 𓂝 𓏏 𓆛 | fish | [[butt]]  
-𓊠 𓂝 𓆛 𓏥 𓀀 | fisherman, fowler | Booter  
-
-𓆑 𓏏 𓏏 𓅱||(pl.) fish|fiththen > Fische*  
-𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 𓏥  Butt fish  +++ ENDE  
-𓆑 𓏏 𓏏 𓅱||(pl.) fish|𓃀 𓅱 𓏏 𓆜 < PottWal  𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish  
-𓆑 𓏏 𓏏 𓅱||(pl.) fish| ⇔ trout  
-𓆑 𓏏 𓏏 𓅱||(pl.) fish| fetter, [[water]] , ptari psari  
-
+# ⲣⲁⲙⲓ
 𓂋 𓅓 𓆛 𓂻     fish    ⲣⲁⲙⲓ rami yiram > arrain @ Rhein  
 𓂋 𓅓 𓆛 𓂻     fish    rhimba  ри́ба ríba @ river  (𓅓 ambi)  
 𓂋 𓅓 𓆛 𓂻     fish    Alamblak: yiram < pira(m) / reverse  
 
-𓋴 𓃀 𓈖 𓏌 | fish | salmon ⇔ ⴰⵙⵍⵎ aslem (𓃀 as leg/reg…) ⇔ سمك samak  
-𓋴 𓃀 𓈖 𓏌 | fish | aslem  
-𓋴 𓃀 𓈖 𓏌 | fish | asřəm 1.remu ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻  
-
-𓈙 𓊪 𓏏 𓆡 |  a Nile fish | •spike sprotten  
-𓈙 𓊪 𓏏 𓆡 | a Nile fish (Tetrodon fahaka) | ⋍Kolcobrzuch ?  
-
-
-𓎔 𓏏 𓆛 𓏥 | (collective n.) fish |  
-𓎔 𓎛 𓇋 𓇋 𓏏 𓆛 𓏥 | (collective n.) fish |  
-
-𓍋 𓃀 𓈋 𓅱 𓆛 𓏤 | a fish | a'bvdv𓅱 ⇔ Butt  
-𓋁 𓃀 𓈋 𓅱 𓆛 | a fish | beluga@Turk Bury…²²²  
-
+# 𒈾 nar 𓈖 𓂝 𓂋 𓆛 ܢܘܢܐ nūnā
 [[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
-[[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā  魚 鱼 nyie4 ငါး (my) (nga:) ыннээн (ynnėėn  
+[[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā 𓁹𓁹 魚 鱼 nyie4 ငါး nga: ыннээн ynnėėn  
 [[𓆛]] Narmer  𓈖 𓂝 𓂋 𓆛 | cat-fish | [[𓆢]] Naur = Fish ™ ⇔ Nord(see) /  
 [[𓆛]] namak @Aguaruna [[𒉏]] NIM nemo narmer makrele  
 [[𒀏]] NINA [[𒈾]] NANŠE  [[𓆛]] 𒀀𒈾𒈾 ܢܘܢܐ nūnā (fish)  
@@ -63,8 +52,24 @@
 [[𒈾]] namak سمك samak মচ্ছ maccha mackerel Makrele Sanskrit মৎস্য (mátsya) *mátsyas Matjes  ꠝꠣꠍ (masó), Assamese মাছ (mas), Oriya ମାଛ (machô), Hindi मच्छ (macch), Punjabi ਮੱਛ (maccha), Sindhi مَڇُ / मछु (machu), Marathi मासा (māsā). মৎস্য (motšo).  𐬨𐬀𐬯𐬫𐬀 (masya) ماہی (máhí), ماہیگ (máhíg) masik  
 
 
+𓋴 𓃀 𓈖 𓏌 | fish | salmon ⇔ ⴰⵙⵍⵎ aslem (𓃀 as leg/reg…) ⇔ سمك samak  
+𓋴 𓃀 𓈖 𓏌 | fish | aslem  
+𓋴 𓃀 𓈖 𓏌 | fish | asřəm 1.remu ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻  
 
-𓊠 𓂝 𓏏 𓆛||fish | [[𒄩]] cod-fish [[𒄩]] KU6 COY Karpfen [[𒄫]] GIR  
+𓈙 𓊪 𓏏 𓆡 |  a Nile fish | •spike sprotten  
+𓈙 𓊪 𓏏 𓆡 | a Nile fish (Tetrodon fahaka) | ⋍Kolcobrzuch ?  
+
+𓈙 𓊪 𓏏 𓆡 𓄣 𓏤 | anger | spite 𓆡 spike?  
+
+𓎔 𓏏 𓆛 𓏥 | (collective n.) fish |  
+𓎔 𓎛 𓇋 𓇋 𓏏 𓆛 𓏥 | (collective n.) fish |  
+
+𓍋 𓃀 𓈋 𓅱 𓆛 𓏤 | a fish | a'bvdv𓅱 ⇔ Butt  
+𓋁 𓃀 𓈋 𓅱 𓆛 | a fish | beluga@Turk Bury…²²²  
+
+
+
+𓊠 𓂝 𓏏 𓆛 | fish | [[𒄩]] cod-fish [[𒄩]] KU6 COY Karpfen [[𒄫]] GIR  
 
 [[𒄩]] KUD cod fish  
 [[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]  
@@ -75,9 +80,9 @@
 
 
 תפיסה tfisa catch (Fisch-)Fang [[𓅻]]  ⇔  
-𓐍 𓆑 𓂝 𓂬 𓏤||fist  
-𓐍 𓆑 𓂝 𓂬 𓏤||[[fetch]]|grab  
-𓎡 𓆑 𓂝 𓂬||captures,booty| gifts?  
+𓐍 𓆑 𓂝 𓂬 𓏤 | fist  
+𓐍 𓆑 𓂝 𓂬 𓏤 | [[fetch]]|grab  
+𓎡 𓆑 𓂝 𓂬 | captures,booty| gifts?  
 
 
 [[𒅋]] ?  
@@ -87,14 +92,14 @@ KISIM [[𒆨]] ⇔ salmon? ⇔ salamander?
 <?>  
 MEDICINE    դեղ dɛɣ doc ≠  
 Duck ⇔ ձուկ δuk דאג 𓅭 𓆛 𓏥 Dorsch  !  
-𓎛 𓃀 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
+𓎛 𓃀 𓅭 𓆛 𓏥 | catch (of fish and fowl)|  
 Duck ⇔ [dʰǵʰu](https://en.m.wiktionary.org/wiki/ձուկ#Armenian) דָּג dag 𓅭 𓆛 𓏥 Dorsch ⇔ Tauch  
 
-𓎛 𓃀 𓎲 𓅭 𓆛 𓏥||catch (of fish and fowl)|  
-𓎛 𓎱 𓃀 𓅭 𓏥 𓆛 𓏥||catch (of fish and fowl)|harvest  
-𓇉 𓄿 𓅓 𓅻 𓂡||catch (fish), fish (waters)|  
+𓎛 𓃀 𓎲 𓅭 𓆛 𓏥 | catch (of fish and fowl)|  
+𓎛 𓎱 𓃀 𓅭 𓏥 𓆛 𓏥 | catch (of fish and fowl)|harvest  
+𓇉 𓄿 𓅓 𓅻 𓂡 | catch (fish), fish (waters)|  
 <?>  
-𓋴𓂋||grab / grasp !?|← گِرِفْتَن grab/grib/гра́бить > cat:catch  
+𓋴𓂋 | grab / grasp !?|← گِرِفْتَن grab/grib/гра́бить > cat:catch  
 
 K1 [[𓆛]]	K2 [[𓆜]]	K3 [[𓆝]]	K4 [[𓆞]]	K5 [[𓆟]]	K6 [[𓆠]]	K7 [[𓆡]]	K8 [[𓆢]]  
 
@@ -117,3 +122,16 @@ libyen= Le Byen (Fish) ⇔ Lebanon
 𒁍𒊏𒁺 	a large type of carp “Burade”  
 
 [[𒄀]][[𒈾]] gi.na QANÛ cane [[cannabis]] (wegen phyth fish נפש)  
+
+
+
+𓍑 𓄿 𓃀 𓎛 𓅱 𓂝 𓀀 | type of fisherman |  ⇔ 𓃀 𓎛 𓅱 pithcer > fisher ? <<<  
+
+𓋁 𓃀 𓈋 𓅱 𓆛 | a fish | beluga@Turk Bury…²²²  
+𓋁 𓃀 𓅱 𓈓 𓌟 | ivory |  
+
+𓃀 𓋴 𓆝 | bury | obsequi bestatten √stout 𓋴 𓆝 <> besalmen √salmon 𓋴 𓆝 <> beerdigen pohřbít θάπτω tháptō  
+
+𓃀 𓆛 𓅱 |ᶠἰχθύς| secret image (of god) <> picture paint 
+
+𓃀 𓅱 𓏏 𓆜 𓏥  Butt  ⇔ 𓎛 𓃀 𓅭 𓆛 𓏥  catch (of fish and fowl)  

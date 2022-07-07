@@ -1,4 +1,4 @@
-F [𓆑](𓆑) python 𒁁𒋻 pattar feather [𓇋](𓇋)  
+F 𓇋 f 𓆑 ƒ [𓆑](𓆑) python 𒁁𒋻 pattar feather [𓇋](𓇋)  
 
 The letters representing ‘f’ were prone to corruption, and have caused much scholarly confusion and frustration for various reasons:  
 

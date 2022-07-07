@@ -1,7 +1,11 @@
-[[𓋫]]  
+[[𓋫]]  <> shoot  
 𓋴 𓏏 𓏏 / 𓊃 𓍿 schütt[en]  
 [𓄝](𓄝) 𓏏 𓇋 𓇋 𓈗 schütt[en] shū 抒 zhuó 酌 zh'ēn 斟  
 [𓈗](𓈗) 𓇋 𓇋 𓏏 𓈗 שֶׁתֶן shit@Scheide 尿 sui 水 shuǐ Schütt  
+
+
+𒊭𒌅 	ša-tu schütt
+𒊭𒌅 	to drink
 
 שיטפון \ שִׁטָּפוֹן shittafon shytt'plēnus schüttflut < Sintflut  
 
@@ -9,7 +13,7 @@ compare 𓇲 barsat > sade (rain)
 compare spit [𓂐](𓂐) [pour](pour) [𓃂](𓃂)  
 
 𓋫  ⇔ [[sit]] [[steh]]  
-𓋫 | 	shoulder-knot | #scat  
+𓋫 | 	shoulder knot | #scat  
 𓋫 𓈗 | pour (water) | [[schütt]]en  
 𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | A'Siatan ≠ Schotten scots  
 𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐 | Asiatics |  

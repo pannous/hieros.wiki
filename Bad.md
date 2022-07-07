@@ -1,4 +1,4 @@
-# Bad  
+# Bad
 
 see [[Bad-Linguistics]]  
 
@@ -20,18 +20,19 @@ see [[Bad-Linguistics]]
 
 𓊄 𓃀 𓏏 𓅁 | wrong, evil | …bad  
 𓃀 𓏏 𓍔 𓏴 𓅪 | wrong, crime | BAD…  
-𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | *ɸowtus fuath fuathaich ⇔ fear PIE *pew ᵖodiar ōdī hate  
+𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | ɸowtus fuath fuathaich ⇔ fear PIE *pew ᵖodiar ōdī hate  
 
+# bad [[fish]] ~ butt
 
 maybe derived from some kind of misstep [[𓃀]] ⇔ pity  
 
-# bad ≈ bath [[baut]] [[𓊅]]  
+# bad ≈ bath [[baut]] [[𓊅]]
 [[𒂦]]  baut ⋍ 𓉐[[𒁁]]  in modern form  
 𒀉𒂦 a-bàd ≈ 𒀭𒁁 an-baut a shelter  
 
 𓈖 𓃀 𓂧 𓅱 𓁸 𓈓 𓐪 𓂧 𓂂 𓏜 𓌙 𓏥 𓀀 | those of bad character | van BAD/Beduine posture  
 
-# bad ≈ evil  
+# bad ≈ evil
 𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad ⇔ [[bend]]  
 𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]  
 

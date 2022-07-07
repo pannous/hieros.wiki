@@ -43,3 +43,11 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 
 𓂝 𓆑 𓄿 𓂡 | devour | 𓂞 𓆑 𓄿 de.vo.air devour  
 𓂝 𓆑 𓄿 𓂡 | devour, tear off | devour ⋍ tear  
+
+Große (Rabi) Raubtiere distinguishable through ablaut:
+# Raub => leap Laub lauf
+Fox lape 
+Wolf lupus
+Lion Labi Raub__
+Leopard
+Rabe
