@@ -1,6 +1,6 @@
-# wildcard fallacy  
+# wildcard fallacy
 
-## one sign generating all words 'PTRM=VCLN'  
+## one sign generating all words 'PTRM=VCLN'
 
 TODO: rewrite  
 
@@ -55,7 +55,7 @@ In those cases one must be careful abusing the blurriness for words which probab
 
 TODO: rewrite  
 
-# atomization  
+# atomization
 Usually splitting words into components is the epitome of the wildcard-fallacy, yielding almost any desired reading.  
 Thus whole word comparison must be preffered under all circumstances even if compartmentization seems very plausible as in the case of [[chariot]] [[𓌝]].  
 
@@ -65,3 +65,21 @@ Even thouth 𓌝 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/ is a perfect match, it co
 
 In some cases a split reading is strongly supported by [[Coptic]], but even this might be some kind of [[PSM]] :  
 𓂋 𓈖 𓊪 𓆶 𓆰 renew   ⲓⲣⲓ ⲛⲃⲉⲣⲓ  
+
+
+# Examples in [[Sumerian]]
+
+[[𒌓]]
+𒌓 UTU UT UD húd white ⇔ 𒎕 𒇺  
+𒌓 DAG2 Tag 𒍴 DAG [[day]] dayn ⇔ dry  
+𒌓 TAM time
+𒌓 PER PAR BABBAR [[bright]]
+𒌓 LAH la7 liḫ liš ḫiš Licht 日 [[light]] solara 𓇳 RA  
+
+[[𒋻]] esirra :  
+𒋻 SILA calla street sluice 𒀀𒋻  
+𒋻 TAR [[track]] 𒋻𒊒 tar-ru 𓅂 tyw® طير ṭīr 
+𒋻 KU course  
+𒋻 qud, qut [[cut]] ḫaš
+𒋻 •šud shade, shadow, side-wall
+𒋻 šel šil sil 

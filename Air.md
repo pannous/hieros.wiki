@@ -1,5 +1,5 @@
 [𓇯](𓇯) air/area⇔Urea  
-[𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 Father proto Peter  
+[𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 Father proto St. Peter Petrus
 
 𓊪 𓏏 𓇯 𓀭  
 

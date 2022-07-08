@@ -7,7 +7,7 @@ Bad Linguists speak of certainty and impossibilities, when in truth most etymolo
 No absolute truth outside mathematics  
 Everything in linguistics outside the realm of epistemological corpora is conjection and surjection.  
 
-In general Linguists often have very strong opinions on very weak evidence which leads to lots of unneccessary toxidity and confident rejections of facts:  
+In general Linguists often have very strong opinions on very weak evidence which leads to lots of unnecessary toxidity and confident rejections of facts:  
 
 Laryngeal Theory was **savagely attacked** by many leading linguists of the time, including some seniorfaculty members of the Leipzig University, which was the acknowledged leader in Indo-European linguistics studies in 19th century.  Because of this rejection,the theory was more or less forgotten for the next fifty years.  
 

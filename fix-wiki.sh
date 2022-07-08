@@ -11,7 +11,7 @@ for f in `ls *.md`; do
  sed -i 's/-⇨/-->/g' $f
  sed -i 's/\[\[\(.*?\)\]\]/[\1](\1)/g' $f #gehtnet => use js
 done
-# ./repair-links.js not neccessary?
+# ./repair-links.js not necessary?
 git commit -a --allow-empty-message -m '⇔'
 git push
 

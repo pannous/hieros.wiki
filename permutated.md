@@ -1,6 +1,18 @@
-# permutated  
+# permutated
 
-Many words of Egyptian have matches in Semitic and PIE languages if one allows for reverse right-to-left reading of the signs. These are not neccessary to assert broad matches in the dictionary and might be due to [[chance]], but since permutation is a proven mechanism of language evolution, and some forms migth factually (but unprovably) be related through permutation, we leave them here. In any case they can serve as mnemonics.  
+# Semantic permutation
+
+Semantic permutation means two compounds of a word get 'flipped', that is the first compound is suddenly interpreted with the meaning of the second and vice versa. This is especially prevalent in symbolic systems and liturgic languages, and related to [[phono-semantic-matching]] in [[wanderwort]]s.
+
+𒌋𒋳𒃲𒇻 u-šum gal-lu “great dragon” <> 𒃲𒇻 [[KUR]] dragon vs great [[𒃲]]𒇻  𓆙
+
+# prefix and suffix permutation
+Very common is the permutation of prefix and suffix stems 
+See [[ma]] [[ge]] [[se]] [[to]] -𐍃 
+
+# Letter permutation
+
+Many words of Egyptian have matches in Semitic and PIE languages if one allows for reverse right-to-left reading of the signs. These are not necessary to assert broad matches in the dictionary and might be due to [[chance]], but since permutation is a proven mechanism of language evolution, and some forms migth factually (but unprovably) be related through permutation, we leave them here. In any case they can serve as mnemonics.  
 
 An extended class is permutation  
 
@@ -17,10 +29,10 @@ An extended class is permutation
 𓋴 𓐍 𓈖 𓏏 𓉽 𓏪 | (the four) posts (of the sky) | 𓐍𓏏𓈖𓏏𓋴 coordinates (permutation) <<  souřadnice  
 𓋴 𓐍 𓈖 𓏏 𓉽 𓏪 | (the four) posts (of the sky) | 𓋴𓈖𓏏𓉽𓏪 συντεταγμένη syntetagméni (permutation)  
 
-𓋴 𓅱 𓎛 𓏏 𓆇 | egg | sadáf 𓋴 𓎛 𓏏 𓅱 𓆇 صدف  
+𓋴 𓅱 𓎛 𓏏 𓆇 | egg | #swht <> sadáf 𓋴 𓎛 𓏏 𓅱 𓆇 صدف  
 𓈙 𓂋 𓏏 𓂉 𓄹 | nose | srut/snut 𓈙 𓏏 𓂋 𓂉 𓄹 sudur @ basque  
 
-𓅓 𓍑 𓏏 𓍐  Meißel إِزْمِيل ʾizmīl (chisel)  
+𓅓 𓍑 𓏏 𓍐  Meißel إِزْمِيل ʾizmīl (chisel)  [[mace]]
 𓂋 𓂞 𓅓 𓄣 𓏤 | determine | 𓂞 𓂞 𓂋 𓅓 𓄣 𓏤  
 𓂋 𓂞 𓂝 𓏤 𓈖 | give a hand to, help | reich arm an ⇔ 𓂝 𓏤 𓂞 𓂋 עדר adar aider guarder “help”  
 
@@ -33,3 +45,6 @@ An extended class is permutation
 𓇋 𓎼 𓂋 𓏏 | moreover, now |  
 
 𒆪𒁕𒉡 ku-da-nu “mule” kudna kunga 𓉻 𓂸 𓃘 ⇔  𒁕𒉡𒆪  da-nu-ku donkey permutated  
+
+kernel : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
+

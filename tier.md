@@ -1,11 +1,15 @@
+[[𓃒]] Taur
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
 [[𓅂]] tyw® طير ṭīr 𒋻𒊒 tar-ru < πTier ptero [[𓆃]] [🐦 bird](bird)  
 [[𓆞]] #xa® чӏара	çʼərə  
 [[☽]] 𐌕𐌉𐌖𐌓 tiur տարի tari [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
+[[𓄜]] tail  [𓄛](𓄛) 𒌋𒌋𒌆𒇻   man-tul-lu vs
+𓏠 𓈖 𓃒 𓀸  ⲙⲁⲛⲉⲥⲱⲟⲩ manager 𒌋𒌋𒌆𒇻  man-tu-ru mentor maintainer “chief herdsman” 
 
 𒇻 TU Tier in 𒆷𒈦𒇻 Lamaštu [[𒇻]] suffix for animals: 𒉿𒇻, 𒇻𒇷𒈬, 𒀝𒂵𒇻, 𓄃 deer  
 
-tear out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
+
+[[tear]] out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
 
 𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier  [[𓎪]]  
 

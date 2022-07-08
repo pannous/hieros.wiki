@@ -1,6 +1,9 @@
 # kiln
 
-𓏏 𓍔 | kiln | تون tun @PERS < ϫⲁϩⲛⲓ “oven” [[tech]]ne
+
+
+
+𓏏 𓍔 | kiln | 𒌋𒌅𒉡  u-tu-nu تون tun @PERS < ϫⲁϩⲛⲓ “oven” [[tech]]ne
 𓏏 𓍔 𓄿 𓉐 | kiln | therme <> Tűz [[𓍑]] 𓊮
 𓏏 𓍔 𓄿 𓉐 | kiln | therme <> [[charm]] Kamin ⲕⲁⲙⲓⲛⲟⲥ 🇬🇷 f. oven, furnace, kiln
 𓏏 𓍔 𓄿 𓉐 | kiln | áith < भट्टा bhaṭṭā 𓉐 vs فَرْن farn:furnice fire

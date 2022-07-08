@@ -2,6 +2,8 @@
 
 [𓆄](𓆄)[𓅱](𓅱)𓃟 swine ⇔ [[sun]] [[shine]] (rhymes)  
 
+𒈬 MUⁿ mans [[𓂸]] manhood  𓋴𓂸𓏏𓄔 šatti Schwanz (vulgar) ⇔  
+
 󳈙  
 
 𒁇𒋗 	war-šu 	dirty ⇔ 𒁁𒋗 bad ⇔ [sau](swine) schlecht  

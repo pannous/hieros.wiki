@@ -1,13 +1,15 @@
 [[se]][[part]] separate [[causative]] of [[part]] s'par > ⲉⲃⲟⲗ 	 separate, part  
 
-[[𓈈]]  
-[[𓐛]] 𓏤  
+[[𓉐]] ⲉⲃⲟⲗ
+[[𓈈]] sparte 𓋴 𓊪 𓏏 𓈈 satrap vs 𓈈 𒉆 νομός nome name omen 𓊁 
+[[𓐛]] sparte > [[side]] ?
+[[𓐣]]  sparte > 𓆓 𓂝 𓏏 𓐣 > 𓆓arte   𓐣 𓂝 𓏛 | be parted |
 
 𓋴 𓃀 𓏏 𓏮 𓈙 𓈅 𓏤 | enclosure | separate(ion) se'períbolos περίβολος  
 
-𓋴 𓍏 𓃀 𓄿 𓏜 | open, reveal (oneself) |  separate > sprechen? ++?  
-
 𓋴 𓐟 𓄿 𓏏 𓊅 | wall | separate  
+
+𓋴 𓍏 𓃀 𓄿 𓏜 | open, reveal (oneself) |  separate > sprechen? ++?  
 
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel < ha.safár סָפַר  
 sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎 separte סָפַר safár “count”  
@@ -38,7 +40,6 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 
 𓋴 𓐍 𓈖 𓅯 | alight, rest, dwell | cernere “to separate” ⋍ còmhnaich ⇔ shun seclude++?  
 
-𓐣 𓂝 𓏛 | be parted (of lips of wound) |  
 
 𓋴 𓐟 𓄿 𓎛 𓃃 𓄹 𓏤 | toe | إصبع القدم isbaiłqdem AR! ⋍Speiche Spalt Spreitzeh / Shabahhn (bein) / Schienbein?  
 𓊪 𓈙 𓈙 𓏴 | straddle, spread (spreizen) | 𓈙𓊪𓏴𓈙 ⋍ spreizen  

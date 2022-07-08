@@ -10,3 +10,6 @@ South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭�
 𓇔 𓅱 𓌙 𓀀 𓏥 𓁐 | Southerners |  
 𓇑 𓃀 𓏌 𓏏 | Nekhbet (goddess) | patron of Upper Egypt 𓇗 ⇔ [[Nubia]] 𓏃 𓈖 𓏏 𓊛 ≠ 𓋟  
 𓇗 | Upper Egypt, Upper Egyptian |  
+
+𒊬𒈤𒋗𒋾 	šar meḫ šu-ti
+𒊬𒈤𒋗𒋾 	south wind

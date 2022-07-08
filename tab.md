@@ -1,4 +1,4 @@
-# tab ⇔  𓏛 𓏝 [[𓐚]] tile  
+# tab ⇔  𓏛 𓏝 [[𓐚]] tile
 
 
 [[𒋰]] TAB double  

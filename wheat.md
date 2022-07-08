@@ -1,4 +1,4 @@
-# wheat  
+# wheat <> barley 𓇗
 
 𓃀 𓂧 𓏏 [[𓇣]] [[Proto]]… ? Einkorn vs Zweikorn barley, wheat ⇔ [[bright]]  
 𓃀 𓂧 𓏏 𓇣 | emmer | •pucda búza пуғдай puğday buğda бойҙай boyðay бидай bïday 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 > wheat ⇔ white ⇔ ble  
@@ -8,9 +8,12 @@
 
 𐀯-𐀵	si-to	σιτάρι sitári	σιτηρά sitirá [[seed]] •'grain'  σιτάριον sitárion “wheat”  στάρι stári > starch  
 
-𓋴 𓅱 𓏏  𓇠 | wheat | σιτάρι sitári seed Saat! שדד שדה Zentner 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat σιτάριον ++++  
-𓊃 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári 𓇠3 +++ Saat! > tarwe žíto šobdi gaidis ➙Zentner? Stärke? <<<  
-𓊃 𓏏 𓏏 𓇠 | wheat | חטתא 𐎈 𐎉 𐎚 ḥṭt “wheat”  
+[[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]]  
+𓇗 šaʕīr <> σιτάρι <> 𓇓 sedge
+
+𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári seed Saat! שדד שדה Zentner 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat σιτάριον ++++  
+𓊃 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári 𓇠[[[3]]] +++ Saat! > tarwe žíto šobdi gaidis ➙Zentner? Stärke? <<<  
+𓊃 𓏏 𓏏 𓇠 | wheat | zwtt sweet 𐎈 𐎉 𐎚 ḥṭt חטתא ƕítƫa 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 [[𐍈]]Weizen  “wheat”  
 𒍝𒌅 	za-tu | “a type of flour” | жи́то žíto “grain” Slavic *žito “grain, corn” 𐀯-𐀵	si-to	σιτάρι sitári  
 
 𓍲 𓏌 𓏏 𓊘 | granary | σιτα ⇔ Schnitt شُونَة šūna Schoner  
