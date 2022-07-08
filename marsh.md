@@ -1,6 +1,7 @@
 [[𒀂]] = 𒀀𒍗 A×MUERT marsh  
 [[𒀂]] = 𒀀𒁁 A×BAD AGAM agammum “Äcker,marsh”  
 
+
 𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark ++  
 
 𓋴 𓐍 𓏏 𓇏 𓈅 | marshland | [[scrit]] •[[ma]]scarith мочурище močurište moczar™ [[marsh]] 
@@ -9,7 +10,9 @@
 
 [𓈝](𓈝)𓅓𓏏𓂻 march (der Marsch)  
 
-ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ⋍rh/hr ⲟ=𐤏=ס	!)  
+𒈠𒌅 ma-tu matu mat  Semitic root for land [[𒆳]] …
+
+ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ⋍rh/hr ⲟ =𐤏=ס	!)  
 mesziah marschier ++ المشي  
 masha@HE  
 mashi@PER  

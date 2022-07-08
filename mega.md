@@ -18,6 +18,6 @@ magaling great
 𒄫𒈤𒄷   kir-maḫ-ḫu  
 𒄫𒈤𒄷   kiln, large oven  
 
-# macro vs micro  
+# macro vs micro
 𒆪𒊒  mak-ku-ru Micker √micro  
 𒆪𒊒  dwarf  

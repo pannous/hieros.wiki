@@ -61,3 +61,5 @@ See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 �
 𒄩𒊏𒊒 	deduct, hollow out, to break off, to dig  
 
 𒍣𒆥 zi-qi => syukʿ / zepʿyu / spe  doubling  
+
+𒆹𒆪𒆪 	suk-ku-ku® | deaf | sağır  doubling <> [[silence]]

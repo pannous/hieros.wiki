@@ -32,6 +32,8 @@ Interestingly but unsurprisingly, Egyptian has the longest roots:
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > team-pair  
 𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  Tapaïn > boyinturuq boyunduruk  
 
+[[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ  
+
 Feminine form of Taur:  
 ⵜⴰⴼⵓⵏⴰⵙⵜ tafunast ⇔ Tapir  
 Hebrew: תורתא f (tōrtā, tōrto) Taur+ta  

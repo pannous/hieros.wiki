@@ -1,8 +1,27 @@
-𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | shoulder (blade) | ⲙⲟⲩⲧ moⲩt  ( ⲟ ⋍ σ ) ⋍ 𓄡 𓈎 𓇋 𓇋 𓄹 shoulder (blade)  
+# complement [[determinant]]s
+
+Words are often spelled out with different readings to the determinant:  
+
+𓇥 𓂋 𓇋 𓇋 𓏏 𓅭  kite    (krait √[[cry]])  
+𓇥 𓂋 𓏏 𓅃     kite  
+
+𓃀 𓇋 𓅱 𓆤 𓏨 | wasp | Biene ! +++ DE ← / biün / bien see [[𓅱]]  
+𓃀 𓅡 𓄿 𓇋 𓇋 𓊗 𓏮 𓏲 𓅭 | wasp | bvásp vespa (𓊃𓊪𓊗 spät)  QED ⇔ bee ⇔ 𓅭ben/bint/bat (son/daughter)  
+
+𓃀 𓅡 𓄿 𓎛 𓂺 phallus, penis 𓂸  ⇔ [[phoenix]] 𓅡  
+
+𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | shoulder (blade) | ⲙⲟⲩⲧ moⲩt  ( ⲟ ⋍ σ ) ⋍ 
+𓄡 𓈎 𓇋 𓇋 𓄹 			| shoulder (blade)  |
+
+[[𓍜]]  (shoulder) blade 𒁍𒁺 	pu-du •[[blade]]  
+[[𓍜]]  shoulder (blade) 𒁍𒁺 	pu-du плечо plečo плешка pleška épaule spatule s[[part]]  
 
 The complement reading of 𓈎 𓍜 can be inferred:  
 𓈎 𓂝 𓎛 𓂢 𓄹 | elbow, arm, shoulder |  
 
-# very strong Aᵐ M [[complement]] dialectic  
+# very strong Aᵐ M [[complement]] dialectic
 𒀉𒄣𒊒 •šōb-qu-ru ⋍  Schöpfkelle  “spoon” < ϣⲱⲃ šōbᵒⁿ  
 𒀉𒄣𒊒    ᵐ-qu-ru ⇔ مغرفة mḡarfa  “spoon”  чӏакъв č'aq'w  
+
+
+𓆈 ⇔ 𓆊

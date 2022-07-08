@@ -8,13 +8,13 @@ Early names for this title are:
 
 𒂷𒂊 ego => moi 𒂷𒆠 [[malik]]i ([[king]]s)  
 
-# sultan  
+# sultan
 
 𓇓 𓏏 𓈖 sultan  
 𓇓 𓏏 𓈖 sultan < surtan < [[shar]]tan < [[zar]]tan  
 [[𓇓]] 𓏏 [[𓈖]]  “nesut“ nɛsuːt honorary permutation  
 
-# ⲟⲩⲣⲟ ⋍ [[shar]]ⲟ  
+# ⲟⲩⲣⲟ ⋍ [[shar]]ⲟ
 ⲟⲩⲣⲟ king ⋍ souros [[ⲟ]]=𐤏=ס=σ  /houro/ in sic dialects  
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen  
 ⲉⲣⲟⲩⲣⲟ 	 be king, reign  
@@ -43,6 +43,8 @@ Malik < Mark (Graf) ⇔ Muert 𓏱  مَعْرَكَة maʿraka μά[[χ]]η má
 Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king  
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⋍ guerre?  
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⇔ Caesar Xerxes  
+
+# βασιλεύς µ
 
 𒊑𒂍𒌝 regent 𒉺𒇻 SIPA “shepard” rē'ûm  רֹעֶה roʿɛ̂ “herdsman” رَاعِي rāʿī => roy roi [[king]]  
 𒊑𒄿𒌝 (re-i-um)  

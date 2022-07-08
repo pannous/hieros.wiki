@@ -6,3 +6,6 @@
 
 𒀀𒌅𒁺   a-tu-du << wae-t-dur vædder Widder  
 𒀀𒌅𒁺   ram, wild sheep  
+
+𒆸𒌅  rim-tu
+𒆸𒌅  wild cow
