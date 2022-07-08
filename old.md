@@ -1,7 +1,8 @@
 𓀗 𓏏 𓈖 𓀘  
 
-# [[pre]] [[fore]]  pale paleo  
+# [[pre]] [[fore]]  pale paleo
 𒁍 púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
+𒌓𒋗𒈬     par-šu-mu  old (man)
 
 𐍆𐍂𐌰𐌼𐌰𐌻𐌳𐍂𐍉𐌶𐌰 formaldrōza (𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 formals) > aldrōz 𐌰𐌻𐌸𐌴𐌹𐍃 alt ?  
 
@@ -17,7 +18,7 @@
 𒆷𒁍  la-bu Löwe  
 𒆷𒁍  lion  
 
-# dumm & dunkel tenebre > senil senior  
+# dumm & dunkel tenebre > senil senior
 𓏏 𓈖 𓀘||old age|Don senior / seni'l   陈	chen2 vs 旧	jiu4 gero gu , 叟	sou3 ⇔ SIR  
 𓏏 𓈖 𓇋 𓀘||grow old| 𒅆𒁍𒌅  ši-bu-tu Siechtum  
 𓏏 𓈖 𓇋 𓀘||old age|senior / seni'l  
@@ -30,7 +31,7 @@
 
 𒅆𒁍  ši-bu senior 70 •sophist  
 
-# [[gray]] grau gero hiero  
+# [[gray]] grau gero hiero
 𓎡 𓎛 𓎡 𓎛 𓀘||old man|Greis +++ 𓎡 𓋴 𓀓  
 𓎡 𓎛 𓎡 𓎛 𓀘 | old | zahar •cahar gero [[doubling]]  
 𓎡 𓋴 𓅱 𓀘||bowings|Xun ξον ksun ⇔ *kzenit τόξον = bow ⇔ ξ  

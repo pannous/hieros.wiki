@@ -1,6 +1,18 @@
 Basque astun 𓊌 ⋍ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖𓋴𓍘𓏜  
 
-𓂧 𓈖 𓋴 𓍖 𓊌 þyngd дэнс dense = weight(y) ⇔ жин jin težina тегло́ tegló dagsen ?  
+# baryo bear burden
+𓃀 𒁇 bar
+𓉐 port
+𓏎 bring 
+𓊄 𓃀 𓏏 𓏛 | burden | товар to'bear 
+𓍖 𓊌 ⲃⲁⲣⲟⲥ [[heavy]] <> 𓍖 πῠρός 𓊌 πέτρα pétra [[bear]] πῦρ 𒌨𒁉𒌅 ur-bi-tu 𓊌 
+𓃀 𓅡 𓄿 𓎼 𓈗		thick παχύς pakhús packed  π ⋍ ת
+𓃀 𓅡 𓄿 𓎼 𓈗		thick (of fluids) þaig *þek Estonian: paks bthick تخين taḵīn  
+
+𒄖𒁀𒊒 	gu-ba-ru (copper) bar, (metal) bar, ingot  
+
+# dense дэнс
+𓂧 𓈖 𓋴 𓍖 𓊌 þyngd дэнс dense = weight(y) dank ⇔ жин jin težina тегло́ tegló dagsen ?  
 𓂧 𓈖 𓋴 𓍖 𓏜  წონა čˀɔnɑ… ծանր canr წონა c̣ona (•con…?) Armenian ∈ PIE ⇔ 𓎷 cone stone cân nặng trọng lượng 重量  
 𓂧 𓈖 𓋴 𓍖 𓊌 χensa < ахьанҭа	ɑχʲentʰɑ << all Caucasian >>  
 𓂧 𓈖 𓋴 𓍖 𓊌 dense δασύς деза [[𓎛]][[𓎛]] hairy, hoarse hair 𓁸 ?  
@@ -8,6 +20,9 @@ Basque astun 𓊌 ⋍ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖�
 𓂧 𓈖 𓋴 𓍖 𓊌 •dunged > 𒂂 DUGUD [124x] = heavy, important ⇔ dank [[dunkel]]  
 𓂧 𓈖 𓋴 𓍖 𓊌 zinzer @ Berber ⇔ dank •đinqəř > đqəř schwer  
 𓂧 𓈖 𓋴 𓍖 𓊌 #ditānu [[𒄋]]  
+
+[[𒂂]] DUGUD
+[[𒄋]] #ditānu titans 
 
 𓅱 𓂧 𓈖 𓍖 𓏛 | weigh (on someone, of affairs) | weighting  
 𓅱 𓂧 𓈖 𓍖 𓈒 𓏥 | weightens | be heavy | weighting ⇔ EN: dense ++  
@@ -21,15 +36,10 @@ Basque astun 𓊌 ⋍ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖�
 
 
 𓅱 𓂸 𓏏 𓏛	thick ??? ⋍dick;) phat™	?  
-𓃀 𓅡 𓄿 𓎼 𓈗		thick (of fluids) þaig *þek Estonian: paks bthick تخين taḵīn  
-𓃀 𓅡 𓄿 𓎼 𓈗		thick [[π]]αχύς pakhús packed  
 
 
 heavy mai nauyi   ⇔ 𓂧 𓈖𓋴  ma.ce naugi ⇔ Neige nieder  
 
 𒄋 alim 𒂊𒈝 e-lum "bison; heavy, important" #ditānu kabtu kusarikku  
 
-# baryo  
-𒄖𒁀𒊒 	gu-ba-ru (copper) bar  
-𒄖𒁀𒊒 	(metal) bar, ingot  
 

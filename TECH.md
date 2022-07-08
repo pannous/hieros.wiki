@@ -1,4 +1,4 @@
-# TECH  
+# TECH
 
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
 
@@ -93,3 +93,7 @@ Astonishing wanderwort Thekeln,Tech,Tuch-Machen :
     Ukrainian: ткач m (tkač), тка́ля f (tkálja)  
     Uyghur: توقۇمىچى (toqumichi)  
     Uzbek: toʻquvchi (uz), toʻqimachi  
+
+𓏏 𓍔 | kiln | تون tun @PERS < ϫⲁϩⲛⲓ “oven” [[tech]]ne
+𓏏 𓍔 𓄿 𓉐 | kiln | therme <> Tűz [[𓍑]] 𓊮
+𓏏 𓍔 𓄿 𓉐 | kiln | therme <> [[charm]] Kamin ⲕⲁⲙⲓⲛⲟⲥ 🇬🇷 f. oven, furnace, kiln

@@ -2,7 +2,7 @@
 
 Other L's  
 
-[[𓈖]] niL  ¬ ł/Ր/r 0 nulla NO=LA EU/SEM  
+[[𓈖]] niL  ¬ ł/ƚ/Ր/r 0 nulla NO=LA EU/SEM  
 [[𓈖]] NiLa 0,ø [[𓂜]][[𓈖]] Null=La 𓌳𐤋לlL [[lys]]  
 [[𓂋]] Reis/Leis [[𓎫]]  
 [[𓂋]] Reuse/weir/creel [[𓎫]]  

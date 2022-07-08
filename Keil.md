@@ -1,0 +1,46 @@
+# Keil
+
+𒆰 KUL 𓈔 𓄹 ?
+
+Keil “keel-billed key wedge gib godet quoin coign cotter spline shim” 
+
+Keil < кирка kirka <> Käule cull kájlo 𒆰 KUL > key !
+
+Keil > gall 𓄹 <> Keiler 𓃟
+
+Keil > Kiel > keel
+
+Keil < 𓆀 cor <> cone 𓅮 ≠ 𓆁 ≠ 𓎷
+
+Keil > 𒅅 GÁL Egge®  < [[𒆥]] GUR  
+
+𒀠𒇻         ʱał-ru harrow “hoe” 
+𒀠𒇻         ᶜal-lu kájlo “hoe” 
+𒀝𒆰𒇻   ak-kul-lu kájlo Keil
+𒀝𒆰𒇻 	 ak-kul-lu adze® [[axe]]  
+𒀝𒆰𒇻   adze, hatchet, pick(axe)
+
+𒆰𒈬 	qul-mu  an axe  
+⇔  
+𒁓𒆰𒇻 	pur-kul-lu  
+𒁓𒆰𒇻 	lapidary, seal-cutter  •Keiler Käuler  ( 𒁓 pur < πέτρα ? )
+
+
+
+𒀠𒇻  ᶜal-lu <> 🍌 केला kelā Keilfrucht
+𒀠𒇻  ᶜal-lu <> 🍌 ⲁⲗⲗⲱⲕⲏ ↔ ⲁⲗⲗⲱⲕⲓ banana
+
+
+kirka <> krumpáč <> [[curve]]
+krǫmpn “cramp” kopáč “digger”  dagger
+
+
+
+𒀠𒇻  al-lu •ard, hoe, pickaxe, αξίνα axína, Hacke <> [[axe]]
+
+
+
+𒅅 IG IK Ecke < Hecke ʰEK ʰEQ  
+
+𒅅 ⇔ 𒂊 eg₂ •Ecke Egge 𒂊𒈬 Hecke Hagen •hark hergian harrow @ [[acre]]  
+𒅅 Hecke ⇔ Äcker 𒀝𒆰𒇻 ak-kul-lu > 𒀠𒇻 ᶜal-lu kájlo [[Keil]] “hoe”  < [[𒆥]] GUR  

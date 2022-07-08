@@ -1,3 +1,4 @@
+𓂧 𓂩 𓂪 𓃆
 [[𓂝]] arm, hand [𓂧](𓂧)  [[𒁕]]  
 
 𓎛 𓈖 𓂝 hannu < [[con]]  
@@ -20,3 +21,7 @@ CHEIRO ⋍ DHEIR  derechia ⋍ 𐍄𐌰𐌹𐌷𐍃𐍅𐌰
 [[µ]]HAND > [[𓂜]] MANU [[main]] mais-no hand  𓋬 𓂧 𓏛 𓀀 𓁐 𓏥 crowd many  
 
 PUNCH [[5]] ㄆㄡ攵攴 𐍆𐍂𐌰𐌿𐌾𐌰 vs  
+
+
+𒌒𒉡  ᶜup-nu 𓂩
+𒌒𒉡  (cupped) hand 𒉡 <> 𓂜 manu <> carpen ?

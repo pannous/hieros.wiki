@@ -1,4 +1,20 @@
-1. baren  
+# bear
+
+1. burden  
+
+𓃀 𒁇 bar
+𓉐 port
+𓏎 bring 
+𓊄 𓃀 𓏏 𓏛 | burden | товар to'bear 
+𓍖 𓊌 ⲃⲁⲣⲟⲥ <> πῠρός πέτρα pétra πῦρ 𒌨𒁉𒌅 ur-bi-tu <> [[dense]]
+
+ⲃⲁⲣⲟⲥ 	 🇬🇷 weight, burden, load, heaviness
+βαρύς barús baryo “heavy” => s'bar schwer *swer- “heavy, grave, serious”  ⇔ super ?  
+
+𒁀 ⲃⲁⲣⲟⲥ <> Barren bar 𒁇   
+
+𒄖𒁀𒊒 	gu-ba-ru (copper) bar  
+𒄖𒁀𒊒 	(metal) bar, ingot  
 
 𓄿 𓍿 𓊪 𓀋 | load | a'товар à top'ar <<++? > بار bar bare *bʰer- [[bear]] ппар p̄ar բեռ beṙ φόρημα phórē  
 
@@ -8,6 +24,8 @@
 𒂟𒁉𒇻 	zab-bi-lu  
 𒂟𒁉𒇻 	(used to) bearing, basket, bearer  
 
+
+𓂧 𓈖 𓋴 𓍖 𓊌
 
 2. Bären  
 

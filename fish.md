@@ -41,6 +41,11 @@
 𓂋 𓅓 𓆛 𓂻     fish    rhimba  ри́ба ríba @ river  (𓅓 ambi)  
 𓂋 𓅓 𓆛 𓂻     fish    Alamblak: yiram < pira(m) / reverse  
 
+<?>
+𒅗𒈠𒊒 	ka-ma-ru
+𒅗𒈠𒊒 	a fish
+
+
 # 𒈾 nar 𓈖 𓂝 𓂋 𓆛 ܢܘܢܐ nūnā
 [[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
 [[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā 𓁹𓁹 魚 鱼 nyie4 ငါး nga: ыннээн ynnėėn  

@@ -16,6 +16,9 @@
 
 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes shafts axles ⇔ ἄξων ⇔ Oxen  
 
+𒀠𒇻  al-lu •ard, hoe, pickaxe, αξίνα axína, Hacke
+𒀠𒇻  al-lu “hoe” kájlo Keil
+
 𓐍 𓊪 𓈙 𓄗 𓀜 | strong arm, strength, power | CEPS [[Kraft]]  
 𓐍 𓊪 𓈙 | battle-axe | Kerbs > kirvis@Balt kapak +++ chopper чер čer > [[ger]] ⇔ топо́р topór تبر tabar  
 𓐍 𓊪 𓈙 | battle-axe | Kerbaxt > Kerbbeil ⇔ carpal(hand)? •Ker-beil = 𐎣𐎠𐎼 Kar-Beil =  guerrebeil  +++  

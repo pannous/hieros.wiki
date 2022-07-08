@@ -2,7 +2,11 @@
 
 𓌻 = [[𒈥]] mar < amicare < מעדר má'der мотика motika  
 
-[[𒀠]] al •CAR ⇔ 𒄀𒀠 Zaun  
+𒀠𒇻         ᶜal-lu kájlo “hoe” [[Keil]] :
+𒀝𒆰𒇻   ak-kul-lu kájlo [[Keil]] Käule
+𒀝𒆰𒇻   adze, hatchet, pick(axe)
+vs
+𒀠𒇻  al-lu •ard, hoe, pickaxe, αξίνα axína, Hacke <> axe ⇔ 𒄀𒀠 Zaun  
 
  къупу (q̄upu)  
 𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓌻 𓂡| hoe | √[[chop]] √[[grab]]  

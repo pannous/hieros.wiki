@@ -131,4 +131,6 @@ SUSBU2	|	[[𒈽]]
 SUSBU3	|	[[𒈹𒁍]]  
 SUŠ2	|	[[𒉌]]  
 
+LATIN SMALL LETTER LONG S       ſ
+
 see [[sh]]  [[su]]  

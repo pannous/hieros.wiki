@@ -44,3 +44,7 @@ Ingulz : Anglo-Saxon homeland
 
 𒄿𒁷𒉡 	ᶜi-tin-nuᵗ سازنده sâzande  <<?>> строител҄ь stroitelʹĭ  (telʹĭ ⋍ DON give)  
 𒄿𒁷𒉡 	builder בַּנַּאי banai Bauner [[bau]] 𒁷  
+
+
+tangār 𒁮𒃼 tamkārum 𒌓𒅗𒊒 	tam-ka-ru | merchant | تاجر tāgir 
+

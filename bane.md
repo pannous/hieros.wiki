@@ -1,4 +1,4 @@
-# bane  
+# bane
 
 𓃀 𓇋 𓈖 𓅪 ⲃⲱⲛ [[bu]][[no]] ≠ bon bueno  
 𓃀 𓇋 𓈖 𓅪 πονηρός ponērós : evil  
@@ -33,3 +33,5 @@ wán 顽 vain? playin'   mischievous/obstinate/to play/stupid/stubborn/naughty
 bude 坏 bad huài de hate 恨 hèn [shun](shun)  
 
 𓈋 𓅱 𓏮 evil  ϩⲟⲟⲩ (hoou) [[horror]] / hass  
+
+𒅗𒆷𒁍𒉡 	ka-la-bu-nu | 	kind of locust <> [[bane]]

@@ -1,4 +1,4 @@
-K [𓎡](𓎡) > Ϭ c > σ s  
+K [𓎡](𓎡) 𒋡 > Ϭ c > σ s  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Demotic-character-k.png/57px-Demotic-character-k.png)  
 
 Ⱌ   Ci  Ц   /t͡s/   Tsi         Final form of Hebrew tsade ץ[30]  

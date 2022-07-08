@@ -6,6 +6,10 @@
 
 𓄡 𓏏 𓏤 | belly, womb, body, sole (of foot) |  
 
+𒅗𒁁𒌈 ka-bat-tum 
+𒅗𒁁𒌅 	ka-bat-tu 𐎋𐎁𐎄 kabidu ከብዲ käbdi כבדא kaḇdā  كَبِد kabid כָּבֵד kavéd 
+𒅗𒁁𒌅 	innards, liver ከብዲ “belly” bottom => body
+
 𓍯 𓄿 𓃀 𓏏 𓏥 | body of the Red Crown | ro™ 𓍯 𓄿 - 𓃀 𓏏 𓏥 body  
 
 𓎛 𓂝 𓄻 𓏥 | body | khorbone : Körper DE+++  

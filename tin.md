@@ -4,11 +4,17 @@ Bronzen alloys developed slowly and gradually by first selecting harder [[copper
 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] ⇔ stern  
 𒀭𒈾 ᴰna tina “tin” < ⲑⲣⲁⲛ ! ⇔ DINGIR dinar?  
 
+𒀭𒈾𒆪 	an-na-ku ≠ Nickel
+𒀭𒈾𒆪 	lead, tin
+
 Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [[𒋾]] since ancient times.  
 
 𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [𓊨](𓊨)[𓏣](𓏣)  < ♀[𓋹](𓋹) Θankh > Zink > אָנְכָא ānḵā नाग 𒀭𒈾 anaku > nāgá [𓊖](𓊖) [[nagar]]  
 
 𒁷 TIN [𓍿](𓍿) [CON](CON) cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [Scythian](Scythian)  
+
+
+
 
 ![](https://user-images.githubusercontent.com/516118/72071637-2735f000-32e4-11ea-88b7-cfbb2635d15a.png)  
 DinGir Stern:stanna 𒀭𒈾 anna ón  

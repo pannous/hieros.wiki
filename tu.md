@@ -1,4 +1,11 @@
-# tu  
+# tu
+𓏏
+𓊓
+𓍒 Tűz
+
+𒁴𒈬 	tim-mu •TURM 
+𒁴𒌅 	dim-tu tower ☑
+ 	
 
 𒌅   TU  
 𒌆   TUG2  

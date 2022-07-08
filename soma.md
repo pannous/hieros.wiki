@@ -1,6 +1,9 @@
-[𓄥](𓄥) σῶμα (sôma, “body”  
+[𓄥](𓄥) σῶμα sôma “body”  
 [[𒋢]]𒈬 soma: my body  
 𒍮 𒊒 	zum-ru somar “body” …mere  
+
+𒌝𒈠𒌅 	ˠum-ma-tu soma™
+𒌝𒈠𒌅 	main body, bulk
 
 
 

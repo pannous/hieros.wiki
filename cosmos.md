@@ -137,3 +137,5 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 
 𒆥𒆗𒊭𒈨  qe-reb ša-me  
 𒆥𒆗𒊭𒈨  the interior of heaven  
+
+𐍅𐌰𐌲𐌲𐍃 wengs vangs Vangelis Weg™ ;)  paradise
