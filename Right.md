@@ -1,5 +1,7 @@
-# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
+# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!
 [[arm]]  
+
+𒈩𒌅 	rit-tu •right hand
 
 [[𐀨]] ra ⋍ 𓂋𓂝𓂞 ⇔ [[right]]  
 

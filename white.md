@@ -3,6 +3,8 @@ bat > [[𓇅]] [[𓌉]] [[𓌌]] [[𓌈]] ⋍  وَتِد watid “stake, peg, r
 𓄿 𓏏 𓀜 | blanch | √[[white]] ⇔  
 𓄿 𓊃 𓐎 | bald | weiß(lich) > أَصْلَع ʾaṣlaʿ  
 
+𒉿 𒋢  wa-su weiss white
+
 𓐎 ⇔ 𓆇𓆇 بَيْض bayḍ [[beide]] Eier  
 𓐎 ⇔ 𓆇𓆇 بَيَاض bayāḍ “whiteness”  https://en.wiktionary.org/wiki/%D8%A8_%D9%8A_%D8%B6#Arabic  
 

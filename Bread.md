@@ -2,7 +2,7 @@
 
 𓃀 𓂧 𓏏 𓇣 | emmer | бурдук burduk (grain, crop) ⇔ flour bread ⇔ barley? pšeńca?  
 
-# dough  
+# dough
 
 [𓏏](𓏏)  
 [[𓏐]]  
@@ -40,7 +40,7 @@ X5	𓏕	guck.LIKE	look	hieratic roll of bread
 R2	𓊰	Tafel		table with slices of bread  
 N18 𓈀 tight/Teig carne 𓊔  𓈁 N18A 𓈂 N19  𓈃  
 
-𒉼𒉌𒄖 	pan-ni-guʳ panne™  
+𒉼𒉌𒄖 	pan-ni-guʳ panne™   √pan=bread
 𒉼𒉌𒄖 	a pastry or bread  
 
 𓏏 𓈖 𓃀 𓋴 | a type of bread (used in ritual offerings) |  

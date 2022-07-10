@@ -52,3 +52,10 @@ húsbóndi husbond poon Hausherr  𐍆𐍂𐌰𐌿𐌾𐌰 ⇔ сто́пан st
 
 𒂍𒋃𒋾 	bit šit-ti : bäud-sit / bath-shit  𓉐 𓅱 𓊃 𓈙 𓏏 𓂺 𓈗 𓐎 𓏥  
 𒂍𒋃𒋾 	excrement house  
+
+
+
+# 𓆣 beetle <> baut
+𒉺𒋫𒄣 	pa-ta-qu pyutk Tocharian +++
+𒉺𒋫𒄣 	pa-ta-qu pyutk > վիճակ vičak <> עיצב itsév πλάσσω plássō
+𒉺𒋫𒄣 	create, to shape

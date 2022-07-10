@@ -102,6 +102,7 @@ Kante ⇨ Secante
 greg ⇨ segregate  
 ism ⇨ seism ?  
 midi ⇨ semi  
+amend ⇨ seamed cement √caedō “I cut, hew”
 mind ⇨ 𓄣𓏤 𐌼𐌿𐌽𐌰𐌽 munan ⇨ smaoinich [[ver]]meinen  
 hand ⇨ send  
 equal ⇨ sequel ?  

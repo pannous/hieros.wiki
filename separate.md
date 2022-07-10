@@ -6,6 +6,7 @@
 [[𓐣]]  sparte > 𓆓 𓂝 𓏏 𓐣 > 𓆓arte   𓐣 𓂝 𓏛 | be parted |
 [[𓂎]] ⲥⲫⲟⲧⲟⲩ [[𓂏]] 𒉺𒅁𒌅 šaptu  ספתא septhā septho شَفَايِف  < spalt sparte > շուրթ šurtʿ
 [[𓄏]] [[𓄋]] 𓈎 𓋴 𓌟  𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)
+[[𓈔]] σκέπαρνον sképarnon [[𓍇]]
 
 
 𓋴 𓃀 𓏏 𓏮 𓈙 𓈅 𓏤 | enclosure | separate(ion) se'períbolos περίβολος  

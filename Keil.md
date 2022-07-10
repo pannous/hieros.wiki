@@ -1,8 +1,12 @@
 # Keil < Kerb <> [[scrape]]
 
-𒆰 KUL 𓈔 𓄹 ?
-𒉌 ZAL 
-𒉌 NA/LI •nail •Nagel •Nagezahn ⇔ [[negro]] [[𒉌]][[𒆳]] !  
+𓈔 Keil 𓄹 <> Beil 𓃀 𓈔
+
+𒆰 KUL <> BAL 𒁄 <> BÚR 𒁔 
+
+𒆰 ~ 𒁁 𒀸𒑱 BÀD [[part]] [[break]]  
+
+𒉌 ZAL  NA/LI •nail •Nagel •Nagezahn ⇔ [[negro]] [[𒉌]][[𒆳]] !  
 
 [[𓂎]] χεῖλος kheîlos ceiling Keil (kerb)  
 

@@ -41,6 +41,9 @@ The canonical reading
 𒌋𒌋𒌆𒇻 u-tul-lu is not necessarily 'false'
 𒌋𒌋𒌆𒇻 w-tur-ru Wärter [[guard]] resonates with the classical reading of [[𓀸]] ~ ward ~ wait'er
 
+# inverse rebus principle
+_𒉺𒋢 	pas'pa-su | duck | بت bat ( 𓅭 
+
 
 # acronym readings
 Acronym readings are an extreme form of PSM and can yield almost anything, any connection in any language.  

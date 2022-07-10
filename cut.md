@@ -1,13 +1,11 @@
 ## CUT ⇔ [[CHOP]] ϣⲱⲡ
 
-𓍬 *(s)ker “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]]  
-
+𓍬 *(s)ker “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]] caedō “I cut, hew”
 
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
 over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] language families.  
 
-𒀊𒆠𒋢 	ap-ki-su ⇔ خط ḵaṭ cut  
-𒀊𒆠𒋢 	furrow  
+𒀊𒆠𒋢 	ap-ki-su ap-ki-ṭ  ⇔ خط ḵaṭ cut  “furrow”
 
 𒄩𒁕𒁺 	ḫa-da-du cut(deep)  
 𒄩𒁕𒁺 	to incise deeply  

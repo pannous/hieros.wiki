@@ -2,8 +2,10 @@
 
 Very fluent R<>L peur<>pale forms:
 
+
 𒁄 𒄩 pal-ḫa peur fear 
-𒉺𒆷𒄷 	pa-la-ḫu •pale “revere, to fear”
+𒉺𒊏𒁺 	pa-ra-du «peur'd»	terrified, to be scared
+𒉺𒆷𒄷 	pa-LA-ḫu •pale  “revere, to fear”
 𒉺𒆷𒄷 	pa-ra-ḫu ~ fear ভয় bhôẏ
 𒉺𒆷𒄷 	pa-dra-ḫu ~ ডর ḍôr ზარი zari
 𒉺𒆷𒄷 	pa-ra-ḫu 𐍆𐌰𐌿𐍂𐌷𐍄𐌴𐌹 Furchtei Fürchten Furcht <>
@@ -64,3 +66,8 @@ Very fluent R<>L peur<>pale forms:
 
 𒁍𒈛𒋫 𒊏𒈬 	pu-luḫ-ta ra-mu •Flucht machen  
 𒁍𒈛𒋫 𒊏𒈬 	to inspire fear •Furcht machen  
+
+
+
+𒉺𒊏𒆪 	pa-ra-ku преку preku +++
+𒉺𒊏𒆪 	obstruct, to lie across <> παρά para
