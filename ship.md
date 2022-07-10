@@ -25,3 +25,6 @@ SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at
 𓎛 𓂝 𓅱 𓅱 𓊛 𓏥 ships  
 𓊃 𓉔 𓂋 𓏏 𓊛||ship  
 𓊶 𓊪 𓈖 𓏏 𓊛||(seagoing) ship | … [[naut]]  
+
+𒉌𒈨𒌅 	ni-sip-tu nau-ship™ ++
+𒉌𒈨𒌅 	a vessel

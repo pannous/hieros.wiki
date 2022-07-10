@@ -6,15 +6,19 @@
 
 # sweet wheat 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 •žwyt… *gʷeyh₃tom  
 
+𒍩 ZIZ2 = work team  √sys
+𒍩 ZIZ2 = wheat ziz₂ ~ σιτ :
+
 𐀯-𐀵	si-to	σιτάρι sitári	σιτηρά sitirá [[seed]] •'grain'  σιτάριον sitárion “wheat”  στάρι stári > starch  
 
-[[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]]  
-𓇗 šaʕīr <> σιτάρι <> 𓇓 sedge
+[[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] 𓇗 šaʕīr <> σιτάρι <> 𓇓 sedge
 
 𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári seed Saat! שדד שדה Zentner 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat σιτάριον ++++  
 𓊃 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári 𓇠[[[3]]] +++ Saat! > tarwe žíto šobdi gaidis ➙Zentner? Stärke? <<<  
 𓊃 𓏏 𓏏 𓇠 | wheat | zwtt sweet 𐎈 𐎉 𐎚 ḥṭt חטתא ƕítƫa 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 [[𐍈]]Weizen  “wheat”  
 𒍝𒌅 	za-tu | “a type of flour” | жи́то žíto “grain” Slavic *žito “grain, corn” 𐀯-𐀵	si-to	σιτάρι sitári  
+
+𓇣 𓂧 𓏏 𓌽 𓏥 | emmer | •χεtum kiššātum ZIZ₂[[tum]] [[𒍩]]  
 
 𓍲 𓏌 𓏏 𓊘 | granary | σιτα ⇔ Schnitt شُونَة šūna Schoner  
 𓍲 𓏌 𓏏 𓊘 | granary | σιταποθήκη (apothíki) σιτοβολώνας sitovolónas “granary” barn < βολών  

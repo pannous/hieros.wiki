@@ -39,6 +39,7 @@ It may have been an abstract [[ablaut]] marker.
 
 𒉆 nam ⇔ [[nome]] / [[name]] [[numbers]] numero = sumero [[𒋗]][[𒈬]]  
 
+𓌳 𓅱 𓃬 •nw-merw •nimrw 𒉏𒊒 	nim-ru leopard נִמְרָא nimrā Nimrod?
 
 ⇔ 𓃀𓍢 [[bu]] [[being]]- [[pro]]- -ung  
 ⇔ [[𒁴]] -tim ⋍ [[𒌈]] -tum abstract noun suffix ⇔ -tion -ty (Reichtum, freedom…)  

@@ -27,7 +27,7 @@ mǎ ma 吗
 
 Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during the New Kingdom of Egypt, having lost the feminine ending t.  
 
-𓌴 𓐙 𓂝 𓏛 | good | mirë@Albanian ⇔ moral maat  
+𓌴 𓐙 𓂝 𓏛 | good | mirë@Albanian ⇔ moral merits maat  
 
 ⲙⲏⲓ •ה•mony Harmony  
 
@@ -43,9 +43,14 @@ Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during th
 
 𓅠 𓅓 מְצִיאָה metsi'á, “find”  
 
-𓅓 𓂝 𓆼 | balance | MAß ⲙⲁϣⲓ muwazana +++ ⋍ weight  mantol Aze muvazinet, Per mowazane, Tur muvazene  
+# Math Maß measure mark
+𓅓 𓂝 𓆼 | balance | ⲙⲁϣⲓ MAß muwazana +++ ⋍ weight  mantol Aze muvazinet, Per mowazane, Tur muvazene  
 𓅓 𓂝 𓆼 | balance | Sem w-z-n Mal wizen, Heb moznaim, BAram m’znym, Amh wezzene (weigh), mizen (balance), Uga mznm  
-𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance | Mathat ⇔ MAß ⲙⲁϣⲓ muwazana  
+𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance | 
+
+# la'math
+𒆷𒈠𒁺   la-ma-du למד lamád learmed la'math
+𒆷𒈠𒁺   to learn
 
 وَاقِع wāqiʿ Wachen Wahrheit (reality)  
 

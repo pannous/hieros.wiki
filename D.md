@@ -1,4 +1,4 @@
-δ ḏ ϫ 
+# D d δ ḏ ϫ ᵈ ᶞ ᵟ
 [𓏏](𓏏) Dell/Tell [dual](Dual)  
 [Δ](δ) deltal  
 [𓏚](𓏚) dorn / thorn [𓇮](𓇮)  

@@ -1,4 +1,4 @@
-# script ⇔ [[scrit]] [[writ]]  
+# script ⇔ [[scrit]] [[writ]] scratch scrape
 
 𓍿 𓂋 𓏏 𓆭 | willow | [[𒁍]] willow 𒁍 SÍR [[𒁾]]𒁍  
 

@@ -1,6 +1,7 @@
 Phono-semantic matching  
 
 Stronger than soft [[alignment]]  
+Weaker than [[permutation]] and [[reverse]]
 
 [[Wanderwords]] which are adopted phonetically but reinterpreted beyond [[reanalysis]] undergo so called Phono-semantic matching: e.g.  
 

@@ -248,5 +248,6 @@ maybe double causative of • 𓃀 𓅱 𓐎 𓏛 počítat “count” ⇔ Post
 Hebrew [[ה]] letter h < ch < the? ₪  causative from nouns / article for nouns  
 [[𓈍]] הִכְתִּיר hikhtír coronate <= כ־ת־ר k-t-r kéter “crown”  
 
-
 𓋴 𓊪 𓂧 𓏏 𓇮 spitz   √s'point causative [𓂭](𓂭)  
+
+𒉌𒋝  ni-šik | bite | נגס nagás “bite” => snake causative

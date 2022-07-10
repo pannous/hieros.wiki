@@ -46,7 +46,7 @@ Explicit articles in the egyptian language are a late invention and are represen
 ⲟ    def. art. m. in greek words only  
 ⲟⲩ-      indefinite article; a  
 
-## article 𓊪 𓅮 𓄿 pha > α ⋍ 𒀀 > ⲟⲩ > AL > a' …  ⇔  
+## article 𓊪 𓅮 𓄿 pha > α ⋍ 𒀀 > ⲟⲩ > AL > a' …  ⇔
 
 𒀀𒃵𒈬 	a-gam-mu •al-gaamu  
 𒀀𒃵𒈬 	lagoon  
@@ -54,6 +54,19 @@ Explicit articles in the egyptian language are a late invention and are represen
 𒀀𒍪𒉿𒊒 	a-zu-pi-ru  !  
 𒀀𒍪𒉿𒊒 	saffron  
 
+# bound article 𒇷 LA LE LI
+𒇷𒄫𒌅 	li-piš-tu 					le “Pisser” 𒄿𒊭𒊒 	ᵖi-ša-ru 	“penis”
+𒇷𒊭𒉡 li-ša-nu ልሳን ləsān 		la šanu < 𓊃 𓈖 𓎡 𓄓 {die} Zunge
+𒇷𒈬 	li-mu 	 limu 				la mille 1000	thousand
+𒇷𒌅 	liˢ-ču   líčko! 			les cheeck(s)
+𒇷𒈪𒌅 li-mi-tu limit      la midi “enclosure”
+𒇷𒄷𒄭𒌅 	le-mut-tu  				…  Mut “wickedness”
+𒇷𒄀𒈬 	li'gi-mu 						le germ “sprout”
+𒇷𒂍𒌅 	li-bit-tu 					le 𓃀 𓇋 𓏏 𓊌 √build πέτρα pétra “mudbrick” (stone block)  
+𒇷𒁀𒊒 	  li-ba-ru 						la berry פרי बेरी berī fruit 𒄒 bura 
+𒇷𒌅𒊏  li-tu-ra return     le turn (re)tour
+𒆷𒋫𒆪 	  la-ta-ku 						la teste:
+𒇷𒄘𒌅 	li-tik-tu 	 			le test <> detect
 
 
 𓇋 𓋴 𓏏	noneclitic particle ⇔ [[ist]] just 𓋴 𓍘	cet c'est ...  

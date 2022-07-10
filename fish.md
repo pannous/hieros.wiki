@@ -22,6 +22,7 @@
 𒀀𒁍𒌅 	a-bu-tu  •Butt, Heilbutt, halibut
 𒀀𒁍𒌅 	a fish  
 
+
 # [[bad]] fish ~ butt
 
 𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | ɸowtus fuath fuathaich ⇔ fear PIE *pew ᵖodiar ōdī hate Pfuiteufel!
@@ -45,6 +46,11 @@
 𒅗𒈠𒊒 	ka-ma-ru
 𒅗𒈠𒊒 	a fish
 
+
+# Neun-Auge [[𒈾]]
+𒉡𒉡 	nu-nu nunu “fish” ܢܘܢܐ nūnā נוּנָא nūnā yan
+𒉡𒉡 	nuᵐnuᵍ namak namas  <> سمك samak
+𒈾𒈾  NA•ÑA ञ nyā न्या ငါး nga: 鱼 ngṳ̀  <> [[ГГ]]
 
 # 𒈾 nar 𓈖 𓂝 𓂋 𓆛 ܢܘܢܐ nūnā
 [[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
@@ -140,3 +146,7 @@ libyen= Le Byen (Fish) ⇔ Lebanon
 𓃀 𓆛 𓅱 |ᶠἰχθύς| secret image (of god) <> picture paint 
 
 𓃀 𓅱 𓏏 𓆜 𓏥  Butt  ⇔ 𓎛 𓃀 𓅭 𓆛 𓏥  catch (of fish and fowl)  
+
+
+𒉺𒅁𒊓𒉺𒉡 	sap-sa-pa-nu
+𒉺𒅁𒊓𒉺𒉡 	(a fish)

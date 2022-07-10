@@ -12,9 +12,14 @@
 𓋴 𓃀 𓈖 𓆛 𓂻||glide away (of snakes), steer off course, diverge|spin  
 𓊃 𓃀 𓈖||glide away (of snakes), steer off course, diverge|spin schweben  
 
+
 𓈖 𓊃 𓂋 𓏏 𓆘||royal serpent|Nacar𓏏 > natter, nagar=snake@I18N +++  
 𓈖 𓋴 𓂋||royal serpent|snákur Nager=snake@PIE नाग nāgá נָחָשׁ nakhásh nyoka@Bantu anguis  
 𓈖 𓆑 𓄿 𓆑||creep|>near>nahen < naha=snake! schleichen<Schlei+++ q.e.d.  
+
+# 𒉌 Nagezahn  
+𒉌𒋝  ni-šik | bite | 𐎐𐎘𐎋 nṯk @ Natter > नाग nāgá 
+𒉌𒋝  ni-šik | bite | נגס nagás “bite” => snake causative
 
 𓅜 𓏏 𓆘 | uraeus-serpent  
 𓅜 𓐍 𓏏 𓆘 | uraes-serpent | ⇔ 𓊃 𓂋 𓏏 𓆘  curt [[KUR]]  

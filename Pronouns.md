@@ -9,9 +9,9 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,ton,thyn,Deine, [[𒌆]]tu,  
 3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|who,phe,phis,son,sein,su[𓍢](𓍢),[[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
 3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si 𓋴𓏮, 𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
-1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏤𓏤𓏤 nu 		|nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu  
-2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine, [[𒆪]][[𒉡]] τιμή …  
-3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
+1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏥 nu 		|nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu  
+2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏥 tn𓏥 		|ton,thine, [[𒆪]][[𒉡]] τιμή …  
+3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏥 sn𓏥 		|semn⋍them (their)  
 
 3rd neutrum 𓋴𓏏 cet [[that]]  
 
@@ -37,7 +37,7 @@ Astonishingly the second person is perfectly attested in [[Gothic]]: [𓎡](𓎡
 The compound form 𓏏 𓅱 𓎡 Dich ⋍ դուք  dukʰ ⋍ تك tak combines t&k [𓏏](𓏏)&[𓎡](𓎡),  
 as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 ( Du Dein / Dir Dein / die Deinigen... )  
 
-Note the International [plural](Plural) marker -n 𓈖𓏤𓏤𓏤 (Straßen… children…) -𒉈𒉈 (seine…)  
+Note the International [plural](Plural) marker -n 𓈖𓏥 (Straßen… children…) -𒉈𒉈 (seine…)  
 
 𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" 3ʳᵈ case ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  
 
@@ -114,11 +114,11 @@ In the context of Maykop, the central new puzzle-piece in the formation of urban
 2nd s.f. 	|𓏏	|she(n) 	|𓏏𓈖 tən 		|ta,tien,Deine  
 3rd s.m. 	|[𓆑](𓆑)	|es 	|𓇓𓍢 su		|phe,phis,son,sein,su,es  
 3rd s.f. 	|𓋴	|es,eg 	|𓋴,Γ	 		|she, sie, es  
-1st p. 		|𓈖𓏪	|ჩვენ čvenu 	|𓈖𓏤𓏤𓏤 nus 		|nu[𓍢](𓍢),nous,uns,on  
-2nd p. 		|𓏏𓈖𓏪/𓎡𓈖𓏤𓏤𓏤 |tkven! 	|𓏏𓈖𓏤𓏤𓏤 tn𓏤𓏤𓏤 		|ton,thine  
-3rd p. 		|𓋴𓈖𓏪	|eseni 	|𓋴𓈖𓏤𓏤𓏤 sn𓏤𓏤𓏤 		|semn⋍them (their)  
+1st p. 		|𓈖𓏪	|ჩვენ čvenu 	|𓈖𓏥 nus 		|nu[𓍢](𓍢),nous,uns,on  
+2nd p. 		|𓏏𓈖𓏪/𓎡𓈖𓏥 |tkven! 	|𓏏𓈖𓏥 tn𓏥 		|ton,thine  
+3rd p. 		|𓋴𓈖𓏪	|eseni 	|𓋴𓈖𓏥 sn𓏥 		|semn⋍them (their)  
 
-note the second person plural 𓏏𓎡𓈖𓏪 tkven, being the perfect intermediate between Egyptian 𓏏𓈖𓏪 and 𓎡𓈖𓏤𓏤𓏤.  
+note the second person plural 𓏏𓎡𓈖𓏪 tkven, being the perfect intermediate between Egyptian 𓏏𓈖𓏪 and 𓎡𓈖𓏥.  
 
 Is it possible that Kartvelian languages belong to the same superfamily?  
 Through intense contact, people of different genetical and linguistic background can adopt not just loanwords and [wanderwords](wanderwords) but even grammatical features. We propose that PIE and Semitic were both heavily influenced by the pioneers of the copper revolution, with their early centers in Varna and Maykop, Caucasia.  
@@ -144,7 +144,7 @@ The transition between the slightly xenotic second person Du Tu Cu and French vo
 
 𓆑 who/[[𒀀]][[𒉌]]/wen/wem/whose 𓊪𓍢 he/his … [[𓆑]] -sein [[𒋗]][[𒉡]] -šunu [[𒅆]][[𒈾]] -šina !  
 
-𓈖𓏤𓏤𓏤 NOUS => Ⱀ   Našь ,Nashi   Н, Њ    /n/, /ɲ/    Našь    Nash    ours  
+𓈖𓏥 NOUS => Ⱀ   Našь ,Nashi   Н, Њ    /n/, /ɲ/    Našь    Nash    ours  
 𓆑](𓆑) -φ/sn => Ⱁ   Onu     Onu     О   /ɔ/     Onъ     On  he  
 
 -μαι greek verb suffix ⇔ [[make]] 𓅓[[𓁹]]  

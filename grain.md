@@ -25,3 +25,6 @@ Dagan 𒀭𒁕[[𒃶]] Deo Grain, GAN, KAN ḫé 𒃶
 
 𒇡𒊒 	zar-ruⁿ
 𒇡𒊒 	grain heap, stack
+
+𒅗𒊑 𒋾 𒇷 	ka-re ti-li grain tell 𓏏
+𒅗𒊑𒋾𒇷 	a grain-heap

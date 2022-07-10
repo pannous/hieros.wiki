@@ -1,16 +1,33 @@
 # permutated
 
+# forms of permutation
+permutation appears in 
+* letters
+* signs
+* syllables
+* components
+* words
+* semantics
+
+
 # Semantic permutation
 
 Semantic permutation means two compounds of a word get 'flipped', that is the first compound is suddenly interpreted with the meaning of the second and vice versa. This is especially prevalent in symbolic systems and liturgic languages, and related to [[phono-semantic-matching]] in [[wanderwort]]s.
 
+## examples
+Todo! possible examples:
 𒌋𒋳𒃲𒇻 u-šum gal-lu “great dragon” <> 𒃲𒇻 [[KUR]] dragon vs great [[𒃲]]𒇻  𓆙
 
-# prefix and suffix permutation
+𒄒𒋥𒅈𒁀𒌅    kib-rat ar-ba-tu
+𒄒𒋥𒅈𒁀𒌅    the four edges (of the world) 𓊖 𓊖 √QVRbt⁴
+
+
+# component permutation
+## prefix and suffix permutation
 Very common is the permutation of prefix and suffix stems 
 See [[ma]] [[ge]] [[se]] [[to]] -𐍃 
 
-# Letter permutation
+# Letter and sign permutation
 
 Many words of Egyptian have matches in Semitic and PIE languages if one allows for reverse right-to-left reading of the signs. These are not necessary to assert broad matches in the dictionary and might be due to [[chance]], but since permutation is a proven mechanism of language evolution, and some forms migth factually (but unprovably) be related through permutation, we leave them here. In any case they can serve as mnemonics.  
 
@@ -45,6 +62,8 @@ An extended class is permutation
 𓇋 𓎼 𓂋 𓏏 | moreover, now |  
 
 𒆪𒁕𒉡 ku-da-nu “mule” kudna kunga 𓉻 𓂸 𓃘 ⇔  𒁕𒉡𒆪  da-nu-ku donkey permutated  
+
+𒉌𒋝 	ni-šik | bite | <> šikni δάκνω dáknō  ( [[𒌨]]𒌆 TÚG ⋍ dog 𓃡 ) <> suck ! +++
 
 kernel : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 

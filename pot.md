@@ -4,8 +4,12 @@ Pot 𓃀 𓇋 𓏏 Topf deep [[reverse]]
 [[𓎿]]   pot > vase > FAss fazék => face faience pentola pignatta  
 𓎯 𓏏 𓏏		(divinity) Bastet Ⲟⲩⲃⲁⲥⲧⲉ [[𓎯]]  
 
-𒋼𒀀 𒉺𒌅 	kar   pa-tu  
+𒋼𒀀 𒉺𒌅 	kar pa-tu  
 𒋼𒀀 𒉺𒌅 	(clay) pot  
+
+𒉺𒅁𒉺𒌅 	šap-pa-tu …pot
+𒉺𒅁𒉺𒌅 	a pottery vessel
+
 
 𓂧 𓃀 𓏏 𓄛 hippopotamus 𓃯  
 𓂾 𓏏 𓈇 part > pod 𓃀  
@@ -16,6 +20,9 @@ Pot 𓃀 𓇋 𓏏 Topf deep [[reverse]]
 𓎻  
 𓎾	Bail earthen ware pot ⇔ 𓅟 𓏏 [[𓎼]] قِدِر gidir		red pot  
 𓐑 ?  
+
+𒉺𒄩𒊒 	paᵗḫa-ru
+𒉺𒄩𒊒 	potter, to gather
 
 𓊪 𓏏 𓎛 𓄇 | potence  
 𓊪 𓎛 𓏏 𓏮 𓄇 𓄇 | potence |  

@@ -1,3 +1,6 @@
+𓈖 𓇑 𓇑 𓏏 𓇳
+𓈖 𓏏 𓊖 
+
 [[Mother]] Nature 𓈖𓏏𓂋𓏯[𓅐](𓅐)  
 *   nvlture [𓈖](𓈖)𓏏𓂋𓏯𓅭  ⲛⲟϣⲉⲣ = vulture 𓅐  n-sh-r 𓅐  
 *   nattura 𓈖𓇑𓇑𓏏[𓇳](𓇳)  (𐦌NE 𓇓shu  出chū 屮chè 子zi 𓇑𓇑ttu:[dual](Dual))  

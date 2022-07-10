@@ -1,6 +1,10 @@
-# Keil
+# Keil < Kerb <> [[scrape]]
 
 𒆰 KUL 𓈔 𓄹 ?
+𒉌 ZAL 
+𒉌 NA/LI •nail •Nagel •Nagezahn ⇔ [[negro]] [[𒉌]][[𒆳]] !  
+
+[[𓂎]] χεῖλος kheîlos ceiling Keil (kerb)  
 
 Keil “keel-billed key wedge gib godet quoin coign cotter spline shim” 
 
@@ -38,6 +42,7 @@ krǫmpn “cramp” kopáč “digger”  dagger
 
 𒀠𒇻  al-lu •ard, hoe, pickaxe, αξίνα axína, Hacke <> [[axe]]
 
+[[𒂵]]𒉌 kali [[all]] <> [[Keil]]
 
 
 𒅅 IG IK Ecke < Hecke ʰEK ʰEQ  

@@ -1,12 +1,18 @@
-# necro ⇔ [[negro]] [[night]] ?  
+# necro ⇔ [[negro]] [[night]] ?
 
 [[𓊻]] necropolis  
 
-𓅱 𓊃 𓇱 | die out (of a race) | uz…[[necro]] aussterben  
+𓈖 𓏏 𓂋 𓏯 𓅐  ⲛⲟϣⲉⲣ <> [[necro]] 𓊻 <> [[nature]] 𓈖 𓇑 𓇑 𓏏 𓇳
 
 𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ [[necro]]n niños niñas [[new]] youth [[generation]]s  
 𓇑 𓃀 𓏌 𓏏 | Nekhbet (goddess) | 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 Nekhbet ⇔ goddess of birth 𓃀 𓏌 𓏏  
 𓇑 𓇑 𓈖 𓈖 𓇋 𓇋 𓏲 𓀉 𓏱 𓏥 | inert ones (the Dead) | assassined? ⇔ necro?  
+
+𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar nattoraliusaq ⇔ nattoralik (“eagle”) @ Greenlandic  
+𓈖 𓍇 𓏌 𓁹  | see, look | nadzar : sight, look نَظَرَ naẓara  negɑh-kardan@Pers! 
+
+
+𓅱 𓊃 𓇱 | die out (of a race) | uz…[[necro]] aussterben  
 
 [[𓄫]] •Nahrt ⇔ necro 𓄫 𓏲 𓏱 (death)  
 

@@ -1,4 +1,4 @@
-# circle  ח-ג-ג chag ⇔ cruise course [[go]]  
+# circle  ח-ג-ג chag ⇔ cruise course [[go]]
 
 [[𓃉]] [[𓋪]] [[𓐍]] [[𓍶]] [[𓊖]] [[𓏖]] [[𓏗]]  
 
@@ -23,7 +23,7 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 כ־ר־ך k-r-kh strudel, at sign (the symbol @) kraken क्रॅकन krĕkan кра́кен kráken  
 כָּרַךְ “to tie up, to warp, to bind” ⇔ kraken *krankaz (“crooked”)  
 
-## krumm krümm [[worm]] Gewürm  
+## krumm krümm [[worm]] Gewürm
 𓐍 𓆼 𓄿 𓅓 𓂢  bend (arm in respect), bow down  
 𓎡 𓋴 𓎡 𓋴 𓀁 | bend |  
 𓎡 𓄿 𓂓 𓏤 𓆙 karka ⇔ ҡорт qort ʋɔɾtʰ  KAR™ qurd キキㇼ kikir krimb  
@@ -32,7 +32,7 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 
 [[𒄥]] GUR gyro:turn, bend, wrap, twist, [[wind]] 𓈎𓂋𓊡  kiertää torque στρέφω stréphō  
 
-## circle  
+## circle
 စကြာ ca.kra chakra  
 چرخ čarx  
 𐫝𐫍𐫡 čahr (char⇔Schnörkel!)  
@@ -71,18 +71,18 @@ circle > Kugel
 
 𓋴 𓄲 𓂋 𓂻 | cause to circulate| circle ⇔ 𓋴 𓄲 𓂋 +++  
 
-# curve  
+# curve
 [[𓏘]] curve Kerbe ⇔ [[carve]]  
 [[𓎼]] ?  
 
-# circular object  
+# circular object
 круг kruh  
 кръг krǎg ⇔ Krug, Kreis  
 circolo (it) m, cerchio  
 çember ⇔ chamber (old house form)  
 𐀤-𐀫 qe-ro   bracelet  
 
-# curl cwrl : quirl  
+# curl cwrl : quirl
 𓌗 [[cord]] ⇔ Garn > yarn  
 [[𓎛]] hernia  
 𓎛 *kert- “to weave, twist together”  
@@ -92,12 +92,13 @@ completly eroded letter:
 curl > [𓏲](𓏲) wrl > wr > w [𓍢](𓍢) > و w/v/u > vowel e  
 
 
-# [[churn]]  
+# [[churn]]
 
 𓍱 | GN/GrN | [[Garn]] 𓍱 ⋍ corn 𓌽  
 𓍲 | XrN=Rin(d) | 𓍲 CHrN churn ⋍ Corn/Grain 𓍱γ 𓂋 𓎫  
 
-# round 𓂋 𓎫 •Gerundung  𓐍𓈖𓂧  
+# round 𓂋 𓎫 •Gerundung  𓐍𓈖𓂧
+[[𒊒]] round radians 𓏹 
 గుండ్రని guṇḍrani  
 գնդաձև gndajew  
 crwn ⇔ crown cringe  
@@ -134,7 +135,7 @@ tròn ⇔ [[turn]] > tundhu tondo tunnu  << deep root
 둥근 dunggeun ⇔ 𓂓𓂓𓌨𓌨[[𓊖]][[𓊖]] Kerker = dungeon  
 •GWN > 圆 yuán  
 
-# round (no sharp angles)  
+# round (no sharp angles)
 غونډ (ps) (ǧunḍ), ګرد (gërd)  
 kulatý glatt  
 cruinn, crom  
@@ -145,7 +146,7 @@ rotondo (plump)
 գուլ    ɡul (blunt)  
 χείρ ձեռք ձɛrkʰ chirog 𓂧 ⇔ 𓐍𓈖𓂧 (round/flat hand)  
 
-# round (complete)  
+# round (complete)
 regolare regular rōnaki  
 rund  
 cruinn  
@@ -157,7 +158,7 @@ mayogl מעוגל  = arrondi
 yuvarlak  
 
 
-# Ring  
+# Ring
 [[𒉭]] RÍN ⇔ (eye)rings?  
 𓐍 [[kur]] 고리 gori karika gyűrű évgyűrű kör cringe 𓐍𓈖 hring riņķis  
 𓐍 [[kur]] •kurgan кру̑г Krug gear year jar Jahr  
@@ -168,7 +169,7 @@ yuvarlak
 𓐍𓈖𓌰 төңөлүк töñölük 𓐍ānulus 𓈙ānulus 𓈙𓈖𓍶  
 [[𓍶]] Schnur 𓍲𓈖𓏌𓅱𓍶 שnur > [[ա]]նուր anur > ānulus  
 
-# course (circular round)  
+# course (circular round)
 kierros  
 giro  
 varv vakaa  
@@ -177,20 +178,20 @@ cricket (or alternatively, grasshopper) ⇔ stapel
 
 𓐍 𓊪 𓂻  kar'βαίν 𐍈𐌰𐌹𐍂𐌱𐌰𐌽 caravan 𐎣𐎠𐎼 •Kurfahren ⇔ [[safari]]  (travel)  
 
-# ≠ curse  
+# ≠ curse
 𓍲 𓈖 𓏮 𓀁 | curse | shun? ⇔ schimpfen  
 𓈎 𓂋 𓋴 𓌟 𓀄 | burial | curse™  
 𓎡 𓋴 𓎡 𓋴 𓀁 | bend | cursed:curved ϥⲉⲛⲧ worm ⲁⲕⲓⲛⲟⲥ ⲁⲯⲓⲛ  
 𓊹 𓌨 | curse  
 
-# [[ground]]  
+# [[ground]]
 
 𓈎 𓄿 𓇋 𓇋 𓏏 𓈇 𓏤 | high ground, arable land |  
 𓄤 𓂋 𓅱 | ground level, base | [[zero]](un)ᵈᵉ > ground :  
 𓐍 𓈖 𓏏 𓈙 𓂉 𓈘 | orchard ? | ground ⋍ green garden  
 [[𓌨]] 𓂋 𓅱 𓈇 𓏤  
 
-# Out of tree words:  
+# Out of tree words:
 𓎫 مندل mandal ⇔ מַעְגָּל ma'agál mandel  
 
 [[kur]] vs square [[karo]]  [[𒄯]] [[𒆠]] [[𒆸]] [[口]] kǒu  
@@ -263,5 +264,5 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 
  *gʰel “round, spherical, stone”  
 
-# Korb  
+# Korb
 𓐍 𓎡 𓇥 𓎦  

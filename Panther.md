@@ -1,13 +1,16 @@
-𓃮  ≠ πnTr [[𓊹]] Bander  
+𓃭 𓃬 Leo 
+𓃮 LeoPard panter ≠ πnTr [[𓊹]] Bander  
 
 [𓍋](𓍋)[𓃀](𓃀)[𓏲](𓏲)[𓄛](𓄛)𓏪 L’Banther:  
-𓍋𓃀𓅱𓃰 El’phanter  elefant  
-𓍋𓃀𓏲𓃮 el Panther   panter  
-𓍋𓃀𓏲𓃮 le'panther   𓋁=lebanon,levante  
-𓋁𓃀𓏲𓄛𓏪 leopard  
+𓍋 𓃀 𓅱 𓃰 El’phanter  elefant  
+𓍋 𓃀 𓏲 𓃮 el Panther   panter  
+𓍋 𓃀 𓏲 𓃮 le'panther   𓋁=lebanon,levante  
+𓋁 𓃀 𓏲 𓄛 𓏪 leopard  
 
-𓄂 𓏏 𓏤  front < [[panther]] pronto  > [[proto]]  
+𓄂 𓏏 𓏤 [[head]] határ / front < [[panther]] pronto  > [[proto]] > panter 𓃮 pard 
 
+𒉏𒊒 	nim-ru נִמְרָא nimrā  𓌳 𓅱 𓃬 •nwmrw leopard
+𒉏 pard in leopard <> particoloured, mottled=pinto~panter!
 
 𓎡𓇋𓇋𓃷𓄛 Chimpanther  vs  
 𓎼𓅱𓆑𓃷 Qoõphen Gibbon gApen Affen 𐡒𐤒 𐩤𐭒  

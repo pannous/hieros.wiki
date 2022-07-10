@@ -45,6 +45,17 @@ _𒆪𒊒 	kiln, furnace ⇔ kar.min κάμινος káminos kemence Kamin chimn
 𓐍 𓏏 𓊮 | fire | կրակ krak > cook  +++  
 𓐍 𓏏 𓊮 | fire | kheat charred  
 
+𒉡𒄩𒁴𒈬 nu ḫa-tim-mu | cook | nuḫa…  ⲛⲥⲁϩϯ en[[heat]]mer 𓐍 𓏏 𓊮
+𒉡𒄩𒁴𒈬 nu-ḫa-timᵇmu | cook | … •tambaka طَبَّاخَة ṭabbāḵa “baker”
+𒉡𒄩𒁴𒈬 nu-ḫa-timᵇmu | cook | … temper 𓏏 𓍔 𓄿 𓊮 | heat 
+𒉡𒄩𒁴𒈬 nu-ḫa tim-mu | cook | … চাংমাই saṅmai
+𒉡𒄩𒁴𒈬 nu-ḫaⁿtim-mu | cook | … খানচামা khansama
+𒉡𒄩𒁴𒈬 nu-ḫa tim-mu | cook | … thermo 𓏏 𓍔 𓄿 𓊮 | heat 
+
+
+
+𒉘 ag₂™
+
 𓅱 𓂧 𓊪 𓅱 𓏌 | butler, cook | waiter  𓊪 𓅱 𓏌 ⇔ 𓊪 𓆑 𓋴 𓊮 cook  
 𓏌 𓏲 𓀀 | butler, cook | ←  
 𓏌 𓅱 𓀜 𓀀 𓏥 | butler, cook |  

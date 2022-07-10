@@ -44,7 +44,9 @@ Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⋍ guerre?  
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⇔ Caesar Xerxes  
 
-# βασιλεύς µ
+# βασιλεύς µβαιλύς [[malik]]
+
+See [[malik]]
 
 𒊑𒂍𒌝 regent 𒉺𒇻 SIPA “shepard” rē'ûm  רֹעֶה roʿɛ̂ “herdsman” رَاعِي rāʿī => roy roi [[king]]  
 𒊑𒄿𒌝 (re-i-um)  

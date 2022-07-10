@@ -1,3 +1,5 @@
+𓃢 𓃧 𓃤
+
 FOX ⇔ voŭk : [[Wolf]] , [[jackal]] , [[lion]] /Löwe, Räuber rw ...  
 
 [[𒈜]] LUPo  

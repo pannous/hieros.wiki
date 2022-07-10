@@ -160,3 +160,12 @@ Greek coine:
 
 𒁓𒊭𒉡 	bur-ša-nu Burschen  
 𒁓𒊭𒉡 	servant  
+
+𒉺𒅁𒇻 	šap-lu sub-low
+𒉺𒅁𒇻 	low(er), work team (subordinates)
+
+𒉺𒅁𒁉𒌅 	šab-bi-ṭu •subordinates
+𒉺𒅁𒁉𒌅 	(desig. of soldiers)
+
+𒉺𒅁𒊒 	šap-ru servant (in high regard)
+𒉺𒅁𒊒 	a temple official, thigh
