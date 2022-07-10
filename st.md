@@ -1,4 +1,4 @@
-# SIT / SET / STEH
+# SIT / SET / STEH  
 
 [[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
 [[𓆖]] stur < [s](causative)'[[dure]] धीर dhīra  

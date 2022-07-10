@@ -12,5 +12,5 @@ Vest < bast :
 𒁀𒊭𒈬 	ba-ša-mu  
 𒁀𒊭𒈬 	sackcloth  
 
-𒆷𒁀𒋗 	la-ba-šu l'Vest
-𒆷𒁀𒋗 	to clothe oneself
+𒆷𒁀𒋗 	la-ba-šu l'Vest  
+𒆷𒁀𒋗 	to clothe oneself  

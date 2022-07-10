@@ -2,33 +2,33 @@
 
 𓏞 𓏟  
 
-# scrit scribe script
-𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  <> script
-𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt 
+# scrit scribe script  
+𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  ⇔ script  
+𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant|χειρit™ > scrit Schrift script  ⇔ write [[𓏟]]  
-𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant|cherīd™ drīt > reed [𓇅](𓇅) 𓏞
+𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant|cherīd™ drīt > reed [𓇅](𓇅) 𓏞  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| ≠ deed (sic) dates dict [[dice]]  
-𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | ⇔ scrit = [[reed]]s 
-𓋴 𓐍 𓏏 𓇏 𓈅 | marshland | •[[ma]]scarith мочурище močurište moczar™ [[marsh]]
+𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | ⇔ scrit = [[reed]]s  
+𓋴 𓐍 𓏏 𓇏 𓈅 | marshland | •[[ma]]scarith мочурище močurište moczar™ [[marsh]]  
 
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | grate > [[cut]] scrape < graphit [p already lost !]  
 𓆱 𓐍 𓏏 𓌫 𓂡 | carve, engrave |  
-𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra™… 
-𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]] sticker   
+𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra™…  
+𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]] sticker  
 
-𒊭𒋫𒊒 	šaʳ-ṭa-ru scriter
-𒊭𒋫𒊒 	to write (down)
+𒊭𒋫𒊒 	šaʳ-ṭa-ru scriter  
+𒊭𒋫𒊒 	to write (down)  
 
-𒊭𒋫𒊒 	ša-ṭa-ru | write |  쓰〮다〮 ssú-tá® 쓰다 sseuda®
+𒊭𒋫𒊒 	ša-ṭa-ru | write |  쓰〮다〮 ssú-tá® 쓰다 sseuda®  
 
-𒊭𒋫𒊒 	ša-ṭa-ru | write | •çi-tab-ir ( 𒋫 Tapir 𓏏 𓊪 𓇋 𓅱 𓃒 ) 𐎋𐎚𐎁 ktb כָּתַב katáv <> [[cut]]  
-𒊭𒋫𒊒 	ša-ṭa-ru | write | •çi-tab-ir staber 𓌃 𓏤 𓆱 > staff 𓌃 𓂧 𓏏 𓏥 µStab <> buchstabier  
+𒊭𒋫𒊒 	ša-ṭa-ru | write | •çi-tab-ir ( 𒋫 Tapir 𓏏 𓊪 𓇋 𓅱 𓃒 ) 𐎋𐎚𐎁 ktb כָּתַב katáv ⇔ [[cut]]  
+𒊭𒋫𒊒 	ša-ṭa-ru | write | •çi-tab-ir staber 𓌃 𓏤 𓆱 > staff 𓌃 𓂧 𓏏 𓏥 µStab ⇔ buchstabier  
 
-𒊭𒋫𒊒 	ša-ṭa-ru | write | ደረሰ däräsä 𒋫𒊒𒊭 permutation
-𒊭𒋫𒊒 	ša-ṭa-ru | write | ጻፈ  ṣafä®   pointing to fṭ [[𒋫]] :
-𒊭𒋫𒊒 	ša-ṭa-ru | write | ᑎᑎᕋᖅᑐᖅ titiraqtuq ;)
+𒊭𒋫𒊒 	ša-ṭa-ru | write | ደረሰ däräsä 𒋫𒊒𒊭 permutation  
+𒊭𒋫𒊒 	ša-ṭa-ru | write | ጻፈ  ṣafä®   pointing to fṭ [[𒋫]] :  
+𒊭𒋫𒊒 	ša-ṭa-ru | write | ᑎᑎᕋᖅᑐᖅ titiraqtuq ;)  
 
-# prescript
+# prescript  
 Scrit as Vorschrift (prescription,precept) in its widest senses:  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit > σχέδη skhédē “papyrus strip / leaf” [[χ]]  
 𓋴 𓐍 𓂋 𓀁 | plan, counsel, determination, governance, conduct, condition, fortune, affair, fashion, nature, custom |  
@@ -40,11 +40,11 @@ Scrit as Vorschrift (prescription,precept) in its widest senses:
 
 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme scrit ⇔ causative of  
 
-𓎡 𓄿 𓏏 𓀁 | plan | σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf” ☑ 
+𓎡 𓄿 𓏏 𓀁 | plan | σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf” ☑  
 𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte, chart, card! ☑ ⇔ s'crit [[Kraft]] ?  
 𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta PIE *kʷeyt- “to notice” gedachte  
 
-parallel influenced form prescript <> precept პრინციპი ṗrinciṗi <> [[carpe]] <> [[carve]]
+parallel influenced form prescript ⇔ precept პრინციპი ṗrinciṗi ⇔ [[carpe]] ⇔ [[carve]]  
 
 
 quran  

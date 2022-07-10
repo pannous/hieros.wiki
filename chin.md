@@ -1,4 +1,4 @@
-# chin
+# chin  
 
 𓇋 𓆛 𓈖 𓂝 𓏏 𓄹 #jnꜥt “chin” چانه čâne  çənə чана čana סַנְטֵר santér 𒅾 sum چەناگە çenage ჩენგე čenge  
 𓇋 𓆛 𓈖 𓂝 𓏏 𓄹 #jnꜥ™ ចង្កា jonggaa “chin” zenî Kinn ຄາງ khān  

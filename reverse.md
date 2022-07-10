@@ -5,10 +5,10 @@ Todo: merge [[RTL]] [[right-to-left]] [[mirrored]] rotated [reverse](reverse)d
 While permutations themselves can simply be genetic mutations of words, something deeper seems to go on.  
  One reason for perfectly reversed orthography might be that during the foundation period of writing the reading order of phrases and compound signs was not set in stone. Between cultures there might have been confusion between left to right and [right to left](right-to-left) readings.  
 
-See rotated / [[permutated]] words
+See rotated / [[permutated]] words  
 
-door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃 
-𓂋 𓅱 𓏏 𓊀 | door | • 𓊀 𓏏 𓅱 𓂋 [[door]] 
+door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃  
+𓂋 𓅱 𓏏 𓊀 | door | • 𓊀 𓏏 𓅱 𓂋 [[door]]  
 𓂋 𓅱 𓏏 [[𓊀]] door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃 haurds ⲣⲟ™ [[𓉐]] [[ⲣ]]ⲟ •ports  
 
 [[𓌸]]𓂋 [amore](amur) : **roma**nce 𓂋𓌹 reverse forms:  
@@ -92,6 +92,6 @@ Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or
 
 𒆰𒁀𒁍   kul-ba-bu “ant” ⇔ पिपीलिका pipīlikā  
 
-𓇗 šam-mu : Music 
+𓇗 šam-mu : Music  
 
-kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
+kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic  

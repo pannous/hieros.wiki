@@ -18,20 +18,20 @@
 
 𒁔 BÚR [[bright]], [[break]], [[part]], release  
 
-# PAIR ⇔ PART
+# PAIR ⇔ PART  
 𓃀 ⲫⲁⲧ ⋍ ⲣⲁⲧ [p](ⲣ)rat  
 𓃀 پیر pair | Urdu  
 𓃀 पैर [[pair]] | Hindi  
 𓃀 perna Latin  => pierna Spanish  
 
-# bárd beil
-𒉺𒋗 	pa-šu bárd √[[part]]
-𒉺𒋗 	adze, axe
+# bárd beil  
+𒉺𒋗 	pa-šu bárd √[[part]]  
+𒉺𒋗 	adze, axe  
 
-# PART => separate [[causative]]
+# PART => separate [[causative]]  
 𐀭-𐀞-𐀝-𐀺-𐀕-𐀜	 sa-pa-nu-wo-me-no •separated  
 
-# break, fract, fork
+# break, fract, fork  
 
 • Arabic فلق (flq) [to split] with Sanskrit परशु (paraśu) [Axe], probably related to PIIr paraću. Also, πέλεκυς (pélekys) [Axe] but it is probably from Pre-Greek βέλεκκος [Pulse] influenced by the semitic pronounciation.  
 
@@ -60,26 +60,26 @@
 
 see [[𒁍]]  
 
-# separate
-𒉺𒋫𒊒 	pa-ṭa-ru √part vapautus
-𒉺𒋫𒊒 	release, to loosen
-<>
-𒉺𒊭𒊒 	pa-ša-ru passer vapautus √part/pars
-𒉺𒊭𒊒 	pa-ša-ru <>  l'berasu liberar
-𒉺𒊭𒊒 	free, to release
+# separate  
+𒉺𒋫𒊒 	pa-ṭa-ru √part vapautus  
+𒉺𒋫𒊒 	release, to loosen  
+⇔  
+𒉺𒊭𒊒 	pa-ša-ru passer vapautus √part/pars  
+𒉺𒊭𒊒 	pa-ša-ru ⇔  l'berasu liberar  
+𒉺𒊭𒊒 	free, to release  
 
-# [bard](axe) (Beil)
+# [bard](axe) (Beil)  
 
-𒉻𒋫𒊒 	pat-ta-ru
-𒉻𒋫𒊒 	(battle) mace?
-<>
-𒉺𒋻𒊒 	pa-tar-ru batter ++
-𒉺𒋻𒊒 	(battle) mace ?
-<>
-𒉺𒌅 	pa-tu  bat
-𒉺𒌅 	pa-tu  scepter, stick
+𒉻𒋫𒊒 	pat-ta-ru  
+𒉻𒋫𒊒 	(battle) mace?  
+⇔  
+𒉺𒋻𒊒 	pa-tar-ru batter ++  
+𒉺𒋻𒊒 	(battle) mace ?  
+⇔  
+𒉺𒌅 	pa-tu  bat  
+𒉺𒌅 	pa-tu  scepter, stick  
 
-# border
-𒉺𒌅 	pa-tu border √part
-𒉺𒌅 	border, edge, rim
+# border  
+𒉺𒌅 	pa-tu border √part  
+𒉺𒌅 	border, edge, rim  
 

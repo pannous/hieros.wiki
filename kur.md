@@ -36,7 +36,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
 𓈉 [[curve]]s 𓈎 𓃀 𓄲 𓏛 ق و س q-w-s [[𓆙]] kurbent 𓐍  curve Kurven ⇔ [[kur]][[bend]]/[[wind]]  
 [𓊎](𓊎) cairn of grain 𓇤 𓊎 ksar قَصْر qaṣr granary / village  
-[[𓊎]] 𒅗𒊑𒋾𒇷  ka-re ti-li grain tell
+[[𓊎]] 𒅗𒊑𒋾𒇷  ka-re ti-li grain tell  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns 𒄥𒊒𒉡   gur-ru-nu   heap, pile  
 [[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 [[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz [[EARTH]] ⇔ [[half]]  𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ acre  Ἕρση Hérsē "dew"  

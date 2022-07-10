@@ -1,9 +1,9 @@
-# [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph
+# [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph  
 
-𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  <> script
+𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  ⇔ script  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit  
 𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|χειρit™ > scrit Schrift script  ⇔ write [[𓏟]]  
-𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|cherīd™ > reed [𓇅](𓇅)
+𓂧 𓇋 𓇋 𓏏 𓇇||papyrus plant|cherīd™ > reed [𓇅](𓇅)  
 
 
 𒁾𒊬𒊒 	tup-šar-ru טפסר tafsar 𐎒𐎔𐎗 spr +++  

@@ -1,39 +1,39 @@
-[[𓌏]] axe 
+[[𓌏]] axe  
 [[𓌎]] adze  
-[[𓍇]] adze 
+[[𓍇]] adze  
 [[𓍈]] measure/nadzer  
 [[𓍉]] choiceᵖ 𓊃 𓍉 𓏏 𓊪 𓄘 𓄘 𓄘  #stp stab  
-[[𓈔]] chop Keil <> 𓃀 𓈔 Beil 𓌏⋍𓊹  
-[[𓈔]] σκέπαρνον sképarnon 𓍇
+[[𓈔]] chop Keil ⇔ 𓃀 𓈔 Beil 𓌏⋍𓊹  
+[[𓈔]] σκέπαρνον sképarnon 𓍇  
 [𓄘](𓄘)  Haxen  
-[[𓌏]] axe ἀξίνη axínē <
+[[𓌏]] axe ἀξίνη axínē <  
 𒂆 AGA₃ ax  
 𒂇 AGA axe  
 
-Three near perfect matches for “axe”
-1. 𓐍 𓊪 𓈙   								kirvis@Balt √[[kerb]]
-2. 𓈘 𓈖 𓃀 𓈔             ἀξίνη axínē Äxten…
-3. 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔  גַּרְזֶן גרזן garzen ☑ 
-4. 𓃀 𓈔 bárd beil
+Three near perfect matches for “axe”  
+1. 𓐍 𓊪 𓈙   								kirvis@Balt √[[kerb]]  
+2. 𓈘 𓈖 𓃀 𓈔             ἀξίνη axínē Äxten…  
+3. 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔  גַּרְזֶן גרזן garzen ☑  
+4. 𓃀 𓈔 bárd beil  
 
 
-# [[part]] [[beat]]
-𒉻𒊒 	pat-ru
-𒉻𒊒 	dagger, sword
-<>
-𒉺𒋗 	pa-šu bárd 𓃀 𓈔
-𒉺𒋗 	adze, axe 
-<>
-𒉺𒋻𒊒 	pa-tar-ru batter ++
-𒉺𒋻𒊒 	(battle) mace ?
-<>
-𒉻𒋫𒊒 	pat-ta-ru
-𒉻𒋫𒊒 	(battle) mace?
-<>
-𒉺𒌅 	pa-tu  bat
-𒉺𒌅 	pa-tu  scepter, stick
+# [[part]] [[beat]]  
+𒉻𒊒 	pat-ru  
+𒉻𒊒 	dagger, sword  
+⇔  
+𒉺𒋗 	pa-šu bárd 𓃀 𓈔  
+𒉺𒋗 	adze, axe  
+⇔  
+𒉺𒋻𒊒 	pa-tar-ru batter ++  
+𒉺𒋻𒊒 	(battle) mace ?  
+⇔  
+𒉻𒋫𒊒 	pat-ta-ru  
+𒉻𒋫𒊒 	(battle) mace?  
+⇔  
+𒉺𒌅 	pa-tu  bat  
+𒉺𒌅 	pa-tu  scepter, stick  
 
-<> Helbard 𓃀 𓈔 
+⇔ Helbard 𓃀 𓈔  
 
 𒀀𒂵𒊓𒋃𒆪 	a-ga-sa-lak-ku  
 𒀀𒂵𒊓𒋃𒆪 	(kind of ax)  
@@ -42,8 +42,8 @@ Three near perfect matches for “axe”
 
 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes shafts axles ⇔ ἄξων ⇔ Oxen  
 
-𒀠𒇻  al-lu •ard, hoe, pickaxe, αξίνα axína, Hacke
-𒀠𒇻  al-lu “hoe” kájlo Keil
+𒀠𒇻  al-lu •ard, hoe, pickaxe, αξίνα axína, Hacke  
+𒀠𒇻  al-lu “hoe” kájlo Keil  
 
 𓐍 𓊪 𓈙 𓄗 𓀜 | strong arm, strength, power | CEPS [[Kraft]]  
 𓐍 𓊪 𓈙 | battle-axe | Kerbs > kirvis@Balt kapak +++ chopper чер čer > [[ger]] ⇔ топо́р topór تبر tabar  

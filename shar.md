@@ -6,7 +6,7 @@
 𓇓 𓏏 	ⲟⲩⲣⲟ  sharos    ♂  
 𓇓 𓈞 𓏏 ⲟⲩⲣⲱ shariš(a) ♀  
 
-𒌋𒌋 man •[[Amun]] shar² [[☾]]☾  տարի tari 𒋫 
+𒌋𒌋 man •[[Amun]] shar² [[☾]]☾  տարի tari 𒋫  
 𒌋𒌋 •caesar quasir xerxes [[shar]]² king of kings ⇔ 𐏎 Ashur  
 
 𒊬[[𒊑]] šar-ri [[shar]]:[[zar]]\king ([[𒋗]][[𒉡]] šu-nu [[sein]]/their )  

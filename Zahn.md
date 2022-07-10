@@ -1,14 +1,14 @@
-[[[𓄑]] 
-[[𒊿]] zin Zahn 𒊿𒉡 šin-nu šinnu  ስን sən  שִׁנָּא سِنّ sinn  [[tooth]] عَظْم ʿaẓm 
+[[[𓄑]]  
+[[𒊿]] zin Zahn 𒊿𒉡 šin-nu šinnu  ስን sən  שִׁנָּא سِنّ sinn  [[tooth]] عَظْم ʿaẓm  
 [[𓈉]] 山 shān 산 зунтту zunt:u ⇔ [[zahn]]  
-[[𒅗]] zu₂ ~ Zahn in 𒅗𒄠𒋛 “ivory”
-[[𒍞]] Zahn 
+[[𒅗]] zu₂ ⋍ Zahn in 𒅗𒄠𒋛 “ivory”  
+[[𒍞]] Zahn  
 [[𒍝]] ZA  
-[[𒄑]] C abstract
-[[𒃸]] GÁN Zahn
-[[𐎘]] THANNA
-[[牙]] ngà <> 𒃸 GÁN
+[[𒄑]] C abstract  
+[[𒃸]] GÁN Zahn  
+[[𐎘]] THANNA  
+[[牙]] ngà ⇔ 𒃸 GÁN  
 
-# ivory 𓄑 𓃰
-象牙	siōng-ngà 
-𓋁 𓃀 𓅱 𓈓 𓌟 ivory
+# ivory 𓄑 𓃰  
+象牙	siōng-ngà  
+𓋁 𓃀 𓅱 𓈓 𓌟 ivory  

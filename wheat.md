@@ -1,4 +1,4 @@
-# wheat <> barley 𓇗
+# wheat ⇔ barley 𓇗  
 
 𓃀 𓂧 𓏏 [[𓇣]] [[Proto]]… ? Einkorn vs Zweikorn barley, wheat ⇔ [[bright]]  
 𓃀 𓂧 𓏏 𓇣 | emmer | •pucda búza пуғдай puğday buğda бойҙай boyðay бидай bïday 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 > wheat ⇔ white ⇔ ble  
@@ -6,12 +6,12 @@
 
 # sweet wheat 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 •žwyt… *gʷeyh₃tom  
 
-𒍩 ZIZ2 = work team  √sys
-𒍩 ZIZ2 = wheat ziz₂ ~ σιτ :
+𒍩 ZIZ2 = work team  √sys  
+𒍩 ZIZ2 = wheat ziz₂ ⋍ σιτ :  
 
 𐀯-𐀵	si-to	σιτάρι sitári	σιτηρά sitirá [[seed]] •'grain'  σιτάριον sitárion “wheat”  στάρι stári > starch  
 
-[[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] 𓇗 šaʕīr <> σιτάρι <> 𓇓 sedge
+[[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] 𓇗 šaʕīr ⇔ σιτάρι ⇔ 𓇓 sedge  
 
 𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári seed Saat! שדד שדה Zentner 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat σιτάριον ++++  
 𓊃 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári 𓇠[[[3]]] +++ Saat! > tarwe žíto šobdi gaidis ➙Zentner? Stärke? <<<  

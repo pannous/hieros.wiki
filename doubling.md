@@ -62,4 +62,4 @@ See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 �
 
 𒍣𒆥 zi-qi => syukʿ / zepʿyu / spe  doubling  
 
-𒆹𒆪𒆪 	suk-ku-ku® | deaf | sağır  doubling <> [[silence]]
+𒆹𒆪𒆪 	suk-ku-ku® | deaf | sağır  doubling ⇔ [[silence]]  

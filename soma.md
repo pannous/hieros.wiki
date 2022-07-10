@@ -2,11 +2,11 @@
 [[𒋢]]𒈬 soma: my body  
 𒍮𒊒 	zum-ru somar “body” …mere  
 
-𒌝𒈠𒌅 	ˠum-ma-tu soma™
-𒌝𒈠𒌅 	main body, bulk
+𒌝𒈠𒌅 	ˠum-ma-tu soma™  
+𒌝𒈠𒌅 	main body, bulk  
 
-𒌑𒈠𒄷 	šam-ma-ḫu soma
-𒌑𒈠𒄷 	large intestine
+𒌑𒈠𒄷 	šam-ma-ḫu soma  
+𒌑𒈠𒄷 	large intestine  
 
 Soma: famous serum ⇔ blood?  
 

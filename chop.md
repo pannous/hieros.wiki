@@ -2,10 +2,10 @@
 
 Semitic *katab- "to prick, cut, scratch, scrape", secondary: kitab  
 
-[𓈕](𓈕)  chop ϣⲱⲡ კეპავს  kˀɛpˀ Balto-Slavic *kop- PIE *(s)kep- [[Kerb]]
+[𓈕](𓈕)  chop ϣⲱⲡ კეპავს  kˀɛpˀ Balto-Slavic *kop- PIE *(s)kep- [[Kerb]]  
 [[𓌪]] PIE *(s)kep- or *(s)kap- “to hew, cut, shovel” +++  
 
-[[𓌎]] σκέπαρνον sképarnon 𓍇 adze
+[[𓌎]] σκέπαρνον sképarnon 𓍇 adze  
 
 𓋴 𓂝 𓃀 𓌪 | castrate | Γapar < capar cāpō > chop +++  
 
@@ -33,4 +33,4 @@ Semitic *katab- "to prick, cut, scratch, scrape", secondary: kitab
 𒄩𒋗 	ḫa-šu •crush  
 𒄩𒋗 	crush, chop  
 
-<> chip <> ship?
+⇔ chip ⇔ ship?  

@@ -1,58 +1,58 @@
-# fish < butt [[𓆜]] [[𓆝]] [[𓆛]] bass barse perch Barsch
+# fish < butt [[𓆜]] [[𓆝]] [[𓆛]] bass barse perch Barsch  
 
 𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish )  
 
-𓃀 𓋴 𓆝 | bury  | 𓃀 𓋴 𓆝 bestatten (√stout 𓋴 𓆝) •bʰergʰ [[𓋴]]~Γ 𓃀 𓋴 𓆝 obsequies 
+𓃀 𓋴 𓆝 | bury  | 𓃀 𓋴 𓆝 bestatten (√stout 𓋴 𓆝) •bʰergʰ [[𓋴]]⋍Γ 𓃀 𓋴 𓆝 obsequies  
 𓃀 𓋴 𓆝 |⇔bass  | < barse perch 𓆛 Barsch  
-𓃀 𓋴 𓆝 |⇔pisces| 𓆝 ɸēskos ψάρι “fish”
-𓃀 𓅱 𓏏 𓆜 𓏥 | [[bad]] |
-𓃀 𓅱 𓏏 𓆜 𓏥 |⇔ butt   | 
-𓊠 𓂝 𓏏 𓆛  | fish | [[butt]] <> [[boat]] 𓊠 𓊟
-𓊠 𓂝 𓆛 𓏥 𓀀 | fisherman, fowler | boatsman
-𓃀 𓆛 𓅱 |ᵠἰχθύς| secret image (of god) <> picture  
+𓃀 𓋴 𓆝 |⇔pisces| 𓆝 ɸēskos ψάρι “fish”  
+𓃀 𓅱 𓏏 𓆜 𓏥 | [[bad]] |  
+𓃀 𓅱 𓏏 𓆜 𓏥 |⇔ butt   |  
+𓊠 𓂝 𓏏 𓆛  | fish | [[butt]] ⇔ [[boat]] 𓊠 𓊟  
+𓊠 𓂝 𓆛 𓏥 𓀀 | fisherman, fowler | boatsman  
+𓃀 𓆛 𓅱 |ᵠἰχθύς| secret image (of god) ⇔ picture  
 
-𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	fiththe > Fische* ≠ Fittiche [[𓇋]]
+𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	fiththe > Fische* ≠ Fittiche [[𓇋]]  
 𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	𓃀 𓅱 𓏏 𓆜 𓏥  Butt fish  +++ ENDE  
 𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	𓃀 𓅱 𓏏 𓆜 < PottWal  𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish  
 𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	 ⇔ [[π]]trout  
-𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	 fetter, [[water]] ptari psari  ψάρι
+𓆑 𓏏 𓏏 𓅱 | (pl.) fish|	 fetter, [[water]] ptari psari  ψάρι  
 
-ψ Ψ Poseidon <> 𓈙 𓊪 𓏏 𓆡 spite 
+ψ Ψ Poseidon ⇔ 𓈙 𓊪 𓏏 𓆡 spite  
 
-𒀀𒁍𒌅 	a-bu-tu  •Butt, Heilbutt, halibut
+𒀀𒁍𒌅 	a-bu-tu  •Butt, Heilbutt, halibut  
 𒀀𒁍𒌅 	a fish  
 
 
-# [[bad]] fish ~ butt
+# [[bad]] fish ⋍ butt  
 
-𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | ɸowtus fuath fuathaich ⇔ fear PIE *pew ᵖodiar ōdī hate Pfuiteufel!
+𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | ɸowtus fuath fuathaich ⇔ fear PIE *pew ᵖodiar ōdī hate Pfuiteufel!  
 
-𓃀 𓋴 𓆝 •fish ⇔ 𓎯 basket
-𓃀 𓋴 𓆝 •fish ⇔ 𓆝 pisces ɸēskos ψάρι Fischerei ⇔ piťa “food” Sanskrit पितु pitu, “food”
+𓃀 𓋴 𓆝 •fish ⇔ 𓎯 basket  
+𓃀 𓋴 𓆝 •fish ⇔ 𓆝 pisces ɸēskos ψάρι Fischerei ⇔ piťa “food” Sanskrit पितु pitu, “food”  
 𓃀 𓋴 𓆝 •fish ⇔ 𓊔 [[food]] ὀψάριον opsárion diminutive of ὄψον ópson, “delicacy”  
-𓃀 𓋴 𓆝 •fish ⇔ 𓃀 foot Füß rebus paralell throughout PIE
+𓃀 𓋴 𓆝 •fish ⇔ 𓃀 foot Füß rebus paralell throughout PIE  
 
-𓃀 𓋴 𓆝 •fish [[𓋴]]~Γ  بَلِقْ balïq beluga balık пулă балык “fish” <> 𓃀 𓅱 𓏏 𓆜 Pott-Wal 
+𓃀 𓋴 𓆝 •fish [[𓋴]]⋍Γ  بَلِقْ balïq beluga balık пулă балык “fish” ⇔ 𓃀 𓅱 𓏏 𓆜 Pott-Wal  
 
-# carp cod
+# carp cod  
 𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋 Karpfen 𒅈𒁍  ᶜar-sup-pu  carp > cod  
 
-# ⲣⲁⲙⲓ
+# ⲣⲁⲙⲓ  
 𓂋 𓅓 𓆛 𓂻     fish    ⲣⲁⲙⲓ rami yiram > arrain @ Rhein  
 𓂋 𓅓 𓆛 𓂻     fish    rhimba  ри́ба ríba @ river  (𓅓 ambi)  
 𓂋 𓅓 𓆛 𓂻     fish    Alamblak: yiram < pira(m) / reverse  
 
-<?>
-𒅗𒈠𒊒 	ka-ma-ru
-𒅗𒈠𒊒 	a fish
+<?>  
+𒅗𒈠𒊒 	ka-ma-ru  
+𒅗𒈠𒊒 	a fish  
 
 
-# Neun-Auge [[𒈾]]
-𒉡𒉡 	nu-nu nunu “fish” ܢܘܢܐ nūnā נוּנָא nūnā yan
-𒉡𒉡 	nuᵐnuᵍ namak namas  <> سمك samak
-𒈾𒈾  NA•ÑA ञ nyā न्या ငါး nga: 鱼 ngṳ̀  <> [[ГГ]]
+# Neun-Auge [[𒈾]]  
+𒉡𒉡 	nu-nu nunu “fish” ܢܘܢܐ nūnā נוּנָא nūnā yan  
+𒉡𒉡 	nuᵐnuᵍ namak namas  ⇔ سمك samak  
+𒈾𒈾  NA•ÑA ञ nyā न्या ငါး nga: 鱼 ngṳ̀  ⇔ [[ГГ]]  
 
-# 𒈾 nar 𓈖 𓂝 𓂋 𓆛 ܢܘܢܐ nūnā
+# 𒈾 nar 𓈖 𓂝 𓂋 𓆛 ܢܘܢܐ nūnā  
 [[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā  
 [[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā 𓁹𓁹 魚 鱼 nyie4 ငါး nga: ыннээн ynnėėn  
 [[𓆛]] Narmer  𓈖 𓂝 𓂋 𓆛 | cat-fish | [[𓆢]] Naur = Fish ™ ⇔ Nord(see) /  
@@ -141,12 +141,12 @@ libyen= Le Byen (Fish) ⇔ Lebanon
 𓋁 𓃀 𓈋 𓅱 𓆛 | a fish | beluga@Turk Bury…²²²  
 𓋁 𓃀 𓅱 𓈓 𓌟 | ivory |  
 
-𓃀 𓋴 𓆝 | bury | obsequi bestatten √stout 𓋴 𓆝 <> besalmen √salmon 𓋴 𓆝 <> beerdigen pohřbít θάπτω tháptō  
+𓃀 𓋴 𓆝 | bury | obsequi bestatten √stout 𓋴 𓆝 ⇔ besalmen √salmon 𓋴 𓆝 ⇔ beerdigen pohřbít θάπτω tháptō  
 
-𓃀 𓆛 𓅱 |ᶠἰχθύς| secret image (of god) <> picture paint 
+𓃀 𓆛 𓅱 |ᶠἰχθύς| secret image (of god) ⇔ picture paint  
 
 𓃀 𓅱 𓏏 𓆜 𓏥  Butt  ⇔ 𓎛 𓃀 𓅭 𓆛 𓏥  catch (of fish and fowl)  
 
 
-𒉺𒅁𒊓𒉺𒉡 	sap-sa-pa-nu
-𒉺𒅁𒊓𒉺𒉡 	(a fish)
+𒉺𒅁𒊓𒉺𒉡 	sap-sa-pa-nu  
+𒉺𒅁𒊓𒉺𒉡 	(a fish)  

@@ -1,4 +1,4 @@
-𓃢 𓃧 𓃤
+𓃢 𓃧 𓃤  
 
 FOX ⇔ voŭk : [[Wolf]] , [[jackal]] , [[lion]] /Löwe, Räuber rw ...  
 
@@ -17,7 +17,7 @@ Aromanian: vulpi
 Prussian de lape the lupus •[[bu]]lupus  
 
 
-𒊺 𒇷𒁍 	še-le-bu
+𒊺 𒇷𒁍 	še-le-bu  
 تعلب taʿlab Prussian the lape lupus  
 תעלא taʿlā (fox)tail  
 Kannada: ತೋಳ (kn) (tōḷa) Töle = Wolf!  

@@ -1,4 +1,4 @@
-[𓋴](𓋴) S Γ ˢ 
+[𓋴](𓋴) S Γ ˢ  
 [[𓈙]] Š S C  
 [[𓊃]] Z Ś  
 [[𓐠]] (late letter S against ambivalence) vs  
@@ -131,6 +131,6 @@ SUSBU2	|	[[𒈽]]
 SUSBU3	|	[[𒈹𒁍]]  
 SUŠ2	|	[[𒉌]]  
 
-LATIN SMALL LETTER LONG S       ſ
+LATIN SMALL LETTER LONG S       ſ  
 
 see [[sh]]  [[su]]  

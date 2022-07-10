@@ -1,33 +1,33 @@
-# permutated
+# permutated  
 
-# forms of permutation
-permutation appears in 
-* letters
-* signs
-* syllables
-* components
-* words
-* semantics
-
-
-# Semantic permutation
-
-Semantic permutation means two compounds of a word get 'flipped', that is the first compound is suddenly interpreted with the meaning of the second and vice versa. This is especially prevalent in symbolic systems and liturgic languages, and related to [[phono-semantic-matching]] in [[wanderwort]]s.
-
-## examples
-Todo! possible examples:
-𒌋𒋳𒃲𒇻 u-šum gal-lu “great dragon” <> 𒃲𒇻 [[KUR]] dragon vs great [[𒃲]]𒇻  𓆙
-
-𒄒𒋥𒅈𒁀𒌅    kib-rat ar-ba-tu
-𒄒𒋥𒅈𒁀𒌅    the four edges (of the world) 𓊖 𓊖 √QVRbt⁴
+# forms of permutation  
+permutation appears in  
+* letters  
+* signs  
+* syllables  
+* components  
+* words  
+* semantics  
 
 
-# component permutation
-## prefix and suffix permutation
-Very common is the permutation of prefix and suffix stems 
-See [[ma]] [[ge]] [[se]] [[to]] -𐍃 
+# Semantic permutation  
 
-# Letter and sign permutation
+Semantic permutation means two compounds of a word get 'flipped', that is the first compound is suddenly interpreted with the meaning of the second and vice versa. This is especially prevalent in symbolic systems and liturgic languages, and related to [[phono-semantic-matching]] in [[wanderwort]]s.  
+
+## examples  
+Todo! possible examples:  
+𒌋𒋳𒃲𒇻 u-šum gal-lu “great dragon” ⇔ 𒃲𒇻 [[KUR]] dragon vs great [[𒃲]]𒇻  𓆙  
+
+𒄒𒋥𒅈𒁀𒌅    kib-rat ar-ba-tu  
+𒄒𒋥𒅈𒁀𒌅    the four edges (of the world) 𓊖 𓊖 √QVRbt⁴  
+
+
+# component permutation  
+## prefix and suffix permutation  
+Very common is the permutation of prefix and suffix stems  
+See [[ma]] [[ge]] [[se]] [[to]] -𐍃  
+
+# Letter and sign permutation  
 
 Many words of Egyptian have matches in Semitic and PIE languages if one allows for reverse right-to-left reading of the signs. These are not necessary to assert broad matches in the dictionary and might be due to [[chance]], but since permutation is a proven mechanism of language evolution, and some forms migth factually (but unprovably) be related through permutation, we leave them here. In any case they can serve as mnemonics.  
 
@@ -46,10 +46,10 @@ An extended class is permutation
 𓋴 𓐍 𓈖 𓏏 𓉽 𓏪 | (the four) posts (of the sky) | 𓐍𓏏𓈖𓏏𓋴 coordinates (permutation) <<  souřadnice  
 𓋴 𓐍 𓈖 𓏏 𓉽 𓏪 | (the four) posts (of the sky) | 𓋴𓈖𓏏𓉽𓏪 συντεταγμένη syntetagméni (permutation)  
 
-𓋴 𓅱 𓎛 𓏏 𓆇 | egg | #swht <> sadáf 𓋴 𓎛 𓏏 𓅱 𓆇 صدف  
+𓋴 𓅱 𓎛 𓏏 𓆇 | egg | #swht ⇔ sadáf 𓋴 𓎛 𓏏 𓅱 𓆇 صدف  
 𓈙 𓂋 𓏏 𓂉 𓄹 | nose | srut/snut 𓈙 𓏏 𓂋 𓂉 𓄹 sudur @ basque  
 
-𓅓 𓍑 𓏏 𓍐  Meißel إِزْمِيل ʾizmīl (chisel)  [[mace]]
+𓅓 𓍑 𓏏 𓍐  Meißel إِزْمِيل ʾizmīl (chisel)  [[mace]]  
 𓂋 𓂞 𓅓 𓄣 𓏤 | determine | 𓂞 𓂞 𓂋 𓅓 𓄣 𓏤  
 𓂋 𓂞 𓂝 𓏤 𓈖 | give a hand to, help | reich arm an ⇔ 𓂝 𓏤 𓂞 𓂋 עדר adar aider guarder “help”  
 
@@ -63,8 +63,8 @@ An extended class is permutation
 
 𒆪𒁕𒉡 ku-da-nu “mule” kudna kunga 𓉻 𓂸 𓃘 ⇔  𒁕𒉡𒆪  da-nu-ku donkey permutated  
 
-𒉌𒋝 	ni-šik | bite | <> šikni δάκνω dáknō  ( [[𒌨]]𒌆 TÚG ⋍ dog 𓃡 ) <> suck ! +++
+𒉌𒋝 	ni-šik | bite | ⇔ šikni δάκνω dáknō  ( [[𒌨]]𒌆 TÚG ⋍ dog 𓃡 ) ⇔ suck ! +++  
 
-kernel : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
+kernel : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic  
 
-𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 dugyt ~ duck™ drake 𓅭 اردک ordak 𓇳𓅭 itik
+𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 dugyt ⋍ duck™ drake 𓅭 اردک ordak 𓇳𓅭 itik  

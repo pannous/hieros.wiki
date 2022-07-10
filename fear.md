@@ -1,18 +1,18 @@
-# fear
+# fear  
 
-Very fluent R<>L peur<>pale forms:
+Very fluent R⇔L peur⇔pale forms:  
 
 
-𒁄 𒄩 pal-ḫa peur fear 
-𒉺𒊏𒁺 	pa-ra-du «peur'd»	terrified, to be scared
-𒉺𒆷𒄷 	pa-LA-ḫu •pale  “revere, to fear”
-𒉺𒆷𒄷 	pa-ra-ḫu ~ fear ভয় bhôẏ
-𒉺𒆷𒄷 	pa-dra-ḫu ~ ডর ḍôr ზარი zari
-𒉺𒆷𒄷 	pa-ra-ḫu 𐍆𐌰𐌿𐍂𐌷𐍄𐌴𐌹 Furchtei Fürchten Furcht <>
-𒉺… פָּחַד pákhad
+𒁄 𒄩 pal-ḫa peur fear  
+𒉺𒊏𒁺 	pa-ra-du «peur'd»	terrified, to be scared  
+𒉺𒆷𒄷 	pa-LA-ḫu •pale  “revere, to fear”  
+𒉺𒆷𒄷 	pa-ra-ḫu ⋍ fear ভয় bhôẏ  
+𒉺𒆷𒄷 	pa-dra-ḫu ⋍ ডর ḍôr ზარი zari  
+𒉺𒆷𒄷 	pa-ra-ḫu 𐍆𐌰𐌿𐍂𐌷𐍄𐌴𐌹 Furchtei Fürchten Furcht ⇔  
+𒉺… פָּחַד pákhad  
 𒉺… 怕 pà(hai)  
-𒉺… φόβος phóbos
-𒉺… Bange™ (nasal pákhad)
+𒉺… φόβος phóbos  
+𒉺… Bange™ (nasal pákhad)  
 
 𒅆 •PAK во́ка begi πAug աչք ačʿkʿ আঁখি ãkhi okulo <  во́ка vóka begi @Basque < бӏаьрг bʿärg !!! > ⲃⲁⲗ bal  
 
@@ -26,7 +26,7 @@ Very fluent R<>L peur<>pale forms:
 𒁍𒈛𒌅 	pu-ruḫ-tu •Flucht < •Furcht  
 𒁍𒈛𒌅 	fear(someness) ⇔ beast 𒁍𒇻 	•puᵏ-ru  
 
-# •GVR
+# •GVR  
 𒅆  ҡурҡыу qurqïw “fear”  
 
 𓋴 𓂋 𓅾 Graus <  
@@ -35,7 +35,7 @@ Very fluent R<>L peur<>pale forms:
 𓋴 𓂋 𓅾 кхера   qērə  
 𓋴 𓂋 𓅾 tsoro @ Hausa +++  
 
-𓋴 𓂋 𓅾 შიში šiši “Schiss” (vulgar)
+𓋴 𓂋 𓅾 შიში šiši “Schiss” (vulgar)  
 
 𒄯 𒁀 𒋗 ḫur-ba-šu | [[horror]] fear  
 𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost  
@@ -69,5 +69,5 @@ Very fluent R<>L peur<>pale forms:
 
 
 
-𒉺𒊏𒆪 	pa-ra-ku преку preku +++
-𒉺𒊏𒆪 	obstruct, to lie across <> παρά para
+𒉺𒊏𒆪 	pa-ra-ku преку preku +++  
+𒉺𒊏𒆪 	obstruct, to lie across ⇔ παρά para  

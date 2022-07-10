@@ -17,7 +17,7 @@ zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, �
 [[𒊓]][[𒄠]][[𒋢]][[𒌝]] śa-am-śu-um /śamśum/ Shamash [[sun]]  
 [[𒊓]][[𒄠]][[𒋢]][[𒌝]] [Shamash](https://en.wikipedia.org/wiki/Utu)  
 
-𒌑𒋗 	šam-šu sun  𒌓
+𒌑𒋗 	šam-šu sun  𒌓  
 
 
 [[𒀭]][[𒌓]]  𐤔𐤌𐤔 šmš ܫܡܫܐ šemša שֶׁמֶשׁ šemeš شمس šams 𐣴𐣬𐣴 š'meš  

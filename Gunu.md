@@ -88,5 +88,5 @@ for R Hypothisis see -[[er]] -ier verb suffix
 𒀾 AŠ₂ AŠ2 ASH₂ ASH2  
 𒀾 > 𒐺 ᵛáš : wish  
 
-𒋫 ṭa 𒊭 ša
-𒋫 Ta Taurus 𒊭 שׁוֹר šor Saurus
+𒋫 ṭa 𒊭 ša  
+𒋫 Ta Taurus 𒊭 שׁוֹר šor Saurus  

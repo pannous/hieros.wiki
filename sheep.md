@@ -1,13 +1,13 @@
-# sheep < [[capre]]
+# sheep < [[capre]]  
 
 [[𒃢]] = 𒉺 PA 𒂷 GA Bock (ram)  
 [[𒃢]] = 𒂷 GA 𒉺 PA كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš capricorn “sheeps” sheepl SILA4 !! <<<  
 
 Since both the -r and the -s in the suffix of kabš/capr are loaded in PIE languages, the derived forms are corrupted:  
 
-𒉺 paʳ <> 𒁍 púʳ
+𒉺 paʳ ⇔ 𒁍 púʳ  
 𒉺𒅁𒉺𒊒 	šap-pa-ru Schafbulle 𒁍 púʳ par פר 𒀠𒁍  
-𒉺𒅁𒉺𒊒 	a wild animal, phps. wild ram
+𒉺𒅁𒉺𒊒 	a wild animal, phps. wild ram  
 
 
 𒅆𒉺𒌅 	ši-pa-tu sheep-tex  

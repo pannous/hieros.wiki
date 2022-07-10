@@ -1,4 +1,4 @@
-# corn ⇔ grown
+# corn ⇔ grown  
 
 
 ☽ տարի tari 𒋫 [[taur]]ᵒⁿ > 𒋡 cowr corn > [[horn]]  
@@ -37,5 +37,5 @@
 φαγόπυρο fagópyro  
 καλαμπόκι kalampóki  
 
-𒅗𒄥𒊒 	ka-gur-ru
+𒅗𒄥𒊒 	ka-gur-ru  
 𒅗𒄥𒊒 	granary supervisor √𓂋 cereal  

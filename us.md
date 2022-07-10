@@ -3,7 +3,7 @@ US  [[𒊻]]
 US2 [[𒍑]]  uš -US -𐌰𐍃 noun / adjective / “man”  
 uš2 [[𒅘]] blood  
 
-𒍖 ᵍuz fisH? goose? duck : bat ~ 𒁁 BÀD “blood” uš₂ ēshar असृज् asṛj *h₁ésh₂r̥ 
+𒍖 ᵍuz fisH? goose? duck : bat ⋍ 𒁁 BÀD “blood” uš₂ ēshar असृज् asṛj *h₁ésh₂r̥  
 
 
 

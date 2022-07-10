@@ -2,7 +2,7 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 
 [[VIR]] wir [[man]]  
 
-𒉌 𒋗  ni-šu nišu 𓈖𓏥 nous “humanity, people” <> Pater Noster <> [[π]]nt nation  
+𒉌 𒋗  ni-šu nišu 𓈖𓏥 nous “humanity, people” ⇔ Pater Noster ⇔ [[π]]nt nation  
 𒉌 𒅆  pa-ši pan-ši PAN “humanity, people” (binary [[π]]ni)  
 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | [[𓎟]] PAN!!  
 
@@ -174,7 +174,7 @@ Hopeless endevour. The only thing pretty certain is that these words have seemin
 
 
 
-𒉌𒋗  ni-šu nišu 𓈖𓏥 nous “humanity, people” <> Pater Noster <> [[π]]nt 
-𓊪 𓃹 𓈖 𓅂 𓌙 𓀭 𓀭 𓀭 Punter Panta Phoenicians
-𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | PAN!!
-𓄚 𓈖 𓏌 𓅱 𓅂 𓄛 𓌙 𓏥 𓀀 | skin-clad people | 
+𒉌𒋗  ni-šu nišu 𓈖𓏥 nous “humanity, people” ⇔ Pater Noster ⇔ [[π]]nt  
+𓊪 𓃹 𓈖 𓅂 𓌙 𓀭 𓀭 𓀭 Punter Panta Phoenicians  
+𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | PAN!!  
+𓄚 𓈖 𓏌 𓅱 𓅂 𓄛 𓌙 𓏥 𓀀 | skin-clad people |  

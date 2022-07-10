@@ -71,8 +71,8 @@ Döner < drehn turn
 mögen < mörgen [[𓌸]]  
 
 
-Turk seem to have been central in the formation of Egyptian words:
+Turk seem to have been central in the formation of Egyptian words:  
 
-The silence of ğ was captured perfectly by philosophical logicians:
-𓊃 𓐍 𓄔    | be deaf | •sagir > sağır 𓋴 𓎼 𓂋 𓀁 [[silence]], see there for more!
-𓊃 𓄡 𓏮 𓄔 | be deaf | •sağurdos > surdus 
+The silence of ğ was captured perfectly by philosophical logicians:  
+𓊃 𓐍 𓄔    | be deaf | •sagir > sağır 𓋴 𓎼 𓂋 𓀁 [[silence]], see there for more!  
+𓊃 𓄡 𓏮 𓄔 | be deaf | •sağurdos > surdus  

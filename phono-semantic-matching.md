@@ -1,7 +1,7 @@
 Phono-semantic matching  
 
 Stronger than soft [[alignment]]  
-Weaker than [[permutation]] and [[reverse]]
+Weaker than [[permutation]] and [[reverse]]  
 
 [[Wanderwords]] which are adopted phonetically but reinterpreted beyond [[reanalysis]] undergo so called Phono-semantic matching: e.g.  
 
@@ -18,37 +18,37 @@ Chinese has a large number of homo/heterotonal homophonous morphemes, which woul
 
 合羽 (kappa) for the Portuguese capa, a kind of raincoat. The characters can mean "wings coming together", as the pointed capa resembles a bird with wings folded together.  
 
-# desired ambivalence
+# desired ambivalence  
 
-One strong feature of symbolic and even spoken languages per se is that parts can be associated in myriad ways, children do this conciously and unconciously and have to unlearn those associations which are not supported by their environment.
+One strong feature of symbolic and even spoken languages per se is that parts can be associated in myriad ways, children do this conciously and unconciously and have to unlearn those associations which are not supported by their environment.  
 
-Poets can often make use of such associations and in the beginnings the **rebus** principle was even the biggest enabler of written language. Puns were often indistinguishable from expressive necessity.
+Poets can often make use of such associations and in the beginnings the **rebus** principle was even the biggest enabler of written language. Puns were often indistinguishable from expressive necessity.  
 
-𓏠 𓈖 𓃒 𓀸  ⲙⲁⲛⲉⲥⲱⲟⲩ manager 𒌋𒌋𒌆𒇻  man-tu-ru mentor maintainer “chief herdsman” 
+𓏠 𓈖 𓃒 𓀸  ⲙⲁⲛⲉⲥⲱⲟⲩ manager 𒌋𒌋𒌆𒇻  man-tu-ru mentor maintainer “chief herdsman”  
 
-𒌋𒌋𒌆𒇻 the associations in 𒌋𒌋𒌆𒇻 must have been manifold if read by semitic and IE scholars!
+𒌋𒌋𒌆𒇻 the associations in 𒌋𒌋𒌆𒇻 must have been manifold if read by semitic and IE scholars!  
 
-𓏠 𓈖 𓃒 agmen “herd”
-𓏠 𓈖 main “chief”
-𓈖 𓃒 <> 𒌆𒇻 Ninurta 𒀭𒊩𒌆𒅁 Nin Hirte [[𓃡]] [[Dog]] 
-𒌋𒌋 man
-𒌆𒇻  tu-ru 𓃒 [[Taur]] [[Tier]]
-𒇻 ram/lamb
-
-
-The canonical reading
-
-𒌋𒌋𒌆𒇻 u-tul-lu is not necessarily 'false'
-𒌋𒌋𒌆𒇻 w-tur-ru Wärter [[guard]] resonates with the classical reading of [[𓀸]] ~ ward ~ wait'er
-
-# inverse rebus principle
-_𒉺𒋢 	pas'pa-su | duck | بت bat ( 𓅭 
+𓏠 𓈖 𓃒 agmen “herd”  
+𓏠 𓈖 main “chief”  
+𓈖 𓃒 ⇔ 𒌆𒇻 Ninurta 𒀭𒊩𒌆𒅁 Nin Hirte [[𓃡]] [[Dog]]  
+𒌋𒌋 man  
+𒌆𒇻  tu-ru 𓃒 [[Taur]] [[Tier]]  
+𒇻 ram/lamb  
 
 
-# acronym readings
+The canonical reading  
+
+𒌋𒌋𒌆𒇻 u-tul-lu is not necessarily 'false'  
+𒌋𒌋𒌆𒇻 w-tur-ru Wärter [[guard]] resonates with the classical reading of [[𓀸]] ⋍ ward ⋍ wait'er  
+
+# inverse rebus principle  
+_𒉺𒋢 	pas'pa-su | duck | بت bat ( 𓅭  
+
+
+# acronym readings  
 Acronym readings are an extreme form of PSM and can yield almost anything, any connection in any language.  
 
-# subunit matching
+# subunit matching  
 This is why in the analysis of words in the dictionary corpus, splitting long sequences of signs into short meaning-lets instantly yields absurd connections at the scholars volition. Most of them likely wrong. Under all circumstances must a most exhaustive matching be preferred to a subunit matching. Prime example being  
 
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱 [[𓌝]] horse chariot  
@@ -60,7 +60,7 @@ On the other hand [[alphabetic-change]] can broaden the possibile associations e
 This quickly results in the [[wildcard-fallacy]]  
 𓎛 𓇳 𓎛 | forever eternal | √[[DURA]]  
 
-# calques
+# calques  
 
 
 Icelandic  DANGER: PIE!  

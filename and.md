@@ -16,11 +16,11 @@ END! used at the end of a list to indicate the last item
 
 [𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) және jäne han ... see жана [CON](CON) megaroot  
 
-It's possible that the familar d/t in and/et comes from a -[[de]] -[[te]] [[tion]] [[𒌅]] tum suffix
+It's possible that the familar d/t in and/et comes from a -[[de]] -[[te]] [[tion]] [[𒌅]] tum suffix  
 
-[[𓂢]] [[𒌋]] and 𓎛 𓈖 𓂝 hand & 𒄿𒁺 	i-du <> 𒌋𒌅  ᵍu-tu span
+[[𓂢]] [[𒌋]] and 𓎛 𓈖 𓂝 hand & 𒄿𒁺 	i-du ⇔ 𒌋𒌅  ᵍu-tu span  
 
-𒌋 	u& 	 also, and, but, nourishment?
+𒌋 	u& 	 also, and, but, nourishment?  
 
 
 Words for 'and' are often semantically and (in lists) **phonetically close** to words for '[with](with)', match, all, also, as well as, equal, yet, end, finish, close, connection, next, together, twin, simmilar.  

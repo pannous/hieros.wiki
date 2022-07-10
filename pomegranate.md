@@ -1,10 +1,10 @@
-pomegranate deserves its own article as it is a prime [[wanderwort]]
+pomegranate deserves its own article as it is a prime [[wanderwort]]  
 
-# nurma “pomegranate” wanderword
+# nurma “pomegranate” wanderword  
 𒉪𒈬 	nur-mu nurmû "pomegranate" Sumerian  
-𒉡𒌫𒈠 NU-UR2-MA /nurmû/ nurma 
+𒉡𒌫𒈠 NU-UR2-MA /nurmû/ nurma  
 𒉡𒊑𒅎𒁺 (nu'ri-im-du /nurimdu, nurimtu/, “pomegranate” Akkadian  
-𒉡𒊏𒀭𒋾 nu'ᵍra-an-ti ⲛ-granate “pomegranate” PSM grānātum "seeded" Medieval granatum "dark red" грана́т hranát 
+𒉡𒊏𒀭𒋾 nu'ᵍra-an-ti ⲛ-granate “pomegranate” PSM grānātum "seeded" Medieval granatum "dark red" грана́т hranát  
 𒉡𒊏𒀭𒋾 (nu'ra-an-ti /nuranti/, “pomegranate” Hurrian => Armenian նուռն (nuṙn) նուռ (hy) (nuṙ)  
 𒉡𒊏𒋾 (/nurati-/) “pomegranate”  Hittite  Persian نار (nâr), انار (anâr, “pomegranate”, 榴 *m·ru OC  
 𒉡𒌫𒈠  nurma ⇔ Akkadian 𒄑𒈢𒆳𒊏 /armannu/  ሩማን (ruman), ሮማን (roman) رُمَّان m (rummān) רימון \ רִמּוֹן (rimmṓn), Punic *𐤓𐤌𐤍 (*rmn /rimmūn/) and Aramaic רִימֹּונָא / רִמֹּונָא (rimmōnā) / רוּמָּנָא / ܪܘܡܢܐ (rummānā)  

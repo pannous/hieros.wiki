@@ -7,8 +7,8 @@ Pot 𓃀 𓇋 𓏏 Topf deep [[reverse]]
 𒋼𒀀 𒉺𒌅 	kar pa-tu  
 𒋼𒀀 𒉺𒌅 	(clay) pot  
 
-𒉺𒅁𒉺𒌅 	šap-pa-tu …pot
-𒉺𒅁𒉺𒌅 	a pottery vessel
+𒉺𒅁𒉺𒌅 	šap-pa-tu …pot  
+𒉺𒅁𒉺𒌅 	a pottery vessel  
 
 
 𓂧 𓃀 𓏏 𓄛 hippopotamus 𓃯  
@@ -21,8 +21,8 @@ Pot 𓃀 𓇋 𓏏 Topf deep [[reverse]]
 𓎾	Bail earthen ware pot ⇔ 𓅟 𓏏 [[𓎼]] قِدِر gidir		red pot  
 𓐑 ?  
 
-𒉺𒄩𒊒 	paᵗḫa-ru
-𒉺𒄩𒊒 	potter, to gather
+𒉺𒄩𒊒 	paᵗḫa-ru  
+𒉺𒄩𒊒 	potter, to gather  
 
 𓊪 𓏏 𓎛 𓄇 | potence  
 𓊪 𓎛 𓏏 𓏮 𓄇 𓄇 | potence |  

@@ -4,13 +4,13 @@
 
 𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark ++  
 
-𓋴 𓐍 𓏏 𓇏 𓈅 | marshland | [[scrit]] •[[ma]]scarith мочурище močurište moczar™ [[marsh]] 
+𓋴 𓐍 𓏏 𓇏 𓈅 | marshland | [[scrit]] •[[ma]]scarith мочурище močurište moczar™ [[marsh]]  
 
 𓎔 𓏏 𓇇 | Delta marshes| #mḥt mud-marsh ⇔ [[North]] / Flood  
 
 [𓈝](𓈝)𓅓𓏏𓂻 march (der Marsch)  
 
-𒈠𒌅 ma-tu matu mat  Semitic root for land [[𒆳]] …
+𒈠𒌅 ma-tu matu mat  Semitic root for land [[𒆳]] …  
 
 ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ⋍rh/hr ⲟ =𐤏=ס	!)  
 mesziah marschier ++ المشي  

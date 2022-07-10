@@ -1,5 +1,5 @@
-𓅱 𓏲 𒌋 𒑱 𒉼
-  
+𓅱 𓏲 𒌋 𒑱 𒉼  
+
 [[𓅱]] [[𓍢]] [𓏲](𓏲) •wound 'و' **wa** in arabic is 'und' in German.  
 
 [[𒌑]] [[𒌋]] wa=und : wound [𓏲](𓏲) (plural)  

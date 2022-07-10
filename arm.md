@@ -17,11 +17,11 @@
 [[𓂟]] [[manu]] 𓏠𓈖𓇋𓄿𓂢 a part of the arm [𓂜](𓂜) μάρη márē = arm  
 [[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]] ע  
 
-𒆏 Left ⇔ Right 𒀉 𒍠 𒈩𒌅 	rit-tu •right hand 
+𒆏 Left ⇔ Right 𒀉 𒍠 𒈩𒌅 	rit-tu •right hand  
 𒆷 LA ⇔ RA 𒂆 𒊏 𒋃  
 
 
-[[𓂢]] [[𒌋]] and 𓎛 𓈖 𓂝 hand & 𒄿𒁺 	i-du <> 𒌋𒌅  ᵍu-tu span
+[[𓂢]] [[𒌋]] and 𓎛 𓈖 𓂝 hand & 𒄿𒁺 	i-du ⇔ 𒌋𒌅  ᵍu-tu span  
 
 𓎼 𓃀 𓅡 | arm | ϫⲫⲟⲓ arm, leg (of beast)  
 𓎼 𓃀 𓅡 | arm | 𒆏 GÚB GAB₂ gobᵒˢ > ϣⲱⲃϣ šōbš  

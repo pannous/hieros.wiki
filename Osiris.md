@@ -25,8 +25,8 @@
 [Azra](https://en.wikipedia.org/wiki/Azrael)el archangel of death (1/4) many eyed. 𓊨 𓁹  
 
 
-𒉺𒊒 	pa-ru > Pferd < 𒁍 púʳ par פר “bull”
-𒉺𒊒 	mule
-<>
-𒉺𒊒 	pa-ru voir
-𒉺𒊒 	to seek
+𒉺𒊒 	pa-ru > Pferd < 𒁍 púʳ par פר “bull”  
+𒉺𒊒 	mule  
+⇔  
+𒉺𒊒 	pa-ru voir  
+𒉺𒊒 	to seek  

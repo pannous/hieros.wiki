@@ -1,6 +1,6 @@
-malik “king”
+malik “king”  
 
-mālik मालिक 
+mālik मालिक  
 
 Malku=šarru (king/[[shar]]) in Kassite  
 
@@ -10,5 +10,5 @@ Malku=šarru (king/[[shar]]) in Kassite
 
 𒈠𒀠𒅗𒀀 ma-al-ka-a [[malik]] markant:sovereign  
 
-𒈠𒇷𒆪 	ma-li-ku
-𒈠𒇷𒆪 	adviser, counsellor
+𒈠𒇷𒆪 	ma-li-ku  
+𒈠𒇷𒆪 	adviser, counsellor  

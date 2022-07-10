@@ -23,8 +23,8 @@ Dagan 𒀭𒁕[[𒃶]] Deo Grain, GAN, KAN ḫé 𒃶
 𒆥𒈬 	qeʳ-mu  ⋍ grain  
 𒆥𒈬 	flour, to grind  
 
-𒇡𒊒 	zar-ruⁿ
-𒇡𒊒 	grain heap, stack
+𒇡𒊒 	zar-ruⁿ  
+𒇡𒊒 	grain heap, stack  
 
-𒅗𒊑 𒋾 𒇷 	ka-re ti-li grain tell 𓏏
-𒅗𒊑𒋾𒇷 	a grain-heap
+𒅗𒊑 𒋾 𒇷 	ka-re ti-li grain tell 𓏏  
+𒅗𒊑𒋾𒇷 	a grain-heap  

@@ -6,7 +6,7 @@
 
 күчтүү κρατύς kräftig  
 
-[[Noun]] suffix 𒌅 TU -[[ty]] -[[tum]] -[[tion]]
+[[Noun]] suffix 𒌅 TU -[[ty]] -[[tum]] -[[tion]]  
 
 -ութիւն -utʿiwn -ություն -utʰjun  
 -ition *-tyon -ity -ety ty  

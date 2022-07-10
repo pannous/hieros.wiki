@@ -1,21 +1,21 @@
-[𓏐](𓏐) ~ [[𓏏]]  
+[𓏐](𓏐) ⋍ [[𓏏]]  
 
-𓂧 𓈎 𓌽 | flour, powder | dough
-𓂧 𓈎 𓂷 𓈓 | flour, powder | 
+𓂧 𓈎 𓌽 | flour, powder | dough  
+𓂧 𓈎 𓂷 𓈓 | flour, powder |  
 
-𒉌𒌅 	dik-tu dough
+𒉌𒌅 	dik-tu dough  
 
-𓆼 𓄿 𓆓 𓈒 𓈒 | dough | Teig (1000)
-𓆼 𓄿 𓆓 𓈒 𓈒 | dough | це́ста cjésta чуста čusta
-𓈙 𓇋 𓆓 𓏏 𓈓 | dough | śěsto σταῖς staîs těsto Teig 生面团 shēngmiàntuán
+𓆼 𓄿 𓆓 𓈒 𓈒 | dough | Teig (1000)  
+𓆼 𓄿 𓆓 𓈒 𓈒 | dough | це́ста cjésta чуста čusta  
+𓈙 𓇋 𓆓 𓏏 𓈓 | dough | śěsto σταῖς staîs těsto Teig 生面团 shēngmiàntuán  
 
-𓄞 𓂧 𓏏 𓏳 | dough | Schrot-teig
-𓄞 𓂧 𓏏 𓏌 𓏥 | dough | 
+𓄞 𓂧 𓏏 𓏳 | dough | Schrot-teig  
+𓄞 𓂧 𓏏 𓏌 𓏥 | dough |  
 
-𐌳𐌰𐌹𐌲𐍃 𓂜𓎼𓀉  dough doux douce < dolce <> gyengéd? 𐌳𐌰𐌹𐌲𐍃 > sachte soght soft zəif seicht sanft   
-𐌳𐌰𐌹𐌲𐍃 𓂜𓎼𓀉  dough ضعيف ḍaʿīf débil (vs stabil) দুর্বল durbôl
+𐌳𐌰𐌹𐌲𐍃 𓂜𓎼𓀉  dough doux douce < dolce ⇔ gyengéd? 𐌳𐌰𐌹𐌲𐍃 > sachte soght soft zəif seicht sanft  
+𐌳𐌰𐌹𐌲𐍃 𓂜𓎼𓀉  dough ضعيف ḍaʿīf débil (vs stabil) দুর্বল durbôl  
 
-𓎛 𓅭 | dough | 
-𓎛 𓊃 𓅭 | dough | 
-𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Käse! ++ / ⇔ Gänse :)
-𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Šīr (شیر) ^^ dough :(
+𓎛 𓅭 | dough |  
+𓎛 𓊃 𓅭 | dough |  
+𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Käse! ++ / ⇔ Gänse :)  
+𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Šīr (شیر) ^^ dough :(  

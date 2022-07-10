@@ -137,8 +137,8 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 ⲗⲁⲃⲟⲥ ↔ ⲗⲁⲃⲁⲥ 	 aloe wood  
 ⲕⲉⲗⲉⲗⲓ 	 	f. snorous wooden boardstruck to assemble congregation  
 
-𒌓𒁺 	ud-du •wood
-𒌓𒁺 	a log, beam
-<>
-𒌓𒁲𒂊𒈜𒉿 	ud-di e-lip-pi wood al ship'
-𒌓𒁲𒂊𒈜𒉿 	plank of a boat
+𒌓𒁺 	ud-du •wood  
+𒌓𒁺 	a log, beam  
+⇔  
+𒌓𒁲𒂊𒈜𒉿 	ud-di e-lip-pi wood al ship'  
+𒌓𒁲𒂊𒈜𒉿 	plank of a boat  

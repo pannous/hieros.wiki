@@ -1,6 +1,6 @@
-# cross
+# cross  
 
-𓆱 ḫt “wood” ᵏRute rod rood “cross” ☑
+𓆱 ḫt “wood” ᵏRute rod rood “cross” ☑  
 
 
 [[𓏴]] [[𓏵]] [[𓏶]] 𓐍[[𓊖]]  

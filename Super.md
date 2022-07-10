@@ -2,7 +2,7 @@
 
 [[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-  
 
-# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob
+# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob  
 
 𒋗𒌒𒁉𒌍𒊭𒀸 šu-up-pé-eš-ša-aš supreme  
 𒀀𒊓𒁍 	a-sa-bu | increase, to add  
@@ -16,8 +16,8 @@ Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > �
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit  
 
 [[opposites]]  
-sub | super    
-𒉺𒅁𒇻 	šap-lu sub-low low(er)
+sub | super  
+𒉺𒅁𒇻 	šap-lu sub-low low(er)  
 hypo | hyper  
 hypo *h₃ewp “down”  | hyper *h₃ewp  “up, over” =>  𒄷𒉿𒀊𒉺𒀸 huwappa- Übel 1. over date 2. down ⇔ hop  
 

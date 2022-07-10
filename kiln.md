@@ -1,19 +1,19 @@
-# kiln
+# kiln  
 
 
 
 
-𓏏 𓍔 | kiln | 𒌋𒌅𒉡  u-tu-nu تون tun @PERS < ϫⲁϩⲛⲓ “oven” [[tech]]ne
-𓏏 𓍔 𓄿 𓉐 | kiln | therme <> Tűz [[𓍑]] 𓊮
-𓏏 𓍔 𓄿 𓉐 | kiln | therme <> [[charm]] Kamin ⲕⲁⲙⲓⲛⲟⲥ 🇬🇷 f. oven, furnace, kiln
-𓏏 𓍔 𓄿 𓉐 | kiln | áith < भट्टा bhaṭṭā 𓉐 vs فَرْن farn:furnice fire
+𓏏 𓍔 | kiln | 𒌋𒌅𒉡  u-tu-nu تون tun @PERS < ϫⲁϩⲛⲓ “oven” [[tech]]ne  
+𓏏 𓍔 𓄿 𓉐 | kiln | therme ⇔ Tűz [[𓍑]] 𓊮  
+𓏏 𓍔 𓄿 𓉐 | kiln | therme ⇔ [[charm]] Kamin ⲕⲁⲙⲓⲛⲟⲥ 🇬🇷 f. oven, furnace, kiln  
+𓏏 𓍔 𓄿 𓉐 | kiln | áith < भट्टा bhaṭṭā 𓉐 vs فَرْن farn:furnice fire  
 
-[[𓌨]]
+[[𓌨]]  
 
-𒆠𒊒  ki-ru kīru
-𒌋𒀜  gir   kīru > 
+𒆠𒊒  ki-ru kīru  
+𒌋𒀜  gir   kīru >  
 
-kiln (for lime or bitumen) 
+kiln (for lime or bitumen)  
 → Akkadian: 𒌋𒀜 (kīru)  
     → Aramaic:  
         Hebrew: גִּירָא (gīrā),  
@@ -44,4 +44,4 @@ kiln (for lime or bitumen)
         → Zazaki: kirey  
     → Persian: کرس (kirs)  
 
-çirs'pe / çrwp “Krupp” ϭⲣⲱⲡ  “oven”     Schrupp Schuppen
+çirs'pe / çrwp “Krupp” ϭⲣⲱⲡ  “oven”     Schrupp Schuppen  

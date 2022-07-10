@@ -7,10 +7,10 @@
 𒀀𒌅𒁺   a-tu-du << wae-t-dur vædder Widder  
 𒀀𒌅𒁺   ram, wild sheep  
 
-𒆸𒌅  rim-tu
-𒆸𒌅  wild cow
+𒆸𒌅  rim-tu  
+𒆸𒌅  wild cow  
 
 
-𒉺 paʳ <> 𒁍 púʳ
+𒉺 paʳ ⇔ 𒁍 púʳ  
 𒉺𒅁𒉺𒊒  šap-pa-ru Schafbulle 𒁍 púʳ par פר 𒀠𒁍  
-𒉺𒅁𒉺𒊒  a wild animal, phps. wild ram
+𒉺𒅁𒉺𒊒  a wild animal, phps. wild ram  

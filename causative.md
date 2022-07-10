@@ -102,7 +102,7 @@ Kante ⇨ Secante
 greg ⇨ segregate  
 ism ⇨ seism ?  
 midi ⇨ semi  
-amend ⇨ seamed cement √caedō “I cut, hew”
+amend ⇨ seamed cement √caedō “I cut, hew”  
 mind ⇨ 𓄣𓏤 𐌼𐌿𐌽𐌰𐌽 munan ⇨ smaoinich [[ver]]meinen  
 hand ⇨ send  
 equal ⇨ sequel ?  
@@ -195,11 +195,11 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓏏 𓎡 𓈖 𓂻 | cause to approach, induct (into), cut short, bring on (doom), execute (judgements) | (voll)strecken  
 𓋴 𓐪 𓂧 𓈒 𓀨 | cause to build | s'parta s'builda  
 
-### Egyptian causative forms without known correspondance:
+### Egyptian causative forms without known correspondance:  
 𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  shine?  
 𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?  
 
-### Coptic prefixes
+### Coptic prefixes  
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
@@ -251,4 +251,4 @@ Hebrew [[ה]] letter h < ch < the? ₪  causative from nouns / article for nouns
 
 𓋴 𓊪 𓂧 𓏏 𓇮 spitz   √s'point causative [𓂭](𓂭)  
 
-𒉌𒋝  ni-šik | bite | נגס nagás “bite” => snake causative
+𒉌𒋝  ni-šik | bite | נגס nagás “bite” => snake causative  

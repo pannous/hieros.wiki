@@ -1,6 +1,6 @@
 [[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿  
 
-𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?
+𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
 
 𓏠 [[main]] / remaining  

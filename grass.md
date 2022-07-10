@@ -1,4 +1,4 @@
-# grass
+# grass  
 
 𒃻 [[𓆰]] GAR [[grass]] ⇔ gerste 𓌽 ঘাস ghaś gesh حَشِيش ḥašīš hashish  
 
@@ -20,12 +20,12 @@
 𓍲 𓈖 𓏌 𓏲 𓁸 heinä [[Heu]]  
 𓍲 𓈖 𓏮 𓁸 Schnitt > geot cut խոտ xot >  sod Sode 草 chāu سبزه sabze (green)  
 
-Akkadian: 
+Akkadian:  
 
 𒌑𒇷𒀀𒊬 dīšu ⇔ dresch thresh tṛ́ṇa 𓍲𓈖𓏌𓏲𓁸  
 
-𒉺𒁺 	pa-du padure pasture
-𒉺𒁺 	a grass, imprison, to confine
+𒉺𒁺 	pa-du padure pasture  
+𒉺𒁺 	a grass, imprison, to confine  
 
 
 unlikely relationships:  

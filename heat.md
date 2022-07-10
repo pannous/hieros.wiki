@@ -1,38 +1,38 @@
-# heat
+# heat  
 
-𒉘 ag₂™ heat 
+𒉘 ag₂™ heat  
 
 𓐍 𓏏 [[𓊮]] | fire | ቃጥሎ ḳaṭlo > kHeat > heat  
 
 𓉔 𓅱 𓏏 𓊮 | be burnt | ⇔ [[heat]]  
 𓉔 𓅱 𓏏 𓊮 | be burnt | ārdēre ≠ cremāre  
 
-𓂋 𓎡 𓎛 𓏏 𓊮 | heat | à'kHeat
-𓂋 𓎡 𓎛 𓏏 𓊮 | heat | räuchert Herd ⇔ heat hurt אֲרוּחָה arukhá :
-𓎡 𓎛 𓄿 𓏐  | a meal | √cook carne 
+𓂋 𓎡 𓎛 𓏏 𓊮 | heat | à'kHeat  
+𓂋 𓎡 𓎛 𓏏 𓊮 | heat | räuchert Herd ⇔ heat hurt אֲרוּחָה arukhá :  
+𓎡 𓎛 𓄿 𓏐  | a meal | √cook carne  
 
-𓏏 𓍔 𓄿 𓊮 | heat | thermo! ⇔ turmoil temper
-𓏏 𓍔 𓄿 𓊮 | hot, hot-tempered | temper ®
-𓏏 𓍔 𓄿 𓏲 𓊮 𓏪 | heat | temperen
+𓏏 𓍔 𓄿 𓊮 | heat | thermo! ⇔ turmoil temper  
+𓏏 𓍔 𓄿 𓊮 | hot, hot-tempered | temper ®  
+𓏏 𓍔 𓄿 𓏲 𓊮 𓏪 | heat | temperen  
 
-𒉡𒄩𒁴𒈬 nu ḫa-tim-mu | cook | nuḫa…  ⲛⲥⲁϩϯ en[[heat]]mer 𓐍 𓏏 𓊮
-𒉡𒄩𒁴𒈬 nu-ḫa-timᵇmu | cook | … •tambaka طَبَّاخَة ṭabbāḵa “baker”
-𒉡𒄩𒁴𒈬 nu-ḫa-timᵇmu | cook | … temper 𓏏 𓍔 𓄿 𓊮 | heat 
-𒉡𒄩𒁴𒈬 nu-ḫa tim-mu | cook | … চাংমাই saṅmai
-𒉡𒄩𒁴𒈬 nu-ḫaⁿtim-mu | cook | … খানচামা khansama
-𒉡𒄩𒁴𒈬 nu-ḫa tim-mu | cook | … thermo 𓏏 𓍔 𓄿 𓊮 | heat 
+𒉡𒄩𒁴𒈬 nu ḫa-tim-mu | cook | nuḫa…  ⲛⲥⲁϩϯ en[[heat]]mer 𓐍 𓏏 𓊮  
+𒉡𒄩𒁴𒈬 nu-ḫa-timᵇmu | cook | … •tambaka طَبَّاخَة ṭabbāḵa “baker”  
+𒉡𒄩𒁴𒈬 nu-ḫa-timᵇmu | cook | … temper 𓏏 𓍔 𓄿 𓊮 | heat  
+𒉡𒄩𒁴𒈬 nu-ḫa tim-mu | cook | … চাংমাই saṅmai  
+𒉡𒄩𒁴𒈬 nu-ḫaⁿtim-mu | cook | … খানচামা khansama  
+𒉡𒄩𒁴𒈬 nu-ḫa tim-mu | cook | … thermo 𓏏 𓍔 𓄿 𓊮 | heat  
 
 
-𒅎𒈬 	ᵡim-mu  PIE  ἦμαρ êmar “day” *h₂eh₃mr̥ “heat” charm
-𒅎𒈬 	daytime, heat (of day)
+𒅎𒈬 	ᵡim-mu  PIE  ἦμαρ êmar “day” *h₂eh₃mr̥ “heat” charm  
+𒅎𒈬 	daytime, heat (of day)  
 
-𒌝𒈬 	ᵡum-mu [[charm]]
-𒌝𒈬 	(summer) heat
+𒌝𒈬 	ᵡum-mu [[charm]]  
+𒌝𒈬 	(summer) heat  
 
-𒌝𒋗 	ᵡum-šu 𒋗𒌝 šu-uma reversed <> charm
-𒌝𒋗 	heat, summer
+𒌝𒋗 	ᵡum-šu 𒋗𒌝 šu-uma reversed ⇔ charm  
+𒌝𒋗 	heat, summer  
 
-𒅗𒊏𒊒 	ka-ra-ruᵐ charm
-𒅗𒊏𒊒 	midday heat
+𒅗𒊏𒊒 	ka-ra-ruᵐ charm  
+𒅗𒊏𒊒 	midday heat  
 
-# heat <> heart hearth hut
+# heat ⇔ heart hearth hut  

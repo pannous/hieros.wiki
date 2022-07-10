@@ -1,15 +1,15 @@
 𒆬 KUG ⇔ cook  𒆬𒆪  kuk-ku cake! (kitchen/metal)  
 
-# [[charm]] > cure garen grill ⇔ craft
+# [[charm]] > cure garen grill ⇔ craft  
 𓈎 𓂋 𓂋 𓊮 | cook  | cure@Walloon qur@Thai គ្រូ grū charm [[char]] charred cogh⋍corr კოცონი kˀɔčʰɔni kochen camp  
 𓊮 | cook | ку́хар kúxar խոհարար xohar กุ๊ก gúk coquō cook 𓊃 Kuchen@Küche kokki@FIN cóxar  
 𓆣 𓂋 | fully cooked (of meat) | 𓆣𓂋 Cⲁⲃⲣⲉⲙ Kavr > GAR < ⲥⲁⲣⲭ carne  
 𓈎 𓂋 𓂋 𓊮 | •grill | ска́ра skára griglia crātis craticula grate grating gridiron griddle  
 
-# [[kiln]]
-𒌋𒀜 gir kīru kiln
+# [[kiln]]  
+𒌋𒀜 gir kīru kiln  
 𒆠𒊒 	ki-ru  کوره kure քուրա kʿura քուրայ kʿuray горн gorn kohó horno caldera “kiln” ⇔ cairn  
-𒆠𒊒 	kiln, oven 
+𒆠𒊒 	kiln, oven  
 
 _𒆪𒊒 	mak?-ku-ru  
 _𒆪𒊒 	kiln, furnace ⇔ kar.min κάμινος káminos kemence Kamin chimney ⇔ *kamy stone(s)  
@@ -45,16 +45,16 @@ _𒆪𒊒 	kiln, furnace ⇔ kar.min κάμινος káminos kemence Kamin chimn
 𓐍 𓏏 𓊮 | fire | կրակ krak > cook  +++  
 𓐍 𓏏 𓊮 | fire | kheat charred  
 
-𒉡𒄩𒁴𒈬 nu ḫa-tim-mu | cook | nuḫa…  ⲛⲥⲁϩϯ en[[heat]]mer 𓐍 𓏏 𓊮
-𒉡𒄩𒁴𒈬 nu-ḫa-timᵇmu | cook | … •tambaka طَبَّاخَة ṭabbāḵa “baker”
-𒉡𒄩𒁴𒈬 nu-ḫa-timᵇmu | cook | … temper 𓏏 𓍔 𓄿 𓊮 | heat 
-𒉡𒄩𒁴𒈬 nu-ḫa tim-mu | cook | … চাংমাই saṅmai
-𒉡𒄩𒁴𒈬 nu-ḫaⁿtim-mu | cook | … খানচামা khansama
-𒉡𒄩𒁴𒈬 nu-ḫa tim-mu | cook | … thermo 𓏏 𓍔 𓄿 𓊮 | heat 
+𒉡𒄩𒁴𒈬 nu ḫa-tim-mu | cook | nuḫa…  ⲛⲥⲁϩϯ en[[heat]]mer 𓐍 𓏏 𓊮  
+𒉡𒄩𒁴𒈬 nu-ḫa-timᵇmu | cook | … •tambaka طَبَّاخَة ṭabbāḵa “baker”  
+𒉡𒄩𒁴𒈬 nu-ḫa-timᵇmu | cook | … temper 𓏏 𓍔 𓄿 𓊮 | heat  
+𒉡𒄩𒁴𒈬 nu-ḫa tim-mu | cook | … চাংমাই saṅmai  
+𒉡𒄩𒁴𒈬 nu-ḫaⁿtim-mu | cook | … খানচামা khansama  
+𒉡𒄩𒁴𒈬 nu-ḫa tim-mu | cook | … thermo 𓏏 𓍔 𓄿 𓊮 | heat  
 
 
 
-𒉘 ag₂™
+𒉘 ag₂™  
 
 𓅱 𓂧 𓊪 𓅱 𓏌 | butler, cook | waiter  𓊪 𓅱 𓏌 ⇔ 𓊪 𓆑 𓋴 𓊮 cook  
 𓏌 𓏲 𓀀 | butler, cook | ←  

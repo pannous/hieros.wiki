@@ -21,7 +21,7 @@ other root:
 𓈎𓂋𓂋𓊡 ქარი kʰɑri > കാറ്റ് kāṟṟŭ kari ჰაერი hɑɛri aire [[air]] ⇔ [[circle]]  
 𓈎𓂋𓂋𓊡 ქარი kʰɑri कोहरा kohrād coort@LAT گوات gwát gáeth кытэг Gewitter ⇔ 風 かぜ kaze ?  
 𓈎𓂋𓂋𓊡 ქარი kʰɑri > കാറ്റ് kāṟṟŭ kari > గాలి gāli gale kial ខ្យល់ khyɑl > чил çil > жел jel  
-𓈎𓂋𓂋𓊡 ქარი kʰɑri > քամի kʿami [[𒅎]] ᵡIMᶥ cumulus koumoul@Celtic  ( 𓂋 murad > Maul )
+𓈎𓂋𓂋𓊡 ქარი kʰɑri > քամի kʿami [[𒅎]] ᵡIMᶥ cumulus koumoul@Celtic  ( 𓂋 murad > Maul )  
 
 
 Other words for wind:  
@@ -36,7 +36,7 @@ Other words for wind:
 
 𓈎 𓄿 𓃀 𓍢 𓍢 𓍢 |Kurven|windings| [kur](circle)[[bend]]  
 𓈎 𓂋 𓊡 storm, storm-cloud|  KUR@Akkad coort@LAT cort>cloud  𓊡 𒅮 KA®IM  
-𓈎 𓂋 𓊡 cloud <> 𒆪𒌓𒊒 qu-ut-ru “smoke” 
+𓈎 𓂋 𓊡 cloud ⇔ 𒆪𒌓𒊒 qu-ut-ru “smoke”  
 𓈎 𓂋 𓊡 ქარი kʰɑri (wind) ქრის kʰris (blow) ქუხს kʰuxs (thunder) ქუხილი kʰuxili (thunder)  
 𓈎 𓂋 𓊡 qvrot > coort որոտ  ʋɔɾɔt  
 𓋴 𓅱 𓎛 𓊡 wind < swirl < shwrh < 𓋴[[𓅱]]𓎛𓊡 < ქარი kʰɑri  
@@ -124,31 +124,31 @@ KUR
 
 𓊡 ⋍ 𒆤 as in Enlil 𒀭𒂗𒆤  
 
-𒊏𒁺 	ra-du 	rainstorm, cloudburst
+𒊏𒁺 	ra-du 	rainstorm, cloudburst  
 
-𒅎 ᵡim <>
-𒈨𒄷 	me-ḫu 	storm
-𒈬𒊒 	mu-ru 	rainstorm
-𒅎𒅆𒌨𒇻 	ᵡim-ḫul-lu χεῖμα kheîma  “winter storm, tempest / calamity / cold, frost”
+𒅎 ᵡim ⇔  
+𒈨𒄷 	me-ḫu 	storm  
+𒈬𒊒 	mu-ru 	rainstorm  
+𒅎𒅆𒌨𒇻 	ᵡim-ḫul-lu χεῖμα kheîma  “winter storm, tempest / calamity / cold, frost”  
 
-𒀀𒌑𒋗𒌅 	a-šam-šu-tu™ ash-storm “dust storm”
-𒌉𒁍𒌅 	tur-bu-ˢtu “dust (storm)” <> tornado d'bust sturm 
+𒀀𒌑𒋗𒌅 	a-šam-šu-tu™ ash-storm “dust storm”  
+𒌉𒁍𒌅 	tur-bu-ˢtu “dust (storm)” ⇔ tornado d'bust sturm  
 
-𒍣𒆥𒄣 	zi-qi-qu? | √cirle?
-𒍣𒆥𒄣 	breeze, phantom, wind 
-<>
-𒍣𒆥𒄣   zpi-qi-qu => speak “wind” ?? 
+𒍣𒆥𒄣 	zi-qi-qu? | √cirle?  
+𒍣𒆥𒄣 	breeze, phantom, wind  
+⇔  
+𒍣𒆥𒄣   zpi-qi-qu => speak “wind” ??  
 
-𒊭𒊒 	ša-ru
-𒊭𒊒 	wind (… copious, rich, to slander, wealthy)
+𒊭𒊒 	ša-ru  
+𒊭𒊒 	wind (… copious, rich, to slander, wealthy)  
 
-𒊬𒈤𒋗𒋾 	šar meḫ šu-ti
-𒊬𒈤𒋗𒋾 	south wind
+𒊬𒈤𒋗𒋾 	šar meḫ šu-ti  
+𒊬𒈤𒋗𒋾 	south wind  
 
-𒈠𒇷𒇻 	ma-li-lu
-𒈠𒇷𒇻 	a wind instrument, phps. pipe
+𒈠𒇷𒇻 	ma-li-lu  
+𒈠𒇷𒇻 	a wind instrument, phps. pipe  
 
-𒀊 AB «open» : “window”
+𒀊 AB «open» : “window”  
 
-𒀊𒌅 	ap-tu apertūra +++
-𒀊𒌅 	(window) opening, ouverture  <> GIŠ lu-ut-ta-a-us luttāi window
+𒀊𒌅 	ap-tu apertūra +++  
+𒀊𒌅 	(window) opening, ouverture  ⇔ GIŠ lu-ut-ta-a-us luttāi window  

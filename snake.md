@@ -18,8 +18,8 @@
 𓈖 𓆑 𓄿 𓆑||creep|>near>nahen < naha=snake! schleichen<Schlei+++ q.e.d.  
 
 # 𒉌 Nagezahn  
-𒉌𒋝  ni-šik | bite | 𐎐𐎘𐎋 nṯk @ Natter > नाग nāgá 
-𒉌𒋝  ni-šik | bite | נגס nagás “bite” => snake causative
+𒉌𒋝  ni-šik | bite | 𐎐𐎘𐎋 nṯk @ Natter > नाग nāgá  
+𒉌𒋝  ni-šik | bite | נגס nagás “bite” => snake causative  
 
 𓅜 𓏏 𓆘 | uraeus-serpent  
 𓅜 𓐍 𓏏 𓆘 | uraes-serpent | ⇔ 𓊃 𓂋 𓏏 𓆘  curt [[KUR]]  

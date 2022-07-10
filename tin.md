@@ -4,8 +4,8 @@ Bronzen alloys developed slowly and gradually by first selecting harder [[copper
 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] ⇔ stern  
 𒀭𒈾 ᴰna tina “tin” < ⲑⲣⲁⲛ ! ⇔ DINGIR dinar?  
 
-𒀭𒈾𒆪 	an-na-ku ≠ Nickel
-𒀭𒈾𒆪 	lead, tin
+𒀭𒈾𒆪 	an-na-ku ≠ Nickel  
+𒀭𒈾𒆪 	lead, tin  
 
 Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [[𒋾]] since ancient times.  
 

@@ -1,4 +1,4 @@
-# complement [[determinant]]s
+# complement [[determinant]]s  
 
 Words are often spelled out with different readings to the determinant:  
 
@@ -10,8 +10,8 @@ Words are often spelled out with different readings to the determinant:
 
 𓃀 𓅡 𓄿 𓎛 𓂺 phallus, penis 𓂸  ⇔ [[phoenix]] 𓅡  
 
-𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | shoulder (blade) | ⲙⲟⲩⲧ moⲩt  ( ⲟ ⋍ σ ) ⋍ 
-𓄡 𓈎 𓇋 𓇋 𓄹 			| shoulder (blade)  |
+𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | shoulder (blade) | ⲙⲟⲩⲧ moⲩt  ( ⲟ ⋍ σ ) ⋍  
+𓄡 𓈎 𓇋 𓇋 𓄹 			| shoulder (blade)  |  
 
 [[𓍜]]  (shoulder) blade 𒁍𒁺 	pu-du •[[blade]]  
 [[𓍜]]  shoulder (blade) 𒁍𒁺 	pu-du плечо plečo плешка pleška épaule spatule s[[part]]  
@@ -19,9 +19,9 @@ Words are often spelled out with different readings to the determinant:
 The complement reading of 𓈎 𓍜 can be inferred:  
 𓈎 𓂝 𓎛 𓂢 𓄹 | elbow, arm, shoulder |  
 
-# very strong Aᵐ M [[complement]] dialectic
+# very strong Aᵐ M [[complement]] dialectic  
 𒀉𒄣𒊒 •šōb-qu-ru ⋍  Schöpfkelle  “spoon” < ϣⲱⲃ šōbᵒⁿ  
 𒀉𒄣𒊒    ᵐ-qu-ru ⇔ مغرفة mḡarfa  “spoon”  чӏакъв č'aq'w  
 
 
-𓆈 ⇔ 𓆊
+𓆈 ⇔ 𓆊  
