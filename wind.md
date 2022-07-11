@@ -5,6 +5,13 @@
 𓋁 𓃀 𓏏 𓊡     the east wind  
 𓋁 𓊡 𓏏 | the east wind | le Vente @ [[Levante]]  
 
+
+𒅒 wind rose ⇔  
+𒅎 ᵡINM ἄνεμος ánemos “wind, breeze” 
+𒅎 ᵡIMᶥ քամի kʿami  wind  
+
+
+
 Wind strong Romance / Germanic root  
 
 𓊡[[𓏲]] ventᵘˢ [[wind]] < પવન pavan पवन pavana [[PAN]](gale) @ [[PUNT]] bend  
@@ -152,3 +159,6 @@ KUR
 
 𒀊𒌅 	ap-tu apertūra +++  
 𒀊𒌅 	(window) opening, ouverture  ⇔ GIŠ lu-ut-ta-a-us luttāi window  
+
+𒊏𒈠𒉡 	ra-ma-nu <> ʳāñme <> 𒅎 ᵡINM ἄνεμος ánemos, “wind, breeze”
+𒊏𒈠𒉡 	self

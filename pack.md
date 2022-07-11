@@ -1,6 +1,6 @@
-# pack  
+# pack
 
-box pack pa̍k ⇔ bangs bing [[bind]]  
+[[back]] => pack pa̍k box ⇔ bangs bing [[bind]]  
 
 Strong PIE root  
 

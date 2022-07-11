@@ -17,7 +17,7 @@ Three near perfect matches for “axe”
 4. 𓃀 𓈔 bárd beil  
 
 
-# [[part]] [[beat]]  
+# [[part]] [[beat]]
 𒉻𒊒 	pat-ru  
 𒉻𒊒 	dagger, sword  
 ⇔  

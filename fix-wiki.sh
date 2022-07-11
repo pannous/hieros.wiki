@@ -6,6 +6,8 @@ for f in `ls *.md`; do
  sed -i 's/<>/⇔/g' $f
  sed -i 's/<-/⇦/g' $f
  sed -i 's/->/⇨/g' $f
+ sed -i 's/QED/☑/g' $f
+ sed -i 's/\^2/²/g' $f
  sed -i 's/~/⋍/g' $f
  sed -i 's/^  $//' $f
  sed -i 's/-⇨/-->/g' $f

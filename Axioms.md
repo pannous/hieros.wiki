@@ -9,6 +9,8 @@ General historical axioms
 * *Independent* innovations are very rare / unlikely :  
 * If a technology appears almost simultaneously in two different locations, it has one source  
 
+# DO NOT BREAK WORDS INTO components! Examples: [[Lapis]] [[chariot]]
+
 Linguistic axioms  
 * There is a high (but not perfect) correlation between languages and genes  
 * Paleogenetic and modern data will yield hints towards language developments.  

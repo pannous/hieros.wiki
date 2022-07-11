@@ -95,3 +95,8 @@ Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or
 𓇗 šam-mu : Music  
 
 kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic  
+
+𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ <> कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse
+
+# RE prefix indicating reading direction vs [[µ]] ?
+𒊏𒈠𒆪   ra-ma-ku kumbah “wash” 
