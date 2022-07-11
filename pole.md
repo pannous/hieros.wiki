@@ -2,7 +2,7 @@ pole ⇔ [[post]] pillar 𓉶 𓉺 𓎨
 
 [[𓌇]] [[𓉻]] [[𓉼]] [[𓇅]]  [[𓇕]] 𓌣 [[𓍋]] [[𓌢]]  
 
-[[𓏱]] [[𓍡]] [[𓉽]] Marterpfahl  
+[[𓏱]] [[𓍡]] [[𓉽]] [[𓌃]] 𒄷𒄭𒌅 mut-tu Mast® Marterpfahl  
 
 [[𓌢]] [[𒋀]] šeš sister, geschwist  
 
@@ -63,3 +63,8 @@ bipolar [[bear]]
 𒋻𒆰𒇻 	pole, wooden post  
 
 DIM	|	[[𒁴]]  | [[sym]]:knot, pole, plant?  
+
+
+𓌃 𒄷𒄭𒌅 	mut-tu Mast®
+𓌃 𒄷𒄭𒌅 	mut-tu “a pole” Marterpfahl?  
+𓌃 𒈬𒁺𒇻 	mu-du-lu “a pole” <> ma.tall?

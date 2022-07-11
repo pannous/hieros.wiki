@@ -15,3 +15,5 @@ Examples are very numerous:
 [[𓏳]] ⋍ [[山]]  
 
 In general, whenever one encounters a near eastern word with 'l' it should be checked whether there exist a corresponding PIE word with 'n'.  
+
+𒈛 naḫ •net <> luḫ •Loch [[NL]] switch!

@@ -1,3 +1,9 @@
+[[𓌃]] mot
+
+𓌃 𒄷𒄭𒌅   mut-tu Mast®
+𓌃 𒄷𒄭𒌅   mut-tu “a pole” Marterpfahl?  
+𓌃 𒈬𒁺𒇻   mu-du-lu “a pole” <> ma.tall?
+
 [𓌶](𓌶)  
   MASTENTE: '𓅰',  
   MASTERN: '𓌳',  
@@ -10,3 +16,4 @@
 𒀀𒅘 a-naĝ "drink" #maštû  
 
 𓍅 maß,mass,mesh[ur]𓊵  Mast𓍅𓆱 -μός -mos 𐀔 𓍆  
+

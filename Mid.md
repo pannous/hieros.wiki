@@ -8,3 +8,9 @@
 𒇷𒈪𒌅 	li-mi-tu limit “enclosure” 𓇥 𓂋  
 
 [[𒌙]] ma.utu mouth / [[middle]] moon 𒌗 / month 𒌘  
+
+
+
+mənt => met meat mit mutual [[mid]]  
+𒊑𒈬𒌅 	ri-mu-tu “gift” •remūta remittance … 𐌼𐌰𐌹𐌸𐌼𐍃 maiþms mathom mūtare (“to change, exchange, barter”) <> remorsel
+𒊑𒈬𒌅 	ri-mu-tu  𐎎𐎉𐎃 mṭḫ מַתָּנָה mataná 𐌼𐌰𐌹𐌸𐌼𐍃 “gift”  gift, present

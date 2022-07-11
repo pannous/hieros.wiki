@@ -136,3 +136,11 @@ U18	𓍆	measure		pick in basin
 ϫⲁⲡⲓϫⲓ , ϫⲁⲫⲓϫⲓ , ϫⲁⲡⲁϫⲓ 	 	mfa dry measure  
 ϫⲁⲫⲓϫⲓ ↔ ϫⲁⲡⲓϫⲓ 	 a dry measure  
 ϫⲱⲟⲩⲛⲓ 	 	f. hair cloth, sacking,sack; (as measure) sackful  
+
+
+𒈬𒊓𒊒   mu-sa-ru ma.scrit
+𒈬𒊓𒊒   mu-sa-ru •ma-ka-ru mark
+𒈬𒊓𒊒   mu-sa-ru •ma-ka-ru մակագրություն makagrutʿyun “inscription”
+𒈬𒊓𒊒   muⁿsa-ru <> mention memorial
+𒈬𒊓𒊒   mu-sa-ru <> [[measure]] mark
+𒈬𒊓𒊒   inscription
