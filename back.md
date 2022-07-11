@@ -1,3 +1,10 @@
+pack < prak? > rack
+back < prak? > rück
+
+Brücke bridge QED
+
+
+
 ⲫⲁϩⲟⲩ back, behind, backward, past  
 
 back baya @ [[Hausa]]  
@@ -9,7 +16,7 @@ back baya @ [[Hausa]]
 𓋴 𓐠 𓂋 𓏘 zurück! ზურგი zurgi=back #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
 
 back => [[pack]]
-rücken => festrücken [rig](bind) => [[ride]] 
+rücken => festrücken 𒊑𒆧 ri-kis: rack [rig](bind) => [[ride]] 
 zurgi ზურგი => festzurren
 
 𒁍𒄣 	pu-qu •[[back]] Bug @ bock  

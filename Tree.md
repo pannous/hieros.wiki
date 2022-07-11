@@ -1,5 +1,7 @@
 𓋴𓆭 GIŠ 𒄑 > 𓋴𓆭 ash Esche 𒀀𒋗𒄷 	a-šu-ḫu espe ⇔ spear  
 
+𒋫𒊒 ta-ru tree, wood 
+
 𓆭 ⋍ 𓏏 [[tree]] in  
 𓇋 𓈙 𓂧 𓆭 =  
 𓇋 𓈙 𓂧 𓏏 Ast  
@@ -29,7 +31,7 @@
 𓋴𓆭 ssəžžāŧ < taddagt ?  
 𓋴𓆭 asklu < axlijj ?  
 
-# Tree  
+# Tree
 𒌁 TIR/TER tree(s)  
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  

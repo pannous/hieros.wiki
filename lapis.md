@@ -46,3 +46,5 @@ Lapis is the Latin word for "stone" and lazulī is the genitive form of the Medi
 𒊌 𒉡  uq-nu | lapis lazuli | < •aquarny > asurⁿ <> azureⁿ blue  (see 𒊌 for R component)
 𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  𒂟 𒍝 𒆳  NA4.ZA.GÌN 
 
+𒄷𒆷𒇻   ḫu-la-lu
+𒄷𒆷𒇻   a valuable stone

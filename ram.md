@@ -10,6 +10,10 @@
 𒆸𒌅  rim-tu  
 𒆸𒌅  wild cow  
 
+𒊑𒈬  ri-mu ram
+𒊑𒈬  wild bull
+
+Rind
 
 𒉺 paʳ ⇔ 𒁍 púʳ  
 𒉺𒅁𒉺𒊒  šap-pa-ru Schafbulle 𒁍 púʳ par פר 𒀠𒁍  

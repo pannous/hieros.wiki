@@ -1,4 +1,4 @@
-[[𓈘]] rod = river in Persian  
+[[𓈘]] rod = river in Persian 𒊏𒌅 ra-ṭu  water-channel
 [[𓈐]] road 𓍯𓏏𓈐  
 [[𓏱]] rod ⇔ rott in 𓅓𓏱𓏏 Mwrt murder ⇔ marode  
 

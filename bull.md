@@ -39,4 +39,8 @@ Complete reduction in alphabets
 𒁍𒇻 	bu-lu  animals, livestock ⇔ poly  
 
 
+𒊑𒈬 	ri-mu [[ram]]
+𒊑𒈬 	wild bull
+
 βυρσοδέψης bursodépsēs Färber / Gerber!  
+

@@ -1,3 +1,6 @@
+
+𒋼𒄷 	ṭe-ḫuⁿ adjacent 
+
 𓏏 𓎡 𓈖 𓂻 | be near, approach, draw near, attack (someone), border (on) |  
 𓏏 𓎡 𓈖 𓂻 | be near | •takan/dakan dakat@Malay ជិត cɨt •ankit reverse next onkos@Celt  
 𓏏 𓎡 𓈖 𓂻 | be near | ᵈyakın @Turk < *daka- “follow” QED  

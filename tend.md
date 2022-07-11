@@ -1,5 +1,6 @@
 hold, lead ⇔ ziehen 𐍄𐌹𐌿𐌷𐌰𐌽 [[tie]] ⇔ set ⇔ [[take]] trag drag draw  
 
+
 𓍼  
 𓎁  
 
@@ -33,3 +34,7 @@ hold, lead ⇔ ziehen 𐍄𐌹𐌿𐌷𐌰𐌽 [[tie]] ⇔ set ⇔ [[take]] trag
 𐌰𐌽𐌳𐍄𐌹𐌻𐍉𐌽	enttιlen	anti-tιle	handlen, anteilen!	hold,devoted,accept  
 
 𐌰𐌹𐍂𐌶𐌾𐌰𐌽	aιrzɕen	aιrshe	⋍urge	delude,mislead  
+
+
+𒋫𒈠𒄷 	ta-ma-ḫu
+𒋫𒈠𒄷 	to grasp

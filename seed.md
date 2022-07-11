@@ -76,3 +76,7 @@ saama (“to receive”) → saak (“yield”) Uralic
 𒆤𒇻 	cress? seed  
 𒆤𒇻 	kit-lu seed(ler)  
 
+
+𒊑𒄷𒌅 	ri-ḫu-tu <> বীর্য birjô
+𒊑𒄷𒌅 	ri-ḫu-tu  <>  शुक्राणु śukrāṇu זרעון zir'on זֶרַע zéra‛
+𒊑𒄷𒌅 	progeny, sperm

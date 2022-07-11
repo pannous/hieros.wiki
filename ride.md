@@ -27,3 +27,15 @@ ride <> reçeᵇ <> ridge rigga (“to rig a horse”) <> [[right]] ?
 <>
 𒊏𒅗𒁍 	ra-ka-bu reçe <> ride
 𒊏𒅗𒁍 	mount, to ride
+
+
+𒊑𒄣 	ri-qu rig ~ ride
+𒊑𒄣 	go far off, to be distant
+<>
+𒊑𒁺 	re-du ride > lead
+𒊑𒁺 	drive, lead, to accompany
+
+𒊑𒁺 	re-du rider
+𒊑𒁺 	soldier
+
+𒊑𒆧 ri-kis: rack, assembly  √ rig

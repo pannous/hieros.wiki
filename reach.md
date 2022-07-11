@@ -8,3 +8,7 @@
 𓂞 don / djin ⋍ 及 jí  
 
 𓂠  
+
+
+𒊏𒋗 	ra-šu rich, reach, rejoice
+𒊏𒋗 	celebration, get, rejoicing, rich, to acquire

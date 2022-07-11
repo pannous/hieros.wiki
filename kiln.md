@@ -1,4 +1,4 @@
-# kiln  
+# kiln
 
 
 
@@ -45,3 +45,7 @@ kiln (for lime or bitumen)
     → Persian: کرس (kirs)  
 
 çirs'pe / çrwp “Krupp” ϭⲣⲱⲡ  “oven”     Schrupp Schuppen  
+
+
+𒊑𒁺𒊭𒆧𒃰𒋼  re-du ša kiš-kat-te
+𒊑𒁺𒊭𒆧𒃰𒋼  remove from the kiln???
