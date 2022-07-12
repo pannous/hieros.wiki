@@ -1,3 +1,4 @@
+𓏱 mortal
 [𓏏](𓏏) Letter Del/Tal Δ  
 𓏏 -ta Feminine suffix -etha -essa -ess (prince⇨princess)  
 𓏏𓆇 Thei Feminine suffix Godd**ess**  

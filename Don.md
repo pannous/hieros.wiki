@@ -48,3 +48,4 @@ Ingulz : Anglo-Saxon homeland
 
 tangār 𒁮𒃼 tamkārum 𒌓𒅗𒊒 	tam-ka-ru | merchant | تاجر tāgir  
 
+𓇓 𓏏 𓈖 sultan < šartan < [[shar]][[don]] < [[zar]][[don]] <> 𐌸𐌹𐌿𐌳𐌰𐌽 þiudan

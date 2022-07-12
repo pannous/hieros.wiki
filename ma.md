@@ -179,6 +179,10 @@ měi 每 vs 没 meí 末 mò
 sunset | مَغْرِب maḡrib = غُرُوب ḡurūb  
 
 
+𓎛 𓈖 𓎡 𓏏 𓋳 | bed | #ⲉⲛⲕⲟⲧ 𓎛night ཉལ་ཁྲི nyal khri ᎦᏂᏟ ganitli Nacht…Tuch? NA2 [[𒈿]] [[nest]]?  
+𓈖 𓌰 𓅓 𓂝 𓁀 #ⲉⲛⲕⲟⲧ.[[ma]] sleep
+
+
 
 𓅓  𓆑 𓂓 𓏏 𓈓       | turquoise | ma.qvrkarthe ⇔ 𓂓 𓏏 𓈓 Quartz  
 𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | al çurquith.ma 𓏏 𓈓 𓅓 𓄿 [[tum]]  

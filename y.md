@@ -3,6 +3,8 @@
 yà 亚 业 yè  
 -y < [[ty]]  
 -y < ig < lig < like > lich  
+y ⋍ λ (ii⋍ll in Lloret, [[child]] )  
+
 支丫 zhiYa zweiGe  
 
 य [[y]] < ğ < g  
@@ -11,7 +13,7 @@ yà 亚 业 yè
 
 y < 𐎊 < 𓐍 𓎛  
 
-y ⋍ λ (ii⋍ll in Lloret, [[child]] )  
+
 
 Ⲯ 	ⲯ 	700 	Epsi 	Ψ, ψ psi vs Ypsilon  
 𐰱	IC *YPC Ypsilon psi  

@@ -68,3 +68,9 @@ maybe [Aratta](https://en.wikipedia.org/wiki/Aratta) ⇔ [[Jiroft]] ?
 
 Mehrgarh ≠ Mecca   The Quran refers to the city as Makkah in Surah Al Imran (3), verse 96,  
 "Indeed the first House [of worship], established for mankind was that at Makkah..." – Quran 3:96  
+
+𒈥𒅆𒌅   mar-ši-tu “livestock” 𓅓 𓂋 𓏤 𓄏 𓄙 𓆄 𓆠 | livestock
+𒈥𒅆𒌅   mar-ši-tu меншік menşik 𓏠 𓈖 𓃒 (RN) “livestock, property” <>
+𒈥𒅆𒌅   mar-ši-tu •marǧ™ majetek  “property” @ market! <> 
+𒈥𒅆𒌅   mar-ši-tu •marǧ™ مُلْك mulk “property” мүлік mülik ملک melk
+𒈥𒅆𒌅   livestock, possessions, property

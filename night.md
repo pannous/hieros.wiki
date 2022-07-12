@@ -42,3 +42,9 @@ dare = dark night @ Hausa
 𓈖 𓍇 𓏌 𓏲 𓀔 | inert | √not  
 𓈖 𓈖 𓇋 𓇋 𓏲 𓀉 𓀀 𓏥 | inert ones (the Dead) | ⋍inert 𓁀 @ night  
 
+
+𒈠𒈛𒌅 	ma-naḫ-tu µnacht umnächtigung
+𒈠𒈛𒌅 	fatigue, weariness
+=>
+𒈠𒈛𒌅 	ma-naḫ-tu µnacht umnächtigung
+𒈠𒈛𒌅 	toil, work

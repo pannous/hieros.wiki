@@ -16,9 +16,10 @@ You can enter and search those signs with the online [Keyboard/Dictionary](http:
 
 [wikipedia](https://en.wikipedia.org/wiki/List_of_hieroglyphs)  
 
-[signs with meaning](https://mjn.host.cs.st-andrews.ac.uk/egyptian/unicode/index.html)  
-[all signs](http://rhbarnhart.net/Aegyptus_character_list.html)  
-[private unicode table](gardiner-all)  
+[common signs in unicode block][gardiner-block]
+[common signs with meaning](https://mjn.host.cs.st-andrews.ac.uk/egyptian/unicode/tablemain.html)
+[all signs on web page](http://rhbarnhart.net/Aegyptus_character_list.html)  
+[all known gardiner signs in extended unicode block][gardiner-all]
 
 Ga.|sign|see|comment  
 ---|--|--|--  

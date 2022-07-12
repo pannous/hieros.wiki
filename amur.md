@@ -4,13 +4,14 @@ Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר má'ger möger ⇔ [[
 
 [[𓌹]] [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]]  
 
-𒈥 mar = 𓌻 amore  
+𒈥 mar = 𓌻 amore 𒈠𒉿𒊒 	ma-ya-ru mayaru	مِحْرَاث  miḥrāṯ 
 𒈥 mar = 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 [[𓃗]][[𓌝]] ⇔ amicare  
 
 𓌸𓂋 𒀠𒇻 	al-lu 	hoe, pickaxe  
 
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]] > [[care]]  
 [𓌸](𓌸) Hammer [𓍁](𓍁) Hoe#mer merit, مِحْرَاث miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
+𓌸 Hebel 𓉔 𓃀 𓍁 => l'Hiebe / la Hebe = Liebe / love
 𓌸 Hebel  أَحَبَّ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love  
 𓌸 Hacke 𓌸𓂋 [[ha]][q̇war](https://en.wiktionary.org/wiki/%E1%83%A1%E1%83%98%E1%83%A7%E1%83%A3%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98) < ፍቅር fəḳr affection  
 𓌸 Hacke ma.hacken [mögen](moye) 𓌸 מעדר má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. ♡  

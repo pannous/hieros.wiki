@@ -1,3 +1,9 @@
+Duplication of signs and letters very often have special orthographic meaning:
+
+ГГ = NG in [[gothic]]
+ll = [[y]] in Lloret 
+…
+
 True duplication via [[𓏮]]  ([[𓅱]]𓏮 how  yaya@[[Hausa]])  
 
 True reduplication appears in languages and is different from orthographic duplication discussed here.  
@@ -28,6 +34,13 @@ somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :
 𓅓 𓏮 𓈓 =  
 𓅓 𓏏 𓂺 𓅱 𓏏  
 QED  
+
+𓃀 𓂝 𓃀 𓂝 𓏜 | drink | bebér  
+𓃀 𓂝 𓃀 𓂝 𓀢 | drink | bebér bibo@Lat ++++  
+𓃀 𓂝 𓃀 𓂝 𓈗 | drink | boire [[duplication]]  
+
+𒆗𒆗𒌅 	lap-lap-tu 𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb <> λmb ) QED [[doubling]]
+
 
 𒋢𒂡𒂡 /šeršer/ שַׁרְשְׁרָה šaršərā  “chains” @ Kerker  
 𒉠𒂡𒂡 /šeršerratu/, “chains”  𐎌𐎌𐎗𐎚 ššrt ܫܝܫܠܬܐ šēšaltā  շղթայ šłtʿay  

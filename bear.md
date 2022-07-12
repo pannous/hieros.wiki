@@ -1,4 +1,4 @@
-# bear  
+# bear
 
 1. burden  
 
@@ -48,7 +48,7 @@ Arapaho: wox = Bär ⋍ Fox
 та̄лл (tāll) = Bär ⋍ Fox  
 Räuber = lion/fox ⋍ Bär  
 
-Hittite: 𒄯𒁖𒂵𒀸 c (ḫartakkaš) > hartz  
+Hittite: 𒄯𒁖𒂵𒀸 ᵖḫartakkaš > hartz  
 ἄρκτος f (árktos) !!!! >>>  
 Aromanian: ursâ  
 Asturian: osu (ast)  
@@ -56,7 +56,7 @@ Akkadian: 𒊍 (asu)
 Armenian: արջ (hy) (arǰ) ⋍ Arian=Lion ƒ <  
 Ladin: lors  ⇔ URS / LUX (>>>)  
 
-Bär ⇔  
+# Bär ⇔
 бёрю (börü) пӱӱр (püür) = wolf  
 भेड़िया (hi) bheṛiyā = wolf  
 борз borz = wolf  
@@ -64,6 +64,14 @@ varg = wolf
 valgh  
 wolgh  
 wolf  
+
+# µbär => mar…
+𒈥𒄖 	mar-gu •marka ме́чка méčka мышъэ məŝă мафа мядзве́дзь амшә умӄа umqa 
+𒈥𒄖 	mar-gu µ.ἄρκος µ.árkos 𒄯𒁖𒂵𒀸 µḫartakkaš µ.ἄρκτος 
+𒈥𒄖 	mar-gu ຫມີ mī gấu
+𒈥𒄖 	mar-gu 馬金 | 金馬 kuma 熊 くま クマ kuma 곰 gom  reverse
+𒈥𒄖 	mar-gu medo mèdved PSM
+𒈥𒄖 	bear
 
 Lithuanian: lokys=bear lykos=wolf  
 Latvian: lācis (lv) ⇔ Luchs  
