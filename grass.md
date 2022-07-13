@@ -1,4 +1,4 @@
-# grass  
+# grass
 
 𒃻 [[𓆰]] GAR [[grass]] ⇔ gerste 𓌽 ঘাস ghaś gesh حَشِيش ḥašīš hashish  
 

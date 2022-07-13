@@ -66,4 +66,4 @@
 
 ⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞ half bruch brüche fractions rationals 1/ 1/2 1/3 2/3 3/4  
 
-𒉌𒋝 	ni-šik | bite | δάκνω dáknō  डसना ḍasnā permutated  ( [[𒌨]]𒌆 TÚG ⋍ dog 𓃡 ) ⇔ suck ! +++  
+𒉌𒋝 	ni-šik | bite | δάκνω dáknō  डसना ḍasnā permuted  ( [[𒌨]]𒌆 TÚG ⋍ dog 𓃡 ) ⇔ suck ! +++  

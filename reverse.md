@@ -1,11 +1,11 @@
 Todo: merge [[RTL]] [[right-to-left]] [[mirrored]] rotated [reverse](reverse)d  
 
 
-[Wanderwords](wanderwords) and Kulturwords often exhibit extended matches with permutated consonants.  
+[Wanderwords](wanderwords) and Kulturwords often exhibit extended matches with permuted consonants.  
 While permutations themselves can simply be genetic mutations of words, something deeper seems to go on.  
  One reason for perfectly reversed orthography might be that during the foundation period of writing the reading order of phrases and compound signs was not set in stone. Between cultures there might have been confusion between left to right and [right to left](right-to-left) readings.  
 
-See rotated / [[permutated]] words  
+See rotated / [[permuted]] words  
 
 door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃  
 𓂋 𓅱 𓏏 𓊀 | door | • 𓊀 𓏏 𓅱 𓂋 [[door]]  

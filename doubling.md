@@ -39,7 +39,8 @@ QED
 𓃀 𓂝 𓃀 𓂝 𓀢 | drink | bebér bibo@Lat ++++  
 𓃀 𓂝 𓃀 𓂝 𓈗 | drink | boire [[duplication]]  
 
-𒆗𒆗𒌅 	lap-lap-tu 𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb <> λmb ) QED [[doubling]]
+ 
+𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb <> λmb limb 𓃀 jamb  ) <> 𒆗𒆗𒌅 	lap-lap-tu !
 
 
 𒋢𒂡𒂡 /šeršer/ שַׁרְשְׁרָה šaršərā  “chains” @ Kerker  

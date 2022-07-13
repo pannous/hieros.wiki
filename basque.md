@@ -19,7 +19,7 @@ fluent s, 𓏏=>ø, 𓋴=>z, 𓇋=>h, 𓎛=>L,la,al,a,ø! 𓊪=>p/b,  𓂋=>os (
 𓂧 𓃀 𓄏 |  horn | adar  
 𓂝 𓃀 𓄏 𓏤  | horn | adar   pod=>d  
 𓃀 𓋴 𓇋 𓇋 𓏏 𓏥 | tail | buztan Bürzel Buschel  
-𓈙 𓂋 𓏏 𓂉 𓄹 | nose | sudur 𓈙 𓏏 𓂋 𓂉 𓄹 [[permutated]]  
+𓈙 𓂋 𓏏 𓂉 𓄹 | nose | sudur 𓈙 𓏏 𓂋 𓂉 𓄹 [[permuted]]  
 𓇋 𓋴 𓐎 | guts | heste   ⇔ 𓄤 𓂋 𓏏 tripa reverse  
 𓊪 𓊃 𓂧 | back | bizkar  
 𓊪 𓋴 𓆓 𓄪 | back | bizkar  

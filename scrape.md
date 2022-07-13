@@ -11,7 +11,7 @@ scrape ⇔ [[𓆣]] scarab [[shape]] [[create]]
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | škrábat@Czech  greter  
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | kratzen, schaben, scharren, schrammen  
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | ξύω !  
-𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | raspar raspeln [[permutated]]  
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | raspar raspeln [[permuted]]  
 
 𒂵𒊏𒁍 	ga-ra-bu gerb@Irish “scab”  
 𒂵𒊏𒁍 	scab, mange (Wundschorf) > graph  κρούστα Kruste hrúður גלד grut grate > geled  
