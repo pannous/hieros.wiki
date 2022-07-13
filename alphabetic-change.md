@@ -55,7 +55,9 @@ Candidates for such fundamental shifts in mapping characters to sounds are:
 [[ա]] ˢa/ᵟa > a  
 [[ե]] ˢj/ᶜj/ᵗʰ > j  ( ե ⋍ tj)  
 [[ո]] [[𐌿]] ⋍ vu > vɔ/ɔ (ok որոշ = vɔˈɾɔʃ)  
-[[α]] pha>a  
+[[ו]] v/u
+[[𐌰]] V/A > ᵛA > A 
+[[α]] pha > a  
 [[y]] γ /ʒ/ > y  
 [[𐍅]] γʳ > ᵞv > v  
 [[ⲩ]] γʳ > ᵞu > u  

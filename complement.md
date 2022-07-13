@@ -1,4 +1,4 @@
-# complement [[determinant]]s  
+# complement [[determinant]]s
 
 Words are often spelled out with different readings to the determinant:  
 
@@ -19,9 +19,17 @@ Words are often spelled out with different readings to the determinant:
 The complement reading of 𓈎 𓍜 can be inferred:  
 𓈎 𓂝 𓎛 𓂢 𓄹 | elbow, arm, shoulder |  
 
-# very strong Aᵐ M [[complement]] dialectic  
+# very strong Aᵐ M [[complement]] dialectic
 𒀉𒄣𒊒 •šōb-qu-ru ⋍  Schöpfkelle  “spoon” < ϣⲱⲃ šōbᵒⁿ  
 𒀉𒄣𒊒    ᵐ-qu-ru ⇔ مغرفة mḡarfa  “spoon”  чӏакъв č'aq'w  
 
 
 𓆈 ⇔ 𓆊  
+
+
+# breaking forced associations
+in times when syllabic signs and the letters of the alphabet where not abstract but defined through their ( [[rebus]] ) root, naturally all words using those signs became strongly associated. This was sometimes alleviated through [[complement]] orthograpyh:
+
+Some words especially in later times seem to be spelled out explicitly with breaking boundaries.
+Made up example:
+remind => rem + ind

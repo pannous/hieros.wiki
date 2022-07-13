@@ -40,3 +40,9 @@ This distinction is lost and reintroduced in the following adjusted forms for �
 [[contra]][[st]] vs [[con]]trast 𓈎 𓋴 𓌟   (reanalysis)  
 
 ⇔ krakeelen quarrel ≠ crack  
+
+# nut
+
+# stone
+
+# bone

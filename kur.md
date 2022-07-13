@@ -390,3 +390,7 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 𒄿𒆪  field, a measure of area, ditch, dyke  
 
 çukur çal چاله čâle കുഴി kuḻi Kuhle hole “pit” Grube •Gurber  
+
+
+𒆠𒊒  ki-ru court  orchard, (fruit) plantation
+𒆠𒊒  ki-ru kiln کوره kure քուրա kʿura քուրայ kʿuray горн gorn kohó horno caldera “kiln” <> cairn <> cook

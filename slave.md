@@ -169,3 +169,7 @@ Greek coine:
 
 𒉺𒅁𒊒 	šap-ru servant (in high regard)  
 𒉺𒅁𒊒 	a temple official, thigh  
+
+
+𒆠𒆳𒌅 	ki-nat-tu
+𒆠𒆳𒌅 	employee, menial

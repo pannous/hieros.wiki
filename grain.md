@@ -28,3 +28,12 @@ Dagan 𒀭𒁕[[𒃶]] Deo Grain, GAN, KAN ḫé 𒃶
 
 𒅗𒊑 𒋾 𒇷 	ka-re ti-li grain tell 𓏏  
 𒅗𒊑𒋾𒇷 	a grain-heap  
+
+# Roggen
+𒉿𒈛𒄷 	ya-raḫ-ḫu
+𒉿𒈛𒄷 	a kind of good quality grain
+
+𒀀𒈛𒄷 	a-raḫ-ḫu
+𒀀𒈛𒄷 	granary, storehouse
+
+

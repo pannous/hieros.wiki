@@ -25,3 +25,8 @@
 
 𒀊𒊓𒋢 	ap-sa-su  
 𒀊𒊓𒋢 	(a myth. animal with the body of a cow), (an exotic bovid), sphinx  
+
+
+𒆠𒈤𒄷 	ki-maḫ-ḫu <> kur [[mega]] kurgan قَبْر qabr grave ܩܰܘܪܳܐ qawro
+𒆠𒈤𒄷 	ki-maḫ-ḫu <> 𒈤 𓄂 sphinx !
+𒆠𒈤𒄷 	grave, tomb

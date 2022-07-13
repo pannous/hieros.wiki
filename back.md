@@ -21,3 +21,6 @@ zurgi ზურგი => festzurren
 
 𒁍𒄣 	pu-qu •[[back]] Bug @ bock  
 𒁍𒄣 	cleft, defile, human ‘cleavage’ at rear, of sheep  
+
+
+ⲫⲁϩⲟⲩ phaḫou পাছা pacha buttocks   <> back

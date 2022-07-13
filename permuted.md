@@ -68,3 +68,5 @@ An extended class is permutation
 kernel : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic  
 
 𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 dugyt ⋍ duck™ drake 𓅭 اردک ordak 𓇳𓅭 itik  
+
+𒆠𒈤𒄷 	ki-maḫ-ḫu “tomb” <> መቃብር mäḳabr makaber مقابر maqâbir قَبَرَ qabara “to bury”  permuted

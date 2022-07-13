@@ -1,7 +1,14 @@
 # kiln
 
+𒆠𒊒  ki-ru  کوره kure քուրա kʿura քուրայ kʿuray горн gorn kohó horno caldera “kiln” <> cairn <> cook
+𒆠𒊒  kiln, oven
 
+𒆠𒉡𒉡     ki-nu-nu | brazier | kiln
+𒆠𒉡𒉡     ki-nu-nu 𓂝 𓐍 𓊮 
+𒆠𒉡𒉡     ki-nu-nu πύραυνος pýravnon
+𒆠𒉡𒉡     brazier <> pýravnos √ fire
 
+𓂝 𓐍 𓊮  мангал mangal > مِنْقَل minqal ++++ > μαγκάλι magkáli > Kelle 𓐍 Teller
 
 𓏏 𓍔 | kiln | 𒌋𒌅𒉡  u-tu-nu تون tun @PERS < ϫⲁϩⲛⲓ “oven” [[tech]]ne  
 𓏏 𓍔 𓄿 𓉐 | kiln | therme ⇔ Tűz [[𓍑]] 𓊮  
