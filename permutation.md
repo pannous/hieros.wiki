@@ -1,1 +1,1 @@
-see [[permutated]] letters, signs, syllables, words and semitics  
+see [[permuted]] letters, signs, syllables, words and semitics  

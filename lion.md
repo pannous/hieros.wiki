@@ -1,3 +1,4 @@
+𓄂 𓃭 𓃬 ≠ 𓃮
 [[𒊊]] lābu  
 𒆷𒁍 la-bu Löweⁿ lion  
 𓌳 𓅱 𓃬 лъв ⲗⲁⲃⲟ ( 𓌳 ל Lamed )  

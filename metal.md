@@ -63,6 +63,7 @@ ORE3 𓃋
 
 # silver
 [[𒆬]][[𒌓]] KÙ.BABBAR Silber ብሩር bərur  
+𒆜𒁍 	kas-pu <> 𓐍 𓋴 𓋞
 𒆬𒌓 kaspum  
 𓋠 silver, money  
 𓌈 𓋞 𓈓 | silver, money | bạc bai.jin 白銀 백은 (baegeun) ብሩር bərur  
