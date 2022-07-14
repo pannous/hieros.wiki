@@ -99,4 +99,7 @@ Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσι�
 
 𒁺 	RE₆ red?-speckled stone
 
+𒁍𒉌 buʳ-ni burning brightening  <>
+𒊓𒊏𒁍 	sa-ra-puʳ dye (red), fire, to burn
+
 QED  

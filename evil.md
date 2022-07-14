@@ -34,3 +34,5 @@ Estonian: paha
 
 𒀉𒅆𒌨   a2-hulu "malice"  
 𒀉𒄾𒅅  a2-hul-ĝal2 𒀉𒄷𒌌𒅅 a2-hu-ul-ĝal2  "mistreatment"  
+
+

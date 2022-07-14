@@ -1,5 +1,4 @@
-[𓄲](𓄲)  
-
+[𓄲](𓄲)  دَارَ dāra dreh turn taviri 돌다 dolda točit 
 [[𓍍]] drill  
 [𓈅](𓈅)  
 [[𓈄]] [[turn]]  #trn tongue of land ⇔ trenn ⇔  [[terrain]] 𓇾  

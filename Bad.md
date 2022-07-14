@@ -22,6 +22,10 @@ see [[Bad-Linguistics]]
 𓃀 𓏏 𓍔 𓏴 𓅪 | wrong, crime | BAD…  
 𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | ɸowtus fuath fuathaich ⇔ fear PIE *pew ᵖodiar ōdī hate  
 
+
+𒀀𒁀𒌅𒊭𒄿𒉌 	a'batu ša ini
+𒀀𒁀𒌅𒊭𒄿𒉌 	bad, malodorous
+
 # 𒌋 bad buttom
 𓈋 bad > basal “low”  
 𒌋 •bad > v'et with  
@@ -80,3 +84,19 @@ bad ⇔ ominous abominiation
 ϩⲟⲟⲩ ⇔ ⲟⲟϩ ⲓⲟϩ IOH 𓇋 𓂝 𓎛  
 
 𒁇𒋗 	war-šu 	dirty ⇔ 𒁁𒋗 bad ⇔ [sau](swine) schlecht  
+
+
+# false, wrong
+𒊬𒊒 | false | 	šar-ru
+𒊬𒊒 | false |	šaru ცრუ cru
+𒊬𒊒 | false |  𒊬	šar > սխալ sxal scheel 𓁹 salah غلط ġalat yalan  կեղծ kełc
+𒊓𒊏𒊒 | false | sa-ra-ru <> šar-ru
+𒊓𒊏𒊒 | false | sa-rk-ru שקרי shikrí  (𒊏 rek…)
+𒊓𒊏𒊒 | false | sa-ra-ru s'error
+𒊓𒊏𒊒 | false | sa-ra-ru as¬wahr
+
+𒊬𒌅 	šar-tu •šarat غلط ġalat
+𒊬𒌅 	šar-tu असत्य asatya असत् ásat ᶠásat falsehood Falschheit
+𒊬𒌅 	falsehood
+
+

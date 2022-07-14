@@ -15,5 +15,5 @@
 
 𒌓𒅗𒊒 	mar-ka-ru | merchant 
 
-𒂊𒈨𒊒 	e-me-ru emerge  
-𒂊𒈨𒊒 	to swell  
+𒂊𒈨𒊒 	e-me-ru emerge to swell  
+𒀀𒈠𒊒  a-ma-ru 𒀀𒈠 𒂗 a-ma-ru12  𒂊𒈠𒊒 e-ma-ru… "emergency, flood"  

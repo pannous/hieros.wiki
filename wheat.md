@@ -45,3 +45,7 @@ Arabic has the most unusual form with حِنْطَة ḥinṭa, “wheat” <<< 
 קֶמַח (kémakh) flour (ground cereal grains) קַמְחָא qamḥā “flour” and Arabic قَمْح qamḥ, “wheat”  
 
 𓇬 𓏏 𓀁 𓏐 𓏒 𓏥 | food, fodder | > wheat? > food?  
+
+
+𒊓𒆟𒊒 	sa-ḫir-ru
+𒊓𒆟𒊒 	a net for carrying straw, barley etc.

@@ -1,6 +1,7 @@
 𓋴𓆭 GIŠ 𒄑 > 𓋴𓆭 ash Esche 𒀀𒋗𒄷 	a-šu-ḫu espe ⇔ spear  
 
 𒋫𒊒 ta-ru tree, wood 
+𒀀𒁕𒊒 	a-daru a tree
 
 𓆭 ⋍ 𓏏 [[tree]] in  
 𓇋 𓈙 𓂧 𓆭 =  

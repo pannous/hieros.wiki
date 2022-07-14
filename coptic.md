@@ -17,8 +17,9 @@ e	Ⲉ	ⲉ	5	fEinf	PΕin WEn ε	e [i, e][note 1] ə! dangling I+N ! zB 𓍢 ϢⲈ
 ƒ	Ⲋ	ⲋ	6	So(Ч)	Si(x) Ϛ, ϛ (stigma)	– ƒTH vs QV: ЧϤϥϭ	Fai/Fays 𓆑	phyton VAUW!  σ ƒTH!  Ⲫ	ⲫ	500	Fi  
 g	Ⲍ	ⲍ	7	ϬZēbta	Ζ, ζ	z [z]  'Gji'	↔ Ⲅ	ⲅ	3	Gamma	Γ, γ	g [ɡ]  ⲌⲌ⋍NΓ⋍ng!  
 H	Ⲏ	ⲏ	8	hĒta	Η, η	ē / e [eː] *huηn	 Ϩϩ		Hōri:djhour!  ϢⲎⲦ = cent  N component ? Häuser: Ⲏⲟⲩ  
-;	Ⲑ	ⲑ	9	ieta Thēta	Θ, θ	th / t' [tʰ] circle turn  
-i	Ⲓ	ⲓ	10	zaIn jYotan 	Ιj, ι	i [iː⋍j]  
+h Ϩ ϩ _ Hōri  h [h, ħ] ϩⲟⲟⲩ : hour/heuer/dhaoy/day | PHO:ϩⲓⲟⲙⲉ=παλάμη(palm)  
+;	Ⲑ	ⲑ	9	ᶱjeta Thēta	Θ, θ	th / t' [tʰ]   9 九 jiǔᵗ ܬܫܥܐ tešʿā ⵜⵥⴰ tẓa җю ži͡u ዘጠኝ zäṭäñ
+i	Ⲓ	ⲓ	10	zaIn Yotan 	Ιj, ι	i [iː⋍j]  
 k	Ⲕ	ⲕ	20	Kabba	Κ, κ	k [k] ↔ ϦⳈ  ϧⳉ ↔ ϙ koppa	q !  
 l	Ⲗ	ⲗ	30	Lola	Λ, λ	l [l] Nil Null  ↔ Ⲣ ⲣ R  
 m	Ⲙ	ⲙ	40	Me	Μ, μ	m [m]  ↔ Ϣ SHm mSH  M component see 𐤌 = M  
@@ -40,7 +41,6 @@ t	Ϯ	ϯ	1000?	Ti / De	ti / de [ti, de] 2?  vs Ⲑ	ⲑ	9	`ieta Thēta	Θ, θ
 Q   Ϙ   ϙ   _ koppa q / tsh [kʲ, tʃ] קצ Ⲝ ⲝ 60  QGsi  
 𐌵   Ϥ   ϥ   _   Fai/qFays    Ч, q, f, 𓆑   phyton  Ϥ⋍𐌵=QV  QAIRTHRA 𐀏𐃏𐀤𓊖  
 [   Ϭ   ϭ   _   Tshēma  ט ↔ G Gamma/Summa σ  
-h   Ϩ   ϩ   _   Hōri     (none)  h [h, ħ] ϩⲟⲟⲩ : hour/heuer/dhaoy/day | PHO:ϩⲓⲟⲙⲉ=παλάμη(palm)  
 K   Ϧ   ϧ   _   Khay     (none)  x [x]  חה Schlaf⋍ ⲥϧⲏⲗⲟ  
 σ   Ϭ   ϭ   _   tShēma  ט ↔ G Gamma/Summa σ  
 s   Ϣ   ϣ   _   Shay     (none)  sh / š [ʃ]  ↔ ST? Stigma  ↔ Ϣ ⋍ W?  MoϢe ⋍ move! MW component see 𐤌 = M  
@@ -64,7 +64,7 @@ q	Ϧ	ϧ	khai chei C x ↔ dh
 𐍅 Strange epsilon letter between Y,V,W,R,G! 𐌰𐌹𐍅=ever (𐍅:VR/WG:ⲩ) 𐌰𐌹𐍅=ewig in gothic  
 
 
-### Coptic prefixes  
+### Coptic prefixes
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
@@ -100,7 +100,7 @@ upon-  ⲉⲃⲟⲗ-
 ϣⲧⲉⲙ-          𓏏𓍃𓅓𓂜 negative prefix of the infinitive, conjuctive, causative, conditional, temporal  
 
 Coptic prefixes are often related to  
-### Coptic prepositions and conjunctions  
+### Coptic prepositions and conjunctions
 ⲁⲗⲗⲁ      🇬🇷 but, alas  
 ⲁⲣⲁ   🇬🇷 since, thence: aber doch 'a'  
 ⲁⲛⲧⲓ      🇬🇷 opposite, against, in placeof, for the sake of  

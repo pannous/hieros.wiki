@@ -193,3 +193,18 @@ pod(leg)⇔boot⇔foot
 want უნდა	undɑ  
 
 See also persistently [[preserved]] words  
+
+# Moth
+Moth has a wanderwort with trajectory leading to •k't with duplication on either side
+
+𒊓𒋢  sa-su | moth | σής sḗs סָס sas цӏецӏ c̣ec̣ ցեց cʿecʿ עָשׁ ˠash ˠvešča couza ಚಿಟ್ಟೆ ciṭṭe kode عُثَّة ʿuṯṯa  
+𒊓𒋢  sa-su | moth | σής sḗs ciṭṭe gegat kode көйә köyä güvə 蛾 がー gā 蛾 é
+𒊓𒋢  sa-su | moth | σής sḗs  цӏецӏ c̣ec̣ ჩრჩილი črčili
+𒊓𒋢  sa-su | moth | gegat / ciṭṭe + moth => សត្វខ្មូត sɑɑtvɔɔkmuut
+
+maʿuṯṯa => Motte => moth <> 𐌼𐌰𐌻𐍉 <> ϩⲟⲗⲓ
+
+ʿuṯṯa <> butterfly Schmetterling
+
+
+
