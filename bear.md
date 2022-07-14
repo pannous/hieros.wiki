@@ -1,6 +1,6 @@
-# bear
+# bear <> [ⲃⲁⲣⲟⲥ](heavy)
 
-1. burden  
+1. [[heavy]] burden  
 
 𓃀 𒁇 bar  
 𓉐 port  

@@ -3,6 +3,7 @@
 [𓐝](𓐝)  
 [[𓐣]] 𓂝 𓏛  
 [[𓍏]] open
+[[𓄇]] Pard  
 [[𓄋]] U < V < W < B < P part ~ [par](bull) פָּרָה ~ 𓄋 ~ 𓃾 ~ α ~ a ~ ou 
 [[𓄋]] 𓊪 𓏲 𓏏 𓏴 𓀁 apart > aber, but  
 𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ~ part ?

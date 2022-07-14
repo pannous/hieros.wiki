@@ -86,6 +86,7 @@ ORE3 𓃋
 
 𒀀 𒁈     | a-bar2    | lead | #abāru > *blīwī Blei ⇔ blue-[[black]] :  
 𒀀 𒁀 𒀸   |	a-ba-rum | lead | #abārum #abāru™ עוֹפֶרֶת oféret  
+𒀀 𒁀 𒀸   |	a-ba-rum | lead | <> barium √bary heavy
 𒀀 𒁀 𒀸   |	a-ba-rum | lead | •(ab)führen büuran  
 𒀀 𒁀 𒆪 		| a-ba-ku  | to lead away !  
 𒀀 𒃼    | a-gar3    | lead | aqerloq @ Norse  
@@ -103,7 +104,7 @@ leiden leiten 𐍄𐌹𐌿𐌷𐌰𐌽 ziehen
 
 # arsene
 arsenic bronze before tin bronze, all three likely related  
-𒀸𒄀𒄖 	aš-gi-gu  
+𒀸𒄀𒄖 	aš-gi-guⁿ  
 𒀸𒄀𒄖 	(a mineral, phps.) arsenic ⇔ ash?  
 
 

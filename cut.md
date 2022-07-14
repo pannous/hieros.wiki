@@ -186,3 +186,6 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 
 𒆧𒈬 	kis-mu
 𒆧𒈬 	cutting
+
+𒇷𒆤𒌅 	li-git-tu le [[cut]]®  خط ḵaṭ
+𒇷𒆤𒌅 	crooked furrow

@@ -32,6 +32,10 @@
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓  
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
+𒌍 sin in 𒁍𒌍𒉡 bu-ṣin-nu buṣinnu  בּוּצִין būṣīnā 
+𒌍 sin <> scum in Verbascum vera-bascum 𒁍𒌍𒉡 
+𒌍 sin <> ṣīrn סהרא sahrāⁿ in 𒁍𒌍𒉡 bu-sin-nu būṣīrⁿ 
+
 [taur]:  
 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  
 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!) <  

@@ -58,9 +58,18 @@ emergent =>
 
 𓇡 [[𓇗]] | barley | •šamīr > Emmer 𓇣  
 
-basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशाह bādśāh पादशाह pādśāh Potenza  
- 
+basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशाह bādśāh पादशाह pādśāh boss Potenza Perser 𒁍 púʳ : 
+𒁍𒌍𒉡 	businnu būṣīnā "Königskerze" VerBascum
+[[𓈞]]𓏏 princess 
 𓇓𓅭𓏏 baṭi beti putra …  prince princess <> Ruben Rüben ;)
+parsley <> [[Peter]] Poter Potenza
+
+[𓅢](𓅢) Pfau  
+[[𓄈]] boss basileo ⇔ bos [[𓃾]][[𓃒]] bull  
+[[𓄇]] Pard parther Perser  
+[[𓄇]] Powⁿᵗer potenza   
+𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE poter > poher > power +++  
+
 
 # ???
 𒆗𒌅  rub-tu Rübe™ “turnip”
