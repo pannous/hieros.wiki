@@ -15,6 +15,9 @@ permutation appears in
 Semantic permutation means two compounds of a word get 'flipped', that is the first compound is suddenly interpreted with the meaning of the second and vice versa. This is especially prevalent in symbolic systems and liturgic languages, and related to [[phono-semantic-matching]] in [[wanderwort]]s.  
 
 ## examples
+
+Medieval Latin foresta probably represents the fusion of two earlier words: one taken as an adaptation of the Late Latin phrase forestis silva (“the outside woods”), mistaking forestis for woods
+
 Todo! possible examples:  
 𒌋𒋳𒃲𒇻 u-šum gal-lu “great dragon” ⇔ 𒃲𒇻 [[KUR]] dragon vs great [[𒃲]]𒇻  𓆙  
 
@@ -70,3 +73,5 @@ kernel : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 dugyt ⋍ duck™ drake 𓅭 اردک ordak 𓇳𓅭 itik  
 
 𒆠𒈤𒄷 	ki-maḫ-ḫu “tomb” <> መቃብር mäḳabr makaber مقابر maqâbir قَبَرَ qabara “to bury”  permuted
+
+[[𓇓]] 𓏏 [[𓈖]]  “nesut“ nɛsuːt honorary [[permutation]]  נָסִיךְ nasik "prince" 

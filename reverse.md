@@ -100,3 +100,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 # RE prefix indicating reading direction vs [[µ]] ?
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash” 
+
+𒆧𒊒  kis-ru | ריכוז rikuz "concentration"
+
+𒆧𒋗  qiš-šu | σίκυος síkuos "cucumber"

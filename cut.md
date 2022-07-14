@@ -5,7 +5,21 @@
 √CUT is an [[Eurasian]] mega [[root]]s with many leafs and [[wanderword]]s  
 over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] language families.  
 
+ق ط ع q-ṭ-ʿ
+قَطَعَ qaṭaʿa, “to cut”
+قُطْعَة quṭʿa cut, cutting
+חיתוך  khitukh cutting
+…
+…
+…
+
+𒆧𒈬 	kis-mu kismu kesim@Turk cięcieᵐ “cutting”
 𒀊𒆠𒋢 	ap-ki-su ap-ki-ṭ  ⇔ خط ḵaṭ cut  “furrow”  
+
+𒆧𒌅 qiš-tu | wood   | কাঠ kath 𓐍 𓆱 𓏏 #ḫt koad koɨd kwɑːt ᶜwood 
+𒆧𒌅 qiš™   | wood   | خَشَب ḵašab ≠ 材 cái
+𒄑 GIŠ | tree | गच्छ gaccha ଗଛ gôchô agaç (Turk) агач Egge 𐰃𐰍𐰲 ïɣač > 𐰃 ï  
+𒄑 GIŠ | part, piece| قِطْعَة qiṭʿa কেতা qeta կտոր ketor kɛɛt 块 kuài™ част čast Stück kappale  
 
 𒄩𒁕𒁺 	ḫa-da-du cut(deep)  
 𒄩𒁕𒁺 	to incise deeply  

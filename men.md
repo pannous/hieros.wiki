@@ -1,3 +1,5 @@
+𓏠
+
 [[𓅱]] [[𓀀]] mon mine mein  
 
 [𓋉](𓋉) 𓊃 sym+[[mend]] = zusammen  

@@ -18,5 +18,5 @@
 𒎎 čito-NE Šatti-NE [[𒌓]][[𒉌]] “stone”  
 
 
-
+# chert <> [[hard]]
 

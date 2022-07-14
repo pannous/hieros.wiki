@@ -33,7 +33,9 @@ Dagan 𒀭𒁕[[𒃶]] Deo Grain, GAN, KAN ḫé 𒃶
 𒉿𒈛𒄷 	ya-raḫ-ḫu
 𒉿𒈛𒄷 	a kind of good quality grain
 
+
 𒀀𒈛𒄷 	a-raḫ-ḫu
 𒀀𒈛𒄷 	granary, storehouse
 
+𒌋𒈛𒄷 	u-ruḫ-ḫu "hair"  ( ~grass see 𓇗 )
 

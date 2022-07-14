@@ -76,3 +76,63 @@ Turk seem to have been central in the formation of Egyptian words:
 The silence of ğ was captured perfectly by philosophical logicians:  
 𓊃 𓐍 𓄔    | be deaf | •sagir > sağır 𓋴 𓎼 𓂋 𓀁 [[silence]], see there for more!  
 𓊃 𓄡 𓏮 𓄔 | be deaf | •sağurdos > surdus  
+
+
+
+# Some matches of Turk in Sumerian and Egyptian
+
+𒊒𒁳𒌅   ru-ṭib-tu rutubetli
+𒊒𒁳𒌅   damp ground, dampness
+
+𒆧𒈬  kis-mu kismu kesim@Turk “cutting” 
+
+𒄷𒊓𒁍   ḫu-sa-bu | twig | сыбыҡ sïbïq > çöp@Turk շիվ šiv 
+𒄷𒊓𒁍   ḫu-sa-bu | twig | сыбыҡ sïbïq < Zweig < twig •tibig <> ботаҡ botaq botany
+
+𒆥𒈾𒍪   qin-na-zu | whip | •qinzu qamçı  ҡамсы qamsï камши́к kamšík cambuk @Turk=>Slav 𓋴 𓏇 𓇋 𓄛 𓏤 •gamisi/gamiter
+
+𓃀 𓂝 𓈖 𓏏 𓅿 | neck | boyun™@Turk
+
+𓏏 𓎡 𓈖 𓂻 | be near |  жакын ᵈjaqın ᵈyakın @Turk яҡын ᵈyaqïn جاقىن <> 𒋼𒄷  ṭe-ḫuⁿ
+
+𓏏 𓍯 𓄿 𓀁 | claim | दावा dāvā® دَعْوَى daʿwā < [[darben]] > দাবী dabī  դաւի dawi դավա dava @ Turk +++
+
+𓎛 𓍿 𓏏 𓃤 | hyena | hygeia™@Turk 
+
+𓍲 𓈖 𓅨 𓂋 | ocean | deňiz@Turk <> ⲧⲱⲛⲟⲩ = very 
+
+𓎡 𓎡 𓅱 𓇰 | darkness | gece@Turk kikilia [[kaka]]
+
+𓋴 𓍿 𓊪 𓂻 | leap up | •scoip zoupler@Walloon zıplamak@Turk sıçramak !!
+
+𓂝 𓅓 𓀁 | swallow | ⲱⲙⲕ ōmk almak@Turk < ˢwˡmak  
+
+𓊪 𓊃 𓊮 | cook | poz@Turk pessō@Greek poaz@Breton poxte@Persian пеш поз pac@Sansk pakku@Tocharian 
+
+𓊃 𓏏 𓁐 | woman, wife | choť xotin *katun@Turk > qatın Gattin *zattin soţie ceteri astrid?
+
+𓊃 𓊪 𓊗 | condition | spart > شَرْط šarṭ शर्त śart śôrt (sort!?) şert (Kurdish) шарт şart@Turk 
+
+𓈖 𓎡 𓈖 𓂿 | harm | anachain@Irish incinme@Turk נזק nézekim 
+
+𓈖 𓄓 𓊃 𓅱 𓏏 𓈔 | javelin | naýza™@Turk  𐎴𐎡𐏀𐎣 naizaka نیزه найза նիզակ nizak 
+
+𓈖 𓍇 𓏌 𓅱 𓇋 𓇋 𓂻 | return | нанарға nanarğa@Turk
+
+𓈖 𓈟 𓅓 𓀜 | save, rescue | Not[[ma]] নাজাত najat necat наҷот najot نجات nejât <<
+
+𓈖 𓂋 𓏏 𓅭 | vulture | נשר nesher نَظَر naẓar nazar@Turk nasar@Malay nTr Goddess!
+𓈖 𓂋 𓏏 𓅐 | vulture | nrt ⇔ nature נשר nesher nazar nurture nVurture>1.vulture 
+
+𓅨 𓂋 𓎛 𓎯 𓏪 | ointment | merhem μύρον मरहम المرهم marham 
+
+𓅧 𓈎 𓂻 𓀀 𓁐 𓏥 | friends | arkadaş@Turk
+
+𓄿 𓍿 𓇋 𓇋 𓏏 | nurse | dojčiť до́йка doică дой (doj, “nurishment, milking” <> dūd:milk +++
+𓄿 𓍿 𓇋 𓇋 𓏏 | nurse | a'ṱaid > δάδα dáda dada@HUN dadı@Turk dădacă до́йка doică δαίω daíō 
+
+𓂧 𓊪 𓏏 𓄓 𓀁 | taste | Duft < daphte > taste +++
+𓂧 𓊪 𓏏 𓄓 𓀁 | taste | dapht > dvad > طات дад dad > tat <> taste @ Turk 
+𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δaphat <> સ્વાદ svād स्वाद svād® <> savôr ++ 
+
+𓀋 𓏪 | profession | [[𓂓]] kär@Turk

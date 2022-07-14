@@ -2,6 +2,22 @@
 
 𒄑 GIŠ 𒋢 KUŠ 𒆧 QIŠ 𒆧𒌅 KIS-TU forest @ coast  
 
+𒆧𒌅 qiš-tu | wood   | কাঠ kath 𓐍 𓆱 𓏏 #ḫt koad koɨd kwɑːt ᶜwood 
+𒆧𒌅 qiš™   | wood   | خَشَب ḵašab ≠ 材 cái
+𒆧𒌅 qiš-tu | wood   | 𓆮 = 𓆭𓆱 Geäst ge.ḫt
+𒆧𒌅 qiš-tu | forest | 𒀀𒌁 qištu
+𒆧𒌅 qiš™   | forest | 𒄑 GIŠ 𓋴𓆭 cis ĜEŠ ϣⲉ še 𓋴 𓆭
+𒆧𒌅 qir™   | forest | garā́ˀ гора́ goráˢ <> skógur שארה shara
+𒆧𒌅 qirš™  | forest | Gehölz 
+𒆧𒌅 qirš™  | forest | حرش ḥirš > Forst forest حِرْش ḥirš <> Hirsch 
+𒆧𒌅 qir™   | wood  | qir~ξύλ ξύλον xúlon ξύλοs Holz
+𒆧𒌅 qirš™  | wood  | קֶרֶשׁ keresh
+𒆧𒌅 qirš™  | wood  | <>  Kirsch™ 
+𒆧𒌅 qir-tu | wood  | qurta > ḥultą Holz
+
+𒆧𒌅 sila™  | forest, wood | silva @ sibir boreal
+
+
 [[𒄑]] 𒀀𒁕𒈣 ĝeš ʷa-da-ma2  "a wooden object"  
 𒄑 𒀀𒁯  ĝeš a-dar "a type of wood a plant" #atartu; na-ba-zu-um  
 

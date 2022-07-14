@@ -9,23 +9,23 @@
 
 [[ⲙ]] μαι ⋍ moi verb suffix ( < [[mir]] )  
 
-ma ⲙⲉⲧ- meta e.g. ⲙⲉⲧⲛⲏⲃ lordship √ 𓎟 ⲛⲏⲃ  
+-ma ᵐ universal noun suffix
+-ma akkadian suffix (oblique) [[𒌝]] um  
+𒁾𒊬 dubsar, “scribe” #ṭupšarrum  
+
+ma- Turk noun prefix  
+ma- Arabic noun prefix =>  
+ma- Austronesian adjective prefix:  malakí  = long / mega, maiklî = klein  
+mai- Hausa adjective prefix:  mai dauɗa = dirty  
+ma- ⲙⲉⲧ- meta prefix e.g. ⲙⲉⲧⲛⲏⲃ lordship √ 𓎟 ⲛⲏⲃ  
 
 [[ⲙ]] imperative  
 [[𓂟]] < [[𓂞]] : ϯ => ϯⲙ da => [[dom]] : give me 𓂟 ⲙⲟⲓ ⲙⲁ-  
 
-mai- Hausa adjective prefix:  mai dauɗa = dirty  
-ma- Austronesian adjective prefix:  malakí  = long / mega, maiklî = klein  
-ma- Arabic noun prefix =>  
-ma- Turk noun prefix  
-
--ma akkadian suffix (oblique) [[𒌝]] um  
-𒁾𒊬 dubsar, “scribe” #ṭupšarrum  
-
-Ma as question particle  
+Ma as question particle <> [[maat]]
 ⲙⲏ      🇬🇷 interrog. do?, did?; whether < “really?” “verily?” :  
 ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]  
-mǎ ma 吗  
+mǎ ma 吗 ?
 
 <!-- todo: better example L:) -->  
 𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  

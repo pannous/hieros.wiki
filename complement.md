@@ -19,6 +19,15 @@ Words are often spelled out with different readings to the determinant:
 The complement reading of 𓈎 𓍜 can be inferred:  
 𓈎 𓂝 𓎛 𓂢 𓄹 | elbow, arm, shoulder |  
 
+# words often had mixed sounds and aligned meanings between languages:
+
+[[𓇓]] [[sultan]] سُلْت sult  [[𓇔]] [rye](king) [raj](king) Roggen regent
+
+𓅭𓇳 [sen](duck) [[sun]] [[son]] 
+𓅭𓇳 gans güne gens
+𓅭𓏏 baṭi beti putra … 
+𓅭𓏏 duck daughter …
+
 # very strong Aᵐ M [[complement]] dialectic
 𒀉𒄣𒊒 •šōb-qu-ru ⋍  Schöpfkelle  “spoon” < ϣⲱⲃ šōbᵒⁿ  
 𒀉𒄣𒊒    ᵐ-qu-ru ⇔ مغرفة mḡarfa  “spoon”  чӏакъв č'aq'w  

@@ -1,9 +1,18 @@
 Red [colors](colors)  
 
-ⲙⲟⲣϣ mars ♂ [[marsh]] ⇔ tomate thomas 𓏏 𓄟 𓋴 𓏞 𓏜, 𓍘 𓅓 𓋴 𓏞, 𓍿 𓅓 𓋴 𓏞 𓂧 𓇋 𓏇 𓋳  
-ⲙⲟⲣϣ ma.rose rouge  
+𓂋 red = mouth @ Russian
+𓂋 ratio 𒊑𒋗 	rešu [[head]] 
 
-ⲧⲱⲣϣ tōrš     𓏏 𓄟 𓋴 𓏞 𓏜    red ⇔ taurus?  𓏏𓄟 d.m/r? •derma de.merah !  
+𒊑𒋗𒌅 	ri-šu-tu «rosette»	reddening, redness
+
+𓂧 𓈙 𓂋 𓅟 red | «rosette» reverse
+𓂧 𓈙 𓂋 𓏏 𓈉   | das Rot : desert [[rebus]]
+
+ⲙⲟⲣϣ mars ♂ [[marsh]] ⇔ tomate thomas 𓏏 𓄟 𓋴 𓏞 𓏜, 𓍘 𓅓 𓋴 𓏞, 𓍿 𓅓 𓋴 𓏞 𓂧 𓇋 𓏇 𓋳  
+ⲙⲟⲣϣ ma.rose rouge    
+ⲧⲱⲣϣ te.rose rouge  
+
+ⲧⲱⲣϣ tōrš     𓏏 𓄟 𓋴 𓏞 𓏜 [[taur]]us?  𓏏𓄟 d.m/r? •derma de.merah !  
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok) #dšr  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red QED  
 
@@ -14,7 +23,13 @@ Red [colors](colors)
 𓍿𓅓𓋴𓏞 ⋍ χρῶμα khrôma “(chrome) color” ⇔ chromatics  
 𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[green](green) 𓎡𓄿⋍chroma/chlora  
 
+<>
+
+# fired
+𒉿𒇻 	pi-ram «fire, purple» to be red, resting place
+
 𓂧 𓈙 𓂋 𓏏 𓈉 | the Red Land, desert| [[dash]]-[[red]] ⋍ desert ⇔ [[𓅟]] 𓏏 𓈉  
+𓂧 𓈙 𓂋 𓏏 𓈉 | DAŠRA > 𒁱 DARA4 
 
 𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE *dʰerg- “darken” đỏ  
 𒁱 DARA4 | red | δary червен červen qırmızı [crimson](red)  
@@ -82,5 +97,6 @@ Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσι�
 
 ⇔ ἐρυθρός erythros  
 
+𒁺 	RE₆ red?-speckled stone
 
 QED  
