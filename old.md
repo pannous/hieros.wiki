@@ -1,10 +1,30 @@
 𓀗 𓏏 𓈖 𓀘  
 
-# [[pre]] [[fore]]  pale paleo  
+# [[pre]] [[fore]]
 𒁍 púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
+
+𒆷𒁀𒊒 | old |     la-ba-ru | l'बूढ़ा būṛhā বুঢ়া burha বুঢ়ী burhi պառավ paṙav пересь peresʹ пир پیر pir pîr پیر phuro !
+𒆷𒁀𒊒 | old |     la-ba-ru | l'𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 fairneis fairness 古い ふるい furui वृद्ध vṛddha  
+𒆷𒁀𒊒 | old |     la-ba-ru | l'parajo 𐀞𐀨𐀍 pa-ra-jo παλαιός palaiós pałeo പഴയ paḻaya vieri ძველი ʒveli vieux vieille 
+𒆷𒁀𒊒 | old |     la-ba-ru | l'פֿאַרלעגן farlegn 𓃀𓂾 יעריק ᶠyerik jährig bejährt gejährt 
+𒆷𒁀𒊒 | old |     la-ba-ru | l'beri <> ბებერი beberi ( fluent al-, be-, ge- prefix exchange) 
+𒆷𒁀𒊒 | old |     la-ba-ru | l'bīr <> كَبير kabīr <> [[great]] [[high]] gebrechlich 
+𒆷𒁀𒉡 | old |     la-baʳnu | l'पुराना purānā  purātana ಪುರಾತನ bătrân ਬੁੱਢਾ buḍḍhā excessive
+𒆷𒁀𒉡 | old |     la-ba-nu <> lebanon “white” al'bana 
+𒆷𒁀𒉡 | old |     la-ba-nu l'vanha@Uralic 
+𒆷𒁀𒉡 | old |     laᵐba-nu lama “old” limping 𓃀𓂾
+𒆷𒁀𒊒     to be(come) old
+
+# gero great
+γηραιός gero кәрі kärı ծեր cer garry карт qart <>  كَبير kabīr 
+
+Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
+
+
+
 𒌓𒋗𒈬     par-šu-mu  old (man)  
 
-𐍆𐍂𐌰𐌼𐌰𐌻𐌳𐍂𐍉𐌶𐌰 formaldrōza (𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 formals) > aldrōz 𐌰𐌻𐌸𐌴𐌹𐍃 alt ?  
+𐍆𐍂𐌰𐌼𐌰𐌻𐌳𐍂𐍉𐌶𐌰 formaldrōza (𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 formals vermaldrusst <> gamall! verdrossen ) > aldrōz 𐌰𐌻𐌸𐌴𐌹𐍃 alt ?  
 
 𒅆𒄵𒊒    ši-bir-ru •shepherd’s 𓀘  
 𒅆𒄵𒊒     shepherd’s staff  
@@ -18,7 +38,7 @@
 𒆷𒁍  la-bu Löwe  
 𒆷𒁍  lion  
 
-# dumm & dunkel tenebre > senil senior  
+# dumm & dunkel tenebre > senil senior
 𓏏 𓈖 𓀘||old age|Don senior / seni'l   陈	chen2 vs 旧	jiu4 gero gu , 叟	sou3 ⇔ SIR  
 𓏏 𓈖 𓇋 𓀘||grow old| 𒅆𒁍𒌅  ši-bu-tu Siechtum  
 𓏏 𓈖 𓇋 𓀘||old age|senior / seni'l  
@@ -31,7 +51,7 @@
 
 𒅆𒁍  ši-bu senior 70 •sophist  
 
-# [[gray]] grau gero hiero  
+# [[gray]] grau gero hiero
 𓎡 𓎛 𓎡 𓎛 𓀘||old man|Greis +++ 𓎡 𓋴 𓀓  
 𓎡 𓎛 𓎡 𓎛 𓀘 | old | zahar •cahar gero [[doubling]]  
 𓎡 𓋴 𓅱 𓀘||bowings|Xun ξον ksun ⇔ *kzenit τόξον = bow ⇔ ξ  

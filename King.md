@@ -25,7 +25,7 @@ Early names for this title are:
 𒉿𒈛𒄷 	ya-raḫ-ḫu rye Roggen @ Jericho
 𒉿𒈛𒄷 	a kind of good quality grain
 
-𒊒𒁀𒌅 | princess | ru-ba-tu rajputri +++ rex-princess राजकुमारी rājkumārī <> Rapunzel
+𒊒𒁀𒌅 | princess | ru-ba-tu rajputri  rex-princess राजकुमारी rājkumārī <> Rapunzel
 𒊒𒁀𒌅 | princess |	ru-ba-tu 𓇔𓅭 raj-baṭi ბატი بت bat բադ bad  бад bad بَطَّة baṭṭa пӏатӏ ṗaṭ बत्तख़ battax ⇔ পুত্ৰী putri
 
 [[ma]]rog' =>
@@ -68,7 +68,7 @@ parsley <> [[Peter]] Poter Potenza
 [[𓄈]] boss basileo ⇔ bos [[𓃾]][[𓃒]] bull  
 [[𓄇]] Pard parther Perser  
 [[𓄇]] Powⁿᵗer potenza   
-𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE poter > poher > power +++  
+𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE poter > poher > power   
 
 
 # ???
@@ -104,7 +104,7 @@ basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशा�
 ንጉሥ nəguś wanax ⇔ ἄναξ ánax रण raṇa --  
 Rex,રાજા rājā ⇔ مَعْرَكَة maʿraka Ränke रण raṇa (battle)  
 Malik < Mark (Graf) ⇔ Muert 𓏱  مَعْرَكَة maʿraka μά[[χ]]η mákhē •makre մարտ mart (war/battle)  
-Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king  
+Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king (Krist) 𐌺𐌹𐌽𐌳𐌹𐌽𐍃 govenor 𓀔
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⋍ guerre?
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⇔ Caesar Xerxes  
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasiris <> ᶜOsiris

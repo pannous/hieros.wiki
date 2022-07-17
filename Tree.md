@@ -112,3 +112,7 @@ Mongolian: мод mod > wood 木的
 
 𒄿𒋢 	i-su •joshua  
 𒄿𒋢 	jaw, tree  
+
+
+𒊬𒁀𒌅 |poplar|	sar-ba-tu sarbatu سپیدار sepidâr √white +++
+𒅋𒁖𒆪   ˢᵖil-dak-ku   shpel derek   

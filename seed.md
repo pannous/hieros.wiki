@@ -8,6 +8,8 @@ seed ⇔ [[wheat]] 𓋴 𓅱 𓏏  𓇠 | wheat | σιτάρι sitári
 𒍣𒊒 	ze-ruᵐ  serum seed(s)  
 𒍣𒊒 	zpe-ruᵐ sperma seed(s)  
 
+𓂸 𓏏 𓏲 𓏏 𓂺 𓏥 ϫ ⲣⲟϫ seed sart < djarod زَرِّيعَة zarrīʿa™ ܙܪܥܐ zarʿā™
+
 𓋴 𓍿 | strew, scatter | scatter, streu:  
 𓋴 𓍿 𓅱 | sower | √seed Saat (Sämann,Streuer>Säher) zaeræ الزّارع  
 

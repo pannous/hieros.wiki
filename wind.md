@@ -10,7 +10,8 @@
 𒅎 ᵡINM ἄνεμος ánemos “wind, breeze” 
 𒅎 ᵡIMᶥ քամի kʿami  wind  
 
-
+𒊬𒈤𒋗𒋾 	šar meḫ šuti
+𒊬𒈤𒋗𒋾 	south wind
 
 Wind strong Romance / Germanic root  
 

@@ -3,6 +3,10 @@
 𓋴 𓏃 𓈖 𓏏 𓊛 | © take southward | SUND⇔SUDAN? •surnauti? > süden semit summit? +++  
 𓋴 𓏃 𓈖 𓏏 𓊛 | © take southward | κυβερνήτης kubernḗtēs ?  
 
+
+𒊬𒈤𒋗𒋾 	šar meḫ šuti
+𒊬𒈤𒋗𒋾 	south wind
+
 South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭𒌓 [[mizraim]]  [[sun]]  
 
 𓇓 𓏏 𓈖 | King of Upper Egypt, king | Sultan  
