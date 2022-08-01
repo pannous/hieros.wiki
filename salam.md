@@ -9,6 +9,13 @@
 𓋴 𓎼 𓂋 𓎛 𓏜  secret שקט shéket سُكُوت sukūt سکوت sokut sükut@Turk ησυχία ἡσυχία [hē](h)sukhía 静けさ shizukesa 静寂 seijaku
 
 
+🕊 sarampati •salampati 𓆈 | dove | salam 
+𒋧𒈠𒌅 	sum-ma-tu saeampati@Austronesian < sarampati ! 
+𒋧𒈠𒌅 	šum-ma-tu saeampati < •çarampati > columbus 
+𒋧𒈠𒌅 	sum-ma-tu  حَمَامَة ˢḥamāma™
+𒋧𒈠𒌅 	(female) dove, pigeon 𓈗 mar-patgiᵒⁿ merpati@Malay 
+
+🕊 saeampati <> sympathy ☮ ?
 
 𓋴 𓎼 𓂋 𓎛 𓏜  Schweigert secret ⇔ secluded سَكَتَ sakata √sect,[[cut]]-off  سكت • skat سَكَّتَ (sakkata) …  
 [[𒁲]] salam solemn silent Stille < S-R-M ? < Gram  

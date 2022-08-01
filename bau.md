@@ -27,3 +27,9 @@ bâtisseux builder
 
 𒀀𒂵  a-ga •ago "rear" #arkatu ≈  
 𒀀𒁀   a-ba •Anbau "a building or a part of a building"  
+
+𓐪 𓂧 𓏌 𓀢 𓀜 | build, fashion (men) | builder
+𓊪 𓏏 𓎛 | “create” |potah pyutk-@Tocharian бүтээх büteekh πλάθω plátho ဖန်တီး hpanti 
+𓊪 𓏏 𓎛 | “create” |potah ဖန်တီး hpanti 𒁀𒉡 ba-nu banu •bauen बनाना banānā បង្ក bɑngkɑɑ ဖန် hpan 
+𓊪 𓏏 𓎛 | “create” | آفریدن âfaridan בָּרָא bará 
+

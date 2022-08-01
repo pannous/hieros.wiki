@@ -23,3 +23,7 @@
 
 𒄿𒌍𒉡   ˢi-sin-nu  season  
 𒄿𒌍𒉡   festival  
+
+
+𒋫𒆰𒌅 	ta-kul-tu te.cult t'okul™ !
+𒋫𒆰𒌅 	(cultic) meal

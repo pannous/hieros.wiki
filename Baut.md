@@ -23,6 +23,11 @@ see [[wall]] [[house]]
 𓉔 𓍢 Web / Wende Wände 𓉖  
 
 𓇋 𓐪 𓂧 𓂂 𓀺 𓋴 𓌬 𓅓 𓏛 𓀀 | builder | 𓇋 𓐪 𓂧!  
+𓐪 𓂧 𓏌 𓀢 𓀜 | build, fashion (men) | builder
+𓊪 𓏏 𓎛 | “create” |potah pyutk-@Tocharian бүтээх büteekh πλάθω plátho ဖန်တီး hpanti 
+𓊪 𓏏 𓎛 | “create” |potah ဖန်တီး hpanti 𒁀𒉡 ba-nu banu •bauen बनाना banānā បង្ក bɑngkɑɑ ဖန် hpan 
+𓊪 𓏏 𓎛 | “create” | آفریدن âfaridan בָּרָא bará 
+
 
 
 abode  𐌱𐌰𐌿𐌰𐌹𐌽𐍃 bauains boning Wohnung Bleibe bolig  
@@ -55,7 +60,7 @@ húsbóndi husbond poon Hausherr  𐍆𐍂𐌰𐌿𐌾𐌰 ⇔ сто́пан st
 
 
 
-# 𓆣 beetle ⇔ baut  
+# 𓆣 beetle ⇔ baut
 𒉺𒋫𒄣 	pa-ta-qu pyutk Tocharian +++  
 𒉺𒋫𒄣 	pa-ta-qu pyutk > վիճակ vičak ⇔ עיצב itsév πλάσσω plássō  
 𒉺𒋫𒄣 	create, to shape  

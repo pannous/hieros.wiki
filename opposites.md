@@ -20,7 +20,8 @@ macro : micro
 wahr : wrong ( via n micro negation)
 hypo *h₃ewp “down”  : hyper *h₃ewp  “up, over”  
 caldus(warm) : cold  
-[[top]] : tabu  
+[[top]] : taboo
+👍 : 👎
 vostok : west  ([[𓋀]]𓏏𓏏𓈉 “side” < •thide 𓏏𓏏𓈉 ⇔ tide ?)  
 drag : trag : tura (push) tear  
 slave σκλάβος sklábos : salva (solve,save)  

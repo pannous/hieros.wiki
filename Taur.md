@@ -34,6 +34,11 @@ Interestingly but unsurprisingly, Egyptian has the longest roots:
 
 [[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ  
 
+𒋭 ţābu 𒋫𒁍 ṭa-bu top  “good, sweet”
+
+𒋫𒁉𒄷 	ta-bi-ḫu  butcher
+
+
 Feminine form of Taur:  
 ⵜⴰⴼⵓⵏⴰⵙⵜ tafunast ⇔ Tapir  
 Hebrew: תורתא f (tōrtā, tōrto) Taur+ta  

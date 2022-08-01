@@ -38,3 +38,6 @@ Four 2+2 [[side]]s [[𒂡]] festivals or aspects of [[Venus]] [[Ishtar]] [[𒀭]
 𓏶 𓅨 𓂋 | the West | Al'Garba ⇔ 𓅨=Guraba=RABE!!  
 𓏶 𓅓 𓅨 𓂋 𓏏 | starboard (of ship) | 𓏶𓅓 astrom-board=𓅨𓂋𓏏  
 𓏶 𓅓 𓅨 𓂋 𓏏 | starboard (of ship) | 右舷 yòuxián  
+
+𒋗𒈨𒇻 | the left (hand, side) | 	šu-me-lu شُمال šumāl 𒆏 ϣⲙⲟⲩⲗ šmoul 𐎌𐎎𐎀𐎍 šmảl סְמָלָא‎ səmālā ܣܡܠܐ
+

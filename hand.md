@@ -25,3 +25,5 @@ PUNCH [[5]] ㄆㄡ攵攴 𐍆𐍂𐌰𐌿𐌾𐌰 vs
 
 𒌒𒉡  ᶜup-nu 𓂩  
 𒌒𒉡  (cupped) hand 𒉡 ⇔ 𓂜 manu ⇔ carpen ?  
+
+𒋗𒈨𒇻 | the left (hand, side) |   šu-me-lu شُمال šumāl 𒆏 ϣⲙⲟⲩⲗ šmoul 𐎌𐎎𐎀𐎍 šmảl סְמָלָא‎ səmālā ܣܡܠܐ

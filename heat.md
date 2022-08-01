@@ -39,4 +39,7 @@
 𒅗𒊏𒊒 	ka-ra-ruᵐ charm  
 𒅗𒊏𒊒 	midday heat  
 
+𒋗𒄷𒍪 	šu-ḫu-zu
+𒋗𒄷𒍪 	to burn ???
+
 # heat ⇔ heart hearth hut

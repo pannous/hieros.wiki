@@ -29,10 +29,14 @@ The Fe rune ᚠ (Old Norse fé; Old English feoh) represents the f-sound in the 
 𒀭𒊹𒆕𒀀 Assurbanipal ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Ashurbanipal_in_Akkadian.png/59px-Ashurbanipal_in_Akkadian.png) Aššur-bāni-apli or Aššur-bāni-habal  
 
 # al'pha constructs were common :
-𒆷 𒁀𒊒 | old | la-ba-ru l'parajo 𐀞𐀨𐀍 pa-ra-jo παλαιός palaiós pałeo vieri ძველი ʒveli vieux vieille +++
+𒆷𒁀𒊒 | old | la-ba-ru l'parajo 𐀞𐀨𐀍 pa-ra-jo παλαιός palaiós pałeo vieri ძველი ʒveli vieux vieille +++
 𒆷𒁀𒉡 | old | la-baʳnu l'purānā पुराना purātana ಪುರಾತನ excessive
 𒆷𒁀𒉡 | old | la-ba-nu lebanon “white” al'bana 
 𒆷𒁀𒉡 | old | la-ba-nu l'vanha@Uralic 
+
+𒆷𒁀𒋗 	la-ba-šu l'vest < bast
+𒆷𒁀𒋗 	to clothe oneself
+
 compare  
 Letter 'A' [𓄿](𓄿) Aar = eagle / [air](Air)  
 Letter ‘A’ [𓂝](𓂝) Ar *Arm *Hand vs *Dharma 𓂧 Orm  

@@ -7,7 +7,6 @@ see [[Bad-Linguistics]]
 𒁉𒋗 	bi-šu böse “bad”  
 𒁍𒋗 	bu-šu •pros “property, goods”  
 
-
 [[𒁁]] BÀD blood  
 [[𒂦]] bàd baut  
 [𓏁](𓏁) bath  

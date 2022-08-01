@@ -8,6 +8,11 @@ AMBI [[𓌰]] [[𓅓]] ύπι > [[PRO]] > BR / FR ?
 ⲛⲃⲉⲣⲓ    (ⲓⲣⲓ make) new , renew  
 
 
+[[𒈪]] MI / µBi
+
+𒋩𒈪𒉡 	šur-mi-nu ܫܘܽܪܒܻܝܢܳܐ šurbinnā  cypress
+
+
 [[𓈋]] the [[peculiar]] ambivalent dual is captured in one word for [[𓈋]]⋍bridge : *qʷəmbər- “beam” [qʷ](pq)[[ambi]]  
 [[𓈋]]  𓆭 tree [[timber]] [[amber]]  
 

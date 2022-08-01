@@ -6,12 +6,13 @@
 
 [[𓌥]] ظُفْر ẓufr Zopferl  < *ṯ̣upr- or *ṯ̣ipr- nail claw  𒌢 ṣuprum  
 
-# top = good  
+# top = good
 𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb- טבא …  
 טבא ṭābā  
 טוב טוֹב tov   (to be good)  
 ܛܵܒ݂ܵܐ ṭābā  
 𒄭 DUB [[top]] 👌 𒋼  
+𒋫𒁍 	ṭa-bu "top" good, sweet
 𒋫[[𒄭]] ṭābum “pleasant”  
 [[𒋭]] top ţābu (good)  
 𐎉𐎁 ṭb, “good”  
@@ -29,11 +30,16 @@
 
 𓏛 𓏏 𓏤  | book | [[kitab]] : 𓏛 que/qui 𓏏 𓏤 [[top]]  
 
-# top ⇔ tip  
+# top <> taboo
+good things were forbidden for slaves
+𒋭 ţābu 𒋫𒁍 ṭabu good, sweet  𒋫𒄭 ṭābum “pleasant”  
+👍 : 👎
+
+# top ⇔ tip
 𒃶𒁾𒉿 	qan ṭup-pi  
 𒃶𒁾𒉿 	stylus, writing reed 𒄀 kí=GI 𒃶 •karám 𐌲𐌰𐍂𐌳𐌰 garda  karsina  
 
-# top 𓁶 𓊪 ⇔ Haupt [[𓁷]]  
+# top 𓁶 𓊪 ⇔ Haupt [[𓁷]]
 
 𓄋 𓏏 𓊪 𓏴 | [[top]] | reverse 𓄋 𓊪 𓏴 | open | 𓅱 𓊪 𓄋 | 𒀊 𒌅 	ap-tu apertūra  
 
@@ -41,3 +47,9 @@
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
 𓄋 𓏏 𓏤 | top, brow, zenith | Haupt houa'jeb حواجب  
 
+
+𒋰𒁍  tap-puʳ <> 𐎈𐎁𐎗 ᵗḥbr  חָבֵר ᵗḥāḇēr  ھاوبەش társ <> družbenik
+𒋰𒁍  tap-puʳ това́риш továryš < товар √[[top]]=good(s) 
+𒋰𒁍  tap-puʳ <> > супу́тник supútnyk
+𒋰𒁍  tap-puʳ <> double dost
+𒋰𒁍  companion, partner, to join in partnership with

@@ -121,3 +121,7 @@ Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king (Krist)
 # [[PRO]] про́са prósa Preußen? << Gothic !
 	
 # βασιλεύς µβαιλύς embassador boss ?
+
+
+𒆲𒋗 	kun-šu •kemmer…  <> mayor consul
+𒆲𒋗 	emmer  
