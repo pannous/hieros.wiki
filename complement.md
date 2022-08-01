@@ -1,4 +1,4 @@
-# complement [[determinant]]s
+# complement [[determinant]]s  
 
 Words are often spelled out with different readings to the determinant:  
 
@@ -6,7 +6,7 @@ Words are often spelled out with different readings to the determinant:
 𓇥 𓂋 𓏏 𓅃     kite  
 
 𓃀 𓇋 𓅱 𓆤 𓏨 | wasp | Biene ! +++ DE ← / biün / bien see [[𓅱]]  
-𓃀 𓅡 𓄿 𓇋 𓇋 𓊗 𓏮 𓏲 𓅭 | wasp | bvásp vespa (𓊃𓊪𓊗 spät)  QED ⇔ bee ⇔ 𓅭ben/bint/bat (son/daughter)  
+𓃀 𓅡 𓄿 𓇋 𓇋 𓊗 𓏮 𓏲 𓅭 | wasp | bvásp vespa (𓊃𓊪𓊗 spät)  ☑ ⇔ bee ⇔ 𓅭ben/bint/bat (son/daughter)  
 
 𓃀 𓅡 𓄿 𓎛 𓂺 phallus, penis 𓂸  ⇔ [[phoenix]] 𓅡  
 
@@ -19,16 +19,16 @@ Words are often spelled out with different readings to the determinant:
 The complement reading of 𓈎 𓍜 can be inferred:  
 𓈎 𓂝 𓎛 𓂢 𓄹 | elbow, arm, shoulder |  
 
-# words often had mixed sounds and aligned meanings between languages:
+# words often had mixed sounds and aligned meanings between languages:  
 
-[[𓇓]] [[sultan]] سُلْت sult  [[𓇔]] [rye](king) [raj](king) Roggen regent
+[[𓇓]] [[sultan]] سُلْت sult  [[𓇔]] [rye](king) [raj](king) Roggen regent  
 
-𓅭𓇳 [sen](duck) [[sun]] [[son]] 
-𓅭𓇳 gans güne gens
-𓅭𓏏 baṭi beti putra … 
-𓅭𓏏 duck daughter …
+𓅭𓇳 [sen](duck) [[sun]] [[son]]  
+𓅭𓇳 gans güne gens  
+𓅭𓏏 baṭi beti putra …  
+𓅭𓏏 duck daughter …  
 
-# very strong Aᵐ M [[complement]] dialectic
+# very strong Aᵐ M [[complement]] dialectic  
 𒀉𒄣𒊒 •šōb-qu-ru ⋍  Schöpfkelle  “spoon” < ϣⲱⲃ šōbᵒⁿ  
 𒀉𒄣𒊒    ᵐ-qu-ru ⇔ مغرفة mḡarfa  “spoon”  чӏакъв č'aq'w  
 
@@ -36,9 +36,9 @@ The complement reading of 𓈎 𓍜 can be inferred:
 𓆈 ⇔ 𓆊  
 
 
-# breaking forced associations
-in times when syllabic signs and the letters of the alphabet where not abstract but defined through their ( [[rebus]] ) root, naturally all words using those signs became strongly associated. This was sometimes alleviated through [[complement]] orthograpyh:
+# breaking forced associations  
+in times when syllabic signs and the letters of the alphabet where not abstract but defined through their ( [[rebus]] ) root, naturally all words using those signs became strongly associated. This was sometimes alleviated through [[complement]] orthograpyh:  
 
-Some words especially in later times seem to be spelled out explicitly with breaking boundaries.
-Made up example:
-remind => rem + ind
+Some words especially in later times seem to be spelled out explicitly with breaking boundaries.  
+Made up example:  
+remind => rem + ind  

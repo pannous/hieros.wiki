@@ -160,7 +160,7 @@ C-R > C-L > H-L
 区 qū/oū Europe < qaRabe 𓊿 koū 抠 …  
 区画 kukaku city quarters  
 區 qū® Kur district country cir-3 vs qvrt-4 :  
-器 qì® gear Gerät *kʰrɯd 그릇 geureut QED  
+器 qì® gear Gerät *kʰrɯd 그릇 geureut ☑  
 家 jiā -ier  vs Sau/[dom](dom) طوموز  
 郊 jīao® suburb  
 崔 cuī® KUR > cairn  
@@ -392,5 +392,5 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 çukur çal چاله čâle കുഴി kuḻi Kuhle hole “pit” Grube •Gurber  
 
 
-𒆠𒊒  ki-ru court  orchard, (fruit) plantation
-𒆠𒊒  ki-ru kiln کوره kure քուրա kʿura քուրայ kʿuray горн gorn kohó horno caldera “kiln” <> cairn <> cook
+𒆠𒊒  ki-ru court  orchard, (fruit) plantation  
+𒆠𒊒  ki-ru kiln کوره kure քուրա kʿura քուրայ kʿuray горн gorn kohó horno caldera “kiln” ⇔ cairn ⇔ cook  

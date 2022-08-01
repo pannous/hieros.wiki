@@ -96,11 +96,11 @@ Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or
 
 kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic  
 
-𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ <> कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse
+𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?
-𒊏𒈠𒆪   ra-ma-ku kumbah “wash” 
+# RE prefix indicating reading direction vs [[µ]] ?  
+𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
-𒆧𒊒  kis-ru | ריכוז rikuz "concentration"
+𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
 
-𒆧𒋗  qiš-šu | σίκυος síkuos "cucumber"
+𒆧𒋗  qiš-šu | σίκυος síkuos "cucumber"  

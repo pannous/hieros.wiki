@@ -1,7 +1,7 @@
 𓋴𓆭 GIŠ 𒄑 > 𓋴𓆭 ash Esche 𒀀𒋗𒄷 	a-šu-ḫu espe ⇔ spear  
 
-𒋫𒊒 ta-ru tree, wood 
-𒀀𒁕𒊒 	a-daru a tree
+𒋫𒊒 ta-ru tree, wood  
+𒀀𒁕𒊒 	a-daru a tree  
 
 𓆭 ⋍ 𓏏 [[tree]] in  
 𓇋 𓈙 𓂧 𓆭 =  
@@ -32,7 +32,7 @@
 𓋴𓆭 ssəžžāŧ < taddagt ?  
 𓋴𓆭 asklu < axlijj ?  
 
-# Tree
+# Tree  
 𒌁 TIR/TER tree(s)  
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  
@@ -114,5 +114,5 @@ Mongolian: мод mod > wood 木的
 𒄿𒋢 	jaw, tree  
 
 
-𒊬𒁀𒌅 |poplar|	sar-ba-tu sarbatu سپیدار sepidâr √white +++
-𒅋𒁖𒆪   ˢᵖil-dak-ku   shpel derek   
+𒊬𒁀𒌅 |poplar|	sar-ba-tu sarbatu سپیدار sepidâr √white +++  
+𒅋𒁖𒆪   ˢᵖil-dak-ku   shpel derek  

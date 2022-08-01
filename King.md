@@ -2,83 +2,83 @@ Kingship was an important [[inventions]]
 
 The bureaucratic and ceremonial rules for passing kingship between generations, successor and locations were central to the formation of civilization.  
 
-There is an excessive unexpected duality of [[complement]] cereal names and regnal names:
+There is an excessive unexpected duality of [[complement]] cereal names and regnal names:  
 
 Early names for this title are:  
 
 [[Šar]] [[Shar]] shartan [[sultan]], reflected in [[zar]], xerces and caesar 𒌋𒌋  
 
-# 𓇓 𓏏 𓈖 sultan
+# 𓇓 𓏏 𓈖 sultan  
 
-𓇓 𓏏 𓈖  𐌸𐌹𐌿𐌳𐌰𐌽 þiudan “king” <>
+𓇓 𓏏 𓈖  𐌸𐌹𐌿𐌳𐌰𐌽 þiudan “king” ⇔  
 𓇓 𓏏 𐀯-𐀵	si-to	σιτάρι sitári	σιτηρά sitirá [[seed]] •'grain'  σιτάριον sitárion “wheat”  στάρι stári > starch  
-𓇓 𓏏 𓈖 sultan  [[reverse]] :  “nesut“ nɛsuːt honorary [[permutation]]  נָסִיךְ nasik "prince" 
-𓇓 𓏏 𓈖 sultan < surtan < [[shar]]tan < [[zar]]tan <> 𐌸𐌹𐌿𐌳𐌰𐌽 þiudan
-𓇓 سُلْت sult = rye
+𓇓 𓏏 𓈖 sultan  [[reverse]] :  “nesut“ nɛsuːt honorary [[permutation]]  נָסִיךְ nasik "prince"  
+𓇓 𓏏 𓈖 sultan < surtan < [[shar]]tan < [[zar]]tan ⇔ 𐌸𐌹𐌿𐌳𐌰𐌽 þiudan  
+𓇓 سُلْت sult = rye  
 
-# 𓇔 Roggen rye <> Ray Raj Rex Regul regent 𓇓 𓏏 𓈖
+# 𓇔 Roggen rye ⇔ Ray Raj Rex Regul regent 𓇓 𓏏 𓈖  
 
 𒊑𒂍𒌝 re-ᵍe-um™ regum regent 𒉺𒇻 SIPA “shepard” rē'ûm  רֹעֶה roʿɛ̂ “herdsman” رَاعِي rāʿī => roy roi [[king]]  
 𒊑𒄿𒌝 (re-i-um)  
 𒊑𒅀𒌝 (re-ya-um)  
 
-𒉿𒈛𒄷 	ya-raḫ-ḫu rye Roggen @ Jericho
-𒉿𒈛𒄷 	a kind of good quality grain
+𒉿𒈛𒄷 	ya-raḫ-ḫu rye Roggen @ Jericho  
+𒉿𒈛𒄷 	a kind of good quality grain  
 
-𒊒𒁀𒌅 | princess | ru-ba-tu rajputri  rex-princess राजकुमारी rājkumārī <> Rapunzel
-𒊒𒁀𒌅 | princess |	ru-ba-tu 𓇔𓅭 raj-baṭi ბატი بت bat բադ bad  бад bad بَطَّة baṭṭa пӏатӏ ṗaṭ बत्तख़ battax ⇔ পুত্ৰী putri
+𒊒𒁀𒌅 | princess | ru-ba-tu rajputri  rex-princess राजकुमारी rājkumārī ⇔ Rapunzel  
+𒊒𒁀𒌅 | princess |	ru-ba-tu 𓇔𓅭 raj-baṭi ბატი بت bat բադ bad  бад bad بَطَّة baṭṭa пӏатӏ ṗaṭ बत्तख़ battax ⇔ পুত্ৰী putri  
 
-[[ma]]rog' =>
+[[ma]]rog' =>  
 
-# 𓌽 دَخْن daḵn da'king <> duke
+# 𓌽 دَخْن daḵn da'king ⇔ duke  
 
-𓎝 𓎛 𓏏 𓌽 𓏥 ___ <> ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader  
+𓎝 𓎛 𓏏 𓌽 𓏥 ___ ⇔ ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader  
 
-# cross grass Hirse
+# cross grass Hirse  
 
-𒆜 כַּרְסֹ karso cross of windmill 𓐩  ~ 𒆜𒋛𒁖𒆪 | miller 
-𒆜 κεχρί kechrí ~ 米 mǐ millet
+𒆜 כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  
+𒆜 κεχρί kechrí ⋍ 米 mǐ millet  
 
-# 米 mǐ millet <> malik
+# 米 mǐ millet ⇔ malik  
 
-𓐩 mill milled mehl <> Mark?
+𓐩 mill milled mehl ⇔ Mark?  
 
-𒂷𒂊 ego => moi 𒂷𒆠 [[malik]]
+𒂷𒂊 ego => moi 𒂷𒆠 [[malik]]  
 
 
-emergent =>
+emergent =>  
 
-# [[𓇣]] Emmer 𓇔 Emir
+# [[𓇣]] Emmer 𓇔 Emir  
 
-𒆪𒈾𒋗 | emmer |	ku-na-šu kunašu <> König king
+𒆪𒈾𒋗 | emmer |	ku-na-šu kunašu ⇔ König king  
 
-𓌸𓂋 Amur 𒌋𒌋 Menes ?
+𓌸𓂋 Amur 𒌋𒌋 Menes ?  
 
-# [[𓇗]] barley <> basileús ?
+# [[𓇗]] barley ⇔ basileús ?  
 
 𓇡 [[𓇗]] | barley | •šamīr > Emmer 𓇣  
 
-basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशाह bādśāh पादशाह pādśāh boss Potenza Perser 𒁍 púʳ : 
-𒁍𒌍𒉡 	businnu būṣīnā "Königskerze" VerBascum
-[[𓈞]]𓏏 princess 
-𓇓𓅭𓏏 baṭi beti putra …  prince princess <> Ruben Rüben ;)
-parsley <> [[Peter]] Poter Potenza
+basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशाह bādśāh पादशाह pādśāh boss Potenza Perser 𒁍 púʳ :  
+𒁍𒌍𒉡 	businnu būṣīnā "Königskerze" VerBascum  
+[[𓈞]]𓏏 princess  
+𓇓𓅭𓏏 baṭi beti putra …  prince princess ⇔ Ruben Rüben ;)  
+parsley ⇔ [[Peter]] Poter Potenza  
 
 [𓅢](𓅢) Pfau  
 [[𓄈]] boss basileo ⇔ bos [[𓃾]][[𓃒]] bull  
 [[𓄇]] Pard parther Perser  
-[[𓄇]] Powⁿᵗer potenza   
-𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE poter > poher > power   
+[[𓄇]] Powⁿᵗer potenza  
+𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE poter > poher > power  
 
 
-# ???
-𒆗𒌅  rub-tu Rübe™ “turnip”
-𒆗𒌅  nap-tu napo™ “turnip”
-𒆗𒌅  lap-tu לֶפֶת lefet “turnip”
-𒆗𒌅  lap-tu tulip [[reverse]]
+# ???  
+𒆗𒌅  rub-tu Rübe™ “turnip”  
+𒆗𒌅  nap-tu napo™ “turnip”  
+𒆗𒌅  lap-tu לֶפֶת lefet “turnip”  
+𒆗𒌅  lap-tu tulip [[reverse]]  
 
 
-# ⲟⲩⲣⲟ ⋍ [[shar]]ⲟ
+# ⲟⲩⲣⲟ ⋍ [[shar]]ⲟ  
 ⲟⲩⲣⲟ king ⋍ souros [[ⲟ]]=𐤏=ס=σ  /houro/ in sic dialects  
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen  
 ⲉⲣⲟⲩⲣⲟ 	 be king, reign  
@@ -104,24 +104,24 @@ basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशा�
 ንጉሥ nəguś wanax ⇔ ἄναξ ánax रण raṇa --  
 Rex,રાજા rājā ⇔ مَعْرَكَة maʿraka Ränke रण raṇa (battle)  
 Malik < Mark (Graf) ⇔ Muert 𓏱  مَعْرَكَة maʿraka μά[[χ]]η mákhē •makre մարտ mart (war/battle)  
-Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king (Krist) 𐌺𐌹𐌽𐌳𐌹𐌽𐍃 govenor 𓀔
-𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⋍ guerre?
+Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king (Krist) 𐌺𐌹𐌽𐌳𐌹𐌽𐍃 govenor 𓀔  
+𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⋍ guerre?  
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasir ⇔ Caesar Xerxes  
-𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasiris <> ᶜOsiris
+𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasiris ⇔ ᶜOsiris  
 
 
 
 
 
 
-# other associations
-𓇓 𓏏 𐀯-𐀵	si-to	σιτάρι sitári	[[𓊨]] [[𓇼]] [[𒀭]]
+# other associations  
+𓇓 𓏏 𐀯-𐀵	si-to	σιτάρι sitári	[[𓊨]] [[𓇼]] [[𒀭]]  
 
 
-# [[PRO]] про́са prósa Preußen? << Gothic !
-	
-# βασιλεύς µβαιλύς embassador boss ?
+# [[PRO]] про́са prósa Preußen? << Gothic !  
+
+# βασιλεύς µβαιλύς embassador boss ?  
 
 
-𒆲𒋗 	kun-šu •kemmer…  <> mayor consul
+𒆲𒋗 	kun-šu •kemmer…  ⇔ mayor consul  
 𒆲𒋗 	emmer  

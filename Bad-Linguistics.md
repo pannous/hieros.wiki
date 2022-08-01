@@ -1,4 +1,4 @@
-# Bad Linguistics
+# Bad Linguistics  
 
 Opposite of [Good Linguistics](Good-Linguistics)  
 
@@ -15,7 +15,7 @@ Linear B was universally 'proven' to be non-IE … until it was proven to be old
 
 Todo: remove polemics.  
 
-# Cautious is not bad
+# Cautious is not bad  
 
 *ʔuḏn- f  
 
@@ -146,16 +146,16 @@ Claiming a name is "purely Akkadian" when there is infinite insecureity in the p
 
 𓇋 𓃀 𓃙 𓈗 𓀜 ⇔ Ibrahim Abraham אַב aḇ  הֲמוֹן hăˈmōn [[𓏠]] WOT  
 
-# Onomatopoeia everywhere
+# Onomatopoeia everywhere  
 Though there is no doubt that onomatopoeia forms a fundamental part of human speech, what linguists often overlook is that there are hundreds of plausibile sounds connected to entities. In the example of cow its "moo, boo, hoo, …, …".  
 So if neigboring languages use similar words for animals, onomatopoeia is no carte blanche to dismiss relatedness.  
 Point in case: [[bull]]  
 If the whole planet uses different sounds to describe an object and two neigboring languages use “pop” there is a high chance that these two “pop” are related, onomatopoetic or not.  
 The question of onomatopoeia is orthogonal to the question of relatedness!  
 
-# Bad Egyptology
+# Bad Egyptology  
 
-## Premature identification
+## Premature identification  
 
 In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :  
 
@@ -178,14 +178,14 @@ e.g. ‘earth’ and ‘acres’:
 𓎛 𓄿 𓏏 𓈅 𓏥        fields, arable lands, earth, mould hearth  
 𓄿 𓎛 𓏏 𓈇          field, arable land, earth, mound    ahert  
 
-even though words can have very similar meanings, if they are written differently, there is a high chance that they were infact different branches and instances on the language tree:
-𓅱 𓊪 𓄋 open 
-𓄋 𓊪 𓏴 separate
+even though words can have very similar meanings, if they are written differently, there is a high chance that they were infact different branches and instances on the language tree:  
+𓅱 𓊪 𓄋 open  
+𓄋 𓊪 𓏴 separate  
 
-Concluding 𓅱 = 𓄋 “w” would be very wrong
+Concluding 𓅱 = 𓄋 “w” would be very wrong  
 
 
-# Other examples
+# Other examples  
 Garaus machen "gar austrinken" carouse ⇔ carrousel vs √[[circle]]  
 
 [[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- “to wish, love”. WRONG  

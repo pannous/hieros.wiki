@@ -262,5 +262,5 @@ Manes : Manicheans [[Menes]] [voynych](http://lcweb2.loc.gov/service/gdc/scd0001
 𒀀𒈨𒇻   man  
 
 
-𓏠 𓈖 𓏏 𓂾 | thigh of man |  man-thigh  ⲁⲗⲟϫ ᵀaloč Taille
-𓏠 𓈖 𓏏 𓂾 | thigh | मांडी māṇḍī •mnros ⲙⲏⲣⲟⲥ mēros μηρός mērós μηρός mirós
+𓏠 𓈖 𓏏 𓂾 | thigh of man |  man-thigh  ⲁⲗⲟϫ ᵀaloč Taille  
+𓏠 𓈖 𓏏 𓂾 | thigh | मांडी māṇḍī •mnros ⲙⲏⲣⲟⲥ mēros μηρός mērós μηρός mirós  

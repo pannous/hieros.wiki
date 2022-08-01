@@ -12,5 +12,5 @@ versus -[[ty]] -tse @ Tocharian -cce -ce -que -ique
 
 [[similar]]  
 
-𒊬𒄷 	šar-ḫu | proud | ғорур ğorur.like غۇرۇرلۇق ghururluq 
-𒊬𒄷 	šar-ḫu | proud | ғорур ğorur.ly gʻururli
+𒊬𒄷 	šar-ḫu | proud | ғорур ğorur.like غۇرۇرلۇق ghururluq  
+𒊬𒄷 	šar-ḫu | proud | ғорур ğorur.ly gʻururli  

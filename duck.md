@@ -5,7 +5,7 @@
 𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ⋍ duck™ 𓅭 ⋍ اردک ordak 𓇳𓅭 itik ዳክየ dakyä  “duck”  
 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula?  
 
-# 🦇 bat vs بت bat 𓅭 🦆
+# 🦇 bat vs بت bat 𓅭 🦆  
 
 𒍖 UZ, US, UŠ, UŠ_X fish? duck!  
 

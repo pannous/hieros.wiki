@@ -15,7 +15,7 @@ Explicit articles in the egyptian language are a late invention and are represen
 𓅱 as article confirmed in  
 𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | levāntem “raising” (sun) levante לְבָנוֹן  ⇔ Lebanon 𓂋𓏠𓈖𓈖𓈉 ⇔ Venus 𓃀 𓈖 𓏌  
 
-[𓃾](𓃾) α  al'pha ال'𓅮 double bound article :
+[𓃾](𓃾) α  al'pha ال'𓅮 double bound article :  
 
 [[𓅮]] of [[who]] which  
 𓃀𓍢𓇩 [[bu]] what wer 𓃀𓍢 being- -पनि / भाव bhāva  
@@ -47,7 +47,7 @@ Explicit articles in the egyptian language are a late invention and are represen
 ⲟ    def. art. m. in greek words only  
 ⲟⲩ-      indefinite article; a  
 
-## article 𓊪 𓅮 𓄿 pha > α ⋍ 𒀀 > ⲟⲩ > AL ال> a' …  ⇔
+## article 𓊪 𓅮 𓄿 pha > α ⋍ 𒀀 > ⲟⲩ > AL ال> a' …  ⇔  
 
 𒀀𒃵𒈬 	a-gam-mu •al-gaamu  
 𒀀𒃵𒈬 	lagoon  
@@ -55,7 +55,7 @@ Explicit articles in the egyptian language are a late invention and are represen
 𒀀𒍪𒉿𒊒 	a-zu-pi-ru  !  
 𒀀𒍪𒉿𒊒 	saffron  
 
-# bound article 𒇷 LA LE LI
+# bound article 𒇷 LA LE LI  
 𒇷𒄫𒌅 	li-piš-tu 					le “Pisser” 𒄿𒊭𒊒 	ᵖi-ša-ru 	“penis”  
 𒇷𒊭𒉡 li-ša-nu ልሳን ləsān 		la šanu < 𓊃 𓈖 𓎡 𓄓 {die} Zunge  
 𒇷𒈬 	li-mu 	 limu 				la mille 1000	thousand  

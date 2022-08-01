@@ -54,7 +54,7 @@ dark ⇔ Dreck @ [[track]]
 𒁕𒈬 	blood , dark  
 
 
-𒁺 	RE₆ birthmark | •error  ἐλαία < 𐀁𐀨𐀷 e-ra-wa QED •eraira խալ xal  եւղ ewł oil! ma.ele mole מוּלָד mulad (siman)  
+𒁺 	RE₆ birthmark | •error  ἐλαία < 𐀁𐀨𐀷 e-ra-wa ☑ •eraira խալ xal  եւղ ewł oil! ma.ele mole מוּלָד mulad (siman)  
 𒁺 	RE₆ birthmark | радзі́мка radzímka ira@Maori  ⇔ scar  
 𒁺 	RE₆ birthmark | [[ma]]rek mark > *melw- “dark, dirty” melo… melano… vs [[da]]rek dark  
 

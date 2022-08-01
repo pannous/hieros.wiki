@@ -1,4 +1,4 @@
-# split < separate
+# split < separate  
 
 𓊪 𓈙 𓊃 𓏴 𓏛 | divide | pass<part>poszt@HUN! pažnel@Armenian פיצל pitz@HEB +++  раздел  八ba>分ban/fen  
 𓊪 𓈙 𓊃 𓏴 𓏛 | divide | apo… putk-@Tochar раздел abTeil dělit  

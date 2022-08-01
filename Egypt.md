@@ -3,10 +3,10 @@ Mycenaean 𐁁𐀓𐀠𐀴𐀍 ai-ku-pi-ti-jo (egyptian)
 Αἴγυπτος Aíguptos  
 [[𒄭]][[𒆪]][[𒌒]][[𒋫]][[𒀪]] ḫikuptaḫ  
 
-Obsessed with [[steady]]ness, we may connect
+Obsessed with [[steady]]ness, we may connect  
 
-𒈬𒄒𒁍   mu-qip-pu µ√keeper engypto engyvtos ἐγγυητής enguētḗs ma.kefil makafīl كَفِيل 
-𒈬𒄒𒁍   guarantor
+𒈬𒄒𒁍   mu-qip-pu µ√keeper engypto engyvtos ἐγγυητής enguētḗs ma.kefil makafīl كَفِيل  
+𒈬𒄒𒁍   guarantor  
 
 𒍣𒁍  zi-bu γύψ gúps αἰγυπιός aigupiós “vulture” @ Egypt  
 𒍣𒁍  zbi-bu სვავი svavi “vulture”  

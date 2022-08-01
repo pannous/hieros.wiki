@@ -105,7 +105,7 @@ symbol of Goddess Lakshmi and wealth, divination at Kerala
 
 SELL:  
 باع (bāʿ) sell  
-賣 卖 mài müüma māi bē bōe [ambi](ambi)valent m:b buy/sell QED^2!  
+賣 卖 mài müüma māi bē bōe [ambi](ambi)valent m:b buy/sell ☑²!  
 售 shòu sell  
 বেছা besa ⇔peso  
 فروختن forux.tan veräußern⋍verkoopen ?  
@@ -118,7 +118,7 @@ kūʻai ⇔ [coin](coin)
 
 BUY  
 किन्नु (kinnu) 買－いん (kooin) [coin](coin) concha 🐚  
-賣 卖 mài müüma māi bē bōe [ambi](ambi)valent m:b buy/sell QED^2!  
+賣 卖 mài müüma māi bē bōe [ambi](ambi)valent m:b buy/sell ☑²!  
 ...  
 
 όστρακο óstrako ostraca  

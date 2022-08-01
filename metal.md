@@ -1,24 +1,24 @@
-# metal
+# metal  
 [[𒆬]] KU₃ [[Erz]] 𒍏+𒆬=𒍐  
 [[𓈕]] metal ma.teiln ⇔ tin?  
 [[𓌈]]  
 
 Metals are part of a syllable carousel, revolving around roots for 'shine'  
 
-# bar
+# bar  
 [[𒆬]][[𒌓]] •KÙBAR  
 𒄖𒁀𒊒 	gu-ba-ru (copper) bar, (metal) bar, ingot  
 [[bear]]  
 [baryo](heavy) ብሩር bərur  
 
-# [[bronze]] ⇔ [[bright]] vs brown
+# [[bronze]] ⇔ [[bright]] vs brown  
 𓃀 𓈞 𓄑 𓍖 𓈔 𓈓  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓  
 𓃀 𓇋 𓄿 𓈅 𓈞  
 𓃀 𓇋 𓈞 𓊌  
 𓃀 𓈞 𓄑  
 ⇔  
-# barzel “iron”
+# barzel “iron”  
 𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |  
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) |  
 𒌓𒉣𒇻 	par-zil-lu | iron | 𐤁𐤓𐤆𐤋 brzl /barzel/ “iron” פַּרְזְלָא ܦܪܙܠܐ parzəlā 𐎁𐎗 𐎏 𐎍 brḏl ⇔ bronzeˡ  
@@ -35,7 +35,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𓃀 𓇋 𓅱 𓏪 | wonders, marvels | fantasia:φαντασία @ Punt > wunder  
 
 
-# Erz ore
+# Erz ore  
 ἄρ ⇔ BAR ⇔ bronze  
 ORE 𓂂  
 ORE1 𓈒  
@@ -47,7 +47,7 @@ ORE3 𓃋
 
 𒆬 KU.BAR Kupfer 𒆬 ⇔ •[cure](kur) 4+4 curve corner [[𓊋]] ...  
 
-# [[copper]]
+# [[copper]]  
 [[𒆬]] KU₃ Erz 𒍏+𒆬=𒍐  (𒆬> 𒌋 ) ≠ [[𓊋]]  
 [[𓈕]] copper chop  კეპავს  kˀɛpˀ  
 [[𒆬]][[𒌓]] •KÙBAR ⇔  
@@ -61,19 +61,19 @@ ORE3 𓃋
 𒄖𒁀𒊒 	gu-ba-ru (copper) bar  
 𒄖𒁀𒊒 	(metal) bar, ingot  
 
-# silver
+# silver  
 [[𒆬]][[𒌓]] KÙ.BABBAR Silber ብሩር bərur  
-𒆜𒁍 	kas-pu <> 𓐍 𓋴 𓋞
+𒆜𒁍 	kas-pu ⇔ 𓐍 𓋴 𓋞  
 𒆬𒌓 kaspum  
 𓋠 silver, money  
 𓌈 𓋞 𓈓 | silver, money | bạc bai.jin 白銀 백은 (baegeun) ብሩር bərur  
 𓌈 𓋞 𓈓 | silver, money | plata < bright/rupa 𒆬𒌓 kaspum <<  argent արծաթ άργυρ ⴰⵥⵕⴼ cándí نگرہ  monet мөңгн  
 
-# [[gold]]
+# [[gold]]  
 𓐍 𓋴 𓋞 Kyros χρύσεος gold chryso christ:shine  
 𓋞  [[𒆬]] [[𒄀]] KU₃.GI  
 
-# [[lead]]
+# [[lead]]  
 
 𒀭𒈾𒆪 	an-na-ku  	lead, tin ≠ Nickel  ⇔ D-N-T  
 𒀭𒈾 | anna | lead ⇔ aqua [[𒀀]] ?  
@@ -86,7 +86,7 @@ ORE3 𓃋
 
 𒀀 𒁈     | a-bar2    | lead | #abāru > *blīwī Blei ⇔ blue-[[black]] :  
 𒀀 𒁀 𒀸   |	a-ba-rum | lead | #abārum #abāru™ עוֹפֶרֶת oféret  
-𒀀 𒁀 𒀸   |	a-ba-rum | lead | <> barium √bary heavy
+𒀀 𒁀 𒀸   |	a-ba-rum | lead | ⇔ barium √bary heavy  
 𒀀 𒁀 𒀸   |	a-ba-rum | lead | •(ab)führen büuran  
 𒀀 𒁀 𒆪 		| a-ba-ku  | to lead away !  
 𒀀 𒃼    | a-gar3    | lead | aqerloq @ Norse  
@@ -102,13 +102,13 @@ leiden leiten 𐍄𐌹𐌿𐌷𐌰𐌽 ziehen
 
 𒀀𒈖 𒉿 a-gug2-PI "a metal item" ⇔ արճիճ arčič [[lead]]  
 
-# arsene
+# arsene  
 arsenic bronze before tin bronze, all three likely related  
 𒀸𒄀𒄖 	aš-gi-guⁿ  
 𒀸𒄀𒄖 	(a mineral, phps.) arsenic ⇔ ash?  
 
 
-# tin
+# tin  
 tin < ⲑⲣⲁⲛ !  
 𒀭𒈾𒆪 an-na-ku  	lead, tin  ⇔ aqua [[𒀀]] ?  
 𒀭𒈾  an-na "tin or lead" #annaku  
@@ -126,14 +126,14 @@ Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [
 
 𒁷 TIN [𓍿](𓍿) [CON](CON)  
 
-# iron
+# iron  
 𒀭𒁇  an-bar "iron" #parzillu 𒁇…  
 𒀭𒁇 𒋤  an-bar-sug4  "iron" #parzillu  
 
 𓌁 𓅓 𓅱 𓋞 𓈒 𓏥 | fine gold, electrum | al.ectrum  
 𓌁 𓅓 𓋞 𓈒 𓏥 | fine gold, electrum |  
 
-# unknown
+# unknown  
 𒀭𒋫𒋩𒊏 an-ta-sur-ra "a metal" #antasurrû  𒀭𒋫 anta=upper  
 
 

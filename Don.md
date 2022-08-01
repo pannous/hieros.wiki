@@ -1,4 +1,4 @@
-[[𓂡]] [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦   vs tend
+[[𓂡]] [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦   vs tend  
 
 𓂧 𓅱 𓂡 √[[don]] (give, place) > [[do]]  
 
@@ -48,6 +48,6 @@ Ingulz : Anglo-Saxon homeland
 
 tangār 𒁮𒃼 tamkārum 𒌓𒅗𒊒 	tam-ka-ru | merchant | تاجر tāgir  
 
-𓇓 𓏏 𓈖 sultan < šartan < [[shar]][[don]] < [[zar]][[don]] <> 𐌸𐌹𐌿𐌳𐌰𐌽 þiudan
+𓇓 𓏏 𓈖 sultan < šartan < [[shar]][[don]] < [[zar]][[don]] ⇔ 𐌸𐌹𐌿𐌳𐌰𐌽 þiudan  
 
-𓏎 𓈖 მოიტანს mɔitˀɑns 𐌼𐌰𐌹𐌸𐌼𐍃 mizdan @ Goth (Mitgift) mit.don ⇔ [[mission]] 
+𓏎 𓈖 მოიტანს mɔitˀɑns 𐌼𐌰𐌹𐌸𐌼𐍃 mizdan @ Goth (Mitgift) mit.don ⇔ [[mission]]  

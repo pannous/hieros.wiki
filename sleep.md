@@ -1,6 +1,6 @@
-# sleep
+# sleep  
 
-𓁀 ⲉⲛⲕⲟⲧ “sleep” <> [[night]] 𓈖 𓌰 nächtigen
+𓁀 ⲉⲛⲕⲟⲧ “sleep” ⇔ [[night]] 𓈖 𓌰 nächtigen  
 
 𓈖 𓌰 𓅓 𓂝 𓁀 #ⲉⲛⲕⲟⲧ[[ma]]  
 
@@ -14,7 +14,7 @@ noma    ኖመ  𓈖 𓌰 𓅓 𓂝 𓁀   ⲉⲛⲕⲟⲧ   √night  𓐪 𓂧
 𒃢 SILA₄(PA𒉺) > sheep ⇔ sleep ⇔ snoring s'[[night]]  
 
 
-𓋴 𓃀 𓇼 <> evening / night شب šab شپ šap شپه špa ᏒᎠᏱ svayi 𐎧𐏁𐎱 xšap
-𓋴 𓃀 𓇼 <> night dawn 𓂧 𓍯 𓅱 𓇼 :
+𓋴 𓃀 𓇼 ⇔ evening / night شب šab شپ šap شپه špa ᏒᎠᏱ svayi 𐎧𐏁𐎱 xšap  
+𓋴 𓃀 𓇼 ⇔ night dawn 𓂧 𓍯 𓅱 𓇼 :  
 𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star | => צַפְרָא ṣap̄rā (morning) > صَبَاح ṣabāḥ صبح sobh ਸਵੇਰ saver  सुबह subah  => sober  
 𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star | => [[dawn]] [[dorn]] [[3]]  

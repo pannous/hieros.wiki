@@ -27,7 +27,7 @@ hear: 𓋴𓅓𓂸𓏏𓄔 شنیدن šenidan
 
 
 
-QED  
+☑  
 
 𓌢𓈖𓂉 smell/sense  
 𓋴 𓋴 𓂉 breathe, smell|sense  

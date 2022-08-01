@@ -4,8 +4,8 @@
 𓋴 𓏃 𓈖 𓏏 𓊛 | © take southward | κυβερνήτης kubernḗtēs ?  
 
 
-𒊬𒈤𒋗𒋾 	šar meḫ šuti
-𒊬𒈤𒋗𒋾 	south wind
+𒊬𒈤𒋗𒋾 	šar meḫ šuti  
+𒊬𒈤𒋗𒋾 	south wind  
 
 South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭𒌓 [[mizraim]]  [[sun]]  
 

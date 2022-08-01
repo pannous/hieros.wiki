@@ -9,7 +9,7 @@
 
 
 
-𒆲𒋗 	kun-šu •kemmer…  <> mayor consul
+𒆲𒋗 	kun-šu •kemmer…  ⇔ mayor consul  
 𒆲𒋗 	emmer  
 
 

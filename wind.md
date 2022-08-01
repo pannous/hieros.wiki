@@ -7,11 +7,11 @@
 
 
 𒅒 wind rose ⇔  
-𒅎 ᵡINM ἄνεμος ánemos “wind, breeze” 
+𒅎 ᵡINM ἄνεμος ánemos “wind, breeze”  
 𒅎 ᵡIMᶥ քամի kʿami  wind  
 
-𒊬𒈤𒋗𒋾 	šar meḫ šuti
-𒊬𒈤𒋗𒋾 	south wind
+𒊬𒈤𒋗𒋾 	šar meḫ šuti  
+𒊬𒈤𒋗𒋾 	south wind  
 
 Wind strong Romance / Germanic root  
 
@@ -161,5 +161,5 @@ KUR
 𒀊𒌅 	ap-tu apertūra +++  
 𒀊𒌅 	(window) opening, ouverture  ⇔ GIŠ lu-ut-ta-a-us luttāi window  
 
-𒊏𒈠𒉡 	ra-ma-nu <> ʳāñme <> 𒅎 ᵡINM ἄνεμος ánemos, “wind, breeze”
-𒊏𒈠𒉡 	self
+𒊏𒈠𒉡 	ra-ma-nu ⇔ ʳāñme ⇔ 𒅎 ᵡINM ἄνεμος ánemos, “wind, breeze”  
+𒊏𒈠𒉡 	self  

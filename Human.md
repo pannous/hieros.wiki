@@ -102,7 +102,7 @@ Barath Persian
 
   fear, dread, disturbance 𓈖𓂋𓆂𓂡  
 ní @sumer  
-ἔnτrοma ⇔ trauma, tremble, terror𓆂, ϯϩⲟϯ, ⲑⲉⲣϣⲟ⳼ ⇔ 𓊹 andro,roma QED  
+ἔnτrοma ⇔ trauma, tremble, terror𓆂, ϯϩⲟϯ, ⲑⲉⲣϣⲟ⳼ ⇔ 𓊹 andro,roma ☑  
 
 E-Gypsies:Sinti&Roma vs Römer  
 

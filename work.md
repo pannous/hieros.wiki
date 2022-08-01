@@ -1,4 +1,4 @@
-# work 𓅡𓎡𓂡
+# work 𓅡𓎡𓂡  
 
 [[𓂓]] •dvrkar / kvrkar  
 
@@ -10,10 +10,10 @@
 
 𓃀 𓎛 𓀜 𓏜 | forced labour | (tra)baher ⇔ buckeln puck pain@greece / trabaher travailler  
 
-𓐪 𓂧 𓏌 𓀢 𓀜 | build, fashion (men) | builder
-𓊪 𓏏 𓎛 | “create” |potah pyutk-@Tocharian бүтээх büteekh πλάθω plátho ဖန်တီး hpanti 
-𓊪 𓏏 𓎛 | “create” |potah ဖန်တီး hpanti 𒁀𒉡 ba-nu banu •bauen बनाना banānā បង្ក bɑngkɑɑ ဖန် hpan 
-𓊪 𓏏 𓎛 | “create” | آفریدن âfaridan בָּרָא bará 
+𓐪 𓂧 𓏌 𓀢 𓀜 | build, fashion (men) | builder  
+𓊪 𓏏 𓎛 | “create” |potah pyutk-@Tocharian бүтээх büteekh πλάθω plátho ဖန်တီး hpanti  
+𓊪 𓏏 𓎛 | “create” |potah ဖန်တီး hpanti 𒁀𒉡 ba-nu banu •bauen बनाना banānā បង្ក bɑngkɑɑ ဖန် hpan  
+𓊪 𓏏 𓎛 | “create” | آفریدن âfaridan בָּרָא bará  
 
 Pack Esel [[𓃘]] 𓎤 𓊪 ⇔  
 

@@ -8,7 +8,7 @@
 
 [[𓏛]] [[MAN]] < nomen > [[NAM]] 𒉆 omen name  
 
-𓈖𓆑𓄿 	那 nà  นั่น nán = 𓆑  QED  
+𓈖𓆑𓄿 	那 nà  นั่น nán = 𓆑  ☑  
 𓈖𓍇𓏌𓅱  nämlich-diese √nehmen = 𒉆 nam  
 𓈖𓈟𓅓𓂝𓈖 (non enclitic part.) surely, assuredly | nämlich!  
 𓈖𓅓𓂝  (int.) who ?, what ?|nam.who? nämlich-wer? nur@Basque nǎ 哪 … ?  

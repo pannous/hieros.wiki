@@ -1,4 +1,4 @@
-# skin
+# skin  
 
 ma.skin ⇔ kaskin kašiⁿ կաշ [[𒋢]] KUŚ  
 mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  

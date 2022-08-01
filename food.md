@@ -25,5 +25,5 @@
 𒄿𒌍𒉡   festival  
 
 
-𒋫𒆰𒌅 	ta-kul-tu te.cult t'okul™ !
-𒋫𒆰𒌅 	(cultic) meal
+𒋫𒆰𒌅 	ta-kul-tu te.cult t'okul™ !  
+𒋫𒆰𒌅 	(cultic) meal  

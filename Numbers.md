@@ -209,7 +209,7 @@ Article: [[number-shift]]
 
 Extra:  
 
-[𓆈](𓆈) 𓇋[𓆎](𓆎), ἐχῖν, Echse, exa, Aesche, 𓂝[𓈙](𓈙) ⇔ ἑκατόν 10^^2  
+[𓆈](𓆈) 𓇋[𓆎](𓆎), ἐχῖν, Echse, exa, Aesche, 𓂝[𓈙](𓈙) ⇔ ἑκατόν 10^²  
 
 [𓏠](𓏠) Menge manche number many mega much macha 𓉻𓂝[𓄿](𓄿)𓏜 Acha ⇔ [𓆈](𓆈)  
 [𓏶](𓏶) 𒈦 Mas Maß ⇔ more moore [𓃶](𓃶) Gut 𒇻 goat 𒈧 encore [𓋹](𓋹)  
@@ -234,7 +234,7 @@ Orders of magniture:
 𓏤	1.zeh 𓏺  einzeln Z1    1st order	甲 jiǎ  子 zǐ(ffer)  
 𓎆	10 Zehn (tent 𓎆 V20)   2nd order  
 𓎆𓎆𓎆𓎆𓎆     60 shittiyn shit-teen'	𐎌𐎌𐎌iym sixty / three score  
-𓍢	100 Hun3rd/Hun'tau V1 Hand (P*L)und 𓍢 𓅱 Huhn 𓃡 QED 3rd order 𓊃 centipede cien : hund hantel 巴 百 bǎi  𓐍𓂸𓏏kent=3!! 100cent=3'rd order!!  
+𓍢	100 Hun3rd/Hun'tau V1 Hand (P*L)und 𓍢 𓅱 Huhn 𓃡 ☑ 3rd order 𓊃 centipede cien : hund hantel 巴 百 bǎi  𓐍𓂸𓏏kent=3!! 100cent=3'rd order!!  
 𓆼	1.000 (FRüh)Tow-Zehn (𓍢𓎆)  M12(+T11)  𓆼   fr=>4rth order ♀  早 zǎo ꜩau-cent giant 千 qiān CHIA?  
 千 1.000 qiān 𓐍𓆼𓄿𓅱 +++  
 万 𓆼𓄿 𓆼𓅱𓎸 Wanne = WAN 万! 'Myriade' 10000 𓆼 1000  ⇔ 万 wandern ⇨ fern 不​复 bu.fu = ¬found=lost  

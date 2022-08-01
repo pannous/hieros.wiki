@@ -2,7 +2,7 @@
 
 [[𒉼]] PAN 𒌀𒉺𒉡   til-pa-nu “bow”  
 
-[[𓎟]] Pan (Pfanne) as in 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | •Pankal QED  
+[[𓎟]] Pan (Pfanne) as in 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | •Pankal ☑  
 
 [[𓃀𓍢]]𓎟 all people, every[[one]] ⇔ pan poly populus …  
 

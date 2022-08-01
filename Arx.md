@@ -9,7 +9,7 @@ Arxer-men  𓊾 Art	Standard Kunst
 Arxer-men  𓌎 𓌏 Axe  
 Arxer-men  𓎅 Arc  Architekten 𓎆  𓉼  
 Arxer-men 𓈗 Ach = Wasser, Aachen, Lache, Lehrach, Arche Noah (Nun Urmeer), Berg Karabach  ⇔ Acker, Agro?  
-Arxer-men Akkad Archaic = Alt qed  
+Arxer-men Akkad Archaic = Alt ☑  
 
 Hier-archie Ger-archie  
 Die alte Herrschaft der Germanen.  

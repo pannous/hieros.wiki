@@ -2,7 +2,7 @@
 𓃀 𓂝 𓃀 𓂝 𓀢 | drink | bebér bibo@Lat ++++  
 𓃀 𓂝 𓃀 𓂝 𓈗 | drink | boire [[duplication]]  
 
-𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb <> λmb ) QED 𒆗𒆗𒌅 lap-tu [[doubling]]
+𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb ⇔ λmb ) ☑ 𒆗𒆗𒌅 lap-tu [[doubling]]  
 
 𓊃𓅨𓂋𓏊 ажəра  ɑ-ʐərɑ (ver)zehren  
 𓋴𓅨𓂋𓇋𓈗𓀁 | drink | شَرَاب šarāb… 𓋴𓂋𓅓  

@@ -10,5 +10,5 @@
 𓂠  
 
 
-𒊏𒋗 	ra-šu rich, reach, rejoice
-𒊏𒋗 	celebration, get, rejoicing, rich, to acquire
+𒊏𒋗 	ra-šu rich, reach, rejoice  
+𒊏𒋗 	celebration, get, rejoicing, rich, to acquire  

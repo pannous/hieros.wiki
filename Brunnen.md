@@ -1,1 +1,1 @@
-[[𓈞]] Brunn [[𓈟]] inn
+[[𓈞]] Brunn [[𓈟]] inn  

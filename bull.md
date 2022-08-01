@@ -13,12 +13,12 @@ see [[alpha]] [[cow]] [[taur]]
 𒁍 bu  bull in 𒀠𒁍  
 𒀠𒁍 	al-pu 	bull, ox [[𓃓]]   ( 𒀠 al ☑ )  
 
-Complete reduction in alphabets
+Complete reduction in alphabets  
 
-[[𓄋]] U < V < W < B < P part ~ [par](bull) פָּרָה ~ 𓄋 ~ 𓃾 ~ α ~ a ~ ou 
+[[𓄋]] U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  
 
-[𓃾](𓃾) α  alpha
-[𓃾](𓃾) α  al'pha [ال](article)
+[𓃾](𓃾) α  alpha  
+[𓃾](𓃾) α  al'pha [ال](article)  
 [𓃾](𓃾) α  al'phai : das Vieh  
 [𓃾](𓃾) α  al'phal : the bull  
 [𓃾](𓃾) α  al'par פר : the [[bull]]  
@@ -39,8 +39,8 @@ Complete reduction in alphabets
 𒁍𒇻 	bu-lu  animals, livestock ⇔ poly  
 
 
-𒊑𒈬 	ri-mu [[ram]]
-𒊑𒈬 	wild bull
+𒊑𒈬 	ri-mu [[ram]]  
+𒊑𒈬 	wild bull  
 
 βυρσοδέψης bursodépsēs Färber / Gerber!  
 

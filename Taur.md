@@ -1,6 +1,6 @@
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 𒋫 [[Taur]]/[[cattle]] [[𒄞]] gudeal [[cow]]® үгеҙ ügeð  𓃖 𓃕  
 
-# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]
+# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]  
 
 [[☽]] տարի tari 𒋫 [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 
@@ -34,9 +34,9 @@ Interestingly but unsurprisingly, Egyptian has the longest roots:
 
 [[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ  
 
-𒋭 ţābu 𒋫𒁍 ṭa-bu top  “good, sweet”
+𒋭 ţābu 𒋫𒁍 ṭa-bu top  “good, sweet”  
 
-𒋫𒁉𒄷 	ta-bi-ḫu  butcher
+𒋫𒁉𒄷 	ta-bi-ḫu  butcher  
 
 
 Feminine form of Taur:  
@@ -82,7 +82,7 @@ Unusual consistent reading 𓌻 AmaTa ?
 𓌻 𓂋 𓂋 𓏏 𓉕 𓉐 | street, avenue (of statues) | matarroad > maur-road  Tret ⇔ track  
 
 
-𓈞 𓏏 𓄰 | womb, vulva, uterus | gastēro@Stier,guest QED ++++++  
+𓈞 𓏏 𓄰 | womb, vulva, uterus | gastēro@Stier,guest ☑ ++++++  
 𓈞 𓏏 𓃒 | womb, uterus | uterus@Taurus! ++++ husterā < gastēro > hysteria?  
 𓈞 𓏏 𓄰 | womb, uterus | uterus@Taurus! ++++  garbha-sthāna  
 𓈞 𓏏 𓄰 | cow | gastēro@Stier ⇔ gudea  
@@ -94,9 +94,9 @@ Unusual consistent reading 𓌻 AmaTa ?
 ⲧⲱⲣϣ tōrš either unrelated to taurus, or 𓄟 needs examiniation, yielding •taumrus?  
 ⲧⲱⲣϣ tōrš     𓏏 𓄟 𓋴 𓏞 𓏜    red  
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
-ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red QED  
+ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑  
 
-# [[cheese]]
+# [[cheese]]  
 τυρί tyrí τυρός turós 𐀶-𐀫	tu-ro	Mycenaean: 𐀶𐁊 tu-ryo 𐂤 sīrs  
 
 Taur ⇔ Bauer > bull  
@@ -135,8 +135,8 @@ alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]
 𒁕𒁕𒊒 	da-da-ru •the Taurus  
 𒁕𒁕𒊒 	(a foetid plant, phps.) centaury  
 
-𒌅𒊏𒄷 	tu-ra-ḫu
-𒌅𒊏𒄷 	mountain goat, wild goat
+𒌅𒊏𒄷 	tu-ra-ḫu  
+𒌅𒊏𒄷 	mountain goat, wild goat  
 
-𒊭𒄷𒀀𒉿 	ša-ḫu a-pi
-𒊭𒄷𒀀𒉿 	wild boar
+𒊭𒄷𒀀𒉿 	ša-ḫu a-pi  
+𒊭𒄷𒀀𒉿 	wild boar  

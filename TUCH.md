@@ -37,7 +37,7 @@ tumnun [[mend]] menenun tenun nähen Naht Neith (goddess of weaving II) 𓋌 �
 𓏛 𓏏 𓏤  | book | ⇔ Tuch [[tex]] text maybe?  
 
 
-𒋫𒆗𒌅 	ta-kal-tu תִּיק tik тоҡ toq[cul] тоҡсай toqsay taga taška Tasche <> 
-𒋫𒆗𒌅 	ta-kal-tu <> Sackerl 𒊭𒋡𒇻 ša-qa-lu σακούλα sakoúla σάκος sákos suek duk
-𒋫𒆗𒌅 	ta-kal-tu  θύλακος thúlakos تېله telá permuted ( or k>g>ύ>y>ú ) √ Tuch
-𒋫𒆗𒌅 	bag
+𒋫𒆗𒌅 	ta-kal-tu תִּיק tik тоҡ toq[cul] тоҡсай toqsay taga taška Tasche ⇔  
+𒋫𒆗𒌅 	ta-kal-tu ⇔ Sackerl 𒊭𒋡𒇻 ša-qa-lu σακούλα sakoúla σάκος sákos suek duk  
+𒋫𒆗𒌅 	ta-kal-tu  θύλακος thúlakos تېله telá permuted ( or k>g>ύ>y>ú ) √ Tuch  
+𒋫𒆗𒌅 	bag  

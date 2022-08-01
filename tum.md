@@ -16,7 +16,7 @@ We use '™' as abbrevation for TUM < terminal [[𓏛]]
 
 [[𒉆]] SÍN šīm  
 [[𒉆]] SIM < TUM ?  
-[[𒉆]] šīmtum “fate” QED  
+[[𒉆]] šīmtum “fate” ☑  
 
 [تمام](https://en.m.wiktionary.org/wiki/تمام) en[tirety](ter) [[𓊃]] [[com]]pleteness  
 
@@ -33,7 +33,7 @@ We use '™' as abbrevation for TUM < terminal [[𓏛]]
 𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | avki.[[tum]] 𓏏 𓈓 𓅓 𓄿  
 
 Elusive / lost / silent -tum (french -ent)  
-𓂋 𓊃 𓌘 𓏲 𓏏 𓁹 𓏥 | dream | recent rising risen arise երազ eraz resver™ > rêve 🤍 QED  
+𓂋 𓊃 𓌘 𓏲 𓏏 𓁹 𓏥 | dream | recent rising risen arise երազ eraz resver™ > rêve 🤍 ☑  
 
 
 Mahātmā  Mahā.tmā "great-souled" "venerable"  

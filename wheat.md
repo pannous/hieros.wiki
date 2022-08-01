@@ -1,4 +1,4 @@
-# wheat ⇔ barley 𓇗
+# wheat ⇔ barley 𓇗  
 
 𓃀 𓂧 𓏏 [[𓇣]] [[Proto]]… ? Einkorn vs Zweikorn barley, wheat ⇔ [[bright]]  
 𓃀 𓂧 𓏏 𓇣 | emmer | •pucda búza пуғдай puğday buğda бойҙай boyðay бидай bïday 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 > wheat ⇔ white ⇔ ble  
@@ -47,5 +47,5 @@ Arabic has the most unusual form with حِنْطَة ḥinṭa, “wheat” <<< 
 𓇬 𓏏 𓀁 𓏐 𓏒 𓏥 | food, fodder | > wheat? > food?  
 
 
-𒊓𒆟𒊒 	sa-ḫir-ru
-𒊓𒆟𒊒 	a net for carrying straw, barley etc.
+𒊓𒆟𒊒 	sa-ḫir-ru  
+𒊓𒆟𒊒 	a net for carrying straw, barley etc.  

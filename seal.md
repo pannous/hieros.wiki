@@ -1,4 +1,4 @@
-# seal
+# seal  
 
 𓋴 𓍑 𓏏 𓅱 𓋩||seal| signature < Siegel signal  sign  
 𓋴 𓍑 𓄿 𓇋 𓇋 𓏏 𓋩||seal|szaiiith ⇔ Zeichen  

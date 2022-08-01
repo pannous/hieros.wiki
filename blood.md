@@ -16,10 +16,10 @@
 𒁕𒈬 	da-mu •doom  
 𒁕𒈬 	blood, dark  
 
-# iron
+# iron  
 h₁ésh₂r̥ > īsarną > eisern > iron  
 
-# barzel “iron”
+# barzel “iron”  
 𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |  
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) |  
 𒌓𒉣𒇻 	par-zil-lu | iron | 𐤁𐤓𐤆𐤋 brzl /barzel/ “iron” פַּרְזְלָא ܦܪܙܠܐ parzəlā 𐎁𐎗 𐎏 𐎍 brḏl ⇔ bronzeˡ  

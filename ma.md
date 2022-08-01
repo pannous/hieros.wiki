@@ -9,7 +9,7 @@
 
 [[ⲙ]] μαι ⋍ moi verb suffix ( < [[mir]] )  
 
--ma ᵐ universal noun suffix
+-ma ᵐ universal noun suffix  
 -ma akkadian suffix (oblique) [[𒌝]] um  
 𒁾𒊬 dubsar, “scribe” #ṭupšarrum  
 
@@ -22,10 +22,10 @@ ma- ⲙⲉⲧ- meta prefix e.g. ⲙⲉⲧⲛⲏⲃ lordship √ 𓎟 ⲛⲏⲃ
 [[ⲙ]] imperative  
 [[𓂟]] < [[𓂞]] : ϯ => ϯⲙ da => [[dom]] : give me 𓂟 ⲙⲟⲓ ⲙⲁ-  
 
-Ma as question particle <> [[maat]]
+Ma as question particle ⇔ [[maat]]  
 ⲙⲏ      🇬🇷 interrog. do?, did?; whether < “really?” “verily?” :  
 ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]  
-mǎ ma 吗 ?
+mǎ ma 吗 ?  
 
 <!-- todo: better example L:) -->  
 𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  
@@ -180,7 +180,7 @@ sunset | مَغْرِب maḡrib = غُرُوب ḡurūb
 
 
 𓎛 𓈖 𓎡 𓏏 𓋳 | bed | #ⲉⲛⲕⲟⲧ 𓎛night ཉལ་ཁྲི nyal khri ᎦᏂᏟ ganitli Nacht…Tuch? NA2 [[𒈿]] [[nest]]?  
-𓈖 𓌰 𓅓 𓂝 𓁀 #ⲉⲛⲕⲟⲧ.[[ma]] sleep
+𓈖 𓌰 𓅓 𓂝 𓁀 #ⲉⲛⲕⲟⲧ.[[ma]] sleep  
 
 
 

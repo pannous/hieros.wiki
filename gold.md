@@ -32,5 +32,5 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 
 𓅓 𓐍 𓏏 𓃀 𓏏 𓊌 | an ornament (of gold) | Makrit-Band ?  << specific!  Karat 𓐍 𓏏 > 𓐍 𓋴 𓋞 ?  
 
-𒆪𒅆𒊒 	kur-ši-ru <> croesus @ Goth
-𒆪𒅆𒊒 	profit, success
+𒆪𒅆𒊒 	kur-ši-ru ⇔ croesus @ Goth  
+𒆪𒅆𒊒 	profit, success  

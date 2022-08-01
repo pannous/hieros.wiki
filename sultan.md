@@ -1,5 +1,5 @@
-𓇓 سُلْت sult ~ [rye](king) [[𓇔]]
-𓇓 𓏏 𓈖 sultan < šartan < [[shar]][[don]] < [[zar]][[don]] <> 𐌸𐌹𐌿𐌳𐌰𐌽 þiudan 
+𓇓 سُلْت sult ⋍ [rye](king) [[𓇔]]  
+𓇓 𓏏 𓈖 sultan < šartan < [[shar]][[don]] < [[zar]][[don]] ⇔ 𐌸𐌹𐌿𐌳𐌰𐌽 þiudan  
 𓇓 𓏏 	ⲟⲩⲣⲟ  shouros    ♂  
 𓇓 𓈞 𓏏 ⲟⲩⲣⲱ shouriš(a) ♀  
 

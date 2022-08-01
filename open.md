@@ -1,5 +1,5 @@
 [𓍏](𓍏)  ⲁⲟⲩⲱⲛ ouphvn/apourwn open  
-𓅱 𓊪 [[𓄋]] | open| open up #wp 
+𓅱 𓊪 [[𓄋]] | open| open up #wp  
 𓄋 𓊪 𓏴 | open, open up, inaugurate, part, separate, divide, judge, discern, distinguish, take|  
 [[𒀊]] ap open…  
 𒀊𒌅 	ap-tu apertūra (window) opening, overture  
@@ -10,15 +10,15 @@
 𓃹 𓉿 | open up| hoppen obun(ny) ++  
 𓃹 𓈖 𓉿 𓂡 | open, open up, rip open| 'oppen  
 𓈌 𓅡 | open ⋍| !  
-𓋴 𓃹 𓈖 𓉿 𓂡 | © open| sesame? shoppen?  separante?
+𓋴 𓃹 𓈖 𓉿 𓂡 | © open| sesame? shoppen?  separante?  
 
-𓍏 𓃀 𓏏 𓏛 | opening|   𒉿𒌅 	pe-tu petu פָּתוּחַ patúakh apiart aberto √[[part]] “to open” odprt 
-𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ~ part ?
+𓍏 𓃀 𓏏 𓏛 | opening|   𒉿𒌅 	pe-tu petu פָּתוּחַ patúakh apiart aberto √[[part]] “to open” odprt  
+𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ⋍ part ?  
 𓎛 𓊪 𓂧 𓂐 | open (mouth) | •heʳpetu 𒁍𒉿𒌅 puʳ-pe-tu open the mouth  
 𓇉 𓄿 𓊪 𓂧 | open (mouth) | •haʳpetu 𒁍𒉿𒌅 puʳ-pe-tu open the mouth  
 𓈖 𓐍 𓃀 𓏴 | open (a mine)| … 𓃀 𓏴  break ⇔ 𓃀 𓇋 𓈞 𓈉 mine “Bruch” ⇔ Bergbau  
 𓊪 𓎼 𓇷 𓂡 | open | ⇔  bruch broken ? 1/pochen 1/peg pun?  
-𓊪 𓎼 𓇋 𓀁 | be open (of wounds) | pochen
+𓊪 𓎼 𓇋 𓀁 | be open (of wounds) | pochen  
 
 𓊃 𓈖 𓊌 𓉿 𓂡 | open|stänga / širý / -- مفتوح maphtouhon  
 𓊃 𓈙 𓉿 | open | δesch: deschis ROM! ++ / ←ƒ> תם shâtham shaw-tham'® to unveil (figuratively): - be open.  

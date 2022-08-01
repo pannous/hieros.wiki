@@ -171,5 +171,5 @@ Greek coine:
 𒉺𒅁𒊒 	a temple official, thigh  
 
 
-𒆠𒆳𒌅 	ki-nat-tu
-𒆠𒆳𒌅 	employee, menial
+𒆠𒆳𒌅 	ki-nat-tu  
+𒆠𒆳𒌅 	employee, menial  

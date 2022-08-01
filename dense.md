@@ -1,6 +1,6 @@
 Basque astun 𓊌 ⋍ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖𓋴𓍘𓏜  
 
-# baryo bear burden
+# baryo bear burden  
 𓃀 𒁇 bar  
 𓉐 port  
 𓏎 bring  
@@ -11,7 +11,7 @@ Basque astun 𓊌 ⋍ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖�
 
 𒄖𒁀𒊒 	gu-ba-ru (copper) bar, (metal) bar, ingot  
 
-# dense дэнс
+# dense дэнс  
 𓂧 𓈖 𓋴 𓍖 𓊌 þyngd дэнс dense = weight(y) dank ⇔ жин jin težina тегло́ tegló dagsen ?  
 𓂧 𓈖 𓋴 𓍖 𓏜  წონა čˀɔnɑ… ծանր canr წონა c̣ona (•con…?) Armenian ∈ PIE ⇔ 𓎷 cone stone cân nặng trọng lượng 重量  
 𓂧 𓈖 𓋴 𓍖 𓊌 χensa < ахьанҭа	ɑχʲentʰɑ << all Caucasian >>  
@@ -43,8 +43,8 @@ heavy mai nauyi   ⇔ 𓂧 𓈖𓋴  ma.ce naugi ⇔ Neige nieder
 𒄋 alim 𒂊𒈝 e-lum "bison; heavy, important" #ditānu kabtu kusarikku  
 
 
-# •du-qul-tu
-𒋗𒆰𒌅 	šu-qul-tu scale™ scaledom scaled “weight”
-𒋗𒆰𒌅 	šu-qul-tu se.kaal™ “weight” scale
-𒋗𒆰𒌅 	šu-qul-tu <> se•kauriþa 𐌺𐌰𐌿𐍂𐌹𐌸𐌰 kuruz 𐌺𐌰𐌿𐍂𐌿𐍃 𐌺𐌰𐌿𐍂𐌴𐌹 kaurei™ PIE gʷréh₂us “weight”
-𒋗𒆰𒌅 	šu-qul-tu <?> ክብደት kəbdät “weight”
+# •du-qul-tu  
+𒋗𒆰𒌅 	šu-qul-tu scale™ scaledom scaled “weight”  
+𒋗𒆰𒌅 	šu-qul-tu se.kaal™ “weight” scale  
+𒋗𒆰𒌅 	šu-qul-tu ⇔ se•kauriþa 𐌺𐌰𐌿𐍂𐌹𐌸𐌰 kuruz 𐌺𐌰𐌿𐍂𐌿𐍃 𐌺𐌰𐌿𐍂𐌴𐌹 kaurei™ PIE gʷréh₂us “weight”  
+𒋗𒆰𒌅 	šu-qul-tu <?> ክብደት kəbdät “weight”  

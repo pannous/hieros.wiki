@@ -1,20 +1,20 @@
 Red [colors](colors)  
 
-𓂋 red = mouth @ Russian
-𓂋 ratio 𒊑𒋗 	rešu [[head]] 
+𓂋 red = mouth @ Russian  
+𓂋 ratio 𒊑𒋗 	rešu [[head]]  
 
-𒊑𒋗𒌅 	ri-šu-tu «rosette»	reddening, redness
+𒊑𒋗𒌅 	ri-šu-tu «rosette»	reddening, redness  
 
-𓂧 𓈙 𓂋 𓅟 red | «rosette» reverse
-𓂧 𓈙 𓂋 𓏏 𓈉   | das Rot : desert [[rebus]]
+𓂧 𓈙 𓂋 𓅟 red | «rosette» reverse  
+𓂧 𓈙 𓂋 𓏏 𓈉   | das Rot : desert [[rebus]]  
 
 ⲙⲟⲣϣ mars ♂ [[marsh]] ⇔ tomate thomas 𓏏 𓄟 𓋴 𓏞 𓏜, 𓍘 𓅓 𓋴 𓏞, 𓍿 𓅓 𓋴 𓏞 𓂧 𓇋 𓏇 𓋳  
-ⲙⲟⲣϣ ma.rose rouge    
+ⲙⲟⲣϣ ma.rose rouge  
 ⲧⲱⲣϣ te.rose rouge  
 
 ⲧⲱⲣϣ tōrš     𓏏 𓄟 𓋴 𓏞 𓏜 [[taur]]us?  𓏏𓄟 d.m/r? •derma de.merah !  
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok) #dšr  
-ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red QED  
+ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑  
 
 𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint དམརཔོ dmrpo > ແດງ dǣng “red”  
 𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis qırmızı قرمز ghermez *kŕ̥miš “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל karmīl “red”  
@@ -23,13 +23,13 @@ Red [colors](colors)
 𓍿𓅓𓋴𓏞 ⋍ χρῶμα khrôma “(chrome) color” ⇔ chromatics  
 𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[green](green) 𓎡𓄿⋍chroma/chlora  
 
-<>
+⇔  
 
-# fired
-𒉿𒇻 	pi-ram «fire, purple» to be red, resting place
+# fired  
+𒉿𒇻 	pi-ram «fire, purple» to be red, resting place  
 
 𓂧 𓈙 𓂋 𓏏 𓈉 | the Red Land, desert| [[dash]]-[[red]] ⋍ desert ⇔ [[𓅟]] 𓏏 𓈉  
-𓂧 𓈙 𓂋 𓏏 𓈉 | DAŠRA > 𒁱 DARA4 
+𓂧 𓈙 𓂋 𓏏 𓈉 | DAŠRA > 𒁱 DARA4  
 
 𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE *dʰerg- “darken” đỏ  
 𒁱 DARA4 | red | δary червен červen qırmızı [crimson](red)  
@@ -97,9 +97,9 @@ Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσι�
 
 ⇔ ἐρυθρός erythros  
 
-𒁺 	RE₆ red?-speckled stone
+𒁺 	RE₆ red?-speckled stone  
 
-𒁍𒉌 buʳ-ni burning brightening  <>
-𒊓𒊏𒁍 	sa-ra-puʳ dye (red), fire, to burn
+𒁍𒉌 buʳ-ni burning brightening  ⇔  
+𒊓𒊏𒁍 	sa-ra-puʳ dye (red), fire, to burn  
 
-QED  
+☑  

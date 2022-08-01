@@ -4,18 +4,18 @@ Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר má'ger möger ⇔ [[
 
 [[𓌹]] [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]]  
 
-𒈥 mar = 𓌻 amore 𒈠𒉿𒊒 	ma-ya-ru mayaru	مِحْرَاث  miḥrāṯ 
+𒈥 mar = 𓌻 amore 𒈠𒉿𒊒 	ma-ya-ru mayaru	مِحْرَاث  miḥrāṯ  
 𒈥 mar = 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 [[𓃗]][[𓌝]] ⇔ amicare  
 
 𓌸𓂋 𒀠𒇻 	al-lu 	hoe, pickaxe  
 
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]] > [[care]]  
 [𓌸](𓌸) Hammer [𓍁](𓍁) Hoe#mer merit, مِحْرَاث miḥrāṯ, la mur, amur ♡ amore aimer adMire marry  
-𓌸 Hebel 𓉔 𓃀 𓍁 => l'Hiebe / la Hebe = Liebe / love
+𓌸 Hebel 𓉔 𓃀 𓍁 => l'Hiebe / la Hebe = Liebe / love  
 𓌸 Hebel  أَحَبَّ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love  
 𓌸 Hacke 𓌸𓂋 [[ha]][q̇war](https://en.wiktionary.org/wiki/%E1%83%A1%E1%83%98%E1%83%A7%E1%83%A3%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98) < ፍቅር fəḳr affection  
 𓌸 Hacke ma.hacken [mögen](moye) 𓌸 מעדר má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. ♡  
-𓌸 ~ 𓌻 ~ 𒈥 ~ 𒉿𒊒  pi-ru > pilu “plough” <> philie 𓌸𓂋 polygamous (gram [[𓂋]])  
+𓌸 ⋍ 𓌻 ⋍ 𒈥 ⋍ 𒉿𒊒  pi-ru > pilu “plough” ⇔ philie 𓌸𓂋 polygamous (gram [[𓂋]])  
 
 Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://camo.githubusercontent.com/316fe59307f5c2ff98338e8d2170276bc02385583f86001b9371b2cf761edc68/687474703a2f2f7777772e656779707470726976617465746f757267756964652e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30352f416e6369656e742d456779707469616e2d6172742d7468652d4c696279616e2d70616c65747465322e706e67)  
 
@@ -29,7 +29,7 @@ dj
 𓌸 מעדר má'der (hoe) ⇔ murder 𓌻 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 | crocodiles | Mörder 𓏱  
 𓌸 (thAU')MER 𓆊 màrà < মগৰ mogor 𓆊 تِمْسَاح timsāḥ  
 𓌸 (thAU')MER 𓌸 𓌹 𓌺 𓌻[𓌼](𓌼) M/B  
-𓌸 (S)mer @[PIE](PIE) QED ++  
+𓌸 (S)mer @[PIE](PIE) ☑ ++  
 𓌸 marry merry Marie 𓁒  მხიარული mxiɑruli [Santa](Santa) Maria ♀ vs ☿ Merkur?  
 𓌸 Amur ♡ 𓈗 more  𓌸𓂋𓈘  [aimerotic](https://en.wikipedia.org/wiki/Mero%C3%AB)  Homer [𓈗](𓈗)  
 𓌸 hoe#mer ♡ häm vs harm hammer  
@@ -112,6 +112,6 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𒀀𒄯𒊓𒉡 	wild pigeon ⇔ peace + love!  
 
 
-# philie ⇔
+# philie ⇔  
 𒂊𒀳𒉡 	e-pin-nu  
 𒂊𒀳𒉡 	(seed) plough  

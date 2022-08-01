@@ -1,7 +1,7 @@
 [[𓇳]] *RA < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa  
 𓇳 sundra ⇔ 𒀭 starn  
 
-🌞 ⇔ 🌕
+🌞 ⇔ 🌕  
 
 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  
 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!) <  
@@ -12,9 +12,9 @@
 𓊃𓅱𓇳 #zwʳᵃ #zwⁿ sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
-𓈙 𓈗 𓇳 | Summer (season) | #šmw “Harvest” ShaMarRa summer schumera QED [[𒌓]] Shamash  
+𓈙 𓈗 𓇳 | Summer (season) | #šmw “Harvest” ShaMarRa summer schumera ☑ [[𒌓]] Shamash  
 𓆄 𓅱 𓇳 | sun, sunlight | shuin / [[sun]] ray + / [[shine]] ⇔ [[swine]] (rhyme)  
-𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / shade QED  
+𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / shade ☑  
 
 zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 yellow, white, bright  
 
@@ -42,7 +42,7 @@ R ⵕ ⵔ Ra 𓇳 日
 [[𓇳]]Sandra  
 [[𓇳]]Xander > [Indra](ntr) [[𓊹]]  
 [[𓇳]]𓁛	Sahara  
-[[𓇳]]𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš QED  
+[[𓇳]]𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš ☑  
 [[𓇳]] Sarah [[𒊓]][[𒄴]] [sa-aḫ](https://en.wiktionary.org/wiki/%F0%92%8A%93%F0%92%84%B4#Kassite)  
 [[𓇳]] SoRal > sorelh! серло serlo > soleil solar > sōl  Sol year  
 [[𓇳]] Sarah > արևայի ᴴareway > ἡλια ἥλιος hḗlio helio ⇔ hell  

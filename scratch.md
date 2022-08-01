@@ -10,7 +10,7 @@ scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root 
 
 𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]]  
 
-𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra… QED ++ !!  
+𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra… ☑ ++ !!  
 
 𒂊𒆠𒆪 	e-ke-ku •ᵍ-kar-çu  
 𒂊𒆠𒆪 	to scratch  

@@ -1,6 +1,6 @@
-# court
+# court  
 
-see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]] 
+see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]  
 
 𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne |  
 
@@ -11,31 +11,31 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 
 𓍿 𓂋 𓀀 𓁐 𓏥 | (collective n.) man, men, mankind, Egyptians | courtship  
 
-# Kursaal
-𒆠𒊩𒇻 	ki-sal-lu Kursaal > Vorsaal
-𒆠𒊩𒇻 	forecourt
+# Kursaal  
+𒆠𒊩𒇻 	ki-sal-lu Kursaal > Vorsaal  
+𒆠𒊩𒇻 	forecourt  
 
-𒆠𒊩𒈠𒄷 	ki-sal-ma-ḫu
-𒆠𒊩𒈠𒄷 	main court of a temple
+𒆠𒊩𒈠𒄷 	ki-sal-ma-ḫu  
+𒆠𒊩𒈠𒄷 	main court of a temple  
 
-𒆠𒋩𒊒 	ki-sur-ru 𓎼 𓋴 𓐛 Grenzer 𓇥 𓂋 𓂝 𓅱 𓏮 Grenzen “border(s)” +++
-𒆠𒋩𒊒 	border 
+𒆠𒋩𒊒 	ki-sur-ru 𓎼 𓋴 𓐛 Grenzer 𓇥 𓂋 𓂝 𓅱 𓏮 Grenzen “border(s)” +++  
+𒆠𒋩𒊒 	border  
 
-𒆠𒊩𒈛𒄷 	ki-sal-luḫ-ḫu
-𒆠𒊩𒈛𒄷 	courtyard sweeper
+𒆠𒊩𒈛𒄷 	ki-sal-luḫ-ḫu  
+𒆠𒊩𒈛𒄷 	courtyard sweeper  
 
-𒆠𒊓𒈛𒄷 	ki-sa-luḫ-ḫu
-𒆠𒊓𒈛𒄷 	courtyard sweeper
+𒆠𒊓𒈛𒄷 	ki-sa-luḫ-ḫu  
+𒆠𒊓𒈛𒄷 	courtyard sweeper  
 
-𒆠𒊒 	ki-ru court
-𒆠𒊒 	orchard, (fruit) plantation
-<??>
-𒆠𒊒 	ki-ru  کوره kure քուրա kʿura քուրայ kʿuray горн gorn kohó horno caldera “kiln” <> cairn <> cook
-𒆠𒊒 	kiln , oven @ court?
+𒆠𒊒 	ki-ru court  
+𒆠𒊒 	orchard, (fruit) plantation  
+<??>  
+𒆠𒊒 	ki-ru  کوره kure քուրա kʿura քուրայ kʿuray горн gorn kohó horno caldera “kiln” ⇔ cairn ⇔ cook  
+𒆠𒊒 	kiln , oven @ court?  
 
-𒆠𒊓𒈛𒄷 	ki-sa-luḫ-ḫu
-𒆠𒊓𒈛𒄷 	courtyard sweeper
+𒆠𒊓𒈛𒄷 	ki-sa-luḫ-ḫu  
+𒆠𒊓𒈛𒄷 	courtyard sweeper  
 
-𒆠𒍪    ki-zu coach コーチ kōchi 코치 kochi <> կառք kaṙkʿ carriage
-𒆠𒍪    animal-trainer < 𒆠 Kir θήρ Tier 𓄛 @ court zoo
-𒆠𒍪    animal-tamer   <> dompteur domō trainer 
+𒆠𒍪    ki-zu coach コーチ kōchi 코치 kochi ⇔ կառք kaṙkʿ carriage  
+𒆠𒍪    animal-trainer < 𒆠 Kir θήρ Tier 𓄛 @ court zoo  
+𒆠𒍪    animal-tamer   ⇔ dompteur domō trainer  

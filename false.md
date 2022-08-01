@@ -1,1 +1,1 @@
-false ~ wrong ~ [[bad]] <> evil
+false ⋍ wrong ⋍ [[bad]] ⇔ evil  

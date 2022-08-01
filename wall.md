@@ -18,8 +18,8 @@
 𓇋 𓆛 𓈖 𓃀 𓊅 | wall (a place) | (Ein)Baut/Bauen 𓃀 𓊅 ⇔ 𓇋 𓆛 𓈖 Bunt(barsch)  
 𓇋 𓆛 𓈖 𓃀 𓊅 𓂡 | wall of  | 𓇋 𓆛 𓈖 𓊅 ⋍  Wand ⇔ 𓃀 bhand  
 
-𒇷𒂍𒌅 	li-bit-tu 𒋞 libittu 𓅙 𓃀 𓏏 𓊌 < 𐎍𐎁𐎐𐎚 lbnt! 
-𒇷𒂍𒌅 	mudbrick <> 𐎍𐎁𐎐𐎚 bnt <> Wand 𒂍𒌅 
+𒇷𒂍𒌅 	li-bit-tu 𒋞 libittu 𓅙 𓃀 𓏏 𓊌 < 𐎍𐎁𐎐𐎚 lbnt!  
+𒇷𒂍𒌅 	mudbrick ⇔ 𐎍𐎁𐎐𐎚 bnt ⇔ Wand 𒂍𒌅  
 
 𒄿𒂵𒊒 	i-ga-ru √guard gwr wehr 𓇥 𓂋 𓅱 𓅱 𓈒  
 𒄿𒂵𒊒 	ˢi-ga-ru™ ⇔ ziggurat   𓇥 𓂋 𓇋 𓏏 𓆱  

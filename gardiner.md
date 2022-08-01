@@ -503,7 +503,7 @@ N33A|𓈓|three|3|trei.drai||DRA drei tre three tur||thra|
 N34|𓈔|scale|tsa|ingot of metal|||Beil?|tsa *tza *ts tsc sc|  
 N34A|𓈕|Skalpa|chop|⇨ scab K6||||sch ch chop|  
 N35|𓈖|Noon|n |ripple of water|||now, nun, nous, ……||  
-N35A|𓈗|Meer|mar|Ozean||mar, mer, meer, mier?|antschmeer : einschmieren QED||  
+N35A|𓈗|Meer|mar|Ozean||mar, mer, meer, mier?|antschmeer : einschmieren ☑||  
 N36|𓈘|river|weave|canal  
 N37|𓈙|losh|sch |pool  
 N37A|𓈚|lock||  
@@ -716,7 +716,7 @@ S42|𓌂|power|powa|sceptre of authority
 S43|𓌃|staff|stab|walking stick  
 S44|𓌄|ti |the|walking stick with  S45|||Mathe,Mutti||  
 S45|𓌅|dea|te|flagellum  
-T1|𓌆|ARAIN |RAIP?|mace with flat head|||raise Teherein = REY QED  rape||  
+T1|𓌆|ARAIN |RAIP?|mace with flat head|||raise Teherein = REY ☑  rape||  
 T2|𓌇|ARX|Arr|mace with round head diagonally||||arx erz|  
 T3|𓌈|ERZ|ARZ|mace with round head vertically||||atch ach|  
 T4|𓌉|watch|white|mace with strap||||watch|  

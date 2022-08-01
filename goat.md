@@ -4,7 +4,7 @@
 𓃶 bock boc/boz > oc/oz ⇔ bos ox 𓃒  
 𓃙 goats gat/gaz 𓃴 gazelle kaz/kat kid cattle 𓃒 𓃙 ⋍ 𓃔 cow ⇔ gavr 𓃙 caprico  
 
-# chimera
+# chimera  
 chimera  monstrous creature with parts from multiple animals pun of [[χ]] + μέρος méros “part”  
 
 𓃙 χίμαιρα khímaira “female goat ” from  
@@ -12,34 +12,34 @@ chimera  monstrous creature with parts from multiple animals pun of [[χ]] + μ�
 𓃙 ᵡimmeru 𒅎 𒈨𒊒 ᵡim-me-ru sheep  
 𓃘 χmārā ᶜimēra 𓄙 𓅓 𓃘 [[𒀲]] imērum < *ḥimār “donkey” 𐎈𐎎𐎗 ḥmr ܚܡܪܐ ḥmārā < 𒄿𒈨𒊒 ᶜi-me-ru gomar  
 
-# goat
+# goat  
 [[𒄞]] GUD goat / [[cattle]]  
 𓋾 𓅱 𓏏 𓃙 | herds | Heqrds  
 𓋾 𓅱 𓏏 𓃙 | goats | goad 𓋾 ⇔ guide  
 
-# kid
-*ǵʰaydn- “goat”
+# kid  
+*ǵʰaydn- “goat”  
 
-# guide
-*ǵʰaydn- “goat”
+# guide  
+*ǵʰaydn- “goat”  
 𒁍 gid₂ guide ⇔ 𒁍 PU pull ⇔ zug Ziege!  
 
-# goad
+# goad  
 𓋾 𓅱 𓏏 𓃙 | goats | goad 𓋾 [[goat]] ⇔ guide  
 𒁍 gid₂ •goad ⇔ [[𓋾]] ϫⲟⲩⲕϩ “goad”  
-إِبْرَة ʾibra needle
+إِبْرَة ʾibra needle  
 
-# ibra
+# ibra  
 𓇋 𓃀 𓃙 ipr ⇔ 𐎛𐎎𐎗 ỉmr (lamb) << (𓃀 jambe) >> llamb  
-𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb <> λmb ) QED
+𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb ⇔ λmb ) ☑  
 𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ibraᶥⁿ ewe bock > 𓃀 𓃙 berx [[lamb]]  
 
-# ibex 𓃵 > 𓃲 > 𓃶
+# ibex 𓃵 > 𓃲 > 𓃶  
 𓇋 𓃀 𓏡 𓅱 𓃲 | Barbary sheep | ewe ovis  
 𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ewe / ibra ibex bock  
 
-# 𒁍 buᵏ buck
-𓃵 ibex bok Bock buck באָק 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi
+# 𒁍 buᵏ buck  
+𓃵 ibex bok Bock buck באָק 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi  
 
 𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]  
 

@@ -1,10 +1,10 @@
-# lamb ⇔ [[elam]] ⇔ [[ram]] ?
+# lamb ⇔ [[elam]] ⇔ [[ram]] ?  
 
-[[𒇻]] Lamm < ram
+[[𒇻]] Lamm < ram  
 
 𓇋 𓃀 𓃙 ipr ⇔ 𐎛𐎎𐎗 ỉmr (lamb) << (𓃀 jambe) >> llamb  
 
-𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb <> λmb ) QED
+𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb ⇔ λmb ) ☑  
 
 𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ibraᶥⁿ ewe bock > 𓃀 𓃙 berx [[lamb]]  
 

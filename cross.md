@@ -1,8 +1,8 @@
-# cross
+# cross  
 
-𒆜 כַּרְסֹ karso cross of windmill 𓐩  ~ 𒆜𒋛𒁖𒆪 | miller 
-[[𓐩]]
-[[𓊮]] kiln
+𒆜 כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  
+[[𓐩]]  
+[[𓊮]] kiln  
 
 
 𓆱 ḫt “wood” ᵏRute rod rood “cross” ☑  

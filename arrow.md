@@ -5,5 +5,5 @@
 [[𓌖]] guerre  
 𓌕 = [[𒋾]] TI [[𒈧]] تیر তীর tīr ⋍ 𓄝 ⋍ 𓄜 ⋍ Tier < Tiger ⋍ 𐭲𐭢𐭫 tigr = 𓌕  
 [[𓂚]] Teti Hor-[[Aha]]  
-तीर tīr тир Türken ⋍= Kasachen ⋍ qarsoq = sagetar QED  
+तीर tīr тир Türken ⋍= Kasachen ⋍ qarsoq = sagetar ☑  
 [[𒆪]] TUŠ τόξε 𓌕𓄝 𓎁𓏏𓂡 ⇔ 𓌖𓌕𓂚 τόξον Tocharian  

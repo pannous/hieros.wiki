@@ -9,7 +9,7 @@
 𒀀𒉏𒈠 	a-num-ma  
 𒀀𒉏𒈠 	now  
 
-# maintenant ⇔ en ce moment ⇔ [[manu]] [[tend]]
+# maintenant ⇔ en ce moment ⇔ [[manu]] [[tend]]  
 
 𒀀𒁲𒈠𒋾𒈠 	a-di ma-ti-ma  
 𒀀𒁲𒈠𒋾𒈠 	until now  

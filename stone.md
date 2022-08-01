@@ -1,6 +1,6 @@
-𓊌 <> 𓊨 𓊍 stair
+𓊌 ⇔ 𓊨 𓊍 stair  
 
-# πέτρα pétra petro petri bed-rock
+# πέτρα pétra petro petri bed-rock  
 𓃀 𓇋 𓏏 𓊌 | block (of stone) |  ⇔ 𒌒𒄣 	ᶜup-qu 	block  
 
 [[𒂍]] beith  
@@ -18,5 +18,5 @@
 𒎎 čito-NE Šatti-NE [[𒌓]][[𒉌]] “stone”  
 
 
-# chert <> [[hard]]
+# chert ⇔ [[hard]]  
 

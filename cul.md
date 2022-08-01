@@ -16,6 +16,6 @@ cult
 [[𓌤]] 𓏏 𓀀||cultivator|  
 𓌤 𓏏 𓈇 𓀀||cultivator|  
 
-𒋫𒆗𒌅 	ta-kal-tu תִּיק tik тоҡ toq[cul] тоҡсай toqsay taga taška Tasche <> 
-𒋫𒆗𒌅 	ta-kal-tu <> Sackerl 𒊭𒋡𒇻 ša-qa-lu σακούλα sakoúla σάκος sákos
-𒋫𒆗𒌅 	bag
+𒋫𒆗𒌅 	ta-kal-tu תִּיק tik тоҡ toq[cul] тоҡсай toqsay taga taška Tasche ⇔  
+𒋫𒆗𒌅 	ta-kal-tu ⇔ Sackerl 𒊭𒋡𒇻 ša-qa-lu σακούλα sakoúla σάκος sákos  
+𒋫𒆗𒌅 	bag  

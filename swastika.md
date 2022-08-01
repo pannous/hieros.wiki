@@ -64,7 +64,7 @@ Possible etymologic connections of 卍:
 [𓈉](𓈉) Shan 山 Schanze chance < cadere (fall)  
 𓊡 𓍢 WÀN 卍 Winde Wende ⇔ 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 𓎟 盘 pán = all ⇔ [Peter](Peter) 𓊹  
 卍 WÀN wander wonder Wender Wunder [dreh](dreh) turn  
-[𓅬](𓅬) Gunst ⇔ Glück ⇔ [Kalika](https://en.wikipedia.org/wiki/Kali) ⇔ [𓎟](𓎟) @ 𓎡 @ Samarra  qed!?  
+[𓅬](𓅬) Gunst ⇔ Glück ⇔ [Kalika](https://en.wikipedia.org/wiki/Kali) ⇔ [𓎟](𓎟) @ 𓎡 @ Samarra  ☑!?  
 𓋴 𓏠 𓈖 𓅭 gamnsen(goose) ⇔ 𓋴 GammaDion 卍 ⇔ 𓊹𓇳 ⇔ Summer  
 𓆂𓅿𓆀𓁷 Svantevit ⇔ 四面神 Simianshen 四卐申占shēn 𓋹单  
 𓆂𓅿𓆀𓁷 WÀN 卍 Fantian 梵天  佛 fó  

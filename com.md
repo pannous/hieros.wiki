@@ -51,7 +51,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𒄯]]   KÍN [[con]] [[comme]] :  same, like  
 [[𒁶]]  GIM KIM √com kin!  
 [[𒃶]] KÁM [[com]] GAN KAN ḫé 𒃶  
-[[𒌍]] sin
+[[𒌍]] sin  
 
 
 [[comme]]  
@@ -191,5 +191,5 @@ kъ(n) to, towards √con [[com]]
 
 𒋆𒁺 	sim-du 	(yoke-)team, bandage, belt, binding  
 
-𒆪𒄯𒊒 	ku-mur-ru com+more addition
+𒆪𒄯𒊒 	ku-mur-ru com+more addition  
 

@@ -1,4 +1,4 @@
-# cosmos 𒆧𒆳 kiš-mat
+# cosmos 𒆧𒆳 kiš-mat  
 
 In the Egyptian [cosmos](kish) and geography,  
 duality [𓈋](𓈋)[𓈇](𓈇)[𓅒](𓅒)  
@@ -142,18 +142,18 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 
 𐍅𐌰𐌲𐌲𐍃 wengs vangs Vangelis Weg™ ;)  paradise  
 
-ⲟⲓⲕⲟⲩⲙⲉⲛⲏ οἰκουμένη oikouménē ecumene <> economy…
+ⲟⲓⲕⲟⲩⲙⲉⲛⲏ οἰκουμένη oikouménē ecumene ⇔ economy…  
 
-ⲕⲟⲩⲙⲉ <> cosmos [[alphabetic-shift]]
+ⲕⲟⲩⲙⲉ ⇔ cosmos [[alphabetic-shift]]  
 
-𒆧𒊭𒌅   kiš-šaᵐ-tu  cosmos
-𒆧𒊭𒌅   kiš-ušmû-tu cosmos
-𒆧𒊭𒌅   totality, world
+𒆧𒊭𒌅   kiš-šaᵐ-tu  cosmos  
+𒆧𒊭𒌅   kiš-ušmû-tu cosmos  
+𒆧𒊭𒌅   totality, world  
 
-𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | totality, world 
-𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | 𒆧𒆠  Kish earth 
+𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | totality, world  
+𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | 𒆧𒆠  Kish earth  
 𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | свят svjat earth  
-𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | ____ [[earth]]  <> աշխարհ ašxarh
-𒆧𒆳𒅕𒋛𒋾    kiš-kar er-se-ti | whole 𓎟 earth
-𒆧𒆳𒅕𒋛𒋾    kiš-šat <> 世界 sṳ-kie
-𒆧𒆳𒅕𒋛𒋾    kiš-mat kišmat ⲕⲟⲥⲙⲟⲥ κόσμος cosmos [[𒆳]]
+𒆧𒆳𒅕𒋛𒋾    kiš-šat er-se-ti | ____ [[earth]]  ⇔ աշխարհ ašxarh  
+𒆧𒆳𒅕𒋛𒋾    kiš-kar er-se-ti | whole 𓎟 earth  
+𒆧𒆳𒅕𒋛𒋾    kiš-šat ⇔ 世界 sṳ-kie  
+𒆧𒆳𒅕𒋛𒋾    kiš-mat kišmat ⲕⲟⲥⲙⲟⲥ κόσμος cosmos [[𒆳]]  

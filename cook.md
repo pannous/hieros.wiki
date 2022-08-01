@@ -1,15 +1,15 @@
 𒆬 KUG ⇔ cook  𒆬𒆪  kuk-ku cake! (kitchen/metal)  
 
-# [[charm]] > cure garen grill ⇔ craft
+# [[charm]] > cure garen grill ⇔ craft  
 𓈎 𓂋 𓂋 𓊮 | cook  | cure@Walloon qur@Thai គ្រូ grū charm [[char]] charred cogh⋍corr კოცონი kˀɔčʰɔni kochen camp  
 𓊮 | cook | ку́хар kúxar խոհարար xohar กุ๊ก gúk coquō cook 𓊃 Kuchen@Küche kokki@FIN cóxar  
 𓆣 𓂋 | fully cooked (of meat) | 𓆣𓂋 Cⲁⲃⲣⲉⲙ Kavr > GAR < ⲥⲁⲣⲭ carne  
 𓈎 𓂋 𓂋 𓊮 | •grill | ска́ра skára griglia crātis craticula grate grating gridiron griddle  
 
-𒆥𒊑𒌅 	qe-ri-tu Gericht Karte gar™ cuirrey cuirm корм korm, “food” <> करम्भ karambha gogoro Gastmahl 
-𒆥𒊑𒌅 	banquet, feast
+𒆥𒊑𒌅 	qe-ri-tu Gericht Karte gar™ cuirrey cuirm корм korm, “food” ⇔ करम्भ karambha gogoro Gastmahl  
+𒆥𒊑𒌅 	banquet, feast  
 
-# [[kiln]]
+# [[kiln]]  
 𒌋𒀜 gir kīru kiln  
 𒆠𒊒 	ki-ru  کوره kure քուրա kʿura քուրայ kʿuray горн gorn kohó horno caldera “kiln” ⇔ cairn  
 𒆠𒊒 	kiln, oven  

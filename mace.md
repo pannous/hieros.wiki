@@ -19,5 +19,5 @@ _𒂵𒊏𒁍 [[scrape]]
 𒄑𒋻𒋗 	giš-ḫaš-šu  
 𒄑𒋻𒋗 	wooden mace  
 
-𒈠𒊭𒁺 	ma-ša-du  𐎎𐎃𐎕 mḫṣ <> mace 𒈠𒄩𒍮 maḫāṣum מָחַץ māḥaṣ
-𒈠𒊭𒁺 	to beat, strike (with disease)
+𒈠𒊭𒁺 	ma-ša-du  𐎎𐎃𐎕 mḫṣ ⇔ mace 𒈠𒄩𒍮 maḫāṣum מָחַץ māḥaṣ  
+𒈠𒊭𒁺 	to beat, strike (with disease)  

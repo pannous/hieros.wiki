@@ -1,4 +1,4 @@
-# SAL slave (female)
+# SAL slave (female)  
 
 [[𒊩]]  “she/sie”ler (plural)  
 [[𒂄]] šul Sau  

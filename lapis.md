@@ -1,15 +1,15 @@
 Lapis lazuli  
 
-# [[phono-semantic-matching]]
+# [[phono-semantic-matching]]  
 
-La piece l'azure 
+La piece l'azure  
 Piece of Blue  
 
-𓃀 𓇋 𓏏 𓊌 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥
+𓃀 𓇋 𓏏 𓊌 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥  
 
-La piece q'azure 
-𓃀 𓂧 𓐍 𓊃 𓈓 permuted
-𓐍 𓊃 𓃀 𓂧 𓈓  “Lapis lazuli”
+La piece q'azure  
+𓃀 𓂧 𓐍 𓊃 𓈓 permuted  
+𓐍 𓊃 𓃀 𓂧 𓈓  “Lapis lazuli”  
 
 Le petra ala zuri  
 Stone of Heaven  
@@ -31,9 +31,9 @@ Lapis is the Latin word for "stone" and lazulī is the genitive form of the Medi
 𒀭𒂟 ZÁLAG day-light  
 
 
-𓐍 𓋴 𓃀 𓆓 𓂂 | blue, blue-black | Kar-Schwartz <>
-𓐍 𓊃 𓃀 𓂧 𓈓 | lapis lazuli | 𓐍 [Kar](black)-Spart 𓊃 𓃀 𓂧 𓈓
-𓐍 𓊃 𓃀 𓂧 𓈓 | lapis lazuli | 𓐍 (ka)lāzaward لَازَوَرْد
+𓐍 𓋴 𓃀 𓆓 𓂂 | blue, blue-black | Kar-Schwartz ⇔  
+𓐍 𓊃 𓃀 𓂧 𓈓 | lapis lazuli | 𓐍 [Kar](black)-Spart 𓊃 𓃀 𓂧 𓈓  
+𓐍 𓊃 𓃀 𓂧 𓈓 | lapis lazuli | 𓐍 (ka)lāzaward لَازَوَرْد  
 𓐍 𓊃 𓃀 𓂧 𓈓 | lapis lazuli | Kaspian™  ⇔ 𓐍 𓋴 [[𓋞]]  
 𓐍 𓊃 𓃀 𓂧 𓈓 | lapis lazuli | ≠ Asbest ἄσβεστος “unquenchable”  
 
@@ -42,9 +42,9 @@ Lapis is the Latin word for "stone" and lazulī is the genitive form of the Medi
 
 
 
-𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  … 𓁹 Augen 𓂂 ?  𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 blue! ☑☑☑
-𒊌 𒉡  uq-nu | lapis lazuli | < •aquarny > asurⁿ <> azureⁿ blue  (see 𒊌 for R component)
-𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  𒂟 𒍝 𒆳  NA4.ZA.GÌN 
+𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  … 𓁹 Augen 𓂂 ?  𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 blue! ☑☑☑  
+𒊌 𒉡  uq-nu | lapis lazuli | < •aquarny > asurⁿ ⇔ azureⁿ blue  (see 𒊌 for R component)  
+𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  𒂟 𒍝 𒆳  NA4.ZA.GÌN  
 
-𒄷𒆷𒇻   ḫu-la-lu
-𒄷𒆷𒇻   a valuable stone
+𒄷𒆷𒇻   ḫu-la-lu  
+𒄷𒆷𒇻   a valuable stone  

@@ -11,7 +11,7 @@
 𓋴 𓃹 𓈖 𓇋 𓇋 𓏏 𓌕 𓅪  𓏥||pain |shmnytz YIDD! / Schmerz  
 --  
 𓌞 𓏏 𓅱 𓏥||(collective n.) following, suite|follow*  
-𓌟 𓏤||bone| bi-2-bein-2-bone ⇨ pain QED  
+𓌟 𓏤||bone| bi-2-bein-2-bone ⇨ pain ☑  
 𓌟 𓈖 𓅪||painful, painfully, irksome, troubled, difficult, dangerous, wretched|  
 𓌟 𓈖 𓏏 𓅪  𓏥||trouble, misfortune|⇔ pain/bane=bad  
 𓌟 𓏏 𓏮 𓀜 𓀀||sculptor| Bildhauer bi𓏏𓏮𓀜  

@@ -1,8 +1,8 @@
-Duplication of signs and letters very often have special orthographic meaning:
+Duplication of signs and letters very often have special orthographic meaning:  
 
-ГГ = NG in [[gothic]]
-ll = [[y]] in Lloret 
-…
+ГГ = NG in [[gothic]]  
+ll = [[y]] in Lloret  
+…  
 
 True duplication via [[𓏮]]  ([[𓅱]]𓏮 how  yaya@[[Hausa]])  
 
@@ -33,14 +33,14 @@ somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :
 𓅓 𓅓 𓇋 𓈒 𓈒 𓈒 =  
 𓅓 𓏮 𓈓 =  
 𓅓 𓏏 𓂺 𓅱 𓏏  
-QED  
+☑  
 
 𓃀 𓂝 𓃀 𓂝 𓏜 | drink | bebér  
 𓃀 𓂝 𓃀 𓂝 𓀢 | drink | bebér bibo@Lat ++++  
 𓃀 𓂝 𓃀 𓂝 𓈗 | drink | boire [[duplication]]  
 
- 
-𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb <> λmb limb 𓃀 jamb  ) <> 𒆗𒆗𒌅 	lap-lap-tu !
+
+𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb ⇔ λmb limb 𓃀 jamb  ) ⇔ 𒆗𒆗𒌅 	lap-lap-tu !  
 
 
 𒋢𒂡𒂡 /šeršer/ שַׁרְשְׁרָה šaršərā  “chains” @ Kerker  

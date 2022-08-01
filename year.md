@@ -40,7 +40,7 @@
 
 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔 | rNVIR | youthful vigour | renewed renjuvenate+++<< green=NEW=ren@HUN   renphu-years  
 𓂧 𓈖 𓋴 𓍖 𓊌 | heavy, irksome, burdensome (of years), overburdened (of stomach), weighty | dense ++ / den.schwer! ++  
-𓄊 𓋴 𓂋 𓂡 | strong, powerful, wealthy, influential, rich (in years) | groß / goose:gr= groß QED / oskar = groß / Stolz wie Oskar / frech wie Oskar  
+𓄊 𓋴 𓂋 𓂡 | strong, powerful, wealthy, influential, rich (in years) | groß / goose:gr= groß ☑ / oskar = groß / Stolz wie Oskar / frech wie Oskar  
 𓄋 𓊪 𓏏 𓆳 𓏏 𓏤 | New Year's day (and its Festival) | JuPiter…? √Part? Haupt-Jährt / Koppt-Jährt  
 𓄋 𓏏 𓏤 𓆳 𓏏 𓏤 | New Year's Day |  <<<  
 𓄌 𓎱 | New Year's Day (and its Festival) |  

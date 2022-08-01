@@ -111,7 +111,7 @@ ETHIOPIC SYLLABLE TZO	ፆ
 
 𓇋 𓇩 𓋴 𓅱 𓏏 𓆰 𓏛 𓏥 | ancient times | hypas𓅱t > passiert  
 𓇋 𓋴 𓅱 𓏏 𓆰 | ancient times | ⇔ PAST (ancient reading)  
-𓇋 𓋴 𓅱 𓏏 𓆰 | ancient times | aigent: ancient QED / ⇔ ἄγεr ager  
+𓇋 𓋴 𓅱 𓏏 𓆰 | ancient times | aigent: ancient ☑ / ⇔ ἄγεr ager  
 𓇋 𓋴 𓅱 𓏏 𓆰 | ancient times | ⇔ Zeit 𓋴𓅱𓏏𓆰  
 
 𓅨 𓂋 𓈙 𓇳 | spend the day, spend one's time, spend much time, wake, be awake | verschw…  

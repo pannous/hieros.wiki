@@ -1,6 +1,6 @@
 𓐍 𓐍 kara/kala > char/coal 𓆓 𓂝  
 
-𓐍 𓐍 blue-black color
+𓐍 𓐍 blue-black color  
 
 𓆓 𓂝 𓃀 𓏏 𓈒 𓏥 | charcoal, soot | ϫⲉⲃⲥ coal  
 𓆓 𓂝 𓌠 𓃀 | coal-black |  

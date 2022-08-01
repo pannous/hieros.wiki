@@ -18,7 +18,7 @@ e	Ⲉ	ⲉ	5	fEinf	PΕin WEn ε	e [i, e][note 1] ə! dangling I+N ! zB 𓍢 ϢⲈ
 g	Ⲍ	ⲍ	7	ϬZēbta	Ζ, ζ	z [z]  'Gji'	↔ Ⲅ	ⲅ	3	Gamma	Γ, γ	g [ɡ]  ⲌⲌ⋍NΓ⋍ng!  
 H	Ⲏ	ⲏ	8	hĒta	Η, η	ē / e [eː] *huηn	 Ϩϩ		Hōri:djhour!  ϢⲎⲦ = cent  N component ? Häuser: Ⲏⲟⲩ  
 h Ϩ ϩ _ Hōri  h [h, ħ] ϩⲟⲟⲩ : hour/heuer/dhaoy/day | PHO:ϩⲓⲟⲙⲉ=παλάμη(palm)  
-;	Ⲑ	ⲑ	9	ᶱjeta Thēta	Θ, θ	th / t' [tʰ]   9 九 jiǔᵗ ܬܫܥܐ tešʿā ⵜⵥⴰ tẓa җю ži͡u ዘጠኝ zäṭäñ
+;	Ⲑ	ⲑ	9	ᶱjeta Thēta	Θ, θ	th / t' [tʰ]   9 九 jiǔᵗ ܬܫܥܐ tešʿā ⵜⵥⴰ tẓa җю ži͡u ዘጠኝ zäṭäñ  
 i	Ⲓ	ⲓ	10	zaIn Yotan 	Ιj, ι	i [iː⋍j]  
 k	Ⲕ	ⲕ	20	Kabba	Κ, κ	k [k] ↔ ϦⳈ  ϧⳉ ↔ ϙ koppa	q !  
 l	Ⲗ	ⲗ	30	Lola	Λ, λ	l [l] Nil Null  ↔ Ⲣ ⲣ R  
@@ -27,7 +27,7 @@ n	Ⲛ	ⲛ	50	Neil	Ν, ν	n [n] nil null
 !	Ⲝ	ⲝ	60	Gsix	Ξ, ξ	ks Xi / 'icks'  Eksi  ↔ Ϙ, ϙ koppa	q / tsh [kʲ, tʃ]  
 o	Ⲟ	ⲟ	70	O	Ο, ο	o [o] Ai/Oi!  Ⲱ ⲱ   800 wŌuen  
 p	Ⲡ	ⲡ	80	Pi	Π, π	p [p]	*Pthe !  Ⲡ-ⲣⲣⲟ Pharao = The-King Phte ROY!  
-q𐌵	Ч	Ϥ	90 *phth Ϥ⋍𐌵=QV QED ϥϭ	'Fays' fHIS	Ϙ, ϙ (koppa)	Ч QF GV SFai ⋍Ϥ𓇋φ𓆑  * FHes ↔ Ϥ↔Y-PSI-lon!  QAIRTHRA 𐀏𐃏𐀤𓊖  
+q𐌵	Ч	Ϥ	90 *phth Ϥ⋍𐌵=QV ☑ ϥϭ	'Fays' fHIS	Ϙ, ϙ (koppa)	Ч QF GV SFai ⋍Ϥ𓇋φ𓆑  * FHes ↔ Ϥ↔Y-PSI-lon!  QAIRTHRA 𐀏𐃏𐀤𓊖  
 r	Ⲣ	ⲣ	100	Rhoundert	Ρ, ρ	r [r] PRO! [[𓍢]] rwhoundret dreh wind round +++  
 S	Ⲥ	ⲥ	200	Si'ma	Σ, σ, ς	s [s] ↔ Ⲋ	ⲋ	6	So	Ϛ, ϛ (sigma stigma)	–  σ  TH <<  σι⋍tai' = take  
 T	Ⲧ	ⲧ	300	Taw	Τ, τ	t [t]	tau stier/tcer=>tauri*3/saur N-component? ⲀⲦ=anti ϢⲎⲦ = cent  
@@ -64,7 +64,7 @@ q	Ϧ	ϧ	khai chei C x ↔ dh
 𐍅 Strange epsilon letter between Y,V,W,R,G! 𐌰𐌹𐍅=ever (𐍅:VR/WG:ⲩ) 𐌰𐌹𐍅=ewig in gothic  
 
 
-### Coptic prefixes
+### Coptic prefixes  
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
@@ -100,7 +100,7 @@ upon-  ⲉⲃⲟⲗ-
 ϣⲧⲉⲙ-          𓏏𓍃𓅓𓂜 negative prefix of the infinitive, conjuctive, causative, conditional, temporal  
 
 Coptic prefixes are often related to  
-### Coptic prepositions and conjunctions
+### Coptic prepositions and conjunctions  
 ⲁⲗⲗⲁ      🇬🇷 but, alas  
 ⲁⲣⲁ   🇬🇷 since, thence: aber doch 'a'  
 ⲁⲛⲧⲓ      🇬🇷 opposite, against, in placeof, for the sake of  
@@ -109,7 +109,7 @@ Coptic prefixes are often related to
 ⲉⲣⲁⲧ⳼    to foot of, to (⇔ ⲣⲁⲧ⳼ foot ⲫⲁⲧ [[𓃀]])  
 ϧⲁⲧⲁⲣ⳼  under foot, beneath  
 ⲡⲩⲣⲡⲟϣ ⲉ       for, in order to; about, becauseof; from, by means of; direction:  
-ⲉⲡⲉⲓⲇⲏ ↔ ⲉⲡⲓⲇⲏ  after ⋍ apheder ⲉⲡⲉⲓⲇⲏ +++++  QED  
+ⲉⲡⲉⲓⲇⲏ ↔ ⲉⲡⲓⲇⲏ  after ⋍ apheder ⲉⲡⲉⲓⲇⲏ +++++  ☑  
 ⲉⲡⲓⲇⲏ , ⲉⲡⲉⲓⲇⲏ , ⲉⲡⲓⲇⲉ  🇬🇷 after, that, since, when; whereas ↔ EPI.SU/SO/DA/DOWN <<<  
 ⲉϣⲱⲡ      if it befall, if, when  
 ⲉⲧⲓ   🇬🇷 after, after which, andduring, as  

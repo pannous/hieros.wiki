@@ -5,8 +5,8 @@ Language of the [Goths](Getae) with an alluring [Gothic dictionary](https://gith
 [Gothic suffixes](https://en.wiktionary.org/wiki/Category:Gothic_suffixes)  
  and Gothic [[alphabet]]:  
 
-𐌰 𐌱 𐌲 𐌳 𐌴 𐍆 𐌾 𐌷 𐌹 𐌹 𐌺 𐌻 𐌼 𐌽 𐍈 𐍀 𐌵 𐍂 𐍃 𐍄 𐍊 𐌿 𐍁 𐍅 𐍇 𐌶 𐌸 𐍉   
-A B C D E F G H I J K L M N O P Q R S T U V Y X Z 
+𐌰 𐌱 𐌲 𐌳 𐌴 𐍆 𐌾 𐌷 𐌹 𐌹 𐌺 𐌻 𐌼 𐌽 𐍈 𐍀 𐌵 𐍂 𐍃 𐍄 𐍊 𐌿 𐍁 𐍅 𐍇 𐌶 𐌸 𐍉  
+A B C D E F G H I J K L M N O P Q R S T U V Y X Z  
 
 [[𐌰]] [[𐌱]] [[𐌲]] [[𐌳]] [[𐌴]] [[𐍆]] [[𐌾]] [[𐌷]] [[𐌹]] [[𐌹]] [[𐌺]] [[𐌻]] [[𐌼]] [[𐌽]] [[𐍈]] [[𐍀]] [[𐌵]] [[𐍂]] [[𐍃]] [[𐍄]] [[𐍊]] [[𐌿]] [[𐍁]] [[𐍅]] [[𐍇]] [[𐌶]] [[𐌸]] [[𐍉]]  
 

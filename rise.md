@@ -13,7 +13,7 @@ U39 [[𓍞]]   rise    reiß    post of balance
 
 𓂋 𓊃 𓌘 𓁼 | wake | rise / resurrect ⇔  
 𓂋 𓊃 𓌘 𓏲 𓏏 𓁹 𓏥 | awakening, dream | recent rising risen arise երազ eraz +++  
-𓂋 𓋴 𓏲 𓏏 𓁹 𓏥 | dream | resver™ > rêve “rise” QED  *reexvadō *reexvagus ƒ  
+𓂋 𓋴 𓏲 𓏏 𓁹 𓏥 | dream | resver™ > rêve “rise” ☑  *reexvadō *reexvagus ƒ  
 𓂋 𓋴 𓏲 𓏏 𓁹 𓏥 | dream | •rugyat رُؤْيَا ruʾyā  > رویا rowyâ röya Reue?  
 
 𓇋 𓂝 𓂋 𓈐 | mount up, ascend | > arise  

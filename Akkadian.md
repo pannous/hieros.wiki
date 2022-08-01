@@ -173,11 +173,11 @@ balāṭu||𒋾 | [𓋹](𓋹) 𒈧 𓏶 𒈦 体 <<
 PAP||𒉽|father++ first |_brother! male⇨𒋰 𒀊abu=vater  AB𒀖⋍𒉽  
 b|𓃀||𒁇|𒈦bat 𒉽𒄬PaDemi| 𒉺𒋫 pata 2𒋰part paþ/2  
 DÙ/ANŠE||𒀲| donkey|ḥimār马 𐎈𐎎𐎗 (ḥmr) Kramer!  a⋍sian  
-(w)ardu||𒀴| ARAD|𒀵kardan slave qed  
+(w)ardu||𒀴| ARAD|𒀵kardan slave ☑  
 AN||𒀭|Ahn| anter𓊹 ankh𓋹 anstar DINGIR Dinger  
 ìl||𒀭|Hel All|El Allah Herr⇔Stern  
 MUL||𒀯|multi ***| kakkabu kabkab ??  
-del|𓏏|𒀸|𓏏 DILI|qed  
+del|𓏏|𒀸|𓏏 DILI|☑  
 rù/rum|𓂋|𒀸|𒆠𒀸 māt!  rumouth?  
 AŠ|1𓏏|𒀸|𒀭𒀸 aššur| 𒆠𒀸Assyria māt 𓇿 𐎚T 𓋴  
 ina|𓈖|𒀸|in!  
@@ -257,7 +257,7 @@ URI|𓊖| 𒌵𒆠|Urkidu akkadû| Akkadian   (+jar 𓏌urn?) ⇔ *Urdu
 UN|𓈋|𒌦|Kar>kalam:country|country (of Sumer) 𓇾𓈉  
 ĝeš|[𓂸](𓂸)|𒍑|Geschlecht (male)|GÌŠ  NITA…  
 išaru|[𓂺](𓂺)|𒍑| ψišaru/zikaru *ðikar(sem)| 𐎏𐎋𐎗 (ḏkr) Decker دكر זָכָר  
-ZI|𓂺|𒍣|erection 𓂺 | 𒉺+𒊺SHE⋍pišar(napištu qed)  
+ZI|𓂺|𒍣|erection 𓂺 | 𒉺+𒊺SHE⋍pišar(napištu ☑)  
 ZI|𓂺|𒍣|*Essenz𓂺𓃶𓋹 ʿsanti.al| ⇔ 𓋴𓈖𓃀𓏜  
 ZI|𓃶𓋹|𒍣|𐎕𒊺⋍Ziege?  𓋹 szankti 𒋾 TI 𒁲 LIFE|𒍣healthy hals  
 enzu|[𓃶](𓃶)|𒍚|αἶγες 𐎓𐎇 ain+ze “she-goat” عَنْز ʿnz|ancient 𒌌 aged goats  (U+GUD)  

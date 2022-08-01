@@ -16,10 +16,10 @@
 𓅱 𓃀 𓈖 𓏌 𓌙 𓉐 | wound | ← bane, pain, bend  
 
 𓐍 𓆼 𓄿 𓅓 𓂢 | bend (arm in respect), bow down | krümmen √krumm => [[circle]]  
-𓐍 𓆼 𓄿 𓅓 𓂢 | bend (arm in respect), bow down | kotauer fair: Kotau=kowtow QED! +++  
+𓐍 𓆼 𓄿 𓅓 𓂢 | bend (arm in respect), bow down | kotauer fair: Kotau=kowtow ☑! +++  
 𓐍 𓆼 𓄿 𓃀 𓏴 | be bent (of arm) | •krümmbend ([[ambi]] jambe [[𓃀]])  
-𓐍 𓆼 𓄿 𓃀 𓏴 | be bent (of arm) | kotauer bend=kowtow QED! +++ VS / κάπτ/κύπτ ⇔ kippt ⇔ Sem g-b-b (be bent) :( --++--  
-𓐍 𓆼 𓄿 𓃀 𓏴 | be bent (of arm) | kotauer bend=kowtow QED! +++ / cotauer ⋍ cotyr, kortier, eskortier, … / ⇔ KNIE!?!  
+𓐍 𓆼 𓄿 𓃀 𓏴 | be bent (of arm) | kotauer bend=kowtow ☑! +++ VS / κάπτ/κύπτ ⇔ kippt ⇔ Sem g-b-b (be bent) :( --++--  
+𓐍 𓆼 𓄿 𓃀 𓏴 | be bent (of arm) | kotauer bend=kowtow ☑! +++ / cotauer ⋍ cotyr, kortier, eskortier, … / ⇔ KNIE!?!  
 𓐍 𓈖 𓂧 𓌻 | bend (wood), twist together (flower- stems) | kanten⇔binden  
 𓈎 𓈖 𓃀 𓏲 𓂡 | bend, bow, incline (oneself), subjugate | gon-bun genus / knie-bow  
 𓈎 𓈖 𓃀 𓏲 𓊋 | Knie-Beuge | corn-bend / curnven / Kurve / kerben ⇔ corn<krumm  

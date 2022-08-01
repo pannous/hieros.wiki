@@ -176,7 +176,7 @@ sqr 𓋴𓐍𓂋𓀒 𓋴𓈎𓂋𓂡 ⲉϧⲣⲏⲓ
 𓐍 𓂧 𓊛||travel downstream, northwards, flow (of water), North|ekder / extra: / kuder? / ??  
 𓐍 𓃀 𓅡 𓄿 𓌻 𓅪  𓁷 𓏤||downcast    -vål|köpfern-Maur (voll ab  / ___ Mauern / ⇔ / Kupfer  
 𓐍 𓆼 𓄿 𓅓 𓂢||bend (arm in respect), bow down|kauer prtel?  
-𓐍 𓆼 𓄿 𓅓 𓂢||bend (arm in respect), bow down|kotauer fair: Kotau=kowtow QED! +++  
+𓐍 𓆼 𓄿 𓅓 𓂢||bend (arm in respect), bow down|kotauer fair: Kotau=kowtow ☑! +++  
 𓐍 𓈖 𓂧 𓂻|Schinden|tread (ways etc), tread down (foes), offend ?| ++ ⇔ send  
 𓐍 𓈖 𓂧 𓂾||tread (ways etc), tread down (foes), offend ?|  
 𓐍 𓈖 𓂧 𓂾 𓂻||tread (ways etc), tread down (foes), offend ?|  

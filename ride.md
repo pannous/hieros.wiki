@@ -1,41 +1,41 @@
-ride <> reçeᵇ <> ridge rigga (“to rig a horse”) <> [[right]] ?
+ride ⇔ reçeᵇ ⇔ ridge rigga (“to rig a horse”) ⇔ [[right]] ?  
 
 √ר־כ־ב r-c-b  
 
-𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱 [[𓌝]] 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/
+𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱 [[𓌝]] 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/  
 
-𐎗𐎋𐎁 rkb, “to ride, to mount” rück[[up]] 
+𐎗𐎋𐎁 rkb, “to ride, to mount” rück[[up]]  
 
-𒊏𒆠𒁍 	ra-ki-bu Recke[Bur]
-𒊏𒆠𒁍 	rider
-<>
-𒊏𒅗𒁍 	ra-ka-bu reçe <> ride
-𒊏𒅗𒁍 	mount, to ride
-<>
-𒊏𒅗𒋢 	ra-ka-su  Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”
-𒊏𒅗𒋢 	to bind  QED
-
-
-𒆷𒊓𒈬 	ra-sa-mu rasen
-𒆷𒊓𒈬 	to run <> δρομ drom < drasam!
-<>
-𒊏𒄩𒋗 	ra-ḫa-šu rasen race
-𒊏𒄩𒋗 	be in motion?, to move
-<>
-𒆷𒅗𒁺 	ᵈra-ka-du тр̀чати tr̀čati tracked
-𒆷𒅗𒁺 	to run
-<>
-𒊏𒅗𒁍 	ra-ka-bu reçe <> ride
-𒊏𒅗𒁍 	mount, to ride
+𒊏𒆠𒁍 	ra-ki-bu Recke[Bur]  
+𒊏𒆠𒁍 	rider  
+⇔  
+𒊏𒅗𒁍 	ra-ka-bu reçe ⇔ ride  
+𒊏𒅗𒁍 	mount, to ride  
+⇔  
+𒊏𒅗𒋢 	ra-ka-su  Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”  
+𒊏𒅗𒋢 	to bind  ☑  
 
 
-𒊑𒄣 	ri-qu rig ~ ride
-𒊑𒄣 	go far off, to be distant
-<>
-𒊑𒁺 	re-du ride > lead
-𒊑𒁺 	drive, lead, to accompany
+𒆷𒊓𒈬 	ra-sa-mu rasen  
+𒆷𒊓𒈬 	to run ⇔ δρομ drom < drasam!  
+⇔  
+𒊏𒄩𒋗 	ra-ḫa-šu rasen race  
+𒊏𒄩𒋗 	be in motion?, to move  
+⇔  
+𒆷𒅗𒁺 	ᵈra-ka-du тр̀чати tr̀čati tracked  
+𒆷𒅗𒁺 	to run  
+⇔  
+𒊏𒅗𒁍 	ra-ka-bu reçe ⇔ ride  
+𒊏𒅗𒁍 	mount, to ride  
 
-𒊑𒁺 	re-du rider
-𒊑𒁺 	soldier
 
-𒊑𒆧 ri-kis: rack, assembly  √ rig
+𒊑𒄣 	ri-qu rig ⋍ ride  
+𒊑𒄣 	go far off, to be distant  
+⇔  
+𒊑𒁺 	re-du ride > lead  
+𒊑𒁺 	drive, lead, to accompany  
+
+𒊑𒁺 	re-du rider  
+𒊑𒁺 	soldier  
+
+𒊑𒆧 ri-kis: rack, assembly  √ rig  

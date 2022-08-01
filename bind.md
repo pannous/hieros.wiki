@@ -1,4 +1,4 @@
-# bind  => [[band]]  wend
+# bind  => [[band]]  wend  
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
@@ -58,25 +58,25 @@ bind ⇔ [[cord]]
 𒋆𒌅 rik-tu ⋍ right ⇔ writ?  
 𒋆𒌅 	will  
 
-# other notable roots
+# other notable roots  
 
-## rig
+## rig  
 𒋆𒋢 	rik-su rigging PIE *reyg- “to bind”  
 𒋆𒋢 	binding, bond, knot  
 
-𒊏𒅗𒋢 	ra-ka-su  rik𐍃 Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”
+𒊏𒅗𒋢 	ra-ka-su  rik𐍃 Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”  
 𒊏𒅗𒋢 	to bind  
-<>
-𒊏𒅗𒁍 	ra-ka-bu rück-up riggaᵇ (“to rig a horse”) 
+⇔  
+𒊏𒅗𒁍 	ra-ka-bu rück-up riggaᵇ (“to rig a horse”)  
 𒊏𒅗𒁍 	ra-ka-bu √ר־כ־ב r-c-b  
-𒊏𒅗𒁍 	𐎗𐎋𐎁 rkb, “to ride, to mount” rück[[up]] 
-𒊏𒅗𒁍 	mount, to ride ~ reçe 
-<>
-𒊏𒆠𒁍 	ra-ki-bu Recke (warrior)
-𒊏𒆠𒁍 	rider   QED
+𒊏𒅗𒁍 	𐎗𐎋𐎁 rkb, “to ride, to mount” rück[[up]]  
+𒊏𒅗𒁍 	mount, to ride ⋍ reçe  
+⇔  
+𒊏𒆠𒁍 	ra-ki-bu Recke (warrior)  
+𒊏𒆠𒁍 	rider   ☑  
 
-=> [[𓌝]] 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/
+=> [[𓌝]] 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/  
 
-## zurren
+## zurren  
 zurgi ზურგი = [[back]] #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
 

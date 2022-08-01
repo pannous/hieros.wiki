@@ -81,5 +81,5 @@ In Arabic, bahrayn is the dual form of bahr ("sea")
 
 
 2 [[both]] [[pair]] binary :  
-[[𓃀]] 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | bin*2 tittis = 𓏏𓏏𓏮𓂒 QED  
+[[𓃀]] 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | bin*2 tittis = 𓏏𓏏𓏮𓂒 ☑  
 𓃀 𓈖 𓏏 𓏮 | two baboons (which greet the morning sun) | Viannas ⇔ Venus! [[  

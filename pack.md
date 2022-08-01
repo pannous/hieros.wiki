@@ -1,7 +1,7 @@
-# pack
+# pack  
 
-pack < prak? > rack
-back < prak? > rück
+pack < prak? > rack  
+back < prak? > rück  
 
 
 [[back]] => pack pa̍k box ⇔ bangs bing [[bind]]  

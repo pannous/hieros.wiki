@@ -1,9 +1,9 @@
-# RE- [[𒊑]] REᵏ rück prefix !
+# RE- [[𒊑]] REᵏ rück prefix !  
 
-pack < prak? > rack
-back < prak? > rück
+pack < prak? > rack  
+back < prak? > rück  
 
-Brücke bridge  QED ⲁⲃⲁⲑⲣⲁ a¬baser
+Brücke bridge  ☑ ⲁⲃⲁⲑⲣⲁ a¬baser  
 
 [𓍕](𓍕)  [[𓐠]]  [[𓐟]]  букъ  bu͡ʊqʼ back bug : [[bend]]  
 [[𓄪]]  ⋍ [[𓄩]] ⋍ [[𓄦]] in posterior posture [[spine]] (back)  椎 zhui  
@@ -11,6 +11,6 @@ Brücke bridge  QED ⲁⲃⲁⲑⲣⲁ a¬baser
 
 
 
-𓐍 𓆑 𓄿 𓄿 𓏏 𓏛 𓏥 | bank (of river) | •𓐍Fahrt < bred breidd Breite broad > брѣгъ m (brěgŭ) бряг (bg) m (brjag) 
-𓐍 𓆑 𓄿 𓄿 𓏏 𓏛 𓏥 | bank (of river) |𓆑𓄿𓄿𓏏𓏛𓏥 <> bred > бряг brjag bridge ברעג breg bruach břeh <> Bruch
-𓐍 𓆑 𓄿 𓄿 𓏏 𓏛 𓏥 | bank (of river) | bred břė́ǵ brang bank! < berehnik? бе́рег béreh бе́ріг bérih
+𓐍 𓆑 𓄿 𓄿 𓏏 𓏛 𓏥 | bank (of river) | •𓐍Fahrt < bred breidd Breite broad > брѣгъ m (brěgŭ) бряг (bg) m (brjag)  
+𓐍 𓆑 𓄿 𓄿 𓏏 𓏛 𓏥 | bank (of river) |𓆑𓄿𓄿𓏏𓏛𓏥 ⇔ bred > бряг brjag bridge ברעג breg bruach břeh ⇔ Bruch  
+𓐍 𓆑 𓄿 𓄿 𓏏 𓏛 𓏥 | bank (of river) | bred břė́ǵ brang bank! < berehnik? бе́рег béreh бе́ріг bérih  

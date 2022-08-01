@@ -84,5 +84,5 @@ D27 𓂑 𓂒 bust 𓃀𓏏𓄹 ⇨ brustits 𓏏𓏏
 𓏲 𓄿 𓆼 𓇰||night|hnaiχλ ⇔ Nyx, Nächtle / KHM KMER = DARK = χμηρ = χmer = Schummer Schimmer ⇔ Kummer  
 --  
 𓐍 𓈖 𓊪 𓂉||receive (semen)|kerno⇔semen/hand / (k)empfang WHY  
-𓐍 𓈖 𓊪 𓂡||pour (water)|kippen QED 'knippen' / ---------------- ???? / //////////////////////////////// / FORE/FRONT VS CAN/KAN/CHAMb/kentern  
+𓐍 𓈖 𓊪 𓂡||pour (water)|kippen ☑ 'knippen' / ---------------- ???? / //////////////////////////////// / FORE/FRONT VS CAN/KAN/CHAMb/kentern  
 𓐍 𓈖 𓊪 𓂡||snatch, pour (water)|knippen ⇔ kippen / kneipen? / knephen / ⇔knappe! knap!  

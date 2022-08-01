@@ -55,10 +55,10 @@
 𒆪𒊓𒋆𒆪 	ku-sa-rik-ku  
 𒆪𒊓𒋆𒆪 	bison  
 
-# Rind
+# Rind  
 𒆸𒌅  rim-tu  
 𒆸𒌅  wild cow  
 
-𒊑𒈬  ri-mu [[ram]]
-𒊑𒈬  wild bull
+𒊑𒈬  ri-mu [[ram]]  
+𒊑𒈬  wild bull  
 

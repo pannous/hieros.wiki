@@ -46,7 +46,7 @@ s'reed [[causative]] :
 
 𓆱 𓐍 𓏏 𓌫 𓂡 | carve, engrave |  
 
-𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra… QED ++ !!  
+𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra… ☑ ++ !!  
 
 # s'carve s'carta  
 

@@ -2,11 +2,11 @@
 
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
-𓅓 __ ?  𒈠𒋾 	ma-ti 	when? what time?
+𓅓 __ ?  𒈠𒋾 	ma-ti 	when? what time?  
 
 mənt => met meat mit mutual [[mid]]  
-𒊑𒈬𒌅 	ri-mu-tu “gift” •remūta remittance … 𐌼𐌰𐌹𐌸𐌼𐍃 maiþms mathom mūtare (“to change, exchange, barter”) <> remorsel
-𒊑𒈬𒌅 	ri-mu-tu  𐎎𐎉𐎃 mṭḫ מַתָּנָה mataná 𐌼𐌰𐌹𐌸𐌼𐍃 “gift”  gift, present
+𒊑𒈬𒌅 	ri-mu-tu “gift” •remūta remittance … 𐌼𐌰𐌹𐌸𐌼𐍃 maiþms mathom mūtare (“to change, exchange, barter”) ⇔ remorsel  
+𒊑𒈬𒌅 	ri-mu-tu  𐎎𐎉𐎃 mṭḫ מַתָּנָה mataná 𐌼𐌰𐌹𐌸𐌼𐍃 “gift”  gift, present  
 
 
 𓏠 [[main]] / remaining  

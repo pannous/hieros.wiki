@@ -36,5 +36,5 @@ hold, lead ⇔ ziehen 𐍄𐌹𐌿𐌷𐌰𐌽 [[tie]] ⇔ set ⇔ [[take]] trag
 𐌰𐌹𐍂𐌶𐌾𐌰𐌽	aιrzɕen	aιrshe	⋍urge	delude,mislead  
 
 
-𒋫𒈠𒄷 	ta-ma-ḫu
-𒋫𒈠𒄷 	to grasp
+𒋫𒈠𒄷 	ta-ma-ḫu  
+𒋫𒈠𒄷 	to grasp  

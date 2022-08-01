@@ -4,7 +4,7 @@
 
 𐀡-𐀴-𐀫	po-ti-ro	boaters, sailors  
 
-# Boat 배 bae (boat / belly) < πορθμεῖον porthmeîon ?
+# Boat 배 bae (boat / belly) < πορθμεῖον porthmeîon ?  
 
 shophan 𓊣𓅱[[𓊝]]𓏥 [[𓊝]] shâphoina ال سفينة ship.boat ⇔ 𓊡 phoenix𓆄𓅷𓅠 𓅮fleet  
 
@@ -17,11 +17,11 @@ Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[E
 𓎡 𓄿 𓇋 | boat (of Nubian type)  | qarib : boat Per qareb  ⇔ σκάφος shipper σχεδία  
 𓎡 𓄿 𓇋 | boat (of Nubian type)  | κρουαζιέρα cruise σαλτσιέρα salz?  
 
-𒆠𒌅 kar'tu ~ qarib
-𒆠𒌅 (processional) boat
-<>
-𒆠𒌅 kitu  𒆤 kid 
-𒆠𒌅  a reed mat, boughs (of tree), branches, flax
+𒆠𒌅 kar'tu ⋍ qarib  
+𒆠𒌅 (processional) boat  
+⇔  
+𒆠𒌅 kitu  𒆤 kid  
+𒆠𒌅  a reed mat, boughs (of tree), branches, flax  
 
 υπερωκεάνιο hyper-oceanio=liner  
 ιστιοπλοϊκό sailboat  
@@ -31,8 +31,8 @@ Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[E
 𓅓 𓂙 𓈖 𓏏 𓊠 | ferry boat | [[ma]]bonaut ⇔ מעבורת \ מַעְבֹּרֶת ma'bóret  
 𓅓 𓂙 𓈖 𓏏 𓊠 | ferry boat | ⇔  나룻배 narutbae (𓈖  نهرnahr nāru) !  
 
-𒈠𒊩𒇻 	ma-šal-lu mar.sail  “a boat” =>
-𒈠𒄃𒇻 	ma-gil-lu	barge, type of boat
+𒈠𒊩𒇻 	ma-šal-lu mar.sail  “a boat” =>  
+𒈠𒄃𒇻 	ma-gil-lu	barge, type of boat  
 
 πορθμεῖον porthmeîon > πέραμα pérama > ferry(ma)  
 

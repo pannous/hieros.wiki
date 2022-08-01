@@ -56,7 +56,7 @@ Words are often spelled out with different readings to the determinant:
 𓇥 𓂋 𓏏 𓅃     kite  
 
 𓃀 𓇋 𓅱 𓆤 𓏨 | wasp | Biene ! +++ DE ← / biün / bien see [[𓅱]]  
-𓃀 𓅡 𓄿 𓇋 𓇋 𓊗 𓏮 𓏲 𓅭 | wasp | bvásp vespa (𓊃𓊪𓊗 spät)  QED ⇔ bee ⇔ 𓅭ben/bint/bat (son/daughter)  
+𓃀 𓅡 𓄿 𓇋 𓇋 𓊗 𓏮 𓏲 𓅭 | wasp | bvásp vespa (𓊃𓊪𓊗 spät)  ☑ ⇔ bee ⇔ 𓅭ben/bint/bat (son/daughter)  
 
 𓃀 𓅡 𓄿 𓎛 𓂺 phallus, penis 𓂸  ⇔ [[phoenix]] 𓅡  
 

@@ -1,10 +1,10 @@
-[[𓌝]] << todo: merge 
+[[𓌝]] << todo: merge  
 
  [mutual evidence](mutual-evidence)  
 
-𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱 [[𓌝]] 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/ √ר־כ־ב r-c-b  𐎗𐎋𐎁 rkb, “to ride, to mount” rück[[up]] 
+𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱 [[𓌝]] 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/ √ר־כ־ב r-c-b  𐎗𐎋𐎁 rkb, “to ride, to mount” rück[[up]]  
 
-Other associations are thus superfluous, even if maybe relatable: 
+Other associations are thus superfluous, even if maybe relatable:  
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱|chariot|  𓃗𓌝𓃗 Mare Charhippote = chariot 马 𒈥  
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱|chariot|Maru-Caputor “Lion Catcher”  
 𓅖 𓂋 𓏤 𓇋𓇋 𓈖 𓄿||Mariannu|Mariannar (charioteers) 'syrische' Krieger-Kaste +++  

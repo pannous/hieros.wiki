@@ -1,4 +1,4 @@
-# bear <> [ⲃⲁⲣⲟⲥ](heavy)
+# bear ⇔ [ⲃⲁⲣⲟⲥ](heavy)  
 
 1. [[heavy]] burden  
 
@@ -31,7 +31,7 @@
 
 𒁍 buʳ bear in 𒁕𒁍 	da-buʳ the Bear דבא debā 大 !  
 
-𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | 𓐍 great 𓊪 𓈙 𓄗 •pursa > ursa  پورسوغ pursuğ QED!  
+𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | 𓐍 great 𓊪 𓈙 𓄗 •pursa > ursa  پورسوغ pursuğ ☑!  
 
 Faroese: bjørn  
 Bär بالو m (bālǔ) ⋍ bvlv ⋍ wolf  
@@ -56,7 +56,7 @@ Akkadian: 𒊍 (asu)
 Armenian: արջ (hy) (arǰ) ⋍ Arian=Lion ƒ <  
 Ladin: lors  ⇔ URS / LUX (>>>)  
 
-# Bär ⇔
+# Bär ⇔  
 бёрю (börü) пӱӱр (püür) = wolf  
 भेड़िया (hi) bheṛiyā = wolf  
 борз borz = wolf  
@@ -65,13 +65,13 @@ valgh
 wolgh  
 wolf  
 
-# µbär => mar…
-𒈥𒄖 	mar-gu •marka ме́чка méčka мышъэ məŝă мафа мядзве́дзь амшә умӄа umqa 
-𒈥𒄖 	mar-gu µ.ἄρκος µ.árkos 𒄯𒁖𒂵𒀸 µḫartakkaš µ.ἄρκτος 
-𒈥𒄖 	mar-gu ຫມີ mī gấu
-𒈥𒄖 	mar-gu 馬金 | 金馬 kuma 熊 くま クマ kuma 곰 gom  reverse
-𒈥𒄖 	mar-gu medo mèdved PSM
-𒈥𒄖 	bear
+# µbär => mar…  
+𒈥𒄖 	mar-gu •marka ме́чка méčka мышъэ məŝă мафа мядзве́дзь амшә умӄа umqa  
+𒈥𒄖 	mar-gu µ.ἄρκος µ.árkos 𒄯𒁖𒂵𒀸 µḫartakkaš µ.ἄρκτος  
+𒈥𒄖 	mar-gu ຫມີ mī gấu  
+𒈥𒄖 	mar-gu 馬金 | 金馬 kuma 熊 くま クマ kuma 곰 gom  reverse  
+𒈥𒄖 	mar-gu medo mèdved PSM  
+𒈥𒄖 	bear  
 
 Lithuanian: lokys=bear lykos=wolf  
 Latvian: lācis (lv) ⇔ Luchs  

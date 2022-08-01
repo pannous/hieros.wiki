@@ -46,11 +46,11 @@ G17 𓅓 BR(D) בְּ־ bei 𓅓 FR MNWoo עם מ- מן וְ־ im wie mit coMN m
 G21	𓅘 neck #nH  𓅘 != G29	BV/Pfau/wow Put(her)  
 G22	𓅙 derb/depp    𓅙  
 G23	𓅚 rekh?    𓅚 Phan/voig/Volk  凡fán 番fān pán  𓇪	𓇩? vs 𓅠𓅡  
-G25	𓅜 𐌰𐌷𐌼𐌰Acha/Macht/axa/akra/ace/8 𓅜 ⋍ KYR AGT: GUT! Acker, akut-Raum!, geist, Achaeans!, ache to be, M.acht! chut=gut sakra Tocharian Taxa.. mahara: clever, skilled  makuna : powerful QED vs malaka:skill/angel/malik:king  
+G25	𓅜 𐌰𐌷𐌼𐌰Acha/Macht/axa/akra/ace/8 𓅜 ⋍ KYR AGT: GUT! Acker, akut-Raum!, geist, Achaeans!, ache to be, M.acht! chut=gut sakra Tocharian Taxa.. mahara: clever, skilled  makuna : powerful ☑ vs malaka:skill/angel/malik:king  
 G26 𓅞 Thoth/Toth/The.pth  7'Ibis  𓅝   𓅞  = 𓅠 xen.FAI?  "𓅝 𓅓𓂝𓎡𓅱𓀀 froguer 𓆏"!  𓅷|𓅠 Chyn/Féin vs ASEN!  
 G27	𓅟 dash'ryt = flamin'go    𓅟  
 G28	𓅠 FAI: faint, fang, find, fire VS zünd zyn xeno   vs 𓅡𓅚梵fàn ? tyr/tach??<<  
-G29	𓅡 BA Βούβαστις = Bubastis = 𓃀𓅡𓊨𓏏𓊖 !!! QED**10 BauBastion! βαστ⋍Faust!?  βα=va =>  𓃝bal@Kurd! 𓅽brain  
+G29	𓅡 BA Βούβαστις = Bubastis = 𓃀𓅡𓊨𓏏𓊖 !!! ☑**10 BauBastion! βαστ⋍Faust!?  βα=va =>  𓃝bal@Kurd! 𓅽brain  
 G29	𓅡 Pfau.Xa OK ⋍ 'Bahu' BV/PF.au.hEN=>bwork     Wer⋍man 𓅡 ⋍≠⋍ G21  G29A  
 G30 𓅢 Power frawahr@PERSIA po'work 𓅡𓎡𓅂 𓅢 Ba Wow 𓅨 pāo 🏐  
 G30 𓅡 po'mwer mharpoon  𓅓𓂝𓅡𓎆𓎆𓎆𓌡 30  powder pomerans 'moringa  

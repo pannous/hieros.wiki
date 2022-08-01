@@ -60,7 +60,7 @@ According to Herodotus early Phoenician settlers “came via the red sea”, whi
 凤 feng4  
 凰 huang2 (red-horange-yellow  fire-bird)  
 网 wǎng fang 𓅂 fangs  
-匚 方 ^2  
+匚 方 ²  
 
 
 heron ⇔ [frank](frank) ± 𓃀𓈖𓏌𓅂  

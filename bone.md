@@ -42,7 +42,7 @@
 𓊪 𓅮 𓄿 𓈎 𓏏 𓂂||thin part of bone in skull|  
 𓏏 𓃀 𓈖 𓐎||bone-marrow?|T-bone  
 𓋭 𓊃 𓄹||vertebra|  
-𓌟 𓏤||bone| bi-2-bein-2-bone ⇨ pain QED  
+𓌟 𓏤||bone| bi-2-bein-2-bone ⇨ pain ☑  
 𓌟 𓈖 𓅪||painful, painfully, irksome, troubled, difficult, dangerous, wretched|  
 𓌞 𓏏 𓅱 𓏥||(collective n.) following, suite| abide?  
 𓈎 𓊃 𓈖 𓌟||pain, troubling (by foes)|curse ⇔ kratzen / kitzeln?  

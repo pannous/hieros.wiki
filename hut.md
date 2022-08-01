@@ -5,5 +5,5 @@ hut hide Haut house hose ⇔ ciel sky ⇔ cwd “scrotum” ⇔
 
 𐎈 HOTA  H+Y+T  animal(hides) Häute  
 
-𓎛 𓏏 𓂝 𓆱 𓏤 “bed” <> Hut < cot "bed"
-𓎛 𓂝 𓍘 𓇋 𓆱 𓏤 “bed” #ḥꜥtj ዐራት ʿärat 𒄑𒈿 <> hearth Hert
+𓎛 𓏏 𓂝 𓆱 𓏤 “bed” ⇔ Hut < cot "bed"  
+𓎛 𓂝 𓍘 𓇋 𓆱 𓏤 “bed” #ḥꜥtj ዐራት ʿärat 𒄑𒈿 ⇔ hearth Hert  

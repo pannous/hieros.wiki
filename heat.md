@@ -1,11 +1,11 @@
-# heat
+# heat  
 
 𒉘 ag₂™ heat  
 
 𓐍 𓏏 [[𓊮]] | fire | ቃጥሎ ḳaṭlo > kHeat > heat  
 
-𒆥𒋢 	qe-ṭa קֵיטָא qēṭā קיטא ܩܲܝܛܵܐ qayṭa summer/heat
-𒆥𒋢 	qe-suᵐ קַיִץ qáyiṣ gehitze ḫheiß *ḳayč̣- “hot; summer” قَيْظ qayẓ 
+𒆥𒋢 	qe-ṭa קֵיטָא qēṭā קיטא ܩܲܝܛܵܐ qayṭa summer/heat  
+𒆥𒋢 	qe-suᵐ קַיִץ qáyiṣ gehitze ḫheiß *ḳayč̣- “hot; summer” قَيْظ qayẓ  
 
 
 𓉔 𓅱 𓏏 𓊮 | be burnt | ⇔ [[heat]]  
@@ -39,7 +39,7 @@
 𒅗𒊏𒊒 	ka-ra-ruᵐ charm  
 𒅗𒊏𒊒 	midday heat  
 
-𒋗𒄷𒍪 	šu-ḫu-zu
-𒋗𒄷𒍪 	to burn ???
+𒋗𒄷𒍪 	šu-ḫu-zu  
+𒋗𒄷𒍪 	to burn ???  
 
-# heat ⇔ heart hearth hut
+# heat ⇔ heart hearth hut  

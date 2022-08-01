@@ -9,7 +9,7 @@ scales@scallop ⇔ 𓄋 1. open 2. devide vs *(s)kelH
 𓊪 𓈎 𓏏 𓂂|shell|贝壳 bèiké 𓈎.𓊪 car.pa>… !! खोल kuori [cowry](cowry)! kónxa pū  
 𓊪 𓈎 𓏏 𓂂|shell|па́шка (cara)páška па́нцыр páncyr panssari karp⋍𓈎𓊪 kilpi  
 𓊪 𓈎 𓏏 𓂂|shell|skull:penglog@Welsh puŋkluw bræg(en)panne pūniu por'cek bü 'esür  
-𓊪 𓈎 𓇋 𓇋 𓏏 𓊌|potsherd|⋍ 𓊪𓏏.𓈎𓇋𓇋𓏏 ++ 𓊪=pad QED padellàs  
+𓊪 𓈎 𓇋 𓇋 𓏏 𓊌|potsherd|⋍ 𓊪𓏏.𓈎𓇋𓇋𓏏 ++ 𓊪=pad ☑ padellàs  
 𓊪 𓅮 𓊃 𓏋|water pot|POTha > Wasser Fass flask  
 𓊪 𓅮 𓄿 𓈎 𓏏 𓆁 𓂂|potsherd| air𓅮pod 𓊪𓅮𓄿𓏏  
 𓊪 𓅮 𓄿 𓈎 𓏏 𓂂|shell|skull: pealuu!^^ pr̃ʸa lovaža 𓊪 𓈎 𓏏 𓂂  

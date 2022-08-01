@@ -41,8 +41,8 @@ This distinction is lost and reintroduced in the following adjusted forms for �
 
 ⇔ krakeelen quarrel ≠ crack  
 
-# nut
+# nut  
 
-# stone
+# stone  
 
-# bone
+# bone  

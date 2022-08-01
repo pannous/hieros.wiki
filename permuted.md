@@ -1,6 +1,6 @@
-# permuted
+# permuted  
 
-# forms of permutation
+# forms of permutation  
 permutation appears in  
 * letters  
 * signs  
@@ -10,13 +10,13 @@ permutation appears in
 * semantics  
 
 
-# Semantic permutation
+# Semantic permutation  
 
 Semantic permutation means two compounds of a word get 'flipped', that is the first compound is suddenly interpreted with the meaning of the second and vice versa. This is especially prevalent in symbolic systems and liturgic languages, and related to [[phono-semantic-matching]] in [[wanderwort]]s.  
 
-## examples
+## examples  
 
-Medieval Latin foresta probably represents the fusion of two earlier words: one taken as an adaptation of the Late Latin phrase forestis silva (“the outside woods”), mistaking forestis for woods
+Medieval Latin foresta probably represents the fusion of two earlier words: one taken as an adaptation of the Late Latin phrase forestis silva (“the outside woods”), mistaking forestis for woods  
 
 Todo! possible examples:  
 𒌋𒋳𒃲𒇻 u-šum gal-lu “great dragon” ⇔ 𒃲𒇻 [[KUR]] dragon vs great [[𒃲]]𒇻  𓆙  
@@ -30,7 +30,7 @@ Todo! possible examples:
 Very common is the permutation of prefix and suffix stems  
 See [[ma]] [[ge]] [[se]] [[to]] -𐍃  
 
-# Letter and sign permutation
+# Letter and sign permutation  
 
 Many words of Egyptian have matches in Semitic and PIE languages if one allows for reverse right-to-left reading of the signs. These are not necessary to assert broad matches in the dictionary and might be due to [[chance]], but since permutation is a proven mechanism of language evolution, and some forms migth factually (but unprovably) be related through permutation, we leave them here. In any case they can serve as mnemonics.  
 
@@ -72,6 +72,6 @@ kernel : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 dugyt ⋍ duck™ drake 𓅭 اردک ordak 𓇳𓅭 itik  
 
-𒆠𒈤𒄷 	ki-maḫ-ḫu “tomb” <> መቃብር mäḳabr makaber مقابر maqâbir قَبَرَ qabara “to bury”  permuted
+𒆠𒈤𒄷 	ki-maḫ-ḫu “tomb” ⇔ መቃብር mäḳabr makaber مقابر maqâbir قَبَرَ qabara “to bury”  permuted  
 
-[[𓇓]] 𓏏 [[𓈖]]  “nesut“ nɛsuːt honorary [[permutation]]  נָסִיךְ nasik "prince" 
+[[𓇓]] 𓏏 [[𓈖]]  “nesut“ nɛsuːt honorary [[permutation]]  נָסִיךְ nasik "prince"  

@@ -739,7 +739,7 @@ AXA ACHA AGA AKKA Orga Aѥa
 		Arx-men  𓉼   𓉻 Arc, Architekt  
 		Arx-men	ach=Water Arche Noah, Berg Karabach  
 		Arx-men  𓌈 Acha = Macht Monarch  
-		Arx-men Archaic = Alt qed  
+		Arx-men Archaic = Alt ☑  
 		Acro-man  𓉼acropolis, or high city  
 		Agro-manen  
 		Arch  
@@ -947,7 +947,7 @@ Alb,Elb,Alp:	albino weiss
 				Wittelsbacher / Württemberg Dynastie ?  
 				Albanien (Wied!)  
 				WETTINER!! Belgien/Bulgarien/Großbritannien und Nordirland  ⇨  
-				Albert, Jessica Alba qed  
+				Albert, Jessica Alba ☑  
 				Alba (Alban,Albian,Albion) ⇨ 1000*Albany != Albanien  
 				Saint Alban, the first British martyr / German martyr  
 				Alban hills of Rome, Italy ... On the summit was the sanctuary of Jupiter Latiaris  
@@ -1200,8 +1200,8 @@ Farbe *farvō “colour”, *furhnō “a fish”	Yiddish: פֿאַרב (farb)		
         Mazanderani: برجی (barji)  
 	Italic:    Latin: pulcher (< *polcro- < *pelcro- < *perk-ro-)  
 Farbe		verve,verbum  ⇦>worth,word, ver-ben "fair-bäh" ;) "very boom" "swer ben" (schwer gut) ⇦> werben "wer-bin-ich" Fieber fiver fiber fibre Färber Faser ↔ Gerber Färber Phurbur purple?  
-Middle English: farden; fard ↔ Faden Fathen Faser Färber  QED  
-Middle Dutch: varwe, vaerwe, verwe ↔ verve viver  QED  
+Middle English: farden; fard ↔ Faden Fathen Faser Färber  ☑  
+Middle Dutch: varwe, vaerwe, verwe ↔ verve viver  ☑  
 
 
 BR BURD BIRD  
@@ -1250,7 +1250,7 @@ homonym chai-cattle/tea-kettle: TeeKessel ;) Teapot The Book of a Hundred Games 
 ///////////////////////////////////////////////////////////////  
 // PRACT BRAC ⇦> ARXER! ⇨ RECHT,REX!	↔ brod !?! ↔ Patscher D32	Ph*TcH    𓂘   D34    𓂚    𓂛 => N27	Akher     𓈌  
 // 43 ἀγκάλη arm ἀgal REGAL ἀγκal archale <!> ARCHA ⋍ brach pract bragt ⋍ arm!  
-// PRACTELLE 𓂢   ⋍ branch 𓆱  ⋍ braquer ⋍ 𓀙 QED => fork  
+// PRACTELLE 𓂢   ⋍ branch 𓆱  ⋍ braquer ⋍ 𓀙 ☑ => fork  
 // ⇨ PR port parry parade parieren  
 // D42	ACT! ab=>A vs Oben=>O D36    𓂣 gebracht bringen !!  
 brake embrace brag(strong-arm) brachio=hard⇨brick praxis (Arzt)Praxis prickeln⇨pins&needles practical pragma  
@@ -1856,7 +1856,7 @@ together, with	zu-sammen / eins ⋍ yīqí 一齐	 及 jí 既 jì 且 qiě  与
 	sciō ↔ savoir je sais 知识 [知識] zhīshí / 学问 [學問] xuéwèn ↔ Schule: 术 shù 手 shǒu 道 dào 着 zhāo 术 shù 手 shǒu δo!  
 己 [己] jǐ  数词		 	Sechste Ziffer der Himmelsstämme  
  	 		 	己 [己] jǐ		 	selbst  Pron.  
-S24		fasce:=fasten(tie,knit,knot,weave) [fest-ziehn] 𓍿𓊃𓋭 zieh-fest = tie on QED4  
+S24		fasce:=fasten(tie,knit,knot,weave) [fest-ziehn] 𓍿𓊃𓋭 zieh-fest = tie on ☑4  
 
  hit, smite, beat   O34 𓊃  Aa1 𓐍  D49 𓂬  
  击打 [擊打] jīdǎ		敲 [敲] qiāo		𓐍iāo wg niao=nacht???  jīdǎi 歹 dǎi 𓐍  
@@ -1986,7 +1986,7 @@ drunkard ↔ Trunkenbold !!
 // clad clés κλεῖς claustrophobia Kloster close cloth  
 // Kloster: chastise, punish, glue, shorten, money-changer  
 clade [biol.] die Klade Klasse class cluster clad verkleiden cloth Kleid classic?  
-cladding klutte ⇨ Kutte ↔ clutter = stopfen Kludge = flicken  ↔ Kladde klaustro.phobia QED  
+cladding klutte ⇨ Kutte ↔ clutter = stopfen Kludge = flicken  ↔ Kladde klaustro.phobia ☑  
 Kluten [eier] Kluft ↔ Klumpen? klo =kloset clamp Klemme camp ↔ *COM=together  
 clathrate [Käfigverbindung] clit clitoris classified clasp clutch  
 κλεί = close κοlάc = chastise  
@@ -2323,7 +2323,7 @@ lainax : lain = lie all night, liegen, lodge
 1408 δρόμ.ος       a running, course, career  
 δromic    dromos  
 srum : serum ↔ cir.cum  
-*ser- “to flow, run”  QED-  
+*ser- “to flow, run”  ☑-  
 wasser  
 waδer  
 water  
@@ -2516,9 +2516,9 @@ LET LOOSE LASS LOSS LAISSE LESS ⇦-- ↓↓↓
 1640 ἐλάσσων   less, smaller, inferior  
 ἐlάss    a'less	EN+++++++++++++  
 1642 ἐλαττό   make less, make inferior  
-ἐlαττo    eLethon : lessen	↔ let[down]:laisser tomber ^^ QED  
+ἐlαττo    eLethon : lessen	↔ let[down]:laisser tomber ^^ ☑  
 <:> 2276 ἧττων   lesser, inferior, weaker  
-τ  th,dh-->s λαττ = λάσσ = less !! latte let lead down QED2  ἀκατάλυτος un-lös-lich  
+τ  th,dh-->s λαττ = λάσσ = less !! latte let lead down ☑2  ἀκατάλυτος un-lös-lich  
 💧🌢lyt⋍lüth⋍lös⋍lyse⋍Löss Los loß lose loose 💧🌢 Flos Fluß float fliess floss  
 <?> Leute Luther Erlöser loating lotter Lodrig?  
 🌊 θάλασσα WATER 🜄 lass vs Nass! ☔ out-let 🚰  
@@ -2641,7 +2641,7 @@ Oliven: oilivine oil'y'vine ;)
 WOW, ANCIENT!!!  
 zaman : TIME, period [Mal zmien, Akk simanu (right time), Heb zeman, Syr zabna, Amh zemen, Tig zeben] Aze zaman, Hau zamani, Ind zaman, Per zaman, Swa zamani, Tur zaman, Uzb zamon  
 ⇨ zam'ai[n] समय   𓊃𓊪𓊗 ZOiMAi[N]  << Shaman  
-⇨ ţam'ain ⇨ tempe, timen ⇨ time QED +++  
+⇨ ţam'ain ⇨ tempe, timen ⇨ time ☑ +++  
 𓊃𓊪𓊗 phoz : fois  [backwards!!] ⋍ 'ouqptz ;) الوقت  
 ⇨  
 [t]marra: time, occasion [Per] exercise [Heb timeron (maneuver)] Heb toana  
@@ -3108,7 +3108,7 @@ yacht yard arms  𓋴𓎼𓂋𓍅𓆱𓏥
   armband, armlet   D36  𓂝  I10 𓆓  N35 𓈖  X1 𓏏  W10 𓎸  
   be bent (of arm)   Aa1 𓐍  M12 𓆼  G1 𓄿  D58 𓃀  Z9 𓏴  
   bend (arm in respect), bow down   Aa1 𓐍  M12 𓆼  G1 𓄿  G17 𓅓  D41 𓂢  
-kotauer fair: Kotau=kowtow QED! +++  
+kotauer fair: Kotau=kowtow ☑! +++  
 
 vs    foreleg, thigh, arm   Aa1 𓐍  Q3 𓊪  N37 𓈙  F23 𓄗  
 shephs ↔ save  

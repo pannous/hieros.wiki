@@ -1,4 +1,4 @@
-[[𓏠]] garment [[𓋳]]
+[[𓏠]] garment [[𓋳]]  
 [[𓁷]] Mensch ⇔ منشان menšēn “because” ⇔ ment  
 [[𓄣]]𓏤 mind ⇔ heart  
 𓄣𓏤 -ment adjective suffix  
@@ -25,7 +25,7 @@
 𓄣𓏤 mind > Mut mood  
 
 
-# [[manner]]
+# [[manner]]  
 Latin suffix -menta in collective nouns like armenta “herd, flock”. Latin -menta is from Proto-Indo-European *-mn̥teh₂ (*-mn̥ + *-teh₂).[1]  
 
 instrument, medium, or result of; e.g. monumentum  
@@ -34,7 +34,7 @@ instrument, medium, or result of; e.g. monumentum
 
 -მენდს -mɛnds rare verb suffix -(in-the-)manner  
 
-### 𓄣𓏤 heart.ek > -artig (adjective suffix)
+### 𓄣𓏤 heart.ek > -artig (adjective suffix)  
 𓃾𓄣𓏤 bosartig vs vache[[ment]]  
 
 𓏠 𓏌 𓏌 𓏌 monument  
