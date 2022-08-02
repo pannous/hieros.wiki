@@ -2,3 +2,5 @@
 2. [𓈟](𓈟)[𓈞](𓈞) jin@Kurdic inn 井 jǐng Gyn 𓈟 nin 女 nǚ ¬ not 𓂜𓈖  
 
 𓃀𓈞𓄑 brünze bronze  
+
+MUNUS [[𒊩]] mônga, manga (E) miniŋá muta ma @ Bantu
