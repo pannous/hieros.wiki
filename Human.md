@@ -14,7 +14,7 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 𓂋 𓍿 𓀀 | man, men, mankind, Egyptians, humans | ⇔ 𓁷 / 𓂋 𓁻 reason race raš 𐀪 人 ris recruits  
 𓂋 𓍿 𓀀 | humans | Rotte ⇔ род rod : 𓅱 𓎛 𓇋 𓇋 𓏏 | tribe | from PIE *(H)rodʰ-éye-ti “to give birth”  
 𓂋 𓍿 𓀀 | humans | @raj king ?  
-𓂋 𓍿 𓀀 | human | mũndũ moto @ Bantu 𓂋 𓐝 𓍿 𓀀
+𓂋 𓍿 𓀀 | human | mũndũ moto @ Bantu 𓂋 𓐝 𓍿 𓀀  
 𓂋 𓍿 𓀀 | underlings | [[𒀴]] ARAD 𒀵 ÁRAD slaves "rats"  
 𓂋 𓍿 𓀀 | underlings | under… 𓀀 𓍿 𓂋 [[reverse]]  
 𓂋 𓍿 𓀀 | man | andro 𓀀 𓍿 𓂋 on.t.ro [[reverse]]  

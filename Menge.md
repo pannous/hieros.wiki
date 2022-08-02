@@ -181,4 +181,4 @@ Romansch: bler
 2.ps 	|tu keres| 	tumen keren  
 3.ps 	|jov kerel| 	jon keren  
 
-27  big   monɛ́nɛ many! 𓅨 𓂋 𓈉 … moun' ? +++   monɛ́nɛ, -nɛ́nɛ   angbo, mbota -nene   -kubwa -nene -néne  mundundu    ekokoto, monɛ́nɛ                                                                                                                            
+27  big   monɛ́nɛ many! 𓅨 𓂋 𓈉 … moun' ? +++   monɛ́nɛ, -nɛ́nɛ   angbo, mbota -nene   -kubwa -nene -néne  mundundu    ekokoto, monɛ́nɛ  

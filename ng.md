@@ -8,4 +8,4 @@
 𓎡𓎡𓇰 = 𒈪 GIG /g̃ig/ ŋig night  
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  gišer  •g̃iʃ •gniǧer  
 
-𓐍 𓐍 𓄈 kingu nkíngó neck Genick @ Bantu
+𓐍 𓐍 𓄈 kingu nkíngó neck Genick @ Bantu  

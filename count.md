@@ -1,3 +1,4 @@
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | tanga @ Bantu  
 𓍿𓈖𓌙𓅯𓏌𓅱𓏜 count², quantity > ƙidaya @ Hausa  
 𓍿𓈖𓌙𓅯𓏌𓅱𓏜 taodin تعدين [[you]] count  
 𓊃𓈖𓏏𓍰 measure out, count², Schnitt² [[𓍰]]>[[𓍲]] [[𓍱]] [[𓁸]]  

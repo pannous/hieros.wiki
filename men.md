@@ -19,6 +19,6 @@
 𒈨𒁲𒇻 	me-de-lu  
 𒈨𒁲𒇻 	bar, bolt  
 
-# [[manner]]
+# [[manner]]  
 
 𒁍𒉡 	bu-nu | appearance, face | φαινό in phenomena φαινόμενον phenomenon  

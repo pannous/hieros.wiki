@@ -8,3 +8,5 @@
 𒄿 𒄀𒃲𒇻 	ˢi-gi-gal-lu •sage-gallius √ groß  
 𒄿𒄀𒃲𒇻 	ˢi-gi saigho => sough  σοφός sophie sapiens  
 𒄿𒄀𒃲𒇻 	wisdom, wise man  
+
+𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 Zaya / zaba / manya “know” @ Bantu  

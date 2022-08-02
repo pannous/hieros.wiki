@@ -1,5 +1,7 @@
 𓀗 𓏏 𓈖 𓀘  
 
+𓈖𓐍𓐍 | old | ngũru √kũrũ kulukulu @ Bantu  
+
 # [[pre]] [[fore]]  
 𒁍 púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
 
@@ -19,6 +21,7 @@
 γηραιός gero кәрі kärı ծեր cer garry карт qart ⇔  كَبير kabīr  
 
 Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  
+
 
 
 

@@ -1,6 +1,6 @@
 [𓇷](𓇷)  
 
-[[𓌴]] 𓏛 new  ⇔ nau™ 𓈖  
+[[𓌴]] 𓏛 new  ⇔ nau™ 𓈖 nyone @ Bantu  
 𓌳 𓅱 | (adj. and v.) new | neuer  
 𓌳 𓅱 𓃬 | (pl.) lions | NL shift  
 𓌳 𓏏 𓏛 | a new thing  

@@ -1,5 +1,5 @@
 𓂧 𓂩 𓂪 𓃆  
-[[𓂝]] arm, hand [𓂧](𓂧)  [[𒁕]] 𓂞 
+[[𓂝]] arm, hand [𓂧](𓂧)  [[𒁕]] 𓂞  
 
 𓎛 𓈖 𓂝 hannu < [[con]]  
 HAND hannu @ Hausa  

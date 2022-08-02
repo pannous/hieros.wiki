@@ -73,3 +73,5 @@ ma (being) => mätön -ma-ton dont-be!  (kärsiä.mätön) un¬gedultig
 ⲁϣ ⲛⲣⲏϯ 	 what sort, manner  
 
 [[ϫⲓⲛ]]  
+
+𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 Zaya / zaba / manya “know” @ Bantu  

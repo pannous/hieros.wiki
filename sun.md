@@ -1,6 +1,8 @@
 [[𓇳]] *RA < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa  
 𓇳 sundra ⇔ 𒀭 starn  
 
+𓇳 riũa @ Bantu  
+
 🌞 ⇔ 🌕  
 
 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  

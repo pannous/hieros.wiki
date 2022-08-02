@@ -3,4 +3,4 @@
 
 𓃀𓈞𓄑 brünze bronze  
 
-MUNUS [[𒊩]] mônga, manga (E) miniŋá muta ma @ Bantu
+MUNUS [[𒊩]] mônga, manga (E) miniŋá muta ma @ Bantu  
