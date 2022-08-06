@@ -10,3 +10,5 @@
 ϣⲱⲗⲉⲙ smell  
 
 [[𓊸]]	snTr	scent 𓐍 𓈖 𓌰 𓐝 𓏮 𓊸 𓏥 smell  
+
+to smell	æмбудын (æmbudyn) <> bud

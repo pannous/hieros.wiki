@@ -1,4 +1,4 @@
-# track  طُرُق ṭuruq طْريق ṭrīq the.rêge ڕێگە  
+# track  طُرُق ṭuruq طْريق ṭrīq the.rêge ڕێگە
 
 Central root of a many-branched linguistic tree:  
 

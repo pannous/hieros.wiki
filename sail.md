@@ -1,4 +1,4 @@
-# sail  [[𓊝]] [[𓊡]]  
+# sail  [[𓊝]] [[𓊡]]
 
 𒈠𒊩𒇻 	ma-šal-lu 	a boat | [[mar]]sail  
 

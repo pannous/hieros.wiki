@@ -2,6 +2,9 @@
 
 𓂉  nose ⇔ Venus 𒈹 “face” MUŠ  
 
+𓈙 𓂋 𓏏 𓂉 𓄹 srout ~ snout
+𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque
+
 
 𒅯 KA x KAK, KIR14 = nose •kirhis :  
 

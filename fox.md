@@ -1,23 +1,28 @@
 𓃢 𓃧 𓃤  
 
-FOX ⇔ voŭk : [[Wolf]] , [[jackal]] , [[lion]] /Löwe, Räuber rw ...  
+FOX ⇔ voŭk [[wolf]] [[jackal]] Luchs lynx [[lion]] Löwe Räuber rw ...  
 
-[[𒈜]] LUPo  
+[[𒈜]] LUPo lib ~ lub PIE *wlp-i "fox" <> [[wolf]]
+𒈜 lub ~ աղվես ałves bualp <> white <> 
+𒈜 lub ~ vulpi
 
-𐍆𐌰𐌿𐌷𐍉 fauhō Faucher  
+𐍆𐌰𐌿𐌷𐍉 fauhōʳ Faucher 
+𐍆𐌰𐌿𐌷𐍉 fauhōˢ fox 
 
 狐狸 fù-lì wolf  աղվես [w]ałves  
 狐狸 fù-lì foxl  
+狐狸 fù-lì vulpi 
+狐狸 wu4-lei4 PIE *wlp-i "fox"
 狐狸 húlí ⇔ [[hound]] ?  
 
 [[𒌑]][[𒂠]][[𒊏]] ugira (dog) ⇔ varg [[wolf]] ورگ (vërg)  वृक (hi) m (vŕk)  верьгиз (verʹgiz)  воўк (voŭk) ⇔ [[fox]]  
 
 vulpeya wolf ⇔ Welpe  
 Aromanian: vulpi  
-Prussian de lape the lupus •[[bu]]lupus  
+Prussian de lape the lupus •[[bu]]lupus wolf
 
 
-𒊺 𒇷𒁍 	še-le-bu  
+𒊺 𒇷𒁍 	še'le-bu  
 تعلب taʿlab Prussian the lape lupus  
 תעלא taʿlā (fox)tail  
 Kannada: ತೋಳ (kn) (tōḷa) Töle = Wolf!  
@@ -68,3 +73,64 @@ tilkü [[𓃥]] tollkühn Tollwut ⇔ chāng 猖 kuáng 狂 krank(mad)
 
 Abenaki: ôkwses, wôkwses  
 Arapaho: wox = Bär ⋍ Fox  
+
+
+𓃥 fox was used for many cloths:  
+𒈜 fox = שׁוּעָל shuál => Schal shawl  
+𒈜 fox = תעלא taʿlā => tail 𓄜 [[Teil]]e  
+𒈜 fox = תעלא taʿlā => Töle 𓃡 tōḷa (𓃥𓃢 Wolf)  
+𒈜 fox = תעלא taʿlā => Kleidungsteile  
+𒈜 fox = ka₅ ka'a[š] => 𓂓𓄟[[𓄛]]  կաշ kaši [[𒋢]] KUŚ cushions…  (кашкӑр kaškăr = wolf)  
+𒈜 fox = 狐 きつね, kitsune => cushions…  
+𒈜 fox = kettu => 𓄟 Ketten? ⇔ musketeer 𓄟𓂓𓄛  
+𒈜 fox = موسڠ musang => mesh ([[𓄟]] 3 fox skins)  
+𒈜 fox = موسڠ musang  ᒪᕁᐁᓰᐢ mahkesiis => 𓄟𓂓𓄛 մաշկ mašk [[mas]]kin skins masken цəа კანი askɑni)  
+𒈜 fox = mandra => Mantel (mantra  მელა მა̄ლ māl[s] [[𓄟]] 3 fox skins)  
+𒈜 fox = dhelpër => help??  
+𒈜 fox = ثَعْلَب ṯaʿlab  => 𓄜  
+𒈜 fox = lape (⇔lupus) => Lappen (lobes,tabs) Läufer  
+𒈜 fox = ἀλωπός alōpós (⇔lupus) => alp (white) elfe?  
+𒈜 fox = աղվես ałves  
+𒈜 fox = աղուէս ałuēs => leash?  
+𒈜 fox = volpi (⇔Wolf) => Wolle <> pelt  
+𒈜 fox = لومڑی lomaṛī  => ? ≠nerz  
+𒈜 fox = ወኻርያ wäxarya => ?  
+𒈜 fox = աղվես ałves => ?  
+𒈜 fox = بعشوم baʿšūm => fashion,  
+𒈜 fox = حسيني ḥsēni ≠ 𓃹  
+𒈜 fox = פֿוקס fuks  
+𒈜 fox = ቀበሮ ḳäbäro ⇔ 𓐍𓊪𓈙𓄗𓇼𓀭  
+𒈜 fox = ቀበሮ ḳäbäro ≠ 𓆣 ⇔ 𓃡 Kläffer 𒌨𒌆 kalba 𓃛𓅱𓏮𓊗𓄛 ≠ 𓄟𓃔  
+𒈜 fox = цер cer ⇔ گرگ gorg Wolf Georg кашкӑр kaškăr "wolf" [[KUR]]  
+𒈜 fox = KA5 •KAŠ ⇔ 𓄟𓂓[[𓄛]] կաշ kaši [[𒋢]] KUŚ  
+𒈜 fox = цер cer (dçer чкъор δέρας [[𓄛]])  => Tier  
+𒈜 fox = कोल्हा kolhā => collar?  
+𒈜 fox = бага baga  => bags  
+𒈜 fox = louarn => learn?  
+𒈜 fox = guineu = genius (שׁוּעָל shuál ⋍ schlauer Fux)  
+𒈜 fox = guilla => guile  
+𒈜 fox = tülkü => [[Tuch]] [[tex]]tiles
+𒈜 fox = tülkü => Tücke (guile)  
+𒈜 fox = tülkü => Türke?
+𒈜 fox = tus̈huli => Täuschung (guile)  
+𒈜 fox = ліса́ lisá liška лис lys => List (guile)  
+𒈜 fox = lys => lustig ulkig <> vylks 
+𒈜 fox = աղվես ałves ⇔ Allwis?  
+𒈜 fox = re'bbi руба ruba روباه rubâh робас robas => Raub (robbery) (of chicken…)  
+𒈜 fox = лис lys (⇔ lynx lux luchs ) => luchsen = theft  
+𒈜 fox = үнэг üneg => ? yoink;)  
+𒈜 fox = руба ruba > raw : bad?  
+𒈜 fox = მელა mela => mal (evil)  
+𒈜 fox = कोल्हा kolhā => Koller?  
+𒈜 fox = bualp => ?  
+𒈜 fox = guilla => guile  
+𒈜 fox = guilla < •gvlp => gulp  
+𒈜 fox ⋍ wolf ⋍ volpi =>  狐狸 wu4lei4  狐狸 fù-lì (fooling) 狐狸 hù-lì (hull) ⋍ 胡狼 húláng :  
+𒈜 fox ⇔ 狸li leo ⋍ 狼 láng (wolf) 狐 hù ⋍ 虍 hū (tiger)  
+𒈜 fox ⋍ tiger > Tier > тилӗ tilĕ  
+𒈜 fox ⋍ tiger ϫⲓⲕⲣⲟⲥ ↔ ϫⲓⲕⲣⲏⲥ tçikro ⋍  
+𒈜 fox = ცოკალ coḳal = 𓃥 = [[jackal]] => jacket  
+𒈜 fox = цхьогал cḥogal >> শিয়াল śiẏal >  שׁוּעָל shuál  
+𒈜 fox = 𓃥 ⋍ 𓋴𓍋𓃀[[𓃤]]  
+
+𒈜 fox <> red / orange [[todo]]

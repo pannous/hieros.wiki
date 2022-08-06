@@ -6,7 +6,7 @@
 
 𓏏𓏏 ⇔ sȉsa soso кеке (keke) (tits) > שָׁד төш töş  
 
-𓏏𓏏 Zitze 𓂒𓂒 čižži ծիծ cic цицка cicka ⲕⲓϥⲓ कुच kuca ⲕⲓϥⲓ 𓂒𓂒  
+𓏏𓏏 Zitze 𓂒𓂒 čižži дзидзи ʒiʒi ծիծ cic цицка cicka ⲕⲓϥⲓ कुच kuca ⲕⲓϥⲓ 𓂒𓂒  
 
 𒇖 akkan akan "nipple, teat, udder" Akk. şertu  
 

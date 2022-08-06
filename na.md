@@ -1,4 +1,4 @@
-# na 𒈾 𓇑 ≠ 𓇓  
+# na 𒈾 𓇑 ≠ 𓇓
 
 [[Article]] [[𓇑]] na 那 أَنَّ ʾanna ⇔ [[∃]] 𓇋𓏲 ien إنّه ʔinno  
 

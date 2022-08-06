@@ -18,6 +18,8 @@ mostly M+N Mengen:
 𒈨𒌍 MEŠ 𒎌 much Mehrzahl many Einige 𒃻𒅆 NÍG  
 𒅓 IMIN [[7]] 𒄿𒈫 5+2  
 
+few мæнги mængi мæнкъæй mænk’æj
+
 
 0 [𓅓](𓅓) [𓅱](𓅱) manu@celtic [𓂜](𓂜) empty hand  
 0 𓅓𓐍 mnacht = nought,nix, new-moon  

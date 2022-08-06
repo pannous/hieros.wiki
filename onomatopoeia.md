@@ -1,4 +1,4 @@
-# onomatopoeia  
+# onomatopoeia
 
 The question of onomatopoeia is near orthogonal to the question of relatedness:  
 
@@ -18,3 +18,5 @@ wolf (whoul.[fair](fair))
 https://en.m.wikipedia.org/wiki/Bouba/kiki_effect  
 
 squabble •s'quabble ⋍ quarrel  
+
+𓂋  𓂋  𓇋  𓃟 <> roar [[onomatopoeia]]

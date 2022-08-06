@@ -14,6 +14,10 @@
 𓀀 𓀀 men man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
 
+𓀀 man https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/-mn%CC%A5 <> -μᾰ [[ma]]
+*-mḗn (< **-mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).
+*-mō (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).
+
 𓅖 𓇋𓇋 𓅱 𓈗  semen, [[seed]] of [man](min)  ⇔ [[emmer]] 𓅓 𓅓 𓈒 𓈒 𓈒  
 
 𓍘 𓇋 𓅆  …tor …tian (s)tan ton  

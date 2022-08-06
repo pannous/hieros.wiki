@@ -42,3 +42,6 @@ Z	𐌶		IUJA? ezec:Ziege/Zacke? 𐌶⋍DG
 
 [Gothic_lemmas](https://en.wiktionary.org/wiki/Category:Gothic_lemmas)  
 [Gothic suffixes](https://en.wiktionary.org/wiki/Category:Gothic_suffixes)  
+
+Goth shows traces of the presumably homogeneous language of EEF, with Basque as only known survivor:
+to bite  | kosk egin | 𐌺𐌰𐌿𐍃. 𐌾𐌰𐌽 ( egin : goin/doin )

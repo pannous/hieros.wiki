@@ -1,4 +1,4 @@
-# Bad  
+# Bad
 
 see [[Bad-Linguistics]]  
 
@@ -17,31 +17,35 @@ see [[Bad-Linguistics]]
 بد  bad  
 վատ vat (Old Armenian)  
 
-𓊄 𓃀 𓏏 𓅁 | wrong, evil | …bad  
-𓃀 𓏏 𓍔 𓏴 𓅪 | wrong, crime | BAD…  
+𓊄 𓃀 𓏏 𓅁 | wrong, evil | …bad ผิด pìt <> spoiled 𓊄 𓏏 𓅪 
+𓊄 𓃀 𓏏 𓅁 | wrong | *blǫdъ błędny blöd blunder PIE  *bʰlendʰ- (“to wander; to see poorly; pale”)
+𓊄 𓃀 𓏏 𓅁 | wrong | panta@Quechua
+𓊄 𓃀 𓏏 𓅁 | wrong | λάθος láthos < l'pathos!
+𓃀 𓏏 𓍔 𓏴 𓅪 | wrong, crime | BAD… 
 𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | ɸowtus fuath fuathaich ⇔ fear PIE *pew ᵖodiar ōdī hate  
 
+bad <> తప్పు tappu reverse
 
 𒀀𒁀𒌅𒊭𒄿𒉌 	a'batu ša ini  
 𒀀𒁀𒌅𒊭𒄿𒉌 	bad, malodorous  
 
-# 𒌋 bad buttom  
+# 𒌋 bad buttom
 𓈋 bad > basal “low”  
 𒌋 •bad > v'et with  
 𒌋 burudx(U) (bur3, buru3) [49x] low-lying area, depth, depression  ⇔ burrow  
 𒉺𒋢 	{pas}pa-su | duck √bas (put-low)  
 
-# bad [[fish]] ⋍ butt  
+# bad [[fish]] ⋍ butt
 
 maybe derived from some kind of misstep [[𓃀]] ⇔ pity  
 
-# bad ≈ bath [[baut]] [[𓊅]]  
+# bad ≈ bath [[baut]] [[𓊅]]
 [[𒂦]]  baut ⋍ 𓉐[[𒁁]]  in modern form  
 𒀉𒂦 a-bàd ≈ 𒀭𒁁 an-baut a shelter  
 
 𓈖 𓃀 𓂧 𓅱 𓁸 𓈓 𓐪 𓂧 𓂂 𓏜 𓌙 𓏥 𓀀 | those of bad character | van BAD/Beduine posture  
 
-# bad ≈ evil  
+# bad ≈ evil
 𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad ⇔ [[bend]]  
 𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]  
 
@@ -85,7 +89,7 @@ bad ⇔ ominous abominiation
 𒁇𒋗 	war-šu 	dirty ⇔ 𒁁𒋗 bad ⇔ [sau](swine) schlecht  
 
 
-# false, wrong  
+# false, wrong
 𒊬𒊒 | false | 	šar-ru  
 𒊬𒊒 | false |	šaru ცრუ cru  
 𒊬𒊒 | false |  𒊬	šar > սխալ sxal scheel 𓁹 salah غلط ġalat yalan  կեղծ kełc  
@@ -99,3 +103,4 @@ bad ⇔ ominous abominiation
 𒊬𒌅 	falsehood  
 
 
+𒄃

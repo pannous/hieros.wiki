@@ -1,3 +1,5 @@
+𓁹 ⲙⲟⲛⲕ ↔ ⲙⲟⲩⲛⲕ  to make
+
 𓁹 ⇔ 𒄿𒉡 	eye, job  
 𓁹 ⲓⲣⲓ [[faire]]  
 𓅓[[𓁹]] make machen mācerō macer μάσσω mássō mögen mäugen moyen μαι 目眼 mùyǎn  

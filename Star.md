@@ -11,6 +11,7 @@
 4 cardinal directions  
 4 [[side]]s sidere sīdus “star; constellation” ⇔ [[set]] [[sit]] [[steh]] Stunden  
 
+стъалы st’aly
 
 𓋴 𓃀 𓄿 𓇼 𓇳 sbtara star  
 

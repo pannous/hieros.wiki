@@ -57,3 +57,6 @@ and the West Bulgarian Painted Ware culture, c. 6200–5200 BCE, western Bulgari
 Some of these cultures gave rise to the exceptional [[vinca]] culture, defining the hallmarks of the new Chalcolithic age: proto-writing, metallurgy and other [[inventions]]  
 
 [[Basque]] language isolate may be one of the rare surviving relatively closest proxies of [[Anatolian]] Farmers and early European farmers [[EEF]]. Genetically EEF is closest to modern Sardinians / Portuguese, but how about Basques themselves?  
+
+[[Gothic]] shows traces of the homogeneous language of [[EEF]], with Basque as only known survivor:
+to bite  | kosk egin | 𐌺𐌰𐌿𐍃.𐌾𐌰𐌽 ( egin : goin/doin )

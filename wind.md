@@ -1,4 +1,4 @@
-𓍬 wound 𓏲 𓍢 wirbel vɛɾkʰ wirk werk wrack  
+𓍬 wound 𓏲 𓍢 wirbel vɛɾkʰ wirk werk wrack уад wad “wind”
 
 𓊡 ⋍ [[𒆤]]  
 

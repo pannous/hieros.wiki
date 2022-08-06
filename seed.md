@@ -4,9 +4,11 @@ Sart זרע Saát [[𓇡]] Saat seed < śäktālye
 
 seed ⇔ [[wheat]] 𓋴 𓅱 𓏏  𓇠 | wheat | σιτάρι sitári  
 
-𒍣𒊒 	ze-ruᵗ  Sart™ seed(s)  
+𒍣𒊒 	ze-ruᵗ  Sart™ seed(s) бурдук туораах   
 𒍣𒊒 	ze-ruᵐ  serum seed(s)  
 𒍣𒊒 	zpe-ruᵐ sperma seed(s)  
+
+се̄м sʹēm seemen@Uralic PIE *séh₁mn̥ semen < tohum toxum тұқым туораах бурдук  
 
 𓂸 𓏏 𓏲 𓏏 𓂺 𓏥 ϫ ⲣⲟϫ seed sart < djarod زَرِّيعَة zarrīʿa™ ܙܪܥܐ zarʿā™  
 

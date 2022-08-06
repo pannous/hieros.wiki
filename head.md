@@ -1,4 +1,4 @@
-# [[𓁶]] 𓊪 top ⇔ Haupt [[𓁷]] [[capital]]  
+# [[𓁶]] 𓊪 top ⇔ Haupt [[𓁷]] [[capital]]
 
 capital > cephal > Kopf™ > Haupt > head  
 
@@ -18,7 +18,7 @@ capital > cephal > Kopf™ > Haupt > head
 
 ϫⲱϫ , ⲁⲛϫⲱϫ , ϫⲁϫ- 	 	head, capital 𐌷𐌰𐌿𐌱𐌹𐌸 Schopfs ⇔ djvd dutt djead > head  
 
-# ratio  
+# ratio
 𒊑𒋗 	re-šu rēšu 𒊕 RIŠ راس rās 𐤓𐤀𐤔 𒊕 Rassel 𓁶 Rüssel 𓂉 𓂊  
 
 𓂋𓎡[[𓄯]]  

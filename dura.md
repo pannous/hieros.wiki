@@ -1,5 +1,7 @@
 dura < [[drag]] [[trage]] (hold firm, keep) > tage  
 
+𓊌 ⇔ 𓊨 𓊍 stair дур dur “stone”
+
 𒁕𒊒 	da-ru [[dura]] eternal, lasting  
 𒁺𒊒 	du-ru dura 	eternity, permanence  
 
@@ -7,7 +9,7 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 
 𓎛 𓁷 𓂋 𓈐 | distant | दूर dūr дур dur دور dūr  
 
-# derived :  
+# derived :
 Dauer दूर dūrá, “distant, far, long” δηρός dērós, “long” *dweh₂- “far, long”  
 duration dūrātiō  enduring dūrō dūrus (“hard”) stur dörr *deru-, *drew- (“hard, fast” Lithuanian drū́tas “firm, strong” trum “trim, strong, firm” Sanskrit ध्रुव dhruva, “firm, fixed”  
 der < ter : aeternus “eternal”  aeviternus  *h₂eyu- ewig-[[turn]]ing  
@@ -31,5 +33,7 @@ der < ter : aeternus “eternal”  aeviternus  *h₂eyu- ewig-[[turn]]ing
 𓏏𓈖𓌰𓅓𓂽 turn-march[ier](𓂻)  
 𓆱𓐍𓏏𓂽 ret[ur](𓂻)n [𓏲](𓏲)  
 𓏎𓇋𓇋𓏏𓀁  
+
+дард dard •durat far
 
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit bādūř [[dura]] !  

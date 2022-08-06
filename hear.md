@@ -9,7 +9,7 @@
 𓋴 𓅓 𓄔  𒄿𒊺𒈪 i-še-mi listen/sense  
 𓋴 𓅓 𓄔 𒊺 ⇔ sounds ⇔ [[sing]]  [l](al)'[[ism]] = listen  
 
-
+𓆓 𓄔 хъусын qusyn @ Ossetian < Skythian
 
 𒊺𒈬 	fat, grease, to hear  
 

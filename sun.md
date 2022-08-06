@@ -1,5 +1,5 @@
 [[𓇳]] *RA < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa  
-𓇳 sundra ⇔ 𒀭 starn  
+𓇳 sundra ⇔ 𒀭 starn хур xur ašur
 
 𓇳 riũa @ Bantu  
 

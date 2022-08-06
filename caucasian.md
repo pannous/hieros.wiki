@@ -73,3 +73,5 @@ After this 4300-4200 BC event, Anatolian Farmer ancestry began to pop up in the 
 Reuniting old Anatolian Iranian CHG herders with old Anatolian European WHG farmers in EHG land.  
 
 In short: the closer one looks the more complicated and detailed the myriad paths of history become.  
+
+Pliny the Elder's Natural History (AD 77–79) derives the name of the Caucasus from the Scythian kroy-khasis = ice-shining, white with snow (cf. Greek cryos = ice-cold). 

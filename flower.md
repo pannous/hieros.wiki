@@ -5,7 +5,7 @@ UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte
 𒅔𒁍  ᶴin-buʳ| flower  
 𓇬 𓈖 𓃀 ᶴ'n-bʳ | flower  
 
-𓊃 𓈙 𓈖 𓆸 Susan™ > schön  
+𓊃 𓈙 𓈖 𓆸 Susan™ > schön <> деден deden деденæг dedenæg @ Ossetian < Skythian 
 
 𓁷 𓂋 𓂋 𓏏 𓆰 | flower | ⇔ [[fruit]]  
 

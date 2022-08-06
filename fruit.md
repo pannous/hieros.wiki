@@ -7,7 +7,7 @@
 
 [[𒄒]]     kib/kip, qib/qip  
 𒄒 kib ⇔ 𓂧 𓄿 𓃀 𐀏𐀡 ka-po καρπός karpós  
-𒄒 [[FRUIT]] < Traube 𓂧 𓄿 𓃀 𓆳  
+𒄒 [[FRUIT]] < Traube 𓂧 𓄿 𓃀 𓆳  [dried Dörr-Obst ] дыргъ dyrǧ @ Ossetian < Skythian  
 𒄒 [[FRUIT]] ⇔ Bura / Purattu ⇔pruma plum 𒄑𒄒 šennur  
 𒄒 Bura / Purattu ⇔ Euphrat 𒀀𒇉𒌓𒄒𒉣  
 𒈦 bar/pár 𒈝 𒄧 𒊬 𒋃 𒆜 𒄒  
@@ -23,6 +23,7 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 𓉐 𓂋 𓏏 𓍁 𓈓 | fruit| Offerte ⲟⲩⲧⲁϩ vrtah ⲉⲧⲁϩ (ətah?) Obst? οπώρα opóra [[offer]] @ Euphrat  
 𓉐 𓂋 𓏏 𓂺 𓈓 | fruit, seed, (in sense of offspring, posterity)| FRUIT! [[BRUT]] / phyto phal फल Fall obst  
 𓍁 𓂋 𓂺 𓈓 | fruit| phal फल 𓂺 phallus 𓍁 plow  
+𓍁 𓂋 𓂺 𓈓 | fruit| > рæзæ ræzæ raisin @ Ossetian < Skythian
 𓍁 𓂋 𓏏 | fruit, seed, (in sense of offspring, posterity)|fruit EN++ fur.ḫoe furrow  
 𓍁 𓏏 𓈒 𓏥 | fruit, seed, (in sense of offspring, posterity)| [[SART]] => SAAT seed ⇔?  
 

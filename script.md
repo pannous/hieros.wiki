@@ -1,12 +1,12 @@
-# script ⇔ [[scrit]] [[writ]] scratch scrape  
+# script ⇔ [[scrit]] [[writ]] scratch scrape
 
-𓍿 𓂋 𓏏 𓆭 | willow | [[𒁍]] willow 𒁍 SÍR [[𒁾]]𒁍  
+𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker- ‘cut’ 
 
 𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
 
-𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | graph γραφή γράφω gráphō “scratch, carve”  
+𓍿 𓂋 𓏏 𓆭 | willow | [[𒁍]] willow 𒁍 SÍR [[𒁾]]𒁍  
 
-ŠAR 𒊬 < •[[SCAR]] (in)scribe  सब्ज़ sabz  
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | graph γραφή γράφω gráphō “scratch, carve”  
 
 The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?  
 𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” 𐀇𐁇𐀨 di-pte-ra  διψάρα dipsára  

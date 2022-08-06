@@ -77,3 +77,7 @@ See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 �
 𒍣𒆥 zi-qi => syukʿ / zepʿyu / spe  doubling  
 
 𒆹𒆪𒆪 	suk-ku-ku® | deaf | sağır  doubling ⇔ [[silence]]  
+
+𒄰𒄰𒈠𒌅  kam-kam-ma-tu "ring" √krumm doubling
+
+𒈝𒋛𒊒 	ḫum'si-ru •kumā' 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 | shrew | <> Hamster Tier <> 鼠 tshr  щур ščur

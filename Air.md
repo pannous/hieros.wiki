@@ -1,6 +1,8 @@
 [𓇯](𓇯) air/area⇔Urea  
 [𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 Father proto St. Peter Petrus  
 
+𓅃 𓄿 air < арв arv < europe 𓅆 <> ether 𓅂
+
 𓊪 𓏏 𓇯 𓀭  
 
 երկինք  jɛɾkin sky  𓇯 air ⇔ horizon gün 𓇳 ɑʐəɥɑn a'skyⁿ  

@@ -1,4 +1,4 @@
-# sheep < [[capre]]  
+# sheep < [[capre]]
 
 [[𒃢]] = 𒉺 PA 𒂷 GA Bock (ram)  
 [[𒃢]] = 𒂷 GA 𒉺 PA كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš capricorn “sheeps” sheepl SILA4 !! <<<  
@@ -33,6 +33,24 @@ caprice ⇔ surprise rise
 𓋴 [[𓃜]] 𓃛||sheep  / ewe |sheeps : s+bos ⇔ s'ewe  
 𓊃 𓂋 𓃜||ram, sheep|crp capri sheep? syrer? zyram? serb?  
 𓊃 𓂋 𓃜 ||ram, sheep|zrm the ram syram [[bu]]ram ⇔ бара́н barán  
+
+# ewe
+𒇇 u3 ewe
+𐀥	OVIS ávi-
+𓃛	Vieh eVe
+𓃵 Ibex <> 𓃙 eweˣ 𓃶
+𓇋 𓃀 𓏡 𓅱 𓃲 | Barbary sheep | ewe ovis  
+𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 | Barbary sheep |
+𓇋 𓃀 𓇲 𓃙 𓄛 | kid goat | ewe / ibra ibex bock  
+ב  ebe  keh-bes' H3532
+
+𓃀 𓅡 𓇋 𓇋 | foot-ewer 
+
+# [[bock]]
+𒁍𒃵𒌅 	bu-qam-tu  
+𒁍𒃵𒌅 	ewe lamb  
+𒁍 buᵏ 𒂊𒁍 	e-pu to bake  
+
 
 Punic: 𐤔 s (sheep)  
 

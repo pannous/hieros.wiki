@@ -1,5 +1,7 @@
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] related megaroots  
 
+ⲥⲏⲟⲩⲧ make to sit, seat
+
 𓃀 𓂓 𓏏 𓁑 ብእሲት    bəʾəsit Braut /  
 
 𓎛 [[𓈞]] 𓋴 [[𓀉]] hinsetzen זיצן هنیشتن hëništen نشستن nešastan  նստել n[stel](stell)  
@@ -53,3 +55,6 @@ residue => rest
 
 𒂍 𒋃𒋾 	bit šit-ti : bäud-sit / bath-shit  
 𒂍𒋃𒋾 	excrement house  
+
+
+to sit	бадын (badyn)		bottom

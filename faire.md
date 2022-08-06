@@ -4,7 +4,7 @@
 
 
 [Verbs](Verbs) often have prefix:  
-𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ [[faire]] > [[re]]-… [[ⲉⲣ]]- er-… ver… [faire](causative)  
+𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ ⲁⲣⲓ [[faire]] > [[re]]-… [[ⲉⲣ]]- er-… ver… [faire](causative)  
 𓁹 ⲉⲣ faire ubiquitous coptic particle / prefix / half-verb [[be]]  
 
 ⲟⲩⲣⲟ: king =>  

@@ -53,7 +53,7 @@ MuCels myKe'ⲥ ⲙⲓⲁⲕⲏⲥ ??
 
 ⲙⲓⲁⲕⲏⲥ 	 	pl. shells, pearl-shells   MUSCHEL  
 
-# [Cowry](cowry)  
+# [Cowry](cowry)
 CORI < pũ.car / car.pu = (s)kal skull / shell ⇔ cranial koncha Geröll  
 
 Albanian: guaskë (sq) f  
@@ -116,3 +116,5 @@ Turkish: kabuk (tr)
 Turkmen: gabyk  
 Ukrainian: черепа́шка f (čerepáška), па́нцер m (páncer), па́нцир m (páncyr)  
 Welsh: cragen (cy) f  
+
+NS neosumerian iškila ‘shell; river pebble’ (from *skel-) is recent

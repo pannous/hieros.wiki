@@ -1,4 +1,4 @@
-CROWN  
+CROWN ⲭⲗⲟⲙ <> circle
 
 𒆪 KUR ≠ [[𒂉]] DUR ⚠️ [[crown]] ⇔ [[throne]]  
 

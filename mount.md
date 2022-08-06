@@ -1,6 +1,6 @@
 ⛰️ ⇔ 𓈙  
 
-𓈉 #ḫst ⋍ [[𒆳]] KUR-šat Karst  
+𓈉 #ḫst ⋍ [[𒆳]] KUR-šat Karst хох 
 𓈉 #ḫst ⋍ [[𒆳]] ḫan-šat shan-šat “five” ⚠️ ⇔ Kanzel ?  
 
 [[𒆳]] KUR 𒄯 ḫar < ḫur < [[kur]] 𒄯[[𒃻]][[𒌋𒌋]] mountains (•murntwin/moontwin/•KurSchanZen) 𒄯𒊕 ḪUR.SAG  
