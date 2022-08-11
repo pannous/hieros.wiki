@@ -1,14 +1,20 @@
-# cross  
+# cross
 
-𒆜 כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  
+[[𓏴]] 
+[[𓏵]] 
+[[𓏶]] 
+[[𓐍]]
+[[𓊖]]  
+
+𐠀 #A astra 𒀭 #an stern < 𐘥 #KEʳⁿ 𐘥 KEʳˢ cross
+
+[[𒆜]] כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  
 [[𓐩]]  
 [[𓊮]] kiln  
 
 
 𓆱 ḫt “wood” ᵏRute rod rood “cross” ☑  
 
-
-[[𓏴]] [[𓏵]] [[𓏶]] 𓐍[[𓊖]]  
 
 𓎼 𓋴 𓐟 𓄿 𓊊 | tilt | crossbar  
 𓎼 𓅱 𓈙 𓏴 𓅪 | become askew, bent, twisted, turn away, abandon  

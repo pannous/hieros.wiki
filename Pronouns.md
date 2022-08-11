@@ -1,5 +1,6 @@
 Pronouns  
 
+
 Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- languages and European languages:  
 
 |	Person	| Sign	| Suffix 	| Dependent 	| Cognates  
@@ -156,3 +157,6 @@ Hungarian ego:
         írok (“I write, I am writing”)  
         írnék (“I would write”)  
         írjak (“I should write”)  
+
+
+See [[Gender]]  𓄿 𓅱 𓅮 𓅭 𓅬 and [[article]]s        

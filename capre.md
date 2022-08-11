@@ -1,4 +1,12 @@
-# √capre = sheep / goat  𓃶 vs 𓃙
+# √capre = sheep / goat[[bock]]  𓃶 vs 𓃙
+
+𐁒 𐘒 𐘓 𐘔 𐚾 𐂉 𐂈
+
+neuter|male|female|comment  
+-----|----|----|---  
+𐁒 qi⋍goat |𐂉 bock  | 𐂈 sheep-goat| capre   gamma⋍ram  
+𐘏 qi⋍goat |𐘑 bock  | 𐚽/𐘐 she-goat|  𐛖 𐚽 𐘏+𐘤 capre 𐘏 qi ⋍ 𐘕 cattle
+𐀥 we⋍ovis |𐂇 ram/bock| 𐂆 ewe | sheep  
 
 caper capra •gabros •kaɸrāxs •hafraz •kápros κάπρος •kápras •káfrah •kapros PIE •kápros gabor gafr hæfer  
 

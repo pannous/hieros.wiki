@@ -3,6 +3,9 @@
 [Δ](δ) deltal  
 [𓏚](𓏚) dorn / thorn [𓇮](𓇮)  
 [𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
+[[𐀴]] ti Linear B 
+[[𐘠]] TI Linear A (speculative)
+[[𓎆]] ten
 [[𓍑]] #ḏ dz ts zünd  
 [𓂞](𓂞) #ḏ dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
 [𓂧](𓂧) δar dast[𓂞](𓂞) Daumen [dual](Dual)  𓂧 yad يَد  
@@ -12,12 +15,15 @@
 [[𓊽]] Djet  
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
 [[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir”  
+[[𐁄]] DWO dad dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ
 
 # DU
 𓏙  𓏚  
 𒌇 𒆕  
 
 𒀉𒁺 	ed-du •edgy	pointed  
+
+[Δ](δ) deltal 𒈦𒄘𒃼 dalla2 dala2 ‘thorn, pin, needle’ PIE  *dholg-o- ‘thorn, pin, needle’ 𒊑
 
 𒌇𒆕 DU 2 𓏙𓇮𓏚 DURA 3 [[dual]] 𓈋 [[𒁲]] DI [[𒉌]] DIG [[𒐀]] DIDLI  
 

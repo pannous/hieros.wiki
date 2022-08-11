@@ -6,7 +6,9 @@
 [[𓂂]] [[𓂋]] iris  
 [[𓏗]]𓏗 iris [[eye]]r/n  
 [[𒅆]] IGI  
-[[𐀊]] (i)ja  
+[[𐀊]] (i)ja yǎn eyen ain ghazal gaze
+[[目]] mù mir 目眼 mùyǎn mùygēn 艮
+
 𒄿𒉡 	eye, job <<  
 
 𒀀𒈾𒈾 #anana eyen as in “ayn ghazal”  

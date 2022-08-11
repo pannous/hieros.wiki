@@ -68,3 +68,5 @@ Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian
 # BAD
 𓈋 𓏴 𓅪 txar ~ star(ling) 𓅂 @ Bas
 
+𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++
+𒋢𒇻𒇻 	aegis, canopy, protection, roof, shelter

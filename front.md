@@ -1,6 +1,6 @@
-# front  
+# front
 
-# pronto  
+# pronto
 𓄂 𓏏 𓏤 [[head]] határ / front < [[panther]] pronto  > [[proto]] > panter 𓃮 pard  
 
 𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed  
@@ -13,7 +13,7 @@
 𓏅 ⇔ 𒈹  
 
 
-# [[π]]𓂋 [[π]]rund ⇔ front pu[[ma]] [[bu]][mund](mouth) ⇔  
+# [[π]]𓂋 [[π]]rund ⇔ front pu[[ma]] [[bu]][mund](mouth) ⇔
 
 𒁍𒉡 	bu-nu | face | φαινό in phenomena φαινόμενον  
 𒁍𒉡 	bu-nu | face | ponem @Dutch from  Yiddish פּנים ponem, “face”  

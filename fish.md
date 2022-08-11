@@ -5,6 +5,8 @@
 
 𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish ) > ዓሣ ʿaśa fish @ wasser
 
+𐁆	PU2 phish ~ Ψ ψ psi 𐁕 Poseidon
+
 𓃀 𓋴 𓆝 | bury  | 𓃀 𓋴 𓆝 bestatten (√stout 𓋴 𓆝) •bʰergʰ [[𓋴]]⋍Γ 𓃀 𓋴 𓆝 obsequies  
 𓃀 𓋴 𓆝 |⇔bass  | < barse perch 𓆛 Barsch pira pire "fish" 
 𓃀 𓋴 𓆝 |⇔pisces| 𓆝 ɸēskos ψάρι “fish”  
@@ -111,12 +113,12 @@ cod < *kuddô PIE *gewt- (“pouch, sack”) <> perch [[fish]]
 KISIM_5 [[𒆨]] Phishim ,FISH vs 𒉏 NIM naum [[n]]armer  
 KISIM [[𒆨]] ⇔ salmon? ⇔ salamander?  
 
-<?>  
-MEDICINE    դեղ dɛɣ doc ≠  
-Duck ⇔ ձուկ δuk דאג 𓅭 𓆛 𓏥 Dorsch  !  
-𓎛 𓃀 𓅭 𓆛 𓏥 | catch (of fish and fowl)|  
-Duck ⇔ [dʰǵʰu](https://en.m.wiktionary.org/wiki/ձուկ#Armenian) דָּג dag 𓅭 𓆛 𓏥 Dorsch ⇔ Tauch  
+# MEDICINE  դեղ dɛɣ doc ≠
 
+# duck vs [[fish]]
+ձուկ δuk [dʰǵʰu](https://en.m.wiktionary.org/wiki/ձուկ#Armenian) דָּג dag דאג “Tauch” 𓅭 𓆛 𓏥 Dorsch 𒄩 KU₆  
+
+𓎛 𓃀 𓅭 𓆛 𓏥 | catch (of fish and fowl)|  
 𓎛 𓃀 𓎲 𓅭 𓆛 𓏥 | catch (of fish and fowl)|  
 𓎛 𓎱 𓃀 𓅭 𓏥 𓆛 𓏥 | catch (of fish and fowl)|harvest  
 𓇉 𓄿 𓅓 𓅻 𓂡 | catch (fish), fish (waters)|  

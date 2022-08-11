@@ -4,6 +4,7 @@
 [𓎡](𓎡) cup  
 [𓎼](𓎼) giebel  
 [𓆓](𓆓) dqju ?  
+[[क]]
 
 Q was a complex sound now simplified to C/K:  
 ტკივილი tˀkˀivili  Qual (pain)  

@@ -4,6 +4,13 @@
 𓃶 bock boc/boz > oc/oz ⇔ bos ox 𓃒  
 𓃙 goats gat/gaz 𓃴 gazelle kaz/kat kid cattle 𓃒 𓃙 ⋍ 𓃔 cow ⇔ gavr 𓃙 caprico  
 
+neuter |male|female|comment  
+-----|----|----|--------------  
+𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴| 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 
+𐀥 we⋍ovis|𐂇 ram/bock|𐂆eve| sheep  
+𐁒 qi⋍goat |𐂉 bock  | 𐂈 sheep-goat| capre   gamma⋍ram  
+𐘏 qi⋍goat |𐘑 bock  | 𐚽/𐘐 she-goat|  𐛖 𐚽 𐘏+𐘤 capre 𐘏 qi ⋍ 𐘕 cattle
+
 # chimera
 chimera  monstrous creature with parts from multiple animals pun of [[χ]] + μέρος méros “part”  
 
@@ -169,3 +176,9 @@ The wild BEZOAR ibex of the Zagros Mountains is the likely original ancestor of 
 ϫⲟⲩⲕϩ “goad” ϫⲟⲕϩ⳼ ↔ ϫⲟⲩⲕϩ “bite”  
 
 Avestan gaēθa- "animal" 
+
+𒌋𒉌𒄣 	u-ni-qu
+𒌋𒉌𒄣 	female kid
+
+𒌋𒊑𒋢 	u-ri-su
+𒌋𒊑𒋢 	male goat

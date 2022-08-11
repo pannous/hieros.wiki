@@ -13,6 +13,9 @@
 𓊃 𓃀 𓈖||glide away (of snakes), steer off course, diverge|spin schweben  
 
 
+𒋛𒊒 	si-ru serpent #šerah 
+𒋛𒊒 	snake <> #nerah ~ #nirah < *neh1-tr-ah2 natter
+
 𓈖 𓊃 𓂋 𓏏 𓆘||royal serpent|Nacar𓏏 > natter, nagar=snake@I18N +++  
 𓈖 𓋴 𓂋||royal serpent|snákur Nager=snake@PIE नाग nāgá נָחָשׁ nakhásh nyoka@Bantu anguis  
 𓈖 𓆑 𓄿 𓆑||creep|>near>nahen < naha=snake! schleichen<Schlei+++ q.e.d.  

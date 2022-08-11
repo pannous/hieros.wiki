@@ -16,21 +16,25 @@
 
 
 𒈝𒋛𒊒 	ḫum-si-ru •hamster rat (𒊒 rota)
-𒈝𒋛𒊒 	ḫum'si-ru •kumāᵘšur "mouse" 
+𒈝𒋛𒊒 	ḫum'si-ru •kumāᵘšur "mouse" मूष mūṣaḥ
 𒈝𒋛𒊒 	ḫum-si-ru •kumāšur kumā sōrex sōricis “shrew” щур ščur 鼠 shǔ® sorxe szczur שטשור štšur 鼠 tshr 
 𒈝𒋛𒊒 	ḫum'si-ru •kumā'sauru 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 | shrew | Hamster Tier
 𒈝𒋛𒊒 	ḫum-si-ru •kumāšur クマネズミ kumanezumi
 𒈝𒋛𒊒 	ḫum-si-ru ኣንጭዋ ʾanč̣əwa® 'ambaw ꠃꠘ꠆ꠖꠥꠞ undur
-𒈝𒋛𒊒 	ḫum-si-ru •hermusi エㇾム ermu
+𒈝𒋛𒊒 	ḫum-si-ru •hermusi エㇾム ermu कुन्दुः kunduh
 𒈝𒋛𒊒 	ḫum-si-ru •ḫmusiru mouse مشک mušk мыш myš мы́шка mýška
 𒈝𒋛𒊒 	(large) mouse
 
-𒈝 𒋛𒊒 	ḫum'si-ru чеерь čejerʹ@Uralic > sōrex sōricis > souris 
+𒈝 𒋛𒊒 	ḫum'si-ru чеерь čejerʹ@Uralic > sōrex sōricis > souris sori
 𒈝 𒋛𒊒 	ḫum'si-ru <> *šiŋere @ Uralic > чеерь čejerʹ > hiiri@Finnish 
+
+𒈝 𒋛𒊒 	ḫum'siru < чеерь čejerʹ < गिरि giri "mouse" गिरिका > 𒄃 GILIM 
 
 𒈝 LUM <> 𒄃 GILIM ~ gilin ~ kilim ‘mongoose,’ OS ‘rat’ (Ebla) PIE *gl̥h-i-m *gl̥h₁éys (“weasel, mouse”) 
 
-𒈝 EĜIR5	 EGIR5 egér "mouse" עַכְבָּר akhbár  
+𒈝 EĜIR5	 EGIR5 egér giri@Sanskrit "mouse" עַכְבָּר akhbár आखु ākhu काचिघः kacighah
+
+ Lat. glïs ‘dormouse,’ Greek galéë
 
 فار fār(at) bu.rat rodent ratolí  
 

@@ -9,6 +9,8 @@ Since both the -r and the -s in the suffix of kabš/capr are loaded in PIE langu
 𒉺𒅁𒉺𒊒 	šap-pa-ru Schafbulle 𒁍 púʳ par פר 𒀠𒁍  
 𒉺𒅁𒉺𒊒 	a wild animal, phps. wild ram  
 
+𒋢𒁍𒊒 	su-pu-ru
+𒋢𒁍𒊒 	sheepfold
 
 𒅆𒉺𒌅 	ši-pa-tu sheep-tex  
 𒅆𒉺𒌅 	ši'pa-tu բուրդ burd •peltis capela pile felpa Fell™ fleece  
@@ -72,4 +74,8 @@ Punic: 𐤔 s (sheep)
 
 𒅎𒈨𒊑 𒊭𒁲 	im-me-ri ša-di  ( 𓃵 𓈉 χίμαιρα šat #ḫst خطه xatte)  
 𒅎𒈨𒊑 𒊭𒁲 	mountain/wild [[sheep]]  
+
+
+𒋢𒈝𒄷 	su-lum-ḫu
+𒋢𒈝𒄷 	a long-fleeced sheep, a sheepskin garment
 

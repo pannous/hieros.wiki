@@ -29,3 +29,4 @@ _𒉺𒋢 	pas'pa-su | duck | псычэт psəčăt псыкьэт psək’ăt 
 _𒉺𒋢 	duck √bas (put-low) ⇔ patë “goose” 𒊻 uz  
 
 # duck vs [[fish]] “Taucher”
+Hebrew: דָּג dag "fish"

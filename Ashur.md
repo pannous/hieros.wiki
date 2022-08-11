@@ -32,6 +32,10 @@ Aššūr
 
     Assur (political capital of Assyria from the XIV to the IX centuries BCE)  
 
+𒀀𒋛𒊒     a-si-ru Assyrer
+𒀀𒋛𒊒     captive, prisoner of war
+
+
 𒀀𒈾𒆪   𒁹𒀭  𒊹  𒆕 𒀀   𒈗  𒃲  𒈗  𒃩𒉡   𒈗  𒋙   𒈗 𒆳   𒀸𒋩𒆠  
 a-na-ku mAN.ŠAR₂-DU₃-A LUGAL GAL LUGAL dan-nu LUGAL ŠÚ LUGAL KUR aš-šurki  
 /anāku, Aššur-bani-apli, šarru rabû, šarru dannu, šarru kiššati, šarru māt Aššūr/  

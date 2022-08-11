@@ -1,5 +1,7 @@
 F 𓇋 f 𓆑 ƒ [𓆑](𓆑) python 𒁁𒋻 pattar feather [𓇋](𓇋)  
 
+𐎔 PU 𒉺 pa 𐘂 PA 𐀞 pa male
+
 The letters representing ‘f’ were prone to corruption, and have caused much scholarly confusion and frustration for various reasons:  
 
 It was lost in translation in languages which don’t posses the phonological equivalent of f.  

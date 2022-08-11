@@ -13,7 +13,7 @@
 𓍿 𓈖 𓇋 𓀘 | old man | ⇔ don senior consul  
 𓏏 𓈖 𓇋 𓀘 old age, tenor > senior  
 
-DON => dean dekan / DEEM / DOOM  
+DON => dean dekan / DEEM / DOOM / DOM 𐁄	DWO
 𒁲𒉡 	di-nu  
 𒁲𒉡 	decision, legal deeming  
 

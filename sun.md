@@ -141,3 +141,5 @@ dawn > δwn > sun ?
 
 𒂊𒆗𒌑𒅆 	e-reb šam-ši 𓅆  
 𒂊𒆗𒌑𒅆 	sunset  
+
+岁	 suì	suns	year/years old/age (a measure word)	岁 山夕 shān xī	

@@ -1,5 +1,7 @@
 Explicit articles in the egyptian language are a late invention and are represented by:  
 
+See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
+
 𓇑 [[nam]] nämlicher 那 [[𒉈]] Nekheb 𓇑 𓃀 𓏌 𓊖  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
 
@@ -47,7 +49,7 @@ Explicit articles in the egyptian language are a late invention and are represen
 ⲟ    def. art. m. in greek words only  
 ⲟⲩ-      indefinite article; a  
 
-## article 𓊪 𓅮 𓄿 pha > α ⋍ 𒀀 > ⲟⲩ > AL ال> a' …  ⇔  
+## article 𓊪 𓅮 𓄿 pha > α ⋍ 𒀀 > ⲟⲩ > AL ال> a' …  ⇔
 
 𒀀𒃵𒈬 	a-gam-mu •al-gaamu  
 𒀀𒃵𒈬 	lagoon  
@@ -55,7 +57,7 @@ Explicit articles in the egyptian language are a late invention and are represen
 𒀀𒍪𒉿𒊒 	a-zu-pi-ru  !  
 𒀀𒍪𒉿𒊒 	saffron  
 
-# bound article 𒇷 LA LE LI  
+# bound article 𒇷 LA LE LI
 𒇷𒄫𒌅 	li-piš-tu 					le “Pisser” 𒄿𒊭𒊒 	ᵖi-ša-ru 	“penis”  
 𒇷𒊭𒉡 li-ša-nu ልሳን ləsān 		la šanu < 𓊃 𓈖 𓎡 𓄓 {die} Zunge  
 𒇷𒈬 	li-mu 	 limu 				la mille 1000	thousand  

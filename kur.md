@@ -17,6 +17,7 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 [[𒆸]] [GUR]⁴(gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
 [[𒄥]] GUR⁴  
 [[𒆳]] KUR 𓊖 𒉽 KUR₂  
+[[𐘥]] KE 
 [[𒄫]] KIR⁴  
 
 The central meanings of KUR were:  

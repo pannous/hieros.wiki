@@ -6,7 +6,10 @@
 𓃉 𓋪 Kreis *(s)ker- “to bend, turn” *ᵏwreyt- “to turn” ⇔ [[wend]] [[bend]]  
 vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
 
-[[𒆳]] kraḍ ŧřaŧa = third [[3]] @ Berber ⇔ kraḍ 𓐍 rad 𓇳  
+[[𒆳]] kraḍ ŧřaŧa 𐎘𐎍𐎘 = third [[3]] @ Berber ⇔ kraḍ 𓐍 rad 𓇳  
+[[𒆳]] KUR cir crc 𐎘𐎍𐎘 3
+[[𐘿]] QE® 𐀤 qe® cir/quar 3/4 kur/kir 𒆳/𒆠
+
 
 𓇽 sphere 𓋴 𓃀 𓇼 𓏤 spircle > circle ?  
 
