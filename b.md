@@ -16,6 +16,7 @@
 
 AE | [[𒀀]] | Eau, aqva, ab  
 
+𐠡 po 𐘊 PO 𐀡 po 𐤐 pe •Pfote! position?
 
 [[𒀖]] AB apis a'bull  
 [[𒀊]] AB abbe < papa [[𒍪]][[𒀊]] abyss  
@@ -28,7 +29,7 @@ AE | [[𒀀]] | Eau, aqva, ab
 [[𒆍]] Bab Port ⇔ Beith [[𒂍]] bītu, bētu, biti Beith Baut 𓊅𓉧 𓃀𓇋𓇋𓏏𓉐𓏪 Bett bed (house)  
 [[𒂦]] BAD [[𓊅]] Baut battlements < 𒔁  
 
-yi syllabary:  
+yi syllabary:  1974 by the local Chinese government --
 ꀮ bu  
 ꁐ pyt  
 ꁕ pyr  

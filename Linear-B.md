@@ -2,6 +2,27 @@ see https://raw.githubusercontent.com/pannous/hieros/master/abc/Linear_B.tsv
 
 Todo refactor as AEGEAN Linear script containing
 
+see Anatolian.abc Hieroglyph
+𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐑𔐒𔐓𔐔𔐕𔐖𔐗𔐘𔐙𔐚𔐛𔐜𔐝𔐞𔐟
+𔐠𔐡𔐢𔐣𔐤𔐥𔐦𔐧𔐨𔐩𔐪𔐫𔐬𔐭𔐮𔐯𔐰𔐱𔐲𔐳𔐴𔐵𔐶𔐷𔐸𔐹𔐺
+𔐻𔐼𔐽𔐾𔐿𔑀𔑁𔑂𔑃𔑄𔑅𔑆𔑇𔑈𔑉𔑊𔑋𔑌𔑍𔑎𔑏𔑐𔑑𔑒𔑓𔑔𔑕𔑖𔑗𔑘𔑙
+𔑚𔑛𔑜𔑝𔑞𔑟𔑠𔑡𔑢𔑣𔑤𔑥𔑦𔑧𔑨𔑩𔑪𔑫𔑬𔑭𔑮𔑯𔑰𔑱𔑲𔑳𔑴𔑵𔑶𔑷𔑸
+𔑹𔑺𔑻𔑼𔑽𔑾𔑿𔒀𔒁𔒂𔒃𔒄𔒅𔒆𔒇𔒈𔒉𔒊𔒋𔒌𔒍𔒎𔒏𔒐𔒑𔒒𔒓𔒔𔒕𔒖𔒗𔒘
+𔒙𔒚𔒛𔒜𔒝𔒞𔒟𔒠𔒡𔒢𔒣𔒤𔒥𔒦𔒧𔒨𔒩𔒪𔒫𔒬𔒭𔒮𔒯𔒰𔒱𔒲𔒳𔒴𔒵𔒶𔒷𔒸𔒹𔒺𔒻𔒼𔒽
+𔒾𔒿𔓀𔓁𔓂𔓃𔓄𔓅𔓆𔓇𔓈𔓉𔓊𔓋𔓌𔓍𔓎𔓏𔓐𔓑𔓒𔓓𔓔𔓕𔓖𔓗𔓘𔓙𔓚𔓛𔓜𔓝𔓞𔓟𔓠𔓡𔓢
+𔓣𔓤𔓥𔓦𔓧𔓨𔓩𔓪𔓫𔓬𔓭𔓮𔓯𔓰𔓱𔓲𔓳𔓴𔓵𔓶𔓷𔓸𔓹𔓺𔓻𔓼𔓽𔓾𔓿𔔀𔔁𔔂𔔃𔔄𔔅𔔆𔔇𔔈
+𔔉𔔊𔔋𔔌𔔍𔔎𔔏𔔐𔔑𔔒𔔓𔔔𔔕𔔖𔔗𔔘𔔙𔔚𔔛𔔜𔔝𔔞𔔟𔔠𔔡𔔢𔔣𔔤𔔥𔔦𔔧𔔨𔔩𔔪𔔫𔔬𔔭𔔮
+𔔯𔔰𔔱𔔲𔔳𔔴𔔵𔔶𔔷𔔸𔔹𔔺𔔻𔔼𔔽𔔾𔔿𔕀𔕁𔕂𔕃𔕄𔕅𔕆𔕇𔕈𔕉𔕊𔕋𔕌𔕍𔕎𔕏𔕐𔕑𔕒
+𔕓𔕔𔕕𔕖𔕗𔕘𔕙𔕚𔕛𔕜𔕝𔕞𔕟𔕠𔕡𔕢𔕣𔕤𔕥𔕦𔕧𔕨𔕩𔕪𔕫𔕬𔕭𔕮𔕯𔕰𔕱𔕲𔕳𔕴𔕵𔕶
+𔕷𔕸𔕹𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔖁𔖂𔖃𔖄𔖅𔖆𔖇𔖈𔖉𔖊𔖋𔖌𔖍𔖎𔖏𔖐𔖑𔖒𔖓𔖔𔖕𔖖𔖗𔖘𔖙𔖚𔖛𔖜𔖝𔖞
+𔖟𔖠𔖡𔖢𔖣𔖤𔖥𔖦𔖧𔖨𔖩𔖪𔖫𔖬𔖭𔖮𔖯𔖰𔖱𔖲𔖳𔖴𔖵𔖶𔖷𔖸𔖹𔖺𔖻𔖼𔖽𔖾𔖿𔗀𔗁𔗂𔗃𔗄𔗅𔗆𔗇𔗈𔗉𔗊𔗋
+𔗌𔗍𔗎𔗏𔗐𔗑𔗒𔗓𔗔𔗕𔗖𔗗𔗘𔗙𔗚𔗛𔗜𔗝𔗞𔗟𔗠𔗡𔗢𔗣𔗤𔗥𔗦𔗧𔗨𔗩𔗪𔗫𔗬𔗭𔗮𔗯𔗰𔗱𔗲𔗳𔗴𔗵
+𔗶𔗷𔗸𔗹𔗺𔗻𔗼𔗽𔗾𔗿𔘀𔘁𔘂𔘃𔘄𔘅𔘆𔘇𔘈𔘉𔘊𔘋𔘌𔘍𔘎𔘏𔘐𔘑𔘒𔘓𔘔𔘕𔘖𔘗𔘘𔘙𔘚𔘛𔘜𔘝𔘞
+𔘟𔘠𔘡𔘢𔘣𔘤𔘥𔘦𔘧𔘨𔘩𔘪𔘫𔘬𔘭𔘮𔘯𔘰𔘱𔘲𔘳𔘴𔘵𔘶𔘷𔘸𔘹𔘺𔘻𔘼𔘽𔘾𔘿𔙀𔙁𔙂𔙃𔙄
+
+Linear B:
+𐂀 𐂐 𐂠 𐂰 𐃀 𐃐 𐃠 𐃰 𐂁 𐂑 𐂡 𐂱 𐃁 𐃑 𐃡 𐃱 𐂂 𐂒 𐂢 𐂲 𐃂 𐃒 𐃢 𐃲 𐂃 𐂓 𐂣 𐂳 𐃃 𐃓 𐃣 𐃳 𐂄 𐂔 𐂤 𐂴 𐃄 𐃔 𐃤 𐃴 𐂅 𐂕 𐂥 𐂵 𐃅 𐃕 𐃥 𐃵 𐂆 𐂖 𐂦 𐂶 𐃆 𐃖 𐃦 𐃶 𐂇 𐂗 𐂧 𐂷 𐃇 𐃗 𐃧 𐃷 𐂈 𐂘 𐂨 𐂸 𐃈 𐃘 𐃨 𐃸 𐂉 𐂙 𐂩 𐂹 𐃉 𐃙 𐃩 𐃹 𐂊 𐂚 𐂪 𐂺 𐃊 𐃚 𐃪 𐃺 𐂋 𐂛 𐂫 𐂻 𐃋 𐃛 𐃫 𐂌 𐂜 𐂬 𐂼 𐃌 𐃜 𐃬 𐂍 𐂝 𐂭 𐂽 𐃍 𐃝 𐃭 𐂎 𐂞 𐂮 𐂾 𐃎 𐃞 𐃮 𐂏 𐂟 𐂯 𐂿 𐃏 𐃟 𐃯
+
 L=R  
 
 Linear-A :
@@ -39,7 +60,7 @@ w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo
 z- 𐀼 za 𐀽 ze 𐀿 zo  
 
 
-Cypriotic
+Cypriotic 9th BC - 300 BC < Cypro-Minoan 1500 BC <> Linear-A !
 A-	𐠀 A		𐠁 E		𐠂 I		𐠃 O		𐠄 U
 d- 	𐠭 da 	𐠮 de	𐠯 di	𐠰 do 	𐠱 du
 j- 	𐠅 ja 	𐠆 		𐠈 ju	
@@ -65,16 +86,19 @@ Cypriotic correspondances (direct/abstraction)
 𐠞 pa 𐘂 PA 𐀞 pa
 𐠩 se 𐘈 SE 𐀮 se
 𐠒 	lo 𐝁 𐘁 LO = 𐝁 𐘁 RO = 𐀫 ro/lo (maybe the size differentiated between LO and RO ?)
-𐠡 po 𐘊 PO 𐤐 pe !
+𐠡 po 𐘊 PO 𐀡 po 𐤐 pe •Pfote! position?
 𐠙 na	𐀙 na 
 𐠚 ne  𐀝 nu
-
-𐠯 ti 𐀴 ti 
-𐠮 de	𐠮 te •teu 𐘹 TU 
-𐠯 di 𐘠 TI 𐀴 ti top 𐘎 ZO 𐀿 zo sûr 
 𐠰 do 𐠰 to 𐘄 TO 𐀵 to 
-𐠰 do 𐠱 du 2
+𐠯 ti 𐀴 ti 
 𐠨 sa 𐀭 sa 𐘞 SA <> 𐘠 TI
+𐠯 di 𐘠 TI 𐀴 ti top 𐘎 ZO 𐀿 zo sûr 
+𐠮 de	𐠮 te •teu 𐘹 TU түбән tübän tumble down(wards) 𐌰𐌻𐌰𐌸 dalaþ! تَحْت taḥt Czech: dolů nieder ni.dur Latin: deorsum 
+
+𐠀 A ~ 𐘇 A via cursive, proven!
+𐠂 I ~ 𐀂 i <> 𐠴 wi via cursive, proven! •qvi
+
+𐠰 do 𐠱 du 2
 
 𐠎 ku 𐘥 KE 𐘧 JE
 𐠀 A 𐠁 E	 𐠂 I 𒀭 A/an <> 𐘥 KE  
@@ -91,7 +115,7 @@ Cypriotic correspondances (direct/abstraction)
 𐠌 ki 𐀥 qi •cow/capre/cattle <> 𐘒 …
 𐠏 la lamb ~ 𐠄 U ewe ovis 𐁒 𐘒 𐘓 𐘔  sheep-goat bock …
 
-𐠵 wo 𐀺 wo woman feminie <> 𐘠 TI 𐀴 ti ??
+𐠵 wo 𐀺 wo woman feminie <> 𐘠 TI 𐀴 ti 𐁄 dwo dom/dame
 𐠓 lu la feminie <> ta 𐀴 ti ??
 𐠓 lu <> 𐀩 re 𐀬 ru reverse ???
 𐠑 li L left LAL 𒇳 𒇲  
@@ -160,13 +184,14 @@ Bi -> Pi / Wo 𐀞  𐀁𐀠 *Hyper Epi upon 𐀁𐀠 *PONT 𐀠𐀴
 𐀁	bes¬ des¬ 𐀴𓏏
 𐀺	Böe Boy Phøn Van 𐀺𐀏  -BO -WO : -BOn -Fon -Von -BOs -Fos -Vos
 𐀺 Berg -> Werk 𐀺𐀺 Dar/Tell!
+𐀺 bi <> 𐁄 dwo 2 
 
 C 𐀲 #ta 𓎀 𐎣 KA 𓂓 C 𒄑 𓍿 𐀴 T 𓏏 𐀏 𐀰 cheir/cut  < SA 𐎿  𒀼  𐀑C:D𐀺
 𐂒 𓋴 CYpr-Eschen cypres 𓍲𓈖𓆭 𓋴𓋴𓇛𓆭	*126
 
 
 D
-𐁄 DVAL 𐀺 𓏏 < 𐀑C 𐙈 DAD  djudge DOM dome (Berg)  𐀺𐀺 DVAL Talent Tell Tal 
+𐁄 dwo DVAL 𐀺𐀺 𓏏 < 𐀑C 𐙈 DAD  djudge DOM dome (Berg)  𐀺𐀺 DVAL Talent Tell Tal 
 𐀅	DA TA ト TO ㅅ tho = but ⺊卜 DI/BI:DIVINE DE¬BÙ 不     Dar/Dal  DaLabyrint 𐀅𐁆𐀪𐀵𐀍 
 𐀆	de 𓊕von 𐀐 ce 'ke' nd/ng ?
 𐀇	di ter? Deus 𐀇𐀸 Zeus 𐀇𐀺𐀝𐀰 di-wo-nu-so Dionysus
@@ -331,8 +356,8 @@ Zo
 𐁙	ZU Zoon/Tier? 𐙀 cFR~zFR 𐁉
 
 Special:
-𐁌	twe tBo tibi TWO 2
-𐁍 two' dough!
+𐁌	twe tBo tibi TWO 2 tits
+𐁍 two' dough! 𓏐
 𐁄	DWO DEVU DAD : Djudge [[dom]] dad دادور dâdvar դատավոր datavor
 𐁅	NWA never ¬ NO 𓂜 𐁅 nix 𐀛	FIGS
 𐁁	A3 ~ Ai:Egypt~ᵗAmerika 𓇿𓌻𓂋𓏮𓇜𓊖 ~ 𐁁 ~ 爱 Ai
@@ -345,8 +370,8 @@ Special:
 𐁉	RA3 Safran 𐁉 CFRa 𐁙 Käfra ++
 𐁊	RO2 < σταυρός coeuros cross? heart 𐀶 tu tao << ξύλον
 𐁋	TA2 tower? 5 penTa?
-𐁌	TWE TIT/TIBI?
-𐁍	TWO tower? dough! Teig
+𐁌	TWE TIT/TIBI? 2
+𐁍	TWO tower? dough! Teig vs 2/3
 
 
 Unknown / doubtful:
@@ -632,7 +657,7 @@ cyperus	*124
 𐂮		65710	𐂮 	leather?
 𐂯		65711	𐂯 	hide?
 𐂰		65712	𐂰 	kur/schanze?
-𐂱		65713	𐂱 	<<
+𐂱		65713	𐂱 	<< <> 𐁄 DWO
 𐂲		65714	𐂲 	wr?
 𐂳		65715	𐂳 	space/length/metre?
 𐂴	65716	𐂴 	Ore? oRing? <> 𐂜 <?> 𓊘 granary ? 

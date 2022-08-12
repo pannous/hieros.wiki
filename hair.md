@@ -1,9 +1,14 @@
+𔗒 hair < 𔗔 shair/scher < Schnur 𓍲 𐙪 šʳ 𓍶 
+
+𔗒 hi < 𔗔 sa schopf ₛhair 𔖙 𔖚 𔖛 𔖜 𔓞 𔓝 𔓜 𔗓 𔗒 𔗔 < 𔐏𔐐𔐑𔐒 
+
+
 [[𓎛]] see [[her]]  
 [𓁸](𓁸)    𓍵𓈖𓏳 mesh [[𓄟]] net 𓈖𓏏𓅐!  
 𓍲 𓈖 𓏮 𓁸 𓏥 suma @ Hausa timo@cush  
 𓍲 𓈖 𓏮 𓁸 𓏥 Schnitt ⇔ anẓad @ Berber  
 𓍲 𓈖 𓏮 𓁸 𓏥 kundíi “hair” @Vai/Niger  
-𓍲𓈖𓏌𓏲𓍢 Schnur  
+𓍲 𓈖 𓏌 𓏲 𓍢 Schnur  
 
 𓈖 𓃀 𓂧 𓏏 𓁸 | tress (of hair) | ana-… ana-braid  бөҙрә böðrä прядь prjadʹ Bund (b+hand)  
 𓈖 𓃀 𓅡 𓄿 𓁸 | wig ? | ^^ tress=Bund < θρίξ thríx “[[hair]]” [[𓎛]]  
@@ -14,7 +19,7 @@
 
 𒀀𒃻 a-ĝar 𒂷𒅈 ĝa2-ar 𒃻 ĝar "depilation fluid"  
 
-# [[Hair]] 𓄟 ⇔ 𓄟 𓂓 [[𓄛]] derma "skin"  
+# [[Hair]] 𓄟 ⇔ 𓄟 𓂓 [[𓄛]] derma "skin"
 մազ   mɑz  мас   məs   mesh, ma.shair ⇔ 𓄟𓂓𓄛  
 თმა   tʰmɑ  tʰ𓄟 therma derma 𓄛 Tolle.ma 𐍄𐌰𐌲𐌻 tagl τρίχα trícha.ma  
 

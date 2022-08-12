@@ -1,3 +1,4 @@
+[[𔐃]]
 [[𓀗]] Hiero (old man [[senior]])  
 [𓀘](𓀘)  [Hero](https://www.reddit.com/r/IndoEuropean/comments/lmzok0/did_protoindoeuropeans_refer_to_themselves_as/?)  
 [[𓀙]]	Arier  

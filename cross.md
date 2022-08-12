@@ -5,6 +5,10 @@
 [[𓏶]] 
 [[𓐍]]
 [[𓊖]]  
+𔕝
+
+𔕇 𔕈 𔕆 𐘾 𐀏 KA 𐊨 Q 
+
 
 𐠀 #A astra 𒀭 #an stern < 𐘥 #KEʳⁿ 𐘥 KEʳˢ cross
 

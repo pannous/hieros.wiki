@@ -1,5 +1,5 @@
 [𓄂](𓄂) a cat اسد כדול 𓃭  
-
+𔑭 𔑫 𔑬 Anatolian
 
 𓄂 [[𓄖]] 𒁇𒅗𒌅 	war-ka-tu rear  
 

@@ -1,3 +1,5 @@
+𓄙
+
 pack < prak? > rack  
 back < prak? > rück 𒂕 EĜER אָחוֹר acħer agter [[achter]] •aghter > "after" 
 

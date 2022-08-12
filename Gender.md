@@ -6,6 +6,7 @@ See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship
 𐙫 I 𐘇 A 𐘇 a neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» <> plural -i -a -en ?   
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn
 𐘠 TI 𐀴 ti 𓏏 ta female! 𐀺 WOman 𐘠~VM/AVA/EVE OVIs EVEs *dAi 𐀴 *tai tell   𐙚 𐘡  大 dà  upont 
+𐙛 •SI 𐀯 si 𔐑𔐒 𔐏𔐐 SHE 𔓞 Ω womega 𓋹 vs 𐠣 ra	𐀪 ri •[[raš]] 𓍶 wr  
 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 mixed neuter ? 𐀴 ti ~ 𐙛 •SI 𐀯 si 𐘤•SI she? as in 𐘏 : 𐘑 : 𐚽/𐘐 she-goat sheep capre 
 
 Linear-B 
@@ -25,7 +26,7 @@ neuter |male|female|comment
 -----|----|----|--------------  
 𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴| 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 
 𐁂 hog| 𐂋 (e)boar,pig|𐂊 sow,sod| swine
-𐀪 rin:man|𐂀 vir:man|𐁑𐂁 mul woman|𐁐  
+𐀪 rin:man|𐂀 vir:man|𐁑𐂁 mul woman|𐁐 <> 𓋹 
 𐂃horse|𐂅 asp,hippo|𐂄mare[马](马)|  
 𐀥 we⋍ovis|𐂇 ram/bock|𐂆eve| sheep  
 𐁒 qi⋍ goat |𐂉 bock  | 𐂈 sheep-goat| capre   gamma⋍ram  
@@ -72,7 +73,12 @@ Maybe it encapsulated both 𐘂 PA and 𐘠 TI 𐀴 ti into one abstract 𓅮 π
 
 
 Interestingly some ligature series extend to non-animals:
-𐘚 I 𐀂 i yad 𐘛 "hand" <> 𐘈 SE 𐀮 𐁁  
+𐘚 I 𐀂 i yad 𐘛 "hand" <> 𐘈 SE 𐀮 𐁁   using 𐘠 / 𐀺
+𓂝+𓏙=𓂞 in Egyptian hieroglyps
+𔐱+𔐑=𔐳  in Anatolian hieroglyps  
+𔐴+𔐒=𔐲  in Anatolian hieroglyps  
+
+
 
 # Gender in Egyptian
 Instead of ligature 𐘠 TI 𐀴 ti, 𓏏 ta is simply added to the end of a word, 

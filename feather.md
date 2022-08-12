@@ -16,3 +16,5 @@
 𓅷 𓅱 𓍼 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā  ⇔ 𓇋 feather pen  
 
 feather = gashin tsuntsu goose 𓅂𓅂 隹隹  
+
+𔕞 𔘕 𔘔 𔘖 𔘗 feather ?

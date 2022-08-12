@@ -1,7 +1,8 @@
-[[𓇳]] *RA < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa  
-𓇳 sundra ⇔ 𒀭 starn хур xur ašur
+[[𓇳]] *RA < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa 𓇳 riũa @ Bantu  
+𓇳 sundra ⇔ 𒀭 starn astra хур xur ašura
+ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)
+𔗆 sa ☉ sun @ Luwian
 
-𓇳 riũa @ Bantu  
 
 🌞 ⇔ 🌕  
 

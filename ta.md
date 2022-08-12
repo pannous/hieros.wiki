@@ -1,4 +1,5 @@
 [[𓏏]] TA  ubiquitous female ending -ta -tha -ssa -ess  
+[[𓇿]] 𓏝 𓇾 𓊵 𓊔 𓈇
 [𓁐](𓁐) TA Thea goddess  
 [[𒋫]]   TA  
 [[𒋖]] TA  

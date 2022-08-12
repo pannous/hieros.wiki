@@ -1,6 +1,6 @@
 # PA
 
-𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn
+𐘂 PA 𐀞 pa male
 [[𒉺]] pa  
 [[𒁍]] púʳ par פר bull 𒁍𒄩𒇻 pu-ḫa-lu male [[bock]]
 [[𒉽]] pap  

@@ -3,8 +3,6 @@
 [Δ](δ) deltal  
 [𓏚](𓏚) dorn / thorn [𓇮](𓇮)  
 [𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
-[[𐀴]] ti Linear B 
-[[𐘠]] TI Linear A (speculative)
 [[𓎆]] ten
 [[𓍑]] #ḏ dz ts zünd  
 [𓂞](𓂞) #ḏ dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
@@ -15,7 +13,10 @@
 [[𓊽]] Djet  
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
 [[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir”  
+[[𐀴]] ti Linear B 
+[[𐘠]] TI Linear A (speculative)
 [[𐁄]] DWO dad dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ
+𔔂𔔃𔔆𔔇𔔈𔔄𔔅 Anatolian Hieroglyphs
 
 # DU
 𓏙  𓏚  

@@ -1,4 +1,4 @@
-# cardinal  
+# cardinal
 
 𓊖 гӏуркх ɣu͡ʊrq pole ⇔ [[circle]]  
 𓊖 къилбе qɪlbe kurba ɡɨl  

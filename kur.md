@@ -7,8 +7,10 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 [[𓏴]] cross [[𒉽]] KUR₂ [[χ]]  ⇔ γροθ ⇔ [[Kreis]] [[𓐍]] [[kur]] [[𓊖]] !  
 
 𐊨 CARIAN LETTER Q  
-𐀏 LINEAR-B SYLLABLE KA  
-𐀤 LINEAR-B SYLLABLE QE  
+𐘾 𐀏 LINEAR-A/B SYLLABLE KA 𔕆 𔕇 𔕈 𐙝 𐙟
+𐘿 𐀤 LINEAR-A/B SYLLABLE QE [[3]]/[[4]]
+
+
 𒉽 Akkadian KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 𑀓 BRAHMI LETTER KA = 4 (quarte)  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
