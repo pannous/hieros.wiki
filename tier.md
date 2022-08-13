@@ -8,6 +8,8 @@
 
 𓏠 𓈖 𓃒 𓀸  ⲙⲁⲛⲉⲥⲱⲟⲩ manager 𒌋𒌋𒌆𒇻  man-tu-ru mentor maintainer “chief herdsman”  
 
+𓈖 𓏏 𓂋 𓏯 𓅭 nvul[[tier]] 1. נשר nesher 2. [[vulture]] [[𓅐]]
+
 𒇻 TU Tier in 𒆷𒈦𒇻 Lamaštu [[𒇻]] suffix for animals: 𒉿𒇻, 𒇻𒇷𒈬, 𒀝𒂵𒇻, 𓄃 deer  
 
 

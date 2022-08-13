@@ -1,5 +1,8 @@
 [[𓇷]] [[𓇸]] [[𓇹]] [[𓇺]] ⇔ 𓏠 𓈖 𓃒 [[𓄏]] [[𓄋]] [taur]  
 
+𔓜 #luna moon 𔗓 
+
+
 𒌋 mono vs lone luna < לְבָנָה l'vaná [[µ]]vaná νη! μήνη mḗnē [[η]]  
 
 𒌋 MAN mono [[moon]] μήνη mḗnē [[☽]] in Elamite script =>  

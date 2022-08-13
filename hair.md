@@ -1,9 +1,8 @@
-𔗒 hair < 𔗔 shair/scher < Schnur 𓍲 𐙪 šʳ 𓍶 
+𔗒 hi < 𔗔 sa   𔖙 𔖚 𔖛 𔖜 𔓞 𔓝 𔓜 𔗓 𔗒 𔗔 < 𔐏𔐐𔐑𔐒 
 
-𔗒 hi < 𔗔 sa schopf ₛhair 𔖙 𔖚 𔖛 𔖜 𔓞 𔓝 𔓜 𔗓 𔗒 𔗔 < 𔐏𔐐𔐑𔐒 
+𔗒 hair < 𔗔 ₛhair/shair/scher/schopf < Schnur 𓍲 𐙪 šʳ 𓍶 
 
 𓁸 θρίξ THER / DREGS 3
-
 
 [[𓎛]] see [[her]]  
 [𓁸](𓁸)    𓍵𓈖𓏳 mesh [[𓄟]] net 𓈖𓏏𓅐!  

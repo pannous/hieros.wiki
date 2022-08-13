@@ -11,6 +11,7 @@ see [[Bad-Linguistics]]
 [[𒂦]] bàd baut  
 [𓏁](𓏁) bath  
 
+[[𔖟]] 𐘼 ZE 𐀽 ze 𔗄 sick 𓌳
 
 بەد bed @ Kurdish (not a loan?)  
 بد  bëd @ Persian  
@@ -79,6 +80,7 @@ maybe derived from some kind of misstep [[𓃀]] ⇔ pity
 
 𓇋 𓊃 𓆑 𓏏 𓅪  
 
+# mean < moon
 [[BAD]] ⇔ [[MOON]] !?  
 bad ⇔ ⲉⲃⲁⲧⲉ ⲁⲃⲏⲧ ⲉⲃⲟⲧ “moon”  
 bad ⇔ ominous abominiation  
@@ -88,6 +90,40 @@ bad ⇔ ominous abominiation
 
 𒁇𒋗 	war-šu 	dirty ⇔ 𒁁𒋗 bad ⇔ [sau](swine) schlecht  
 
+
+# mean > mal
+𓏠 𓈖 𓅪  𓀀 | sick man | 
+
+# 𓏱 mar > mal
+𓍋 𓅓 𓂋 𓅁 | sick man, displeasing | √mur 𓏱  mortal > mal malade <> misery
+𓍋 𓅓 𓂋 𓅪 | (adj.) sick, ill, diseased, painful | √mur 𓏱  mortal > mal misere! +++
+𓍋 𓅓 𓂋 𓅪 | pain, ailment | Schmerz / wimmer… ? / *mer*-vål / mere / +++
+
+# sick
+
+𓋴 𓈎 𓂋 𓌪 | wound, injury | SCAR ! ++ EN / SICKer
+𓋴 𓈎 𓂋 𓌪 𓂝 | strike, strike down, clap (hands), grasp (hand) | scorch ⇔ scar ⇔ scrape = scratch 
+
+𓋴 𓆑 𓐍 𓏲 𓐎 | excretion | secretion+++ έκκριση секрет Sekret sick'r schick Ausscheidung
+
+𓋴 𓏘 𓈖   | sicken |  𓆚? vs 
+𓋴 𓏘 𓈖 𓏴 | stärken | 
+
+𔖟 𐘼 ZE 𐀽 ze 𔗄 sick 𓌳
+𔖟 #malus bad 
+
+𓂧 𓁷 𓂋 𓏏 𓄀 | sickness | 
+𓂧 𓁷 𓂋 𓏏 𓅪  𓏥 | bitterness, sickness | Leidertum
+
+# bad <> bitter
+𓂧 𓁷 𓂋 𓅪 | bitter, bitterness | derb! 𓅪
+𓎡 𓄿 𓊪 𓅱 | bittern | cap;)
+𓍑 𓄿 𓂋 𓏏 𓈒 𓏥 | bitter gourd | 
+ⲉⲣⲉⲛϣⲁϣⲓ ↔ ⲉⲛϣⲁϣⲓ 	 to be bitter
+
+# galle
+𓅪
+ⲉⲛϣⲁϣⲓ 	 be like gall, bitter ↔ Schwalbe ϣⲁ gull ϣⲁϣⲓ scheiß;)
 
 # false, wrong
 𒊬𒊒 | false | 	šar-ru  
@@ -101,6 +137,7 @@ bad ⇔ ominous abominiation
 𒊬𒌅 	šar-tu •šarat غلط ġalat  
 𒊬𒌅 	šar-tu असत्य asatya असत् ásat ᶠásat falsehood Falschheit  
 𒊬𒌅 	falsehood  
+
 
 
 𒄃

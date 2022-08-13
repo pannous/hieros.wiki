@@ -2,6 +2,7 @@
 
 𓏃 𓏅 ⇔ 𔕘 𒈹  ≠ 𓋣 𓇐 [[𓇏]] [[𓆷]]  ≠ 𓃃 𓃄 𓃅 ≠   
 
+𔐚 #FRONS forehead 𔐛
 
 # pronto
 𓄂 𓏏 𓏤 [[head]] határ / front < [[panther]] pronto  > [[proto]] > panter 𓃮 pard  

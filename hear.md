@@ -1,5 +1,7 @@
 [𓄔](𓄔)  
 
+𔑒 #AUDIRE hear 𔑒 ~ 𓇥𓂋 ?
+
 𓄔 аҳара ɑħɑrɑ a'hear < 𓇥𓂋𓆓𓄔 Ohr < yuri <  ყური qˀuri ყერი q̇eri Gehör, Ohr  
 
 𓋴 𓅓 𓄔 semaⁿᵗ hear/sense ისმენს [is](causative)[mɛns](ment) ⇔ σῆμα sêma, “mark, sign, token”  

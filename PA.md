@@ -17,6 +17,8 @@ As [[Gender]] ligature…
 𒉺𒉈 partner  
 
 # derivation
+𓊪 Ⲡ ⲡ 𔗟 𐎲 𓉐 ?
+
 [[𓃀]] pair paw 𔑉 pi 𔑇 𔑈 𔐪𔖳 𔓊 podi [[𓃀]]
 
 [[𒉼]] PAN	𒌀𒉺𒉡 	til-pa-nu “bow”  

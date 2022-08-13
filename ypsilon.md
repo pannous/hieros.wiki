@@ -11,3 +11,7 @@ grypsilon pharyngal ꜥ Ꜥ ʿ ?
 четꙑре četyre Slavonic  
 ЧⲦⲞⲞⲨ vadou® 𐍆𐌹𐌳𐍅𐍉𐍂 fiduor f'our four ⇔ viertel  
 𓆑𓂧𓅱 *v.d.wʳⁿ* Egyptian, probably close to coptic  
+
+
+eve-silon
+𐘞 𐘠 𔑘 #woman oval eve 

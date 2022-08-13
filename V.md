@@ -11,3 +11,5 @@ e < و vowel < whirl < •ghvrl < curl
 𔖻 нила nila viele vier [[4]]
 
 ϣⲏⲗ swell flow •schnell 
+
+𓈖 𓏏 𓂋 𓏯 𓅭 nvul[[tier]] 1. נשר nesher 2. vulture

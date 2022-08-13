@@ -13,6 +13,8 @@ capital > cephal > Kopf™ > Haupt > head
 [[𓁷]] caput>car/put/'op   корта	kortə kopta (sic)  
 𓉔 𓂧 𓀁 bregma “head”  Scheitel point on skull where coronal suture is intersected by the sagittal suture  
 
+𔘓 coeur ♡ <> corn horn
+𔗴 heart <> 𔐛 head 𔐚 #FRONS forehead 𔐛
 
 
 𓂋 𓊪 𓏏 | presiding goddess (of city) | > capital [[head]]  

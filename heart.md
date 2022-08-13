@@ -5,6 +5,10 @@
 3. 𒊮 šag4 “sack” ⇔ 𓋳?  
 
 
+𔘓 coeur ♡ <> corn horn
+𔗴 heart <> 𔐛 head 𔐚 #FRONS forehead 𔐛
+
+
 𒊮𒅕 ŠÀ.ER ⋍ शहर śahr саар saar сахар saxar шагьар šahar şəhər шаар şaar শহর śôhôr શહેર śaher शहर śahar شهر шаҳр šahr  
 𒆠𒅕 KI.ER = core coeur heart *kara@Finnic [[𓊖]] [[KUR]] Akkadian #qereb !  
 

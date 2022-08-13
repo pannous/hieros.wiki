@@ -1,4 +1,4 @@
-# horizon  
+# horizon
 [[𓈌]]	Axt	Achter  
 𒀭𒌫 ᶞan-ʰur2  "horizon" [[𒀭]][[𒌫]] ʰorigin⇔horizon  
 
