@@ -1,5 +1,6 @@
 [[𓊹]] 𓄤  the good God (gut & fair)  
 
+𔖖 #DEUS god
 
 
 GOD ⇔ good guide ghost guʒ Guss gush ⇔ gosh  

@@ -1,4 +1,4 @@
-## CUT ⇔ [[CHOP]] ϣⲱⲡ  
+## CUT ⇔ [[CHOP]] ϣⲱⲡ
 
 𓍬 *(s)ker “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]] caedō “I cut, hew”  
 
@@ -12,6 +12,8 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 …  
 …  
 …  
+
+𔕿 #culter knife  𔕺𔕻𔕼𔕽𔕾𔖀𔖁 
 
 𒆧𒈬 	kis-mu kismu kesim@Turk cięcieᵐ “cutting”  
 𒀊𒆠𒋢 	ap-ki-su ap-ki-ṭ  ⇔ خط ḵaṭ cut  “furrow”  
@@ -99,7 +101,7 @@ Schneide [[Scheide]] sheat sheathe 𓄞
 𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam  
 
 
-# [[scrit]] script  
+# [[scrit]] script
 𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc  
 𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE *kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
 𓎡 𓄿 𓏏 𓀁 | plan | [[causative]] σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”  
@@ -169,7 +171,7 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 𓎛 𓆰 𓈖 𓏏 𓈙       swampy lake, watercourse    chemp ⋍ swamp / ⇔ / Kanal! :  
 𓎛 𓆰 𓈖 𓏏 𓏯 𓈘 𓈇       swampy lake, watercourse  
 
-# ⋍ slaughter  
+# ⋍ slaughter
 𓋴 𓆑 𓏏 𓌪 𓀜 | slaughter | 𓆑 > lui lach  
 𓊃 𓆑 𓏏 𓌪 𓀜 | slaughter | Schnitt ⇔ [[cut]]  
 𓈙 𓂝 𓏏 𓌪 𓏥 | slaughter | 𓂝 > L (Elle)  

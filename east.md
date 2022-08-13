@@ -1,5 +1,7 @@
 [𓋁](𓋁)  
 
+𔓛 #ORIENS east
+
 𓏏 𓋁 𓏮 | east, eastern, left-hand, the East | 1. the East 2. [[Thai]] side  
 
 𓇿 𓅨 𓋫 | larboard | αριστερό aristeró ≠ stern ≠ starboard !  

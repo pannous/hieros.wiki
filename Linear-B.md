@@ -373,6 +373,8 @@ Special:
 𐁌	TWE TIT/TIBI? 2
 𐁍	TWO tower? dough! Teig vs 2/3
 
+𐀛 ni 𐘝 NI νικύλεον "fig"
+νικύλεον· τὸ σῦκον ἐν ταῖς Κρητικαῖς γλώσσαις (attributed to Hermonax in Athenaeus Deipnosophistae 76e). 
 
 Unknown / doubtful:
 𐁒	*22 eve/Ram/Gamse/Goat

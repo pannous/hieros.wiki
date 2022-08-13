@@ -78,7 +78,8 @@ Interestingly some ligature series extend to non-animals:
 𔐱+𔐑=𔐳  in Anatolian hieroglyps  
 𔐴+𔐒=𔐲  in Anatolian hieroglyps  
 
-
+𔐑 sir 𓇓 <> 𐙛 si ??
+𔐑 #king <> 𔐏 𔐐 𔐑 𔐒 lord 𔖙 <> 𒃲 <> [[𒈗]] = 𒃲 + 𒇽
 
 # Gender in Egyptian
 Instead of ligature 𐘠 TI 𐀴 ti, 𓏏 ta is simply added to the end of a word, 
@@ -109,3 +110,5 @@ Todo: visualize the different gender suffixes in IE and neighboring languages
 
 # Notes
 The female 𐂊 Δ delta can be explicit as in δέλφαξ délphax sow <> porks ferkel
+
+𔓬 #MONS mountain <> munus 𒊩 𐘠  

@@ -1,6 +1,7 @@
 [𓇳](𓇳) ray,rad²  
 [[𓇶]]
 𔗆 𔘷 𔗇 𔗛
+𓂋
 
 RA [[𒊏]] ⇔ [[𒆷]] LA  
 [[𒋃]] ra.ṭu [[𒂆]] right, derecia  

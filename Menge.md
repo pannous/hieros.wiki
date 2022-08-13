@@ -1,6 +1,6 @@
 𓏠 ⲙⲏϣ Menge  
 𓏠 [Numbers](Numbers) have a strong [𓏶](𓏶) M/N/BR component  
-
+𓏠 𓈖 𓃒
 
 ⲙⲁⲗⲗⲟⲛ more… ⇔ ameliorate  
 mostly M+N Mengen:  

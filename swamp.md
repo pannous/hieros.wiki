@@ -1,3 +1,6 @@
 [[𓆷]] #SA  
 [[𓇐]] #sm @ Sumer  
-ϣⲱⲗ spoil / flow ϣⲏⲗ  
+[[𓇏]] ≠ 𓃃 𓃄 𓃅 <> 𐝔 𐁗	
+
+ϣⲱⲗ spoil 
+ϣⲏⲗ swell flow •schnell 

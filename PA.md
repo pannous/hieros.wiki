@@ -1,13 +1,41 @@
 # PA
 
-𐘂 PA 𐀞 pa male
-[[𒉺]] pa  
+very strong sign/syllable throughout early writing systems
+
+𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B	 ( Mesopotamian, Aegean…, Ugaritic)
+
+As [[Gender]] ligature…
+𐎔 PA 𒉺 papa male vs mama [[manu]] 
+
 [[𒁍]] púʳ par פר bull 𒁍𒄩𒇻 pu-ḫa-lu male [[bock]]
-[[𒉽]] pap  
-𒉽𒄬 pod 𓃀  
+[[𒉺]] pa pair 𐎔 paraitre «=» 𐎔 𒉺 vs [[pro]]s "+"
+[[𒉽]] pap 𒉽𒄬 pod 𓃀  
+
+𓄋 𓊪 𓏲 𓏏 𓏴 '[[part]]
 
 𒉽𒉈 father…  
-𒉺 𒉈 partner  
+𒉺𒉈 partner  
+
+# derivation
+[[𓃀]] pair paw 𔑉 pi 𔑇 𔑈 𔐪𔖳 𔓊 podi [[𓃀]]
 
 [[𒉼]] PAN	𒌀𒉺𒉡 	til-pa-nu “bow”  
 
+𐎔 binary
+𐎔 bā 八 丷 bar	٨ восьмой [[8]] 
+
+𐎻	 Phi/VI π
+𐎱 PA	𐎔⋅π  vs 𐎺 Pha/VA
+𐎳	 PHA/FA	𓇌 voy 𐎓𐎓 
+
+比		bǐ
+白 bái
+阝𠂤 阜 邑 bu bhu fu pu …
+
+# peculiar partners
+Early on there was a correspondance between PA and QA
+𐎲	B 𒄑 C bush
+5 penta 5 quinta …
+
+Early on there was a correspondance between PA and δA
+π ⋍ ת DA 	𐎭	 Δ δade 𐎕 śade

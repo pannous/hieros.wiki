@@ -1,5 +1,7 @@
 # [[𓁶]] 𓊪 top ⇔ Haupt [[𓁷]] [[capital]]
 
+𔐉 #caput head
+
 capital > cephal > Kopf™ > Haupt > head  
 
 𒁺𒋗 	kub-šu √Kopf cephal [[𓁷]]  

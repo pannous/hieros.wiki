@@ -2,3 +2,12 @@
 [[𒌋]] [[with]]  
 [𓐃](𓐃)  
 e < و vowel < whirl < •ghvrl < curl  
+
+νvυ The Aegean showed some pn -> vn -> v/n dialectic  ⲏ 
+
+𐁅	NWA never ¬ NO 𓂜 𐁅 nix 𐀛	 FIGS
+𐀛	nix / fix •nvig νικύλεον : figs
+
+𔖻 нила nila viele vier [[4]]
+
+ϣⲏⲗ swell flow •schnell 
