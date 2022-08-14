@@ -21,6 +21,8 @@ Pot 𓃀 𓇋 𓏏 Topf deep [[reverse]]
 𓎾	Bail earthen ware pot ⇔ 𓅟 𓏏 [[𓎼]] قِدِر gidir		red pot  
 𓐑 ?  
 
+𐌔𐌐𐌄𐌕 spet, [[pot]], apen @ Etruscan <> saufet! sweat s'wet s'pot <> 𓋴𓅨𓂋 | drink | säufer
+
 𒉺𒄩𒊒 	paᵗḫa-ru  
 𒉺𒄩𒊒 	potter, to gather  
 

@@ -8,6 +8,7 @@ mənt => met meat mit mutual [[mid]]
 𒊑𒈬𒌅 	ri-mu-tu “gift” •remūta remittance … 𐌼𐌰𐌹𐌸𐌼𐍃 maiþms mathom mūtare (“to change, exchange, barter”) ⇔ remorsel  
 𒊑𒈬𒌅 	ri-mu-tu  𐎎𐎉𐎃 mṭḫ מַתָּנָה mataná 𐌼𐌰𐌹𐌸𐌼𐍃 “gift”  gift, present  
 
+[[𒌋]]𒌋𒌋𒌋 [[4]] / [[5]] fingers at [[manu]] 𔑂 𔑁 
 
 𓏠 [[main]] / remaining  
 

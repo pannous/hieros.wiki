@@ -1,18 +1,22 @@
 [[𓇳]] *RA < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa 𓇳 riũa @ Bantu  
 𓇳 sundra ⇔ 𒀭 starn astra хур xur ašura
 ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)
-𔗆 sa ☉ sun @ Luwian
+𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶
 
+𔓚 #SOL sun <> 𔓚 𓊅 Saal 𒊓 𐌅𐌔𐌉𐌋, 𐌅𐌑𐌉𐌋 	usil, uśil	*SOL	𔗆 sa.al ✓ <>	istanus "sun" 𒀭 𓇼
+𔓚 #SOL > HELio 𒄭 ḪI •HEL 해 hae, “the Sun” <> 𔓷 ha ~ 𔖖 ≠ 𔓏 half 𐠗 mo 
 
-🌞 ⇔ 🌕  
+# SUN <> [[SHINE]] 𔗵
 
-𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  
-𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!) <  
+# 🌞 ⇔ 🌕
 
+🌕 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"
+🌞 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"
 
 𒄭 ḪI •HEL 𒄭 ŠAR₂ 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60 [[𓐍]] CHR •circle  KUR [[𓊖]] …  
 
-𓊃𓅱𓇳 #zwʳᵃ #zwⁿ sun ⵙⵉⵏ sin [[ⵙ]]  
+# Sarah 𓊃𓅱𓇳
+𓊃𓅱𓇳 #śwʳᵃ #śwⁿ 𔗆 sa₄ sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
 𓈙 𓈗 𓇳 | Summer (season) | #šmw “Harvest” ShaMarRa summer schumera ☑ [[𒌓]] Shamash  

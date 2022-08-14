@@ -6,7 +6,7 @@ See [𓈗](𓈗) for egyptian variants
 𒄯𒈝𒆳 𒈨   ḫur-ḫum-mat.me  water -foam [[𒄯]]  
 
 [[𒀀]]𒀀𒋻 µwater 𓈗  
-𒀀𒇉  •iter 𓇋 𓏏 𓂋 𓈘 water (sic)  
+𒀀𒇉  ÍD •iter 𓇋 𓏏 𓂋 𓈘 water (sic)  
 𒀀 𒅎 ᵕa.tu15 •water "wash, bathe"  
 𒀀𒋗 𒉀 ᵕa.tu5 •water "wash, bathe"  
 𒀀𒀀𒋗𒉀 ᵕa.tu17 •water "wash, bathe"  
@@ -135,7 +135,7 @@ water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
 [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 [[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
-# Gewässer  
+# Gewässer
 כ־ב־ס =>  
 כְּבִיסָה a washing, A laundering  
 

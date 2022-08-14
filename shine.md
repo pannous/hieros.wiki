@@ -1,6 +1,8 @@
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓  
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪 EN.ZU  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
+𔗵 sù shine <> 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶
+
 [𓁽](𓁽)  
 [[SUN]] > shine root  
 𓇋 𓃹 𓈖 𓁸||•colourful| ɡɔjnzɡɔjn joijn ⇔ jaune դեղին  dɛɣin 🌞  shine>𓃹>oij ok  
@@ -13,7 +15,7 @@
 պայծառ  pɑjżɑr φιαρός φωτεινός [[fire]]y photonos  
 
 
-# light  
+# light
 luna Old Latin losna, Proto-Italic *louksnā, PIE *lówksneh₂  *lewk- light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
 лѹна luna Old Church Slavonic  
 σελήνη selḗnē סַהַר sáhar.luna vs סַהַר sáhar.mḗnē μήνη ⇔ nin [[𒊩]] [[η]] EN.ZU 𒀭𒂗𒍪  

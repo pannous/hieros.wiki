@@ -8,6 +8,7 @@
 𒌋 MAN mono [[moon]] μήνη mḗnē [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗 𒎙 𒈫 min = [[2]]  
 𒌋𒌋𒌋 many moons [[𒈨𒌍]] mes 𒆳 mat,mont,mount Mehrzahl 𒌍𒌋𒌋𒌅 woman! [[menge]] [[men]] 𓏠 𓈖  
+𒌋𒌋𒌋𒌋 [[4]] / [[5]] fingers at [[manu]] 𔑂 𔑁 
 ![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
 
 𒇴×𒆳 LAM×mont ~ almond [[𒇵]] šiqdum ~ šat 𒆳
@@ -42,9 +43,9 @@
 𒌍 sin ⇔ ṣīrn סהרא sahrāⁿ in 𒁍𒌍𒉡 bu-sin-nu būṣīrⁿ  
 
 [taur]:  
-𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  
+𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script) 𓇋 𓂝 𓎛 jꜥḥ ⲓⲟϩ < /•šir/
 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!) <  
-☽ տարի tari 𐌕𐌉𐌖𐌓 tiur [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ  
+☽ տարի tari 𐌕𐌉𐌖𐌓 tiur 달 [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ  
 ⇔  
 𓇹 arcu 𒅈𒄷 	ar-ḫu cow, the moon 𓏠 𓈖 𓃒 ⇔  [[𓄏]] 𓄋 k[[horn]]  
 

@@ -1,5 +1,7 @@
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] related megaroots  
 
+𔕐 #Solium seat <> [[Saal]]e
+
 ⲥⲏⲟⲩⲧ make to sit, seat
 
 𓃀 𓂓 𓏏 𓁑 ብእሲት    bəʾəsit Braut /  
