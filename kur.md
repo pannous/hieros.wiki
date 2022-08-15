@@ -10,12 +10,14 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 𐘾 𐀏 LINEAR-A/B SYLLABLE KA 𔕆 𔕇 𔕈 𐙝 𐙟
 𐘿 𐀤 LINEAR-A/B SYLLABLE QE [[3]]/[[4]]
 
+𐘾 Ka 𐤈 Ṭa < CA
 
 𒉽 Akkadian KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 𑀓 BRAHMI LETTER KA = 4 (quarte)  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
 [[𒄯]] Ḫar Ḫur UR [[𓊖]] 𒄯𒊒  ḫur-ru hole < Kuhle < KUR  
 [[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú  
+[[𔗜]] ku® 𓏓 
 [[𒆸]] [GUR]⁴(gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
 [[𒄥]] GUR⁴  
 [[𒆳]] KUR 𓊖 𒉽 KUR₂  

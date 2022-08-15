@@ -4,10 +4,11 @@
 [[𒎕]] PIR •pyro ⇔ 𒌓 BABBAR [[bright]]  
 
 
-# Tűz Pyro  
+# Tűz Pyro
 𒁲𒉺𒊒 	di-pa-ru  
 𒁲𒉺𒊒 	torch  
 
+𒉺 𒀀 𒄷𒌋𒌨		pa-a-ḫu-u-ur /pāhūr/ fire
 𒉺𒀪𒄯 pa-aḫ-ḫur /paḫḫur/ fire  
 𒉺𒄴𒄯 paḫḫur pyro, fire, fever πῦρ (pûr), Old Armenian հուր (hur),  Tocharian B puwar  
 
@@ -23,7 +24,7 @@ Caucasian Hungarian Manchu Dravidian
 Tűz > தீ thee   തീ t̪iː => tee chai? ⇔ ot hot 火 (p)huǒt thài-iông = SUN  
 
 
-# charm  
+# charm
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  [[doubling]]  
 
 Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma) < péh₂wr̥  

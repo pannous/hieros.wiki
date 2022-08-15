@@ -21,10 +21,13 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 [[𓅮]] of [[who]] which  
 𓃀𓍢𓇩 [[bu]] what wer 𓃀𓍢 being- -पनि / भाव bhāva  
+𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho- (that), Hittite, Palaic apa-] <> epi?
 𓊪 𓅮 𓄿 | (demon. and def. art.) this, the | whoδer : wessen welcher / what was der the  
 𓊪 𓅮 𓄿 | (demon. and def. art.) this, the | whoaer : whoa, wer, where, qua, que? /  
 𓊪 𓅮 𓄿 |  'past tense' marker | whoair ➙ WERE! EN++ /  
 𓊪 𓅮 𓄿 |  'past tense' marker | poδer past passée ++ FR/EN/2 ?? ← / qua?  
+
+
 ⲡ , pi  definite article m.; theas vocative = o  
 π ⋍ ת < [[π]]ti  bt͡ʃˀɛ port 𓉐 pylon pillar  
 [[π]] pi ⇔ the ( article ⇔ 𓃀𓍢𓇩 bu being ) > he > ha ה  

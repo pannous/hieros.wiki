@@ -1,3 +1,15 @@
+♀ Venus 
+
+𖧂	POON @Bamum
+
+𒉿𒉿𒈾𒀸 /wānas/ woman ‘Venus’ @ Luwian
+
+♀ Venus < [[gyne]] gʷḗn queen
+
+♀ gʷḗn <> Kunde Kunigunde ?
+
+𒉿𒈾𒀜𒋾𒅖	/wanattis/ woman <> [phoenit](phoenix) native 𓄟 𓅸 
+
 𒈹 Venus < Inanna < Susanna ⇔ [[Ishtar]]  
 𒈹 MUŠ Mother (Maria Venus)  
 𒈹 MUŠ Ma'Ishtar Mistress  

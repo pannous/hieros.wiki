@@ -9,12 +9,11 @@ saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ⋍[[ph]])
 şarap: wine  𓋴𓏌𓎸  ⋍ sirup [[juice]] ⇔ [[beer]]  
 carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp  
 
+𔕮 sa₅ sarap@carafe
 
+𓋴 𓏌 𓎸 | wine of Pelusium | saraph 
 
-𓋴 𓏌 𓎸 | wine of Pelusium | saraph +++++ sirup@caraffe  
-
-
-𓇋 𓂋 𓊪 𓏊 𓏥 jrp >  شَرَاب šarāb (wine) ⇔ 𓏉 socks!?  
+𓇋 𓂋 𓊪 𓏊 𓏥 jrp <>  شَرَاب šarāb (wine) ⇔ 𓏉 socks!?  
 → Azerbaijani: şərab  
 → Kazakh: шарап (şarap)  
 → Middle Armenian: շարաբ (šarab), շարապ (šarap), շէրապ (šērap)  

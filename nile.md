@@ -6,6 +6,9 @@ The name nile is surely related to readings of [[𓈖]] n…
 
 Other names:  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | «Therapy»  
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄩𒀀𒁉𒅖 /ḫāpis/ river (Luwian) PIE *h₂ep:  āp “water” अप् áp “water” 
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”
+
 
 If biblical Pishon is identical to the nile and there exists a phonetic connection to 𓎛 𓊪 𓈘 / 𓎛 𓂝 𓊪 𓈗 there are two explanations:  
 

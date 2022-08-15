@@ -1,5 +1,16 @@
 𓂧 𓂩 𓂪 𓃆  
-[[𓂝]] arm, hand [𓂧](𓂧)  [[𒁕]] 𓂞  
+𓂝 𓂞 𓂡 𓂠 𓂦 𓂡 𓂢 𓂟 see [[arm]] [[manu]]
+
+𔑁𔑂𔑃𔑄𔐺
+𔐨𔐩𔐸𔐹𔐪𔐫𔐬
+𔑇𔐭𔐮𔑈𔐯
+𔑇 𔔘 𔔖 𔔗 right? left? 
+𔐰𔐱𔐲𔐳𔐴𔐵𔐷 [[child]] 
+𔐠 𔐟 𔑗
+𔐶𔐻𔐜𔐝𔐞𔐡𔐢𔐣𔐤𔐥𔐦𔐧
+𔔷 𔑊 𔑋 𔑌 𔑍 𔑎 𔑏 𔑐 𔑑 𔑒 𔑓 𔑔 𔑕 𔑉 
+𔑑 𓂓 ka 
+
 
 𓎛 𓈖 𓂝 hannu < [[con]]  
 HAND hannu @ Hausa  
@@ -9,6 +20,8 @@ HAND 汉汗 < KANTE > 𒂵𒋾 qá-ti Quaddeln
 HAND 汉汗 < KANTE > kàn 看 gani ku.kan gucken  
 HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त hásta < *ȷ́ʰásta *ǵʰés-to- Geste  
 
+𔐰 child Göre ~ 𓂧 χειρό 
+𔐱 child Kind ~ 𓂝 Kante
 
 𒋡𒌅  qa-tu | hand | Quaddel 
 𒋡𒌅  qaⁿtu | hand | ᴷHand Kante 

@@ -111,7 +111,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 𓆗 𓆘  
 𓆛 𓆟 𓆜 𓆝 𓆞  
 𓆹	 𓆺  
-𓇛 𓇜 𓇟  
+𓇛 𓇜 𓇟 𓍵 𓍲 𓍱 𓍲 𓎃 𓎄 𓋹 
 𓐪 𓇪 𓐫 𓇩 𓏜  
 [[𓊵]] [[𓏛]] [[𓏝]] [[𓐚]] 𓇿 𓈀 𓏕 𓇾 𓊔 𓏒  
 𓈅 𓈄 𓈆  

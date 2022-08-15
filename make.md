@@ -1,8 +1,14 @@
 𓁹 ⲙⲟⲛⲕ ↔ ⲙⲟⲩⲛⲕ  to make
-
-𓁹 ⇔ 𒄿𒉡 	eye, job  
+𓁹 ⇔ 𒄿𒉡 	eyeⁿ, job  
 𓁹 ⲓⲣⲓ [[faire]]  
-𓅓[[𓁹]] make machen mācerō macer μάσσω mássō mögen mäugen moyen μαι 目眼 mùyǎn  
+
+𒋾 TI ~ 𒅆 SI see (after it)
+𒋾 TI to do [[𓁹]] 𒁕𒀀𒌋𒄿𒅖 	/dāuīs/ "eye" video :
+𒀀𒋾	  /ati/	aja- [[make]]@Luwian 𓁹 •eye [Hittite aia-] 
+
+
+
+𓅓[[𓁹]] make made machen mācerō macer μάσσω mássō mögen mäugen moyen μαι 目眼 mùyǎn  
 [عمل](https://en.m.wiktionary.org/wiki/ع_م_ل#Arabic) • (ʿ-m-l) < 𓁹 imir make  
 see [[ma]] .[[ge]] [[𓋴]] causative prefixes  
 -μαι greek verb suffix ⇔ moi [[Pronouns]]  

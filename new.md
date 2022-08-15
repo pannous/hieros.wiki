@@ -20,6 +20,7 @@
 ⲍⲉⲛⲉⲁ   🇬🇷 f. new, recent : genea [[ge]]new genial  
 ⲍⲉⲛⲉⲁ   🇬🇷 f. race, family, generation ↔ genos, kin  
 
+    𒈾𒀀𒌑𒉿𒋾		na-a-u₂-wa-ti /nāúwati/ (ablative-instrumental) new
 
 
 ⲇⲓⲁⲑⲏⲕⲏ  Diatheke: the new testament  

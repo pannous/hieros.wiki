@@ -5,12 +5,16 @@
 [[☽]] 𐌕𐌉𐌖𐌓 tiur տարի tari [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 [[𓄜]] tail  [𓄛](𓄛) 𒌋𒌋𒌆𒇻   man-tul-lu vs  
 [[𓂧]] deri (animal); ham (human) “skin”
+[[𔑰]] te/de Tier 𔑯𔑰𔑱𔑲 donkey tête 
+
+𒇻 TU Tier in 𒆷𒈦𒇻 Lamaštu [[𒇻]] suffix for animals: 𒉿𒇻, 𒇻𒇷𒈬, 𒀝𒂵𒇻, 𓄃 deer  
+
+𒄷𒌋𒄿𒋻𒊭  /ḫuitarsa/ •Wildtier wild animal @ Luwian ḫuitarsa > hayat ☑ !
 
 𓏠 𓈖 𓃒 𓀸  ⲙⲁⲛⲉⲥⲱⲟⲩ manager 𒌋𒌋𒌆𒇻  man-tu-ru mentor maintainer “chief herdsman”  
 
 𓈖 𓏏 𓂋 𓏯 𓅭 nvul[[tier]] 1. נשר nesher 2. [[vulture]] [[𓅐]]
 
-𒇻 TU Tier in 𒆷𒈦𒇻 Lamaštu [[𒇻]] suffix for animals: 𒉿𒇻, 𒇻𒇷𒈬, 𒀝𒂵𒇻, 𓄃 deer  
 
 
 [[tear]] out: [𓄛](𓄛) Tail / [[𓆅]] feTher  

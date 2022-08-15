@@ -1,4 +1,4 @@
-# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
+# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!
 [[arm]]  
 
 𒈩𒌅 	rit-tu •right hand  
@@ -8,7 +8,7 @@
 𓐤 𓂋 𓏤 𓇋 𓏏 𓇋 | judge | √right  
 𓐣 𓂝 𓏛 𓂋 𓇋 𓇋 𓏏 𓏛 | judge | ⇔ do-right, [[writ]]  
 
-𒍠   imittu ⇔ [[Maat]] ™  
+𒍠 imittu ⇔ [[Maat]] ™  
 𒍠 al'imittu limit !  
 𒍠 imittu 𓇋 𓏠 𓈖 𓏏 𓈉  ܝܡܝܢܐ yammīnâ የመን yaman Yemen ( right side west )  
 𒍠     ⇔ 𓂋 𓏠 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side |  

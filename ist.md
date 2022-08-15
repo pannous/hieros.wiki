@@ -1,3 +1,5 @@
+𒀀𒀸𒋾  /āsti/ *h₁ésti. अस्ति asti ἐστί estí 𐎠𐎿𐎫𐎡𐎹 a-s-t-i-y /astiy/ 𒂊𒌍𒍣 /ēszi/ єстъ estŭ 𐌹𐍃𐍄 est "is(it)"  
+
 ist c'est esse [[sein]]  
 
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%81es-  

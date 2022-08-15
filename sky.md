@@ -1,6 +1,9 @@
 𓊪 𓏏 𓇯 𓀭 Ptah sky father pater Petrus  
 𓊪 𓏏 𓇯 𓀭 Petrus > weather दिवि ftvi > [[ि]] divi [[deus]] taivas 𓇯 𓏏 𓊪 тӳпе “sky”
 
+𓏏 𓊪 𓇯 𓀭  [[permuted]]/[[reverse]] 𒋫𒀊𒉺𒀸𒊭		ta-ab-pa-aš-ša /tappassa/ heaven, sky
+
+
 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | asman @ Persia! ažənna ajenna igenni @ Berber  
 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | sama@Hausa samo@Kush shimmel הימל 𐌷𐌹𐌼𐌹𐌽𐍃 sky[[men]] shamash  
 
@@ -8,3 +11,4 @@
 
 # [[air]] ~ sky
 𓅃 𓄿 air < арв arv < europe 𓅆 !
+

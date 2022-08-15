@@ -38,6 +38,12 @@ S-*-r-f :
 ش ر ف sharif honor, noble @[[shar]] => [[sir]] ≠ sheriff (shire + reeve < scīr ġerēfa:(Kur)Graf 𐌲𐌰𐌲𐍂𐌴𐍆𐍄𐍃 γρᾰ́φω )  
 sounds reasonable. If not related, the term was likely **enforced** by semitic/hindi... speakers  
 
+# Downward sound change
+In by far the most cases [[sound-change]] happens from high entropy to low entropy.
+osteo < 𒄩𒀀𒀸𒊭   /ḫāssa/ bone  *h₃ésth₁ < Кость < 𓈎 𓋴 𓌟 qʳstwo 
+If an upstream word appears in the tree of related cognates, it has to be taken as a root form!
+Especially if it is explicitly attested in the historic record (as is the case with Кость < 𓈎 𓋴 𓌟 qʳstwo )
+
 ### enforcement
 if a native community has no preference for competing words than foreign communities influence and select the preferred word which has the closest perceived relative in their native language. sheriff (shire + reeve) ⇔ sharif Might be an example  
 

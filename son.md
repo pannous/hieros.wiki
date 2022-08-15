@@ -1,6 +1,9 @@
 [[𓌢]] son ⋍ [[Zahn]] [in sumerian](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
 son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son  
 
+[[𒌉]] DUMU 𓌢 twidomu tideimi- (a son) @ Luwian
+
+
 𓅭𓇳 sœur 𒈬𒊒 seḫ-ru swésōr Geschwist  
 𓅭𓇳 son ⋍ sun  
 𓅬 𓅭 Ganter *GentiRa 𓅭𓇳  
@@ -12,7 +15,6 @@ Latin gentilis “of the same family or clan”, from gens “[Roman] clan”
 
 𒄑𒋢𒊒 	is'su-ru “bird” ge-Tier at'Tier as'Syr ⇔ 𓅭𓇳 sœur  
 
-[[𒌉]] DUMU  
 
 
 𒂊𒈬  ᵏe-mu חָם khám ʱe-mu حَم ḥam חמא  father-in-law  ⇔ [[com]] Heim®-Vater?  

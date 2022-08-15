@@ -1,3 +1,7 @@
+# EEF
+
+## Early European Farmers
+
 [[https://en.wikipedia.org/wiki/Anatolian_hunter-gatherers]]  
 
 Anatolian hunter-gatherers (AHG) were a human Epipaleolithic population that inhabited central Anatolia around 13,642-13,073 BCE. This population constitutes the main ancestral genetic contribution of the present-day Europeans:  

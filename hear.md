@@ -4,6 +4,8 @@
 
 𓄔 аҳара ɑħɑrɑ a'hear < 𓇥𓂋𓆓𓄔 Ohr < yuri <  ყური qˀuri ყერი q̇eri Gehör, Ohr  
 
+𓋴 𓆓 𓄔 𓅓 #sḏm hear < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian [[causative]]
+<>
 𓋴 𓅓 𓄔 semaⁿᵗ hear/sense ისმენს [is](causative)[mɛns](ment) ⇔ σῆμα sêma, “mark, sign, token”  
 𓋴 𓅓 𓄔 [[𒅆]][[𒈨]][[𒂊]] šimee [[sense]]/[[hear]]  
 𓋴 𓅓 𓄔  𒊺𒈬 	še-mu ⇔ Stimme  

@@ -191,3 +191,25 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 
 𒇷𒆤𒌅 	li-git-tu le [[cut]]®  خط ḵaṭ  
 𒇷𒆤𒌅 	crooked furrow  
+
+
+*kartyā “knife”. 2. *krtyā -- . [Cf.
+and Psht. čāṛa “knife” < *kartyā -- EVP 19: √
+1. Sh. kačí f. “scissors”, K. k ċü f. “betelnut scissors”; N. kaciyā “sickle”, A. kāsi, B. kāci;
+Or. kaciā “big scythe”; Bi. kaciyā “toothed sickle”; H. kaciyā “reapinghook”.
+2. Pk. kiccā -- f. “cutting”. [Cf. Ir. *kartyā -- in Shgh. čā “knife”](CDIAL 2866) Kol. (SR.)
+kaccī sword. Go. kacci (A.) sword, (SR.) iron sword; (Ch. Ma.) kacci, (Tr. W. Ph.) kaccī, (M.)
+kacci, kac, (Ko.) kas iron; (Mu.) kacc iron, iron blade (of spade) (Voc. 460).(DEDR 1096)
+Ta. katti knife, cutting instrument, razor, sword, sickle. Ma. katti knife. Ko. katy billhook
+knife; kati·r- (katrc-; < katy-tayr, katy-tarc-) to cut; kaṇkeyt, kaṇki·t sickle (for kaṇ, see
+1166). To. kaṇ koty dagger-shaped knife burned with corpse (cf. 1166). Ka. katti knife, razor,
+sword. Koḍ. katti knife. Tu. katti, katte id. Te. katti knife, razor, sword. Go. (Ch.) katti cock's
+spur; (Elwin) kāti the knife attached to the cock's foot (Voc. 490). ? (DEDR 1204).
+karta2 krt1
+Candi Sukuh
+kole.l (Kota) is both a smithy and a temple.For
+m. “*cutting” (“separation” BhP.). [i.e. *kárta -- : √
+B. kāṭā -- kāṭi “mutual slaughter”; Or. kāṭa “act of cutting, shape”; H. kāṭā -- kāṭī f. “cutting to
+]S. katu m. “a cut, cutting a nib”; L. kaṭṭ m. “deduction”; N. kāṭ -- kuṭ “cutting down”, kāṭā -- kāṭ, kāṭ -- mār“slaughter”;
+pieces”; M. k t m. “shavings of wood &c.”; -- ext. with --r -- , -- l -- , -- ll -- : G. kātrī f. “thin
+slice”, kāt n. “round piece of sugar cane cut off”, kātlī f. “slice”.(CDIAL 2852)

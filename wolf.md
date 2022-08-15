@@ -30,7 +30,9 @@ vulgh = wolf
 Gilaki: ورگ (varg) FOX  
 Hungarian: farkas (hu) FOX  
 Latgalian: vylks FOX  
-λύκος lúkos "Licht"  
+Greek: λύκος lúkos "Licht"  
+PIE: *wĺ̥kʷos peculiar wĺ̥kʷ => wĺ̥p Welpe wolf
+Luwian: 𒌑𒇷𒅁𒉌𒅖	/úlipnis/  
 Latin: lupus (la) ^^ / Läufer  
 Esperanto: lupo  
 Sumerian: 𒈜 LUB lupo

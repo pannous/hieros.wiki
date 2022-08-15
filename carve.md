@@ -7,6 +7,7 @@ scrape > carve Kerbe PIE *gerbʰ- “[[scratch]]” [[scrit]] [[script]]
 𒄣𒊒 qu-ruᵇ curve  чӏакъв č'aq'w  
 𒄭𒊒  ḫe-ruᵇ [[carve]] “dig”  
 
+𒆪𒌑𒊒𒈾 /kūruna/ cut <> •carving trenne !?       
 
 𓌪 PIE *(s)kep- or *(s)kap- “to hew, cut, shovel” Schippen  
 

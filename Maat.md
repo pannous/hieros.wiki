@@ -1,4 +1,4 @@
-C10 𓁦 Maat 𓁧 "justice" 𓋬 Ma`at [[𓁦]] merito morality µWahrheit math [[measure]]  
+C10 𓁦 Maat 𓁧 "justice" 𓋬 𓐒 Ma`at [[𓁦]] merito morality µWahrheit math [[measure]]  
 
 𓆄, 𓁦, 𓆄𓆄 𓏏 𓏤   ⲧⲏϩ true ⇔ mature 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 ?  
 
@@ -23,7 +23,7 @@ Ma as question particle
 ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]  
 mǎ ma 吗  
 
-# moral  
+# moral
 
 Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during the New Kingdom of Egypt, having lost the feminine ending t.  
 
@@ -43,12 +43,12 @@ Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during th
 
 𓅠 𓅓 מְצִיאָה metsi'á, “find”  
 
-# Math Maß measure mark  
+# Math Maß measure mark
 𓅓 𓂝 𓆼 | balance | ⲙⲁϣⲓ MAß muwazana +++ ⋍ weight  mantol Aze muvazinet, Per mowazane, Tur muvazene  
 𓅓 𓂝 𓆼 | balance | Sem w-z-n Mal wizen, Heb moznaim, BAram m’znym, Amh wezzene (weigh), mizen (balance), Uga mznm  
 𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance |  
 
-# la'math  
+# la'math
 𒆷𒈠𒁺   la-ma-du למד lamád learmed la'math  
 𒆷𒈠𒁺   to learn  
 
@@ -126,7 +126,7 @@ Maat ⇔ [[machete]] ⇔ Macht
 
 𓆷 𓄿 𓏲 𓄹 𓏥 | weight, worth, value |  
 
-# mortal movements? moments of truth?  
+# mortal movements? moments of truth?
 
  Maat was the goddess who personified these concepts and regulated the stars, seasons, and the actions of mortals and the deities who had brought order from chaos at the moment of creation.  
 
@@ -140,29 +140,29 @@ Amore 𓌹[𓌸](𓌸)[𓌻](𓌻)𓂋 ?
 
 Wahrheit ⇔ worthy(ness)  
 
-# Opposites  
+# Opposites
 Dual opposites of Ma'at was  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | [[Chaos]] [[Bad]] [[Evil]]  
 [[Thoth]] versus [[Seth]] 𓁣 Monthu Monster  
 Later, when most goddesses were paired with a male aspect, her masculine counterpart was Thoth, as their attributes are similar. In other accounts, Thoth was paired off with Seshat, goddess of writing and measure, who is a lesser-known deity.  
 
-# Maria and Joseph ?  
+# Maria and Joseph ?
 mꜣꜥt > /ˈmuʀʕa/ ⲙⲉⲓ  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | [[Chaos]] [[Bad]] [[Evil]]  
 
-# Mose ?  
+# Mose ?
 mꜣꜥt > ⲙⲉⲓ [[Mose]] ?  
 ⲙⲉⲉ  "truth, justice"  
 
-# good  
+# good
 𒁕𒈠𒄣   da-ma-qu > dimka > дика dika  [[и]]  
 𒁕𒈠𒄣   to be(come) good ⇔ dick? danken? mega?  mꜣꜥ maatu  
 
 
-# Murat  
+# Murat
 Murat مُرَادْ murād    A male given name from Arabic which means "the goal, the aim".  
 
-# ≠ morast  
+# ≠ morast
 Murat մօրատ (mōrat), մուրատ (murat, “mud, marsh”, alternative forms of մօր (mōr).  
 
 Causative forms:  

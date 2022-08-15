@@ -31,3 +31,5 @@
 𒊊 PIRIĜ pard => 𒊋 leopard  
 
 [𓄂](𓄂) a cat اسد כדול  
+
+walwa- (a lion) [IE *lew- 'lion']

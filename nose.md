@@ -1,6 +1,6 @@
 [𓂊](𓂊) [[𓂉]]  
 
-𓂉  nose ⇔ Venus 𒈹 “face” MUŠ  
+𓂊 𓂉  nose ⇔ Venus 𒈹 “face” MUŠ  
 
 𓈙 𓂋 𓏏 𓂉 𓄹 srout ~ snout
 𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque
@@ -28,3 +28,5 @@
 
 𒆷𒁀𒉡𒊭𒀊𒉿 	as gesture of submission, to stroke the nose  
 𒋤𒊑𒌅 	leading rope, nose-rope !  
+
+titita- (a nose) [Hittite titita-] ???

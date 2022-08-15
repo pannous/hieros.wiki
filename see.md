@@ -1,4 +1,5 @@
-𓌴 𓁹 𓄿 𓄿  
+𓌴 𓁹 𓄿 𓄿  [[mir]] mvoyer
+
 [𓏖](𓏖) [[𓏗]]  𐍃𐌰𐌹𐍈𐌰 sehen < segen/sagen 𒅆𒂟 SIG sigma sema sign ++  
 [𓏖](𓏖) [[𓏗]]  𐍃𐌰𐌹𐍈𐌰 sehen < gucken ku.kan gani@Hausa kàn 看 hand  
 𒅆𒍣 SI ligature see  
@@ -8,6 +9,7 @@
 𓂧 𓎼 𓁹 | see | PIE *derḱ  
 𓂧 𓎼 𓄿 𓇋 𓇋 𓁼 | see | PIE *derḱ ᵈikusi  
 
+mir [[ma]]ra רָאָה ra'ah •reússō λεύσσω leússō <> [[rise]]
 
 𓁹 [[kuck]]® PIE *kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक्ष्म (cākṣmá, “seer”  
 𓁹 Glotz глазъ (glazŭ, “ball, eye” PIE  *gʰel [[circle]]  
@@ -19,8 +21,8 @@
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar نَظَر naẓar nazar (Semit, Turk, Malay!)  נשר nesher  
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar nattoraliusaq ⇔ nattoralik (“eagle”) @ Greenlandic  
 ⇔  
-𓈖 𓍇 𓏌 𓁹 | see, sea  | See=Nazareth נָצְרַת ⇔ naked nature  
 𓈖 𓍇 𓏌 𓁹 | see, look | nadzar : sight, look نَظَرَ naẓara  
+𓈖 𓍇 𓏌 𓁹 | see, sea  | See=Nazareth נָצְרַת ⇔ naked nature  
 
 nazar 1.  look, gaze, eye, evil eye  
 

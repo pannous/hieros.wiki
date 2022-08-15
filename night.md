@@ -48,3 +48,8 @@ dare = dark night @ Hausa
 =>  
 𒈠𒈛𒌅 	ma-naḫ-tu µnacht umnächtigung  
 𒈠𒈛𒌅 	toil, work  
+
+
+
+𒈦𒈾𒀭𒍝	párnanza house por𓉐manzana permanenz
+𒈦 𒈾𒀭𒍝 MAŠ nanza maison @ night

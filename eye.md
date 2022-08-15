@@ -1,12 +1,12 @@
 𓁹 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅  
-[[𓁹]]  
+[[𓁹]] aja- (to make) [Hittite aia-] 
 [[𓁺]]  
 [[𓁻]]  
 [[𓁼]]  
 [[𓂂]] [[𓂋]] iris  
 [[𓏗]]𓏗 iris [[eye]]r/n  
 [[𒅆]] IGI  
-[[𐀊]] (i)ja yǎn eyen ain ghazal gaze
+[[𐀊]] (i)ja yǎn eyen ain ghazal عَايَنَʿāyana "see" gaze
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮
 
 𒄿𒉡 	eye, job <<  

@@ -1,5 +1,8 @@
 [[𓇷]] [[𓇸]] [[𓇹]] [[𓇺]] ⇔ 𓏠 𓈖 𓃒 [[𓄏]] [[𓄋]] [taur]  
 
+𓇋 𓂝 𓎛 | moon | jꜥḥ יָרֵחַ yaréakh !
+𓇋 𓂝 𓎛 | moon | VArH 𒁇𒄷 	war-ḫu[[ma]] 	the moon ⇔  
+
 𔓜 #luna moon 𔗓 
 
 
@@ -16,7 +19,6 @@
 
 ☾ 𒌋 YHWH 𓇋 𓂝 𓎛 jꜥḥ ⲓⲟϩ IOH ⲟⲟϩ ый ıy ай ay 𒀭𒂗𒍪 *āńk  
 
-𓇋 𓂝 𓎛 | moon | VArH 𒁇𒄷 	war-ḫu 	the moon ⇔  
 
 [[𓂋]] mund  
 
@@ -175,3 +177,5 @@ bad ⇔ ominous abominiation
 
 𒋆𒁉𒍣𒁺 	šim-bi-zi-du sym.bⲁⲧⲉ paste <<<<  
 𒋆𒁉𒍣𒁺 	antimony paste  
+
+arma- (moon) [Hittite arma-] <> һара hara[[ma]] آی.ماہ ay.máh jꜥḥ.moon יָרֵחַ yaréakh قمر ʾamar < gamar qamar <> амза amza alsá 

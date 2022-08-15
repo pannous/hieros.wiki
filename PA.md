@@ -7,9 +7,10 @@ very strong sign/syllable throughout early writing systems
 As [[Gender]] ligature…
 𐎔 PA 𒉺 papa male vs mama [[manu]] 
 
-[[𒁍]] púʳ par פר bull 𒁍𒄩𒇻 pu-ḫa-lu male [[bock]]
+[[𒁍]] púʳ par פר bull [[𓂸]] 𒁍𒄩𒇻 pu-ḫa-lu male [[bock]] 
 [[𒉺]] pa pair 𐎔 paraitre «=» 𐎔 𒉺 vs [[pro]]s "+"
 [[𒉽]] pap 𒉽𒄬 pod 𓃀  
+[[𓂸]] phallus pipi
 
 𓄋 𓊪 𓏲 𓏏 𓏴 '[[part]]
 

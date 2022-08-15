@@ -3,6 +3,8 @@
 ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶
 
+𔖖 #DEUS 𒋾𒉿𒊍 /tiwaz/ sun, Sun-god, God <> 𔓷 ha •Hel half ½ ≠ 𔓏 
+
 𔓚 #SOL sun <> 𔓚 𓊅 Saal 𒊓 𐌅𐌔𐌉𐌋, 𐌅𐌑𐌉𐌋 	usil, uśil	*SOL	𔗆 sa.al ✓ <>	istanus "sun" 𒀭 𓇼
 𔓚 #SOL > HELio 𒄭 ḪI •HEL 해 hae, “the Sun” <> 𔓷 ha ~ 𔖖 ≠ 𔓏 half 𐠗 mo 
 

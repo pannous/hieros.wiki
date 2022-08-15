@@ -7,6 +7,9 @@
 𓇋 𓏏 𓆑 𓀀 | father | aita vatta @ [[basque]] ⇔ Alter, Eltern  
 
 
+𒋫𒀀𒋾𒅖		/tātis/ dad, father	@ Luwian	
+
+
 The f component was consistently 'lost' amongst many branches of the alphabet:  
 
 𓊪 𓏏 𓇯 𓀭 Ptah > दिवि ftvi > [[ि]] divi [[deus]] sky  

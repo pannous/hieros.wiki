@@ -1,7 +1,7 @@
 Wandering loanword = Wanderwort ⋍  
 Cultural trade word = Kulturwort  
 
-# Wanderwort  
+# Wanderwort
 
 «A word that was spread among numerous languages and cultures, usually  
 in connection with trade, so that it becomes **impossible to establish its**  
@@ -15,7 +15,7 @@ In fact most known ancient Wanderwords have a representative in the Egyptian lan
 
 some prominent examples are:  
 
-# nurma “pomegranate” wanderword  
+# nurma “pomegranate” wanderword
 𒉡𒌫𒈠 NU-UR2-MA /nurmû/ nurma "pomegranate" Sumerian  
 𒉡𒊑𒅎𒁺 (nu-ri-im-du /nurimdu, nurimtu/, “pomegranate” Akkadian  
 𒉡𒊏𒀭𒋾 (nu-ra-an-ti /nuranti/, “pomegranate” Hurrian => Armenian նուռն (nuṙn) նուռ (hy) (nuṙ)  
@@ -42,10 +42,10 @@ some prominent examples are:
 
 𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר santér 𒅾 sum چەناگە çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 
-# [[fruit]]  
+# [[fruit]]
 𓉐 𓂋 𓏏 𓏯 𓌾 𓏥 fruit פירות peyrót פְּרִי pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
 
-# [[Earth]]  
+# [[Earth]]
 𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ אֶרֶץ 'érets jord [[Geo]]rd [[Kur]]t court [[ground]]  
 𒅕𒁉𒂊 er-bé-e uribis urbis orbis > earth < [[yard]] jørðin [[garden]] [[guard]]  
 
@@ -70,7 +70,6 @@ Turkish kodak “home”
 [[𒁼]] source : 𓍯𓄿𓃀𓆰 ⲣⲉⲧⲛⲟⲩⲛⲓ : root 𓂋𓂧𓇟𓏤 shoot (of tree) 𓇜 raise ⇔ 𓂸𓏏𓏯 ?  
 
 𒂵𒈬𒉡 kamūnu **[[cumin]]** Hungarian, caraway seeds are called köménymag, keménymag  
-
 
 𓇋 [𓆛](𓆛) 𓈖 𓋴 𓏏 ᵛanisette [anise](https://en.wiktionary.org/wiki/anise#Translations) vs :  
 𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 incense ⋍ inSenther 薫香 くんこう kunkō խունկ xunk 香 xiāng ⇔ Ginger 姜 jiāng  
@@ -113,7 +112,7 @@ Excessive continuum:
 𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר agúr  
 𓍑 𓏏 𓊌 𓅭 | crane | dzērve … 鶴 つる, tsuru … žeriav ⇔ ज़रूरत zarūrat צורך צֹרֶךְ tsórekh (rock⇔need) सारस sāras  
 
-# Xeno  
+# Xeno
 Wanderwords not directly familiar to the English ear:  
 
 𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر sowdâgar სოვდაგარი sovdagari соодагер sövdəgər সওদাগর śôwdagôr ⇔ shop  
@@ -194,7 +193,7 @@ want უნდა	undɑ
 
 See also persistently [[preserved]] words  
 
-# Moth  
+# Moth
 Moth has a wanderwort with trajectory leading to •k't with duplication on either side  
 
 𒊓𒋢  sa-su | moth | σής sḗs סָס sas цӏецӏ c̣ec̣ ցեց cʿecʿ עָשׁ ˠash ˠvešča couza ಚಿಟ್ಟೆ ciṭṭe kode عُثَّة ʿuṯṯa  
@@ -208,3 +207,9 @@ maʿuṯṯa => Motte => moth ⇔ 𐌼𐌰𐌻𐍉 ⇔ ϩⲟⲗⲓ
 
 
 
+Some wanderworts might hint at genetic relationship in flow models of [[Good-Linguistics]]
+
+[[𓂜]] no… not none negation
+𓈖 𓏮 now 𒉡 nu “now” νῦν nûn нꙑнѣ nyně nūnaĩ नूनम् nūnám 𒈾𒀀𒉡𒌦 nānun 𒀀𒉏𒈠 anuma nun 𒄿𒋀𒈾 inana "[[now]]"
+…
+…

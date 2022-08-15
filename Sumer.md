@@ -5,13 +5,18 @@ Because of the Spachbund between [[Sumerian]] and [[Akkadian]], see [there](Akka
 [[𒋗]][[𒈨]][[𒊒]]  Šumeru (Akkadian)  [Hand](ante) of the Maru/Swamp/Reed  
 [[𒅴]][[𒄀]] [[Sumerian]] eme.gi7   Pheme Gir 𓂋𓏤[[𒂠]]  
 
-[[𓌢]] 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר [Šinʿar](china), and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.  
+[[𓌢]] 𓎼 𓂋 𓈉 Egyptian Sngr, Hebrew שִׁנְעָר [Šinʿar](china) [[ע]] , and Hittite Šanhar(a), all referring to southern Mesopotamia, could be western variants of Sumer.  
 
 micro semantic:  
 𓌢 𓎼 𓂋 𓈉  Sunger = Sumer  
 𓌢 𓎼 𓂋 𓈉  Syneger [Black/Silent](𓎼𓂋) [Twins/Brothers/Kin](𓌢) ⇔ [[negro]]  
 𓌢 𓎼 𓂋 𓈉  S'neger [[𓆙]] [[𓆚]] [[𓆘]] [[𓋵]] ϩⲟϥ snoq snake  
 𓌢 𓎼 𓂋 𓈉  [Tigris](Tiger) [[𒄑]][[𒂞]]  
+
+Ger component Explicit spelling: 𓌨 𓂋 / 𓊖 / 𓂚 𓄿 ˁḥȝ guerre "war" , also with 𓌪 / 𓂡 as determinatant
+𓐠 𓏤 𓈖 𓏥 𓎼 𓂋 𓏤 𓈉 | (locality) Babylonia | Sinegar Sinear Sumer Sumger Sunger Suni𓊖 Bengali!
+
+𓌨 𓂋 𓂚 𓄿 𓊖 | Babylon | Kar… Gar… 𓊖
 
 [[𒄑]] [[𒋗]][[𒌫]][[𒌋𒌋]]  ŠU.ÚR.[MÌN](2) = Euphrates ⇔ Sumer ?  
 

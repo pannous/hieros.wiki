@@ -1,8 +1,13 @@
 infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child  
 
-𔐰 child !
+𔐰 child Göre ~ 𓂧 χειρό 
+𔐱 child Kind ~ 𓂝 Kante  
+𔐰 kid ~ qātu ~ 𓂧
+𔐱 lad ~ yaldá ~ 𓂝 yad
 
-ⳣⲱⲙ   ouōm  𓃹 𓈖 𓅓 𓀁!  
+𔐱 don <> dumu
+
+𔐱𔕬𔗬𔑰𔖱 daughter FILIA dú/tú-wa-ta-r
 
 # child ⇔ creature procreation
 
@@ -89,3 +94,5 @@ khered ⇔ 𓎼 𓂋 𓀁  خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ
 
 𒆷𒆪    la-ku Lakai ⇔ lad ⇔ le'child  
 𒆷𒆪    (young) child, suckling, weak  
+
+ⳣⲱⲙ   ouōm  𓃹 𓈖 𓅓 𓀁 !?   <<<<

@@ -157,3 +157,6 @@ PISCES ψάρι Fishar	♓
 
 
 ⲱϫⲉϥ ⲱϫⲉⲃ “frost” ϫⲁϥ 𓈗𓈉 [[maim]]@[[kur]] : [[𒈻]]  amagi AMAGI2 𒀀𒈹𒁲 AMAGI3  𒍝𒈹𒁲 AMAGIX  𒀀𒈹𒀀𒁲 “frost”  
+
+𒉿𒀀𒋻   /watar/ PIE *wódr̥ “water” @ Hittite 
+𒉿𒀀𒅈𒊭        /wārsa/ water, Wasser @ Luwian

@@ -9,3 +9,5 @@
 𒀸𒊭𒌅 	wife  
 
 𒁮 aššatu  
+
+𒈾𒀀𒈾𒀸𒊑𒅖 na-a-na-aš-ri-iš /nānasris/ "sister"  nina ašuris?

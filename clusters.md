@@ -1,4 +1,6 @@
 See [[fruit]] and [[plant]] for prime Examples of Eurasian clusters  
+see [[subtleties]] for Egyptian hieroglyph clusters
+
 
  Hittites, Hattians, Hurrians Ur'artians  => Hatrians ! Kathrin Katharina Hadrians wall! ↔ Haryans! Artisans?  
 
@@ -2506,6 +2508,9 @@ From Middle English *dukken, from Old English *ducan, *duccan “to duck”, rel
 DICK[de]  *þekuz. Compare Low German dick, Dutch dik, English thick, Danish tyk.  
 (zu)decken? duck ↔ Dackeln !  
 From Middle English thicke, from Old English þicce “thick, dense”, from Proto-Germanic *þekuz “thick”, from Proto-Indo-European *tegus “thick”. Cognate with Danish tik “thick”, Dutch dik “thick”, Faroese tjúkkur “thick”, German dick “thick”, Icelandic þykkur “thick”, Norwegian tykk “thick”, Saterland Frisian tjuk “thick”, Swedish tjock “thick”. Related to Albanian thuk “I press, thicken, make dense”, Old Irish tiug “thick” and Welsh tew “thick”.  
+
+tough < thick
+tough <> taugen? <> tragen?
 
 ↑↑↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑↓↑  
 ← Luft ruft →  

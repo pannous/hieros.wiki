@@ -1,4 +1,4 @@
-missing connections on wiktionary.org  
+missing connections on wiktionary.org  see [[clusters]]
 
 There is a gradient between words which [possibly should be connected](Good-Linguistics) on wiktionary, but are left out because of doubt or insufficient research,  
 and words which should be connected but are actively rejected because of [dubious arguments](bad-linguistics) and "formal difficulties".  

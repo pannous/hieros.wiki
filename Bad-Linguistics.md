@@ -184,6 +184,14 @@ even though words can have very similar meanings, if they are written differentl
 
 Concluding 𓅱 = 𓄋 “w” would be very wrong  
 
+# Upward sound change
+In by far the most cases [[sound-change]] happens from high entropy to low entropy.
+osteo < 𒄩𒀀𒀸𒊭   /ḫāssa/ bone  *h₃ésth₁ < Кость < 𓈎 𓋴 𓌟 qʳstwo 
+If an upstream word appears in the tree of related cognates, it has to be taken as a root form!
+Especially if it is explicitly attested in the historic record (as is the case with Кость < 𓈎 𓋴 𓌟 qʳstwo )
+
+Bad Linguistics violate the nature of downward sound change too often, for the sake of their own cute frameworks and theories.
+
 
 # Other examples
 Garaus machen "gar austrinken" carouse ⇔ carrousel vs √[[circle]]  

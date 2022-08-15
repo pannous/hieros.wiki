@@ -1,8 +1,10 @@
 [𓁶](𓁶)  
 
-[𓊜](𓊜) top vs boat [[𓊛]]  
+[𓊜](𓊜) toppled vs boat [[𓊛]]  
 
 𓁶 𓊪 top 𒄭 DUB 👌 super hyper over [[𒌒]] UB •UP OB 𓁷  
+
+𓁶  𒋰𒉺𒀀𒉌𒅖	/tappānis/ hair @ Luwian
 
 [[𓌥]] ظُفْر ẓufr Zopferl  < *ṯ̣upr- or *ṯ̣ipr- nail claw  𒌢 ṣuprum  
 

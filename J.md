@@ -1,3 +1,4 @@
+𓆓
 J ⋍ Jahr [[𓆳]] year
 J ⋍ Yiot [[𓇋]]𓇋  
 J ⋍ dj [[𓆓]]  
