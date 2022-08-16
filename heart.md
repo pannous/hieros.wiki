@@ -1,6 +1,6 @@
 [𓄣](𓄣)  
 
-1. 𒊮 •kord cordial cœur “heart” PIE *ḱḗr Kerze  
+1. 𒊮 •kord cordial cœur “heart” PIE *ḱḗr Kerze 心 ko̞ko̞ɺo̞ 	'heart' 
 2. 𒊮 libbu “heart” 𒈜𒁍 lib-bu heart  
 3. 𒊮 šag4 “sack” ⇔ 𓋳?  
 

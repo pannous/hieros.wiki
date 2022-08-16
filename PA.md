@@ -1,4 +1,4 @@
-# PA  
+# PA
 
 very strong sign/syllable throughout early writing systems  
 
@@ -12,6 +12,8 @@ As [[Gender]] ligature…
 [[𒉽]] pap 𒉽𒄬 pod 𓃀  
 [[𓂸]] phallus pipi  
 
+𔖃 𔖈 pa pot 𔔣 𔔤 𓊪 𐎔 𔕹
+
 𓄋 𓊪 𓏲 𓏏 𓏴 '[[part]]  
 
 𒉽𒉈 father…  
@@ -19,7 +21,7 @@ As [[Gender]] ligature…
 
 ≠ ne…pas ⵐ ny@Tifinagh  
 
-# derivation  
+# derivation
 𓊪 Ⲡ ⲡ 𔗟 𐎲 𓉐 ?  
 
 [[𓃀]] pair paw 𔑉 pi 𔑇 𔑈 𔐪𔖳 𔓊 podi [[𓃀]]  
@@ -37,7 +39,7 @@ As [[Gender]] ligature…
 白 bái  
 阝𠂤 阜 邑 bu bhu fu pu …  
 
-# peculiar partners  
+# peculiar partners
 Early on there was a correspondance between PA and QA  
 𐎲	B 𒄑 C bush  
 5 penta 5 quinta …  
