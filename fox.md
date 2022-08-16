@@ -2,24 +2,24 @@
 
 FOX ⇔ voŭk [[wolf]] [[jackal]] Luchs lynx [[lion]] Löwe Räuber rw ...  
 
-[[𒈜]] LUPo lib ~ lub PIE *wlp-i "fox" <> [[wolf]]
-𒈜 lub ~ աղվես ałves bualp <> white <> 
-𒈜 lub ~ vulpi
+[[𒈜]] LUPo lib ⋍ lub PIE *wlp-i "fox" ⇔ [[wolf]]  
+𒈜 lub ⋍ աղվես ałves bualp ⇔ white ⇔  
+𒈜 lub ⋍ vulpi  
 
-𐍆𐌰𐌿𐌷𐍉 fauhōʳ Faucher 
-𐍆𐌰𐌿𐌷𐍉 fauhōˢ fox 
+𐍆𐌰𐌿𐌷𐍉 fauhōʳ Faucher  
+𐍆𐌰𐌿𐌷𐍉 fauhōˢ fox  
 
 狐狸 fù-lì wolf  աղվես [w]ałves  
 狐狸 fù-lì foxl  
-狐狸 fù-lì vulpi 
-狐狸 wu4-lei4 PIE *wlp-i "fox"
+狐狸 fù-lì vulpi  
+狐狸 wu4-lei4 PIE *wlp-i "fox"  
 狐狸 húlí ⇔ [[hound]] ?  
 
 [[𒌑]][[𒂠]][[𒊏]] ugira (dog) ⇔ varg [[wolf]] ورگ (vërg)  वृक (hi) m (vŕk)  верьгиз (verʹgiz)  воўк (voŭk) ⇔ [[fox]]  
 
 vulpeya wolf ⇔ Welpe  
 Aromanian: vulpi  
-Prussian de lape the lupus •[[bu]]lupus wolf
+Prussian de lape the lupus •[[bu]]lupus wolf  
 
 
 𒊺 𒇷𒁍 	še'le-bu  
@@ -92,7 +92,7 @@ Arapaho: wox = Bär ⋍ Fox
 𒈜 fox = ἀλωπός alōpós (⇔lupus) => alp (white) elfe?  
 𒈜 fox = աղվես ałves  
 𒈜 fox = աղուէս ałuēs => leash?  
-𒈜 fox = volpi (⇔Wolf) => Wolle <> pelt  
+𒈜 fox = volpi (⇔Wolf) => Wolle ⇔ pelt  
 𒈜 fox = لومڑی lomaṛī  => ? ≠nerz  
 𒈜 fox = ወኻርያ wäxarya => ?  
 𒈜 fox = աղվես ałves => ?  
@@ -109,12 +109,12 @@ Arapaho: wox = Bär ⋍ Fox
 𒈜 fox = louarn => learn?  
 𒈜 fox = guineu = genius (שׁוּעָל shuál ⋍ schlauer Fux)  
 𒈜 fox = guilla => guile  
-𒈜 fox = tülkü => [[Tuch]] [[tex]]tiles
+𒈜 fox = tülkü => [[Tuch]] [[tex]]tiles  
 𒈜 fox = tülkü => Tücke (guile)  
-𒈜 fox = tülkü => Türke?
+𒈜 fox = tülkü => Türke?  
 𒈜 fox = tus̈huli => Täuschung (guile)  
 𒈜 fox = ліса́ lisá liška лис lys => List (guile)  
-𒈜 fox = lys => lustig ulkig <> vylks 
+𒈜 fox = lys => lustig ulkig ⇔ vylks  
 𒈜 fox = աղվես ałves ⇔ Allwis?  
 𒈜 fox = re'bbi руба ruba روباه rubâh робас robas => Raub (robbery) (of chicken…)  
 𒈜 fox = лис lys (⇔ lynx lux luchs ) => luchsen = theft  
@@ -133,4 +133,4 @@ Arapaho: wox = Bär ⋍ Fox
 𒈜 fox = цхьогал cḥogal >> শিয়াল śiẏal >  שׁוּעָל shuál  
 𒈜 fox = 𓃥 ⋍ 𓋴𓍋𓃀[[𓃤]]  
 
-𒈜 fox <> red / orange [[todo]]
+𒈜 fox ⇔ red / orange [[todo]]  

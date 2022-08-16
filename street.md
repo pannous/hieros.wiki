@@ -15,7 +15,7 @@ MA.EGIR [[𒈱]] 길 gil ڕێگە rêge орук oruk < سڑک saṛak [[street]
 𒋻 TAR track  
 𒋻 KU course  
 
-𒋢𒇻 	su-lu calla
-𒋢𒇻 	lane, street <> 𒇻 rue
+𒋢𒇻 	su-lu calla  
+𒋢𒇻 	lane, street ⇔ 𒇻 rue  
 
 rodh raster रास्ता rāstā  

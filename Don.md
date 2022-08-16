@@ -2,6 +2,8 @@
 
 𓂧 𓅱 𓂡 √[[don]] (give, place) > [[do]]  
 
+da-/ta- (to take) [IE *dó- (to give, to take, to exchange), CA *da- (to give)] 𓂧 𓅱 𓂡 / 𓂞 !!!  
+
 [[𓂜]] [[𓈖]]  
 
 𓇮 𓏙 𓏏𓏏 𒁷 DON (give) 𓂞 dual  
@@ -13,7 +15,7 @@
 𓍿 𓈖 𓇋 𓀘 | old man | ⇔ don senior consul  
 𓏏 𓈖 𓇋 𓀘 old age, tenor > senior  
 
-DON => dean dekan / DEEM / DOOM / DOM 𐁄	DWO
+DON => dean dekan / DEEM / DOOM / DOM 𐁄	DWO  
 𒁲𒉡 	di-nu  
 𒁲𒉡 	decision, legal deeming  
 

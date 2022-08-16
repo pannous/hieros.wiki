@@ -2,7 +2,7 @@
 𒄸 ḪUB 𓄙 hoof < حافِر ḥāfir  < خُفّ ḵuff < PIE *ḱoph₂ós Kufe 𓃘 carn  
 𒄸 ḪUB < Finnic: *kapja Iranian: *ćapʰás ὁπλή hoplḗ  
 
-# left
-𒄸 ḪÚB (left) hoof ʱipala@Luwian 𒄿___ 
-𒆏 KAB, GAB2, GUB3  𓎼 𓄿 𓃀 𓂢 (left) arm
-𒆎 KAB, GAB2, GUB3, ḪUB2  *gippala@Hittite "left" 
+# left  
+𒄸 ḪÚB (left) hoof ʱipala@Luwian 𒄿___  
+𒆏 KAB, GAB2, GUB3  𓎼 𓄿 𓃀 𓂢 (left) arm  
+𒆎 KAB, GAB2, GUB3, ḪUB2  *gippala@Hittite "left"  

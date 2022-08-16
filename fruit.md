@@ -23,7 +23,7 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 𓉐 𓂋 𓏏 𓍁 𓈓 | fruit| Offerte ⲟⲩⲧⲁϩ vrtah ⲉⲧⲁϩ (ətah?) Obst? οπώρα opóra [[offer]] @ Euphrat  
 𓉐 𓂋 𓏏 𓂺 𓈓 | fruit, seed, (in sense of offspring, posterity)| FRUIT! [[BRUT]] / phyto phal फल Fall obst  
 𓍁 𓂋 𓂺 𓈓 | fruit| phal फल 𓂺 phallus 𓍁 plow  
-𓍁 𓂋 𓂺 𓈓 | fruit| > рæзæ ræzæ raisin @ Ossetian < Skythian
+𓍁 𓂋 𓂺 𓈓 | fruit| > рæзæ ræzæ raisin @ Ossetian < Skythian  
 𓍁 𓂋 𓏏 | fruit, seed, (in sense of offspring, posterity)|fruit EN++ fur.ḫoe furrow  
 𓍁 𓏏 𓈒 𓏥 | fruit, seed, (in sense of offspring, posterity)| [[SART]] => SAAT seed ⇔?  
 

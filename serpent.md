@@ -5,21 +5,21 @@
 𓋴 𓃀 𓇋 [[𓆚]] rebel-serpent (a demon)  
 𓋴 𓌬 𓏏 𓆗 guiding serpent (of god)  
 
-# 𓋴 𓄜
+# 𓋴 𓄜  
 ṣēru “snake” [[𒈲]][[𒈶]] ⇔ θήρ [[𓄛]]  
 
 SÍR 𒁍 serpent 𒋤 [[𒈲]] 𒉽𒀸𒑓 AŠ.PAB.BAN2 𒉽𒍗𒑓 PAB.BADᵒⁿ python  
 UŠUM 𒍘 serpent / natter  𒀸𒌇𒍗  (𒀸 aš/una 𒌇 du 𒍗 uš/bad )  
 
-𒋛𒊒 	si-ru serpent #šerah 
-𒋛𒊒 	snake <> nerah ~ nirah < *neh1-tr-ah2 natter
+𒋛𒊒 	si-ru serpent #šerah  
+𒋛𒊒 	snake ⇔ nerah ⋍ nirah < *neh1-tr-ah2 natter  
 
-# bent
+# bent  
 Serpent ⇔ [[bend]] etymology obvious  
 𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake (verb and noun)  
 𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm (verb and noun)  
 
-# bunt
+# bunt  
 bunt 𓃀 𓆄 𓏏, 𓃀 𓏏 𓆙, 𓃀 𓆓 𓏏 (colorful) confirmed by other usage:  
 𓋴 𓍋 𓃀 𓆄 𓏏 𓏤 𓆃 𓏥 | many coloured of plummage (of Solar Horus) | 色  sè.bunt  
 

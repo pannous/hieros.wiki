@@ -1,5 +1,5 @@
 [𓋳](𓋳)  
-𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 !!
+𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 !!  
 𒌆⋍𒉇 TÚG² Tuch textile [tex](tech)tile 𓄥𓏏𓉻𓏏 Samt?  
 [[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
 [[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati  
@@ -43,9 +43,9 @@ tumnun [[mend]] menenun tenun nähen Naht Neith (goddess of weaving II) 𓋌 �
 𒋫𒆗𒌅 	ta-kal-tu  θύλακος thúlakos تېله telá permuted ( or k>g>ύ>y>ú ) √ Tuch  
 𒋫𒆗𒌅 	bag  
 
-# 𓊡 туг
-Classical Mongolian ᠲᠤᠭ (tug), ultimately from Old Chinese 纛 (OC *duːɡs, *duːɡ, “yak-tail banner”). Turkish tuğ.
-туг • (tug)    IPA(key): /tʰʊk/
-    flag
-    bunch, tuft
-    yak-tail banner
+# 𓊡 туг  
+Classical Mongolian ᠲᠤᠭ (tug), ultimately from Old Chinese 纛 (OC *duːɡs, *duːɡ, “yak-tail banner”). Turkish tuğ.  
+туг • (tug)    IPA(key): /tʰʊk/  
+    flag  
+    bunch, tuft  
+    yak-tail banner  

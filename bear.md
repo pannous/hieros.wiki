@@ -92,3 +92,7 @@ Vietnamese: gấu (vi)
 Korean: 곰 (ko) (gom)  
 
 𓎛 𓃀 𓊃 𓋳 𓂡 | bear (flabellum) |  
+
+pai- (to give) [Hittite] ပေး pe: patsa 拨 peq 把 pa3 把 ba3 бө- ʙö- буми bumi < bermek берүү биэр bier √bear  
+pijama- (given)  ponere  
+pipišša- (to give) [Hittite pai-]  ^^  

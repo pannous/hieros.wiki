@@ -1,10 +1,10 @@
-𓁹 ⲙⲟⲛⲕ ↔ ⲙⲟⲩⲛⲕ  to make
+𓁹 ⲙⲟⲛⲕ ↔ ⲙⲟⲩⲛⲕ  to make  
 𓁹 ⇔ 𒄿𒉡 	eyeⁿ, job  
 𓁹 ⲓⲣⲓ [[faire]]  
 
-𒋾 TI ~ 𒅆 SI see (after it)
-𒋾 TI to do [[𓁹]] 𒁕𒀀𒌋𒄿𒅖 	/dāuīs/ "eye" video :
-𒀀𒋾	  /ati/	aja- [[make]]@Luwian 𓁹 •eye [Hittite aia-] 
+𒋾 TI ⋍ 𒅆 SI see (after it)  
+𒋾 TI to do [[𓁹]] 𒁕𒀀𒌋𒄿𒅖 	/dāuīs/ "eye" video :  
+𒀀𒋾	  /ati/	aja- [[make]]@Luwian 𓁹 •eye [Hittite aia-]  
 
 
 

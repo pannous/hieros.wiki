@@ -1,9 +1,9 @@
 [[𓇋]] afā  
 [[𓇋]] abzzir, a feather  
 [[𓇋]] feather 𒁁𒋻 pattar [[𓆄]] pter  
-[[𓇋]] πτερόν pterón [[𓆃]] базыр bazyr 
+[[𓇋]] πτερόν pterón [[𓆃]] базыр bazyr  
 
-[[𓆄]]	сис (sis)
+[[𓆄]]	сис (sis)  
 
 𓊪 𓅮 𓄿 𓆃  | fly | πτερό < [[π]]ṭāra  طار (ṭār) < [[𓅂]] ty[[w]]® طير (ṭīr)  
 𓊪 𓅮 𓄿 𓆃  | fly | πετῶ petô #pꜣj phlai ⇔ πτερό opter  
@@ -17,4 +17,4 @@
 
 feather = gashin tsuntsu goose 𓅂𓅂 隹隹  
 
-𔕞 𔘕 𔘔 𔘖 𔘗 feather ?
+𔕞 𔘕 𔘔 𔘖 𔘗 feather ?  

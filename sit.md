@@ -1,8 +1,8 @@
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] related megaroots  
 
-𔕐 #Solium seat <> [[Saal]]e
+𔕐 #Solium seat ⇔ [[Saal]]e  
 
-ⲥⲏⲟⲩⲧ make to sit, seat
+ⲥⲏⲟⲩⲧ make to sit, seat  
 
 𓃀 𓂓 𓏏 𓁑 ብእሲት    bəʾəsit Braut /  
 
@@ -59,4 +59,4 @@ residue => rest
 𒂍𒋃𒋾 	excrement house  
 
 
-to sit	бадын (badyn)		bottom
+to sit	бадын (badyn)		bottom  

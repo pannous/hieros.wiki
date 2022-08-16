@@ -1,6 +1,6 @@
 [[𓊹]] 𓄤  the good God (gut & fair)  
 
-𔖖 #DEUS god
+𔖖 #DEUS god  
 
 
 GOD ⇔ good guide ghost guʒ Guss gush ⇔ gosh  
@@ -13,7 +13,7 @@ good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬�
 
 [[𒀭]] devine ᴰAN  
 
-[[𒀭]] DINGIR diŋir Diener Deon Theon
+[[𒀭]] DINGIR diŋir Diener Deon Theon  
 
 [[𓅐]]𓊹 ⲙⲁⲥ.ⲛⲟⲩϯ 	  mother of god, Mother  ⲙⲁⲥ:Mother [[NATURE]] ⲛⲟⲩϯ  
 

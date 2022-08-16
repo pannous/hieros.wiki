@@ -1,8 +1,8 @@
 [[𒁮]] Dame (lady) δάμαρ dámar (wife)  
 
-dame 𐘦 DE 𐙁 MA 𐀔 ma 
-mother 𐙁 MA 𐘦 DE®
-munus 𐙁 MA 𒊩 
+dame 𐘦 DE 𐙁 MA 𐀔 ma  
+mother 𐙁 MA 𐘦 DE®  
+munus 𐙁 MA 𒊩  
 
 𓌸 𓂋 𓏏 δάμαρ dámar (t prefixed as in ⲥϩⲓⲙⲓ ,ϩⲓⲟⲙⲓ, ϩⲓⲙⲉ = te-shime)  
 

@@ -12,10 +12,10 @@ In Egyptian only the 'reflection' of with is attested:
 𓅓 [[mit]] | tom to'im 𓅓  [[con]] 𓎛 𓈖 𓂝  
 
 
-# wit
+# wit  
 𐀞-𐀿	pa-zo	wise sage ⇔ 𓊪 𓏏 𓂋 photor > video *weyd- see, behold  wit գիւտ giwt [[ge]]wit विद्या vidyā́ वेद्या vedyā́ Veda  
 vīsus vision wissen  
 >>: >> ἀΐδηλος  εἴδωλον eídōlon ἴδρις ídris ἰδέᾱ idéā idea  
 
-𔑀 #cum with
-𔐿 #sub/infra below
+𔑀 #cum with  
+𔐿 #sub/infra below  

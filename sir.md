@@ -4,7 +4,7 @@
 𓊃 𓀀 𓏤  sir: some man someone  
 𓊃𓇋𓀀 Sir: man  
 
-𓊃 𓇋 𓀀  sir <> senior зæронд zærond [[old]]
+𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]]  
 
 
 𒈦𒋤 𒍢𒊒 MAS.SÙ ṣi-ru massimo leader (august=erhaben)  

@@ -4,8 +4,8 @@
 𓈖 𓏮 | now … | 𒁲 maritime ⋍ ma-ti-ma  
 
 𒉡 nu “now” @Hittite  
-𒈾𒀀𒉡𒌦 na-a-nu-un /nānun/ now, nun @ Luwian
-PIE *nu “now” νῦν nûn Slavic *nyně  нꙑнѣ nyně Lithuanian nūnaĩ “now, today”  नूनम् nūnám, “now”
+𒈾𒀀𒉡𒌦 na-a-nu-un /nānun/ now, nun @ Luwian  
+PIE *nu “now” νῦν nûn Slavic *nyně  нꙑнѣ nyně Lithuanian nūnaĩ “now, today”  नूनम् nūnám, “now”  
 
 𒄿𒋀𒈾 	i-nan-na  
 𒄿𒋀𒈾 	now (genau nun)  
@@ -13,7 +13,7 @@ PIE *nu “now” νῦν nûn Slavic *nyně  нꙑнѣ nyně Lithuanian nūnaĩ
 𒀀𒉏𒈠 	a-num-ma  
 𒀀𒉏𒈠 	now  
 
-# maintenant ⇔ en ce moment ⇔ [[manu]] [[tend]]
+# maintenant ⇔ en ce moment ⇔ [[manu]] [[tend]]  
 
 𒀀𒁲𒈠𒋾𒈠 	a-di ma-ti-ma  
 𒀀𒁲𒈠𒋾𒈠 	until now  

@@ -1,7 +1,7 @@
 [[𓂝]] Kante > [[Hand]] quant count quaddel 𒂠 ḫun™  
 
-𔐰 child Göre ~ 𓂧 χειρό 
-𔐱 child Kind ~ 𓂝 Kante
+𔐰 child Göre ⋍ 𓂧 χειρό  
+𔐱 child Kind ⋍ 𓂝 Kante  
 
 𓈎 𓈖 [[𓊋]] ⋍ [[𒂅]] chin ⇔ EcKen [[𓂝]] Kante  
 

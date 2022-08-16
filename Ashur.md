@@ -1,11 +1,11 @@
-# Ashur Assur ⇔ [[Shar]]
+# Ashur Assur ⇔ [[Shar]]  
 
 𒀭𒊹 Aššur  
 𒀭𒀸𒋩 Assur  
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
 Assyria Syria  
 
-𓇳 •šura хур xur Sarah 🌞 sun 
+𓇳 •šura хур xur Sarah 🌞 sun  
 
 𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒃻 𒋩 𒉻 šar Ašur [[Ashur]] 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
 
@@ -32,8 +32,8 @@ Aššūr
 
     Assur (political capital of Assyria from the XIV to the IX centuries BCE)  
 
-𒀀𒋛𒊒     a-si-ru Assyrer
-𒀀𒋛𒊒     captive, prisoner of war
+𒀀𒋛𒊒     a-si-ru Assyrer  
+𒀀𒋛𒊒     captive, prisoner of war  
 
 
 𒀀𒈾𒆪   𒁹𒀭  𒊹  𒆕 𒀀   𒈗  𒃲  𒈗  𒃩𒉡   𒈗  𒋙   𒈗 𒆳   𒀸𒋩𒆠  

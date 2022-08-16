@@ -6,7 +6,7 @@
 
 𓇋𓏲 𓇋𓈖 ⇔ even if when one ever  
 
-𓈖 wenn man (if) [Hittite man] 𓂋 
+𓈖 wenn man (if) [Hittite man] 𓂋  
 
 
 [[𒉕]] gen / gan / [[𒃶]]/[[𒃷]]? [[𒂷]] ga [[𒂵]] **given** ᵍwhen  

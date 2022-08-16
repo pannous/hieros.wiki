@@ -230,10 +230,10 @@ Despite cold hammering copper around the north american lakes as early as 5000BC
 astronomic-observatories (Turkey 6000BC?)  
 gnomon (sun-dial) 2300BC @ Taosi,Longshan  
 
-Greek Latecomers
-The oxen-driven plow and local bronze-working reached Helladic cultures only about 2650BC in Early Helladic II (EHII)!
-monumental architecture and fortifications, though first appeared 7000BC (?) spread in EHII.
-apsidal houses, terracotta anchors, shaft-hole hammer-axes, ritual tumuli, and intramural burials precede the EHIII
-Middle Helladic period (or MH), c. 2000 BC – c. 1550 BC, was a period of cultural retrogression,
+Greek Latecomers  
+The oxen-driven plow and local bronze-working reached Helladic cultures only about 2650BC in Early Helladic II (EHII)!  
+monumental architecture and fortifications, though first appeared 7000BC (?) spread in EHII.  
+apsidal houses, terracotta anchors, shaft-hole hammer-axes, ritual tumuli, and intramural burials precede the EHIII  
+Middle Helladic period (or MH), c. 2000 BC – c. 1550 BC, was a period of cultural retrogression,  
 
- four types of graves that are found at sites from the Middle Helladic period; pit graves, tholos graves, cist graves, and shaft graves. 
+ four types of graves that are found at sites from the Middle Helladic period; pit graves, tholos graves, cist graves, and shaft graves.  

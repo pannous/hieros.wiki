@@ -51,5 +51,5 @@ dare = dark night @ Hausa
 
 
 
-𒈦𒈾𒀭𒍝	párnanza house por𓉐manzana permanenz
-𒈦 𒈾𒀭𒍝 MAŠ nanza maison @ night
+𒈦𒈾𒀭𒍝	párnanza house por𓉐manzana permanenz  
+𒈦 𒈾𒀭𒍝 MAŠ nanza maison @ night  

@@ -2,4 +2,4 @@
 
 Early Phoenician seal, dedicated to goddess Kubaba by Matrunna, daughter of Aplahanda, 19th century BCE.  
 
-hebrew
+hebrew  

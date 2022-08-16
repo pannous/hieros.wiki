@@ -10,13 +10,13 @@ varg ⇔ [[𒌑]][[𒂠]][[𒊏]] ugira ([[dog]]!)
 Ingush: борз (borz)  
 भेड़िया (hi) bheṛiyā  
 Karachay-Balkar: бёрю (börü)  
-Bashkir: бүре (büre)
+Bashkir: бүре (büre)  
 Khakas: пӱӱр (püür)  
-Akkadian: 𒌨 𒁇𒊏 m (barbaru [UR.BAR.RA]) ‘outer dog’
+Akkadian: 𒌨 𒁇𒊏 m (barbaru [UR.BAR.RA]) ‘outer dog’  
 Akkadian: 𒁇𒁀𒊒 	bar-ba-ru wolf  
-Bats: ბჺორწ (bʿorc̣) barker
+Bats: ბჺორწ (bʿorc̣) barker  
 Punjabi: ਬਘਿਆੜ (pa) (baghiāṛ) ⇔ бага (bāgā) = [[FOX]]  
-Avar: бацӏ (bac̣)
+Avar: бацӏ (bac̣)  
 воўк (be) m (voŭk) ⇔ [[FOX]]  
 vilkas Welke (dog)  
 ورگ (vërg) ^^  
@@ -31,16 +31,16 @@ Gilaki: ورگ (varg) FOX
 Hungarian: farkas (hu) FOX  
 Latgalian: vylks FOX  
 Greek: λύκος lúkos "Licht"  
-PIE: *wĺ̥kʷos peculiar wĺ̥kʷ => wĺ̥p Welpe wolf
+PIE: *wĺ̥kʷos peculiar wĺ̥kʷ => wĺ̥p Welpe wolf  
 Luwian: 𒌑𒇷𒅁𒉌𒅖	/úlipnis/  
 Latin: lupus (la) ^^ / Läufer  
 Esperanto: lupo  
-Sumerian: 𒈜 LUB lupo
-Sumerian: 𒈜 LIK λύκος lúkos
+Sumerian: 𒈜 LUB lupo  
+Sumerian: 𒈜 LIK λύκος lúkos  
 Emilian: låuv m  
 狼 (láng) liang long ⇔ dragon  ⇔ 物 wu 狐狸 fù-lì wolf/foxl  
 
-[[𒈜]] KA5 [[fox]] / wolf
+[[𒈜]] KA5 [[fox]] / wolf  
 
 Chuvash: кашкӑр (kaškăr)  
 Oroqen: guykə  
@@ -49,28 +49,28 @@ Central Kurdish: گورگ (gurg) / gur gura : mountain?  δεῖρος (deîros)
 Turkmen: gurt, böri (tk), möjek  
 Turkish: kurt (tr), böri (tr) Bär?  
 
-# fox ~ [[dog]]
+# fox ⋍ [[dog]]  
 Itelmen: хывнэ (hyvne) Hyena Hühne Hündin (dog)  
 Kannada: ತೋಳ (kn) (tōḷa) Töle ⇔ Fox  
-Komi-Zyrian: кӧин (köin) Chien [[dog]]
+Komi-Zyrian: кӧин (köin) Chien [[dog]]  
 Koyraboro Senni: ganjihanŝi  
 
-ka5 kuon
+ka5 kuon  
 
-# wolf ~ Bär ?
+# wolf ⋍ Bär ?  
 wolf wolgh valgh varg борз borz  
 भेड़िया (hi) bheṛiyā бёрю (börü) пӱӱр (püür)  
 Ingush: борз (borz)  
 भेड़िया (hi) bheṛiyā  
 Karachay-Balkar: бёрю (börü)  
-Bashkir: бүре (büre)
+Bashkir: бүре (büre)  
 Khakas: пӱӱр (püür)  
-Akkadian: 𒌨 𒁇𒊏 m (barbaru [UR.BAR.RA]) ‘outer dog’
-Bats: ბჺორწ (bʿorc̣) barker
+Akkadian: 𒌨 𒁇𒊏 m (barbaru [UR.BAR.RA]) ‘outer dog’  
+Bats: ბჺორწ (bʿorc̣) barker  
 Bär بالو m (bālǔ) ⋍ bvlv ⋍ wolf  
 Alviri-Vidari: پورسوغ (pursuğ) = Bär  
 
-Hebrew: דבא c (debā, ܕܒܐ debo) = Bär ⋍ דאבא c (de’vā’) = Wolf "Dieb"
+Hebrew: דבא c (debā, ܕܒܐ debo) = Bär ⋍ דאבא c (de’vā’) = Wolf "Dieb"  
 Hebrew: דבא ድብ (dəb) debā دبّ m debb Depp/Doof  
 Arapaho: wox = Bär ⋍ Fox  
 та̄лл (tāll) = Bär ⋍ Fox  
@@ -78,15 +78,15 @@ Räuber = lion/fox ⋍ Bär
 Armenian: արջ (hy) (arǰ) ⋍ Arian=Lion ƒ <  
 Aromanian: ursâ f < ἄρκτος f (árktos) !  
 
-*wĺ̥kʷos <> Ulk <> lustige List [[fox]]
+*wĺ̥kʷos ⇔ Ulk ⇔ lustige List [[fox]]  
 
 𓋴 𓄜 𓃀 𓃤 Serbe Sterbe stirpa … ?  
 
 𓃢 𒁇𒁀𒊒 	bar-ba-ru ⇔ humbaba 𒄷𒉿𒉿 𒄷𒌝𒁀𒁀 Huwawa  ⇔ Bes 𓁲  
 
-# white, silver, gray
-*wĺ̥kʷos lykos "wolf" <> welk, light
+# white, silver, gray  
+*wĺ̥kʷos lykos "wolf" ⇔ welk, light  
 
-# greed, lunch & hunger
-𒅗𒌅𒊭𒁇𒁀𒊒 	ka-rur-tu ša bar-ba-ru
-𒅗𒌅𒊭𒁇𒁀𒊒 	hunger pangs
+# greed, lunch & hunger  
+𒅗𒌅𒊭𒁇𒁀𒊒 	ka-rur-tu ša bar-ba-ru  
+𒅗𒌅𒊭𒁇𒁀𒊒 	hunger pangs  

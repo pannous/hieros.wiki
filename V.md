@@ -3,13 +3,13 @@
 [𓐃](𓐃)  
 e < و vowel < whirl < •ghvrl < curl  
 
-νvυ The Aegean showed some pn -> vn -> v/n dialectic  ⲏ 
+νvυ The Aegean showed some pn ⇨ vn ⇨ v/n dialectic  ⲏ  
 
-𐁅	NWA never ¬ NO 𓂜 𐁅 nix 𐀛	 FIGS
-𐀛	nix / fix •nvig νικύλεον : figs
+𐁅	NWA never ¬ NO 𓂜 𐁅 nix 𐀛	 FIGS  
+𐀛	nix / fix •nvig νικύλεον : figs  
 
-𔖻 нила nila viele vier [[4]]
+𔖻 нила nila viele vier [[4]]  
 
-ϣⲏⲗ swell flow •schnell 
+ϣⲏⲗ swell flow •schnell  
 
-𓈖 𓏏 𓂋 𓏯 𓅭 nvul[[tier]] 1. נשר nesher 2. vulture
+𓈖 𓏏 𓂋 𓏯 𓅭 nvul[[tier]] 1. נשר nesher 2. vulture  

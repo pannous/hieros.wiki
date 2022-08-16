@@ -4,7 +4,7 @@ u did not exist as pure letter for a long time but instead developed from syllab
 
 ù 𒅇 < pro… with?  
 
-ṷ =: w
+ṷ =: w  
 
 phone|sign|meaning  
 --|------|--------  
@@ -15,7 +15,7 @@ U2	| [[𒌑]] | ú 1. we/I 我的 wode 2. wood 3. weed 4. food 5. with/v'et 𒌋
 U4	| [[𒌓]] | Uhr  
 U5	| [[𒄷𒋛]] | Uhu  
 U6	| [[𒅆𒂍]] | see(sic)  
-U8	| [[𒇇]] | ewe u3-wi
+U8	| [[𒇇]] | ewe u3-wi  
 U11	| [[𒄷]] | Uhu  
 U18	| [[𒍇]] | [Ur](kur)  
 U19	| [[𒌷]] | [Ur](kur)  

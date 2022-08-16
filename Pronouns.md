@@ -12,7 +12,7 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si 𓋴𓏮, 𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
 1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏥 nu 		|nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu  
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏥 tn𓏥 		|ton,thine, [[𒆪]][[𒉡]] τιμή … 𐌅𐌍  
-3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏥 sn𓏥 		|𐌄𐌉𐌍,semn⋍them (their)  [𐌄](ε)
+3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏥 sn𓏥 		|𐌄𐌉𐌍,semn⋍them (their)  [𐌄](ε)  
 
 3rd neutrum 𓋴𓏏 cet [[that]]  
 
@@ -159,4 +159,4 @@ Hungarian ego:
         írjak (“I should write”)  
 
 
-See [[Gender]]  𓄿 𓅱 𓅮 𓅭 𓅬 and [[article]]s        
+See [[Gender]]  𓄿 𓅱 𓅮 𓅭 𓅬 and [[article]]s  

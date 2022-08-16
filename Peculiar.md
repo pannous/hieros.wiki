@@ -1,8 +1,8 @@
-# Peculiar
+# Peculiar  
 
 PIE had a peculiar yet almost ubiquitous [[sound-change]] between  
 
-K < q:=kʷ > P
+K < q:=kʷ > P  
 
 CP cinque penj [[5]]  
 [[𒄿]]  
@@ -16,13 +16,13 @@ QV quod > what OK
 ч ⋍ 4 quattro [[θ]]ετρα / four  
 
 
-#confusion between K/P often lead to ø deletion
-𒄿 "I"
-𒄿 •kwiᵒⁿ
-𒄿 quint/pent [[5]]
+#confusion between K/P often lead to ø deletion  
+𒄿 "I"  
+𒄿 •kwiᵒⁿ  
+𒄿 quint/pent [[5]]  
 
-𒄿𒋾 ʷi-ti /īti, īdi/ wade walk <> evade
-𒄿𒋾 ᶢi-ti /īti, īdi/ goeth "to go"	 vs come			
+𒄿𒋾 ʷi-ti /īti, īdi/ wade walk ⇔ evade  
+𒄿𒋾 ᶢi-ti /īti, īdi/ goeth "to go"	 vs come  
 
 𒄿 pent => 𒄿𒋫𒋾 plant phyte pi-ta-ti (eat potato;)  
 𒄿 bander 𓊹𓇼 > 𓇋  
@@ -35,16 +35,16 @@ QV quod > what OK
 
 [[𒄑]]𒉈𒂵𒈩 Bilgameš Bil2-ga-meš3 𒄑𒂆𒈦 Gilgameš  
 
-# Great Examples
-## wolf 
-Greek: λύκος lúkos "Licht" wolf 
-PIE: *wĺ̥kʷos peculiar wĺ̥kʷ => wĺ̥p Welpe wolf
-Luwian: 𒌑𒇷𒅁𒉌𒅖	/úlipnis/ wolf 
-Latin: lupus wolf 
-Sumerian: 𒈜 LUB lupo wolf 
-Sumerian: 𒈜 LIK λύκος lúkos wolf 
+# Great Examples  
+## wolf  
+Greek: λύκος lúkos "Licht" wolf  
+PIE: *wĺ̥kʷos peculiar wĺ̥kʷ => wĺ̥p Welpe wolf  
+Luwian: 𒌑𒇷𒅁𒉌𒅖	/úlipnis/ wolf  
+Latin: lupus wolf  
+Sumerian: 𒈜 LUB lupo wolf  
+Sumerian: 𒈜 LIK λύκος lúkos wolf  
 
 
 
-The variation of the initial consonant between 
-Θ (Th) and Φ (Ph) in different dialects is the reason for reconstructing a labiovelar *kʷʰ. 
+The variation of the initial consonant between  
+Θ (Th) and Φ (Ph) in different dialects is the reason for reconstructing a labiovelar *kʷʰ.  

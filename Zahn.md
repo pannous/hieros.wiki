@@ -9,6 +9,6 @@
 [[𐎘]] THANNA  
 [[牙]] ngà ⇔ 𒃸 GÁN  
 
-# ivory 𓄑 𓃰
+# ivory 𓄑 𓃰  
 象牙	siōng-ngà  
 𓋁 𓃀 𓅱 𓈓 𓌟 ivory  

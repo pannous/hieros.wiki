@@ -1,6 +1,6 @@
 𓏠 ⲙⲏϣ Menge  
 𓏠 [Numbers](Numbers) have a strong [𓏶](𓏶) M/N/BR component  
-𓏠 𓈖 𓃒
+𓏠 𓈖 𓃒  
 
 ⲙⲁⲗⲗⲟⲛ more… ⇔ ameliorate  
 mostly M+N Mengen:  
@@ -18,7 +18,7 @@ mostly M+N Mengen:
 𒈨𒌍 MEŠ 𒎌 much Mehrzahl many Einige 𒃻𒅆 NÍG  
 𒅓 IMIN [[7]] 𒄿𒈫 5+2  
 
-few мæнги mængi мæнкъæй mænk’æj
+few мæнги mængi мæнкъæй mænk’æj  
 
 
 0 [𓅓](𓅓) [𓅱](𓅱) manu@celtic [𓂜](𓂜) empty hand  

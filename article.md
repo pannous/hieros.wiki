@@ -1,6 +1,6 @@
 Explicit articles in the egyptian language are a late invention and are represented by:  
 
-See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
+See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬  
 
 𓇑 [[nam]] nämlicher 那 [[𒉈]] Nekheb 𓇑 𓃀 𓏌 𓊖  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
@@ -21,7 +21,7 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 [[𓅮]] of [[who]] which  
 𓃀𓍢𓇩 [[bu]] what wer 𓃀𓍢 being- -पनि / भाव bhāva  
-𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho- (that), Hittite, Palaic apa-] <> epi?
+𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho- (that), Hittite, Palaic apa-] ⇔ epi?  
 𓊪 𓅮 𓄿 | (demon. and def. art.) this, the | whoδer : wessen welcher / what was der the  
 𓊪 𓅮 𓄿 | (demon. and def. art.) this, the | whoaer : whoa, wer, where, qua, que? /  
 𓊪 𓅮 𓄿 |  'past tense' marker | whoair ➙ WERE! EN++ /  
@@ -52,7 +52,7 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 ⲟ    def. art. m. in greek words only  
 ⲟⲩ-      indefinite article; a  
 
-## article 𓊪 𓅮 𓄿 pha > α ⋍ 𒀀 > ⲟⲩ > AL ال> a' …  ⇔
+## article 𓊪 𓅮 𓄿 pha > α ⋍ 𒀀 > ⲟⲩ > AL ال> a' …  ⇔  
 
 𒀀𒃵𒈬 	a-gam-mu •al-gaamu  
 𒀀𒃵𒈬 	lagoon  
@@ -60,7 +60,7 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 𒀀𒍪𒉿𒊒 	a-zu-pi-ru  !  
 𒀀𒍪𒉿𒊒 	saffron  
 
-# bound article 𒇷 LA LE LI
+# bound article 𒇷 LA LE LI  
 𒇷𒄫𒌅 	li-piš-tu 					le “Pisser” 𒄿𒊭𒊒 	ᵖi-ša-ru 	“penis”  
 𒇷𒊭𒉡 li-ša-nu ልሳን ləsān 		la šanu < 𓊃 𓈖 𓎡 𓄓 {die} Zunge  
 𒇷𒈬 	li-mu 	 limu 				la mille 1000	thousand  

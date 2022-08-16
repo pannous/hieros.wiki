@@ -1,7 +1,7 @@
 [[𓌢]] son ⋍ [[Zahn]] [in sumerian](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
 son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son  
 
-[[𒌉]] DUMU 𓌢 twidomu tideimi- (a son) @ Luwian
+[[𒌉]] DUMU 𓌢 twidomu tideimi- (a son) @ Luwian  
 
 
 𓅭𓇳 sœur 𒈬𒊒 seḫ-ru swésōr Geschwist  

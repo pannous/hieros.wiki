@@ -1,6 +1,6 @@
-𐀅 da dagger 𔘙 
+𐀅 da dagger 𔘙  
 
-# “fist” 𓆑 𓐍 𓂝 [[𓂬]]
+# “fist” 𓆑 𓐍 𓂝 [[𓂬]]  
 
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | pugnale √pūgnus “[[fist]]” poniard punhal  +++?  
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | bodež бодеж pistoda ⇔ fist  
@@ -12,12 +12,12 @@
 𓃀 𓅡 𓎼 𓇓 𓏲 𓇮   | dagger | big? бодеж [[sword]] 𓇓 𓏲 𓏚 !  
 𓃀 𓅡 𓎼 𓇓 𓏲 𓇮   | dagger | kopáč “digger” reverse  
 
-# sword as possible component
+# sword as possible component  
 𓇓 𓏲 𓇮  
 𓇓 𓏲 𓈔  
 𓇓 𓅱 𓌑  
 
-# dagger
+# dagger  
 
 𓂧 𓋴 𓌪 | knife | dagger Degen dague dāo 刀 thikë dācus @ Dacian? older! ([[𓋴]] as in girafe) ⇔ [[dash]]  
 
@@ -78,7 +78,7 @@ T35 𓌱   knif    mess    'butcher''s knife'
 
 dagger ⇔ 𓈔 Keil?  
 
-# 𓇮 dirk > dagger
+# 𓇮 dirk > dagger  
 
    thorn, spine   𓋴  𓂋  𓏏  𓇮  
 sarit > שית shayit  
@@ -88,7 +88,7 @@ sarit ⇔ šastrī
 𓋴 𓆑 𓏏 𓌪 | knife | SNT,CVT,SVK,CVK SAX сэ     seax šastrī! savik סַכִּין scian@Irish skin sowu@Paraguay  
 𓋴 𓆑 𓏏 𓌪 | knife | Schnitt,knaiv…++ Sachsen سِكِّين sikkīn⇔sickle^^ चाक़ू CVT>couteau cãtsut 𓋴𓆑 Sensen  
 
-# stechen stick (s)Tick
+# stechen stick (s)Tick  
     *(s)tig-yé-ti (ye-present)[2]  
         Proto-Hellenic: *stiďďō  
             Ancient Greek: στίζω (stízō)  
@@ -144,9 +144,9 @@ Irish: dochar = harm
 Kush: dagaal = fight  
 
 
-# dig stick
+# dig stick  
 
 թիակ tʿiak 铁锹 tiěqiāo “shovel”  
 
-# digit
+# digit  
 𓂭 𓂷  

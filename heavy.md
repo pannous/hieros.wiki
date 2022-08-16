@@ -1,6 +1,6 @@
 see [[dense]]  
 
-𒋗𒉿𒀀𒊒𒍑		 /suwārus/ schwer "heavy"		
+𒋗𒉿𒀀𒊒𒍑		 /suwārus/ schwer "heavy"  
 
 ⲃⲁⲣⲟⲥ 	 🇬🇷 weight, burden, load, heaviness  
 βαρύς barús [[bear]] 𓃀 burden 𓏎 bring 𓊄 𓃀 𓏏 𓏛 | burden [[port]] 𓉐  
@@ -11,7 +11,7 @@ see [[dense]]
 
 ˢbear => schwer  
 
-# metal bars
+# metal bars  
 𒀀 𒁀 𒀸   |	a-ba-rum | lead | ⇔ barium √bary heavy ⇔ plumbum  
 [[𒆬]][[𒌓]] •KÙBAR ብሩር bərur SilBer  
 𒄖𒁀𒊒 	gu-ba-ru  (copper) bar, (metal) bar, ingot  

@@ -1,4 +1,4 @@
-[[𐁄]] DWO dad  دادور dâdvar դատավոր datavor dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ
+[[𐁄]] DWO dad  دادور dâdvar դատավոր datavor dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  
 
 domus : house  
 dom : [[DON]] (river)lord  
@@ -9,7 +9,7 @@ dom : [[DON]] *dʰóh₁mos put
 
 DOM ⋍ DON : Lord  
 
-𐁄	DWO
+𐁄	DWO  
 
 DOM doom deem “judge”[[ment]] думать dúmat 𐌳𐍉𐌼𐍃 dums dōms 𐌳𐍉𐌼𐌾𐌰𐌽 dumɕen dōme  
 
@@ -27,7 +27,7 @@ DON => deen / DEEM / DOOM
 
 𐎏𐎐 /d-n/ "judgment, case, sentence" [[DOOM]],[[deem]],[[deen]],[[don]] **𐌳𐍉𐌼**𐌾𐌰𐌽  
 
-"Judge"
+"Judge"  
 Akkadian: 𒁕𒀀𒀀𒉡𒌝 m (dayyānum)  
 Arabic: (indefinite) قَاضٍ m (qāḍin)  
 Armenian: դատավոր (hy) (datavor) ⇔ datum !?  

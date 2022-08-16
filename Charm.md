@@ -1,4 +1,4 @@
-# CHARM хъарм qarm
+# CHARM хъарм qarm  
 
 [𓎃](𓎃)  
 [[𓊮]] | be warm, hot, have fever, become feverish |  

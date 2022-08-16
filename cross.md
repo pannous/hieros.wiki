@@ -1,16 +1,16 @@
-# cross
+# cross  
 
-[[𓏴]] 
-[[𓏵]] 
-[[𓏶]] 
-[[𓐍]]
+[[𓏴]]  
+[[𓏵]]  
+[[𓏶]]  
+[[𓐍]]  
 [[𓊖]]  
-𔕝
+𔕝  
 
-𔕇 𔕈 𔕆 𐘾 𐀏 KA 𐊨 Q 
+𔕇 𔕈 𔕆 𐘾 𐀏 KA 𐊨 Q  
 
 
-𐠀 #A astra 𒀭 #an stern < 𐘥 #KEʳⁿ 𐘥 KEʳˢ cross
+𐠀 #A astra 𒀭 #an stern < 𐘥 #KEʳⁿ 𐘥 KEʳˢ cross  
 
 [[𒆜]] כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  
 [[𓐩]]  

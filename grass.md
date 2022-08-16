@@ -1,4 +1,4 @@
-# grass
+# grass  
 
 𒃻 [[𓆰]] GAR [[grass]] ⇔ gerste 𓌽 ঘাস ghaś gesh حَشِيش ḥašīš hashish  
 
@@ -11,7 +11,7 @@
 
 [[𓍲]]𓈖𓏌𓏲𓁸		grass	tṛ́ṇa χλόη ⇔ turn𓍲 grains!? 𓍱corn𓍱𓏤𓌽𓏥 greens  
 𓍲 𓈖 𓏌 𓏲 𓁸		grass	tṛ́ṇa! трева́ trevá трава́ travá (wegen 𓈖𓏌 river)  
-𓍲 𓈖 𓏌 𓏲 𓁸		grass	турун! тикше thresh  𒌑𒇷𒀀𒊬 dīšu ⇔ dresch 
+𓍲 𓈖 𓏌 𓏲 𓁸		grass	турун! тикше thresh  𒌑𒇷𒀀𒊬 dīšu ⇔ dresch  
 𓍲 𓈖 𓏌 𓏲 𓁸		hair  τρίχα trí[[χ]]a 𐍄𐌰𐌲𐌻 tagl> tolle ⇔ tragen  
 𓍲 𓈖 𓏌 𓏲 𓁸		hair, grass	Schnüren  
 𓍲 𓈖 𓏮 𓁸 𓏥		hair, grass	σχοινίον=cord,robe Schnitt shairen char / chaors / 𓍲grass  
@@ -23,7 +23,7 @@
 
 Akkadian:  
 
-𒌑𒇷𒀀𒊬 dīšu ⇔ dresch турун thresh tṛ́ṇa 𓍲𓈖𓏌𓏲𓁸 тикше 
+𒌑𒇷𒀀𒊬 dīšu ⇔ dresch турун thresh tṛ́ṇa 𓍲𓈖𓏌𓏲𓁸 тикше  
 
 𒉺𒁺 	pa-du padure pasture  
 𒉺𒁺 	a grass, imprison, to confine  

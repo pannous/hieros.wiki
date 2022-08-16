@@ -78,14 +78,14 @@ See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 �
 
 𒆹𒆪𒆪 	suk-ku-ku® | deaf | sağır  doubling ⇔ [[silence]]  
 
-𒄰𒄰𒈠𒌅  kam-kam-ma-tu "ring" √krumm doubling
+𒄰𒄰𒈠𒌅  kam-kam-ma-tu "ring" √krumm doubling  
 
-𒈝𒋛𒊒 	ḫum'si-ru •kumā' 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 | shrew | <> Hamster Tier <> 鼠 tshr  щур ščur
+𒈝𒋛𒊒 	ḫum'si-ru •kumā' 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 | shrew | ⇔ Hamster Tier ⇔ 鼠 tshr  щур ščur  
 
-# Luwian orthography
+# Luwian orthography  
 
-https://en.wikipedia.org/wiki/Luwian_language#Cuneiform_Luwian
+https://en.wikipedia.org/wiki/Luwian_language#Cuneiform_Luwian  
 
-Compared to cuneiform Hittite, logograms are rare. Instead, most writing is done with the syllabic characters. A striking feature is the consistent use of 'full-writing' to indicate long vowels, even at the beginning of words. In this system a long vowel is indicated by writing it twice. For example, īdi "he goes" is written i-i-ti rather than i-ti, and ānda "in" is written a-an-ta rather than an-ta.
-This could also be interpreted as double use of a sign similar to hebrew v/u :
-i-i-ti wāte waten "walk"
+Compared to cuneiform Hittite, logograms are rare. Instead, most writing is done with the syllabic characters. A striking feature is the consistent use of 'full-writing' to indicate long vowels, even at the beginning of words. In this system a long vowel is indicated by writing it twice. For example, īdi "he goes" is written i-i-ti rather than i-ti, and ānda "in" is written a-an-ta rather than an-ta.  
+This could also be interpreted as double use of a sign similar to hebrew v/u :  
+i-i-ti wāte waten "walk"  

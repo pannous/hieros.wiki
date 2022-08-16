@@ -7,21 +7,21 @@ It was of outmost importance to Indo-**Ger**manic pioneers.
 [[𓏴]] cross [[𒉽]] KUR₂ [[χ]]  ⇔ γροθ ⇔ [[Kreis]] [[𓐍]] [[kur]] [[𓊖]] !  
 
 𐊨 CARIAN LETTER Q  
-𐘾 𐀏 LINEAR-A/B SYLLABLE KA 𔕆 𔕇 𔕈 𐙝 𐙟
-𐘿 𐀤 LINEAR-A/B SYLLABLE QE [[3]]/[[4]]
+𐘾 𐀏 LINEAR-A/B SYLLABLE KA 𔕆 𔕇 𔕈 𐙝 𐙟  
+𐘿 𐀤 LINEAR-A/B SYLLABLE QE [[3]]/[[4]]  
 
-𐘾 Ka 𐤈 Ṭa < CA
+𐘾 Ka 𐤈 Ṭa < CA  
 
 𒉽 Akkadian KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 𑀓 BRAHMI LETTER KA = 4 (quarte)  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
 [[𒄯]] Ḫar Ḫur UR [[𓊖]] 𒄯𒊒  ḫur-ru hole < Kuhle < KUR  
 [[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú  
-[[𔗜]] ku® 𓏓 
+[[𔗜]] ku® 𓏓  
 [[𒆸]] [GUR]⁴(gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
 [[𒄥]] GUR⁴  
 [[𒆳]] KUR 𓊖 𒉽 KUR₂  
-[[𐘥]] KE 
+[[𐘥]] KE  
 [[𒄫]] KIR⁴  
 
 The central meanings of KUR were:  
@@ -399,3 +399,6 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 
 𒆠𒊒  ki-ru court  orchard, (fruit) plantation  
 𒆠𒊒  ki-ru kiln کوره kure քուրա kʿura քուրայ kʿuray горн gorn kohó horno caldera “kiln” ⇔ cairn ⇔ cook  
+
+𓊖 "shield" kurša@Hittite  
+𓊖 "Heer" kuršašša- (military) @ Luwian  

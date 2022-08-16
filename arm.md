@@ -16,6 +16,7 @@
 [[𓂢]] [[𒆏]] 2. GÚB ע grab 𓎼𓄿𓃀𓂢 [[𒆏]]𒁍 kappu carpe 𓎼𓄿𓃀𓂢 [[grab]] right arm [[TU]]  <?> 𓎼𓂋𓍅𓏛  
 [[𓂟]] [[manu]] 𓏠𓈖𓇋𓄿𓂢 a part of the arm [𓂜](𓂜) μάρη márē = arm  
 [[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]] ע  
+[[𓂤]] ?  
 
 𒆏 Left ⇔ Right 𒀉 𒍠 𒈩𒌅 	rit-tu •right hand  
 𒆷 LA ⇔ RA 𒂆 𒊏 𒋃  

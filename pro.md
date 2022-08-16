@@ -1,11 +1,11 @@
-# pro
+# pro  
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  
 
-ρρρ pϱσ pros ~ plus + [[ρ]]
+ρρρ pϱσ pros ⋍ plus + [[ρ]]  
 
-𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro erst 𐘎 ZO super
+𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro erst 𐘎 ZO super  
 
 [[𓏤]] 1st [[𒀸]] [[aš]]  vs [[𓌡]] [𓌠](𓌠) (har)poone > one [[𓌠]] bone [𓄹](𓄹) vs 𓌟 [𓇑](𓇑)[[𓇓]][[𓇔]]  
 [[𓏤]] erst < first < bereshid בראשית > proto  
@@ -14,14 +14,14 @@ Excessive prefix in myriad similar forms and meanings:
 𓏅 5th #xnt quint count cans  
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd  
 
-[[𓁶]] 𓊪 [[𓁷]] buru “head” @ Basque
+[[𓁶]] 𓊪 [[𓁷]] buru “head” @ Basque  
 
 𓂋 ⲣⲱ⳼ ⲣⲟ rō < ⲧⲁⲡⲣⲟ tapro! ⲑⲣⲱϥ?  [[pro]] [[proto]] Fresse [[ratio]] ⇔ le'pa 𓊪 [[𓂎]] [[𓂏]]  
 
 PU  𒊒 𓂋 pà  
 RUᵇ 𒊒 𓂋 RUⁿ rund [[𓅱]] RU[[™]] rotaᵐ  
 
-# PRO as verb !
+# PRO as verb !  
 amīcōs parāre ― befriend ⇔  pariō “to produce” and properus “ready”  
 PIE *per- “produce, procure, bring forward, bring forth” prepare provide furnish comparo apparō purpose  
 

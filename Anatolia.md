@@ -1,10 +1,10 @@
-Anatolian languages were 
-Hattian (non IE?), Hittite and Luwian, Lydian, Lycian and Palaic 
-written in (Akkadian) cuneiform and [[Anatolian]] hieroglyphs.
+Anatolian languages were  
+Hattian (non IE?), Hittite and Luwian, Lydian, Lycian and Palaic  
+written in (Akkadian) cuneiform and [[Anatolian]] hieroglyphs.  
 
 The Anatolian neolithic is dominated by [Catal Hoyuk](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk) (cutlery Hügel)  
 
-Most important the Anatolian Early European Farmers [[EEF]] were replaced by a 50% Caucasian [[CHG]] influx at the beginning(!) of the copper age, leaving the European perifery in an old state. This was even before the rise of the Hittites. This admixture did NOT change until the Iron Age, at least given the limited DNA in existance. One big problem is that the Hittite elite burned their dead leaving no DNA traces. A steppe influx would still leave a mark on Hattian peasants/vassals! If this observation holds, Hittites were CHG not Steppe, meaning [[Yamnaya]] was secondary in the spread of PIE. 
+Most important the Anatolian Early European Farmers [[EEF]] were replaced by a 50% Caucasian [[CHG]] influx at the beginning(!) of the copper age, leaving the European perifery in an old state. This was even before the rise of the Hittites. This admixture did NOT change until the Iron Age, at least given the limited DNA in existance. One big problem is that the Hittite elite burned their dead leaving no DNA traces. A steppe influx would still leave a mark on Hattian peasants/vassals! If this observation holds, Hittites were CHG not Steppe, meaning [[Yamnaya]] was secondary in the spread of PIE.  
 
 The mural wall iconography is focused on hunting scenes but the main staple were domesticated sheep.  
 

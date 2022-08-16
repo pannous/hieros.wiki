@@ -1,11 +1,11 @@
-# gero
+# gero  
 
 hier hiero < gero ⋍ grey gray  
 
 𓎡 𓎛 𓎡 𓎛 [[𓀗]] | old | ghiero : gero γέρων Greis  
 𓎡 𓎛 𓎡 𓎛 [[𓀘]] | become old | GERO [[duplication]] ⇔ gebrechlich Krücke  
 
-𓊃 𓇋 𓀀  sir <> senior зæронд zærond [[old]]
+𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]]  
 
 𓏏 𓈖 𓇋 [[𓀘]] | grow old | > [[senior]]  
 

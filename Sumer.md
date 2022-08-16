@@ -13,10 +13,10 @@ micro semantic:
 𓌢 𓎼 𓂋 𓈉  S'neger [[𓆙]] [[𓆚]] [[𓆘]] [[𓋵]] ϩⲟϥ snoq snake  
 𓌢 𓎼 𓂋 𓈉  [Tigris](Tiger) [[𒄑]][[𒂞]]  
 
-Ger component Explicit spelling: 𓌨 𓂋 / 𓊖 / 𓂚 𓄿 ˁḥȝ guerre "war" , also with 𓌪 / 𓂡 as determinatant
-𓐠 𓏤 𓈖 𓏥 𓎼 𓂋 𓏤 𓈉 | (locality) Babylonia | Sinegar Sinear Sumer Sumger Sunger Suni𓊖 Bengali!
+Ger component Explicit spelling: 𓌨 𓂋 / 𓊖 / 𓂚 𓄿 ˁḥȝ guerre "war" , also with 𓌪 / 𓂡 as determinatant  
+𓐠 𓏤 𓈖 𓏥 𓎼 𓂋 𓏤 𓈉 | (locality) Babylonia | Sinegar Sinear Sumer Sumger Sunger Suni𓊖 Bengali!  
 
-𓌨 𓂋 𓂚 𓄿 𓊖 | Babylon | Kar… Gar… 𓊖
+𓌨 𓂋 𓂚 𓄿 𓊖 | Babylon | Kar… Gar… 𓊖  
 
 [[𒄑]] [[𒋗]][[𒌫]][[𒌋𒌋]]  ŠU.ÚR.[MÌN](2) = Euphrates ⇔ Sumer ?  
 

@@ -12,7 +12,7 @@
 [[𓄂]] head ⇔ heart  
 [[𓁷]] hr(s)  
 
-[[𐀪]] in 𐀪-𐀍	ri-jo	rasi (Swahili)  رَأْس raʾs	cape [[raš]] 
+[[𐀪]] in 𐀪-𐀍	ri-jo	rasi (Swahili)  رَأْس raʾs	cape [[raš]]  
 
 
 [[𓌘]] ⋍ 𓂋 𓍿 𓀀 [[human]] race raš 𐀪 人 ris recruits  

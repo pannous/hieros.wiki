@@ -1,17 +1,43 @@
-consonant corrupted into [silent](silent) semi-vowel γ ⇨ gj ⇨ y j ⇨ i  …  
-ע ⋍ γ[y](y) had original reading gy dj dg gs  
-similar to  
-ε < Σ soft lost s>h>i  sind>hindi>India  
+[[alphabet-change]]  
 
-grypsilon pharyngal ꜥ Ꜥ ʿ ?  
+Y ≠ Υ ≠ Ⲩ ≠ 𐘞 !  
+
+Even though the same sign, all have different phonetic values, in a series of corruption and adoption:  
+
+υ consonant corrupted into [silent](silent) (semi)vowel γ ⇨ gj ⇨ y j ⇨ i  …  
+
+Y had strong affinities with G and R, so what were its original phonetic values?  
+
+Υ ˠypsilon ˠ velar γ   ?  
+Υ gˤpsilon pharyngal ˤ ħ ?  
+Υ gḫrypsilon laryngeal h₁ h₂ h₃ ꜥ Ꜥ ʿ ?  
+Υ secondary articulation?  
+
+The y question is strongly related to the ע ⋍ غ question.  
+The y question is strongly related to the epsilon question.  
+
+Gaza was written as עזה and is today mispronounced as עַזָּה 'áza.  
+
+Υ may have been adapted as gḫy ghy ǧy dj dg gs ע ⋍ γ[y](y)  
+
+The [[alphabet-change]] change ypsilon is similar to the the phonetic corrosion of [[epsilon]].  
+As the greek grammarian observed both turned from silent(soft) to silent(inaudible).  
+
+ε < Σ soft lost s>h>i  Sind>Hindi>India  
 
 Ⲩ γ/r GRᶴ > GURᶴ > YUR > UR > U (coptic)  
 
-ЧⲦⲞⲞⲨ qVtour coptic  
+KḪ ⋍ R component  
+𐌙  KHE ⋍ 𐘙 RE ⋍ 𐀩 re  
+
+ЧⲦⲞⲞⲨ •qvtour coptic   [[Ч]]  
 четꙑре četyre Slavonic  
 ЧⲦⲞⲞⲨ vadou® 𐍆𐌹𐌳𐍅𐍉𐍂 fiduor f'our four ⇔ viertel  
-𓆑𓂧𓅱 *v.d.wʳⁿ* Egyptian, probably close to coptic  
+𓆑𓂧𓅱 •ᶜv.d.wʳⁿ Egyptian, probably close to coptic  
 
 
-eve-silon
-𐘞 𐘠 𔑘 #woman oval eve 
+eve-silon  
+𐘞 𐘠 𔑘 #woman oval eve  
+
+
+𐌙  KHE << ψ ʿpsi Kḫypsilon ע γ  

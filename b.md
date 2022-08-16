@@ -5,7 +5,7 @@
 [[𒁀]] ba    :  break [[who]]  
 [[𒁉]] bé=bi :  beer  
 [[𒉺]] bá=PA :  páttar feather [[𓇋]] 𒁁𒋻  
-[[𒉈]] bí₂=NE :   pyro paḫḫur 𒉺𒀪𒄯 fire BI2 	
+[[𒉈]] bí₂=NE :   pyro paḫḫur 𒉺𒀪𒄯 fire BI2  
 [[𒉿]] bì=PI :  W uðn [[𓄔]] wisdom 𓇋 𓂧 𓈖 [[𓄔]] 𐍅𐌰𐌻𐌳𐌰𐌽 walten  
 [[𒁍]] bu    :  pull  
 [[𒆜]] bú    :  path  
@@ -16,7 +16,7 @@
 
 AE | [[𒀀]] | Eau, aqva, ab  
 
-𐠡 po 𐘊 PO 𐀡 po 𐤐 pe •Pfote! position?
+𐠡 po 𐘊 PO 𐀡 po 𐤐 pe •Pfote! position?  
 
 [[𒀖]] AB apis a'bull  
 [[𒀊]] AB abbe < papa [[𒍪]][[𒀊]] abyss  
@@ -29,7 +29,7 @@ AE | [[𒀀]] | Eau, aqva, ab
 [[𒆍]] Bab Port ⇔ Beith [[𒂍]] bītu, bētu, biti Beith Baut 𓊅𓉧 𓃀𓇋𓇋𓏏𓉐𓏪 Bett bed (house)  
 [[𒂦]] BAD [[𓊅]] Baut battlements < 𒔁  
 
-yi syllabary:  1974 by the local Chinese government --
+yi syllabary:  1974 by the local Chinese government --  
 ꀮ bu  
 ꁐ pyt  
 ꁕ pyr  

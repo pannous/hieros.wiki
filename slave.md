@@ -8,7 +8,7 @@ Since everyone is affected, one should not dismiss such connections due to polit
 
 Often these words are also related to sex workers, man and women, boys and girls  
 
-Arier orja  “slave” probably from *áryas “Aryan” ori уре ure вар var ⇔ whore अरि ari enemy
+Arier orja  “slave” probably from *áryas “Aryan” ori уре ure вар var ⇔ whore अरि ari enemy  
 Andro ἀνδράποδον andrápodon "human [feet](servant)" 𓃀 𓎛 𓏮 𓂡  нево́ля nevólja  
 Andere ἀνδράποδον andrápodon [Unter](nieder)tan 𓈖𓆓 𓀀 𓁐 𓏏 serf, serfs, underling  √[[nieder]]𓏏 ⇔  
 Asians 𓃘 asiamar [[𒀲]]𒋙 Imerišú asin 𓃘 ass 𓋫𓍿𓏏𓈉 Asiatics 𓉻𓂝𓅓𓌙𓀏  

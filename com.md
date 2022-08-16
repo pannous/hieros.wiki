@@ -24,7 +24,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 𓆓 𓅓 𓋬 𓂧 𓏛 | unite | Djym > Sym !  
 𓎸 𓅓 𓏛 | be united | •jugum  
 
-[[𔐟]]
+[[𔐟]]  
 
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]] con-amigo… com-[[sophie]]r  

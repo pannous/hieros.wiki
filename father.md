@@ -7,14 +7,14 @@
 𓇋 𓏏 𓆑 𓀀 | father | aita vatta @ [[basque]] ⇔ Alter, Eltern  
 
 
-𒋫𒀀𒋾𒅖		/tātis/ dad, father	@ Luwian	
+𒋫𒀀𒋾𒅖		/tātis/ dad, father	@ Luwian  
 
 
 The f component was consistently 'lost' amongst many branches of the alphabet:  
 
 𓊪 𓏏 𓇯 𓀭 Ptah > दिवि ftvi > [[ि]] divi [[deus]] sky  
 
-# [[𓅷]] der Puter π [[𓅂]]
+# [[𓅷]] der Puter π [[𓅂]]  
 
 𒀜 𒁕 𒀸 [v]ad-da-aš father ἄττα (átta), Gothic 𐌰𐍄𐍄𐌰  
 𒀜𒁕𒍪 [v]ad-da-zu father petrus 𐌰𐍄𐍄𐌰 Peterson  
@@ -37,4 +37,4 @@ I am your father.
 
 enemy  
 
-fat
+fat  

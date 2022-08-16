@@ -25,7 +25,7 @@
 𓄣𓏤 mind > Mut mood  
 
 
-# [[manner]]
+# [[manner]]  
 Latin suffix -menta in collective nouns like armenta “herd, flock”. Latin -menta is from Proto-Indo-European *-mn̥teh₂ (*-mn̥ + *-teh₂).[1]  
 
 instrument, medium, or result of; e.g. monumentum  
@@ -34,12 +34,12 @@ instrument, medium, or result of; e.g. monumentum
 
 -მენდს -mɛnds rare verb suffix -(in-the-)manner  
 
-[[𓀀]] man https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/-mn%CC%A5 <> -μᾰ [[ma]]
-*-mḗn (< **-mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).
-*-mō (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).
+[[𓀀]] man https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/-mn%CC%A5 ⇔ -μᾰ [[ma]]  
+*-mḗn (< **-mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).  
+*-mō (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
 
 
-### 𓄣𓏤 heart.ek > -artig (adjective suffix)
+### 𓄣𓏤 heart.ek > -artig (adjective suffix)  
 𓃾𓄣𓏤 bosartig vs vache[[ment]]  
 
 𓏠 𓏌 𓏌 𓏌 monument  

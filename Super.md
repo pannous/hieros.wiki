@@ -1,5 +1,7 @@
 [Kur](kur) G-B-R > C-P-R Super roots  
 
+šarri, šarra (above, up) sûr < super 1400BC OR [[alpha]] orthograpyh intact!  
+
 [[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-  
 
 # 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob  

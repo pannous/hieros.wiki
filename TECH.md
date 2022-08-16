@@ -1,4 +1,4 @@
-# TECH
+# TECH  
 
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
 
@@ -15,7 +15,7 @@
 𓋴 𓍿 𓍬 | weave, spin (yarn) | sző@Hungarian  
 𓋴 𓍿 𓍬 | weave, spin (yarn) | ⇔ ^^skip 𓋴 𓍿 𓊪 𓂻 ⇔ ὑφαίνω huphaínō  
 
-𔕬 tú •Tuch 𔕪 tex 𔕫 !!
+𔕬 tú •Tuch 𔕪 tex 𔕫 !!  
 
 𓎡 𓄿 𓏏 𓀁 | plot, [[plan]] | תכנית תוכנית \ תָּכְנִית tokhnít [[tech]] teikning ( Zeichnung )  traçada   tunton@Tinte --  
 

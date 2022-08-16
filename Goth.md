@@ -90,5 +90,5 @@ D27 𓂑 𓂒 bust 𓃀𓏏𓄹 ⇨ brustits 𓏏𓏏
 
 
 
-[[Gothic]] shows traces of the presumably homogeneous language of [[EEF]], with Basque as only known survivor:
-to bite  | kosk egin | 𐌺𐌰𐌿𐍃.𐌾𐌰𐌽 ( egin : goin/doin )
+[[Gothic]] shows traces of the presumably homogeneous language of [[EEF]], with Basque as only known survivor:  
+to bite  | kosk egin | 𐌺𐌰𐌿𐍃.𐌾𐌰𐌽 ( egin : goin/doin )  

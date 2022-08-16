@@ -1,6 +1,6 @@
-# script ⇔ [[scrit]] [[writ]] scratch scrape
+# script ⇔ [[scrit]] [[writ]] scratch scrape  
 
-𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker- ‘cut’ 
+𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker- ‘cut’  
 
 𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
 

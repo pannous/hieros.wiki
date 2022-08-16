@@ -1,11 +1,11 @@
 [𓄔](𓄔)  
 
-𔑒 #AUDIRE hear 𔑒 ~ 𓇥𓂋 ?
+𔑒 #AUDIRE hear 𔑒 ⋍ 𓇥𓂋 ?  
 
 𓄔 аҳара ɑħɑrɑ a'hear < 𓇥𓂋𓆓𓄔 Ohr < yuri <  ყური qˀuri ყერი q̇eri Gehör, Ohr  
 
-𓋴 𓆓 𓄔 𓅓 #sḏm hear < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian [[causative]]
-<>
+𓋴 𓆓 𓄔 𓅓 #sḏm hear < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian [[causative]]  
+⇔  
 𓋴 𓅓 𓄔 semaⁿᵗ hear/sense ისმენს [is](causative)[mɛns](ment) ⇔ σῆμα sêma, “mark, sign, token”  
 𓋴 𓅓 𓄔 [[𒅆]][[𒈨]][[𒂊]] šimee [[sense]]/[[hear]]  
 𓋴 𓅓 𓄔  𒊺𒈬 	še-mu ⇔ Stimme  
@@ -13,7 +13,7 @@
 𓋴 𓅓 𓄔  𒄿𒊺𒈪 i-še-mi listen/sense  
 𓋴 𓅓 𓄔 𒊺 ⇔ sounds ⇔ [[sing]]  [l](al)'[[ism]] = listen  
 
-𓆓 𓄔 хъусын qusyn @ Ossetian < Skythian
+𓆓 𓄔 хъусын qusyn @ Ossetian < Skythian  
 
 𒊺𒈬 	fat, grease, to hear  
 

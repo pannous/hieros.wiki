@@ -4,7 +4,7 @@ Sart זרע Saát [[𓇡]] Saat seed < śäktālye
 
 seed ⇔ [[wheat]] 𓋴 𓅱 𓏏  𓇠 | wheat | σιτάρι sitári  
 
-𒍣𒊒 	ze-ruᵗ  Sart™ seed(s) бурдук туораах   
+𒍣𒊒 	ze-ruᵗ  Sart™ seed(s) бурдук туораах  
 𒍣𒊒 	ze-ruᵐ  serum seed(s)  
 𒍣𒊒 	zpe-ruᵐ sperma seed(s)  
 

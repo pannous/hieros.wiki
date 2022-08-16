@@ -1,15 +1,15 @@
-𓄙
+𓄙  
 
 pack < prak? > rack  
-back < prak? > rück 𒂕 EĜER אָחוֹר acħer agter [[achter]] •aghter > "after" 
+back < prak? > rück 𒂕 EĜER אָחוֹר acħer agter [[achter]] •aghter > "after"  
 
 Brücke bridge ☑  
 
 
-𓊪 𓊃 𓂧 | back | bizkar @ Basque
+𓊪 𓊃 𓂧 | back | bizkar @ Basque  
 
 
-𓊪 𓊃 𓂧, 𓄻 𓄩 𓄦 𓄹, 𓊪 𓋴 𓆓 𓄪 𓄪 𓄪, 𓊪 𓂧 𓋴 𓅱 𓄪 𓏤, 𓇋 𓄿 𓏏 𓄦 𓏏 𓄻, 𓐟 𓏤, 𓐠 𓏤
+𓊪 𓊃 𓂧, 𓄻 𓄩 𓄦 𓄹, 𓊪 𓋴 𓆓 𓄪 𓄪 𓄪, 𓊪 𓂧 𓋴 𓅱 𓄪 𓏤, 𓇋 𓄿 𓏏 𓄦 𓏏 𓄻, 𓐟 𓏤, 𓐠 𓏤  
 
 ⲫⲁϩⲟⲩ back, behind, backward, past  
 

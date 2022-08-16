@@ -1,19 +1,19 @@
 [[𓃒]] Taur  
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
-[[𓅂]] tyw® طير ṭīr 𒋻𒊒 tar-ru < πTier ptero [[𓆃]] [🐦 bird](bird) madár
+[[𓅂]] tyw® طير ṭīr 𒋻𒊒 tar-ru < πTier ptero [[𓆃]] [🐦 bird](bird) madár  
 [[𓆞]] #xa® чӏара	çʼərə  
 [[☽]] 𐌕𐌉𐌖𐌓 tiur տարի tari [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 [[𓄜]] tail  [𓄛](𓄛) 𒌋𒌋𒌆𒇻   man-tul-lu vs  
-[[𓂧]] deri (animal); ham (human) “skin”
-[[𔑰]] te/de Tier 𔑯𔑰𔑱𔑲 donkey tête 
+[[𓂧]] deri (animal); ham (human) “skin”  
+[[𔑰]] te/de Tier 𔑯𔑰𔑱𔑲 donkey tête  
 
 𒇻 TU Tier in 𒆷𒈦𒇻 Lamaštu [[𒇻]] suffix for animals: 𒉿𒇻, 𒇻𒇷𒈬, 𒀝𒂵𒇻, 𓄃 deer  
 
-𒄷𒌋𒄿𒋻𒊭  /ḫuitarsa/ •Wildtier wild animal @ Luwian ḫuitarsa > hayat ☑ !
+𒄷𒌋𒄿𒋻𒊭  /ḫuitarsa/ •Wildtier wild animal @ Luwian ḫuitarsa > hayat ☑ !  
 
 𓏠 𓈖 𓃒 𓀸  ⲙⲁⲛⲉⲥⲱⲟⲩ manager 𒌋𒌋𒌆𒇻  man-tu-ru mentor maintainer “chief herdsman”  
 
-𓈖 𓏏 𓂋 𓏯 𓅭 nvul[[tier]] 1. נשר nesher 2. [[vulture]] [[𓅐]]
+𓈖 𓏏 𓂋 𓏯 𓅭 nvul[[tier]] 1. נשר nesher 2. [[vulture]] [[𓅐]]  
 
 
 
@@ -25,8 +25,8 @@
 [[𓅂]] tyw طير (ṭīr) ܛܝܪܐ (ṭayrâ) طَائِر (ṭāʾir) тиртя (tirtya) 鳥 とり tori Tier = bird >  
 tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu 驼 tuo(r) chirp  
 
-𒈝𒋛𒊒 	ḫum'si-ru •kumāᵘšur "mouse" kumā sōrex sōricis “shrew” щур ščur 鼠 shǔ® sorxe szczur שטשור štšur 鼠 tshr !!
-𒈝𒋛𒊒 	ḫum'si-ru •kumā'tshr 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 | shrew | <> hamster tier
+𒈝𒋛𒊒 	ḫum'si-ru •kumāᵘšur "mouse" kumā sōrex sōricis “shrew” щур ščur 鼠 shǔ® sorxe szczur שטשור štšur 鼠 tshr !!  
+𒈝𒋛𒊒 	ḫum'si-ru •kumā'tshr 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 | shrew | ⇔ hamster tier  
 
 
 𒄑𒋢𒊒 	is'su-ru “bird” ge-Tier at'Tier as'Syr ⇔ 𓅭𓇳 sœur  
@@ -61,18 +61,18 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 𓂝 𓆑 𓄿 𓂡 | devour, tear off | devour ⋍ tear  
 
 Große (Rabi) Raubtiere distinguishable through ablaut:  
-# Raub => leap Laub lauf
+# Raub => leap Laub lauf  
 Fox lape  
 Wolf lupus  
 Lion Labi Raub__  
 Leopard  
 Rabe  
 
-Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian
+Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian  
 
 
-# BAD
-𓈋 𓏴 𓅪 txar ~ star(ling) 𓅂 @ Bas
+# BAD  
+𓈋 𓏴 𓅪 txar ⋍ star(ling) 𓅂 @ Bas  
 
-𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++
-𒋢𒇻𒇻 	aegis, canopy, protection, roof, shelter
+𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++  
+𒋢𒇻𒇻 	aegis, canopy, protection, roof, shelter  

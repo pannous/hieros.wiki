@@ -11,23 +11,23 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ  
 𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
 
-𓋴- ϭⲓ sei be…
+𓋴- ϭⲓ sei be…  
 
-𓋴- sur ⲉⲣ- ⲉ- [[ⲉ]]! 
+𓋴- sur ⲉⲣ- ⲉ- [[ⲉ]]!  
 
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ [[faire]] ⲁⲣⲓ > ver… [[re]]-… [[ⲉⲣ]]- er-… ⲟⲩ-   ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
 ⲟⲩⲣⲟ: king ⇨ ⲉⲣⲟⲩⲣⲟ   be king, reign ⇔ ⲓⲣⲓ ⲛⲟⲩⲣⲟ    make king  
 
 
-In Coptic interestingly a harder form [[ϯ]] ƒt fait… is used
-ⲕⲉⲛⲓ fat => ϯⲕⲉⲛⲓ  make fat 𓈎 𓈖 𓄃
+In Coptic interestingly a harder form [[ϯ]] ƒt fait… is used  
+ⲕⲉⲛⲓ fat => ϯⲕⲉⲛⲓ  make fat 𓈎 𓈖 𓄃  
 
-ϯ- ⲧ- to… forms
-ⲧⲥⲁⲓⲱⲟⲩ make beautiful
+ϯ- ⲧ- to… forms  
+ⲧⲥⲁⲓⲱⲟⲩ make beautiful  
 
-ⲕⲃⲱⲟⲩ    n. cool(ness) 
- ⲧⲕⲃⲟ    make cool
- ϯⲭⲃⲟⲃ   make cool
+ⲕⲃⲱⲟⲩ    n. cool(ness)  
+ ⲧⲕⲃⲟ    make cool  
+ ϯⲭⲃⲟⲃ   make cool  
 
 Ubiquitous prefixes in IE languages.  
 Contrast the repetitive component of re- versus the causative component of german er ir- *uʀ- ver… ⇔ over [[faire]]  
@@ -210,11 +210,11 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓏏 𓎡 𓈖 𓂻 | cause to approach, induct (into), cut short, bring on (doom), execute (judgements) | (voll)strecken  
 𓋴 𓐪 𓂧 𓈒 𓀨 | cause to build | s'parta s'builda  
 
-### Egyptian causative forms without known correspondance:
+### Egyptian causative forms without known correspondance:  
 𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  shine?  
 𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?  
 
-### Coptic prefixes
+### Coptic prefixes  
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
@@ -268,4 +268,4 @@ Hebrew [[ה]] letter h < ch < the? ₪  causative from nouns / article for nouns
 
 𒉌𒋝  ni-šik | bite | נגס nagás “bite” => snake causative  
 
-𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian => 𓋴 𓆓 𓄔 𓅓 #sḏm hear 
+𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian => 𓋴 𓆓 𓄔 𓅓 #sḏm hear  

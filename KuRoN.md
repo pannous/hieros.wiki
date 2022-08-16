@@ -1,5 +1,6 @@
 [𓈍](𓈍)  
 [𓂓](𓂓)  
+[[𓐍]] kreis gray circle  
 [[𓊖]] [kur](kur)  
 [[𒆳]] KUR  
 [[𒆢]] ḪABRUD [Karbeit](kar) KI x U 𒌋  

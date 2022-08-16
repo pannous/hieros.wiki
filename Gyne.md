@@ -1,12 +1,12 @@
-# gyne PIE gʷḗn queen
-[[gene]] [[genesis]] [[ge]][[nu]] [[genie]] 
+# gyne PIE gʷḗn queen  
+[[gene]] [[genesis]] [[ge]][[nu]] [[genie]]  
 Female syllable ⇔ youth, gymnasium  
 Female syllable ⇔ [[con]]sort [[kin]]  
 
 
 ♀ [[Venus]]  
-𒉿𒉿𒈾𒀸			/wānas/ woman @ womb =
-𒉿𒈾𒀜𒋾𒅖		/wanattis/ woman 
+𒉿𒉿𒈾𒀸			/wānas/ woman @ womb =  
+𒉿𒈾𒀜𒋾𒅖		/wanattis/ woman  
 
 
 𓐍 𓈖 𓌰 𓅓 𓏏 𓂉 𓁐 | prostitute | √[[gyne]] Nutte <!>  

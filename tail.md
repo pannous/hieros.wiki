@@ -1,45 +1,45 @@
-[𓄛](𓄛) terî@Kurd tail [[𓄜]] ذَيْل ḏayl 
-[𓄢](𓄢) Schwanz 𓋴 𓂧 𓄢 Sterz stél 
+[𓄛](𓄛) terî@Kurd tail [[𓄜]] ذَيْل ḏayl  
+[𓄢](𓄢) Schwanz 𓋴 𓂧 𓄢 Sterz stél  
 
-1. 𓄜 
-2. 𓋴 𓂧 𓄢 
+1. 𓄜  
+2. 𓋴 𓂧 𓄢  
 3. 𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓏥 , 𓐍 𓃀 𓊃 𓏏 𓄢  
-	
+
 
 𓋴 𓂧 𓄢 | tail | stert/Sterz/ǧərat=ጅራት > tail ذَيْل ḏayl  +++  
 𓋴 𓂧 𓄢 | tail | Schwanz שוואַנץ shvants Sterz/ǧəratj ⋍ 𐰴𐰆𐰑𐰺𐰆𐰸 qudruq ҡойроҡ qoyroq𐰑 рач rač̣̄  @rat ++++  
-𓋴 𓂧 𓄢 | tail | skott (𓂧 c)
+𓋴 𓂧 𓄢 | tail | skott (𓂧 c)  
 𓋴 𓂧 𓄢 | tail | s'wutsiya “Wutz” Wedel וויידל veydl [wu](bu)tsiyar 𓄛 tsiyal tail 𓄜  
 𓋴 𓂧 𓄢 | tail | זָנָב zanáv '𓂧 as han' < spanz > पूंछ pūñch, Schwanz!, spear 𓄢 •sptert  
 𓋴 𓂧 𓄢 | tail | 𒍦𒁀𒌅 	zib-baⁿ-tu Schwanz  
-𓋴 𓂧 𓄢 | tail | gechr <> κέρκος kérkos 𓐍 𓃀 𓄢  •kerba… 
+𓋴 𓂧 𓄢 | tail | gechr ⇔ κέρκος kérkos 𓐍 𓃀 𓄢  •kerba…  
 
-𓃀 𓊃 𓏏 𓄢  | tail | buntut @ Malay
-𓃀 𓋴 𓇋 𓇋 𓏏 𓏥 | tail | buztan @ basque Bürzel	Buschel бӧж böž poç boçik  опа́шка opáška хвост xvost !
+𓃀 𓊃 𓏏 𓄢  | tail | buntut @ Malay  
+𓃀 𓋴 𓇋 𓇋 𓏏 𓏥 | tail | buztan @ basque Bürzel	Buschel бӧж böž poç boçik  опа́шка opáška хвост xvost !  
 
 𓐍 𓃀 𓊃 𓏏 𓄢 | tail | •kerbast > хвост xvost кутурук хвіст xvist Quast!  
-𓐍 𓃀 𓊃 𓏏 𓄢 | tail | •kerbsat > ጅራት ǧərat
-𓐍 𓃀 𓊃 𓄢   | tail | •kerbac > ҡойроҡ qoyroq
+𓐍 𓃀 𓊃 𓏏 𓄢 | tail | •kerbsat > ጅራት ǧərat  
+𓐍 𓃀 𓊃 𓄢   | tail | •kerbac > ҡойроҡ qoyroq  
 
-𓐍 𓃀 𓊃 𓄢 •kerbaz… > κέρκος kérkos 꼬리 kkori куйрук quyruq کلک kilk
+𓐍 𓃀 𓊃 𓄢 •kerbaz… > κέρκος kérkos 꼬리 kkori куйрук quyruq کلک kilk  
 
-𓐍 𓃀 𓄢  •kerb <> capre [[𓃙]] 尻尾 しっぽ shippo : शेप śépa 𓄜 separate
+𓐍 𓃀 𓄢  •kerb ⇔ capre [[𓃙]] 尻尾 しっぽ shippo : शेप śépa 𓄜 separate  
 
-𓐍 𓃀 𓄢  •kerba… > йиба yiba 尾巴 wěibā 尾巴 ui3bang buntut 
-
-
-𓋴 𓂧 𓄢 / 𓐍 𓃀 𓊃 𓏏 𓄢 <> sporður 𓄛 ður 
+𓐍 𓃀 𓄢  •kerba… > йиба yiba 尾巴 wěibā 尾巴 ui3bang buntut  
 
 
-𓄜 <> Kerbe Keil <> 𓄛 terî
+𓋴 𓂧 𓄢 / 𓐍 𓃀 𓊃 𓏏 𓄢 ⇔ sporður 𓄛 ður  
+
+
+𓄜 ⇔ Kerbe Keil ⇔ 𓄛 terî  
 
 [[𒌨]] ḪUL ⇔ Töle ⇔ [[tail]] / Tier?  
 
 de lape تعلب taʿlab תעלא taʿlā ([[fox]])[[tail]]  
 
 
-𓄜 दुम dum dindill dömmel bömmel 
+𓄜 दुम dum dindill dömmel bömmel  
 
-𓄜 dindill 𐎏𐎐𐎁 ḏnb 𓃀 𓏏 𓄢 buntut reverse
+𓄜 dindill 𐎏𐎐𐎁 ḏnb 𓃀 𓏏 𓄢 buntut reverse  
 
-𒂕 eĝir eĝil > cúl@Irish cūlus@Latin "back" behind, [[tail]]
+𒂕 eĝir eĝil > cúl@Irish cūlus@Latin "back" behind, [[tail]]  

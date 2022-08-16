@@ -135,7 +135,7 @@ water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
 [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 [[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
-# Gewässer
+# Gewässer  
 כ־ב־ס =>  
 כְּבִיסָה a washing, A laundering  
 
@@ -158,5 +158,5 @@ PISCES ψάρι Fishar	♓
 
 ⲱϫⲉϥ ⲱϫⲉⲃ “frost” ϫⲁϥ 𓈗𓈉 [[maim]]@[[kur]] : [[𒈻]]  amagi AMAGI2 𒀀𒈹𒁲 AMAGI3  𒍝𒈹𒁲 AMAGIX  𒀀𒈹𒀀𒁲 “frost”  
 
-𒉿𒀀𒋻   /watar/ PIE *wódr̥ “water” @ Hittite 
-𒉿𒀀𒅈𒊭        /wārsa/ water, Wasser @ Luwian
+𒉿𒀀𒋻   /watar/ PIE *wódr̥ “water” @ Hittite  
+𒉿𒀀𒅈𒊭        /wārsa/ water, Wasser @ Luwian  

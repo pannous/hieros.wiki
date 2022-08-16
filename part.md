@@ -1,3 +1,5 @@
+IE *part- 'to divide'  
+
 𓉐 𓐝  
 [[𓉐]]  
 [𓐝](𓐝)  
@@ -10,6 +12,9 @@
 𒉿 𒌅 	pe-tu petu פָּתוּחַ patúakh apiart aberto “to open” odprt < part !  
 𓍏 𓃀 𓏏 𓏛 | opening|  
 𓍏 𓃀 𓏏 𓏛 | opening| •[[separate]]ion  
+
+
+parta- (part of a body) @ Luwian  
 
 𓄛 ⋍ 𐁇 pte ⇔ [[part]] pelt peltis spalten  
 𓄛 ⋍ 𐁇 in 𐀇𐁇𐀨 di-pte-ra /diptera/ διφθέρᾱ 𓅷 𓅱 𓍼 / 𓏛 𓏏 𓏤 𓏤  

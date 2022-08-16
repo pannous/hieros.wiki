@@ -2,8 +2,8 @@
 
 𓂊 𓂉  nose ⇔ Venus 𒈹 “face” MUŠ  
 
-𓈙 𓂋 𓏏 𓂉 𓄹 srout ~ snout
-𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque
+𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout  
+𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque  
 
 
 𒅯 KA x KAK, KIR14 = nose •kirhis :  
@@ -29,4 +29,4 @@
 𒆷𒁀𒉡𒊭𒀊𒉿 	as gesture of submission, to stroke the nose  
 𒋤𒊑𒌅 	leading rope, nose-rope !  
 
-titita- (a nose) [Hittite titita-] ???
+titita- (a nose) [Hittite titita-] ???  

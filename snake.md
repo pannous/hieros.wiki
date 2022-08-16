@@ -2,7 +2,7 @@
 𓎛 𓆑 𓄫 𓅱 𓆙||snake|  fiɣer Fiecher  
 𓎛 𓆑 𓄿 𓅂||snake|hsnatter  
 𓎛 𓆑 𓄿 𓅂||snake|curve [[KUR]] ⇔ python!  
-𓈎 𓄿 𓃀 𓅱 𓄲 𓏥||coils (of snake)| Kurven ⋍ coils калм kalm @ Ossetian < Skythian
+𓈎 𓄿 𓃀 𓅱 𓄲 𓏥||coils (of snake)| Kurven ⋍ coils калм kalm @ Ossetian < Skythian  
 𓈎 𓄿 𓃀 𓅱 𓆙 𓆙 𓆙||coils (of snake)|quair.bent3 > serpent  
 𓍿 𓊪 𓎛 𓏏 𓉐||cavern, hole (of snake)|covert : cavern ++  
 
@@ -13,8 +13,8 @@
 𓊃 𓃀 𓈖||glide away (of snakes), steer off course, diverge|spin schweben  
 
 
-𒋛𒊒 	si-ru serpent #šerah 
-𒋛𒊒 	snake <> #nerah ~ #nirah < *neh1-tr-ah2 natter
+𒋛𒊒 	si-ru serpent #šerah  
+𒋛𒊒 	snake ⇔ #nerah ⋍ #nirah < *neh1-tr-ah2 natter  
 
 𓈖 𓊃 𓂋 𓏏 𓆘||royal serpent|Nacar𓏏 > natter, nagar=snake@I18N +++  
 𓈖 𓋴 𓂋||royal serpent|snákur Nager=snake@PIE नाग nāgá נָחָשׁ nakhásh nyoka@Bantu anguis  

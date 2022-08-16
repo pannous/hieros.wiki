@@ -38,7 +38,7 @@ agyt ⋍ acrt Semitic pharyngal sound (xenotic foreign?)
 
 𓅱 𓎼 𓄿 𓇋 𓆭 | jaw | o'Keifer 𓆭 Kiefer ⇔ keifen  
 
-# 𓆭 Kiefer
+# 𓆭 Kiefer  
 𒁉𒉡 	bi-nu •pine  
 𒁉𒉡 	tamarisk  ⇔ کِفر Kiefer 𐎓𐎗𐎓𐎗   ʿrʿr  
 

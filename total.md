@@ -7,7 +7,7 @@
 
 [[𓇥]]𓂋 ḏ#ḏr totar тыр tyr > total  
 
-𓎟 churu "full" @Etruscan cheo@Portugese colmo@Italian толору toloru dolu@Turk тыр tyr 채우다 chae'uda <> total  
+𓎟 churu "full" @Etruscan cheo@Portugese colmo@Italian толору toloru dolu@Turk тыр tyr 채우다 chae'uda ⇔ total  
 
 𒆰𒆷𒌅 	kul-la-tu [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam [[𒆰]]  
 𒆰𒆷𒌅 	all of..., totality  

@@ -1,6 +1,6 @@
 [[𓌢]] δων > #śn  
 [𓊀](𓊀) 𐌳𐍂𐌹𐌿𐍃𐌰𐌽  
-[[𓌨]]
+[[𓌨]]  
 
 [[𓌢]] down  𓂧𓎛𓅪 𓂧𓂋𓀜  дно dno дъно́ dǎnó  
 [[𓌢]] бын (byn) Boden bottom < बुध्न budhna πυθμήν puthmḗn πυθμένας pythménas  > πάτος (el) m (pátos) пыдӧс (pydös)  
@@ -12,7 +12,7 @@
 [[𓌨]] κάτω kata- kartam κατά 𒃰𒋼𒊏𒀸 katteraš [[contra]] d͡zirs  
 [[𓌨]] قَاع qāʿ قَعْر qaʿr  
 𓌨 CR care o' carry grounder kurgan kyr vs sûr!𓀠 四​sick necro𓊹𓌨𓂋𓈉 𓌨 CR ≠KRi/KHr𓐍𓃺? gare/  
-𓌨 CR •char.ma χαμαί khamaí "down"
+𓌨 CR •char.ma χαμαί khamaí "down"  
 𓌨 KERN,keh=less@P! grunter! 𓌨𓊹𓅂𓀀! ynder hinder-most! [maybe] 𓌨𓂋χόνδρ grain! Kern der Dinge = Grund! ¬cairn  
 𓉔𓂻 𓂋𓆷 下  
 

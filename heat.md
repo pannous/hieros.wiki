@@ -1,4 +1,4 @@
-# heat
+# heat  
 
 𒉘 ag₂™ heat  
 
@@ -42,4 +42,4 @@
 𒋗𒄷𒍪 	šu-ḫu-zu  
 𒋗𒄷𒍪 	to burn ???  
 
-# heat ⇔ heart hearth hut
+# heat ⇔ heart hearth hut  

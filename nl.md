@@ -19,12 +19,12 @@ In general, whenever one encounters a near eastern word with 'l' it should be ch
 𒈛 naḫ •net ⇔ luḫ •Loch [[NL]] switch!  
 
 
-𒂄   ŠUL •sýr 𓃟 sow
+𒂄   ŠUL •sýr 𓃟 sow  
 𒋚  ŠAḪUL suhlen  
-𒋚 •ŠAḪUⁿ swine [[NL]]
+𒋚 •ŠAḪUⁿ swine [[NL]]  
 
 
 
-# nuwaʿum ~ Luwian
-Neša gave rise to nešili aka Hittite.
-The Assyrian colonists and traders who were present in Anatolia at this time refer to the local people as nuwaʿum without any differentiation.
+# nuwaʿum ⋍ Luwian  
+Neša gave rise to nešili aka Hittite.  
+The Assyrian colonists and traders who were present in Anatolia at this time refer to the local people as nuwaʿum without any differentiation.  

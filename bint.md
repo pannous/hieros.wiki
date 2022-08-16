@@ -1,4 +1,4 @@
-# bint ⇔ [[proto]] produce? [[ben]] √[[born]] [[birth]]
+# bint ⇔ [[proto]] produce? [[ben]] √[[born]] [[birth]]  
 
 bint feminine form of ‘ben’ “son”  
 

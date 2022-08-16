@@ -1,38 +1,38 @@
-𓂧 𓂩 𓂪 𓃆  
-𓂝 𓂞 𓂡 𓂠 𓂦 𓂡 𓂢 𓂟 see [[arm]] [[manu]]
+𓂧 𓂩 𓂪 𓃆 𓂬  
+𓂝 𓂞 𓂡 𓂠 𓂦 𓂡 𓂢 𓂟 see [[arm]] [[manu]]  
 
-𔑁𔑂𔑃𔑄𔐺
-𔐨𔐩𔐸𔐹𔐪𔐫𔐬
-𔑇𔐭𔐮𔑈𔐯
-𔑇 𔔘 𔔖 𔔗 right? left? 
-𔐰𔐱𔐲𔐳𔐴𔐵𔐷 [[child]] 
-𔐠 𔐟 𔑗
-𔐶𔐻𔐜𔐝𔐞𔐡𔐢𔐣𔐤𔐥𔐦𔐧
-𔔷 𔑊 𔑋 𔑌 𔑍 𔑎 𔑏 𔑐 𔑑 𔑒 𔑓 𔑔 𔑕 𔑉 
-𔑑 𓂓 ka 
+𔑁𔑂𔑃𔑄𔐺  
+𔐨𔐩𔐸𔐹𔐪𔐫𔐬  
+𔑇𔐭𔐮𔑈𔐯  
+𔑇 𔔘 𔔖 𔔗 right? left?  
+𔐰𔐱𔐲𔐳𔐴𔐵𔐷 [[child]]  
+𔐠 𔐟 𔑗  
+𔐶𔐻𔐜𔐝𔐞𔐡𔐢𔐣𔐤𔐥𔐦𔐧  
+𔔷 𔑊 𔑋 𔑌 𔑍 𔑎 𔑏 𔑐 𔑑 𔑒 𔑓 𔑔 𔑕 𔑉  
+𔑑 𓂓 ka  
 
 
 𓎛 𓈖 𓂝 hannu < [[con]]  
 HAND hannu @ Hausa  
-HAND 汉汗 < KANTE > [[𒋗]] qātu 𒋡𒌅  qa-tu > get > yòud ㄡ又 > yad 𓂞
+HAND 汉汗 < KANTE > [[𒋗]] qātu 𒋡𒌅  qa-tu > get > yòud ㄡ又 > yad 𓂞  
 HAND 汉汗 < KANTE < 𒋡𒌅  qaⁿtu QVANT > quant, count 𓋴[[ante]]?  ⇔ (ge)wend wink  
 HAND 汉汗 < KANTE > 𒂵𒋾 qá-ti Quaddeln  
 HAND 汉汗 < KANTE > kàn 看 gani ku.kan gucken  
 HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त hásta < *ȷ́ʰásta *ǵʰés-to- Geste  
 
-𔐰 child Göre ~ 𓂧 χειρό 
-𔐱 child Kind ~ 𓂝 Kante
+𔐰 child Göre ⋍ 𓂧 χειρό  
+𔐱 child Kind ⋍ 𓂝 Kante  
 
-𒋡𒌅  qa-tu | hand | Quaddel 
-𒋡𒌅  qaⁿtu | hand | ᴷHand Kante 
-𒋡𒌅  qaⁿtu | hand | ᴷHand Kante Hand > End!
-𒋡𒌅  qaⁿtu | hand | ᴷʷHant ᴷfinit finis
-𒋡𒌅  qa-tu | finish | 끝 kkeut
-𒋡𒌅  qaⁿtu | finish | konec  终结 zhōngjié
-𒋡𒌅  qaⁿtu | finish | ᴷ𐌰𐌽𐌳𐌴𐌹𐍃   ܚܵܠܹܨ ḳaleṣ
-𒋡𒌅  finish, hand, to come to an end
+𒋡𒌅  qa-tu | hand | Quaddel  
+𒋡𒌅  qaⁿtu | hand | ᴷHand Kante  
+𒋡𒌅  qaⁿtu | hand | ᴷHand Kante Hand > End!  
+𒋡𒌅  qaⁿtu | hand | ᴷʷHant ᴷfinit finis  
+𒋡𒌅  qa-tu | finish | 끝 kkeut  
+𒋡𒌅  qaⁿtu | finish | konec  终结 zhōngjié  
+𒋡𒌅  qaⁿtu | finish | ᴷ𐌰𐌽𐌳𐌴𐌹𐍃   ܚܵܠܹܨ ḳaleṣ  
+𒋡𒌅  finish, hand, to come to an end  
 
-𒋡𒌅  qa-tu => get
+𒋡𒌅  qa-tu => get  
 
 χανδάνω = get (khandan.wo)  
 

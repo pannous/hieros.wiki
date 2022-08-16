@@ -1,4 +1,4 @@
-# fear
+# fear  
 
 Very fluent R⇔L peur⇔pale forms:  
 
@@ -26,7 +26,7 @@ Very fluent R⇔L peur⇔pale forms:
 𒁍𒈛𒌅 	pu-ruḫ-tu •Flucht < •Furcht  
 𒁍𒈛𒌅 	fear(someness) ⇔ beast 𒁍𒇻 	•puᵏ-ru  
 
-# •GVR
+# •GVR  
 𒅆  ҡурҡыу qurqïw “fear”  
 
 𓋴 𓂋 𓅾 Graus <  
@@ -45,7 +45,7 @@ Very fluent R⇔L peur⇔pale forms:
 𒄯 𒁀 𒋗 	ᵍḫur-ba-šu  | 𓋴 𓂋 𓅾 | Graus  
 
 
-𓅾 𓏏 𓏤 	тæрсын tærsyn	tearse dread  <> 𓅂 𓄛
+𓅾 𓏏 𓏤 	тæрсын tærsyn	tearse dread  ⇔ 𓅂 𓄛  
 
 𓅾 𓏏 𓏤  kṣuḍ ϩⲟϯ, (ⲉⲣ) ϩⲟⲧⲉ ggʷd ⇔ Ganter [[goose]].the  
 

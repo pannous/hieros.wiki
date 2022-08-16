@@ -13,20 +13,20 @@ masken մաշկ  mɑʃka 𓄟𓂓𓄛
 Vocabulary of Göbekli Tepe:  
 𒊺𒇷𒁍   še'le-bu تعلب taʿlab de'lape@Prussian/Lithuanian vulpe “[[fox]]” !! ⇔  lupus!  
 
-# Anatolians
-[[Anatolia]]ns received a 50% CHG admixture at the beginning of the Chalcolithic 5000BC diverting from EEF.
-Caucasian is evident both in the genome and in the linguistic of Anatolian and their hieroglyphs (lacking Steppe!)
-𔑣 tá/ta/da tur тур@NE-[[Caucasian]]  [[π]] form 𒉺𒋫𒀀𒀸 patās
-See Linear-A [[Linear-B]] and anatolian.abc
+# Anatolians  
+[[Anatolia]]ns received a 50% CHG admixture at the beginning of the Chalcolithic 5000BC diverting from EEF.  
+Caucasian is evident both in the genome and in the linguistic of Anatolian and their hieroglyphs (lacking Steppe!)  
+𔑣 tá/ta/da tur тур@NE-[[Caucasian]]  [[π]] form 𒉺𒋫𒀀𒀸 patās  
+See Linear-A [[Linear-B]] and anatolian.abc  
 
 
-Toponyms:
- Circassia
+Toponyms:  
+ Circassia  
 
-Ethnonyms:
- Kaskian (also language)
- Ḫatti (Cats <> Luwians)
- Hittite
+Ethnonyms:  
+ Kaskian (also language)  
+ Ḫatti (Cats ⇔ Luwians)  
+ Hittite  
 
 
 PIE: [[armenian]]  
@@ -88,4 +88,4 @@ Reuniting old Anatolian Iranian CHG herders with old Anatolian European WHG farm
 
 In short: the closer one looks the more complicated and detailed the myriad paths of history become.  
 
-Pliny the Elder's Natural History (AD 77–79) derives the name of the Caucasus from the Scythian kroy-khasis = ice-shining, white with snow (cf. Greek cryos = ice-cold). 
+Pliny the Elder's Natural History (AD 77–79) derives the name of the Caucasus from the Scythian kroy-khasis = ice-shining, white with snow (cf. Greek cryos = ice-cold).  

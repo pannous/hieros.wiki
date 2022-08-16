@@ -1,14 +1,14 @@
 [𓄣](𓄣)  
 
-1. 𒊮 •kord cordial cœur “heart” PIE *ḱḗr Kerze    
+1. 𒊮 •kord cordial cœur “heart” PIE *ḱḗr Kerze  
 2. 𒊮 libbu “heart” 𒈜𒁍 lib-bu heart  
 3. 𒊮 šag4 “sack” ⇔ 𓋳?  
 
 
-𔖪𔖱𔖪 za-r-za  𒍝 𒀀𒅈𒍝   {UZU}zārza heart @Luwian
+𔖪𔖱𔖪 za-r-za  𒍝 𒀀𒅈𒍝   {UZU}zārza heart @Luwian  
 
-𔘓 coeur ♡ <> corn horn
-𔗴 heart <> 𔐛 head 𔐚 #FRONS forehead 𔐛
+𔘓 coeur ♡ ⇔ corn horn  
+𔗴 heart ⇔ 𔐛 head 𔐚 #FRONS forehead 𔐛  
 
 𒊮𒅕 ŠÀ.ER ⋍ शहर śahr саар saar сахар saxar шагьар šahar şəhər шаар şaar শহর śôhôr શહેર śaher शहर śahar شهر шаҳр šahr  
 𒆠𒅕 KI.ER = core coeur heart *kara@Finnic [[𓊖]] [[KUR]] Akkadian #qereb !  

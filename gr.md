@@ -1,8 +1,8 @@
 not uncommon semi vowel and [[sound change]]  
 G-GH-GR-R see CH and semitic حخ غعغع  
 
-𓌨
-𓐍
+𓌨  
+𓐍  
 
 [[R]] [[𓂋]] grain  
 [[Q]][v](fg)r [[𓏘]] cairn  

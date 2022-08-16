@@ -1,10 +1,10 @@
 [𓇯](𓇯) air/area⇔Urea  
 [𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 Father proto St. Peter Petrus  
 
-𓇯 > 𓇲 <> 𓋣
-𓇯 > 𓇰 
+𓇯 > 𓇲 ⇔ 𓋣  
+𓇯 > 𓇰  
 
-𓅃 𓄿 air < арв arv < europe 𓅆 <> ether 𓅂
+𓅃 𓄿 air < арв arv < europe 𓅆 ⇔ ether 𓅂  
 
 𓊪 𓏏 𓇯 𓀭  
 

@@ -9,7 +9,7 @@
 𓎛 𓂝 𓄻 𓏥 | body | khor[[bone]] •corpon [[corpus]] Körper Brust[[korb]]  
 𓎛 𓂝 𓄻 𓃒 | all people | [[herd]] ⇔ [[head]]s / bodies  
 
-# cop < [[corpus]] 𓃾 𓃿 carpar 𓃒 ⇔ 𓃶 𓃙 [[capre]] carput capital Schädel
+# cop < [[corpus]] 𓃾 𓃿 carpar 𓃒 ⇔ 𓃶 𓃙 [[capre]] carput capital Schädel  
 •scorp > skalp > Schopf skull > [[Kopf]] (parallel)  
 secondary: scope sapiens science [[sophie]] school  
 secondary: schöpfen schaffen ops ⇔ [[opus]] (make) happen 𓆣  
@@ -20,6 +20,6 @@ Köpfen [[CHOP]] 𓈙 𓂝 𓀜 copper 𓈕 𓎡𓃀 𓁸 cephal 𓂓 𓄿 𓇋 
 
 𓏏 Deckel > Dach ⇔ dank denke thank thought  ⇔ tank trunk thorax throat?  
 
-# cop > HABEN
+# cop > HABEN  
 Ops (“the goddess of earth's riches and fertility”)  
 ops > अप्नस् ápnas, “property, possession” <?> ὄμπνη ómpnē, “food”  

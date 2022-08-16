@@ -1,10 +1,10 @@
-𓁹 *mvoyer *mvoyen 
-𓁹 𒀀𒈠𒊒 amaru "see" [[mir]]
-𓁹 μάντις mántis “seer” 
-𓁹 𒈠𒈾𒀀𒋾	manāti "see"   Proto-Anatolian *manā- PIE *mn-eh₂- ?
-𓁹 <> PIE *men- [[mind]] μνάομαι μνήμων mnḗmōn …
+𓁹 *mvoyer *mvoyen  
+𓁹 𒀀𒈠𒊒 amaru "see" [[mir]]  
+𓁹 μάντις mántis “seer”  
+𓁹 𒈠𒈾𒀀𒋾	manāti "see"   Proto-Anatolian *manā- PIE *mn-eh₂- ?  
+𓁹 ⇔ PIE *men- [[mind]] μνάομαι μνήμων mnḗmōn …  
 
-𓁹 ⲙⲟⲩⲛⲕ make
+𓁹 ⲙⲟⲩⲛⲕ make  
 
 𓌵𓁹 mire ⇔ mirror admire miracul  ὄμμα an eye  
 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | mirati  
@@ -44,5 +44,5 @@ D7  𓁿 creye rain rayn rays
 
 𓅓 𓂟|mo!lo!|(non-enclitic) behold| mvoi! ja mai! 目 mù!  mvidio𓅓[𓂟](𓂟)  
 
-𓁹 <> PIE *men- [[mind]] μνάομαι mnáomai “to be mindful (of), remember” μνήμων mnḗmōn, “mindful (one)” अम्नासिषु amnāsiṣu
-𓁹 𒈠𒈾𒀀𒋾	ma-na-a-ti /manāti/ see, to look at, to experience   Proto-Anatolian *manā- PIE *mn-eh₂- ?
+𓁹 ⇔ PIE *men- [[mind]] μνάομαι mnáomai “to be mindful (of), remember” μνήμων mnḗmōn, “mindful (one)” अम्नासिषु amnāsiṣu  
+𓁹 𒈠𒈾𒀀𒋾	ma-na-a-ti /manāti/ see, to look at, to experience   Proto-Anatolian *manā- PIE *mn-eh₂- ?  

@@ -4,7 +4,7 @@
 [𓋉](𓋉) cym Khmn Khem=Min [[com]] con  
 [[𓆛]] ⲥⲱⲙ 𓋴 𓇋 𓆛 𓈖 𓏲 𓂡 rub together ⇔ [[sym]] zusammen ⇔ swim?  
 [[𓌳]] scimatar ?  
-[[𔐟]]
+[[𔐟]]  
 
 𓋴 [[𓎝]] SYN / [[SYM]]  
 𓋴 𓌳 𓄿 𓄥 𓏜 | unite, join (a company), associate (with), arrive (in) |  
