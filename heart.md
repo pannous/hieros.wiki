@@ -1,11 +1,15 @@
-[𓄣](𓄣)  
+[𓄣](𓄣) ♡
+[[𔖂]] za 𔖪𔖱𔖪 za-r-za  𒍜 .𒍝𒀀𒅈𒍝  {UZU}zārza heart @Luwian #COR 
+
+𔖂 za 𓄣 ♡ COR heart L341 <> 𔕙 ḫu •ḫor <> heart 𔖃 •co ≠ L333 
+
+
 
 1. 𒊮 •kord cordial cœur “heart” PIE *ḱḗr Kerze 心 ko̞ko̞ɺo̞ 	'heart' 
 2. 𒊮 libbu “heart” 𒈜𒁍 lib-bu heart  
 3. 𒊮 šag4 “sack” ⇔ 𓋳?  
 
 
-𔖪𔖱𔖪 za-r-za  𒍝 𒀀𒅈𒍝   {UZU}zārza heart @Luwian  
 
 𔘓 coeur ♡ ⇔ corn horn  
 𔗴 heart ⇔ 𔐛 head 𔐚 #FRONS forehead 𔐛  

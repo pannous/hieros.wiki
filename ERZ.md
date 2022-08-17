@@ -1,8 +1,10 @@
 [𓌈](𓌈) see [[metal]]  
-[[𒍏]] URUDˢ  𒔁  Erz  
+[[𔔣]] #argentum ~ 𒍏
+[[𒍏]] URUDˢ   𒔁  Erz  
 [[𒀜]][[𒄬]] #erûˢ Erz ad-hal "copper" Akk. erû  
 [[𓈔]]𓏤𓈓𓏸  
 [[𒆬]] pure [[bronze]]  
+𔔤 𓊪 𔔢 𔔥 𔔣 𔔦 <> erz
 
 stone	[[Erz]] haitz @ basque stone age:  
 knife	aizto  

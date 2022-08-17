@@ -3,9 +3,10 @@ IE *part- 'to divide'
 𓉐 𓐝  
 [[𓉐]]  
 [𓐝](𓐝)  
+𔒔 𓄇 𓄂 •part pard <> pharaoh 𔒔
+[[𓄇]] Pard  
 [[𓐣]] 𓂝 𓏛  
 [[𓍏]] open  
-[[𓄇]] Pard  
 [[𓄋]] U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  
 [[𓄋]] 𓊪 𓏲 𓏏 𓏴 𓀁 apart > aber, but  
 𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ⋍ part ?  
@@ -30,20 +31,20 @@ parta- (part of a body) @ Luwian
 
 𒁔 BÚR [[bright]], [[break]], [[part]], release  
 
-# PAIR ⇔ PART  
+# PAIR ⇔ PART
 𓃀 ⲫⲁⲧ ⋍ ⲣⲁⲧ [p](ⲣ)rat  
 𓃀 پیر pair | Urdu  
 𓃀 पैर [[pair]] | Hindi  
 𓃀 perna Latin  => pierna Spanish  
 
-# bárd beil  
+# bárd beil
 𒉺𒋗 	pa-šu bárd √[[part]]  
 𒉺𒋗 	adze, axe  
 
-# PART => separate [[causative]]  
+# PART => separate [[causative]]
 𐀭-𐀞-𐀝-𐀺-𐀕-𐀜	 sa-pa-nu-wo-me-no •separated  
 
-# break, fract, fork  
+# break, fract, fork
 
 • Arabic فلق (flq) [to split] with Sanskrit परशु (paraśu) [Axe], probably related to PIIr paraću. Also, πέλεκυς (pélekys) [Axe] but it is probably from Pre-Greek βέλεκκος [Pulse] influenced by the semitic pronounciation.  
 
@@ -72,7 +73,7 @@ parta- (part of a body) @ Luwian
 
 see [[𒁍]]  
 
-# separate  
+# separate
 𒉺𒋫𒊒 	pa-ṭa-ru √part vapautus  
 𒉺𒋫𒊒 	release, to loosen  
 ⇔  
@@ -80,7 +81,7 @@ see [[𒁍]]
 𒉺𒊭𒊒 	pa-ša-ru ⇔  l'berasu liberar  
 𒉺𒊭𒊒 	free, to release  
 
-# [bard](axe) (Beil)  
+# [bard](axe) (Beil)
 
 𒉻𒋫𒊒 	pat-ta-ru  
 𒉻𒋫𒊒 	(battle) mace?  
@@ -91,7 +92,7 @@ see [[𒁍]]
 𒉺𒌅 	pa-tu  bat  
 𒉺𒌅 	pa-tu  scepter, stick  
 
-# border  
+# border
 𒉺𒌅 	pa-tu border √part  
 𒉺𒌅 	border, edge, rim  
 

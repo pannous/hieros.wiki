@@ -52,6 +52,9 @@ Ein Bein ⇨ 2 Podi
 Connection between [[𓅱]], old turkish plural -ler and -er ?  Sport => Sportler vs Sattler Ziegler  
 Connection between -ler and combined plural+actor marker -en.er > -ner : Redner 𓏌𓏲 Tischler !?  
 
+𔔹 li₁ -ler collective plural 𔓟 há #Hatti => 𔓠 Hattili 𔓟𔔹
+
+
 Maybe the dual was lost because of graphical confusion between [[𓏲]] & [[𓍢]] wn/wr : egg-Augen-Eier (dual/plural)  
 
 𒌑 -w [[plural]] marker?  

@@ -43,7 +43,7 @@ tumnun [[mend]] menenun tenun nähen Naht Neith (goddess of weaving II) 𓋌 �
 𒋫𒆗𒌅 	ta-kal-tu  θύλακος thúlakos تېله telá permuted ( or k>g>ύ>y>ú ) √ Tuch  
 𒋫𒆗𒌅 	bag  
 
-# 𓊡 туг  
+# 𓊡 туг
 Classical Mongolian ᠲᠤᠭ (tug), ultimately from Old Chinese 纛 (OC *duːɡs, *duːɡ, “yak-tail banner”). Turkish tuğ.  
 туг • (tug)    IPA(key): /tʰʊk/  
     flag  
