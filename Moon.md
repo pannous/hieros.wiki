@@ -4,6 +4,8 @@
 𓇋 𓂝 𓎛 | moon | VArH 𒁇𒄷 	war-ḫu[[ma]] 	the moon ⇔  
 
 𔓜 #luna moon 𔗓  
+𔗒 hiʳ hair < 𔗓 ⋍ 𔓜 Hera/sahrā < 𔗔 shair شَعْرَة šaʿra < θρίξ thríx ☽ տարի tari 𐌕𐌉𐌖𐌓 tiur  
+
 
 
 𒌋 mono vs lone luna < לְבָנָה l'vaná [[µ]]vaná νη! μήνη mḗnē [[η]]  

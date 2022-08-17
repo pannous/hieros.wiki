@@ -22,3 +22,8 @@ strong Indo-Germanic root! ⇔ HERD/[[RISE]] Right and [[Order]]
 
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%83erd%CA%B0-  
 
+# herd ⇔ Hert / hearth / heart  
+𔕙 huʱ cow kuh herd ox  
+𔕙 •ḫor ⇔ heart 𔖃 •co 𔖂 za 𓄣 ♡ COR heart L341 𔖪𔖱𔖪 za-r-za  𒍝𒀀𒅈𒍝  
+𔖈 hú ⋍ heart 𔖂 COR  
+𔖈 hú •Henkel-pot 𔕷 pa  

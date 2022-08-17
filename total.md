@@ -1,6 +1,12 @@
+[[𓏏]] [[𓏏]] [[𓏝]] total  
+
+𔖞 TALA/TAL total  
+𔖞 kall ka-ru @ LINEAR-A ⇔  
+𔖝 all #OMNIS  ⇔  
+𔔼 pan πάντοτε  
+
 [[𓎟]] [[𓆴]] πάντοτε always, at all times ⇔ [[tit]]  
 
-[[𓏏]] [[𓏏]] [[𓏝]] total  
 العداد iladad [[total]] = [[numbers]]  
 𒁕𒀜𒈪 da-ad-mi  
 𒁕𒄉𒈨 da-ád-me  

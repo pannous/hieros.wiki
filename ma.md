@@ -2,8 +2,13 @@
 [[𒈣]] MArine  
 [[𒈬]] MU, moi, me  
 [[𒈠]] -[[ma]] universal word suffix ⇔ tum [[𒌈]]  
-[[𓏠]] men  
 [[𓄣]] -men ment  
+[[𓏠]] men  
+
+𔖻 𔑺:𔑾 𔑻:𔑿 𔓴:𔗾 𔔱:𔕄 𔖚:𔖛(oMEGA 𔖙)  
+
+[[gunu]] 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩  ⇔ 𒋗 šu 𒀼  ⇔ [[šešig]] [[tenu]] [[nutillu]]  
+
 
 [[𓅓]][[𓁹]] ma.[[ge]] [[make]] < [[mir]] 𓁹  
 

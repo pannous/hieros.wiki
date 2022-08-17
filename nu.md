@@ -1,4 +1,4 @@
-# nu
+# nu  
 
 [[𒉡]] NU  
 [[𒉢]]   NU11 nur 1/noir = light  

@@ -1,11 +1,11 @@
 𓊌 ⇔ 𓊨 𓊍 stair дур dur dura  
 
-𔕻 zi •TH θ => 𔖃 𔖈 𔖂 pa pot 𔕾 PITHOS πίθος stone 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 𐎔 𔖳 
+𔕻 zi •TH θ => 𔖃 𔖈 𔖂 pa pot 𔕾 PITHOS πίθος stone 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 𐎔 𔖳  
 
-# πέτρα pétra petro petri bed-rock
+# πέτρα pétra petro petri bed-rock  
 𓃀 𓇋 𓏏 𓊌 | block (of stone) |  ⇔ 𒌒𒄣 	ᶜup-qu 	block  
 
-𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 pétra <> 𔖃 𔖈 𔖂 pa [[POT]] 𔕾 PITHOS πίθος pa.zi 𔖈𔕻 zi •TH θ
+𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 pétra ⇔ 𔖃 𔖈 𔖂 pa [[POT]] 𔕾 PITHOS πίθος pa.zi 𔖈𔕻 zi •TH θ  
 
 [[𒂍]] beith  
 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
@@ -22,5 +22,5 @@
 𒎎 čito-NE Šatti-NE [[𒌓]][[𒉌]] “stone”  
 
 
-# chert ⇔ [[hard]]
+# chert ⇔ [[hard]]  
 

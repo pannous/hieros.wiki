@@ -3,7 +3,7 @@
 
 𒆠 ki que? quoi? "how?"  
 
-𔕰 kwi/kwa qui/qua/que REL relative pronoun
+𔕰 kwi/kwa qui/qua/que REL relative pronoun  
 
 𒆤 KE4 -[[que]] < [[quod]]  
 𒆤 kid > [[𒆧]]𒆠𒆤 Kiš-ke4 of Kish  
@@ -19,6 +19,6 @@ DE ⇔ QE adjective suffix
 "JA"  
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/g%CA%B0e  
 
-# Question
+# Question  
 𒂊𒉡𒈠     ᵏe-nu-ma 𓍿 𓈖 𓌙 𓅯 | whence | quand  
 𒂊𒉡𒈠     when  

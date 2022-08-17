@@ -1,6 +1,6 @@
 [𓋭](𓋭) [[𓂉]] [[𓂊]] [𓁶](𓁶)  [𓁷](𓁷)  ὤψ ṓps ophas a'face [[opus]]  
 
-𓂉 𓂊
+𓂉 𓂊  
 
 𒁍𒉡 	bu-nu | face | פני p'néi (false plural)  
 𒁍𒉡 	bu-nu | face | פָּנִים paním (false singular)  

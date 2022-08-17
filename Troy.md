@@ -1,4 +1,4 @@
-𓊩 throne 
+𓊩 throne  
 
 𒋫𒊒𒄿𒊭 Truwisa Troy ! ( [[𒌷]][[𒃾]]𒇻𒊭 Wilusa)  
 

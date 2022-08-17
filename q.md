@@ -1,6 +1,7 @@
 [𓏘](𓏘) qur cairn  
 [𓊖](𓊖) [kur](kur) [gorod](gorod)  
 [𓐍](𓐍) kreis circle  
+[[𐍈]] ƕO •QUO  
 [𓎡](𓎡) cup  
 [𓎼](𓎼) giebel  
 [𓆓](𓆓) dqju ?  

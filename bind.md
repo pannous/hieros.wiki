@@ -1,6 +1,6 @@
-# bind  => [[band]]  wend
+# bind  => [[band]]  wend  
 
-𔐠 bind bi'hand #LIGARE 
+𔐠 bind bi'hand #LIGARE  
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
@@ -60,9 +60,9 @@ bind ⇔ [[cord]]
 𒋆𒌅 rik-tu ⋍ right ⇔ writ?  
 𒋆𒌅 	will  
 
-# other notable roots
+# other notable roots  
 
-## rig
+## rig  
 𒋆𒋢 	rik-su rigging PIE *reyg- “to bind”  
 𒋆𒋢 	binding, bond, knot  
 
@@ -79,6 +79,6 @@ bind ⇔ [[cord]]
 
 => [[𓌝]] 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/  
 
-## zurren
+## zurren  
 zurgi ზურგი = [[back]] #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
 

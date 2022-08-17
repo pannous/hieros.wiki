@@ -1,4 +1,4 @@
-𔒒 #SPHINX
+𔒒 #SPHINX  
 
 𓊏 𓊪 𓏲 𓏯 sp.p.vn.𓏯  Σφίγξ σφίγγω (sphíngō, “to squeeze, to strangle” (whence also sphincter)  
 𓊏 𓊪 𓏲 𓏯 šzp.p.vn.𓏯  sphinx  
