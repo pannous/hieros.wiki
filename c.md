@@ -1,8 +1,10 @@
 [𓍿](𓍿) [[𓎀]] ⇔ 𓐝? 𓏔 𓏕  
+[[𔗔]] sa (english za french ca)
 [[𓊆]] 𓏤  קִיר kir < court > سور sūr sure  
 [[𒄑]]  
 [[𓐝]] com?  
 [[ⲥ]] sc / st ⲥⲓⲩ stár siriᵘˢ sphere  
+கோ kō
 
 𔗐 𔗎 𔗏 𔗏𔗎 𔗎𔗏 𔖶 𔖷 𓍸 𓍷 𓍶 𓍲  
 

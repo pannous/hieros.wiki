@@ -6,6 +6,8 @@
 
 ♀ Venus < [[gyne]] gʷḗn queen  
 
+♀ Venus < Janus < Devus Deivan 𔗢 /TANA/ Diana ♀ ?
+
 ♀ gʷḗn ⇔ Kunde Kunigunde ?  
 
 𒉿𒈾𒀜𒋾𒅖	/wanattis/ woman ⇔ [phoenit](phoenix) native 𓄟 𓅸  

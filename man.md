@@ -5,14 +5,17 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who”  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
 
-𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>  
+𒌋 MAN mono 1 [[moon]] [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  
-𒌋𒌋𒌋 many moons month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
+𒌋𒌋𒌋 many moons month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes 𓄟 Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
+𒌗 𔖰𔖰𔖰𔖰 𔖮𔖮𔖮𔖮 𔖭𔖭𔖭𔖭 木 mù… MINUS MANs  𔗘 𓇷 𓇸 🌑 🌒 🌓 🌔 🌕 🌖 🌗 🌘 𒌙 𒌘 𒌗 𒌓 𔗘 𔖻 𔖷 𔖶 VIR 4 
+
 ![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
 
 𓀀 man  
 𓀀 𓀀 men man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
+𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ
 
 𓀀 man https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/-mn%CC%A5 ⇔ -μᾰ [[ma]]  
 *-mḗn (< **-mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).  
@@ -20,8 +23,9 @@
 
 𓅖 𓇋𓇋 𓅱 𓈗  semen, [[seed]] of [man](min)  ⇔ [[emmer]] 𓅓 𓅓 𓈒 𓈒 𓈒  
 
-𓍘 𓇋 𓅆  …tor …tian (s)tan ton  
 𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman |  
+
+𓍘 𓇋 𓅆  …tor …tian (s)tan ton  
 
 [[𓏛]] < nomen > [[NAM]] 𒉆 omen [[name]]  
 

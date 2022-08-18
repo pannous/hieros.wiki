@@ -1,5 +1,6 @@
 𓌴 𓁹 𓄿 𓄿  [[mir]] mvoyer  
 
+
 [𓏖](𓏖) [[𓏗]]  𐍃𐌰𐌹𐍈𐌰 sehen < segen/sagen 𒅆𒂟 SIG sigma sema sign ++  
 [𓏖](𓏖) [[𓏗]]  𐍃𐌰𐌹𐍈𐌰 sehen < gucken ku.kan gani@Hausa kàn 看 hand  
 𒅆𒍣 SI ligature see  
@@ -23,6 +24,10 @@ mir [[ma]]ra רָאָה ra'ah •reússō λεύσσω leússō ⇔ [[rise]]
 ⇔  
 𓈖 𓍇 𓏌 𓁹 | see, look | nadzar : sight, look نَظَرَ naẓara  
 𓈖 𓍇 𓏌 𓁹 | see, sea  | See=Nazareth נָצְרַת ⇔ naked nature  
+
+𔖫 𓋴 staff s/ǧ ? 
+𔖫𔐤𔑣𔓯 "see" na-ti-iri
+
 
 nazar 1.  look, gaze, eye, evil eye  
 

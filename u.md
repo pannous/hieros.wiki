@@ -1,8 +1,10 @@
 [𓅱](𓅱) [[𓍢]] [[𓏲]] [[𒌋]] [[𒌑]]  
 
-u did not exist as pure letter for a long time but instead developed from syllables / sounds w,v,un,rn,wr,pho  
+u did not exist as pure letter for a long time but instead developed from syllables / sounds w,v,hu,un,rn,wr,pho  
 
-ù 𒅇 < pro… with?  
+ù 𒌋 𒅇 < pro… with?  
+
+ũ 𒌋 𔓷 < hand 𓎛𓈖𓂝 con/and
 
 ṷ =: w  
 

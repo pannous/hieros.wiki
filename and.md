@@ -1,3 +1,7 @@
+𓎛𓈖𓂝 #hna ḫna con hand > and  (𓂝𓂝<>𓂞)
+
+
+
 [AND](https://en.wiktionary.org/wiki/and#Translations)  
 END! used at the end of a list to indicate the last item  
 
