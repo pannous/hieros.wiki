@@ -34,3 +34,4 @@ yi syllabary:  1974 by the local Chinese government --
 ꁐ pyt  
 ꁕ pyr  
 ꀷ byr  
+
