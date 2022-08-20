@@ -1,3 +1,10 @@
+𔗄 #MILLE 1000 =>
+𔖟 #MALus bad <> 
+𔖟 𐘼 ZE 𐀽 ze  •sick 𓌳
+𔓀 wá/wíⁿ #BON •bon/bien win "good" •Biene 𓆤 insect:unsick
+
+𓊗
+
 𓊗 [[sambet]] 𓊃𓊪𓊗  
 
 𐌼𐌴𐌻 	 mal, Mal, Mahl < Messe/Meißel!! <<	 time,hour,writing,scripture  
