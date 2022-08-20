@@ -1,5 +1,9 @@
 [[𓇷]] [[𓇸]] [[𓇹]] [[𓇺]] ⇔ 𓏠 𓈖 𓃒 [[𓄏]] [[𓄋]] [taur]  
 
+𔓷 ha half •hel 🌕🌞☼ 
+𓇷 halb half-moon 
+𓇸 ¼ quarter-moon?
+
 𓇋 𓂝 𓎛 | moon | jꜥḥ יָרֵחַ yaréakh !  
 𓇋 𓂝 𓎛 | moon | VArH 𒁇𒄷 	war-ḫu[[ma]] 	the moon ⇔  
 

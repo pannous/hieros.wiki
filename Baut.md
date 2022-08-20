@@ -5,8 +5,12 @@
 [[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
 𒀉𒂦 baut < protect 𒀉𒂦𒅅 ?  
 
+𔑛 baut πta₆ build …
+𔑛𔒴.𔓷 bautanu.ḫaᵇ ich habe gebaut <> 𒁀 𒉡  ba-nu •bauen בָּנָה
+
 𓇋 𓈖 𓂋 𓊌 | stone | πέτνρ petner < pétra πέτρα < [[baut]]  
 
+𔔭 STELE 𔔭 𔗬𔗐𔖪 /waniᵗ/za •ponts <> [phønit](phoenix) [[baut]] 碑 pî <> 𔖔 
 
 see [[wall]] [[house]]  
 
@@ -60,7 +64,7 @@ húsbóndi husbond poon Hausherr  𐍆𐍂𐌰𐌿𐌾𐌰 ⇔ сто́пан st
 
 
 
-# 𓆣 beetle ⇔ baut  
+# 𓆣 beetle ⇔ baut
 𒉺𒋫𒄣 	pa-ta-qu pyutk Tocharian +++  
 𒉺𒋫𒄣 	pa-ta-qu pyutk > վիճակ vičak ⇔ עיצב itsév πλάσσω plássō  
 𒉺𒋫𒄣 	create, to shape  

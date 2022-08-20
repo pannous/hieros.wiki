@@ -1,4 +1,4 @@
-# Peculiar  
+# Peculiar
 
 PIE had a peculiar yet almost ubiquitous [[sound-change]] between  
 
@@ -15,6 +15,9 @@ QV quod > what OK
 ч 𐡊 kappa cobra 𓆑 kur  
 ч ⋍ 4 quattro [[θ]]ετρα / four  
 
+𔔤 ≠ 𔗟 •pou ≠ kou 
+𓊪 ≠ 口 •pou ≠ kou 
+𔔣 ≠ 𔗟 •pou ≠ kou 
 
 #confusion between K/P often lead to ø deletion  
 𒄿 "I"  
