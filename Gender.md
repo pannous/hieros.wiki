@@ -1,7 +1,7 @@
-# Gender 𓄿 𓅱 𓅮 𓅭 𓅬
+# Gender 𓄿 𓅱 𓅮 𓅭 𓅬  
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
-### Gender in Linear A/B 𐀠 𐀁 𐀴
+### Gender in Linear A/B 𐀠 𐀁 𐀴  
 
 𐙫 I 𐘇 A 𐘇 a neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
@@ -14,7 +14,7 @@ Linear-B
 𐂊	SAU  die Sau sod! sog gilt  
 𐂋	ESAU der Eber boar pig pork  
 
-# VIR 𓆑
+# VIR 𓆑  
 𐀞 pa' fēil 非 𐀸 vn 𐀺 > vir "male" person  
 𐘂 PA male පුරුෂ puruṣa පිරිමි pirimi (IE Sinhalese) ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
 
@@ -42,7 +42,7 @@ Collective / Kid forms might correspond to neuter
 
 𐁒 ⋍ 𐘏 same series in Linear B/A orthography  
 
-# Mixed orthography
+# Mixed orthography  
 The linear A form 𐘠 TI (⋍ 𐀴 ti) occurs in Linear B  
 𐀥 => 𐂆 ≠ 𐂇  
 𐁒 => 𐂈 ≠ 𐂉  
@@ -81,14 +81,14 @@ Interestingly some ligature series extend to non-animals:
 𔐑 sir 𓇓 ⇔ 𐙛 si ??  
 𔐑 #king ⇔ 𔐏 𔐐 𔐑 𔐒 lord 𔖙 ⇔ 𒃲 ⇔ [[𒈗]] = 𒃲 + 𒇽  
 
-# Gender in Luwian
+# Gender in Luwian  
 𔕠 #VIR (gēr)man 戈 个  
-𔑘 #FEMINA #MATER woman! oval eve => 𔐱 <> 𔖙 𐙡 Ω 𔖚 𔖛 •oMEGA <> femme.mata
-𔑘 ia 𓏏 𓆇 theia 𐀴 ti theï 
-𔗽 laₓ 𐘙 le 𐀩 re 𔗹 hur (feminine Gender?) 𔗽 <> 𐀴 ti ?
+𔑘 #FEMINA #MATER woman! oval eve => 𔐱 ⇔ 𔖙 𐙡 Ω 𔖚 𔖛 •oMEGA ⇔ femme.mata  
+𔑘 ia 𓏏 𓆇 theia 𐀴 ti theï  
+𔗽 laₓ 𐘙 le 𐀩 re 𔗹 hur (feminine Gender?) 𔗽 ⇔ 𐀴 ti ?  
 
 
-# Gender in Egyptian
+# Gender in Egyptian  
 Instead of ligature 𐘠 TI 𐀴 ti, 𓏏 ta is simply added to the end of a word,  
 either as orthographic convention or reflecting true phonetic formation in Semitic languages and beyond.  
 
@@ -96,7 +96,7 @@ swine,sow => sod
 
 It is possible, but unprovable, that the phonetic reading only developed under such orthographic convention.  
 
-# Gender ligatures in other systems … lost?
+# Gender ligatures in other systems … lost?  
 
 𒁍𒄩𒇻 	pu-ḫa-lu  
 
@@ -106,16 +106,16 @@ It is possible, but unprovable, that the phonetic reading only developed under s
 𒋚  šah sah2 ŠAḪ, ŠAḪ2 sow/swine  
 𒋚  SHUBUR / ŠUBUR > εber > Eber @ Schuber Schuppen  
 
-# Gender in Chinese
+# Gender in Chinese  
 Mostly merely orthographic  
 他 tā 亻rén ⇔ 人 𐀪 rin ⇔ ἄρσην  
 她 tā 女	 nǚ ⇔ 妳 nin  
 地 de neutral genitive ⇔ tā 它  
 
-# Gender table / map
+# Gender table / map  
 Todo: visualize the different gender suffixes in IE and neighboring languages  
 
-# Notes
+# Notes  
 The female 𐂊 Δ delta can be explicit as in δέλφαξ délphax sow ⇔ porks ferkel  
 
 𔓬 #MONS mountain ⇔ munus 𒊩 𐘠  

@@ -16,16 +16,16 @@ Three near perfect matches for “axe”
 3. 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔  גַּרְזֶן גרזן garzen ☑  
 4. 𓃀 𓈔 bárd beil  
 
-𔔼 | axe | बन्चरो bancaro <> 𔖝 PAN 
-𔔼 | axe | ፋስ fas < πᾶς 𔖝 𔗣 
-𔔼 | axe | 𓐍 𓊪 𓈙 •karpaš < πᾶς 𔖝 𔗣 
-𔔼 | axe | 𓐍 𓊪 𓈙 •kirpeš > kirves √ carve
-𔔼 | axe | कुल्हाड़ी kulhāṛī < 𔖝 𓎟 𒆗 kall 𐘾𐘘 kalu <> Keil
-𔔼 | axe | pilakku Beil <> poly voll…
-𔔼 | axe | балта balta palta 𓃀 𓏏 𓌏 panta 𔖝
-𔔼 | axe | #ASCIA “axe” 𐌰𐌵𐌹𐌶𐌹 <> 𔔣 Erz ARGENTUM 
+𔔼 | axe | बन्चरो bancaro ⇔ 𔖝 PAN  
+𔔼 | axe | ፋስ fas < πᾶς 𔖝 𔗣  
+𔔼 | axe | 𓐍 𓊪 𓈙 •karpaš < πᾶς 𔖝 𔗣  
+𔔼 | axe | 𓐍 𓊪 𓈙 •kirpeš > kirves √ carve  
+𔔼 | axe | कुल्हाड़ी kulhāṛī < 𔖝 𓎟 𒆗 kall 𐘾𐘘 kalu ⇔ Keil  
+𔔼 | axe | pilakku Beil ⇔ poly voll…  
+𔔼 | axe | балта balta palta 𓃀 𓏏 𓌏 panta 𔖝  
+𔔼 | axe | #ASCIA “axe” 𐌰𐌵𐌹𐌶𐌹 ⇔ 𔔣 Erz ARGENTUM  
 
-# [[part]] [[beat]]
+# [[part]] [[beat]]  
 𒉻𒊒 	pat-ru  
 𒉻𒊒 	dagger, sword  
 ⇔  

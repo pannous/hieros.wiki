@@ -2,6 +2,8 @@
 
 𒄈 GÍR 个 gèr [[𒄉]] [[dagger]]  
 
+𔕟 •dagger da[[ger]] ⋍ 𔕠 zíʳ sir (man)  
+
 𓄿 𓈎 𓎛 𓅱 | battle-axe | arqrhr aqHu axe  ⇔ 𓈎 𓎛 𓅱 GER !  
 
 𓎼 𓂋 𓀁 | silence | خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ ḵarasa 𓎼 𓂋 𓍅 𓀁 lie  

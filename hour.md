@@ -6,6 +6,9 @@
 
 𒌨 𒊏 ur-ra Uhr [hora](https://en.wikipedia.org/wiki/Horae) hour 🌣𓇳: day time  
 
+āra/i- 'time' era Ära @ Luwian ⇔ far (long)  
+
+
 [[𓇼]] 𓏏 𓏤 hour: Stunde ⇔ start  
 𓇼 𓇋 𓇋||hour watcher, astronomer|Späher 𓋴 𓃀 𓄿 𓇼 𓇳  ⇔ 𓋴𓃀𓇼 student ?  
 𓇼 𓇋 𓇋||hour watcher, astronomer|astro… star'er  skope  

@@ -1,4 +1,4 @@
-𓎛𓈖𓂝 #hna ḫna con hand > and  (𓂝𓂝<>𓂞)
+𓎛𓈖𓂝 #hna ḫna con hand > and  (𓂝𓂝⇔𓂞)  
 
 
 

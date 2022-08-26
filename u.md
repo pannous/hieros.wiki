@@ -4,7 +4,7 @@ u did not exist as pure letter for a long time but instead developed from syllab
 
 ù 𒌋 𒅇 < pro… with?  
 
-ũ 𒌋 𔓷 < hand 𓎛𓈖𓂝 con/and
+ũ 𒌋 𔓷 < hand 𓎛𓈖𓂝 con/and  
 
 ṷ =: w  
 

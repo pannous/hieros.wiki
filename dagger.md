@@ -1,5 +1,7 @@
 𐀅 da dagger 𔘙  
 
+𔕠 zíʳ δir sir (man) ⇔ 𔕟 [[ger]] da²[[ger]] [[dagger]]  
+
 # “fist” 𓆑 𓐍 𓂝 [[𓂬]]  
 
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | pugnale √pūgnus “[[fist]]” poniard punhal  +++?  

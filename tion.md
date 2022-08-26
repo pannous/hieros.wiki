@@ -2,11 +2,17 @@
 -[[𓏝]]  
 -[[𓌙]] tion -tang -𓏏𓅱𓍱  
 -[[𓍼]]  
--ition *-tyon -ity -ety ty  
+-ition PIE *-tyon -ity -ety ty -tiō (“verbal abstract noun suffix”) PIE *-tis see [[ty]][[on]]  
 -ութիւն -utʿiwn -ություն -utʰjun  
 -et[[ism]] -etion -ition  
 -ton -[[tum]] -[[dom]]  
 -th slow ⇨ sloth  
+-ttn Luwian  
+-ant observant militant … (Luwian) (present participle)  
+
+The t forms are opaguely reanalyzeable  
+nation : nat.ion vs na.tion (né=born)  
+-ութիւն : -ոյթ.իւն -oyt.ʿiwn  ⇔ -wa-na /wan/ -an (Luwian) -ian Egyptian  
 
 𓎘 𓅱 𓏝 | inscription |  
 𓎘 𓅱 𓍼 | inscription |  

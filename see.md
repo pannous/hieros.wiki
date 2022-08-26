@@ -25,9 +25,9 @@ mir [[ma]]ra רָאָה ra'ah •reússō λεύσσω leússō ⇔ [[rise]]
 𓈖 𓍇 𓏌 𓁹 | see, look | nadzar : sight, look نَظَرَ naẓara  
 𓈖 𓍇 𓏌 𓁹 | see, sea  | See=Nazareth נָצְרַת ⇔ naked nature  
 
-𔖫 𔐤 𔑣 𔓯 "see" na-ti-i 
+𔖫 𔐤 𔑣 𔓯 "see" na-ti-i  
 
-𔖫 𓋴 staff s/ǧ ? 
+𔖫 𓋴 staff s/ǧ ?  
 
 
 nazar 1.  look, gaze, eye, evil eye  

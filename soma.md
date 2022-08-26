@@ -1,5 +1,5 @@
 [𓄥](𓄥) σῶμα sôma “body”  
-[[𔕰]] kwai in 𔕰𔗔𔓷 some-body 
+[[𔕰]] kwai in 𔕰𔗔𔓷 some-body  
 [[𒋢]]𒈬 soma: my body  
 𒍮𒊒 	zum-ru somar “body” …mere  
 

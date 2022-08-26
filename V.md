@@ -3,6 +3,8 @@
 [𓐃](𓐃)  
 e < و vowel < whirl < •ghvrl < curl  
 
+𐋊  CARIAN LETTER MB MV! 𓅓 (owl) [[ambi]]valent hieratic forms similar  
+
 νvυ The Aegean showed some pn ⇨ vn ⇨ v/n dialectic  ⲏ  
 
 𐁅	NWA never ¬ NO 𓂜 𐁅 nix 𐀛	 FIGS  

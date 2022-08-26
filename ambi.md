@@ -2,6 +2,11 @@
 
 AMBI [[𓌰]] [[𓅓]] ύπι > [[PRO]] > BR / FR ?  
 
+𐋊  CARIAN LETTER MB  MV!  
+𐋋  CARIAN LETTER MB2  
+𐋌  CARIAN LETTER MB3 µ  
+𐋍  CARIAN LETTER MB4 µP MP  
+
 [[𓌴]] 𓁹 𓄿 𓅱 / [[𓌳]] 𓄿 𓅱  
 [[ambi]]valent  
 ⲙⲃⲉⲣⲓ    newly, recently  

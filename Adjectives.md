@@ -5,14 +5,14 @@ Adjectives via suffix **-ty** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[
 Adjectives via suffix **-tive** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
 Adjectives via suffix **-t…** -[[𓏜]] -de -的  pregnant = 𓃀 𓂓 𓁑 [[𓏜]] **-tī** *-tia**  
 Adjectives via suffix **-ti** -[[𒋾]] ⇔ -[[𒌅]] [[tu]]  ⇔ -[[tion]]  
-Adjectives via suffix **-ti** •𐀴 ti 𐘠 TI > 𔓯 I
+Adjectives via suffix **-ti** •𐀴 ti 𐘠 TI > 𔓯 I  
 Adjectives via suffix **-y** -[𓇋𓇋](𓇋𓇋) -𓏮  𔓯 I -y {__} -iya fun => funny  -wie -ji -ij -ig -ious -ish 𒍑 uš -US -𐌰𐍃 -id  
-Adjectives via suffix **-ia**  [[𓇋𓇋]] -ية faranchia 𔓯 I -y -iya french 
-Adjectives via suffix **-ial** [[𓇋𓇋]] -il(i) -ali genial 𔔹𔓯 𔗲𔓯 𔒗𔓯 ?
-Adjectives via suffix **-ful** [[𓇋𓇋]] -ful 𔗷𔗲 𔗷𔔹 woeful 𓅱𓅪𓅨 -voll <> [[faire]] (full paleo value)
-Adjectives via suffix **-il** [[𓇋𓇋]] -il(i) infantil 
-Adjectives via suffix **-al** [[𓇋𓇋]] -ala -ali 𔗷𔗲 𔗷𔔹 𔗷𔒗 fanal
-Adjectives via suffix **-ly** [[𓇋𓇋]] -il(i) -ali friendly
+Adjectives via suffix **-ia**  [[𓇋𓇋]] -ية faranchia 𔓯 I -y -iya french  
+Adjectives via suffix **-ial** [[𓇋𓇋]] -il(i) -ali genial 𔔹𔓯 𔗲𔓯 𔒗𔓯 ?  
+Adjectives via suffix **-ful** [[𓇋𓇋]] -ful 𔗷𔗲 𔗷𔔹 woeful 𓅱𓅪𓅨 -voll ⇔ [[faire]] (full paleo value)  
+Adjectives via suffix **-il** [[𓇋𓇋]] -il(i) infantil  
+Adjectives via suffix **-al** [[𓇋𓇋]] -ala -ali 𔗷𔗲 𔗷𔔹 𔗷𔒗 fanal  
+Adjectives via suffix **-ly** [[𓇋𓇋]] -il(i) -ali friendly  
 Adjectives via suffix **-lich** -[[like]] ly-  
 Adjectives via suffix **-ich** -ig -lig -lich -[[like]] ly-  
 

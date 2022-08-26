@@ -100,3 +100,5 @@ moon    itud   ⇔ 𓇋𓆵𓇳 Iterate 𓇹 iaH 𓇋[[𓎛]]𓅆  ⇔ 𓇋𓂝�
 
 Given that Egypt had [very strong ties](https://en.wikipedia.org/wiki/Egypt%E2%80%93Mesopotamia_relations) [with Elam](home) in the 4th millennium, it is unsurprising, that many of the above words are similar in both languages.  
 
+
+𒍯 74607 𒍯 1236F CUNEIFORM SIGN KAP ELAMITE ?  

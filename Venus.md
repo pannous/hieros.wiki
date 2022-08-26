@@ -6,7 +6,7 @@
 
 ♀ Venus < [[gyne]] gʷḗn queen  
 
-♀ Venus < Janus < Devus Deivan 𔗢 /TANA/ Diana ♀ ?
+♀ Venus < Janus < Devus Deivan 𔗢 /TANA/ Diana ♀ ?  
 
 ♀ gʷḗn ⇔ Kunde Kunigunde ?  
 

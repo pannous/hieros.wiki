@@ -1,7 +1,7 @@
 scrape > carve Kerbe PIE *gerbʰ- “[[scratch]]” [[scrit]] [[script]]  
 
-  
-𓐍 𓊪 𓈙 | axe | 𔔼 •kirpeš > kirves √ carve 
+
+𓐍 𓊪 𓈙 | axe | 𔔼 •kirpeš > kirves √ carve  
 
 
 [[𒆰]] Keil cull  

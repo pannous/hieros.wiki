@@ -26,12 +26,12 @@ mai- Hausa adjective prefix:  mai dauɗa = dirty
 marr frymë  ⋍ make breath ⇔ πνεῦμα  [[RN]]  
 
 
-# bound suffix -𓅓
--mak -mek -ma as bound verb form:
-𓈝 𓅓 𓂻  S-ar.ma 𔑙 /SARMA/ 𔑚 /SARMA₂/ <> [[march]]  𓐛 𓊃 𓂻 march
+# bound suffix -𓅓  
+-mak -mek -ma as bound verb form:  
+𓈝 𓅓 𓂻  S-ar.ma 𔑙 /SARMA/ 𔑚 /SARMA₂/ ⇔ [[march]]  𓐛 𓊃 𓂻 march  
 𓋴 𓆓 𓄔 𓅓 #sḏmᵃ hear < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian [[causative]]  
 
-𔑙 /SARMA/ 𔑚 /SARMA₂/  "ma" is supported by 𔖻 mi/•ma/men/machen/make?
+𔑙 /SARMA/ 𔑚 /SARMA₂/  "ma" is supported by 𔖻 mi/•ma/men/machen/make?  
 
 https://en.wiktionary.org/wiki/marr_frym%C3%AB  
 

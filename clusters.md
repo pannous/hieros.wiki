@@ -1,10 +1,10 @@
 See [[fruit]] and [[plant]] for prime Examples of Eurasian clusters  
 see [[subtleties]] for Egyptian hieroglyph clusters  
 
-See [[???]] for proposed (Alternative) roots
-boss @ Boğazköy < Bolgaz.Kur
-boss > basileus > Ba'al > 霸 bà
-boss ~ bees 𓆤 Biene ~ Wanax
+See [???](???) for proposed (Alternative) roots  
+boss @ Boğazköy < Bolgaz.Kur  
+boss > basileus > Ba'al > 霸 bà  
+boss ⋍ bees 𓆤 Biene ⋍ Wanax  
 
 
  Hittites, Hattians, Hurrians Ur'artians  => Hatrians ! Kathrin Katharina Hadrians wall! ↔ Haryans! Artisans?  

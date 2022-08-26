@@ -157,11 +157,14 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 3630 BC: **Silk** garments (sericulture) in China  
 * 3500 BC: Domestication of the **horse** (maybe 1000 years earlier) as pack & drough animal, riding maybe later.  
 * 3500 BC: **Wine** as general anesthesia in Sumer, after millennia of usage as durable **juice**  
+* 3500 BC: Very early Indus script signs in Pakistan http://news.bbc.co.uk/1/hi/sci/tech/334517.stm ⇔ King Scorpion  
 * 3500 BC: **Cylinder Seal** **emblem** in Uruk and Susa after stamp seals in the Halaf culture  
 * 3400-3100 BC: **tattoos** in southern Europe, after [[Ubaid]] and likely Upper Paleolithic  
 * 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)  
 * 3000 BC: Internationally Standardized weights!  
 * 2800 BC: copper [**mirror**](https://en.wikipedia.org/wiki/Keros-Syros_culture#/media/File:Frying_pan_080714.jpg) or earlier  
+* 2600 BC: Cotton was woven and dyed for clothing in Harappa (see 5000BC Cotton threads)  
+* 2600 BC: "fowl for fighting" Harappa  
 
 Standardized specialized [[professions]]  
 

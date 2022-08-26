@@ -929,3 +929,7 @@ Maybe it encapsulated both 𐘂 PA and 𐘠 TI 𐀴 ti into one abstract 𓅮 π
 
 Interestingly some ligature series extend to non-animals:  
 𐘚 I 𐀂 i yad 𐘛 "hand" ⇔ 𐘈 SE 𐀮 𐁁  
+
+
+𐋂  CARIAN LETTER ST Cζ  
+𐋃  CARIAN LETTER ST₂ Cζ ⇔ K@Hindu  

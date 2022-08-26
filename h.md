@@ -8,6 +8,7 @@
 H is the final destination (before aeiou => ø) of many sound change erosions over time,  
 see [[x]], [[ch]], [[sh]], [[s]], [[g]], [[d]] and [[p]]>[[ph]]>[[h]]  
 
+𐋏  CARIAN LETTER E₂  
 𒂊 E < 𒂍 É < HEim < Kammer  
 𒂊 E < 𒂍 É < hall < calla (street, saloon) [[𓉔]]  
 

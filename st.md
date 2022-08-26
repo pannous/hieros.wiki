@@ -16,6 +16,9 @@
 ⇔ stock stick [[stab]] staff [[stamp]]  
 𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  
 
+𐋂  CARIAN LETTER ST Cζ  
+𐋃  CARIAN LETTER ST₂ Cζ ⇔ K@Hindu  
+
 set up ⇔ set down  
 lie ստել		əstɛl		a¬stell a'stell  
 sit նստել	nəstɛl	ne¬stell hin'stell : set  

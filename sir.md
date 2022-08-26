@@ -7,6 +7,9 @@
 𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]]  
 
 
+𔕠 zíʳ δir sir (man) ⇔ 𔕟 [[ger]] da²[[ger]] [[dagger]]  
+
+
 𒈦𒋤 𒍢𒊒 MAS.SÙ ṣi-ru massimo leader (august=erhaben)  
 
 士 shi 仕 shì 师 shī 者 zhě  sir, scholar … ⇔ zhī 知  
