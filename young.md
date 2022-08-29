@@ -20,7 +20,7 @@ niaon
 
 
 𓂋 𓈖 rein <> name 𒉆 ?
-𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh|  rein.puhuna 𒁍𒄷𒈾;𒁍𒌋𒈾;𒁍𒌦𒈾	puhu.na; pu-hu-na; pu-u-na; pu-un-na 
+𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh|  rein.puhuna 𒁍𒄷𒈾;𒁍𒌋𒈾;𒁍𒌦𒈾	puhu.na; pu-hu-na; pu-u-na; pu-un-na boyᵒⁿ 
 𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh|  rein.pure puer ペウレ pewre άπλερος áplero
 𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh|  rein.pota पोत  
 𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | fresh water | rein ᵖwater 𓊪 𓅱 𓆶 𓏝 fresh  

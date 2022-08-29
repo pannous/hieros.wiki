@@ -4,11 +4,10 @@
 𓊃 𓀀 𓏤  sir: some man someone  
 𓊃𓇋𓀀 Sir: man  
 
-𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]]  
+𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]] [[gero]]nt 
 
-
-𒁍 SÍR sehr reich "rich" sir @ Elamite
-
+𒁍 SÍR sehr reich "rich" siôr@Romance sir@Elamite <> 𓋴 𓇋 𓎛 𓃶 noble Syrer syrian 
+𒁍 SÍR siôr <> sieur sire sir < senior ??
 
 𔕠 zíʳ δir sir (man) ⇔ 𔕟 [[ger]] da²[[ger]] [[dagger]]  
 

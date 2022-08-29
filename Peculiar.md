@@ -44,6 +44,10 @@ QV quod > what OK
 
 𓊵 𓏏 𓊪 hotep ἡσυχία hēsukhía (𓊪 口 kou) peculiar
 
+𓐪 𓂧 𓀨 #qd kupiti peculiar
+
+𒄿𒉿𒅖;𒄭𒉿𒀊	ipiš; i-pi-iš; 𐌰𐌵𐌹𐌶𐌹 aqizi axe <> kapak
+
 
 # Great Examples  
 ## wolf  
