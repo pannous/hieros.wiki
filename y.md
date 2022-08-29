@@ -1,3 +1,4 @@
+𒄿
 [𓇌](𓇌)  羽 yǔ feather [[dual]]  
 [[epsilon]] [[ypsilon]] yā 丫 丨丷 yibā  
 yà 亚 业 yè  
@@ -13,7 +14,10 @@ y ⋍ λ (ii⋍ll in Lloret, [[child]] )
 
 y < 𐎊 < 𓐍 𓎛  
 
-
+Y 𒄿
+AYA	𒀀𒀀
+AYA2	𒀀
+AYA4	𒆹
 
 Ⲯ 	ⲯ 	700 	Epsi 	Ψ, ψ psi vs Ypsilon  
 𐰱	IC *YPC Ypsilon psi  

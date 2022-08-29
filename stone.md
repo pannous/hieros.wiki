@@ -11,7 +11,7 @@
 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
 
 
-𓅙 𓃀 𓏏 𓊌 |brick | 𒌑𒉺𒀜 ú-pa-at "brick" ⇔
+𓅙 𓃀 𓏏 𓊌 | brick | 𒌑𒉺𒀜 ú-pa-at "brick" ⇔
 
 𒌨𒁉𒌅 	ur-bi-tu ⇔ πέτρα build baut beith  
 𒌨𒁉𒌅 	a stone  

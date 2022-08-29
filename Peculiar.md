@@ -42,6 +42,9 @@ QV quod > what OK
 
 [[𒄑]]𒉈𒂵𒈩 Bilgameš Bil2-ga-meš3 𒄑𒂆𒈦 Gilgameš  
 
+𓊵 𓏏 𓊪 hotep ἡσυχία hēsukhía (𓊪 口 kou) peculiar
+
+
 # Great Examples  
 ## wolf  
 Greek: λύκος lúkos "Licht" wolf  

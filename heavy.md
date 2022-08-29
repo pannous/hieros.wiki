@@ -11,7 +11,7 @@ see [[dense]]
 
 ˢbear => schwer  
 
-# metal bars  
+# metal bars
 𒀀 𒁀 𒀸   |	a-ba-rum | lead | ⇔ barium √bary heavy ⇔ plumbum  
 [[𒆬]][[𒌓]] •KÙBAR ብሩር bərur SilBer  
 𒄖𒁀𒊒 	gu-ba-ru  (copper) bar, (metal) bar, ingot  

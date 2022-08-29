@@ -3,7 +3,7 @@
 Very fluent R⇔L peur⇔pale forms:  
 
 
-𒁄 𒄩 pal-ḫa peur fear  
+𒁄𒄩 pal-ḫa peur fear  
 𒉺𒊏𒁺 	pa-ra-du «peur'd»	terrified, to be scared  
 𒉺𒆷𒄷 	pa-LA-ḫu •pale  “revere, to fear”  
 𒉺𒆷𒄷 	pa-ra-ḫu ⋍ fear ভয় bhôẏ  

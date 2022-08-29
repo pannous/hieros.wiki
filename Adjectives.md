@@ -15,6 +15,7 @@ Adjectives via suffix **-al** [[𓇋𓇋]] -ala -ali 𔗷𔗲 𔗷𔔹 𔗷𔒗 
 Adjectives via suffix **-ly** [[𓇋𓇋]] -il(i) -ali friendly  
 Adjectives via suffix **-lich** -[[like]] ly-  
 Adjectives via suffix **-ich** -ig -lig -lich -[[like]] ly-  
+Adjectives via suffix **-ig** -𒋡 -qa -que ique -ig -y adjective marker
 
 
 These forms are perfectly preserved in [[Turk]]ish:  

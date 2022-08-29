@@ -8,16 +8,16 @@
 𔓚 #SOL sun ⇔ 𔓚 𓊅 Saal 𒊓 𐌅𐌔𐌉𐌋, 𐌅𐌑𐌉𐌋 	usil, uśil	*SOL	𔗆 sa.al ✓ ⇔	istanus "sun" 𒀭 𓇼  
 𔓚 #SOL > HELio 𒄭 ḪI •HEL 해 hae, “the Sun” ⇔ 𔓷 ha ⋍ 𔖖 ≠ 𔓏 half 𐠗 mo  
 
-# SUN ⇔ [[SHINE]] 𔗵  
+# SUN ⇔ [[SHINE]] 𔗵
 
-# 🌞 ⇔ 🌕  
+# 🌞 ⇔ 🌕
 
 🌕 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
 🌞 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 
 𒄭 ḪI •HEL 𒄭 ŠAR₂ 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60 [[𓐍]] CHR •circle  KUR [[𓊖]] …  
 
-# Sarah 𓊃𓅱𓇳  
+# Sarah 𓊃𓅱𓇳
 𓊃𓅱𓇳 #śwʳᵃ #śwⁿ 𔗆 sa₄ sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  

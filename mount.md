@@ -5,6 +5,8 @@
 
 [[𒆳]] KUR 𒄯 ḫar < ḫur < [[kur]] 𒄯[[𒃻]][[𒌋𒌋]] mountains (•murntwin/moontwin/•KurSchanZen) 𒄯𒊕 ḪUR.SAG  
 
+𒄠 mount ~ maintenant!
+
 mount ⇔ month 𓇺 [[moon]]  
 mount ⇔ mouth [[𓂎]]  
 mount ⇔ [Monument](https://www.theguardian.com/science/2021/may/28/site-in-syria-could-be-worlds-oldest-war-memorial-study-finds) [[𓏠]] 𓈖 𓏌 𓅂 mausoleum  مَقْبَرَة maqbara  

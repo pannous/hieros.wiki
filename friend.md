@@ -2,6 +2,9 @@
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | con[[opus]] ⋍ comrade  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con AMIGO 𓌰 𓅓 𓋴 𓁒 𓀀 ⇔ a'Mücke ⇔ amicare [[𓌸]] 𓂋  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ 𒀉𒁀𒊒 ᵐit-ba-ru 𓅓 𓋴 𓁒 𓀀  ⲙⲉⲧϣⲫⲏⲣ 𓁒 birth  
+𓐍 𓈖 𓌰 𓂻 𓀀 | •friend | 𒆍𒅕𒊏 kán-ir-ra comrade
+
+𒂁𒋾𒅕 duk-ti-ir «doctor»  dost 2ˢᵗ 2ᵗʰ friend, companion  
 
 𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ syn  
 

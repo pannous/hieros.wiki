@@ -1,4 +1,4 @@
-KUR international mega root cluster of urbanization (and Egyptian variants)  
+𒆳 KUR international mega root cluster of urbanization (and Egyptian variants)  
 
 It was of outmost importance to Indo-**Ger**manic pioneers.  
 

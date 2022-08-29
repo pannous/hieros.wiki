@@ -13,6 +13,8 @@ carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp
 
 𓋴 𓏌 𓎸 | wine of Pelusium | saraph  
 
+𒀊 AB < 𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep- < sap šap šá-ap-pan-na saft <> sirup
+
 𓇋 𓂋 𓊪 𓏊 𓏥 jrp ⇔  شَرَاب šarāb (wine) ⇔ 𓏉 socks!?  
 → Azerbaijani: şərab  
 → Kazakh: шарап (şarap)  
