@@ -7,6 +7,9 @@
 𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]]  
 
 
+𒁍 SÍR sehr reich "rich" sir @ Elamite
+
+
 𔕠 zíʳ δir sir (man) ⇔ 𔕟 [[ger]] da²[[ger]] [[dagger]]  
 
 

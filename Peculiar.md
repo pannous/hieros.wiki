@@ -1,4 +1,4 @@
-# Peculiar  
+# Peculiar
 
 PIE had a peculiar yet almost ubiquitous [[sound-change]] between  
 
@@ -17,7 +17,11 @@ QV quod > what OK
 
 𔔤 ≠ 𔗟 •pou ≠ kou  
 𓊪 ≠ 口 •pou ≠ kou  
+𓊪 ≠ 𒆪 •pou ≠ kou  
 𔔣 ≠ 𔗟 •pou ≠ kou  
+
+𒆪𒌦𒉪 ku-un-nir	:
+𒆪𒌦𒉪 •pu-un-nir փանջարա pʿanǰara پنجره panjere پنجره pencere <> पिञ्जर piñjara fenster	 window
 
 #confusion between K/P often lead to ø deletion  
 𒄿 "I"  
@@ -48,6 +52,7 @@ Sumerian: 𒈜 LUB lupo wolf
 Sumerian: 𒈜 LIK λύκος lúkos wolf  
 
 
+𒍝𒀊𒉼	za-ap-pan	Zwang ζυγόν zugón "yoke" Zügel
 
 The variation of the initial consonant between  
 Θ (Th) and Φ (Ph) in different dialects is the reason for reconstructing a labiovelar *kʷʰ.  

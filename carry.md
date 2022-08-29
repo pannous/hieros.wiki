@@ -12,6 +12,10 @@
 𓋴 𓍬 𓍿 𓄿 𓂻 | drag | גָּרַר garár جَرَّ jarra ⇔ carry  
 𓃛 𓅱 𓉔 𓂝 | carry | (according to wiki)  
 
+𒆪 KUR
+𒆪𒋾𒈾 kuʳti court:carry
+𒆪𒋾𒃻 kuʳti court:carry
+
 𒅍 gur₃ carry 𒂵 ga.ri 𒂆 𒊏 𒋃  
 𒀉𒅍 a.gur₃ worker ⇔ 𒀀𒅍 a-gur₃ "a carrier" a.il2 (sic)  
 

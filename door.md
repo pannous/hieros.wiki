@@ -7,6 +7,9 @@
 [[𓉔]] hu-el; hi-el; el; e-el; e-ul; ú-el “door, gate”
 𒌨𒂖 𒄭𒂖 𒂖 𒂊𒂖 𒂍𒂖 𒌑𒂖
 
+𒄬𒋾; 𒄩𒀠𒋼𒋼 doorpost, jamb 	hal-ti; ha-al-te-te	"halt"
+
+
 Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)  
 
 [[𓉐]] [[ⲣ]]ⲟ •ports vs  
