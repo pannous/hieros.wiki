@@ -15,6 +15,8 @@
 🌞 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 
 
+𓇋 𓂝 𓎛 | moon | pjꜥḥ buran bulan bu.lune 
+𓇋 𓂝 𓎛 | moon | pjꜥḥ bura {night}[[fire]] 𒈾𒀊𒅕 na-ap-ir; 𒈾𒎕 na-pir
 𓇋 𓂝 𓎛 | moon | jꜥḥ יָרֵחַ yaréakh !  
 𓇋 𓂝 𓎛 | moon | VArH 𒁇𒄷 	war-ḫu[[ma]] 	the moon ⇔  
 
@@ -61,6 +63,7 @@
 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script) 𓇋 𓂝 𓎛 jꜥḥ ⲓⲟϩ < /•šir/  
 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!) <  
 ☽ տարի tari 𐌕𐌉𐌖𐌓 tiur 달 [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ  
+☽ տարի tari 𐌕𐌉𐌖𐌓 tiur მთვარე mtvare ma.tvare 𒌋𒌋 man.tvare
 ⇔  
 𓇹 arcu 𒅈𒄷 	ar-ḫu cow, the moon 𓏠 𓈖 𓃒 ⇔  [[𓄏]] 𓄋 k[[horn]]  
 

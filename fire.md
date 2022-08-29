@@ -84,3 +84,6 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 𒄿𒊭𒌅 	ᶜi-ša-tu ⇔ Tűz  
 𒄿𒊭𒌅 	ʱi-ša-tu ⇔ heiss  
 𒄿𒊭𒌅 	fire  
+
+𓇋 𓂝 𓎛 | moon | pjꜥḥ bura {night}[[fire]] 𒈾𒀊𒅕 na-ap-ir; 𒈾𒎕 na-pir
+𓇋 𓂝 𓎛 | moon | pjꜥḥ buran bulan bu.lune 

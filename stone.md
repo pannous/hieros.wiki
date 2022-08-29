@@ -10,6 +10,12 @@
 [[𒂍]] beith  
 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
 
+𓊌 ~ 𓈙 ~ 𓏠 Kamin ка́мінь káminʹ ка́мень kámjen akmiņs akmens maen mein @ Breton Mauern "stone"
+𓊌 ~ 𓈙 ~ 𓏠 ~ 𒌑 𒄴𒌝𒈠	úᶺh-um-ma	akmuo スマ suma 𒉌𒌓 ថ្ម tmɑɑ < ថ្ម tmor tomoki гамачІ gamačІ камък kamǎk kam 𓏠~[[𓆎]]
+
+𒄯 ḪAR քար kʿar kʰɑɾ	ढुंगा kerre ქვა kva ကျောက် kyau' quartz chert حجر ħája حجر ḥagar Ħaġra kura@Peru "stone, rock"
+𒄯	har; h.har.lg, 𒄯𒎌 HAR.MEŠ	"stones, rocks" @ Elamite
+
 
 𓅙 𓃀 𓏏 𓊌 | brick | 𒌑𒉺𒀜 ú-pa-at "brick" ⇔
 

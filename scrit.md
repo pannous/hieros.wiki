@@ -2,7 +2,7 @@
 
 𓏞 𓏟  
 
-# scrit scribe script  
+# scrit scribe script
 𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  ⇔ script  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant|χειρit™ > scrit Schrift script  ⇔ write [[𓏟]]  
@@ -16,6 +16,8 @@
 𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra™…  
 𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]] sticker  
 
+𒋗𒊌𒆠𒀉	šukkit; šu-uk-kiʳit	•scrit "word" Schrift
+
 𒊭𒋫𒊒 	šaʳ-ṭa-ru scriter  
 𒊭𒋫𒊒 	to write (down)  
 
@@ -28,7 +30,7 @@
 𒊭𒋫𒊒 	ša-ṭa-ru | write | ጻፈ  ṣafä®   pointing to fṭ [[𒋫]] :  
 𒊭𒋫𒊒 	ša-ṭa-ru | write | ᑎᑎᕋᖅᑐᖅ titiraqtuq ;)  
 
-# prescript  
+# prescript
 Scrit as Vorschrift (prescription,precept) in its widest senses:  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit > σχέδη skhédē “papyrus strip / leaf” [[χ]]  
 𓋴 𓐍 𓂋 𓀁 | plan, counsel, determination, governance, conduct, condition, fortune, affair, fashion, nature, custom |  

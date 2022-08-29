@@ -1,5 +1,8 @@
 scrape > carve Kerbe PIE *gerbʰ- “[[scratch]]” [[scrit]] [[script]]  
 
+cave
+
+
 
 𓐍 𓊪 𓈙 | axe | 𔔼 •kirpeš > kirves √ carve  
 
