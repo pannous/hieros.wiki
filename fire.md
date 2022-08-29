@@ -1,10 +1,22 @@
 [𓊮](𓊮)  [[𓍑]] ƑAi! fire 🔥  𓍑    U29  [[𓍒]]  => U32  faience [[𓍘]]𓎛𓈖𓏏𓈒𓏥  
 [[𓅟]] purpur (red) ⇔ 𓂧 𓈙 𓂋 𓅱 𓏯 blood  
 [[𓅟]] furious ⇔ 𓂧 𓈙 𓂋 𓏏 𓏯 …wrath ⇔ *wer  
-[[𒎕]] PIR •pyro ⇔ 𒌓 BABBAR [[bright]]  
+[[𒎕]] PIR πῦρ pûr •pyro 𒉺𒀪𒄯 paḫḫur 불 ⇔ 𒌓 BABBAR [[bright]] 𐌅𐌄𐌓𐌔𐌄 verse  φωτιά fotiá
+
+# [[charm]]
+𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i) ⲕⲣⲱⲙ m krōm
+Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म gharma
+
+# seethe soot (charcoal)
+𓋴 𓆓 𓏏 𓊮 | fire, flame | √siedet #sḏt ⲥⲁϯ sati ⲥⲁⲧⲉ sate እሳት ʾəsat
+
+𓋴 𓈙 𓊪 𓇶 | light | sapêd > ἅπτω ˢháptō
+𓋴 𓈙 𓊪 𓇶 | light | saphir > הבעיר ˢhevʾír  √fire/pyro
+
+# Tűz Pyro
 
 
-# Tűz Pyro  
+
 𒁲𒉺𒊒 	di-pa-ru  
 𒁲𒉺𒊒 	torch  
 
@@ -24,13 +36,14 @@ Caucasian Hungarian Manchu Dravidian
 Tűz > தீ thee   തീ t̪iː => tee chai? ⇔ ot hot 火 (p)huǒt thài-iông = SUN  
 
 
-# charm  
+# charm (part 2)
+𓈎 𓂋 𓂋 𓊮 | fire |  ⲭⲣⲱⲙ khrōm(i) “fire”
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  [[doubling]]  
 
 Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma) < péh₂wr̥  
 Proto-Indo-European *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti) ⇔ fire  
 
-𓈎 𓂋 𓂋 𓊮 | fire (pottery), broil (food) | grill / garen / kocher ⇔ kuchen ⇔ cook ⇔ ceramik !! +++  
+𓈎 𓂋 𓂋 𓊮 | fire (pottery), broil (food) | grill / garen / kocher ⇔ kuchen ⇔ cook ⇔ ceramik !!   
 𓈎 𓂋 𓂋 𓍔 | fire (pottery), broil (food) | qur@Thai  qvire > fire  
 
 *[[Ge]]feuer > gʷʰer >  *wer- “to burn” warnuzi варити variti  
@@ -46,6 +59,16 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 𒄫 KIR⁴ kiln culīna “kitchen”  *kokʷlīna kokeln  
 
 𒃲𒃲𒇻 	qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
+
+# charred heat
+𓐍 𓏏 𓊮 | fire | kheat / charred / hhattab : firewood 
+𓐍 𓏏 𓊮 | fire | կրակ krak հուր hur™ 火 huo ?  
+𓐍 𓏏 𓊮 | fire | gart > гал gal √garen   
+𓐍 𓏏 𓊮 | fire | gart > grilled kvxal 
+𓐍 𓏏 𓊮 | fire | ቃጥሎ ḳaṭlo > heat +
+𓐍 𓏏 𓊮 | fire | կրակ krak > cook  
+𓐍 𓏏 𓊮 | fire | => qâdach kaw-dakh' קדח burn, kindle ++ HEB / hud : אד 'ûd ood => Kerze 
+𓏴 𓏏 𓊮 | fire, flame | ⇔ khat!?
 
 𓆓 𓂝 char/coal  
 

@@ -81,3 +81,5 @@ Z zu⇨C
 𓂋 𓈖 𓂢||shoulder, carry, support, match, equal|  
 𓂋 𓈖 𓂢||shoulder, carry, support, match, equal|  
 𓂋 𓏠 𓇱||as well as, including|ar men  
+
+𓎛𓂝 hidaka@Elamite  < 𓎛𓈖𓂝 > 𓎛𓂝 hidaka with.que

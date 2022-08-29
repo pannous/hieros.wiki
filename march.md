@@ -1,3 +1,5 @@
+[[𓈗]]
+
 MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos ⇔ Meer?  
 
 𓅖 𓈙 𓂝 𓂻 | march | maschieren  

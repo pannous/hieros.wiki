@@ -17,6 +17,8 @@ sultan ⋍ ša-la-lu in 𒊭𒆷𒇻  :
 𒃶 qan “[[cane]]” in   𒃶𒊭𒆷𒇻  qan ša-la-lu  a reed  
 [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]]  
 
+𓇓 𓈖 su-un-ki "king" @ Elamite
+
 
 𓆤 | king of Lower Egypt | ⲃⲁⲥⲓⲗⲉⲩⲥ ⋍ bee.lower ⇔ [[Baal]]  
 

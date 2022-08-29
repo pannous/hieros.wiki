@@ -13,6 +13,9 @@
 𓂋 𓈖 𓊪 𓆶 𓆰 renew  
 ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  (√ⲃⲉⲣⲓ pure,new)  
 
+nine 9 <> newⁿ
+new piš @ Elamite
+new moon 𓊪 𓊃 𓂧 𓈖 𓇷 <> 𓊪 𓋴 𓆓 “nine” •pičid > вичид vičid бгъу bġ° @NW/NE-Caucasian
 
 𒂊𒁲𒋗 	| new | ᵏe-de-šu חָדָשׁ khadásh [[ge]]tāzā ताज़ा керда kerdas !  
 

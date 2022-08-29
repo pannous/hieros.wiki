@@ -1,4 +1,4 @@
-# Bad Linguistics  
+# Bad Linguistics
 
 Opposite of [Good Linguistics](Good-Linguistics)  
 
@@ -15,7 +15,7 @@ Linear B was universally 'proven' to be non-IE … until it was proven to be old
 
 Todo: remove polemics.  
 
-# Cautious is not bad  
+# Cautious is not bad
 
 *ʔuḏn- f  
 
@@ -146,16 +146,16 @@ Claiming a name is "purely Akkadian" when there is infinite insecureity in the p
 
 𓇋 𓃀 𓃙 𓈗 𓀜 ⇔ Ibrahim Abraham אַב aḇ  הֲמוֹן hăˈmōn [[𓏠]] WOT  
 
-# Onomatopoeia everywhere  
+# Onomatopoeia everywhere
 Though there is no doubt that onomatopoeia forms a fundamental part of human speech, what linguists often overlook is that there are hundreds of plausibile sounds connected to entities. In the example of cow its "moo, boo, hoo, …, …".  
 So if neigboring languages use similar words for animals, onomatopoeia is no carte blanche to dismiss relatedness.  
 Point in case: [[bull]]  
 If the whole planet uses different sounds to describe an object and two neigboring languages use “pop” there is a high chance that these two “pop” are related, onomatopoetic or not.  
 The question of onomatopoeia is orthogonal to the question of relatedness!  
 
-# Bad Egyptology  
+# Bad Egyptology
 
-## Premature identification  
+## Premature identification
 
 In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :  
 
@@ -184,7 +184,7 @@ even though words can have very similar meanings, if they are written differentl
 
 Concluding 𓅱 = 𓄋 “w” would be very wrong  
 
-# Upward sound change  
+# Upward sound change
 In by far the most cases [[sound-change]] happens from high entropy to low entropy.  
 osteo < 𒄩𒀀𒀸𒊭   /ḫāssa/ bone  *h₃ésth₁ < Кость < 𓈎 𓋴 𓌟 qʳstwo  
 If an upstream word appears in the tree of related cognates, it has to be taken as a root form!  
@@ -193,7 +193,7 @@ Especially if it is explicitly attested in the historic record (as is the case w
 Bad Linguistics violate the nature of downward sound change too often, for the sake of their own cute frameworks and theories.  
 
 
-# Other examples  
+# Other examples
 Garaus machen "gar austrinken" carouse ⇔ carrousel vs √[[circle]]  
 
 [[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- “to wish, love”. WRONG  
@@ -220,3 +220,6 @@ https://en.wiktionary.org/wiki/%CE%B1%E1%BC%B0%CE%B3%CF%85%CF%80%CE%B9%CF%8C%CF%
 
 
 …  
+
+# Unwarranted connections
+dziewięć девѧть *devętь  ultimately from Proto-Indo-European *h₁néwn̥. 

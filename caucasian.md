@@ -13,7 +13,7 @@ masken մաշկ  mɑʃka 𓄟𓂓𓄛
 Vocabulary of Göbekli Tepe:  
 𒊺𒇷𒁍   še'le-bu تعلب taʿlab de'lape@Prussian/Lithuanian vulpe “[[fox]]” !! ⇔  lupus!  
 
-# Anatolians  
+# Anatolians
 [[Anatolia]]ns received a 50% CHG admixture at the beginning of the Chalcolithic 5000BC diverting from EEF.  
 Caucasian is evident both in the genome and in the linguistic of Anatolian and their hieroglyphs (lacking Steppe!)  
 𔑣 tá/ta/da tur тур@NE-[[Caucasian]]  [[π]] form 𒉺𒋫𒀀𒀸 patās  

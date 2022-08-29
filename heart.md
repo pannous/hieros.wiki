@@ -4,20 +4,15 @@
 𔖂 za 𓄣 ♡ COR heart L341 ⇔ 𔕙 ḫu •ḫor ⇔ heart 𔖃 •co ≠ L333  
 
 
-
 1. 𒊮 •kord cordial cœur “heart” PIE *ḱḗr Kerze 心 ko̞ko̞ɺo̞ 	'heart'  
 2. 𒊮 libbu “heart” 𒈜𒁍 lib-bu heart  
 3. 𒊮 šag4 “sack” ⇔ 𓋳?  
 
-
-
-𔘓 coeur ♡ ⇔ corn horn  
-𔗴 heart ⇔ 𔐛 head 𔐚 #FRONS forehead 𔐛  
-
 𒊮𒅕 ŠÀ.ER ⋍ शहर śahr саар saar сахар saxar шагьар šahar şəhər шаар şaar শহর śôhôr શહેર śaher शहर śahar شهر шаҳр šahr  
 𒆠𒅕 KI.ER = core coeur heart *kara@Finnic [[𓊖]] [[KUR]] Akkadian #qereb !  
 
-
+𔘓 coeur ♡ ⇔ corn horn  
+𔗴 heart ⇔ 𔐛 head 𔐚 #FRONS forehead 𔐛  
 
 
 𒄭𒁲𒀀𒌅 	ḫi-di-a-tu χαρά kharáditum? “joy, rejoicing”  

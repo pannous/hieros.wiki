@@ -1,4 +1,4 @@
-# sheep < [[capre]]  
+# sheep < [[capre]]
 
 [[𒃢]] = 𒉺 PA 𒂷 GA Bock (ram)  
 [[𒃢]] = 𒂷 GA 𒉺 PA كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš capricorn “sheeps” sheepl SILA4 !! <<<  
@@ -15,6 +15,8 @@ Since both the -r and the -s in the suffix of kabš/capr are loaded in PIE langu
 𒅆𒉺𒌅 	ši-pa-tu sheep-tex  
 𒅆𒉺𒌅 	ši'pa-tu բուրդ burd •peltis capela pile felpa Fell™ fleece  
 𒅆𒉺𒌅 	fleece, sheep wool  
+
+𒇽𒉺𒇻 LU₂.SIPA / 𒉺𒇻 SIPAD šìp shepherd (ligature)
 
 cappella “little cloak; chapel” cappa “cloak, cape” πόκος pókos reverse  
 
@@ -36,7 +38,7 @@ caprice ⇔ surprise rise
 𓊃 𓂋 𓃜||ram, sheep|crp capri sheep? syrer? zyram? serb?  
 𓊃 𓂋 𓃜 ||ram, sheep|zrm the ram syram [[bu]]ram ⇔ бара́н barán  
 
-# ewe  
+# ewe
 𒇇 u3 ewe  
 𐀥	OVIS ávi-  
 𓃛	Vieh eVe  
@@ -48,7 +50,7 @@ caprice ⇔ surprise rise
 
 𓃀 𓅡 𓇋 𓇋 | foot-ewer  
 
-# [[bock]]  
+# [[bock]]
 𒁍𒃵𒌅 	bu-qam-tu  
 𒁍𒃵𒌅 	ewe lamb  
 𒁍 buᵏ 𒂊𒁍 	e-pu to bake  
@@ -79,3 +81,4 @@ Punic: 𐤔 s (sheep)
 𒋢𒈝𒄷 	su-lum-ḫu  
 𒋢𒈝𒄷 	a long-fleeced sheep, a sheepskin garment  
 
+𒊑 𒂍𒌝 re'ûm, “to pasture” «roam»  رَاعِي rāʿī “herdsman” רֹעֶה roʿɛ̂ “herdsman”  
