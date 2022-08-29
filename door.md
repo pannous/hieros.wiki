@@ -3,7 +3,9 @@
 [[𓉐]] portor  
 [[𓊀]]  
 [[𓈎]] 𓄿 𓂋 𓏏 | door-bolt | √Tür!arret 𓈎 TAR ⋍ QAR 𓏘  
-
+[[𒂍]] ᴴÉ ⋍ [[𒂊]] Eˡ hall hole < 口 Kuhle
+[[𓉔]] hu-el; hi-el; el; e-el; e-ul; ú-el “door, gate”
+𒌨𒂖 𒄭𒂖 𒂖 𒂊𒂖 𒂍𒂖 𒌑𒂖
 
 Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)  
 

@@ -4,6 +4,9 @@ e ⇔ Ə Schwa :
 ε < [[∑]]  
 E < [[∑]]  
 
+𒂊
+𒂍  
+
 end < Wende  
 Ende < [[ε]]nde < Schwinde  
 

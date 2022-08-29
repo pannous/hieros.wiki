@@ -23,8 +23,10 @@ Proto-Indo-European *gʷʰer- *wer- “to burn”, Hittite  (warnuzi) Slavonic �
 𒅗𒊏𒊒 	ka-ra-ruᵐ charm  
 𒅗𒊏𒊒 	midday heat  
 
-
+# garen
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
+𓈎 𓂋 𓂋 𓊮 | •roast, fry | kura-; ku-ra-at; ku-ra-ak @ Elamite
+
 
 𒃲𒃲𒇻     qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
 

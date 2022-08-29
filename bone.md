@@ -8,6 +8,7 @@
 
 
 𓈎 𓋴 𓌟 qrs™ **Кость** > עצם etzem  𒄩𒀀𒀸𒊭 •h₃ésth₁ 𒄩𒀀𒀸𒊭 ḫāssa  
+𓈎 𓋴 𓌟 kassu; qa-as-su; kás-su @ Elamite
 𓈎 𓋴 𓌟 qrs™ **Кость** > Osteo ὀστέον 𒂊𒋆𒌅 	ᵏe-sem-tu  
 𓈎 𓋴 𓌟 **ⲕⲁⲥ** = Кость ⇔ Csont ⇔ süňk?  
 𓈎 𓋴 𓌟 **ⲕⲁⲥ**[[ma]] > عَظْم ʿaẓm, “bone” 𓊃𓊪𓄻  

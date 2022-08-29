@@ -6,6 +6,8 @@
 𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque  
 
 
+𓋴 𓈖 𓂉 𓀁 | smell | sense
+
 𒅯 KA x KAK, KIR14 = nose •kirhis :  
 
 𐀩-𐀀	re-aῥίς rhís / ῥῑ́ν rhī́n / Riecher “nose”   ⇔ rhinoceros PSM  

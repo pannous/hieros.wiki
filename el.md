@@ -1,5 +1,7 @@
 [[𓎟]] ALL 𓎟 𓎡 Kelle "celý" qwhole  
 
+𒂖	EL elle (ligature)
+
 AL : EL/IL < HERR (Gott)  
 
 Der : Thor  

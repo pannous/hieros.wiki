@@ -13,6 +13,8 @@
 𓊃 𓃀 𓈖||glide away (of snakes), steer off course, diverge|spin schweben  
 
 
+𓊃 𓈖 𓆑 𓅱 𓂐 sangue (blood)
+
 𒋛𒊒 	si-ru serpent #šerah  
 𒋛𒊒 	snake ⇔ #nerah ⋍ #nirah < *neh1-tr-ah2 natter  
 

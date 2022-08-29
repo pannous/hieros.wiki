@@ -56,3 +56,5 @@ carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp
 
 𒋩𒊒𒁍     sur-ru-pu  
 𒋩𒊒𒁍     to burn (up)  
+
+<> šá-ap-pan-na; šap grape

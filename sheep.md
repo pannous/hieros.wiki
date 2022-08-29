@@ -16,7 +16,7 @@ Since both the -r and the -s in the suffix of kabš/capr are loaded in PIE langu
 𒅆𒉺𒌅 	ši'pa-tu բուրդ burd •peltis capela pile felpa Fell™ fleece  
 𒅆𒉺𒌅 	fleece, sheep wool  
 
-𒇽𒉺𒇻 LU₂.SIPA / 𒉺𒇻 SIPAD šìp shepherd (ligature)
+𒇽𒉺𒇻 LU₂.SIPA / 𒉺 𒇻 SIPAD šìp shepherd (ligature)
 
 cappella “little cloak; chapel” cappa “cloak, cape” πόκος pókos reverse  
 

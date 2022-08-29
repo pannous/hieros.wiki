@@ -5,6 +5,9 @@
 
 [[𓆄]]	сис (sis)  
 
+putmaš; pu-ut-ma-áš @ Elamite 𓇋[[𒈨𒌍]] 𓇋𓏥 feathers
+
+
 𓊪 𓅮 𓄿 𓆃  | fly | πτερό < [[π]]ṭāra  طار (ṭār) < [[𓅂]] ty[[w]]® طير (ṭīr)  
 𓊪 𓅮 𓄿 𓆃  | fly | πετῶ petô #pꜣj phlai ⇔ πτερό opter  
 𓄿 𓊪 𓂧 𓅬 | bird | avis avi… (aviation):  

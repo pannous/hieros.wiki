@@ -5,7 +5,7 @@
 𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ⋍ duck™ 𓅭 ⋍ اردک ordak 𓇳𓅭 itik ዳክየ dakyä  “duck”  
 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula?  
 
-# 🦇 bat vs بت bat 𓅭 🦆  
+# 🦇 bat vs بت bat 𓅭 🦆
 
 𒍖 UZ, US, UŠ, UŠ_X fish? duck!  
 
@@ -28,5 +28,5 @@ _𒉺𒋢 	pas'pa-su | duck | बत्तख़ battax
 _𒉺𒋢 	pas'pa-su | duck | псычэт psəčăt псыкьэт psək’ăt !  
 _𒉺𒋢 	duck √bas (put-low) ⇔ patë “goose” 𒊻 uz  
 
-# duck vs [[fish]] “Taucher”  
+# duck vs [[fish]] “Taucher”
 Hebrew: דָּג dag "fish"  

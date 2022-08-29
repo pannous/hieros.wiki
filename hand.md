@@ -13,6 +13,7 @@ Kante vs Carpe
 𔔷 𔑊 𔑋 𔑌 𔑍 𔑎 𔑏 𔑐 𔑑 𔑒 𔑓 𔑔 𔑕 𔑉  
 𔑑 𓂓 ka  
 
+𒆏 KAP 
 
 𓎛 𓈖 𓂝 hannu < [[con]]  
 HAND hannu @ Hausa  

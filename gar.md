@@ -2,6 +2,7 @@ gar PIE filler particle, maybe related to dja
 Soft gamma  
 [𓋴](𓋴) 𓂋 𓏮 𓃱 giraffe  
 [𓋳](𓋳) [gar](gar)ment gameⁿ  
+[[𓊮]] gar <> [[charm]]
 [[𒃻]]   GAR 𒈟  𒀀𒃻 a ĝar irrigate  
 [[𒃼]]   GAR3  
 [[𒇬]]   LAGAR  
@@ -9,6 +10,7 @@ Soft gamma
 𒂷𒂷 ĝar < ĝa2-ĝa2  
 𓅨 𓅩  
 𓅪 𓅫  
+
 
 𒀀 𒃼     | a-gar3    | lead | aqerloq @ Norse  
 𒀀 𒈖     | a-gar5    | lead | արճիճ arčič  

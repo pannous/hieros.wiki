@@ -55,7 +55,7 @@ xenotic:
 
 
 
-# friend •borned > bond !  
+# friend •borned > bond !
 বন্ধু m bondhu বান্ধৱী bandhowi  
 朋   peng2   BAND friend  péng:朋:⿰月月 yuè yuè  2 both 班 ban1 bande ⇔ bone 月  
 
