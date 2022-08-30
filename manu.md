@@ -1,15 +1,15 @@
-[[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿 amen = right !
+[[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿 amen = right !  
 
 𓇋 𓏠 𓈖 𓊿 | right(hand) | 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
-𓇋 𓏠 𓈖 𓊿 | right(hand) | 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn    
+𓇋 𓏠 𓈖 𓊿 | right(hand) | 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
 
-𐀔 ma
+𐀔 ma  
 
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
 𓅓 __ ?  𒈠𒋾 	ma-ti 	when? what time?  
 
-𒄠𒈠𒌅 	am-ma-tu  arm, forearm ⇔ armature 𒄠 manu 
+𒄠𒈠𒌅 	am-ma-tu  arm, forearm ⇔ armature 𒄠 manu  
 𒄠𒈠𒌅 	ᵗam-ma-tu ⇔ IDUM [[𓂞]] [[𒁕]]  
 
 mənt => met meat mit mutual [[mid]]  
@@ -18,7 +18,7 @@ mənt => met meat mit mutual [[mid]]
 
 [[𒌋]]𒌋𒌋𒌋 [[4]] / [[5]] fingers at [[manu]] 𔑂 𔑁  
 
-𓏠 [[main]] manage maintain / remaining 
+𓏠 [[main]] manage maintain / remaining  
 
 𒀉𒊨 #manahtu a2-kuš2  "toil, labor" => "weariness, fatigue"  
 [[𒀉]]𒁮 adam   a2-dam "domaine, habitation" #namû  

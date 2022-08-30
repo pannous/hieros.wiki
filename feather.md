@@ -5,7 +5,7 @@
 
 [[𓆄]]	сис (sis)  
 
-putmaš; pu-ut-ma-áš @ Elamite 𓇋[[𒈨𒌍]] 𓇋𓏥 feathers
+putmaš; pu-ut-ma-áš @ Elamite 𓇋[[𒈨𒌍]] 𓇋𓏥 feathers  
 
 
 𓊪 𓅮 𓄿 𓆃  | fly | πτερό < [[π]]ṭāra  طار (ṭār) < [[𓅂]] ty[[w]]® طير (ṭīr)  

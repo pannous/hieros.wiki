@@ -7,7 +7,7 @@ Some of the subtleties are purely the result of our ignorance, others are intend
 
 Subtleties can serve in representing two words with very similar meanings but different (sometimes similar) phonetics.  
 
-# Pairs
+# Pairs  
 
 [[𓀀]] ⋍ [[𓀂]]  
 [[𓅨]] 𓅩  Ɣwal/Ɣver swallow  
@@ -51,7 +51,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 𓋭 𓊃  
 𓈇 𓊔 𓊕 𓊖 𓊗  
 
-# Series
+# Series  
 [[𓂂]] [[𓏸]] [[𓋪]] 〇 líng  ring  
 [[𓇷]] [[𓇸]] lune moon  
 [[𓂂]] [[𓏸]] iris [[𓆇]] Eier [[eye]]® 𓂋 𓇳  
@@ -139,7 +139,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 
 Note:  Often there is a resolved extra form with 𓋴  
 
-# Postulated dialectic forms:
+# Postulated dialectic forms:  
 
 𓆙 ⋍ 𓆑 ≠ [[𓆑]] snake schnecke  
 [[𓇋𓇋]] [[𓇌]] [[𓇋]] 𓇋 𓆄𓆄  
@@ -247,7 +247,7 @@ E.g. 𓐠 vs 𓈙 in Darius inscriptions.
 Often these carry similar sounds / meanings, despite their temporal distance.  
 
 
-# Ablauts, Umlauts
+# Ablauts, Umlauts  
 It is possible that some of the ligatures represented Ablauts: change of vowels to change cases or semantics:  
 
 [[𓈘]] [[𓈐]] rod road रोड roḍ river ὁδός hodós (corruption when?)  

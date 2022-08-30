@@ -64,7 +64,7 @@ somehow this doubling also encourages a 'ti'/'[di](Dual)' syllable :
 
 See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 𓄿  
 
-𓂋 𓂋 𓇋 𓃟 | boar | bi.ore doubling
+𓂋 𓂋 𓇋 𓃟 | boar | bi.ore doubling  
 
 𒄥𒄥𒊒 	qur-qur-ru χαλκεύς khalkeús calderero  
 𒄥𒄥𒊒 	esp. coppersmith, metal-worker  
@@ -83,7 +83,7 @@ See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 �
 
 𒈝𒋛𒊒 	ḫum'si-ru •kumā' 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 | shrew | ⇔ Hamster Tier ⇔ 鼠 tshr  щур ščur  
 
-# Luwian orthography
+# Luwian orthography  
 
 https://en.wikipedia.org/wiki/Luwian_language#Cuneiform_Luwian  
 

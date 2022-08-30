@@ -14,8 +14,8 @@ Sumerian (𒅴[[𒆪]] EME.KU "pheme of Kur" 𒆪...𒂠 also with 2/3 middle st
 
 
 KU	|	[[𒆪]] |  
-KA | [[𒅗]] | kǒu 口 𒅴
-KU2 | 𒅥 | খা kau "eat" 
+KA | [[𒅗]] | kǒu 口 𒅴  
+KU2 | 𒅥 | খা kau "eat"  
 KU3	|	[[𒆬]] | Kupfer  
 KU4	|	[[𒆭]] |  
 KU5	|	[[𒋻]] |  

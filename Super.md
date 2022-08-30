@@ -4,7 +4,7 @@
 
 [[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-  
 
-# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob
+# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob  
 
 𒋗𒌒𒁉𒌍𒊭𒀸 šu-up-pé-eš-ša-aš supreme  
 𒀀𒊓𒁍 	a-sa-bu | increase, to add  
@@ -15,18 +15,18 @@ Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > �
 𓋴 𓄲 𓂋 | Abschrift | scrit [[super]] ⇔ kopier  
 𓋴 𓃀 𓇼 | scolars | script? speculators sophists specialist √spectate [[sophie]] speaking speech ⇔ savoir savant  
 
-𓋴 𓃀 𓂻 | overstep | spill spoil ⲥⲁⲃⲟⲗ  “overstep” ϣⲱⲗ spoil / flow
-𓋴 𓃀 𓂻 | overstep | [[super]]step > переступа́ть perestupátʹ <> ultra-passar  𓂻 𓃀 𓋴  reverse
+𓋴 𓃀 𓂻 | overstep | spill spoil ⲥⲁⲃⲟⲗ  “overstep” ϣⲱⲗ spoil / flow  
+𓋴 𓃀 𓂻 | overstep | [[super]]step > переступа́ть perestupátʹ ⇔ ultra-passar  𓂻 𓃀 𓋴  reverse  
 
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit  
 
 [[opposites]]  
-𓌨 •car زیر zir 𒃻𒊏	šára ≠ sûr < super
+𓌨 •car زیر zir 𒃻𒊏	šára ≠ sûr < super  
 sub | super | 𒉺𒅁𒇻 	šap-lu sub-low low(er)  
 hypo | hyper  
 hypo *h₃ewp “down”  | hyper *h₃ewp  “up, over” =>  𒄷𒉿𒀊𒉺𒀸 huwappa- Übel 1. over date 2. down ⇔ hop  
 
-𓌨 under:care <> 𓌨 𓂋 𓊨 𓏏 𓉐 𓁷 𓏤 supervision ˢüberstellt
+𓌨 under:care ⇔ 𓌨 𓂋 𓊨 𓏏 𓉐 𓁷 𓏤 supervision ˢüberstellt  
 
 𓋴 𓅁     head of family  Super Shaman +?+  
 

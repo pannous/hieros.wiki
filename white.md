@@ -26,7 +26,7 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 𓌈 𓆓 𓆓 𓅱 𓏏 𓇶 𓏪 | brightness |  
 𓌈 𓇳 | white, bright |  
 
-fig
+fig  
 
 𓋴 𓌉 𓆓 𓇶 S-P-T sapêd… [ash](causative)-white shining strahlend  
 𓋴 𓈙 𓊪 𓇳 S-P-R saphir… 𓋴 𓃀 𓄿 [[𓇼]] 𓇳 [s](causative)-pyro  

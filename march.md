@@ -1,4 +1,4 @@
-[[𓈗]]
+[[𓈗]]  
 
 MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos ⇔ Meer?  
 

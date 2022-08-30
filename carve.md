@@ -1,6 +1,6 @@
 scrape > carve Kerbe PIE *gerbʰ- “[[scratch]]” [[scrit]] [[script]]  
 
-cave
+cave  
 
 
 

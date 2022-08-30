@@ -2,7 +2,7 @@
 
 𓃀 𓂧 𓏏 𓇣 | emmer | бурдук burduk (grain, crop) ⇔ flour bread ⇔ barley? pšeńca?  
 
-# dough
+# dough  
 
 [𓏏](𓏏)  
 [[𓏐]]  

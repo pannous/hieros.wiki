@@ -1,15 +1,15 @@
-# gero
+# gero  
 
 hier hiero < gero ⋍ grey gray  
 
 𓎡 𓎛 𓎡 𓎛 [[𓀗]] | old | ghiero : gero γέρων Greis  
-𓎡 𓎛 𓎡 𓎛 [[𓀗]] | old | gero 𒋡𒊏 qa-ra kara @ Elamite
+𓎡 𓎛 𓎡 𓎛 [[𓀗]] | old | gero 𒋡𒊏 qa-ra kara @ Elamite  
 𓎡 𓎛 𓎡 𓎛 [[𓀘]] | become old | GERO [[duplication]] ⇔ gebrechlich Krücke  
 
-𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]] [[gero]]nt 
+𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]] [[gero]]nt  
 
-𒁍 SÍR sehr reich "rich" siôr@Romance sir@Elamite <> 𓋴 𓇋 𓎛 𓃶 noble Syrer syrian 
-𒁍 SÍR siôr <> sieur sire sir < senior ??
+𒁍 SÍR sehr reich "rich" siôr@Romance sir@Elamite ⇔ 𓋴 𓇋 𓎛 𓃶 noble Syrer syrian  
+𒁍 SÍR siôr ⇔ sieur sire sir < senior ??  
 
 
 𓏏 𓈖 𓇋 [[𓀘]] | grow old | > [[senior]]  

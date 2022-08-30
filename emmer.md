@@ -11,7 +11,7 @@
 𒆲𒋗 	kun-šu •kemmer…  ⇔ mayor consul  
 𒆲𒋗 	emmer  
 
-𒂗𒉌𒉡 	en-ni-nu  <> 𒉡 nu "barley" <> Emmer?
+𒂗𒉌𒉡 	en-ni-nu  ⇔ 𒉡 nu "barley" ⇔ Emmer?  
 
 
 grain : corn зерне́ zjernjé အဆန် hcan धान्य dhānya дән dän дон don  

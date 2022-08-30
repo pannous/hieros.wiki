@@ -1,4 +1,4 @@
-Kante vs Carpe
+Kante vs Carpe  
 
 𓂧 𓂩 𓂪 𓃆 𓂬  
 𓂝 𓂞 𓂡 𓂠 𓂦 𓂡 𓂢 𓂟 see [[arm]] [[manu]]  
@@ -13,7 +13,7 @@ Kante vs Carpe
 𔔷 𔑊 𔑋 𔑌 𔑍 𔑎 𔑏 𔑐 𔑑 𔑒 𔑓 𔑔 𔑕 𔑉  
 𔑑 𓂓 ka  
 
-𒆏 KAP 
+𒆏 KAP  
 
 𓎛 𓈖 𓂝 hannu < [[con]]  
 HAND hannu @ Hausa  

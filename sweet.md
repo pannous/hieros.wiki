@@ -1,4 +1,4 @@
-# sweet
+# sweet  
 
 𓇜 𓏤 𓏛 | sweet, pleasant | ⇔ 𓇛  
 𓇜 𓏤 𓌽 𓏥 | dates |  

@@ -2,7 +2,7 @@
 
 𓈖𓐍𓐍 | old | ngũru √kũrũ kulukulu @ Bantu  
 
-# [[pre]] [[fore]]
+# [[pre]] [[fore]]  
 𒁍 púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
 
 𒆷𒁀𒊒 | old |     la-ba-ru | l'बूढ़ा būṛhā বুঢ়া burha বুঢ়ী burhi պառավ paṙav пересь peresʹ пир پیر pir pîr پیر phuro !  
@@ -17,7 +17,7 @@
 𒆷𒁀𒉡 | old |     laᵐba-nu lama “old” limping 𓃀𓂾  
 𒆷𒁀𒊒     to be(come) old  
 
-# gero great
+# gero great  
 γηραιός gero кәрі kärı ծեր cer garry карт qart qa-ra@Elamite ⇔  كَبير kabīr  
 
 Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  
@@ -42,7 +42,7 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 𒆷𒁍  la-bu Löwe  
 𒆷𒁍  lion  
 
-# dumm & dunkel tenebre > senil senior
+# dumm & dunkel tenebre > senil senior  
 𓏏 𓈖 𓀘||old age|Don senior / seni'l   陈	chen2 vs 旧	jiu4 gero gu , 叟	sou3 ⇔ SIR  
 𓏏 𓈖 𓇋 𓀘||grow old| 𒅆𒁍𒌅  ši-bu-tu Siechtum  
 𓏏 𓈖 𓇋 𓀘||old age|senior / seni'l  
@@ -55,7 +55,7 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 
 𒅆𒁍  ši-bu senior 70 •sophist  
 
-# [[gray]] grau gero hiero
+# [[gray]] grau gero hiero  
 𓎡 𓎛 𓎡 𓎛 𓀘||old man|Greis +++ 𓎡 𓋴 𓀓  
 𓎡 𓎛 𓎡 𓎛 𓀘 | old | zahar •cahar gero [[doubling]]  
 𓎡 𓋴 𓅱 𓀘||bowings|Xun ξον ksun ⇔ *kzenit τόξον = bow ⇔ ξ  

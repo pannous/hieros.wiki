@@ -3,7 +3,7 @@
 [[𓃘]] mule male ♂  马驴 mǎlu 牡骡 mǔluó  
 
 
-[[𒍽]] ḪUŠ ~ horse in lakpilan 𒍽𒉿𒆷𒀭 lak-pi-la-an	horse (equine) 	
+[[𒍽]] ḪUŠ ⋍ horse in lakpilan 𒍽𒉿𒆷𒀭 lak-pi-la-an	horse (equine)  
 
 [[𓃗]]  घोड़ा ghoṛā Gaul khuras धेड़ा horse  
 𓃗  [[𒀲]][[𒆳]][[𒊏]] kur+ra (sisi) ass  

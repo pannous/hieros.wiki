@@ -1,10 +1,10 @@
-# CHARM хъарм qarm
+# CHARM хъарм qarm  
 
 [𓎃](𓎃)  
 [[𓊮]] | be warm, hot, have fever, become feverish |  
 [[𒉘]] EM3 •charm  
 
-𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i) 
+𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i)  
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  
 
 Proto-Indo-European *gʷʰer- “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma).  
@@ -23,9 +23,9 @@ Proto-Indo-European *gʷʰer- *wer- “to burn”, Hittite  (warnuzi) Slavonic �
 𒅗𒊏𒊒 	ka-ra-ruᵐ charm  
 𒅗𒊏𒊒 	midday heat  
 
-# garen
+# garen  
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
-𓈎 𓂋 𓂋 𓊮 | •roast, fry | kura-; ku-ra-at; ku-ra-ak @ Elamite
+𓈎 𓂋 𓂋 𓊮 | •roast, fry | kura-; ku-ra-at; ku-ra-ak @ Elamite  
 
 
 𒃲𒃲𒇻     qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  

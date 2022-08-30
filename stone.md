@@ -2,7 +2,7 @@
 
 𔕻 zi •TH θ => 𔖃 𔖈 𔖂 pa pot 𔕾 PITHOS πίθος stone 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 𐎔 𔖳  
 
-# πέτρα pétra petro petri bed-rock
+# πέτρα pétra petro petri bed-rock  
 𓃀 𓇋 𓏏 𓊌 | block (of stone) |  ⇔ 𒌒𒄣 	ᶜup-qu 	block  
 
 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 pétra ⇔ 𔖃 𔖈 𔖂 pa [[POT]] 𔕾 PITHOS πίθος pa.zi 𔖈𔕻 zi •TH θ  
@@ -10,14 +10,14 @@
 [[𒂍]] beith  
 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
 
-𓊌 ~ 𓈙 ~ 𓏠 Kamin ка́мінь káminʹ ка́мень kámjen akmiņs akmens maen mein @ Breton Mauern "stone"
-𓊌 ~ 𓈙 ~ 𓏠 ~ 𒌑 𒄴𒌝𒈠	úᶺh-um-ma	akmuo スマ suma 𒉌𒌓 ថ្ម tmɑɑ < ថ្ម tmor tomoki гамачІ gamačІ камък kamǎk kam 𓏠~[[𓆎]]
+𓊌 ⋍ 𓈙 ⋍ 𓏠 Kamin ка́мінь káminʹ ка́мень kámjen akmiņs akmens maen mein @ Breton Mauern "stone"  
+𓊌 ⋍ 𓈙 ⋍ 𓏠 ⋍ 𒌑 𒄴𒌝𒈠	úᶺh-um-ma	akmuo スマ suma 𒉌𒌓 ថ្ម tmɑɑ < ថ្ម tmor tomoki гамачІ gamačІ камък kamǎk kam 𓏠⋍[[𓆎]]  
 
-𒄯 ḪAR քար kʿar kʰɑɾ	ढुंगा kerre ქვა kva ကျောက် kyau' quartz chert حجر ħája حجر ḥagar Ħaġra kura@Peru "stone, rock"
-𒄯	har; h.har.lg, 𒄯𒎌 HAR.MEŠ	"stones, rocks" @ Elamite
+𒄯 ḪAR քար kʿar kʰɑɾ	ढुंगा kerre ქვა kva ကျောက် kyau' quartz chert حجر ħája حجر ḥagar Ħaġra kura@Peru "stone, rock"  
+𒄯	har; h.har.lg, 𒄯𒎌 HAR.MEŠ	"stones, rocks" @ Elamite  
 
 
-𓅙 𓃀 𓏏 𓊌 | brick | 𒌑𒉺𒀜 ú-pa-at "brick" ⇔
+𓅙 𓃀 𓏏 𓊌 | brick | 𒌑𒉺𒀜 ú-pa-at "brick" ⇔  
 
 𒌨𒁉𒌅 	ur-bi-tu ⇔ πέτρα build baut beith  
 𒌨𒁉𒌅 	a stone  
@@ -31,5 +31,5 @@
 𒎎 čito-NE Šatti-NE [[𒌓]][[𒉌]] “stone”  
 
 
-# chert ⇔ [[hard]]
+# chert ⇔ [[hard]]  
 

@@ -1,4 +1,4 @@
-# tu
+# tu  
 𓏏  
 𓊓  
 𓍒 Tűz  
@@ -6,14 +6,14 @@
 𒁴𒈬 	tim-mu •TURM  
 𒁴𒌅 	dim-tu tower ☑  
 
-https://en.wikipedia.org/wiki/Tu_(cuneiform)
+https://en.wikipedia.org/wiki/Tu_(cuneiform)  
 𒌅   TU  
-𒑊 	TU2 ?
-𒁺 DU 
-𒌈 tu4
+𒑊 	TU2 ?  
+𒁺 DU  
+𒌈 tu4  
 𒌆   TUG2  
-𒌇   TUK 
-𒂃 		TUḪ	 
+𒌇   TUK  
+𒂃 		TUḪ  
 𒌈   TUM  
 𒌉   TUR  
 

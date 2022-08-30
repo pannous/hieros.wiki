@@ -17,7 +17,7 @@
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ  
 
--man in Elamite : 𒆧𒆠𒅁𒌋𒌋𒈾  kiš-ki-ip-man-na ~ kirvis-man carpenter   
+-man in Elamite : 𒆧𒆠𒅁𒌋𒌋𒈾  kiš-ki-ip-man-na ⋍ kirvis-man carpenter  
 
 𓀀 man https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/-mn%CC%A5 ⇔ -μᾰ [[ma]]  
 *-mḗn (< **-mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).  

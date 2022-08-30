@@ -1,4 +1,4 @@
-# gray
+# gray  
 
 Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)  
 

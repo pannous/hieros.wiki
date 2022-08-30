@@ -25,7 +25,7 @@ It's possible that the familar d/t in and/et comes from a -[[de]] -[[te]] [[tion
 
 𒌋 	u& 	 also, and, but, nourishment?  
 
-𒌋 •ECK : 𒀀𒀝;𐎹𒀝;𒄿𒀝;𒀀𒀀𒀝  ayak; a-ak; ya-ak	 𐌰𐌿𐌺 auk auch ye'ek	 "and"
+𒌋 •ECK : 𒀀𒀝;𐎹𒀝;𒄿𒀝;𒀀𒀀𒀝  ayak; a-ak; ya-ak	 𐌰𐌿𐌺 auk auch ye'ek	 "and"  
 
 
 Words for 'and' are often semantically and (in lists) **phonetically close** to words for '[with](with)', match, all, also, as well as, equal, yet, end, finish, close, connection, next, together, twin, simmilar.  
@@ -83,4 +83,4 @@ Z zu⇨C
 𓂋 𓈖 𓂢||shoulder, carry, support, match, equal|  
 𓂋 𓏠 𓇱||as well as, including|ar men  
 
-𓎛𓂝 hidaka@Elamite  < 𓎛𓈖𓂝 > 𓎛𓂝 hidaka with.que
+𓎛𓂝 hidaka@Elamite  < 𓎛𓈖𓂝 > 𓎛𓂝 hidaka with.que  

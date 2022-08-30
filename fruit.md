@@ -14,9 +14,9 @@
 
 𒁍 púʳ פְּרִי pri puri in 𒅔𒁍 in-buʳ berry, fruit, flower  
 
-𒁖 par 𒉺𒅈 pa-ar "seed" @ Elamite
+𒁖 par 𒉺𒅈 pa-ar "seed" @ Elamite  
 
-P-R berry פרי բար bar ܦܐܪܐ pire bu-ur@Elamite 
+P-R berry פרי բար bar ܦܐܪܐ pire bu-ur@Elamite  
 P-R-[[ma]] pruma plum  
 P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓𒄒  
 

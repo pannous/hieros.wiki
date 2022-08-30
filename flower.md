@@ -12,7 +12,7 @@ UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte
 𓎛 𓈖 𓆰 „cannabis“ [🌹](flower) hong 红 huang 黄 麻 （ephedra)  
 𓇬 𓈖 𓃀 𓆰 „cannabis“ flower 𓃀 𓆰 Blume Blüte  
 𓃹 𓈖 𓃀 𓆰 „cannabis“ flower ⇔ Hassassin legend  
-𓇬 𓈖 𓃀 𓇅 | flower | 花匕 huanbi #wnb …phyte
+𓇬 𓈖 𓃀 𓇅 | flower | 花匕 huanbi #wnb …phyte  
 
 𓃀 𓆰 Blume Blüte bulak bleuñv ပန်း pan: burak ফুল (bn) (phul) ბუბუკ (bubuḳ) پل (pull) エプィケ (epuyke), エプィゲ (epuyge) አበባ (ʾäbäba) вава (vava) Butte bitte wvt وَرد ward  
 
@@ -31,13 +31,13 @@ UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte
 
 𓇬 𓈖 ⇔ NÍNDA 𒉒 flower, bushel 𓃀 𓆰  
 𓇬 𓈖 ⇔ cocoon? kukka  
-𓇬 𓈖 𓃀 𓇅 #wnb …phyte
-𓇬 𓈖 𓃀 𓆰  > #wn > 𓇬 𓈖  ἄνθος ánthos 𓇬 + “and” 𒌋
-𓃹 𓈖 𓃀 𓆰 > #wn > 𓇬 𓈖  ἄνθος ánthos 𓇬 + “and” 𒌋 
+𓇬 𓈖 𓃀 𓇅 #wnb …phyte  
+𓇬 𓈖 𓃀 𓆰  > #wn > 𓇬 𓈖  ἄνθος ánthos 𓇬 + “and” 𒌋  
+𓃹 𓈖 𓃀 𓆰 > #wn > 𓇬 𓈖  ἄνθος ánthos 𓇬 + “and” 𒌋  
 
 ყვავილი qˀvɑvili ফুল qphul qflower гүл gül گلٍ gilaa цвят cvjat گوڵ gull ϩⲣⲏⲣⲓ hrēri  
 
 ghvl > ყვავილი q̇vavili ծաղիկ całik 画 が gáꜜ 画 hual 🌹 花 葩 pʰˤra *baːr “bloom, flower” *bʰleh₃-  
 
-Elamite-Kartvelian-Thai:
-flower 	mi-ik-ki	მუღვა̈ჲ muɣväy 𓇬 ma.cük  цуьк  မွၵ်ႇ màuk མེ་ཏོག me tog མེན་ཏོག mentok  ma.huă 花 
+Elamite-Kartvelian-Thai:  
+flower 	mi-ik-ki	მუღვა̈ჲ muɣväy 𓇬 ma.cük  цуьк  မွၵ်ႇ màuk མེ་ཏོག me tog མེན་ཏོག mentok  ma.huă 花  

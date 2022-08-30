@@ -1,13 +1,13 @@
 Spreu sperma serum սերմ  sɛɾm [sārm](https://en.wiktionary.org/wiki/s%C4%81rm) [[𒆰]] SAMEN! sumero > numero! •NUMUN 𓈖𓈗𓈖 [[min]]  
-Sart זרע Saát [[𓇡]] Saat seed < śäktālye  zišša@Elamite
+Sart זרע Saát [[𓇡]] Saat seed < śäktālye  zišša@Elamite  
 𒆰 KUL ⇔ [[𓇡]] corn [[3]] 𓂋 [[shekel]] 𓎡  
 
 seed ⇔ [[wheat]] 𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári  
-semen ⇔ wheat 𒅆𒌋𒌋 ši-man šiman "wheat"
+semen ⇔ wheat 𒅆𒌋𒌋 ši-man šiman "wheat"  
 
-[[fruit]] 𒁖 par 𒉺𒅈 pa-ar "seed" @ Elamite
+[[fruit]] 𒁖 par 𒉺𒅈 pa-ar "seed" @ Elamite  
 
-𓇑 𓇓 𐤑 ṣad plant sadek 	𐤑 	ṣādē 	hunt/papyrus 	ṣ [sˤ] 		צץ 	ܨ 	ص, ض 	𐩮 	ጸ, ጰ, ፀ 	(Ϻϻ) 	— 	Цц, Чч, Џџ
+𓇑 𓇓 𐤑 ṣad plant sadek 	𐤑 	ṣādē 	hunt/papyrus 	ṣ [sˤ] 		צץ 	ܨ 	ص, ض 	𐩮 	ጸ, ጰ, ፀ 	(Ϻϻ) 	— 	Цц, Чч, Џџ  
 
 𒍣𒊒 	ze-ruᵗ  Sart™ seed(s) бурдук туораах  
 𒍣𒊒 	ze-ruᵐ  serum seed(s)  

@@ -1,19 +1,19 @@
 [𓊮](𓊮)  [[𓍑]] ƑAi! fire 🔥  𓍑    U29  [[𓍒]]  => U32  faience [[𓍘]]𓎛𓈖𓏏𓈒𓏥  
 [[𓅟]] purpur (red) ⇔ 𓂧 𓈙 𓂋 𓅱 𓏯 blood  
 [[𓅟]] furious ⇔ 𓂧 𓈙 𓂋 𓏏 𓏯 …wrath ⇔ *wer  
-[[𒎕]] PIR πῦρ pûr •pyro 𒉺𒀪𒄯 paḫḫur 불 ⇔ 𒌓 BABBAR [[bright]] 𐌅𐌄𐌓𐌔𐌄 verse  φωτιά fotiá
+[[𒎕]] PIR πῦρ pûr •pyro 𒉺𒀪𒄯 paḫḫur 불 ⇔ 𒌓 BABBAR [[bright]] 𐌅𐌄𐌓𐌔𐌄 verse  φωτιά fotiá  
 
-# [[charm]]
-𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i) ⲕⲣⲱⲙ m krōm
-Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म gharma
+# [[charm]]  
+𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i) ⲕⲣⲱⲙ m krōm  
+Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म gharma  
 
-# seethe soot (charcoal)
-𓋴 𓆓 𓏏 𓊮 | fire, flame | √siedet #sḏt ⲥⲁϯ sati ⲥⲁⲧⲉ sate እሳት ʾəsat
+# seethe soot (charcoal)  
+𓋴 𓆓 𓏏 𓊮 | fire, flame | √siedet #sḏt ⲥⲁϯ sati ⲥⲁⲧⲉ sate እሳት ʾəsat  
 
-𓋴 𓈙 𓊪 𓇶 | light | sapêd > ἅπτω ˢháptō
-𓋴 𓈙 𓊪 𓇶 | light | saphir > הבעיר ˢhevʾír  √fire/pyro
+𓋴 𓈙 𓊪 𓇶 | light | sapêd > ἅπτω ˢháptō  
+𓋴 𓈙 𓊪 𓇶 | light | saphir > הבעיר ˢhevʾír  √fire/pyro  
 
-# Tűz Pyro
+# Tűz Pyro  
 
 
 
@@ -36,14 +36,14 @@ Caucasian Hungarian Manchu Dravidian
 Tűz > தீ thee   തീ t̪iː => tee chai? ⇔ ot hot 火 (p)huǒt thài-iông = SUN  
 
 
-# charm (part 2)
-𓈎 𓂋 𓂋 𓊮 | fire |  ⲭⲣⲱⲙ khrōm(i) “fire”
+# charm (part 2)  
+𓈎 𓂋 𓂋 𓊮 | fire |  ⲭⲣⲱⲙ khrōm(i) “fire”  
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  [[doubling]]  
 
 Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma) < péh₂wr̥  
 Proto-Indo-European *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti) ⇔ fire  
 
-𓈎 𓂋 𓂋 𓊮 | fire (pottery), broil (food) | grill / garen / kocher ⇔ kuchen ⇔ cook ⇔ ceramik !!   
+𓈎 𓂋 𓂋 𓊮 | fire (pottery), broil (food) | grill / garen / kocher ⇔ kuchen ⇔ cook ⇔ ceramik !!  
 𓈎 𓂋 𓂋 𓍔 | fire (pottery), broil (food) | qur@Thai  qvire > fire  
 
 *[[Ge]]feuer > gʷʰer >  *wer- “to burn” warnuzi варити variti  
@@ -60,15 +60,15 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 
 𒃲𒃲𒇻 	qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
 
-# charred heat
-𓐍 𓏏 𓊮 | fire | kheat / charred / hhattab : firewood 
+# charred heat  
+𓐍 𓏏 𓊮 | fire | kheat / charred / hhattab : firewood  
 𓐍 𓏏 𓊮 | fire | կրակ krak հուր hur™ 火 huo ?  
-𓐍 𓏏 𓊮 | fire | gart > гал gal √garen   
-𓐍 𓏏 𓊮 | fire | gart > grilled kvxal 
-𓐍 𓏏 𓊮 | fire | ቃጥሎ ḳaṭlo > heat +
+𓐍 𓏏 𓊮 | fire | gart > гал gal √garen  
+𓐍 𓏏 𓊮 | fire | gart > grilled kvxal  
+𓐍 𓏏 𓊮 | fire | ቃጥሎ ḳaṭlo > heat +  
 𓐍 𓏏 𓊮 | fire | կրակ krak > cook  
-𓐍 𓏏 𓊮 | fire | => qâdach kaw-dakh' קדח burn, kindle ++ HEB / hud : אד 'ûd ood => Kerze 
-𓏴 𓏏 𓊮 | fire, flame | ⇔ khat!?
+𓐍 𓏏 𓊮 | fire | => qâdach kaw-dakh' קדח burn, kindle ++ HEB / hud : אד 'ûd ood => Kerze  
+𓏴 𓏏 𓊮 | fire, flame | ⇔ khat!?  
 
 𓆓 𓂝 char/coal  
 
@@ -85,5 +85,5 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 𒄿𒊭𒌅 	ʱi-ša-tu ⇔ heiss  
 𒄿𒊭𒌅 	fire  
 
-𓇋 𓂝 𓎛 | moon | pjꜥḥ bura {night}[[fire]] 𒈾𒀊𒅕 na-ap-ir; 𒈾𒎕 na-pir
-𓇋 𓂝 𓎛 | moon | pjꜥḥ buran bulan bu.lune 
+𓇋 𓂝 𓎛 | moon | pjꜥḥ bura {night}[[fire]] 𒈾𒀊𒅕 na-ap-ir; 𒈾𒎕 na-pir  
+𓇋 𓂝 𓎛 | moon | pjꜥḥ buran bulan bu.lune  

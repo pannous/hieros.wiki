@@ -1,7 +1,7 @@
 1. [[genitive]] / possessive marker  
 2. [[𐀤]] qe, καί kaí, [[und]] auch, aussie, [[and]]  
 
--𒋡 -qa -que ique -ig -y adjective marker
+-𒋡 -qa -que ique -ig -y adjective marker  
 
 𒆠 ki que? quoi? "how?"  
 
@@ -21,6 +21,6 @@ DE ⇔ QE adjective suffix
 "JA"  
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/g%CA%B0e  
 
-# Question
+# Question  
 𒂊𒉡𒈠     ᵏe-nu-ma 𓍿 𓈖 𓌙 𓅯 | whence | quand  
 𒂊𒉡𒈠     when  

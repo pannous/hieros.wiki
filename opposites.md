@@ -1,4 +1,4 @@
-# opposites
+# opposites  
 
 Egyptians love subtleties  
 [[𓀀]] ⋍ [[𓀂]]  
@@ -34,8 +34,8 @@ deed : misdeed 𓊃 𓊪 𓊗 (?)
 pull : pellere, pulsāre > push  
 𓂭 𓂝 wrong, cursed  : 𓂝 𓈎 𓄿 𓂭 𓂭 accurate, correct !  
 [[𓃡]] growl / 𓐍𓂋[[𓊤]] [[cry]] ⇔ [[𓎼]]𓂋𓀁 Gris=Gram  
-𓌨 •car > زیر zir 𒃻𒊏	šára ≠ sûr < super
-𓌨 under:care <> 𓌨 𓂋 𓊨 𓏏 𓉐 𓁷 𓏤 supervision ˢüberstellt
+𓌨 •car > زیر zir 𒃻𒊏	šára ≠ sûr < super  
+𓌨 under:care ⇔ 𓌨 𓂋 𓊨 𓏏 𓉐 𓁷 𓏤 supervision ˢüberstellt  
 
 𓋞 Nebel : 𓋞 нєбо heaven, sky 𓇯 Nabᵒ = sun!  
 𓋞 [[amber]] ⚠️ [[𒅎]]𒁀𒊒  im-ba-ru •µbaruⁿ “cloud, mist”  
@@ -70,12 +70,12 @@ lie ստել		əstɛl		a¬stell a'stell
 sit նստել	nəstɛl	ne¬stell hin'stell : set sit [[steh]]  
 
 
-# auto-antonyms autantonyms
+# auto-antonyms autantonyms  
 Words that mean one thing and the opposite  
 
 a ∧ ¬a => ø  
 
-# contronyms
+# contronyms  
 https://en.wikipedia.org/wiki/Auto-antonym  
 Words that are their own #antonyms  
 screen: both to conceal and to display (as with films)  
@@ -98,7 +98,7 @@ sanction: "approve" or "penalize".
 table: "to discuss a topic at a meeting" (British English) or "to postpone discussion of a topic" (American English)  
 eve: The period of time when something is just about to happen or to be introduced Antonyms: evening, winter  
 
-# near contronyms
+# near contronyms  
 appealing vs appalling  
 
 附 fù add  : 负 fù subtract (fehl, Fuhre)  

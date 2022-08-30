@@ -1,4 +1,4 @@
-# spear ⋍ ǧər [[𓄢]] [[Ger]] ⇔ [[spit]]z
+# spear ⋍ ǧər [[𓄢]] [[Ger]] ⇔ [[spit]]z  
 
 see sword : [[machete]] μάχαιρα mákhaira ma.ǧər  
 
@@ -17,7 +17,7 @@ pierce ⇨ spear [[causative]]
 𓋴 𓄝 𓏏 𓀜 | shoot , throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) | 𐎕[[𐎄]] ṣbr/ṣd(sic)  
 𓋴 𓄝 𓏏 𓌕 𓂡 | shoot, throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) |  
 
-𒋗𒆳𒊒𒌝	šu-kur-ru-um spear <> خشت ḵišt
+𒋗𒆳𒊒𒌝	šu-kur-ru-um spear ⇔ خشت ḵišt  
 
 𓎛 𓈖 𓇋 𓇋 𓏏 | spear |  חֲנִית khanít >  नेजा nejā найза nayza նիզակ nizak ἐγχείη enkheíē +++++  
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | cannon@Canaan => khanít ⇔ 𒀉𒁍𒁕 (𒁍silent determinant?) > 𒁍 GID2-DA > җид jid  

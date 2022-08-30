@@ -1,6 +1,6 @@
 𓅓 𓉔 𓂋 𓏊 | milk jar | MhøłKann ⇔ milk-can ENDE ++++  
 
-𒈬𒌌𒇷; 𒈪𒂖; 𒈪𒌌 mu-ul-li; mi-el; mi-ul	miel “sap” <> milk & honey 
+𒈬𒌌𒇷; 𒈪𒂖; 𒈪𒌌 mu-ul-li; mi-el; mi-ul	miel “sap” ⇔ milk & honey  
 
 [𓏇](𓏇) მილაკი  milɑkˀi tube  
 [𓏇](𓏇) milk mi.like galac  𓏇≠𓄡  

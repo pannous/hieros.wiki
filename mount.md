@@ -5,7 +5,7 @@
 
 [[𒆳]] KUR 𒄯 ḫar < ḫur < [[kur]] 𒄯[[𒃻]][[𒌋𒌋]] mountains (•murntwin/moontwin/•KurSchanZen) 𒄯𒊕 ḪUR.SAG  
 
-𒄠 mount ~ maintenant!
+𒄠 mount ⋍ maintenant!  
 
 mount ⇔ month 𓇺 [[moon]]  
 mount ⇔ mouth [[𓂎]]  

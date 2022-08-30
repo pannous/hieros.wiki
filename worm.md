@@ -1,4 +1,4 @@
-# [worm](https://en.wiktionary.org/wiki/worm#Translations) <> serpent snake
+# [worm](https://en.wiktionary.org/wiki/worm#Translations) ⇔ serpent snake  
 
 𓆑 ƒ < who < ver < wer < worm  
 𓆑 [[de]] < del < der  reflexive pronound :  

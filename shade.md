@@ -1,6 +1,6 @@
 [𓋺](𓋺)  
 
-𒆳𒁕𒆪	šad-da-ku shade, shadow 
+𒆳𒁕𒆪	šad-da-ku shade, shadow  
 
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | ⋍ shwid ☑  
 

@@ -1,4 +1,4 @@
-# Peculiar
+# Peculiar  
 
 PIE had a peculiar yet almost ubiquitous [[sound-change]] between  
 
@@ -20,8 +20,8 @@ QV quod > what OK
 𓊪 ≠ 𒆪 •pou ≠ kou  
 𔔣 ≠ 𔗟 •pou ≠ kou  
 
-𒆪𒌦𒉪 ku-un-nir	:
-𒆪𒌦𒉪 •pu-un-nir փանջարա pʿanǰara پنجره panjere پنجره pencere <> पिञ्जर piñjara fenster	 window
+𒆪𒌦𒉪 ku-un-nir	:  
+𒆪𒌦𒉪 •pu-un-nir փանջարա pʿanǰara پنجره panjere پنجره pencere ⇔ पिञ्जर piñjara fenster	 window  
 
 #confusion between K/P often lead to ø deletion  
 𒄿 "I"  
@@ -42,11 +42,11 @@ QV quod > what OK
 
 [[𒄑]]𒉈𒂵𒈩 Bilgameš Bil2-ga-meš3 𒄑𒂆𒈦 Gilgameš  
 
-𓊵 𓏏 𓊪 hotep ἡσυχία hēsukhía (𓊪 口 kou) peculiar
+𓊵 𓏏 𓊪 hotep ἡσυχία hēsukhía (𓊪 口 kou) peculiar  
 
-𓐪 𓂧 𓀨 #qd kupiti peculiar
+𓐪 𓂧 𓀨 #qd kupiti peculiar  
 
-𒄿𒉿𒅖;𒄭𒉿𒀊	ipiš; i-pi-iš; 𐌰𐌵𐌹𐌶𐌹 aqizi axe <> kapak
+𒄿𒉿𒅖;𒄭𒉿𒀊	ipiš; i-pi-iš; 𐌰𐌵𐌹𐌶𐌹 aqizi axe ⇔ kapak  
 
 
 # Great Examples  
@@ -59,7 +59,7 @@ Sumerian: 𒈜 LUB lupo wolf
 Sumerian: 𒈜 LIK λύκος lúkos wolf  
 
 
-𒍝𒀊𒉼	za-ap-pan	Zwang ζυγόν zugón "yoke" Zügel
+𒍝𒀊𒉼	za-ap-pan	Zwang ζυγόν zugón "yoke" Zügel  
 
 The variation of the initial consonant between  
 Θ (Th) and Φ (Ph) in different dialects is the reason for reconstructing a labiovelar *kʷʰ.  
