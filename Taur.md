@@ -4,10 +4,12 @@
 
 # Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]  
 
+Tier  𓂧 𓂋 𓄛 “Beast” ⇔ bos 𓃾  
+
+𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier [[Tier]] [[herd]]®  
+
 [[☽]] տարի tari 𒋫 [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 
-
-𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier [[Tier]]  
 
 Taur:  
 Proto-Indo-European *táwros “bull, ox”  
@@ -45,6 +47,10 @@ Feminine form of Taur:
 ⵜⴰⴼⵓⵏⴰⵙⵜ tafunast ⇔ Tapir  
 Hebrew: תורתא f (tōrtā, tōrto) Taur+ta  
 Syriac: ܬܘܪܬܐ f (tōrtā, tōrto)  
+
+Secondary:  
+𐂤		65700	𐂤	 TURO2 cheese 𐀶𐁊 tu-ryo @ Taur  
+
 
 𓋴 𓌳 𓄿 𓅓 𓃒 | wild bull | 𒄞𒌉 šulum  ⇔ Sturm / storm  
 𓋴 𓌳 𓃒 | wild bull | Stier [[𓂹]]  

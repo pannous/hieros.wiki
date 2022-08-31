@@ -269,3 +269,5 @@ Hebrew [[ה]] letter h < ch < the? ₪  causative from nouns / article for nouns
 𒉌𒋝  ni-šik | bite | נגס nagás “bite” => snake causative  
 
 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian => 𓋴 𓆓 𓄔 𓅓 #sḏm hear  
+
+𓇑 na-hunte "The shining one" = [[sun]] (causative s'hun = shine)  

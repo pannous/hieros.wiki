@@ -1,5 +1,7 @@
 [𓃀](𓃀) [[ב]] [[𓉐]]  
 [𓆑](𓆑) [𓇋](𓇋)  
+[[𓃾]] al'pha® apis bos bull par 𓃾 𓄀 𓃒 𓃓 𓃽 𔒃 𔑺 𔑾 𔒀 𔑼 𔒁 𔑻 Vieh  
+[[𓃶]] bock  
 
 [[𒁁]] be=BAD:  [[𓉐]] port, part, פֶּתַח [[open]] [[𓍏]][[𓃀]]  
 [[𒁀]] ba    :  break [[who]]  
@@ -7,7 +9,7 @@
 [[𒉺]] bá=PA :  páttar feather [[𓇋]] 𒁁𒋻  
 [[𒉈]] bí₂=NE :   pyro paḫḫur 𒉺𒀪𒄯 fire BI2  
 [[𒉿]] bì=PI :  W uðn [[𓄔]] wisdom 𓇋 𓂧 𓈖 [[𓄔]] 𐍅𐌰𐌻𐌳𐌰𐌽 walten  
-[[𒁍]] bu    :  pull  
+[[𒁍]] bu    :  pull, bull , …  
 [[𒆜]] bú    :  path  
 [[𒁔]] BÚR   :  break, part, release  
 [[𒅤]] bù=PÙ :  le'P' lip / mouth  

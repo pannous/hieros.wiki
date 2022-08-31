@@ -15,6 +15,8 @@
 
 𐀯-𐀵	si-to	σιτάρι sitári	σιτηρά sitirá [[seed]] •'grain'  σιτάριον sitárion “wheat”  στάρι stári > starch  
 
+𓏏 𓏐 𓏒 𓏥 σῖτος sîtos "bread" (weakened s)  
+
 [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] 𓇗 šaʕīr ⇔ σιτάρι ⇔ 𓇓 sedge  
 
 𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári seed Saat! שדד שדה Zentner 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat σιτάριον ++++  

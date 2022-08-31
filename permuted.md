@@ -79,3 +79,6 @@ kernel : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𓈖𓏏𓂋𓏯𓅐 ⲛⲟϣⲉⲣ "vulture"  
 𓈖𓂋𓏏𓏯𓅐 ⲛⲟϣⲉⲣ "vulture" (latin 𓂋 os) / permutation  
+
+
+cloth 	𒅅𒁷	ik-tin	кездеме kezdeme ткані́на tkanína туҡыма tuqıma permutated  < clothin' !?  aktin-filamente;) Kitteln?  ქსოვილი ksovili  сукно́ suknó techno ټوکر‎ ṭukər Tuch  textilia texta 	++!  

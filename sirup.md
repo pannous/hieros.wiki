@@ -60,3 +60,6 @@ carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp
 𒋩𒊒𒁍     to burn (up)  
 
 ⇔ šá-ap-pan-na; šap grape  
+
+
+𓉐 𓂋 𓏏 𓍁 𓈓 | fruit| ⲟⲩⲧⲁϩ vrtah fruita'  ⲉⲧⲁϩ (ətah?) ⇔ sirup  Obst? οπώρα opóra [[offer]] @ Euphrat  

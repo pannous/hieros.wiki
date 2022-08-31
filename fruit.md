@@ -20,10 +20,13 @@ P-R berry פרי բար bar ܦܐܪܐ pire bu-ur@Elamite
 P-R-[[ma]] pruma plum  
 P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓𒄒  
 
+𒉿𒌓	pi-ut pruit > fruit  fruct > frc > fig
+
 𓉐 𓂋 𓏏 𓍁 𓈓 | fruit|  PR-R-T FRUIT פירות ++  
 𓉐 𓂋 𓏏 𓍁 𓈓 𓏥 | fruit | < [[port]] > [[bear]] פרי berry बेरी berī เบอร์รี bəə-rîi berġe [Bier](beer)  
-𓉐 𓂋 𓏏 𓍁 𓈓 | fruit| Offerte ⲟⲩⲧⲁϩ vrtah ⲉⲧⲁϩ (ətah?) Obst? οπώρα opóra [[offer]] @ Euphrat  
+𓉐 𓂋 𓏏 𓍁 𓈓 | fruit| Offerte ⲟ ⲩⲧⲁϩ vrtah ⲉⲧⲁϩ (ətah?) Obst? οπώρα opóra [[offer]] @ Euphrat  
 𓉐 𓂋 𓏏 𓂺 𓈓 | fruit, seed, (in sense of offspring, posterity)| FRUIT! [[BRUT]] / phyto phal फल Fall obst  
+𓉐 𓂋 𓂺 𓈓 | •fruit | պտուղ ptuł ফল phol Fall-Obst
 𓍁 𓂋 𓂺 𓈓 | fruit| phal फल 𓂺 phallus 𓍁 plow  
 𓍁 𓂋 𓂺 𓈓 | fruit| > рæзæ ræzæ raisin @ Ossetian < Skythian  
 𓍁 𓂋 𓏏 | fruit, seed, (in sense of offspring, posterity)|fruit EN++ fur.ḫoe furrow  
@@ -36,7 +39,9 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|makrone a'korn 𓇨 𐌰𐌺𐍂𐌰𐌽 [[𓂋]] @ Acker 𓂝𓉔𓇋𓍢  καρπός karpós ⇔ corpus körper  
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|[mb](ambi)erry  
 
+𓉐 𓂋 𓍁 𓈓 | fruit | 	𒄷𒌨𒉿;𒍦𒁀	hurpi; hu-ur-pi; 𓉔𓂋𓉐 pruih reverse!
 
+𒍦 𒁀 zib-ba	 the.berry <> 𓂧 𓄿 𓃀 𓆳 Traube
 
 𓆹 bud Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
 
@@ -44,6 +49,7 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 𓇨 𓉔 𓉐 𓂋 ⇔ גַרגֵר gargar ! ῥάξ rháx  
 
 fruit ⇔ [[tree]]  
+𓂧 𓄿 𓃀 𓆳 Traube 𒍦𒁀	zib-ba the-berry
 𓂧 𓄿 𓃀 𓆳 Traube 'derb' Tropfen drop Tropen τροπή (tropḗ, “turning; solstice”  
 𓂧 𓄿 𓃀 𓆳 Traube ⇔ trope  “a manner, style, turn, way” *dʰrew- “grind” ? ⇔  
 𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]]   [[sirup]] irp | פרי p'ri fruit ph-r-t t-r-b ++ [[reverse]]  

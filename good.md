@@ -4,6 +4,12 @@
 𒄞 GUD 𒋭 good #LAL  
 𒋫 TA  𒋭 [[top]]  
 
+
+𓉔 Haus & Hof εὖ ἐΰς eǘs *ehu- *h₁su sau-gut 家  
+𒇻 UDU / UTU < ʰaita@Latvian < hidu 𒄭𒁺	hi-du@Elam < •ǧudu 𒇇 𒄞 GUD [[goat]] [[cattle]] kaṭh "sheep"  
+𐎈 HOTA  H+Y+T  animal(hides) Häute hides  
+
+
 𓐍 𓅜 𓏏 𓏥 | what is good, profitable, useful | great  > GUT agade ⲁⲅⲁⲑⲟⲥ agathos अच्छा acchā (m)ächtig [[Macht]]  
 𓐍 𓏏 | all well and good | GUT < GREAT < akkurat ++  
 𓐍 𓏏 𓆑 | with,according,… | κᾰτᾰ́  (against, towards, into … ) ⋍court ⇔ gratia… ?  

@@ -3,4 +3,7 @@
 [[𒌨]]𒌆 HuTu ⋍ Hund  
 [[𒌨]]𒌆 TÚG ⋍ dog 𓃡  
 
+𓃡 dogger doǧr 𓂧𓂋𓄛 Tier!  
+𓃡 "animal" 𒆲;𒆪𒌦	kun; ku-un •kwn > хайуан ḥēwān ḥayawān canavar կենդանի kendani  гынник gynnik জানোয়ার janoẏar  
+
 狸 tatake or tatage raccoon dog  

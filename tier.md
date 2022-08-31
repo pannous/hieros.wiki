@@ -1,3 +1,4 @@
+𓂧𓂋𓄛  
 [[𓃒]] Taur  
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
 [[𓄜]] tail  [𓄛](𓄛) 𒌋𒌋𒌆𒇻   man-tul-lu vs  
@@ -78,3 +79,13 @@ Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian
 
 𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++  
 𒋢𒇻𒇻 	aegis, canopy, protection, roof, shelter  
+
+
+𒀀𒋗𒌑 𒍢𒂊𒊑  
+a-šu-ú ṣe-e-ri  
+animals of the steppe (Sahara)  
+
+𒍢 𒀜⋅𒉺 AT⋅PA 𒋾 TIwan  
+𒍢 𒀜⋅𒉺 PA⋅AT 𒋾 Vita [[bu]]TI  
+
+𒍢 ZEⁿ [[zoo]]ⁿ live ⇔ TI ♀ ⋍ 𒋾 Thianᵏ 𓋹 Tin Zinn  

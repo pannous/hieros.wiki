@@ -52,7 +52,11 @@ Candidates for such fundamental shifts in mapping characters to sounds are:
 [[ϩ]] R > Ḫ > H  
 [[հ]] ᵖh>h  
 [[յ]] ᵗʸ > j  
-[[ա]] ˢa/ᵟa > a  
+[[𐤏]]	so > סo	> o ( ⵙ 𔗆 sol > hel > ἥλιος)  
+[[ա]] ˢa/ᵟa/ᶴa > a  
+[[ω]] ˢwo > ᶴwo > wo > o  
+[[ⲱ]] 𐤔	 ש ˢwen 𓈙 𓈖 𓍶 šιn…  [[Ω]]  
+[[ϩ]] S SḪ 𓎛 Ḫ HR WR 𓏲 𓍢 > H  
 [[ե]] ˢj/ᶜj/ᵗʰ > j  ( ե ⋍ tj)  
 [[ո]] [[𐌿]] ⋍ vu > vɔ/ɔ (ok որոշ = vɔˈɾɔʃ)  
 [[ו]] v/u  

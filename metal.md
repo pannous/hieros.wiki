@@ -45,6 +45,9 @@ ORE3 𓃋
 [[𒀜]][[𒄬]] #erûˢ Erz ad-hal "copper" Akk. erû  
 𓌈 𓋞 ἄργυρος argent silver  
 
+arkamman- 'tribute' ar-kam-ma-an: ar-kam-ma-na-aš  
+arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent  
+
 𒆬 KU.BAR Kupfer 𒆬 ⇔ •[cure](kur) 4+4 curve corner [[𓊋]] ...  
 
 𒍏 URUD : **Erz** 𓋹 (copperz) 𓉻 𓏏 𓊌 / 𓌇 / 𓌈 / 𓍄  
@@ -84,6 +87,8 @@ ORE3 𓃋
 𓋠 silver, money  
 𓌈 𓋞 𓈓 | silver, money | bạc bai.jin 白銀 백은 (baegeun) ብሩር bərur  
 𓌈 𓋞 𓈓 | silver, money | plata < bright/rupa 𒆬𒌓 kaspum <<  argent արծաթ άργυρ ⴰⵥⵕⴼ cándí نگرہ  monet мөңгн  
+
+𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 luna ?  
 
 # [[gold]]  
 𓐍 𓋴 𓋞 Kyros χρύσεος gold chryso christ:shine  
@@ -208,3 +213,5 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 ⇔ precious stones  
 𒀸𒉡𒃲𒇻 	aš-nu-gal-lu  
 𒀸𒉡𒃲𒇻 	alabaster  
+
+mirror 	𒋗𒄩;𒋗𒄩𒍣𒆷	šu-ha; šu-ha.zi-la	𓋹 𓏤 𓈔  / 𓌴 𓁹 𓄿 𓅱 𓁷 𓏤 𓈔  ⇔ Hand-Silver  

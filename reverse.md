@@ -106,3 +106,10 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
 
 𒆧𒋗  qiš-šu | σίκυος síkuos "cucumber"  
+
+sometimes permuted reverse forms are both attested in the same language:  
+
+𓌦 𓏏 𓐍 𓏴 𓀜 | weave | 𒋳 TUKU тукырга tuqırga توقۇماق toqumaq токуу toquu  [[Tuch]] textile [[tech]]  
+𓋴 𓐍 𓏏 𓌦    | weave | scert < тӗрт tĕrt √turn > teixir tech tex тъкати tŭkati tisser @ tissue Tuch  
+
+

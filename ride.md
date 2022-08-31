@@ -1,4 +1,4 @@
-ride ⇔ reçeᵇ ⇔ ridge rigga (“to rig a horse”) ⇔ [[right]] ?  
+ride ⇔ Reck reçeᵇ ⇔ ridge rigga rig (“to rig a horse”) rüsten@Ross hoss horse  ⇔ [[right]]  
 
 √ר־כ־ב r-c-b  
 

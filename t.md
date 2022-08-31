@@ -1,5 +1,5 @@
 𓏏 t ţ ț ƫ tz ŧ δ Þ ʧ  
-[𓏏](𓏏)  [[𓏶]]  
+[[𓏏]] tarıg "bread" > Teig, dough  
 c 	[[𓍿]]  
 D 	[[𓏏]]  Delle/Tell  
 δ 	[[𓂧]]  dast/cheiro  
@@ -16,7 +16,7 @@ tz⇔dz  𓄑 𓂎
 tai 台	𓍔  (table/theke/desk/stage/station…) ⇔ 𓊨 stair/stand 𓊢 then 𓊽 djed  
 tan     𓌙 <?> 𓌘  
 eidan?  𓆇  
-tag/end 𓏴 𐤕 tāw 𒑏 Teil  
+tag/end 𓏴 𐤕 tāw 𒑏 Teil [[𓏶]]  
 turn/dreh [[𓎛]] > hair  
 st      [[𓂑]] ⋍ Büste bust 𓃀𓏏𓄹 brust breast  
 [[2]] 	[[𓏮]] [[𓈋]] 𓏏𓏏[[𓂑]]  

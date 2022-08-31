@@ -27,8 +27,11 @@ semen ⇔ wheat 𒅆𒌋𒌋 ši-man šiman "wheat"
 
 𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | 𐍃𐍅𐌰𐍂𐌳𐌿𐍃 صدفة ṣadafa Schwarte > Schutz Schale™  
 
-𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári seed 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat  
 𓊃 𓏏 𓏏 𓇠 | wheat |  
+𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári seed 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 sweet wheat  
+⇔  
+𓏏 𓏐 𓏒 𓏥 σῖτος sîtos "bread" (weakened s)  
+
 
 𓋴 𓃀 𓈖 | inseminate | sobhen schöpfen sow sehen 𐍃𐌰𐌹𐌰𐌽 √sperma ⇔  
 𓋴 𓏏 𓄝 𓂺 | impregnate, eejaculate | √seed  

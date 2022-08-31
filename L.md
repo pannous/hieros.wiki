@@ -18,6 +18,9 @@ Other L's
 [[𓂢]] Elle  
 [[𓄿]] Lär   لا  ل as in ءمل armen : work عَمَل ʿamal  
 
+IL  𒅋  
+IL2 𒅍  
+IL3 𒀭  
 
 [[le]] [[al]] [[𐎍]] [[article]] / noun prefix:  
 * 𓃀 𓏏 𓊌 brick 𐎍𐎁𐎐𐎚 [[l]]bnt! > 𒋞 libittu ܠܒܬܐ ləḇettā bata  

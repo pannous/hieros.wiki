@@ -4,7 +4,8 @@
 [[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
 [[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati  
 [[𒋸]] tibir₄ < 𒋳 TAG + 𒉇/𒌆 TUG₂  
-tuk-ki-me; tuk-na @ Elamite  𓋳 im-na  
+𒌇𒆠𒈨 tuk-ki-me "wool"  
+𒌇𒈾   tuk-na   "wool"@Elamite  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓋳 Totentuch shroud textile?  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Tayt, the goddess of weaving  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Habetrot (English goddess of weaving) Tatsuta-Hime (Japan)  
@@ -15,6 +16,15 @@ tuk-ki-me; tuk-na @ Elamite  𓋳 im-na
 𓋳 [[𓋷]]	[[𓏝]] tex.tiles [[𓐚]]  
 
 𐀵-𐀄-𐀏	to-u-ka	•annotation to WOOL ⇔ Tuch?	 te-tu-ko-wo-a?  
+
+𒅅𒁷  ik-tin  'кездеме 'kezdeme "cloth" ткані́на tkanína туҡыма tuqıma permutated  < clothin' !?  aktin-filamente;) Kitteln?  ქსოვილი ksovili  сукно́ suknó techno ټوکر‎ ṭukər Tuch  textilia texta ⇔ derma     ++!  
+
+
+𓋳 𒅎𒈾 ᵍim-na 𓋴 𓏠 𓈖 "cloth" ⇔ 𓋀 𓊡  
+
+# 𓊡 туг [[TUCH]] ⇔ vest 𓋳 west wind 𓇋 𓏠 𓈖 𓏏 𓈉  
+
+
 
 Whirl Wool Holle Eilei-Thyia Wakahirume  
 
@@ -27,7 +37,7 @@ Spin't Neit Neith (goddess of weaving II) Naht nähen tenun നെയ്യു�
 𒅆𒉺𒌅 	fleece, sheep wool  
 
 𓋴 𓐍 𓏏 𓌦 | weave | scert < тӗрт tĕrt √turn > teixir tech tex тъкати tŭkati tisser @ tissue Tuch  
-тукырга tuqırga  tejer བཏགས (btags  ถัก (th) (tàk), ทอ (th) (tɔɔ), توقۇماق (toqumaq) токуу (ky) (toquu)  ຕ່ຳ (tam), ຖັກ (thak), ທໍ (thǭ), ສານ (lo) (sān) тоқу (toqw)  
+тукырга tuqırga  tejer བཏགས (btags  ถัก (th) (tàk), ทอ (th) (tɔɔ), توقۇماق (toqumaq) токуу (ky) (toquu)  ຕ່ຳ (tam), ຖັກ (thak), ທໍ (thǭ), ສານ (lo) (sān) тоқу (toqw) ⇔ tret tread thread  
 tumnun [[mend]] menenun tenun nähen Naht Neith (goddess of weaving II) 𓋌 𓋋 𓏏 𓁐  
 
 สาน (th) (sǎan) ⇔ Saum  
@@ -50,3 +60,5 @@ Classical Mongolian ᠲᠤᠭ (tug), ultimately from Old Chinese 纛 (OC *duːɡ
     flag  
     bunch, tuft  
     yak-tail banner  
+
+𓏏 𓎡 𓈖 𓂻 | be near, border | touching attaching ⇔ √touch TUCH 𓏏 𓎡 ⇔ *þinhtaz PIE *tenkt- “dense, thick" “contract”  

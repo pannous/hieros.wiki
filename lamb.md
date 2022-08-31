@@ -1,4 +1,4 @@
-# lamb ⇔ [[elam]] ⇔ [[ram]] ?  
+# lamb ⇔ [[elam]] ⇔ [[ram]] ?
 
 [[𒇻]] Lamm < ram  
 
@@ -22,3 +22,5 @@ bock > αἴξ ?
 
 𒋢𒈝𒄷 	su-lum-ḫu  
 𒋢𒈝𒄷 	a long-fleeced sheep, a sheepskin garment  
+
+𒋡𒊑;𒋡𒊑𒊑	kari; qa-ri; qa-ri-ri	"lamb" < [[capre]]

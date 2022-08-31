@@ -402,3 +402,9 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 
 𓊖 "shield" kurša@Hittite  
 𓊖 "Heer" kuršašša- (military) @ Luwian  
+
+
+囗 [[kur]] =>  
+𒇻 𒋡𒊑;𒋡𒊑𒊑  kari; qa-ri; qa-ri-ri "lamb" < [[capre]]  
+𒇻 cáera caora (Irish: sheep) *kaɸerūxs capter keyrrey ikerri ჩხური čxuri შხური šxuri  
+𒇻 ಕುರಿ kuri கொறி koṟi గొఱ్ఱె goṛṛe خَرُوف ḵarūf > Schaf כֶּבֶשׂ Turkic *sarïk ոչխար očʿxar һарыҡ сурӑх surăh كَبْش kabš  

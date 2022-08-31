@@ -8,6 +8,9 @@
 𓀎 𓀀 𓏥|Bowtan,Boten|soldiers, army, infantry, gang (of workmen)|  
 𓀎 Gang 弓 Gong 冈 Gang:(b)ridge 杠 关  
 
+𒋡𒄠𒌉	qa-am-ban	弓 keng @ bowm@Baum < 𐌱𐌰𐌲𐌼 Bauğm Bogen ☑  qumerang 弓 ken keng gōng "bow"  
+
+
 Rasputin: debauchee Wüstling (de) m, Verführer (de) m,  Lüstling (de) m  
 
 𓎡 𓊃 𓀓  bow ⇔ Greis?  [[𓀓]]  

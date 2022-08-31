@@ -2,6 +2,8 @@
 [[𒈣]] MArine  
 [[𒈬]] MU, moi, me  
 [[𒈠]] -[[ma]] universal word suffix ⇔ tum [[𒌈]]  
+[[𒌝]] -um ᵘᵐ  
+[[𒈨]] -me @ Elamite (omittable!)  
 [[𓄣]] -men ment  
 [[𓏠]] men  
 [[𔒅]] ma ⋍ 𔒄 ma = 𔒃 MA 𔘅 ma2?  

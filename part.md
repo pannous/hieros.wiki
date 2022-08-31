@@ -5,14 +5,24 @@ IE *part- 'to divide'
 [𓐝](𓐝)  
 𔒔 𓄇 𓄂 •part pard ⇔ pharaoh 𔒔  
 [[𓄇]] Pard  
+[[𓏶]] մաս mas "part"  
+[[𒈦]] մաս mas "part"  
 [[𓐣]] 𓂝 𓏛  
 [[𓍏]] open  
 [[𓄋]] U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  
-[[𓄋]] 𓊪 𓏲 𓏏 𓏴 𓀁 apart > aber, but  
-𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ⋍ part ?  
+[[𓄋]] 𓊪 𓏲 𓏏 𓏴 𓀁 apart > aber, but 𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ⋍ part ?  
+[[𒁁]] BÀD  
 𒉿 𒌅 	pe-tu petu פָּתוּחַ patúakh apiart aberto “to open” odprt < part !  
+
+
 𓍏 𓃀 𓏏 𓏛 | opening|  
 𓍏 𓃀 𓏏 𓏛 | opening| •[[separate]]ion  
+
+part > parça porción portion palte (spalte) bulk? бүлек bülek bölek  pedazo  
+بخش baxš جزء joz پاره pâre भाग bhāg Maltese: parti  
+
+# part ⇔ half  
+13.240 	half 	𒎕𒉌;𒎕𒉡𒋗;𒎕𒉡𒁀	pír-ni; pír-nu-šu; pír-nu-ba	portions parⁿ phần 分 vier 4 𓇷 new noon  
 
 
 parta- (part of a body) @ Luwian  

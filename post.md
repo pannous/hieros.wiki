@@ -10,6 +10,7 @@ pole ⇔ post  [[𓌇]] [[𓉻]] [[𓉼]] [[𓇅]]  [[𓇕]] 𓌣 [[𓍋]] [[�
 [[𓍞]]  
 [[𓍟]]  
 
+𒊭𒇷	šali; ša-li	Säule @Saal "post, pole" ⇔ column  
 
 [[𒁴]] DIM 𒁴𒈬 tim-mu Turm = post, pillar, pole; binding, knot, bond; plant  
 [[𒋻]] TAR tower in 𒋻𒆰𒇻 	tar-kul-lu  pole, wooden post  

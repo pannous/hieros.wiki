@@ -2,7 +2,6 @@
 
 𔖖 #DEUS god  
 
-
 GOD ⇔ good guide ghost guʒ Guss gush ⇔ gosh  
 
 good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬🇷 good (f)  
@@ -13,7 +12,11 @@ good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬�
 
 [[𒀭]] devine ᴰAN  
 
-[[𒀭]] DINGIR diŋir Diener Deon Theon  
+[[𒀭]] DINGIR diŋir Diener Deon Theon Deus Theus Zeus  
+
+𓋞 Nebo = sky **нєбо heaven** 𓇯 Nabᵒ = sun ꯅꯨꯃꯤꯠ numit@Burma ngit  
+𓋞 Nabu “God” 𒈾𒀊;𒈾𒀊𒁀;𒈾𒀊𒉿;𒈾𒉈𒅁  nap; nab; na-ap; na-ab-ba; na-ap-pi; na-bí-ip  
+𓋞 Nabu ⇔ 𓇺 𒈾𒀊𒅕;𒈾𒎕; na-ap-ir; na-pir;  "moon" 𒀭𒌗 AN.buran@Malay vs 𒀭𒌓 AN.UTU Nahunte 𒈾𒄷𒋼  
 
 [[𓅐]]𓊹 ⲙⲁⲥ.ⲛⲟⲩϯ 	  mother of god, Mother  ⲙⲁⲥ:Mother [[NATURE]] ⲛⲟⲩϯ  
 

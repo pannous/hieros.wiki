@@ -14,6 +14,10 @@
 𒌓 [[bright]] burn 𒌓𒄒𒉣 Buranun Purattu [[Euphrat]]  
 𒌓 [[bright]] BABBAR 𒆬[[𒌓]] KU₃.BABBAR Kupfer / Silber  
 𒉺𒌓 pa-liḫ = peu**ra** : fear fürchtig fürchterlich  
+𒁔 BÚRᵘᵍ bright 𒁑 = 𒁔 bulug₂  
+𒁉 BI ⇔ φαίνω phaínō 𒆬𒁉 "shine" ⇔ phosphor φωσφόρος phōsphóros “light-bearing”  
+𒎕 PIR bright  
+
 
 𒁀𒊏𒄣 	ba-ra-qu brighten, to lighten, shine  
 𒁀𒊑𒊒 	ba-ri-ru √bright	glitter, radiance  

@@ -2,6 +2,7 @@ see
 [[𓐍]] [[circle]] [[kur]] cringe  
 [𓋪](𓋪)  
 [[𓍶]]  
+[𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ sank™  
 [[𒉭]] RÍN ring/egg shape  
 
 𒆸 rim Riemen in 𒄀𒆸𒈬 gi-rim-mu  
@@ -9,3 +10,7 @@ see
 
 𒅆𒌨𒇻 	ḫul-lu <<  
 𒅆𒌨𒇻 	neck ring, torc  
+
+
+𒊏𒅗𒋢 	ra-ka-su  Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”  
+𒊏𒅗𒋢 	to bind  ☑  

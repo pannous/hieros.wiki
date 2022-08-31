@@ -8,11 +8,13 @@
 
 𒁍 SÍR sehr reich "rich" siôr@Romance sir@Elamite ⇔ 𓋴 𓇋 𓎛 𓃶 noble Syrer syrian  
 𒁍 SÍR siôr ⇔ sieur sire sir < senior ??  
+𒁍 SÍR ⇔ 𒍢𒊒 ṣi-ru@Akkad "exalted" 𒍢𒋥 ṣiru ṣirat  
+
+𒈦𒋤 𒍢𒊒 MAS.SÙ ṣi-ru massimo leader (august=erhaben)  
+
 
 𔕠 zíʳ δir sir (man) ⇔ 𔕟 [[ger]] da²[[ger]] [[dagger]]  
 
-
-𒈦𒋤 𒍢𒊒 MAS.SÙ ṣi-ru massimo leader (august=erhaben)  
 
 士 shi 仕 shì 师 shī 者 zhě  sir, scholar … ⇔ zhī 知  
 

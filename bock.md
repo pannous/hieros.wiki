@@ -1,4 +1,4 @@
-# bock 𓃵 𓃶 𓃒 𓃘 buck https://en.wiktionary.org/wiki/buck#Translations  
+# bock 𓃵 𓃶 𓃒 𓃘 buck https://en.wiktionary.org/wiki/buck#Translations
 
 𓃶 Old Irish boc, poc, pocc “he-goat” goat  
 𓃵 ibex bok Bock באָק ⇔ 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi [[goat]]  
@@ -26,7 +26,7 @@ bock > αἴξ ?
 
 
 
-# 𒁍 [[bock]]  
+# 𒁍 [[bock]]
 
 𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]] 𓃒  
 

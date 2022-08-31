@@ -9,3 +9,5 @@
 𓋴 𓌗 𓂋 𓎗 𓅱 𓆓 𓏛 secure!  
 
 𓄊 𓋴 𓂋 𓂡 •Kraft (strong, strength, power)  
+
+𒅆𒀧𒄩𒀝 ši-il-ha-ak	stark "strong" (𒅆𒅋𒄩𒀝) vs 𒅖𒌇𒊏	iš-tuk-ra	a¬stark schwach  

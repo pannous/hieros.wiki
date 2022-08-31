@@ -1,23 +1,35 @@
 [[𓇳]] *RA < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa 𓇳 riũa @ Bantu  
 𓇳 sundra ⇔ 𒀭 starn astra хур xur ašura  
 ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)  
-𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶  
+𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō 
 
+𒀭 Deon(ger) <>
 𔖖 #DEUS 𒋾𒉿𒊍 /tiwaz/ sun, Sun-god, God ⇔ 𔓷 ha •Hel half ½ ≠ 𔓏  
+𒀭𒌓 Šamaš
+𒀭𒌓 AN.UTU <> na-hu-te 𒈾𒄴𒄷𒌦𒋼  	na-ˢh-hu-un-te 𒄷𒌦;𒄷𒉌𒅔	hun; hu-un; hu-ni-in	shine > SUN
+=> Kutir-Nahhunte Shutruk-Nakhunte …
 
-𔓚 #SOL sun ⇔ 𔓚 𓊅 Saal 𒊓 𐌅𐌔𐌉𐌋, 𐌅𐌑𐌉𐌋 	usil, uśil	*SOL	𔗆 sa.al ✓ ⇔	istanus "sun" 𒀭 𓇼  
+𔓚 #SOL sun ⇔ 𔓚 𓊅 Saal 𒊓 𐌅𐌔𐌉𐌋, 𐌅𐌑𐌉𐌋 	usil, uśil*SOL 𐍃𐌰𐌿𐌹𐌻 sauil 𐌖𐌑𐌉𐌋 uśil < ašur 𔗆 sa.al ✓ ⇔	istanus "sun" 𒀭 𓇼  
 𔓚 #SOL > HELio 𒄭 ḪI •HEL 해 hae, “the Sun” ⇔ 𔓷 ha ⋍ 𔖖 ≠ 𔓏 half 𐠗 mo  
 
-# SUN ⇔ [[SHINE]] 𔗵  
+𒀭𒌓𒇷𒄿𒀀 D.UTU-li-ya <> Helio @ Hittite < solia < Tulia?
 
-# 🌞 ⇔ 🌕  
+# SUN ⇔ [[SHINE]] 𔗵
+
+# 🌞 ⇔ 🌕
 
 🌕 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
 🌞 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 
 𒄭 ḪI •HEL 𒄭 ŠAR₂ 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60 [[𓐍]] CHR •circle  KUR [[𓊖]] …  
 
-# Sarah 𓊃𓅱𓇳  
+ˢhun 𒄷𒉌𒅔 ˢhu-ni-in shine 
+ˢhun 𒄷𒌦  ˢhu-un shine >
+𒈾𒄴 𒄷𒌦𒋼  sun 	na-hˢhu-un-te  ^^
+𒈾𒄭𒋾 na-hi-ti  𒀭𒌓 AN.UTU
+𒈾𒄷𒋼	na-hu-te  𒀭𒌓 AN.UTU  > sun => Tarhunt Tarḫunt Tarḫunz Tarḫunna Teshub"
+
+# Sarah 𓊃𓅱𓇳
 𓊃𓅱𓇳 #śwʳᵃ #śwⁿ 𔗆 sa₄ sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  

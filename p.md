@@ -8,6 +8,7 @@
 
 𐤐 piʾt "bend" pe 	𐤐 	pē 	mouth 	p [p] 	𓂋 	פף 	ܦ 	ف 	𐩰 	ፈ 	Ππ 	Pp 	Пп 𓂋 [[pro]]  
 
+𒉺 pa 𓃀 պանիր panir पनीर panīr pendir penir "cheese" 𓃀 ;)  
 
 [[𓊹]] ⲫⲛⲟⲩϯ  
 

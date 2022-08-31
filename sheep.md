@@ -1,5 +1,9 @@
 # sheep < [[capre]]  
 
+𒇻 Lamm < ram  
+𒇻 UDU / UTU < ʰaita@Latvian < hidu 𒄭𒁺	hi-du@Elam < •ǧudu 𒇇 𒄞 GUD [[goat]] [[cattle]] kaṭh "sheep"  
+𐎈 HOTA  H+Y+T  animal(hides) Häute hides  
+
 [[𒃢]] = 𒉺 PA 𒂷 GA Bock (ram)  
 [[𒃢]] = 𒂷 GA 𒉺 PA كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš capricorn “sheeps” sheepl SILA4 !! <<<  
 

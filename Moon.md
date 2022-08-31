@@ -14,6 +14,8 @@
 🌕 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
 🌞 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 
+𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 ?  
+
 
 𓇋 𓂝 𓎛 | moon | pjꜥḥ buran bulan bu.lune  
 𓇋 𓂝 𓎛 | moon | pjꜥḥ bura {night}[[fire]] 𒈾𒀊𒅕 na-ap-ir; 𒈾𒎕 na-pir  

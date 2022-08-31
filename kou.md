@@ -1,4 +1,4 @@
-# kou 口  
+# kou 口
 
 peculiar  
 

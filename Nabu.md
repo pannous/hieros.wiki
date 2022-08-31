@@ -1,4 +1,5 @@
-[[𓎟]] Napf vs [Nabu](https://en.wikipedia.org/wiki/Nabu) (God) [[𓋞]] [[🌣]] [[𓇯]]  
+[[𓎟]] Napf vs [Nabu](https://en.wikipedia.org/wiki/Nabu) (God)  
+[[𓋞]] [[🌣]] [[𓇯]]  
 
 𒀭𒀝 Nabu (god)  
 𒈾𒀊𒅕 napir (god)  

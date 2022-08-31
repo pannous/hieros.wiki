@@ -1,4 +1,4 @@
-# NINDA 𒉒  
+# NINDA 𒉒
 
 𒉒   NINDA2  
 𒉓   NINDA2×AN  

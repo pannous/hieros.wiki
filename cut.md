@@ -218,3 +218,6 @@ B. kāṭā -- kāṭi “mutual slaughter”; Or. kāṭa “act of cutting, sh
 ]S. katu m. “a cut, cutting a nib”; L. kaṭṭ m. “deduction”; N. kāṭ -- kuṭ “cutting down”, kāṭā -- kāṭ, kāṭ -- mār“slaughter”;  
 pieces”; M. k t m. “shavings of wood &c.”; -- ext. with --r -- , -- l -- , -- ll -- : G. kātrī f. “thin  
 slice”, kāt n. “round piece of sugar cane cut off”, kātlī f. “slice”.(CDIAL 2852)  
+
+
+𒆳𒍝𒅖;𒆳𒍝𒋡	kurza-; kur-za-iš; kur-za-qa	"weave" kürzen;) > kutoa kuduma kude "weave" > [[cut]]  

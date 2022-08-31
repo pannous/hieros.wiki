@@ -3,6 +3,8 @@
 [[𓅟]] furious ⇔ 𓂧 𓈙 𓂋 𓏏 𓏯 …wrath ⇔ *wer  
 [[𒎕]] PIR πῦρ pûr •pyro 𒉺𒀪𒄯 paḫḫur 불 ⇔ 𒌓 BABBAR [[bright]] 𐌅𐌄𐌓𐌔𐌄 verse  φωτιά fotiá  
 
+𒁉 BI ⇔ φαίνω phaínō 𒆬𒁉 "shine" ⇔ phosphor φωσφόρος phōsphóros “light-bearing”  
+
 # [[charm]]  
 𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i) ⲕⲣⲱⲙ m krōm  
 Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म gharma  
@@ -14,8 +16,6 @@ Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Lat
 𓋴 𓈙 𓊪 𓇶 | light | saphir > הבעיר ˢhevʾír  √fire/pyro  
 
 # Tűz Pyro  
-
-
 
 𒁲𒉺𒊒 	di-pa-ru  
 𒁲𒉺𒊒 	torch  

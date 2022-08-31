@@ -36,6 +36,9 @@ chimera  monstrous creature with parts from multiple animals pun of [[χ]] + μ�
 𒁍 gid₂ •goad ⇔ [[𓋾]] ϫⲟⲩⲕϩ “goad”  
 إِبْرَة ʾibra needle  
 
+# guard > herd > Hut hüten  
+𒇻 UDU / UTU < ʰaita@Latvian < hidu 𒄭𒁺	hi-du@Elam < •ǧudu 𒇇 𒄞 GUD [[goat]] [[cattle]] kaṭh "sheep"  
+
 # ibra  
 𓇋 𓃀 𓃙 ipr ⇔ 𐎛𐎎𐎗 ỉmr (lamb) << (𓃀 jambe) >> llamb  
 𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb ⇔ λmb ) ☑  

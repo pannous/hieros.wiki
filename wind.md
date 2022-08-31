@@ -9,6 +9,7 @@
 𒅒 wind rose ⇔  
 𒅎 ᵡINM ἄνεμος ánemos “wind, breeze”  
 𒅎 ᵡIMᶥ քամի kʿami  wind  
+𒅎 ᵡIMᶥⁿ 𒋛𒈨𒅔 si-me-in “air”	салгын salgın@Turk/Mongol  
 
 𒊬𒈤𒋗𒋾 	šar meḫ šuti  
 𒊬𒈤𒋗𒋾 	south wind  

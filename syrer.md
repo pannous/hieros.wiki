@@ -3,6 +3,11 @@
 𓊃𓂝𓎛𓋩𓏛 syrer ⇔ sacha, sacro-[[sankt]]  
 𓍿𓂋𓀀𓁐𓏥 syrer : [[human]] ⇔ [cyrer](kur) kurden german kaiman 𓍿𓂋  
 
+𒁍 SÍR sehr reich "rich" siôr@Romance sir@Elamite ⇔ 𓋴 𓇋 𓎛 𓃶 noble Syrer syrian  
+𒁍 SÍR siôr ⇔ sieur sire sir < senior ??  
+𒁍 SÍR ⇔ 𒍢𒊒 ṣi-ru@Akkad "exalted"  
+
+
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen  •[[Sir]] (ⲟ=𐤏) ⇔ Zar  
 ⲟⲩⲣⲟ < ⲣ̄ⲣⲟ ᵖᵃr̄ro ⲫⲁⲣⲁⲱ (pharaō), Hebrew פַּרְעֹה and Ancient Greek φαραώ pharaṓ pharaoh  
 ⲣ̄ⲣⲟ ⇔ π.roy ⲟⲩⲣⲟ rex regal regent raj  

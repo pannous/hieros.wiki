@@ -1,6 +1,9 @@
 [Dictionary](http://www.sumer.grazhdani.eu/index.php)  
 [CORPUS](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=all#)  
 
+Beautiful Interlingual  
+https://communio-templorum.github.io/cuneiform-text-corpus/#!/etcsl/1.2.1  
+
 https://app.kurnugia.com/  
 
 It is important to note that different languages made different use of the sumerian icono-semantic-syllabic system. The best modern comparison would be Chinese Characters with their wide dialectical variations within china and use in different languages such as Japanese and Korean.  

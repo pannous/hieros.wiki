@@ -1,4 +1,4 @@
-[[𓆄]] ß s sh  
+[[𓆄]] ß s sh ʃ ᶴ  
 [𓈙](𓈙) SCH SH TS SP ⇔ [[𓊌]] таш spat  
 [𓋷](𓋷) #siA 识 shír savoir 𓋴𓄿𓋷𓀁  𓊃[𓈙](𓈙)𓄿𓏜  zhī® 知 👁 [𓁹](𓁹) see  
 [[𓁸]] s[[hair]] tress [[3]] 𓇾  

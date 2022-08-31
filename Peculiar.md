@@ -48,6 +48,8 @@ QV quod > what OK
 
 𒄿𒉿𒅖;𒄭𒉿𒀊	ipiš; i-pi-iš; 𐌰𐌵𐌹𐌶𐌹 aqizi axe ⇔ kapak  
 
+Peculiar B/D change:  
+[[𐎄]]  
 
 # Great Examples  
 ## wolf  
@@ -63,3 +65,8 @@ Sumerian: 𒈜 LIK λύκος lúkos wolf
 
 The variation of the initial consonant between  
 Θ (Th) and Φ (Ph) in different dialects is the reason for reconstructing a labiovelar *kʷʰ.  
+
+
+bread  
+𒅆 𒅁𒊒𒌝 ši-ip-ru-um Zubrot  
+𒅆𒅁𒊑𒌝	ši-ip-ri-um	ҫӑкӑр śăk̬ăr sugers قرص gərṣ  اغروم ˢaḡrum ⴰⵖⵔⵓⵎ 𒃻 superum < turpan 𓏏 𓏐 𓏳 𓏥  
