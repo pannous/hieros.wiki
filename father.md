@@ -6,6 +6,11 @@
 𓇋 𓏏 𓆑 𓀀 | father | [[π]]eiōt eiote < Pjotre  
 𓇋 𓏏 𓆑 𓀀 | father | aita vatta @ [[basque]] ⇔ Alter, Eltern  
 
+𓆤 boss  
+𓆤 bit ⇔ patron  
+𓅭 bat ⇔ patron  
+
+
 
 𒋫𒀀𒋾𒅖		/tātis/ dad, father	@ Luwian  
 

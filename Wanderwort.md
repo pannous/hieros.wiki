@@ -213,3 +213,8 @@ Some wanderworts might hint at genetic relationship in flow models of [[Good-Lin
 𓈖 𓏮 now 𒉡 nu “now” νῦν nûn нꙑнѣ nyně nūnaĩ नूनम् nūnám 𒈾𒀀𒉡𒌦 nānun 𒀀𒉏𒈠 anuma nun 𒄿𒋀𒈾 inana "[[now]]"  
 …  
 …  
+
+
+# nail  
+Nagel ongla ungla ungula ных (nyx) ନଖ (or) (nôkhô)  ناخن nâhun درنق dyrnak طرناق tırnaq نوک (ps) m (núk) ناخن (fa) (nâxon) paznokieć (pl) m nȍkat (sh) m  ꠘꠃꠈ (noukó) ні́готь m (níhotʹ) Iranun: kinuku  
+𓂝 𓈖 𓏏 𓂷 | finger/toe nail, claw | νύχι 'nýchi uña.toe  

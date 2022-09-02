@@ -1,5 +1,14 @@
 𓍬 wound 𓏲 𓍢 wirbel vɛɾkʰ wirk werk wrack уад wad “wind”  
 
+𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  
+
+𓊡 𓏲 #ṯꜣw 𒅎 TU tahoː@Brahui #ṯꜣw •thawa? тӧв töv@Uralic tuul Karelian: tuuli √turn? tornado  
+
+𓊡 𓏲 #ṯꜣw ⇔ 𓅱 𓏏 𓊡, 𓊡 𓅱 reverse  
+𓅱 𓏏 𓊡 #wⁿt •wind!  
+𓊡 𓏲 •wind  
+𓊡 𓅱 vent (silent t)  
+
 𓊡 ⋍ [[𒆤]]  
 
 𓋁 𓃀 𓏏 𓊡     the east wind  
@@ -24,7 +33,7 @@ Wind strong Romance / Germanic root
 
 other root:  
 𓊡[[𓏲]] ventura > √[[turn]] thawa #ṯꜣw тӧв töv@Uralic tuul Karelian: tuuli ⇔  
-𓊡[[𓏲]] #ṯꜣw thawa > हवा havā هوا hawa < पवन pavana ?  
+𓊡[[𓏲]] #ṯꜣw tahoː@Brahui thawa > हवा havā هوا hawa < पवन pavana ?  
 𓊡[[𓏲]] •ṯꜣr  √[[turn]] वारा vārā warri > aire erë [[air]] رِيح rīḥ رياح riyāḥ  レラ rera רוּחַ rúakh ⇔ Rauch  
 ⇔  
 𓈎𓂋𓂋𓊡 ქარი kʰɑri > കാറ്റ് kāṟṟŭ kari ჰაერი hɑɛri aire [[air]] ⇔ [[circle]]  

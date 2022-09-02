@@ -9,7 +9,7 @@
 
 other words for small:  
 𒍼 gi/tur giutur [[cute]]  
-[𓎡](𓎡)𓏏𓏏[𓅪](𓅪) cute, छोटा choṭā, short, کوچک kuchak, culittle  
+[𓎡](𓎡)𓏏𓏏[𓅪](𓅪) cute, छोटा choṭā, short, کوچک kuchak, culittle ɣuɖɖuː@Brahui  
 [𓎡](𓎡)𓏏𓏏[𓅪](𓅪) kurz, குறு kuru[de] [𓎡](𓎡)𓏏𓏏[𓅪](𓅪), 𒆸 gud8 ⇔ [cut](cut)  
 [𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
 

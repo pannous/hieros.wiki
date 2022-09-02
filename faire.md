@@ -2,10 +2,15 @@
 1. faire [𓅨](𓅨)[𓅩](𓅩)  
 2. gir=go [𓅪](𓅪)[𓅫](𓅫) [𓂻](𓂻)  
 
+fair  
 
 [Verbs](Verbs) often have prefix:  
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ ⲁⲣⲓ [[faire]] > [[re]]-… [[ⲉⲣ]]- er-… ver… [faire](causative)  
 𓁹 ⲉⲣ faire ubiquitous coptic particle / prefix / half-verb [[be]]  
+
+
+𔖿 𔗬 -nuwa ⇔ 𓊪 𓋴 𓆓 pose'don  «put into place» 'causative' suffix  
+
 
 ⲟⲩⲣⲟ: king =>  
 ⲉⲣⲟⲩⲣⲟ   be king, reign  

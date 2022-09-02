@@ -80,7 +80,6 @@ Aromanian: ursâ f < ἄρκτος f (árktos) !
 
 *wĺ̥kʷos ⇔ Ulk ⇔ lustige List [[fox]]  
 
-𓋴 𓄜 𓃀 𓃤 Serbe Sterbe stirpa … ?  
 
 𓃢 𒁇𒁀𒊒 	bar-ba-ru ⇔ humbaba 𒄷𒉿𒉿 𒄷𒌝𒁀𒁀 Huwawa  ⇔ Bes 𓁲  
 
@@ -90,3 +89,11 @@ Aromanian: ursâ f < ἄρκτος f (árktos) !
 # greed, lunch & hunger  
 𒅗𒌅𒊭𒁇𒁀𒊒 	ka-rur-tu ša bar-ba-ru  
 𒅗𒌅𒊭𒁇𒁀𒊒 	hunger pangs  
+
+𓋴 𓄜 𓃀 𓃤 Serbe Sterbe stirpa … ?  
+
+# 𓋴 𓄜 𓃀 𓃤 stupid ( vs fox !)  
+wolf 	𒁺𒈠	duma; du-ma	tëme dumm ⇔ 𒌨𒁇𒊏 barbaru бирӕгъ biræǧ brege "wolf"  
+wolf 	𒁺𒈠	duma dumb ذِئْب ḏiʾb דֵּיבָא dêḇā Depp du-ip (ass)   dìga  
+wolf 	𒁺𒈠	duma δumb скуммьп skummʹp scum (Abschaum)   तोडेल्ली tōḍēl‍lī Dödel Töle Tollpatsch  
+

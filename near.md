@@ -1,15 +1,16 @@
-
-𒋼𒄷 	ṭe-ḫuⁿ adjacent  
-
+1. 𓐍 𓂋 xuɽk kurz!  
+2. 𓂋 𓉔 𓅱 𓏥, 𓂋 𓏤 𓂝 𓏤 right(here)  
+3. 𓍚 𓅱𓂻 𓆑  ?  
+4. 𓏏 𓎡 𓈖 𓂻 tĕka ᵈyakın 𒋼𒄷 	ṭe-ḫuⁿ adjacent   !!  
 
 𓏏 𓎡 𓈖 𓂻 | be near, approach, draw near, attack (someone), border (on) |  
-𓏏 𓎡 𓈖 𓂻 | come near| tĕka teka @ Austronesian <> take-on towards 
-𓏏 𓎡 𓈖 𓂻 | come near| datang @ Malay (𓎡 old T)
-𓏏 𓎡 𓈖 𓂻 | come near| доаѓа doaǵa @ Macedonian! vs dodge (escape) 
-𓏏 𓎡 𓈖 𓂻 | come near| дојде dojde @ Macedonian! (𓎡 old T) Slavic *doxoďati дохо́ждам dohóždam доа́гям doágjam
-𓏏 𓎡 𓈖 𓂻 | come near| أَتَى جا ʾatā gā (combined roots)
-𓏏 𓎡 𓈖 𓂻 | come near| ἱκάνω ᵗhikánō ἥκω ᵗhḗkō ἱκνέομαι ᵗhiknéomai  ἵκω ᵗhíkō !!
-𓏏 𓎡 𓈖 𓂻 | come near| at-kommen <> आना ānā-come ankommen vs zukommen [[come]]
+𓏏 𓎡 𓈖 𓂻 | come near| tĕka teka @ Austronesian ⇔ take-on towards  
+𓏏 𓎡 𓈖 𓂻 | come near| datang @ Malay (𓎡 old T)  
+𓏏 𓎡 𓈖 𓂻 | come near| доаѓа doaǵa @ Macedonian! vs dodge (escape)  
+𓏏 𓎡 𓈖 𓂻 | come near| дојде dojde @ Macedonian! (𓎡 old T) Slavic *doxoďati дохо́ждам dohóždam доа́гям doágjam  
+𓏏 𓎡 𓈖 𓂻 | come near| أَتَى جا ʾatā gā (combined roots)  
+𓏏 𓎡 𓈖 𓂻 | come near| ἱκάνω ᵗhikánō ἥκω ᵗhḗkō ἱκνέομαι ᵗhiknéomai  ἵκω ᵗhíkō !!  
+𓏏 𓎡 𓈖 𓂻 | come near| at-kommen ⇔ आना ānā-come ankommen vs zukommen [[come]]  
 𓏏 𓎡 𓈖 𓂻 | be near | •takan/dakan dakat@Malay ជិត cɨt •ankit reverse next onkos@Celt  
 𓏏 𓎡 𓈖 𓂻 | be near | ᵈyakın @Turk < *daka- “follow” ☑  
 𓏏 𓎡 𓈖 𓂻 | be near | ᵈᵉvicino +++ at/the.vicinity vīcīnitās  vīcīnus “near” ⇔ vīcus Weg  
@@ -20,6 +21,6 @@
 𓏏 𓎡 𓈖 𓂻 | be near | ⇔ dagegen  
 𓏏 𓎡 𓈖 𓂻 | be near | at.con de.con [[com]]  
 𓏏 𓎡 𓈖 𓂻 | attack | take-on attackin'  
-𓏏 𓎡 𓈖 𓂻 | attack | <> StraTegem
-𓏏 𓎡 𓈖 𓂻 | border (on) | √Kante de.kant > dakat ⇔  sekante Grenze > 𓎡 𓈖 𓂻
+𓏏 𓎡 𓈖 𓂻 | attack | ⇔ StraTegem  
+𓏏 𓎡 𓈖 𓂻 | border (on) | √Kante de.kant > dakat ⇔  sekante Grenze > 𓎡 𓈖 𓂻  
 

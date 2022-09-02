@@ -34,7 +34,7 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 Kurdish zurryet “progeny” ⇔ ذُرِّيَّة ḏurriyya @ Arabic “progeny” ⇔ ذَرارِي ḏarārī, “children”  
 
 
-[[𒇦]] [[𒆼]] #qinnu  𒆥𒉡 qin-nu  [[nest]] ⇔ mast [[𓄟]]  
+[[𒇦]] [[𒆼]] #qinnu  𒆥𒉡 qin-nu cunaa @ Brahui [[nest]] ⇔ mast [[𓄟]] maxa@Brahui  
 
 𒅈𒁕𒌅   ʸar-da-tu > יַלְדָּה yaldá(ta)  
 𒅈𒁕𒌅   ᵍar-da-tu ⇔ •girlita  

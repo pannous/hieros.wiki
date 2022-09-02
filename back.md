@@ -2,6 +2,8 @@
 
 pack < prak? > rack  
 back < prak? > rück 𒂕 EĜER אָחוֹר acħer agter [[achter]] •aghter > "after"  
+back ⇔ Kuppe कूबड़ kūbaṛ™ reverse  
+back  ⇔ Buckel бөкчэкун ʙökcəkun бүкір bükır បូក bouk ⇔ pack  
 
 Brücke bridge ☑  
 
@@ -30,3 +32,11 @@ zurgi ზურგი => festzurren
 
 
 ⲫⲁϩⲟⲩ phaḫou পাছা pacha buttocks   ⇔ back  
+
+# pack @ Pack(Vieh)  
+𒉺𒄩 paha; pa-ha Pack-Esel Pferd  
+
+𒊍𒁺𒁉𒌅  as'qub-bi-tu | hump | ⇔ {ass}equippe 𓃘 𓃗 => 𒊍 Egyptian Horse = ass?  
+𒊍𒁺𒁉𒌅  as'qub-bi-tu | hump | कूबड़ kūbaṛ™ 瘤 こぶ kobu Kuppe(l) καμπούρα kampoúra > hump  
+𒊍𒁺𒁉𒌅  as'qub-bi-tu | hump | •qurb™ гъ́рбица gǎ́rbica горб horb > կուզ kuz  
+

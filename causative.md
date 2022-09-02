@@ -271,3 +271,5 @@ Hebrew [[ה]] letter h < ch < the? ₪  causative from nouns / article for nouns
 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian => 𓋴 𓆓 𓄔 𓅓 #sḏm hear  
 
 𓇑 na-hunte "The shining one" = [[sun]] (causative s'hun = shine)  
+
+𔖿 𔗬 -nuwa ⇔ 𓊪 𓋴 𓆓 pose'don  «put into place» 'causative'  

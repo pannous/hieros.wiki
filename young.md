@@ -1,3 +1,18 @@
+𒊒 young  
+
+𓂋 𓈖 rein ⇔ name 𒉆 ?  
+𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh|  rein.puhuna 𒁍𒄷𒈾;𒁍𒌋𒈾;𒁍𒌦𒈾	puhu.na; pu-hu-na; pu-u-na; pu-un-na boyᵒⁿ  
+𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh|  rein.pure puer ペウレ pewre άπλερος áplero  
+𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh|  rein.pota पोत  
+𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | fresh water |  [[Rhein]] ᵖwater 𓊪 𓅱 𓆶 𓏝 fresh  
+
+𓊪 𓅱 𓆶 𓏝  pure … https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/peh%E2%82%82w-  
+
+young (pure) ⇔ old (peres)  
+बूढ़ा būṛhā বুঢ়া burha বুঢ়ী burhi պառավ paṙav пересь peresʹ пир پیر pir pîr پیر phuro •pugna ⇔ pregnant?"	ok?  
+
+青  
+
 nitschen  
 nickin  
 niaon  
@@ -18,16 +33,3 @@ niaon
 
 𓆼 𓄿 𓀔 𓅪  klein  
 
-
-𓂋 𓈖 rein ⇔ name 𒉆 ?  
-𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh|  rein.puhuna 𒁍𒄷𒈾;𒁍𒌋𒈾;𒁍𒌦𒈾	puhu.na; pu-hu-na; pu-u-na; pu-un-na boyᵒⁿ  
-𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh|  rein.pure puer ペウレ pewre άπλερος áplero  
-𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh|  rein.pota पोत  
-𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | fresh water | rein ᵖwater 𓊪 𓅱 𓆶 𓏝 fresh  
-𓊪 𓅱 𓆶 𓏝  pure … https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/peh%E2%82%82w-  
-
-
-young ⇔ old  
-?𒈾;𒁍𒄷𒈾;𒁍𒌋𒈾;𒁍𒌦𒈾	puhu.na; pu-hu-na; pu-u-na; pu-un-na	" पोत pota ⇔ ""old"" बूढ़ा būṛhā বুঢ়া burha বুঢ়ী burhi պառավ paṙav пересь peresʹ пир پیر pir pîr پیر phuro •pugna ⇔ pregnant?"	ok?  
-
-青  

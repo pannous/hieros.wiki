@@ -7,6 +7,11 @@
 [[𓐝]] com?  
 [[ⲥ]] sc / st ⲥⲓⲩ stár siriᵘˢ sphere  
 கோ kō  
+தோ tō  
+തോ t̪o  
+
+𓄜 తోలు tōlu 𓄛  தோல் (tōl)  തൊലി (/t̪oli/), തോല് (/t̪oːlɨ̆/) (hide), തോൽ (/t̪oːl/) (hide)  
+
 
 𔗐 𔗎 𔗏 𔗏𔗎 𔗎𔗏 𔖶 𔖷 𓍸 𓍷 𓍶 𓍲  
 

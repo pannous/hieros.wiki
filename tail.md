@@ -1,9 +1,10 @@
 [𓄛](𓄛) terî@Kurd tail [[𓄜]] ذَيْل ḏayl  
 [𓄢](𓄢) Schwanz 𓋴 𓂧 𓄢 Sterz stél  
 
-1. 𓄜  
+1. 𓄜 தோல் (tōl) 	തൊലി (/t̪oli/), തോല് (/t̪oːlɨ̆/) (hide), തോൽ (/t̪oːl/) (hide)  
 2. 𓋴 𓂧 𓄢  
 3. 𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓏥 , 𓐍 𓃀 𓊃 𓏏 𓄢  
+
 
 
 𓋴 𓂧 𓄢 | tail | stert/Sterz/ǧərat=ጅራት > tail ذَيْل ḏayl  +++  
@@ -30,6 +31,7 @@
 
 𓋴 𓂧 𓄢 / 𓐍 𓃀 𓊃 𓏏 𓄢 ⇔ sporður 𓄛 ður  
 
+liʈʈik, buʈoːr	leather butt bu.ʈoːr @ Brahui  
 
 𓄜 ⇔ Kerbe Keil ⇔ 𓄛 terî  
 

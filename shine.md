@@ -3,6 +3,9 @@
 
 𔗵 sù shine ⇔ 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶  
 
+φαίνω phaínō piiun  piː-un ⋍ piːh-un bái 白 [[white]]  
+[[bright]] [[white]] בהיר brigh.de 밝다 bakda պայծառ  pɑjżɑr φιαρός φωτεινός [[fire]]y photonos  
+
 [𓁽](𓁽)  
 [[SUN]] > shine root  
 𓇋 𓃹 𓈖 𓁸||•colourful| ɡɔjnzɡɔjn joijn ⇔ jaune դեղին  dɛɣin 🌞  shine>𓃹>oij ok  
@@ -10,9 +13,7 @@
 
 𓋴𓈙𓊪𓇳 سپید sapêd/saphir  
 
-[[bright]] [[white]]  
-בהיר brigh.de 밝다 bakda  
-պայծառ  pɑjżɑr φιαρός φωτεινός [[fire]]y photonos  
+
 
 
 # light  

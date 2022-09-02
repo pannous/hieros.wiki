@@ -7,4 +7,7 @@
 𒆥𒋢 	qe-taᵐ ܩܲܝܛܵܐ qayṭa קיטא  ⇔  *ḳayč̣- “hot; summer” قَيْظ qayẓ קֵיטָא qēṭā ⇔ 𓐍 𓏏 𓊮 | fire | ቃጥሎ ḳaṭlo +++  
 
 
+𔕿 knife : du-ši-um-ir-ra ⇔ 𔕺 summer 𓆳  
+𔕿 •Messer ma.uššaʳ  ⇔ 𔕺 summer measure 𓆳  
+
 see [[sun]]  

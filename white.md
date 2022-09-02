@@ -47,6 +47,11 @@ fig
 𓋴 𓈙 𓊪 𓇶 | light|sapêd > श्वेत śveta  > הדליק ˢhidlík הצית hitsít 𓌉 ḥḏ 𓌊 ʷḥḏ white  
 𓊏 𓊪 𓇳 | (adj.) white, bright |  
 
+𓋴 𓄤 𓆑 𓂋 shpirā שפירא beautiful > Shapira, Shapiro  
+𓋴 𓄤 𓆑 𓂋 šar 'good, beautiful' 𒁍 [[sir]] ⇔  𒍢𒊒 ṣi-ru@Akkad siôr@Romance! 𓋴 𓇋 𓎛 𓃶 sehr nobel sieur, sire, 'syrer  
+
+
+
 𓎛 𓌈 𓆓 𓇶 | white, bright | hell dhr𓌈dj?  
 
 𓋴 𓈙 𓊪 𓇶 | be white, be bright| ⇔ aspen espen™  

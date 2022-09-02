@@ -8,7 +8,7 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 1st s. 		|[𓇋](𓇋)	|-ı͗ 	|[𓏌](𓏌)[𓎡](𓎡)[𓍢](𓍢) urkwo, 𓍢𓇋 wı͗  |I,je,ich,[[ego]],•eghwo,we,wo,[𓅱](𓅱),my,me,𒈨  
 2nd s.m. 	|[𓎡](𓎡)	|-qu |𓏏𓍢 tu 		|you / thou,tu,Du,thou⋍cou⋍𓍿⋍[[𒍪]] zu [[𒅗]] ka [[𒆪]] ku [[𒆠]] kī  
 2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,ton,thyn,Deine, [[𒌆]]tu,  
-3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|who,phe,phis,son,sein,su[𓍢](𓍢),[[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
+3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|•wer,who,phe,phis,son,sein,su[𓍢](𓍢),[[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
 3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si 𓋴𓏮, 𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
 1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏥 nu 		|nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu  
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏥 tn𓏥 		|ton,thine, [[𒆪]][[𒉡]] τιμή … 𐌅𐌍  
@@ -160,3 +160,15 @@ Hungarian ego:
 
 
 See [[Gender]]  𓄿 𓅱 𓅮 𓅭 𓅬 and [[article]]s  
+
+
+Animate noun pronoun-suffixes in [[Elamite]]  
+
+-k ik ego I ⇔ 𓏌𓎡𓍢  
+-t tu you   ⇔ 𓏏𓍢  
+-r er he    ⇔ 𓆑  
+
+König "I, king"  
+Könit "You, king"  
+Köner "He, king"  
+

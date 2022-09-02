@@ -18,6 +18,10 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 𓊪𓅱/𓏏𓅱 wan, tan  
 𓅱 ayin [[one]]  
 
+-p plural Delokutiv [[who]] 𓊪𓍢 in Elamite  
+sunki-p (sie, die) Könige  
+
+
 𓅱 as article confirmed in  
 𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | levāntem “raising” (sun) levante לְבָנוֹן  ⇔ Lebanon 𓂋𓏠𓈖𓈖𓈉 ⇔ Venus 𓃀 𓈖 𓏌  
 

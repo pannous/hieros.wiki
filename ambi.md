@@ -12,6 +12,8 @@ AMBI [[𓌰]] [[𓅓]] ύπι > [[PRO]] > BR / FR ?
 ⲙⲃⲉⲣⲓ    newly, recently  
 ⲛⲃⲉⲣⲓ    (ⲓⲣⲓ make) new , renew  
 
+te-em-ti / te-ip-ti for tempti "lord" hint at nasalizations in [[Elamite]]  
+
 
 [[𒈪]] MI / µBi  
 

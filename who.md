@@ -9,6 +9,9 @@
 tan*  
 the  
 
+-p plural Delokutiv [[who]] 𓊪𓍢 in Elamite ⇔ article  
+sunki-p (sie, die) Könige  
+
  ምን  
 
 𓆑 ϩⲟϥ [[who]] ⇔ ϥⲉⲛⲧ 𓈖 𓏏 [[ante]] ⇔ 𐌼𐌰𐌸𐌰 Made  

@@ -21,6 +21,10 @@
 
 # dagger  
 
+𒁺𒅆𒌝𒅕𒊏  du-ši-um-ir-ra   daǧeumira ⇔ dagger ⇔ damask 𒁺𒋗𒌝𐎹;𒁺𒅆𒌝;  
+
+𓂧 𓋴 𓌪 | knife | 𒁺𒅆𒌝 du-ši-um  
+𓂧 𓋴 𓌪 | knife | 𒁺𒅆𒌝 du-igi-um duigium Degen ☑  
 𓂧 𓋴 𓌪 | knife | dagger Degen dague dāo 刀 thikë dācus @ Dacian? older! ([[𓋴]] as in girafe) ⇔ [[dash]]  
 
 dagger Dolch dork dirk (knife) ⇔ dick [[𓂸]][𓂭](𓂭) zeigen tick [[causative]] sTick  *(s)teyg-  
