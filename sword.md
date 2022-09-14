@@ -1,15 +1,15 @@
-# sword
+# sword  
 
 𓋴 𓆑 𓏏 𓌪 | [[sword]], knife  
-𓊃 𓆑 𓏏 𓌪 | [[sword]] | ⲥⲏϥⲉ Schwert 
-𓎡 𓆑 𓏏 𓌪 | gash | 
+𓊃 𓆑 𓏏 𓌪 | [[sword]] | ⲥⲏϥⲉ Schwert  
+𓎡 𓆑 𓏏 𓌪 | gash |  
 
-𓇋 𓋴 𓆑 𓏏 𓅪  | disorder | as¬order < •bisorder бес-order QED
-𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | chastise
+𓇋 𓋴 𓆑 𓏏 𓅪  | disorder | as¬order < •bisorder бес-order ☑  
+𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | chastise  
 
 [[𓌜]] scimitar ⋍ [[sickle]] 𓌴 + 𓇅 ⇔ [[sword]] s'verde  
 
-# sword as possible component
+# sword as possible component  
 𓇓 𓏲 𓇮  
 𓇓 𓏲 𓈔  
 𓇓 𓅱 𓌑    in  
@@ -19,7 +19,7 @@
 
 see [[machete]] [[knife]]  
 
-# [[part]] [[beat]]
+# [[part]] [[beat]]  
 𒉻𒊒 	pat-ru  
 𒉻𒊒 	dagger, sword  
 ⇔  

@@ -10,11 +10,11 @@ tan*
 the  
 
 
-# who wie one
-𓊪 𓄡 𓂋 𓏏 𓄶 𓇳  𓊪 𓏲  𓋹 𓈖 𓐍 •pukraḍ ᵠwho ˢank "Life is a circle"
+# who wie one  
+𓊪 𓄡 𓂋 𓏏 𓄶 𓇳  𓊪 𓏲  𓋹 𓈖 𓐍 •pukraḍ ᵠwho ˢank "Life is a circle"  
 
-# by ב
-𓊪 𓏲 <> ubiquitous semitic ב
+# by ב  
+𓊪 𓏲 ⇔ ubiquitous semitic ב  
 
 -p plural Delokutiv [[who]] 𓊪𓍢 in Elamite ⇔ article  
 sunki-p (sie, die) Könige  

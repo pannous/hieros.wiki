@@ -9,4 +9,4 @@ Die : Diana
 Das : dAssur  
 
 
-EL elevation hight @ Semitic vs alight "grunden"
+EL elevation hight @ Semitic vs alight "grunden"  

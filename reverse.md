@@ -100,7 +100,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?
+# RE prefix indicating reading direction vs [[µ]] ?  
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
@@ -112,7 +112,7 @@ sometimes permuted reverse forms are both attested in the same language:
 𓌦 𓏏 𓐍 𓏴 𓀜 | weave | 𒋳 TUKU тукырга tuqırga توقۇماق toqumaq токуу toquu  [[Tuch]] textile [[tech]]  
 𓋴 𓐍 𓏏 𓌦    | weave | scert < тӗрт tĕrt √turn > teixir tech tex тъкати tŭkati tisser @ tissue Tuch  
 
-𓍋 𓅓 𓂋 𓉴 pyramid 
+𓍋 𓅓 𓂋 𓉴 pyramid  
 
 
 

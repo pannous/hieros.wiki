@@ -9,10 +9,10 @@
 
 [𓈝](𓈝)𓅓𓏏𓂻 march (der Marsch)  
 
-𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | √Mare 𓈗 물가 mulga 
-𓌷 𓂝 𓏮 𓆀 𓈇 𓏤 | bank (of river or lake) | 
-𓌷 𓂝 𓆀 𓈇 | bank (of river or lake) | marsh Marsch
-𓌷 𓂝 𓈙 𓈅 𓏤 | bank (of river or lake) | 
+𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | √Mare 𓈗 물가 mulga  
+𓌷 𓂝 𓏮 𓆀 𓈇 𓏤 | bank (of river or lake) |  
+𓌷 𓂝 𓆀 𓈇 | bank (of river or lake) | marsh Marsch  
+𓌷 𓂝 𓈙 𓈅 𓏤 | bank (of river or lake) |  
 
 ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ⋍rh/hr ⲟ =𐤏=ס	!)  
 mesziah marschier ++ المشي  
@@ -43,8 +43,8 @@ marsh ⇔ march :
 𓋴 𓐍 𓏏 𓇏 𓈅 | marshland | [[scrit]] •[[ma]]scarith мочурище močurište moczar™ [[marsh]]  
 
 
-𓌴 𓐙 𓂝 𓈇 | bank (of river or lake) | mWatt
-𓌷 𓂝 𓏮 𓆀 𓈇 𓏤 | bank (of river or lake) | margem@Portuguese 
-𓌷 𓂝 𓆀 𓈇 | bank (of river or lake) | <> margin
-𓌷 𓂝 𓈙 𓈅 𓏤 | bank (of river or lake) | marsh Marsch 
-𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | √Mare 𓈗 물가 mulga 
+𓌴 𓐙 𓂝 𓈇 | bank (of river or lake) | mWatt  
+𓌷 𓂝 𓏮 𓆀 𓈇 𓏤 | bank (of river or lake) | margem@Portuguese  
+𓌷 𓂝 𓆀 𓈇 | bank (of river or lake) | ⇔ margin  
+𓌷 𓂝 𓈙 𓈅 𓏤 | bank (of river or lake) | marsh Marsch  
+𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | √Mare 𓈗 물가 mulga  

@@ -1,6 +1,6 @@
-# sail  [[𓊝]] [[𓊡]] ϣϭⲏⲣ Schoner
+# sail  [[𓊝]] [[𓊡]] ϣϭⲏⲣ Schoner  
 
-ϣϭⲏⲣ shore > sail
+ϣϭⲏⲣ shore > sail  
 
 𒈠𒊩𒇻 	ma-šal-lu 	a boat | [[mar]]sail  
 

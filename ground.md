@@ -1,8 +1,8 @@
 [𓌨](𓌨)  
 
-𓌨 𓂋 ground
+𓌨 𓂋 ground  
 
-𓐍 𓈖 𓏏 𓅯 𓂻 | alighting | Grunden ( Landung )
+𓐍 𓈖 𓏏 𓅯 𓂻 | alighting | Grunden ( Landung )  
 
 𓉐 𓏤 𓌨 𓂋 𓏮 | ground floor | phoor-ground  
 

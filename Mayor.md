@@ -4,4 +4,4 @@
 
 𓅖 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 | Mariannu | ‘Mariyanar’ (charioteers) 'syrische' Krieger-Kaste  
 
-𓌳 𓄿 𓇋 𓃬 | lion | Mai 𓄂 mayor <> 𓏇 𓇋 𓅱 𓃠
+𓌳 𓄿 𓇋 𓃬 | lion | Mai 𓄂 mayor ⇔ 𓏇 𓇋 𓅱 𓃠  

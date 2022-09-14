@@ -13,5 +13,5 @@
 
 vs  ممه mame @ mum,mammals  
 
-𒌓 tit : Zeit (time)
-𓏏 𓄿 𓄿 𓏏 𓏯 𓇳 ta'at 𒌓 tit Zeit "this time" <> 𓄿 horus hour hawk
+𒌓 tit : Zeit (time)  
+𓏏 𓄿 𓄿 𓏏 𓏯 𓇳 ta'at 𒌓 tit Zeit "this time" ⇔ 𓄿 horus hour hawk  

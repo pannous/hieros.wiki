@@ -1,5 +1,5 @@
 𓂋  
-𓎫 ~ ir/ri in Elamite
+𓎫 ⋍ ir/ri in Elamite  
 ⵔ R @ Berber  
 𓇳  
 Ր/ł/ƚ  
