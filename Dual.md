@@ -83,3 +83,7 @@ In Arabic, bahrayn is the dual form of bahr ("sea")
 2 [[both]] [[pair]] binary :  
 [[𓃀]] 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | bin*2 tittis = 𓏏𓏏𓏮𓂒 ☑  
 𓃀 𓈖 𓏏 𓏮 | two baboons (which greet the morning sun) | Viannas ⇔ Venus! [[  
+
+𓉿 ~ 𓈐 track *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
+𓉻 𓂝 𓈐 | dort | here, there, yonder | 𓉻 dart
+𓉻 𓂝 𓉿 | door | 鬥門 dòumen [[dual]]

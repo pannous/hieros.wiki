@@ -23,13 +23,49 @@ Dagan 𒀭𒁕[[𒃶]] Deo Grain, GAN, KAN ḫé 𒃶
 𒆥𒈬 	qeʳ-mu  ⋍ grain  
 𒆥𒈬 	flour, to grind  
 
+# grain harvest
+ خرمن khirman, “harvest, crop”
+
+# grain 𓊗 threshing-floor
+𐎂𐎗𐎐 grn ጕርን gʷərn ጎርን gorn ጉርን gurn қырман qyrman  кырман qırman xarman خرمان  harman خرمن hirmen, harmen, hermen 
+𐎂𐎗𐎐 grn > კალუ̂ ḳalûⁿ კალო ḳalo կալ kal खल khala കളം kaḷaṃ ἅλων hálōn ἅλως hálōs αλώνι alóni aryi <> "hall"
+𐎂𐎗𐎐 grn < қырман qyrman > гумно gumno 
+𐎂𐎗𐎐 grn > جُرْن jurn جَرِين jarīn
+
+𒈠𒀝𒊏𒈾𒋾 MA.AG.RA.NA.TI [[ma]]granaty <>  malhadouro 
+ 
+കളം kaḷaṃ <> columb ϭⲣⲟⲙⲡⲓ ?
+
+𓊃𓊪𓊗 စပါးကျီ ca.pa:kyi
+𓊃𓊪𓊗 مَخْزَن الْحُبُوب maḵzan al-ḥubūb :
+
+# grainery granary 𓊘 𓏏 𓉐
+খামার khamar Kammer < кырман qırman ^^
+খামার khamar chamber хамба́р hambár hambar ամբար ambar anbar စည့် cany 𓉐 kamalig
+
+𓅓 𓂝  𓌨  𓂋  𓉐 | granary | מַמְּגוּרָה mamgurá! 
+𓅓 𓂝  𓌨  𓂋  𓉐 | granary | ամբար ambar-grain, supported by 𓌨 𓂋 𓂋 "grain"
+𓅓 𓂝  𓌨  𓂋  𓉐 | granary | बखारी µbakhārī (𓅓 ambi / 𓂝 brachio) ბეღელი beɣeli
+
+# grain <> seed
+𓍲 𓏌 𓏏 𓊘 | granary | жи́тница žítnica <> sito [[wheat]]
+𓍲 𓏌 𓏏 𓊘 | granary | σιταποθήκη (el) m (sitapothíki), σιτοβολώνας (el) m (sitovolónas)
+𓊘 𓏏 𓉐 | granary | жи́тница (bg) f (žítnica) <> sito [[wheat]]
+𓊘 𓏏 𓉐 | granary | շտեմարան štemaran  σιτο - 𓅓 𓂝  𓌨  𓂋  𓉐
+𓊘 𓏏 𓉐 | granary | 𐎀𐎒𐎎 ảsm
+
+# Speicher <> sperma
+𓊃 𓊪 𓊗 √separate [[s']][[part]] > portion porzione porção [[reverse]]  
+𓊃 𓊪 𓏏 𓊗 | threshing-floor | 𒈦𒃷 spat > Spreu! sýpka Spikja “granary” Speicher шпіхлі́р špixlír spichlerz σιτοβολώνας 
+𓊃 𓊪 𓏲 𓈒 𓏥 | fragments | √separate
+
 𒇡𒊒 	zar-ruⁿ  
 𒇡𒊒 	grain heap, stack  
 
 𒅗𒊑 𒋾 𒇷 	ka-re ti-li grain tell 𓏏  
 𒅗𒊑𒋾𒇷 	a grain-heap  
 
-# Roggen  
+# Roggen
 𒉿𒈛𒄷 	ya-raḫ-ḫu  
 𒉿𒈛𒄷 	a kind of good quality grain  
 

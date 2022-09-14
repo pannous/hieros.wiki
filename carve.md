@@ -1,4 +1,4 @@
-scrape > carve Kerbe PIE *gerbʰ- “[[scratch]]” [[scrit]] [[script]]  
+scrape > carve Kerbe PIE *gerbʰ- “[[scratch]]” [[scrit]] [[script]] sharp  
 
 cave  
 

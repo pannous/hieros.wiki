@@ -1,8 +1,10 @@
-𓄿 𓊪 𓂧 [𓅬](𓅬) Apit > a bird [avis](avis) ዖፍ (ʿof) עוף \ עוֹף [𓄿](𓄿)[𓅮](𓅮) !  
+𓄿 𓊪 𓂧 [𓅬](𓅬) Apit > a bird [avis](avis) ዖፍ ʿof עוף \ עוֹף [𓄿](𓄿)[𓅮](𓅮) fowl  
 
-πετεινόν **piteri** ɸatar പറവ  పిట్ట (piṭṭa®) putnys Puten Puter [bird](bird) 𓊪[Tier](Tier)  
+𓅭 𓏏 part duck, bird piteri ɸatar [[π]]ṭīr 𓅂 πετεινόν 
 
-# Tier  
+𓅭𓏏 πετεινόν **piteri** ɸatar പറവ  పిట్ట (piṭṭa®) putnys Puten Puter [bird](bird) 𓊪[Tier](Tier)  
+
+# Tier
 𓅂 tyw طير (ṭīr) ܛܝܪܐ (ṭayrâ) طَائِر (ṭāʾir) тиртя (tirtya) 鳥 とり tori  [Tier](Tier) = bird >  
 tɕiau चिड़िया (ciṛiyā)  鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu > guirá madár  
 цъиу c’iw @ Ossetian < Skythian  

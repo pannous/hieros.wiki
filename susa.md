@@ -5,6 +5,11 @@ Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible
 𒂞	EREN Iran < Elam  
 𒂞	𒋁	ŠEŠ4 ⋍ ŠEŠ2 Susa < ZATU-499 (proto-cuneiform)  
 
+𒈹𒂞𒆠 Susa
+𒀭𒈹𒂞 Susanna (Goddess)
+
+𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠
+Puzur-Šušina(k) Ensi of Susa, šagin of Elam" 
 
 Susa known as Royal City  
 

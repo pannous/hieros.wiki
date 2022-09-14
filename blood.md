@@ -1,13 +1,13 @@
 𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue 𒊕 SAĜ ⋍ [[𒅘]] [con](CON) 血 xuèn sangre ⇔ Soma [[𒁁]]𒈠 šum-ma  
 
-𓊃 𓈖 𓆑 𓅱 𓂐 san; sa-an @ Elamite  
+𓊃 𓈖 𓆑 𓅱 𓂐 san; sa-an @ Elamite senggi ʃə:kʃə 	@ Tungusic <> gan @ Turk
 
 𒄭𒈨𒁕 (ḫe-me-da /ḫemeda/) pink, purple ⇔ adam  
 𒄭𒄭 ḪE.ḪE **blood**  
 
 𓂧 𓈙 𓂋 𓂐 “blood” *ᵟésHr̥ @PIE dúšr *h₁ésh₂r̥ असृज् asṛj ēshar 𒂊𒌍𒄯 e-eš-ḫar 𒅖 𒄯 𒅘 úš 𒁁 uš₂ √red 𒁱  
 
-[[𒍖]] => [[𒁁]] uš₂ “blood” MUNSUB ματώνω matóno 𒄷𒄭 dāmu adam  
+[[𒍖]] => [[𒁁]] uš₂ āsharsa @ Luwian “blood” MUNSUB ματώνω matóno 𒄷𒄭 dāmu adam  
 
 𒁱 DARA4 | red | •DAŠRA 𓂧 𓈙 𓂋 𓅟  
 𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE *dʰerg- “darken” đỏ  
@@ -18,10 +18,10 @@
 𒁕𒈬 	da-mu •doom  
 𒁕𒈬 	blood, dark  
 
-# iron  
+# iron
 h₁ésh₂r̥ > īsarną > eisern > iron  
 
-# barzel “iron”  
+# barzel “iron”
 𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |  
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) |  
 𒌓𒉣𒇻 	par-zil-lu | iron | 𐤁𐤓𐤆𐤋 brzl /barzel/ “iron” פַּרְזְלָא ܦܪܙܠܐ parzəlā 𐎁𐎗 𐎏 𐎍 brḏl ⇔ bronzeˡ  

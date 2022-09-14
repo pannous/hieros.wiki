@@ -13,7 +13,21 @@
 
 [[𒈿]]  
 
+𓌴 𓐙 𓂝 𓈇 | bank (of river or lake) | mWatt
+𓌷 𓂝 𓏮 𓆀 𓈇 𓏤 | bank (of river or lake) | margem@Portuguese +++
+𓌷 𓂝 𓆀 𓈇 | bank (of river or lake) | 
+𓌷 𓂝 𓈙 𓈅 𓏤 | bank (of river or lake) | marsh Marsch 
+𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | √Mare 𓈗 물가 mulga 
+
 𒌓𒅗𒊒 	mar-ka-ru | merchant  
 
 𒂊𒈨𒊒 	e-me-ru emerge to swell  
 𒀀𒈠𒊒  a-ma-ru 𒀀𒈠 𒂗 a-ma-ru12  𒂊𒈠𒊒 e-ma-ru… "emergency, flood"  
+
+𒈠𒊩𒇻 	ma-šal-lu 	a boat | [[mar]]sail  
+
+
+𓎗 𓃀 𓈅 𓏤 | river-bank, riparian-lands, sea-shore | 
+𓎗 𓃀 𓈄 𓈇 𓏤 | river bank |
+
+𓊃 𓊪 𓏏 𓂏 𓈅 𓏤 | bank (of waterway), shore, gunwale ?, edge (of horizon) | Spitze

@@ -1,5 +1,6 @@
 [𓇣](𓇣)  
 
+𓅓 𓂝  𓌨  𓂋  𓉐 | granary | ամբար ambar-grain 
 
 𒂗𒉌𒉡 	en-ni-nu  
 𒂗𒉌𒉡 	a kind of cereal | emmer ?  

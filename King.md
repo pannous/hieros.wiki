@@ -8,7 +8,7 @@ Early names for this title are:
 
 [[Šar]] [[Shar]] shartan [[sultan]], reflected in [[zar]], xerces and caesar 𒌋𒌋  
 
-# 𓇓 𓏏 𓈖 sultan  
+# 𓇓 𓏏 𓈖 sultan
 
 𓇓 𓏏 𓈖  𐌸𐌹𐌿𐌳𐌰𐌽 þiudan “king” ⇔  
 𓇓 𓏏 𐀯-𐀵	si-to	σιτάρι sitári	σιτηρά sitirá [[seed]] •'grain'  σιτάριον sitárion “wheat”  στάρι stári > starch  
@@ -16,7 +16,7 @@ Early names for this title are:
 𓇓 𓏏 𓈖 sultan < surtan < [[shar]]tan < [[zar]]tan ⇔ 𐌸𐌹𐌿𐌳𐌰𐌽 þiudan  
 𓇓 سُلْت sult = rye  
 
-# 𓇔 Roggen rye ⇔ Ray Raj Rex Regul regent 𓇓 𓏏 𓈖  
+# 𓇔 Roggen rye ⇔ Ray Raj Rex Regul regent 𓇓 𓏏 𓈖
 
 𒊑𒂍𒌝 re-ᵍe-um™ regum regent 𒉺𒇻 SIPA “shepard” rē'ûm  רֹעֶה roʿɛ̂ “herdsman” رَاعِي rāʿī => roy roi [[king]]  
 𒊑𒄿𒌝 (re-i-um)  
@@ -30,16 +30,16 @@ Early names for this title are:
 
 [[ma]]rog' =>  
 
-# 𓌽 دَخْن daḵn da'king ⇔ duke  
+# 𓌽 دَخْن daḵn da'king ⇔ duke
 
 𓎝 𓎛 𓏏 𓌽 𓏥 ___ ⇔ ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader  
 
-# cross grass Hirse  
+# cross grass Hirse
 
 𒆜 כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  
 𒆜 κεχρί kechrí ⋍ 米 mǐ millet  
 
-# 米 mǐ millet ⇔ malik  
+# 米 mǐ millet ⇔ malik
 
 𓐩 mill milled mehl ⇔ Mark?  
 
@@ -48,20 +48,21 @@ Early names for this title are:
 
 emergent =>  
 
-# [[𓇣]] Emmer 𓇔 Emir  
+# [[𓇣]] Emmer 𓇔 Emir
 
 𒆪𒈾𒋗 | emmer |	ku-na-šu kunašu ⇔ König king  
 
 𓌸𓂋 Amur 𒌋𒌋 Menes ?  
 
-# [[𓇗]] barley ⇔ basileús ?  
+# [[𓇗]] barley ⇔ basileús ?
 
 𓇡 [[𓇗]] | barley | •šamīr > Emmer 𓇣  
 
 basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशाह bādśāh पादशाह pādśāh boss Potenza Perser 𒁍 púʳ :  
 𒁍𒌍𒉡 	businnu būṣīnā "Königskerze" VerBascum  
 [[𓈞]]𓏏 princess  
-𓇓𓅭𓏏 baṭi beti putra …  prince princess ⇔ Ruben Rüben ;)  
+𓇓𓅭𓏏 baṭi beti putra …  prince princess ⇔ Ruben Rüben 
+)  
 parsley ⇔ [[Peter]] Poter Potenza  
 
 [𓅢](𓅢) Pfau  
@@ -71,14 +72,14 @@ parsley ⇔ [[Peter]] Poter Potenza
 𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE poter > poher > power  
 
 
-# ???  
+# ???
 𒆗𒌅  rub-tu Rübe™ “turnip”  
 𒆗𒌅  nap-tu napo™ “turnip”  
 𒆗𒌅  lap-tu לֶפֶת lefet “turnip”  
 𒆗𒌅  lap-tu tulip [[reverse]]  
 
 
-# ⲟⲩⲣⲟ ⋍ [[shar]]ⲟ  
+# ⲟⲩⲣⲟ ⋍ [[shar]]ⲟ
 ⲟⲩⲣⲟ king ⋍ souros [[ⲟ]]=𐤏=ס=σ  /houro/ in sic dialects  
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen  
 ⲉⲣⲟⲩⲣⲟ 	 be king, reign  
@@ -110,17 +111,33 @@ Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king (Krist)
 𐀣𐀯𐀩𐀄 qa-si-re-u ⇔ Quasiris ⇔ ᶜOsiris  
 
 
+# ŠAKKAN₂ šagin king
+𒄊𒀴 [Shakkanakku](https://en.wikipedia.org/wiki/Shakkanakku) or šagina, Mari dynasty “kings” <  
+𒄊𒀴  GIR.NITA 𒇽𒃻𒃶𒅘𒆪 (LU) šá.KÁM.úš.ku #Shakkanakku a title designating a military governor  
+𒄊𒀴 ŠAKKAN₂.NITA ≠ Schikane chicane schicken send *skeg- *skek- move …  
+
+𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠
+Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam" 
+
+# sunki zunki •cungi king
+𒋢𒄊				su-gìr
+𒋢𒄒				su-kip
+𒋢𒌦𒄊		su-un-gìr
+𒋢𒌦𒆠𒅕	su-un-ki-ir
+𒋢𒌦𒆠𒅁	su-un-ki-ip
+𒋢𒌦𒆠𒄒	su-un-ki-kip	
+
+𓇓 𓏏 𓈖 ~ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 sun-king 
+𒋢𒄊 𓇓 𓂋 su-gìr > [[shar]]
 
 
-
-
-# other associations  
+# other associations
 𓇓 𓏏 𐀯-𐀵	si-to	σιτάρι sitári	[[𓊨]] [[𓇼]] [[𒀭]]  
 
 
-# [[PRO]] про́са prósa Preußen? << Gothic !  
+# [[PRO]] про́са prósa Preußen? << Gothic !
 
-# βασιλεύς µβαιλύς embassador boss ?  
+# βασιλεύς µβαιλύς embassador boss ?
 
 
 𒆲𒋗 	kun-šu •kemmer…  ⇔ mayor consul  

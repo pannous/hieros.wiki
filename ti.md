@@ -2,6 +2,7 @@
 [[𓍘]]  
 
 TI	|	[[𒋾]]|[[𓋹]]Tink  
+TI	|	[[𒋾]]| 𓉻 dart, dort, door ( Tür : there )
 TI2	|	[[𒎗]]  
 TIDNIM	|	[[𒊎]]  
 TIGI2	|	[[𒈜𒁆]]  

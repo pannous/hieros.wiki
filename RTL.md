@@ -1,1 +1,1 @@
-[[right-to-left]] [[reverse]] reading  
+RTL right-to-left [[reverse]] reading  

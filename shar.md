@@ -19,6 +19,7 @@
 [[𒀭]]𒊬 [[𒂵]]𒉌 𒈗𒌷 Shar-kali-Sharri king of [[all]] kings  
 [[𒈗]]𒌷  Shar / Sharri (Akkadian)  
 
+𒋢𒄊 𓇓 𓂋 su-gìr > [[shar]] see 𒋢𒌦𒄊	 su-un-gìr [[king]]
 
 𒁹𒋡𒊒 	tiz-qa-ru de'šahīr شَهِير  ⇔ shar  سرشناس saršenâs  
 𒁹𒋡𒊒 	exalted, prominent  

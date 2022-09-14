@@ -1,9 +1,9 @@
-# ag  
+# ag
 
 aĝ2  
 
 AG  [[𒀝]]  
-AG2 [[𒉘]] NINDA×NE 𒉒 𒉈 aĝ2 “to measure”  
+AG2 [[𒉘]] ÁG NINDA×NE 𒉒 𒉈 aĝ2 “to measure”  
 AGA [[𒂇]] ⇔ [[𒀉]] Á  
 AGA [[𒂇]] Ecke, arc  
 AGA3    [[𒂆]] agitate  
@@ -25,7 +25,7 @@ AGRIG   𒅆𒁾
 AĜRIG   [[𒅆𒁾]]  
 AGRUN   𒂍 𒉣 "cella; bedroom"  
 
-# aĝarin #agarinnu  "matrix, mother-creator / beer mash, beer bread crucible"  
+# aĝarin #agarinnu  "matrix, mother-creator / beer mash, beer bread crucible"
 𒂼𒋆 aĝarin4  
 𒂼𒂆  aĝarin3  
 𒂼𒋋 aĝarin5  

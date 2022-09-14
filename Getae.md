@@ -1,4 +1,6 @@
-𒄩𒋾 Ḫatti = 𓐍𓏏𓍔𓄿𓌙 [[Goth]] [[Kurd]]i [[Crete]]s  
+Most prominent autoentonym of PIE
+
+𒄩𒋾 Ḫatti = 𓐍 𓏏 𓍔 𓄿 𓌙 [[Goth]] Gutian Kassite < [[Kurd]]i [[Crete]]s > Celts Gaul 
 
 [[𓀩]] [[𓅻]] Gatherers Visci[[Goth]]  
 

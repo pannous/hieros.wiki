@@ -1,5 +1,9 @@
 [[𓊹]] 𓄤  the good God (gut & fair)  
 
+𓄟 Moses Messiah @ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN reverse reanalysis
+𓄟 mašḫu "deity" (plural •masani)
+
+
 𔖖 #DEUS god  
 
 GOD ⇔ good guide ghost guʒ Guss gush ⇔ gosh  

@@ -8,6 +8,8 @@
 
 [[𓏛]] [[MAN]] < nomen > [[NAM]] 𒉆 omen name  
 
+𓂋 𓈖 [[name]]
+
 𓈖𓆑𓄿 	那 nà  นั่น nán = 𓆑  ☑  
 𓈖𓍇𓏌𓅱  nämlich-diese √nehmen = 𒉆 nam  
 𓈖𓈟𓅓𓂝𓈖 (non enclitic part.) surely, assuredly | nämlich!  

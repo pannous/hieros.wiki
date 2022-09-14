@@ -1,3 +1,7 @@
+# Cousin Languages
+[[Cousin-language]]s constitue a new framework to capture insights of modern flow theories, regional grammatical and lexical features.
+
+
 Different kinds of relatedness, all denoted by ' > ' in here:  
   * direct inheritance (old german ⇨ german)  
   * direct inheritance within the same family (gothic⇨german)  

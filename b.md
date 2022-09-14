@@ -1,7 +1,8 @@
-[𓃀](𓃀) [[ב]] [[𓉐]]  
+[𓃀](𓃀) 𓂾 [[ב]] [[𓉐]]  
 [𓆑](𓆑) [𓇋](𓇋)  
 [[𓃾]] al'pha® apis bos bull par 𓃾 𓄀 𓃒 𓃓 𓃽 𔒃 𔑺 𔑾 𔒀 𔑼 𔒁 𔑻 Vieh  
-[[𓃶]] bock  
+[[𓃶]] bock
+[[𓊪]] p~b (see below)
 
 [[𒁁]] be=BAD:  [[𓉐]] port, part, פֶּתַח [[open]] [[𓍏]][[𓃀]]  
 [[𒁀]] ba    :  break [[who]]  
@@ -37,3 +38,7 @@ yi syllabary:  1974 by the local Chinese government --
 ꁕ pyr  
 ꀷ byr  
 
+# P ~ B
+𓃀 𓈙 𓂐 | spit | pështyj @ Albanian 
+𓊪 𓋴 𓎼 𓂐 | spit | بصق báṣaqa@Semit  
+𓊪 𓊃 𓎼 𓄑 𓀁 | spit | beżaq@Semit   

@@ -1,5 +1,6 @@
-# corn ⇔ grown  
+# corn ⇔ grown
 
+𓂋 അരി aɾi = seed @ Malayalam < കുരു kuɾuⁿ [[corn]] Dravidian
 
 ☽ տարի tari 𒋫 [[taur]]ᵒⁿ > 𒋡 cowr corn > [[horn]]  
 

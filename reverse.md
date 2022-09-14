@@ -100,7 +100,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?  
+# RE prefix indicating reading direction vs [[µ]] ?
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
@@ -112,4 +112,60 @@ sometimes permuted reverse forms are both attested in the same language:
 𓌦 𓏏 𓐍 𓏴 𓀜 | weave | 𒋳 TUKU тукырга tuqırga توقۇماق toqumaq токуу toquu  [[Tuch]] textile [[tech]]  
 𓋴 𓐍 𓏏 𓌦    | weave | scert < тӗрт tĕrt √turn > teixir tech tex тъкати tŭkati tisser @ tissue Tuch  
 
+𓍋 𓅓 𓂋 𓉴 pyramid 
 
+
+
+Many words are cognate if they are read right to left  
+𓊪 𓂧 𓋴 𓂾  podes𓃀stamp  
+𓇋 𓏏 𓆑 (f)atav | father  
+𓈙 𓏏 𓍃 𓅓 𓅯 𓀁||hostility|  ال𓅯  عداوة  
+...  
+𓊿 Amun Narmer?  
+𓅞 Toth teacher immutable  
+
+In a time when reading order was not settled these variants might have arisen via errors 'lost in translation', puns, consonant permutations or (less likely) : coincidence.  
+
+According to Wikipedia Some [reverse](reverse)d forms may have arisen from taboos  
+
+[mirror](mirror) 𓌴 𓁹 𓄿 𓅱 𓁷 𓏤 𓈔  
+[mirror](mirror) 𓋹 𓏤 𓈔  ⲓⲁⲗ  
+[mirrored](mirrored)  
+resemble 𓈖 𓁷 𓂋 near ⲓⲁⲗ mirror  
+
+𓏇|𒁲|equal|𒁲 sá@Sumer gleich g'equal g'like  𓏇𓏏𓏲𓏛𓀀 hamtag@Pers  𒃮 si-sá:right?  [Sem g-l-b = catch<grab]  
+𓏇||equal|𓏇 = 𓅓𓂝𓄿𓌙𓌙𓀁 misme mesimilar   vs 𓏮𓏌 ταὐτός (tautós, “the same”  
+
+
+𓎸 𓎹  
+maybe also see  
+𓐣 𓂝 𓏛 𓂋 𓇋 𓇋 𓏏 𓏛||judge|_REIT: right : Richter  
+𓌷 𓂝 𓏏 𓆄 𓏛 𓏥||(adv.) truth, right-doing,  
+𓌴 𓐙 𓂝 𓏏 𓅂 𓏛 𓀀 𓏥||just men, the righteous (the blessed dead)|  
+𓌞 𓅃||follower of Horus, righteous person|  
+𓋀 𓏤||right (hand), right side, the west|  
+𓋀𓏏  𓆄𓏏𓅂||#IMNT Amun(sWesten) Veastan|  
+𓊿||right (-hand), right - side, the West|  
+𓊿 𓅂||(pl.) Westerners|  
+𓆄 𓏏 𓏤||right - doing, righteousness|ju'ti  
+𓇋 𓏠 𓈖 𓊿||right (-hand), right - side, the West|amena yamiyn@HEB! ⇔ Benjamin  
+𓃭 𓏤 𓇋 𓏏 𓂢||side| ⇔ left?  
+𓂝 𓈎 𓄿 𓂭 𓂭 𓏜||use aright, correct, straightness, exact sense| stright-dealing, | akurate  
+𓂋 𓐍 𓇓 𓏏 𓈖 𓀭||king's aquaintance|rek su'tan / "right-hand of Sultan"  
+𓂋 𓇋 𓏏 𓂋 𓆵 𓏥 𓇳 𓆑||at his (proper) times|right rhythm  
+𓂋 𓂧 𓂾||foot|roid-ƥođ / ?road/rot/right foot ?  
+𓂋 𓎡||(enclitic part.) but, now| right  
+𓂋 𓈖 𓂢||shoulder, arm, uprights (of ladder), side|AR+M  
+
+
+Meso/semi misma/[similar](similar)  
+𒈦 maš vs 𒈨 MES Meso: Half 𒈦 Akk. mišlu = middle 𒈦 ša/mas=semi mirrored  
+
+Human race 𐀪 人 ris 𓂋𓍿𓏏𓀀𓏥 = 𐩹𐩫𐩧 [ḏkr](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C3%B0ikar-) 𒍑  
+
+  shield  𓇋 𓎡 𓅓 𓄛  
+ⲑⲁⲣⲙⲓ     f. leathern shield  
+𓄛Ther+𓅓M+𓎡+I = ⲑⲁⲣⲙⲓ   [wrong-way](wrong-way) [mirrored](mirrored)  
+cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))  
+
+имѧ  NAME!  jméno  

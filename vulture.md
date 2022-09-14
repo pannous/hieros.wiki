@@ -1,11 +1,13 @@
-# 𓅐 𓄿 𓅀 𓅒 𓅂 tyw® 𓏏 𓂋 𓏯 طير ṭīr Tier tuer  
+# 𓅐 𓄿 𓅀 𓅒 𓅂 tyw® 𓏏 𓂋 𓏯 طير ṭīr Tier tuer
 
 𓄿 eagle < 𓅀 αἰγυπιός aigupiós <  γύψ gúps 𓅐  
 Aelian describes the aegypius as "halfway between a vulture (gyps) and an eagle".  
 𓄿 Egyptian “vulture” Aegypius Accipitridae αἰγυπιός aigupiós “vulture” bearded vulture Gypaetus barbatus ?  
 𓄿 Egyptian “vulture” Neophron percnopterus  
 
-# vulture ⇔ nature 𓈖 𓇑 𓇑 𓏏 𓇳 / 𓈖 𓏏 𓊖  
+𒄷 ḪU ಹಕ್ಕಿ hakki hawk 𒀝 *ʔak 𓄿 𓋴 𓅯 aǧ… •αἰγυπιός Egyptian Vulture  
+
+# vulture ⇔ nature 𓈖 𓇑 𓇑 𓏏 𓇳 / 𓈖 𓏏 𓊖
 
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | nvulture@SEM ++  ⇔ Mutter [[nature]]  
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar نَظَر naẓar nazar (Semit, Turk, Malay!)  נשר nesher  

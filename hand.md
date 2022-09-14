@@ -15,6 +15,10 @@ Kante vs Carpe
 
 𒆏 KAP  
 
+𒋗 šu 手 shǒu hand 𐘈 SE 𐀮 se 𒅆 ši ≠ 𒂠 EŠ ≠ 𒍵 ≠ 𒑥 ≠ 𒌆 ≠ 𒑦 ≠ 𒅖 iš  
+
+𒋗 his <> 𒄿𒅖𒊭𒊑𒅖 īssaris "hand"
+
 𓎛 𓈖 𓂝 hannu < [[con]]  
 HAND hannu @ Hausa  
 HAND 汉汗 < KANTE > [[𒋗]] qātu 𒋡𒌅  qa-tu > get > yòud ㄡ又 > yad 𓂞  

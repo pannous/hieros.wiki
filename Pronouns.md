@@ -24,7 +24,7 @@ The differend casi are related to [[numbers]] :
 ⚠️ 𒆪𒈠 ku.ma 𒁹𒆪 iku “anaku”  vs 𒆪𒉡 kunu 𓎡𓈖 thine 二²  
 
 The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in  
-Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > [[ego]] Ick, Ich, wez (us,our)  
+Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > [[ego]] Ick, Ich, wez (us,our) 𒌦 UKU₃ UNG uŋ₃ 𓏌ⁿurn
 
 In it's old reading 𓏌 nur > urn 𓏌 it reads as :  
 𓏌𓎡[[𓍢]] urnkwo > anaku 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי ʾānôḵî 我 ngo5 and Phoenician 𐤀𐤍𐤊 ʾnk 𐤀𐤍𐤊𐤉 ʾnky “I” 𓇋𓀀 𒁹𒆪 Ĩku  

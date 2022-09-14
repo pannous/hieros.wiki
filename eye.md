@@ -7,7 +7,7 @@
 [[𓏗]]𓏗 iris [[eye]]r/n  
 [[𒅆]] IGI / 𒅆 ŠI see  
 [[𒅇]] auch 𔗜 ku 𒆠 ki que “and” [[𒌋]]  
-[[𒋾]] TI  tawi- [[2]]eye [[dual]]@Luwian  
+[[𒋾]] TI  tawi- tāwīs [[2]]eye [[dual]]@Luwian  
 [[𐀊]] (i)ja yǎn eyen ain ghazal عَايَنَʿāyana "see" gaze  
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮  
 

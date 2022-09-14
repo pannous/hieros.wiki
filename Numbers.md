@@ -49,6 +49,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 3 cird [𓐍](𓐍)[𓏏](𓏏) ⲅϯ thirdh 𐎘𐎍𐎘 shams ϣⲟⲙⲛ̄ⲧ 山𓈉 some/amount  
 4 ƒeaThDur  [𓇋](𓇋)[𓆑](𓆑)[𓂧](𓂧) ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [𓊖](𓊖)𓏴  
 5 phntiu? [𓏆](𓏆)[𓈖](𓈖)[𓏏](𓏏) qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab [[ϯ]]ⲟⲩ  𓎼𓈖𓄡𓏏𓇼  
+5 (pen)ⲧⲓⲟⲩ 𓏏𓅱𓂻 tʊŋŋa 𒌅𒆪 *tu-ku punj ~ tunj 
 6 sis	[𓋴](𓋴)[𓇋](𓇋)[𓋴](𓋴) ⲥⲟ[[ⲉ]]	ⲥⲟⲟ[[ⲩ]] cooyg@[coptic](coptic)		greek:shexa	 𒐋 šeššet@Akkad  seta@Arab  
 7 sevHwn [𓋴](𓋴)[𓆑](𓆑)[𓎛](𓎛)[𓅱](𓅱)	 ϣⲁϣϥⲉ svᵗšve 	greek:sebta?	七 qība seba@Arab  ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥  sephthen: sebt/cept 𓁶  
 8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة ṯamāniya ṯ⋍f! 'samānā@Akkad  
@@ -76,6 +77,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 0 sara [𓇳](𓇳) zero 𒄭  
 0 𓎫 mull/null  
 0 𓊪 O ⇔ 𓂋/𓎛 1/∞  𓈒𓏸𓇳 solo 0 vs 1 [𓆇](𓆇) ego,ich,yek  
+1 mono… 𓅓 𓂝 𓅡 𓎆 𓎆 𓎆 𓌡 ! QED
 1 mono 𓅱𓂝 ⇔ mine 𓈖  𓈖  𓎡  
 1 Ik 𓏤 yek (Ich vs Du 2)  
 1 yksir 𓇋𓀀 いち 𓏌𓎡𓀀 egwo 一我  
@@ -86,8 +88,9 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 1 'uhn 𓅱𓂝		lun,sun,moon,noon	: wa'  
 1 oan  𓌠				vs 𓌟  2   wahed@Arab  
 1 whone  𓅱𓂝  
-1 phoone   𓌡		T21 [har]poon  1 𓌠 bone [𓄹](𓄹) vs 𓌟  2  
+1 phoone  𓌡		T21 [har]poon  1 𓌠 bone [𓄹](𓄹) vs 𓌟  2  
 1 [[proto]] protho 𓇋 փետուր pʿetur   𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 primaeval (god) | Protheus [[𓇯]]𓀭 be[reshid](𒅗) בראשית first  
+1 bir < [[𓌡]] [[spear]]
 1 first 𓇋 перо́  پر par пъ́рви pǎ́rvi birinci@Turk ...  
 1 first בראשית  𓇋 = رِيش rīš ⇔ rise, 𐇒[𓁶](𓁶)  𒅗 [[raš]] רֹאשׁ rósh ration : head Fresse (vulgar)  
 1 first [[𓇯]]𓏏 erst [[󴃙]]  
@@ -160,11 +163,12 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 5 punch 𓏅 punsch panj  
 5 punch [𓂬](𓂬) πυγμή pugmḗ pugno panj πέντ[ε](ε) بونية bonia  
 5 point 𓂧 𓇋 𓏏  [sic] 𓇼 χoit 𓂭 point 5th order pent planet phunfth 5 五 wǔ 	PAN-theon 𓇼 = 5 AN 𓇻  
+5 [ⲉ](ⲉ) psi'on  
 5 quīnque •qⲓmq khamsa@Arab  
 5 chanith 𓂧𓇋𓏏 ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 djw dqujen 5 ?  'HandKante'  
 5 #dwj (sic) 𓂧𓇋𓏏  
 5 ⲧⲓⲟⲩ 'djw' ψyn?	fünf/pent  which 'd'? ƭ <<< Ⲧoɣ Ϯo  ⇔ pstuan𓇼  
-5 [ⲉ](ⲉ) psi'on  
+5 tʊŋŋa   𓏏𓅱𓂻 𒌅𒆪 *tu-ku punjt ~ tunj
 6 sis	𓋴𓇋𓋴 			greek:shexa		ce/cooyg@copt   šeššet@Akkad  seta@Arab  
 7 sevhen 𓋴𓆑𓎛𓅱	 	sephthen: sebt 𓁶 cept=stool=𓋴𓃀𓏏 greek:sebta?	七 qība seba@Arab  
 7 ßevHen 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 seven "sankt 7"?		 sebe@Akkad   ⇔ 𓋴𓆑𓐍sevHe:Kurzform  
@@ -201,6 +205,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 1000 līmi @ Akkad  mille@Ro Lilie𓆼 ⇔ limes   (k?)alif@Arab,Beja xilili@GR lily=sosan. Susan Tausend viel wie Sand?  
 10000 𓆓𓃀𓂝𓂭  Dba tba@copt Tva tau? egal  
 10000 ešer-līmi @ Akkad xiliami@Gr/Ro  exa-līmi   LTR!!  
+10000 𒍽 LAK horses ʰešer-līmi @ Akkad 
 1000000 līm @ Akkad ⇔ MiLlioM   εκα-τομ-μύριο myrio millio million@Beja!  
 𐋠 	𐋡 	𐋢 	𐋣 	𐋤 	𐋥 	𐋦 	𐋧 	𐋨 	𐋩  
 
@@ -327,20 +332,20 @@ Enigma :
 
 소리다 1 2 3 Seum ᵇni da®  
 
-# 3 [[season]]s three-suns  
+# 3 [[season]]s three-suns
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 seasons of the month  
+# 3 seasons of the month
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 
-# year = 12 months à 30 days  
+# year = 12 months à 30 days
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
 ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  

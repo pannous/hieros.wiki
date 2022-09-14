@@ -27,3 +27,7 @@ alone ⇔ solo ⇔ apart ⇔ getrennt entteilt entzwei twine ⇔ [[dual]]
 𒂊𒁹𒋗 	e-diš-šu  
 𒂊𒁹𒋗 	he, you (etc.) alone  
 
+
+
+# who wie one
+𓊪 𓄡 𓂋 𓏏 𓄶 𓇳  𓊪 𓏲  𓋹 𓈖 𓐍 •paćrad who ˢank "Life is a circle"

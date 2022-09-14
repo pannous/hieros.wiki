@@ -1,8 +1,11 @@
 ♀ Venus  
 
 𖧂	POON @Bamum  
+𓊪 𓅮 𓈎 𓏗 పలుచని palucani platt flat thin
 
 𒉿𒉿𒈾𒀸 /wānas/ woman ‘Venus’ @ Luwian  
+
+𔑘 #FEMINA 𒉿𒈾𒀜𒋾𒅖 wanattis ⇔ [phoenit](phoenix) native 𓄟 𓅸  
 
 ♀ Venus < [[gyne]] gʷḗn queen  
 
@@ -10,7 +13,6 @@
 
 ♀ gʷḗn ⇔ Kunde Kunigunde ?  
 
-𒉿𒈾𒀜𒋾𒅖	/wanattis/ woman ⇔ [phoenit](phoenix) native 𓄟 𓅸  
 
 𒈹 Venus < Inanna < Susanna ⇔ [[Ishtar]]  
 𒈹 MUŠ Mother (Maria Venus)  

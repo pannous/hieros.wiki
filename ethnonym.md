@@ -2,6 +2,9 @@ Possible ethnonyms of [PIE](PIE) pioneer kinship/nations (already devided at thi
 
 See [[name]]s  
 
+𒂞	EREN Aryan > Iran / [[Elam]]  
+
+
 𓀘 Heros Hieros < [[Gero]]… :  
 𓀀 argaz  > aryaz@Tarifit (man) amdan [[Adam]] afgan  
 𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian [[GER]][[MAN]]  
@@ -21,7 +24,7 @@ See [[name]]s
 [𓃗](𓃗) Perser Pferder BeRitten Prut Preußen bRossian  ⋍ Russian Brosche preschen  
 𓐍 𓏏 𓍔 𓄿 𓈉|(locality) Hatti|  
 𓂓𓂜 Karman > German [Human](Human) Khemen 𓐍𓊖  
-𓂓𓌙 Kartan > Kurden 𓋫 𓍿 𓏏 𓈉 Kartae Kulter Kelten Celt  [Getae](Getae)  
+𓂓𓌙 Kartan > Kurden 𓋫 𓍿 𓏏 𓈉 Kartae Kulter Kelten Celt [Getae](Getae) Gutian Kassite 
 Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite ⇔ 𓆼 𓃭 𓈉 ?  
 Shirkan Schurken Syrian  
 𓌙 Tan Don Danes -tian  

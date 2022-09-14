@@ -1,3 +1,3 @@
-# wanderword  
+# wanderword
 
 [[Wanderwort]]  

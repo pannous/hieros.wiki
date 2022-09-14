@@ -14,6 +14,8 @@
 
 𒀭𒌓𒇷𒄿𒀀 D.UTU-li-ya <> Helio @ Hittite < solia < Tulia?
 
+𓄟 Moses <> Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN "sun"s reverse
+
 # SUN ⇔ [[SHINE]] 𔗵
 
 # 🌞 ⇔ 🌕
@@ -37,13 +39,22 @@
 𓆄 𓅱 𓇳 | sun, sunlight | shuin / [[sun]] ray + / [[shine]] ⇔ [[swine]] (rhyme)  
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / shade ☑  
 
+
+# jaune
+ʃɪŋarɪn shiñarᵒⁿ! suwayan	sary sarı™ "yellow" <> sárga Sára™ 🌞 Sem,Turk   keldaine~geld,gold sar=green 🗸	 	
 zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 yellow, white, bright  
+
+# gyne
+gün
+Sarah … vs son
+
 
 [[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ (SUN), identified with Šamaš:  
 [[𒊓]][[𒄠]][[𒋢]][[𒌝]] śa-am-śu-um /śamśum/ Shamash [[sun]]  
 [[𒊓]][[𒄠]][[𒋢]][[𒌝]] [Shamash](https://en.wikipedia.org/wiki/Utu)  
 
 𒌑𒋗 	šam-šu sun  𒌓  
+
 
 
 [[𒀭]][[𒌓]]  𐤔𐤌𐤔 šmš ܫܡܫܐ šemša שֶׁמֶשׁ šemeš شمس šams 𐣴𐣬𐣴 š'meš  
@@ -59,11 +70,11 @@ R ⵕ ⵔ Ra 𓇳 日
 [[𓇳]] Sun gün > gān 干 dry  
 [[𓇳]] Sun gün ⇔ 星 xīng : 𓎼 𓈖 𓄡 𓏏 𓇼 | star | [gün](gyne) [cstarn](child) “sun child” ⇔ 星 ⋍ 日生 !!  
 [[𓇳]] Sun ⲁⳣⲓⲛ 𓈎 𓈖 𓇋 𓇋 𓐏 jaune (yellow)  
-[[𓇳]]Šimige, the Hurrian Sun God  
-[[𓇳]]Sandra  
-[[𓇳]]Xander > [Indra](ntr) [[𓊹]]  
-[[𓇳]]𓁛	Sahara  
-[[𓇳]]𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš ☑  
+[[𓇳]] Šimige, the Hurrian Sun God  
+[[𓇳]] Sandra  
+[[𓇳]] Xander > [Indra](ntr) [[𓊹]]  
+[[𓇳]] 𓁛	Sahara  
+[[𓇳]] 𓁜	Shora [𒋢𒊑𒄿𒀀𒀾](https://en.wiktionary.org/wiki/%F0%92%8B%A2%F0%92%8A%91%F0%92%84%BF%F0%92%80%80%F0%92%80%BE) Šuriaš ☑  
 [[𓇳]] Sarah [[𒊓]][[𒄴]] [sa-aḫ](https://en.wiktionary.org/wiki/%F0%92%8A%93%F0%92%84%B4#Kassite)  
 [[𓇳]] SoRal > sorelh! серло serlo > soleil solar > sōl  Sol year  
 [[𓇳]] Sarah > արևայի ᴴareway > ἡλια ἥλιος hḗlio helio ⇔ hell  
@@ -162,3 +173,5 @@ dawn > δwn > sun ?
 𒂊𒆗𒌑𒅆 	sunset  
 
 岁	 suì	suns	year/years old/age (a measure word)	岁 山夕 shān xī  
+
+sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹! 

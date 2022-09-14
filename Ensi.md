@@ -1,6 +1,7 @@
 King < •cunki < 𒋢𒌦𒆠𒅕 zunki®  > 𒋛𒃻 SIGAR 𒋢𒄊 sugìr > •zuğir > zar > šarrum "king"  
 
-ENSI  
+𒂗 EN < ᵈen [[DON]] < dornen [[thorn]] [[throne]] 𓊨 𓏏 𓉐 [[tyrant]] 𒀭𒂗  
+𓁹 Eyen ENSI  𒂗 ENᵘˢ 𓁹  𒊩𒂗 munus-ensi “female seer” QED <> 𓂀  Osiris 𓊨 𓁹 𓊩
 ENSI.KIR  𒋢𒌦𒆠𒅕 su-un-ki-ir /zunki®/ 𓊖  
 ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord of the plowland"  
 ᵐENSI   𒅇𒈬𒌦𒋛 u₃-mu-un-si  umunsik@Emesal Mensch, mentor!  
@@ -8,5 +9,15 @@ ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord o
 𒉺𒋼𒋛𒃻 PA.TE.SI.GAR Pater Sugìr 𒋢𒄊 Sieger @ Sakkara 𓊖  
 𒃻𒉺𒋼𒋛 GAR.PA.TE.SI guards  
 𒑐𒋼𒋛 pa.te.si patrons ⇔ 𓉐𓉻 pharaoh  
+𒉺𒋼𒋛𒃻 Patesi <> Puzur in
+
+𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊 𒀴 𒈣𒋾 𒉏𒆠
+Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam" 
+
+Puzur > 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) 
 
 𓅭𓇳 ⇔ 𒊕;𒊭𒀝;𒃻𒀝;𒃻𒀝𒄀 šak; ša-ak; šá-ak; šá-ag-gi	 Sönke sonᵏ ⇔ [[Ensi]] könig [[king]]  
+
+ENSI2 𒉺𒋼𒋛  pseudo-ligature
+
+𒉺𒋼𒋛𒃻

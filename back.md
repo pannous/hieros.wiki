@@ -1,4 +1,6 @@
-𓄙  
+𓄖	#pH back
+𓄖	#pH finito > ᵠhinter hind end 
+𓄙 re(verse) 
 
 pack < prak? > rack  
 back < prak? > rück 𒂕 EĜER אָחוֹר acħer agter [[achter]] •aghter > "after"  
@@ -33,7 +35,7 @@ zurgi ზურგი => festzurren
 
 ⲫⲁϩⲟⲩ phaḫou পাছা pacha buttocks   ⇔ back  
 
-# pack @ Pack(Vieh)  
+# pack @ Pack(Vieh)
 𒉺𒄩 paha; pa-ha Pack-Esel Pferd  
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | hump | ⇔ {ass}equippe 𓃘 𓃗 => 𒊍 Egyptian Horse = ass?  

@@ -1,4 +1,4 @@
-# Bad  
+# Bad
 
 see [[Bad-Linguistics]]  
 
@@ -32,23 +32,25 @@ bad ⇔ తప్పు tappu reverse
 𒀀𒁀𒌅𒊭𒄿𒉌 	a'batu ša ini  
 𒀀𒁀𒌅𒊭𒄿𒉌 	bad, malodorous  
 
-# 𒌋 bad buttom  
+# 𒌋 bad buttom
 𓈋 bad > basal “low”  
 𒌋 •bad > v'et with  
 𒌋 burudx(U) (bur3, buru3) [49x] low-lying area, depth, depression  ⇔ burrow  
 𒉺𒋢 	{pas}pa-su | duck √bas (put-low)  
 
-# bad [[fish]] ⋍ butt  
+# bad feet / bad [[fish]]
+𓃀 𓂝 𓎛 𓆞 | bad smell | paedor "stench" <> fish feist <>  փիծ pʿic, “dirty, impure” <> spot "reek"
+𓃀 𓅱 𓏏 𓆜 𓏥 | ⇔ butt   | the butt ⲧⲉⲃⲧ tebt tepi@Brazil (Macro-Jê) თევზი tevzi ⇔ tadpole  
 
 maybe derived from some kind of misstep [[𓃀]] ⇔ pity  
 
-# bad ≈ bath [[baut]] [[𓊅]]  
+# bad ≈ bath [[baut]] [[𓊅]]
 [[𒂦]]  baut ⋍ 𓉐[[𒁁]]  in modern form  
 𒀉𒂦 a-bàd ≈ 𒀭𒁁 an-baut a shelter  
 
 𓈖 𓃀 𓂧 𓅱 𓁸 𓈓 𓐪 𓂧 𓂂 𓏜 𓌙 𓏥 𓀀 | those of bad character | van BAD/Beduine posture  
 
-# bad ≈ evil  
+# bad ≈ evil
 𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad ⇔ [[bend]]  
 𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]  
 
@@ -82,7 +84,7 @@ maybe derived from some kind of misstep [[𓃀]] ⇔ pity
 
 𓇋 𓊃 𓆑 𓏏 𓅪  
 
-# mean < moon  
+# mean < moon
 [[BAD]] ⇔ [[MOON]] !?  
 bad ⇔ ⲉⲃⲁⲧⲉ ⲁⲃⲏⲧ ⲉⲃⲟⲧ “moon”  
 bad ⇔ ominous abominiation  
@@ -93,15 +95,15 @@ bad ⇔ ominous abominiation
 𒁇𒋗 	war-šu 	dirty ⇔ 𒁁𒋗 bad ⇔ [sau](swine) schlecht  
 
 
-# mean > mal  
+# mean > mal
 𓏠 𓈖 𓅪  𓀀 | sick man |  
 
-# 𓏱 mar > mal  
+# 𓏱 mar > mal
 𓍋 𓅓 𓂋 𓅁 | sick man, displeasing | √mur 𓏱  mortal > mal malade ⇔ misery  
 𓍋 𓅓 𓂋 𓅪 | (adj.) sick, ill, diseased, painful | √mur 𓏱  mortal > mal misere! +++  
 𓍋 𓅓 𓂋 𓅪 | pain, ailment | Schmerz / wimmer… ? / *mer*-vål / mere / +++  
 
-# sick  
+# sick
 
 𓋴 𓈎 𓂋 𓌪 | wound, injury | SCAR ! ++ EN / SICKer  
 𓋴 𓈎 𓂋 𓌪 𓂝 | strike, strike down, clap (hands), grasp (hand) | scorch ⇔ scar ⇔ scrape = scratch  
@@ -117,17 +119,17 @@ bad ⇔ ominous abominiation
 𓂧 𓁷 𓂋 𓏏 𓄀 | sickness |  
 𓂧 𓁷 𓂋 𓏏 𓅪  𓏥 | bitterness, sickness | Leidertum  
 
-# bad ⇔ bitter  
+# bad ⇔ bitter
 𓂧 𓁷 𓂋 𓅪 | bitter, bitterness | derb! 𓅪  
 𓎡 𓄿 𓊪 𓅱 | bittern | cap;)  
 𓍑 𓄿 𓂋 𓏏 𓈒 𓏥 | bitter gourd |  
 ⲉⲣⲉⲛϣⲁϣⲓ ↔ ⲉⲛϣⲁϣⲓ 	 to be bitter  
 
-# galle  
+# galle
 𓅪  
 ⲉⲛϣⲁϣⲓ 	 be like gall, bitter ↔ Schwalbe ϣⲁ gull ϣⲁϣⲓ scheiß;)  
 
-# false, wrong  
+# false, wrong
 𒊬𒊒 | false | 	šar-ru  
 𒊬𒊒 | false |	šaru ცრუ cru  
 𒊬𒊒 | false |  𒊬	šar > սխալ sxal scheel 𓁹 salah غلط ġalat yalan  կեղծ kełc  

@@ -7,7 +7,7 @@ E < [[∑]]
 𒂊  
 𒂍  
 
-end < Wende  
+end < Wende < •vnt < finito 
 Ende < [[ε]]nde < Schwinde  
 
 [𓇋](𓇋) ether < feather [𓇋](𓇋)  

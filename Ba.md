@@ -1,7 +1,11 @@
 [[𓃀]] [[b]]  
 [[𒁁]] be=BAD [[𓉐]] port, part, פֶּתַח [[open]] [[𓍏]][[𓃀]]  
 [[𒁀]] BA  break [[who]] ⇔ bàd 𒂦  
-[[𓅽]] Ba bird bard breath Bote 魄 po4 псэ psă  
+[[𓅽]] Ba Bauch-Gefühl  bird bard breath Bote 魄 po4 псэ psă  
+[[𓅡]] Ba Bauch-Gefühl  ⲯⲩⲭⲏ psyche <> breath <> birth 𓎻 𓅡 𓏱
+[[𓃝]] bock
+[[𓄇]] panther
+
 𐌱𐌰 Gothic pre- and -suffix for [[be]] (do)  
 
 

@@ -1,10 +1,11 @@
-𓎡 𓏏 𓏏 𓅪 cute < [[cut]]  
-
-𓋴 𓎛 𓅱 𓂝 [[𓅪]] shorten ϣⲁⲧⲉⲛ shatimحطّم [[small]]  
-
+𓈙 𓂋 𓂋 𓅪 shor[[de]] short < 𓎡 𓅪 കുറു kuru kurz
+𓎡 𓏏 𓏏 𓅪 cute < [[cut]]  small/short
+𓎡 𓏏 𓏏 𓅪 cute छोटा choṭā short குட்டை kuttai കൊച്ചു kot͡ʃt͡ʃu kurz (z=ts) 𓎡 𓅪 കുറു kuru ಚಿಕ್ಕ chikka 
 [𓎡](𓎡)𓏏𓏏[𓅪](𓅪) cute, छोटा choṭā, short, کوچک kuchak, culittle  
 [𓎡](𓎡)𓏏𓏏[𓅪](𓅪) kurz, குறு kuru[de] [𓎡](𓎡)𓏏𓏏[𓅪](𓅪), 𒆸 gud8 ⇔ [cut](cut)  
 [𓆼](𓆼)𓄿𓀔𓅪 klein  ( be young, little) < cul.on  
+
+𓋴 𓎛 𓅱 𓂝 [[𓅪]] shorten ϣⲁⲧⲉⲛ shatimحطّم [[small]]  
 
 [[𓇛]] Schote/छोटा choṭā/[[short]]/shao/少/cha/小xiao  
 𓇛 sorry זעורא صَغِير [[ע]] ⇔ sōricī shoaric sōrex ὕραξ (shrew=mouse) shorat short shura 鼠  

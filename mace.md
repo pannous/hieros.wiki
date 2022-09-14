@@ -10,6 +10,7 @@
 
 [[𓌃]] ມົດ mot 🐜 ant Ameise formīca [[𓍊]] مورچانه murčāne μύρμηξ  μυρμήγκι myrmígki múrmēx մրջիւն mrǰiwn ҡырмыҫҡа qırmısqa qïrmïθqa ⇔ Keil ⇔ ϭⲁϫⲓϥ cačif [[cut]] કીડી kīḍī  
 
+𔖫 •mace 𔖫𔐤 manāti "to see" augment
 
 _𒂵𒊒 	mag-ga-ru •macer chisel, cream ⇔  
 _𒂵𒊏𒁍 [[scrape]]  

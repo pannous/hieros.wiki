@@ -8,11 +8,13 @@
 𓂋 𓈖 regnum reign regency raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
 𓂋 𓈖  名 	meŋ míng (wegen 𓂋 Mund)  
 𓂋 𓈖  rememnon ⇔ remember  
+𓂋 𓈖 •garon gərbi 
+
 
 𓂋 𓈖  ism (latin os + mn ) *šim- Proto-Afroasiatic *sim- "name" [[semit]]  
 
 
-# name ⇔ year  
+# name ⇔ year
 𓂋 𓈖 𓊪 ⲣⲟⲙⲡⲓ 𓆵 𓆶 ⇔ 𒈬 MU months, name, year, [[season]] 𒊑 demotic  rnpt  
 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔 renew  
 𓆵 𓆶, 𓇋 𓆵 𓇳 , 𓏏 𓂋 𓇋 𓆵 𓇳, 𓈖 𓂋 𓇋 𓆵 𓇳, 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔, 𓆶, 𓆳 regnal year ⲗⲁⲙⲡⲓ  
@@ -60,7 +62,7 @@ Sumero means número
 
 
 
-# FAME  
+# FAME
 There are hundreds of euphemism for this 𓂸 delicate object.  
 
 𒈬 MU wood 木	 mù [[𓄟]] ⇔  

@@ -1,5 +1,9 @@
 [𓌨](𓌨)  
 
+𓌨 𓂋 ground
+
+𓐍 𓈖 𓏏 𓅯 𓂻 | alighting | Grunden ( Landung )
+
 𓉐 𓏤 𓌨 𓂋 𓏮 | ground floor | phoor-ground  
 
 𓈖 𓌨 𓂋 𓅱 𓈇 𓏤 | downwards | en ground!! / n'runter ⇔ [[nieder]] ?  

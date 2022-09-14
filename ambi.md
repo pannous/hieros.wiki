@@ -80,3 +80,12 @@ bein⇔jaMB
 𓂧 𓎼 𓅓 𓏪 𓀀 𓁐 | be speechless | dugmbi 𓏪 dymber 𐌳𐌿𐌼𐌱𐍃 dumbs  
 
 𓋴 𓍿 𓈖 𓌰 𓅓 𓂽 | confusion | scyn(fusion) ⇔ [[ambi]] 𓌰 𓅓 𓂽  
+
+
+𒈥 mar/bar [[ambi]]valence
+
+[[𒈥]]𒄩𒅆𒆠 Marhashi ⋍ [[Mergar]]  
+[[𒈥]]𒄩𒅆𒆠 Parhasi Persia!  Akkadian:  𒁀𒊏𒄴𒋧𒆠 Parahshum
+
+𓅓 𓂝  𓌨  𓂋  𓉐 | granary | ամբար ambar[[grain]]
+

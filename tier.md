@@ -7,7 +7,8 @@
 [[☽]] 𐌕𐌉𐌖𐌓 tiur տարի tari [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 [[𓂧]] deri (animal); ham (human) “skin”  
 [[𔑰]] te/de Tier 𔑯𔑰𔑱𔑲 donkey tête  
-𔗈 Tiere ⇔ 𔖸 three 3  
+[[𒄷]] ḪU… 𒄷𒌋𒄿𒋻𒊭 huitarsa 	haýwan[[tier]]ˢ @ Luwian (𒌋<v<w) "animal" > hayat
+𔗈 Tiere ⇔ 𔖸 three 3 tarris@Luwian 
 
 
 𒇻 TU Tier in 𒆷𒈦𒇻 Lamaštu [[𒇻]] suffix for animals: 𒉿𒇻, 𒇻𒇷𒈬, 𒀝𒂵𒇻, 𓄃 deer  
@@ -64,7 +65,7 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 𓂝 𓆑 𓄿 𓂡 | devour, tear off | devour ⋍ tear  
 
 Große (Rabi) Raubtiere distinguishable through ablaut:  
-# Raub => leap Laub lauf  
+# Raub => leap Laub lauf
 Fox lape  
 Wolf lupus  
 Lion Labi Raub__  
@@ -74,7 +75,7 @@ Rabe
 Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian  
 
 
-# BAD  
+# BAD
 𓈋 𓏴 𓅪 txar ⋍ star(ling) 𓅂 @ Bas  
 
 𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++  

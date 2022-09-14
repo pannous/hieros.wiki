@@ -1,16 +1,18 @@
 [[𒀂]] = 𒀀𒍗 A×MUERT marsh  
 [[𒀂]] = 𒀀𒁁 A×BAD AGAM agammum “Äcker,marsh”  
 
-
 𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark ++  
-
-𓋴 𓐍 𓏏 𓇏 𓈅 | marshland | [[scrit]] •[[ma]]scarith мочурище močurište moczar™ [[marsh]]  
 
 𓎔 𓏏 𓇇 | Delta marshes| #mḥt mud-marsh ⇔ [[North]] / Flood  
 
+𒈠𒌅 ma-tu matu mat  Semitic root for land [[𒆳]] …  
+
 [𓈝](𓈝)𓅓𓏏𓂻 march (der Marsch)  
 
-𒈠𒌅 ma-tu matu mat  Semitic root for land [[𒆳]] …  
+𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | √Mare 𓈗 물가 mulga 
+𓌷 𓂝 𓏮 𓆀 𓈇 𓏤 | bank (of river or lake) | 
+𓌷 𓂝 𓆀 𓈇 | bank (of river or lake) | marsh Marsch
+𓌷 𓂝 𓈙 𓈅 𓏤 | bank (of river or lake) | 
 
 ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ⋍rh/hr ⲟ =𐤏=ס	!)  
 mesziah marschier ++ المشي  
@@ -36,3 +38,13 @@ marsh ⇔ march :
 𓆞 𓄿 𓏏 𓈇 | marsh |  ?  
 
 𒍖 walk 	pari-; uzzu-; uz-zu-un; uz-zu-un-ta	𓃀 partir, 𓃀 fuss, visa, passant	 𒍖𒍪𒌦; 𒍖𒍪𒌦𒋫 ziehen  
+
+
+𓋴 𓐍 𓏏 𓇏 𓈅 | marshland | [[scrit]] •[[ma]]scarith мочурище močurište moczar™ [[marsh]]  
+
+
+𓌴 𓐙 𓂝 𓈇 | bank (of river or lake) | mWatt
+𓌷 𓂝 𓏮 𓆀 𓈇 𓏤 | bank (of river or lake) | margem@Portuguese 
+𓌷 𓂝 𓆀 𓈇 | bank (of river or lake) | <> margin
+𓌷 𓂝 𓈙 𓈅 𓏤 | bank (of river or lake) | marsh Marsch 
+𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | √Mare 𓈗 물가 mulga 

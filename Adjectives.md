@@ -1,8 +1,8 @@
 Adjectives and adverbs are not fully developed, but rather used nominatively, yet often marked with these suffixes:  
 
-Adjectives via suffix **-tig** -[𓍘](𓍘)𓏤 түг tüg tek түү tig tique < Tiegel 𓍘  
-Adjectives via suffix **-ty** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) [[的]] -түү -다 high => haugh*ty* -os -ös  
-Adjectives via suffix **-tive** -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
+Adjectives via suffix **-tig** -𓍖 -[𓍘](𓍘)𓏤 түг tüg tek түү tig tique < Tiegel 𓍘  
+Adjectives via suffix **-ty** -𓍖 -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) [[的]] -түү -다 high => haugh*ty* -os -ös  
+Adjectives via suffix **-tive** -𓍖 -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
 Adjectives via suffix **-t…** -[[𓏜]] -de -的  pregnant = 𓃀 𓂓 𓁑 [[𓏜]] **-tī** *-tia**  
 Adjectives via suffix **-ti** -[[𒋾]] ⇔ -[[𒌅]] [[tu]]  ⇔ -[[tion]]  
 Adjectives via suffix **-ti** •𐀴 ti 𐘠 TI > 𔓯 I  
@@ -15,7 +15,11 @@ Adjectives via suffix **-al** [[𓇋𓇋]] -ala -ali 𔗷𔗲 𔗷𔔹 𔗷𔒗 
 Adjectives via suffix **-ly** [[𓇋𓇋]] -il(i) -ali friendly  
 Adjectives via suffix **-lich** -[[like]] ly-  
 Adjectives via suffix **-ich** -ig -lig -lich -[[like]] ly-  
-Adjectives via suffix **-ig** -𒋡 -qa -que ique -ig -y adjective marker  
+Adjectives via suffix **-ig** -ique -y -𒋡 -qa [[que]] ika@Elamite
+Adjectives via suffix **-que** -𒋡 -qa -𒂵 -GA 𒆗𒂵 [[kraft]]ig  
+
+𓋴 𓐍 𓎸 𓏛 | wide | ⲥⲑⲱⲛ •saçan{ik} šadanika @ Elamite √Kanne, Kanister
+
 
 
 These forms are perfectly preserved in [[Turk]]ish:  

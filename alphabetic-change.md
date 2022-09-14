@@ -1,4 +1,4 @@
-# alphabetic-change  
+# alphabetic-change
 
 wholesale shift of phonetic sign interpretation  
 
@@ -76,10 +76,13 @@ Candidates for such fundamental shifts in mapping characters to sounds are:
 [[𒄩]] H < HA < Ḫa < KHA KU₆ KUD COD GU > yú 鱼  
 [[𐎅]] H > E ⋍ 𐎅 ⋍ 𒂍 É ⋍ 𒂊 E  
 [[𐎅]] HE < ḪE < Heim / Chamber / 𒊓 Saal < 𒂍 Kallu  
+p ~ r [[proto]]
+p ~ q [[peculiar]]
+𓈎 TAR ⋍ QAR 𓏘  ( quatro / tetra )
 
 Most modern letters that look familiar don't just do it superficially, they mostly have a common history and thus common pending sounds.  
 
-# Egyptian signs  
+# Egyptian signs
 Egyptian signs were not purely [[alphabetical]] and thus most likly exhibited even more severe shift in their phonetics.  
 All readings are highly tentative, after several millenia of disuse any claim of exact pronunciation is unscientific.  
 
@@ -87,7 +90,7 @@ Since every single sign underwent [[sound-change]], there is no point listing th
 
 [[𓇋]] pj>fj>j>i/e/a …  
 
-# Complex forms  
+# Complex forms
 One reason why non-alphabetic sign systems with some history show surprisingly complex forms is that the original form was subject to [[sound-change]] and to prefer the original sound, a more periferal form is used:  
 
 E.g. [[𓐠]] vs 𓈙 for the sound "S" in Darius inscriptions, presumably because other signs such as 𓋴 had become too ambivalent:  
@@ -103,7 +106,7 @@ On the other hand simplified forms often have more entropic sounds:
 𒂍 É ⋍ 𒂊 E  
 𒀸 aš > 𐎀 a  
 
-# Roman [[alphabet]]  
+# Roman [[alphabet]]
 The Roman alphabet took the Phoenician and Greek approach one step further by being fully abstract and not being reminiscent of the words which once gave rise to the letters.  
 [[E]] < FE < Beith < [[Port]] (historic values not present upon symbol creation)  
 [[e]] < wo < qv   ( all < ealle = whole < 𓎟 kʷəll keh₂i-lom )  
@@ -139,7 +142,7 @@ Problem:
 Wide spread homophonic readings. If the whole continent reads one word similarily, how can it have had a different pronunciation 2000 years ago?  
 
 Problem:  
-# Redundancy  
+# Redundancy
 why would one postulate  
 ⲏ⋍N when we already have ⲛ  
 ⲉ⋍∑ when we already have Ϣ	ϣ Ϭϭ Ⲥⲥ Ⲅⲅ Ⲋⲋ  
@@ -166,12 +169,12 @@ May be different grammatical forms completely lost.
 Expected ⲏ ↔ _ ⋍ ung  
 
 Solution:  
-# Imperfect orthography.  
+# Imperfect orthography.
 As today, there was surely not a one to one mapping between characters and sounds.  
 There may have been orthographic rules when clustering signs, or some readings may just have been out of band for no (good) reason. Just browse through the modern english dictionary if you are not a bored or nodding linguist.  
 
 Solution:  
-# Redundancy  
+# Redundancy
 μήνη mḗnē m.mn.vn.hn  
 ⲍⲉⲛⲏⲥ zonos is really z.s.n.hn.s  
 ⲍⲉⲛⲏⲥ genus is really g.s.n.hn.s  
@@ -205,7 +208,7 @@ However there is much precedence:
 
 On the other hands it would not surprise, in fact should be expected, that other subunits of ⲁⲍⲁⲑⲟⲥ 'good' read slightly differently would yield other words for 'good' in the Eurasian language tree. While this is quickly reminiscent of the [[wildcard-fallacy]], logically it makes sense to derive many short words from one long root.  
 
-# Reconstructed readings  
+# Reconstructed readings
 If for some reasons ancient 'holy' scripts are to be read back in attemtps to revive a forgotten language, based on the reconstructed alphabet, so much can be lost or shifted that two completely different, yet mysteriously 'correct' readings can appear:  
 
 𓋴 𓊪 𓂧 𓏏 𓇮 “spitz”  sharp at one end, pointed 𓊪 𓂧 𓏏 𓇮  
@@ -217,3 +220,8 @@ This is the case with so many Egyptian words that a true suspicion arises that i
 𒆷𒊓𒈬 	la-sa-mu l'𓃹  
 𒆷𒊓𒈬 	ra-sa-mu rasen  
 𒆷𒊓𒈬 	to run ⇔ δρομ drom < drasam!  
+
+# atomization
+Early in the history of rhebus syllabic writing started the process of atomization, extraction of phonetic and semantic components out of and into ligatures!
+<!-- todo -->
+

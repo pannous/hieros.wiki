@@ -1,8 +1,10 @@
+š-r-b < √gär ≠ gerb?
+
 𓋴 𓅨 𓂋 | drink | absorb ش ر ب š-r-b !  
 𓋴 𓅨 𓂋 | drink | säufer(n)  
 
 Semitic root s-r-p encloses all kinds of drinking and liquids in all grammatical varieties:  
-surpa : sourpa@LAT! शोरबा śorbā чорпа  t͡ʃorpə սուպ sup სუფი supʰi асуҧ ɑsupʰ soup  (Lithuanian)  
+surpa : sourpa@LAT! शोरबा śorbā чорпа  t͡ʃorpə սուպ sup სუფი supʰi асуҧ ɑsupʰ "soup"  (Lithuanian)  
 syrup : thick liquid sorbet > sap Saft Soma?  
 slurp : شرب širib 𓋴𓅨𓂋 drink, absorb, sorbere > harbi(drunk) > arbi@Armenian (sur.bare)  
 saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ⋍[[ph]])  

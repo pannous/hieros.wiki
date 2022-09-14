@@ -1,5 +1,10 @@
 In the PIE-Semitic sprachbund, the natural medium-probability [sound-shift](sound-changes) N⇔L was exacerbated:  
 
+𒉏 ≈ 𓆛
+𒉏 NEM/NIM namak 𓆛  
+𒉏 e'Nam elam ?
+𒉏 Elam yiram ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 
+
 Orthographically:  
 l ⋍ ן (n)  
 ל ⋍ [[𓌳]] l:m new  
@@ -25,6 +30,6 @@ In general, whenever one encounters a near eastern word with 'l' it should be ch
 
 
 
-# nuwaʿum ⋍ Luwian  
+# nuwaʿum ⋍ Luwian
 Neša gave rise to nešili aka Hittite.  
 The Assyrian colonists and traders who were present in Anatolia at this time refer to the local people as nuwaʿum without any differentiation.  

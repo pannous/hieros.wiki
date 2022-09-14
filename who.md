@@ -5,9 +5,16 @@
 𓇋 𓊪 𓅱 ⋍= 𓇋 𓊪 𓆑 who  
 𓇋 𓊪 𓅱 ⋍= 𓇋 𓊪 𓈖 wen,wem,welche(r/s) these one  
 𓊪 𓏏 𓂋 	who / what ⇔ welcher whether whother 	’what are’, welcher, wos, was  
-𓊪𓆑 wancan  𓈖𓏏 ( 𓈖 vain)  
+𓊪 𓆑 wancan  𓈖𓏏 ( 𓈖 vain)  
 tan*  
 the  
+
+
+# who wie one
+𓊪 𓄡 𓂋 𓏏 𓄶 𓇳  𓊪 𓏲  𓋹 𓈖 𓐍 •pukraḍ ᵠwho ˢank "Life is a circle"
+
+# by ב
+𓊪 𓏲 <> ubiquitous semitic ב
 
 -p plural Delokutiv [[who]] 𓊪𓍢 in Elamite ⇔ article  
 sunki-p (sie, die) Könige  

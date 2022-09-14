@@ -9,6 +9,8 @@
 [[𔒅]] ma ⋍ 𔒄 ma = 𔒃 MA 𔘅 ma2?  
 [[𔖶]] male man 𔖭 mono 𔖮 MINUS 𔗄 mille 𔗘 𔖻 mi 𔑿 mu 𔑾𔒀𔒁  
 
+
+
 𔖻 𔑺:𔑾 𔑻:𔑿 𔓴:𔗾 𔔱:𔕄 𔖚:𔖛(oMEGA 𔖙)  
 
 [[gunu]] 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩  ⇔ 𒋗 šu 𒀼  ⇔ [[šešig]] [[tenu]] [[nutillu]]  
@@ -18,6 +20,7 @@
 
 [[ⲙ]] μαι ⋍ moi verb suffix ( < [[mir]] )  
 
+-ma greek noun suffix: aroma asthma coma comma enigma drama glaucoma lemma schema plasma trauma…
 -ma ᵐ universal noun suffix  
 -ma akkadian suffix (oblique) [[𒌝]] um  
 𒁾𒊬 dubsar, “scribe” #ṭupšarrum  

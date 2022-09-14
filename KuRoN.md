@@ -1,6 +1,7 @@
 [𓈍](𓈍)  
 [𓂓](𓂓)  
 [[𓌨]] ϧⲁⲧⲁⲣ⳼ katar κατά katá hinter  
+[[𓇥]] Korb
 [[𓐍]] kreis gray circle  
 [[𓊖]] [kur](kur)  
 [[𒆳]] KUR  

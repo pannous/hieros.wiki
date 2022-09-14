@@ -5,7 +5,10 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  
 [[𒂍]] 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
 
+𒁁𒆷𒋾𒊏	be-la-ti-ra	builder! ढ़ई baṛhaī.ter वर्धकि ᵇvardhaki "carpenter"
+
 𒁀𒌋 𒁇𒁺  ba-u; bar-du "road" Bau™ via part path ⇔ 𒄷𒋼 route road  
+
 
 [[𓊅]] bauen as verb:  
 Arabic بَنَى (banā) (بني (bny) root) : Hebrew בָּנָה (banah) [to posses, to build] with Sanskrit वनति (vanati) [to build, to make] : Avestan 𐬬𐬀𐬥𐬀𐬌𐬙𐬌 (vanaiti) [to establish, to make]  

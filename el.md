@@ -7,3 +7,6 @@ AL : EL/IL < HERR (Gott)
 Der : Thor  
 Die : Diana  
 Das : dAssur  
+
+
+EL elevation hight @ Semitic vs alight "grunden"

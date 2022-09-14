@@ -1,8 +1,28 @@
-𓇋𓂋 ifr 𓆃 @ Berber  
+𓇋𓂋 ifr 𓆃 iɣ @ Berber  
+
+[𓇋](𓇋)[𓂋](𓂋) [[conditional]] if ⲓⲥϫⲉ , ⲓⲥϫⲉⲕ, ⲉϣⲱⲡ, ⲉⲓϫⲉ either  
+
+𓇋 𓂋 if … ever
+𓇋 𓂋 wäre … gar …
+𓇋 𓂋 ار ar @Persian! < eğer < अगर agar  
+
+Turkish: eğer [[WANDERWORT]]  
+Tungusic: aika
+Persian: اگر (fa) (agar)  
+Hindi: अगर (hi) (agar)  
+Russian: егер eger > ко́ли kóli kalau  
+Pashto: که چېرې (ka čere), که (ps) (ka)  
+Balkan: а́ко (bg)  
+
+𓇋𓂋 iɣ @ Berber ⇔ 𓂋 ɣer > àr  
+𓇋𓂋 ifr @ Hausa > if for… as for…  
+𓇋𓂋 ifr > if ever…  
+[𓇋](𓇋)[𓂋](𓂋)  either < whether … weder < feather ⇔ entweder wieder  
+[𓇋](𓇋)[𓂋](𓂋)  wäre verily … gar ghar far for(if) falls ġefeall  
+𓇋𓂋 ⇔ [[part]] [[either]] [[or]] / [[and]]  
 
 𓂋𓇋 sei… sī si (𓂋=os late wrong reading)  
 
-[𓇋](𓇋)[𓂋](𓂋) [[conditional]] if ⲓⲥϫⲉ , ⲓⲥϫⲉⲕ, ⲉϣⲱⲡ, ⲉⲓϫⲉ either  
 
 𓄣 | think, suppose | #JB given > if  
 𓇋 𓃀 𓀁 | think, suppose | IF / OB … / fthpoδ suppose !!  
@@ -13,22 +33,6 @@
 𓇋 𓃀 𓃔 𓇋 𓏊 | ladanum ? | rockrose raisin, prefume  
 𓇋 𓃀 𓂋 𓎯 𓏋 𓏥 | ladanum | •perfume  λήδανον lḗdanon “gum” λήδον lḗdon “rockrose” 𒆷𒁷𒉡 ladinnu  
 
-𓇋 𓂋 ار ar @Persian! < اگر agar  
-
-Turkish: eğer [[WANDERWORT]]  
-Persian: اگر (fa) (agar)  
-Hindi: अगर (hi) (agar)  
-Russian: егер eger > ко́ли kóli kalau  
-Pashto: که چېرې (ka čere), که (ps) (ka)  
-Balkan: а́ко (bg)  
-ruguo ruo若 < ROCK/Agade  
-
-𓇋𓂋 iɣ @ Berber ⇔ 𓂋 ɣer > àr  
-𓇋𓂋 ifr @ Hausa > if for… as for…  
-𓇋𓂋 ifr > if ever…  
-[𓇋](𓇋)[𓂋](𓂋)  either < whether … weder < feather ⇔ entweder wieder  
-[𓇋](𓇋)[𓂋](𓂋)  wäre verily … gar ghar far for(if) falls ġefeall  
-𓇋𓂋 ⇔ [[part]] [[either]] [[or]] / [[and]]  
 
 𓇋𓂋 wäre 𓇋𓏲 wenn [[when]]  
 
@@ -39,3 +43,5 @@ ruguo ruo若 < ROCK/Agade
 لإنّـ (la-ʔinn-, “because”  
 
 𓇋𓏲 𓇋𓈖 𓇋𓂋 even if [[when]] [[one]] ever  
+
+𓇋𓂋 eger <> ruguo ruo 若 < ROCK/Agade  

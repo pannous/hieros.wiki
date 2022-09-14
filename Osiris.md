@@ -8,6 +8,13 @@
 [[𓄺]] 𓂋 𓀭||(divinity) Osiris|  Qursai ⋍ K[[horn]]ed  
 𓊨 𓁹||Osiris|Astair / Maystair / Maysit / Sitmoy / Mayosit / Mayost / Mayosti vs Mayesty, Hermaiesti  
 
+𒉺𒋼𒋛𒃻 Patesi <> Puzur in
+
+𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊 𒀴 𒈣𒋾 𒉏𒆠
+Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam" 
+
+𓁹 Eyen ENSI  𒂗 ENᵘˢ 𒊩𒂗 munus-ensi “female seer” QED <> 𓂀  Osiris 𓊨 𓁹 𓊩
+
 𓃹 𓈖 𓈖 𓄤 𓅱 𓀭 | Onnophris (a name of Osiris) | Schöner Paris ;)  
 
 𓉪 𓏏 𓏏||the shrouded one (of Osiris)(title of Vizier)|  
@@ -16,7 +23,7 @@
 𓂀 Ymir, killed by brothers Odin, Vili and Vé  
 𓂀 Tamasa (Thomas) twin of Manu/Amun मानव (IAST: mānava) means 'of Manu' or 'children of Manu' => human  
 
-𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) vs Nippur 𓋞  
+Puzur > 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) vs Nippur 𓋞  
 
 [Asura Mazda](https://en.wikipedia.org/wiki/Ahura_Mazda) assurer of [[Maat]] usherer of [Asha](https://en.wikipedia.org/wiki/Asha)  
 

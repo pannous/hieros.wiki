@@ -9,7 +9,6 @@
 [[𓇮]] sep… 𓋴 𓊪 𓇮 սեպ sep သပ် sap spie “wedge, spike” < separate  
 [[𓄏]] [[𓄋]] 𓈎 𓋴 𓌟  𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  
 
-
 𓋴 𓃀 𓏏 𓏮 𓈙 𓈅 𓏤 | enclosure | separate(ion) se'períbolos περίβολος  
 
 𓋴 𓐟 𓄿 𓏏 𓊅 | wall | separate  
@@ -18,6 +17,9 @@
 
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel < ha.safár סָפַר  
 sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎 separte סָפַר safár “count”  
+
+𓊃 𓊪 𓏲 𓈒 𓏥 | fragments | √separate
+𓊃 𓊪 𓏏 𓊗 | threshing-floor | spat <> √separate > Spreu!
 
 While the familiar [[part]] root is ubiquitous in Egyptian, separate is much less clear:  
 The 'P' of 'separate' is missing or hidden:  

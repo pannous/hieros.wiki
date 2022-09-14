@@ -21,6 +21,10 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 -p plural Delokutiv [[who]] 𓊪𓍢 in Elamite  
 sunki-p (sie, die) Könige  
 
+𓅮 𓅯 may represent Elamite appa/akka [[who]]/[[que]] pair
+𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho- (that), Hittite, Palaic apa-] ⇔ epi?  
+
+𓉻 𓂝 𓄿 𓇋𓇋 𓈐 apiya > •aᵖha > aha > ah @ Elamite "over ᵗhere" <> appa פֹּה pó wo where
 
 𓅱 as article confirmed in  
 𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | levāntem “raising” (sun) levante לְבָנוֹן  ⇔ Lebanon 𓂋𓏠𓈖𓈖𓈉 ⇔ Venus 𓃀 𓈖 𓏌  

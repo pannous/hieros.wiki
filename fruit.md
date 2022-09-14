@@ -4,8 +4,8 @@
 [[𓇜]] bien.root   𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | φοῖνιξ phoînix ⲃⲉⲗϩⲱⲗ belhōl بلحة balaḥa dates  
 [[𓇛]] nuts/naschen  𓈖 𓆓 𓇛 𓅓 ⇔ [[bu]]niξ φοῖνιξ ?  
 [[𓇭]] fruit ⇔ vine [[wine]]  
-
-[[𒄒]]     kib/kip, qib/qip  
+[[𒍦]]𒁀 zib-ba	 the.berry <> 𓂧 𓄿 𓃀 𓆳 Traube
+[[𒄒]]     kib/kip, qib/qip <> 𒍦𒁀 ziba
 𒄒 kib ⇔ 𓂧 𓄿 𓃀 𐀏𐀡 ka-po καρπός karpós  
 𒄒 [[FRUIT]] < Traube 𓂧 𓄿 𓃀 𓆳  [dried Dörr-Obst ] дыргъ dyrǧ @ Ossetian < Skythian  
 𒄒 [[FRUIT]] ⇔ Bura / Purattu ⇔ pruma plum 𒄑𒄒 šennur  
@@ -20,7 +20,7 @@ paɻam > பழம் (paḻam) ఫలము (phalamu) plum Pflaume
 
 [[seed]], offspring => 𓅭 bu-ur biʓ ಬಿತ್ತು (bittu) 
 
-𒁖 par 𒉺𒅈 pa-ar "seed" @ Elamite  
+𒁖 par 𒉺𒅈 pa-ar [[seed]] @ Elamite  farë, bërthamë @ Albanian @PIE 
 
 P-R berry פרי բար bar ܦܐܪܐ pire bu-ur@Elamite  
 P-R-[[ma]] pruma plum  
@@ -47,9 +47,14 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 
 𓉐 𓂋 𓍁 𓈓 | fruit | 	𒄷𒌨𒉿;𒍦𒁀	hurpi; hu-ur-pi; 𓉔𓂋𓉐 pruih reverse!
 
-𒍦 𒁀 zib-ba	 the.berry <> 𓂧 𓄿 𓃀 𓆳 Traube
 
 𓆹 bud Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
+
+# Perser Pfirsich peach fruit apricot / ᵍArmenian
+𒅈𒌋𒌋𒉡  ar-man-nu 𓄿𓃭𓆲𓇋𓇋𓈖𓄿 ꜣrmꜥynꜣ ἀρμενιακόν armeniakón +++  
+𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ 
+𒅈𒌋𒌋𒉡  apricot tree
+
 
 
 𓇨 𓉔 𓉐 𓂋 ⇔ גַרגֵר gargar ! ῥάξ rháx  

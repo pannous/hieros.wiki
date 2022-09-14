@@ -4,12 +4,14 @@
 [[𒃮]] ≠ 𒂃  TUḪ, DU8 (𐎔𒊺 DUDŠE )  
 𒋼𒂊𒋫𒀭 te-e-ta-an Titten (vulgar) tits  
 
-𓏏𓏏 ⇔ sȉsa soso кеке (keke) (tits) > שָׁד төш töş  
-
 𓏏𓏏 Zitze 𓂒𓂒 čižži дзидзи ʒiʒi ծիծ cic цицка cicka ⲕⲓϥⲓ कुच kuca ⲕⲓϥⲓ 𓂒𓂒  
+𓏏𓏏 sȉsa sisë soso кеке (keke) (tits) > שָׁד төш töş  
 
 𒇖 akkan akan "nipple, teat, udder" Akk. şertu  
 
 𓎟𓆴 πάντοτε always, at all times ⇔ [[total]]  
 
 vs  ممه mame @ mum,mammals  
+
+𒌓 tit : Zeit (time)
+𓏏 𓄿 𓄿 𓏏 𓏯 𓇳 ta'at 𒌓 tit Zeit "this time" <> 𓄿 horus hour hawk

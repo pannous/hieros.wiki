@@ -1,23 +1,30 @@
-# heat  
-
-𒉘 ag₂™ heat  
+# heat 𓐍 [[𓍔]] [[𓊮]]
 
 𓐍 𓏏 [[𓊮]] | fire | ቃጥሎ ḳaṭlo > kHeat > heat  
+
+𒉘 ag₂™ heat  
 
 𒆥𒋢 	qe-ṭa קֵיטָא qēṭā קיטא ܩܲܝܛܵܐ qayṭa summer/heat  
 𒆥𒋢 	qe-suᵐ קַיִץ qáyiṣ gehitze ḫheiß *ḳayč̣- “hot; summer” قَيْظ qayẓ  
 
-
 𓉔 𓅱 𓏏 𓊮 | be burnt | ⇔ [[heat]]  
 𓉔 𓅱 𓏏 𓊮 | be burnt | ārdēre ≠ cremāre  
 
-𓂋 𓎡 𓎛 𓏏 𓊮 | heat | à'kHeat  
+𓂋 𓎡 𓎛 𓏏 𓊮 | heat | à'kHeat  @ kettle 𓎡
 𓂋 𓎡 𓎛 𓏏 𓊮 | heat | räuchert Herd ⇔ heat hurt אֲרוּחָה arukhá :  
 𓎡 𓎛 𓄿 𓏐  | a meal | √cook carne  
+
+# 𓍔 heizen
+
+𓃀 𓍔 𓏏 𓅱 𓆙 | avoid | پرهیزیدن parhizidan! 피하다 pihada ⇔ hide  
 
 𓏏 𓍔 𓄿 𓊮 | heat | thermo! ⇔ turmoil temper  
 𓏏 𓍔 𓄿 𓊮 | hot, hot-tempered | temper ®  
 𓏏 𓍔 𓄿 𓏲 𓊮 𓏪 | heat | temperen  
+
+𓌦 𓏏 𓐍 𓏴 𓀜 | weave | сотка́ть sotkátʹ  
+𓋴 𓏏 𓍔 𓄿    | weave | сотка́ть sotkátʹ  (𓍔 ⋍ 𓏘 𓏏 q.t)  
+
 
 𒉡𒄩𒁴𒈬 nu ḫa-tim-mu | cook | nuḫa…  ⲛⲥⲁϩϯ en[[heat]]mer 𓐍 𓏏 𓊮  
 𒉡𒄩𒁴𒈬 nu-ḫa-timᵇmu | cook | … •tambaka طَبَّاخَة ṭabbāḵa “baker”  
@@ -42,4 +49,4 @@
 𒋗𒄷𒍪 	šu-ḫu-zu  
 𒋗𒄷𒍪 	to burn ???  
 
-# heat ⇔ heart hearth hut  
+# heat ⇔ heart hearth hut

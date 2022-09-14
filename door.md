@@ -1,13 +1,17 @@
 [𓉿](𓉿) door  
-[[𓉻]] dart  
-[[𓉐]] portor  
-[[𓊀]]  
+[[𓉻]] dart, dort, door!  
+[[𓉐]] portor partier parterre [[𓇾]] 
+[[𓊀]]  gateor guarder Getür
 [[𓈎]] 𓄿 𓂋 𓏏 | door-bolt | √Tür!arret 𓈎 TAR ⋍ QAR 𓏘  
 [[𒂍]] ᴴÉ ⋍ [[𒂊]] Eˡ hall hole < 口 Kuhle  
 [[𓉔]] hu-el; hi-el; el; e-el; e-ul; ú-el “door, gate”  
 𒌨𒂖 𒄭𒂖 𒂖 𒂊𒂖 𒂍𒂖 𒌑𒂖  
 
 𒄬𒋾; 𒄩𒀠𒋼𒋼 doorpost, jamb 	hal-ti; ha-al-te-te	"halt"  
+
+𓉻 𓂝 𓉿 | door | 鬥門 dòumen [[dual]]
+𓉻 𓂝 𓈐 | dort | here, there, yonder | 𓉻 dart
+𓉿 ~ 𓈐 track *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
 
 
 Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)  

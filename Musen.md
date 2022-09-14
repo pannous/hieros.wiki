@@ -14,8 +14,12 @@
 [𓅠](𓅠) FAI find ⇔ fink pfeifen 🎜 pick  
 [𓅡](𓅡) Pfauchen (hiss)  
 [𓅰](𓅰) Mast?  
+
+𓎻 𓅡 𓏱 | soul, BA | ⲯⲩⲭⲏ psycho-moral מוסרי musarí 𒄷 mušen [[musen]]
+
+
 Meise = titmouse ⇔ MäuseBussard = buzzard 🐁𓅓 🎜  
-Musizieren = SuMa 𓈙𓅓 MuSa music ⇔ Mythen  
+Musizieren = SuMa 𓈙𓅓 MuSa 𓇗 music ⇔ Mythen  
 𒈪 mūšu = night ⇔ 𓅓𓐍 🎜 [bards](Ba) 𓅽 birds  
 
 𒀭𒅎𒈪𒄷 anzud2  mušen  𒀭𒅎𒂂𒄷 anzud mušen  𒀭𒅎𒄷 AN.IM mušen  "a mythological eagle" #anzû  

@@ -1,11 +1,13 @@
-# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)  
+# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)
+
+[[𓅠]] find < phoenit पाना pānā™
 
 𓃀 𓅡 बक baka ( crane ) ⇔ 𓍑 𓏏 𓊌 𓅭 | crane | trane  
 
 𓃀 𓈖 𓂋 𓇋 𓏏 𓇜  ᴾboinritia > Phønitia  
 𓊪 𓃹 𓈖 𓏏 [[Punt]] > Phønitia > Phoenicia > LeBanon > levante  
 
-ⲃⲏⲛⲓ , ⲃⲉⲛⲓ  
+ⲃⲏⲛⲓ ⲃⲉⲛⲓ •phoenix 
 𓃀 𓈖 𓏌 [𓅂](𓅂) heron ⋍ bennurang “Bennu” bird  
 𓃀 𓈖 𓏌 [𓅱](𓅱) 𓅣 heron ben.huron ⇔ phoenix 𓅡 pyro.niao ?  
 𓃀 𓈖 𓏌 [𓅂](𓅂) •[[ה]]brn he'bronze he'brown > hebron > Hebrew, heron  
@@ -14,7 +16,6 @@
 𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | ⲃⲉⲗϩⲱⲗ belhōl بلحة balaḥa ⇔ [[ball]]  
 𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | φοῖνιξ phoînix 𐀡𐀛𐀐 po-ni-ke 𐀡𐀛𐀑𐀠 po-ni-ki-pi (𐀠:[[fruit]]?)  
 𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine | palmula@Latin  
-
 
 φοῖνῐξ • (phoînix) m (genitive φοίνῑκος); third declension  
     1. purple or crimson  
@@ -26,7 +27,7 @@
 Interestingly almost all forms are already present in Linear-B  
 𐀡-𐀛-𐀑-𐀊 po-ni-ki-ja phoenix  
 𐀡-𐀛-𐀑-𐀊 po-ni-ki-ja purple ⇔ 𐀡-𐀢-𐀩-𐀊   po-pu-re-ja  
-𐀡-𐀛-𐀑-𐀍 po-ni-ki-jo palm tree  
+𐀡-𐀛-𐀑-𐀍 po-ni-ki-jo palm tree  <> 𐀛 νικύλεον "fig" 
 
 Most interestingly almost all forms are already present in Egyptian, including 5.) :  
 𓃀 𓈖 𓏏 𓆱 | harp | φοῖνῐξ : phoînix, a guitar-like instrument  

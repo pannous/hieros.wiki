@@ -1,4 +1,4 @@
-IE *part- 'to divide'  
+IE *part- 'to divide' > separate 
 
 𓉐 𓐝  
 [[𓉐]]  
@@ -14,6 +14,14 @@ IE *part- 'to divide'
 [[𒁁]] BÀD  
 𒉿 𒌅 	pe-tu petu פָּתוּחַ patúakh apiart aberto “to open” odprt < part !  
 
+𓅬 הpūr hipūr 𒄭𒁍𒌨 𒅁𒁍𒌨	 hi-pu-ur; ip-pu-ur	"goose"
+𓅭  •puer parrulo papero Erpel drake 
+𓅭𓏏 part duck!
+𓅬𓏏 patë బాతు bātu "goose"
+𓅭𓏏 pato bat ⚲ "drake" ♂ / "duck" ♀
+𓅭𓏏 _𒉺𒋢 	pas'pa-su "duck"
+
+
 
 𓍏 𓃀 𓏏 𓏛 | opening|  
 𓍏 𓃀 𓏏 𓏛 | opening| •[[separate]]ion  
@@ -21,7 +29,7 @@ IE *part- 'to divide'
 part > parça porción portion palte (spalte) bulk? бүлек bülek bölek  pedazo  
 بخش baxš جزء joz پاره pâre भाग bhāg Maltese: parti  
 
-# part ⇔ half  
+# part ⇔ half
 13.240 	half 	𒎕𒉌;𒎕𒉡𒋗;𒎕𒉡𒁀	pír-ni; pír-nu-šu; pír-nu-ba	portions parⁿ phần 分 vier 4 𓇷 new noon  
 
 
@@ -41,20 +49,20 @@ parta- (part of a body) @ Luwian
 
 𒁔 BÚR [[bright]], [[break]], [[part]], release  
 
-# PAIR ⇔ PART  
+# PAIR ⇔ PART
 𓃀 ⲫⲁⲧ ⋍ ⲣⲁⲧ [p](ⲣ)rat  
 𓃀 پیر pair | Urdu  
 𓃀 पैर [[pair]] | Hindi  
 𓃀 perna Latin  => pierna Spanish  
 
-# bárd beil  
+# bárd beil
 𒉺𒋗 	pa-šu bárd √[[part]]  
 𒉺𒋗 	adze, axe  
 
-# PART => separate [[causative]]  
+# PART => separate [[causative]]
 𐀭-𐀞-𐀝-𐀺-𐀕-𐀜	 sa-pa-nu-wo-me-no •separated  
 
-# break, fract, fork  
+# break, fract, fork
 
 • Arabic فلق (flq) [to split] with Sanskrit परशु (paraśu) [Axe], probably related to PIIr paraću. Also, πέλεκυς (pélekys) [Axe] but it is probably from Pre-Greek βέλεκκος [Pulse] influenced by the semitic pronounciation.  
 
@@ -83,7 +91,7 @@ parta- (part of a body) @ Luwian
 
 see [[𒁍]]  
 
-# separate  
+# separate
 𒉺𒋫𒊒 	pa-ṭa-ru √part vapautus  
 𒉺𒋫𒊒 	release, to loosen  
 ⇔  
@@ -91,7 +99,7 @@ see [[𒁍]]
 𒉺𒊭𒊒 	pa-ša-ru ⇔  l'berasu liberar  
 𒉺𒊭𒊒 	free, to release  
 
-# [bard](axe) (Beil)  
+# [bard](axe) (Beil)
 
 𒉻𒋫𒊒 	pat-ta-ru  
 𒉻𒋫𒊒 	(battle) mace?  
@@ -102,7 +110,7 @@ see [[𒁍]]
 𒉺𒌅 	pa-tu  bat  
 𒉺𒌅 	pa-tu  scepter, stick  
 
-# border  
+# border
 𒉺𒌅 	pa-tu border √part  
 𒉺𒌅 	border, edge, rim  
 

@@ -86,6 +86,32 @@ LUL	|	[[𒈜]] |
 LUM	|	[[𒈝]] |  
 LUNGA3	|	[[𒋋]] |  
 
+UL:
+UL  [[𒌌]]
+ULU3  𒍇
+ULUŠIN3 𒀾𒀭
+UTUL5 𒁟
+UTUL10  𒀖𒇻
+ABUL  𒆍𒃲
+ABULA 𒆍𒃲
+BUL 𒇧
+BULUG 𒁑
+DUL 𒌋𒌆
+DUL3  𒊨
+DUL7  𒊕
+DULX  𒌨𒀀
+GUL 𒄢
+ḪUL 𒅆𒌨
+ḪUL2  𒄾
+ḪULU  𒅆𒌨
+ḪULUḪ 𒈛
+KUL 𒆰
+LUL 𒈜
+MUL 𒀯
+ŠUDUL2  𒌋𒌆
+ŠUL 𒂄
+TUKUL 𒆪
+UGULA 𒉺
 
 
 

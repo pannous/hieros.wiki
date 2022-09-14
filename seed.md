@@ -5,13 +5,21 @@ Sart זרע Saát [[𓇡]] Saat seed < śäktālye  zišša@Elamite
 seed ⇔ [[wheat]] 𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári  
 semen ⇔ wheat 𒅆𒌋𒌋 ši-man šiman "wheat"  
 
-[[fruit]] 𒁖 par 𒉺𒅈 pa-ar "seed" @ Elamite  
+[[fruit]] 𒁖 par 𒉺𒅈 pa-ar "seed" @ Elamite farë, bërthamë @ Albanian @PIE 
 
 𓇑 𓇓 𐤑 ṣad plant sadek 	𐤑 	ṣādē 	hunt/papyrus 	ṣ [sˤ] 		צץ 	ܨ 	ص, ض 	𐩮 	ጸ, ጰ, ፀ 	(Ϻϻ) 	— 	Цц, Чч, Џџ  
 
 𒍣𒊒 	ze-ruᵗ  Sart™ seed(s) бурдук туораах  
 𒍣𒊒 	ze-ruᵐ  serum seed(s)  
 𒍣𒊒 	zpe-ruᵐ sperma seed(s)  
+𓂋 •r̥̄s <> zeru serum reverse
+𓂋 •r̥̄s ⇔ raš riš [[𒊕]] راس rās 𐤓𐤀𐤔 [[𒅗]] raš רֹאשׁ rósh [[𓁷]] [[𓁶]] ration  𓂋𓎡[[𓄯]]  
+𓂋 urə/useᵗ = seed @ Tungusic
+𓂋 үр ür  = seed @ Mongolic
+𓂋 ӱрен = seed @ Turk <> Ähren 
+𓂋 iri = seed @ Hausa ⇔ [[𓌽]] ⇔ 𓍁 𓂋 𓏏 [[fruit]]  
+𓂋𓂋 fruit  𐌰𐌺𐍂𐌰𐌽 akran acorn corn 𓋴[[𓍱]][[𓂋]][[𓌽]]𓏥 grain  (S < 𓋴 ⇔ Γ < G ⇔ C)  
+𔐙 anatolian  
 
 се̄м sʹēm seemen@Uralic PIE *séh₁mn̥ semen < tohum toxum тұқым туораах бурдук  
 

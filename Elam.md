@@ -4,6 +4,13 @@ see [[susa]] Todo: restore from git!?!?
 𒂞 ŠEŠ4  Susa  
 𒂞 EREN Iran / Elam  
 
+𒉏 ≈ 𓆛 = 𒆨
+𒉏 NEM/NIM namak 𓆛  
+𒉏 Elam 𒂞 EREN Iran yiram ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 
+𒉏 e'Nam elam ?
+
+𒉏 <> 
+
 Elam /ˈiːləm/  
  Linear Elamite: ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ha-ta-m-ti.jpg/180px-Ha-ta-m-ti.jpg) Hatamti  
  Cuneiform Elamite: 𒁹[[𒄬]][[𒆷]][[𒁶]][[𒋾]] 𒁹-Hal-La-tam-ti haltamti  
@@ -14,6 +21,11 @@ Elam /ˈiːləm/
 
 𒇽[[𒉏]]𒈠𒆠 Lu Elama.ki : Le Elamite  
 𒇽𒂊𒆷𒈬𒌑 Lu Elamuu : Le Elamite  
+
+Elam "elevated" <>
+country   𒄬;𒄩𒀠  hal; ha-al hill hall highland 𒄬 < 𒆳 kur 
+city, town  𒀀𒀠  a-al  hall 𒄬 < UR < 𒆳 kur 
+
 
 Susa 𒈹𒂞𒆠 šušin 𐏂𐎢𐏁𐎠 Çūšā  
 𒈝 LUM ⇔ Elam / Susa (I swear I saw Susa being written 𒈝𒈝)  

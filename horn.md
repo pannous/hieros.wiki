@@ -40,3 +40,4 @@ Jibher:jbḥ 𓄑 ivory tusk
 角儿 jiaoʳn  
 
 𓂧 𓃀 𓄏||horn (of animal), wing (of army)|δabor Derb Horn ⇔ 𓄛  
+𓂧 𓃀 𓄏 √!? cheibe~koṃbu ಕೊಂಬು khornm jambe  𓂝 𓃀 𓄏 𓏤		కొమ్ము (kommu) 	கொம்பு (kompu) 	കൊമ്പ് (/kompɨ̆/) @ Dravidian	

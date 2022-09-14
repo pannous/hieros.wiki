@@ -1,12 +1,22 @@
-# Kerker ⇔ [[kur]]  
+# Kerker ⇔ [[kur]] court [[wanderwort]]
 
-[[𓂓]][[𓊖]] “work center”  
-[[𒆳]] KUR Kerker prison, “work center” …  
-[[𒆠]] Kurbeit ᴷArbeit  
+Kerker carcer कारागार kārāgār ከርቼሌ kärčele כֶּלֶא kéle geôle cárcel karabus ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia εἱρκτή ᶜheirktḗ סֹהַר sóhar
+
+cárcere কারাগার karagar کاراگار kārāgār  சிறை ciṟai சிறைச்சாலை ciṟaiccālai chirona <> Keller Kuhle
+
+[[𓌨]] [[Kur]] •Kerker "underground" (symmetry)
+[[𓂓]][[𓊖]] “work center” 𓌨𓂋 kârakar mine worker 
+[[𒆳]] KUR Kerker prison <> maintain@"mountain"
+[[𒆠]] Kurbeit ᴷArbeit [[𓉐]] בֵּית כֶּלֶא beit kéle בֵּית סֹהַר beit sóhar בֵּית הָאֲסוּרִים beit haasurím
 [[𒀵]] 𒀴⋅𒆳 ARAD×KUR > ḪAR [[𒄯]]  
 [[𒂡]] šir₃ | bind | zerren syr… 𓍿𓊃 <  gir₁₁ 𒆟 [[kur]]  
 [[𒋢]]𒂡𒂡 /šeršer/, “chains“ @ Kerker  
 [[𒉠]]𒂡𒂡 /šeršerratu/ “chains”  
+[[𓌨]] [[Kur]] vs Turm טורמע turme тюрма tjurma төрмә törmä турма́ turmá türmə тьмьница tĭmĭnica цямні́ца cjamníca 𓏠 𓈖 ?
+𓈖𓇥𓂋𓏏𓀜 Nieder:court "prison" 
+
+𓊨 ϣⲧⲉⲕⲟ šteko <> Stätte Stadt city
+
 
 𒆠𒌵  (ki-uri /Kiuri/) Akkad , land of Akka[de](2)  ⇔ Kerker  
 
@@ -15,3 +25,14 @@
 <?> "Gorky" горький "bitter"  
 <?> 𓋴 𓂋 𓅾 Graus [[fear]]  
 <?> 𓋴 𓂋 𓅾 Garaus machen? carouse "gar austrinken" rly? ⇔ carrousel -- [[bad]]  
+
+
+<> bound bandits √[[bind]] @	بندیگھر bandīghar բանտ bant банфонзы banfonzɨ 班房 bānfáng Gefängnis
+𓐍 𓃀 𓈖 𓏏 𓏮 𓀀 | criminal | εγκληματικός εcrimãticos keqbërës
+
+<> criminal
+𓐍 𓈖 𓂋 𓇋 𓍕 𓅪 |  criminal , prisoner | Gauner գողանալ	ɡɔʁɑnɑl ganove 
+
+<> prison √prehension •parazen :
+𓄚 𓈖 𓏏 𓉐 "center" زندان zendân зандана zandana سِجِن sijin zindan Sündenturm
+

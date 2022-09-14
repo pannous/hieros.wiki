@@ -1,4 +1,4 @@
-# seal  
+# seal
 
 𓋴 𓍑 𓏏 𓅱 𓋩||seal| signature < Siegel signal  sign  
 𓋴 𓍑 𓄿 𓇋 𓇋 𓏏 𓋩||seal|szaiiith ⇔ Zeichen  
@@ -34,3 +34,7 @@ SI/GUL [[𒄢]] gyl seal
 ⇔ [[chatul]] casket  
 ⇔ [[stamp]]  
 ⇔ [[title]]  
+
+𒋛𒅅𒋾  	si-ik-ti  sikti  осикта osikta "nail" Tungusic *xosïkta  <> [[seal]] Wandernde Gesellen
+𒍨𒋾𒅁  zik-ti-ip	zikti <> ܛܦܪܐ ṭep̄rā  ظُفْر tip [[top]]
+

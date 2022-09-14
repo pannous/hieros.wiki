@@ -1,8 +1,10 @@
-# chaos  
+# chaos
 
 Dual of [[Maat]]  
 
 𓁣 | (divinity) Seth (god) | ⇔ Chaos  
+𓇋 𓋴 𓆑 𓏏 𓅪  | disorder | as¬order < •bisorder бесorder QED
+𓇋 𓋴 𓆑 𓏏 𓅪  |Isfet | #jsft Josephat ill-fate ? "disorder"
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | #jzft #ı͗zf.t ⇔ intifada اِنْتِفَاضَة intifāḍa ⇔ اِنْتِفَاض intifāḍ, “shaking”  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Injustice, Violence, Chaos ⇔ Seth 𓊃 𓆑 𓏏 Dual of Maat  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | Evil Disharmony Trouble Difficulty ⇔ foreign?  
