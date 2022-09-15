@@ -133,6 +133,15 @@ SUŠ2	|	[[𒉌]]
 
 
 IS3	| 𒀊
+IS IŠ | 𒅖 |  (da-ni-iš
+
+
+    𒁕𒉌𒅖 (da-ni-iš)
+    𒆗𒉌𒅖 (dan-ni-iš)
+    𒁕𒀭𒉌𒅖 (da-an-ni-iš)
+    𒆗 𒎙 (dan-niš)
+
+𒁕𒀭𒉡𒌝 (dannum, “strong, powerful”). 
 
 
 

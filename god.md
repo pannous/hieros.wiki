@@ -1,7 +1,7 @@
 [[𓊹]] 𓄤  the good God (gut & fair)  
 
 𓄟 Moses Messiah @ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN reverse reanalysis
-𓄟 mašḫu "deity" (plural •masani)
+𓄟 mašḫu "deity" (plural •masani) @ Kassite ≈ Guian ethnonym
 
 
 𔖖 #DEUS god  

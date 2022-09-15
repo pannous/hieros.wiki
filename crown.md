@@ -1,5 +1,8 @@
 CROWN ⲭⲗⲟⲙ ⇔ circle  
 
+𓋑 𓋒 𓋓 𓋔 𓋖 𓋘 𓋙 𓋚 𓋛   
+󴘂 󴘃 󴘄 󴘅 󴘆 󴘇 󴘈 󴘉 󴘊 󴘋 󴘌 󴘍 󴘎 󴘏 󴘐 󴘑 󴘒 󴘓 󴘔 󴘕 󴘖 󴘗 󴘘 󴘙 󴘚 󴘛 󴘜 󴘝 󴘞 󴘟 󴘠 󴘡 󴘢 󴘣 󴘤 󴘥 󴘦 󴘧 󴘨 󴘩 󴘪 󴘫 󴘬 󴘭 󴘮 󴘯 󴘰 󴘱 󴘲 󴘳 󴘴 󴘵 󴘶 󴘷 󴘸 󴘹 󴘺 󴘻 󴘼 󴘽 󴘾 󴘿 󴙀 󴙁 󴙂 󴙃 󴙄 󴙅 󴙆 󴙇 󴙈 󴙉 󴙊 󴙋 󴙌 󴙍 
+
 𒆪 KUR ≠ [[𒂉]] DUR ⚠️ [[crown]] ⇔ [[throne]]  
 
 
@@ -22,14 +25,5 @@ CROWN ⲭⲗⲟⲙ ⇔ circle
 𓈖 𓏏 𓋔 | Crown | עֲטָרָה ⁿatará Tora ⇔ attire √trag >  
 Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž  
 
-𓋑  
-𓋒  
-𓋓  
-𓋔  
-𓋖  
-𓋘  
-𓋙  
-𓋚  
-𓋛  
 
 𒀀𒄖 	a-gu  crown, flood, tiara, wall, wave !?  

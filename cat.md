@@ -14,3 +14,6 @@
 </p>  
 
 狐 kitsune “fox”  
+
+
+𓌳 𓄿 𓇋 𓃬 | lion | Mai 

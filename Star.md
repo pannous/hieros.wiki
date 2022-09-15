@@ -1,3 +1,4 @@
+󴁾 󴁿 󴂀 󴂁 󴂂 󴂃 󴂄 󴂅 󴂆 󴂇 󴃯 󴃰 󴃱 󴃲 󴃳 󴃴
 [𓅆](𓅆)  
 [[𓇼]] Sabturn spikes > Saturn, Sabath < [[Sambet]]  
 [[𓇽]] Du’ort dort dwAt **Tot**  

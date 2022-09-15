@@ -1,4 +1,4 @@
-# char  
+# char
 
 charcoal was a main trade item in wood deplored centers, as it carries a much higer energy per weight ratio and can thus be brought much more easily from the periferal.  
 

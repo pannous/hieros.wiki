@@ -2,7 +2,8 @@
 
 Persis (Fars province?) attested in Assyrian sources since the third millennium B.C.E. under the form:
 𒈥𒄩𒅆𒆠 Parhasi 𒁀𒊏𒄴𒋧𒆠 = 𒁀𒊏𒄴𒋳𒆠 Parahšum 'polity east of Elam' 𐎱𐎠𐎼𐎿 Pârsa Fars@Persis/Persia   
-Parahše "Land of the Horses" <> Perseus Pegasus Pferde
+Parahše "Land of the Horses" <> Perseus Pegasus Pferde 𒈥𒄩𒅆𒆠 Barhasi Marhasi Marhashi Marhaši
+
 The antiquity of this polity and connections to Barath make the extended usage of Persia just as warranted as the usage of Elam for Ērān Aryan for Iran and Romans of the Roman Empire. 
 
 The designation of Achaemenid Persians as 'tribe' is about as appropriate as calling the Bush clans takeover of the whitehouse a Texan tribe. Political tribe maybe, but millennia after the establishment of urbanization in Iran neolithic tribalism is not the correct imagery.

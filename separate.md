@@ -18,8 +18,9 @@
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel < ha.safár סָפַר  
 sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎 separte סָפַר safár “count”  
 
-𓊃 𓊪 𓏲 𓈒 𓏥 | fragments | √separate  
-𓊃 𓊪 𓏏 𓊗 | threshing-floor | spat ⇔ √separate > Spreu!  
+𓊃 𓊪 𓏲 𓈒 𓏥 | fragments | √separate
+𓊃 𓊪 𓏏 𓊗 | threshing-floor | 𒈦𒃷 spat <> √separate > Spreu!
+
 
 While the familiar [[part]] root is ubiquitous in Egyptian, separate is much less clear:  
 The 'P' of 'separate' is missing or hidden:  

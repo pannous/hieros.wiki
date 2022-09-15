@@ -11,7 +11,7 @@ ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord o
 𒑐𒋼𒋛 pa.te.si patrons ⇔ 𓉐𓉻 pharaoh  
 𒉺𒋼𒋛𒃻 Patesi <> Puzur in
 
-𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊 𒀴 𒈣𒋾 𒉏𒆠
+𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹 𒂞 𒆠 𒄊 𒀴 𒈣𒋾 𒉏𒆠
 Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam" 
 
 Puzur > 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) 

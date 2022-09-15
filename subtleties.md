@@ -1,4 +1,4 @@
-Egyptians loved subtleties and puns.  
+Egyptians loved confusing subtleties and puns.  
 
 ![](https://user-images.githubusercontent.com/516118/36503030-10d18802-174c-11e8-96db-219ebc69ab35.png)  
 
@@ -7,7 +7,7 @@ Some of the subtleties are purely the result of our ignorance, others are intend
 
 Subtleties can serve in representing two words with very similar meanings but different (sometimes similar) phonetics.  
 
-# Pairs  
+# Pairs
 
 [[𓀀]] ⋍ [[𓀂]]  
 [[𓅨]] 𓅩  Ɣwal/Ɣver swallow  
@@ -51,7 +51,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 𓋭 𓊃  
 𓈇 𓊔 𓊕 𓊖 𓊗  
 
-# Series  
+# Series
 [[𓂂]] [[𓏸]] [[𓋪]] 〇 líng  ring  
 [[𓇷]] [[𓇸]] lune moon  
 [[𓂂]] [[𓏸]] iris [[𓆇]] Eier [[eye]]® 𓂋 𓇳  
@@ -62,7 +62,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 [[𓍊]] [[𓍋]] [[𓍌]] [[𓌐]] [[𓍛]] [[𓉼]] [[𓌃]]  
 [[𓍎]] [[𓍍]] [[𓍏]] [[𓍐]] [[𓋺]]  
 [[𓋽]] [[𓌂]] [[𓇅]] [[𓍙]] [[𓌉]] [[𓎗]] [[𓎘]] [[𓏞]]  
-[[𓌈]] [[𓌉]] 𓌌  
+[[𓌈]] [[𓌉]] 𓌌   
 [[𓌇]] [[𓉻]] [[𓉼]] [[𓇕]] [[𓄥]] [[𓌣]] [[𓍋]] [[𓌢]]  
 [[𓉶]] [[𓉺]] [[𓎨]] pillar palace flute polis pole post  
 [[𓐓]] [[𓐔]]  
@@ -111,7 +111,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 𓆗 𓆘  
 𓆛 𓆟 𓆜 𓆝 𓆞  
 𓆹	 𓆺  
-𓇛 𓇜 𓇟 𓍵 𓍲 𓍱 𓍲 𓎃 𓎄 𓋹  
+𓇛 𓇜 𓇟 𓍵 𓍲 𓍱 𓍲 𓎃 𓎄 𓋹 󴤬 
 𓐪 𓇪 𓐫 𓇩 𓏜  
 [[𓊵]] [[𓏛]] [[𓏝]] [[𓐚]] 𓇿 𓈀 𓏕 𓇾 𓊔 𓏒  
 𓈅 𓈄 𓈆  
@@ -139,7 +139,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 
 Note:  Often there is a resolved extra form with 𓋴  
 
-# Postulated dialectic forms:  
+# Postulated dialectic forms:
 
 𓆙 ⋍ 𓆑 ≠ [[𓆑]] snake schnecke  
 [[𓇋𓇋]] [[𓇌]] [[𓇋]] 𓇋 𓆄𓆄  
@@ -247,7 +247,7 @@ E.g. 𓐠 vs 𓈙 in Darius inscriptions.
 Often these carry similar sounds / meanings, despite their temporal distance.  
 
 
-# Ablauts, Umlauts  
+# Ablauts, Umlauts
 It is possible that some of the ligatures represented Ablauts: change of vowels to change cases or semantics:  
 
 [[𓈘]] [[𓈐]] rod road रोड roḍ river ὁδός hodós (corruption when?)  

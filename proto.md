@@ -1,16 +1,16 @@
-# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”  
+# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore vor for [[pro]] [[𓉐]] 𓂋  
 ⇔ πρό pró pre- be“fore” vor ⇔ pro : für for per par [[para]]  
 
-
+𓌡 𓈙 𓐟 𒀸 aš  
 
 [[𓃾]] al'pha®  
 
 𓃀 [[bu]]rat ⲣⲁⲧ ⲫⲁⲧ [[ⲣ]] p/ro  
 
-# pronto  
+# pronto
 𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed  
 
 𒁍𒌅 	pu-tu “front”  

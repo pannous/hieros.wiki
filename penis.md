@@ -2,8 +2,7 @@
 [[𓂺]] Sperma semen essence  
 𔑰 de donkey < 𔑯𔑱𔑲 te tête ⇔ dick  
 
-
-[𓂹](𓂹) Ständer  
+[𓂹](𓂹) Ständer 󳢈 󳢉 󳡫 󳟼 󳟽 󳟾 󳟿 󳛦 󳛧 󳛨 󳛩
 [[𓁤]]  
 
 𒇷𒄫𒌅 	li-piš-tu le “Pisser” penis  

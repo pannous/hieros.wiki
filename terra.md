@@ -1,4 +1,4 @@
-[𓇾](𓇾)  
+[𓇾](𓇾) 󴌅 𔓤 
 
 𒁺𒊒 	du-ru  
 𒁺𒊒 	rampart, (city) wall, pitch  ⇔  door ?  

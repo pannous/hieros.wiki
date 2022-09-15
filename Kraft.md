@@ -1,4 +1,4 @@
-# Kraft  
+# Kraft
 
 𓐍 𓊪 𓈙 𓄗 Kraft ( strength, power, strong arm, foreleg, thigh, arm ) ⋆Carpus  [[𓂡]] [[𓂝]]  ⇔ [[grab]]  
 
@@ -8,6 +8,8 @@
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | al-ʾakbar < كَبِير kabīr כַּבִּיר  
 
 𓐍 𓂋 𓊪 𓂥 𓄣 𓏤 | having authority | ← [[grab]] controll crown  
+
+1. 𓆣 **Käfer** 𓐍 𓊪 𓂋 𓂋 𓆣 #k-ph-r-r Körper Kraft craft creation
 
 𓂧 𓄿 𓇋  χειρόομαι kheiróo[mai](make) (subdue)  
 𓂧 𓄿 𓇋 𓂋 𓌗 𓀜  կառավարել kaṙavarel (control)  ⇔ κρατέω kratéō √[[car]]  

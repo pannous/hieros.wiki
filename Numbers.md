@@ -147,6 +147,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 3 dre³ 𓎛 > docht/hair > Hr/Ḫ  
 3 terrassen [𓇾](𓇾) Drei Länder [𓈉](𓈉) tre thre 𓈄𓌙𓌚 vs 单 Mithraim  
 3 tallassan ⲑⲁⲗⲁⲥⲥⲁ  [𓈗](𓈗) 'tall-ocean'  TH-L-TH 𐎘𐎍𐎘  
+3/4/5  󴇶 󴇷 󴇸 󴇹 󴇺 󴇻 󴇼 󴇽 󴇾 󴇿 󴈀 󴈁 󴈂 󴈃 󴈄 󴈅 
 4 vither 𓇋𓆑𓂧  'jfdt'  vither vier ! +++ ftetra  四 sì.tr  
 4 feaThD	𓇋𓆑𓂧		fourth  
 4 fodu 𓆑𓂧𓅱  ЧⲦⲞⲞⲨ  Qvatour  𓆑𓂧𓅱 fdw kvetur four  
@@ -206,7 +207,8 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 10000 𓆓𓃀𓂝𓂭  Dba tba@copt Tva tau? egal  
 10000 ešer-līmi @ Akkad xiliami@Gr/Ro  exa-līmi   LTR!!  
 10000 𒍽 LAK horses ʰešer-līmi @ Akkad 
-1000000 līm @ Akkad ⇔ MiLlioM   εκα-τομ-μύριο myrio millio million@Beja!  
+100xxx 𓆼 󳾵 󳾶 󳾷 󳾸 󳾹 󳾺 󳾻 󳾼 󳾽 󳾾 󳾿 󳿀 󳿁 󳿂 󳿃 󳿄 󳿅 󳿆 󳿇 󳿈 󳿉 󳿊 𓇓 𓍱 𓍶 sh ç ć č cent 𓏲 100/1000
+1000000 līm @ Akkad ⇔ MiLlioM   εκα-τομ-μύριο myriad millio million@Beja!  
 𐋠 	𐋡 	𐋢 	𐋣 	𐋤 	𐋥 	𐋦 	𐋧 	𐋨 	𐋩  
 
 ٠ Sifr  صفر 0 zifro zero  

@@ -1,4 +1,4 @@
-# dorn ⇔ corner ⇔ [[horn]]  
+# dorn ⇔ corner ⇔ [[horn]]
 
 [[𓇮]] [[𓆰]]  
 

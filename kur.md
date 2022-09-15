@@ -1,6 +1,4 @@
-𒆳 KUR international mega root cluster of urbanization (and Egyptian variants)  
-
-It was of outmost importance to Indo-**Ger**manic pioneers.  
+𒆳 KUR international mega root cluster of urbanization cairns 
 
 [[𓊖]] √QVRbt⁴ ⊕  < G-B-R كبير баир bayır 🏔 > G-R-B-ᵀ [𓅨](𓅨) > ᶜorbit 𖥕 [[𓇽]]  
 [[𓐍]]𓇳𓇶 [KARAD](Kurd) Kreis car عربية circle  
@@ -43,6 +41,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓊎](𓊎) cairn of grain 𓇤 𓊎 ksar قَصْر qaṣr granary / village  
 [[𓊎]] 𒅗𒊑𒋾𒇷  ka-re ti-li grain tell  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns 𒄥𒊒𒉡   gur-ru-nu   heap, pile  
+[[𓈎]] cairn گرد gird 𓈎𓄿𓄿𓀠 го́рка górka урэкэн kukkula גִּבְעָה givᵍá 𐎂𐎁𐎓 gbʿ colle > Hügel 丘 おか oka "hill" 𐌷𐌻𐌰𐌹𐌽𐌴 
 [[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 [[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz [[EARTH]] ⇔ [[half]]  𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ acre  Ἕρση Hérsē "dew"  
 [𓊖](𓊖) KAR = city כַּרְכָּא karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  

@@ -1,4 +1,4 @@
-# sapiens  
+# sapiens
 
 [[𒇴]] ešēbu; uššubu  
 𓋴 𓃀 𓇼 𓄿 𓀜 “teaching, learning” ⲥⲁⲃⲟ ⲥⲃⲱ ‘learn’ ⇔  𓋴 𓂋 𓐍 𓏜  

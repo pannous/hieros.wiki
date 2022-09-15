@@ -2,6 +2,7 @@
 [[𓇿]] 𓏝 𓇾 𓊵 𓊔 𓈇  
 [[𔓤]] /takam/ #terra 𓇾 "land" 𒋾𒄿𒀀𒄠𒈪𒅖  /tiᶜyammis/ earth *dʰéǵʰōm. [[𒄿]]  
 [𓁐](𓁐) TA Thea goddess  
+
 [[𒋫]]   TA  
 [[𒋖]] TA  
 [[𒋬]]   TA*  

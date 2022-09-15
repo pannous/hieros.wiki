@@ -1,5 +1,7 @@
 # 𓅐 𓄿 𓅀 𓅒 𓅂 tyw® 𓏏 𓂋 𓏯 طير ṭīr Tier tuer
 
+𓅐 𓄿 𓅀 𓅒 󳵒 󳵓 󳵔 󳵕 󳳑 󳳒 󳳓 󳳔 󳳕 󳳖 󳳗 󳳘 󳳙 󳳚 󳳛 󳳜 󳳝 󳳞 󳳟 󳳠 󳳡 󳳢 󳳣 󳳤 󳳥 󳳦 󳳧 󳳨
+
 𓄿 eagle < 𓅀 αἰγυπιός aigupiós <  γύψ gúps 𓅐  
 Aelian describes the aegypius as "halfway between a vulture (gyps) and an eagle".  
 𓄿 Egyptian “vulture” Aegypius Accipitridae αἰγυπιός aigupiós “vulture” bearded vulture Gypaetus barbatus ?  

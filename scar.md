@@ -1,4 +1,4 @@
-# scar  
+# scar
 
 Excessive PIE root *(s)ker “to cut” carve scar scrap scrape  
 Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus “ curve ”.  
@@ -17,6 +17,11 @@ scrape > [[carve]] Kerbe PIE *gerbʰ- ⇔ [[craft]] engrave
 
 𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | PIE *(s)ker “to cut” Scharte scratch  
 𓋴 𓂓 𓄿 𓍁 𓂝 | cultivate, plough | charrue +++ scar-plough  (𓍁=prui:fruit) ⇔ garden  
+
+𓋴 𓈎 𓂋 𓌇 | work (metal), set up (stairway) | ?? <<
+𓋴 𓈎 𓂋 𓌪 𓂝 | step out (of feet in dance) | (to) square (dance)
+𓋴 𓈎 𓐓 𓌇 | knead (dough), get rid of (something), offer, present | 
+𓋴 𓈎 𓐓 𓌇 | step out (of feet in dance), work (metal), set up (stairway) | 
 
 𓈙 𓎡 𓂋 𓇋 𓇋 𓆭 𓀀 | coiffeur |  
 𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur |  
