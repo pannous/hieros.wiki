@@ -1,5 +1,9 @@
 [𓀟](𓀟)  
 
+ϭⲟϫⲓ 	 	run
+ϫⲓⲛϭⲟϫⲓ 	running ( [[gerund]] ) 
+ⲙⲁⲛϭⲟϫⲓ 	 m. place of running ( [[gerund]] )
+ⲣⲉϥϭⲟϫⲓ 	 m. runner, pursuer, dispeller
 
 
 𒆷𒊓𒈬 	ra-sa-mu rasen ⇔ reisen  

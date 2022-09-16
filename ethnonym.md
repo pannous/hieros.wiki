@@ -4,6 +4,7 @@ See [[name]]s
 
 𒂞	EREN Aryan > Iran / [[Elam]]  
 
+󳃶 󳃷 󳃸
 
 𓀘 Heros Hieros < [[Gero]]… :  
 𓀀 argaz  > aryaz@Tarifit (man) amdan [[Adam]] afgan  

@@ -26,6 +26,7 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 𓐍 𓈖 𓀔 𓀀 Kind < 𓈖 𓐍 𓈖 𓀔 𓀀 Nachkommen ⲛⲉⳕϫⲉ Ahnen-Kind (child) maanak child-rich  
 𓐍 𓈖 𓀔 𓀀 [[Kin]](der) 𓌢 ⲥⲟⲛ ⇔ crann [[𓌢]] brataí Brut  
 𓐍 𓈖 𓏌 𓅱 𓀔 Kinneren Kinder ⇔ 𓈖 𓐍 𓈖 𓀔 youth ⇔ [[necro]] next newcommers?  
+𓈳  Am-Khent <> Kind  Per-Bastet (Bubastis) <> puer, Bube, Goddess Bastet
 𓎛 𓉻 𓂝 𓄿 𓀔 𓀀 𓏥 Hxaai𓀔 child[ren](ren)𓀀𓏥  
 𓎛 𓉼 𓂝 𓅱 𓀔 𓀀 children;  
 𓎛 𓉼 [𓄿](𓄿) [𓅁](𓅁) children;charδair -gar/-lair ⇔ tod-ler  

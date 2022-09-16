@@ -1,6 +1,7 @@
 [[𓃗]] Pegasus 𓊃𓊃𓅓 'ass-mare  
 [[𓃗]] mare mère ♀  
 [[𓃘]] mule male ♂  马驴 mǎlu 牡骡 mǔluó  
+󳈑 󳥺 𓌝   quadriga > 󳥎 troika > 󳈐 team > 󳈏 ass
 
 [[𒍽]] ḪUŠ ⋍ horse in lakpilan 𒍽𒉿𒆷𒀭 lak-pi-la-an	horse (equine)  
 

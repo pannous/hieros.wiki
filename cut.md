@@ -1,5 +1,7 @@
 ## CUT ⇔ [[CHOP]] ϣⲱⲡ
 
+𓌪 ⋍ [[𓌫]] 𓌨 katá <> 󴜧 󴜨 󴜩 󴜪 󴜫 󴜬 󴜭 cut, knife, grind
+
 𓍬 *(s)ker “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]] caedō “I cut, hew”  
 
 kuwarti, karsti @ Luwian
@@ -20,6 +22,7 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 # (under)cut ⇔ reduce (lower) :
 𓌨𓂋 ϧⲁⲧⲁⲣ⳼ katar κατά katá κάτω káto cata- (ϧ Khai) ʱunder, downwards  
 𓌨𓂋 ϧⲁⲧⲁⲣ⳼ ϧⲁ- ϧⲁⲣⲟ⳼ hinter ᵏunder [[𓌨]] care ⇔ [[ante]]  
+
 
 
 𒆧𒈬 	kis-mu kismu kesim@Turk cięcieᵐ “cutting”  

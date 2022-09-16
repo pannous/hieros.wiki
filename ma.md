@@ -8,7 +8,7 @@
 [[𓏠]] men  
 [[𔒅]] ma ⋍ 𔒄 ma = 𔒃 MA 𔘅 ma2?  
 [[𔖶]] male man 𔖭 mono 𔖮 MINUS 𔗄 mille 𔗘 𔖻 mi 𔑿 mu 𔑾𔒀𔒁  
-
+𓉧 ⲙⲁⲛ- 𓅓 gerund locative, mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
 
 
 𔖻 𔑺:𔑾 𔑻:𔑿 𔓴:𔗾 𔔱:𔕄 𔖚:𔖛(oMEGA 𔖙)  
@@ -434,3 +434,5 @@ which led to latin reading:
 ⲙⲉⲧϫⲱⲣⲓ 	 f. strength, prowess,feat  
 ⲙⲉⲧⲣⲉϥϯⲟⲩⲃⲉ 	 f. oppo-sition  
 ⲙⲉⲧⲣⲉϥϯ 	 f. generosity, charity  
+
+𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind

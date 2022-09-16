@@ -11,6 +11,9 @@
 
 1. 𓆣 **Käfer** 𓐍 𓊪 𓂋 𓂋 𓆣 #k-ph-r-r Körper Kraft craft creation
 
+𓐍𓆑𓅱 Khafra Khufu=Cheops Suphis Chnoubos dedicated to the god Khnum 𓃝 𓄅 Khnum 𓋉 khem 
+𓐍𓆑𓅱 Khufu® <> Kraft creation and growth
+
 𓂧 𓄿 𓇋  χειρόομαι kheiróo[mai](make) (subdue)  
 𓂧 𓄿 𓇋 𓂋 𓌗 𓀜  կառավարել kaṙavarel (control)  ⇔ κρατέω kratéō √[[car]]  
 

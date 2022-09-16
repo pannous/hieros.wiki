@@ -17,6 +17,10 @@ duce = dictate, talk, lead, command (seduce)
 
 𐍄𐌹𐌿𐌷𐌰𐌽 ziehen “lead” take  
 
+𓊹𓊹𓊹 Dryhten "Lord" From Proto-Germanic *druhtinaz. Cognate with Old Frisian drochten, Old Saxon drohtin, Old High German truhtin, Old Norse dróttinn. *druhtiz band of troop, "director" drag duce ≠ *dʰrewgʰ Trug
+
+𓅝 𓏏 𓏮 𓀭 | Thoth | ḏḥwt Drihten = "God" @ Anglo-Saxon 995
+
 𐌰𐌹𐍂𐌶𐌾𐌰𐌽	aιrzɕen	aιrshe	⋍urge	delude,mislead  
 𐌱𐌹𐌳𐌾𐌰𐌽	bedɕen	de	bitten, beg < plead, pledge	request,ask,pray,beg  
 𐌱𐌹𐍄𐌹𐌿𐌷𐌰𐌽	betιuḫen	tιuḫe	beziehen (Länder…) ⋍through?	traverse,move,through,go,about,lead,around,take,along,through  

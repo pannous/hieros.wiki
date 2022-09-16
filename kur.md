@@ -34,7 +34,8 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [[𓀙]] [Karian](Ger) 𓍿 𓂋 𓀀 𓁐 𓏥 < [Kurtan](Goth) [[𒂟]] > Geros >  𓎛 𓂝 𓄻 𓃒 Hieros > [[Hero]]'s [[ethnonym]]s  
 [𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير [[𓅆]]  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR [[𓈉]] ≠ 𓈊 山  
-[𓈊](𓈊) cird [[𒆳]] 𐘿 ⛼ 山 三 [3](3) vs [4](4) 𓊖 𐘾 quart 四 sìr  *hrids  
+[𓈊](𓈊) cird [[𒆳]] 𓐍 𓆼 crk 𐘿 ⛼ 山 三 [3](3) vs [4](4) 𓊖 𐘾 quart 四 sìr  *hrids  
+[[𓈉]] coast #ḫst 𓐍 𓆼 𓋴 𓏏 𓈉 Kirgistan [[𒆳]] KUR-šat Karst
 [𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí 𐎙𐎗 ġr сан սար sɑɾ cerro ܛܘܪܐ kĩrĩma…)  
 [𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
 𓈉 [[curve]]s 𓈎 𓃀 𓄲 𓏛 ق و س q-w-s [[𓆙]] kurbent 𓐍  curve Kurven ⇔ [[kur]][[bend]]/[[wind]]  

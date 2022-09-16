@@ -14,6 +14,7 @@
 𓋁 𓃀 𓏏 𓊡     the east wind  
 𓋁 𓊡 𓏏 | the east wind | le Vente @ [[Levante]]  
 
+𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God <> 𓆄 𓅱 𓇳 sun [[Salam]] 
 
 𒅒 wind rose ⇔  
 𒅎 ᵡINM ἄνεμος ánemos “wind, breeze”  

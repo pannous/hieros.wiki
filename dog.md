@@ -1,4 +1,12 @@
-[𓃡](𓃡)  
+[𓃡](𓃡) 󳢳 󳢴 󳢵 󳢶 󳢷 󳢸 󳢹 󳢺 󳢻 󳢼 󳢽 󳢾 󳢿 󳣀 󳣁 󳣂 󳣃 󳣄 󳣅 󳣆 󳣇 󳣈 󳣉 󳣊
+󳬉 󳬊 󳬋 󳬌 󳬍 󳬎 󳬏 󳬐 󳬑 󳬒 󳬓 󳬔 󳬕 󳬖 󳬗 󳬘 󳬙 󳬚 󳬛 󳬜 󳬝 󳬞 󳬟 󳬠 󳬡 󳬢 󳬣 󳬤 󳬥 󳬦 󳬧
+
+󳒅 󳒆 󳒇 󳒈 󳒉 󳒊 󳒋 󳒌 󳒍 󳒎 󳒏 󳒐 󳒑 󳒒 󳒓 󳒔 󳒕 󳒖 󳒗 󳒘 󳒙 󳒚 󳒛 󳒜 󳒝 󳒞 󳒟 󳒠 Anubis
+
+󳈌 󳈍 󳈎
+
+NU17	[[𓉈]]	seventeenth nome 𓉈 Input Inpu (Anpu), God Anubis! 	Saka (Cynopolis) 	El Qais 	
+
 
 [[𒌨]]𒌆 HuTu ⋍ Hund  
 [[𒌨]]𒌆 TÚG ⋍ dog 𓃡  

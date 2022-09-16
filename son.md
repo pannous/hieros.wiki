@@ -3,8 +3,9 @@ son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son
 
 [[𒌉]] DUMU 𓌢 twidomu tideimi- (a son) @ Luwian  
 
+󳈤
 
-𓅭𓇳 sœur 𒈬𒊒 seḫ-ru swésōr Geschwist  
+𓅭 𓇳 sœur 𒈬𒊒 seḫ-ru swésōr Geschwist  
 𓅭𓇳 son ⋍ sun  
 𓅬 𓅭 Ganter *GentiRa 𓅭𓇳  
 𓅬 𓅭 gentil “high-born, noble” genese genesis  

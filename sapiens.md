@@ -21,3 +21,5 @@
 𒄿𒄀𒃲𒇻 	wisdom, wise man  
 
 𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 Zaya / zaba / manya “know” @ Bantu  
+
+𓅞 Ⲑⲱⲟⲩⲧ <> •zort <> sapiens

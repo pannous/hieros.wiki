@@ -1,4 +1,4 @@
-# script ⇔ [[scrit]] [[writ]] scratch scrape  
+# script ⇔ [[scrit]] [[writ]] scratch scrape
 
 𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker- ‘cut’  
 
@@ -12,6 +12,7 @@ The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?
 𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” 𐀇𐁇𐀨 di-pte-ra  διψάρα dipsára  
 𓅷 𓅱 𓍼 | book | पुस्तक pustaka <  𐎱𐎺𐎿𐎫𐎠 pavastā पवस्त pavasta  
 
+𓆓 𓎛 𓅱 𓏏 𓏮 𓀭 | Thoth | •Scrwty God of script, wisdom …
 
 𓋴 𓄲 𓂋 | Abschrift | scrit [[super]]  
 𓋴 𓃀 𓇼 | scolars | script? speculators sophists specialist √spectate [[sophie]] speaking speech ⇔ savoir savant  

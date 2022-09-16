@@ -11,15 +11,15 @@ Coudée-turin Lineal (ruler)
 
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | number, counting, numbering, each, every, every time that | quantity ⇔ count quand 𓐍 𓆑 𓏏 [[time]]  
 
-[𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
+[𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [[𓅱]] [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
 [𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count, [com](CON)pute[𓅯](𓅯)  
 
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | tanga @ Bantu  
 
-[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱)  Numero = lumero @ Aragonese  
-[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Numbirds နံပါတ် nampat  
-[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شماره šomâre 数目 shùmù szám ∑ [sum](CON) संख्या saṃkhyā сан san  
-[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[𓅱](𓅱) Sumero شنبه [šambe](sambet) december  
+[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[[𓅱]]  Numero = lumero @ Aragonese  
+[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[[𓅱]] Numbirds နံပါတ် nampat  
+[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[[𓅱]] Sumero شماره šomâre 数目 shùmù szám ∑ [sum](CON) संख्या saṃkhyā сан san  
+[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[[𓅱]] Sumero شنبه [šambe](sambet) december  
 [𓍿](𓍿)[𓈖](𓈖) Zahl թիւ Teil tʿiw  
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < ha.safár סָפַר < 𐎒𐎔𐎗 spr  ++++ ⇔ Ziffer spare super sprech …? <<<  
 
@@ -44,16 +44,16 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 [[𓂋]] part fraction remainder 𓂋 𓏠 𓈖 𓂢 𓈇 [[side]], [[half]] [[𓐛]]  
 [[0]] none [𓂜](𓂜)𓈖  nile nulla 𓄤𓈖𓆑𓂋 normal null  
 0 [[zero]] 𓊃𓊪[𓊗](𓊗) Ziffero 𓇳 sara星期日 xīngqīrì  
-1 wa'  [𓅱](𓅱)[𓂝](𓂝) uno [[𓏤]] ⲟⲩⲁ uoaⁿ ⇔ [[ego]]ⁿ [[ⲟ]] [[ⲩ]][[ⲁ]] first  
-2 tvi [𓍘](𓍘)[𓇋](𓇋) = 𓏮 ⋍ [𓈇](𓈇) = tawin [[𓌢]]𓈖𓏮 twinᵗʳ 𓌢𓈖𓏮 ⲥⲛⲁⲩ secondⲩ שני shnai zwei  
+1 wa'  [[𓅱]][𓂝](𓂝) uno [[𓏤]] ⲟⲩⲁ uoaⁿ ⇔ [[ego]]ⁿ [[ⲟ]] [[ⲩ]][[ⲁ]] first  
+2 tvi [𓍘](𓍘)[[𓇋]] = 𓏮 ⋍ [𓈇](𓈇) = tawin [[𓌢]]𓈖𓏮 twinᵗʳ 𓌢𓈖𓏮 ⲥⲛⲁⲩ secondⲩ שני shnai zwei  
 3 cird [𓐍](𓐍)[𓏏](𓏏) ⲅϯ thirdh 𐎘𐎍𐎘 shams ϣⲟⲙⲛ̄ⲧ 山𓈉 some/amount  
-4 ƒeaThDur  [𓇋](𓇋)[𓆑](𓆑)[𓂧](𓂧) ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [𓊖](𓊖)𓏴  
+4 ƒeaThDur  [[𓇋]][[𓆑]][𓂧](𓂧) ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [𓊖](𓊖)𓏴  
 5 phntiu? [𓏆](𓏆)[𓈖](𓈖)[𓏏](𓏏) qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab [[ϯ]]ⲟⲩ  𓎼𓈖𓄡𓏏𓇼  
 5 (pen)ⲧⲓⲟⲩ 𓏏𓅱𓂻 tʊŋŋa 𒌅𒆪 *tu-ku punj ~ tunj 
-6 sis	[𓋴](𓋴)[𓇋](𓇋)[𓋴](𓋴) ⲥⲟ[[ⲉ]]	ⲥⲟⲟ[[ⲩ]] cooyg@[coptic](coptic)		greek:shexa	 𒐋 šeššet@Akkad  seta@Arab  
-7 sevHwn [𓋴](𓋴)[𓆑](𓆑)[𓎛](𓎛)[𓅱](𓅱)	 ϣⲁϣϥⲉ svᵗšve 	greek:sebta?	七 qība seba@Arab  ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥  sephthen: sebt/cept 𓁶  
-8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة ṯamāniya ṯ⋍f! 'samānā@Akkad  
-9 Poseidonon? [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓) #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
+6 sis	[[𓋴]][[𓇋]][[𓋴]] ⲥⲟ[[ⲉ]]	ⲥⲟⲟ[[ⲩ]] cooyg@[coptic](coptic)		greek:shexa	 𒐋 šeššet@Akkad  seta@Arab  
+7 sevHwn [[𓋴]][[𓆑]][[𓎛]][[𓅱]]	 ϣⲁϣϥⲉ svᵗšve 	greek:sebta? 七 qība seba@Arab ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 sephthen: sebt/cept 𓁶  
+8 ach.many [[𓎛]][𓏠](𓏠)[𓈖](𓈖)[[𓅱]] < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة ṯamāniya ṯ⋍f! 'samānā@Akkad  
+9 Poseidonon? [𓊪](𓊪)[[𓋴]][𓆓](𓆓) #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
 10 µTen [[ⲓ]] 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 ⲙⲏⲧ 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent [𓏏](𓏏) ten [𒌋](Akkadian) "DON" dah@persi ma.dan მეათე 1/10  
 20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
 60 sisin ⲥ[[ⲉ]] ⲝ  
@@ -63,6 +63,32 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 10,000  𓆓𓃀𓂝𓂭  Dba ⲧⲃⲁ (tba) ⇔ [[top]] Tauᵇsend  
 1,000,000 ϩⲁϩ hah hoch 𓎛𓄿[[𓁨]] [Ḥ3](https://en.wikipedia.org/wiki/Ha_(mythology))  "many" million ⇔ milan 𓀠 [Ḥeḥ](https://en.wikipedia.org/w/index.php?title=Hauhet)  
 ![](https://de.wikipedia.org/w/extensions/wikihiero/img/hiero_R12.png?03a57)  
+
+
+The number eight is of special interest as it preserves a Neolithic counting scheme centered around ablauts of "[[moon]]"/"[[manu]]" ,  see [[man]]
+
+counting rhymes. In Denmark:
+
+Ene, mene, ming, mang,
+Kling klang,
+Osse bosse bakke disse,
+Eje, veje, vaek.
+
+And in Zimbabwe:
+
+Eena, meena, ming, mong,
+Ting, tay, tong,
+Ooza, vooza, voka, tooza,
+Vis, vos, vay.
+
+https://maximumeffort.substack.com/p/a-brief-history-of-dik
+
+
+
+1 - adnako 2 - dvako 3 - trako 4 - četvergo 5 - págo 6 - lágo 7 - ičman 8 - čičman
+
+
+
 
 0 none [𓂜](𓂜)𓈖  
 0 null nile 𓂜[𓈖](𓈖)  
@@ -177,16 +203,21 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 7 Toth s'Ibis 𓅞		Thoth=Thepth? 𓇼𓏮 5+2 = 6+1=si+en=7  1/7=𓊏S'Pn sieben,span  
 7 seitsemän साथ𓊃 Zusammen ⇔ semaine sambe  
 7 sep 𓊏 𓊪 𓇹  šzep ϣⲟⲡ šop (1/7ᵗʰ)  
+8 𓋴|𓋴 čičman 6 + 2 / •crcman 3 + 5 (khamsa 𔑂 )
+8 𓎛𓏠𓈖𓅱 čičman! vs ičman “7”
+8 𓎛𓏠𓈖𓅱 अष्टम aṣṭamaⁿ
+8 oshamana 𓎛𓏠𓈖𓅱 #Hmnw Akkadian 'samānā shamanu tmanya ثَمَانِيَة ṯamāniya 8-menno vs 7 , 3
 8 oshn 𓍵?	𓋴|𓋴? 	greek:oxta  
 8 Ogdoad	𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓇋𓇋𓅱𓀭𓏪 	8 Gods vs En'Nead 9 Gods  
-8 oshamana #Hmnw ! 𓎛𓏠𓈖𓅱? 	Akkadian 'samānā shamanu tmanya  8-menno @ coptic  minor? vs  3 𓇡 Samen 'EŠ'𓐍𓂸𓏏 vs 7  
 8 Acha.many [[𓎛]]𓏠𓈖𓅱 𓎛⋍8  
 8 Has'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 𓃹𓏌𓊖 + 𓏠𓈖𓂝[𓊖]  Ḫmnw : Ashmunein الأشمونين Ϣⲙⲟⲩⲛⲉⲓⲛ   ÀŠ (6) 𒐋+ MIN(2)𒋰𒈫 sASH  
+8 dos'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 2 * 4 𔖻 miᵒⁿ 𔗘 miᵒⁿ mune,mínei @Bantu mẹrin@Niger "four" 
 8 hast.emen  acht.iemen @PERS  
 8 kahdeksan 2-10  yhdeksän = 1-10  vs seitsemän साथ𓊃 = 7 + 1? ≠ 𓋴𓏠𓈖 8  
-9 kadesh=neu/neun: 𓇷𓏏𓀭𓏥 Ennead (9 gods) 𓇷𓈖 new moon  
+8 восьмой ⋍ bosmony ϣⲙⲟⲩⲛ vs 9 𓊪𓋴𓆓 :
 9 #psD(w) 𓊪𓋴𓆓 Poseidon? ψ coptic ⲮⲒⲤ fish = 𓈖 naun <=> neun … a strech, but *postulated* in [paper](http://www.academia.edu/16403755/Phoenician_origins_of_numerals)  
 9 #psD(w) 𓊪𓋴𓆓 phthiδ phthis𓆑snake ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra sHindra  𓊽𐤎  
+9 kadesh=neu/neun: 𓇷𓏏𓀭𓏥 Ennead (9 gods) 𓇷𓈖 new moon  
 9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu 9 Ennead(9-Gods greekƒ!) ⇔ pvasser: duan 2x5 𓇽 = 10 ? 𓇷 Anubis? ⇔  
 9 yhdeksän = 1-10  
 9 དགུ dgu ⵜⵥⴰ tisʿa = 10-1 ⋍ 𑁣 = 90 (nein-ten;) negen++ 九 kiú [kur](kur) kilenc 10-1  
@@ -238,7 +269,7 @@ Extra:
 Add An 𒀭 * multi *** 𒀯  
 Half 𒄬/2 Demi  𒈹 MathemaTheia  
 Plus ++ 𒉺 polys phyle viele  
-Reziprok 𓂋=1/x   𓂋/[𓎛](𓎛) 1/∞  
+Reziprok 𓂋=1/x   𓂋/[[𓎛]] 1/∞  
 
 There once was a 'number' pre-/-suffix similar to nmn min 𓅱 [𓏠](𓏠)𓈖 as still preserved in [8](8) in persian, russian and semitic languages. Also still common as a plural marker -men -en 门 [門] mén which may be related to the portals of cities [𓊖](𓊖) and to *[Menge](Menge)*  𓏠  𓈖  𓏴  𓏌 (measurement). See much, manche, many @Gothic …  
 
@@ -282,9 +313,9 @@ The transmission of these numbers was amplified via [Phoenicians](https://www.ac
 
 cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ quandoƒ ⇨  
 
-[𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
+[𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [[𓅱]] [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
 [𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count  
-[𓅯](𓅯) [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) qwn.nu.un.ter / [𓏌](𓏌) [𓅱](𓅱) [𓏜](𓏜) nu.mw.ba ?  
+[𓅯](𓅯) [𓏌](𓏌) [[𓅱]] [𓏜](𓏜) qwn.nu.un.ter / [𓏌](𓏌) [[𓅱]] [𓏜](𓏜) nu.mw.ba ?  
 𓎛 𓋴 𓃀 𓏴 fracture, fraction, [Count](https://en.m.wiktionary.org/wiki/حسب#Arabic), recon, think, break down  
 𓎛 𓋴 𓃀 𓏴 > hisz(p) credit cost:  
 𓎛 𓋴 𓃀 𓏴 > χρέωση chréosi charge חיוב khiuv  
@@ -327,7 +358,7 @@ Enigma :
 6   ⲋ   ⲋϯ  sit  
 7   ⲍ   ⲍϯ  zept  
 8   ⲏ   ⲏϯ  huit  
-9   ⲑ   ⲑϯ  [[𓇸]]! …  ⇔ ⲯⲓⲧⲉ [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓) #psD(w)  
+9   ⲑ   ⲑϯ  [[𓇸]]! …  ⇔ ⲯⲓⲧⲉ [𓊪](𓊪)[[𓋴]][𓆓](𓆓) #psD(w)  
 10      ⲓ   ⲓϯ  zaint  
 
 [𓇑](𓇑)[[𓇓]][[𓇔]] naTUR (uNa.Two.Ri) 1  

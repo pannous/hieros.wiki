@@ -87,3 +87,6 @@ In Arabic, bahrayn is the dual form of bahr ("sea")
 𓉿 ~ 𓈐 track *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
 𓉻 𓂝 𓈐 | dort | here, there, yonder | 𓉻 dart
 𓉻 𓂝 𓉿 | door | 鬥門 dòumen [[dual]]
+
+𓈋 𓃒 in
+NL7	[[𓈦]]	nome six, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱𓏏𓊖 #ḫꜣswwt (Xois) Ξόης Ξόις سخا Sakha •ksont Buto 𓃒 

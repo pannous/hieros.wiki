@@ -1,5 +1,10 @@
 𓏠  
 
+𓉧 mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
+𓉧 ⲙⲁⲛ- 𓅓 gerund locative, e.g. monastry
+𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind
+
+
 [[𓅱]] [[𓀀]] mon mine mein  
 
 [𓋉](𓋉) 𓊃 sym+[[mend]] = zusammen  
@@ -19,6 +24,6 @@
 𒈨𒁲𒇻 	me-de-lu  
 𒈨𒁲𒇻 	bar, bolt  
 
-# [[manner]]  
+# [[manner]]
 
 𒁍𒉡 	bu-nu | appearance, face | φαινό in phenomena φαινόμενον phenomenon  

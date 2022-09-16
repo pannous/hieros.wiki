@@ -1,6 +1,8 @@
 [𓊝](𓊝) [[𓊞]] [𓊛](𓊛) [𓊜](𓊜) [𓊠](𓊠) [[𓏝]]? [[𓊡]][𓅱](𓅱)  
 SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at  
 
+𓈙 𓊃 𓊪 𓊏 | carry, wear (dress!!) | ship φορέ 𓊪 𓊏 four 4
+
 𓋴 𓍋 𓃀 𓏛 𓀜 | © cross (water) | SHIP  
 
 𓋴 𓃀 𓇼 𓏤  [starboard](side) @ [[ship]]  
@@ -12,7 +14,7 @@ SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at
 𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper?  
 𒂊𒈜𒁍 	boat, ship @Aleppo?  
 
-𓊪 𓈖 𓏏 | (seagoing) ship | phønit / ⇔ سفينة sphynea ⇔ shipphointea !! / sawdust C /  
+𓊪 𓈖 𓏏 | (seagoing) ship | phønit / ⇔ سفينة sphynea ⇔ shipphointea !
 
 [[𒈠]] MA® [[𓈗]] marine =>  
 𒄑𒈠 ship 𓏮 𓏮 𓏮 𓏮 𓌵 𓊠 𓊝  

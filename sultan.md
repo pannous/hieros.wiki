@@ -3,6 +3,10 @@
 𓇓 𓏏 	ⲟⲩⲣⲟ  shouros    ♂  
 𓇓 𓈞 𓏏 ⲟⲩⲣⲱ shouriš(a) ♀  
 
+
+𓇓𓆤 “shubit” king's title <> 𓅭𓅭𓆤𓆤𓏏𓀭 the royal twins  <> 𓅒 nebty 
+
+
 [𓇓](𓇓)𓏏 sultan => [[zar]]tan  
 
 𓇓 𓏏 𓈖 “nesut“ honorary permutation  

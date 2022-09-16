@@ -1,4 +1,6 @@
-𓊠 𓂝 𓏏 [[𓆛]] cod-fish  
+𓊠 𓂝 𓏏 [[𓆛]] cod fish  
+
+𓆛 cod vs 󳺢 carp 𓈰 #Kha
 
 𒄩 KU₆ 𒆒 kad4 𒄫 «[[cod]]» [[fish]]  
 

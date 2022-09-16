@@ -1,5 +1,9 @@
 [𓊖](𓊖) Nagar = Sahar [𓊖](𓊖) sacred holy court!  'Niwt' (sic)  
 
+𓆄 𓆄 𓊕 [[𓈸]] Nekhen (Hierakonpolis [[nagar]]) El Kab "Shrine", Goddess Nekhbet •necro-Ba'at  𓇑 𓃀 𓏌 𓏏 <> 𓈖𓏏𓂋𓏯 𓅐 ⲛⲟϣⲉⲣ 
+
+𓂧𓏇𓇌𓊖𓏌𓅃𓏤 Damanhur! #Dmỉ-n-Ḥr.w ⲡϯⲙⲓⲛ̀ϩⲱⲣ [π]]Tīminhōr
+
 𓊖 𒉄 ⋍ 𒈾𒄖 na-guʳ [[NAGAR]] Novgorod [[𓊖]]  
 
 [[𒉄]] NAGAR [[𓋹]][[𓈖]][[𓐍]]  

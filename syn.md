@@ -197,3 +197,7 @@ bajrwou = ouejrwou ↔ ouoji - door	post : ⲃⲁϫⲓⲛⲓ ↔ fenetre fenster
 ϫⲓⲛϭⲟϫⲓ 	running  
 ϫⲓⲛϯ 	 m. giving, selling, fighting  
 ϫⲓⲛϭⲓϯⲡⲓ 	 tasting  
+
+ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind
+ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison
+ϫⲓⲛⲥⲱⲛϩ 	 m. binding

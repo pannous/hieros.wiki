@@ -100,7 +100,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?  
+# RE prefix indicating reading direction vs [[µ]] ?
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
@@ -169,3 +169,7 @@ Human race 𐀪 人 ris 𓂋𓍿𓏏𓀀𓏥 = 𐩹𐩫𐩧 [ḏkr](https://en.w
 cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))  
 
 имѧ  NAME!  jméno  
+
+𓂧𓏇𓇌𓊖𓏌𓅃𓏤 Damanhur!
+𓂧𓏇𓇌𓊖𓏌𓅃𓏤 ᵈHermopolis Parva, 
+𓂧𓏇𓇌𓊖𓏌𓅃𓏤  Metelis, capital of NL8 [[𓈧]]  ( 𓂧𓏇 mitten )

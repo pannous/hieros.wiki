@@ -23,3 +23,8 @@ sometimes there is an 'abstract maker' [𓃀𓍢](𓃀𓍢)[𓇩](𓇩) [bu](bu)
 
 1. 𓄤 [nefer](nefer) schön=fair  
 2. [𓃀𓍢](𓃀𓍢)𓄤 bein'fair = beauty  
+
+ⲣⲉϥ- prefix run -> ⲣⲉϥϭⲟϫⲓ runner
+ⲙⲁⲛ- prefix run -> ⲙⲁⲛϭⲟϫⲓ place of running
+ϫⲓⲛ-  prefix run -> ϫⲓⲛϭⲟϫⲓ running
+

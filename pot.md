@@ -1,5 +1,7 @@
 Pot 𓃀 𓇋 𓏏 Topf deep [[reverse]]  
 
+󳆔 󳆕 󳆖 󳆗 󳆘 󳆚 󳆙 potter
+
 [𓊛](𓊛) boat  
 [[𓎿]]   pot > vase > FAss fazék => face faience pentola pignatta  
 𓎯 𓏏 𓏏		(divinity) Bastet Ⲟⲩⲃⲁⲥⲧⲉ [[𓎯]]  

@@ -1,4 +1,4 @@
-bat > [[𓇅]] [[𓌉]] [[𓌌]] [[𓌈]] ⋍  وَتِد watid “stake, peg, rod” white  
+bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ⋍  وَتِد watid “stake, peg, rod” white  
 
 𓄿 𓏏 𓀜 | blanch | √[[white]] ⇔  
 𓄿 𓊃 𓐎 | bald | weiß(lich) > أَصْلَع ʾaṣlaʿ  

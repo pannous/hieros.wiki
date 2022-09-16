@@ -7,6 +7,11 @@
 𒀀𒋾	  /ati/	aja- [[make]]@Luwian 𓁹 •eye [Hittite aia-]  
 
 
+𓅓 **im** Tanze —> danc**ing**  
+𓅓 **am** Tanzen —> danc**ing**  
+𓅓 ⲙⲟⲛⲕ , ⲡ.ⲥ. ⲙⲁⲛⲕ- 	 to [[make]], form; qual. to be made,formed, worked
+
+
 𓅓[[𓁹]] make made machen mācerō macer μάσσω mássō mögen mäugen moyen μαι 目眼 mùyǎn  
 [عمل](https://en.m.wiktionary.org/wiki/ع_م_ل#Arabic) • (ʿ-m-l) < 𓁹 imir make  
 see [[ma]] .[[ge]] [[𓋴]] causative prefixes  
@@ -30,7 +35,7 @@ mai- Hausa adjective prefix:  mai dauɗa = dirty
 marr frymë  ⋍ make breath ⇔ πνεῦμα  [[RN]]  
 
 
-# bound suffix -𓅓  
+# bound suffix -𓅓
 -mak -mek -ma as bound verb form:  
 𓈝 𓅓 𓂻  S-ar.ma 𔑙 /SARMA/ 𔑚 /SARMA₂/ ⇔ [[march]]  𓐛 𓊃 𓂻 march  
 𓋴 𓆓 𓄔 𓅓 #sḏmᵃ hear < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian [[causative]]  

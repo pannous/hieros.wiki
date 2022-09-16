@@ -1,3 +1,15 @@
+# Thor < Thunder 𓇱
+
+𔓢 Thor in 𔖖𔓢𔕙𔖪𔗔 {Thor}hu.za(sa₁) Tarḫunz Tarhuntᵒˢ "hunter" (stem: Tarḫunt) <> Naḫunte 
+𔓢 𒅎 TU/TER #TONITRUS thunder <> tinitus <> 𔓣 𔘣 lightning <> 𔖺 𔑰 te 𔕏 𔗪 𔔴 ≠ 𔒱𔒹 => 𔖖𔓢
+𔓢 War god 𓏎 𓇯 𓀭 ᵈAnhur™ wife #mehit 𓎔 𓎛 𓇋 𓇋 𓏏 𓆇 𓁐 •Marita <> Mars ♂
+𔓢 ~ wind 𔓣 𒉎 𔘣
+
+𓏎 𓇯 𓀭 | (divinity) ᵈOnuris | ᵈHunter / War God 𓏎𓏎𓏎 Honour! 
+𓏎 𓈖 𓁷 𓂋 𓏏 𓈐 𓅆 | ᵈAnhur™ | Anhorus •Bringert 
+
+Hunt
+
 պատերազմ  pɑtɛɾɑzm   [[bat]]tle (of fathers/brothers)  
 
 War and [[peace]].  

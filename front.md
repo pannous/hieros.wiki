@@ -1,10 +1,10 @@
-# front  
+# front <> south
 
-𓏃 𓏅 ⇔ 𔕘 𒈹  ≠ 𓋣 𓇐 [[𓇏]] [[𓆷]]  ≠ 𓃃 𓃄 𓃅 ≠  
+𓏃 𓏄 𓏅 𓏆 ⇔ 𔕘 𒈹  ≠ 𓋣 𓇐 [[𓇏]] [[𓆷]]  ≠ 𓃃 𓃄 𓃅 ≠  
 
 𔐚 #FRONS forehead 𔐛  
 
-# pronto  
+# pronto
 𓄂 𓏏 𓏤 [[head]] határ / front < [[panther]] pronto  > [[proto]] > panter 𓃮 pard  
 
 𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed  
@@ -14,11 +14,11 @@
 
 𒉺𒉡 	pa-nu first  
 
-# grund gvront gefront  
+# grund gvront gefront
 𓐍 𓈖 𓏏 | (preposition) in front of, among, from, out of | kan-i@Urartu [[care]]-ante  
 𓐍 𓆑 𓏏 | (prep.) in front of, in accordance with, as well as, corresponding to | grvnt / gr.ƒnt  
 
-# [[π]]𓂋 [[π]]rund ⇔ front pu[[ma]] [[bu]][mund](mouth) ⇔  
+# [[π]]𓂋 [[π]]rund ⇔ front pu[[ma]] [[bu]][mund](mouth) ⇔
 
 𒁍𒉡 	bu-nu | face | φαινό in phenomena φαινόμενον  
 𒁍𒉡 	bu-nu | face | ponem @Dutch from  Yiddish פּנים ponem, “face”  

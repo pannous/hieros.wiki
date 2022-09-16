@@ -1,4 +1,3 @@
-
 𓏏𓏏 tits τιτθός titthós teta 𐎘𐎄 ṯid Zitze 𓂒𓂒 ثَدْي ṯady ديد dēd ⇔ 𓃀 𓈖 𓏏 𓏏 𓂒 𓄹 𓏥  
 [𓆴](𓆴) Zeit at [[𒌓]] ... a.d.  
 [[𒃮]] ≠ 𒂃  TUḪ, DU8 (𐎔𒊺 DUDŠE )  
@@ -15,3 +14,6 @@ vs  ممه mame @ mum,mammals
 
 𒌓 tit : Zeit (time)  
 𓏏 𓄿 𓄿 𓏏 𓏯 𓇳 ta'at 𒌓 tit Zeit "this time" ⇔ 𓄿 horus hour hawk  
+
+
+𓎬 #tjt tyet Isis-knot, knot of Isis or girdle of Isis 𓊨 𓏏 𓆇 𓁐 ꜣst 'Steia 𓇼 <> 𓍯 𓃾 𓆷 Stier (f!) <> astra Astarte

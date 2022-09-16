@@ -7,6 +7,8 @@
 [[𓀪]] [[Ger]]os at [cir](kur)cus  
 [Heraldry](stamp)  
 
+󳑔 󳑕 󳑖 󳑗 󳑘 󳑙 󳑚 󳑛 󳑜 󳑝 󳓭 󳓮 󳔁 󳔂 󳔃 󳔄 󳔅 󳔆 󳔇 󳔈 󳉮
+
 𔐂  
 𔐕 #HEROS hero  
 𔐌 heroine?  

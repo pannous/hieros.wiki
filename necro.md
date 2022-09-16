@@ -2,6 +2,8 @@
 
 [[𓊻]] necropolis  
 
+𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 | Nekhbet | •necro-ba'at
+
 𓈖 𓏏 𓂋 𓏯 𓅐  ⲛⲟϣⲉⲣ ⇔ [[necro]] 𓊻 ⇔ [[nature]] 𓈖 𓇑 𓇑 𓏏 𓇳  
 
 𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ [[necro]]n niños niñas [[new]] youth [[generation]]s  

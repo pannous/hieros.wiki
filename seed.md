@@ -100,3 +100,5 @@ saama (“to receive”) → saak (“yield”) Uralic
 𒊑𒄷𒌅 	ri-ḫu-tu ⇔ বীর্য birjô  
 𒊑𒄷𒌅 	ri-ḫu-tu  ⇔  शुक्राणु śukrāṇu זרעון zir'on זֶרַע zéra‛  
 𒊑𒄷𒌅 	progeny, sperm  
+
+ⲙⲁⲛϭⲟ 	 m. place of sowing, planting  ( 𓅓 ≈ ⲙⲁⲛ- locative gerund "where" wo-man-… 𓉧 )

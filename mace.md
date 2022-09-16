@@ -8,6 +8,20 @@
 [[𓌹]] hamour Hammer  𓄿𓄟𓋴[[𓌄]]  
 [[𒈮]] MUG [[mace]] [[𓍛]][[𓌉]][[𓌈]][[𓌇]][[𓍊]][[𓌆]]𓏤  
 
+# machete
+𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  
+[𓌜](𓌜) scimitar sword ?  
+[[𓌳]] sickle  
+[[𓌴]]  
+[[𓌷]] machete  
+[[𓌂]] 𓅓 𓏏 𓏥 Macht (power) ⇔ [[mace]] [[𓍛]]  
+[[𓄫]] μῆκος mêkos measure machete 𓄫 𓅱 𓏏 [[𓌪]] (long-knife) Messer  
+[[𓌰]] 𓅓 𓋴 ⇔ [[machete]] 𓌰 𓅓 𓋴 𓀙 amīcōs amigo ⇔ Mücke  
+[𓌱](𓌱)  #Maten
+[𓌪](𓌪) #Maten
+[[𓉎]]	twenty-second Mednit/ Medenit 𓉎/𓉏 (Maten) 	𓁶𓏤𓃒𓏪𓊖 Tepihu (Aphroditopolis) 	Atfih 	Knife 	Hathor
+
+
 [[𓌃]] ມົດ mot 🐜 ant Ameise formīca [[𓍊]] مورچانه murčāne μύρμηξ  μυρμήγκι myrmígki múrmēx մրջիւն mrǰiwn ҡырмыҫҡа qırmısqa qïrmïθqa ⇔ Keil ⇔ ϭⲁϫⲓϥ cačif [[cut]] કીડી kīḍī  
 
 𔖫 •mace 𔖫𔐤 manāti "to see" augment

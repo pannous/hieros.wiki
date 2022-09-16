@@ -1,4 +1,4 @@
-# bane  
+# bane
 
 𓃀 𓇋 𓈖 𓅪 ⲃⲱⲛ [[bu]][[no]] ≠ bon bueno  
 𓃀 𓇋 𓈖 𓅪 πονηρός ponērós : evil  
@@ -21,6 +21,10 @@
 𓇋 𓆛 𓈖 𓂧 | misery | ⲉⲃⲓⲏⲛ  a poor, miserable, wretched (person) ⇔ ⲙⲉⲧⲉⲃⲓⲏⲛ	 f. misery  
 
 𒅅𒊑𒅁𒀭𒉌 iq-ri-ib-an-ni acri[[bane]] = evil  
+
+dirty inner planets? Mercury as killer of Osiris was definately viewed negatively, but Venus?
+𓃀 𓈖 𓅣 Venus ≈ [[phoenix]]
+𓃀 _? 𓅣  Venus Ba'ah
 
 
 𓐍 𓃀 𓆓 > չար čʿar [𓐍](𓐍)  شرير šarīr  

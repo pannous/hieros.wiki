@@ -15,7 +15,9 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 󴌟 󴌠 󴌡 󴌢 󴌣 󴌤 󴌥 󴌦 󴌧 󴌨 󴌩 󴌪 󴌫 󴌬 󴌭 󴌮 󴌯 󴌰 󴌱 󴌲 󴌳 󴌴 󴌵 󴌶 󴌷 󴌸 󴌹 󴌺 󴌻 󴌼 󴌽 󴌾 󴌿 󴍀 󴍁 󴍂 󴍃 󴍄 󴍅 󴍆 󴍇 󴍈 󴍉 󴍊 󴍋 󴍌 󴍍 󴍎 󴍏 󴍐 󴍑 󴍒 󴍓 󴍔 󴍕 󴍖 󴍗 󴍘 󴍙 󴍚 󴍛 󴍜 󴍝 󴍞 󴍟 󴍠 󴍡 󴍢 󴍣 󴍤 󴍥 󴍦 󴍧 󴍨 󴍩 󴍪 󴍫 󴍬 󴍭 󴍮 󴍯 󴍰 󴍱 󴍲 󴍳 󴍴 󴍵 󴍶 󴍷 󴍸 󴍹 󴍺 󴍻 󴍼 󴍽 󴍾 󴍿 󴎀 󴎁 󴎂 󴎃 󴎄 󴎅 󴎆 󴎇 󴎈 󴎉 󴎊 󴎋 󴎌 󴎍 󴎎
 󴅝 󴅞 󴅟 󴅠 󴅡 󴅢 󴅣 󴅤 󴅥 󴅦 󴅧 󴅨 󴅩 󴅪 󴅫 󴅬 󴅭 󴅮 󴅯 󴅰 󴅱 󴅲 󴅳 󴅴 󴅵 󴅶 󴅷 󴅸 󴅹 󴅺 󴅻 󴅼 󴅽 󴅾 󴅿 󴆀 󴆁 󴆂 󴆃 󴆄 󴆅 󴆆 󴆇 󴆈 󴆉 󴆊 󴆋 󴆌 󴆍 󴆎 󴆏 󴆐 󴆑 󴆒 󴆓 󴆔 
 
-𒁁 𒆷𒋾𒊏	be-la-ti-ra	builder! ढ़ई baṛhaī.ter वर्धकि ᵇvardhaki "carpenter"
+󳂊 󳂋 󳂌 󳂍 󳂎 󳂏 󳂐 bauer builder
+
+𒁁𒆷𒋾𒊏	be-la-ti-ra	builder! ढ़ई baṛhaī.ter वर्धकि ᵇvardhaki "carpenter"
 
 𒁀𒌋 𒁇𒁺  ba-u; bar-du "road" Bau™ via part path ⇔ 𒄷𒋼 route road  
 

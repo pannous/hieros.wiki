@@ -10,7 +10,7 @@
 𓏇𓇋𓇋𓏏𓄛 Mincat Maneki-neko (招き猫) [manu](manu)  
 
 <p style="font: 20.0px Aegyptus">  
-󳤪 󳤫 󳤬 󳤭 󳤮 󳤯 󳤰 󳤱  
+󳤪 󳤫 󳤬 󳤭 󳤮 󳤯 󳤰 󳤱 󳧠 
 </p>  
 
 狐 kitsune “fox”  

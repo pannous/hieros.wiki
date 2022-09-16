@@ -1,6 +1,7 @@
-
 queen ⇔ [[zar]]in [[shar]]iin  
 queen ⇔ [[gyne]]  
+
+queen ⇔ 𓃀 𓈖 𓅣 [[Venus]]
 
 𓇓 𓈞 𓏏 | queen | Sultan-Braut ⲟⲩⲣⲱ  
 𓇓 𓈞 𓏏 𓁐 | queen |   ⇔ ⲃⲁⲥⲓⲗⲓⲥ , -ⲓⲥⲥⲁ  

@@ -1,4 +1,4 @@
-# gero  
+# gero
 
 hier hiero < gero ⋍ grey gray  
 

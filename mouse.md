@@ -1,3 +1,5 @@
+󳥫 󳩉 󳩊
+
 𓊪 𓈖 𓏌 𓅱 𓄛 | mouse | ποντικός pontikós mouse by.nautic > petit  
 
 𒉾 PESH2 / PEŠ2, PIŠ2 [55x] = mouse  

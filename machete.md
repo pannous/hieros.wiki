@@ -1,4 +1,4 @@
-# machete ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]]) ⇔ [[Metz]]  
+# machete ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira Messer [[ma]]Schere [ma](make)[[cut]] machada ([[axe]]) ⇔ [[Metz]]
 
 [𓌜](𓌜) scimitar sword ?  
 [[𓌳]] sickle  
@@ -7,10 +7,14 @@
 [[𓌂]] 𓅓 𓏏 𓏥 Macht (power) ⇔ [[mace]] [[𓍛]]  
 [[𓄫]] μῆκος mêkos measure machete 𓄫 𓅱 𓏏 [[𓌪]] (long-knife) Messer  
 [[𓌰]] 𓅓 𓋴 ⇔ [[machete]] 𓌰 𓅓 𓋴 𓀙 amīcōs amigo ⇔ Mücke  
+[𓌱](𓌱)  #Maten
+[𓌪](𓌪) #Maten :
+[[𓉎]]	twenty-second nome  Mednit/ Medenit 𓉎/𓉏 (Maten) "Knife" 	Hathor
+
 
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  
-𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | (shoulder) blade | ma.shoulder 𓈙 𓂝 𓏏 𓍜 > نصلة naṣla  
-𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers | ma.soldier ^^  
+𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | (shoulder) blade | ma.shoulder 𓈙 𓂝 𓏏 𓍜 > نصلة ᵐnaṣla  
+𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers |           ma.soldier  ^^  
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة AR++% ! ⇔ [[march]]  
 
 𓂧 𓅓 𓏏 𓌪 𓏤 | knife | កាំបិត kambət ⇔ wetzen ⇔ gavit  𓋴 𓆑 𓏏 𓌪 knife  

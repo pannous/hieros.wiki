@@ -4,7 +4,7 @@
 
 𓊏 𓊪 𓏏 𓉐 | chapel, summer-house, bedroom | … bed  
 
-# κράββατος Krippe™ κρά.bed  
+# κράββατος Krippe™ κρά.bed
 κράββατος > кереует кырабаат kırabaat بستر bistar "bed"  
 
 
@@ -14,7 +14,7 @@
 𓎛 𓂝 𓍘 𓇋 𓆱 𓏤 “bed” #ḥꜥtj ዐራት ʿärat  
 𓎛 𓏏 𓂝 𓆱 𓏤 “bed” ⇔ heard ⇔ Hut  
 
-# night  
+# night
 [[𓁀]]  
 𓈖 𓌰 𓅓 𓂝 𓁀 #ⲉⲛⲕⲟⲧ.[[ma]]  
 𓎛 𓈖 𓎡 𓏏 𓋳 | bed | #ⲉⲛⲕⲟⲧ 𓎛night ཉལ་ཁྲི nyal khri ᎦᏂᏟ ganitli Nacht…Tuch? NA2 [[𒈿]] [[nest]]?  

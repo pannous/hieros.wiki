@@ -16,7 +16,14 @@
 
 𓄟 Moses <> Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN "sun"s reverse
 
+𓆄 𓅱 𓇳 sun
+
+𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God <> Salam (peaceful) 
+
 # SUN ⇔ [[SHINE]] 𔗵
+
+# SUN ⇔ Stern 𓇼
+𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” "Shamash is the planet Saturn"
 
 # 🌞 ⇔ 🌕
 

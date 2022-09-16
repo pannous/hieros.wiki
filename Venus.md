@@ -3,6 +3,11 @@
 𖧂	POON @Bamum  
 𓊪 𓅮 𓈎 𓏗 పలుచని palucani platt flat thin
 
+𓃀 𓈖 𓅣 Venus ≈ [[phoenix]]
+𓃀 _? 𓅣  Venus Ba'ah
+
+Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” 𓅤 ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ "crossing" •ⲓⲛⲥⲓⲛⲓ ~ venucin <> wankel schwank : Mercury <> ⲥⲓⲛⲓ [[queen]]
+
 𒉿𒉿𒈾𒀸 /wānas/ woman ‘Venus’ @ Luwian  
 
 𔑘 #FEMINA 𒉿𒈾𒀜𒋾𒅖 wanattis ⇔ [phoenit](phoenix) native 𓄟 𓅸  

@@ -15,6 +15,12 @@ see [[Bad-Linguistics]]
 
 [[𔖟]] 𐘼 ZE 𐀽 ze 𔗄 sick 𓌳  
 
+
+# [[punt]] > BAND > BAD
+𓐎 𓏏 𓌙 𓈉 | oasis | آبادی âbâdi / ⴰⵎⴷⴰ ᵇamda
+𓐎 𓏏 𓅂 𓌙 𓀀 𓁐 𓏥 𓈉 | oasis-dwellers | Beduin
+
+
 بەد bed @ Kurdish (not a loan?)  
 بد  bëd @ Persian  
 بد  bad  

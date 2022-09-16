@@ -1,1 +1,67 @@
 [𓇼](𓇼)  
+
+https://oxfordre.com/view/10.1093/acrefore/9780190647926.001.0001/acrefore-9780190647926-e-61 !
+
+The two inner Planets are distinguished from the three outer Planets which are called ᵗhorus….
+
+𓃀 𓈖 𓅣 | Venus | ≈ [[phoenix]]
+𓃀 _ 𓅣 ?| Venus | Ba’ah 
+𓋴 𓃀 𓎼 𓅱 | Mercury | #sbg.w Sabguʳ <> 𓋴 𓃀 𓇼 𓏤 star 𓎼 𓅱 gury <> Mercury
+𓋴 𓅱 𓎼 𓄿 | Mercury | #swgȝ "Schwanker" because of unsteady movement <> quicksilver
+𓊃 𓎡 𓂋 | Saturn | *Śachurn •Saturᵒⁿ (old 𓎡 Tasse )
+𓅃 𓃒 𓇯 𓀭 ? | Saturn | “Horus bull of the sky ” 󳙑 󳓷 󳓸 󳓹 ? "Shamash is the planet Saturn"
+𓅃 _𓇦? 𓈇 𓈃 ? | Jupiter | Her-wepes-tawy “Horus who bounds the two lands” consistent in Seti / Senenmut times
+𓅃 𓎛 𓏏 𓂋 𓍢 𓈇 𓈃 ? | Jupiter | “Horus who bounds the two lands” 
+𓅃 𓎛 𓃀 𓅱 𓈇 𓈃 ? | Jupiter | “Horus who bounds the two lands” orthography became wild and unclear
+𓅃 𓇋 𓏏 𓏌 𓅱 𓏜 ?| Jupiter | unclear “Horus the mystery” or “Horus who illuminates the land(s)” …  ⲉⲣⲗⲁⲙⲡⲁⲥ
+𓅃 𓇋 𓏏 𓏌 𓇾 ? | Jupiter | unclear “Horus the mystery” or “Horus who illuminates the land(s)” …  ⲉⲣⲗⲁⲙⲡⲁⲥ
+𓅃 𓇋 𓏏 𓇾 𓇾 ? | Jupiter | tꜣwj-piter 𓇋 𓏏 𓏌 
+𓅃 𓇋 𓏏 𓏌 𓇾 ? | Jupiter | 𓅂 tyw-piter <> 𓇋 𓏏 𓆑 father 𓊪 𓏏 𓇯
+𓅃 𓇋 𓏏 𓏌 𓇾 ? | Jupiter | <> 𓇾 Thor <> thursday
+𓅃 𓈌 󳓒 | Mars | “Horus of the horizon”, also a relatively well attested god’s name outside of astronomy. 𓁳 Miysis
+
+𓋴 𓃀 𓇼 𓏤 <> 𓃥 jackal 	sꜣb ?
+
+Overall, all three outer planets are linked to different forms of the falcon-headed god Horus, especially connected with royalty. Venus is linked with his father Osiris, and Mercury with Seth, the brother, enemy, and killer of Osiris, who killed him. Given also that the Sun and Moon are masculine in Egyptian conception, this means that the moving celestial bodies are conceived exclusively as male entities in Ancient Egypt, quite in contrast to many other ancient cultures.
+
+The epithets of the planets do not contain anything that gives essential and permanent characteristics for any single planet; they would be possible for any of them at certain times. Rather, they are indications of actual stages at specific moments. For reasons which cannot exactly be explained, such a depiction with ephemeral captions became codified as the classical sky image in Egypt for a very long time.
+
+
+# name for "planet"
+The Egyptians had a strong tendency to differentiate clearly between Sun and Moon, on the one hand (often called “the two luminaries”), and the five planets, on the other. At least for the late (demotic) phase of the Egyptian language, the term the (five) living stars is clearly attested as a specific term for the planets. It is uncertain if living stars also specifically designates the planets in the older periods during which this expression is not yet attested with the specific number five.
+
+Otherwise, it is difficult to pinpoint any Egyptian word for planet; they may simply have been subsumed under stars. 
+
+In one case, discs #jtn.w is perhaps used for the planets.
+
+Another word, namely #tnm, attested once in the Pyramid Texts and a directly parallel Coffin Text spell, has also been understood as planet. This is mainly because, on the one hand, close to it in the text there is a mention of the fifth one, and, on the other hand, there is an option of translating the word as the errant one and thus bringing it into semantic similarity to the literal meaning of planet.
+
+One word, #gnm.w, attested once in the Pyramid Texts, clearly designates some celestial entity; some scholars have understood it as planets, others as decans (a special group among the fixed stars), and yet others more neutrally and perhaps still too specifically as the moving ones.
+
+#sḥd.w was proposed as a general word for planets, but the evidence is circumstantial at best. Briggs based his proposal entirely on the fact that the sḥd.w were following the path of the Sun, but that would fit stars close to the ecliptic as well. 
+
+# name of the planets
+
+Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ •ⲓⲛⲥⲓⲛⲓ ~ venucin <> wankel schwank : Mercury
+
+
+The names of some of the planets in the older texts are etymologically not transparent, or the orthographies of the different families show variations which indicate uncertainties about the exact origin of a compound form whose individual parts could be segmented in different ways. In addition to their proper names, the planets also receive epithets. It should be stressed that in several cases, these epithets are written down in a garbled form, especially concerning the word sequence, but sometimes also displaying confusion between hieroglyphs of vaguely similar shape. This is a good indication that the preserved monuments are often the product of mechanical copying from models more than a genuine understanding of the contents.
+
+The name of Jupiter is especially problematic in its transmission. In the astronomical depictions making use of the main Senenmut family, probably also the Seti IC family, it is consistently written “Horus who bounds the two lands.” A subgroup of it, however (Senenmut subgroup B), writes “Horus, the mystery of the two lands.” The New Kingdom members of the Seti IA family write “Horus who illuminates the two lands.” Late hieroglyphic sources give a writing which is ambiguous and could be understood either as “Horus who opens the secret” or as “Horus who illuminates the land.” The Demotic writings mostly give forms which may mean “Horus the mystery,” but more likely are simply a phonetic rendering of a word which no longer had a transparent meaning in contemporary speech. In some cases, the name is even written non-etymologically as “Horus the merchant,” which sounds quite similar in actual pronunciation (Quack, 1994; Goebs, 1995). He receives the epithet, “the southern star of the sky.”
+
+Much clearer is the name of Saturn, which in the fullest form is “Horus bull of the sky”; in the Late Period normally shortened to “Horus the bull.” He is called the “eastern,” or in some cases “western” star.
+
+
+ English Sumerian Babylonian Greek Latin Egyptian Sanskrit 
+ Moon Nanna Sin Selenê Luna Aah or Iah Chandra 
+ Mercury Enki Nabû Hermes Mercurius Sabgu Budha 
+ Venus Inanna Ishtar Aphroditê Venus Ba’ah or Seba-djai Sukra 
+ Sun Utu Shamash Helios Sol Aten-Ra Surya 
+ Mars Gugulanna Nergal Ares Mars Heru-deshet Mangala 
+ Jupiter Enlil Marduk Zeus Iuppiter Her-wepes-tawy Brhaspati 
+ Saturn Ninurta Ninurta Kronos Saturnus Sani
+
+# Order
+The Order of the planets change in different periods
+
+In the Late Period, probably under Mesopotamian influence, the sequence of the planets as well as their religious associations could change; at least one source links Saturn with the Sun god, Mars with Miysis, Mercury with Thot, Venus with Horus, son of Isis, and Jupiter with Amun, arranging the planets with those considered negative in astrology first, separated from the positive ones by the vacillating Mercury. 
