@@ -13,7 +13,6 @@
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar nattoraliusaq ⇔ nattoralik (“eagle”) @ Greenlandic  
 𓈖 𓍇 𓏌 𓁹  | see, look | nadzar : sight, look نَظَرَ naẓara  negɑh-kardan@Pers!  
 
-
 𓅱 𓊃 𓇱 | die out (of a race) | uz…[[necro]] aussterben  
 
 [[𓄫]] •Nahrt ⇔ necro 𓄫 𓏲 𓏱 (death)  
@@ -24,3 +23,6 @@ necō => necat@Latin "he kills, he murders"
 ναρκό narkó “put to sleep” [[causative]] as¬narko : 𓋴 𓋹 𓈖 𓐍 Schnörkel  
 
 𓎼 𓏏 𓎛 𓀉 | be tired | nekatuta <> nicker necro ငြီးငွေ့ ngri:ngwe.
+
+𓈖 𓆓 𓇛 𓅓 ⲛⲟⲩⲧⲉⲙ <> nectar νε- or νη- "not" plus κτα- or κτεν- "kill", meaning "unkillable", thus "immortal"
+𓈖 𓆓 𓇛 𓅓 ⲛⲟⲩⲧⲉⲙ <> 𓂜𓏱 •nec.muer™ nectar  "immortal"  *neḱ- (“perish, disappear”) + *-tr̥h₂ (“overcoming”) <> necro

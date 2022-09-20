@@ -14,17 +14,29 @@
 
 𓃀 𓇋 𓈖 𓅪 | πονηρός ponērós @ punic phoenicia Φοινίκη Phoiníkē [[phoenix]] [[Punt]]  
 
+# original full reading
+𓃀 might connect to [[bad]] böse via [[pod]] 𓐍 𓃀 𓆓
+
+# internal etymology
+𓃀 𓇋 𓈖 𓅪 might be internally explainable as "wandering of", "tresspassing" … via verbal forms of 𓃀
+
+# association with 'dirty' inner planets?
+𓃀 𓂝 𓎛 𓆞 | bad smell | paedor "stench" <> fish feist <>  փիծ pʿic, “dirty, impure” <> spot "reek"
+𓃀 𓅱 𓏏 𓆜 𓏥 | ⇔ butt   | the butt ⲧⲉⲃⲧ tebt tepi@Brazil (Macro-Jê) თევზი tevzi ⇔ tadpole  
+
+Mercury as killer of Osiris was definately viewed negatively, but Venus?
+𓃀 𓈖 𓅣 Venus ≈ [[phoenix]]
+𓃀 _? 𓅣  Venus Ba'ah
+
+# other words and associations
 [[𓁹]] | evil eye | 𒅆𒉡  во́ка.nu ⲃⲁⲗⲃⲱⲛ (ⲃⲁⲗ ball)  
 
-𓈋 𓏴 𓅪  
+𓈋 𓏴 𓅪 <> devote dumm evil 
 
 𓇋 𓆛 𓈖 𓂧 | misery | ⲉⲃⲓⲏⲛ  a poor, miserable, wretched (person) ⇔ ⲙⲉⲧⲉⲃⲓⲏⲛ	 f. misery  
 
 𒅅𒊑𒅁𒀭𒉌 iq-ri-ib-an-ni acri[[bane]] = evil  
 
-dirty inner planets? Mercury as killer of Osiris was definately viewed negatively, but Venus?
-𓃀 𓈖 𓅣 Venus ≈ [[phoenix]]
-𓃀 _? 𓅣  Venus Ba'ah
 
 
 𓐍 𓃀 𓆓 > չար čʿar [𓐍](𓐍)  شرير šarīr  

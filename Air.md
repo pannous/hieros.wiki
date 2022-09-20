@@ -4,6 +4,10 @@
 𓇯 > 𓇲 ⇔ 𓋣  
 𓇯 > 𓇰 ≠ 𓇱  
 
+󴁣 󴁤 󴁥 󴁦 󴁧 󴁨 󴁩 󴁪 󴁫 󴁬 󴁭 󴁮 󴁯 󴁰 󴁱 󴃒 󴃓 󴃔 󴃕 󴃖 󴃗 󴃘 󴃙
+
+󴁣 󳅞 󳅟 󳅠 󳅡 󳅝 carry
+
 𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God <> 𓆄 𓅱 𓇳 sun [[Salam]] 
 
 The Greeks associated Shu with Atlas, the primordial Titan who held up the celestial spheres, as they are both depicted holding up the sky.

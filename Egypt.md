@@ -1,7 +1,9 @@
-Egypt = [Hut](hut)-[Ka](Ka)-[Ptah](Ptah)  
+Egypt = [Hut](hut)-[Ka](Ka)-[Ptah](Ptah) [[𓉗]][[𓂓]]𓊪𓏏𓀭 spelled out 𓉗𓏏𓉐𓂓𓏤𓊪𓏏𓎛
 Mycenaean 𐁁𐀓𐀠𐀴𐀍 ai-ku-pi-ti-jo (egyptian)  
 Αἴγυπτος Aíguptos  
 [[𒄭]][[𒆪]][[𒌒]][[𒋫]][[𒀪]] ḫikuptaḫ  
+
+The Greek forms of Egypt (Αἴγυπτος) were borrowed from Late Egyptian (Amarna) Hikuptah or "Memphis", a corruption of the earlier Egyptian name ⟨ḥwt-kȝ-ptḥ⟩ 𓉗𓏏𓉐𓂓𓏤𓊪𓏏𓎛 meaning "home of the ka (soul) of Ptah", the name of a temple to the god Ptah at the capital Memphis .
 
 Obsessed with [[steady]]ness, we may connect  
 

@@ -4,6 +4,8 @@ MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos �
 
 𓅖 𓈙 𓂝 𓂻 | march | maschieren  
 
+𓐝 󴬯 󴬰 󴬱 march
+
 [𓈝](𓈝) 𓅓 𓏏 𓂻 march (der Marsch)  
 𓈝 𓅓 𓂻 ⲙⲟϣⲉ    march, move  
 𓈝 𓅓 𓂻 ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ⋍rh/hr ⲟ=𐤏=ס	!)  

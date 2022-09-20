@@ -1,5 +1,8 @@
 UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte plant pod biotic  
 
+𓆸 ⋍ 𓆹  
+󳾓 󳾔 󳾕 󳾖 󳾗 󳾘 󳾙 󳾚 󳾛 󳾜 󳾝 󳾞 󳾟 󳾠 󳾡 󳾢 󳾣 󳾤 󳾥 󳾦 󳾧 󳾨 󳾩 󳾪 󳾫 󳾬 󳾭 󳾮 󳾯 󳾰 󳾱 󳾲 󳾳 󳾴  󳿇 󳿈 󳿉 󳿊 <> leaf
+
 𒁍 púʳ פְּרִי pri puri in 𒅔𒁍 in-buʳ berry, fruit, flower  
 
 𒅔𒁍  ᶴin-buʳ| flower  

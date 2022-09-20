@@ -15,13 +15,7 @@ see [[Bad-Linguistics]]
 
 [[𔖟]] 𐘼 ZE 𐀽 ze 𔗄 sick 𓌳  
 
-
-# [[punt]] > BAND > BAD
-𓐎 𓏏 𓌙 𓈉 | oasis | آبادی âbâdi / ⴰⵎⴷⴰ ᵇamda
-𓐎 𓏏 𓅂 𓌙 𓀀 𓁐 𓏥 𓈉 | oasis-dwellers | Beduin
-
-
-بەد bed @ Kurdish (not a loan?)  
+بەد bed @ Kurdish "unrelated" [[Bad-Linguistics]]
 بد  bëd @ Persian  
 بد  bad  
 վատ vat (Old Armenian)  
@@ -48,6 +42,8 @@ bad ⇔ తప్పు tappu reverse
 𓃀 𓂝 𓎛 𓆞 | bad smell | paedor "stench" <> fish feist <>  փիծ pʿic, “dirty, impure” <> spot "reek"
 𓃀 𓅱 𓏏 𓆜 𓏥 | ⇔ butt   | the butt ⲧⲉⲃⲧ tebt tepi@Brazil (Macro-Jê) თევზი tevzi ⇔ tadpole  
 
+pugnant 𓂬
+
 maybe derived from some kind of misstep [[𓃀]] ⇔ pity  
 
 # bad ≈ bath [[baut]] [[𓊅]]
@@ -56,7 +52,19 @@ maybe derived from some kind of misstep [[𓃀]] ⇔ pity
 
 𓈖 𓃀 𓂧 𓅱 𓁸 𓈓 𓐪 𓂧 𓂂 𓏜 𓌙 𓏥 𓀀 | those of bad character | van BAD/Beduine posture  
 
-# bad ≈ evil
+# [[punt]] > [[bane]]™ > [[band]] bound [[bent]]! > bad ?
+𓐎 𓏏 𓌙 𓈉 | oasis | آبادی âbâdi / ⴰⵎⴷⴰ ᵇamda
+𓐎 𓏏 𓅂 𓌙 𓀀 𓁐 𓏥 𓈉 | oasis-dwellers | Beduin
+
+# [[bad]] ≈ evil
+
+original full reading of 𓃀 𓇋 𓈖 𓅪 "bane" might connect to bad, böse via [[pod]] and 𓐍 𓃀 𓆓 
+
+𓃀 𓇋 𓈖 𓅪 ⲃⲱⲛ [[bu]][[no]] ≠ bon bueno  
+𓃀 𓇋 𓈖 𓅪 πονηρός ponērós : evil  
+𓃀 𓇋 𓈖 𓅪 bane bad, ruin bile übel evil mbal mal malauns  
+𓃀 𓇋 𓈖 𓏏 𓅪 bãd[foul](foul) بدکار badkâr böse paha@fin  
+
 𓃀 𓇋 𓈖 [[𓅪]] [[bane]] “bent” bad ⇔ [[bend]]  
 𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]  
 

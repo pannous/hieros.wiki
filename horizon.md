@@ -1,5 +1,18 @@
 # horizon
 [[𓈌]]	Axt	Achter  
+
+𓈌 horizon <> red desert <> mars <> [[𓐝]] [[𓐛]] mere mǣre (border, part) 󳠡
+
+𓈌 ᵈhorizon 𓈋 durazone 
+
+󴄔 󳲲 󳲳 󳲴 󳲵 [[horus]]-zone
+
+󴄘 horizank 𓈌𓋹
+
+󴄓 󴄕 󴄖 󴄗 Herr vs
+
+󳻓 vs 󳻌 󳻍 󳻎 󳻏 󳻐 󳻑 󳻒 
+
 𒀭𒌫 ᶞan-ʰur2  "horizon" [[𒀭]][[𒌫]] ʰorigin⇔horizon  
 
 𒀭𒍠 an-zag "horizon, border of heaven"  

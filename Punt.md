@@ -11,3 +11,6 @@ VS
 𓇿 𓈅 𓊪 𓅘 𓎛 𓋴 | Nubia | Satrap Nubhes?  
 
 𐎹  
+
+
+𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | 𓆑 𓏏 <> [[beat]] <> punt punit phoenix ?

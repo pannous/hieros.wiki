@@ -2,7 +2,13 @@
 
 𓌪 ⋍ [[𓌫]] 𓌨 katá <> 󴜧 󴜨 󴜩 󴜪 󴜫 󴜬 󴜭 cut, knife, grind
 
-𓍬 *(s)ker “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]] caedō “I cut, hew”  
+𓌪 𓋴 @ 󴙮 󴙯 󴙰 󴙱 󴙲 󴙳 󴙴 󴙵 󴙩 󴙪 󴙫 󴙭 󴙬 Schnitt *snidiz PIE *sneyt- (“to cut”)
+
+𓌪 𓋴 ≈ 𓋴 𓎡 *(s)ker 󴙫 “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]] caedō “I cut, hew”  
+
+[[𓍬]] <> 󴙭 <> 𓋴 𓍿 𓍬 *(s)ker 󴙫 “to cut” 󴙬 
+
+[[weave]]  𓋴 𓐍 𓏏 𓌦 | weave | сучи́ть sučítʹ < сотка́ть sotkátʹ 𓋴 𓍿 𓍬 сотка́ть sotkát
 
 kuwarti, karsti @ Luwian
 

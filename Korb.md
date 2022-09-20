@@ -1,4 +1,4 @@
-[𓇥](𓇥) ϫⲱⲃⲉ  
+[𓇥](𓇥) ϫⲱⲃⲉ 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 
 [[𓎦]] ⇔ [[bag]] [[𓎤]]  
 [[𓐍]] [[𓎡]] Korb 🗑 🧺 (from side / above)  
 [[𒄽]]𒁍 	ḫup-pu •Kurp-pu Korb “a basket”  

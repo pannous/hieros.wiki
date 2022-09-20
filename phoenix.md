@@ -8,6 +8,7 @@
 
 𓃀 𓈖 𓅣 [[Venus]] !
 
+𓆑 𓈖 𓍿 𓆙 ~ 凤 feng Phoenix <> 风 fēng < 風 ≈ 𓊡 𓏲 #ṯꜣw typhoon 太风 tàifēng <> 虫
 
 𓊪 𓃹 𓈖 𓏏  Punt <> Phoenitia ill defined oceanic loconym / ethnonym
 𓊪 𓃹 𓈖 𓏏  Punt <> (Greek) Opone in Somalia or (Biblical) land of Put or Havilah. Ethiopia
@@ -120,3 +121,7 @@ Proto-Germanic *frankô “javelin”.
 𒌋𒉌𒄣     u-ni-qu  
 𒌋𒉌𒄣     female kid  
 
+𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | 𓆑 𓏏 <> [[beat]] <> punt punit phoenix ?
+
+Phoenix 凤 feng < 烏 隹 𓄿 [[π]]nix < [[niao]] 鸟 𓈖𓇋𓅱𓅦
+Phoenix 凤 feng <> 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan

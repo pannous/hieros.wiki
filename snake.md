@@ -12,6 +12,8 @@
 𓋴 𓃀 𓈖 𓆛 𓂻||glide away (of snakes), steer off course, diverge|spin  
 𓊃 𓃀 𓈖||glide away (of snakes), steer off course, diverge|spin schweben  
 
+𓆑 󳷝 󳷞 󳷟 󳷠 󳷡 󳷢 󳷣 󳷤 󳷥 󳷦 󳷧 󳷨 󳷩 󳷪 󳷫 󳷬 󳷭 󳷮 󳷯 󳷰 󳷱 󳷲 󳷳 󳷴 󳷵 󳷶 󳷷 󳷸 󳷹 󳷺 󳷻 󳷼 󳷽 󳷾 󳷿 󳸀 󳸁 󳸂 󳸃 󳸄 󳸅 󳸆 󳸇 󳸈 󳸉 󳸊 󳸋 󳸌 󳸍 󳸎 󳸏 󳸐 󳸑 󳸒 󳸓 󳸔 󳸕 󳸖 󳸗 󳸘 󳸙 󳸚 󳸛 󳸜 󳸝 󳸞 󳸟 󳸠 󳸡 󳸢 󳸣 󳸤 󳸥 󳸦 󳸧 󳸨 󳸩 󳸪 󳸫 󳸬 󳸭 󳸮 󳸯 󳸰 󳸱 󳸲 󳸳 󳸴 󳸵 󳸶 󳸷 󳸸 󳸹 󳸺 󳸻 󳸼 󳸽 󳸾 󳸿 󳹀 󳹁 󳹂 󳹃 󳹄 󳹅 󳹆 󳹇 󳹈 󳹉 󳹊 󳹋 󳹌 󳹍 󳹎 󳹏 󳹐 󳹑 󳹒 󳹓 󳹔 󳹕 󳹖 󳹗 󳹘 󳹙 󳹚 󳹛 󳹜 󳹝 󳹞 󳹟 󳹠 󳹡 󳹢 󳹣 󳹤 󳹥 󳹦 󳹧 󳹨 󳹩 󳹪 󳹫 󳹬 󳹭 󳹮 󳹯 󳹰 󳹱 󳹲 󳹳 󳹴 󳹵 󳹶 󳹷 󳹸 󳹹 󳹺 󳹻 󳹼 󳹽 󳹾 󳹿 󳺀 󳺁 󳺂 󳺃 󳺄 󳺅 󳺆 󳺇 󳺈 󳺉 󳺊 󳺋 󳺌 󳺍 󳺎 󳺏 󳺐 󳺑 󳺒 󳺓 󳺔 󳺕 󳺖 󳺗 󳺘 󳺛 󳺝
+
 ši-in @ Elamite  
 
 duːša @ Brahui	𓆓 𓂧 𓆑 𓆙!! dužan 'sting' or Sanskrit dūṣa- 'poison'  duː(iː) 'tongue' <<<<  

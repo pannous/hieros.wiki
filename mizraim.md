@@ -1,5 +1,11 @@
 Mizraim ⋍ Egypt  
 
+“Genesis 47:11: This was the time when Joseph, through the command of Pharaoh, brought his father and siblings to the land of Egypt that was called the ‘land of Rameses”
+
+[[𓄟]] [[𓇓]] [[𓇳]] [[𓏥]] Mes-su-ra-(im)
+𓄟𓇓𓇳𓏥 Mizraim ⋍ Ramses 
+𓄟𓋴𓋴𓇳𓏥 Mizraim ⋍ Ramses
+
 misery mystery  
 [[𓆊]]	mzH	Mizraim Messer[zahn] Messiah Fresser 𓆎𓅓𓏏 Kermit 🐸  
 𓅓 𓂠 𓈗 waters mwater √mizraim ⇔ mother [nature](Nature) 𓈖𓏏𓂋𓏯[𓅐](𓅐)  
@@ -26,3 +32,13 @@ Mizraim = [Magan](https://en.wikipedia.org/wiki/Magan_(civilization)) 𒈣𒃶 ?
 Meluhha = [[Mehrgarh]]  
 
 𒈪𒊑𒍣𒅕 Mirizir = Belet (Ishtar)  
+
+𓌳 𓄿 𓇋 𓂋 𓌗 𓅪  𓏥 | misery | no apparent connection to Mizraim
+
+𓂀 𓊨 𓁹 𓀭 mystery Mizraim via old names :
+𓎛 𓇉 𓄿 𓊪 𓏛 | (adj.) secret, mysterious | 
+𓎛 𓂝 𓊪 𓈗 | Nile |
+𓎛 𓐑 𓊪 𓅭 | Apis Bull | 
+𓈙 𓏏 𓍔 | mysterious, secret, hidden, difficult | <> [[Seth]]
+𓈙 𓏏 𓍔 𓄿 𓏜 | mysterious, secret, hidden, difficult | 
+𓈙 𓏏 𓍔 𓄿 𓇋 𓇋 𓏜 | mysterious, secret, hidden, difficult |  𓄿steckt

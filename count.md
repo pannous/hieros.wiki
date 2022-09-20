@@ -17,3 +17,5 @@
 [numbers](Numbers)  
 
 𒍦  
+
+count <> korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 󳽦 󳽧 ?

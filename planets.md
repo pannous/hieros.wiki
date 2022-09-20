@@ -18,7 +18,12 @@ The two inner Planets are distinguished from the three outer Planets which are c
 𓅃 𓇋 𓏏 𓇾 𓇾 ? | Jupiter | tꜣwj-piter 𓇋 𓏏 𓏌 
 𓅃 𓇋 𓏏 𓏌 𓇾 ? | Jupiter | 𓅂 tyw-piter <> 𓇋 𓏏 𓆑 father 𓊪 𓏏 𓇯
 𓅃 𓇋 𓏏 𓏌 𓇾 ? | Jupiter | <> 𓇾 Thor <> thursday
+𓅃 𓂧 𓈙 𓂋 𓏏 𓅟 󳓒 | Mars  | Horus the red one (i.e. Mars): 
 𓅃 𓈌 󳓒 | Mars | “Horus of the horizon”, also a relatively well attested god’s name outside of astronomy. 𓁳 Miysis
+𓅃 𓈌 󳓒 | Mars | the star of Miysis (“the fierce lion” God of War ) 󳖮 󳖯 󳖰 󳖱 󳖲 󳖴 󳖵 󳖶 󳖷 󳖸 󳖹 󳖺 󳖻 󳖼 󳖽 󳖾 ?
+𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | God of War <> Mars 𓅃 𓈌 󳓒 
+𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)
+
 
 𓋴 𓃀 𓇼 𓏤 <> 𓃥 jackal 	sꜣb ?
 
@@ -65,3 +70,18 @@ Much clearer is the name of Saturn, which in the fullest form is “Horus bull o
 The Order of the planets change in different periods
 
 In the Late Period, probably under Mesopotamian influence, the sequence of the planets as well as their religious associations could change; at least one source links Saturn with the Sun god, Mars with Miysis, Mercury with Thot, Venus with Horus, son of Isis, and Jupiter with Amun, arranging the planets with those considered negative in astrology first, separated from the positive ones by the vacillating Mercury. 
+
+# Horus Osiris [[Ashur]]
+
+Horus may have been a generic term for "celestial body", at least it is strongly associated with [[planets]]
+See horoscope <> hours <> decans
+
+𓉔 𓄿 𓅱 𓏛 𓏥 | (life-)time, neighbourhood, environment, belongings, circumstances, affairs | hourt
+𓉔 𓄿 𓅱 𓏛 𓏥 | life-time | era < houra
+𓉔 𓄿 𓇳 𓏥 | life-time | era <> [[𓄿]] h₃érō  
+
+[[𓅆]] [[𓅃]] [𓅄](𓅄) 𓅃 𓅅 𓅊 
+𓅌 𓅎 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 #Sep in 𓈵 Sep-d (Sopdu)
+
+󳱡 󳱢 󳱣 󳱤 󳱥 󳱦 󳱧 󳱨 󳱩 󳱪 󳱫 󳱬 󳱭 󳱮 󳱯 󳱰 󳱱 󳱲 󳱳 󳱴 󳱵 󳱶 󳱷 󳱸 󳱹 󳱺 󳱻 󳱼 󳱽 󳱾 󳱿 󳲀 󳲁 󳲂 󳲃 󳲄 󳲅 󳲆 󳲇 󳲈 󳲉 󳲊 󳲋 󳲌 󳲍 󳲎 󳲏 󳲐 󳲑 󳲒 󳲓 󳲔 󳲕 󳲖 󳲗 󳲘 󳲙 󳲚 󳲛 󳲜 󳲝 󳲞 󳲟 󳲠 󳲡 󳲢 󳲣 󳲤 󳲥 󳲦 󳲧 󳲨 󳲩 󳲪 󳲫 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 󳲸 󳲹 󳲺 󳲻 󳲼 󳲽 󳲾 
+

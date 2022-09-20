@@ -8,5 +8,15 @@ tag < [[track]]
 
 [[𒋳]] 𓏏𓉔𓂾	touch,attack  
 
-Cuneiform sign 𒋼  TEĜ3 •attach (Akk. ţehû)  
-Cuneiform sign [[𒋼]]  TEĜ [[tag]] : ornament !  
+𓋲 [[Tuch]] textile 𓋲 󴙡 󴙢  
+󴙣 󴗗 󴗘 󴙤 󴙥 󴙦 󴙧 <> tag <> count ?
+
+𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
+𒌆⋍𒉇 TÚG² Tuch textile [tex](tech)tile 𓄥𓏏𓉻𓏏 Samt?  
+[[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
+[[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati  
+𒌇𒈾   tuk-na   "wool"@Elamite  
+𒌇𒆠𒈨 tuk-ki-me "wool"  
+
+𒋼  TEĜ3 •attach (Akk. ţehû)  
+[[𒋼]]  TEĜ [[tag]] : ornament !  

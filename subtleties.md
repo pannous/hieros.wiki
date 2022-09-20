@@ -262,3 +262,7 @@ zarʿ zart subtle,tender,green
 
 Linear A, B, C  
 𓄱 ⋍ 𐁒 ⋍ 𐂉 ⋍ 羊 (⺶,⺷)  
+
+Extended confusion
+󴟴 󴟵 󴟶 󴟷 󴟸 󴟹 󴟺 󴟻 󴟼 󴟽 󴟾 󴟿 󴠀 󴠁 󴠂 󴠃 󴠄 󴠅 󴠆 󴠇 󴠈 󴠉 󴠊 󴠋 󴠌 󴠍 󴠎 󴠏 󴠐 󴠑 󴠒 󴠓 󴠔 󴠕 󴠖 󴠗
+󴠜 󴠝 󴠞 󴠟 󴠠 󴠡 󴠢 󴠣 󴠤 󴠥 󴠦 󴠧 󴠨 󴠩 󴠪

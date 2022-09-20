@@ -19,6 +19,12 @@ turn ⇔ [[churn]]
 torque ⇔ Turkic,Arabic,Persian,Mongolian:  
 тэрс tərs ترس թարս tʿars  (reverse) ⇔ тиреҫ tireθ “north/opposite” ⇔ [[thai]] (north-east)  
 
+𓊡 𓏲 #ṯꜣw typhoon 大风 太风 tàifēng  [[psm]]? 風
+𓊡 𓏲 #ṯꜣw typhoon तूफ़ान ṭūfān "violent storm" طوفان tūfān (توفان/طوفان) meaning "storm" 
+𓊡 𓏲 #ṯꜣw typhoon tūfīdan توفیدن/طوفیدن "to roar, to blow furiously" <?> طوفان ṭūfān Arabic ṭāfa, to turn round
+𓊡 𓏲 #ṯꜣw typhoon <> Greek monster Τυφῶν Typhon Typhôn ≈ 𓇓 𓅱 𓏏 𓏮 𓁣 Seth Typhos Τυφώς, Typhṓs Τυφωεύς Typhōeús
+𓊡 𓏲 #ṯꜣw <> tornado √[[turn]]
+
 𓆱 𓐍 𓏏 𓂻|||√⋍turn 退/褪 ⇔ *cr-t-ir(n) (ac)(c)retire ⇔ achter? ⇔ torque  
 𓆱 𓐍 𓏏 𓂻||(preposition) through, throughout, pervading|⇔ echt.tir>through ! ←  
 𓆱 𓐍 𓏏 𓂽||retire, retreat|υποχώρηση ypochórisi ⇔ turvapaikka ☮  

@@ -1,0 +1,30 @@
+𓅃 𓂧 𓈙 𓂋 𓏏 𓅟 󳓒 | Mars  | Horus the red one (i.e. Mars): 
+𓅃 𓈌 󳓒 | Mars | “Horus of the horizon”, also a relatively well attested god’s name outside of astronomy. 𓁳 Miysis
+𓅃 𓈌 󳓒 | Mars | the star of Miysis (“the fierce lion”, God of War ) 
+𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | God of War <> Mars 𓅃 𓈌 󳓒 wearing Atef crown of Osiris!
+𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)
+
+
+# Mars <> Osiris :
+󳖮 󳖯 󳖰 󳖱 󳖲 󳖴 󳖵 󳖶 󳖷 󳖸 󳖹 󳖺 󳖻 󳖼 󳖽 󳖾 ? Mahes with Atef crown ( hedjet with ostrich feathers, worn by Osiris )
+
+𓁩 𓁪 𓁫 𓁬 ?
+
+󳔟 󳔠 󳔡 󳔢 󳔣 󳔤 󳔥 󳔦 󳔧 󳔨 󳔩 󳔪 󳔫 !?
+
+𓋛 war crown 󴘡 󴘢 󴘣 󴘤 󴘥 󴘦 󴘧 󴘨 󴘩 󴘪 󴘫 󴘬 󴘭 󴘮 󴘯 󴘰 󴘱 󴘲 󴘳 󴘴 󴘵 󴘶 󴘷 󴘸 󴘹 󴘺 󴘻 󴘼 
+𓋛 Mars vs Maat 𓋛 𓆄𓆄 Shuti
+
+https://en.wikipedia.org/wiki/Maahes
+
+# Maahes
+
+Maahes (also spelled in Greek: Mihos, Miysis, Mios, Maihes, or Mahes) (Greek: Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες) was an ancient Egyptian lion-headed god of war,[1] whose name means "he who is true beside her". He was seen as the son of the Creator god Ptah, as well as the feline goddess (Bast in Lower Egypt or Sekhmet in Upper Egypt) whose nature he shared. Maahes was a deity associated with war, protection, and weather, as well as that of knives, lotuses, and devouring captives. His cult was centred in Taremu and Per-Bast, the cult centres of Sekhmet and Bast respectively.
+
+The name of Maahes begins with the hieroglyphs for the male lion, although in isolation it also means (one who can) see in front. Some of the titles of Maahes were Lord of Slaughter, Wielder of the Knife, and The Scarlet Lord.
+
+The first recorded reference to Maahes is from the New Kingdom. Some Egyptologists have suggested that Maahes was of foreign origin; indeed there is some evidence that he may have been identical with the lion-god Apedemak worshipped in Nubia and Egypt's Western Desert.
+
+Maahes was considered the son of Ra with the feline goddess Bastet, or of another feline goddess, Sekhmet. He was sometimes identified with another son of Sekhmet, Nefertum. Maahes was said to fight Ra's archenemy, the serpent Apep, during Ra's nightly voyage.[5]
+
+Considered to have powerful attributes, feline deities were associated with the pharaohs, and became patrons of Egypt. The male lion hieroglyphic was used in words such as "prince", "mashead", "strength", and "power". 

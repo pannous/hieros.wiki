@@ -1,4 +1,4 @@
-# cosmos 𒆧𒆳 kiš-mat  
+# cosmos 𒆧𒆳 kiš-mat
 
 In the Egyptian [cosmos](kish) and geography,  
 duality [𓈋](𓈋)[𓈇](𓈇)[𓅒](𓅒)  
@@ -91,7 +91,7 @@ total [𓇿](𓇿)[𓇿](𓇿)
 ⇔ ⋍totamadan TerDom tauta-matter? 𓋬MaTaThoMa Summa  ??  
 
 
-The core hieroglyphs and concepts formed huge clusters, which makes any ethymology decrepit.  
+The core hieroglyphs and concepts formed huge clusters, which makes any etymology decrepit.  
 𓊪=P 𓏏=T [𓇯](𓇯)=Air  
 Pater father  
 Photo  

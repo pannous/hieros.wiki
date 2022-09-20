@@ -23,7 +23,7 @@ Todo: remove polemics.
 𓇋 𓂧 𓄔 #jdn ʔuḏn  𐎜𐎄𐎐 ủ.d.n אוזן ózen 'Oschen' [[𓃾]]  
 𓇋 𓂧 𓄔 #ƒdn ὠτίον ōtíon ἀφτίον aphtíon 𐎜𐎄𐎐 ủ.d.n אוזן ózen (⇔ ‘Fotzen’ vulgar!) ⇔ audioⁿ  
 
-Linguists have good reason to be very cautious about putative etymologies: Some words exhibit such a complicated history that any '(un)educated guesses' or phonetic alignment would surely lead to completely wrong conclusions: Take the word lord<lourde<lowerd<louerd,loverd,laford<lhoaverd<hlāford < hlāfweard :  hlāf “bread” + weard “guardian” : loaf-warden if you will. Without historic background any ethymology would certainly be misguided, the correct derivation impossible to guess.  
+Linguists have good reason to be very cautious about putative etymologies: Some words exhibit such a complicated history that any '(un)educated guesses' or phonetic alignment would surely lead to completely wrong conclusions: Take the word lord<lourde<lowerd<louerd,loverd,laford<lhoaverd<hlāford < hlāfweard :  hlāf “bread” + weard “guardian” : loaf-warden if you will. Without historic background any etymology would certainly be misguided, the correct derivation impossible to guess.  
 
 There is a gradient between words which [possibly should be connected](missing-connections) on wiktionary, but are left out because of doubt and words which should be connected but are actively rejected because of dubious arguments and "formal difficulties".  
 

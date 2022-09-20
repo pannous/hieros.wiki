@@ -1,4 +1,4 @@
-𓄟𓂓[[𓄛]] մաշկ, կաշ mašk kaši kaʃi [[𒋢]] KUŚ:skins цəа კანი askɑni skin masker > 𓂓𓄛 կեղեւ kɛʁɛv < dçer 𓆓𓎛𓂋𓄜  
+𓄟𓂓[[𓄛]] մաշկ, կաշ mašk [[𓄡]] kaši kaʃi [[𒋢]] KUŚ:skins цəа კანი askɑni skin masker > 𓂓𓄛 կեղեւ kɛʁɛv < dçer 𓆓𓎛𓂋𓄜  
 𓆓 𓎛 𓂋 [𓄛](𓄛)  DER 𓎅  
 𓂧 𓎛 𓂋 [𓄛](𓄛)  DER 𓎅  
 𓍱 𓊃 𓅓 𓄛  leather roll ⇔ shism? [[script]]er?  

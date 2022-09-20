@@ -1,5 +1,6 @@
 Phono-semantic matching  
 
+
 Stronger than soft [[alignment]]  
 Weaker than [[permutation]] and [[reverse]]  
 
@@ -18,10 +19,10 @@ Chinese has a large number of homo/heterotonal homophonous morphemes, which woul
 
 合羽 (kappa) for the Portuguese capa, a kind of raincoat. The characters can mean "wings coming together", as the pointed capa resembles a bird with wings folded together.  
 
-# forced associations  
+# forced associations
 in times when syllabic signs and the letters of the alphabet where not abstract but defined through their ( [[rebus]] ) root, naturally all words using those signs became strongly associated. This was sometimes alleviated through [[complement]] orthograpyh.  
 
-# desired ambivalence  
+# desired ambivalence
 
 One strong feature of symbolic and even spoken languages per se is that parts can be associated in myriad ways, children do this conciously and unconciously and have to unlearn those associations which are not supported by their environment.  
 
@@ -44,14 +45,14 @@ The canonical reading
 𒌋𒌋𒌆𒇻 u-tul-lu is not necessarily 'false'  
 𒌋𒌋𒌆𒇻 w-tur-ru Wärter [[guard]] resonates with the classical reading of [[𓀸]] ⋍ ward ⋍ wait'er  
 
-# inverse rebus principle  
+# inverse rebus principle
 _𒉺𒋢 	pas'pa-su | duck | بت bat ( 𓅭  
 
 
-# acronym readings  
-Acronym readings are an extreme form of PSM and can yield almost anything, any connection in any language.  
+# acronym readings &
+# subunit matching
 
-# subunit matching  
+Acronym readings are an extreme form of PSM and can yield almost anything, any connection in any language.  
 This is why in the analysis of words in the dictionary corpus, splitting long sequences of signs into short meaning-lets instantly yields absurd connections at the scholars volition. Most of them likely wrong. Under all circumstances must a most exhaustive matching be preferred to a subunit matching. Prime example being  
 
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱 [[𓌝]] horse chariot  
@@ -63,7 +64,11 @@ On the other hand [[alphabetic-change]] can broaden the possibile associations e
 This quickly results in the [[wildcard-fallacy]]  
 𓎛 𓇳 𓎛 | forever eternal | √[[DURA]]  
 
-# calques  
+# reinterpretation of names
+PSM reinterpretation of corrupted [[name]]s is ubiquitous [[Bad-Linguistics]] 
+
+
+# calques
 
 
 Icelandic  DANGER: PIE!  
@@ -121,4 +126,11 @@ https://i.imgur.com/myAP5W8.png
 𒂊𒈬𒊏𒁍 	father-in-law ⇔  Hammurabi 𒄩𒄠𒈬𒊏𒁉  
 𒂊𒈬𒊏𒁍 	Raben-Vater ! PSM  
 
+
+# capital Memphis PSM
+The Greek forms of Egypt (Αἴγυπτος) were borrowed from Late Egyptian (Amarna) Hikuptah or "Memphis", a corruption of the earlier Egyptian name ⟨ḥwt-kȝ-ptḥ⟩ 𓉗𓏏𓉐𓂓𓏤𓊪𓏏𓎛 meaning "Home of the ka (ghost) of Ptah", the name of a temple to the god Ptah at Memphis.
+
+# nectar
+𓈖 𓆓 𓇛 𓅓 ⲛⲟⲩⲧⲉⲙ <> nectar νε- or νη- "not" plus κτα- or κτεν- "kill", meaning "unkillable", thus "immortal"
+𓈖 𓆓 𓇛 𓅓 ⲛⲟⲩⲧⲉⲙ <> 𓂜𓏱 •nec.muer™ "immortal"  *neḱ- (“perish, disappear”) + *-tr̥h₂ (“overcoming”) 
 

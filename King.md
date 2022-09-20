@@ -1,4 +1,11 @@
-Kingship was an important [[inventions]]  
+𓌢 Kin <> Kingship was an important [[inventions]]  
+
+Kings as humans and gods:
+A40 …	𓀭 𓀮 𓀯 𓀰 𓀱 𓀲 𓀳 𓀴 𓀵 𓀶 𓀷 𓀸 𓀹 𓀺 𓀻 𓀼 𓀽 𓁚
+C1 …  𓁛 𓁜 𓁝 𓁞 𓁟 𓁠 𓁡 𓁢 𓁣 𓁤 𓁥 𓁦 𓁧 𓁨 𓁩 𓁪 𓁫 𓁬 𓁭 𓁮 𓁯 𓁰 𓁱 𓁳 𓁴 𓁵
+# 𓇓 𓏏 𓀻 sultan 𓇓 𓏏 𓈖 <> [[sit]] 𓀻 𓀼 𓁖 <> [[seat]]
+󳂘 󳂙 󳂚 󳂛 󳂜 󳂝 󳂞 󳂟 󳂠 󳂡 󳂢 󳂣 󳂤 󳂥 󳂦 󳂧 󳂨 󳂩 󳂪 󳂫 󳂬 󳂭 󳂮 󳂯 󳂰 󳂱 󳂲 󳂳 󳂴 󳂵 󳂶 󳂷 󳂸 󳂹 󳂺 󳂻 󳂼 󳂽 󳂾 󳂿 󳃀 󳃁 󳃂 󳃃 󳃄 󳃅 󳃆 󳃇  
+󳃘 󳃙 󳃚 󳃛 󳃜 󳃝 󳃞 󳃟 󳃠 󳃡 󳃢
 
 The bureaucratic and ceremonial rules for passing kingship between generations, successor and locations were central to the formation of civilization.  
 
@@ -17,6 +24,10 @@ Early names for this title are:
 𓇓 سُلْت sult = rye  
 
 # 𓇔 Roggen rye ⇔ Ray Raj Rex Regul regent 𓇓 𓏏 𓈖
+
+𓂋 𓐍 𓏛 𓀀 | wise man | Rick rekmer <> regent raj king  latin reading 𓂋 𓐍 sage ( 𓂋 os ) <> gudrys
+𓂋 𓐍 𓏛 𓀀 | wise man | 𐎈𐎋𐎎 ḥkm חכם khakhám حَكِيم ḥakīm חַכִּים ḥakkīm <> Joachim "brother"!?
+
 
 𒊑𒂍𒌝 re-ᵍe-um™ regum regent 𒉺𒇻 SIPA “shepard” rē'ûm  רֹעֶה roʿɛ̂ “herdsman” رَاعِي rāʿī => roy roi [[king]]  
 𒊑𒄿𒌝 (re-i-um)  

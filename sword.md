@@ -1,7 +1,8 @@
-# sword
+# sword ϫⲟⲣϯ ⲥⲏϥⲉ
 
 𓋴 𓆑 𓏏 𓌪 | [[sword]], knife  
-𓊃 𓆑 𓏏 𓌪 | [[sword]] | ⲥⲏϥⲉ Schwert  
+𓊃 𓆑 𓏏 𓌪 | [[sword]] | ⲥⲏϥⲉ Schwert <> Schnitt [[ⲏ]]
+𓊃 𓆑 𓏏 𓌪 | [[sword]] | ϫⲟⲣϯ knife, sword
 𓎡 𓆑 𓏏 𓌪 | gash |  
 
 𓇋 𓋴 𓆑 𓏏 𓅪  | disorder | as¬order < •bisorder бес-order ☑  

@@ -1,6 +1,6 @@
 care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]  
 
-[[𓄣]] coeur core  
+[[𓄣]] coeur core <> [[guard]]
 [[𓂋]] цур cur “at”  
 [[𓂋]] à according [[preposition] : to, of, …  
 [[𓐍]] 𓂋  care(of) [[preposition] :  with, near, under (a king), speak (to), by (of agent)  

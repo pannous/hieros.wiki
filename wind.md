@@ -1,29 +1,47 @@
 𓍬 wound 𓏲 𓍢 wirbel vɛɾkʰ wirk werk wrack уад wad “wind”  
 
-𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  
-
-𓊡 𓏲 #ṯꜣw 𒅎 TU tahoː@Brahui #ṯꜣw •thawa? тӧв töv@Uralic tuul Karelian: tuuli √turn? tornado  
-
-𓊡 𓏲 #ṯꜣw ⇔ 𓅱 𓏏 𓊡, 𓊡 𓅱 reverse  
-𓅱 𓏏 𓊡 #wⁿt •wind!  
-𓊡 𓏲 •wind  
-𓊡 𓅱 vent (silent t)  
-
 𓊡 ⋍ [[𒆤]]  
 
-𓋁 𓃀 𓏏 𓊡     the east wind  
-𓋁 𓊡 𓏏 | the east wind | le Vente @ [[Levante]]  
+# wind 𓊡 𓊝
+𓅱 𓏏 𓊡 #wⁿt •wind!  
+𓋁 𓃀 𓏏 𓊡 the East Wind  Thai-Feng ~ 东风 大风 太风 tàifēng 𓊡 𓏲 #ṯꜣw typhoon 
+𓃀 𓏏 𓊡 Phoenit <> [[Phoenix]]
+凤 feng Phoenix <> 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan
+𓊡 𓅱 vent (silent t)  
+𓊡 𓏲 •wind < [[bent]] in 𓃀 𓏏 𓊡
+𓏃 𓈖 𓏏 𓊝 sail upstream, travel southward <> 𓋴 𓊪 𓈖 𓂝 𓊛  spinᵈ 
 
+# tornado
+𓊡 𓏲 #ṯꜣw 𒅎 TU tahoː@Brahui #ṯꜣw •thawa? тӧв töv@Uralic tuul Karelian: tuuli √turn? tornado  
+𓊡 𓏲 #ṯꜣw 大风 太风 tàifēng 𓊡
+𓊡 𓏲 #ṯꜣw ⇔ 𓅱 𓏏 𓊡, 𓊡 𓅱 wind reverse 
+
+# storm çorᵐ
+𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  
 𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God <> 𓆄 𓅱 𓇳 sun [[Salam]] 
+𒊭𒊒 	šaru wind
 
+𒊬𒈤𒋗𒋾 	šar meḫ šuti  
+𒊬𒈤𒋗𒋾 	south wind  
+
+𒅎 ᵡIMᶥ քամի kʿami  wind  
+
+# cruise
+𓐍 𓋴 𓍙 𓆑 𓏏 𓊛 	sail upstream 	cruise…
+𓐍 𓋴 𓍚 𓇋 𓇋 𓏏 𓊛 
+
+# kamin?
 𒅒 wind rose ⇔  
 𒅎 ᵡINM ἄνεμος ánemos “wind, breeze”  
 𒅎 ᵡIMᶥ քամի kʿami  wind  
 𒅎 ᵡIMᶥⁿ 𒋛𒈨𒅔 si-me-in “air”	салгын salgın@Turk/Mongol  
 
-𒊬𒈤𒋗𒋾 	šar meḫ šuti  
-𒊬𒈤𒋗𒋾 	south wind  
+# levante
+𓋁 𓃀 𓏏 𓊡 | the east wind 
+𓋁 𓊡 𓏏 | the east wind | le Vente @ [[Levante]]  
 
+
+# wind#2
 Wind strong Romance / Germanic root  
 
 𓊡[[𓏲]] ventᵘˢ [[wind]] < પવન pavan पवन pavana [[PAN]](gale) @ [[PUNT]] bend  
@@ -174,3 +192,9 @@ KUR
 
 𒊏𒈠𒉡 	ra-ma-nu ⇔ ʳāñme ⇔ 𒅎 ᵡINM ἄνεμος ánemos, “wind, breeze”  
 𒊏𒈠𒉡 	self  
+
+Phoenix 凤 feng < 烏 隹 𓄿 [[π]]nix < [[niao]] 鸟 𓈖𓇋𓅱𓅦
+
+# sailors
+𓂙 𓈖 𓏌 𓅱 𓀀 
+𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 	sailors, workmen 	Afrikan < Ap.Row <> Hapiru

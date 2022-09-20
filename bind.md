@@ -2,6 +2,10 @@
 
 𔐠 bind bi'hand #LIGARE  
 
+[[𓇦]] <> 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 korb zerr tear
+
+[[𓃀]] bind 󳠊 ⇔ to tie  баттын battyn
+
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
 bind < bin.[[do]] < bi [[2]] ⇔ combine [[part]]ner but very productive root on its own ⇔ [[box]] [[pack]]  

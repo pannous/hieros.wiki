@@ -5,9 +5,18 @@
 [[𓄿]] 𒄩𒀀𒊏𒀸 ḫāras eagle ⇔ horus [[𓅃]]  
 [[𓄿]] h₃érō “eagle, large bird” hawk < Hierakon  
 [[𓀪]] [[Ger]]os at [cir](kur)cus  
+[[𓅃]] [[𓅆]] 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 [[Horus]] ≈ Bundesadler
+_ heir
+󳑔 󳑕 󳑖 󳑗 󳑘 󳑙 󳑚 󳑛 󳑜 󳑝 󳓭 󳓮 󳔁 󳔂 󳔃 󳔄 󳔅 󳔆 󳔇 󳔈 󳉮
+󳄔 󳄕 󳄖 heirat
+
 [Heraldry](stamp)  
 
-󳑔 󳑕 󳑖 󳑗 󳑘 󳑙 󳑚 󳑛 󳑜 󳑝 󳓭 󳓮 󳔁 󳔂 󳔃 󳔄 󳔅 󳔆 󳔇 󳔈 󳉮
+![󳲬 coat of arms eagle](http://img01.deviantart.net/2827/i/2013/065/4/a/coat_of_arms_eagle_by_chr1salbo-d5x5mtt.png)
+![󳲬 coat of arms rome](https://i.pinimg.com/736x/a0/53/89/a053892337c8c7c0c8ee33c0c2fd1e04.jpg)
+
+𔖡 𓎬 𓋹 #VITA #VIR 𔕖 𔕗 𐘍 𐀼 za 𓋹 sank™ 󴙾 𔓙 𔗆 sa₄ sun 󴃥 󴅃 󴃨 󴃭  󴁴 󴁶 󴤞 󴤟
+
 
 𔐂  
 𔐕 #HEROS hero  

@@ -24,6 +24,10 @@ IF these words are indeed similar we can relate
 Our suspicion is that these words are related, albeit representing different stages:  
 [[𓆭]][[𓅓]]𓉐 তামীঘৰা tamighora তম্বু tombu tanbu [[𓆭]][[𓅱]]𓉐 tent  
 
+𓎛 𓏏 𓍔 𓄿 𓏤 | sail | ἱστίον histíon 𓊢 𓊡 
+𓎛 𓏏 𓍔 𓄿 𓏲 󴤬 | set sail | <> [[st]] [[𓊢]] stand …
+𓎛 𓏏 𓍔 𓄿 𓏤 | sail, awning (Markise)| τέντα ténta  ტენტი ṭenṭi *tenda *tendita <> tent +++
+
 The 𓉐 ঘৰা ghora კარავი ḳaravi : چادر çadir reading is crystal clear  
 
 𓄚𓈖𓋳 oxen/oxel 𐎀𐎅𐎍 ảhl אוהל \ אֹהֶל óhel [[𓉔]] hall ?  

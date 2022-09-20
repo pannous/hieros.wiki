@@ -1,6 +1,22 @@
-[𓏮](𓏮)  
+[𓏮](𓏮) two [[2]] 
 [𓈇](𓈇) tawi  
-[[𓌟]]  
+[[𓌟]] toe
+[[𓈋]] dual
+[[𓂓]] [[𓃒]] Taur vs Karbull
+[[𓃅]] ⋍ 𓃃 𓄹 𓏤 toe ⇔ 𓌟  tau, endow
+[[𓌟]] toe
+[[𓋲]] [[Tuch]] 𒌇𒆠𒈨 𒌇𒈾   
+[[𓌢]] twin šin kin ⲥⲛⲁⲩ <> tong ≈ [[syn]] 
+[[𓂞]] Hände han.di
+[[𓏙]] DU <> deo theo 
+[[𓇮]] DU
+[[𓏚]] DU 2 vs DURA 3 
+[[𒐀]] DIDLI  
+[[𒆕]] DU 
+[[𒁲]] DI 
+[[𒉌]] DIG 
+[[𒌇]] TUK 
+[[𒀭]] dingir •Twinger <> andro [[𓊹]] #nTr
 
 𒅆𒈾 	ši-na •zwin שני shnai  
 𒅆𒈾 	SIG₇-na™ second  

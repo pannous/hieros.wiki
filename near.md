@@ -29,3 +29,6 @@
 𓐍 𓂋 𓀒 | (non-enclitic part.) and, further | car
 
 təkən "root" ?
+
+邇 *njelʔ near vs
+尼 •ɳˠiɪ stop

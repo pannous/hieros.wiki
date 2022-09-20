@@ -2,13 +2,14 @@
 
 [[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
 [[𓆖]] stur < [s](causative)'[[dure]] धीर dhīra  
-[[𓊢]] Stamm [[stand]] then dann  
+[[𓊢]] Stamm [[stand]] then dann 󴐵 󴐶 󴐷 󴐸 󴐹 󴐺 stick 󴐺 stint 󴐷 mast @ sail [[𓊡]]
 [[𓊨]] [[stand]] гӏант ɣənt still stell stasis [[sit]] [[𓃩]][[𓃫]][[𓐣]]𓀭 [[seth]] [[set]] steh stuck gestaag  
-[[𓊨]] stāre = stand ⇔ stare star 𓇼 starr  
+[[𓊨]] stāre = stand ⇔ stare star 𓇼 starr 󴒃 stair [[𓊨]] 󴑥 󴑦 󴑧 stätte
 [[𓊍]] [[stair]] (chair) [[step]] stapel stack stow store aside  
 [[𓊃]] ⋍ zu 之在住隹 [shut](stand) steingja stänga √Stange  *stegʰ sting stiff  
 [[𓅹]] 𐍃𐌹𐍄𐌻𐍃 sead@Irish settle Sitz sitas stilt  (with S [[𓈙]])  
 [[𓍞]] straighten? s'raise  
+[[𓀻]] 𓀼 𓁖 seat stuhl θᾶκος sthâkos 𓎛 𓊨 𓏏 𓆱 chair < cadira > [sit](sit) <> sultan
 [[𓍿]][[𓎀]] strings?  
 [[𓍿]][[𓎀]][[𐀲]] : 𐀲-𐀵-𐀗	ta-to-mo	σταθμός Stätte stable  
 𓏏𓅱𓏏[[𓀾]] statue [[totem]] [[title]]  

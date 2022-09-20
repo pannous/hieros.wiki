@@ -1,5 +1,7 @@
 [𓋁](𓋁)  
 
+󴕞 󴕟 󴕠 󴕡 󴕢 󴕣 󴕤 󴕥 󴕦 󴕧 󴕨 󴕩 󴕪 󴕫 󴕬 󴖘 󴖙 󴖉 
+
 𔓛 #ORIENS east  
 
 𓏏 𓋁 𓏮 | east, eastern, left-hand, the East | 1. the East 2. [[Thai]] side  
@@ -67,3 +69,5 @@ Lebanon 𓂋𓏠𓈖𓈖𓈉 old form Ruben? Rugammon El'Gammon > Canaan? ⇔ Rw
 𓋁 𓏏 | the East |  
 𓋁 𓏏 𓃀 𓊖 𓏏 𓏤 | the East |  
 𓋁 𓏏 𓏏 | the East | Lebant / Lebanon / Levante / Steppeƒ / vs sharq ssaban : east wind Hin saba, Per ssaba  
+
+󴕝 󴖗 [[west]] & vostok = east
