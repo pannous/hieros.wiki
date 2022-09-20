@@ -2,7 +2,7 @@
 
 [[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
 [[𓆖]] stur < [s](causative)'[[dure]] धीर dhīra  
-[[𓊢]] Stamm [[stand]] then dann 󴐵 󴐶 󴐷 󴐸 󴐹 󴐺 stick 󴐺 stint 󴐷 mast @ sail [[𓊡]]
+[[𓊢]] Stamm [[stand]] then dann 󴐵 󴐶 󴐷 󴐸 󴐹 󴐺 stick 󴐺 stint 󴐷 mast @ [[𓊡]] ἱστίον histíon 
 [[𓊨]] [[stand]] гӏант ɣənt still stell stasis [[sit]] [[𓃩]][[𓃫]][[𓐣]]𓀭 [[seth]] [[set]] steh stuck gestaag  
 [[𓊨]] stāre = stand ⇔ stare star 𓇼 starr 󴒃 stair [[𓊨]] 󴑥 󴑦 󴑧 stätte
 [[𓊍]] [[stair]] (chair) [[step]] stapel stack stow store aside  

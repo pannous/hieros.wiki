@@ -21,12 +21,12 @@ One of the biggest [[inventions]] of urbanization!
 𓊡 بادبان bâdbân
 
 # hides [[skin]]
-𓎛 𓏏 𓍔 | sail, awning (Markise) | τέντα ténta ტენტი ṭenṭi *tenda *tendita <> tent +++
+𓎛 𓏏 𓍔 | sail, awning (Markise) | τέντα ténta ტენტი ṭenṭi *tenda •tendita tent 
 𓎛 𓏏 𓍔 𓄿 𓏤 | sail, awning (Markise)| τέντα ténta 
 𓎛 𓏏 𓍔 𓄿 𓏤 | sail | ἱστίον histíon 𓊢 𓊡 <> hides [[skin]]s
 𓎛 𓏏 𓍔 𓄿 𓏲 󴤬 | set sail | <> [[st]] [[𓊢]] stand …
 
-# leeward layers 
+# leeward layers
 𓊡 layar ⲗⲁⲩⲟ #lauo (sic)
 
 𒈠𒊩𒇻 	ma-šal-lu 	a boat | [[mar]]sail  

@@ -6,7 +6,7 @@
 [[𓏘]] [kudurru](https://en.wikipedia.org/wiki/Kudurru) גדר gader Gatter fence ⇔ [[guard]] 
 [[𓄣]] √cure ხურავს  xurɑvs secure বন্ধ করা bôndh kôra סָגַר sagár 𐎒𐎂𐎗 sera къовла  qʼɔ͡ʊlə аркра   ɑrkʼrɑ SHUT  
 [[𓄣]] [[care]] ™
-[[󳈓]] guard ⇔ 𓃒 gaw "cow" 󳈒 󳈓 󳈔 󳈕 󳈖 [[herd]]
+[[󳈓]] guard ⇔ 𓎼 𓅱 𓃒 gaw "cow" 󳈒 󳈓 󳈔 󳈕 󳈖 [[herd]] < 𓃒
 
 
 𒀀𒌅 #wardu Wart guard worker slave @ [[Kerker]]  
