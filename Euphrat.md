@@ -4,6 +4,13 @@
 → Old Persian: [[𐎢]][[𐎳]][[𐎼]][[𐎠]][[𐎬]][[𐎢]] (u-f-r-a-tu-u /Ufrātu/)  
 
 𒄷𒁓  Hubur Euphrates "watercourse" or "netherworld"  
+𒄩𒀀𒁉𒅖 /ḫāpis/ river (Luwian) PIE *h₂ep:  āp “water” अप् áp “water”  
+𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
+
+# Hapiru™ vs Euphrat
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 
+𓎛 𓊪 𓈘 | Nile | 
+
 
 EU ⇔ 𒀀𒀀𒋻 µWater [[𓈗]] EAU  
 EU ⇔ [[𒀀]]𒇉 ÍD.r 𓇋 𓏏 𓂋 𓈘 [[water]]  

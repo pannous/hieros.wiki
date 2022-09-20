@@ -1,5 +1,7 @@
 [[𓅆]]
 [[𓅃]] Horus Harpies Har.bicht #bik 
+[[𓅃]] Horus < [[𓄿]] [𓅀](𓅀) Häher [[𒄩]][[𒀀]][[𒊏]][[𒀸]] ḫāras h₃érō Heron < Geier [[𓅐]] gyp
+[[𓅆]] Greif غَرْب ḡrb غُرَاب ḡurāb kolkrabe crow  
 [𓅄](𓅄) 𓅃 𓅅 𓅊  
 [[𓁛]] 𓁜 𓁝 𓁞
 𓅌 𓅎 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 #Sep in 𓈵 Sep-d (Sopdu)

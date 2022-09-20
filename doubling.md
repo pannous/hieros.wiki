@@ -93,3 +93,5 @@ i-i-ti wāte waten "walk"
 
 
 𓎼 𓃀 𓎼 𓃀 𓀉 𓅪 | be lame | Krüppel 
+
+𓂝 𓅓 𓂝 𓅓 𓐢 | container (for bread etc..) | amphore ? [[doubling]]

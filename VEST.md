@@ -1,8 +1,9 @@
 Vest is a strong root for clothing:  
 
+𓎛 𓃀 𓋴 𓋳 húphasma ὕφασμα  
 𓎛 𓃀 𓋴 𓋳 ha.Vest < harvest haarbast bast 𓃀 𓋴 𓋳  
 
-# bast < bark  
+# bast < bark
 * 8th millennium bark cloth Çatalhöyük bast fibers from oak => **barkcloth** Guangxi ⋍5900 BC => [[Austronesia]] 3000 BC  
 𒁀𒊭𒈬 	ba-ša-mu  
 𒁀𒊭𒈬 	sackcloth  

@@ -1,4 +1,4 @@
-# court  
+# court
 
 see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]  
 
@@ -11,7 +11,11 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 
 𓍿 𓂋 𓀀 𓁐 𓏥 | (collective n.) man, men, mankind, Egyptians | courtship  
 
-# Kursaal  
+𓈖𓇥𓂋𓏏𓀜 Nieder [[court]] "prison" [[Kerker]]
+𓈖𓇥𓂋𓏏𓀜 incarceration
+𓈖𓇥𓂋𓏏𓀜 underground 𓌨 <> [[necro]]polis
+
+# Kursaal
 𒆠𒊩𒇻 	ki-sal-lu Kursaal > Vorsaal  
 𒆠𒊩𒇻 	forecourt  
 

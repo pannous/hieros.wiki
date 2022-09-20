@@ -5,6 +5,10 @@ Mycenaean 𐁁𐀓𐀠𐀴𐀍 ai-ku-pi-ti-jo (egyptian)
 
 The Greek forms of Egypt (Αἴγυπτος) were borrowed from Late Egyptian (Amarna) Hikuptah or "Memphis", a corruption of the earlier Egyptian name ⟨ḥwt-kȝ-ptḥ⟩ 𓉗𓏏𓉐𓂓𓏤𓊪𓏏𓎛 meaning "home of the ka (soul) of Ptah", the name of a temple to the god Ptah at the capital Memphis .
 
+Likely but unattested are [[PSM]] associations of
+𒂍[[𓅀]] É-gyptos 𓅐  <> 𓅒
+𒂍𒃲[[𓆤]] هَيْكَل haykal-bita 𓆥 𓅉 <> temple of Ptah 
+
 Obsessed with [[steady]]ness, we may connect  
 
 𒈬𒄒𒁍   mu-qip-pu µ√keeper engypto engyvtos ἐγγυητής enguētḗs ma.kefil makafīl كَفِيل  

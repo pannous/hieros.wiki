@@ -54,11 +54,28 @@ Köner "He, king"
 X sunki-r hatamti-r ... 		"X, der König (sunki-) von Elam (hatamti-), ..."  
 u sunki-k hatamti-k ...		"ich, der König von Elam, ..."  
 
-Inanimate 3rd noun suffixes
+
+# Possessiv pronouns
+1a. u₃-me von-mir ( LE u≠u₂ )
+1b. u₃-pi of-I
+1c. -i-pi-na ~ ip-na ~ upon / of / von I
+2. nun nu-un ni-von
+3. -r 𓂋 / 𓆑 •ver for er
+
+# Ich ego ( Elamite )
+𒅇 U3 [[ego]] ich in :
+
+# we ~ me ( Elamite )
+𒅇𒉿 u₃-pi of-I <> upon-I 
+𒅇𒈨 u₃-me of-me ( 𒅇 ego )
+
+
+# Inanimate 3rd noun suffixes
 -Ø
 -me ([sunki-me] “kingdom, kingship”)
 -n ([siya-n] “temple,” [muru-n] “earth”) 
 -t ([hala-t] “clay, mud brick”)
+
 
 Aus Postpositionen entwickelte Kasussuffixe gibt es erst in spätelamischer Zeit, die älteren Sprachstufen unterscheiden einen Kasus nur beim Personalpronomen (Nominativ und Akkusativ, siehe unten). Einen Artikel gibt es nicht. Das Elamische ist keine Ergativsprache, für transitive und intransitive Sätze werden dieselben Subjektformen verwendet.  
 

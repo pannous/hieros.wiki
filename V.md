@@ -1,5 +1,7 @@
 [[𓆑]] •ver वहि  vhi ƒhe the  
 [[𒌋]] [[with]]  
+[[𒌋]] ≠ [[𐎓]]	ʿ  	ʕ 	𐤏 	ܥ 	ע 	ع •Eck @ Ugarit
+
 [𓐃](𓐃)  
 e < و vowel < whirl < •ghvrl < curl  
 

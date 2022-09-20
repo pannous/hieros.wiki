@@ -1,4 +1,4 @@
-# Kerker ⇔ [[kur]] court [[wanderwort]]  
+# Kerker ⇔ [[kur]] court [[wanderwort]]
 
 Kerker carcer कारागार kārāgār ከርቼሌ kärčele כֶּלֶא kéle geôle cárcel karabus ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia εἱρκτή ᶜheirktḗ סֹהַר sóhar  
 
@@ -13,7 +13,9 @@ cárcere কারাগার karagar کاراگار kārāgār  சிறை c
 [[𒋢]]𒂡𒂡 /šeršer/, “chains“ @ Kerker  
 [[𒉠]]𒂡𒂡 /šeršerratu/ “chains”  
 [[𓌨]] [[Kur]] vs Turm טורמע turme тюрма tjurma төрмә törmä турма́ turmá türmə тьмьница tĭmĭnica цямні́ца cjamníca 𓏠 𓈖 ?  
-𓈖𓇥𓂋𓏏𓀜 Nieder:court "prison"  
+𓈖𓇥𓂋𓏏𓀜 Nieder:court "prison" 
+𓈖𓇥𓂋𓏏𓀜 incarceration
+𓈖𓇥𓂋𓏏𓀜 underground 𓌨
 
 𓊨 ϣⲧⲉⲕⲟ šteko ⇔ Stätte Stadt city  
 

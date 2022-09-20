@@ -2,12 +2,14 @@
 
 One of the biggest [[inventions]] of urbanization!  
 
-ϣϭⲏⲣ shore > sail  
+𓊡 𓏲 #ṯꜣw > ϣϭⲏⲣ shore > sail  <> 𓊡 [[wind]]
 
-𓊡 𓏲 #ṯꜣw / [[wind]]
+𓊡 𓏲 #ṯꜣw 도ᇧ twòsk 돛 돗 dot <> [[𓄛]]
 
-𓐢 𓂋 𓅱 𓀀 𓏥 | sailors, workmen | 
-𓐢 𓐢 𓐢 𓀀 𓀀 𓀀 | sailors | 
+𓎛 𓏏 𓍔 𓄿 𓏤 | sail | ἱστίον histíon 𓊢 𓊡
+
+𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | sailors | √apra აფრა "sail" 
+
 
 # Fahnen windfang
 𓊡 πανί paní 
@@ -16,9 +18,18 @@ One of the biggest [[inventions]] of urbanization!
 
 # plane [[phoenix]] fur? 𓇋𓆃
 𓊡 风帆 fēngfān <> Phoenix 凤 feng <> 凡 *buŋ “wind” Proto-Sino-Tibetan
-𓊡 აფრა apra puri purje  पाल pāl پال pāl ପାଲ palô ໃບ bai 
 𓊡 plachta 
 𓊡 بادبان bâdbân
+
+𓐢 აფრა apra puri purje  पाल pāl پال pāl ପାଲ palô ໃບ bai “sail”
+𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | sailors | √apra აფრა "sail"
+𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | sailors | Hebrew 𓐑 𓂋 𓅱 𓐢 rowers @ Nile 𓎛 𓊪 𓅱 𓐑 𓃒   
+𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | workmen | laborer
+𓐢 𓂋 𓅱 𓀀 𓏥 | sailors, workmen | Arbeiter
+𓐢 𓐢 𓐢 𓀀 𓀀 𓀀 | sailors |  
+
+# leeward layers < labor
+𓊡 layar ⲗⲁⲩⲟ #lauo (sic)
 
 # hides [[skin]]
 𓎛 𓏏 𓍔 | sail, awning (Markise) | τέντα ténta ტენტი ṭenṭi *tenda •tendita tent 
@@ -26,19 +37,14 @@ One of the biggest [[inventions]] of urbanization!
 𓎛 𓏏 𓍔 𓄿 𓏤 | sail | ἱστίον histíon 𓊢 𓊡 <> hides [[skin]]s
 𓎛 𓏏 𓍔 𓄿 𓏲 󴤬 | set sail | <> [[st]] [[𓊢]] stand …
 
-# leeward layers
-𓊡 layar ⲗⲁⲩⲟ #lauo (sic)
+𓊡 𓏲 #ṯꜣw 도ᇧ twòsk 돛 돗 dot <> [[𓄛]]
+
 
 𒈠𒊩𒇻 	ma-šal-lu 	a boat | [[mar]]sail  
 
-
-𓐢 𓐢 𓐢 𓀀 𓀀 𓀀 | sailors |  
-𓐢 𓂋 𓅱 𓀀 𓏥 | sailors, workmen | ⇔ prow flotar *plew- πλέω float / sail ⇔ 𓂋 𓅱 row?  
-
-
 𓄂 𓏏 𓏤 | forepart (of animal), prow | քիթ kʿitʿ ⇔ paw  
 
-𓂝 𓊪 𓂋 [[𓐢]] 𓏜 | provide |  
+𓂝 𓊪 𓂋 [[𓐢]] 𓏜 | provide | offer a[[port]] part
 
 𓏅 𓈖 𓏏 𓊝 | sail upstream, travel southward | <> [[wind]] front
 𓏃 𓈖 𓏏 𓊝 | sail upstream, travel southward |  

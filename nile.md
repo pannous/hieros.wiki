@@ -8,7 +8,9 @@ Other names:
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | «Therapy»  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄩𒀀𒁉𒅖 /ḫāpis/ river (Luwian) PIE *h₂ep:  āp “water” अप् áp “water”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
-
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄷𒁓  Hubur "watercourse" vs Euphrates 
+𓎛 𓊪 𓐑 𓇋 𓇋 | (divinity) Hapy (one of the four sons of Horus) | 
+𓎛 𓊪 𓅱 𓐑 𓃒  |  Apis Bull
 
 If biblical Pishon is identical to the nile and there exists a phonetic connection to 𓎛 𓊪 𓈘 / 𓎛 𓂝 𓊪 𓈗 there are two explanations:  
 
@@ -28,3 +30,10 @@ Pishon ⇔ one of these forms for [[fish]] :
 
 Pish ⇔ Fluss *plew- “to fly, flow”  ⇔ fluō *bʰlewH- “to overflow” possibly *bʰleh₁- “to swell, blow”  
 Cognate with Ancient Greek φλέω phléō, “to abound” φλύω phlúō “to boil over”  
+
+
+# possible secondary connections with
+𓎛 𓂝 𓊪 𓏮 𓈘 | the Nile | •Harpy
+𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | sailors | Hebrew 𓐑 𓂋 𓅱 𓐢 rowers @ Nile 
+𓎛 𓃀 𓋴 𓋳 húphasma ὕφασμα "cloth" vs [[Tuch]] @ Tigris ? 
+𓉗𓏏𓉐𓂓𓏤𓊪𓏏𓎛 [[Egypt]] <> hide, carpet

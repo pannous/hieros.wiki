@@ -8,12 +8,18 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 
 𒀀𒉿𒇻𒌅  a-wi-lu-tu  •a'viraty humanity (Lamm < ram)  •viramtion ⇔ virality  
 
+consistently hidden 𓅓 im
+𓂋 𓍿 𓀀 <≈ 𓂋 𓅓 𓍿 𓀀 | humans |  ( 𓂋 rim, mouth )
+
+𓂋 𓅓 𓍿 𓀀 | humans | romancier 𓅓 𓍿 𓀀 Meute √motion meat 1000 possible connections --
 
 𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits, Regiment / Rechter / Rackers / Rookies / rect-pers?  
 𓂋 𓐍 𓏏 𓏛 | knowledge, amount, number | <> 1. the knowing 2. the numbers <> “people”
 𓂋 𓍿 𓀀 | man, men, mankind, Egyptians, humans | ⇔ 𓁷 / 𓂋 𓁻 reason race raš 𐀪 人 ris recruits  
 𓂋 𓍿 𓀀 | humans | Rotte ⇔ род rod : 𓅱 𓎛 𓇋 𓇋 𓏏 | tribe | from PIE *(H)rodʰ-éye-ti “to give birth”  
-𓂋 𓍿 𓀀 | humans | @raj king ?  
+𓂋 𓍿 𓀀 | humans | Rotte > Leute Ljudie Ⰾ Lyudi "people" λαός laós लोग log™ 𒇽 LÚ
+𓂋 𓍿 𓀀 | humans | @raj regent king ?  
+𓂋 𓍿 𓀀 | humans | Horde hurt @ Elamite <> Hero - herd
 𓂋 𓍿 𓀀 | human | mũndũ moto @ Bantu 𓂋 𓐝 𓍿 𓀀  
 𓂋 𓍿 𓀀 | underlings | [[𒀴]] ARAD 𒀵 ÁRAD slaves "rats"  
 𓂋 𓍿 𓀀 | underlings | under… 𓀀 𓍿 𓂋 [[reverse]]  
@@ -22,6 +28,9 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 𓍿 𓂋 𓀀 𓁐 𓏥 | (collective n.) man, men, mankind, Egyptians | [[court]]ship "Hof"  
 𓌨 𓂋 𓅱 𓀀 𓏥 | men | Kurer Kuren [[Kurd]] Kurios Carriener @[[Kur]] @ground @quarry @Kerker @Acre ⇔ fallen?  
 𓌨 𓂋 𓀀 𓁐 𓏥 | men | underlings Κυλλύριοι кулут kulut ⇔ 𓀒 𓐍 𓂋 𓀒 | enemy |  
+𓌨 𓂋 𓅱 𓀀 𓏥 | men | > Horde hurd Elamite ^^
+
+Change of 𓐍/𓅓 might hide [[𓆎]]
 
 𓂋 𓍿 | Retenu (Syria) |  𒋼𒉈𒊺𒌅  te-ne-še-tu “human kind”  
 𓊃 𓀀 | Man | Sir 𓀙 𓄊  

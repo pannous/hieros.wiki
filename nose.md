@@ -12,6 +12,8 @@
 
 𐀩-𐀀	re-aῥίς rhís / ῥῑ́ν rhī́n / Riecher “nose”   ⇔ rhinoceros PSM  
 
+𓈖 𓆑 𓏏 𓊡 𓏲 | breath, wind | נפש  𒆒 napāšum “to breathe” 𒍣 napištum “life” نَفْس nafs soul ነፍስ näfs נָשַׁם nashám 𓋹 
+
 𓄤 nefes groten = breathe  
 𓄤 numfashi = breathe  
 𓄤 nâšam 👃 @ [[nose]] נשם mꜣꜣ ܢܦܫ, ܢܫܡ nfaš (breathe)  

@@ -1,4 +1,4 @@
-# opposites  
+# opposites
 
 Egyptians love subtleties  
 [[𓀀]] ⋍ [[𓀂]]  
@@ -14,6 +14,8 @@ Examples:
 [[guest]] : host  
 balt : black  
 𒅆𒌨 ḪUL evil (eye)  𒄷𒉿𒀊𒉺𒀸 huwappa-, “evil, badness”  *upo  
+
+🆚 vs versus obverse 𓁷 𓁶 opposite
 
 x 🆚 y  
 macro : micro  
@@ -70,12 +72,12 @@ lie ստել		əstɛl		a¬stell a'stell
 sit նստել	nəstɛl	ne¬stell hin'stell : set sit [[steh]]  
 
 
-# auto-antonyms autantonyms  
+# auto-antonyms autantonyms
 Words that mean one thing and the opposite  
 
 a ∧ ¬a => ø  
 
-# contronyms  
+# contronyms
 https://en.wikipedia.org/wiki/Auto-antonym  
 Words that are their own #antonyms  
 screen: both to conceal and to display (as with films)  
@@ -98,7 +100,7 @@ sanction: "approve" or "penalize".
 table: "to discuss a topic at a meeting" (British English) or "to postpone discussion of a topic" (American English)  
 eve: The period of time when something is just about to happen or to be introduced Antonyms: evening, winter  
 
-# near contronyms  
+# near contronyms
 appealing vs appalling  
 
 附 fù add  : 负 fù subtract (fehl, Fuhre)  
@@ -121,3 +123,6 @@ KUR Mountain ⇔
 
 𓏱 to kill  марын (maryn)  
 𓏱 to die   мæлын (mælyn)  
+
+𓊻 necro 
+𓋹𓈖𓐍 •nakhᵘᵐ נשם נָשַׁם nashám ܢܦܫ 𓂊 nâšam 👃 "breath, life"

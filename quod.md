@@ -1,4 +1,6 @@
-# quod  
+# quod
+
+𓐪 #qd ≠ 𓊧
 
 quote quiz chat  
 

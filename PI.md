@@ -1,4 +1,4 @@
-# PI 𒉺  
+[[𒉿]] PI ≠ PA [[𒉺]]
 
 [[π]] peculiar [[ח]] p/kh change  
 [[π]] [[article]] [[bu]]  

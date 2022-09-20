@@ -68,3 +68,5 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 𒀭 𒈾 an-na "upper"  
 
 𓂋 𓏤 𓊪 𓅱 | (conjunctive) or | or pro?  r-pw ar'pwo > arba@Lithuanian  
+
+𓂝 𓊪 𓂋 𓐢 𓏜 | provide, equip (with), man (a vessel), aquire, incur (injury) | apropriate? offer aphuire aquire 

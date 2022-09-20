@@ -30,6 +30,10 @@ mir [[ma]]ra רָאָה ra'ah •reússō λεύσσω leússō ⇔ [[rise]]
 
 𔖫 𓋴 staff s/ǧ ?  
 
+# photor
+𓊪 𓏏 𓂋 | see, behold | photor > videor 
+𓊪 𓏏 𓂋 𓇋 | see, behold | causative spot spect
+
 
 nazar 1.  look, gaze, eye, evil eye  
 

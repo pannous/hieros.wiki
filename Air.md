@@ -1,5 +1,5 @@
 [𓇯](𓇯) air/area⇔Urea  
-[𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 Father proto St. Peter Petrus  
+[𓊪](𓊪)[𓏏](𓏏)𓇯𓀭 Father proto St. Peter Petrus Ptah
 
 𓇯 > 𓇲 ⇔ 𓋣  
 𓇯 > 𓇰 ≠ 𓇱  
@@ -37,8 +37,10 @@ Written as [𓄿](𓄿)[Aar](Aar)/Air
 
 𒅕𒉿𒌅 	ᵇer-pe-tu  perpetu  cloud @ 𓊪 𓏏 𓇯 𓀭  
 
+# Himmelsauge
+𒅇 ⋍ 𓊪 𓏏 𓂋 | see, behold | photor
 
-𓄿𓊪𓂧𓅬 bird ⇔ avis++ opther 'airpod' bird  
+𓄿 𓊪 𓂧 𓅬 bird ⇔ avis++ opther 'airpod' bird  
 
 𓇋 𓃀 𓏏 𓌦 bird-trap ⇔ trappen  
 
