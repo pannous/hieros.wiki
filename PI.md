@@ -1,6 +1,9 @@
 [[𒉿]] PI ≠ PA [[𒉺]]
 
 [𓇤](𓇤) pile
+[[𓉺]] pillar pipe
+[[𓉥]] 𓊁 palace [[bau]]
+
 
 
 [[π]] peculiar [[ח]] p/kh change  

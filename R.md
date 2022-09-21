@@ -1,7 +1,7 @@
-𓂋  
-𓎫 ⋍ ir/ri in Elamite  
+𓂋 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 re/ri/ir in Elamite   
+𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾 
 ⵔ R @ Berber  
-𓇳  
+𓇳 RA RE 
 Ր/ł/ƚ  
 [[𓂋]] [[𓎫]] [[𔐙]] [[𒊒]] [[𒌋]] [[𒊕]]  
 [[𓂋]] ⲣⲱ⳼ round [[rad]] [[𓇳]]  
