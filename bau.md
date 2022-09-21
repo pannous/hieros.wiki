@@ -1,5 +1,6 @@
 Proto-Indo-European *bʰúHt, from *bʰuH-.  
 [𓊅](𓊅) Baut battlements abode bad bed beith porch?:  
+[[𓉥]] 𓊁 palace pillar 𓍉 𓎂 𓉐 
 [[𒂦]] ⇔ [[𒆟]] KEŠDA Kiste casa > house  
 [[𒁈]] barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  
 [[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  

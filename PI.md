@@ -1,5 +1,8 @@
 [[𒉿]] PI ≠ PA [[𒉺]]
 
+[𓇤](𓇤) pile
+
+
 [[π]] peculiar [[ח]] p/kh change  
 [[π]] [[article]] [[bu]]  
 [[P]]  
