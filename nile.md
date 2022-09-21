@@ -7,6 +7,7 @@ The name nile is surely related to readings of [[𓈖]] n…
 Other names:  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | «Therapy»  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄩𒀀𒁉𒅖 /ḫāpis/ river (Luwian) PIE *h₂ep:  āp “water” अप् áp “water”  
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𔓳𔓷𔕷𔐞 hapat river  (Luwian)
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄷𒁓  Hubur "watercourse" vs Euphrates 
 𓎛 𓊪 𓐑 𓇋 𓇋 | (divinity) Hapy (one of the four sons of Horus) | 
@@ -35,5 +36,6 @@ Cognate with Ancient Greek φλέω phléō, “to abound” φλύω phlúō �
 # possible secondary connections with
 𓎛 𓂝 𓊪 𓏮 𓈘 | the Nile | •Harpy
 𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | sailors | Hebrew 𓐑 𓂋 𓅱 𓐢 rowers @ Nile 
+𓈘 | weaver | ὑφαίνω huphaínō  explicit river connection!
 𓎛 𓃀 𓋴 𓋳 húphasma ὕφασμα "cloth" vs [[Tuch]] @ Tigris ? 
 𓉗𓏏𓉐𓂓𓏤𓊪𓏏𓎛 [[Egypt]] <> hide, carpet

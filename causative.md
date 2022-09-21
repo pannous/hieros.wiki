@@ -276,3 +276,5 @@ Hebrew [[ה]] letter h < ch < the? ₪  causative from nouns / article for nouns
 
 
 𓊪 𓏏 𓂋 | see, behold | photor > videor, causative spot spect
+
+Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, net, needle, νῆτρον nêtron, “spindle” 

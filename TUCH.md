@@ -4,7 +4,7 @@
 [[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
 [[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati  
 [[𒋸]] tibir₄ < 𒋳 TAG + 𒉇/𒌆 TUG₂  
-𒌇𒆠𒈨 tuk-ki-me "wool"  
+𒌇𒆠𒈨 tuk-ki-me "wool"  тик- tik "sew"
 𒌇𒈾   tuk-na   "wool"@Elamite  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓋳 Totentuch shroud textile?  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Tayt, the goddess of weaving  
@@ -66,3 +66,5 @@ Classical Mongolian ᠲᠤᠭ (tug), ultimately from Old Chinese 纛 (OC *duːɡ
 
 𓈘 | weaver | 𓈖 നെയ്ത്തുകാരന്‍ ney'ttukāran‍ näh'[[tuch]]
 𓈘 | weaver | نَسَّاج nassāj 𓈖
+
+𓌻 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐 | weavers | תָּפַר tafár reverse 𓀀 𓏏 𓇋 𓇋 𓂋  vs Töpfer

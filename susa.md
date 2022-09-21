@@ -11,6 +11,9 @@ Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible
 𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠
 Puzur-Šušina(k) Ensi of Susa, šagin of Elam" 
 
+ šu-ši-na
+ šu-š-na
+
 Susa known as Royal City  
 
 Susa inhabited from as far back as the 8th millenium BC, became important after the 6th.  

@@ -2,6 +2,8 @@
 [[𓐢]]
 
 𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 
+𓈘 | weaver | Hebrew <> worker
+
 
 A   𐤀   ܐהא  
 B   𐤁   ב  

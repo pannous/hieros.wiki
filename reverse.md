@@ -173,3 +173,5 @@ cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))
 𓂧𓏇𓇌𓊖𓏌𓅃𓏤 Damanhur!
 𓂧𓏇𓇌𓊖𓏌𓅃𓏤 ᵈHermopolis Parva, 
 𓂧𓏇𓇌𓊖𓏌𓅃𓏤  Metelis, capital of NL8 [[𓈧]]  ( 𓂧𓏇 mitten )
+
+𓌻 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐 | weavers | תָּפַר tafár reverse 𓀀 𓏏 𓇋 𓇋 𓂋  vs Töpfer

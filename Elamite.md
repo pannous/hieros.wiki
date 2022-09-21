@@ -11,6 +11,9 @@ Vessels looked similar and were both combined with 𒆳 and 𒆜 KASKAL cheese?
 𓌸 ploughs looked slightly similar to 𓍁 ti , as did arrows 𒋾 (naturally)
 𒀭 signified a low-status human in early Susa! Maybe as (¬high)servant, or as ethnic contrast to Uruk? (vs 𒈾!)
 
+𒍯 Kap Elamite
+𒑨 (Cuneiform Numeric Sign Elamite Fifty
+
 High status humans in Susa are tentative, abstract and have no equivalent in Uruk, one is combined with an animal, one looks a bit like 𔒴 another like 𐘃𓈙 in a box 
 
 Bisexagesimal numbering of grain products was similar

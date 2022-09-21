@@ -3,6 +3,9 @@
 𓏏 feminine suffix *da* [𓏏](𓏏)𓁐 [[dame]] [[𒁮]] да́ма dáma [𓈞](𓈞)[𓈟](𓈟)𓏏𓁐 لِيدِي lēdī lady Thea  
 𓏏 feminine article *die* तिय [tiy](https://en.wiktionary.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%AF#Hindi) (female)  
 
+𔑘 𓆇 -ia theia 𐀴 ti theï feminine 
+𓋹 𓈖 𓐍 ⲱⲛϧ Phoenike [[phoenix]] Nike 𒉿𒈾𒀜𒋾𒅖 wanattis 𒉿𒉿𒈾𒀸 wānas Venus ♀
+
 [[𐀴]] ti Linear B  
 [[𐘠]] TI Linear A (speculative)  
 
