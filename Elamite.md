@@ -24,25 +24,37 @@ Unfortunately these common number tablets are absent from egypt, so that details
 
 [Download Linear-Elamite Font](http://pannous.com/files/Linear-Elamite.ttf) 
 
-x	I	A	O	U	E	𜎇  
-ø/V 𜐅 	𜎼	𜎌	𜎆	𜑁	𜎆  
-D/T 𜏧	𜏂	𜏏	𜏨	𜑠	𜎅  
-Š/Ç 𜑰	𜎊	𜓘	𜓗	𜑷	𜎗  
-S	𜐰	𜒚	𜎒	𜏼	𜑶?  𜑭  
-Ḫ/H 𜑯	𜎾	𜏇	𜐾	𜎺	𜑐  
-G/K 𜏌	𜐩	𜑳	𜐺	𜑤	𜐳  
-P	𜎯	𜑾	𜑹	𜒔	𜎩	𜐻 𜐣 𜎮  
-M	𜓚	𜏠	𜎎	𜎷	𜎥	𜏔  
-N	𜑊𜑎  𜎂	𜎝	𜎜	𜐪	𜒉𜒇  
-L	𜐕	𜎇	𜏻	𜏿	𜎫	𜓟  
-R	𜒋	𜏊	𜎢	𜏞	𜏵	𜏳  
-W/Vᵇ?	𜐟	𜏡	𜎆	?	𜎆  
-Z/C 𜐎	𜏥	𜎄	𜑇	𜐇	𜒣  
+# Linear-Elamite Syllabary
+x	|I	|A	|OU	|U	|EЯ |𜎇 ø 
+----|---|---|---|---|---|-----
+ø/V |𜐅 |𜎼	|𜎌	|𜎆	|𜑁	|𜎆  
+D/T |𜏧	|𜏂	|𜏏	|𜏨	|𜑠	|𜎅  
+Š/Ç |𜑰	|𜎊	|𜓘	|𜓗	|𜑷	|𜎗  
+S	|𜐰	|𜒚	|𜎒	|𜏼	|𜑶?	|𜑭  
+Ḫ/H |𜑯	|𜎾	|𜏇	|𜐾	|𜎺	|𜑐  
+G/K |𜏌	|𜐩	|𜑳	|𜐺	|𜑤	|𜐳  
+P/B	|𜎯	|𜑾	|𜑹	|𜒔	|𜎩	|𜐻 𜎮 𜐣 
+M	|𜓚	|𜏠	|𜎎	|𜎷	|𜎥	|𜏔  
+N	|𜑊𜑎	|𜎂	|𜎝	|𜎜	|𜐪	|𜒉 𜒇  
+L	|𜐕	|𜎇	|𜏻	|𜏿	|𜎫	|𜓟  
+R	|𜒋	|𜏊	|𜎢	|𜏞	|𜏵	|𜏳  
+W/Vᵇ|?	|𜐟	|𜏡	|𜎆	|𜎇?	|𜎆  
+Z/C |𜐎	|𜏥	|𜎄	|𜑇	|𜐇	|𜒣  
 
+# Old values:
+𜎅 me man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES (vs 𜎅 t3!)
+𜑽 𜒀 𜑾 ni like anatolian 𔗐 niᶜ
+𜑿 B ≈ 𜑽 𐤐 P 𜑾 PA
+𜎂 𜎃 𜎄 𜔄 na ( new : zahn 𜎄 ! )
+𜒖 𜒗 k ke?
+𜏠 𜏡 𜏢 𜏣 HAL vs 𜎽 𜎾 𜎿 ha  𜏤 𜏥 za vs 𜏟 
+𜎒 su old reading šu 𜎏 𜎐 𜎑 𜎒 ≠ 𜎎 , now 𜎐 𜎑 ma!
+
+# Linear-Elamite Unicode range 0x1C380 …   (vs private range 0XE000 for research) (preliminary, use representatives!)
 𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡 𜎢 𜎣 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜎲 𜎳 𜎴 𜎵 𜎶 𜎷 𜎸 𜎹 𜎺 𜎻 𜎼 𜎽 𜎾 𜎿 𜏀 𜏁 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉 𜏊 𜏋 𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𜏻 𜏼 𜏽 𜏾 𜏿 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜒊 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒒 𜒓 𜒔 𜒕 𜒖 𜒗 𜒘 𜒙 𜒚 𜒛 𜒜 𜒝 𜒞 𜒟 𜒠 𜒡 𜒢 𜒣 𜒤 𜒥 𜒦 𜒧 𜒨 𜒩 𜒪 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒳 𜒴 𜒵 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜓎 𜓏 𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓛 𜓜 𜓝 𜓞 𜓟 𜓠 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 𜓰 𜓱 𜓲 𜓳 𜓴 𜓵 𜓶 𜓷 𜓸 𜓹 𜓺 𜓻 𜓼 𜓽 𜓾 𜓿 𜔀 𜔁 𜔂 𜔃 𜔄 𜔅 𜔆 𜔇  
+Currently ≈ 385 signs, up from 358
 
-[Cuneiform Syllabary](#Cuneiform-Syllabary) representation and [[#cuneiform-correspondences]] see [bottom](#Cuneiform-Syllabary)
-
+[Cuneiform Syllabary](#Cuneiform-Syllabary) representation and [correspondences](#cuneiform-correspondences) see [bottom](#Cuneiform-Syllabary)
 
 # Missing
 𜏞 "proper" variants missing 𜏠 𜏡 𜏢 𜏣 OK, just uncommon representative of known cluster  
@@ -103,7 +115,7 @@ Z/C 𜐎	𜏥	𜎄	𜑇	𜐇	𜒣
 𜒡 𜒢 𜐬 𜐪 𜐻 𜐼 𜐷 𜐻 𜐾 𜐿 𜑁 𜑂 𜒍 𜒎 𜑯 𜑫 𜏦 𜏤 𜏍 𜏌 𜎫 𜎬 𜑿 𜑽 𜑦 𜑤 𜓲  
 𜎁 𜎇 𜎆 𜎅 𜎈 𜎉 𜎉 𜒝  
 𜎆 𜑀 𜐿 𜐾 𜐼 𜐻  
-𜎅 𜒥 𜑮 𜑭 𜏾 𜏿 𜏠 𜏡 𜎒 𜎐 𜎖 𜎔 𜎕 𜓻  
+𜎅 𜒥 𜑩 𜑪 𜑮 𜑭 𜏾 𜏿 𜏠 𜏡 𜎒 𜎐 𜎖 𜎔 𜎕 𜓻  
 𜎞 𜎟 𜎠 𜎼 𜏕 𜓃 𜒰  
 𜑃 𜎗 𜎘 𜎙  
 𜓇 ≠ 𜒥 𜑬 𜑩 𜑪 𜑫  
@@ -235,7 +247,8 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑫 hi 𒄭 ḪI 𒄭𒆪𒌒𒋫𒀪 ḫikuptaḫ Egypt  
 𜏇 ho 𒄭 ḪI 𜎼 ᴴAᴴ vs 𜏂 𜏏 𜏨 𜏧  [[Teil]] !  
 𜏇 ho half 𔓷 ha  𔕙 huʳ/h u 𔖈 húʳ (♡)  
-𜎾 ha ḪUR [[𒄯]] 𔓟 ḫá Heugarbe ?  
+𜏠 𜏡 𜏢 𜏣 HAL vs 𜏤 𜏥 za vs 𜏟 
+𜎽 𜎾 𜎿 ( 𜏀 𜏁) ha ḪUR [[𒄯]] 𔓟 ḫá Heugarbe ?   
 𜐾 𜑀 huʳ 𜏖 hour glass 𜑁 Eˡ •hel Hälfte  
 𜐾 𜑀 hu₂ 𜏇 ho 𔓷 hal half ⇔ 𜑁 Eˡ  
 𜎺 he 𔕙 huʳ 𔕙 𜑐  
@@ -243,16 +256,15 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𓇯 𓇲 𓋣 𓇰 𓇱 󴁣 󴁤 󴁥 󴁦 󴁧 󴁨 󴁩 󴁪 󴁫 󴁬 󴁭 󴁮 󴁯 󴁰 󴁱 󴃒 󴃓 󴃔 󴃕 󴃖 󴃗 󴃘 󴃙  
 𜑐 𔕙 chert stone (vs heart)  
 𜑐 H 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𔗥 zu  
-𜎴 𜎳 𜎲 H Hundred 100? X 10*10 ⚠️ H! 𓏴 halt? whole?  
+𜎴 𜎳 𜎲 H Hundred 100? X 10*10 ⚠️ H! 𓏴 halt? whole?    
 
-𓐣  
-
-# G/K	𜏌	𜐩	𜑳	𜐺	𜑤	𜐳  
+# G/K/Q	𜏌	𜐩	𜑳	𜐺	𜑤	𜐳   
 # city special  
-𜏌 KI 𐘺 𐩤 𐡒 𐤒 Q qoph 𓁷 capital  
-𜏌 ≈ 𒆠 ki (ek 1)  𓊖  
-𜐩 QA® 𒆳 KUR 𓊖 gar > ǧar ≈ šar  
-𜎺 ḪA® 𒆳 KUR [[𒄯]] Ḫar Ḫur UR  
+𜏌 𜏍 𜏎 ki ≈ 𒆠 ki (ek 1)  𓊖  
+𜏌 ki 𐘺 𐩤 𐡒 𐤒 Q qoph 𓁷 capital  
+𜏌 ki 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𒅆 IGI Auge eye
+𜐩 ka 𒆳 KUR 𓊖 gar > ǧar ≈ šar  
+𜎺 ḫa 𒆳 KUR [[𒄯]] Ḫar Ḫur UR  
 𜓘 šo 𜓗 šu šar شهر šahr < sahar 𓊖 e.g. shahr-e sukhteh  
 𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ⋍ [[𒁲]] SA2 šar SAR [[𒊬]] < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®  
 𜓘 šo 𜓗 šu šar vs •thur 𜏧 𜏂 𜏏 𜏨 𓈇 town [[𒁲]] DI!  
@@ -274,17 +286,21 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜐳 𜐼 क c q k  
 
 # W V ⇔ B P
-𜐟 𜐛 𜐜 𜐝 𜐞 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  
-𜐟 ≈ [[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]]  
-
-𜏡 Warka Uruk 𒌷 𒌨 UR  
 𜎆 𒌋 𓇋 f 𓆑 vij viper / ver 𜎆 ⇔ R 𜎢 𜎣  
+𜏡 Warka Uruk 𒌷 𒌨 UR  
+𜐟 𜐛 𜐜 𜐝 𜐞 𜐠 𜐡 𜐢 
+𜐟 ≈ [[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]]  
+𜑿 B ≈ 𜑽 𐤐 P
 
-# P 	𜎯	𜑾	𜑹	𜒔	𜎩	𜐻
-𜎯 pi 𔕷 pa pot beaker base vase  
+# P  𜎯  𜑾 	𜑹	𜒔	𜎩	𜐻  𜐧 𜎮
+𜎮 p
+𜐻 p₂
+𜐣 pi 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi 𒉿 PI / WE 𒑱 W •piek
+𜎯 pi/pe/po 𔕷 pa pot beaker base vase  
 𜎯 𒉺𒉡	 pa-nu 𒉺𒉡  a basket, a measure of capacity, earlier, first  
 𜎯 𜎰 𜎱 𜓻 𜑣 identified! vs  𜑣 ⇔ 𜓕 𜎱 pelt? 𜏩 𜑣 ≠ 𜑠	 P ≠ H 𜎴 𜎳 𜎲 𜎯 P  
 𜑾 P 𜑽 𐤐 ף פ pa ba 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𓊪𐤐𓊪 𔗬 wa 𓍢 𓊪𓏲  
+𜑹 𜑺 𜑻 pu
 𜑹 part 𔗬 wa  𜑹⇔B bump button  vs 𔓷 heil  
 𜐻 part ⇔  
 𜒔 𓉺 𜑙 𜑜 𜑚 𜓒 pu₂ po py pillar pipe [[𓉥]] 𓊁 palace  
@@ -303,24 +319,26 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑰 çi 𜑷 çe 𜑶 •ça < casa  
 𜑱 𜑳 ku court kou 口 𒂷 𒃣 گھر горт 𐌲𐌰𐍂𐌳 gort घर गृह gare chamber casa > 𓉔 house home yard  
 𜑱 𜑳 ku ≈ 𓉔 𒋛 < 𒆪𒊭𒊒 	ku-ša-ru shelter [[𒂡]] < casa 𒋛 < [[𒆟]] KEŠDA [[𓊨]]  
-𜑊 𜑋 𜑌 𜑍 𜑎 naós ναός monument / nit (stones)  
+𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 naós ναός monument / nit (stones)  
 
 
 # M 	𜓚	𜏠	𜎎	𜎷	𜎥	𜏔
 𜓚 MIⁿ MU₂ 𜒷 𒊩 MUN 𓈟 𓈞 inn 𜑌 (feminine)  
 𜓚 with stroke ≈ 𜐛𜒷 variant missing in font  
 𜎷 ≈ 𜓚 ≈ 𜐛 ≈ 𜓻 MU₂ mask masken skin (missing precise glyph!)  
-𜎥 𒀯 MUL 𒈦 MAS 𓏶  
+𜎤 me @west mesh 𜎤 𜎦 = 𜎥 𜎨 me ≈ 𜎧 ?
+𜎥 me @east 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL 
 𜏠 medina / marina 𓈗  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜓟 La'medaⁿ ⇔ 𜒅 Nagar  
 𜎎 moʳ 𓈗 [[mar]] 𜎎@east 𜎐@west 𜎑≈𜎎 (missing/unprecise)?  
 𜏔 mesh mašu 𒈦𒋗 [[basket]] 𓄟 𓋴 𓋴 𓋳 𓄛  
+𜎅 me OLD READING man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES (vs 𜎅 t³ 𓏛 𓏥  )
 
 # N
 N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇  
 
 𜎠 𜎜 𔒴 nu 𐀛 ni 𐘝 NI νικύλεον [[𐀛]] @ Aegean ⇔ 𔕳 •nephew •nation 𔐊 •nous ⇔ 𔕞 𔕱 mace ⇔ 𔔭  
-
+𜑊 𜑋 𜑌 ni @ west ≈ 𜑍 𜑎 ni @ east
 𜑊 𜑌 ⋍ 𓏠 𓈖 ni # numbers  
 𜑊 𜑋 𜑌 𜑍 𜑎 nit / naós ⇔ 𐀝 nu 𐘯 NU  
 𜑊 𜑋 𜑌 𜑍 𜑎 nit [[𒎎]] NI+IT •nit 𓇋 𓈖 𓏏 𓊌 ᵇint le'bint 𐎍𐎁𐎐𐎚 lbnt (stone)  
@@ -359,7 +377,7 @@ N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇
 𜏞 𓄟 Ramses  𓄟 𓋴 𓇳  
 𜏊 𓇳 vs 𜏃 sarah  
 𜏊 𓊖 URU 𒌷  
-𜎢 𜎣  
+𜎢 𜎣 ru 𜎣@west
 𜎢 𜎣 ρρρ pϱσ pros ⋍ plus + [[ρ]] 𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro  
 𜎢 𜎣 ⇔ 𜎆 𒌋 𓇋 𓆑 fur/ ver  
 𜎢 𜎣 𐀳 te® ⇔ [[ter]]… three [[3]]  
@@ -371,7 +389,9 @@ N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇
 𜒚 ≈ 𔒂 sar = horn ⇔ 𓇮 𜐰  
 𜎒 sea seat 𔕐 sit 𜎏 SSS vs 𜎎 mar 𜎐 𓈗 𒈝 NUM 𔓳 𔓴 𔓵  
 𜎒 Susa 𜎒𜑰𜎂 Sušina shining Susanna 𓇶  
-𜑭 solar sun 𓇳 𓇶 shine strahl 𜎗 ša  
+𜎒 su old reading šu 𜎏 𜎐 𜎑 𜎒 ≠ 𜎎 , now 𜎐 𜎑 ma!
+𜑭 𜑮 s @east solar sun 𓇳 𓇶 shine strahl 𜎗 ša  
+𜑩 𜑪 s @west
 
 # Š Ç C ST TH
 𜎗 ša strahl  
@@ -401,7 +421,7 @@ SAL4	 𒋡
 
 # T
 𜏧𜏂𜏏𜏨 [[𓊕]] 𓈇 tawi twi [[2]] Teil tell town TUR vs [[KUR]] vs man / mount  
-𜎅 tri  
+𜎅 t³ 𓏛 𓏥 terminal tri vs old reading 𜎅 me man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES 
 𜑝 𜑞 𜑟 𜑠 TE… ?? ⇔ ??  
 𒋁 ŠEŠ2 Susa  
 𒂞 ŠEŠ4  Susa  
@@ -447,9 +467,7 @@ all city glyps with different phonetic values
 𜐂 𜐅 𜐃 "5" based on correspondence to 𒐊 𒍝 I:Z 𜐅 𜐇 in Elamite 𒄿 𒍝 I:Z  𜐍 𜐃  
 
 
-[Dictionary](https://github.com/pannous/hieros/blob/master/dicts/Elamite.tsv)  
-
-# orthographic predictions based on cuneiform:
+## orthographic predictions based on cuneiform:
 𜏼𜒇𜏌𜏳 sunkir  
 𜏃𜒉𜏌 sunki •cungi king  
 𜎄𜒉𜏌  zunki •cungi king  
@@ -472,7 +490,7 @@ Unless realized via doubling pp, tt, kk, hh, šš, ll, rr, mm, nn
 
 te-em-ti / te-ip-ti for tempti "lord" hint at nasalizations.  
 
-Grammar  
+# Grammar
 
 Animate noun pronouns -suffixes  
 
@@ -569,7 +587,8 @@ Beispiele von Verben mit Stammesmodifikation
 𜐊 ≠ 𐙔  
 
 
-# cuneiform correspondences
+
+# Cuneiform Correspondences
 
 Before Elamite and Cuneiform diverged they had a very close semantic and pictographic correspondences.  
 
@@ -585,7 +604,7 @@ Oftentimes an indirect connection can be established, despite graphic and phonet
 
 Many signs have clear Egyptian counterparts without (used) cuneiform antagonists  𜏵 𜏳 𓎫  
 
-# Best matches
+# best matches
 See "all matches" for complete analysis and explanation  
 
 𒊮 šà 𜓗 šu 𜓘 šo ; 𒆠 𜑤 𓐍 𓊖; 𒆠 𜐺; 𒆪 𜑳; 𒄑 𜑸 𜑶 𜑷 𜑰; 𒐼 𜓥 𜎄 𐎕 𐎇 𒍝  
@@ -656,6 +675,8 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒉺 pa 𜎣 •pro>ro  
 
 # K G
+𒅆 IGI Auge eye 𜏌 KI 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𓁹 𒅆 ŠI 𜓘 šo 𜓗 šu 𜏼 su 
+𒆠 kiʳ 𜏌 KI
 𒆠 kiʳ 𜑤 𓐍 𓊖 Quadratur des Kreises  
 𒆠 kiʳ 𜐺 kuʳ kyr  
 𒆪 ku 𜐺	kuʳ  
@@ -663,6 +684,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒋡 ka4 𜑸 ko  
 𒄑 is 𜑸 𜑶 𜑷 𜑰 ŠI ŠE  
 𒄑 ic 𜑸 𜑶 𜑷 𜑰 ÇI ÇE  
+
 
 𒀝 ak 𜐩 ka 𜑁 𓄿 ?  
 𒅅 ik 𜐳 k 𒌋𒌋 ≈ 𜒣𜒣  
@@ -730,6 +752,7 @@ z series is often realized with cuneiform z/č/s !
 𒊮 šà 𜓘 šo 𜓗 šu 𜏼 su 𜑭 s  
 𒐼 šá 𜓘 šo 𜓗 šu 𜎗 Š  
 𒐼 šá 𜐇 ze 𜐰 si  
+𒅆 ŠI 𜏼 su vs 𒅆 IGI 𜏌 ki 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𓁹 Auge eye 
 
 𒊓 sa 𜎊 ša 𜎒 su 𜒚 sa  
 𒋗 šu 𜎊 ša 𜎒 su	𜒚 sa  
@@ -764,4 +787,21 @@ m 	𒈠 ma 	𒈨 me 	𒈪 mi 	𒈬 mu 		𒄠 am 		𒌝 um
 n 	𒈾 na 	𒉌 ne ⋍ ni 	𒉡 nu 		𒀭 an 	𒂗 en 	𒅔 in 	𒌦 un  
 r 	𒊏 ra 	𒊑 re ⋍ ri 	𒊒 ru 			𒅕 ir 	𒌨 ur  
 
-For [[#cuneiform-correspondences]] see above
+For [#cuneiform-correspondences] see above
+
+# Attested signs
+## Unicode private block 0XE000
+There are 357 distinctive signs attested in the extant sources:
+    
+   
+    
+  
+     
+
+
+[Dictionary](https://github.com/pannous/hieros/blob/master/dicts/Elamite.tsv)  
+
+# Text Specimens
+    
+
+𓐣
