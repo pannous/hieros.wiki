@@ -9,3 +9,5 @@
 𓂋 𓏠 𓈖 𓂢 [[𓈇]] side, half (of sheet of water) ??  
 
 ϫⲉⲥ/ϫⲟⲥ dos 2>1/2  
+
+𒄭 hi 𜎼 𜏇 hu half 𔓷 haˡ half halb > -habe -have ⵀ hb ھب ⵁ h @ Tifinagh  

@@ -2,6 +2,9 @@
 
 see [[Elam]] [[Susa]] 𜎒𜑰𜎂 Sušina @ Iran
 
+![susa-egypt.png](susa-egypt.png)  
+Near identical building plans of the early temples and very similar early Egyptian and Sumerian [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common anchestry of both higher civilizations. The connection with Susa is even stronger (cultic items, decimal numbers, …). 
+
 Before Elamite and Cuneiform diverged they had a very close semantic and pictographic correspondences:
 
 Both used Sexagesimal counting except for Animals and Slaves which were counted Decimal in Susa!
@@ -23,6 +26,7 @@ x	I	A	O	U	E	𜎇
 ø/V 𜐅 	𜎼	𜎌	𜎆	𜑁	𜎆
 D/T 𜏧	𜏂	𜏏	𜏨	𜑠	𜎅
 Š/Ç 𜑰	𜎊	𜓘	𜓗	𜑷	𜎗
+S	𜐰	𜒚	𜎒	𜏼	𜑶?  𜑭
 Ḫ/H 𜑯	𜎾	𜏇	𜐾	𜎺	𜑐
 G/K 𜏌	𜐩	𜑳	𜐺	𜑤	𜐳
 P	𜎯	𜑾	𜑹	𜒔	𜎩	𜐻 𜐣 𜎮
@@ -30,31 +34,12 @@ M	𜓚	𜏠	𜎎	𜎷	𜎥	𜏔
 N	𜑊𜑎  𜎂	𜎝	𜎜	𜐪	𜒉𜒇 
 L	𜐕	𜎇	𜏻	𜏿	𜎫	𜓟		 
 R	𜒋	𜏊	𜎢	𜏞	𜏵	𜏳
-S	𜐰	𜒚	𜎒	𜏼	𜑶?  𜑭
 W/Vᵇ?	𜐟	𜏡	𜎆	?	𜎆	
 Z/C 𜐎	𜏥	𜎄	𜑇	𜐇	𜒣
 
-cuneiform form correspondences
+𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡 𜎢 𜎣 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜎲 𜎳 𜎴 𜎵 𜎶 𜎷 𜎸 𜎹 𜎺 𜎻 𜎼 𜎽 𜎾 𜎿 𜏀 𜏁 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉 𜏊 𜏋 𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𜏻 𜏼 𜏽 𜏾 𜏿 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜒊 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒒 𜒓 𜒔 𜒕 𜒖 𜒗 𜒘 𜒙 𜒚 𜒛 𜒜 𜒝 𜒞 𜒟 𜒠 𜒡 𜒢 𜒣 𜒤 𜒥 𜒦 𜒧 𜒨 𜒩 𜒪 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒳 𜒴 𜒵 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜓎 𜓏 𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓛 𜓜 𜓝 𜓞 𜓟 𜓠 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 𜓰 𜓱 𜓲 𜓳 𜓴 𜓵 𜓶 𜓷 𜓸 𜓹 𜓺 𜓻 𜓼 𜓽 𜓾 𜓿 𜔀 𜔁 𜔂 𜔃 𜔄 𜔅 𜔆 𜔇
 
-y/h/0  	𒅀 ya 𒄩 ha 𒀀 a 𒂊 e 	𒄭 hi 𒄿 i 	𒄷 hu 𒌋 u, 𒌑 ú 		𒄴 ah			
-p/b 𒉺 pa  𒁀 ba 𒁁 be 	𒉿 pe ~ pi 	𒁍 pu 		𒀊 ap 	𒅁 ip (𒌈 íp) 	𒌒 up
-k/g 𒋡 ka4 	𒆠 ke ~ ki 𒄀 ge ~ gi 	𒆪 ku 		𒀝 ak 	𒅅 ik 	𒊌 uk
-t/d 𒆪 da 	𒋼 te 	𒋾 ti 	𒌅 tu, 𒌈 tu4 𒁺 du 		𒀜 at 	  	𒌓 ut
-š 	𒐼 šá (𒊮 šà) 	𒊺 še 	𒅆 ši 	𒋗 šu 		𒀾 aš 	𒆜 iš ~ uš 
-č/z 𒊓 sa 𒍝 ca 	𒋛 se ~ si 𒍢 ce ~ ci 	𒋢 su 		𒊍 as/ac 	𒄑 is/ic
-l 	𒆷 la 	𒇷 le ~ li 	𒇻 lu 			𒌌 ul
-m 	𒈠 ma 	𒈨 me 	𒈪 mi 	𒈬 mu 		𒄠 am 		𒌝 um
-n 	𒈾 na 	𒉌 ne ~ ni 	𒉡 nu 		𒀭 an 	𒂗 en 	𒅔 in 	𒌦 un
-r 	𒊏 ra 	𒊑 re ~ ri 	𒊒 ru 			𒅕 ir 	𒌨 ur
-	
-
-
-
-𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡 𜎢 𜎣 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜎲 𜎳 𜎴 𜎵 𜎶 𜎷 𜎸 𜎹 𜎺 𜎻 𜎼 𜎽 𜎾 𜎿 𜏀 𜏁 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉 𜏊 𜏋 𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𜏻 𜏼 𜏽 𜏾 𜏿 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜒊 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒒 𜒓 𜒔 𜒕 𜒖 𜒗 𜒘 𜒙 𜒚 𜒛 𜒜 𜒝 𜒞 𜒟 𜒠 𜒡 𜒢 𜒣 𜒤 𜒥 𜒦 𜒧 𜒨 𜒩 𜒪 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒳 𜒴 𜒵 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜓎 𜓏 𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓛 𜓜 𜓝 𜓞 𜓟 𜓠 𜓡 𜓢 𜓣 𜓤
-𜒔 𜒕 𜒖 𜒗 𜐸 𜐹
-𜒷
-
-Out of unicode extra characters: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 𜓰 𜓱 𜓲 𜓳 𜓴 𜓵 𜓶 𜓷 𜓸 𜓹 𜓺 𜓻 𜓼 𜓽 𜓾 𜓿 𜔀 𜔁 𜔂 𜔃 𜔄 𜔅 𜔆 𜔇
+[Cuneiform Syllabary] representation see [bottom][Cuneiform Syllabary]
 
 
 # Missing
@@ -100,7 +85,7 @@ Out of unicode extra characters: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 
 # rotations
 𜏂 𜏃  
 𜒋 𜓕 
-𜑽 𜒀 𜑾
+𜑽 𜒀 𜑾 𜑿
 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨
 𜑞 𜑝 𜑟 𜑠 𜑡 𜑢 𜑣
 𜐗 𜐔 
@@ -159,7 +144,7 @@ H 𜎴 𜎳 𜎲 𜎯 P
 𜓙 𜏌 𜏍 𜏎 𜏐
 𜒋 ≠ 𜓕 ?
 𜎺 ≠ 𜐧 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨
-𜎺 𜎻 𜎵 part of 𜏙 𜏚 𜏛 𜏜 ≠ 𜏝
+𜎺 𜎻 𜎵 part of 𜏰 𜏙 𜏚 𜏛 𜏜 ≠ 𜏝
 𜒂 𜒃 𜒅 𜒉 𜒈 broken open hooks
 𜏪 𜏯 𜏰 𜏱 𜏲 𜏒 𜏓 𜏔 𜏁 𜒆 𜒇 𜏙 𜏜 𜏚 𜏛  closed hooks
 𜑁 ≠ 𜎛?
@@ -286,6 +271,12 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑤 𓐍 kreis gray circle 𓊖 [kur](kur) 𜑤 𜑦 @west 𜑥 𜑨 @east 𜑧? 
 𜐳 𜐼 क c q k
 
+# W V <> B P
+𜐟 𜐛 𜐜 𜐝 𜐞 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨
+𜐟 ≈ [[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]] 
+
+𜏡 Warka Uruk 𒌷 𒌨 UR 
+𜎆 𒌋 𓇋 f 𓆑 vij viper / ver 𜎆 <> R 𜎢 𜎣 
 
 # P 	𜎯	𜑾	𜑹	𜒔	𜎩	𜐻
 𜎯 pi 𔕷 pa pot beaker base vase
@@ -295,6 +286,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑹 part 𔗬 wa  𜑹<>B bump button  vs 𔓷 heil
 𜐻 part <>
 𜒔 𓉺 𜑙 𜑜 𜑚 𜓒 pu₂ po py pillar pipe [[𓉥]] 𓊁 palace 
+𜒔 𜒕 𜒖 𜒗 𜐸 𜐹
 𜑜 ≈ 𔑈 pi in Luwian cursive 
 𜎮 pap [[𒉽]]
 𜎩 pap [[𒉽]] 𓋴 𓃀 𓇼 𓏤 ϣⲟⲡ šop 
@@ -364,7 +356,11 @@ N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇
 𜒋 ≈ 𜏞 <> 𜎢	
 𜏞 𓄟 Ramses  𓄟 𓋴 𓇳
 𜏊 𓇳 vs 𜏃 sarah
-𜏊 𓊖 ? URU 𒌷 ?
+𜏊 𓊖 URU 𒌷 
+𜎢 𜎣 
+𜎢 𜎣 ρρρ pϱσ pros ⋍ plus + [[ρ]] 𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro
+𜎢 𜎣 <> 𜎆 𒌋 𓇋 𓆑 fur/ ver 
+𜎢 𜎣 𐀳 te® ⇔ [[ter]]… three [[3]]  
 
 
 # S	𜐰	𜒚	𜎒	𜏼	𜑶?  𜑭
@@ -377,7 +373,7 @@ N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇
 
 # Š Ç C ST TH
 𜎗 ša strahl 
-𜎗 ša® star 𜎗 𜎘 𜎙 𜎚 star stern 𒀭 𓇼 𓇽
+𜎗 ša® star 𜎗 𜎘 <> 𜎙 𜎚 star stern 𒀭 𓇼 𓇽
 𜓘 šo 𜓗 šu šar شهر šahr < sahar 𓊖 e.g. shahr-e sukhteh  
 𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ⋍ [[𒁲]] SA2 šar SAR [[𒊬]] < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®
 𜓘 šo 𜓗 šu šar vs •thur 𜏧 𜏂 𜏏 𜏨 𓈇 town [[𒁲]] DI! 
@@ -570,3 +566,199 @@ Beispiele von Verben mit Stammesmodifikation
 𐘨 𐚅 𐁔	Kyr Chyr=Gold OK? *47   A_28 Pures/Ores/Quartz/Erx 
 𜐊 ≠ 𐙔
 
+
+# cuneiform
+
+Before Elamite and Cuneiform diverged they had a very close semantic and pictographic correspondences.
+
+Vague cuneiform form correspondences, direct or [[complement]] (rotations etc)
+
+The phonetics may match without the semantics, or vice versa.
+
+Important to remember that all Akkadian signs as displayed in normal cuneiform fonts are rotated by 90°
+
+Rotation is already rampant in Linear Elamite, so weak matches are independent of orientation.
+
+Oftentimes an indirect connection can be established, despite graphic and phonetic divergence.
+
+Many signs have clear Egyptian counterparts without (used) cuneiform antagonists  𜏵 𜏳 𓎫 
+
+# Best matches
+See "all matches" for complete analysis and explanation 
+
+𒊮 šà 𜓗 šu 𜓘 šo ; 𒆠 𜑤 𓐍 𓊖; 𒆠 𜐺; 𒆪 𜑳; 𒄑 𜑸 𜑶 𜑷 𜑰; 𒐼 𜓥 𜎄 𐎕 𐎇 𒍝
+
+𒈦 maš 𜎥 me 𒀯 mul
+
+𒆳 KUR 𜎺 ḫe huʳ as in 𜏙 𜏚 𜏛 𜏜
+
+𒊑 re ~ ri 𜎣 ro ~ ru rotated 2*3 complement representation 𜎢 note 𒌋 in 𒊑 corresponding to dots 𜎆 •
+
+I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 𜒣 𜓥 𒐊 𒍝 Y:Z 𒅀 𒄿 𒍝 Y:I:Z  
+
+# All matches
+
+𒌋 𜎆 , and • dot ligature ( r / p>v/w? )
+𒌋 𜒣 𜒨 I/Z ?
+
+# Y/I/Ḫ/H/A/V/W/ø
+
+# H
+𒄭 hi 𜎼 ʰa
+𒄭 hi 𜎼 𜏇 hu half 𔓷 haˡ halb ⵀ hb ھب ⵁ h @ Tifinagh  
+𒄩 ha 𜐾 hu 𒍝𒌋𒌋 za 2 𐎇 𒈫 𜒣  
+𒄩 ha 𜏇 ho + 2 𒌋 𜎆 
+𒄩 ha 𜎺 he 3*𜒣 𜐻 𜐾 𜐼 𜐿 𜐽 𜑀
+𒄷 hu 𜐾	
+𒄷 hu 𜑳 ko
+
+𒄴 aḫ ek 𜏌	𜐩 𜑤	 ?
+𒄴 ʷah 𜏡 Warka ?
+
+𒀀 𜎃 𜎆 va / ob
+𒀀 𜎃 𜎁 𜎂 ain
+𒀀 𜎃 𜎼 a ha hi 𒄭 ok flattend 𒄭>𒆕>𒀀 in cursive cuneiform
+𒄭 hi 𜎼 ʰa
+𒄭 hi 𜎼 𜏇 hu half 𔓷 haˡ halb ⵀ hb ھب ⵁ h @ Tifinagh  
+𒄴 ʷah 𜏡 Warka ?
+𒄴 aḫ ek 𜏌	𜐩 𜑤	 ?
+
+𒌋 u 𜎆
+𒌑 ú 𜎌 𜎆	via way rue?
+𒅇 ù u₃ uk ick ich [[ego]] 𜎌 𜎆 wo we
+
+𒌋 u 𜎆 v w
+𒉿 𒑱 𜐟 WA, WE, WI  [[𒑱]] [[𒉿]] < [[𒉼]] 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 we:pe
+
+𒌋 u 𜎆 air in 𒈪 ≈ 𓇯 𓇲 𓋣 : 𓇰 <> 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 
+
+𒅀 𒄿 𒐊 𒍝 𜐍 𜒨 𜐃 𜐅 𜐎 𜐇 𜒣 I:Z
+
+𒂊 e ? 𜑁 𜑂 𜎆 ? special orthography	 
+
+𜓧𜓧
+# P B W
+𒉿 pe 𜐣 𒌋𒌋 ≈ 𜒣𜒣   𜐧 ≈ 𜐛 ≈ 𒈨 me
+𒁀 ba vs 𜐻 p vs 𜑹 po
+𒁀 ba 𜎯 ba bowl/pot
+𒅁 ib 𜎯 bi bowl
+𒅁 ib 𜒀 𜑾 𜑿 ba bowl rotated
+𒅁 ib 𜒔 bu po
+𒀊 ap 𜒔 bu po rotated
+𒀊 ap 𜎯 bi rotated
+𒅁 ib "oval" 𜏂 complement:
+𒌒 up 𜏂 vs 𜐻 p vs 𜑹 po
+𒉽 pap 𜎩 𜎮 
+𒁍 pu 𜎩 𜎮 ?
+𒉺 pair 𜎮 𜐻 
+𒉺 pa 𜎣 •pro>ro
+
+# K G
+𒆠 kiʳ 𜑤 𓐍 𓊖 Quadratur des Kreises
+𒆠 kiʳ 𜐺 kuʳ kyr 
+𒆪 ku 𜐺	kuʳ
+𒆪 ku 𜑳	ku
+𒋡 ka4 𜑸 ko
+𒄑 is 𜑸 𜑶 𜑷 𜑰 ŠI ŠE 
+𒄑 ic 𜑸 𜑶 𜑷 𜑰 ÇI ÇE  
+
+𒀝 ak 𜐩 ka 𜑁 𓄿 ?
+𒅅 ik 𜐳 k 𒌋𒌋 ≈ 𜒣𜒣
+𒄀 ge ~ gi 	𜐩 𜐳 ?
+
+# M
+𒈨 me 𜎂 na ?
+𒈨 me 𜐧 ≈ 𜐛 @ 𜓚 𜎷
+ 
+𒊩 MUN 𜒷 𜓚 𜎷 MIⁿ MU₂ 𓈟 𓈞 inn 𜑌 (feminine)
+𒈪 mi 𓏠 men 𜑊 ni 𜑎 
+𒈪 ≈ 𓇰 <> 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𓇯 𓇲 𓋣
+𒈪 mi 𜎎
+𒈬 mu 𜎎 mud water ☑
+𒄠 am 𒄞⋅𒆳  𜏰⋅𜎺  𜏜 𜏙 𜏚 𜏛 𜏔 m 
+𒄠 am 𜎷 graphically, direct match would contain 𜎺 Kur
+𒌝 um 𜎷 𜏠 𜏔 ?
+𒈠 ma 𜏠 ?
+𒈠 ma 𜎥 me via 𒈦 mas 𒇻 𒆪 ≈ 𒈠 in Elamite script
+𒈠 ma 𜏔 via 𒈦 mas 𒇻
+𒈦 mas 𜎥 me 𒀯 MUL
+𒈦 mas 𜎜 noˢ 𜎝 nuˢ
+
+# N
+𒀭 an 𜎝	no 𜎜 nu  abstract (anno)
+𒂗 en 𜑊 𜑎 ni
+𒌦 un
+𒉡 nu 𜎝	𜎜 abstract	
+𒉌 ne 𜐪	 ne 𜒉 n
+𒈾 na 𜐪 ne
+𒈾 na 𜒉 n 𜒇 nagar
+𒅔 in 𜒇 nagar	 𒊺 ~ 𜐧 ≈ 𜐛 @ 𜓚 𜎷 ?
+𒌦 un unmatched
+
+# T
+𒋾 ti 𜎅 t
+𒆪 da 𜏃 da 𜏂 tae :
+𒋼 te 𜏂 ta 𜏧 𜏏 𜏨
+𒌓 ut ≈ 𜏧 ≈ 𓇳 ra
+𒌅 tu 𒌈 tu4 𒁺 du 𒀜 at  ??
+
+# 𒁹 dash 𒌇 𒆕 DU δu zu su
+𒌇 𒆕 𓏙  𓏚  𔖢 du/δu/su 𜏼 su₂ 𜏃 𜐰 𜒑 𜒦 𜓔 𜓓 
+𒌇 𒆕 𓏙  𓏚  𜑠 𜏂 𜏨 𜏧 𜏏	 tu
+𒌇 𒆕 𜒣 𜐌 𜐎 𜐇 z zi ze
+
+# Z
+z series is often realized with cuneiform z/č/s !
+𒌇 𒆕 𜒣 𜐌 zi ze zahn:
+𜎄 𐎕 𐎇 𒍝 ZA 
+𒍝 ZA 𜓥 𜐇 𜐎 𜒣
+
+# Ṣ/C/Z
+𒋢 ṣú 𜑇 zu Zug (wind) 𒆤 saḫ storm
+𒋢 ṣú 𜑇 zu 𓈙 šu shun
+𒋛 se 𜑇 zu 𓊌 stone 
+𒋛 si  “horn” 𜒚 sa 𔒂 sar = horn (missing precise glyph!)
+
+𒍢 ZE zoo 𒋾 ≈ 𓋹 𐀼 za 𜏥 za ≈ 𓋹 [[sank]] zink ☑
+𒊍 AZ •URS  •beast  ^^
+
+# Š/S
+𒆜 iš 𜎗 š
+𒆜 iš ~ uš 𜓘 so 𜓗 su
+𒊮 šà 𜓘 šo 𜓗 šu 𜏼 su 𜑭 s
+𒐼 šá 𜓘 šo 𜓗 šu 𜎗 Š
+𒐼 šá 𜐇 ze 𜐰 si
+
+𒊓 sa 𜎊 ša 𜎒 su 𜒚 sa	
+𒋗 šu 𜎊 ša 𜎒 su	𜒚 sa	
+𒊺 še 𜎊 ša 𜎒 su 𜒚 sa	
+𒀾 aš 𜎊 ša 
+
+# L
+𒇻 lu 𜎫 le			
+𒇷 le ~ li 𜐕 :
+𒇷 LI •Linden "juniper" li 𜐘 𜐙 𜐕 𜐔 𜐖 𜐗 𜒤 林 lin.den 2/10 𒊺
+𒇷 LI | juniper | 𒊺 + 𒊭 eš+lis ėglis
+𒌌 ul 𜓟 ( because 𒄠 = 𒄞⋅𒆳 ≈ 𜏰⋅𜎺 = 𜏜 )
+
+𒆷 la 𜎇	𜏿 𜏻	left line linse?? bad match and missing cuneiform!	
+# R <>
+𒊏 ra 𜒋 right
+𒊒 ru 𜒋 round vs 𜏵	𜏳  𓎫  𒅆 𒅊
+𒅕 ir 𜎣 𜎢 row 2⋅3
+𒊑 ri 𜎣 𜎢 row 1⋅2⋅3⋅4⋅6+𒌋
+𒌨 ur ≈ 𒌷 URU ≈ 𜏊 in 𜏋 𜓠 𓊖 
+𒌨 ur ≈ 𒌷 URU ≈ 𜏞 𓊖 𓇾 ter ? ^^
+
+# [Cuneiform Syllabary]:
+y/h/0  	𒅀 ya 𒄩 ha 𒀀 a 𒂊 e 	𒄭 hi 𒄿 i 	𒄷 hu 𒌋 u, 𒌑 ú 		𒄴 ah			
+p/b 𒉺 pa  𒁀 ba 𒁁 be 	𒉿 pe ~ pi 	𒁍 pu 		𒀊 ap 	𒅁 ip (𒌈 íp) 	𒌒 up
+k/g 𒋡 ka4 	𒆠 ke ~ ki 𒄀 ge ~ gi 	𒆪 ku 		𒀝 ak 	𒅅 ik 	𒊌 uk
+t/d 𒆪 da 	𒋼 te 	𒋾 ti 	𒌅 tu, 𒌈 tu4 𒁺 du 		𒀜 at 	  	𒌓 ut
+š 	𒐼 šá (𒊮 šà) 	𒊺 še 	𒅆 ši 	𒋗 šu 		𒀾 aš 	𒆜 iš ~ uš 
+č/z 𒊓 sa 𒍝 ca 	𒋛 se ~ si 𒍢 ce ~ ci 	𒋢 su 		𒊍 as/ac 	𒄑 is/ic
+l 	𒆷 la 	𒇷 le ~ li 	𒇻 lu 			𒌌 ul
+m 	𒈠 ma 	𒈨 me 	𒈪 mi 	𒈬 mu 		𒄠 am 		𒌝 um
+n 	𒈾 na 	𒉌 ne ~ ni 	𒉡 nu 		𒀭 an 	𒂗 en 	𒅔 in 	𒌦 un
+r 	𒊏 ra 	𒊑 re ~ ri 	𒊒 ru 			𒅕 ir 	𒌨 ur
+	
