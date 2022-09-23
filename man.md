@@ -310,3 +310,8 @@ Manes : Manicheans [[Menes]] [voynych](http://lcweb2.loc.gov/service/gdc/scd0001
 
 𓏠 𓈖 𓏏 𓂾 | thigh of man |  man-thigh  ⲁⲗⲟϫ ᵀaloč Taille  
 𓏠 𓈖 𓏏 𓂾 | thigh | मांडी māṇḍī •mnros ⲙⲏⲣⲟⲥ mēros μηρός mērós μηρός mirós  
+
+𓀁 man:[mens](mind) sir:savoir
+𓀁 man ذ ك ر dh-k-r  Dicker Denker:remember ducer:talk ז־כ־ר z-k-r secure
+𓋴 𓆼 𓀁 | remembrance, memory, mention, memorial | skill < זָכַר zakhár ++++ ⇔ sly⇔schlau sećati сећати 
+𓋴 𓆼 𓀁 | remembrance, memory, mention, memorial | זָכַר zakhár secure <> ז־כ־ר z-k-r Zir sir men:man!

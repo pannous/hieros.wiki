@@ -2,9 +2,9 @@
 
 𓏃 𓏄 𓏅 𓏆 ⇔ 𔕘 𒈹  ≠ 𓋣 𓇐 [[𓇏]] [[𓆷]]  ≠ 𓃃 𓃄 𓃅 ≠  
 
-𔐚 #FRONS forehead 𔐛  
+𓁷 𓁶 𓂉 𓂊 𔐚 #FRONS forehead 𔐛  
 
-# pronto
+# pronto > [[proto]]
 𓄂 𓏏 𓏤 [[head]] határ / front < [[panther]] pronto  > [[proto]] > panter 𓃮 pard  
 
 𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed  
@@ -13,6 +13,14 @@
 𒁍𒌅 	forehead, brow ⇔ [[proto]]  
 
 𒉺𒉡 	pa-nu first  
+
+𜎯 panu 𒉺𒉡 pa-nu  a basket, a measure of capacity, earlier, first <> pné 𓁶
+
+
+𔐎 #PRAE /pari/ pre, before <> preach 𔐖 sprech  
+𔑑𔐚 #VERSUS toward (toe-frõt)
+𔑏 #SUPER above 𔑐
+𔐣 #POST /appa/ʳ after appaᶜ back 𔐣 ~ 𔐤 na 𔐥 na𔖫 𔐣 /nach/  𒂕-an a-ap-pa-an behind
 
 # grund gvront gefront
 𓐍 𓈖 𓏏 | (preposition) in front of, among, from, out of | kan-i@Urartu [[care]]-ante  

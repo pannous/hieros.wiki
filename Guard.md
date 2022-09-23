@@ -8,6 +8,7 @@
 [[𓄣]] [[care]] ™
 [[󳈓]] guard ⇔ 𓎼 𓅱 𓃒 gaw "cow" 󳈒 󳈓 󳈔 󳈕 󳈖 [[herd]] < 𓃒
 
+ح و ط ḥ-w-ṭ ḥāṭa Hut [[guard]]
 
 𒀀𒌅 #wardu Wart guard worker slave @ [[Kerker]]  
 

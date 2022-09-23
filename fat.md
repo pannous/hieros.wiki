@@ -60,3 +60,6 @@ causative
 𓏲 𓆷 𓄿 𓂷 𓂡 | fatten | nähren schwer ←  
 
 𓆓 | fat | shtair ⇔ Stier ? / stab..? / cheddar , sheddan ⇔ / shand ⇔ schmand ⇔ qvnt  
+
+𓆓 𓆑 𓏳 𓏥 | abundance | د ر ر	d-r-r	dorg Proto-Afroasiatic *dăr-. 
+𓂧 𓆑 𓄿 𓆛 𓏥 𓅤 𓏜 | abundance | د ر ر	d-r-r	dorg ≠ dürr <> Dorsch "fat"

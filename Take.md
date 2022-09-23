@@ -6,8 +6,9 @@
 𓋹 Tink 𒋾 TI	𒋫𒀝𒈨;𒁕𒀝𒆠𒈨;𒋫𒀝𒆠𒈨 ta-ak-me; da-ak-ki-me; ta-ak-ki-me  
 𓋹 Tink 𒋾 TI	⇔ tango, tener vs [[DON]]  
 
-𒉆𒋾  nam-til₃ /namtil/ life <  𒋾 til₃, “to live”  ⇔ nehmen = take  
+ذ خ ر   dh-ḵ-r  ⲑⲏⲥⲁⲩⲣⲟⲥ deck:guard:store… Theke  𓈙 𓏏 𓍔 (ver)steck 𓍁 𓉐 store-house 
 
+𒉆𒋾  nam-til₃ /namtil/ life <  𒋾 til₃, “to live”  ⇔ nehmen = take  
 
 𓅓 𓂝 Nehme !  
 𓅓 𓂝 𓈖 𓎡 take to yourself  [[𓌆]] 𓈖 𓎡  

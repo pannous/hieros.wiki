@@ -1,5 +1,5 @@
 [𓅭](𓅭) 󳳐 
-
+𓅭 # sa
 𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ⋍ duck™ ዳክየ dakyä ⋍ اردک ordak 𓇳𓅭 itik “a duck”  
 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula?  
 

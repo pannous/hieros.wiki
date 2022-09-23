@@ -104,3 +104,5 @@ Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσι�
 𒊓𒊏𒁍 	sa-ra-puʳ dye (red), fire, to burn  
 
 ☑  
+
+ح م ر	h-m-r	chrome:crimson:red  <> copper

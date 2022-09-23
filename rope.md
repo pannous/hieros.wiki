@@ -1,4 +1,7 @@
-# rope  
+# rope
 
 [[𓌗]] 𓂋 𓎗 𓅱 𓌗 [[rigid]] [[rope]] , bow-string, [[hard]] cord  
 [[𓍯]] rogue rho  
+
+ر ب ض	r-b-ᵇḍ	rope(d):tie
+ج ل ب ب	ʒ-ł-b-b	'robe:dress

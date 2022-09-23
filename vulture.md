@@ -36,3 +36,6 @@ nazar 1.  look, gaze, eye, evil eye
 
 secondary:  
 nattoraq “eagle’s beak”  => “crookedly whittled bone, part of towlines for kayaks”  
+
+
+𓁹 𓄿  رَخَم raḵam, “Egyptian vulture”

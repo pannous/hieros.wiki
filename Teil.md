@@ -2,6 +2,10 @@ Tail 𓄢 𓄜 𓄛 < [[tear]] [[Track]] [[drag]]
 Teil [[2]] [[dual]] entzwei  
 [𓊒](𓊒)  [[cut]] < geteilt? Hebrew: abdil  
 
+𒁕 𒇻𒌑 dalû דָּלָה dālā draw water
+
+𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  
+
 𓏏 tumulus թումբ tʿumb τύμβος tomb temple dome tepe 𓊵  
 𓏏 [[Teil]][[ma]] τάμνω támnō tome  
 [[𓍸]] demi δemi σemi semi (halb) schnitt[𓍷](𓍷)  

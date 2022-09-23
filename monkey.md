@@ -6,10 +6,10 @@ E35	𓃻
 
 monkey vs frog 󳕊 󳕋 󳕌 󳕍 󳕎
 
-𓂝 𓂝 𓈖 𓂝 𓃷 baboon  ⇔ bab 𓉔 𓏏 𓏲 𓄛 pitʰēkos < 𓃀 𓈖 𓏏 𓏮 𓃻  
+𓂝 𓂝 𓈖 𓂝 𓃷 baboon حِبْن ḥibn, “monkey” ⇔ bab 𓉔 𓏏 𓏲 𓄛 pitʰēkos < 𓃀 𓈖 𓏏 𓏮 𓃻  
 𓂝 𓂝 𓈖 𓂝 𓃷 aana / oono bonobo  'b' via 𓃷 ape or [[duplication]]  
 𓂝 𓂝 𓈖 𓂝 𓃷 ميمون meymōn(key)   {𓂝⋍man}  
-𓎡 𓇋 𓇋 𓃷	(mon)key!	monkey	key : Qooph ⇔ Gibbon ⇔ Chimpanzoo𓄛  
+𓎡 𓇋 𓇋 𓃷	(mon)key!	monkey	key : Qooph ⇔ Gibbon حِبْن ḥibn, “monkey” ⇔ Chimpanzoo𓄛  
 𓎼 𓇋 𓆑		monkey	Qooph ⇔ Gibbon Gaffe  
 𓎼 𓄿 𓆑		monkey	Gaffe(n) ⇔ Qoophe, Gaffer ⇔ ape, Affen < gaboon, gibbon ⇨ bonobo, ono, avno, Affen  
 𓎼 𓆑 𓄛		longtailed monkey	Gaphn : gaboon Gaffer ⋍ gibbon ++  

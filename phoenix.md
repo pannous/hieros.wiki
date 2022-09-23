@@ -125,3 +125,6 @@ Proto-Germanic *frankô “javelin”.
 
 Phoenix 凤 feng < 烏 隹 𓄿 [[π]]nix < [[niao]] 鸟 𓈖𓇋𓅱𓅦
 Phoenix 凤 feng <> 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan
+
+𓊡 @ 𓊝
+𓊪 𓈖 𓏏 | (seagoing) ship | phønit ⇔ causative سفينة sphynea ⇔ shipphoineat 

@@ -1,5 +1,7 @@
 [𓇾](𓇾) 󴌅 𔓤 
 
+ت ر ب t-r-b "soil" ! <> disturb
+
 𒁺𒊒 	du-ru  
 𒁺𒊒 	rampart, (city) wall, pitch  ⇔  door ?  
 

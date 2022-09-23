@@ -14,7 +14,7 @@ Ende < [[ε]]nde < Schwinde
 
 E | sign | meaning  
 --|------|--------  
-E	|	[[𒂊]] |  
+E	|	[[𒂊]] |  Oh Eh Hey Heil hail!
 E2	|	[[𒂍]] |  
 E3	|	[[𒌓𒁺]] |  
 E4	|	[[𒀀]] |  

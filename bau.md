@@ -27,6 +27,14 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [[𓊅]] bauen as verb:  
 Arabic بَنَى (banā) (بني (bny) root) : Hebrew בָּנָה (banah) [to posses, to build] with Sanskrit वनति (vanati) [to build, to make] : Avestan 𐬬𐬀𐬥𐬀𐬌𐬙𐬌 (vanaiti) [to establish, to make]  
 
+
+𒁀𒉡  ba-nu  •bon ب و ن
+𒁀𒉡 good, to be(come) good, beautiful
+
+𒁀𒉡  ba-nu  •bauen [[bau]] ب ن ي
+𒁀𒉡  build, to create, creator, engender, begetter, brick mold
+
+
 bygger builder  
 bâtisseux builder  
 בַּנַּאי banai •Bauner builder  

@@ -23,3 +23,5 @@ Sicily (Hellenized since 750 BC), in the Kingdom of Pontus (8th century BC)
 Sicily [chisel](chisel) [Susa](Susa) スズ suzu @ Scythian  
 
 Qoph, Cobra, Käfer, Copper, Kopf, (ver)Käufter?, Schopf, Haupt, Koban, quib, gypt, keep … ? <<  
+
+ⲁⲗⲕⲟⲡⲣⲟⲥ 	 🇬🇷 m. a brittle metal used in making red ink <> copper

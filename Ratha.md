@@ -1,8 +1,10 @@
-## Right and Order  
+## Right and Order
 
 Right and Order are strong Indo-Germanic [root](root)s! ⇔ [HERD](HERD)/[RISE](RISE)  
 
 [Ṛta|https://en.wikipedia.org/wiki/%E1%B9%9Ata](Ṛta|https://en.wikipedia.org/wiki/%E1%B9%9Ata) (/ˈrɪtə/; Sanskrit ऋत ṛta "order, rule; truth")  
+
+ر ت ب	r-ᵇt-b	root:fix order!
 
 𓈖 𓌻 𓂋 𓏏 𓀁 = IN ORDER  
 𓈖 𓌻 𓂋 𓅱 𓏏 𓀁 = IN ORDER (that)  

@@ -1,4 +1,4 @@
-# mesh  
+# mesh
 
 𓄟 𓋴 𓋴 𓋳 | tunic | messes-tuch/tunich  
 𓄟 𓋴 𓋴 𓍱 | tunic | Maschen ++ ⇔ gamaschen,garments +++++++ DEEN / mesh Maschenetz Nerz see Sumer!! ++ / messe-schnitt  

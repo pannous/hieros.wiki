@@ -1,4 +1,4 @@
-# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf  
+# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf
 
 σοφῐ́η sophíē Ionic  
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  
@@ -9,10 +9,28 @@
 𓋴 𓃀 𓇼 𓏤 | surveying instrument | spectroskope  
 𓋴 𓃀 𓇼 𓏤 |  spéir "sky" @Celtic  
 
+𓋴 𓃀 𓇼 𓏤 | scolars |  حَبْر ˢḥabr learned man <> חָבֵר ḥaḇér, “comrade” hebrew ink ?
+𓋴 𓃀 𓇼 𓏤 | scolars | 𐎒𐎔𐎗 spr /sāpiru/ scribe Schreiber סוֹפֵר sōp̄ēr philosopher sapiens
+𓋴 𓃀 𓇼 𓏤 | scolars | super duper ⇔ 𒁾𒉿  ṭup-pi 𒁾𒊬𒊒 tup-šar-ru  ء د ب ʾ-d-b [[top]] 𓋴 𓃀 𓇼 sharp≈ spitz 𓇮
+𓋴 𓃀 𓇼 𓏤 | scolars | <> 
+
+סָפַר sāp̄ar, “to count” 
+𓎛 𓋴 𓃀 𓐎 𓏛 ح س ب ḥ-s-b ϥⲓⲱⲡ guess, count, think, reckon, rechnen <> spell Gospel?
+𓎛 𓋴 𓃀 𓐎 𓏛 հաշվել hašvel < ha.safár סָפַר < 𐎒𐎔𐎗 spr <> Ziffer 
+
+ح ص ف • ḥ-ṣ-f
+    related to intelligence
+    related to solidification and compaction
+
+# sharp ones
+𓋴 𓊪 𓂧 𓏏 𓇮 Spitz <> sharp spikes, sharp scholars 𓋴 𓃀 𓇼
+𓋴 𓊪 𓂧 𓇮 | sharp | spitz, skilled, sly, spikes 𓇼  ⇔ Spieß 𓄏 𓄑  
+𓋴 𓊪 𓂧 𓅱 𓇮 | "the perceptive" | sapiens "Spitze" (elite)  
+
 ⲫⲏⲣ philie ⇔ sophier ϣⲫⲏⲣ  
 
 𓋴 𓁒 𓀀 ϣⲫⲏⲣ šphēr ϣⲃⲏⲣ šbēr “[[friend]]” •šopher (mit)Schöpfer [[super]]  ⇔ Schöpfung  
-𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ 𒅁𒊒  ip-ruⁿᵈ ⲫⲏⲣᵒⁿ friend  
+𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ 𒅁𒊒  ip-ruⁿᵈ ⲫⲏⲣᵒⁿ friend <> ἀγαπάω agapáō אָהַב ʾaháḇ חָבֵר khavér …
 
 𒄿𒄀𒃲𒇻 	ˢi-gi-gal-lu •sage-gallius √ groß  
 𒄿𒄀𒃲𒇻 	ˢi-gi saigho => sough  σοφός sophie sapiens  
@@ -31,3 +49,5 @@
 
 𒌝𒈬𒄣     um-mu-qu  
 𒌝𒈬𒄣     deep-thinking im-[[kopf]];)  
+
+𓋴 𓃀 𓈖 | inseminate | ^^ seminar [[seed]]  

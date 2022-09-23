@@ -2,6 +2,10 @@
 
 see [[Bad-Linguistics]]  
 
+ب ه ت	b-ι-t	bad:
+ب ل د	b-ł-d	blöd!
+ح ب ط	h-b-th bad! worthless
+
 [[𒁁]] BÀD ⋍ [[bad]] in  
 𒁁𒋗 	BÀD-šu be-ʾəd be-šu böse “bad”  
 𒁉𒋗 	bi-šu böse “bad”  

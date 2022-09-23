@@ -1,4 +1,5 @@
 [[𓈖]] ŋ ƞ ɲ ɳ ñ ⁿ 𐦊  
+[𓂜](𓂜)  
 [[𓇑]]  
 [[𓌴]] ⲛⲁⲩ 𓌵, 𓌴 𓁹 𓄿 𓄿,, 𓈖 𓍯 𓄿 𓁺 < 𓈖 𓍇 𓏌 𓁹 nadzar (see)  
 [[𓌳]] ⲛⲁⲩ < mire [[𓌵]]  
@@ -6,7 +7,12 @@
 [[𒎎]] NI+IT •nit 𓇋 𓈖 𓏏 (𓊌) ᵇint le'bint 𐎍𐎁𐎐𐎚 lbnt 
 [[𒈾]] NA
 [[𒀭]] AN
-[[𔗐]] niᶜ in Anatolian and Elamite!
+[[𔗐]] niᶜ in Anatolian (former Elamite value revised)
+[[𒉡]] < [[𒉌]]  
+[[𔕴]] NEG 𔕶 NEG₂ ná 𔕵 NEG₃ negation 𔓙 𓅐 𓇳 𓆃 ⲛⲟϣⲉⲣ نَسْر nasr  
+
+𒅔𒈾;𒅎𒈠;𒅔𒉌 in-na; im-ma; in-ni	"no"  
+𒅔𒄀 in-gi negative  
 
 
 N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐙊•NO 𐘯 NU  

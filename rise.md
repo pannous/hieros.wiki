@@ -7,6 +7,8 @@ U39 [[𓍞]]   rise    reiß    post of balance
 
 [[𓁼]]  
 
+ر ق ي	r-q-y	رَقِيَ raqiya rec:rise (erect)
+
 [[𒊕]]𒈬 RIŠ "rise" e.g. in Reš 𒊕𒈬  first [[season]]  𓉐 𓂋 𓏏 𓇳 [[proto]] ⇔ [ב](π)reshid בראשית  
 
 [[make]][[rise]] macros megalos [[ma]]groß  > mega [[gal]]  

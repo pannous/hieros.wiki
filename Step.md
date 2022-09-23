@@ -4,6 +4,8 @@
 𓊍 טיפס tipés 𓊨𓃀𓂾 @ tip, top (climb)  
 𓊍 Steiger stǣger Stiege  
 
+
+
 𓋴 𓃀 𓂻 | overstep | step  
 𓋴 𓃀 𓂻 | overstep | spoil ⲥⲁⲃⲟⲗ 	“overstep”  
 𓋴 𓃀 𓂻 | overstep | [[super]]step > переступа́ть perestupátʹ ⇔ ultra-passar  𓂻 𓃀 𓋴  reverse  
@@ -12,6 +14,8 @@
 
 steps  
 𓂋 𓂧 𓂾 | (right) foot | ⲣⲁⲧ redj Regel  רגל  
+𓂋 𓂧 𓂾 | steps | د ر ج	d-r-ʒ	step 
+𓂋 𓂧 𓂾 | steps | direction
 𓂋 𓂧 𓂾 | steps | 𓃀 पद   ⲣⲁⲧ pad passus *peth₂- “to spread” pace pandō  
 𓂋 𓂧 𓏲 𓏮 𓂾 𓂾 | steps (of throne) | 걸음 georeum ⇔ крок krok чекор čekor @ Macedonian  
 𓂋 𓂧 𓅱 𓂾 𓂾 𓂾 𓊍 | stairway, steps (of throne), tomb-shaft |  

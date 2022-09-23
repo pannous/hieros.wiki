@@ -1,8 +1,14 @@
-[[𓄉]][[𓄊]][[𓄈]][[𓆂]][[𓅿]][[𓅬]]  
+[[𓄉]] [[𓄊]] [[𓄈]] [[𓆂]] [[𓅿]] [[𓅬]] ج ي د	ʒ-y-d	ϧⲁϧ "neck" 
 
-#neck…  
+𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | ⲛⲁϩⲃⲓ  [[𓅘]] #neck…  neck-bone™ :  
+ⲛⲁϩⲃⲓ ↔ ⲛⲟϩⲉⲃ 	 neck
+ⲛⲁϩⲃⲓⲟⲩⲓ ↔ ⲛⲟϩⲉⲃ 	 necks
+ⲛⲁϣⲧ.ⲛⲁϩⲃⲓ 	 adj. stiff-necked
+ϫⲁⲣⲉⲃ.ⲛⲁϩⲃⲓ 	 adj. bare-necked
+ϭⲁⲥⲓ.ⲛⲁϩⲃⲓ 	 adj. high-necked; con-ceited
+ⲱⲗⲓ ⲛⲧ.ⲛⲁϩⲃⲓ 	 take off neckbehead
+ⲙⲉⲧ.ⲛⲁϣⲧ.ⲛⲁϩⲃⲓ 	 f. obstinacy
 
-𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | [[𓅘]] neck-bone™ :  
 
 𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend⇔knick,genick,neck ⇔ 𓐍𓐍𓄈 gurgel ++ 𓋭𓅿? 𓋧? ⇔ Bund, Bein: +++  
 𓃀 𓂝 𓈖 𓏏 𓅿 | neck | Bund/boyun@Turk neck… 𓈖𓅘𓎛𓃀𓄹𓏏 nḥbt 𓅘 𓄉 neck 𓄈	 mac 목 mok    ++++  

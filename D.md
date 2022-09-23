@@ -1,11 +1,11 @@
-𓂧 𓏏 D d δ ḏ ϫ ᶞ ᵟ ᵈ   
+𓂧 𓏏 D d δ ḏ ʣ ʒ ϫ ᶞ ᵟ ᵈ   
 [𓏏](𓏏) Dell/Tell [dual](Dual)  
 [Δ](δ) deltal  
 [𓏚](𓏚) dorn / thorn [𓇮](𓇮)  
 [𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
 [[𓎆]] ten  
 [[𓍑]] #ḏ dz ts zünd  
-[𓂞](𓂞) #ḏ dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
+[𓂞](𓂞) #ḏ dar ذِرَاع ḏirāʿ direction dharm [[𒆕]] DU do!  
 [𓂧](𓂧) δar dast[𓂞](𓂞) Daumen [dual](Dual)  𓂧 yad يَد  
 [𓆓](𓆓) Djungle 𓆔 Dschlange < Q > K  
 [𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏  

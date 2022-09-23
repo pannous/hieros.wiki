@@ -8,6 +8,9 @@
 
 𓃉 𓋪 κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos, “ring” (ri/ri swap)  
 𓃉 𓋪 Kreis *(s)ker- “to bend, turn” *ᵏwreyt- “to turn” ⇔ [[wend]] [[bend]]  
+𓃉 𓋪 قُرْص qurṣ circle “disk” Kugel “pill” (plural أَقْرَاص ʾaqrāṣ) @ Arabic!
+"no evidence that it might be borrowed." https://en.wiktionary.org/wiki/%D9%82_%D8%B1_%D8%B5#Arabic
+    
 vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
 
 [[𒆳]] kraḍ ŧřaŧa 𐎘𐎍𐎘 = third [[3]] @ Berber ⇔ kraḍ 𓐍 rad 𓇳  
@@ -82,7 +85,9 @@ dçyrgl > •dçyngl > dongle
 ديرة dayira dairəⁿ > turn đường tròn  
 dāyrá دايره | rudè, rudi Rad [[reverse]]  
 
-churn ⇔ turn ⇔ travel through  
+# churn ⇔ turn ⇔ travel through
+د و ر d-ov-r  √tour circling  دَائِرَة dāʾira “circle” track … … …
+د و ل d-ov-ł 𓈋 dual:alternate دَالَ dāla:rotate 
 
 [[𒂡]] šir₃ | bind, tighten | serra zerren syr… 𓍿𓊃 <  gir₁₁ [[𒆟]] gurt girdle harness [[kur]]  
 [[𒋢]]𒂡𒂡 /šeršer/, “chains“ @ [[Kerker]]  
@@ -308,3 +313,7 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | پرهون parhun  
 
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳  𓊪 𓏲  𓋹 𓈖 𓐍 •paćrad who ˢank "Life is a circle"  
+
+𓐍 𓏏 𓋩 خَاتَم ḵātam “seal ring” => 𓇥 end
+
+خ ر ط ḵ-r-th  kreis:scratch:turnery

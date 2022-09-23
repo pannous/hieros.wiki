@@ -15,6 +15,9 @@ Early names for this title are:
 
 [[Šar]] [[Shar]] shartan [[sultan]], reflected in [[zar]], xerces and caesar 𒌋𒌋  
 
+sunki-me  "Königtum"  < sunki-  "König" •cun'ki
+
+
 # 𓇓 𓏏 𓈖 sultan
 
 𓇓 𓏏 𓈖  𐌸𐌹𐌿𐌳𐌰𐌽 þiudan “king” ⇔  

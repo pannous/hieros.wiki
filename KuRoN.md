@@ -1,3 +1,4 @@
+see [[KUR]]
 [𓈍](𓈍)  
 [𓂓](𓂓)  
 [[𓌨]] ϧⲁⲧⲁⲣ⳼ katar κατά katá hinter  

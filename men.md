@@ -1,4 +1,4 @@
-𓏠 𓈖  
+𓏠 𓈖 𓃒
 
 𓉧 mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
 𓉧 ⲙⲁⲛ- 𓅓 gerund locative, e.g. monastry

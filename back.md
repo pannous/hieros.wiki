@@ -1,6 +1,6 @@
 𓄖	#pH back
 𓄖	#pH finito > ᵠhinter hind end 
-𓄙 re(verse) 
+𓄙 re(verse) ر ك س	r-k-s	rücks- reverse +
 
 pack < prak? > rack  
 back < prak? > rück 𒂕 EĜER אָחוֹר acħer agter [[achter]] •aghter > "after"  

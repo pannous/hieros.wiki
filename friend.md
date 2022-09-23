@@ -6,11 +6,13 @@
 
 𒂁𒋾𒅕 duk-ti-ir «doctor»  dost 2ˢᵗ 2ᵗʰ friend, companion  
 
-𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ syn  
+ⲫⲏⲣ philie ⇔ [[sophie]]r ϣⲫⲏⲣ  
 
+𓋴 𓁒 𓀀 ϣⲫⲏⲣ šphēr ϣⲃⲏⲣ šbēr “[[friend]]” •šopher (mit)Schöpfer [[super]]  ⇔ Schöpfung  
 𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ 𒅁 𒊒  ip-ruⁿᵈ ⲫⲏⲣᵒⁿ friend-ship® ϣⲫⲏⲣ  
-
 𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⋍ 𒀉𒁀𒊒 •šōb-ba-ru wegen < ϣⲱⲃ šōb “arm” [[𒀉]]  
+𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ ἀγαπάω agapáō אָהַב ʾaháḇ חָבֵר khavér …
+
 
 ϣⲫⲏⲣ causative of ⲫⲏⲣ > φίλος phílos φιλέω philéō “love”  
 

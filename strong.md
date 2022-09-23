@@ -1,4 +1,6 @@
-# strong  
+# strong
+
+𓂝 𓂞 𓂦 𓂡 ء ي د	ʾ-y-d !
 
 𓋴 𓋴 [[𓌂]] 𓅓 strong ⇔ Kraft  
 

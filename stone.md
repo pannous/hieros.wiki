@@ -18,6 +18,9 @@
 𒄯 ḪAR քար kʿar kʰɑɾ	ढुंगा kerre ქვა kva ကျောက် kyau' quartz chert حجر ħája حجر ḥagar Ħaġra kura@Peru "stone, rock"  
 𒄯	har; h.har.lg, 𒄯𒎌 HAR.MEŠ	"stones, rocks" @ Elamite  
 
+# rock
+ر ج م	r-ʒ-m	rock'ma رَجَمَ rajama “to stone; to curse”
+
 
 𓅙 𓃀 𓏏 𓊌 | brick | 𒌑𒉺𒀜 ú-pa-at "brick" ⇔  
 

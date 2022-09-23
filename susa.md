@@ -1,20 +1,25 @@
 Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible  
 
-𓆹  𓆸  ši-iš-ni	s'schön beautiful  
-
 𒂞	EREN Iran < Elam  
 𒂞	𒋁	ŠEŠ4 ⋍ ŠEŠ2 Susa < ZATU-499 (proto-cuneiform)  
 
 𒈹𒂞𒆠 Susa
 𒀭𒈹𒂞 Susanna (Goddess)
 
-𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠
-Puzur-Šušina(k) Ensi of Susa, šagin of Elam" 
+𒅤𒊭 𒀭𒈹𒂞   𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠
+Puzur-Šušina(k) Ensi of Susa,  šagin of Elam" 
 
  šu-ši-na
  šu-š-na
 
-Susa known as Royal City  
+𜎒𜎗𜎂 Su-š-na Susa [[Elamite]]
+𜎒𜑰𜎂 Sušina Susa
+
+𓊃 𓈙 𓈖 𓆸  ši-iš-ni 𒅆 𒅖 𒉌  schön beautiful  𓆹  
+
+
+# Susa known as Royal City
+Famous emblem : 𐇵 Lotus flower / Royal Rosette
 
 Susa inhabited from as far back as the 8th millenium BC, became important after the 6th.  
 

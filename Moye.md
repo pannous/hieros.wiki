@@ -7,6 +7,7 @@
 𓁹 ⲙⲟⲩⲛⲕ make <> look after, see after
 
 
+𓁹 𓂋 𓄿 iri ראה ra'á رَأَى raʾā "łook" reckon  رَاعَ rāʿa “to awe” <> mira!
 
 𓌵𓁹 mire ⇔ mirror admire miracul  ὄμμα an eye  
 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | mirati  

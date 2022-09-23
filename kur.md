@@ -56,6 +56,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 чуурга çuurga@Tuvan  carreg@Welsh  
 [[𓊖]] ⇔ 𓌨 𓂋 𓅱 𓀀 𓏥 men | Kurio, Kurd @ Kur …  
 [[𓊌]] Quartz քար kʿar, “stone”  खर khara “hard”  
+[[𓇥]] Korb secondary, but important link symbolically since Gobekli, see [[Elamite]]!
 [𓌝](𓌝)	Karbot 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 chariot 𓅨𓂋𓂋𓇋𓇋𓏏𓌝 chwarriet > 𓎡 𓄿 𓃀 𓏲 karaban caravan :  
 [𓌝](𓌝)	Karre/cart/wagon wagort ⲁϭⲟⲗϯ ⲁϫⲟⲗϯ  كارو karro ጋሪ gari qerre սայլ …  עֲגָלָה 車 车 chē® ठेला गाड़ी gāṛī  
 수레 sure 카트 kateu 달구지 vs caravan>araba < carabat  𒈥𒁍𒁕  

@@ -8,6 +8,9 @@ Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus �
 𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ scratch ⇔ Schere ⇔ schnitt  
 
 𓋴 𓂋 𓈎 𓏏 𓆫 •sorqvioth skorpiós  
+
+[[𓆣]] ج ر ب 	ʒ-r-b:jarab:scarab:scratch ج ر ح	 ʒ-r-h	scar ج ر د	 ʒ-r-d	scratch,scrap
+
 𒍪𒋡𒆥𒁍 	zu-qaʳqiʳpu  scorpion σκορπιός skorpiós  
 𒀯 𒄈 𒋰  Zuqaqīpu Scorpio •S-GÍR-PU (sic!)  
 

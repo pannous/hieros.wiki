@@ -223,3 +223,4 @@ https://en.wiktionary.org/wiki/%CE%B1%E1%BC%B0%CE%B3%CF%85%CF%80%CE%B9%CF%8C%CF%
 
 # Unwarranted connections
 dziewięć девѧть *devętь  ultimately from Proto-Indo-European *h₁néwn̥.  
+ تَرَامُح tarāmuḥ <> trauma  τραῦμα (traûma, “wound, damage”) ≠ τιτρώσκω (titrṓskō, “to wound”)

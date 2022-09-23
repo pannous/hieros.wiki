@@ -49,3 +49,8 @@ https://en.wiktionary.org/wiki/marr_frym%C3%AB
 
 1. 𒉡𒍣 nu-zi Nutzen  
 2. 𒉡𒍣 mu-ce make (suffix)  
+
+ء ذ ي	ʾ-ḏ-y	haut,hurt
+ء ذ ي	ʾ-ḏ-y[make] damage
+
+مَهَارَة mahāra skill

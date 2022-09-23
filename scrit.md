@@ -16,6 +16,7 @@
 𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra™…  
 𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]] sticker  
 
+
 𒋗𒊌𒆠𒀉	šukkit; šu-uk-kiʳit	•scrit "word" Schrift  
 
 𒊭𒋫𒊒 	šaʳ-ṭa-ru scriter  
