@@ -9,7 +9,7 @@
 
 𓅓 **im** Tanze —> danc**ing**  
 𓅓 **am** Tanzen —> danc**ing**  
-𓅓 ⲙⲟⲛⲕ , ⲡ.ⲥ. ⲙⲁⲛⲕ- 	 to [[make]], form; qual. to be made,formed, worked
+𓅓 ⲙⲟⲛⲕ , ⲡ.ⲥ. ⲙⲁⲛⲕ- 	 to [[make]], form; qual. to be made,formed, worked  
 
 
 𓅓[[𓁹]] make made machen mācerō macer μάσσω mássō mögen mäugen moyen μαι 目眼 mùyǎn  
@@ -35,7 +35,7 @@ mai- Hausa adjective prefix:  mai dauɗa = dirty
 marr frymë  ⋍ make breath ⇔ πνεῦμα  [[RN]]  
 
 
-# bound suffix -𓅓
+# bound suffix -𓅓  
 -mak -mek -ma as bound verb form:  
 𓈝 𓅓 𓂻  S-ar.ma 𔑙 /SARMA/ 𔑚 /SARMA₂/ ⇔ [[march]]  𓐛 𓊃 𓂻 march  
 𓋴 𓆓 𓄔 𓅓 #sḏmᵃ hear < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian [[causative]]  
@@ -50,7 +50,7 @@ https://en.wiktionary.org/wiki/marr_frym%C3%AB
 1. 𒉡𒍣 nu-zi Nutzen  
 2. 𒉡𒍣 mu-ce make (suffix)  
 
-ء ذ ي	ʾ-ḏ-y	haut,hurt
-ء ذ ي	ʾ-ḏ-y[make] damage
+ء ذ ي	ʾ-ḏ-y	haut,hurt  
+ء ذ ي	ʾ-ḏ-y[make] damage  
 
-مَهَارَة mahāra skill
+مَهَارَة mahāra skill  

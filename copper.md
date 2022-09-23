@@ -24,4 +24,4 @@ Sicily [chisel](chisel) [Susa](Susa) スズ suzu @ Scythian
 
 Qoph, Cobra, Käfer, Copper, Kopf, (ver)Käufter?, Schopf, Haupt, Koban, quib, gypt, keep … ? <<  
 
-ⲁⲗⲕⲟⲡⲣⲟⲥ 	 🇬🇷 m. a brittle metal used in making red ink <> copper
+ⲁⲗⲕⲟⲡⲣⲟⲥ 	 🇬🇷 m. a brittle metal used in making red ink ⇔ copper  

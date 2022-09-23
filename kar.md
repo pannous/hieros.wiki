@@ -1,8 +1,8 @@
-see [[KUR]]
+see [[KUR]]  
 [𓂓](𓂓)  
 [[𓊖]] [kur](kur)  
 [𓐍](𓐍)  
-[[𓈉]] •karst ~
+[[𓈉]] •karst ⋍  
 [[𒆳]] KUR  
 [[𒆢]] ḪABRUD [Karbeit](kar) KI x U 𒌋  
 [[𒆡]] KI x BAD  𒁁  

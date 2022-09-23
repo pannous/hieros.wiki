@@ -1,8 +1,8 @@
-# Keil < Kerb ⇔ [[scrape]]
+# Keil < Kerb ⇔ [[scrape]]  
 
 𓈔 Keil 𓄹 ⇔ Beil 𓃀 𓈔  
 
-خ ل ل	ḵ-ł-ł	Kuhle:hole keil:caulk ++
+خ ل ل	ḵ-ł-ł	Kuhle:hole keil:caulk ++  
 
 𒆰 KUL ⇔ BAL 𒁄 ⇔ BÚR 𒁔  
 

@@ -1,4 +1,4 @@
-# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)
+# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)  
 
 ⲃⲏⲛⲓ ⲃⲉⲛⲓ •phoenix  
 𓃀 𓈖 𓏌 [𓅂](𓅂) heron ⋍ bennurang “Bennu” bird  
@@ -6,12 +6,12 @@
 𓃀 𓈖 𓏌 [𓅂](𓅂) •[[ה]]brn he'bronze he'brown > hebron > Hebrew, heron  
 𓍲 𓈖 𓏏 𓏮 𓅣||heron| bunt? ᵠheronit? ⇔ pyro [[fire]]  
 
-𓃀 𓈖 𓅣 [[Venus]] !
+𓃀 𓈖 𓅣 [[Venus]] !  
 
-𓆑 𓈖 𓍿 𓆙 ~ 凤 feng Phoenix <> 风 fēng < 風 ≈ 𓊡 𓏲 #ṯꜣw typhoon 太风 tàifēng <> 虫
+𓆑 𓈖 𓍿 𓆙 ⋍ 凤 feng Phoenix ⇔ 风 fēng < 風 ≈ 𓊡 𓏲 #ṯꜣw typhoon 太风 tàifēng ⇔ 虫  
 
-𓊪 𓃹 𓈖 𓏏  Punt <> Phoenitia ill defined oceanic loconym / ethnonym
-𓊪 𓃹 𓈖 𓏏  Punt <> (Greek) Opone in Somalia or (Biblical) land of Put or Havilah. Ethiopia
+𓊪 𓃹 𓈖 𓏏  Punt ⇔ Phoenitia ill defined oceanic loconym / ethnonym  
+𓊪 𓃹 𓈖 𓏏  Punt ⇔ (Greek) Opone in Somalia or (Biblical) land of Put or Havilah. Ethiopia  
 
 [[𓅠]] find < phoenit पाना pānā™  
 
@@ -121,10 +121,10 @@ Proto-Germanic *frankô “javelin”.
 𒌋𒉌𒄣     u-ni-qu  
 𒌋𒉌𒄣     female kid  
 
-𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | 𓆑 𓏏 <> [[beat]] <> punt punit phoenix ?
+𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | 𓆑 𓏏 ⇔ [[beat]] ⇔ punt punit phoenix ?  
 
-Phoenix 凤 feng < 烏 隹 𓄿 [[π]]nix < [[niao]] 鸟 𓈖𓇋𓅱𓅦
-Phoenix 凤 feng <> 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan
+Phoenix 凤 feng < 烏 隹 𓄿 [[π]]nix < [[niao]] 鸟 𓈖𓇋𓅱𓅦  
+Phoenix 凤 feng ⇔ 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan  
 
-𓊡 @ 𓊝
-𓊪 𓈖 𓏏 | (seagoing) ship | phønit ⇔ causative سفينة sphynea ⇔ shipphoineat 
+𓊡 @ 𓊝  
+𓊪 𓈖 𓏏 | (seagoing) ship | phønit ⇔ causative سفينة sphynea ⇔ shipphoineat  

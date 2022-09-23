@@ -11,7 +11,7 @@
 𓋴 𓁒 𓀀 ϣⲫⲏⲣ šphēr ϣⲃⲏⲣ šbēr “[[friend]]” •šopher (mit)Schöpfer [[super]]  ⇔ Schöpfung  
 𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ 𒅁 𒊒  ip-ruⁿᵈ ⲫⲏⲣᵒⁿ friend-ship® ϣⲫⲏⲣ  
 𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⋍ 𒀉𒁀𒊒 •šōb-ba-ru wegen < ϣⲱⲃ šōb “arm” [[𒀉]]  
-𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ ἀγαπάω agapáō אָהַב ʾaháḇ חָבֵר khavér …
+𓋴 𓁒 𓀀 ϣⲫⲏⲣ ⇔ ἀγαπάω agapáō אָהַב ʾaháḇ חָבֵר khavér …  
 
 
 ϣⲫⲏⲣ causative of ⲫⲏⲣ > φίλος phílos φιλέω philéō “love”  
@@ -60,7 +60,7 @@ xenotic:
 
 
 
-# friend •borned > bond !
+# friend •borned > bond !  
 বন্ধু m bondhu বান্ধৱী bandhowi  
 朋   peng2   BAND friend  péng:朋:⿰月月 yuè yuè  2 both 班 ban1 bande ⇔ bone 月  
 

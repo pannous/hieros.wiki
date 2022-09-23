@@ -1,4 +1,4 @@
-# work 𓅡𓎡𓂡
+# work 𓅡𓎡𓂡  
 
 [[𓂓]] •dvrkar / kvrkar  
 
@@ -17,7 +17,7 @@
 
 Pack Esel [[𓃘]] 𓎤 𓊪 ⇔  
 
-ج ه د	ʒ-ι-d	Jud:geht:work <> gather
+ج ه د	ʒ-ι-d	Jud:geht:work ⇔ gather  
 
 𒂵𒁀𒃲𒇻 	ga-ba-gal-lu •Gepäck(el)  
 𒂵𒁀𒃲𒇻 	(part of chariot, phps.) box  
@@ -49,10 +49,10 @@ Pack Esel [[𓃘]] 𓎤 𓊪 ⇔
 𐀀-𐀐-𐀴-𐁈	   a-ke-ti-ra2	 worker producer finisher  
 𐀀-𐀐-𐀴-𐀪-𐀊	 a-ke-ti-ri-ja	worker producer finisher  
 
-lipa-me   "Dienst"    < lipa-   "Diener" √labor
-𓃭 𓂝 𓉐 | labour establishment | 𒊊 lābu : labor 
+lipa-me   "Dienst"    < lipa-   "Diener" √labor  
+𓃭 𓂝 𓉐 | labour establishment | 𒊊 lābu : labor  
 
-𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | workmen | laborer
-# leeward layers < labor lebanon lift levante
-𓊡 layar ⲗⲁⲩⲟ #lauo (sic)
+𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | workmen | laborer  
+# leeward layers < labor lebanon lift levante  
+𓊡 layar ⲗⲁⲩⲟ #lauo (sic)  
 

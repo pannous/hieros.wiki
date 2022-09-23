@@ -9,7 +9,7 @@ tag < [[track]]
 [[𒋳]] 𓏏𓉔𓂾	touch,attack  
 
 𓋲 [[Tuch]] textile 𓋲 󴙡 󴙢  
-󴙣 󴗗 󴗘 󴙤 󴙥 󴙦 󴙧 <> tag <> count ?
+󴙣 󴗗 󴗘 󴙤 󴙥 󴙦 󴙧 ⇔ tag ⇔ count ?  
 
 𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
 𒌆⋍𒉇 TÚG² Tuch textile [tex](tech)tile 𓄥𓏏𓉻𓏏 Samt?  

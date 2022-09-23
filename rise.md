@@ -7,7 +7,7 @@ U39 [[𓍞]]   rise    reiß    post of balance
 
 [[𓁼]]  
 
-ر ق ي	r-q-y	رَقِيَ raqiya rec:rise (erect)
+ر ق ي	r-q-y	رَقِيَ raqiya rec:rise (erect)  
 
 [[𒊕]]𒈬 RIŠ "rise" e.g. in Reš 𒊕𒈬  first [[season]]  𓉐 𓂋 𓏏 𓇳 [[proto]] ⇔ [ב](π)reshid בראשית  
 
@@ -43,7 +43,7 @@ causative form:
 
 𓂋 𓂧 𓇟 | grow | rithe rise [[reach]] growth  
 
-# lebanon levānte levitate
+# lebanon levānte levitate  
 𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | levante לְבָנוֹן  ⇔ Lebanon 𓂋𓏠𓈖𓈖𓈉 ⇔ Venus 𓃀 𓈖 𓏌  
 𓅱 𓃀 𓈖 𓇳 | rise, shine, glitter, appear, overflow, be excessive | levānte “raising” (sun) ⇔ levante ^^ +++  
 𓅱 𓃀 𓈖 𓇶 | rise, shine, glitter, appear, overflow, be excessive | mwaban / mæ'an :لمعان le mæ'an ! /  

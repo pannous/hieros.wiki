@@ -1,31 +1,31 @@
-𓃀 𓇜 𓈖 | sweet, pleasant | bien / bon / bene @ Bienen bee 𓆤 <> honey
-𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine | Bien > Wein !
-𓃀 𓇋 𓈞 𓄑 𓀁 | good deed | be'nice bonito vs bane 𓃀𓇋𓈖𓅪
+𓃀 𓇜 𓈖 | sweet, pleasant | bien / bon / bene @ Bienen bee 𓆤 ⇔ honey  
+𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine | Bien > Wein !  
+𓃀 𓇋 𓈞 𓄑 𓀁 | good deed | be'nice bonito vs bane 𓃀𓇋𓈖𓅪  
 
-ب و ن	bon "excelent" ≈ ب ي ن b-y-n
+ب و ن	bon "excelent" ≈ ب ي ن b-y-n  
 
-𓄻 𓄺 𓄹	bones	Beine	
-𓎛 𓂝 𓄻 𓏥 | body | Gebein Körper 
-𓏏 𓃀 𓈖 𓐎 | bone-marrow ? | T-bone
-𓎛 𓆰 𓈖 𓏏 𓄿 𓄹 | breastbone | 
-𓍋 𓃀 𓅱 𓄑 | ivory | eBony
-𓍁 𓈖 𓏮 𓆱 | ebony | #hbnj
-𓉔 𓃀 𓈖 𓏮 | ebony | Hebony  ⲥⲁⲃⲟⲗ > ⲉⲃⲟⲗ  Kabany?
-𓉔 𓃀 𓈖 𓍁 𓆱 | ebony | Hebony <> Hebel
-𓋭 𓊃 𓄹 | vertebra | 
-𓌟 𓏤 | bone |
-𓈎 𓋴 𓌟 | BONE | qurs ⇔ keros = horn! quras->kaulas@Prus  
-𓈎 𓄿 𓋴 𓅱 𓍢 𓂡 𓏥 | bonds |
+𓄻 𓄺 𓄹	bones	Beine  
+𓎛 𓂝 𓄻 𓏥 | body | Gebein Körper  
+𓏏 𓃀 𓈖 𓐎 | bone-marrow ? | T-bone  
+𓎛 𓆰 𓈖 𓏏 𓄿 𓄹 | breastbone |  
+𓍋 𓃀 𓅱 𓄑 | ivory | eBony  
+𓍁 𓈖 𓏮 𓆱 | ebony | #hbnj  
+𓉔 𓃀 𓈖 𓏮 | ebony | Hebony  ⲥⲁⲃⲟⲗ > ⲉⲃⲟⲗ  Kabany?  
+𓉔 𓃀 𓈖 𓍁 𓆱 | ebony | Hebony ⇔ Hebel  
+𓋭 𓊃 𓄹 | vertebra |  
+𓌟 𓏤 | bone |  
+𓈎 𓋴 𓌟 | BONE | qurs ⇔ keros = horn! quras⇨kaulas@Prus  
+𓈎 𓄿 𓋴 𓅱 𓍢 𓂡 𓏥 | bonds |  
 
-𓎼 𓇋 𓆑 | monkey | Qooph ⇔ Gibbon Gaffe
+𓎼 𓇋 𓆑 | monkey | Qooph ⇔ Gibbon Gaffe  
 
 
 
-𒁀𒉡  ba-nu  •bon ب و ن
-𒁀𒉡 good, to be(come) good, beautiful
+𒁀𒉡  ba-nu  •bon ب و ن  
+𒁀𒉡 good, to be(come) good, beautiful  
 
-𒁀𒉡  ba-nu  •bauen [[bau]] ب ن ي
-𒁀𒉡  begetter, brick mold, build, to create, creator, engender
+𒁀𒉡  ba-nu  •bauen [[bau]] ب ن ي  
+𒁀𒉡  begetter, brick mold, build, to create, creator, engender  
 
 
 𓃀 𓇋 𓈞 𓄑 𓀁 | good deed | bienice BONITO VS BANE 𓃀 𓇋 𓈖𓅪  
@@ -44,5 +44,5 @@
 
 
 
-𓄤 bon:fair
-𓄤 𓂸 | penis |
+𓄤 bon:fair  
+𓄤 𓂸 | penis |  

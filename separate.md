@@ -15,12 +15,12 @@
 
 𓋴 𓍏 𓃀 𓄿 𓏜 | open, reveal (oneself) |  separate > sprechen? ++?  
 
-𓋴 𓃀 𓇼 𓏤 | scolars | separated spitze "elite"
-𓋴 𓃀 𓇼 𓏤 | scolars | <> סָפַר sāp̄ar “to count” <> Spreu 
-𓋴 𓃀 𓇼 𓏤 | scolars | 𓎛 𓋴 𓃀 𓐎 𓏛 ح س ب ḥ-s-b հաշվել hašvel ϥⲓⲱⲡ guess, count, think, reckon, rechnen <> spell Gospel?
+𓋴 𓃀 𓇼 𓏤 | scolars | separated spitze "elite"  
+𓋴 𓃀 𓇼 𓏤 | scolars | ⇔ סָפַר sāp̄ar “to count” ⇔ Spreu  
+𓋴 𓃀 𓇼 𓏤 | scolars | 𓎛 𓋴 𓃀 𓐎 𓏛 ح س ب ḥ-s-b հաշվել hašvel ϥⲓⲱⲡ guess, count, think, reckon, rechnen ⇔ spell Gospel?  
 
-𓊃 𓊪 𓏲 𓈒 𓏥 | fragments | √separate
-𓊃 𓊪 𓏏 𓊗 | threshing-floor | 𒈦𒃷 spat <> √separate > Spreu!
+𓊃 𓊪 𓏲 𓈒 𓏥 | fragments | √separate  
+𓊃 𓊪 𓏏 𓊗 | threshing-floor | 𒈦𒃷 spat ⇔ √separate > Spreu!  
 
 
 While the familiar [[part]] root is ubiquitous in Egyptian, separate is much less clear:  

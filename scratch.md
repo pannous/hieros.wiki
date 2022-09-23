@@ -2,15 +2,15 @@ scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root 
 
 [[scrit]] [[script]][[scrape]] graphit  kratta “to rake” kratzen scar  
 
-[[𓆣]] 
-ج ر ب 	ʒ-r-b:jarab:scarab:scratch 
-ج ر ح	 ʒ-r-h	scar 
-ج ر د	 ʒ-r-d	scratch,scrap 
-ج ر ف	ʒ-r-ph	scrape:shovel,sweep
-ح ر ش	h-r-š	scratch
-ح ر س	h-r-s	Heeres guards <> house
-ح ر ب	h-r-b	Heer, guerre
-خ ر ط	ḵ-r-th	kreis:scratch:turnery
+[[𓆣]]  
+ج ر ب 	ʒ-r-b:jarab:scarab:scratch  
+ج ر ح	 ʒ-r-h	scar  
+ج ر د	 ʒ-r-d	scratch,scrap  
+ج ر ف	ʒ-r-ph	scrape:shovel,sweep  
+ح ر ش	h-r-š	scratch  
+ح ر س	h-r-s	Heeres guards ⇔ house  
+ح ر ب	h-r-b	Heer, guerre  
+خ ر ط	ḵ-r-th	kreis:scratch:turnery  
 
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | grate+++ > [[cut]] grabar grábháil scrape < graphit [p already lost !]  
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | kaivertaa  

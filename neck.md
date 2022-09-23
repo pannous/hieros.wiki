@@ -1,13 +1,13 @@
-[[𓄉]] [[𓄊]] [[𓄈]] [[𓆂]] [[𓅿]] [[𓅬]] ج ي د	ʒ-y-d	ϧⲁϧ "neck" 
+[[𓄉]] [[𓄊]] [[𓄈]] [[𓆂]] [[𓅿]] [[𓅬]] ج ي د	ʒ-y-d	ϧⲁϧ "neck"  
 
 𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | ⲛⲁϩⲃⲓ  [[𓅘]] #neck…  neck-bone™ :  
-ⲛⲁϩⲃⲓ ↔ ⲛⲟϩⲉⲃ 	 neck
-ⲛⲁϩⲃⲓⲟⲩⲓ ↔ ⲛⲟϩⲉⲃ 	 necks
-ⲛⲁϣⲧ.ⲛⲁϩⲃⲓ 	 adj. stiff-necked
-ϫⲁⲣⲉⲃ.ⲛⲁϩⲃⲓ 	 adj. bare-necked
-ϭⲁⲥⲓ.ⲛⲁϩⲃⲓ 	 adj. high-necked; con-ceited
-ⲱⲗⲓ ⲛⲧ.ⲛⲁϩⲃⲓ 	 take off neckbehead
-ⲙⲉⲧ.ⲛⲁϣⲧ.ⲛⲁϩⲃⲓ 	 f. obstinacy
+ⲛⲁϩⲃⲓ ↔ ⲛⲟϩⲉⲃ 	 neck  
+ⲛⲁϩⲃⲓⲟⲩⲓ ↔ ⲛⲟϩⲉⲃ 	 necks  
+ⲛⲁϣⲧ.ⲛⲁϩⲃⲓ 	 adj. stiff-necked  
+ϫⲁⲣⲉⲃ.ⲛⲁϩⲃⲓ 	 adj. bare-necked  
+ϭⲁⲥⲓ.ⲛⲁϩⲃⲓ 	 adj. high-necked; con-ceited  
+ⲱⲗⲓ ⲛⲧ.ⲛⲁϩⲃⲓ 	 take off neckbehead  
+ⲙⲉⲧ.ⲛⲁϣⲧ.ⲛⲁϩⲃⲓ 	 f. obstinacy  
 
 
 𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend⇔knick,genick,neck ⇔ 𓐍𓐍𓄈 gurgel ++ 𓋭𓅿? 𓋧? ⇔ Bund, Bein: +++  
@@ -31,7 +31,7 @@
 𒆠𒊭𒁺 	bank, neck  
 
 
-# Gurgel
+# Gurgel  
 𓐍 𓐍 𓄈 | neck, throat | gurgel ⇔  
 𓐍 𓂝 𓅓 𓏲 𓄈 𓄹 | גָּרוֹן *geromino garon gorge гъ̀рло gueille गला galā Kehle  
 
@@ -50,7 +50,7 @@ gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծ
 𒄘𒆪 	•tir'ku thorax “neck”  
 𒄘𒆪 	tik-ku “neck” (sic) ⇔ think?  
 
-# other
+# other  
 
 𓎝 𓎛 | necklace | wickel  
 𓎝 𓎛 𓏲 𓆰 | wreath, garland, necklace |  

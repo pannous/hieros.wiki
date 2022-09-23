@@ -1,25 +1,25 @@
 Proto-Indo-European *bʰúHt, from *bʰuH-.  
 [𓊅](𓊅) Baut battlements abode bad bed beith porch?:  
-[[𓉥]] 𓊁 palace 
-[[𓉺]] pillar 𓍉 𓎂 𓉐 
+[[𓉥]] 𓊁 palace  
+[[𓉺]] pillar 𓍉 𓎂 𓉐  
 [[𒂦]] ⇔ [[𒆟]] KEŠDA Kiste casa > house  
 [[𒁈]] barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  
 [[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  
 [[𒂍]] 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
 
-𓊅 󴇢 󴇣 󴇤 󴇥 󴇦 󴇧 󴇨 󴇩 󴇪 󴇫 󴇬 󴇭 󴇮 
-𓊀 󴇔 󴇕 󴇖 󴇗 󴇘 󴇙 󴇚 󴇛 󴇜 󴇝 󴇞
+𓊅 󴇢 󴇣 󴇤 󴇥 󴇦 󴇧 󴇨 󴇩 󴇪 󴇫 󴇬 󴇭 󴇮  
+𓊀 󴇔 󴇕 󴇖 󴇗 󴇘 󴇙 󴇚 󴇛 󴇜 󴇝 󴇞  
 [𓉔](𓉔) [[𓉧]] [[𓉐]] [[𓉪]] [[𓉫]] [[𓊀]] [[𓉗]] 𓉩 [[𓊅]] [[𓉥]] [[口]]  
 [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓 [[𒂦]] [[𒂡]] [[𒆟]] [[𒁈]]  
-󴈛 󴈜 󴈝 󴈞 󴈟 󴈠 󴈡 󴈢 󴈣 󴈤 󴈥 󴈦 󴈧 󴈨 󴈩 󴈪 󴈫 󴈬 󴈭 󴈮 󴈯 󴈰 󴈱 󴈲 󴈳 󴈴 󴈵 󴈶 󴈷 󴈸 󴈹 󴈺 󴈻 󴈼 󴈽 󴈾 󴈿 󴉀 󴉁 󴉂 󴉃 󴉄 󴉅 󴉆 󴉇 󴉈 󴉉 󴉊 󴉋 󴉌 󴉍 󴉎 󴉏 󴉐 󴉑 󴉒 󴉓 󴉔 󴉕 󴉖 󴉗 󴉘 󴉙 󴉚 󴉛 󴉜 󴉝 󴉞 󴉟 󴉠 󴉡 󴉢 󴉣 󴉤 󴉥 󴉦 󴉧 󴉨 󴉩 󴉪 󴉫 󴉬 󴉭 󴉮 󴉯 󴉰 󴉱 󴉲 󴉳 󴉴 󴉵 󴉶 󴉷 󴉸 󴉹 󴉺 󴉻 󴉼 󴉽 󴉾 󴉿 󴊀 󴊁 󴊂 󴊃 󴊄 󴊅 󴊆 󴊇 󴊈 󴊉 󴊊 󴊋 󴊌 󴊍 󴊎 󴊏 󴊐 󴊑 󴊒 󴊓 󴊔 󴊕 󴊖 󴊗 󴊘
-󴊙 󴊚 󴊛 󴊜 󴊝 󴊞 󴊟 󴊠 󴊡 󴊢 󴊣 󴊤 󴊥 󴊦 󴊧 󴊨 󴊩 󴊪 󴊫 󴊬 󴊭 󴊮 󴊯 󴊰 󴊱 󴊲 󴊳 󴊴 󴊵 󴊶 󴊷 󴊸 󴊹 󴊺 󴊻 󴊼 󴊽 󴊾 󴊿 󴋀 󴋁 󴋂 󴋃 󴋄 󴋅 󴋆 󴋇 󴋈 󴋉 󴋊 󴋋 󴋌 󴋍 󴋎 󴋏 󴋐 󴆕 󴆖 󴆗 󴆘 󴆙 󴆚 󴆛 󴆜 󴆝 󴆞 󴆟 󴆠 󴆡 󴆢 󴆣 󴆤 󴆥 󴆦 󴆧 󴆨 󴆩 󴆪 󴆫 󴆬 󴆭 󴆮 󴆯 󴆰 󴆱 󴆲 󴆳 󴆴 󴆵 󴆶 󴆷 󴆸 󴆹 󴆺 󴆻 󴆼 󴆽 󴆾 󴆿 󴇀 󴇁 󴇂 
-󴌕 󴌖 󴌗 󴌘 󴌙 󴌜
-󴌟 󴌠 󴌡 󴌢 󴌣 󴌤 󴌥 󴌦 󴌧 󴌨 󴌩 󴌪 󴌫 󴌬 󴌭 󴌮 󴌯 󴌰 󴌱 󴌲 󴌳 󴌴 󴌵 󴌶 󴌷 󴌸 󴌹 󴌺 󴌻 󴌼 󴌽 󴌾 󴌿 󴍀 󴍁 󴍂 󴍃 󴍄 󴍅 󴍆 󴍇 󴍈 󴍉 󴍊 󴍋 󴍌 󴍍 󴍎 󴍏 󴍐 󴍑 󴍒 󴍓 󴍔 󴍕 󴍖 󴍗 󴍘 󴍙 󴍚 󴍛 󴍜 󴍝 󴍞 󴍟 󴍠 󴍡 󴍢 󴍣 󴍤 󴍥 󴍦 󴍧 󴍨 󴍩 󴍪 󴍫 󴍬 󴍭 󴍮 󴍯 󴍰 󴍱 󴍲 󴍳 󴍴 󴍵 󴍶 󴍷 󴍸 󴍹 󴍺 󴍻 󴍼 󴍽 󴍾 󴍿 󴎀 󴎁 󴎂 󴎃 󴎄 󴎅 󴎆 󴎇 󴎈 󴎉 󴎊 󴎋 󴎌 󴎍 󴎎
-󴅝 󴅞 󴅟 󴅠 󴅡 󴅢 󴅣 󴅤 󴅥 󴅦 󴅧 󴅨 󴅩 󴅪 󴅫 󴅬 󴅭 󴅮 󴅯 󴅰 󴅱 󴅲 󴅳 󴅴 󴅵 󴅶 󴅷 󴅸 󴅹 󴅺 󴅻 󴅼 󴅽 󴅾 󴅿 󴆀 󴆁 󴆂 󴆃 󴆄 󴆅 󴆆 󴆇 󴆈 󴆉 󴆊 󴆋 󴆌 󴆍 󴆎 󴆏 󴆐 󴆑 󴆒 󴆓 󴆔 
+󴈛 󴈜 󴈝 󴈞 󴈟 󴈠 󴈡 󴈢 󴈣 󴈤 󴈥 󴈦 󴈧 󴈨 󴈩 󴈪 󴈫 󴈬 󴈭 󴈮 󴈯 󴈰 󴈱 󴈲 󴈳 󴈴 󴈵 󴈶 󴈷 󴈸 󴈹 󴈺 󴈻 󴈼 󴈽 󴈾 󴈿 󴉀 󴉁 󴉂 󴉃 󴉄 󴉅 󴉆 󴉇 󴉈 󴉉 󴉊 󴉋 󴉌 󴉍 󴉎 󴉏 󴉐 󴉑 󴉒 󴉓 󴉔 󴉕 󴉖 󴉗 󴉘 󴉙 󴉚 󴉛 󴉜 󴉝 󴉞 󴉟 󴉠 󴉡 󴉢 󴉣 󴉤 󴉥 󴉦 󴉧 󴉨 󴉩 󴉪 󴉫 󴉬 󴉭 󴉮 󴉯 󴉰 󴉱 󴉲 󴉳 󴉴 󴉵 󴉶 󴉷 󴉸 󴉹 󴉺 󴉻 󴉼 󴉽 󴉾 󴉿 󴊀 󴊁 󴊂 󴊃 󴊄 󴊅 󴊆 󴊇 󴊈 󴊉 󴊊 󴊋 󴊌 󴊍 󴊎 󴊏 󴊐 󴊑 󴊒 󴊓 󴊔 󴊕 󴊖 󴊗 󴊘  
+󴊙 󴊚 󴊛 󴊜 󴊝 󴊞 󴊟 󴊠 󴊡 󴊢 󴊣 󴊤 󴊥 󴊦 󴊧 󴊨 󴊩 󴊪 󴊫 󴊬 󴊭 󴊮 󴊯 󴊰 󴊱 󴊲 󴊳 󴊴 󴊵 󴊶 󴊷 󴊸 󴊹 󴊺 󴊻 󴊼 󴊽 󴊾 󴊿 󴋀 󴋁 󴋂 󴋃 󴋄 󴋅 󴋆 󴋇 󴋈 󴋉 󴋊 󴋋 󴋌 󴋍 󴋎 󴋏 󴋐 󴆕 󴆖 󴆗 󴆘 󴆙 󴆚 󴆛 󴆜 󴆝 󴆞 󴆟 󴆠 󴆡 󴆢 󴆣 󴆤 󴆥 󴆦 󴆧 󴆨 󴆩 󴆪 󴆫 󴆬 󴆭 󴆮 󴆯 󴆰 󴆱 󴆲 󴆳 󴆴 󴆵 󴆶 󴆷 󴆸 󴆹 󴆺 󴆻 󴆼 󴆽 󴆾 󴆿 󴇀 󴇁 󴇂  
+󴌕 󴌖 󴌗 󴌘 󴌙 󴌜  
+󴌟 󴌠 󴌡 󴌢 󴌣 󴌤 󴌥 󴌦 󴌧 󴌨 󴌩 󴌪 󴌫 󴌬 󴌭 󴌮 󴌯 󴌰 󴌱 󴌲 󴌳 󴌴 󴌵 󴌶 󴌷 󴌸 󴌹 󴌺 󴌻 󴌼 󴌽 󴌾 󴌿 󴍀 󴍁 󴍂 󴍃 󴍄 󴍅 󴍆 󴍇 󴍈 󴍉 󴍊 󴍋 󴍌 󴍍 󴍎 󴍏 󴍐 󴍑 󴍒 󴍓 󴍔 󴍕 󴍖 󴍗 󴍘 󴍙 󴍚 󴍛 󴍜 󴍝 󴍞 󴍟 󴍠 󴍡 󴍢 󴍣 󴍤 󴍥 󴍦 󴍧 󴍨 󴍩 󴍪 󴍫 󴍬 󴍭 󴍮 󴍯 󴍰 󴍱 󴍲 󴍳 󴍴 󴍵 󴍶 󴍷 󴍸 󴍹 󴍺 󴍻 󴍼 󴍽 󴍾 󴍿 󴎀 󴎁 󴎂 󴎃 󴎄 󴎅 󴎆 󴎇 󴎈 󴎉 󴎊 󴎋 󴎌 󴎍 󴎎  
+󴅝 󴅞 󴅟 󴅠 󴅡 󴅢 󴅣 󴅤 󴅥 󴅦 󴅧 󴅨 󴅩 󴅪 󴅫 󴅬 󴅭 󴅮 󴅯 󴅰 󴅱 󴅲 󴅳 󴅴 󴅵 󴅶 󴅷 󴅸 󴅹 󴅺 󴅻 󴅼 󴅽 󴅾 󴅿 󴆀 󴆁 󴆂 󴆃 󴆄 󴆅 󴆆 󴆇 󴆈 󴆉 󴆊 󴆋 󴆌 󴆍 󴆎 󴆏 󴆐 󴆑 󴆒 󴆓 󴆔  
 
-󳂊 󳂋 󳂌 󳂍 󳂎 󳂏 󳂐 bauer builder
+󳂊 󳂋 󳂌 󳂍 󳂎 󳂏 󳂐 bauer builder  
 
-𒁁𒆷𒋾𒊏	be-la-ti-ra	builder! ढ़ई baṛhaī.ter वर्धकि ᵇvardhaki "carpenter"
+𒁁𒆷𒋾𒊏	be-la-ti-ra	builder! ढ़ई baṛhaī.ter वर्धकि ᵇvardhaki "carpenter"  
 
 𒁀𒌋 𒁇𒁺  ba-u; bar-du "road" Bau™ via part path ⇔ 𒄷𒋼 route road  
 
@@ -28,11 +28,11 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 Arabic بَنَى (banā) (بني (bny) root) : Hebrew בָּנָה (banah) [to posses, to build] with Sanskrit वनति (vanati) [to build, to make] : Avestan 𐬬𐬀𐬥𐬀𐬌𐬙𐬌 (vanaiti) [to establish, to make]  
 
 
-𒁀𒉡  ba-nu  •bon ب و ن
-𒁀𒉡 good, to be(come) good, beautiful
+𒁀𒉡  ba-nu  •bon ب و ن  
+𒁀𒉡 good, to be(come) good, beautiful  
 
-𒁀𒉡  ba-nu  •bauen [[bau]] ب ن ي
-𒁀𒉡  build, to create, creator, engender, begetter, brick mold
+𒁀𒉡  ba-nu  •bauen [[bau]] ب ن ي  
+𒁀𒉡  build, to create, creator, engender, begetter, brick mold  
 
 
 bygger builder  

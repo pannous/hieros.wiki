@@ -4,7 +4,7 @@
 ⇔ [[sank]] 𓃶 [[bock]]  
 ⇔ ramp [[𓐘]] [[𓐜]] [[𓐞]]  
 
-ر م ح r-m-h ramme- “to thrust, to pierce” @ ram
+ر م ح r-m-h ramme- “to thrust, to pierce” @ ram  
 
 𒆸𒌅  rim-tu  
 𒆸𒌅  wild cow  
@@ -22,22 +22,22 @@ Rind
 𒉺𒅁𒉺𒊒  a wild animal, phps. wild ram  
 
 
-Form I: رَمَحَ ramaḥa, “to thrust, to pierce”
-    Verbal noun: رَمْح ramḥ
-    Active participle: رَامِح rāmiḥ
-    Passive participle: مَرْمُوح marmūḥ
-Form III: رَامَحَ rāmaḥa, “to vie with in piercing with the spear or lance”
-    Verbal noun: مُرَامَحَة murāmaḥa), رِمَاح rimāḥ
-    Active participle: مُرَامِح murāmiḥ
-    Passive participle: مُرَامَح murāmaḥ
-Form VI: تَرَامَحَ tarāmaḥa, “to vie with each other in piercing with the spear or lance”
-    Verbal noun: تَرَامُح tarāmuḥ
-    Active participle: مُتَرَامِح mutarāmiḥ
+Form I: رَمَحَ ramaḥa, “to thrust, to pierce”  
+    Verbal noun: رَمْح ramḥ  
+    Active participle: رَامِح rāmiḥ  
+    Passive participle: مَرْمُوح marmūḥ  
+Form III: رَامَحَ rāmaḥa, “to vie with in piercing with the spear or lance”  
+    Verbal noun: مُرَامَحَة murāmaḥa), رِمَاح rimāḥ  
+    Active participle: مُرَامِح murāmiḥ  
+    Passive participle: مُرَامَح murāmaḥ  
+Form VI: تَرَامَحَ tarāmaḥa, “to vie with each other in piercing with the spear or lance”  
+    Verbal noun: تَرَامُح tarāmuḥ  
+    Active participle: مُتَرَامِح mutarāmiḥ  
 
- تَرَامُح tarāmuḥ <> trauma  τραῦμα (traûma, “wound, damage”) ≠ τιτρώσκω (titrṓskō, “to wound”)
+ تَرَامُح tarāmuḥ ⇔ trauma  τραῦμα (traûma, “wound, damage”) ≠ τιτρώσκω (titrṓskō, “to wound”)  
 
-رُمْح rumḥ, “spear”
-رَمَّاح rammāḥ, “spear-maker”
-رِمَاحَة rimāḥa, “art of spear-making”
-رِمَاح rimāḥ, “the habit of kicking”
-رَمُوح ramūḥ, “a horse that has the habit of kicking”
+رُمْح rumḥ, “spear”  
+رَمَّاح rammāḥ, “spear-maker”  
+رِمَاحَة rimāḥa, “art of spear-making”  
+رِمَاح rimāḥ, “the habit of kicking”  
+رَمُوح ramūḥ, “a horse that has the habit of kicking”  

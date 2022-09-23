@@ -1,4 +1,4 @@
-# track  طُرُق ṭuruq طْريق ṭrīq the.rêge ڕێگە
+# track  طُرُق ṭuruq طْريق ṭrīq the.rêge ڕێگە  
 
 Central root of a many-branched linguistic tree:  
 
@@ -15,10 +15,10 @@ track ط ر ق ṭ-r-q דֶּרֶךְ dérekh “[[road]]” सड़क
 
 • Arabic طرق (ṭrq) : Hebrew דרך (drk̠) with Sanskrit ध्रँज् (dʰrãj) (nom.sing. ध्रजस् (dʰrajas)) : Armenian Դարգ (drag) (compare : դուրգն (dourgn) "potter's wheel") [To Drag ; To Pave Way]  
 
-د و ر d-ov-r  √tour circling  دَائِرَة dāʾira “[[circle]]” track … … …
-ذ ر ق	dh-r-q	dreck:dung
-د م ن	d-m-n	dung @ 𓏠 𓈖 𓃒
-د ق ع	d-q-æ	dug:soil
+د و ر d-ov-r  √tour circling  دَائِرَة dāʾira “[[circle]]” track … … …  
+ذ ر ق	dh-r-q	dreck:dung  
+د م ن	d-m-n	dung @ 𓏠 𓈖 𓃒  
+د ق ع	d-q-æ	dug:soil  
 
 [[𒋻]] esirra :  
 𒋻 SILA calla  

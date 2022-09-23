@@ -1,14 +1,14 @@
-# 𓐍 𓂤 𓏏 𓏛 𓏥 guard
-[[𓂤]]
-𓉗 hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard
+# 𓐍 𓂤 𓏏 𓏛 𓏥 guard  
+[[𓂤]]  
+𓉗 hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
 [𓐩](𓐩)  [[kur]]ᵗ < court < guard < ge.ward but a productive root of its own, with [[reanalysis]] gvr.de  
-[[𓌗]] guard ⇔ [[se]]cured [[secure]] 𓋴 𓌗 𓂋 𓎗 𓅱 𓆓 𓏛 
-[[𓏘]] [kudurru](https://en.wikipedia.org/wiki/Kudurru) גדר gader Gatter fence ⇔ [[guard]] 
+[[𓌗]] guard ⇔ [[se]]cured [[secure]] 𓋴 𓌗 𓂋 𓎗 𓅱 𓆓 𓏛  
+[[𓏘]] [kudurru](https://en.wikipedia.org/wiki/Kudurru) גדר gader Gatter fence ⇔ [[guard]]  
 [[𓄣]] √cure ხურავს  xurɑvs secure বন্ধ করা bôndh kôra סָגַר sagár 𐎒𐎂𐎗 sera къовла  qʼɔ͡ʊlə аркра   ɑrkʼrɑ SHUT  
-[[𓄣]] [[care]] ™
-[[󳈓]] guard ⇔ 𓎼 𓅱 𓃒 gaw "cow" 󳈒 󳈓 󳈔 󳈕 󳈖 [[herd]] < 𓃒
+[[𓄣]] [[care]] ™  
+[[󳈓]] guard ⇔ 𓎼 𓅱 𓃒 gaw "cow" 󳈒 󳈓 󳈔 󳈕 󳈖 [[herd]] < 𓃒  
 
-ح و ط ḥ-w-ṭ ḥāṭa Hut [[guard]]
+ح و ط ḥ-w-ṭ ḥāṭa Hut [[guard]]  
 
 𒀀𒌅 #wardu Wart guard worker slave @ [[Kerker]]  
 

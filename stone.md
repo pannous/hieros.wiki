@@ -1,10 +1,10 @@
 𓊌 ⇔ 𓊨 𓊍 stair дур dur dura  
 
-𓊌 𒎎 stænihte stony 
+𓊌 𒎎 stænihte stony  
 
 𔕻 zi •TH θ => 𔖃 𔖈 𔖂 pa pot 𔕾 PITHOS πίθος stone 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 𐎔 𔖳  
 
-# πέτρα pétra petro petri bed-rock
+# πέτρα pétra petro petri bed-rock  
 𓃀 𓇋 𓏏 𓊌 | block (of stone) |  ⇔ 𒌒𒄣 	ᶜup-qu 	block  
 
 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 pétra ⇔ 𔖃 𔖈 𔖂 pa [[POT]] 𔕾 PITHOS πίθος pa.zi 𔖈𔕻 zi •TH θ  
@@ -18,8 +18,8 @@
 𒄯 ḪAR քար kʿar kʰɑɾ	ढुंगा kerre ქვა kva ကျောက် kyau' quartz chert حجر ħája حجر ḥagar Ħaġra kura@Peru "stone, rock"  
 𒄯	har; h.har.lg, 𒄯𒎌 HAR.MEŠ	"stones, rocks" @ Elamite  
 
-# rock
-ر ج م	r-ʒ-m	rock'ma رَجَمَ rajama “to stone; to curse”
+# rock  
+ر ج م	r-ʒ-m	rock'ma رَجَمَ rajama “to stone; to curse”  
 
 
 𓅙 𓃀 𓏏 𓊌 | brick | 𒌑𒉺𒀜 ú-pa-at "brick" ⇔  
@@ -27,17 +27,17 @@
 𒌨𒁉𒌅 	ur-bi-tu ⇔ πέτρα build baut beith  
 𒌨𒁉𒌅 	a stone  
 
-# Bint > Nit
+# Bint > Nit  
 
-𒎎 NI+IT •nit 𓇋 𓈖 𓏏 (𓊌) le'bint 𐎍𐎁𐎐𐎚 lbnt 
+𒎎 NI+IT •nit 𓇋 𓈖 𓏏 (𓊌) le'bint 𐎍𐎁𐎐𐎚 lbnt  
 
 [[𒎎]] NAᵗ natron 𒉌𒌓[[𒈾]] NA.UT natrium [nautic](𓈖) salt => all kinds of [natural](nature) stones  
 
 𒎎 čito-NE Šatti-NE [[𒌓]][[𒉌]] “stone”  
 
 
-# chert ⇔ [[hard]]
+# chert ⇔ [[hard]]  
 
 𓊌 la'ES λᾶας lâas “S” laos < λίθος líthos litho le'tho  
 
-[[𓊌]] λᾶας l'nas NAᵒˢ 
+[[𓊌]] λᾶας l'nas NAᵒˢ  

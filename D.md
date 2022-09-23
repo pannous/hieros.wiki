@@ -1,4 +1,4 @@
-𓂧 𓏏 D d δ ḏ ʣ ʒ ϫ ᶞ ᵟ ᵈ   
+𓂧 𓏏 D d δ ḏ ʣ ʒ ϫ ᶞ ᵟ ᵈ  
 [𓏏](𓏏) Dell/Tell [dual](Dual)  
 [Δ](δ) deltal  
 [𓏚](𓏚) dorn / thorn [𓇮](𓇮)  
@@ -18,7 +18,7 @@
 [[𐁄]] DWO dad dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  
 𔔂𔔃𔔆𔔇𔔈𔔄𔔅 Anatolian Hieroglyphs  
 
-# DU
+# DU  
 𓏙  𓏚  
 𒌇 𒆕  
 

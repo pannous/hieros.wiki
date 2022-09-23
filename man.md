@@ -1,8 +1,8 @@
-𓀀 man ~ andro => 2nd partner of [[𓊹]]
+𓀀 man ⋍ andro => 2nd partner of [[𓊹]]  
 𓀀 𓀀 men man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ  
-𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian
+𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian  
 
 [𓋊](𓋊)  
 
@@ -11,43 +11,43 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who”  
 𓅓 𓂟 , 𓅓 𓂝 ምን  min ምንት mənt “what”  
 
-🌑 0 𓅓 ⲙⲙⲟⲛ 𓂜 [[manu]]@Celtic ⲁⲛ un- ⲈⲘⲘⲞⲚ ↔ ⲘⲘⲞⲚ 𓅓𓅱 ⲈⲘⲘⲞ <> zeroⁿ •sympro
+🌑 0 𓅓 ⲙⲙⲟⲛ 𓂜 [[manu]]@Celtic ⲁⲛ un- ⲈⲘⲘⲞⲚ ↔ ⲘⲘⲞⲚ 𓅓𓅱 ⲈⲘⲘⲞ ⇔ zeroⁿ •sympro  
 𒌋 MAN mono 1 [[moon]] [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  
-𒌋𒌋𒌋 many moons 𒈨𒌍 MES మూడు mūḍu மூன்று mūṉṟu month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes 𓄟 Mehrzahl [[menge]] [[men]] 𓏠 𓈖 󴇼
+𒌋𒌋𒌋 many moons 𒈨𒌍 MES మూడు mūḍu மூன்று mūṉṟu month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes 𓄟 Mehrzahl [[menge]] [[men]] 𓏠 𓈖 󴇼  
 𒌗 𔖰𔖰𔖰𔖰 𔖮𔖮𔖮𔖮 𔖭𔖭𔖭𔖭 MI! 木 mù… MINUS MANs  𔗘 𓇷 𓇸 🌑 🌒 🌓 🌔 🌕 🌖 🌗 🌘 𒌙 𒌘 𒌗 𒌓 𔗘 𔖻 𔖷 𔖶 VIR 4  
 
 𓂋 𔖭 𔖮 𔖰 𓎫 mund comparatives 𓇺 numbers 𒌋 𒊩 ?  
-𓐄 𓐅 𓐆 𓐇 𔑂
-𓏤 mono
+𓐄 𓐅 𓐆 𓐇 𔑂  
+𓏤 mono  
 𔖮 minus  
-- minder 
-𒈦 master 𒈦 ≠ [[𒑏]] = ½ [[𓏶]] ! 
-𔖻 𔖭𔖭𔖭𔖭 much
-𔑂 [[manu]] khamsa
-𒀯 Multi
-𓊹𓊹𓊹 N.t.r 𒀭𒈨𒌍 
+- minder  
+𒈦 master 𒈦 ≠ [[𒑏]] = ½ [[𓏶]] !  
+𔖻 𔖭𔖭𔖭𔖭 much  
+𔑂 [[manu]] khamsa  
+𒀯 Multi  
+𓊹𓊹𓊹 N.t.r 𒀭𒈨𒌍  
 𓏯 λ l 𔖱 𔖲 ra 𓄙 RE 𔒖 𔒗 li₃/lì 𔗽 laₓ 𐘙 le 𐀩 re 𔗹 hor 𔓜 [[𓇷]] [[𓇸]] [[𓇹]] [[𓇺]]  
 
-𔖻 mi 𓊏 󴇶 󴇷 󴇸 󴇹 󴇺 󴇻 󴇼 󴇽 󴇾 󴇿 󴈀 󴈁 󴈂 󴈃 󴈄 󴈅 
+𔖻 mi 𓊏 󴇶 󴇷 󴇸 󴇹 󴇺 󴇻 󴇼 󴇽 󴇾 󴇿 󴈀 󴈁 󴈂 󴈃 󴈄 󴈅  
 
-𒅎 IMᵒⁿ Amun 𓂝 4/8 cardinal directions?
+𒅎 IMᵒⁿ Amun 𓂝 4/8 cardinal directions?  
 
-counting rhymes. In Denmark:
+counting rhymes. In Denmark:  
 
-Ene, mene, ming, mang,
-Kling klang,
-Osse bosse bakke disse,
-Eje, veje, vaek.
+Ene, mene, ming, mang,  
+Kling klang,  
+Osse bosse bakke disse,  
+Eje, veje, vaek.  
 
-And in Zimbabwe:
+And in Zimbabwe:  
 
-Eena, meena, ming, mong,
-Ting, tay, tong,
-Ooza, vooza, voka, tooza,
-Vis, vos, vay.
+Eena, meena, ming, mong,  
+Ting, tay, tong,  
+Ooza, vooza, voka, tooza,  
+Vis, vos, vay.  
 
-https://maximumeffort.substack.com/p/a-brief-history-of-dik
+https://maximumeffort.substack.com/p/a-brief-history-of-dik  
 
 
 ![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
@@ -311,7 +311,7 @@ Manes : Manicheans [[Menes]] [voynych](http://lcweb2.loc.gov/service/gdc/scd0001
 𓏠 𓈖 𓏏 𓂾 | thigh of man |  man-thigh  ⲁⲗⲟϫ ᵀaloč Taille  
 𓏠 𓈖 𓏏 𓂾 | thigh | मांडी māṇḍī •mnros ⲙⲏⲣⲟⲥ mēros μηρός mērós μηρός mirós  
 
-𓀁 man:[mens](mind) sir:savoir
-𓀁 man ذ ك ر dh-k-r  Dicker Denker:remember ducer:talk ז־כ־ר z-k-r secure
-𓋴 𓆼 𓀁 | remembrance, memory, mention, memorial | skill < זָכַר zakhár ++++ ⇔ sly⇔schlau sećati сећати 
-𓋴 𓆼 𓀁 | remembrance, memory, mention, memorial | זָכַר zakhár secure <> ז־כ־ר z-k-r Zir sir men:man!
+𓀁 man:[mens](mind) sir:savoir  
+𓀁 man ذ ك ر dh-k-r  Dicker Denker:remember ducer:talk ז־כ־ר z-k-r secure  
+𓋴 𓆼 𓀁 | remembrance, memory, mention, memorial | skill < זָכַר zakhár ++++ ⇔ sly⇔schlau sećati сећати  
+𓋴 𓆼 𓀁 | remembrance, memory, mention, memorial | זָכַר zakhár secure ⇔ ז־כ־ר z-k-r Zir sir men:man!  

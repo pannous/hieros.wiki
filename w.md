@@ -6,9 +6,9 @@
 
 [[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]]  
 
-[[𓌉]] white > letter [waw](https://en.wikipedia.org/wiki/W) 𓎘 𓎗 Y 𐤅 ו 𐡅 V vs P ᚹ ƿ vs 𓏲 ﻭ ܘ 𐩥 vs qoph 𓎗 𐩤 
+[[𓌉]] white > letter [waw](https://en.wikipedia.org/wiki/W) 𓎘 𓎗 Y 𐤅 ו 𐡅 V vs P ᚹ ƿ vs 𓏲 ﻭ ܘ 𐩥 vs qoph 𓎗 𐩤  
 
-IPA Pronunciations /w/ /ʊ/ /β/ /ʋ/ /v/ /ɔ/
+IPA Pronunciations /w/ /ʊ/ /β/ /ʋ/ /v/ /ɔ/  
 
 Whenever egyptologists write 'w' you should rather read 'vu' 'u' 'un' 'en' (+d)  
 
@@ -27,7 +27,7 @@ All being the essence of
 𓊪 pool 白 bái fort warka 囗 wéi wehr 维 < [QWR](kur)  
 囗 wéi Weide 伟 wei wide 纬 Weite 巍薇微 weī µ  
 
-𐤅 Waw half vowel װ vav w Ⱳ ⱳ Ꝡ ꝡ mwit ʍ ɯ ɰ ʷ  ẃ Ẁ ẁ Ŵ ŵ Ẅ ẅ Ẇ ẇ Ẉ ẉ ẘ IPA Ϝ fuckup
+𐤅 Waw half vowel װ vav w Ⱳ ⱳ Ꝡ ꝡ mwit ʍ ɯ ɰ ʷ  ẃ Ẁ ẁ Ŵ ŵ Ẅ ẅ Ẇ ẇ Ẉ ẉ ẘ IPA Ϝ fuckup  
 
 no way 未伪歪 wei:fake yin-weil 因 约 yao-weight  
 wei:萎 wither(ed)  

@@ -1,4 +1,4 @@
-# CHARM хъарм qarm ج ح م	 ʒ-h-m
+# CHARM хъарм qarm ج ح م	 ʒ-h-m  
 
 [𓎃](𓎃)  
 [[𓊮]] | be warm, hot, have fever, become feverish |  
@@ -23,7 +23,7 @@ Proto-Indo-European *gʷʰer- *wer- “to burn”, Hittite  (warnuzi) Slavonic �
 𒅗𒊏𒊒 	ka-ra-ruᵐ charm  
 𒅗𒊏𒊒 	midday heat  
 
-# garen
+# garen  
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 𓈎 𓂋 𓂋 𓊮 | •roast, fry | kura-; ku-ra-at; ku-ra-ak @ Elamite  
 

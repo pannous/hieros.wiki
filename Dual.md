@@ -1,10 +1,10 @@
-2 double 𓈋 < dabr ⋍ደብር ⋍ ⲧⲱⲩ tvr > tell 𓏏𓏏 󴄬
+2 double 𓈋 < dabr ⋍ደብር ⋍ ⲧⲱⲩ tvr > tell 𓏏𓏏 󴄬  
 
 2 dvał [𓈋](𓈋) dual duo dos 2 多 🌙 dale Tal valley  
 dual [[𓏏]]𓏏 [[Teil]] 𓄜 𓄛 < [[tear]] [[track]] [[drag]]  
 dual vs duan 𓌢 𓈖 𓏌 𓏲 𓀀 𓀀 counterpart contestants companion ⇔ twin [[𓌢]] [[2]] [[dual]] ↔  
 
-د و ل	d-ov-ł dual:alternate دَالَ dāla:rotate <> track د و ر d-ov-r  √tour circle
+د و ل	d-ov-ł dual:alternate دَالَ dāla:rotate ⇔ track د و ر d-ov-r  √tour circle  
 
 𓈋 dule = sky @ Fula  
 
@@ -86,9 +86,9 @@ In Arabic, bahrayn is the dual form of bahr ("sea")
 [[𓃀]] 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | bin*2 tittis = 𓏏𓏏𓏮𓂒 ☑  
 𓃀 𓈖 𓏏 𓏮 | two baboons (which greet the morning sun) | Viannas ⇔ Venus! [[  
 
-𓉿 ~ 𓈐 track *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
-𓉻 𓂝 𓈐 | dort | here, there, yonder | 𓉻 dart
-𓉻 𓂝 𓉿 | door | 鬥門 dòumen [[dual]]
+𓉿 ⋍ 𓈐 track *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
+𓉻 𓂝 𓈐 | dort | here, there, yonder | 𓉻 dart  
+𓉻 𓂝 𓉿 | door | 鬥門 dòumen [[dual]]  
 
-𓈋 𓃒 in
-NL7	[[𓈦]]	nome six, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱𓏏𓊖 #ḫꜣswwt (Xois) Ξόης Ξόις سخا Sakha •ksont Buto 𓃒 
+𓈋 𓃒 in  
+NL7	[[𓈦]]	nome six, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱𓏏𓊖 #ḫꜣswwt (Xois) Ξόης Ξόις سخا Sakha •ksont Buto 𓃒  

@@ -1,4 +1,4 @@
-# TECH
+# TECH  
 
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
 
@@ -99,6 +99,6 @@ Astonishing wanderwort Thekeln,Tech,Tuch-Machen :
 𓏏 𓍔 𓄿 𓉐 | kiln | therme ⇔ Tűz [[𓍑]] 𓊮  
 𓏏 𓍔 𓄿 𓉐 | kiln | therme ⇔ [[charm]] Kamin ⲕⲁⲙⲓⲛⲟⲥ 🇬🇷 f. oven, furnace, kiln  
 
-ذ خ ر   dh-ḵ-r  ⲑⲏⲥⲁⲩⲣⲟⲥ deck:guard:store… Theke  𓈙 𓏏 𓍔 (ver)steck 𓍁 𓉐 store-house 
+ذ خ ر   dh-ḵ-r  ⲑⲏⲥⲁⲩⲣⲟⲥ deck:guard:store… Theke  𓈙 𓏏 𓍔 (ver)steck 𓍁 𓉐 store-house  
 
-ت ق ن   t-q-n  technic:skill 
+ت ق ن   t-q-n  technic:skill  

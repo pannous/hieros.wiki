@@ -1,8 +1,8 @@
-# [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph
+# [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph  
 
 𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz IE *sker- ‘cut’  
 
-ز ب ر	z-b-r	زَبَّرَ zabbara “to write” < scribe, case, cut stone
+ز ب ر	z-b-r	زَبَّرَ zabbara “to write” < scribe, case, cut stone  
 
 𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  ⇔ script  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit  

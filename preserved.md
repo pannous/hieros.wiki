@@ -57,8 +57,8 @@ word | meaning | preserved variants
 𒂊𒋛𒇻 |	ᵍe-se-lu | أَشَلَّ ʾašalla | paralyze  
 𒅕𒁍 	ir-bu | locust | אַרְבֶּה arbé  
 𒅕𒁀 	er-ba | [[𓊖]] 40 | ኣርባዓ ʾarbaʿa ארבעין arb‘īn  אַרְבָּעִים arba'ím  
-𓂋 𓂧 𓂾 | steps | د ر ج	d-r-ʒ	step <> Trab, direction
-𓂋 𓐍 𓏏 𓂝 | wash (clothes) | רָחַץ rakháts رَحَضَ raḥaḍa ⇔ rect… reinige rags ر ح ض r-ḥ-ḍ رَجِسَ rajisa dreck
+𓂋 𓂧 𓂾 | steps | د ر ج	d-r-ʒ	step ⇔ Trab, direction  
+𓂋 𓐍 𓏏 𓂝 | wash (clothes) | רָחַץ rakháts رَحَضَ raḥaḍa ⇔ rect… reinige rags ر ح ض r-ḥ-ḍ رَجِسَ rajisa dreck  
 
 preserved proper nouns:  
 𓃀 𓅮𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋  lake ‘bairkati Arabic ‘Birket‘ !! بركة vs البحيرة  

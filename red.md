@@ -26,7 +26,7 @@ Red [colors](colors)
 
 ⇔  
 
-# fired
+# fired  
 𒉿𒇻 	pi-ram «fire, purple» to be red, resting place  
 
 𓂧 𓈙 𓂋 𓏏 𓈉 | the Red Land, desert| [[dash]]-[[red]] ⋍ desert ⇔ [[𓅟]] 𓏏 𓈉  
@@ -105,4 +105,4 @@ Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσι�
 
 ☑  
 
-ح م ر	h-m-r	chrome:crimson:red  <> copper
+ح م ر	h-m-r	chrome:crimson:red  ⇔ copper  

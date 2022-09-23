@@ -14,11 +14,11 @@
 𔘓 coeur ♡ ⇔ corn horn  
 𔗴 heart ⇔ 𔐛 head 𔐚 #FRONS forehead 𔐛  
 
-# affection
-ἀγαπάω agapáō > אגב ʾḡḇ >  𐎀𐎅𐎁 ảhb > אָהַב ʾaháḇ  أَحَبَّ ʾaḥabba al'haba love
-а-гәаҧха-ра (a-g°apxa-ra, “to like, wish, love”) гуапэ (g°āpă), Kabardian гуапэ (g°āpă, “nice, cordial, pleasurable”), 
-all three containing the Northwest Caucasian word for “heart”, Adyghe гу g° агəы	ɑɡəɨ
-გული	ɡuli < гуʳ couere	սիրտ	siɾt	couert	дог	doɡ	агəы	ɑɡəɨ	cirt couert quart siɾt
+# affection  
+ἀγαπάω agapáō > אגב ʾḡḇ >  𐎀𐎅𐎁 ảhb > אָהַב ʾaháḇ  أَحَبَّ ʾaḥabba al'haba love  
+а-гәаҧха-ра (a-g°apxa-ra, “to like, wish, love”) гуапэ (g°āpă), Kabardian гуапэ (g°āpă, “nice, cordial, pleasurable”),  
+all three containing the Northwest Caucasian word for “heart”, Adyghe гу g° агəы	ɑɡəɨ  
+გული	ɡuli < гуʳ couere	սիրտ	siɾt	couert	дог	doɡ	агəы	ɑɡəɨ	cirt couert quart siɾt  
 
 
 𒄭𒁲𒀀𒌅 	ḫi-di-a-tu χαρά kharáditum? “joy, rejoicing”  

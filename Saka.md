@@ -1,4 +1,4 @@
-PIE ethnonym, maybe as illdefined as Tartar
+PIE ethnonym, maybe as illdefined as Tartar  
 
 Saka < Massa[[getae]] < Ma.sanktae [𓋹](𓋹)  
 [Saka](Saka) = Sakae [[𓐠]]𓎼𓋴𓎡𓈙 sꜣgskš / ghasaks !!!  
@@ -17,7 +17,7 @@ Saka: Cossack Kosak @ Kasachstan [[𒌨]]𒊕 KaSag = [[Hero]]
 Sug 肅 Symbol omnipresent in Soghdian/BMCA/[oxus](Oxus) ⇔ [Gansu](https://en.wikipedia.org/wiki/Gansu) province !!  
 Sug 肅 ⇔ Silk road  
 
-𓇬 сәскә säskä сяська sjasʹka Saskia @ Saxon
+𓇬 сәскә säskä сяська sjasʹka Saskia @ Saxon  
 
-𓊃 𓈙 𓈖 𓆸   | flower | Susan™ > schön  𒅔𒁍 ≈ 𓇬 𓈖 𓃀
-𓊃 𓈙 𓈖 𓆸   |  flower | •Susank seseg зезаг сәскә säskä çiçək сэсэг zezag чечек čeč̬ek "flower" 𒊺𒉌𓇬𓋹 
+𓊃 𓈙 𓈖 𓆸   | flower | Susan™ > schön  𒅔𒁍 ≈ 𓇬 𓈖 𓃀  
+𓊃 𓈙 𓈖 𓆸   |  flower | •Susank seseg зезаг сәскә säskä çiçək сэсэг zezag чечек čeč̬ek "flower" 𒊺𒉌𓇬𓋹  

@@ -1,5 +1,5 @@
-raub
-# inverse rebus principle
+raub  
+# inverse rebus principle  
 The Bronze Age had one very prominent wanderword for [[duck]] :  
 
 𓅭 بت bat “duck”  

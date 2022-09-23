@@ -1,16 +1,16 @@
-𓅭 #sa
+𓅭 #sa  
 
-SA	𒊓
-SA2	𒁲
-SA6	𒊷
-SA11	𒋜
-SA12	𒊕
-SAG	𒊕
-SAĜ	𒊕
-SAG3	𒉺
-SAL	𒊩
-SAL4	𒋡
-SAR	𒊬
+SA	𒊓  
+SA2	𒁲  
+SA6	𒊷  
+SA11	𒋜  
+SA12	𒊕  
+SAG	𒊕  
+SAĜ	𒊕  
+SAG3	𒉺  
+SAL	𒊩  
+SAL4	𒋡  
+SAR	𒊬  
 ŠA	|	[[𒊭]]  
 ŠA3	|	[[𒊮]]  
 ŠA4	|	[[𒁺]]  

@@ -2,7 +2,7 @@
 
 𔑣 ar- arrive 𓇍 ar < jir < gir 𓂻 𓂽 𔑣 𔑦 𔗸 𔗷𔖱 va arriba 𓉔 𓄿 𓉔 𓃀 𓍁 𓀜 < 𓐍 𓊪 𓂋 𓆣  
 
-𓇍 ج ي ء	ʒ-y-ʾ	jir:come
+𓇍 ج ي ء	ʒ-y-ʾ	jir:come  
 
 𓇍 come 𓂻 and 𓂽 go  
 𓂻 bein.ir bènniri@Sardinian venir 𓃀 vegner @Weg vs weg  
@@ -10,9 +10,9 @@
 𓂽 جه geh  գալ gal gəlmək "come" @ goal 𐰚𐰠 kel کلادو kelādū келу kelu келир kelir килерге kilerge vs go  
 𓂽 barr "come"  
 
-𓂻 رَجَعَ rajaʿa rejourn return ر ج ع	r-ʒ-æ	
+𓂻 رَجَعَ rajaʿa rejourn return ر ج ع	r-ʒ-æ  
 
-𓂻 ر د د	r-d-d	redo,return,repeat,reply
+𓂻 ر د د	r-d-d	redo,return,repeat,reply  
 
 كەلمەك kelmek kelmoq > קומען kumen > come < culminate > Tocharian kum- käm- ჩამოსვლა čamosvla  
 

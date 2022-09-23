@@ -1,10 +1,10 @@
-[𓃸](𓃸) [[𓃷]] 
-[[𓃻]] 󳣦 󳣧 󳣨 󳣩 󳣪 󳣫 󳣬 󳣭 󳣮 󳣯 󳣰 󳣱 󳣲 󳣳 󳣴 󳣵 󳣶 󳣷 󳣸 󳣹 󳣺 󳣻 󳣼 󳣽 󳣾 󳣿 󳤀 󳤁 󳤂 󳤃 󳤄 󳤅 󳤆 󳤇 󳤈 󳤉 󳤊 󳤋 󳤌 󳤍 󳤎 󳤏 󳤐 󳤑 󳤒 
+[𓃸](𓃸) [[𓃷]]  
+[[𓃻]] 󳣦 󳣧 󳣨 󳣩 󳣪 󳣫 󳣬 󳣭 󳣮 󳣯 󳣰 󳣱 󳣲 󳣳 󳣴 󳣵 󳣶 󳣷 󳣸 󳣹 󳣺 󳣻 󳣼 󳣽 󳣾 󳣿 󳤀 󳤁 󳤂 󳤃 󳤄 󳤅 󳤆 󳤇 󳤈 󳤉 󳤊 󳤋 󳤌 󳤍 󳤎 󳤏 󳤐 󳤑 󳤒  
 E32	𓃷	monkey  
 E33	𓃸	ape  
 E35	𓃻  
 
-monkey vs frog 󳕊 󳕋 󳕌 󳕍 󳕎
+monkey vs frog 󳕊 󳕋 󳕌 󳕍 󳕎  
 
 𓂝 𓂝 𓈖 𓂝 𓃷 baboon حِبْن ḥibn, “monkey” ⇔ bab 𓉔 𓏏 𓏲 𓄛 pitʰēkos < 𓃀 𓈖 𓏏 𓏮 𓃻  
 𓂝 𓂝 𓈖 𓂝 𓃷 aana / oono bonobo  'b' via 𓃷 ape or [[duplication]]  

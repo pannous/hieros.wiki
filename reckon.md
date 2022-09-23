@@ -6,4 +6,4 @@
 
 𓂋 𓐍 Karich begreifen  
 
-𓁹 𓂋 ראה ra'á رَأَى raʾā "łook" reckon 
+𓁹 𓂋 ראה ra'á رَأَى raʾā "łook" reckon  
