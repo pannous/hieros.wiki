@@ -18,7 +18,7 @@
 [[𐁄]] DWO dad dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  
 𔔂𔔃𔔆𔔇𔔈𔔄𔔅 Anatolian Hieroglyphs  
 
-# DU  
+# DU
 𓏙  𓏚  
 𒌇 𒆕  
 

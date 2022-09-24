@@ -2,6 +2,7 @@
 𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾 
 ⵔ R @ Berber  
 𓇳 RA REЯ 
+𔖱 𔖲 r
 Ր/ł/ƚ  
 [[𓂋]] [[𓎫]] [[𔐙]] [[𒊒]] [[𒌋]] [[𒊕]]  
 [[𓂋]] ⲣⲱ⳼ round [[rad]] [[𓇳]]  

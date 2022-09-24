@@ -1,13 +1,35 @@
+# gunû
+gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:
+
 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒀼  ⇔ [[šešig]] [[tenu]] [[nutillu]]  
 
+e.g. 𒅆 => 𒅊
 
+# mesh gunu
+In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](https://www.unicode.org/L2/L2020/20193-proto-cuneiform.pdf) similar to
+𒆜 kaskal
+𜎤 𜎦 𜎧 in 𜓵 𜎯 𜎰
+𜓅 𜐚 𜐕 𜐔 𜐖 𜐙 𜐘 𜒤  
+𜒥 𜑤 𜑦 𜑨 𜑥 𜑧?
+𜓃 𜑆 𜑇 𜑈 𜑅 
+𜏘 𜐺
+𜏠 𜎿 𜎽
+𜏢 𜏀 𜎾 
+𜏡 𜏣 hal
+𜏰 𜏁 𜏯 𜏒 𜏱 𜏲 
+𜓚 𜎶 𜎷
+
+Identified variants of 𜏯 𜏱 𜏁 indicate that dots were (sometimes?) used as old gunu.
+
+GUNU like ligature in other systems:
+𓇳 𔗑 𓐍 𓊖 ?
 𔖻 𔑺:𔑾 𔑻:𔑿 𔓴:𔗾 𔔱:𔕄 𔖚:𔖛(oMEGA 𔖙)  
 𔖲𔖻  𔕺:𔕿 𔖢:𔗖 𔑦:𔑧 𔓷:𔗑 𔕷:𔕹 𔔠:𔔟:𔔞  
 𔖻 mi => 𔔥 目 [[ma]]- Maschen "scale"  
 
-
 𒑏 𒑐 𒑑 𒑓  
 
+# Semantic significance ?
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
 𒅆 IGI Auge eye  

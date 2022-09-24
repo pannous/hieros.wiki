@@ -3,6 +3,7 @@
 𓂾 ⋍ 𓋴[[𓃀]]𓏘 sċanca shank < टङ्क ṭaṅka  
 𓂾 ⋍ 𓋴𓃀𓏘 ϭⲁⲗⲟϫ σκέλος skélos skeleton  
 𓂾 ⋍ 𓋴𓃀𓏘 ϭⲁⲗⲟϫ caloč the leg  
+𓂾𓃀 ≈ 
 Coptic: ϭⲁⲗⲁⲩϫ calauč  
 Finnish: jalka  
 Estonian: jalg leg  
