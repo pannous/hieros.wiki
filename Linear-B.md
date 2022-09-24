@@ -84,7 +84,7 @@ z- 	𐠼 za			𐠿 zo
 th- see d- = t-  
 g-  see k- = kh-  
 
-Cypriotic correspondances (direct/abstraction)  
+Cypriotic correspondences (direct/abstraction)  
 𐠳 we in the old Italic alphabet 𐠳 occurs where today G occurs, which was absent then, and I was |. Thus 𐠳 ⋍ •gwe ?  
 𐘗 NE ⇔ gne ğŋƞɲɳe ?  
 𐠕 me series in the old Italic alphabet 'M' and 𐤌⋍M were different letters, 'M' was lost.  

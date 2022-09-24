@@ -56,6 +56,11 @@ Currently ≈ 385 signs, up from 358
 
 [Cuneiform Syllabary](#Cuneiform-Syllabary) representation and [correspondences](#cuneiform-correspondences) see [bottom](#Cuneiform-Syllabary)
 
+# [[Proto-Cuneiform]] correspondences
+𜓕≈𜒶≈𜎺≈𜎻≈𒆳 in
+𓊌+𜒶= GEŠTIN Gestein stone! 𒃾	 𒃿	GEŠTIN×KUR
+
+
 # Missing
 𜏞 "proper" variants missing 𜏠 𜏡 𜏢 𜏣 OK, just uncommon representative of known cluster  
 𜎷 ≈ 𜓚 ≈ 𜐛 ≈ 𜓻𜒲 MU₂ mask masken skin (missing precise glyph!)  
@@ -276,7 +281,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜓟 La'medaⁿ λ Λ 𜓟 Lahore Luhāwar Lūhār Lore 𜓡 (Bangalore) val-ūru URU Rahwar Ravāwar "river" लव Lava  
 𜎫 Le'medaⁿ 𒇻 LU'MAS 𒈦 ly lu lund land 𜏿 limit?  
 𜏏 𜏑 𜏒 𜏓 𜏕 𜏝 𜏐 𜓝 ?  
-𜒩 𜒫 see Bau 𜑣 ≈ 𜎰 ≠ 𜑠 !  
+𜒩 𜒫 see Bau 𜑣 ≈ 𜎰 ≠ 𜑠 BAD @Proto-Cuneiform > [[𒂦]] bàd baut  
 𜏘 𜏗 𜏖  
 𜑱 𜑳 ku ko koje  
 𜑱 𜑳 ku court 𒂷 𒃣 گھر горт 𐌲𐌰𐍂𐌳 gort घर गृह gare chamber casa > 𓉔 house home yard  
@@ -292,6 +297,8 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜐟 ≈ [[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]]  
 𜑿 B ≈ 𜑽 𐤐 P
 
+
+
 # P  𜎯  𜑾 	𜑹	𜒔	𜎩	𜐻  𜐧 𜎮
 𜎮 p
 𜐻 p₂
@@ -299,7 +306,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎯 pi/pe/po 𔕷 pa pot beaker base vase  
 𜎯 𒉺𒉡	 pa-nu 𒉺𒉡  a basket, a measure of capacity, earlier, first  
 𜎯 𜎰 𜎱 𜓻 𜑣 identified! vs  𜑣 ⇔ 𜓕 𜎱 pelt? 𜏩 𜑣 ≠ 𜑠	 P ≠ H 𜎴 𜎳 𜎲 𜎯 P  
-𜑾 P 𜑽 𐤐 ף פ pa ba 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𓊪𐤐𓊪 𔗬 wa 𓍢 𓊪𓏲  
+𜑾 P 𜑽 𐤐 ף פ pa ba 𜑹 𜑺 𜑻 𜑼 ? 𜑽 𜑾 𜑿 𓊪𐤐𓊪 𔗬 wa 𓍢 𓊪𓏲  
 𜑹 𜑺 𜑻 pu
 𜑹 part 𔗬 wa  𜑹⇔B bump button  vs 𔓷 heil  
 𜐻 part ⇔  
@@ -439,9 +446,9 @@ SAL4	 𒋡
 𜎄 zwo zwei two 2 𐎕 Zain 𐎇 CETA 𒈫 Sade [[𒍝]] ZA 2 Zahnreihen  
 𜑇 stone 𓊌 chert Quartz 𓈙 shat 'SCH' dash таш 𜑅 𜑆 𜑇 𜑈 𜑉  
 
-𜐈 𜐌 𔕠 zi₂ zir 𓊃𓇋𓀀 sir  
-𜒣 𜐌 𜒨 𜐍 𔕠 Δ δ dsel  
-
+𜐎 zi 𔕠 zi₂ 𜐍 zir 𓊃𓇋𓀀 sir !! 
+𜐈 𜐌 z 
+𜒣 𜐌 𜒨 𜐍 z Δ δ d 𜒧 𓏏 !
 
 # CONFUSION zones
 all city glyps with different phonetic values  

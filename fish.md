@@ -8,6 +8,8 @@
 
 𓆛 cod vs 󳺢 carp 𓈰 #Kha
 
+𓆜 gir @ [[Proto-Cuneiform]]
+
 𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish ) > ዓሣ ʿaśa fish @ wasser  
 
 𐁆	PU2 phish ⋍ Ψ ψ psi 𐁕 Poseidon  

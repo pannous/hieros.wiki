@@ -4,6 +4,7 @@
 [[𓃶]] bock
 [[𓊪]] p~b (see below)
 
+[[𐇚]]  ba≈bow @ Proto-Cuneiform
 [[𒁁]] be=BAD:  [[𓉐]] port, part, פֶּתַח [[open]] [[𓍏]][[𓃀]]  
 [[𒁀]] ba    :  break [[who]]  
 [[𒁉]] bé=bi :  beer  

@@ -1,4 +1,4 @@
-# Raub  
+# Raub
 
 ر ب ح	r-b-h	rob:gain, profit, success, victory ⇔ rapture  
 ر ب ب	r-b-b	rebe:rise:grow rabbi:master  

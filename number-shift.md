@@ -36,7 +36,7 @@ versus
 9|[[𒅔]] |nin,in,9+1,shin|𒅔,[[𒊺]] ŠE |10  
 9|diz'a|10-1|diz|10  
 
-The whole chinese system might be shifted if one just looks at correspondances  
+The whole chinese system might be shifted if one just looks at correspondences  
 yi ⇨ 0  
 er ⇨ 1 erst  
 san ⇨ 2 teen  

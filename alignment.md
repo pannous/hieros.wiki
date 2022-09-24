@@ -1,6 +1,6 @@
-# Alignment  
+# Alignment
 
-## Alignment axiom  
+## Alignment axiom
 
 Two words shall be called aligned or alignable when their progressive Levenshtein distance is low, that is, when they have high phonetic similarity compatible with universal [[sound-change]] correspondences.  
 

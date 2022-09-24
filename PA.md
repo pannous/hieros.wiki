@@ -40,9 +40,9 @@ As [[Gender]] ligature…
 阝𠂤 阜 邑 bu bhu fu pu …  
 
 # peculiar partners
-Early on there was a correspondance between PA and QA  
+Early on there was a correspondence between PA and QA  
 𐎲	B 𒄑 C bush  
 5 penta 5 quinta …  
 
-Early on there was a correspondance between PA and δA  
+Early on there was a correspondence between PA and δA  
 π ⋍ ת DA 	𐎭	 Δ δade 𐎕 śade  
