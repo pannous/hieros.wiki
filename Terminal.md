@@ -1,5 +1,6 @@
 Terminal symbols  
-
+𜎅 •term' 𓏛 𓏥 terminal
+𓏛 𓏥
 [𓏛](𓏛) general terminal symbol for [[nouns]], verbs, etc  
 [𓏛](𓏛) -𒀀𒀀𒋻 -aatar  
 [[𓏝]] -ø -ta -[[ty]] < -𐌸𐌰 -ter -[[tion]] -[[tum]] -dom -tiness -𐌸𐍃 -𐌸𐍅𐌰  

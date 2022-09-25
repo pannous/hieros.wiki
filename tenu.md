@@ -1,6 +1,8 @@
-45• **[[turn]]ed** characters in Sumerian are called 'tenu' tenû  
+# tenû
 
-Unfortunately sometimes the epiphet tenu is used to denote 90° and 180° rotations as well, conflicting with the wholesale rotation of the Proto-Cuneiform system before 3000 BC.
+𓎆  45° turned characters in Sumerian are called 'tenu' tenû  [[turn]]
+
+Unfortunately sometimes the epiphet tenu is used to denote 90° and 180° rotations as well, conflicting with the wholesale rotation of the Proto-Cuneiform system around 3000 BC.
 
 𒃸 GAN tenu = 𒃷 GAN [[gunu]] < 𒃰 GAN  
 

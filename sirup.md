@@ -9,7 +9,7 @@ syrup : thick liquid sorbet > sap Saft Soma?
 slurp : شرب širib 𓋴𓅨𓂋 drink, absorb, sorbere > harbi(drunk) > arbi@Armenian (sur.bare)  
 saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ⋍[[ph]])  
 şarap: wine  𓋴𓏌𓎸  ⋍ sirup [[juice]] ⇔ [[beer]]  
-carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp  
+carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp  ≠ 𓎡 
 
 𔕮 sa₅ sarap@carafe  
 

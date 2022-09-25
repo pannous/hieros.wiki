@@ -2,16 +2,48 @@ see [[susa]] Todo: restore from git!?!?
 
 [[Elamite]]
 
-𒋁 ŠEŠ2 Susa  
+# ʰElam
+Elamite 𒄬𒆷𒁶𒋾 ḫalla-tam₆-ti /haltamti/
+Linear 𜎾𜎅𜏂𜏔𜎅𜏧 •Halʿtamʿti  
+Hebrew עֵילָם ʿēlām
+
+𜎾 ≈ 𒄬 HAL
+
+Much corruption of the name over the ages, but reconstructable via syllabaries:
+
+𒁹𒄬𒆷𒁶𒋾 ʿhaltamti > Elᵗamtu > Elᵗam > 𒉏𒈠𒆠 elamtu [[Elam]]
+𜎾𜎅𜏂𜏔𜎅𜏧 •Halʿtamʿti  
+𜎾𜎅𜏂𜏔𜎅𜏧 Halᵐtamti
+𜎾𜎅𜏂𜏔𜎅𜏧 Hatamtti
+𜎽𜏂𜓝𜏧  Hatamti  La Medina 𜓟 [[𓋬]] 
+
+
+"Middle Earth" 
+The Medes  𐎶𐎠𐎭 Māda- Μηδοι Mēdoi Latin: Medi 𒆳𒈠𒁕𒀀𒀀 {mat}Madaya 𒈠𒋬𒀀𒀀 Mātāya
+𒆳 𒋬𒀀𒀀 𐎢 𐎺𐎩 ᵗhūja  
+
+
+𜎾 ≈ 𒄬 HAL as determinant or article 𒄬 < 𒆳 :  
+
+𒄬 hal country    𒄩𒀠  hal; ha-al  hill 𒄬 < 𒆳 kur "elevated" [[EL]] ⇧
+
+𜎾𜎅𜏂𜏔𜎅𜏧 ה Tamʿti
+𜑝 𜑞 𜑟 𜑠 Temi Demi Semi 
+𒋁 ŠEŠ2 Susa <> Semi
 𒂞 ŠEŠ4  Susa  
-𒂞 EREN Iran / Elam  
+𒂞 EREN Iran Elam  
+
+
+Elam "elevated" <>
+country   𒄬;𒄩𒀠  hal; ha-al hill hall highland 𒄬 < 𒆳 kur 
+city, town  𒀀𒀠  a-al  hall 𒄬 < UR < 𒆳 kur 
 
 𒉏 ≈ 𓆛 = 𒆨
 𒉏 NEM/NIM namak 𓆛  
 𒉏 Elam 𒂞 EREN Iran yiram ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 
 𒉏 e'Nam elam ?
-
 𒉏 <> 
+
 
 Elam /ˈiːləm/  
  Linear Elamite: ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Ha-ta-m-ti.jpg/180px-Ha-ta-m-ti.jpg) Hatamti  
@@ -24,9 +56,6 @@ Elam /ˈiːləm/
 𒇽[[𒉏]]𒈠𒆠 Lu Elama.ki : Le Elamite  
 𒇽𒂊𒆷𒈬𒌑 Lu Elamuu : Le Elamite  
 
-Elam "elevated" <>
-country   𒄬;𒄩𒀠  hal; ha-al hill hall highland 𒄬 < 𒆳 kur 
-city, town  𒀀𒀠  a-al  hall 𒄬 < UR < 𒆳 kur 
 
 
 Susa 𒈹𒂞𒆠 šušin 𐏂𐎢𐏁𐎠 Çūšā  

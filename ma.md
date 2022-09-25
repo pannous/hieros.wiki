@@ -15,6 +15,9 @@
 
 [[gunu]] 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩  ⇔ 𒋗 šu 𒀼  ⇔ [[šešig]] [[tenu]] [[nutillu]]  
 
+𒋾 TI	 •Tink 𜏂𜐶𜎦 tãk[[ma]] takme “life”
+𓋹 •Zink > կյանք   kjankʰ > [[sank]] > ⲱⲛϧ ˢōnx ⲱⲛϩ 
+
 
 [[𓅓]][[𓁹]] ma.[[ge]] [[make]] < [[mir]] 𓁹  
 

@@ -1,3 +1,5 @@
+𓂝 𓂞 𓂡 𓂠 𓂦 𓂟 𓂤 𓂢
+
 [[𓂝]] [[𒀉]]  Letter Á AR Arm 𐌰𐍂𐌼𐍃 𒀀[[𒄷]] ע aḫu, áhi meaning: arm [𓂝](𓂝) < μάρη márē brachiom  
 [[𓂞]] [[𒁕]] ⇔ [[𓏙]]𓂝 DA DAR DON IDUM idû [[𓂧]] دست даст dast! [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
 [[𓂞]] [[𒁕]]  دراع derāʿ ذراع durā [[dura]] ذِرَاع ḏirāʿ direction ܕܪܥܢܐ draʿnā dar-reichen זרוע zró‘a throw  

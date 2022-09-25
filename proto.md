@@ -1,5 +1,7 @@
 # [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”
 
+Since [[Proto-Elamite]] and [[Proto-Sumerian]] are very similar, they shall just be labeled "proto"
+
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore vor for [[pro]] [[𓉐]] 𓂋  
 ⇔ πρό pró pre- be“fore” vor ⇔ pro : für for per par [[para]]  

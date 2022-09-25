@@ -21,6 +21,7 @@ Especially words for [[city]] (or related signs) corroded from kar > car > šar 
 [1]:
 𓊖 had probably many phonetic readings over time, but symbollically it fits the above description of Kar perfectly!!
 𓐍 fits phonetically but has no city connotation, unlike similar 𓊖.
+𓊨 may be an imperfect specimen.
 
 see [[KUR]]  
 [[𓊖]]
@@ -32,6 +33,8 @@ see [[KUR]]
 [[𒋼𒀀]] ⋍ 𒋼𒀀 = 𒋼 𒀀  
 
 𔔓 kī₄ 𜑳 KŪ [[court]]
+
+𜎂𓊖𜎂 ≈ Nagar 𒈾 ≈ [[𒆠]] @ Indus
 
 
 

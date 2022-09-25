@@ -10,6 +10,9 @@
 [[𔗐]] niᶜ in Anatolian (former Elamite value revised)  
 [[𒉡]] < [[𒉌]]  
 [[𔕴]] NEG 𔕶 NEG₂ ná 𔕵 NEG₃ negation 𔓙 𓅐 𓇳 𓆃 ⲛⲟϣⲉⲣ نَسْر nasr  
+[[𜎂]] most helpful ligature in Elamite and Indus:
+
+𜎂𓊖𜎂 ≈ Nagar 𒈾 ≈ [[𒆠]] [[𓊖]]
 
 𒅔𒈾;𒅎𒈠;𒅔𒉌 in-na; im-ma; in-ni	"no"  
 𒅔𒄀 in-gi negative  

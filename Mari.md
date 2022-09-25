@@ -1,4 +1,4 @@
-# Mari  
+# Mari
 
 𒈠 Marine [[𒈣]] MA = ship SI [[𒋛]] = Kahn ⋍ Horn [[𓄏]]  
 𒈠𒌷𒆠 ma-uru / ma-ri ki : city of Mari  ⇔ 𒈨𒅕 Mêr  

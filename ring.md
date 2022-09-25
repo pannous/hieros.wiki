@@ -1,6 +1,7 @@
 see  
+[[𒄯]] ḪAR "ring"
 [[𓐍]] [[circle]] [[kur]] cringe  
-[𓋪](𓋪)  
+[𓋪](𓋪) Kreis
 [[𓍶]]  
 [𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ sank™  
 [[𒉭]] RÍN ring/egg shape  

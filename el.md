@@ -2,11 +2,13 @@
 
 𒂖	EL elle (ligature)  
 
+EL ⇧ elevation hight @ Semitic 
+EL ⇧ elevation see [[Elam]]
+
 AL : EL/IL < HERR (Gott)  
 
 Der : Thor  
 Die : Diana  
 Das : dAssur  
 
-
-EL elevation hight @ Semitic vs alight "grunden"  
+EL ⇧ vs ⇩ alight "grunden"  

@@ -2,6 +2,9 @@ malik “king”
 
 mālik मालिक  
 
+
+𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]]
+
 Malku=šarru (king/[[shar]]) in Kassite  
 
 [[𓎟]] μall मालिक mālik *mark(graf) מָרָא mārā marquis Markus  

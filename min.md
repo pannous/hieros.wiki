@@ -1,5 +1,10 @@
 [𓋉](𓋉)  
 
+𓋊 Menes 𓋉 Khmin 𓃝 Khmun  
+
+𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]]
+
+
 [[𒈫]] MIN 门 門 [[menge]] [[2]] 𒋰 nhị 二 -er -rain [[dual]]  
 [[𒌋𒌋]] MIN3 MIN₃  
 [[𒎙]]  

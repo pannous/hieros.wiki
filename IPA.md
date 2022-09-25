@@ -9,6 +9,18 @@ IPA phonetic U+028x 	ʀ 	ʁ 	ʂ 	ʃ 	ʄ 	ʅ 	ʆ 	ʇ 	ʈ 	ʉ 	ʊ 	ʋ 	ʌ 	ʍ 	ʎ 
 IPA phonetic U+029x 	ʐ 	ʑ 	ʒ 	ʓ 	ʔ 	ʕ 	ʖ 	ʗ 	ʘ 	ʙ 	ʚ 	ʛ 	ʜ 	ʝ 	ʞ 	ʟ  
 IPA phonetic U+02Ax 	ʠ 	ʡ 	ʢ 	ʣ 	ʤ 	ʥ 	ʦ 	ʧ 	ʨ 	ʩ 	ʪ 	ʫ 	ʬ 	ʭ 	ʮ 	ʯ  
 
+/ɕ/ chinese x
+[tsʰ]
+[tɕ]
+[tɕʰ]
+[tʂ]
+[tʂʰ]
+[tʰ]
+[x]
+[ɕ]
+[ʂ]
+[ʐ]
+
 /l/ /l̠/ /l̪/  
 Liebe 	[ˈliːbə] 	Varies between denti-alveolar, laminal alveolar and apical alveolar.[45]  
 

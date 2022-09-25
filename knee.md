@@ -11,3 +11,5 @@ This needs further investigation.
 
 Another Semitic reading was added later:  
 𒄭 burku (Akkadian) ܒܘܪܟܐ burkā בֶּרֶךְ bérekh 𐎁𐎗𐎋 brk “Brücke”? knee (brechen)  
+
+

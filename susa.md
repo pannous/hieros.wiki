@@ -1,5 +1,12 @@
 Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible  
 
+𜎾𜎅𜏂𜏔𜎅𜏧 ה Tamʿti <> 𒋁 •Šamaša
+𜑝 𜑞 𜑟 𜑠 Temi Demi Semi 𜑝 ≈ 𒋁
+𒋁  ŠEŠ2 Susa 
+𒂞 ŠEŠ4  Susa  
+𒂞 EREN Iran Elam  
+
+
 𒂞	EREN Iran < Elam  
 𒂞	𒋁	ŠEŠ4 ⋍ ŠEŠ2 Susa < ZATU-499 (proto-cuneiform)  
 
@@ -9,6 +16,9 @@ Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible
 𒅤𒊭 𒀭𒈹𒂞   𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠
 Puzur-Šušina(k) Ensi of Susa,  šagin of Elam" 
 
+𒋁  ŠEŠ2 Susa
+𒋁  •Šamaša?
+
  šu-ši-na
  šu-š-na
 
@@ -16,6 +26,7 @@ Puzur-Šušina(k) Ensi of Susa,  šagin of Elam"
 𜎒𜑰𜎂 Sušina Susa
 
 𓊃 𓈙 𓈖 𓆸  ši-iš-ni 𒅆 𒅖 𒉌  schön beautiful  𓆹  
+𓊃 𓈙 𓈖 𓆸  symšon?
 
 
 # Susa known as Royal City
@@ -73,21 +84,26 @@ The [Lurs](https://en.wikipedia.org/wiki/Lurs) are most closely related to [[Kur
 Daniel ⇔ Lion reverse  
 
 Important Gods:  
+
+𒀭𒀝 Nabu (god)  
+𒈾𒀊𒅕 napir (god)
+
 Father Adad: weather  
 Nusku: light and fire ⇔ [[𒀯]][[𒉢]] NUr:light 𒀭[[𒂟]]⇔ 𒃸 ≠ [[𒁔]] bright  
 Enki: crafts  
 Šala: rain  
 Šamaš: sun  
 Humban: heaven and cedars ⇔ Humbaba ⇔ Enlil  husband of  
-Pinikir/Pinengir: love, sex and protection (Venus), also worshiped by Hurrian and Hittites!  
-Pinikir: kikki gilira, "mistress of heaven." (Humban), astral warrior deity (Phoenike), similar to Ishtar.  
 
-local gods:  
 ![](https://upload.wikimedia.org/wikipedia/commons/f/f8/Inshushinak_%28Linear_Elamite%29.jpg)  
 InŠušinak: Lord of Susa 𒀭 𒈹 𒂞 𒆠 (Ana-Muš-Eren-iKi) rišar napappair, "greatest of gods" ⇔ NinUrta  
 InŠuši[nak](nik): [[𓂺]] fertility god  
-Napiriša: earth (consort:)  
-Kiriša: mother mistress  
+Napiriša: 𒈾𒀊𒅕 napir.earth (consort:)  
+Napiriša: 𒀭𒀝 Nabu.riša (Riesen-Gott) 𒈾𒀊𒅕 napir 𓈖𓂋𓏏𓏯𓅐 ⲛⲟϣⲉⲣ "vulture"
+Kiririša: 𒆠𒊑 𒊑 ša mother mistress  =
+Pinikir: Phoenike Φοινίκη Phoenice [[Venus]]
+Pinikir/Pinengir: love, sex and protection (Venus), also worshiped by Hurrian and Hittites!  
+Pinikir: kikki gilira, "mistress of heaven." (Humban), astral warrior deity (Phoenike), similar to Ishtar.  
 Hutran: war  
 Simut: guardian over Elam (Semit? Smith?) Samut “Son of Mut” Egyptian Second Prophet of Amun  
 Eight Deities of Food(rations): Nap-ratep  

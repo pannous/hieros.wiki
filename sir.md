@@ -6,6 +6,9 @@
 
 𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]] [[gero]]nt  
 
+𜐇𜏩𜎅 zemt "Lord" <> 𓊃 𓀀 𓏤 complement
+
+
 𒁍 SÍR sehr reich "rich" siôr@Romance sir@Elamite ⇔ 𓋴 𓇋 𓎛 𓃶 noble Syrer syrian  
 𒁍 SÍR siôr ⇔ sieur sire sir < senior ??  
 𒁍 SÍR ⇔ 𒍢𒊒 ṣi-ru@Akkad "exalted" 𒍢𒋥 ṣiru ṣirat  

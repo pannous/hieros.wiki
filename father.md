@@ -3,8 +3,11 @@
 
 𐌰𐍄𐍄𐌰 Vatta ( not atta! see [[𐌰]] [[alpha]] and [[alphabetic-change]]  )  
 
-𓇋 𓏏 𓆑 𓀀 | father | [[π]]eiōt eiote < Pjotre  
-𓇋 𓏏 𓆑 𓀀 | father | aita vatta @ [[basque]] ⇔ Alter, Eltern  
+𜎼𜎅𜏧 ᵛAtta father (𜎼 VA < PA 𓊪 )
+
+𓇋 𓏏 𓆑 𓀀 | father | [[π]]ⲓⲟϯ ↔ ⲓⲱⲧ (p)eiōt (p)eiote < Pjotre  
+𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita @ [[basque]] ⇔ Eidam Adam Alter, Eltern vs 𒇻 UTU≈aita
+𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita <> ᚺᚨᛁᛏᛖ haite 𐌷𐌰𐌹𐍄𐌰𐌽 haitan heissen father-names bin …
 
 𓆤 boss  
 𓆤 bit ⇔ patron  

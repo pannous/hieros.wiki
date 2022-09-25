@@ -1,3 +1,4 @@
+[[𒋾]] TI	 [[𓋹]] Tink 𜏂𜐶𜎦 tãk[[ma]] takme 
 [𓋹](𓋹) կյանք   kjankʰ >  
 [𓋹](𓋹) Sanka 生 shēng 身  
 Dianka  

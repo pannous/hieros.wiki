@@ -10,11 +10,12 @@ Sumerian (𒅴[[𒆪]] EME.KU "pheme of Kur" 𒆪...𒂠 also with 2/3 middle st
 
 ![](https://share.icloud.com/photos/0UZ3WLRen699cc-Pxk82Fcv-g)  
 
-[[𒄥]][[𒁲]] qur-di heroic acts  
+[[𒄥]] [[𒁲]] qur-di heroic acts  
 
-
+K   | [[𒋡]] |
 KU	|	[[𒆪]] |  
 KA | [[𒅗]] | kǒu 口 𒅴  
+KAL | 𒆗 | 𒄥 GUR 𒄨 GA2 confusion !
 KU2 | 𒅥 | খা kau "eat"  
 KU3	|	[[𒆬]] | Kupfer  
 KU4	|	[[𒆭]] |  
@@ -30,7 +31,8 @@ KUN	|	[[𒆲]] |
 KUN4	|	[[𒄿𒇻]] |  
 KUP4	|	[[𒆤]] |  
 KUR	|	[[𒆳]] |  
-KUR2	|	[[𒉽]] |  
+KUR2	|	[[𒉽]] |
+QUR | [[𒄥]] | ⋍ QA 
 KURKU2	|	[[𒅗𒀭𒉌𒋛]] |  
 KURUM7	|	[[𒅆𒂟]] |  
 KUŠ	|	[[𒋢]] |  

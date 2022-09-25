@@ -28,8 +28,14 @@ In general, whenever one encounters a near eastern word with 'l' it should be ch
 𒋚  ŠAḪUL suhlen  
 𒋚 •ŠAḪUⁿ swine [[NL]]  
 
-
+𒄭 GAL гола gola ⲕⲁⲗ ⲕⲉⲗⲓ keli **knee** “Kehle” kuli koleno •HEL ḪI כָּרַע kara •karo 𒄭  
+𒄭 •Scharnier-Gelenk  
+𒄭 GAL > hole whole [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) 𒆸 口 kou [[𓎟]] Kuhle vs 🌍 Kugel?  
+𒄭 •K-N 1. كَوْن kawn (cosmos) 2. knee  NL
 
 # nuwaʿum ⋍ Luwian
 Neša gave rise to nešili aka Hittite.  
 The Assyrian colonists and traders who were present in Anatolia at this time refer to the local people as nuwaʿum without any differentiation.  
+
+
+𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]

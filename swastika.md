@@ -1,3 +1,7 @@
+Name of the swastika in Asia:  
+WÀN 卍  
+MAN 卐 Manji  
+
 The now infamous [Swastika](https://en.wikipedia.org/wiki/Swastika) symbol is a sad witness for how facts about the proto-indo-european expandsion where intermingled with nationalist Propaganda.  
 
 Unfortunately it is still a good trace marker for early urbanisation:  
@@ -50,10 +54,6 @@ The spread of the Copper revolution to [China](china) can so far only vaguely be
 
 ![](https://www.thoughtco.com/thmb/1MpL4-UNygRAyw0blREEdaot-vw=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/chinesejar-57a91dc75f9b58974a90edfe.jpg)  
 Majiayao/半山 Bànshān culture, see Erlitou, [Xia](Xia) and [Shang](shang) dynasties.  
-
-Name of the swastika in Asia:  
-WÀN 卍  
-MAN 卐 Manji  
 
 Possible etymologic connections of 卍:  
 卍 swastika from from Sanskrit स्वस्तिक (svastika) = well-being / luck  

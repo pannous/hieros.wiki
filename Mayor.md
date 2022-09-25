@@ -1,5 +1,8 @@
 𓅓 𓂋 | overseer | mayor major mayer ⇔ admire mire miracle 𓁹 𓌵  
 
+𜎦𜒇𜑊𜏳 Menir “king” <> 𓋊 [[Min]]
+𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”   ( 𓋊 Menes 𓋉 Khmin 𓃝 Khmun )
+
 𓅖 𓐍 𓈖 | manager/master of the King | Mer.King Makron? Mark > Malik = King @ crown  
 
 𓅖 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 | Mariannu | ‘Mariyanar’ (charioteers) 'syrische' Krieger-Kaste  
