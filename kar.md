@@ -31,6 +31,8 @@ see [[KUR]]
 [𓂓](𓂓)  
 [[𒆠]] KI®  
 [[𒋼𒀀]] ⋍ 𒋼𒀀 = 𒋼 𒀀  
+𒄯 ḪAR chert քար kʿar kʰɑɾ	ढुंगा kerre  ქვა kva ကျောက် kyau' quartz حجر ħája  Ħaġra kura@Peru "stone"
+𒄯 ḫur.shan 𒄯𒊓𒉡 [[kur]]山 mountain
 
 𔔓 kī₄ 𜑳 KŪ [[court]]
 

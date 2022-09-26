@@ -4,6 +4,7 @@
 
 𔕻 zi •TH θ => 𔖃 𔖈 𔖂 pa pot 𔕾 PITHOS πίθος stone 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 𐎔 𔖳  
 
+
 # πέτρα pétra petro petri bed-rock
 𓃀 𓇋 𓏏 𓊌 | block (of stone) |  ⇔ 𒌒𒄣 	ᶜup-qu 	block  
 
@@ -16,7 +17,10 @@
 𓊌 ⋍ 𓈙 ⋍ 𓏠 ⋍ 𒌑 𒄴𒌝𒈠	úᶺh-um-ma	akmuo スマ suma 𒉌𒌓 ថ្ម tmɑɑ < ថ្ម tmor tomoki гамачІ gamačІ камък kamǎk kam 𓏠⋍[[𓆎]]  
 
 𒄯 ḪAR քար kʿar kʰɑɾ	ढुंगा kerre ქვა kva ကျောက် kyau' quartz chert حجر ħája حجر ḥagar Ħaġra kura@Peru "stone, rock"  
-𒄯	har; h.har.lg, 𒄯𒎌 HAR.MEŠ	"stones, rocks" @ Elamite  
+𒄯 har; h.har.lg, 𒄯𒎌 HAR.MEŠ	"stones, rocks" @ Elamite  
+
+𒄯 𒊓 𒉡 ḫur.sa.nᵘ  [[kur]][[shan]] 山 mountain
+
 
 # rock
 ر ج م	r-ʒ-m	rock'ma رَجَمَ rajama “to stone; to curse”  

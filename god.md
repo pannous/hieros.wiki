@@ -10,6 +10,16 @@ GOD ⇔ good guide ghost guʒ Guss gush ⇔ gosh
 good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬🇷 good (f)  
 ⲉⲩⲁⲍⲍⲉⲗⲓⲁ        🇬🇷 f. good tidings, the gospel < godspell  
 
+# Lord
+
+𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite! 
+𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾𒎕    napir "moon" / "god"  𒀭𒌗  𓇺
+𓎟 ≈ 𓇳  @ 𜎂𜎯𜏳𜒋𜎊         Napirriša "Great God" 𒀭𒌓
+ 
+𒌗 ≈ 𒎕 PIR is similar to late forms of the sun sign: 
+𒌓 ≈ 𒑊𒁹
+
+# [[Mars]] as main god and title
 
 [[King]]s as humans and gods:
 A40 …	𓀭 𓀮 𓀯 𓀰 𓀱 𓀲 𓀳 𓀴 𓀵 𓀶 𓀷 𓀸 𓀹 𓀺 𓀻 𓀼 𓀽 𓁚

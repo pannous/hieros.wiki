@@ -1,3 +1,9 @@
+𒀭 Ashur Assur Ašur < astro > [[star]] > [[Shar]] > Sir 
+
+𒀭𒌋𒌋 𒀭𒉽 Azur Mazda see Mars ≈ 𜑰𜎐𜎅 Šimut 𒀭♂ •Sir Martʰ
+
+[[Vesir]] Æsir असुर asura Ahura 
+
 𓊃 𓏤  sir: man (𓊃 [common](common)er > human )  
 𓊃 𓇋 𓏤 sir: man  
 𓊃 𓆰 𓏤 sir: man  

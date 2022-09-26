@@ -33,46 +33,151 @@ Currently ≈ 385 signs, up from 358
 [Cuneiform Syllabary](#Cuneiform-Syllabary) representation and [correspondences](#cuneiform-correspondences) see [bottom](#Cuneiform-Syllabary)
 
 
+Unmatched hapax:
+external duplication ≈ internal?
+𜔀 
+𜔁 
+𜓭
+𜒶 𜒷 𜐗 ≠ 𜐔 
+𜒲 mo? ≈ 𜐛𜒲
+𜒱 𜎫 le? leaves (leaf/leave)
+𜒮 𜒯 to/šo
+𜓫 𜓬 ≈ 𜐅 ? c ç ć !
+𐠃 O		𐠄 U
+
+
+
+𜐀 𜐁 ri 𜏵 
+𜑶 ŠE/SE? too subtle?
+𜓗 𜓘  šo/šu too subtle  ( 𜓘 missing?
+𜏏 𜏝  to/tu too subtle?  𜓘≠𜏏 PROVEN!
+𜐏 𜐐 su / se 
+𜐑 𜐒 𜐓 𜐗 su / se
+𜐧 wi 𜐢 wa pair vs φi φa << pi pa 𜐣 pi₁ (sic)
+𜐧 𜐢 𜐟 φi φa phaínō φαίνω "shine" vs crown! 
+
+# overcrowded rows
+While the I,I₂ and U,U₂ columns in Desset's schema can easily by split into I,E,U,O some fields are still overcrowded, unless they are variants: 
+𜎳 vs 𜑐
+𜐻 vs 𜎮 
+
+𜏤 ma 𜏠 wa 𜏡 we ≠ 𜏥 za
+𜏤 𜏠 𜏡 <> ♂ ♀ ☿ ?
+♂ ♀ ☿ ♃ ♄ <> 𜐅	𜎼	𜎌	𜎆 𜑁
+
+𜐣 py also has to be in the φi/wi column because it doesn't fit in the P column.
+𜐻 𜎮 one of these might likely fit the vacant φo/wo spot for similar reasons
+
+𓊪 ≈ 𜒙𜒓 φu/φo=:wu because 𓊪 , vacancy, 𜒓 pyramid/pyro/photo/lighthouse, compare
+𓊪 ≈ 𜏠𜏡 φe <> 𜎼 alpha (al)φa as header
+𜒙 •wu ≈ 𐊻 Carian letter UU  𐊻 pur 𐊭 tur 𜏌 kur 𐊽 K₂
+
+𜎢𜎣 𒊑 𐋅 Carian letter II
+
+# Egyptian correspondences
+𜑊
+
 # Linear-Elamite Syllabary in ancient form
 x	|I	|A	|O	|U	|EЯ |𜎇 ø ʿ
 ----|---|---|---|---|---|-----
-Vʷ 	|𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎆  
-Wᵇ	|?	|𜐟	|𜏡	|𜎆	|𜎇?	|𜎆  
+Vʷ 	|𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎁•  
+Wᵠ	|𜐧	|𜐟	|𜒓?	|𜒙•	|𜏡	|𜎆  
 T 	|𜏧	|𜏂	|𜏏	|𜏝	|𜑠	|𜎅  
-S	|𜐰	|𜒚	|𜎏	|𜏼	|𜑶?	|𜑭  
-Š 	|𜑰	|𜎊	|𜓘	|𜓗	|𜑷	|𜎗  𜑐!
+S	|𜐰	|𜒚	|𜎏	|𜏼	|𜑶𜐐?|𜑭 
+Š 	|𜑰	|𜎊	|𜓗	|𜓘	|𜑷	|𜎗  𜑐!
 Hˢ	|𜑯	|𜎽	|𜏇	|𜐾	|𜎺	|𜑐  𜎽 ha 𜎾 hal! 
 K 	|𜏌	|𜐩	|𜑳	|𜐺	|𜑤	|𜐳 𜐲 𜐵 𜐶 Kappa : 
-P	|𜎯	|𜑾 𜑿	|𜑹	|𜒔	|𜎩	|𜐻 𜎮 𜐣 pi₁ 
+P	|𜎯	|𜑾 𜑿	|𜑹	|𜒔	|𜎩	|𜐻 𜎮 𜐣 pi₁/•ᵠi:=wi 𜐧
 M	|𜓚	|𜏠	|𜎎	|𜎷	|𜎥	|𜏩 𜏔 
 N	|𜑊𜑎	|𜎂	|𜎝	|𜎜	|𜐪	|𜒉 𜒇   𜑽
 L	|𜐕	|𜎇	|𜏻	|𜏿	|𜎫	|𜓟  
 R	|𜒋	|𜏊	|𜎢	|𜏞	|𜏵	|𜏳  
-Z 	|𜐎	|𜏥	|𜎄	|𜑇	|𜐇	|𜒣  
+Z 	|𜑅?	|𜏥	|𜎄	|𜑇	|𜐇𜐎|𜒣  
 
 This table is still partially tentative and forced into our limited knowledge and cultural phonetic prejudice, that is: some reconstructed sounds are best approximations to our own system, while possibley fundamentally different. Fortunately chinese like tɕʰ… clusters seem to be absent.
 
 Elamite Syllabary in modern form
-		|A	  |E I₂	  |I	  |O Ů U₁ |U U₂
+5*12	|A	  |E I₂	  |I	  |O Ů U₁ |U U₂
 --------|-----|-------|-------|-------|-------|------
 ø 	𜎀 	|𜎼	 a|𜑁	 e|𜐅 	 i|𜎌	 o|𜎆 	 u|
-b 	𜐻𜎮	|𜑾	ba|𜎩	be|𜎯	bi|𜑹	bo|𜒔	bu|𜐣 by 
+b 	𜐻𜎮	|𜑾	ba|𜎩	be|𜎯	bi|𜑹	bo|𜒔	bu|𜐣 by/wy 
 c 	𜒣	|𜏥	ca|𜐇	ce|𜐎	ci|𜎄 	c2|𜑇	cu|
 d 	𜎅	|𜏂	da|𜑠	de|𜏧𜏨	di|𜏏	do|𜏝	du|
-ḫ 	𜎳𜑐	|𜎾	ḫa|𜎺	ḫe|𜑯	ḫi|𜏇	ḫo|𜐾	ḫu|
+ḫ 	𜎳𜑐	|𜎽	ḫa|𜎺	ḫe|𜑯	ḫi|𜏇	ḫo|𜐾	ḫu|𜎾 hal
 k 	𜐳𜐲𜐶	|𜐩	ka|𜑤	ke|𜏌	ki|𜑳	kū|𜐺	ku|
 l 	𜓟	|𜎇	la|𜎫	le|𜐕	li|𜏻		lo|𜏿	 	lu|
-m 	𜏔	|𜏠	ma|𜎥𜎦	me|𜓚	mi|𜎎	mo|𜎷ƒ	mu|
+m 	𜏔	|𜏠	ma|𜎥𜎦	me|𜓚	mi|𜎎𜎐	mo|𜎷ƒ	mu|
 n 	𜒉𜒇	|𜎂	na|𜐪	ne|𜑊𜑎	ni|𜎝	no|𜎜	nu|
 p 	𜐻𜎮	|𜑾	pa|𜎩	pe|𜎯	pi|𜑹	po|𜒔	pu|𜐣 py  
-r 	𜏳	|𜏊	ra|𜏵		re|𜒋	ri|𜎢	ro|𜏞	ru|
+r 	𜏳	|𜏊	ra|𜒋	re|𜏵		ri|𜎢	ro|𜏞	ru|
 s 	𜑭	|𜒚	sa|𜑶	se|𜐰	si|𜎒	so|𜏼	 	su|
-š 	𜎗	|𜎊 	ša|𜑷	še|𜑰	ši|𜓘	šo|𜓗	šu|𜑐 iš/ich
-t 	𜎅	|𜏂	ta|𜑠	te|𜏧	ti|𜏏	to|𜏝	tu|
+š 	𜎗	|𜎊 	ša|𜑷	še|𜑰	šr|𜓘	šo|𜓗	šu|𜑐 iš/ich
+t 	𜎅	|𜏂	ta|𜑟𜑠	te|𜏧	ti|𜏏	to|𜏝	tu|
 v 	𜎁 	|𜎼	va|𜑁	ve|𜐅 	vi|𜎌	vo|𜎆 	vu|
-w 	𜎆	|𜐟	wa|𜎆		we|𜎆		vi|𜏡	wo|𜎆	 	wu|
+w 	𜎆	|𜐟	wa|𜏡	we|𜐣	wi|𜏡	wo|𜎆	 	wu|
 z 	𜒣	|𜏥	za|𜐇	ze|𜐎	ci|𜎄 	zo|𜑇	zu|
 
+
+Numbers in Elamite are unknown. Candidates: 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍
+The Syllabary itself uses very Mesopotamian numbers though: 5 vowels * 12 consonants = 60 syllables the proven basis of Proto-Elamite number tablets. Speculation: The external 5 'heavenly' vowels and 12 alphabetic signs may correspond to the 5 planets and 12 months/zodiacs/gods. Sun and Moon dont fit in this schema exept for the extra 'zero' whole. 0≈ø≈𓇳
+
+Even though Moon and God are similar words
+ moon 	𒈾𒀊𒅕;𒈾𒎕;	na-ap-ir; na-pir; 
+𓇳
+
+𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite! 
+𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾𒎕    napir "moon" / "god"  𒀭𒌗  𓇺
+𓎟 ≈ 𓇳  @ 𜎂𜎯𜏳𜒋𜎊         Napirriša "Great God" 𒀭𒌓
+𓋞 ≈ ☿  𒀭𒀝 Nabû "Mercury"  •Ñabu ≈ •Ǧabu : ?
+𓇼 ≈ ☿  𓋴 𓃀 𓎼 𓅱 "Mercury" ≈ 𓋴 𓃀 𓇼 𓏤 "star"
+
+𒀭☿ 𒀭𒀝 Mercury [[Nabu]]ry 
+≠
+𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars
+
+𒌗 ≈ 𒎕 PIR is similar to late forms of the sun sign: 
+𒌓 ≈ 𒑊𒁹 para päivä (sun) 
+ 
+𒎕 PIR, essence of "moon" ☾ ☽ see 𜑾 𜑿	 𜑹	pa po 🌗 🌓 also see perihel perifery [[π]]
+
+𒉿𒂖 pi-el piel "year" 𒊩+ mun+si ≈ 𒋜 su₄ sun + moon 
+𒁁𒌌		bel; ; be-ul Baal
+
+# Nahunte The Shining (Sun)
+𒈾𒄷𒋼 na-hu-te <> ANᵃʰUTU 𒀭𒌓
+𒈾𒄴𒄷𒌦𒋼 na-ˢh-hu-un-te  √𒄷𒌦 shine ≈ [[sun]]
+𒈾𒄭𒋾	; ; na-hi-ti	𒀭𒌓 AN.UTU √𒄷𒌦 shine! <>   
+𔖖𔓢𔕙𔖪𔗔 Tarhunt 𓆼 <> 𓋞 Nabû (God)  
+𒄷𒌦;𒄷𒉌𒅔 ˢhun; ˢhu-un; ˢhu-ni-in shine
+𒀭𒀝 ܢܵܒܼܘܿ <>  > sun Šutruk-Nakhunte
+
+
+-𜑐 suffix -ich :
+-𜎗 suffix -X like Asterix≈/Asterich/!
+
+cuneiform series 𒄰 <> ?
+
+𜑾𜑟𜐲 𜎂𜎳𜐾𜒇𜑟 patek Nahhunte "shephard Nahunte" •Napᶥrunte
+
+𜎽𜐪𜐲 𜎯𜐪𜏌𜏵𜐲 hanek pinekirik "beloved of Pinekir"
+
+𜎂𜎯 Napi nabu Neptun association through double water 𜎂𜎯  <> 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) | 
+
+𜐕𜑾𜏳 𜎂𜎯𜒋𜎊𜏌 Lipar Napi-riša.ki
+𜎫𜐩𜏡 𜒋𜎗𜎊𜏵 likawe rišshaki "great Likawe" <> Lugal 
+𜎫𜐩𜏡 𜒋𜎊𜏵 likawe rishari   "great Likawe" 
+
+
+𜑇𜏌𜐲 zukik king
+𜐇𜏩𜎅 𜑇𜏌𜐲 zemt zukik King of kings?
+
+𜓗𜎅𜎦 𜎊𜎅𜎦 šutme šatme 𒌓™ 𒌗™
+
+𜐩𜎅𜎢 katru (an epiphet)
+𜐩𜎅𜏞 katru
+
+
+𜑰𜎐𜎅 Šimut 𒀭♂ [[Mars]] •Ašur-Martʰ 𒀭𒉽 𒀭𒌋𒌋  Šumudu
 
 𜑐 needs special attention as its grammatical rule of -h/-š and 𜑐 ≈ 𓈉 #ḫst •ḫrst [[3]]
 𜑐 iš / ish / isch / ich < ego Icke Ecken 𜑐 (compare 𔓷)
@@ -80,7 +185,11 @@ z 	𜒣	|𜏥	za|𜐇	ze|𜐎	ci|𜎄 	zo|𜑇	zu|
 𜎇𜑊 𜎊𜏳𜑐 lani šarih I fashioned silver 
 𜎇𜑊 𜎊𜒋𜑐 lani šarich I fashioned silver
 
-𜏂𜐶𜎦 takme 
+𜏂𜐶𜎦 takme "life" 𒋾 •Tiank 動物 dòngwù        
+
+𒈨 me/we ≈ 𒉿 we/pe @ Elamite
+
+
 
 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”   ( 𓋊 Menes 𓋉 Khmin 𓃝 Khmun )
 𜎦𜒇𜑊𜏳 Menir “king” <> 𓋊 [[Min]]
@@ -89,6 +198,9 @@ z 	𜒣	|𜏥	za|𜐇	ze|𜐎	ci|𜎄 	zo|𜑇	zu|
 𜎽𜑐𜒔𜎗 hahpaš
 𜎽𜒔𜎗   hapaš “hear” ≠ haptic
 𜎽𜒔-   hapaⁿ <> 𒉿 ᵛuznu אֹזֶן  ᵠózen
+
+𒈬𒌉 mu-tur	 Mutter "female" 𒈬𒄴𒋾𒅕𒊑;𒈬𒄴𒋾𒁁; mu-h-ti-ir-ri; mu-h-ti-be; 
+𒀜 𒁕 𒀜𒋫 ᵛAtda ᵛAtta "father
 
 𜎼𜎅𜏧 ᵛAtta father (𜎼 VA < PA 𓊪) 𐌰𐍄𐍄𐌰
 𜐇𜏩𜎅 zemt Lord <> 𓊃 𓀀 𓏤 sir
@@ -116,7 +228,7 @@ z 	𜒣	|𜏥	za|𜐇	ze|𜐎	ci|𜎄 	zo|𜑇	zu|
 
 𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 Puzur Sušinak, famous first identified king in 9 inscriptions, as 𜎏𜎗𜎂𜐳 in 4
 𜑰𜒇𜐣𜑯𜎗𜎼𜐳 Shi-in-pi–hi–ish-hu-k Shinpihišhuk Father of Puzur-I.
-𜎂𜎯𜏳𜒋𜎊 Napirriša "God" 𒈾𒀊𒅕 napir (god)
+𜎂𜎯𜏳𜒋𜎊 Napirriša "Great God" 𒈾𒀊𒅕 napir (god)
 𜎂𜎯𜒋𜎊  Napiriša "Great God"  𒀭𒀝 Nabu.Riese (god)  
 𜑰𜓟𜎽𜎽 Šilhaha
 𜑁𜑾𜏳𜏧 Eparti Ebarat Ebert,Euphrat!?  Desset 2018: 132
@@ -424,7 +536,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜐟 𜐛 𜐜 𜐝 𜐞 𜐠 𜐡 𜐢 
 𜐟 ≈ [[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]]  
 𜑿 B ≈ 𜑽 𐤐 P
-
+𜎯 bi 𒁉 BI beer
 
 
 # P  𜎯  𜑾 	𜑹	𜒔	𜎩	𜐻  𜐧 𜎮
@@ -473,10 +585,9 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜏔 mesh mašu 𒈦𒋗 [[basket]] 𓄟 𓋴 𓋴 𓋳 𓄛  
 𜎅 me OLD READING man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES (vs 𜎅 t³ 𓏛 𓏥  )
 
-# N
-N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇  
+# N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇
 
-𜎂 𜎃 𜔄 na ( new : zahn 𜎄 ! )
+𜎂 𜎃 𜔄 na ( neu new : zahn 𜎄 ! )
 𜎂 二 ni 𐦊 𓈖 nau proven by indus (𜙖 𜎂𒈾𜎂 two sides of river surrounding fish vs 𜎌 !) 𓂜 𒉡 𐊾  carian letter ND  
 𜎂 𐘅 NA 𐘗 NE  
 
@@ -597,7 +708,7 @@ all city glyps with different phonetic values
 
 # NUMBER representation UNKNOWN in Linear Elamite, all non-cuneiform variants conjectures!
 1. 𜏌 ≈ 𒆠  •𜏌𜏳 ≈ 𒆠𒅕			 ki⋍ek  
-2. 𜎎 ≈ 𒈥 •𜏠𜏳 ≈ 𒈠 𒅕  𒈥𒊏	 ma⋍man 𒌋𒌋 ⋍ min 𒈫 andro  
+2. 𜎎 ≈ 𒈥 •𜏠𜏳 ≈ 𒈠𒅕  𒈥𒊏	 ma⋍man 𒌋𒌋 ⋍ min 𒈫 andro  
 3. 𜒨𜎅 ≈ 𜎊 ⋍ 𒍢𒋾 cirt  
 4. 𜓘?	четꙑре ≈ ЧⲦⲞⲞⲨ  
 5. 𜒔 ≠ 𒌅𒆪 tuku?  
@@ -1080,9 +1191,25 @@ L	|𜐕	|𜎇	|𜏻	|𜏿	|𜎫	|𜓟
 R	|𜒋	|𜏊	|𜎢	|𜏞	|𜏵	|𜏳  
 Z 	|𜐎	|𜏥	|𜎄	|𜑇	|𜐇	|𜒣  
 
+Syn & Sum
+
+Since this syllabary was certainly practised like our ABC, we might look into poetry with similar metric:
+5 morae 
+̄ ̆ ̄ cretic
+̆ ̄ ̄ bacchius
+6 morae
+̄ ̆ ̆ ̄ choriamb
+̆ ̆ ̄ ̄ ionic (a minore)
+
+
 
 𒈝]] NUM
 𒈱]][[𒋞
 
 𜎅 me
 The value me for is additionally confirmed by the fact that both the cuneiform Elamite syllable me (the suffix for abstract nouns) and the LE sign are optional in their actual use: cuneiform Elamite shows free variation between kušik-me u-me vs. kušik u-me “my construction” or sunki-me u-me vs. sunki u-me “my kingdom.” This pattern is reflected in LE sequences like vs. (Mäder et al. 2018: tabs. 12–14).
+
+
+𐦊 ⋍ [[𒐏]] NIMIN  
+𐦊 ≈ 𓋞 ♒︎ [[Nabu]] 𒀭𒀝  
+𐦊 nauti 𐊾 ND carian letter

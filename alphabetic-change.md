@@ -7,7 +7,6 @@ Ideographic logographic and syllabic sign systems such as Chinese and Cuneiform 
 𒆳𒁁𒌅 	kur-BÀD-tu® butterfly  
 
 In the case of reduced syllabic systems and (extended)alphabetic systems such as Egyptian, there is much more stability.  
-
 However, as we shall see, even the Greek and Roman alphabets are not free of phonetic drift…  
 
 Imagine a world where instead of 'h' people say 'h'. Huh?  
@@ -22,12 +21,18 @@ This precondition is exuberated in reconstructed liturgal languages. In isolated
 
 Fortunately grammarians give hints when and when not such changes occured. If grammarians clearly and unmistakenly lable a character as vowel, its possible consonatic ancestry is lost at that stage. Such sources would lose all meaning if there is any chance that they were altered in the process of scribal copying: If Aristoteles original grammar was copied by monks 1000 years later they would surely imprint their own bias onto the original work. Only literally original sources can be consulted.  
 
+# Dangers of projecting modern pronounciation onto old words.
 Alphabetic Change can often be traced back through ancestral alphabets and historic contexts. On the other hand, alphabetic changes can reflect back on ancestral alphabets so that the 'errors' of modern scholars extend to previous alphabets, perpetuating modern readings to false reconstructions of older readings. The comparative method can reveal relative connections better than absolute positions of millenium old linguistic constellations.  
 
-Known cases of alphabetic change:  
+One of the most corrupted yet recognizable words is 
+[[Mars]] < Azura Mazda > Hermes
+
+How on earth does one derive Hermes from [Azura Mazda](https://en.wikipedia.org/wiki/Ahura_Mazda)? Through millenia of repeated prayers with lazy tongues. This is just a cautious example of what migth go wrong when projecting modern pronounciation onto old words.
+
+# Known cases of alphabetic change
 [[𓎡]] ⋍t > k (probably)  
 
-split of a sign 'van' intwo vν = ոn (no change, this equality is valid today!)  
+split of a sign 'van' intwo vν = ոn (this equality is valid today!)  
 
 There is a wide range of familiar and unfamiliar consonants humans can produce, much more than common alphabets of less than 30 signs could map:  
 

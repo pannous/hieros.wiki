@@ -1,4 +1,27 @@
+☿
+
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 … 𓌝 ⇔ Mercury  
+
+𒀭☿ 𒀭𒀝 Mercury [[Nabu]]ry 
+≠
+𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars
+
+𒀭𒀝 Nabu (a god)  
+𒈾𒀊𒅕 napir "god" in [[Elamite]]
+𒈾𒉈𒅁
+
+Mercury @ [[Mehrgarh]]
+
+As other Mercury deifications, Nabu was the god of literacy, rational arts, scribes, and wisdom. "prophet" secondary? 
+
+# Mercury ≈ Spicary
+𒀯𓎼𓅱 MUL.GUR Mercury  ≈ SUB.GUR 𓇼𓎼𓅱 ≈ 𓋴 𓃀 𓎼 𓅱 "Mercury"
+
+𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite! 
+𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾𒎕    napir "moon" / "god"  𒀭𒌗  𓇺
+𓎟 ≈ 𓇳  @ 𜎂𜎯𜏳𜒋𜎊         Napirriša "Great God" 𒀭𒌓
+𓋞 ≈ ☿  𒀭𒀝 Nabûᵏ "Mercury"  •Ñabuᵏ ≈ •Ǧabuᵍ : ?
+𓇼 ≈ ☿  𓋴 𓃀 𓎼 𓅱 "Mercury" ≈ 𓋴 𓃀 𓇼 𓏤 "star"
 
 The two inner Planets are distinguished from the three outer Planets which are called ᵗhorus….
 

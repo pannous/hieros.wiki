@@ -126,3 +126,5 @@ KUR Mountain ⇔
 
 𓊻 necro 
 𓋹𓈖𓐍 •nakhᵘᵐ נשם נָשַׁם nashám ܢܦܫ 𓂊 nâšam 👃 "breath, life"
+
+krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 shēntǐ 

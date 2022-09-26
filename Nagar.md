@@ -1,6 +1,11 @@
-[𓊖](𓊖) Nagar = Sahar [𓊖](𓊖) sacred holy court!  'Niwt' (sic)  
+[𓊖](𓊖) Nagar = Sahar [𓊖](𓊖) sacred holy court!  
 
 𜎂𓊖𜎂 ≈ Nagar ligature in [[Indus]]
+
+𓌴𓊖 Nagar 1. Neo-Gar <> Novgorod, New York ( new gorky, newcastle )
+𓈖𓊖 Nagar 1. Nau[[Kar]] <> Naukratis
+
+𓊖𓈖𓇋𓇋𓏲𓏏  Novgorod 'Niwt' (sic)  
 
 𓆄 𓆄 𓊕 [[𓈸]] Nekhen (Hierakonpolis [[nagar]]) El Kab "Shrine", Goddess Nekhbet •necro-Ba'at  𓇑 𓃀 𓏌 𓏏 <> 𓈖𓏏𓂋𓏯 𓅐 ⲛⲟϣⲉⲣ 
 

@@ -2,14 +2,16 @@
 [[sky]], [[heaven]] 𓊪 𓏏 𓇯 𓀭  
 Petrus = St. Peter  
 𓊪 𓏏 𓇯 𓀭  sky [[father]] 𓇋 𓏏 𓆑 𓀀  
+𜑾𜑟𜐲 𜎂𜎳𜐾𜒇𜑟 Patek Nahhunte •Napᶥrunte?  𒀭𒀝 ≈ [[𓋞]] ≈ 𓇯
+𜎼𜎅𜏧 𜐇𜏩𜏧𜐲 ᵛAtta Zemtikᵉ "my Lord Father" 𓊪 pa > 𜎼 va  𓇯 ≈ 𜐇
+
+
+𜎂𜎯 Napi nabu Neptun association through double water 
+𜎂𜎯 <> 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) | Nun ≈ Nahhunteᵒ <> Nornen
+
 
 𓊪 𓏏 𓂋 𓇋 𓁻   see, behold, look  1. √photor pozoro вот vidět pochopit podívat  
 
-𓊪 pa > 𜎼 va
-
-𜎼𜎅𜏧 𜐇𜏩𜏧𜐲 ᵛAtta Zemtikᵉ "my Lord Father" Locutive
-
-𓇯 ≈ 𜐇
 
 
 # [[𓅷]] der Puter π[[𓅂]]

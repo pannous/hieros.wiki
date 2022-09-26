@@ -1,9 +1,38 @@
+𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠 MUL.MAN.MA "strange star" <> [[Man]]
+≠
+𒀭☿ 𒀭𒀝 Mercury [[Nabu]] 
+
+
+# Maahes ≈ Mars
+
+𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)
+
+𒉸 MUTʰ "Mars" in
+
+𒅆 𒉸 Ši-mut Šimut
+𒋛 𒈬 𒌓 Si-mu-ut Šimut <> [[summer]]
+𒅆 𒈬 𒌓 Ši-mu-ut Simut
+𒅆 𒈬 𒌓 𒋫 Ši-mu-ut-ta Šimutta 
+
+𜑰𜎐𜎅 Šimut 𒀭♂ •Sir Martʰ 
+
+# •Ašur-Matdʰ ≈ Azur Mazda
+
+Main god of Persia 
+
+Azur Mazda > Širmut > Hormaz ≈ Hermes
+Azur Mazda > Asura Mazda > Ahura Mazda 𐬨𐬀𐬰𐬛𐬁 𐬀𐬵𐬎𐬭𐬀 اهورا مزدا >
+Oromasdes, Ohrmazd, Ahuramazda, Hourmazd, Hormazd, Hormaz and Hurmuz
+
+Simut was known as "god of Elam" berir napirra (Elamite: "herald of the gods") and silhak perir nappipir ("mighty one, herald of the gods").[2] It is possible that he was a warrior god, and that the word tentatively translated as "herald" refers to a specific administrative or military position.
+
 𓅃 𓂧 𓈙 𓂋 𓏏 𓅟 󳓒 | Mars  | Horus the red one (i.e. Mars): 
 𓅃 𓈌 󳓒 | Mars | “Horus of the horizon”, also a relatively well attested god’s name outside of astronomy. 𓁳 Miysis
 𓅃 𓈌 󳓒 | Mars | the star of Miysis (“the fierce lion”, God of War ) 
 𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | God of War <> Mars 𓅃 𓈌 󳓒 wearing Atef crown of Osiris!
 𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)
 
+# 𒉸 Moth <> Moses
 
 # Mars <> Osiris :
 󳖮 󳖯 󳖰 󳖱 󳖲 󳖴 󳖵 󳖶 󳖷 󳖸 󳖹 󳖺 󳖻 󳖼 󳖽 󳖾 ? Mahes with Atef crown ( hedjet with ostrich feathers, worn by Osiris )

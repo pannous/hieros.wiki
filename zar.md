@@ -1,5 +1,7 @@
 [[𒊭]] [𓇓](𓇓)  [[sultan]] < shartan > shar zar Sargon [[𒈗]]𒁺 [[hero]] [[Xerxes]]  
 
+[[Vesir]] < [[Puzur]] [[π]][[zar]]
+
 𒊭 𓇓 [[shar]]/[[zar]] in 𒅤𒊭 Puzur 
 
 King < •cunki < 𒋢𒌦𒆠𒅕 zunki®  > 𒋛𒃻 SIGAR 𒋢𒄊 sugìr > •zuğir > zar > šarrum "king"  

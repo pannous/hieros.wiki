@@ -1,3 +1,12 @@
+[[Vesir]] < Puzur [[π]][[zar]]
+
+𒅤𒊭𒀭𒈠𒈠 	Puzur
+
+𒀭𒌋𒌋 𒀭𒉽 Azur Mazda see Mars ≈ 𜑰𜎐𜎅 Šimut 𒀭♂ •Sir Martʰ
+
+Vesir Æsir असुर asura Ahura 
+
+
 وَزَرَ wazara, “to carry, to shoulder” (Wässerer / wasser-träger)  
 wizīr, “decision, judgment”  
 𐬬𐬍𐬗𐬌𐬭𐬀 vīcira, “arbitrator, judge”  

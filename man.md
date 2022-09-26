@@ -1,3 +1,7 @@
+𒌋𒌋 MAN 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠
+
+Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén <> LU 𒇽
+
 𓀀 man ⋍ andro => 2nd partner of [[𓊹]]  
 𓀀 𓀀 men man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  

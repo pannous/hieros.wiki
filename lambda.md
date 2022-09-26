@@ -1,3 +1,4 @@
+λ Λ
 المتوسط Elmutawassid  
 
 The middle has a lambda ligature in some fonts  

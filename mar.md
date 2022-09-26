@@ -2,6 +2,7 @@
 [[𒈝]] NUM 𓈖 nem  
 [[𒈱]][[𒋞]] MURGU 𓌻 𓂋 𓈘 river, way  
 [[𒈠]] MA®  
+[[𒈣]] MA® = ship SI [[𒋛]]
 [[𓌻]]  
 [[𒈥]] mar  
 [[𓌝]]  
@@ -10,6 +11,8 @@
 [[𒈬]]𒊒 	mu-ru ⋍ @mare 𓃗 / 𓅐  young animal, foal (of donkey or horse),  
 [[𓃗]] mare  
 [[𓅐]] [mère](mother) ♀  
+
+𒌋𒌋 MAN 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠
 
 𜎂𜎂𓌹𜎂𜎂 •Marine in [[Indus]] given the water connection, mr+n
 𓌹𔖻  •Marine alternative also points to [[maim]] “water” via 𔖻 mi
