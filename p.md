@@ -1,4 +1,4 @@
-𓊪 𒇥 PÚ pool "source"
+𓊪 𒇥 PÚ pool "source"  
 
 𓃀 𒉺 [[𓊪]] [[𔕷]] [[𓃀]] ⇔ [[𒁁]] BÀD  
 
@@ -6,7 +6,7 @@
 
 ⰱ 𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  
 
-𓆶 pure 𓊪 𓅱 𓆶 𒉿𒂖;𒁁𒌌	pi-el; be-ul piel beul bloaz 
+𓆶 pure 𓊪 𓅱 𓆶 𒉿𒂖;𒁁𒌌	pi-el; be-ul piel beul bloaz  
 
 [[հ]]  
 
@@ -18,7 +18,7 @@
 
 [[𒌒]]  
 
--p strange collective plural in Luwian / Elamite gär => [[sirup]]
+-p strange collective plural in Luwian / Elamite gär => [[sirup]]  
 
 sound | sign | meaning  
 --|------|--------  

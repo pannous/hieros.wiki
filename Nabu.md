@@ -1,39 +1,39 @@
 [[𓎟]] Napf vs [Nabu](https://en.wikipedia.org/wiki/Nabu) (God)  
 [[𓋞]] [[🌣]] [[𓇯]]  
-[[𔕒]] NEPOS nephew grandson descendant 
+[[𔕒]] NEPOS nephew grandson descendant  
 
-𓎟 nb "Lord" in Egyptian
-𒈾𒀊𒅕 napir "god" in [[Elamite]] 𒈾𒉈𒅁 
-𒀭𒀝 Nabu (a god)
+𓎟 nb "Lord" in Egyptian  
+𒈾𒀊𒅕 napir "god" in [[Elamite]] 𒈾𒉈𒅁  
+𒀭𒀝 Nabu (a god)  
 
-𒀭☿ 𒀭𒀝 Mercury [[Nabu]]ry 
-≠
-𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars
+𒀭☿ 𒀭𒀝 Mercury [[Nabu]]ry  
+≠  
+𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars  
 
-Nippur 𒂗𒆤𒆠 EN.LÍL KI "City of (Wind-)God", modern Nuffar
+Nippur 𒂗𒆤𒆠 EN.LÍL KI "City of (Wind-)God", modern Nuffar  
 
-As other Mercury deifications, he was the god of literacy, the rational arts, scribes, and wisdom. "prophet" secondary? 
+As other Mercury deifications, he was the god of literacy, the rational arts, scribes, and wisdom. "prophet" secondary?  
 
 𓋞 Nebel = cloud 𒉈𒂊𒁉𒅖 nēpis = sky, heaven Neben-welt  
 𓋞 Nebo = sky нєбо heaven 𓇯 Nabᵒ = sun 𓋞 🌣 nappal napaiva = day  
 𓋞 Nebukadnezzar 𒀭𒀝𒆪𒁺𒌨𒊑𒋀 Nabû-kudurri-uṣur (O god) Nabu, defend (my firstborn) son 𓅭𓇳  
 𓋞 Nabu (God) 𒀭𒀝 נביא naví نبي nabiyy "Prophet" der Erkenntnis 𓈖  
 
-𔕒 => 𔕒𔘟 NEPOS nephew grandson descendant 
-nephew <> 𒆪𒁺𒌨𒊑𒋀 kudurri "Erbsohn" ?
+𔕒 => 𔕒𔘟 NEPOS nephew grandson descendant  
+nephew ⇔ 𒆪𒁺𒌨𒊑𒋀 kudurri "Erbsohn" ?  
 
-𜎂𜎯 Napi Nabu Neptune association through double water 
-𜎂𜎯 <> 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) | Nun ≈ Nahhunteᵒ <> Nornen
+𜎂𜎯 Napi Nabu Neptune association through double water  
+𜎂𜎯 ⇔ 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) | Nun ≈ Nahhunteᵒ ⇔ Nornen  
 
 𓊪 𓏏 𓇯 𓀭  sky [[father]] 𓇋 𓏏 𓆑 𓀀  
-𜑾𜑟𜐲 𜎂𜎳𜐾𜒇𜑟 Patek Nahhunte •Napᶥrunte?  𒀭𒀝 ≈ [[𓋞]] ≈ 𓇯
-n
-𜕇 [[Indus]] water carrier Aquarius ( symbol ♒︎ ) 𒀝𓇯  𒀝𒀭 AK.ARN Aquarion
+𜑾𜑟𜐲 𜎂𜎳𜐾𜒇𜑟 Patek Nahhunte •Napᶥrunte?  𒀭𒀝 ≈ [[𓋞]] ≈ 𓇯  
+n  
+𜕇 [[Indus]] water carrier Aquarius ( symbol ♒︎ ) 𒀝𓇯  𒀝𒀭 AK.ARN Aquarion  
 
-𓏌 𓏌 𓏌 𓇯 𓀭 Nun <> Nixen, Nymphen, Nereiden, Mermaids, Virgins and Sirenen. 
+𓏌 𓏌 𓏌 𓇯 𓀭 Nun ⇔ Nixen, Nymphen, Nereiden, Mermaids, Virgins and Sirenen.  
 
-𒀭𒀝 Nabel navel navy 𓈖 𐦊 ♒︎
+𒀭𒀝 Nabel navel navy 𓈖 𐦊 ♒︎  
 
-nephew? novo new?
+nephew? novo new?  
 
-𓄤 ≠ Nabelschnur ≈ Milkyway?
+𓄤 ≠ Nabelschnur ≈ Milkyway?  

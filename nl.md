@@ -1,9 +1,9 @@
 In the PIE-Semitic sprachbund, the natural medium-probability [sound-shift](sound-changes) N⇔L was exacerbated:  
 
-𒉏 ≈ 𓆛
+𒉏 ≈ 𓆛  
 𒉏 NEM/NIM namak 𓆛  
-𒉏 e'Nam elam ?
-𒉏 Elam yiram ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 
+𒉏 e'Nam elam ?  
+𒉏 Elam yiram ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻  
 
 Orthographically:  
 l ⋍ ן (n)  
@@ -12,9 +12,9 @@ l ⋍ ן (n)
 
 Through the nulla [[𓂜]][[𓈖]] [[dual]] (no = la)  
 
-𒀭 AN = 𒀭 ilu 
+𒀭 AN = 𒀭 ilu  
 
-𓎟 All 𒀭 ʼĒl (also 'Il, Ugaritic: 𐎛𐎍 ʾīlu; Phoenician: 𐤀𐤋 ʾīl;[2] Hebrew: אֵל ʾēl; Syriac: ܐܺܝܠ ʾīyl; Arabic: إيل ʾīl or إله ʾilāh; cognate to Akkadian: 𒀭 ilu
+𓎟 All 𒀭 ʼĒl (also 'Il, Ugaritic: 𐎛𐎍 ʾīlu; Phoenician: 𐤀𐤋 ʾīl;[2] Hebrew: אֵל ʾēl; Syriac: ܐܺܝܠ ʾīyl; Arabic: إيل ʾīl or إله ʾilāh; cognate to Akkadian: 𒀭 ilu  
 
 
 
@@ -37,11 +37,11 @@ In general, whenever one encounters a near eastern word with 'l' it should be ch
 𒄭 GAL гола gola ⲕⲁⲗ ⲕⲉⲗⲓ keli **knee** “Kehle” kuli koleno •HEL ḪI כָּרַע kara •karo 𒄭  
 𒄭 •Scharnier-Gelenk  
 𒄭 GAL > hole whole [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) 𒆸 口 kou [[𓎟]] Kuhle vs 🌍 Kugel?  
-𒄭 •K-N 1. كَوْن kawn (cosmos) 2. knee  NL
+𒄭 •K-N 1. كَوْن kawn (cosmos) 2. knee  NL  
 
-# nuwaʿum ⋍ Luwian
+# nuwaʿum ⋍ Luwian  
 Neša gave rise to nešili aka Hittite.  
 The Assyrian colonists and traders who were present in Anatolia at this time refer to the local people as nuwaʿum without any differentiation.  
 
 
-𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]
+𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]  

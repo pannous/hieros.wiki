@@ -145,9 +145,9 @@ Haplogroups of the Egyptian population:
 
 [Ancient Egyptians were closely related to Anatolian and Neolithic European populations](https://www.nature.com/articles/ncomms15694). Sub-Saharan and Arabian influences only became strong after the fall of the Roman Empire.  
 
-With some exceptions:
-Early rulers, Huni, Amenophis iii 
-![](https://www.reddit.com/r/ancientegypt/comments/xnhuew/the_head_of_amenophis_iii_from_the_tomb_of_onsou/)
+With some exceptions:  
+Early rulers, Huni, Amenophis iii  
+![](https://www.reddit.com/r/ancientegypt/comments/xnhuew/the_head_of_amenophis_iii_from_the_tomb_of_onsou/)  
 
 MtDNA haplogroups  
 * [Haplogroup H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) Old Bask Baltic Alps Wales H6=Bronze Age  

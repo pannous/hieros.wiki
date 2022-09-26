@@ -1,32 +1,32 @@
 ♀ Venus  
 
-♀ 𓃀 𓈖 𓅣 | ☿ 𓈖 𓃀 [[Nabu]] 𒀭𒀝  [[reverse]] complement pair !
+♀ 𓃀 𓈖 𓅣 | ☿ 𓈖 𓃀 [[Nabu]] 𒀭𒀝  [[reverse]] complement pair !  
 
 𖧂	POON @Bamum  
-𓊪 𓅮 𓈎 𓏗 పలుచని palucani platt flat thin
+𓊪 𓅮 𓈎 𓏗 పలుచని palucani platt flat thin  
 
-𓃀 𓈖 𓅣 Venus ≈ [[phoenix]]
-𓃀 _? 𓅣  Venus /Ba'ah/ later form [[Ba]]
+𓃀 𓈖 𓅣 Venus ≈ [[phoenix]]  
+𓃀 _? 𓅣  Venus /Ba'ah/ later form [[Ba]]  
 
-𓃀 𓈖 𓅣 Phoenike ≈ 
+𓃀 𓈖 𓅣 Phoenike ≈  
 
-𜎯𜐪𜏌𜏵 Pinikir "Venus" = ᵛInanna 
-𒑙 𒉈 𒄀 𒌷 pi2-ne-ki-ri2 Pinekiri   orthography??
-𒁉 𒉈 𒄀 𒌷  … Pinekir Pinikir Pinigir Pirengir and Parakaras in this form also in Hurrian Anatolia !
+𜎯𜐪𜏌𜏵 Pinikir "Venus" = ᵛInanna  
+𒑙 𒉈 𒄀 𒌷 pi2-ne-ki-ri2 Pinekiri   orthography??  
+𒁉 𒉈 𒄀 𒌷  … Pinekir Pinikir Pinigir Pirengir and Parakaras in this form also in Hurrian Anatolia !  
 
-https://en.wikipedia.org/wiki/Pinikir
+https://en.wikipedia.org/wiki/Pinikir  
 
-# Phoenus  male in the morning
-# Phoenite female in the evening
+# Phoenus  male in the morning  
+# Phoenite female in the evening  
 
-Phoenite sitting or standing on two [[panther]]s.
-𓃮 𓃬
+Phoenite sitting or standing on two [[panther]]s.  
+𓃮 𓃬  
 
 
-𐩲𐩻𐩩𐩧 Aṯtar => Aštar and Ištar venerated morning and evening star 
+𐩲𐩻𐩩𐩧 Aṯtar => Aštar and Ištar venerated morning and evening star  
 
-# East and West
-Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” 𓅤 ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ "crossing" •ⲓⲛⲥⲓⲛⲓ ~ venucin <> wankel schwank : Mercury <> ⲥⲓⲛⲓ [[queen]]
+# East and West  
+Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” 𓅤 ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ "crossing" •ⲓⲛⲥⲓⲛⲓ ⋍ venucin ⇔ wankel schwank : Mercury ⇔ ⲥⲓⲛⲓ [[queen]]  
 
 𒉿𒉿𒈾𒀸 /wānas/ woman ‘Venus’ @ Luwian  
 
@@ -72,23 +72,23 @@ Cow/Bull of heaven connection speculative
 𒈹 MUŠ [[Mother]] (Maria Venus) Inanna < Susanna :  
 𒈹 MUŠ Ma'Ishtar Mistress  
 
-# Venus, mother of Proteus
+# Venus, mother of Proteus  
 
-The highest rank and oldest roots of the Venus cult are reflected
+The highest rank and oldest roots of the Venus cult are reflected  
 
-In Greek mythology, Phoenice or Phoenike (Ancient Greek: Φοινίκη) may refer to two distinct characters:
+In Greek mythology, Phoenice or Phoenike (Ancient Greek: Φοινίκη) may refer to two distinct characters:  
 
-    Phoenice, a Phoenician princess as the daughter of King Phoenix and Telephe. She was sister to Europa, Astypalea and Peirus.[2] Phoenice was said to be the mother of Proteus by the god of the sea, Poseidon.[3]
+    Phoenice, a Phoenician princess as the daughter of King Phoenix and Telephe. She was sister to Europa, Astypalea and Peirus.[2] Phoenice was said to be the mother of Proteus by the god of the sea, Poseidon.[3]  
 
-# earthly representative
-    Phoenike, an Attican princess as the daughter of the autochthonous King Actaion and sister to Aglauros, Erse and Pandrosos. After she died a virgin, her father named after her the Phoenician letters in her honour.[1]
+# earthly representative  
+    Phoenike, an Attican princess as the daughter of the autochthonous King Actaion and sister to Aglauros, Erse and Pandrosos. After she died a virgin, her father named after her the Phoenician letters in her honour.[1]  
 
-# many secondary forms
-	Berenice (Ancient Greek: Βερενίκη, Bereníkē) is the Ancient Macedonian form of the Attic Greek name Φερενίκη Pherenikē, which means "bearer of victory" from Ancient Greek φέρω (pherō) 'to bear', and νίκη (nikē) 'victory'    
+# many secondary forms  
+	Berenice (Ancient Greek: Βερενίκη, Bereníkē) is the Ancient Macedonian form of the Attic Greek name Φερενίκη Pherenikē, which means "bearer of victory" from Ancient Greek φέρω (pherō) 'to bear', and νίκη (nikē) 'victory'  
 
-Typical [[wanderwort]] [[reanalysis]]	
+Typical [[wanderwort]] [[reanalysis]]  
 
-# Dilbat
-𓃀 𓈖 𓅣 Βελέβατος "belebt" (𓈖 [[NL]] ) 
-Βελέβατος => Δελέφατ Delephat Dilbat 𒀭𒀭ᵈILU White <> 𒀭𒀭 Phainon "White, shining" Saturn
-After the Old Babylonian period, Dilbat replaced Ninsi’anna as a name for Venus, becoming the regular term for the planet in astronomical tablets throughout the first millennium B.C. However, Ninsi’anna survives as the name for Venus in Neo-Babylonian copies of the Venus Tablet of Ammiṣaduqa and is invoked as one of the “gods of the night” in a Neo-Assyrian purification ritual.
+# Dilbat  
+𓃀 𓈖 𓅣 Βελέβατος "belebt" (𓈖 [[NL]] )  
+Βελέβατος => Δελέφατ Delephat Dilbat 𒀭𒀭ᵈILU White ⇔ 𒀭𒀭 Phainon "White, shining" Saturn  
+After the Old Babylonian period, Dilbat replaced Ninsi’anna as a name for Venus, becoming the regular term for the planet in astronomical tablets throughout the first millennium B.C. However, Ninsi’anna survives as the name for Venus in Neo-Babylonian copies of the Venus Tablet of Ammiṣaduqa and is invoked as one of the “gods of the night” in a Neo-Assyrian purification ritual.  

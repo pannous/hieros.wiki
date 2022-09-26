@@ -1,8 +1,8 @@
-[[𒉿]] PI ≠ PA [[𒉺]]
+[[𒉿]] PI ≠ PA [[𒉺]]  
 
-[𓇤](𓇤) pile
-[[𓉺]] pillar pipe
-[[𓉥]] 𓊁 palace [[bau]]
+[𓇤](𓇤) pile  
+[[𓉺]] pillar pipe  
+[[𓉥]] 𓊁 palace [[bau]]  
 
 
 
@@ -14,17 +14,17 @@ KAPPA 𒄑𒉺
 PSI 𒄑𒉺  
 
 
-PI	𒉿
-PI2 𒑙 PÍ alternative form 𒁉 
-PI4	𒅗
-PIL	𒉈
-PIR2	𒎕
-PIRIG	𒊊
-PIRIĜ	𒊊
-PIRIĜ2	𒌓
-PIRIĜ3	𒊌
-PISAĜ	𒂷
-PISAĜ3	𒋄
-PISAN3	𒊿
-APIN	𒀳
-BAPPIR	𒋋
+PI	𒉿  
+PI2 𒑙 PÍ alternative form 𒁉  
+PI4	𒅗  
+PIL	𒉈  
+PIR2	𒎕  
+PIRIG	𒊊  
+PIRIĜ	𒊊  
+PIRIĜ2	𒌓  
+PIRIĜ3	𒊌  
+PISAĜ	𒂷  
+PISAĜ3	𒋄  
+PISAN3	𒊿  
+APIN	𒀳  
+BAPPIR	𒋋  

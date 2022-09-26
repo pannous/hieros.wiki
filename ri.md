@@ -1,5 +1,5 @@
 𒊑 ri  
-𐋅 RI carian letter!
+𐋅 RI carian letter!  
 
 IR [[𒅕]]  
 RI [[𒊑]]  

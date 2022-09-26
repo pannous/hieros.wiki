@@ -1,7 +1,7 @@
 [[𓊹]] 𓄤  the good God (gut & fair)  
 
-𓄟 Moses Messiah @ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN reverse reanalysis
-𓄟 mašḫu "deity" (plural •masani) @ Kassite ≈ Guian ethnonym
+𓄟 Moses Messiah @ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN reverse reanalysis  
+𓄟 mašḫu "deity" (plural •masani) @ Kassite ≈ Guian ethnonym  
 
 𔖖 #DEUS god  
 
@@ -10,20 +10,20 @@ GOD ⇔ good guide ghost guʒ Guss gush ⇔ gosh
 good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬🇷 good (f)  
 ⲉⲩⲁⲍⲍⲉⲗⲓⲁ        🇬🇷 f. good tidings, the gospel < godspell  
 
-# Lord
+# Lord  
 
-𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite! 
-𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾𒎕    napir "moon" / "god"  𒀭𒌗  𓇺
-𓎟 ≈ 𓇳  @ 𜎂𜎯𜏳𜒋𜎊         Napirriša "Great God" 𒀭𒌓
- 
-𒌗 ≈ 𒎕 PIR is similar to late forms of the sun sign: 
-𒌓 ≈ 𒑊𒁹
+𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite!  
+𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾𒎕    napir "moon" / "god"  𒀭𒌗  𓇺  
+𓎟 ≈ 𓇳  @ 𜎂𜎯𜏳𜒋𜎊         Napirriša "Great God" 𒀭𒌓  
 
-# [[Mars]] as main god and title
+𒌗 ≈ 𒎕 PIR is similar to late forms of the sun sign:  
+𒌓 ≈ 𒑊𒁹  
 
-[[King]]s as humans and gods:
-A40 …	𓀭 𓀮 𓀯 𓀰 𓀱 𓀲 𓀳 𓀴 𓀵 𓀶 𓀷 𓀸 𓀹 𓀺 𓀻 𓀼 𓀽 𓁚
-C1 …  𓁛 𓁜 𓁝 𓁞 𓁟 𓁠 𓁡 𓁢 𓁣 𓁤 𓁥 𓁦 𓁧 𓁨 𓁩 𓁪 𓁫 𓁬 𓁭 𓁮 𓁯 𓁰 𓁱 𓁳 𓁴 𓁵
+# [[Mars]] as main god and title  
+
+[[King]]s as humans and gods:  
+A40 …	𓀭 𓀮 𓀯 𓀰 𓀱 𓀲 𓀳 𓀴 𓀵 𓀶 𓀷 𓀸 𓀹 𓀺 𓀻 𓀼 𓀽 𓁚  
+C1 …  𓁛 𓁜 𓁝 𓁞 𓁟 𓁠 𓁡 𓁢 𓁣 𓁤 𓁥 𓁦 𓁧 𓁨 𓁩 𓁪 𓁫 𓁬 𓁭 𓁮 𓁯 𓁰 𓁱 𓁳 𓁴 𓁵  
 
 [𓀯](𓀯)  
 
@@ -31,11 +31,11 @@ C1 …  𓁛 𓁜 𓁝 𓁞 𓁟 𓁠 𓁡 𓁢 𓁣 𓁤 𓁥 𓁦 𓁧 𓁨 �
 
 [[𒀭]] DINGIR diŋir Diener Deon Theon Deus Theus Zeus  
 
-𓊹𓊹𓊹 Dryhten "Lord" From Proto-Germanic *druhtinaz. Cognate with Old Frisian drochten, Old Saxon drohtin, Old High German truhtin, Old Norse dróttinn. *druhtiz band of troop, "director" drag duce ≠ *dʰrewgʰ Trug
+𓊹𓊹𓊹 Dryhten "Lord" From Proto-Germanic *druhtinaz. Cognate with Old Frisian drochten, Old Saxon drohtin, Old High German truhtin, Old Norse dróttinn. *druhtiz band of troop, "director" drag duce ≠ *dʰrewgʰ Trug  
 
-𓅝 𓏏 𓏮 𓀭 | Thoth | ḏḥwt Drihten = "God" @ Anglo-Saxon 995
+𓅝 𓏏 𓏮 𓀭 | Thoth | ḏḥwt Drihten = "God" @ Anglo-Saxon 995  
 
-𓁣 Seth
+𓁣 Seth  
 
 𓋞 Nebo = sky **нєбо heaven** 𓇯 Nabᵒ = sun ꯅꯨꯃꯤꯠ numit@Burma ngit  
 𓋞 Nabu “God” 𒈾𒀊;𒈾𒀊𒁀;𒈾𒀊𒉿;𒈾𒉈𒅁  nap; nab; na-ap; na-ab-ba; na-ap-pi; na-bí-ip  
@@ -80,25 +80,25 @@ A55	𓁀			mummy on bed
 
 𒄴𒈨 gudu₄ god-priest, lustration priest, purification priest “pašīšum”@Akkat big-man 𒄴 ᴮAḪ ⇔ بغ bağ god  
 
-󳂘 󳂙 󳂚 󳂛 󳂜 󳂝 󳂞 󳂟 󳂠 󳂡 󳂢 󳂣 󳂤 󳂥 󳂦 󳂧 󳂨 󳂩 󳂪 󳂫 󳂬 󳂭 󳂮 󳂯 󳂰 󳂱 󳂲 󳂳 󳂴 󳂵 󳂶 󳂷 󳂸 󳂹 󳂺 󳂻 󳂼 󳂽 󳂾 󳂿 󳃀 󳃁 󳃂 󳃃 󳃄 󳃅 󳃆 󳃇
-󳈽 󳈾 󳈿 󳉀 󳉁 󳉂 󳉃 󳉄 󳉅 󳉆 󳉇 󳉈 󳉉 󳉊 󳉋 󳉌 󳉍 󳉎 󳉏 󳉐 󳉑 󳉒 󳉓 󳉔 󳉕 󳉖 󳉗 󳉘 󳉙 󳉚 󳉛 󳉜 󳉝 󳉞 󳉟 󳉠 󳉡 
-󳉢 󳉣 󳉤 󳉥 󳉦 󳉧 󳉨 󳉩 󳉪 󳉫 󳉬 󳉭 󳉮 󳉯 󳉰 󳉱 󳉲 󳉳 󳉴 󳉵 󳉶 󳉷 󳉸 󳉹 󳉺 󳉻 󳉼 󳉽 󳉾 
-󳉿 󳊀 󳌵 󳌶 󳌷 󳌸 󳌹 󳌺 󳌻 󳌼 󳌽 󳌾 󳌿 󳍃 󳍄 󳍅 󳍆 󳍇 󳍈 
-󳍔 󳍕 󳍖 󳍗 󳍘 󳍙 󳍚 󳍛 󳍜 󳍝 󳍞 󳍟 󳍠 󳍡 󳍢 󳍣 󳍤 󳍥 󳍦 󳍧 󳍨 󳍩 󳍪 󳍫 󳍬 󳍭 󳍮 󳍯 󳍰 󳍱 󳍲 󳍳 󳍴 󳍵 󳍶 󳍷 󳍸 󳍹 󳍺 󳍻 󳍼 󳍽 󳍾 󳍿 󳎀 󳎁 󳎂 󳎃 󳎄 󳎅 󳎆 󳎇 󳎈 󳎉 󳎊 󳎋 󳎌 󳎍 󳎎 󳎏 󳎐 󳎑 󳎒 󳎓 󳎔 󳎕 󳎖 󳎗 󳎘 󳎙 󳎚 󳎛 󳎜 󳎝 󳎞 󳎟 󳎠 󳎡 󳎢 󳎣 󳎤 󳎥 󳎦 󳎧 󳎨 󳎩 󳎪 󳎫 󳎬 󳎭 󳎮 󳎯 󳎰 󳎱 󳎲 󳎳 󳎴 󳎵 󳎶 󳎷 󳎸 󳎹 󳎺 󳎻 󳎼 󳎽 󳎾 󳎿 󳏀 󳏁 󳏂 󳏃 󳏄 󳏅 󳏆 󳏇 󳏈 󳏉 󳏊 󳏋 󳏌 
-󳏍 󳏎 󳏏 󳏐 󳏑 󳏒 󳏓 󳏔 󳏕 󳏖 󳏗 󳏘 󳏙 󳏚 󳏛 󳏜 󳏝 󳏞 󳏟 󳏠 󳏡 󳏢 󳏣 󳏤 󳏥 󳏦 󳏧 󳏨 󳏩 󳏪 󳏫 󳏬 󳏭 󳏮 󳏯 󳏰 󳏱 󳏲 󳏳 󳏴 󳏵 󳏶 󳏷 󳏸 󳏹 󳏺 󳏻 󳏼 󳏽 󳏾 󳏿 󳐀 󳐁 󳐂 󳐃 󳐄 󳐅 󳐆 󳐇 󳐈 󳐉 󳐊 
-󳐋 󳐌 󳐍 󳐎 󳐏 󳐐 󳐑 󳐒 󳐓 󳐔 󳐕 󳐖 󳐗 󳐘 󳐙 󳐚 󳐛 󳐜 󳐝 󳐞 󳐟 
-󳐠 󳐡 󳐢 󳐣 󳐤 󳐥 󳐦 󳐧 󳐨 󳐩 󳐪 󳐫 
-󳐬 󳐭 󳐮 󳐯 󳐰 󳐱 󳐲 󳐳 󳐴 󳐵 󳐶 󳐷 󳐸 󳐹 󳐺 󳐻 󳐼 
-󳐽 󳐾 󳐿 󳑀 󳑁 󳑂 󳑃 󳑄 󳑅 󳑆 󳑇 󳑈 󳑉 󳑊 󳑋 󳑌 󳑍 󳑎 󳑏 󳑐 󳑑 󳑒 󳑓 󳑔 󳑕 󳑖 󳑗 󳑘 󳑙 󳑚 󳑛 󳑜 󳑝 
-󳑞 󳑟 󳑠 󳑡 󳑢 󳑣 󳑤 󳑥 󳑦 󳑧 󳑨 󳑩 󳑪 󳑫 󳑬 󳑭 󳑮 󳑯 󳑰 󳑱 󳑲 󳑳 󳑴 󳑵 󳑶 󳑷 󳑸 󳑹 󳑺 󳑻 󳑼 󳑽 󳑾 󳑿 󳒀 󳒁 󳒂 󳒃 󳒄 
-󳒅 󳒆 󳒇 󳒈 󳒉 󳒊 󳒋 󳒌 󳒍 󳒎 󳒏 󳒐 󳒑 󳒒 󳒓 󳒔 󳒕 󳒖 󳒗 󳒘 󳒙 󳒚 󳒛 󳒜 󳒝 󳒞 󳒟 󳒠 
-󳒡 󳒢 󳒣 󳒤 󳒥 󳒦 󳒧 󳒨 󳒩 󳒪 󳒫 󳒬 󳒭 󳒮 󳒯 
-󳒰 󳒱 󳒲 󳒳 󳒴 󳒵 󳒶 󳒷 󳒸 󳒹 󳒺 󳒻 󳒼 󳒽 󳒾 󳒿 󳓀 󳓁 󳓂 󳓃 󳓄 󳓅 󳓆 󳓇 󳓈 󳓉 󳓊 󳓋 󳓌 󳓍 󳓎 󳓏 󳓐 󳓑 󳓒 󳓓 󳓔 󳓕 󳓖 󳓗 󳓘 󳓙 
-󳓚 󳓛 󳓜 󳓝 󳓞 󳓟 󳓠 󳓡 󳓢 󳓣 󳓤 󳓥 󳓦 󳓧 󳓨 󳓩 󳓪 󳓫 󳓬 󳓭 󳓮 󳓯 󳓰 󳓱 󳓲 󳓳 󳓴 󳓵 󳓶 󳓷 󳓸 󳓹 󳓺 󳓻 󳓼 󳓽 󳓾 
-󳓿 󳔀 󳔁 󳔂 󳔃 󳔄 󳔅 󳔆 󳔇 󳔈 
-󳔉 󳔊 󳔋 󳔌 󳔍 󳔎 󳔏 󳔐 󳔑 󳔒 󳔓 󳔔 󳔕 󳔖 󳔗 󳔘 󳔙 󳔚 
-󳔛 󳔜 󳔝 󳔞 󳔟 󳔠 󳔡 󳔢 󳔣 󳔤 󳔥 󳔦 󳔧 󳔨 󳔩 󳔪 󳔫 
-󳔬 󳔭 󳔮 󳔯 󳔰 󳔱 󳔲 󳔳 󳔴 󳔵 󳔶 󳔷 󳔸 󳔹 
-󳕃 󳕄 󳕅 󳕆 󳕇 󳕈 󳕉 󳕊 󳕋 󳕌 󳕍 󳕎 󳕏 󳕐 󳕑 󳕒 󳕓 󳕔 󳕕 󳕖 󳕗 󳕘 󳕙 󳕚 󳕛 󳕜 󳕝 󳕞 󳕟 󳕠 󳕡 󳕢 󳕣 󳕤 󳕥 󳕦 󳕧 󳕨 󳕩 󳕪 󳕫 󳕬 󳕭 󳕮 󳕯 󳕰 󳕱 󳕲 󳕳 󳕴 󳕵 󳕶 󳕷 󳕸 󳕹 󳕺 󳕻 󳕼 󳕽 󳕾 󳕿 󳖀 󳖁 󳖂 󳖃 󳖄 󳖅 󳖆 󳖇 󳖈 󳖉 󳖊 󳖋 󳖌 󳖍 󳖎 󳖏 󳖐 󳖑 󳖒 󳖓 󳖔 󳖕 󳖖 󳖗 󳖘 󳖙 󳖚 󳖛 
-󳖜 󳖝 󳖞 󳖟 󳖠 󳖡 󳖢 󳖣 󳖤 󳖥 󳖦 󳖧 󳖨 󳖩 󳖪 󳖫 󳖬 󳖭 󳖮 󳖯 󳖰 󳖱 󳖲 󳖳 󳖴 󳖵 󳖶 󳖷 󳖸 󳖹 󳖺 󳖻 󳖼 󳖽 󳖾 󳖿 󳗀 󳗁 󳗂 󳗃 󳗄 󳗅 
-󳗆 󳗇 󳗈 󳗉 󳗊 󳗋 󳗌 󳗍 󳗎 󳗏 󳗐 󳗑 󳗒 󳗓 󳗔 󳗕 󳗖 󳗗 󳗘 󳗙 󳗚 󳗛 󳗜 󳗝 󳗞 󳗟 󳗠 󳗡 󳗢 󳗣 󳗤 󳗥 󳗦 󳗧 󳗨 󳗩 󳗪 󳗫 󳗬 󳗭 󳗮 󳗯 󳗰 󳗱 󳗲 󳗳 󳗴 󳗵 󳗶 󳗷 󳗸 󳗹 󳗺 󳗻 󳗼 󳗽 󳗾 󳗿 󳘀 󳘁 󳘂 󳘃 󳘄 󳘅 󳘆 󳘇 󳘈 󳘉 󳘊 󳘋 󳘌 󳘍 󳘎 󳘏 󳘐 󳘑 󳘒 󳘓 󳘔 󳘕 󳘖 󳘗 󳘘 󳘙 󳘚 󳘛 󳘜 󳘝 󳘞 󳘟 󳘠 󳘡 󳘢 󳘣 󳘤 󳘥 󳘦 󳘧 󳘨 󳘩 󳘪 󳘫 󳘬 󳘭 󳘮 󳘯 󳘰 󳘱 󳘲 󳘳 󳘴 󳘵 󳘶 󳘷 󳘸 󳘹 󳘺 󳘻 󳘼 󳘽 󳘾 󳘿 󳙀 󳙁 󳙂 󳙃 󳙄 󳙅 󳙆 󳙇 󳙈 󳙉 󳙊 󳙋 󳙌 󳙍 󳙎 󳙏 󳙐 󳙑 󳙒 󳙓 󳙔 󳙕 󳙖 󳙗 󳙘 󳙙 󳙚 󳙛 󳙜 󳙝 󳙞 󳙟 󳙠 󳙡 󳙢 󳙣 󳙤 󳙥 󳙦 󳙧 󳙨 󳙩 󳙪 󳙫 󳙬 󳙭 󳙮 󳙯 󳙰 󳙱 󳙲 󳙳 󳙴 󳙵 󳙶 󳙷 󳙸 󳙹 󳙺 󳙻 󳙼 󳙽 
+󳂘 󳂙 󳂚 󳂛 󳂜 󳂝 󳂞 󳂟 󳂠 󳂡 󳂢 󳂣 󳂤 󳂥 󳂦 󳂧 󳂨 󳂩 󳂪 󳂫 󳂬 󳂭 󳂮 󳂯 󳂰 󳂱 󳂲 󳂳 󳂴 󳂵 󳂶 󳂷 󳂸 󳂹 󳂺 󳂻 󳂼 󳂽 󳂾 󳂿 󳃀 󳃁 󳃂 󳃃 󳃄 󳃅 󳃆 󳃇  
+󳈽 󳈾 󳈿 󳉀 󳉁 󳉂 󳉃 󳉄 󳉅 󳉆 󳉇 󳉈 󳉉 󳉊 󳉋 󳉌 󳉍 󳉎 󳉏 󳉐 󳉑 󳉒 󳉓 󳉔 󳉕 󳉖 󳉗 󳉘 󳉙 󳉚 󳉛 󳉜 󳉝 󳉞 󳉟 󳉠 󳉡  
+󳉢 󳉣 󳉤 󳉥 󳉦 󳉧 󳉨 󳉩 󳉪 󳉫 󳉬 󳉭 󳉮 󳉯 󳉰 󳉱 󳉲 󳉳 󳉴 󳉵 󳉶 󳉷 󳉸 󳉹 󳉺 󳉻 󳉼 󳉽 󳉾  
+󳉿 󳊀 󳌵 󳌶 󳌷 󳌸 󳌹 󳌺 󳌻 󳌼 󳌽 󳌾 󳌿 󳍃 󳍄 󳍅 󳍆 󳍇 󳍈  
+󳍔 󳍕 󳍖 󳍗 󳍘 󳍙 󳍚 󳍛 󳍜 󳍝 󳍞 󳍟 󳍠 󳍡 󳍢 󳍣 󳍤 󳍥 󳍦 󳍧 󳍨 󳍩 󳍪 󳍫 󳍬 󳍭 󳍮 󳍯 󳍰 󳍱 󳍲 󳍳 󳍴 󳍵 󳍶 󳍷 󳍸 󳍹 󳍺 󳍻 󳍼 󳍽 󳍾 󳍿 󳎀 󳎁 󳎂 󳎃 󳎄 󳎅 󳎆 󳎇 󳎈 󳎉 󳎊 󳎋 󳎌 󳎍 󳎎 󳎏 󳎐 󳎑 󳎒 󳎓 󳎔 󳎕 󳎖 󳎗 󳎘 󳎙 󳎚 󳎛 󳎜 󳎝 󳎞 󳎟 󳎠 󳎡 󳎢 󳎣 󳎤 󳎥 󳎦 󳎧 󳎨 󳎩 󳎪 󳎫 󳎬 󳎭 󳎮 󳎯 󳎰 󳎱 󳎲 󳎳 󳎴 󳎵 󳎶 󳎷 󳎸 󳎹 󳎺 󳎻 󳎼 󳎽 󳎾 󳎿 󳏀 󳏁 󳏂 󳏃 󳏄 󳏅 󳏆 󳏇 󳏈 󳏉 󳏊 󳏋 󳏌  
+󳏍 󳏎 󳏏 󳏐 󳏑 󳏒 󳏓 󳏔 󳏕 󳏖 󳏗 󳏘 󳏙 󳏚 󳏛 󳏜 󳏝 󳏞 󳏟 󳏠 󳏡 󳏢 󳏣 󳏤 󳏥 󳏦 󳏧 󳏨 󳏩 󳏪 󳏫 󳏬 󳏭 󳏮 󳏯 󳏰 󳏱 󳏲 󳏳 󳏴 󳏵 󳏶 󳏷 󳏸 󳏹 󳏺 󳏻 󳏼 󳏽 󳏾 󳏿 󳐀 󳐁 󳐂 󳐃 󳐄 󳐅 󳐆 󳐇 󳐈 󳐉 󳐊  
+󳐋 󳐌 󳐍 󳐎 󳐏 󳐐 󳐑 󳐒 󳐓 󳐔 󳐕 󳐖 󳐗 󳐘 󳐙 󳐚 󳐛 󳐜 󳐝 󳐞 󳐟  
+󳐠 󳐡 󳐢 󳐣 󳐤 󳐥 󳐦 󳐧 󳐨 󳐩 󳐪 󳐫  
+󳐬 󳐭 󳐮 󳐯 󳐰 󳐱 󳐲 󳐳 󳐴 󳐵 󳐶 󳐷 󳐸 󳐹 󳐺 󳐻 󳐼  
+󳐽 󳐾 󳐿 󳑀 󳑁 󳑂 󳑃 󳑄 󳑅 󳑆 󳑇 󳑈 󳑉 󳑊 󳑋 󳑌 󳑍 󳑎 󳑏 󳑐 󳑑 󳑒 󳑓 󳑔 󳑕 󳑖 󳑗 󳑘 󳑙 󳑚 󳑛 󳑜 󳑝  
+󳑞 󳑟 󳑠 󳑡 󳑢 󳑣 󳑤 󳑥 󳑦 󳑧 󳑨 󳑩 󳑪 󳑫 󳑬 󳑭 󳑮 󳑯 󳑰 󳑱 󳑲 󳑳 󳑴 󳑵 󳑶 󳑷 󳑸 󳑹 󳑺 󳑻 󳑼 󳑽 󳑾 󳑿 󳒀 󳒁 󳒂 󳒃 󳒄  
+󳒅 󳒆 󳒇 󳒈 󳒉 󳒊 󳒋 󳒌 󳒍 󳒎 󳒏 󳒐 󳒑 󳒒 󳒓 󳒔 󳒕 󳒖 󳒗 󳒘 󳒙 󳒚 󳒛 󳒜 󳒝 󳒞 󳒟 󳒠  
+󳒡 󳒢 󳒣 󳒤 󳒥 󳒦 󳒧 󳒨 󳒩 󳒪 󳒫 󳒬 󳒭 󳒮 󳒯  
+󳒰 󳒱 󳒲 󳒳 󳒴 󳒵 󳒶 󳒷 󳒸 󳒹 󳒺 󳒻 󳒼 󳒽 󳒾 󳒿 󳓀 󳓁 󳓂 󳓃 󳓄 󳓅 󳓆 󳓇 󳓈 󳓉 󳓊 󳓋 󳓌 󳓍 󳓎 󳓏 󳓐 󳓑 󳓒 󳓓 󳓔 󳓕 󳓖 󳓗 󳓘 󳓙  
+󳓚 󳓛 󳓜 󳓝 󳓞 󳓟 󳓠 󳓡 󳓢 󳓣 󳓤 󳓥 󳓦 󳓧 󳓨 󳓩 󳓪 󳓫 󳓬 󳓭 󳓮 󳓯 󳓰 󳓱 󳓲 󳓳 󳓴 󳓵 󳓶 󳓷 󳓸 󳓹 󳓺 󳓻 󳓼 󳓽 󳓾  
+󳓿 󳔀 󳔁 󳔂 󳔃 󳔄 󳔅 󳔆 󳔇 󳔈  
+󳔉 󳔊 󳔋 󳔌 󳔍 󳔎 󳔏 󳔐 󳔑 󳔒 󳔓 󳔔 󳔕 󳔖 󳔗 󳔘 󳔙 󳔚  
+󳔛 󳔜 󳔝 󳔞 󳔟 󳔠 󳔡 󳔢 󳔣 󳔤 󳔥 󳔦 󳔧 󳔨 󳔩 󳔪 󳔫  
+󳔬 󳔭 󳔮 󳔯 󳔰 󳔱 󳔲 󳔳 󳔴 󳔵 󳔶 󳔷 󳔸 󳔹  
+󳕃 󳕄 󳕅 󳕆 󳕇 󳕈 󳕉 󳕊 󳕋 󳕌 󳕍 󳕎 󳕏 󳕐 󳕑 󳕒 󳕓 󳕔 󳕕 󳕖 󳕗 󳕘 󳕙 󳕚 󳕛 󳕜 󳕝 󳕞 󳕟 󳕠 󳕡 󳕢 󳕣 󳕤 󳕥 󳕦 󳕧 󳕨 󳕩 󳕪 󳕫 󳕬 󳕭 󳕮 󳕯 󳕰 󳕱 󳕲 󳕳 󳕴 󳕵 󳕶 󳕷 󳕸 󳕹 󳕺 󳕻 󳕼 󳕽 󳕾 󳕿 󳖀 󳖁 󳖂 󳖃 󳖄 󳖅 󳖆 󳖇 󳖈 󳖉 󳖊 󳖋 󳖌 󳖍 󳖎 󳖏 󳖐 󳖑 󳖒 󳖓 󳖔 󳖕 󳖖 󳖗 󳖘 󳖙 󳖚 󳖛  
+󳖜 󳖝 󳖞 󳖟 󳖠 󳖡 󳖢 󳖣 󳖤 󳖥 󳖦 󳖧 󳖨 󳖩 󳖪 󳖫 󳖬 󳖭 󳖮 󳖯 󳖰 󳖱 󳖲 󳖳 󳖴 󳖵 󳖶 󳖷 󳖸 󳖹 󳖺 󳖻 󳖼 󳖽 󳖾 󳖿 󳗀 󳗁 󳗂 󳗃 󳗄 󳗅  
+󳗆 󳗇 󳗈 󳗉 󳗊 󳗋 󳗌 󳗍 󳗎 󳗏 󳗐 󳗑 󳗒 󳗓 󳗔 󳗕 󳗖 󳗗 󳗘 󳗙 󳗚 󳗛 󳗜 󳗝 󳗞 󳗟 󳗠 󳗡 󳗢 󳗣 󳗤 󳗥 󳗦 󳗧 󳗨 󳗩 󳗪 󳗫 󳗬 󳗭 󳗮 󳗯 󳗰 󳗱 󳗲 󳗳 󳗴 󳗵 󳗶 󳗷 󳗸 󳗹 󳗺 󳗻 󳗼 󳗽 󳗾 󳗿 󳘀 󳘁 󳘂 󳘃 󳘄 󳘅 󳘆 󳘇 󳘈 󳘉 󳘊 󳘋 󳘌 󳘍 󳘎 󳘏 󳘐 󳘑 󳘒 󳘓 󳘔 󳘕 󳘖 󳘗 󳘘 󳘙 󳘚 󳘛 󳘜 󳘝 󳘞 󳘟 󳘠 󳘡 󳘢 󳘣 󳘤 󳘥 󳘦 󳘧 󳘨 󳘩 󳘪 󳘫 󳘬 󳘭 󳘮 󳘯 󳘰 󳘱 󳘲 󳘳 󳘴 󳘵 󳘶 󳘷 󳘸 󳘹 󳘺 󳘻 󳘼 󳘽 󳘾 󳘿 󳙀 󳙁 󳙂 󳙃 󳙄 󳙅 󳙆 󳙇 󳙈 󳙉 󳙊 󳙋 󳙌 󳙍 󳙎 󳙏 󳙐 󳙑 󳙒 󳙓 󳙔 󳙕 󳙖 󳙗 󳙘 󳙙 󳙚 󳙛 󳙜 󳙝 󳙞 󳙟 󳙠 󳙡 󳙢 󳙣 󳙤 󳙥 󳙦 󳙧 󳙨 󳙩 󳙪 󳙫 󳙬 󳙭 󳙮 󳙯 󳙰 󳙱 󳙲 󳙳 󳙴 󳙵 󳙶 󳙷 󳙸 󳙹 󳙺 󳙻 󳙼 󳙽  

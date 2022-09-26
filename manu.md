@@ -13,7 +13,7 @@
 
 𐀔 ma  
 
-𐀖 mi 𔗷 𔗸 arm ~ 𓂟 manu
+𐀖 mi 𔗷 𔗸 arm ⋍ 𓂟 manu  
 
 𒄠𒈠𒌅 	am-ma-tu  arm, forearm ⇔ armature 𒄠 manu  
 𒄠𒈠𒌅 	ᵗam-ma-tu ⇔ IDUM [[𓂞]] [[𒁕]]  
@@ -24,7 +24,7 @@
 𓅓 __ ?  𒈠𒋾 	ma-ti 	when? what time?  
 
 
-[[𓌡]] ⋍ mono… 𓅓 𓂝 𓅡 𓎆 𓎆 𓎆 𓌡
+[[𓌡]] ⋍ mono… 𓅓 𓂝 𓅡 𓎆 𓎆 𓎆 𓌡  
 
 mənt => met meat mit mutual [[mid]]  
 𒊑𒈬𒌅 	ri-mu-tu “gift” •remūta remittance … 𐌼𐌰𐌹𐌸𐌼𐍃 maiþms mathom mūtare (“to change, exchange, barter”) ⇔ remorsel  

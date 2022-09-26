@@ -19,10 +19,10 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓌴]] ⲛⲁⲩ < nadzar (look, behold, watch) ⇔ nexus  
 [[𓌷]] com حكم ḥukum •schema  ⇔  [𓌜](𓌜) scimitar sicle scimitar [[𓌴]] [[𓌳]]  
 [[𓋴]] sys syn sym (chaisse chair cushion)  
-[[𓎨]] #hnt hinder/hinter 𓎛 𓆰 𓈖 𓏏 𓎨 > Ende 𓈋
-[[𓎨]] #ḫnt < con… 𓎨 bnt/knt Kante •bant / •knot <> [[contra]] !
+[[𓎨]] #hnt hinder/hinter 𓎛 𓆰 𓈖 𓏏 𓎨 > Ende 𓈋  
+[[𓎨]] #ḫnt < con… 𓎨 bnt/knt Kante •bant / •knot ⇔ [[contra]] !  
 
-⚠️ Careful ⚠ [[com]] > con… here may just be a common prefix of a more complicated word. 
+⚠️ Careful ⚠ [[com]] > con… here may just be a common prefix of a more complicated word.  
 
 𓊃 𓏠 𓈖 𓏛 | allied | zusammen ⇔ cement : firm  
 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 | unite, join | [[SYM]] 𓋴 𓌳 𓄿 𓄥 𓏜  
@@ -201,6 +201,6 @@ kъ(n) to, towards √con [[com]]
 
 𒆪𒄯𒊒 	ku-mur-ru com+more addition  
 
-# con κινέω kinéō gather ?
+# con κινέω kinéō gather ?  
 From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-European *key- (“to move, to impel”). Cognate with Ancient Greek κινέω (kinéō, “to set in motion, to arouse”), Latin cieō (“to set in motion, to summon”), Sanskrit च्यवते (cyavate, “to come forth, to fall down”), Albanian qoj (“to wake up”). Perhaps the original notion was "to summon", i.e. "to order someone to come" (cf. the parallel usage of English cite (“to summon (someone)”), from the cognate Latin root).  
 

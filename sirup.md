@@ -1,15 +1,15 @@
-š-r-b < √gär ≠ gerb?
+š-r-b < √gär ≠ gerb?  
 
-š-r-b < z-r-p > t-r-p
+š-r-b < z-r-p > t-r-p  
 
-𒄰 ≈ 𒄭𒁁 ŠAR.BAᵈ ≈ şorba "soup"
+𒄰 ≈ 𒄭𒁁 ŠAR.BAᵈ ≈ şorba "soup"  
 
-𒄰 TU₇ 𜏝 tu ζω •ƫu
-𒄰 TU₇ Topf (Hohlmaß) "soup" 
-𒄰 TU₇ •Turpa > чорпа čorpa soup
-𒄰 TU₇ זופּ zup zuppa /tsuppa/ •zurpa /tsrpa/ <> streba
-𒄰 TU₇ ζωμός zōmós δωμός dōmós
-𒄰 TU₇ 汤 tāng <> Trank
+𒄰 TU₇ 𜏝 tu ζω •ƫu  
+𒄰 TU₇ Topf (Hohlmaß) "soup"  
+𒄰 TU₇ •Turpa > чорпа čorpa soup  
+𒄰 TU₇ זופּ zup zuppa /tsuppa/ •zurpa /tsrpa/ ⇔ streba  
+𒄰 TU₇ ζωμός zōmós δωμός dōmós  
+𒄰 TU₇ 汤 tāng ⇔ Trank  
 
 𓋴 𓅨 𓂋 | drink | absorb ش ر ب š-r-b !  
 𓋴 𓅨 𓂋 | drink | säufer(n)  
@@ -20,7 +20,7 @@ syrup : thick liquid sorbet > sap Saft Soma?
 slurp : شرب širib 𓋴𓅨𓂋 drink, absorb, sorbere > harbi(drunk) > arbi@Armenian (sur.bare)  
 saugᵛer: 𓋴𓅨𓂋 သောက် sauk suck ([[gh]]⋍ƒ⋍[[ph]])  
 şarap: wine  𓋴𓏌𓎸  ⋍ sirup [[juice]] ⇔ [[beer]]  
-carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp  ≠ 𓎡 
+carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp  ≠ 𓎡  
 
 𔕮 sa₅ sarap@carafe  
 

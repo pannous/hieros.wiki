@@ -12,8 +12,8 @@
 4 cardinal directions  
 4 [[side]]s sidere sīdus “star; constellation” ⇔ [[set]] [[sit]] [[steh]] Stunden  
 
-Stars and [[planets]] = cows and sheep
-In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), cows are an allusion to the stars in the night sky.
+Stars and [[planets]] = cows and sheep  
+In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), cows are an allusion to the stars in the night sky.  
 
 стъалы st’aly  
 

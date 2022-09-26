@@ -1,4 +1,4 @@
-𓂝 𓂞 𓂡 𓂠 𓂦 𓂟 𓂤 𓂢
+𓂝 𓂞 𓂡 𓂠 𓂦 𓂟 𓂤 𓂢  
 
 [[𓂝]] [[𒀉]]  Letter Á AR Arm 𐌰𐍂𐌼𐍃 𒀀[[𒄷]] ע aḫu, áhi meaning: arm [𓂝](𓂝) < μάρη márē brachiom  
 [[𓂞]] [[𒁕]] ⇔ [[𓏙]]𓂝 DA DAR DON IDUM idû [[𓂧]] دست даст dast! [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
@@ -9,21 +9,21 @@
 [[𓂡]] [[𒀉]] ϣⲱⲃϣ šōbš s'[[opus]]  
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm  
 [[𓂠]] ⋍ 𓂋𓂝 [[𓏌]]𓂝 reach, reich, carry 𓂋[𓂞](𓂞) [[𒂵]] GA  又 YAD 𓂞 ⋍ 及 jí  
-[[𓂠]] ⋍ 𓂠𓏏𓉐 (trans)port bare offer 
+[[𓂠]] ⋍ 𓂠𓏏𓉐 (trans)port bare offer  
 [[𓂦]] [[𒂅]] SAĜ sacred ⇔ 𓋹 sankh  
 [[𓂡]] [[𒀉]] [[𒂇]] gacan@Somali 𓎛 𓈖 𓂝 ϭⲛⲁϩ cnah ϭⲛⲁⲩϩ cnauh ⇔ Knauf Kante ≠ Schienbein  
 [[𓂡]] [[𒂆]] ṭa [[TU]] [[DO]] > 𓋴 [[Ɣ]]amma Γ Gamma ?  
 [[𓂡]] [[𒂇]] AGA Ecke arc [[𓊋]] agitate ע  
-[[𓂢]] [[𒆷]] LA Elle left  𓃀 𓂝 𓃀 𓂝 𓏏 𓉐 flow, flood, Fluss <> Bad
+[[𓂢]] [[𒆷]] LA Elle left  𓃀 𓂝 𓃀 𓂝 𓏏 𓉐 flow, flood, Fluss ⇔ Bad  
 [[𓂢]] [[𒆏]] 1. LA Elle left  
 [[𓂢]] [[𒆏]] 2. GÚB ע grab 𓎼𓄿𓃀𓂢 [[𒆏]]𒁍 kappu carpe 𓎼𓄿𓃀𓂢 [[grab]] right arm [[TU]]  <?> 𓎼𓂋𓍅𓏛  
 [[𓂟]] [[manu]] 𓏠𓈖𓇋𓄿𓂢 a part of the arm [𓂜](𓂜) μάρη márē = arm  
 [[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]] ע  
 [[𓂤]] ?  
 
-# M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :
+# M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :  
 
-𓂝 arm 𐌰𐍂𐌼𐍃 aṃs अस
+𓂝 arm 𐌰𐍂𐌼𐍃 aṃs अस  
 
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
@@ -32,7 +32,7 @@
 
 𓂠 𓏏 𓁐   [[mother]]  
 
-# B forms
+# B forms  
 
 𔐡 #BRACHIO arm  
 
@@ -51,7 +51,7 @@
 
 [[𓂢]] [[𒌋]] and 𓎛 𓈖 𓂝 hand & 𒄿𒁺 	i-du ⇔ 𒌋𒌅  ᵍu-tu span  
 
-# C/G/K forms
+# C/G/K forms  
 
 𓎼 𓃀 𓅡 | arm | ϫⲫⲟⲓ arm, leg (of beast)  
 𓎼 𓃀 𓅡 | arm | 𒆏 GÚB GAB₂ gobᵒˢ > ϣⲱⲃϣ šōbš  

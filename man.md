@@ -1,6 +1,6 @@
-𒌋𒌋 MAN 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠
+𒌋𒌋 MAN 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠  
 
-Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén <> LU 𒇽
+Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽  
 
 𓀀 man ⋍ andro => 2nd partner of [[𓊹]]  
 𓀀 𓀀 men man@Pers me,my,mein,mine  
@@ -21,7 +21,7 @@ Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén <> LU 𒇽
 𒌋𒌋𒌋 many moons 𒈨𒌍 MES మూడు mūḍu மூன்று mūṉṟu month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes 𓄟 Mehrzahl [[menge]] [[men]] 𓏠 𓈖 󴇼  
 𒌗 𔖰𔖰𔖰𔖰 𔖮𔖮𔖮𔖮 𔖭𔖭𔖭𔖭 MI! 木 mù… MINUS MANs  𔗘 𓇷 𓇸 🌑 🌒 🌓 🌔 🌕 🌖 🌗 🌘 𒌙 𒌘 𒌗 𒌓 𔗘 𔖻 𔖷 𔖶 VIR 4  
 
-𒌋𒌋 minutes vs seconds confusion: count whole-mono-second O-1-2 ≠ 0-1-2 ! or 1 ₂ 2  ;)
+𒌋𒌋 minutes vs seconds confusion: count whole-mono-second O-1-2 ≠ 0-1-2 ! or 1 ₂ 2  ;)  
 
 𓂋 𔖭 𔖮 𔖰 𓎫 mund comparatives 𓇺 numbers 𒌋 𒊩 ?  
 𓐄 𓐅 𓐆 𓐇 𔑂  

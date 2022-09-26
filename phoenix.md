@@ -1,9 +1,9 @@
-# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)
+# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)  
 
-Wanderwort, strongly related to the far-spread [[Venus]] religion and later (non-exhaustive!) Phoenician ethnie.
-A word similar to Phoenician is needed used in a similar way as Bhuddhist, Christian and Muslim:
+Wanderwort, strongly related to the far-spread [[Venus]] religion and later (non-exhaustive!) Phoenician ethnie.  
+A word similar to Phoenician is needed used in a similar way as Bhuddhist, Christian and Muslim:  
 
-Pinikian / Piniker := Follower of the Phoenike (Pinikism?) religion:
+Pinikian / Piniker := Follower of the Phoenike (Pinikism?) religion:  
 
 ⲃⲏⲛⲓ ⲃⲉⲛⲓ •phoenix  
 𓃀 𓈖 𓏌 [𓅂](𓅂) heron ⋍ bennurang “Bennu” bird  
@@ -13,9 +13,9 @@ Pinikian / Piniker := Follower of the Phoenike (Pinikism?) religion:
 
 𓃀 𓈖 𓅣 [[Venus]] !  
 
-𜎯𜐪𜏌𜏵 Pinikir "[[Venus]]" Phoenike
+𜎯𜐪𜏌𜏵 Pinikir "[[Venus]]" Phoenike  
 
-𒁉𒉈𒄀𒌷 Penikir "[[Venus]]" used from Elam to Hurrian [[Anatolia]]!
+𒁉𒉈𒄀𒌷 Penikir "[[Venus]]" used from Elam to Hurrian [[Anatolia]]!  
 
 𓆑 𓈖 𓍿 𓆙 ⋍ 凤 feng Phoenix ⇔ 风 fēng < 風 ≈ 𓊡 𓏲 #ṯꜣw typhoon 太风 tàifēng ⇔ 虫  
 
@@ -138,5 +138,5 @@ Phoenix 凤 feng ⇔ 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan
 𓊡 @ 𓊝  
 𓊪 𓈖 𓏏 | (seagoing) ship | phønit ⇔ causative سفينة sphynea ⇔ shipphoineat  
 
-𓊪 𓈖 𓂝 [[𓊜]] wenden (flip) < bend <>
-𓊪 𓈖 𓈎 | bail out (a boat) | panic @ banque  +++ / bank
+𓊪 𓈖 𓂝 [[𓊜]] wenden (flip) < bend ⇔  
+𓊪 𓈖 𓈎 | bail out (a boat) | panic @ banque  +++ / bank  
