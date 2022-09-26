@@ -12,6 +12,12 @@ l ⋍ ן (n)
 
 Through the nulla [[𓂜]][[𓈖]] [[dual]] (no = la)  
 
+𒀭 AN = 𒀭 ilu 
+
+𓎟 All 𒀭 ʼĒl (also 'Il, Ugaritic: 𐎛𐎍 ʾīlu; Phoenician: 𐤀𐤋 ʾīl;[2] Hebrew: אֵל ʾēl; Syriac: ܐܺܝܠ ʾīyl; Arabic: إيل ʾīl or إله ʾilāh; cognate to Akkadian: 𒀭 ilu
+
+
+
 Examples are very numerous:  
 
 ϣⲁⲗ Shal [⇔](nl) [[Shan]] سنة sanna Zahn  

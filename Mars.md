@@ -16,6 +16,9 @@
 
 𜑰𜎐𜎅 Šimut 𒀭♂ •Sir Martʰ 
 
+# Mars as epiphet title
+see …mat Mart [[Mark]] [[malik]]
+
 # •Ašur-Matdʰ ≈ Azur Mazda
 
 Main god of Persia 

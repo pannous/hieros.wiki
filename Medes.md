@@ -3,3 +3,5 @@
 𜏠 medin marina 𓈗  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜓟 La'medaⁿ ⇔ 𜒅 Nagar  
 𜏩 medina 𜓟𜏩 𜓕 lamda < 𜒋 ramda 𒇻
+
+Mittani, sharing Elamite goddess Pinikir [[Venus]] IN THIS FORM with Hurrian / Anatolian religion!!

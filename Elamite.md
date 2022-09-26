@@ -25,7 +25,6 @@ Unfortunately these common number tablets are absent from egypt, so that details
 
 [Download Linear-Elamite Font](httpannous.cfilLinear-Elamite.ttf) 
 
-
 # Linear-Elamite Unicode range 0x1C380 …	(vs private range 0XE000 for research) (preliminary, use representatives!)
 𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡 𜎢 𜎣 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜎲 𜎳 𜎴 𜎵 𜎶 𜎷 𜎸 𜎹 𜎺 𜎻 𜎼 𜎽 𜎾 𜎿 𜏀 𜏁 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉 𜏊 𜏋 𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𜏻 𜏼 𜏽 𜏾 𜏿 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜒊 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒒 𜒓 𜒔 𜒕 𜒖 𜒗 𜒘 𜒙 𜒚 𜒛 𜒜 𜒝 𜒞 𜒟 𜒠 𜒡 𜒢 𜒣 𜒤 𜒥 𜒦 𜒧 𜒨 𜒩 𜒪 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒳 𜒴 𜒵 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜓎 𜓏 𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓛 𜓜 𜓝 𜓞 𜓟 𜓠 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 𜓰 𜓱 𜓲 𜓳 𜓴 𜓵 𜓶 𜓷 𜓸 𜓹 𜓺 𜓻 𜓼 𜓽 𜓾 𜓿 𜔀 𜔁 𜔂 𜔃 𜔄 𜔅 𜔆 𜔇  
 Currently ≈ 385 signs, up from 358
@@ -35,16 +34,23 @@ Currently ≈ 385 signs, up from 358
 
 Unmatched hapax:
 external duplication ≈ internal?
+𜒛 ≈ 𓎛 because horn 𓎛𓆰𓈖𓄏 ≈ 𜒚 ≈ 𓎛 ≈ θρίξ
+𜏈 @ PE
 𜔀 
 𜔁 
+𜓴 𜏧
 𜓭
+𜏉 𜏊
 𜒶 𜒷 𜐗 ≠ 𜐔 
 𜒲 mo? ≈ 𜐛𜒲
 𜒱 𜎫 le? leaves (leaf/leave)
 𜒮 𜒯 to/šo
-𜓫 𜓬 ≈ 𜐅 ? c ç ć !
+𜓫 𜓬 ≠ 𜐅 ? c ç ć !
+𜓫 𜓬 ≈ 𜎶 𜎷 𜎸 
 𐠃 O		𐠄 U
-
+𜑉 ≈ 𐘃𐘃 tr 𓇓𓇓 sh 𓇑𓇑 na
+𜎺 𜎻 𜎵 𜎹  ≈ 𜎻 PE-M101
+𜎜 ≈ 𜎟
 
 
 𜐀 𜐁 ri 𜏵 
@@ -69,22 +75,26 @@ While the I,I₂ and U,U₂ columns in Desset's schema can easily by split into 
 𜐻 𜎮 one of these might likely fit the vacant φo/wo spot for similar reasons
 
 𓊪 ≈ 𜒙𜒓 φu/φo=:wu because 𓊪 , vacancy, 𜒓 pyramid/pyro/photo/lighthouse, compare
-𓊪 ≈ 𜏠𜏡 φe <> 𜎼 alpha (al)φa as header
+𓊪 ≈ 𜏠𜏡 φe <> 𜎼 alpha 𐩰 fe in ancient south arabic, 𜎼 (al)φa as header 
 𜒙 •wu ≈ 𐊻 Carian letter UU  𐊻 pur 𐊭 tur 𜏌 kur 𐊽 K₂
 
 𜎢𜎣 𒊑 𐋅 Carian letter II
 
 # Egyptian correspondences
 𜑊
+𜒔 𓉺 𜑙 𓎨 𜑜 𜑚 𜓒 pu₂ po py pillar pipe beduin 𓌔 bow flute 𓎨 both sides •bhnt [[𓉥]] 𓊁 palace  
+𜑐 𓎨
 
-# Linear-Elamite Syllabary in ancient form
+
+
+# Linear-Elamite Syllabary in ancient IAOUEH ≈ YHWH form
 x	|I	|A	|O	|U	|EЯ |𜎇 ø ʿ
 ----|---|---|---|---|---|-----
 Vʷ 	|𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎁•  
 Wᵠ	|𜐧	|𜐟	|𜒓?	|𜒙•	|𜏡	|𜎆  
 T 	|𜏧	|𜏂	|𜏏	|𜏝	|𜑠	|𜎅  
-S	|𜐰	|𜒚	|𜎏	|𜏼	|𜑶𜐐?|𜑭 
-Š 	|𜑰	|𜎊	|𜓗	|𜓘	|𜑷	|𜎗  𜑐!
+S	|𜐰	|𜒚	|𜎏	|𜏼	|𜐐	|𜑭 
+Š 	|𜑰	|𜎊	|𜓗	|𜓘	|𜑷𜑶	|𜎗  𜑐!
 Hˢ	|𜑯	|𜎽	|𜏇	|𜐾	|𜎺	|𜑐  𜎽 ha 𜎾 hal! 
 K 	|𜏌	|𜐩	|𜑳	|𜐺	|𜑤	|𜐳 𜐲 𜐵 𜐶 Kappa : 
 P	|𜎯	|𜑾 𜑿	|𜑹	|𜒔	|𜎩	|𜐻 𜎮 𜐣 pi₁/•ᵠi:=wi 𜐧
@@ -96,7 +106,7 @@ Z 	|𜑅?	|𜏥	|𜎄	|𜑇	|𜐇𜐎|𜒣
 
 This table is still partially tentative and forced into our limited knowledge and cultural phonetic prejudice, that is: some reconstructed sounds are best approximations to our own system, while possibley fundamentally different. Fortunately chinese like tɕʰ… clusters seem to be absent.
 
-Elamite Syllabary in modern form
+Elamite (alpha-)syllabary in modern form
 5*12	|A	  |E I₂	  |I	  |O Ů U₁ |U U₂
 --------|-----|-------|-------|-------|-------|------
 ø 	𜎀 	|𜎼	 a|𜑁	 e|𜐅 	 i|𜎌	 o|𜎆 	 u|
@@ -113,20 +123,38 @@ r 	𜏳	|𜏊	ra|𜒋	re|𜏵		ri|𜎢	ro|𜏞	ru|
 s 	𜑭	|𜒚	sa|𜑶	se|𜐰	si|𜎒	so|𜏼	 	su|
 š 	𜎗	|𜎊 	ša|𜑷	še|𜑰	šr|𜓘	šo|𜓗	šu|𜑐 iš/ich
 t 	𜎅	|𜏂	ta|𜑟𜑠	te|𜏧	ti|𜏏	to|𜏝	tu|
-v 	𜎁 	|𜎼	va|𜑁	ve|𜐅 	vi|𜎌	vo|𜎆 	vu|
-w 	𜎆	|𜐟	wa|𜏡	we|𜐣	wi|𜏡	wo|𜎆	 	wu|
+vᵠ 	𜎁 	|𜎼	va|𜑁	ve|𜐅 	vi|𜎌	vo|𜒓? 	vu|
+w 	𜎆	|𜐟	wa|𜏡	we|𜐣	wi|𜏡	wo|𜒙• 	wu|
 z 	𜒣	|𜏥	za|𜐇	ze|𜐎	ci|𜎄 	zo|𜑇	zu|
 
 
 Numbers in Elamite are unknown. Candidates: 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍
 The Syllabary itself uses very Mesopotamian numbers though: 5 vowels * 12 consonants = 60 syllables the proven basis of Proto-Elamite number tablets. Speculation: The external 5 'heavenly' vowels and 12 alphabetic signs may correspond to the 5 planets and 12 months/zodiacs/gods. Sun and Moon dont fit in this schema exept for the extra 'zero' whole. 0≈ø≈𓇳
 
-Even though Moon and God are similar words
- moon 	𒈾𒀊𒅕;𒈾𒎕;	na-ap-ir; na-pir; 
-𓇳
+Counting sheep UDU. IDIM .MES 𒇻𒅂𒈨𒌍  Widder = "planets" ( Akkadian bibbu ≈ 𒅂 )
+
+3  𒀯 "Three Stars Each" per zodiac relevance?
+5  [[planets]]
+6  work days (modern concept), important multiplier in Sexagesimal system!
+7  celestial bodies (planets, sun and moon)
+10  Decans (36 decans)
+12  dozen consonants (times two via ligature??)
+12  zodiacs 𒀯 star groups (3*4) not attested until 1000BC **
+12  year orbit of Jupiter along the ecliptic, used to define Babylonian zodiacs
+13  cursed number (mixing 12 consonants with holy vocal row)
+36  Egyptian decans form a year ( 6*6 / 3*12 / 3*10+6 )
+60  A bi-monthly period of 60 days (six decans) constitutes a half-[[season]] ( minutes in hour )
+100  𓅱 𓏲 10 decans, significance? counting 𓅱 Animals and Slaves.
+360 Six half-seasons + 5 gods constitute a year ( seconds in hour )
+
+** Sumerian or an Elamite(!) origin for these Babylonian constellations was proposed
+
+The best evidence for early Mesopotamian constellations and star names still remains with texts dated to the 2nd-millennium BCE (circa 1800 BCE). There is no evidence of any established system of any of astral omens or astronomy in the Sumerian sources. There are no cuneiform texts from the 3rd-millennium BCE containing records of astronomical observations. However, the eminent assyriologist Hermann Hunger ("The Cultic Calendars of the Ancient Near East." in The Journal of the American Oriental Society, October-December, 1996) states: "While there is no doubt that the sky was observed in Sumerian times for the purpose of omens and probably also in connection with cultic actions, this is not astronomy, which involves measuring and computing." Systematic astronomical observations are not indicated as being part of Sumerian tradition. Their cosmology contains mythic elements. The extent to which Sumerian myths related to astronomical objects i.e., planets, remains uncertain.
+
+# Moon God
 
 𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite! 
-𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾𒎕    napir "moon" / "god"  𒀭𒌗  𓇺
+𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾 𒎕    napir "moon" / "god"  𒀭𒌗  𓇺
 𓎟 ≈ 𓇳  @ 𜎂𜎯𜏳𜒋𜎊         Napirriša "Great God" 𒀭𒌓
 𓋞 ≈ ☿  𒀭𒀝 Nabû "Mercury"  •Ñabu ≈ •Ǧabu : ?
 𓇼 ≈ ☿  𓋴 𓃀 𓎼 𓅱 "Mercury" ≈ 𓋴 𓃀 𓇼 𓏤 "star"
@@ -159,7 +187,7 @@ cuneiform series 𒄰 <> ?
 
 𜑾𜑟𜐲 𜎂𜎳𜐾𜒇𜑟 patek Nahhunte "shephard Nahunte" •Napᶥrunte
 
-𜎽𜐪𜐲 𜎯𜐪𜏌𜏵𜐲 hanek pinekirik "beloved of Pinekir"
+𜎽𜐪𜐲 𜎯𜐪𜏌𜏵𜐲 hanek pinekirik "beloved of Pinekir" = [[Venus]]
 
 𜎂𜎯 Napi nabu Neptun association through double water 𜎂𜎯  <> 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) | 
 
@@ -394,7 +422,7 @@ H 𜎴 𜎳 𜎲 𜎯 P
 𜐩 ka 𜎺 𜎻 ≈ 𓂓 ka 𜎵 in Harappa
 𜓢  
 𜏳 𜏴 𜏵 𜏶 𜏷 𜏸 𜏻 𜏽 𜏹 𜏺 𜏃 𜏼 𜓓 𜐰 𜒑 𜒦 𜓔  
-𜎋 𜎌 𜎍 𐘽 ≠ 𜎏 𜎒 ≠ 𜎐 𜎑 𜎎 ≠ 𜎊 |𜒝 |𜎓?  
+𜎋 𜎌 𜎍 𐘽 ≠ 𜎏 𜎒 ≠ 𜎐 𜎑 𜎎 ≠ 𜎊 |𜒝 |𜎓 thalas/ter 𓇾 ? (hapax)
 𜓙 𜏌 𜏍 𜏎 𜏐  
 𜒋 ≠ 𜓕 ?  
 𜎺 ≠ 𜐧 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  
@@ -474,16 +502,17 @@ L 𜎇 ⇔ 𜎢 R 𜎇 la 𜎢 ro 𒊑 RI ⇔ 𔖱 𔖲 𔖭
 
 # A E I O U
 𜐅  I 𜐂 𜐃 𜐅 Il 𓎟 all 𒀭 AN Inri Herr Lord 𒀭 𓎟 Al < 𓎡 𜐄 Keil?  
-𜎼  O A •HA ech Har ḪI |[[𒄭]] ḪAR [[𒄯]] < [[Kur]] 𐀃 o  
-𜎌  O eau 𜎔 𜎕 𜎖 𜎋 𜎍 𐘽 𐀸 we 𓈘 𓈐 via way water(3) weg 𐘵 O  
+𜎼  O ᵛA 𐩰 fe 𜎼 < 𓊪 p 𜎼 •φa 𜏠𜏡 φe in [[father]]  
+𜎼  O ᵛA •HA ech Har ḪI |[[𒄭]] ḪAR [[𒄯]] < [[Kur]] 𐀃 o  𜎼 < 𓊪 in Vater < Pater 𜎼 ≈ α
+𜎌  Oᵇ eau 𜎔 𜎕 𜎖 𜎋 𜎍 𐘽 𐀸 we 𓈘 𓈐 via way water(3) weg 𐘵 O ob vs hebb 
 𜎆 	I Ü vow via Я R rue bi(2)  
-𜑁	E  𐠁 E	𐠂 I	𐠀 A	 𜑁 •heˡ 𜐾 hu₂  
+𜑁	E  𐠁 E	𐠂 I	𐠀 A	 𜑁 •he 𜐾 hu₂ half
+𜑁 𜑂 𜑀 one cluster according to Desset <> 𜑀 •HE <> 𜐾 HU
 
 # indentified cluste confusio continuum
 I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 𜒣  
 
-#Ḫ  	𜑯	𜎺	𜏇	𜐾	𜑀	𜑐
-
+# Ḫ  	𜑯	𜎺	𜏇	𜐾	𜑀	𜑐
 𜑯 hi 𜑫 he Helio halo < Solar 𜑭 ☼  
 𜑯 hi 𜑫 he heptá ἑπτά < Sept 7  
 𜑫 hi 𒄭 ḪI 𒄭𒆪𒌒𒋫𒀪 ḫikuptaḫ Egypt  
@@ -492,7 +521,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎽 𜎿 ha (𜏀 𜏁 la ) ha ḪUR [[𒄯]] 𔓟 ḫá Heugarbe ?	
 𜎾 hal 𒄬 ḪAL 𒄬 half <> [[demi]] medes ! vs 𜐾
 𜏠 𜏡 𜏢 𜏣 HAL vs 𜏤 𜏥 za vs 𜏟 
-𜐾 𜑀 huʳ 𜏖 hour glass 𜐽 𜑁 Eˡ •hel Hälfte  
+𜐾 𜑀 huʳ 𜏖 hour glass 𜐽 𜑁 𜑂 𜑀 Eˡ •hel Hälfte  
 𜐾 𜑀 hu₂ 𜏇 ho 𔓷 hal half ⇔ 𜑁 Eˡ  
 𜎺 he 𔕙 huʳ 𔕙 𜑐  
 𜑐 H 𜑖 𓇯 heaven 𔗓𔗒 hi Himmel  
@@ -501,7 +530,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑐 H 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𔗥 zu  
 𜎴 𜎳 𜎲 H Hundred 100? X 10*10 ⚠️ H! 𓏴 halt? whole?	 
 
-#Q	𜏌	𜐩	𜑳	𜐺	𜑤	𜐳	
+# K Q 	𜏌	𜐩	𜑳	𜐺	𜑤	𜐳	
 # city special
 𜐺 gu gug2 @ [[Proto-Cuneiform]] 国 국 guk 
 𜏌 𜏍 𜏎 ki ≈ 𒆠 ki (ek 1)  𓊖  
@@ -529,6 +558,9 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜐺 口 kou [[KUR]] karo court square ⇔ Korb  
 𜑤 𓐍 kreis gray circle 𓊖 [kur](kur) 𜑤 𜑦 @west 𜑥 𜑨 @east 𜑧?  
 𜐳 𜐼 क c q k  
+𜐳 𜐴 𜒕 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum vs 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 P peculiar 
+
+
 
 # W V ⇔ B P
 𜎆 𒌋 𓇋 f 𓆑 vij vipe ver 𜎆 ⇔ R 𜎢 𜎣  
@@ -554,7 +586,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑹 part 𔗬 wa  𜑹⇔B bump button  vs 𔓷 heil  
 𜐻 part ⇔  
 𜒔 𓉺 𜑙 𜑜 𜑚 𜓒 pu₂ po py pillar pipe [[𓉥]] 𓊁 palace  
-𜒔 𜒕 𜒖 𜒗 𜐸 𜐹  
+𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 peculiar : 𜐳 𜐴 𜒕 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum !  
 𜑜 ≈ 𔑈 pi in Luwian cursive  
 𜎮 pap [[𒉽]]  
 𜎩 pap [[𒉽]] 𓋴 𓃀 𓇼 𓏤 ϣⲟⲡ šop  
@@ -586,14 +618,11 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎅 me OLD READING man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES (vs 𜎅 t³ 𓏛 𓏥  )
 
 # N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇
-
 𜎂 𜎃 𜔄 na ( neu new : zahn 𜎄 ! )
 𜎂 二 ni 𐦊 𓈖 nau proven by indus (𜙖 𜎂𒈾𜎂 two sides of river surrounding fish vs 𜎌 !) 𓂜 𒉡 𐊾  carian letter ND  
 𜎂 𐘅 NA 𐘗 NE  
-
-
-
 𜎠 𜎜 𔒴 nu 𐀛 ni 𐘝 NI νικύλεον [[𐀛]] @ Aegean ⇔ 𔕳 •nephew •nation 𔐊 •nous ⇔ 𔕞 𔕱 mace ⇔ 𔔭  
+𜎜 ≈ 𔒴 ≈ 𐊵 N @ Carian ≠ ψ Ψ [[9]]
 𜑊 𜑋 𜑌 ni @ west ≈ 𜑍 𜑎 ni @ east
 𜑊 𜑌 ⋍ 𓏠 𓈖 ni # numbers  
 𜑊 𜑋 𜑌 𜑍 𜑎 ni naós ⇔ 𐀝 nu 𐘯 NU  
@@ -604,7 +633,6 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜐪 Nagar 𜐬 𜐫 𒈾 ⇔ 𜐩 Gar  
 𜒇 Nagar? 𜒇 𜓠 𜒄 𜒊 𜒆 𜒅 𜒉 𜒂 𜒃 𜒁 𜒈 ⇔ 𜐪  
 𜒉 Nagar? ⇔ 𜏔 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜒅  
-
 𜒇 ⇔ 𒀭𒂗 EN … 𒈾  
 
 𔖿 nu₂ ⇔  
@@ -682,6 +710,8 @@ SAL4	 𒋡
 𒂞 ŠEŠ4  Susa  
 𒂞 EREN Iran Elam  
 
+𜏝 tu 𒄰 TU₇ ζω •ƫu Topf zop [soup](sirup)
+
 
 # CZ	𜏥	𜎄	𜑇	𜐈	𜒣
 𜐂 𓎡 C < K  
@@ -694,6 +724,7 @@ SAL4	 𒋡
 
 𜎄 zwo zwei two 2 𐎕 Zain 𐎇 CETA 𒈫 Sade [[𒍝]] ZA 2 Zahnreihen  
 𜑇 stone 𓊌 chert Quartz 𓈙 shat 'SCH' dash таш 𜑅 𜑆 𜑇 𜑈 𜑉  
+𜑇 𜑅 𐩯 samekh vs 𓎛 vs 𐩯 𜔀 vs 𐩯 𜏢 𜏀 𜏻 𜏸
 
 𐎕 zum  <> 𒌉 dumu
 
@@ -1174,22 +1205,27 @@ v 	𜎁 	|𜎼	va|𜑁	ve|𜐅 	vi|𜎌	vo|𜎆 	vu|
 w 	𜎆	|𜐟	wa|𜎆		we|𜎆		vi|𜏡	wo|𜎆	 	wu|
 z 	𜒣	|𜏥	za|𜐇	ze|𜐎	ci|𜎄 	zo|𜑇	zu|
 
+
 # Linear-Elamite Syllabary
 x	|I	|A	|Oů	|U	|EЯ |𜎇 ø ʿ
 ----|---|---|---|---|---|-----
 Vʷ 	|𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎆  
-Wᵇ	|?	|𜐟	|𜏡	|𜎆	|𜎇?	|𜎆  
-T 	|𜏧𜏨	|𜏂	|𜏏	|𜏝	|𜑠	|𜎅  
-S	|𜐰	|𜒚	|𜎏	|𜏼	|𜑶?	|𜑭  
+S	|𜐰	|𜒚	|𜎏	|𜏼	|𜐐	|𜑭  
+T 	|𜏧𜏨	|𜏂	|𜏏	|𜏝	|𜑠	|𜎅  tetra!
 Š 	|𜑰	|𜎊	|𜓘	|𜓗	|𜑷	|𜎗  𜑐!
 Hˢ	|𜑯	|𜎽	|𜏇	|𜐾	|𜎺	|𜑐  𜎽 ha 𜎾 hal! 
 K 	|𜏌	|𜐩	|𜑳	|𜐺	|𜑤	|𜐳 𜐲 𜐵 𜐶 Kappa : 
-P	|𜎯	|𜑾 𜑿	|𜑹	|𜒔	|𜎩	|𜐻 𜎮 𜐣 pi₁ 
+P	|𜎯	|𜑾 𜑿	|𜑹	|𜒔	|𜎩	|𜐻 (𜎮 hapax ) 𜐣 pi₁ 
 M	|𜓚	|𜏠	|𜎎	|𜎷	|𜎥	|𜏩 𜏔 
 N	|𜑊𜑎	|𜎂	|𜎝	|𜎜	|𜐪	|𜒉 𜒇   𜑽
 L	|𜐕	|𜎇	|𜏻	|𜏿	|𜎫	|𜓟  
 R	|𜒋	|𜏊	|𜎢	|𜏞	|𜏵	|𜏳  
+Wᵇ	|𜐣	|𜐟	|𜏡	|𜎆	|𜎇?	|𜎆  poly?
 Z 	|𜐎	|𜏥	|𜎄	|𜑇	|𜐇	|𜒣  
+
+Direct association with numbers, though almost guaranteed through 6*12=60 scheme, is uncertain, or impossible.
+Likely separate pattern, since any sequence 𜎇 𜎆 𜑭 𜎅 three tetra is in conflict with inner signs 𜐐 𜏧 …
+
 
 Syn & Sum
 
@@ -1213,3 +1249,14 @@ The value me for is additionally confirmed by the fact that both the cuneiform E
 𐦊 ⋍ [[𒐏]] NIMIN  
 𐦊 ≈ 𓋞 ♒︎ [[Nabu]] 𒀭𒀝  
 𐦊 nauti 𐊾 ND carian letter
+
+
+piṭātu
+Use of pí, Egyptian archers
+
+The archers were part of the Egyptian army, and often requested by the Canaanite vassal city-states, when writing to the Pharaoh in the Amarna letters. They were named the pitati, Akkadian language "piṭātu",[6] "troops of soldiers", and spelled in a variety of ways, often starting with the bi sign as pí.
+
+A partial listing of spellings of "ERIM.MEŠ-pitati", by Amarna letter: 
+
+𓊪 𓏏 𓊪 𓏏 𓀜 | trample (enemies) | piétiner √pod ƥotƥot 2-feet defeat / kaputt +++
+𓊪 𓏏 𓊪 𓏏 𓂻 | tread (roads), trample (enemies) | √pod piétiner (kaput) +++

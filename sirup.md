@@ -1,5 +1,16 @@
 š-r-b < √gär ≠ gerb?
 
+š-r-b < z-r-p > t-r-p
+
+𒄰 ≈ 𒄭𒁁 ŠAR.BAᵈ ≈ şorba "soup"
+
+𒄰 TU₇ 𜏝 tu ζω •ƫu
+𒄰 TU₇ Topf (Hohlmaß) "soup" 
+𒄰 TU₇ •Turpa > чорпа čorpa soup
+𒄰 TU₇ זופּ zup zuppa /tsuppa/ •zurpa /tsrpa/ <> streba
+𒄰 TU₇ ζωμός zōmós δωμός dōmós
+𒄰 TU₇ 汤 tāng <> Trank
+
 𓋴 𓅨 𓂋 | drink | absorb ش ر ب š-r-b !  
 𓋴 𓅨 𓂋 | drink | säufer(n)  
 

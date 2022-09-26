@@ -6,6 +6,10 @@
 [[𓃝]] bock  
 [[𓄇]] panther  
 
+𓃀 _? 𓅣  Venus /Ba'ah/ later form [[Ba]] ???
+𓃀 𓈖 𓅣 Venus ≈ [[phoenix]]
+
+
 𐌱𐌰 Gothic pre- and -suffix for [[be]] (do)  
 
 

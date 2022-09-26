@@ -13,10 +13,13 @@
 
 𓋴𓈙𓊪𓇳 سپید sapêd/saphir  
 
+𓊪 𓊃 𓈙 𓏴 𓏛 𓏥 | division | piece بخش baxš@Pers բաժանո bažan 부서 buseo podział разде́л < part𓏴 ! +++
+𓊪 𓊃 𓈙 𓏴 𓏛 𓏥 𓈖 𓎼 𓂋 𓎛 𓇰 | midnight | pasša-nighter
+𓊪 𓊃 𓂧 𓇶 | shine | φάος pháos / φᾰέθω phaéthō <> photo / phosphor
 
 
 
-# light  
+# light
 luna Old Latin losna, Proto-Italic *louksnā, PIE *lówksneh₂  *lewk- light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
 лѹна luna Old Church Slavonic  
 σελήνη selḗnē סַהַר sáhar.luna vs סַהַר sáhar.mḗnē μήνη ⇔ nin [[𒊩]] [[η]] EN.ZU 𒀭𒂗𒍪  

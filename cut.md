@@ -1,5 +1,7 @@
 ## CUT ⇔ [[CHOP]] ϣⲱⲡ
 
+[[𒃰]] GAD [[cut]] coat Kleid 𓋮 𓋳 garment  
+
 𓌪 ⋍ [[𓌫]] 𓌨 katá <> 󴜧 󴜨 󴜩 󴜪 󴜫 󴜬 󴜭 cut, knife, grind
 
 𓌪 𓋴 @ 󴙮 󴙯 󴙰 󴙱 󴙲 󴙳 󴙴 󴙵 󴙩 󴙪 󴙫 󴙭 󴙬 Schnitt *snidiz PIE *sneyt- (“to cut”)

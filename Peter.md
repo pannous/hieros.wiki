@@ -13,6 +13,7 @@ Petrus = St. Peter
 𓊪 𓏏 𓂋 𓇋 𓁻   see, behold, look  1. √photor pozoro вот vidět pochopit podívat  
 
 
+𓊪 𓏤 𓅱 𓊖 | (pl.) gods of Pe | ?
 
 # [[𓅷]] der Puter π[[𓅂]]
 

@@ -21,6 +21,19 @@
 [[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]] ע  
 [[𓂤]] ?  
 
+# M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :
+
+𓂝 arm 𐌰𐍂𐌼𐍃 aṃs अस
+
+𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
+𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
+
+𒄠𒈠𒌅 	am-ma-tu /ammatu/  arm, forearm ⇔ armature 𒄠 manu  
+
+𓂠 𓏏 𓁐   [[mother]]  
+
+# B forms
+
 𔐡 #BRACHIO arm  
 
 𔑁𔑂𔑃𔑄𔐺  
@@ -37,6 +50,8 @@
 
 
 [[𓂢]] [[𒌋]] and 𓎛 𓈖 𓂝 hand & 𒄿𒁺 	i-du ⇔ 𒌋𒌅  ᵍu-tu span  
+
+# C/G/K forms
 
 𓎼 𓃀 𓅡 | arm | ϫⲫⲟⲓ arm, leg (of beast)  
 𓎼 𓃀 𓅡 | arm | 𒆏 GÚB GAB₂ gobᵒˢ > ϣⲱⲃϣ šōbš  

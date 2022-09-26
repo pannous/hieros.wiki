@@ -8,6 +8,8 @@ see [[alpha]] [[cow]] [[taur]]
 𓂓 𓃒 | Ka-bull | kar gorūpa گاو guruv गोरूप gâv گا ga ցուլ cʿul bull  
 𒁍 bu  bull in  𒀠𒁍 	al-pu 	[[bull]] ox [[𓃓]]  
 
+𓄋 U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  
+
 𒁍 púʳ pull ⇔ [[pour]]  
 𒁍 púʳ par פר  bull in 𒀠𒁍  
 𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]  

@@ -1,3 +1,11 @@
+𓂠 ma… ≈ 𓂟 [[manu]] manual  
+
+𓂠 ⋍ 𓅓 M :  
+𓂠 𓏏 𓁐  [[mother]]  
+
+𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
+𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
+
 [[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿 amen = right !  
 
 𓇋 𓏠 𓈖 𓊿 | right(hand) | 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
@@ -7,13 +15,14 @@
 
 𐀖 mi 𔗷 𔗸 arm ~ 𓂟 manu
 
+𒄠𒈠𒌅 	am-ma-tu  arm, forearm ⇔ armature 𒄠 manu  
+𒄠𒈠𒌅 	ᵗam-ma-tu ⇔ IDUM [[𓂞]] [[𒁕]]  
+
 
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
 𓅓 __ ?  𒈠𒋾 	ma-ti 	when? what time?  
 
-𒄠𒈠𒌅 	am-ma-tu  arm, forearm ⇔ armature 𒄠 manu  
-𒄠𒈠𒌅 	ᵗam-ma-tu ⇔ IDUM [[𓂞]] [[𒁕]]  
 
 [[𓌡]] ⋍ mono… 𓅓 𓂝 𓅡 𓎆 𓎆 𓎆 𓌡
 

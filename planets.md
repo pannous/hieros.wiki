@@ -1,11 +1,62 @@
 [𓇼](𓇼)  
 
+𒀯 Stars and 𒀭𒋾 [[planets]] = cows and sheep
+In the religious text Nanna-Suen Hymn, cows are an allusion to the stars in the night sky.
+
+# Wiederkehrer
+𒇻𒁁𒈨𒌍 = 𒇻𒅂𒈨𒌍 ʷUDU…MES = Widder = "planets" ( Akkadian bibbu ≈ [[𒅂]] )
+
+# Planets anthology
+𓏾𓋹𓇼 "five living stars" in demotic, early Egyptian name unknown maybe  𓇋 𓏏 𓈖 𓅓 Atenem @ atmosphere
+
+𒀭♀ 𒀭𒈹 Venus
+𒀭☿ 𒀭𒀝 Mercury
+𒀭♂ 𒀭𒌋𒌋 𒀭𒉽 Mars
+𒀭♃ 𒀭𒂗𒆤 Jupiter 𒀭𒀫𒌓
+𒀭♄ 𒀭𒀭 Saturn Φαίνων Phainon
+𒀭𓇳 𒀭𒌓 Sun
+𒀭𓇹 𒀭𒌗 Moon
+
+𒀭 Aštar and Ištar venerated morning and evening star 
+
+# ♀ [[Venus]] universal cult
+𓃀 𓈖 𓅣 | Venus | 𜎯𜐪𜏌𜏵 Pinikir Phoenike "Venus" = ᵛInanna 𒀭𒈹  𒁉𒉈𒄀𒌷 pi2-ne-ki-ri2 Pinekiri 𒑙?
+
+# ♄ [[Saturn]]
+𓊃 𓎡 𓂋 𓊞 | Saturn | *Śachurn •Saturᵒⁿ Ši-Κρόνος Kronos Seker Shab•tai Sabturn
+𓋴 𓃀 𓇼 𓏤 | Star | Shabbathai The Star-Planet 天 vs 土星 [[reanalysis]]
+𜐧 𜐢 𜐟 | •Saturn | 𒀭𒀭 Φαίνων Phainon •*𜎗𜎩𜐻𜎝𜎂 𜐧 𜐢 𜐟 φi φa phaínō φαίνω "shine" "Shani" @ Hindu
+
+# [[Mars]] Μαχές
+𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Māhes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)
+𒉸 MUTʰ "Mars" in 𒅆𒉸 Ši-mut Šimut 𒋛𒈬𒌓𒋫 Šimutta 
+𜑰𜎐𜎅 Šimut  •Sir Martʰ 𒀭♂
+
+𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠 MUL.MAN.MA "strange star" <> [[Man]]
+≠
+𒀭☿ 𒀭𒀝 Mercury [[Nabu]] 
+
+# Mercury ≈ Spicary
+𒀯𓎼𓅱 MUL.GUR Mercury  ≈ SUB.GUR 𓇼𓎼𓅱 ≈ 𓋴 𓃀 𓎼 𓅱 "Mercury"
+
+𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite! 
+𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾𒎕    napir "moon" / "god"  𒀭𒌗  𓇺
+𓎟 ≈ 𓇳  @ 𜎂𜎯𜏳𜒋𜎊         Napirriša "Great God" 𒀭𒌓
+𓋞 ≈ ☿  𒀭𒀝 Nabûᵏ "Mercury"  •Ñabuᵏ ≈ •Ǧabuᵍ : ?
+𓇼 ≈ ☿  𓋴 𓃀 𓎼 𓅱 "Mercury" ≈ 𓋴 𓃀 𓇼 𓏤 "star"
+𓋴 𓃀 𓎼 𓅱 | Mercury | #sbg.w •Sabguʳ <> 𓋴 𓃀 𓇼 𓏤 star 𓎼 𓅱 gury <> Mercury
+
+
 https://oxfordre.com/view/10.1093/acrefore/9780190647926.001.0001/acrefore-9780190647926-e-61 !
 
 The two inner Planets are distinguished from the three outer Planets which are called ᵗhorus….
 
 𓃀 𓈖 𓅣 | Venus | ≈ [[phoenix]]
 𓃀 _ 𓅣 ?| Venus | Ba’ah 
+𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | God of War <> Mars 𓅃 𓈌 󳓒 
+𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)
+𓅃 𓈌 󳓒 | Mars | “Horus of the horizon”, also a relatively well attested god’s name outside of astronomy. 𓁳 Miysis
+𓅃 𓈌 󳓒 | Mars | the star of Miysis (“the fierce lion” God of War ) 󳖮 󳖯 󳖰 󳖱 󳖲 󳖴 󳖵 󳖶 󳖷 󳖸 󳖹 󳖺 󳖻 󳖼 󳖽 󳖾 ?
 𓋴 𓃀 𓎼 𓅱 | Mercury | #sbg.w Sabguʳ <> 𓋴 𓃀 𓇼 𓏤 star 𓎼 𓅱 gury <> Mercury
 𓋴 𓅱 𓎼 𓄿 | Mercury | #swgȝ "Schwanker" because of unsteady movement <> quicksilver
 𓊃 𓎡 𓂋 | Saturn | *Śachurn •Saturᵒⁿ (old 𓎡 Tasse )
@@ -15,18 +66,45 @@ The two inner Planets are distinguished from the three outer Planets which are c
 𓅃 𓎛 𓃀 𓅱 𓈇 𓈃 ? | Jupiter | “Horus who bounds the two lands” orthography became wild and unclear
 𓅃 𓇋 𓏏 𓏌 𓅱 𓏜 ?| Jupiter | unclear “Horus the mystery” or “Horus who illuminates the land(s)” …  ⲉⲣⲗⲁⲙⲡⲁⲥ
 𓅃 𓇋 𓏏 𓏌 𓇾 ? | Jupiter | unclear “Horus the mystery” or “Horus who illuminates the land(s)” …  ⲉⲣⲗⲁⲙⲡⲁⲥ
-𓅃 𓇋 𓏏 𓇾 𓇾 ? | Jupiter | tꜣwj-piter 𓇋 𓏏 𓏌 
+𓅃 𓇋 𓏏 𓇾 𓇾 ? | Jupiter | tꜣwj-piter 𓇋 𓏏 𓏌 <> Theo[[Peter]]
 𓅃 𓇋 𓏏 𓏌 𓇾 ? | Jupiter | 𓅂 tyw-piter <> 𓇋 𓏏 𓆑 father 𓊪 𓏏 𓇯
 𓅃 𓇋 𓏏 𓏌 𓇾 ? | Jupiter | <> 𓇾 Thor <> thursday
 𓅃 𓂧 𓈙 𓂋 𓏏 𓅟 󳓒 | Mars  | Horus the red one (i.e. Mars): 
-𓅃 𓈌 󳓒 | Mars | “Horus of the horizon”, also a relatively well attested god’s name outside of astronomy. 𓁳 Miysis
-𓅃 𓈌 󳓒 | Mars | the star of Miysis (“the fierce lion” God of War ) 󳖮 󳖯 󳖰 󳖱 󳖲 󳖴 󳖵 󳖶 󳖷 󳖸 󳖹 󳖺 󳖻 󳖼 󳖽 󳖾 ?
-𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | God of War <> Mars 𓅃 𓈌 󳓒 
-𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)
 
+𒀯 MUL < MAR ? Mercury ≠ Mars ≠  Marduk  𒀯 Murdock "Magician" 木星 mùxīng reanalysis
+
+
+# ♄ [[Saturn]]
+𓊃 𓎡 𓂋 | Saturn | *Śachurn •Saturᵒⁿ (old 𓎡 Tasse )
+𓊃 𓎡 𓂋 | Saturn | Ši-Κρόνος Kronos (see Šimut) 
+𓊃 𓎡 𓂋 𓊞 |  Seker | (/ˈsɛkər/; also spelled Sokar, and in Greek, Sokaris or Socharis)
+
+𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” 
+𜐧 𜐢 𜐟 | •Saturn | 𒀭𒀭 Φαίνων Phainon •*𜎗𜎩𜐻𜎝𜎂 𜐧 𜐢 𜐟 φi φa phaínō φαίνω "shine" "Shani" @ Hindu
+𒀭𒀭 ≈ 𒀭𒌓 | Saturn? | "Shamash is the planet Saturn" The Sun-Planet
+𓋴 𓃀 𓇼 𓏤 | Star | Shabbathai The Star-Planet 天 vs 土星 [[reanalysis]]
+
+# Jupiter
+
+𒀭𒂗𒆤 ⋍ ᵈ𒉺𒋼𒋛 ᵈPatesi ≈ deopater Jupiter see [[𒂗]] [[𒆤]]? 𒀭𒂗𒆤 ᵈen-lil₂  𒀭 𒂗 𒆤 Enlil
+
+Jupiter is Zeus Ζεύς Dias Δίας [[Peter]].
+To the Babylonians, this planet represented their god 𒀭𒀫𒌓 Marduk, chief of their pantheon from the Hammurabi period.
+They used Jupiter's roughly 12-year orbit along the ecliptic to define the constellations of their zodiac.
+
+# Lost or disputed traces
+
+𒀭𒀭 ᵈANU Deon "God" personification of the sky, king and father of the gods, originally just 𒀭 AN/Dingir <> 
+
+𓊪 𓏏 𓇯 𓀭 Ptah "Sky" [[Peter]] weather god and Jupiter planet may sometimes be conflated, sometimes treated disjunctly.
+
+Jabru was a god who according to Mesopotamian god lists was worshiped in Elam. 
+However, he is not attested in any Elamite sources. 
 
 𓋴 𓃀 𓇼 𓏤 <> 𓃥 jackal 	sꜣb ?
 
+
+# Outer and inner planets
 Overall, all three outer planets are linked to different forms of the falcon-headed god Horus, especially connected with royalty. Venus is linked with his father Osiris, and Mercury with Seth, the brother, enemy, and killer of Osiris, who killed him. Given also that the Sun and Moon are masculine in Egyptian conception, this means that the moving celestial bodies are conceived exclusively as male entities in Ancient Egypt, quite in contrast to many other ancient cultures.
 
 The epithets of the planets do not contain anything that gives essential and permanent characteristics for any single planet; they would be possible for any of them at certain times. Rather, they are indications of actual stages at specific moments. For reasons which cannot exactly be explained, such a depiction with ephemeral captions became codified as the classical sky image in Egypt for a very long time.
@@ -84,4 +162,10 @@ See horoscope <> hours <> decans
 𓅌 𓅎 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 #Sep in 𓈵 Sep-d (Sopdu)
 
 󳱡 󳱢 󳱣 󳱤 󳱥 󳱦 󳱧 󳱨 󳱩 󳱪 󳱫 󳱬 󳱭 󳱮 󳱯 󳱰 󳱱 󳱲 󳱳 󳱴 󳱵 󳱶 󳱷 󳱸 󳱹 󳱺 󳱻 󳱼 󳱽 󳱾 󳱿 󳲀 󳲁 󳲂 󳲃 󳲄 󳲅 󳲆 󳲇 󳲈 󳲉 󳲊 󳲋 󳲌 󳲍 󳲎 󳲏 󳲐 󳲑 󳲒 󳲓 󳲔 󳲕 󳲖 󳲗 󳲘 󳲙 󳲚 󳲛 󳲜 󳲝 󳲞 󳲟 󳲠 󳲡 󳲢 󳲣 󳲤 󳲥 󳲦 󳲧 󳲨 󳲩 󳲪 󳲫 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 󳲸 󳲹 󳲺 󳲻 󳲼 󳲽 󳲾 
+
+
+
+In cuneiform writing, the Sumerian and Akkadian names of the Moongod, Nanna/Sin, are attested since ca. 2500 bce. 
+
+The most common Akkadian names of the five planets, Šiḫṭu (Mercury), Dilbat (Venus), Ṣalbatānu (Mars), White Star (Jupiter), and Kayyāmānu (Saturn), are attested first in 1800–1000 bce. 
 

@@ -2,6 +2,10 @@
 
 [[Mother]] [[Nature]] 𓈖𓏏𓂋𓏯𓅐  ⲛⲟϣⲉⲣ = vulture ⇔ nurture vs male 'nTr' [𓊹](𓊹) andro(medar)  
 
+𒈹 MUŠ [[Mother]] Maria [[Venus]] ᵛInanna < Susanna :  
+𒈹 MUŠ Ma'Ishtar Mistress  
+
+
 𓅐 𓏏 𓁐   mother|Mut.IA ⲙⲁⲥ ⲙⲁⲩ magt  
 𓅐 𓏏 𓁐   mother [[nature]] (vulture)  
 𓄟 𓋴 𓏏 𓁒  maestra / mesther / mother mistress  (Marista?) ⲙⲁⲥ  

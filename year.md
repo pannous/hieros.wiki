@@ -1,8 +1,9 @@
-𓆵 𓆶 𓆴 𓆳  
+𓆵 𓆶 𓆴 𓆳 󴌴 year 
 [[𒌓]]
 [[𓆳]] annus 𒀭𒌓 AN.UTU 𔕺 ★uššaʳ ⋍ 𓋴 ⋍ 𓆳 ⋍ ussis@Luwian wīz@Hittite ⇔ Isis?  cuneiform  
 [[𓆳]] anno 𒀭𒌓 AN aŋŋanɪ 年 nián ein.jahr a-[[new]](year) ( 年 nián ~ 牛 niu oxen-count)  
 [[𓆶]] 𒉿𒂖;𒁁𒌌	pi-el; be-ul	𓆶 piel beul bloaz ball = prom •prompe ⲣⲟⲙⲡⲉ во@Perm pai@Malay ປີ pī@Thai  
+[[𓆶]] 𒉿𒂖 piel <> 𒎕 pir 𒈾𒎕 in 𒈾𒀊𒅕 napir 𜎂𜎯𜏳𜒋𜎊 [[nabu]] 𓇹/𓇳
 [[𓆶]] பகல் pagal=day/time 󴃢
 [[𓆳]] ja [[[𓆵]] Jahr year < tjahri տարի tɑɾi [[𓆴]] [𓆵]] ⇔ [[turn]]  
 [[𓆵]] ⲣⲟⲙⲡⲓ ⋍ 𓇳 [[Ra]]'[[ambi]] 𓇋𓆵𓇳 #rnpt ⲣⲟⲙⲡⲉ  ⲗⲁⲙⲡⲓ (Fayyumic) ⇔ lampion  

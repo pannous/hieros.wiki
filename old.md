@@ -2,9 +2,12 @@
 
 𓈖𓐍𓐍 | old | ngũru √kũrũ kulukulu @ Bantu  
 
-# [[pre]] [[fore]]
+# [[pre]] [[fore]] bad
 𓅬𓅭𓅱 pollo fowl pullus "Jungen" young-ones <> 𓄿 𓊪 𓂧 𓅬
-𒁍 púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
+[[𒁍]] púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
+[[𒁁]] bad badr /bař/ pareo paleo "old"
+
+𒋾 til₃ "old" ≈ paleo 𒁁 "bad"
 
 𒆷𒁀𒊒 | old |     la-ba-ru | l'बूढ़ा būṛhā বুঢ়া burha বুঢ়ী burhi պառավ paṙav пересь peresʹ пир پیر pir pîr پیر phuro !  
 𒆷𒁀𒊒 | old |     la-ba-ru | l'𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 fairneis fairness 古い ふるい furui वृद्ध vṛddha  
