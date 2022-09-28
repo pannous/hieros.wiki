@@ -1,4 +1,4 @@
-[𓍶](𓍶) Ω  ω  
+[𓍶](𓍶) Š𐤏mnega 𓍲 𓈖 𓏌 𓍶 > Omega Ω ω  
 
 together with [[ankh]] and the crescent moon + [[venus]] one of the main religious [[symbols]] of [[PIE]]  
 

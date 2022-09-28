@@ -3,6 +3,7 @@
 [[𓐛]] #im mǣre mere (border, part) 
 [[𓐙]]	#mAa  
 [[𓆎]]	 #km  
+[[𓄱]] [[𓄰]] 𓍕 mamma @ mammal [[mast]] vs 𓌢 𓄥 [[com]] sym syn
 [[𓌳]] sigma [𓌜](𓌜) scimitar sickle  [[𓌴]]  [[𓌷]] •schema حكم ḥukum  
 [[𓁹]]
 [[𒈱]] 𒋞 MURGU ⇔ मार्ग mārga (road) [march] δρόμος drómos ⇔ Meer?  

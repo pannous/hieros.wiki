@@ -32,6 +32,27 @@ GUNU like ligature in other systems:
 𔖲𔖻  𔕺:𔕿 𔖢:𔗖 𔑦:𔑧 𔓷:𔗑 𔕷:𔕹 𔔠:𔔟:𔔞  
 𔖻 mi => 𔔥 目 [[ma]]- Maschen "scale"  
 
+GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gardiner]] list (needs [[font]])
+󳴧 󳴨 󳴪 
+󳲌 󳲐 󳲞 󳲟 󳲠 󳲜 󳴩 󳴨 <> 󳲢 󳲋 󳲛 󳲚 𓍱 sh •ǧunu 𓈙 𓊌 gneiss
+󳼇 󳼂 󳼃 󳼄 󳼅 󳼆 󴄡 󴄣 sh.nu 𓈖 ≈ •ǧunu
+󴃃 󴃄 󴃅 󴃆
+󴃉 󴃊 󴃋 󴄢 󴃌 
+󴃍 󴃎 
+󴂦 󴂧 
+󴈘 󴈚
+wind
+𓊡 ⋍ [[𒆤]]  
+󴎯 󴎰 󴎱 󴎲 󴎳 󴎴 󴎵 󴎶 󴎷 󴎸 󴎹 󴎺
+
+󳽟 󳽠 in continuum :
+𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 
+𓊪 ≈ 𓎺 󳽛 ≈ 󳽜 󳽝  
+𓊪 ≈ 󳽟 󳽠 󳽡 ≈ 󳽢 •ǧumun 󳽞
+󳽚 󳽛 󳽣 
+
+
+
 𒑏 𒑐 𒑑 𒑓  
 
 # Semantic significance ?

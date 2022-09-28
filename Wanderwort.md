@@ -25,9 +25,9 @@ By far the best examples in the history of syllabic writing are:
 The surface features Kreuz and Kreis ([[cross]] and [[circle]]) or Kreuz and Karos (cross and squares) only reveal the underlying wanderword(s) to ones familiar with the script: In at least three instances of remote regions Egypt, Elam, Sumer, Indus and Anatolia these signs mean "city" or country. See [[KAR]] for exhaustive discussion.
 
 
-One "wandersyllable" PA… is connected to a kind of wanderwort which has only one Wandersigns representative:
+One "wandersyllable" PA… is connected to a kind of wanderwort which has only one Wandersign representative:
 
-[[𓃀]][[𓂾]] pod/Bein pair ( unless [[𒉺]] = 𐀞 ≈ 𐎔 ≈ 𒋰 was understood as 𓃀 in some cirles )
+[[𓃀]][[𓂾]] pod/Bein pair ( unless [[𒉺]] = 𐘂 = 𐀞 ≈ 𐎔 ≈ 𒋰 was understood as 𓃀𓃀 in some cirles )
 
 cognate|language  
 --|--  

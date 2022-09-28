@@ -115,6 +115,11 @@ see [[𒁍]]
 𒉺𒌅 	pa-tu border √part  
 𒉺𒌅 	border, edge, rim  
 
-
 𒉿𒌅𒊭𒉿 	pe-tu ša pi “open the mouth”  
 𒉿𒌅𒊭𒉿 	to talk ⇔ parle:speak  
+
+# peculiar [[cut]]
+𒀜𒌅	at-tu  to dig 	< 𓄞 𓂧 𓀜, 𓆷 𓂧 𓂡, 𓆷 𓄿 𓂧 𓁃 , 𓆷 𓄿 𓂧 𓂡 
+1. 𒁁𒁕𒀀𒄿 páddāi 파다 pada => [[part]] <> Spaten 
+2. ᶴattu < 𓆷 𓄿 𓂧 𓂡  < 𓄞 𓂧 𓀜  < ขุด khùt cut  
+3. đào တူး tu   conflicting variants resolved with ø

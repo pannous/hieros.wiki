@@ -1,6 +1,17 @@
 𓊪 𒇥 PÚ pool "source"  
 𓊪 𑀩 b @ Brahmi vs π 𑀪 𓉐 bh
 
+𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )
+𓊪 ≈ 𓈟 Brunn 
+𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋 
+𓊪 ≈ 𓐦 pair
+𓊪 ≈ 𓏡 bottle
+𓊪 ≈ 𓏑 bake- ?
+𓊪 ≈ 𓍏 𓍐 pounce beat ?
+𓊪 ≈ ph ≈ [[𓇦]]	flax	
+
+𓊪 @ [[𓐠]] [[SP]]
+
 𓃀 𒉺 [[𓊪]] [[𔕷]] [[𓃀]] ⇔ [[𒁁]] BÀD  
 
 π ⋍ Ⲡ ⲡ ⋍ 𓊪 𓅮 𓄿 ⋍ 𓃀 𓍢 𓇩  
