@@ -42,6 +42,9 @@ see [[KUR]]
 # derived :
 𔔓 kī₄ 𜑳 KŪ [[court]]  
 
+𐂓 KAPO 𐀏𐀡 ka-po καρπός karpós 𒄒 kib ⇔ 𓂧 𓄿 𓃀 •cheirbe "grape" < darb Traube "fruit"
+𐂔 ?
+
 𜎂𓊖𜎂 ≈ [[Nagar]] 𒈾 ≈ [[𒆠]] @ Indus  
 
 

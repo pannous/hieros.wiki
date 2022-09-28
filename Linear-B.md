@@ -1,4 +1,4 @@
-IPA  
+Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Aegean.ttf) to see [[Anatolian]] and [[Linear-B]]/A documents.
 
 Mycenaean: 
 

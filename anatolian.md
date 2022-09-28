@@ -3,6 +3,8 @@
 https://luwianforum.blogspot.com/ 2011 dead
 http://web-corpora.net/LuwianCorpus/ semi dead but useful á-tà = do
 
+Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Aegean.ttf) to see [[Anatolian]] and [[Linear-B]]/A documents.
+
 𔗴 / 𔕱 := 𔕰 for simplicity! (𔗴:𔖤≠𔗔?)
 𔕱 ~ 𔒴 in styles
 𐘌 QA 𐀣 qa 𐀒 ko 𓄜 çor

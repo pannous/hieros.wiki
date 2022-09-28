@@ -1,3 +1,5 @@
+Standard reduced Gardiner unicode sign list versus [complete list](gardiner-all)
+
 |GA|G|shows|short|english|see |  
 |--|-|-----|-----|-------|--------|  
 A1|𓀀|er||seated man  
