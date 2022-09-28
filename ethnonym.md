@@ -38,6 +38,10 @@ Shirkan Schurken Syrian
 
 [[𓃧]] 𒁇𒁀𒊒 	bar-ba-ru wolf Barbarians not purely onomatopoeic!  
 
+[[Kurd]]
+𒇽𒆗𒁺 Lu kal-du : Les [Chaldean](https://en.wikipedia.org/wiki/Chaldea) < Haltamti [[Elam]] ethnonym < [[Kurd]]  
+
+
 Ethnonyms of semitic pioneers:  
 
 glyph|meaning|note  

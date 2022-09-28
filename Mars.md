@@ -3,7 +3,7 @@
 𒀭☿ 𒀭𒀝 Mercury [[Nabu]]  
 
 
-# Maahes ≈ Mars  
+# Maahes ≈ Mars
 
 𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)  
 
@@ -16,10 +16,12 @@
 
 𜑰𜎐𜎅 Šimut 𒀭♂ •Sir Martʰ  
 
-# Mars as epiphet title  
+# Mars as epiphet title
 see …mat Mart [[Mark]] [[malik]]  
 
-# •Ašur-Matdʰ ≈ Azur Mazda  
+# •Ašur-Matdʰ ≈ Azur Mazda
+
+هرمز hormoz "Jupiter" confusion
 
 Main god of Persia  
 
@@ -35,9 +37,9 @@ Simut was known as "god of Elam" berir napirra (Elamite: "herald of the gods") a
 𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | God of War ⇔ Mars 𓅃 𓈌 󳓒 wearing Atef crown of Osiris!  
 𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)  
 
-# 𒉸 Moth ⇔ Moses  
+# 𒉸 Moth ⇔ Moses
 
-# Mars ⇔ Osiris :  
+# Mars ⇔ Osiris :
 󳖮 󳖯 󳖰 󳖱 󳖲 󳖴 󳖵 󳖶 󳖷 󳖸 󳖹 󳖺 󳖻 󳖼 󳖽 󳖾 ? Mahes with Atef crown ( hedjet with ostrich feathers, worn by Osiris )  
 
 𓁩 𓁪 𓁫 𓁬 ?  
@@ -49,7 +51,7 @@ Simut was known as "god of Elam" berir napirra (Elamite: "herald of the gods") a
 
 https://en.wikipedia.org/wiki/Maahes  
 
-# Maahes  
+# Maahes
 
 Maahes (also spelled in Greek: Mihos, Miysis, Mios, Maihes, or Mahes) (Greek: Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες) was an ancient Egyptian lion-headed god of war,[1] whose name means "he who is true beside her". He was seen as the son of the Creator god Ptah, as well as the feline goddess (Bast in Lower Egypt or Sekhmet in Upper Egypt) whose nature he shared. Maahes was a deity associated with war, protection, and weather, as well as that of knives, lotuses, and devouring captives. His cult was centred in Taremu and Per-Bast, the cult centres of Sekhmet and Bast respectively.  
 

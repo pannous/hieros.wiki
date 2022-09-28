@@ -3,6 +3,8 @@
 ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)  
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō 
 
+ṣ́ 	ፀ solar θ thalath
+
 𒀭 Deon(ger) <>
 𔖖 #DEUS 𒋾𒉿𒊍 /tiwaz/ sun, Sun-god, God ⇔ 𔓷 ha •Hel half ½ ≠ 𔓏  
 𒀭𒌓 Šamaš

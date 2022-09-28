@@ -13,6 +13,75 @@ Wonderwards ;) [[PSM]]
 Due to it's 3000 year prevalence, Egyptian was central in the distribution of Wanderwords.  
 In fact most known ancient Wanderwords have a representative in the Egyptian language, and many words in the Egyptian language are themselves super-regional words, connected to wide-spread and well known word-clusters.  
 
+# Wandersigns
+Wandersigns are wanderworts with near identical phonetic value that are connected to near identical stable signs.
+
+Theses astonishing clusters can probably be explained by the advent and spread of syllabic writing, where some signs were adopted and learned as axioms even when they were foreign to local languages, one academic example being 𔒴 nu ≈ 𜎜 nu ≈ 𐊵 N ≈ 𐀛 ni 𐘝 NI νικύλεον "fig" of unknown origin. 
+
+By far the best examples in the history of syllabic writing are:
+
+𒆳 kur 𒆠 ki 𔗜 ku 𜐺 KU 𐘾 ka 𐀏 KA 𑁣 керла 𔕆 •KAR 𔕈 KA 𔕇 𐀤 𐘿 QE 𒉽 KUR₂ 𒄯 Ḫar 𓊖 [1]  
+𜰸 𓊖 𜰴 𒆠 [[KAR]] KIʳ IDENTICAL continuum in [[Indus]] Valley Harappan script !!!
+The surface features Kreuz and Kreis ([[cross]] and [[circle]]) or Kreuz and Karos (cross and squares) only reveal the underlying wanderword(s) to ones familiar with the script: In at least three instances of remote regions Egypt, Elam, Sumer, Indus and Anatolia these signs mean "city" or country. See [[KAR]] for exhaustive discussion.
+
+
+One "wandersyllable" PA… is connected to a kind of wanderwort which has only one Wandersigns representative:
+
+[[𓃀]][[𓂾]] pod/Bein pair ( unless [[𒉺]] = 𐀞 ≈ 𐎔 ≈ 𒋰 was understood as 𓃀 in some cirles )
+
+cognate|language  
+--|--  
+پَا pā| Persian  
+pāy, padistān | Persian  
+𒁀𒀜 𒉺𒀜 bāt pāt | Elamite  
+πόδι pódi pod | Greek  
+πούς poús βάσις| Ancient Greek (base,basis,Fuß)  
+ⲫⲁⲧ [[ⲣ]]ⲁⲧ phat •[phret](tret)| Coptic 𓂋 𓂧 𓂾  
+𒉺𒋫 pata| Hittite  
+𒉺𒋫𒀀𒀸 patās | Luwian  
+𐁇 pte | πτέρνη 'heel' ⇔ [[part]] 𐁇 ?  
+بَطَة baṭa | Arabic : 𓃀 𓎛 𓄑 𓋴 calf  
+pieds | French  
+фад fad | Ossetian < Skythian  
+ոտք vɔtkʰ foot| Armenian ⇔ ког  
+punro pa по পা |Romani  
+perna| Latin 󳠖 
+la pierna | Spanish  
+láb | Hungarian  
+𒉽𒄬Pa… | Sumerian  ⇔ [𓏶](𓏶)𒈦+ par 𒄬 demi 
+𐎔𐎓𐎐 pʿn | [[Ugaritic]]  
+Bein | German ⇔ Pfote 󳠖 
+[[𒉺]][[𒅁]][[𒇷]] pa…  | Babylonian  
+[[𒁉]]𒄿𒋗 pí-i(šu) | Babylonian  
+ɑʃɑpʼɨ   ɑʃɑ.pai | NW [[Caucasian]]  
+𓋴𓃀𓏘 s'potar| Egyptian [[𓏘]]
+𓋴𓃀𓏘 šepíqa| Egyptian ⇔ Pike ⇔ šēpum  
+ϣⲟⲡ [šop](sport) | Coptic [[reverse]] phus  
+𒊺𒁍    še-pu | [[reverse]] ᠰᠠᠪᡠ sabu  
+𒊺𒁉𒄿 šepí [šap](spazier) | [[reverse]]  
+𒉺𒅁𒊒 šap-ru | thigh  
+ფეხი  pʰɛxi| SW [Caucasian](Kartvelian)  
+पगु pagu પગ pag|Hindi ⇔ पाया pāyā  
+pai[yy](silence)e|Tocharian B  
+پیر pair|Urdu ⇔ 발 bal Ballen  
+पैर [[pair]]|Hindi ⇔  पांव pāmv  पाँव pā̃v  
+פָּרַס parsa | [[𓄙]] Ferse (hoof) √[[part]]  
+πόρ pór| Laconian  
+𒁍𒊑𒁺 pu-ri-du | leg  
+𒄊 PIRIG  | foot 󳠗 
+pata Hungarian | [[𓄙]] 󳠜 
+पाद pād|Hindi ⇔  पा pā  पाँ pā̃ पाय pāy  
+पदर padara|Sanskrit ⇔ [[part]]  
+بُوتْ бут бот būt| Turk  
+पाद pāda पद् pád|Sanskrit  
+పాదం pādaṃ| Dravidian  
+bethe bacak|Manchu  
+bitis bikking binti paa|Austronesian 󳠜 󳠞 󳠝 󳠖
+abo abɔ | Bantu ⇔ mopendé  
+b…𓃀 | Egyptian  
+
+
+
 some prominent examples are:  
 
 # nurma “pomegranate” wanderword

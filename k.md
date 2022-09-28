@@ -1,4 +1,4 @@
-K [𓎡](𓎡) 𒋡 > Ϭ c > σ s  
+K [𓎡](𓎡) 𒋡 > Ϭ c > σ s Hieratic Brahmi 𑀘 (90°)
 Kr 𓐍
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Demotic-character-k.png/57px-Demotic-character-k.png)  
 

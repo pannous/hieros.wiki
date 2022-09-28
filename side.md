@@ -3,6 +3,8 @@
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du side [[shoulder]], arm  
 [[𓎿]] #m #gs  
 
+𓊨 ≈ 𒋃 in 𒋃𒁺 šid-du "side"
+
 𒁕 idû < šidu 𒋃𒁺 šid-du **side** , edge  
 
 4 cardinal directions, steerings  

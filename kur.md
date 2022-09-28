@@ -1,8 +1,11 @@
 𒆳 KUR international mega root cluster of urbanization cairns 
 
-[[𓊖]] √QVRbt⁴ ⊕  < G-B-R كبير баир bayır 🏔 > G-R-B-ᵀ [𓅨](𓅨) > ᶜorbit 𖥕 [[𓇽]]  
+√QVRbt⁴  < G-B-R كبير баир bayır 🏔 > G-R-B-ᵀ [𓅨](𓅨) > ᶜorbit 𖥕 [[𓇽]]  
+
+[[𓊖]] [[KAR]] 
 [[𓐍]]𓇳𓇶 [KARAD](Kurd) Kreis car عربية circle  
 [[𓏴]] cross [[𒉽]] KUR₂ [[χ]]  ⇔ γροθ ⇔ [[Kreis]] [[𓐍]] [[kur]] [[𓊖]] !  
+⊕ XOR ;)
 
 𐊨 CARIAN LETTER Q  
 𐘾 𐀏 LINEAR-A/B SYLLABLE KA 𔕆 𔕇 𔕈 𐙝 𐙟  
