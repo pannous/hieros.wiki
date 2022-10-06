@@ -1,4 +1,4 @@
-𓂧𓂋𓄛  
+𓂧𓂋 𓄛  
 [[𓃒]] Taur  
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
 [[𓄜]] tail  [𓄛](𓄛) 𒌋𒌋𒌆𒇻   man-tul-lu vs  
@@ -10,6 +10,7 @@
 [[𒄷]] ḪU… 𒄷𒌋𒄿𒋻𒊭 huitarsa 	haýwan[[tier]]ˢ @ Luwian (𒌋<v<w) "animal" > hayat
 𔗈 Tiere ⇔ 𔖸 three 3 tarris@Luwian 
 
+龟 turtle guiʳ 黾 frog in bronze script <> 电 dian 电儿 diar 田	tián 田儿	tiár 𓄛 Tier <> tar [[kar]]
 
 𒇻 TU Tier in 𒆷𒈦𒇻 Lamaštu [[𒇻]] suffix for animals: 𒉿𒇻, 𒇻𒇷𒈬, 𒀝𒂵𒇻, 𓄃 deer  
 

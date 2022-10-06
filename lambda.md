@@ -1,6 +1,6 @@
 [[𓏱]] > [[λ]] la'Muerta > lambda
 
-according to Champoleon
+according to Champollion
 
 λ Λ  
 المتوسط Elmutawassid  

@@ -1,4 +1,4 @@
-# gyne PIE gʷḗn queen  
+# gyne PIE gʷḗn queen
 [[gene]] [[genesis]] [[ge]][[nu]] [[genie]]  
 Female syllable ⇔ youth, gymnasium  
 Female syllable ⇔ [[con]]sort [[kin]]  
@@ -17,6 +17,13 @@ Female syllable ⇔ [[con]]sort [[kin]]
 
 𒂼𒃶 ama-gan √[[gyne]] "breeding female animal child-bearing mother" #ummu walittu  
 𒂼 ≈ [[𒂷]]+[[𒀭]] GY+AN gyne gvyne Giana Gyne **queen**  > Anika Anna нана nana / ummu : Mother  
+
+𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana <> жаңа "new" "and"
+
+𒃽 GAŠAN Geisha [[gyne]]s lady  
+𒃽 GAŠAN ga-ša-an rather than standard nin, "lady" in 𒅴𒊩 eme-sal “womens speech”  
+𒃽 Geisha > [[Ische]]  
+𒅖 𒋗 𒌑  iš-šu-ú  [[Ische]]n : women  אִשָּׁה ʾiššâ  ܐܢܬܬܐ ʾa(n)tθ [[ante]] andere  𒊩 sinništ con.[[ist]]  
 
 
 𓎼 𓂜 𓈖 𓀉 | weak |gwan @ Breton kangy gyenge gyönge@HUN  

@@ -7,7 +7,7 @@ It combines two similar sounding concepts, Kreuz and Kreis ([[cross]] and [[circ
 
 “Kar” has two main semantic meanings "[[city]]" and "[[mountain]]", connected through the concept of [[tell]] (city-hill). Later also via extension: "country". Connections to "cold" and "stone" may be secondary or basal but not part of the logographic KAR cluster under investigation.
 
-Naturally associated with the number [[4]] (sometimes [[3]] or [[π]] ), semantically via city court quarters, also supporting the "kar" root in some branches.  
+𐊔 Naturally associated with the number [[4]] (sometimes 𐊼 [[3]] or [[π]] ), semantically via city court quarters, also supporting the "kar" root in some branches.  
 
 Traces of this sign or its underlying wanderword can be seen on any atlas: From Novgorod via Merhgarh, Ankara, Sakkara to english courts. As with many wanderwords as part of names, this very recognizable pre-/suffix is still all too often [[reanalized]] per instance by folk etymologies and [[Bad-Linguistics]].
 
@@ -39,6 +39,9 @@ see [[KUR]]
 [[𒄯]] ḫur.shan 𒄯𒊓𒉡 [[kur]]山 mountain  
 [[𒋼𒀀]] KAR ⋍ 𒋼𒀀 = 𒋼⋅𒀀  
 
+𐊼	66236	𐊼	102BC	CARIAN LETTER K
+𐊔	66196	𐊔	10294	LYCIAN LETTER KK
+
 # derived :
 𔔓 kī₄ 𜑳 KŪ [[court]]  
 
@@ -48,12 +51,19 @@ see [[KUR]]
 𜎂𓊖𜎂 ≈ [[Nagar]] 𒈾 ≈ [[𒆠]] @ Indus  
 
 
+# [[𓈉]] ZARD
+The mountain root of the kar cluster, before it became to mean tell≈city/court can be reconstructed as
+KAR<CAR<ZARD>TSAR>TAR
+
 TUR <> KUR may be branches of the same tree since both are attested and connectable roots for mountain:
 𓈉:𓈋 3:2 ⲧⲟⲟⲩ! طُور ṭūr ተራራ tärara טוּרָא ṭūrā ⲧⲟⲟⲩ тағ tağ тау tau тав taw too սար sar ደብር däbr thaba
 
 A similar related sign 𓊖 to city 𓊕 is less ubiquitous and less stable but still often recognisable:
 [[𓊕]] town [[𓈇]] tawi ظوحي tawahi (suburb)  
 [[𓊕]] town / Dorf as lesser settlement:
+田儿	tiár field
 *trab-, *treb- (“room, dwelling, settlement”). Cognate with Latin trabs (“beam, rafter, roof, vessel”), Lithuanian trōbà (“farmhouse”), Welsh tref (“town, home”), Albanian trevë (“country, region, village”). 
+
+龟 turtle guiʳ 黾 ≈ frog in bronze script <> dian 田	tián 田儿	tiár 𓄛 Tier <> 𜏏	tar [[kar]] 𐘾
 
 𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  

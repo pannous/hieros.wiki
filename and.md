@@ -1,5 +1,4 @@
-𓎛𓈖𓂝 #hna ḫna con hand > and  (𓂝𓂝⇔𓂞)  
-
+𓎛𓈖𓂝 #hna ḫna con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with 
 
 [AND](https://en.wiktionary.org/wiki/and#Translations)  
 END! used at the end of a list to indicate the last item  
@@ -27,7 +26,6 @@ It's possible that the familar d/t in and/et comes from a -[[de]] -[[te]] [[tion
 
 𒌋 •ECK : 𒀀𒀝;𐎹𒀝;𒄿𒀝;𒀀𒀀𒀝  ayak; a-ak; ya-ak	 𐌰𐌿𐌺 auk auch ye'ek	 "and"  
 
-
 Words for 'and' are often semantically and (in lists) **phonetically close** to words for '[with](with)', match, all, also, as well as, equal, yet, end, finish, close, connection, next, together, twin, simmilar.  
 
 A E I O U J Y [و](و) אי وە  
@@ -52,6 +50,11 @@ X және jäne
 Y y や ya 与 yǔ  
 Z zu⇨C  
 
+
+# [[com]] companion
+𓌢 𓈖 𓏮 
+𜏥 𜎂 zana žaná жана́ зан [[gyne]] <> жаңа "new" жана "and"
+𓊃 𓏏 𓁐 zant ξανθός xanthos: blond 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥
 
 
 ⲕⲉ ↔ ⲕⲁⲓ         and  

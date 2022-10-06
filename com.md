@@ -21,6 +21,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓋴]] sys syn sym (chaisse chair cushion)  
 [[𓎨]] #hnt hinder/hinter 𓎛 𓆰 𓈖 𓏏 𓎨 > Ende 𓈋  
 [[𓎨]] #ḫnt < con… 𓎨 bnt/knt Kante •bant / •knot ⇔ [[contra]] !  
+[[𓄡]] šekjam kom @ Persia
 
 ⚠️ Careful ⚠ [[com]] > con… here may just be a common prefix of a more complicated word.  
 
@@ -31,6 +32,8 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 
 [[𔐟]]  
 
+# companion
+𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana <> жаңа "new" "and"
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]] con-amigo… com-[[sophie]]r  
 
@@ -201,6 +204,6 @@ kъ(n) to, towards √con [[com]]
 
 𒆪𒄯𒊒 	ku-mur-ru com+more addition  
 
-# con κινέω kinéō gather ?  
+# con κινέω kinéō gather ?
 From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-European *key- (“to move, to impel”). Cognate with Ancient Greek κινέω (kinéō, “to set in motion, to arouse”), Latin cieō (“to set in motion, to summon”), Sanskrit च्यवते (cyavate, “to come forth, to fall down”), Albanian qoj (“to wake up”). Perhaps the original notion was "to summon", i.e. "to order someone to come" (cf. the parallel usage of English cite (“to summon (someone)”), from the cognate Latin root).  
 

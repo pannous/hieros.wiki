@@ -2,7 +2,6 @@
 ≠  
 𒀭☿ 𒀭𒀝 Mercury [[Nabu]]  
 
-
 # Maahes ≈ Mars
 
 𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)  
@@ -18,6 +17,11 @@
 
 # Mars as epiphet title
 see …mat Mart [[Mark]] [[malik]]  
+
+# Mars <> mortal <> Man
+𓏱 𐎶𐎼𐎫𐎡𐎹 (m-r-t-i-y /martiya/) man
+
+𒀭♂ 𒀭𒌋𒌋 MUL.MAN = Mars
 
 # •Ašur-Matdʰ ≈ Azur Mazda
 

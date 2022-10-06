@@ -12,6 +12,10 @@
 [[𓃗]] mare  
 [[𓅐]] [mère](mother) ♀  
 
+𜎏 sea ⇔ 𜎐 𜎑 𜎎 𓈗 mare marine maim  
+𜎏 𓈗 समंदर samandar "sea"
+𜎏 𓈗 𐎭𐎼𐎹 d-r-y /draya/ daryå  "sea" [[3]]
+
 𒌋𒌋 MAN 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠
 
 𜎂𜎂𓌹𜎂𜎂 •Marine in [[Indus]] given the water connection, mr+n

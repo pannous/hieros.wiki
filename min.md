@@ -4,6 +4,8 @@
 
 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]]
 
+Manishtushu (𒈠𒀭𒅖𒌅𒋢, Ma-an-ish-tu-su)[2] was the third king of the Akkadian Empire, reigning from c. 2270 BC until his assassination in 2255 BC (Middle Chronology).[3] He was the son of Sargon the Great, the founder of the Akkadian Empire, and he was succeeded by his son, Naram-Sin. 
+
 
 [[𒈫]] MIN 门 門 [[menge]] [[2]] 𒋰 nhị 二 -er -rain [[dual]]  
 [[𒌋𒌋]] MIN3 MIN₃  

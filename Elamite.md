@@ -3,6 +3,8 @@
 see [[Elam]] [[Susa]] 𜎒𜑰𜎂 Sušina @ Iran  
 see Medes  
 
+Linear Elamite is now (partly/almost) deciphered by Francois Desset and his team. Their recent [paper](https://www.sci-hub.ru/10.1515/za-2022-0003) lacks some of the great explanations and diagrams of earlier papers, it is highly recommended to read [these](https://www.academia.edu/search?q=desset) as well, and watch a seminar https://www.youtube.com/results?search_query=desset+elamite.
+
 ![susa-egypt.png](susa-egypt.png)  
 Near identical building plans of the early temples and very similar early Egyptian and Sumerian [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common anchestry of both higher civilizations. The connection with Susa is even stronger (cultic items, decimal numbers, …).  
 
@@ -45,7 +47,7 @@ K 	|𜏌	|𜐩	|𜑳	|𜐺	|𜑤	|𜐳 𜐲 𜐵 𜐶 Kappa :
 P	|𜎯	|𜑾 𜑿	|𜑹	|𜒔	|𜎩	|𜐻 𜎮 𜐣 pi₁/•ᵠi:=wi 𜐧  
 M	|𜓚	|𜏠	|𜎎	|𜎷	|𜎥	|𜏩 𜏔  
 N	|𜑊𜑎	|𜎂	|𜎝	|𜎜	|𜐪	|𜒉 𜒇   𜑽  
-L	|𜐕	|𜎇	|𜏻	|𜏿	|𜎫	|𜓟  
+L	|𜐙	|𜎇	|𜏻	|𜏿	|𜎫	|𜓟  
 R	|𜒋	|𜏊	|𜎢	|𜏞	|𜏵	|𜏳  
 Z 	|𜑅?	|𜏥	|𜎄	|𜑇	|𜐇𜐎|𜒣  
 
@@ -60,18 +62,65 @@ c 	𜒣	|𜏥	ca|𜐇	ce|𜐎	ci|𜎄 	c2|𜑇	cu|
 d 	𜎅	|𜏂	da|𜑠	de|𜏧𜏨	di|𜏏	do|𜏝	du|  
 ḫ 	𜎳𜑐	|𜎽	ḫa|𜎺	ḫe|𜑯	ḫi|𜏇	ḫo|𜐾	ḫu|𜎾 hal  
 k 	𜐳𜐲𜐶	|𜐩	ka|𜑤	ke|𜏌	ki|𜑳	kū|𜐺	ku|  
-l 	𜓟	|𜎇	la|𜎫	le|𜐕	li|𜏻		lo|𜏿	 	lu|  
+l 	𜓟	|𜎇	la|𜎫	le|𜐙	li|𜏻		lo|𜏿	 	lu|  
 m 	𜏔	|𜏠	ma|𜎥𜎦	me|𜓚	mi|𜎎𜎐	mo|𜎷ƒ	mu|  
 n 	𜒉𜒇	|𜎂	na|𜐪	ne|𜑊𜑎	ni|𜎝	no|𜎜	nu|  
-p 	𜐻𜎮	|𜑾	pa|𜎩	pe|𜎯	pi|𜑹	po|𜒔	pu|𜐣 py  
+p 	𜎮𜐻	|𜑾	pa|𜎩	pe|𜎯	pi|𜑹	po|𜒔	pu|𜐣 py  
 r 	𜏳	|𜏊	ra|𜒋	re|𜏵		ri|𜎢	ro|𜏞	ru|  
 s 	𜑭	|𜒚	sa|𜑶	se|𜐰	si|𜎒	so|𜏼	 	su|  
 š 	𜎗	|𜎊 	ša|𜑷	še|𜑰	šr|𜓘	šo|𜓗	šu|𜑐 iš/ich  
 t 	𜎅	|𜏂	ta|𜑟𜑠	te|𜏧	ti|𜏏	to|𜏝	tu|  
 vᵠ 	𜎁 	|𜎼	va|𜑁	ve|𜐅 	vi|𜎌	vo|𜒓? 	vu|  
 w 	𜎆	|𜐟	wa|𜏡	we|𜐣	wi|𜏡	wo|𜒙• 	wu|  
-z 	𜒣	|𜏥	za|𜐇	ze|𜐎	ci|𜎄 	zo|𜑇	zu|  
+z 	𜒣	|𜏥	za|𜐇	ze|𜐎𜐌	ci|𜎄 	zo|𜑇	zu|  
+𜐰𜎼𜑐 𜐰𜎼𜒇 𜏥𜎂 𜐩𜒣𜏥𜐲𜎂 𜐇𜏩𜎅 𜎼𜒇𜏦𜏵
 
+𜐰𜎼𜑐 siah ich sah "I saw"
+𜐰𜎼𜒇 sian stone temple szentély saint sanctuary @ Zion 寺庙 sìmiào chrám ναός naós reversed
+𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃𓏏 𓁐 zant жанчы́на žančýna <> ξανθός xanthos: blond 𒃽 	GAŠAN 
+𜐩𜒣𜏥𜐲𜎂 kazzakna
+𜐇𜏩𜎅 zemt
+𜎼𜒇𜏦𜏵 anzari
+
+𜎩𜎅 𜎇𜎽𜐲𜎂    pet lahakna
+𜏊𜑭 𜎽𜓟𜏠𜐲𜎂 ras halmakna
+𜎊𜏊 𜎩𜏧𜏳 𜏌𜑾𜐲𜎂 šara petir kipakna
+𜑿𜎅𜏊 𜐅𜏳 𜏊𜐻𜑿𜎗 patra ir rap₂paš
+
+𓊪 𓏏 𓎛 𓀭 𓀠
+𓇳 𓉔 𓇋 𓇋 𓀁   
+𓇶 𓊪 𓏏 𓇯 𓀭 𓀢
+
+
+
+𜒔 ≈ 𜒜 𜒳 𜑔 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜 
+𜒔 ≈ 𜒜 form missing Desset step 10 
+
+𜏠𜑊𜎮  𜒚𜎺𜎮  𜐾𜏳𜎅  𜑤𜒐𜒔𜎮     𜏇𜎅𜏂𜐲𜎂
+manip sahėp hurt ki₂ripu₂p huttakna
+may mani of bronze be used by my priests﹖
+
+𜏠𜑊𜎮 manip
+𜒚𜎺𜎮 sahėp
+𜐾𜏳𜎅 hurt
+𜑤𜒐𜒔𜎮 ki₂ripu₂p (𜑤𜒋𜎂)  𜒔≈𜒜 form missing Desset step 10 
+𜏇𜎅𜏂𜐲𜎂 huttakna
+
+
+
+𜏌𜎅𜏧𜒇  𜐇𜏔𜓚  𜎜𜒇 𜑤𜒋𜎂    𜑯𜎳𜐙𜎂
+kittin zemmi nun ki₂rina hih₂-li/na  
+may I obtain prosperity﹖ for a long time by worshiping you
+
+
+𜏌𜎅𜏧𜒇 kittin
+𜐇𜏔𜓚 zemmi 
+𜎜𜒇 nun 
+𜑤𜒋𜎂 ki₂rina / kere
+𜑯𜎳𜐙/𜎂 hih₂-li/na  [[NL]]
+
+𜐎𜏔𜎅 𜎼𜎆𜐟𜑊𜏳	zemt awwanir 
+𜎜 𜎆𜑞𜒇𜏧 nu uv.tenti : you who lead (tend)
 
 
 Unmatched hapax:  
@@ -181,7 +230,7 @@ The best evidence for early Mesopotamian constellations and star names still rem
 𒀭𒀝 ܢܵܒܼܘܿ ⇔  > sun Šutruk-Nakhunte  
 
 
--𜑐 suffix -ich :  
+-𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
 -𜎗 suffix -X like Asterix≈/Asterich/!  
 
 cuneiform series 𒄰 ⇔ ?  
@@ -192,7 +241,7 @@ cuneiform series 𒄰 ⇔ ?
 
 𜎂𜎯 Napi nabu Neptun association through double water 𜎂𜎯  ⇔ 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) |  
 
-𜐕𜑾𜏳 𜎂𜎯𜒋𜎊𜏌 Lipar Napi-riša.ki  
+𜐙𜑾𜏳 𜎂𜎯𜒋𜎊𜏌 Lipar Napi-riša.ki  
 𜎫𜐩𜏡 𜒋𜎗𜎊𜏵 likawe rišshaki "great Likawe" ⇔ Lugal  
 𜎫𜐩𜏡 𜒋𜎊𜏵 likawe rishari   "great Likawe"  
 
@@ -259,8 +308,11 @@ cuneiform series 𒄰 ⇔ ?
 𜑰𜒇𜐣𜑯𜎗𜎼𜐳 Shi-in-pi–hi–ish-hu-k Shinpihišhuk Father of Puzur-I.  
 𜎂𜎯𜏳𜒋𜎊 Napirriša "Great God" 𒈾𒀊𒅕 napir (god)  
 𜎂𜎯𜒋𜎊  Napiriša "Great God"  𒀭𒀝 Nabu.Riese (god)  
+
 𜑰𜓟𜎽𜎽 Šilhaha  
-𜑁𜑾𜏳𜏧 Eparti Ebarat Ebert,Euphrat!?  Desset 2018: 132  
+
+𜑁𜑾𜏳𜏧 Eparti Ebarat Ebarti II Epartid/Sukkalmah dynasty Ebert@Euphrat!?    Desset 2018: 132  
+
 𜑰𜒇𜎯𜑭 𜏇𜏌𜏳 Šinpis Hůkir  
 𜎏𜑷𜑊𜏳 Šušenir  
 
@@ -638,9 +690,9 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 𔖿 nu₂ ⇔  
 
-# L	𜐕	𜎇	?	𜏿	𜎫	𜓟
+# L	𜐙	𜎇	?	𜏿	𜎫	𜓟
 𜎇 l la lane line lone 1  
-𜎫 li lines le'medaⁿ 𒇻 LU'MAS 𒈦 ly lu lund land 𜏿 limit?  
+𜎫 li lines le'medaⁿ ⌘ 𒇻 LU'MAS 𒈦 ly lu lund land 𜏿 limit?  
 𜏻 le lentil li₃ Linse 𓎫 ⋍ 𜏵 𜏳 R  
 𜏿 lu lund Länder 𓇾 land ⇔ 𜏻 le  
 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 leaves@Harappa Linden, Länder 𜓐𜐘 ligature in Harappa => [[𓈉]] Länder (forest) lands  
@@ -668,7 +720,8 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 # S	𜐰	𜒚	𜎒	𜏼	𜑶?  𜑭
 𜏼 𜏃 su₂ sarah 𜏊 𓇳  
 𜐰 𜒑 si 𔖢 su super 𜒦? spear spitze 𓋴 𓊪 𓂧 𓏏 𓇮 “spitz” 𓏙 ⇔ zu 𜐈 𜒨 𜐮 𜐯 𜐰  
-𜒚 ≈ 𔒂 sar = horn ⇔ 𓇮 𜐰  
+𜐰𜎼𜑐 siah ich sah "I saw"
+𜒚 sa ≈ 𔒂 sar = horn ⇔ 𓇮 𜐰  
 𜎒 sea seat 𔕐 sit 𜎏 SS vs 𜎎 mar 𜎐 𓈗 𒈝 NUM 𔓳 𔓴 𔓵  
 𜎒 Susa 𜎒𜑰𜎂 Sušina shining Susanna 𓇶  
 𜎒 su old reading šu 𜎏 𜎐 𜎑 𜎒 ≠ 𜎎 , now 𜎐 𜎑 ma!  
@@ -717,7 +770,7 @@ SAL4	 𒋡
 # CZ	𜏥	𜎄	𜑇	𜐈	𜒣
 𜐂 𓎡 C < K  
 𜐂 𓎡 C ≈ Z  
-𜐂 𓎡  
+𜐂 𓎡 𜐇 𜐅 C < T in ration 𓎡 raš-cion 𒊕 + 𜐅 in Proto-Cuneiform
 𜐂 𜐅 𜐂 𜐃 𜐄 𜐅 𜐆  
 𜏣 𜏥 za! 𜏤 𜏦 ≠ 𜏠 𜏡 W ≠ 𜏢  
 𜏥 za ≈ 𐀼 za zink tinᵏ (copper) > sank 𓋹𐀼𐦞☥♀  
@@ -1056,7 +1109,7 @@ z series is often realized with cuneiforms !
 
 # L
 𒇻 lu 𜎫 le  
-𒇷 le ⋍ li 𜐕 :  
+𒇷 le ⋍ li 𜐙 :  
 𒇷 LI •Linden "juniper" li 𜐘 𜐙 𜐕 𜐔 𜐖 𜐗 𜒤 林 lin.den10 𒊺  
 𒇷 LI |juniper |𒊺 + 𒊭 eš+lis ėglis  
 𒌌 ul 𜓟 ( because 𒄠 = 𒄞⋅𒆳 ≈ 𜏰⋅𜎺 = 𜏜 )  
@@ -1194,7 +1247,7 @@ c 	𜒣	|𜏥	ca|𜐇	ce|𜐎	ci|𜎄 	c2|𜑇	cu|
 d 	𜎅	|𜏂	da|𜑠	de|𜏧𜏨	di|𜏏	do|𜏝	du|  
 ḫ 	𜎳𜑐	|𜎾	ḫa|𜎺	ḫe|𜑯	ḫi|𜏇	ḫo|𜐾	ḫu|  
 k 	𜐳	|𜐩	ka|𜑤	ke|𜏌	ki|𜑳	kū|𜐺	ku|  
-l 	𜓟	|𜎇	la|𜎫	le|𜐕	li|𜏻		lo|𜏿	 	lu|  
+l 	𜓟	|𜎇	la|𜎫	le|𜐙	li|𜏻		lo|𜏿	 	lu|  
 m 	𜏔	|𜏠	ma|𜎥	me|𜓚	mi|𜎎	mo|𜎷ƒ	mu|  
 n 	𜒉𜒇	|𜎂	na|𜐪	ne|𜑊𜑎	ni|𜎝	no|𜎜	nu|  
 p 	𜐻𜎮	|𜑾	pa|𜎩	pe|𜎯	pi|𜑹	po|𜒔	pu|py 𜐣  
@@ -1219,7 +1272,7 @@ K 	|𜏌	|𜐩	|𜑳	|𜐺	|𜑤	|𜐳 𜐲 𜐵 𜐶 Kappa :
 P	|𜎯	|𜑾 𜑿	|𜑹	|𜒔	|𜎩	|𜐻 (𜎮 hapax ) 𜐣 pi₁  
 M	|𜓚	|𜏠	|𜎎	|𜎷	|𜎥	|𜏩 𜏔  
 N	|𜑊𜑎	|𜎂	|𜎝	|𜎜	|𜐪	|𜒉 𜒇   𜑽  
-L	|𜐕	|𜎇	|𜏻	|𜏿	|𜎫	|𜓟  
+L	|𜐙	|𜎇	|𜏻	|𜏿	|𜎫	|𜓟  
 R	|𜒋	|𜏊	|𜎢	|𜏞	|𜏵	|𜏳  
 Wᵇ	|𜐣	|𜐟	|𜏡	|𜎆	|𜎇?	|𜎆  poly?  
 Z 	|𜐎	|𜏥	|𜎄	|𜑇	|𜐇	|𜒣  
@@ -1261,3 +1314,6 @@ A partial listing of spellings of "ERIM.MEŠ-pitati", by Amarna letter:
 
 𓊪 𓏏 𓊪 𓏏 𓀜 | trample (enemies) | piétiner √pod ƥotƥot 2-feet defeat / kaputt +++  
 𓊪 𓏏 𓊪 𓏏 𓂻 | tread (roads), trample (enemies) | √pod piétiner (kaput) +++  
+
+
+The Shimashki or Simashki dynasty (𒈗𒂊𒋛𒈦𒄀𒆠, lugal-ene si-mash-giki "Kings of the country of Simashgi"), was an early dynasty of the ancient region of Elam, to the southeast of Babylonia, in approximately 2100-1900 BCE.

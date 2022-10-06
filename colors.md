@@ -37,8 +37,10 @@ well attested color words:
 
 🟥 𓍿 𓅓 𓋴 𓏞 | kırmızı|red, ruddy, violet| kırmızı ⇔ Kirsch karmir karim chroma carnelian (skin/meat)  
 🟩 𓎡 𓄿 𓅱 | carun|GREEN/grün ⋍ gwyrdd@cym ⋍ verd   կանաչ  kanaçʰ  grün.ig ⇔ qrnit Granit :  
+🟨 𓈎 𓈖 𓇋 𓇋 𓐏 | ≈ grün 🟩
 🟨 𓈎 𓈖 𓇋 𓇋 𓐏 | ⋍jaune  🟨  yellow [Sonne🌞] Günne [[𓇳]] gün  
-🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 |  ⋍ ξανθός xanthós Ξανθός ⇔ citron κίτρινος ˈcitrinos +++  
+🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | ≈ granit 🟨! 
+🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | ⋍ ξανθός xanthós Ξανθός ⇔ citron κίτρινος ˈcitrinos ≈ •quintron Quittengelb +++  
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | kholid > gold / kholbid > gelb  
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
 𓐍 graun Green color chlora [𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍](𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
@@ -63,7 +65,7 @@ well attested color words:
 𓆄 shu yellow+green schur/jaun ^^  
 𓇌 𓇋 [green 𓆅] vs 𓏭 baby blue flieder fiedern  
 
-# 𒍨 ZIB₂ The seven colors:  
+# 𒍨 ZIB₂ The seven colors:
 [[𒌓]] (babbar) bright white  
 [[𒈪]] (giggi) gray black  
 [[𒋜]] (su₄ /su/) shining red / hand brown  

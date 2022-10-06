@@ -5,6 +5,10 @@
 𓀁 ᶥⲕᶥ EGO ich [[pronouns]]  
 𓀁 क qui que ki  
 
+-𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
+-𜎗 suffix -X like Asterix≈/Asterich/!  
+
+
 [[𓁹]] me=ego/eye/I  
 [[𓁹]] -oj Albanian verb suffix  
 

@@ -15,7 +15,7 @@ Petrus = St. Peter
 
 𓊪 𓏤 𓅱 𓊖 | (pl.) gods of Pe | ?  
 
-# [[𓅷]] der Puter π[[𓅂]]  
+# [[𓅷]] der Puter π[[𓅂]]
 
 pótis “master” պետ pet بد  
    lord, master  

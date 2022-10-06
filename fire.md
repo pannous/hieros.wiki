@@ -3,19 +3,21 @@
 [[𓅟]] furious ⇔ 𓂧 𓈙 𓂋 𓏏 𓏯 …wrath ⇔ *wer  
 [[𒎕]] PIR πῦρ pûr •pyro 𒉺𒀪𒄯 paḫḫur 불 ⇔ 𒌓 BABBAR [[bright]] 𐌅𐌄𐌓𐌔𐌄 verse  φωτιά fotiá  
 
+𐎠𐎫𐎼 (a-t-r /ātar/) "fire" •fthar <> 𓊪 𓏏 𓇯 𓀭 !?
+
 𒁉 BI ⇔ φαίνω phaínō 𒆬𒁉 "shine" ⇔ phosphor φωσφόρος phōsphóros “light-bearing”  
 
-# [[charm]]  
+# [[charm]]
 𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i) ⲕⲣⲱⲙ m krōm  
 Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म gharma  
 
-# seethe soot (charcoal)  
+# seethe soot (charcoal)
 𓋴 𓆓 𓏏 𓊮 | fire, flame | √siedet #sḏt ⲥⲁϯ sati ⲥⲁⲧⲉ sate እሳት ʾəsat  
 
 𓋴 𓈙 𓊪 𓇶 | light | sapêd > ἅπτω ˢháptō  
 𓋴 𓈙 𓊪 𓇶 | light | saphir > הבעיר ˢhevʾír  √fire/pyro  
 
-# Tűz Pyro  
+# Tűz Pyro
 
 𒁲𒉺𒊒 	di-pa-ru  
 𒁲𒉺𒊒 	torch  
@@ -36,7 +38,7 @@ Caucasian Hungarian Manchu Dravidian
 Tűz > தீ thee   തീ t̪iː => tee chai? ⇔ ot hot 火 (p)huǒt thài-iông = SUN  
 
 
-# charm (part 2)  
+# charm (part 2)
 𓈎 𓂋 𓂋 𓊮 | fire |  ⲭⲣⲱⲙ khrōm(i) “fire”  
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  [[doubling]]  
 
@@ -60,7 +62,7 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 
 𒃲𒃲𒇻 	qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
 
-# charred heat  
+# charred heat
 𓐍 𓏏 𓊮 | fire | kheat / charred / hhattab : firewood  
 𓐍 𓏏 𓊮 | fire | կրակ krak հուր hur™ 火 huo ?  
 𓐍 𓏏 𓊮 | fire | gart > гал gal √garen  

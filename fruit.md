@@ -6,7 +6,7 @@
 [[𓇭]] fruit ⇔ vine [[wine]]  
 [[𒍦]]𒁀 zib-ba	 the.berry <> 𓂧 𓄿 𓃀 𓆳 Traube
 [[𒄒]]     kib/kip, qib/qip <> 𒍦𒁀 ziba
-𒄒 kib 𐀏𐀡 ka-po καρπός karpós   𓂧 𓄿 𓃀 •cheirbe "grape" 
+𒄒 kib 𐀏𐀡 ka-po καρπός karpós 𓂧 𓄿 𓃀 •cheirbe "grape" 
 𒄒 [[FRUIT]] < Traube 𓂧 𓄿 𓃀 𓆳  [dried Dörr-Obst ] дыргъ dyrǧ @ Ossetian < Skythian  
 𒄒 [[FRUIT]] ⇔ Bura / Purattu ⇔ pruma plum 𒄑𒄒 šennur  
 𒄒 Bura / Purattu ⇔ Euphrat 𒀀𒇉𒌓𒄒𒉣  

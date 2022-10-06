@@ -1,16 +1,20 @@
-[𓃝](𓃝) [[𓄅]] [[𓁠]] [[𓉴]] مَصر 𓂋𓅓  
- 𓊸 Ram = Bock 𓃜  
-⇔ [[sheep]] 𓋴 [[𓃜]] [[𓃛]]  
-⇔ [[sank]] 𓃶 [[bock]]  
-⇔ ramp [[𓐘]] [[𓐜]] [[𓐞]]  
+[𓃝](𓃝) [[𓄅]] [[𓁠]] [[𓉴]] مَصر 𓂋𓅓 ≠ Ra[[moses]]
 
 ر م ح r-m-h ramme- “to thrust, to pierce” @ ram  
 
-𒆸𒌅  rim-tu  
+𒇻 LU lamb/ram
+
+𒆸𒌅  rim-tu Rind 
 𒆸𒌅  wild cow  
 
 𒊑𒈬  ri-mu ram  
 𒊑𒈬  wild bull  
+
+𓊸 Ram = Bock 𓃜  
+⇔ [[sheep]] 𓋴 [[𓃜]] [[𓃛]]  
+⇔ [[sank]] 𓃶 [[bock]]  
+⇔ ramp [[𓐘]] [[𓐜]] [[𓐞]]  
+
 
 Rind  
 

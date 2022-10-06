@@ -1,6 +1,8 @@
 𓊪 𒇥 PÚ pool "source"  
 𓊪 𑀩 b @ Brahmi vs π 𑀪 𓉐 bh
 
+𓊪 ≈ ⰱ պ in hieratic <> 𓆷 bog ?
+
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )
 𓊪 ≈ 𓈟 Brunn 
 𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋 
@@ -16,7 +18,7 @@
 
 π ⋍ Ⲡ ⲡ ⋍ 𓊪 𓅮 𓄿 ⋍ 𓃀 𓍢 𓇩  
 
-ⰱ 𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  
+𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  
 
 𓆶 pure 𓊪 𓅱 𓆶 𒉿𒂖;𒁁𒌌	pi-el; be-ul piel beul bloaz  
 

@@ -81,6 +81,9 @@ The only rare ligatures seem to be:
 𜰦 kar pops up occasionally but may be a concrete ligature 
 𜰦 𜗃 𜮠 𜮢 𜮧 𜰫 ≈ 𜰽 𜗃 •car •course 𜮠 𜮢 carpe grab kaʳ 𓂓 𜮧 ? vs 𜮥 
 
+𜰫 ≈ 𜰽 Karun / Kabul river ?
+𜰽 nagar !
+
 # many different ligatures
 𜯱 𜯲 𜯶 𜰎 𜰖 𜰛 𜰟 
 𜝣 𜯰 𜤻 𜯱 𜜢 𜯶 𜜷 𜯶

@@ -21,6 +21,10 @@ In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](ht
 
 Identified variants of 𜏯 𜏱 𜏁 indicate that dots were (sometimes?) used as old gunu.
 
+Not commonly counted as gunu forms:
+[[𒂡]] [[𒆟]] [[𒁈]]  
+[[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓 
+
 # gunû ≈ •khumu /khm/ ?
 𓆎 ≈ 𜎦 in
 𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]
@@ -32,18 +36,34 @@ GUNU like ligature in other systems:
 𔖲𔖻  𔕺:𔕿 𔖢:𔗖 𔑦:𔑧 𔓷:𔗑 𔕷:𔕹 𔔠:𔔟:𔔞  
 𔖻 mi => 𔔥 目 [[ma]]- Maschen "scale"  
 
-GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gardiner]] list (needs [[font]])
-󳴧 󳴨 󳴪 
-󳲌 󳲐 󳲞 󳲟 󳲠 󳲜 󳴩 󳴨 <> 󳲢 󳲋 󳲛 󳲚 𓍱 sh •ǧunu 𓈙 𓊌 gneiss
+GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gardiner]] list (needs [[font]])  
+𓐍 󴢑 󴢏 kunu Ϧ khrunu?  
+󴦗 󴦘
+𓎡 󴢐 
+𓎟 󴛊
+󴌍 󴌌 
+󴌍 󴌑 󴌎 žunu ?
+󳴨 󳴧 
+󳲐 󳲌  
+󳲞 󳲠 󳲜 󳴩 󳴨 <> 󳲢 󳲋 󳲛 󳲚 𓍱 sh •ǧunu 𓈙 𓊌 gneiss 
 󳼇 󳼂 󳼃 󳼄 󳼅 󳼆 󴄡 󴄣 sh.nu 𓈖 ≈ •ǧunu
 󴃃 󴃄 󴃅 󴃆
-󴃉 󴃊 󴃋 󴄢 󴃌 
+󴃉 󴃊 󴃋 󴄢 󴃌 󴢒 
 󴃍 󴃎 
 󴂦 󴂧 
 󴈘 󴈚
-wind
-𓊡 ⋍ [[𒆤]]  
-󴎯 󴎰 󴎱 󴎲 󴎳 󴎴 󴎵 󴎶 󴎷 󴎸 󴎹 󴎺
+󴢏 󴞏 󴞐 󴢐 󴢎 󴞍 󴛊  𓌦 𓏏 𓐍 𓏴 𓀜 : 
+󴜡 󴜠 󴜢 󴜣 󴜤 󴜥 󴜟  
+󴜔 󴜖 󴜒 󴜓  
+󴒘
+𓄑 󴢪
+󴍯 󴍰 
+𓉥 󴍾 
+󴇛 󴇜
+𓉐 <> 󴇚 
+𓉐 𓉫 𓉪 [[𓊅]]  
+𓉔 𓉧
+𓊡 󴎯 󴎲 󴎺 󴎹 ⋍ [[𒆤]]  
 
 󳽟 󳽠 in continuum :
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 

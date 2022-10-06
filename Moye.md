@@ -4,6 +4,8 @@
 𓁹 𒈠𒈾𒀀𒋾	manāti "see"  𔖫𔐤𔓷	 •mana(ha) Proto-Anatolian *manā- PIE *mn-eh₂- ?  
 𓁹 ⇔ PIE *men- [[mind]] μνάομαι μνήμων mnḗmōn …  
 
+𓁹 moy ≈ mǎ 馬 in bronze script
+
 𓁹 ⲙⲟⲩⲛⲕ make ⇔ look after, see after  
 
 

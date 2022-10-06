@@ -2,6 +2,8 @@
 𓎛 𓁷 𓂋 𓏏 𓐡 𓀜 𓏪 | terror, dread, respect |  
 𓎛 𓁷 𓂋 𓐡 | terror, dread | > [[horror]]  
 
+𐎫𐎼𐎿𐎫𐎡𐎹 t-r-s-t-i-y /tạrsatiy/ terse dread
+
 𓁷 𓂋 𓇋 𓇋 𓏏 𓐡 | terror, dread, respect | Dhrhr 𓎛 𓁷 𓂋 𓏏 𓀜 𓏪 horrors++  
 𓁷 𓂋 𓇋 𓇋 𓏏 𓐡 𓂡 𓏥 | terror, dread, respect | սարսափ sarsapʿ  
 𓁷 𓂋 𓇋 𓇋 𓏏 𓐡 𓂡 𓏥 𓄣 𓏤 | terror | ob-raid afraid  

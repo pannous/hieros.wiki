@@ -2,7 +2,6 @@
 
 Very fluent R⇔L peur⇔pale forms:  
 
-
 𒁄𒄩 pal-ḫa peur fear  
 𒉺𒊏𒁺 	pa-ra-du «peur'd»	terrified, to be scared  
 𒉺𒆷𒄷 	pa-LA-ḫu •pale  “revere, to fear”  
@@ -41,6 +40,8 @@ Very fluent R⇔L peur⇔pale forms:
 𒄯 𒁀 𒋗 ḫur-ba-šu | [[horror]] fear  
 𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost  
 𓎛  𓁷 𓂋 ḫair-ob-arse | horror / fear / terror / dread  
+
+𐎫𐎼𐎿𐎫𐎡𐎹 (t-r-s-t-i-y /tạrsatiy/)
 
 𒄯 𒁀 𒋗 	ˢḫur-ba-šu  | 𓋴 𓂋 𓅾 | fear  
 𒄯 𒁀 𒋗 	ᵍḫur-ba-šu  | 𓋴 𓂋 𓅾 | Graus  

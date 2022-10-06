@@ -1,5 +1,17 @@
 Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible  
 
+𒈹𒂞𒆠 Susa
+𒀭𒈹𒂞 Susanna (Goddess)
+
+𜎒𜎗𜎂 Su-š-na Susa [[Elamite]]
+𜎒𜑰𜎂 Sušina Susa
+
+𓊃 𓈙 𓈖 𓆸  ši-iš-ni 𒅆 𒅖 𒉌  schön beautiful  𓆹  
+𓊃 𓈙 𓈖 𓆸  symšon?
+
+𜰫 ≈ 𜰽 Karun river ?
+
+
 𜎾𜎅𜏂𜏔𜎅𜏧 ה Tamʿti <> 𒋁 •Šamaša
 𜑝 𜑞 𜑟 𜑠 Temi Demi Semi 𜑝 ≈ 𒋁
 𒋁  ŠEŠ2 Susa 
@@ -10,8 +22,6 @@ Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible
 𒂞	EREN Iran < Elam  
 𒂞	𒋁	ŠEŠ4 ⋍ ŠEŠ2 Susa < ZATU-499 (proto-cuneiform)  
 
-𒈹𒂞𒆠 Susa
-𒀭𒈹𒂞 Susanna (Goddess)
 
 𒅤𒊭 𒀭𒈹𒂞   𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠
 Puzur-Šušina(k) Ensi of Susa,  šagin of Elam" 
@@ -21,13 +31,6 @@ Puzur-Šušina(k) Ensi of Susa,  šagin of Elam"
 
  šu-ši-na
  šu-š-na
-
-𜎒𜎗𜎂 Su-š-na Susa [[Elamite]]
-𜎒𜑰𜎂 Sušina Susa
-
-𓊃 𓈙 𓈖 𓆸  ši-iš-ni 𒅆 𒅖 𒉌  schön beautiful  𓆹  
-𓊃 𓈙 𓈖 𓆸  symšon?
-
 
 # Susa known as Royal City
 Famous emblem : 𐇵 Lotus flower / Royal Rosette

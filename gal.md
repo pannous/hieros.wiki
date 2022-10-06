@@ -2,6 +2,9 @@
 𒉣𒈨 ABGAL sage  
 𒅅 GAL  
 
+𓅱 pollo pollino pollito 🐥 🐣 
+🐔 gallo 🐤 gallina
+
 GU  [[𒄖]]  
 GAL2    [[𒅅]]  ĝal2  gál  
 GAL4    𒊩  

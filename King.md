@@ -156,3 +156,8 @@ Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam"
 
 𒆲𒋗 	kun-šu •kemmer…  ⇔ mayor consul  
 𒆲𒋗 	emmer  
+
+# Elamite Kings
+https://en.wikipedia.org/wiki/List_of_Elamite_kings
+
+# Egyptian Kings "pharaoh"

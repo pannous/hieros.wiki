@@ -19,7 +19,7 @@
 
 
 
-# light  
+# light
 luna Old Latin losna, Proto-Italic *louksnā, PIE *lówksneh₂  *lewk- light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
 лѹна luna Old Church Slavonic  
 σελήνη selḗnē סַהַר sáhar.luna vs סַהַר sáhar.mḗnē μήνη ⇔ nin [[𒊩]] [[η]] EN.ZU 𒀭𒂗𒍪  

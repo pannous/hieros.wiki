@@ -2,7 +2,7 @@ Pot 𓃀 𓇋 𓏏 Topf deep [[reverse]]
 
 󳆔 󳆕 󳆖 󳆗 󳆘 󳆚 󳆙 potter
 
-𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champoleon )
+𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )
 𓊪 ≈ 𓈟 Brunn 
 𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋 <> [[water]]
 𓊪 ≈ 𓐦 pair

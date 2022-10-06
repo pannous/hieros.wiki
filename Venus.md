@@ -1,18 +1,29 @@
 ♀ Venus  
 
-♀ 𓃀 𓈖 𓅣 | ☿ 𓈖 𓃀 [[Nabu]] 𒀭𒀝  [[reverse]] complement pair !  
-
 𖧂	POON @Bamum  
-𓊪 𓅮 𓈎 𓏗 పలుచని palucani platt flat thin  
 
-𓃀 𓈖 𓅣 Venus ≈ [[phoenix]]  
-𓃀 _? 𓅣  Venus /Ba'ah/ later form [[Ba]]  
+𓋹 𓈖 𓐍 ⲱⲛϧ Phoenike [[Venus]] ⲱ
 
-𓃀 𓈖 𓅣 Phoenike 
+𓃀 𓈖 𓅣 Venus ≈ Phoenike [[phoenix]]
 
 𜎯𜐪𜏌𜏵 Pinikir "Venus" = ᵛInanna  
 𒑙 𒉈 𒄀 𒌷 pi2-ne-ki-ri2 Pinekiri   orthography??  
 𒁉 𒉈 𒄀 𒌷  … Pinekir Pinikir Pinigir Pirengir and Parakaras in this form also in Hurrian Anatolia !  
+
+♀ 𓃀 𓈖 𓅣 | ☿ 𓈖 𓃀 [[Nabu]] 𒀭𒀝  [[reverse]] complement pair !  
+
+𓊪 𓅮 𓈎 𓏗 పలుచని palucani platt flat thin  
+
+𓃀 _? 𓅣  Venus /Ba'ah/ later form [[Ba]]  
+
+♀ 𓃀 𓈖 𓅣 | ☿ 𓈖 𓃀 [[Nabu]] 𒀭𒀝  [[reverse]] complement pair !  
+
+𓋴 𓋹 𓈖 𓐍 <> 𔒒 [[sphinx]]
+
+# zwein
+Venus binary double star ( morning and evening star )
+[[𓋹]] [𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ [[sank]]™ < •zwank < •çphnk [[ⲱ]]
+
 
 https://en.wikipedia.org/wiki/Pinikir  
 
@@ -97,3 +108,5 @@ Typical [[wanderwort]] [[reanalysis]]
 𓃀 𓈖 𓅣 Βελέβατος "belebt" (𓈖 [[NL]] )  
 Βελέβατος => Δελέφατ Delephat Dilbat 𒀭𒀭ᵈILU White ⇔ 𒀭𒀭 Phainon "White, shining" Saturn  
 After the Old Babylonian period, Dilbat replaced Ninsi’anna as a name for Venus, becoming the regular term for the planet in astronomical tablets throughout the first millennium B.C. However, Ninsi’anna survives as the name for Venus in Neo-Babylonian copies of the Venus Tablet of Ammiṣaduqa and is invoked as one of the “gods of the night” in a Neo-Assyrian purification ritual.  
+
+𜎽𜐪𜐲 𜎯𜐪𜏌𜏵𜐲 hanek pinekirik "beloved of Pinekir" = [[Venus]]  

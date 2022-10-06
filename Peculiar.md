@@ -67,6 +67,9 @@ Sumerian: 𒈜 LUB lupo wolf
 Sumerian: 𒈜 LIK λύκος lúkos wolf  
 
 
+𓅱 pollo pollino pollito 🐥 🐣 who
+🐔 gallo 🐤 gallina [[peculiar]] que
+
 𒍝𒀊𒉼	za-ap-pan	Zwang ζυγόν zugón "yoke" Zügel  
 
 The variation of the initial consonant between  

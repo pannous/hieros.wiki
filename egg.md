@@ -15,3 +15,19 @@
 
 𓏏 𓏥 | (those who are in the ) egg |
 
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | Schwarte > Schale™ <> Schutz 𐍃𐍅𐌰𐍂𐌳𐌿𐍃 sweard zwoord "skin" ++--~
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | svhta… ~ صدفة ṣadafa 𓆇 +++  <> školjka scalp schelp 껍질 κέλυφος kéluphos !! খোল khol
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | 
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | svkht > havgit 	Armenian ?
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | swrht > saiwar̃™ @ FIN  	šar̃ɣenčʸe sʸer̃el sar̃ʔʔnʸu  gvh > huevo +++
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | sundr/sunhrt > 	aṇḍa@Indi anʀo™@Romani anid͜z@Armenian ++?
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | sunhda > aṇḍa@Indi anid͜z@Armenian +++ aṇḍa <!!!> дун dan ດອງ dǭng	deɣnuc̷,teɣnuc̷
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | sunhda > aṇḍa anid͜z nit Nisse @ Nester Geniste!! +++
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | sunhda  شنج šonj (shell) <> (s)anid͜z
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | swn.kht <?> kiaušìnis
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | gynhth > genese jaune 
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | svkht <?> suck,sucht?
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | όστρακο óstrako @ ostrich
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | egg.hard, ge.hart gehärtet  swhtei
+
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | <> seed 𓋴 𓇟 𓂋 𓂧 𓌗 

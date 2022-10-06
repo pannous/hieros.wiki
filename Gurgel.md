@@ -2,10 +2,12 @@
 
 𓄈 gù/KA 𒄘 Gurgel кърга  𓐍 𓐍 𓄈 (throat/neck)  
 𓄈 gù/KA 𒄘 Kehle  
+𓄈 gù/KA 𒄘 gueule golu@Luri 
 𓄈 gù/KA 𒄘 ყელი qˀɛli গলা gôla gol golo goiter  
 𓄈 gù/KA 𒄘 kerki/gurka ⇔ 🥒  
 𓄈 gù/KA 𒄘 गर्दन gardan  گردن  
 𓄈 gù/KA 𒄘 kou 口 cổ  คอ  khɔɔ gogae  
+𓄈 gù/KA 𒄘 KA 𒅗 口 kǒu 𒅴 kʲap@Luri Klappe "mouth"
 𓄈 gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծրակ  čɔčɾɑk (nape of neck)  
 
 𒃮 GABA < kilp < •Karba thorax 𓇥𓂋 Grenze krūškurvis կրծքավանդակ krckʿavandak կուրծք kurckʿ Gurgel  

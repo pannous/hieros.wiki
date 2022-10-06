@@ -9,11 +9,13 @@
 𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita @ [[basque]] ⇔ Eidam Adam Alter, Eltern vs 𒇻 UTU≈aita
 𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita <> ᚺᚨᛁᛏᛖ haite 𐌷𐌰𐌹𐍄𐌰𐌽 haitan heissen father-names bin …
 
+𐎱𐎡𐎫𐎠 p-i-t-a /pitā/
+
 𓆤 boss  
 𓆤 bit ⇔ patron  
 𓅭 bat ⇔ patron  
 
-
+𐎠𐎫𐎼 (a-t-r /ātar/) "fire" •fthar
 
 𒋫𒀀𒋾𒅖		/tātis/ dad, father	@ Luwian  
 

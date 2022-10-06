@@ -26,6 +26,8 @@
 𓐍 𓈖 𓏏 | (preposition) in front of, among, from, out of | kan-i@Urartu [[care]]-ante  
 𓐍 𓆑 𓏏 | (prep.) in front of, in accordance with, as well as, corresponding to | grvnt / gr.ƒnt  
 
+жантӏ žānṭ front/zahn position <> 𓊃 𓏏 𓁐 ?
+
 # [[π]]𓂋 [[π]]rund ⇔ front pu[[ma]] [[bu]][mund](mouth) ⇔
 
 𒁍𒉡 	bu-nu | face | φαινό in phenomena φαινόμενον  

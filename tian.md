@@ -1,5 +1,6 @@
 [𓌙](𓌙) 丁	ding/dīng/ting/sting ⇔ thorn [𓇮](𓇮) [D](D)[orn](𓏌)  
 
+田	tián 田儿	tiár <> tar [[kar]]
 
 天	 tiān  
 
