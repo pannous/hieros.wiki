@@ -14,3 +14,6 @@ VS
 
 
 𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | 𓆑 𓏏 <> [[beat]] <> punt punit phoenix ?
+
+𜎼𜒇𜏦 ᵖanza > Anshan
+𜐇𜏩𜎅 𜎼𜒇𜏦𜏵 zemt anzari "King of Anshan"

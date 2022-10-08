@@ -50,6 +50,18 @@ see [[KUR]]
 
 𜎂𓊖𜎂 ≈ [[Nagar]] 𒈾 ≈ [[𒆠]] @ Indus  
 
+# most corrupted forms
+Chagar
+Chogha
+Gawra
+Warka
+Uruk
+Ort
+UR
+ar
+ech
+Eck?
+…
 
 # [[𓈉]] ZARD
 The mountain root of the kar cluster, before it became to mean tell≈city/court can be reconstructed as

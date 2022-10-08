@@ -110,3 +110,7 @@ Typical [[wanderwort]] [[reanalysis]]
 After the Old Babylonian period, Dilbat replaced Ninsi’anna as a name for Venus, becoming the regular term for the planet in astronomical tablets throughout the first millennium B.C. However, Ninsi’anna survives as the name for Venus in Neo-Babylonian copies of the Venus Tablet of Ammiṣaduqa and is invoked as one of the “gods of the night” in a Neo-Assyrian purification ritual.  
 
 𜎽𜐪𜐲 𜎯𜐪𜏌𜏵𜐲 hanek pinekirik "beloved of Pinekir" = [[Venus]]  
+
+
+[[𓃹]]
+Unut (Wenet or Wenut) - A protective goddess worshipped at Hermopolis and known as "The Swift One". She was depicted as a woman with a rabbit's head or a serpent with a rabbit's head and is often referred to as "the rabbit goddess". She was associated with the god Wenenu, depicted as a man with a rabbit's head, who was an aspect of Osiris or sometimes Ra. She is known primarily from amulets showing her image.

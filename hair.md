@@ -4,20 +4,25 @@
 
 𔗒 hair < 𔗔 ₛhair/shair/scher/schopf < Schnur 𓍲 𐙪 šʳ 𓍶  
 
+𔗒 hair > ʰarriš @ Berber
+
 𓁸 θρίξ THER / DREGS 3  
 
 [𓁸](𓁸)    𓍵𓈖𓏳 mesh [[𓄟]] net 𓈖𓏏𓅐!  
-𓍲 𓈖 𓏮 𓁸 𓏥 | hair | crinal	@Etruscan cranial  
-𓍲 𓈖 𓏮 𓁸 𓏥 | hair | suma @ Hausa timo@cush  
-𓍲 𓈖 𓏮 𓁸 𓏥 | hair | Schnitt ⇔ anẓad @ Berber  
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | 𒊺 / 𒊺𒂊 šeᵒⁿ @ Elamite <> 𒊺	šeʳ šɛar shair
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | kuna 𒆪𒈾 @ Elamite
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | kundíi “hair” @Vai/Niger  
-𓍲 𓈖 𓏮 𓁸 𓏥 | hair | 𒋰𒉺𒀀𒉌𒅖		/tappānis/ hair Tupet @ top 𓁶 @ Luwian  
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | crinal	@Etruscan cranial  
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | Schnitt  
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | ašenkuk 𓁸 ≈ 采 cǎiᵏ
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | ˠanẓad @ Berber  
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | suma @ Hausa timo@cush  
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | 𒋰𒉺𒀀𒉌𒅖		/tappānis/ hair 𓍲 Tupet 头发 tóufa @ top 𓁶 @ Luwian  
 
 𓍲 𓈖 𓏌 𓏲 𓍢 Schnur  
 
-
-𓃀 𓂓 𓁸 pužža	Brahui puʈ, Baluchi phut  
-
+𓃀 𓂓 𓁸 | lock of hair | pužža	Brahui puʈ, Baluchi phut <> braid beard @ Kurd
+<>
 𓈖 𓃀 𓂧 𓏏 𓁸 | tress (of hair) | ana-… ana-braid  бөҙрә böðrä прядь prjadʹ Bund (b+hand)  
 𓈖 𓃀 𓅡 𓄿 𓁸 | wig ? | ^^ tress=Bund < θρίξ thríx “[[hair]]” [[𓎛]]  
 

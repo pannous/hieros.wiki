@@ -133,6 +133,9 @@ Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king (Krist)
 𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠
 Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam" 
 
+# 𓇓 𓈖 𓏏 zemt
+𜐇𜏩𜎅 𜎼𜒇𜏦𜏵 zemt anzari "King of Anshan"
+
 # sunki zunki •cungi king
 𒋢𒄊				su-gìr
 𒋢𒄒				su-kip

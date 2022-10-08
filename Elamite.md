@@ -28,14 +28,14 @@ Unfortunately these common number tablets are absent from egypt, so that details
 [Download Linear-Elamite Font](httpannous.cfilLinear-Elamite.ttf)  
 
 # Linear-Elamite Unicode range 0x1C380 …	(vs private range 0XE000 for research) (preliminary, use representatives!)
-𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡 𜎢 𜎣 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜎲 𜎳 𜎴 𜎵 𜎶 𜎷 𜎸 𜎹 𜎺 𜎻 𜎼 𜎽 𜎾 𜎿 𜏀 𜏁 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉 𜏊 𜏋 𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𜏻 𜏼 𜏽 𜏾 𜏿 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜒊 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒒 𜒓 𜒔 𜒕 𜒖 𜒗 𜒘 𜒙 𜒚 𜒛 𜒜 𜒝 𜒞 𜒟 𜒠 𜒡 𜒢 𜒣 𜒤 𜒥 𜒦 𜒧 𜒨 𜒩 𜒪 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒳 𜒴 𜒵 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜓎 𜓏 𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓛 𜓜 𜓝 𜓞 𜓟 𜓠 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 𜓰 𜓱 𜓲 𜓳 𜓴 𜓵 𜓶 𜓷 𜓸 𜓹 𜓺 𜓻 𜓼 𜓽 𜓾 𜓿 𜔀 𜔁 𜔂 𜔃 𜔄 𜔅 𜔆 𜔇  
+𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡 𜎢 𜎣 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜓻 𜎲 𜎳 𜎴 𜎵 𜎶 𜎷 𜎸 𜎹 𜎺 𜎻 𜎼 𜎽 𜎾 𜎿 𜏀 𜏁 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉 𜏊 𜏋 𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𜏻 𜏼 𜏽 𜏾 𜏿 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜒊 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒒 𜒓 𜒔 𜒕 𜒖 𜒗 𜒘 𜒙 𜒚 𜒛 𜒜 𜒝 𜒞 𜒟 𜒠 𜒡 𜒢 𜒣 𜒤 𜒥 𜒦 𜒧 𜒨 𜒩 𜒪 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒳 𜒴 𜒵 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜓎 𜓏 𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓛 𜓜 𜓝 𜓞 𜓟 𜓠 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 𜓰 𜓱 𜓲 𜓳 𜓴 𜓵 𜓶 𜓷 𜓸 𜓹 𜓺 𜓻 𜓼 𜓽 𜓾 𜓿 𜔀 𜔁 𜔂 𜔃 𜔄 𜔅 𜔆 𜔇  
 Currently ≈ 385 signs, up from 358  
 
 [Cuneiform Syllabary](#Cuneiform-Syllabary) representation and [correspondences](#cuneiform-correspondences) see [bottom](#Cuneiform-Syllabary)  
 
 
 # Linear-Elamite Syllabary in ancient IAOUEH ≈ YHWH form
-x	|I	|A	|O	|U	|EЯ |𜎇 ø ʿ  
+5*12|I	|A	|O	|U	|EЯ |𜎇 ø ʿ  
 ----|---|---|---|---|---|-----  
 Vʷ 	|𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎁•  
 Wᵠ	|𜐧	|𜐟	|𜒓?	|𜒙•	|𜏡	|𜎆  
@@ -51,47 +51,88 @@ L	|𜐙	|𜎇	|𜏻	|𜏿	|𜎫	|𜓟
 R	|𜒋	|𜏊	|𜎢	|𜏞	|𜏵	|𜏳  
 Z 	|𜑅?	|𜏥	|𜎄	|𜑇	|𜐇𜐎|𜒣  
 
-This table is still partially tentative and forced into our limited knowledge and cultural phonetic prejudice, that is: some reconstructed sounds are best approximations to our own system, while possibley fundamentally different. Fortunately chinese like tɕʰ… clusters seem to be absent.  
+This table is still partially tentative and forced into our limited knowledge and cultural phonetic prejudice, that is: some reconstructed sounds are best approximations to our own system, while possibly fundamentally different. Fortunately chinese like tɕʰ… clusters seem to be absent.  
 
 Elamite (alpha-)syllabary in modern form  
-5*12	|A	  |E I₂	  |I	  |O Ů U₁ |U U₂  
+•		|A	  |E I₂	  |I	  |O Ů U₁ |U U₂  
 --------|-----|-------|-------|-------|-------|------  
 ø 	𜎀 	|𜎼	 a|𜑁	 e|𜐅 	 i|𜎌	 o|𜎆 	 u|  
 b 	𜐻𜎮	|𜑾	ba|𜎩	be|𜎯	bi|𜑹	bo|𜒔	bu|𜐣 by/wy  
 c 	𜒣	|𜏥	ca|𜐇	ce|𜐎	ci|𜎄 	c2|𜑇	cu|  
 d 	𜎅	|𜏂	da|𜑠	de|𜏧𜏨	di|𜏏	do|𜏝	du|  
 ḫ 	𜎳𜑐	|𜎽	ḫa|𜎺	ḫe|𜑯	ḫi|𜏇	ḫo|𜐾	ḫu|𜎾 hal  
-k 	𜐳𜐲𜐶	|𜐩	ka|𜑤	ke|𜏌	ki|𜑳	kū|𜐺	ku|  
-l 	𜓟	|𜎇	la|𜎫	le|𜐙	li|𜏻		lo|𜏿	 	lu|  
+k 	𜐳𜐲𜐶	|𜐩	ka|𜑤	ke|𜏌	ki|𜐺	ko|𜑳	kū|  
+l 	𜓟	|𜎇	la|𜎫	le|𜐙	li|𜏻		lø|𜏿	 	lu|  
 m 	𜏔	|𜏠	ma|𜎥𜎦	me|𜓚	mi|𜎎𜎐	mo|𜎷ƒ	mu|  
 n 	𜒉𜒇	|𜎂	na|𜐪	ne|𜑊𜑎	ni|𜎝	no|𜎜	nu|  
 p 	𜎮𜐻	|𜑾	pa|𜎩	pe|𜎯	pi|𜑹	po|𜒔	pu|𜐣 py  
 r 	𜏳	|𜏊	ra|𜒋	re|𜏵		ri|𜎢	ro|𜏞	ru|  
 s 	𜑭	|𜒚	sa|𜑶	se|𜐰	si|𜎒	so|𜏼	 	su|  
 š 	𜎗	|𜎊 	ša|𜑷	še|𜑰	šr|𜓘	šo|𜓗	šu|𜑐 iš/ich  
-t 	𜎅	|𜏂	ta|𜑟𜑠	te|𜏧	ti|𜏏	to|𜏝	tu|  
+t 	𜎅	|𜏂	ta|𜑟𜑠𜑞	te|𜏧	ti|𜏏	to|𜏝	tu|  
 vᵠ 	𜎁 	|𜎼	va|𜑁	ve|𜐅 	vi|𜎌	vo|𜒓? 	vu|  
 w 	𜎆	|𜐟	wa|𜏡	we|𜐣	wi|𜏡	wo|𜒙• 	wu|  
 z 	𜒣	|𜏥	za|𜐇	ze|𜐎𜐌	ci|𜎄 	zo|𜑇	zu|  
-𜐰𜎼𜑐 𜐰𜎼𜒇 𜏥𜎂 𜐩𜒣𜏥𜐲𜎂 𜐇𜏩𜎅 𜎼𜒇𜏦𜏵
+
+𜏻 lø≈loi/löi special!? <> law oil œil 𓁹 ?
+
+# Step 12
+𜐾𜑙𜎗𜎊𜒇 𜎇𜎆𜏻𜏵	hupuššan lawløri
+𜎆𜏿𜎢𜎗(𜐕) wu₂lurošli (𜐙)
+
+𜏼𜑐𜑞𜏳 suhter "cabinet" Schachter Schachtel •Šach/Sach-Truhe 
+𜏼𜑐𜑞𜏳 suhter "cabinet" •scepter > skápur (s)kabati 
+𜏼𜑐𜑞𜏳 suhter "cabinet" save<ша́фа šáfa< שאַפֿע shafe שאַפֿקע shafke<szafa
+𜏼𜑐𜑞𜏳 suhter "cabinet" Schaup≈schååp≈shop≈skåp≈шкаф škaf spižka ئىشكاپ ishkap اشکاف eškâf
+𜏼𜑐𜑞𜏳 suhter "cabinet" szekrény skříň Schrank 
+𜏼𜑐𜑞𜏳 suhter "cabinet" shelf cupboard closet locker <> კარადა ḳarada
+𓐍 𓏏 𓅓 𓋩 𓉐 | chest, storehouse, fort | 
+
+𜎩𜓟𜏧𜐩𜏻𜏔 Peltikalim™ Baal Theo-Kaloim {theonym}   (𜓟 exact form missing)
+
+𜑳𜑰𜐳 kušik constructed, created, begotten
+𜑳𜎅𜑔 kuth guard , I guarded
+ 
+𜑳 kū 𜑳𜎅 kūt "guard" ḥāṭa 𓉗 Hut 𜑳𜎅𜑔 kūt.ḫ I guarded
+
+𜐇𜏩𜎅 𜎼𜐺𜐫 zemt akone "King ᶻArgon"
+
+
+
+# Step 11
+𜐩 ≈ 𜐫 ≠ 𜐪 in 
+𜎼𜐲𜐩𜏊 𜎩𜎅𜒇𜏊 akkara petnra "whoever rebels"
+𜎼𜐵𜐫𜏊 𜏝𜐻 𜐅𜎧𜏠 𜓻𜎗 𜏧𜒇𜏊 akkara tup₂ imema piš tinra "whoever donates a dedication on the inscription of his [Sušinak]"
+𜎼𜐵𜐫𜐪𜏊 ak.k.ka.ne.ra "whoever" ? 𜐩𜐫𜐪 scribal error or deep reason?
+𜐪
+𜎼𜐲𜐩𜏊 𜎩𜎅𜒇𜏊 
+
 
 𜐰𜎼𜑐 siah ich sah "I saw"
 𜐰𜎼𜒇 sian stone temple szentély saint sanctuary @ Zion 寺庙 sìmiào chrám ναός naós reversed
 𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃𓏏 𓁐 zant жанчы́на žančýna <> ξανθός xanthos: blond 𒃽 	GAŠAN 
-𜐩𜒣𜏥𜐲𜎂 kazzakna
-𜐇𜏩𜎅 zemt
-𜎼𜒇𜏦𜏵 anzari
+𜐩𜒣𜏥𜐲𜎂 kazzakna •may he be struck? (?)
+𜐇𜏩𜎅 𜎼𜒇𜏦𜏵 zemt anzari King of Anshan
 
+# may …
+𜎩𜎅 𜎇𜎽𜐲𜎂    pet lahakna "rebellion﹖ be supressed﹖"
+𜏊𜑭 𜎽𜓟𜏠𜐲𜎂 ras halmakna "opponent﹖ disappear"
+𜎊𜏊 𜎩𜏧𜏳 𜏌𜑾𜐲𜎂 šara petir kipakna "enemy be subdued﹖"
+
+𜑿𜎅𜏊 𜐅𜏳 𜏊𜐻𜑿𜎗 patra ir rap₂paš "he enslaved (the city) under him" [ Insušinak enslaved Huposan ]
+
+# secondary translation
 𜎩𜎅 𜎇𜎽𜐲𜎂    pet lahakna
 𜏊𜑭 𜎽𜓟𜏠𜐲𜎂 ras halmakna
 𜎊𜏊 𜎩𜏧𜏳 𜏌𜑾𜐲𜎂 šara petir kipakna
-𜑿𜎅𜏊 𜐅𜏳 𜏊𜐻𜑿𜎗 patra ir rap₂paš
 
 𓊪 𓏏 𓎛 𓀭 𓀠
 𓇳 𓉔 𓇋 𓇋 𓀁   
 𓇶 𓊪 𓏏 𓇯 𓀭 𓀢
 
+𜑿𜎅𜏊 𜐅𜏳 𜏊𜐻𜑿𜎗 patra ir rap₂paš
 
+# Step 10
 
 𜒔 ≈ 𜒜 𜒳 𜑔 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜 
 𜒔 ≈ 𜒜 form missing Desset step 10 
@@ -106,7 +147,7 @@ may mani of bronze be used by my priests﹖
 𜑤𜒐𜒔𜎮 ki₂ripu₂p (𜑤𜒋𜎂)  𜒔≈𜒜 form missing Desset step 10 
 𜏇𜎅𜏂𜐲𜎂 huttakna
 
-
+# Step 9
 
 𜏌𜎅𜏧𜒇  𜐇𜏔𜓚  𜎜𜒇 𜑤𜒋𜎂    𜑯𜎳𜐙𜎂
 kittin zemmi nun ki₂rina hih₂-li/na  
@@ -373,7 +414,7 @@ cuneiform series 𒄰 ⇔ ?
 𜏰 𜏐  
 𜑩 𜑪  
 𜐯 𜐰 𜒑  
-𜐩 𜐪 𜒵  
+𜐩 𜐪 𜒵 𜐫 
 𜏆 𜑂  
 𜏟 𜏸  
 𜐻 𜐾  
@@ -472,7 +513,8 @@ H 𜎴 𜎳 𜎲 𜎯 P
 𜏁 𜎽 𜏏 𜏑 𜏒 𜏓 𜏔  
 𜎺 𜐩 𜒵? ≠ 𜐫 ? 𜐪 = 𜐬 clearly distinguishable  
 𜎺  𜏝=𜏛 tu  
-𜐩 ka 𜎺 𜎻 ≈ 𓂓 ka 𜎵 in Harappa  
+𜐩 𜐫 ka 𜎺 𜎻 ≈ 𓂓 ka 𜎵 in Harappa  
+𜐩 ≈ 𜐫 in 
 𜓢  
 𜏳 𜏴 𜏵 𜏶 𜏷 𜏸 𜏻 𜏽 𜏹 𜏺 𜏃 𜏼 𜓓 𜐰 𜒑 𜒦 𜓔  
 𜎋 𜎌 𜎍 𐘽 ≠ 𜎏 𜎒 ≠ 𜎐 𜎑 𜎎 ≠ 𜎊 |𜒝 |𜎓 thalas/ter 𓇾 ? (hapax)  
@@ -584,12 +626,14 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎴 𜎳 𜎲 H Hundred 100? X 10*10 ⚠️ H! 𓏴 halt? whole?  
 
 # K Q 	𜏌	𜐩	𜑳	𜐺	𜑤	𜐳  
-# city special  
+# city special
+𜑳 kū 𜑳𜎅 kūt "guard" ḥāṭa 𓉗 Hut 𜑳𜎅𜑔 kūt.ḫ I guarded
 𜐺 gu gug2 @ [[Proto-Cuneiform]] 国 국 guk  
 𜏌 𜏍 𜏎 ki ≈ 𒆠 ki (ek 1)  𓊖  
 𜏌 ki 𐘺 𐩤 𐡒 𐤒 Q qoph 𓁷 capital  
 𜏌 ki 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𒅆 IGI Auge eye  
 𜐩 ka 𒆳 KUR 𓊖 gar > ǧar ≈ šar  
+𜐩 ≈ 𜐫 in 
 𜎺 ḫa 𒆳 KUR [[𒄯]] Ḫar Ḫur UR  
 𜓘 šo 𜓗 šu šar شهر šahr < sahar 𓊖 e.g. shahr-e sukhteh  
 𜓘 šo 𜓗 šu [[𒊮]] ŠÀ ⋍ [[𒁲]] SA2 šar SAR [[𒊬]] < car < [[Kar]] [[KUR]] 𓊖 𐊨 𐘾 𐀏 𔕆 𔕇 𔕈 𐙝 𐙟 𒆠 KI®  

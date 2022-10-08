@@ -1,4 +1,4 @@
-# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)  
+# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)
 
 Wanderwort, strongly related to the far-spread [[Venus]] religion and later (non-exhaustive!) Phoenician ethnie.  
 A word similar to Phoenician is needed used in a similar way as Bhuddhist, Christian and Muslim:  
@@ -140,3 +140,7 @@ Phoenix 凤 feng ⇔ 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan
 
 𓊪 𓈖 𓂝 [[𓊜]] wenden (flip) < bend ⇔  
 𓊪 𓈖 𓈎 | bail out (a boat) | panic @ banque  +++ / bank  
+
+
+𜎼𜒇𜏦 ᵖanza > Anshan
+𜐇𜏩𜎅 𜎼𜒇𜏦𜏵 zemt anzari "King of Anshan"

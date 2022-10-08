@@ -15,13 +15,16 @@
 
 Mercury @ [[Mehrgarh]]  
 
-# ♀ & ☿  
+𓄟 [[Moses]] Messiah [cosmic](cosmos) [Messengers](Ba) <> [Hermes](Mercury) ? 
+
+
+# ♀ & ☿
 𓃀 𓈖 𓅣 | 𓈖 𓃀 [[Nabu]] 𒀭𒀝 [[Venus]] [[reverse]] complement pair !  
 
 
 As other Mercury deifications, Nabu was the god of literacy, rational arts, scribes, and wisdom. "prophet" secondary?  
 
-# Mercury ≈ Spicary  
+# Mercury ≈ Spicary
 𒀯𓎼𓅱 MUL.GUR Mercury  ≈ SUB.GUR 𓇼𓎼𓅱 ≈ 𓋴 𓃀 𓎼 𓅱 "Mercury"  
 
 𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite!  

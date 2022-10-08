@@ -1,5 +1,7 @@
 DO NOT COPY ANY SIGNS OUTSIDE THIS FILE! they will be just a bunch of 𜓥𜓥𜓥𜓥 !
 
+[[harappan]] for other private font
+
 Completely unofficial mapping of private Unicode range 0xE000 to 0x1c540 so that Sublime text can render it.
 
 [Download inofficial Font](http://pannous.com/files/IndusScript.ttf) 
@@ -2266,3 +2268,4 @@ MAN 卐 Manji
 0x1cc6c 𜱬
 0x1cc6d 𜱭
 0x1cc6e 𜱮
+
