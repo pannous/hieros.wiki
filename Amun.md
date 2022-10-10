@@ -1,5 +1,5 @@
 𓇋 𓏠 𓈖 𓅆  
-Amun [𓀮](𓀮)  
+Amun [𓀮](𓀮) 𓀸
 [[min]]  
 [[menes]]  
 [[ammon]]  

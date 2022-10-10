@@ -98,3 +98,6 @@ Degen <> dacun "sharp" šulihun, šolonggo, sliceing
 𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam
 𓋴 𓇮 𓂧 𓌪 | sharp, effective, skilled | sharpth
 𓋴 𓇮 𓂧 𓈋 𓅱 𓀭 | Sopd (god) |  SuPiter Captaîn Copth 𒉺𒇻 SIPAD šìp shepherd?  
+
+ⲣⲉϥⲁⲙⲟⲛⲓ 	 m. shepherd  𓌗 𓏠 𓈖 𓃒 𓀸 √rig <> 𓋴𓌗 سارح særəḥ  𓃀 𓍢 𓇩 𓌗 𓋿 berger
+ⲣⲉϥⲁⲙⲟⲛⲓ   m. shepherd  ποιμήν poimḗn (ⲣ pro!)

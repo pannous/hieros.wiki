@@ -90,3 +90,6 @@ ma (being) => mätön -ma-ton dont-be!  (kärsiä.mätön) un¬gedultig
 [[ϫⲓⲛ]]  
 
 𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 Zaya / zaba / manya “know” @ Bantu  
+
+
+ⲙⲉⲧⲣⲉϥⲁⲙⲟⲛⲓ ⲛⲧⲉⲛ- 	 f. endurance   met'reqva.ment
