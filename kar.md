@@ -77,5 +77,11 @@ A similar related sign 𓊖 to city 𓊕 is less ubiquitous and less stable but 
 *trab-, *treb- (“room, dwelling, settlement”). Cognate with Latin trabs (“beam, rafter, roof, vessel”), Lithuanian trōbà (“farmhouse”), Welsh tref (“town, home”), Albanian trevë (“country, region, village”). 
 
 龟 turtle guiʳ 黾 ≈ frog in bronze script <> dian 田	tián 田儿	tiár 𓄛 Tier <> 𜏏	tar [[kar]] 𐘾
+甲 jiǎʳ 
+
+# 𒄯 ḪUR < [[ge]]ŠḪUR < terv
+𒄑𒄯𒎌 GIŠ.ḪUR 𓋴 𓂋 𓐍 𓂇 "designs" 设计 shèjì 설 جنسار {Jin}saar-a طرح tarh طراحی tarrâhi terv ≠ გეგმა geg[[ma]] 
 
 𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  
+
+心 ≈ ♡ ≈ 𜏏 𐘾 …  [coeur](heart) in [[oracle]]

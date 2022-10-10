@@ -17,5 +17,5 @@
 unagga (musen) = garibu, 'raven'  
 
 
-𒂊 𒆗𒌑𒅆 	e-reb šam-ši  
+𒂊𒆗𒌑𒅆 	e-reb šam-ši  
 𒂊𒆗𒌑𒅆 	sunset  

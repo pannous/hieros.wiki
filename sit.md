@@ -15,6 +15,10 @@
 𓋴 𓇛 𓅓 𓀼||sit, be seated| qqim @ Berber  
 𓍿 𓋴 𓀉||sit|[[sess]] session [[𒊭]][[𒀸]] ša-aš ⇔ cease cushion  
 
+𓈞 𓋴 𓀔 | sit | a-šib; a-ši-ib; a-ši-bat; a-ši-bu; a-ši-bu-ti; a-ši-bu-ut; a-šib-ut 
+𓈞 𓋴 𓀔 | sit | 𒀀𒈨; 𒀀𒅆𒅁; 𒀀𒅆𒁁; 𒀀𒅆𒁍; 𒀀𒅆𒁍𒋾; 𒀀𒅆𒁍𒌓; 𒀀𒈨𒌓
+𒀀𒅆𒁍 wāšibu "one who sits" "inhabitant" Ansässiger
+
 seated sedated сѣдѣти sedět सीदति sīdati  
 ⇔ stop stand steady still stell [[steh]] stetig stay = ৱসতি vasati  
 ⇔ stottern stammeln  

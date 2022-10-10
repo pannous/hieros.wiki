@@ -116,7 +116,7 @@ Cypriotic correspondences (direct/abstraction)
 𐠲 wa 𐠴 wi	 𐘧 JE walk ⇔ •go •gwo •ghwi ⇔ q ?  
 
 𐠈 ju ⇔  
-𐠄 U ewe ovis 𐁒 𐘒 𐘓 𐘔 𐚾  
+𐠄 U ewe ovis 𐁒 𐘒 𐘓 𐘔 𐚾 羊 in [[oracle]] script !
 𐠖 mi 𐘒 MI 𐘋 ME mäh 𐀘 mu 𐘕 MU muh  
 𐠌 ki 𐀥 qi •cow/capre/cattle ⇔ 𐘒 …  
 𐠏 la lamb ⋍ 𐠄 U ewe ovis 𐁒 𐘒 𐘓 𐘔  sheep-goat bock …  

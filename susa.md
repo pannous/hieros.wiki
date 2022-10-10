@@ -1,7 +1,7 @@
 Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible  
 
 𒈹𒂞𒆠 Susa
-𒀭𒈹𒂞 Susanna (Goddess)
+𒀭𒈹𒂞 Susanna (Goddess) <> Isis ?
 
 𜎒𜎗𜎂 Su-š-na Susa [[Elamite]]
 𜎒𜑰𜎂 Sušina Susa
@@ -11,6 +11,7 @@ Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible
 
 𜰫 ≈ 𜰽 Karun river ?
 
+𒋗𒀭𒈾𒆠 Šuanna [[Babylon]] ≠ Susanna Susa !? 
 
 𜎾𜎅𜏂𜏔𜎅𜏧 ה Tamʿti <> 𒋁 •Šamaša
 𜑝 𜑞 𜑟 𜑠 Temi Demi Semi 𜑝 ≈ 𒋁
@@ -131,3 +132,6 @@ Much building: baked brick temple
 Nebuchadnezzar I defeated Elam, starting Dark Age  
 
 The role played by Susa, in southwestern Iran, is an intriguing one in the history of early writing; 184 documents are known from this site, all dated to the Uruk V phase or earlier. The first cylinder sealings on clay bullae are attested in Susa by the Middle Uruk period, far earlier than in Uruk itself.  
+
+𒀭𒈹 Isis <?> 𒀭𒈹𒂞 Susanna (Goddess) @ 𒈹𒂞𒆠 Susa  <> 
+𒀭𒈹𒂞 Susanna <> ᵛInanna ♀ •Svianka 𓋴 𓋹 𓈖 𓐍  •Sbianka 𓋴 𓃀 𓇼 𓏤  star sΦαίνων

@@ -32,6 +32,9 @@ About 100 clear clusters ± some more or less identifications! => syllabary ?
 𜤊 𜤖 𜤒 𜤚 half, full, lazy gunu  𜒔 𓉺 𜑙 𜑜 𜑚 𜓒 𓉥 𓊁 palace  
 𜢽 𜢻 𜢼 𜢾 gunu moon cycles?
 𜢯 𜢴 𜢸 
+𜢳 𜢹 𜎋 𜎌
+𜘺 𜘹  
+𜛍 𜛗 see external gunu
 𜫭 ≈ 𜬜 ≈ 𜬬 ? itself ligature modifier(s) 
 
 # Ligatures
@@ -41,8 +44,10 @@ Most ligatures seem to SUPPORT the signs instead of deriving variants!!
 The only rare ligatures seem to be: 
 
 # external [[gunu]]
-𜞈 ≈ 𔖻 ≈ 𜎂•𜎂 𜑾𜑽  "nau/bath"    e.g. 𜛍 𜛗
-𜜢 ≈ 𜜷 ≈ 𜝀 ?  𜯾 𜯿 𜰀  "forks"
+𜛍 𜛗
+𜖮 𜗕 𜗖 <> 𜗋
+𜞈 ≈ 𔖻 ≈ 𜎂•𜎂 ≈ 𜑾𜑽  in   𜤼 𜤯 𜤱
+𜜢 ≈ 𜜷 ≈ 𜝀   in 𜯾 𜯿 𜰀  "forks"
 
 ^   e.g. 𜜢 𜝂  "roof"
 𜜢 𜝂 𜝅 𜝆 𜝇 𜡮 𜡧 			fork ligature with 𜜢 𜝬
@@ -62,6 +67,8 @@ The only rare ligatures seem to be:
 𜢳 𜢹 𜎋 𜎌
 𜢪 𜢮 𜎄 𜎉 𜎊 
 
+
+
 𜑽𜑽 ≈ 𜢪 ≈ 𜎄 ≈ 𜎁 … ≈ 𜎂•𜎂 ?
 𜖂 𜖎 
 𜖂 𜖐
@@ -70,6 +77,32 @@ The only rare ligatures seem to be:
 𜙕 𜱣  𜎁 ≈ 𜎂  simplified pretty sure
 𜖎 𜎌 men meander 
 𜖐 𜑽𜑽 path vs 𜑾𜑾 / 𔗐 nau2 !
+𜘹 𜘻 
+
+
+# Examples of the well recognizable 𜎂•𜎂 nau 𜎂𜎂•𜎂𜎂 meander ligatures:
+𜪜  •boat / kahn   𓊪/口
+𜪜  •path / course 𓊪/口
+𜝁  •nau 𐊵 N @ Carian 𓈖
+𜝁  river fork, mouth, delta?
+𜞶  white and blue nile?
+𜤼 ≈ 𜎂𜎂𓌹𜎂𜎂 𓈗 mar •Marine given the water connection, mr+n
+𜤼 ≈ 𜎂𜎂𓌹𜎂𜎂 Apin ≈ 𓎛 𓃀 𓃀 𓈅 𓈗 h₂ep-  ( 𒀳 )
+𜣕  •boat (bow@water) / 𓎡 kahn / 𜣎 d… r… 𜣑 z… ? could be anything ;)
+𜯾 𜯿 𜰀  𜜢 ≈ 𜜷 ≈ 𜝀 ?
+𜧐
+𜢢 𜢤 
+𜱤 
+𜗞 𜗚
+
+# 𓈖 nam <> numbers 𒉆 !?
+𜎂•𜎂 nau  𜎂𜎂•𜎂𜎂 meander, because 8 : 𓋴 𓏠 𓈖 samana 𜎒•𜎎 !?!
+𜡼 𜡽 𜡾 
+𜢥 𜢦 
+𜢺
+
+𜰫 ≈ 𜰽 Karun / Kabul river ?
+𜰽 nagar !
 
 𜚃 𜑾 B 𜑽 phonetic support for bird, water bird??
 𜙓 BUT! fish+human can be in egg too 𜑾 B 𜑽 ob,heb,water!?
@@ -82,9 +115,6 @@ The only rare ligatures seem to be:
 
 𜰦 kar pops up occasionally but may be a concrete ligature 
 𜰦 𜗃 𜮠 𜮢 𜮧 𜰫 ≈ 𜰽 𜗃 •car •course 𜮠 𜮢 carpe grab kaʳ 𓂓 𜮧 ? vs 𜮥 
-
-𜰫 ≈ 𜰽 Karun / Kabul river ?
-𜰽 nagar !
 
 # many different ligatures
 𜯱 𜯲 𜯶 𜰎 𜰖 𜰛 𜰟 
@@ -102,28 +132,6 @@ The only rare ligatures seem to be:
 𜬡 𜬤 𜫸 𜫹 𜫺 𜫻 𜫼 𜬥 row <> ray 𓇶 𓁿 ?
 𜫭 ≈ 𜫫 difference unlikely
 𜪕 𜪇 𜪜 𓊪
-
-# Examples of the well recognizable 𜎂•𜎂 nau 𜎂𜎂•𜎂𜎂 meander ligatures:
-𜪜  •boat / kahn   𓊪/口
-𜪜  •path / course 𓊪/口
-𜝁  •nau 𐊵 N @ Carian 𓈖
-𜝁  river fork, mouth, delta?
-𜞶  white and blue nile?
-𜤼 ≈ 𜎂𜎂𓌹𜎂𜎂 𓈗 mar •Marine given the water connection, mr+n
-𜤼 ≈ 𜎂𜎂𓌹𜎂𜎂 Apin ≈ 𓎛 𓃀 𓃀 𓈅 𓈗 h₂ep-  ( 𒀳 )
-𜣕  •boat (bow@water) / 𓎡 kahn / 𜣎 d… r… 𜣑 z… ? could be anything ;)
-𜯾 𜯿 𜰀  𜜢 ≈ 𜜷 ≈ 𜝀 ?
-𜧐
-𜢢 𜢤 
-𜱤 
-
-𜎂•𜎂 nau  𜎂𜎂•𜎂𜎂 meander, because 8 : 𓋴 𓏠 𓈖 samana 𜎒•𜎎 !?!
-
-# 𓈖 nam <> numbers 𒉆 !?
-𜡼 𜡽 𜡾 
-𜢥 𜢦 
-𜢺
-
 
 # inside outwards :
 𜰴 outwards 𜯫 𜯬 𜯭 𜯮 𜯯 𜒩 Ezen 
@@ -162,7 +170,8 @@ Animals:
 𜦸 would support 2≈bi≈beetle reading BUT 𜐳 kappa is locked in Elamite
 𜛍 𜛗 worm and worm gunu very abstract <> grammatical 𓆑 !
 𜙸 bat? <> 𜎻 𜐣 𜎺
-𜘺 leg like anatolian
+𜘺 leg like 𔒗 li₃/lìᵍ •leg 𔒖 LIₓ 𓄙 RE 𓏯 𓄗 ϭⲁⲗⲁⲩϫ calauč jalka jalg the leg 
+
 𜚑 𜚐 𜙻 𜙼 𜙽 mouse/scorpion <> Huhn confusion
 𜚭 what is this?
 𜛉 𜛊  select ligature: hunted?
@@ -231,28 +240,42 @@ We don't have number tablets yet, so higher numbers could be any base
 𜞰 𓂓 combining 𓆸𓆹 like in Egypt??? <<<
 𜞰 𓂓 ka supported by 𜛺 •kappa in 𜠁 𜠂 𜠃 𜠄 𜠅 𜠆 𜠇 with 𜟢𜟢 leaves/phyto? 𓇓𓇓?
 𜞰 ≈ 𜠁 => 𜛾 ≈ 𓂋 ᵏring !? <<<
-𜧻 𜨅 𒆳 𓂓 kur kar connection! <> (carp grab 𓂝) 
+𜧻 𜨅 𒆳 𓂓 kur kar connection! <> (carp grab 𓂝)  𜧵  𜧶
+𜨟 𜨠 𜨡 𜨢 𜨣 𜨤    𒀭  𓇼 𓇻  𓇺
 𜝬 𜝴 @ 𜝸 𓂝 𓂞 𓂡 𓂠 𓂦 𓂟 𓂤 𓂢 ?
  
 
-𜩀 𜩁 𜩂 𜎫 le leasure arena??
+𜩀 𜩁 𜩂 𜎫 le leasure list arena??
 
-𜕇 𜮷 𜮽 𜮺 𜮻 𜮼 <<< atomized
+𜕇 𜮷 𜮽 𜮺 𜮻 𜮼 𜕌 𜕙 𜕐 𜕝 𜐧 𜖮 𜖁 𜕺 𐀪 <<< atomized
 
-
+# MAN
+𜖮
+𜖰 male 𜗌 female ? 𓏠 feminine ? 𜑊 𜑎 [[nu]] 𒉡 女 𒊩 牛 niú
+𜗕 𜗖 𜗗 men / mun 𒊩 ? minions minors ?
+𜖸 bound captive?
+𜕺 march ?
+𜗱 libation?
+𜗙  <> 𓀘 𓀙 𓀚 𓀛 𓀜 𓀝 𓀗 
 representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 𜝇 : 𜝢 𜝣 𜝐 𜝗 𜝛 𜝟 𜝯 𜝬 𜝴 𜝮 𜝸 𜞝 𜞢
 
-
-𜕀 𜕁 𜕂 𜕃 𜕄 𜕅 𜕆 𜕇 𜕈 𜕉 𜕊 𜕋 𜕌 𜕍 𜕎 𜕏 𜕐 𜕑 𜕒 𜕓 𜕔 𜕕 𜕖 𜕗 𜕘 𜕙 𜕚 𜕛 𜕜 𜕝 𜕞 𜕟 𜕠 𜕡 𜕢 𜕣 𜕤 𜕥 𜕦 𜕧 𜕨 𜕩 𜕪 𜕫 𜕬 𜕭 𜕮 𜕯 𜕰 𜕱 𜕲 𜕳 𜕴 𜕵 𜕶 𜕷 𜕸 
-𜕹 𜕺 𜕻 𜕼 𜕽 𜕾 𜕿 𜖀 𜖁 
+# Blocks
+𜕀 𜕁 𜕂 𜕃 𜕄 𜕅 𜕆 𜕇 𜕈 𜕉 𜕊 𜕋 𜕌 𜕍 𜕎 𜕏 𜕐 𜕑 𜕒 𜕓 𜕔 𜕕 𜕖 𜕗 𜕘 𜕙 𜕚 𜕛 𜕜 𜕝 
+𜕞 𜕟 𜕠 𜕡 𜕢 𜕣 𜕤 𜕥 𜕦 𜕧 𜕨 𜕩 𜕪 𜕫 𜕬 𜕭 𜕮 𜕯 𜕰 𜕱 𜕲 𜕳 𜕴 𜕵 𜕶 𜕷 𜕸   𜕹 
+𜕺 𜕻 𜕼 𜕽 𜕾 𜕿 𜖀 𜖁 
 𜖂 𜖃 𜖄 𜖅 𜖆 𜖇 𜖈 𜖉 𜖊 𜖋 𜖌 
 𜖍 𜖎 𜖏 𜖐 𜖑 𜖒 
-𜖓 𜖔 𜖕 𜖖 𜖗 𜖘 𜖙 𜖚 𜖛 𜖜 𜖝 𜖞 𜖟 𜖠 𜖡 𜖢 𜖣 𜖤 𜖥 𜖦 𜖧 𜖨 
-𜖩 𜖪 𜖫 𜖬 𜖭 𜖮 𜖯 𜖰 𜖱 𜖲 𜖳 𜖴 𜖵 𜖶 𜖷 𜖸 𜖹 𜖺 𜖻 𜖼 𜖽 𜖾 𜖿 𜗀 𜗁 𜗂 𜗃 𜗄 𜗅 𜗆 𜗇 𜗈 
-𜗉 𜗊 𜗋 𜗌 𜗍 𜗎 𜗏 𜗐 𜗑 𜗒 𜗓 𜗔 𜗕 𜗖 𜗗 𜗘 
+𜖓 𜖔 𜖕 𜖖 𜖗 𜖘 𜖙 𜖚 𜖛 𜖜 𜖝 𜖞 𜖟 𜖠 𜖡 
+𜖨 𜖦 𜖧 𜖢 𜖣 𜖤 𜖥
+𜖩 𜖪 𜖫 𜖬 𜖭 𜖮 𜖯 𜖰 
+𜖱 𜖲 𜖳 𜖴 𜖵 𜖶 𜖷 
 𜗙 𜗚 𜗛 𜗜 𜗝 𜗞 𜗟 
+𜗅 𜗆 𜗇 𜗈 𜗕 𜗖 𜗗 𜗘 
+𜖸 𜖹 𜖺 𜖻 𜖼 𜖽 𜖾 𜖿 𜗀 𜗁 𜗂 𜗃 𜗄 
+𜗉 𜗊 𜗋 𜗌 𜗍 𜗎 𜗏 𜗐 𜗑 𜗒 𜗓 𜗔 
 𜗠 𜗡 𜗢 𜗣 𜗤 𜗥 𜗦 𜗧 𜗨 𜗩 𜗪 𜗫 
 𜗬 𜗭 𜗮 𜗯 𜗰 𜗱 𜗲 𜗳 𜗴 𜗵 𜗶 𜗷 𜗸 
+
 𜗹 𜗺 𜗻 𜗼 𜗽 𜗾 𜗿 𜘀 𜘁 𜘂 𜘃 𜘄 𜘅 𜘆 𜘇 
 𜘈 𜘉 𜘊 𜘋 𜘌 𜘍 𜘎 𜘏 𜘐 𜘑 𜘒 𜘓 𜘔 𜘕 𜘖 𜘗 𜘘 𜘙 𜘚 𜘛 𜘜 𜘝 𜘞 𜘟 
 𜘠 𜘡 𜘢 𜘣 𜘤 𜘥 
@@ -344,7 +367,7 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 𜧟 𜧠 𜧡 𜧢 
 𜧣 𜧤 𜧥 𜧦 𜧧 𜧨 𜧩 𜧪 𜧫 𜧬 𜧭 𜧮 𜧯 𜧰 𜧱 𜧲 𜧳 
 𜧴 𜧵 𜧶 𜧷 𜧸 𜧹 𜧺 𜧻 𜧼 𜧽 𜧾 𜧿 𜨀 𜨁 𜨂 𜨃 𜨄 𜨅 
-𜨟 𜨠 𜨡 𜨢 𜨣 𜨤 
+𜨟 𜨠 𜨡 𜨢 𜨣 𜨤    
 𜨘 𜨙 𜨚 𜨛 𜨜 𜨝 𜨞 
 𜨆 𜨇 𜨈 𜨊 𜨋 𜨌 𜨍 𜨎 
 𜨏 𜨐 𜨉 𜨑 𜨒 𜨓 𜨔 𜨕 𜨖 𜨗 
@@ -365,15 +388,14 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 𜪯 𜪰 𜪱 𜪲 𜪳 𜪴 𜪵 𜪶 𜪷 𜪸 𜪹 𜪺 𜪻 𜪼 𜪽 𜪾 𜪿 𜫀 𜫁 𜫂 
 𜫊 𜫋 𜫌 𜫍 
 𜫃 𜫄 𜫅 𜫆 𜫇 𜫈 𜫉 
-𜫓 𜫔 𜫕 𜫖 
-𜫛 
+𜫓 𜫔 𜫕 𜫖  𜫛
 𜫎 𜫏 𜫐 𜫑 𜫒 
 𜫗 𜫘 𜫙 𜫚 
 𜫜 𜫝 𜫞 𜫟 𜫠 𜫡 𜫢 𜫣 𜫤 𜫥 𜫦 𜫧 𜫨 𜫩 
 𜫭 𜫪 𜫫 𜫬 𜫮 𜫯 𜫰 𜫱 𜫲 𜫳 𜫴 𜫵 𜫶 𜫷 
 𜫸 𜫹 𜫺 𜫻 𜫼 𜫽 𜫾 𜫿 𜬀 𜬁 𜬂 𜬃 𜬄 𜬅 𜬆 𜬇 𜬈 𜬉 𜬊 𜬋 𜬌 𜬍 𜬎 𜬏 𜬐 𜬑 𜬒 𜬓 𜬔 𜬕 𜬖 𜬗 𜬘 𜬙 𜬚 𜬛 
 𜬜 𜬝 𜬞 𜬟 𜬠 𜬡 𜬢 𜬣 𜬤 𜬥 𜬦 𜬧 𜬨 𜬩 𜬪 𜬫 
-𜭈 𜭉 𜭊 𜭋 𜭌 
+𜭈 𜭉 𜭊 𜭋 𜭌   
 𜬬 𜬭 𜬮 𜬯 𜬰 𜬱 𜬲 𜬳 𜬴 𜬵 𜬶 𜬷 𜬸 𜬹 𜬺 𜬻 𜬼 𜬽 𜬾 𜬿 𜭀 𜭁 𜭂 𜭃 𜭄 𜭅 
 𜭆 𜭇 
 𜭍 𜭎 𜭏 𜭐 𜭑 𜭒 𜭓 𜭔 𜭕 𜭖 𜭗 𜭘 𜭙 𜭚 𜭛 𜭜 𜭝 𜭞 𜭟 𜭠 𜭡 𜭢 𜭣 𜭤 𜭥 𜭦 𜭧 𜭨 𜭩 𜭪 𜭫 𜭬 𜭭 𜭮 𜭯 𜭰 𜭱 𜭲 𜭳 𜭴 𜭵 𜭶 𜭷 𜭸 𜭹 𜭺 𜭻 𜭼 𜭽 𜭾 𜭿 𜮀 𜮁 𜮂 𜮃 𜮄 𜮅 

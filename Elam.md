@@ -2,7 +2,7 @@ see [[susa]] Todo: restore from git!?!?
 
 [[Elamite]]  
 
-# ʰElam  
+# ʰElam
 Elamite 𒄬𒆷𒁶𒋾 ḫalla-tam₆-ti /haltamti/  
 Linear 𜎾𜎅𜏂𜏔𜎅𜏧 •Halʿtamʿti  
 Hebrew עֵילָם ʿēlām  
@@ -145,3 +145,5 @@ Given that Egypt had [very strong ties](https://en.wikipedia.org/wiki/Egypt%E2%8
 
 
 𒍯 74607 𒍯 1236F CUNEIFORM SIGN KAP ELAMITE ?  
+
+𒆍𒀭𒊏𒆠 Bāb𒀭raⁿ "Gate to Iran/Elam" [[Babylon]]

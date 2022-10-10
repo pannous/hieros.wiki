@@ -3,6 +3,11 @@
 ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)  
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō 
 
+𒄢	SUN2 sún
+𒁔	SUN5	
+𒆗	SUN7	
+
+
 ṣ́ 	ፀ solar θ thalath
 
 𒀭 Deon(ger) <>

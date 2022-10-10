@@ -281,3 +281,9 @@ Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, 
 
 
 𓊪 𓈖 𓏏 | (seagoing) ship | phønit 𓊡 @ 𓊝 ⇔ causative سفينة sphynea ⇔ shipphoineat 
+
+# Akkadian bound causative úš… 𓋴
+𒌑𒊺𒆗𒈠 ú-še-rib-ma I made enter (úš)√erēbu "enter"
+𒌑𒃻𒄭𒍪 ú-šá-ḫi-zu (úš)√ahāzu take, instruct
+𒌑𒊬𒁍𒌑 úšarbuú  magnify √rabû "big" 𓅆 [[rabe]] 
+

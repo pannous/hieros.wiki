@@ -1,4 +1,5 @@
-𓎡 𓄿 𓅱 𓃾 cow!  
+𓎡 𓄿 𓅱 𓃾 #kꜣw cow 𒄞 GU4 ga@Kurd guruv گو geow güe cow โค koo Kuh 𓃾 אָקס ёгюз ögüz үгеҙ ügeð 𒄞 GUD 公牛 gōngniú "ox" 
+
 
 [𓃒](𓃒) #ka in 𓈪 Ka-Ka'm Ka-khem nome
 
@@ -7,6 +8,8 @@
 𓂓 𓃒 kar > שור šor 𒄞𒌉 ⇔ stier [[Taur]]  
 𓂓 𓃒 kar(bull) > គោបា koo baa  
 𓂓 𓃒 [[bu]]ka бұқа buqa بوغا boğa  býk  פר par ⇔ [[bock]]  
+𓂓 𓃒 ökör 𐰈𐰛𐰈𐰕 / 𐰈𐰛𐰈z /öküz/ اوكوز öküz Ochse ox եզն ezn 
+
 
 [[𓃾]][[𓄚]][[𓃽]][𓃖](𓃖)  
 

@@ -1,4 +1,5 @@
-[[𓃀]] [𓄗](𓄗)  
+[[𓃀]] [𓄗](𓄗) 𔒗 li₃/lìᵍ •leg 𔒖 LIₓ 𓄙 RE 𓏯  
+𓂾 ⋍ 𓋴𓃀𓏘 šepíqa ϣⲟⲡ spike
 𓂾 ⋍ 𓋴[[𓃀]]𓏘 sċanca shank > ankle  
 𓂾 ⋍ 𓋴[[𓃀]]𓏘 sċanca shank < टङ्क ṭaṅka  
 𓂾 ⋍ 𓋴𓃀𓏘 ϭⲁⲗⲟϫ σκέλος skélos skeleton  
@@ -6,7 +7,7 @@
 𓂾𓃀 ≈ 
 Coptic: ϭⲁⲗⲁⲩϫ calauč  
 Finnish: jalka  
-Estonian: jalg leg  
+Estonian: jalg leg <> walk
 
 لنگ leng leg limb limp lug@ Kush  
 लङ्ग laṅga “lame" => [[long]] langsam  

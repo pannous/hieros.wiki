@@ -76,6 +76,12 @@ Unfortunately there were strong (linguistic) connections between child and serf 
 ```  
 [𓋴](𓋴) [𓆓](𓆓) 𓏏 𓀔 Gast guest , foster child  
 
+
+# 𓀔 Bube 𓅭 𓏏 bat in
+𓈞 𓋴 𓀔 | sit | a-šib; a-ši-ib; a-ši-bat; a-ši-bu; a-ši-bu-ti; a-ši-bu-ut; a-šib-ut 
+𓈞 𓋴 𓀔 | sit | 𒀀𒈨; 𒀀𒅆𒅁; 𒀀𒅆𒁁; 𒀀𒅆𒁍; 𒀀𒅆𒁍𒋾; 𒀀𒅆𒁍𒌓; 𒀀𒈨𒌓
+𒀀𒅆𒁍 wāšibu "one who sits" "inhabitant" Ansässiger
+
 person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā bint ben [[bone]] bin παῖς  
 παῖς paîs fils παίδιον paídion paedo pedo pedi παιδί paidí потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן béten बेटा beṭā  
 

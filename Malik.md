@@ -1,7 +1,8 @@
+王 ≈	 A̲̅  𓌺̲ "mark" מָרָא mārā marquis Markus  
+
 malik “king”  
 
 mālik मालिक  
-
 
 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]]
 

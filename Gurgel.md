@@ -10,6 +10,9 @@
 𓄈 gù/KA 𒄘 KA 𒅗 口 kǒu 𒅴 kʲap@Luri Klappe "mouth"
 𓄈 gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծրակ  čɔčɾɑk (nape of neck)  
 
+囗 ≈ ㅂ ≈ 𓎟 kuhle/kehle/hole 𓎡 <> gurgel
+
+
 𒃮 GABA < kilp < •Karba thorax 𓇥𓂋 Grenze krūškurvis կրծքավանդակ krckʿavandak կուրծք kurckʿ Gurgel  
 𒃮 GABA thorax, chest, breast, front  
 

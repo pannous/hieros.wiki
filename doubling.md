@@ -95,3 +95,6 @@ i-i-ti wāte waten "walk"
 𓎼 𓃀 𓎼 𓃀 𓀉 𓅪 | be lame | Krüppel 
 
 𓂝 𓅓 𓂝 𓅓 𓐢 | container (for bread etc..) | amphore ? [[doubling]]
+
+
+𓍯 𓍯 𓏏 𓍢 [[cord]] rrod <> [[𓌗]] rigid ridge ⇔ rope Reif robber [𓍱](𓍱) ?   

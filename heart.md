@@ -4,7 +4,7 @@
 𔖂 za 𓄣 ♡ COR heart L341 ⇔ 𔕙 ḫu •ḫor ⇔ heart 𔖃 •co ≠ L333  
 
 
-1. 𒊮 •kord cordial cœur “heart” PIE *ḱḗr Kerze 心 ko̞ko̞ɺo̞ 	'heart'  
+1. 𒊮 •kord cordial coeur cœur “heart” PIE *ḱḗr Kerze 心 ko̞ko̞ɺo̞ 	'heart'  
 2. 𒊮 libbu “heart” 𒈜𒁍 lib-bu heart  
 3. 𒊮 šag4 “sack” ⇔ 𓋳?  
 
@@ -14,7 +14,7 @@
 𔘓 coeur ♡ ⇔ corn horn  
 𔗴 heart ⇔ 𔐛 head 𔐚 #FRONS forehead 𔐛  
 
-# affection  
+# affection
 ἀγαπάω agapáō > אגב ʾḡḇ >  𐎀𐎅𐎁 ảhb > אָהַב ʾaháḇ  أَحَبَّ ʾaḥabba al'haba love  
 а-гәаҧха-ра (a-g°apxa-ra, “to like, wish, love”) гуапэ (g°āpă), Kabardian гуапэ (g°āpă, “nice, cordial, pleasurable”),  
 all three containing the Northwest Caucasian word for “heart”, Adyghe гу g° агəы	ɑɡəɨ  

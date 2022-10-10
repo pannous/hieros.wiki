@@ -2,6 +2,8 @@
 
 𓂧 𓅱 𓂡 √[[don]] (give, place) > [[do]]  
 
+天 𐀪 tiān theon deon don 𐀪 大 𐂀 人  𒀭 Dingir ≈ Tingir 天 tiān 
+
 da-/ta- (to take) [IE *dó- (to give, to take, to exchange), CA *da- (to give)] 𓂧 𓅱 𓂡 / 𓂞 !!!  
 
 𒁺𒉌𒄴;𒁺𒉌𒄩;𒁺𒈾𒀸;𒁺𒈾𒋡;𒇷;𒇷𒄴;𒇷𒅅 duna-; duni-; du-ni-h; du-ni-ha; du-na-áš; du-na-qa don	"give"  

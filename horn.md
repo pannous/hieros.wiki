@@ -4,6 +4,10 @@
 
 𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость** > עצם etzem Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁ 𒄩𒀀𒀸𒊭 ḫāssa …  
 
+𓈎 𓋴 𓌟  •qag <>
+
+玨 ≈ 羊羊 ≈ 玉玉 kak kˠʌk̚ gok giác jades!? "corner, horn" <> 斑 琵 琶 ban bone …
+
 [[𓄙]] carn खुर khur ក្រចក krɑcɑɑk K(Hufe) 𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость ჩლიქი  
 
 ☽ տարի tari 𐌕𐌉𐌖𐌓 tiur [[𒋫]] [[taur]]ᵒⁿ > corn > horn  

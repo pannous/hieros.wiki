@@ -1,5 +1,5 @@
+[[𓏠]]
 [𓋉](𓋉)  
-
 𓋊 Menes 𓋉 Khmin 𓃝 Khmun  
 
 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]]

@@ -1,6 +1,7 @@
 # 𓐍 𓂤 𓏏 𓏛 𓏥 guard
 [[𓂤]]  
 𓉗 hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
+[[𓉕]]
 [𓐩](𓐩)  [[kur]]ᵗ < court < guard < ge.ward but a productive root of its own, with [[reanalysis]] gvr.de  
 [[𓌗]] guard ⇔ [[se]]cured [[secure]] 𓋴 𓌗 𓂋 𓎗 𓅱 𓆓 𓏛  
 [[𓏘]] [kudurru](https://en.wikipedia.org/wiki/Kudurru) גדר gader Gatter fence ⇔ [[guard]]  
@@ -10,6 +11,11 @@
 
 𜑳𜎅 kut guard
 𜑳𜎅𜑔 I guarded
+
+[[𒋞]] GAR₈ [[𓉕]] gàrradh קִיר kir кереге kerege 𒂍𒋞 veggur சுவர் cuvar "wall" > سور sūr <>  𓉧𓉔 <> guard
+𒋞 gar8 course karaa carretera sore  شَارِع šāriʿ सड़क saṛak ڕێگە [[s]]rêge ರಸ್ತೆ raste road  
+𒋞 gar8 callis calle calla 𑀕𑀮𑀻 galī गली galī 길 gil சாலை cālai κέλευθος kéleuthos kelias ceļš жол <?> gait, gate  
+𒋞 gar₈ <> guard <> ግድግዳ gədgəda კედელი ḳedeli "wall" 
 
 
 ح و ط ḥ-w-ṭ ḥāṭa Hut [[guard]]  

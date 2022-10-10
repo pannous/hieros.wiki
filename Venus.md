@@ -4,10 +4,10 @@
 
 𓋹 𓈖 𓐍 ⲱⲛϧ Phoenike [[Venus]] ⲱ
 
-𓃀 𓈖 𓅣 Venus ≈ Phoenike [[phoenix]]
+𓃀 𓈖 𓅣 Venus ≈ Phoenike [[phoenix]] ⚲
 
-𜎯𜐪𜏌𜏵 Pinikir "Venus" = ᵛInanna  
-𒑙 𒉈 𒄀 𒌷 pi2-ne-ki-ri2 Pinekiri   orthography??  
+𜎯𜐪𜏌𜏵 Pinikir "Venus" = ᵛInanna    
+𒑙 𒉈 𒄀 𒌷 pi2-ne-ki-ri2 Pinekiri https://en.wikipedia.org/wiki/Pinikir  orthography??  
 𒁉 𒉈 𒄀 𒌷  … Pinekir Pinikir Pinigir Pirengir and Parakaras in this form also in Hurrian Anatolia !  
 
 ♀ 𓃀 𓈖 𓅣 | ☿ 𓈖 𓃀 [[Nabu]] 𒀭𒀝  [[reverse]] complement pair !  
@@ -24,8 +24,9 @@
 Venus binary double star ( morning and evening star )
 [[𓋹]] [𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ [[sank]]™ < •zwank < •çphnk [[ⲱ]]
 
-
-https://en.wikipedia.org/wiki/Pinikir  
+# 𒀭𒌋𒐊 Ishtar 𓇼 Isis ᵛInanna
+𒀭𒌋𒐊 ᵈ15 fünfteen ≈ Venus ᵛInanna
+𒀭𒌋𒐊 ᵈ15 Ishtar 𓇼 star <> Astra [[Ashur]]
 
 # Phoenus  male in the morning  
 # Phoenite female in the evening  

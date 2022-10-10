@@ -66,9 +66,10 @@ bind ⇔ [[cord]]
 
 # other notable roots
 
-## rig
+## rig [[𓌗]]
 𒋆𒋢 	rik-su rigging PIE *reyg- “to bind”  
 𒋆𒋢 	binding, bond, knot  
+
 
 𒊏𒅗𒋢 	ra-ka-su  rik𐍃 Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”  
 𒊏𒅗𒋢 	to bind  
@@ -84,6 +85,8 @@ bind ⇔ [[cord]]
 => [[𓌝]] 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/  
 
 ## zurren
-zurgi ზურგი = [[back]] #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
+zurgi ზურგი = [[back]] zurück #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
+zurig <> √ר־כ־ב r-c-b rück-up
+𓌗 rig rigga <> ligare (bind) <> [[ride]]
 
 𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ to bind [[syn]] [[[con]] !
