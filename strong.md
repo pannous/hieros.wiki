@@ -1,4 +1,4 @@
-# strong  
+# strong
 
 𓂝 𓂞 𓂦 𓂡 ء ي د	ʾ-y-d !  
 
@@ -13,3 +13,5 @@
 𓄊 𓋴 𓂋 𓂡 •Kraft (strong, strength, power)  
 
 𒅆𒀧𒄩𒀝 ši-il-ha-ak	stark "strong" (𒅆𒅋𒄩𒀝) vs 𒅖𒌇𒊏	iš-tuk-ra	a¬stark schwach  
+
+𓂧 𓈖 𓋴 𓍖 𓊌 dense [[𒆗]]𒉌𒅖 danniš [[𒁕]]𒉌𒅖 strong => ú-dannina  𒌑𒆗𒉌𒈾 strenthen 𓂧≈str?

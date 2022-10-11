@@ -704,7 +704,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜓚 MIⁿ MU₂ 𜒷 𒊩 MUN 𓈟 𓈞 inn 𜑌 (feminine)  
 𜓚 with stroke ≈ 𜐛𜒷 variant missing in font  
 𜎷 ≈ 𜓚 ≈ 𜐛 ≈ 𜓻 MU₂ mask masken skin (missing precise glyph!)  
-𜎤 me @west mesh 𜎤 𜎦 = 𜎥 𜎨 me ≈ 𜎧 ?  
+𜎤 me @west mesh 𜎤 𜎦 = 𜎥 𜎨 me ≈ 𜎧 ?  (համաստեղություն hamastełutyun komstêr constellation ομάδα omáda "group")
 𜎦 me ≈ 𓆎 km in 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”  ( 𜎦 ≈ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun χίμαιρα )  
 𜎥 me @east 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL  
 𜏠 medin marina 𓈗  

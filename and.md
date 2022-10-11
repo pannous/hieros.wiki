@@ -12,6 +12,13 @@ END! used at the end of a list to indicate the last item
 ![](https://user-images.githubusercontent.com/516118/114433073-adb13f80-9bc1-11eb-9a64-9681a2fadf03.png)  
 𒌑 U ú vs [[aug]] [[𒅇]] u. & आणि āṇi and  
 
+# auch 𐌰𐌿𐌺
+𒀝 AK 𒀀𒀝;𐎹𒀝;𒄿𒀝;𒀀𒀀𒀝  ayak; a-ak; ya-ak 𐌰𐌿𐌺 auk auch ye'ek	 "and" @ Elamite
+𒅇 •ak •auch 𐌰𐌿𐌺 •Eck 
+𒅆 IGI 
+𒌋 •ECK [[𒌋]] ≈ [[𐎓]]	ʿ  	ʕ 	𐤏 	ܥ 	ע 	ع
+
+
 Ⰻ   I   I   И   /i/, /j/    I/ižei  I/izhey     and     Possibly shape of a fish[35]  
 
 𓎛𓈖𓂝 ⲛⲉⲙ [[nam]] nimm=mit ↯ ⇔ 𓅓 𓂟 , 𓅓 𓂝 መኑ [[manu]]  

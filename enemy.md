@@ -1,17 +1,30 @@
-# enemy  
+# enemy
 
 թշնամի  tʰəʃnɑmi > tusnemy դուշման dušman [[2nd]] fiend⇔friend  
 opponent ⇔ partner ⇔ nemesis (retribution)  
 
 𓐍𓏏𓆑 ceteri : [[other]] "4th" outside of biblical trinity?  
 
-𓐍 𓏏 𓆑 𓀀||enemy|χθρός cetervi *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet!  𓐍𓏏𓆑 +++++  
-𓐍 𓏏 𓆑 𓀀||enemy|Ketzner خَصْم ḵaṣm عدو ʿadu *qadvn Kretev  KUR𓆑!  
+
+𓐍 𓏏 𓆑 𓀀||enemy| χθρός cetervi *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet!  𓐍𓏏𓆑 +++++  
+𓐍 𓏏 𓆑 𓀀||enemy| Kreutzer 𒉽𒎌 KÚR[dan]𓏥 "enemy" 
+𓐍 𓏏 𓆑 𓀀||enemy| Ketzner خَصْم ḵaṣm عدو ʿadu *qadvn Kretev  KUR𓆑!  
 𓐍 𓏏 𓆑 𓀏||enemy| 𓊤𓅱𓀐 жоо kaaway gelyn  
 𓐍 𓏏 𓆑 𓀏||enemy| դուշման dušman > tʿšnami zenemy 𓆑 敌人 dírén 2nd  
 
-𓐍 𓏏 𓆑||enemy|χθρός enemy GR +++ ☑ ceteri@Krete Crète Kurden > Karian 'Katzen' DE +++  
+𓐍 𓏏 𓆑||enemy|χθρός enemy GR +++ ☑ ceteri@Krete Hatti Crète Kurden > Karian 'Katzen' DE +++  
 𓐍 𓏏 𓆑||enemy| Kater⇔Katzen ! / Ketzener / ←?ƒ> רר shârar shaw-rar' ? צרר tsârar shûr etc / ⇔ tsade: hunt  
+
+𓐍 𓏏 𓍔 𓄿 𓈉||(locality) Hatti  
+𓎡 𓆑 𓍘 𓅱 𓈉||(locality) Crete !| Koufonisi (island) ⇔ Phoenitia 
+
+𓐍 𓏏 𓆑 𓁷 𓏤||in front of, in the presence of|κᾰτᾰ́  (against, towards, into … ) ⋍court  
+𓐍 𓏏 𓆑||(adv.) accordingly|καθό according съответно sǎotvetno соотве́тственно sootvétstvenno  
+
 
 𓐍 𓋴 𓍙 𓆑||opponent|Caspians  
 𓐍 𓋴 𓍙 𓆑||opponent|coursan ≠ courtesan / רר shârar shaw-rar' enemy / courtesanƒ / Kassend ?? / Katzent? / Cousin? / Jason? / קים qîym keem ƒ  
+
+𓊤 𓇋 𓇋 𓀜 𓀏 enemy ⇔ opponent [[contra]]hent:  
+
+(𒇽 𒉽𒎌 𒅀 my enemies)

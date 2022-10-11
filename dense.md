@@ -12,6 +12,7 @@
 𓂧 𓈖 𓋴 𓍖 𓊌 dãssu @ Hittite δασύς деза	dezə  
 𓂧 𓈖 𓋴 𓍖 𓊌 de.nakkis 𒈾𒀝𒆠𒅖 @ Hittite <<<  
 𓂧 𓈖 𓋴 𓍖 𓊌 dang dank tunk ತೂಕ tūka @ Dravidian <> thick dick
+𓂧 𓈖 𓋴 𓍖 𓊌 danniš [[𒆗]]𒉌𒅖 [[𒁕]]𒉌𒅖 => ú-dannina  𒌑𒆗𒉌𒈾 strenthen
 𓂧 𓈖 𓋴 𓍖 𓊌 canathta കനത്ത kanat̪t̪a @ Dravidian
 𓆓 𓈖 𓋴 𓍘 𓏜   qanathta കനത്ത kanat̪t̪a @ Dravidian
 

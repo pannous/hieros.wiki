@@ -9,7 +9,7 @@ Pinikian / Piniker := Follower of the Phoenike (Pinikism?) religion:
 𓃀 𓈖 𓏌 [𓅂](𓅂) heron ⋍ bennurang “Bennu” bird  
 𓃀 𓈖 𓏌 [𓅱](𓅱) 𓅣 heron ben.huron ⇔ phoenix 𓅡 pyro.niao ?  
 𓃀 𓈖 𓏌 [𓅂](𓅂) •[[ה]]brn he'bronze he'brown > hebron > Hebrew, heron  
-𓍲 𓈖 𓏏 𓏮 𓅣||heron| bunt? ᵠheronit? ⇔ pyro [[fire]]  
+𓍲 𓈖 𓏏 𓏮 𓅣 | heron| bunt? ᵠheronit? ⇔ pyro [[fire]]  
 
 𓃀 𓈖 𓅣 [[Venus]] !  
 
@@ -144,3 +144,7 @@ Phoenix 凤 feng ⇔ 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan
 
 𜎼𜒇𜏦 ᵖanza > Anshan
 𜐇𜏩𜎅 𜎼𜒇𜏦𜏵 zemt anzari "King of Anshan"
+
+
+𓎡 𓆑 𓍘 𓅱 𓈉 | Crete !| Koufonisi (island) ⇔ Phoenitia 
+𓐍 𓏏 𓍔 𓄿 𓈉 | Hatti  

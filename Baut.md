@@ -5,6 +5,8 @@
 [[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
 𒀉𒂦 baut < protect 𒀉𒂦𒅅 ?  
 
+𓀨 𒀊𒋾𒅅𒈠 bautiq.me 𓀨 √patāqu build [[𓊅]] 
+
 Butze <> putz bʊdʒar "dirty"
 
 𔑛 baut πta₆ build …  
