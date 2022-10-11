@@ -1,8 +1,8 @@
-# curve ⇔ [[circle]] [[kur]][[beith]]
+# curve ⇔ [[circle]] [[kur]][[beith]]  
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
-[[𒋞]] GAR₈ [[𓉕]]  קִיר kir <> curve
+[[𒋞]] GAR₈ [[𓉕]]  קִיר kir ⇔ curve  
 
 [[𓏘]] Kerbe ⇔ curve  
 

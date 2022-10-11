@@ -35,7 +35,7 @@ zurgi ზურგი => festzurren
 
 ⲫⲁϩⲟⲩ phaḫou পাছা pacha buttocks   ⇔ back  
 
-# pack @ Pack(Vieh)
+# pack @ Pack(Vieh)  
 𒉺𒄩 paha; pa-ha Pack-Esel Pferd  
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | hump | ⇔ {ass}equippe 𓃘 𓃗 => 𒊍 Egyptian Horse = ass?  

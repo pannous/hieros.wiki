@@ -1,6 +1,6 @@
 Metals are part of a syllable carousel, revolving around roots for 'shine':  
 
-𓋞 ≈ 𒆬
+𓋞 ≈ 𒆬  
 
 𓋞 𓋟 𓋠 𓋡 𓋢 𓋣  
 

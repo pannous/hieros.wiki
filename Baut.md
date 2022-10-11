@@ -5,9 +5,9 @@
 [[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
 𒀉𒂦 baut < protect 𒀉𒂦𒅅 ?  
 
-𓀨 𒀊𒋾𒅅𒈠 bautiq.me 𓀨 √patāqu build [[𓊅]] 
+𓀨 𒀊𒋾𒅅𒈠 bautiq.me 𓀨 √patāqu build [[𓊅]]  
 
-Butze <> putz bʊdʒar "dirty"
+Butze ⇔ putz bʊdʒar "dirty"  
 
 𔑛 baut πta₆ build …  
 𔑛𔒴.𔓷 bautanu.ḫaᵇ ich habe gebaut ⇔ 𒁀 𒉡  ba-nu •bauen בָּנָה  
@@ -68,7 +68,7 @@ húsbóndi husbond poon Hausherr  𐍆𐍂𐌰𐌿𐌾𐌰 ⇔ сто́пан st
 
 
 
-# 𓆣 beetle ⇔ baut
+# 𓆣 beetle ⇔ baut  
 𒉺𒋫𒄣 	pa-ta-qu pyutk Tocharian +++  
 𒉺𒋫𒄣 	pa-ta-qu pyutk > վիճակ vičak ⇔ עיצב itsév πλάσσω plássō  
 𒉺𒋫𒄣 	create, to shape  

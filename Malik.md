@@ -4,7 +4,7 @@ malik “king”
 
 mālik मालिक  
 
-𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]]
+𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]]  
 
 Malku=šarru (king/[[shar]]) in Kassite  
 

@@ -11,7 +11,7 @@
 𓇓 𓏏 𓈖 ⋍ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 sunki; zunki; su-kip; su-un-gìr; su-un-ki-ir; su-un-ki-ip; su-un-ki-kip	 king congir  
 𓇳 sun-king RA-Moses …  
 
-𒂗 𒂗𒂗 EN EN.EN lord of lords, king of kings
+𒂗 𒂗𒂗 EN EN.EN lord of lords, king of kings  
 
 𒌋𒌋 man •[[Amun]] shar² [[☾]]☾  տարի tari 𒋫  
 𒌋𒌋 •caesar quasir xerxes [[shar]]² king of kings ⇔ 𐏎 Ashur  
@@ -21,7 +21,7 @@
 [[𒀭]]𒊬 [[𒂵]]𒉌 𒈗𒌷 Shar-kali-Sharri king of [[all]] kings  
 [[𒈗]]𒌷  Shar / Sharri (Akkadian)  
 
-𒋢𒄊 𓇓 𓂋 su-gìr > [[shar]] see 𒋢𒌦𒄊	 su-un-gìr [[king]]
+𒋢𒄊 𓇓 𓂋 su-gìr > [[shar]] see 𒋢𒌦𒄊	 su-un-gìr [[king]]  
 
 𒁹𒋡𒊒 	tiz-qa-ru de'šahīr شَهِير  ⇔ shar  سرشناس saršenâs  
 𒁹𒋡𒊒 	exalted, prominent  

@@ -1,4 +1,4 @@
-# sheep < [[capre]]
+# sheep < [[capre]]  
 
 𒇻 Lamm < ram  
 𒇻 UDU / UTU < ʰaita@Latvian < hidu 𒄭𒁺	hi-du@Elam < •ǧudu 𒇇 𒄞 GUD [[goat]] [[cattle]] kaṭh "sheep"  
@@ -42,7 +42,7 @@ caprice ⇔ surprise rise
 𓊃 𓂋 𓃜||ram, sheep|crp capri sheep? syrer? zyram? serb?  
 𓊃 𓂋 𓃜 ||ram, sheep|zrm the ram syram [[bu]]ram ⇔ бара́н barán  
 
-# ewe
+# ewe  
 𒇇 u3 ewe  
 𐀥	OVIS ávi-  
 𓃛	Vieh eVe  
@@ -54,7 +54,7 @@ caprice ⇔ surprise rise
 
 𓃀 𓅡 𓇋 𓇋 | foot-ewer  
 
-# [[bock]]
+# [[bock]]  
 𒁍𒃵𒌅 	bu-qam-tu  
 𒁍𒃵𒌅 	ewe lamb  
 𒁍 buᵏ 𒂊𒁍 	e-pu to bake  
@@ -87,17 +87,17 @@ Punic: 𐤔 s (sheep)
 
 𒊑 𒂍𒌝 re'ûm, “to pasture” «roam»  رَاعِي rāʿī “herdsman” רֹעֶה roʿɛ̂ “herdsman”  
 
-# sharp carve
-Degen <> dacun "sharp" šulihun, šolonggo, sliceing 
-𓈖 𓈙 𓅓 𓌪 | cut, sharpen ? | 
-𓌒 | sharpen (a knife) | 
-𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ acer սուր sur sure  চোকা süka sicher о́стър óstǎr 𓇮@𓇼 spitz 𓋴𓇼𓃀 +++
-𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ qu‍r‍č‍a  хурц khurts > guzz, güss acutus <> accurate 𓂝𓈎𓂭𓂭𓏜  ὀξύς? +++
-𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ > kaifi ≠ 𓆓 𓋴 𓅪 ?
-𓋴 𓇮 𓂧 𓌪 | sharp | שָׁנוּן shanún @hand <> schneid(ig)
-𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam
-𓋴 𓇮 𓂧 𓌪 | sharp, effective, skilled | sharpth
+# sharp carve  
+Degen ⇔ dacun "sharp" šulihun, šolonggo, sliceing  
+𓈖 𓈙 𓅓 𓌪 | cut, sharpen ? |  
+𓌒 | sharpen (a knife) |  
+𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ acer սուր sur sure  চোকা süka sicher о́стър óstǎr 𓇮@𓇼 spitz 𓋴𓇼𓃀 +++  
+𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ qu‍r‍č‍a  хурц khurts > guzz, güss acutus ⇔ accurate 𓂝𓈎𓂭𓂭𓏜  ὀξύς? +++  
+𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ > kaifi ≠ 𓆓 𓋴 𓅪 ?  
+𓋴 𓇮 𓂧 𓌪 | sharp | שָׁנוּן shanún @hand ⇔ schneid(ig)  
+𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam  
+𓋴 𓇮 𓂧 𓌪 | sharp, effective, skilled | sharpth  
 𓋴 𓇮 𓂧 𓈋 𓅱 𓀭 | Sopd (god) |  SuPiter Captaîn Copth 𒉺𒇻 SIPAD šìp shepherd?  
 
-ⲣⲉϥⲁⲙⲟⲛⲓ 	 m. shepherd  𓌗 𓏠 𓈖 𓃒 𓀸 √rig <> 𓋴𓌗 سارح særəḥ  𓃀 𓍢 𓇩 𓌗 𓋿 berger
-ⲣⲉϥⲁⲙⲟⲛⲓ   m. shepherd  ποιμήν poimḗn (ⲣ pro!)
+ⲣⲉϥⲁⲙⲟⲛⲓ 	 m. shepherd  𓌗 𓏠 𓈖 𓃒 𓀸 √rig ⇔ 𓋴𓌗 سارح særəḥ  𓃀 𓍢 𓇩 𓌗 𓋿 berger  
+ⲣⲉϥⲁⲙⲟⲛⲓ   m. shepherd  ποιμήν poimḗn (ⲣ pro!)  

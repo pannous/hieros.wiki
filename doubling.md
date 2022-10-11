@@ -83,7 +83,7 @@ See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 �
 
 𒈝𒋛𒊒 	ḫum'si-ru •kumā' 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 | shrew | ⇔ Hamster Tier ⇔ 鼠 tshr  щур ščur  
 
-# Luwian orthography
+# Luwian orthography  
 
 https://en.wikipedia.org/wiki/Luwian_language#Cuneiform_Luwian  
 
@@ -92,9 +92,9 @@ This could also be interpreted as double use of a sign similar to hebrew v/u :
 i-i-ti wāte waten "walk"  
 
 
-𓎼 𓃀 𓎼 𓃀 𓀉 𓅪 | be lame | Krüppel 
+𓎼 𓃀 𓎼 𓃀 𓀉 𓅪 | be lame | Krüppel  
 
-𓂝 𓅓 𓂝 𓅓 𓐢 | container (for bread etc..) | amphore ? [[doubling]]
+𓂝 𓅓 𓂝 𓅓 𓐢 | container (for bread etc..) | amphore ? [[doubling]]  
 
 
-𓍯 𓍯 𓏏 𓍢 [[cord]] rrod <> [[𓌗]] rigid ridge ⇔ rope Reif robber [𓍱](𓍱) ?   
+𓍯 𓍯 𓏏 𓍢 [[cord]] rrod ⇔ [[𓌗]] rigid ridge ⇔ rope Reif robber [𓍱](𓍱) ?  

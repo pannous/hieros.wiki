@@ -36,9 +36,9 @@ Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽
 𓏯 λ l 𔖱 𔖲 ra 𓄙 RE 𔒖 𔒗 li₃/lì 𔗽 laₓ 𐘙 le 𐀩 re 𔗹 hor 𔓜 [[𓇷]] [[𓇸]] [[𓇹]] [[𓇺]]  
 
 4 𔖻 mi 𓊏 󴇶 󴇷 󴇸 󴇹 󴇺 󴇻 󴇼 󴇽 󴇾 󴇿 󴈀 󴈁 󴈂 󴈃 󴈄 󴈅  
-5 𓏾 𐄋 𐄔 ḫamiš 
-7 𒅓 IMIN 𓏠 •емн 
-8       𓋴 𓏠  восемн 𒈫*𓏽
+5 𓏾 𐄋 𐄔 ḫamiš  
+7 𒅓 IMIN 𓏠 •емн  
+8       𓋴 𓏠  восемн 𒈫*𓏽  
 
 𒅎 IMᵒⁿ Amun 𓂝 4/8 cardinal directions?  
 

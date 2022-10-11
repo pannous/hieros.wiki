@@ -32,7 +32,7 @@ bu-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal
 2. [𓃀𓍢](𓃀𓍢)𓄤 bein'fair = beauty  
 3. नग्न naken => नग्नपनि nakedness -पनि ⋍ being 𓃀𓍢 -pean / -pion  
 
-# Related suffix -𓇋𓇋
+# Related suffix -𓇋𓇋  
 𓇓𓏏 sultan => 𓇓 𓏏 𓇋 𓇋 Sultanei (kingship)  
 𓇓 𓏏 𓇋 𓇋 𓏏 𓏛 kingship : sultanate  
 

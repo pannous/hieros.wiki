@@ -1,4 +1,4 @@
-[𓋴](𓋴) S Γ ˢ -𐍃  󴚱 [[𓋿]]
+[𓋴](𓋴) S Γ ˢ -𐍃  󴚱 [[𓋿]]  
 [[𓈙]] Š S C  
 [[𓊃]] Z Ś  
 [[𓐠]] (late letter S against ambivalence) vs  
@@ -132,16 +132,16 @@ SUSBU3	|	[[𒈹𒁍]]
 SUŠ2	|	[[𒉌]]  
 
 
-IS3	| 𒀊
-IS IŠ | 𒅖 |  (da-ni-iš
+IS3	| 𒀊  
+IS IŠ | 𒅖 |  (da-ni-iš  
 
 
-    𒁕𒉌𒅖 (da-ni-iš)
-    𒆗𒉌𒅖 (dan-ni-iš)
-    𒁕𒀭𒉌𒅖 (da-an-ni-iš)
-    𒆗 𒎙 (dan-niš)
+    𒁕𒉌𒅖 (da-ni-iš)  
+    𒆗𒉌𒅖 (dan-ni-iš)  
+    𒁕𒀭𒉌𒅖 (da-an-ni-iš)  
+    𒆗 𒎙 (dan-niš)  
 
-𒁕𒀭𒉡𒌝 (dannum, “strong, powerful”). 
+𒁕𒀭𒉡𒌝 (dannum, “strong, powerful”).  
 
 
 

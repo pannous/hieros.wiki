@@ -7,11 +7,11 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 
 𔐱 don ⇔ dumu  𔐱𔕬𔗬𔑰𔖱 daughter FILIA dú/tú-wa-ta-r  
 
-𒄥 ~ 𒄨 GUR Göre kurio KAL child
-𒆗 ≈ 𒄨 g̃uruš Göre kurio 𓂓 KAR "young man, adult male worker"
-𒆗 = 𒄨 GURUŠ groß KALAG [[kraft]]ig DAN strong <> [KUR](kar) GURUŠ3   𒍀 
+𒄥 ⋍ 𒄨 GUR Göre kurio KAL child  
+𒆗 ≈ 𒄨 g̃uruš Göre kurio 𓂓 KAR "young man, adult male worker"  
+𒆗 = 𒄨 GURUŠ groß KALAG [[kraft]]ig DAN strong ⇔ [KUR](kar) GURUŠ3   𒍀  
 
-# child ⇔ creature procreation
+# child ⇔ creature procreation  
 
 𓐍 𓇋 𓇋 𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child  𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד  
 𓐍 𓇋 𓇋 𓀔 Göre  𐀥-𐀨  qi-ra cry baby jɛɾɛˈχɑ chiredx ≠ jɛɾkɑɾ  𓋴 𓂋 𓏮 𓃱  
@@ -26,7 +26,7 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 𓐍 𓈖 𓀔 𓀀 Kind < 𓈖 𓐍 𓈖 𓀔 𓀀 Nachkommen ⲛⲉⳕϫⲉ Ahnen-Kind (child) maanak child-rich  
 𓐍 𓈖 𓀔 𓀀 [[Kin]](der) 𓌢 ⲥⲟⲛ ⇔ crann [[𓌢]] brataí Brut  
 𓐍 𓈖 𓏌 𓅱 𓀔 Kinneren Kinder ⇔ 𓈖 𓐍 𓈖 𓀔 youth ⇔ [[necro]] next newcommers?  
-𓈳  Am-Khent <> Kind  Per-Bastet (Bubastis) <> puer, Bube, Goddess Bastet
+𓈳  Am-Khent ⇔ Kind  Per-Bastet (Bubastis) ⇔ puer, Bube, Goddess Bastet  
 𓎛 𓉻 𓂝 𓄿 𓀔 𓀀 𓏥 Hxaai𓀔 child[ren](ren)𓀀𓏥  
 𓎛 𓉼 𓂝 𓅱 𓀔 𓀀 children;  
 𓎛 𓉼 [𓄿](𓄿) [𓅁](𓅁) children;charδair -gar/-lair ⇔ tod-ler  
@@ -45,7 +45,7 @@ Kurdish zurryet “progeny” ⇔ ذُرِّيَّة ḏurriyya @ Arabic “prog
 
 Unfortunately there were strong (linguistic) connections between child and serf / [[slave]]  
 
-# early semitic divergence
+# early semitic divergence  
 𒀀𒆷𒁺   a-la-du יַלְדָּה yaldá hilad child, lad  
 𒀀𒆷𒁺   to give birth (to) ⇔ load?  
 
@@ -58,7 +58,7 @@ Unfortunately there were strong (linguistic) connections between child and serf 
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 child < chird ([[𓇋𓇋]]𓏏 reeds)  
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 יֶלֶד yéled < yaro™ > уол uol oğul уул oglan™ ⇔ ייִנגל yingl (Germanic [[rn]] shift )  
 
-# ‘chinese’ reconstruction
+# ‘chinese’ reconstruction  
 𓇋 𓇋 𓏏 𓀔 •rands > 𓇋 𓇋 𓏏 𓀔 -lands -𐌻𐌴𐌳𐍃 -𐌻𐌴𐌸𐍃 (e.g. Heiland Heliand)  
 
 𓈖𓐍𓈖[𓀔](𓀔)𓀀 Ahn-Kinder (ancestors)  
@@ -77,10 +77,10 @@ Unfortunately there were strong (linguistic) connections between child and serf 
 [𓋴](𓋴) [𓆓](𓆓) 𓏏 𓀔 Gast guest , foster child  
 
 
-# 𓀔 Bube 𓅭 𓏏 bat in
-𓈞 𓋴 𓀔 | sit | a-šib; a-ši-ib; a-ši-bat; a-ši-bu; a-ši-bu-ti; a-ši-bu-ut; a-šib-ut 
-𓈞 𓋴 𓀔 | sit | 𒀀𒈨; 𒀀𒅆𒅁; 𒀀𒅆𒁁; 𒀀𒅆𒁍; 𒀀𒅆𒁍𒋾; 𒀀𒅆𒁍𒌓; 𒀀𒈨𒌓
-𒀀𒅆𒁍 wāšibu "one who sits" "inhabitant" Ansässiger
+# 𓀔 Bube 𓅭 𓏏 bat in  
+𓈞 𓋴 𓀔 | sit | a-šib; a-ši-ib; a-ši-bat; a-ši-bu; a-ši-bu-ti; a-ši-bu-ut; a-šib-ut  
+𓈞 𓋴 𓀔 | sit | 𒀀𒈨; 𒀀𒅆𒅁; 𒀀𒅆𒁁; 𒀀𒅆𒁍; 𒀀𒅆𒁍𒋾; 𒀀𒅆𒁍𒌓; 𒀀𒈨𒌓  
+𒀀𒅆𒁍 wāšibu "one who sits" "inhabitant" Ansässiger  
 
 person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā bint ben [[bone]] bin παῖς  
 παῖς paîs fils παίδιον paídion paedo pedo pedi παιδί paidí потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן béten बेटा beṭā  

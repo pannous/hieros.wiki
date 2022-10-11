@@ -5,7 +5,7 @@
 𔕻 zi •TH θ => 𔖃 𔖈 𔖂 pa pot 𔕾 PITHOS πίθος stone 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 𐎔 𔖳  
 
 
-# πέτρα pétra petro petri bed-rock
+# πέτρα pétra petro petri bed-rock  
 𓃀 𓇋 𓏏 𓊌 | block (of stone) |  ⇔ 𒌒𒄣 	ᶜup-qu 	block  
 
 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 pétra ⇔ 𔖃 𔖈 𔖂 pa [[POT]] 𔕾 PITHOS πίθος pa.zi 𔖈𔕻 zi •TH θ  
@@ -22,7 +22,7 @@
 𒄯 𒊓 𒉡 ḫur.sa.nᵘ  [[kur]][[shan]] 山 mountain  
 
 
-# rock
+# rock  
 ر ج م	r-ʒ-m	rock'ma رَجَمَ rajama “to stone; to curse”  
 
 
@@ -31,7 +31,7 @@
 𒌨𒁉𒌅 	ur-bi-tu ⇔ πέτρα build baut beith  
 𒌨𒁉𒌅 	a stone  
 
-# Bint > Nit
+# Bint > Nit  
 
 𒎎 NI+IT •nit 𓇋 𓈖 𓏏 (𓊌) le'bint 𐎍𐎁𐎐𐎚 lbnt  
 
@@ -40,7 +40,7 @@
 𒎎 čito-NE Šatti-NE [[𒌓]][[𒉌]] “stone”  
 
 
-# chert ⇔ [[hard]]
+# chert ⇔ [[hard]]  
 
 𓊌 la'ES λᾶας lâas “S” laos < λίθος líthos litho le'tho  
 

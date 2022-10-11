@@ -1,6 +1,6 @@
 Proto-Indo-European *bʰúHt, from *bʰuH-.  
 [𓊅](𓊅) Baut battlements abode bad bed beith porch?:  
-[[𓀨]]	Bauer	/ Maurer
+[[𓀨]]	Bauer	/ Maurer  
 [[𓉥]] 𓊁 palace  
 [[𓉺]] pillar 𓍉 𓎂 𓉐  
 [[𒂦]] ⇔ [[𒆟]] KEŠDA Kiste casa > house  
@@ -22,7 +22,7 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 
 𒁁𒆷𒋾𒊏	be-la-ti-ra	builder! ढ़ई baṛhaī.ter वर्धकि ᵇvardhaki "carpenter"  
 
-𒀊𒋾𒅅𒈠 bautiq.me 𓀨 √patāqu build [[𓊅]] 
+𒀊𒋾𒅅𒈠 bautiq.me 𓀨 √patāqu build [[𓊅]]  
 
 𒁀𒌋 𒁇𒁺  ba-u; bar-du "road" Bau™ via part path ⇔ 𒄷𒋼 route road  
 

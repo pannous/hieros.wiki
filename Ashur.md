@@ -1,11 +1,11 @@
-# Ashur Assur ⇔ [[Shar]]
+# Ashur Assur ⇔ [[Shar]]  
 
 𒀭𒊹 Aššur  
 𒀭𒀸𒋩 Assur  
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
 Assyria Syria  
 
-𓈙 𓆄 𓅱 𓀭 | Shu | "Sky" air God <> Salam (peaceful) dry, Shu and Tefnut first couple of the Ennead
+𓈙 𓆄 𓅱 𓀭 | Shu | "Sky" air God ⇔ Salam (peaceful) dry, Shu and Tefnut first couple of the Ennead  
 
 𓇳 •šura хур xur Sarah 🌞 sun  
 

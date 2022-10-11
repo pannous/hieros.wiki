@@ -1,6 +1,6 @@
-Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Aegean.ttf) to see [[Anatolian]] and [[Linear-B]]/A documents.
+Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Aegean.ttf) to see [[Anatolian]] and [[Linear-B]]/A documents.  
 
-Mycenaean: 
+Mycenaean:  
 
 see https://raw.githubusercontent.com/pannous/hieros/master/abc/Linear_B.tsv  
 
@@ -116,7 +116,7 @@ Cypriotic correspondences (direct/abstraction)
 𐠲 wa 𐠴 wi	 𐘧 JE walk ⇔ •go •gwo •ghwi ⇔ q ?  
 
 𐠈 ju ⇔  
-𐠄 U ewe ovis 𐁒 𐘒 𐘓 𐘔 𐚾 羊 in [[oracle]] script !
+𐠄 U ewe ovis 𐁒 𐘒 𐘓 𐘔 𐚾 羊 in [[oracle]] script !  
 𐠖 mi 𐘒 MI 𐘋 ME mäh 𐀘 mu 𐘕 MU muh  
 𐠌 ki 𐀥 qi •cow/capre/cattle ⇔ 𐘒 …  
 𐠏 la lamb ⋍ 𐠄 U ewe ovis 𐁒 𐘒 𐘓 𐘔  sheep-goat bock …  
@@ -143,7 +143,7 @@ Cypriotic correspondences (direct/abstraction)
 𐠿 zo	strom/wasser/... 𐁈	RA2 ⇔ row 𐘽 RJA ?  
 𐠼 za xa X <<  
 
-𐀶𐁊 (tu-ryo), 𐂤 (𐂤)
+𐀶𐁊 (tu-ryo), 𐂤 (𐂤)  
 
 𐠐 le limes ∞ infinity? le'mes / le'gmen	𓏠 / 八 𓏠 𓈖 bāᴽmén 8 ???  
 
@@ -654,7 +654,7 @@ cyperus	*124
 𐂡		65697	𐂡  
 𐂢		65698	𐂢  
 𐂣		65699	𐂣  
-𐂤		65700	𐂤	 TURO2 cheese 𐀶𐁊 tu-ryo @ Taur
+𐂤		65700	𐂤	 TURO2 cheese 𐀶𐁊 tu-ryo @ Taur  
 𐂥		65701	𐂥  
 𐂦		65702	𐂦 	hat?  
 𐂧		65703	𐂧 	CLOTH  
@@ -860,10 +860,10 @@ A proposal to include oracle bone script in Unicode is being prepared.[21] Codep
 𐄾	65854	𐄾	1013E	AEGEAN MEASURE SECOND SUBUNIT  
 𐄿	65855	𐄿	1013F	AEGEAN MEASURE THIRD SUBUNIT  
 
-# Gender 𓄿 𓅱 𓅮 𓅭 𓅬
+# Gender 𓄿 𓅱 𓅮 𓅭 𓅬  
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
-### Gender in Linear A/B 𐀠 𐀁 𐀴
+### Gender in Linear A/B 𐀠 𐀁 𐀴  
 
 𐙫 I 𐘇 A 𐘇 a neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
@@ -875,7 +875,7 @@ Linear-B
 𐂊	SAU  die Sau sod! sog gilt  
 𐂋	ESAU der Eber boar pig pork  
 
-# VIR 𓆑
+# VIR 𓆑  
 𐀞 pa' fēil 非 𐀸 vn 𐀺 > vir "male" person  
 𐘂 PA male පුරුෂ puruṣa පිරිමි pirimi (IE Sinhalese) ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
 
@@ -903,7 +903,7 @@ Collective / Kid forms might correspond to neuter
 
 𐁒 ⋍ 𐘏 same series in Linear B/A orthography  
 
-# Mixed orthography
+# Mixed orthography  
 The linear A form 𐘠 TI (⋍ 𐀴 ti) occurs in Linear B  
 𐀥 => 𐂆 ≠ 𐂇  
 𐁒 => 𐂈 ≠ 𐂉  

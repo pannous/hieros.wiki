@@ -13,10 +13,10 @@
 𓉔 حيط ḥēṭ حيط ḥayṭ ḥīṭ “wall” ⇔ hedge ⇔ hecke  
 𓉔 حيط ḥēṭ ⇔ 𓅱 𓂸 𓏏 cazzo  
 
-[[𒋞]] GAR₈ [[𓉕]] gàrradh קִיר kir кереге kerege 𒂍𒋞 veggur சுவர் cuvar "wall" > سور sūr <>  𓉧𓉔 <> guard
+[[𒋞]] GAR₈ [[𓉕]] gàrradh קִיר kir кереге kerege 𒂍𒋞 veggur சுவர் cuvar "wall" > سور sūr ⇔  𓉧𓉔 ⇔ guard  
 𒋞 gar8 course karaa carretera sore  شَارِع šāriʿ सड़क saṛak ڕێگە [[s]]rêge ರಸ್ತೆ raste road  
 𒋞 gar8 callis calle calla 𑀕𑀮𑀻 galī गली galī 길 gil சாலை cālai κέλευθος kéleuthos kelias ceļš жол <?> gait, gate  
-𒋞 gar₈ <> guard <> ግድግዳ gədgəda კედელი ḳedeli "wall" 𒆍 KÁ 
+𒋞 gar₈ ⇔ guard ⇔ ግድግዳ gədgəda კედელი ḳedeli "wall" 𒆍 KÁ  
 
 
 𒀀𒇲 𒇻 	ʷa-lal-lu 	wall  

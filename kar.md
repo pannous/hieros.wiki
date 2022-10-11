@@ -1,15 +1,15 @@
 “Kar” is likely the most recognisable international sign cluster in the age of urbanization and syllabic writing from the 4th millennium BC. It combines a wonderword with a kind of wondersign, akin to the spread of alphabets throughout many cultures:  
 
 𒆳 kur 𒆠 ki 𔗜 ku 𜐺	KU 𐘾 ka 𐀏 KA 𑁣 керла 𔕆 •KAR 𔕈 KA 𔕇 𐀤 𐘿 QE 𒉽 KUR₂ 𒄯 Ḫar 𓊖 [1]  
-𓊖 𜰸 𜰴 𒆠 perfect continuum in [[Indus]] script, though its value so far is unproven.
+𓊖 𜰸 𜰴 𒆠 perfect continuum in [[Indus]] script, though its value so far is unproven.  
 
-It combines two similar sounding concepts, Kreuz and Kreis ([[cross]] and [[circle]]) or Kreuz and Karos (cross and squares) into a very persistant phonetic and logographic unit of "KAR". 
+It combines two similar sounding concepts, Kreuz and Kreis ([[cross]] and [[circle]]) or Kreuz and Karos (cross and squares) into a very persistant phonetic and logographic unit of "KAR".  
 
-“Kar” has two main semantic meanings "[[city]]" and "[[mountain]]", connected through the concept of [[tell]] (city-hill). Later also via extension: "country". Connections to "cold" and "stone" may be secondary or basal but not part of the logographic KAR cluster under investigation.
+“Kar” has two main semantic meanings "[[city]]" and "[[mountain]]", connected through the concept of [[tell]] (city-hill). Later also via extension: "country". Connections to "cold" and "stone" may be secondary or basal but not part of the logographic KAR cluster under investigation.  
 
 𐊔 Naturally associated with the number [[4]] (sometimes 𐊼 [[3]] or [[π]] ), semantically via city court quarters, also supporting the "kar" root in some branches.  
 
-Traces of this sign or its underlying wanderword can be seen on any atlas: From Novgorod via Merhgarh, Ankara, Sakkara to english courts. As with many wanderwords as part of names, this very recognizable pre-/suffix is still all too often [[reanalized]] per instance by folk etymologies and [[Bad-Linguistics]].
+Traces of this sign or its underlying wanderword can be seen on any atlas: From Novgorod via Merhgarh, Ankara, Sakkara to english courts. As with many wanderwords as part of names, this very recognizable pre-/suffix is still all too often [[reanalized]] per instance by folk etymologies and [[Bad-Linguistics]].  
 
 Representatives of Kar can have all vowels a,e,i,o,u,…, so labeling this cluster 'Kar' is somewhat arbitrary, K-R would be more fitting. For extended discussion of connections between this well defined group and other far reaching concepts see [[KUR]]!  
 
@@ -24,64 +24,64 @@ Especially words for [[city]] (or related signs) corroded from kar > car > šar 
 
 [1]:  
 𓊖 had probably many phonetic readings over time, but symbollically it fits the above description of Kar perfectly!!  
-𓊖 does have indirect evidence for repesenting the KAR/court cluster though: 𓐍 𓋓 𓂋 𓏏 𓏏 𓀐 even if via [[complement]].
+𓊖 does have indirect evidence for repesenting the KAR/court cluster though: 𓐍 𓋓 𓂋 𓏏 𓏏 𓀐 even if via [[complement]].  
 𓐍 fits phonetically but has no city connotation, unlike similar 𓊖.  
-𓊨 may be an imperfect specimen without circle connotations via secondary qursi ≈ chair readings.
+𓊨 may be an imperfect specimen without circle connotations via secondary qursi ≈ chair readings.  
 
 see [[KUR]]  
 [[𓊖]]  
-[[𓐍]]
+[[𓐍]]  
 [[𓈉]] •karst ⋍  
-[[𓂓]]
+[[𓂓]]  
 [[𒆳]] KUR  
 [[𒆠]] KI®  
 [[𒄯]] ḪAR chert քար kʿar kʰɑɾ	ढुंगा kerre  ქვა kva ကျောက် kyau' quartz حجر ħája  Ħaġra kura@Peru "stone"  
 [[𒄯]] ḫur.shan 𒄯𒊓𒉡 [[kur]]山 mountain  
 [[𒋼𒀀]] KAR ⋍ 𒋼𒀀 = 𒋼⋅𒀀  
 
-𐊼	66236	𐊼	102BC	CARIAN LETTER K
-𐊔	66196	𐊔	10294	LYCIAN LETTER KK
+𐊼	66236	𐊼	102BC	CARIAN LETTER K  
+𐊔	66196	𐊔	10294	LYCIAN LETTER KK  
 
-# derived :
+# derived :  
 𔔓 kī₄ 𜑳 KŪ [[court]]  
 
-𐂓 KAPO 𐀏𐀡 ka-po καρπός karpós 𒄒 kib ⇔ 𓂧 𓄿 𓃀 •cheirbe "grape" < darb Traube "fruit"
-𐂔 ?
+𐂓 KAPO 𐀏𐀡 ka-po καρπός karpós 𒄒 kib ⇔ 𓂧 𓄿 𓃀 •cheirbe "grape" < darb Traube "fruit"  
+𐂔 ?  
 
 𜎂𓊖𜎂 ≈ [[Nagar]] 𒈾 ≈ [[𒆠]] @ Indus  
 
-# most corrupted forms
-Chagar
-Chogha
-Gawra
-Warka
-Uruk
-Ort
-UR
-ar
-ech
-Eck?
-…
+# most corrupted forms  
+Chagar  
+Chogha  
+Gawra  
+Warka  
+Uruk  
+Ort  
+UR  
+ar  
+ech  
+Eck?  
+…  
 
-# [[𓈉]] ZARD
-The mountain root of the kar cluster, before it became to mean tell≈city/court can be reconstructed as
-KAR<CAR<ZARD>TSAR>TAR
+# [[𓈉]] ZARD  
+The mountain root of the kar cluster, before it became to mean tell≈city/court can be reconstructed as  
+KAR<CAR<ZARD>TSAR>TAR  
 
-TUR <> KUR may be branches of the same tree since both are attested and connectable roots for mountain:
-𓈉:𓈋 3:2 ⲧⲟⲟⲩ! طُور ṭūr ተራራ tärara טוּרָא ṭūrā ⲧⲟⲟⲩ тағ tağ тау tau тав taw too սար sar ደብር däbr thaba
+TUR ⇔ KUR may be branches of the same tree since both are attested and connectable roots for mountain:  
+𓈉:𓈋 3:2 ⲧⲟⲟⲩ! طُور ṭūr ተራራ tärara טוּרָא ṭūrā ⲧⲟⲟⲩ тағ tağ тау tau тав taw too սար sar ደብር däbr thaba  
 
-A similar related sign 𓊖 to city 𓊕 is less ubiquitous and less stable but still often recognisable:
+A similar related sign 𓊖 to city 𓊕 is less ubiquitous and less stable but still often recognisable:  
 [[𓊕]] town [[𓈇]] tawi ظوحي tawahi (suburb)  
-[[𓊕]] town / Dorf as lesser settlement:
-田儿	tiár field
-*trab-, *treb- (“room, dwelling, settlement”). Cognate with Latin trabs (“beam, rafter, roof, vessel”), Lithuanian trōbà (“farmhouse”), Welsh tref (“town, home”), Albanian trevë (“country, region, village”). 
+[[𓊕]] town / Dorf as lesser settlement:  
+田儿	tiár field  
+*trab-, *treb- (“room, dwelling, settlement”). Cognate with Latin trabs (“beam, rafter, roof, vessel”), Lithuanian trōbà (“farmhouse”), Welsh tref (“town, home”), Albanian trevë (“country, region, village”).  
 
-龟 turtle guiʳ 黾 ≈ frog in bronze script <> dian 田	tián 田儿	tiár 𓄛 Tier <> 𜏏	tar [[kar]] 𐘾
-甲 jiǎʳ 
+龟 turtle guiʳ 黾 ≈ frog in bronze script ⇔ dian 田	tián 田儿	tiár 𓄛 Tier ⇔ 𜏏	tar [[kar]] 𐘾  
+甲 jiǎʳ  
 
-# 𒄯 ḪUR < [[ge]]ŠḪUR < terv
-𒄑𒄯𒎌 GIŠ.ḪUR 𓋴 𓂋 𓐍 𓂇 "designs" 设计 shèjì 설 جنسار {Jin}saar-a طرح tarh طراحی tarrâhi terv ≠ გეგმა geg[[ma]] 
+# 𒄯 ḪUR < [[ge]]ŠḪUR < terv  
+𒄑𒄯𒎌 GIŠ.ḪUR 𓋴 𓂋 𓐍 𓂇 "designs" 设计 shèjì 설 جنسار {Jin}saar-a طرح tarh طراحی tarrâhi terv ≠ გეგმა geg[[ma]]  
 
 𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  
 
-心 ≈ ♡ ≈ 𜏏 𐘾 …  [coeur](heart) in [[oracle]]
+心 ≈ ♡ ≈ 𜏏 𐘾 …  [coeur](heart) in [[oracle]]  

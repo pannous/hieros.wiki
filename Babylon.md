@@ -1,25 +1,25 @@
-# Babylon
+# Babylon  
 
 𓃀𓃀𓂋𓏤𓈉 Babylon Babarion Barbar/Baba.land𓈉  
 
-𒆍𒀭𒊏𒆠 Bāb.Iraⁿ 𓇼𓊹 Inri "Gate of God(s)"
+𒆍𒀭𒊏𒆠 Bāb.Iraⁿ 𓇼𓊹 Inri "Gate of God(s)"  
 ⇔  
-𒆍 bābu [[door]] / [[gate]]
+𒆍 bābu [[door]] / [[gate]]  
 𓉐 باب bāb  
 𓅸[[𓉐]] | nest | ⲃⲏⲃ m. cave, hole, den, nest  
 
 
-𒁮𒀭𒊏 	dam an-ra "the wife of An"
+𒁮𒀭𒊏 	dam an-ra "the wife of An"  
 
-# alternative readings:
-𒆍 𒀭𒊏 𒆠  káʳᵗ Anra.ki® vs 𓊖 Ankara [[kar]] Inri  𓐍 𓏏 𓅓 𓉐 gate
-𒆍𒀭𒊏𒆠 Bāb.Iran "Gate to Iran/Elam"
-𒆍𒀭𒊏𒆠 Bāb𒀭raⁿ  𒊏 ra /raḫ/ rap “to hit” <> 𓅆 𒀀𒊑𒁍 a-ri-bu Rabe rabi rabû "big gate"
-𒆍𒀭𒊏𒆠 Bāb𒀭raᶥⁿ <> Bahrain ?
+# alternative readings:  
+𒆍 𒀭𒊏 𒆠  káʳᵗ Anra.ki® vs 𓊖 Ankara [[kar]] Inri  𓐍 𓏏 𓅓 𓉐 gate  
+𒆍𒀭𒊏𒆠 Bāb.Iran "Gate to Iran/Elam"  
+𒆍𒀭𒊏𒆠 Bāb𒀭raⁿ  𒊏 ra /raḫ/ rap “to hit” ⇔ 𓅆 𒀀𒊑𒁍 a-ri-bu Rabe rabi rabû "big gate"  
+𒆍𒀭𒊏𒆠 Bāb𒀭raᶥⁿ ⇔ Bahrain ?  
 
-𒀭𒊏 Dingir.ra <> 天 Tengri "God"  ≈ Kar.Tungria ?
+𒀭𒊏 Dingir.ra ⇔ 天 Tengri "God"  ≈ Kar.Tungria ?  
 
-𒀭𒊏 not an attested word on its own, maybe grammatical "of gods" ?
+𒀭𒊏 not an attested word on its own, maybe grammatical "of gods" ?  
 
 
-𒋗𒀭𒈾𒆠 Šuanna ≠ Susanna Susa !?!
+𒋗𒀭𒈾𒆠 Šuanna ≠ Susanna Susa !?!  

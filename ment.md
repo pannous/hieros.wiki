@@ -1,7 +1,7 @@
 [[𓏠]] garment [[𓋳]]  
 [[𓁷]] Mensch ⇔ منشان menšēn “because” ⇔ ment  
 [[𓄣]]𓏤 mind ⇔ heart  
-[[𓅡]] | stork, soul | 𒀀𒊩𒄷 amun{bird}  amiamoko ( 𒄷 KU ʔak ) 
+[[𓅡]] | stork, soul | 𒀀𒊩𒄷 amun{bird}  amiamoko ( 𒄷 KU ʔak )  
 
 𓄣𓏤 -ment adjective suffix  
 𓄣𓏤 -ment -𐌼𐌿𐌽𐌹 ⇔ •[umni](https://en.wiktionary.org/wiki/-%F0%90%8C%BC%F0%90%8C%BF%F0%90%8C%BD%F0%90%8C%B9#Gothic) -𐌿𐌱𐌽𐌹 -ubni lieben ♡ 𓄣 -ung  
@@ -35,7 +35,7 @@
 𓄣𓏤 mind > Mut mood  
 
 
-# [[manner]]
+# [[manner]]  
 Latin suffix -menta in collective nouns like armenta “herd, flock”. Latin -menta is from Proto-Indo-European *-mn̥teh₂ (*-mn̥ + *-teh₂).[1]  
 
 instrument, medium, or result of; e.g. monumentum  
@@ -49,7 +49,7 @@ instrument, medium, or result of; e.g. monumentum
 *-mō (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
 
 
-### 𓄣𓏤 heart.ek > -artig (adjective suffix)
+### 𓄣𓏤 heart.ek > -artig (adjective suffix)  
 𓃾𓄣𓏤 bosartig vs vache[[ment]]  
 
 𓏠 𓏌 𓏌 𓏌 monument  
@@ -92,4 +92,4 @@ ma (being) => mätön -ma-ton dont-be!  (kärsiä.mätön) un¬gedultig
 𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 Zaya / zaba / manya “know” @ Bantu  
 
 
-ⲙⲉⲧⲣⲉϥⲁⲙⲟⲛⲓ ⲛⲧⲉⲛ- 	 f. endurance   met'reqva.ment
+ⲙⲉⲧⲣⲉϥⲁⲙⲟⲛⲓ ⲛⲧⲉⲛ- 	 f. endurance   met'reqva.ment  

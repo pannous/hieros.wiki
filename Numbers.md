@@ -49,16 +49,16 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 3 cird [𓐍](𓐍)[𓏏](𓏏) ⲅϯ thirdh 𐎘𐎍𐎘 shams ϣⲟⲙⲛ̄ⲧ 山𓈉 some/amount  
 4 ƒeaThDur  [[𓇋]][[𓆑]][𓂧](𓂧) ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [𓊖](𓊖)𓏴  
 5 phntiu? [𓏆](𓏆)[𓈖](𓈖)[𓏏](𓏏) qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab [[ϯ]]ⲟⲩ  𓎼𓈖𓄡𓏏𓇼  
-5 (pen)ⲧⲓⲟⲩ 𓏏𓅱𓂻 tʊŋŋa 𒌅𒆪 *tu-ku punj ~ tunj 
+5 (pen)ⲧⲓⲟⲩ 𓏏𓅱𓂻 tʊŋŋa 𒌅𒆪 *tu-ku punj ⋍ tunj  
 6 sis	[[𓋴]][[𓇋]][[𓋴]] ⲥⲟ[[ⲉ]]	ⲥⲟⲟ[[ⲩ]] cooyg@[coptic](coptic)		greek:shexa	 𒐋 šeššet@Akkad  seta@Arab  
 7 sevHwn [[𓋴]][[𓆑]][[𓎛]][[𓅱]]	 ϣⲁϣϥⲉ svᵗšve 	greek:sebta? 七 qība seba@Arab ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 sephthen: sebt/cept 𓁶  
 8 ach.many [[𓎛]][𓏠](𓏠)[𓈖](𓈖)[[𓅱]] < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة ṯamāniya ṯ⋍f! 'samānā@Akkad  
 9 Poseidonon? [𓊪](𓊪)[[𓋴]][𓆓](𓆓) #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
 10 µTen [[ⲓ]] 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 ⲙⲏⲧ 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent [𓏏](𓏏) ten [[𒌋]] "DON" dah@persi ma.dan მეათე 1/10  
-10 𒁹 should have a numeric value of 5 (1,a,b,c,d?) because
-10 𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem 2*5 )
-10 𒁹𒁹 ≈ 𐎕 ≈ 𒈫 ≈ 𜎄 Zain 10 ≈ 𒁹+𒀸 ≈ 十 shí ( shu+yi 丨一 ) dutzend vs zwanzig 20
-10 𒍝 ća 10,20,40? wie 𐎇 CETA [𒈫](𒅆) second 𐎕 Sade Zain 𐎑ZU 𐏂SSA 
+10 𒁹 should have a numeric value of 5 (1,a,b,c,d?) because  
+10 𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem 2*5 )  
+10 𒁹𒁹 ≈ 𐎕 ≈ 𒈫 ≈ 𜎄 Zain 10 ≈ 𒁹+𒀸 ≈ 十 shí ( shu+yi 丨一 ) dutzend vs zwanzig 20  
+10 𒍝 ća 10,20,40? wie 𐎇 CETA [𒈫](𒅆) second 𐎕 Sade Zain 𐎑ZU 𐏂SSA  
 20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
 60 sisin ⲥ[[ⲉ]] ⲝ  
 70 sevhjn ϣϥⲉ 80 8mene 90 psdjw ^  
@@ -69,27 +69,27 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 ![](https://de.wikipedia.org/w/extensions/wikihiero/img/hiero_R12.png?03a57)  
 
 
-The number eight is of special interest as it preserves a Neolithic counting scheme centered around ablauts of "[[moon]]"/"[[manu]]" ,  see [[man]]
+The number eight is of special interest as it preserves a Neolithic counting scheme centered around ablauts of "[[moon]]"/"[[manu]]" ,  see [[man]]  
 
-counting rhymes. In Denmark:
+counting rhymes. In Denmark:  
 
-Ene, mene, ming, mang,
-Kling klang,
-Osse bosse bakke disse,
-Eje, veje, vaek.
+Ene, mene, ming, mang,  
+Kling klang,  
+Osse bosse bakke disse,  
+Eje, veje, vaek.  
 
-And in Zimbabwe:
+And in Zimbabwe:  
 
-Eena, meena, ming, mong,
-Ting, tay, tong,
-Ooza, vooza, voka, tooza,
-Vis, vos, vay.
+Eena, meena, ming, mong,  
+Ting, tay, tong,  
+Ooza, vooza, voka, tooza,  
+Vis, vos, vay.  
 
-https://maximumeffort.substack.com/p/a-brief-history-of-dik
+https://maximumeffort.substack.com/p/a-brief-history-of-dik  
 
 
 
-1 - adnako 2 - dvako 3 - trako 4 - četvergo 5 - págo 6 - lágo 7 - ičman 8 - čičman
+1 - adnako 2 - dvako 3 - trako 4 - četvergo 5 - págo 6 - lágo 7 - ičman 8 - čičman  
 
 
 
@@ -107,7 +107,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 0 sara [𓇳](𓇳) zero 𒄭  
 0 𓎫 mull/null  
 0 𓊪 O ⇔ 𓂋/𓎛 1/∞  𓈒𓏸𓇳 solo 0 vs 1 [𓆇](𓆇) ego,ich,yek  
-1 mono… 𓅓 𓂝 𓅡 𓎆 𓎆 𓎆 𓌡 ! QED
+1 mono… 𓅓 𓂝 𓅡 𓎆 𓎆 𓎆 𓌡 ! ☑  
 1 mono 𓅱𓂝 ⇔ mine 𓈖  𓈖  𓎡  
 1 Ik 𓏤 yek (Ich vs Du 2)  
 1 yksir 𓇋𓀀 いち 𓏌𓎡𓀀 egwo 一我  
@@ -120,7 +120,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 1 whone  𓅱𓂝  
 1 phoone  𓌡		T21 [har]poon  1 𓌠 bone [𓄹](𓄹) vs 𓌟  2  
 1 [[proto]] protho 𓇋 փետուր pʿetur   𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 primaeval (god) | Protheus [[𓇯]]𓀭 be[reshid](𒅗) בראשית first  
-1 bir < [[𓌡]] [[spear]]
+1 bir < [[𓌡]] [[spear]]  
 1 first 𓇋 перо́  پر par пъ́рви pǎ́rvi birinci@Turk ...  
 1 first בראשית  𓇋 = رِيش rīš ⇔ rise, 𐇒[𓁶](𓁶)  𒅗 [[raš]] רֹאשׁ rósh ration : head Fresse (vulgar)  
 1 first [[𓇯]]𓏏 erst [[󴃙]]  
@@ -177,7 +177,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 3 dre³ 𓎛 > docht/hair > Hr/Ḫ  
 3 terrassen [𓇾](𓇾) Drei Länder [𓈉](𓈉) tre thre 𓈄𓌙𓌚 vs 单 Mithraim  
 3 tallassan ⲑⲁⲗⲁⲥⲥⲁ  [𓈗](𓈗) 'tall-ocean'  TH-L-TH 𐎘𐎍𐎘  
-3/4/5  󴇶 󴇷 󴇸 󴇹 󴇺 󴇻 󴇼 󴇽 󴇾 󴇿 󴈀 󴈁 󴈂 󴈃 󴈄 󴈅 
+3/4/5  󴇶 󴇷 󴇸 󴇹 󴇺 󴇻 󴇼 󴇽 󴇾 󴇿 󴈀 󴈁 󴈂 󴈃 󴈄 󴈅  
 4 vither 𓇋𓆑𓂧  'jfdt'  vither vier ! +++ ftetra  四 sì.tr  
 4 feaThD	𓇋𓆑𓂧		fourth  
 4 fodu 𓆑𓂧𓅱  ЧⲦⲞⲞⲨ  Qvatour  𓆑𓂧𓅱 fdw kvetur four  
@@ -199,7 +199,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 5 chanith 𓂧𓇋𓏏 ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 djw dqujen 5 ?  'HandKante'  
 5 #dwj (sic) 𓂧𓇋𓏏  
 5 ⲧⲓⲟⲩ 'djw' ψyn?	fünf/pent  which 'd'? ƭ <<< Ⲧoɣ Ϯo  ⇔ pstuan𓇼  
-5 tʊŋŋa   𓏏𓅱𓂻 𒌅𒆪 *tu-ku punjt ~ tunj
+5 tʊŋŋa   𓏏𓅱𓂻 𒌅𒆪 *tu-ku punjt ⋍ tunj  
 6 sis	𓋴𓇋𓋴 			greek:shexa		ce/cooyg@copt   šeššet@Akkad  seta@Arab  
 7 sevhen 𓋴𓆑𓎛𓅱	 	sephthen: sebt 𓁶 cept=stool=𓋴𓃀𓏏 greek:sebta?	七 qība seba@Arab  
 7 ßevHen 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 seven "sankt 7"?		 sebe@Akkad   ⇔ 𓋴𓆑𓐍sevHe:Kurzform  
@@ -207,18 +207,18 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 7 Toth s'Ibis 𓅞		Thoth=Thepth? 𓇼𓏮 5+2 = 6+1=si+en=7  1/7=𓊏S'Pn sieben,span  
 7 seitsemän साथ𓊃 Zusammen ⇔ semaine sambe  
 7 sep 𓊏 𓊪 𓇹  šzep ϣⲟⲡ šop (1/7ᵗʰ)  
-8 𓋴|𓋴 čičman 6 + 2 / •crcman 3 + 5 (khamsa 𔑂 )
-8 𓎛𓏠𓈖𓅱 čičman! vs ičman “7”
-8 𓎛𓏠𓈖𓅱 अष्टम aṣṭamaⁿ
-8 oshamana 𓎛𓏠𓈖𓅱 #Hmnw Akkadian 'samānā shamanu tmanya ثَمَانِيَة ṯamāniya 8-menno vs 7 , 3
+8 𓋴|𓋴 čičman 6 + 2 / •crcman 3 + 5 (khamsa 𔑂 )  
+8 𓎛𓏠𓈖𓅱 čičman! vs ičman “7”  
+8 𓎛𓏠𓈖𓅱 अष्टम aṣṭamaⁿ  
+8 oshamana 𓎛𓏠𓈖𓅱 #Hmnw Akkadian 'samānā shamanu tmanya ثَمَانِيَة ṯamāniya 8-menno vs 7 , 3  
 8 oshn 𓍵?	𓋴|𓋴? 	greek:oxta  
 8 Ogdoad	𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓇋𓇋𓅱𓀭𓏪 	8 Gods vs En'Nead 9 Gods  
 8 Acha.many [[𓎛]]𓏠𓈖𓅱 𓎛⋍8  
 8 Has'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 𓃹𓏌𓊖 + 𓏠𓈖𓂝[𓊖]  Ḫmnw : Ashmunein الأشمونين Ϣⲙⲟⲩⲛⲉⲓⲛ   ÀŠ (6) 𒐋+ MIN(2)𒋰𒈫 sASH  
-8 dos'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 2 * 4 𔖻 miᵒⁿ 𔗘 miᵒⁿ mune,mínei @Bantu mẹrin@Niger "four" 
+8 dos'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 2 * 4 𔖻 miᵒⁿ 𔗘 miᵒⁿ mune,mínei @Bantu mẹrin@Niger "four"  
 8 hast.emen  acht.iemen @PERS  
 8 kahdeksan 2-10  yhdeksän = 1-10  vs seitsemän साथ𓊃 = 7 + 1? ≠ 𓋴𓏠𓈖 8  
-8 восьмой ⋍ bosmony ϣⲙⲟⲩⲛ vs 9 𓊪𓋴𓆓 :
+8 восьмой ⋍ bosmony ϣⲙⲟⲩⲛ vs 9 𓊪𓋴𓆓 :  
 9 #psD(w) 𓊪𓋴𓆓 Poseidon? ψ coptic ⲮⲒⲤ fish = 𓈖 naun <=> neun … a strech, but *postulated* in [paper](http://www.academia.edu/16403755/Phoenician_origins_of_numerals)  
 9 #psD(w) 𓊪𓋴𓆓 phthiδ phthis𓆑snake ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra sHindra  𓊽𐤎  
 9 kadesh=neu/neun: 𓇷𓏏𓀭𓏥 Ennead (9 gods) 𓇷𓈖 new moon  
@@ -241,8 +241,8 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 1000 līmi @ Akkad  mille@Ro Lilie𓆼 ⇔ limes   (k?)alif@Arab,Beja xilili@GR lily=sosan. Susan Tausend viel wie Sand?  
 10000 𓆓𓃀𓂝𓂭  Dba tba@copt Tva tau? egal  
 10000 ešer-līmi @ Akkad xiliami@Gr/Ro  exa-līmi   LTR!!  
-10000 𒍽 LAK horses ʰešer-līmi @ Akkad 
-100xxx 𓆼 󳾵 󳾶 󳾷 󳾸 󳾹 󳾺 󳾻 󳾼 󳾽 󳾾 󳾿 󳿀 󳿁 󳿂 󳿃 󳿄 󳿅 󳿆 󳿇 󳿈 󳿉 󳿊 𓇓 𓍱 𓍶 sh ç ć č cent 𓏲 100/1000
+10000 𒍽 LAK horses ʰešer-līmi @ Akkad  
+100xxx 𓆼 󳾵 󳾶 󳾷 󳾸 󳾹 󳾺 󳾻 󳾼 󳾽 󳾾 󳾿 󳿀 󳿁 󳿂 󳿃 󳿄 󳿅 󳿆 󳿇 󳿈 󳿉 󳿊 𓇓 𓍱 𓍶 sh ç ć č cent 𓏲 100/1000  
 1000000 līm @ Akkad ⇔ MiLlioM   εκα-τομ-μύριο myriad millio million@Beja!  
 𐋠 	𐋡 	𐋢 	𐋣 	𐋤 	𐋥 	𐋦 	𐋧 	𐋨 	𐋩  
 
@@ -369,20 +369,20 @@ Enigma :
 
 소리다 1 2 3 Seum ᵇni da®  
 
-# 3 [[season]]s three-suns
+# 3 [[season]]s three-suns  
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 seasons of the month
+# 3 seasons of the month  
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 
-# year = 12 months à 30 days
+# year = 12 months à 30 days  
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
 ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  
@@ -492,17 +492,17 @@ Z12 𓏷
 Z13 𓏸 ⋍ Y24?  
 Z14 𓏹  
 
-Z15X1 𓏺 𓏻 𓏼 𓏽 𓏾 𓏿 𓐀 𓐁 𓐂 𓐃 𓐄 𓐅 𓐆 𓐇 𓐈 𓐉 𓐊 𓐋 𓐌
-V20 𓎆 𓎇 𓎈 𓎉 𓎊 𓎋 𓎌 𓎍 𓎎 𓎏 𓎐 𓎑 𓎒 …
+Z15X1 𓏺 𓏻 𓏼 𓏽 𓏾 𓏿 𓐀 𓐁 𓐂 𓐃 𓐄 𓐅 𓐆 𓐇 𓐈 𓐉 𓐊 𓐋 𓐌  
+V20 𓎆 𓎇 𓎈 𓎉 𓎊 𓎋 𓎌 𓎍 𓎎 𓎏 𓎐 𓎑 𓎒 …  
 
 𒆪𒄯𒊒   ku-mur-ru +more  
 𒆪𒄯𒊒   addition  
 
-AEGEAN :
-𐄀 𐄁 𐄂 
-𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏 
-𐄐 𐄑 𐄒 𐄓 𐄔 𐄕 𐄖 𐄗 𐄘 
-𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡 
-𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪 
-𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳 
-𐄷 𐄸 𐄹 𐄺
+AEGEAN :  
+𐄀 𐄁 𐄂  
+𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏  
+𐄐 𐄑 𐄒 𐄓 𐄔 𐄕 𐄖 𐄗 𐄘  
+𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡  
+𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  
+𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  
+𐄷 𐄸 𐄹 𐄺  

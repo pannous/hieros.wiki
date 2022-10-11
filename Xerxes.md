@@ -1,6 +1,6 @@
-# Xerxes
+# Xerxes  
 
-𒂗 𒂗𒂗 En En.en lord of lords, king of kings
+𒂗 𒂗𒂗 En En.en lord of lords, king of kings  
 
 Nominative singular of *Xšayā-r̥šān- literally “ruling over heroes”[1], from *xšay- literally “to rule” + *r̥šān- hero  
 from Proto-Indo-European *tek- “to take, obtain” and Proto-Indo-European *wérsēn “male”.  

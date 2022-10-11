@@ -42,7 +42,7 @@ ically by the tip of the stylus. The signs exemplary of these basic wedges are
 
 Five strokes 𒀸 𒁹 𒀹 𒀺 𒌋  and 45 degrees tilt'ed  
 
-In general after their divergence ~3300BC these systems remained somewhat [[complement]]ary.
+In general after their divergence ⋍3300BC these systems remained somewhat [[complement]]ary.  
 
 A layman's alignment of Akkadian and Egyptian signs:  
 
@@ -55,7 +55,7 @@ D|[𓏏](𓏏)|[[𒐀]] DIDLI |del 𒆕DÙ double 𒋰|[[dual]] Tüttel  𒀸 à
 δ|[𓂧](𓂧)|[[𒋗]]| šú semi⇔[demi](demi) |手 shǒu cheiro  
 E|[𓇋](𓇋)|[[𒂊]]|hay/say vs 𓆑 |𒂍Heim/hall/hill(levee) (p)hort𓉐 ⇨ 𓉔 H/Pr  
 F|[𓇋](𓇋)[𓆑](𓆑)|[[𒉺]][[𒄿]]| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
-G|[𓎼](𓎼)[𓐍](𓐍)|[[𒆬]]|KUG+GI ⋍ GUŠKIN |gold 𓋞
+G|[𓎼](𓎼)[𓐍](𓐍)|[[𒆬]]|KUG+GI ⋍ GUŠKIN |gold 𓋞  
 Ĝ|[𓎡](𓎡)[𓍢](𓍢)|[[𒂷]]|ego icke|me,mine see c⋍𓍿⋍𒄑 𒂵 GA 𒂆 𒆷  
 h|[𓉔](𓉔)|[[𒂍]]| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
 I|[𓇋](𓇋)  |[[𒄿]]| fia5|  
@@ -64,7 +64,7 @@ K|[𓎡](𓎡)|[[𒋡]]|kaf/cup|𓍿)|[[𐎣]] Ka 𓂓 [[𒄑]] CIS [[𒋡]] SIL
 L|[𓏯](𓏯) |[[𒇲]]| LAL  [[𒇳]] |little tüttel?  
 M|[𓅓](𓅓)|[[𒈹]]|[[𒄷]] [Musen](Musen)| 𒅎 IM  
 M|[𓈗](𓈗)|[[𒈠]]|𒈠 [[𒈬]] Mar Meer Mwather|flow/land +-  
-N|[𓈖](𓈖)|[[𒈾]]|nun/naur|navi/fish| 𒀸 ina in
+N|[𓈖](𓈖)|[[𒈾]]|nun/naur|navi/fish| 𒀸 ina in  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|[[𒊒]]|raus  
 P|[𓊪](𓊪) |[[𒇥]][[𒁀]]⋍[[𒀊]]| PÚ bù PÙ BA⋍AB(u) 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph  
 Q|[𓏘](𓏘)|[[𒋡]] [[𒌒]] [[𒆪]] [[𒌆]]| (q)up| qvart 𒆠 [KUR](kur)u 𒌷 qaqqaru 𒇥 quell/pool  
