@@ -11,6 +11,8 @@
 𓇓 𓏏 𓈖 ⋍ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 sunki; zunki; su-kip; su-un-gìr; su-un-ki-ir; su-un-ki-ip; su-un-ki-kip	 king congir  
 𓇳 sun-king RA-Moses …  
 
+𒂗 𒂗𒂗 EN EN.EN lord of lords, king of kings
+
 𒌋𒌋 man •[[Amun]] shar² [[☾]]☾  տարի tari 𒋫  
 𒌋𒌋 •caesar quasir xerxes [[shar]]² king of kings ⇔ 𐏎 Ashur  
 
