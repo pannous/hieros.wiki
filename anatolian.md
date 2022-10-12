@@ -10,6 +10,30 @@ Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Ae
 𐘌 QA 𐀣 qa 𐀒 ko 𓄜 çor
 
 "SYLLABARY" not well organized into clean series, like egyptian or [[elamite]]
+
+
+𔖱 𔖲	| 	  A|ÄR	 E|I	ÜR|U	 O |  IA   |  
+----|------|------|-------|--------|-------|--------------------  
+V	|𔗷	  A|𔗸	ar|𔐓 	ᵛÁ|𔓯 	I  |𔓰 	ᵛIʳ|𔓱 iaᵗ 𔕐𔕑 ᵛIA 𔑻 ᵛU  𔖚 o 𔗘 𔖻 𔖷 •vir 𔖶 4 𓅩  
+B	|𔑺	 bø|𔗬	be|𔓀	bé|𔓁 	bè |𔐃 	be₄|𔓱 •bh 𔓩 way 𔔻 Be₈  𔑛 πta₆ baut  
+Ḫ	|𔓷	 ha|𔓟	ḫá|𔗒𔗓	hi|𔕙 	hu |𔖈 	húʳ|♡  
+K	|𔗧	 ka|𔐾	ká|𔗳 	ki|𔔓 	kī₄|𔗜 	ku |𔖂 COR 𔖫ǧ  
+L	|𔓊	 la|𔗲	lá|𔗽	la|𔔹 	li₁|𔗲 	liá|𔒗 lì 𔒖 LIₓ 𔕦 lta₄  
+M	|𔒅𔒄 ma|𔘅	má|𔗘𔖻	mi|𔑿	mu |𔖶 	mi |𔗷 𔗸 𐀖 mi 𔖮 MINUS 𔑾𔒁  
+N	|𔐤	 na|𔑝	ná|𔗐 	ni|𔓵 	ni₂|𔐽 	ni₃|𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
+P	|𔕹	 pa|𔕯	pu|𔑈 	pi|𔑉 	pi |𔓐 	paⁿ|  
+Q	|𔕰	 qi|𔖪	cz|𔕱 	cu|𔘰 	quʳ|	   |  
+R	|𔖱𔖲	 ra|𔖭	er|𔗳 	ri|𔗑 	ru |𔑵 	rú | 𔑳𔑴  
+S	|𔗔	 sa|𔗦	sá|𔑷 	sà|𔗆 	sa₄|𔕮 	sa₅|𔔀 sa₆ 𔕣 sa₇ 𔖮 -s ˢ ᵒˢ 𔖫augment  
+Ś	|𔓉	 si|𔗾	sí|𔖎? 	śi|𔖢 	δʳ |𔒂 	sú |çu 𔗵 zúⁿ  
+T	|𔑰	 te|𔐞	tá|𔐫 	tà|𔐬 	tà |𔕦 	tu |𔓇 ta 𔑛 ta₆  
+T	|𔑣	 tá|𔘟	tí|𔙄 	tì|𔑢 	tu |𔕬 	tú |𔕭 tù 𔕦 ta₄ 𔔈 tu² 𓈋 𓈇  
+Z	|𔖪	 za|𔐬	ƫà|𔖩 	zi|𔕹	zá |𔖀 	ze |𔖂𔖃𔕼  
+Z	|𔒈	 zu|𔕻	zi|𔕠	zí|𔕺 	zi₃|𔒚	zi₄|𔗥 zu 𔗵 zú  
+W	|𔗬	 wi|𔓁	wì|𔓀 	wí|𔐃 	wi₄|𔓱𔕑	via|𔓩 wi 𔔻 wi₈ 𔗷 pπ 𓃀𓊪𓅮𓄿 apa  
+
+
+
 𔖱 𔖲    A     ÄR  Á/E   I   ÜR  U   O   IA   
 VFH   𔗷  * 	𔗸 *  𔐓 ᵛÁ  𔓯 I 𔓰 ᵛIʳ  𔓱 iaᵗ 𔕐𔕑 ᵛIA 𔑻 ᵛU  𔖚 o 𔗘 𔖻 𔖷 •vir 𔖶 4 𓅩 
 B     𔑺 Bø 𔗬 be 𔓀 bé 𔓁 bè 𔐃 be₄ 𔓱 •bh 𔓩 way 𔔻 Be₈  𔑛 πta₆ baut

@@ -38,3 +38,5 @@ Gothic
 𐌳𐌰𐌹𐌻𐍃	daιls	daιls	Teils…	part,portion,share  
 
  [[𓄭]] Spare-Taille > אלעא < ضلع ḍelʕ 𓄭𓏏 'Teil'  
+
+ 𐎚𐎍𐎎 tlm תֶּלֶם télem Teilmer furrow <> tell 𓏏

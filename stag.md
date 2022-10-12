@@ -1,4 +1,4 @@
-# House of the Stag  
+# House of the Stag
 
 𒀉𒇻𒅆  a₂.lu.lim; Alulim 'stag';  Ἄλωρος  
 

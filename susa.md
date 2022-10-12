@@ -9,6 +9,9 @@ Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible
 𓊃 𓈙 𓈖 𓆸  ši-iš-ni 𒅆 𒅖 𒉌  schön beautiful  𓆹  
 𓊃 𓈙 𓈖 𓆸  symšon?  
 
+Susa <> cedar 𒄑𒂞
+Iran <> EREN  𒄑𒂞 [[Elam]]
+
 𜰫 ≈ 𜰽 Karun river ?  
 
 𒋗𒀭𒈾𒆠 Šuanna [[Babylon]] ≠ Susanna Susa !?  
@@ -33,7 +36,7 @@ Puzur-Šušina(k) Ensi of Susa,  šagin of Elam"
  šu-ši-na  
  šu-š-na  
 
-# Susa known as Royal City  
+# Susa known as Royal City
 Famous emblem : 𐇵 Lotus flower / Royal Rosette  
 
 Susa inhabited from as far back as the 8th millenium BC, became important after the 6th.  

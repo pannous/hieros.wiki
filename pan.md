@@ -69,3 +69,6 @@
 𓏏 dough vs pan vs nan  
 
 [[𓅡]] Pow…  
+
+𒈾𒉺𒀾 na-pa-áš napāš πᾶς abundance
+𒈾𒉺𒀾 na-pa-áš napāš = breathe 𓂊𓄤  𒀭𒊺𒉀   d'nisaba  

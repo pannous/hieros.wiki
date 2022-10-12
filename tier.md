@@ -1,4 +1,4 @@
-𓂧𓂋 𓄛  
+𓂧𓂋𓄛  
 [[𓃒]] Taur  
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
 [[𓄜]] tail  [𓄛](𓄛) 𒌋𒌋𒌆𒇻   man-tul-lu vs  

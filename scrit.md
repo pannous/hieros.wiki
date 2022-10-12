@@ -2,7 +2,7 @@
 
 𓏞 𓏟  
 
-# scrit scribe script  
+# scrit scribe script
 𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  ⇔ script  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant|χειρit™ > scrit Schrift script  ⇔ write [[𓏟]]  
@@ -16,6 +16,7 @@
 𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra™…  
 𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]] sticker  
 
+𒆳 šat ≈ scrit in 𒆳 mat ≈ [[mot]] [[𓌃]] in 𒀀𒆳 amat a word 𒋛𒆳 simᵇat symbol™ 
 
 𒋗𒊌𒆠𒀉	šukkit; šu-uk-kiʳit	•scrit "word" Schrift  
 
@@ -31,7 +32,7 @@
 𒊭𒋫𒊒 	ša-ṭa-ru | write | ጻፈ  ṣafä®   pointing to fṭ [[𒋫]] :  
 𒊭𒋫𒊒 	ša-ṭa-ru | write | ᑎᑎᕋᖅᑐᖅ titiraqtuq ;)  
 
-# prescript  
+# prescript
 Scrit as Vorschrift (prescription,precept) in its widest senses:  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit > σχέδη skhédē “papyrus strip / leaf” [[χ]]  
 𓋴 𓐍 𓂋 𓀁 | plan, counsel, determination, governance, conduct, condition, fortune, affair, fashion, nature, custom |  
@@ -63,7 +64,7 @@ Sanskrit संस्कृत sáṃskṛta- sáṃ:[[sym]] zusammen kṛta �
 𒄭𒊑𒌅 	ḫi-ri-tu  
 𒄭𒊑𒌅 	an ornament, channel, ditch  
 
-# secret deceit ⇔ Dekret  
+# secret deceit ⇔ Dekret
 𓎼 𓂋 𓍅 𓀁 | falsehood, lie | see 𓍅  
 𓌨 𓂋 𓏏 𓂝 𓅪 𓏥  |  deceit | ध्रुति dhruti द्रुह्यति druhyati, “to deceive”  𓌨 gr > dgr > dhr > dr  
 𓌨 𓂋 𓏏 𓂝 𓏛 𓏥  |  writing materials | kreiden ( Lüge ⇔ logo ) ⇔ Dekret decree  

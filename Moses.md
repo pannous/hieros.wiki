@@ -4,7 +4,9 @@ MAS [[𒈩]] Master = HERO (e.g. [[𒄑]][[𒉈]][[𒂵]]𒈩 Bilgameš) ⇔ [[M
 
 𒉸 Moth / [[Mars]] <> Moses
 
-ⲙⲉⲉ  "truth, justice" [[maat]] mꜣꜥt > ⲙⲉⲓ [[ⲉ]]  
+ⲙⲉⲉ  "truth, justice" [[maat]] mꜣꜥt > ⲙⲉⲓ [[ⲉ]] <> 
+
+𒈨𒃻𒊑 me-šá-ri mešári mosari •measure "justice" <> ⲙⲉⲉ Moses commandments
 
 Moses  
 [Ramesses](https://en.wikipedia.org/wiki/Ramesses_II) [𓇳](𓇳)[𓄟](𓄟)[𓋴](𓋴)[𓋴](𓋴)  

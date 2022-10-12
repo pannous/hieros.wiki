@@ -21,17 +21,17 @@
 𒀜𒁕𒀀 ad-da-a addâ "under"
 𒀜𒁲 ad-di addi
 𒀜𒁲𒈠 ad-di-ma addima
-𒀜𒁲𒋟𒈠 ad-di-šú-ma addišuma
-𒀜𒁲𒋟𒌋𒈠 ad-di-šú-u-ma addišuma
+𒀜𒁲𒋙𒈠 ad-di-šú-ma addišuma
+𒀜𒁲𒋙𒌋𒈠 ad-di-šú-u-ma addišuma
 𒀜𒁲𒋗𒉡𒋾 ad-di-šu-nu-ti addišunūti
-𒀜𒁲𒋟𒉡𒋾 ad-di-šú-nu-ti addišunūti
+𒀜𒁲𒋙𒉡𒋾 ad-di-šú-nu-ti addišunūti
 𒀜𒋫𒀜𒁲 at-ta-ad-di attaddi
 𒀜𒋫𒁲 at-ta-di attadi
 𒀉𒁲𒈠 id-di-ma iddima
 𒄿𒁲𒋗𒈠 i-di-šu-ma iddišuma
 𒀉𒁲𒋗𒈠 id-di-šu-ma iddišuma
 𒀉𒁺𒋗𒈠 id-du-šu-ma iddûšuma
-𒀉𒁺𒋟𒈠 id-du-šú-ma iddûšuma
+𒀉𒁺𒋙𒈠 id-du-šú-ma iddûšuma
 𒀉𒁺𒋳𒈠 id-du-šum-ma iddûšuma
 𒀉𒁺𒌋 id-du-u iddû
 𒀉𒁺𒌑 id-du-ú iddû

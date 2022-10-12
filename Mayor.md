@@ -1,3 +1,11 @@
+# vizier
+𓁹
+𓌵 𓁹
+𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | mirati  
+
+# Mayor Mark
+ܡܪܝܐ  māryā "Lord" ≈ Mark ≈ [[malik]] [[king]]
+
 𓅓 𓂋 | overseer | mayor major mayer ⇔ admire mire miracle 𓁹 𓌵  
 
 𜎦𜒇𜑊𜏳 Menir “king” <> 𓋊 [[Min]]
@@ -8,3 +16,5 @@
 𓅖 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 | Mariannu | ‘Mariyanar’ (charioteers) 'syrische' Krieger-Kaste  
 
 𓌳 𓄿 𓇋 𓃬 | lion | Mai 𓄂 mayor ⇔ 𓏇 𓇋 𓅱 𓃠  
+
+𒈛 𒈤 SUKKAL MAḪ, 𓎟 maḫa, exalted vizier

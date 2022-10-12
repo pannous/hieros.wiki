@@ -13,6 +13,19 @@
 𓉻 𓂝 𓈐 | dort | here, there, yonder | 𓉻 dart
 𓉿 ~ 𓈐 track *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
 
+𓉻 𓊪 𓅱 #kꜣpw keep ≈ gate 𒆍 ká
+𓉻 𓊪 𓅱 #kꜣpw keep "roof" :
+𓉻 𓊪 𓅱 #kꜣpw •korphe > ὀροφή orophḗ > roof
+
+ὀροφή f (orophḗ), ), )
+
+# door ≈ Dach
+ጣራ ṭara ≈ Dach [[roof]]
+𒋫𒊏𒀭 ta-ra-an ≈ Dach
+ጣራ ṭara > teulada <> [[Teil]] 
+ጣራ ṭara <> կտուր ktur <> кры́ша krýša
+
+
 
 Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)  
 

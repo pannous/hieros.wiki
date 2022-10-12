@@ -2,7 +2,7 @@
 [[𒈝]] NUM 𓈖 nem  
 [[𒈱]][[𒋞]] MURGU 𓌻 𓂋 𓈘 river, way  
 [[𒈠]] MA®  
-[[𒈣]] MA® = ship SI [[𒋛]]
+[[𒈣]][[𒊏]] MAra = ship SI [[𒋛]]
 [[𓌻]]  
 [[𒈥]] mar  
 [[𓌝]]  

@@ -164,3 +164,11 @@ Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam"
 https://en.wikipedia.org/wiki/List_of_Elamite_kings
 
 # Egyptian Kings "pharaoh"
+
+# Lord
+ܡܪܝܐ  māryā ≈ Mark ≈ [[malik]]
+[[𓎟]]
+𒈛  𒈤 SUKKAL MAḪ, 𓎟 maḫa, exalted vizier
+
+# big man
+رَبّ rabb اَلرَّبّ ar-rabb

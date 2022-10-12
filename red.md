@@ -5,6 +5,10 @@ Red [colors](colors)
 
 𒊑𒋗𒌅 	ri-šu-tu «rosette»	reddening, redness  
 
+𒆬𒄀  𒍽𒀀  
+KÙ.GI  ḪUŠ.A    rosen-gold
+𓐍 𓋴 𓋞 ḪROSA  ( 𒍽 Ross/horse)
+
 𓂧 𓈙 𓂋 𓅟 | red | «rosette» reverse  
 𓂧 𓈙 𓂋 𓏏 𓈉  | das Rot : desert [[rebus]] [dash](stone)red  
 𓂧 𓈙 𓂋 𓅟 | red | •cšorri cherry ( 𓂧 χειρό ) gorri @ Basque  
@@ -26,7 +30,7 @@ Red [colors](colors)
 
 ⇔  
 
-# fired  
+# fired
 𒉿𒇻 	pi-ram «fire, purple» to be red, resting place  
 
 𓂧 𓈙 𓂋 𓏏 𓈉 | the Red Land, desert| [[dash]]-[[red]] ⋍ desert ⇔ [[𓅟]] 𓏏 𓈉  

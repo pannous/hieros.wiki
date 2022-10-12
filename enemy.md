@@ -1,4 +1,4 @@
-# enemy  
+# enemy
 
 թշնամի  tʰəʃnɑmi > tusnemy դուշման dušman [[2nd]] fiend⇔friend  
 opponent ⇔ partner ⇔ nemesis (retribution)  
@@ -7,7 +7,8 @@ opponent ⇔ partner ⇔ nemesis (retribution)
 
 
 𓐍 𓏏 𓆑 𓀀||enemy| χθρός cetervi *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet!  𓐍𓏏𓆑 +++++  
-𓐍 𓏏 𓆑 𓀀||enemy| Kreutzer 𒉽𒎌 KÚR[dan]𓏥 "enemy"  
+𓐍 𓏏 𓆑 𓀀||enemy| Kreutzer 𒉽 𒎌 KÚR[dan]𓏥 "enemy"  
+𓐍 𓏏 𓆑 𓀀||enemy| 𒉽𒎌 𒂵𒊑𒅀 ga-re-ia gareia™  
 𓐍 𓏏 𓆑 𓀀||enemy| Ketzner خَصْم ḵaṣm عدو ʿadu *qadvn Kretev  KUR𓆑!  
 𓐍 𓏏 𓆑 𓀏||enemy| 𓊤𓅱𓀐 жоо kaaway gelyn  
 𓐍 𓏏 𓆑 𓀏||enemy| դուշման dušman > tʿšnami zenemy 𓆑 敌人 dírén 2nd  

@@ -50,6 +50,9 @@ see [[KUR]]
 
 𜎂𓊖𜎂 ≈ [[Nagar]] 𒈾 ≈ [[𒆠]] @ Indus  
 
+# Uruk, garden, acre
+𒆳 [[Uruk]] : "one third city, one third garden, one third field" vs quarters  
+
 # most corrupted forms
 Chagar  
 Chogha  

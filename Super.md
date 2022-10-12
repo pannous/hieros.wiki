@@ -1,10 +1,13 @@
+# SUPER sûr[[pro]]
+
+# 𓁷 [[Top]]® > Cop [[Super]] guber govern Duper Hyper über over up ob
+
 [Kur](kur) G-B-R > C-P-R Super roots  
 
 šarri, šarra (above, up) sûr < super 1400BC OR [[alpha]] orthograpyh intact!  
 
 [[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-  
 
-# 𓁷 [[Top]]® > Cop [[Super]] Duper Hyper über over up ob  
 
 𒋗𒌒𒁉𒌍𒊭𒀸 šu-up-pé-eš-ša-aš supreme  
 𒀀𒊓𒁍 	a-sa-bu | increase, to add  
@@ -18,7 +21,13 @@ Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > �
 𓋴 𓃀 𓂻 | overstep | spill spoil ⲥⲁⲃⲟⲗ  “overstep” ϣⲱⲗ spoil / flow  
 𓋴 𓃀 𓂻 | overstep | [[super]]step > переступа́ть perestupátʹ ⇔ ultra-passar  𓂻 𓃀 𓋴  reverse  
 
+𒅆𒌓 šipir šipru send over 
+𒅆𒌓𒊿 supersion ≈ construction 𒅆𒌓𒋙𒌦
+
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit  
+
+𒂊 •bar > über over 𒂊𒇷 [[super]]
+
 
 [[opposites]]  
 𓌨 •car زیر zir 𒃻𒊏	šára ≠ sûr < super  

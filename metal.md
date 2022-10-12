@@ -82,13 +82,20 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 
 # silver
 [[𒆬]][[𒌓]] KÙ.BABBAR Silber ብሩር bərur  
-𒆜𒁍 	kas-pu ⇔ 𓐍 𓋴 𓋞  
-𒆬𒌓 kaspum  
+𒆜𒁍 	kas-pu kaspum ⇔ 
+𓐍 𓋴 𓋟 kasbu כֶּסֶף késeph 𓋠 kasipur 𒆬silber 
+𒆬𒌓 sol☼bar 
+
 𓋠 silver, money  
 𓌈 𓋞 𓈓 | silver, money | bạc bai.jin 白銀 백은 (baegeun) ብሩር bərur  
 𓌈 𓋞 𓈓 | silver, money | plata < bright/rupa 𒆬𒌓 kaspum <<  argent արծաթ άργυρ ⴰⵥⵕⴼ cándí نگرہ  monet мөңгн  
 
 𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 luna ?  
+
+# coin
+𒄘𒌦 GUN coin 🪙 "talent"
+𒂆 GÍN coin 🪙 "shekel" 
+𒂇 AGA argent 🪙
 
 # [[gold]]
 𓐍 𓋴 𓋞 Kyros χρύσεος gold chryso christ:shine  

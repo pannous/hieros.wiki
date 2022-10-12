@@ -1,5 +1,4 @@
-Pronouns  
-
+# Pronouns
 
 Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- languages and European languages:  
 
@@ -7,22 +6,42 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 |----------------|-------|---------------|---------------|---------------  
 1st s. 		|[𓇋](𓇋)	|-ı͗ 	|[𓏌](𓏌)[𓎡](𓎡)[𓍢](𓍢) urkwo, 𓍢𓇋 wı͗  |I,je,ich,[[ego]],•eghwo,we,wo,[𓅱](𓅱),my,me,𒈨  
 2nd s.m. 	|[𓎡](𓎡)	|-qu |𓏏𓍢 tu 		|you / thou,tu,Du,thou⋍cou⋍𓍿⋍[[𒍪]] zu [[𒅗]] ka [[𒆪]] ku [[𒆠]] kī  
-2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,ton,thyn,Deine, [[𒌆]]tu,  
-3rd s.m. 	|[𓆑](𓆑)	|-φ/sn 	|𓇓𓍢 su		|•wer,who,phe,phis,son,sein,su[𓍢](𓍢),[[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
+2nd s.f. 	|[𓏏](𓏏)	|-te 	|𓏏𓈖 tən 		|ta,tien,ton,thyn,Deine, [[𒌆]] tu  
+3rd s.m. 	|[𓆑](𓆑)	|-φ •qvr   | who,phe,phisšina,[[que]] •wer
+3rd s.m. 	|[𓆑](𓆑)	|•sn 	|𓇓𓍢 su		|sein,son,su[𓍢](𓍢) [[𒋙]] šú [[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina 
 3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si 𓋴𓏮, 𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
 1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏥 nu 		|nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu  
-2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏥 tn𓏥 		|ton,thine, [[𒆪]][[𒉡]] τιμή … 𐌅𐌍  
-3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏥 sn𓏥 		|𐌄𐌉𐌍,semn⋍them (their)  [𐌄](ε)  
+2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏥 tn𓏥 		|ton,thine,τιμή 𒆪𒉡 [[𒆪]] [[𒉡]]  … 𐌅𐌍  
+3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏥 sn𓏥 		|𒋙𒌦 šúun 𒋙𒉌šúni 𒅆𒈾 šina  𐌄𐌉𐌍 semn⋍them (their)  [𐌄](ε)  
 
-𓏲 𓏥 | (suffix prn.) they, them, their | <> who
+# who
+𓏲 𓏥 | (suffix prn.) they, them, their | <> [[who]] wem wen
 
+# that
 3rd neutrum 𓋴𓏏 cet [[that]]  
 
-The differend casi are related to [[numbers]] :  
-1. [[𒆪]] ek  
-2. [[𒌆]] tu 𓏏𓈖 𒀜𒌅𒉡𒈠 attunuma  
-3. [[𒋗]] su/er … some  
+# plural 𓈖𓏥 -n
+Note the International [plural](Plural) marker -n 𓈖𓏥
+Straßen… children… -𒉈𒉈 seine…  
+𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" 3ʳᵈ case ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  
 
+# ante 𓈖𓏏…
+Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
+
+𓈖 𓏏  [[ANTE]] in Pronouns  
+𓈖 𓏏 𓆑   ntof m, nətta m @ Tarifiyt Berber  
+𓈖 𓏏  ntos f, nəttaŧ f @ Tarifiyt Berber  
+
+Later ante was simplified to 'taii/tau ⋍ to/de :  
+
+EG| |EN|note  
+--|-|-|--  
+𓏏 𓄿 𓇋 𓇋 𓀀||(pos. adj.) my|[TO](Prepositions) me (der Meine)  
+𓏏 𓄿 𓇋 𓇋 𓆑||(pos. adj.) his|TO svun (dessen,dem,den)  
+𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou (Dich,Dir,Dein)  
+𓏏 𓄿 der, die, das, that [𓏏](𓏏)[𓏏](𓏏) see [Reflexives](Reflexives)  [𓊪](𓊪)[𓅱](𓅱) who(n) ⋍ pwy (Celtic)  
+
+# ich ick ego
 ⚠️ 𒆪𒈠 ku.ma 𒁹𒆪 iku “anaku”  vs 𒆪𒉡 kunu 𓎡𓈖 thine 二²  
 
 The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in  
@@ -31,57 +50,39 @@ Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > [[e
 In it's old reading 𓏌 nur > urn 𓏌 it reads as :  
 𓏌𓎡[[𓍢]] urnkwo > anaku 𒀀𒈾𒆪 [[ante]] Ich אָנוֹכִי ʾānôḵî 我 ngo5 and Phoenician 𐤀𐤍𐤊 ʾnk 𐤀𐤍𐤊𐤉 ʾnky “I” 𓇋𓀀 𒁹𒆪 Ĩku  
 
-𓈖 𓏏  [[ANTE]] in Pronouns  
-𓈖 𓏏 𓆑   ntof m, nətta m @ Tarifiyt Berber  
-𓈖 𓏏 𓋴     ntos f, nəttaŧ f @ Tarifiyt Berber  
+The first person form is irregular with variants of  
+[𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,ich,eghwo,wogo, ĝu𒈬,ĝa𒂷,𐎀𐎐𐎋, an'ich, nik, nga 我 < ante.yo  ☑!  
+𓅱[𓀀](𓀀) own wo 我 we ma म moi,মই,mon,мань, man, мин min,mine,manch,mich,moi,ⲙⲙⲟ⳼ … 𐎀𐎐 ^^  
+𓅱[𓀀](𓀀) ami 𐤠𐤪𐤰 amu 𐊚𐊎𐊒 ẽmu 𐎀𐎐 AnI unë  እኔ (ʾəne) أَنَا ʾanā æna אנא inā ܐܢܐ naya an-yo Ente.I ante-I [AmBi](ambi)  
+𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ ⲙⲙⲟ⳼ (my)self ⇔ mono, mine, moi  
 
-Astonishingly the second person is perfectly attested in [[Gothic]]: [𓎡](𓎡)𓏏𓍢 [[𐌾]]𐌿𐍄 ᵏyou-two  
+Ente 𓅱 ĝuĝa 𒈬𒂷 𓅱 𐊚𐊎𐊒 ẽmu 𓆂 niǎo 鸟 𓈖𓇋𓅱𓅦  !  
+
+It belongs to the Eurasian superfamilies which use m,w,n,g for first person consonants, but not say b,l,r,t (at least not in a leading position). Like "[mama](https://en.m.wikipedia.org/wiki/Mama_and_papa)" it might be anatomically prewired though.  
+
+# dyuk / kyut
+Astonishingly the second person is perfectly attested in [[Gothic]]: 𓎡𓏏𓍢 𐌾𐌿𐍄 ᵏyou-two  [[𓎡]] [[𐌾]]
 
 The compound form 𓏏 𓅱 𓎡 Dich ⋍ դուք  dukʰ ⋍ تك tak combines t&k [𓏏](𓏏)&[𓎡](𓎡),  
 as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 ( Du Dein / Dir Dein / die Deinigen... )  
 
-Note the International [plural](Plural) marker -n 𓈖𓏥 (Straßen… children…) -𒉈𒉈 (seine…)  
-
-𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" 3ʳᵈ case ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  
-
-Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
-
-Later ante was simplified to 'taii/tau ⋍ to/de :  
-
-EG| |EN|note  
---|-|-|--  
-𓏏 𓄿 𓇋 𓇋 𓀀||(pos. adj.) my|[TO](Prepositions) me (der Meine)  
-𓏏 𓄿 𓇋 𓇋 𓆑||(pos. adj.) his|TO svun (dessen)  
-𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou (Dich)  
-
-These forms also occur in arabic  
-
-The first person form is irregular with variants of  
-[𓅱](𓅱)𓎡[𓀀](𓀀) ück,ego,ich,eghwo,wogo, ĝu𒈬,ĝa𒂷,𐎀𐎐𐎋, an'ich, nik, nga 我 < ante.yo  ☑!  
-𓅱[𓀀](𓀀) own wo 我 we ma म moi,মই,mon,мань, man, мин min,mine,manch,mich,moi,ⲙⲙⲟ⳼ … 𐎀𐎐 ^^  
-𓅱[𓀀](𓀀) ami 𐤠𐤪𐤰 amu 𐊚𐊎𐊒 ẽmu 𐎀𐎐 AnI unë  እኔ (ʾəne) أَنَا ʾanā æna אנא inā ܐܢܐ naya an-yo Ente.I [ante](ante)-I [AmBi](ambi)  
-𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ ⲙⲙⲟ⳼ (my)self ⇔ mono, mine, moi  
-
-Ente 𓅱 ĝuĝa𒈬𒂷 𓅱 𐊚𐊎𐊒 ẽmu 𓆂 niǎo 鸟 𓈖𓇋𓅱𓅦  !  
-
-It belongs to the Eurasian superfamilies which use m,w,n,g for first person consonants, but not say b,l,r,t (at least not in a leading position). Like "[mama](https://en.m.wikipedia.org/wiki/Mama_and_papa)" it might be anatomically prewired though.  
-
+# old forms
 The hypothesized ancient forms of the ‘letters’  𓆑 𓎡 𓇋 𓅱 (see [Alphabet](Alphabet) and [Axioms](Axioms)) with slight shifts and dangling connotations play well into the above table:  
 [𓆑](𓆑) φ pthn⋍s*n:  φίδιn python snake [usually simply transcribed as ‘f’]  
 [𓎡](𓎡) *tcu: Kelle/cup/tasse [alt] vs jug, jar  
 [𓇋](𓇋) *fe feather/vieh ⇨ ve / we  
 [𓅱](𓅱) µω:= u, uu, w, ‘un, ‘en, mwn  
 
-Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **ante-** as directional **An**rede (address), compare with ancient greek ἦστ (n?)este forms. Possesive pronouns are similar:  
-
-𓏏 𓄿 𓇋 𓇋 𓀀 der/die Meine  
-𓏏 𓄿 𓇋 𓇋 𓎡 der/die Deine  
-𓏏 𓄿 𓇋 𓇋 𓆑der/die Seine  
-𓏏 𓄿 der, that [𓏏](𓏏)[𓏏](𓏏) see [Reflexives](Reflexives)  [𓊪](𓊪)[𓅱](𓅱) who(n) ⋍ pwy (Celtic)  
-
+# possessives
 Compare "possessive adjectives"  
 -[𓏌](𓏌)[𓅱](𓅱) -URN! nord⇨ northern 𓎔𓎛𓅱𓇇  
  Late reading of «𓏌» as «o» meaning 'of'  
+
+The differend casi are related to [[numbers]] :  
+1. [[𒆪]] ek  
+2. [[𒌆]] tu 𓏏𓈖 𒀜𒌅𒉡𒈠 attunuma  
+3. [[𒋗]] su/er … some  
+
 
 [Plural](Plural) 𓏪 ‘thir3’ 𓈖𓏪 n.thir⇨unser   ω+𓋴+𓂋  
 [Dual](Dual)  
@@ -147,18 +148,18 @@ The transition between the slightly xenotic second person Du Tu Cu and French vo
 
 𓆑 who/[[𒀀]][[𒉌]]/wen/wem/whose 𓊪𓍢 he/his … [[𓆑]] -sein [[𒋗]][[𒉡]] -šunu [[𒅆]][[𒈾]] -šina !  
 
-𓈖𓏥 NOUS => Ⱀ   Našь ,Nashi   Н, Њ    /n/, /ɲ/    Našь    Nash    ours  
-𓆑](𓆑) -φ/sn => Ⱁ   Onu     Onu     О   /ɔ/     Onъ     On  he  
+𓈖𓏥 NOUS => Ⱀ   Našь ,Nashi   Н, Њ 	/n/, /ours  
+𓆑](𓆑) -φ/sn => Ⱁ     О   /  On  he  
 
 -μαι greek verb suffix ⇔ [[make]] 𓅓[[𓁹]]  
 
 𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  
 
 Hungarian ego:  
-    ír (“to write”) →  
-        írok (“I write, I am writing”)  
-        írnék (“I would write”)  
-        írjak (“I should write”)  
+ír (“to write”) →  
+írok (“I write, I am writing”)  
+írnék (“I would write”)  
+írjak (“I should write”)  
 
 
 See [[Gender]]  𓄿 𓅱 𓅮 𓅭 𓅬 and [[article]]s  
@@ -168,7 +169,7 @@ Animate noun pronoun-suffixes in [[Elamite]]
 
 -k ik ego I ⇔ 𓏌𓎡𓍢  
 -t tu you   ⇔ 𓏏𓍢  
--r er he    ⇔ 𓆑  
+-r er ⇔ 𓆑  
 
 König "I, king"  
 Könit "You, king"  

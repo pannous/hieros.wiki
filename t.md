@@ -47,7 +47,7 @@ TAL	|	[[𒊑]]|three[[3]]
 TAL2	|	[[𒉿]]  
 TAR	|	[[𒋻]]|[[Terminal]]  
 TAR2	|	[[𒁯]]  
-TE	|	[[𒋼]]|[[tag]]  
+TE	|	[[𒋼]] |[[tag]]  
 TE8	|	[[𒀉]]  
 TER	|	[[𒌁]]|tree(s)  
 TIR	|	[[𒌁]]  

@@ -12,3 +12,9 @@ TIR	|	[[𒌁]]
 TER	|	[[𒌁]]|tree(s)  
 TE	|	[[𒋼]]|[[tag]]  
 TE8	|	[[𒀉]]  
+
+tß 𓍿 𓎀 
+t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
+T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
+
+𐘠 TI 𐠯 ti	 𔖪	 za 𔖩 	zi
