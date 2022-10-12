@@ -1,16 +1,52 @@
-# gate  
+# gate <> Kette 𓐍 𓏏	𓋩 𓋝 / 𓍘 𓏏 𓏤 𓎬 <> 𓋩 𓏤 𓃒 𓏥 cattle
 
-GATE    դարպաս  dɑɾpɑs  [[door]]pass  
+𒆍 káᵗ gate [[口]] [[𓉪]] [[𓉫]] [[𓊀]] [[guard]]  
+𒆍 káᵗ Kate kot cot cottage хата xata > hut casa > house 𒂍 É hall 
+
 𓊀 გადის ɡɑdis gates Gat[ter](door) < guard [[2]] [[dual]]  
+𓊀 káᵗ 𒆍 গেট geṭ ဂိတ် git ᠡᠭᠦᠳᠡ egüde geata εξώθυρα exóthyra 𐎘𐎙𐎗 ṯġr reverse
 𓉫   Keller  
 𓉪   Kultort  
-[[𓐍]]𓏏𓅓𓉐 fort,guard,gate,Schotten ϣⲱⲧⲉⲙ:ϣⲑⲟⲙ  
+𓐍 𓏏 𓅓 𓉐 | fort | [[𓐍]] gate, guard, Schotten ϣⲱⲧⲉⲙ:ϣⲑⲟⲙ  
 𓎼𓄿𓍘𓇋𓆱 shrine Grotte/gate?  
-𓉐 𓅨 El-Kab  
-𓂋𓅱𓏏𓊀 route reverse : door 𓂝𓂋  
-𓂋𓏤𓂝𓏤𓉐 gate < guard : (𓂋:grain)  
-𓂝𓂋𓂋𓅱𓏏𓊋 gate < guard  
+𓉐 𓅨 El-Kab
+
+𓂋𓅱𓏏𓊀  vārti воро́та voróta < [[port]]  route reverse : door 𓂝𓂋   
+𓂋𓏤𓂝𓏤𓉐  vārti воро́та voróta gate < guard : (𓂋:grain)  
+𓂝𓂋𓂋𓅱𓏏𓊋  воро́та voróta vārti  
 𓂋𓅱𓏏𓊀 route 𓈘 ge.rod guard ⇔ gerade  
 
-[[𒁀]]𒁍 	ba-bu 	door, gate @ Babel  
+gate < grind ?
 
+# bab
+[[𒁀]]𒁍 	ba-bu 	door, gate @ Babel [[Babylon]]
+
+# [[door]] [[pass]]
+GATE Tor դարպաս  dɑɾpɑs дарбаза (ky) (darbaza) द्वार (hi) m (dvār) دوار‎ m (dvār), دَرْوازَہ‎ (darvāza),   εξώθυρα exóthyra  دەرۋازا‎ (derwaza)  darvoza (uz) дарвоза (tg) (darvoza), дар (tg) (dar)  دروازه‎ (ps) f (darwāza)  tarangkahan  dergeh (ku), derwaze (ku) द्वार (hi) m (dvār)
+Persian: در‎ (fa) (dar), دروازه‎ (fa) (darvâze)
+שַׁעַר‎ (he) m (shá'ar)
+대문(大門) (ko) (daemun)
+
+# [[port]]  <> [[pass]]
+port  порта f (porta) ປະຕູ (lo) (pa tū) फाटक (hi) m (phāṭak),
+portur n,  f
+Finnish: portti (fi)
+French: portail (fr) m, porte (fr) f
+ फाटक (hi) m (phāṭak),
+ Spanish: puerta (es) f, portón m
+
+𓂋𓅱𓏏𓊀  воро́та voróta < [[port]]  route reverse : door 𓂝𓂋   
+𓂋𓏤𓂝𓏤𓉐 воро́та voróta gate < guard : (𓂋:grain)  
+𓂝𓂋𓂋𓅱𓏏𓊋  воро́та voróta 
+𓂋𓅱𓏏𓊀 route 𓈘 ge.rod guard ⇔ gerade  
+
+
+ # other
+ hlið lið n, 
+ Swahili: lango (sw)
+
+
+# men 𓏠 𓈖 𓉧 mason
+문(門) (ko) (mun
+
+ ჭიშკარი (č̣išḳari)

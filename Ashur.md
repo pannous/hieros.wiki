@@ -1,4 +1,4 @@
-# Ashur Assur ⇔ [[Shar]]  
+# Ashur Assur ⇔ [[Shar]]
 
 𒀭𒊹 Aššur  
 𒀭𒀸𒋩 Assur  
@@ -53,3 +53,9 @@ Cuneiform spellings Logograms 	Phonetic
     𒀸𒋩𒆠 (aš-šurki)  
     𒀸𒋩 (aš-šur)  
     𒀀𒋩 (a-šur)  
+
+
+
+𒂍𒄯𒊕𒃲𒆳𒆳𒊏 𒂍 𒀭𒊹
+é-ḫur-sag-gal-kur-kur-ra É AN.ŠÁR
+Eḫursaggalkurkurra™ ( Eḫur-ziggurat ) , 𒂍(temple of) Aššur!    

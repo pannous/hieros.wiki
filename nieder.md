@@ -1,4 +1,4 @@
-# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] )  
+# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] )
 
 𓈖 𓆓 𓇋 𓇋 𓏏 𓅪||baseness|√nieder нис- nis- ⇔ neigen ⇔ nichtig? [[𓂜]]  
 𓈖 𓈋 𓇋 𓇋 𓏏 𓄃||baseness|√nieder (voll 𓈋 dwl < der )  
@@ -13,6 +13,38 @@
 𓈖 𓆓 𓐩 𓋴 𓅪  𓀀 | commoner, citizen |  netizen ;)  
 𓈖 𓆓 𓐩 𓋴 𓅪  𓀀 | commoner, citizen |  normal 𓈖𓆓𓀀 - 𓐩𓋴𓅪𓀀 Bürger?  
 𓈖 𓆓 𓋴 𓅱 𓅪  𓏥 | low estate | Niesche ++  
+
+[√nadû](oracc.museum.upenn.edu/rinap/rinap5/sig?☣%40rinap%2Frinap5%25akk%3Aad-di%3Dnadû[throw (down)%2F%2Fplace]V´V%24addi)
+
+√nadû 𓀒 nieder THROW DOWN [[don]] place, lay, put down 𓂞𒋗
+𒀜𒁲  ad-di  addi
+𒀜𒁕𒀀 ad-da-a addâ "under"
+𒀜𒁲 ad-di addi
+𒀜𒁲𒈠 ad-di-ma addima
+𒀜𒁲𒋟𒈠 ad-di-šú-ma addišuma
+𒀜𒁲𒋟𒌋𒈠 ad-di-šú-u-ma addišuma
+𒀜𒁲𒋗𒉡𒋾 ad-di-šu-nu-ti addišunūti
+𒀜𒁲𒋟𒉡𒋾 ad-di-šú-nu-ti addišunūti
+𒀜𒋫𒀜𒁲 at-ta-ad-di attaddi
+𒀜𒋫𒁲 at-ta-di attadi
+𒀉𒁲𒈠 id-di-ma iddima
+𒄿𒁲𒋗𒈠 i-di-šu-ma iddišuma
+𒀉𒁲𒋗𒈠 id-di-šu-ma iddišuma
+𒀉𒁺𒋗𒈠 id-du-šu-ma iddûšuma
+𒀉𒁺𒋟𒈠 id-du-šú-ma iddûšuma
+𒀉𒁺𒋳𒈠 id-du-šum-ma iddûšuma
+𒀉𒁺𒌋 id-du-u iddû
+𒀉𒁺𒌑 id-du-ú iddû
+𒀉𒁺𒌑𒈠 id-du-ú-ma idduúma
+𒅔𒈾𒁲𒈠 in-na-di-ma innadima
+𒀉𒋫𒀜𒁲 it-ta-ad-di ittaddi
+𒀉𒋫𒁲 it-ta-di ittadi
+𒇷𒈾𒁲𒈠 li-na-di-ma linnadima
+𒋗𒌓𒁺𒌋 šu-ud-du-u šuddû
+
+
+addâ (ad-da-a); addi (ad-di); addima (ad-di-ma); addišuma (ad-di-šú-ma, ad-di-šú-u-ma); addišunūti (ad-di-šu-nu-ti, ad-di-šú-nu-ti); attaddi (at-ta-ad-di); attadi (at-ta-di); iddima (id-di-ma); iddišuma (i-di-šu-ma, id-di-šu-ma); iddû (id-du-u, id-du-ú); iddûma (id-du-ú-ma); iddûšuma (id-du-šu-ma, id-du-šum-ma, id-du-šú-ma); innadima (in-na-di-ma); ittaddi (it-ta-ad-di); ittadi (it-ta-di); linnadima (li-na-di-ma); šuddû (šu-ud-du-u).
+
 
 𓈖 𓇋 𓇋 𓏲 𓂢 𓂡 | shrink (from) | mini* √nieder  
 𓈖 𓇋 𓇋 | throw down (an enemy) | √nieder  
