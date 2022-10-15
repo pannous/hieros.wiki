@@ -27,6 +27,15 @@ see Anatolian.abc Hieroglyph
 Linear B:  
 𐂀 𐂐 𐂠 𐂰 𐃀 𐃐 𐃠 𐃰 𐂁 𐂑 𐂡 𐂱 𐃁 𐃑 𐃡 𐃱 𐂂 𐂒 𐂢 𐂲 𐃂 𐃒 𐃢 𐃲 𐂃 𐂓 𐂣 𐂳 𐃃 𐃓 𐃣 𐃳 𐂄 𐂔 𐂤 𐂴 𐃄 𐃔 𐃤 𐃴 𐂅 𐂕 𐂥 𐂵 𐃅 𐃕 𐃥 𐃵 𐂆 𐂖 𐂦 𐂶 𐃆 𐃖 𐃦 𐃶 𐂇 𐂗 𐂧 𐂷 𐃇 𐃗 𐃧 𐃷 𐂈 𐂘 𐂨 𐂸 𐃈 𐃘 𐃨 𐃸 𐂉 𐂙 𐂩 𐂹 𐃉 𐃙 𐃩 𐃹 𐂊 𐂚 𐂪 𐂺 𐃊 𐃚 𐃪 𐃺 𐂋 𐂛 𐂫 𐂻 𐃋 𐃛 𐃫 𐂌 𐂜 𐂬 𐂼 𐃌 𐃜 𐃬 𐂍 𐂝 𐂭 𐂽 𐃍 𐃝 𐃭 𐂎 𐂞 𐂮 𐂾 𐃎 𐃞 𐃮 𐂏 𐂟 𐂯 𐂿 𐃏 𐃟 𐃯  
 
+U+1008x 	𐂀 	𐂁 	𐂂 	𐂃 	𐂄 	𐂅 	𐂆 	𐂇 	𐂈 	𐂉 	𐂊 	𐂋 	𐂌 	𐂍 	𐂎 	𐂏
+U+1009x 	𐂐 	𐂑 	𐂒 	𐂓 	𐂔 	𐂕 	𐂖 	𐂗 	𐂘 	𐂙 	𐂚 	𐂛 	𐂜 	𐂝 	𐂞 	𐂟
+U+100Ax 	𐂠 	𐂡 	𐂢 	𐂣 	𐂤 	𐂥 	𐂦 	𐂧 	𐂨 	𐂩 	𐂪 	𐂫 	𐂬 	𐂭 	𐂮 	𐂯
+U+100Bx 	𐂰 	𐂱 	𐂲 	𐂳 	𐂴 	𐂵 	𐂶 	𐂷 	𐂸 	𐂹 	𐂺 	𐂻 	𐂼 	𐂽 	𐂾 	𐂿
+U+100Cx 	𐃀 	𐃁 	𐃂 	𐃃 	𐃄 	𐃅 	𐃆 	𐃇 	𐃈 	𐃉 	𐃊 	𐃋 	𐃌 	𐃍 	𐃎 	𐃏
+U+100Dx 	𐃐 	𐃑 	𐃒 	𐃓 	𐃔 	𐃕 	𐃖 	𐃗 	𐃘 	𐃙 	𐃚 	𐃛 	𐃜 	𐃝 	𐃞 	𐃟
+U+100Ex 	𐃠 	𐃡 	𐃢 	𐃣 	𐃤 	𐃥 	𐃦 	𐃧 	𐃨 	𐃩 	𐃪 	𐃫 	𐃬 	𐃭 	𐃮 	𐃯
+U+100Fx 	𐃰 	𐃱 	𐃲 	𐃳 	𐃴 	𐃵 	𐃶 	𐃷 	𐃸 	𐃹 	𐃺 		
+
 L=R  
 
 Linear-A :  
@@ -189,8 +198,8 @@ A
 
 Bi ⇨ Pi / Wo 𐀞  𐀁𐀠 *Hyper Epi upon 𐀁𐀠 *PONT 𐀠𐀴  
 𐀁	her- beI 𓇤 pile heap hyper epi upon! 𐀁  
-𐀁	bes¬ des¬ 𐀴𓏏  
-𐀺	Böe Boy Phøn Van 𐀺𐀏  -BO -WO : -BOn -Fon -Von -BOs -Fos -Vos  
+𐀁	Lbes¬ des¬ 𐀴𓏏  
+𐀺	LBöe Boy Phøn Van 𐀺𐀏  -BO -WO : -BOn -Fon -Von -BOs -Fos -Vos  
 𐀺 Berg ⇨ Werk 𐀺𐀺 Dar/Tell!  
 𐀺 bi ⇔ 𐁄 dwo 2  
 
@@ -237,7 +246,7 @@ K
 𐀐	KE cat 𐠌	KI workar? erGO  cc/sc/sg/ng "Mango" --  ⇔ 𐘥 A_25  
 𐀑	KId cut 4Δ CVΔ 𐀑 Kittel  
 𐀒	KO 𐠊 KA Kopf qooph 'cock' ;)  
-𐀓	KU ky ≠ 𐁓 *KO !?  
+𐀓	KU ky ≠ 𐁓 *KO curve !?  
 𐁔 < ARX ERZ X 𐀋 heXe!   𐁔 ⇨ cyros GOLD ☑!! 𐠎	KUros gold < 𐀏𐀭 𐀋  
 
 L⇨R  
@@ -246,9 +255,8 @@ L⇨R
 𐀅 deLabyrint 𐀅𐁆𐀪𐀵𐀍 ⇔ deliberate! √liber:free:kids<3  
 𐘠 Λλdy Lady 𐀺 WO 𐁑 Woman/Femme EVAN 𐘠𐀁𐁄𐀺𐀖  
 
-
 M  
-𐀭	SAM 𓎛∑𐀋𐀭 sesamen Flax  Ḫχ𐀭 ξ 𓅘𓎛𓇳𓎛 ⇔ cocommune 𐀐𐀐  
+𐀭	SAM ∑𐀋𐀭 sesamen 𓎛 Flax  Ḫχ𐀭 ξ 𓅘𓎛𓇳𓎛 ⇔ cocommune 𐀐𐀐  
 𐀔	MA! 𐠔	MA 𐀔𐀲 = mash 𓄟 𓄠 𓋤 𐀔𐀏 MArsch/Mark  
 𐀖	MI µ Nvy! νvy  
 𐀗	MO mono:single Manu 𐀗👈  
@@ -275,7 +283,7 @@ N
 
 OP  
 𐀃	o epi- upon ab- apo- bu- bes 𓊪 OHNE:DEFICIT  𓉗 hut/hei(m)/port 𐀷	PO 𓉐  
-𐀞	PAn 𓎟	 𐀞	bull 𐀞	πy  𐀯sw  𐀞vir𐀪  
+𐀞	PAn 𓎟	 𐀞	Lbull 𐀞	πy  𐀯sw  𐀞vir𐀪  
 𐀟	pe⋍BULK/BUNCH!  
 𐀠	pi pile Epi 𐀁𐀠 upon ⇨ *PONT 𐀠𐀴𓏏 Brot𓏏  
 𐀡	po pho who pfote 𐀡 SP! : ‘so‘ 𐀰 cheiro  
@@ -341,13 +349,13 @@ U
 V / W / F / Ph  
 𐀷	wa wool pa3 Φάνης palace  
 𐀸	we ⋍⋍ Welle / Wend VanDo = Water   𐘽 𐁈 RW row/River  *Shui schwan?  
-𐀸	wer -plural 𓏲𓍢𓍬وفق	 𐘽 •WR #RJA  
+𐀸	wer -plural 𓏲𓍢𓍬وفق	 𐘽 •WR #RJA vir = man 𐁚 ⋍ 𐀸𐀸 
 𐀸	wns -plural 𓏲𓍢𓍬وفق	 ! 𐁚⋍𐀸𐀸⋍minas! (weight) -men (plural)!  
-𐀺	Böe Boy Phøn Van 𐀺𐀏  -BO -WO : -BOn -Fon -Von -BOs -Fos -Vos  
+𐀺	LBöe Boy Phøn Van 𐀺𐀏  -BO -WO : -BOn -Fon -Von -BOs -Fos -Vos  
 𐀺	wo -WOs -BOs suffix   𐀺𐀜 Wein,vine ++  𐀺𐀏 Fόρα FuhrCar:VehiCle ⇨ Kelten?  
 𐀺	🜄Δ WATER 🜁 Air ≠ 𐀺 Winder 𐀺 VS 𐀹	wi 𐀺 VΣ  𐀺	us  Vꜣ 𐀺	Vo  
 𐀺 Phønician 𐀺𐀜𐀤𐀷  Tanis@Tunis!  𐀺𐀺 = BERG DVAL Talent 𐀺𐀺 Tell Tal ⇨ Dollar Dval Dar Dom  Derbin 𐀺𐀜 sirup  
-𐀹	wi VI wind vs Fön 𐀺 Böen 𐀹 ⇨ 𐀸 .. <<<  
+𐀹	wi VI way wind vs Fön 𐀺 Böen 𐀹 ⇨ 𐀸 .. <<<  <> pile 𐀠	pi
 𐀢	pu wù 勿 pudel par bull bock  
 𐀬	ru	rw WRong 𐀬 la faiLa  
 𐀂 i -is -wi -en -ws -ypsi ψ plural!  
@@ -446,14 +454,14 @@ Unknown / doubtful:
 
 𐀘	*23  
 𐀘		MU  
-𐂌		BO:Bos vs Muh/Kuh  
-𐂍		BA:Bull  
+𐂌		LBO:Bos vs Muh/Kuh  
+𐂍		LBA:Bull  
 
 𐁂	AU  
 𐁂	*85  
 𐂊	SAU  
 𐂋	*108  
-𐂋	BOAR  
+𐂋	LBOAR  
 
 𐁀	ha 	?  
 𐁀	*25  
@@ -492,7 +500,7 @@ Units	of	Measurement
 𐂎	GRAIN ⇔ 𓌨 KERN  
 𐂏	*121  
 𐂏	HORDE ≠ 𓊹 Horus  
-𐂏	BARLEY ≠ 𓊹 Pãter  
+𐂏	LBARLEY ≠ 𓊹 Pãter  
 𐂐	*122  
 𐂐	OLIVEN  
 𐀛	*30  
@@ -506,7 +514,7 @@ Units	of	Measurement
 𐂑	AROM  
 𐂑	AROMA  
 Coriander	*70  
-𐀭	SA  
+𐀭	SA samen 
 𐀭	*31  
 𐀭	Sesame  
 Cumin	*81  
@@ -517,7 +525,7 @@ cyperus	*124
 𐂒cyperus	*125  
 𐂒CYP	*126  
 𐂒KU	*126  
-𐂓	KAPO  
+𐂓	KAPO 𐀏𐀡 ka-po 𒄒 kib καρπός karpós 𓂧 𓄿 𓃀 •cheirbe "grape"  
 𐂓	FRUIT = F + rad !!  vs  𐀛	Figs/ficus  
 𐂓	*127  
 𐂔	KANAKO (crokus)  
@@ -542,44 +550,45 @@ cyperus	*124
 𐃥	Water  
 𐃠	TRI  
 𐃠	TRIPOD  
-𐃟	*200  
-𐃟	PAN  
+𐃟	 200  
+𐃟 	PAN  
 𐃠	*201	TRI  
 𐃠		TRIPOD  
 𐃠		CAULDRON  
-𐃡	*202  
+𐃡	*202 JAR
 𐃡	pōculum  
 𐃡	GOBLET  
-𐃢	*203  
+𐃢	*203 PITHOS pot vase 
 𐃢	urceus  
-𐃢	WINE	JAR  
-𐃣	*204	Ta  
+𐃢	WINE JAR  
+𐃣	*204 JUG
 𐃣	hirnea  
 𐃣	EWER  
 𐃤	*205  
 𐃤	hirnula  
-𐃤	JUG  
-𐃥	*206  
+𐃤	JUG, JUGLET  
+𐃥	*206 HYDRIA 
 𐃦	*207  
 𐃦	TRIPOD  
 𐃧	*208  
+𐃧	LBOWL  
 𐃧	PAT:POT  
 𐃧	petra  
-𐃧	BOWL  
 𐃨	*209  
 𐃨	AMPH  
 𐃨	AMPHORA  
 𐃩	*210  
 𐃩	STIRRIP ⇔ Sirup,Saraph  
 𐃪	*211  
-𐃪	WATER	BOWL  
-𐃫	*212  
+𐃪	WATER	LBOWL  
+𐃫	*212 URN 
 𐃫	SIT  
 𐃫	situla  
-𐃬	*213 ⋍ *110 : Weight  
+𐃬	*213 DISH ⋍ *110 : Weight  
+𐃬	KILO 𒆠𒇲 KI.LÁ : Weight 
 𐃬	LANX  
 𐃬	ALL  
-𐃬	COOKING	BOWL ↔jug cup ...  
+𐃬	COOKING	LBOWL ↔jug cup ...  
 𐃄	*220  
 𐃄	scamnum  
 𐃄	FOOTSTOOL   𐃟	PAN  𐃧	PAT POT 𐃄 Podest  
@@ -617,6 +626,130 @@ cyperus	*124
 𐃎	CAPS	capsus  
 𐃎	CHARIOT	FRAME  
 
+𐂀	LB100 MAN / VIR
+𐂁	LB102 WOMAN / MULIER
+𐂂	LB104 DEER / CERVUS
+𐂃	LB105 EQUID / HORSE / EQUUS
+𐂄	LB105F MARE
+𐂅	LB105M STALLION
+𐂆	LB106F EWE / OVIS
+𐂇	LB106M RAM
+𐂈	LB107F SHE-GOAT
+𐂉	LB107M HE-GOAT CAPER
+𐂊	LB108F SOW
+𐂋	LB108M BOAR
+𐂌	LB109F COW
+𐂍	LB109M BULL
+𐂎	LB120 WHEAT
+𐂏	LB121 BARLEY
+𐂐	LB122 OLIVE
+𐂑	LB123 SPICE
+𐂒	LB125 CYPERUS
+𐂓	LB127 KAPO
+𐂔	LB128 KANAKO
+𐂕	LB130 OIL
+𐂖	LB131 WINE
+𐂗	LB132
+𐂘	LB133 AREPA
+𐂙	LB135 MERI
+𐂚	LB140 BRONZE
+𐂛	LB141 GOLD
+𐂜	LB142
+𐂝	LB145 WOOL
+𐂞	LB146
+𐂟	LB150
+𐂠	LB151 HORN
+𐂡	LB152
+𐂢	LB153
+𐂣	LB154
+𐂤	LB156 TURO2
+𐂥	LB157
+𐂦	LB158
+𐂧	LB159 CLOTH
+𐂨	LB160
+𐂩	LB161
+𐂪	LB162 GARMENT
+𐂫	LB163 ARMOUR
+𐂬	LB164
+𐂭	LB165
+𐂮	LB166
+𐂯	LB167
+𐂰	LB168
+𐂱	LB169
+𐂲	LB170
+𐂳	LB171
+𐂴	LB172
+𐂵	LB173 MONTH MOON LUNA
+𐂶	LB174
+𐂷	LB176 TREE
+𐂸	LB177
+𐂹	LB178
+𐂺	LB179
+𐂻	LB180
+𐂼	LB181
+𐂽	LB182
+𐂾	LB183
+𐂿	LB184
+𐃀	LB185
+𐃁	LB189
+𐃂	LB190
+𐃃	LB191 HELMET
+𐃄	LB220 FOOTSTOOL
+𐃅	LB225 BATHTUB
+𐃆	LB230 SPEAR
+𐃇	LB231 ARROW
+𐃈	LB232
+𐃉	LB233 SWORD
+𐃊	LB234
+𐃋	LB236
+𐃌	LB240 WHEELED CHARIOT
+𐃍	LB241 CHARIOT
+𐃎	LB242 CHARIOT FRAME
+𐃏	LB243 WHEEL
+𐃐	LB245
+𐃑	LB246
+𐃒	LB247 DIPTE
+𐃓	LB248
+𐃔	LB249
+𐃕	LB251
+𐃖	LB252
+𐃗	LB253
+𐃘	LB254 DART
+𐃙	LB255
+𐃚	LB256
+𐃛	LB257
+𐃜	LB258
+𐃝	LB259
+𐃞	 LB155
+𐃟	 LB200
+𐃠	 LB201
+𐃡	 LB202
+𐃢	 LB203
+𐃣	 LB204
+𐃤	 LB205
+𐃥	 LB206
+𐃦	 LB207
+𐃧	 LB208
+𐃨	 LB209
+𐃩	 LB210
+𐃪	 LB211
+𐃫	 LB212
+𐃬	 LB213
+𐃭	 LB214
+𐃮	 LB215
+𐃯	 LB216
+𐃰	 LB217
+𐃱	 LB218
+𐃲	 LB219
+𐃳	 LB221
+𐃴	 LB222
+𐃵	 LB226
+𐃶	 LB227
+𐃷	 LB228
+𐃸	 LB229
+𐃹	 LB250
+𐃺	 LB305
+
 𐂀		65664	𐂀 	MAN  
 𐂁		65665	𐂁 	WOMAN  
 𐂂		65666	𐂂 	DEER  
@@ -628,11 +761,11 @@ cyperus	*124
 𐂈		65672	𐂈 	SHE-GOAT  
 𐂉		65673	𐂉 	HE-GOAT  
 𐂊		65674	𐂊 	SOW  
-𐂋		65675	𐂋 	BOAR  
+𐂋		65675	𐂋 	LBOAR  
 𐂌		65676	𐂌 	COW  
-𐂍		65677	𐂍 	BULL  
+𐂍		65677	𐂍 	LBULL  
 𐂎		65678	𐂎 	WHEAT  
-𐂏		65679	𐂏 	BARLEY 	!  
+𐂏		65679	𐂏 	LBARLEY 	!  
 𐂐		65680	𐂐 	OLIVE 	⇔ 𐂕 OIL  
 𐂑		65681	𐂑 	SPICE! s+bai+ce  
 𐂒		65682	𐂒 	CYPERUS ++  
@@ -643,7 +776,7 @@ cyperus	*124
 𐂗		65687	𐂗 	vessel?  
 𐂘		65688	𐂘	 AREPA ground maize dough or cooked flour of Colombia and Venezuela WTF?  
 𐂙		65689	𐂙	 MERI  
-𐂚		65690	𐂚 	BRONZE!  
+𐂚		65690	𐂚 	LBRONZE!  
 𐂛		65691	𐂛 	GOLD  
 𐂜		65692	𐂜 	*KYR…copper? <?> 𓊘 granary ?  
 𐂴	65716	𐂴 	Ore? oRing? <?> 𓊘 granary ?  
@@ -684,10 +817,10 @@ cyperus	*124
 𐂿		65727	𐂿  
 𐃀		65728	𐃀 	crane?--<  
 𐃁		65729	𐃁 	!  
-𐃂		65730	𐃂 	𐃂𐘡𐀁𐀠𐀴𐘠  
+𐃂		65730	𐃂 	𐃂𐘡𐀁𐀠𐀴𐘠 tir ti di  𐀠 pi 𐀹	wi VI way
 𐃃		65731	𐃃 	HELMET  
 𐃄		65732	𐃄 	Podest FOOTSTOOL  
-𐃅		65733	𐃅 	BATHTUB  
+𐃅		65733	𐃅 	LBATHTUB  
 𐃆		65734	𐃆 	SPEAR  
 𐃇		65735	𐃇 	ARROW  
 𐃈		65736	𐃈 	Axe  
@@ -713,37 +846,37 @@ cyperus	*124
 𐃜		65756	𐃜  
 𐃝		65757	𐃝 	peace;)  
 JARS/Jugs/Vases/Tripods:  
-𐃞		65758	𐃞 	B155  
-𐃟		65759	𐃟 	B200  
-𐃠		65760	𐃠 	B201  
-𐃡		65761	𐃡 	B202  
-𐃢		65762	𐃢 	B203  
-𐃣		65763	𐃣 	B204  
-𐃤		65764	𐃤 	B205  
-𐃥		65765	𐃥 	B206  
-𐃦		65766	𐃦 	B207  
-𐃧		65767	𐃧 	B208  
-𐃨		65768	𐃨 	B209  
-𐃩		65769	𐃩 	B210  
-𐃪		65770	𐃪 	B211  
-𐃫		65771	𐃫 	B212  
-𐃬		65772	𐃬 	B213  
-𐃭		65773	𐃭 	B214  
-𐃮		65774	𐃮 	B215  
-𐃯		65775	𐃯 	B216  
-𐃰		65776	𐃰 	B217  
-𐃱		65777	𐃱 	B218  
-𐃲		65778	𐃲 	B219  
-𐃳		65779	𐃳 	B221  
-𐃴		65780	𐃴 	B222  
+𐃞		65758	𐃞 	LB155  
+𐃟		65759	𐃟 	LB200  
+𐃠		65760	𐃠 	LB201  
+𐃡		65761	𐃡 	LB202  
+𐃢		65762	𐃢 	LB203  
+𐃣		65763	𐃣 	LB204  
+𐃤		65764	𐃤 	LB205  
+𐃥		65765	𐃥 	LB206  
+𐃦		65766	𐃦 	LB207  
+𐃧		65767	𐃧 	LB208  
+𐃨		65768	𐃨 	LB209  
+𐃩		65769	𐃩 	LB210  
+𐃪		65770	𐃪 	LB211  
+𐃫		65771	𐃫 	LB212  
+𐃬		65772	𐃬 	LB213  
+𐃭		65773	𐃭 	LB214  
+𐃮		65774	𐃮 	LB215  
+𐃯		65775	𐃯 	LB216  
+𐃰		65776	𐃰 	LB217  
+𐃱		65777	𐃱 	LB218  
+𐃲		65778	𐃲 	LB219  
+𐃳		65779	𐃳 	LB221  
+𐃴		65780	𐃴 	LB222  
 
-𐃵		65781	𐃵 	B226  
+𐃵		65781	𐃵 	LB226  
 
-𐃶		65782	𐃶 	B227 	an animal?  
-𐃷		65783	𐃷 	B228  
-𐃸		65784	𐃸 	B229 	ladle?  
-𐃹		65785	𐃹 	B250  
-𐃺		65786	𐃺 	B305  
+𐃶		65782	𐃶 	LB227 	an animal?  
+𐃷		65783	𐃷 	LB228  𓎡 ?
+𐃸		65784	𐃸 	LB229 	ladle?  
+𐃹		65785	𐃹 	LB250  
+𐃺		65786	𐃺 	LB305  
 
 
 See CYPRIOT:  

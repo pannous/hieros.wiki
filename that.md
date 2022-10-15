@@ -22,6 +22,7 @@ Wanderwort
 it, this ఇది /idi/ itt@turk 'die[s]  
 it, that అది /adi/ ott@turk 'da[s]  
 
+𒋗 𒀀𒌓  šu-a-tú that 
 
 𓏏 𓅱 | (dependent prn.) you, your | tu  
 𓏏 𓅱 | (demon.) this, that | tun, den, dem, denn  

@@ -1,6 +1,8 @@
 [[𒀂]] = 𒀀𒍗 A×MUERT marsh  
 [[𒀂]] = 𒀀𒁁 A×BAD AGAM agammum “Äcker,marsh”  
 
+𓇥 𓂋 𒈪𒈲 miṣir "border" ma.ṣir <> [[march]] [[marsh]] [[Mizraim]]
+
 𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark ++  
 
 𓎔 𓏏 𓇇 | Delta marshes| #mḥt mud-marsh ⇔ [[North]] / Flood  

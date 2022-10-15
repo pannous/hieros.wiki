@@ -9,6 +9,17 @@ Likely but unattested are [[PSM]] associations of
 𒂍[[𓅀]] É-gyptos 𓅐  <> 𓅒
 𒂍𒃲[[𓆤]] هَيْكَل haykal-bita 𓆥 𓅉 <> temple of Ptah 
 
+𓆎 𓅓 𓏏 𓊖 •Kurmuzur 𒆳𒈬𒀫 Kur.muṣur Khmet ⲕⲏⲙⲉ kēme™ "Egypt"
+𓆎 𓅓 𓏏 𓊖 •Kurmuzur 𓇾 𓂋 𓌻 𓇋 𓈙 𓊖 CarRaMišUr [[𒆳]][[𒈬]][[𒀫]] [[Mizraim]]
+
+# [[Mose]]s Land
+𒆳𒈣𒃶 KUR.má-kan > Mosean ( 𓄟 secondary Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN )
+𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"
+𒆳𒈬𒀫 KUR.mu-ṣur Kuramessiah :
+
+“Genesis 47:11: This was the time when Joseph, through the command of Pharaoh, brought his father and siblings to the land of Egypt that was called the ‘land of Rameses”
+
+
 Obsessed with [[steady]]ness, we may connect  
 
 𒈬𒄒𒁍   mu-qip-pu µ√keeper engypto engyvtos ἐγγυητής enguētḗs ma.kefil makafīl كَفِيل  
@@ -79,3 +90,10 @@ Children of [Men](Human)?
 
    jackal   𓋴  𓍋  𓃀  𓃤  
 gyb ⇔ Egypt  
+
+𒀝𒁍𒋢   𒈪𒈲 𒆳𒈬𒀫  
+ak-bu-su   mi-ṣir KUR.mu-ṣur  
+akbusu     miṣir      Mosur  ( 𓇥𓂋 𒈪𒈲 miṣir "border" )
+akeᵐbuṭu 𓃀 miter 𓇾  Mutzur 𓆎 𓅓 𓏏 𓊖
+I set foot on the territory of [Misir](Egypt)
+

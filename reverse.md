@@ -177,3 +177,10 @@ cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))
 𓌻 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐 | weavers | תָּפַר tafár reverse 𓀀 𓏏 𓇋 𓇋 𓂋  vs Töpfer
 
 𒄑𒋆𒊍 GIŠ ŠIM.AZ asum myrtle   [[reverse]]!
+
+𒅆 ŠI < 𒋾 TI thousand 1000 𓆼 
+𒅆 ŠI = ǦI/LIM ( orthography!) kilo 𓆼 𒅆 LIM mille
+
+
+𒈨𒉌 mì-ni "number" 𓏠 𓈖 [[Menge]]  
+

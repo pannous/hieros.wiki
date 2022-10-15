@@ -2,6 +2,8 @@
 
 [[Vesir]] < [[Puzur]] [[π]][[zar]]
 
+𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"
+
 𒊭 𓇓 [[shar]]/[[zar]] in 𒅤𒊭 Puzur 
 
 King < •cunki < 𒋢𒌦𒆠𒅕 zunki®  > 𒋛𒃻 SIGAR 𒋢𒄊 sugìr > •zuğir > zar > šarrum "king"  

@@ -23,3 +23,7 @@ Köpfen [[CHOP]] 𓈙 𓂝 𓀜 copper 𓈕 𓎡𓃀 𓁸 cephal 𓂓 𓄿 𓇋 
 # cop > HABEN
 Ops (“the goddess of earth's riches and fertility”)  
 ops > अप्नस् ápnas, “property, possession” <?> ὄμπνη ómpnē, “food”  
+
+
+𒌷 𒁁𒇻𒋾 URU be-lu-ti Cur Belati ≈ Car Pitale > capital
+𒌷 𒁁𒇻𒋾 URU be-lu-ti car.phal ≈ cephal

@@ -11,3 +11,5 @@
 lord ⇔ [[en]] 𒂗  
 
 [[𓆤]] | king of Lower Egypt | ⲃⲁⲥⲓⲗⲉⲩⲥ ⋍ bee.lower/rex ⇔ Baal  
+
+𒁈 BÁRA preike(stuhl) 𒉺𒊩𒆠 pa-rak-ki preachers-throne-dais > [[Baal]] 

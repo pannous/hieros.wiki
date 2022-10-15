@@ -2,6 +2,8 @@
 
 [[𒁁]] bad, badr /bař/  
 
+𒅆𒅆 BAD₅.BAD₅ dibat > defeat
+
 see [[Bad-Linguistics]]  
 
 ب ه ت	b-ι-t	bad:  

@@ -3,6 +3,7 @@
 Female syllable ⇔ youth, gymnasium  
 Female syllable ⇔ [[con]]sort [[kin]]  
 
+𒌍 𒌋𒌋  sin-niš  gynes female women 
 
 ♀ [[Venus]]  
 𒉿𒉿𒈾𒀸			/wānas/ woman @ womb =  

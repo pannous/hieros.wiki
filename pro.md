@@ -1,5 +1,7 @@
 # pro
 
+𒉺 •pro > per > PA
+
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  
 

@@ -5,6 +5,7 @@
 𓌳 𓄿 𓄫 𓏏 𓅱 𓏛 𓏥 | rays (of light) | light ⇔ лъч lǎč лоуча luča  
 𓌳 𓄿 𓄫 𓏏 𓅱 𓏛 𓏥 | rays (of light) | ⲁⲕⲧⲏⲛ ↔ ⲁⲕⲧⲓⲥ 	ⲁⲕⲧⲏⲣ  	 ray ↔ actor ↔ akhen action! arktis?  
 
+𒉆 𒊑𒊑 radiance 𓁿𓇶𓇳
 
 קֶרֶן (he) f (kéren)  
 Hindi: किरण (hi) f (kiraṇ) کرن f (kiran)  

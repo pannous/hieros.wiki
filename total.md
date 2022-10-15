@@ -18,6 +18,8 @@
 𒆰𒆷𒌅 	kul-la-tu [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam [[𒆰]]  
 𒆰𒆷𒌅 	all of..., totality  
 
+𐄸 •[[Menge]] ≠ [[total]]
+
 
 𒃻𒊒𒌨 [[𒆗]] 𒁕𒄉𒈨  
 šá-ru-ur kal da-ád-me  

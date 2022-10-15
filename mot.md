@@ -5,3 +5,8 @@
 𓌃 𒄷𒄭𒌅 	mut-tu “a pole” Marterpfahl?  
 𓌃 𒈬𒁺𒇻 	mu-du-lu “a pole” ⇔ ma.tall?  
 ? 𒈠𒆪𒌅 	ma-ku-tu 	pole , post, staff  
+
+𒌝𒈠 pheme
+𒌝𒈠 woman ⇔ gymna  
+𒌝𒈠 umma Amme : mother  
+𒌝𒈠 [[mot]]

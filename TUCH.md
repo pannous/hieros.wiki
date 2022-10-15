@@ -1,5 +1,6 @@
 [𓋳](𓋳)  
 𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
+𓄛 derh ≈ [[TUCH]] 𔕩𔕪𔕬𔕫
 𒌆⋍𒉇 TÚG² Tuch textile [tex](tech)tile 𓄥𓏏𓉻𓏏 Samt?  
 [[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
 [[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati  

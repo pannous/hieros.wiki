@@ -1,5 +1,13 @@
 [𓀦](𓀦)  
 
+𒀠𒌨 ʷal-lik7 walk "march"
+𒀠 𒆷 𒆪 ʷal-la-ku walker "messenger"
+𒀀𒋃 ʷa-lak walk "advance"
+𒀀𒇷𒋻 ʷa-li-kut walked [[march]]
+𒅋𒇷𒅗 il-li-ka ʷillika "went"
+𒀠𒋡𒀀 ʷal-qa-a walked "took"
+𒀠𒋡𒀀 ʰal-qa-a hulk 
+
 𒁺 RE₆ regen regeln [[𓂾]] rekeln  > 𒁺𒁺 laḫ₅ 𒁻 laḫ₄ walk הָלַךְ halákh  
 
 𒍖 walk 	pari-; uzzu-; uz-zu-un; uz-zu-un-ta	𓃀 partir, 𓃀 fuss, visa, passant	 𒍖𒍪𒌦; 𒍖𒍪𒌦𒋫 ziehen  

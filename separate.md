@@ -52,3 +52,11 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 
 𓋴 𓐟 𓄿 𓎛 𓃃 𓄹 𓏤 | toe | إصبع القدم isbaiłqdem AR! ⋍Speiche Spalt Spreitzeh / Shabahhn (bein) / Schienbein?  
 𓊪 𓈙 𓈙 𓏴 | straddle, spread (spreizen) | 𓈙𓊪𓏴𓈙 ⋍ spreizen  
+
+𓋴 𓊪 𓏏 𓂏 | lip | ⲥⲫⲟⲧⲟⲩ sphotou® √[[separate]]
+𓋴 𓊪 𓏏 𓂏 | lip | ספתא septhā septho שָׂפָה 𐎌𐎔𐎚 špt <> septic?
+𓋴 𓊪 𓏏 𓂏 | lip | Spreitzung շրթունք ʃəɾtʰuŋkʰ •šᵖrtʿunkʿ 𐡔𐡐𐡕𐡉𐡍 šptyn Sparte  
+𓋴 𓊪 𓏏 𓂏 | lip | sparte Spalt <> speech, Scheide! <> spitz=horny 𓂏lip<>rip𓄭 𓄞𓂧𓊌 spit𓂐𓄝
+𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | shphatᶻ الشفة AR ++ / s'fotze spot ~ spit , spitz , spitze schwatzen
+𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | spit™ ⇔ split slit speien spot  <> l'PA 𓊪
+

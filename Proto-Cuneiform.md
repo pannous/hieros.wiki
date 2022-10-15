@@ -10,7 +10,7 @@
 𓏊 𔕿 + 𜐠 bahar2c Becher ≈ 𜎳 𜎴 𜎷
 𜓴 ≈ bala balls
 𜑢 ≈ ban ≈ 𓃀 Bein 
-𒉼 ≈ ban > 𓈖 •vn 
+𒉼 ≈ ban > 𓈖 •vn weapon < PAN
 𒉼 ≈ bir ≈ 𜐥 𜐧 
 𜎰+𜏳 ≈ BAPPIR ☑
 𓊅≈𒁈 ≈ BARA2b

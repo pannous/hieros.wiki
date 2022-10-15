@@ -50,6 +50,8 @@ Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during th
 𓅓 𓂝 𓆼 | balance | Sem w-z-n Mal wizen, Heb moznaim, BAram m’znym, Amh wezzene (weigh), mizen (balance), Uga mznm  
 𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance |  
 
+𒈠𒁁 ma-mit "oath"
+
 # la'math
 𒆷𒈠𒁺   la-ma-du למד lamád learmed la'math  
 𒆷𒈠𒁺   to learn  

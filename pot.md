@@ -1,11 +1,17 @@
-Pot 𓃀 𓇋 𓏏 Topf deep [[reverse]]  
+𓃀 𓇋 𓏏 •pot "vase" Topf deep [[reverse]]  
 
-󳆔 󳆕 󳆖 󳆗 󳆘 󳆚 󳆙 potter
+𜎯 pi pithos 𜎰 po pot
+𔕷 pa pot beaker base vase  
+𔕹	 pa pot
+𐃢	 PITHOS pot vase LB*203 
 
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )
 𓊪 ≈ 𓈟 Brunn 
 𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋 <> [[water]]
 𓊪 ≈ 𓐦 pair
+
+󳆔 󳆕 󳆖 󳆗 󳆘 󳆚 󳆙 potter
+
 
 [[𓎺]] [[𓎻]] [[𓐐]] [[𓊸]] <> [[burn]] [[incense]]
 [[𓎿]]   pot > vase > FAss fazék => face faience pentola pignatta  

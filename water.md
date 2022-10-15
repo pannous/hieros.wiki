@@ -35,12 +35,21 @@ See [𓈗](𓈗) for egyptian variants
 𓄿 𓊃 𓂋 𓏏 𓇯 | heaven, sky | ⇔ [weiß](white) [wasser](water) ⇔ 𓄿 𓊃 𓐎 bald  أَصْلَع ʾaṣlaʿ ⇔ ash  
 
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep- ⇔ ϩⲟⲣⲡ horp “wet”  
+𓎛 𓃀 𓃀 𓈅 𓈗 | water| 
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
 𓎛 𓃀 𓃀 𓏏 𓈗 | water| Hwabbter  
 <>
-𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄩𒀀𒁉𒅖 /ḫāpis/ river (Luwian) PIE *h₂ep:  āp “water” अप् áp “water”  
-𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
-𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄷𒁓  Hubur "watercourse" vs Euphrates 
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒉿 ha-a-pi /hāpi-, hāpa-/ HAP  (Luwian) PIE *h₂ep:  āp “water” अप् áp “water”  
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒉺𒀸 ḫa-pa-aš ḫapaaš “river”
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒁉𒅖 ha-a-pi-iš /ḫāpis/ river 
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒀊𒈾𒀸 (ḫa-a-ap-na-aš /hāpna-/) Palaic
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄷𒁓  Hubur "watercourse" vs Euphrates 
+
+Lycian: 𐊜𐊂𐊀 (χba), 𐊜𐊂𐊀𐊆 (χbai, “to irrigate”)
+
+Proto-Celtic: *abū (“river”)  𐌀𐌀𐌐𐌀 (aapa)
 
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ יבדל abteil (separate)  
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ rapids, raptures, drippings  

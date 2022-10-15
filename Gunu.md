@@ -164,3 +164,6 @@ for R Hypothisis see -[[er]] -ier verb suffix
 
 𒋫 ṭa 𒊭 ša  
 𒋫 Ta Taurus 𒊭 שׁוֹר šor Saurus  
+
+𒂈 ŠUDUN ≈ 𒋗𒁕 DAᵘᵐ ζυγόν zugón Zügeln
+

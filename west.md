@@ -117,3 +117,9 @@ The modern connotations of 'Lybians' have little to do with the Egyptian [[ethno
 𓆄 𓏏 𓅂 | (pl.) Westerners | <?> დასავლეთი (dasavleti)? δύσις f (dúsis), δυσμή f (dusmḗ) ? ≠ दक्षिण (dakṣiṇ)  
 
 vakarai  
+
+
+ii 2 𒂷𒆠   𒃲𒎌   𒃻 𒍢𒌨 𒌋 𒅆𒆷𒀭  
+ii 2 mal-ki GAL.MEŠ šá ṣi-taš u ši-la-an  
+ii 2 maliki große   šá ☼𓊢east u. sol☼layn 
+ii 2 great rulers from east and west

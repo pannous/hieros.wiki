@@ -49,6 +49,7 @@ TAR	|	[[𒋻]]|[[Terminal]]
 TAR2	|	[[𒁯]]  
 TE	|	[[𒋼]] |[[tag]]  
 TE8	|	[[𒀉]]  
+TEM	|	[[𒁴]] DIM
 TER	|	[[𒌁]]|tree(s)  
 TIR	|	[[𒌁]]  
 TI	|	[[𒋾]]|[[𓋹]]Tink  
@@ -56,6 +57,7 @@ TI2	|	[[𒎗]]
 TIDNIM	|	[[𒊎]]  
 TIGI2	|	[[𒈜𒁆]]  
 TIL	|	[[𒌀]]  
+TIM	|	[[𒁴]] DIM
 TIRU	|	[[𒃲𒋼]]  
 TU	|	[[𒌅]]|Thou  
 TU5	|	[[𒋗𒉀]]  

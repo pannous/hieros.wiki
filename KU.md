@@ -17,7 +17,7 @@ KU	|	[[𒆪]] |
 KA | [[𒅗]] | kǒu 口 𒅴 kʲap@Luri Klappe "mouth"
 KAL | 𒆗 | 𒄥 GUR 𒄨 GA2 confusion !
 KU2 | 𒅥 | খা kau "eat"  
-KU3	|	[[𒆬]] | Kupfer  
+KU3	|	[[𒆬]] | Kupfer 
 KU4	|	[[𒆭]] |  
 KU5	|	[[𒋻]] |  
 KU6	|	[[𒄩]] |  

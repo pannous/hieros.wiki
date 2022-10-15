@@ -13,9 +13,11 @@
 
 vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
 
+stone circles :
 [[𒆳]] kraḍ ŧřaŧa 𐎘𐎍𐎘 = third [[3]] @ Berber ⇔ kraḍ 𓐍 rad 𓇳  
 [[𒆳]] KUR cir crc 𐎘𐎍𐎘 3  
 [[𐘿]] QE® 𐀤 qe® cir/quar 3/4 kur/kir 𒆳/𒆠  
+[[𒄯]] 𒄯𒎌 ḪAR.MEŠ ḫarness "rings" "bracelets"
 
 [[𓏹]] circle grad (degree)  
 
@@ -195,6 +197,8 @@ yuvarlak
 𓐍𓈖𓌰 төңөлүк töñölük 𓐍ānulus 𓈙ānulus 𓈙𓈖𓍶  
 [[𓍶]] Schnur 𓍲𓈖𓏌𓅱𓍶 שnur > [[ա]]նուր anur > ānulus  
 
+𓐍 𓋴 𓋞  KU₃ʳGI χρῡσός khrūsós 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" <> [[kreis]] 𓐍 𓋴 
+
 # course (circular round)
 kierros  
 giro  
@@ -293,7 +297,7 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 # Korb
 𓐍 𓎡 𓇥 𓎦  
 
-𒄒 𒉺𒌅   kip-pa-tu kippatu > hoop™  
+𒄒𒉺𒌅   kip-pa-tu kippatu •kirbaith
 𒄒𒉺𒌅   circle, hoop, ring  
 
 𓂝 𓂋 𓆑 𓂬 | surround | #꜂rft orbit (Sun, Geb and Nut)  
@@ -319,3 +323,10 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 خ ر ط ḵ-r-th  kreis:scratch:turnery  
 
 𓇥𓂋𓏏 siḫirti 𒋛𒆟𒋾 si-ḫir-ti circumference, entirety 𓐍𓏏𓎟 
+
+𓐍 𓋴 𓍙 course, cross, cruise
+
+𓋴 𓐍 𓏏 𓌦 𓂡 | snare | scurta > cursă ⇔ Kreis circle  
+𓋴 𓐍 𓏏 𓌦 𓂡 | snare | [[𓍶]] SchnUr/Schnörkel 𓍲𓈖𓏌𓅱𓍶  
+
+𓍲 𓈖 𓏮 𓀁 | curse |  

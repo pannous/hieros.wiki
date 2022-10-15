@@ -1,5 +1,14 @@
 [𓄟](𓄟) Mnaiss 𓋤 𓄠  
 
+𓇳 𓄟 𓋴 𓋴 Raj Moses = Ramesses
+
+𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"
+𒆳𒈣𒃶 KUR.má-kan > Mákan > [[Mose]]an 
+
+The old name warrents further investigation
+𒈣𒃶 máʳkan [[mark]] > [[Malik]]
+𒈣𒃶 máʳkan [[mark]] > [[Mars]]
+
 MAS [[𒈩]] Master = HERO (e.g. [[𒄑]][[𒉈]][[𒂵]]𒈩 Bilgameš) ⇔ [[Mose]] Messiah  
 
 𒉸 Moth / [[Mars]] <> Moses
@@ -47,3 +56,7 @@ Mose ⇔ mayesty 𓍛 ⇔ 𓊨 𓁹 𓀭 (Osiris)
 Iah  
 YHWH  
 Achmoses  
+
+𒂗𒎌𒅀  
+EN.MEŠ-ia  
+my lords 

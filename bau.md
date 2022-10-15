@@ -4,9 +4,16 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [[𓉥]] 𓊁 palace  
 [[𓉺]] pillar 𓍉 𓎂 𓉐  
 [[𒂦]] ⇔ [[𒆟]] KEŠDA Kiste casa > house  
-[[𒁈]] barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  
+[[𒁈]] preike(stuhl) barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  
 [[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  
 [[𒂍]] 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
+
+𒀜   𒁀𒉌𒅀  
+ᵛADᵃ  ba-ni-ia
+Vadda baun-yo  
+Vadda born-I
+"The father wo installed me"
+
 
 𓊅 󴇢 󴇣 󴇤 󴇥 󴇦 󴇧 󴇨 󴇩 󴇪 󴇫 󴇬 󴇭 󴇮  
 𓊀 󴇔 󴇕 󴇖 󴇗 󴇘 󴇙 󴇚 󴇛 󴇜 󴇝 󴇞  

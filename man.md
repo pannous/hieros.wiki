@@ -1,12 +1,19 @@
 𒌋𒌋 MAN 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠  
 
-Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽  
+𒌋𒌋 MAN 𓀀 & women 𓁐 = 𒌍 𒌋𒌋 sin-niš gynes female 
+[[𒌋𒌋]] [[king]] & 𒌍 𒌋𒌋 queen ≈ [[gyne]]
 
 𓀀 man ⋍ andro => 2nd partner of [[𓊹]]  
 𓀀 𓀀 men man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ  
 𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian  
+
+𒋝𒊒 zík-ru 𓊃 𓇋 𓀀 Zeuger [[sir]] "man" 
+
+𓀀 he'er < [[GER]] [[ego]]® •Igor Kerl [Karl](man) 𓇋𓀀 I iḫe 𐦂 Letter HI  
+
+Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽  
 
 [𓋊](𓋊)  
 
@@ -19,6 +26,7 @@ Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽
 𒌋 MAN mono 1 [[moon]] [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  
 𒌋𒌋𒌋 many moons 𒈨𒌍 MES మూడు mūḍu மூன்று mūṉṟu month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes 𓄟 Mehrzahl [[menge]] [[men]] 𓏠 𓈖 󴇼  
+三 mitsu 三つ 
 𒌗 𔖰𔖰𔖰𔖰 𔖮𔖮𔖮𔖮 𔖭𔖭𔖭𔖭 MI! 木 mù… MINUS MANs  𔗘 𓇷 𓇸 🌑 🌒 🌓 🌔 🌕 🌖 🌗 🌘 𒌙 𒌘 𒌗 𒌓 𔗘 𔖻 𔖷 𔖶 VIR 4  
 
 𒌋𒌋 minutes vs seconds confusion: count whole-mono-second O-1-2 ≠ 0-1-2 ! or 1 ₂ 2  ;)  
@@ -324,3 +332,5 @@ Manes : Manicheans [[Menes]] [voynych](http://lcweb2.loc.gov/service/gdc/scd0001
 𓀁 man ذ ك ر dh-k-r  Dicker Denker:remember ducer:talk ז־כ־ר z-k-r secure  
 𓋴 𓆼 𓀁 | remembrance, memory, mention, memorial | skill < זָכַר zakhár ++++ ⇔ sly⇔schlau sećati сећати  
 𓋴 𓆼 𓀁 | remembrance, memory, mention, memorial | זָכַר zakhár secure ⇔ ז־כ־ר z-k-r Zir sir men:man!  
+
+三菱 Mitsubishi "three rhombi"

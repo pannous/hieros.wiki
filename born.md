@@ -5,6 +5,14 @@ Born > ben bin : son daughter siblings
 [[𒀫]] būru < borjú (calf 𐎓𐎂𐎍 ʿgl[ᵇ](bu) ) born = son, “descendant”  
 
 
+[[bau]] 𓀨 :
+
+𒀜   𒁀𒉌𒅀  
+ᵛADᵃ  ba-ni-ia
+Vadda baun-yo  
+Vadda born-I
+"The father wo installed me" 
+
 
 𒆪𒁍 	kurbu | fetus |  गर्भ garbha  
 𒆪𒁍 	ku-bu | fetus | ⇔ Geburt Käfer 𓆣 𓂋 𓇋 𓇋 𓀀 [[child]]ren  

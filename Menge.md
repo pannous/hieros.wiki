@@ -2,6 +2,8 @@
 𓏠 [Numbers](Numbers) have a strong [𓏶](𓏶) M/N/BR component  
 𓏠 𓈖 𓃒  
 
+𐄸 •[[Menge]] ≠ [[total]]
+
 ⲙⲁⲗⲗⲟⲛ more… ⇔ ameliorate  
 mostly M+N Mengen:  
 
@@ -184,3 +186,10 @@ Romansch: bler
 3.ps 	|jov kerel| 	jon keren  
 
 27  big   monɛ́nɛ many! 𓅨 𓂋 𓈉 … moun' ? +++   monɛ́nɛ, -nɛ́nɛ   angbo, mbota -nene   -kubwa -nene -néne  mundundu    ekokoto, monɛ́nɛ  
+
+
+
+iii 52 𒊩𒆷𒌅 𒅗𒂍𒌅     𒀸 𒆷    𒈨𒉌   𒀾𒇻𒆷  
+iii 52 šal-la-tu ka-bit-tu? ina la   mì-ni  áš-lu-la  
+iii 52 sold captured        in nulla menge as-loore (aus-lure) <<< ++
+iii 52 I carried off substantial booty, (which was) without number, 

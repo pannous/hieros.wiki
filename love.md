@@ -1,4 +1,4 @@
-# love see [[amur]]  
+# love see [[amur]]
 
 ἀγαπάω agapáō  
 а-гәаҧха-ра (a-g°apxa-ra, “to like, wish, love”) гуапэ (g°āpă), Kabardian гуапэ (g°āpă, “nice, cordial, pleasurable”),  

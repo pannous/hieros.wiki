@@ -1,4 +1,4 @@
-[[𓂸]]  
+[[𓂸]] פִּין pin 
 [[𓂺]] Sperma semen essence  
 𔑰 de donkey < 𔑯𔑱𔑲 te tête ⇔ dick  
 

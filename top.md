@@ -14,6 +14,7 @@
 
 [[𓌥]] ظُفْر ẓufr Zopferl  < *ṯ̣upr- or *ṯ̣ipr- nail claw  𒌢 ṣuprum  
 
+
 𒁾 top education : ء د ب ʾ-d-b  
 𓋴 𓃀 𓇼 | scolars | super duper ⇔ 𒁾𒉿  ṭup-pi 𒁾𒊬𒊒 tup-šar-ru  
 
@@ -30,6 +31,7 @@
 𐩷𐩺𐩨 ṭyb, “sweet-smelling”   (the unknown vocalization raises doubts)  
 طَيِّب ṭayyib “good, pleasant”  
 𓊵 𓏏 𓊪 | peace, contentment, good pleasure |  
+𒁕𒀊𒋾 ṭa-ab-ti ṭābti™ goodness
 
 𒄞 GUD 𒋭 good #LAL sweet ⇔ 𓇛, 𓎡 𓈖 𓈖 𓆱  
 𒋫 TA  𒋭 top [[𒄭]] ṭābum “pleasant”  

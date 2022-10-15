@@ -4,6 +4,7 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 𓇑 [[nam]] nämlicher 那 [[𒉈]] Nekheb 𓇑 𓃀 𓏌 𓊖  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
+𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those"
 
 𓇑 na-hunte "The shining one" = [[sun]] ( causative s'hun = shine) 𒈾𒄴𒄷𒌦𒋼  
 𓆤 𓏏 𓏌 𓏥 | honey | honbyt 𐎐𐎁𐎚 nbt /nebit/ "of bees" 𓈖  

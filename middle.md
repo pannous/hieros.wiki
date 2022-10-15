@@ -1,4 +1,4 @@
-# middle me.[[teil]]  
+# middle me.[[teil]]
 
 𓏶 𓅓 𓏏 a'mid amid midst  
 𓏶 𓅓 𓏮 𓏏 𓏲 inmitten, in the midst of  
@@ -13,10 +13,14 @@
 
 ☽ 𒊩 🌓 MUNUS meso [[middle]]  
 
+𒉠 MURUB₄ meridan [[middle]]
+
+𒉠 ≈ 𓈗 in [[𒉠]] 𒌓𒁴 MURUB₄ tam-tim "middle of the sea"
+
 
 𓁷 𓄣 | in the middle, midst of | obmind > amid  
 
-# [[center]] [[core]] [[𓄣]] 𒊮 𒆠𒅕 couer  
+# [[center]] [[core]] [[𓄣]] 𒊮 𒆠𒅕 couer
 𓏶 𓅓 𓏏 cemta central center  
 𓈎 𓄿 𓃀 𓄲 𓄹 | intestine, interior, middle (of land) | core… van?  
 𓈎 𓄿 𓃀 𓄲 𓈇 𓏤 | interior, middle (of land) |  

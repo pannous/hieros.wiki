@@ -1,10 +1,20 @@
 Metals are part of a syllable carousel, revolving around roots for 'shine':  
 
-𓋞 ≈ 𒆬  
+𓐍 𓋴 𓋞  χρῡσός khrūsós “gold” chryso christ:shine  
 
 𓋞 𓋟 𓋠 𓋡 𓋢 𓋣  
 
-𓐍 𓋴 𓋞  χρῡσός khrūsós “gold” chryso christ:shine  
+𓋞 ≈ 𒆬
+
+𓋞 ≈ ⾦  
+
+𓐍 𓋴 𓋞 ≈ ☉ 🜚 𐂛
+
+𓐍 𓋴 𓋞  ḫurāṣum 𒄷𒊏𒍮 ḫu-ra-ṣu  𒄷𒊏𒍣𒅎 ḫu-ra-ṣi₂-im (genitive) 
+
+𓐍 𓋴 𓋞  KU₃ʳGI 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" <> [[kreis]] 𓐍 𓋴 𓋞  חָרוּץ ḥɔruṣ <> 𓅉 Horus
+
+𓐍 𓋴 𓋞  #khs kḫsi •KUʳǦI 𒆬𒄀 KU₃ʳGI 𒆬𒆠 KU₃.KI (Old Assyrian)
 
 𒄷𒊏𒋢 	ḫu-ra-su gold  
 𒄷𒊑𒍪 	ḫu-ri-zu ⇔ Quartz crystal “a stone”  

@@ -51,6 +51,11 @@ Subtleties can serve in representing two words with very similar meanings but di
 𓋭 𓊃  
 𓈇 𓊔 𓊕 𓊖 𓊗  
 
+# potentially lost subtleties:
+[[𓆑]] ≠ 󳷝 󳷞 󳷟 󳷠 
+[[𓅱]] ≠ 󳰎 󳰏 󳰐 󳰑 󳰒 󳰓 󳰔 
+similar to 𓃹≠𓃺 ?
+
 # Series
 [[𓂂]] [[𓏸]] [[𓋪]] 〇 líng  ring  
 [[𓇷]] [[𓇸]] lune moon  

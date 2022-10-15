@@ -5,9 +5,12 @@
 𓁷 𓁶 𓂉 𓂊 𔐚 #FRONS forehead 𔐛  
 
 # pronto > [[proto]]
+
 𓄂 𓏏 𓏤 [[head]] határ / front < [[panther]] pronto  > [[proto]] > panter 𓃮 pard  
 
 𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed  
+
+𒉺𒉌𒅀 pa-ni-ia proan'yo "my front" "before me" > לפני al'pne פְּנֵי pnéi לִפְנֵי <> πρόσοψη prósopsi
 
 𒁍𒌅 	pu-tu “front”  
 𒁍𒌅 	forehead, brow ⇔ [[proto]]  

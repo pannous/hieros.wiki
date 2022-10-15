@@ -1,11 +1,17 @@
 𓌢 Kin <> Kingship was an important [[inventions]]  
 
+𒂷𒆠 GÁ~KI ≈ king
+𒂷𒆠 mal-ki [[malik]] "ruler"
+
 Kings as humans and gods:
 A40 …	𓀭 𓀮 𓀯 𓀰 𓀱 𓀲 𓀳 𓀴 𓀵 𓀶 𓀷 𓀸 𓀹 𓀺 𓀻 𓀼 𓀽 𓁚
 C1 …  𓁛 𓁜 𓁝 𓁞 𓁟 𓁠 𓁡 𓁢 𓁣 𓁤 𓁥 𓁦 𓁧 𓁨 𓁩 𓁪 𓁫 𓁬 𓁭 𓁮 𓁯 𓁰 𓁱 𓁳 𓁴 𓁵
 # 𓇓 𓏏 𓀻 sultan 𓇓 𓏏 𓈖 <> [[sit]] 𓀻 𓀼 𓁖 <> [[seat]]
 󳂘 󳂙 󳂚 󳂛 󳂜 󳂝 󳂞 󳂟 󳂠 󳂡 󳂢 󳂣 󳂤 󳂥 󳂦 󳂧 󳂨 󳂩 󳂪 󳂫 󳂬 󳂭 󳂮 󳂯 󳂰 󳂱 󳂲 󳂳 󳂴 󳂵 󳂶 󳂷 󳂸 󳂹 󳂺 󳂻 󳂼 󳂽 󳂾 󳂿 󳃀 󳃁 󳃂 󳃃 󳃄 󳃅 󳃆 󳃇  
 󳃘 󳃙 󳃚 󳃛 󳃜 󳃝 󳃞 󳃟 󳃠 󳃡 󳃢
+
+𒌋𒌋 MAN 𓀀 & women 𓁐 = 𒌍 𒌋𒌋 sin-niš gynes female 
+𒌋𒌋 king & 𒌍 𒌋𒌋 queen ≈ [[gyne]]
 
 The bureaucratic and ceremonial rules for passing kingship between generations, successor and locations were central to the formation of civilization.  
 
@@ -16,6 +22,15 @@ Early names for this title are:
 [[Šar]] [[Shar]] shartan [[sultan]], reflected in [[zar]], xerces and caesar 𒌋𒌋  
 
 sunki-me  "Königtum"  < sunki-  "König" •cun'ki
+
+# [[PRO]]… Führer Basil
+𒁈 BARA2, barag = [423x] ruler, king; dais, seat; [52x] sack; a part of an animal's body; [7x] mix  
+𒁈 BÁRA Führer •ba[sil](sultan)
+𒁈 BÁRA führen <> 𓉐
+𒁈 BÁRA preike(stuhl) 𒉺𒊩𒆠 pa-rak-ki preachers-throne-dais > [[Baal]] 
+𒁈 porch ≈ pouch bag
+𒁈 barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  sanctuaries [[sanctuary]]  
+
 
 
 # 𓇓 𓏏 𓈖 sultan

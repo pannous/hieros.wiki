@@ -1,4 +1,4 @@
-## Right and Order  
+## Right and Order
 
 Right and Order are strong Indo-Germanic [root](root)s! ⇔ [HERD](HERD)/[RISE](RISE)  
 

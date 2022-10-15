@@ -1,6 +1,6 @@
-# [[besser]]  
+# [[besser]]
 
-𒌑𒊬 ᵇúšar … ( 𒌑 úᵈ weed, food 𓃀 𓏏 𓆰 ≈ 𒌑 )  
+𒌑𒊬 ᵇúšar … ( 𒌑 úᵈ weed, food 𓃀 𓏏 𓆰 ≈ 𒌑 ᵇúᵈ)  
 
 úšarriḫu vs úšarbuú  
 𒌑𒊬𒊑𒄷 vs 𒌑𒊬𒁍𒌑  

@@ -6,6 +6,12 @@
 𒈾𒀊𒅕 napir "god" in [[Elamite]] 𒈾𒉈𒅁  
 𒀭𒀝 Nabu (a god)  
 
+
+𒀭𒊹   𒀭𒂗 𒅇 𒀭𒀝 𒀭𒎌   𒃲𒎌   𒂗𒎌𒅀  
+AN.ŠÁR dEN ù   dAG   DINGIR.MEŠ GAL.MEŠ EN.MEŠ-ia  
+Aššur  Bēl ù   Nabûᵏ, the great gods, my lords 
+
+
 𒀭☿ 𒀭𒀝 Mercury [[Nabu]]ry  
 ≠  
 𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars  

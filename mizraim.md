@@ -1,10 +1,32 @@
-Mizraim ⋍ Egypt  
+𓆎 𓅓 𓏏 𓊖 Khmet ⲕⲏⲙⲉ kēme™
+𓆎 𓅓 𓏏 𓊖 •Kurmutzur 𒆳𒈬𒀫 Kur.muṣur
+
+Misir ⋍ Egypt  
+
+Мисар Misar Мысыр Mısır মিছৰ misor মিশর miśôr
+
+Mizraim מצרין miṣrēn ܡܨܪܝܢ miṣrēn "reign" lost end form
+
+𓇥𓂋 𒈪𒈲 miṣir "border" ma.ṣir <> [[march]] [[marsh]] 
 
 “Genesis 47:11: This was the time when Joseph, through the command of Pharaoh, brought his father and siblings to the land of Egypt that was called the ‘land of Rameses”
 
 [[𓄟]] [[𓇓]] [[𓇳]] [[𓏥]] Mes-su-ra-(im)
-𓄟𓇓𓇳𓏥 Mizraim ⋍ Ramses 
-𓄟𓋴𓋴𓇳𓏥 Mizraim ⋍ Ramses
+𓄟 𓇓 𓇳 𓏥 Mizraim ⋍ Ramses 
+𓄟 𓋴𓋴 𓇳 𓏥 Mizraim ⋍ Ramses
+
+
+# [[Mose]]s Land
+𒆳𒈬𒀫 māt muṣur
+𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"
+𒆳𒈣𒃶 KUR.má-kan > Mákan > [[Mose]]ian 
+
+𒀝𒁍𒋢   𒈪𒈲 𒆳𒈬𒀫  
+ak-bu-su   mi-ṣir KUR.mu-ṣur  
+akbusu     miṣir      Mosur  ( 𓇥𓂋 𒈪𒈲 miṣir "border" )
+akeᵐbuṭu 𓃀 miter 𓇾  Mutzur 𓆎 𓅓 𓏏 𓊖
+I set foot on the territory of [Misir](Egypt)
+
 
 misery mystery  
 [[𓆊]]	mzH	Mizraim Messer[zahn] Messiah Fresser 𓆎𓅓𓏏 Kermit 🐸  

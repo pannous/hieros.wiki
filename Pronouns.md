@@ -14,18 +14,21 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏥 tn𓏥 		|ton,thine,τιμή 𒆪𒉡 [[𒆪]] [[𒉡]]  … 𐌅𐌍  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏥 sn𓏥 		|𒋙𒌦 šúun 𒋙𒉌šúni 𒅆𒈾 šina  𐌄𐌉𐌍 semn⋍them (their)  [𐌄](ε)  
 
-# who
-𓏲 𓏥 | (suffix prn.) they, them, their | <> [[who]] wem wen
-
-# that
-3rd neutrum 𓋴𓏏 cet [[that]]  
-
 # plural 𓈖𓏥 -n
 Note the International [plural](Plural) marker -n 𓈖𓏥
 Straßen… children… -𒉈𒉈 seine…  
 𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" 3ʳᵈ case ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  
 
-# ante 𓈖𓏏…
+# bound plural:
+𒉿𒄿𒋙𒉡 pi-i-šú-nu Phressen "their mouths"  ( bound plural pronouns )
+
+# that
+3rd neutrum 𓋴 𓏏 cet [[that]]  
+
+# who
+𓏲 𓏥 | (suffix prn.) they, them, their | <> [[who]] wem wen
+
+# ante 𓈖 𓏏 …
 Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
 
 𓈖 𓏏  [[ANTE]] in Pronouns  

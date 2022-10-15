@@ -295,3 +295,25 @@ KIŠ|𓅐|𒆧|Geos,Gaia,Geier,Geb|earth 𓎼[𓃀](𓃀)𓃀𓀭 (mother/papa) 
 𓍿  
 
 different readings for the same sign 𓉔 House 𒋛 Si:Fill/Horn [[𒂍]] hEi(m)  
+
+
+# German/Latin grammar with very late tangling final verbs!
+
+ii 11 𒂊𒇷 𒈗𒎌 𒇽𒆥𒉺𒀀𒉌  
+ii 11 e-li LUGAL.MEŠ LÚ.qe-pa-a-ni  
+ii 11 al   regali'is Leutequipean™ 𓃮
+ii 11 (He marched against) the kings (and) officials, 
+
+ii 12 𒊭 𒆠𒆗 𒆳𒈬𒀫 𒌑𒉺𒆠𒁺 𒀜 𒁀𒉡𒌋𒀀  
+ii 12 ša qé-reb KUR.mu-ṣur ú-pa-qí-du AD ba-nu-u-a  
+ii 12 ša coreba KUR 𓄟Mizraim up𓐪acquit Vadda born-I
+ii 12 whom the father who had installed me had appointed inside Egypt, 
+
+ii 13 𒀀𒈾 𒁕𒀀𒆠 𒄩𒁀𒀀𒋼      𒌋   𒂊 𒁶 𒆳𒈬𒀫  
+ii 13 a-na da-a-ki ḫa-ba-a-te u  e-kem KUR.mu-ṣur  
+ii 13 en takill    räubertum  et'takem Kuramessia
+ii 13 to kill (and) rob (them) and to take away Egypt (from them). 
+
+ii 14 𒅋𒇷𒅗 𒂔𒍑𒋙𒌦  
+ii 14 il-li-ka EDIN-uš-šú-un  
+ii 14 (walk against => ii 11 )   

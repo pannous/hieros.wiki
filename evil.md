@@ -32,6 +32,7 @@ Estonian: paha
 𓊨 𓏏 𓉐 𓌟 𓈖 𓏥 | evil-case | stadt-thonder  
 
 𒈝𒉌 lumni evil  ⇔ 𒅆𒉡  (sic)  
+𒇷𒄷𒄭𒌓 le-mut-tú  evil
 𒇷𒄷𒄭𒋾 lemutti (𒂊𒄫 opus) evil-doer  
 
 𒀉𒅆𒌨   a2-hulu "malice"  
