@@ -1,10 +1,10 @@
 [[𓆄]] ß s sh ʃ ᶴ  
-[[𓈙]] SCH SH TS SP ⇔ 
-[[𓊌]] таш spat stone
+[[𓈙]] SCH SH TS SP ⇔  
+[[𓊌]] таш spat stone  
 [𓋷](𓋷) #siA 识 shír savoir 𓋴𓄿𓋷𓀁  𓊃[𓈙](𓈙)𓄿𓏜  zhī® 知 👁 [𓁹](𓁹) see  
 [[𓁸]] s[[hair]] tress [[3]] 𓇾  
 [[𓐠]] S  
-[[𓇓]]
+[[𓇓]]  
 [𓆷](𓆷) #sA [𓇐](𓇐) #sm swamp [𓇏](𓇏) #sxt scot  
 [𓈉](𓈉) Shan 山 川 州 彡 三 san cenith 岑  
 [[𓍱]][[𓍶]][[𓍲]] Schnur ≠ [[𓍵]] maschen ma.ocean 𓋳 𑀫 ma  
@@ -14,9 +14,9 @@
 [[𒋙]] ŠU2 𓋴 su zu ihm 𓆑  
 
 
-[[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] [[𓇘]] 󳿺 󳿻 󳿼 󳿽 󳿾 󳿿 󴀀 󴀁 󴀂 󴀃 󴀄 󴀅 󴀆 󴀇 󴀈 󴀉 󴀊 󴀋 󴀌 
+[[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] [[𓇘]] 󳿺 󳿻 󳿼 󳿽 󳿾 󳿿 󴀀 󴀁 󴀂 󴀃 󴀄 󴀅 󴀆 󴀇 󴀈 󴀉 󴀊 󴀋 󴀌  
 
-𓇑 𐀭 sa 𒐼 𒀸𒐼 𒃻 𒋩 𒉻 šar Ašur [[Ashur]] 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
+𓇑 𐀭 sa 𒎗 𒐼 = 𒃻 šá 𒀸𒐼 ≈ 𒋩 𒉻 šar Ašur [[Ashur]] 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
 
 ŠA | sign | meaning  
 --|------|---------  

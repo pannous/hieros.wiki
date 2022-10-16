@@ -1,4 +1,4 @@
-𒊑 ri 𐎍 R/L 
+𒊑 ri 𐎍 R/L IR 𒅕  
 𐋅 RI carian letter!  
 
 𐀪 ri  

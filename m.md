@@ -1,16 +1,16 @@
 [[𓅓]] [[𓆲]]  
-[[𓐝]] #M imper… mǣre mere (border, part) 
-[[𓐛]] #im mǣre mere (border, part) 
+[[𓐝]] #M imper… mǣre mere (border, part)  
+[[𓐛]] #im mǣre mere (border, part)  
 [[𓐙]]	#mAa  
 [[𓆎]]	 #km  
-[[𓄱]] [[𓄰]] 𓍕 mamma @ mammal [[mast]] vs 𓌢 𓄥 [[com]] sym syn
+[[𓄱]] [[𓄰]] 𓍕 mamma @ mammal [[mast]] vs 𓌢 𓄥 [[com]] sym syn  
 [[𓌳]] sigma [𓌜](𓌜) scimitar sickle  [[𓌴]]  [[𓌷]] •schema حكم ḥukum  
-[[𓁹]]
+[[𓁹]]  
 [[𒈱]] 𒋞 MURGU ⇔ मार्ग mārga (road) [march] δρόμος drómos ⇔ Meer?  
 [[𓈗]] ⲙⲱⲟⲩ ⲙⲱⲩ 𓈖  
 𐤌 	Mem 	mēm 	water 	m [m] 	𓈖 	מם 	ܡ 	ﻡ 	𐩣 	መ 	Μμ 	Mm 	Мм 𐎎𐎍 meri@Ugarit  
 
-
+𒈨  
 
 MA  |   S    | Meaning  
 -   |   - |    -  

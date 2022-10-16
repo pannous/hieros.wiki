@@ -466,7 +466,7 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 𒀸 𒋰 𒐺 𒐻 𒐼 𒐽 𒇹  𒐾   𒐿  𒑀   𒑁   𒑂   𒑃   𒑄   𒑅   𒑆   𒑇  𒑧   𒑨  
 
-𒀸 𒋰 𒀼 𒀾 𒑓 𒆦 𒍩 𒋗  
+𒀸 𒋰 𒀼 𒀾 𒑓 𒆦 𒍩 𒋗 𒑏 𒑐 𒑑 𒑓 𒑒 𒑔  
 
 𒀸  𒐀   𒐁  𒐂   𒐃  𒐄  𒐅  𒐆   𒐇  
 
@@ -480,7 +480,6 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒎗 𒃻 𒋩 𒉻 𒎕 𒀸𒃻 𒃻 𒊸 𒊺 𒉻 𒍩  
 
-𒑏 𒑐 𒑑 𒑓 𒑒 𒑔  
 
 𒐞  GESHU 600 𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10.  
 𒐞  𒐟 𒐠 𒐡 𒐢 … 3000  

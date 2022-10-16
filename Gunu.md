@@ -1,81 +1,81 @@
-# gunû
-gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:
+# gunû  
+gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:  
 
 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒀼  ⇔ [[šešig]] [[tenu]] [[nutillu]]  
 
-e.g. 𒅆 => 𒅊
+e.g. 𒅆 => 𒅊  
 
-# mesh gunu
-In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](https://www.unicode.org/L2/L2020/20193-proto-cuneiform.pdf) similar to
-𒆜 kaskal
-𜎤 𜎦 𜎧 in 𜓵 𜎯 𜎰
+# mesh gunu  
+In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](https://www.unicode.org/L2/L2020/20193-proto-cuneiform.pdf) similar to  
+𒆜 kaskal  
+𜎤 𜎦 𜎧 in 𜓵 𜎯 𜎰  
 𜓅 𜐚 𜐕 𜐔 𜐖 𜐙 𜐘 𜒤  
-𜒥 𜑤 𜑦 𜑨 𜑥 𜑧?
-𜓃 𜑆 𜑇 𜑈 𜑅 
-𜏘 𜐺
-𜏠 𜎿 𜎽
-𜏢 𜏀 𜎾 
-𜏡 𜏣 hal
-𜏰 𜏁 𜏯 𜏒 𜏱 𜏲 
-𜓚 𜎶 𜎷
+𜒥 𜑤 𜑦 𜑨 𜑥 𜑧?  
+𜓃 𜑆 𜑇 𜑈 𜑅  
+𜏘 𜐺  
+𜏠 𜎿 𜎽  
+𜏢 𜏀 𜎾  
+𜏡 𜏣 hal  
+𜏰 𜏁 𜏯 𜏒 𜏱 𜏲  
+𜓚 𜎶 𜎷  
 
-Identified variants of 𜏯 𜏱 𜏁 indicate that dots were (sometimes?) used as old gunu.
+Identified variants of 𜏯 𜏱 𜏁 indicate that dots were (sometimes?) used as old gunu.  
 
-Not commonly counted as gunu forms:
+Not commonly counted as gunu forms:  
 [[𒂡]] [[𒆟]] [[𒁈]]  
-[[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓 
+[[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓  
 
-# gunû ≈ •khumu /khm/ ?
-𓆎 ≈ 𜎦 in
-𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]
-𜎦𜑊𜐶 ᵏMenik König “king”
+# gunû ≈ •khumu /khm/ ?  
+𓆎 ≈ 𜎦 in  
+𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]  
+𜎦𜑊𜐶 ᵏMenik König “king”  
 
-GUNU like ligature in other systems:
-𓇳 𔗑 𓐍 𓊖 ?
+GUNU like ligature in other systems:  
+𓇳 𔗑 𓐍 𓊖 ?  
 𔖻 𔑺:𔑾 𔑻:𔑿 𔓴:𔗾 𔔱:𔕄 𔖚:𔖛(oMEGA 𔖙)  
 𔖲𔖻  𔕺:𔕿 𔖢:𔗖 𔑦:𔑧 𔓷:𔗑 𔕷:𔕹 𔔠:𔔟:𔔞  
 𔖻 mi => 𔔥 目 [[ma]]- Maschen "scale"  
 
 GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gardiner]] list (needs [[font]])  
 𓐍 󴢑 󴢏 kunu Ϧ khrunu?  
-󴦗 󴦘
-𓎡 󴢐 
-𓎟 󴛊
-󴌍 󴌌 
-󴌍 󴌑 󴌎 žunu ?
-󳴨 󳴧 
+󴦗 󴦘  
+𓎡 󴢐  
+𓎟 󴛊  
+󴌍 󴌌  
+󴌍 󴌑 󴌎 žunu ?  
+󳴨 󳴧  
 󳲐 󳲌  
-󳲞 󳲠 󳲜 󳴩 󳴨 <> 󳲢 󳲋 󳲛 󳲚 𓍱 sh •ǧunu 𓈙 𓊌 gneiss 
-󳼇 󳼂 󳼃 󳼄 󳼅 󳼆 󴄡 󴄣 sh.nu 𓈖 ≈ •ǧunu
-󴃃 󴃄 󴃅 󴃆
-󴃉 󴃊 󴃋 󴄢 󴃌 󴢒 
-󴃍 󴃎 
-󴂦 󴂧 
-󴈘 󴈚
-󴢏 󴞏 󴞐 󴢐 󴢎 󴞍 󴛊  𓌦 𓏏 𓐍 𓏴 𓀜 : 
+󳲞 󳲠 󳲜 󳴩 󳴨 ⇔ 󳲢 󳲋 󳲛 󳲚 𓍱 sh •ǧunu 𓈙 𓊌 gneiss  
+󳼇 󳼂 󳼃 󳼄 󳼅 󳼆 󴄡 󴄣 sh.nu 𓈖 ≈ •ǧunu  
+󴃃 󴃄 󴃅 󴃆  
+󴃉 󴃊 󴃋 󴄢 󴃌 󴢒  
+󴃍 󴃎  
+󴂦 󴂧  
+󴈘 󴈚  
+󴢏 󴞏 󴞐 󴢐 󴢎 󴞍 󴛊  𓌦 𓏏 𓐍 𓏴 𓀜 :  
 󴜡 󴜠 󴜢 󴜣 󴜤 󴜥 󴜟  
 󴜔 󴜖 󴜒 󴜓  
-󴒘
-𓄑 󴢪
-󴍯 󴍰 
-𓉥 󴍾 
-󴇛 󴇜
-𓉐 <> 󴇚 
+󴒘  
+𓄑 󴢪  
+󴍯 󴍰  
+𓉥 󴍾  
+󴇛 󴇜  
+𓉐 ⇔ 󴇚  
 𓉐 𓉫 𓉪 [[𓊅]]  
-𓉔 𓉧
+𓉔 𓉧  
 𓊡 󴎯 󴎲 󴎺 󴎹 ⋍ [[𒆤]]  
 
-󳽟 󳽠 in continuum :
-𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 
+󳽟 󳽠 in continuum :  
+𓊪 ≈ 𓎺 𓎻 𓐐 𓊸  
 𓊪 ≈ 𓎺 󳽛 ≈ 󳽜 󳽝  
-𓊪 ≈ 󳽟 󳽠 󳽡 ≈ 󳽢 •ǧumun 󳽞
-󳽚 󳽛 󳽣 
+𓊪 ≈ 󳽟 󳽠 󳽡 ≈ 󳽢 •ǧumun 󳽞  
+󳽚 󳽛 󳽣  
 
 
 
 𒑏 𒑐 𒑑 𒑓  
 
-# Semantic significance ?
+# Semantic significance ?  
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
 𒅆 IGI Auge eye  
@@ -165,5 +165,5 @@ for R Hypothisis see -[[er]] -ier verb suffix
 𒋫 ṭa 𒊭 ša  
 𒋫 Ta Taurus 𒊭 שׁוֹר šor Saurus  
 
-𒂈 ŠUDUN ≈ 𒋗𒁕 DAᵘᵐ ζυγόν zugón Zügeln
+𒂈 ŠUDUN ≈ 𒋗𒁕 DAᵘᵐ ζυγόν zugón Zügeln  
 

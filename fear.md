@@ -1,4 +1,4 @@
-# fear
+# fear  
 
 Very fluent R⇔L peur⇔pale forms:  
 
@@ -26,12 +26,12 @@ Very fluent R⇔L peur⇔pale forms:
 𒁍𒈛𒌅 	pu-ruḫ-tu •Flucht < •Furcht  
 𒁍𒈛𒌅 	fear(someness) ⇔ beast 𒁍𒇻 	•puᵏ-ru  
 
-# •GVR
+# •GVR  
 𒅆  ҡурҡыу qurqïw “fear”  
 
 𓋴 𓂋 𓅾 Graus <  
 𓋴 𓂋 𓅾 gorky qorxu ҡурҡыу *kork@Turk ⇔ [[Kerker]] [𓂓](𓂓)[[𓊖]]  
-𓋴 𓂋 𓅾 > kuwaya @ Luwian
+𓋴 𓂋 𓅾 > kuwaya @ Luwian  
 𓋴 𓂋 𓅾 ჴერლʻომ qerlʻom  
 𓋴 𓂋 𓅾 кхера   qērə  
 𓋴 𓂋 𓅾 tsoro @ Hausa +++  
@@ -42,7 +42,7 @@ Very fluent R⇔L peur⇔pale forms:
 𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost  
 𓎛  𓁷 𓂋 ḫair-ob-arse | horror / fear / terror / dread  
 
-𐎫𐎼𐎿𐎫𐎡𐎹 (t-r-s-t-i-y /tạrsatiy/)
+𐎫𐎼𐎿𐎫𐎡𐎹 (t-r-s-t-i-y /tạrsatiy/)  
 
 𒄯 𒁀 𒋗 	ˢḫur-ba-šu  | 𓋴 𓂋 𓅾 | fear  
 𒄯 𒁀 𒋗 	ᵍḫur-ba-šu  | 𓋴 𓂋 𓅾 | Graus  

@@ -1,7 +1,7 @@
 [𓀦](𓀦)  
 
-𓂾 leg vs regal
-𒁺𒁺 laḫ₅ vs 𒁺 RE₆
+𓂾 leg vs regal  
+𒁺𒁺 laḫ₅ vs 𒁺 RE₆  
 
 𒁺𒁺 laḫ₅ 𒁻 laḫ₄ walk הָלַךְ halákh  
 𒀠𒌨 ʷal-lik7 walk "march"  
@@ -11,10 +11,10 @@
 𒅋𒇷𒅗 il-li-ka ʷillika "went"  
 𒀠𒋡𒀀 ʷal-qa-a walked "took"  
 𒀠𒋡𒀀 ʰal-qa-a hulk, leach "take"  
-𒈠𒋃 ma-lak [[walk]] vs
-𒈠𒋃 ma•rak [[march]]
+𒈠𒋃 ma-lak [[walk]] vs  
+𒈠𒋃 ma•rak [[march]]  
 
-𓂾 leg vs regal
+𓂾 leg vs regal  
 
 𒁺 RE₆ regen regeln [[𓂾]] rekeln  > 𒁺𒁺 laḫ₅ 𒁻 laḫ₄ walk הָלַךְ halákh  
 

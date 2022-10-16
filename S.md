@@ -1,3 +1,4 @@
+S ⇔ SH  
 [𓋴](𓋴) S Γ ˢ -𐍃  󴚱 [[𓋿]]  
 [[𓈙]] Š S C  
 [[𓊃]] Z Ś  
@@ -13,8 +14,6 @@ s' [[causative]]
 @s [[šešig]]  @g [[gunu]]  
 
 𐂑 spice = s+beith 𓉔  s+bái:白  
-
-⇔ SH  
 
 S | sign | meaning  
 --|------|---------  

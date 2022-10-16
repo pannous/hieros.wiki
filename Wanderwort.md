@@ -1,7 +1,7 @@
 Wandering loanword = Wanderwort ⋍  
 Cultural trade word = Kulturwort  
 
-# Wanderwort
+# Wanderwort  
 
 «A word that was spread among numerous languages and cultures, usually  
 in connection with trade, so that it becomes **impossible to establish its**  
@@ -13,21 +13,21 @@ Wonderwards ;) [[PSM]]
 Due to it's 3000 year prevalence, Egyptian was central in the distribution of Wanderwords.  
 In fact most known ancient Wanderwords have a representative in the Egyptian language, and many words in the Egyptian language are themselves super-regional words, connected to wide-spread and well known word-clusters.  
 
-# Wandersigns
-Wandersigns are wanderworts with near identical phonetic value that are connected to near identical stable signs.
+# Wandersigns  
+Wandersigns are wanderworts with near identical phonetic value that are connected to near identical stable signs.  
 
-Theses astonishing clusters can probably be explained by the advent and spread of syllabic writing, where some signs were adopted and learned as axioms even when they were foreign to local languages, one academic example being 𔒴 nu ≈ 𜎜 nu ≈ 𐊵 N ≈ 𐀛 ni 𐘝 NI νικύλεον "fig" of unknown origin. 
+Theses astonishing clusters can probably be explained by the advent and spread of syllabic writing, where some signs were adopted and learned as axioms even when they were foreign to local languages, one academic example being 𔒴 nu ≈ 𜎜 nu ≈ 𐊵 N ≈ 𐀛 ni 𐘝 NI νικύλεον "fig" of unknown origin.  
 
-By far the best examples in the history of syllabic writing are:
+By far the best examples in the history of syllabic writing are:  
 
 𒆳 kur 𒆠 ki 𔗜 ku 𜐺 KU 𐘾 ka 𐀏 KA 𑁣 керла 𔕆 •KAR 𔕈 KA 𔕇 𐀤 𐘿 QE 𒉽 KUR₂ 𒄯 Ḫar 𓊖 [1]  
-𜰸 𓊖 𜰴 𒆠 [[KAR]] KIʳ IDENTICAL continuum in [[Indus]] Valley Harappan script !!!
-The surface features Kreuz and Kreis ([[cross]] and [[circle]]) or Kreuz and Karos (cross and squares) only reveal the underlying wanderword(s) to ones familiar with the script: In at least three instances of remote regions Egypt, Elam, Sumer, Indus and Anatolia these signs mean "city" or country. See [[KAR]] for exhaustive discussion.
+𜰸 𓊖 𜰴 𒆠 [[KAR]] KIʳ IDENTICAL continuum in [[Indus]] Valley Harappan script !!!  
+The surface features Kreuz and Kreis ([[cross]] and [[circle]]) or Kreuz and Karos (cross and squares) only reveal the underlying wanderword(s) to ones familiar with the script: In at least three instances of remote regions Egypt, Elam, Sumer, Indus and Anatolia these signs mean "city" or country. See [[KAR]] for exhaustive discussion.  
 
 
-One "wandersyllable" PA… is connected to a kind of wanderwort which has only one Wandersign representative:
+One "wandersyllable" PA… is connected to a kind of wanderwort which has only one Wandersign representative:  
 
-[[𓃀]][[𓂾]] pod/Bein pair ( unless [[𒉺]] = 𐘂 = 𐀞 ≈ 𐎔 ≈ 𒋰 was understood as 𓃀𓃀 in some cirles )
+[[𓃀]][[𓂾]] pod/Bein pair ( unless [[𒉺]] = 𐘂 = 𐀞 ≈ 𐎔 ≈ 𒋰 was understood as 𓃀𓃀 in some cirles )  
 
 cognate|language  
 --|--  
@@ -45,16 +45,16 @@ pieds | French
 фад fad | Ossetian < Skythian  
 ոտք vɔtkʰ foot| Armenian ⇔ ког  
 punro pa по পা |Romani  
-perna| Latin 󳠖 
+perna| Latin 󳠖  
 la pierna | Spanish  
 láb | Hungarian  
-𒉽𒄬Pa… | Sumerian  ⇔ [𓏶](𓏶)𒈦+ par 𒄬 demi 
+𒉽𒄬Pa… | Sumerian  ⇔ [𓏶](𓏶)𒈦+ par 𒄬 demi  
 𐎔𐎓𐎐 pʿn | [[Ugaritic]]  
-Bein | German ⇔ Pfote 󳠖 
+Bein | German ⇔ Pfote 󳠖  
 [[𒉺]][[𒅁]][[𒇷]] pa…  | Babylonian  
 [[𒁉]]𒄿𒋗 pí-i(šu) | Babylonian  
 ɑʃɑpʼɨ   ɑʃɑ.pai | NW [[Caucasian]]  
-𓋴𓃀𓏘 s'potar| Egyptian [[𓏘]]
+𓋴𓃀𓏘 s'potar| Egyptian [[𓏘]]  
 𓋴𓃀𓏘 šepíqa| Egyptian ⇔ Pike ⇔ šēpum  
 ϣⲟⲡ [šop](sport) | Coptic [[reverse]] phus  
 𒊺𒁍    še-pu | [[reverse]] ᠰᠠᠪᡠ sabu  
@@ -68,15 +68,15 @@ pai[yy](silence)e|Tocharian B
 פָּרַס parsa | [[𓄙]] Ferse (hoof) √[[part]]  
 πόρ pór| Laconian  
 𒁍𒊑𒁺 pu-ri-du | leg  
-𒄊 PIRIG  | foot 󳠗 
-pata Hungarian | [[𓄙]] 󳠜 
+𒄊 PIRIG  | foot 󳠗  
+pata Hungarian | [[𓄙]] 󳠜  
 पाद pād|Hindi ⇔  पा pā  पाँ pā̃ पाय pāy  
 पदर padara|Sanskrit ⇔ [[part]]  
 بُوتْ бут бот būt| Turk  
 पाद pāda पद् pád|Sanskrit  
 పాదం pādaṃ| Dravidian  
 bethe bacak|Manchu  
-bitis bikking binti paa|Austronesian 󳠜 󳠞 󳠝 󳠖
+bitis bikking binti paa|Austronesian 󳠜 󳠞 󳠝 󳠖  
 abo abɔ | Bantu ⇔ mopendé  
 b…𓃀 | Egyptian  
 
@@ -84,7 +84,7 @@ b…𓃀 | Egyptian
 
 some prominent examples are:  
 
-# nurma “pomegranate” wanderword
+# nurma “pomegranate” wanderword  
 𒉡𒌫𒈠 NU-UR2-MA /nurmû/ nurma "pomegranate" Sumerian  
 𒉡𒊑𒅎𒁺 (nu-ri-im-du /nurimdu, nurimtu/, “pomegranate” Akkadian  
 𒉡𒊏𒀭𒋾 (nu-ra-an-ti /nuranti/, “pomegranate” Hurrian => Armenian նուռն (nuṙn) նուռ (hy) (nuṙ)  
@@ -95,8 +95,8 @@ some prominent examples are:
 𓇋 𓈖 𓉔 𓏠 𓆭 | pomegranate (tree and fruit) | #jnhmn > ϩⲉⲣⲙⲁⲛ (herman, Sahidic) ⲉⲣⲙⲁⲛ (erman, Bohairic) Demotic hrnt  
 𓇋 𓆛 𓈖 𓉔 𓅓 𓂝 𓈖 𓏮 𓆭 | pomegranate (tree and fruit) | (jnhmn /alhammān/)  
 
-𓂓 𓏤 𓅷 𓏤 𓍘 𓇋 𓍱 𓏪 ⲕⲟⲩⲫⲁⲧ carpet [[ⲩ]] √ⲫⲁⲧ 𓃀 կարպետ karpet կապերտ kapert ਕਾਰਪੇਟ kārpeṭ ᠬᠡᠪᠢᠰ kebis кевс •capis tapis 
-カーペット kāpetto කාපට් kāpaṭ koberec cergë karipetra கம்பளம் kampaḷam > ќилим ḱilim  qilim …
+𓂓 𓏤 𓅷 𓏤 𓍘 𓇋 𓍱 𓏪 ⲕⲟⲩⲫⲁⲧ carpet [[ⲩ]] √ⲫⲁⲧ 𓃀 կարպետ karpet կապերտ kapert ਕਾਰਪੇਟ kārpeṭ ᠬᠡᠪᠢᠰ kebis кевс •capis tapis  
+カーペット kāpetto කාපට් kāpaṭ koberec cergë karipetra கம்பளம் kampaḷam > ќилим ḱilim  qilim …  
 
 
 𓊅 Burg πύργος púrgos बुर्ज burj бӏов bʿow ܒܘܪܓܐ burgāʾ برج burg بُرْج burj ბურჯი burǯi  બુરજ buraj  برج birc ⇔  দুর্গ durg tower  
@@ -114,10 +114,10 @@ some prominent examples are:
 
 𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר santér 𒅾 sum چەناگە çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 
-# [[fruit]]
+# [[fruit]]  
 𓉐 𓂋 𓏏 𓏯 𓌾 𓏥 fruit פירות peyrót פְּרִי pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
 
-# [[Earth]]
+# [[Earth]]  
 𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ אֶרֶץ 'érets jord [[Geo]]rd [[Kur]]t court [[ground]]  
 𒅕𒁉𒂊 er-bé-e uribis urbis orbis > earth < [[yard]] jørðin [[garden]] [[guard]]  
 
@@ -127,11 +127,11 @@ some prominent examples are:
 
 [[corn]] / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥  
 
-# [[Kerker]]
+# [[Kerker]]  
 Kerker (prison)court “work center” …  
-Kerker কারাগার karagar ከርቼሌ kärčele cárcel karabus ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia
-[[𒆳]] KUR 
-[[𓌨]] [[Kur]] 
+Kerker কারাগার karagar ከርቼሌ kärčele cárcel karabus ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia  
+[[𒆳]] KUR  
+[[𓌨]] [[Kur]]  
 [[𓂓]][[𓊖]] “work center”  
 [[𒆠]] Kurbeit ᴷArbeit  
 [[𒀵]] 𒀴⋅𒆳 ARAD×KUR > ḪAR [[𒄯]]  
@@ -195,7 +195,7 @@ Excessive continuum:
 𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר agúr  
 𓍑 𓏏 𓊌 𓅭 | crane | dzērve … 鶴 つる, tsuru … žeriav ⇔ ज़रूरत zarūrat צורך צֹרֶךְ tsórekh (rock⇔need) सारस sāras  
 
-# Xeno
+# Xeno  
 Wanderwords not directly familiar to the English ear:  
 
 𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر sowdâgar სოვდაგარი sovdagari соодагер sövdəgər সওদাগর śôwdagôr ⇔ shop  
@@ -276,7 +276,7 @@ want უნდა	undɑ
 
 See also persistently [[preserved]] words  
 
-# Moth
+# Moth  
 Moth has a wanderwort with trajectory leading to •k't with duplication on either side  
 
 𒊓𒋢  sa-su | moth | σής sḗs סָס sas цӏецӏ c̣ec̣ ցեց cʿecʿ עָשׁ ˠash ˠvešča couza ಚಿಟ್ಟೆ ciṭṭe kode عُثَّة ʿuṯṯa  
@@ -298,11 +298,11 @@ Some wanderworts might hint at genetic relationship in flow models of [[Good-Lin
 …  
 
 
-# nail
+# nail  
 Nagel ongla ungla ungula ных (nyx) ନଖ (or) (nôkhô)  ناخن nâhun درنق dyrnak طرناق tırnaq نوک (ps) m (núk) ناخن (fa) (nâxon) paznokieć (pl) m nȍkat (sh) m  ꠘꠃꠈ (noukó) ні́готь m (níhotʹ) Iranun: kinuku  
 𓂝 𓈖 𓏏 𓂷 | finger/toe nail, claw | νύχι 'nýchi uña.toe  
 
-# Perser Pfirsich peach fruit apricot / ᵍArmenian
+# Perser Pfirsich peach fruit apricot / ᵍArmenian  
 𒅈𒌋𒌋𒉡  ar-man-nu 𓄿𓃭𓆲𓇋𓇋𓈖𓄿 ꜣrmꜥynꜣ ἀρμενιακόν armeniakón +++  
-𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ 
-𒅈𒌋𒌋𒉡  apricot tree
+𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ  
+𒅈𒌋𒌋𒉡  apricot tree  

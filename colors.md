@@ -65,7 +65,7 @@ well attested color words:
 𓆄 shu yellow+green schur/jaun ^^  
 𓇌 𓇋 [green 𓆅] vs 𓏭 baby blue flieder fiedern  
 
-# 𒍨 ZIB₂ The seven colors:
+# 𒍨 ZIB₂ The seven colors:  
 [[𒌓]] (babbar) bright white  
 [[𒈪]] (giggi) gray black  
 [[𒋜]] (su₄ /su/) shining red / hand brown  
@@ -255,11 +255,11 @@ Conclusion: Colors are strongly linked with metals, fruites, ores and celestial 
 𒁇𒈬 	bar-mu bunt  
 𒁇𒈬 	multicolored, variegated  
 
-# Universal colors
+# Universal colors  
 Some colors are intrinsically universally connected to colors.  
 These connections are often found in words:  
 
-# SUN  red-orange-gold-yellow-white-bright
+# SUN  red-orange-gold-yellow-white-bright  
 𓇳 RAᵈ ≈ red 日 rì  
 ☼ Sára™ सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 "sun" sary sarı™ "yellow" ⇔ sárga vs sar=green  
 ☼ Sára ≈ шара улаан šara ulaan "orange" цӏеран бос c̣eran bos  
@@ -279,19 +279,19 @@ These connections are often found in words:
 𒌓 PAR PER PIR ≈ purpur purple ?  
 𒌓 PAR PER PIR ≈ بردقاني burdʾāni "orange" ܦܘܼܪܬܩܵܠܵܐ purtqala @ portugal ƒ  
 
-# SKY shine-white-gray-blue-black
+# SKY shine-white-gray-blue-black  
 
-# CLOUD white-gray-blue-black
+# CLOUD white-gray-blue-black  
 𓈎 𓂋 𓊡 ≈ gray  
 
-# WATER white-blue-green … trüb-black
+# WATER white-blue-green … trüb-black  
 water ≈ white  
 water ≈ verd (green) ?  
 
-# grass green-yellow
+# grass green-yellow  
 grass ≈ green  
 
-# tree green-yellow-white red-brown-black …
+# tree green-yellow-white red-brown-black …  
 
 
 nur ⇔ narange orange ?  

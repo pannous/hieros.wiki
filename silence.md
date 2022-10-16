@@ -8,5 +8,5 @@
 
 𓋴 𓎼 𓂋 𓀁 | •deaf, silence | sağır 𒆹𒆪𒆪 	suk-ku-ku® σιγή sigḗ®  σιγή sigí® ησυχία isychía  
 
-𒃻𒄣𒌝𒈠𒌓 šá-qu-um-ma-tú šáqur-mueta 𓋴𓎼𓂋𓀁-𓅓𓏱𓏏 "death-silence" silence of desolation
-𓋴 𓎼 𓂋 𓀁 <> sahara 𒌑𒋚𒊑𒅁𒈠 ú-šaḫ-ri-ib-ma ú-saharaᵇma (√desert) (context^^)
+𒃻𒄣𒌝𒈠𒌓 šá-qu-um-ma-tú šáqur-mueta 𓋴𓎼𓂋𓀁-𓅓𓏱𓏏 "death-silence" silence of desolation  
+𓋴 𓎼 𓂋 𓀁 ⇔ sahara 𒌑𒋚𒊑𒅁𒈠 ú-šaḫ-ri-ib-ma ú-saharaᵇma (√desert) (context^^)  
