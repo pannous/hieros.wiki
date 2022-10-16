@@ -1,38 +1,38 @@
 NUMBERS  
 
-10⁰ = 𐄇 ≈ 𓏤
-10¹ = 𐄐 ≈ 𓏏
-10² = 𐄙 ≈ 𓏲
-10³ = 𐄢 ≈ 𓊖 ≈ kilo 𓆼 
+10⁰ = 𐄇 ≈ 𓏤  
+10¹ = 𐄐 ≈ 𓏏  
+10² = 𐄙 ≈ 𓏲  
+10³ = 𐄢 ≈ 𓊖 ≈ kilo 𓆼  
 10⁴ = 𐄫 ≈ point® ≈ 𓂭  
-10⁵ = ? ≈ 𒍽 LAK ?
-10⁶ = 𓁨 ϩⲁϩ hah #ḥḥ hoch 𓎛𓄿𓁨 ḫa® 𓋴 𓂋 𓃱 𒁍 SÍR siôr 𓋴 𓇋 𓎛 𓃶 <> līm
+10⁵ = ? ≈ 𒍽 LAK ?  
+10⁶ = 𓁨 ϩⲁϩ hah #ḥḥ hoch 𓎛𓄿𓁨 ḫa® 𓋴 𓂋 𓃱 𒁍 SÍR siôr 𓋴 𓇋 𓎛 𓃶 ⇔ līm  
 
-Proto-Cuneiform numbers / Elamite numbers not part of unicode yet 
-𒁹 ⚬ 𓈟 𜑹 𒃲 decimal
-𒁹 ⚬ 𒊹 … sexagesimal
-𒁹 𐏓 𐋯 BRAHMI NUMBER SIXTY
-𒁹 𐏓 𑁠 COPTIC EPACT NUMBER SIXTY
-𒁹 𐏓 1,10,… Babylonian / Persian
+Proto-Cuneiform numbers / Elamite numbers not part of unicode yet  
+𒁹 ⚬ 𓈟 𜑹 𒃲 decimal  
+𒁹 ⚬ 𒊹 … sexagesimal  
+𒁹 𐏓 𐋯 BRAHMI NUMBER SIXTY  
+𒁹 𐏓 𑁠 COPTIC EPACT NUMBER SIXTY  
+𒁹 𐏓 1,10,… Babylonian / Persian  
 
-see 𜑺 𜑻 𜑼 𜒀 𐏓
+see 𜑺 𜑻 𜑼 𜒀 𐏓  
 
-the most surprising feature of the proto-cuneiform numerals is that 
-the same numerals can appear in different numerical systems with different values.
+the most surprising feature of the proto-cuneiform numerals is that  
+the same numerals can appear in different numerical systems with different values.  
 
-Z15X1 
+Z15X1  
 𓏺 𓏻 𓏼 𓏽 𓏾 𓏿 𓐀 𓐁 𓐂 𓐃 1…9 𓐄 𓐅 𓐆 𓐇 𓐈 𓐉 𓐊 𓐋 𓐌  
-𓎆 𓎇 𓎈 𓎉 𓎊 𓎋 𓎌 𓎍 𓎎 10…90 𓎏 𓎐 𓎑 𓎒
+𓎆 𓎇 𓎈 𓎉 𓎊 𓎋 𓎌 𓎍 𓎎 10…90 𓎏 𓎐 𓎑 𓎒  
 
 AEGEAN :  
-𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏  1…9
-𐄐 𐄑 𐄒 𐄓 𐄔 𐄕 𐄖 𐄗 𐄘  10…90
-𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡  100…900
-𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  1000…9000
-𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000
+𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏  1…9  
+𐄐 𐄑 𐄒 𐄓 𐄔 𐄕 𐄖 𐄗 𐄘  10…90  
+𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡  100…900  
+𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  1000…9000  
+𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000  
 
 
-𓏠 𓈖 [[Menge]]  𒈨𒉌 mì-ni "number"
+𓏠 𓈖 [[Menge]]  𒈨𒉌 mì-ni "number"  
 
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 primaeval (god) | Protheus 1 [[proto]] protho 𓇋 փետուր pʿetur be[reshid](𒅗) בראשית first [[𓇯]]𓀭  
 
@@ -98,7 +98,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 70 sevhjn ϣϥⲉ 80 8mene 90 psdjw ^  
 100 cent ϢⲎⲦ #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
 1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱 Ϣⲟ@Coptic ⇔ sun?  
-1000 𒅆 ŠI < 𒋾 TI thousand 1000 𓆼
+1000 𒅆 ŠI < 𒋾 TI thousand 1000 𓆼  
 1000 𒅆 ŠI = ǦI ( orthography!) kilo 𓆼  
 10,000 "𓂭" 𓆓𓃀𓂝𓂭  Dba ⲧⲃⲁ (tba) ⇔ [[top]] Tauᵇsend  
 1,000,000 ϩⲁϩ hah hoch 𓎛𓄿[[𓁨]] [Ḥ3](https://en.wikipedia.org/wiki/Ha_(mythology))  "many" million ⇔ milan 𓀠 [Ḥeḥ](https://en.wikipedia.org/w/index.php?title=Hauhet)  
@@ -405,20 +405,20 @@ Enigma :
 
 소리다 1 2 3 Seum ᵇni da®  
 
-# 3 [[season]]s three-suns
+# 3 [[season]]s three-suns  
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 seasons of the month
+# 3 seasons of the month  
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 
-# year = 12 months à 30 days
+# year = 12 months à 30 days  
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
 ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  
@@ -535,71 +535,71 @@ Z14 𓏹
 
 iii 48 𒊭 𒈫 𒅆 𒐊 𒈨 𒄘𒌦 𒆠𒇲 𒋙𒉡  
 iii 48 ša 2 LIM 5 ME GUN  KI.LÁ šú-nu  
-iii 48 sa 2 mille 5 𓅱 coin kilo seine
-iii 48 whose weight was 2,500 talents 
+iii 48 sa 2 mille 5 𓅱 coin kilo seine  
+iii 48 whose weight was 2,500 talents  
 
 
 AEGEAN :  
 𐄀 𐄁 𐄂  
-𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏  1…9
-𐄐 𐄑 𐄒 𐄓 𐄔 𐄕 𐄖 𐄗 𐄘  10…90
-𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡  100…900
-𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  1000…9000
-𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000
+𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏  1…9  
+𐄐 𐄑 𐄒 𐄓 𐄔 𐄕 𐄖 𐄗 𐄘  10…90  
+𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡  100…900  
+𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  1000…9000  
+𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000  
 
 𐄼 AEGEAN DRY MEASURE FIRST SUBUNIT  
 𐄽 AEGEAN LIQUID MEASURE FIRST SUBUNIT  
 𐄾 AEGEAN MEASURE SECOND SUBUNIT  
 𐄿 AEGEAN MEASURE THIRD SUBUNIT  
 
-𐄼 "T" Talent Teil ?
-𐄽 "S" spit [sarap](sirup)
-𐄾 "V" vase/Fass?
-𐄿 "Z" cup
+𐄼 "T" Talent Teil ?  
+𐄽 "S" spit [sarap](sirup)  
+𐄾 "V" vase/Fass?  
+𐄿 "Z" cup  
 
-𐄷 "L" liter?
-𐄸  "M" mina minute
-𐄹 "N" nieder number # ?
-𐄺 "P" Pound fourth
-𐄻 "Q" Kilo quint ≈ 𓌜 𓌳 
+𐄷 "L" liter?  
+𐄸  "M" mina minute  
+𐄹 "N" nieder number # ?  
+𐄺 "P" Pound fourth  
+𐄻 "Q" Kilo quint ≈ 𓌜 𓌳  
 
-𐄽 ≠ left liquid liter
+𐄽 ≠ left liquid liter  
 
-# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡
+# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡  
 
-# WEIGHT
+# WEIGHT  
 
-𐀸 we weight 𐄸 𐀸𐀸 mina 𐁚 SWA zwein second
+𐀸 we weight 𐄸 𐀸𐀸 mina 𐁚 SWA zwein second  
 
-0. / 1. 𐄷 base unit "hora"  …
-1. / 2. 𐄸  mono / minute 
-2. / 3. 𐄹 second / sircat / nieder 二3
-3. / 4. 𐄺 terta / tetra
+0. / 1. 𐄷 base unit "hora"  …  
+1. / 2. 𐄸  mono / minute  
+2. / 3. 𐄹 second / sircat / nieder 二3  
+3. / 4. 𐄺 terta / tetra  
 4. / 5. 𐄻 four / penta  AEGEAN WEIGHT FOURTH SUBUNIT  
 
-𐄷 "unity" / "unit" total "Talent" 𒄘𒌦 GUN ganz
-𐄸 𐀸𐀸 2 * mina 𒈠𒈾 minute 2ⁿᵈ 𐀸 weight order •[[Menge]] ≠ [[total]] <> 𐁚 second
+𐄷 "unity" / "unit" total "Talent" 𒄘𒌦 GUN ganz  
+𐄸 𐀸𐀸 2 * mina 𒈠𒈾 minute 2ⁿᵈ 𐀸 weight order •[[Menge]] ≠ [[total]] ⇔ 𐁚 second  
 𐄸 man  -men / -wen (plural)! -ren -ler 𐘽•WR #RJA  
-𐄹 𜎥 𜎦 me mesh 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL multi  [[menge]]
+𐄹 𜎥 𜎦 me mesh 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL multi  [[menge]]  
 𐄺  
 
-🪙 𒄘𒌦 GUN coin 
+🪙 𒄘𒌦 GUN coin  
 🪙 𒈠𒈾 MANA mina @ mine 𐎎𐎐 mn μνᾶ mina مَنْجَم manjam  
 
 𒌍𒐉 𒄘𒌦 𒌋𒌋 𒈠𒈾 𒆬𒄀 𒍽 𒀀  
 34  GUN     20 MA.NA KÙ.GI ḪUŠ.A  
-𒌍𒐉 coin 🪙 20 mina  𓐍 𓋴 𓋞 rosen-gold
+𒌍𒐉 coin 🪙 20 mina  𓐍 𓋴 𓋞 rosen-gold  
 thirty-four talents (and) twenty minas of reddish gold …  
-  
+
 
 𓏠 𓈖 𓇋 𓏋 | jar, measure of capacity | ⇔ mina  
 𓏠 𓈖 𓏴 𓏌 | jar, measure of capacity | many [[Menge]]®  
-    
 
-2 Proto-Elamite Signs
-𒶤
-𒶢
-𒶜
-𒷇
-𒶣
-𒷆
+
+2 Proto-Elamite Signs  
+𒶤  
+𒶢  
+𒶜  
+𒷇  
+𒶣  
+𒷆  

@@ -27,14 +27,14 @@ see Anatolian.abc Hieroglyph
 Linear B:  
 𐂀 𐂐 𐂠 𐂰 𐃀 𐃐 𐃠 𐃰 𐂁 𐂑 𐂡 𐂱 𐃁 𐃑 𐃡 𐃱 𐂂 𐂒 𐂢 𐂲 𐃂 𐃒 𐃢 𐃲 𐂃 𐂓 𐂣 𐂳 𐃃 𐃓 𐃣 𐃳 𐂄 𐂔 𐂤 𐂴 𐃄 𐃔 𐃤 𐃴 𐂅 𐂕 𐂥 𐂵 𐃅 𐃕 𐃥 𐃵 𐂆 𐂖 𐂦 𐂶 𐃆 𐃖 𐃦 𐃶 𐂇 𐂗 𐂧 𐂷 𐃇 𐃗 𐃧 𐃷 𐂈 𐂘 𐂨 𐂸 𐃈 𐃘 𐃨 𐃸 𐂉 𐂙 𐂩 𐂹 𐃉 𐃙 𐃩 𐃹 𐂊 𐂚 𐂪 𐂺 𐃊 𐃚 𐃪 𐃺 𐂋 𐂛 𐂫 𐂻 𐃋 𐃛 𐃫 𐂌 𐂜 𐂬 𐂼 𐃌 𐃜 𐃬 𐂍 𐂝 𐂭 𐂽 𐃍 𐃝 𐃭 𐂎 𐂞 𐂮 𐂾 𐃎 𐃞 𐃮 𐂏 𐂟 𐂯 𐂿 𐃏 𐃟 𐃯  
 
-U+1008x 	𐂀 	𐂁 	𐂂 	𐂃 	𐂄 	𐂅 	𐂆 	𐂇 	𐂈 	𐂉 	𐂊 	𐂋 	𐂌 	𐂍 	𐂎 	𐂏
-U+1009x 	𐂐 	𐂑 	𐂒 	𐂓 	𐂔 	𐂕 	𐂖 	𐂗 	𐂘 	𐂙 	𐂚 	𐂛 	𐂜 	𐂝 	𐂞 	𐂟
-U+100Ax 	𐂠 	𐂡 	𐂢 	𐂣 	𐂤 	𐂥 	𐂦 	𐂧 	𐂨 	𐂩 	𐂪 	𐂫 	𐂬 	𐂭 	𐂮 	𐂯
-U+100Bx 	𐂰 	𐂱 	𐂲 	𐂳 	𐂴 	𐂵 	𐂶 	𐂷 	𐂸 	𐂹 	𐂺 	𐂻 	𐂼 	𐂽 	𐂾 	𐂿
-U+100Cx 	𐃀 	𐃁 	𐃂 	𐃃 	𐃄 	𐃅 	𐃆 	𐃇 	𐃈 	𐃉 	𐃊 	𐃋 	𐃌 	𐃍 	𐃎 	𐃏
-U+100Dx 	𐃐 	𐃑 	𐃒 	𐃓 	𐃔 	𐃕 	𐃖 	𐃗 	𐃘 	𐃙 	𐃚 	𐃛 	𐃜 	𐃝 	𐃞 	𐃟
-U+100Ex 	𐃠 	𐃡 	𐃢 	𐃣 	𐃤 	𐃥 	𐃦 	𐃧 	𐃨 	𐃩 	𐃪 	𐃫 	𐃬 	𐃭 	𐃮 	𐃯
-U+100Fx 	𐃰 	𐃱 	𐃲 	𐃳 	𐃴 	𐃵 	𐃶 	𐃷 	𐃸 	𐃹 	𐃺 		
+U+1008x 	𐂀 	𐂁 	𐂂 	𐂃 	𐂄 	𐂅 	𐂆 	𐂇 	𐂈 	𐂉 	𐂊 	𐂋 	𐂌 	𐂍 	𐂎 	𐂏  
+U+1009x 	𐂐 	𐂑 	𐂒 	𐂓 	𐂔 	𐂕 	𐂖 	𐂗 	𐂘 	𐂙 	𐂚 	𐂛 	𐂜 	𐂝 	𐂞 	𐂟  
+U+100Ax 	𐂠 	𐂡 	𐂢 	𐂣 	𐂤 	𐂥 	𐂦 	𐂧 	𐂨 	𐂩 	𐂪 	𐂫 	𐂬 	𐂭 	𐂮 	𐂯  
+U+100Bx 	𐂰 	𐂱 	𐂲 	𐂳 	𐂴 	𐂵 	𐂶 	𐂷 	𐂸 	𐂹 	𐂺 	𐂻 	𐂼 	𐂽 	𐂾 	𐂿  
+U+100Cx 	𐃀 	𐃁 	𐃂 	𐃃 	𐃄 	𐃅 	𐃆 	𐃇 	𐃈 	𐃉 	𐃊 	𐃋 	𐃌 	𐃍 	𐃎 	𐃏  
+U+100Dx 	𐃐 	𐃑 	𐃒 	𐃓 	𐃔 	𐃕 	𐃖 	𐃗 	𐃘 	𐃙 	𐃚 	𐃛 	𐃜 	𐃝 	𐃞 	𐃟  
+U+100Ex 	𐃠 	𐃡 	𐃢 	𐃣 	𐃤 	𐃥 	𐃦 	𐃧 	𐃨 	𐃩 	𐃪 	𐃫 	𐃬 	𐃭 	𐃮 	𐃯  
+U+100Fx 	𐃰 	𐃱 	𐃲 	𐃳 	𐃴 	𐃵 	𐃶 	𐃷 	𐃸 	𐃹 	𐃺  
 
 L=R  
 
@@ -73,14 +73,14 @@ t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu
 w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
 z- 𐀼 za 𐀽 ze 𐀿 zo  
 
-Slightly adjusted:
+Slightly adjusted:  
 𐀀 Ha 𐀁 He 𐀂 i 𐀃 Ho 𐀄 Hu  
 
-𐀄 u≈a    in 𐀃𐀄 ≈ 𒀀𒀀 a¬a¬ o¬u ou οὐ ohne 𓂜
-𐀄 Hammer in 𐀃𐀄 ≈ 𒀀𒀀 a/mû/a μή mḗ mei 𓂜
-𐀄 (he)bu in 𐀃𐀄 ≈ 𒀀𒀀 ab/bu/без 𓂜 <> philo le'bu liebe 𓄣 ♡ l'heb
-𐀃 wohn?  in 𐀃𐀄 ≈ 𒀀𒀀 a¬a¬ ou οὐ ohne 𓂜
-𐀃 home?  in 𐀃𐀄 ≈ 𒀀𒀀 a/mû/a μή mḗ mei 𓂜
+𐀄 u≈a    in 𐀃𐀄 ≈ 𒀀𒀀 a¬a¬ o¬u ou οὐ ohne 𓂜  
+𐀄 Hammer in 𐀃𐀄 ≈ 𒀀𒀀 a/mû/a μή mḗ mei 𓂜  
+𐀄 (he)bu in 𐀃𐀄 ≈ 𒀀𒀀 ab/bu/без 𓂜 ⇔ philo le'bu liebe 𓄣 ♡ l'heb  
+𐀃 wohn?  in 𐀃𐀄 ≈ 𒀀𒀀 a¬a¬ ou οὐ ohne 𓂜  
+𐀃 home?  in 𐀃𐀄 ≈ 𒀀𒀀 a/mû/a μή mḗ mei 𓂜  
 
 
 Cypriotic 9th BC - 300 BC < Cypro-Minoan 1500 BC ⇔ Linear-A !  
@@ -275,7 +275,7 @@ M
 𐀀	A *MAr/AM/ARM !!!  ᛖäres 	e *ehwaz/*hewas horse/heqphos/hiqpos/hippos ᛖeqvors Merkur  
 𐀄	U a'mur [[𓌹]]  
 𐀊 [[目]] mù mir moyn ⇨ eye 目眼 mùyǎn mùygēn 艮  
-𐀸𐀸 2 * mina minute 2ⁿᵈ weight order man  -men / -wen (plural)! -ren -ler 𐘽•WR #RJA  <> 𐁚 second
+𐀸𐀸 2 * mina minute 2ⁿᵈ weight order man  -men / -wen (plural)! -ren -ler 𐘽•WR #RJA  ⇔ 𐁚 second  
 
 N  
 𐀙	na  
@@ -356,15 +356,15 @@ U
 
 V / W / F / Ph  
 𐀷	wa wool pa3 Φάνης palace  
-𐀸	we weight <> 𐄸 𐀸𐀸 2 * mina minute 2ⁿᵈ 𐀸 weight order <> 𐁚 second
+𐀸	we weight ⇔ 𐄸 𐀸𐀸 2 * mina minute 2ⁿᵈ 𐀸 weight order ⇔ 𐁚 second  
 𐀸	we ⋍⋍ Welle / Wend VanDo = Water   𐘽 𐁈 RW row/River  *Shui schwan?  
-𐀸	wer -plural 𓏲𓍢𓍬وفق	 𐘽 •WR #RJA vir = man 𐁚 ⋍ 𐀸𐀸 
+𐀸	wer -plural 𓏲𓍢𓍬وفق	 𐘽 •WR #RJA vir = man 𐁚 ⋍ 𐀸𐀸  
 𐀸	wns -plural 𓏲𓍢𓍬وفق	 ! 𐁚⋍𐀸𐀸⋍minas! (weight) -men (plural)!  
 𐀺	LBöe Boy Phøn Van 𐀺𐀏  -BO -WO : -BOn -Fon -Von -BOs -Fos -Vos  
 𐀺	wo -WOs -BOs suffix   𐀺𐀜 Wein,vine ++  𐀺𐀏 Fόρα FuhrCar:VehiCle ⇨ Kelten?  
 𐀺	🜄Δ WATER 🜁 Air ≠ 𐀺 Winder 𐀺 VS 𐀹	wi 𐀺 VΣ  𐀺	us  Vꜣ 𐀺	Vo  
 𐀺 Phønician 𐀺𐀜𐀤𐀷  Tanis@Tunis!  𐀺𐀺 = BERG DVAL Talent 𐀺𐀺 Tell Tal ⇨ Dollar Dval Dar Dom  Derbin 𐀺𐀜 sirup  
-𐀹	wi VI way wind vs Fön 𐀺 Böen 𐀹 ⇨ 𐀸 .. <<<  <> pile 𐀠	pi
+𐀹	wi VI way wind vs Fön 𐀺 Böen 𐀹 ⇨ 𐀸 .. <<<  ⇔ pile 𐀠	pi  
 𐀢	pu wù 勿 pudel par bull bock  
 𐀬	ru	rw WRong 𐀬 la faiLa  
 𐀂 i -is -wi -en -ws -ypsi ψ plural!  
@@ -523,7 +523,7 @@ Units	of	Measurement
 𐂑	AROM  
 𐂑	AROMA  
 Coriander	*70  
-𐀭	SA samen 
+𐀭	SA samen  
 𐀭	*31  
 𐀭	Sesame  
 Cumin	*81  
@@ -564,19 +564,19 @@ cyperus	*124
 𐃠	*201	TRI  
 𐃠		TRIPOD  
 𐃠		CAULDRON  
-𐃡	*202 JAR
+𐃡	*202 JAR  
 𐃡	pōculum  
 𐃡	GOBLET  
-𐃢	*203 PITHOS pot vase 
+𐃢	*203 PITHOS pot vase  
 𐃢	urceus  
 𐃢	WINE JAR  
-𐃣	*204 JUG
+𐃣	*204 JUG  
 𐃣	hirnea  
 𐃣	EWER  
 𐃤	*205  
 𐃤	hirnula  
 𐃤	JUG, JUGLET  
-𐃥	*206 HYDRIA 
+𐃥	*206 HYDRIA  
 𐃦	*207  
 𐃦	TRIPOD  
 𐃧	*208  
@@ -590,11 +590,11 @@ cyperus	*124
 𐃩	STIRRIP ⇔ Sirup,Saraph  
 𐃪	*211  
 𐃪	WATER	LBOWL  
-𐃫	*212 URN 
+𐃫	*212 URN  
 𐃫	SIT  
 𐃫	situla  
 𐃬	*213 DISH ⋍ *110 : Weight  
-𐃬	KILO 𒆠𒇲 KI.LÁ : Weight 
+𐃬	KILO 𒆠𒇲 KI.LÁ : Weight  
 𐃬	LANX  
 𐃬	ALL  
 𐃬	COOKING	LBOWL ↔jug cup ...  
@@ -635,129 +635,129 @@ cyperus	*124
 𐃎	CAPS	capsus  
 𐃎	CHARIOT	FRAME  
 
-𐂀	LB100 MAN / VIR
-𐂁	LB102 WOMAN / MULIER
-𐂂	LB104 DEER / CERVUS
-𐂃	LB105 EQUID / HORSE / EQUUS
-𐂄	LB105F MARE
-𐂅	LB105M STALLION
-𐂆	LB106F EWE / OVIS
-𐂇	LB106M RAM
-𐂈	LB107F SHE-GOAT
-𐂉	LB107M HE-GOAT CAPER
-𐂊	LB108F SOW
-𐂋	LB108M BOAR
-𐂌	LB109F COW
-𐂍	LB109M BULL
-𐂎	LB120 WHEAT
-𐂏	LB121 BARLEY
-𐂐	LB122 OLIVE
-𐂑	LB123 SPICE
-𐂒	LB125 CYPERUS
-𐂓	LB127 KAPO
-𐂔	LB128 KANAKO
-𐂕	LB130 OIL
-𐂖	LB131 WINE
-𐂗	LB132
-𐂘	LB133 AREPA
-𐂙	LB135 MERI
-𐂚	LB140 BRONZE
-𐂛	LB141 GOLD
-𐂜	LB142
-𐂝	LB145 WOOL
-𐂞	LB146
-𐂟	LB150
-𐂠	LB151 HORN
-𐂡	LB152
-𐂢	LB153
-𐂣	LB154
-𐂤	LB156 TURO2
-𐂥	LB157
-𐂦	LB158
-𐂧	LB159 CLOTH
-𐂨	LB160
-𐂩	LB161
-𐂪	LB162 GARMENT
-𐂫	LB163 ARMOUR
-𐂬	LB164
-𐂭	LB165
-𐂮	LB166
-𐂯	LB167
-𐂰	LB168
-𐂱	LB169
-𐂲	LB170
-𐂳	LB171
-𐂴	LB172
-𐂵	LB173 MONTH MOON LUNA
-𐂶	LB174
-𐂷	LB176 TREE
-𐂸	LB177
-𐂹	LB178
-𐂺	LB179
-𐂻	LB180
-𐂼	LB181
-𐂽	LB182
-𐂾	LB183
-𐂿	LB184
-𐃀	LB185
-𐃁	LB189
-𐃂	LB190
-𐃃	LB191 HELMET
-𐃄	LB220 FOOTSTOOL
-𐃅	LB225 BATHTUB
-𐃆	LB230 SPEAR
-𐃇	LB231 ARROW
-𐃈	LB232
-𐃉	LB233 SWORD
-𐃊	LB234
-𐃋	LB236
-𐃌	LB240 WHEELED CHARIOT
-𐃍	LB241 CHARIOT
-𐃎	LB242 CHARIOT FRAME
-𐃏	LB243 WHEEL
-𐃐	LB245
-𐃑	LB246
-𐃒	LB247 DIPTE
-𐃓	LB248
-𐃔	LB249
-𐃕	LB251
-𐃖	LB252
-𐃗	LB253
-𐃘	LB254 DART
-𐃙	LB255
-𐃚	LB256
-𐃛	LB257
-𐃜	LB258
-𐃝	LB259
-𐃞	 LB155
-𐃟	 LB200
-𐃠	 LB201
-𐃡	 LB202
-𐃢	 LB203
-𐃣	 LB204
-𐃤	 LB205
-𐃥	 LB206
-𐃦	 LB207
-𐃧	 LB208
-𐃨	 LB209
-𐃩	 LB210
-𐃪	 LB211
-𐃫	 LB212
-𐃬	 LB213
-𐃭	 LB214
-𐃮	 LB215
-𐃯	 LB216
-𐃰	 LB217
-𐃱	 LB218
-𐃲	 LB219
-𐃳	 LB221
-𐃴	 LB222
-𐃵	 LB226
-𐃶	 LB227
-𐃷	 LB228
-𐃸	 LB229
-𐃹	 LB250
-𐃺	 LB305
+𐂀	LB100 MAN / VIR  
+𐂁	LB102 WOMAN / MULIER  
+𐂂	LB104 DEER / CERVUS  
+𐂃	LB105 EQUID / HORSE / EQUUS  
+𐂄	LB105F MARE  
+𐂅	LB105M STALLION  
+𐂆	LB106F EWE / OVIS  
+𐂇	LB106M RAM  
+𐂈	LB107F SHE-GOAT  
+𐂉	LB107M HE-GOAT CAPER  
+𐂊	LB108F SOW  
+𐂋	LB108M BOAR  
+𐂌	LB109F COW  
+𐂍	LB109M BULL  
+𐂎	LB120 WHEAT  
+𐂏	LB121 BARLEY  
+𐂐	LB122 OLIVE  
+𐂑	LB123 SPICE  
+𐂒	LB125 CYPERUS  
+𐂓	LB127 KAPO  
+𐂔	LB128 KANAKO  
+𐂕	LB130 OIL  
+𐂖	LB131 WINE  
+𐂗	LB132  
+𐂘	LB133 AREPA  
+𐂙	LB135 MERI  
+𐂚	LB140 BRONZE  
+𐂛	LB141 GOLD  
+𐂜	LB142  
+𐂝	LB145 WOOL  
+𐂞	LB146  
+𐂟	LB150  
+𐂠	LB151 HORN  
+𐂡	LB152  
+𐂢	LB153  
+𐂣	LB154  
+𐂤	LB156 TURO2  
+𐂥	LB157  
+𐂦	LB158  
+𐂧	LB159 CLOTH  
+𐂨	LB160  
+𐂩	LB161  
+𐂪	LB162 GARMENT  
+𐂫	LB163 ARMOUR  
+𐂬	LB164  
+𐂭	LB165  
+𐂮	LB166  
+𐂯	LB167  
+𐂰	LB168  
+𐂱	LB169  
+𐂲	LB170  
+𐂳	LB171  
+𐂴	LB172  
+𐂵	LB173 MONTH MOON LUNA  
+𐂶	LB174  
+𐂷	LB176 TREE  
+𐂸	LB177  
+𐂹	LB178  
+𐂺	LB179  
+𐂻	LB180  
+𐂼	LB181  
+𐂽	LB182  
+𐂾	LB183  
+𐂿	LB184  
+𐃀	LB185  
+𐃁	LB189  
+𐃂	LB190  
+𐃃	LB191 HELMET  
+𐃄	LB220 FOOTSTOOL  
+𐃅	LB225 BATHTUB  
+𐃆	LB230 SPEAR  
+𐃇	LB231 ARROW  
+𐃈	LB232  
+𐃉	LB233 SWORD  
+𐃊	LB234  
+𐃋	LB236  
+𐃌	LB240 WHEELED CHARIOT  
+𐃍	LB241 CHARIOT  
+𐃎	LB242 CHARIOT FRAME  
+𐃏	LB243 WHEEL  
+𐃐	LB245  
+𐃑	LB246  
+𐃒	LB247 DIPTE  
+𐃓	LB248  
+𐃔	LB249  
+𐃕	LB251  
+𐃖	LB252  
+𐃗	LB253  
+𐃘	LB254 DART  
+𐃙	LB255  
+𐃚	LB256  
+𐃛	LB257  
+𐃜	LB258  
+𐃝	LB259  
+𐃞	 LB155  
+𐃟	 LB200  
+𐃠	 LB201  
+𐃡	 LB202  
+𐃢	 LB203  
+𐃣	 LB204  
+𐃤	 LB205  
+𐃥	 LB206  
+𐃦	 LB207  
+𐃧	 LB208  
+𐃨	 LB209  
+𐃩	 LB210  
+𐃪	 LB211  
+𐃫	 LB212  
+𐃬	 LB213  
+𐃭	 LB214  
+𐃮	 LB215  
+𐃯	 LB216  
+𐃰	 LB217  
+𐃱	 LB218  
+𐃲	 LB219  
+𐃳	 LB221  
+𐃴	 LB222  
+𐃵	 LB226  
+𐃶	 LB227  
+𐃷	 LB228  
+𐃸	 LB229  
+𐃹	 LB250  
+𐃺	 LB305  
 
 𐂀		65664	𐂀 	MAN  
 𐂁		65665	𐂁 	WOMAN  
@@ -826,7 +826,7 @@ cyperus	*124
 𐂿		65727	𐂿  
 𐃀		65728	𐃀 	crane?--<  
 𐃁		65729	𐃁 	!  
-𐃂		65730	𐃂 	𐃂𐘡𐀁𐀠𐀴𐘠 tir ti di  𐀠 pi 𐀹	wi VI way
+𐃂		65730	𐃂 	𐃂𐘡𐀁𐀠𐀴𐘠 tir ti di  𐀠 pi 𐀹	wi VI way  
 𐃃		65731	𐃃 	HELMET  
 𐃄		65732	𐃄 	Podest FOOTSTOOL  
 𐃅		65733	𐃅 	LBATHTUB  
@@ -882,7 +882,7 @@ JARS/Jugs/Vases/Tripods:
 𐃵		65781	𐃵 	LB226  
 
 𐃶		65782	𐃶 	LB227 	an animal?  
-𐃷		65783	𐃷 	LB228  𓎡 ?
+𐃷		65783	𐃷 	LB228  𓎡 ?  
 𐃸		65784	𐃸 	LB229 	ladle?  
 𐃹		65785	𐃹 	LB250  
 𐃺		65786	𐃺 	LB305  
@@ -1002,10 +1002,10 @@ A proposal to include oracle bone script in Unicode is being prepared.[21] Codep
 𐄾	65854	𐄾	1013E	AEGEAN MEASURE SECOND SUBUNIT  
 𐄿	65855	𐄿	1013F	AEGEAN MEASURE THIRD SUBUNIT  
 
-# Gender 𓄿 𓅱 𓅮 𓅭 𓅬
+# Gender 𓄿 𓅱 𓅮 𓅭 𓅬  
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
-### Gender in Linear A/B 𐀠 𐀁 𐀴
+### Gender in Linear A/B 𐀠 𐀁 𐀴  
 
 𐙫 I 𐘇 A 𐘇 a neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
@@ -1017,7 +1017,7 @@ Linear-B
 𐂊	SAU  die Sau sod! sog gilt  
 𐂋	ESAU der Eber boar pig pork  
 
-# VIR 𓆑
+# VIR 𓆑  
 𐀞 pa' fēil 非 𐀸 vn 𐀺 > vir "male" person  
 𐘂 PA male පුරුෂ puruṣa පිරිමි pirimi (IE Sinhalese) ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
 
@@ -1045,7 +1045,7 @@ Collective / Kid forms might correspond to neuter
 
 𐁒 ⋍ 𐘏 same series in Linear B/A orthography  
 
-# Mixed orthography
+# Mixed orthography  
 The linear A form 𐘠 TI (⋍ 𐀴 ti) occurs in Linear B  
 𐀥 => 𐂆 ≠ 𐂇  
 𐁒 => 𐂈 ≠ 𐂉  

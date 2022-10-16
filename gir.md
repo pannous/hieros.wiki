@@ -1,7 +1,7 @@
 [𓂻](𓂻)  
-[[𓃱]]
+[[𓃱]]  
 
-𓂻 𓏮 𒄊 𒅀 GÌR.II "feet"
+𓂻 𓏮 𒄊 𒅀 GÌR.II "feet"  
 
 𒄀𒊒 	ge-ru [[guerre]] 	attack, to be hostile to  
 𒃼 𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  

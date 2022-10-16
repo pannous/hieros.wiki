@@ -100,7 +100,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?
+# RE prefix indicating reading direction vs [[µ]] ?  
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
@@ -170,17 +170,17 @@ cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))
 
 имѧ  NAME!  jméno  
 
-𓂧𓏇𓇌𓊖𓏌𓅃𓏤 Damanhur!
-𓂧𓏇𓇌𓊖𓏌𓅃𓏤 ᵈHermopolis Parva, 
-𓂧𓏇𓇌𓊖𓏌𓅃𓏤  Metelis, capital of NL8 [[𓈧]]  ( 𓂧𓏇 mitten )
+𓂧𓏇𓇌𓊖𓏌𓅃𓏤 Damanhur!  
+𓂧𓏇𓇌𓊖𓏌𓅃𓏤 ᵈHermopolis Parva,  
+𓂧𓏇𓇌𓊖𓏌𓅃𓏤  Metelis, capital of NL8 [[𓈧]]  ( 𓂧𓏇 mitten )  
 
-𓌻 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐 | weavers | תָּפַר tafár reverse 𓀀 𓏏 𓇋 𓇋 𓂋  vs Töpfer
+𓌻 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐 | weavers | תָּפַר tafár reverse 𓀀 𓏏 𓇋 𓇋 𓂋  vs Töpfer  
 
-𒄑𒋆𒊍 GIŠ ŠIM.AZ asum myrtle   [[reverse]]!
+𒄑𒋆𒊍 GIŠ ŠIM.AZ asum myrtle   [[reverse]]!  
 
-𒅆 ŠI < 𒋾 TI thousand 1000 𓆼 
-𒅆 ŠI = ǦI/LIM ( orthography!) kilo 𓆼 𒅆 LIM mille
+𒅆 ŠI < 𒋾 TI thousand 1000 𓆼  
+𒅆 ŠI = ǦI/LIM ( orthography!) kilo 𓆼 𒅆 LIM mille  
 
 
 𒈨𒉌 mì-ni "number" 𓏠 𓈖 [[Menge]]  
-𒄠𒉡 am-nu number manû COUNT
+𒄠𒉡 am-nu number manû COUNT  

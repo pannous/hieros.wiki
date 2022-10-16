@@ -1,8 +1,8 @@
-𓂋 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 re/ri/ir in Elamite   
-𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾 
+𓂋 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 re/ri/ir in Elamite  
+𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾  
 ⵔ R @ Berber  
-𓇳 RA REЯ 
-𔖱 𔖲 r
+𓇳 RA REЯ  
+𔖱 𔖲 r  
 Ր/ł/ƚ  
 [[𓂋]] [[𓎫]] [[𔐙]] [[𒊒]] [[𒌋]] [[𒊕]]  
 [[𓂋]] ⲣⲱ⳼ round [[rad]] [[𓇳]]  
@@ -13,7 +13,7 @@
 [[𓄿]] Aar  
 [[𓂝]] arm  
 [[𓂝]] Я > YA ⇔ yad  
-[[𓂋]] 𓂝 𓏏 let  󳊁 󳊂 
+[[𓂋]] 𓂝 𓏏 let  󳊁 󳊂  
 [[𔗲]] lái₂  
 
 [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  

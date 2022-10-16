@@ -31,4 +31,4 @@ vs:
 
 𓎡 𓏏 𓎡 𓏏 𓀁 | quiet | quiet! / chut-chut  
 
-𒀀𒀀 οὐ ohn <> anti duplication <> 𐀃𐀄 ?
+𒀀𒀀 οὐ ohn ⇔ anti duplication ⇔ 𐀃𐀄 ?  

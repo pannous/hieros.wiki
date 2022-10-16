@@ -1,8 +1,8 @@
 [[𓂜]] not [[ante]]  
 
-𒀀𒀀 οὐ ohn <> anti duplication <> 𐀃𐀄 ?
+𒀀𒀀 οὐ ohn ⇔ anti duplication ⇔ 𐀃𐀄 ?  
 
-# di [[2]] [[anti]]
+# di [[2]] [[anti]]  
 𒀀𒁕 a-da "fight, dispute? word riddle?" ⇔ 𓂝 𓎛 𓄿 / 𓇋 𓎛 𓄿 𓂡  
 𒀀𒁕𒈫   a-da-min3 #teşētu [[2]] dash [[𒁹]] ≈  
 𒀀𒁕𒌋𒌋  a-da-min "dispute, debate" ≈  

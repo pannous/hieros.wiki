@@ -1,22 +1,22 @@
-𓃀 𓃀 pod pair
+𓃀 𓃀 pod pair  
 
 𓊪 𒇥 PÚ pool "source"  
-𓊪 𑀩 b @ Brahmi vs π 𑀪 𓉐 bh
+𓊪 𑀩 b @ Brahmi vs π 𑀪 𓉐 bh  
 
-𓊪 ≈ ⰱ պ in hieratic <> 𓆷 bog ?
+𓊪 ≈ ⰱ պ in hieratic ⇔ 𓆷 bog ?  
 
-𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )
-𓊪 ≈ 𓈟 Brunn 
-𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋 
-𓊪 ≈ 𓐦 pair
-𓊪 ≈ 𓏡 bottle
-𓊪 ≈ 𓏑 bake- ?
-𓊪 ≈ 𓍏 𓍐 pounce beat ?
-𓊪 ≈ ph ≈ [[𓇦]]	flax	
+𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )  
+𓊪 ≈ 𓈟 Brunn  
+𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋  
+𓊪 ≈ 𓐦 pair  
+𓊪 ≈ 𓏡 bottle  
+𓊪 ≈ 𓏑 bake- ?  
+𓊪 ≈ 𓍏 𓍐 pounce beat ?  
+𓊪 ≈ ph ≈ [[𓇦]]	flax  
 
-𓊪 𓏲 𓇋 𓏲 𜐻 p₂ Φ phι 𔗬 wi 𓊪|𓊪 φ ψ Ψ [[part]]
+𓊪 𓏲 𓇋 𓏲 𜐻 p₂ Φ phι 𔗬 wi 𓊪|𓊪 φ ψ Ψ [[part]]  
 
-𓊪 @ [[𓐠]] [[SP]]
+𓊪 @ [[𓐠]] [[SP]]  
 
 𓃀 𒉺 [[𓊪]] [[𔕷]] [[𓃀]] ⇔ [[𒁁]] BÀD  
 
