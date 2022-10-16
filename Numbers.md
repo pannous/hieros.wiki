@@ -1,5 +1,24 @@
 NUMBERS  
 
+10⁰ = 𐄇 ≈ 𓏤
+10¹ = 𐄐 ≈ 𓏏
+10² = 𐄙 ≈ 𓏲
+10³ = 𐄢 ≈ 𓊖 ≈ kilo 𓆼 
+10⁴ = 𐄫 ≈ point® ≈ 𓂭  
+10⁵ = ? ≈ 𒍽 LAK ?
+10⁶ = 𓁨 ϩⲁϩ hah #ḥḥ hoch 𓎛𓄿𓁨 ḫa® 𓋴 𓂋 𓃱 𒁍 SÍR siôr 𓋴 𓇋 𓎛 𓃶 <> līm
+
+Proto-Cuneiform numbers / Elamite numbers not part of unicode yet 
+𒁹 ⚬ 𓈟 𜑹 𒃲 decimal
+𒁹 ⚬ 𒊹 … sexagesimal
+𒁹 𐏓 𐋯 BRAHMI NUMBER SIXTY
+𒁹 𐏓 𑁠 COPTIC EPACT NUMBER SIXTY
+𒁹 𐏓 1,10,… Babylonian / Persian
+
+see 𜑺 𜑻 𜑼 𜒀 𐏓
+
+the most surprising feature of the proto-cuneiform numerals is that 
+the same numerals can appear in different numerical systems with different values.
 
 Z15X1 
 𓏺 𓏻 𓏼 𓏽 𓏾 𓏿 𓐀 𓐁 𓐂 𓐃 1…9 𓐄 𓐅 𓐆 𓐇 𓐈 𓐉 𓐊 𓐋 𓐌  
@@ -81,7 +100,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱 Ϣⲟ@Coptic ⇔ sun?  
 1000 𒅆 ŠI < 𒋾 TI thousand 1000 𓆼
 1000 𒅆 ŠI = ǦI ( orthography!) kilo 𓆼  
-10,000  𓆓𓃀𓂝𓂭  Dba ⲧⲃⲁ (tba) ⇔ [[top]] Tauᵇsend  
+10,000 "𓂭" 𓆓𓃀𓂝𓂭  Dba ⲧⲃⲁ (tba) ⇔ [[top]] Tauᵇsend  
 1,000,000 ϩⲁϩ hah hoch 𓎛𓄿[[𓁨]] [Ḥ3](https://en.wikipedia.org/wiki/Ha_(mythology))  "many" million ⇔ milan 𓀠 [Ḥeḥ](https://en.wikipedia.org/w/index.php?title=Hauhet)  
 ![](https://de.wikipedia.org/w/extensions/wikihiero/img/hiero_R12.png?03a57)  
 
@@ -527,13 +546,60 @@ AEGEAN :
 𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡  100…900
 𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  1000…9000
 𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000
-𐄷 𐄸 𐄹 𐄺  <> 
-𐄸 •[[Menge]] ≠ [[total]]
-𜎥 𜎦 me mesh 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL multi  [[menge]]
-𜔀 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 vs 𜎗 𜎘 𜎙  
-𒆜 KASKAL ?
-𐄷 𐄸 𐄹 𐄺  <> 
-𐄸 •[[Menge]] ≠ [[total]]
-𜎥 𜎦 me mesh 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL multi  [[menge]]
-𜔀 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 vs 𜎗 𜎘 𜎙  
-𒆜 KASKAL ?
+
+𐄼 AEGEAN DRY MEASURE FIRST SUBUNIT  
+𐄽 AEGEAN LIQUID MEASURE FIRST SUBUNIT  
+𐄾 AEGEAN MEASURE SECOND SUBUNIT  
+𐄿 AEGEAN MEASURE THIRD SUBUNIT  
+
+𐄼 "T" Talent Teil ?
+𐄽 "S" spit [sarap](sirup)
+𐄾 "V" vase/Fass?
+𐄿 "Z" cup
+
+𐄷 "L" liter?
+𐄸  "M" mina minute
+𐄹 "N" nieder number # ?
+𐄺 "P" Pound fourth
+𐄻 "Q" Kilo quint ≈ 𓌜 𓌳 
+
+𐄽 ≠ left liquid liter
+
+# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡
+
+# WEIGHT
+
+𐀸 we weight 𐄸 𐀸𐀸 mina 𐁚 SWA zwein second
+
+0. / 1. 𐄷 base unit "hora"  …
+1. / 2. 𐄸  mono / minute 
+2. / 3. 𐄹 second / sircat / nieder 二3
+3. / 4. 𐄺 terta / tetra
+4. / 5. 𐄻 four / penta  AEGEAN WEIGHT FOURTH SUBUNIT  
+
+𐄷 "unity" / "unit" total "Talent" 𒄘𒌦 GUN ganz
+𐄸 𐀸𐀸 2 * mina 𒈠𒈾 minute 2ⁿᵈ 𐀸 weight order •[[Menge]] ≠ [[total]] <> 𐁚 second
+𐄸 man  -men / -wen (plural)! -ren -ler 𐘽•WR #RJA  
+𐄹 𜎥 𜎦 me mesh 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL multi  [[menge]]
+𐄺  
+
+🪙 𒄘𒌦 GUN coin 
+🪙 𒈠𒈾 MANA mina @ mine 𐎎𐎐 mn μνᾶ mina مَنْجَم manjam  
+
+𒌍𒐉 𒄘𒌦 𒌋𒌋 𒈠𒈾 𒆬𒄀 𒍽 𒀀  
+34  GUN     20 MA.NA KÙ.GI ḪUŠ.A  
+𒌍𒐉 coin 🪙 20 mina  𓐍 𓋴 𓋞 rosen-gold
+thirty-four talents (and) twenty minas of reddish gold …  
+  
+
+𓏠 𓈖 𓇋 𓏋 | jar, measure of capacity | ⇔ mina  
+𓏠 𓈖 𓏴 𓏌 | jar, measure of capacity | many [[Menge]]®  
+    
+
+2 Proto-Elamite Signs
+𒶤
+𒶢
+𒶜
+𒷇
+𒶣
+𒷆

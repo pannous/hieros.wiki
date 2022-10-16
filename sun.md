@@ -3,6 +3,8 @@
 ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)  
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō  
 
+𒀭𒌓 Šamaš 
+
 𒄢	SUN2 sún  
 𒁔	SUN5  
 𒆗	SUN7  
@@ -34,8 +36,8 @@
 
 # 🌞 ⇔ 🌕
 
-🌕 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
-🌞 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
+🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
+🌕 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 
 𒄭 ḪI •HEL 𒄭 ŠAR₂ 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60 [[𓐍]] CHR •circle  KUR [[𓊖]] …  
 

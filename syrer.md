@@ -5,6 +5,8 @@
 SIR [[𒁍]] | stretched, long | 
 ṣir [[𒈲]] great 𒈲𒋾 ṣirti exalted  
 
+𓋴 𓇋 𓎛 𓃶 < 𒃻𒄣𒋾 šá-qu-ti šáquti "high"
+
 𓋴 𓇋 𓎛 𓃶 | exalted | 𒍢𒊏𒀀𒋾 ṣi-ra-a-ti 
 𓋴 𓇋 𓎛 𓃶 syrer > [[sir]] : noble, exalted (one) 𒍢𒊒 ṣiru 𒍢𒋥 ṣirat  
 𓊃𓂝𓎛𓋩𓏛 syrer ⇔ [[zar]] 𒊬𒊑 šarri shar [[sultan]] (king)  

@@ -57,6 +57,7 @@ Slightly adjusted:
 𐘇 HA  𐘡 HE  𐘚 HI  𐘵 HO   𐘉 HU  
 𐘇 HAI 𐘡 heap 𐘚 Händ 𐘵 House 𐘉 Hammer  
 
+
 Linear-B :  
 a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u  
 d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
@@ -72,7 +73,14 @@ t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu
 w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
 z- 𐀼 za 𐀽 ze 𐀿 zo  
 
+Slightly adjusted:
+𐀀 Ha 𐀁 He 𐀂 i 𐀃 Ho 𐀄 Hu  
 
+𐀄 u≈a    in 𐀃𐀄 ≈ 𒀀𒀀 a¬a¬ o¬u ou οὐ ohne 𓂜
+𐀄 Hammer in 𐀃𐀄 ≈ 𒀀𒀀 a/mû/a μή mḗ mei 𓂜
+𐀄 (he)bu in 𐀃𐀄 ≈ 𒀀𒀀 ab/bu/без 𓂜 <> philo le'bu liebe 𓄣 ♡ l'heb
+𐀃 wohn?  in 𐀃𐀄 ≈ 𒀀𒀀 a¬a¬ ou οὐ ohne 𓂜
+𐀃 home?  in 𐀃𐀄 ≈ 𒀀𒀀 a/mû/a μή mḗ mei 𓂜
 
 
 Cypriotic 9th BC - 300 BC < Cypro-Minoan 1500 BC ⇔ Linear-A !  
@@ -267,7 +275,7 @@ M
 𐀀	A *MAr/AM/ARM !!!  ᛖäres 	e *ehwaz/*hewas horse/heqphos/hiqpos/hippos ᛖeqvors Merkur  
 𐀄	U a'mur [[𓌹]]  
 𐀊 [[目]] mù mir moyn ⇨ eye 目眼 mùyǎn mùygēn 艮  
-𐀸𐀸 2 * mina : weight  -men / -wen (plural)! -ren -ler 𐘽•WR #RJA  
+𐀸𐀸 2 * mina minute 2ⁿᵈ weight order man  -men / -wen (plural)! -ren -ler 𐘽•WR #RJA  <> 𐁚 second
 
 N  
 𐀙	na  
@@ -348,6 +356,7 @@ U
 
 V / W / F / Ph  
 𐀷	wa wool pa3 Φάνης palace  
+𐀸	we weight <> 𐄸 𐀸𐀸 2 * mina minute 2ⁿᵈ 𐀸 weight order <> 𐁚 second
 𐀸	we ⋍⋍ Welle / Wend VanDo = Water   𐘽 𐁈 RW row/River  *Shui schwan?  
 𐀸	wer -plural 𓏲𓍢𓍬وفق	 𐘽 •WR #RJA vir = man 𐁚 ⋍ 𐀸𐀸 
 𐀸	wns -plural 𓏲𓍢𓍬وفق	 ! 𐁚⋍𐀸𐀸⋍minas! (weight) -men (plural)!  

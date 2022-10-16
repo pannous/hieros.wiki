@@ -671,7 +671,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 # P  𜎯  𜑾 	𜑹	𜒔	𜎩	𜐻  𜐧 𜎮
 𜎮 p  
-𜐻 p₂  
+𜐻 p₂ Φ phι 𔗬 wi φ ψ Ψ
 𜐣 pi 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi 𒉿 P WE 𒑱 W •piek  
 𜐧 p. person ligature in Indus  
 𜎯 pi pithos 𜎰 po 𔕷 pa pot beaker base vase  

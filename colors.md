@@ -252,5 +252,46 @@ Conclusion: Colors are strongly linked with metals, fruites, ores and celestial 
 𒀀𒊏𒄣 	pale, to be(come) green-yellow  
 
 
-𒁇𒈬 	bar-mu  
+𒁇𒈬 	bar-mu bunt
 𒁇𒈬 	multicolored, variegated  
+
+# Universal colors
+Some colors are intrinsically universally connected to colors.
+These connections are often found in words:
+
+# SUN  red-orange-gold-yellow-white-bright
+𓇳 RAᵈ ≈ red 日 rì
+☼ Sára™ सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 "sun" sary sarı™ "yellow" ⇔ sárga vs sar=green
+☼ Sára ≈ шара улаан šara ulaan "orange" цӏеран бос c̣eran bos 
+☼ Sára™ ≈ 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 sśafra 𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 zafrā ዘፍራ "yellow, white, bright"
+𒌓 Šamaš 𒀭𒌓 ≈ shimmer ≈ sun
+𒌓 Šamaš <> 𒅆𒅎𒌈 ši-im-tum šimtu simṭu šindu 𒅆𒅎𒌈 𒅊 /šindu arqu/ “yellow paint” 
+🌞 sun ≈ σανδαράχη sandarákhē σανδαράκινος sandarákinos "orange"
+🌞 sun ≈ suwayan ᠰᡠᠸᠠᠶᠠᠨ "yellow" 
+🌞 sun ≈ shine šïŋarïn ʃɪŋarɪn shiñarᵒⁿ
+🌞 sun ≈ jaune (yellow) ≈ 金 jīn (gold) ≈ ǧün ☼
+🌞 sun <> 黄 huáng 红 hóng 赤 chìⁿ
+☼ sol ≈ [[gold]] keldaine⋍geld 🗸 𓐍 𓋴 𓋞 karaka "orange"
+☼ sol ≈ swell
+☼ hel ≈ hell (bright) 
+𒌓 UTU ≈ white ≈ bái 白 ≈ 日
+𒌓 PAR PER PIR ≈ [[bright]] ≈ bái 白 ≈ 日
+𒌓 PAR PER PIR ≈ purpur purple ?
+𒌓 PAR PER PIR ≈ بردقاني burdʾāni "orange" ܦܘܼܪܬܩܵܠܵܐ purtqala @ portugal ƒ 
+
+# SKY shine-white-gray-blue-black
+
+# CLOUD white-gray-blue-black
+𓈎 𓂋 𓊡 ≈ gray
+
+# WATER white-blue-green … trüb-black
+water ≈ white
+water ≈ verd (green) ?
+
+# grass green-yellow
+grass ≈ green
+
+# tree green-yellow-white red-brown-black …
+
+
+nur <> narange orange ?

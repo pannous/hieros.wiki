@@ -31,6 +31,9 @@ Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽
 
 𒌋𒌋 minutes vs seconds confusion: count whole-mono-second O-1-2 ≠ 0-1-2 ! or 1 ₂ 2  ;)  
 
+𐄸 𐀸𐀸 2 * mina 𒈠𒈾 minute 2ⁿᵈ 𐀸 weight order •[[Menge]] ≠ [[total]] <> 𐁚 second
+𐄸 man  -men / -wen (plural)! -ren -ler 𐘽•WR #RJA  
+
 𓂋 𔖭 𔖮 𔖰 𓎫 mund comparatives 𓇺 numbers 𒌋 𒊩 ?  
 𓐄 𓐅 𓐆 𓐇 𔑂  
 𓏤 mono  

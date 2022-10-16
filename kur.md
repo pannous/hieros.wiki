@@ -283,6 +283,14 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 
 𒆸𒆹𒆺𒆻𒆼𒆽𒆾𒆿𒇀𒇁𒇂𒇃𒇄𒇅𒇆𒇇𒇈𒇉𒇊𒇋𒇌𒇍𒇎𒇏𒇐𒇑𒇒𒇓𒇔𒇕𒇖𒇗𒇘𒇙𒇚𒇛𒇜𒇝𒇞𒇟𒇠𒇡𒇢𒇣𒇤𒇥𒇦𒇧𒇨𒇩𒇪  
 
+
+[[𒌷]] ᵏURU < [[𒆳]] KUR 🏔 > [[𒆠]] KIʳ :
+
+𒆠𒆗 𒌷𒄩𒊑𒂊𒄩𒊍𒋫 
+qé-reb URU.ḫa-re-e-ḫa-as-ta 
+inside Mount Ḫarēḫasta (lit. “the city Ḫarēḫasta” ƒ)
+
+
 𐎣𐎠𐎼 Kurgan ⇨ Kurg Krieg Guerre (k-a-r /kāra/, “army” Heer Caravan … [ker](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ker-)  κοίρανος 𓐍𓂋𓊤𓇋𓇋𓏏𓀜 (k)war … chariot  
 
 grotto cavern > Kuhlen > Höhlen गुहा gúhā laGer > layer,lair cave ᶜvault hollow hole  

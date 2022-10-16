@@ -19,6 +19,10 @@
 
 𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]] [[gero]]nt  
 
+# sir syrer
+𓋴 𓇋 𓎛 𓃶 < 𒃻𒄣𒋾 šá-qu-ti šáquti "high"
+𓋴 𓇋 𓎛 𓃶 | exalted | 𒍢𒊏𒀀𒋾 ṣi-ra-a-ti 
+
 𜐇𜏩𜎅 zemt "Lord" <> 𓊃 𓀀 𓏤 complement
 
 𒊩 SAL < [[sir]] in 𒊩𒅆 šalši •šrš third

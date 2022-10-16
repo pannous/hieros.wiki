@@ -6,6 +6,10 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
 
+𓄣 𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan 𒈨𒄿𒉡 mì-i-nu mīnu manner comment "how?"
+
+𓂜 𓈖 ⲘⲘⲞⲚ manu mḗ mò 𐀃𐀄 ≈ 𒀀𒀀 a/mû/a μή mḗ 没 mò méi 𓂜  ( 𐀃 𐀄 home/hammer)  没 meí ≈ 𒀀𓂜 (💧 mû + 𓂟 [[manu]] )
+
 [[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿 amen = right !  
 
 𓇋 𓏠 𓈖 𓊿 | right(hand) | 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
@@ -14,6 +18,11 @@
 𐀔 ma  
 
 𐀖 mi 𔗷 𔗸 arm ⋍ 𓂟 manu  
+
+
+𒄠 𒉡 am-nu manû COUNT <>
+𒈨𒉌 mì-ni "number" 𓏠 𓈖 [[Menge]]  
+
 
 𒄠𒈠𒌅 	am-ma-tu  arm, forearm ⇔ armature 𒄠 manu  
 𒄠𒈠𒌅 	ᵗam-ma-tu ⇔ IDUM [[𓂞]] [[𒁕]]  

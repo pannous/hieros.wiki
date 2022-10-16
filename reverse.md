@@ -183,4 +183,4 @@ cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))
 
 
 𒈨𒉌 mì-ni "number" 𓏠 𓈖 [[Menge]]  
-
+𒄠𒉡 am-nu number manû COUNT

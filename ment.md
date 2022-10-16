@@ -3,7 +3,7 @@
 [[𓄣]]𓏤 mind ⇔ heart  
 [[𓅡]] | stork, soul | 𒀀𒊩𒄷 amun{bird}  amiamoko ( 𒄷 KU ʔak )  
 
-𓄣𓏤 -ment adjective suffix  
+𓄣 𓏤 -ment adjective suffix  
 𓄣𓏤 -ment -𐌼𐌿𐌽𐌹 ⇔ •[umni](https://en.wiktionary.org/wiki/-%F0%90%8C%BC%F0%90%8C%BF%F0%90%8C%BD%F0%90%8C%B9#Gothic) -𐌿𐌱𐌽𐌹 -ubni lieben ♡ 𓄣 -ung  
 𒀀[[𒋾]]  
 
@@ -16,6 +16,8 @@
 𓂋 almond ⇔ 𓂋 𓐍 𓏜 reckon  
 
 𓅓 𓊃 𓏏 𓄹 𓈓 | [[liver]] | ⵜⴰⵙⴰ (ma)tasa(mu)   seat of the emotions  
+
+𒈨𒄿𒉡 mì-i-nu mīnu manner comment "how?" <> [[manu]] 
 
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan mendoj @ Albanian  
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan > smaoinich [[causative]]  
@@ -35,7 +37,7 @@
 𓄣𓏤 mind > Mut mood  
 
 
-# [[manner]]  
+# [[manner]]
 Latin suffix -menta in collective nouns like armenta “herd, flock”. Latin -menta is from Proto-Indo-European *-mn̥teh₂ (*-mn̥ + *-teh₂).[1]  
 
 instrument, medium, or result of; e.g. monumentum  
@@ -49,7 +51,7 @@ instrument, medium, or result of; e.g. monumentum
 *-mō (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
 
 
-### 𓄣𓏤 heart.ek > -artig (adjective suffix)  
+### 𓄣𓏤 heart.ek > -artig (adjective suffix)
 𓃾𓄣𓏤 bosartig vs vache[[ment]]  
 
 𓏠 𓏌 𓏌 𓏌 monument  
