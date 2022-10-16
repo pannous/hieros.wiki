@@ -20,9 +20,19 @@
 𐀖 mi 𔗷 𔗸 arm ⋍ 𓂟 manu  
 
 
-𒄠 𒉡 am-nu manû COUNT ⇔  
+𒄠 𒉡 am-nu manû COUNT, deliver ⇔  
 𒈨𒉌 mì-ni "number" 𓏠 𓈖 [[Menge]]  
 
+𓂠 𓂟
+#manû "aushändigen" eman@Basque! mangted •manû-bare > memberi@Austronesian me'eng me'ẽ
+amnâ 𒄠𒈾𒀀 •manā
+amnu 𒄠𒉡  •manu
+imnû u     𒅎𒉡𒌋  ,𒅎𒉡𒌑
+imnû(u) ma 𒅎𒉡𒈠 ,𒅎𒉡𒌋𒈠
+imnû(u) šu 𒅎𒉡𒌑𒋙 ,𒅎𒉡𒋙
+tamnu šuma 𒌓𒉡 𒋗𒈠, 𒌓𒉡 𒋗𒌋𒈠 !?
+𓎛𓈖𓂝 <> هنتر hantar händigen هادائن hâdâen > [[DON]] andma@Estonian vs nehmen گەیاندن geyandin vs *antadak ¬take 
+ 
 
 𒄠𒈠𒌅 	am-ma-tu  arm, forearm ⇔ armature 𒄠 manu  
 𒄠𒈠𒌅 	ᵗam-ma-tu ⇔ IDUM [[𓂞]] [[𒁕]]  

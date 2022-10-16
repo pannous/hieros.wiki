@@ -34,9 +34,7 @@ The complement reading of 𓈎 𓍜 can be inferred:
 𒀉𒄣𒊒 •šōb-qu-ru ⋍  Schöpfkelle  “spoon” < ϣⲱⲃ šōbᵒⁿ  
 𒀉𒄣𒊒    ᵐ-qu-ru ⇔ مغرفة mḡarfa  “spoon”  чӏакъв č'aq'w  
 
-
 𓆈 ⇔ 𓆊  
-
 
 # breaking forced associations
 in times when syllabic signs and the letters of the alphabet where not abstract but defined through their ( [[rebus]] ) root, naturally all words using those signs became strongly associated. This was sometimes alleviated through [[complement]] orthograpyh:  
@@ -44,3 +42,8 @@ in times when syllabic signs and the letters of the alphabet where not abstract 
 Some words especially in later times seem to be spelled out explicitly with breaking boundaries.  
 Made up example:  
 remind => rem + ind  
+
+# complement vs lost etymology
+It is astonishing that Egyptians didn't write carpet with 𓃀 even though the root √ⲫⲁⲧ matches perfectly:
+𓂓 𓏤 𓅷 𓏤 𓍘 𓇋 𓍱 𓏪 ⲕⲟⲩⲫⲁⲧ carpet [[ⲩ]] [[wanderword]]
+

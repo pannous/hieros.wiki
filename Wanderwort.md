@@ -95,6 +95,9 @@ some prominent examples are:
 𓇋 𓈖 𓉔 𓏠 𓆭 | pomegranate (tree and fruit) | #jnhmn > ϩⲉⲣⲙⲁⲛ (herman, Sahidic) ⲉⲣⲙⲁⲛ (erman, Bohairic) Demotic hrnt  
 𓇋 𓆛 𓈖 𓉔 𓅓 𓂝 𓈖 𓏮 𓆭 | pomegranate (tree and fruit) | (jnhmn /alhammān/)  
 
+𓂓 𓏤 𓅷 𓏤 𓍘 𓇋 𓍱 𓏪 ⲕⲟⲩⲫⲁⲧ carpet [[ⲩ]] √ⲫⲁⲧ 𓃀 կարպետ karpet կապերտ kapert ਕਾਰਪੇਟ kārpeṭ ᠬᠡᠪᠢᠰ kebis кевс •capis tapis 
+カーペット kāpetto කාපට් kāpaṭ koberec cergë karipetra கம்பளம் kampaḷam > ќилим ḱilim  qilim …
+
 
 𓊅 Burg πύργος púrgos बुर्ज burj бӏов bʿow ܒܘܪܓܐ burgāʾ برج burg بُرْج burj ბურჯი burǯi  બુરજ buraj  برج birc ⇔  দুর্গ durg tower  
 [[𓊅]] Burg պուրճ purč պուրջ purǰ бүрҹ / bürc / بۆرج buokšts  

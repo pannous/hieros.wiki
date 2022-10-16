@@ -7,6 +7,8 @@
 
 𒁉 BI ⇔ φαίνω phaínō 𒆬𒁉 "shine" ⇔ phosphor φωσφόρος phōsphóros “light-bearing”  
 
+𒀭𒄑𒁇 ᵈg̃iš BAR Tűz.BAR pyro "fire" 
+
 # [[charm]]
 𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i) ⲕⲣⲱⲙ m krōm  
 Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म gharma  
@@ -18,6 +20,8 @@ Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Lat
 𓋴 𓈙 𓊪 𓇶 | light | saphir > הבעיר ˢhevʾír  √fire/pyro  
 
 # Tűz Pyro
+
+𒀭𒄑 𒁇 ᵈg̃iš.BAR Tűz.BAR pyro "fire"  ᵈg̃iš <> Djingis 天 Tengri
 
 𒁲𒉺𒊒 	di-pa-ru  
 𒁲𒉺𒊒 	torch  
