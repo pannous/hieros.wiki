@@ -1,4 +1,4 @@
-𓊖 “Kar” is likely the most recognisable international sign cluster in the age of urbanization and syllabic writing from the 4th millennium BC. It combines a wonderword with a kind of wondersign, akin to the spread of alphabets throughout many cultures:  
+𓂓 ≠ 𓊖 “Kar” is likely the most recognisable international sign cluster in the age of urbanization and syllabic writing from the 4th millennium BC. It combines a wonderword with a kind of wondersign, akin to the spread of alphabets throughout many cultures:  
 
 𒆳 kur 𒆠 ki 𔗜 ku 𜐺	KU 𐘾 ka 𐀏 KA 𑁣 керла 𔕆 •KAR 𔕈 KA 𔕇 𐀤 𐘿 QE 𒉽 KUR₂ 𒄯 Ḫar 𓊖 [1]  
 𓊖 𜰸 𜰴 𒆠 perfect continuum in [[Indus]] script, though its value so far is unproven.  

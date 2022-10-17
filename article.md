@@ -2,7 +2,7 @@ Explicit articles in the egyptian language are a late invention and are represen
 
 See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬  
 
-𓇑 [[nam]] nämlicher 那 [[𒉈]] Nekheb 𓇑 𓃀 𓏌 𓊖  
+𓇑 [[nam]] nämlicher 那 𒉌 ni [[𒉈]] ne Nekheb 𓇑 𓃀 𓏌 𓊖  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
 𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those"
 

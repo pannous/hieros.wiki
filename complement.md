@@ -1,9 +1,16 @@
-# complement [[determinant]]s  
+# complement [[determinant]]s
 
 Words are often spelled out with different readings to the determinant:  
 
 𓇥 𓂋 𓇋 𓇋 𓏏 𓅭  kite    (krait √[[cry]])  
 𓇥 𓂋 𓏏 𓅃     kite  
+
+𓆈 | dove | ⋍ •salampati 🕊 sarampati! > columbus saeampati 𒋧𒈠𒌅 sum-ma-tu “dove” ⇔ 𒋎 ŠEMBULUGX  
+𒋧 𒈠𒌅   šum-ma-tu 🕊 𓏠 𓈖 𓏌 𓏏 𓅭 ǧumen-pato :
+𒋧𒈠𒌅   sum-ma-tu saeampati@Austronesian 🕊 sarampati ⇔ Malay merpati   
+𒋧𒈠𒌅   sum-ma-tu saeampati sarampati •salampati 𓆈 | dove | 🕊 salam  
+𒋧𒈠𒌅   šum-ma-tu sarampati < •çorumpati > columbus +++!?  
+
 
 𓃀 𓇋 𓅱 𓆤 𓏨 | wasp | Biene ! +++ DE ← / biün / bien see [[𓅱]]  
 𓃀 𓅡 𓄿 𓇋 𓇋 𓊗 𓏮 𓏲 𓅭 | wasp | bvásp vespa (𓊃𓊪𓊗 spät)  ☑ ⇔ bee ⇔ 𓅭ben/bint/bat (son/daughter)  
@@ -19,7 +26,7 @@ Words are often spelled out with different readings to the determinant:
 The complement reading of 𓈎 𓍜 can be inferred:  
 𓈎 𓂝 𓎛 𓂢 𓄹 | elbow, arm, shoulder |  
 
-# words often had mixed sounds and aligned meanings between languages:  
+# words often had mixed sounds and aligned meanings between languages:
 
 [[𓇓]] [[sultan]] سُلْت sult  [[𓇔]] [rye](king) [raj](king) Roggen regent  
 
@@ -30,20 +37,20 @@ The complement reading of 𓈎 𓍜 can be inferred:
 
 𓄿 𓊪 𓂧 𓅬 | duck, bird | Erpel a'pato [[𓅭]]𓏏  
 
-# very strong Aᵐ M [[complement]] dialectic  
+# very strong Aᵐ M [[complement]] dialectic
 𒀉𒄣𒊒 •šōb-qu-ru ⋍  Schöpfkelle  “spoon” < ϣⲱⲃ šōbᵒⁿ  
 𒀉𒄣𒊒    ᵐ-qu-ru ⇔ مغرفة mḡarfa  “spoon”  чӏакъв č'aq'w  
 
 𓆈 ⇔ 𓆊  
 
-# breaking forced associations  
+# breaking forced associations
 in times when syllabic signs and the letters of the alphabet where not abstract but defined through their ( [[rebus]] ) root, naturally all words using those signs became strongly associated. This was sometimes alleviated through [[complement]] orthograpyh:  
 
 Some words especially in later times seem to be spelled out explicitly with breaking boundaries.  
 Made up example:  
 remind => rem + ind  
 
-# complement vs lost etymology  
+# complement vs lost etymology
 It is astonishing that Egyptians didn't write carpet with 𓃀 even though the root √ⲫⲁⲧ matches perfectly:  
 𓂓 𓏤 𓅷 𓏤 𓍘 𓇋 𓍱 𓏪 ⲕⲟⲩⲫⲁⲧ carpet [[ⲩ]] [[wanderword]]  
 

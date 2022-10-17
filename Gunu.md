@@ -1,11 +1,11 @@
-# gunû  
+# gunû
 gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:  
 
 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒀼  ⇔ [[šešig]] [[tenu]] [[nutillu]]  
 
 e.g. 𒅆 => 𒅊  
 
-# mesh gunu  
+# mesh gunu
 In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](https://www.unicode.org/L2/L2020/20193-proto-cuneiform.pdf) similar to  
 𒆜 kaskal  
 𜎤 𜎦 𜎧 in 𜓵 𜎯 𜎰  
@@ -25,7 +25,7 @@ Not commonly counted as gunu forms:
 [[𒂡]] [[𒆟]] [[𒁈]]  
 [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓  
 
-# gunû ≈ •khumu /khm/ ?  
+# gunû ≈ •khumu /khm/ ?
 𓆎 ≈ 𜎦 in  
 𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]  
 𜎦𜑊𜐶 ᵏMenik König “king”  
@@ -75,7 +75,7 @@ GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gar
 
 𒑏 𒑐 𒑑 𒑓  
 
-# Semantic significance ?  
+# Semantic significance ?
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
 𒅆 IGI Auge eye  

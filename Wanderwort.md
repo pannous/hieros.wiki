@@ -1,7 +1,7 @@
 Wandering loanword = Wanderwort ⋍  
 Cultural trade word = Kulturwort  
 
-# Wanderwort  
+# Wanderwort
 
 «A word that was spread among numerous languages and cultures, usually  
 in connection with trade, so that it becomes **impossible to establish its**  
@@ -13,7 +13,7 @@ Wonderwards ;) [[PSM]]
 Due to it's 3000 year prevalence, Egyptian was central in the distribution of Wanderwords.  
 In fact most known ancient Wanderwords have a representative in the Egyptian language, and many words in the Egyptian language are themselves super-regional words, connected to wide-spread and well known word-clusters.  
 
-# Wandersigns  
+# Wandersigns
 Wandersigns are wanderworts with near identical phonetic value that are connected to near identical stable signs.  
 
 Theses astonishing clusters can probably be explained by the advent and spread of syllabic writing, where some signs were adopted and learned as axioms even when they were foreign to local languages, one academic example being 𔒴 nu ≈ 𜎜 nu ≈ 𐊵 N ≈ 𐀛 ni 𐘝 NI νικύλεον "fig" of unknown origin.  
@@ -84,7 +84,7 @@ b…𓃀 | Egyptian
 
 some prominent examples are:  
 
-# nurma “pomegranate” wanderword  
+# nurma “pomegranate” wanderword
 𒉡𒌫𒈠 NU-UR2-MA /nurmû/ nurma "pomegranate" Sumerian  
 𒉡𒊑𒅎𒁺 (nu-ri-im-du /nurimdu, nurimtu/, “pomegranate” Akkadian  
 𒉡𒊏𒀭𒋾 (nu-ra-an-ti /nuranti/, “pomegranate” Hurrian => Armenian նուռն (nuṙn) նուռ (hy) (nuṙ)  
@@ -114,10 +114,10 @@ some prominent examples are:
 
 𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר santér 𒅾 sum چەناگە çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 
-# [[fruit]]  
+# [[fruit]]
 𓉐 𓂋 𓏏 𓏯 𓌾 𓏥 fruit פירות peyrót פְּרִי pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
 
-# [[Earth]]  
+# [[Earth]]
 𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ אֶרֶץ 'érets jord [[Geo]]rd [[Kur]]t court [[ground]]  
 𒅕𒁉𒂊 er-bé-e uribis urbis orbis > earth < [[yard]] jørðin [[garden]] [[guard]]  
 
@@ -127,7 +127,7 @@ some prominent examples are:
 
 [[corn]] / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥  
 
-# [[Kerker]]  
+# [[Kerker]]
 Kerker (prison)court “work center” …  
 Kerker কারাগার karagar ከርቼሌ kärčele cárcel karabus ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia  
 [[𒆳]] KUR  
@@ -195,7 +195,7 @@ Excessive continuum:
 𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר agúr  
 𓍑 𓏏 𓊌 𓅭 | crane | dzērve … 鶴 つる, tsuru … žeriav ⇔ ज़रूरत zarūrat צורך צֹרֶךְ tsórekh (rock⇔need) सारस sāras  
 
-# Xeno  
+# Xeno
 Wanderwords not directly familiar to the English ear:  
 
 𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر sowdâgar სოვდაგარი sovdagari соодагер sövdəgər সওদাগর śôwdagôr ⇔ shop  
@@ -276,7 +276,7 @@ want უნდა	undɑ
 
 See also persistently [[preserved]] words  
 
-# Moth  
+# Moth
 Moth has a wanderwort with trajectory leading to •k't with duplication on either side  
 
 𒊓𒋢  sa-su | moth | σής sḗs סָס sas цӏецӏ c̣ec̣ ցեց cʿecʿ עָשׁ ˠash ˠvešča couza ಚಿಟ್ಟೆ ciṭṭe kode عُثَّة ʿuṯṯa  
@@ -298,11 +298,11 @@ Some wanderworts might hint at genetic relationship in flow models of [[Good-Lin
 …  
 
 
-# nail  
+# nail
 Nagel ongla ungla ungula ных (nyx) ନଖ (or) (nôkhô)  ناخن nâhun درنق dyrnak طرناق tırnaq نوک (ps) m (núk) ناخن (fa) (nâxon) paznokieć (pl) m nȍkat (sh) m  ꠘꠃꠈ (noukó) ні́готь m (níhotʹ) Iranun: kinuku  
 𓂝 𓈖 𓏏 𓂷 | finger/toe nail, claw | νύχι 'nýchi uña.toe  
 
-# Perser Pfirsich peach fruit apricot / ᵍArmenian  
+# Perser Pfirsich peach fruit apricot / ᵍArmenian
 𒅈𒌋𒌋𒉡  ar-man-nu 𓄿𓃭𓆲𓇋𓇋𓈖𓄿 ꜣrmꜥynꜣ ἀρμενιακόν armeniakón +++  
 𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ  
 𒅈𒌋𒌋𒉡  apricot tree  

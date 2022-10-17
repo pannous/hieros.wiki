@@ -1,5 +1,5 @@
 mot < mond "say, tell!" ⇔ ment 𓄣 mind  
-𒀀𒆳 ᵠamat pheme™  
+𒀀 𒆳 ᵠamat pheme™  
 𒀀𒆳  amat a mot a word [[𒆳]]  < mount "tell"  
 [𓌃](𓌃) #MD מדע MATTER™ mot/word MWD￫WRT mówić  
 𓌃 𒄷𒄭𒌅 	mut-tu Mast®  

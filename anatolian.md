@@ -11,7 +11,6 @@ Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Ae
 
 "SYLLABARY" not well organized into clean series, like egyptian or [[elamite]]
 
-
 𔖱 𔖲	| 	  A|ÄR	 E|I	ÜR|U	 O |  IA   |  
 ----|------|------|-------|--------|-------|--------------------  
 V	|𔗷	  A|𔗸	ar|𔐓 	ᵛÁ|𔓯 	I  |𔓰 	ᵛIʳ|𔓱 iaᵗ 𔕐𔕑 ᵛIA 𔑻 ᵛU  𔖚 o 𔗘 𔖻 𔖷 •vir 𔖶 4 𓅩  

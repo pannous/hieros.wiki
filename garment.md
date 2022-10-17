@@ -1,4 +1,4 @@
-[𓋳](𓋳)  
+[𓋳](𓋳) 𐂧 
 
 𒀉𒃻  a2-ĝar "part of garment"  
 

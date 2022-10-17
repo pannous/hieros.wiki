@@ -32,9 +32,9 @@
 
 𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God ⇔ Salam (peaceful)  
 
-# SUN ⇔ [[SHINE]] 𔗵  
+# SUN ⇔ [[SHINE]] 𔗵
 
-# SUN ⇔ Stern 𓇼  
+# SUN ⇔ Stern 𓇼
 𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” "Shamash is the planet Saturn"  
 
 𒄭 ḪI •HEL 𒄭 ŠAR₂ 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60 [[𓐍]] CHR •circle  KUR [[𓊖]] …  
@@ -45,7 +45,7 @@
 𒈾𒄭𒋾 na-hi-ti  𒀭𒌓 AN.UTU  
 𒈾𒄷𒋼	na-hu-te  𒀭𒌓 AN.UTU  > sun => Tarhunt Tarḫunt Tarḫunz Tarḫunna Teshub"  
 
-# Sarah 𓊃𓅱𓇳  
+# Sarah 𓊃𓅱𓇳
 𓊃𓅱𓇳 #śwʳᵃ #śwⁿ 𔗆 sa₄ sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
@@ -54,11 +54,11 @@
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / shade ☑  
 
 
-# jaune  
+# jaune
 ʃɪŋarɪn shiñarᵒⁿ! suwayan	sary sarı™ "yellow" ⇔ sárga Sára™ 🌞 Sem,Turk   keldaine⋍geld,gold sar=green 🗸  
 zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 yellow, white, bright  
 
-# gyne  
+# gyne
 gün  
 Sarah … vs son  
 

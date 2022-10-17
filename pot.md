@@ -73,3 +73,9 @@ badiye (Tartar)
 चरु caru  
 锅 guō  
 garnek ⇔ garen  
+
+𓏌 ≈ 𜎯 𔕷 𔕹 𐃢 pot in 
+𒋧𒈠𒌅 	sum-ma-tu 🕊 𓏠 𓈖 𓏌 𓏏 𓅭 ǧumen-pato :
+𒋧𒈠𒌅 	sum-ma-tu saeampati@Austronesian 🕊 sarampati ⇔ Malay merpati   
+𒋧𒈠𒌅 	sum-ma-tu saeampati sarampati •salampati 𓆈 | dove | 🕊 salam  
+𒋧𒈠𒌅 	šum-ma-tu sarampati < •çorumpati > columbus +++!?  

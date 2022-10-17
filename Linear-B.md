@@ -6,7 +6,7 @@ see https://raw.githubusercontent.com/pannous/hieros/master/abc/Linear_B.tsv
 
 Todo refactor as AEGEAN Linear script containing  
 
-see Anatolian.abc Hieroglyph  
+see crypto-minoan.abc [[Anatolian]] Hieroglyphs  
 𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐑𔐒𔐓𔐔𔐕𔐖𔐗𔐘𔐙𔐚𔐛𔐜𔐝𔐞𔐟  
 𔐠𔐡𔐢𔐣𔐤𔐥𔐦𔐧𔐨𔐩𔐪𔐫𔐬𔐭𔐮𔐯𔐰𔐱𔐲𔐳𔐴𔐵𔐶𔐷𔐸𔐹𔐺  
 𔐻𔐼𔐽𔐾𔐿𔑀𔑁𔑂𔑃𔑄𔑅𔑆𔑇𔑈𔑉𔑊𔑋𔑌𔑍𔑎𔑏𔑐𔑑𔑒𔑓𔑔𔑕𔑖𔑗𔑘𔑙  
@@ -26,6 +26,20 @@ see Anatolian.abc Hieroglyph
 
 Linear B:  
 𐂀 𐂐 𐂠 𐂰 𐃀 𐃐 𐃠 𐃰 𐂁 𐂑 𐂡 𐂱 𐃁 𐃑 𐃡 𐃱 𐂂 𐂒 𐂢 𐂲 𐃂 𐃒 𐃢 𐃲 𐂃 𐂓 𐂣 𐂳 𐃃 𐃓 𐃣 𐃳 𐂄 𐂔 𐂤 𐂴 𐃄 𐃔 𐃤 𐃴 𐂅 𐂕 𐂥 𐂵 𐃅 𐃕 𐃥 𐃵 𐂆 𐂖 𐂦 𐂶 𐃆 𐃖 𐃦 𐃶 𐂇 𐂗 𐂧 𐂷 𐃇 𐃗 𐃧 𐃷 𐂈 𐂘 𐂨 𐂸 𐃈 𐃘 𐃨 𐃸 𐂉 𐂙 𐂩 𐂹 𐃉 𐃙 𐃩 𐃹 𐂊 𐂚 𐂪 𐂺 𐃊 𐃚 𐃪 𐃺 𐂋 𐂛 𐂫 𐂻 𐃋 𐃛 𐃫 𐂌 𐂜 𐂬 𐂼 𐃌 𐃜 𐃬 𐂍 𐂝 𐂭 𐂽 𐃍 𐃝 𐃭 𐂎 𐂞 𐂮 𐂾 𐃎 𐃞 𐃮 𐂏 𐂟 𐂯 𐂿 𐃏 𐃟 𐃯  
+
+10⁰ = 𐄇 ≈ 𓏤  
+10¹ = 𐄐 ≈ 𓏏  
+10² = 𐄙 ≈ 𓏲  
+10³ = 𐄢 ≈ 𓊖 ≈ kilo 𓆼  
+10⁴ = 𐄫 ≈ point® ≈ 𓂭  
+10⁵ = ? 10⁶ = ?
+
+AEGEAN :  
+𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏     1…9  
+𐄐 𐄑 𐄒 𐄓 𐄔 𐄕 𐄖 𐄗 𐄘  10…90  
+𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡    100…900  
+𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  1000…9000  
+𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000  
 
 U+1008x 	𐂀 	𐂁 	𐂂 	𐂃 	𐂄 	𐂅 	𐂆 	𐂇 	𐂈 	𐂉 	𐂊 	𐂋 	𐂌 	𐂍 	𐂎 	𐂏  
 U+1009x 	𐂐 	𐂑 	𐂒 	𐂓 	𐂔 	𐂕 	𐂖 	𐂗 	𐂘 	𐂙 	𐂚 	𐂛 	𐂜 	𐂝 	𐂞 	𐂟  
@@ -56,7 +70,6 @@ Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  / ZU
 Slightly adjusted:  
 𐘇 HA  𐘡 HE  𐘚 HI  𐘵 HO   𐘉 HU  
 𐘇 HAI 𐘡 heap 𐘚 Händ 𐘵 House 𐘉 Hammer  
-
 
 Linear-B :  
 a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u  
@@ -266,7 +279,7 @@ L⇨R
 M  
 𐀭	SAM ∑𐀋𐀭 sesamen 𓎛 Flax  Ḫχ𐀭 ξ 𓅘𓎛𓇳𓎛 ⇔ cocommune 𐀐𐀐  
 𐀔	MA! 𐠔	MA 𐀔𐀲 = mash 𓄟 𓄠 𓋤 𐀔𐀏 MArsch/Mark  
-𐀖	MI µ Nvy! νvy  
+𐀖	MI µ Nvy! νvy 𓐛 𔗷 a 𓂝 अस aṃs 𔗷 𔗸 arm ⋍ 𓂟 
 𐀗	MO mono:single Manu 𐀗👈  
 𐀕	ME Mäh 𐀕𐀙 -manner -ment! (being/habend)  
 𐀘	MU Muh:Kuh/Bos  
@@ -663,38 +676,41 @@ cyperus	*124
 𐂙	LB135 MERI  
 𐂚	LB140 BRONZE  
 𐂛	LB141 GOLD  
-𐂜	LB142  
+𐂜	LB142 •copper? <> 𐂴
+
 𐂝	LB145 WOOL  
-𐂞	LB146  
+𐂞	LB146 𐂧 𐂬 𐂞
 𐂟	LB150  
 𐂠	LB151 HORN  
 𐂡	LB152  
-𐂢	LB153  
+𐂢	LB153  𐂢 ≈ 𐂮𐘺 𐂮𓄜 𐂯𓄜 <> pelt haut [[hide]] [[skin]] 𐂡 𐃜 𐂣 𐂻 
 𐂣	LB154  
-𐂤	LB156 TURO2  
+𐂤	LB156 TURO2 cheese 𐀶𐁊 tu-ryo @ Taur   
 𐂥	LB157  
-𐂦	LB158  
-𐂧	LB159 CLOTH  
+𐂦	LB158  𓋴 𓊵 𓏏 𓊪 Stoff Stapel 𓊵 𓏏 𓊪 Teppich TOP quality [[phoenix]]ian products
+𐂧	LB159 CLOTH 𐂧 𐂬 𐂞 Garment 𓋳 𐂞 fur / rags?  
 𐂨	LB160  
-𐂩	LB161  
-𐂪	LB162 GARMENT  
-𐂫	LB163 ARMOUR  
-𐂬	LB164  
+𐂩	LB161 •jar 𓆳 𓆵 garn? 𐀩 re 𐘙 𐘘 RU       𓆶 𓆴   
+𐂪	LB162 GARMENT pile? <<< <> 𐃂
+𐂫	LB163 ARMOUR <> 𐂪  
+𐂬	LB164 𐂧 𐂬 𐂞 
 𐂭	LB165  
-𐂮	LB166  
+𐂮 	LB166  
 𐂯	LB167  
-𐂰	LB168  
+𐂰	LB168  𔕬 tú • Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
+
 𐂱	LB169  
 𐂲	LB170  
 𐂳	LB171  
-𐂴	LB172  
+𐂴	LB172 <> 𐂜 
 𐂵	LB173 MONTH MOON LUNA  
 𐂶	LB174  
+
 𐂷	LB176 TREE  
 𐂸	LB177  
 𐂹	LB178  
 𐂺	LB179  
-𐂻	LB180  
+𐂻	LB180 cloth? 
 𐂼	LB181  
 𐂽	LB182  
 𐂾	LB183  
@@ -1002,10 +1018,10 @@ A proposal to include oracle bone script in Unicode is being prepared.[21] Codep
 𐄾	65854	𐄾	1013E	AEGEAN MEASURE SECOND SUBUNIT  
 𐄿	65855	𐄿	1013F	AEGEAN MEASURE THIRD SUBUNIT  
 
-# Gender 𓄿 𓅱 𓅮 𓅭 𓅬  
+# Gender 𓄿 𓅱 𓅮 𓅭 𓅬
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
-### Gender in Linear A/B 𐀠 𐀁 𐀴  
+### Gender in Linear A/B 𐀠 𐀁 𐀴
 
 𐙫 I 𐘇 A 𐘇 a neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
@@ -1017,7 +1033,7 @@ Linear-B
 𐂊	SAU  die Sau sod! sog gilt  
 𐂋	ESAU der Eber boar pig pork  
 
-# VIR 𓆑  
+# VIR 𓆑
 𐀞 pa' fēil 非 𐀸 vn 𐀺 > vir "male" person  
 𐘂 PA male පුරුෂ puruṣa පිරිමි pirimi (IE Sinhalese) ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
 
@@ -1045,7 +1061,7 @@ Collective / Kid forms might correspond to neuter
 
 𐁒 ⋍ 𐘏 same series in Linear B/A orthography  
 
-# Mixed orthography  
+# Mixed orthography
 The linear A form 𐘠 TI (⋍ 𐀴 ti) occurs in Linear B  
 𐀥 => 𐂆 ≠ 𐂇  
 𐁒 => 𐂈 ≠ 𐂉  

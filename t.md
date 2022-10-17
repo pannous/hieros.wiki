@@ -38,7 +38,7 @@ tits 𓏏𓏏[[𓂑]][[𓂒]]  𒋼𒂊𒋫𒀭 te-e-ta-an teats [[2]] Zitzen �
 T | S|Translation  
 -|-|-  
 TA	|	[[𒋫]]|[[taur]] [[thy]]  
-TAB	|	[[𒋰]]|double  
+TAB	|	[[𒋰]]|double  𒋰   𒁾
 TAG	|	[[𒋳]]| touch,attack  
 TIBIR	|	[[𒋳]]  
 TAḪ	|	[[𒈭]]  
