@@ -692,7 +692,7 @@ cyperus	*124
 𐂨	LB160  
 𐂩	LB161 •jar 𓆳 𓆵 garn? 𐀩 re 𐘙 𐘘 RU       𓆶 𓆴   
 𐂪	LB162 GARMENT pile? <<< <> 𐃂
-𐂫	LB163 ARMOUR <> 𐂪  
+𐂫	LB163 ARMOUR <> 𐂪  𐃃	LB191 HELMET  
 𐂬	LB164 𐂧 𐂬 𐂞 
 𐂭	LB165  
 𐂮 	LB166  

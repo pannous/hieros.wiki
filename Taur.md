@@ -4,6 +4,8 @@
 
 # Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]
 
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
+
 [[𒀫]] ZUR < Taur 𓃒 𒆳𒀫𒊑  KUR.ṣur-ri Tyre <> Stier
 
 Tier  𓂧 𓂋 𓄛 “Beast” ⇔ bos 𓃾  

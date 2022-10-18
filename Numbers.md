@@ -15,7 +15,7 @@ Proto-Cuneiform numbers / Elamite numbers not part of unicode yet
 𒁹 𐏓 𑁠 COPTIC EPACT NUMBER SIXTY  
 𒁹 𐏓 1,10,… Babylonian / Persian  
 
-see 𜑺 𜑻 𜑼 𜒀 𐏓  
+see 𜑺 𜑻 𜑼 𜒀 𐏓 Ⰻ "I" Ⰺ Ⰹ  
 
 the most surprising feature of the proto-cuneiform numerals is that  
 the same numerals can appear in different numerical systems with different values.  
@@ -603,3 +603,11 @@ thirty-four talents (and) twenty minas of reddish gold …
 𒷇  
 𒶣  
 𒷆  
+
+# Dents and notches
+Possibly all signs were connected to numbers, but some decidedly and more frequently:
+[[𓏏]] tell ≈ zähl
+[[𓎆]] dent ≈ ten ≠ dot
+[[𓆼]] kilo <> ☾↓𓏏 Keil(schrift) cuneiform
+[[𒊹]] šar 
+for all other notches see [[dent]]

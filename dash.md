@@ -7,6 +7,11 @@
 𒁹𒁹 ≈ 𐎕 ≈ 𒈫 ≈ 𜎄 Zain 10 ≈ 𒁹+𒀸 ≈ 十 shí ( shu+yi 丨一 )  
 𒍝 ća wie 𐎇 CETA [𒈫](𒅆) second 𐎕 Sade Zain 𐎑ZU 𐏂SSA  
 
+𒁹 dash belongs to a series of number (lacking from unicode)
+𒁹 dent :
+𒁹 ≈ 𓎆 ≈ 𒌋 10  graphically also other nicks, notches and scores
+𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10.  
+𒐞  GESHU 600 
 
 
 𒀹 ASH ZIDA TENU  

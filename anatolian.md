@@ -19,7 +19,7 @@ B	|𔑺	 bø|𔗬	be|𔓀	bé|𔓁 	bè |𔐃 	be₄|𔓱 •bh 𔓩 way 𔔻 Be
 K	|𔗧	 ka|𔐾	ká|𔗳 	ki|𔔓 	kī₄|𔗜 	ku |𔖂 COR 𔖫ǧ  
 L	|𔓊	 la|𔗲	lá|𔗽	la|𔔹 	li₁|𔗲 	liá|𔒗 lì 𔒖 LIₓ 𔕦 lta₄  
 M	|𔒅𔒄 ma|𔘅	má|𔗘𔖻	mi|𔑿	mu |𔖶 	mi |𔗷 𔗸 𐀖 mi 𔖮 MINUS 𔑾𔒁  
-N	|𔐤	 na|𔑝	ná|𔗐 	ni|𔓵 	ni₂|𔐽 	ni₃|𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
+N	|𔐤	 na|𔑝	ná| 𔗐 	ni|𔓵 	ni₂|𔐽 	ni₃|𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
 P	|𔕹	 pa|𔕯	pu|𔑈 	pi|𔑉 	pi |𔓐 	paⁿ|  
 Q	|𔕰	 qi|𔖪	cz|𔕱 	cu|𔘰 	quʳ|	   |  
 R	|𔖱𔖲	 ra|𔖭	er|𔗳 	ri|𔗑 	ru |𔑵 	rú | 𔑳𔑴  
@@ -233,7 +233,7 @@ _ ki2 ~ 𔕕𔕉𔘰𔘃  ~ 𐀬 ru 𐀶 tu <> 𔖩
 # N
 𔐤 na 𔐥 𔐣 •nach (after, post) ! nimm/nass? 𐠙 na ! 𔕑 <> 𔐥 gnost
 𔑝 na₂/nà <> 𔐽 ni₃/nì nieder 𔑟 𔑝𔑛 nà.ta₆ <> 𔑞𔑠𔑡𔑢
-𔗐 ᶜniᶜ nix Niesche  𔗋:𔖬 𔗎𔗏 𔗐 𔖶 𔖷 𓍿 con knee knick gon gn ñ -ing 
+𔗐 ᶜniᶜ nick notche nix Niesche  𔗋:𔖬 𔗎𔗏 𔗐 𔖶 𔖷 𓍿 con knee knick gon gn ñ -ing vs dent 𓎆
 𔓵 ni₂/ní 𔓴 𔓳 𔕐 𓈖 nau ⵐ ny@Tifinagh 𓈖 𓈐 𔓨 <>  𔑜 𐘂 PA path  nadzar 𓈖 𓍇 𓏌 𓁹 
 𔐽 ni₃/nì 𒉡 𒉌 NI / NU <> 𓂜 •nieder 𔐾 ká kartam 𓌨 ≠ 𔐣 𔐤 𔐥 nach 
 𔒴 nu 𐀛 ni  ≠ 𔒴 #chisel 𔕳 nation 𓄟 木 mù

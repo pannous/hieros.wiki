@@ -1,6 +1,6 @@
 C10 𓁦 Maat 𓁧 "justice" 𓋬 𓐒 Ma`at [[𓁦]] merito morality µWahrheit math [[measure]]  
 
-󴠭 󴠮 󴠯 󴠰 
+𓋬 𓐒 󴠭 󴠮 󴠯 󴠰 
 
 𓆄, 𓁦, 𓆄𓆄 𓏏 𓏤   ⲧⲏϩ true ⇔ mature 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 ?  
 
@@ -24,6 +24,10 @@ Ma as question particle
 ⲙⲏ      🇬🇷 interrog. do?, did?; whether < “really?” “verily?” :  
 ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]  
 mǎ ma 吗  
+
+# mathe mater ma.tru
+𓋬 ⲧⲏϩ true 󴠮 Ⱅ Tvrьdo  Tvrido Tverdo τ solid/hard/surely <> 𓂧 𓈖 𓋴 𓍖 𓊌 þungur дэнс dense
+
 
 # moral
 

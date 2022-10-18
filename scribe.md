@@ -1,4 +1,4 @@
-# [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph  
+# [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph
 
 𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz IE *sker- ‘cut’  
 
@@ -15,3 +15,5 @@
 
 𒄭𒀀𒌅 	ḫi-a-ṭu √critique ⇔ right 𒄭  
 𒄭𒀀𒌅 	check, to supervise, weigh (out)  
+
+Signs which were connected to scribal notches see [[dent]]s

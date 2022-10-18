@@ -1,6 +1,6 @@
 # Bad
 
-[[𒁁]] bad, badr /bař/  
+[[𒁁]] bad, badr /bař/ ⋍ 𒍗 ÚŠ ⋍ 𐎖 ‘Q’ 𒌀 ⋍ 𒅂 (Alternative forms) ≠ 𒑘 EŠE3 𒑙 EŠEMIN₅ 𒁇  
 
 𒅆𒅆 BAD₅.BAD₅ dibat > defeat
 

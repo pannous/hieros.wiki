@@ -2,6 +2,12 @@
 ≠  
 𒀭☿ 𒀭𒀝 Mercury [[Nabu]]  
 
+
+𒀭♂  मङ्गल maṅgala
+
+𒈮 MUG < munk 𓏠 𓈖 𓐍 𓍊 मङ्गल maṅgala 𓅓 𓆓 𓏏 𓆑 𓏏 𓍊  
+
+
 # Maahes ≈ Mars
 
 𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)  
