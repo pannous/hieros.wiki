@@ -28,6 +28,7 @@ Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > �
 
 𒂊 •bar > über over 𒂊𒇷 [[super]]
 
+𓋴 𓏏 𓊪 𓅱 𓍉 𓏛 𓏥 | the choicest | steepest? styper > super ?
 
 [[opposites]]  
 𓌨 •car زیر zir 𒃻𒊏	šára ≠ sûr < super  

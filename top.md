@@ -14,10 +14,12 @@
 
 𓍲 top in  𓍲 𓈖 𓏮 𓁸 𓏥 /tappānis/ 𒋰𒉺𒀀𒉌𒅖	 [[hair]] 𓍲 Tupet 头发 tóufa @ top 𓁶 @ Luwian  
 
-[[𓌥]] ظُفْر ẓufr Zopferl  < *ṯ̣upr- or *ṯ̣ipr- nail claw  𒌢 ṣuprum  
-
+𓍉 the choicest 𓋴 𓏏 𓊪 𓅱 𓍉 𓏛 𓏥 𒄑 top-stuff super stuper?
 
 𒁾 top education : ء د ب ʾ-d-b  
+
+[[𓌥]] ظُفْر ẓufr Zopferl  < *ṯ̣upr- or *ṯ̣ipr- nail claw  𒌢 ṣuprum  
+
 𓋴 𓃀 𓇼 | scolars | super duper ⇔ 𒁾𒉿  ṭup-pi 𒁾𒊬𒊒 tup-šar-ru  
 
 # top = good

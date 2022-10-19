@@ -1,3 +1,5 @@
+𒁵 MUN amen ≈ Erbamen "goodness, kindness" good deeds!
+
 𓇋[𓏠](𓏠)𓈖  
 1. Amen: ('so be it' etc)  
 2. Amun: Main god of the Egyptians  

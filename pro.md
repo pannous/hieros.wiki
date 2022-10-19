@@ -22,6 +22,9 @@ Excessive prefix in myriad similar forms and meanings:
 
 𐤐 piʾt "bend" pe 	𐤐 	pē 	mouth 	p [p] 	𓂋 	פף 	ܦ 	ف 	𐩰 	ፈ 	Ππ 	Pp 	Пп 𓂋 [[pro]]  
 
+𒉺𒉌    pa-ni upon prono front > פְּנֵי pnéi לִפְנֵי לפני al'pne 
+𒉺𒉌𒅀 paʳni-ia pron'yo "my front" "before me" <> πρόσοψη prósopsi
+
 
 PU  𒊒 𓂋 pà  
 RUᵇ 𒊒 𓂋 RUⁿ rund [[𓅱]] RU[[™]] rotaᵐ  

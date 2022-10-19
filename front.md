@@ -10,7 +10,8 @@
 
 𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed  
 
-𒉺𒉌𒅀 pa-ni-ia proan'yo "my front" "before me" > לפני al'pne פְּנֵי pnéi לִפְנֵי <> πρόσοψη prósopsi
+𒉺𒉌    pa-ni upon prono front > פְּנֵי pnéi לִפְנֵי לפני al'pne 
+𒉺𒉌𒅀 paʳni-ia pron'yo "my front" "before me" <> πρόσοψη prósopsi
 
 𒁍𒌅 	pu-tu “front”  
 𒁍𒌅 	forehead, brow ⇔ [[proto]]  

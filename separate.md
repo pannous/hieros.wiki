@@ -8,6 +8,8 @@
 [[𓈔]] σκέπαρνον sképarnon [[𓍇]]  
 [[𓇮]] sep… 𓋴 𓊪 𓇮 սեպ sep သပ် sap spie “wedge, spike” < separate  
 [[𓄏]] [[𓄋]] 𓈎 𓋴 𓌟  𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  
+[[𓍉]] 𓊪 𓏏 𓄹 𓏥 separate specialities
+
 
 𓋴 𓃀 𓏏 𓏮 𓈙 𓈅 𓏤 | enclosure | separate(ion) se'períbolos περίβολος  
 

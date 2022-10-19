@@ -5,6 +5,10 @@
 ⲥⲏⲟⲩⲧ make to sit, seat  
 
 𓃀 𓂓 𓏏 𓁑 ብእሲት    bəʾəsit Braut /  
+𓈞 𓋴 𓏏 𓁑  ብእሲት    bəʾəsit Braut /  
+
+ 𒀀𒅆𒁍𒋾 𒌷𒆰𒇷𒅎𒈨
+ a-ši-bu-ti
 
 𓈞 𓋴 𓀔 | sit |  
 𓈞 𓋴 𓏏 𓀔 | site | orthography in Allen  
