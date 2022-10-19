@@ -12,7 +12,6 @@ We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transl
 
 The following are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [Gardinger signs](Gardiner-signs). You can search and enter those signs with the online [Dictionary/Keyboard](http://hieros.pannous.com/)  
 
-
 |  [letter](abc.txt)  |gard|  [sign](Gardinger-signs) | comment |  
 |-----|--|--|-------|  
 a|[𓄿](𓄿)|Aar|[Air](Air) al'pha[𓃾](𓃾) earn=ea[gle](gul)  

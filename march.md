@@ -1,10 +1,10 @@
 [[𓈗]]  
-
 MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos ⇔ Meer?  
 
 𓅖 𓈙 𓂝 𓂻 | march | maschieren  
 
 𒈠𒋃 ma-lak march  
+𒌑𒈦𒋓 ú-maš-šir út-marchir "abandon"
 
 𓐝 󴬯 󴬰 󴬱 march  
 
@@ -34,6 +34,6 @@ marsh ⇔ march :
 
 
 
-# [[Moses]] Messiah Marschierer  
+# [[Moses]] Messiah Marschierer
 
 Some interpreters of the Quran took the word masīḥ to be derived not from the root m-s-ḥ, but rather from the root s-y-ḥ, meaning 'to travel', believing Jesus to have received this title because of his itinerant lifestyle.  

@@ -2,6 +2,7 @@
 
 [[Article]] [[𓇑]] na 那 أَنَّ ʾanna ⇔ [[∃]] 𓇋𓏲 ien إنّه ʔinno  
 
+[[𒈾]]   NA  
 [[𒉈]]   ne  𓈖𓄿 na this  
 [[𓇑]] [[nam]] nämlicher 那  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  

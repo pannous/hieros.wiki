@@ -6,6 +6,8 @@
 [[𒁲]] SILIM PIE *solh₂- “whole”  salvus “safe”  
 [[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜 ¬[[guerre]] secuream?  > salamt >  صَمْت ṣamt sanft 沉默 chénmò  
 [[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜  σιγή sigḗ®.[am](ma) Schweigerim ⇔ Sieger?  
+[[𒍪]] ṣúˡ in 𒍪𒌒 ṣú.ub save < salve <> salbe salam 𓋴 𓈖 𓃀 𓏜
+
 𓋴 𓎼 𓂋 𓎛 𓏜  secret שקט shéket سُكُوت sukūt سکوت sokut sükut@Turk ησυχία ἡσυχία [hē](h)sukhía 静けさ shizukesa 静寂 seijaku
 
 𒊩 SAL 𒊩𒎌 šal-meš salves save 𓋴 𓈖 𓃀 𓏜 salambus seelig (wegen leg) saalık sağlıq [[salam]]

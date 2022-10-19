@@ -1,6 +1,6 @@
-𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue 𒊕 SAĜ ⋍ [[𒅘]] [con](CON) 血 xuèn sangre ⇔ Soma [[𒁁]]𒈠 šum-ma  
+𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue ⲥⲛⲱϥ ⲥⲛⲟϥ  𒊕 SAĜ ⋍ [[𒅘]] [con](CON) 血 xuèn sangre ⇔ Soma [[𒁁]]𒈠 šum-ma  
 
-𓊃 𓈖 𓆑 𓅱 𓂐 san; sa-an @ Elamite senggi ʃə:kʃə 	@ Tungusic <> gan @ Turk
+𓊃 𓈖 𓆑 𓅱 𓂐 •sanñŋƞɲɳ san sa-an @ Elamite senggi ʃə:kʃə 	@ Tungusic <> gan @ Turk  •𜒚𜒉 •𜒚𜒇 ?
 
 𒄭𒈨𒁕 (ḫe-me-da /ḫemeda/) pink, purple ⇔ adam  
 𒄭𒄭 ḪE.ḪE **blood**  

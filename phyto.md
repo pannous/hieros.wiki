@@ -54,8 +54,8 @@ Definative reanalysis between
 
 [[𓆸]] flower phylo [[phyto]] bio … component not silent!  
 
-
-
+# 𒇥 phyto ≈ vita
+𓋹 𓈖 𓐍 •naqphit > 𒍣𒋾 napis-ti na𓇑[[phyto]] <> quick
 
 
 

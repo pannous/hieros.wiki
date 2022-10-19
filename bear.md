@@ -1,4 +1,4 @@
-# bear ⇔ [ⲃⲁⲣⲟⲥ](heavy)  
+# bear ⇔ [ⲃⲁⲣⲟⲥ](heavy)
 
 𒊊 PIRIĜ [[𒊍]] ursa  
 
@@ -58,7 +58,7 @@ Akkadian: 𒊍 (asu)
 Armenian: արջ (hy) (arǰ) ⋍ Arian=Lion ƒ <  
 Ladin: lors  ⇔ URS / LUX (>>>)  
 
-# Bär ⇔  
+# Bär ⇔
 бёрю (börü) пӱӱр (püür) = wolf  
 भेड़िया (hi) bheṛiyā = wolf  
 борз borz = wolf  
@@ -67,7 +67,7 @@ valgh
 wolgh  
 wolf  
 
-# µbär => mar…  
+# µbär => mar…
 𒈥𒄖 	mar-gu •marka ме́чка méčka мышъэ məŝă мафа мядзве́дзь амшә умӄа umqa  
 𒈥𒄖 	mar-gu µ.ἄρκος µ.árkos 𒄯𒁖𒂵𒀸 µḫartakkaš µ.ἄρκτος  
 𒈥𒄖 	mar-gu ຫມີ mī gấu  

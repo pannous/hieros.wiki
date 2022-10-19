@@ -1,4 +1,4 @@
-# curve ⇔ [[circle]] [[kur]][[beith]]  
+# curve ⇔ [[circle]] [[kur]][[beith]]
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
