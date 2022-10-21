@@ -1,4 +1,4 @@
-[[𒂗]] ⋍ 𒉺𒋼𒋛𒃻 Patesi ≈ [[puzur]] > [[𒂗]] Baal  
+[[𒂗]] ⋍ 𒉺𒋼𒋛𒃻 Patesi ≈ [[puzur]] > pa'ria > [[𒂗]] Baal  
 
 𒁁𒇻 	be-lu < Baal < Ba'al < bassileo [[𓆤]]  
 𒁁𒇻 	come to an end, lord, proprietor, to be extinguished  

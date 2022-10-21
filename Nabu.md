@@ -31,6 +31,8 @@ nephew ⇔ 𒆪𒁺𒌨𒊑𒋀 kudurri "Erbsohn" ?
 𜎂𜎯 Napi Nabu Neptune association through double water  
 𜎂𜎯 ⇔ 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) | Nun ≈ Nahhunteᵒ ⇔ Nornen  
 
+𓏌 𓏌 𓏌 𓇯 𓀭 Neptune 𓋞 ≙ Poseidon 𓊪 𓏏 𓇯 𓀭 [[water]] gods [[3]] * 3 = [[9]]
+
 𓊪 𓏏 𓇯 𓀭  sky [[father]] 𓇋 𓏏 𓆑 𓀀  
 𜑾𜑟𜐲 𜎂𜎳𜐾𜒇𜑟 Patek Nahhunte •Napᶥrunte?  𒀭𒀝 ≈ [[𓋞]] ≈ 𓇯  
 n  

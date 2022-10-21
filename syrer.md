@@ -1,9 +1,10 @@
 𓋴 𓂋 𓃱 giraffe gira™ [[great]] [[groß]] երկար	jɛɾkɑɾ გრძელი	ɡrd͡zɛli ǧira šira
-
 𓋴 𓍿 𓄿 𓋴 𓏲 | stretched | ≈
 
 SIR [[𒁍]] | stretched, long | 
 ṣir [[𒈲]] great 𒈲𒋾 ṣirti exalted  
+
+[[𒌋𒌋]] [[sir]] [[zar]] 𒌋𒌋𒎌 ṣarani "kings"
 
 𓋴 𓇋 𓎛 𓃶 < 𒃻𒄣𒋾 šá-qu-ti šáquti "high"
 

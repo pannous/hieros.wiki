@@ -27,6 +27,7 @@ See [𓈗](𓈗) for egyptian variants
 𓇋 𓂝 𓈗 wash   1. vasea 2. vta  
 𓅱 𓂧 𓎛  | pour out, pour off | water  
 
+𓏌 𓏌 𓏌 𓇯 𓀭 Nun [[9]] 𓈖 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god" ≈
 𓊪 𓏏 𓇯 𓀭 ‘Ptah’, Petrus ⇔ [[water]] [[weather]] Dio Piter, God Father, Saint Peter  
 𓊪 𓅮 𓊃 𓏋 | water pot|POᵗZa > Wasser Fass phoze / vase ⇔ poti² flask  
 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 | primaeval god| PROTHEUS phoδeru.teye ⋍ Petrus weather water.theï  

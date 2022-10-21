@@ -8,7 +8,9 @@ Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc)
 
 [[Akkadian]] [[Greek]] [[Coptic]] [[Gothic]] alphabets show similar traces of [[silent]] components.  
 
-We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.  
+We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.
+
+𓄿 𓂝 𓃀 𓍿 𓏏 𓂧 𓇋 𓇋 𓎼 𓉔 𓇋 𓆳 𓎡 𓐍 𓏯 𓅓 𓈖 𓏲 𓊪 𓏘 𓂋 𓍯 𓋴 𓏏 𓅱 𓅳 𓏴 𓏭 𓊃
 
 The following are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [Gardinger signs](Gardiner-signs). You can search and enter those signs with the online [Dictionary/Keyboard](http://hieros.pannous.com/)  
 

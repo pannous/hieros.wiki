@@ -16,7 +16,7 @@
 
 [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] [[𓇘]] 󳿺 󳿻 󳿼 󳿽 󳿾 󳿿 󴀀 󴀁 󴀂 󴀃 󴀄 󴀅 󴀆 󴀇 󴀈 󴀉 󴀊 󴀋 󴀌  
 
-𓇑 𐀭 sa 𒎗 𒐼 = 𒃻 šá 𒀸𒐼 ≈ 𒋩 𒉻 šar Ašur [[Ashur]] 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
+𓇑 𐀭 sa 𒎗 𒐼 = 𒃻 šá 𒀸𒐼 ≈ 𒋩 𒉻 šar Ašur 𒀭𒊹 Aššur [[Ashur]] 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK
 
 ŠA | sign | meaning  
 --|------|---------  

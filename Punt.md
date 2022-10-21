@@ -1,4 +1,6 @@
-𓊪 𓃹 𓈖 𓏏  Punt > [[Phoenix]]
+
+𓊪 𓃹 𓈖 𓏏  •Paraneptun [[𓋞]] ≈ Paradies  ( 𓃹 𓈖 𓃀 = ארנב Arneb אַרְנָב arnáv )
+𓊪 𓃹 𓈖 𓏏  Punt > [[Phoenix]] ^^ fantasy wonderland
 1) Pbunnyt Punt [𓊝](𓊝) shâphoina ال سفينة  
 2) Phasant [𓅡](𓅡) ?  
 3) [[Phoenix]] [𓅣](𓅣) [𓋹](𓋹) [𓋁](𓋁) ?  

@@ -1,7 +1,8 @@
-☿  
+☿ her.máš 𒈧 Hermes
 
-𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 … 𓌝 ⇔ Mercury  
+𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 … [[𓌝]] ma.rukub ⇔ Mercury  
 
+𓃭 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 󳈑 ≈ 𒇽𒊩𒁉𒋙𒌦 "messenger" ( 𒁉 ⋍ 𒑙 𓃀𓃀 Boten )
 
 𒀭♀  
 ≠  

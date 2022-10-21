@@ -32,8 +32,12 @@ Estonian: paha
 𓊨 𓏏 𓉐 𓌟 𓈖 𓏥 | evil-case | stadt-thonder  
 
 𒈝𒉌 lumni evil  ⇔ 𒅆𒉡  (sic)  
+𒈝 
 𒇷𒄷𒄭𒌓 le-mut-tú  evil
 𒇷𒄷𒄭𒋾 lemutti (𒂊𒄫 opus) evil-doer  
+𒅆𒌨𒁴 ḪUL-tim #limut
+𒅆𒌨𒋾 ḪUL-ti #limut-ti
+𒀀𒆳 𒅆𒌨𒁴 amat limutti «mortal motives» "evil plans ¬[[maat]]
 
 𒀉𒅆𒌨   a2-hulu "malice"  
 𒀉𒄾𒅅  a2-hul-ĝal2 𒀉𒄷𒌌𒅅 a2-hu-ul-ĝal2  "mistreatment"  

@@ -1,5 +1,7 @@
 Georbis  Γη  Γῆ Gêᵒⁿ orbis  
 
+𒊹 ŠAR₂ ǦEOR Geo® kiššatum (“totality, world”) 
+
 ♁ gaia⋍geo⋍gu古gǔ⋍ge⋍ki⋍'earthu ⏚ ⼟  
 
 [[𓎤]] 𓃀 𓃀 𓈅 𓏥||earth|𓎤-b-br-𓈅 Corbis  Жер Cer [Kur](kur)beith q'habit  Sh-b-bn-𓈅  

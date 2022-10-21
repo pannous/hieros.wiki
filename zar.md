@@ -1,5 +1,7 @@
 [[𒊭]] [𓇓](𓇓)  [[sultan]] < shartan > shar zar Sargon [[𒈗]]𒁺 [[hero]] [[Xerxes]]  
 
+𒌋𒌋𒎌 ṣarani => [[moon]]
+
 [[Vesir]] < [[Puzur]] [[π]][[zar]]
 
 𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"

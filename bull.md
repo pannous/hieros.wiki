@@ -16,6 +16,8 @@ see [[alpha]] [[cow]] [[taur]]
 𒁍 bu  bull in 𒀠𒁍  
 𒀠𒁍 	al-pu 	bull, ox [[𓃓]]   ( 𒀠 al ☑ )  
 
+𒁍 púʳˡ => parler = blöken @ barack
+
 Complete reduction in alphabets  
 
 [[𓄋]] U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  
@@ -47,3 +49,4 @@ Complete reduction in alphabets
 
 βυρσοδέψης bursodépsēs Färber / Gerber!  
 
+𒈧𒀲 MÁŠ.ANŠE •Manše 𓏠 𓈖 𓃒 [[Menge]] 𓋹 ⇔ 𓄟 livestock ! #būlu 𓃶 billy ≠ [[bull]]

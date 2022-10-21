@@ -26,14 +26,14 @@ Z15X1
 
 
 AEGEAN :  
-𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏  1…9  
+𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏     1…9  
 𐄐 𐄑 𐄒 𐄓 𐄔 𐄕 𐄖 𐄗 𐄘  10…90  
-𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡  100…900  
+𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡    100…900  
 𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  1000…9000  
 𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000  
 
 
-𓏠 𓈖 [[Menge]]  𒈨𒉌 mì-ni "number"  
+𓏠 𓈖 [[Menge]]  𒈨𒉌 mì-ni "number" [[reverse]]
 
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 primaeval (god) | Protheus 1 [[proto]] protho 𓇋 փետուր pʿetur be[reshid](𒅗) בראשית first [[𓇯]]𓀭  
 
@@ -256,7 +256,11 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 8 hast.emen  acht.iemen @PERS  
 8 kahdeksan 2-10  yhdeksän = 1-10  vs seitsemän साथ𓊃 = 7 + 1? ≠ 𓋴𓏠𓈖 8  
 8 восьмой ⋍ bosmony ϣⲙⲟⲩⲛ vs 9 𓊪𓋴𓆓 :  
-9 #psD(w) 𓊪𓋴𓆓 Poseidon? ψ coptic ⲮⲒⲤ fish = 𓈖 naun <=> neun … a strech, but *postulated* in [paper](http://www.academia.edu/16403755/Phoenician_origins_of_numerals)  
+9 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god"
+9 Neptune <> Nebo.theon [[𓋞]] 7+2
+9 Neptune (neb'zehn "next-[[ten]]" →10 )  ≈ ninεᵗʸ ( epsilon ) ≈
+9 Poseidonon? [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓)[[𓏲]] #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
+9 #psD(w) 𓊪𓋴𓆓𓏲 Poseidon? ψ coptic ⲮⲒⲤ fish = 𓈖 naun <=> neun … a strech, but *postulated* in [paper](http://www.academia.edu/16403755/Phoenician_origins_of_numerals)  
 9 #psD(w) 𓊪𓋴𓆓 phthiδ phthis𓆑snake ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra sHindra  𓊽𐤎  
 9 kadesh=neu/neun: 𓇷𓏏𓀭𓏥 Ennead (9 gods) 𓇷𓈖 new moon  
 9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu 9 Ennead(9-Gods greekƒ!) ⇔ pvasser: duan 2x5 𓇽 = 10 ? 𓇷 Anubis? ⇔  
@@ -611,3 +615,23 @@ Possibly all signs were connected to numbers, but some decidedly and more freque
 [[𓆼]] kilo <> ☾↓𓏏 Keil(schrift) cuneiform
 [[𒊹]] šar 
 for all other notches see [[dent]]
+
+# rigs and knots
+[[𓌗]] rig rechnen mit knoten
+[[𓂋]] Reuse creel
+[[𓏲]] weir 
+[[𓃀]] [[bind]]  
+[[𓍿]] cord record
+[[𓊃]] zone count 
+[[𓐍]] korb 𓇥
+[[𓋴]] sum
+[[𓉔]]
+[[𓏴]]
+
+[[𓌗]] rig rechnen mit knoten
+𓐎 𓏛 | count, reckon |
+𓂋 𓐍 𓏜 𓅓 | know of |
+𓂋 𓐍 𓏛 𓀀 | wise man | rek'mer > 𐎈𐎋𐎎 ḥkm
+𓂋 𓐍 𓏜 𓅓 | •wise | •rakam > חָכָם ḥāḵām חַכִּים ḥakkīm حَكِيم ḥakīm  > Persian خاخام xâxâm Turk haham
+
+𓄿 𓅓 𓅱 𓅳 𓇋 feathers 

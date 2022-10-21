@@ -4,22 +4,31 @@ C10 𓁦 Maat 𓁧 "justice" 𓋬 𓐒 Ma`at [[𓁦]] merito morality µWahrheit
 
 𓆄, 𓁦, 𓆄𓆄 𓏏 𓏤   ⲧⲏϩ true ⇔ mature 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 ?  
 
+# mat "good" @Celtic !
+
 𓁧 Ma'at 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 judgement  
 𓁦 Ma'at 𓌴 𓐙 𓂝 𓏏 𓏯 𓏜     truth ⇔ 𓅓 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 truly …  
+𓁧 Ma'at Justice 𓋬 Truth [[Order]] Harmony opposed [[𓁣]] [[Chaos]], lies, [[evil]] and violence "[Isfet](bad)" **  
 
-mat "good" @Celtic !  
+# Murats moral merits
+𓁧 Ma'at mꜣꜥt /ˈmuʀʕat/ Wahrheit, morals …  
 
+𓌴 𓐙 𓂝 𓏛 | good | mirë@Albanian ⇔ moral merits maat  
+
+Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during the New Kingdom of Egypt, having lost the feminine ending t.  
+
+# ja měi! 美
+ⲙⲏⲓ ⲙⲉⲓ    to love <> [[amore]]
+ⲙⲏⲓ ⲙⲉⲓ    f. truth, justice; trueperson
+ⲙⲏⲓ    adj. truthful, righteous; real,genuine
+
+# ma.right
 [[𒍠]]  imittu ܝܡܝܢܐ yammīnâ የመን yaman Yemen 𓇋 𓏠 𓈖𓏏𓈉 ( right side west )  
 
-Ma'at mꜣꜥt /ˈmuʀʕat/ Wahrheit, morals …  
+# ma.true mature
+𓆄, 𓁦, 𓆄𓆄 𓏏 𓏤   ⲧⲏϩ true ⇔ mature 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 ?  
 
-Ma'at 𓁧 Justice 𓋬 Truth [[Order]] Harmony opposed [[𓁣]] [[Chaos]], lies, [[evil]] and violence "[Isfet](bad)" **  
-
-ⲙⲉ / ⲙⲉⲉ  "truth, justice"  
-ⲙⲏⲓ , ⲙⲉⲓ       f. truth, justice; true person  
-ⲙⲏⲓ      adj. truthful, righteous; real,genuine  
-
-
+# mne?
 Ma as question particle  
 ⲙⲏ      🇬🇷 interrog. do?, did?; whether < “really?” “verily?” :  
 ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]  
@@ -29,16 +38,14 @@ mǎ ma 吗
 𓋬 ⲧⲏϩ true 󴠮 Ⱅ Tvrьdo  Tvrido Tverdo τ solid/hard/surely <> 𓂧 𓈖 𓋴 𓍖 𓊌 þungur дэнс dense
 
 
-# moral
+# MAL MORTAL 1/𓋬
+𒀀𒆳 𒅆𒌨𒁴 amat limutti «mortal motives» "evil plans" ¬maat
 
-Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during the New Kingdom of Egypt, having lost the feminine ending t.  
-
-𓌴 𓐙 𓂝 𓏛 | good | mirë@Albanian ⇔ moral merits maat  
-
-ⲙⲏⲓ •ה•mony Harmony  
+# MATH
 
 [[𒈦]]𒈦 mašmaššu (magician) ⇔ [[math]] 𓋬 mathematics [[magic]] [[charm]]  
 
+𓌴 𓐙 𓂝 𓏛 | good | mirë@Albanian ⇔ moral merits maat  
 𓌴 𓐙 𓂝 𓏏 𓏯 𓏜 | truth | ⇔ good  
 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 | (adv.) truth, right-doing, righteousness, justice, rightness, orderly management |  
 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 | (dual) judgement | maat > measure  
@@ -59,6 +66,8 @@ Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during th
 # la'math
 𒆷𒈠𒁺   la-ma-du למד lamád learmed la'math  
 𒆷𒈠𒁺   to learn  
+
+ⲙⲏⲓ •ה•mony Harmony  
 
 وَاقِع wāqiʿ Wachen Wahrheit (reality)  
 
