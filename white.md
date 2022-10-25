@@ -9,6 +9,9 @@ bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ⋍  وَتِد watid “stake, peg, r
 𐩠 hell 𐩺 white  
 𐤅 waw how?  
 
+𒌓 UTU UD húd hot white *h₂eydʰ- “burn; fire” 
+𒌓 UTU ≈ été = summer ≈ Šamaš  
+
 𓄿 𓏏 𓀜 | blanch | √[[white]] ⇔  
 𓄿 𓊃 𓐎 | bald | weiß(lich) > أَصْلَع ʾaṣlaʿ  
 

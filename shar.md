@@ -1,8 +1,18 @@
-[[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > [[sultan]]  
+[[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > [[sultan]] <> [[sir]] [[syrer]] [[Ashur]]
 
 𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"  
 
 𓇑 𓇓 𓇔 𒎗 𒐼 𒃻 𒀸𒐼 𒋩 𒉻 šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
+
+[[𒊭]] [𓇓](𓇓)  [[sultan]] < shartan > shar zar Sargon [[𒈗]]𒁺 [[hero]] [[Xerxes]]  
+
+𒌋𒌋𒎌 ṣarani => [[moon]]
+
+[[Vesir]] < [[Puzur]] [[π]][[zar]]
+
+𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"
+
+𒊭 𓇓 [[shar]]/[[zar]] in 𒅤𒊭 Puzur 
 
 𓇓 𓏏 𓈖 sultan < šartan :  
 𓇓 𓏏 	ⲟⲩⲣⲟ  sharos    ♂  
@@ -12,6 +22,14 @@
 𓇓 𓏏 𓈖 ⋍ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 𒋢𒄒;𒋢𒌦𒄊;𒋢𒌦𒆠𒅕;𒋢𒌦𒆠𒅁;𒋢𒌦𒆠𒄒  
 𓇓 𓏏 𓈖 ⋍ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 sunki; zunki; su-kip; su-un-gìr; su-un-ki-ir; su-un-ki-ip; su-un-ki-kip	 king congir  
 𓇳 sun-king RA-Moses …  
+
+[[𓀻]] chair 🪑 •sher 𒊭 ša  
+
+# ˢouro [[Horus]] Saurus
+ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen (ⲟ=𐤏) ⇔ Zar [[syrer]]  
+
+# 𓅭𓇳
+𒇽𒋗𒌓𒊕 | ˢEunuch | ⲥⲓⲟⲩⲣ siour סָרִיס sarís 𒌓 / ☼ / 𓅭𓇳 sir zar !? (  𒋗𒌓 cheiro/sū́ra/सूर ) 
 
 𒂗 𒂗𒂗 EN EN.EN lord of lords, king of kings  
 
@@ -45,3 +63,13 @@ SAR [[𒊬]]|[[shar]] 👑 [[𓈙]]𓏤𓈉 garden [[𓋓]]
 𒄊 𒀴 [Shakkanakku](https://en.wikipedia.org/wiki/Shakkanakku)  
 
 šarru = Malku (king) in Kassite => [[malik]]  
+
+𒊬[[𒊑]] šar-ri [[shar]]:king ([[𒋗]][[𒉡]] šu-nu [[sein]]/their )  
+𒊬[[𒊏]][[𒊍]] šar-ra-as ⇔ цари́ца caríca cȁrica (queen)  ⇔ [kor](kar)al Karl Carol  
+
+𒍢𒊒 ṣi-ru [[sir]] [[syrer]] < •superu exalted =  
+[[𒋩]]𒁍 su-puʳ supreme  𒋩𒁁  
+𒋗𒁍𒌑 šu-puʳ-ú supreme, resplendent  
+𒋢𒁍𒊑 su-pu-ri super… (increase)  
+𒍢[[𒋥]] ṣi-rat < superaty exalted  
+𒊬𒋥 šarrat •Zaressa Zarin ⇔ [sartan](sultan)  

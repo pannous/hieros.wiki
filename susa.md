@@ -1,5 +1,7 @@
 Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible  
 
+𒌷𒋗𒃻𒀭 URU.šu-šá-an Susaⁿ
+
 𒈹𒂞𒆠 Susa  
 𒀭𒈹𒂞 Susanna (Goddess) ⇔ Isis ?  
 

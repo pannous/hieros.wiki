@@ -41,7 +41,7 @@ GABA	|	𒃮| Grab
 GAD,GADA	|	𒃰| coat √cut  
 GAG	|	𒆕| dig?  
 GAL	|	𒃲| megalo great  
-GAL2	|	𒅅| گلو galo gueule 𓂋𓏤 door  
+GAL2	|	𒅅 | گلو galo gueule 𓂋𓏤 door  
 GAL4	|	𒊩| girl  
 GAL5	|	𒋼| TEĜ  
 GALA	|	𒍑𒆪|  

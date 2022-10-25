@@ -190,3 +190,5 @@ dawn > δwn > sun ?
 岁	 suì	suns	year/years old/age (a measure word)	岁 山夕 shān xī  
 
 sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹!  
+
+𓋴 𓅓 𓋴 𓅱 𓀀 | elder, eldest| Samsonior > [[senior]]

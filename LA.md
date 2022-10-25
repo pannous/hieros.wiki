@@ -1,4 +1,4 @@
-𒆷 LA  
+𒆷 LA ¬ 𒌌 ul nul 𓂜 
 
 [[𒆷]] LA  
 𒋃 LAG  

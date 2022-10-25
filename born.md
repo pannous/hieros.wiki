@@ -4,6 +4,10 @@ Born > ben bin : son daughter siblings
 
 [[𒀫]] būru < borjú (calf 𐎓𐎂𐎍 ʿgl[ᵇ](bu) ) born = son, “descendant”  
 
+𒁀𒉌𒂊 ba-né-e bien "noble-born" (𒌉𒎌)
+
+𒆕 #bani "ben, bearer" [[born]] [[bau]] build, create, creator, engender
+
 
 [[bau]] 𓀨 :
 

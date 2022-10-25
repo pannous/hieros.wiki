@@ -67,6 +67,12 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𒌍]] sin  
 
 
+𒁶 𒋾𒁍𒌓  𒉅𒄭𒀀  
+GIM ti-bu-ut BURU₅.ḪI.A  
+kīma triboot praying (mantis)
+like a swarm of locusts
+
+
 [[comme]]  
 [[KUM]] 𒈪𒅍𒆪𒌝 mi-íl-ku-um mit-ihr-com (with her)  𒉺𒊏𒀝𒅗𒄠 para.kom together  
 [[KUM]]  𒆪𒌝 salam alai**kum** khém יכֶם < with [you](pronouns) !  

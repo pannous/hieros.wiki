@@ -9,6 +9,7 @@
 𒀀𒋃 ʷa-lak walk "advance"  
 𒀀𒇷𒋻 ʷa-li-kut walked [[march]]  
 𒅋𒇷𒅗 il-li-ka ʷillika "went"  
+𒅋𒌨𒄠𒈠 il-lik-am-ma wailkame walk/come/came
 𒀠𒋡𒀀 ʷal-qa-a walked "took"  
 𒀠𒋡𒀀 ʰal-qa-a hulk, leach "take"  
 𒈠𒋃 ma-lak [[walk]] vs  

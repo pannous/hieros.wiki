@@ -9,6 +9,8 @@ da-/ta- (to take) [IE *dó- (to give, to take, to exchange), CA *da- (to give)] 
 𒁺𒉌𒄴;𒁺𒉌𒄩;𒁺𒈾𒀸;𒁺𒈾𒋡;𒇷;𒇷𒄴;𒇷𒅅 duna-; duni-; du-ni-h; du-ni-ha; du-na-áš; du-na-qa don	"give"  
 𒁺𒈠;𒁺𒈠𒅖 take 	duma; du-ma; du-ma-iš	⇔ don @ Elamite  
 
+# donations
+𒁺𒌦 𒄣 DU-UN-KU Dank "favour"
 
 [[𓂜]] [[𓈖]]  
 

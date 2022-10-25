@@ -70,3 +70,11 @@ residue => rest
 
 
 to sit	бадын (badyn)		bottom  
+
+
+𒀀𒅆𒁍𒋾 a-ši-bu-ti reside √seat sit
+āšib 𒀀𒅆𒅁,𒀀𒈨
+āšibat 𒀀𒅆𒁁
+āšibū 𒀀𒅆𒁍
+āšibūt 𒀀𒅆𒁍𒌓,𒀀𒈨𒌓
+āšibūti 𒀀𒅆𒁍𒋾 

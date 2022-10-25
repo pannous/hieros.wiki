@@ -1,6 +1,7 @@
 see [[susa]] Todo: restore from git!?!?  
 
 [[Elamite]]  
+𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú
 
 # ʰElam
 Elamite 𒄬𒆷𒁶𒋾 ḫalla-tam₆-ti /haltamti/  

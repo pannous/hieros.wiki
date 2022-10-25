@@ -1,9 +1,12 @@
-# Ashur Assur ⇔ [[Shar]]
+# Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar
 
 𒀭 ≈ 𒐀𒁹 
 𒀭 𒊹 ≈ 𒐀𒁹𒎗 Aššur
 𒀭𒊹 ≈ 𒐀𒐼 Aššur <>  𒃻 šá 𒀸𒐼 ≈ 𒋩 𒉻 šar Ašur 𒀭𒊹 Aštar 𓇼 [[Ishtar]]
 𒀭𒊹 ≈ 𒀸𒋩 Assur  
+
+𒁹 dašer 10 ᵈašur עֲסַר ʿăsar עַסְרָא ʿasrā 
+𒁹 dasher 10 ᵈassur ዐሥር ʿäśśər  <> 𒀭𒁹 ᵈ[[Ashur]]
 
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
 Assyria Syria  

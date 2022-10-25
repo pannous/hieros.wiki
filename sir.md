@@ -19,6 +19,9 @@
 
 𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]] [[gero]]nt  
 
+# 𓅭𓇳
+𒇽𒋗𒌓𒊕 | ˢEunuch | ⲥⲓⲟⲩⲣ siour סָרִיס sarís 𒌓 / ☼ / 𓅭𓇳 sir zar !? (  𒋗𒌓 cheiro/sū́ra/सूर ) 
+
 # sir syrer
 𓋴 𓇋 𓎛 𓃶 < 𒃻𒄣𒋾 šá-qu-ti šáquti "high"
 𓋴 𓇋 𓎛 𓃶 | exalted | 𒍢𒊏𒀀𒋾 ṣi-ra-a-ti 

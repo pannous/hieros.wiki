@@ -1,5 +1,7 @@
 𓌴 𓁹 𓄿 𓄿  [[mir]] mvoyer  
 
+[[𒅆]] IGI / 𒅆 ŠI 
+
 siya-; ziya-; si-ya-nu-un; si-ya-h; si-ya-áš-na; zí-ya @ Elamite  
 
 [𓏖](𓏖) [[𓏗]]  𐍃𐌰𐌹𐍈𐌰 sehen < segen/sagen 𒅆𒂟 SIG sigma sema sign ++  

@@ -2,7 +2,7 @@
 [[𓏌]] urn / nur [[𒈾]] NA <> Nagar
 [[𒌷]] URU  < [[𒆳]] Kur < Cer[[3]] < Ter [[𓇾]]  
 [[𒌨]] UR  
-𒌫 UR2 [[UR]] : basic  basis  base  roots  limbs  cover  
+𒌫 UR2 [[UR]]™ root base basic basis limbs cover  
 𒌫 ÚR [[river]] [[rhein]] RU [[𒊒]]  
 𒌳	UR2×U2 + BI  
 𒌬	UR2×A + ḪA  

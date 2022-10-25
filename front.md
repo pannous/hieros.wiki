@@ -26,6 +26,9 @@
 𔑏 #SUPER above 𔑐
 𔐣 #POST /appa/ʳ after appaᶜ back 𔐣 ~ 𔐤 na 𔐥 na𔖫 𔐣 /nach/  𒂕-an a-ap-pa-an behind
 
+# in Front < im Vor…
+𓅓 𓄂 𓏤 mahir 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  <> [[mayor]]
+
 # grund gvront gefront
 𓐍 𓈖 𓏏 | (preposition) in front of, among, from, out of | kan-i@Urartu [[care]]-ante  
 𓐍 𓆑 𓏏 | (prep.) in front of, in accordance with, as well as, corresponding to | grvnt / gr.ƒnt  

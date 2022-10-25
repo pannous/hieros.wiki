@@ -5,6 +5,11 @@ See [𓈗](𓈗) for egyptian variants
 𒈨 ME maim marine “water” in  
 𒄯𒈝𒆳 𒈨   ḫur-ḫum-mat.me  water -foam [[𒄯]]  
 
+𓈞 ≈ 𒅁 •BR ( old reading ) > 𒅁 ʰIB <> 𓎛 𓃀 𓃀 𓈅 𓈗 hybro hydro hygro
+𓈞 = 𒁓 burᵒⁿ in 𒁓𒌅   bur-tu “cistern, well”  𒁓𒋢  pur-su “bowl” <> 
+
+[[pot]] 𜎯 𔕷 𔕹 𐃢 𓎺 𓎻 𓐐 𓊸 𓈞 𓈟 Braut
+
 [[𒀀]]𒀀𒋻 µwater 𓈗  
 𒀀𒇉  ÍD •iter 𓇋 𓏏 𓂋 𓈘 water (sic)  
 𒀀 𒅎 ᵕa.tu15 •water "wash, bathe"  

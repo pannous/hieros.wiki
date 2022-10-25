@@ -85,3 +85,7 @@ bread
 1. 𒁁𒁕𒀀𒄿 páddāi 파다 pada => part <> Spaten 
 2. ᶴattu < 𓆷 𓄿 𓂧 𓂡  < 𓄞 𓂧 𓀜  < ขุด khùt cut  
 3. đào တူး tu   conflicting variants resolved with ø
+
+𓋹𓈖𓐍 naᵞpištú 𒈾𒄫𒌓 na𓇑vista  [[peculiar]]
+
+𓈎 unpeculiar 𓋴𓃀𓏘 šepíqa 𓃀 in sport shoe 𓋴 𓂝 𓈎 𓂻 [[send]]

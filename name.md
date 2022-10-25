@@ -1,4 +1,18 @@
+𒃻𒉆𒈠 šá-nam-ma someone se[[name]]
+
+∑   sumero = numero
+[[sambet]] = numbered
+
+𒄿𒉆𒁍𒌋 i-nam-bu-u "name, call"
+
+𒄿𒉆𒁍𒌋 𒍣𒄫𒋙  
+i-nam-bu-u zi-kir-šú  
+a'number δecree šú
+nominate him! 
+
+
 [[𒉆]][[𒈬]]  [[NAM]][[MU]] name ⇔ [[mot]]  
+
 𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  
 𓂋 [[𓈖]] [[𓍷]] 'Reimen' Ruhm renommiert renominated name reknown ≠ renounce  
 𓂋 𓈖 [[ⲣ]]ⲁⲛ (ran) (Sahidic, Bohairic Coptic) ⇔ reign  
@@ -10,16 +24,22 @@
 𓂋 𓈖  rememnon ⇔ remember  
 𓂋 𓈖 •garon gərbi 
 
-
 𓂋 𓈖  ism (latin os + mn ) *šim- Proto-Afroasiatic *sim- "name" [[semit]]  
 
 
-# name ⇔ year
+# reign <> name ⇔ year
 𓂋 𓈖 𓊪 ⲣⲟⲙⲡⲓ 𓆵 𓆶 ⇔ 𒈬 MU months, name, year, [[season]] 𒊑 demotic  rnpt  
 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔 renew  
 𓆵 𓆶, 𓇋 𓆵 𓇳 , 𓏏 𓂋 𓇋 𓆵 𓇳, 𓈖 𓂋 𓇋 𓆵 𓇳, 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔, 𓆶, 𓆳 regnal year ⲗⲁⲙⲡⲓ  
 
 (𓃀𓍢)𓂋𓈖𓀁 => pronoun ᴾron. ⲣⲁⲛ  [[ⲣ]]  
+
+
+𒈬𒊬 𒌑   𒅆𒋛𒀀   𒈬𒅀  
+MU.SAR-ú  ši-ṭir  MU-ia  
+im-scrúve šcriṭir namu'ia 
+an inscribed object bearing my name 𓇑
+
 
 𒆷𒀀𒈠𒀭  'lāman' name  
 𒆷𒀀𒈠𒀭  'llāma' be called se llamo!  

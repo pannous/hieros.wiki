@@ -18,6 +18,8 @@
 𓈖 𐦊 NAIR = ニ二NiÉr (2+2=4) 冖丶宀mian  Nil Raise  
 𓇸 neu new nián 年 년 NYEARN  
 
+𒈬𒀭𒈾  MU.AN.NA "Moon" "year" 
+𒈬𒀭𒈾  MU.AN.NA 𓆳 anno "year" <> 𒀭 John 𓆵
 
 round 	𒅕𒉿	irpi; ir-pi  
 

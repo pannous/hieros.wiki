@@ -17,3 +17,20 @@
 𒄭𒀀𒌅 	check, to supervise, weigh (out)  
 
 Signs which were connected to scribal notches see [[dent]]s
+
+
+𒈬𒊬𒌑   𒅆𒋛𒀀   𒈬𒅀  
+MU.SAR-ú  ši-ṭir  MU-ia  
+im-scrúve šcriṭir namu'ia 
+an inscribed object bearing my name 𓇑
+
+𒈬𒊬𒂊  𒅆𒋛𒀀   𒈬𒋙   
+MU.SAR-e ši-ṭir  MU-šú 
+em-scarve scritir nomu-šú. 
+an inscribed object bearing his name
+
+𒈬𒃻𒊑𒂊   𒀭𒉌𒂊 𒆳𒊒 
+mu-šá-re-e an-né-e šaṭ-ru 
+em.screive année šaṭru
+recorded on this inscribed object
+

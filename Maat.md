@@ -1,6 +1,6 @@
 C10 𓁦 Maat 𓁧 "justice" 𓋬 𓐒 Ma`at [[𓁦]] merito morality µWahrheit math [[measure]]  
 
-𓋬 𓐒 󴠭 󴠮 󴠯 󴠰 
+𓁦 𓋬 𓐒 󴠭 󴠮 󴠯 󴠰 
 
 𓆄, 𓁦, 𓆄𓆄 𓏏 𓏤   ⲧⲏϩ true ⇔ mature 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 ?  
 
@@ -284,3 +284,9 @@ In recent years, a list of 42 Positive Ideals was compiled by a group of prieste
 41- I advance through my own abilities  
 42- I embrace the All  
 
+𒅗𒀀𒀀𒈠𒈾𒀀𒋾 ka-a-a-ma-na-a-ti genau.manner.ty 𓁦 𓋬 𓐒 "accurate"
+𓁦 𓋬 𓐒 | accurate |  مَضْبُوط maḍbūṭ 
+𓁦 𓋬 𓐒 | accurate | cermat
+𓁦 𓋬 𓐒 | accurate | natančen
+𓁦 𓋬 𓐒 | accurate | täsmällinen
+𓁦 𓋬 𓐒 | accurate | 精密な せいみつな, seimitsu na <> 密度 mìdù

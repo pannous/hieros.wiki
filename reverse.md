@@ -100,7 +100,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?  
+# RE prefix indicating reading direction vs [[µ]] ?
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
@@ -186,3 +186,7 @@ cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))
 𒄠𒉡 am-nu number manû COUNT  
 
 𒉅𒄭𒀀 BURU₅.ḪI.A locusts (plural,locative?) #erbû [[reverse]]  
+
+𒆷 𒈨𒉌 la mì-ni numberless i.e. countless unmengen 
+
+𒀭𒌫 ᶞan-ʰur2  "horizon"  

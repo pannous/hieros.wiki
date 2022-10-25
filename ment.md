@@ -2,6 +2,7 @@
 [[𓁷]] Mensch ⇔ منشان menšēn “because” ⇔ ment  
 [[𓄣]]𓏤 mind ⇔ heart  
 [[𓅡]] | stork, soul | 𒀀𒊩𒄷 amun{bird}  amiamoko ( 𒄷 KU ʔak )  
+[[𒎌]] -ment in 𒉌𒎌 ointment
 
 𓄣 𓏤 -ment adjective suffix  
 𓄣𓏤 -ment -𐌼𐌿𐌽𐌹 ⇔ •[umni](https://en.wiktionary.org/wiki/-%F0%90%8C%BC%F0%90%8C%BF%F0%90%8C%BD%F0%90%8C%B9#Gothic) -𐌿𐌱𐌽𐌹 -ubni lieben ♡ 𓄣 -ung  

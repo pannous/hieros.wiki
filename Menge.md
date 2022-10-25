@@ -4,6 +4,12 @@
 
 𐄸 •[[Menge]] ≠ [[total]]
 
+𒈨𒉌 mì-ni Menge [[numbers]]
+
+𒆷 𒈨𒉌  𒇽𒂟𒎌 𒄑𒉼  
+la mì-ni LÚ.ERIM.MEŠ GIŠ.PAN  
+countless archers
+
 ⲙⲁⲗⲗⲟⲛ more… ⇔ ameliorate  
 mostly M+N Mengen:  
 

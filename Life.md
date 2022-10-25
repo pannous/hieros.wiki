@@ -2,6 +2,8 @@
 
 [𓋹](𓋹)𐀼𐦞☥♀早单單
 
+𓋹𓈖𓐍 naᵞpištú 𒈾𒄫𒌓 na𓇑vista  [[peculiar]]
+
 𒍣𒁴 ZI-tì zootì “life” / [[seed]]
 
 կյանք kjankʰ >

@@ -6,3 +6,7 @@
 𓋴 𓂝 𓈎 𓂻 | send | •saq > šiq schicke skicka causative of geschēn “to happen" 𓆣 +++?  
 𓋴 𓂝 𓈎 𓂻 | send | s.hand.tar 𐍃𐌰𐌽𐌳𐌾𐌰𐌽 şandin göndərmək ສົ່ງ song 送 sàng сун sun s.a.tar ܫܕܪ šaddar +++?  
 𓋴 𓂝 𓈎 𓂻 | send | ղրկել s'łrkel > 𐎍𐎛𐎋 lỉk  
+
+
+𒌑𒊺𒉈 ú-še-bil super-bringen "send"
+𒌑𒊺𒉈 ú-se-NE  send [[do]]

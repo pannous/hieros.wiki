@@ -22,8 +22,17 @@
 𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 ?  
 
 
+𒈬𒀭𒈾  MU.AN.NA Moon "year" 
+𒈬𒀭𒈾  MU.AN.NA [[ma]]anno "year" <> 𒀭 John 𓆵.anno 𓆳.anno
+
+𓇋 𓂝 𓎛 | moon | <> Jahr
+
+[[𒌋𒌋]] [[ambi]]valent ☾☾ buean bulan buran binary бега bega φεγγάρι phẽgarι
+𒁹𒌝𒌋𒌋𒀠𒁕𒀀𒊺  ᵐum-man-al-da-a-še Ummanaldašu = Ḫumban-ḫaltaš II  •ʰum-ban-al-da-a-še!
+
 𓇋 𓂝 𓎛 | moon | pjꜥḥ buran bulan bu.lune  
 𓇋 𓂝 𓎛 | moon | pjꜥḥ bura {night}[[fire]] 𒈾𒀊𒅕 na-ap-ir; 𒈾𒎕 na-pir  
+𓇋 𓂝 𓎛 | moon | pjꜥḥ bura <> φεγγάρι phẽgarι бега bega <> φέγγος phéngos “moonlight” <> shine
 𓇋 𓂝 𓎛 | moon | jꜥḥ יָרֵחַ yaréakh !  
 𓇋 𓂝 𓎛 | moon | VArH 𒁇𒄷 	war-ḫu[[ma]] 	the moon ⇔  
 

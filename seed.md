@@ -11,6 +11,8 @@ semen ⇔ wheat 𒅆𒌋𒌋 ši-man šiman "wheat"
 
 𓇑 𓇓 𐤑 ṣad plant sadek 	𐤑 	ṣādē 	hunt/papyrus 	ṣ [sˤ] 		צץ 	ܨ 	ص, ض 	𐩮 	ጸ, ጰ, ፀ 	(Ϻϻ) 	— 	Цц, Чч, Џџ  
 
+𓇑 𓇓 NA 𒆰 NUMUN member “seed” offspring <> [[numbers]]
+
 𒍣𒁴 ZI-tì zootì “life” •seed
 𒍣𒊒 	ze-ruᵗ  Sart™ seed(s) бурдук туораах  
 𒍣𒊒 	ze-ruᵐ  serum seed(s)  

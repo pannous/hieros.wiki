@@ -1,5 +1,7 @@
 # Elamite
 
+𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú
+
 see [[Elam]] [[Susa]] 𜎒𜑰𜎂 Sušina @ Iran  
 see Medes  
 

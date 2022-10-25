@@ -2,6 +2,10 @@
 
 𓏞 𓏟  
 
+𒊬𒌑 sarú™ inscribe
+𒅆𒋛𒀀 ši-ṭir •šcriṭir inscribed
+𒊭𒋫𒊒 	šaʳ-ṭa-ru scriter "write"
+
 # scrit scribe script
 𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  ⇔ script  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt  
@@ -72,3 +76,20 @@ Sanskrit संस्कृत sáṃskṛta- sáṃ:[[sym]] zusammen kṛta �
 𓌨 𓂋 𓏏 𓏛 𓏥  | possessions, belongings, share, portion, requirements, duty, skill | Geräte > Güter [[good]]s  
 
 𓆓 𓎛 𓅱 𓏏 𓏮 𓀭 | Thoth | •Scrwty God of script , wisdom …  
+
+
+𒈬𒊬𒌑   𒅆𒋛𒀀   𒈬𒅀  
+MU.SAR-ú  ši-ṭir  MU-ia  
+im-scrúve šcriṭir namu'ia 
+an inscribed object bearing my name 𓇑
+
+𒈬𒊬𒂊  𒅆𒋛𒀀   𒈬𒋙   
+MU.SAR-e ši-ṭir  MU-šú 
+em-scarve scritir nomu-šú. 
+an inscribed object bearing his name
+
+𒈬𒃻𒊑𒂊   𒀭𒉌𒂊 𒆳𒊒 
+mu-šá-re-e an-né-e šaṭ-ru 
+em.screive année šaṭru
+recorded on this inscribed object
+

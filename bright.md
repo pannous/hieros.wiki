@@ -42,3 +42,10 @@ BARGI   𒌐
 𓃧 #wpj [[wolf]] 
 𓃨 #wpj-wꜣwt 𓌈𓃧 white wolf <> *wĺ̥kʷos lykos 
 
+𒉆𒊑 nam-ri ار nawru "bright" like ray 𓇳 !
+namri 𒉆𒊑
+namrū 𒉆𒊒
+namru 𒉆𒊒
+namruma 𒉆𒊒𒈠
+namrūti 𒉆𒊒𒋾,𒉆𒊒𒌑𒋾
+namrūtu 𒉆𒊒𒋾 

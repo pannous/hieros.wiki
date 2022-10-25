@@ -1,5 +1,7 @@
 [[𓏇]] milk lick leche like galac gleich equal egal  
 
+𒆠𒈠  𒅀𒀀𒋾𒈠  ki-ma ia-a-ti-ma "comme juste-moi" just like me
+
 -gleich  
 -like  
 -lich  

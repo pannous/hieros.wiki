@@ -19,6 +19,12 @@ Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽
 
 [[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿  
 
+# man <> many <> Menge
+
+𒆷 𒈨𒉌  𒇽𒂟𒎌 𒄑𒉼  
+la mì-ni LÚ.ERIM.MEŠ GIŠ.PAN  
+countless archers
+
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who”  
 𓅓 𓂟 , 𓅓 𓂝 ምን  min ምንት mənt “what”  
 

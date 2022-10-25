@@ -1,5 +1,7 @@
 NUMBERS  
 
+𒆰 NUMUN member <> [[numbers]]
+
 10⁰ = 𐄇 ≈ 𓏤  
 10¹ = 𐄐 ≈ 𓏏  
 10² = 𐄙 ≈ 𓏲  
