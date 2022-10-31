@@ -2,6 +2,8 @@
 
 # 𓁷 [[Top]]® > Cop [[Super]] guber govern Duper Hyper über over up ob
 
+𒋗𒌓 su-par "over the top" super
+
 [Kur](kur) G-B-R > C-P-R Super roots  
 
 šarri, šarra (above, up) sûr < super 1400BC OR [[alpha]] orthograpyh intact!  

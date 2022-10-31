@@ -20,6 +20,11 @@
 
 𒈬𒀭𒈾  MU.AN.NA "Moon" "year" 
 𒈬𒀭𒈾  MU.AN.NA 𓆳 anno "year" <> 𒀭 John 𓆵
+𒈬𒀭𒈾  Monat ≈ Sonat 𓆴 𓆳 "year" #sanat.anno 𒊺  #sanna (George Smith Assurbanipal p.331)
+<>
+𒆳𒋾 yearly #santi 3
+
+𓆳 ☼ ☉ ☀
 
 round 	𒅕𒉿	irpi; ir-pi  
 

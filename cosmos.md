@@ -5,6 +5,7 @@
 
 𒊹 ŠAR₂ ǦEOR [[Geo]]® ♁ kiššatum (“totality, world”) 
 𒊹 🌍 🌎 🌏 ᴳERDE earth [[ε]] Ε≠E! <> [[𓊖]]
+𒆕 𒋡𒊑 qaqari ǦEOR 𒋡𒊑𒆕 •ᴳERDE
 
 In the Egyptian [cosmos](kish) and geography,  
 duality [𓈋](𓈋)[𓈇](𓈇)[𓅒](𓅒)  

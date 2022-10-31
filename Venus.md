@@ -1,10 +1,12 @@
-♀ Venus  
+♀ Venus @ [[planets]]
 
 𖧂	POON @Bamum  
 
 𓋹 𓈖 𓐍 ⲱⲛϧ Phoenike [[Venus]] ⲱ  
 
 𓃀 𓈖 𓅣 Venus ≈ Phoenike [[phoenix]] ⚲  
+
+𓃀 𓈖 𓅣 •bimen > 𐏓𒐊 #imnu yemen [[right]] [[west]] vs [[east]]
 
 𒀭𐏓𒐊 Phoenitian ≈ 𐏓𒐊 Phüniᶠten 5+10 Fünfzehn 𓎆𓏾 fifteen vijftien 𓋹 Panj.dah …
 
@@ -27,8 +29,18 @@ Venus binary double star ( morning and evening star )
 [[𓋹]] [𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ [[sank]]™ < •zwank < •çphnk [[ⲱ]]  
 
 # 𒀭𒌋𒐊 Ishtar 𓇼 Isis ᵛInanna
-𒀭𒌋𒐊 ᵈ15 fünfteen ≈ Venus ᵛInanna  
+𒀭𒌋𒐊 ᵈ15 fünfteenᵘˢ ≈ Venus ᵛInanna  
 𒀭𒌋𒐊 ᵈ15 Ishtar 𓇼 star ⇔ Astra [[Ashur]]  
+
+# •Ispar < Ἕσπερος Hésperos "West Star"
+
+Hesperus & Phosphorus 
+𓋴 𓃀 𓄿 𓇼 𓇳
+
+https://en.wikipedia.org/wiki/Hesperus   West Star
+https://en.wikipedia.org/wiki/Phosphorus East Star "Astraios"
+
+Hesperus > Vesper "evening"
 
 # Phoenus  male in the morning  
 # Phoenite female in the evening  
@@ -117,3 +129,10 @@ After the Old Babylonian period, Dilbat replaced Ninsi’anna as a name for Venu
 
 [[𓃹]]  
 Unut (Wenet or Wenut) - A protective goddess worshipped at Hermopolis and known as "The Swift One". She was depicted as a woman with a rabbit's head or a serpent with a rabbit's head and is often referred to as "the rabbit goddess". She was associated with the god Wenenu, depicted as a man with a rabbit's head, who was an aspect of Osiris or sometimes Ra. She is known primarily from amulets showing her image.  
+
+Aphrodite @ Africa ( Hesperus south of Atlas )
+Hesperides = Nymphs = Atlantides
+
+伯 bó boss <> ᵇhuáng 皇 ≈ fēng 蜂 [𓆤](𓆤) 𓆥 king / queen bees 
+
+皖 wǎn    bright; bright star •[[Venus]] Anhui

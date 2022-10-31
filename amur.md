@@ -18,6 +18,8 @@ Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר má'ger möger ⇔ [[
 𓌸 Hacke ma.hacken [mögen](moye) 𓌸 מעדר má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. ♡  
 𓌸 ⋍ 𓌻 ⋍ 𒈥 ⋍ 𒉿𒊒  pi-ru > pilu “plough” ⇔ philie 𓌸𓂋 polygamous (gram [[𓂋]])  
 
+𓌸𓂋 𒈪𒄫 mi-gir favour(ite)
+
 Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://camo.githubusercontent.com/316fe59307f5c2ff98338e8d2170276bc02385583f86001b9371b2cf761edc68/687474703a2f2f7777772e656779707470726976617465746f757267756964652e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30352f416e6369656e742d456779707469616e2d6172742d7468652d4c696279616e2d70616c65747465322e706e67)  
 
 1. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 ה phil plow plough плуг plug phallus < פרי > fruit [𓂸](𓂸)[𓂺](𓂺)[𓂹](𓂹) vs  
@@ -116,3 +118,8 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 # philie ⇔
 𒂊𒀳𒉡 	e-pin-nu  
 𒂊𒀳𒉡 	(seed) plough  
+
+
+𒈪𒄫  𒀭𒎌 𒃲𒎌
+mi-gir DINGIR.MEŠ GAL.MEŠ
+favourite of the great gods

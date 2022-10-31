@@ -19,3 +19,8 @@ unagga (musen) = garibu, 'raven'
 
 𒂊𒆗𒌑𒅆 	e-reb šam-ši  
 𒂊𒆗𒌑𒅆 	sunset  
+
+
+𓅨 𓅩  𓅪 𓅫  
+𒄖 guʳ gáʳ ⇔ groß [[great]] large long  
+𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl ( kala = [[black]] [[colors]] 𒄴 ≈ [[𓐍]] ) <> Kolk-[[Rabe]]

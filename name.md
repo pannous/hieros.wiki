@@ -10,6 +10,7 @@ i-nam-bu-u zi-kir-šú
 a'number δecree šú
 nominate him! 
 
+𒆰 NUMUN member “seed” offspring <> [[name]] [[numbers]]
 
 [[𒉆]][[𒈬]]  [[NAM]][[MU]] name ⇔ [[mot]]  
 

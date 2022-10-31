@@ -3,7 +3,8 @@
 
 Beautiful Interlingual  
 https://communio-templorum.github.io/cuneiform-text-corpus/#!/etcsl/1.2.1  
-
+http://psd.museum.upenn.edu/nepsd-frame.html vocab
+http://oracc.museum.upenn.edu/rinap/rinap5/Q003705/ texts
 https://app.kurnugia.com/  
 
 It is important to note that different languages made different use of the sumerian icono-semantic-syllabic system. The best modern comparison would be Chinese Characters with their wide dialectical variations within china and use in different languages such as Japanese and Korean.  
@@ -37,7 +38,7 @@ because of the multiple languages spoken in the reason of Sumer and Babylon ther
 On the other hand even complicated words such as Gilgamesh are sometimes corobated by historical records:  
 Aelian (second century CE) gave a narrative about a certain Babylonian king Γιλγαμος, which may derive from Berossus or some other Hellenistic source, with the baby Gilgamesh being saved from death by an eagle snatching him from a fall off the city wall.  Matthew Goff's "Gilgamesh the Giant: The Qumran Book of Giants' Appropriation of Gilgamesh Motifs" in DSD, 2009 has a thorough discussion of this topic.  The name גלגמיס appears in the Book of Giants (4Q530 II 2, 4Q531 Frag. 17 12) in the Enochic corpus, alongside other named characters linked to the Gilgamesh cycle.  
 
-### Prose and poetry  
+### Prose and poetry
 The literature of the classical period may be divided into three classes, historical, commercial and religious. Documents of the third type are extremely rare in this period. If the Sumerians composed hynms, liturgies, epics and mythologies before 2500 B.C. none have survived.  
 
 The semantic reading is often easier but sometimes also the phonetic one is cohesive and makes sense.  
@@ -54,7 +55,7 @@ Notably in [[Sumerian]] the micro etymology of compound characters reads [right 
 
 #Sumerian Grammar  
 
-## Genitive  
+## Genitive
 
 -GE 𒄀 𒆤 𒈪 𒀺 𒀹 (rectus)  
 -KA 𒅗 𒆍  (obliquus)  
@@ -86,12 +87,12 @@ gud-dingir-rí-ne-ge,' the oxen of the gods'
 umun kur-kur-ra-ge nigin-u, 'Oh lord of the lands repent'  
 mulu azag-zu-ge-ne, 'their lord of wisdom (lives not)'  
 
-### possessive  
+### possessive
 
 dam lugal.ge  
 Dame des Regentens  
 
-### oblique genitive  
+### oblique genitive
 ka (qua,que,com) has not only the force of uniting two nouns in the genitive relation but the various adverbial notions attacbed to the status obliquus are also expressed by it, the case ending a being transferred to the particle ka.  
 
 dúg d.ningirsu-ka  
@@ -101,7 +102,7 @@ by the command of Ningirsu
 kar nibru-(ki)-ka  
 at the quay of Nippur  [[𒃸]] [[𒋼𒀀]]?  
 
-### dual  
+### dual
 Suffix -esses aš-aš easily confounded with the sign HAL2.  
 [[𒐀]] DIDLI [[dual]] Tüttel denoting Ablaut:  1 Gans  => 2 Gänse  
 (both [[being]])  
@@ -114,7 +115,7 @@ as-me ás-ás=samsati, 'sun disks ".
 
 The Semitic scribes indicate the dual by [[𒈫]] [[min]], the ordinary word for [[two]] but this method does not appear to be Sumerian. su-min:'two hands'; igi-min:'two eyes'  
 
-### plural  
+### plural
 
 usually by suffix -ni.ni -ne (straße => Straßen) or -me  
 
@@ -135,7 +136,7 @@ Persons and objects after numerals have no inflection for number.
 600 lu·[[nim]]-(ki) = '600 [[Elam]]ites'.  
 5 [gar](𒃻) = 5 biscuits (gare Kuchen 𒅥 cake®) اغروم aḡrum 𒃻 akalu  
 
-### doubling  
+### doubling
 The primitive method of indicating the plural seems to have been the cumberous process of doubling the word.  
 Few traces of this ancient phenomenon remain.  
 
@@ -148,10 +149,10 @@ umun kur-kür-ra, 'lord of lands',
 dumu-dumu-ne, 'children  
 
 
-## Determinatives  
+## Determinatives
 Egyptian [[Determinants]] are similar to Sumerian [[determinatives]]  
 
-## Suffixes  
+## Suffixes
 Sumerian Grammatical suffixes  
 
 ud- at the time (temporal ante)  
@@ -326,14 +327,14 @@ DLU2-KU-ra / en-sha3-kush2-an-na / en ki-en-gi / lugal kalam-ma / dumu e2-li-li-
 
 "For LukuRa (unknown god): Enshakushanna, lord of Sumer and king of [[all]] the land, son of Elilina, built the temple for Him."  
 
-## conditional  
+## conditional
 
 [[conditional]] u [[𒌋]] [[𒌑]] [[𒅇]] [[if]] whether verily < part > [[or]] [[when]] [[may]]  
 [[conditional]] [[gen]] 𒉓 / gan / [[𒃶]]/[[𒃷]]? 𒂷 ga 𒂵 **given** [[if]] g[[when]]  
 [[conditional]] den dé.en [[𒉈]] sei [[sein]] [[denn]]  
 [[conditional]] den ⇔ [[𒌋]] 10  
 
-# Fully phonetic spellings:  
+# Fully phonetic spellings:
 𒀭𒁕𒅅 an-da-ĝal2  "exalted" #elû šaqû  
 𒀭𒋫𒅅  an-ta-ĝal2  "exalted"  
 
@@ -352,7 +353,7 @@ When a sign has multiple phonetic values, as is unfortunately(?) so frequent in 
 
 The 𒌅 abstract noun suffix is sometimes silent, sometimes vocalized as [[ty]] [[tum]] [[tion]] ...  
 
-# UGN = UD.GAL.NUN only during the ED III  
+# UGN = UD.GAL.NUN only during the ED III
 Fara Orthogrophie  
 In the Sumerian cryptography known as UD.GAL.NUN the sign KU substitutes UR 𒌨 for [[DOG]] (Krebernik 1998: 300)  
 KU für UR kommt jedoch auch außerhalb der UGN-Orthogrophie vor, so daß sich die Grenzen zwischen Normal- und UGN nicht ganz scharf ziehen lassen. Doubtful: "Die UGN-Schreibweise ist eine Kryptographie und repräsentiert keine dialektale Variante des Sumerischen."  

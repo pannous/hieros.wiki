@@ -179,3 +179,7 @@ PISCES ψάρι Fishar	♓
 
 𒉿𒀀𒋻   /watar/ PIE *wódr̥ “water” @ Hittite  
 𒉿𒀀𒅈𒊭        /wārsa/ water, Wasser @ Luwian  
+
+
+𒀀𒋰𒄫 a-tap-piš et'happis canal-like
+𒀀𒋰𒄫 a-tap-piš waterphˡiš

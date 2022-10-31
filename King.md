@@ -87,6 +87,7 @@ emergent =>
 
 𓇡 [[𓇗]] | barley | •šamīr > Emmer 𓇣  
 
+[𓆤](𓆤) 𓆥  Queen Bees
 basileús βασιλεύς ⋍ 𐤡𐤠𐤯𐤯𐤬𐤳 battos बादशाह bādśāh पादशाह pādśāh boss Potenza Perser 𒁍 púʳ :  
 𒁍𒌍𒉡 	businnu būṣīnā "Königskerze" VerBascum  
 [[𓈞]]𓏏 princess  

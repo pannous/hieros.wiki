@@ -21,6 +21,7 @@ All being the essence of
 [𓏲](𓏲)  ⻙ wéi Faden web 🕸 pu 蹼  
 [𓏲](𓏲)  围 wei wheel < wehr 危 ⻙ 卫 囗  
 [𓏲](𓏲)  尾 wei wedel weTail 包 wuschel < Büschel 把 bǎ  
+[𓏲](𓏲)  wéi < 百	bǎi 100	hundred 百 ≈ 一 [[白]] yī baí	 Wende: 60-120 days?
 巴 bā 包 bao vs 巳[㔾](㔾)sì/seal/jie 阝  
 把 bǎ bar/bunch/bind/bush/büschel  
 

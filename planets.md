@@ -1,5 +1,7 @@
 [𓇼](𓇼)  
 
+Αστρα Πλανητα Astra Planêta ≈ Stellae Errantae
+
 𒀯 Stars and 𒀭𒋾 [[planets]] = cows and sheep  
 In the religious text Nanna-Suen Hymn, cows are an allusion to the stars in the night sky.  
 
@@ -213,3 +215,17 @@ In cuneiform writing, the Sumerian and Akkadian names of the Moongod, Nanna/Sin,
 
 The most common Akkadian names of the five planets, Šiḫṭu (Mercury), Dilbat (Venus), Ṣalbatānu (Mars), White Star (Jupiter), and Kayyāmānu (Saturn), are attested first in 1800–1000 bce.  
 
+# 𒀭𒌋𒐊 Ishtar 𓇼 Isis ᵛInanna
+𒀭𒌋𒐊 ᵈ15 fünfteenᵘˢ ≈ Venus ᵛInanna  
+𒀭𒌋𒐊 ᵈ15 Ishtar 𓇼 star ⇔ Astra [[Ashur]]  
+
+Aphrodite @ Africa ( Hesperii south of Atlas )
+Hesperides = Nymphs = Atlantides
+
+𓋴 𓃀 𓄿 𓇼 𓇳
+Hesperus & Phosphorus 
+
+https://en.wikipedia.org/wiki/Hesperus   West Star
+https://en.wikipedia.org/wiki/Phosphorus East Star "Astraios"
+
+Hesperus > Vesper "evening"

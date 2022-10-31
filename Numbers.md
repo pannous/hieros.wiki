@@ -637,3 +637,12 @@ for all other notches see [[dent]]
 𓂋 𓐍 𓏜 𓅓 | •wise | •rakam > חָכָם ḥāḵām חַכִּים ḥakkīm حَكِيم ḥakīm  > Persian خاخام xâxâm Turk haham
 
 𓄿 𓅓 𓅱 𓅳 𓇋 feathers 
+
+𒆰 NUMUN member “seed” offspring <> [[name]] [[numbers]]
+
+𒄿𒉆𒁍𒌋 i-nam-bu-u "name, call"
+
+𒄿𒉆𒁍𒌋 𒍣𒄫𒋙  
+i-nam-bu-u zi-kir-šú  
+a'number δecree šú
+nominate him! 

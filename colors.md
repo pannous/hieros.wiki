@@ -1,3 +1,5 @@
+[[𒄴]] ≈ [[𓐍]] in 𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl <> kala [[black]] color <> chroma
+
 https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian  
 
 Herodotus on Ecbatana(currently overbuilt by modern Hamadân)  

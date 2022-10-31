@@ -13,12 +13,18 @@ Excessive prefix in myriad similar forms and meanings:
 𓃀 [[bu]]rat ⲣⲁⲧ ⲫⲁⲧ [[ⲣ]] p/ro  
 
 # pronto
-𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed  
+𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed
+
+𒂍 BIT better 𒂍𒊒𒋾 bit-ru-ti [[proto]] "prime" (quality)
 
 𒁍𒌅 	pu-tu “front”  
 𒁍𒌅 	forehead, brow ⇔ [[proto]]  
 
-𒉺𒉡 	pa-nu first  
+𒉺𒉡 	pa-nu first •pran •pron •prān
+
+𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > fret > food
+𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]] verb!
+
 
 [[𒁇]][[𒈬]]  ⋍ 𓉐 𓂋 𓏏 𓇳 ( Mišil Šatti, [first](proto) [[season]] ⇔ [[proto]] )  
 

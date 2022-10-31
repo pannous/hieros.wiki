@@ -16,6 +16,8 @@ One of the biggest [[inventions]] of urbanization!
 𓊡 风帆 fēngfān
 𓏃 𓈖 𓏏 𓊝 | sail upstream, travel southward | <> [[wind]] [[front]]
 
+舶 bó boat 白舟 baí.zhoū white sail "vessel" 𓊡𓇅 	𓊠 𓎵
+
 # plane [[phoenix]] fur? 𓇋𓆃
 𓊡 风帆 fēngfān <> Phoenix 凤 feng <> 凡 *buŋ “wind” Proto-Sino-Tibetan
 𓊡 plachta 

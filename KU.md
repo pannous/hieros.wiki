@@ -1,7 +1,7 @@
 ŠAR 𒊬 < •[[SCAR]] (in) scribe  सब्ज़ sabz  
 ḪI | [[𒄭]] | ≠ [[𒆸]]  
 
-[[𒆪]] KU/[[Kur]]  
+[[𒆪]] KU/[[KUR]] [[𒆬]] 
 [[𒄩]] KU cod 魚 GU YU ⻥  
 
 [[Sumerian]] (𒅴𒂠 EME.G̃IR15 "native tongue")  

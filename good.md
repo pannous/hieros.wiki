@@ -147,3 +147,6 @@ gaudium “quiet, inner joy” g¬audium ?
 𒁕𒈠𒄣 	to be(come) good  
 
 𒉿𒀀𒋗𒍑			/wāsus/ good ⇔ besser best @ Iran  
+
+
+𒃻𒀭𒄖𒋾𒅀 šá-an-gu-ti-ia "priestly deeds"
