@@ -9,7 +9,7 @@ Excessive prefix in myriad similar forms and meanings:
 
 ρρρ pϱσ pros ⋍ plus + [[ρ]]  
 
-𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro erst 𐘎 ZO super  
+𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro first 	erst առաջին araxēn  𐘎 ZO super  
 
 [[𓏤]] 1st [[𒀸]] [[aš]]  vs [[𓌡]] [𓌠](𓌠) (har)poone > one [[𓌠]] bone [𓄹](𓄹) vs 𓌟 [𓇑](𓇑)[[𓇓]][[𓇔]]  
 [[𓏤]] erst < first < bereshid בראשית > proto  

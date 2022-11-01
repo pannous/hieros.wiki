@@ -123,3 +123,7 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𒈪𒄫  𒀭𒎌 𒃲𒎌
 mi-gir DINGIR.MEŠ GAL.MEŠ
 favourite of the great gods
+
+# α <> agápē
+ἀγάπη agápē > ага́п aháp > la'heb love
+It also connects with an Egyptian word for "plow/hoe" similar to german Hebel 𓉔 𓄿 𓃀 𓍁 𓂻 

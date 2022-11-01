@@ -2,7 +2,7 @@
 
 hier hiero < gero ⋍ grey gray  
 
-𓎡 𓎛 𓎡 𓎛 [[𓀗]] | old | ghiero : gero γέρων Greis  
+𓎡 𓎛 𓎡 𓎛 [[𓀗]] | old | ghiero : gero γέρων Greis хераб χerab <> [[great]] of age
 𓎡 𓎛 𓎡 𓎛 [[𓀗]] | old | gero 𒋡𒊏 qa-ra kara @ Elamite  
 𓎡 𓎛 𓎡 𓎛 [[𓀘]] | become old | GERO [[duplication]] ⇔ gebrechlich Krücke  
 
@@ -20,4 +20,15 @@ hier hiero < gero ⋍ grey gray
 𓎡 𓆑 𓄿 𓄖 | KLPA < кире kire > geri [[gero]]  
 𓎡 𓆑 𓄿 𓄖 | KLPA < кире kire > geri [[gero]] ⇔ Klapper Greis  
 
-𓍯𓏏𓈐 [[part]]  
+# gero <> year
+יעריק yerik "old"
+
+# galore <> gero
+𒋀𒎌𒅀   𒃲𒎌 
+ŠEŠ.MEŠ-ia GAL.MEŠ
+my elder brothers 
+哥 古老 gē gǔlǎo
+
+
+# [[pro]] [[pre]] paleo <> [[pale]] <> [[old]]
+𓍯𓏏𓈐 [[part]] पुराना purānā παλαιός palaiós  பழைய paḻaiya [[peculiar]] 古い ふるい furui פֿאַרלעגן farlegn

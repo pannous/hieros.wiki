@@ -8,6 +8,8 @@
 -𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
 -𜎗 suffix -X like Asterix≈/Asterich/!  
 
+# ego < enkwo
+𒀀𒈾𒆪 a-na-ku
 
 [[𓁹]] me=ego/eye/I  
 [[𓁹]] -oj Albanian verb suffix  

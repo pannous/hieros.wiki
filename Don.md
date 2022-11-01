@@ -14,6 +14,11 @@ da-/ta- (to take) [IE *dó- (to give, to take, to exchange), CA *da- (to give)] 
 
 [[𓂜]] [[𓈖]]  
 
+# Don [[𓈖]]
+𒆗 ≈ 𒄑𒀀 Gishamu ≈ Kishon :
+𒆗 DAN DON 𐦊 strong •strohm drome  
+
+
 𓇮 𓏙 𓏏𓏏 𒁷 DON (give) 𓂞 dual  
 
 𒀭𒂗 ᴰen Don “lord” e.g. 𒀭𒂗𒆠 ᴰen-ki “Enki”  
@@ -28,7 +33,7 @@ DON => dean dekan / DEEM / DOOM / DOM 𐁄	DWO
 𒁲𒉡 	decision, legal deeming  
 
 𒁕𒄿𒉡 da.i.nu  
-𒁲𒂗 di.en  deen  
+𒁲 𒂗 di.en  deen  
 
 Don < दरिया dariyān > [[Rhein]]  
 Don = PIE Water God @Damaskus?  

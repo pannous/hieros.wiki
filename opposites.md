@@ -128,3 +128,7 @@ KUR Mountain ⇔
 𓋹𓈖𓐍 •nakhᵘᵐ נשם נָשַׁם nashám ܢܦܫ 𓂊 nâšam 👃 "breath, life"
 
 krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 shēntǐ 
+
+
+જૂનું jūnũ vs young
+տարեց tarecʿ vs 𒌉 TUR तरुण taruṇ / tinir tiny, young 

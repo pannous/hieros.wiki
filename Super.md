@@ -88,3 +88,5 @@ Jumper Jumbo < •TCMPAR
 𒆷𒇻 	exuberance, plenty  
 
 βαρύς barús, “heavy” => s'bar > *swer- “heavy, grave, serious” schwer ⇔ super ?  
+
+[[great]] < gravitu < 𒆏𒌅 kab-tu [[capital]] <> [[super]]™

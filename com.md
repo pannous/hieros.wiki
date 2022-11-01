@@ -62,6 +62,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 
 [[𒄣]] KUM QUM GUM 𓊃 𓍿 𓎀 string, thread ⇔ cord [[com]] 𓋭  
 [[𒄯]]   KÍN [[con]] [[comme]] :  same, like  
+[[𒌺]] UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )
 [[𒁶]]  GIM KIM √com kin!  
 [[𒃶]] KÁM [[com]] GAN KAN ḫé 𒃶  
 [[𒌍]] sin  

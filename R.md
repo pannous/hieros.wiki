@@ -8,7 +8,7 @@
 [[𓂋]] ⲣⲱ⳼ round [[rad]] [[𓇳]]  
 [[𓇳]] Ra Re 日 rì रवि ravi ray rana  
 [[𓍯]] RHO rogue  
-[[𓏲]] whirl  
+[[𓏲]] whirl whound "100" rho ϱ ρ 
 [[𓏌]] urn  
 [[𓄿]] Aar  
 [[𓂝]] arm  

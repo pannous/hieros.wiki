@@ -1,6 +1,18 @@
 𓀗 𓏏 𓈖 𓀘  
 
+# gero <> galore 𒃲
+
+𒌉  𒃲
+TUR GAL
+young and old
+
+# [[gero]] <> [[great]]
+γηραιός gero кәрі kärı ծեր cer garry карт qart qa-ra@Elamite ⇔  كَبير kabīr  
+Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  
 𓈖𓐍𓐍 | old | ngũru √kũrũ kulukulu @ Bantu  
+
+# gealtert 𒃲 GAL.TUM
+قَدِيم qadīm "old"
 
 # [[pre]] [[fore]] bad
 𓅬𓅭𓅱 pollo fowl pullus "Jungen" young-ones ⇔ 𓄿 𓊪 𓂧 𓅬  
@@ -20,11 +32,6 @@
 𒆷𒁀𒉡 | old |     la-ba-nu l'vanha@Uralic  
 𒆷𒁀𒉡 | old |     laᵐba-nu lama “old” limping 𓃀𓂾  
 𒆷𒁀𒊒     to be(come) old  
-
-# gero great
-γηραιός gero кәрі kärı ծեր cer garry карт qart qa-ra@Elamite ⇔  كَبير kabīr  
-
-Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  
 
 
 𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]]  
@@ -108,3 +115,26 @@ old   and  dilapidated
 יָשָׁן yashán shining seniles  
 
 𓈖 𓐍 𓐍||be old, old age|necro… 낡다 nakda! niage™ ⇔ nacht nioxe 年迈 niánmài / niggard / nan:hard  
+
+# geros <> groß [[great]] of [[year]]s
+μεγάλος groß [[me]]gálos  
+
+# gero <> galore
+𒋀𒎌𒅀    𒃲 𒎌 
+ŠEŠ.MEŠ-ia GAL.MEŠ
+my elder brothers 
+哥 古老 gē gǔlǎo
+
+# [[pro]] [[pre]] paleo <> [[pale]] <> [[old]]
+𓍯𓏏𓈐 [[part]] पुराना purānā παλαιός palaiós  பழைய paḻaiya [[peculiar]] 古い ふるい furui פֿאַרלעגן farlegn
+
+
+[[opposites]]
+જૂનું jūnũ vs young
+տարեց tarecʿ vs 𒌉 TUR तरुण taruṇ / tinir tiny, young 
+
+# other
+Hittite: 𒈪𒅀𒄷𒉿𒀭𒍝 (miyaḫuwanz) <<< motuʻa
+
+стари́й (starýj)
+ئەسكى‎ (eski)

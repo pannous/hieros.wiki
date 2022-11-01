@@ -46,8 +46,11 @@ EG| |EN|note
 𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou (Dich,Dir,Dein)  
 𓏏 𓄿 der, die, das, that [𓏏](𓏏)[𓏏](𓏏) see [Reflexives](Reflexives)  [𓊪](𓊪)[𓅱](𓅱) who(n) ⋍ pwy (Celtic)  
 
-# ich ick ego
+# ich ick ego 𐌿𐌲𐌺𐌰𐍂
 ⚠️ 𒆪𒈠 ku.ma 𒁹𒆪 iku “anaku”  vs 𒆪𒉡 kunu 𓎡𓈖 thine 二²  
+
+# ego < enkwo < 𓏌𓎡𓍢 urnkwo/nurkwo
+𒀀𒈾𒆪 a-na-ku < [[ante]]-Icku
 
 The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in  
 Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > [[ego]] Ick, Ich, wez (us,our) 𒌦 UKU₃ UNG uŋ₃ 𓏌ⁿurn
