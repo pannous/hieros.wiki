@@ -646,3 +646,10 @@ for all other notches see [[dent]]
 i-nam-bu-u zi-kir-šú  
 a'number δecree šú
 nominate him! 
+
+
+# ordinals
+3ʳᵈ եռորդ   yerord 
+4ʳᵈ չոռորդ  chorord 
+5ʳᵈ հինգերորդ ᶠhinkyerord
+…

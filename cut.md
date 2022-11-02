@@ -2,6 +2,8 @@
 
 [[𒃰]] GAD [[cut]] coat Kleid 𓋮 𓋳 garment  
 
+𒋻 qud, qut, kud, kut [[cut]] 𒋻𒄑 nakiṣ ≈ 𒈾𒆜 nakaṣ "cut off neck"  
+
 𓌪 ⋍ [[𓌫]] 𓌨 katá ⇔ 󴜧 󴜨 󴜩 󴜪 󴜫 󴜬 󴜭 cut, knife, grind  
 
 𓌪 𓋴 @ 󴙮 󴙯 󴙰 󴙱 󴙲 󴙳 󴙴 󴙵 󴙩 󴙪 󴙫 󴙭 󴙬 Schnitt *snidiz PIE *sneyt- (“to cut”)  

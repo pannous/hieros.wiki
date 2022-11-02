@@ -17,6 +17,9 @@
 
 𓂝 𓐍 𓅓 𓄈 | front of neck | ⇔ Adam's apple?  
 
+𒋻 qud, qut, kud, kut [[cut]] 
+𒋻𒄑 nakiṣ ≈ 𒈾𒆜 nakaṣ "cut off neck"  
+
 𓋭 𓅿 | neck | face? / face-oose(hals)=neck?  
 𓋭 𓅿 | neck | collar കഴുത്ത് kaḻuttŭ  Fassneck qafë  
 𓋭 𓅿 | neck | 𓋭 sama 𓊃 ⋍ 𓅿 swan !!  

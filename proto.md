@@ -63,3 +63,5 @@ While 𓅱 as infix or suffix the important component is ᵂR in prefix its Wʳ 
 𓅱 µPʳ>PH>B/F>V>Wʳ>U  
 
 1. 𓇼 •vostra : east   first αριστερό aristeró erst [[side]]  
+
+𓅭𓇳 prince <> [[proto]] first-[[born]]
