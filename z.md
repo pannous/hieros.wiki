@@ -48,3 +48,10 @@ ZUḪ	|	[[𒅗]]
 ZULUMḪI	|	[[𒋠𒋤]]  
 ZUM	|	[[𒍮]]  
 ZUR	|	[[𒀫]]  
+
+UZ  | [[𒊻]] | us uṣ ᵍUS ᵍUZ = [[𒄷]][[𒊺]] ᵍHU-ŠE  [[goose]] [[𓅾]] 𓅬 𓅭 ūsum “wild duck”
+UZₓ  | [[𒍖]] | ušₓ ⋍ 𒍗 ÚŠ ⋍ 𒁁 uš₂ ésHr̥ ≈ 𒁁 bˡad “blood” <> ᵍuz •goose 
+UZ3 | [[𒍚]]
+UZU | [[𒍜]]
+UZUGX | 𒅗𒌑
+NUNUZ | 𒉭

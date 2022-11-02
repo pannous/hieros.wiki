@@ -1,10 +1,8 @@
-# PA
-
-very strong sign/syllable throughout early writing systems  
-
 𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B	 ( Mesopotamian, Aegean…, Ugaritic)  
 
 𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú 
+
+very strong sign/syllable throughout early writing systems  
 
 As [[Gender]] ligature…  
 𐎔 PA 𒉺 papa male vs mama [[manu]]  

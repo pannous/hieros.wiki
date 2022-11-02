@@ -1,5 +1,7 @@
+
 𒋛 SI | sign | meaning  
 --|------|---------  
+ši  | [[𒅆]] | shi
 SI	|	[[𒋛]]  | σ sigma  
 SI11	|	[[𒋝]]  | σ sigma  
 SIG	|	[[𒋝]]  | σ sigma  

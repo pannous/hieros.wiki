@@ -211,3 +211,4 @@ bad ⇔ ominous abominiation
 𒋆𒁉𒍣𒁺 	antimony paste  
 
 arma- (moon) [Hittite arma-] ⇔ һара hara[[ma]] آی.ماہ ay.máh jꜥḥ.moon יָרֵחַ yaréakh قمر ʾamar < gamar qamar ⇔ амза amza alsá  
+

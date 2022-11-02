@@ -1,4 +1,4 @@
-# Gurgel 𓐍 𓐍 𓄈  
+# Gurgel 𓐍 𓐍 𓄈
 
 𓄈 gù/KA 𒄘 Gurgel кърга  𓐍 𓐍 𓄈 (throat/neck)  
 𓄈 gù/KA 𒄘 Kehle  
