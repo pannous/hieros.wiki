@@ -14,14 +14,5 @@
 𓋴 𓂝 𓈎 𓂻 | send | ղրկել s'łrkel > 𐎍𐎛𐎋 lỉk  
 
 
-
-𒌑𒊺𒁉𒆷 𒀀𒁲 𒅆𒅀  
-ú-še-bi-la a-di IGI-ia  
-
 𒌑𒊺𒉈 ú-še-bil super-bringen "send"
 𒌑𒊺𒉈 ú-se-NE  send [[do]]
-
-𒆠𒀀𒄠 𒀾𒁓 𒋗𒈠  
-ki-a-am áš-pur šu-ma
-comme'espora šuma
-send as message

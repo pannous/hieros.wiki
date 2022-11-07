@@ -12,7 +12,6 @@
 
 [[𒆪]] •ÇVR™ [[sword]] sværd < spada sputa < spatha < σπάθη spáthē *sph₂dʰh₁éh₂ <> [[separate]]
 
-𒅅𒋢𒋢𒆪𒊒𒊻 ikᵘtsu-suᵖku-ru-uzᵉ 'cut'separate "devide"
 
 𓋴 𓃀 𓏏 𓏮 𓈙 𓈅 𓏤 | enclosure | separate(ion) se'períbolos περίβολος  
 

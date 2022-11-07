@@ -136,5 +136,3 @@ Hesperides = Nymphs = Atlantides
 伯 bó boss <> ᵇhuáng 皇 ≈ fēng 蜂 [𓆤](𓆤) 𓆥 king / queen bees 
 
 皖 wǎn    bright; bright star •[[Venus]] Anhui
-
-𒀭𒍨 an-zib2  "an epithet of Inana"  8+7 = 15 𒀭𒌋𒐊 ᵈ15 fünfteenᵘˢ [[Venus]]

@@ -10,11 +10,7 @@
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
 𓎡𓎡𓇰 ⇔ čʰəɑz חשך חושך khóshekh  חֹשֶׁךְ “dark”  
 
-# noon & night [[sky]]
-𓏌 𓏌 𓏌 𓇯   𓀭 Nun [[9]] 𓈖 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god" ≈
-𓏌 𓏌 𓏏 𓏌 𓇯 𓁐 NUT
 
-𒀭𒂗𒆠 ᵈEN-KI
 
 𒀭𒈹[[𒆳]]   KUR secret invisible Venus at night  
 

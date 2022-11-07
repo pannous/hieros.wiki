@@ -8,8 +8,6 @@
 🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
 🌕 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 
-𓅊 10 Horus 🔆 
-
 𒀭𒌓 Šamaš  
 
 𒄢	SUN2 sún  

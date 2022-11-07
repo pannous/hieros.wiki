@@ -5,8 +5,6 @@
 
 𒉿𒄿𒋙𒉡 pi-i-šú-nu Phressen "their mouths"  ( plural pronoun )
 
-𓍇 meshtiu "mouth opener" <> ᵐ[[adze]] [[mace]] [[metz]] [[𓍈]] measure
-
 
 # [[π]]rund ⇔ front
 

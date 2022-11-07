@@ -4,7 +4,6 @@
 [[𓌂]]𓅓𓏏 𓏥 Macht ⇔ [[Machete]]  
 [[𓌑]] spaten?  
 [[𓌃]] mot / bat  
-[[𓍇]] meshtiu
 [[𓆢]][[𓍊]] Narmer  
 [[𓌹]] hamour Hammer  𓄿𓄟𓋴[[𓌄]]  
 [[𒈮]] MUG [[mace]] [[𓍛]][[𓌉]][[𓌈]][[𓌇]][[𓍊]][[𓌆]]𓏤  

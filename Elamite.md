@@ -840,10 +840,7 @@ all city glyps with different phonetic values
 𜐂 𜐃 𜐄 𜐅 𜐆 I® ≠ 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 ZI®  
 
 # NUMBER representation UNKNOWN in Linear Elamite, all non-cuneiform variants conjectures!
-𓎫 𜏳 𒅕 erst 1ʳˢᵗ 2? 3ʳᵈ 4ʳᵗʰ vs 𓂋 fractions Brüche 𔖱 𔖲 ra 𔖭 𔖮 𔖰 ⇔ 𔗑 ru  𔖱 ⅟ ½ ⅓ ⅔ ¼ 1/r  
-1. 𜏌 ≈ 𒆠  •𜏌𜏳 ≈ 𒆠𒅕	 ᵏᵛerst! first ke⋍ek  𒆠𒂊 ke-e "only" @ Akkadian !
-2. 𜎎 ≈ 𒈥 •𜏠𜏳 ≈ 𒈠𒅕  minor minute [[min]] 𒈫 "second"
-1. 𜏌 ≈ 𒆠  •𜏌𜏳 ≈ 𒆠𒅕	 ᵏerst! ke⋍ek  𒆠𒂊 ke-e "only" @ Akkadian !
+1. 𜏌 ≈ 𒆠  •𜏌𜏳 ≈ 𒆠𒅕			 ki⋍ek  
 2. 𜎎 ≈ 𒈥 •𜏠𜏳 ≈ 𒈠𒅕  𒈥𒊏	 ma⋍man 𒌋𒌋 ⋍ min 𒈫 andro  
 3. 𜒨𜎅 ≈ 𜎊 ⋍ 𒍢𒋾 cirt  
 4. 𜓘? 	четꙑре ≈ ЧⲦⲞⲞⲨ  

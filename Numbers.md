@@ -96,14 +96,8 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 10 𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem 2*5 )  
 10 𒁹𒁹 ≈ 𐎕 ≈ 𒈫 ≈ 𜎄 Zain 10 ≈ 𒁹+𒀸 ≈ 十 shí ( shu+yi 丨一 ) dutzend vs zwanzig 20  
 10 𒍝 ća 10,20,40? wie 𐎇 CETA [𒈫](𒅆) second 𐎕 Sade Zain 𐎑ZU 𐏂SSA  
-12 dozen
-14 week in cubit [[month]]
-20 µTwenty ≈ ϫⲱⲧ < ϫⲟⲩⲱⲧ  score™ [[ⲱ]]ⁿ 𓎆𓎆 m#dwⁿtj twenty [[w]]  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
-28 short Sidereal [[month]] cubit [[zodiac]]s # [[28]] lunar mansions 𓉔 𓉧 Manazilu ʾl-Qamar
-30 long [[month]]
-36 dendra [[zodiac]]s
-60 sisin ⲥ[[ⲉ]]ⲝ minutes, seconds syllables in [[Elamite]] / [[Linear-B]] / Cypriotic
-60 šešy ≈ 𒐕 g̃eš₂ ≈ 𒁹 GIŠ ≈ 𒄑 GIŠ 𒐞 GESHU 600  𒐕𒌋 g̃eš₂×u 60*10 
+20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
+60 sisin ⲥ[[ⲉ]] ⲝ  
 70 sevhjn ϣϥⲉ 80 8mene 90 psdjw ^  
 100 cent ϢⲎⲦ #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
 1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱 Ϣⲟ@Coptic ⇔ sun?  
@@ -656,30 +650,3 @@ nominate him!
 4ʳᵈ չոռորդ  chorord 
 5ʳᵈ հինգերորդ ᶠhinkyerord
 …
-
-
-𓐝 𓐛 mere mǣre (border, part )
-𓐝 𓐛 meso medi "half" ½ 1/2
-
-
-𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅  
-
-Eye of Horus fraction
-⅟ 𓂋 󳝧 𓂋𔖱 1/r 𓂋𓏻 ½ 𓂋𓏼 ⅓ 𓂋𓏽 ¼ 𓂋𓎆 1/10 󳚤 ⅔ 󳚧 ¾  󳚣 … 󳚥 ? 󳚦 󳚩 󳚨 ½ᵏ! 1/320!
-½ 𓂁 ≈ 𓐝 𓐛 1/2
-¼ 𓂂 
-⅛ 𓂃
-1/16 𓂄
-1/32 𓂅 
-1/64 𓂆 
-
-𓂇 
-
-𓇼 vs 𒀭
-Egyptian "Eye of Horus fraction" vs Sumerian minutes & seconds
-1/320! 1/(2*2*2*2*2*2*5) 𓇼 1/(5*64)
-1/360! 1/(2*2*2*3*3*5)  𒀭𒁹𒐕 1/(6*60) = 1/(8*40) 𒀭
-
-𒆠𒂊 ke-e "only" Elamite 1. 𜏌 ≈ 𒆠  •𜏌𜏳 ≈ 𒆠𒅕	 ᵏᵛerst! first ke⋍ek
-
-𒃻𒉆𒈠 šá-nam-ma someone (else)

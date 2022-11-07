@@ -6,8 +6,6 @@ MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos �
 𒈠𒋃 ma-lak march  
 𒌑 𒈦 𒋓 ú-maš-šir út-marchir "abandon"
 
-MoϢe ⋍ march / move !
-
 𓐝 󴬯 󴬰 󴬱 march  
 
 [𓈝](𓈝) 𓅓 𓏏 𓂻 march (der Marsch)  
@@ -22,6 +20,8 @@ MoϢe ⋍ march / move !
 𓅓 𓂝 𓇋 𓂻 come ≠ 𓉐 𓂋 𓂻 partir 𓅧 𓈎 𓂻 shaqir ≠ 𓐍 𓊪 𓂋 𓆣 happer"  
 
 𓈝 𓅓 caminar  
+
+𓉔 𓄿 [[𓂻]] 1. hurry 2. mesa.ir marschier / cursa.[[ir]] hurry  
 
 𓉔 𓄿 [[𓂻]] 1. hurry 2. mesa.ir marschier / cursa.[[ir]] hurry  
 

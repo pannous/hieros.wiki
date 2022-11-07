@@ -5,8 +5,6 @@
 
 𓊨 ≈ 𒋃 in 𒋃𒁺 šid-du "side"
 
-𒋛𒀉𒋾 si-it-ti side "rest" <> sit
-
 𒁕 idû < šidu 𒋃𒁺 šid-du **side** , edge  
 𒀉 IT idû ≈ 𒁕 DA idû 𒀉𒅀 ˢÁ.IIᵈ [[side]]
 

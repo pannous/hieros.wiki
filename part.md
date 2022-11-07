@@ -1,7 +1,7 @@
 IE *part- 'to divide' > separate  
 
 [[𒉺]]
-[[𓉐]]   
+[[𓉐]]  
 [[𓐝]] [[𓐛]] mere mǣre (border, part)  
 𓄇 𓄂 𔒔 •part pard ⇔ pharaoh 𔒔  
 [[𓄇]] Pard  
@@ -15,10 +15,6 @@ IE *part- 'to divide' > separate
 𒉿 𒌅 	pe-tu petu פָּתוּחַ patúakh apiart aberto “to open” odprt < part !  
 
 ⲫⲁⲧⲥⲓ , ⲡⲁⲧⲥⲓ 	 	f. thing divided, split off, plank  
-
-# part ≈ gate [[cut]]
-[[𓉐]] ≈ [[𓊀]] káᵗ 𒆍
-𒂷𒁺 ga-du geteil "part"
 
 𜐻 p₂ Φ phι 𔗬 wi 𓊪|𓊪 φ ψ 𜑹	𜑾 𜑿 𜎮 𜒔  
 

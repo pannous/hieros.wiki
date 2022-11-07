@@ -190,9 +190,3 @@ cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))
 𒆷 𒈨𒉌 la mì-ni numberless i.e. countless unmengen 
 
 𒀭𒌫 ᶞan-ʰur2  "horizon"  
-
-𓁷 𓄣 | in the middle, midst | 𒆠𒆗 qé-reb "in(side) / in(to) the core" inside, (in)midst 𒉠 ᶜURUB₄ •qarbal 
-
-𒀾𒇻𒌒 áš-lu-up pull-up leap?
-
-𒆷 ≈ 𒀸𒃲 ≈ 𒃲 GAL ≈ LAG 𒆷

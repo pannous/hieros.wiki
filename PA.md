@@ -2,8 +2,6 @@
 
 𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú 
 
-҂ hyper sign ᶥ denoting thousands 
-
 very strong sign/syllable throughout early writing systems  
 
 As [[Gender]] ligature…  

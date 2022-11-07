@@ -7,8 +7,8 @@
 𓃀 𓂓 𓏏 𓁑 ብእሲት    bəʾəsit Braut /  
 𓈞 𓋴 𓏏 𓁑  ብእሲት    bəʾəsit Braut /  
 
-𒀀𒅆𒁍𒋾 ʳa-ši-bu-ti reside < sit
-𒀀𒅆𒁍𒋾 a-ši-bu-ti s'habit 
+ 𒀀𒅆𒁍𒋾 𒌷𒆰𒇷𒅎𒈨
+ a-ši-bu-ti
 
 𓈞 𓋴 𓀔 | sit |  
 𓈞 𓋴 𓏏 𓀔 | site | orthography in Allen  
@@ -22,8 +22,6 @@
 𓈞 𓋴 𓀔 | sit | a-šib; a-ši-ib; a-ši-bat; a-ši-bu; a-ši-bu-ti; a-ši-bu-ut; a-šib-ut  
 𓈞 𓋴 𓀔 | sit | 𒀀𒈨; 𒀀𒅆𒅁; 𒀀𒅆𒁁; 𒀀𒅆𒁍; 𒀀𒅆𒁍𒋾; 𒀀𒅆𒁍𒌓; 𒀀𒈨𒌓  
 𒀀𒅆𒁍 wāšibu "one who sits" "inhabitant" Ansässiger  
-
-𒋛𒀉𒋾 si-it-ti side "rest" <> sit
 
 seated sedated сѣдѣти sedět सीदति sīdati  
 ⇔ stop stand steady still stell [[steh]] stetig stay = ৱসতি vasati  
@@ -80,22 +78,3 @@ to sit	бадын (badyn)		bottom
 āšibū 𒀀𒅆𒁍
 āšibūt 𒀀𒅆𒁍𒌓,𒀀𒈨𒌓
 āšibūti 𒀀𒅆𒁍𒋾 
-
-𒊺𒌅 	še-tu  
-𒊺𒌅 	to be, leave remaining < set  
-
-𒌑𒊺𒈨 ú-še-šib sess- set "place" <> sit sitz seat 𒈨 šib™ [[7]]
-𒌑𒊺𒉺𒅁 ú-še-šab sess- set "make sit" :
-
-𒃻𒉆𒈠    𒀸  𒄑𒄖𒍝   𒅗 𒌑𒊺𒉺𒅁  
-šá-nam-ma ina GIŠ.GU.ZA-ka ú-še-šab
-someone ina chaisse kyou u'sesshab
-make someone else sit on your throne. 
-
-ix 19 𒀸   𒆳 𒈬𒅆  𒊻𒂟𒁉𒌅   𒅅𒇻𒌋   𒀸 𒆠𒇷  
-ix 19 ina šat mu-ši uṣ-ṣab-bi-tu ik-lu-u ina ki-li
-during the night (and) confined in prison
-
-ix 21 𒌌𒌓 𒂍 𒍢𒂍𒋾 𒌑𒊺𒍝𒀾     𒋙𒉡𒋾  
-ix 21 ul-tú É ṣi-bit-ti ú-še-ṣa-áš šú-nu-ti
-released them from prison. 

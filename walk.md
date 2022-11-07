@@ -8,7 +8,6 @@
 𒀠 𒆷 𒆪 ʷal-la-ku walker "messenger"  
 𒀀𒋃 ʷa-lak walk "advance"  
 𒀀𒇷𒋻 ʷa-li-kut walked [[march]]  
-𒀠𒆷𒄰𒈠 ʷal-la-kam-ma (I)walk-come(me)  I will come 
 𒅋𒇷𒅗 il-li-ka ʷillika "went"  
 𒅋𒌨𒄠𒈠 il-lik-am-ma wailkame walk/come/came
 𒀠𒋡𒀀 ʷal-qa-a walked "took"  

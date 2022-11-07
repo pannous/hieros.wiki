@@ -9,7 +9,7 @@
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | [[PSM]] zone!  
 
 
-𒌑𒋚𒈾𒁍 ú-šaḫ-na-bu úš-sanibu "sprout, flourish" "schwein haben" 𓃟
+
 
 ii 2 šal-meš a-tu-ra a-na KUR aš-šur.KI  
 ii 2 salv'es re-toura anach KUR Assyria

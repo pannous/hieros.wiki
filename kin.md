@@ -2,8 +2,6 @@
 [[𒁶]]𒋾 kimtu  𒁶𒌅 	kim-tu common kin'dom “family”  
 [[syn]] [[com]] [[gyne]]  οικογένεια oikogéneia  
 
-𒆠𒉡 qi-nu "kin"
-
 𒌺 UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative |  [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]]  

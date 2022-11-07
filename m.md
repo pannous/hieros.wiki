@@ -1,6 +1,6 @@
 [[𓅓]] [[𓆲]]  
-[[𓐝]] #M imper… mǣre mere (border, part) ½ 
-[[𓐛]] #im 𐀖 mi mǣre mere (border, part) ½
+[[𓐝]] #M imper… mǣre mere (border, part)  
+[[𓐛]] #im 𐀖 mi mǣre mere (border, part) 
 [[𓐙]]	#mAa  
 [[𓆎]]	 #km  
 [[𓄱]] [[𓄰]] 𓍕 mamma @ mammal [[mast]] vs 𓌢 𓄥 [[com]] sym syn  

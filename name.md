@@ -1,6 +1,6 @@
 𒃻𒉆𒈠 šá-nam-ma someone se[[name]]
 
-∑ 𒋗𒈨 šume sumero = numero ≈ [[name]]
+∑   sumero = numero
 [[sambet]] = numbered
 
 𒄿𒉆𒁍𒌋 i-nam-bu-u "name, call"

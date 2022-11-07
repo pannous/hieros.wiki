@@ -24,8 +24,6 @@ I will remove you
 𓅓 𓊄 𓂡 Mission:  
 
 
-[[bring]] [[𒁀]]𒁀[[𒇻]] 𓏎 𓈖 / 𓂟 𓊄 𓂻 present vs 𓅓 𓂝 𓊄 𓏮 𓂻 [[marsh]] import  
-
 # Fetch / pack
 𓅷 𓂷 𓂡 Fetch 𓎛 𓊪 𓏏 𓂘
 

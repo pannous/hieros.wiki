@@ -4,8 +4,6 @@ Sart זרע Saát [[𓇡]] Saat seed < śäktālye  zišša@Elamite
 
 𐀭	SA samen 𐀭 Sesame …
 
-
-
 seed ⇔ [[wheat]] 𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári  
 semen ⇔ wheat 𒅆𒌋𒌋 ši-man šiman "wheat"  
 

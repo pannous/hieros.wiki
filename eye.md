@@ -7,7 +7,6 @@
 [[𓂂]] [[𓂋]] iris  
 [[𓏗]]𓏗 iris [[eye]]r/n  
 [[𒅆]] IGI / 𒅆 ŠI see 𜏌 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 ki  
-[[𒅆]] 𓁹 mahri 𓅓 𓄂 𓏤 mahir 𒈤𒊑𒅀 maḫ-ri-ia "presence" <> [[mayor]]
 [[𒅇]] auch 𔗜 ku 𒆠 ki que “and” [[𒌋]]  
 [[𒋾]] TI  tawi- tāwīs [[2]]eye [[dual]]@Luwian  
 [[𐀊]] (i)ja yǎn eyen ain ghazal عَايَنَʿāyana "see" gaze  

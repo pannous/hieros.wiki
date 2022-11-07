@@ -5,7 +5,6 @@ Georbis  Γη  Γῆ Gêᵒⁿ orbis
 ♁ gaia⋍geo⋍gu古gǔ⋍ge⋍ki⋍'earthu ⏚ ⼟  
 
 𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE
-𒆕𒋡𒊒 kak-qa-ruᵒⁿ ground
 
 [[𓎤]] 𓃀 𓃀 𓈅 𓏥||earth|𓎤-b-br-𓈅 Corbis  Жер Cer [Kur](kur)beith q'habit  Sh-b-bn-𓈅  
 𓅬 𓃀 𓀭||(divinity) [Geb](geb) (the Earth god)| Ge.Buddha? Gupta 𓎤 𓃀 𓃀  

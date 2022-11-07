@@ -9,9 +9,6 @@
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ  
 𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian  
 
-1. mono
-2. minute => minute 𒊩 MUNUS 𒊩 2ⁿᵈ 𒊩 #sinništum 𓌢𓏏 "sister" 𓁐 = 𒌍 𒌋𒌋 sin-niš gynes
-
 𒋝𒊒 zík-ru 𓊃 𓇋 𓀀 Zeuger [[sir]] "man"  
 
 𓀀 he'er < [[GER]] [[ego]]® •Igor Kerl [Karl](man) 𓇋𓀀 I iḫe 𐦂 Letter HI  

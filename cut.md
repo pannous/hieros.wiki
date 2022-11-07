@@ -2,10 +2,7 @@
 
 [[𒃰]] GAD [[cut]] coat Kleid 𓋮 𓋳 garment  
 
-𒋻 qud, qut, kud, kut [[cut]] :
-𒄑 kiṣ ≈ cuts  in 𒋻𒄑 nakiṣ "cut off neck"  
-𒆜 kaṣ ≈ cuts in 𒈾𒆜 nakaṣ "cut off neck"  
-𒆠𒍪 kiṣu₂ ≈ cuts in 𒅅𒆠𒍪 ik-ki-tsu "cut off" vs kizu coach
+𒋻 qud, qut, kud, kut [[cut]] 𒋻𒄑 nakiṣ ≈ 𒈾𒆜 nakaṣ "cut off neck"  
 
 𓌪 ⋍ [[𓌫]] 𓌨 katá ⇔ 󴜧 󴜨 󴜩 󴜪 󴜫 󴜬 󴜭 cut, knife, grind  
 
@@ -33,11 +30,6 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 …  
 
 𔕿 #culter knife  𔕺𔕻𔕼𔕽𔕾𔖀𔖁  
-
-
-# part ≈ gate ≈ cut
-[[𓉐]] ≈ [[𓊀]] káᵗ 𒆍
-𒂷𒁺 ga-du geteil "part"
 
 # (under)cut ⇔ reduce (lower) :
 𓌨𓂋 ϧⲁⲧⲁⲣ⳼ katar κατά katá κάτω káto cata- (ϧ Khai) ʱunder, downwards  

@@ -18,7 +18,6 @@
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | ˠanẓad @ Berber  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | suma @ Hausa timo@cush  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | 𒋰𒉺𒀀𒉌𒅖		/tappānis/ hair 𓍲 Tupet 头发 tóufa @ top 𓁶 @ Luwian  
-𓍲 𓈖 𓏮 𓁸 𓏥 | hair | 𒍨𒉌 ziqni "hair" 𒍨𒉡 ziqnu "beard"  жакӏьа žaḳ’a жакӀэ žāč̣̍ăᵒⁿ
 
 𒍨   Zicken-Haar & Ziegen-Bart 🐐 𓃶 𒈧 <> Zoonk 𓋹
 𒍨𒉌 ziqni "hair"  
@@ -27,9 +26,6 @@
 
 # mat Matte 𓃶 𒈧
 Latvian: mats մազ maz
-
-
-𓍲 𓈖 𓏌 𓏲 𓍢 Schnur  
 
 𓃀 𓂓 𓁸 | lock of hair | pužža	Brahui puʈ, Baluchi phut <> braid beard @ Kurd
 <>

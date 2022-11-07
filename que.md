@@ -26,8 +26,6 @@ Adjectives via suffix **-lich** -[[like]] ly-  [[al]]ig ?
 
 # qui qua que > wie [[who]]  quad > what …
 
-𒆠𒄿 ki-i kī que "like, as"
-
 # con > que/von
 
 # ad'que ak auch

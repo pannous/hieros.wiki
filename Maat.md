@@ -34,17 +34,12 @@ Ma as question particle
 ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]  
 mǎ ma 吗  
 
-# matter ≈ [[mind]]
-𒀀𒈠𒀀𒋾 a-ma-a-ti matter
-
 # mathe mater ma.tru
 𓋬 ⲧⲏϩ true 󴠮 Ⱅ Tvrьdo  Tvrido Tverdo τ solid/hard/surely <> 𓂧 𓈖 𓋴 𓍖 𓊌 þungur дэнс dense
 
 
 # MAL MORTAL 1/𓋬
 𒀀𒆳 𒅆𒌨𒁴 amat limutti «mortal motives» "evil plans" ¬maat
-𒈨𒊑𒄴𒌅 me-ri-ih-tu untruth ¬maat cultural [[opposites]] !?
-
 
 # MATH
 
@@ -295,6 +290,3 @@ In recent years, a list of 42 Positive Ideals was compiled by a group of prieste
 𓁦 𓋬 𓐒 | accurate | natančen
 𓁦 𓋬 𓐒 | accurate | täsmällinen
 𓁦 𓋬 𓐒 | accurate | 精密な せいみつな, seimitsu na <> 密度 mìdù
-
-
-𒉿𒅕𒍝𒀀𒋾  pi-ir-ṣa-ʰa-ti falsehood "guile, lie"

@@ -10,10 +10,9 @@ See [𓈗](𓈗) for egyptian variants
 
 [[pot]] 𜎯 𔕷 𔕹 𐃢 𓎺 𓎻 𓐐 𓊸 𓈞 𓈟 Braut
 
-[[𒀀]] eau
-𒀀𒀀𒋻 µwa.tar µwater 𓈗  
-𒀀𒇉  ÍD •iter 𓇋 𓏏 𓂋 𓈘 water "river"
-𒀀𒅎   ᵕa.tu15 •water "wash, bathe"  
+[[𒀀]]𒀀𒋻 µwater 𓈗  
+𒀀𒇉  ÍD •iter 𓇋 𓏏 𓂋 𓈘 water (sic)  
+𒀀 𒅎 ᵕa.tu15 •water "wash, bathe"  
 𒀀𒋗 𒉀 ᵕa.tu5 •water "wash, bathe"  
 𒀀𒀀𒋗𒉀 ᵕa.tu17 •water "wash, bathe"  
 
