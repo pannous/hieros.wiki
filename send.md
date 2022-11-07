@@ -1,6 +1,6 @@
 𒈾𒋙𒉌 na'šuni™ send / bring (an… / [[syn]] )
 
-𒀾𒁍𒊒 ašpúruᵗ 𓋴𓉐𓂻 transport "send"
+𒀾𒁍𒊒 ašpúruᵗ 𓋴 𓉐 𓂻 transport "send"
 𒀾𒁍𒊏 ášpura 𓋴𓉐𓂻 spur™ aus-port
 
 [𓊄](𓊄)  
@@ -14,5 +14,14 @@
 𓋴 𓂝 𓈎 𓂻 | send | ղրկել s'łrkel > 𐎍𐎛𐎋 lỉk  
 
 
+
+𒌑𒊺𒁉𒆷 𒀀𒁲 𒅆𒅀  
+ú-še-bi-la a-di IGI-ia  
+
 𒌑𒊺𒉈 ú-še-bil super-bringen "send"
 𒌑𒊺𒉈 ú-se-NE  send [[do]]
+
+𒆠𒀀𒄠 𒀾𒁓 𒋗𒈠  
+ki-a-am áš-pur šu-ma
+comme'espora šuma
+send as message

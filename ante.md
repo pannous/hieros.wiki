@@ -28,7 +28,7 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 𓈖 𓏏 𓆑 	ntof m, nətta m @ Tarifiyt Berber  
 𓈖 𓏏 𓋴 	 	ntos f, nəttaŧ f @ Tarifiyt Berber  
 
-𒀀𒁲 a-di at/to
+𒀀 𒁲 a-di at/to
 𒀀𒁲 aⁿdi ante onto
 𒀀𒁲 ʷa-di to-wards
 
