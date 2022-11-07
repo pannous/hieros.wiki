@@ -1,8 +1,20 @@
 𓀗 𓏏 𓈖 𓀘  
 
+# gero <> galore 𒃲
+
+𒌉  𒃲
+TUR GAL
+young and old
+
+# [[gero]] <> [[great]]
+γηραιός gero кәрі kärı ծեր cer garry карт qart qa-ra@Elamite ⇔  كَبير kabīr  
+Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  
 𓈖𓐍𓐍 | old | ngũru √kũrũ kulukulu @ Bantu  
 
-# [[pre]] [[fore]] bad  
+# gealtert 𒃲 GAL.TUM
+قَدِيم qadīm "old"
+
+# [[pre]] [[fore]] bad
 𓅬𓅭𓅱 pollo fowl pullus "Jungen" young-ones ⇔ 𓄿 𓊪 𓂧 𓅬  
 [[𒁍]] púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
 [[𒁁]] bad badr /bař/ pareo paleo "old"  
@@ -20,11 +32,6 @@
 𒆷𒁀𒉡 | old |     la-ba-nu l'vanha@Uralic  
 𒆷𒁀𒉡 | old |     laᵐba-nu lama “old” limping 𓃀𓂾  
 𒆷𒁀𒊒     to be(come) old  
-
-# gero great  
-γηραιός gero кәрі kärı ծեր cer garry карт qart qa-ra@Elamite ⇔  كَبير kabīr  
-
-Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  
 
 
 𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]]  
@@ -46,7 +53,7 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 𒆷𒁍  la-bu Löwe  
 𒆷𒁍  lion  
 
-# dumm & dunkel tenebre > senil senior  
+# dumm & dunkel tenebre > senil senior
 𓏏 𓈖 𓀘||old age|Don senior / seni'l   陈	chen2 vs 旧	jiu4 gero gu , 叟	sou3 ⇔ SIR  
 𓏏 𓈖 𓇋 𓀘||grow old| 𒅆𒁍𒌅  ši-bu-tu Siechtum  
 𓏏 𓈖 𓇋 𓀘||old age|senior / seni'l  
@@ -59,7 +66,7 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 
 𒅆𒁍  ši-bu senior 70 •sophist  
 
-# [[gray]] grau gero hiero  
+# [[gray]] grau gero hiero
 𓎡 𓎛 𓎡 𓎛 𓀘||old man|Greis +++ 𓎡 𓋴 𓀓  
 𓎡 𓎛 𓎡 𓎛 𓀘 | old | zahar •cahar gero [[doubling]]  
 𓎡 𓋴 𓅱 𓀘||bowings|Xun ξον ksun ⇔ *kzenit τόξον = bow ⇔ ξ  
@@ -83,6 +90,24 @@ pure? proto!
 𓇋 𓋴 𓇑 | old | aged 𓀗 < 𓇋 𓇩 𓋴 𓆰 𓏛 ancient  
 𓇋 𓋴 𓇑 | old | παλιός paliós (excessive reading)  
 
+# [[SENIOR]]
+𓀙   s'r [[sir]] < senior  
+𓍿 𓈖 𓇋 𓀘 | old man | << senior consul?  
+𓏏 𓈖 𓇋 𓀘 old age, tenor > senior  
+𓍲 𓈖 𓏌 𓏲 𓏏 𓀘 𓀀 𓏥 ≈ Senioren :
+𓍲 𓈖 𓏌 𓅱 𓏏 𓀭 𓏪 | entourage | Senatoren <> 𒂗
+
+𓊃 𓂝 𓎛 𓋩 𓏛||be noble  
+
+𓋴 𓅓 𓋴 𓅱 𓀀 | elder, eldest| Samsonior > senior
+
+𒂗𒈾𒄷 ˢen-na-ḫu senile senior "old and dilapidated"
+
+𒄿𒆗𒁉𒊒𒈠    𒂗𒈾𒄷  
+i-lab-bi-ru-ma ˢen-na-ḫu  
+dilapi'arum     seniore
+old   and  dilapidated
+
 
 𒊺𒁀𒀀 seventy? senil? ϧⲉⲗⲗⲱ стар starr [[old]] ⇔ 𓋴𓃀𓄿[[𓇼]] stars = old(ones)!  
 𒊺𒁀𒀀 ძველი ʒveli ⇔ sterile  
@@ -90,3 +115,26 @@ pure? proto!
 יָשָׁן yashán shining seniles  
 
 𓈖 𓐍 𓐍||be old, old age|necro… 낡다 nakda! niage™ ⇔ nacht nioxe 年迈 niánmài / niggard / nan:hard  
+
+# geros <> groß [[great]] of [[year]]s
+μεγάλος groß [[me]]gálos  
+
+# gero <> galore
+𒋀𒎌𒅀    𒃲 𒎌 
+ŠEŠ.MEŠ-ia GAL.MEŠ
+my elder brothers 
+哥 古老 gē gǔlǎo
+
+# [[pro]] [[pre]] paleo <> [[pale]] <> [[old]]
+𓍯𓏏𓈐 [[part]] पुराना purānā παλαιός palaiós  பழைய paḻaiya [[peculiar]] 古い ふるい furui פֿאַרלעגן farlegn
+
+
+[[opposites]]
+જૂનું jūnũ vs young
+տարեց tarecʿ vs 𒌉 TUR तरुण taruṇ / tinir tiny, young 
+
+# other
+Hittite: 𒈪𒅀𒄷𒉿𒀭𒍝 (miyaḫuwanz) <<< motuʻa
+
+стари́й (starýj)
+ئەسكى‎ (eski)

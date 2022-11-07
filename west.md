@@ -26,7 +26,10 @@
 [[𓋀]]𓏏 𓆅Fe+𓋴S+𓏏T > West < rav𓇳set > (r)occid  
 [[𓋅]]  
 
-𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
+
+𓃀 𓈖 𓅣 •bimenst > [[Venus]]t 𐏓𒐊 #imnu yemen [[right]] [[west]] vs [[east]] •Femnust?
+
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐏓𒐊 #imnu 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ 右 yòu 又 [[main]] [[manu]] [[𓂟]]  
 
@@ -117,3 +120,9 @@ The modern connotations of 'Lybians' have little to do with the Egyptian [[ethno
 𓆄 𓏏 𓅂 | (pl.) Westerners | <?> დასავლეთი (dasavleti)? δύσις f (dúsis), δυσμή f (dusmḗ) ? ≠ दक्षिण (dakṣiṇ)  
 
 vakarai  
+
+
+ii 2 𒂷𒆠   𒃲𒎌   𒃻 𒍢𒌨 𒌋 𒅆𒆷𒀭  
+ii 2 mal-ki GAL.MEŠ šá ṣi-taš u ši-la-an  
+ii 2 maliki große   šá ☼𓊢east u. sol☼layn 
+ii 2 great rulers from east and west

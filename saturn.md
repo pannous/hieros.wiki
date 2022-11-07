@@ -5,3 +5,4 @@
 𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” "Shamash is the planet Saturn"  
 [[𓃒]] Stiern S'tauron  
 
+𓈖 𓏠 𓃒 𓄟 𓋴 𓋴 Νέμεσις Némesis "Saturn" !!? 

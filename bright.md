@@ -18,10 +18,15 @@
 𒁉 BI ⇔ φαίνω phaínō 𒆬𒁉 "shine" ⇔ phosphor φωσφόρος phōsphóros “light-bearing”  
 𒎕 PIR bright  
 
-
+𒁀 baʳ 白日 bái 𒌓 bright <> 𓈞 Brunn 𓈟 
 𒁀𒊏𒄣 	ba-ra-qu brighten, to lighten, shine  
 𒁀𒊑𒊒 	ba-ri-ru √bright	glitter, radiance  
 𒁀𒊒 	ba-ru 	diviner, look at, to see  
+
+白 日 bái bright  ( <> 日 曰 臼 自 百 )
+
+𓃀 𓈎 [[𓆭]]	bright ⇔ birch (bagum Baum) Buche <>  𓏐 ≈ 白 ≈ 𓆇 •Buchegger "acorn" <> 𒌐 𒉭
+
 
 [[bright]] B-R-T > B-L-T balt bald > beyaz (turk) abyat (semitic) 白的 baide white  
 (Al)L-B.[T](de)/[Q](de) > [[levante]] levkos lykos light lacu 𓃀𓈎𓆭 valk valg black bleach...  
@@ -42,3 +47,10 @@ BARGI   𒌐
 𓃧 #wpj [[wolf]] 
 𓃨 #wpj-wꜣwt 𓌈𓃧 white wolf <> *wĺ̥kʷos lykos 
 
+𒉆𒊑 nam-ri ار nawru "bright" like ray 𓇳 !
+namri 𒉆𒊑
+namrū 𒉆𒊒
+namru 𒉆𒊒
+namruma 𒉆𒊒𒈠
+namrūti 𒉆𒊒𒋾,𒉆𒊒𒌑𒋾
+namrūtu 𒉆𒊒𒋾 

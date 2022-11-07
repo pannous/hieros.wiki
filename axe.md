@@ -1,4 +1,4 @@
-[[𓌏]] axe  
+[[𓌏]] axe ≠ [[𓊹]] Aššur
 [[𓌎]] adze  
 [[𓍇]] adze  
 [[𓍈]] measure/nadzer  
@@ -25,7 +25,11 @@ Three near perfect matches for “axe”
 𔔼 | axe | балта balta palta 𓃀 𓏏 𓌏 panta 𔖝  
 𔔼 | axe | #ASCIA “axe” 𐌰𐌵𐌹𐌶𐌹 ⇔ 𔔣 Erz ARGENTUM  
 
-# [[part]] [[beat]]  
+Beil:axe
+pelican  πελεκάν (pelekán), πέλεκυς (pélekus, “hatchet”).  
+Compare Sanskrit परशु (paraśú, “axe”) and Ossetian фӕрӕт (færæt, “axe”). This word often considered a Wanderwort, with similarity to Akkadian 𒁄 (pilakku, pilaqqu, “wooden handle; spindle, harp”), itself from Sumerian 𒁄 (balag, “wooden handle; spindle, harp; possibly a split piece of wood or wooden wedge”); compare Arabic فَلَقَ‎ (falaqa, “to split apart”) and πέλεκκον (pélekkon, “axe handle”). This has led some to suggest that the Proto-Indo-European terms are ultimately borrowed through the Akkadian or a Semitic source. Furnée points to βέλεκκος (bélekkos, “kind of pulse”), suggesting a Pre-Greek origin.
+
+# [[part]] [[beat]]
 𒉻𒊒 	pat-ru  
 𒉻𒊒 	dagger, sword  
 ⇔  

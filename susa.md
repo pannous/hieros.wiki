@@ -1,8 +1,26 @@
 Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible  
 
-𜎾𜎅𜏂𜏔𜎅𜏧 ה Tamʿti <> 𒋁 •Šamaša
-𜑝 𜑞 𜑟 𜑠 Temi Demi Semi 𜑝 ≈ 𒋁
-𒋁  ŠEŠ2 Susa 
+𒌷𒋗𒃻𒀭 URU.šu-šá-an Susaⁿ
+
+𒈹𒂞𒆠 Susa  
+𒀭𒈹𒂞 Susanna (Goddess) ⇔ Isis ?  
+
+𜎒𜎗𜎂 Su-š-na Susa [[Elamite]]  
+𜎒𜑰𜎂 Sušina Susa  
+
+𓊃 𓈙 𓈖 𓆸  ši-iš-ni 𒅆 𒅖 𒉌  schön beautiful  𓆹  
+𓊃 𓈙 𓈖 𓆸  symšon?  
+
+Susa <> cedar 𒄑𒂞
+Iran <> EREN  𒄑𒂞 [[Elam]]
+
+𜰫 ≈ 𜰽 Karun river ?  
+
+𒋗𒀭𒈾𒆠 Šuanna [[Babylon]] ≠ Susanna Susa !?  
+
+𜎾𜎅𜏂𜏔𜎅𜏧 ה Tamʿti ⇔ 𒋁 •Šamaša  
+𜑝 𜑞 𜑟 𜑠 Temi Demi Semi 𜑝 ≈ 𒋁  
+𒋁  ŠEŠ2 Susa  
 𒂞 ŠEŠ4  Susa  
 𒂞 EREN Iran Elam  
 
@@ -10,27 +28,18 @@ Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible
 𒂞	EREN Iran < Elam  
 𒂞	𒋁	ŠEŠ4 ⋍ ŠEŠ2 Susa < ZATU-499 (proto-cuneiform)  
 
-𒈹𒂞𒆠 Susa
-𒀭𒈹𒂞 Susanna (Goddess)
 
-𒅤𒊭 𒀭𒈹𒂞   𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠
-Puzur-Šušina(k) Ensi of Susa,  šagin of Elam" 
+𒅤𒊭 𒀭𒈹𒂞   𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠  
+Puzur-Šušina(k) Ensi of Susa,  šagin of Elam"  
 
-𒋁  ŠEŠ2 Susa
-𒋁  •Šamaša?
+𒋁  ŠEŠ2 Susa  
+𒋁  •Šamaša?  
 
- šu-ši-na
- šu-š-na
-
-𜎒𜎗𜎂 Su-š-na Susa [[Elamite]]
-𜎒𜑰𜎂 Sušina Susa
-
-𓊃 𓈙 𓈖 𓆸  ši-iš-ni 𒅆 𒅖 𒉌  schön beautiful  𓆹  
-𓊃 𓈙 𓈖 𓆸  symšon?
-
+ šu-ši-na  
+ šu-š-na  
 
 # Susa known as Royal City
-Famous emblem : 𐇵 Lotus flower / Royal Rosette
+Famous emblem : 𐇵 Lotus flower / Royal Rosette  
 
 Susa inhabited from as far back as the 8th millenium BC, became important after the 6th.  
 
@@ -86,7 +95,7 @@ Daniel ⇔ Lion reverse
 Important Gods:  
 
 𒀭𒀝 Nabu (god)  
-𒈾𒀊𒅕 napir (god)
+𒈾𒀊𒅕 napir (god)  
 
 Father Adad: weather  
 Nusku: light and fire ⇔ [[𒀯]][[𒉢]] NUr:light 𒀭[[𒂟]]⇔ 𒃸 ≠ [[𒁔]] bright  
@@ -99,9 +108,9 @@ Humban: heaven and cedars ⇔ Humbaba ⇔ Enlil  husband of
 InŠušinak: Lord of Susa 𒀭 𒈹 𒂞 𒆠 (Ana-Muš-Eren-iKi) rišar napappair, "greatest of gods" ⇔ NinUrta  
 InŠuši[nak](nik): [[𓂺]] fertility god  
 Napiriša: 𒈾𒀊𒅕 napir.earth (consort:)  
-Napiriša: 𒀭𒀝 Nabu.riša (Riesen-Gott) 𒈾𒀊𒅕 napir 𓈖𓂋𓏏𓏯𓅐 ⲛⲟϣⲉⲣ "vulture"
-Kiririša: 𒆠𒊑 𒊑 ša mother mistress  =
-Pinikir: Phoenike Φοινίκη Phoenice [[Venus]]
+Napiriša: 𒀭𒀝 Nabu.riša (Riesen-Gott) 𒈾𒀊𒅕 napir 𓈖𓂋𓏏𓏯𓅐 ⲛⲟϣⲉⲣ "vulture"  
+Kiririša: 𒆠𒊑 𒊑 ša mother mistress  =  
+Pinikir: Phoenike Φοινίκη Phoenice [[Venus]]  
 Pinikir/Pinengir: love, sex and protection (Venus), also worshiped by Hurrian and Hittites!  
 Pinikir: kikki gilira, "mistress of heaven." (Humban), astral warrior deity (Phoenike), similar to Ishtar.  
 Hutran: war  
@@ -128,3 +137,6 @@ Much building: baked brick temple
 Nebuchadnezzar I defeated Elam, starting Dark Age  
 
 The role played by Susa, in southwestern Iran, is an intriguing one in the history of early writing; 184 documents are known from this site, all dated to the Uruk V phase or earlier. The first cylinder sealings on clay bullae are attested in Susa by the Middle Uruk period, far earlier than in Uruk itself.  
+
+𒀭𒈹 Isis <?> 𒀭𒈹𒂞 Susanna (Goddess) @ 𒈹𒂞𒆠 Susa  ⇔  
+𒀭𒈹𒂞 Susanna ⇔ ᵛInanna ♀ •Svianka 𓋴 𓋹 𓈖 𓐍  •Sbianka 𓋴 𓃀 𓇼 𓏤  star sΦαίνων  

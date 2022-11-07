@@ -4,6 +4,11 @@
 
 𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence ⇔ salam calm  
 
+𒋧𒈠𒌅   sum-ma-tu 🕊 𓏠 𓈖 𓏌 𓏏 𓅭 ǧumen-pato :
+𒋧𒈠𒌅   sum-ma-tu saeampati@Austronesian 🕊 sarampati ⇔ Malay merpati   
+𒋧𒈠𒌅   sum-ma-tu saeampati sarampati •salampati 𓆈 | dove | 🕊 salam  
+𒋧𒈠𒌅   šum-ma-tu sarampati < •çorumpati > columbus +++!?  
+
 
 [[War]] and peace  
 Inventions of 11000BC / 4200 BC [massacre](war) (State organized)  

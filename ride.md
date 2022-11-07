@@ -39,3 +39,9 @@ ride ⇔ Reck reçeᵇ ⇔ ridge rigga rig (“to rig a horse”) rüsten@Ross h
 𒊑𒁺 	soldier  
 
 𒊑𒆧 ri-kis: rack, assembly  √ rig  
+
+
+ii 12' 𒌑𒈠𒀪𒂊𒊒 𒇽𒊩𒁉𒋙𒌦  
+ii 12 ú-ma-ʾe-e-ru LÚ.rak-bé-šú-un  
+ii 12 ú- 𓅓 𓂝 𓃭 𓏤 𓃭 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓌝 󳈑
+ii 12 they dispatched their mounted messenger(s)  

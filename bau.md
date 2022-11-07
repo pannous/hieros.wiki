@@ -1,11 +1,19 @@
 Proto-Indo-European *bʰúHt, from *bʰuH-.  
 [𓊅](𓊅) Baut battlements abode bad bed beith porch?:  
+[[𓀨]]	Bauer	/ Maurer  
 [[𓉥]] 𓊁 palace  
 [[𓉺]] pillar 𓍉 𓎂 𓉐  
 [[𒂦]] ⇔ [[𒆟]] KEŠDA Kiste casa > house  
-[[𒁈]] barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  
+[[𒁈]] preike(stuhl) barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  
 [[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  
 [[𒂍]] 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
+
+𒀜   𒁀𒉌𒅀  
+ᵛADᵃ  ba-ni-ia
+Vadda baun-yo  
+Vadda born-I
+"The father wo installed me"
+
 
 𓊅 󴇢 󴇣 󴇤 󴇥 󴇦 󴇧 󴇨 󴇩 󴇪 󴇫 󴇬 󴇭 󴇮  
 𓊀 󴇔 󴇕 󴇖 󴇗 󴇘 󴇙 󴇚 󴇛 󴇜 󴇝 󴇞  
@@ -21,7 +29,10 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 
 𒁁𒆷𒋾𒊏	be-la-ti-ra	builder! ढ़ई baṛhaī.ter वर्धकि ᵇvardhaki "carpenter"  
 
+𒀊𒋾𒅅𒈠 bautiq.me 𓀨 √patāqu build [[𓊅]]  
+
 𒁀𒌋 𒁇𒁺  ba-u; bar-du "road" Bau™ via part path ⇔ 𒄷𒋼 route road  
+
 
 
 [[𓊅]] bauen as verb:  
@@ -34,6 +45,7 @@ Arabic بَنَى (banā) (بني (bny) root) : Hebrew בָּנָה (banah) [to 
 𒁀𒉡  ba-nu  •bauen [[bau]] ب ن ي  
 𒁀𒉡  build, to create, creator, engender, begetter, brick mold  
 
+𒅁𒁀𒌓 ibatu abbau, beat "destroy"
 
 bygger builder  
 bâtisseux builder  

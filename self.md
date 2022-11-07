@@ -20,7 +20,19 @@ sadiri selber [[bd]]
 𓆓𓋴  עצמי (g)atzmi сам 𓆓𓊃 आत्मन् ātmán خود xod.[[men]] idem ident  
 خود xod sat: satellite = self-elected select surrounding elite ⇔ ख़ुद xud खुद khud  
 
-𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ ⲙⲙⲟ⳼ (my)self ⇔ mono, mine, moi  
-me  
-ⲙⲙⲓⲛ ⲙⲙⲟ⳼ , ⲙⲙⲓⲛⲉ               emphasizing preceding pron. mostly poss.; own, proper, self  
-ⲙⲙⲓⲛⲉ ↔ ⲙⲙⲓⲛ     self  
+𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ ⲙⲙⲟ⳼ (my)self ⇔ mono, mine, moi me
+𓀀 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ , ⲙⲙⲓⲛⲉ               emphasizing preceding pron. mostly poss.; own, proper, self  
+𓀀 ⲙⲙⲓⲛⲉ ↔ ⲙⲙⲓⲛ     self  
+
+𓂋 𓂠 𓂟 [[manu]] re[[main]] ?
+
+# ramānu OWN, [[SELF]] 𓆓 𓋴
+ramānī 𒊏 𒈠𒉌 
+ramānikunu 𒊏𒈠𒉌𒆪𒉡
+ramānišunu 𒊏𒈠𒉌𒋗𒉡,𒊏𒈠𒉌𒋙𒉡
+ramānuš 𒊏𒈠𒉡𒍑,𒊏𒌋𒌋𒍑 
+ramānišu 𒊏𒈠𒉌𒋙, rama𒉌𒋙
+ramāniya 𒊏𒈠𒉌𒅀, rama𒉌𒐊
+ramānša 𒊏𒌋𒌋𒃻
+𓂋 𓌗 𓏝 𓄣 𓏤  ?
+𓂧 𓄿 𓂋 𓌗 𓏝 𓄣 𓏤 | self denial, self control |

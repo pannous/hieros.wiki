@@ -1,8 +1,11 @@
-𒆳 KUR international mega root cluster of urbanization cairns 
+𒆳 KUR international mega root cluster of urbanization cairns  
 
-[[𓊖]] √QVRbt⁴ ⊕  < G-B-R كبير баир bayır 🏔 > G-R-B-ᵀ [𓅨](𓅨) > ᶜorbit 𖥕 [[𓇽]]  
+√QVRbt⁴  < G-B-R كبير баир bayır 🏔 > G-R-B-ᵀ [𓅨](𓅨) > ᶜorbit 𖥕 [[𓇽]]  
+
+[[𓊖]] [[KAR]]  
 [[𓐍]]𓇳𓇶 [KARAD](Kurd) Kreis car عربية circle  
 [[𓏴]] cross [[𒉽]] KUR₂ [[χ]]  ⇔ γροθ ⇔ [[Kreis]] [[𓐍]] [[kur]] [[𓊖]] !  
+⊕ XOR ;)  
 
 𐊨 CARIAN LETTER Q  
 𐘾 𐀏 LINEAR-A/B SYLLABLE KA 𔕆 𔕇 𔕈 𐙝 𐙟  
@@ -35,14 +38,14 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓅨](𓅨) very great [𓅨](𓅨)𓂋𓏏 √gVrt < كبير [[𓅆]]  
 [𓈊](𓈊) kur(t) ⋍ (high)land 𒆳 KUR [[𓈉]] ≠ 𓈊 山  
 [𓈊](𓈊) cird [[𒆳]] 𓐍 𓆼 crk 𐘿 ⛼ 山 三 [3](3) vs [4](4) 𓊖 𐘾 quart 四 sìr  *hrids  
-[[𓈉]] coast #ḫst 𓐍 𓆼 𓋴 𓏏 𓈉 Kirgistan [[𒆳]] KUR-šat Karst
+[[𓈉]] coast #ḫst 𓐍 𓆼 𓋴 𓏏 𓈉 Kirgistan [[𒆳]] KUR-šat Karst  
 [𓈉](𓈉) kur ⋍ mountain (kur, gora, гора, gaara, ghor, girí 𐎙𐎗 ġr сан սար sɑɾ cerro ܛܘܪܐ kĩrĩma…)  
 [𓈉](𓈉) kur ⋍ mountain (кӯҳ, koh, har הר, 'ariya, 'urqu, ἄκρα,  … पहाड़ pahāṛ, grabis)  
 𓈉 [[curve]]s 𓈎 𓃀 𓄲 𓏛 ق و س q-w-s [[𓆙]] kurbent 𓐍  curve Kurven ⇔ [[kur]][[bend]]/[[wind]]  
 [𓊎](𓊎) cairn of grain 𓇤 𓊎 ksar قَصْر qaṣr granary / village  
 [[𓊎]] 𒅗𒊑𒋾𒇷  ka-re ti-li grain tell  
 [𓈎](𓈎)𓄿𓇋𓇋𓈒𓏥𓊎 grains / cairns 𒄥𒊒𒉡   gur-ru-nu   heap, pile  
-[[𓈎]] cairn گرد gird 𓈎𓄿𓄿𓀠 го́рка górka урэкэн kukkula גִּבְעָה givᵍá 𐎂𐎁𐎓 gbʿ colle > Hügel 丘 おか oka "hill" 𐌷𐌻𐌰𐌹𐌽𐌴 
+[[𓈎]] cairn گرد gird 𓈎𓄿𓄿𓀠 го́рка górka урэкэн kukkula גִּבְעָה givᵍá 𐎂𐎁𐎓 gbʿ colle > Hügel 丘 おか oka "hill" 𐌷𐌻𐌰𐌹𐌽𐌴  
 [[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 [[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz [[EARTH]] ⇔ [[half]]  𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ acre  Ἕρση Hérsē "dew"  
 [𓊖](𓊖) KAR = city כַּרְכָּא karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
@@ -56,7 +59,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 чуурга çuurga@Tuvan  carreg@Welsh  
 [[𓊖]] ⇔ 𓌨 𓂋 𓅱 𓀀 𓏥 men | Kurio, Kurd @ Kur …  
 [[𓊌]] Quartz քար kʿar, “stone”  खर khara “hard”  
-[[𓇥]] Korb secondary, but important link symbolically since Gobekli, see [[Elamite]]!
+[[𓇥]] Korb secondary, but important link symbolically since Gobekli, see [[Elamite]]!  
 [𓌝](𓌝)	Karbot 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 chariot 𓅨𓂋𓂋𓇋𓇋𓏏𓌝 chwarriet > 𓎡 𓄿 𓃀 𓏲 karaban caravan :  
 [𓌝](𓌝)	Karre/cart/wagon wagort ⲁϭⲟⲗϯ ⲁϫⲟⲗϯ  كارو karro ጋሪ gari qerre սայլ …  עֲגָלָה 車 车 chē® ठेला गाड़ी gāṛī  
 수레 sure 카트 kateu 달구지 vs caravan>araba < carabat  𒈥𒁍𒁕  
@@ -280,6 +283,14 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 
 𒆸𒆹𒆺𒆻𒆼𒆽𒆾𒆿𒇀𒇁𒇂𒇃𒇄𒇅𒇆𒇇𒇈𒇉𒇊𒇋𒇌𒇍𒇎𒇏𒇐𒇑𒇒𒇓𒇔𒇕𒇖𒇗𒇘𒇙𒇚𒇛𒇜𒇝𒇞𒇟𒇠𒇡𒇢𒇣𒇤𒇥𒇦𒇧𒇨𒇩𒇪  
 
+
+[[𒌷]] ᵏURU < [[𒆳]] KUR 🏔 > [[𒆠]] KIʳ :  
+
+𒆠𒆗 𒌷𒄩𒊑𒂊𒄩𒊍𒋫  
+qé-reb URU.ḫa-re-e-ḫa-as-ta  
+inside Mount Ḫarēḫasta (lit. “the city Ḫarēḫasta” ƒ)  
+
+
 𐎣𐎠𐎼 Kurgan ⇨ Kurg Krieg Guerre (k-a-r /kāra/, “army” Heer Caravan … [ker](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ker-)  κοίρανος 𓐍𓂋𓊤𓇋𓇋𓏏𓀜 (k)war … chariot  
 
 grotto cavern > Kuhlen > Höhlen गुहा gúhā laGer > layer,lair cave ᶜvault hollow hole  
@@ -410,3 +421,4 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 𒇻 cáera caora (Irish: sheep) *kaɸerūxs capter keyrrey ikerri ჩხური čxuri შხური šxuri  
 𒇻 ಕುರಿ kuri கொறி koṟi గొఱ్ఱె goṛṛe خَرُوف ḵarūf > Schaf כֶּבֶשׂ Turkic *sarïk ոչխար očʿxar һарыҡ сурӑх surăh كَبْش kabš  
 
+Қиыр Шығыс Qiyr Şyğys Far East  

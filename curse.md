@@ -1,4 +1,6 @@
-# curse ≠ [course](circle)  
+# curse ≠ [course](circle)
+
+𒌅𒃲𒌓 tu-rab-tu "ᵗcurse" <> corpse
 
 𓍲 𓈖 𓏮 𓀁 | curse | shun? ⇔ schimpfen  
 𓊹 𓌨 | curse  

@@ -1,6 +1,7 @@
-[𓋴](𓋴) S Γ ˢ -𐍃  󴚱
+S ⇔ SH  
+[𓋴](𓋴) S Γ ˢ -𐍃  󴚱 [[𓋿]]  
 [[𓈙]] Š S C  
-[[𓊃]] Z Ś  
+[[𓊃]] Z Ś ṣ ṡ 
 [[𓐠]] (late letter S against ambivalence) vs  
 [[𓆄]] ß s sh  
 [[𒋙]] ŠU2  
@@ -13,8 +14,6 @@ s' [[causative]]
 @s [[šešig]]  @g [[gunu]]  
 
 𐂑 spice = s+beith 𓉔  s+bái:白  
-
-⇔ SH  
 
 S | sign | meaning  
 --|------|---------  
@@ -87,7 +86,7 @@ SISKUR	|	[[𒀬]] | ⋍sacrifice 𒀫 AMAR × ŠE [[𒊺]] <<
 SU | sign | meaning  
 --|------|---------  
 šu | [[𒋗]] | 手 shǒu hand 𐀮 se 𒅆 ši  2. su,she,sein [[𒋙]]  
-SUr	|	[[𒋢]] | DER: [[leather]]  
+SUr	|	[[𒋢]] | DER: [[leather]]  ṣú ZU ≈ ŚA ṣā 𒈫 za 𒍝
 SU3	|	[[𒋤]] | serpent  
 SU4	|	[[𒋜]] | 𓂧 𓈙 𓂋 𓅟 red [[𒋗]]  
 SU6	|	[[𒅾]] | 𒅗 SU  
@@ -132,19 +131,8 @@ SUSBU3	|	[[𒈹𒁍]]
 SUŠ2	|	[[𒉌]]  
 
 
-IS3	| 𒀊
-IS IŠ | 𒅖 |  (da-ni-iš
-
-
-    𒁕𒉌𒅖 (da-ni-iš)
-    𒆗𒉌𒅖 (dan-ni-iš)
-    𒁕𒀭𒉌𒅖 (da-an-ni-iš)
-    𒆗 𒎙 (dan-niš)
-
-𒁕𒀭𒉡𒌝 (dannum, “strong, powerful”). 
-
-
-
+IS3	| 𒀊  
+IS IŠ | 𒅖 | 
 LATIN SMALL LETTER LONG S       ſ  
 
 see [[sh]]  [[su]]  

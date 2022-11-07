@@ -19,3 +19,7 @@
 𓋆𓏏𓊖||Te'burg|Lushte-burg / …➙1000 / Thebai ⇔ Gebail=Byblos ! / It was also often referred to as niw.t, which simply means "city", and was one of only three cities in Egypt for which this noun was used (the other two were Memphis and Heliopolis) /  it was also called niw.t rst, "southern city", as the southernmost of them. / Theben  
 
 𓋉 𓐍 𓏏 𓃒||cow|minoktaur / cownt 𓏠 𓈖 𓂝 𓏏 milktaur  
+
+# "The middle / core"
+𒆠𒆗 qé-reb [[core]]ba "in(side) / in(to) the core" inside, (in)midst 𒉠 ᶜURUB₄ •qarbal 𓁷 𓄣 [[reverse]]
+𒆠𒆗 KI.rib •Çerbes 𓋆 𓏏 𓊖 Thebes 𓌀 𓏏 𓈈 <> 𓃭 𓃬 𒌷𒉌𒀪 URU.ni-iʾ UR.Theonibᵒˢ 𓃮 <> Theo Nabu 𒀭𒀝 ☑

@@ -1,8 +1,16 @@
-# guerre  
+# guerre
 
+𒉽 KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
+
+𒉽𒃻 KÚR-šá enemy 𓐍 𓏏 𓆑 𓀀 𒉽𒎌 KÚR[dan]𓏥 𐎌𐎗𐎗 šrr™ "enemy"
+𒂷𒊑 ga-ri [[enemy]] 
 𒄀𒊒 	ge-ru guerre 	attack, to be hostile to ⇔ gir 𓂻  
+𒅅𒆠𒊒  ik-ki-ru guerre, be hostile
 𒃼 𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  
+𒄿𒄀𒊏 i-gi-ra make war
 
+𒉠 MURUB₄ martial 
+𒉠 #qablu qabli  ( 𒉠 , 𒃮 𒇷 )  ; qablu  ( 𒃮 𒇻 ) qabalšu  ( 𒋡 𒁄 𒋙 ) Kabale > quarrel > guerre 
 
 𓇉𓂝𓏮[[𓅪]] gvar > war  
 
@@ -36,3 +44,5 @@ guerre < courir •𓐍𓂻 < [[circle]]
 𒂡  šir₃ : 𒆟 Geschirr giscirri “trimmed” skeran “to shear” *(s)ker- “to cut” ƒ/2  
 𒆟  gir₁₁ girth ⇔ Gurt girder girdle cord  *gʰerdʰ- “to encircle“  
 𒆟  gir₁₁ | yoke | ярмо́ jarmó ꙗрьмъ jarĭmŭ ⇔ 𒂡 ḫir PIE *h₂er- “to join”  
+
+𒀀𒈾𒃼 a-na-qar ana'guer "tear down" (cities to the ground)

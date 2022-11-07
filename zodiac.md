@@ -1,4 +1,4 @@
-# zodiac  
+# zodiac
 [Dendera_zodiac](https://en.wikipedia.org/wiki/Dendera_zodiac)  
 ![](https://i.pinimg.com/originals/b9/24/53/b92453c6c7eb044dd2e57e435cbc977c.jpg)  
 

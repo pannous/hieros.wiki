@@ -5,9 +5,10 @@
 𒈹 MUŠ [[Mother]] Maria [[Venus]] ᵛInanna < Susanna :  
 𒈹 MUŠ Ma'Ishtar Mistress  
 
+𐎶𐎠𐎫𐎠 (m-a-t-a /mātā/)
 
 𓅐 𓏏 𓁐   mother|Mut.IA ⲙⲁⲥ ⲙⲁⲩ magt  
-𓅐 𓏏 𓁐   mother [[nature]] (vulture)  
+𓅐 𓂋 𓏏 𓁐   mother [[nature]] (vulture)  
 𓄟 𓋴 𓏏 𓁒  maestra / mesther / mother mistress  (Marista?) ⲙⲁⲥ  
 𓂝 𓅓 𓂝 𓏏 𓈇 𓏥|a'MUD|mud Matsch < mulch < muldeins < 𐌼𐌿𐌻𐌳𐌴𐌹𐌽𐍃  
 𓂸 𓏏 𓁐   mother|Schamuts חָמוֹת < 𓈙 𓅓 𓏏 Schwiegermutter > ϣⲱⲙⲓ  

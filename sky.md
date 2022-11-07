@@ -5,6 +5,12 @@
 
 𓎡 𓎡 𓇰 ki-ik "sky" 𓇯 @ Elamite ⇔ 𒆪𒊌 ku-uk "roof circ ciel 𓁹 𓁺 𓁻 𓁼 𒅆  
 
+𓈎 𓃀 𓎛 𓅂 | sky | "Kuppe" [[cover]] <> cephal [[Kopf]] 𓈎 𓃀 𓏁 qub… / Kipp…
+𓈎 𓃀 𓎛 𓅱 𓏁 𓅭 𓏥 𓈉 | sky | Kuppe "sky camber"
+
+
+
+𓈙 𓆄 𓅱 𓀭 | Shuᵇ | sky / air
 
 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | asman @ Persia! ažənna ajenna igenni @ Berber  
 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | sama@Hausa samo@Kush shimmel הימל 𐌷𐌹𐌼𐌹𐌽𐍃 sky[[men]] shamash  
@@ -14,3 +20,14 @@
 # [[air]] ⋍ sky
 𓅃 𓄿 air < арв arv < europe 𓅆 !  
 
+
+
+
+Maybe with modern reflections: 
+আকাশ akax
+күк kük
+ошъуапщэ oŝ°āpš̍ă "sky"
+ᠠᠪᡴᠠ abka
+ⲫⲉ phe pe
+
+https://en.wiktionary.org/wiki/sky/translations#Noun

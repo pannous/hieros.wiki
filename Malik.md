@@ -1,9 +1,20 @@
+王 ≈	 A̲̅  𓌺̲ "mark" מָרָא mārā marquis Markus  
+
+መራ mära = lead <> 𒁈 BÁRA Führ…
+መርሐ märḥä
+መረሀ märähǝ
+
+𒂷𒆠 mal-ki malik "ruler"
+
+𒂷𒆠 GÁ~KI ≈ king
+
 malik “king”  
 
 mālik मालिक  
 
 
-𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]]
+[[𒌋𒌋]] MAN menar = manage [[𓏠]] ⲙⲁⲗⲗⲟⲛ
+𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]]  
 
 Malku=šarru (king/[[shar]]) in Kassite  
 
@@ -15,3 +26,7 @@ Malku=šarru (king/[[shar]]) in Kassite
 
 𒈠𒇷𒆪 	ma-li-ku  
 𒈠𒇷𒆪 	adviser, counsellor  
+
+myakã
+
+導く みちびく michibiku

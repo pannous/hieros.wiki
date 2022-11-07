@@ -1,22 +1,24 @@
-𓂋 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 re/ri/ir in Elamite   
-𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾 
+𓂋 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 re/ri/ir in Elamite  
+𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾  
 ⵔ R @ Berber  
-𓇳 RA REЯ 
-𔖱 𔖲 r
+𓇳 RA REЯ  
+𔖱 𔖲 r  
 Ր/ł/ƚ  
 [[𓂋]] [[𓎫]] [[𔐙]] [[𒊒]] [[𒌋]] [[𒊕]]  
 [[𓂋]] ⲣⲱ⳼ round [[rad]] [[𓇳]]  
 [[𓇳]] Ra Re 日 rì रवि ravi ray rana  
 [[𓍯]] RHO rogue  
-[[𓏲]] whirl  
+[[𓏲]] whirl whound "100" rho ϱ ρ
 [[𓏌]] urn  
 [[𓄿]] Aar  
 [[𓂝]] arm  
 [[𓂝]] Я > YA ⇔ yad  
-[[𓂋]] 𓂝 𓏏 let  󳊁 󳊂 
+[[𓂋]] 𓂝 𓏏 let  󳊁 󳊂  
 [[𔗲]] lái₂  
 
 [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
+𒋒
+𒊒 ≈ 𒑊𐎍̲ RU ≈ 𒊑 ≈ 𒀸𐎍 RI 𐎍 R/L IR 𒅕 𒀼 𐎼 	Ra 𒋤 𒋃 ≈ 𒋰𐎍̲ ≈ 𒀸𒁹𒁹𒁹𒁹 ≈ 𒉣 #rubi •Erbe rubûm "prince"
 
 phone|sign|meaning  
 --|------|--------  

@@ -1,5 +1,7 @@
 # bear ⇔ [ⲃⲁⲣⲟⲥ](heavy)
 
+𒊊 PIRIĜ [[𒊍]] ursa  
+
 1. [[heavy]] burden  
 
 𓃀 𒁇 bar  
@@ -19,6 +21,12 @@
 𓄿 𓍿 𓊪 𓀋 | load | a'товар à top'ar <<++? > بار bar bare *bʰer- [[bear]] ппар p̄ar բեռ beṙ φόρημα phórē  
 
 𒁀𒁀𒇻 	ba-ba-lu | bring, leader, to carry | √ bear  
+𒌑𒁉𒇻 ú-bi-lu ü-bearu bring over
+
+𒌑𒂟𒁉𒌅 𒌑𒁉𒇻 𒀉𒋾𒋙  
+ú-ṣab-bi-tu ú-bi-lu it-ti-šú
+u-seized    ü-bearu withi su
+taken with him
 
 
 𒂟𒁉𒇻 	zab-bi-lu  
@@ -27,7 +35,7 @@
 
 𓂧 𓈖 𓋴 𓍖 𓊌  
 
-2. Bären 󳧖 󳥴 󳥵 󳥶 󳥷 󳥸 󳥹
+2. Bären 󳧖 󳥴 󳥵 󳥶 󳥷 󳥸 󳥹  
 
 𒁍 buʳ bear in 𒁕𒁍 	da-buʳ the Bear דבא debā 大 !  
 

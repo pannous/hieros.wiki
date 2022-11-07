@@ -16,7 +16,9 @@ All plural / dual forms -r -n -ti are present in Egyptian and confused:
 𓁹 𓏏 𓏮       eyes ⲓⲁⲧ⳼ eyeth  ido@Hausa  
 𓂝 𓈖 𓁹       eye     Auᵍen ein 1 eyen ዐይን ʿäyn yǎn 眼 𒅆 IGI / īnu 𒌋*𒈨 10*100=1000(𓆼)  
 
-Plural -η –ες -es not attested in Egypt (?)  
+Plural -η –ες -es not attested in Egypt (?), only via 𓋴𓈖𓏪 𓋴𓈖𓏥  their :
+
+𒉿𒄿𒋙𒉡 pi-i-šú-nu Phressen "their mouths"  ( bound plural pronouns )
 
 
 Following our [Axioms](Axioms) we try to determine earlier more complete forms  

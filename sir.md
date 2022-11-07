@@ -4,15 +4,43 @@
 
 [[Vesir]] Æsir असुर asura Ahura 
 
-𓊃 𓏤  sir: man (𓊃 [common](common)er > human )  
-𓊃 𓇋 𓏤 sir: man  
-𓊃 𓆰 𓏤 sir: man  
+𒋝𒊒 zík-ru Zeuger
+𒋝𒊒 zík-ru ז־כ־ר z-k-r "male" > ד־כ־ר d-k-r *ḏikar- “man; male; phallus” dick
+𓊃 𓇋 𓀀 Zeuger sir "man"
+𓊃 𓇋 𓀀 Zeuger  > Decker Dicker Digger  ذَكَرِيّ ḏakariyy ܕܟܪܢܝܐ deḵrānāyā 
+
+𓋴 𓆼 𓄿 𓅱 𓀁 | remember | זָכַר zakhár secure store <> ז־כ־ר z-k-r "male" ?
+
+𓊃 𓇋 𓀀 Sir: man  
 𓊃 𓀀 𓏤  sir: some man someone  
-𓊃𓇋𓀀 Sir: man  
+𓊃 𓆰 𓏤 sir: man  
+𓊃 𓇋 𓏤 sir: man  
+𓊃 𓏤  sir: man (𓊃 [common](common)er > human )  
 
 𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]] [[gero]]nt  
 
+# 𓅭𓇳
+𒇽𒋗𒌓𒊕 | ˢEunuch | ⲥⲓⲟⲩⲣ siour סָרִיס sarís 𒌓 / ☼ / 𓅭𓇳 sir zar !? (  𒋗𒌓 cheiro/sū́ra/सूर ) 
+
+# sir syrer
+𓋴 𓇋 𓎛 𓃶 < 𒃻𒄣𒋾 šá-qu-ti šáquti "high"
+𓋴 𓇋 𓎛 𓃶 | exalted | 𒍢𒊏𒀀𒋾 ṣi-ra-a-ti 
+
 𜐇𜏩𜎅 zemt "Lord" <> 𓊃 𓀀 𓏤 complement
+
+𒊩 SAL < [[sir]] in 𒊩𒅆 šalši •šrš third
+
+הזכיר hizkír
+הזכרה hazkará
+זיכרון zikarón 
+זכרון zikarón
+זכר zakhár
+זכר zakhár
+זכר zékher
+מזכיר mazkír 
+מזכירה mazkirá
+מזכרת mazkéret
+נזכר nizkár
 
 
 𒁍 SÍR sehr reich "rich" siôr@Romance sir@Elamite ⇔ 𓋴 𓇋 𓎛 𓃶 noble Syrer syrian  

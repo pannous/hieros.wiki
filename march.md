@@ -1,10 +1,14 @@
 [[𓈗]]  
-
 MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos ⇔ Meer?  
 
 𓅖 𓈙 𓂝 𓂻 | march | maschieren  
 
-𓐝 󴬯 󴬰 󴬱 march
+𒈠𒋃 ma-lak march  
+𒌑 𒈦 𒋓 ú-maš-šir út-marchir "abandon"
+
+MoϢe ⋍ march / move !
+
+𓐝 󴬯 󴬰 󴬱 march  
 
 [𓈝](𓈝) 𓅓 𓏏 𓂻 march (der Marsch)  
 𓈝 𓅓 𓂻 ⲙⲟϣⲉ    march, move  
@@ -17,9 +21,11 @@ MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos �
 𓅓 𓇋 𓂻 come!     move! march!  
 𓅓 𓂝 𓇋 𓂻 come ≠ 𓉐 𓂋 𓂻 partir 𓅧 𓈎 𓂻 shaqir ≠ 𓐍 𓊪 𓂋 𓆣 happer"  
 
-𓉔𓄿[[𓂻]] mesa.ir marschier / cursa.[[ir]]  
+𓈝 𓅓 caminar  
 
-⇔ [[marsh]] 𓆷𓄿𓊃𓂻  
+𓉔 𓄿 [[𓂻]] 1. hurry 2. mesa.ir marschier / cursa.[[ir]] hurry  
+
+⇔ [[marsh]] 𓆷 𓄿 𓊃 𓂻  
 
 marsh ⇔ march :  
 
@@ -27,3 +33,11 @@ marsh ⇔ march :
 𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | Scots s'courtry  
 
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة AR++% !  
+
+
+
+# [[Moses]] Messiah Marschierer
+
+Some interpreters of the Quran took the word masīḥ to be derived not from the root m-s-ḥ, but rather from the root s-y-ḥ, meaning 'to travel', believing Jesus to have received this title because of his itinerant lifestyle.  
+
+皋 (bái)gaō	bank/marsh 皈 guī go with so.

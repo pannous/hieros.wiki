@@ -1,5 +1,8 @@
 [[con]]  
 
+[[send]] 𒈾𒋙𒉌 na'šuni™  bring (an/syn…)
+
+
 ϫⲓⲛ- ⋍ -ing  
 
 ϫⲓⲛ- Common SYN- CON- !!! ϥⲟϫ TAN.ZEN [tha[in]+ä(n)+syn]  

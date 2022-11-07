@@ -1,5 +1,5 @@
-# dense дэнс dēnsus PIE *dens- (“thick, dense, massive”).
-𓂧 𓈖 𓋴 𓍖 𓊌 þungur tungur tung "heavy"
+# dense дэнс dēnsus PIE *dens- (“thick, dense, massive”).  
+𓂧 𓈖 𓋴 𓍖 𓊌 þungur tungur tung "heavy"  
 𓂧 𓈖 𓋴 𓍖 𓊌 þyngd дэнс dense = weight(y) dank   ⇔ жин jin težina тегло́ tegló dagsen ?  
 𓂧 𓈖 𓋴 𓍖 𓏜  წონა čˀɔnɑ… ˈt͡sɑnəɾ ծանր canr წონა c̣ona (•con…?) Armenian ∈ PIE ⇔ 𓎷 cone stone cân nặng trọng lượng 重量  
 𓂧 𓈖 𓋴 𓍖 𓊌 χensa < ахьанҭа	ɑχʲentʰɑ << all Caucasian >>  
@@ -11,14 +11,15 @@
 𓂧 𓈖 𓋴 𓍖 𓊌 •χειρnόs > 𒋗𒉿𒀀𒊒𒍑	/suwārus/ schwer  
 𓂧 𓈖 𓋴 𓍖 𓊌 dãssu @ Hittite δασύς деза	dezə  
 𓂧 𓈖 𓋴 𓍖 𓊌 de.nakkis 𒈾𒀝𒆠𒅖 @ Hittite <<<  
-𓂧 𓈖 𓋴 𓍖 𓊌 dang dank tunk ತೂಕ tūka @ Dravidian <> thick dick
-𓂧 𓈖 𓋴 𓍖 𓊌 canathta കനത്ത kanat̪t̪a @ Dravidian
-𓆓 𓈖 𓋴 𓍘 𓏜   qanathta കനത്ത kanat̪t̪a @ Dravidian
+𓂧 𓈖 𓋴 𓍖 𓊌 dang dank tunk ತೂಕ tūka @ Dravidian ⇔ thick dick  
+𓂧 𓈖 𓋴 𓍖 𓊌 danniš [[𒆗]]𒉌𒅖 [[𒁕]]𒉌𒅖 => ú-dannina  𒌑𒆗𒉌𒈾 strenthen  
+𓂧 𓈖 𓋴 𓍖 𓊌 canathta കനത്ത kanat̪t̪a @ Dravidian  
+𓆓 𓈖 𓋴 𓍘 𓏜   qanathta കനത്ത kanat̪t̪a @ Dravidian  
 
 [[𒂂]] DUGUD  
 [[𒄋]] #ditānu titans  
 
- 
+
 Basque astun 𓊌 ⋍ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖𓋴𓍘𓏜  
 
 𒋗𒉿𒀀𒊒𒍑		 /suwārus/ schwer "heavy"  
@@ -31,7 +32,7 @@ Basque astun 𓊌 ⋍ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖�
 𓍖 𓊌 ⲃⲁⲣⲟⲥ [[heavy]] ⇔ 𓍖 πῠρός 𓊌 πέτρα pétra [[bear]] πῦρ 𒌨𒁉𒌅 ur-bi-tu 𓊌  
 𓃀 𓅡 𓄿 𓎼 𓈗		thick παχύς pakhús packed  π ⋍ ת  
 𓃀 𓅡 𓄿 𓎼 𓈗		thick (of fluids) þaig *þek Estonian: paks bthick تخين taḵīn  
-𓃀 𓅡 𓄿 𓎼 𓈗  బరువైన baruvaina
+𓃀 𓅡 𓄿 𓎼 𓈗  బరువైన baruvaina  
 
 𒄖𒁀𒊒 	gu-ba-ru (copper) bar, (metal) bar, ingot  
 

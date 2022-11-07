@@ -1,3 +1,7 @@
+𓎛 𓊪 𓏏 𓂘 | embrace | ဖက် hpak[t] ≈ pack ≠ beat 
+
+
+
 𓅭 𓏏 pato bātu bat 
 𓄿 𓊪 𓂧 𓅬 | duck , bird | <> [[𓅭]] bat = duckyt 
 

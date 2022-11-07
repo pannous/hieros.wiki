@@ -1,12 +1,18 @@
 [𓂋](𓂋)  [[ma]]rub₆  
 [[𒌙]]   ma.r mur murub₆ mouth / middle  
 [[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])  
+囗 kou kʲap@Luri Klappe
 
-# [[π]]rund ⇔ front  
+𒉿𒄿𒋙𒉡 pi-i-šú-nu Phressen "their mouths"  ( plural pronoun )
 
-# π𓂋 [[π]]rund  φάρυγξ phárunx, “throat” բերան beran burnà “mouth” frūmen “larynx, throat” > فَمّ famm  
+𓍇 meshtiu "mouth opener" <> ᵐ[[adze]] [[mace]] [[metz]] [[𓍈]] measure
 
-# [[π]]mouth / pu[[ma]] pheme فَمّ famm famous  
+
+# [[π]]rund ⇔ front
+
+# π𓂋 [[π]]rund  φάρυγξ phárunx, “throat” բերան beran burnà “mouth” frūmen “larynx, throat” > فَمّ famm
+
+# [[π]]mouth / pu[[ma]] pheme فَمّ famm famous
 
 le PUᵏ > lip  
 𒅗 pû “mouth” بق boʿ  

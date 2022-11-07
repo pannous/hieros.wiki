@@ -1,3 +1,5 @@
+To distinguish the Turk language family, the region of Turkey is referenced as [[Anatolia]].
+
 The Turk language family is an oddity which can still be linked to the superfamily  
 
 "Turk" was often more of a loconym than an etnonym, as was "Tartar".  
@@ -79,7 +81,7 @@ The silence of ğ was captured perfectly by philosophical logicians:
 
 
 
-# Some matches of Turk in Sumerian and Egyptian  
+# Some matches of Turk in Sumerian and Egyptian
 
 𒊒𒁳𒌅   ru-ṭib-tu rutubetli  
 𒊒𒁳𒌅   damp ground, dampness  

@@ -10,7 +10,7 @@
 
 𒅈𒁍  ᶜar-sup-pu  carp  
 
-𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋 Karpfen [[cod]]  
+𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋 Karpfen [[cod]] 𒆓 KAD5 
 
 IL  𒅋> > 𒅍 IL2 > 𒀧 IL > 𒀠 AL Aal > 𒀦 KAD3 cod  
 

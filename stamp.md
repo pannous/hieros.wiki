@@ -1,5 +1,9 @@
 𐱃𐰢𐰍𐰀 s[tamga](https://en.wikipedia.org/wiki/Tamga)  
 
+Preceded by Bulla [[seal]] 8th millennium BC onwards
+
+The Halaf culture saw the earliest known appearance of stamp seals in the Near East, first made in the 4th millennium BC, and probably earlier. 
+
 https://en.wikipedia.org/wiki/Ancient_Near_Eastern_seals_and_sealing_practices  
 
 Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals during the late [[Ubaid]] and early [[Uruk]] period in [[Susa]]  

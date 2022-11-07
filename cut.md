@@ -1,12 +1,19 @@
-## CUT ⇔ [[CHOP]] ϣⲱⲡ  
+## CUT ⇔ [[CHOP]] ϣⲱⲡ
 
 [[𒃰]] GAD [[cut]] coat Kleid 𓋮 𓋳 garment  
+
+𒋻 qud, qut, kud, kut [[cut]] :
+𒄑 kiṣ ≈ cuts  in 𒋻𒄑 nakiṣ "cut off neck"  
+𒆜 kaṣ ≈ cuts in 𒈾𒆜 nakaṣ "cut off neck"  
+𒆠𒍪 kiṣu₂ ≈ cuts in 𒅅𒆠𒍪 ik-ki-tsu "cut off" vs kizu coach
 
 𓌪 ⋍ [[𓌫]] 𓌨 katá ⇔ 󴜧 󴜨 󴜩 󴜪 󴜫 󴜬 󴜭 cut, knife, grind  
 
 𓌪 𓋴 @ 󴙮 󴙯 󴙰 󴙱 󴙲 󴙳 󴙴 󴙵 󴙩 󴙪 󴙫 󴙭 󴙬 Schnitt *snidiz PIE *sneyt- (“to cut”)  
 
 𓌪 𓋴 ≈ 𓋴 𓎡 *(s)ker 󴙫 “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]] caedō “I cut, hew”  
+
+𒅅𒋢𒋢𒆪𒊒𒊻 ikᵘtsu-suᵖku-ru-uzᵉ 'cut'separate "devide"
 
 [[𓍬]] ⇔ 󴙭 ⇔ 𓋴 𓍿 𓍬 *(s)ker 󴙫 “to cut” 󴙬  
 
@@ -27,7 +34,12 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 
 𔕿 #culter knife  𔕺𔕻𔕼𔕽𔕾𔖀𔖁  
 
-# (under)cut ⇔ reduce (lower) :  
+
+# part ≈ gate ≈ cut
+[[𓉐]] ≈ [[𓊀]] káᵗ 𒆍
+𒂷𒁺 ga-du geteil "part"
+
+# (under)cut ⇔ reduce (lower) :
 𓌨𓂋 ϧⲁⲧⲁⲣ⳼ katar κατά katá κάτω káto cata- (ϧ Khai) ʱunder, downwards  
 𓌨𓂋 ϧⲁⲧⲁⲣ⳼ ϧⲁ- ϧⲁⲣⲟ⳼ hinter ᵏunder [[𓌨]] care ⇔ [[ante]]  
 
@@ -119,7 +131,7 @@ Schneide [[Scheide]] sheat sheathe 𓄞
 𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam  
 
 
-# [[scrit]] script  
+# [[scrit]] script
 𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc  
 𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE *kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
 𓎡 𓄿 𓏏 𓀁 | plan | [[causative]] σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”  
@@ -189,7 +201,7 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 𓎛 𓆰 𓈖 𓏏 𓈙       swampy lake, watercourse    chemp ⋍ swamp / ⇔ / Kanal! :  
 𓎛 𓆰 𓈖 𓏏 𓏯 𓈘 𓈇       swampy lake, watercourse  
 
-# ⋍ slaughter  
+# ⋍ slaughter
 𓋴 𓆑 𓏏 𓌪 𓀜 | slaughter | 𓆑 > lui lach  
 𓊃 𓆑 𓏏 𓌪 𓀜 | slaughter | Schnitt ⇔ [[cut]]  
 𓈙 𓂝 𓏏 𓌪 𓏥 | slaughter | 𓂝 > L (Elle)  

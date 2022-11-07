@@ -1,17 +1,24 @@
-# Ashur Assur ⇔ [[Shar]]
+# Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar
 
-𒀭𒊹 Aššur  
-𒀭𒀸𒋩 Assur  
+𒀭 ≈ 𒐀𒁹 
+𒀭 𒊹 ≈ 𒐀𒁹𒎗 Aššur
+𒀭𒊹 ≈ 𒐀𒐼 Aššur <>  𒃻 šá 𒀸𒐼 ≈ 𒋩 𒉻 šar Ašur 𒀭𒊹 Aštar 𓇼 [[Ishtar]]
+𒀭𒊹 ≈ 𒀸𒋩 Assur  
+
+𒁹 dašer 10 ᵈašur עֲסַר ʿăsar עַסְרָא ʿasrā 
+𒁹 dasher 10 ᵈassur ዐሥር ʿäśśər  <> 𒀭𒁹 ᵈ[[Ashur]]
+
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
 Assyria Syria  
 
-𓈙 𓆄 𓅱 𓀭 | Shu | "Sky" air God <> Salam (peaceful) dry, Shu and Tefnut first couple of the Ennead
+𓈙 𓆄 𓅱 𓀭 | Shu | "Sky" air God ⇔ Salam (peaceful) dry, Shu and Tefnut first couple of the Ennead  
 
 𓇳 •šura хур xur Sarah 🌞 sun  
 
 𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒃻 𒋩 𒉻 šar Ašur [[Ashur]] 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
 
 [𓆼](𓆼) thazar 1000 >  هزار hezâr हज़ार hazār [[taur]]  
+[𓆼](𓆼) thazar > հազար   hazar > azar > [[Ashur]]  𒀭 𒋩 𒀸𒃻 𒀸𒐼  as+ur 𒀸𓃾 << 𒐀𒐼 𒐀𒃻  
 
 𒀾𒋗𒊏𒅀 Aššūrāyu Ἀσσυρία Assuría Assyria  
 
@@ -53,3 +60,9 @@ Cuneiform spellings Logograms 	Phonetic
     𒀸𒋩𒆠 (aš-šurki)  
     𒀸𒋩 (aš-šur)  
     𒀀𒋩 (a-šur)  
+
+
+
+𒂍𒄯𒊕𒃲𒆳𒆳𒊏 𒂍 𒀭𒊹
+é-ḫur-sag-gal-kur-kur-ra É AN.ŠÁR
+Eḫursaggalkurkurra™ ( Eḫur-ziggurat ) , 𒂍(temple of) Aššur!    

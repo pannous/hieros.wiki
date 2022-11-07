@@ -1,3 +1,9 @@
+[𓅄](𓅄)  
+[𓇊](𓇊)  
+[[𓇇]]  
+[[𓇉]]  
+[[𓆰]]  
+
 see [hair](hair) [her](her)  
 
 Har Hor Häher Horus Harbicht Hor[bird](bird) Harbinger  

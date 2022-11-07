@@ -1,6 +1,10 @@
 𓁷 [[Top]] > Cop > [[Super]] Duper Hyper über over [[up]] [[ob]]  
 
-# semi unfamiliar suffix -up -ab [[part]]  
+𒌒 UB UP •qup 
+
+𒆤 KUP4	
+
+# semi unfamiliar suffix -up -ab [[part]]
 [[cut]] [[up]] [[chop]] …  
 
 כ־א־ב suffer @ cephal?  

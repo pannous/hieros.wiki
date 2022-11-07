@@ -18,17 +18,19 @@
 [[𐁄]] DWO dad dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  
 𔔂𔔃𔔆𔔇𔔈𔔄𔔅 Anatolian Hieroglyphs  
 
+[Δ](δ) deltal 𒈦𒄘𒃼 dalla2 dala2 ‘thorn, pin, needle’ PIE  *dholg-o- ‘thorn, pin, needle’ 𒊑  
+
 # DU
 𓏙  𓏚  
-𒌇 𒆕  
-
-𒀉𒁺 	ed-du •edgy	pointed  
-
-[Δ](δ) deltal 𒈦𒄘𒃼 dalla2 dala2 ‘thorn, pin, needle’ PIE  *dholg-o- ‘thorn, pin, needle’ 𒊑  
+𒌇 𒆕 [[DO]]  act
+𒁷    [[DON]] give 
 
 𒌇𒆕 DU 2 𓏙𓇮𓏚 DURA 3 [[dual]] 𓈋 [[𒁲]] DI [[𒉌]] DIG [[𒐀]] DIDLI  
 
 [[𒄭]] DU 𒌷𒄭 ERIDU 𒉣[[𒆠]] ⇔ [[𒁲]] DI [[𒉌]] DIG [[𒆕]] DU [[𒌇]] DO [[𒌌]] DUʳ [[𒌓]] day [[𒐀]] DIDLI [[𒀸]] DILI [[𒁹]] DASH 𒁍 DUR 𒋖 TA  
+
+𒀉𒁺 	ed-du •edgy	pointed  
+
 
 🌙 TAL 달 tal タta 多 duor dyear 月 yuèri 曰yuē 日rì  于 Yú  
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋  

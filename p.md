@@ -1,18 +1,52 @@
+𒉺 𓃀 𓃀 pod [[pair]] 𓊹 πⲛⲟⲩϯ panji bander banner
+
 𓊪 𒇥 PÚ pool "source"  
+𓊪 𑀩 b @ Brahmi vs π 𑀪 𓉐 bh  
+
+𒉺 PA
+𐠞	pa	𐠟 pe 	𐠠 pi 𐠡 po 𐠢 pu  
+𐀞	pa	𐀟 pe 	𐀠 pi 𐀡 po 𐀢 pu  
+𐘂	PA	𐘜 PE 	𐘢 PI 𐘊 PO 𐘫 PU    𐘪/𐘜 PE/PU?   
+𜑹 po 	𜎩 pe 𜒔	pu 𜑾	 pa 𜎯	pi  𜐣 py  
+π ≈ 𐘂    𐠡 ≈ P   𜑾 ≈ 𐤐  𜑹 ≈ [[part]]
+
+𓊪 ≈ ⰱ պ in hieratic ⇔ 𓆷 bog ?  
+
+𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )  
+𓊪 ≈ 𓈟 𜎯 Brunn  
+𓊪 ≈ 𓏊 𜎯 pot 𓊪 𓅮 𓊃 𓏋  
+𓊪 ≈ 𓏡 bottle  
+𓊪 ≈ 𓐦 pair  𓈞≌𓈟 
+𓊪 ≈ 𓏑 bake- 𓇤 pile
+𓊪 ≈ 𓍏 𓍐 pounce beat ?   
+𓊪 ≈ 𜒔 𓉺 𜑙 𓎨 𜑜 𜑚 𜓒 pu₂
+𓊪 ≈ ph ≈ [[𓇦]]	flax  
+
+𓊪 𓏲 𓇋 𓏲 𜐻 p₂ Φ phι 𔗬 wi 𓊪|𓊪 φ ψ Ψ [[part]]  
+
+𓊪 @ [[𓐠]] [[SP]]  
 
 𓃀 𒉺 [[𓊪]] [[𔕷]] [[𓃀]] ⇔ [[𒁁]] BÀD  
 
-π ⋍ Ⲡ ⲡ ⋍ 𓊪 𓅮 𓄿 ⋍ 𓃀 𓍢 𓇩  
+[[𓉐]] ≈ π ⋍ Ⲡ ⲡ ⋍ 𓊪 𓅮 𓄿 ⋍ 𓃀 𓍢 𓇩  
 
-ⰱ 𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  
+
 
 𓆶 pure 𓊪 𓅱 𓆶 𒉿𒂖;𒁁𒌌	pi-el; be-ul piel beul bloaz  
+
+𒎕 PIR > vier [[4]]
+
+𒁹𒁹𒁹𒁹 ≈ p(r) in   micro radical component 
+𒂍 ≈ 𒋰𒁹𒁹𒁹𒁹 ≈ 𓉐 [[port]]
+𒉣 ≈ 𒀸𒁹𒁹𒁹𒁹 "prince" 𒉣 #rubi •Erbe rubûm  see [[p]] [[r]]
+
+
+
+𒉺 pa 𓃀 պանիր panir पनीर panīr pendir penir "cheese" 𓃀 ;)  
 
 [[հ]]  
 
 𐤐 piʾt "bend" pe 	𐤐 	pē 	mouth 	p [p] 	𓂋 	פף 	ܦ 	ف 	𐩰 	ፈ 	Ππ 	Pp 	Пп 𓂋 [[pro]]  
-
-𒉺 pa 𓃀 պանիր panir पनीर panīr pendir penir "cheese" 𓃀 ;)  
 
 [[𓊹]] ⲫⲛⲟⲩϯ  
 
@@ -53,3 +87,5 @@ PISAĜ3	| [[𒋄]] | piece/zack/ecke
 PISAN3	| [[𒊿]] | pischer-bucket  
 PU	| [[𒁍]] | pull  
 PU2	| [[𒇥]] | [PUR] pool [[𓊪]]  
+
+𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  

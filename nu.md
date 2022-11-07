@@ -1,8 +1,8 @@
 # nu
 
+[[𒉡]] NU ≈ ≠ no [[𓂜]]
 [[𒉢]]   NU11 nur 1/noir = light  
-[[𒉣]]   NUN  
-[[𒉡]] NU  
+[[𒉣]]   NUN  < un 
 [[女]]	nǚ nin 尼 ní, nì Buddhist nun
 [[𒊩]] nun nin
 [[mun]] feMinine woman  

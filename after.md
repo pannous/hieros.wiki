@@ -4,3 +4,8 @@
 
 𓈌	Axt	Achter horizon  
 𓊢	aHa	Ära era eher Ähre achter:after  
+
+𒌌𒌅 ul-tu ultu ultima ultra after
+𒌌𒌅 ulᶠtu after
+𒌌𒌓 ul-tú alter after
+𒌌𒌓 ul-tú out of #ištu

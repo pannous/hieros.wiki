@@ -2,6 +2,8 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 
 [[𓏅]]𓈖𓏏 front [[Kante]] > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí, ⲁⲑ 𓂜 𒀭𒋫 AN.TA (upper)  
 
+𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those" [[article]]
+
 𓈖 𓏏 | to | ante ⋍ anto ⋍ onto meta ?  
 𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
 𓈖 𓏏 ante an+to apposite anti 𐌰𐌽𐌳𐍅𐌰𐌹𐍂𐌸𐌹 versus face 𐌰𐌽𐌳𐌰𐌿𐌲𐌹 antagonist countenance  
@@ -26,6 +28,9 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 𓈖 𓏏 𓆑 	ntof m, nətta m @ Tarifiyt Berber  
 𓈖 𓏏 𓋴 	 	ntos f, nəttaŧ f @ Tarifiyt Berber  
 
+𒀀𒁲 a-di at/to
+𒀀𒁲 aⁿdi ante onto
+𒀀𒁲 ʷa-di to-wards
 
 𓈖 𓏏  ANTE reanalysis:  
 
@@ -81,7 +86,7 @@ Tocharian A [nātäk](ntr) “lord” (female counterpart nāśi “queen”; cf
 앉다 [anda](ante) “to [[sit]]”  
 
 
-# di [[2]] [[anti]] [[ander]]=2 < contra  
+# di [[2]] [[anti]] [[ander]]=2 < contra
 𒀀𒁕 a-da "fight, dispute? word riddle?" ⇔ 𓂝 𓎛 𓄿 / 𓇋 𓎛 𓄿 𓂡  
 𒀀𒁕𒈫   a-da-min3 #teşētu [[2]] dash [[𒁹]] ≈  
 𒀀𒁕𒌋𒌋  a-da-min "dispute, debate" ≈  
@@ -91,3 +96,5 @@ Tocharian A [nātäk](ntr) “lord” (female counterpart nāśi “queen”; cf
 
 𒀭𒈾 an-na™ "upper"  
 𒀭𒋫  an-ta "upper" ≠ yonder ≠ under  
+
+

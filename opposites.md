@@ -128,3 +128,11 @@ KUR Mountain ⇔
 𓋹𓈖𓐍 •nakhᵘᵐ נשם נָשַׁם nashám ܢܦܫ 𓂊 nâšam 👃 "breath, life"
 
 krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 shēntǐ 
+
+
+જૂનું jūnũ vs young
+տարեց tarecʿ vs 𒌉 TUR तरुण taruṇ / tinir tiny, young 
+
+𓋬 maat merit : meriḫtu 𒈨𒊑𒄴𒌅 me-ri-ih-tu untruth ¬maat cultural [[opposite]] !?
+
+𒀀𒆳 𒅆𒌨𒁴 amat limutti «mortal motives» "evil plans" ¬maat

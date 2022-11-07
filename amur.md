@@ -1,8 +1,10 @@
+𓌸𓂋
 𓌹MUR ⲙⲁⲓ amur < amicare [[care]] coeur [[𓄣]] quiero ♡  
+
+[[𓌹]] [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]]  
 
 Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר má'ger möger ⇔ [[measure]] ?  
 
-[[𓌹]] [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]]  
 
 𒈥 mar = 𓌻 amore 𒈠𒉿𒊒 	ma-ya-ru mayaru	مِحْرَاث  miḥrāṯ  
 𒈥 mar = 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 [[𓃗]][[𓌝]] ⇔ amicare  
@@ -16,6 +18,8 @@ Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר má'ger möger ⇔ [[
 𓌸 Hacke 𓌸𓂋 [[ha]][q̇war](https://en.wiktionary.org/wiki/%E1%83%A1%E1%83%98%E1%83%A7%E1%83%A3%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98) < ፍቅር fəḳr affection  
 𓌸 Hacke ma.hacken [mögen](moye) 𓌸 מעדר má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. ♡  
 𓌸 ⋍ 𓌻 ⋍ 𒈥 ⋍ 𒉿𒊒  pi-ru > pilu “plough” ⇔ philie 𓌸𓂋 polygamous (gram [[𓂋]])  
+
+𓌸𓂋 𒈪𒄫 mi-gir favour(ite)
 
 Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://camo.githubusercontent.com/316fe59307f5c2ff98338e8d2170276bc02385583f86001b9371b2cf761edc68/687474703a2f2f7777772e656779707470726976617465746f757267756964652e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30352f416e6369656e742d456779707469616e2d6172742d7468652d4c696279616e2d70616c65747465322e706e67)  
 
@@ -112,6 +116,15 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𒀀𒄯𒊓𒉡 	wild pigeon ⇔ peace + love!  
 
 
-# philie ⇔  
+# philie ⇔
 𒂊𒀳𒉡 	e-pin-nu  
 𒂊𒀳𒉡 	(seed) plough  
+
+
+𒈪𒄫  𒀭𒎌 𒃲𒎌
+mi-gir DINGIR.MEŠ GAL.MEŠ
+favourite of the great gods
+
+# α <> agápē
+ἀγάπη agápē > ага́п aháp > la'heb love
+It also connects with an Egyptian word for "plow/hoe" similar to german Hebel 𓉔 𓄿 𓃀 𓍁 𓂻 

@@ -8,3 +8,12 @@ D7 	𓁼  payn(t)   black eye paint (maska-ra)
 D8	𓁾  scheyn (schön! n+eyes=nice) ☑  
 D9	𓁿  reyn weyn creyn  => raufern ⇔ rain 𓂍  
 D10 𓂀  #wDAt WIT wissee weise Horphaine haarfein vane⋍seing  unversehrt(𓅱𓍑𓄿𓏏) eye of horus tρύφαινα 𓂀    𓂁   𓂂sol 𓂃brows  𓂄 𓂅title  𓂆 sta'/s't  𓂇 s'atul  
+
+
+𒄯𒊓𒉡 	ḫur-sa-nu KurShanᶻ  “mountain”  
+𒄯𒊓𒉡 	murⁿsa-nu “mountain”  
+
+𒄯 ≈ 𓁹 in [[mir]] [[moyn]]™
+𓌵 āmurma 𒀀 𒄯 𒈠
+𓌵 ēmurma 𒂊 𒄯 𒈠
+𓌵 īmurma 𒄿 𒄯 𒈠

@@ -226,9 +226,7 @@ er- ⲉ-  to
 [[main]] => remain  
 main => [[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ   arrest, restrain  
 
-
-
-
+# 𒋗 šu
 𒄩kud:cod-fish ⇨ 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
 ge-…  german prefix (Gesicht, Gehör, Glaube)  
@@ -236,7 +234,7 @@ be-…  german prefix (Begriff, believe)
 q’…  q’nosva 𓂉 ყნოსვა q̇nosva (smell) 𓐍.[[nose]]𓂉  
 𓐍…   𓐍𓈖[[𓌰]]𓂉𓏥   q’nosva 𓂉 ყნოსვა q̇nosva (smell) ☑  
 
-Compare passive/abstract marker  
+# Compare passive/abstract marker
 be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  
 
 𓄋 𓊪 𓀁 | judge(ing) |  
@@ -244,6 +242,8 @@ be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat
 
 𓋴 𓂧 𓈙 𓂋 𓅱 𓅪  𓏥 | reddening | se'dasher (causative)  
 
+# 𒉆 [[nam]]
+𒉆𒊑 nam-ri ار nawru "light" like ray 𓇳 !
 
 𓈖 𓆑 𓏏 𓊡 𓏲 | breath | naut? ( atem [[reverse]] )  ⇨  
 𓊃 𓈖 𓆑 𓏮 [[𓊡]] | © make to breathe | շունչ   ʃunçʰ  Schwung ⇔ Zunge BREATH  
@@ -275,9 +275,15 @@ Hebrew [[ה]] letter h < ch < the? ₪  causative from nouns / article for nouns
 𔖿 𔗬 -nuwa ⇔ 𓊪 𓋴 𓆓 pose'don  «put into place» 'causative'  
 
 
-𓊪 𓏏 𓂋 | see, behold | photor > videor, causative spot spect
+𓊪 𓏏 𓂋 | see, behold | photor > videor, causative spot spect  
 
-Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, net, needle, νῆτρον nêtron, “spindle” 
+Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, net, needle, νῆτρον nêtron, “spindle”  
 
 
-𓊪 𓈖 𓏏 | (seagoing) ship | phønit 𓊡 @ 𓊝 ⇔ causative سفينة sphynea ⇔ shipphoineat 
+𓊪 𓈖 𓏏 | (seagoing) ship | phønit 𓊡 @ 𓊝 ⇔ causative سفينة sphynea ⇔ shipphoineat  
+
+# Akkadian bound causative úš… 𓋴
+𒌑𒊺𒆗𒈠 ú-še-rib-ma I made enter (úš)√erēbu "enter"  
+𒌑𒃻𒄭𒍪 ú-šá-ḫi-zu (úš)√ahāzu take, instruct  
+𒌑𒊬𒁍𒌑 úšarbuú  magnify √rabû "big" 𓅆 [[rabe]]  
+

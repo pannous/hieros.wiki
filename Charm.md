@@ -11,6 +11,9 @@ Proto-Indo-European *gʷʰer- “warm, hot”, θερμός (thermós), Latin fo
 Proto-Indo-European *gʷʰer- *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti) garen  
 
 
+𒀝 𒈬 AK-MU charm ⲭⲣⲱⲙ burn  
+𒀝𒈬 AK-ŊU Agni अग्नि  
+
 𒅎𒈬 	ᵡim-mu  PIE  ἦμαρ êmar “day” *h₂eh₃mr̥ “heat” charm  
 𒅎𒈬 	daytime, heat (of day)  
 

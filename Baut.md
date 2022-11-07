@@ -2,10 +2,15 @@
 [[𓉧]]  
 [[𓊅]] > Hut 𓉗 𓉔  
 [[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]]  
-[[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
-𒀉𒂦 baut < protect 𒀉𒂦𒅅 ?  
+[[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]] < protect 𒀉𒂦𒅅 ?   
+[[𓀨]] 𒀊𒋾𒅅𒈠 bautiq.me 𓀨 √patāqu build [[𓊅]]  
+[[𓀨]] baun < born
+[[𒂡]] ⇔ 𒂦 BAD3 Baut  ( 𜒩 𒂡 Ezen )
+𜒩 ⇔ 𜒫 BAD @Proto-Cuneiform  𜒩+𒀸 BAD3a 𜒫≈𜒩+𒀭 BAD3b
+𒄵𒌅 	bir-tu > “fort” ⇔ baut
 
-Butze <> putz bʊdʒar "dirty"
+
+Butze ⇔ putz bʊdʒar "dirty"  
 
 𔑛 baut πta₆ build …  
 𔑛𔒴.𔓷 bautanu.ḫaᵇ ich habe gebaut ⇔ 𒁀 𒉡  ba-nu •bauen בָּנָה  

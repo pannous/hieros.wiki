@@ -2,6 +2,11 @@
 
 𓌨 𓂋 ground  
 
+𓌨 𓂋 𒆠𒁴 KIʳtim "netherworld" 
+
+𒆕𒋡𒊒 kak-qa-ruᵒⁿ ground
+𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE
+
 𓐍 𓈖 𓏏 𓅯 𓂻 | alighting | Grunden ( Landung )  
 
 𓉐 𓏤 𓌨 𓂋 𓏮 | ground floor | phoor-ground  

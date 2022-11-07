@@ -29,3 +29,5 @@ monkey vs frog 󳕊 󳕋 󳕌 󳕍 󳕎
 𓃀 𓈖 𓏏 𓏮		two baboons (which greet the morning sun)	Viannas ++ ⇔ Venus! ←,  
 𓃀 𓈖 𓏏 𓏮 𓃻		two baboons (which greet the morning sun)  
 Hapy, the baboonheaded god	north lungs 器 < Nephthys  
+
+![](https://external-preview.redd.it/FTOmEJEFLuHsnw-E4mZedTqkYM2KISPI4NHV9sjPng0.jpg?width=1024&auto=webp&s=b22e778013d3fae107b5fc99440055d82842652a) attack baboon of the police (like modern dogs)

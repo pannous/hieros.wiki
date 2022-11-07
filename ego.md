@@ -5,6 +5,12 @@
 𓀁 ᶥⲕᶥ EGO ich [[pronouns]]  
 𓀁 क qui que ki  
 
+-𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
+-𜎗 suffix -X like Asterix≈/Asterich/!  
+
+# ego < enkwo
+𒀀𒈾𒆪 a-na-ku
+
 [[𓁹]] me=ego/eye/I  
 [[𓁹]] -oj Albanian verb suffix  
 
@@ -46,3 +52,6 @@ Hungarian ego:
         írjak (“I should write”)  
 
 https://en.wiktionary.org/wiki/Appendix:Hungarian_possessive_suffixes  
+
+# wo we wir   connected to ich ego via
+𜏼𜑐𜑞𜏳 suhter "cabinet" save<ша́фа šáfa< שאַפֿע shafe שאַפֿקע shafke<szafa

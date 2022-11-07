@@ -1,8 +1,10 @@
-# PA
+𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B	 ( Mesopotamian, Aegean…, Ugaritic)  
+
+𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú 
+
+҂ hyper sign ᶥ denoting thousands 
 
 very strong sign/syllable throughout early writing systems  
-
-𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B	 ( Mesopotamian, Aegean…, Ugaritic)  
 
 As [[Gender]] ligature…  
 𐎔 PA 𒉺 papa male vs mama [[manu]]  
@@ -26,7 +28,9 @@ As [[Gender]] ligature…
 
 [[𓃀]] pair paw 𔑉 pi 𔑇 𔑈 𔐪𔖳 𔓊 podi [[𓃀]]  
 
-[[𒉼]] PAN	𒌀𒉺𒉡 	til-pa-nu “bow”  
+[[𒉼]] PAN  𒉺𒉡 pa.nu "bowing"  𒌀𒉺𒉡 	til-pa-nu “bow”  ( 𒌀 = 𓌕 ) ≈ 𒍗 𒉺𒉡
+
+
 
 𐎔 binary  
 𐎔 bā 八 丷 bar	٨ восьмой [[8]]  

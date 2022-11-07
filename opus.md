@@ -10,8 +10,10 @@
 𒂊𒁍  e-pu  𒁍 buᵏ bake 𒁍 buˡ “full”  
 𒂊𒁍  to bake, to be thick ⇔ Gebäck bulk  
 
-
 opus [[𓆣]] schaffe shop opera opfer operation  
+
+# [[𓂡]] opus in  
+𓂝 𓍯 𓂡 ha[rob]]ˢ 𒄷𒁍𒌓 ʳḫubut  (ˢ≈𓋴 in 𓂡 opus)  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” κουνούπι kounoúpi [[𓌰]]  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | con[[opus]] ⋍ comrade  

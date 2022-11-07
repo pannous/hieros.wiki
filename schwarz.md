@@ -6,7 +6,7 @@ A Wanderwort for 'black' (spot):
 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥||blue, blue-black (of hair)|𓐍 kar=black(𓃀𓂧)  Kar-Schwarz(𓋴𓃀𓆓)  
 𓐍 𓋴 𓃀 𓆓 𓂂||blue, blue-black (of hair)|Kar-Schwartz  
 
-
+[[𒊹]] ŠAR₂ <> schwarz
 
 𓆓 𓂝 [[𓌠]] 𓃀  Šj.ar.ti ⋍ charred-swarthy(bileg) coal-black  
 
@@ -37,3 +37,5 @@ Black=Sabbath 𓋴 𓃀 𓂧 [[7]]th color? spät 􀆴 ☀ ?
 𓇋 𓀁          oh  
 𓇋 𓋴 𓆑 𓏏 𓏮 𓅪 𓀀    evildoer  
 𓅭 𓀁 𓅭 𓃀 𓀭       son of Geb  
+
+𓋴 𓂋 𓐍 𓇋 𓇋 𓀁 𓏱 | evil spirit | Schreck! Schurke 𓋴 𓂋 𓐍 𓅁 shark Gry.. 𓂓 Kar? 

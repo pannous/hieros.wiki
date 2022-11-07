@@ -10,8 +10,10 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓍿]] [[𓎀]] tau[[ma] > šama sīma@OEN ገመድ gämäd   σχοινί shoini  綱 ちな china 綱 つな tsuna ⇔ Strang, Saum (rope)  
 [[𓂧]] 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
 [[𓂧]] 𓏇 𓇋 𓏜 | be joined (to) |  δymi > Sym, chymi > cym, com  ⇔ 𓎛𓈖𓂝 ᴴand  
-[[𓆎]] 𓅓 𓏜 complete, •compute (total up, amount to) ⇔ 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count², quantity > ƙidaya @ Hausa  
-[[𓊌]] سنگ (sang, “stone” ծանր żanɾ  
+[[𓆎]] 𓅓 𓏜 कमाल kamāl کمال kamâl كَامِل kāmil complete 完璧 kampeki
+[[𓆎]] 𓅓 •compute (total up, amount to) ⇔ 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count², quantity > ƙidaya @ Hausa
+[[𓏶]] comar [[𓇬]] schön/SAN ⇔ 𓋹  
+[[𓊌]] سنگ sang, “stone” ծանր żanɾ  > caminar
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ⋍ QAR 𓏘) !  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓆛 𓈖 𓈎 𓂷 𓂡 | unite  
 [[𓆛]] ⲥⲱⲙ 𓋴 𓇋 𓆛 𓈖 𓏲 𓂡 rub together ⇔ [[sym]] zusammen ⇔ swim?  
@@ -21,6 +23,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓋴]] sys syn sym (chaisse chair cushion)  
 [[𓎨]] #hnt hinder/hinter 𓎛 𓆰 𓈖 𓏏 𓎨 > Ende 𓈋  
 [[𓎨]] #ḫnt < con… 𓎨 bnt/knt Kante •bant / •knot ⇔ [[contra]] !  
+[[𓄡]] šekjam kom @ Persia
 
 ⚠️ Careful ⚠ [[com]] > con… here may just be a common prefix of a more complicated word.  
 
@@ -31,6 +34,8 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 
 [[𔐟]]  
 
+# companion
+𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana <> жаңа "new" "and"
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]] con-amigo… com-[[sophie]]r  
 
@@ -57,9 +62,16 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 
 [[𒄣]] KUM QUM GUM 𓊃 𓍿 𓎀 string, thread ⇔ cord [[com]] 𓋭  
 [[𒄯]]   KÍN [[con]] [[comme]] :  same, like  
+[[𒌺]] UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )
 [[𒁶]]  GIM KIM √com kin!  
 [[𒃶]] KÁM [[com]] GAN KAN ḫé 𒃶  
 [[𒌍]] sin  
+
+
+𒁶 𒋾𒁍𒌓  𒉅𒄭𒀀  
+GIM ti-bu-ut BURU₅.ḪI.A  
+kīma triboot praying (mantis)
+like a swarm of locusts
 
 
 [[comme]]  
@@ -201,6 +213,6 @@ kъ(n) to, towards √con [[com]]
 
 𒆪𒄯𒊒 	ku-mur-ru com+more addition  
 
-# con κινέω kinéō gather ?  
+# con κινέω kinéō gather ?
 From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-European *key- (“to move, to impel”). Cognate with Ancient Greek κινέω (kinéō, “to set in motion, to arouse”), Latin cieō (“to set in motion, to summon”), Sanskrit च्यवते (cyavate, “to come forth, to fall down”), Albanian qoj (“to wake up”). Perhaps the original notion was "to summon", i.e. "to order someone to come" (cf. the parallel usage of English cite (“to summon (someone)”), from the cognate Latin root).  
 

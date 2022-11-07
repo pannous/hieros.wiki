@@ -1,5 +1,7 @@
 [[𒌋]] ve[[et]] ו את [[𓍢]]  
 
+𓎛𓈖𓂝 #hna ḫna con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with 
+
 AD5 𒌑𒄉 add & v'et with  
 
 𐀃-𐀅	 		o-da	 				with, et & ( vs 𐀃-𐀄 ohne )  
@@ -12,7 +14,7 @@ In Egyptian only the 'reflection' of with is attested:
 𓅓 [[mit]] | tom to'im 𓅓  [[con]] 𓎛 𓈖 𓂝  
 
 
-# wit  
+# wit
 𐀞-𐀿	pa-zo	wise sage ⇔ 𓊪 𓏏 𓂋 photor > video *weyd- see, behold  wit գիւտ giwt [[ge]]wit विद्या vidyā́ वेद्या vedyā́ Veda  
 vīsus vision wissen  
 >>: >> ἀΐδηλος  εἴδωλον eídōlon ἴδρις ídris ἰδέᾱ idéā idea  

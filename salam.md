@@ -1,12 +1,18 @@
 [[𓊵]] hotep هَادِئ hādiʾ  
 𓎼 𓂋 𓀁 | silence | Grimm & خرس ḵiris Gram & Groll / ϱro➙ Ruh! ⇔ DE/SEM++ / qarar @ SEM! ← /  
-𒁲 ☮  [[salam]] < Garam 𓎼 𓂋 𓀁  
+𒁲 ☮ 𒊩 SAL [[salam]] < Garam 𓎼 𓂋 𓀁  
 𒁲 Salam 𒊓𒇷𒈬 	sa-li-mu salam peace  
 [[𒁲]] SILIMᵇ (peace, health, healing) 𓋴 𓈖 𓃀 𓏜  (𓈖 𓃀 limb) safe  
 [[𒁲]] SILIM PIE *solh₂- “whole”  salvus “safe”  
 [[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜 ¬[[guerre]] secuream?  > salamt >  صَمْت ṣamt sanft 沉默 chénmò  
 [[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜  σιγή sigḗ®.[am](ma) Schweigerim ⇔ Sieger?  
-𓋴 𓎼 𓂋 𓎛 𓏜  secret שקט shéket سُكُوت sukūt سکوت sokut sükut@Turk ησυχία ἡσυχία [hē](h)sukhía 静けさ shizukesa 静寂 seijaku  
+[[𒍪]] ṣúˡ in 𒍪𒌒 ṣú.ub save < salve <> salbe salam 𓋴 𓈖 𓃀 𓏜
+
+𓋴 𓎼 𓂋 𓎛 𓏜  secret שקט shéket سُكُوت sukūt سکوت sokut sükut@Turk ησυχία ἡσυχία [hē](h)sukhía 静けさ shizukesa 静寂 seijaku
+
+𒊩 SAL 𒊩𒎌 šal-meš salves save 𓋴 𓈖 𓃀 𓏜 salambus seelig (wegen leg) saalık sağlıq [[salam]]
+
+
 
 
 🕊 sarampati •salampati 𓆈 | dove | salam  

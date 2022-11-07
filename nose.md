@@ -6,7 +6,16 @@
 𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque  
 
 
+𓋴 𓌢 𓈖 𓂉 | snout | 
 𓋴 𓈖 𓂉 𓀁 | smell | sense  
+𓋴 𓈖 𓂉 𓀁 | kiss | 𒈾𒊭𒄣  na-ša-qu  kiss “nose”  נישק nishék 𐎐𐎌𐎖 našaq 𓈖 𓌢 𓂉 reverse
+
+ii 1 𒌑𒈾𒀾𒃻𒄣    𒄊𒅀 𒅀
+ii 1 ú-na-áš-šá-qu GÌR.II-ia  
+ii 1 ú-nose qyu    𓂻 𓏮 yo
+ii 1 kiss my feet 
+
+𓎡 𓋴 𓅱 𓀓 | bowings | Geste <> kothau Kiss
 
 𒅯 KA x KAK, KIR14 = nose •kirhis :  
 
@@ -15,17 +24,18 @@
 𓈖 𓆑 𓏏 𓊡 𓏲 | breath, wind | נפש  𒆒 napāšum “to breathe” 𒍣 napištum “life” نَفْس nafs soul ነፍስ näfs נָשַׁם nashám 𓋹 
 
 𓄤 nefes groten = breathe  
+𓄤 𒈾𒉺𒀾 na-pa-áš napāš = breathe    𒀭𒊺𒉀   d'nisaba  
 𓄤 numfashi = breathe  
 𓄤 nâšam 👃 @ [[nose]] נשם mꜣꜣ ܢܦܫ, ܢܫܡ nfaš (breathe)  
 𓂊 nâšam 👃 nšam ʾanfasa تنفس   náffasa napāšu  አንፈሰ    arr nnəfs   yí númfáashíi neefso (breathe)  
 
 [[𓌢]]𓈖𓂉 smell/sense @ nose sansana @ Hausa  
 
-𒀊𒁍 	ap-pu <<  
-𒀊𒁍 	nose  
-
-𒀮𒉺𒋗 	nap-pa-šu  
+𒀮𒉺𒋗 	nap-pa-šu > nupsi > nose
 𒀮𒉺𒋗 	air hole, venthole of an oven  
+
+𒀊𒁍 	appu <> oven <> offen
+𒀊𒁍 	nose  
 
 𒂵𒈾𒋢 	ga-na-su ge.nose ⇔ geniest sneeze  
 𒂵𒈾𒋢 	wrinkle o.’s nose, to lift nose  
@@ -34,3 +44,12 @@
 𒋤𒊑𒌅 	leading rope, nose-rope !  
 
 titita- (a nose) [Hittite titita-] ???  
+
+𓌰 | knive |
+𓐍 𓈖 𓌰 𓅓 𓂉 𓀁 | breathe| hingama @ Estonian
+𓐍 𓈖 𓌰 𓅓 𓂉 𓀁 | breathe| נָשַׁם 𓐍-nashám
+𓐍 𓈖 𓌰 𓅓 𓂉 𓀁 | breathe| تَنَفَّسَ tanaffasa AR @ noƒse نفس کشیدن nafas kešidan
+𓐍 𓈖 𓌰 𓅓 𓂉 𓀁 | breathe| αναπνέω (el) (anapnéo) ? <> Kiemen?
+𓐍 𓈖 𓌰 𓅓 𓂉 𓀁 | breathe| huminga 𓌰 𓅓 𓂉 𓀁 HIM@AR <> atmen?
+𓐍 𓈖 𓌰 𓅓 𓂉 𓀁 | breathe (air), smell (odours), make sweet-smelling | Kin'mes scent / Kiemen:breath++  ⇔ Himmel:Luft
+𓐍 𓈖 𓌰 𓅓 𓂉 𓀁 | belabour (with blows), glad, gladden | ⇔kiemen@AR breath / Himmel ++++ / knesset ⇔ genesen / Kin'mesver Schnt / Verschnitt  / Kindes Schnute

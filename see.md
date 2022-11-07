@@ -1,5 +1,7 @@
 𓌴 𓁹 𓄿 𓄿  [[mir]] mvoyer  
 
+[[𒅆]] IGI / 𒅆 ŠI 
+
 siya-; ziya-; si-ya-nu-un; si-ya-h; si-ya-áš-na; zí-ya @ Elamite  
 
 [𓏖](𓏖) [[𓏗]]  𐍃𐌰𐌹𐍈𐌰 sehen < segen/sagen 𒅆𒂟 SIG sigma sema sign ++  
@@ -34,6 +36,10 @@ mir [[ma]]ra רָאָה ra'ah •reússō λεύσσω leússō ⇔ [[rise]]
 𓊪 𓏏 𓂋 | see, behold | photor > videor 
 𓊪 𓏏 𓂋 𓇋 | see, behold | causative spot spect
 
+# phoine phaine
+𓅱 𓍑 𓄿 𓏏 𓂀 | the uninjured eye of Horus | ה.ρύφαινα™  
+
+see <> shine
 
 nazar 1.  look, gaze, eye, evil eye  
 

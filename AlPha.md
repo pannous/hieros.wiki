@@ -10,7 +10,7 @@ The Fe rune ᚠ (Old Norse fé; Old English feoh) represents the f-sound in the 
 
 [𓃾](𓃾) α  ἄλφα 𐤀 ʾ “aleph”  
 
-𒀠 𒁍 	al-pu 	bull ox  
+𒀠𒁍 	al-pu 	bull ox  
 
 𒀠𒁍 	al eph ef eƒ e ⋍ a/o  
 

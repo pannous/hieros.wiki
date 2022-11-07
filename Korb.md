@@ -1,9 +1,12 @@
 [𓇥](𓇥) ϫⲱⲃⲉ 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 
 [[𓎦]] ⇔ [[bag]] [[𓎤]]  
-[[𓐍]] [[𓎡]] Korb 🗑 🧺 (from side / above)  
+[[𓐍]] Korb 🗑 🧺 (from side / above)  
+[[𓎡]] 
+[[𓎟]] e.g. in 𓉠 Nephthys, with bread 𓏏 and basket 𓎟
 [[𒄽]]𒁍 	ḫup-pu •Kurp-pu Korb “a basket”  
 [[𐜵]] basket  󴛊 󴢏 󴞏 󴞐 󴢐 󴢎 󴞍 
-[[𓐎]]
+[[𓐎]] corpse @ Korb 
+[[𒄒]] kib 𐀏𐀡 ka-po καρπός karpós 𓂧 𓄿 𓃀 •cheirbe "grape" <> korb  
 
 𓈎 𓂋 𓆑 𓋳 bag KORB ⇔  
 

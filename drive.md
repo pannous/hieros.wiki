@@ -57,3 +57,10 @@ Treiben < 𓃒 [[Taur]][[ben]]
 
 𓋴 𓐟 𓄿 𓐍 𓆱 | forcibly drive (into) | ⋍ spakr ? σπάω (spáō, “to draw out, pull out”)  
 𓋴 𓐟 𓄿 𓋴 | drive back, repel, force (ship over), apply (oil) | ⇔ spasm σπασμός ^^  
+
+𒋾𒁍𒌓 ti-bu-ut •triboot Trabanten "troops" ! => "swarm"
+	
+𒁶 𒋾𒁍𒌓  𒉅𒄭𒀀  
+GIM ti-bu-ut BURU₅.ḪI.A  
+kīma treibut praying (mantis)
+like a swarm of locust

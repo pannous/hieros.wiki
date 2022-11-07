@@ -2,6 +2,8 @@ Tail 𓄢 𓄜 𓄛 < [[tear]] [[Track]] [[drag]]
 Teil [[2]] [[dual]] entzwei  
 [𓊒](𓊒)  [[cut]] < geteilt? Hebrew: abdil  
 
+𒍮 thigh tuǐ 腿 Taille Teil 𒍮
+
 𒁕 𒇻𒌑 dalû דָּלָה dālā draw water  
 
 𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  
@@ -38,3 +40,5 @@ Gothic
 𐌳𐌰𐌹𐌻𐍃	daιls	daιls	Teils…	part,portion,share  
 
  [[𓄭]] Spare-Taille > אלעא < ضلع ḍelʕ 𓄭𓏏 'Teil'  
+
+ 𐎚𐎍𐎎 tlm תֶּלֶם télem Teilmer furrow <> tell 𓏏

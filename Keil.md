@@ -1,4 +1,4 @@
-# Keil < Kerb ⇔ [[scrape]]  
+# Keil < Kerb ⇔ [[scrape]]
 
 𓈔 Keil 𓄹 ⇔ Beil 𓃀 𓈔  
 
@@ -57,3 +57,5 @@ krǫmpn “cramp” kopáč “digger”  dagger
 
 𒅅 ⇔ 𒂊 eg₂ •Ecke Egge 𒂊𒈬 Hecke Hagen •hark hergian harrow @ [[acre]]  
 𒅅 Hecke ⇔ Äcker 𒀝𒆰𒇻 ak-kul-lu > 𒀠𒇻 ᶜal-lu kájlo [[Keil]] “hoe”  < [[𒆥]] GUR  
+
+1 ek Eck edge [[𒁹]] daš [[dagger]] 

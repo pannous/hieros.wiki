@@ -2,21 +2,25 @@ WATER roots (continuum)
 
 See [𓈗](𓈗) for egyptian variants  
 
-𒈨 ME maim marine “water” in  
+[[𒀀]] mû [[𒈨]] ME maim marine “water” in  
 𒄯𒈝𒆳 𒈨   ḫur-ḫum-mat.me  water -foam [[𒄯]]  
 
-[[𒀀]]𒀀𒋻 µwater 𓈗  
-𒀀𒇉  ÍD •iter 𓇋 𓏏 𓂋 𓈘 water (sic)  
-𒀀 𒅎 ᵕa.tu15 •water "wash, bathe"  
+𓈞 ≈ 𒅁 •BR ( old reading ) > 𒅁 ʰIB <> 𓎛 𓃀 𓃀 𓈅 𓈗 hybro hydro hygro
+𓈞 = 𒁓 burᵒⁿ in 𒁓𒌅   bur-tu “cistern, well”  𒁓𒋢  pur-su “bowl” <> 
+
+[[pot]] 𜎯 𔕷 𔕹 𐃢 𓎺 𓎻 𓐐 𓊸 𓈞 𓈟 Braut
+
+[[𒀀]] eau
+𒀀𒀀𒋻 µwa.tar µwater 𓈗  
+𒀀𒇉  ÍD •iter 𓇋 𓏏 𓂋 𓈘 water "river"
+𒀀𒅎   ᵕa.tu15 •water "wash, bathe"  
 𒀀𒋗 𒉀 ᵕa.tu5 •water "wash, bathe"  
 𒀀𒀀𒋗𒉀 ᵕa.tu17 •water "wash, bathe"  
 
 𒀀𒌤  a-de2 "flood, flood season, flooding"  
 𒀀𒌤𒀀 a-de2-a  √[[water]]  
 
-𓏲 𓂧 𓎛 𓀜 wa[tern](3) (pour out, pour off) [𓏂](𓏂) 𓈗  
-𓎘 𓎛 𓏌 𓂝 wat[urn](urn) (pour out, pour off) [𓋫](𓋫) 𓈗  
-𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 dew, pouring rain | water ⇔ wett-rain Wettern weather  
+𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 | dew, pouring rain | water ⇔ wet-rain Wettern weather see 𓊪 𓏏 𓇯 Petrus [[air]] 
 𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒇉 ÍD.Rhein  
 𓇋 𓏏 𓂋 𓈘 | river | √water  > ⋍Eider, Oder, ⋍iΘter : Ister! iterate +++  
 𓇋 𓏏 𓏲 𓂋 𓈗 𓈘 𓈇 𓏤 | river | water  
@@ -26,7 +30,10 @@ See [𓈗](𓈗) for egyptian variants
 𓇋 𓂧 𓃀 𓈅 𓈅 | river-bank, riparian land, shore (of flood)|water-bank 𓃀 𓈅 𓈅  
 𓇋 𓂝 𓈗 wash   1. vasea 2. vta  
 𓅱 𓂧 𓎛  | pour out, pour off | water  
+𓏲 𓂧 𓎛 𓀜 wa[tern](3) (pour out, pour off) [𓏂](𓏂) 𓈗  
+𓎘 𓎛 𓏌 𓂝 wat[urn](urn) (pour out, pour off) [𓋫](𓋫) 𓈗  
 
+𓏌 𓏌 𓏌 𓇯 𓀭 Nun [[9]] 𓈖 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god" ≈
 𓊪 𓏏 𓇯 𓀭 ‘Ptah’, Petrus ⇔ [[water]] [[weather]] Dio Piter, God Father, Saint Peter  
 𓊪 𓅮 𓊃 𓏋 | water pot|POᵗZa > Wasser Fass phoze / vase ⇔ poti² flask  
 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 | primaeval god| PROTHEUS phoδeru.teye ⋍ Petrus weather water.theï  
@@ -35,12 +42,21 @@ See [𓈗](𓈗) for egyptian variants
 𓄿 𓊃 𓂋 𓏏 𓇯 | heaven, sky | ⇔ [weiß](white) [wasser](water) ⇔ 𓄿 𓊃 𓐎 bald  أَصْلَع ʾaṣlaʿ ⇔ ash  
 
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep- ⇔ ϩⲟⲣⲡ horp “wet”  
+𓎛 𓃀 𓃀 𓈅 𓈗 | water| 
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
 𓎛 𓃀 𓃀 𓏏 𓈗 | water| Hwabbter  
 <>
-𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄩𒀀𒁉𒅖 /ḫāpis/ river (Luwian) PIE *h₂ep:  āp “water” अप् áp “water”  
-𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
-𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄷𒁓  Hubur "watercourse" vs Euphrates 
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒉿 ha-a-pi /hāpi-, hāpa-/ HAP  (Luwian) PIE *h₂ep:  āp “water” अप् áp “water”  
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒉺𒀸 ḫa-pa-aš ḫapaaš “river”
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒁉𒅖 ha-a-pi-iš /ḫāpis/ river 
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒀊𒈾𒀸 (ḫa-a-ap-na-aš /hāpna-/) Palaic
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄷𒁓  Hubur "watercourse" vs Euphrates 
+
+Lycian: 𐊜𐊂𐊀 (χba), 𐊜𐊂𐊀𐊆 (χbai, “to irrigate”)
+
+Proto-Celtic: *abū (“river”)  𐌀𐌀𐌐𐌀 (aapa)
 
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ יבדל abteil (separate)  
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ rapids, raptures, drippings  
@@ -164,3 +180,7 @@ PISCES ψάρι Fishar	♓
 
 𒉿𒀀𒋻   /watar/ PIE *wódr̥ “water” @ Hittite  
 𒉿𒀀𒅈𒊭        /wārsa/ water, Wasser @ Luwian  
+
+
+𒀀𒋰𒄫 a-tap-piš et'happis canal-like
+𒀀𒋰𒄫 a-tap-piš waterphˡiš

@@ -1,4 +1,6 @@
-# as
+# as 𒀸
+
+COMBINING LOW LINE BELOW	̲ underline
 
 𒀸 aš  
 𒍗 uš  

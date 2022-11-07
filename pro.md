@@ -1,11 +1,15 @@
-# pro
+# pro > par (equal [[pair]])
+
+𒉺 •pro > per > PA
+
+𒋗𒌓 su-par "over the top" [[super]]
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  
 
 ρρρ pϱσ pros ⋍ plus + [[ρ]]  
 
-𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro erst 𐘎 ZO super  
+𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro first 	erst առաջին araxēn  𐘎 ZO super  
 
 [[𓏤]] 1st [[𒀸]] [[aš]]  vs [[𓌡]] [𓌠](𓌠) (har)poone > one [[𓌠]] bone [𓄹](𓄹) vs 𓌟 [𓇑](𓇑)[[𓇓]][[𓇔]]  
 [[𓏤]] erst < first < bereshid בראשית > proto  
@@ -20,11 +24,15 @@ Excessive prefix in myriad similar forms and meanings:
 
 𐤐 piʾt "bend" pe 	𐤐 	pē 	mouth 	p [p] 	𓂋 	פף 	ܦ 	ف 	𐩰 	ፈ 	Ππ 	Pp 	Пп 𓂋 [[pro]]  
 
+𒉺𒉌    pa-ni upon prono front > פְּנֵי pnéi לִפְנֵי לפני al'pne 
+𒉺𒉌𒅀 paʳni-ia pron'yo "my front" "before me" <> πρόσοψη prósopsi
+
 
 PU  𒊒 𓂋 pà  
 RUᵇ 𒊒 𓂋 RUⁿ rund [[𓅱]] RU[[™]] rotaᵐ  
 
 # PRO as verb !
+
 amīcōs parāre ― befriend ⇔  pariō “to produce” and properus “ready”  
 PIE *per- “produce, procure, bring forward, bring forth” prepare provide furnish comparo apparō purpose  
 
@@ -70,3 +78,6 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 𓂋 𓏤 𓊪 𓅱 | (conjunctive) or | or pro?  r-pw ar'pwo > arba@Lithuanian  
 
 𓂝 𓊪 𓂋 𓐢 𓏜 | provide, equip (with), man (a vessel), aquire, incur (injury) | apropriate? offer aphuire aquire 
+
+# in [[Front]] < im Vor…
+𓅓 𓄂 𓏤 mahir 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  <> [[mayor]]

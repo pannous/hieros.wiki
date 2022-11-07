@@ -15,9 +15,14 @@ Petrus = St. Peter
 
 𓊪 𓏤 𓅱 𓊖 | (pl.) gods of Pe | ?  
 
-# [[𓅷]] der Puter π[[𓅂]]  
+# [[𓅷]] der Puter π[[𓅂]]
 
 pótis “master” պետ pet بد  
    lord, master  
 
 WÀN 卍 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 盘 pán = all ⇔ [Peter](Peter) 𓊹  
+
+
+Hospital = Haus Peter @Hun
+𒌷 𒁁𒇻𒋾 URU be-lu-ti Cur Belati ≈ Car Pitale > capital
+𒌷 𒁁𒇻𒋾 URU be-lu-ti car.phal ≈ cephal

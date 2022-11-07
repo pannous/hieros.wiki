@@ -92,6 +92,12 @@ This could also be interpreted as double use of a sign similar to hebrew v/u :
 i-i-ti wāte waten "walk"  
 
 
-𓎼 𓃀 𓎼 𓃀 𓀉 𓅪 | be lame | Krüppel 
+𓎼 𓃀 𓎼 𓃀 𓀉 𓅪 | be lame | Krüppel  
 
-𓂝 𓅓 𓂝 𓅓 𓐢 | container (for bread etc..) | amphore ? [[doubling]]
+𓂝 𓅓 𓂝 𓅓 𓐢 | container (for bread etc..) | amphore ? [[doubling]]  
+
+
+𓍯 𓍯 𓏏 𓍢 [[cord]] rrod ⇔ [[𓌗]] rigid ridge ⇔ rope Reif robber [𓍱](𓍱) ?  
+
+𒊕 Kopf in 𒊕𒁺 qaqadu qaqqadum 𐎖𐎄𐎖𐎄 •qpr/qdqd qoḏqōḏ קָדְקוֹד [[peculiar]]
+𒅗 KA | kǒu 口 𒅴 kʲap@Luri Klappe "mouth"

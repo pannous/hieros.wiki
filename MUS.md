@@ -1,4 +1,4 @@
-mùshù 木树 / 木杉 ⇔ [[Musen]]  
+[[𓄟]] mùshù 木树 / 木杉 ⇔ [[Musen]]  
 [Mus-tree](Mus-tree) ⇔ [[phoenix]]  
 [[𒈲]] MUŠ 𒈶 MUSH ⇔ Murex ⇔ [[phoenix]]  
 

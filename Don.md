@@ -2,13 +2,22 @@
 
 𓂧 𓅱 𓂡 √[[don]] (give, place) > [[do]]  
 
+天 𐀪 tiān theon deon don 𐀪 大 𐂀 人  𒀭 Dingir ≈ Tingir 天 tiān  
+
 da-/ta- (to take) [IE *dó- (to give, to take, to exchange), CA *da- (to give)] 𓂧 𓅱 𓂡 / 𓂞 !!!  
 
 𒁺𒉌𒄴;𒁺𒉌𒄩;𒁺𒈾𒀸;𒁺𒈾𒋡;𒇷;𒇷𒄴;𒇷𒅅 duna-; duni-; du-ni-h; du-ni-ha; du-na-áš; du-na-qa don	"give"  
 𒁺𒈠;𒁺𒈠𒅖 take 	duma; du-ma; du-ma-iš	⇔ don @ Elamite  
 
+# donations
+𒁺𒌦 𒄣 DU-UN-KU Dank "favour"
 
 [[𓂜]] [[𓈖]]  
+
+# Don [[𓈖]]
+𒆗 ≈ 𒄑𒀀 Gishamu ≈ Kishon :
+𒆗 DAN DON 𐦊 strong •strohm drome  
+
 
 𓇮 𓏙 𓏏𓏏 𒁷 DON (give) 𓂞 dual  
 
@@ -24,7 +33,7 @@ DON => dean dekan / DEEM / DOOM / DOM 𐁄	DWO
 𒁲𒉡 	decision, legal deeming  
 
 𒁕𒄿𒉡 da.i.nu  
-𒁲𒂗 di.en  deen  
+𒁲 𒂗 di.en  deen  
 
 Don < दरिया dariyān > [[Rhein]]  
 Don = PIE Water God @Damaskus?  

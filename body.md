@@ -4,6 +4,11 @@
 
 𓁷 𓏤 𓎟 𓀀 𓏥 𓁐 | everyone, everybody |  
 
+𒁁
+
+𓏱 mwt ≠ 𒌀 mit 𓌕 ⋍ 𒁁 ⋍ 𒍗 <> dead [[body]]
+
+
 wassina- (a body) Wesen  
 
 𓄡 𓏏 𓏤 | belly, womb, body, sole (of foot) |  

@@ -4,6 +4,9 @@
 [[𓉔]] Beith > [[Hut]] / House  
 [[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]]  
 [[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
+[[𒂍]] bīt < part port 𓉐
+BEITH < PALACE > PLACE ?
+
 
 𒁁𒊒𒌅 	be-ru-tu “Berg, mound” > [[beith]]  
 
@@ -12,7 +15,7 @@
 
 𒂍 ⋍ port Akk. bīt [[beith]]  
 𒂍𒁕 board {𒄑}  
-
+𒂍 
 
 𓉐 Beith [[beide]] 2 δῐπλόω (diplóō, “I double” [[symmetry]]  
 

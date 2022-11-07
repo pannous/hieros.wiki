@@ -2,6 +2,17 @@
 Α Β ΖΓ Δ Ε ϜΦ ΓΖ Η Ι  Θ Κ Λ Μ ΝΞ ΟΩ ΠΦ Ξ  ρ ΣΣ Ψ Τ Υ Φ Ω Χ Υ Ζ Ϊ Ϋ Ό Ύ Ώ Β  
 A B CG D E Fø GZ H I JT K L M NX OW PH Xu R S ps T Y V W X Y Z  
 
+http://poinikastas.csad.ox.ac.uk/browseGlyphs.shtml
+
+^^ OLD GREEK ^^
+Θ ≈ 𐘾 [[kar]] Θ ≈ 𓇳 •thra
+ω ≈ Ω ≈ 𓇳 !?!
+ξ ≈ Ξ ≈ 𓐖 !
+ξ ≈ Ξ ≈ x ≈ + !
+ψ ≈ 𐊵 ≈ 𐀞  | with x
+β ≈ Β ≈ 
+
+
 F ϝ digamma: enough => enaϝ ϑβ  𐀣 γκϝέ.si.le.u = basileus !  
 ζ zoo deer tier  
 ψ=phthi => psi , fzai : Ph*oenix = Kranich  δiψ⋍thiphth = thirst ++  

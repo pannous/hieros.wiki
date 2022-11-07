@@ -84,7 +84,11 @@ TR/DR persian R1b branch
 2. ニ bi > birch 𐌱𐌰𐌲𐌼𐍃 bagms Baum pemë plum pa'm palm bishiyā̀ Busch bush पेड़ peṛ pear ⇔ [[fruit]] peach persea tree  
 3 tree three terek@[[track]] (Tatar!) дирахт درخت daraxt > रूख rūkh, Rute  
 
-bow 	𒋡𒄠𒌉	qa-am-ban	弓 keng @ bowm@Baum < 𐌱𐌰𐌲𐌼 Bauğm Bogen ☑  qumerang 弓 ken keng gōng  
+# birch Borkum
+迫 praːɡ "press" > 木白	 cypress 柏 bǎi bò	 BAUM BOREAL birch 
+
+# bow
+𒋡𒄠𒌉	qa-am-ban	弓 keng @ bowm@Baum < 𐌱𐌰𐌲𐌼 Bauğm Bogen ☑  qumerang 弓 ken keng gōng  
 
 from locative:  
 Syria:  شْيَرَة šyara  

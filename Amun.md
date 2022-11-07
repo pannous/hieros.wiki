@@ -1,5 +1,5 @@
 𓇋 𓏠 𓈖 𓅆  
-Amun [𓀮](𓀮)  
+Amun [𓀮](𓀮) 𓀸  
 [[min]]  
 [[menes]]  
 [[ammon]]  
@@ -26,3 +26,7 @@ adam ⇔ red crown
 [[𒈥]][[𒌅]] MAR.TU; Akkadian Amurrūm or Tidnum; Egyptian Amar; Hebrew: אמורי ʼĔmōrī; Ancient Greek: Ἀμορραῖοι  
 Mars, Martin, Matthew Ματθαῖος Matthaîos Hebrew מַתִּתְיָהוּ mattiṯyāhū, literally “gift of the Lord”  
 𓄫 𓏏 𓅱 𓈀 matvt Mitgift  
+
+
+𓋆 𓏏 𓊖 | (locality) Thebes | 𒌷𒉌𒀪 URU.ni-iʾ UR.Theonibᵒˢ "Thebes" <> Theo 𒀭𒀝 Nabu 𒈾𒀊𒅕 napir 
+𓋆 𓏏 𓊖 | (locality) Thebes | 𒌷𒉌𒀪 URU.ni-iʾ UR.[[Amun]]

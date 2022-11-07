@@ -1,5 +1,42 @@
 NUMBERS  
 
+𒆰 NUMUN member <> [[numbers]]
+
+10⁰ = 𐄇 ≈ 𓏤  
+10¹ = 𐄐 ≈ 𓏏  
+10² = 𐄙 ≈ 𓏲  
+10³ = 𐄢 ≈ 𓊖 ≈ kilo 𓆼  
+10⁴ = 𐄫 ≈ point® ≈ 𓂭  
+10⁵ = ? ≈ 𒍽 LAK ?  
+10⁶ = 𓁨 ϩⲁϩ hah #ḥḥ hoch 𓎛𓄿𓁨 ḫa® 𓋴 𓂋 𓃱 𒁍 SÍR siôr 𓋴 𓇋 𓎛 𓃶 ⇔ līm  
+
+Proto-Cuneiform numbers / Elamite numbers not part of unicode yet  
+𒁹 ⚬ 𓈟 𜑹 𒃲 decimal  
+𒁹 ⚬ 𒊹 … sexagesimal  
+𒁹 𐏓 𐋯 BRAHMI NUMBER SIXTY  
+𒁹 𐏓 𑁠 COPTIC EPACT NUMBER SIXTY  
+𒁹 𐏓 1,10,… Babylonian / Persian  
+
+see 𜑺 𜑻 𜑼 𜒀 𐏓 Ⰻ "I" Ⰺ Ⰹ  
+
+the most surprising feature of the proto-cuneiform numerals is that  
+the same numerals can appear in different numerical systems with different values.  
+
+Z15X1  
+𓏺 𓏻 𓏼 𓏽 𓏾 𓏿 𓐀 𓐁 𓐂 𓐃 1…9 𓐄 𓐅 𓐆 𓐇 𓐈 𓐉 𓐊 𓐋 𓐌  
+𓎆 𓎇 𓎈 𓎉 𓎊 𓎋 𓎌 𓎍 𓎎 10…90 𓎏 𓎐 𓎑 𓎒  
+
+
+AEGEAN :  
+𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏     1…9  
+𐄐 𐄑 𐄒 𐄓 𐄔 𐄕 𐄖 𐄗 𐄘  10…90  
+𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡    100…900  
+𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  1000…9000  
+𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000  
+
+
+𓏠 𓈖 [[Menge]]  𒈨𒉌 mì-ni "number" [[reverse]]
+
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 primaeval (god) | Protheus 1 [[proto]] protho 𓇋 փետուր pʿetur be[reshid](𒅗) בראשית first [[𓇯]]𓀭  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/b/bc/Coud%C3%A9e-turin.jpg)  
@@ -49,47 +86,55 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 3 cird [𓐍](𓐍)[𓏏](𓏏) ⲅϯ thirdh 𐎘𐎍𐎘 shams ϣⲟⲙⲛ̄ⲧ 山𓈉 some/amount  
 4 ƒeaThDur  [[𓇋]][[𓆑]][𓂧](𓂧) ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [𓊖](𓊖)𓏴  
 5 phntiu? [𓏆](𓏆)[𓈖](𓈖)[𓏏](𓏏) qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab [[ϯ]]ⲟⲩ  𓎼𓈖𓄡𓏏𓇼  
-5 (pen)ⲧⲓⲟⲩ 𓏏𓅱𓂻 tʊŋŋa 𒌅𒆪 *tu-ku punj ~ tunj 
+5 (pen)ⲧⲓⲟⲩ 𓏏𓅱𓂻 tʊŋŋa 𒌅𒆪 *tu-ku punj ⋍ tunj  
 6 sis	[[𓋴]][[𓇋]][[𓋴]] ⲥⲟ[[ⲉ]]	ⲥⲟⲟ[[ⲩ]] cooyg@[coptic](coptic)		greek:shexa	 𒐋 šeššet@Akkad  seta@Arab  
 7 sevHwn [[𓋴]][[𓆑]][[𓎛]][[𓅱]]	 ϣⲁϣϥⲉ svᵗšve 	greek:sebta? 七 qība seba@Arab ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 sephthen: sebt/cept 𓁶  
 8 ach.many [[𓎛]][𓏠](𓏠)[𓈖](𓈖)[[𓅱]] < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة ṯamāniya ṯ⋍f! 'samānā@Akkad  
 9 Poseidonon? [𓊪](𓊪)[[𓋴]][𓆓](𓆓) #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
 10 µTen [[ⲓ]] 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 ⲙⲏⲧ 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent [𓏏](𓏏) ten [[𒌋]] "DON" dah@persi ma.dan მეათე 1/10  
-10 𒁹 should have a numeric value of 5 (1,a,b,c,d?) because
-10 𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem 2*5 )
-10 𒁹𒁹 ≈ 𐎕 ≈ 𒈫 ≈ 𜎄 Zain 10 ≈ 𒁹+𒀸 ≈ 十 shí ( shu+yi 丨一 ) dutzend vs zwanzig 20
-10 𒍝 ća 10,20,40? wie 𐎇 CETA [𒈫](𒅆) second 𐎕 Sade Zain 𐎑ZU 𐏂SSA 
-20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
-60 sisin ⲥ[[ⲉ]] ⲝ  
+10 𒁹 should have a numeric value of 5 (1,a,b,c,d?) because  
+10 𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem 2*5 )  
+10 𒁹𒁹 ≈ 𐎕 ≈ 𒈫 ≈ 𜎄 Zain 10 ≈ 𒁹+𒀸 ≈ 十 shí ( shu+yi 丨一 ) dutzend vs zwanzig 20  
+10 𒍝 ća 10,20,40? wie 𐎇 CETA [𒈫](𒅆) second 𐎕 Sade Zain 𐎑ZU 𐏂SSA  
+12 dozen
+14 week in cubit [[month]]
+20 µTwenty ≈ ϫⲱⲧ < ϫⲟⲩⲱⲧ  score™ [[ⲱ]]ⁿ 𓎆𓎆 m#dwⁿtj twenty [[w]]  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
+28 short Sidereal [[month]] cubit [[zodiac]]s # [[28]] lunar mansions 𓉔 𓉧 Manazilu ʾl-Qamar
+30 long [[month]]
+36 dendra [[zodiac]]s
+60 sisin ⲥ[[ⲉ]]ⲝ minutes, seconds syllables in [[Elamite]] / [[Linear-B]] / Cypriotic
+60 šešy ≈ 𒐕 g̃eš₂ ≈ 𒁹 GIŠ ≈ 𒄑 GIŠ 𒐞 GESHU 600  𒐕𒌋 g̃eš₂×u 60*10 
 70 sevhjn ϣϥⲉ 80 8mene 90 psdjw ^  
 100 cent ϢⲎⲦ #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
 1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱 Ϣⲟ@Coptic ⇔ sun?  
-10,000  𓆓𓃀𓂝𓂭  Dba ⲧⲃⲁ (tba) ⇔ [[top]] Tauᵇsend  
+1000 𒅆 ŠI < 𒋾 TI thousand 1000 𓆼  
+1000 𒅆 ŠI = ǦI ( orthography!) kilo 𓆼  
+10,000 "𓂭" 𓆓𓃀𓂝𓂭  Dba ⲧⲃⲁ (tba) ⇔ [[top]] Tauᵇsend  
 1,000,000 ϩⲁϩ hah hoch 𓎛𓄿[[𓁨]] [Ḥ3](https://en.wikipedia.org/wiki/Ha_(mythology))  "many" million ⇔ milan 𓀠 [Ḥeḥ](https://en.wikipedia.org/w/index.php?title=Hauhet)  
 ![](https://de.wikipedia.org/w/extensions/wikihiero/img/hiero_R12.png?03a57)  
 
 
-The number eight is of special interest as it preserves a Neolithic counting scheme centered around ablauts of "[[moon]]"/"[[manu]]" ,  see [[man]]
+The number eight is of special interest as it preserves a Neolithic counting scheme centered around ablauts of "[[moon]]"/"[[manu]]" ,  see [[man]]  
 
-counting rhymes. In Denmark:
+counting rhymes. In Denmark:  
 
-Ene, mene, ming, mang,
-Kling klang,
-Osse bosse bakke disse,
-Eje, veje, vaek.
+Ene, mene, ming, mang,  
+Kling klang,  
+Osse bosse bakke disse,  
+Eje, veje, vaek.  
 
-And in Zimbabwe:
+And in Zimbabwe:  
 
-Eena, meena, ming, mong,
-Ting, tay, tong,
-Ooza, vooza, voka, tooza,
-Vis, vos, vay.
+Eena, meena, ming, mong,  
+Ting, tay, tong,  
+Ooza, vooza, voka, tooza,  
+Vis, vos, vay.  
 
-https://maximumeffort.substack.com/p/a-brief-history-of-dik
+https://maximumeffort.substack.com/p/a-brief-history-of-dik  
 
 
 
-1 - adnako 2 - dvako 3 - trako 4 - četvergo 5 - págo 6 - lágo 7 - ičman 8 - čičman
+1 - adnako 2 - dvako 3 - trako 4 - četvergo 5 - págo 6 - lágo 7 - ičman 8 - čičman  
 
 
 
@@ -107,12 +152,12 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 0 sara [𓇳](𓇳) zero 𒄭  
 0 𓎫 mull/null  
 0 𓊪 O ⇔ 𓂋/𓎛 1/∞  𓈒𓏸𓇳 solo 0 vs 1 [𓆇](𓆇) ego,ich,yek  
-1 mono… 𓅓 𓂝 𓅡 𓎆 𓎆 𓎆 𓌡 ! QED
+1 mono… 𓅓 𓂝 𓅡 𓎆 𓎆 𓎆 𓌡 ! ☑  
 1 mono 𓅱𓂝 ⇔ mine 𓈖  𓈖  𓎡  
 1 Ik 𓏤 yek (Ich vs Du 2)  
 1 yksir 𓇋𓀀 いち 𓏌𓎡𓀀 egwo 一我  
 1 I = 𓇋 = I (me)  
-1 I    𓏤 vs 	𓏮 丫yā fork 以​牙  Ihr  
+1 I    𓏤 vs 	𓏮 丫yā fork 以牙  Ihr  
 1 on 𓏤				Babel.on𓃀𓃀𓂋𓏤𓈉  Babylon  
 1 us 𓏤 eins   Babel.us𓃀𓃀𓂋𓏤𓈉  Byblos (late reading)  
 1 'uhn 𓅱𓂝		lun,sun,moon,noon	: wa'  
@@ -120,7 +165,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 1 whone  𓅱𓂝  
 1 phoone  𓌡		T21 [har]poon  1 𓌠 bone [𓄹](𓄹) vs 𓌟  2  
 1 [[proto]] protho 𓇋 փետուր pʿetur   𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 primaeval (god) | Protheus [[𓇯]]𓀭 be[reshid](𒅗) בראשית first  
-1 bir < [[𓌡]] [[spear]]
+1 bir < [[𓌡]] [[spear]]  
 1 first 𓇋 перо́  پر par пъ́рви pǎ́rvi birinci@Turk ...  
 1 first בראשית  𓇋 = رِيش rīš ⇔ rise, 𐇒[𓁶](𓁶)  𒅗 [[raš]] רֹאשׁ rósh ration : head Fresse (vulgar)  
 1 first [[𓇯]]𓏏 erst [[󴃙]]  
@@ -177,7 +222,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 3 dre³ 𓎛 > docht/hair > Hr/Ḫ  
 3 terrassen [𓇾](𓇾) Drei Länder [𓈉](𓈉) tre thre 𓈄𓌙𓌚 vs 单 Mithraim  
 3 tallassan ⲑⲁⲗⲁⲥⲥⲁ  [𓈗](𓈗) 'tall-ocean'  TH-L-TH 𐎘𐎍𐎘  
-3/4/5  󴇶 󴇷 󴇸 󴇹 󴇺 󴇻 󴇼 󴇽 󴇾 󴇿 󴈀 󴈁 󴈂 󴈃 󴈄 󴈅 
+3/4/5  󴇶 󴇷 󴇸 󴇹 󴇺 󴇻 󴇼 󴇽 󴇾 󴇿 󴈀 󴈁 󴈂 󴈃 󴈄 󴈅  
 4 vither 𓇋𓆑𓂧  'jfdt'  vither vier ! +++ ftetra  四 sì.tr  
 4 feaThD	𓇋𓆑𓂧		fourth  
 4 fodu 𓆑𓂧𓅱  ЧⲦⲞⲞⲨ  Qvatour  𓆑𓂧𓅱 fdw kvetur four  
@@ -199,7 +244,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 5 chanith 𓂧𓇋𓏏 ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 djw dqujen 5 ?  'HandKante'  
 5 #dwj (sic) 𓂧𓇋𓏏  
 5 ⲧⲓⲟⲩ 'djw' ψyn?	fünf/pent  which 'd'? ƭ <<< Ⲧoɣ Ϯo  ⇔ pstuan𓇼  
-5 tʊŋŋa   𓏏𓅱𓂻 𒌅𒆪 *tu-ku punjt ~ tunj
+5 tʊŋŋa   𓏏𓅱𓂻 𒌅𒆪 *tu-ku punjt ⋍ tunj  
 6 sis	𓋴𓇋𓋴 			greek:shexa		ce/cooyg@copt   šeššet@Akkad  seta@Arab  
 7 sevhen 𓋴𓆑𓎛𓅱	 	sephthen: sebt 𓁶 cept=stool=𓋴𓃀𓏏 greek:sebta?	七 qība seba@Arab  
 7 ßevHen 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 seven "sankt 7"?		 sebe@Akkad   ⇔ 𓋴𓆑𓐍sevHe:Kurzform  
@@ -207,19 +252,23 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 7 Toth s'Ibis 𓅞		Thoth=Thepth? 𓇼𓏮 5+2 = 6+1=si+en=7  1/7=𓊏S'Pn sieben,span  
 7 seitsemän साथ𓊃 Zusammen ⇔ semaine sambe  
 7 sep 𓊏 𓊪 𓇹  šzep ϣⲟⲡ šop (1/7ᵗʰ)  
-8 𓋴|𓋴 čičman 6 + 2 / •crcman 3 + 5 (khamsa 𔑂 )
-8 𓎛𓏠𓈖𓅱 čičman! vs ičman “7”
-8 𓎛𓏠𓈖𓅱 अष्टम aṣṭamaⁿ
-8 oshamana 𓎛𓏠𓈖𓅱 #Hmnw Akkadian 'samānā shamanu tmanya ثَمَانِيَة ṯamāniya 8-menno vs 7 , 3
+8 𓋴|𓋴 čičman 6 + 2 / •crcman 3 + 5 (khamsa 𔑂 )  
+8 𓎛𓏠𓈖𓅱 čičman! vs ičman “7”  
+8 𓎛𓏠𓈖𓅱 अष्टम aṣṭamaⁿ  
+8 oshamana 𓎛𓏠𓈖𓅱 #Hmnw Akkadian 'samānā shamanu tmanya ثَمَانِيَة ṯamāniya 8-menno vs 7 , 3  
 8 oshn 𓍵?	𓋴|𓋴? 	greek:oxta  
 8 Ogdoad	𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓇋𓇋𓅱𓀭𓏪 	8 Gods vs En'Nead 9 Gods  
 8 Acha.many [[𓎛]]𓏠𓈖𓅱 𓎛⋍8  
 8 Has'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 𓃹𓏌𓊖 + 𓏠𓈖𓂝[𓊖]  Ḫmnw : Ashmunein الأشمونين Ϣⲙⲟⲩⲛⲉⲓⲛ   ÀŠ (6) 𒐋+ MIN(2)𒋰𒈫 sASH  
-8 dos'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 2 * 4 𔖻 miᵒⁿ 𔗘 miᵒⁿ mune,mínei @Bantu mẹrin@Niger "four" 
+8 dos'many 𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏌𓊖 = 2 * 4 𔖻 miᵒⁿ 𔗘 miᵒⁿ mune,mínei @Bantu mẹrin@Niger "four"  
 8 hast.emen  acht.iemen @PERS  
 8 kahdeksan 2-10  yhdeksän = 1-10  vs seitsemän साथ𓊃 = 7 + 1? ≠ 𓋴𓏠𓈖 8  
-8 восьмой ⋍ bosmony ϣⲙⲟⲩⲛ vs 9 𓊪𓋴𓆓 :
-9 #psD(w) 𓊪𓋴𓆓 Poseidon? ψ coptic ⲮⲒⲤ fish = 𓈖 naun <=> neun … a strech, but *postulated* in [paper](http://www.academia.edu/16403755/Phoenician_origins_of_numerals)  
+8 восьмой ⋍ bosmony ϣⲙⲟⲩⲛ vs 9 𓊪𓋴𓆓 :  
+9 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god"
+9 Neptune <> Nebo.theon [[𓋞]] 7+2
+9 Neptune (neb'zehn "next-[[ten]]" →10 )  ≈ ninεᵗʸ ( epsilon ) ≈
+9 Poseidonon? [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓)[[𓏲]] #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
+9 #psD(w) 𓊪𓋴𓆓𓏲 Poseidon? ψ coptic ⲮⲒⲤ fish = 𓈖 naun <=> neun … a strech, but *postulated* in [paper](http://www.academia.edu/16403755/Phoenician_origins_of_numerals)  
 9 #psD(w) 𓊪𓋴𓆓 phthiδ phthis𓆑snake ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra sHindra  𓊽𐤎  
 9 kadesh=neu/neun: 𓇷𓏏𓀭𓏥 Ennead (9 gods) 𓇷𓈖 new moon  
 9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu 9 Ennead(9-Gods greekƒ!) ⇔ pvasser: duan 2x5 𓇽 = 10 ? 𓇷 Anubis? ⇔  
@@ -241,8 +290,8 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 1000 līmi @ Akkad  mille@Ro Lilie𓆼 ⇔ limes   (k?)alif@Arab,Beja xilili@GR lily=sosan. Susan Tausend viel wie Sand?  
 10000 𓆓𓃀𓂝𓂭  Dba tba@copt Tva tau? egal  
 10000 ešer-līmi @ Akkad xiliami@Gr/Ro  exa-līmi   LTR!!  
-10000 𒍽 LAK horses ʰešer-līmi @ Akkad 
-100xxx 𓆼 󳾵 󳾶 󳾷 󳾸 󳾹 󳾺 󳾻 󳾼 󳾽 󳾾 󳾿 󳿀 󳿁 󳿂 󳿃 󳿄 󳿅 󳿆 󳿇 󳿈 󳿉 󳿊 𓇓 𓍱 𓍶 sh ç ć č cent 𓏲 100/1000
+10000 𒍽 LAK horses ʰešer-līmi @ Akkad  
+100xxx 𓆼 󳾵 󳾶 󳾷 󳾸 󳾹 󳾺 󳾻 󳾼 󳾽 󳾾 󳾿 󳿀 󳿁 󳿂 󳿃 󳿄 󳿅 󳿆 󳿇 󳿈 󳿉 󳿊 𓇓 𓍱 𓍶 sh ç ć č cent 𓏲 100/1000  
 1000000 līm @ Akkad ⇔ MiLlioM   εκα-τομ-μύριο myriad millio million@Beja!  
 𐋠 	𐋡 	𐋢 	𐋣 	𐋤 	𐋥 	𐋦 	𐋧 	𐋨 	𐋩  
 
@@ -286,18 +335,15 @@ Sanskrit: zehn-cent connection:
 Orders of magniture:  
 ```  
 𓂧 0.cheiro=zero 𓂧 'empty-hand' 𓎫 mull/null ⇔ 𓂋/𓎛 1/∞  
-𓄤	0: cut?? head:[empty]hand  𓄤𓂋𓅱 herzeru/zHerow zero = base  
+𓄤	0: never cut?? head:[empty]hand  𓄤𓂋𓅱 herzeru/zHerow zero = base  
 𓏤	1.zeh 𓏺  einzeln Z1    1st order	甲 jiǎ  子 zǐ(ffer)  
-𓎆	10 Zehn (tent 𓎆 V20)   2nd order  
-𓎆𓎆𓎆𓎆𓎆     60 shittiyn shit-teen'	𐎌𐎌𐎌iym sixty / three score  
-𓍢	100 Hun3rd/Hun'tau V1 Hand (P*L)und 𓍢 𓅱 Huhn 𓃡 ☑ 3rd order 𓊃 centipede cien : hund hantel 巴 百 bǎi  𓐍𓂸𓏏kent=3!! 100cent=3'rd order!!  
-𓆼	1.000 (FRüh)Tow-Zehn (𓍢𓎆)  M12(+T11)  𓆼   fr=>4rth order ♀  早 zǎo ꜩau-cent giant 千 qiān CHIA?  
-千 1.000 qiān 𓐍𓆼𓄿𓅱 +++  
-万 𓆼𓄿 𓆼𓅱𓎸 Wanne = WAN 万! 'Myriade' 10000 𓆼 1000  ⇔ 万 wandern ⇨ fern 不​复 bu.fu = ¬found=lost  
- 10,000 𓆓𓃀𓂝𓂭  span 万 wàn  
-𓂭	10.000 pent D50  𓂭 point   'zig' pHan=> 万 wàn =10.000 王 wuáng  戊 wù  5th order Myriade µ  
-𓆐	100.000 (S)hequa  I8   𓆐  I7    𓆏   Heqat frog goddess  6th order  巳 sì  己 jǐ  
-𓁨	1.000.000  Hohei(TR?) Hauhet #HH (hoch,high,die Höhe)  C11 𓁨  Mil-IAN ♀  7th order 百​万​=Million 100.Myriaden 1000.Gods  
+𓎆	10 Zehn (tent 𓎆 V20)   2nd order  𓎆𓎆𓎆𓎆𓎆     60 shittiyn shit-teen'	𐎌𐎌𐎌iym sixty / three score  
+𓍢	100 Hun3rd/Hun'tau 𓍢 𓅱 𓃡 ☑ 3rd order 𓊃 centipede cien : hund hantel 巴 百 bǎi 𓐍𓂸𓏏kent=3!! 
+𓆼	1.000 4ᵗʰTow-Zehn (𓍢𓎆)  ♀  早 zǎo ꜩau-cent giant 千 qiān CHIA? 𓆼 1.000 Kilo 千 1.000 qiān 𓐍𓆼𓄿𓅱
+𓂭 10.000 5ᵗʰ pen pent pointer ≈ 万 Wanne = WAN 万! 𓆼𓄿 𓆼𓅱𓎸  'Myriade' 10000 𓆼 1000  ⇔ 万 wandern 𓆓𓃀𓂝𓂭  span 万 wàn  
+𓂭	10.000 D50  𓂭 point   'zig' pHan=> 万 wàn =10.000 王 wuáng  戊 wù  5th order Myriade µ  
+𓆐	100.000 6th order   (S)hequa  I8   𓆐  I7   𓆏   Heqat frog goddess  巳 sì  己 jǐ  
+𓁨	1.000.000 7th order Hohei(TR?) Hauhet #HH (hoch,high,die Höhe) C11 𓁨  Mil-IAN ♀  百万=Million 100.Myriaden 1000.Gods  
 ```  
 Myriade µ Mile-Horden => Sha Ш  山 shān Scheich   nomen Nummero # Un.ge.Ziffert 𓆣 1/re-ziphrok  
 
@@ -430,7 +476,7 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 𒀸 𒋰 𒐺 𒐻 𒐼 𒐽 𒇹  𒐾   𒐿  𒑀   𒑁   𒑂   𒑃   𒑄   𒑅   𒑆   𒑇  𒑧   𒑨  
 
-𒀸 𒋰 𒀼 𒀾 𒑓 𒆦 𒍩 𒋗  
+𒀸 𒋰 𒀼 𒀾 𒑓 𒆦 𒍩 𒋗 𒑏 𒑐 𒑑 𒑓 𒑒 𒑔  
 
 𒀸  𒐀   𒐁  𒐂   𒐃  𒐄  𒐅  𒐆   𒐇  
 
@@ -444,7 +490,6 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒎗 𒃻 𒋩 𒉻 𒎕 𒀸𒃻 𒃻 𒊸 𒊺 𒉻 𒍩  
 
-𒑏 𒑐 𒑑 𒑓 𒑒 𒑔  
 
 𒐞  GESHU 600 𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10.  
 𒐞  𒐟 𒐠 𒐡 𒐢 … 3000  
@@ -491,39 +536,150 @@ Z11 𓏶
 Z12 𓏷  
 Z13 𓏸 ⋍ Y24?  
 Z14 𓏹  
-Z15X1 𓏺 Z015_  
-Z15X2 𓏻 Z015A  
-Z15X3 𓏼 Z015B  
-Z15X4 𓏽 Z015C  
-Z15X5 𓏾 Z015D  
-Z15X6 𓏿 Z015E  
-Z15X7 𓐀 Z015F  
-Z15X8 𓐁 Z015G  
-Z15X9 𓐂 Z015H  
-Z15XV 𓐃 Z015I  
-Z15Y1 𓐄  
-Z15Y2 𓐅  
-Z15Y3 𓐆  
-Z15Y4 𓐇  
-Z15Y5 𓐈  
-Z15Y6 𓐉  
-Z15Y7 𓐊  
-Z15Y8 𓐋  
-Z15Y9 𓐌  
-
-V20 𓎆  
-V20_2 𓎇  
-V20_3 𓎈  
-V20_4 𓎉  
-V20_5 𓎊  
-V20_6 𓎋  
-V20_7 𓎌  
-V20_8 𓎍  
-V20_9 𓎎  
-V20_2H  𓎏  
-V20_3H  𓎐  
-V20_4H  𓎑  
-V20_5H  𓎒  
 
 𒆪𒄯𒊒   ku-mur-ru +more  
 𒆪𒄯𒊒   addition  
+
+
+
+iii 48 𒊭 𒈫 𒅆 𒐊 𒈨 𒄘𒌦 𒆠𒇲 𒋙𒉡  
+iii 48 ša 2 LIM 5 ME GUN  KI.LÁ šú-nu  
+iii 48 sa 2 mille 5 𓅱 coin kilo seine  
+iii 48 whose weight was 2,500 talents  
+
+
+AEGEAN :  
+𐄀 𐄁 𐄂  
+𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏  1…9  
+𐄐 𐄑 𐄒 𐄓 𐄔 𐄕 𐄖 𐄗 𐄘  10…90  
+𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡  100…900  
+𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  1000…9000  
+𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000  
+
+𐄼 AEGEAN DRY MEASURE FIRST SUBUNIT  
+𐄽 AEGEAN LIQUID MEASURE FIRST SUBUNIT  
+𐄾 AEGEAN MEASURE SECOND SUBUNIT  
+𐄿 AEGEAN MEASURE THIRD SUBUNIT  
+
+𐄼 "T" Talent Teil ?  
+𐄽 "S" spit [sarap](sirup)  
+𐄾 "V" vase/Fass?  
+𐄿 "Z" cup  
+
+𐄷 "L" liter?  
+𐄸  "M" mina minute  
+𐄹 "N" nieder number # ?  
+𐄺 "P" Pound fourth  
+𐄻 "Q" Kilo quint ≈ 𓌜 𓌳  
+
+𐄽 ≠ left liquid liter  
+
+# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡
+
+# WEIGHT
+
+𐀸 we weight 𐄸 𐀸𐀸 mina 𐁚 SWA zwein second  
+
+0. / 1. 𐄷 base unit "hora"  …  
+1. / 2. 𐄸  mono / minute  
+2. / 3. 𐄹 second / sircat / nieder 二3  
+3. / 4. 𐄺 terta / tetra  
+4. / 5. 𐄻 four / penta  AEGEAN WEIGHT FOURTH SUBUNIT  
+
+𐄷 "unity" / "unit" total "Talent" 𒄘𒌦 GUN ganz  
+𐄸 𐀸𐀸 2 * mina 𒈠𒈾 minute 2ⁿᵈ 𐀸 weight order •[[Menge]] ≠ [[total]] ⇔ 𐁚 second  
+𐄸 man  -men / -wen (plural)! -ren -ler 𐘽•WR #RJA  
+𐄹 𜎥 𜎦 me mesh 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL multi  [[menge]]  
+𐄺  
+
+🪙 𒄘𒌦 GUN coin  
+🪙 𒈠𒈾 MANA mina @ mine 𐎎𐎐 mn μνᾶ mina مَنْجَم manjam  
+
+𒌍𒐉 𒄘𒌦 𒌋𒌋 𒈠𒈾 𒆬𒄀 𒍽 𒀀  
+34  GUN     20 MA.NA KÙ.GI ḪUŠ.A  
+𒌍𒐉 coin 🪙 20 mina  𓐍 𓋴 𓋞 rosen-gold  
+thirty-four talents (and) twenty minas of reddish gold …  
+
+
+𓏠 𓈖 𓇋 𓏋 | jar, measure of capacity | ⇔ mina  
+𓏠 𓈖 𓏴 𓏌 | jar, measure of capacity | many [[Menge]]®  
+
+
+2 Proto-Elamite Signs  
+𒶤  
+𒶢  
+𒶜  
+𒷇  
+𒶣  
+𒷆  
+
+# Dents and notches
+Possibly all signs were connected to numbers, but some decidedly and more frequently:
+[[𓏏]] tell ≈ zähl
+[[𓎆]] dent ≈ ten ≠ dot
+[[𓆼]] kilo <> ☾↓𓏏 Keil(schrift) cuneiform
+[[𒊹]] šar 
+for all other notches see [[dent]]
+
+# rigs and knots
+[[𓌗]] rig rechnen mit knoten
+[[𓂋]] Reuse creel
+[[𓏲]] weir 
+[[𓃀]] [[bind]]  
+[[𓍿]] cord record
+[[𓊃]] zone count 
+[[𓐍]] korb 𓇥
+[[𓋴]] sum
+[[𓉔]]
+[[𓏴]]
+
+[[𓌗]] rig rechnen mit knoten
+𓐎 𓏛 | count, reckon |
+𓂋 𓐍 𓏜 𓅓 | know of |
+𓂋 𓐍 𓏛 𓀀 | wise man | rek'mer > 𐎈𐎋𐎎 ḥkm
+𓂋 𓐍 𓏜 𓅓 | •wise | •rakam > חָכָם ḥāḵām חַכִּים ḥakkīm حَكِيم ḥakīm  > Persian خاخام xâxâm Turk haham
+
+𓄿 𓅓 𓅱 𓅳 𓇋 feathers 
+
+𒆰 NUMUN member “seed” offspring <> [[name]] [[numbers]]
+
+𒄿𒉆𒁍𒌋 i-nam-bu-u "name, call"
+
+𒄿𒉆𒁍𒌋 𒍣𒄫𒋙  
+i-nam-bu-u zi-kir-šú  
+a'number δecree šú
+nominate him! 
+
+
+# ordinals
+3ʳᵈ եռորդ   yerord 
+4ʳᵈ չոռորդ  chorord 
+5ʳᵈ հինգերորդ ᶠhinkyerord
+…
+
+
+𓐝 𓐛 mere mǣre (border, part )
+𓐝 𓐛 meso medi "half" ½ 1/2
+
+
+𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅  
+
+Eye of Horus fraction
+⅟ 𓂋 󳝧 𓂋𔖱 1/r 𓂋𓏻 ½ 𓂋𓏼 ⅓ 𓂋𓏽 ¼ 𓂋𓎆 1/10 󳚤 ⅔ 󳚧 ¾  󳚣 … 󳚥 ? 󳚦 󳚩 󳚨 ½ᵏ! 1/320!
+½ 𓂁 ≈ 𓐝 𓐛 1/2
+¼ 𓂂 
+⅛ 𓂃
+1/16 𓂄
+1/32 𓂅 
+1/64 𓂆 
+
+𓂇 
+
+𓇼 vs 𒀭
+Egyptian "Eye of Horus fraction" vs Sumerian minutes & seconds
+1/320! 1/(2*2*2*2*2*2*5) 𓇼 1/(5*64)
+1/360! 1/(2*2*2*3*3*5)  𒀭𒁹𒐕 1/(6*60) = 1/(8*40) 𒀭
+
+𒆠𒂊 ke-e "only" Elamite 1. 𜏌 ≈ 𒆠  •𜏌𜏳 ≈ 𒆠𒅕	 ᵏᵛerst! first ke⋍ek
+
+𒃻𒉆𒈠 šá-nam-ma someone (else)

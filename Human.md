@@ -18,6 +18,7 @@ consistently hidden 𓅓 im
 𓂋 𓍿 𓀀 | man, men, mankind, Egyptians, humans | ⇔ 𓁷 / 𓂋 𓁻 reason race raš 𐀪 人 ris recruits  
 𓂋 𓍿 𓀀 | humans | Rotte ⇔ род rod : 𓅱 𓎛 𓇋 𓇋 𓏏 | tribe | from PIE *(H)rodʰ-éye-ti “to give birth”  
 𓂋 𓍿 𓀀 | humans | Rotte > Leute Ljudie Ⰾ Lyudi "people" λαός laós लोग log™ 𒇽 LÚ
+𓂋 𓍿 𓀀 | humans | Rotte ≈ 𒇽 ≈ 𒁹𒑊 𒅕 ir.utu 
 𓂋 𓍿 𓀀 | humans | @raj regent king ?  
 𓂋 𓍿 𓀀 | humans | Horde hurt @ Elamite <> Hero - herd
 𓂋 𓍿 𓀀 | human | mũndũ moto @ Bantu 𓂋 𓐝 𓍿 𓀀  

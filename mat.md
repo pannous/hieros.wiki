@@ -1,5 +1,6 @@
 [𓐙](𓐙)  
 [[𒆤]]  
+[[𒆳]] KUR MAT medina
 
 𓐕 𓈖 𓐡 | mat | ⇔ mortis 𓅓 𓐕 𓏏 ⇔ 𓏱  
 

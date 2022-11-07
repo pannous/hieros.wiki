@@ -7,6 +7,8 @@
 
 𓊖𓈖𓇋𓇋𓏲𓏏  Novgorod 'Niwt' (sic)  
 
+𓏌𓊖 Nagar <> 𒀭𒂗𒆠 ᵈEN-KI Enki Lord of the Earth, creator of mankind, 𒂊𒀀 Ea Ia Aos [[John]]
+
 𓆄 𓆄 𓊕 [[𓈸]] Nekhen (Hierakonpolis [[nagar]]) El Kab "Shrine", Goddess Nekhbet •necro-Ba'at  𓇑 𓃀 𓏌 𓏏 <> 𓈖𓏏𓂋𓏯 𓅐 ⲛⲟϣⲉⲣ 
 
 𓂧𓏇𓇌𓊖𓏌𓅃𓏤 Damanhur! #Dmỉ-n-Ḥr.w ⲡϯⲙⲓⲛ̀ϩⲱⲣ [π]]Tīminhōr

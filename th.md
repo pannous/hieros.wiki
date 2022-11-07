@@ -2,6 +2,8 @@
 þ  
 ð  
 δ  
+θ
+Θ
 
 noun suffix ⋍ [[tion]]  
 slow ⇨ sloth  

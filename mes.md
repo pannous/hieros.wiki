@@ -1,4 +1,4 @@
-𒈨𒌍  
+[[𒎌]] ≈ [[𒈨𒌍]]  
 [[𓏶]] meso < medi  
 [[𓄟]] ⋍ [[𒈩]] ?  
 [[𓅸]] ⲙⲟϩ mneso ⇔ [[nest]] 𓅹  
@@ -6,7 +6,7 @@
 [[𒈦]]≠[[𒑏]] = 1/2 meš meso middle Mitte [[µ]]Ti [[𓏶]] [[𓄟]] Mes (Tree of life) [[𒄑]] vs  
 [[𒈨𒌍]] MES masses mehrzahl Massen  ⇔ [[𒅔]]  
 
-𓄟 Moses ⇔ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN "sun"s reverse  
+𓄟 𓋤 𓄠 Moses ⇔ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN "sun"s reverse  
 
 𓏪 [[𓏥]] 𓏼  
 [mus](https://en.wiktionary.org/wiki/-mus#Finnish) ⇔ [[ma]]  

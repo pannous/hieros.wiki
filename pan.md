@@ -1,6 +1,6 @@
 [[𓃀]] πᾶν ⇔ Bein  
 
-[[𒉼]] PAN 𒌀𒉺𒉡   til-pa-nu “bow”  
+[[𒉼]] PAN 𒌀 𒉺𒉡   til𓌕pa-nu “bow”  
 
 [[𓎟]] Pan (Pfanne) as in 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | •Pankal ☑  
 
@@ -69,3 +69,6 @@
 𓏏 dough vs pan vs nan  
 
 [[𓅡]] Pow…  
+
+𒈾𒉺𒀾 na-pa-áš napāš πᾶς abundance
+𒈾𒉺𒀾 na-pa-áš napāš = breathe 𓂊𓄤  𒀭𒊺𒉀   d'nisaba  

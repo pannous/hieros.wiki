@@ -2,6 +2,10 @@
 
 [𓋹](𓋹)𐀼𐦞☥♀早单單
 
+𓋹𓈖𓐍 naᵞpištú 𒈾𒄫𒌓 na𓇑vista  [[peculiar]]
+
+𒍣𒁴 ZI-tì zootì “life” / [[seed]]
+
 կյանք kjankʰ >
 生 shēng 
 身体 shēntǐ 
@@ -36,3 +40,8 @@ dàna 彈 𒀭𒀭
 Jana ♀ Januar  
 Iah 𓇺 Jahr 𓆵  
 
+
+ii 75 𒌷  𒋗𒀀𒌓   𒊍𒁁  𒂟𒄭𒀀𒅀      𒌑𒊺𒆗   𒌑𒊺𒈨     𒀸 𒊮𒁉  
+ii 75 URU šu-a-tú aṣ-bat ERIM.ḪI.A-ia ú-še-rib ú-še-šib ina lìb-bi  
+ii 75 Ort that aṣ-battle, Heeren yo   en-šerib & sesibt𓊨 inne Leibe > lebe !
+ii 75 I seized that city (Memphis) (and then) made my troops enter (and) reside there.  

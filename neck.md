@@ -17,6 +17,9 @@
 
 𓂝 𓐍 𓅓 𓄈 | front of neck | ⇔ Adam's apple?  
 
+𒋻 qud, qut, kud, kut [[cut]] 
+𒋻𒄑 nakiṣ ≈ 𒈾 𒆜 nakaṣ "cut off neck"  
+
 𓋭 𓅿 | neck | face? / face-oose(hals)=neck?  
 𓋭 𓅿 | neck | collar കഴുത്ത് kaḻuttŭ  Fassneck qafë  
 𓋭 𓅿 | neck | 𓋭 sama 𓊃 ⋍ 𓅿 swan !!  
@@ -31,7 +34,7 @@
 𒆠𒊭𒁺 	bank, neck  
 
 
-# Gurgel  
+# Gurgel
 𓐍 𓐍 𓄈 | neck, throat | gurgel ⇔  
 𓐍 𓂝 𓅓 𓏲 𓄈 𓄹 | גָּרוֹן *geromino garon gorge гъ̀рло gueille गला galā Kehle  
 
@@ -50,7 +53,7 @@ gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծ
 𒄘𒆪 	•tir'ku thorax “neck”  
 𒄘𒆪 	tik-ku “neck” (sic) ⇔ think?  
 
-# other  
+# other
 
 𓎝 𓎛 | necklace | wickel  
 𓎝 𓎛 𓏲 𓆰 | wreath, garland, necklace |  

@@ -8,15 +8,16 @@ Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc)
 
 [[Akkadian]] [[Greek]] [[Coptic]] [[Gothic]] alphabets show similar traces of [[silent]] components.  
 
-We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.  
+We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.
+
+𓄿 𓂝 𓃀 𓍿 𓏏 𓂧 𓇋 𓇋 𓎼 𓉔 𓇋 𓆳 𓎡 𓐍 𓏯 𓅓 𓈖 𓏲 𓊪 𓏘 𓂋 𓍯 𓋴 𓏏 𓅱 𓅳 𓏴 𓏭 𓊃
 
 The following are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [Gardinger signs](Gardiner-signs). You can search and enter those signs with the online [Dictionary/Keyboard](http://hieros.pannous.com/)  
 
-
 |  [letter](abc.txt)  |gard|  [sign](Gardinger-signs) | comment |  
 |-----|--|--|-------|  
-a|[𓄿](𓄿)|Aar|[Air](Air) al'pha[𓃾](𓃾) earn=ea[gle](gul)  
 A|[𓂝](𓂝)|Arm|á 𒀉 PIE *h₂erm haraṇa (hand)  A&O𓂣דראע𐤂 अस aṃs dharma  etc  
+a|[𓄿](𓄿)|Aar|[Air](Air) al'pha[𓃾](𓃾) earn=ea[gle](gul)  
 b|[𓃀](𓃀)|Bein|پَا 𒉽𒄬pap-half/pa-demi/ƥođ/ƥleɠ𓂾jambone𓄹𓄻 [𓋁](𓋁)  𒁇bar/par 𒈦ban  
 c|[𓍿](𓍿)|Ceh Z𓊃S𓋴| ⵛappa[𓏘](𓏘)[𓎡](𓎡)𓍿 TS/ST  ⵛ toe Tau? 𒄑  
 D|[𓏏](𓏏)|Delle/Tell|𓏏𓏏dad=tit [𓂧](𓂧)δeirm[𓂝](𓂝) 𒆕DU=do,build  
@@ -29,7 +30,7 @@ I|[𓇋](𓇋)|fIeder|[𓏤](𓏤) (V)ι,e,a,ey,𓇌,ee=i,y
 J|[𓆳](𓆳)|𓇋𓇋|Jahr[𓇺](𓇺)year [𓆓](𓆓)dj Ja?𓆶𓆴 [Jana](Inanna)  
 K|[𓎡](𓎡)|Kelle| [𓆼](𓆼) kilo k-l-l=[𓎟](𓎟) 𓎡𓎡𓇰  
 Kr|[𓐍](𓐍)|Kreis|gray[𓊖](𓊖)kur/gyr[𓌨](𓌨)*kar[𓂓](𓂓)  
-L|[𓏯](𓏯)|Leo[𓃭](𓃭)| 𓈖𓇋𓇋yλ niL 𓂅[𓍢](𓍢) 𓂢Elle  [𓌳](𓌳)ל¬laMed [𓂋](𓂋) 𓋴𓆓[𓄓](𓄓) [𓄿](𓄿)lark  
+L|[𓏯](𓏯)|Leo[𓃭](𓃭)| 𓈖𓇋𓇋𓌴 yλ niL 𓂅[𓍢](𓍢) 𓂢Elle  [𓌳](𓌳)ל¬laMed [𓂋](𓂋) 𓋴𓆓[𓄓](𓄓) [𓄿](𓄿)lark  
 M|[𓅓](𓅓)|[Musen](Musen)𒈪| [𓏇](𓏇)𓇋𓅱[𓃠](𓃠)mµnνuvw𐀖  Mut:[𓂋](𓂋)[𓅱](𓅱)[𓅐](𓅐)[𓀁](𓀁)  [𓈗](𓈗)[𓏠](𓏠)  
 N|[𓈖](𓈖)|NiL[𓌳](𓌳)|NAUtik 𓈖𓏤=𒈾 NAr.mer [𓈗](𓈗)mnuwave μν  
 O|[𓍯](𓍯)|όριο|rho ϱ 𓍯rogue 𓂣A&O𓂝 o < p𓊪/k口/m𓂋/r𓂋/w𓊪/wh[𓏲](𓏲)/h𓉔  
@@ -38,7 +39,7 @@ Q|[𓏘](𓏘)|Quarꜩ| 𓈎𓏇𓇋𓇋 Gummi 𓌽[𓂋](𓂋)Gersten Korn [�
 R|[𓂋](𓂋)|eaR|ohR àr arse ϱρрrot=Mund@Rus  [𓏲](𓏲)round roài® 𓂌𓂍rayns  الفم  
 R|𓍢[𓏲](𓏲)ϱ| 𓍯𓍢𓏲 |rogue rhound⋍100  
 S|[𓋴](𓋴)|[𓏏](𓏏)[𓆓](𓆓)|S'S C'S ß Γ ʃ δ 𓏏 Ⲋ𓆓 Shad[𓈙](𓈙)Sea  
-T|[𓏏](𓏏)|Teig|Dough 𓏏𓏏TiT tick𓏴tag𓏵Tag [𓏏](𓏏)th⋍s [𓄜](𓄜)[𓄛](𓄛)  
+T|[𓏏](𓏏)|Teig|Dough 𓏏𓏏TiT tick𓏴tag𓏵Tag [𓏏](𓏏)th⋍s [[𓍔]] [[𓍘]] [𓄜](𓄜)[𓄛](𓄛)  
 U|[𓅱](𓅱)|[𓍢](𓍢)𓏲|HUhndert=100 [𓏌](𓏌)Ων ωuν 𓏲𓍢وقف𐀸 wound  
 V|[𓇋](𓇋)|viehder[𓇋𓇋](𓇋𓇋)vaw|vyλ [𓅡](𓅡)phauw ννν:fun  𓄲  𓇋𓇋 va[𓇋](𓇋)  
 W|[𓅳](𓅳)|uu[𓏲](𓏲)𓍢|ων waw 𓍢rwound 𐀸 𓎛wHr wΩm -mos µhwn[𓅱](𓅱) [𓅓](𓅓)µwū乌 𓍢𓏲ϱr  
@@ -46,6 +47,46 @@ X|[𓏴](𓏴)|𓏵|𐄂χX 𐠷=CS 𓎡𓋴 𓍲𓏴 ticks✓ [𓂧](𓂧)[end]
 Y|[𓏭](𓏭)|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 义羽Yǔstice 𐀂Y [𓎡](𓎡)yek/juɠ  
 Z|[𓊃](𓊃)|Zone| zusam syn [𓍿](𓍿),ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑  
 Sh|[𓈉](𓈉)|Schanze|山ШшЩщ [𓆷](𓆷)swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[𓈋](𓈋)[𓈙](𓈙)  
+
+This list is obviously a modern arrangement, what constitues a letter in the Egyptian Alphabet was not as clear cut: 
+Many signs for prefixes, infixes, and suffixes had phonetic values. Determinants could appear in different places with often unknown influence on the phonetics of the word.
+
+Signs which appear in different positions, or are used clearly phonetically:
+[[𓌴]] [[𓌳]] [[𓍱]] [[𓇥]] [[𓌨]] [[𓅮]] [[𓅯]] [[𓐠]] [[𓆼]] [[𓏌]] [[𓁶]] [[𓁷]] [[𓂾]] [[𓆄]] 
+[[𓐝]] [[𓐛]] [[𓐙]] [[𓈅]] [[𓇉]] [[𓍑]] [[𓐟]] [[𓄡]] [[𓅠]]!
+[[𓏶]] [[𓁹]] [[𓌕]] [[𓏇]] [[𓐪]] [[𓂞]] [[𓌗]] [[𓇿]] [[𓄫]] [[𓇑]] 
+[[𓍇]] [[𓌰]] [[𓈟]] [[𓆷]] [[𓍔]] [[𓍘]] [[𓍃]] [[𓉻]] [[𓂸]] [[𓆰]] [[𓌈]] [[𓄖]] [[𓂓]] [[𓌘]] [[𓌟]]
+[[𓇐]]
+
+Few of these would be counted towards an alphabet proper.
+Arguably only 𓌳 𓐝 … ?
+
+Special: 𓈇 𓏤 𓏮 𓏥 𓏛 …
+
+Many signs appear only or mostly in clusters (reminiscent of x ≈ ks, german "pf" "sch" … ) :
+[[𓃀]] 𓅡
+𓈖 [[𓅘]]
+𓈖 [[𓌰]] 𓅓
+[[𓌢]] 𓈖
+[[𓃹]] 𓈖
+[[𓄚]] 𓈖
+[[𓏠]] 𓈖
+𓇋 [[𓆛]] 𓈖
+𓊃 [[𓆛]] 𓈖 
+𓎛 [[𓆰]] 𓈖 
+[[𓏅]] 𓈖 𓏏
+[[𓅨]] 𓂋
+[[𓇥]] 𓂋
+𓈖 [[𓄓]] 𓎡 
+𓊃 [[𓅭]] ( but many other contexts!)
+[[𓆎]] 𓅓  ( but abbreviated as 𓆎 𓏛, 𓆎 𓏏 𓏌 𓏤, 𓆎 𓏏 𓊖)
+
+Only prefix / suffix ( but with vastly different semantics ) :
+[[𓐎]] [[𓐡]]
+
+# Rare infixes [[𓆱]] :
+Rare infixes can hint at etymological word boundaries:  
+𓈖 𓆱 𓐍 𓏏 𓂡 | victory| nike.toir @ greek 
 
 see [[π]] forms  
 

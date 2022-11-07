@@ -1,5 +1,6 @@
 𓇼 󴁾 󴁿 󴂀 󴂁 󴂂 󴂃 󴂄 󴂅 󴂆 󴂇 󴃯 󴃰 󴃱 󴃲 󴃳 󴃴  
 [𓅆](𓅆)  
+[[𓅩]]
 [[𓇼]] Sabturn spikes > Saturn, Sabath < [[Sambet]]  
 [[𓇽]] Du’ort dort dwAt **Tot**  
 [[𓇻]] δwA: star δuan : stern  

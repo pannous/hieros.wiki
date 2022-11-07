@@ -1,7 +1,11 @@
-1. [[genitive]] / possessive / reflexive pronoun marker 𔕰 𒆤
+# QUE
+
+1. [[genitive]] / possessive / reflexive pronoun marker 𔕰 𒆤 kwi/kwa qui/qua 
 2. [[𐀤]] qe, καί kaí, [[und]] auch, aussie, [[and]]  
 3. And [[I]] ak [[ego]] 
 4. Question qui que qua? 𒆠 𒂊
+
+𒆪𒉿 -ku-wa- -que Luwian [particle](https://harjournal.com/wp-content/uploads/harassets/hara202001-00003.pdf)
 
 # Adjectives
 
@@ -17,8 +21,14 @@ Adjectives via suffix **-lich** -[[like]] ly-  [[al]]ig ?
 
 # pronoun que
 𔕰 kwi/kwa qui/qua/que REL relative pronoun  
-𒆤 KE4 -[[que]] < [[quod]]  
+𒆤 KE4 -[[que]] 𒆤 GE₂ 𒆤 GI₂ < [[quod]]  
 𒆤 kid > [[𒆧]]𒆠𒆤 Kiš-ke4 of Kish  
+
+# qui qua que > wie [[who]]  quad > what …
+
+𒆠𒄿 ki-i kī que "like, as"
+
+# con > que/von
 
 # ad'que ak auch
 𐀤 qe

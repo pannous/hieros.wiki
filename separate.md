@@ -8,6 +8,11 @@
 [[𓈔]] σκέπαρνον sképarnon [[𓍇]]  
 [[𓇮]] sep… 𓋴 𓊪 𓇮 սեպ sep သပ် sap spie “wedge, spike” < separate  
 [[𓄏]] [[𓄋]] 𓈎 𓋴 𓌟  𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  
+[[𓍉]] 𓊪 𓏏 𓄹 𓏥 separate specialities
+
+[[𒆪]] •ÇVR™ [[sword]] sværd < spada sputa < spatha < σπάθη spáthē *sph₂dʰh₁éh₂ <> [[separate]]
+
+𒅅𒋢𒋢𒆪𒊒𒊻 ikᵘtsu-suᵖku-ru-uzᵉ 'cut'separate "devide"
 
 𓋴 𓃀 𓏏 𓏮 𓈙 𓈅 𓏤 | enclosure | separate(ion) se'períbolos περίβολος  
 
@@ -52,3 +57,11 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 
 𓋴 𓐟 𓄿 𓎛 𓃃 𓄹 𓏤 | toe | إصبع القدم isbaiłqdem AR! ⋍Speiche Spalt Spreitzeh / Shabahhn (bein) / Schienbein?  
 𓊪 𓈙 𓈙 𓏴 | straddle, spread (spreizen) | 𓈙𓊪𓏴𓈙 ⋍ spreizen  
+
+𓋴 𓊪 𓏏 𓂏 | lip | ⲥⲫⲟⲧⲟⲩ sphotou® √[[separate]]
+𓋴 𓊪 𓏏 𓂏 | lip | ספתא septhā septho שָׂפָה 𐎌𐎔𐎚 špt <> septic?
+𓋴 𓊪 𓏏 𓂏 | lip | Spreitzung շրթունք ʃəɾtʰuŋkʰ •šᵖrtʿunkʿ 𐡔𐡐𐡕𐡉𐡍 šptyn Sparte  
+𓋴 𓊪 𓏏 𓂏 | lip | sparte Spalt <> speech, Scheide! <> spitz=horny 𓂏lip<>rip𓄭 𓄞𓂧𓊌 spit𓂐𓄝
+𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | shphatᶻ الشفة AR ++ / s'fotze spot ~ spit , spitz , spitze schwatzen
+𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | spit™ ⇔ split slit speien spot  <> l'PA 𓊪
+

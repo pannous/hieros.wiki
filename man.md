@@ -1,16 +1,32 @@
 𒌋𒌋 MAN 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠  
 
-Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽  
+𒌋𒌋 MAN 𓀀 & women 𓁐 = 𒌍 𒌋𒌋 sin-niš gynes female  
+[[𒌋𒌋]] [[king]] & 𒌍 𒌋𒌋 queen ≈ [[gyne]]  
 
-𓀀 man ⋍ andro => 2nd partner of [[𓊹]]  
+𓀀 man ⋍ andro 2nd partner of [[𓊹]] 
 𓀀 𓀀 men man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ  
 𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian  
 
+1. mono
+2. minute => minute 𒊩 MUNUS 𒊩 2ⁿᵈ 𒊩 #sinništum 𓌢𓏏 "sister" 𓁐 = 𒌍 𒌋𒌋 sin-niš gynes
+
+𒋝𒊒 zík-ru 𓊃 𓇋 𓀀 Zeuger [[sir]] "man"  
+
+𓀀 he'er < [[GER]] [[ego]]® •Igor Kerl [Karl](man) 𓇋𓀀 I iḫe 𐦂 Letter HI  
+
+Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽  
+
 [𓋊](𓋊)  
 
 [[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿  
+
+# man <> many <> Menge
+
+𒆷 𒈨𒉌  𒇽𒂟𒎌 𒄑𒉼  
+la mì-ni LÚ.ERIM.MEŠ GIŠ.PAN  
+countless archers
 
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who”  
 𓅓 𓂟 , 𓅓 𓂝 ምን  min ምንት mənt “what”  
@@ -19,9 +35,13 @@ Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽
 𒌋 MAN mono 1 [[moon]] [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  
 𒌋𒌋𒌋 many moons 𒈨𒌍 MES మూడు mūḍu மூன்று mūṉṟu month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes 𓄟 Mehrzahl [[menge]] [[men]] 𓏠 𓈖 󴇼  
+三 mitsu 三つ  
 𒌗 𔖰𔖰𔖰𔖰 𔖮𔖮𔖮𔖮 𔖭𔖭𔖭𔖭 MI! 木 mù… MINUS MANs  𔗘 𓇷 𓇸 🌑 🌒 🌓 🌔 🌕 🌖 🌗 🌘 𒌙 𒌘 𒌗 𒌓 𔗘 𔖻 𔖷 𔖶 VIR 4  
 
 𒌋𒌋 minutes vs seconds confusion: count whole-mono-second O-1-2 ≠ 0-1-2 ! or 1 ₂ 2  ;)  
+
+𐄸 𐀸𐀸 2 * mina 𒈠𒈾 minute 2ⁿᵈ 𐀸 weight order •[[Menge]] ≠ [[total]] ⇔ 𐁚 second  
+𐄸 man  -men / -wen (plural)! -ren -ler 𐘽•WR #RJA  
 
 𓂋 𔖭 𔖮 𔖰 𓎫 mund comparatives 𓇺 numbers 𒌋 𒊩 ?  
 𓐄 𓐅 𓐆 𓐇 𔑂  
@@ -35,7 +55,10 @@ Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽
 𓊹𓊹𓊹 N.t.r 𒀭𒈨𒌍  
 𓏯 λ l 𔖱 𔖲 ra 𓄙 RE 𔒖 𔒗 li₃/lì 𔗽 laₓ 𐘙 le 𐀩 re 𔗹 hor 𔓜 [[𓇷]] [[𓇸]] [[𓇹]] [[𓇺]]  
 
-𔖻 mi 𓊏 󴇶 󴇷 󴇸 󴇹 󴇺 󴇻 󴇼 󴇽 󴇾 󴇿 󴈀 󴈁 󴈂 󴈃 󴈄 󴈅  
+4 𔖻 mi 𓊏 󴇶 󴇷 󴇸 󴇹 󴇺 󴇻 󴇼 󴇽 󴇾 󴇿 󴈀 󴈁 󴈂 󴈃 󴈄 󴈅  
+5 𓏾 𐄋 𐄔 ḫamiš  
+7 𒅓 IMIN 𓏠 •емн  
+8       𓋴 𓏠  восемн 𒈫*𓏽  
 
 𒅎 IMᵒⁿ Amun 𓂝 4/8 cardinal directions?  
 
@@ -321,3 +344,5 @@ Manes : Manicheans [[Menes]] [voynych](http://lcweb2.loc.gov/service/gdc/scd0001
 𓀁 man ذ ك ر dh-k-r  Dicker Denker:remember ducer:talk ז־כ־ר z-k-r secure  
 𓋴 𓆼 𓀁 | remembrance, memory, mention, memorial | skill < זָכַר zakhár ++++ ⇔ sly⇔schlau sećati сећати  
 𓋴 𓆼 𓀁 | remembrance, memory, mention, memorial | זָכַר zakhár secure ⇔ ז־כ־ר z-k-r Zir sir men:man!  
+
+三菱 Mitsubishi "three rhombi"  

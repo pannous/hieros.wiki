@@ -6,6 +6,8 @@
 
 𓏏 𓋁 𓏮 | east, eastern, left-hand, the East | 1. the East 2. [[Thai]] side  
 
+𒍢𒌨 ṣi-taš ☼𓊢 east Ostenᵈ [[𓊢]]
+
 𓇿 𓅨 𓋫 | larboard | αριστερό aristeró ≠ stern ≠ starboard !  
 𓋫 𓍿 𓏏 𓈉 | Asiatics | ἀριστερός aristerós easter [[East]] “left”  
 𓉻 𓂝 𓄿 𓄿 | Asiatic | Achaeans , Achaear, Aegear Αἰγαῖος ⇔ αἶγες aîges, “waves”  
@@ -71,3 +73,9 @@ Lebanon 𓂋𓏠𓈖𓈖𓈉 old form Ruben? Rugammon El'Gammon > Canaan? ⇔ Rw
 𓋁 𓏏 𓏏 | the East | Lebant / Lebanon / Levante / Steppeƒ / vs sharq ssaban : east wind Hin saba, Per ssaba  
 
 󴕝 󴖗 [[west]] & vostok = east
+
+
+ii 2 𒂷𒆠   𒃲𒎌   𒃻 𒍢𒌨 𒌋 𒅆𒆷𒀭  
+ii 2 mal-ki GAL.MEŠ šá ṣi-taš u ši-la-an  
+ii 2 maliki große   šá ☼𓊢east u. sol☼layn 
+ii 2 great rulers from east and west

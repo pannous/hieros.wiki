@@ -1,3 +1,6 @@
+great < gravitu < 𒆏 𒌅 kab-tu [[capital]] <> [[super]]™
+
+
 [𓈎](𓈎)𓄿𓅱[𓀠](𓀠)  
 [𓅨](𓅨)  
 𓋴𓂋[𓃱](𓃱)  
@@ -9,6 +12,20 @@
 
 [[𒃲]] gal 𒆗𒂵 kal-ga great  
 
+# gero <> [[great]]
+хераб χerab "old", great of age
+γηραιός gero кәрі kärı ծեր cer garry карт qart qa-ra@Elamite ⇔  كَبير kabīr  
+Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  
+𓈖𓐍𓐍 | old | ngũru √kũrũ kulukulu @ Bantu  
+旧 giū gau6  jiou4 <> [[year]]ed
+
+
+
+# galore <> [[gero]]
+𒋀𒎌𒅀   𒃲𒎌 
+ŠEŠ.MEŠ-ia GAL.MEŠ
+my elder brothers 
+哥 古老 gē gǔlǎo
 
 𓐍 𓈖 𓏛 𓄤 | good | grand गन्ध gandhá beauty  
 
@@ -19,3 +36,8 @@
 𓄲 𓂋 𓂻 𓅨 𓂋 𓈘 𓈇 𓏤 | River Euphrates | …  𒀀𒇉𒌓𒄒𒉣 Purattu  𒌑𒅁𒊏𒌅𒅖 ú-ip-ra-tu-iš  
 
 𒀀𒇉𒌓𒄒 𒉣  
+
+# turm vs tiny
+𒌉 TUR तरुण taruṇ / tinir tiny, young
+𒌉 TUR צָעִיר tsa'ir *ṣaɣir- "small, young” 
+𒌉 TUR > 𒌉 ṣeḫrum “small, young” صَغِير ṣaḡīr vs 𓋴𓂋𓃱 SIR [[𒁍]] ṣir [[𒈲]] [[great]] 

@@ -23,8 +23,9 @@
 𓋴 𓄝 𓏏 𓌕 𓂡 | shoot, throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) |  
 𓋴 𓄝 𓏏 𓀜 | throw | chetañ *kat-yo- @ Celtic  
 
+𒍣 𒁍 se-sir s'throw
 
-# Elusive  
+# Elusive
 𓈎 𓌙 𓏜 | create, carry out, throw | ok 𓈎:QR/TR   BUT inexplicible suffix/component:  
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) |  
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw | क्षिपति kṣipati  ⇔ 𓌳 sickle 𓋴 𓐍 𓀒 ⇔  

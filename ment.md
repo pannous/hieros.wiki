@@ -1,9 +1,10 @@
 [[𓏠]] garment [[𓋳]]  
 [[𓁷]] Mensch ⇔ منشان menšēn “because” ⇔ ment  
 [[𓄣]]𓏤 mind ⇔ heart  
-[[𓅡]] | stork, soul | 𒀀𒊩𒄷 amun{bird}  amiamoko ( 𒄷 KU ʔak ) 
+[[𓅡]] | stork, soul | 𒀀𒊩𒄷 amun{bird}  amiamoko ( 𒄷 KU ʔak )  
+[[𒎌]] -ment in 𒉌𒎌 ointment
 
-𓄣𓏤 -ment adjective suffix  
+𓄣 𓏤 -ment adjective suffix  
 𓄣𓏤 -ment -𐌼𐌿𐌽𐌹 ⇔ •[umni](https://en.wiktionary.org/wiki/-%F0%90%8C%BC%F0%90%8C%BF%F0%90%8C%BD%F0%90%8C%B9#Gothic) -𐌿𐌱𐌽𐌹 -ubni lieben ♡ 𓄣 -ung  
 𒀀[[𒋾]]  
 
@@ -16,6 +17,8 @@
 𓂋 almond ⇔ 𓂋 𓐍 𓏜 reckon  
 
 𓅓 𓊃 𓏏 𓄹 𓈓 | [[liver]] | ⵜⴰⵙⴰ (ma)tasa(mu)   seat of the emotions  
+
+𒈨𒄿𒉡 mì-i-nu mīnu manner comment "how?" <> [[manu]] 
 
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan mendoj @ Albanian  
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan > smaoinich [[causative]]  
@@ -90,3 +93,6 @@ ma (being) => mätön -ma-ton dont-be!  (kärsiä.mätön) un¬gedultig
 [[ϫⲓⲛ]]  
 
 𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 Zaya / zaba / manya “know” @ Bantu  
+
+
+ⲙⲉⲧⲣⲉϥⲁⲙⲟⲛⲓ ⲛⲧⲉⲛ- 	 f. endurance   met'reqva.ment  

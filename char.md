@@ -5,6 +5,9 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 𓐍 •kr  
 𒊹 šar  
 
+𒄖𒄴𒇻 gu-uḫ-lu kohl
+
+
 Even though opposite colors, charcoal is related to char and chalk as [[scribe]] material, known even in [[ink]]  
 
 𓈎 𓂋 𓂋 𓊮 | fire (pottery), broil (food) | qur@Thai qvire > [[fire]] [[doubling]]  

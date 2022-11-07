@@ -1,6 +1,13 @@
+[[KAR]] court cult as ethnonym  
 [Kur](kur) / [Getae](Getae) [[Guti]] (Hill people)  
-[[kurdish]] כלף bark like dogs  
-𒇽𒆗𒁺 Lu kal-du : Les [Chaldean](https://en.wikipedia.org/wiki/Chaldea) < [[Kurd]]  
+[[kurdish]]  
 𒄩𒋾 Ḫatti = 𓐍𓏏𓍔𓄿𓌙 [[Goth]] [[Kurd]]i [[Crete]]s  
+𒇽𒆗𒁺 Lu kal-du : Les [Chaldean](https://en.wikipedia.org/wiki/Chaldea) < Haltamti [[Elam]] ethnonym < [[Kurd]]  
 
 𒄖[[𒋾]] Guti < Kurd @ 𒄖𒌅𒌝𒆠 Gutium 𒆳 ⇔ [[Getae]]/Kassites  
+
+𒉽𒎌 Kurd ≈ [[enemy]] of Egypt and Akkad!  
+𓐍 𓏏 𓆑 ceteri : [[other]] "4th" outside of biblical trinity?  
+𓐍 𓏏 𓆑 𓀀 | enemy | χθρός *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet 𓐍𓏏𓆑 !  
+
+𒇽 𒉽𒎌 𒅀 LÚ.KÚRᵗMEŠ-ia  "my enemies"  

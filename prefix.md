@@ -1,10 +1,12 @@
-# prefixes  
+# prefixes
 
 [[µ]]  
 [[ma]]  
 [[pro]] …  
 
-𒅎 TUM > [[SYM]]- [[prefix]] ?  
+[[𒅎]] TUM > [[SYM]]- [[prefix]] ?  
+[[𒀾]] aš as prefix
+[[𒊍]]𒁁 aṣ-bat "beat"
 
 see suffixes  
 see [[article]]s  

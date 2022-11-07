@@ -28,6 +28,12 @@ _ heir
 
 𒃼𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  
 
+𒌋 𒋫𒍑𒋾 𒃼𒊏𒁺𒋾𒅀  
+u ta-nit-ti qar-ra-du-ti-ia  
+v donatio qhero-dotia
+with the praise of my heroism 
+
+
 
 𔐃 Netz-Rock-Mann (netted-shirt-shaman/deity) 𔐃  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Sumerio_orante_%28M.A.N._Madrid_Inv.2001-110-1%29_01.jpg/440px-Sumerio_orante_%28M.A.N._Madrid_Inv.2001-110-1%29_01.jpg)  

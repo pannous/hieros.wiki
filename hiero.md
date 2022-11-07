@@ -1,3 +1,5 @@
+𓀗 𓀘 𓀙 𓀚 𓀛 𓀜 𓀝
+
 Hiero = alt-heilig  
 
 Holy (hiero as in Hieroglyphs, [[hieros-gamos]] )  

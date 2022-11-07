@@ -5,6 +5,8 @@
 𓊨 qari stand [𓊢](𓊢)[𓊾](𓊾)  
 [[𓊨]] [qur](kur) Stätte  
 
+[[𒁈]] BÁRA preike(stuhl) 𒉺𒊩𒆠 pa-rak-ki preachers-throne-dais > [[Baal]] 
+
 [[𓀻]] 𓀻 𓀼 𓁖 seat stuhl 󳃈 󳃉 󳃊 󳃋 󳃌 󳃍 󳃎 󳃏 󳃐 󳃑 󳃒 󳃓 󳃔 󳃕 󳃖 cinnamon 
 
 𓊪 𓌈 𓆓 𓅱 | chair | ~podest 

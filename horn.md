@@ -1,10 +1,14 @@
+𒋛 SI® 𜒚 sa ≈ 𔒂 sar 𔒂 sú® “horn” qarnu [[𓄏]] corn ˢ[[horn]] ⇔ Kar [[𓆓]]  < 𒋛𒀀 ṭir  ⇔ 𓇮 𜐰  
+
 𓈎 𓋴 𓌟 𓄏 𓄋  
 
 𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость** > עצם etzem Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁ 𒄩𒀀𒀸𒊭 ḫāssa …  
 
-[[𓄙]] carn खुर khur ក្រចក krɑcɑɑk K(Hufe) 𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость ჩლიქი  
+𓈎 𓋴 𓌟  •qag ⇔  
 
-𒋛 SI® 𔒂 sú® “horn” qarnu [[𓄏]] corn ˢ[[horn]] ⇔ Kar [[𓆓]]  < 𒋛𒀀 ṭir  
+玨 ≈ 羊羊 ≈ 玉玉 kak kˠʌk̚ gok giác jades!? "corner, horn" ⇔ 斑 琵 琶 ban bone …  
+
+[[𓄙]] carn खुर khur ក្រចក krɑcɑɑk K(Hufe) 𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость ჩლიქი  
 
 ☽ տարի tari 𐌕𐌉𐌖𐌓 tiur [[𒋫]] [[taur]]ᵒⁿ > corn > horn  
 
@@ -40,4 +44,4 @@ Jibher:jbḥ 𓄑 ivory tusk
 角儿 jiaoʳn  
 
 𓂧 𓃀 𓄏||horn (of animal), wing (of army)|δabor Derb Horn ⇔ 𓄛  
-𓂧 𓃀 𓄏 √!? cheibe~koṃbu ಕೊಂಬು khornm jambe  𓂝 𓃀 𓄏 𓏤		కొమ్ము (kommu) 	கொம்பு (kompu) 	കൊമ്പ് (/kompɨ̆/) @ Dravidian	
+𓂧 𓃀 𓄏 √!? cheibe⋍koṃbu ಕೊಂಬು khornm jambe  𓂝 𓃀 𓄏 𓏤		కొమ్ము (kommu) 	கொம்பு (kompu) 	കൊമ്പ് (/kompɨ̆/) @ Dravidian  

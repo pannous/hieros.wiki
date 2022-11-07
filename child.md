@@ -7,9 +7,9 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 
 𔐱 don ⇔ dumu  𔐱𔕬𔗬𔑰𔖱 daughter FILIA dú/tú-wa-ta-r  
 
-𒄥 ~ 𒄨 GUR Göre kurio KAL child
-𒆗 ≈ 𒄨 g̃uruš Göre kurio 𓂓 KAR "young man, adult male worker"
-𒆗 = 𒄨 GURUŠ groß KALAG [[kraft]]ig DAN strong <> [KUR](kar) GURUŠ3   𒍀 
+𒄥 ⋍ 𒄨 GUR Göre kurio KAL child  
+𒆗 ≈ 𒄨 g̃uruš Göre kurio 𓂓 KAR "young man, adult male worker"  
+𒆗 = 𒄨 GURUŠ groß KALAG [[kraft]]ig DAN strong ⇔ [KUR](kar) GURUŠ3   𒍀  
 
 # child ⇔ creature procreation
 
@@ -26,7 +26,7 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 𓐍 𓈖 𓀔 𓀀 Kind < 𓈖 𓐍 𓈖 𓀔 𓀀 Nachkommen ⲛⲉⳕϫⲉ Ahnen-Kind (child) maanak child-rich  
 𓐍 𓈖 𓀔 𓀀 [[Kin]](der) 𓌢 ⲥⲟⲛ ⇔ crann [[𓌢]] brataí Brut  
 𓐍 𓈖 𓏌 𓅱 𓀔 Kinneren Kinder ⇔ 𓈖 𓐍 𓈖 𓀔 youth ⇔ [[necro]] next newcommers?  
-𓈳  Am-Khent <> Kind  Per-Bastet (Bubastis) <> puer, Bube, Goddess Bastet
+𓈳  Am-Khent ⇔ Kind  Per-Bastet (Bubastis) ⇔ puer, Bube, Goddess Bastet  
 𓎛 𓉻 𓂝 𓄿 𓀔 𓀀 𓏥 Hxaai𓀔 child[ren](ren)𓀀𓏥  
 𓎛 𓉼 𓂝 𓅱 𓀔 𓀀 children;  
 𓎛 𓉼 [𓄿](𓄿) [𓅁](𓅁) children;charδair -gar/-lair ⇔ tod-ler  
@@ -36,6 +36,9 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏  
 Kurdish zurryet “progeny” ⇔ ذُرِّيَّة ḏurriyya @ Arabic “progeny” ⇔ ذَرارِي ḏarārī, “children”  
 
+
+# chérie
+𒍢 𒄭𒊑𒋙 ṣe-ḫe-ri-šú his childhood
 
 [[𒇦]] [[𒆼]] #qinnu  𒆥𒉡 qin-nu cunaa @ Brahui [[nest]] ⇔ mast [[𓄟]] maxa@Brahui  
 
@@ -75,6 +78,12 @@ Unfortunately there were strong (linguistic) connections between child and serf 
   child, young man   𓎛  𓃹  𓈖  𓇬  𓀔  
 ```  
 [𓋴](𓋴) [𓆓](𓆓) 𓏏 𓀔 Gast guest , foster child  
+
+
+# 𓀔 Bube 𓅭 𓏏 bat in
+𓈞 𓋴 𓀔 | sit | a-šib; a-ši-ib; a-ši-bat; a-ši-bu; a-ši-bu-ti; a-ši-bu-ut; a-šib-ut  
+𓈞 𓋴 𓀔 | sit | 𒀀𒈨; 𒀀𒅆𒅁; 𒀀𒅆𒁁; 𒀀𒅆𒁍; 𒀀𒅆𒁍𒋾; 𒀀𒅆𒁍𒌓; 𒀀𒈨𒌓  
+𒀀𒅆𒁍 wāšibu "one who sits" "inhabitant" Ansässiger  
 
 person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā bint ben [[bone]] bin παῖς  
 παῖς paîs fils παίδιον paídion paedo pedo pedi παιδί paidí потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן béten बेटा beṭā  

@@ -1,42 +1,52 @@
 [[𓇳]] *RA < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa 𓇳 riũa @ Bantu  
 𓇳 sundra ⇔ 𒀭 starn astra хур xur ašura  
 ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)  
-𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō 
+𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō  
+𒄭 = 𒎗 Ši ⇔ 𒃻 šá 𒋩 ŠAR 𒐼 ⇔ Ashur 𒀭𒊹 Aššur 𒀸𒐼  
+𒌓
 
-𒀭 Deon(ger) <>
+🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
+🌕 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
+
+𓅊 10 Horus 🔆 
+
+𒀭𒌓 Šamaš  
+
+𒄢	SUN2 sún  
+𒁔	SUN5  
+𒆗	SUN7  
+
+ṣ́ 	ፀ solar θ thalath  
+
+𒀭 Deon(ger) ⇔  
 𔖖 #DEUS 𒋾𒉿𒊍 /tiwaz/ sun, Sun-god, God ⇔ 𔓷 ha •Hel half ½ ≠ 𔓏  
-𒀭𒌓 Šamaš
-𒀭𒌓 AN.UTU <> na-hu-te 𒈾𒄴𒄷𒌦𒋼  	na-ˢh-hu-un-te 𒄷𒌦;𒄷𒉌𒅔	hun; hu-un; hu-ni-in	shine > SUN
-=> Kutir-Nahhunte Shutruk-Nakhunte …
+𒀭𒌓 Šamaš  
+𒀭𒌓 AN.UTU ⇔ na-hu-te 𒈾𒄴𒄷𒌦𒋼  	na-ˢh-hu-un-te 𒄷𒌦;𒄷𒉌𒅔	hun; hu-un; hu-ni-in	shine > SUN  
+=> Kutir-Nahhunte Shutruk-Nakhunte …  
 
 𔓚 #SOL sun ⇔ 𔓚 𓊅 Saal 𒊓 𐌅𐌔𐌉𐌋, 𐌅𐌑𐌉𐌋 	usil, uśil*SOL 𐍃𐌰𐌿𐌹𐌻 sauil 𐌖𐌑𐌉𐌋 uśil < ašur 𔗆 sa.al ✓ ⇔	istanus "sun" 𒀭 𓇼  
 𔓚 #SOL > HELio 𒄭 ḪI •HEL 해 hae, “the Sun” ⇔ 𔓷 ha ⋍ 𔖖 ≠ 𔓏 half 𐠗 mo  
 
-𒀭𒌓𒇷𒄿𒀀 D.UTU-li-ya <> Helio @ Hittite < solia < Tulia?
+𒀭𒌓𒇷𒄿𒀀 D.UTU-li-ya ⇔ Helio @ Hittite < solia < Tulia?  
 
-𓄟 Moses <> Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN "sun"s reverse
+𓄟 Moses ⇔ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN "sun"s reverse  
 
-𓆄 𓅱 𓇳 sun
+𓆄 𓅱 𓇳 sun  
 
-𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God <> Salam (peaceful) 
+𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God ⇔ Salam (peaceful)  
 
 # SUN ⇔ [[SHINE]] 𔗵
 
 # SUN ⇔ Stern 𓇼
-𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” "Shamash is the planet Saturn"
-
-# 🌞 ⇔ 🌕
-
-🌕 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
-🌞 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
+𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” "Shamash is the planet Saturn"  
 
 𒄭 ḪI •HEL 𒄭 ŠAR₂ 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60 [[𓐍]] CHR •circle  KUR [[𓊖]] …  
 
-ˢhun 𒄷𒉌𒅔 ˢhu-ni-in shine 
-ˢhun 𒄷𒌦  ˢhu-un shine >
-𒈾𒄴 𒄷𒌦𒋼  sun 	na-hˢhu-un-te  ^^
-𒈾𒄭𒋾 na-hi-ti  𒀭𒌓 AN.UTU
-𒈾𒄷𒋼	na-hu-te  𒀭𒌓 AN.UTU  > sun => Tarhunt Tarḫunt Tarḫunz Tarḫunna Teshub"
+ˢhun 𒄷𒉌𒅔 ˢhu-ni-in shine  
+ˢhun 𒄷𒌦  ˢhu-un shine >  
+𒈾𒄴 𒄷𒌦𒋼  sun 	na-hˢhu-un-te  ^^  
+𒈾𒄭𒋾 na-hi-ti  𒀭𒌓 AN.UTU  
+𒈾𒄷𒋼	na-hu-te  𒀭𒌓 AN.UTU  > sun => Tarhunt Tarḫunt Tarḫunz Tarḫunna Teshub"  
 
 # Sarah 𓊃𓅱𓇳
 𓊃𓅱𓇳 #śwʳᵃ #śwⁿ 𔗆 sa₄ sun ⵙⵉⵏ sin [[ⵙ]]  
@@ -48,12 +58,12 @@
 
 
 # jaune
-ʃɪŋarɪn shiñarᵒⁿ! suwayan	sary sarı™ "yellow" <> sárga Sára™ 🌞 Sem,Turk   keldaine~geld,gold sar=green 🗸	 	
+ʃɪŋarɪn shiñarᵒⁿ! suwayan	sary sarı™ "yellow" ⇔ sárga Sára™ 🌞 Sem,Turk   keldaine⋍geld,gold sar=green 🗸  
 zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 yellow, white, bright  
 
 # gyne
-gün
-Sarah … vs son
+gün  
+Sarah … vs son  
 
 
 [[𒊓]][[𒄴]] (sa-aḫ) the god Saḫ (SUN), identified with Šamaš:  
@@ -181,4 +191,6 @@ dawn > δwn > sun ?
 
 岁	 suì	suns	year/years old/age (a measure word)	岁 山夕 shān xī  
 
-sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹! 
+sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹!  
+
+𓋴 𓅓 𓋴 𓅱 𓀀 | elder, eldest| Samsonior > [[senior]]

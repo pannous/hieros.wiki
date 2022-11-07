@@ -1,10 +1,14 @@
-𓂠 ma… ≈ 𓂟 [[manu]] manual  
+𓂠 ma… ≈ 𓂟 [[manu]] manual <> [[main]]
 
 𓂠 ⋍ 𓅓 M :  
 𓂠 𓏏 𓁐  [[mother]]  
 
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
+
+𓄣 𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan 𒈨𒄿𒉡 mì-i-nu mīnu manner comment "how?"  
+
+𓂜 𓈖 ⲘⲘⲞⲚ manu mḗ mò 𐀃𐀄 ≈ 𒀀𒀀 a/mû/a μή mḗ 没 mò méi 𓂜  ( 𐀃 𐀄 home/hammer)  没 meí ≈ 𒀀𓂜 (💧 mû + 𓂟 [[manu]] )  
 
 [[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿 amen = right !  
 
@@ -14,6 +18,34 @@
 𐀔 ma  
 
 𐀖 mi 𔗷 𔗸 arm ⋍ 𓂟 manu  
+
+# ramānu OWN, [[SELF]] 𓆓 𓋴
+𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑
+ramānī 𒊏𒈠𒉌 
+ramānikunu 𒊏𒈠𒉌𒆪𒉡
+ramānišunu 𒊏𒈠𒉌𒋗𒉡,𒊏𒈠𒉌𒋙𒉡
+ramānuš 𒊏𒈠𒉡𒍑,𒊏𒌋𒌋𒍑 
+ramānišu 𒊏𒈠𒉌𒋙, rama𒉌𒋙
+ramāniya 𒊏𒈠𒉌𒅀, rama𒉌𒐊
+ramānša 𒊏𒌋𒌋𒃻
+𓂋 𓂠 𓂟 ?
+𓂋 𓌗 𓏝 𓄣 𓏤  ?
+𓂧 𓄿 𓂋 𓌗 𓏝 𓄣 𓏤 | self denial, self control |
+
+
+𒄠 𒉡 am-nu manû COUNT, deliver ⇔  
+𒈨𒉌 mì-ni "number" 𓏠 𓈖 [[Menge]]  
+
+𓂠 𓂟  
+#manû "aushändigen" eman@Basque! mangted •manû-bare > memberi@Austronesian me'eng me'ẽ  
+amnâ 𒄠𒈾𒀀 •manā  
+amnu 𒄠𒉡  •manu  
+imnû u     𒅎𒉡𒌋  ,𒅎𒉡𒌑  
+imnû(u) ma 𒅎𒉡𒈠 ,𒅎𒉡𒌋𒈠  
+imnû(u) šu 𒅎𒉡𒌑𒋙 ,𒅎𒉡𒋙  
+tamnu šuma 𒌓𒉡 𒋗𒈠, 𒌓𒉡 𒋗𒌋𒈠 !?  
+𓎛𓈖𓂝 ⇔ هنتر hantar händigen هادائن hâdâen > [[DON]] andma@Estonian vs nehmen گەیاندن geyandin vs *antadak ¬take  
+
 
 𒄠𒈠𒌅 	am-ma-tu  arm, forearm ⇔ armature 𒄠 manu  
 𒄠𒈠𒌅 	ᵗam-ma-tu ⇔ IDUM [[𓂞]] [[𒁕]]  

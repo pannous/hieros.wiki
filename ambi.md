@@ -89,3 +89,7 @@ bein⇔jaMB
 
 𓅓 𓂝  𓌨  𓂋  𓉐 | granary | ամբար ambar[[grain]]  
 
+
+𒀀 mû [[Sumerian]] maim (water) მამა mɑmɑ = father  
+𒀀 ab (water) •hep аб abba = father  
+

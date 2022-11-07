@@ -1,3 +1,5 @@
+[[𒄴]] ≈ [[𓐍]] in 𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl <> kala [[black]] color <> chroma
+
 https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian  
 
 Herodotus on Ecbatana(currently overbuilt by modern Hamadân)  
@@ -37,8 +39,10 @@ well attested color words:
 
 🟥 𓍿 𓅓 𓋴 𓏞 | kırmızı|red, ruddy, violet| kırmızı ⇔ Kirsch karmir karim chroma carnelian (skin/meat)  
 🟩 𓎡 𓄿 𓅱 | carun|GREEN/grün ⋍ gwyrdd@cym ⋍ verd   կանաչ  kanaçʰ  grün.ig ⇔ qrnit Granit :  
+🟨 𓈎 𓈖 𓇋 𓇋 𓐏 | ≈ grün 🟩  
 🟨 𓈎 𓈖 𓇋 𓇋 𓐏 | ⋍jaune  🟨  yellow [Sonne🌞] Günne [[𓇳]] gün  
-🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 |  ⋍ ξανθός xanthós Ξανθός ⇔ citron κίτρινος ˈcitrinos +++  
+🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | ≈ granit 🟨!  
+🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | ⋍ ξανθός xanthós Ξανθός ⇔ citron κίτρινος ˈcitrinos ≈ •quintron Quittengelb +++  
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | kholid > gold / kholbid > gelb  
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
 𓐍 graun Green color chlora [𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍](𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
@@ -63,7 +67,7 @@ well attested color words:
 𓆄 shu yellow+green schur/jaun ^^  
 𓇌 𓇋 [green 𓆅] vs 𓏭 baby blue flieder fiedern  
 
-# 𒍨 ZIB₂ The seven colors:  
+# 𒍨 ZIB₂ The seven colors:
 [[𒌓]] (babbar) bright white  
 [[𒈪]] (giggi) gray black  
 [[𒋜]] (su₄ /su/) shining red / hand brown  
@@ -250,5 +254,46 @@ Conclusion: Colors are strongly linked with metals, fruites, ores and celestial 
 𒀀𒊏𒄣 	pale, to be(come) green-yellow  
 
 
-𒁇𒈬 	bar-mu  
+𒁇𒈬 	bar-mu bunt  
 𒁇𒈬 	multicolored, variegated  
+
+# Universal colors
+Some colors are intrinsically universally connected to colors.  
+These connections are often found in words:  
+
+# SUN  red-orange-gold-yellow-white-bright
+𓇳 RAᵈ ≈ red 日 rì radiant ἀργός ṛjrá shining 
+☼ Sára™ सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 "sun" sary sarı™ "yellow" ⇔ sárga vs sar=green  
+☼ Sára ≈ шара улаан šara ulaan "orange" цӏеран бос c̣eran bos  
+☼ Sára™ ≈ 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 sśafra 𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 zafrā ዘፍራ "yellow, white, bright" swift 
+𒌓 Šamaš 𒀭𒌓 ≈ shimmer ≈ sun  
+𒌓 Šamaš ⇔ 𒅆𒅎𒌈 ši-im-tum šimtu simṭu šindu 𒅆𒅎𒌈 𒅊 /šindu arqu/ “yellow paint”  
+🌞 sun ≈ σανδαράχη sandarákhē σανδαράκινος sandarákinos "orange"  
+🌞 sun ≈ suwayan ᠰᡠᠸᠠᠶᠠᠨ "yellow"  
+🌞 sun ≈ shine šïŋarïn ʃɪŋarɪn shiñarᵒⁿ  
+🌞 sun ≈ jaune (yellow) ≈ 金 jīn (gold) ≈ ǧün ☼  
+🌞 sun ⇔ 黄 huáng 红 hóng 赤 chìⁿ  
+☼ sol ≈ [[gold]] keldaine⋍geld 🗸 𓐍 𓋴 𓋞 karaka "orange"  
+☼ sol ≈ swell  
+☼ hel ≈ hell (bright)  
+𒌓 UTU ≈ white ≈ bái 白 ≈ 日  
+𒌓 PAR PER PIR ≈ [[bright]] ≈ bái 白 ≈ 日  
+𒌓 PAR PER PIR ≈ purpur purple ?  
+𒌓 PAR PER PIR ≈ بردقاني burdʾāni "orange" ܦܘܼܪܬܩܵܠܵܐ purtqala @ portugal ƒ  
+
+# SKY shine-white-gray-blue-black
+
+# CLOUD white-gray-blue-black
+𓈎 𓂋 𓊡 ≈ gray  
+
+# WATER white-blue-green … trüb-black
+water ≈ white  
+water ≈ verd (green) ?  
+
+# grass green-yellow
+grass ≈ green  
+
+# tree green-yellow-white red-brown-black …
+
+
+nur ⇔ narange orange ?  

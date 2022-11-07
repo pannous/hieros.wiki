@@ -3,6 +3,8 @@
 𒆯 KU7 / KUD good  
 𒄞 GUD 𒋭 good #LAL  
 𒋫 TA  𒋭 [[top]]  
+𒁵 MUN amen ≈ Erbamen "goodness, kindness" good deeds!
+
 
 𓉔 Haus & Hof εὖ ἐΰς eǘs *ehu- *h₁su sau-gut 家  
 𒇻 UDU / UTU < ʰaita@Latvian < hidu 𒄭𒁺	hi-du@Elam < •ǧudu 𒇇 𒄞 GUD [[goat]] [[cattle]] kaṭh "sheep"  
@@ -145,3 +147,6 @@ gaudium “quiet, inner joy” g¬audium ?
 𒁕𒈠𒄣 	to be(come) good  
 
 𒉿𒀀𒋗𒍑			/wāsus/ good ⇔ besser best @ Iran  
+
+
+𒃻𒀭𒄖𒋾𒅀 šá-an-gu-ti-ia "priestly deeds"

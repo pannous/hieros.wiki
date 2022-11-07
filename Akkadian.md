@@ -42,6 +42,8 @@ ically by the tip of the stylus. The signs exemplary of these basic wedges are
 
 Five strokes 𒀸 𒁹 𒀹 𒀺 𒌋  and 45 degrees tilt'ed  
 
+In general after their divergence ⋍3300BC these systems remained somewhat [[complement]]ary.  
+
 A layman's alignment of Akkadian and Egyptian signs:  
 
 ä|[𓄿](𓄿) |[[𒀀]]| eau| note  
@@ -49,11 +51,11 @@ A layman's alignment of Akkadian and Egyptian signs:
 A|[𓂝](𓂝)|[[𒀉]]| á arm| h₂erm|𒀉 ad:hand  ⇔𓂧 dhermo AN 𒀭  
 b|[𓃀](𓃀)|[[𒁇]]|[[𒍗]][[𒁁]]bad/pod  𒈦bar 𒁁⋍[[𒉽]][[𒄬]]PaDemi|UB𒌒 Hittite:𒉺𒋫 pata 2𒋰𒋻part 𒁀⋍𒀊abu am/be𒈨  
 c|[𓍿](𓍿)|[[𒄑]]| 'CIS' GIŠ|cypress cedar 口 kǒu [[𒂷]] 𐎣 Ka 𓂓  𒆪 ku qú tu  
-D|[𓏏](𓏏)|[[𐎚𒀸]]|del 𒆕DÙ double𒋰|𒀸àš 𓈖ina 𓂋rù/rum  
-δ|[𓂧](𓂧)|[[𒋗]]| šú semi⇔[demi](demi) |手shǒu cheiro  
+D|[𓏏](𓏏)|[[𒐀]] DIDLI |del 𒆕DÙ double 𒋰|[[dual]] Tüttel  𒀸 àš 𓈖ina 𓂋rù/rum  
+δ|[𓂧](𓂧)|[[𒋗]]| šú semi⇔[demi](demi) |手 shǒu cheiro  
 E|[𓇋](𓇋)|[[𒂊]]|hay/say vs 𓆑 |𒂍Heim/hall/hill(levee) (p)hort𓉐 ⇨ 𓉔 H/Pr  
 F|[𓇋](𓇋)[𓆑](𓆑)|[[𒉺]][[𒄿]]| feia=5|𒉺first,phr foot=𒉺𒋫   𒀜'ada=father  
-G|[𓎼](𓎼)[𓐍](𓐍)|[[𒆬]]|KUG+GI ⋍ GUŠKIN |pure gold  
+G|[𓎼](𓎼)[𓐍](𓐍)|[[𒆬]]|KUG+GI ⋍ GUŠKIN |gold 𓋞  
 Ĝ|[𓎡](𓎡)[𓍢](𓍢)|[[𒂷]]|ego icke|me,mine see c⋍𓍿⋍𒄑 𒂵 GA 𒂆 𒆷  
 h|[𓉔](𓉔)|[[𒂍]]| hEi(m) |𒋛Horn! ⇔ Corner 𒄷 Huhn  
 I|[𓇋](𓇋)  |[[𒄿]]| fia5|  
@@ -62,7 +64,7 @@ K|[𓎡](𓎡)|[[𒋡]]|kaf/cup|𓍿)|[[𐎣]] Ka 𓂓 [[𒄑]] CIS [[𒋡]] SIL
 L|[𓏯](𓏯) |[[𒇲]]| LAL  [[𒇳]] |little tüttel?  
 M|[𓅓](𓅓)|[[𒈹]]|[[𒄷]] [Musen](Musen)| 𒅎 IM  
 M|[𓈗](𓈗)|[[𒈠]]|𒈠 [[𒈬]] Mar Meer Mwather|flow/land +-  
-N|[𓈖](𓈖)|[[𒈾]]|nun/naur|navi/fish| 𒀸ina/as/del/rum  
+N|[𓈖](𓈖)|[[𒈾]]|nun/naur|navi/fish| 𒀸 ina in  
 ϱ|[𓍢](𓍢)[𓍯](𓍯)|[[𒊒]]|raus  
 P|[𓊪](𓊪) |[[𒇥]][[𒁀]]⋍[[𒀊]]| PÚ bù PÙ BA⋍AB(u) 𒉿(p)ear𓄕𓂌pure|白 bái 𒉺bà pá beat, punch 𓇤pile 𒈠口kou𒆸Cph  
 Q|[𓏘](𓏘)|[[𒋡]] [[𒌒]] [[𒆪]] [[𒌆]]| (q)up| qvart 𒆠 [KUR](kur)u 𒌷 qaqqaru 𒇥 quell/pool  
@@ -85,10 +87,10 @@ EAU||𒀀|A⋍eau mwater/aqua 𒀀⋍heir|
 Queen|?|𒂼|GA+AN=gvyn|woman  
 MUNU||𒊩|woman name|  
 SHAR|𓐍|𒊹|schwarz kara gray color|black a’swat  
-SHE||𒊺|Seggen| grain / barley  
+SHE||𒊺|Seggen 𓇓| grain / barley  
 še'um||𒊺|December/Februar 10/2=12th month |Schwämmer  
 SUM||𒋧|schwarm 10*10=100 swim|garlic *θūm Don:give  
-IMIN|[𓏠](𓏠)|𒅓|Gemenge|семн[7](7)[8](8)восемн 𒈫  
+IMIN|[𓏠](𓏠)| 𒅓 |Gemenge|семн[7](7)[8](8)восемн 𒈫  
 GU,GUD|𓄱𓃒|𒄞𒌌|cow/cattle/goat/aged|𒄞 alpu ⇔ 𒁉BIr  
 AB|𓃓|𒀖|cow|apis al'pha bull!?  
 iBURU|𓃔|𒀫|calf|  𓇋𓃀𓃔iBara 𐎛𐎁𐎗 Hüpfer ỉbr 𒁇⇔𓃀 𓄑𓊃𓃔  
@@ -293,3 +295,25 @@ KIŠ|𓅐|𒆧|Geos,Gaia,Geier,Geb|earth 𓎼[𓃀](𓃀)𓃀𓀭 (mother/papa) 
 𓍿  
 
 different readings for the same sign 𓉔 House 𒋛 Si:Fill/Horn [[𒂍]] hEi(m)  
+
+
+# German/Latin grammar with very late tangling final verbs!
+
+ii 11 𒂊𒇷 𒈗𒎌 𒇽𒆥𒉺𒀀𒉌  
+ii 11 e-li LUGAL.MEŠ LÚ.qe-pa-a-ni  
+ii 11 al   regali'is Leutequipean™ 𓃮
+ii 11 (He marched against) the kings (and) officials, 
+
+ii 12 𒊭 𒆠𒆗 𒆳𒈬𒀫 𒌑𒉺𒆠𒁺 𒀜 𒁀𒉡𒌋𒀀  
+ii 12 ša qé-reb KUR.mu-ṣur ú-pa-qí-du AD ba-nu-u-a  
+ii 12 ša coreba KUR 𓄟Mizraim up𓐪acquit Vadda born-I
+ii 12 whom the father who had installed me had appointed inside Egypt, 
+
+ii 13 𒀀𒈾 𒁕𒀀𒆠 𒄩𒁀𒀀𒋼      𒌋   𒂊 𒁶 𒆳𒈬𒀫  
+ii 13 a-na da-a-ki ḫa-ba-a-te u  e-kem KUR.mu-ṣur  
+ii 13 en takill    räubertum  et'takem Kuramessia
+ii 13 to kill (and) rob (them) and to take away Egypt (from them). 
+
+ii 14 𒅋𒇷𒅗 𒂔𒍑𒋙𒌦  
+ii 14 il-li-ka EDIN-uš-šú-un  
+ii 14 (walk against => ii 11 )   

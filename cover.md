@@ -36,7 +36,7 @@ Altaic: k[ā]p'á to cover, sack: Tung. *kup-; Mong. *kab-t-; Turk. *Kāp; Jpn. 
 
 𓎡 𓆑 𓄖 𓏛 | uncover, unclothe, deprive, despoil | √[[COVER]] ! إكشف करि  पर्दा ⋍ दूर  
 
-
+𒌫 [[UR]] origin root base basic basis; limbs; cover  
 
 
 Words on the English branch:  

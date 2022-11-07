@@ -6,6 +6,13 @@
 φαίνω phaínō piiun  piː-un ⋍ piːh-un bái 白 [[white]]  
 [[bright]] [[white]] בהיר brigh.de 밝다 bakda պայծառ  pɑjżɑr φιαρός φωτεινός [[fire]]y photonos  
 
+𓇋 𓂝 𓎛 | moon | pjꜥḥ bura <> φεγγάρι phẽgarι бега bega <> φέγγος phéngos “moonlight” <> shine
+
+φαίνω phaínō > [[𒌋𒌋]] ban in 𒁹𒌝𒌋𒌋𒀠𒁕𒀀𒊺  ᵐum-man-al-da-a-še Ummanaldašu = Ḫumban-ḫaltaš II  •ʰum-ban-al-da-a-še!
+
+[[𒌋𒌋]] [[ambi]]valent ☾☾ buean bulan buran binary бега bega φεγγάρι phẽgarι
+
+
 [𓁽](𓁽)  
 [[SUN]] > shine root  
 𓇋 𓃹 𓈖 𓁸||•colourful| ɡɔjnzɡɔjn joijn ⇔ jaune դեղին  dɛɣin 🌞  shine>𓃹>oij ok  
@@ -19,7 +26,7 @@
 
 
 
-# light  
+# light
 luna Old Latin losna, Proto-Italic *louksnā, PIE *lówksneh₂  *lewk- light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
 лѹна luna Old Church Slavonic  
 σελήνη selḗnē סַהַר sáhar.luna vs סַהַר sáhar.mḗnē μήνη ⇔ nin [[𒊩]] [[η]] EN.ZU 𒀭𒂗𒍪  

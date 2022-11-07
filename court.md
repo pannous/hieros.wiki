@@ -43,3 +43,5 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 𒆠𒍪    ki-zu coach コーチ kōchi 코치 kochi ⇔ կառք kaṙkʿ carriage  
 𒆠𒍪    animal-trainer < 𒆠 Kir θήρ Tier 𓄛 @ court zoo  
 𒆠𒍪    animal-tamer   ⇔ dompteur domō trainer  
+
+𒆠𒍪    kiṣú coach vs 𒅅𒆠𒍪 [[cut]]s

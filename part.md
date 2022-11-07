@@ -1,7 +1,8 @@
 IE *part- 'to divide' > separate  
 
-[[𓉐]]  
-[[𓐝]] [[𓐛]] mere mǣre (border, part)
+[[𒉺]]
+[[𓉐]]   
+[[𓐝]] [[𓐛]] mere mǣre (border, part)  
 𓄇 𓄂 𔒔 •part pard ⇔ pharaoh 𔒔  
 [[𓄇]] Pard  
 [[𓏶]] մաս mas "part"  
@@ -12,6 +13,14 @@ IE *part- 'to divide' > separate
 [[𓄋]] 𓊪 𓏲 𓏏 𓏴 𓀁 apart > aber, but 𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ⋍ part ?  
 [[𒁁]] BÀD  
 𒉿 𒌅 	pe-tu petu פָּתוּחַ patúakh apiart aberto “to open” odprt < part !  
+
+ⲫⲁⲧⲥⲓ , ⲡⲁⲧⲥⲓ 	 	f. thing divided, split off, plank  
+
+# part ≈ gate [[cut]]
+[[𓉐]] ≈ [[𓊀]] káᵗ 𒆍
+𒂷𒁺 ga-du geteil "part"
+
+𜐻 p₂ Φ phι 𔗬 wi 𓊪|𓊪 φ ψ 𜑹	𜑾 𜑿 𜎮 𜒔  
 
 𓅬 הpūr hipūr 𒄭𒁍𒌨 𒅁𒁍𒌨	 hi-pu-ur; ip-pu-ur	"goose"  
 𓅭  •puer parrulo papero Erpel drake  
@@ -29,8 +38,8 @@ part > parça porción portion palte (spalte) bulk? бүлек bülek bölek  pe
 
 # part ⇔ half
 13.240 	half 	𒎕𒉌;𒎕𒉡𒋗;𒎕𒉡𒁀	pír-ni; pír-nu-šu; pír-nu-ba	portions parⁿ phần 分 vier 4 𓇷 new noon  
-𓐝 𓐛 mere mǣre (border, part)
-𓐝 𓐛 meso medi "half"
+𓐝 𓐛 mere mǣre (border, part)  
+𓐝 𓐛 meso medi "half"  
 
 
 
@@ -115,6 +124,11 @@ see [[𒁍]]
 𒉺𒌅 	pa-tu border √part  
 𒉺𒌅 	border, edge, rim  
 
-
 𒉿𒌅𒊭𒉿 	pe-tu ša pi “open the mouth”  
 𒉿𒌅𒊭𒉿 	to talk ⇔ parle:speak  
+
+# peculiar [[cut]]
+𒀜𒌅	at-tu  to dig 	< 𓄞 𓂧 𓀜, 𓆷 𓂧 𓂡, 𓆷 𓄿 𓂧 𓁃 , 𓆷 𓄿 𓂧 𓂡  
+1. 𒁁𒁕𒀀𒄿 páddāi 파다 pada => [[part]] ⇔ Spaten  
+2. ᶴattu < 𓆷 𓄿 𓂧 𓂡  < 𓄞 𓂧 𓀜  < ขุด khùt cut  
+3. đào တူး tu   conflicting variants resolved with ø  

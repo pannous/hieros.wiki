@@ -12,16 +12,27 @@
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓  
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
-𒌋 𒌋𒌋 𒌋𒌋𒌋 see [[man]]  
+𒌋 𒌋𒌋 𒌋𒌋𒌋 𒌍 see [[man]]  
 
-🌕 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
-🌞 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
+🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
+🌕 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
+
+𒌋𒌋 [[sir]] 𒌋𒌋𒎌 ṣarani "kings"
 
 𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 ?  
 
 
+𒈬𒀭𒈾  MU.AN.NA Moon "year" 
+𒈬𒀭𒈾  MU.AN.NA [[ma]]anno "year" <> 𒀭 John 𓆵.anno 𓆳.anno
+
+𓇋 𓂝 𓎛 | moon | <> Jahr
+
+[[𒌋𒌋]] [[ambi]]valent ☾☾ buean bulan buran binary бега bega φεγγάρι phẽgarι
+𒁹𒌝𒌋𒌋𒀠𒁕𒀀𒊺  ᵐum-man-al-da-a-še Ummanaldašu = Ḫumban-ḫaltaš II  •ʰum-ban-al-da-a-še!
+
 𓇋 𓂝 𓎛 | moon | pjꜥḥ buran bulan bu.lune  
 𓇋 𓂝 𓎛 | moon | pjꜥḥ bura {night}[[fire]] 𒈾𒀊𒅕 na-ap-ir; 𒈾𒎕 na-pir  
+𓇋 𓂝 𓎛 | moon | pjꜥḥ bura <> φεγγάρι phẽgarι бега bega <> φέγγος phéngos “moonlight” <> shine
 𓇋 𓂝 𓎛 | moon | jꜥḥ יָרֵחַ yaréakh !  
 𓇋 𓂝 𓎛 | moon | VArH 𒁇𒄷 	war-ḫu[[ma]] 	the moon ⇔  
 
@@ -124,7 +135,7 @@ Montu monad "nomad" ≠ Khonsu
 𓇺 Iah 月 yuèri ayyur [[YEAR]] yua @ Berber 曰yuē 日rì  于 Yú  
 𓇺 ⋍ 𓁹 🌝 🌚 aggur agur ayyur yua yr “sky-eye®”  
 
-# 𓇹 𓇺 mount ⇔ tell ⛰  
+# 𓇹 𓇺 mount ⇔ tell ⛰
 🌙 TAL 달 tal タtar tjahr 多 duor dyear 多 Day Taλ  
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋 🌙 TAL Teller Teil 10tel 10er 𓂌𓂍  
 ☽ dayax dags 𐌳𐌰𐌲𐍃 ⇔ day! duo 多  
@@ -156,7 +167,7 @@ neu     𓇸	9 neun	ichneumon
 ♢ ἀδάμας (ⲁⲇⲁⲙⲁⲥ adámas/adáman, “a diamond” Highest of Ores ⋄❖♢♦⛋🔶🔷🔸🔹  
 [[𒌋𒌋]] man admin  
 
-# LUNA  
+# LUNA
 la lune  
 le moon 🍋lemon (yellow [color](color))  
 luna Old Latin losna, Proto-Italic *louksnā, PIE *lówksneh₂  *lewk- light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
@@ -166,7 +177,7 @@ luna Old Latin losna, Proto-Italic *louksnā, PIE *lówksneh₂  *lewk- light �
 
 moon measurement: Menge [𓏠](𓏠) 𓈖 𓏴 𓏌 ⇔ [Numbers](Numbers)  
 
-# Mother / Father moon ? ⲉⲃⲁⲧⲉ / empathy  
+# Mother / Father moon ? ⲉⲃⲁⲧⲉ / empathy
 𓅐 Mother [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)𓏯𓅐  ⲛⲟϣⲉⲣ = vulture  n-sh-r  
 𓅐 Mother [Nature](cosmos) [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)𓏯𓅐  ⲛⲟϣⲉⲣ = vulture  n-sh-r  
 Early roots of this [image](image) may go back to [Shamanism.png](Shamanism.png) and [göbekli tepe](https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe), as does [𓅐](𓅐) and the [city](http://www.egyptprivatetourguide.com/wp-content/uploads/2017/05/Ancient-Egyptian-art-the-Libyan-palette2.png) ![covenante](http://gobeklitepe.info/wp-content/uploads/Gobeklitepe_Galeri_008.jpg)  
@@ -180,7 +191,7 @@ Early roots of this [image](image) may go back to [Shamanism.png](Shamanism.png)
 𓍖 𓂐 | menstruate | bronze/red ⇔ menekşe 🌝𓇺𒌍  طَمْث ṭamṯ ⇔ adam (blood) قمر qamar  
 
 
-# [[BAD]] ⇔ [[MOON]] !?  
+# [[BAD]] ⇔ [[MOON]] !?
 bad ⇔ ⲉⲃⲁⲧⲉ ⲁⲃⲏⲧ ⲉⲃⲟⲧ “moon”  
 bad ⇔ ominous abominiation  
 яман yaman ⇔ moon  
@@ -200,3 +211,4 @@ bad ⇔ ominous abominiation
 𒋆𒁉𒍣𒁺 	antimony paste  
 
 arma- (moon) [Hittite arma-] ⇔ һара hara[[ma]] آی.ماہ ay.máh jꜥḥ.moon יָרֵחַ yaréakh قمر ʾamar < gamar qamar ⇔ амза amza alsá  
+

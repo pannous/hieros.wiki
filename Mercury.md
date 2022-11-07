@@ -1,7 +1,8 @@
-☿  
+☿ her.máš 𒈧 Hermes
 
-𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 … 𓌝 ⇔ Mercury  
+𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 … [[𓌝]] ma.rukub ⇔ Mercury  
 
+𓃭 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 󳈑 ≈ 𒇽𒊩𒁉𒋙𒌦 "messenger" ( 𒁉 ⋍ 𒑙 𓃀𓃀 Boten )
 
 𒀭♀  
 ≠  
@@ -15,13 +16,16 @@
 
 Mercury @ [[Mehrgarh]]  
 
-# ♀ & ☿  
+𓄟 [[Moses]] Messiah [cosmic](cosmos) [Messengers](Ba) <> [Hermes](Mercury) ? 
+
+
+# ♀ & ☿
 𓃀 𓈖 𓅣 | 𓈖 𓃀 [[Nabu]] 𒀭𒀝 [[Venus]] [[reverse]] complement pair !  
 
 
 As other Mercury deifications, Nabu was the god of literacy, rational arts, scribes, and wisdom. "prophet" secondary?  
 
-# Mercury ≈ Spicary  
+# Mercury ≈ Spicary
 𒀯𓎼𓅱 MUL.GUR Mercury  ≈ SUB.GUR 𓇼𓎼𓅱 ≈ 𓋴 𓃀 𓎼 𓅱 "Mercury"  
 
 𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite!  
@@ -49,3 +53,9 @@ The epithets of the planets do not contain anything that gives essential and per
 Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ •ⲓⲛⲥⲓⲛⲓ ⋍ venucin ⇔ wankel schwank : Mercury  
 
 כּוֹכַב חַמָּה‎ (kokháv khamá)  
+
+
+𒇽𒀀𒆥 LÚ.A-KIN messenger
+𒇽𒀀𒆥 MU-KIN  მაცნე macne manzo masinja messenger
+𒇽𒀀𒆥 MU.LÚ.A-KIN מַלְאָךְ mal'akhᵒⁿ < mercury
+𒇽𒀀𒆥 LÚ AⁿKIN > angel

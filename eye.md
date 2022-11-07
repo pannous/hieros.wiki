@@ -6,11 +6,15 @@
 [[𓁹]] 𓁺 𓁻 𓁼 𓂋 ≈ 𓎫 𜏳 𜏴 𜏵 𜏶 𜏷 re/ri/ir in Elamite  
 [[𓂂]] [[𓂋]] iris  
 [[𓏗]]𓏗 iris [[eye]]r/n  
-[[𒅆]] IGI / 𒅆 ŠI see 𜏌 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 ki
+[[𒅆]] IGI / 𒅆 ŠI see 𜏌 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 ki  
+[[𒅆]] 𓁹 mahri 𓅓 𓄂 𓏤 mahir 𒈤𒊑𒅀 maḫ-ri-ia "presence" <> [[mayor]]
 [[𒅇]] auch 𔗜 ku 𒆠 ki que “and” [[𒌋]]  
 [[𒋾]] TI  tawi- tāwīs [[2]]eye [[dual]]@Luwian  
 [[𐀊]] (i)ja yǎn eyen ain ghazal عَايَنَʿāyana "see" gaze  
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮  
+
+𒉭 pelû ≈ balls ≈ 𓁹𓁹 ⲃⲁⲗ  
+
 
 𒄿𒉡 	eye, job <<  
 
@@ -34,3 +38,5 @@ D10: '𓂀',
 
 
 kuck PIE *kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक्ष्म (cākṣmá, “seer”  
+
+𒉌𒌓𒅆𒅀𒎌 NA₄.IGI.II.MEŠ eyestones

@@ -1,16 +1,33 @@
-Pot 𓃀 𓇋 𓏏 Topf deep [[reverse]]  
+𓃀 𓇋 𓏏 •pot "vase" Topf deep [[reverse]]  
+
+𜎯 pi pithos 𜎰 po pot
+𔕷 pa pot beaker base vase  
+𔕹	 pa pot
+𐃢	 PITHOS pot vase LB*203 
+
+𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )
+𓊪 ≈ 𓈟 Brunn 
+𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋 <> [[water]]
+𓊪 ≈ 𓐦 pair
 
 󳆔 󳆕 󳆖 󳆗 󳆘 󳆚 󳆙 potter
 
-[𓊛](𓊛) boat  
+
+[[𓎺]] [[𓎻]] [[𓐐]] [[𓊸]] <> [[burn]] [[incense]]
 [[𓎿]]   pot > vase > FAss fazék => face faience pentola pignatta  
+[𓊛](𓊛) boat  
 𓎯 𓏏 𓏏		(divinity) Bastet Ⲟⲩⲃⲁⲥⲧⲉ [[𓎯]]  
 
 𒋼𒀀 𒉺𒌅 	kar pa-tu  
 𒋼𒀀 𒉺𒌅 	(clay) pot  
 
 𒉺𒅁𒉺𒌅 	šap-pa-tu …pot  
-𒉺𒅁𒉺𒌅 	a pottery vessel  
+𒉺𒅁𒉺𒌅 	pa-bi-pa-tu …pot  𒉺𒅁 ≈ 𓃀 𓇋 𓏏 [[pod]] ligature!
+𒉺𒅁𒉺𒌅 	a pottery vessel  (•Schöpf-Topf)
+
+𒉺𒄩𒊒 	paᵗḫa-ru  
+𒉺𒄩𒊒 	potter, to gather  
+
 
 
 𓂧 𓃀 𓏏 𓄛 hippopotamus 𓃯  
@@ -24,9 +41,6 @@ Pot 𓃀 𓇋 𓏏 Topf deep [[reverse]]
 𓐑 ?  
 
 𐌔𐌐𐌄𐌕 spet, [[pot]], apen @ Etruscan ⇔ saufet! sweat s'wet s'pot ⇔ 𓋴𓅨𓂋 | drink | säufer  
-
-𒉺𒄩𒊒 	paᵗḫa-ru  
-𒉺𒄩𒊒 	potter, to gather  
 
 𓊪 𓏏 𓎛 𓄇 | potence  
 𓊪 𓎛 𓏏 𓏮 𓄇 𓄇 | potence |  
@@ -59,3 +73,9 @@ badiye (Tartar)
 चरु caru  
 锅 guō  
 garnek ⇔ garen  
+
+𓏌 ≈ 𜎯 𔕷 𔕹 𐃢 pot in 
+𒋧𒈠𒌅 	sum-ma-tu 🕊 𓏠 𓈖 𓏌 𓏏 𓅭 ǧumen-pato :
+𒋧𒈠𒌅 	sum-ma-tu saeampati@Austronesian 🕊 sarampati ⇔ Malay merpati   
+𒋧𒈠𒌅 	sum-ma-tu saeampati sarampati •salampati 𓆈 | dove | 🕊 salam  
+𒋧𒈠𒌅 	šum-ma-tu sarampati < •çorumpati > columbus +++!?  

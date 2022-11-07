@@ -1,23 +1,32 @@
-Orthographic variant or contraction of 𓏠 [[Menge]] ⋍ magnum  (e⋍en?)  
+# Menge
+𓏠 [[Menge]] ⋍ magnum  (e⋍en?) Orthographic variant or contraction  
 
-megalo [me](ma)[[gal]]o ⇔ Menge  
+# megalo macro magroß
+
+megalo [me](ma)[[gal]]o 𒃲 ⇔ Menge  
 mahaba long ⇔ maha  
-magaling great  
+magaling ma[[great]]  
+
+𓌳 𓄿 𓇋 𓃬 | lion | 𒄷 𒈤 MAḪᴬ vs 𓄂 [[mayor]] ⇔ 𓏇 𓇋 𓅱 𓃠 <> mini/micro ?
+𓌳 𓄿 𓇋 𓃬 | lion | 𒈛 𒈤 SUKKAL MAḪᴬ exalted vizier 
+
+𒈤 MAḪᴬ exalted
+𒈤𒄷 maḫḫu in  
+𒄫𒈤𒄷   kir-maḫ-ḫu  
+𒄫𒈤𒄷   kiln, large oven  
+
+מהיר mahír quick  
+
+# macro vs micro / mini
+𒆪𒊒  mak-ku-ru Micker √micro  
+𒆪𒊒  dwarf  
+
+
+[me](ma)[[gal]]o vs [pi](不)colo ?  
+
+
 სიმაღლე simɑɣlɛ [[sym]][egalo](equal) : height ⇔ 𓋴𓂋𓏮𓃱  
 
 𒂼 daĝal de.gal 𒃲 damᵉgal 𒁮𒃲 𒁕𒈠𒀠 damaᵍal 𒁲𒄠𒂷𒀠 DI.AM.GA.ᵍAL gal[[tum]] megalo gigalo γίγας  
 
  𐎎𐎂𐎄𐎍 mgdl מִגְדָּל migdal ma.godol megatall maketall < გოდოლი godoli կոթող kotʿoł ⇔ 𓋴𓇬𓈖𓏌𓊅𓉐 tower  
-
-[me](ma)[[gal]]o vs [pi](不)colo ?  
-
-מהיר mahír quick  
-
-𒈤𒄷 maḫ-ḫu in  
-
-𒄫𒈤𒄷   kir-maḫ-ḫu  
-𒄫𒈤𒄷   kiln, large oven  
-
-# macro vs micro  
-𒆪𒊒  mak-ku-ru Micker √micro  
-𒆪𒊒  dwarf  

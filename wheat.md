@@ -1,4 +1,4 @@
-# wheat ⇔ barley 𓇗  
+# wheat ⇔ barley 𓇗
 
 𓃀 𓂧 𓏏 [[𓇣]] [[Proto]]… ? Einkorn vs Zweikorn barley, wheat ⇔ [[bright]]  
 𓃀 𓂧 𓏏 𓇣 | emmer | •pucda búza пуғдай puğday buğda бойҙай boyðay бидай bïday 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 > wheat ⇔ white ⇔ ble  
@@ -9,7 +9,7 @@
 𒍩 ZIZ2 = work team  √sys  
 𒍩 ZIZ2 = wheat ziz₂ ⋍ σιτ :  
 
-# [[seed]] semen  
+# [[seed]] semen
 
 𒅆𒌋𒌋 ši-man šiman "wheat" се̄м sʹēm seemen@Uralic PIE *séh₁mn̥ semen < tohum toxum тұқым туораах бурдук  
 
@@ -26,7 +26,7 @@
 
 𓇣 𓂧 𓏏 𓌽 𓏥 | emmer | •χεtum kiššātum ZIZ₂[[tum]] [[𒍩]]  
 
-# seed Speicher  
+# seed Speicher
 𓊃 𓊪 𓏏 𓊗 | threshing-floor | 𒈦𒃷 spat ⇔ √separate > Spreu! Spikja “granary” Speicher spichlerz σιτοβολώνας  
 𓊘 𓏏 𓉐 | granary | •žít.bar  
 𓍲 𓏌 𓏏 𓊘 | granary | σιτα ⇔ Schnitt شُونَة šūna Schoner  

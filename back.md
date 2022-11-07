@@ -26,8 +26,19 @@ back baya @ [[Hausa]]
 𓋴 𓐠 𓂋 𓏘 zurück! ზურგი zurgi=back #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
 
 back => [[pack]]  
+
+# Brücke > rück
 rücken => festrücken 𒊑𒆧 ri-kis: rack [rig](bind) => [[ride]]  
 zurgi ზურგი => festzurren  
+
+𒀾𒊿 áš-ruk zurück give (as gift)
+𒅆𒋆𒋾 ši-rik-ti zurückty gift
+𒀀𒈾 𒅆𒋆𒋾  𒀾𒊿 
+a-na ši-rik-ti áš-ruk
+ana zurückty   zurück
+I gave (it) as a gift,   
+an Šenkt   á'šenk (zurück reciproke šarāku <> 𒊿 schenk via RN; 𒉽𒎌 ≈ Kurden )  
+
 
 𒁍𒄣 	pu-qu •[[back]] Bug @ bock  
 𒁍𒄣 	cleft, defile, human ‘cleavage’ at rear, of sheep  
@@ -35,7 +46,7 @@ zurgi ზურგი => festzurren
 
 ⲫⲁϩⲟⲩ phaḫou পাছা pacha buttocks   ⇔ back  
 
-# pack @ Pack(Vieh)  
+# pack @ Pack(Vieh)
 𒉺𒄩 paha; pa-ha Pack-Esel Pferd  
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | hump | ⇔ {ass}equippe 𓃘 𓃗 => 𒊍 Egyptian Horse = ass?  

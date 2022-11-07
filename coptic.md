@@ -39,11 +39,11 @@ wo	Ⲱ	ⲱ	800	ˢwŌuen	Ω, ω	ō / o [oː] ↔ Ⲉ  ⇔ Ϣ swamp 𓆷  𐦓 Let
 P	Ⳁ	ⳁ	900 •pZet/•Pro?  
 t	Ϯ	ϯ	1000?	Ti / De	ti / de [ti, de] 2?  vs Ⲑ	ⲑ	9	`ieta Thēta	Θ, θ  
 Q   Ϙ   ϙ   _ koppa q / tsh [kʲ, tʃ] קצ Ⲝ ⲝ 60  QGsi  
-𐌵   Ϥ   ϥ   _   Fai/qFays    Ч, q, f, 𓆑   phyton  Ϥ⋍𐌵=QV  QAIRTHRA 𐀏𐃏𐀤𓊖  
+𐌵   Ϥ   ϥ   _   ᵏFai/qFays    Ч, q, f, 𓆑   phyton  Ϥ⋍𐌵=QV  QAIRTHRA 𐀏𐃏𐀤𓊖  
 [   Ϭ   ϭ   _   Tshēma  ט ↔ G Gamma/Summa σ  
 K   Ϧ   ϧ   _   Khay     (none)  x [x]  חה Schlaf⋍ ⲥϧⲏⲗⲟ  
 σ   Ϭ   ϭ   _   tShēma  ט ↔ G Gamma/Summa σ  
-s   Ϣ   ϣ   _   Shay     (none)  sh / š [ʃ]  ↔ ST? Stigma  ↔ Ϣ ⋍ W?  MoϢe ⋍ move! MW component see 𐤌 = M  
+s   Ϣ   ϣ   _   Shay     (none)  sh / š [ʃ]  ↔ ST? Stigma  ↔ Ϣ ⋍ W?  MoϢe ⋍ march /move! MW component see 𐤌 = M  
 t   Ϯ   ϯ   _   Ti / De ti / de [ti, de] 2?  vs Ⲑ   ⲑ   9   `ieta Thēta Θ, θ  
 j	Ϫ	ϫ	ʒ Janjan 'jI'	(none)	j / dzh [dʒ]	!	vs Ⲑ	ⲑ	9	Thēta  Ϭ  
 |	Ⳉ	ⳉ	_	Xai	(none)	x [x]  חה xai is Ⳉ ⳉ in Akhmimic and Ⳋ ⳋ in Bohairic, both for a velar fricative /x/ ⋍ Ϣ  

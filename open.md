@@ -6,6 +6,7 @@
 𒀀𒁍 	a-pu 1. open, hole, opening in the ground 2. father  
 𒁁 BÀD باز bâz բաց bacʿ 'part เปิด bpə̀ət patúakh [[open]]  
 𒁁 apart opened فتوح aftūḥ offen  
+𓂘 פָּתוּחַ patúakh 𓊪 𓎼 𓂘 bəC/pet@Thai buɗe@Hausa ptaχ@Aramaic "open" 𓉐 𐀟
 𓎛 𓊪 𓂧 𓂐 apertus 𓉐 (Apparat zum Mund öffnen)  
 𓃹 𓉿 | open up| hoppen obun(ny) ++  
 𓃹 𓈖 𓉿 𓂡 | open, open up, rip open| 'oppen  

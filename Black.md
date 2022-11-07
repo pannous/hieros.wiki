@@ -2,6 +2,8 @@
 
 𓐍 𓐍 blue-black color  
 
+𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl ( kala = [[black]] [[colors]] 𒄴 ≈ [[𓐍]] ) <> Kolk-[[Rabe]]
+
 𓆓 𓂝 𓃀 𓏏 𓈒 𓏥 | charcoal, soot | ϫⲉⲃⲥ coal  
 𓆓 𓂝 𓌠 𓃀 | coal-black |  
 𓆓 𓂝 𓏏 𓐎 𓏥 | vein (of ore) | žílat , žilka / slot > soot  

@@ -5,9 +5,13 @@
 𓁷 𓁶 𓂉 𓂊 𔐚 #FRONS forehead 𔐛  
 
 # pronto > [[proto]]
+
 𓄂 𓏏 𓏤 [[head]] határ / front < [[panther]] pronto  > [[proto]] > panter 𓃮 pard  
 
 𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed  
+
+𒉺𒉌    pa-ni upon prono front > פְּנֵי pnéi לִפְנֵי לפני al'pne 
+𒉺𒉌𒅀 paʳni-ia pron'yo "my front" "before me" <> πρόσοψη prósopsi
 
 𒁍𒌅 	pu-tu “front”  
 𒁍𒌅 	forehead, brow ⇔ [[proto]]  
@@ -22,9 +26,14 @@
 𔑏 #SUPER above 𔑐
 𔐣 #POST /appa/ʳ after appaᶜ back 𔐣 ~ 𔐤 na 𔐥 na𔖫 𔐣 /nach/  𒂕-an a-ap-pa-an behind
 
+# in Front < im Vor…
+𓅓 𓄂 𓏤 mahir [[𒅆]] [[𓁹]] [[𓌵]] mahri 𒈤𒊑𒅀 maḫ-ri-ia  <> [[mayor]]
+
 # grund gvront gefront
 𓐍 𓈖 𓏏 | (preposition) in front of, among, from, out of | kan-i@Urartu [[care]]-ante  
 𓐍 𓆑 𓏏 | (prep.) in front of, in accordance with, as well as, corresponding to | grvnt / gr.ƒnt  
+
+жантӏ žānṭ front/zahn position <> 𓊃 𓏏 𓁐 ?
 
 # [[π]]𓂋 [[π]]rund ⇔ front pu[[ma]] [[bu]][mund](mouth) ⇔
 

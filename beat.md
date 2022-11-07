@@ -12,3 +12,6 @@ bat 把 ba
 𒁕𒆪 	da-ku tög > düg > döymək “beat (up)” @ Turk  
 𒁕𒆪 	da-ku ⇔ attack  
 𒁕𒆪 	to beat  ⇔ batec [[bu]]tackle ضَرْبَة ḍarba  
+
+
+𒅁𒁀𒌓 ibatu abbau, beat "destroy"

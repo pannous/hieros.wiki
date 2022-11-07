@@ -1,6 +1,8 @@
 Adjectives and adverbs are not fully developed, but rather used nominatively, yet often marked with these suffixes:  
 
-Adjectives via suffix **-tig** -𓍖 -[𓍘](𓍘)𓏤 түг tüg tek түү tig tique < Tiegel 𓍘  
+Adjectives via suffix **-tig** -𓍖 -[𓍘](𓍘)𓏤 түг tüg tek түү tig 𒌓 -tag -dag  tique < Tiegel 𓍘  
+Adjectives via suffix **-ty** 𒌓 -tú -day -utu 𒇷𒄷𒄭𒌓 le-mut-tú lemuttú [[evil]]
+Adjectives via suffix **-ty** 𒋾 -ti 𒇷𒄷𒄭𒋾 lemutti [[evil]]
 Adjectives via suffix **-ty** -𓍖 -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) [[的]] -түү -다 high => haugh*ty* -os -ös  
 Adjectives via suffix **-tive** -𓍖 -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
 Adjectives via suffix **-t…** -[[𓏜]] -de -的  pregnant = 𓃀 𓂓 𓁑 [[𓏜]] **-tī** *-tia**  

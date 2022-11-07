@@ -1,10 +1,21 @@
 # seal
 
+https://en.wikipedia.org/wiki/Ancient_Near_Eastern_seals_and_sealing_practices  
+
+Bulla seal 8th millennium BC onwards
+
+The Halaf culture saw the earliest known appearance of [[stamp]] seals in the Near East, first made in the 4th millennium BC, and probably earlier. 
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Stamp_seal_with_Master_of_Animals_motif%2C_Tello%2C_ancient_Girsu%2C_End_of_Ubaid_period%2C_Louvre_Museum_AO14165.jpg/440px-Stamp_seal_with_Master_of_Animals_motif%2C_Tello%2C_ancient_Girsu%2C_End_of_Ubaid_period%2C_Louvre_Museum_AO14165.jpg)
+
+Cylinder seals appeared first around 3600 bc in southern Mesopotamia and south-western Iran
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Musicians_portrayed_on_pottery_found_at_Chogha_Mish_archeological_site.jpg/400px-Musicians_portrayed_on_pottery_found_at_Chogha_Mish_archeological_site.jpg) 
+
 𓋴 𓍑 𓏏 𓅱 𓋩||seal| signature < Siegel signal  sign  
 𓋴 𓍑 𓄿 𓇋 𓇋 𓏏 𓋩||seal|szaiiith ⇔ Zeichen  
 𓋴 𓍑 𓄿 𓇋 𓇋 𓏏 𓋩||seal|certificate  
 
-https://en.wikipedia.org/wiki/Ancient_Near_Eastern_seals_and_sealing_practices  
 
 Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals during the late [[Ubaid]] and early [[Uruk]] period in [[Susa]]  
 ![](https://raw.githubusercontent.com/pannous/images/main/susa_stamp_seals.jpg)  

@@ -8,6 +8,7 @@
 
 https://en.wikipedia.org/wiki/Tu_(cuneiform)  
 𒌅   TU  
+𒌓 uTU
 𒑊 	TU2 ?  
 𒁺 DU  
 𒌈 tu4  

@@ -21,7 +21,7 @@
 [[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]] ע  
 [[𓂤]] ?  
 
-# M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :  
+# M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :
 
 𓂝 arm 𐌰𐍂𐌼𐍃 aṃs अस  
 
@@ -32,7 +32,7 @@
 
 𓂠 𓏏 𓁐   [[mother]]  
 
-# B forms  
+# B forms
 
 𔐡 #BRACHIO arm  
 
@@ -51,7 +51,7 @@
 
 [[𓂢]] [[𒌋]] and 𓎛 𓈖 𓂝 hand & 𒄿𒁺 	i-du ⇔ 𒌋𒌅  ᵍu-tu span  
 
-# C/G/K forms  
+# C/G/K forms
 
 𓎼 𓃀 𓅡 | arm | ϫⲫⲟⲓ arm, leg (of beast)  
 𓎼 𓃀 𓅡 | arm | 𒆏 GÚB GAB₂ gobᵒˢ > ϣⲱⲃϣ šōbš  

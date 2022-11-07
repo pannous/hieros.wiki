@@ -1,3 +1,4 @@
+[[𓊨]]
 [𓊾](𓊾) standard  𓇋𓄿𓏏𓊾 stand-yard 准zhǔn 则zéⁿ  
 [𓊾](𓊾) standard 𓋴 𓂋 𓇋 𓇋 𓏏 [𓊾](𓊾) √skrt [[Sanskrit]]  
 [[𓍒]] zandan städ  
@@ -20,6 +21,7 @@
 𓋴𓈎𓌇 set up / strike …  
 
 
+𒄿𒍣𒍪 i-zi-zu stand up
 𒄿𒍪 	ˢi-zuz-zu  “to stand” seas@Irish seisuo seisoa seisma seistä @Uralic,Karelian  
 
 stand: ἵστημι hístēmi hin.stämmen stamm™  

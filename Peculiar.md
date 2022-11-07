@@ -67,6 +67,9 @@ Sumerian: 𒈜 LUB lupo wolf
 Sumerian: 𒈜 LIK λύκος lúkos wolf  
 
 
+𓅱 pollo pollino pollito 🐥 🐣 who
+🐔 gallo 🐤 gallina [[peculiar]] que
+
 𒍝𒀊𒉼	za-ap-pan	Zwang ζυγόν zugón "yoke" Zügel  
 
 The variation of the initial consonant between  
@@ -76,3 +79,15 @@ The variation of the initial consonant between
 bread  
 𒅆 𒅁𒊒𒌝 ši-ip-ru-um Zubrot  
 𒅆𒅁𒊑𒌝	ši-ip-ri-um	ҫӑкӑр śăk̬ăr sugers قرص gərṣ  اغروم ˢaḡrum ⴰⵖⵔⵓⵎ 𒃻 superum < turpan 𓏏 𓏐 𓏳 𓏥  
+
+
+𒀜𒌅	at-tu  to dig 	< 𓄞 𓂧 𓀜, 𓆷 𓂧 𓂡, 𓆷 𓄿 𓂧 𓁃 , 𓆷 𓄿 𓂧 𓂡 
+1. 𒁁𒁕𒀀𒄿 páddāi 파다 pada => part <> Spaten 
+2. ᶴattu < 𓆷 𓄿 𓂧 𓂡  < 𓄞 𓂧 𓀜  < ขุด khùt cut  
+3. đào တူး tu   conflicting variants resolved with ø
+
+𓋹𓈖𓐍 naᵞpištú 𒈾𒄫𒌓 na𓇑vista  [[peculiar]]
+
+𓈎 unpeculiar 𓋴𓃀𓏘 šepíqa 𓃀 in sport shoe 𓋴 𓂝 𓈎 𓂻 [[send]]
+
+白 brái ≈ Brunn 𓈞 𓈟  原 yuán [[inn]] quán 泉 ([[peculiar]])

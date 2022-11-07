@@ -170,8 +170,29 @@ cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))
 
 имѧ  NAME!  jméno  
 
-𓂧𓏇𓇌𓊖𓏌𓅃𓏤 Damanhur!
-𓂧𓏇𓇌𓊖𓏌𓅃𓏤 ᵈHermopolis Parva, 
-𓂧𓏇𓇌𓊖𓏌𓅃𓏤  Metelis, capital of NL8 [[𓈧]]  ( 𓂧𓏇 mitten )
+𓂧𓏇𓇌𓊖𓏌𓅃𓏤 Damanhur!  
+𓂧𓏇𓇌𓊖𓏌𓅃𓏤 ᵈHermopolis Parva,  
+𓂧𓏇𓇌𓊖𓏌𓅃𓏤  Metelis, capital of NL8 [[𓈧]]  ( 𓂧𓏇 mitten )  
 
-𓌻 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐 | weavers | תָּפַר tafár reverse 𓀀 𓏏 𓇋 𓇋 𓂋  vs Töpfer
+𓌻 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐 | weavers | תָּפַר tafár reverse 𓀀 𓏏 𓇋 𓇋 𓂋  vs Töpfer  
+
+𒄑𒋆𒊍 GIŠ ŠIM.AZ asum myrtle   [[reverse]]!  
+
+𒅆 ŠI < 𒋾 TI thousand 1000 𓆼  
+𒅆 ŠI = ǦI/LIM ( orthography!) kilo 𓆼 𒅆 LIM mille  
+
+
+𒈨𒉌 mì-ni "number" 𓏠 𓈖 [[Menge]]  
+𒄠𒉡 am-nu number manû COUNT  
+
+𒉅𒄭𒀀 BURU₅.ḪI.A locusts (plural,locative?) #erbû [[reverse]]  
+
+𒆷 𒈨𒉌 la mì-ni numberless i.e. countless unmengen 
+
+𒀭𒌫 ᶞan-ʰur2  "horizon"  
+
+𓁷 𓄣 | in the middle, midst | 𒆠𒆗 qé-reb "in(side) / in(to) the core" inside, (in)midst 𒉠 ᶜURUB₄ •qarbal 
+
+𒀾𒇻𒌒 áš-lu-up pull-up leap?
+
+𒆷 ≈ 𒀸𒃲 ≈ 𒃲 GAL ≈ LAG 𒆷

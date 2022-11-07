@@ -5,6 +5,8 @@
 𓊨 𓏏 𓉐 | seat, throne, place, grounds (of house), department, office, storehouse, position, rank of official |  
 𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy ( 𓈎 TAR ⋍ QAR 𓏘 )  
 
+𒍝 thetraᵒⁿ ṣa wie si 四  𓀺 seat Stuhl стул 𓀻 in 𒄑𒄖𒍝 GUʳZA chaisse/seat/[[throne]]
+
 [[𓏘]] QAR ⋍ [[𓈎]] TAR  
 [[𒆪]] KUR ≠ [[𒂉]] DUR ⚠️  
 [[𓈍]] crown [[𓎝]] ≠ throne [[𓊩]] 𒄑𒆪  tânj tâj taç تاج tag tiara כ־ת־ר k-t-r kéter, “crown”  
