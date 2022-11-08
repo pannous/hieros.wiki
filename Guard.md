@@ -1,4 +1,4 @@
-# 𓐍 𓂤 𓏏 𓏛 𓏥 guard  
+# 𓐍 𓂤 𓏏 𓏛 𓏥 guard
 [[𓂤]]  
 𓉗 hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
 [[𓉕]]  
@@ -8,6 +8,7 @@
 [[𓄣]] √cure ხურავს  xurɑvs secure বন্ধ করা bôndh kôra סָגַר sagár 𐎒𐎂𐎗 sera къовла  qʼɔ͡ʊlə аркра   ɑrkʼrɑ SHUT  
 [[𓄣]] [[care]] ™  
 [[󳈓]] guard ⇔ 𓎼 𓅱 𓃒 gaw "cow" 󳈒 󳈓 󳈔 󳈕 󳈖 [[herd]] < 𓃒  
+[[𒆤]] GEᵈ [[𓊀]] gate < guard < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu 
 
 𜑳𜎅 kut guard  
 𜑳𜎅𜑔 I guarded  
@@ -38,6 +39,9 @@
 
 𓋾 𓈎 𓏏 | sceptre | ⋍? ḫapṭu > ḫaṭṭu  [[𒄑]][[𒉺]] hattu < guard  
 𓋾 𓈎 𓏏 | sceptre | კვერთხი ḳvertxi √[[guard]] 𓈎 qvr  
+
+𓊃 𓆑 𓐍 𓇋 𓇋 𓍼 𓂻 | guard | ṡvguaryd secure 
+
 
 𓃀 𓎂 𓄿 | protect  
 𓅓 𓂝 𓎡 𓏏 𓏛 | protection | (𓅓 bird 𓂞 da ) => proto  

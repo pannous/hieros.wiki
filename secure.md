@@ -1,6 +1,9 @@
 # secure 𓌗
 
+
 𓋴 𓌗 𓂋 𓎗 𓅱 𓆓 𓏛 secure!  
+
+𓊃 𓆑 𓐍 𓇋 𓇋 𓍼 𓂻 | guard | ṡv'guryd secure 
 
 [[causative]] of [[care]] < 𓌗 cord chord [[guard]] > [[right]]  
 

@@ -1,3 +1,8 @@
+war < guerre vs [[part]] separation 𒋛𒄭
+
+𒁇𒋾 barti war™ rebellion
+
+
 # Thor < Thunder 𓇱
 
 𔓢 Thor in 𔖖𔓢𔕙𔖪𔗔 {Thor}hu.za(sa₁) Tarḫunz Tarhuntᵒˢ "hunter" (stem: Tarḫunt) <> Naḫunte 

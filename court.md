@@ -2,6 +2,8 @@
 
 see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]  
 
+[[𒆤]] GEᵈ [[𓊀]] [[gate]] < [[guard]] < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu < [[house]]
+
 𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne |  
 
 𓄤 𓆑 𓂋 𓏏 goods < [[court]]  

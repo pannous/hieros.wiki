@@ -1,7 +1,12 @@
 # gate <> Kette 𓐍 𓏏	𓋩 𓋝 / 𓍘 𓏏 𓏤 𓎬 <> 𓋩 𓏤 𓃒 𓏥 cattle
 
+gate < guard < [[court]]
+
 𒆍 káᵗ gate [[口]] [[𓉪]] [[𓉫]] [[𓊀]] [[guard]]  
 𒆍 káᵗ Kate kot cot cottage хата xata > hut casa > house 𒂍 É hall 
+
+𒆤 KIT GEᵈ 𒋰𒐈 ≈ 𒂍 ≈ 𒄑𒐈 ≈ 𒋰𒁹𒁹𒁹𒁹 𓉐 por™ vs gare 𒄑𒐈 vs 𒉺𒐈 por™  
+
 
 𓊀 გადის ɡɑdis gates Gat[ter](door) < guard [[2]] [[dual]]  
 𓊀 káᵗ 𒆍 গেট geṭ ဂိတ် git ᠡᠭᠦᠳᠡ egüde geata εξώθυρα exóthyra 𐎘𐎙𐎗 ṯġr reverse

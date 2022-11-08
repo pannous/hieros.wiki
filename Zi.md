@@ -1,6 +1,7 @@
 [[𓍿]]  
 [𓊃](𓊃)  
 [𓍔](𓍔)  
+[[𓍼]]
 [[𒍥]] ZID seed, flour  
 [[𒍣]]	ZI 𒍤  
 [[𒁁]] ZIZ setz "set"

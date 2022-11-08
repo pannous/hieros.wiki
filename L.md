@@ -1,5 +1,9 @@
 [𓏯](𓏯) not often (foreign?)  
 
+
+
+𒐈 ≠ [[𐎍]] R ≈ L in hear™ 𒊮 ≈ 𒑊𒐈 ≈ Leib 𓄣 ♡  
+
 Other L's  
 
 [[𓈖]] niL  ¬ ł/ƚ/Ր/r 0 nulla NO=LA EU/SEM  
