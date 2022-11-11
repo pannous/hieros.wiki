@@ -2,10 +2,10 @@ Explicit articles in the egyptian language are a late invention and are represen
 
 See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬  
 
-𓇑 UNA UNO #na
+𓇑 UNA UNO #na  
 𓇑 [[nam]] 𒉆 nämlicher 那 𒉌 ni [[𒉈]] ne Nekheb 𓇑 𓃀 𓏌 𓊖  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
-𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those"
+𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those"  
 
 𓇑 na-hunte "The shining one" = [[sun]] ( causative s'hun = shine) 𒈾𒄴𒄷𒌦𒋼  
 𓆤 𓏏 𓏌 𓏥 | honey | honbyt 𐎐𐎁𐎚 nbt /nebit/ "of bees" 𓈖  
@@ -23,10 +23,10 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 -p plural Delokutiv [[who]] 𓊪𓍢 in Elamite  
 sunki-p (sie, die) Könige  
 
-𓅮 𓅯 may represent Elamite appa/akka [[who]]/[[que]] pair
+𓅮 𓅯 may represent Elamite appa/akka [[who]]/[[que]] pair  
 𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho- (that), Hittite, Palaic apa-] ⇔ epi?  
 
-𓉻 𓂝 𓄿 𓇋𓇋 𓈐 apiya > •aᵖha > aha > ah @ Elamite "over ᵗhere" <> appa פֹּה pó wo where
+𓉻 𓂝 𓄿 𓇋𓇋 𓈐 apiya > •aᵖha > aha > ah @ Elamite "over ᵗhere" ⇔ appa פֹּה pó wo where  
 
 𓅱 as article confirmed in  
 𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | levāntem “raising” (sun) levante לְבָנוֹן  ⇔ Lebanon 𓂋𓏠𓈖𓈖𓈉 ⇔ Venus 𓃀 𓈖 𓏌  

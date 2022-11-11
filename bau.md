@@ -9,10 +9,10 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [[𒂍]] 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
 
 𒀜   𒁀𒉌𒅀  
-ᵛADᵃ  ba-ni-ia
+ᵛADᵃ  ba-ni-ia  
 Vadda baun-yo  
-Vadda born-I
-"The father wo installed me"
+Vadda born-I  
+"The father wo installed me"  
 
 
 𓊅 󴇢 󴇣 󴇤 󴇥 󴇦 󴇧 󴇨 󴇩 󴇪 󴇫 󴇬 󴇭 󴇮  
@@ -45,7 +45,7 @@ Arabic بَنَى (banā) (بني (bny) root) : Hebrew בָּנָה (banah) [to 
 𒁀𒉡  ba-nu  •bauen [[bau]] ب ن ي  
 𒁀𒉡  build, to create, creator, engender, begetter, brick mold  
 
-𒅁𒁀𒌓 ibatu abbau, beat "destroy"
+𒅁𒁀𒌓 ibatu abbau, beat "destroy"  
 
 bygger builder  
 bâtisseux builder  
