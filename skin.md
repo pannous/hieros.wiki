@@ -35,3 +35,6 @@ le'der 𓂧𓂋𓄛
 𓋴 𓎼 𓈖 𓈖 𓏋 𓏥||tallow, ointment|ⲥⲟϫⲉⲛ šikin@SUMER sÚgunu unguentum > Salbe/balsam/šem/šim  ≠ 𐀀𐀩𐀷  
 
 ⇔ shine kyr  
+
+# peltment > 𓅷 𓄿 𓅓 𓋳 > vēlāmen > veil
+

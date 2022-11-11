@@ -3,6 +3,8 @@
 [𓃒](𓃒) #ka see cow  
 [[𒅗]] KA kǒu 口 'Kieme'  
 [[𒆠]] KI® / KE
+𒇫 gurun₄ Alternative of 𒄧 gurun
+
 
 [[kar]]
 

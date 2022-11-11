@@ -3,7 +3,7 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [[𓀨]]	Bauer	/ Maurer  
 [[𓉥]] 𓊁 palace  
 [[𓉺]] pillar 𓍉 𓎂 𓉐  
-[[𒂦]] ⇔ [[𒆟]] KEŠDA Kiste casa > house  
+[[𒂦]] ⇔ [[𒆟]] 𒇫 KEŠDA Kiste casa > house  
 [[𒁈]] preike(stuhl) barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  
 [[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  
 [[𒂍]] 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  

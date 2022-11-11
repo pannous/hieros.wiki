@@ -330,3 +330,5 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 𓋴 𓐍 𓏏 𓌦 𓂡 | snare | [[𓍶]] SchnUr/Schnörkel 𓍲𓈖𓏌𓅱𓍶  
 
 𓍲 𓈖 𓏮 𓀁 | curse |  
+
+Hebrew akrur "to move in a circle"

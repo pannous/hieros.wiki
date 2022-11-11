@@ -91,3 +91,5 @@ A similar related sign 𓊖 to city 𓊕 is less ubiquitous and less stable but 
 
 心 ≈ ♡ ≈ 𜏏 𐘾 …  [coeur](heart) in [[oracle]]  
 
+𒇫 gurun₄ Alternative of 𒄧 gurun
+
