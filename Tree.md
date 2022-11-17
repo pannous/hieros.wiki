@@ -4,6 +4,16 @@
 
 𓋴𓆭 ʿṣ 𐎓𐎕 ыяш ıyaş "wood" ağaç < GIŠ 𒄑 ⇔ 𒄷𒊌 hu-uk Hecke 𒄷𒄴𒋗?  
 
+𒉣 ṣil silva "forest" in [[𒌁]] [[tree]]s
+
+𒌁	TIR trees Tannen Ten 10 𒊺 + Nen 𒉣 twins [[2]] 20 Twenty 
+
+𒄑𒌁 GIŠ.TIR Gestrüpp "forest"
+
+𒌁 TER terra, terrain 𓇾 TIR 𒌁 trees [404x] = forest, wood; mud 𓆷 𓇐 𓇏
+
+𒂃 + [[𒉣𒇬]] TUR₃ = tree 𒌉 TUR etonio ?
+
 𒋫𒊒 ta-ru tree, wood  
 𒀀𒁕𒊒 	a-daru a tree  
 

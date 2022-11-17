@@ -5,18 +5,22 @@
 𔕹	 pa pot
 𐃢	 PITHOS pot vase LB*203 
 
+𔕷 pa pot ≈ 𔕾 PITHOS πίθος "stone"
+
+𒎎 [[𒌓]][[𒉌]] 𒉌𒌓 PIᵗNIʳ petraᵒⁿ পাথৰ pathor piedra batú peraᵒⁿ "stone" ପଥର pôthôrô <> pitch, bitumen
+
+𐎔𐎃𐎗 pᵗḫr potter 󳆔 󳆕 󳆖 󳆗 󳆘 󳆚 󳆙 
+
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )
 𓊪 ≈ 𓈟 Brunn 
 𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋 <> [[water]]
 𓊪 ≈ 𓐦 pair
 
-󳆔 󳆕 󳆖 󳆗 󳆘 󳆚 󳆙 potter
-
-
 [[𓎺]] [[𓎻]] [[𓐐]] [[𓊸]] <> [[burn]] [[incense]]
 [[𓎿]]   pot > vase > FAss fazék => face faience pentola pignatta  
 [𓊛](𓊛) boat  
 𓎯 𓏏 𓏏		(divinity) Bastet Ⲟⲩⲃⲁⲥⲧⲉ [[𓎯]]  
+
 
 𒋼𒀀 𒉺𒌅 	kar pa-tu  
 𒋼𒀀 𒉺𒌅 	(clay) pot  

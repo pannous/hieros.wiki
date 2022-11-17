@@ -192,3 +192,22 @@ dawn > δwn > sun ?
 sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹!  
 
 𓋴 𓅓 𓋴 𓅱 𓀀 | elder, eldest| Samsonior > [[senior]]
+
+# dry
+𓇶 | dry, dried | dray drei [[3]] 𓇶 > ray 𓇳 ra
+[[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
+🌞 gün <> 干 gān
+
+# sun <> fire
+𒌓 PIᴿ PIR₂ 
+
+# burn <> bright
+𒌓 PIᴿ PIR₂ 
+
+# sun ≈ stone ?
+𒎎 [[𒌓]][[𒉌]] سینگ sing 𐫀𐫘𐫗𐫃 "stone"
+𒎎 [[𒌓]][[𒉌]] ☼ solana ≈ शिला śilā "stone" <> silicone silex “flint, silica” 𒊩 SAL
+𒎎 [[𒌓]][[𒉌]] bir.nit "burned" •bini™ 𐤀𐤁𐤍 ʾbn > אֶבֶן éven® 𓇋 𓈖 𓂋 𓊌 vνnir "stone"
+𒎎 [[𒌓]][[𒉌]] 𓇶 rocaᵒⁿ rock "stone" <> trocken 𓇶 | dry 
+𒎎 [[𒌓]][[𒉌]] ☼ gün ≈ khẽnẽ "stone" جندل cendel <> candle
+

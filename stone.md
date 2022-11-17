@@ -2,8 +2,19 @@
 
 𓊌 𒎎 stænihte stony  
 
-𔕻 zi •TH θ => 𔖃 𔖈 𔖂 pa pot 𔕾 PITHOS πίθος stone 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 𐎔 𔖳  
+𔕻 zi •TH θ => 𔖃 𔖈 𔖂 pa [[pot]] 𔕾 PITHOS πίθος stone 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 𐎔 𔖳  
 
+𓇋 𓈖 𓂋 𓊌  ≈ אֶבֶן évenʳ < 𐤀𐤁𐤍 ʾbn rock 𓂋 𓊌
+
+# sun ≈ stone ?
+𒎎 [[𒌓]][[𒉌]] سینگ sing 𐫀𐫘𐫗𐫃 "stone"
+𒎎 [[𒌓]][[𒉌]] ☼ solana ≈ शिला śilā "stone" <> silicone silex “flint, silica” 𒊩 SAL
+𒎎 [[𒌓]][[𒉌]] bir.nit "burned" •bini™ 𐤀𐤁𐤍 ʾbn > אֶבֶן éven® 𓇋 𓈖 𓂋 𓊌 vνnir "stone"
+𒎎 [[𒌓]][[𒉌]] 𓇶 rocaᵒⁿ rock "stone" <> trocken 𓇶 | dry 
+𒎎 [[𒌓]][[𒉌]] ☼ gün ≈ khẽnẽ "stone" جندل cendel <> candle
+
+# burned
+𒎎 [[𒌓]][[𒉌]] bir.nit
 
 # πέτρα pétra petro petri bed-rock
 𓃀 𓇋 𓏏 𓊌 | block (of stone) |  ⇔ 𒌒𒄣 	ᶜup-qu 	block  
@@ -25,11 +36,12 @@
 # rock
 ر ج م	r-ʒ-m	rock'ma رَجَمَ rajama “to stone; to curse”  
 
-
 𓅙 𓃀 𓏏 𓊌 | brick | 𒌑𒉺𒀜 ú-pa-at "brick" ⇔  
 
 𒌨𒁉𒌅 	ur-bi-tu ⇔ πέτρα build baut beith  
 𒌨𒁉𒌅 	a stone  
+
+# burned > bint
 
 # Bint > Nit
 
@@ -39,6 +51,9 @@
 
 𒎎 čito-NE Šatti-NE [[𒌓]][[𒉌]] “stone”  
 
+𐤀𐤁𐤍 ʾbn > אֶבֶן évenʳ 𓇋 𓈖 𓂋 𓊌 Ebener boner
+𐤀𐤁𐤍 ʾbn <> heben heaven hiefen
+𐤀𐤁𐤍 ʾbn <> •marbon marbel 
 
 # chert ⇔ [[hard]]
 

@@ -1,4 +1,4 @@
-𓌸𓂋
+𓌸 𓂋
 𓌹MUR ⲙⲁⲓ amur < amicare [[care]] coeur [[𓄣]] quiero ♡  
 
 [[𓌹]] [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]]  

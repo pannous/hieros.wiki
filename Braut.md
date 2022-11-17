@@ -5,3 +5,8 @@
 [𓏏](𓏏)𓁐 dame да́ма dáma  
 
 [𓈞](𓈞)[𓈟](𓈟)𓏏𓁐 لِيدِي lēdī lady лейди lejdi λαίδη laídi !! [𓈞](𓈞)Lei?  
+
+𓁹 𓈞 𓏏 𓁐  | take a wife, to marry | marrying <> maik brünt Braut!! ⇔ Bread ⇔ breast
+
+𓌻 𓂋 𓍢 𓂡 | bind | moor amarrar amarrer from Dutch aanmeren  𐌼𐌰𐍂𐌴𐌹  ⇔ मव्यति mavyati <> 𓏠 𓈖 𓇋 𓐪 𓊛  mooring
+

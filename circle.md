@@ -13,6 +13,7 @@
 
 vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
 
+
 stone circles :
 [[𒆳]] kraḍ ŧřaŧa 𐎘𐎍𐎘 = third [[3]] @ Berber ⇔ kraḍ 𓐍 rad 𓇳  
 [[𒆳]] KUR cir crc 𐎘𐎍𐎘 3  
@@ -42,6 +43,26 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 
 כ־ר־ך k-r-kh strudel, at sign (the symbol @) kraken क्रॅकन krĕkan кра́кен kráken  
 כָּרַךְ “to tie up, to warp, to bind” ⇔ kraken *krankaz (“crooked”)  
+
+
+# full circle 𓐍 ◍ ● 𒊹 ⚫ ⚪ “disk”
+
+English often confuses the outer circle with the "filled inner circle" aka "disk"
+
+Resulting in Unicode abcesses like
+0x25CB  9675  WHITE CIRCLE  ○
+0x25CF  9679  BLACK CIRCLE  ●  (makes no sense in dark mode or with font colors)  
+
+δισκάριο diskário ≈ 2-circle !?
+चक्र cakra चक्का cakkā
+Proto-Indo-Iranian *čakrám
+Indonesian: cakram
+Finnish: kiekko
+Estonian: ketas
+սկավառակ skavaṙak
+قُرْص qurṣ
+Kreisscheibe Kreisfläche
+PIE *kʷékʷlos •kʷérkʷr
 
 ## krumm krümm [[worm]] Gewürm
 𓐍 𓆼 𓄿 𓅓 𓂢  bend (arm in respect), bow down  

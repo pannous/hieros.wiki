@@ -7,6 +7,8 @@
 𒊹 🌍 🌎 🌏 ᴳERDE earth [[ε]] Ε≠E! <> [[𓊖]]
 𒆕 𒋡𒊑 qaqari ǦEOR 𒋡𒊑𒆕 •ᴳERDE
 
+𒄒𒋥 kib-rat four quarters of the cosmos
+
 In the Egyptian [cosmos](kish) and geography,  
 duality [𓈋](𓈋)[𓈇](𓈇)[𓅒](𓅒)  
 Trinity [𓈉](𓈉)[𓇾](𓇾)  

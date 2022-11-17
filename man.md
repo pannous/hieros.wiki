@@ -9,6 +9,8 @@
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ  
 𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian  
 
+者 もの mono person (Synonym: 人 hito )
+
 𒋝𒊒 zík-ru 𓊃 𓇋 𓀀 Zeuger [[sir]] "man"  
 
 𓀀 he'er < [[GER]] [[ego]]® •Igor Kerl [Karl](man) 𓇋𓀀 I iḫe 𐦂 Letter HI  
@@ -17,7 +19,7 @@ Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽
 
 [𓋊](𓋊)  
 
-[[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿  
+[[𓂜]] manu ≠ 𓇋 𓏠 もの𓈖 𓊿  
 
 # man <> many <> Menge
 

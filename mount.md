@@ -8,6 +8,8 @@
 
 𒄠 mount ⋍ maintenant!  
 
+메 me 뫼 moe ಮಲೆ male მთა mta mountain mauna
+
 mount ⇔ month 𓇺 [[moon]]  
 mount ⇔ mouth [[𓂎]]  
 mount ⇔ [Monument](https://www.theguardian.com/science/2021/may/28/site-in-syria-could-be-worlds-oldest-war-memorial-study-finds) [[𓏠]] 𓈖 𓏌 𓅂 mausoleum  مَقْبَرَة maqbara  
