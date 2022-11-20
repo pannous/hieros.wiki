@@ -1,5 +1,6 @@
 𓌢 Kin <> Kingship was an important [[inventions]]  
 
+
 𒂷𒆠 GÁ~KI ≈ king
 𒂷𒆠 mal-ki [[malik]] "ruler"
 
@@ -188,3 +189,19 @@ https://en.wikipedia.org/wiki/List_of_Elamite_kings
 
 # big man
 رَبّ rabb اَلرَّبّ ar-rabb
+
+
+# Queen
+𒊬 sar [[zar]]
+𒊬𒋥 sar-rat  цары́ца carýca 𒈗𒋾 அரசி araci Regina rigina reina arreina రాణి rāṇi رانی rānī 
+𓎟 𓏏 𓁐 𓇾 𓈇 𓏤 queen "(Lady of the Land)" <> Belat
+𓇓 𓏏 𓈞 queen 
+𓇓 𓏏 𓈖 𓈟 𓏏 | Queen | Sultan 
+𓊹 𓈞 𓏏 | god's wife (title of queen) | 
+𓇓 𓈞 ⲣⲣⲱ rrō roy "queen"
+𓇓 𓈖 𓈞 Zarin Hausa: sarauniya قرالیچه kraliçe <> Karin
+𓇓 𓈖 𓈞 女王 nǚwáng 女皇 nǚhuáng 王后 wánghòu
+𓊪 𓏏 𓇯 𓎡 𓏏 𓈖 | your Queen | votre Katina 
+𓈎 𓈖 𓈖 𓂡 | supremacy | Können / ⇔ queen, kunig
+𓈎 𓈖 𓇋 𓏲 𓂘 𓆱 | palanquin (Sänfte)| Queen-bare 
+𓈎 𓈖 𓏏 𓂡 | valour | Kühnheit kunhaz kunaz / ⇔
