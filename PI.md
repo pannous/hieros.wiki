@@ -1,4 +1,4 @@
-[[𒉿]] PI ≠ PA [[𒉺]]  
+[[𒉿]] PI  ≠ PA [[𒉺]]  
 
 [𓇤](𓇤) pile  
 [[𓉺]] pillar pipe  

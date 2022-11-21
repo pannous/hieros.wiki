@@ -56,6 +56,10 @@ C1 …  𓁛 𓁜 𓁝 𓁞 𓁟 𓁠 𓁡 𓁢 𓁣 𓁤 𓁥 𓁦 𓁧 𓁨 �
 
 𐌼𐌰𐌲𐌰𐌸𐍃 Magd = virgin Maria Gottes 𐌲𐌿𐌸  
 
+𒈹 ≈ 𓊾 ≈ 𓊹 ≈ 𒋀	 ŠEŠ in Elamite hand 
+𒈹 ma.ŠA Mother Susanna in 𒅤𒊭 𒀭𒈹𒂞 puzur₄ (ᵈin)šušinak 𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 
+𒀭𒈹 (ᴰIštar) [DINGIR.INANNA] ⇔ sister ? 𒈹 ≈ 𓊾 ≈ 𒋀	 ŠEŠ ☑
+
 [99 Names of God](https://www.joaoleitao.com/names-arabic/99-names-of-god/) in Arabic tradition  
 
 النافع 	An-[Nāfi](𓄤)𓄤 	The Source of [Good](𓄤)  

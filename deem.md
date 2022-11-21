@@ -1,4 +1,4 @@
-# deem obdúmat [[DOM]] doom  
+# deem obdúmat [[DOM]] doom
 
 𓄣𓏤  | think   | ment > vermeinen, vermuten  
 𓄣𓏤  | think   | ment > miettiä ⇔ ду́мати dúmaty уду́мати udúmaty обду́мывать obdúmyvat обду́мать obdúmat ⇔ deem !!  
@@ -17,3 +17,5 @@
 𒁲𒉡𒁕𒉡 	to pass verdict  
 
 [[𒁴]] DIM 𒁴𒈬 tim-mu Turm = post, pillar, pole; (legal) binding, bond, knot ⇔ deam sym  
+
+𒋫 𒍑 𒋫 ta-us₂-ta Testament law

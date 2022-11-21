@@ -1,18 +1,18 @@
 𓂧 𓏏 D d δ ḏ ʣ ʒ ϫ ᶞ ᵟ ᵈ  
 [𓏏](𓏏) Dell/Tell [dual](Dual)  
 [Δ](δ) deltal  
-[𓏚](𓏚) dorn / thorn [𓇮](𓇮)  
+[𓏚](𓏚) dorn / thorn [𓇮](𓇮) dent 𓄑 <> 𜒣 z 𜐎 ze 𜐇 [[zahn]] 
 [𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
 [[𓎆]] ten  
 [[𓍑]] #ḏ dz ts zünd  
 [𓂞](𓂞) #ḏ dar ذِرَاع ḏirāʿ direction dharm [[𒆕]] DU do!  
 [𓂧](𓂧) δar dast[𓂞](𓂞) Daumen [dual](Dual)  𓂧 yad يَد  
 [𓆓](𓆓) Djungle 𓆔 Dschlange < Q > K  
-[𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏  
+[𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏 double <> zwei [[2]]
 [𓉴](𓉴) pyramidon  
 [[𓊽]] Djet  
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
-[[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir”  
+[[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir” 𜐅𜒇 ᵈI.N 
 [[𐀴]] ti Linear B  
 [[𐘠]] TI Linear A (speculative)  
 [[𐁄]] DWO dad dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  

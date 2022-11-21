@@ -1,4 +1,4 @@
-# sheshig  
+# sheshig
 
 [[šešig]]  
 

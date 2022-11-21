@@ -68,8 +68,8 @@ k 	𜐳𜐲𜐶	|𜐩	ka|𜑤	ke|𜏌	ki|𜐺	ko|𜑳	kū|
 l 	𜓟	|𜎇	la|𜎫	le|𜐙	li|𜏻		lø|𜏿	 	lu|  
 m 	𜏔	|𜏠	ma|𜎥𜎦	me|𜓚	mi|𜎎𜎐	mo|𜎷ƒ	mu|  
 n 	𜒉𜒇	|𜎂	na|𜐪	ne|𜑊𜑎	ni|𜎝	no|𜎜	nu|  
-p 	𜎮𜐻	|𜑾	pa|𜎩	pe|𜎯	pi|𜑹	po|𜒔	pu|𜐣 py  
-r 	𜏳	|𜏊	ra|𜒋	re|𜏵		ri|𜎢	ro|𜏞	ru|  
+p 	𜎮𜐻	|𜑾	pa|𜎩	pe|𜎯	pi|𜑹	po|𜒔𜒜	pu|𜐣 py  
+r 	𜏳	|𜏊	ra|𜒋𜒐	re|𜏵		ri|𜎢	ro|𜏞	ru|  
 s 	𜑭	|𜒚	sa|𜑶	se|𜐰	si|𜎒	so|𜏼	 	su|  
 š 	𜎗	|𜎊 	ša|𜑷	še|𜑰	šr|𜓘	šo|𜓗	šu|𜑐 iš/ich  
 t 	𜎅	|𜏂	ta|𜑟𜑠𜑞	te|𜏧	ti|𜏏	to|𜏝	tu|  
@@ -349,6 +349,7 @@ cuneiform series 𒄰 ⇔ ?
 
 𜑿𜎇𜐅𜎗 𜎊𜒇 Palaiš'šan  
 
+𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 Puzur Sušinak 𒅤𒊭 𒀭𒈹𒂞 puzur4 (ᵈin)šušinak 
 𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 Puzur Sušinak, famous first identified king in 9 inscriptions, as 𜎏𜎗𜎂𜐳 in 4  
 𜑰𜒇𜐣𜑯𜎗𜎼𜐳 Shi-in-pi–hi–ish-hu-k Shinpihišhuk Father of Puzur-I.  
 𜎂𜎯𜏳𜒋𜎊 Napirriša "Great God" 𒈾𒀊𒅕 napir (god)  
@@ -711,6 +712,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎤 me @west mesh 𜎤 𜎦 = 𜎥 𜎨 me ≈ 𜎧 ?  (համաստեղություն hamastełutyun komstêr constellation ομάδα omáda "group")  
 𜎦 me ≈ 𓆎 km in 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”  ( 𜎦 ≈ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun χίμαιρα )  
 𜎥 me @east 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL [[menge]]  
+𜏠 ma ≈ 𒈾 na Napf in 𓏠 𓈖 𓏴 𓏌 𓏋 ≈ 𜏠 𜑊 𜎮 ma-ni-p 𒈠𒉌𒄿𒉿 ma-ni-i “manis” a cultic object of bronze
 𜏠 medin marina 𓈗  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜓟 La'medaⁿ ⇔ 𜒅 Nagar  
 𜏩 medina 𜓟𜏩 𜓕 lamda < 𜒋 ramda 𒇻  
@@ -1365,3 +1367,22 @@ A partial listing of spellings of "ERIM.MEŠ-pitati", by Amarna letter:
 
 
 The Shimashki or Simashki dynasty (𒈗𒂊𒋛𒈦𒄀𒆠, lugal-ene si-mash-giki "Kings of the country of Simashgi"), was an early dynasty of the ancient region of Elam, to the southeast of Babylonia, in approximately 2100-1900 BCE.  
+
+𜏠𜑊𜎮         𜒚𜎺𜎮       𜐾𜏳𜎅          𜑤𜒐𜒜𜎮           𜏇𜎅𜏂𜐲𜎂
+ma-ni-p      sa-hi-p    hu-r-t       ki-ri-pu-p       hu-t-ta-k-na
+𒈠𒉌𒄿𒉿    𒊓𒄭𒄿𒉿    𒄷𒌫tu3     𒄀𒊑𒉿     𒌒   𒄷𒌓𒋫𒀝𒈾
+ma-ni-i-pi  sa-hi-i-pi  hu-ur2-tu3   ki2-ri-pi   up   hu-ut-ta-ak-na
+/manip sahip hurt kerep op hutakna/ 
+“May the manis(?) of bronze be realized for my priests.”
+
+𜏠 𜑊 𜎮 ma-ni-p 𒈠𒉌𒄿𒉿 ma-ni-i “manis” a cultic object of bronze
+manis ≈ 𓏠 𓈖 𓏴 𓏌 |    ( 𜏠 ma ≈ 𒈾 na )
+manis ≈ 𓏠 𓈖 𓏴 𓏌 | jar | 𜏠 𜑊 𜎮 
+manis ≈ 𓏠 𓈖 𓇋 𓏋 | jar, measure of capacity | 
+manis ≈ 𓏠 𓈖 𓇋 𓏴 𓏌 | jar, measure of capacity |
+manis ≈ 𓏠 𓈖 𓈎 𓏏 𓏋 | jar ? | 
+manis ≈ 𓏠 𓈖 𓎂 𓎿 | jar (for liquids) | 
+manis ≈ 𓏠 𓈖 𓈙 𓍷 | cartouche ?
+manis ≈ 𓏠 𓈖 𓏌 𓅂 | monuments ?
+manis ≈ 𓏠 𓈖 𓐍 𓏏 𓋳 armament ?  <> 𓏠 𓈖 𓏛 | be firm
+9.660 	copper, bronze 	𒂊𒊑𒉌;𒊓𒄴;𒊓𒄭𒄿;𒋛𒄭𒆕	e-ri-ni; sa-h; sa-hi-i; si-hi-kak
