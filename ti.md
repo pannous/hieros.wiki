@@ -4,6 +4,7 @@
 TI	|	[[𒋾]]|[[𓋹]]Tink  
 TI	|	[[𒋾]]| 𓉻 dart, dort, door ( Tür : there )
 TI2	|	[[𒎗]]  
+TIx	|	[[𒁴]] | TIM!
 TIDNIM	|	[[𒊎]]  
 TIGI2	|	[[𒈜𒁆]]  
 TIL	|	[[𒌀]]  
@@ -12,6 +13,7 @@ TIR	|	[[𒌁]]
 TER	|	[[𒌁]]|tree(s)  
 TE	|	[[𒋼]]|[[tag]]  
 TE8	|	[[𒀉]]  
+TIBIR	| 𒋳 |
 
 tß 𓍿 𓎀 
 t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  

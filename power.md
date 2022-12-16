@@ -6,6 +6,7 @@
 [[𓅜]] 𓐍 𓏛 ἀρχή arkhḗ …archy (authority, power) Wache  
 [[𓅜]] 𓐍 𓏛 κρατία kratía “power, rule” [[𓄂]]  
 [[𓄇]] Powⁿᵗer potenza  
+[[𓂦]] [[𓌂]] ?
 
 𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE +++  
 𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| poter > poher > power +++  

@@ -18,6 +18,8 @@
 
 𒉺𒉡 	pa-nu first  
 
+𒅆 #pan pone pronto [[front]] "before" @ Assurbanipal π𓅓 ? 
+
 𜎯 panu 𒉺𒉡 pa-nu  a basket, a measure of capacity, earlier, first <> pné 𓁶
 
 

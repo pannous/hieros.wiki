@@ -1,5 +1,7 @@
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] related megaroots  
 
+𒋙 šú ≈ state 𓊨𓀻 #kissat "nation" some abbreviation?  "Šem"  𒀲 𒋙 "Damascus" 𓍘 𓄟 𓊃 𓏘 𓅱 𓈉  
+
 𔕐 #Solium seat ⇔ [[Saal]]e  
 
 ⲥⲏⲟⲩⲧ make to sit, seat  
@@ -7,8 +9,10 @@
 𓃀 𓂓 𓏏 𓁑 ብእሲት    bəʾəsit Braut /  
 𓈞 𓋴 𓏏 𓁑  ብእሲት    bəʾəsit Braut /  
 
- 𒀀𒅆𒁍𒋾 𒌷𒆰𒇷𒅎𒈨
- a-ši-bu-ti
+𒀀𒅆𒁍𒋾 a-ši-bu-ti ass-bottom ( 𒌷𒆰𒇷𒅎𒈨)
+𒀀𒅆𒁍𒋾 a-ši-bu-ti seaᵇt
+𒌑 𒊺𒅆𒁍 u-še-ši-bu seated (𒌋𒍣𒋛𒁍 u-se-si-bu sic ) 
+
 
 𓈞 𓋴 𓀔 | sit |  
 𓈞 𓋴 𓏏 𓀔 | site | orthography in Allen  

@@ -13,7 +13,7 @@
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮  
 
 𒉭 pelû ≈ balls ≈ 𓁹𓁹 ⲃⲁⲗ  
-
+𒅆𒁺	PALIL	ⲃⲁⲗ @ coptic
 
 𒄿𒉡 	eye, job <<  
 

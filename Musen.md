@@ -17,7 +17,9 @@
 
 𓎻 𓅡 𓏱 | soul, BA | ⲯⲩⲭⲏ psycho-moral מוסרי musarí 𒄷 mušen [[musen]]
 
+𒈬𒅆 MU.ŠI midnight µnight µäuge 𓅓𓁹
 
+𓄟 
 Meise = titmouse ⇔ MäuseBussard = buzzard 🐁𓅓 🎜  
 Musizieren = SuMa 𓈙𓅓 MuSa 𓇗 music ⇔ Mythen  
 𒈪 mūšu = night ⇔ 𓅓𓐍 🎜 [bards](Ba) 𓅽 birds  

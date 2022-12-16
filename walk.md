@@ -6,7 +6,7 @@
 𒁺𒁺 laḫ₅ 𒁻 laḫ₄ walk הָלַךְ halákh  
 𒀠𒌨 ʷal-lik7 walk "march"  
 𒀠 𒆷 𒆪 ʷal-la-ku walker "messenger"  
-𒀀𒋃 ʷa-lak walk "advance"  
+𒀀𒋃 ʷa-lak walk "advance"   𒀀𒋃 ᵐa-lak march
 𒀀𒇷𒋻 ʷa-li-kut walked [[march]]  
 𒅋𒇷𒅗 il-li-ka ʷillika "went"  
 𒅋𒌨𒄠𒈠 il-lik-am-ma wailkame walk/come/came

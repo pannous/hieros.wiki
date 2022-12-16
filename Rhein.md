@@ -12,3 +12,4 @@ Urin urine urina οὖρον oûron ⇔ Lithuanian jūra “sea” वार् 
 𓂋 𓈖 [[𓍷]] in Erinnerung bleiben heisst im Fluss bleiben  
 
 𒀀𒇉 A.ENGUR νv.r /nāru/ [[𓈖]] نهر nahr  𐎐𐎅𐎗 nhr ܢܲܗܪܵܐ nahrā ⇔ Mare/[[Rhein]]  ( river watercourse canal)  le חידקל  
+𒀀𒀭𒎌 #zunni 𓇶 snow rayn rain 𓇲 Schauer shower 𓇶  <> Rhein

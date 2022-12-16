@@ -17,10 +17,11 @@
 𑀓 BRAHMI LETTER KA = 4 (quarte)  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
 [[𒄯]] Ḫar Ḫur UR [[𓊖]] 𒄯𒊒  ḫur-ru hole < Kuhle < KUR  
-[[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú  
+[[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú 𒃼 GAR 
 [[𔗜]] ku® 𓏓  
 [[𒆸]] [GUR]⁴(gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
 [[𒄥]] GUR⁴  
+[[𒈖]] GAR 𒃼 𒄫 
 [[𒆳]] KUR 𓊖 𒉽 KUR₂  
 [[𐘥]] KE  
 [[𒄫]] KIR⁴  

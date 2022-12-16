@@ -1,4 +1,10 @@
-[[alphabet-change]]  
+Y < ע < 𓁹 > 𐤏 ʿayin > ʿen  according to https://en.wikipedia.org/wiki/History_of_the_alphabet
+
+𓁹 eyen < Augen ≈ IGI 𒅆
+
+Y < ĞY < ǦY < G 𒅆
+
+[[alphabet-change]]
 
 Y ≠ Υ ≠ Ⲩ ≠ 𐘞 !  
 
@@ -35,9 +41,9 @@ KḪ ⋍ R component
 ЧⲦⲞⲞⲨ vadou® 𐍆𐌹𐌳𐍅𐍉𐍂 fiduor f'our four ⇔ viertel  
 𓆑𓂧𓅱 •ᶜv.d.wʳⁿ Egyptian, probably close to coptic  
 
-
 eve-silon  
 𐘞 𐘠 𔑘 #woman oval eve  
 
-
 𐌙  KHE << ψ ʿpsi Kḫypsilon ע γ  
+
+Y Gabelung 

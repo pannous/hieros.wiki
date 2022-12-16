@@ -1,17 +1,35 @@
+𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥 | seed | < [[shoot]]
+
 Spreu sperma serum սերմ  sɛɾm [sārm](https://en.wiktionary.org/wiki/s%C4%81rm) [[𒆰]] SAMEN! sumero > numero! •NUMUN 𓈖𓈗𓈖 [[min]]  
 Sart זרע Saát [[𓇡]] Saat seed < śäktālye  zišša@Elamite  
 𒆰 KUL ⇔ [[𓇡]] corn [[3]] 𓂋 [[shekel]] 𓎡  
 
 𐀭	SA samen 𐀭 Sesame …
 
-seed ⇔ [[wheat]] 𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári  
+𓅖 𓇋 𓇋 𓅱 𓈗 | semen, seed of man | man-sea™
+𓅓 𓅓 𓈒 𓈒 𓈒 | seed corn of emmer ? | [[emmer]]
+
 semen ⇔ wheat 𒅆𒌋𒌋 ši-man šiman "wheat"  
+seed ⇔ [[wheat]] 
+
+𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári  
+𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | <> seed 𓋴 𓇟 𓂋 𓂧 𓌗 
+
+𓉻 𓂝 𓄿 𓂝 𓂺 | divine seed (sperm) | 
 
 [[fruit]] 𒁖 par 𒉺𒅈 pa-ar "seed" @ Elamite farë, bërthamë @ Albanian @PIE 
+
+𓉐 𓂋 𓏏 𓂺 𓈓 | fruit, seed, (in sense of offspring, posterity) | FRUIT!
+𓉐 𓂋 𓏏 𓏯 𓌾 𓏥 | fruit, seed, (in sense of offspring, posterity) | FRUIT! BRUT / phyto
+𓉐 𓂋 𓏏 𓍁 𓈓 | fruit, seed, (in sense of offspring, prosperity) | SART => SAAT seed 𓂋 S latin reading!
+
 
 𓇑 𓇓 𐤑 ṣad plant sadek 	𐤑 	ṣādē 	hunt/papyrus 	ṣ [sˤ] 		צץ 	ܨ 	ص, ض 	𐩮 	ጸ, ጰ, ፀ 	(Ϻϻ) 	— 	Цц, Чч, Џџ  
 
 𓇑 𓇓 NA 𒆰 NUMUN member “seed” offspring <> [[numbers]]
+
+𒊺 še'um serum [[seed]] ⇔ sperma ≠ spreu  
+𒊺𒄠 še.am Samen 𒊺𒅎 še.im semen
 
 𒍣𒁴 ZI-tì zootì “life” •seed
 𒍣𒊒 	ze-ruᵗ  Sart™ seed(s) бурдук туораах  
@@ -107,3 +125,10 @@ saama (“to receive”) → saak (“yield”) Uralic
 𒊑𒄷𒌅 	progeny, sperm  
 
 ⲙⲁⲛϭⲟ 	 m. place of sowing, planting  ( 𓅓 ≈ ⲙⲁⲛ- locative gerund "where" wo-man-… 𓉧 )
+
+𓋴 𓍿 𓅱 | sower | √seed Saat (Sämann) sähen … ? / zaeræ الزّارع / ⇔ seed
+𓋴 𓂧 𓈖 | carry (child) | seeden 
+
+𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 | grains | quaerior(n) Kern corn / grairiun grairisun grains
+𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 | grains | drithë@Albanian  𓈎 TAR ⋍ QAR 𓏘 <> thresh ерне́ zjernjé σιτηρά sitirá seed
+𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 | grains | <> tāno धाना dhānā

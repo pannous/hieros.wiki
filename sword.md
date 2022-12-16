@@ -23,6 +23,7 @@
 𒆪 •ÇVR ⲥⲏϥⲓ sēfi® <> severe ξίφος xíphos
 𒆪 •ÇV ⲥⲏϥⲉ sēfe ሰይፍ säyf סַיִף sáyif
 
+𒄑𒆪𒎌 KUR.MEŠ [[guerre]]s Kämpfe 
 
 # 𓌜 scimitar <> [[mace]] [[machete]] [[messer]]
 

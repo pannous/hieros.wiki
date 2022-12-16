@@ -1,3 +1,4 @@
+🦷 
 [[[𓄑]] 𜒚 sa sar 𔒂 sú® •çurᵒⁿ ˢ[[horn]]  
 [[𜒣]] z 𜐎 ze 𜐇 vs [[thorn]] dorn dent [[𓏚]] 
 [[𒊿]] zin Zahn 𒊿𒉡 šin-nu šinnu  ስን sən  שִׁנָּא سِنّ sinn  [[tooth]] عَظْم ʿaẓm  

@@ -19,3 +19,5 @@ MA.EGIR [[𒈱]] 길 gil ڕێگە rêge орук oruk < سڑک saṛak [[street]
 𒋢𒇻 	lane, street ⇔ 𒇻 rue  
 
 rodh raster रास्ता rāstā  
+
+𒃼𒊑𒋾 gar-ri-ti Gerade road "straight" street

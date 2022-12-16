@@ -6,6 +6,8 @@ See [[name]]s
 
 󳃶 󳃷 󳃸
 
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | ethnonym Harabian > ال عربية Arabian ع-ب-ر ʿ-B-R "moving around" nomadic ʾaʿrāb Beduin  ʿarav "desert" "steppe"
+
 𓀘 Heros Hieros < [[Gero]]… :  
 𓀀 argaz  > aryaz@Tarifit (man) amdan [[Adam]] afgan  
 𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian [[GER]][[MAN]]  

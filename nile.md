@@ -10,6 +10,7 @@ Other names:
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𔓳𔓷𔕷𔐞 hapat river  (Luwian)
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄷𒁓  Hubur "watercourse" vs Euphrates 
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | ethnonym Harabian > العربية Arabian
 𓎛 𓊪 𓐑 𓇋 𓇋 | (divinity) Hapy (one of the four sons of Horus) | 
 𓎛 𓊪 𓅱 𓐑 𓃒  |  Apis Bull
 

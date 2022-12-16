@@ -1,6 +1,6 @@
 # gunû
 gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:  
-
+	
 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒀼  ⇔ [[šešig]] [[tenu]] [[nutillu]]  
 
 e.g. 𒅆 => 𒅊  

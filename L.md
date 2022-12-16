@@ -1,8 +1,6 @@
 [𓏯](𓏯) not often (foreign?)  
 
-
-
-𒐈 ≠ [[𐎍]] R ≈ L in hear™ 𒊮 ≈ 𒑊𒐈 ≈ Leib 𓄣 ♡  
+𒐈 ≠ [[𐎍]] R ≈ L in hear™ 𒊮 ≈ 𒑊𒐈 ≈ Leib 𓄣 ♡  𒐺 ≈ 𒈜
 
 Other L's  
 

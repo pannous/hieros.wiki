@@ -9,6 +9,10 @@ Coptic: ϭⲁⲗⲁⲩϫ calauč
 Finnish: jalka  
 Estonian: jalg leg <> walk
 
+𒋃 LAG leg legal •legen? 
+𒋃 LAK in walk 𒀀𒋃 ʷal.lak ≈ 𒀠𒌨 ʷal-lik7 𒍽 leg
+
+
 لنگ leng leg limb limp lug@ Kush  
 लङ्ग laṅga “lame" => [[long]] langsam  
 𓂾 laṅga > l'[[angle]] ankle  

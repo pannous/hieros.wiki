@@ -1,4 +1,6 @@
-# strong  
+# strong
+
+𒁺 𒌦 𒉡 ˢdu-un-nuᵍ strong ≈ 𒆗 𒉪 
 
 𓂝 𓂞 𓂦 𓂡 ء ي د	ʾ-y-d !  
 

@@ -17,6 +17,9 @@ see [[Bad-Linguistics]]
 
 𒁍𒋗 	bu-šu ⇔ 𒈲𒉡𒅅  muš-nu-ik  𓅪𓆓𓆑𓆙𓅪  
 
+أشدّ ʾašadd worst
+أشدّ ʾašadd shit
+
 [[𒁁]] BÀD blood  
 [[𒂦]] bàd baut  
 [𓏁](𓏁) bath  

@@ -390,12 +390,14 @@ cuneiform series 𒄰 ⇔ ?
 
 # Missing
 𜏞 "proper" variants missing 𜏠 𜏡 𜏢 𜏣 OK, just uncommon representative of known cluster  
-𜎷 ≈ 𜓚 ≈ 𜐛 ≈ 𜓻𜒲 MU₂ mask masken skin (missing precise glyph!)  
-𜓚 with stroke ≈ 𜐛𜒷 variant missing in font  
-𜒚 ≈ 𔒂 sar = horn (missing precise glyph!)  
+𜓚 with stroke ≈ 𜐛𜒷 variant missing in font 𒈮
 𜓟 ≈ 𜏪 ≈ __ Lamda 𜏔 la'medina  
 𜎑 ≈ 𜎎 missiunprecise?  
 
+# Added
+(not part of unicode, only private in [[font]])
+𜔇 ≈ 𜒚 ≈ 𔒂 sar = horn (missing precise glyph!)  
+𜔆 ≈ 𜓚 ≈ 𜎷 ≈ 𜐛 ≈ 𜓻 / 𜒲  MU₂ mask masken skin # found
 
 # reflecting mirror ( often not represented in font!)
 𜑽 𜑾  
@@ -706,6 +708,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 naós ναός monumen nit (stones)  ≈ 𒃲 in some Proto-Elamite forms  
 
 # M 	𜓚	𜏠	𜎎	𜎷	𜎥	𜏔
+𜓚 MI •might 𒈮 MUG MUQ
 𜓚 MIⁿ MU₂ 𜒷 𒊩 MUN 𓈟 𓈞 inn 𜑌 (feminine)  
 𜓚 with stroke ≈ 𜐛𜒷 variant missing in font  
 𜎷 ≈ 𜓚 ≈ 𜐛 ≈ 𜓻 MU₂ mask masken skin (missing precise glyph!)  

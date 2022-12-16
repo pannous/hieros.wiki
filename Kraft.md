@@ -90,3 +90,6 @@ Kraft > قُوَّات quwwāt قُوَّة [quwwa™ ](https://en.wiktionary.or
 
 𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte,chart,card => s'crit causative [[Kraft]] ?  
 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme [[scrit]] ⇔  
+
+𓇋 𓂋 𓏏   | duty | υποχρέωση ypochréosi <> hypocrate <> Kraft
+𓇋 𓂋 𓏏   | duty | պարտք partkʿ > Pflicht ward <> guard 𓀸 𓐍 𓏏 𓏛 𓏥 

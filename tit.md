@@ -1,6 +1,6 @@
 𓏏𓏏 tits τιτθός titthós teta 𐎘𐎄 ṯid Zitze 𓂒𓂒 ثَدْي ṯady ديد dēd ⇔ 𓃀 𓈖 𓏏 𓏏 𓂒 𓄹 𓏥  
 [𓆴](𓆴) Zeit at [[𒌓]] ... a.d.  
-[[𒃮]] ≠ 𒂃  TUḪ, DU8 (𐎔𒊺 DUDŠE )  
+[[𒃮]] ≠ 𒂃  TUḪ, DU8 (𐎔𒊺 DUDŠE ) tits 𓏏𓏏
 𒋼𒂊𒋫𒀭 te-e-ta-an Titten (vulgar) tits  
 
 𓏏𓏏 Zitze 𓂒𓂒 čižži дзидзи ʒiʒi ծիծ cic цицка cicka ⲕⲓϥⲓ कुच kuca ⲕⲓϥⲓ 𓂒𓂒  

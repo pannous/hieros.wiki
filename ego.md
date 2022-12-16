@@ -2,6 +2,8 @@
 
 𒅇 ù u₃ uk ick ich [[ego]] 𜎌 𜎆 wo we @ Elamite  
 
+𒅀 ya yo I 
+
 𓀁 ᶥⲕᶥ EGO ich [[pronouns]]  
 𓀁 क qui que ki  
 

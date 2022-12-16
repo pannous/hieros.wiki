@@ -1,5 +1,7 @@
 see [con](CON) [and](and) [add](add) creation genesis root and [PIE](PIE) for gene haplogroups.  
 
+𒍢 ZE zoon ≈ [[gene]]  
+
 51	干	3	gan	gān	guard:shield,dry,ganges(bank),root,stem,main  
 352	根	gen1	GENE!	radical (chem.)/root/basis  
 670	源	yuan2	Y1 GENE	root/source/origin  

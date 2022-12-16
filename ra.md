@@ -1,8 +1,8 @@
 [𓇳](𓇳) ray ,rad² 𔗑 ru 𒉆𒊑𒊑 radiance
 [[𓇶]]  
 [[𓁿]] [[𓁹]] iri mira
-𓂋 𓎫  
-𔗆 𔘷 𔗇 𔗛  
+[[𓂋]] 𓎫 𓏓 UR 
+𔗆 𔘷 𔗇 𔗛 󴁳 
 𒊏  
 RA [[𒊏]] ⇔ [[𒆷]] LA  
 [[𒋃]] ra.ṭu [[𒂆]] right, derecia  
