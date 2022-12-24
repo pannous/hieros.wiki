@@ -7,6 +7,10 @@
 𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | shphatᶻ الشفة AR ++ / s'fotze spot ~ spit , spitz , spitze schwatzen
 𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | spit™ ⇔ split slit speien spot  <> l'PA 𓊪
 
+ 𒅕
+𒅤
+𒅻
+
 šapassu 	𒅻 𒋢
 šaptēšu 	𒉺𒅁 𒋼 𒂊 𒋙
 šaptēya 	𒉺𒅁 𒋼 𒅀

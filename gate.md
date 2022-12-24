@@ -2,12 +2,23 @@
 
 gate < guard < [[court]]
 
+𒆍 ká spelled 𒅗𒀀 ka-a кав kav каву kawu капи́я kapíja kapu қақпа qaqpa 門 かど kado
 𒆍 káᵗ gate [[口]] [[𓉪]] [[𓉫]] [[𓊀]] [[guard]]  
 𒆍 káᵗ Kate kot cot cottage хата xata > hut casa > house 𒂍 É hall 
+𒆍 kan4 𒅗𒀭𒉡 ka-an-nu kānu ≈ 𒁀𒀀𒁍 ba-a-bu bābu @ Babylon
+𒆍 ≈ 𒅗𒀭𒉡 ka-ding® gating grind
+𒆍𒌋 ≈ 𒅗𒀭𒄀𒁲𒊑𒄖𒌋 ka-an'gi-di-ri-gu-u Kain?-Gatter(igung?) ≈ ba-ab i-zu-tu bāb … ?
+𒆍×𒆍 𒆎 KA2×KA2 𒅗𒀭𒈫𒈾𒁉𒄀𒇷𒈬𒌋 ka-an'min-na'bi-gi-li-mu-u Kamen 門 … 𒅘𒊑 nak-ri hostile
+
+
+𒆎 KA2×KA2
+𒆍𒃲  KA2 GAL
 
 𒆤 KIT GEᵈ 𒋰𒐈 ≈ 𒂍 ≈ 𒄑𒐈 ≈ 𒋰𒁹𒁹𒁹𒁹 𓉐 por™ vs gare 𒄑𒐈 vs 𒉺𒐈 por™  
+𒊮
+𒆤 KIT ≈ 𒋡𒐈 ≈ 𒄉 ≈ 𒐀𒐈 ≈ 𒀸𒌀𒐈
 
-
+𓊀 𐎘𐎙𐎗 ṯġr > Tür > door
 𓊀 გადის ɡɑdis gates Gat[ter](door) < guard [[2]] [[dual]]  
 𓊀 káᵗ 𒆍 গেট geṭ ဂိတ် git ᠡᠭᠦᠳᠡ egüde geata εξώθυρα exóthyra 𐎘𐎙𐎗 ṯġr reverse
 𓉫   Keller  

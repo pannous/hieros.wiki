@@ -1,7 +1,7 @@
 # gunû
 gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:  
 	
-𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒀼  ⇔ [[šešig]] [[tenu]] [[nutillu]]  
+𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒀼 𒈛 ⇔ [[šešig]] [[tenu]] [[nutillu]]  
 
 e.g. 𒅆 => 𒅊  
 
@@ -26,6 +26,7 @@ Not commonly counted as gunu forms:
 [[𒂡]] [[𒆟]] [[𒁈]]  
 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓  
 [[𒋗]] šu <> 𒁕 𒀉 𒆏 𒂆 𒆷 [[𒍠]]  
+[[𒈛]]
 [[𒂞]] ŠEŠ4 ≈ [[𒋁]]	ŠEŠ2 [[Susa]]  
 
 # gunû ≈ •khumu /khm/ ?
@@ -40,7 +41,7 @@ GUNU like ligature in other systems:
 𔖻 mi => 𔔥 目 [[ma]]- Maschen "scale"  
 
 GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gardiner]] list (needs [[font]])  
-𓐍 󴢑 󴢏 kunu Ϧ khrunu?  
+𓐍 󴢑 󴢏 kunu Ϧ khrunu [[cross]]ing?  
 󴦗 󴦘  
 𓎡 󴢐  
 𓎟 󴛊  
@@ -78,7 +79,7 @@ GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gar
 
 𒑏 𒑐 𒑑 𒑓  
 
-# Semantic significance ?
+# Semantic significance ? [[causative]] ?
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
 𒅆 IGI Auge eye  

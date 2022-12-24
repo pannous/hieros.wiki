@@ -11,6 +11,8 @@
 [[󳈓]] guard ⇔ 𓎼 𓅱 𓃒 gaw "cow" 󳈒 󳈓 󳈔 󳈕 󳈖 [[herd]] < 𓃒  
 [[𒆤]] GEᵈ [[𓊀]] gate < guard < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu 
 
+𒄢𒋾 gul-ti  guarded place ( 𒊬 𒌅 sar-tu )
+
 
 𜑳𜎅 kut guard  
 𜑳𜎅𜑔 I guarded  

@@ -18,6 +18,7 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ [[faire]] ⲁⲣⲓ > ver… [[re]]-… [[ⲉⲣ]]- er-… ⲟⲩ-   ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
 ⲟⲩⲣⲟ: king ⇨ ⲉⲣⲟⲩⲣⲟ   be king, reign ⇔ ⲓⲣⲓ ⲛⲟⲩⲣⲟ    make king  
 
+See [[gunu]] ?
 
 In Coptic interestingly a harder form [[ϯ]] ƒt fait… is used  
 ⲕⲉⲛⲓ fat => ϯⲕⲉⲛⲓ  make fat 𓈎 𓈖 𓄃  

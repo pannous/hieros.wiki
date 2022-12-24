@@ -1,5 +1,7 @@
 # good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏
 
+𓋴 𓇋 𓎛 𓃶  noble, good ≈ [[goat]] 贵族 guìzú “noble”
+
 𒆯 KU7 / KUD good  
 𒄞 GUD 𒋭 good #LAL  
 𒋫 TA  𒋭 [[top]]  
@@ -31,6 +33,7 @@
 
 𒅆𒂟 sig₅, sag₁₀ “to be good” 𒅆 𒂟 ⇔  
 𓋴 𓐍 𓅱 𓂧 𓏛 𓏥 | enrich  
+𓋴 𓇋 𓎛 𓃶  noble <> sir super ?
 
 𒂊𒋼𒊒 	ᵍe-ṭe-ru ge[[tear]] ⇔ Güter  
 𒂊𒋼𒊒 	save, to take away  

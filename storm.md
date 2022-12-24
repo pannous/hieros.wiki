@@ -1,3 +1,6 @@
+𒊓 𒀀𒊑 sa-a-ri sāriᵐ "storm wind" = 𒆤 LIL =
+𒍢𒆠𒆪 zi-qi-qu® 𓈎 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  
+
 𓈎 𓂋 [[𓊡]]||storm, storm-cloud|coort@LAT!!  cort>cloud ++ 𐍃𐌺𐌿𐍂𐌰 skuram > Sturm  
 𓈎 𓂋 𓂋 𓊡||storm, storm-cloud|coort@LAT!! ქარი (kari) +++  कोहरा kohrād > cloud Grotten-Wetter:  
 𓈎 𓂋 𓂋 𓊡||storm, storm-cloud|coort@LAT!! ++  

@@ -10,6 +10,9 @@
 𔕇 𔕈 𔕆 𐘾 𐀏 KA 𐊨 Q  
 
 
+𒀾 [[gunu]] 𓐍 󴢑 󴢏 kunu Ϧ khrunu crossing?  
+
+
 𐠀 #A astra 𒀭 #an stern < 𐘥 #KEʳⁿ 𐘥 KEʳˢ cross  
 
 [[𒆜]] כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  

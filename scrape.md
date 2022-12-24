@@ -13,6 +13,8 @@ scrape ⇔ [[𓆣]] scarab [[shape]] [[create]]
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | ξύω !  
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | raspar raspeln [[permuted]]  
 
+ŠAR 𒊬 šakar šahar •SCAR : [[scribe]]s! < graph γράφ < [[carve]] [[scrape]] सब्ज़ sabz IE *sker- ‘cut’  
+
 𒂵𒊏𒁍 	ga-ra-bu gerb@Irish “scab”  
 𒂵𒊏𒁍 	scab, mange (Wundschorf) > graph  κρούστα Kruste hrúður גלד grut grate > geled  
 𒂵𒊏𒁍 	gearb korp skrubb √scrap [[scrape]]  
