@@ -8,6 +8,9 @@
 [[𓏇]] 𒋀 𒁍 	šiz-buʳ  “milk” @ [[tit]]/breast  
 
 𒋀𒁍 šiᶻbur > 𓊃 𓄡 𓂋 𓂒 schir ϩⲱⲣ 𒁍 SÍR  
+𒋀𒁍 	šiz-bu = 
+
+𒂵 GA ga-a 𒂷𒀀 galac "milk"
 
 𓏠 𓈖 𓂧 𓂒 | breast | Mammal Mmntit ⇔ Ammen  
 𓏠 𓈖 𓂧 𓂒 | breast | ňadra@CES [nurture](nature)  

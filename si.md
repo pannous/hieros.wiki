@@ -2,10 +2,11 @@
 𒋛 SI | sign | meaning  
 --|------|---------  
 ši  | [[𒅆]] | shi
+ṣi  | [[𒍣]] | ZI swell, issue, usher
 SI	|	[[𒋛]]  | σ sigma  
 SI11	|	[[𒋝]]  | σ sigma  
 SIG	|	[[𒋝]]  | σ sigma  
-SI2	|	[[𒍣]]  | •10  
+SI2	|	[[𒍣]]  | SÍ •10  
 SI19	|	[[𒆉]]  | KA×UD ENMEN SI ⇔ Mond Sichel?  
 SI23	|	[[𒄢]]  | 1. sick 2. smite, smith… GUL/kúl 1. ghoul = galle = bad  2. carve  
 SIG2	|	[[𒋠]] | silk/Zeug/Scher : hair, wool  

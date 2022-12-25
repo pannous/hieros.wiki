@@ -197,3 +197,7 @@ V8	𓍵	ocean	Oshn	cord downward
 ```  
 
 hinder hinter under nieder नीचे nīce 2<3 not-terre  
+
+𒂊𒁲𒉡 e-di-nu edinu "bend down" 
+𒌋𒂵 utāḫ 𒌑𒋫𒄴 u-ta-ah "bend down"  
+𒊭𒀀𒁍𒌝 ša-a-bu-um šābūm "bend down"  se baisser, sich bücken

@@ -166,3 +166,6 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 𒆧𒆳𒅕𒋛𒋾    kiš-kar er-se-ti | whole 𓎟 earth  
 𒆧𒆳𒅕𒋛𒋾    kiš-šat ⇔ 世界 sṳ-kie  
 𒆧𒆳𒅕𒋛𒋾    kiš-mat kišmat ⲕⲟⲥⲙⲟⲥ κόσμος cosmos [[𒆳]]  
+
+
+𒌋𒂵 zahān 𓊃 ≈  𒌑𒋫𒄴 u-ta-ah utu 𒌓 ≈ 𒊓𒈬𒌋 sa-mu-u ˢHimmel sky heavens
