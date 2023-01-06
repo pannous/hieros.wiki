@@ -136,3 +136,5 @@ Hesperides = Nymphs = Atlantides
 伯 bó boss <> ᵇhuáng 皇 ≈ fēng 蜂 [𓆤](𓆤) 𓆥 king / queen bees 
 
 皖 wǎn    bright; bright star •[[Venus]] Anhui
+
+𒀭𒁀𒌑 •ᵈba-u₂ Bau (healing and fertility goddess, daughter of Anu, wife of Ning̃irsuk)

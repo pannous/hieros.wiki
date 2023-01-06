@@ -18,6 +18,8 @@ caper capra •gabros •kaɸrāxs •hafraz •kápros κάπρος •kápras 
 [[𒇻]] ಕುರಿ kuri கொறி koṟi గొఱ్ఱె goṛṛe خَرُوف ḵarūf > Schaf כֶּבֶשׂ Turkic *sarïk ոչխար očʿxar һарыҡ сурӑх surăh كَبْش kabš  
 [[𒇻]] 𒋡𒊑;𒋡𒊑𒊑	kari; qa-ri; qa-ri-ri	"lamb" < [[capre]]  
 
+𒄩 ku-ú carp 𒄩 ḪA® 
+𒄩 ku-ú-a 𒄩 ḪA [[qua]] [[que]] the precative particle 𒀀𒀀 aᶢᵘa 𒅗𒅗 𒋛𒂵 KA.KA si-ga 𒇻𒌑 lu-ú lui
 
 𓈋 gap ġeap ġeap [[ge]]opening ⇔ capri/corn > gavrⁿ > [[horn]] 𓈋 ⇔  
 𓇬 𓈋 𓏌 | goats | goayr gavr caprã chèvre Schaf 𓈉 ⇔ 𓈋 gorge > каир kajir քաղ kʿał  
@@ -26,4 +28,6 @@ caper capra •gabros •kaɸrāxs •hafraz •kápros κάπρος •kápras 
 𒃮𒊏 KAB.RA gab2-ra #kaparru  
 𒃮𒁇 KAB.BAR gab2-bar #kaparru  
 𒉺𒁣 gabar kapar #kaparru Keeper guard  
+
+
 

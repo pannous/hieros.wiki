@@ -345,3 +345,9 @@ Manes : Manicheans [[Menes]] [voynych](http://lcweb2.loc.gov/service/gdc/scd0001
 𓋴 𓆼 𓀁 | remembrance, memory, mention, memorial | זָכַר zakhár secure ⇔ ז־כ־ר z-k-r Zir sir men:man!  
 
 三菱 Mitsubishi "three rhombi"  
+
+ 
+𒌦 UN people #nišu :
+𒉌𒋗  ᵍni-šu genesis
+𒉌𒋗  ᵐni-šu Menschen 𓄟
+𒉌𒋗  humanity, people <> human

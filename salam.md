@@ -2,6 +2,7 @@
 𓎼 𓂋 𓀁 | silence | Grimm & خرس ḵiris Gram & Groll / ϱro➙ Ruh! ⇔ DE/SEM++ / qarar @ SEM! ← /  
 𒁲 ☮ 𒊩 SAL [[salam]] < Garam 𓎼 𓂋 𓀁  
 𒁲 Salam 𒊓𒇷𒈬 	sa-li-mu salam peace  
+𒁲 salam 𒋛𒅆 si-lim 𒂄 𒈬 šul-mu "sau-wohl" well-being
 [[𒁲]] SILIMᵇ (peace, health, healing) 𓋴 𓈖 𓃀 𓏜  (𓈖 𓃀 limb) safe  
 [[𒁲]] SILIM PIE *solh₂- “whole”  salvus “safe”  
 [[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜 ¬[[guerre]] secuream?  > salamt >  صَمْت ṣamt sanft 沉默 chénmò  

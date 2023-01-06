@@ -12,6 +12,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓂧]] 𓏇 𓇋 𓏜 | be joined (to) |  δymi > Sym, chymi > cym, com  ⇔ 𓎛𓈖𓂝 ᴴand  
 [[𓆎]] 𓅓 𓏜 कमाल kamāl کمال kamâl كَامِل kāmil complete 完璧 kampeki
 [[𓆎]] 𓅓 •compute (total up, amount to) ⇔ 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count², quantity > ƙidaya @ Hausa
+[[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !
 [[𓏶]] comar [[𓇬]] schön/SAN ⇔ 𓋹 𓇬
 [[𓊌]] سنگ sang, “stone” ծանր żanɾ  > caminar
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ⋍ QAR 𓏘) !  
@@ -130,6 +131,7 @@ zai4 再  Zai#2 second    again/once more/re-/second/another  RE: 冉 rǎn
 => dao, to …  
 
 # TONG / TAM > con / com
+[[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !
 𒍑𒌓𒍝 uš-tam-za "gather" ∑𓊃 
 
 

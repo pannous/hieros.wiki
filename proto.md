@@ -25,6 +25,10 @@ Excessive prefix in myriad similar forms and meanings:
 𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > fret > food
 𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]] verb!
 
+# πroot
+𒌑 ʳúᵈ root / reed 𒊑𒐊𒌅 ri-i-tú rītu "pasture" etc <> π[[raš]]
+𒌑 ʳúᵈ արոտ arot "pasture" < prat prado [[proto]] prairie <>  βοτάνη botánē νομός nomós "pasture" !!
+
 
 [[𒁇]][[𒈬]]  ⋍ 𓉐 𓂋 𓏏 𓇳 ( Mišil Šatti, [first](proto) [[season]] ⇔ [[proto]] )  
 

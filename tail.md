@@ -5,7 +5,7 @@
 2. 𓋴 𓂧 𓄢  
 3. 𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓏥 , 𓐍 𓃀 𓊃 𓏏 𓄢  
 
-
+𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος krokódeilos
 
 𓋴 𓂧 𓄢 | tail | stert/Sterz/ǧərat=ጅራት > tail ذَيْل ḏayl  +++  
 𓋴 𓂧 𓄢 | tail | Schwanz שוואַנץ shvants Sterz/ǧəratj ⋍ 𐰴𐰆𐰑𐰺𐰆𐰸 qudruq ҡойроҡ qoyroq𐰑 рач rač̣̄  @rat ++++  

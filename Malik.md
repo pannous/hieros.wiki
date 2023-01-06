@@ -8,9 +8,9 @@
 
 𒂷𒆠 GÁ~KI ≈ king
 
-malik “king”  
+malik “Lord” mālik मालिक <> Persian مالک mâlek <> Arabic مَالِك mālik “king”
 
-mālik मालिक  
+𒁲 ≈ 𒑱𒐺𒁹 sa-a  𒅖𒆪	mil-ku counsel 
 
 
 [[𒌋𒌋]] MAN menar = manage [[𓏠]] ⲙⲁⲗⲗⲟⲛ

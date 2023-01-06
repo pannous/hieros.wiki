@@ -3,7 +3,8 @@
 [[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])  
 囗 kou kʲap@Luri Klappe
 
-𒉿𒄿𒋙𒉡 pi-i-šú-nu Phressen "their mouths"  ( plural pronoun )
+𒉿𒄿 PIᴿIˢ ƥresse "mouth" Fresse (lost plural) π 𓂋
+𒉿𒄿𒋙𒉡 pi-i šú-nu Phressen "their mouths"  ( plural pronoun )
 
 
 # [[π]]rund ⇔ front

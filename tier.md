@@ -20,7 +20,7 @@
 
 𓈖 𓏏 𓂋 𓏯 𓅭 nvul[[tier]] 1. נשר nesher 2. [[vulture]] [[𓅐]]  
 
-
+𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος krokódeilos
 
 [[tear]] out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
 

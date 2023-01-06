@@ -4,6 +4,10 @@ PAD 𒉻 paṭ phyto plant
 
 𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota  
 
+𒌑 úᵈ 2. wood 𓆱 𓏏 𓏤  
+𒌑 úᵈ 3. weed 𓃀 𓏏 𓆰 / 𓆰 𓏏 𓏥 < phyto 𒇥  
+𒌑 úᵈ 6. Weiden βοτάνη "pastures"
+
 𒋾 /bih/ vita < biota > [[bu]] TI 𒋾   (𒂗𒋾𒅋     Ebih-Il e-bih-il EN-TI-IL)  
 
 𒇥 bu4 phyto botany 𒌑𒀀𒇥𒋙 “plant”  

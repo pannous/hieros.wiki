@@ -171,3 +171,4 @@ for R Hypothisis see -[[er]] -ier verb suffix
 
 𒂈 ŠUDUN ≈ 𒋗𒁕 DAᵘᵐ ζυγόν zugón Zügeln  
 
+xxx

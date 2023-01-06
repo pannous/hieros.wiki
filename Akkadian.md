@@ -200,7 +200,7 @@ DAB|| 𒁳| step/tip-toe| ⇔dar:grasp??
 DU||𒁺|go :(| podu?  alāku:a'leg +-+  
 TAB||𒁾|tablet |ţuppu ⇔ topic  
 EK/IG||𒂊|barley|?  
-Edin||𒂔|Eden:steppe  
+Edin|| 𒂔 |Eden:steppe  
 En(si)||𒂗|ensi:man/sir?|-- hin.sit?  
 ERIM||𒂟|yoke| Riemen++ (strap)  
 ÉRIN||𒂟|troops| ṣābu  ??  
@@ -317,3 +317,24 @@ ii 13 to kill (and) rob (them) and to take away Egypt (from them).
 ii 14 𒅋𒇷𒅗 𒂔𒍑𒋙𒌦  
 ii 14 il-li-ka EDIN-uš-šú-un  
 ii 14 (walk against => ii 11 )   
+
+𒌑𒊓𒆠𒅕 ú-sa-ki-ir √suck drink (3ppl)
+
+ 
+𒅖 šu+uš 𒅖𒋗 iš+šu išu 𒂊𒉿𒀸 e-pi-rum  "dust"
+𒅖 IŠ 𒅖𒋗 iš+šu išu 𒈾𒀸𒉼𒌈 na-áš-pan-tum nášpantum "overthrow" ?
+
+
+𒁲 ≈ 𒑱𒐺𒁹 ≈ 𒑱𒋗 ≈ 𒆠  in CHICAGO SYLLABARY 
+
+𒁲 ≈ 𒑱𒐺𒁹 sa-a   𒅖𒆪 	mil-ku counsel <> malik
+𒁲 ≈ 𒑱𒐺𒁹 si-i   𒊭𒈾𒉡 	ša-na-nu "equal" ≠ 𒄢 si
+𒁲 ≈ 𒑱𒐺𒁹 di-e   dice "speak" 𒅗 KA talk 
+𒁲 ≈ 𒑱𒐺𒁹 di-i   di-i-nu dean judgment
+𒁲 ≈ 𒑱𒐺𒁹 si-lim salam 𒂄𒈬 šul-mu "sau-wohl" well-being
+≈
+𒆠 ≈ 𒑱𒋗 ki-i 𒆠𒆪𒌋 ki-ku-u 𒅕𒍣𒌈 ir-ṣi-tum "earth"
+𒆠 ≈ 𒑱𒋗 ku-ú 𒆪𒌑   -''-   ≈
+𒆠 ≈ 𒑱𒋗 gu-u 𒄖𒌋  𒈠𒀀𒌈 ma-a-tum "land" 𒄖 GA
+𒆠 ≈ 𒑱𒋗 gi-e 𒄀𒂊 "hearth fire" 𒆠𒉡𒉡 	ki-nu-nu kiln Kamin! 𓂝 𓐍 𓊮
+𒆠 ≈ 𒑱𒋗 ga-gar 𒂵𒃻 "ground" 𒆕𒋡𒊒 qaq-qa-ru "ground"
