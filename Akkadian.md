@@ -338,3 +338,5 @@ ii 14 (walk against => ii 11 )
 𒆠 ≈ 𒑱𒋗 gu-u 𒄖𒌋  𒈠𒀀𒌈 ma-a-tum "land" 𒄖 GA
 𒆠 ≈ 𒑱𒋗 gi-e 𒄀𒂊 "hearth fire" 𒆠𒉡𒉡 	ki-nu-nu kiln Kamin! 𓂝 𓐍 𓊮
 𒆠 ≈ 𒑱𒋗 ga-gar 𒂵𒃻 "ground" 𒆕𒋡𒊒 qaq-qa-ru "ground"
+
+𒅁 𒊒𒍪 ip-ru-zu a'broke

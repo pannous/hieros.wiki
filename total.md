@@ -1,5 +1,7 @@
 [[𓏏]] [[𓏏]] [[𓏝]] total  
 
+𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali
+
 𔖞 TALA/TAL total  
 𔖞 kall ka-ru @ LINEAR-A ⇔  
 𔖝 all #OMNIS  ⇔  
