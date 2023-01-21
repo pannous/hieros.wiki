@@ -2,7 +2,14 @@
 
 [𓋹](𓋹)𐀼𐦞☥♀早单單
 
-𓋹𓈖𓐍 naᵞpištú 𒈾𒄫𒌓 na𓇑vista  [[peculiar]]
+𓋹𓈖𓐍 naᵞpištú 𒈾𒄫𒌓 na𓇑vista  [[peculiar]] נֶפֶשׁ néfesh en-psyche na¬fish 🐟 🐠 🐡 𒍖
+
+𓈖 𓆑 𓏏 𓊡 𓏲 | breath, wind | נפש  𒆒 napāšum “to breathe” 𒍣 napištum “life” نَفْس nafs soul ነፍስ näfs נָשַׁם nashám 𓋹  
+
+𒈾𒄫𒋾 that which lives [[𒋾]]
+
+𒋝𒆳𒈾𒄫𒋾 	šik-nat na-piš-ti
+𒋝𒆳𒈾𒄫𒋾 	living things
 
 𒍣𒁴 ZI-tì zootì “life” / [[seed]]
 

@@ -34,3 +34,5 @@ mu-šá-re-e an-né-e šaṭ-ru
 em.screive année šaṭru
 recorded on this inscribed object
 
+
+𒂟 ZÁLAG ≈ zirati "forces" zabi •zʳabi™ •serbi serfs conscripts ERIN.mes armies ≈ 𒁕 ≈ 𒀸𒐺𒈫 

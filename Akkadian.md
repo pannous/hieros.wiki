@@ -340,3 +340,19 @@ ii 14 (walk against => ii 11 )
 𒆠 ≈ 𒑱𒋗 ga-gar 𒂵𒃻 "ground" 𒆕𒋡𒊒 qaq-qa-ru "ground"
 
 𒅁 𒊒𒍪 ip-ru-zu a'broke
+
+𒌑𒊕 u-ris earnest(ly) •erect ≈ right
+
+𒄩𒀭𒁹 ha-an-diš glad, joyful, joyfully
+
+𒌋𒊓𒊍𒆠𒈾 u-sa-as-ki-na cause to move (feet 𒊺𒉺 še-pa sepi  )
+
+𒀊 𒆪𒉡 is-ku-nu accomplish
+
+
+𒄑𒆤𒎌 KID.mes <> 𓊡 sail cloth
+𒄑𒆤𒎌 cutter Kutter < chvoter < chipot® ?
+𒄑𒆤𒎌 catamaran (Tamil கட்டு kaṭṭu tie” மரம் maram “tree, wood” 木 mù®)
+
+𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper 'the lupi' sea-wolf <> 𓊡 sail cloth
+𒂊𒈜𒁍 	boat, ship @Aleppo?  

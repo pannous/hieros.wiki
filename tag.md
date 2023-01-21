@@ -6,6 +6,8 @@ tag < [[track]]
 
 [[𒋰]] double tag together  
 
+𒋾 TIᵍʳ taxon τάξις táxis "order" <> 𓐮 τόξον tóxon “bow” vs arrow
+
 [[𒋳]] 𓏏𓉔𓂾	touch,attack  
 
 𓋲 [[Tuch]] textile 𓋲 󴙡 󴙢  

@@ -18,7 +18,7 @@ ZADIM	|	[[𒈯]]
 ZAḪ	|	[[𒉈]]  
 ZAḪ3	|	[[𒀄]]  
 ZAL	|	[[𒉌]]  
-ZALAG2	|	[[𒂟]]  
+ZALAG2	|	[[𒂟]] zirati 
 ZAMX	|	[[𒍡]]  
 ZAMUG	|	[[𒁾]]  
 ZAR	|	[[𒇡]]  

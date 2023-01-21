@@ -1,5 +1,7 @@
 # chaos
 
+𒅖 kuš₇ chaos “devastation”
+
 Dual of [[Maat]]  
 
 𓁣 | (divinity) Seth (god) | ⇔ Chaos  

@@ -10,6 +10,7 @@
 
 [[𓄜]] ⇔ 𓐍 𓃀 𓄢 Kerbe  
 
+𒆕 kali [[all]] 𓎟
 𒉌 ZAL  NA/LI •nail •Nagel •Nagezahn ⇔ [[negro]] [[𒉌]][[𒆳]] !  
 
 [[𓂎]] χεῖλος kheîlos ceiling Keil (kerb)  

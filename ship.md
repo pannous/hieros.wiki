@@ -1,6 +1,15 @@
 [𓊝](𓊝) [[𓊞]] [𓊛](𓊛) [𓊜](𓊜) [𓊠](𓊠) [[𓏝]]? [[𓊡]][𓅱](𓅱)  
 SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at  
 
+𓂧 𓊪 𓏏 𓊛 chipot > ship, pott, boat <> depot @ 𓎡 𓆑 𓏏 > Crete
+
+𒄑𒆤𒎌 KID.mes <> 𓊡 sail cloth
+𒄑𒆤𒎌 cutter Kutter < chvoter < chipot® ?
+𒄑𒆤𒎌 catamaran (Tamil கட்டு kaṭṭu tie” மரம் maram “tree, wood” 木 mù®)
+
+𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper 'the lupi' sea-wolf <> 𓊡 sail cloth
+𒂊𒈜𒁍 	boat, ship @Aleppo?  
+
 𓊠 ≈ 𓈙 𜒀 sh + p ≈ ship  
 
 𓈙 𓊃 𓊪 𓊏 | carry, wear (dress!!) | ship φορέ 𓊪 𓊏 four 4  
@@ -13,13 +22,15 @@ SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at
 
 𓐠 𓏤 𓃀 𓏲 𓇋 𓇋 𓏴 𓀜 | shipbuilder | Schiffbauer  
 
-𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper?  
-𒂊𒈜𒁍 	boat, ship @Aleppo?  
 
-𓊪 𓈖 𓏏 | (seagoing) ship | phønit / ⇔ سفينة sphynea ⇔ shipphoineat ! [[phoenix]]  
+𓊪 𓈖 𓏏 | (seagoing) ship | phønit / ⇔ سفينة sphynea ⇔ shipphoineat ! [[phoenix]] > bound [[boat]]  
 
-[[𒈠]] MA® [[𓈗]] marine =>  
+# marine
+[[𒈣]] má® ship 𒄑𒆤𒎌 => 𒆤 ≈ 𒋰𒐈 ≈ 𐎶 Ma @ Persian
+[[𒈠]] MA® [[𓈗]] 
 𒄑𒈠 ship 𓏮 𓏮 𓏮 𓏮 𓌵 𓊠 𓊝  
+
+
 
 𓏠 𓈖 𓇋 𓐪 𓏝||moor (ship)  
 𓏠 𓈖 𓇋 𓐪 𓊛||moor (ship), marry (to)  
@@ -34,3 +45,8 @@ SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at
 𒉌𒈨𒌅 	a vessel  
 
 𒊸 SHAB6 ≈ [[𓎟]] basket 𒉺𒅁𒁍 sabu gisappu masabbu ⇔ ship ?  
+
+connecting two forms:
+𒄑𒆤𒎌 elappi® 𒆤 ≈ 𒋰𒐈 ≈ 𒐺𒁹𒋰 ≈ 𒈜 in 𒂊𒈜𒁍 Schlepper "ship"
+
+𓈐 road [𓍯](𓍯)𓏏[𓈐](𓈐)  رَافِد rāfid 𓈐 #ardi "tributaries" 3-[[path]]s rapids > raft

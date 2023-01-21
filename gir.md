@@ -1,6 +1,8 @@
 [𓂻](𓂻)  
 [[𓃱]]  
 
+𒄊 GIR3, | ĝiri3 (giri3) [10822x] = foot; path; via, by means of, under the authority 𓌨 𓂋  
+
 𓂻 𓏮 𒄊 𒅀 GÌR.II "feet"  
 
 𒄀𒊒 	ge-ru [[guerre]] 	attack, to be hostile to  

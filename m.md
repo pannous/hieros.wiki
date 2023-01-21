@@ -9,8 +9,8 @@
 [[𒈱]] 𒋞 MURGU ⇔ मार्ग mārga (road) [march] δρόμος drómos ⇔ Meer?  
 [[𓈗]] ⲙⲱⲟⲩ ⲙⲱⲩ 𓈖  
 𐤌 	Mem 	mēm 	water 	m [m] 	𓈖 	מם 	ܡ 	ﻡ 	𐩣 	መ 	Μμ 	Mm 	Мм 𐎎𐎍 meri@Ugarit  
-
 𒈨  
+𐎶
 
 MA  |   S    | Meaning  
 -   |   - |    -  
