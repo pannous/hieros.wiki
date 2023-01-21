@@ -20,9 +20,9 @@ There is a very limited set of ligatures,
 only a few abstract signs are heavily altered, indicating a very limited set of abstract phonemes among:  
 About 100 clear clusters ± some more or less identifications! => syllabary ?  
 
-# Gunu  
+# Gunu
 
-# internal [[gunu]] as in [[Proto-Sumerian]]  
+# internal [[gunu]] as in [[Proto-Sumerian]]
 𜥉 𜥒  
 𜟔 𜟚  
 𜟙 𜟡  
@@ -37,13 +37,13 @@ About 100 clear clusters ± some more or less identifications! => syllabary ?
 𜛍 𜛗 see external gunu  
 𜫭 ≈ 𜬜 ≈ 𜬬 ? itself ligature modifier(s)  
 
-# Ligatures  
+# Ligatures
 
 Most ligatures seem to SUPPORT the signs instead of deriving variants!!  
 
 The only rare ligatures seem to be:  
 
-# external [[gunu]]  
+# external [[gunu]]
 𜛍 𜛗  
 𜖮 𜗕 𜗖 ⇔ 𜗋  
 𜞈 ≈ 𔖻 ≈ 𜎂•𜎂 ≈ 𜑾𜑽  in   𜤼 𜤯 𜤱  
@@ -61,7 +61,7 @@ The only rare ligatures seem to be:
 𜢿 𜣂 pfote ?  rare gammafication  𜪣 𜪦 𓋴 Γ !?  
 𜣧 𜤄  -''- ?  
 
-# leave and dots  
+# leave and dots
 𜢧 𜢫 𓈘 𓈐  
 𜢪 𜢮 𜎋 𜎌  
 𜢳 𜢹 𜎋 𜎌  
@@ -80,12 +80,12 @@ The only rare ligatures seem to be:
 𜘹 𜘻  
 
 
-# Examples of the well recognizable 𜎂•𜎂 nau 𜎂𜎂•𜎂𜎂 meander ligatures:  
+# Examples of the well recognizable 𜎂•𜎂 nau 𜎂𜎂•𜎂𜎂 meander ligatures:
 𜪜  •boat / kahn   𓊪/口  
 𜪜  •path / course 𓊪/口  
 𜝁  •nau 𐊵 N @ Carian 𓈖  
 𜝁  river fork, mouth, delta?  
-𜞶  white and blue nile?  
+𜞶  white and blue Nile?  
 𜤼 ≈ 𜎂𜎂𓌹𜎂𜎂 𓈗 mar •Marine given the water connection, mr+n  
 𜤼 ≈ 𜎂𜎂𓌹𜎂𜎂 Apin ≈ 𓎛 𓃀 𓃀 𓈅 𓈗 h₂ep-  ( 𒀳 )  
 𜣕  •boat (bow@water) / 𓎡 kahn / 𜣎 d… r… 𜣑 z… ? could be anything ;)  
@@ -95,7 +95,7 @@ The only rare ligatures seem to be:
 𜱤  
 𜗞 𜗚  
 
-# 𓈖 nam ⇔ numbers 𒉆 !?  
+# 𓈖 nam ⇔ numbers 𒉆 !?
 𜎂•𜎂 nau  𜎂𜎂•𜎂𜎂 meander, because 8 : 𓋴 𓏠 𓈖 samana 𜎒•𜎎 !?!  
 𜡼 𜡽 𜡾  
 𜢥 𜢦  
@@ -116,7 +116,7 @@ The only rare ligatures seem to be:
 𜰦 kar pops up occasionally but may be a concrete ligature  
 𜰦 𜗃 𜮠 𜮢 𜮧 𜰫 ≈ 𜰽 𜗃 •car •course 𜮠 𜮢 carpe grab kaʳ 𓂓 𜮧 ? vs 𜮥  
 
-# many different ligatures  
+# many different ligatures
 𜯱 𜯲 𜯶 𜰎 𜰖 𜰛 𜰟  
 𜝣 𜯰 𜤻 𜯱 𜜢 𜯶 𜜷 𜯶  
 
@@ -133,7 +133,7 @@ The only rare ligatures seem to be:
 𜫭 ≈ 𜫫 difference unlikely  
 𜪕 𜪇 𜪜 𓊪  
 
-# inside outwards :  
+# inside outwards :
 𜰴 outwards 𜯫 𜯬 𜯭 𜯮 𜯯 𜒩 Ezen  
 𜰴 outwards 𜱒 ⇔ court > 𜱋 hut  
 𜜷 𜱠 𜱔  
@@ -181,7 +181,7 @@ Animals:
 𜚏 easter egg ;)  
 𜜓 bee reminiscent of 𔓀 wá/wí bien  
 
-# plants  
+# plants
 
 𜞣 grains 𓂋 𓇠 𓌽 𓌾 𓌿 𓍀  
 
@@ -195,7 +195,7 @@ Animals:
 𜟹 𜟺 𜟻 𜟼 𜟽 𜟾  ≈ 𓆷 𓇐 𓇏 𓊽𓊽𓊽 #swamp …  
 
 
-# Abstract signs  
+# Abstract signs
 𜪣 𜪦 𓋴 Γ !?  
 𜎂 𜎂 నది nadi river explains nier/nadi = four vs ni = 2  
 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 പുഴ /puɻa/ ആറ് arɨ̆ hoḷe river <<<  
@@ -203,9 +203,9 @@ Animals:
 𜯜 𜯝 𜯞 𜯟 𜯠 𜯡 𜯢 𜯣 ⇔ 𜐳 ?  
 𜘭 𜘮 𜘯 𜘰 𜎇 !?  
 
-# Other:  
+# Other:
 
-# numbers  
+# numbers
 We don't have number tablets yet, so higher numbers could be any base  
 𓎆 𜠹 𜠺 𜠻 𜠼  egyptian tens? ( decimals also Elamite )  
 𜡂 𜡃 𜡄 𜡅 𜡆 𜡍 𜡎 𜡏 𜡐 𜡑 𜡒 𜡓 𜡔 …  
@@ -230,7 +230,7 @@ We don't have number tablets yet, so higher numbers could be any base
 𜣎 "bow" ?  
 𜣻 horn clearly  
 
-# strange series  
+# strange series
 𜣖 𜣘 𜣢 𜣧 𜣨 𜣩 𜣲 𜣻 could be at least 5 different clusters  
 𜥉 𜥗 𜥞 𜥟 𜥠 𜥢 𜥸 𜥼 𜥉 strange boomerang continuum  
 𜨆 𜨌 𜨍 𜨎 𜨠 𜨟 𜨥 𜨭 𜨓 𜨑 𜨐 𜨖 𜨌 𜨠 𜨘 𜨙  strange continuum  
@@ -249,7 +249,7 @@ We don't have number tablets yet, so higher numbers could be any base
 
 𜕇 𜮷 𜮽 𜮺 𜮻 𜮼 𜕌 𜕙 𜕐 𜕝 𜐧 𜖮 𜖁 𜕺 𐀪 <<< atomized  
 
-# MAN  
+# MAN
 𜖮  
 𜖰 male 𜗌 female ? 𓏠 feminine ? 𜑊 𜑎 [[nu]] 𒉡 女 𒊩 牛 niú  
 𜗕 𜗖 𜗗 men / mun 𒊩 ? minions minors ?  
@@ -259,7 +259,7 @@ We don't have number tablets yet, so higher numbers could be any base
 𜗙  ⇔ 𓀘 𓀙 𓀚 𓀛 𓀜 𓀝 𓀗  
 representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 𜝇 : 𜝢 𜝣 𜝐 𜝗 𜝛 𜝟 𜝯 𜝬 𜝴 𜝮 𜝸 𜞝 𜞢  
 
-# Blocks  
+# Blocks
 𜕀 𜕁 𜕂 𜕃 𜕄 𜕅 𜕆 𜕇 𜕈 𜕉 𜕊 𜕋 𜕌 𜕍 𜕎 𜕏 𜕐 𜕑 𜕒 𜕓 𜕔 𜕕 𜕖 𜕗 𜕘 𜕙 𜕚 𜕛 𜕜 𜕝  
 𜕞 𜕟 𜕠 𜕡 𜕢 𜕣 𜕤 𜕥 𜕦 𜕧 𜕨 𜕩 𜕪 𜕫 𜕬 𜕭 𜕮 𜕯 𜕰 𜕱 𜕲 𜕳 𜕴 𜕵 𜕶 𜕷 𜕸   𜕹  
 𜕺 𜕻 𜕼 𜕽 𜕾 𜕿 𜖀 𜖁  
@@ -320,7 +320,7 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 𜟸  
 𜟹 𜟺 𜟻 𜟼 𜟽 𜟾 𜟿 𜠀  
 𜠁 𜠂 𜠃 𜠄 𜠅 𜠆 𜠇  
-# numbers  
+# numbers
 𜠈 𜠉 𜠊 𜠋 𜠌 𜠍 𜠎 𜠏 𜠐 𜠑 𜠒 𜠓 𜠔 𜠕 𜠖 𜠗 𜠘 𜠙 𜠚 𜠛 𜠜 𜠝 𜠞 𜠟 𜠠 𜠡 𜠢 𜠣 𜠤 𜠥 𜠦 𜠧 𜠨 𜠩 𜠪 𜠫 𜠬 𜠭 𜠮 𜠯 𜠰 𜠱 𜠲 𜠳 𜠴 𜠵 𜠶 𜠷 𜠸  
 𜠹 𜠺 𜠻 𜠼 𜠽 𜠾 𜠿 𜡀 𜡁 𜡇 𜡈 𜡉 𜡊 𜡋 𜡌 𜡍 𜡎 𜡏 𜡐 𜡑 𜡒 𜡓 𜡔 𜡕 𜡖 𜡗 𜡘 𜡙 𜡚 𜡛 𜡜 𜡝 𜡞 𜡟 𜡠 𜡡 𜡢 𜡣 𜡤 𜡥 𜡦 𜡧 𜡨 𜡩 𜡪 𜡫 𜡬 𜡭  
 𜡂 𜡃 𜡄 𜡅 𜡆  
@@ -426,7 +426,7 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 
 𜬬 𜬳 𜬹 𜭇 𜭈 𜭋 𜭌 hand & hoof ?  
 
-# very important sign 𜭒 seems to be somewhat abstract between an open 𓎡 ≠ 𓎸 caraffe and 𓂓 !  
+# very important sign 𜭒 seems to be somewhat abstract between an open 𓎡 ≠ 𓎸 caraffe and 𓂓 !
 𜭡 𜭒 𜮗 𜮝 , both forms explicitly mixed in 𜮆 ! Excessive mix: 𜮃 𜮄 𜮅  
 𜭒 1. ka 2. pot wie pfote? 𜛺 𜛾 𜦮 beetle/Käfer doesn't help  
 𜮇 ⇔ leaves 𜠄 𜠅 𜠆 𜠇  

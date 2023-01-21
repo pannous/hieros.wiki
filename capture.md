@@ -1,4 +1,4 @@
-# capture  
+# capture
 
 capture ⇔ Kiebitz (sign of captured)  
 
@@ -14,7 +14,7 @@ capture ⇔ Kiebitz (sign of captured)
 𓐍 𓊪 𓏏 𓏱 death | kaputt quit  
 𓐍 𓊪 𓏏 𓀐 krepiert  
 𓐍 𓊪 𓏏 𓀐 kapitulieren = die  ⇔ cephal Köpfen  
-𓎡 𓄿 𓊪 𓏲||crocodile| carpo-nile capture  
+𓎡 𓄿 𓊪 𓏲||crocodile| carpo-Nile capture  
 𓎛 𓎱 𓃀 𓅭 𓏥 𓆛 𓏥||catch (of fish and fowl)|harvest / capture  
 𓈎 𓋴 𓍢 𓂡|CHORD!|string (bow), bind (victim), tie (rope- ladder)|cross (bow) curse ⇔capture  
 𓈎 𓄿 𓋴 𓍢|cords|rope-ladder|  

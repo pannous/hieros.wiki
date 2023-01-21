@@ -14,10 +14,10 @@ Other names:
 𓎛 𓊪 𓐑 𓇋 𓇋 | (divinity) Hapy (one of the four sons of Horus) | 
 𓎛 𓊪 𓅱 𓐑 𓃒  |  Apis Bull
 
-𒀀𒇉 𒄿𒀀𒊒𒄷𒌋 ÍD ya-ru-hu-uᵖ „nile” <<<< Νεῖλο < nar.ru…
+𒀀𒇉 𒄿𒀀𒊒𒄷𒌋 ÍD ya-ru-hu-uᵖ „Nile” <<<< Νεῖλο < nar.ru…
 
 
-If biblical Pishon is identical to the nile and there exists a phonetic connection to 𓎛 𓊪 𓈘 / 𓎛 𓂝 𓊪 𓈗 there are two explanations:  
+If biblical Pishon is identical to the Nile and there exists a phonetic connection to 𓎛 𓊪 𓈘 / 𓎛 𓂝 𓊪 𓈗 there are two explanations:  
 
 1. 𓎛 𓊪 𓈘 has to be read in reverse, as was the case with King names: 𓈘 𓊪 𓎛 Piḫoⁿ ⋍ Pichon ⋍ Pishon  
 2. 𓎛 𓂝 𓊪 𓏮 𓈘 has to be analyzed with regional prefixes and suffixes:  

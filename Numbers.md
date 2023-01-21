@@ -79,7 +79,7 @@ compute ⇔ [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history, they seem to be similar to familiar European roots:  
 
 [[𓂋]] part fraction remainder 𓂋 𓏠 𓈖 𓂢 𓈇 [[side]], [[half]] [[𓐛]]  
-[[0]] none [𓂜](𓂜)𓈖  nile nulla 𓄤𓈖𓆑𓂋 normal null  
+[[0]] none [𓂜](𓂜)𓈖  Nile nulla 𓄤𓈖𓆑𓂋 normal null  
 0 [[zero]] 𓊃𓊪[𓊗](𓊗) Ziffero 𓇳 sara星期日 xīngqīrì  
 1 wa'  [[𓅱]][𓂝](𓂝) uno [[𓏤]] ⲟⲩⲁ uoaⁿ ⇔ [[ego]]ⁿ [[ⲟ]] [[ⲩ]][[ⲁ]] first  
 2 tvi [𓍘](𓍘)[[𓇋]] = 𓏮 ⋍ [𓈇](𓈇) = tawin [[𓌢]]𓈖𓏮 twinᵗʳ 𓌢𓈖𓏮 ⲥⲛⲁⲩ secondⲩ שני shnai zwei  
@@ -134,9 +134,9 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 
 
 0 none [𓂜](𓂜)𓈖  
-0 null nile 𓂜[𓈖](𓈖)  
+0 null Nile 𓂜[𓈖](𓈖)  
 0 normal null 𓄤𓈖𓆑𓂋 never nirvana  
-0 nula nile 𓂜[𓈖](𓈖) => semitic la ¬  
+0 nula Nile 𓂜[𓈖](𓈖) => semitic la ¬  
 0 [𓅓](𓅓) manu@celtic 𓂜 empty hand  
 0 𓅓𓐍 mnacht = nought,nix, new-moon  
 0 𓅓 ⲙⲙⲟⲛ  'mais-non' ⇔ 0. Memnon?  

@@ -111,7 +111,7 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 𓍿 𓂋 𓏏 𓆭||willow|⇔  yurt die Jurte? eine Art Nomadenzelt  
 𓍲 𓈖 𓆓 𓏏 𓆭||Nile acacia tree|  
 𓍲 𓈖 𓆭||tree|aspen/Eschen™  Rinde? ⇨  
-𓍲 𓈖 𓂧 𓏏 𓆭||Nile acacia tree|𓍲-nile-tree𓂧𓏏𓆭 Zanders  
+𓍲 𓈖 𓂧 𓏏 𓆭||Nile acacia tree|𓍲-Nile-tree𓂧𓏏𓆭 Zanders  
 𓂓 𓏌 𓆭 𓆭 𓆭||vineyard|>Garten (3=teen) > garden  
 𓎡 𓄿 𓅓 𓅱 𓉐||vineyard, orchard|  charmun ⋍⋍ o'chardim ⇔ charine garden ++?  
 𓎡 𓄿 𓅱||GREEN|carun GRÜN ++  other root: gwyrdd@cym!!  

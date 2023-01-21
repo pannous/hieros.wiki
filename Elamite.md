@@ -857,7 +857,7 @@ all city glyps with different phonetic values
 𜎆 vu < bi  1:2 𜎢 er 二  
 𜎅 di < t3  2:3  di:dri  
 𜎂 ni 二	 2:4  men 2:4  
-𜎂 ni 4 nile നാൽ- n̪aːl- ⇔ 𔖻 mi 𒇹  
+𜎂 ni 4 Nile നാൽ- n̪aːl- ⇔ 𔖻 mi 𒇹  
 𜎄 zwo20 ?  
 𜎒 san 三  
 𜐂 𜐅 𜐃 "5" based on correspondence to 𒐊 𒍝 I:Z 𜐅 𜐇 in Elamite 𒄿 𒍝 I:Z  𜐍 𜐃  

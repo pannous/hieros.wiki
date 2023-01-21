@@ -2340,7 +2340,7 @@ vs
 nWazur™!!!!  
 water, flood, pool   N35 𓈖  U19 𓍇  W24 𓏌  N35A 𓈗  N36 𓈘  
 nWazur™⋍wasser/water/Nässer!!  +++++ ENDE  
-NA'UR! +++   nWa' 𓈖 ↔ nord nile  
+NA'UR! +++   nWa' 𓈖 ↔ nord Nile  
 Nazur ↔ Gen.Nazareth    ↔ Azur (blau)  
 na‘ura : water wheel [na‘ara]  
 nazafa : drain [Sem n-z-p]  
