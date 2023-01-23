@@ -1,9 +1,23 @@
 [𓊖](𓊖) [[𒆠]]  
+[[𓊕]] town 𐍄𐌿𐌻𐌲𐌹𐌸𐌰 tulgiþa ma[[don]] [[[medina]] 
+[[𓈇]] tawi ظوحي tawahi 
 [[𓊨]] [[𒌷]]  
 [[𓉐]] [[𒀕]]  
 [Nagar](𓊖)  
 [[𒌷]][[𒆳]] URU KUR  
 𓂋 𓊪 𓏏 | presiding goddess (of city) | > capital [[head]]  
+
+# medina
+𔗘 mi mat 𒆳 medina 
+𜏔	m… 	𜏠	ma 𜎥𜎦	me  𜓚	mi  𜎎𜎐	mo 𜎷	mu
+𔗗 𐙁 MA 𔗗𔗎𔗏𔗐𔓯𔐤 •ma.di.ni.i.na medina™ "stronghold"
+𔗖 𔔂𔖻 mi… 
+𔔂 #URBS city QED 𔔃𔔄𔔅 𓏚 𓏙 𒆠 𓊖 𒆳 𔘙 ger dagger
+𔔆 #REGIO reign => "century" kingdom 𔐑-tum /tu/ 2 𔔇 𔔈 𓈋 dual 
+
+
+𒈠𒁖𒌅 ma-dak-tu fortress medigna medina
+
 
 
 City List

@@ -34,7 +34,7 @@ Estonian: paha
 # evil evḪUL foul faulty
 𒀉𒅆𒌨   a₂-hulu "malice"  
 𒅆𒌨𒁴 ḪUL-tim evil™
-𒅆𒌨𒋾 ḪUL-ti 
+𒅆𒌨𒋾 ḪUL-ti limut-ti limutti
 
 # mean
 𒊩𒅆𒌨 MUNUS.ḪUL meanness mean-ways
@@ -45,7 +45,7 @@ Estonian: paha
 𒇷𒄷𒄭𒋾 lemutti (𒂊𒄫 opus) evil-doer  
 𒅆𒌨𒁴 ḪUL-tim #limut
 𒅆𒌨𒋾 ḪUL-ti #limut-ti
-𒀀𒆳 𒅆𒌨𒁴 amat limutti «mortal motives» "evil plans" nula 𒆷 ¬[[maat]]
+𒀀𒆳 𒅆𒌨𒁴 amat limutti «mortal motives» "evil plans" "wicked plot" nula 𒆷 ¬[[maat]]
 
 𒀉𒄾𒅅  a2-hul-ĝal2 𒀉𒄷𒌌𒅅 a2-hu-ul-ĝal2  "mistreatment"  
 

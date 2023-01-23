@@ -1,6 +1,14 @@
 # strong
 
-𒁺 𒌦 𒉡 ˢdu-un-nuᵍ strong ≈ 𒆗 𒉪 
+𒆗 𒄥 𒄨 
+
+𒁺𒌦𒉡  ˢdu-un-nuᵍ strong ≈ 𒆗 𒉪 
+𒆗𒎙  			ˢdan-niš strongᵘˢ •fortement  
+𒆗𒉌𒅖  	ˢdan-ni-iš 𓂧 𓈖 𓋴 𓍖 𓊌 dense  
+𒁕𒉌𒅖  	ˢda-ni-iš  
+𒁕𒀭𒉌𒅖  ˢda-an-ni-iš  
+
+[[medina]] "stronghold" jurisdiction [[don]]
 
 𓂝 𓂞 𓂦 𓂡 ء ي د	ʾ-y-d !  
 

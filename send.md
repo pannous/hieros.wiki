@@ -2,6 +2,7 @@
 
 𒀾𒁍𒊒 ašpúruᵗ 𓋴 𓉐 𓂻 transport "send"
 𒀾𒁍𒊏 ášpura 𓋴𓉐𓂻 spur™ aus-port
+𒀾𒁓 ášpur
 
 [𓊄](𓊄)  
 

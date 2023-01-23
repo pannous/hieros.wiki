@@ -5,6 +5,7 @@ See [[28]] for 28/30 lunar mansions 𓉔 𓉧 Manazilu ʾl-Qamar
 
 [lunar mansions](https://en.wikipedia.org/wiki/Lunar_station#Stations_in_different_cultures)
 
+𒌗 ʸaraḥ [[year]] 𒌓𒎌 jourmer immi(mes) "days"
 
 𒌗 ITU ITI 𒌚  
 𓋉 𓊾 𓀭||(divinity) Min (god)|  

@@ -3,7 +3,7 @@
 The name Nile (Νεῖλος) is surely related to readings of [[𓈖]] n…  
 𓈖 नाला nālā नाडी nāḍī ravine  
 𓈖 نهر nahr nāru 𐎐𐎅𐎗 nhr נהרא ܢܲܗܪܵܐ nahrā נהר nahar 𒀀𒇉 nārum  “river”  
-
+ 
 Other names:  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄩𒀀𒁉𒅖 /ḫāpis/ river (Luwian) PIE *h₂ep:  āp “water” अप् áp “water”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𔓳𔓷𔕷𔐞 hapat river  (Luwian)
@@ -14,7 +14,7 @@ Other names:
 𓎛 𓊪 𓐑 𓇋 𓇋 | (divinity) Hapy (one of the four sons of Horus) | 
 𓎛 𓊪 𓅱 𓐑 𓃒  |  Apis Bull
 
-𒀀𒇉 𒄿𒀀𒊒𒄷𒌋 ÍD ya-ru-hu-uᵖ „Nile” <<<< Νεῖλο < nar.ru…
+𒀀𒇉 𒄿𒀀𒊒𒀪𒌋 ÍD ya-ru-huᵖ-u „Nile” <<<< Νεῖλο < nar.ruʾeau    𒀪
 
 
 If biblical Pishon is identical to the Nile and there exists a phonetic connection to 𓎛 𓊪 𓈘 / 𓎛 𓂝 𓊪 𓈗 there are two explanations:  

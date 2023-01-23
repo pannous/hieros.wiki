@@ -339,7 +339,6 @@ ii 14 (walk against => ii 11 )
 𒆠 ≈ 𒑱𒋗 gi-e 𒄀𒂊 "hearth fire" 𒆠𒉡𒉡 	ki-nu-nu kiln Kamin! 𓂝 𓐍 𓊮
 𒆠 ≈ 𒑱𒋗 ga-gar 𒂵𒃻 "ground" 𒆕𒋡𒊒 qaq-qa-ru "ground"
 
-𒅁 𒊒𒍪 ip-ru-zu a'broke
 
 𒌑𒊕 u-ris earnest(ly) •erect ≈ right
 
@@ -356,3 +355,17 @@ ii 14 (walk against => ii 11 )
 
 𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper 'the lupi' sea-wolf <> 𓊡 sail cloth
 𒂊𒈜𒁍 	boat, ship @Aleppo?  
+
+𒀀𒄭𒂗𒈾𒀀 a-he-en-na-a ἐναντίος enantíos απέναντι apénanti "opposite"
+𒀸 𒆳 𒀀𒄭𒂗𒈾𒀀 ina šat aᵖ-he-en-naᵗ-a  on the opposite side
+
+𒅁𒊒𒍪 ip-ru-zu a'broke  𒍪 ≠ 𒊩𒑑 ≈ 𒆵 𒄖 ≈ 𒄯 ≈ 𒋤 
+
+𒉌𒅔𒁖𒂵𒊏 ni-in-dag-ga-ra nous(en) take care "we will help"
+
+𒀀𒄩𒎌 a-ha(mis) each other
+
+𒀀𒆳 𒅆𒌨𒁴 amat limutti «mortal motives» "evil plans" "wicked plot" nula 𒆷 ¬[[maat]]
+
+𒋗𒍪𒁍 	šu-zu-bu  •szuabe •szalbe
+𒋗𒍪𒁍 	rescued, saved < suabe 
