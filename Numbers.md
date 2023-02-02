@@ -1,5 +1,7 @@
 NUMBERS  
 
+𒈪𒐊𒉡 mi-i-nu "number" vs manner (nu-)miᵇ-iʳ-nu ?
+
 𒆰 NUMUN member <> [[numbers]]
 
 10⁰ = 𐄇 ≈ 𓏤  

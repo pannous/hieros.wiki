@@ -2,8 +2,9 @@
 
 [Adjectives](Adjectives) via suffix **-tive** тү[[ү]] -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
 [Adjectives](Adjectives) via suffix **-ty** түү -tig -tive -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
-[Adjectives](Adjectives) via suffix **-ty** 𒌓 -tú -tag -dag -day -utu 𒇷𒄷𒄭𒌓 le-mut-tú lemuttú [[evil]]
-[Adjectives](Adjectives) via suffix **-ty** 𒋾 -ti 𒇷𒄷𒄭𒋾 lemutti [[evil]]
+[Adjectives](Adjectives) via suffix **-ty** 𒋾 -ti -ty -tu 𒇷𒄷𒄭𒋾 lemutti [[evil]]
+[Adjectives](Adjectives) via suffix **-ty** 𒌅 -tu limut-tu 𒅆𒌨𒌅 [[evil]]
+[Adjectives](Adjectives) via suffix **-ty** 𒌓 -tú -tig -tag -dag -day -utu 𒇷𒄷𒄭𒌓 le-mut-tú lemuttú [[evil]]
 [Adjectives](Adjectives) via suffix **-y** -ig -ive -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny 一二  
 
 

@@ -1,6 +1,6 @@
 [[𓆄]] ß s sh ʃ ᶴ  
 [[𓈙]] SCH SH TS SP ⇔  
-[[𓊌]] таш spat stone  
+[[𓊌]] таш spat stone ≈ 𒊕 SAĜ
 [𓋷](𓋷) #siA 识 shír savoir 𓋴𓄿𓋷𓀁  𓊃[𓈙](𓈙)𓄿𓏜  zhī® 知 👁 [𓁹](𓁹) see  
 [[𓁸]] s[[hair]] tress [[3]] 𓇾  
 [[𓐠]] S  
@@ -11,7 +11,7 @@
 [[𒊺]] ŠE [[𒊬]] ŠAR  
 [[𒋁]] ŠEŠ2  
 [[𒋗]] ŠU su (she,his) 手 shǒu hand  
-[[𒋙]] ŠU2 𓋴 su zu ihm 𓆑  
+[[𒋙]] ŠU2 𓋴 su zu ihm 𓆑 𒋝 ≈ 𒋙𒋙 SIG 
 
 
 [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] [[𓇘]] 󳿺 󳿻 󳿼 󳿽 󳿾 󳿿 󴀀 󴀁 󴀂 󴀃 󴀄 󴀅 󴀆 󴀇 󴀈 󴀉 󴀊 󴀋 󴀌  

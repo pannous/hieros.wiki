@@ -1,7 +1,7 @@
-[[𓁹]] 
+[[𓁹]] 𓁿
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮  
 
-𓌵 𓌳 𓁹 𓂋 𓄿 mira
+𓌵 𓌳 𓁹 𓂋 𓄿 mira 
 𓌵 amār 𒀀 𒈥
 𓌵 āmur 𒀀 𒄯
 𓌵 amurma 𒀀 𒄯 𒈠
@@ -13,7 +13,7 @@
 𓌵 ēmura 𒂊 𒈬 𒊏
 𓌵 ēmurma 𒂊 𒄯 𒈠
 𓌵 ēmuršuma 𒅆 𒋙 𒈠
-𓌵 ēmuru 𒂊 𒈬 𒊒
+𓌵 ēmuru 𒂊 𒈬 𒊒   𒂊𒈬𒊒
 𓌵 ēmurū 𒂊 𒈬 𒊒
 𓌵 ēmuruma 𒂊 𒈬 𒊒 𒈠
 𓌵 ēmurūma 𒂊 𒈬 𒊒 𒈠

@@ -22,3 +22,5 @@ Genie 'Venus' Gvyn Queen Gyne:
 辰	7	chen	chén	morning		gen ian chen ♀sankt	𓋹	辱,農, 長 (镸) cháng = lang	thần/thìn  
 
 4239	埂	geng3		[channel](channel) for irrigation  
+
+𓏠 𓈖 𓃒 ≈ 󱁕 ≈ 𜑊 <>  𒉒 ᵍNINDA breed bull √[[gene]]

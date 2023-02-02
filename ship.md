@@ -6,13 +6,17 @@ SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at
 𒄑𒆤𒎌 KID.mes <> 𓊡 sail cloth
 𒄑𒆤𒎌 cutter Kutter < chvoter < chipot® ?
 𒄑𒆤𒎌 catamaran (Tamil கட்டு kaṭṭu tie” மரம் maram “tree, wood” 木 mù®)
-
+𒄑𒆤 ˢelap :
 𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper 'the lupi' sea-wolf <> 𓊡 sail cloth
 𒂊𒈜𒁍 	boat, ship @Aleppo?  
 
+𒆠𒇷 ki-li "Kiel" “boat” <> [[Keil]]
+
+𒆠𒅆𒁍 	ki-lim-bu clump 🕊 
+𒆠𒅆𒁍 	reed bundle 
+
 𓊠 ≈ 𓈙 𜒀 sh + p ≈ ship  
 
-𓈙 𓊃 𓊪 𓊏 | carry, wear (dress!!) | ship φορέ 𓊪 𓊏 four 4  
 
 𓋴 𓍋 𓃀 𓏛 𓀜 | © cross (water) | SHIP  
 
@@ -22,13 +26,17 @@ SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at
 
 𓐠 𓏤 𓃀 𓏲 𓇋 𓇋 𓏴 𓀜 | shipbuilder | Schiffbauer  
 
+𓈙 𓊃 𓊪 𓊏 | carry, wear (dress!!) | ship φορέ 𓊪 𓊏 four 4  
 
 𓊪 𓈖 𓏏 | (seagoing) ship | phønit / ⇔ سفينة sphynea ⇔ shipphoineat ! [[phoenix]] > bound [[boat]]  
+
+𒐊𒆠𒅋𒉺𒀀 i-ˢki-il-pa-a I sailed ship
 
 # marine
 [[𒈣]] má® ship 𒄑𒆤𒎌 => 𒆤 ≈ 𒋰𒐈 ≈ 𐎶 Ma @ Persian
 [[𒈠]] MA® [[𓈗]] 
 𒄑𒈠 ship 𓏮 𓏮 𓏮 𓏮 𓌵 𓊠 𓊝  
+𒈥 mare 𒈥𒊏𒋾 mar-ra-ti marati "the sea" 𓈗
 
 
 

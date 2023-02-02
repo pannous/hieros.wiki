@@ -15,13 +15,21 @@ Kante vs Carpe
 
 𒆏 KAP  
 
+# Tatze
+𒋗 ⲧⲟⲧ tot ⲧⲱⲣⲓ tōri !? <<< "hand" <> Tat [[do]] / Du 2nd pers. pl
+
 𒋗 šu 手 shǒu hand 𐘈 SE 𐀮 se 𒅆 ši ≠ 𒂠 EŠ ≠ 𒍵 ≠ 𒑥 ≠ 𒌆 ≠ 𒑦 ≠ 𒅖 iš  
 
-𒋗 his <> 𒄿𒅖𒊭𒊑𒅖 īssaris "hand"
+𒋗 ϫⲓϫ čič >
 
+# Geste
+𒋗 his 𒄿𒅖𒊭𒊑𒅖 īssaris "hand" < PIE *ǵʰós-to- “hand” *ǵʰes   <> እጅ ʾəǧ Tungi: гар gar 
+Somali: gacan Goschen *käci, from Proto-Finno-Ugric *käte. >
+
+# Quaddel
 𓎛 𓈖 𓂝 hannu < [[con]]  
 HAND hannu @ Hausa  
-HAND 汉汗 < KANTE > [[𒋗]] qātu 𒋡𒌅  qa-tu > get > yòud ㄡ又 > yad 𓂞  
+HAND 汉汗 < KANTE > [[𒋗]] qātu 𒋡𒌅  qa-tu > get > ᵍyòud ㄡ又 > yad 𓂞 > 𐩺𐩵 yd 𐎊𐎄 yd
 HAND 汉汗 < KANTE < 𒋡𒌅  qaⁿtu QVANT > quant, count 𓋴[[ante]]?  ⇔ (ge)wend wink  
 HAND 汉汗 < KANTE > 𒂵𒋾 qá-ti Quaddeln  
 HAND 汉汗 < KANTE > kàn 看 gani ku.kan gucken  
@@ -30,11 +38,12 @@ HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त h
 𔐰 child Göre ⋍ 𓂧 χειρό  
 𔐱 child Kind ⋍ 𓂝 Kante  
 
+# Hand > End
 𒋡𒌅  qa-tu | hand | Quaddel  
 𒋡𒌅  qaⁿtu | hand | ᴷHand Kante  
 𒋡𒌅  qaⁿtu | hand | ᴷHand Kante Hand > End!  
 𒋡𒌅  qaⁿtu | hand | ᴷʷHant ᴷfinit finis  
-𒋡𒌅  qa-tu | finish | 끝 kkeut  
+𒋡𒌅  qa-tu | finish | 끝 kkeut quit 
 𒋡𒌅  qaⁿtu | finish | konec  终结 zhōngjié  
 𒋡𒌅  qaⁿtu | finish | ᴷ𐌰𐌽𐌳𐌴𐌹𐍃   ܚܵܠܹܨ ḳaleṣ  
 𒋡𒌅  finish, hand, to come to an end  
@@ -62,3 +71,11 @@ PUNCH [[5]] ㄆㄡ攵攴 𐍆𐍂𐌰𐌿𐌾𐌰 vs
 
 𓊢𓂝𓏏 attend ~
 𓊢 ⋍ stand 𓋴𓊢𓂝 𓋴𓊣 <> hand 𓂝𓏏
+
+
+# Geste <> Gast <> ghost ?
+PIE *ǵʰós-to- “hand” 
+हस्त hasta from Proto-Indo-Iranian *ȷ́ʰástas Doublet of हस्त (hast), a tatsama. 
+
+# ǵʰós-to <> •to-gos dast ?
+

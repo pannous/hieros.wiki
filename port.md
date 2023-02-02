@@ -8,3 +8,5 @@
 
 Very old full reading of 𓇋 𓇋 fur < φέρε as in 𓇋 𓇋 𓏏 𓂠 󴤬 φέρετρον phéretron bier Bahre
 Very old full reading of 𓇋 𓇋 fur < φέρε as in 𓉔 𓇋 𓇋 𓏏 𓇯 	portal 
+
+𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage porthiant 𒁍𒊑 buᵗri fodder  

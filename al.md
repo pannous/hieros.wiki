@@ -1,5 +1,7 @@
 [[𒀠]]  AL ال  "(compound verb nominal element)"  
 
+[[𓍋]] ≈ [[𓍌]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç
+
 The semitic prefix and suffix al is very recognizable  
 
 As [[article]], al ال like the Spanish and Romanian el Latin ille “that one” these are ultimately derived from or co developed with del (de la) compare german 'der'. Late connection with uls “beyond”, alius “other”, and alter “the other” only in some branches.  

@@ -2,6 +2,8 @@
 
 # 𓁷 [[Top]]® > Cop [[Super]] guber govern Duper Hyper über over up ob
 
+𒊕 ≈ 𒄑𒁹𒉺 [[super]]ior general = 𒋢𒌓𒊕 su-ut-saki
+
 𒋗𒌓 su-par "over the top" super
 
 [Kur](kur) G-B-R > C-P-R Super roots  
@@ -30,6 +32,11 @@ Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > �
 
 𒅆𒌓 šipir šipru send over 
 𒅆𒌓𒊿 supersion ≈ construction 𒅆𒌓𒋙𒌦
+
+𓋴 𓃀 𓇼 𓄿 𓇋 𓇋 𓏛 𓏏 | teaching, instructions | 𒈨𒊏𒀀𒋾 sip-ra-a-ti supraty speaking speech sbꜣyt 𓋴 𓃹 𓏪 
+
+𒋢𒌓 saki
+su-ut-saki
 
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit  
 

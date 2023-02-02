@@ -2,7 +2,9 @@ Letter 𒄀 GIᵒⁿ like
 
 [[𓎛]] 𓆰 𓈖 |cane, [[reed]]] | κάννα from  
 
-[[𒄀]][[𒈾]] gi.na QANÛ cane [[cannabis]] (wegen phyth fish נפש)  
+[[𒄀]] [[𒈾]] gi.na QANÛ cane [[cannabis]] (wegen phyth fish נפש)  
+
+𒄀𒆸 [[cannabis]] 𓊪 𒇥 bu4 botany phyto 𒌑𒀀𒇥𒋙 “plant”  
 
 𒋡 𒉡  qa-nu  cane, reed, an insect (moth?)  
 

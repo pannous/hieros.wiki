@@ -35,6 +35,7 @@ Estonian: paha
 𒀉𒅆𒌨   a₂-hulu "malice"  
 𒅆𒌨𒁴 ḪUL-tim evil™
 𒅆𒌨𒋾 ḪUL-ti limut-ti limutti
+𒅆𒌨𒌅 limut-tu
 
 # mean
 𒊩𒅆𒌨 MUNUS.ḪUL meanness mean-ways

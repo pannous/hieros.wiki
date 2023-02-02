@@ -8,6 +8,8 @@
 胡麻 huma hemp of foreigners  
 火麻 huoma hemp of fire (real standing expression)  
 
+𒄀𒆸 cannabis 𒇥 bu4 botany ≈ 𒆸 𓊪 phyto 𒌑𒀀𒇥𒋙 “plant” 𒄀 cane [[reed]]
+
 [[𓇬]] 𓈖 𓃀 𓆰 „cannabis“ [flower](https://en.m.wiktionary.org/wiki/flower) 𓃀 𓆰  Blume  
 [[𓃹]] 𓈖 𓃀 𓆰 „cannabis“ [[flower]]  ⇔ Hassassin legend  
 花匕 huanbi flower  

@@ -12,6 +12,8 @@ cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ hu
 𓎛𓅱𓏮𓀁 proclaim ⋍ κηρύσσω (kērússō) √cry  
 𓎛𓅨𓂋𓅱𓀁 speak ill?, decry?  
 
+tear dakru lacrima ↔ ⲣⲓⲙⲓ ⲉⲣⲙⲱⲟⲩⲓ 𓁿	<> mir 
+
 𒂊𒄫𒊒 	ᵍe-gir-ru  
 𒂊𒄫𒊒 	(ominous) utterance √cry Geschrei ⇔ gurren 𓅨 𓅪 …  
 

@@ -18,6 +18,8 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 
 стъалы st’aly  
 
+𓋴 𓃀 𓇼 𓏤 | star | •CCB 𐩫𐩥𐩫𐩨 kwkb ኮከብ kokäb old "cis" reading <>
+
 𓋴 𓃀 𓄿 𓇼 𓇳 sbtara star  
 
 𓄿 𓐍 𓄿 | stars | acra ⋍ astra  

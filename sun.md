@@ -5,6 +5,11 @@
 𒄭 = 𒎗 Ši ⇔ 𒃻 šá 𒋩 ŠAR 𒐼 ⇔ Ashur 𒀭𒊹 Aššur 𒀸𒐼  
 𒌓
 
+# SOL > HEL
+𒄭𒀭 HA •Hel
+𒄭 güne 🌞 ≈
+𒄭 GAL гола gola ⲕⲁⲗ ⲕⲉⲗⲓ keli **knee** 
+
 🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
 🌕 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 

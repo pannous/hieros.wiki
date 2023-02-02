@@ -1,5 +1,7 @@
 [𓁶](𓁶)  
 
+𒋼 TE tête Θθ theta [[𒉭]]  𒌒
+
 𐤈 	ṭēt 	•crat:wheel/good 	ṭ [tˤ] 	𓄤  
 
 [𓊜](𓊜) toppled vs boat [[𓊛]]  
@@ -17,6 +19,8 @@
 𓍉 the choicest 𓋴 𓏏 𓊪 𓅱 𓍉 𓏛 𓏥 𒄑 top-stuff super stuper?
 
 𒁾 top education : ء د ب ʾ-d-b  
+
+𒁺 𒌒 ˢdu-ub.al stable, sound 
 
 [[𓌥]] ظُفْر ẓufr Zopferl  < *ṯ̣upr- or *ṯ̣ipr- nail claw  𒌢 ṣuprum  
 

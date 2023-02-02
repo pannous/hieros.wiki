@@ -115,3 +115,21 @@ A55	𓁀			mummy on bed
 󳕃 󳕄 󳕅 󳕆 󳕇 󳕈 󳕉 󳕊 󳕋 󳕌 󳕍 󳕎 󳕏 󳕐 󳕑 󳕒 󳕓 󳕔 󳕕 󳕖 󳕗 󳕘 󳕙 󳕚 󳕛 󳕜 󳕝 󳕞 󳕟 󳕠 󳕡 󳕢 󳕣 󳕤 󳕥 󳕦 󳕧 󳕨 󳕩 󳕪 󳕫 󳕬 󳕭 󳕮 󳕯 󳕰 󳕱 󳕲 󳕳 󳕴 󳕵 󳕶 󳕷 󳕸 󳕹 󳕺 󳕻 󳕼 󳕽 󳕾 󳕿 󳖀 󳖁 󳖂 󳖃 󳖄 󳖅 󳖆 󳖇 󳖈 󳖉 󳖊 󳖋 󳖌 󳖍 󳖎 󳖏 󳖐 󳖑 󳖒 󳖓 󳖔 󳖕 󳖖 󳖗 󳖘 󳖙 󳖚 󳖛  
 󳖜 󳖝 󳖞 󳖟 󳖠 󳖡 󳖢 󳖣 󳖤 󳖥 󳖦 󳖧 󳖨 󳖩 󳖪 󳖫 󳖬 󳖭 󳖮 󳖯 󳖰 󳖱 󳖲 󳖳 󳖴 󳖵 󳖶 󳖷 󳖸 󳖹 󳖺 󳖻 󳖼 󳖽 󳖾 󳖿 󳗀 󳗁 󳗂 󳗃 󳗄 󳗅  
 󳗆 󳗇 󳗈 󳗉 󳗊 󳗋 󳗌 󳗍 󳗎 󳗏 󳗐 󳗑 󳗒 󳗓 󳗔 󳗕 󳗖 󳗗 󳗘 󳗙 󳗚 󳗛 󳗜 󳗝 󳗞 󳗟 󳗠 󳗡 󳗢 󳗣 󳗤 󳗥 󳗦 󳗧 󳗨 󳗩 󳗪 󳗫 󳗬 󳗭 󳗮 󳗯 󳗰 󳗱 󳗲 󳗳 󳗴 󳗵 󳗶 󳗷 󳗸 󳗹 󳗺 󳗻 󳗼 󳗽 󳗾 󳗿 󳘀 󳘁 󳘂 󳘃 󳘄 󳘅 󳘆 󳘇 󳘈 󳘉 󳘊 󳘋 󳘌 󳘍 󳘎 󳘏 󳘐 󳘑 󳘒 󳘓 󳘔 󳘕 󳘖 󳘗 󳘘 󳘙 󳘚 󳘛 󳘜 󳘝 󳘞 󳘟 󳘠 󳘡 󳘢 󳘣 󳘤 󳘥 󳘦 󳘧 󳘨 󳘩 󳘪 󳘫 󳘬 󳘭 󳘮 󳘯 󳘰 󳘱 󳘲 󳘳 󳘴 󳘵 󳘶 󳘷 󳘸 󳘹 󳘺 󳘻 󳘼 󳘽 󳘾 󳘿 󳙀 󳙁 󳙂 󳙃 󳙄 󳙅 󳙆 󳙇 󳙈 󳙉 󳙊 󳙋 󳙌 󳙍 󳙎 󳙏 󳙐 󳙑 󳙒 󳙓 󳙔 󳙕 󳙖 󳙗 󳙘 󳙙 󳙚 󳙛 󳙜 󳙝 󳙞 󳙟 󳙠 󳙡 󳙢 󳙣 󳙤 󳙥 󳙦 󳙧 󳙨 󳙩 󳙪 󳙫 󳙬 󳙭 󳙮 󳙯 󳙰 󳙱 󳙲 󳙳 󳙴 󳙵 󳙶 󳙷 󳙸 󳙹 󳙺 󳙻 󳙼 󳙽  
+
+ⲛⲟⲩϫ ↔ ⲛⲓϣϯ 	 great
+ⲛⲟⲩϯ 	 	mf. (any) GOD; adj. godly, divine PATER NOSTER ⲛⲟⲩⲧⲉ NATURE
+ⲫⲛⲟⲩϯ 	 m. god
+ⲁⲧⲛⲟⲩϯ 	 adj. godless
+ⲉⲣⲁⲧⲛⲟⲩϯ 	 be godless
+ⲙⲉⲧⲛⲟⲩϯ 	 f. divinity
+ⲙⲁⲓⲛⲟⲩϯ 	 n. god-loving
+ⲙⲉⲧⲙⲁⲓⲛⲟⲩϯ 	 f. godliness, piety
+ⲙⲁⲥⲛⲟⲩϯ 	 f. god-bearing, mother ofgod (virgin mary)
+ⲣⲉϥⲙⲉⲥⲛⲟⲩϯ 	 n. god-bearer
+ⲙⲁⲥⲧⲉⲛⲟⲩϯ 	 n. god-hater
+ⲉⲣⲛⲟⲩϯ 	 be god
+ϣⲁⲙϣⲉⲛⲟⲩϯ 	 n. serving god; god-server
+ⲙⲉⲧϣⲁⲙϣⲉⲛⲟⲩϯ 	 f. god-service,piety
+ⲣⲉϥϣⲉⲙϣⲉⲛⲟⲩϯ 	 m. god-serving,pious person
+ⲣⲉϥϫⲫⲉⲛⲟⲩϯ 	 n. god-bearer
+ⲛⲟϣⲉⲣ 	 	m. vulture, falcon

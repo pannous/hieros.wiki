@@ -53,3 +53,4 @@ an Šenkt   á'šenk (zurück reciproke šarāku <> 𒊿 schenk via RN; 𒉽𒎌
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | hump | कूबड़ kūbaṛ™ 瘤 こぶ kobu Kuppe(l) καμπούρα kampoúra > hump  
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | hump | •qurb™ гъ́рбица gǎ́rbica горб horb > կուզ kuz  
 
+𒅗𒊒𒌑 ka-ru-ú karū before, previously <> arku "back"

@@ -13,6 +13,7 @@
 
 𒄢𒋾 gul-ti  guarded place ( 𒊬 𒌅 sar-tu )
 
+[[𒀴]] ʷARAD ward < guard
 
 𜑳𜎅 kut guard  
 𜑳𜎅𜑔 I guarded  

@@ -71,3 +71,5 @@ Ton Thome אֲדָמָה adamá אֶרֶץ érets [[earth]] <  gweryd [[ground]]
 
 𒀀𒂵𒉡 	a-ga-run-nu  
 𒀀𒂵𒉡 	cella  
+
+𒉆 nam ≈ 𓏠 Gamen in 𒉆𒊏𒍢 G'raⁿzi ground

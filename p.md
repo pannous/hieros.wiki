@@ -1,6 +1,7 @@
 𒉺 𓃀 𓃀 pod pair  
 
-𓊪 𒇥 PÚ pool "source"  
+𓊪 𒇥 PÚ pool "source" ≈ 𒆸 in
+𓊪 𒇥 bu4 botany phyto 𒄀𒆸 [canabis](cane) 𒌑𒀀𒇥𒋙 “plant”  
 𓊪 𑀩 b @ Brahmi vs π 𑀪 𓉐 bh  
 
 𓊪 ≈ ⰱ պ in hieratic ⇔ 𓆷 bog ?  

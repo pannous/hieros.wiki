@@ -4,7 +4,7 @@
 [[𒈠]] MA®  
 [[𒈣]][[𒊏]] MAra = ship SI [[𒋛]]
 [[𓌻]]  
-[[𒈥]] mar  
+[[𒈥]] mar 𒈥𒊏𒋾 mar-ra-ti marati "the sea"
 [[𓌝]]  
 [[𓅓]] 𓂝 [[𓃭]] 𓏤  
 [[𒀫]]	AMAR  

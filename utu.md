@@ -1,4 +1,4 @@
-𒌓 ≈ 𒑊𒁹 late form  
+𒌓 ≈ 𒑊𒁹 late form ≈ 𒇺   
 
 [[𒌓]] dag2 / Tag / time / Tian 天 tiān / sun  
 

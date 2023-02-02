@@ -13,6 +13,8 @@
 𒀀𒅆𒁍𒋾 a-ši-bu-ti seaᵇt
 𒌑 𒊺𒅆𒁍 u-še-ši-bu seated (𒌋𒍣𒋛𒁍 u-se-si-bu sic ) 
 
+𒅁𒈩𒋩𒊏𒀀𒋾 ip-sit-sur-ra-a-ti   OR : 𒈩 ≈ 𒋰𒐈̲ ≈ 𒋃 
+𒅁𒋃𒋩𒊏𒀀𒋾 ip-sit-sur-ra-a-ti seditious work
 
 𓈞 𓋴 𓀔 | sit |  
 𓈞 𓋴 𓏏 𓀔 | site | orthography in Allen  
@@ -82,3 +84,8 @@ to sit	бадын (badyn)		bottom
 āšibū 𒀀𒅆𒁍
 āšibūt 𒀀𒅆𒁍𒌓,𒀀𒈨𒌓
 āšibūti 𒀀𒅆𒁍𒋾 
+
+𒋢𒀜𒌅 su-at-tu •sat "joined"
+
+𒆍 𒊑 kit-ri caiterin' ᶜaid
+

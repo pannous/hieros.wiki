@@ -10,6 +10,13 @@
 
 shophan 𓊣𓅱[[𓊝]]𓏥 [[𓊝]] shâphoina ال سفينة ship.boat ⇔ 𓊡 phoenix𓆄𓅷𓅠 𓅮fleet  
 
+𒄑𒆤 ˢelapᵒⁿ :
+𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper 'the lupi' sea-wolf <> 𓊡 sail cloth
+𒂊𒈜𒁍 	boat, ship @Aleppo?  
+
+𒆠𒇷 ki-li "Kiel" “boat” <> [[Keil]]
+
+
 Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[Egypt]])  (Gummi-Boot;)  
 
 𓄿 𓏏 𓊪 𓇋 𓇋 𓏏 𓀋 | cargo | ad.phoid ⇔ φόρη [[port]] @ [[boat]] πορθμεῖον porthmeîon  

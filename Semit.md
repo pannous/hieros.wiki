@@ -15,7 +15,7 @@ Semit < Semint ?
 7. semantic semiotic? (study of signs and symbols)  
 8. shem שֵׁם shém שׁ־ו־ם š-w-m *šim- *sim- اسم‎ ism, "name" [[𓂋 𓈖]] mund > [[mot]]  
 
-
+𒄯 #semiri "rings" 𓍲 𓈖 𓏌 𓍶 ring 𓈙 𓈖 𓍶 šà-mi; si-mi-it-tum @Elamite @ Semite
 
 Semit @ [[swamp]] שׁ־ו־ם š-w-m 𓋴 𓇐 𓅓  
 

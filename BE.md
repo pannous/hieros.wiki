@@ -1,5 +1,9 @@
 # BE <> [[bau]] <> [[pro]]
 
+𒅁𒁍𒌑 ib-bu-ú be
+𒅁𒁀𒋛  ib-ba-si be/sei
+
+
 From Proto-Indo-European *bʰuH-  
 
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ [[voir]] [[faire]] < 𓃀 𓂋 𓂂 𓂂  бер ⲃⲁⲗ > [[ver]]- be-  

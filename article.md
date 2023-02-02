@@ -106,3 +106,10 @@ The ubiquitous suffix [[𓏮]] is represented in sumeric [[min]] [[men]]
 𓅯 ⲑ/na [[article]]  
 𓅯𓅯 ⲛⲑⲛⲁⲩ   “when”  
 𓏏𓈖𓏮𓌙𓅯 𓈐 ⲑⲱⲛ  “donde” (where)  
+
+
+ⲑⲱq , ⲑⲟϩ , ⲑⲉϧ	≈ ⲙⲟϫⲧ mixed, stir… 
+ ⲉ-	 mix with
+ ⲛⲉⲙ- 	 mix with
+ ϧⲉⲛ-	 mix with (agent) "mische den"
+

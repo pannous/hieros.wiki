@@ -6,6 +6,10 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 𒁕𒊒 	da-ru [[dura]] eternal, lasting  
 𒁕𒊏𒀀𒋾 da-ra-a-ti darāti duraty eternal duration  
 
+𒁍 GID₂ great : to be long #ᵈarkum #ᵈarākum (“long”) 
+𒁍𒁕 SIR.DA #ᵈaraku  𒀀𒋆𒌅 a-rik-tu arc length
+
+
 𓎛 𓇳 𓎛 | eternity | dura > hurrah > #ḫrḫ ⇔ hora [[hour]]  
 
 𓎛 𓁷 𓂋 𓈐 | distant | दूर dūr дур dur دور dūr  
@@ -38,3 +42,5 @@ der < ter : aeternus “eternal”  aeviternus  *h₂eyu- ewig-[[turn]]ing
 дард dard •durat far  
 
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit bādūř [[dura]] !  
+
+𒁺𒌒 ˢdu-ub.al stable, sound <> dura top

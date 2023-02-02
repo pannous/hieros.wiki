@@ -1,11 +1,12 @@
-# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf  
+# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf
 
 σοφῐ́η sophíē Ionic  
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  
 σοφός sophós “skilled, clever”  
 
-𓋴 𓃀 𓇼 | scolars |  sophists [[sophie]] ⇔  
-𓋴 𓃀 𓇼 | scolars | speculators [[script]] sophists specialist √spectate speaking speech ⇔ savoir savant  
+𓋴 𓃀 𓇼 | scolars | sophists [[sophie]] ⇔  
+𓋴 𓃀 𓇼 | scolars | speakers speaking speech ⇔ savoir savant  
+𓋴 𓃀 𓇼 | scolars | specialist √spectate speculators [[script]] sophists
 𓋴 𓃀 𓇼 𓏤 | surveying instrument | spectroskope  
 𓋴 𓃀 𓇼 𓏤 |  spéir "sky" @Celtic  
 
@@ -13,6 +14,8 @@
 𓋴 𓃀 𓇼 𓏤 | scolars | 𐎒𐎔𐎗 spr /sāpiru/ scribe Schreiber סוֹפֵר sōp̄ēr philosopher sapiens  
 𓋴 𓃀 𓇼 𓏤 | scolars | super duper ⇔ 𒁾𒉿  ṭup-pi 𒁾𒊬𒊒 tup-šar-ru  ء د ب ʾ-d-b [[top]] 𓋴 𓃀 𓇼 sharp≈ spitz 𓇮  
 𓋴 𓃀 𓇼 𓏤 | scolars | ⇔  
+
+𒈨𒊏𒀀𒋾 sip-ra-a-ti supraty "instructions" 𓋴 𓃀 𓇼 𓄿 𓇋 𓇋 𓏛 𓏏 | teachings | speaking sbꜣyt 𓋴 𓃹 𓏪 
 
 סָפַר sāp̄ar, “to count”  
 𓎛 𓋴 𓃀 𓐎 𓏛 ح س ب ḥ-s-b ϥⲓⲱⲡ guess, count, think, reckon, rechnen ⇔ spell Gospel?  
@@ -22,7 +25,7 @@
     related to intelligence  
     related to solidification and compaction  
 
-# sharp ones  
+# sharp ones
 𓋴 𓊪 𓂧 𓏏 𓇮 Spitz ⇔ sharp spikes, sharp scholars 𓋴 𓃀 𓇼  
 𓋴 𓊪 𓂧 𓇮 | sharp | spitz, skilled, sly, spikes 𓇼  ⇔ Spieß 𓄏 𓄑  
 𓋴 𓊪 𓂧 𓅱 𓇮 | "the perceptive" | sapiens "Spitze" (elite)  

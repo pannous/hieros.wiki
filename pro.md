@@ -24,6 +24,7 @@ Excessive prefix in myriad similar forms and meanings:
 
 𐤐 piʾt "bend" pe 	𐤐 	pē 	mouth 	p [p] 	𓂋 	פף 	ܦ 	ف 	𐩰 	ፈ 	Ππ 	Pp 	Пп 𓂋 [[pro]]  
 
+𒉺𒀭 paʳan pron™ front before … 𒀭 AN < ʳαίν ≈ rayⁿ 𓇳 𓇶 𓁿 
 𒉺𒉌    pa-ni upon prono front > פְּנֵי pnéi לִפְנֵי לפני al'pne 
 𒉺𒉌𒅀 paʳni-ia pron'yo "my front" "before me" <> πρόσοψη prósopsi
 
@@ -81,3 +82,6 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 
 # in [[Front]] < im Vor…
 𓅓 𓄂 𓏤 mahir 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  <> [[mayor]]
+
+𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage 𒁍𒊑 buᵗri fodder 𐍆𐍉𐌳𐍂 fōdrą food pābulum <> Fahr Fuhre?
+

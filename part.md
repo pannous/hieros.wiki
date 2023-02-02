@@ -105,6 +105,9 @@ see [[𒁍]]
 𒉺𒊭𒊒 	pa-ša-ru ⇔  l'berasu liberar  
 𒉺𒊭𒊒 	free, to release  
 
+𒌓𒊑𒊒 par-ri-ru (dis)perse
+
+
 # [bard](axe) (Beil)
 
 𒉻𒋫𒊒 	pat-ta-ru  
@@ -128,3 +131,4 @@ see [[𒁍]]
 1. 𒁁𒁕𒀀𒄿 páddāi 파다 pada => [[part]] ⇔ Spaten  
 2. ᶴattu < 𓆷 𓄿 𓂧 𓂡  < 𓄞 𓂧 𓀜  < ขุด khùt cut  
 3. đào တူး tu   conflicting variants resolved with ø  
+

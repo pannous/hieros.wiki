@@ -21,3 +21,8 @@ vīsus vision wissen
 
 𔑀 #cum with  
 𔐿 #sub/infra below  
+
+ⲑⲱq , ⲑⲟϩ , ⲑⲉϧ	 mix, stir…
+ ⲉ-	 mix with
+ ⲛⲉⲙ- 	 mix with
+ ϧⲉⲛ-	 mix with (agent)

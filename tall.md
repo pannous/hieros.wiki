@@ -1,5 +1,5 @@
 [[𒉿]]  
-
+طول tul [[tall]] "long"
 [[tell]] talk (exaggerate)  
 طويل tawil tower  
 

@@ -14,8 +14,8 @@ Estonian: jalg leg <> walk
 
 
 لنگ leng leg limb limp lug@ Kush  
-लङ्ग laṅga “lame" => [[long]] langsam  
-𓂾 laṅga > l'[[angle]] ankle  
+लङ्ग laṅga “lame" => लंबी lambī [[long]] langsam  
+𓂾 laṅga > l'[[angle]] ankle 
 
 𓂾 legs > *leys- “to track, pursue; track, furrow, trace, trail”  
 

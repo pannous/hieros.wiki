@@ -12,6 +12,8 @@ Sumerian (𒅴[[𒆪]] EME.KU "pheme of Kur" 𒆪...𒂠 also with 2/3 middle st
 
 [[𒄥]] [[𒁲]] qur-di heroic acts  
 
+𒁺
+
 K   | [[𒋡]] |
 KU	|	[[𒆪]] |  
 KA | [[𒅗]] | kǒu 口 𒅴 kʲap@Luri Klappe "mouth"

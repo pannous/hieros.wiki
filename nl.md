@@ -16,7 +16,7 @@ Through the nulla [[𓂜]][[𓈖]] [[dual]] (no = la)
 
 𓎟 All 𒀭 ʼĒl (also 'Il, Ugaritic: 𐎛𐎍 ʾīlu; Phoenician: 𐤀𐤋 ʾīl;[2] Hebrew: אֵל ʾēl; Syriac: ܐܺܝܠ ʾīyl; Arabic: إيل ʾīl or إله ʾilāh; cognate to Akkadian: 𒀭 ilu  
 
-
+LI9	|	[[𒉈]] | NE
 
 Examples are very numerous:  
 
@@ -39,7 +39,7 @@ In general, whenever one encounters a near eastern word with 'l' it should be ch
 𒄭 GAL > hole whole [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) 𒆸 口 kou [[𓎟]] Kuhle vs 🌍 Kugel?  
 𒄭 •K-N 1. كَوْن kawn (cosmos) 2. knee  NL  
 
-# nuwaʿum ⋍ Luwian  
+# nuwaʿum ⋍ Luwian
 Neša gave rise to nešili aka Hittite.  
 The Assyrian colonists and traders who were present in Anatolia at this time refer to the local people as nuwaʿum without any differentiation.  
 

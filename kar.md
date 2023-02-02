@@ -36,7 +36,9 @@ see [[KUR]]
 [[𒆳]] KUR  
 [[𒆠]] KI®  
 [[𒄯]] ḪAR chert քար kʿar kʰɑɾ	ढुंगा kerre  ქვა kva ကျောက် kyau' quartz حجر ħája  Ħaġra kura@Peru "stone"  
+[[𒄯]] ḪAR •[[KAR]] "ring" kör karika gyűrű 고리 gori кру̑г кільце́ kilʹcé κύκλος kúklos ҳалқа halqa რგოლი rgoli
 [[𒄯]] ḫur.shan 𒄯𒊓𒉡 [[kur]]山 mountain  
+
 [[𒋼𒀀]] KAR ⋍ 𒋼𒀀 = 𒋼⋅𒀀  
 
 𐊼	66236	𐊼	102BC	CARIAN LETTER K  

@@ -223,3 +223,10 @@ kъ(n) to, towards √con [[com]]
 From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-European *key- (“to move, to impel”). Cognate with Ancient Greek κινέω (kinéō, “to set in motion, to arouse”), Latin cieō (“to set in motion, to summon”), Sanskrit च्यवते (cyavate, “to come forth, to fall down”), Albanian qoj (“to wake up”). Perhaps the original notion was "to summon", i.e. "to order someone to come" (cf. the parallel usage of English cite (“to summon (someone)”), from the cognate Latin root).  
 
 𓈙 𓈖 𓆓 𓅱 𓏏 | loincloth | šnḏwt <> ζῶμα zôma
+
+𒄿 𒀀𒄩𒉡𒌋 ya ha-nu-u to me (bring…)
+
+𒂔 ẓin zone "fields" > 田	 tián > 𒂔 	EDIN “Eden” 
+
+𒅎 𒄯 ⁿim-har nehmer nehmen "receive" √xym ?
+

@@ -10,7 +10,7 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 3rd s.m. 	|[𓆑](𓆑)	|-φ •qvr   | who,phe,phisšina,[[que]] •wer
 3rd s.m. 	|[𓆑](𓆑)	|•sn 	|𓇓𓍢 su		|sein,son,su[𓍢](𓍢) [[𒋙]] šú [[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina 
 3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si 𓋴𓏮, 𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
-1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏥 nu 		|nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu  
+1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏥 nu 		|nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu nos n̥s-mé @ PIE
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏥 tn𓏥 		|ton,thine,τιμή 𒆪𒉡 [[𒆪]] [[𒉡]]  … 𐌅𐌍  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏥 sn𓏥 		|𒋙𒌦 šúun 𒋙𒉌šúni 𒅆𒈾 šina  𐌄𐌉𐌍 semn⋍them (their)  [𐌄](ε)  
 

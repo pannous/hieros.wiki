@@ -359,13 +359,88 @@ ii 14 (walk against => ii 11 )
 𒀀𒄭𒂗𒈾𒀀 a-he-en-na-a ἐναντίος enantíos απέναντι apénanti "opposite"
 𒀸 𒆳 𒀀𒄭𒂗𒈾𒀀 ina šat aᵖ-he-en-naᵗ-a  on the opposite side
 
+𒀀𒄭 a-he… each/other
+𒀀𒄩𒎌 a-ha(mis) each other
+
 𒅁𒊒𒍪 ip-ru-zu a'broke  𒍪 ≠ 𒊩𒑑 ≈ 𒆵 𒄖 ≈ 𒄯 ≈ 𒋤 
 
 𒉌𒅔𒁖𒂵𒊏 ni-in-dag-ga-ra nous(en) take care "we will help"
 
-𒀀𒄩𒎌 a-ha(mis) each other
 
 𒀀𒆳 𒅆𒌨𒁴 amat limutti «mortal motives» "evil plans" "wicked plot" nula 𒆷 ¬[[maat]]
 
 𒋗𒍪𒁍 	šu-zu-bu  •szuabe •szalbe
 𒋗𒍪𒁍 	rescued, saved < suabe 
+
+𒅅 𒁍𒌓 ik-bu-ud ex-bud < ausbrüten "devise" (evil etc)
+
+𒀉𒁍𒁍 id-bu-buᵏ •δbuk spoke
+
+𒁉𒊑𒅔𒉌𒊓 bi-ri-in-ni-sa promise
+
+𒅅 𒊑𒈬 ik-riᶠ-mu ergreifen "capture"
+
+𒅆𒌨 𒇻𒆪 hul-lu-qu sulku? स्वकीय svakīya
+
+𒈨𒊏𒀀𒋾 sip-ra-a-ti supraty 𓋴 𓃀 𓇼 𓄿 𓇋 𓇋 𓏛 𓏏  "instructions" <> (An)sprache? speech sbꜣyt 𓋴 𓃹 𓏪 
+
+𒅁𒈩𒋩𒊏𒀀𒋾 ip-sit-sur-ra-a-ti   OR : 𒈩 ≈ 𒋰𒐈̲ ≈ 𒋃 
+𒅁𒋃𒋩𒊏𒀀𒋾 ip-sit-sur-ra-a-ti seditious work
+
+
+𒈨𒉡𒌋 me-nu-u remain, keep 𓏠 𓈖 𓏛
+
+𒆍𒊑 kit-ri caiterin' ᶜaid <> Rettung reverse
+
+𒄠𒄷𒌨 am-hu-ur macher "invoke"
+
+𒅁𒁄𒆍 ip-pal-kit   übergeht
+𒅁𒁄𒆍 ip-pal-kit •yberget forget
+𒅁𒁄𒆍 ʳip-pal-kit  revolted
+
+𒅆𒅆 abikta abject "overthrow"
+
+𒌌𒌓 ul-tú ultu "from"
+𒌌𒌅 UL-TU ultu "from"
+𒅖𒌅 IŠ-TU 
+ištu/ultu (of, *ist, since, ultima “last”?), 
+    preposition; <IŠTU> (functioning as graphic indicator of the ablative); 
+
+[missing] Ultu ≈ 𒀸𒐺𒐈 ≈ 𒐀𒋰𒐈 ≈ 𒋰𒋰𒐈 ≠  𒆤 𒋢 𒍇 𒌝 𒈩 𒋃 𒍚 𒂅 𒂆 𒄈 𒅍 𒈢𒐈 𒈣𒐈  𒊒 𒊏 𒍢  
+
+𒅆𒁺	IGI DU	IGIŠTU
+aššu (cause, because of), 
+eli (up, over, lift ↔ alive?), 
+
+𒐊𒆠𒅋𒉺𒀀 i-ˢki-il-pa-a I sailed ship
+
+𒈠𒊒𒊻𒌅 ma-ru-us-tu malus(tum) sick(ness)
+
+
+𒀸  𒆠𒆗   𒈥𒊏𒋾   𒂊𒈬𒊒  𒈠𒊒𒊻𒌅 
+ina ki-rib mar-ra-ti e-mu-ru  ma-ru-us-tu
+ina coreb' mare I-miro malos™
+in midst of the sea I saw maliciousness
+
+𒅆𒅅𒉡 si-ik-nu sinking
+
+𒀀𒁲 aⁿdi ante before <> idi ≈ 𒀉 𒀳 𒃼
+
+𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage porthiant 𒁍 𒊑 buᵗri fodder  
+
+𒉺𒀭 paʳan pron™ front before … 𒀭 AN < ʳαίν ≈ rayⁿ 𓇳 𓇶 𓁿 
+
+𒅁 𒁄 ib-pal abfall "fall/fell"
+
+𒌓𒊑𒊒 par-ri-ru (dis)perse
+
+𒌑 𒈦𒋓 u-vas-sir evasive, abandoned (verlassen)
+
+𒁺 𒌒 ˢdu-ub.al stable sound <> top "good"
+
+𒁍𒁕 SÍR.DAʳ #ᵈaraku <> [[dura]] "long"
+𒀀𒊏𒆪     a-ra-ku երկարություն erkarutʿyun երկարութիւն (erkarutʿiwn). 
+𒀀𒊏𒆪     a-ra-ku אורך אֹרֶךְ אורכא ūrkā ⇔ jɛɾkɑɾ  jɛɾɡɑɾu[[tion]] jɛɾɡɑɾuˈtʰʏn
+𒀀𒊏𒆪     a-ra-ku al'arku l'argo llargu large 𐌻𐌰𐌲𐌲𐌴𐌹 long 
+𒀀𒋆𒌅 a-rik-tu l'arc large
+

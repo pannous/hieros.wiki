@@ -10,6 +10,9 @@
 𓋴 𓈖 𓂉 𓀁 | smell | sense  
 𓋴 𓈖 𓂉 𓀁 | kiss | 𒈾𒊭𒄣  na-ša-qu  kiss “nose”  נישק nishék 𐎐𐎌𐎖 našaq 𓈖 𓌢 𓂉 reverse
 
+𒊭𒈾𒋢 	ša-na-su
+𒊭𒈾𒋢 	to sneer, scoff at
+
 ii 1 𒌑𒈾𒀾𒃻𒄣    𒄊𒅀 𒅀
 ii 1 ú-na-áš-šá-qu GÌR.II-ia  
 ii 1 ú-nose qyu    𓂻 𓏮 yo

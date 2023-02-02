@@ -2,7 +2,7 @@ see
 [[𒄯]] ḪAR "ring"
 [[𓐍]] [[circle]] [[kur]] cringe  
 [𓋪](𓋪) Kreis
-[[𓍶]]  
+[[𓍶]] 𓍲 𓈖 𓏌 𓍶 #semiri  
 [𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ sank™  
 [[𒉭]] RÍN ring/egg shape  
 
@@ -15,3 +15,5 @@ see
 
 𒊏𒅗𒋢 	ra-ka-su  Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”  
 𒊏𒅗𒋢 	to bind  ☑  
+
+𒉿𒌀𒌅 	cord, string

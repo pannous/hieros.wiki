@@ -4,6 +4,9 @@
 𒉆 •ha ה in 			𒉆𒊑𒊑 horror هَوْل hawl
 𒉆 NAM- … -ness -ing -ung ϫⲓⲛ  
 
+𒉆 nam ≈ 𓏠 Gamen in 𒉆𒊏𒍢 G'ra-zi ground
+
+
 𒉆 > 𒉅  
 
 𒉆 𒁉𒂠 nam bi.še₃ = nämlich = because of this  

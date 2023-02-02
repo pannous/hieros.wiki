@@ -13,7 +13,8 @@
 
 𒊩 SAL 𒊩𒎌 šal-meš salves save 𓋴 𓈖 𓃀 𓏜 salambus seelig (wegen leg) saalık sağlıq [[salam]]
 
-
+# causative of Lahm:
+𐩡𐩲𐩣 "L(M"  make a peace settlement
 
 
 🕊 sarampati •salampati 𓆈 | dove | salam  

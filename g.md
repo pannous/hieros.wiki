@@ -63,7 +63,7 @@ GARADINX	|	𒃱|
 GARIM	|	𒇑|  
 GAŠAM	|	𒉣𒈨𒋳|  
 GAŠAN	|	𒃽 | Geishane gyne  
-GAZ	|	𒄤|  
+GAZ	|	𒄤| GAS ≈ bar 
 GAZI	|	𒃢|  GA 𒂷 PI 𒉺  
 GE	|	𒄀| Gerste grass  
 GE2	|	𒆤|  

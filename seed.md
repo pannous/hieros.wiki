@@ -2,6 +2,7 @@
 
 Spreu sperma serum սերմ  sɛɾm [sārm](https://en.wiktionary.org/wiki/s%C4%81rm) [[𒆰]] SAMEN! sumero > numero! •NUMUN 𓈖𓈗𓈖 [[min]]  
 Sart זרע Saát [[𓇡]] Saat seed < śäktālye  zišša@Elamite  
+𒆰 ziri™ seed
 𒆰 KUL ⇔ [[𓇡]] corn [[3]] 𓂋 [[shekel]] 𓎡  
 
 𐀭	SA samen 𐀭 Sesame …

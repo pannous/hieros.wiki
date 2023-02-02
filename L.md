@@ -2,8 +2,11 @@
 
 𒐈 ≠ [[𐎍]] R ≈ L in hear™ 𒊮 ≈ 𒑊𒐈 ≈ Leib 𓄣 ♡  𒐺 ≈ 𒈜
 
+𒂖 ≈ 𒋙𒋰𒐈 EL 
+
 Other L's  
 
+[[𓍋]] ≈ [[𓍌]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç
 [[𓈖]] niL  ¬ ł/ƚ/Ր/r 0 nulla NO=LA EU/SEM  
 [[𓈖]] NiLa 0,ø [[𓂜]][[𓈖]] Null=La 𓌳𐤋לlL [[lys]]  
 [[𓂋]] Reis/Leis [[𓎫]]  
@@ -63,12 +66,14 @@ LE2	|	[[𒉌]] |
 LEM4	|	[[𒉈]] |  
 LI	|	[[𒇷]] |  
 LI2	|	[[𒉌]] |  
-LI9	|	[[𒉈]] |  
+LI9	|	[[𒉈]] | NE 
 LIB	|	[[𒈜]] |  
 LIBIR	|	[[𒅆𒂠]] |  
 LIBIŠ	|	[[𒀚]] |  
 LID	|	[[𒀖]] |  
 LID2	|	[[𒉌]] |  
+LIK | [[𒌨]]
+LIG | [[𒌨]]
 LIGIMA	|	[[𒅆𒌉𒌉]] |  
 LIL	|	[[𒇸]] |  
 LIL2	|	[[𒆤]] |  

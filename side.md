@@ -45,3 +45,4 @@ Four 2+2 [[side]]s [[𒂡]] festivals or aspects of [[Venus]] [[Ishtar]] [[𒀭]
 
 𒋗𒈨𒇻 | the left (hand, side) | 	šu-me-lu شُمال šumāl 𒆏 ϣⲙⲟⲩⲗ šmoul 𐎌𐎎𐎀𐎍 šmảl סְמָלָא‎ səmālā ܣܡܠܐ  
 
+𒋛𒀉𒊒 si-id-ru side, line (of battle…)

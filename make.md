@@ -8,6 +8,7 @@
 𒋾 TI to do [[𓁹]] 𒁕𒀀𒌋𒄿𒅖 	/dāuīs/ "eye" video :  
 𒀀𒋾	  /ati/	aja- [[make]]@Luwian 𓁹 •eye [Hittite aia-]  
 
+𒄠𒄷𒌨 am-hu-ur macher "invoke"
 
 𓅓 **im** Tanze —> danc**ing**  
 𓅓 **am** Tanzen —> danc**ing**  

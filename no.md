@@ -4,5 +4,6 @@
 𒅔𒈾;𒅎𒈠;𒅔𒉌 in-na; im-ma; in-ni	"no"  
 𒅔𒄀 in-gi negative  
 
+𒉒 NINDA … ?
 
 𔕶𔕰𔗔𔓷 ná-que-sa-ha “no-one” (not-someone/somebody 𔕶𔕰 ⇔ [[𓄥]] )  

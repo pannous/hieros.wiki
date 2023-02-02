@@ -1,5 +1,7 @@
 see, sea, look, lake  
 
+
+𒈾 𒈲 	| see, look | na-zir  ( vs 𒂔 zir ?)
 𒈾 𒋫 𒇻 	  | see, look | na-ṭa-raᵐ naṭara  
 𓈖 𓍇 𓏌 𓁹  | see, look | na-adze-urn nadzurⁿ  نَظَرَ naẓara < [mandzar]  
 𓈖 𓍯 𓄿 𓁺 | see, look | 𐌽𐌹𐌿𐌷𐍃𐌴𐌹 ?  
@@ -9,8 +11,8 @@ see, sea, look, lake
 
 𓈖 𓍇 𓏌 𓁹 | see, look | nigaristan нигаристан نگریستن negaristan نیشتن niyašten нигоҳ кардан nigoh kardan angalia  
 𓈖 𓍇 𓏌 𓁹 | see, look | NADZAR : 𐌽𐌹𐌿𐌷𐍃𐌴𐌹𐌽𐍃 𐌱𐌹𐌽𐌹𐌿𐌷𐍃𐌾𐌰𐌽 ნახვა naxva nlooks 𐌹𐌿𐌷𐍃𐌾 > נִרְאָה nir'á  
-𓈖 𓍇 𓏌 𓁹 | see, look | NADZAR : SIGHT, LOOK @arab/semit ነጸረ näṣärä نَظَرَ naẓara نظر nazár néz [𓂊](𓂊) [[𓂉]] ⇔ Netzhaut  
-𓈖 𓍇 𓏌 𓁹 | see, look | 𐌽𐌹𐌿𐌷𐍃𐌴𐌹 ⇔ naked 𐌽𐌰𐌵𐌰𐌸𐍃 𒉈𒆪𒈠𒀭𒍝 nekumanza nhɔk@Thai  
+𓈖 𓍇 𓏌 𓁹 | see, look | NADZAR : SIGHT, LOOK @arab/semit ነጸረ näṣärä نَظَرَ naẓara نظر nazár néz [𓂊](𓂊) [[𓂉]]
+𓈖 𓍇 𓏌 𓁹 | see, look | 𐌽𐌹𐌿𐌷𐍃𐌴𐌹 ⇔ naked 𐌽𐌰𐌵𐌰𐌸𐍃 𒉈𒆪𒈠𒀭𒍝 nekumanza nhɔk@Thai  ⇔ Netzhaut "capture"
 
 
 𓌴 𓁹 𓄿 𓄿 ⇔  vulture  
@@ -34,9 +36,13 @@ see, sea, look, lake
 
 nadzar : sight, look Aze nezer, Hin nazar, Per nadzar, Tur nazar, Uzb nazar / nadzara : look, watch / nattara : look, watch / nadzara : look, glance Hin nazara, Per nadzare / nashada : look for / nadzara : supervision, control Aze nezaret, Per nadzarat, Tur nezaret / nadzari : theoretical Aze nezeri, Per nadzari / nadzaria : point of view /  theory Hin nazriya, Per nadzariye, Tur nazariyat  
 
+# negative forms
 
+𒆷 𒈾𒈲 la na-zir | disregard
 
 𒆷𒈾𒋫𒇻 	la na-ṭa-lu lo¬ nadzar  
 𒆷𒈾𒋫𒇻 	be blind ???, to not see  
+
+
 
 reconnoiter  

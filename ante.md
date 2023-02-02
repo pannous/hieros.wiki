@@ -6,6 +6,8 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 
 𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those" [[article]]
 
+𒀀𒁲 aⁿdi 𒁕 idi 𒀉 IT idû yad 𓂞 > 𐩺𐩵 yd 𐎊𐎄 yd in-di ante at ad to "before" ≈ Hante "hand"
+
 𓈖 𓏏 | to | ante ⋍ anto ⋍ onto meta ?  
 𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
 𓈖 𓏏 ante an+to apposite anti 𐌰𐌽𐌳𐍅𐌰𐌹𐍂𐌸𐌹 versus face 𐌰𐌽𐌳𐌰𐌿𐌲𐌹 antagonist countenance  

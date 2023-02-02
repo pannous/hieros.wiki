@@ -29,3 +29,6 @@ suffix see [[ty]] [[on]] [[ter]]
 𓐍𓈖𓏛 [[𓄤]]𓆑𓂋  
 
 tion rarely via 𓎡 (old Teller)  
+
+𒀀𒊏𒆪 	a-ra-ku երկարություն erkarutʿyun երկարութիւն (erkarutʿiwn). 
+𒀀𒊏𒆪 	a-ra-ku אורכא ūrkā ⇔ jɛɾkɑɾ  jɛɾɡɑɾu[[tion]] jɛɾɡɑɾuˈtʰʏn

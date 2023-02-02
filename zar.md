@@ -15,3 +15,4 @@ ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord o
 𒃻𒉺𒋼𒋛 GAR.PA.TE.SI guards  
 𒑐𒋼𒋛 pa.te.si patrons ⇔ 𓉐𓉻 pharaoh  
 
+𒂗 ≈ 𒀸𒋙𒋙 ≈ 𒀸𒋙𒋙𒐺𒋙𒋙 ≈ 𒁰 deer <> zar ? 
