@@ -9,6 +9,7 @@
 𒁉 𒊑𒋾 biⁿ-ri-ti bonds
 𒑙𒊑 biⁿri bonds
 
+ⲙⲟⲩⲣ , ⲙⲉⲣ, ⲙⲏⲣ, ⲙⲟⲣ- moore
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 

@@ -1,4 +1,6 @@
-[[𒁮]] Dame (lady) δάμαρ dámar (wife)  
+ domina (“mistress of the house”)
+
+[[𒁮]] Dame (lady) δάμαρ dámar да́ма dáma (wife)  
 
 dame 𐘦 DE 𐙁 MA 𐀔 ma  
 mother 𐙁 MA 𐘦 DE®  

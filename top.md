@@ -20,7 +20,9 @@
 
 𒁾 top education : ء د ب ʾ-d-b  
 
-𒁺 𒌒 ˢdu-ub.al stable, sound 
+𒁺𒌒 ˢdu-ub.al stable, sound 
+𒁺𒁉 du-bi sound
+
 
 [[𓌥]] ظُفْر ẓufr Zopferl  < *ṯ̣upr- or *ṯ̣ipr- nail claw  𒌢 ṣuprum  
 

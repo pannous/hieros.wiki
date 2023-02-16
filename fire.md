@@ -28,6 +28,7 @@ Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Lat
 𒉈 izi [[𓍑]] #ḏ dz ts zünd  
 𒉈 zah زُجَاج zujāj შუშა šuša शीशा śīśā شیشه šiše շիշ šiš шише "glasses"  
 
+Thyr ≈ adır @ Zazaki
 
 𒁲𒉺𒊒 	di-pa-ru  
 𒁲𒉺𒊒 	torch  

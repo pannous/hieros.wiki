@@ -6,6 +6,9 @@
 [[𓌳]] scimatar ?  
 [[𔐟]]  
 
+𒋢𒈠𒆷 su-ma-la sym.alle "all together"
+
+
 𓋴 [[𓎝]] SYN / [[SYM]]  
 𓋴 𓌳 𓄿 𓄥 𓏜 | unite, join (a company), associate (with), arrive (in) |  
 

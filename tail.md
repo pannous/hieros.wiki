@@ -35,7 +35,7 @@ liʈʈik, buʈoːr	leather butt bu.ʈoːr @ Brahui
 
 𓄜 ⇔ Kerbe Keil ⇔ 𓄛 terî  
 
-[[𒌨]] ḪUL ⇔ Töle ⇔ [[tail]] / Tier?  
+[[𒌨]] ḪUL ⇔ 𓃡 Töle ⇔ [[tail]] / Tier / del @ [[Zazaki]]
 
 de lape تعلب taʿlab תעלא taʿlā ([[fox]])[[tail]]  
 

@@ -117,6 +117,9 @@ Secured @ Kerker = [[Kur]]
 
 Unfortunately there were strong (linguistic) connections between [[child]] and serf / [[slave]]  
 
+# slave "hand"
+𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?
+
 𒅈𒁺 	ʸar-du  
 𒅈𒁺 	servant, slave  “yard guard”  
 

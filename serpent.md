@@ -1,11 +1,14 @@
-**Serpent** < bend,bunt ثُعْبَان ṯuʿbān Thuban ⲧϩⲟϥ ϥⲉⲛⲧ  
+**Serpent** < bend,bunt ثُعْبَان ṯuʿbān Thuban ⲧϩⲟϥ ϥⲉⲛⲧ سَرُپھ saruph سَرُف saruf 
 
 𓋴 𓄜 𓃀 [[𓆓]] 𓏏 particoloured snake  
 𓋴 𓍋 𓃀 𓏏 𓆙 | particoloured snake  
-𓋴 𓃀 𓇋 [[𓆚]] rebel-serpent (a demon)  
+𓋴 𓃀 𓇋 [[𓆚]] rebel-serpent (a demon) সাপ xap
 𓋴 𓌬 𓏏 𓆗 guiding serpent (of god)  
 
+𓋴 𓄜 𓃀 culiebra  > cobra™
+
 # 𓋴 𓄜
+𒋛𒊒 	si-ru serpent #šerah 
 ṣēru “snake” [[𒈲]][[𒈶]] ⇔ θήρ [[𓄛]]  
 
 SÍR 𒁍 serpent 𒋤 [[𒈲]] 𒉽𒀸𒑓 AŠ.PAB.BAN2 𒉽𒍗𒑓 PAB.BADᵒⁿ python  

@@ -59,6 +59,7 @@ word | meaning | preserved variants
 𒅕𒁀 	er-ba | [[𓊖]] 40 | ኣርባዓ ʾarbaʿa ארבעין arb‘īn  אַרְבָּעִים arba'ím  
 𓂋 𓂧 𓂾 | steps | د ر ج	d-r-ʒ	step ⇔ Trab, direction  
 𓂋 𓐍 𓏏 𓂝 | wash (clothes) | רָחַץ rakháts رَحَضَ raḥaḍa ⇔ rect… reinige rags ر ح ض r-ḥ-ḍ رَجِسَ rajisa dreck  
+𓎛 𓆑 𓄿 𓅂 𓆙 | snake| Hafa أَفْعَى ʾafʿā חויא ḥewyā
 
 preserved proper nouns:  
 𓃀 𓅮𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋  lake ‘bairkati Arabic ‘Birket‘ !! بركة vs البحيرة  

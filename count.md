@@ -11,6 +11,9 @@
 𒌋𒌆𒌅 	tul-tu √tilt ትል təl دُودَة dūda “worm”          ⇔ tell  
 𒌋𒌆𒌅 ⋍ •𒆪𒌅 কীট kiṭ ⋍ quod < quant ϥⲉⲛⲧ 𓆑 𓈖 𓍿 𓆙 ⇔ count  
 
+𒈪𒉡𒌅 	miʳnu "count" <> Menge Minute minor vs
+
+𒆪𒄯𒊒 	ku-mur-ru amoren "count" @ Zazaki
 𒆪𒄯𒊒 	ku-mur-ru +more  
 𒆪𒄯𒊒 	addition  
 

@@ -6,7 +6,7 @@ great < gravitu < 𒆏 𒌅 kab-tu [[capital]] <> [[super]]™
 [𓅨](𓅨)  
 𓋴𓂋[𓃱](𓃱)  
 [[𓄊]]𓋴𓂋𓂡   ⇔ [[Kraft]]  
-خ ي ر	ḵ-y-r	kyrie:great,good ⇔ 𓄣 heart  
+خ ي ر	ḵ-y-r	kyrie:great,good ⇔ 𓄣 heart gırd@zazaki
 𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- “strong, powerful”  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu) [[α]]!  
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | [[Kraft]] ⇔ great?  
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | al-ʾakbar < كَبِير kabīr כַּבִּיר  

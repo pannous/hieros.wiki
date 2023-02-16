@@ -5,9 +5,10 @@
 𓌃 𒈬𒁺𒇻   mu-du-lu “a pole” ⇔ ma.tall?  
 
 [𓌶](𓌶)  
-  MASTENTE: '𓅰',  
-  MASTERN: '𓌳',  
-  MAST: '𓊢',  
+[[𓌳]]  MASTERN: '𓌳',  
+[[𓊢]]  MAST: '𓊢',  
+[[𓅰]]  MASTENTE: '𓅰',  
+
 
 𓅓 𓆓 𓏏 | oil | Mast… mischt ⇔ miDad@Arab medad@Pers ++ JNA mshkh, mishkha / owl : oil / +++ƒ? deep!? /  
 

@@ -1,6 +1,6 @@
 # dumu
 
-𒌉 DUMU :
+𒌉 DUMUⁿ doman@Zazaki@Turkey@IE <> toğım "seed"
 
 𔐰𔗐𔑿𔗬 Du.ni.mu.wa •δunmu ⋍ Dumu 𒌉  
 

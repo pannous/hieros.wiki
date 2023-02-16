@@ -1,4 +1,4 @@
-𒌨𒁍𒌑 ḪUL.araku large 
+𒌨𒁍𒌑 ḪUL.araku large <> [[𒁍]] [[long]]
 𒀀𒊏𒆪 	a-ra-ku al'arku l'argo llargu large / [[long]]
 𒀀𒊏𒆪 	a-ra-ku אורכא ūrkā ⇔ jɛɾkɑɾ  jɛɾɡɑɾu[[tion]] jɛɾɡɑɾuˈtʰʏn
 𒀀𒊏𒆪 	a-ra-ku երկարություն erkarutʿyun երկարութիւն (erkarutʿiwn). 

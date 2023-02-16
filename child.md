@@ -1,15 +1,33 @@
-infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child  
+𓇋 𓈖 𓊪 𓅂 infant ≈ imp [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child
 
-𔐰 child Göre ⋍ 𓂧 χειρό  
-𔐱 child Kind ⋍ 𓂝 Kante  
-𔐰 kid ⋍ qātu ⋍ 𓂧  
+𓄟 𓋴 ≈ 𒌉 𒎌 #mariˢ ≈ Marias Moses Marien [[𓆣]]
+
+𓐍 𓇋 𓇋 𓀔 
+𓄡 𓇋 𓇋 𓂋 𓀔
+
+# Kerl ≈ girl
+𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?
+𔐱 child Kind ⋍ 𓂝 Kante [[kin]] កូន koun ᱜᱳᱱ gon [[gene]] 仔女 zai2 neoi5 τέκνον téknon  
+𔐰 kid ⋍ qātu ⋍ 𓂧 ча́до čádo <> chick keiki چک cukk çağa qeç@Zazaki শিশু śiśu 𓌢 𒋀 šeš 
 𔐱 lad ⋍ yaldá ⋍ 𓂝 yad  
 
-𔐱 don ⇔ dumu  𔐱𔕬𔗬𔑰𔖱 daughter FILIA dú/tú-wa-ta-r  
+# domus
 
-𒄥 ⋍ 𒄨 GUR Göre kurio KAL child  
+𔐱 don ⇔ 𒌉 dumu doman@Zazaki@Turk@PIE diq  𔐱𔕬𔗬𔑰𔖱 daughter dú/tú-wa-ta-r дитя́ ditjá дете́ deté tut dziecię "child"
+
+𒄥 ⋍ 𒄨 GUR Göre 𐕘𐔰𐕙 ġar kurio KAL ကလေး ka.le: child  
 𒆗 ≈ 𒄨 g̃uruš Göre kurio 𓂓 KAR "young man, adult male worker"  
 𒆗 = 𒄨 GURUŠ groß KALAG [[kraft]]ig DAN strong ⇔ [KUR](kar) GURUŠ3   𒍀  
+
+# लड़का laṛkā lorek@Zazaki@Turkey@IE
+𒆷𒆪     la-ku Lakai ⇔ lad ⇔ le'child  
+𒆷𒆪      (young) child, suckling, weak  
+𒆷𒄖    la-gu® <> ልጅ ləǧ lad Göre
+𒆷𒄖    child, dirt, scale, scum
+
+# la'dirt
+𒀀𒆷𒁺   a-la-du وَلَد walad ወልድ wäld יַלְדָּה yaldá ওলদ olôd child, lad
+𒀀𒆷𒁺   to give birth (to)
 
 # child ⇔ creature procreation
 
@@ -36,6 +54,12 @@ infant [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chi
 𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏  
 Kurdish zurryet “progeny” ⇔ ذُرِّيَّة ḏurriyya @ Arabic “progeny” ⇔ ذَرارِي ḏarārī, “children”  
 
+# 𓄟 𓋴 𓀔 Marias ⇔ Marien 𓆣 𓀔
+𒀀𒄯𒊒   a-mu-ru toponym for Syria and the West, younger child
+𒀀𒄯𒊒   Amorite(s), Amurru, junior, cultic performer
+лъимер l'imer Lümmel
+Greenlandic: meeraq <> meeqqat ma.qātu ⋍ 𓂧 ча́до čádo 𔐰 kid 
+Guaraní: mitã
 
 # chérie
 𒍢 𒄭𒊑𒋙 ṣe-ḫe-ri-šú his childhood
@@ -80,7 +104,16 @@ Unfortunately there were strong (linguistic) connections between child and serf 
 [𓋴](𓋴) [𓆓](𓆓) 𓏏 𓀔 Gast guest , foster child  
 
 
-# 𓀔 Bube 𓅭 𓏏 bat in
+# Firstborn 𐍆𐍂𐌰𐍃𐍄𐍃 frasts <> [[pro]] [[proto]]
+
+παῖς paîs fils < παιδί
+
+# [[Born]] > בֵּן ben
+ٻارُ ḇāru 𐌱𐌰𐍂𐌽 barn børn бер ber бала bala ٻال ḇāl Balg bocah putra 𓅭𓇳 
+
+𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : petite [[𐎄]] बेटा beṭā बेटी beṭī παιδί paidí παίδιον paídion בַּת bat [[born]] bambino pikin 
+
+# 𓀔 Bube 𓅭 𓏏 bat बेटा beṭā in
 𓈞 𓋴 𓀔 | sit | a-šib; a-ši-ib; a-ši-bat; a-ši-bu; a-ši-bu-ti; a-ši-bu-ut; a-šib-ut  
 𓈞 𓋴 𓀔 | sit | 𒀀𒈨; 𒀀𒅆𒅁; 𒀀𒅆𒁁; 𒀀𒅆𒁍; 𒀀𒅆𒁍𒋾; 𒀀𒅆𒁍𒌓; 𒀀𒈨𒌓  
 𒀀𒅆𒁍 wāšibu "one who sits" "inhabitant" Ansässiger  
@@ -104,7 +137,10 @@ khered ⇔ 𓎼 𓂋 𓀁  خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ
 
 [Genesis](Genesis) [𓅬](𓅬)[𓅭](𓅭)[𓁒](𓁒)[𓄟](𓄟)[𓈖](𓈖)𓄠𓋤[Moses](Moses)  
 
-𒆷𒆪    la-ku Lakai ⇔ lad ⇔ le'child  
-𒆷𒆪    (young) child, suckling, weak  
 
 ⳣⲱⲙ   ouōm  𓃹 𓈖 𓅓 𓀁 !?   <<<<  
+
+# [[nu]] 𒊩 niña niño nen nena
+τέκνον téknon
+
+Zazaki<PIE qeç diq tut, lorek, doman

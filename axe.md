@@ -10,6 +10,8 @@
 𒂆 AGA₃ ax  
 𒂇 AGA axe  
 
+𒍏𒄩𒍣𒅔 {urud}ha-zi-in "axe" <> adze
+
 Three near perfect matches for “axe”  
 1. 𓐍 𓊪 𓈙   								kirvis@Balt √[[kerb]]  
 2. 𓈘 𓈖 𓃀 𓈔             ἀξίνη axínē Äxten…  

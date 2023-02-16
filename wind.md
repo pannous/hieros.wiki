@@ -198,3 +198,5 @@ Phoenix 凤 feng < 烏 隹 𓄿 [[π]]nix < [[niao]] 鸟 𓈖𓇋𓅱𓅦
 # sailors
 𓂙 𓈖 𓏌 𓅱 𓀀 
 𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 	sailors, workmen 	Afrikan < Ap.Row <> Hapiru
+
+rızgar @ Zazaki

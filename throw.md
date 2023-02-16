@@ -5,6 +5,7 @@
 𓀒 ⇔ [[𓀢]]  
 
 𓋴 𓐍 𓀒 | throw | ⋍ •scrow  
+𓋴 𓐍 𓀒 | throw | çekerden @ Zazaki
 𓋴 𓐍 𓀒 | throw | •sqir >  швыря́ть švyrjátʹ  
 𓋴 𓐍 𓀒 | throw | •sqrt ⇔ շպրտել šprtel ⇔ [[separate]] spartan sport ?  
 𓋴 𓐍 𓀒 | throw | •sqit ⇔ кіда́ць kidácʹ kutupa قَذَفَ qaḏafa ciepać?  

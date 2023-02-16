@@ -1,10 +1,13 @@
 # [[𓁶]] 𓊪 top ⇔ Haupt [[𓁷]] [[capital]]
 
-𔐉 #caput head  
 
-capital > cephal > Kopf™ > Haupt > head  
+PIE *ḱerh₂- 	sere	𐭫𐭥𐭩𐭱𐭤  سر sar	"head"
 
 kokë, krye, krenë	"kuck "Kugel" crown cranial "head" @ Albanian <> Gurgel
+
+𔐉 #caput head  < •carput 
+
+capital > cephal > Kopf™ > Haupt > head  
 
 𒁺𒋗 	kub-šu √Kopf cephal [[𓁷]]  
 𒁺𒋗 	headcloth, quartz, turban  

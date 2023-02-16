@@ -15,6 +15,8 @@
 [𓅡](𓅡) Pfauchen (hiss)  
 [𓅰](𓅰) Mast?  
 
+𒄷 mıriçık @ [[Zazaki]]
+
 𓎻 𓅡 𓏱 | soul, BA | ⲯⲩⲭⲏ psycho-moral מוסרי musarí 𒄷 mušen [[musen]]
 
 𒈬𒅆 MU.ŠI midnight µnight µäuge 𓅓𓁹

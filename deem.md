@@ -19,3 +19,5 @@
 [[𒁴]] DIM 𒁴𒈬 tim-mu Turm = post, pillar, pole; (legal) binding, bond, knot ⇔ deam sym  
 
 𒋫 𒍑 𒋫 ta-us₂-ta Testament law
+
+𒌤𒂊𒈬𒊓 de-e-mu-sa the-news (of…) <> deem

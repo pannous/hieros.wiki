@@ -93,6 +93,8 @@ LUL	|	[[𒈜]] |
 LUM	|	[[𒈝]] |  
 LUNGA3	|	[[𒋋]] |  
 
+𒌨 ḪUL / LIQ 
+
 UL:
 UL  [[𒌌]]
 ULU3  𒍇

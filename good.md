@@ -2,6 +2,8 @@
 
 𓋴 𓇋 𓎛 𓃶  noble, good ≈ [[goat]] 贵族 guìzú “noble”
 
+𓋴 𓄤 𒋢𒋻𒌅 su-qut-tu  "beautiful" 𒋻 qut ≈ gut 𓄤 [[good]]
+
 𒆯 KU7 / KUD good  
 𒄞 GUD 𒋭 good #LAL  
 𒋫 TA  𒋭 [[top]]  

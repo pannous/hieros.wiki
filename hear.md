@@ -15,8 +15,10 @@
 
 # ism
 𒅖𒈠𒀀 iš-ma-a "hearing"
+𒅖𒈠𒀀 ʰiš-ma-a ≈ aşnawen ≈ 𐌷𐌰𐌿𐍃𐌴𐌹𐌽𐍃
 
 𓆓 𓄔 хъусын qusyn @ Ossetian < Skythian  
+𓆓 𓄔 хъусын qusyn @ Goschen goş @ [[Zazaki]]
 
 𒊺𒈬 	fat, grease, to hear  
 

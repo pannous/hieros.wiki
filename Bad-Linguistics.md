@@ -213,6 +213,9 @@ https://en.wiktionary.org/wiki/%CE%B1%E1%BC%B0%CE%B3%CF%85%CF%80%CE%B9%CF%8C%CF%
 …  
 …  
 
+"irregular pattern PIE *k > Proto-Germanic *k"
+
+
 …  
 
 

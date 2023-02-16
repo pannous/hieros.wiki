@@ -5,6 +5,9 @@
 [[𓃹]][[𓃺]] Being < 𒂗 [[𓆤]] 𓆥  
 [[𓆑]] [[𒁉]] Be Being, Es Bist  
 
+𒅁𒁀𒋛  ib-ba-si be/sei
+𒁀𒀾𒋢𒌑 ba-as-su-u2 was/sei / were 
+
 𒋙𒉡𒋾𒈠 šunūtima ‘sent … that were with him‘  
 
 𓃹 𓏤 [[izan]] @ basque  

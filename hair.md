@@ -27,6 +27,7 @@
 # mat Matte 𓃶 𒈧
 Latvian: mats մազ maz
 
+𓃀 𓂓 𓁸 | lock of hair |  bu.khair bu.hair beard por	 "hair"@[[Zazaki]]
 𓃀 𓂓 𓁸 | lock of hair | pužža	Brahui puʈ, Baluchi phut <> braid beard @ Kurd
 <>
 𓈖 𓃀 𓂧 𓏏 𓁸 | tress (of hair) | ana-… ana-braid  бөҙрә böðrä прядь prjadʹ Bund (b+hand)  

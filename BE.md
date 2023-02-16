@@ -2,6 +2,7 @@
 
 𒅁𒁍𒌑 ib-bu-ú be
 𒅁𒁀𒋛  ib-ba-si be/sei
+𒁀𒀾𒋢𒌑 ba-as-su-u2 was/sei / were 
 
 
 From Proto-Indo-European *bʰuH-  

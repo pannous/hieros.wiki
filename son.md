@@ -25,3 +25,6 @@ Latin gentilis “of the same family or clan”, from gens “[Roman] clan”
 
 𒂊𒈬_𒊒 	ʱe-mu seḫ-ru  
 𒂊𒈬_𒊒 	son-in-law  Heim sœur ( swésōr Geschwist)  
+
+
+𓅭𓇳 sun tici <> child = dziecię τέκνον téknon

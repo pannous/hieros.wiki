@@ -1,8 +1,9 @@
 [[𓁹]] 𓁿
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮  
 
+
 𓌵 𓌳 𓁹 𓂋 𓄿 mira 
-𓌵 amār 𒀀 𒈥
+𓌵 amār 𒀀 𒈥 <> 
 𓌵 āmur 𒀀 𒄯
 𓌵 amurma 𒀀 𒄯 𒈠
 𓌵 āmurma 𒀀 𒄯 𒈠
@@ -26,3 +27,5 @@
 𓌵 𒇷 𒄯 𒈠
 𓌵 lūmur 𒇻 𒄯
 𓌵 tannammaru 𒁺 𒉆 𒈠 𒊒 
+
+𒀀𒋫𒈥 a-ta-mar video.[[moyr]] I have seen √[[mir]]

@@ -42,7 +42,7 @@ fig
 
 𓋴 𓌉 𓆓 𓇶 S-P-T sapêd… [ash](causative)-white shining strahlend  
 𓋴 𓈙 𓊪 𓇳 S-P-R saphir… 𓋴 𓃀 𓄿 [[𓇼]] 𓇳 [s](causative)-pyro  
-𓋴 𓈙 𓊪 𓇶 | be white, be bright| سپید sapêd spyt સફેદ saphed श्वेत śveta swhite سفید safid सफ़ेद safed сафед  
+𓋴 𓈙 𓊪 𓇶 | be white, be bright| سپید sapêd spyt સફેદ saphed श्वेत śveta swhite سفید safid सफ़ेद safed сафед sıpe® silver
 𓋴 𓈙 𓊪 𓇳 | be white, be bright| • sysphyra  
 𓋴 𓈙 𓊪 𓇶 | be white, be bright| ⇔ aspen espen™  
 𓋴 𓈙 𓊪 𓇳 | be white, be bright| ⇔ sheep Schaf Schwan swan savant = weise  

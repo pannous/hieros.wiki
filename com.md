@@ -230,3 +230,4 @@ From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-Euro
 
 𒅎 𒄯 ⁿim-har nehmer nehmen "receive" √xym ?
 
+𒋢𒈠𒆷 su-ma-la sym.alle "all together"

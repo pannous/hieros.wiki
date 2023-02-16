@@ -3,7 +3,7 @@
 [[𒁶]]𒋾 kimtu  𒁶𒌅 	kim-tu common kin'dom “family”  
 [[syn]] [[com]] [[gyne]]  οικογένεια oikogéneia  
 
-
+goni "blood" @ Zazaki
 
 𒌺 UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )
 

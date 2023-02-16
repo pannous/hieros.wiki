@@ -444,3 +444,12 @@ in midst of the sea I saw maliciousness
 𒀀𒊏𒆪     a-ra-ku al'arku l'argo llargu large 𐌻𐌰𐌲𐌲𐌴𐌹 long 
 𒀀𒋆𒌅 a-rik-tu l'arc large
 
+
+𒆷𒆪     la-ku Lakai लड़का laṛkā ⇔ lad ⇔ le'[[child]]  
+𒆷𒆪      (young) child, suckling, weak  
+𒆷𒄖    la-gu® <> ልጅ ləǧ lad Göre
+𒆷𒄖    child, dirt, scale, scum
+
+𓎟 𒃮𒁉 gab-biˡ "all" ≈ 𓎡 cup / Kelle
+
+𒌤𒂊𒈬𒊓 de-e-mu-sa the-news (of…)

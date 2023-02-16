@@ -27,7 +27,7 @@ Three different innovation events relating to **fire**:
 * 100 ka: **Funerals** (in the form of **burial**) in [Israel](https://en.wikipedia.org/wiki/Burial#History)/[Kenya](https://www.reuters.com/lifestyle/science/childs-burial-78000-years-ago-kenya-was-homo-sapiens-milestone-2021-05-05/)[34]  
 * 90 ka: **Harpoons** in the Democratic Republic of the Congo.[35]  
 * 77 ka: **Beds** in South Africa[36] **Artistic markings** **counting**?  
-* 70-60 ka: Oldest **arrows** (and evidence of bow-and-arrow technology), and  
+* 70-60 ka: Oldest **arrows** (evidence of blow-arrows, throw-arrows, spear-heads or bow-and-arrow technology)  
 * 70-60 ka: oldest **needle**, at Sibudu  
 [Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)  
 * ? ka Baskets and nets  

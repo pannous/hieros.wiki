@@ -138,3 +138,5 @@ Hittite: 𒈪𒅀𒄷𒉿𒀭𒍝 (miyaḫuwanz) <<< motuʻa
 
 стари́й (starýj)
 ئەسكى‎ (eski)
+
+𒆷𒁇 𒁄𒂊 la-bar pal-e "long life"
