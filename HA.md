@@ -1,7 +1,7 @@
 ה  
 # HA
 
-𒄭 𒀭 HA •Hel
+𒀪 𒎗𒐀𒁹 ≈ 𒄭𒀭 HA₂ •Hel 𒄭 𒀭
 
 [[𒄩]] ḪA® Karpfen Coy  
 [[𒄷]] ḪU Huhn  

@@ -19,7 +19,7 @@ JA	𐎩	J	Jan 𐎩♀! 𐎺𐎩 Vian	TJ	LLian
 YA	𐎹	YA	ƒ? IG/IC/IK ??		
 KA	𐎣	K/C	Ca 𐎕 vs 𐎔 pica		
 LA	𐎾	L	↔ 𐎼Ra 𐎎𐎍		
-MA	𐎶	aM / Ma	Mata𐎶𐎠𐎫𐎠	𐎎𐎍 Lam	
+MA	𐎶 	aM / Ma	Mata𐎶𐎠𐎫𐎠	𐎎𐎍 Lam	MU 𒈬 ≈ 𒀸𒀹𒑋 ≈ 𐎶 ≈ 𒋰𒋰𒐈 ≈ 𒌝 UM ≠ 𒁾 ≈ 𒇹𒐈 ≈ 𒋰𒐈 TAB.L ≈ 𐎫 TA 𒋙𒋰𒐈 𒂖 EL
 MI	𐎷	Mi?			
 MU	𐎸	Mu?	Khm? 𓆎 		
 NA	𐎴	N	N, Na, Nia, Naun vs 𐎡 IN / IL	CN!	

@@ -7,8 +7,14 @@
 [[𓊖]]  
 𔕝  
 
-𔕇 𔕈 𔕆 𐘾 𐀏 KA 𐊨 Q  
+𔕇 𔕈 𔕆 𐘾 𐀏 [[KA]] 𐊨 Q [[KAR]] [[KUR]]
 
+крьстъ krĭstŭ cross жӏара žˀaraˢ ჯვარი ǯvariˢ дзуар ᵈʒwar < •t'bir <  𒐊𒋼𒄵 i-te-bir ? <> צלם ? 
+
+cross+bir 𒄵 <> çarpı® чалипо čalipo چلیپا čalipâ <> carpet calif 
+
+𓊵 𓏏 𓊪 𐀲-𐀟-𐀊 	ta-pe-ja τάπης tápēs tapes tapestry tapis tapiz ταπήτιον tapḗtion Teppich
+𓂓 𓏤 𓅷 𓏤 𓍘 𓇋 𓍱 𓏪 ⲕⲟⲩⲫⲁⲧ carpet [[ⲩ]] < •tarpeth 𐂦 ≈ 𓊵 𓏏 𓊪
 
 𒀾 [[gunu]] 𓐍 󴢑 󴢏 kunu Ϧ khrunu crossing?  
 
@@ -19,6 +25,7 @@
 [[𓐩]]  
 [[𓊮]] kiln  
 
+cross ≈ խաչ xačʿ хъанч qanč
 
 𓆱 ḫt “wood” ᵏRute rod rood “cross” ☑  
 
@@ -30,3 +37,5 @@
 
 𓍑 𓄿 𓏴 𓊛 | ferry (one across), cross (sky)  
 𓋴 𓍋 𓃀 𓏛 𓀜 | © cross (water) |  
+
+c <> t in crossᵃˡ ≈ truśul

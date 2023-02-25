@@ -11,6 +11,9 @@
 𔐰 kid ⋍ qātu ⋍ 𓂧 ча́до čádo <> chick keiki چک cukk çağa qeç@Zazaki শিশু śiśu 𓌢 𒋀 šeš 
 𔐱 lad ⋍ yaldá ⋍ 𓂝 yad  
 
+# [[kin]]
+𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | 𓐍 𓈖 𓌰 KINᵈ…  𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]]  
+
 # domus
 
 𔐱 don ⇔ 𒌉 dumu doman@Zazaki@Turk@PIE diq  𔐱𔕬𔗬𔑰𔖱 daughter dú/tú-wa-ta-r дитя́ ditjá дете́ deté tut dziecię "child"

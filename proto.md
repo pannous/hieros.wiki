@@ -29,6 +29,9 @@ Excessive prefix in myriad similar forms and meanings:
 𒌑 ʳúᵈ root / reed 𒊑𒐊𒌅 ri-i-tú rītu "pasture" etc <> π[[raš]]
 𒌑 ʳúᵈ արոտ arot "pasture" < prat prado [[proto]] prairie <>  βοτάνη botánē νομός nomós "pasture" !!
 
+𒊕𒌅 ᵉris-tu erst < first (born)
+𒀀𒊓𒊑𒁺 ᶠa-sa-ri-du first [[1]] proto 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 Protheus 𓏌 𓏌 𓏌 𓅱 𓇯 𓈗   𒀀 ≈ 𓏌
+
 
 [[𒁇]][[𒈬]]  ⋍ 𓉐 𓂋 𓏏 𓇳 ( Mišil Šatti, [first](proto) [[season]] ⇔ [[proto]] )  
 

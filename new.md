@@ -8,7 +8,10 @@
 [[𓌴]] 𓁹 𓄿 𓅱 / [[𓌳]] 𓄿 𓅱  
 [[ambi]]valent  
 ⲙⲃⲉⲣⲓ    newly, recently  
-ⲛⲃⲉⲣⲓ    (ⲓⲣⲓ make) new , renew  
+ⲛⲃⲉⲣⲓ    (ⲓⲣⲓ make) new , renew "neuern" 
+
+𓄤 fair ≈ früh in 𓄤 𓀀 𓏥 | young men, recruits | прызыўні́к pryzyŭník
+𓄤 novair ≈ nova in 𓄤 𓀀 𓏥 навабра́нец navabránjec "recruits"
 
 𓂋 𓈖 𓊪 𓆶 𓆰 renew  
 ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  (√ⲃⲉⲣⲓ pure,new)  
@@ -20,7 +23,7 @@ new moon 𓊪 𓊃 𓂧 𓈖 𓇷 ⇔ 𓊪 𓋴 𓆓 “nine” •pičid > ви
 𒂊𒁲𒋗 	| new | ᵏe-de-šu חָדָשׁ khadásh [[ge]]tāzā ताज़ा керда kerdas !  
 
 ⲕⲉⲛⲏ, ⲕⲉⲛⲟⲥ ↔ ⲕⲁⲓⲛⲟⲥ  ⲕⲉ/ⲕⲁⲓ? new  <⇔>  
-ⲍⲉⲛⲉⲁ   🇬🇷 f. new, recent : genea [[ge]]new genial  
+ⲍⲉⲛⲉⲁ   🇬🇷 f. new, recent : genea [[ge]]new the new genial  
 ⲍⲉⲛⲉⲁ   🇬🇷 f. race, family, generation ↔ genos, kin  
 
     𒈾𒀀𒌑𒉿𒋾		na-a-u₂-wa-ti /nāúwati/ (ablative-instrumental) new  

@@ -10,9 +10,11 @@
 𒂊𒁍  e-pu  𒁍 buᵏ bake 𒁍 buˡ “full”  
 𒂊𒁍  to bake, to be thick ⇔ Gebäck bulk  
 
+𒂊𒁍𒍑 e-bu-us erbaut (he)built
+
 opus [[𓆣]] schaffe shop opera opfer operation  
 
-# [[𓂡]] opus in  
+# [[𓂡]] opus in
 𓂝 𓍯 𓂡 ha[rob]]ˢ 𒄷𒁍𒌓 ʳḫubut  (ˢ≈𓋴 in 𓂡 opus)  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” κουνούπι kounoúpi [[𓌰]]  
@@ -36,7 +38,7 @@ baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτ�
 ⇔ faz potentat fait effekt able ⇔ beetle [[𓆣]]  
 ⇔ [[bear]] [[being]] 𒁀𒉌  
 
-# semi unfamiliar suffix -up : [[cut]][[up]] …  
+# semi unfamiliar suffix -up : [[cut]][[up]] …
 ר־כ־ב r-c-b •rück[[up]]  
 ר־כ־ב r-c-b Arabic رَكِبَ rakiba, “to embark” and Ugaritic 𐎗𐎋𐎁 rkb, “to ride, to mount”  
 רָכַב rakháv  

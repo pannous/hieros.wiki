@@ -1,7 +1,8 @@
 [[𓎟]] Napf vs [Nabu](https://en.wikipedia.org/wiki/Nabu) (God)  
 [[𓋞]] [[🌣]] [[𓇯]]  
 [[𔕒]] NEPOS nephew grandson descendant  
-[[𒀝]]
+[[𒀝]] Nabûᵏ <>
+[[𒀮]] NAB 
 
 𓎟 nb "Lord" in Egyptian  
 𒈾𒀊𒅕 napir "god" in [[Elamite]] 𒈾𒉈𒅁  

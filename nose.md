@@ -10,6 +10,13 @@
 𓋴 𓈖 𓂉 𓀁 | smell | sense  
 𓋴 𓈖 𓂉 𓀁 | kiss | 𒈾𒊭𒄣  na-ša-qu  kiss “nose”  נישק nishék 𐎐𐎌𐎖 našaq 𓈖 𓌢 𓂉 reverse
 
+
+𒅯 KA x KAK, KIR14 = nose :
+𒅗 KA KIR₄ ცხვირი čʰxviri	хамар khamar จมูก camùuk "nose" སྣ་ཁུག sna khug 	snout <> 𒅗 KAG
+𒅗 KA քիթ	kʰitʰ	кӏыт-ы́р ḳɨt-ɨ́r خشم ḵešim xēš "nose" <> 𒈾𒊭𒄣 na-ša-qu 𓈖 𓌢 𓂉  נישק nishék 𐎐𐎌𐎖 našaq 
+
+𓋴 𓌢 𓈖 𓂉 | snout | gamna® ≈	хамар khamar (excessive reading)
+
 𒊭𒈾𒋢 	ša-na-su
 𒊭𒈾𒋢 	to sneer, scoff at
 

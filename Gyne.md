@@ -34,3 +34,5 @@ Female syllable ⇔ [[con]]sort [[kin]]
 𓊃 𓈙 𓏮 𓅹 | nest | zhnízdo @ CES > гнездо́ gnezdó > घोंसला ghonslā  ⇔ [[gyne]]shto!!  
 
 gymne •gymene sym-[[man]]  
+
+𒌍 𒌋𒌋  [[sin]]niš  gynes women <> yin 阴

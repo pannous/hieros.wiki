@@ -1,6 +1,6 @@
 SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖𓂝 and :  
 
-[[𓌢]]𓈖𓏮 kin ⇔ 𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue (blood) 血 xuèn  
+[[𓌢]]𓈖𓏮 [[kin]] ⇔ 𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue (blood) 血 xuèn  
 [[𓌢]]𓈖𓏮 ⲥⲛⲁⲩ = two 2 ⇔ ⲥⲛⲁⲩϩ ↔ ⲥⲱⲛϩ bind 𓊃  
 [[𓄥]] scam 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 unite, join  
 [𓊃](𓊃) zam cym sym سَوِيًّا sawiyyan [[𓊃]] zusammen (iconic sys-symmetry and duplication)  

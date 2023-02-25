@@ -1,5 +1,7 @@
 [[com]]  𓃹 𓈖  
 
+[[kin]]
+
 ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind
 ϫⲓⲛⲥⲱⲛϩ 	 m. binding
 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison

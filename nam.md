@@ -9,6 +9,8 @@
 
 𒉆 > 𒉅  
 
+𒉆𒈠 nam-ma nämlich "one another"
+
 𒉆 𒁉𒂠 nam bi.še₃ = nämlich = because of this  
 
 [[𓏛]] [[MAN]] < nomen > [[NAM]] 𒉆 omen name  

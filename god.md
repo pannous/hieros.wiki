@@ -26,7 +26,9 @@ good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬�
 𓎟 ≈ 𓇳  @ 𜎂𜎯𜏳𜒋𜎊         Napirriša "Great God" 𒀭𒌓  
 
 𒌗 ≈ 𒎕 PIR is similar to late forms of the sun sign:  
-𒌓 ≈ 𒑊𒁹  
+𒌓 ≈ 𒑊𒁹 UTᵒⁿ 𓇋 𓏏 𓈖 [[𓇳]] υθν [[天]] tiān [[2]] ΘΩΝ θων θυν > 𐤏υν > [[sun]]
+𒌓 ≈ 𒑊𒁹 UTᵒⁿ 天 tiān ti[[tan]] 帝 Dì 𐀪 [[don]] deon theon [[god]]  
+
 
 # [[Mars]] as main god and title
 

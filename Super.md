@@ -2,6 +2,8 @@
 
 # 𓁷 [[Top]]® > Cop [[Super]] guber govern Duper Hyper über over up ob
 
+𒆥 𒂊𒁍 qe-e-pu cop gubernat "governor"
+
 𒊕 ≈ 𒄑𒁹𒉺 [[super]]ior general = 𒋢𒌓𒊕 su-ut-saki
 
 𒋗𒌓 su-par "over the top" super
@@ -102,3 +104,5 @@ Jumper Jumbo < •TCMPAR
 βαρύς barús, “heavy” => s'bar > *swer- “heavy, grave, serious” schwer ⇔ super ?  
 
 [[great]] < gravitu < 𒆏𒌅 kab-tu [[capital]] <> [[super]]™
+
+𒄑𒄷𒌒 is-hu-up super[whelm] overwhelm

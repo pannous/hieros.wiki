@@ -14,6 +14,7 @@
 
 𓈖 𓂋 𓅱 𓅐 𓀝 •ᵈnamrirw <> tmerr 𓏱 mort
 
+# [[article]]
 𒉆 nam ≈ 𓈖  in  𒉆𒊑𒊑 nam.ri.ri 𓈖 𓂋 𓅱 𓅐 𓀝 :
 𒉆 •der •ter in  𒉆𒊑𒊑 terror ذُعْر ḏuʿr tmerr τρόμος trómos δεῖμα deîma אֵימָה eimá 𓅱 𓅐 𓀝
 𒉆 •ha ה in 			𒉆𒊑𒊑 horror هَوْل hawl ὀρρωδία orrhōdía

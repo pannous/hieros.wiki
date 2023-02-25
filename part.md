@@ -1,6 +1,8 @@
 IE *part- 'to divide' > separate  
 
-[[𒉺]]
+
+[[𒉺]] pir
+[[𒁖]] PAR 𒌓 𒆪 par-ku [[part]]ed 𒎕𒆪 ≈ 𒑊𒁹𒆪 
 [[𓉐]]  
 [[𓐝]] [[𓐛]] mere mǣre (border, part)  
 𓄇 𓄂 𔒔 •part pard ⇔ pharaoh 𔒔  

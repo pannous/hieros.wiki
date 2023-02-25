@@ -5,6 +5,7 @@
 [[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]]  
 [[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
 [[𒂍]] bīt < part port 𓉐
+𒌷 𒂍  UR-BIT urbis orbis orbit 𓊖
 BEITH < PALACE > PLACE ?
 
 

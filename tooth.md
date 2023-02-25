@@ -3,6 +3,8 @@
 𓆓 𓆓 𓏏 𓄑  tooth | দাঁত dãt dent دنتان dantán [[duplication]] ⇔  
 𓍿 𓊃 𓏏 [[𓄑]]||tooth|cztha ⋍ Tsade [[𐎕]] Ṣādi ܨ,צ,ጸ, Zahn سنة sanna ≠ cyst (chest,sac) ца ca diş  
 
+[[𒅗]] ZU₂ Zahn #šinnum “tooth”
+
 𐁌-𐀲 twe-ta	 teeth  
 𐁃-𐀲	dwe-ta dental…  
 

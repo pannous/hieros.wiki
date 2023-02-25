@@ -1,10 +1,14 @@
 # 𒀭𒌍 sin
 
+
 𒌍 (ušu₃ /ušu/) thirty, 30  
 𒐈 (eš₅ /eš/, “three” + 𒌋 (u, “ten”, i.e. 3×10  
 
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
+𒌍 𒌋𒌋  [[sin]]niš  gynes women <> yin 阴
+
+𒌍𒈦 ušu®(maš) usur(pator) posser "power"
 
 
 Sumerograms     BA₃, EŠ, UŠU₃  

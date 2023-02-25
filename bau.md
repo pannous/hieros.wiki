@@ -8,6 +8,8 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  
 [[𒂍]] 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
 
+𒂊𒁍𒊻𒍑 e-bu-us erbaut (he)built <> opus
+
 𒀜   𒁀𒉌𒅀  
 ᵛADᵃ  ba-ni-ia  
 Vadda baun-yo  

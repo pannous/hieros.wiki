@@ -1,4 +1,5 @@
-# sheep < [[capre]]  
+# sheep < [[capre]]
+
 
 𒇻 Lamm < ram  
 𒇻 UDU / UTU < ʰaita@Latvian < hidu 𒄭𒁺	hi-du@Elam < •ǧudu 𒇇 𒄞 GUD [[goat]] [[cattle]] kaṭh "sheep"  
@@ -19,6 +20,9 @@ Since both the -r and the -s in the suffix of kabš/capr are loaded in PIE langu
 𒅆𒉺𒌅 	ši-pa-tu sheep-tex  
 𒅆𒉺𒌅 	ši'pa-tu բուրդ burd •peltis capela pile felpa Fell™ fleece  
 𒅆𒉺𒌅 	fleece, sheep wool  
+
+𒍣 𒂊 𒉌 ze-ᶠe-ni Schafen sheep
+
 
 𒇽𒉺𒇻 LU₂.SIPA / 𒉺 𒇻 SIPAD šìp shepherd (ligature)  
 
@@ -42,7 +46,7 @@ caprice ⇔ surprise rise
 𓊃 𓂋 𓃜||ram, sheep|crp capri sheep? syrer? zyram? serb?  
 𓊃 𓂋 𓃜 ||ram, sheep|zrm the ram syram [[bu]]ram ⇔ бара́н barán  
 
-# ewe  
+# ewe
 𒇇 u3 ewe  
 𐀥	OVIS ávi-  
 𓃛	Vieh eVe  
@@ -54,7 +58,7 @@ caprice ⇔ surprise rise
 
 𓃀 𓅡 𓇋 𓇋 | foot-ewer  
 
-# [[bock]]  
+# [[bock]]
 𒁍𒃵𒌅 	bu-qam-tu  
 𒁍𒃵𒌅 	ewe lamb  
 𒁍 buᵏ 𒂊𒁍 	e-pu to bake  
@@ -87,7 +91,7 @@ Punic: 𐤔 s (sheep)
 
 𒊑 𒂍𒌝 re'ûm, “to pasture” «roam»  رَاعِي rāʿī “herdsman” רֹעֶה roʿɛ̂ “herdsman”  
 
-# sharp carve  
+# sharp carve
 Degen ⇔ dacun "sharp" šulihun, šolonggo, sliceing  
 𓈖 𓈙 𓅓 𓌪 | cut, sharpen ? |  
 𓌒 | sharpen (a knife) |  

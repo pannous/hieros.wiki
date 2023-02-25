@@ -3,6 +3,8 @@
 pack < prak? > rack  
 back < prak? > rück  
 
+𒄑𒁀𒌅 iz-ba-tu gis-paᵏtu [[ge]]packt
+
 
 [[back]] => pack pa̍k box ⇔ bangs bing [[bind]]  
 

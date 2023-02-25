@@ -87,3 +87,7 @@ The Ɣ component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could al
 
 𒀀𒄷 	a-ḫu  
 𒀀𒄷 	arm, bank, side, bathed’, brother, a priest  
+
+army 
+𒂟 erimᶥ 𓀎 𓀀 𓏥 𒂟 𒄭𒀀 ḪI-ER₂ Heer 𒀀 E₄ ER 𒂡𒎌 ḫir.mes 𓅓 𓈙 𓂝 𓀎 𓏥 marchers Al masha ال مشاة
+𒂟𒄭𒀀 umman "Armeen"
