@@ -6,6 +6,9 @@
 
 [[𓃀]] bind 󳠊 ⇔ to tie  баттын battyn  
 
+bi-ri-tu
+𒁉𒊑𒌅
+
 𒁉 𒊑𒋾 biⁿ-ri-ti bonds
 𒑙𒊑 biⁿri bonds
 
