@@ -255,6 +255,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒀪]] GUD Gwδ cows [cattle](cattle)  
 [[𒊮]] ŠA® coeur [𓄣](𓄣) heart  
 [[𒄮]] SÙR kill?  
+[[𒀪]] ḪU ≈ Ku in 𒌑𒁀𒀪𒌋 u2-ba-hu-u "pack"
 [[𒉽]] KÚR guerre ⚔ Krieg Kreuzzug  
 [[𒉽]] KUR [[𓏴]] Kreuz / cross  
 [[𒆜]] KASKAL  •cross •calla de camino (road)  

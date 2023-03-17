@@ -6,7 +6,7 @@
 
 𒊕 ≈ 𒄑𒁹𒉺 [[super]]ior general = 𒋢𒌓𒊕 su-ut-saki
 
-𒋗𒌓 su-par "over the top" super
+𒋗𒌓 su-par "over the top" super, ˢüber… concerning…
 
 [Kur](kur) G-B-R > C-P-R Super roots  
 

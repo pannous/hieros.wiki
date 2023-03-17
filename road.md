@@ -7,7 +7,7 @@
 𒃻𒊑𒋾 gar-ri-ti Gerade road
 𒃼 𒊑𒋾 gar-ri-ti Gerade road
 
-
+𒀜𒊒𒌓 ad-ruᵛud drove @ road drive-back
 
 𒌨𒄷 𒉺𒁕𒉡 urᵗhu pa-da-nu "straight road pathing"
 

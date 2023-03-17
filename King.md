@@ -47,6 +47,11 @@ sunki-me  "Königtum"  < sunki-  "König" •cun'ki
 𓂋 𓐍 𓏛 𓀀 | wise man | Rick rekmer <> regent raj king  latin reading 𓂋 𓐍 sage ( 𓂋 os ) <> gudrys
 𓂋 𓐍 𓏛 𓀀 | wise man | 𐎈𐎋𐎎 ḥkm חכם khakhám حَكِيم ḥakīm חַכִּים ḥakkīm <> Joachim "brother"!?
 
+ "Laula" is ⲗⲉⲟⲩⲗⲁ (reoula), and it can be used to spell words such as 
+
+ ⲗⲉⲟⲩⲗⲉ reoule  "to rule" or "to govern" 
+ ⲗⲉⲟⲩⲗⲏⲥ reoulees  "ruler" or "governor."
+
 
 𒊑𒂍𒌝 re-ᵍe-um™ regum regent 𒉺𒇻 SIPA “shepard” rē'ûm  רֹעֶה roʿɛ̂ “herdsman” رَاعِي rāʿī => roy roi [[king]]  
 𒊑𒄿𒌝 (re-i-um)  

@@ -1,3 +1,5 @@
+𓈋 𓅱 𓅪 evil
+
 𓃀 𓈖 𓅨 Bane  
 
 Ancient: πονηρός (ponērós)  
@@ -31,11 +33,15 @@ Estonian: paha
 𓊨 𓏏 𓉐 𓊩 | evil case | stater Troy ⇔ ← LEGEND!  
 𓊨 𓏏 𓉐 𓌟 𓈖 𓏥 | evil-case | stadt-thonder  
 
+𒌨 ≈ 𓈋   𒅆 ≈ 𓅪
+
 # evil evḪUL foul faulty
-𒀉𒅆𒌨   a₂-hulu "malice"  
-𒅆𒌨𒁴 ḪUL-tim evil™
+𒅆𒌨𒁴 ᵛḪUL-tim evil™  𓈋 𓅱 𓅪 evil
 𒅆𒌨𒋾 ḪUL-ti limut-ti limutti
-𒅆𒌨𒌅 limut-tu
+ 𒅆𒌨𒌅 limut-tu
+𒀉𒅆𒌨  ᵐa₂-hulu "malice"  
+𒊩𒅆𒌨𒌓 limᵇutu “bad” damn evil
+𒊩𒅆𒎕 #damqati damn good
 
 # mean
 𒊩𒅆𒌨 MUNUS.ḪUL meanness mean-ways

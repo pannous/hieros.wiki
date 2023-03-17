@@ -3,6 +3,8 @@
 pack < prak? > rack  
 back < prak? > rück  
 
+𒌑𒁀𒀪𒌋 uᵐ-ba-ḫu-u "pack"
+
 𒄑𒁀𒌅 iz-ba-tu gis-paᵏtu [[ge]]packt
 
 

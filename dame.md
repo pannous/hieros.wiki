@@ -2,6 +2,10 @@
 
 [[𒁮]] Dame (lady) δάμαρ dámar да́ма dáma (wife)  
 
+𒊩𒅆𒎕 #damqati damn good
+𒊩𒅆𒌨𒌓 limᵇutu “bad” damn evil
+
+
 dame 𐘦 DE 𐙁 MA 𐀔 ma  
 mother 𐙁 MA 𐘦 DE®  
 munus 𐙁 MA 𒊩  

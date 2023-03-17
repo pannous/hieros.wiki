@@ -1,10 +1,15 @@
 great < gravitu < 𒆏 𒌅 kab-tu [[capital]] <> [[super]]™
 
-𒍢 •Ǵ in 𒍢𒊏𒀀𒋾 żi-ra-a-ti great 𓋴𓂋 𓃱
+𒍢 •Ǵ in 𒍢𒊏𒀀𒋾 żi-ra-a-ti great 𓋴 𓂋 𓃱 ǧravit •ğrabit 𓐍 𓊪 𓈙 𓄗 •krapus 
 
 [𓈎](𓈎)𓄿𓅱[𓀠](𓀠)  
 [𓅨](𓅨)  
 𓋴𓂋[𓃱](𓃱)  
+
+𒋛𒂡𒋾 si-hir-ti 𓋴𓂋𓃱 "extend"
+
+𒍢𒅕𒊒 żi-ir-ru™ great "mighty"
+
 [[𓄊]]𓋴𓂋𓂡   ⇔ [[Kraft]]  
 خ ي ر	ḵ-y-r	kyrie:great,good ⇔ 𓄣 heart gırd@zazaki
 𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- “strong, powerful”  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu) [[α]]!  
@@ -38,7 +43,14 @@ my elder brothers
 
 𒀀𒇉𒌓𒄒 𒉣  
 
+# grand •ğrabit
+𒊐 rap راد râd "generous"
+
+
 # turm vs tiny
 𒌉 TUR तरुण taruṇ / tinir tiny, young
 𒌉 TUR צָעִיר tsa'ir *ṣaɣir- "small, young” 
 𒌉 TUR > 𒌉 ṣeḫrum “small, young” صَغِير ṣaḡīr vs 𓋴𓂋𓃱 SIR [[𒁍]] ṣir [[𒈲]] [[great]] 
+
+
+𒀝𒁀𒀀 ag-ba-a gebat "command" <> Allahu akbar (mighty)?

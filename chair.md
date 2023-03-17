@@ -90,6 +90,8 @@ Tajik: сандали (sandali)
 
 ⲑⲣⲟⲛⲟⲥ 	 🇬🇷 m. seat, chair, throne, chair of state ⇔ kurion krönig  
 
+𒐼𒋗 ŠA-ŠU Sessel "furniture"
+
 ⲧⲟⲧⲥ m (tots) totze ha eareth phruit  
 
 椅子 (zh) (yǐzi) hin-sit  

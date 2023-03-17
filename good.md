@@ -9,6 +9,9 @@
 𒋫 TA  𒋭 [[top]]  
 𒁵 MUN amen ≈ Erbamen "goodness, kindness" good deeds!
 
+𒊩𒅆𒎕 #damqati damn good
+𒊩𒅆𒌨𒌓 limᵇutu “bad” evil
+
 
 𓉔 Haus & Hof εὖ ἐΰς eǘs *ehu- *h₁su sau-gut 家  
 𒇻 UDU / UTU < ʰaita@Latvian < hidu 𒄭𒁺	hi-du@Elam < •ǧudu 𒇇 𒄞 GUD [[goat]] [[cattle]] kaṭh "sheep"  
@@ -155,3 +158,7 @@ gaudium “quiet, inner joy” g¬audium ?
 
 
 𒃻𒀭𒄖𒋾𒅀 šá-an-gu-ti-ia "priestly deeds"
+
+
+𒐼𒋗 ŠA-ŠU Sessel "furniture" <> Besitz
+𒐼𒂵 ŠA-GAᵈ Goods

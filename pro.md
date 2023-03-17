@@ -85,3 +85,4 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 
 𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage 𒁍𒊑 buᵗri fodder 𐍆𐍉𐌳𐍂 fōdrą food pābulum <> Fahr Fuhre?
 
+𒀭 𒄑𒈦 BAR-MAŠ 𒀭𒄑 Prometheus "Fire" 𒈦 火

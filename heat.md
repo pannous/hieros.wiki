@@ -2,7 +2,9 @@
 
 𓐍 𓏏 [[𓊮]] | fire | ቃጥሎ ḳaṭlo > kHeat > heat  
 
-𒉘 ag₂™ heat  
+𒀭𒄑𒈦 #ʰisati ≈ Hestia <> hot hearth
+
+𒉘 ag₂™ heat  <> agni 𒀭𒄑𒈦 an-gis-bar 
 
 𒆥𒋢 	qe-ṭa קֵיטָא qēṭā קיטא ܩܲܝܛܵܐ qayṭa summer/heat  
 𒆥𒋢 	qe-suᵐ קַיִץ qáyiṣ gehitze ḫheiß *ḳayč̣- “hot; summer” قَيْظ qayẓ  

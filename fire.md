@@ -100,3 +100,17 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 
 𓇋 𓂝 𓎛 | moon | pjꜥḥ bura {night}[[fire]] 𒈾𒀊𒅕 na-ap-ir; 𒈾𒎕 na-pir  
 𓇋 𓂝 𓎛 | moon | pjꜥḥ buran bulan bu.lune  
+
+
+𒀭𒄑𒈦 #'isati ≈ Ishat, Phoenician fire goddess
+𒀭𒄑𒈦 #ʰisati ≈ Hestia <> hot heat hearth
+𒀭𒄑𒈦 #ᵛisati ≈ Vesta
+𒀭𒄑𒈦 an-gis-bar "Fire (god)" Ogun < Shango <> Aggayu > ᵠỌya
+𒀭𒄑𒈦 an-gis-bar "Fire (god)" 𓇳 π'RA pyro fire 
+𒀭𒄑𒈦 an-gis-bar 女火  Nay-Angki - goddess of fire
+𒀭𒄑𒈦 an-gis-bar 女火  𒊩𓊮 Nëna e Vatrës 
+𒀭𒄑𒈦 an-gis-bar ≈ Alaz, god of fire
+𒀭𒄑𒈦 an-gis-bar ≈ En/ Enji, god of fire
+𒀭𒄑𒈦 <> Arshi Tenger <> 天 Tengri 田
+𒀭𒄑𒈦 <> 𒌓 Adyghe ≈ Aed ≈ Eate ≈ Ut Caucasian, Irish, Basque, Siberian goddess of fire / the hearth
+𒀭𒄑𒈦 BAR-MAŠ 𒀭𒄑 Prometheus

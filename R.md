@@ -18,7 +18,7 @@
 
 [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
 𒋒
-𒊒 ≈ 𒑊𒐈̲ RU ≈ 𒊑 ≈ 𒀸𐎍 RI 𐎍 R/L IR 𒅕 𒀼 𐎼 	Ra 𒋤 𒋃 ≈ 𒋰𐎍̲
+𒅁 ≈ 𒊒 ≈ 𒑊𒐈̲ RU ≈ 𒊑 ≈ 𒀸𐎍 RI 𐎍 R/L IR 𒅕 𒀼 𐎼 	Ra 𒋤 𒋃 ≈ 𒋰𐎍̲ 𒄛
 
 phone|sign|meaning  
 --|------|--------  
@@ -50,4 +50,6 @@ ARAḪ3       |  [[𒃥]]    |
 ARALIX      |  [[𒌽]]    |  
 ARATTA      |  [[𒇶]]    |  
 BARA2       |  [[𒁈]]    | •barack [[bu]]regent •body •bag [[baut]]  
+
+𒌑 ʷúʳ ᵛúʳ ≈ R 𒊑
 

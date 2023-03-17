@@ -1,4 +1,4 @@
-# safari  
+# safari
 
 𓊄 𓃀 𓂻 𓏭 | travel | safari  
 

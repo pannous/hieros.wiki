@@ -89,3 +89,5 @@ to sit	бадын (badyn)		bottom
 
 𒆍 𒊑 kit-ri caiterin' ᶜaid
 
+𒐼𒋗 ŠA-ŠU Sessel "furniture" <> عفش ʕafšš
+𒐼𒂵 ŠA-GAᵈ Goods
