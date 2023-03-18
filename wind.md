@@ -200,3 +200,27 @@ Phoenix 凤 feng < 烏 隹 𓄿 [[π]]nix < [[niao]] 鸟 𓈖𓇋𓅱𓅦
 𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 	sailors, workmen 	Afrikan < Ap.Row <> Hapiru
 
 rızgar @ Zazaki
+
+
+𒌉𒁍𒌅 	tur-bu-ˢtu <> tornado d'bust sturm
+𒌉𒁍𒌅 	dust (storm)
+
+𒀀𒌑𒋗𒌅 	a-šam-šu-tu™ ashen-storm
+𒀀𒌑𒋗𒌅 	dust storm
+
+𒆪𒌓𒊒 qu-ut-ru | “smoke” | 𓈎 𓂋 𓂋 𓊡 | storm-cloud | coort@LAT
+𒆪𒌓𒊒 qu-iti-rs kotiskon “smoke” @Bolivia ---
+
+𒅎 IM 
+
+𒈬𒊒 	mu-ruⁿ µrain
+𒈬𒊒 	rainstorm @ mare <?> 𐎂𐎌𐎎 gšm Guss
+
+𒈨𒄷 	me-ḫu @ mare
+𒈨𒄷 	storm
+
+𒊏𒁺 	ra-du Radau +++?
+𒊏𒁺 	cloudburst, rainstorm  <> raindrop
+
+𒅎𒅆𒌨𒇻 	destructive wind
+𒅎𒅆𒌨𒇻 	ᵡim-ḫul-lu χεῖμα kheîma winter / frost, cold / storm, tempest / calamity, distress, suffering

@@ -1,5 +1,7 @@
 NUMBERS  
 
+𒉌 𒄿 𒁀 ni-iᵐ-ba number
+
 𒈪𒐊𒉡 mi-i-nu "number" vs manner (nu-)miᵇ-iʳ-nu ?
 
 𒆰 NUMUN member <> [[numbers]]

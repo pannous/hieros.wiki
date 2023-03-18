@@ -4,6 +4,8 @@
 
 𒋗𒌓 su-par "over the top" [[super]]
 
+[[𒌑]] ᵛúʳ ᶠú úᵛʳ ʷú  < [[pro]]verbs  𒉺
+
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  
 

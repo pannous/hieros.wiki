@@ -2,6 +2,8 @@
 
 [[☾☾☾]]  ☽☽☽  
 
+𒌋 𒌋𒌋 𒌋𒌋𒌋 𒌍 see [[man]] [[𒌋]] [[𒌋𒌋]] [[𒌍]] [[𒎙]] #mes #man #nis [[moon]]s
+
 𔓷 ha half •hel 🌕🌞☼  
 𓇷 halb half-moon  
 𓇸 ¼ quarter-moon?  
@@ -11,8 +13,6 @@
 
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓  
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
-
-𒌋 𒌋𒌋 𒌋𒌋𒌋 𒌍 see [[man]]  
 
 🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
 🌕 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  

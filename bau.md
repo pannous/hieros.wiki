@@ -16,6 +16,9 @@ Vadda baun-yo
 Vadda born-I  
 "The father wo installed me"  
 
+𒅁𒉌  ib.ni bauen build ≈ ebenen √[[bau]]  
+𒅁𒈾𒀀  ib.na.a being "made"
+
 
 𓊅 󴇢 󴇣 󴇤 󴇥 󴇦 󴇧 󴇨 󴇩 󴇪 󴇫 󴇬 󴇭 󴇮  
 𓊀 󴇔 󴇕 󴇖 󴇗 󴇘 󴇙 󴇚 󴇛 󴇜 󴇝 󴇞  

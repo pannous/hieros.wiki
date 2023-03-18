@@ -15,6 +15,14 @@
 
 [[𒅗]] DUG ⇔ [[𒊔]] SAG šogh = Schopf (enough) 𒊕 SAG > sagen  
 
+𓆓 copra > quvraⁿ > quran
+𓆓 copra > Geb in 𓆓𓂧 "Gebot"
+𒋡𒁍 	qa-pu "Gebot" quopt > quote
+𒋡𒁍 	command, speak, to say 2. to fall down, collapse
+𒀝𒁀𒀀 ag-ba-a Gebot "command" 
+𒀝𒁀𒀀 ag-ba-a gebat "commanded" <> mighty?
+𒅅𒁍𒉌 ig-bu(ni) 
+
 dhikr 'remembrance'  
 
 𒍣𒄫 zi-kir > de[cree](cry) > dice !  

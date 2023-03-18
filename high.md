@@ -1,5 +1,7 @@
 [[𓀠]] [[𓁨]] [[𓀢]] [[𓌐]]  
 
+𓋴 𓂋 𓃱 great 𒁍 SÍR 'long'
+
 square  
 
 𓈎 𓄿 𓏏 𓀠||height|grait great height ++  
@@ -19,3 +21,4 @@ square
 𓋴 𓈎 𓄿 𓀠 𓏜||make high (a building), set upright (a person), exalt (a god, king)|s'quare ⋍ straight!  
 𓍯 𓄿 𓃀 𓏏 𓈇||high-lying agriculural land| arabit™ ⇔ arable  
 𓍯 𓄿 𓀜 ||far, long ago, go|reach rachowq@SEM  
+

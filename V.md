@@ -2,6 +2,9 @@
 [[𒌋]] [[with]]  
 [[𒌋]] ≠ [[𐎓]]	ʿ  	ʕ 	𐤏 	ܥ 	ע 	ع •Eck @ Ugarit
 
+va 𒐺𒁹 ≈ 𒀾 [[𒆦]]  ⋍ 𒑓 ⋍ ⋍ 𒍩 ≈ 𒋗 ≈ 𒂠 ≈ 𒂊 •bar 
+
+
 [𓐃](𓐃)  
 e < و vowel < whirl < •ghvrl < curl  
 

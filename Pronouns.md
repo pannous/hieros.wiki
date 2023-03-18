@@ -184,3 +184,6 @@ Könit "You, king"
 Köner "He, king"  
 
 𒈾 ku-ú-a 𒄩 ḪA [[qua]] [[que]] the precative particle 𒀀𒀀 aᶢᵘa 𒅗𒅗 𒋛𒂵 KA.KA si-ga
+
+𓇓 𓅱 / 𓇓 𓏲 [[su]] [[se]] [[sein]] 𒋳𒑑 suv-va "him"
+

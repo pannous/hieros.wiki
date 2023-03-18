@@ -122,6 +122,7 @@ MUL 𒀯
 TUKUL 𒆪
 UGULA 𒉺
 
+𒅁 ≈ 𒁹𒀸𒁹𒁹 IB… hyper?
 
 
 [[𓇺]] [[𓇹]] mound mouth [[𓂌]] [[𓂋]] many [[𓏠]] maisno [[𓂜]] mini  
@@ -222,3 +223,4 @@ Similar like
 蛤蜊 gélí clam  
 犁 lí plow  
 轹 lì bully 詈 lì  
+

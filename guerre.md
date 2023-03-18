@@ -6,7 +6,8 @@
 𒂷𒊑 ga-ri [[enemy]] 
 𒄀𒊒 	ge-ru guerre 	attack, to be hostile to ⇔ gir 𓂻  
 𒅅𒆠𒊒  ik-ki-ru guerre, be hostile
-𒃼 𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  
+𒃼 GAR ≈ guerre in 𒃼𒋥 qar-rad ᵍwarrior
+𒃼𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  
 𒄿𒄀𒊏 i-gi-ra make war
 
 𒉠 MURUB₄ martial 
