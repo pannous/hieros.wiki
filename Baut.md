@@ -9,6 +9,9 @@
 𜒩 ⇔ 𜒫 BAD @Proto-Cuneiform  𜒩+𒀸 BAD3a 𜒫≈𜒩+𒀭 BAD3b
 𒄵𒌅 	bir-tu > “fort” ⇔ baut
 
+𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 | chapel| 📣Baut
+𓏠 𓈖 𓈎 𓃀 𓉐 | chapel | monqapa(al) monk-chapel 𓂓𓉘  𓂓𓂋𓉬  Mönchs Kappelle < Qarbal 𓈎𓃀𓉐 
+𓏠 𓈖 𓈎 𓃀 𓉐 | chapel | <> mensa مصله masala
 
 Butze ⇔ putz bʊdʒar "dirty"  
 

@@ -13,7 +13,10 @@ Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [
 
 𒁷 TIN [𓍿](𓍿) [CON](CON) cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [Scythian](Scythian)  
 
-
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | ᡨᠠᡵᠴᠠᠨ tarcan darma tingga ⲑⲣⲁⲛ [[tin]]
+𓂧 𓎛 𓏏 𓏮 𓈓 | lead (metal) |
+𓂧 𓎛 𓏲 𓏭 𓈒 | lead (metal) | 
+𓂧 𓎛 𓏲 𓏭 𓈒 | tin (metal) | ⲑⲣⲁⲛ <> 𓂧 𓈖 𓋴 𓍖 𓊌 [[dense]] þungur tungur tung "heavy" 
 
 
 ![](https://user-images.githubusercontent.com/516118/72071637-2735f000-32e4-11ea-88b7-cfbb2635d15a.png)  

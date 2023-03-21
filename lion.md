@@ -39,3 +39,5 @@
 [𓄂](𓄂) a cat اسد כדול  
 
 walwa- (a lion) [IE *lew- 'lion']  
+
+狸 lí

@@ -23,6 +23,9 @@ Much corruption of the name over the ages, but reconstructable via syllabaries:
 The Medes  𐎶𐎠𐎭 Māda- Μηδοι Mēdoi Latin: Medi 𒆳𒈠𒁕𒀀𒀀 {mat}Madaya 𒈠𒋬𒀀𒀀 Mātāya  
 𒆳 𒋬𒀀𒀀 𐎢 𐎺𐎩 ᵗhūja  
 
+# El'Limes
+𒌋𒀸𒋰𒆸𒈨𒄑 eli-mi-is limis boundary
+𒇷𒈪𒋾 li-mi-ti limit surrounding (cities round it)
 
 𜎾 ≈ 𒄬 HAL as determinant or article 𒄬 < 𒆳 :  
 

@@ -1,4 +1,4 @@
-# CHARM хъарм qarm ج ح م	 ʒ-h-m  
+# CHARM хъарм qarm ج ح م	 ʒ-h-m
 
 [𓎃](𓎃)  
 [[𓊮]] | be warm, hot, have fever, become feverish |  
@@ -11,8 +11,14 @@ Proto-Indo-European *gʷʰer- “warm, hot”, θερμός (thermós), Latin fo
 Proto-Indo-European *gʷʰer- *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti) garen  
 
 
-𒀝 𒈬 AK-MU charm ⲭⲣⲱⲙ burn  
+𒀝𒈬 AK-MU charm ⲭⲣⲱⲙ burn  
 𒀝𒈬 AK-ŊU Agni अग्नि  
+
+
+𒂊𒈨𒈬 	eg₂-me-mu charm
+𒂊𒈨𒈬 	ᵏʱe-me-mu charm
+𒂊𒈨𒈬 	to be(come) hot
+
 
 𒅎𒈬 	ᵡim-mu  PIE  ἦμαρ êmar “day” *h₂eh₃mr̥ “heat” charm  
 𒅎𒈬 	daytime, heat (of day)  
@@ -26,7 +32,7 @@ Proto-Indo-European *gʷʰer- *wer- “to burn”, Hittite  (warnuzi) Slavonic �
 𒅗𒊏𒊒 	ka-ra-ruᵐ charm  
 𒅗𒊏𒊒 	midday heat  
 
-# garen  
+# garen
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 𓈎 𓂋 𓂋 𓊮 | •roast, fry | kura-; ku-ra-at; ku-ra-ak @ Elamite  
 

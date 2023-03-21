@@ -28,6 +28,8 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 𓍿𓅓𓋴𓏞 ⋍ χρῶμα khrôma “(chrome) color” ⇔ chromatics  
 𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[green](green) 𓎡𓄿⋍chroma/chlora  
 
+Kinaḫḫu "red-purple" see [[phoenix]]
+
 ⇔  
 
 # fired

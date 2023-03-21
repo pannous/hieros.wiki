@@ -6,6 +6,10 @@
 
 [[𒌑]] ᵛúʳ ᶠú úᵛʳ ʷú  < [[pro]]verbs  𒉺
 
+𒅁 ≈ 𒁹𒀸𒁹𒁹 ≈ 𒁹𒐺𒁹𒁹 ≈ 𒇻 hyper iPro
+
+𒉿 PIᴿ in 𒉿𒊕𒋾 piʳsak-ti pro-sagt vorhersage "oracle"
+
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  
 

@@ -19,7 +19,7 @@ Akkadian: 𒌨 𒁇𒊏 m (barbaru [UR.BAR.RA]) ‘outer dog’
 Akkadian: 𒁇𒁀𒊒 	bar-ba-ru wolf  
 Bats: ბჺორწ (bʿorc̣) barker  
 Punjabi: ਬਘਿਆੜ (pa) (baghiāṛ) ⇔ бага (bāgā) = [[FOX]]  
-Avar: бацӏ (bac̣)  
+Avar: бацӏ (bac̣)  𒈜 lpaḥ < •pack ≈ fox
 воўк (be) m (voŭk) ⇔ [[FOX]]  
 vilkas Welke (dog)  
 ورگ (vërg) ^^  

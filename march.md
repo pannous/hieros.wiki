@@ -42,3 +42,10 @@ marsh ⇔ march :
 Some interpreters of the Quran took the word masīḥ to be derived not from the root m-s-ḥ, but rather from the root s-y-ḥ, meaning 'to travel', believing Jesus to have received this title because of his itinerant lifestyle.  
 
 皋 (bái)gaō	bank/marsh 皈 guī go with so.
+
+
+
+# 𐤏𐤋𐤉 ʿly
+𐤅𐤕𐤌𐤀 𐤟 𐤌𐤇𐤍𐤕 𐤟 𐤏𐤋𐤉 𐤟 𐤂𐤁𐤋 
+w'tmʾ 𐤟 mḥnt 𐤟 ʿly 𐤟 gbl
+or a commander of the army [will rule/march] over Byblos 

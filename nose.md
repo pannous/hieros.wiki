@@ -33,6 +33,9 @@ ii 1 kiss my feet
 
 𓈖 𓆑 𓏏 𓊡 𓏲 | breath, wind | נפש  𒆒 napāšum “to breathe” 𒍣 napištum “life” نَفْس nafs soul ነፍስ näfs נָשַׁם nashám 𓋹 
 
+𒈾𒄫𒌅 	na-piš-tu nephish "breath"
+𒈾𒄫𒌅 	life, throat
+
 𓄤 nefes groten = breathe  
 𓄤 𒈾𒉺𒀾 na-pa-áš napāš = breathe    𒀭𒊺𒉀   d'nisaba  
 𓄤 numfashi = breathe  

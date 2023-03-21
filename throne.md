@@ -12,14 +12,17 @@
 [[𓈍]] crown [[𓎝]] ≠ throne [[𓊩]] 𒄑𒆪  tânj tâj taç تاج tag tiara כ־ת־ר k-t-r kéter, “crown”  
 [[𓈍]] הִכְתִּיר hikhtír synthesis  
 
+[[𓊭]]	qrsw	curse cushion kussī Kissen chest 𓊬 𓉬  
+
+
 [[𒊭]] ša •sher 🪑 [[chair]] [[𓀻]] ⇔ 𒄑𒄖𒍝 kussī  
 [[𒊭]] TA [[𒋫]] taur throne  
 
 [[𒄖]]  
 
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”  
-𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s kyrios [[𓋞]]  
-𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kursəyā כורסיא  कुर्सी kursī كُرْسِيّ καρέκλα karékla  
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ 𐤊𐤎𐤀 ksʾ **[[chair]]**s kyrios [[𓋞]]  
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kursəyā כורסיא  कुर्सी kursī كُرْسِيّ καρέκλα karékla 𓊭 qrsw 
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑𒄖𒍝 kussī  
 𒀀𒄖 a-gu KURᵒⁿ “crown” [[𓈍]]  
 
@@ -64,7 +67,6 @@ Often derived from Proto-Indo-European *dʰer- (“to hold”),[1][2] but this r
 
 𒉺𒊩𒆠 pa-rak-ki parakkī palanque •po.dam podium “dais” ⇔ φάλαγξ phálanx  
 
-𓊭	qrsw	curse cushion kussī Kissen chest 𓊬 𓉬  
 
 
 𓈍 | crown | [[𓎝]] Krone vs throne tânj tâj taç تاج tag tiara ϯⲭⲗⲟⲙ ZAR! ϭⲓⲭⲗⲟⲙ abesar caron نجcتهختو  ⲭⲗⲟⲙⲗⲉⲙ Kremlin  

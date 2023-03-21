@@ -10,7 +10,7 @@
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
 𓎡𓎡𓇰 ⇔ čʰəɑz חשך חושך khóshekh  חֹשֶׁךְ “dark”  
 
-
+𒈪 MI µnight µnegro [[𒍼]] GIG •ǦIG sick night
 
 𒀭𒈹[[𒆳]]   KUR secret invisible Venus at night  
 

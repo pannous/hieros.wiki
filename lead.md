@@ -3,6 +3,18 @@
 
 𒀭𒈾 | anna | lead ⇔ aqua [[𒀀]] ?  
 
+
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | Blei@Hannig @ Docht 𓎛? 
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | titi @ Quechua
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | тодя  /todjia/ toža
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | даш daš <> dash taş “stone” सीसा sīsā ສີສະ sī sa *śwīnas
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | ᡨᠠᡵᠴᠠᠨ tarcan darma tingga ⲑⲣⲁⲛ [[tin]]
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | ตะกั่ว dtà-gùua Tamil தக்கோலம் takkōlam 
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | արճիճ (arčič) ??
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | <?> dotum datum ≠ 𓈖 𓆓 𓎛 𓏏 𓄑 | tusk, tooth 
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | ტყვია ṭq̇via™ ტყჳვი ṭq̇wivi™ *ṭq̇wi™ <> quicksilver?
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | KUR reading: ҡурғаш qurğaş qurşun
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | duktar [[duce]] 𒅗 𒂵 DU.GA command  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | قَادَ qāda < ق و د q-w-d ⇔ guide  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | jhead > לead > lead VS  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | johda johdattaa@Uralic *johtadak !  

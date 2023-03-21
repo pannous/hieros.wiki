@@ -200,6 +200,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 2	twya 亚   ? 丫yā:fork  
 2 tawi 𓈇𓈃 dawlant(AR)=state tián 田 vs län.[DER|𓇾](DER|𓇾)  
 2 men 𒋰𒈫 MIN 门 門 mén zusammen [𓊃](𓊃)  𒋰dab double  
+2 mene man 𒌋𒌋 20 𒌋𒌋𒀀𒀭 twenty two.a.an(utu) / maⁿ.a.an
 2 nier 𐦊 2✕2@Sin > ńila  𐦊𐦊 4/0  
 2 zwei 𓊃 dzwo  𓊃 𓎡 𓂋 𓆭 ⋍= decor/zier/יטר[ע](ע)/ditcor  
 2/½ dis 𓊃 sys ≠ syn ++  

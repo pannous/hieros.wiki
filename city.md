@@ -26,3 +26,5 @@ City List
 Chogha Mish Tappeh-ye Choghā Mīsh (Persian language; چغامیش čoġā mīš) dating back to 6800 BC, is the site of a Chalcolithic settlement in Western Iran. 6900 BCE (Archaic Susiana) to 5000 BCE (the Middle Susiana period). 
 
 𒌷 𒁁𒇻𒋾 URU be-lu-ti Cur Belati ≈ Car Pitale > capital city
+
+𒈠𒄩𒍪 𒃲𒌑 ma-ha-zu rab-u2 medina mahas gravitu "big city"

@@ -9,9 +9,12 @@
 𒋫 TA  𒋭 [[top]]  
 𒁵 MUN amen ≈ Erbamen "goodness, kindness" good deeds!
 
-𒊩𒅆𒎕 #damqati damn good
-𒊩𒅆𒌨𒌓 limᵇutu “bad” evil
 
+𒁮 dame vs damn
+𒊩𒅆𒌨𒌓 limᵇutu “bad” evil
+𒊩𒅆𒎕 #damqati damn good
+𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)
+•𒅆𒎕 ŠI.PIR super good
 
 𓉔 Haus & Hof εὖ ἐΰς eǘs *ehu- *h₁su sau-gut 家  
 𒇻 UDU / UTU < ʰaita@Latvian < hidu 𒄭𒁺	hi-du@Elam < •ǧudu 𒇇 𒄞 GUD [[goat]] [[cattle]] kaṭh "sheep"  

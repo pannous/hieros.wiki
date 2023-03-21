@@ -24,3 +24,5 @@ Genie 'Venus' Gvyn Queen Gyne:
 4239	埂	geng3		[channel](channel) for irrigation  
 
 𓏠 𓈖 𓃒 ≈ 󱁕 ≈ 𜑊 <>  𒉒 ᵍNINDA breed bull √[[gene]]
+
+𒀾𒆲 as-kun sagen causeᵍ [[s]]gene

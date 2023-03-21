@@ -106,3 +106,10 @@ Jumper Jumbo < •TCMPAR
 [[great]] < gravitu < 𒆏𒌅 kab-tu [[capital]] <> [[super]]™
 
 𒄑𒄷𒌒 is-hu-up super[whelm] overwhelm
+
+𒂊𒇷 eᵛli oᵛri over #eli @ Semite վրա vra فوق 𐌿𐍆𐌰𐍂 ὑπέρ hyper  အပေါ် pau …위에 wi-e …우에 u-e 
+
+# ŠI.PIR super good
+𒊩𒅆𒎕 #damqati damn good
+𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)
+

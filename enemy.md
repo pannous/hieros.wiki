@@ -3,8 +3,13 @@
 թշնամի  tʰəʃnɑmi > tusnemy դուշման dušman [[2nd]] fiend⇔friend  
 opponent ⇔ partner ⇔ nemesis (retribution)  
 
-𓐍𓏏𓆑 ceteri : [[other]] "4th" outside of biblical trinity?  
+𒉽𒎌
+𒂵𒊑 ga-ri גֵּר ger stranger, foreigner 𓇥 𓂋 𓇥 𓂋 𓅱 𓀢 𓏥 𓀀  
+𒂵𒊑 ga-ri guerry ≠ garrison "enemies" 
+𒂵𒊑𒅀 ga-re-ia gareia™ "enemy" 
+𒂵𒊑𒅀 gatrivia :
 
+𓐍 𓏏 𓆑 ceteri : [[other]] "4th" outside of biblical trinity?  
 
 𓐍 𓏏 𓆑 𓀀||enemy| χθρός cetervi *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet!  𓐍𓏏𓆑 +++++  
 𓐍 𓏏 𓆑 𓀀||enemy| Kreutzer 𒉽 𒎌 KÚR[dan]𓏥 "enemy" 𓂋 𓏤 𓌒 𓌙 𓀀 𓏥  

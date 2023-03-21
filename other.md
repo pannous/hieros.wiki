@@ -12,6 +12,9 @@
 𓎡 𓏏 𓆑  ?  
 𓎡 𓆑 𓏏  
 
+𓎡 𓇋 𓇋 <> cetera
+
+𓎡 𓇋 𓇋 𓆓 𓂧 ceteri citation "other reading" varia lectio Glosse Textvariante
 
 [𓍉](𓍉)  
 

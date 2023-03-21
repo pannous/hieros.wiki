@@ -78,6 +78,11 @@ F23 𓄗   leg hax foreleg of ox
 
 𓇯 𓈘 𓀀 𓁐 𓏥 | foreman of weavers |  
 
+
+𓃮 pard ≈ [[pro]]to 𓄂 𓃬 𓃭 𒈤 "before" 
+𒈤𒊑 maḫ-ri™ 𓅓 𓄂 𓏏 𓏤 marchée "before" im Vorsitz <> [[mayor]] 𓅓 𓂋 <> im [[ante]] in [[front]]
+𒈠𒄯 ma-har marchée "before, front" mua 面儿 miàr 面 miàn أَمَام ʔamām 前 まえ mae 前側 まえがわ, maegawa
+
 𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners | semites?  
 𓈙 𓈉 | foreigners | xeno ⋍ san  
 

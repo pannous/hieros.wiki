@@ -1,6 +1,8 @@
-# mind  
+# mind
 
 [[𓄣]] [[ment]]  
+
+𒀀 𒆳 a-mat mãt mind "will"
 
 [[𓂓]] KA 𓇉𓏏𓄣 heart, [[mind]] ⋍ [[𓄡]] ከርሥ karś كرش kerš karaš …  
 𓄡 "stomach, mind" karassu karassun karaš karašī karšuʾa karšukka karšuya : ከርሥ karś كرش kerš  

@@ -2,6 +2,8 @@ Explicit articles in the egyptian language are a late invention and are represen
 
 See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬  
 
+𒑰 dis/daš dies/das word divider
+
 𓇑 UNA UNO #na [[1]]
 𓇑 [[nam]] 𒉆 nämlicher 那 𒉌 ni [[𒉈]] ne Nekheb 𓇑 𓃀 𓏌 𓊖  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
@@ -18,12 +20,12 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 𓆤 𓏏 𓏌 𓏥 | honey | honbyt 𐎐𐎁𐎚 nbt /nebit/ "of bees" 𓈖  
 
 
-𓏏 𓄿 the, this (demon. and def. art.) ⇔ [[that]]  
+𓏏 𓄿 the, this (demon. and def. art.) ⇔ [[that]] 𐤆 ze ! 
 𓏏 𓅱 ɗaya@[[Hausa]] ([[the]]) one [[1]]  
 
 𓊪𓅱/𓏏𓅱 wihin, tihin @ Berber  
 𓊪𓅱/𓏏𓅱 way, tai (this)  
-𓊪𓅱/𓏏𓅱 win, tin (that)  
+𓊪𓅱/𓏏𓅱 win, tin (that) 𐤆𐤍 z'n 
 𓊪𓅱/𓏏𓅱 wan, tan  
 𓅱 ayin [[one]]  
 

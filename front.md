@@ -29,7 +29,13 @@
 𔐣 #POST /appa/ʳ after appaᶜ back 𔐣 ~ 𔐤 na 𔐥 na𔖫 𔐣 /nach/  𒂕-an a-ap-pa-an behind
 
 # in Front < im Vor…
-𓅓 𓄂 𓏤 mahir 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  <> [[mayor]]
+𓃮 pard ≈ [[pro]]to 𓄂 𓃬 𓃭 𒈤 "before" 
+
+𓅓 𓄂 𓏤 mahir™ 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  <> [[mayor]]
+𒈤𒊑 maḫ-ri™ 𓅓 𓄂 𓏏 𓏤 marchée "before" im Vorsitz <> [[mayor]] 𓅓 𓂋 <> im [[ante]] in [[front]]
+𒈠𒄯 ma-har marchée "before, front" mua 面儿 miàr 面 miàn أَمَام ʔamām 前 まえ mae 前側 まえがわ, maegawa
+
+𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners | semites?  
 
 # grund gvront gefront
 𓐍 𓈖 𓏏 | (preposition) in front of, among, from, out of | kan-i@Urartu [[care]]-ante  

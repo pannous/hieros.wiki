@@ -16,6 +16,8 @@
 [[𓌦]] [[𓈘]] dokmaçy Tuch-machen "[[weave]]"
 𓄥 𓏏 𓉻 𓏏 | a textile fabric | √text…  
 
+𓊵 𓏏 𓊪 𒋫𒉺𒌅 ta-pa-tu Tapete tapet τάπης tápēs “carpet” from Iraninan
+𓊵 𓏏 𓊪 a textile or garment
 
 𓏛 𓏏 𓏤  | papyrus roll, book, letter, dispatch | ⇔ Tuch [[tex]] text 
 𓏛 𓏏 𓏤  | book | тхылъ txəł 

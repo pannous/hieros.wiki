@@ -134,3 +134,5 @@ see [[𒁍]]
 2. ᶴattu < 𓆷 𓄿 𓂧 𓂡  < 𓄞 𓂧 𓀜  < ขุด khùt cut  
 3. đào တူး tu   conflicting variants resolved with ø  
 
+
+𐤕𐤁𐤓𐤇 tbrḥ depart (peace)

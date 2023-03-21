@@ -232,6 +232,9 @@ Other wanderworts not attested in Egyptian: ?
 𒆠𒍇 = 𓍿 𓅱 𓊍  ⇔ 𓏏 𓈖 𓅷 𓊎 𓏏 𓏤  
 
 
+𓈗 MAR wanderword
+𒈨𒊏𒉡 me-ra-nu "bitter" @ marine մռու mṙuⁿ መራራ märara 𐎎𐎗 mr مُرّ murr mürr amargu amur amuor marcus mõru
+𒈨𒊏𒉡 me-ra-nu amarᵒⁿ amārus@Latin מַר mar מרה mará מָרִיר marír מרירה amargo მწარე mc̣are ! ຂົມ khom? mapait?
 
 "One of the characteristics of these  
 modern wandering words is that we can observe them rapidly spreading  

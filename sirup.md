@@ -11,6 +11,8 @@
 𒄰 TU₇ ζωμός zōmós δωμός dōmós  
 𒄰 TU₇ 汤 tāng ⇔ Trank  
 
+𒋭 syrup
+
 𓋴 𓅨 𓂋 | drink | absorb ش ر ب š-r-b !  
 𓋴 𓅨 𓂋 | drink | säufer(n)  
 
@@ -78,3 +80,9 @@ carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp  ≠ 𓎡
 
 
 𓉐 𓂋 𓏏 𓍁 𓈓 | fruit| ⲟⲩⲧⲁϩ vrtah fruita'  ⲉⲧⲁϩ (ətah?) ⇔ sirup  Obst? οπώρα opóra [[offer]] @ Euphrat  
+
+
+𒋭 làl syrup, honey  <> Šurpu "burning" @ 𒀭𒇽𒋭 lú.làl
+𒋭 µlàl <> бал bal 꿀 kkul 밀 mil miel "honey"
+𒋭 #dišpu ܕܒܫܐ deḇšā  דּוּבְשָׁא dûḇšā <> ደምስ dämǝsǝ (ambi) •dembsa dugos dišpu® > debora
+

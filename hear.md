@@ -6,12 +6,20 @@
 
 𓋴 𓆓 𓄔 𓅓 #sḏm hear < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian [[causative]]  
 ⇔  
-𓋴 𓅓 𓄔 semaⁿᵗ hear/sense ისმენს [is](causative)[mɛns](ment) ⇔ σῆμα sêma, “mark, sign, token”  
+𓋴 𓅓 𓄔 semaⁿᵗ 𒊺𒈬 še-mu 𐎌𐎎𐎓 šmʿ hear/sense ისმენს [is](causative)[mɛns](ment) ⇔ σῆμα sêma, “mark, sign, token”  
 𓋴 𓅓 𓄔 [[𒅆]][[𒈨]][[𒂊]] šimee [[sense]]/[[hear]]  
+𓋴 𓅓 𓄔 suma سننا sunnā "hear" <> Sinne
 𓋴 𓅓 𓄔  𒊺𒈬 	še-mu ⇔ Stimme  
 𓋴 𓅓 𓄔 [[𒊺]][[𒈠]][[𒀀]] sema hear/sense ⇔ se[mant](mind)ic  
 𓋴 𓅓 𓄔  𒄿𒊺𒈪 i-še-mi listen/sense  
 𓋴 𓅓 𓄔 𒊺 ⇔ sounds ⇔ [[sing]]  [l](al)'[[ism]] = listen  
+
+
+𒉿 PIᴿ "hear"
+𒉿 hear paliman почу́ти počúty
+𒉿 hear vari ouvir oír ἀΐω 
+𒉿 hear vs 𒅆 see ŠI
+
 
 # ism
 𒅖𒈠𒀀 iš-ma-a "hearing"

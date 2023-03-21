@@ -1,4 +1,4 @@
-# eigen eigner ⇔ ich ego ek 1.  
+# eigen eigner ⇔ ich ego ek 1.
 
 𓆓𓋴 > sich selbst > [[self]]  
 𓆓𓋴 > hegen > eig- > own OWN ունենալ unɛnɑl 1. corroded root  

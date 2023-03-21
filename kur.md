@@ -242,6 +242,8 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒊭]] KAR/ša 𓊖 𒌷𒄩𒀜𒌅𒊭 Ḫattuša = HattiKar Attica  
 [[𒃼]] Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigris  
 [[𒃼]] Gar 𒀀𒃼 (a[gar](kur)) [A.GAR3] **Acker** = 𒅊 A Gar > gal 𒃲  
+[[𒋼]] in 𒋼𒀀𒈨 gar.mi cairn, heaps [[𒋼𒀀]]
+[[𒃸]] KAR 𒋼𒀀 KA₁₁ quay 
 [[𒆸]] *Berg / *Gebail : 𒆸 GaB 𒆸 uPQu block *PAQ 𒇇 bock (ewe) book?  
 [[♁]] Georbith Geos Geese [𓅬](𓅬) [Ge](https://en.wikipedia.org/wiki/Geb)b  
 [[𒄭]] ⋍ [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png)  
@@ -250,7 +252,6 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒄭]] karo quadrad quad good 𒇻 goat  
 [[𒇻]] goat 𒈧 𓃶 an+kur anKett [𓋹](𓋹) 𒈦 goad(sporn)  
 [[𒆪]] ku, qú guerre tuš τόξε 🗡  
-[[𒃸]] KAR quay 𒋼𒀀?  
 [[𒂠]] ĜIR15 𒂠 gi7 civil [[𓊖]] [[sir]] [[𓋞]] (noble)  
 [[𒀪]] GUD Gwδ cows [cattle](cattle)  
 [[𒊮]] ŠA® coeur [𓄣](𓄣) heart  

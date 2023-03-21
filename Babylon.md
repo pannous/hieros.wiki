@@ -21,5 +21,8 @@
 
 𒀭𒊏 not an attested word on its own, maybe grammatical "of gods" ?  
 
-
 𒋗𒀭𒈾𒆠 Šuanna ≠ Susanna Susa !?!  
+
+# Byblos
+
+𒂦𒁾𒉄𒆠 bad3-tibira > Παντιβίβλος Pantibiblos ≠ Biblos by the river ≠ جُبَيْل Jebeil Byblos by the sea

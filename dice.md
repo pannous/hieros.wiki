@@ -11,6 +11,13 @@
 [[𓆓]]𓂧 дийца    dɪɪ̆t͡sə  
 [[𓆓]]𓂧 [[Ha]][dith](https://en.wikipedia.org/wiki/Hadith)  
 
+𓆓 𓇓 𓅱 𓀁 "cry out" "recite"
+𓆓 𓋴 𓂋 "schrei" "cry out"
+
+𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 "chapel" Baut
+
+𓅓 𓆓 𓂧 motto <> [[mot]]
+
 [[𒁲]] DI present participle and infinitive stem of [[𒅗]] (du₁₁, dug₄ /dug/, “to talk, speak”  
 
 [[𒅗]] DUG ⇔ [[𒊔]] SAG šogh = Schopf (enough) 𒊕 SAG > sagen  
@@ -99,3 +106,8 @@ VOICE   ձայն    δɑjn    "sayin ⇔ տոն     tɔn   Ton"
 𓈙 𓊪 𓏏 𓆡 𓄣 𓏤 | discontent, anger| spite Spott despite dispute Sprotten 𓆝  
 
 𓆓𓂧 s'lange ⇔ 𔓊 la₁ langue 𔓊𔓋𔓌𔓍𔙅𔔸 tongue ⇔ 𔐖 #LOQUI speak talk  
+
+
+𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 "chapel" Baut
+
+𓎡 𓇋 𓇋 𓆓 𓂧 ceteri citation "other reading" varia lectio Glosse Textvariante

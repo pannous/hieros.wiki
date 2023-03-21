@@ -3,6 +3,7 @@
 SA	𒊓 ≈ 𒅕
 SA2	𒁲  
 ŠA  𒐼
+sad 𒆳 sadle mountain
 SA6	𒊷  
 SA11	𒋜  
 SA12	𒊕  

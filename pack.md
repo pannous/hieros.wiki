@@ -5,8 +5,22 @@ back < prak? > rück
 
 𒌑𒁀𒀪𒌋 uᵐ-ba-ḫu-u "pack"
 
+𒌑𒈜𒄭𒊒 
+𒌑𒆦𒋰𒄭𒊒 u2-paḥ-hi-ru packer "gather" ( 𒈜 le'paḥ <> (wolf…)pack) 𓉐 𓂋 𓂻 port
+
 𒄑𒁀𒌅 iz-ba-tu gis-paᵏtu [[ge]]packt
 
+𒂵𒁀𒃲𒇻 	ga-ba-gal-lu •Gepäck(el) 𓊪 pack 𒁀 box > bulk bag 𓎤 
+𒂵𒁀𒃲𒇻 	(part of chariot, phps.) box
+
+𒁍𒇻  puᵏ-ru pecuāria “livestock”  
+𒁍𒇻 	animals, livestock “Pack”®
+
+𒌋𒌋𒉺𒆪 	naš-pa-ku niche…pack
+𒌋𒌋𒉺𒆪 	storeroom, storage vessel
+
+𒉺𒆥𒁺 	pa-qi-du
+𒉺𒆥𒁺 	carer (for s.o.) ≠ carry pack
 
 [[back]] => pack pa̍k box ⇔ bangs bing [[bind]]  
 

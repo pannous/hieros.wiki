@@ -2,6 +2,8 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 
 𓊌 ⇔ 𓊨 𓊍 stair дур dur “stone”  
 
+𓊽 𓏏 [[dura]]tion
+
 𒁺𒊒 	du-ru dura 	eternity, permanence  
 𒁕𒊒 	da-ru [[dura]] eternal, lasting  
 𒁕𒊏𒀀𒋾 da-ra-a-ti darāti duraty eternal duration  

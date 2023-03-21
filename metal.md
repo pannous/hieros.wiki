@@ -110,11 +110,17 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𒀭𒈾 | ˢanna | svinec svins	 𒊑𒆳  
 𒀭𒈾 | anna | lead ⇔ aqua [[𒀀]] ?  
 
-𓆓 𓎛 𓏏 𓏮 𓈓 | lead | duktar [[duce]] 𒅗 𒂵 DU.GA command  
+
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | Blei@Hannig @ Docht 𓎛? 
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | тодя  /todjia/ toža titi @ Quechua
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | даш daš <> dash taş “stone” सीसा sīsā ສີສະ sī sa *śwīnas
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | duktar [[duce]] 𒅗𒂵 DU.GA command  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | قَادَ qāda < ق و د q-w-d ⇔ guide  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | jhead > לead > lead VS  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | johda johdattaa@Uralic *johtadak !  
 𓂧 𓎛 𓏏 𓏮 𓈓 | lead | dvéret ⇔  עוֹפֶרֶת oféret  ⇔ 𒀀 𒁈 abaru(tum)  
+𓂧 𓎛 𓏲 𓏭 𓈒 | lead (metal) | 
+𓂧 𓎛 𓏲 𓏭 𓈒 | tin (metal) | ⲑⲣⲁⲛ 𓂧 𓈖 𓋴 𓍖 𓊌 [[dense]] þungur tungur tung "heavy" dank 
 
 𒀀 𒁈     | a-bar2    | lead | #abāru > *blīwī Blei ⇔ blue-[[black]] :  
 𒀀 𒁀 𒀸   |	a-ba-rum | lead | #abārum #abāru™ עוֹפֶרֶת oféret  
@@ -146,6 +152,9 @@ tin < ⲑⲣⲁⲛ !
 𒀭𒈾  an-na "tin or lead" #annaku  
 𒀭𒈾 ᴰna *dinom *tiną tina tin ☑  
 𒀭𒈾 ⲑⲣⲁⲛ ⇔ stern star  
+
+𓂧 𓎛 𓏲 𓏭 𓈒 | lead (metal) | 
+𓂧 𓎛 𓏲 𓏭 𓈒 | tin (metal) |  𓂧 𓈖 𓋴 𓍖 𓊌 [[dense]] þungur tungur tung "heavy" dank 
 
 𒀭𒈾 ⇔ dēnārius dinar dēnī (“ten each”) ?  
 

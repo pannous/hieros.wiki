@@ -1,5 +1,5 @@
-[𓈗](𓈗) marine maim 𜎐 𜎑 𜎎 "sea" "water"
-[[𒈝]] NUM 𓈖 nem  
+[𓈗](𓈗) marine maim 𜎐 𜎑 𜎎 "sea" "water" <> 海 ≈ 每 meǐ 
+[[𒈝]] NUM 𓈖 nem λιμήν limḗn ≈ marsa (harbor)
 [[𒈱]][[𒋞]] MURGU 𓌻 𓂋 𓈘 river, way  
 [[𒈠]] MA®  
 [[𒈣]][[𒊏]] MAra = ship SI [[𒋛]]
@@ -12,6 +12,12 @@
 [[𓃗]] mare  
 [[𓅐]] [mère](mother) ♀  
 [[𒉠]] 𒌓𒁴 MURUB₄ tam-tim "middle of the sea"
+
+𓈗 MAR wanderword
+𒈨𒊏𒉡 me-ra-nu "bitter" @ marine մռու mṙuⁿ መራራ märara  مُرّ murr mürr amargu amur amuor marcus mõru
+𒈨𒊏𒉡 me-ra-nu amarᵒⁿ amārus@Latin מַר mar מרה mará מָרִיר marír מרירה amargo მწარე mc̣are ! ຂົມ khom? mapait?
+
+𓈗 𓏱 Mer Morte
 
 𓈗 triamat [[3]]𒆳 Tiamat 𒋾𒊩𒆳 ti-amtu 𒌓𒁴 tam-tim  terramar™ 𓇾𓈗 ? 
 

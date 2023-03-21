@@ -2,16 +2,22 @@
 
 [[𒅆]] IGI / 𒅆 ŠI 
 
+𒅆𒍣 SI ligature see  
+
+𒈧𒈪 #suttu sight
+𒈧𒈪 MAŠᶥGIᵍ µ.sight (rhymes with night 𒈪) 
+𒈧𒈪 MAŠᶥGIᵍ µ.IGI [[𒅆]] [[𒅊]] 𓌴 𓁹 𓄿 𓄿
+
 siya-; ziya-; si-ya-nu-un; si-ya-h; si-ya-áš-na; zí-ya @ Elamite  
 
 [𓏖](𓏖) [[𓏗]]  𐍃𐌰𐌹𐍈𐌰 sehen < segen/sagen 𒅆𒂟 SIG sigma sema sign ++  
 [𓏖](𓏖) [[𓏗]]  𐍃𐌰𐌹𐍈𐌰 sehen < gucken ku.kan gani@Hausa kàn 看 hand  
-𒅆𒍣 SI ligature see  
 
 [[𓁹]] [[see]]® Uralic сэй sei сима szem  
 
 𓂧 𓎼 𓁹 | see | PIE *derḱ  
 𓂧 𓎼 𓄿 𓇋 𓇋 𓁼 | see | PIE *derḱ ᵈikusi  
+𓂧 𓎼 𓄿 𓇋 𓇋 𓁼 | see | chigi ≈ 𒅆 𒅊 ≈ 𒈧𒈪 sight (Zicke?)
 
 mir [[ma]]ra רָאָה ra'ah •reússō λεύσσω leússō ⇔ [[rise]]  
 

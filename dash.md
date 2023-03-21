@@ -1,5 +1,5 @@
 𒁹 𒀹 𒀸 𒍻 𒑠 𒌀 𒇺 𒋙 𒑟 [[𓏤]] [[𓏯]] [[𓏰]] [[𓏺]] [[𒀸]] [[aš]] ⇔ [[𒁹]][[𒁹]] dash  
-𒁹 [[𒁹]] dash  𒀸 aš ⇔ [[dagger]] 𓄑 𓏤  
+𒁹 [[𒁹]] dash diš dis 𒀸 aš ⇔ [[dagger]] 𓄑 𓏤  
 𓊌 таш taš dutse@Hausa 𒎎 𒁕𒄤 dagaz tas@Turk le'dash λίθος líthos stone ⋍ taš.on  
 𓏏 𓈙 𓃀 𓏴 smash  
 
@@ -14,6 +14,9 @@
 𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10.  
 𒐞  GESHU 600 
 
+𒑰 dis/daš dies/das word divider <> [[article]]
+
+𒑰 dis -[[ty]] in 𒊩 𒑰 saldis 
 
 𒀹 ASH ZIDA TENU  
 𒀺 ASH KABA TENU  
