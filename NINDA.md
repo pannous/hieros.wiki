@@ -17,4 +17,4 @@
 𒎑   NINDA2×BAL  
 𒎒   NINDA2×GI  
 
-
+𒉒·𒄩 ≈ 𒀏 NINIVE

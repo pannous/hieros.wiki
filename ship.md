@@ -35,7 +35,7 @@ SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at
 # marine
 [[𒈣]] má® ship 𒄑𒆤𒎌 => 𒆤 ≈ 𒋰𒐈 ≈ 𐎶 Ma @ Persian
 [[𒈠]] MA® [[𓈗]] 
-𒄑𒈠 ship 𓏮 𓏮 𓏮 𓏮 𓌵 𓊠 𓊝  
+[[𒋛]] SI ≈ 𒄑𒈠 ship 𓏮 𓏮 𓏮 𓏮 𓌵 𓊠 𓊝  
 𒈥 mare 𒈥𒊏𒋾 mar-ra-ti marati "the sea" 𓈗
 
 

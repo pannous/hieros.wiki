@@ -2,7 +2,7 @@
 
 Letter [[G]] [[𒂷]] GÁ GA2  
 
-[[𒂵]] GA galac milk  
+[[𒂵]] GA galac milk  𒋰𒐈𒑊 
 
 [[𒆏]] GAB2 GÚB [[𓂢]] [[geber]] [[grab]]  
 

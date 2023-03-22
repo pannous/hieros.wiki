@@ -3,6 +3,8 @@
 𓊌 таш taš dutse@Hausa 𒎎 𒁕𒄤 dagaz tas@Turk le'dash λίθος líthos stone ⋍ taš.on  
 𓏏 𓈙 𓃀 𓏴 smash  
 
+𒁹 ana 1 ein 𓈖 an 𒀸 aš  ( article and directive )
+
 𒁹 should have a numeric value of 5 (1,a,b,c,d?) because  
 𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem 2*5 )  
 𒁹𒁹 ≈ 𐎕 ≈ 𒈫 ≈ 𜎄 Zain 10 ≈ 𒁹+𒀸 ≈ 十 shí ( shu+yi 丨一 )  

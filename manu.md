@@ -19,6 +19,8 @@
 
 𐀖 mi 𔗷 𔗸 arm ⋍ 𓂟 manu  
 
+•[[manu]] 𒈠 ≈ 𒐺𒁹 ≈ 𒋗 ŠU : 𓂠 ≈ 𓂟
+
 # ramānu OWN, [[SELF]] 𓆓 𓋴
 𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑
 ramānī 𒊏𒈠𒉌 

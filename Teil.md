@@ -20,6 +20,8 @@ Teil [[2]] [[dual]] entzwei
 𓏏𓏏 2 dvał 𓈋 dual duo dos 2 多 🌙 dale Tal valley  
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]]  
 
+𒌑𒉺𒅁𒄵 u2-sab-birᵏ zerbreche <> separate
+𒌑𒉺𒅁𒁲𒇻 u2-sab-di-lu sub-teil "break off"
 
 ⇔ [[title]]?  
 

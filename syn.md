@@ -2,6 +2,7 @@
 
 [[send]] 𒈾𒋙𒉌 na'šuni™  bring (an/syn…)
 
+𒂗𒉆 #sanut senator 𒊺 ≈ 𒐑 in 𒉆 SIM SÍN šīm [[sym]] [[syn]] 
 
 ϫⲓⲛ- ⋍ -ing  
 

@@ -91,3 +91,5 @@ bread
 𓈎 unpeculiar 𓋴𓃀𓏘 šepíqa 𓃀 in sport shoe 𓋴 𓂝 𓈎 𓂻 [[send]]
 
 白 brái ≈ Brunn 𓈞 𓈟  原 yuán [[inn]] quán 泉 ([[peculiar]])
+
+𓋴 𓊪 𓏏 𓂏 | •Hasenscharte •šᵖarte *skardą peculiar

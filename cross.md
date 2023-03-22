@@ -9,6 +9,11 @@
 
 𔕇 𔕈 𔕆 𐘾 𐀏 [[KA]] 𐊨 Q [[KAR]] [[KUR]]
 
+
+[[𒆜]] כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  
+[[𓐩]]  
+[[𓊮]] kiln  
+
 крьстъ krĭstŭ cross жӏара žˀaraˢ ჯვარი ǯvariˢ дзуар ᵈʒwar < •t'bir <  𒐊𒋼𒄵 i-te-bir ? <> צלם ? 
 
 cross+bir 𒄵 <> çarpı® чалипо čalipo چلیپا čalipâ <> carpet calif 
@@ -20,10 +25,6 @@ cross+bir 𒄵 <> çarpı® чалипо čalipo چلیپا čalipâ <> carpet c
 
 
 𐠀 #A astra 𒀭 #an stern < 𐘥 #KEʳⁿ 𐘥 KEʳˢ cross  
-
-[[𒆜]] כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  
-[[𓐩]]  
-[[𓊮]] kiln  
 
 cross ≈ խաչ xačʿ хъанч qanč
 

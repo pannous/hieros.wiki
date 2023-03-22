@@ -6,7 +6,7 @@
 
 𒀭♀  
 ≠  
-𒀭☿ 𒀭𒀝 Mercury [[Nabu]]ry  
+𒀭☿ 𒀭𒀝 Mercury 𒂗𒆠 [[Nabu]]ry  
 ≠  
 𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars  
 
@@ -17,6 +17,8 @@
 Mercury @ [[Mehrgarh]]  
 
 𓄟 [[Moses]] Messiah [cosmic](cosmos) [Messengers](Ba) <> [Hermes](Mercury) ? 
+
+[[𒂇]] MIR in 𒀀𒂇 a-mir emir emissar "messenger" <> Merkur 
 
 
 # ♀ & ☿

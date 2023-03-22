@@ -2,6 +2,8 @@
 
 [[𒂗]]𒈨𒅕[[𒃸]] En.Merkar, founder of Uruk (father of King Banda 𒈗[[𒌉]][[𒁕]])  
 
+[[𒂇]] MIR in 𒀀𒂇 a-mir emir emissar "messenger" <> Merkur 
+
 م ك ر m-k-r plotting… [[ma]] 𓎡 𓄿 𓏏 𓀁  
 
 𒁮𒃼 tamkārum | merchant | 𒌓𒅗𒊒 	tam-ka-ru  tangār  تاجر tāgir  

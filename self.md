@@ -1,4 +1,7 @@
 [𓆓](𓆓)[𓆑](𓆑) / 𓆓𓋴 / 𓆓𓊃  
+
+𒐼𒀀𒌅 saˡᵛa-tu self selbst
+𓆓𓆑𓊃
 𓆓𓆑 εαυτός (el) [ε](ε)aˡftós ⋍ selvt selbst sebstvo < si-próprio  
 𓆓𓆑 δφ ⋍ self / δψ selbst'n / sel[ber](𓆑)  себя́ sebjá себе́ sebé собо́й sobój  
 𓆓𓆑 स्वयं svayam self сам 𓆓[[𓊃]] sam ⇔ same  
@@ -14,6 +17,8 @@
 𓆓𓏏 1. serp't / sla't ⇨ selbst self ser@Spanish ++  
 𓆓𓆑 نَفْس (ar) nafs ⇔ nakas𓆑phyth(on)  
 𓆓𓆑 phython'y 𓆑ponoʻī  
+
+
 
 𓆓𓆑 εαυτός selbst ⇔ ipso ipsa itse пос pos pats pati  
 sadiri selber [[bd]]  

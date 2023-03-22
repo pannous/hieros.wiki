@@ -6,9 +6,13 @@
 𓏏 [[top]] Körperteil extreme optimus < taurpart > karpar  
 𓏏 Deckel > Dach  
 
+[[𒅗]] KA kǒu 口 'Kieme'  
+
 𓎛 𓂝 𓄻 𓏥 | body | khor[[bone]] •corpon [[corpus]] Körper Brust[[korb]]  
 𓎛 𓂝 𓄻 𓃒 | all people | [[herd]] ⇔ [[head]]s / bodies  
 
+
+𒅗 ≈ 𒉺𒅁 [[sab]] Schopf
 # cop < [[corpus]] 𓃾 𓃿 carpar 𓃒 ⇔ 𓃶 𓃙 [[capre]] carput capital Schädel
 •scorp > skalp > Schopf skull > [[Kopf]] (parallel)  
 secondary: scope sapiens science [[sophie]] school  

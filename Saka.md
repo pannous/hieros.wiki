@@ -1,5 +1,7 @@
 PIE ethnonym, maybe as illdefined as Tartar  
 
+𒅕𒄭 ṢA.ḤI Saka Saxon Scythian
+
 Saka < Massa[[getae]] < Ma.sanktae [𓋹](𓋹)  
 [Saka](Saka) = Sakae [[𓐠]]𓎼𓋴𓎡𓈙 sꜣgskš / ghasaks !!!  
 𐎧𐏁𐏂 Xšāça 'The Empire' Achaemenid/[[Persian]] Empire  

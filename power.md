@@ -1,6 +1,6 @@
 ### Power
 
-[𓅢](𓅢) Pfau  
+[𓅢](𓅢) Pfau 𒆑 ≈ 𒉾
 [[𓄈]] boss basileo ⇔ bos [[𓃾]][[𓃒]] bull  
 [[𓄊]]  
 [[𓅜]] 𓐍 𓏛 ἀρχή arkhḗ …archy (authority, power) Wache  
@@ -8,8 +8,14 @@
 [[𓄇]] Powⁿᵗer potenza  
 [[𓂦]] [[𓌂]] ?
 
-𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE +++  
+𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| POTENCE 
 𓊪 𓎛 𓄖 𓏏 𓏮 𓀜 | power| poter > poher > power +++  
+
+POLIT POLTER POTENTAT
+𒂗𒌋𒋾 bel-u-ti power @ palace 𒂗
+𒂗 ⋍ 𒉺𒋼𒋛 Patesi ⇔ Puzur > Basileo > Baal > Bel ? 
+𒂗 ⋍ 𒉺𒋼𒋛 Pater in Jupiter 𒀭𒂗 𒆤 ᵈen-lil₂  
+𒆑 ≈ 𒉾 PEŠ ≈ Basileo ≈ 𒉺𒋼𒋛 Patesi 𒋝 
 
 𓊠 𓂝 𓀁 𓄣 𓏤 | capable, skilled | potent ⇔ [[boat]] ?  
 𓏠 𓈖 𓐍 𓍊 𓏛 | potent | ⇔ mannigfaltig [mächtig](Macht)  
