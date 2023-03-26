@@ -11,6 +11,10 @@
 𒄰 TU₇ ζωμός zōmós δωμός dōmós  
 𒄰 TU₇ 汤 tāng ⇔ Trank  
 
+𒊷 ŠAᵖ •sap sirup @ 𒉪 tree 𒌁 TER
+𒊷 ŠAᵗ sweet
+
+
 𒋭 syrup
 
 𓋴 𓅨 𓂋 | drink | absorb ش ر ب š-r-b !  

@@ -6,6 +6,8 @@ ride ⇔ Reck reçeᵇ ⇔ ridge rigga rig (“to rig a horse”) rüsten@Ross h
 
 𐎗𐎋𐎁 rkb, “to ride, to mount” rück[[up]]  
 
+𒋥 RAD ≈ 𒈥 ≈ 𒐺𒋰𒈫 ≈ 𒊏 in 
+
 𒊏𒆠𒁍 	ra-ki-bu Recke[Bur]  
 𒊏𒆠𒁍 	rider  
 ⇔  
@@ -39,6 +41,10 @@ ride ⇔ Reck reçeᵇ ⇔ ridge rigga rig (“to rig a horse”) rüsten@Ross h
 𒊑𒁺 	soldier  
 
 𒊑𒆧 ri-kis: rack, assembly  √ rig  
+
+𒊏𒂵𒁍 ra-ga-bu Ratgeber
+𒊏𒂵𒁍 ra-ga-bu Recke √rick : [[ride]]
+𒊏𒂵𒁍 ra-ga-bu messenger
 
 
 ii 12' 𒌑𒈠𒀪𒂊𒊒 𒇽𒊩𒁉𒋙𒌦  

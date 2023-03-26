@@ -79,3 +79,6 @@ good things were forbidden for slaves
 
 𒍨𒋾𒅁	zik-ti-ip ziktiᵖ ⇔ ܛܦܪܐ ṭep̄rā  ظُفْر tip  "nail"  
 𒋛𒅅𒋾  	si-ik-ti  sikti  осикта osikta "nail" Tungusic *xosïkta  ⇔ [[seal]] Wandernde Gesellen  
+
+𒂊𒋰𒉺𒇻 e-tap-pa-lu increased
+

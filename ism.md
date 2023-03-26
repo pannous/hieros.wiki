@@ -1,3 +1,5 @@
+# Semantic [[sense]]
+
 abstract suffix  
 𓏛 -[[us]]-[[ma]] -**ism** -[[sum]] -[[sym]] -[[most]] -[[mes]] -[[ness]]  
 
@@ -9,3 +11,5 @@ Latin superlative in
 
 
 𒅖𒈠𒀀 iš-ma-a "hearing" 𓋴 𓅓 𓄔
+
+𓋴 𓅓 𓄔 semaⁿ hear/sense [[ism]] IŠ-MU 𒅖𒈬 <> 𒅖 kuš₇ > •haiš 𐌷𐌰𐌿𐍃 hörs "hear" 

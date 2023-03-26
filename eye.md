@@ -12,6 +12,9 @@
 [[𐀊]] (i)ja yǎn eyen ain ghazal عَايَنَʿāyana "see" gaze  
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮  
 
+𒅆𒈫 #eni •eyni •yeni yǎn 眼
+
+
 𒉭 pelû ≈ balls ≈ 𓁹𓁹 ⲃⲁⲗ  
 𒅆𒁺	PALIL	ⲃⲁⲗ @ coptic
 

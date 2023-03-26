@@ -2,10 +2,11 @@
 
 SA	𒊓 ≈ 𒅕
 SA2	𒁲  
-ŠA  𒐼
+ŠA  𒐼 𒎗 𒄭 ŠAR₂ ˢḫe 
 sad 𒆳 sadle mountain
 SA6	𒊷  
-SA11	𒋜  
+SA11	𒋜 ≈ 𒋰𒁹𒎗𒁹 ≈ 𒋰𒈫 ≈ 𒋛 ≈
+SA  ?  ≈ 𒁁·𒐺𒈫 
 SA12	𒊕  
 SAG	𒊕  
 SAĜ	𒊕  

@@ -47,6 +47,11 @@ Especially if it is explicitly attested in the historic record (as is the case w
 ### enforcement
 if a native community has no preference for competing words than foreign communities influence and select the preferred word which has the closest perceived relative in their native language. sheriff (shire + reeve) ⇔ sharif Might be an example  
 
+### avoiding directionality
+Good-Linguists] treat these forms equivalently: crypt κρυπτή (kruptḗ), female form of the adjective κρυπτός (kruptós)
+
+In the lack of contemporary old Proto-Germanic documents it's near impossible to say whether a term entered Germanic from Latin or the other way round.  
+
 ### [[onomatopoeia]]
 The question of onomatopoeia is near orthogonal to the question of relatedness: There are hundreds of plausibile sounds connected to entities. If the whole planet uses different sounds to describe an object and (as an example) two neigboring languages use “pop” there is a high chance that these two “pop” are related, onomatopoetic or not.  
 

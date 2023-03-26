@@ -73,3 +73,5 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 𓊪 𓋴 𓈙 | divide | pass ⇔ p-s-s pasaq … @ sem  ⇔ path part separate break … poss ~ pussy/votze !!
 𓊪 𓈙 𓈖 𓏴 𓂡 | split (wood) | bzaʁ bos< bhid@Sanskrit ~ 𓈙𓊪𓈖𓏴 ~ splinter splice despica spalten
 𓊪 𓈙 𓈖 𓏴 | (bones), separate (combatants), slice (bread) | potködlɩnɩ@Uralic ɨpetyaka pecete@Peru
+
+𒀊 𒊒𒋢 ab-ru-su part, separate

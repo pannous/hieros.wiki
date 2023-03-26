@@ -199,3 +199,5 @@ iii 52 𒊩𒆷𒌅 𒅗𒂍𒌅     𒀸 𒆷    𒈨𒉌   𒀾𒇻𒆷
 iii 52 šal-la-tu ka-bit-tu? ina la   mì-ni  áš-lu-la  
 iii 52 sold captured        in nulla menge as-loore (aus-lure) <<< ++
 iii 52 I carried off substantial booty, (which was) without number, 
+
+𒈨𒈾𒉡 me-na-nu mi-na-nu "entirely"

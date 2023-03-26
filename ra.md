@@ -3,7 +3,7 @@
 [[𓁿]] [[𓁹]] iri mira
 [[𓂋]] 𓎫 𓏓 UR 
 𔗆 𔘷 𔗇 𔗛 󴁳 
-𒊏  
+𒊏 ≈ 𒐺𒋰𒈫 <> 𒋥 rad
 RA [[𒊏]] ⇔ [[𒆷]] LA  
 [[𒋃]] ra.ṭu [[𒂆]] right, derecia  
 

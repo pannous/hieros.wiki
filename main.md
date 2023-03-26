@@ -21,3 +21,5 @@
 𐌱𐌹𐌻𐌴𐌹𐌱𐌰𐌽	bιleιben	leιbe	bleiben, leave	remain  
 𐌰𐍆𐌻𐌹𐍆𐌽𐌰𐌽	ablιfnen	off-lιfne	ab√leave	remain,abide  
 𐌻𐌰𐌹𐌱𐌰	laιba	laιba	leave	remainder  
+
+𒈨𒈾𒉡 me-na-nu mi-na-nu "entirely"

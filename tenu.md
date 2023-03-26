@@ -40,3 +40,8 @@ In late forms 𒊺 1+3 ⋍ 𒄭 𒀪 3+1 [[tenu]]
 TUN3  [[𒂅]]  ⇔ dont ¬  
 
 
+
+𒌋 as [[tenu]] marker in 
+𒅖 ≈ 𒑙𒁹𒁹 
+𒇴 ≈ 𒌋𒅖 ≈ 𒌋𒑙𒁹𒁹
+𒇵 ≈ 𒌋𒑙𒁹𒆳𒁹

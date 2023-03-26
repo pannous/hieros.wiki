@@ -16,6 +16,10 @@ grab ⇔ carve ⇔ scrit 𓆱 𓐍 𓏏 𓌫 𓂡 𓍅
 grab ⇔ grave (dig, [[chop]] )  𓐍 𓏏 𓂷  
 grab ⇔ Kraft  
 
+# Grab
+𓐍 𓂋 𓉐 | tomb | κρυπτή crypt Gruft Grab grave 𐌷𐌻𐌰𐌹𐍅 Ugric *čikere > sír
+𓈎 𓂋 𓊭 | tomb | قبر qbar ܩܲܒ݂ܪܵܐ qaḇrāʾ ҡәбер qäber Gebahre гробни́ца grobníca 
+
 𓐍 𓂋 𓊪 𓂥 𓄣 𓏤 | having authority |  
 
 𓐍 𓃀 𓊃 𓌻 𓂡 | hack up (earth)| grabenz! 𐌲𐍂𐌰𐌱𐌰𐌽 > [[chop]]  

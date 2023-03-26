@@ -39,6 +39,7 @@ part > parça porción portion palte (spalte) bulk? бүлек bülek bölek  pe
 𓐝 𓐛 mere mǣre (border, part)  
 𓐝 𓐛 meso medi "half"  
 
+𒀊𒊒𒋢 ab-ru-su part, separate
 
 
 parta- (part of a body) @ Luwian  

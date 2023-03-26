@@ -254,6 +254,10 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 8 𓋴|𓋴 čičman 6 + 2 / •crcman 3 + 5 (khamsa 𔑂 )  
 8 𓎛𓏠𓈖𓅱 čičman! vs ičman “7”  
 8 𓎛𓏠𓈖𓅱 अष्टम aṣṭamaⁿ  
+8 𓋴 𓏠 𓈖 𒐍 USSU(min) 𓋴 𓏠 𓈖 ( 2 * 4 ) 𒐍 DIŠ.min
+8 𓋴 𓏠 𓈖 𒐍 ስምንት semment ሰማንቱ sämantu ሰማኒ sämani  ፰ 8
+8 𓋴 𓏠 𓈖 𒐍 שְׁמוֹנֶה shmóne שְׁמוֹנָה shmoná
+8 𓋴 𓏠 𓈖 𒐍 #samne  @ Akkadian 𒈫·𒐋 0…7 𒅓 ≈ #8
 8 oshamana 𓎛𓏠𓈖𓅱 #Hmnw Akkadian 'samānā shamanu tmanya ثَمَانِيَة ṯamāniya 8-menno vs 7 , 3  
 8 oshn 𓍵?	𓋴|𓋴? 	greek:oxta  
 8 Ogdoad	𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓇋𓇋𓅱𓀭𓏪 	8 Gods vs En'Nead 9 Gods  
