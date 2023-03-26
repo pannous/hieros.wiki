@@ -19,6 +19,12 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 [[𒁍]] púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
 [[𒁁]] bad badr /bař/ pareo paleo "old"  
 
+𒌓𒋗𒈬     par-šu-muⁿ person > पुराण purāṇa paleos'man
+𒌓𒋗𒈬     old (man)
+
+𒁓𒋗𒈬     pur-šu-mu 
+𒁓𒋗𒈬     old (man, woman)
+
 𒋾 til₃ "old" ≈ paleo 𒁁 "bad"  
 
 𒆷𒁀𒊒 | old |     la-ba-ru | l'बूढ़ा būṛhā বুঢ়া burha বুঢ়ী burhi պառավ paṙav пересь peresʹ пир پیر pir pîr پیر phuro !  
@@ -41,8 +47,14 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 
 𐍆𐍂𐌰𐌼𐌰𐌻𐌳𐍂𐍉𐌶𐌰 formaldrōza (𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 formals vermaldrusst ⇔ gamall! verdrossen ) > aldrōz 𐌰𐌻𐌸𐌴𐌹𐍃 alt ?  
 
+𒅆𒁍  ši-bu  <> 𒁍 paleo
+𒅆𒁍  elder, old (person)
+
 𒅆𒄵𒊒    ši-bir-ru •shepherd’s 𓀘  
 𒅆𒄵𒊒     shepherd’s staff  
+
+𒅆𒁍𒌅     ši-bu-tu <> Siechtum
+𒅆𒁍𒌅     old age
 
 𒆷𒁀𒊒     la-ba-ru al'paleo ⇔ bary:heavy  
 𒆷𒁀𒊒     to be(come) old  

@@ -221,3 +221,5 @@ sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹!
 𒎎 [[𒌓]][[𒉌]] 𓇶 rocaᵒⁿ rock "stone" <> trocken 𓇶 | dry 
 𒎎 [[𒌓]][[𒉌]] ☼ gün ≈ khẽnẽ "stone" جندل cendel <> candle
 
+# old sun : paleo šamaš
+𒌓 ≈ 𒁓 in 𒌓𒋗𒈬 𒁓𒋗𒈬 par-šu-muⁿ pur-šu-mu [[old]] [[person]] पुराण purāṇa

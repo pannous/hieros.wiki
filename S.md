@@ -36,11 +36,11 @@ SAL4	|	[[𒋡]] | shekel / Kilo k
 SAMANX	|	[[𒂠𒁍𒂠𒉣𒂠𒌅]] | lol  
 SANGA2	|	[[𒊫]] |[sanct](𓋹) saĝa2 = [12x] priest  
 SAR	|	[[𒊬]]|[[shar]] 👑 [[𓈙]]𓏤𓈉 garden 𓋓  
+ṣe  | [[𒍢]]
 SE2	|	[[𒍣]]|zieh ↑ 𒍣 ZIⁿ ZEⁿ 10 𒋧 SEⁿ  
 SE3	|	[[𒋧]] |10 SEⁿ ⇔ ŠEⁿ [[𒊺]]  
 SE12	|[[𒅊]]| IGI gunu  
 SED	|	[[𒈻]] | mùšadi : mùš 𒈹 a 𒀀 di 𒁲  
-
 
 SI | sign | meaning  
 --|------|---------  

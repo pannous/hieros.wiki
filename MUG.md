@@ -1,4 +1,4 @@
-# MUG  
+# MUG
 
 𒈮 | MUG | 毛  máo : wool (pubic ? next to MU phallus) [[𓍛]]  
 𒈮 | MUG | [[𓍊]] Meissel,Metz: to hew out, hollow out; to engrave  
