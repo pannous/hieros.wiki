@@ -7,6 +7,7 @@
 𓊃 𓈙 𓏏 𓍔 𓄿 𓅱 𓏜 | secretly | tajně  
 [[cover]] crypton κρυφῇ חפא châphâ' חבא châbâ kabale اّرس  
 
+𒆕 šukur secret 𒄀𒆕 enclosure
 
 secret = conceal:  
 skrýt  

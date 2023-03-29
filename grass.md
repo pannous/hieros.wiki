@@ -2,6 +2,8 @@
 
 𒃻 [[𓆰]] GAR [[grass]] ⇔ gerste 𓌽 ঘাস ghaś gesh حَشِيش ḥašīš hashish  
 
+𒍤 grass in 𒍤𒆸 gug4
+
 𓁸 𓏥 ሣዕር śāʿər 𐎘𐎍𐎘 Scheer [[s]][[hair]] ⲥⲓⲙ •ćerma ⇔  
 
 𓍲 𓈖 𓏮 𓁸 𓏥  ⲥⲓⲙ ⇔ sym Schnitt  

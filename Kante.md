@@ -1,5 +1,8 @@
 [[𓂝]] Kante > [[Hand]] quant count quaddel 𒂠 ḫun™  
 
+𒆂	𒅗𒋃 𒅗𒁺 KA.DU "Kante"
+𒆂	KA×ŠID "side"	giguru "edge"
+
 𒋗𒁹 ≈ 𒋗𒈫 qati qātu ᵏHand Kante SUḪUB3 𒄾
 
 𔐰 child Göre ⋍ 𓂧 χειρό  

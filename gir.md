@@ -28,5 +28,6 @@ EGIR2   𒂠
 EGIR5   𒈝  
 EGIR6   𒈱  
 
+𒃻 gar
 
 𒀸 𒈪𒋾𒅅 𒃻𒊑 𒄿𒀀 ina mi-ti-iq gar-ri ya : in a mittig gir yo "in the course of my expedition"

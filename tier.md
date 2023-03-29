@@ -9,6 +9,7 @@
 [[𔑰]] te/de Tier 𔑯𔑰𔑱𔑲 donkey tête  
 [[𒄷]] ḪU… 𒄷𒌋𒄿𒋻𒊭 huitarsa 	haýwan[[tier]]ˢ @ Luwian (𒌋<v<w) "animal" > hayat
 𔗈 Tiere ⇔ 𔖸 three 3 tarris@Luwian 
+[[𒅔]] gir12 	𒉾 gilim2 "Tier" animal animate:
 
 龟 turtle guiʳ 黾 frog in bronze script <> 电 dian 电儿 diar 田	tián 田儿	tiár 𓄛 Tier <> tar [[kar]]
 

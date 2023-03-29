@@ -12,6 +12,7 @@
 
 囗 ≈ ㅂ ≈ 𓎟 kuhle/kehle/hole 𓎡 ⇔ gurgel  
 
+𒆂 giguru @ Gurgel "swallow"
 
 𒃮 GABA < kilp < •Karba thorax 𓇥𓂋 Grenze krūškurvis կրծքավանդակ krckʿavandak կուրծք kurckʿ Gurgel  
 𒃮 GABA thorax, chest, breast, front  

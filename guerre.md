@@ -9,6 +9,9 @@
 𒃼 GAR ≈ guerre in 𒃼𒋥 qar-rad ᵍwarrior
 𒃼𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  
 𒄿𒄀𒊏 i-gi-ra make war
+𒍚𒆜 #guana  "battle" guernica (ligature)
+
+𒈙	GUG5 "Krieg, Kampf" (𒈗 King vs King)
 
 𒉠 MURUB₄ martial 
 𒉠 #qablu qabli  ( 𒉠 , 𒃮 𒇷 )  ; qablu  ( 𒃮 𒇻 ) qabalšu  ( 𒋡 𒁄 𒋙 ) Kabale > quarrel > guerre 

@@ -66,4 +66,4 @@ preserved proper nouns:
 
 also see [[wanderwort]]  
 
-
+𒁍 gazin{bu}  غُصَيْن  ḡuṣayn "stick"

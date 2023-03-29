@@ -8,8 +8,17 @@
 𓀎 𓀀 𓏥|Bowtan,Boten|soldiers, army, infantry, gang (of workmen)|  
 𓀎 Gang 弓 Gong 冈 Gang:(b)ridge 杠 关  
 
-𒋡𒄠𒌉	qa-am-ban	弓 keng @ bowm@Baum < 𐌱𐌰𐌲𐌼 Bauğm Bogen ☑  qumerang 弓 ken keng gōng "bow"  
 
+𒄃 GIB चाप cāpaʷ "bow"
+𒄃 GE ჴემა̈დ qemäd "bow"
+𒄃 GE ≈ 𒋡𒄠𒌉 qa-am-ban qamban कमान kamān kamon kamân kaman kevan "bow" 
+𒄃 GEˢ #qaštu "bow" 𐎖𐎌𐎚 qšt קֶשֶׁת késhet <> "Pfeil-Köcher" 
+𒄃 GEˢ قوس gōs قَوْس qaws кӏуснэщаб kʷʼusneśaab གཞུ gzhu kavusu "bow"
+𒄃 GEⁿᵍ 弓 gōng "bow" କୋଦଣ୍ଡ kodôṇḍô
+𒄃 GE чӏорбутӏ čʼorbutʼ •curve "bow"
+
+𒋡𒄠𒌉 qa-am-ban qamban कमान kamān kevan
+𒋡𒄠𒌉	qa-am-ban	弓 keng @ bowm@Baum < 𐌱𐌰𐌲𐌼 Bauğm Bogen ☑  qumerang 弓 ken keng gōng "bow"  
 
 Rasputin: debauchee Wüstling (de) m, Verführer (de) m,  Lüstling (de) m  
 

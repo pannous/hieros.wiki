@@ -1,5 +1,5 @@
 [[𓍊]]𓅓𓆓𓏏 Metz Meißel 𓍐  
-[[𓍛]] 'Hermes' Meißel [[Mace]]  
+[[𓍛]] 'Hermes' Meißel [[Mace]] мөчир möčir 
 [[𓍛]] Majesty (Machtsymbol)  
 [[𓌂]]𓅓𓏏 𓏥 Macht ⇔ [[Machete]]  
 [[𓌑]] spaten?  

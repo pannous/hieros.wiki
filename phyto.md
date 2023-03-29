@@ -14,10 +14,12 @@ PAD 𒉻 paṭ phyto plant
 
 𓆹 bud botany Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
 
-phyto plant :  
+phyto phylo plant :  
 𓆰 բույս buys bush  
 𓆰 بیتکی bitki  
 𓆰 نَبَات [na](article)bāt ⇔ 𓅘𓎛𓃀𓏏𓆸  
+
+𒇡 bul5 “plant” <> 𒆸 ≈ 𓊪 in 𒇥 PÚ "pool"
 
 𓃀 𓅡 𓄿 𓏏 𓆰 | bush, wisp (of corn) | bush ⇔ Bund!?  
 𓃀 𓅡 𓄿 𓎼 𓈗 | thick (of fluids) | ⇔ Dickicht 𓆰 !  

@@ -1,6 +1,7 @@
 [𓌢](𓌢)  
 𒆠 𒉌 qi-ni kin
 [[𒁶]]𒋾 kimtu  𒁶𒌅 	kim-tu common kin'dom “family”  
+[[𒆥]] KIN	𒇐
 [[syn]] [[con]] [[com]] [[gyne]]  οικογένεια oikogéneia  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | 𓐍 𓈖 𓌰 KINᵈ…  𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]]  

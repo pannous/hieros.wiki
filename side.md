@@ -8,6 +8,9 @@
 𒁕 idû < šidu 𒋃𒁺 šid-du **side** , edge  
 𒀉 IT idû ≈ 𒁕 DA idû 𒀉𒅀 ˢÁ.IIᵈ [[side]]
 
+𒆂	KA×ŠID "side"	𒌋 giguru "edge"
+𒆂	𒅗𒋃 𒅗𒁺 KA.DU "Kante"
+
 4 cardinal directions, steerings  
 
 sides sidere  sīdus “star; constellation” directions dīrectus dīrigō “lay straight; direct; distribute”  

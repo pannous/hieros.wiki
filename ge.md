@@ -1,6 +1,12 @@
 [[Geo]] [[Geb]] [[𓅠]] ge- 𐌲𐌰- გა- 𐍅𐌰- ver ubiquitive [[causative]] prefix  
 
+𒌋 GE₁₄  𒁹 𒀹 𒀸 𒍻 ge3 … gash [[graph]] copy <> 
+
+𒄃 GE16 𒄀 GI 𒄃 GE "geometry" #qaštu  
+
 [[𒂊]] ᵍe ʱe ᵏe ᵞe' [[a']] > 𓋴 causative  
+
+[[𒄀]] GI 𒄃 GE "geometry" #qaštu
 
 𒂊𒁲𒋗 	ᵏe-de-šu חָדָשׁ khadásh  
 𒂊𒁲𒋗 	to be(come) new  | [[ge]]tāzā ताज़ा керда kerdas  
