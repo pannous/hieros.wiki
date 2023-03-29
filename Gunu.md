@@ -28,6 +28,8 @@ Not commonly counted as gunu forms:
 [[𒋗]] šu <> 𒁕 𒀉 𒆏 𒂆 𒆷 [[𒍠]]  
 [[𒈛]]
 [[𒂞]] ŠEŠ4 ≈ [[𒋁]]	ŠEŠ2 [[Susa]]  
+[[𒃽]] GASHAN 𒌋 ù.gunu <> 𒌋 ù ego
+
 
 # gunû ≈ •khumu /khm/ ?
 𓆎 ≈ 𜎦 in  

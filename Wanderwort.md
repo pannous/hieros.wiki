@@ -152,7 +152,9 @@ Turkish kodak “home”
 
 [[𒁼]] source : 𓍯𓄿𓃀𓆰 ⲣⲉⲧⲛⲟⲩⲛⲓ : root 𓂋𓂧𓇟𓏤 shoot (of tree) 𓇜 raise ⇔ 𓂸𓏏𓏯 ?  
 
+𒁷𒌁 gamun 𒂵𒁵 ga-mun 𒌑𒁷𒌁𒊬  cumin 𒂵𒈬𒉡 kamūnu "cumin"
 𒂵𒈬𒉡 kamūnu **[[cumin]]** Hungarian, caraway seeds are called köménymag, keménymag  
+
 
 𓇋 [𓆛](𓆛) 𓈖 𓋴 𓏏 ᵛanisette [anise](https://en.wiktionary.org/wiki/anise#Translations) vs :  
 𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 incense ⋍ inSenther 薫香 くんこう kunkō խունկ xunk 香 xiāng ⇔ Ginger 姜 jiāng  

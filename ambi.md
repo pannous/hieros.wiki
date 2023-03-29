@@ -15,6 +15,8 @@ AMBI [[𓌰]] [[𓅓]] ύπι > [[PRO]] > BR / FR ?
 te-em-ti / te-ip-ti for tempti "lord" hint at nasalizations in [[Elamite]]  
 
 
+𒁁 ≈ 𓏱 µbody muerty (jambi)
+
 [[𒈪]] MI / µBi  
 
 𒋩𒈪𒉡 	šur-mi-nu ܫܘܽܪܒܻܝܢܳܐ šurbinnā  cypress  

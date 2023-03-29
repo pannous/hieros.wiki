@@ -1,9 +1,11 @@
+𒁷𒌁 gamun 𒂵𒁵 ga-mun 𒌑𒁷𒌁𒊬  cumin 𒂵𒈬𒉡 kamūnu "cumin"
+
+
 𐀓-𐀖-𐀜	ku-mi-no	cumin  κύμινον; also abbreviated as ideogram KU  
 
 𓏏 𓊪 𓇑 𓇑 𓈖 𓈖 𓈒 𓏥 | cummin | ⇔ Tiffany?  
 𓏏 𓊪 𓇑 𓇑 𓈖 𓈖 𓈒 𓏥 | cummin | ⲧⲁⲡⲉⲛ! tophe?-cummin 𓇑 𓇑 𓈖 𓈖  
 
-𒂵𒈬𒉡 kamūnu  
 
 
 ⲑⲁⲡⲉⲛ 	 	n. cumin ? Cuminum cyminum  

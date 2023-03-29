@@ -1,6 +1,8 @@
 see [[Iran]]
 
-Zazaki is a Northwestern Iranian language with very strong connections to known forms:
+Zazaki is a Northwestern Iranian language spoken in eastern Turkey by the Zazas [[𒅗]].
+
+Zazaki has very strong connections to known forms:
 
 𔐱 don ⇔ 𒌉 dumu doman diq  𔐱𔕬𔗬𔑰𔖱 daughter dú/tú-wa-ta-r дитя́ ditjá дете́ deté tut "child"
 

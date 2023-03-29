@@ -4,10 +4,13 @@
 
 𓁷 𓏤 𓎟 𓀀 𓏥 𓁐 | everyone, everybody |  
 
-𒁁
+𒀖 L'AB 𒀚 Leib LIBIŠ "body"
+
+𒁁 BÀD body "corpse" (Gebein)
+
+𒁁 ≈ 𓏱 µbody muerty (jambi)
 
 𓏱 mwt ≠ 𒌀 mit 𓌕 ⋍ 𒁁 ⋍ 𒍗 <> dead [[body]]
-
 
 wassina- (a body) Wesen  
 

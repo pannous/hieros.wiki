@@ -15,6 +15,9 @@
 𔔂 #URBS city QED 𔔃𔔄𔔅 𓏚 𓏙 𒆠 𓊖 𒆳 𔘙 ger dagger
 𔔆 #REGIO reign => "century" kingdom 𔐑-tum /tu/ 2 𔔇 𔔈 𓈋 dual 
 
+𓊖 [[KAR]] [[KUR]] >
+𒂦 SIR3 शहर śahr [[city]]
+
 
 𒈠𒁖𒌅 ma-dak-tu fortress medigna medina
 

@@ -26,6 +26,10 @@
 
 𒅎 ᵡIMᶥ քամի kʿami  wind  
 
+𒅑
+
+𒅒 Windrose
+
 # cruise
 𓐍 𓋴 𓍙 𓆑 𓏏 𓊛 	[[sail]] upstream 	cruise…
 𓐍 𓋴 𓍚 𓇋 𓇋 𓏏 𓊛 

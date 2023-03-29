@@ -14,6 +14,11 @@
 
 𒅆𒈫 #eni •eyni •yeni yǎn 眼
 
+𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye
+
+[[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE *gʰel  
+[[𓁹]] *köŕ “eye” ⇔ [[circle]]  
+
 
 𒉭 pelû ≈ balls ≈ 𓁹𓁹 ⲃⲁⲗ  
 𒅆𒁺	PALIL	ⲃⲁⲗ @ coptic

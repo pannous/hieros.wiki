@@ -19,6 +19,15 @@
 [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
 𒋒
 𒊒 ≈ 𒑊𒐈̲ RU ≈ 𒊑 ≈ 𒀸𐎍 RI 𐎍 R/ L IR 𒅕 𒀼 𐎼 	Ra 𒋤 𒋃 ≈ 𒋰𐎍̲ 𒄛  ≠ 𒅁 ≈ 𒁹𒀸𒁹𒁹 IB… hyper?
+𒌴 ≈ 𒐈𒆕 ≈ 𒈫𒌇 ≈ 𒐈̲𒀸 UR₄
+
+
+AR  𒅈 <> RI 𒊑
+AR2 𒄱  
+AR3 𒄯  
+ARA 𒊭  
+IR  𒅕
+UR  𒌨 
 
 phone|sign|meaning  
 --|------|--------  

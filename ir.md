@@ -1,4 +1,5 @@
 IR  [[𒅕]] rob, bring 𓂻 
+UR₄ [[𒌴]]  
 RI [[𒊑]] Re irre  
 gir [𓂻](𓂻) marschier 𓈝 𓊄 𓎁 𓂼 𓂻 𓂽 𓂾 𓃀 𓏎  
 irba [[𓇍]] #ỉỉ #jj <> [[𓇋𓇋]]

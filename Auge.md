@@ -1,4 +1,4 @@
-# Auge  
+# Auge
 
 [[𒅆]] IGI  
 [[𓁹]] meyg / meyr  
@@ -8,7 +8,7 @@
 [[𒉺]][[𒈝]] UGULA-lum : overseer’s  
 [[𒉿]][[𒀝]][[𒈝]] wa-ak-lum Wache !  
 
-
+𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye
 
 
 𓀺 𓐍 𓏏 𓏛 𓏥 [[guard]] augur™ overseer  

@@ -310,8 +310,10 @@ Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning w
 カニ kani 蟹 かに kani cancer < granchio < *kankros *karkros [[circle]] ⇔ таңқышаян (tañqışayan)  
 
 PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
-[[𓁹]] Glotz глазъ (glazŭ, “ball, eye” PIE *gʰel  
+[[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE *gʰel  
 [[𓁹]] *köŕ “eye” ⇔ circle  
+
+𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye
 
  *gʰel “round, spherical, stone”  
 

@@ -345,6 +345,8 @@ cuneiform series 𒄰 ⇔ ?
 𜎾𜎅𜏂𜏩𜎅𜏧 Hatamtti  
 𜎽𜏂𜏩𜏧  Hatamti  La Medina 𜓟 [[𓋬]] [[demi]] 𜑝 Temi 𒋁 ŠEŠ₂ Susa 𒂞 EREN Iran Elam  
 
+𜏧 ti ≈ 𒆠 ki in 𒉏𒈠𒆠 ≈ 𜎽𜏂𜓝𜏧 Hatamti 
+
 
 
 𜑿𜎇𜐅𜎗 𜎊𜒇 Palaiš'šan  
@@ -811,6 +813,7 @@ SAL4	 𒋡
 
 # T
 𜏧𜏂𜏏𜏝𜏨 [[𓊕]] 𓈇 tawi twi [[2]] Teil tell town TUR vs [[KUR]] vs ma mount  
+𜏧 ti ≈ 𒆠 ki in 𒉏𒈠𒆠 ≈ 𜎽𜏂𜓝𜏧 Hatamti <> [[𓊖]] 
 𜎅 t³ 𓏛 𓏥 terminal tri vs old reading 𜎅 me man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES  
 𜑝 𜑞 𜑟 𜑠 TE… ?? ⇔ ??  
 𒋁 ŠEŠ2 Susa ⇔ Semi  

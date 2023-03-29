@@ -1,5 +1,7 @@
 𐀅 da dagger 𔘙  
 
+𒆕 DÙ •Dolch [[dagger]]
+
 𔕠 zíʳ δir sir (man) ⇔ 𔕟 [[ger]] da²[[ger]] [[dagger]]  
 
 # “fist” 𓆑 𓐍 𓂝 [[𓂬]]

@@ -22,6 +22,8 @@ See [[28]] for 28/30 lunar mansions 𓉔 𓉧 Manazilu ʾl-Qamar
 
 [[𒈨𒌍]] meš moons  
 
+𒌓 UT ≈ 𒌙 MURₓ ≈ 𒄯 MUR ≈ 𒈬 MU ≈ 𒆦𒌓 murx ≈ 𒆦𒃰 ≈ 𒉠 MURUB₄ 
+
 # 3 [[season]]s à 4 [[month]]s 𒌗 𒌚
 𓉐 𓂋 𓏏 𓇳||the month of Peret (Winter)|Peret Partir Wintir  
 

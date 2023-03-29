@@ -8,7 +8,7 @@
 𒉗   NINDA2×ME + GAN2 tenû  
 𒉘   NINDA2×NE  
 𒉙   NINDA2×NUN  
-𒉚   NINDA2×ŠE  
+𒉚   NINDA2×ŠE  SA10
 𒉛   NINDA2×ŠE + A AN  
 𒉜   NINDA2×ŠE + AŠ  
 𒉝   NINDA2×ŠE + AŠ + AŠ  

@@ -1,5 +1,5 @@
 [[𒃲]] [𓅨](𓅨)[𓅪](𓅪)  
-𒅅 GAL  
+𒅅 GAL ĝal2
 𒉣𒈨 ABGAL sage  
 
 𓅱 pollo pollino pollito 🐥 🐣 

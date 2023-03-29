@@ -3,7 +3,7 @@ see [[susa]] Todo: restore from git!?!?
 [[Elamite]]  
 𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú
 
-# ʰElam
+# ʰElam 𒉏 𒈠𒆠
 Elamite 𒄬𒆷𒁶𒋾 ḫalla-tam₆-ti /haltamti/  
 Linear 𜎾𜎅𜏂𜏔𜎅𜏧 •Halʿtamʿti  
 Hebrew עֵילָם ʿēlām  

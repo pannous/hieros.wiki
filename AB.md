@@ -5,4 +5,4 @@ A'|[[𒄴]]
 A12|[[𒌓]]  
 AB|[[𒀊]]  | abu opa 𐤀𐤁𐤄 abt father
 abu| [[𒀜]] | ᵛAT Vater
-AB2|[[𒀖]] L'AB   
+AB2|[[𒀖]] L'AB 𒀚 Leib LIBIŠ 
