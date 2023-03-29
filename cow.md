@@ -10,6 +10,8 @@
 𓂓 𓃒 [[bu]]ka бұқа buqa بوغا boğa  býk  פר par ⇔ [[bock]]  
 𓂓 𓃒 ökör 𐰈𐰛𐰈𐰕 / 𐰈𐰛𐰈z /öküz/ اوكوز öküz Ochse ox եզն ezn 
 
+𒂶 gara₂ᵐ cream Rahm √gähr ⇔ graph < 
+𒂵 GA galac @ [[cow]]
 
 [[𓃾]][[𓄚]][[𓃽]][𓃖](𓃖)  
 

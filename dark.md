@@ -1,4 +1,4 @@
-# dark [[𓐍]] Grau ⇔ Kerker  
+# dark [[𓐍]] Grau ⇔ Kerker
 
 dark < dreck < [[track]]  
 dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn  
@@ -19,8 +19,24 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
 𓎡𓎡𓇰 ⇔ čʰəɑz חשך חושך khóshekh  חֹשֶׁךְ “dark”  
 𓎡𓎡𓇰 ⇔ עֲלָטָה ᶜalatá [[2]] “darkness” ⇔ late  
-𓎡𓎡𓇰 ⇔ 𒂊𒆠𒇻 	e-ke-lu be(come) dark  
+𓎡𓎡𓇰 ⇔ 𒂊𒆠𒇻 	e-ke-lu be(come) dark ⇔ Ekel ocult
 
+𒋯 𒋫•𒆦 [[dark]] 
+𒋯 TA:gunu “darkness”
+
+𒋯 gansis ≈ 𒈪 [[negros]]
+𒋯 gansis ≈ Gämse
+
+
+𒋯 eţûtu 𓎡 𓎡 𓇰 old reading <> 𒋫 TA ☑
+𒋯 eţûtu 𒂊𒌅𒌅 e-ṭu-tu
+𒋯 eţûtu ≈ 𒌓𒄷𒄭 udmud մթություն mtʿutʿyun عتمة ʕatme  
+
+𒂿 etutum 𓎡 𓎡 𓇰 <> 𒌖 itima tenebre
+
+𒋯 ekletu ≈ 𓅱 𓎡 𓇰 ≈ 𓇋 𓅱 𓐍 𓐍 𓇰 𓏥
+𒋯 ekletu ≈ 𓎡 𓎡 𓇰 ⇔ 𒂊𒆠𒇻 e-ke-lu Ekel ocult
+𒋯 ekletu "darkness" <> eclipse
 
 𓇋 𓅱 𓐍 𓐍 𓇰 𓏥 | twilight, dusk |  
 
@@ -31,7 +47,7 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 𓎡 𓎡 𓅱 𓇰 | darkness | kala=black kaka=bad  +++  
 𓎡 𓎡 𓅱 𓇰 𓄥 𓅱 𓇰 | twilight | ⇔ quiet 𓎡 𓏏 𓎡 𓏏  
 
-# 𓎡 K⇔T change  
+# 𓎡 K⇔T change
 
 𓎡𓎡 T-K shift:  
 𓎡𓎡 kako  
@@ -40,9 +56,11 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | 𒂊𒌅𒌅 	ᵍe-ṭu-tu !  
 
+𒍪𒈬𒊌 (/sumug/)
+
 𓎡 𓈖 𓇋 𓀁 | sullenness | ⇔ суморан sumoran sombrío  
 𓎡 𓈖 𓎛 𓇰 | darkness | KMER = DARK = χμηρ = χmer = Schimmer !  
-𓏏 𓈖 𓌰 𓅓 𓅱 𓇰 | darkness, gloom | tenebre doom  (𓅓𓅱bird:dommel) / tinieblas ES / tamsybė / temnota  
+𓏏 𓈖 𓌰 𓅓 𓅱 𓇰 | darkness, gloom | tenebre dimmed doom dimma (𓅓𓅱bird:dommel) / tinieblas ES / tamsybė / temnota  
 𓏏 𓈖 𓌰 𓅓 𓅱 𓂻 | darkness, gloom | Dunkel… 𓏏𓈖𓌰  
 
 𓎼 𓂋 𓎛 𓇰 | night | gray gloomy ⇔ dark khem ⇔ quiet  
@@ -66,3 +84,5 @@ dark ⇔ Dreck @ [[track]]
 
 𒂄𒇻 	šul-lu  
 𒂄𒇻 	wart, pockmark?  
+
+𒍪𒈬𒊌 /sumug/ smog "darkness"
