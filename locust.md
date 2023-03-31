@@ -1,4 +1,4 @@
-[[𓆧]] [[𒉅]]  
+[[𓆧]] [[𒉅]] 🦗  
 𒉅𒄭𒀀 BURU₅.ḪI.A praying mantis
 𒅕𒁍 	ir-bu | locust | אַרְבֶּה arbé  (straight forward!)  
 𒅗𒆷𒁍𒉡 	ka-la-bu-nu | 	kind of locust  

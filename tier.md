@@ -92,3 +92,5 @@ animals of the steppe (Sahara)
 𒍢 𒀜⋅𒉺 PA⋅AT 𒋾 Vita [[bu]]TI  
 
 𒍢 ZEⁿ [[zoo]]ⁿ live ⇔ TI ♀ ⋍ 𒋾 Thianᵏ 𓋹 Tin Zinn  
+
+𒀷 ASAL2 •Assel 🐛
