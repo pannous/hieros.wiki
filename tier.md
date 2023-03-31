@@ -7,11 +7,11 @@
 [[☽]] 𐌕𐌉𐌖𐌓 tiur տարի tari [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 [[𓂧]] deri (animal); ham (human) “skin”  
 [[𔑰]] te/de Tier 𔑯𔑰𔑱𔑲 donkey tête  
-[[𒄷]] ḪU… 𒄷𒌋𒄿𒋻𒊭 huitarsa 	haýwan[[tier]]ˢ @ Luwian (𒌋<v<w) "animal" > hayat
-𔗈 Tiere ⇔ 𔖸 three 3 tarris@Luwian 
-[[𒅔]] gir12 	𒉾 gilim2 "Tier" animal animate:
+[[𒄷]] ḪU… 𒄷𒌋𒄿𒋻𒊭 huitarsa 	haýwan[[tier]]ˢ @ Luwian (𒌋<v<w) "animal" > hayat  
+𔗈 Tiere ⇔ 𔖸 three 3 tarris@Luwian  
+[[𒅔]] gir12 	𒉾 gilim2 "Tier" animal animate:  
 
-龟 turtle guiʳ 黾 frog in bronze script <> 电 dian 电儿 diar 田	tián 田儿	tiár 𓄛 Tier <> tar [[kar]]
+龟 turtle guiʳ 黾 frog in bronze script ⇔ 电 dian 电儿 diar 田	tián 田儿	tiár 𓄛 Tier ⇔ tar [[kar]]  
 
 𒇻 TU Tier in 𒆷𒈦𒇻 Lamaštu [[𒇻]] suffix for animals: 𒉿𒇻, 𒇻𒇷𒈬, 𒀝𒂵𒇻, 𓄃 deer  
 
@@ -21,7 +21,7 @@
 
 𓈖 𓏏 𓂋 𓏯 𓅭 nvul[[tier]] 1. נשר nesher 2. [[vulture]] [[𓅐]]  
 
-𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος krokódeilos
+𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος krokódeilos  
 
 [[tear]] out: [𓄛](𓄛) Tail / [[𓆅]] feTher  
 
@@ -67,7 +67,7 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 𓂝 𓆑 𓄿 𓂡 | devour, tear off | devour ⋍ tear  
 
 Große (Rabi) Raubtiere distinguishable through ablaut:  
-# Raub => leap Laub lauf
+# Raub => leap Laub lauf  
 Fox lape  
 Wolf lupus  
 Lion Labi Raub__  
@@ -77,7 +77,7 @@ Rabe
 Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian  
 
 
-# BAD
+# BAD  
 𓈋 𓏴 𓅪 txar ⋍ star(ling) 𓅂 @ Bas  
 
 𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++  
@@ -93,4 +93,4 @@ animals of the steppe (Sahara)
 
 𒍢 ZEⁿ [[zoo]]ⁿ live ⇔ TI ♀ ⋍ 𒋾 Thianᵏ 𓋹 Tin Zinn  
 
-𒀷 ASAL2 •Assel 🐛
+𒀷 ASAL2 •Assel 🐛  
