@@ -1,6 +1,6 @@
 𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B	 ( Mesopotamian, Aegean…, Ugaritic)  
 
-𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú 
+𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú  
 
 very strong sign/syllable throughout early writing systems  
 
@@ -21,12 +21,12 @@ As [[Gender]] ligature…
 
 ≠ ne…pas ⵐ ny@Tifinagh  
 
-# derivation
+# derivation  
 𓊪 Ⲡ ⲡ 𔗟 𐎲 𓉐 ?  
 
 [[𓃀]] pair paw 𔑉 pi 𔑇 𔑈 𔐪𔖳 𔓊 podi [[𓃀]]  
 
-[[𒉼]] PAN  𒉺𒉡 pa.nu "bowing"  𒌀𒉺𒉡 	til-pa-nu “bow”  ( 𒌀 = 𓌕 ) ≈ 𒍗 𒉺𒉡
+[[𒉼]] PAN  𒉺𒉡 pa.nu "bowing"  𒌀𒉺𒉡 	til-pa-nu “bow”  ( 𒌀 = 𓌕 ) ≈ 𒍗 𒉺𒉡  
 
 
 
@@ -41,7 +41,7 @@ As [[Gender]] ligature…
 白 bái  
 阝𠂤 阜 邑 bu bhu fu pu …  
 
-# peculiar partners
+# peculiar partners  
 Early on there was a correspondence between PA and QA  
 𐎲	B 𒄑 C bush  
 5 penta 5 quinta …  
@@ -49,5 +49,5 @@ Early on there was a correspondence between PA and QA
 Early on there was a correspondence between PA and δA  
 π ⋍ ת DA 	𐎭	 Δ δade 𐎕 śade  
 
-𒉺𒌅 pa-tu pathos
-𒉺𒌅 paʳtu paˣtu Furcht fear
+𒉺𒌅 pa-tu pathos  
+𒉺𒌅 paʳtu paˣtu Furcht fear  

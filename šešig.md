@@ -1,9 +1,9 @@
-# šešig SHESHIG ligature modifier ≈ [[gunu]]
+# šešig SHESHIG ligature modifier ≈ [[gunu]]  
 
-four dash 𒁹 in two pairs 𒑊 𒈫 𒐖  𒀹𒀹 𒍻𒍻
-or four u 𒌋 in two pairs 𒎙 𒎙  ≈ 𒌐
+four dash 𒁹 in two pairs 𒑊 𒈫 𒐖  𒀹𒀹 𒍻𒍻  
+or four u 𒌋 in two pairs 𒎙 𒎙  ≈ 𒌐  
 
-𒊺 ŠE.šig  ( 𒀠 => 𒀧 AL×ŠE ☑ )
+𒊺 ŠE.šig  ( 𒀠 => 𒀧 AL×ŠE ☑ )  
 
 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ [[gunû]] ⇔ 𒋗 šu 𒀼  ⇔ [[tenu]] [[nutillu]]  
 𒁺 		𒁽  	DU šešig GIR 𓂻 RIM run  
@@ -12,16 +12,16 @@ or four u 𒌋 in two pairs 𒎙 𒎙  ≈ 𒌐
 𒌨 		𒌪  	UR šešig DUL => 𓂧𓂋𓄛 •Tier  𓄜 => 𓄛  
 𒌓 		𒌚	  	UD šešig 𓇳 => 𓇶 => 𒌛  	UD šešig×BAD  𓇴 ?  
 𒇽 		𒈕  	LU2 šešig  𓂋 𓍿 𓀀  => 𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐  
-𒉈 		𒉋 		NE šešig 
-𒀠 		𒀧   AL×ŠE
+𒉈 		𒉋 		NE šešig  
+𒀠 		𒀧   AL×ŠE  
 
-# own name
+# own name  
 𒈱  𒋞  	SIG4  
-𒂍  	𒆍 		káᵗ
+𒂍  	𒆍 		káᵗ  
 𒌋     𒐴     BURU  
-𒉅  	𒉆   BIR5 <> 𒄷
+𒉅  	𒉆   BIR5 ⇔ 𒄷  
 
-# other
+# other  
 𒍜 ≈ 𒊮𒀖𒌋 · 𒅕 [[šešig]] [[𒎙]]  
 
 
@@ -30,7 +30,7 @@ or four u 𒌋 in two pairs 𒎙 𒎙  ≈ 𒌐
 𒄿𒈕𒈾 I LU2 šešig NA  
 𒄑𒉋𒂵𒈩  	 GIŠ NE šešig GA MES  
 
-𒀷 ?
+𒀷 ?  
 
 [[𓈘]] [[𓈐]] [[rod]] / [[road]]  
 [[𒈱]][[𒋞]] mall / mārga  

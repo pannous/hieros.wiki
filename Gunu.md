@@ -1,13 +1,13 @@
-# gunû
+# gunû  
 gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:  
-	
-𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒑕 𒑑 𒀼 𒈛 𒉣 ⇔ [[šešig]] [[tenu]] [[nutillu]] 𒈠 
+
+𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒑕 𒑑 𒀼 𒈛 𒉣 ⇔ [[šešig]] [[tenu]] [[nutillu]] 𒈠  
 
 e.g. 𒅆 => 𒅊  
 
 𒎙 'gunu' / 𒊺 ŠE-'gunu' => [[šešig]]  𒌨 =>	𒌪  
 
-# mesh gunu
+# mesh gunu  
 In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](https://www.unicode.org/L2/L2020/20193-proto-cuneiform.pdf) similar to  
 𒆜 kaskal  
 𜎤 𜎦 𜎧 in 𜓵 𜎯 𜎰  
@@ -24,17 +24,17 @@ In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](ht
 Identified variants of 𜏯 𜏱 𜏁 indicate that dots were (sometimes?) used as old gunu.  
 
 Not commonly counted as gunu forms:  
-[[𒉣]] NUN 𒀸𒁹𒁹𒁹𒁹 [[GUNU]] in 𒍪 ⋍ 𒄑·𒉣 𒀿 𒃷 𒅁 𒆱 𒈲    
-[[𒊺]] ŠE 𒐑
+[[𒉣]] NUN 𒀸𒁹𒁹𒁹𒁹 [[GUNU]] in 𒍪 ⋍ 𒄑·𒉣 𒀿 𒃷 𒅁 𒆱 𒈲  
+[[𒊺]] ŠE 𒐑  
 [[𒂡]] [[𒆟]] [[𒁈]]  
 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓  
-[[𒋗]] šu <> 𒁕 𒀉 𒆏 𒂆 𒆷 [[𒍠]]  
-[[𒈛]]
+[[𒋗]] šu ⇔ 𒁕 𒀉 𒆏 𒂆 𒆷 [[𒍠]]  
+[[𒈛]]  
 [[𒂞]] ŠEŠ4 ≈ [[𒋁]]	ŠEŠ2 [[Susa]]  
-[[𒃽]] GASHAN 𒌋 ù.gunu <> 𒌋 ù ego
+[[𒃽]] GASHAN 𒌋 ù.gunu ⇔ 𒌋 ù ego  
 
 
-# gunû ≈ •khumu /khm/ ?
+# gunû ≈ •khumu /khm/ ?  
 𓆎 ≈ 𜎦 in  
 𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]  
 𜎦𜑊𜐶 ᵏMenik König “king”  
@@ -84,7 +84,7 @@ GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gar
 
 𒑏 𒑐 𒑑 𒑓  
 
-# Semantic significance ? [[causative]] ?
+# Semantic significance ? [[causative]] ?  
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
 𒅆 IGI Auge eye  
@@ -176,4 +176,4 @@ for R Hypothisis see -[[er]] -ier verb suffix
 
 𒂈 ŠUDUN ≈ 𒋗𒁕 DAᵘᵐ ζυγόν zugón Zügeln  
 
-xxx
+xxx  

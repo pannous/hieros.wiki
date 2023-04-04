@@ -1,19 +1,19 @@
-# SUPER sûr[[pro]]
+# SUPER sûr[[pro]]  
 
-# 𓁷 [[Top]]® > Cop [[Super]] guber govern Duper Hyper über over up ob
+# 𓁷 [[Top]]® > Cop [[Super]] guber govern Duper Hyper über over up ob  
 
-𒆥 𒂊𒁍 qe-e-pu cop gubernat "governor"
+𒆥 𒂊𒁍 qe-e-pu cop gubernat "governor"  
 
-𒊕 ≈ 𒄑𒁹𒉺 [[super]]ior general = 𒋢𒌓𒊕 su-ut-saki
+𒊕 ≈ 𒄑𒁹𒉺 [[super]]ior general = 𒋢𒌓𒊕 su-ut-saki  
 
-𒋗𒌓 su-par "over the top" super, ˢüber… concerning…
+𒋗𒌓 su-par "over the top" super, ˢüber… concerning…  
 
-𒋗𒌓 šu-par₂ super … über… "about…, concerning"
+𒋗𒌓 šu-par₂ super … über… "about…, concerning"  
 
-𒍢 𒅕 ẒIᵖIR super sûr "against"
+𒍢 𒅕 ẒIᵖIR super sûr "against"  
 
 
-𒅁 ˢIB in 𒉺𒅁 sab šap (ligature)  super > hyper
+𒅁 ˢIB in 𒉺𒅁 sab šap (ligature)  super > hyper  
 
 
 [Kur](kur) G-B-R > C-P-R Super roots  
@@ -26,10 +26,10 @@
 𒋗𒌒𒁉𒌍𒊭𒀸 šu-up-pé-eš-ša-aš supreme  
 𒀀𒊓𒁍 	a-sa-bu | increase, to add  
 
-𒊓𒄩𒁍 	sa-ḫa-pu® super(whelm)
-𒊓𒄩𒁍 	overwhelm, to envelop
+𒊓𒄩𒁍 	sa-ḫa-pu® super(whelm)  
+𒊓𒄩𒁍 	overwhelm, to envelop  
 
-𒄑𒄷𒌒𒈠 is-ḫu-up-ma a'supreme overwhelm <> supermacy
+𒄑𒄷𒌒𒈠 is-ḫu-up-ma a'supreme overwhelm ⇔ supermacy  
 
 Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > ⲉⲃⲟⲗ  
 ἐπι,[[ε]]π[[ι]],over,para,pro,bar,vor,fore,for,ver,er.....  
@@ -40,19 +40,19 @@ Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > �
 𓋴 𓃀 𓂻 | overstep | spill spoil ⲥⲁⲃⲟⲗ  “overstep” ϣⲱⲗ spoil / flow  
 𓋴 𓃀 𓂻 | overstep | [[super]]step > переступа́ть perestupátʹ ⇔ ultra-passar  𓂻 𓃀 𓋴  reverse  
 
-𒅆𒌓 šipir šipru send over 
-𒅆𒌓𒊿 supersion ≈ construction 𒅆𒌓𒋙𒌦
+𒅆𒌓 šipir šipru send over  
+𒅆𒌓𒊿 supersion ≈ construction 𒅆𒌓𒋙𒌦  
 
-𓋴 𓃀 𓇼 𓄿 𓇋 𓇋 𓏛 𓏏 | teaching, instructions | 𒈨𒊏𒀀𒋾 sip-ra-a-ti supraty speaking speech sbꜣyt 𓋴 𓃹 𓏪 
+𓋴 𓃀 𓇼 𓄿 𓇋 𓇋 𓏛 𓏏 | teaching, instructions | 𒈨𒊏𒀀𒋾 sip-ra-a-ti supraty speaking speech sbꜣyt 𓋴 𓃹 𓏪  
 
-𒋢𒌓 saki
-su-ut-saki
+𒋢𒌓 saki  
+su-ut-saki  
 
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit  
 
-𒂊 •bar > über over 𒂊𒇷 [[super]]
+𒂊 •bar > über over 𒂊𒇷 [[super]]  
 
-𓋴 𓏏 𓊪 𓅱 𓍉 𓏛 𓏥 | the choicest | steepest? styper > super ?
+𓋴 𓏏 𓊪 𓅱 𓍉 𓏛 𓏥 | the choicest | steepest? styper > super ?  
 
 [[opposites]]  
 𓌨 •car زیر zir 𒃻𒊏	šára ≠ sûr < super  
@@ -111,15 +111,15 @@ Jumper Jumbo < •TCMPAR
 
 βαρύς barús, “heavy” => s'bar > *swer- “heavy, grave, serious” schwer ⇔ super ?  
 
-[[great]] < gravitu < 𒆏𒌅 kab-tu [[capital]] <> [[super]]™
+[[great]] < gravitu < 𒆏𒌅 kab-tu [[capital]] ⇔ [[super]]™  
 
-𒄑𒄷𒌒 is-hu-up super[whelm] overwhelm
+𒄑𒄷𒌒 is-hu-up super[whelm] overwhelm  
 
-𒂊𒇷 eᵛli oᵛri over #eli @ Semite վրա vra فوق 𐌿𐍆𐌰𐍂 ὑπέρ hyper  အပေါ် pau …위에 wi-e …우에 u-e 
+𒂊𒇷 eᵛli oᵛri over #eli @ Semite վրա vra فوق 𐌿𐍆𐌰𐍂 ὑπέρ hyper  အပေါ် pau …위에 wi-e …우에 u-e  
 
-# ŠI.PIR super good
-𒊩𒅆𒎕 #damqati damn good
-𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)
+# ŠI.PIR super good  
+𒊩𒅆𒎕 #damqati damn good  
+𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)  
 
-𒄑𒄽     is-hup super… overwhelm
-𒄑𒄷𒌒𒈠 is-ḫu-up-ma supermacy overwhelm
+𒄑𒄽     is-hup super… overwhelm  
+𒄑𒄷𒌒𒈠 is-ḫu-up-ma supermacy overwhelm  

@@ -6,7 +6,7 @@ u did not exist as pure letter for a long time but instead developed from syllab
 
 ũ 𒌋 𔓷 < hand 𓎛𓈖𓂝 con/and  
 
-ṷ =: w  𒌑 ú û
+ṷ =: w  𒌑 ú û  
 
 phone|sign|meaning  
 --|------|--------  

@@ -1,4 +1,4 @@
-# work 𓅡𓎡𓂡
+# work 𓅡𓎡𓂡  
 
 [[𓂓]] •dvrkar / kvrkar  
 
@@ -8,11 +8,11 @@
 𒁓𒊭𒉡 	bur-ša-nu Burschen  
 𒁓𒊭𒉡 	servant  
 
-𒁇𒁺 	war-du •ward
-𒁇𒁺 	servant, slave 
+𒁇𒁺 	war-du •ward  
+𒁇𒁺 	servant, slave  
 
-𒀴 ARAD (w)ardu work(er)
-𒀴𒋾 arduti duty
+𒀴 ARAD (w)ardu work(er)  
+𒀴𒋾 arduti duty  
 
 𓃀 𓎛 𓀜 𓏜 | forced labour | (tra)baher ⇔ buckeln puck pain@greece / trabaher travailler  
 
@@ -59,6 +59,6 @@ lipa-me   "Dienst"    < lipa-   "Diener" √labor
 𓃭 𓂝 𓉐 | labour establishment | 𒊊 lābu : labor  
 
 𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | workmen | laborer  
-# leeward layers < labor lebanon lift levante
+# leeward layers < labor lebanon lift levante  
 𓊡 layar ⲗⲁⲩⲟ #lauo (sic)  
 

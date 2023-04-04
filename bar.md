@@ -1,12 +1,12 @@
 [[𒁇]] BAR [[𓃀]] ⇔ b  
-[[𒁁]] bad, badr /bař/ 
-[[𒑙]]
+[[𒁁]] bad, badr /bař/  
+[[𒑙]]  
 
 [[bear]] √baryo weight < •barght ⇔ embark [[port]] *weǵʰ- “to move; pull; draw; drive”  
 
 βαρύς barús “heavy” => s'bar schwer *swer- “heavy, grave, serious”  ⇔ super ?  
 
-𒁁𒉌 bar.ni > prince > be.eli baal bel
+𒁁𒉌 bar.ni > prince > be.eli baal bel  
 
 𓃀 [balance](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
 

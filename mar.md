@@ -1,42 +1,42 @@
-[𓈗](𓈗) marine maim 𜎐 𜎑 𜎎 "sea" "water" <> 海 ≈ 每 meǐ 
-[[𒈝]] NUM 𓈖 nem λιμήν limḗn ≈ marsa (harbor)
+[𓈗](𓈗) marine maim 𜎐 𜎑 𜎎 "sea" "water" ⇔ 海 ≈ 每 meǐ  
+[[𒈝]] NUM 𓈖 nem λιμήν limḗn ≈ marsa (harbor)  
 [[𒈱]][[𒋞]] MUR7 	MURGU 𓌻 𓂋 𓈘 river, way  
 [[𒈠]] MA®  
-[[𒈣]][[𒊏]] MAra = ship SI [[𒋛]]
+[[𒈣]][[𒊏]] MAra = ship SI [[𒋛]]  
 [[𓌻]]  
-[[𒈥]] mar 𒈥𒊏𒋾 mar-ra-ti marati "the sea"
-[[𒈥]] mar 𓁹 see ≈ sea
+[[𒈥]] mar 𒈥𒊏𒋾 mar-ra-ti marati "the sea"  
+[[𒈥]] mar 𓁹 see ≈ sea  
 [[𓌝]]  
 [[𓅓]] 𓂝 [[𓃭]] 𓏤  
 [[𒀫]]	AMAR  
 [[𒈬]]𒊒 	mu-ru ⋍ @mare 𓃗 / 𓅐  young animal, foal (of donkey or horse),  
 [[𓃗]] mare  
 [[𓅐]] [mère](mother) ♀  
-[[𒉠]] 𒌓𒁴 MURUB₄ tam-tim "middle of the sea"
-[[𒈨]]
+[[𒉠]] 𒌓𒁴 MURUB₄ tam-tim "middle of the sea"  
+[[𒈨]]  
 
-𓈗 MAR wanderword
-𒈨𒊏𒉡 me-ra-nu "bitter" @ marine մռու mṙuⁿ መራራ märara  مُرّ murr mürr amargu amur amuor marcus mõru
-𒈨𒊏𒉡 me-ra-nu amarᵒⁿ amārus@Latin מַר mar מרה mará מָרִיר marír מרירה amargo მწარე mc̣are ! ຂົມ khom? mapait?
+𓈗 MAR wanderword  
+𒈨𒊏𒉡 me-ra-nu "bitter" @ marine մռու mṙuⁿ መራራ märara  مُرّ murr mürr amargu amur amuor marcus mõru  
+𒈨𒊏𒉡 me-ra-nu amarᵒⁿ amārus@Latin מַר mar מרה mará מָרִיר marír מרירה amargo მწარე mc̣are ! ຂົມ khom? mapait?  
 
-𓈗 𓏱 Mer Morte
+𓈗 𓏱 Mer Morte  
 
-𓈗 triamat [[3]]𒆳 Tiamat 𒋾𒊩𒆳 ti-amtu 𒌓𒁴 tam-tim  terramar™ 𓇾𓈗 ? 
+𓈗 triamat [[3]]𒆳 Tiamat 𒋾𒊩𒆳 ti-amtu 𒌓𒁴 tam-tim  terramar™ 𓇾𓈗 ?  
 
 𜎏 sea ⇔ 𜎐 𜎑 𜎎 𓈗 mare marine maim  
-𜎏 𓈗 समंदर samandar "sea"
-𜎏 𓈗 𐎭𐎼𐎹 d-r-y /draya/ daryå  "sea" [[3]]
+𜎏 𓈗 समंदर samandar "sea"  
+𜎏 𓈗 𐎭𐎼𐎹 d-r-y /draya/ daryå  "sea" [[3]]  
 
-martial 𒈠𒇡𒆪 ma-ṣar-tuš "garrison"
+martial 𒈠𒇡𒆪 ma-ṣar-tuš "garrison"  
 
 𒈠𒋾𒈠 𒋾𒊩𒆳   𒆷 𒂊𒁉𒊏  
 ma-ti-ma ti-amtu la e-bi-ra  
-nie überquerte das Meer
+nie überquerte das Meer  
 
-𒌋𒌋 MAN 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠
+𒌋𒌋 MAN 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠  
 
-𜎂𜎂𓌹𜎂𜎂 •Marine in [[Indus]] given the water connection, mr+n
-𓌹𔖻  •Marine alternative also points to [[maim]] “water” via 𔖻 mi
+𜎂𜎂𓌹𜎂𜎂 •Marine in [[Indus]] given the water connection, mr+n  
+𓌹𔖻  •Marine alternative also points to [[maim]] “water” via 𔖻 mi  
 
 [[𒈿]]  
 

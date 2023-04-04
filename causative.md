@@ -18,7 +18,7 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ [[faire]] ⲁⲣⲓ > ver… [[re]]-… [[ⲉⲣ]]- er-… ⲟⲩ-   ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
 ⲟⲩⲣⲟ: king ⇨ ⲉⲣⲟⲩⲣⲟ   be king, reign ⇔ ⲓⲣⲓ ⲛⲟⲩⲣⲟ    make king  
 
-See [[gunu]] ?
+See [[gunu]] ?  
 
 In Coptic interestingly a harder form [[ϯ]] ƒt fait… is used  
 ⲕⲉⲛⲓ fat => ϯⲕⲉⲛⲓ  make fat 𓈎 𓈖 𓄃  
@@ -49,10 +49,10 @@ In Cuneiform it may be expressed via
 𒅊 IGI{GUNU} be bright, shine, see  
 𒄩  kud : cod-fish ⇨  
 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
-𒀾𒆲𒋙  áš-kun-šú establish
-𒀾𒆲   as2-kun  accomplish
-𒀊𒆪𒉡  is-ku-nu accomplish
-𒊍𒁁  az-bat 𓃀 expede
+𒀾𒆲𒋙  áš-kun-šú establish  
+𒀾𒆲   as2-kun  accomplish  
+𒀊𒆪𒉡  is-ku-nu accomplish  
+𒊍𒁁  az-bat 𓃀 expede  
 
 𒋗𒆰𒌅   šu-qul-tu se.kaal™ scale[dom](𒌅) scaled “weight”  
 𒋗𒆰𒌅   šu-qul-tu se•kauriþa 𐌺𐌰𐌿𐍂𐌹𐌸𐌰 kuruz 𐌺𐌰𐌿𐍂𐌿𐍃 𐌺𐌰𐌿𐍂𐌴𐌹 kaurei™ “weight”  
@@ -215,11 +215,11 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓏏 𓎡 𓈖 𓂻 | cause to approach, induct (into), cut short, bring on (doom), execute (judgements) | (voll)strecken  
 𓋴 𓐪 𓂧 𓈒 𓀨 | cause to build | s'parta s'builda  
 
-### Egyptian causative forms without known correspondence:
+### Egyptian causative forms without known correspondence:  
 𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  shine?  
 𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?  
 
-### Coptic prefixes
+### Coptic prefixes  
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
@@ -231,7 +231,7 @@ er- ⲉ-  to
 [[main]] => remain  
 main => [[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ   arrest, restrain  
 
-# 𒋗 šu
+# 𒋗 šu  
 𒄩kud:cod-fish ⇨ 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
 ge-…  german prefix (Gesicht, Gehör, Glaube)  
@@ -239,7 +239,7 @@ be-…  german prefix (Begriff, believe)
 q’…  q’nosva 𓂉 ყნოსვა q̇nosva (smell) 𓐍.[[nose]]𓂉  
 𓐍…   𓐍𓈖[[𓌰]]𓂉𓏥   q’nosva 𓂉 ყნოსვა q̇nosva (smell) ☑  
 
-# Compare passive/abstract marker
+# Compare passive/abstract marker  
 be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  
 
 𓄋 𓊪 𓀁 | judge(ing) |  
@@ -247,8 +247,8 @@ be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat
 
 𓋴 𓂧 𓈙 𓂋 𓅱 𓅪  𓏥 | reddening | se'dasher (causative)  
 
-# 𒉆 [[nam]]
-𒉆𒊑 nam-ri ار nawru "light" like ray 𓇳 !
+# 𒉆 [[nam]]  
+𒉆𒊑 nam-ri ار nawru "light" like ray 𓇳 !  
 
 𓈖 𓆑 𓏏 𓊡 𓏲 | breath | naut? ( atem [[reverse]] )  ⇨  
 𓊃 𓈖 𓆑 𓏮 [[𓊡]] | © make to breathe | շունչ   ʃunçʰ  Schwung ⇔ Zunge BREATH  
@@ -287,7 +287,7 @@ Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, 
 
 𓊪 𓈖 𓏏 | (seagoing) ship | phønit 𓊡 @ 𓊝 ⇔ causative سفينة sphynea ⇔ shipphoineat  
 
-# Akkadian bound causative úš… 𓋴
+# Akkadian bound causative úš… 𓋴  
 𒌑𒊺𒆗𒈠 ú-še-rib-ma I made enter (úš)√erēbu "enter"  
 𒌑𒃻𒄭𒍪 ú-šá-ḫi-zu (úš)√ahāzu take, instruct  
 𒌑𒊬𒁍𒌑 úšarbuú  magnify √rabû "big" 𓅆 [[rabe]]  

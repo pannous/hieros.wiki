@@ -1,24 +1,24 @@
 [[𓎟]] Napf vs [Nabu](https://en.wikipedia.org/wiki/Nabu) (God)  
-[[𓋞]] [[🌣]] [[𓇯]]  𓅉 𓅃𓋞 nabu 𒀭𒀝 𓅃≈𓄿
+[[𓋞]] [[🌣]] [[𓇯]]  𓅉 𓅃𓋞 nabu 𒀭𒀝 𓅃≈𓄿  
 [[𔕒]] NEPOS nephew grandson descendant  
-[[𒀝]] Nabûᵏ <>
-[[𒀮]] NAB 
+[[𒀝]] Nabûᵏ ⇔  
+[[𒀮]] NAB  
 
 𓎟 nb "Lord" in Egyptian  
 𒈾𒀊𒅕 napir "god" in [[Elamite]] 𒈾𒉈𒅁  
 𒀭𒀝 Nabu (a god)  
-𒁹𒀝
+𒁹𒀝  
 
 
 𒀭𒊹   𒀭𒂗 𒅇 𒀭𒀝 𒀭𒎌   𒃲𒎌   𒂗𒎌𒅀  
 AN.ŠÁR dEN ù   dAG   DINGIR.MEŠ GAL.MEŠ EN.MEŠ-ia  
-Aššur  Bēl ù   Nabûᵏ, the great gods, my lords 
+Aššur  Bēl ù   Nabûᵏ, the great gods, my lords  
 
 
 
 𒀭𒊹   𒀭𒂗 𒅇 𒀭𒀝 𒀭𒎌   𒃲𒎌   𒂗𒎌𒅀  
 AN.ŠÁR dEN ù   dAG   DINGIR.MEŠ GAL.MEŠ EN.MEŠ-ia  
-Aššur  Bēl ù   Nabûᵏ, the great gods, my lords 
+Aššur  Bēl ù   Nabûᵏ, the great gods, my lords  
 
 
 𒀭☿ 𒀭𒀝 Mercury [[Nabu]]ry  
@@ -40,7 +40,7 @@ nephew ⇔ 𒆪𒁺𒌨𒊑𒋀 kudurri "Erbsohn" ?
 𜎂𜎯 Napi Nabu Neptune association through double water  
 𜎂𜎯 ⇔ 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) | Nun ≈ Nahhunteᵒ ⇔ Nornen  
 
-𓏌 𓏌 𓏌 𓇯 𓀭 Neptune 𓋞 ≙ Poseidon 𓊪 𓏏 𓇯 𓀭 [[water]] gods [[3]] * 3 = [[9]]
+𓏌 𓏌 𓏌 𓇯 𓀭 Neptune 𓋞 ≙ Poseidon 𓊪 𓏏 𓇯 𓀭 [[water]] gods [[3]] * 3 = [[9]]  
 
 𓊪 𓏏 𓇯 𓀭  sky [[father]] 𓇋 𓏏 𓆑 𓀀  
 𜑾𜑟𜐲 𜎂𜎳𜐾𜒇𜑟 Patek Nahhunte •Napᶥrunte?  𒀭𒀝 ≈ [[𓋞]] ≈ 𓇯  
@@ -55,4 +55,4 @@ nephew? novo new?
 
 𓄤 ≠ Nabelschnur ≈ Milkyway?  
 
-𒁹𒀝𒅕𒅆 •Nap.ir.ŠI.ibiᵒⁿ Nebosapan  𒅆 ibiᵒⁿ #pan  𓋴 𓃀 𓄿 𓇼
+𒁹𒀝𒅕𒅆 •Nap.ir.ŠI.ibiᵒⁿ Nebosapan  𒅆 ibiᵒⁿ #pan  𓋴 𓃀 𓄿 𓇼  

@@ -1,8 +1,8 @@
-[[𒂔]] zir
+[[𒂔]] zir  
 
-[[𒁍]] SÍR 𓋴𓂋𓏮𓃱 "great"
-[[𒋤]] <> [[𒈲]] serpent  
+[[𒁍]] SÍR 𓋴𓂋𓏮𓃱 "great"  
+[[𒋤]] ⇔ [[𒈲]] serpent  
 
-𒎕 PIR₂
+𒎕 PIR₂  
 𒂟 sig₅ sag₁₀  
-𒂟 ZÁLAG ≈ zirati
+𒂟 ZÁLAG ≈ zirati  

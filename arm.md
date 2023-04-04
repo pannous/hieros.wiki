@@ -21,10 +21,10 @@
 [[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]] ע  
 [[𓂤]] ?  
 
-[[𒁁]] /bař/ brachio brought #bat 
+[[𒁁]] /bař/ brachio brought #bat  
 
 
-# M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :
+# M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :  
 
 𓂝 arm 𐌰𐍂𐌼𐍃 aṃs अस  
 
@@ -35,7 +35,7 @@
 
 𓂠 𓏏 𓁐   [[mother]]  
 
-# B forms
+# B forms  
 
 𔐡 #BRACHIO arm  
 
@@ -54,7 +54,7 @@
 
 [[𓂢]] [[𒌋]] and 𓎛 𓈖 𓂝 hand & 𒄿𒁺 	i-du ⇔ 𒌋𒌅  ᵍu-tu span  
 
-# C/G/K forms
+# C/G/K forms  
 
 𓎼 𓃀 𓅡 | arm | ϫⲫⲟⲓ arm, leg (of beast)  
 𓎼 𓃀 𓅡 | arm | 𒆏 GÚB GAB₂ gobᵒˢ > ϣⲱⲃϣ šōbš  
@@ -91,6 +91,6 @@ The Ɣ component in [[𓂡]] (𓂝+𓋴) and [[𒀉]] (𒁕+[[𒊺]]Š) could al
 𒀀𒄷 	a-ḫu  
 𒀀𒄷 	arm, bank, side, bathed’, brother, a priest  
 
-army 
-𒂟 erimᶥ 𓀎 𓀀 𓏥 𒂟 𒄭𒀀 ḪI-ER₂ Heer 𒀀 E₄ ER 𒂡𒎌 ḫir.mes 𓅓 𓈙 𓂝 𓀎 𓏥 marchers Al masha ال مشاة
-𒂟𒄭𒀀 umman "Armeen"
+army  
+𒂟 erimᶥ 𓀎 𓀀 𓏥 𒂟 𒄭𒀀 ḪI-ER₂ Heer 𒀀 E₄ ER 𒂡𒎌 ḫir.mes 𓅓 𓈙 𓂝 𓀎 𓏥 marchers Al masha ال مشاة  
+𒂟𒄭𒀀 umman "Armeen"  

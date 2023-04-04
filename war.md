@@ -1,37 +1,37 @@
-war < guerre vs [[part]] separation 𒋛𒄭
+war < guerre vs [[part]] separation 𒋛𒄭  
 
-𒃼𒊏𒁺 	qar-ra-du guerre Garde
-𒃼𒊏𒁺 	hero, warlike, warrior
+𒃼𒊏𒁺 	qar-ra-du guerre Garde  
+𒃼𒊏𒁺 	hero, warlike, warrior  
 
-𒁇𒋾 barti war™ rebellion
+𒁇𒋾 barti war™ rebellion  
 
-𒅁𒉿𒊒 	ip-pi-ru 
-𒅁𒉿𒊒 	conflict, war @ persia
+𒅁𒉿𒊒 	ip-pi-ru  
+𒅁𒉿𒊒 	conflict, war @ persia  
 
-𒉿𒊒 	wa-ru ᶜwar piru / pilu 
-𒉿𒊒 	elephant 
+𒉿𒊒 	wa-ru ᶜwar piru / pilu  
+𒉿𒊒 	elephant  
 
-𒀞 me₃ Metzel
+𒀞 me₃ Metzel  
 
-𒌀𒄷𒍥 mit-hu-zi metzeln "make war"
-𒌀𒄷𒍥 mit-hu-zi 𒀞 me₃.taḥas 
+𒌀𒄷𒍥 mit-hu-zi metzeln "make war"  
+𒌀𒄷𒍥 mit-hu-zi 𒀞 me₃.taḥas  
 
-𒌓𒄩𒊒 	tam-ḫa-ru 
-𒌓𒄩𒊒 	battle, combat
+𒌓𒄩𒊒 	tam-ḫa-ru  
+𒌓𒄩𒊒 	battle, combat  
 
-𒀞 taḥas  𓐮𓌕 τόξε [[𒋾]] [[𓂚]] 𓄝 𓀎 𓌓 𓌔 𒉼
+𒀞 taḥas  𓐮𓌕 τόξε [[𒋾]] [[𓂚]] 𓄝 𓀎 𓌓 𓌔 𒉼  
 
-# Thor < Thunder 𓇱
+# Thor < Thunder 𓇱  
 
-𔓢 Thor in 𔖖𔓢𔕙𔖪𔗔 {Thor}hu.za(sa₁) Tarḫunz Tarhuntᵒˢ "hunter" (stem: Tarḫunt) <> Naḫunte 
-𔓢 𒅎 TU/TER #TONITRUS thunder <> tinitus <> 𔓣 𔘣 lightning <> 𔖺 𔑰 te 𔕏 𔗪 𔔴 ≠ 𔒱𔒹 => 𔖖𔓢
-𔓢 War god 𓏎 𓇯 𓀭 ᵈAnhur™ wife #mehit 𓎔 𓎛 𓇋 𓇋 𓏏 𓆇 𓁐 •Marita <> Mars ♂
-𔓢 ~ wind 𔓣 𒉎 𔘣
+𔓢 Thor in 𔖖𔓢𔕙𔖪𔗔 {Thor}hu.za(sa₁) Tarḫunz Tarhuntᵒˢ "hunter" (stem: Tarḫunt) ⇔ Naḫunte  
+𔓢 𒅎 TU/TER #TONITRUS thunder ⇔ tinitus ⇔ 𔓣 𔘣 lightning ⇔ 𔖺 𔑰 te 𔕏 𔗪 𔔴 ≠ 𔒱𔒹 => 𔖖𔓢  
+𔓢 War god 𓏎 𓇯 𓀭 ᵈAnhur™ wife #mehit 𓎔 𓎛 𓇋 𓇋 𓏏 𓆇 𓁐 •Marita ⇔ Mars ♂  
+𔓢 ⋍ wind 𔓣 𒉎 𔘣  
 
-𓏎 𓇯 𓀭 | (divinity) ᵈOnuris | ᵈHunter / War God 𓏎𓏎𓏎 Honour! 
-𓏎 𓈖 𓁷 𓂋 𓏏 𓈐 𓅆 | ᵈAnhur™ | Anhorus •Bringert 
+𓏎 𓇯 𓀭 | (divinity) ᵈOnuris | ᵈHunter / War God 𓏎𓏎𓏎 Honour!  
+𓏎 𓈖 𓁷 𓂋 𓏏 𓈐 𓅆 | ᵈAnhur™ | Anhorus •Bringert  
 
-Hunt
+Hunt  
 
 պատերազմ  pɑtɛɾɑzm   [[bat]]tle (of fathers/brothers)  
 
@@ -71,5 +71,5 @@ Paleogenomic and bioanthropological studies of ancient massacres have highlighte
 
 We (David Reich) provide evidence of killing on a massive scale that was not directed to a specific family by generating genome-wide ancient DNA for 38 of the 41 documented massacre victims retrieved from the Eneolithic mass burial in Potočani, continental Croatia (Fig 1). The mass burial is represented by a small pit, approx. 2 m in diameter and about 1 m in depth, containing numerous commingled, in certain cases still articulated, human skeletal remains of 41 individuals of both sexes and a wide range of ages (Fig 2a and 2b). Direct radiocarbon dates (⋍4200 BCE) as well as several recovered pottery fragments, assign the massacred people to the Middle Eneolithic (Copper Age) Lasinja culture which was widespread in the region  
 
-𒅕𒍑𒌅 	ᵇer-nit-tu war-nvictor 
-𒅕𒍑𒌅 	battle objective, triumph
+𒅕𒍑𒌅 	ᵇer-nit-tu war-nvictor  
+𒅕𒍑𒌅 	battle objective, triumph  
