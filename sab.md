@@ -1,7 +1,8 @@
 𒉺𒅁 sab (ligature)
 
+ש𐀞 šop Schöpf 𓎡 𒅁 ˢIB
 ש𐀞 šop Schopf 𒊕 ≈ 𒄑𒁹𒉺 ≈ 𒅗 Kopf
-𒅁
+
 𒉺𒅁𒌅 	šap-tu < spalt sparte separate > շուրթ šurtʿ
 𒉺𒅁𒌅 	šap-tu < seprt > ספתא septhā septho شَفَايِف šafāyif
 𒉺𒅁𒌅 	lip 𓋴 𓊪 𓏏 𓂏

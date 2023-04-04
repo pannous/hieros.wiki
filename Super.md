@@ -8,6 +8,14 @@
 
 𒋗𒌓 su-par "over the top" super, ˢüber… concerning…
 
+𒋗𒌓 šu-par₂ super … über… "about…, concerning"
+
+𒍢 𒅕 ẒIᵖIR super sûr "against"
+
+
+𒅁 ˢIB in 𒉺𒅁 sab šap (ligature)  super > hyper
+
+
 [Kur](kur) G-B-R > C-P-R Super roots  
 
 šarri, šarra (above, up) sûr < super 1400BC OR [[alpha]] orthograpyh intact!  
@@ -113,3 +121,5 @@ Jumper Jumbo < •TCMPAR
 𒊩𒅆𒎕 #damqati damn good
 𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)
 
+𒄑𒄽     is-hup super… overwhelm
+𒄑𒄷𒌒𒈠 is-ḫu-up-ma supermacy overwhelm

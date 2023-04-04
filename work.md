@@ -8,6 +8,9 @@
 𒁓𒊭𒉡 	bur-ša-nu Burschen  
 𒁓𒊭𒉡 	servant  
 
+𒁇𒁺 	war-du •ward
+𒁇𒁺 	servant, slave 
+
 𒀴 ARAD (w)ardu work(er)
 𒀴𒋾 arduti duty
 

@@ -1,6 +1,6 @@
 𓂝 𓂞 𓂡 𓂠 𓂦 𓂟 𓂤 𓂢  
 
-[[𓂝]] [[𒀉]]  Letter Á AR Arm 𐌰𐍂𐌼𐍃 𒀀[[𒄷]] ע aḫu, áhi meaning: arm [𓂝](𓂝) < μάρη márē brachiom  
+[[𓂝]] [[𒀉]]  Letter Á AR Arm 𐌰𐍂𐌼𐍃 अस aṃs 𒀀[[𒄷]] ע aḫu, áhi meaning: arm [𓂝](𓂝) < μάρη márē brachiom  
 [[𓂞]] [[𒁕]] ⇔ [[𓏙]]𓂝 DA DAR DON IDUM idû [[𓂧]] دست даст dast! [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
 [[𓂞]] [[𒁕]]  دراع derāʿ ذراع durā [[dura]] ذِرَاع ḏirāʿ direction ܕܪܥܢܐ draʿnā dar-reichen זרוע zró‘a throw  
 [[𓂞]] [[𒁕]] 𐤉 yōd [idû](do) 又 YAD 𒄿𒁺 	i-du yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
@@ -20,6 +20,9 @@
 [[𓂟]] [[manu]] 𓏠𓈖𓇋𓄿𓂢 a part of the arm [𓂜](𓂜) μάρη márē = arm  
 [[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]] ע  
 [[𓂤]] ?  
+
+[[𒁁]] /bař/ brachio brought #bat 
+
 
 # M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :
 

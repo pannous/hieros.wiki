@@ -8,6 +8,9 @@ time < tempora < zämpora [[𓊃]][[𓊪]][[𓊗]] > [[sambet]] zämän ዘመ�
 
 [[𒌓]] tam time in 𒀸𒌓𒈬 	aš-tam-mu tavern  
 
+𒌁 time in 𒀸𒌁𒍣 "in the time of"
+𒌁 time ≈ Tanne (fir)
+
 [[𓉔]] [[𓄿]] 𓏛 𓏥 | time | hour < ho'air  
 𓉔 𓄿 𓇳 𓏥 | life-time | era < houra < … [[gero]] < [[KUR]] … > chrono  
 𓉔 𓄿 𓅱 𓏛 𓏥 | life-time |  

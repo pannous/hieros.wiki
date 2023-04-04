@@ -1,6 +1,9 @@
 [𓎟](𓎟) = [[𒆗]] kall  [[𒌦]] kalam  𒅗𒆷𒈠 	ka-la-maⁿ allemann all  
 [𓎟](𓎟) = [[𒆕]] kali "Keil" vs Kerbe
 
+𓎟 pan | nap 𒆗 nap 𓎟 ≈ 𓋞 kal-du ☑
+
+𓎟 ne¬peu 𓂜𓅱 ⲙⲙⲟⲛⲥⲃⲟⲕ
 
 𐌷𐌰𐌹𐌻𐍃  heilig / healed / healthy wealthy whole well < *kóh₂ilus  
 

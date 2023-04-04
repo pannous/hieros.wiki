@@ -1,6 +1,13 @@
 𒊩 SAL slave ⇔ schilf Schlifka שִׁפְחָה shifkhá “female slave”  
 𒊩 SAL Slavic slaves Σκλάβος Sklábos Serbs serves  
 
+# free saved slaves
+
+𒊩 SAL 𒊩𒎌 šal-meš salves save 𓋴 𓈖 𓃀 𓏜 salambus seelig (wegen leg) saalık sağlıq [[salam]]
+
+𒐼𒇴𒋫 sa3-lam-ta [[salam]] salvat slavat "slave" follower attendant
+
+
 Although there is some phonetic and semantic overlap, the words slave and servant need to be treated separately, because officials are often attributed as [[servant]]s to gods/society.  
 
 Since kings treated their people as slaves, and neighboring nations treated their enemies as slaves, the words for slaves, underlings, foreigners and many ethnicities are often related.  

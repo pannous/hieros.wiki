@@ -5,6 +5,7 @@
 [[𒈣]][[𒊏]] MAra = ship SI [[𒋛]]
 [[𓌻]]  
 [[𒈥]] mar 𒈥𒊏𒋾 mar-ra-ti marati "the sea"
+[[𒈥]] mar 𓁹 see ≈ sea
 [[𓌝]]  
 [[𓅓]] 𓂝 [[𓃭]] 𓏤  
 [[𒀫]]	AMAR  
@@ -12,6 +13,7 @@
 [[𓃗]] mare  
 [[𓅐]] [mère](mother) ♀  
 [[𒉠]] 𒌓𒁴 MURUB₄ tam-tim "middle of the sea"
+[[𒈨]]
 
 𓈗 MAR wanderword
 𒈨𒊏𒉡 me-ra-nu "bitter" @ marine մռու mṙuⁿ መራራ märara  مُرّ murr mürr amargu amur amuor marcus mõru

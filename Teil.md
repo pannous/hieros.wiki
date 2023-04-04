@@ -6,6 +6,8 @@ Teil [[2]] [[dual]] entzwei
 
 𒁕 𒇻𒌑 dalû דָּלָה dālā draw water  
 
+𒉺𒅁𒁲𒇻 sab-di-lu sub-teil "broken off"
+
 𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  
 
 𓏏 tumulus թումբ tʿumb τύμβος tomb temple dome tepe 𓊵  
@@ -20,8 +22,15 @@ Teil [[2]] [[dual]] entzwei
 𓏏𓏏 2 dvał 𓈋 dual duo dos 2 多 🌙 dale Tal valley  
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]]  
 
-𒌑𒉺𒅁𒄵 u2-sab-birᵏ zerbreche <> separate
-𒌑𒉺𒅁𒁲𒇻 u2-sab-di-lu sub-teil "break off"
+𒉺𒅁𒁲𒇻 sab-di-lu sub-teil "broken off"
+
+𒉺𒅁𒌅   šap-tu < spalt sparte [[separate]] > շուրթ šurtʿ
+𒉺𒅁𒌅   šap-tu < seprt > ספתא septhā septho شَفَايِف šafāyif
+𒉺𒅁𒌅   lip 𓋴 𓊪 𓏏 𓂏
+
+𒌑𒉺𒅁𒄵 u2-sab-birᵏ zerbreche <> separate [[se]]'[[part]]
+𒌑𒉺𒅁𒁲𒇻 u2-sab-di-lu sub-teil "break off" 
+
 
 ⇔ [[title]]?  
 

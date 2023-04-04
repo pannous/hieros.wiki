@@ -1,7 +1,25 @@
 war < guerre vs [[part]] separation 𒋛𒄭
 
+𒃼𒊏𒁺 	qar-ra-du guerre Garde
+𒃼𒊏𒁺 	hero, warlike, warrior
+
 𒁇𒋾 barti war™ rebellion
 
+𒅁𒉿𒊒 	ip-pi-ru 
+𒅁𒉿𒊒 	conflict, war @ persia
+
+𒉿𒊒 	wa-ru ᶜwar piru / pilu 
+𒉿𒊒 	elephant 
+
+𒀞 me₃ Metzel
+
+𒌀𒄷𒍥 mit-hu-zi metzeln "make war"
+𒌀𒄷𒍥 mit-hu-zi 𒀞 me₃.taḥas 
+
+𒌓𒄩𒊒 	tam-ḫa-ru 
+𒌓𒄩𒊒 	battle, combat
+
+𒀞 taḥas  𓐮𓌕 τόξε [[𒋾]] [[𓂚]] 𓄝 𓀎 𓌓 𓌔 𒉼
 
 # Thor < Thunder 𓇱
 
@@ -53,3 +71,5 @@ Paleogenomic and bioanthropological studies of ancient massacres have highlighte
 
 We (David Reich) provide evidence of killing on a massive scale that was not directed to a specific family by generating genome-wide ancient DNA for 38 of the 41 documented massacre victims retrieved from the Eneolithic mass burial in Potočani, continental Croatia (Fig 1). The mass burial is represented by a small pit, approx. 2 m in diameter and about 1 m in depth, containing numerous commingled, in certain cases still articulated, human skeletal remains of 41 individuals of both sexes and a wide range of ages (Fig 2a and 2b). Direct radiocarbon dates (⋍4200 BCE) as well as several recovered pottery fragments, assign the massacred people to the Middle Eneolithic (Copper Age) Lasinja culture which was widespread in the region  
 
+𒅕𒍑𒌅 	ᵇer-nit-tu war-nvictor 
+𒅕𒍑𒌅 	battle objective, triumph

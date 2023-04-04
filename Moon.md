@@ -4,6 +4,8 @@
 
 𒌋 𒌋𒌋 𒌋𒌋𒌋 𒌍 see [[man]] [[𒌋]] [[𒌋𒌋]] [[𒌍]] [[𒎙]] #mes #man #nis [[moon]]s
 
+𒈬 MUⁿ ≈ moon in  𒀸𒐑 ≈ 𒀸 𒌋𒌋𒌋 [[𒌍]] 𒈬𒀭𒈾 sanat "year" vs Monat 2*30 𒐑 60 days / 6 double moons
+
 𔓷 ha half •hel 🌕🌞☼  
 𓇷 halb half-moon  
 𓇸 ¼ quarter-moon?  
@@ -190,6 +192,9 @@ Early roots of this [image](image) may go back to [Shamanism.png](Shamanism.png)
 
 𓍖 𓂐 | menstruate | bronze/red ⇔ menekşe 🌝𓇺𒌍  طَمْث ṭamṯ ⇔ adam (blood) قمر qamar  
 
+𒍨 ḫaš₂ crotch <> 𒌍 menstruate
+
+𒍨 𒍮 ZIG = thigh
 
 # [[BAD]] ⇔ [[MOON]] !?
 bad ⇔ ⲉⲃⲁⲧⲉ ⲁⲃⲏⲧ ⲉⲃⲟⲧ “moon”  

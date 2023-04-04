@@ -49,6 +49,10 @@ In Cuneiform it may be expressed via
 𒅊 IGI{GUNU} be bright, shine, see  
 𒄩  kud : cod-fish ⇨  
 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
+𒀾𒆲𒋙  áš-kun-šú establish
+𒀾𒆲   as2-kun  accomplish
+𒀊𒆪𒉡  is-ku-nu accomplish
+𒊍𒁁  az-bat 𓃀 expede
 
 𒋗𒆰𒌅   šu-qul-tu se.kaal™ scale[dom](𒌅) scaled “weight”  
 𒋗𒆰𒌅   šu-qul-tu se•kauriþa 𐌺𐌰𐌿𐍂𐌹𐌸𐌰 kuruz 𐌺𐌰𐌿𐍂𐌿𐍃 𐌺𐌰𐌿𐍂𐌴𐌹 kaurei™ “weight”  

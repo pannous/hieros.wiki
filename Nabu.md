@@ -1,5 +1,5 @@
 [[𓎟]] Napf vs [Nabu](https://en.wikipedia.org/wiki/Nabu) (God)  
-[[𓋞]] [[🌣]] [[𓇯]]  
+[[𓋞]] [[🌣]] [[𓇯]]  𓅉 𓅃𓋞 nabu 𒀭𒀝 𓅃≈𓄿
 [[𔕒]] NEPOS nephew grandson descendant  
 [[𒀝]] Nabûᵏ <>
 [[𒀮]] NAB 

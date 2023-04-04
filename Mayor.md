@@ -20,3 +20,5 @@
 𒈛 𒈤 SUKKAL MAḪ, 𓎟 maḫa, exalted vizier
 
 𒈤 = 𓄂 in 𒈤𒊑 maḫ-ri 𓅓 𓄂 𓏏 𓏤 "before" im Vorsitz <> mayor 𓅓 𓂋 
+
+𒌑𒈠𒄭𒅕 u2-ma-hi-ir a'mayor "command"

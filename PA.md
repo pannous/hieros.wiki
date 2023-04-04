@@ -48,3 +48,6 @@ Early on there was a correspondence between PA and QA
 
 Early on there was a correspondence between PA and δA  
 π ⋍ ת DA 	𐎭	 Δ δade 𐎕 śade  
+
+𒉺𒌅 pa-tu pathos
+𒉺𒌅 paʳtu paˣtu Furcht fear

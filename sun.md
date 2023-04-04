@@ -24,6 +24,10 @@
 𒁔	SUN5  
 𒆗	SUN7  
 
+# Sun [[season]]
+𒈬 šattum sannat ሰነት sänät 𐎌𐎐𐎚 šnt [šanatu](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C5%A1anat-)
+
+
 ṣ́ 	ፀ solar θ thalath  
 
 𒀭 Deon(ger) ⇔  

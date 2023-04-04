@@ -17,6 +17,11 @@
 
 [[𒀴]] ʷARAD ward < guard
 
+𒆪𒁺𒌨𒊑 kudurri "guard" in 
+𒀭𒀝 𒆪𒁺𒌨𒊑 𒋀 Nabû-kudurriⁿuṣur "guard my heir" Nebuchadnesar 𓈖 𓍇 𓏌 𓁹 nadzar
+
+Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru <> Gatter
+
 𜑳𜎅 kut guard  
 𜑳𜎅𜑔 I guarded  
 

@@ -5,6 +5,7 @@
 𒅖 saḫar чөл сүл шӧл sül soil, earth, dust, dirt, desert  
 𒅖𒎌 ṣaḥrāʾmes ˢérimos έρημος 
 
+𒂔 ẓir 𒅖 saḫar Sahara™ "desert" 𒋰𒊺𒎕 di.še.zir≈ut 
 
 𓊃 𓏏 𓈉 | desert, necropolis | 𒃻𒁺𒌋 šá-du-u šádū "desert"
 𓊃 𓏏 𓈉 | desert, necropolis | Sand δath death sad place <> sun set ?

@@ -23,6 +23,7 @@ see, sea, look, lake
 
 𓅐 𓄿 𓅀 ⇔ [[necro]] 𓊻  
 
+𒀭𒀝 𒆪𒁺𒌨𒊑 𒋀 Nabû-kudurriⁿuṣur "guard my heir" Nebuchadnesar [[permuted]]
 
 𓁹 𓂂 Netzhaut  
 

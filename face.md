@@ -9,6 +9,10 @@
 𒁍𒉡 	bu-nu | face | ⲡⲣⲟⲥⲟⲡⲟⲛ prosopon > פַּרְצוּף partsúf  
 𒁍𒉡 	bu-nu | face | enep reverse @  
 
+𒁍𒉡 	buʳnu [[front]] pronto [[proto]]
+
+𒉿𒄿 pi.cinq "facing"
+
 face ⇔ facade  
 mian ⇔ mauern  
 

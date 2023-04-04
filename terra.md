@@ -1,5 +1,7 @@
 [𓇾](𓇾) 󴌅 𔓤  
 
+𒋻 ≈ 𒐀𒀹 TAR
+
 ت ر ب t-r-b "soil" ! ⇔ disturb  
 
 𒁺𒊒 	du-ru  

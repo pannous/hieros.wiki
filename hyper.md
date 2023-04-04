@@ -9,3 +9,5 @@ Hyper 𓇋 𓃀 𓀤  < [Super](Super) < چاپ cáp
 უფროსი (uprosi)  
 
 ფრიადი (priadi) ⇔ [[proto]]  
+
+𒅁 ˢIB in 𒉺𒅁 sab šap (ligature)  super > hyper

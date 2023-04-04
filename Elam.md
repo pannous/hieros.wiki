@@ -18,6 +18,7 @@ Much corruption of the name over the ages, but reconstructable via syllabaries:
 𜎾𜎅𜏂𜏔𜎅𜏧 Hatamtti  
 𜎽𜏂𜓝𜏧  Hatamti  La Medina 𜓟 [[𓋬]]  
 
+𜎽𜏂𜓝𜏧  Hatamti ≈ 𒉏𒈠𒆠 •Hut.MA 🛖
 
 "Middle Earth"  
 The Medes  𐎶𐎠𐎭 Māda- Μηδοι Mēdoi Latin: Medi 𒆳𒈠𒁕𒀀𒀀 {mat}Madaya 𒈠𒋬𒀀𒀀 Mātāya  

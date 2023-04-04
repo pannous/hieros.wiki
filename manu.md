@@ -21,6 +21,9 @@
 
 •[[manu]] 𒈠 ≈ 𒐺𒁹 ≈ 𒋗 ŠU : 𓂠 ≈ 𓂟
 
+𒅎𒉡 im-nu manu 𓂠 𓂟 "hand out"
+
+
 # ramānu OWN, [[SELF]] 𓆓 𓋴
 𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑
 ramānī 𒊏𒈠𒉌 

@@ -1,9 +1,11 @@
 # gunû
 gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:  
 	
-𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒑕 𒑑 𒀼 𒈛 ⇔ [[šešig]] [[tenu]] [[nutillu]] 𒈠 
+𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒑕 𒑑 𒀼 𒈛 𒉣 ⇔ [[šešig]] [[tenu]] [[nutillu]] 𒈠 
 
 e.g. 𒅆 => 𒅊  
+
+𒎙 'gunu' / 𒊺 ŠE-'gunu' => [[šešig]]  𒌨 =>	𒌪  
 
 # mesh gunu
 In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](https://www.unicode.org/L2/L2020/20193-proto-cuneiform.pdf) similar to  
@@ -22,6 +24,7 @@ In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](ht
 Identified variants of 𜏯 𜏱 𜏁 indicate that dots were (sometimes?) used as old gunu.  
 
 Not commonly counted as gunu forms:  
+[[𒉣]] NUN 𒀸𒁹𒁹𒁹𒁹 [[GUNU]] in 𒍪 ⋍ 𒄑·𒉣 𒀿 𒃷 𒅁 𒆱 𒈲    
 [[𒊺]] ŠE 𒐑
 [[𒂡]] [[𒆟]] [[𒁈]]  
 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓  
@@ -122,7 +125,7 @@ Sign | Root | Base | meaning
 𒈯	|	MUG GUNU | 𒈮| MUNSUB ⇔ [[monk]]  zadim; za-dim2 [128x] stone-cutter; bow-maker  
 𒈽	|	MUSH3 GUNU | [[𒄷]]|| 𓅓 [[Musen]] big bird  
 𒉲	|	NUNUZ AB2 × IGI GUNU |𒉭𒀖𒅊  
-𒋜	|	SI GUNU| [[𒋛]] | see,sehen,𐍃𐌰𐌹𐍈𐌰𐌽 ⇔ 𒅊  
+𒋜	|	SI GUNU| [[𒋛]] | see,sehen,𐍃𐌰𐌹𐍈𐌰𐌽 ⇔ 𒅊  𒋛𒍦  
 𒎖	|	SAG × IGI GUNU | [[𒊕]][[𒊔]]𒅆|seh?  
 𒊨	| SAG gunû | [[𒊕]][[𒊔]] | sag: DUL3 𒊨 tell,  KUŠ2	𒊨 quoth SUMUR	𒊨 summon SUR2  
 𒋯	|	TA GUNU |[[𒋫]][[𒋖]]|  
