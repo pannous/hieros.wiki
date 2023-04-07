@@ -1,4 +1,4 @@
-[[𒊩]] Minne  mean woman
+[[𒊩]] Minne  mean woman νύμφα númpha
 [[𒈮]] MUG MUQ might
 [[𒎙]] [[𒌋𒌋]] 𒌋𒌋 [[man]] [[mun]] [[min]] [[men]]  
 [[𒌋]] mono moon  

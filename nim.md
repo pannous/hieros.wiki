@@ -11,3 +11,6 @@ UGNIM	𒆠𒋢𒇻𒂠𒃻
 
 𒀀𒊩𒇲 a-num-la entnehmen "carry off"
 𒀀𒊩𒇲 a-sal-la sell off "carry off"
+
+𒉅	NAM 
+𒉣 NUN 𒉪 难 男 nán/nán strong / male 

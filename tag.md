@@ -22,3 +22,7 @@ tag < [[track]]
 
 𒋼  TEĜ3 •attach (Akk. ţehû)  
 [[𒋼]]  TEĜ [[tag]] : ornament !  
+
+0x0338	824	COMBINING LONG SOLIDUS OVERLAY	̸  << click before
+
+o => o̸ ≠ ø

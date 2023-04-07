@@ -9,6 +9,7 @@
 𓅱 𓃀 𓐍 𓏴 𓏛 | be bright | mBright  
 𓅱 𓃀 𓐍 𓏴 𓋳 | be bright | ⋍be bright  
 
+𒌓 BIR2 [[bright]] BABBAR PER PAR PIR 𒎕 PIR 𒁖 PAR₃	
 𒁔 BÚR [[bright]], [[break]], [[part]], release  
 𒁑 = 𒁔 bulug₂ light 𒁔 BÚRᵘᵍ bright  
 𒌓 [[bright]] burn 𒌓𒄒𒉣 Buranun Purattu [[Euphrat]]  

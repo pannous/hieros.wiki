@@ -8,6 +8,7 @@
 𓀎 𓀀 𓏥|Bowtan,Boten|soldiers, army, infantry, gang (of workmen)|  
 𓀎 Gang 弓 Gong 冈 Gang:(b)ridge 杠 关  
 
+𒊒 PU 𓂋 pà  in  𒄑𒊒 gešbu Gespann "bow?"
 
 𒄃 GIB चाप cāpaʷ "bow"
 𒄃 GE ჴემა̈დ qemäd "bow"

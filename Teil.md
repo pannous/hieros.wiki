@@ -53,3 +53,6 @@ Gothic
  [[𓄭]] Spare-Taille > אלעא < ضلع ḍelʕ 𓄭𓏏 'Teil'  
 
  𐎚𐎍𐎎 tlm תֶּלֶם télem Teilmer furrow <> tell 𓏏
+
+𒅅𒋾𒅋  iq-ti-il geteilt "destroyed (life)"
+

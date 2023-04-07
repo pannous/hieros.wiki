@@ -105,3 +105,7 @@ Ton Thome אֲדָמָה adamá אֶרֶץ érets [[earth]] <  gweryd [[ground]]
 𒉆 nam ≈ 𓏠 Gamen in 𒉆𒊏𒍢 G'raⁿzi ground
 
 𒃮 GABA < kilp < •Karba thorax 𓇥𓂋 Grenze krūškurvis կրծքավանդակ krckʿavandak կուրծք kurckʿ Gurgel  
+
+# throw @ ground
+𓀒 ⇔ [[𓀢]] ≈ [[𒉩]] in
+𓋴 𓐍 𓀒 | throw | •sqrt ≈ 𒈈 = 𒉩𒆠 ˢgurud @ [[ground]]

@@ -2,10 +2,11 @@
 
 [[𓂞]] [[𒁕]]  دراع derāʿ ذراع durā [[dura]] ذِرَاع ḏirāʿ direction ܕܪܥܢܐ draʿnā dar-reichen זרוע zró‘a throw  
 
-𓀒 ⇔ [[𓀢]]  
+𓀒 ⇔ [[𓀢]] ≈ [[𒉩]] 
 
 𓋴 𓐍 𓀒 | throw | ⋍ •scrow  
 𓋴 𓐍 𓀒 | throw | çekerden @ Zazaki
+𓋴 𓐍 𓀒 | throw | •sqrt ≈ 𒈈 = 𒉩𒆠 ˢgurud
 𓋴 𓐍 𓀒 | throw | •sqir >  швыря́ть švyrjátʹ  
 𓋴 𓐍 𓀒 | throw | •sqrt ⇔ շպրտել šprtel ⇔ [[separate]] spartan sport ?  
 𓋴 𓐍 𓀒 | throw | •sqit ⇔ кіда́ць kidácʹ kutupa قَذَفَ qaḏafa ciepać?  

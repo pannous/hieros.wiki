@@ -265,6 +265,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒄯]] 1. kursan slave  ⇔ Kerker = Kur ⇔ court 2. equal  
 [[𒄯]] 𒄯𒊕 ḪUR.SAG  [[Kur]]Schan mountains 𓈋𓏤  
 [[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz EARTH ⇔ [[half]]  
+[[𒋳]] guruš4 TUKU®
 [[𒌴]] UR harvest, gather, grab < [[KUR]]  
 [[𒊹]] šar ŠÁRA schwarz [𒈪](𒈪)  𒅎 šāru:wind/clay/im.  
 [𓈉](𓈉)𓈊 ⋍ land [𓌨](𓌨) Kuras 𐎘𐎍𐎘 Circ 4/3 𒆳 Third Terra [𓇾](𓇾)  

@@ -28,8 +28,11 @@
 
 𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ⋍ tree (PIE *dóru) < trewą Trieb struppe Gestrüpp strap strophe see [[book]]  
 
-𓍿 𓂋 𓏏 𓆭 willow : ṯreet / treec / 𒋫𒀀𒊒 tāru™ víðir Weide®  
-𓍿 𓂋 𓏏 𓆭 | willow | treec >  ტირიფი ṭiripi trogalleiro тал tal  <<  
+𓍿 𓂋 𓏏 𓆭 | willow | ⲑⲱⲣⲓ thori ≈ tšιrι™
+𓍿 𓂋 𓏏 𓆭 | willow | ṯreet / treec / 𒋫𒀀𒊒 tāru™ víðir Trauer-Weide®  
+𓍘 𓂋 𓏏 𓆭  | willow | treec >  ტირიფი ṭiripi trogalleiro тал tal  <<  
+
+
 
 𒄑 GIŠ 𒋢 KUŠ 𒆧 QIŠ 𒆧𒌅 KIS-TU forest @ coast  
 

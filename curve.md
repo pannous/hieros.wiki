@@ -6,6 +6,10 @@
 
 [[𓏘]] Kerbe ⇔ curve  
 
+[[𒄥]] gur "curve"
+[[𒃵]] gur2  "curve"
+[[𒋽]] gur8 "curve" ≈ [[circle]]
+
 
 𓈎 𓄿 𓃀 𓄷 | windings (of waterway) | Kurven curves ⇔ Kur[[bend]]  
 𓈎 𓄿 𓃀 𓍢 𓍢 𓍢 | windings (of waterway) | quair* ⇔ coil  

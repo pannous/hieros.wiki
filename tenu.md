@@ -22,6 +22,8 @@ In late forms 𒊺 1+3 ⋍ 𒄭 𒀪 3+1 [[tenu]]
 𒋓 𒋔  	ŠIR 
 𒀸 	𒀺
 
+𒋛 SI	𒋝 SIK σ sigma  
+
 𒀹	73785	𒀹	12039	CUNEIFORM SIGN ASH ZIDA TENU  
 𒀺	73786	𒀺	1203A	CUNEIFORM SIGN ASH KABA TENU  
 𒃸	73976	𒃸	120F8	CUNEIFORM SIGN GAN2 TENU  

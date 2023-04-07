@@ -190,3 +190,5 @@ cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))
 𒆷 𒈨𒉌 la mì-ni numberless i.e. countless unmengen 
 
 𒀭𒌫 ᶞan-ʰur2  "horizon"  
+
+𒊩 MUN νύμφα númpha "bride" [[reverse]]

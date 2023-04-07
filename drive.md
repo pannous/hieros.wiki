@@ -5,6 +5,9 @@
 𓇋 𓂋 𓌗 | drive away (from) |  
 𓂧 𓂋 𓀜 | destroy | ⋍ ⇔ [[Troy]]  
 
+𒀜𒊒𒌓 	ad-ruᵛud drove @ road drive-back
+𒀜𒊒𒊻 ad-ruᵛus drove
+
 # drive (motivate)
 tarmo @Fin/Karelian Ugric *tärmä  þarmr Swedish tarm ⇔ thermo 𓏏 𓍔 𓄿 𓊮  
 draivi  

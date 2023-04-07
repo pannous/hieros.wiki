@@ -1,5 +1,6 @@
 [[𓁹]] 𓁿
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮  
+[[𒈪]]	MI
 [[𒂇]] mir 𒁹𒐺𒋙𒋙 ≈ 𒁹𒐺𒈫 ≈ 𒐈𒐺𒁹 [[𒂆]]
 [[𒂈]] MIR šešig = yoke | mir (mer) [347x] = north 
 

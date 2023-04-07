@@ -15,6 +15,7 @@
 
 # burned
 𒎎 [[𒌓]][[𒉌]] bir.nit
+𒉌𒄑 par4 	≈ petra (ligature)
 
 # πέτρα pétra petro petri bed-rock
 𓃀 𓇋 𓏏 𓊌 | block (of stone) |  ⇔ 𒌒𒄣 	ᶜup-qu 	block  

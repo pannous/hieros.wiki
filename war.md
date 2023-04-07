@@ -21,7 +21,7 @@ war < guerre vs [[part]] separation 𒋛𒄭
 
 𒀞 taḥas  𓐮𓌕 τόξε [[𒋾]] [[𓂚]] 𓄝 𓀎 𓌓 𓌔 𒉼  
 
-# Thor < Thunder 𓇱  
+# Thor < Thunder 𓇱
 
 𔓢 Thor in 𔖖𔓢𔕙𔖪𔗔 {Thor}hu.za(sa₁) Tarḫunz Tarhuntᵒˢ "hunter" (stem: Tarḫunt) ⇔ Naḫunte  
 𔓢 𒅎 TU/TER #TONITRUS thunder ⇔ tinitus ⇔ 𔓣 𔘣 lightning ⇔ 𔖺 𔑰 te 𔕏 𔗪 𔔴 ≠ 𔒱𔒹 => 𔖖𔓢  

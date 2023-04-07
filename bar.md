@@ -1,6 +1,6 @@
 [[𒁇]] BAR [[𓃀]] ⇔ b  
 [[𒁁]] bad, badr /bař/  
-[[𒑙]]  
+[[𒑙]] 𒆯   
 
 [[bear]] √baryo weight < •barght ⇔ embark [[port]] *weǵʰ- “to move; pull; draw; drive”  
 

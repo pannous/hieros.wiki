@@ -5,3 +5,6 @@ over < [[super]] > 𐤏𐤋𐤉
 
 𒂊𒇷 eᵛli oᵛri over #eli 𐤏𐤋𐤉 @ Semite վրա vra فوق 𐌿𐍆𐌰𐍂 ὑπέρ hyper  အပေါ် pau …위에 wi-e …우에 u-e 
 
+0x0304	772	COMBINING MACRON	̄
+0x0305	773	COMBINING OVERLINE	̅
+0x20D0	8400	COMBINING HARPOON ABOVE	⃐

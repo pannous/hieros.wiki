@@ -3,6 +3,8 @@
 Female syllable ⇔ youth, gymnasium  
 Female syllable ⇔ [[con]]sort [[kin]]  
 
+𒊩𒆳 GEME₂ γᾰμος gamos ⲍⲁⲙⲟⲥ جنجۍ ǰanǰə́y bride@groom
+
 𒌍 𒌋𒌋  sin-niš  gynes female women 
 
 ♀ [[Venus]]  
