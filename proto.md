@@ -72,3 +72,6 @@ While 𓅱 as infix or suffix the important component is ᵂR in prefix its Wʳ 
 1. 𓇼 •vostra : east   first αριστερό aristeró erst [[side]]  
 
 𓅭𓇳 prince <> [[proto]] first-[[born]]
+
+
+𒑙𒋃 bi-rit be[[side]] [[proto]] [[right]] 𒑙𒋃 bi-ŠID beside 

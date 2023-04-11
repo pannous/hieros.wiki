@@ -1,4 +1,4 @@
-# šešig SHESHIG ligature modifier ≈ [[gunu]]
+# šešig SHESHIG sešu ligature modifier ≈ [[gunu]]
 
 four dash 𒁹 in two pairs 𒑊 𒈫 𒐖  𒀹𒀹 𒍻𒍻  
 or four u 𒌋 in two pairs 𒎙 𒎙  ≈ 𒌐  

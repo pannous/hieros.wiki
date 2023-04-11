@@ -3,6 +3,11 @@ over < [[super]] > 𐤏𐤋𐤉
 𒂊𒄵 e-bir (cross) over
 𒂊𒇷 eᵛli oᵛri over
 
+BIR	𒄵
+BIR4	𒂔
+BIR5	𒉆
+BIR6	𒊶
+
 𒂊𒇷 eᵛli oᵛri over #eli 𐤏𐤋𐤉 @ Semite վրա vra فوق 𐌿𐍆𐌰𐍂 ὑπέρ hyper  အပေါ် pau …위에 wi-e …우에 u-e 
 
 0x0304	772	COMBINING MACRON	̄

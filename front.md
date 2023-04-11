@@ -4,7 +4,7 @@
 
 𓁷 𓁶 𓂉 𓂊 𔐚 #FRONS forehead 𔐛  
 
-# pronto > [[proto]]
+# pronto > [[proto]] fore
 
 𓄂 𓏏 𓏤 [[head]] határ / front < [[panther]] pronto  > [[proto]] > panter 𓃮 pard  
 
@@ -53,3 +53,6 @@
 [[head]]  
 
 𓏏 𓍔 𓄿 𓈙 𓏴 𓈇 | boundary | ⋍territory? határ frontière  saad totgor  
+
+𒍠 ZAG ceght cept 𓁷 “forehead, front”
+

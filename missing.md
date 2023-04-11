@@ -11,3 +11,21 @@ AL 𒀠 ≈ 𒋰𒁹𒌋̲𒁹̲ ≈ 𒀸𒋰𒁹𒈨̲𒁹̲ EME 𒅴 [[missing
 
 Ultu ≈ 𒀸𒐺𒐈 ≈ 𒐀𒋰𒐈 ≈ 𒋰𒋰𒐈 ≠  𒆤 𒋢 𒍇 𒌝 𒈩 𒋃 𒍚 𒂅 𒂆 𒄈 𒅍 𒈢𒐈 𒈣𒐈  𒊒 𒊏 𒍢  
 𒌌𒌓 ul-tú ultu "from"  
+
+
+foudn and lost again
+𒉌𒄿𒊒 ni-i-ru 𒆟  •ñir 𒆟  gir₁₁ | yoke | ярмо́ jarmó ꙗрьмъ jarĭmŭ ⇔ 𒂡 ḫir PIE *h₂er- “to join”
+𒉌𒄿𒊑 ni-i-ri niri “yoke”
+
+𒂈 #niri yoke
+𒆟  •ñir
+_  𒌋𒐀·𒋰𒈫 ≈ 𒌋𒐺𒈫 𒌋𒐺𒁹𒁹 #niri yoke SUD?
+_  𒌋𒐀·𒋰𒈫 ≈ 𒇴 ≈ 𒌋𒑙𒁹𒁹 ≈ 𒌋𒅖 ≈ 𒇵
+_  𒌋𒐀·𒋰𒈫 ≈ 𒅇 
+_  𒌋𒐀·𒋰𒈫 ≈ 𒆣 
+_  𒌋𒐀·𒋰𒈫 ≈ 𒂂𒈫 
+_  𒌋𒐀·𒋰𒈫 ≈ 𒄊 ≈ 𒌋 𒋰𒐺𒁹 ≈ 𒌋𒄿𒁹 ≈ 𒌋𒐺𒈫 ≈ 𒄏
+_  𒌋𒐀·𒋰𒈫 ≈ 𒌋𒊸𒈫 ≈ 𒃶 
+
+𒌋𒁹𒐺𒐈 ≈ ___ ? "ditto" 
+𒌋𒁹𒐺𒐈 ≠ 𒂇 mir "more" [[missing]]

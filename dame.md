@@ -2,7 +2,7 @@
 
 [[𒁮]] Dame (lady) δάμαρ dámar да́ма dáma (wife)  
 
-𒊩𒅆𒎕 #damqati damn good
+𒊩𒅆𒎕 #damqati damn good  dame.igi.utu
 𒊩𒅆𒌨𒌓 limᵇutu “bad” damn evil
 
 

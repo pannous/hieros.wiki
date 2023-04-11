@@ -62,3 +62,6 @@ Noun [[gerund]] suffix -ing: dancing as prefix [[𒉆]] [[nam]]... ⋍ [[im]] Ta
 
 [[𒀀]][[𒋾]] suggest old reading [[ment]] > [[matter]], [[manner]]  
 
+
+𓍯 𓄿 𓈐  | far | 𒊒 𒆪𒌋𒋾 ru-ku-u-ti <> 𒊒𒁺 rukub 𓃭 𓏤 𓎡 𓄿 𓃀 𓌝 [[ride]]  
+

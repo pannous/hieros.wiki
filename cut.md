@@ -12,6 +12,8 @@
 
 𒅅𒋢𒋢𒆪𒊒𒊻 ikᵘtsu-suᵖku-ru-uzᵉ 'cut'separate "devide"
 
+𒀝𒆠𒋢 ak-ki-su caesur ≈ scissor
+
 [[𓍬]] ⇔ 󴙭 ⇔ 𓋴 𓍿 𓍬 *(s)ker 󴙫 “to cut” 󴙬  
 
 [[weave]]  𓋴 𓐍 𓏏 𓌦 | weave | сучи́ть sučítʹ < сотка́ть sotkátʹ 𓋴 𓍿 𓍬 сотка́ть sotkát  

@@ -63,6 +63,7 @@ Z zu⇨C
 𜏥 𜎂 zana žaná жана́ зан [[gyne]] ⇔ жаңа "new" жана "and"  
 𓊃 𓏏 𓁐 zant ξανθός xanthos: blond 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥  
 
+𒆠𒈠𒊓𒀀𒋢𒑑 ki-ma sa-aˡsu va like him ALSO
 
 ⲕⲉ ↔ ⲕⲁⲓ         and  
 ⲕⲉⲧⲓ ↔ ⲕⲁⲓⲧⲟⲓ    and indeed  
@@ -94,3 +95,4 @@ Z zu⇨C
 𓂋 𓏠 𓇱||as well as, including|ar men  
 
 𓎛𓂝 hidaka@Elamite  < 𓎛𓈖𓂝 > 𓎛𓂝 hidaka with.que  
+

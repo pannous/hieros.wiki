@@ -11,6 +11,9 @@
 𔐰 kid ⋍ qātu ⋍ 𓂧 ча́до čádo <> chick keiki چک cukk çağa qeç@Zazaki শিশু śiśu 𓌢 𒋀 šeš 
 𔐱 lad ⋍ yaldá ⋍ 𓂝 yad  
 
+# small
+𒌉 #zihruti ≈ chird ≈ Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𒌉 ṣeḫrum vs [[great]]
+
 # [[kin]]
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | 𓐍 𓈖 𓌰 KINᵈ…  𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]]  
 

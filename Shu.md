@@ -3,3 +3,4 @@
 [[𒋗]] ŠU su (she,his) 手 shǒu hand 𐘈 SE 𐀮 se  
 [[𒋙]] ŠU2 𓋴 su zu ihm 𓆑  
 
+far

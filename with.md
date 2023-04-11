@@ -26,3 +26,7 @@ vīsus vision wissen
  ⲉ-	 mix with
  ⲛⲉⲙ- 	 mix with
  ϧⲉⲛ-	 mix with (agent)
+
+𒀉
+
+𒀉𒃩 ʷid-dan with? "belonging"

@@ -13,8 +13,12 @@
 𒁮 dame vs damn
 𒊩𒅆𒌨𒌓 limᵇutu “bad” evil
 𒊩𒅆𒎕 #damqati damn good
+𒅆𒎕 #damiq™   damn good 
+𒌈𒆠 	dum-ki good (noun), goodness
+𒌈𒄣 	dum-qu good (thing), goodness
 𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)
 •𒅆𒎕 ŠI.PIR super good
+
 
 𓉔 Haus & Hof εὖ ἐΰς eǘs *ehu- *h₁su sau-gut 家  
 𒇻 UDU / UTU < ʰaita@Latvian < hidu 𒄭𒁺	hi-du@Elam < •ǧudu 𒇇 𒄞 GUD [[goat]] [[cattle]] kaṭh "sheep"  

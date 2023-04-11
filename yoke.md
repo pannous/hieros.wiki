@@ -2,7 +2,12 @@
 
 𓎆 ≈ Ո (Hathor yoke)
 
-𒂈 #nīru #nīri "yoke" ≈ 𒂇 𒂆 
+𒄿𒌑𒃷 • (y-ú-kan) yoke
+
+[[missing]]
+_  𒌋𒐀·𒋰𒈫 ≈ 𒌋𒐺𒈫 𒌋𒐺𒁹𒁹 #niri yoke
+
+𒂈 #nīru #nīri niri "yoke" ≈ 𒂇 𒂆 
 𒉌𒊒  ni-ru  nīru nîr@Kurd نِير nīr נִירָא nīrā 𐎓𐎍 AINᶥRA  nira@Swahili “yoke” ein-Rad  
 𒉌𒄿𒊒 ni-i-ru 𒆟  •ñir 𒆟  gir₁₁ | yoke | ярмо́ jarmó ꙗрьмъ jarĭmŭ ⇔ 𒂡 ḫir PIE *h₂er- “to join”
 𒉌𒄿𒊑 ni-i-ri niri “yoke” 𓅘 𓎛 𓃀 𓏴 𓂡 vs zugón "yoke"	↔ Zügel  vs *yugóm "yoke" Joch 

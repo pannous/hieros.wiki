@@ -85,3 +85,7 @@ One of the biggest [[inventions]] of urbanization!
 𓋴 𓐪 𓂧 𓈒 𓀀 	sailor, traveller 	
 𓋴 𓐪 𓂧 𓊛 	(causative intrans.) sail, travel (of persons) 	squadron squander <> safari™ ?
 𓋴 𓐪 𓂧 𓂻 	(causative intrans.) sail, voyage (of boat) 	שיט shait' <> שייט shiyét שַׁיָּט shayat 
+
+ĝisal  	𒄞𒄑 	≈ 𒁉𒄑 BI.GIŠ 
+ĝisal  	𒄞𒄑  "rudder" 𒄀𒊓𒀠 gi-sa-al 𒄀𒊭𒀠𒈝 gi-ša-al-lum 𒈬𒊭𒈝  mu-ša-lum <> sail
+

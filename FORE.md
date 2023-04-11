@@ -84,7 +84,9 @@ F23 𓄗   leg hax foreleg of ox
 𒈠𒄯 ma-har marchée "before, front" mua 面儿 miàr 面 miàn أَمَام ʔamām 前 まえ mae 前側 まえがわ, maegawa
 
 𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners | semites?  
-𓈙 𓈉 | foreigners | xeno ⋍ san  
+𓈙 𓈉 | foreigners | xeno ⋍ san  <> [[saxon]]
+
+𒍠 ZAG ceght cept 𓁷 “forehead, front”
 
 
 𓇋 𓐍 𓏛 | then, therefore, what ? | echt? ← •ƒcra 𓇋'car  

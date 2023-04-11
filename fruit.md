@@ -89,3 +89,7 @@ With cluster simplication in Hurrian (*β < *bhr-)
 𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine |  
 
 𒄒 kib ⇔ 𐀏𐀡 ka-po καρπός karpós ὀπώρα opṓra (FRUIT) •corpora ⇔ [[𓆣]]  
+
+
+𒄑𒃾𒅗 ĝeš ĝeshtin zug2 "a grape" #pillu ≈ fruit
+

@@ -19,7 +19,7 @@ S | sign | meaning
 --|------|---------  
 SA	|	[[𒊓]] | sinews ⇔ Seile?  4/8?  
 SA2	|	[[𒁲]] | Sa:Stadt  
-SA6	|	[[𒊷]]  
+SA6	|	[[𒊷]] |   
 SA11	|	[[𒋜]] | sa:she,her  
 SA12	|	[[𒊕]] | 首 shǒu shoulder/Schopf  
 SAG	|	[[𒊕]] | sag > talk 𒅗 DUG  

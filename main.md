@@ -2,7 +2,7 @@
 
 [[𓏠]] main remain 𓏠 𓈖 𓏛  per**man**ent permanência permanent  
 
-𒈨𒉡𒌋 me-nu-u remain, keep
+𒈪𒉡𒌋 me-nu-u remain, keep
 
 𓏠 𓈖 𓏛||remain|'main  gemein?  
 𓏠 𓈖 𓏛||be firm, established, enduring (of king)|ment,mend:fix  
@@ -15,6 +15,8 @@
 𓏠 𓈖 𓄤 𓆑 𓂋 𓉴 𓊖||(locality) Memphis|Ammun Pharaos  
 𓏠 𓈖 𓄤 𓆑 𓂋 𓉴 𓊖||(locality) Memphis|Main Port  
 𓏠 𓈖 𓄤 𓆑 𓂋 𓉴 𓊖||(locality) Memphis|Memn-fairs (white walls) < Gemäuern-bairo  
+
+
 
 [[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ 	 m. arrest, restrain  
 

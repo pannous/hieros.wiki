@@ -2,6 +2,15 @@ see [con](CON) [and](and) [add](add) creation genesis root and [PIE](PIE) for ge
 
 𒍢 ZE zoon ≈ [[gene]]  
 
+𒅖𒆪𒉡 is-ku-nu sa'gene "make"
+𒅖𒆪𒉡 is-ku-nu •skuvn schaffen 𓆣 
+
+
+𒀾𒆲   as2-kun  accomplish
+𒀊𒆪𒉡 is-ku-nu accomplish
+
+
+
 51	干	3	gan	gān	guard:shield,dry,ganges(bank),root,stem,main  
 352	根	gen1	GENE!	radical (chem.)/root/basis  
 670	源	yuan2	Y1 GENE	root/source/origin  

@@ -7,6 +7,8 @@
 
 𒆪𒉿 -ku-wa- -que Luwian [particle](https://harjournal.com/wp-content/uploads/harassets/hara202001-00003.pdf)
 
+QUA ≈ ŠA  𒐼 𒎗 𒄭 [[4]]
+
 # Adjectives
 
 Adjectives via suffix **-que** -𒋡 -qa -𒂵 -GA 𒆗𒂵 [[kraft]]ig  

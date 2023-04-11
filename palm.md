@@ -20,3 +20,10 @@
 ϩⲛⲁⲩ 	 	m. flowering branch of palm
 
 𓂩 𓊏 𓊪 𓇹 <>  ⲙⲁϣⲉⲣⲧ  cable of palm fibre
+
+𒄑𒊷 zu2 #nimbar mu-nim-mar "date palm" <> 
+𒄑𒊷 ŠA₆	ĝešnimbar gešnimbar >
+𒄑𒊷 gišimmaru gešimmar gšimmar خرما xormâ χουρμαδιά chourmadiá کھٔزٕر کُل khạzụr ਖਜੂਰ khajūr hurma xoma curmal
+𒄑𒊷 gišimmaru gešimmar [[ge]] šimmar < ተምር tämər תַּמְרָא tamrā תמר tāmār ܬܡܪܬܐ tmarṯā …
+𒄑𒊷 фи́никова fínikova φοῖνῐξ phoînix [[phoenix]] φοῖνῐξ bu.nix 𐀛 ni 𐘝 NI νικύλεον نَخْلَة naḵla 
+

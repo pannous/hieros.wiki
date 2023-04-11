@@ -1,9 +1,12 @@
-[𓂻](𓂻)  
 [[𓃱]]  
+[𓂻](𓂻)  
+[[𓈝]]  𓈙 𓂻 sh.ir ≈ [[gir]]
+[[𒆭]] kur₉, ku₄ /kur/ 𓂻 GIR courir "enter" <>
+
 
 𒄈 ≈≟≈ 𒄊 GIR3, | ĝiri3 (giri3) [10822x] = foot; path; via, by means of, under the authority 𓌨 𓂋  
 
-𓂻 𓏮 𒄊 𒅀 GÌR.II "feet"  
+𓂻 𓏮 𒄊 𒅀 GÌR.II "feet" 👢 foot-gear 
 
 𒄀𒊒 	ge-ru [[guerre]] 	attack, to be hostile to  
 𒃼 𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  
@@ -12,11 +15,11 @@ vs [gur](gur) [𓅨](𓅨)
 
 [[KUR]]  
 
-GIR 𒄫  
-GIR2    𒄈  
-GIR3    𒄊  
+GIR 		𒄫  Gräte
+GIR2    𒄈  Ger
+GIR3    𒄊  gir 𓂻
 GIR4    𒌋𒀜  
-GIR5    𒁽  
+GIR5    𒁽  gir 𓂻
 GIR6    𒁼  
 GIR10   𒉈  
 GIR15   𒂠  

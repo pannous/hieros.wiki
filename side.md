@@ -5,6 +5,9 @@
 
 𓊨 ≈ 𒋃 in 𒋃𒁺 šid-du "side"
 
+𒋃 ŠID side  𒍠 ZAᵈ side ZAG
+𒋃 #rit ≈ [[right]] 𒍠 side 𒋃 ŠID 
+
 𒁕 idû < šidu 𒋃𒁺 šid-du **side** , edge  
 𒀉 IT idû ≈ 𒁕 DA idû 𒀉𒅀 ˢÁ.IIᵈ [[side]]
 
@@ -49,3 +52,6 @@ Four 2+2 [[side]]s [[𒂡]] festivals or aspects of [[Venus]] [[Ishtar]] [[𒀭]
 𒋗𒈨𒇻 | the left (hand, side) | 	šu-me-lu شُمال šumāl 𒆏 ϣⲙⲟⲩⲗ šmoul 𐎌𐎎𐎀𐎍 šmảl סְמָלָא‎ səmālā ܣܡܠܐ  
 
 𒋛𒀉𒊒 si-id-ru side, line (of battle…)
+
+𒑙 𒋃 bi-rit
+𒑙𒋃 bi-ŠID beside !

@@ -10,16 +10,21 @@
 𒀀𒇷𒋻 ʷa-li-kut walked [[march]]  
 𒅋𒇷𒅗 il-li-ka ʷillika "went"  
 𒅋𒌨𒄠𒈠 il-lik-am-ma wailkame walk/come/came
-𒀠𒋡𒀀 ʷal-qa-a walked "took"  
+𒀠𒋡𒀀 ʷal-qa-a walked "took, brought"  
 𒀠𒋡𒀀 ʰal-qa-a hulk, leach "take"  
 𒈠𒋃 ma-lak [[walk]] vs  
 𒈠𒋃 ma•rak [[march]]  
+
+𒅈𒁲 ᵐar-dj [[march]]
+𒅈𒁲 ʷar-di warten > wade
+
 
 𓂾 leg vs regal  
 
 𒁺 RE₆ regen regeln [[𓂾]] rekeln  > 𒁺𒁺 laḫ₅ 𒁻 laḫ₄ walk הָלַךְ halákh  
 
 𒍖 walk 	pari-; uzzu-; uz-zu-un; uz-zu-un-ta	𓃀 partir, 𓃀 fuss, visa, passant	 𒍖𒍪𒌦; 𒍖𒍪𒌦𒋫 ziehen  
+
 
 
 # 𐤏𐤋𐤉 ʿly

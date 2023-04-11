@@ -1,3 +1,6 @@
+𒌉 #zihruti ≈ chird ≈ Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru
+𒌉 cul.de ≈ child
+
 𒍼 ⁿgi/tur nieder  
 
 𓈖 𓆓 𓋴 𓅪 niedjes nichtig [𓂜](𓂜) niedlich niedrig nidari #NDM nizar@P nikkā nicu 𓈖𓐍𓅪 (small) mikra! নিগনি (nigoni): [[mouse]]  

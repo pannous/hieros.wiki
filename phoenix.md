@@ -1,4 +1,4 @@
-# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)  
+# 𓃀 𓈖 [[𓅡]] [[𓅷]] [[𓅣]] [PHOENIX](https://en.wiktionary.org/wiki/%CF%86%CE%BF%E1%BF%96%CE%BD%CE%B9%CE%BE)
 
 Wanderwort, strongly related to the far-spread [[Venus]] religion and later (non-exhaustive!) Phoenician ethnie.  
 A word similar to Phoenician is needed used in a similar way as Bhuddhist, Christian and Muslim:  
@@ -31,7 +31,7 @@ Pinikian / Piniker := Follower of the Phoenike (Pinikism?) religion:
 
 
 𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | ⲃⲉⲗϩⲱⲗ belhōl بلحة balaḥa ⇔ [[ball]]  
-𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | φοῖνιξ phoînix 𐀡𐀛𐀐 po-ni-ke 𐀡𐀛𐀑𐀠 po-ni-ki-pi (𐀠:[[fruit]]?)  
+𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | φοῖνιξ phoînix 𐀡𐀛𐀐 po-ni-ke 𐀡𐀛𐀑𐀠 po-ni-ki-pi (𐀠:[[fruit]]?) 
 𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine | palmula@Latin  
 
 φοῖνῐξ • (phoînix) m (genitive φοίνῑκος); third declension  
@@ -40,6 +40,8 @@ Pinikian / Piniker := Follower of the Phoenike (Pinikism?) religion:
     3. date (the fruit of the date palm)  
     4. phoenix, the mythical bird derived from Egyptian mythology  
     5. (music) A guitar-like instrument invented by the Phoenicians  
+
+ ფინიკის პალმა piniḳis ṗalma фи́никова fínikova φοῖνῐξ bu.nix 𐀛 ni 𐘝 NI νικύλεον نَخْلَة naḵla 𒄑[[𒊷]]
 
 Interestingly almost all forms are already present in Linear-B  
 𐀡-𐀛-𐀑-𐀊 po-ni-ki-ja phoenix  

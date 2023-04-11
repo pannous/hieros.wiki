@@ -4,6 +4,11 @@ TIMES: '𓊗' * × 1.stern 2.ter 3.rd 4th 5t
 
 𓊗 [[𒌓]] [[𓇽]] ⇔ [[dura]][[tion]]  
 
+𒀭𒌓 AN.UTU / AN.TUM 
+
+𒀀𒉡 a.nu anno "time" 
+𒀀𒉡 mû.nu moon "time" 𒈬𒀭𒈾
+
 time < tempora < zämpora [[𓊃]][[𓊪]][[𓊗]] > [[sambet]] zämän ዘመን semaine septimānus [[7]] [[month]]  
 
 [[𒌓]] tam time in 𒀸𒌓𒈬 	aš-tam-mu tavern  

@@ -1,4 +1,5 @@
-𒉆  nam nämliche(s) : this ⇔ [[name]] nomen  
+𒉆 ≈ 𒉅𒊺 ≈ 𒄷𒀹𒑋
+𒉆 nam nämliche(s) : this ⇔ [[name]] nomen any [[number]]
 𒉆 nam ≈ 𓈖  in  𒉆𒊑𒊑 nam.ri.ri 𓈖 𓂋 𓅱 𓅐 𓀝 :
 𒉆 •der •ter in  𒉆𒊑𒊑 terror ذُعْر ḏuʿr tmerr 
 𒉆 •ha ה in 			𒉆𒊑𒊑 horror هَوْل hawl

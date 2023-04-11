@@ -2,7 +2,7 @@
 
 SA	𒊓 ≈ 𒅕
 SA2	𒁲  
-ŠA  𒐼 𒎗 𒄭 ŠAR₂ ˢḫe 
+ŠA  𒐼 𒎗 𒄭 ŠAR₂ ˢḫe qua que
 sad 𒆳 sadle mountain
 SA6	𒊷  
 SA10 𒉚 ≈ 𒋰𒌋𒎗·𒋰 ≈ 𒋰𒌋𒋰·𒎗
