@@ -66,3 +66,10 @@ tangār 𒁮𒃼 tamkārum 𒌓𒅗𒊒 	tam-ka-ru | merchant | تاجر tāgir
 𓇓 𓏏 𓈖 sultan < šartan < [[shar]][[don]] < [[zar]][[don]] ⇔ 𐌸𐌹𐌿𐌳𐌰𐌽 þiudan  
 
 𓏎 𓈖 მოიტანს mɔitˀɑns 𐌼𐌰𐌹𐌸𐌼𐍃 mizdan @ Goth (Mitgift) mit.don ⇔ [[mission]]  
+
+
+
+du10 	𒄭
+du14 	𒈌  𒇽 •don ≈ 𒆕𒉈 DU3:
+du17 	𒉈
+dim3 	𒈗  	don

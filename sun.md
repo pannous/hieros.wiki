@@ -23,6 +23,8 @@
 𒄢	SUN2 sún  
 𒁔	SUN5  
 𒆗	SUN7  
+𒀀𒀭 ŠEĜ3	 /seng/ (ver)sängen
+𒀀𒀭 ŠEĜ3 še7 šèg? šemₓ ≈ Šamaš  
 
 # Sun [[season]]
 𒈬 šattum sannat ሰነት sänät 𐎌𐎐𐎚 šnt [šanatu](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C5%A1anat-)  

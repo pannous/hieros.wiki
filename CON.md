@@ -2,6 +2,8 @@
 
 [[kin]]
 
+𒂠 ḪUĜ	 /hung/ ≈ con @ Hindi
+
 ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind
 ϫⲓⲛⲥⲱⲛϩ 	 m. binding
 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison

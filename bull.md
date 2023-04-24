@@ -19,7 +19,7 @@ see [[alpha]] [[cow]] [[taur]]
 
 𒋫 ≈ 𒀠 in 𒀠𒁍 al-pu 	bull, ox [[𓃓]]   ( 𒀠 al ☑ )  
 
-𒀠 bull ≈ bal₃ bal₄ 
+𒀠 bull ≈ 𒀡 bal₃ 𒀦 bal₄ buddel :
 𒀠 bull <> 𒁀𒀠 ba-al Beil "dig" ≈ 𒁄 bal 𒉿𒂖 pe-el pull "unload" (a boat)
 
 

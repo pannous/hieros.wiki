@@ -1,4 +1,4 @@
-[[𓌗]] rig = [[bind]]  
+[[𓌗]] rig = [[bind]]
 [[𒋆]] RIK RIQ "rig"
 
 => [[ride]] ⇔ Reck reçeᵇ ⇔ ridge rigga rig (“to rig a horse”) rüsten@Ross hoss horse  ⇔ [[right]]  

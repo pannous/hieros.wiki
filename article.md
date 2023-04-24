@@ -4,6 +4,10 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 𒑰 dis/daš dies/das word divider
 
+𒀀 dur5; duru5 duru₅ dur₅ der δε (el) (de), δεν (el) (den) [[article]]
+
+𒀀 a
+
 𓇑 UNA UNO #na [[1]]
 𓇑 [[nam]] 𒉆 nämlicher 那 𒉌 ni [[𒉈]] ne Nekheb 𓇑 𓃀 𓏌 𓊖  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  

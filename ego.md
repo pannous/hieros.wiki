@@ -57,3 +57,15 @@ https://en.wiktionary.org/wiki/Appendix:Hungarian_possessive_suffixes
 
 # wo we wir   connected to ich ego via
 𜏼𜑐𜑞𜏳 suhter "cabinet" save<ша́фа šáfa< שאַפֿע shafe שאַפֿקע shafke<szafa
+
+
+Animate noun pronoun-suffixes in [[Elamite]]  
+
+-k ik ego I ⇔ 𓏌𓎡𓍢  
+-t tu you   ⇔ 𓏏𓍢  
+-r er ⇔ 𓆑  
+
+König "I, king"  
+Könit "You, king" 
+Köner "He, king"  
+

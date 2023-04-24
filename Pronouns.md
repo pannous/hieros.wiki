@@ -180,10 +180,11 @@ Animate noun pronoun-suffixes in [[Elamite]]
 -r er ⇔ 𓆑  
 
 König "I, king"  
-Könit "You, king"  
+Könit "You, king" 
 Köner "He, king"  
 
 𒈾 ku-ú-a 𒄩 ḪA [[qua]] [[que]] the precative particle 𒀀𒀀 aᶢᵘa 𒅗𒅗 𒋛𒂵 KA.KA si-ga
 
 𓇓 𓅱 / 𓇓 𓏲 [[su]] [[se]] [[sein]] 𒋳𒑑 suv-va "him"
 
+𒈬 ŊU/ĜU G̃U₁₀ ngô 我 I ≈ nous  “i14” “ia5”  my mine (1.st person [[pronouns]]) ⇔ ÑU ≈ nous 𓈖 𓏥  
