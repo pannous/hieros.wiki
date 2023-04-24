@@ -77,3 +77,5 @@ Classical Mongolian ᠲᠤᠭ (tug), ultimately from Old Chinese 纛 (OC *duːɡ
 𓈘 | weaver | نَسَّاج nassāj 𓈖
 
 𓌻 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐 | weavers | תָּפַר tafár reverse 𓀀 𓏏 𓇋 𓇋 𓂋  vs Töpfer
+
+тено́ in веретено́ > 𒁄 balak פלך פֶּלֶך pélekh Akk. pilaqqu "spindle" 

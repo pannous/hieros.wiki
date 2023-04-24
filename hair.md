@@ -24,6 +24,11 @@
 𒍨𒉡 	ziq-nu жакӏьа žaḳ’a •zakna жакӀэ žāč̣̍ăᵒⁿ ++++  (⇔ мегеж megež reverse)
 𒍨𒉡 	ziqnu "beard"
 
+
+balla 	𒃻 𒊕𒂵𒂅 𒂡𒂷 	 "wig" šar sag.ga.TUN šir₃.ga2 #zikari upur sinništi; upur zikari
+balla2 	𒃻𒊕𒂵𒂅𒂡𒊩 	 	"wig" šar sag.ga.TUN šir₃.ga2 #zikari upur sinništi; upur zikari
+
+
 # mat Matte 𓃶 𒈧
 Latvian: mats մազ maz
 

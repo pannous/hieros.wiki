@@ -98,3 +98,7 @@ Korb корпа korpa korg
 
 LU5 	𒈜 LUB lupo welpe wolf
 LU₅ 	𒈜 LIK λύκος lúkos  
+
+
+𒀠 ᵇAL ≈ 𒀡 bal₃ 𒀦 bal₄ Beil [[Keil]] [[peculiar]]
+𒀠 ᵍAL < CAL [[Keil]]  𒀠𒇻 ᶜal-lu kájlo “hoe”  

@@ -7,6 +7,11 @@ Q2  [[𓊩]]   stool   Stuhl   portable seat       stl stul
 𓊵 𓏏 𓊪 | altar | та́р : алта́р altár •al Tarp? tabru ⇔ table  
 
 
+
+𒍎 banšur  bench! 
+𒍂 banšurₓ bench bʰeg.igi "table"
+𒍎 𒌷𒍏 bar.urud board ≈ bord ≈ 𓉐 "bench" @ Irish ☑
+
 𒄑 𒍎 𒉌 BANŠUR 𐌱𐌹𐌿𐌸𐍃 bench, table ⇔ bordh bed ≠ porch  
 𒄑 𒍎 𒉌 µBANŠUR mēnsa® table mesa 𒈩 ⲥⲟⲕⲙⲁϫⲓ (maxi table)  
 𒄑 𒍎 𒉌 ˢuru.ni > sełanᶥ սեղան < сӗтел [[stell]]en table  

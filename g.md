@@ -4,7 +4,7 @@
 
 @g [[gunu]] @s [[šešig]]  
 
-𒂷 gá 𒂷 ≠ 𒄑 ≠ [[𒇬]] LAGAR  
+𒂷 ga2 gá 𒂷 ≠ 𒄑 ≠ [[𒇬]] LAGAR  
 𒍑 gá 𒂷 geš 𒍑 g.uš Gatte/Gott  
 𒄀 gi=ge=GIⁿ 𒄀 cane  
 𒆤 gí=gé=KID 𒆤 ghost 𒄇 gidim 𒆤 lil  
