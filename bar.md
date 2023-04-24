@@ -2,6 +2,8 @@
 [[𒁁]] bad, badr /bař/  
 [[𒑙]] 𒆯   
 
+[[bara]]
+
 [[bear]] √baryo weight < •barght ⇔ embark [[port]] *weǵʰ- “to move; pull; draw; drive”  
 
 βαρύς barús “heavy” => s'bar schwer *swer- “heavy, grave, serious”  ⇔ super ?  
