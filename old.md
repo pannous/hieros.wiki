@@ -19,6 +19,8 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 [[𒁍]] púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
 [[𒁁]] bad badr /bař/ pareo paleo "old"  
 
+𒁀𒁀𒀀 ba.ba.ya10 bejahrt paršumu "old (man)" baba.yearo <> 𒅀 ya yo 𒄿 yi I
+
 𒌓𒋗𒈬     par-šu-muⁿ person > पुराण purāṇa paleos'man
 𒌓𒋗𒈬     old (man)
 

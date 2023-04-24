@@ -3,6 +3,8 @@
 𒉢 𒁓 buru4 	  	bird of prey ( 𒁓 BUR )
 𒉢𒅕 buru15 	 	bird of prey
 
+[[missing]] __ bibra ≈ 𒋙𒋗 ≈ 𒋙𒆦·𒐀 piper bird
+
 𓄿 𓊪 𓂧 [𓅬](𓅬) Apit > a bird [avis](avis) ዖፍ ʿof עוף \ עוֹף [𓄿](𓄿)[𓅮](𓅮) fowl  
 
 𓅭 𓏏 part duck, bird piteri ɸatar [[π]]ṭīr 𓅂 πετεινόν 

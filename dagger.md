@@ -2,7 +2,7 @@
 
 𒆕 DÙ •Dolch [[dagger]]
 
-𒄈 GER™ GIR2 GÍR knife dagger razor sword,𒊊
+𒄈 GER™ GIR2 GÍR knife dagger 𒄉 tab2 razor sword,𒊊
 
 𔕠 zíʳ δir sir (man) ⇔ 𔕟 [[ger]] da²[[ger]] [[dagger]]  
 

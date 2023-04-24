@@ -61,3 +61,5 @@
 𓊌 la'ES λᾶας lâas “S” laos < λίθος líthos litho le'tho  
 
 [[𓊌]] λᾶας l'nas NAᵒˢ  
+
+𒆠𒆗 bad4 [[Beith]] apītu petra "hard ground"

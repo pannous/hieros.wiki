@@ -1,4 +1,6 @@
-# battle  
+# battle
+
+𒅆𒅆 bad5 		beat, defeat @ battle #dabdû
 
 [[beat]] with [[bat]]  
 

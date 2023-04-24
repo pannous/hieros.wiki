@@ -4,6 +4,9 @@ IE *part- 'to divide' > separate
 [[𒉺]] pir
 [[𒁖]] PAR 𒌓 𒆪 par-ku [[part]]ed 𒎕𒆪 ≈ 𒑊𒁹𒆪 
 [[𒁓]] bur part #pašāru #šuparruru separate "spread"
+[[𒌍]] ba3 part  "half; thirty" šalāšā
+[[𒈦]] ba7 part  "half; thirty" Akk. bāmtu; mišlu; 
+[[𒁇]] bar
 
 [[𓉐]]  
 [[𓐝]] [[𓐛]] mere mǣre (border, part)  

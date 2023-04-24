@@ -121,7 +121,7 @@ Unfortunately there were strong (linguistic) connections between child and serf 
 
 𒍑𒂵 bunga "Bengel"  Akk. lagu; lakû; लड़का laṛkā बालक bālak Balg 
 
-𒉽𒉽 buluĝ3 Balg 𓅡 𓎡 𓀀 Pfuck "foster child, novice"
+𒁑 buluĝ 𒉽𒉽 buluĝ3 𒁆 buluĝ5 balag Balg 𓅡 𓎡 𓀀 Pfuck "foster child, novice"
 
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : petite [[𐎄]] बेटा beṭā बेटी beṭī παιδί paidí παίδιον paídion בַּת bat [[born]] bambino pikin 
 

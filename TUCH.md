@@ -1,3 +1,4 @@
+𒉇 ≈ 𒌆
 [𓋳](𓋳)  
 𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
 𐂰 𐂭 𐂮 𐂯 𐂢 ≈ 𐂮𐘺 𐂮𓄜 <> pelt haut [[hide]] [[skin]] 𐂡 𐃜 𐂣 𐂻

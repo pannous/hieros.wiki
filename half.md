@@ -11,3 +11,5 @@
 ϫⲉⲥ/ϫⲟⲥ dos 2>1/2  
 
 𒄭 hi 𜎼 𜏇 hu half 𔓷 haˡ half halb > -habe -have ⵀ hb ھب ⵁ h @ Tifinagh  
+
+𒌍 ba3 part  "half; thirty" Akk. bāmtu; mišlu; šalāšā

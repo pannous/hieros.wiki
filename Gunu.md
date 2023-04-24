@@ -36,6 +36,8 @@ Not commonly counted as gunu forms:
 [[𒍠]] 𒋺 gunu ?
 𒋫 ṭa => 𒊭 ša  
 𒌗 	𒌘 	𒌙 	𒌚 
+
+
 # gunû ≈ •khumu /khm/ ?
 𓆎 ≈ 𜎦 in  
 𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]  
@@ -113,6 +115,7 @@ Sign | Root | Base | meaning
 𒂶	|	GA GUNU | [[𒂵]]| [[𒃼]] GAR carry  𒈦𒄘[[𒃼]] Tiger? 𒂵𒃲  
 𒃖	|	GA2 × IGI GUNU|[[𒂷]][[𒅆]] Gesehen?  
 𒄉	|	GIR2 GUNU|[[𒄈]]|GirSu𓊖 KIŠI17𓊖 AD5 𒌑𒄉  
+𒄄 | GI GUNU 𒄀 𒄂 	𒄃 	 
 𒄚	|	GU2 × KAK × IGI GUNU|𒄘|Gurgel…?  
 𒄝	|	GU2 GUNU|[[𒄘]]|Gurgel  
 𒄾	|	HUL/LIK GUNU | [[𒌨]]? | hull:cover  

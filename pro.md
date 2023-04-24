@@ -92,3 +92,16 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage 𒁍𒊑 buᵗri fodder 𐍆𐍉𐌳𐍂 fōdrą food pābulum <> Fahr Fuhre?
 
 𒀭 𒄑𒈦 BAR-MAŠ 𒀭𒄑 Prometheus "Fire" 𒈦 火
+
+
+𒁈 = 𒆸 𒉽 𒆦⁴ ≈ 𒂦 𒁁 bař ≈ 𓉐 por ?
+
+𒁈 BARA2 = 𒃖 bara₁₀ Führer 𓉐 𓉻
+
+𒇙 bara6 barag parakku 𓆤 "ᵖregent"
+𒇋 bara7 barag parakku 𓆤 "ᵖregent"
+𒇣 bara8 barag parakku 𓆤 "ᵖregent"
+<>
+𒇗 bara9 = 𒁈 barag porch ≈ pouch bag Bauch 
+<>
+𒇙 bara6 bright brown? 𒇃 me.en 𒈨𒂗 "a color term"

@@ -6,6 +6,8 @@
 
 𒅆𒅆 BAD₅.BAD₅ dibat > defeat
 
+𒆠𒆗 bad4 [[Beith]] apītu petra "hard ground"
+
 see [[Bad-Linguistics]]  
 
 ب ه ت	b-ι-t	bad:  
@@ -176,3 +178,8 @@ bad ⇔ ominous abominiation
 # bad @ bed
 𒆪 ku "kacken" (vulgar) "to defecate; excrement" Akk. teşû; zû
 𒆪 bed3 (be5, bid3) "piss" (vulgar)  
+
+𒆠𒆗 bad4 [[Beith]] apītu petra "hard ground"
+
+bad5 	𒅆𒅆 	beat, defeat #dabdû
+
