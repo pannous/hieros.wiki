@@ -54,3 +54,7 @@ remind => rem + ind
 It is astonishing that Egyptians didn't write carpet with 𓃀 even though the root √ⲫⲁⲧ matches perfectly:  
 𓂓 𓏤 𓅷 𓏤 𓍘 𓇋 𓍱 𓏪 ⲕⲟⲩⲫⲁⲧ carpet [[ⲩ]] [[wanderword]]  
 
+
+𒉅 bur₅ /bir/ bird <> locust in
+𓅭 𓈖 𓈟 𓄿 | locust | саранча́ sarančá скака́лец skakálec karkalec Kakalaken! kulkusirkka  
+𓊃 𓈖 𓈟 𓅓 | locust | 𓆧

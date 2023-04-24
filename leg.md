@@ -10,7 +10,7 @@ Finnish: jalka
 Estonian: jalg leg <> walk
 
 𒋃 LAG leg legal •legen? 
-𒋃 LAK in walk 𒀀𒋃 ʷal.lak ≈ 𒀠𒌨 ʷal-lik7 𒍽 leg
+𒋃 LAK in walk 𒀀𒋃 ʷal.lak ≈ 𒀠𒌨 ʷal-lik7 𐤏𐤋𐤉 ʿly 𒍽 leg
 
 
 لنگ leng leg limb limp lug@ Kush  

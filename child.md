@@ -5,6 +5,8 @@
 𓐍 𓇋 𓇋 𓀔 
 𓄡 𓇋 𓇋 𓂋 𓀔
 
+𒍑𒂵 #šerru छोरी chorī "child, suckling"  
+
 # Kerl ≈ girl
 𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?
 𔐱 child Kind ⋍ 𓂝 Kante [[kin]] កូន koun ᱜᱳᱱ gon [[gene]] 仔女 zai2 neoi5 τέκνον téknon  
@@ -116,6 +118,10 @@ Unfortunately there were strong (linguistic) connections between child and serf 
 
 # [[Born]] > בֵּן ben
 ٻارُ ḇāru 𐌱𐌰𐍂𐌽 barn børn бер ber бала bala ٻال ḇāl Balg bocah putra 𓅭𓇳 
+
+𒍑𒂵 bunga "Bengel"  Akk. lagu; lakû; लड़का laṛkā बालक bālak Balg 
+
+𒉽𒉽 buluĝ3 Balg 𓅡 𓎡 𓀀 Pfuck "foster child, novice"
 
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : petite [[𐎄]] बेटा beṭā बेटी beṭī παιδί paidí παίδιον paídion בַּת bat [[born]] bambino pikin 
 

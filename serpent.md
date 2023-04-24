@@ -7,6 +7,9 @@
 
 𓋴 𓄜 𓃀 culiebra  > cobra™
 
+𒈲 muš ≈ 𒈦 MAŠ mas more مار mâr "serpent"
+𒈦 MAŠ ≈ 𒈲 muš in 𒈦𒆕𒎌 "serpent" ≈ حَنَش ḥanaš <> змия zmija
+
 # 𓋴 𓄜
 𒋛𒊒 	si-ru serpent #šerah 
 ṣēru “snake” [[𒈲]][[𒈶]] ⇔ θήρ [[𓄛]]  
@@ -48,6 +51,7 @@ bunt ⇔ panta 𓎟 poly particoloured?
 
 at least they got the Š right:  
 UŠUM	| [[𒍘]] | Schlange, a [[serpent]]  
+
 
 SÍR 𒁍 syringe 𒋤 serpent [[𒈲]] [Mu](ma)š…  
 

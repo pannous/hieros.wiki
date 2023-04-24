@@ -11,6 +11,13 @@
 𓊡 𓏲 •wind < [[bent]] in 𓃀 𓏏 𓊡
 𓏃 𓈖 𓏏 𓊝 sail upstream, travel southward <> 𓋴 𓊪 𓈖 𓂝 𓊛  spinᵈ 
 
+
+𒇥 bu₄ 
+𒇧 bu₅  √pust
+𒇧 bul  "blow"
+𒇡 bul₅ [[blow]]
+𒇌 bun Böen [[wind]] 𒅎 𒇌 𒇍 𒇎
+
 # tornado
 𓊡 𓏲 #ṯꜣw 𒅎 TU tahoː@Brahui #ṯꜣw •thawa? тӧв töv@Uralic tuul Karelian: tuuli √turn? tornado  
 𓊡 𓏲 #ṯꜣw 大风 太风 tàifēng 𓊡
@@ -18,7 +25,7 @@
 
 # storm çorᵐ
 𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  
-𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God <> 𓆄 𓅱 𓇳 sun [[Salam]] 
+𓈙 𓆄 𓅱 𓀭 | Shuʳ | "Air" < "Sky" God <> 𓆄 𓅱 𓇳 sun [[Salam]] 
 𒊭𒊒 	šaru wind
 
 𒊬𒈤𒋗𒋾 	šar meḫ šuti  

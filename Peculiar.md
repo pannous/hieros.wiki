@@ -93,3 +93,8 @@ bread
 白 brái ≈ Brunn 𓈞 𓈟  原 yuán [[inn]] quán 泉 ([[peculiar]])
 
 𓋴 𓊪 𓏏 𓂏 | •Hasenscharte •šᵖarte *skardą peculiar
+
+Korb корпа korpa korg
+
+LU5 	𒈜 LUB lupo welpe wolf
+LU₅ 	𒈜 LIK λύκος lúkos  

@@ -5,7 +5,7 @@ e ⇔ Ə Schwa :
 E < [[∑]]  
 ẽ
 
-𒂊 Eⁿ Eᶥᵐ
+𒂊 Eⁿ Eᶥᵐ 𒂊 EF
 𒂍  
 
 end < Wende < •vnt < finito 

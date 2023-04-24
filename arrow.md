@@ -9,3 +9,5 @@
 [[𒆪]] TUŠ τόξε 𓌕𓄝 𓎁𓏏𓂡 ⇔ 𓌖𓌕𓂚 τόξον Tocharian  
 
 𒄑 𒋻 𒋫𒄷 𒌑𒊒 GIŠ.šil-ta-ḫu
+
+buluĝ 	𒁑 	 ≈ bulun βελόνη belónē "needle" <> βέλος (bélos, “arrow, dart”)

@@ -1,8 +1,15 @@
+𒄷 ≈
+𒉅 buru5  	bird / locust
+𒉢 𒁓 buru4 	  	bird of prey ( 𒁓 BUR )
+𒉢𒅕 buru15 	 	bird of prey
+
 𓄿 𓊪 𓂧 [𓅬](𓅬) Apit > a bird [avis](avis) ዖፍ ʿof עוף \ עוֹף [𓄿](𓄿)[𓅮](𓅮) fowl  
 
 𓅭 𓏏 part duck, bird piteri ɸatar [[π]]ṭīr 𓅂 πετεινόν 
 
 𓅭𓏏 πετεινόν **piteri** ɸatar പറവ  పిట్ట (piṭṭa®) putnys Puten Puter [bird](bird) 𓊪[Tier](Tier)  
+
+𒊺𒄷𒄷 bazbaz ba-ba-za bibad.mušen
 
 # Tier
 𓅂 tyw طير (ṭīr) ܛܝܪܐ (ṭayrâ) طَائِر (ṭāʾir) тиртя (tirtya) 鳥 とり tori  [Tier](Tier) = bird >  
@@ -17,11 +24,14 @@ tɕiau चिड़िया (ciṛiyā)  鳥類 ちょうるい, chōrui թռչ
 
 𒄷 маргъ marǧ @ Ossetian < Skythian  
 
-𒉢 𒁓 𒄀𒄷 buru4-sig17 mušen "a bird"  
+𒉢𒁓 𒄀𒄷 buru4-sig17 mušen "a bird"  
 
 [Tier](Tier) (bird) is a [Wanderword](Wanderword)  
 
 יפור \ צִפּוֹר (he) f (tsipór) tchirper פּוֹרצִ the.birdz  
+
+𒆤𒄷 GIE 𒄀𒂊 gi-e ≈ 𒄖𒌫 gu-ur2 "crow" 𒆤𒄷 buru6 [[bird]]
+
 
 Note the interchangeability of birds in these words:  
 𓃀 𓂝 𓎛 [[𓅌]] | inundation, flood | बाढ़ bāṛh  

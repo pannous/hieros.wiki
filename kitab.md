@@ -3,6 +3,9 @@ Semitic *katab- "to prick, cut, scratch, scrape", secondary: kitab CUT-AB / C'TA
 [[𒋰]] TAB double  
 [[𒁾]] TUB DUB tab tablet  
 
+[[𒆍]] kit
+[[𒆤]] KID
+
 כ־ת־ב k-t-b  ك ت ب k-t-b (strong root) forming words pertaining to writing  
 
 𓏛 𓏏 𓏤  | book | 𓏛 que 𓏏 𓏤 [[top]] kitab кьтап k̍tap  

@@ -28,12 +28,16 @@
 𓉐 𓂋 𓏏 𓇳 | the month of Peret (Winter season) | Peret Partir Wintir “Emergence”  𐀡-𐀫-𐀹-𐀵-𐀍 po-ro-wi-to-jo  
 𓈙 𓈗 𓇳 | Summer (season) | #šmw “Harvest” ShaMarRa [[summer]] schumera ☑ [[𒌓]] Shamash  
 
+followed by
+
+𓈗 amaru [FLOOD] 𒀀𒈠𒊒;𒀀𒈠𒂗;𒂊𒈠𒊒 a-ma-ru; a-ma-ru12; e-ma-ru "flood; emergency"
+
 
 maybe shifted order:  
 
 Reš Šatti  𒊕𒈬 "rise"    𓉐 𓂋 𓏏 𓇳 proto > [[π]]reshid בראשית Reš 𒊕  
 Mišil Šatti 𒁇𒈬 "middle"    𓈙 𓈗 𓇳 š.mꜣ.r ⋍ 𓈗 𓈙 𓇳 mišil  ⇔ Egypt  
-Qīt Šatti   𒌀𒈬 "quit"  𓄿 𓆷 𓐍 𓏏 𓇳  ⋍  𓐍 𓏏 𓇳  Qīt  
+Qīt Šatti   𒌀𒈬 "quit"  𓄿 𓆷 𓐍 𓏏 𓇳  ⋍  𓐍 𓏏 𓇳  Qīt settle Zeit
 
 Mišil Šatti 𒁇 𒈬 : 𒁇 bar ⋍ part 𓉐 𓂋 𓏏 𓇳  
 

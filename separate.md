@@ -11,6 +11,7 @@
 [[𓍉]] 𓊪 𓏏 𓄹 𓏥 separate specialities
 
 [[𒆪]] •ÇVR™ [[sword]] sværd < spada sputa < spatha < σπάθη spáthē *sph₂dʰh₁éh₂ <> [[separate]]
+[[𒁓]] bur [[𒁔]] bur₂ [[part]] #pašāru #šuparruru separate "spread"
 
 
 𓋴 𓃀 𓏏 𓏮 𓈙 𓈅 𓏤 | enclosure | separate(ion) se'períbolos περίβολος  

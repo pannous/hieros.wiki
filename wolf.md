@@ -6,6 +6,9 @@
 ديب  dīb Dieb ⇔ Räuber = [[fox]]  
 דאבא de’vā’ devil?  < זְאֵב  (z'év) ⇔ Schäfer?  
 
+𒈜 LUB ʷlupo  
+𒈜 LIK λύκος lúkos  
+
 וואָלף volf wuf wuff  
 úlfur Icelandic  
 vulghar = wolfer  

@@ -1,4 +1,4 @@
-[𓅱](𓅱) [[𓍢]] [[𓏲]] [[𒌋]] [[𒌑]]  
+𒌋 [𓅱](𓅱) [[𓍢]] [[𓏲]] [[𒌋]] [[𒌑]]  
 
 u did not exist as pure letter for a long time but instead developed from syllables / sounds w,v,hu,un,rn,wr,pho  
 

@@ -50,3 +50,5 @@ Complete reduction in alphabets
 βυρσοδέψης bursodépsēs Färber / Gerber!  
 
 𒈧𒀲 MÁŠ.ANŠE •Manše 𓏠 𓈖 𓃒 [[Menge]] 𓋹 ⇔ 𓄟 livestock ! #būlu 𓃶 billy ≠ [[bull]]
+
+𒁄𒁄 barullo brouhaha bruch brut "noise" 𒁄𒁄 boucan brüllen <> bull

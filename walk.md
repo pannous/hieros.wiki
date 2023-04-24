@@ -12,6 +12,7 @@
 𒅋𒌨𒄠𒈠 il-lik-am-ma wailkame walk/come/came
 𒀠𒋡𒀀 ʷal-qa-a walked "took, brought"  
 𒀠𒋡𒀀 ʰal-qa-a hulk, leach "take"  
+𒀠𒋡𒀀 ʰal-qaʳa carry
 𒈠𒋃 ma-lak [[walk]] vs  
 𒈠𒋃 ma•rak [[march]]  
 

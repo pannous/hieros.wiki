@@ -30,10 +30,12 @@ Not commonly counted as gunu forms:
 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓  
 [[𒋗]] šu ⇔ 𒁕 𒀉 𒆏 𒂆 𒆷 [[𒍠]]  
 [[𒈛]]  
+[[𒉠]] 	
 [[𒂞]] ŠEŠ4 ≈ [[𒋁]]	ŠEŠ2 [[Susa]]  
 [[𒃽]] GASHAN 𒌋 ù.gunu ⇔ 𒌋 ù ego  
-
-
+[[𒍠]] 𒋺 gunu ?
+𒋫 ṭa => 𒊭 ša  
+𒌗 	𒌘 	𒌙 	𒌚 
 # gunû ≈ •khumu /khm/ ?
 𓆎 ≈ 𜎦 in  
 𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]  

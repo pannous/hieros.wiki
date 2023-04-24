@@ -21,6 +21,7 @@ Proto-Indo-European *gʷʰer- *wer- “to burn”, Hittite  (warnuzi) Slavonic �
 𒂊𒈨𒈬 	ᵏʱe-me-mu charm
 𒂊𒈨𒈬 	to be(come) hot
 
+𒌑 𒍝𒄠𒈠𒀀 u-zaʳam-ma-a a'charm "burn"
 
 𒅎𒈬 	ᵡim-mu  PIE  ἦμαρ êmar “day” *h₂eh₃mr̥ “heat” charm  
 𒅎𒈬 	daytime, heat (of day)  

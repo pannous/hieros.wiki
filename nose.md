@@ -5,47 +5,51 @@
 𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout  
 𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque  
 
-
 𓋴 𓌢 𓈖 𓂉 | snout | 
 𓋴 𓈖 𓂉 𓀁 | smell | sense  
 𓋴 𓈖 𓂉 𓀁 | kiss | 𒈾𒊭𒄣  na-ša-qu  kiss “nose”  נישק nishék 𐎐𐎌𐎖 našaq 𓈖 𓌢 𓂉 reverse
 
+𒊭𒈾𒋢 	ša-na-su
+𒊭𒈾𒋢 	to sneer, scoff at
+
+𒌑𒈾𒀾𒃻𒄣    𒄊𒅀 𒅀
+ú-na-áš-šá-qu GÌR.II-ia  
+ú-nose qyu    𓂻 𓏮 yo
+kiss my feet 
+
+𓋴 𓌢 𓈖 𓂉 | snout | gamna® ≈	хамар khamar (excessive reading)
 
 𒅯 KA x KAK, KIR14 = nose :
 𒅗 KA KIR₄ ცხვირი čʰxviri	хамар khamar จมูก camùuk "nose" སྣ་ཁུག sna khug 	snout <> 𒅗 KAG
 𒅗 KA քիթ	kʰitʰ	кӏыт-ы́р ḳɨt-ɨ́r خشم ḵešim xēš "nose" <> 𒈾𒊭𒄣 na-ša-qu 𓈖 𓌢 𓂉  נישק nishék 𐎐𐎌𐎖 našaq 
 
-𓋴 𓌢 𓈖 𓂉 | snout | gamna® ≈	хамар khamar (excessive reading)
-
-𒊭𒈾𒋢 	ša-na-su
-𒊭𒈾𒋢 	to sneer, scoff at
-
-ii 1 𒌑𒈾𒀾𒃻𒄣    𒄊𒅀 𒅀
-ii 1 ú-na-áš-šá-qu GÌR.II-ia  
-ii 1 ú-nose qyu    𓂻 𓏮 yo
-ii 1 kiss my feet 
+𐀩-𐀀	re-aῥίς rhís / ῥῑ́ν rhī́n / Riecher “nose”   ⇔ rhinoceros PSM  𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout  
 
 𓎡 𓋴 𓅱 𓀓 | bowings | Geste <> kothau Kiss
 
 𒅯 KA x KAK, KIR14 = nose •kirhis :  
 
-𐀩-𐀀	re-aῥίς rhís / ῥῑ́ν rhī́n / Riecher “nose”   ⇔ rhinoceros PSM  
 
-𓈖 𓆑 𓏏 𓊡 𓏲 | breath, wind | נפש  𒆒 napāšum “to breathe” 𒍣 napištum “life” نَفْس nafs soul ነፍስ näfs נָשַׁם nashám 𓋹 
+# nupsi nuppel nubbel
+𒀮𒉺𒋗 	nap-pa-šu > nupsi > nose
+𒀮𒉺𒋗 	air hole, venthole of an oven  
+
+[[𓌢]] 𓈖 𓂉 smell/sense @ nose sansana @ Hausa  
+
+“schnupfen” “schnauben” preserves the p form in Germanic
 
 𒈾𒄫𒌅 	na-piš-tu nephish "breath"
 𒈾𒄫𒌅 	life, throat
+
+neiph ≈ life  [[NL]] change
+
+𓈖 𓆑 𓏏 𓊡 𓏲 | breath, wind | נפש  𒆒 napāšum “to breathe” 𒍣 napištum “life” نَفْس nafs soul ነፍስ näfs נָשַׁם nashám 𓋹 
 
 𓄤 nefes groten = breathe  
 𓄤 𒈾𒉺𒀾 na-pa-áš napāš = breathe    𒀭𒊺𒉀   d'nisaba  
 𓄤 numfashi = breathe  
 𓄤 nâšam 👃 @ [[nose]] נשם mꜣꜣ ܢܦܫ, ܢܫܡ nfaš (breathe)  
 𓂊 nâšam 👃 nšam ʾanfasa تنفس   náffasa napāšu  አንፈሰ    arr nnəfs   yí númfáashíi neefso (breathe)  
-
-[[𓌢]]𓈖𓂉 smell/sense @ nose sansana @ Hausa  
-
-𒀮𒉺𒋗 	nap-pa-šu > nupsi > nose
-𒀮𒉺𒋗 	air hole, venthole of an oven  
 
 𒀊𒁍 	appu <> oven <> offen
 𒀊𒁍 	nose  

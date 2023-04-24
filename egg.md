@@ -3,6 +3,10 @@
 [[𒉭]]  2 [[beide]] Augen  
 [[𒉭]]  2 [[beide]] nuts 𒁉𒉌𒌅 	bi-ni-tu “egg“s  
 
+𓆇 egg > eng 𓐎 INK 𓐏 ⲁⲛⲕⲉⲫⲁⲗⲟⲥ "brain" አንጎል ʾängol 
+
+𓄿 𓇋 𓋴 𓐏 aiǧ ≈ aiš "brain"
+
 [[𒅆]] IGI Aug  
 [[𒅆]] + [[𒊑]] IGI + RI Augur  
 [[𒅈]] = [[𒅆]] + [[𒊑]] IGI + IR  Äuger >  

@@ -12,6 +12,8 @@ As [[Gender]] ligature…
 [[𒉽]] pap 𒉽𒄬 pod 𓃀  
 [[𓂸]] phallus pipi  
 
+[[𐎁]] ≈ π in 𐎁𐎘𐎐 b.ṯ.n [[python]]
+
 𔖃 𔖈 pa pot 𔔣 𔔤 𓊪 𐎔 𔕹  
 
 𓄋 𓊪 𓏲 𓏏 𓏴 '[[part]]  

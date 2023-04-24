@@ -172,3 +172,7 @@ bad ⇔ ominous abominiation
 
 
 𒄃  
+
+# bad @ bed
+𒆪 ku "kacken" (vulgar) "to defecate; excrement" Akk. teşû; zû
+𒆪 bed3 (be5, bid3) "piss" (vulgar)  

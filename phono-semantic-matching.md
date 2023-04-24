@@ -134,3 +134,4 @@ The Greek forms of Egypt (Αἴγυπτος) were borrowed from Late Egyptian (A
 𓈖 𓆓 𓇛 𓅓 ⲛⲟⲩⲧⲉⲙ <> nectar νε- or νη- "not" plus κτα- or κτεν- "kill", meaning "unkillable", thus "immortal"
 𓈖 𓆓 𓇛 𓅓 ⲛⲟⲩⲧⲉⲙ <> 𓂜𓏱 •nec.muer™ "immortal"  *neḱ- (“perish, disappear”) + *-tr̥h₂ (“overcoming”) 
 
+emoji ≈ emoticon emotion? e (絵, 'picture') + moji (文字, 'character') [[mot]]

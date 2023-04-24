@@ -1,6 +1,8 @@
-# acre  
+# acre
 
 𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ [[KUR]]  
+
+𒀀𒃼𒎌 a-gar-i Äcker acres "fields"
 
 𒀀𒃼 a-gar3 | #ugāru Acker “meadow”  
 𒅊  agar4		| #ugāru Acker “meadow”  

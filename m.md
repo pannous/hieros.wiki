@@ -1,4 +1,4 @@
-𓅓
+𓅓 [[𒄷]] mušen Musen
 [[𓅓]] [[𓆲]]  
 [[𓐝]] #M imper… mǣre mere (border, part)  
 [[𓐛]] #im 𐀖 mi mǣre mere (border, part) 

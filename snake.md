@@ -29,7 +29,17 @@ duːša @ Brahui	𓆓 𓂧 𓆑 𓆙!! dužan 'sting' or Sanskrit dūṣa- 'pois
 # S'LONG
 𒁍 worm 𓅩
 𒋤 serpent SÍR 𓋴𓂋𓏮𓃱 "great" "long" 𒋓 ŠIR  
+
+# [[much]] mega long
+𒈲 MUŠ •mḥš ≈ 𐎐𐎈𐎌 nḥš נָחָשׁ nāḥāš حَنَش ḥanaš ≈ h.maš
 𒈲 MUŠ MUSH 𒈲𒆷 much more 𒈶 mar @ [[Iran]] 𒀯
+𒈲 MUŠ < могой mogoi муйки maciji @ Hausa ⇔ [ḥa](ה)naš naḥš nāg njoka 𑜂𑜥 nguu naka neke nākahi noha natter  
+𒈲 MUŠ •[[MARSH]] 𓆙  مار mâr مر mor@PERSIA 𓆙𓆑𓆓 𓆗  ⇔ [[MES]] 𓄟 tree  
+𒈲 muš ≈ 𒈦 MAŠ mas more مار mâr "serpent"
+𒈲 muš < mudlu < амаҭ amat mato maahiin змия́ zmijá змьи zmĭi 𓏱 murtlu 
+𒈲 muš <> мон mon man-og ተመን tämän 𓈖 meander
+
+𒈦 MAŠ ≈ 𒈲 muš in 𒈦𒆕𒎌 "serpent" ≈ حَنَش ḥanaš <> змия zmija
 
 𓊃 𓈖 𓆑 𓅱 𓂐 sangue (blood)  
 
@@ -52,10 +62,10 @@ duːša @ Brahui	𓆓 𓂧 𓆑 𓆙!! dužan 'sting' or Sanskrit dūṣa- 'pois
 
 𓋆 𓏏 𓊖 | (locality) Theben|Thuban polar star 2kBC ⇔ α Draconis ثُعْبَان ṯuʿbān 'snake'  
 
+# python
+𐎁𐎘𐎐 bṯn
 𓆑 v < phyt/phowm <  𐍅𐌰𐌿𐍂𐌼𐍃 wur[mus](mes) > ver  
 
-𒈲 MUŠ < могой mogoi maciji @ Hausa ⇔ [ḥa](ה)naš naḥš nāg njoka 𑜂𑜥 nguu naka neke nākahi noha natter  
-𒈲 MUŠ •[[MARSH]] 𓆙  مار mâr مر mor@PERSIA 𓆙𓆑𓆓 𓆗  ⇔ [[MES]] 𓄟 tree  
 
 𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤 | snakes|𓅓𓅱𓏪  𒈲 MUŠ 𒈳 (а)маҭ 𒈶 MUSH 𒈷 MARSH مار mâr@pers mrwe gewürm meander  
 𓇋 𓏶 𓅓 𓅱 𓏪 𓇾 𓈇 𓏤 | snakes|ウェンペサニ wempesani⇔ python ὄφις амаҭ āmāt  مار már  madu Made Mamba   ⇔zmíja  

@@ -13,6 +13,10 @@
 
 𒈙	GUG5 "Krieg, Kampf" (𒈗 King vs King)
 
+akar	¿ 	gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu
+akar  ¿   gear "util" 𒄑𒀉𒃸 ĝeš'a2-kar2
+
+
 𒉠 MURUB₄ martial 
 𒉠 #qablu qabli  ( 𒉠 , 𒃮 𒇷 )  ; qablu  ( 𒃮 𒇻 ) qabalšu  ( 𒋡 𒁄 𒋙 ) Kabale > quarrel > guerre 
 

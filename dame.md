@@ -5,6 +5,9 @@
 𒊩𒅆𒎕 #damqati damn good  dame.igi.utu
 𒊩𒅆𒌨𒌓 limᵇutu “bad” damn evil
 
+𒂼   d'ama dame <> Mama 
+𒂼𒈹 ᴰama-ᴰinana "goddess" [[𒁮]] Dame Diana 𓋹𓈖𓐍  
+
 
 dame 𐘦 DE 𐙁 MA 𐀔 ma  
 mother 𐙁 MA 𐘦 DE®  

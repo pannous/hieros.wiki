@@ -41,3 +41,8 @@
 walwa- (a lion) [IE *lew- 'lion']  
 
 狸 lí
+
+𒊊 lābu 𒆷𒁍 la-bu Löweⁿ lion  vs
+LU5 	𒈜 LUB lupo welpe wolf
+LU₅ 	𒈜 LIK λύκος lúkos  
+

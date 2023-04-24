@@ -12,8 +12,11 @@ mot < mond "say, tell!" ⇔ ment 𓄣 mind
 
 𓅓 𓆓 𓂧 motto <> mi[[dice]] “as one says”
 
-
-𒌝𒈠 pheme  
+	
+𒌝𒈠 ᵠumma pheme  
 𒌝𒈠 woman ⇔ gymna  
 𒌝𒈠 umma Amme : mother  
-𒌝𒈠 [[mot]]  
+𒌝𒈠 umma™ mot
+
+𓌃 moji 文字 'character' in emoji  (絵+文字 'picture' + % ) 
+

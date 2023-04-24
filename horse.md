@@ -11,3 +11,5 @@
 [[𒍽]] ḪUŠ ⋍ Ross ≈ [[rosa]] [[red]] in Rosengold
 
 [[𓃗]]  घोड़ा ghoṛā Gaul khuras धेड़ा horse  
+
+𒄊𒀯 suhub2 Hufe hoof @ [[horse]]

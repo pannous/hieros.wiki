@@ -15,6 +15,8 @@
 [[𒉠]] 𒌓𒁴 MURUB₄ tam-tim "middle of the sea"  
 [[𒈨]]  
 
+𓈗 amaru [FLOOD] 𒀀𒈠𒊒;𒀀𒈠𒂗;𒂊𒈠𒊒 a-ma-ru; a-ma-ru12; e-ma-ru "flood; emergency"
+
 𓈗 MAR wanderword  
 𒈨𒊏𒉡 me-ra-nu "bitter" @ marine մռու mṙuⁿ መራራ märara  مُرّ murr mürr amargu amur amuor marcus mõru  
 𒈨𒊏𒉡 me-ra-nu amarᵒⁿ amārus@Latin מַר mar מרה mará מָרִיר marír מרירה amargo მწარე mc̣are ! ຂົມ khom? mapait?  
@@ -58,3 +60,11 @@ nie überquerte das Meer
 𓎗 𓃀 𓈄 𓈇 𓏤 | river bank |  
 
 𓊃 𓊪 𓏏 𓂏 𓈅 𓏤 | bank (of waterway), shore, gunwale ?, edge (of horizon) | Spitze  
+
+𒈥𒆠𒋾 mar-ki-ti market "refuge" مَرْفَأ marfaʔ "haven" <> مرسی mersa marsa "harbour"
+𒈥𒆠𒋾 mar-ki-ti малко пристанище malko pristanište "haven, harbour"
+𒈥𒆠𒋾 mar-ki-ti ≈ מִקְלָט miklát "refuge, shelter, asylum" מקלט
+𒈥𒆠𒋾 mar-𒆠-ti مَلَاذ malāḏ @ Malta مَلْجَأ maljaʔ <> مَوْئِل mawʔil  
+𒈥𒆠𒋾 mar-𒆠-ti •marbeith mabet "sanctuary" @ Turk <> مَرْفَأ marfaʔ
+𒈥𒆠𒋾 mar-ki-ti mar-ti-ki menedék menhely 망명 亡命) mangmyeong <> 門 门 ⻔
+

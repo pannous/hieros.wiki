@@ -12,6 +12,8 @@
 
 𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish ) > ዓሣ ʿaśa fish @ wasser  
 
+[[𒋄]] ≈ 𒋃 ≈ 𒂷 bisaĝ "basket" ᵇfiscus <> fish 𒂷𒄩 bisaĝ 
+
 𐁆	PU2 phish ⋍ Ψ ψ psi 𐁕 Poseidon  
 
 𓃀 𓋴 𓆝 | bury  | 𓃀 𓋴 𓆝 bestatten (√stout 𓋴 𓆝) •bʰergʰ [[𓋴]]⋍Γ 𓃀 𓋴 𓆝 obsequies  

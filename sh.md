@@ -1,3 +1,4 @@
+𒊺
 [[𓆄]] ß s sh ʃ ᶴ  
 [[𓈙]] SCH SH TS SP ⇔  
 [[𓊌]] таш spat stone ≈ 𒊕 SAĜ

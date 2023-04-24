@@ -1,6 +1,7 @@
 [[𒉣]] [[𒉪]] [[𒉩]]  
 [[𓈖]] 𐦊𓌳  
 [[𓆛]]  
+[[𒊩]]
 
 # [[MUN]]  feMinine
 [[𒊩]] feminine, woman, Minne  
