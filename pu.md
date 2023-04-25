@@ -1,6 +1,6 @@
-𒁍 pú  
-
 𓊪 𒆸 𒇥  
+
+𒁍 pú  
 
 # 𒂖 el•PU pu 𒂖 𓂋 para/por
 
