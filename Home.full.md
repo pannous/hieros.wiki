@@ -1,6 +1,6 @@
-## Traces of Old Egyptian in Eurasian languages  
+## Traces of Old Egyptian in Eurasian languages
 
-### Historical Context  
+### Historical Context
 
 To linguists in the 19th centuries, it came as a revelation when they discovered that the old Persian and Sanskrit words for family members were virtually identical to [European](PIE) variants:  
 
@@ -42,7 +42,7 @@ Danube copper kings conquering the world.
 
 Only recently has the Caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artifacts from Sumer than the rest of the whole Mesopotamia, its central position in the formation of **urbanization** becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. Central to this revolution were a bag of [inventions](inventions), including *metallurgy*, *brewing*, proto-*writing*, *kingship* and the ***sail*** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls, donkeys or horses appeared about the same time. This [Curgan Copper Conquest](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) reached Egypt comparatively late, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. History often progresses in rising tides, but sometimes it spills over the world like a tsunami. Still this new dramatic wave reached remote [China](china) a thousand years later, the real push there came with the chariots.  
 
-# Inventions  
+# Inventions
 
 Central to the chalcolithic revolution were a bag of inventions, including **metallurgy**, **brewing**, proto-*writing*, **kingship** and the **sail** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls, donkeys or horses appeared about the same time. Trade exploded in the so called [secondary products revolution](https://en.wikipedia.org/wiki/Secondary_products_revolution): Industrial **milk**, **wool** **wheel** and **wine** production, the first **leather** shoes in Europe and Armenia…  
 

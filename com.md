@@ -67,7 +67,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𒁶]]  GIM KIM √com kin!  
 [[𒃶]] KÁM [[com]] GAN KAN ḫé 𒃶  
 [[𒌍]] sin  
-
+[[𒈀]] kamû hanāqu  "to bind" 𒈀 𒂠𒇽𒇲 ᶠEŠ₂LU₂ Fessel ᶠešela
 
 𒁶 𒋾𒁍𒌓  𒉅𒄭𒀀  
 GIM ti-bu-ut BURU₅.ḪI.A  

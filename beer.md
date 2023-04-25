@@ -7,7 +7,7 @@
 𒄷𒁍𒊒 	ḫu-bu-ru ha.beer  
 𒄷𒁍𒊒 	a beer jar  
 
-𒁉 BIʳ Bier **beer** [[𓎸]] ⇔ 𓃀 𓈞 𓏏 𓎸 ⇔ 𓈎 𓃀 𓇋 𓇋 𓏊  ⇔ 𓈙 𓃀 𓃀 𓏏 𓏴 𓏳 𓏥  
+𒁉 BIʳ epir₂ ebir Bier **beer** [[𓎸]] ⇔ 𓃀 𓈞 𓏏 𓎸 ⇔ 𓈎 𓃀 𓇋 𓇋 𓏊  ⇔ 𓈙 𓃀 𓃀 𓏏 𓏴 𓏳 𓏥  
 𒁉 KAŠ 𓈎 𓃀 𓇋 𓇋 𓏊 Kistenbier ;)  
 𒁉 šikaru 𒅆𒅗𒊑 ši-ka-ri •sibieru  
 

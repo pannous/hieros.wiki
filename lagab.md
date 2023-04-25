@@ -1,4 +1,5 @@
-𒆸  
+𒆸 𒇬 lagar
+
 
 # lagab
 

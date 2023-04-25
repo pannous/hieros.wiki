@@ -25,6 +25,11 @@
 
 [[𓀻]] chair 🪑 •sher 𒊭 ša  
 
+
+
+𒂠 ĜIR₁₅ 𓄂 𓂝 𓀀 => 𒂠𒊩 ϣⲉⲣⲓⲛ̀ⲟⲩⲣⲱ šeriǹourō "princess" @ shar 
+𒂠 ĜIR₁₅ ≈ gi7 𒂠 ≈ egir2 𒂠 ≈ egir3 𒊩𒂠 ≈ 𒎏 egi2 𒊩𒂠 ≈ 𒎏 egi3 𒆠𒊕 "princess"  
+
 # ˢouro [[Horus]] Saurus
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen (ⲟ=𐤏) ⇔ Zar [[syrer]]  
 

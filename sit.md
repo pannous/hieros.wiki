@@ -29,6 +29,8 @@
 𓈞 𓋴 𓀔 | sit | 𒀀𒈨; 𒀀𒅆𒅁; 𒀀𒅆𒁁; 𒀀𒅆𒁍; 𒀀𒅆𒁍𒋾; 𒀀𒅆𒁍𒌓; 𒀀𒈨𒌓  
 𒀀𒅆𒁍 wāšibu "one who sits" "inhabitant" Ansässiger  
 
+𒆪 šed6 	√sit "lavatory" Akk. bīt šitti
+
 seated sedated сѣдѣти sedět सीदति sīdati  
 ⇔ stop stand steady still stell [[steh]] stetig stay = ৱসতি vasati  
 ⇔ stottern stammeln  

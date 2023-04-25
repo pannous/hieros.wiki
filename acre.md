@@ -9,6 +9,9 @@
 𒇋  agar2		| #ugāru Acker “meadow”  
 𒆻  agar3		| #ugāru Acker “meadow”  
 
+𒂠  eše2 		Ecke (area) <> acre
+
+
 𒅅 ⇔ 𒂊 eg₂ •Ecke Egge 𒂊𒈬 Hecke Hagen •hark hergian harrow @ [[acre]]  
 
 𒅅𒅗𒊒 	ik-ka-ru √Acker(mann)  

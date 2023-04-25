@@ -1,3 +1,4 @@
+𒊩
 [[NUN]] nina [[𒌝]]⋍[[𒉒]] [[NIN]]DA ⇔ [[Dame]]  
 [[𒎏]] [NIN](nun)  
 [[𒊩𒈠]] NIN  

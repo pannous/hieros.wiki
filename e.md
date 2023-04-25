@@ -15,10 +15,14 @@ Ende < [[ε]]nde < Schwinde
 
 E | sign | meaning  
 --|------|--------  
-E	|	[[𒂊]] |  Oh Eh Hey Heil hail!
+E	|	[[𒂊]] | eg2 Oh Eh Hey Heil hail!
 E2	|	[[𒂍]] |  
 E3	|	[[𒌓𒁺]] |  
 E4	|	[[𒀀]] |  
+e5  | [[𒎏]]|
+e6  | "?" | Akk. ya'u
+e7 	| [[𒅗]]
+e11 | 𒇯𒁺
 EA	|	[[𒀀]] |  
 ED	|	[[𒀉]] |  
 ED2	|	[[𒌓𒁺]] |  
