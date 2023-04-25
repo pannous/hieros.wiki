@@ -144,3 +144,5 @@ see [[𒁍]]
 
 
 𐤕𐤁𐤓𐤇 tbrḥ depart (peace)
+
+𒇽𒈨𒂗 	daparu depart/defeat mean? remain?

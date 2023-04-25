@@ -11,6 +11,10 @@
 𔗈 Tiere ⇔ 𔖸 three 3 tarris@Luwian  
 [[𒅔]] gir12 	𒉾 gilim2 "Tier" animal animate:  
 
+𒄷 ḪUʳ < Tier ?
+
+𒌨 ḪUL hound
+
 龟 turtle guiʳ 黾 frog in bronze script ⇔ 电 dian 电儿 diar 田	tián 田儿	tiár 𓄛 Tier ⇔ tar [[kar]]  
 
 𒇻 TU Tier in 𒆷𒈦𒇻 Lamaštu [[𒇻]] suffix for animals: 𒉿𒇻, 𒇻𒇷𒈬, 𒀝𒂵𒇻, 𓄃 deer  

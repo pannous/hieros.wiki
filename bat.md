@@ -5,6 +5,7 @@
 𓅭 𓏏 pato bātu bat  
 𓄿 𓊪 𓂧 𓅬 | duck , bird | ⇔ [[𓅭]] bat = duckyt  
 
+𒋘 ?
 
 # bat beat < 𓀧 pound 𓊪𓂧𓋴𓀜 | stab [[reverse]]  
 

@@ -115,16 +115,16 @@ cod < *kuddô PIE *gewt- (“pouch, sack”) ⇔ perch [[fish]]
 [[𓆢]] Catfish = [[Narmer]] ⇔ [[Min]] [[Menes]]  
 
 
+[[𒅋]] ?  
+[[𒆨]] Phishim ,FISH vs 𒉏 NIM naum [[n]]armer  
+[[𒆨]] KISIM  ⇔ salmon? ⇔ salamander?  
+
+
 
 תפיסה tfisa catch (Fisch-)Fang [[𓅻]]  ⇔  
 𓐍 𓆑 𓂝 𓂬 𓏤 | fist  
 𓐍 𓆑 𓂝 𓂬 𓏤 | [[fetch]]|grab  
 𓎡 𓆑 𓂝 𓂬 | captures,booty| gifts?  
-
-
-[[𒅋]] ?  
-KISIM_5 [[𒆨]] Phishim ,FISH vs 𒉏 NIM naum [[n]]armer  
-KISIM [[𒆨]] ⇔ salmon? ⇔ salamander?  
 
 # MEDICINE  դեղ dɛɣ doc ≠
 

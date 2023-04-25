@@ -5,6 +5,8 @@
 𒈬𒀭𒈾 #sanat  𓇳☉☀☼🌞  vs 
 𒈬𒀭𒈾 •Monat mu.an.na 🌑🌒🌓🌔🌕🌖🌗🌘 [[𒈬]] 𒑱𒑱𒀸𒑱 [[𒌍]] [[month]] 𒀀𒉡 mû.nu moon "time" monsun
 
+𓇳 արեւ ɑˈɾɛv <> Jahre [[year]]
+
 [[𒌓]]𒎌 yearmer 𒌓𒎌 jourmer immi(mes) "days" ⇔ 𓇶 𓇳 ᵈrays dreh  
 [[𒌗]] ʸaraḥ [[year]] [[month]]  
 [[𓆳]] annus 𒀭𒌓 AN.UTU 𔕺 ★uššaʳ ⋍ 𓋴 ⋍ 𓆳 ⋍ ussis@Luwian wīz@Hittite ⇔ Isis?  cuneiform  

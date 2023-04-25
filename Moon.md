@@ -16,13 +16,16 @@
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓  
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
+
 🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
 🌕 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 
 𒌋𒌋 [[sir]] 𒌋𒌋𒎌 ṣarani "kings"  
 
-𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 ?  
+𓇳 արեւ ɑˈɾɛv <> Jahre 
+𒌗  Le'Sîn լուսին lusin luˈsin lu'ne  "moon"
 
+𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 ?  
 
 𒈬𒀭𒈾  MU.AN.NA Moon "year"  
 𒈬𒀭𒈾  MU.AN.NA [[ma]]anno "year" ⇔ 𒀭 John 𓆵.anno 𓆳.anno  

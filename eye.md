@@ -6,7 +6,7 @@
 [[𓁹]] 𓁺 𓁻 𓁼 𓂋 ≈ 𓎫 𜏳 𜏴 𜏵 𜏶 𜏷 re/ri/ir in Elamite  
 [[𓂂]] [[𓂋]] iris  
 [[𓏗]]𓏗 iris [[eye]]r/n  
-[[𒅆]] IGI / 𒅆 ŠI çım see 𜏌 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 ki  
+[[𒅆]] IGI / 𒅆 ŠI 𒅊 si12 çım see 𜏌 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 ki  
 [[𒅇]] auch 𔗜 ku 𒆠 ki que “and” [[𒌋]]  
 [[𒋾]] TI  tawi- tāwīs [[2]]eye [[dual]]@Luwian  
 [[𐀊]] (i)ja yǎn eyen ain ghazal عَايَنَʿāyana "see" gaze  

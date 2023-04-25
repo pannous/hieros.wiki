@@ -8,6 +8,8 @@
 
 𒌁	TIR trees Tannen Ten 10 𒊺 + Nen 𒉣 twins [[2]] 20 Twenty 
 
+𒄑𒄷𒊓 tree ծառ t͡sɑr ∋ 𒄷 = 𓅂 թռչուն tʿṙčʿun  طير ṭīr 𒋻𒊒 tarru
+
 𒄑𒌁 GIŠ.TIR Gestrüpp "forest"
 
 𒌁 TER terra, terrain 𓇾 TIR 𒌁 trees [404x] = forest, wood; mud 𓆷 𓇐 𓇏
@@ -145,3 +147,5 @@ Mongolian: мод mod > wood 木的
 𓆭 мӯрр (mūrr) “tree” 木	mù ⇔ mhyrre muorra  
 
 вирь⋍bor* boreal forest  
+
+𒄑𒄷𒊓 tree ծառ t͡sɑrᵘⁿ green

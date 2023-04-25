@@ -93,6 +93,7 @@ xirr خڕ
 агьагьа ɑ ɡʲeɡʲel ⋍ circle  
 կես kɛs Kreis kružnica  
 ديرة dayira dairə > turn,dreh > yira < •da.gyra  
+𒆪𒆪 durunaₓ  drehen turn √circle (𒆪𒆪 ku.ku)
 tserclju circle  
 serke(sic)  
 སྒོར་སྒོར sgor-sgor  
@@ -111,7 +112,7 @@ dāyrá دايره | rudè, rudi Rad [[reverse]]
 # churn ⇔ turn ⇔ travel through
 د و ر d-ov-r  √tour circling  دَائِرَة dāʾira “circle” track … … …  
 د و ل d-ov-ł 𓈋 dual:alternate دَالَ dāla:rotate  
-
+𒆪𒆪 durunaₓ  drehen turn √circle (𒆪𒆪 ku.ku)
 [[𒂡]] šir₃ | bind, tighten | serra zerren syr… 𓍿𓊃 <  gir₁₁ [[𒆟]] gurt girdle harness [[kur]]  
 [[𒋢]]𒂡𒂡 /šeršer/, “chains“ @ [[Kerker]]  
 [[𒉠]]𒂡𒂡 /šeršerratu/ “chains”  

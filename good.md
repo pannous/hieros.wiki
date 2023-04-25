@@ -9,6 +9,7 @@
 𒋫 TA  𒋭 [[top]]  
 𒁵 MUN amen ≈ Erbamen "goodness, kindness" good deeds!
 
+𒁕 GODA 𒂷𒁕 Guss 𒍑 𒁕 գետ ɡɛt "river" Gotha good water
 
 𒁮 dame vs damn
 𒊩𒅆𒌨𒌓 limᵇutu “bad” evil

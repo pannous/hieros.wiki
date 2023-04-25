@@ -1,7 +1,7 @@
 𒈿 NA2, NU2 √nieder lie (down) 𒀩 ALAN  
 𒈿𒁕 nud-da night => 𒂍𒈿 bed-chamber  
 
-𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ  
+𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ @ Armenian 
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
 𓎡𓎡𓇰 = 𒈪 GIG ≈ 𒈬𒅆 G̃U₁₀-IGI "night" ( 𒈬𒅆 mu-ši sic! )  
 𓎡𓎡𓇰 < [[𒈪]] kako [[𓐍]] ([[black]]/[[night]])  

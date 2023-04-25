@@ -6,6 +6,9 @@ Teil [[2]] [[dual]] entzwei
 
 𒁕 𒇻𒌑 dalû דָּלָה dālā draw water  
 
+𒆸 dil in dilim₃ 𒇌 ≈ 𒆸𒅎
+𒇥 dul₂/ḫab₂ dull deep(en) <> Teil
+
 𒉺𒅁𒁲𒇻 sab-di-lu sub-teil "broken off"
 
 𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  

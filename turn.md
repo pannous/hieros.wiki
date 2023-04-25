@@ -7,6 +7,9 @@
 𓂝 𓎙 𓂧 𓆱 | reel | во́рот vórot √rad +++ =>  
 𓂧 𓈖 𓂧 𓈖 𓂻 | traverse (a place, a way) | ziehen ! ++ ← / drehn  
 
+𒆪𒆪 durunaₓ	drehen turn √circle (𒆪𒆪 ku.ku)
+
+
 𓇳 rad² > radiate 𓇶  da’ira [[turn]] round  
 
 𒁹 dash turned  

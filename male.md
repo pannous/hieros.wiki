@@ -6,4 +6,6 @@ mêre mare ≠ male mule
 
 …[[manner]] => Männer  
 
-nü ≠ نر nar ⇔ nan 男  
+𒉢 NU nü ≠ نر nar ⇔ nan 男  
+
+𒉢 duri <> [[dura]] virile #zikaru "male"
