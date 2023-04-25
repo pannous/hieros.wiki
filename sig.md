@@ -1,4 +1,4 @@
-# sig  
+# sig
 
 SIG	𒋝 σ sigma  
 SIG2	𒋠  

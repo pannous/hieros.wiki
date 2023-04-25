@@ -55,7 +55,7 @@ Central Kurdish: گورگ (gurg) / gur gura : mountain?  δεῖρος (deîros)
 Turkmen: gurt, böri (tk), möjek  
 Turkish: kurt (tr), böri (tr) Bär?  
 
-# fox ⋍ [[dog]]  
+# fox ⋍ [[dog]]
 Itelmen: хывнэ (hyvne) Hyena Hühne Hündin (dog)  
 Kannada: ತೋಳ (kn) (tōḷa) Töle ⇔ Fox  
 Komi-Zyrian: кӧин (köin) Chien [[dog]]  
@@ -63,7 +63,7 @@ Koyraboro Senni: ganjihanŝi
 
 ka5 kuon  
 
-# wolf ⋍ Bär ?  
+# wolf ⋍ Bär ?
 wolf wolgh valgh varg борз borz  
 भेड़िया (hi) bheṛiyā бёрю (börü) пӱӱр (püür)  
 Ingush: борз (borz)  
@@ -89,16 +89,16 @@ Aromanian: ursâ f < ἄρκτος f (árktos) !
 
 𓃢 𒁇𒁀𒊒 	bar-ba-ru ⇔ humbaba 𒄷𒉿𒉿 𒄷𒌝𒁀𒁀 Huwawa  ⇔ Bes 𓁲  
 
-# white, silver, gray  
+# white, silver, gray
 *wĺ̥kʷos lykos "wolf" ⇔ welk, light  
 
-# greed, lunch & hunger  
+# greed, lunch & hunger
 𒅗𒌅𒊭𒁇𒁀𒊒 	ka-rur-tu ša bar-ba-ru  
 𒅗𒌅𒊭𒁇𒁀𒊒 	hunger pangs  
 
 𓋴 𓄜 𓃀 𓃤 Serbe Sterbe stirpa … ?  
 
-# 𓋴 𓄜 𓃀 𓃤 stupid ( vs fox !)  
+# 𓋴 𓄜 𓃀 𓃤 stupid ( vs fox !)
 wolf 	𒁺𒈠	duma; du-ma	tëme dumm ⇔ 𒌨𒁇𒊏 barbaru бирӕгъ biræǧ brege "wolf"  
 wolf 	𒁺𒈠	duma dumb ذِئْب ḏiʾb דֵּיבָא dêḇā Depp du-ip (ass)   dìga  
 wolf 	𒁺𒈠	duma δumb скуммьп skummʹp scum (Abschaum)   तोडेल्ली tōḍēl‍lī Dödel Töle Tollpatsch  
