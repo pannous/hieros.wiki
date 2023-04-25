@@ -2,11 +2,11 @@
 
 𔑼 𔒁 𔒃 𔑺 𔑾 𔒀 𔑻 Vieh 𔑿 Muh 𓏠 𓈖 𓃒  
 
-# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]
+# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]  
 
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
 
-[[𒋫]] [[𒀫]] ZUR < Taur 𓃒 𒆳𒀫𒊑  KUR.ṣur-ri Tyre <> Stier
+[[𒋫]] [[𒀫]] ZUR < Taur 𓃒 𒆳𒀫𒊑  KUR.ṣur-ri Tyre ⇔ Stier  
 
 Tier  𓂧 𓂋 𓄛 “Beast” ⇔ bos 𓃾  
 
@@ -39,8 +39,8 @@ Interestingly but unsurprisingly, Egyptian has the longest roots:
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > ta phallus > al phallus > alpu bull बैल bail віл  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > team-pair  
 𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  Tapaïn > boyinturuq boyunduruk  
-𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > [par](bull)
-𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Taper :
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > [par](bull)  
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Taper :  
 [[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ  
 
 𒋭 ţābu 𒋫𒁍 ṭa-bu top  “good, sweet”  
@@ -109,7 +109,7 @@ Unusual consistent reading 𓌻 AmaTa ?
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑  
 
-# [[cheese]]
+# [[cheese]]  
 τυρί tyrí τυρός turós 𐀶-𐀫	tu-ro	Mycenaean: 𐀶𐁊 tu-ryo 𐂤 sīrs  
 
 Taur ⇔ Bauer > bull  

@@ -1,13 +1,13 @@
-[𓇥](𓇥) ϫⲱⲃⲉ 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 
+[𓇥](𓇥) ϫⲱⲃⲉ 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣  
 [[𓎦]] ⇔ [[bag]] [[𓎤]]  
 [[𓐍]] Korb 🗑 🧺 (from side / above)  
-[[𓎡]] 
-[[𓎟]] e.g. in 𓉠 Nephthys, with bread 𓏏 and basket 𓎟
+[[𓎡]]  
+[[𓎟]] e.g. in 𓉠 Nephthys, with bread 𓏏 and basket 𓎟  
 [[𒄽]]𒁍 	ḫup-pu •Kurp-pu Korb “a basket”  
-[[𒂷]] [[𒋃]] GÁ.rib 𒄀𒂷 Korb #bisaĝ "basket"
-[[𐜵]] basket  󴛊 󴢏 󴞏 󴞐 󴢐 󴢎 󴞍 
-[[𓐎]]
-[[𒄒]] kib 𐀏𐀡 ka-po καρπός karpós 𓂧 𓄿 𓃀 •cheirbe "grape" <> korb  
+[[𒂷]] [[𒋃]] GÁ.rib 𒄀𒂷 Korb #bisaĝ "basket"  
+[[𐜵]] basket  󴛊 󴢏 󴞏 󴞐 󴢐 󴢎 󴞍  
+[[𓐎]]  
+[[𒄒]] kib 𐀏𐀡 ka-po καρπός karpós 𓂧 𓄿 𓃀 •cheirbe "grape" ⇔ korb  
 
 𓈎 𓂋 𓆑 𓋳 bag KORB ⇔  
 

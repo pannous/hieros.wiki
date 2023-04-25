@@ -1,11 +1,11 @@
 𓆵 𓆶 𓆴 𓆳 󴌴 year  
 
-# [[Sun]] [[season]]
+# [[Sun]] [[season]]  
 𒈬 šattum sannat ሰነት sänät 𐎌𐎐𐎚 šnt [šanatu](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C5%A1anat-) 𒌓 ˢUTU ᶻUTU Zeit time "year"  
-𒈬𒀭𒈾 #sanat  𓇳☉☀☼🌞  vs 
-𒈬𒀭𒈾 •Monat mu.an.na 🌑🌒🌓🌔🌕🌖🌗🌘 [[𒈬]] 𒑱𒑱𒀸𒑱 [[𒌍]] [[month]] 𒀀𒉡 mû.nu moon "time" monsun
+𒈬𒀭𒈾 #sanat  𓇳☉☀☼🌞  vs  
+𒈬𒀭𒈾 •Monat mu.an.na 🌑🌒🌓🌔🌕🌖🌗🌘 [[𒈬]] 𒑱𒑱𒀸𒑱 [[𒌍]] [[month]] 𒀀𒉡 mû.nu moon "time" monsun  
 
-𓇳 արեւ ɑˈɾɛv <> Jahre [[year]]
+𓇳 արեւ ɑˈɾɛv ⇔ Jahre [[year]]  
 
 [[𒌓]]𒎌 yearmer 𒌓𒎌 jourmer immi(mes) "days" ⇔ 𓇶 𓇳 ᵈrays dreh  
 [[𒌗]] ʸaraḥ [[year]] [[month]]  

@@ -1,4 +1,4 @@
-# gunû
+# gunû  
 gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:  
 
 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒑕 𒑑 𒀼 𒈛 𒉣 ⇔ [[šešig]] [[tenu]] [[nutillu]] 𒈠  
@@ -7,7 +7,7 @@ e.g. 𒅆 => 𒅊
 
 𒎙 'gunu' / 𒊺 ŠE-'gunu' => [[šešig]]  𒌨 =>	𒌪  
 
-# mesh gunu
+# mesh gunu  
 In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](https://www.unicode.org/L2/L2020/20193-proto-cuneiform.pdf) similar to  
 𒆜 kaskal  
 𜎤 𜎦 𜎧 in 𜓵 𜎯 𜎰  
@@ -30,15 +30,15 @@ Not commonly counted as gunu forms:
 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓  
 [[𒋗]] šu ⇔ 𒁕 𒀉 𒆏 𒂆 𒆷 [[𒍠]]  
 [[𒈛]]  
-[[𒉠]] 	
+[[𒉠]]  
 [[𒂞]] ŠEŠ4 ≈ [[𒋁]]	ŠEŠ2 [[Susa]]  
 [[𒃽]] GASHAN 𒌋 ù.gunu ⇔ 𒌋 ù ego  
-[[𒍠]] 𒋺 gunu ?
+[[𒍠]] 𒋺 gunu ?  
 𒋫 ṭa => 𒊭 ša  
-𒌗 	𒌘 	𒌙 	𒌚 
+𒌗 	𒌘 	𒌙 	𒌚  
 
 
-# gunû ≈ •khumu /khm/ ?
+# gunû ≈ •khumu /khm/ ?  
 𓆎 ≈ 𜎦 in  
 𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]  
 𜎦𜑊𜐶 ᵏMenik König “king”  
@@ -88,7 +88,7 @@ GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gar
 
 𒑏 𒑐 𒑑 𒑓  
 
-# Semantic significance ? [[causative]] ?
+# Semantic significance ? [[causative]] ?  
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
 𒅆 IGI Auge eye  
@@ -115,7 +115,7 @@ Sign | Root | Base | meaning
 𒂶	|	GA GUNU | [[𒂵]]| [[𒃼]] GAR carry  𒈦𒄘[[𒃼]] Tiger? 𒂵𒃲  
 𒃖	|	GA2 × IGI GUNU|[[𒂷]][[𒅆]] Gesehen?  
 𒄉	|	GIR2 GUNU|[[𒄈]]|GirSu𓊖 KIŠI17𓊖 AD5 𒌑𒄉  
-𒄄 | GI GUNU 𒄀 𒄂 	𒄃 	 
+𒄄 | GI GUNU 𒄀 𒄂 	𒄃  
 𒄚	|	GU2 × KAK × IGI GUNU|𒄘|Gurgel…?  
 𒄝	|	GU2 GUNU|[[𒄘]]|Gurgel  
 𒄾	|	HUL/LIK GUNU | [[𒌨]]? | hull:cover  

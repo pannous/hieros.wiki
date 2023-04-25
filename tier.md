@@ -11,9 +11,9 @@
 𔗈 Tiere ⇔ 𔖸 three 3 tarris@Luwian  
 [[𒅔]] gir12 	𒉾 gilim2 "Tier" animal animate:  
 
-𒄷 ḪUʳ < Tier ?
+𒄷 ḪUʳ < Tier ?  
 
-𒌨 ḪUL hound
+𒌨 ḪUL hound  
 
 龟 turtle guiʳ 黾 frog in bronze script ⇔ 电 dian 电儿 diar 田	tián 田儿	tiár 𓄛 Tier ⇔ tar [[kar]]  
 
@@ -71,7 +71,7 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 𓂝 𓆑 𓄿 𓂡 | devour, tear off | devour ⋍ tear  
 
 Große (Rabi) Raubtiere distinguishable through ablaut:  
-# Raub => leap Laub lauf
+# Raub => leap Laub lauf  
 Fox lape  
 Wolf lupus  
 Lion Labi Raub__  
@@ -81,7 +81,7 @@ Rabe
 Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian  
 
 
-# BAD
+# BAD  
 𓈋 𓏴 𓅪 txar ⋍ star(ling) 𓅂 @ Bas  
 
 𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++  

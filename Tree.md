@@ -1,20 +1,20 @@
-𓆭 𓆮 󳽷 󳽳 󳽴 󳽵 󳽶 󳽷 󳽸 󳽹 󳽺 󳽻 󳽼 󳽽 󳽾 󳽿 󳾀 󳾁 󳾂 󳾃 󳾄 󳾅 󳾆 󳾇 bush
+𓆭 𓆮 󳽷 󳽳 󳽴 󳽵 󳽶 󳽷 󳽸 󳽹 󳽺 󳽻 󳽼 󳽽 󳽾 󳽿 󳾀 󳾁 󳾂 󳾃 󳾄 󳾅 󳾆 󳾇 bush  
 
 𓋴𓆭 GIŠ 𒄑 > 𓋴𓆭 ash Esche 𒀀𒋗𒄷 	a-šu-ḫu espe ⇔ spear  
 
 𓋴𓆭 ʿṣ 𐎓𐎕 ыяш ıyaş "wood" ağaç < GIŠ 𒄑 ⇔ 𒄷𒊌 hu-uk Hecke 𒄷𒄴𒋗?  
 
-𒉣 ṣil silva "forest" in [[𒌁]] [[tree]]s
+𒉣 ṣil silva "forest" in [[𒌁]] [[tree]]s  
 
-𒌁	TIR trees Tannen Ten 10 𒊺 + Nen 𒉣 twins [[2]] 20 Twenty 
+𒌁	TIR trees Tannen Ten 10 𒊺 + Nen 𒉣 twins [[2]] 20 Twenty  
 
-𒄑𒄷𒊓 tree ծառ t͡sɑr ∋ 𒄷 = 𓅂 թռչուն tʿṙčʿun  طير ṭīr 𒋻𒊒 tarru
+𒄑𒄷𒊓 tree ծառ t͡sɑr ∋ 𒄷 = 𓅂 թռչուն tʿṙčʿun  طير ṭīr 𒋻𒊒 tarru  
 
-𒄑𒌁 GIŠ.TIR Gestrüpp "forest"
+𒄑𒌁 GIŠ.TIR Gestrüpp "forest"  
 
-𒌁 TER terra, terrain 𓇾 TIR 𒌁 trees [404x] = forest, wood; mud 𓆷 𓇐 𓇏
+𒌁 TER terra, terrain 𓇾 TIR 𒌁 trees [404x] = forest, wood; mud 𓆷 𓇐 𓇏  
 
-𒂃 + [[𒉣𒇬]] TUR₃ = tree 𒌉 TUR etonio ?
+𒂃 + [[𒉣𒇬]] TUR₃ = tree 𒌉 TUR etonio ?  
 
 𒋫𒊒 ta-ru tree, wood  
 𒀀𒁕𒊒 	a-daru a tree  
@@ -30,7 +30,7 @@
 
 𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ⋍ tree (PIE *dóru) < trewą Trieb struppe Gestrüpp strap strophe see [[book]]  
 
-𓍿 𓂋 𓏏 𓆭 | willow | ⲑⲱⲣⲓ thori ≈ tšιrι™
+𓍿 𓂋 𓏏 𓆭 | willow | ⲑⲱⲣⲓ thori ≈ tšιrι™  
 𓍿 𓂋 𓏏 𓆭 | willow | ṯreet / treec / 𒋫𒀀𒊒 tāru™ víðir Trauer-Weide®  
 𓍘 𓂋 𓏏 𓆭  | willow | treec >  ტირიფი ṭiripi trogalleiro тал tal  <<  
 
@@ -51,7 +51,7 @@
 𓋴𓆭 ssəžžāŧ < taddagt ?  
 𓋴𓆭 asklu < axlijj ?  
 
-# Tree
+# Tree  
 𒌁 TIR/TER tree(s)  
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  
@@ -99,10 +99,10 @@ TR/DR persian R1b branch
 2. ニ bi > birch 𐌱𐌰𐌲𐌼𐍃 bagms Baum pemë plum pa'm palm bishiyā̀ Busch bush पेड़ peṛ pear ⇔ [[fruit]] peach persea tree  
 3 tree three terek@[[track]] (Tatar!) дирахт درخت daraxt > रूख rūkh, Rute  
 
-# birch Borkum
-迫 praːɡ "press" > 木白	 cypress 柏 bǎi bò	 BAUM BOREAL birch 
+# birch Borkum  
+迫 praːɡ "press" > 木白	 cypress 柏 bǎi bò	 BAUM BOREAL birch  
 
-# bow
+# bow  
 𒋡𒄠𒌉	qa-am-ban	弓 keng @ bowm@Baum < 𐌱𐌰𐌲𐌼 Bauğm Bogen ☑  qumerang 弓 ken keng gōng  
 
 from locative:  
@@ -142,10 +142,10 @@ Mongolian: мод mod > wood 木的
 𒊬𒁀𒌅 |poplar|	sar-ba-tu sarbatu سپیدار sepidâr √white +++  
 𒅋𒁖𒆪   ˢᵖil-dak-ku   shpel derek  
 
-# mes
+# mes  
 𓆭 мас (Tung.) “tree” 木	mù	mushù 树 meččä metsä “forest”  
 𓆭 мӯрр (mūrr) “tree” 木	mù ⇔ mhyrre muorra  
 
 вирь⋍bor* boreal forest  
 
-𒄑𒄷𒊓 tree ծառ t͡sɑrᵘⁿ green
+𒄑𒄷𒊓 tree ծառ t͡sɑrᵘⁿ green  

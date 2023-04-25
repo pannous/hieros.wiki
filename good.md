@@ -1,24 +1,24 @@
-# good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏
+# good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏  
 
-𓋴 𓇋 𓎛 𓃶  noble, good ≈ [[goat]] 贵族 guìzú “noble”
+𓋴 𓇋 𓎛 𓃶  noble, good ≈ [[goat]] 贵族 guìzú “noble”  
 
-𓋴 𓄤 𒋢𒋻𒌅 su-qut-tu  "beautiful" 𒋻 qut ≈ gut 𓄤 [[good]]
+𓋴 𓄤 𒋢𒋻𒌅 su-qut-tu  "beautiful" 𒋻 qut ≈ gut 𓄤 [[good]]  
 
 𒆯 KU7 / KUD good  
 𒄞 GUD 𒋭 good #LAL  
 𒋫 TA  𒋭 [[top]]  
-𒁵 MUN amen ≈ Erbamen "goodness, kindness" good deeds!
+𒁵 MUN amen ≈ Erbamen "goodness, kindness" good deeds!  
 
-𒁕 GODA 𒂷𒁕 Guss 𒍑 𒁕 գետ ɡɛt "river" Gotha good water
+𒁕 GODA 𒂷𒁕 Guss 𒍑 𒁕 գետ ɡɛt "river" Gotha good water  
 
-𒁮 dame vs damn
-𒊩𒅆𒌨𒌓 limᵇutu “bad” evil
-𒊩𒅆𒎕 #damqati damn good
-𒅆𒎕 #damiq™   damn good 
-𒌈𒆠 	dum-ki good (noun), goodness
-𒌈𒄣 	dum-qu good (thing), goodness
-𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)
-•𒅆𒎕 ŠI.PIR super good
+𒁮 dame vs damn  
+𒊩𒅆𒌨𒌓 limᵇutu “bad” evil  
+𒊩𒅆𒎕 #damqati damn good  
+𒅆𒎕 #damiq™   damn good  
+𒌈𒆠 	dum-ki good (noun), goodness  
+𒌈𒄣 	dum-qu good (thing), goodness  
+𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)  
+•𒅆𒎕 ŠI.PIR super good  
 
 
 𓉔 Haus & Hof εὖ ἐΰς eǘs *ehu- *h₁su sau-gut 家  
@@ -46,12 +46,12 @@
 
 𒅆𒂟 sig₅, sag₁₀ “to be good” 𒅆 𒂟 ⇔  
 𓋴 𓐍 𓅱 𓂧 𓏛 𓏥 | enrich  
-𓋴 𓇋 𓎛 𓃶  noble <> sir super ?
+𓋴 𓇋 𓎛 𓃶  noble ⇔ sir super ?  
 
 𒂊𒋼𒊒 	ᵍe-ṭe-ru ge[[tear]] ⇔ Güter  
 𒂊𒋼𒊒 	save, to take away  
 
-# [[pro]] +
+# [[pro]] +  
 𒁍𒋗 	bu-šu •pros “property, goods”  
 𒁉𒋗 	bi-šu böse “bad”  
 𒁁𒋗 	BÀD-šu be-ʾəd be-šu böse “bad”  
@@ -64,7 +64,7 @@ great > ortho ⲁⲣⲉⲧⲏ    🇬🇷 f. goodness, virtue, valor,excellence,
 good > ğⲉⲩ > εὐ > eu ⇔ yay, joy  
 𒌵𒆤 uri-ke = uri.kid Agade / Akkat ⇔ heureka heureux 𓎛 𓊵 𓏏 𓊪  
 
-# top
+# top  
 𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb- טבא …  
 טבא ṭābā  
 טוב טוֹב tov   (to be good)  
@@ -86,7 +86,7 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 
 𓁹 𓃀 𓇋 𓈞 𓄑 𓏛 𓏥 | set a good example | > besser best = good@Persian  
 
-# bene bien bon
+# bene bien bon  
 𒁀𒉡   ba-nu  
 𒁀𒉡 	beautiful, begetter, brick mold, build, creator, engender, good, to be(come) good, to create  
 
@@ -165,8 +165,8 @@ gaudium “quiet, inner joy” g¬audium ?
 𒉿𒀀𒋗𒍑			/wāsus/ good ⇔ besser best @ Iran  
 
 
-𒃻𒀭𒄖𒋾𒅀 šá-an-gu-ti-ia "priestly deeds"
+𒃻𒀭𒄖𒋾𒅀 šá-an-gu-ti-ia "priestly deeds"  
 
 
-𒐼𒋗 ŠA-ŠU Sessel "furniture" <> Besitz
-𒐼𒂵 ŠA-GAᵈ Goods
+𒐼𒋗 ŠA-ŠU Sessel "furniture" ⇔ Besitz  
+𒐼𒂵 ŠA-GAᵈ Goods  

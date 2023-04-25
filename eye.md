@@ -12,16 +12,16 @@
 [[𐀊]] (i)ja yǎn eyen ain ghazal عَايَنَʿāyana "see" gaze  
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮  
 
-𒅆𒈫 #eni •eyni •yeni yǎn 眼
+𒅆𒈫 #eni •eyni •yeni yǎn 眼  
 
-𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye
+𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye  
 
 [[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE *gʰel  
 [[𓁹]] *köŕ “eye” ⇔ [[circle]]  
 
 
 𒉭 pelû ≈ balls ≈ 𓁹𓁹 ⲃⲁⲗ  
-𒅆𒁺	PALIL	ⲃⲁⲗ @ coptic
+𒅆𒁺	PALIL	ⲃⲁⲗ @ coptic  
 
 𒄿𒉡 	eye, job <<  
 
@@ -46,4 +46,4 @@ D10: '𓂀',
 
 kuck PIE *kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक्ष्म (cākṣmá, “seer”  
 
-𒉌𒌓𒅆𒅀𒎌 NA₄.IGI.II.MEŠ eyestones
+𒉌𒌓𒅆𒅀𒎌 NA₄.IGI.II.MEŠ eyestones  

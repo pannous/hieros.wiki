@@ -1,27 +1,27 @@
-𒉇 ≈ 𒌆
+𒉇 ≈ 𒌆  
 [𓋳](𓋳)  
 𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
-𐂰 𐂭 𐂮 𐂯 𐂢 ≈ 𐂮𐘺 𐂮𓄜 <> pelt haut [[hide]] [[skin]] 𐂡 𐃜 𐂣 𐂻
-𓄛 derh ≈ [[TUCH]] 𔕩𔕪𔕬𔕫
+𐂰 𐂭 𐂮 𐂯 𐂢 ≈ 𐂮𐘺 𐂮𓄜 ⇔ pelt haut [[hide]] [[skin]] 𐂡 𐃜 𐂣 𐂻  
+𓄛 derh ≈ [[TUCH]] 𔕩𔕪𔕬𔕫  
 𒌆⋍𒉇 TÚG² Tuch textile [tex](tech)tile 𓄥𓏏𓉻𓏏 Samt?  
 [[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
 [[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati  
 [[𒋸]] tibir₄ < 𒋳 TAG + 𒉇/𒌆 TUG₂  
-𒌇𒆠𒈨 tuk-ki-me "wool"  тик- tik "sew"
+𒌇𒆠𒈨 tuk-ki-me "wool"  тик- tik "sew"  
 𒌇𒈾   tuk-na   "wool"@Elamite  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓋳 Totentuch shroud textile?  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Tayt, the goddess of weaving  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Habetrot (English goddess of weaving) Tatsuta-Hime (Japan)  
 𓌧 𓏏 𓏏 𓁷 𓏤 Tarantular ⇔ ᵀArachne (greek goddess of weaving)  
 [[𓌧]] 𓏏 𓏏 𓁷 𓏤 ⲥⲧⲁϫⲟⲩⲗ spider Spinne 织 Chi Nu Giane  
-[[𓌦]] [[𓈘]] dokmaçy Tuch-machen "[[weave]]"
+[[𓌦]] [[𓈘]] dokmaçy Tuch-machen "[[weave]]"  
 𓄥 𓏏 𓉻 𓏏 | a textile fabric | √text…  
 
-𓊵 𓏏 𓊪 𒋫𒉺𒌅 ta-pa-tu Tapete tapet τάπης tápēs “carpet” from Iraninan
-𓊵 𓏏 𓊪 a textile or garment
+𓊵 𓏏 𓊪 𒋫𒉺𒌅 ta-pa-tu Tapete tapet τάπης tápēs “carpet” from Iraninan  
+𓊵 𓏏 𓊪 a textile or garment  
 
-𓏛 𓏏 𓏤  | papyrus roll, book, letter, dispatch | ⇔ Tuch [[tex]] text 
-𓏛 𓏏 𓏤  | book | тхылъ txəł 
+𓏛 𓏏 𓏤  | papyrus roll, book, letter, dispatch | ⇔ Tuch [[tex]] text  
+𓏛 𓏏 𓏤  | book | тхылъ txəł  
 
 𓋳 [[𓋷]]	[[𓏝]] tex.tiles [[𓐚]]  
 
@@ -32,7 +32,7 @@
 
 𓋳 𒅎𒈾 ᵍim-na 𓋴 𓏠 𓈖 "cloth" ⇔ 𓋀 𓊡  
 
-# 𓊡 туг [[TUCH]] ⇔ vest 𓋳 west wind 𓇋 𓏠 𓈖 𓏏 𓈉
+# 𓊡 туг [[TUCH]] ⇔ vest 𓋳 west wind 𓇋 𓏠 𓈖 𓏏 𓈉  
 
 
 
@@ -64,7 +64,7 @@ tumnun [[mend]] menenun tenun nähen Naht Neith (goddess of weaving II) 𓋌 �
 𒋫𒆗𒌅 	ta-kal-tu  θύλακος thúlakos تېله telá permuted ( or k>g>ύ>y>ú ) √ Tuch  
 𒋫𒆗𒌅 	bag  
 
-# 𓊡 туг
+# 𓊡 туг  
 Classical Mongolian ᠲᠤᠭ (tug), ultimately from Old Chinese 纛 (OC *duːɡs, *duːɡ, “yak-tail banner”). Turkish tuğ.  
 туг • (tug)    IPA(key): /tʰʊk/  
     flag  
@@ -73,9 +73,9 @@ Classical Mongolian ᠲᠤᠭ (tug), ultimately from Old Chinese 纛 (OC *duːɡ
 
 𓏏 𓎡 𓈖 𓂻 | be near, border | touching attaching ⇔ √touch TUCH 𓏏 𓎡 ⇔ *þinhtaz PIE *tenkt- “dense, thick" “contract”  
 
-𓈘 | weaver | 𓈖 നെയ്ത്തുകാരന്‍ ney'ttukāran‍ näh'[[tuch]]
-𓈘 | weaver | نَسَّاج nassāj 𓈖
+𓈘 | weaver | 𓈖 നെയ്ത്തുകാരന്‍ ney'ttukāran‍ näh'[[tuch]]  
+𓈘 | weaver | نَسَّاج nassāj 𓈖  
 
-𓌻 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐 | weavers | תָּפַר tafár reverse 𓀀 𓏏 𓇋 𓇋 𓂋  vs Töpfer
+𓌻 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐 | weavers | תָּפַר tafár reverse 𓀀 𓏏 𓇋 𓇋 𓂋  vs Töpfer  
 
-тено́ in веретено́ > 𒁄 balak פלך פֶּלֶך pélekh Akk. pilaqqu "spindle" 
+тено́ in веретено́ > 𒁄 balak פלך פֶּלֶך pélekh Akk. pilaqqu "spindle"  

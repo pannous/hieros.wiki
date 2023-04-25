@@ -4,42 +4,42 @@
 
 𔗒 hair < 𔗔 ₛhair/shair/scher/schopf < Schnur 𓍲 𐙪 šʳ 𓍶  
 
-𔗒 hair > ʰarriš @ Berber
+𔗒 hair > ʰarriš @ Berber  
 
-𓁸 θρίξ THER / DREGS 3  >
+𓁸 θρίξ THER / DREGS 3  >  
 
-𓁸 ≈ 𒋃
+𓁸 ≈ 𒋃  
 
-𒋃 ≈ 𒋄 @ 𒊔 𒊕 𒅗 
-𒋃 dilib => 𒊤 dilib2 𒆂 dilib3 "Tolle" hair => 𒊞 dilib4 𒊦 dilib5 𒊟 dilib6
+𒋃 ≈ 𒋄 @ 𒊔 𒊕 𒅗  
+𒋃 dilib => 𒊤 dilib2 𒆂 dilib3 "Tolle" hair => 𒊞 dilib4 𒊦 dilib5 𒊟 dilib6  
 
 [𓁸](𓁸)    𓍵𓈖𓏳 mesh [[𓄟]] net 𓈖𓏏𓅐!  
-𓍲 𓈖 𓏮 𓁸 𓏥 | hair | 𒊺 / 𒊺𒂊 šeᵒⁿ @ Elamite <> 𒊺	šeʳ šɛar shair
-𓍲 𓈖 𓏮 𓁸 𓏥 | hair | kuna 𒆪𒈾 @ Elamite
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | 𒊺 / 𒊺𒂊 šeᵒⁿ @ Elamite ⇔ 𒊺	šeʳ šɛar shair  
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | kuna 𒆪𒈾 @ Elamite  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | kundíi “hair” @Vai/Niger  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | crinal	@Etruscan cranial  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | Schnitt  
-𓍲 𓈖 𓏮 𓁸 𓏥 | hair | ašenkuk 𓁸 ≈ 采 cǎiᵏ
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | ašenkuk 𓁸 ≈ 采 cǎiᵏ  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | ˠanẓad @ Berber  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | suma @ Hausa timo@cush  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | 𒋰𒉺𒀀𒉌𒅖		/tappānis/ hair 𓍲 Tupet 头发 tóufa @ top 𓁶 @ Luwian  
 
-𒍨   Zicken-Haar & Ziegen-Bart 🐐 𓃶 𒈧 <> Zoonk 𓋹
+𒍨   Zicken-Haar & Ziegen-Bart 🐐 𓃶 𒈧 ⇔ Zoonk 𓋹  
 𒍨𒉌 ziqni "hair"  
-𒍨𒉡 	ziq-nu жакӏьа žaḳ’a •zakna жакӀэ žāč̣̍ăᵒⁿ ++++  (⇔ мегеж megež reverse)
-𒍨𒉡 	ziqnu "beard"
+𒍨𒉡 	ziq-nu жакӏьа žaḳ’a •zakna жакӀэ žāč̣̍ăᵒⁿ ++++  (⇔ мегеж megež reverse)  
+𒍨𒉡 	ziqnu "beard"  
 
 
-balla 	𒃻 𒊕𒂵𒂅 𒂡𒂷 	 "wig" šar sag.ga.TUN šir₃.ga2 #zikari upur sinništi; upur zikari
-balla2 	𒃻𒊕𒂵𒂅𒂡𒊩 	 	"wig" šar sag.ga.TUN šir₃.ga2 #zikari upur sinništi; upur zikari
+balla 	𒃻 𒊕𒂵𒂅 𒂡𒂷 	 "wig" šar sag.ga.TUN šir₃.ga2 #zikari upur sinništi; upur zikari  
+balla2 	𒃻𒊕𒂵𒂅𒂡𒊩 	 	"wig" šar sag.ga.TUN šir₃.ga2 #zikari upur sinništi; upur zikari  
 
 
-# mat Matte 𓃶 𒈧
-Latvian: mats մազ maz
+# mat Matte 𓃶 𒈧  
+Latvian: mats մազ maz  
 
-𓃀 𓂓 𓁸 | lock of hair |  bu.khair bu.hair beard por	 "hair"@[[Zazaki]]
-𓃀 𓂓 𓁸 | lock of hair | pužža	Brahui puʈ, Baluchi phut <> braid beard @ Kurd
-<>
+𓃀 𓂓 𓁸 | lock of hair |  bu.khair bu.hair beard por	 "hair"@[[Zazaki]]  
+𓃀 𓂓 𓁸 | lock of hair | pužža	Brahui puʈ, Baluchi phut ⇔ braid beard @ Kurd  
+⇔  
 𓈖 𓃀 𓂧 𓏏 𓁸 | tress (of hair) | ana-… ana-braid  бөҙрә böðrä прядь prjadʹ Bund (b+hand)  
 𓈖 𓃀 𓅡 𓄿 𓁸 | wig ? | ^^ tress=Bund < θρίξ thríx “[[hair]]” [[𓎛]]  
 
@@ -49,7 +49,7 @@ Latvian: mats մազ maz
 
 𒀀𒃻 a-ĝar 𒂷𒅈 ĝa2-ar 𒃻 ĝar "depilation fluid"  
 
-# [[Hair]] 𓄟 ⇔ 𓄟 𓂓 [[𓄛]] derma "skin"
+# [[Hair]] 𓄟 ⇔ 𓄟 𓂓 [[𓄛]] derma "skin"  
 մազ   mɑz  мас   məs   mesh, ma.shair ⇔ 𓄟𓂓𓄛  
 თმა   tʰmɑ  tʰ𓄟 therma derma 𓄛 Tolle.ma 𐍄𐌰𐌲𐌻 tagl τρίχα trícha.ma  
 

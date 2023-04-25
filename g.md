@@ -6,7 +6,7 @@
 
 𒂷 ga2 gá 𒂷 ≠ 𒄑 ≠ [[𒇬]] LAGAR  
 𒍑 gá 𒂷 geš 𒍑 g.uš Gatte/Gott  
-𒁕 GODA 𒂷𒁕 Guss 𒍑𒁕 գետ ɡɛt "river" Gotha good water
+𒁕 GODA 𒂷𒁕 Guss 𒍑𒁕 գետ ɡɛt "river" Gotha good water  
 
 𒄀 gi=ge=GIⁿ 𒄀 cane  
 𒆤 gí=gé=KID 𒆤 ghost 𒄇 gidim 𒆤 lil  
@@ -65,7 +65,7 @@ GARADINX	|	𒃱|
 GARIM	|	𒇑|  
 GAŠAM	|	𒉣𒈨𒋳|  
 GAŠAN	|	𒃽 | Geishane gyne  
-GAZ	|	𒄤| GAS ≈ bar 
+GAZ	|	𒄤| GAS ≈ bar  
 GAZI	|	𒃢|  GA 𒂷 PI 𒉺  
 GE	|	𒄀| Gerste grass  
 GE2	|	𒆤|  

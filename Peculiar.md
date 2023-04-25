@@ -1,10 +1,10 @@
-# Peculiar
+# Peculiar  
 
-The peculiar P<>K connection of PIE is well attested through the [[Indus]] association of
-𓆣 𓐍𓊪𓂋𓂋 Käfer with the abstract letter kappa:
-𜐵 k kappa 𜐻 p b beetle
+The peculiar P⇔K connection of PIE is well attested through the [[Indus]] association of  
+𓆣 𓐍𓊪𓂋𓂋 Käfer with the abstract letter kappa:  
+𜐵 k kappa 𜐻 p b beetle  
 
-𜛺 𜛾 𜦮 𜦭 𜦳 𜦴 <> 𜐳 perfect continuum, supported by many side forms.
+𜛺 𜛾 𜦮 𜦭 𜦳 𜦴 ⇔ 𜐳 perfect continuum, supported by many side forms.  
 
 PIE had a peculiar yet almost ubiquitous [[sound-change]] between  
 
@@ -67,8 +67,8 @@ Sumerian: 𒈜 LUB lupo wolf
 Sumerian: 𒈜 LIK λύκος lúkos wolf  
 
 
-𓅱 pollo pollino pollito 🐥 🐣 who
-🐔 gallo 🐤 gallina [[peculiar]] que
+𓅱 pollo pollino pollito 🐥 🐣 who  
+🐔 gallo 🐤 gallina [[peculiar]] que  
 
 𒍝𒀊𒉼	za-ap-pan	Zwang ζυγόν zugón "yoke" Zügel  
 
@@ -81,24 +81,24 @@ bread
 𒅆𒅁𒊑𒌝	ši-ip-ri-um	ҫӑкӑр śăk̬ăr sugers قرص gərṣ  اغروم ˢaḡrum ⴰⵖⵔⵓⵎ 𒃻 superum < turpan 𓏏 𓏐 𓏳 𓏥  
 
 
-𒀜𒌅	at-tu  to dig 	< 𓄞 𓂧 𓀜, 𓆷 𓂧 𓂡, 𓆷 𓄿 𓂧 𓁃 , 𓆷 𓄿 𓂧 𓂡 
-1. 𒁁𒁕𒀀𒄿 páddāi 파다 pada => part <> Spaten 
+𒀜𒌅	at-tu  to dig 	< 𓄞 𓂧 𓀜, 𓆷 𓂧 𓂡, 𓆷 𓄿 𓂧 𓁃 , 𓆷 𓄿 𓂧 𓂡  
+1. 𒁁𒁕𒀀𒄿 páddāi 파다 pada => part ⇔ Spaten  
 2. ᶴattu < 𓆷 𓄿 𓂧 𓂡  < 𓄞 𓂧 𓀜  < ขุด khùt cut  
-3. đào တူး tu   conflicting variants resolved with ø
+3. đào တူး tu   conflicting variants resolved with ø  
 
-𓋹𓈖𓐍 naᵞpištú 𒈾𒄫𒌓 na𓇑vista  [[peculiar]]
+𓋹𓈖𓐍 naᵞpištú 𒈾𒄫𒌓 na𓇑vista  [[peculiar]]  
 
-𓈎 unpeculiar 𓋴𓃀𓏘 šepíqa 𓃀 in sport shoe 𓋴 𓂝 𓈎 𓂻 [[send]]
+𓈎 unpeculiar 𓋴𓃀𓏘 šepíqa 𓃀 in sport shoe 𓋴 𓂝 𓈎 𓂻 [[send]]  
 
-白 brái ≈ Brunn 𓈞 𓈟  原 yuán [[inn]] quán 泉 ([[peculiar]])
+白 brái ≈ Brunn 𓈞 𓈟  原 yuán [[inn]] quán 泉 ([[peculiar]])  
 
-𓋴 𓊪 𓏏 𓂏 | •Hasenscharte •šᵖarte *skardą peculiar
+𓋴 𓊪 𓏏 𓂏 | •Hasenscharte •šᵖarte *skardą peculiar  
 
-Korb корпа korpa korg
+Korb корпа korpa korg  
 
-LU5 	𒈜 LUB lupo welpe wolf
+LU5 	𒈜 LUB lupo welpe wolf  
 LU₅ 	𒈜 LIK λύκος lúkos  
 
 
-𒀠 ᵇAL ≈ 𒀡 bal₃ 𒀦 bal₄ Beil [[Keil]] [[peculiar]]
+𒀠 ᵇAL ≈ 𒀡 bal₃ 𒀦 bal₄ Beil [[Keil]] [[peculiar]]  
 𒀠 ᵍAL < CAL [[Keil]]  𒀠𒇻 ᶜal-lu kájlo “hoe”  

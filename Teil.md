@@ -2,14 +2,14 @@ Tail 𓄢 𓄜 𓄛 < [[tear]] [[Track]] [[drag]]
 Teil [[2]] [[dual]] entzwei  
 [𓊒](𓊒)  [[cut]] < geteilt? Hebrew: abdil  
 
-𒍮 thigh tuǐ 腿 Taille Teil 𒍮
+𒍮 thigh tuǐ 腿 Taille Teil 𒍮  
 
 𒁕 𒇻𒌑 dalû דָּלָה dālā draw water  
 
-𒆸 dil in dilim₃ 𒇌 ≈ 𒆸𒅎
-𒇥 dul₂/ḫab₂ dull deep(en) <> Teil
+𒆸 dil in dilim₃ 𒇌 ≈ 𒆸𒅎  
+𒇥 dul₂/ḫab₂ dull deep(en) ⇔ Teil  
 
-𒉺𒅁𒁲𒇻 sab-di-lu sub-teil "broken off"
+𒉺𒅁𒁲𒇻 sab-di-lu sub-teil "broken off"  
 
 𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  
 
@@ -25,14 +25,14 @@ Teil [[2]] [[dual]] entzwei
 𓏏𓏏 2 dvał 𓈋 dual duo dos 2 多 🌙 dale Tal valley  
 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]]  
 
-𒉺𒅁𒁲𒇻 sab-di-lu sub-teil "broken off"
+𒉺𒅁𒁲𒇻 sab-di-lu sub-teil "broken off"  
 
-𒉺𒅁𒌅   šap-tu < spalt sparte [[separate]] > շուրթ šurtʿ
-𒉺𒅁𒌅   šap-tu < seprt > ספתא septhā septho شَفَايِف šafāyif
-𒉺𒅁𒌅   lip 𓋴 𓊪 𓏏 𓂏
+𒉺𒅁𒌅   šap-tu < spalt sparte [[separate]] > շուրթ šurtʿ  
+𒉺𒅁𒌅   šap-tu < seprt > ספתא septhā septho شَفَايِف šafāyif  
+𒉺𒅁𒌅   lip 𓋴 𓊪 𓏏 𓂏  
 
-𒌑𒉺𒅁𒄵 u2-sab-birᵏ zerbreche <> separate [[se]]'[[part]]
-𒌑𒉺𒅁𒁲𒇻 u2-sab-di-lu sub-teil "break off" 
+𒌑𒉺𒅁𒄵 u2-sab-birᵏ zerbreche ⇔ separate [[se]]'[[part]]  
+𒌑𒉺𒅁𒁲𒇻 u2-sab-di-lu sub-teil "break off"  
 
 
 ⇔ [[title]]?  
@@ -55,7 +55,7 @@ Gothic
 
  [[𓄭]] Spare-Taille > אלעא < ضلع ḍelʕ 𓄭𓏏 'Teil'  
 
- 𐎚𐎍𐎎 tlm תֶּלֶם télem Teilmer furrow <> tell 𓏏
+ 𐎚𐎍𐎎 tlm תֶּלֶם télem Teilmer furrow ⇔ tell 𓏏  
 
-𒅅𒋾𒅋  iq-ti-il geteilt "destroyed (life)"
+𒅅𒋾𒅋  iq-ti-il geteilt "destroyed (life)"  
 

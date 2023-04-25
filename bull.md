@@ -15,21 +15,21 @@ see [[alpha]] [[cow]] [[taur]]
 𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]  
 𒁍 bu  bull in 𒀠𒁍  
 
-𒀠𒁍 	al-pu 	bull, ox [[𓃓]] [[𓃾]] α ( 𒀠 al ☑ ) alpha 
+𒀠𒁍 	al-pu 	bull, ox [[𓃓]] [[𓃾]] α ( 𒀠 al ☑ ) alpha  
 
 𒋫 ≈ 𒀠 in 𒀠𒁍 al-pu 	bull, ox [[𓃓]]   ( 𒀠 al ☑ )  
 
-𒀠 bull ≈ 𒀡 bal₃ 𒀦 bal₄ buddel :
-𒀠 bull <> 𒁀𒀠 ba-al Beil "dig" ≈ 𒁄 bal 𒉿𒂖 pe-el pull "unload" (a boat)
+𒀠 bull ≈ 𒀡 bal₃ 𒀦 bal₄ buddel :  
+𒀠 bull ⇔ 𒁀𒀠 ba-al Beil "dig" ≈ 𒁄 bal 𒉿𒂖 pe-el pull "unload" (a boat)  
 
 
-𒁍 púʳˡ => parler = blöken @ barack
+𒁍 púʳˡ => parler = blöken @ barack  
 
 Complete reduction in alphabets  
 
 [[𓄋]] U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  
 
-[𓃾](𓃾) α  alpha 𒀠𒁍 	al-pu 
+[𓃾](𓃾) α  alpha 𒀠𒁍 	al-pu  
 [𓃾](𓃾) α  al'pha [ال](article)  
 [𓃾](𓃾) α  al'phai : das Vieh  
 [𓃾](𓃾) α  al'phal : the bull  
@@ -56,8 +56,8 @@ Complete reduction in alphabets
 
 βυρσοδέψης bursodépsēs Färber / Gerber!  
 
-𒈧𒀲 MÁŠ.ANŠE •Manše 𓏠 𓈖 𓃒 [[Menge]] 𓋹 ⇔ 𓄟 livestock ! #būlu 𓃶 billy ≠ [[bull]]
+𒈧𒀲 MÁŠ.ANŠE •Manše 𓏠 𓈖 𓃒 [[Menge]] 𓋹 ⇔ 𓄟 livestock ! #būlu 𓃶 billy ≠ [[bull]]  
 
-𒁄𒁄 barullo brouhaha bruch brut "noise" 𒁄𒁄 boucan brüllen <> bull
+𒁄𒁄 barullo brouhaha bruch brut "noise" 𒁄𒁄 boucan brüllen ⇔ bull  
 
-𒄞 bahar "potter"!  BAḪAR₂ 	𒁃	 ≈ 𒂔 BAḪAR₂ potter 𒁇𒂔 baḫar₃ 𒌋𒂔 baḫar₄ "potter" po'er (British)
+𒄞 bahar "potter"!  BAḪAR₂ 	𒁃	 ≈ 𒂔 BAḪAR₂ potter 𒁇𒂔 baḫar₃ 𒌋𒂔 baḫar₄ "potter" po'er (British)  

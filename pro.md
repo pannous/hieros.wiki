@@ -1,14 +1,14 @@
-# pro > par (equal [[pair]])
+# pro > par (equal [[pair]])  
 
-𒉺 •pro > per > PA
+𒉺 •pro > per > PA  
 
-𒋗𒌓 su-par "over the top" [[super]]
+𒋗𒌓 su-par "over the top" [[super]]  
 
-[[𒌑]] ᵛúʳ ᶠú úᵛʳ ʷú  < [[pro]]verbs  𒉺
+[[𒌑]] ᵛúʳ ᶠú úᵛʳ ʷú  < [[pro]]verbs  𒉺  
 
-𒅁 ≈ 𒁹𒀸𒁹𒁹 ≈ 𒁹𒐺𒁹𒁹 ≈ 𒇻 hyper iPro
+𒅁 ≈ 𒁹𒀸𒁹𒁹 ≈ 𒁹𒐺𒁹𒁹 ≈ 𒇻 hyper iPro  
 
-𒉿 PIᴿ in 𒉿𒊕𒋾 piʳsak-ti pro-sagt vorhersage "oracle"
+𒉿 PIᴿ in 𒉿𒊕𒋾 piʳsak-ti pro-sagt vorhersage "oracle"  
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  
@@ -30,15 +30,15 @@ Excessive prefix in myriad similar forms and meanings:
 
 𐤐 piʾt "bend" pe 	𐤐 	pē 	mouth 	p [p] 	𓂋 	פף 	ܦ 	ف 	𐩰 	ፈ 	Ππ 	Pp 	Пп 𓂋 [[pro]]  
 
-𒉺𒀭 paʳan pron™ front before … 𒀭 AN < ʳαίν ≈ rayⁿ 𓇳 𓇶 𓁿 
-𒉺𒉌    pa-ni upon prono front > פְּנֵי pnéi לִפְנֵי לפני al'pne 
-𒉺𒉌𒅀 paʳni-ia pron'yo "my front" "before me" <> πρόσοψη prósopsi
+𒉺𒀭 paʳan pron™ front before … 𒀭 AN < ʳαίν ≈ rayⁿ 𓇳 𓇶 𓁿  
+𒉺𒉌    pa-ni upon prono front > פְּנֵי pnéi לִפְנֵי לפני al'pne  
+𒉺𒉌𒅀 paʳni-ia pron'yo "my front" "before me" ⇔ πρόσοψη prósopsi  
 
 
 PU  𒊒 𓂋 pà  
 RUᵇ 𒊒 𓂋 RUⁿ rund [[𓅱]] RU[[™]] rotaᵐ  
 
-# PRO as verb !
+# PRO as verb !  
 
 amīcōs parāre ― befriend ⇔  pariō “to produce” and properus “ready”  
 PIE *per- “produce, procure, bring forward, bring forth” prepare provide furnish comparo apparō purpose  
@@ -84,24 +84,24 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 
 𓂋 𓏤 𓊪 𓅱 | (conjunctive) or | or pro?  r-pw ar'pwo > arba@Lithuanian  
 
-𓂝 𓊪 𓂋 𓐢 𓏜 | provide, equip (with), man (a vessel), aquire, incur (injury) | apropriate? offer aphuire aquire 
+𓂝 𓊪 𓂋 𓐢 𓏜 | provide, equip (with), man (a vessel), aquire, incur (injury) | apropriate? offer aphuire aquire  
 
-# in [[Front]] < im Vor…
-𓅓 𓄂 𓏤 mahir 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  <> [[mayor]]
+# in [[Front]] < im Vor…  
+𓅓 𓄂 𓏤 mahir 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  ⇔ [[mayor]]  
 
-𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage 𒁍𒊑 buᵗri fodder 𐍆𐍉𐌳𐍂 fōdrą food pābulum <> Fahr Fuhre?
+𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage 𒁍𒊑 buᵗri fodder 𐍆𐍉𐌳𐍂 fōdrą food pābulum ⇔ Fahr Fuhre?  
 
-𒀭 𒄑𒈦 BAR-MAŠ 𒀭𒄑 Prometheus "Fire" 𒈦 火
+𒀭 𒄑𒈦 BAR-MAŠ 𒀭𒄑 Prometheus "Fire" 𒈦 火  
 
 
-𒁈 = 𒆸 𒉽 𒆦⁴ ≈ 𒂦 𒁁 bař ≈ 𓉐 por ?
+𒁈 = 𒆸 𒉽 𒆦⁴ ≈ 𒂦 𒁁 bař ≈ 𓉐 por ?  
 
-𒁈 BARA2 = 𒃖 bara₁₀ Führer 𓉐 𓉻
+𒁈 BARA2 = 𒃖 bara₁₀ Führer 𓉐 𓉻  
 
-𒇙 bara6 barag parakku 𓆤 "ᵖregent"
-𒇋 bara7 barag parakku 𓆤 "ᵖregent"
-𒇣 bara8 barag parakku 𓆤 "ᵖregent"
-<>
-𒇗 bara9 = 𒁈 barag porch ≈ pouch bag Bauch 
-<>
-𒇙 bara6 bright brown? 𒇃 me.en 𒈨𒂗 "a color term"
+𒇙 bara6 barag parakku 𓆤 "ᵖregent"  
+𒇋 bara7 barag parakku 𓆤 "ᵖregent"  
+𒇣 bara8 barag parakku 𓆤 "ᵖregent"  
+⇔  
+𒇗 bara9 = 𒁈 barag porch ≈ pouch bag Bauch  
+⇔  
+𒇙 bara6 bright brown? 𒇃 me.en 𒈨𒂗 "a color term"  

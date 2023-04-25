@@ -1,4 +1,4 @@
-𒊑
+𒊑  
 𓂋 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 re/ri/ir in Elamite  
 𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾  
 ⵔ R @ Berber  
@@ -9,7 +9,7 @@
 [[𓂋]] ⲣⲱ⳼ round [[rad]] [[𓇳]]  
 [[𓇳]] Ra Re 日 rì रवि ravi ray rana  
 [[𓍯]] RHO rogue  
-[[𓏲]] whirl whound "100" rho ϱ ρ 
+[[𓏲]] whirl whound "100" rho ϱ ρ  
 [[𓏌]] urn  
 [[𓄿]] Aar  
 [[𓂝]] arm  
@@ -18,17 +18,17 @@
 [[𔗲]] lái₂  
 
 [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
-𒋒
-𒊒 ≈ 𒑊𒐈̲ RU ≈ 𒊑 ≈ 𒀸𐎍 RI 𐎍 R/ L IR 𒅕 𒀼 𐎼 	Ra 𒋤 𒋃 ≈ 𒋰𐎍̲ 𒄛  ≠ 𒅁 ≈ 𒁹𒀸𒁹𒁹 IB… hyper?
-𒌴 ≈ 𒐈𒆕 ≈ 𒈫𒌇 ≈ 𒐈̲𒀸 UR₄
+𒋒  
+𒊒 ≈ 𒑊𒐈̲ RU ≈ 𒊑 ≈ 𒀸𐎍 RI 𐎍 R/ L IR 𒅕 𒀼 𐎼 	Ra 𒋤 𒋃 ≈ 𒋰𐎍̲ 𒄛  ≠ 𒅁 ≈ 𒁹𒀸𒁹𒁹 IB… hyper?  
+𒌴 ≈ 𒐈𒆕 ≈ 𒈫𒌇 ≈ 𒐈̲𒀸 UR₄  
 
 
-AR  𒅈 <> RI 𒊑
+AR  𒅈 ⇔ RI 𒊑  
 AR2 𒄱  
 AR3 𒄯  
 ARA 𒊭  
-IR  𒅕
-UR  𒌨 
+IR  𒅕  
+UR  𒌨  
 
 phone|sign|meaning  
 --|------|--------  
@@ -61,5 +61,5 @@ ARALIX      |  [[𒌽]]    |
 ARATTA      |  [[𒇶]]    |  
 BARA2       |  [[𒁈]]    | •barack [[bu]]regent •body •bag [[baut]]  
 
-𒌑 ʷúʳ ᵛúʳ ≈ R 𒊑
+𒌑 ʷúʳ ᵛúʳ ≈ R 𒊑  
 

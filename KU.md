@@ -1,8 +1,8 @@
-𒆪 𒄩
+𒆪 𒄩  
 ŠAR 𒊬 < •[[SCAR]] (in) scribe  सब्ज़ sabz  
 ḪI | [[𒄭]] | ≠ [[𒆸]]  
 
-[[𒆪]] KU/[[KUR]] [[𒆬]] 
+[[𒆪]] KU/[[KUR]] [[𒆬]]  
 [[𒄩]] KU cod 魚 GU YU ⻥  
 
 [[Sumerian]] (𒅴𒂠 EME.G̃IR15 "native tongue")  
@@ -13,17 +13,17 @@ Sumerian (𒅴[[𒆪]] EME.KU "pheme of Kur" 𒆪...𒂠 also with 2/3 middle st
 
 [[𒄥]] [[𒁲]] qur-di heroic acts  
 
-𒁺
+𒁺  
 
-K   | [[𒋡]] |
+K   | [[𒋡]] |  
 KU	|	[[𒆪]] |  
-KA | [[𒅗]] | kǒu 口 𒅴 kʲap@Luri Klappe "mouth"
-KAL | 𒆗 | 𒄥 GUR 𒄨 GA2 confusion !
+KA | [[𒅗]] | kǒu 口 𒅴 kʲap@Luri Klappe "mouth"  
+KAL | 𒆗 | 𒄥 GUR 𒄨 GA2 confusion !  
 KU2 | 𒅥 | খা kau "eat"  
-KU3	|	[[𒆬]] | Kupfer 
+KU3	|	[[𒆬]] | Kupfer  
 KU4	|	[[𒆭]] |  
 KU5	|	[[𒋻]] |  
-KU6	|	[[𒄩]] | gir14
+KU6	|	[[𒄩]] | gir14  
 KU7	|	[[𒆯]] |  
 KUD	|	[[𒋻]] |  
 KUG	|	[[𒆬]] |  
@@ -34,8 +34,8 @@ KUN	|	[[𒆲]] |
 KUN4	|	[[𒄿𒇻]] |  
 KUP4	|	[[𒆤]] |  
 KUR	|	[[𒆳]] |  
-KUR2	|	[[𒉽]] |
-QUR | [[𒄥]] | ⋍ QA GUR 𒆗 KAL
+KUR2	|	[[𒉽]] |  
+QUR | [[𒄥]] | ⋍ QA GUR 𒆗 KAL  
 KURKU2	|	[[𒅗𒀭𒉌𒋛]] |  
 KURUM7	|	[[𒅆𒂟]] |  
 KUŠ	|	[[𒋢]] |  

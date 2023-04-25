@@ -9,13 +9,13 @@ da-/ta- (to take) [IE *dó- (to give, to take, to exchange), CA *da- (to give)] 
 𒁺𒉌𒄴;𒁺𒉌𒄩;𒁺𒈾𒀸;𒁺𒈾𒋡;𒇷;𒇷𒄴;𒇷𒅅 duna-; duni-; du-ni-h; du-ni-ha; du-na-áš; du-na-qa don	"give"  
 𒁺𒈠;𒁺𒈠𒅖 take 	duma; du-ma; du-ma-iš	⇔ don @ Elamite  
 
-# donations
-𒁺𒌦 𒄣 DU-UN-KU Dank "favour"
+# donations  
+𒁺𒌦 𒄣 DU-UN-KU Dank "favour"  
 
 [[𓂜]] [[𓈖]]  
 
-# Don [[𓈖]]
-𒆗 ≈ 𒄑𒀀 Gishamu ≈ Kishon :
+# Don [[𓈖]]  
+𒆗 ≈ 𒄑𒀀 Gishamu ≈ Kishon :  
 𒆗 DAN DON 𐦊 strong •strohm drome  
 
 
@@ -69,7 +69,7 @@ tangār 𒁮𒃼 tamkārum 𒌓𒅗𒊒 	tam-ka-ru | merchant | تاجر tāgir
 
 
 
-du10 	𒄭
-du14 	𒈌  𒇽 •don ≈ 𒆕𒉈 DU3:
-du17 	𒉈
-dim3 	𒈗  	don
+du10 	𒄭  
+du14 	𒈌  𒇽 •don ≈ 𒆕𒉈 DU3:  
+du17 	𒉈  
+dim3 	𒈗  	don  

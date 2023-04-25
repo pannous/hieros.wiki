@@ -2,7 +2,7 @@ ERIM	[[𒂟]]
 ERIM2	[[𒉈]]𒊒  
 ERIM3	[[𒌿]] [[𒍍]] [[𒃫]]  
 
-RIM 𒁽
+RIM 𒁽  
 
 [[𒌷]] URU / eri  
 𒌿   URU × GAR ERIM3 room, storeroom  

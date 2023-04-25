@@ -1,38 +1,38 @@
 [𓇨](𓇨)  
-[[𓂋]] 𐌰𐌺𐍂𐌰𐌽 аргуц ɑrɡučʰ ⇔ acorn, [[corn]] കുരു kuɾu  <> seed
+[[𓂋]] 𐌰𐌺𐍂𐌰𐌽 аргуц ɑrɡučʰ ⇔ acorn, [[corn]] കുരു kuɾu  ⇔ seed  
 [[𓇟]] 𓅓𓂝𓂋𓇟𓏜  1. μούρο > malve 2. µphruit 3. … roots 𓂋 𓂧 𓌗 𓇟 𓏜  carrot 𓋴 𓇟 𓂋 𓂧 𓌗 growth ⇔ [[sirup]] ?  
 [[𓇜]] bien.root   𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | φοῖνιξ phoînix ⲃⲉⲗϩⲱⲗ belhōl بلحة balaḥa dates  
 [[𓇛]] nuts/naschen  𓈖 𓆓 𓇛 𓅓 ⇔ [[bu]]niξ φοῖνιξ ?  
 [[𓇭]] fruit ⇔ vine [[wine]]  
-[[𒍦]]𒁀 zib-ba	 the.berry <> 𓂧 𓄿 𓃀 𓆳 Traube
-[[𒄒]]     kib/kip, qib/qip <> 𒍦𒁀 ziba
-𒄒 kib 𐀏𐀡 ka-po καρπός karpós 𓂧 𓄿 𓃀 •cheirbe "grape" 
+[[𒍦]]𒁀 zib-ba	 the.berry ⇔ 𓂧 𓄿 𓃀 𓆳 Traube  
+[[𒄒]]     kib/kip, qib/qip ⇔ 𒍦𒁀 ziba  
+𒄒 kib 𐀏𐀡 ka-po καρπός karpós 𓂧 𓄿 𓃀 •cheirbe "grape"  
 𒄒 DARA5 < Traube 𓂧 𓄿 𓃀 𓆳  [dried Dörr-Obst ] дыргъ dyrǧ @ Ossetian < Skythian  
 𒄒 [[FRUIT]] ⇔ Bura / Purattu ⇔ pruma plum 𒄑𒄒 šennur  
 𒄒 Bura / Purattu ⇔ Euphrat 𒀀𒇉𒌓𒄒𒉣  
 𒈦 bar/pár 𒈝 𒄧 𒊬 𒋃 𒆜 𒄒  
 
 𒁍 púʳ פְּרִי pri puri in 𒅔𒁍 in-buʳ berry, fruit, flower  
-𒁍 púʳ bu-ur būr @ Elamite പഴം paɻam @ Dravidian
+𒁍 púʳ bu-ur būr @ Elamite പഴം paɻam @ Dravidian  
 
-paɻam > பழம் (paḻam) ఫలము (phalamu) plum Pflaume
- 
+paɻam > பழம் (paḻam) ఫలము (phalamu) plum Pflaume  
 
-[[seed]], offspring => 𓅭 bu-ur biʓ ಬಿತ್ತು (bittu) 
 
-𒁖 par 𒉺𒅈 pa-ar [[seed]] @ Elamite  farë, bërthamë @ Albanian @PIE 
+[[seed]], offspring => 𓅭 bu-ur biʓ ಬಿತ್ತು (bittu)  
+
+𒁖 par 𒉺𒅈 pa-ar [[seed]] @ Elamite  farë, bërthamë @ Albanian @PIE  
 
 P-R berry פרי բար bar ܦܐܪܐ pire bu-ur@Elamite  
 P-R-[[ma]] pruma plum  
 P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓𒄒  
 
-𒉿𒌓	pi-ut pruit > fruit  fruct > frc > fig
+𒉿𒌓	pi-ut pruit > fruit  fruct > frc > fig  
 
 𓉐 𓂋 𓏏 𓍁 𓈓 | fruit|  PR-R-T FRUIT פירות ++  
 𓉐 𓂋 𓏏 𓍁 𓈓 𓏥 | fruit | < [[port]] > [[bear]] פרי berry बेरी berī เบอร์รี bəə-rîi berġe [Bier](beer)  
 𓉐 𓂋 𓏏 𓍁 𓈓 | fruit| Offerte ⲟ ⲩⲧⲁϩ vrtah ⲉⲧⲁϩ (ətah?) Obst? οπώρα opóra [[offer]] @ Euphrat  
 𓉐 𓂋 𓏏 𓂺 𓈓 | fruit, seed, (in sense of offspring, posterity)| FRUIT! [[BRUT]] / phyto phal फल Fall obst  
-𓉐 𓂋 𓂺 𓈓 | •fruit | պտուղ ptuł ফল phol Fall-Obst
+𓉐 𓂋 𓂺 𓈓 | •fruit | պտուղ ptuł ফল phol Fall-Obst  
 𓍁 𓂋 𓂺 𓈓 | fruit| phal फल 𓂺 phallus 𓍁 plow  
 𓍁 𓂋 𓂺 𓈓 | fruit| > рæзæ ræzæ raisin @ Ossetian < Skythian  
 𓍁 𓂋 𓏏 | fruit, seed, (in sense of offspring, posterity)|fruit EN++ fur.ḫoe furrow  
@@ -45,22 +45,22 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|makrone a'korn 𓇨 𐌰𐌺𐍂𐌰𐌽 [[𓂋]] @ Acker 𓂝𓉔𓇋𓍢  καρπός karpós ⇔ corpus körper  
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|[mb](ambi)erry  
 
-𓉐 𓂋 𓍁 𓈓 | fruit | 	𒄷𒌨𒉿;𒍦𒁀	hurpi; hu-ur-pi; 𓉔𓂋𓉐 pruih reverse!
+𓉐 𓂋 𓍁 𓈓 | fruit | 	𒄷𒌨𒉿;𒍦𒁀	hurpi; hu-ur-pi; 𓉔𓂋𓉐 pruih reverse!  
 
 
 𓆹 bud Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
 
-# Perser Pfirsich peach fruit apricot / ᵍArmenian
+# Perser Pfirsich peach fruit apricot / ᵍArmenian  
 𒅈𒌋𒌋𒉡  ar-man-nu 𓄿𓃭𓆲𓇋𓇋𓈖𓄿 ꜣrmꜥynꜣ ἀρμενιακόν armeniakón +++  
-𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ 
-𒅈𒌋𒌋𒉡  apricot tree
+𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ  
+𒅈𒌋𒌋𒉡  apricot tree  
 
 
 
 𓇨 𓉔 𓉐 𓂋 ⇔ גַרגֵר gargar ! ῥάξ rháx  
 
 fruit ⇔ [[tree]]  
-𓂧 𓄿 𓃀 𓆳 Traube 𒍦𒁀	zib-ba the-berry
+𓂧 𓄿 𓃀 𓆳 Traube 𒍦𒁀	zib-ba the-berry  
 𓂧 𓄿 𓃀 𓆳 Traube 'derb' Tropfen drop Tropen τροπή (tropḗ, “turning; solstice”  
 𓂧 𓄿 𓃀 𓆳 Traube ⇔ trope  “a manner, style, turn, way” *dʰrew- “grind” ? ⇔  
 𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]]   [[sirup]] irp | פרי p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
@@ -91,5 +91,5 @@ With cluster simplication in Hurrian (*β < *bhr-)
 𒄒 kib ⇔ 𐀏𐀡 ka-po καρπός karpós ὀπώρα opṓra (FRUIT) •corpora ⇔ [[𓆣]]  
 
 
-𒄑𒃾𒅗 ĝeš ĝeshtin zug2 "a grape" #pillu ≈ fruit
+𒄑𒃾𒅗 ĝeš ĝeshtin zug2 "a grape" #pillu ≈ fruit  
 

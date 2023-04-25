@@ -1,8 +1,8 @@
-# dunkel > dark
+# dunkel > dark  
 
-𒂄 	DUN dunkel dark 𒂄 dur9 𒀲𒀴 dur3 "donkey"
+𒂄 	DUN dunkel dark 𒂄 dur9 𒀲𒀴 dur3 "donkey"  
 
-𒅎𒋛𒀀 #dungu "cloud"
+𒅎𒋛𒀀 #dungu "cloud"  
 
 𓇱 ≠ 𓇰  
 𓏏 𓏤 | shadow, shade | tenebre? dunkel? 𓏤.𓏏 sha.de  vs shade 𓆄𓏏𓇳 𓋺  𓋻  𓋼  𓋺𓏏𓏤 shade  

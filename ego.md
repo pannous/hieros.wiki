@@ -2,7 +2,7 @@
 
 𒅇 ù u₃ uk ick ich [[ego]] 𜎌 𜎆 wo we @ Elamite  
 
-𒅀 ya yo I 
+𒅀 ya yo I  
 
 𓀁 ᶥⲕᶥ EGO ich [[pronouns]]  
 𓀁 क qui que ki  
@@ -10,8 +10,8 @@
 -𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
 -𜎗 suffix -X like Asterix≈/Asterich/!  
 
-# ego < enkwo
-𒀀𒈾𒆪 a-na-ku
+# ego < enkwo  
+𒀀𒈾𒆪 a-na-ku  
 
 [[𓁹]] me=ego/eye/I  
 [[𓁹]] -oj Albanian verb suffix  
@@ -55,8 +55,8 @@ Hungarian ego:
 
 https://en.wiktionary.org/wiki/Appendix:Hungarian_possessive_suffixes  
 
-# wo we wir   connected to ich ego via
-𜏼𜑐𜑞𜏳 suhter "cabinet" save<ша́фа šáfa< שאַפֿע shafe שאַפֿקע shafke<szafa
+# wo we wir   connected to ich ego via  
+𜏼𜑐𜑞𜏳 suhter "cabinet" save<ша́фа šáfa< שאַפֿע shafe שאַפֿקע shafke<szafa  
 
 
 Animate noun pronoun-suffixes in [[Elamite]]  
@@ -66,6 +66,6 @@ Animate noun pronoun-suffixes in [[Elamite]]
 -r er ⇔ 𓆑  
 
 König "I, king"  
-Könit "You, king" 
+Könit "You, king"  
 Köner "He, king"  
 

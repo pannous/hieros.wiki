@@ -8,10 +8,10 @@
 [[𓈔]] σκέπαρνον sképarnon [[𓍇]]  
 [[𓇮]] sep… 𓋴 𓊪 𓇮 սեպ sep သပ် sap spie “wedge, spike” < separate  
 [[𓄏]] [[𓄋]] 𓈎 𓋴 𓌟  𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  
-[[𓍉]] 𓊪 𓏏 𓄹 𓏥 separate specialities
+[[𓍉]] 𓊪 𓏏 𓄹 𓏥 separate specialities  
 
-[[𒆪]] •ÇVR™ [[sword]] sværd < spada sputa < spatha < σπάθη spáthē *sph₂dʰh₁éh₂ <> [[separate]]
-[[𒁓]] bur [[𒁔]] bur₂ [[part]] #pašāru #šuparruru separate "spread"
+[[𒆪]] •ÇVR™ [[sword]] sværd < spada sputa < spatha < σπάθη spáthē *sph₂dʰh₁éh₂ ⇔ [[separate]]  
+[[𒁓]] bur [[𒁔]] bur₂ [[part]] #pašāru #šuparruru separate "spread"  
 
 
 𓋴 𓃀 𓏏 𓏮 𓈙 𓈅 𓏤 | enclosure | separate(ion) se'períbolos περίβολος  
@@ -24,9 +24,9 @@
 𓋴 𓃀 𓇼 𓏤 | scolars | ⇔ סָפַר sāp̄ar “to count” ⇔ Spreu  
 𓋴 𓃀 𓇼 𓏤 | scolars | 𓎛 𓋴 𓃀 𓐎 𓏛 ح س ب ḥ-s-b հաշվել hašvel ϥⲓⲱⲡ guess, count, think, reckon, rechnen ⇔ spell Gospel?  
 
-𓋴 𓐍 𓈖 𓅯 | alight, rest, dwell | cernere “to separate” 
-𓋴 𓍏 𓃀 𓄿 𓏜 | open, reveal (oneself) |  separate 
-𓋴 𓆓 𓃀 𓉽 𓏝 | opposition, guilt, ill-will | Sparte<separate~serpent𓆓 Schied… / Scheid…
+𓋴 𓐍 𓈖 𓅯 | alight, rest, dwell | cernere “to separate”  
+𓋴 𓍏 𓃀 𓄿 𓏜 | open, reveal (oneself) |  separate  
+𓋴 𓆓 𓃀 𓉽 𓏝 | opposition, guilt, ill-will | Sparte<separate⋍serpent𓆓 Schied… / Scheid…  
 
 
 𓊃 𓊪 𓏲 𓈒 𓏥 | fragments | √separate  
@@ -63,16 +63,16 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 𓋴 𓐟 𓄿 𓎛 𓃃 𓄹 𓏤 | toe | إصبع القدم isbaiłqdem AR! ⋍Speiche Spalt Spreitzeh / Shabahhn (bein) / Schienbein?  
 𓊪 𓈙 𓈙 𓏴 | straddle, spread (spreizen) | 𓈙𓊪𓏴𓈙 ⋍ spreizen  
 
-𓋴 𓊪 𓏏 𓂏 | lip | ⲥⲫⲟⲧⲟⲩ sphotou® √[[separate]]
-𓋴 𓊪 𓏏 𓂏 | lip | ספתא septhā septho שָׂפָה 𐎌𐎔𐎚 špt <> septic?
+𓋴 𓊪 𓏏 𓂏 | lip | ⲥⲫⲟⲧⲟⲩ sphotou® √[[separate]]  
+𓋴 𓊪 𓏏 𓂏 | lip | ספתא septhā septho שָׂפָה 𐎌𐎔𐎚 špt ⇔ septic?  
 𓋴 𓊪 𓏏 𓂏 | lip | Spreitzung շրթունք ʃəɾtʰuŋkʰ •šᵖrtʿunkʿ 𐡔𐡐𐡕𐡉𐡍 šptyn Sparte  
-𓋴 𓊪 𓏏 𓂏 | lip | sparte Spalt <> speech, Scheide! <> spitz=horny 𓂏lip<>rip𓄭 𓄞𓂧𓊌 spit𓂐𓄝
-𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | shphatᶻ الشفة AR ++ / s'fotze spot ~ spit , spitz , spitze schwatzen
-𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | spit™ ⇔ split slit speien spot  <> l'PA 𓊪
+𓋴 𓊪 𓏏 𓂏 | lip | sparte Spalt ⇔ speech, Scheide! ⇔ spitz=horny 𓂏lip⇔rip𓄭 𓄞𓂧𓊌 spit𓂐𓄝  
+𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | shphatᶻ الشفة AR ++ / s'fotze spot ⋍ spit , spitz , spitze schwatzen  
+𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vagina, wound, jar) | spit™ ⇔ split slit speien spot  ⇔ l'PA 𓊪  
 
-𓊪 𓋴 𓈙 | divide | pass բաժանել baža(nel)  < part  פיצל pitzél قَسَّمَ qassa раз (p)raz abreiß
-𓊪 𓋴 𓈙 | divide | pass ⇔ p-s-s pasaq … @ sem  ⇔ path part separate break … poss ~ pussy/votze !!
-𓊪 𓈙 𓈖 𓏴 𓂡 | split (wood) | bzaʁ bos< bhid@Sanskrit ~ 𓈙𓊪𓈖𓏴 ~ splinter splice despica spalten
-𓊪 𓈙 𓈖 𓏴 | (bones), separate (combatants), slice (bread) | potködlɩnɩ@Uralic ɨpetyaka pecete@Peru
+𓊪 𓋴 𓈙 | divide | pass բաժանել baža(nel)  < part  פיצל pitzél قَسَّمَ qassa раз (p)raz abreiß  
+𓊪 𓋴 𓈙 | divide | pass ⇔ p-s-s pasaq … @ sem  ⇔ path part separate break … poss ⋍ pussy/votze !!  
+𓊪 𓈙 𓈖 𓏴 𓂡 | split (wood) | bzaʁ bos< bhid@Sanskrit ⋍ 𓈙𓊪𓈖𓏴 ⋍ splinter splice despica spalten  
+𓊪 𓈙 𓈖 𓏴 | (bones), separate (combatants), slice (bread) | potködlɩnɩ@Uralic ɨpetyaka pecete@Peru  
 
-𒀊 𒊒𒋢 ab-ru-su part, separate
+𒀊 𒊒𒋢 ab-ru-su part, separate  

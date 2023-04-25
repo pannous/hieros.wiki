@@ -3,13 +3,13 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [[𓀨]]	Bauer	/ Maurer  
 [[𓉥]] 𓊁 palace  
 [[𓉺]] pillar 𓍉 𓎂 𓉐  
-[[𒂡]] ḫir < šir₃ < gir₁₁ 𒆟 [[kur]]
+[[𒂡]] ḫir < šir₃ < gir₁₁ 𒆟 [[kur]]  
 [[𒂦]] ⇔ [[𒆟]] 𒇫 KEŠDA Kiste casa > house  
 [[𒁈]] preike(stuhl) barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  
 [[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  
 [[𒂍]] 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
 
-𒂊𒁍𒊻𒍑 e-bu-us erbaut (he)built <> opus
+𒂊𒁍𒊻𒍑 e-bu-us erbaut (he)built ⇔ opus  
 
 𒀜   𒁀𒉌𒅀  
 ᵛADᵃ  ba-ni-ia  
@@ -18,7 +18,7 @@ Vadda born-I
 "The father wo installed me"  
 
 𒅁𒉌  ib.ni bauen build ≈ ebenen √[[bau]]  
-𒅁𒈾𒀀  ib.na.a being "made"
+𒅁𒈾𒀀  ib.na.a being "made"  
 
 
 𓊅 󴇢 󴇣 󴇤 󴇥 󴇦 󴇧 󴇨 󴇩 󴇪 󴇫 󴇬 󴇭 󴇮  

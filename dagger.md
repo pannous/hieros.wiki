@@ -1,12 +1,12 @@
 𐀅 da dagger 𔘙  
 
-𒆕 DÙ •Dolch [[dagger]]
+𒆕 DÙ •Dolch [[dagger]]  
 
-𒄈 GER™ GIR2 GÍR knife dagger 𒄉 tab2 razor sword,𒊊
+𒄈 GER™ GIR2 GÍR knife dagger 𒄉 tab2 razor sword,𒊊  
 
 𔕠 zíʳ δir sir (man) ⇔ 𔕟 [[ger]] da²[[ger]] [[dagger]]  
 
-# “fist” 𓆑 𓐍 𓂝 [[𓂬]]
+# “fist” 𓆑 𓐍 𓂝 [[𓂬]]  
 
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | pugnale √pūgnus “[[fist]]” poniard punhal  +++?  
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | bodež бодеж pistoda ⇔ fist  
@@ -18,12 +18,12 @@
 𓃀 𓅡 𓎼 𓇓 𓏲 𓇮   | dagger | big? бодеж [[sword]] 𓇓 𓏲 𓏚 !  
 𓃀 𓅡 𓎼 𓇓 𓏲 𓇮   | dagger | kopáč “digger” reverse  
 
-# sword as possible component
+# sword as possible component  
 𓇓 𓏲 𓇮  
 𓇓 𓏲 𓈔  
 𓇓 𓅱 𓌑  
 
-# dagger
+# dagger  
 
 𒁺𒅆𒌝𒅕𒊏  du-ši-um-ir-ra   daǧeumira ⇔ dagger ⇔ damask 𒁺𒋗𒌝𐎹;𒁺𒅆𒌝;  
 
@@ -31,17 +31,17 @@
 𓂧 𓋴 𓌪 | knife | 𒁺𒅆𒌝 du-igi-um duigium Degen ☑  
 𓂧 𓋴 𓌪 | knife | dagger Degen dague dāo 刀 thikë dācus @ Dacian? older! ([[𓋴]] as in girafe) ⇔ [[dash]]  
 
-# sharp carve
-Degen <> dacun "sharp" šulihun, šolonggo, sliceing 
-𓈖 𓈙 𓅓 𓌪 | cut, sharpen ? | 
-𓌒 | sharpen (a knife) | 
-𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ acer սուր sur sure  চোকা süka sicher о́стър óstǎr 𓇮@𓇼 spitz 𓋴𓇼𓃀 +++
-𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ qu‍r‍č‍a  хурц khurts > guzz, güss acutus <> accurate 𓂝𓈎𓂭𓂭𓏜  ὀξύς? +++
-𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ > kaifi ≠ 𓆓 𓋴 𓅪 ?
-𓋴 𓇮 𓂧 𓌪 | sharp | שָׁנוּן shanún @hand <> schneid(ig)
-𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam
-𓋴 𓇮 𓂧 𓌪 | sharp, effective, skilled | sharpth
-𓋴 𓇮 𓂧 𓈋 𓅱 𓀭 | Sopd (god) |  SuPiter Captaîn Copth shepherd  𒉺𒇻 SIPAD šìp 
+# sharp carve  
+Degen ⇔ dacun "sharp" šulihun, šolonggo, sliceing  
+𓈖 𓈙 𓅓 𓌪 | cut, sharpen ? |  
+𓌒 | sharpen (a knife) |  
+𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ acer սուր sur sure  চোকা süka sicher о́стър óstǎr 𓇮@𓇼 spitz 𓋴𓇼𓃀 +++  
+𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ qu‍r‍č‍a  хурц khurts > guzz, güss acutus ⇔ accurate 𓂝𓈎𓂭𓂭𓏜  ὀξύς? +++  
+𓋴 𓇮 𓂧 𓌪 | sharp | цыргъ cyrǧ > kaifi ≠ 𓆓 𓋴 𓅪 ?  
+𓋴 𓇮 𓂧 𓌪 | sharp | שָׁנוּן shanún @hand ⇔ schneid(ig)  
+𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam  
+𓋴 𓇮 𓂧 𓌪 | sharp, effective, skilled | sharpth  
+𓋴 𓇮 𓂧 𓈋 𓅱 𓀭 | Sopd (god) |  SuPiter Captaîn Copth shepherd  𒉺𒇻 SIPAD šìp  
 
 dagger Dolch dork dirk (knife) ⇔ dick [[𓂸]][𓂭](𓂭) zeigen tick [[causative]] sTick  *(s)teyg-  
 
@@ -100,7 +100,7 @@ T35 𓌱   knif    mess    'butcher''s knife'
 
 dagger ⇔ 𓈔 Keil?  
 
-# 𓇮 dirk > dagger
+# 𓇮 dirk > dagger  
 
    thorn, spine   𓋴  𓂋  𓏏  𓇮  
 sarit > שית shayit  
@@ -110,7 +110,7 @@ sarit ⇔ šastrī
 𓋴 𓆑 𓏏 𓌪 | knife | SNT,CVT,SVK,CVK SAX сэ     seax šastrī! savik סַכִּין scian@Irish skin sowu@Paraguay  
 𓋴 𓆑 𓏏 𓌪 | knife | Schnitt,knaiv…++ Sachsen سِكِّين sikkīn⇔sickle^^ चाक़ू CVT>couteau cãtsut 𓋴𓆑 Sensen  
 
-# stechen stick (s)Tick
+# stechen stick (s)Tick  
     *(s)tig-yé-ti (ye-present)[2]  
         Proto-Hellenic: *stiďďō  
             Ancient Greek: στίζω (stízō)  
@@ -166,9 +166,9 @@ Irish: dochar = harm
 Kush: dagaal = fight  
 
 
-# dig stick
+# dig stick  
 
 թիակ tʿiak 铁锹 tiěqiāo “shovel”  
 
-# digit
+# digit  
 𓂭 𓂷  

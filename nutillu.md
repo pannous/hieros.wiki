@@ -1,4 +1,4 @@
-# nutillu
+# nutillu  
 
 √𓂜 negation / removal of part of a character  
 
@@ -14,5 +14,5 @@ Not represented in Unicode are many signs which underwent significant simplifica
 ![](https://upload.turkcewiki.org/wikipedia/commons/thumb/f/f9/Cuneiform_evolution_from_archaic_script.jpg/435px-Cuneiform_evolution_from_archaic_script.jpg)  
 
 …  
-# atomization:
+# atomization:  
 𐎍 Ugarit Letter R/L < RI [[𒊑]] IR [[𒅕]] …  

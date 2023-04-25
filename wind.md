@@ -2,57 +2,57 @@
 
 𓊡 ⋍ [[𒆤]]  
 
-# wind 𓊡 𓊝
+# wind 𓊡 𓊝  
 𓅱 𓏏 𓊡 #wⁿt •wind!  
-𓋁 𓃀 𓏏 𓊡 the East Wind  Thai-Feng ~ 东风 大风 太风 tàifēng 𓊡 𓏲 #ṯꜣw typhoon 
-𓃀 𓏏 𓊡 Phoenit <> [[Phoenix]]
-凤 feng Phoenix <> 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan
+𓋁 𓃀 𓏏 𓊡 the East Wind  Thai-Feng ⋍ 东风 大风 太风 tàifēng 𓊡 𓏲 #ṯꜣw typhoon  
+𓃀 𓏏 𓊡 Phoenit ⇔ [[Phoenix]]  
+凤 feng Phoenix ⇔ 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan  
 𓊡 𓅱 vent (silent t)  
-𓊡 𓏲 •wind < [[bent]] in 𓃀 𓏏 𓊡
-𓏃 𓈖 𓏏 𓊝 sail upstream, travel southward <> 𓋴 𓊪 𓈖 𓂝 𓊛  spinᵈ 
+𓊡 𓏲 •wind < [[bent]] in 𓃀 𓏏 𓊡  
+𓏃 𓈖 𓏏 𓊝 sail upstream, travel southward ⇔ 𓋴 𓊪 𓈖 𓂝 𓊛  spinᵈ  
 
 
-𒇥 bu₄ 
-𒇧 bu₅  √pust
-𒇧 bul  "blow"
-𒇡 bul₅ [[blow]]
-𒇌 bun Böen [[wind]] 𒅎 𒇌 𒇍 𒇎
+𒇥 bu₄  
+𒇧 bu₅  √pust  
+𒇧 bul  "blow"  
+𒇡 bul₅ [[blow]]  
+𒇌 bun Böen [[wind]] 𒅎 𒇌 𒇍 𒇎  
 
-# tornado
+# tornado  
 𓊡 𓏲 #ṯꜣw 𒅎 TU tahoː@Brahui #ṯꜣw •thawa? тӧв töv@Uralic tuul Karelian: tuuli √turn? tornado  
-𓊡 𓏲 #ṯꜣw 大风 太风 tàifēng 𓊡
-𓊡 𓏲 #ṯꜣw ⇔ 𓅱 𓏏 𓊡, 𓊡 𓅱 wind reverse 
+𓊡 𓏲 #ṯꜣw 大风 太风 tàifēng 𓊡  
+𓊡 𓏲 #ṯꜣw ⇔ 𓅱 𓏏 𓊡, 𓊡 𓅱 wind reverse  
 
-# storm çorᵐ
+# storm çorᵐ  
 𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  
-𓈙 𓆄 𓅱 𓀭 | Shuʳ | "Air" < "Sky" God <> 𓆄 𓅱 𓇳 sun [[Salam]] 
-𒊭𒊒 	šaru wind
+𓈙 𓆄 𓅱 𓀭 | Shuʳ | "Air" < "Sky" God ⇔ 𓆄 𓅱 𓇳 sun [[Salam]]  
+𒊭𒊒 	šaru wind  
 
 𒊬𒈤𒋗𒋾 	šar meḫ šuti  
 𒊬𒈤𒋗𒋾 	south wind  
 
 𒅎 ᵡIMᶥ քամի kʿami  wind  
 
-𒅑
+𒅑  
 
-𒅒 Windrose
+𒅒 Windrose  
 
-# cruise
-𓐍 𓋴 𓍙 𓆑 𓏏 𓊛 	[[sail]] upstream 	cruise…
-𓐍 𓋴 𓍚 𓇋 𓇋 𓏏 𓊛 
+# cruise  
+𓐍 𓋴 𓍙 𓆑 𓏏 𓊛 	[[sail]] upstream 	cruise…  
+𓐍 𓋴 𓍚 𓇋 𓇋 𓏏 𓊛  
 
-# kamin?
+# kamin?  
 𒅒 wind rose ⇔  
 𒅎 ᵡINM ἄνεμος ánemos “wind, breeze”  
 𒅎 ᵡIMᶥ քամի kʿami  wind  
 𒅎 ᵡIMᶥⁿ 𒋛𒈨𒅔 si-me-in “air”	салгын salgın@Turk/Mongol  
 
-# levante
-𓋁 𓃀 𓏏 𓊡 | the east wind 
+# levante  
+𓋁 𓃀 𓏏 𓊡 | the east wind  
 𓋁 𓊡 𓏏 | the east wind | le Vente @ [[Levante]]  
 
 
-# wind#2
+# wind#2  
 Wind strong Romance / Germanic root  
 
 𓊡[[𓏲]] ventᵘˢ [[wind]] < પવન pavan पवन pavana [[PAN]](gale) @ [[PUNT]] bend  
@@ -204,34 +204,34 @@ KUR
 𒊏𒈠𒉡 	ra-ma-nu ⇔ ʳāñme ⇔ 𒅎 ᵡINM ἄνεμος ánemos, “wind, breeze”  
 𒊏𒈠𒉡 	self  
 
-Phoenix 凤 feng < 烏 隹 𓄿 [[π]]nix < [[niao]] 鸟 𓈖𓇋𓅱𓅦
+Phoenix 凤 feng < 烏 隹 𓄿 [[π]]nix < [[niao]] 鸟 𓈖𓇋𓅱𓅦  
 
-# sailors
-𓂙 𓈖 𓏌 𓅱 𓀀 
-𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 	sailors, workmen 	Afrikan < Ap.Row <> Hapiru
+# sailors  
+𓂙 𓈖 𓏌 𓅱 𓀀  
+𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 	sailors, workmen 	Afrikan < Ap.Row ⇔ Hapiru  
 
-rızgar @ Zazaki
+rızgar @ Zazaki  
 
 
-𒌉𒁍𒌅 	tur-bu-ˢtu <> tornado d'bust sturm
-𒌉𒁍𒌅 	dust (storm)
+𒌉𒁍𒌅 	tur-bu-ˢtu ⇔ tornado d'bust sturm  
+𒌉𒁍𒌅 	dust (storm)  
 
-𒀀𒌑𒋗𒌅 	a-šam-šu-tu™ ashen-storm
-𒀀𒌑𒋗𒌅 	dust storm
+𒀀𒌑𒋗𒌅 	a-šam-šu-tu™ ashen-storm  
+𒀀𒌑𒋗𒌅 	dust storm  
 
-𒆪𒌓𒊒 qu-ut-ru | “smoke” | 𓈎 𓂋 𓂋 𓊡 | storm-cloud | coort@LAT
-𒆪𒌓𒊒 qu-iti-rs kotiskon “smoke” @Bolivia ---
+𒆪𒌓𒊒 qu-ut-ru | “smoke” | 𓈎 𓂋 𓂋 𓊡 | storm-cloud | coort@LAT  
+𒆪𒌓𒊒 qu-iti-rs kotiskon “smoke” @Bolivia ---  
 
-𒅎 IM 
+𒅎 IM  
 
-𒈬𒊒 	mu-ruⁿ µrain
-𒈬𒊒 	rainstorm @ mare <?> 𐎂𐎌𐎎 gšm Guss
+𒈬𒊒 	mu-ruⁿ µrain  
+𒈬𒊒 	rainstorm @ mare <?> 𐎂𐎌𐎎 gšm Guss  
 
-𒈨𒄷 	me-ḫu @ mare
-𒈨𒄷 	storm
+𒈨𒄷 	me-ḫu @ mare  
+𒈨𒄷 	storm  
 
-𒊏𒁺 	ra-du Radau +++?
-𒊏𒁺 	cloudburst, rainstorm  <> raindrop
+𒊏𒁺 	ra-du Radau +++?  
+𒊏𒁺 	cloudburst, rainstorm  ⇔ raindrop  
 
-𒅎𒅆𒌨𒇻 	destructive wind
-𒅎𒅆𒌨𒇻 	ᵡim-ḫul-lu χεῖμα kheîma winter / frost, cold / storm, tempest / calamity, distress, suffering
+𒅎𒅆𒌨𒇻 	destructive wind  
+𒅎𒅆𒌨𒇻 	ᵡim-ḫul-lu χεῖμα kheîma winter / frost, cold / storm, tempest / calamity, distress, suffering  

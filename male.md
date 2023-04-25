@@ -8,4 +8,4 @@ mêre mare ≠ male mule
 
 𒉢 NU nü ≠ نر nar ⇔ nan 男  
 
-𒉢 duri <> [[dura]] virile #zikaru "male"
+𒉢 duri ⇔ [[dura]] virile #zikaru "male"  
