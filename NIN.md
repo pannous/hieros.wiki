@@ -7,4 +7,7 @@
 [[UM]] [[𒌝]] woman [[𒌝]]𒈠 Oma  
 [[𒉣]] NUN [[𒉪]] [[𒉩]]  
 
+# first lady
+𒎏 ereš 1ˢᵗ 𒁮 dame 𒂖	EL el
+𒎐 𒎏 𒊪 𒊩𒌆  SAL.TUG₂ 
 

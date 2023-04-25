@@ -14,6 +14,10 @@ ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord o
 𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹 𒂞 𒆠 𒄊 𒀴 𒈣𒋾 𒉏𒆠
 Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam" 
 
+
+𒉺𒋼𒋛𒃻 	PA.TE.SI.GAR ensix	 	
+𒃻𒉺𒋼𒋛 	GAR.PA.TE.SI ensiₓ	 	
+
 Puzur > 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) 
 
 𓅭𓇳 ⇔ 𒊕;𒊭𒀝;𒃻𒀝;𒃻𒀝𒄀 šak; ša-ak; šá-ak; šá-ag-gi	 Sönke sonᵏ ⇔ [[Ensi]] könig [[king]]  

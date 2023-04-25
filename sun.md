@@ -10,7 +10,7 @@
 
 
 
-# SOL > HEL  
+# SOL > HEL
 𒄭𒀭 HA •Hel  
 𒄭 güne 🌞 ≈  
 𒄭 GAL гола gola ⲕⲁⲗ ⲕⲉⲗⲓ keli **knee**  
@@ -20,13 +20,16 @@
 
 𒀭𒌓 Šamaš  
 
+𒂍𒎌 ˢemeš 	𒉊 ˢemeš₂ 	SUMMER 𒂍𒈨𒌍 ˢe₂-me-eš semester  Akk. 𒉊 ˢummuʳ (𒂍 ˢe •SE ⋍ [[𒊓]] SA )
+
+
 𒄢	SUN2 sún  
 𒁔	SUN5  
 𒆗	SUN7  
 𒀀𒀭 ŠEĜ3	 /seng/ (ver)sängen  
 𒀀𒀭 ŠEĜ3 še7 šèg? šemₓ ≈ Šamaš  
 
-# Sun [[season]]  
+# Sun [[season]]
 𒈬 šattum sannat ሰነት sänät 𐎌𐎐𐎚 šnt [šanatu](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C5%A1anat-)  
 
 
@@ -49,9 +52,9 @@
 
 𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God ⇔ Salam (peaceful)  
 
-# SUN ⇔ [[SHINE]] 𔗵  
+# SUN ⇔ [[SHINE]] 𔗵
 
-# SUN ⇔ Stern 𓇼  
+# SUN ⇔ Stern 𓇼
 𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” "Shamash is the planet Saturn"  
 
 𒄭 ḪI •HEL 𒄭 ŠAR₂ 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60 [[𓐍]] CHR •circle  KUR [[𓊖]] …  
@@ -62,7 +65,7 @@
 𒈾𒄭𒋾 na-hi-ti  𒀭𒌓 AN.UTU  
 𒈾𒄷𒋼	na-hu-te  𒀭𒌓 AN.UTU  > sun => Tarhunt Tarḫunt Tarḫunz Tarḫunna Teshub"  
 
-# Sarah 𓊃𓅱𓇳  
+# Sarah 𓊃𓅱𓇳
 𓊃𓅱𓇳 #śwʳᵃ #śwⁿ 𔗆 sa₄ sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
@@ -71,11 +74,11 @@
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / shade ☑  
 
 
-# jaune  
+# jaune
 ʃɪŋarɪn shiñarᵒⁿ! suwayan	sary sarı™ "yellow" ⇔ sárga Sára™ 🌞 Sem,Turk   keldaine⋍geld,gold sar=green 🗸  
 zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 yellow, white, bright  
 
-# gyne  
+# gyne
 gün  
 Sarah … vs son  
 
@@ -209,25 +212,25 @@ sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹!
 
 𓋴 𓅓 𓋴 𓅱 𓀀 | elder, eldest| Samsonior > [[senior]]  
 
-# dry  
+# dry
 𓇶 | dry, dried | dray drei [[3]] 𓇶 > ray 𓇳 ra  
 [[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
 🌞 gün ⇔ 干 gān  
 
-# sun ⇔ fire  
+# sun ⇔ fire
 𒌓 PIᴿ PIR₂  
 
-# burn ⇔ bright  
+# burn ⇔ bright
 𒌓 PIᴿ PIR₂  
 
-# sun ≈ stone ?  
+# sun ≈ stone ?
 𒎎 [[𒌓]][[𒉌]] سینگ sing 𐫀𐫘𐫗𐫃 "stone"  
 𒎎 [[𒌓]][[𒉌]] ☼ solana ≈ शिला śilā "stone" ⇔ silicone silex “flint, silica” 𒊩 SAL  
 𒎎 [[𒌓]][[𒉌]] bir.nit "burned" •bini™ 𐤀𐤁𐤍 ʾbn > אֶבֶן éven® 𓇋 𓈖 𓂋 𓊌 vνnir "stone"  
 𒎎 [[𒌓]][[𒉌]] 𓇶 rocaᵒⁿ rock "stone" ⇔ trocken 𓇶 | dry  
 𒎎 [[𒌓]][[𒉌]] ☼ gün ≈ khẽnẽ "stone" جندل cendel ⇔ candle  
 
-# old sun : paleo šamaš  
+# old sun : paleo šamaš
 𒌓 ≈ 𒁓 in 𒌓𒋗𒈬 𒁓𒋗𒈬 par-šu-muⁿ pur-šu-mu [[old]] [[person]] पुराण purāṇa  
 
 suk  

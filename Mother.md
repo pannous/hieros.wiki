@@ -7,6 +7,16 @@
 
 𐎶𐎠𐎫𐎠 (m-a-t-a /mātā/)
 
+eme2 	𒌝𒈨 	|UM.ME| Amme "wet nurse" Akk. mušēniqtu
+emeda 	𒌝𒈨 	Amme, mother
+ummeda 	𒌝𒈨 	Amme, mother
+emedada 	𒌝𒈨𒁕 	Amme, mother
+ummedada 	𒌝𒈨𒁕 	Amme, mother
+emeda3 		𒎘𒁕 	Amme, mother
+emeda   	𒌼𒈨𒁕 	Amme, mother
+
+
+
 𓅐 𓏏 𓁐   mother|Mut.IA ⲙⲁⲥ ⲙⲁⲩ magt  
 𓅐 𓂋 𓏏 𓁐   mother [[nature]] (vulture)  
 𓄟 𓋴 𓏏 𓁒  maestra / mesther / mother mistress  (Marista?) ⲙⲁⲥ  

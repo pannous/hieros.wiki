@@ -28,6 +28,7 @@
 
 𓃀 𓈎 [[𓆭]]	bright ⇔ birch (bagum Baum) Buche <>  𓏐 ≈ 白 ≈ 𓆇 •Buchegger "acorn" <> 𒌐 𒉭
 
+𓋴 𓃀 𓇼 𓏤 | •[[bright]] | •white "wise" sophists 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος 
 
 [[bright]] B-R-T > B-L-T balt bald > beyaz (turk) abyat (semitic) 白的 baide white  
 (Al)L-B.[T](de)/[Q](de) > [[levante]] levkos lykos light lacu 𓃀𓈎𓆭 valk valg black bleach...  

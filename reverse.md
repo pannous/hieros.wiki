@@ -192,3 +192,7 @@ cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))
 𒀭𒌫 ᶞan-ʰur2  "horizon"  
 
 𒊩 MUN νύμφα númpha "bride" [[reverse]]
+
+𒃦   GA₂×ŠE+TUR ≈ ŠE×GA₂+TUR ≈ EŠ.AG+TUR esaĝtur !!  
+
+enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku

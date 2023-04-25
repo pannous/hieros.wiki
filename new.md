@@ -22,6 +22,8 @@ new moon 𓊪 𓊃 𓂧 𓈖 𓇷 ⇔ 𓊪 𓋴 𓆓 “nine” •pičid > ви
 
 𒂊𒁲𒋗 	| new | ᵏe-de-šu חָדָשׁ khadásh [[ge]]tāzā ताज़ा керда kerdas !  
 
+𒉣 nuĝₓ ≈ nung ≈ NUN <> new, young?
+
 ⲕⲉⲛⲏ, ⲕⲉⲛⲟⲥ ↔ ⲕⲁⲓⲛⲟⲥ  ⲕⲉ/ⲕⲁⲓ? new  <⇔>  
 ⲍⲉⲛⲉⲁ   🇬🇷 f. new, recent : genea [[ge]]new the new genial  
 ⲍⲉⲛⲉⲁ   🇬🇷 f. race, family, generation ↔ genos, kin  

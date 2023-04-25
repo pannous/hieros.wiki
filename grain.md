@@ -75,3 +75,8 @@ Dagan 𒀭𒁕[[𒃶]] Deo Grain, GAN, KAN ḫé 𒃶
 
 𒌋𒈛𒄷 	u-ruḫ-ḫu "hair"  ( ⋍grass see 𓇗 )  
 
+𒃦 GA₂×ŠE+TUR ≈ ŠE×GA₂+TUR ≈ EŠ.AG+TUR esaĝtur reverse permutated
+𒃦 esaĝtur [[guard]] granary 
+
+esaĝ      𒃥   GA₂×ŠE granary
+esaĝtur   𒃦   GA₂×ŠE+TUR "grain-store" 

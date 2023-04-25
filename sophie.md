@@ -15,6 +15,8 @@
 𓋴 𓃀 𓇼 𓏤 | scolars | super duper ⇔ 𒁾𒉿  ṭup-pi 𒁾𒊬𒊒 tup-šar-ru  ء د ب ʾ-d-b [[top]] 𓋴 𓃀 𓇼 sharp≈ spitz 𓇮  
 𓋴 𓃀 𓇼 𓏤 | scolars | ⇔  
 
+𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος "wise" <> white
+
 𒈨𒊏𒀀𒋾 sip-ra-a-ti supraty "instructions" 𓋴 𓃀 𓇼 𓄿 𓇋 𓇋 𓏛 𓏏 | teachings | speaking sbꜣyt 𓋴 𓃹 𓏪 
 
 סָפַר sāp̄ar, “to count”  

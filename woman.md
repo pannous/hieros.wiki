@@ -6,3 +6,5 @@
 𓃀𓈞𓄑 brünze bronze  
 
 MUNUS [[𒊩]] mônga, manga (E) miniŋá muta ma @ Bantu  
+
+eme2 	𒌝𒈨 |UM.ME| Amme "wet nurse" Akk. mušēniqtu

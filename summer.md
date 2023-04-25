@@ -1,6 +1,11 @@
 # summer
 
+𒀭𒌓 Šamaš  
+
 𓈙 𓈗 𓇳 | Summer (season) | #šmw “Harvest” ShaMarRa summer schumera ☑ [[𒌓]] Shamash  
+
+𒉊 ˢemeš2 	𒂍 𒎌 ˢemeš 	SUMMER 𒂍𒈨𒌍 ˢe₂-me-eš;  Akk. 𒉊 ˢummuʳ
+
 
 𒆥𒋢 	qe-suᵐᵃ qesu[[ma]]  
 𒆥𒋢 	qe-su קַיִץ qáyiṣ “summer; heat” +++  
@@ -14,3 +19,8 @@
 𔕿 •Messer ma.uššaʳ  ⇔ 𔕺 summer measure 𓆳  
 
 see [[sun]]  
+
+
+𒉊 nyár ≈ NE.RA
+
+गर्मी garmī <> charm

@@ -5,6 +5,7 @@
 [[𒈦]] MAŠ mushù ĝeš [[𒄑]]𒈦 gişşu "tree" ⇔ mushù 木树 mes-tree  
 [[𒈦]]≠[[𒑏]] = 1/2 meš meso middle Mitte [[µ]]Ti [[𓏶]] [[𓄟]] Mes (Tree of life) [[𒄑]] vs  
 [[𒈨𒌍]] MES masses mehrzahl Massen  ⇔ [[𒅔]]  
+[[𒈩]] mesa ≈ table 𒁾
 
 # plural confused in
 𓄟 𓋴 ≈ 𒌉𒎌 #mariˢ ≈ Marias Marien [[𓆣]]

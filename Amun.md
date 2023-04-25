@@ -19,6 +19,8 @@ adam ⇔ red crown
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ  
 𓊿 West 𓋀𓏏𓏏𓈉 ⇔ mount?  
 
+𒃞 men •gmen g+m+en ᵍammon Amun
+𒃞 ᶠera₃ [[Führer]]
 
  mayor founding figure(s) of egyptian mythology and subsequently the old testament  
 
