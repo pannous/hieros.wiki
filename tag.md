@@ -8,6 +8,8 @@ tag < [[track]]
 
 𒋾 TIᵍʳ taxon τάξις táxis "order" <> 𓐮 τόξον tóxon “bow” vs arrow
 
+𒋳	TAG thigh ≈ 𒌇𒈾 tuk-na [[Tuch]]
+
 [[𒋳]] 𓏏𓉔𓂾	touch,attack  
 
 𓋲 [[Tuch]] textile 𓋲 󴙡 󴙢  
@@ -19,6 +21,9 @@ tag < [[track]]
 [[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati  
 𒌇𒈾   tuk-na   "wool"@Elamite  
 𒌇𒆠𒈨 tuk-ki-me "wool"  
+
+
+
 
 𒋼  TEĜ3 •attach (Akk. ţehû)  
 [[𒋼]]  TEĜ [[tag]] : ornament !  

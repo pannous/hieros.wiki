@@ -6,6 +6,9 @@
 
 𔗒 hair > ʰarriš @ Berber  
 
+hursaĝ  	𒉺𒂅 	√hair:barber 𒉺
+hamanzer 	𒉺𒅁 	√hair:combed
+
 𓁸 θρίξ THER / DREGS 3  >  
 
 𓁸 ≈ 𒋃  

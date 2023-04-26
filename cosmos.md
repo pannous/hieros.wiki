@@ -8,6 +8,8 @@
 𒆕 𒋡𒊑 qaqari ǦEOR 𒋡𒊑𒆕 •ᴳERDE
 
 𒄒𒋥 kib-rat four quarters of the cosmos
+𒅆𒆳 halib  Halbwelt hell! "Netherworld" Akk. irkala
+
 
 In the Egyptian [cosmos](kish) and geography,  
 duality [𓈋](𓈋)[𓈇](𓈇)[𓅒](𓅒)  
