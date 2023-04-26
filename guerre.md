@@ -8,8 +8,11 @@
 𒅅𒆠𒊒  ik-ki-ru guerre, be hostile
 𒃼 GAR ≈ guerre in 𒃼𒋥 qar-rad ᵍwarrior
 𒃼𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  
+𒆠𒆘  karaš 	√guerre "military camp" Akk. karāšu
 𒄿𒄀𒊏 i-gi-ra make war
 𒍚𒆜 #guana  "battle" guernica (ligature)
+
+
 
 𒈙	GUG5 "Krieg, Kampf" (𒈗 King vs King)
 

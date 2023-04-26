@@ -11,6 +11,7 @@
 
 
 # SOL > HEL
+𒁲 solᶥᵐ silim [[salam]] ☮ 𒊩
 𒄭𒀭 HA •Hel  
 𒄭 güne 🌞 ≈ 𒋙𒀭 |ŠU₂.AN| kunga2 < 𒌓 kum4 •charm "(be) hot"
 
