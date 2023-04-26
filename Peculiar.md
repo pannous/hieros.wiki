@@ -1,4 +1,4 @@
-# Peculiar  
+# Peculiar
 
 The peculiar P⇔K connection of PIE is well attested through the [[Indus]] association of  
 𓆣 𓐍𓊪𓂋𓂋 Käfer with the abstract letter kappa:  
@@ -102,3 +102,7 @@ LU₅ 	𒈜 LIK λύκος lúkos
 
 𒀠 ᵇAL ≈ 𒀡 bal₃ 𒀦 bal₄ Beil [[Keil]] [[peculiar]]  
 𒀠 ᵍAL < CAL [[Keil]]  𒀠𒇻 ᶜal-lu kájlo “hoe”  
+
+
+Typical PIE [[peculiar]] qᵛ => f
+qırmısqa ≈ formaica  ( [[ant]] )

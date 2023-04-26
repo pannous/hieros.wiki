@@ -19,7 +19,7 @@
 [[𒄯]] Ḫar Ḫur UR [[𓊖]] 𒄯𒊒  ḫur-ru hole < Kuhle < KUR  
 [[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú 𒃼 GAR 
 [[𔗜]] ku® 𓏓  
-[[𒆸]] [GUR]⁴(gur)4 KÙR Karo 口 kǒu Quader κύβος cube  
+[[𒆸]] KUR₄ KÙR Karo 口 kǒu Quader square κύβος cube  
 [[𒇀]] gigir 𒇥 gigir2 𒄑𒇥 [[chariot]] 𒇀 ≈ 𒆸𒁁 KUR₄baṭ ≈ 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 
 [[𒄥]] GUR⁴  
 [[𒈖]] GAR 𒃼 𒄫 
