@@ -196,3 +196,6 @@ cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))
 𒃦   GA₂×ŠE+TUR ≈ ŠE×GA₂+TUR ≈ EŠ.AG+TUR esaĝtur !!  
 
 enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
+
+
+𒊾 ŠEG₉=kiši "ant"

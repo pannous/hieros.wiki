@@ -4,6 +4,7 @@
 𓏏  
 𓊓  
 𓍒 Tűz  
+𓇿 ta 𓇾 terra
 
 𒁴𒈬 	tim-mu •TURM  
 𒁴𒌅 	dim-tu tower ☑  

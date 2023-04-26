@@ -166,6 +166,7 @@ Hypothisis: Softening ?
 𒊭 ša < tha < 𒋗 šu + TA 𒋫  
 
 Hypothisis: add round 'R' sound? gunûr grunû ?  
+𒊔 saĝ gunu [[𒊕]] => 𒊨 šur2
 KIR 𒄫 cry <= [[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]  
 𒅊 IGI-gunû = AGAR4 green (eye) [[𒅆]][[𒆦]]  
 [[𒁺]]𒆦 => 𒁼  Saat => source  

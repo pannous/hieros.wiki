@@ -24,3 +24,6 @@ bock > αἴξ ?
 𒋢𒈝𒄷 	a long-fleeced sheep, a sheepskin garment  
 
 𒋡𒊑;𒋡𒊑𒊑	kari; qa-ri; qa-ri-ri	"lamb" < [[capre]]
+
+𒊩𒃢 kir11 capre "lamb"
+

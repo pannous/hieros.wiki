@@ -17,3 +17,4 @@
 
 grain : corn зерне́ zjernjé အဆန် hcan धान्य dhānya дән dän дон don  
 
+kiraši 	𒀾𒀀𒀭 	Gersten Bier  𒆠𒊏𒅆 Gerste "emmer"

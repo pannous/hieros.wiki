@@ -12,7 +12,8 @@
 
 # SOL > HEL
 𒄭𒀭 HA •Hel  
-𒄭 güne 🌞 ≈  
+𒄭 güne 🌞 ≈ 𒋙𒀭 |ŠU₂.AN| kunga2 < 𒌓 kum4 •charm "(be) hot"
+
 𒄭 GAL гола gola ⲕⲁⲗ ⲕⲉⲗⲓ keli **knee**  
 
 🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
@@ -64,6 +65,9 @@
 𒈾𒄴 𒄷𒌦𒋼  sun 	na-hˢhu-un-te  ^^  
 𒈾𒄭𒋾 na-hi-ti  𒀭𒌓 AN.UTU  
 𒈾𒄷𒋼	na-hu-te  𒀭𒌓 AN.UTU  > sun => Tarhunt Tarḫunt Tarḫunz Tarḫunna Teshub"  
+
+𓇳 gün ≈ 𒉺 kun2 	(shine)bright
+
 
 # Sarah 𓊃𓅱𓇳
 𓊃𓅱𓇳 #śwʳᵃ #śwⁿ 𔗆 sa₄ sun ⵙⵉⵏ sin [[ⵙ]]  

@@ -160,6 +160,8 @@ bad ⇔ ominous abominiation
 𓅪  
 ⲉⲛϣⲁϣⲓ 	 be like gall, bitter ↔ Schwalbe ϣⲁ gull ϣⲁϣⲓ scheiß;)  
 
+𒈪 GIG kukku₅ 𒈪𒈪 kuku₁₀ kaka κακο = dark => [[bad]]
+
 # false, wrong
 𒊬𒊒 | false | 	šar-ru  
 𒊬𒊒 | false |	šaru ცრუ cru  

@@ -3,6 +3,7 @@
 [𓎃](𓎃)  
 [[𓊮]] | be warm, hot, have fever, become feverish |  
 [[𒉘]] EM3 •charm  
+𒌓 kum4 •charm "(be) hot"
 
 𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i)  
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  

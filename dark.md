@@ -11,6 +11,8 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 𓋴 𓈖 𓎡 𓎡 𓅱 𓇰 |  darkness | 🌞 sinking  
 𓊃 𓈖 𓎡 | darkness, obscurity | Dunkel sunk  
 
+𒈪 GIG kukku₅ 𒈪𒈪 kuku₁₀ kaka κακο = dark => [[bad]]
+
 𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ  
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
 𓎡𓎡𓇰 < 𒈪 kako 𒂊𒆠𒇻 ᵏe-ke-lu “dark”  

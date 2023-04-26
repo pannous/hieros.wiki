@@ -30,4 +30,4 @@ caper capra •gabros •kaɸrāxs •hafraz •kápros κάπρος •kápras 
 𒉺𒁣 gabar kapar #kaparru Keeper guard  
 
 
-
+𒊩𒃢 kir11 capre "lamb"

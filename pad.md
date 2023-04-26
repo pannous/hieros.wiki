@@ -1,3 +1,5 @@
+𒉻 PAD ≈ 𒃻 ≈ 𓆰 [[phyto]]
+
 𐦈 PAD [𓊪](𓊪) a [Wanderword](Wanderword)  
 
 [[𓃀]] pod  

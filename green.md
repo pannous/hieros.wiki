@@ -5,6 +5,8 @@
 𓎡 𓄿 𓅱 | çarun | GREEN | GRÜN/𒊬kiri*/κρῑ́νω/𒊬šar/sharun 𓆶/𓆴!𓇅𓇆 rejuvenate ⋍ 𓍯𓆓𓇅𓅱 ⋍ 𓍱𓇆 !?  𓋴𓇅𓆓 ⇨REIN  
 𓎡 𓄿 𓅱 | yaraq | GREEN | RTL: 𓅱𓄿𓎡 verdge viridis (old 𓎡 Tasse)  
 
+𒂁 	kurun √grün "good" √grund?  
+
 𓎡 𓄿 𓅱|carun|GREEN/GRÜN|kore@Hausa κρῑ́νω 𒊬kiri 𒊬šar/sharun [[𒅊]]  
 𓎼 𓈖 𓏌 𓏲 𓆱 𓏥 | branch | grein@Norse ⇔ “green” 𓂋 𓈖  
 𓂋 𓈖 𓊪 𓇋 𓇋 𓏏||herbs, vegetables|green-phyto! < corn-pit  

@@ -2,3 +2,5 @@
 
 akar	¿ 	gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu
 
+
+𒆕𒋻 kuksu₂	𒋻 kuksu 𒋻 KU KU₅ Egge? ‘gear’ "a garden tool"

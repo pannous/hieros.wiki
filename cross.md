@@ -9,6 +9,7 @@
 
 𔕇 𔕈 𔕆 𐘾 𐀏 [[KA]] 𐊨 Q [[KAR]] [[KUR]]
 
+[[𒆟]] kirid cross
 [[𒆟]] GIR₁₁
 [[𒆜]] KASKAL כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  
 [[𒄃]] GI16  "cross" gilim
