@@ -5,6 +5,12 @@ The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ �
 
 𒀍 = 𒀊𒃲 ešgal •orb erşetu 𒅕𒋛𒌅 	er-se-tu earth[[tum]] Erden  
 
+𒀕 iri11 ⇔ Ur 𒌷 ([[city]]) 𒀕 hiero ≈ Opa : 
+𒀍 𒀊·𒃲 AB·GAL irigal
+𒀍 irigal irrigated earth erşetu
+𒀕 urugal₂ 𒌷𒃲     -''-
+
+
 𒆠𒁴 KI.tim Kurtum > Erden ‘earth’  
 
 [[𒆠]]𒅁𒊏𒀜 𒅕𒁉𒂊 ki-ib-ra-at er-bé-e-em 𓎟 urbis & orbis > kur पृथिवी pṛthivī [whole](pan) earth  

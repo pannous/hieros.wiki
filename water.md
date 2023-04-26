@@ -2,6 +2,8 @@ WATER roots (continuum)
 
 See [𓈗](𓈗) for egyptian variants  
 
+𒀀𒆗  a.kal aquaˡ #illu    
+
 [[𒀀]] mû [[𒈨]] ME maim marine “water” in  
 𒄯𒈝𒆳 𒈨   ḫur-ḫum-mat.me  water -foam [[𒄯]]  
 

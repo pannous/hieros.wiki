@@ -8,6 +8,8 @@
 
 𒌁	TIR trees Tannen Ten 10 𒊺 + Nen 𒉣 twins [[2]] 20 Twenty  
 
+𒄟 𒄑𒄟 𒄑𒃿 𒄑𒄠 𒄑𒋥 𒄑 ildag ildakku тирек tirek adāru "poplar tree"
+
 𒄑𒄷𒊓 tree ծառ t͡sɑr ∋ 𒄷 = 𓅂 թռչուն tʿṙčʿun  طير ṭīr 𒋻𒊒 tarru  
 
 𒄑𒌁 GIŠ.TIR Gestrüpp "forest"  
