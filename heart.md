@@ -11,6 +11,9 @@
 𒊮𒅕 ŠÀ.ER ⋍ शहर śahr саар saar сахар saxar шагьар šahar şəhər шаар şaar শহর śôhôr શહેર śaher शहर śahar شهر шаҳр šahr  
 𒆠 𒅕 KI.ER = core coeur heart *kara@Finnic [[𓊖]] [[KUR]] Akkadian #qereb !  
 
+𒀚 lipiš 	[[Leib]] love:rage, #libbu
+𒀚 şurru ≈ heart
+
 𔘓 coeur ♡ ⇔ corn horn  
 𔗴 heart ⇔ 𔐛 head 𔐚 #FRONS forehead 𔐛  
 
