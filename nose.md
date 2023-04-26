@@ -25,6 +25,11 @@ kiss my feet
 
 𐀩-𐀀	re-aῥίς rhís / ῥῑ́ν rhī́n / Riecher “nose”   ⇔ rhinoceros PSM  𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout  
 
+
+𒋆 RIK RIQ riech : 𒋆 šimᵃˡ : smell, scent, aroma ⇔
+𒌋𒀜 riqū : isim3 "aromatic substance" 
+
+
 𓎡 𓋴 𓅱 𓀓 | bowings | Geste <> kothau Kiss
 
 𒅯 KA x KAK, KIR14 = nose •kirhis :  

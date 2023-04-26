@@ -8,3 +8,12 @@
 𒀀𒇉𒀉𒀉 "the Itite" @ Assurbanipal  
 
 חידקל \ חִדֶּקֶל khidékel Tigris  
+
+
+i7  	𒀀𒇉 		|A.LAGAB×HAL|	id2 
+i8  	𒇉   	|LAGAB×HAL|	id3 
+id2   𒀀𒇉 		|A.LAGAB×HAL|	
+id3  	𒇉 	|LAGAB×HAL|	 
+id6 	𒀀𒇉𒃲	|A.LAGAB×HAL.GAL|	
+id7 	𒀀𒇉𒁲 	|A.LAGAB×HAL.DI|	
+id5 	𒀀

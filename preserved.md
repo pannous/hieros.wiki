@@ -67,3 +67,7 @@ preserved proper nouns:
 also see [[wanderwort]]  
 
 𒁍 gazin{bu}  غُصَيْن  ḡuṣayn "stick"
+
+
+[[𒁼]] išdu = 𒋗𒁺 ŠU.DU 𒁼 išdu إِشَادَة ʔišāda 𐎊𐎒𐎄 ysd ייסוד yesud "foundation, base (of building)".
+

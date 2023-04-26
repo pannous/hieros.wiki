@@ -11,6 +11,10 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 [[bear]]  
 [baryo](heavy) ብሩር bərur  
 
+𒄢 GUL ⇔ gold
+𒄢 SI  ⇔ silver
+𒍐 URUDU 𒍏 URUD Erz
+
 # [[bronze]] ⇔ [[bright]] vs brown
 𓃀 𓈞 𓄑 𓍖 𓈔 𓈓  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓  

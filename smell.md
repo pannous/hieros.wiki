@@ -1,3 +1,6 @@
+𒋆 šimᵃˡ : smell, scent, aroma ⇔  
+𒋆 RIK RIQ Riech reek geruchs- erešu @ 𓂉 raš 𒅕 ir 𒆜 ir7 iro.ma ?
+
 𒂊𒋛𒉡 	ᵍe-se-nu  
 𒂊𒋛𒉡 	to smell  
 
@@ -12,3 +15,4 @@
 [[𓊸]]	snTr	scent 𓐍 𓈖 𓌰 𓐝 𓏮 𓊸 𓏥 smell  
 
 to smell	æмбудын (æmbudyn) ⇔ bud  
+

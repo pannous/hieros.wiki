@@ -34,6 +34,9 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 
 𒂿 etutum 𓎡 𓎡 𓇰 <> 𒌖 itima tenebre
 
+𒌖 itima2 	"darkness" #eţûtu
+𒌖 utima2 	"darkness" #eţûtu
+
 𒋯 ekletu ≈ 𓅱 𓎡 𓇰 ≈ 𓇋 𓅱 𓐍 𓐍 𓇰 𓏥
 𒋯 ekletu ≈ 𓎡 𓎡 𓇰 ⇔ 𒂊𒆠𒇻 e-ke-lu Ekel ocult
 𒋯 ekletu "darkness" <> eclipse

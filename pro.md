@@ -1,4 +1,4 @@
-# pro > par (equal [[pair]])  
+# pro > par (equal [[pair]])
 
 𒉺 •pro > per > PA  
 
@@ -38,7 +38,7 @@ Excessive prefix in myriad similar forms and meanings:
 PU  𒊒 𓂋 pà  
 RUᵇ 𒊒 𓂋 RUⁿ rund [[𓅱]] RU[[™]] rotaᵐ  
 
-# PRO as verb !  
+# PRO as verb !
 
 amīcōs parāre ― befriend ⇔  pariō “to produce” and properus “ready”  
 PIE *per- “produce, procure, bring forward, bring forth” prepare provide furnish comparo apparō purpose  
@@ -86,7 +86,7 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 
 𓂝 𓊪 𓂋 𓐢 𓏜 | provide, equip (with), man (a vessel), aquire, incur (injury) | apropriate? offer aphuire aquire  
 
-# in [[Front]] < im Vor…  
+# in [[Front]] < im Vor…
 𓅓 𓄂 𓏤 mahir 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  ⇔ [[mayor]]  
 
 𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage 𒁍𒊑 buᵗri fodder 𐍆𐍉𐌳𐍂 fōdrą food pābulum ⇔ Fahr Fuhre?  

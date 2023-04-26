@@ -1,5 +1,10 @@
-[𓋳](𓋳) 𐂧 
+[𓋳](𓋳) 
+
+𐂧 
+
+𒌆 I₆ 	衣 yī yǐ Tuch "cloth" [[garment]]
 
 𒀉𒃻  a2-ĝar "part of garment"  
 
 𒀉𒄞𒄷𒌝  a2-gu4-hu-um aguhum "an item of clothing, sash?, blanket?" #patinnu  
+
