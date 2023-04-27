@@ -4,7 +4,6 @@
 
 [[𒁁]] /bař/ brachio brought  
 
-
 𒅆𒅆 BAD₅.BAD₅ dibat > defeat  
 
 𒆠𒆗 bad4 [[Beith]] apītu petra "hard ground"  

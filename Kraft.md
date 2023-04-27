@@ -1,5 +1,7 @@
 # Kraft
 
+𓐍 𓊪 𓈙 𓄗 capability
+
 𓐍 𓊪 𓈙 𓄗 Kraft ( strength, power, strong arm, foreleg, thigh, arm ) ⋆Carpus  [[𓂡]] [[𓂝]]  ⇔ [[grab]]  
 
 𓐍 𓊪 𓈙 𓄗 •krapus : Krafts > *kret- “strong, powerful”  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 xratu [[α]]=ƒa  
@@ -9,10 +11,13 @@
 
 𓐍 𓂋 𓊪 𓂥 𓄣 𓏤 | having authority | ← [[grab]] controll crown  
 
+𓐍 𒆜 𒄒 𒆙 𒉫 𒌩 力 lìrum •l'virum "force" ( KASKAL GIŠ%GIŠ KAL%KAL Kraft )
+
 1. 𓆣 **Käfer** 𓐍 𓊪 𓂋 𓂋 𓆣 #k-ph-r-r Körper Kraft craft creation
 
 𓐍𓆑𓅱 Khafra Khufu=Cheops Suphis Chnoubos dedicated to the god Khnum 𓃝 𓄅 Khnum 𓋉 khem 
 𓐍𓆑𓅱 Khufu® <> Kraft creation and growth
+
 
 𓂧 𓄿 𓇋  χειρόομαι kheiróo[mai](make) (subdue)  
 𓂧 𓄿 𓇋 𓂋 𓌗 𓀜  կառավարել kaṙavarel (control)  ⇔ κρατέω kratéō √[[car]]  
@@ -68,8 +73,8 @@ nike
 𓋴 𓄊 𓂋 𓂡 ⇔ زەبر zebir : force  
 𓋴 𓄊 𓂋 𓂡 ⇔ զորություն zorutʿyun  •zorition  
 
-
-Kraft > قُوَّات quwwāt قُوَّة [quwwa™ ](https://en.wiktionary.org/wiki/%D9%82%D9%88%D8%A9#Arabic)  
+𓐍 𓊪 𓈙 𓄗 Kraft  > 
+قُوَّات quwwāt قُوَّة [quwwa™ ](https://en.wiktionary.org/wiki/%D9%82%D9%88%D8%A9#Arabic)  
 → Azerbaijani: qüvvət  
 → Ottoman Turkish: قوت  
     Turkish: kuvvet  
