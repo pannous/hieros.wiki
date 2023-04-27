@@ -290,3 +290,6 @@ In recent years, a list of 42 Positive Ideals was compiled by a group of prieste
 𓁦 𓋬 𓐒 | accurate | natančen
 𓁦 𓋬 𓐒 | accurate | täsmällinen
 𓁦 𓋬 𓐒 | accurate | 精密な せいみつな, seimitsu na <> 密度 mìdù
+
+
+abaraša  [TRULY]  𒀀𒁀𒊏𒁺  a-ba-ra-ša4  "truly" #abarša <<<<

@@ -42,6 +42,9 @@ See [𓈗](𓈗) for egyptian variants
 𓃀 𓄑 𓈞 𓇋 𓇋 𓏏 𓈉 | firmament | ⇔ [wasser](water)  
 𓄿 𓊃 𓂋 𓏏 𓇯 | heaven, sky | ⇔ [weiß](white) [wasser](water) ⇔ 𓄿 𓊃 𓐎 bald  أَصْلَع ʾaṣlaʿ ⇔ ash  
 
+eau < ab < Ob < ebb < h₂ep > 𒍱 AB×A ABAᵗ a bath
+eau < ab < Ob < Ebbe < Elbe alba (white) 
+
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep- ⇔ ϩⲟⲣⲡ horp “wet”  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| < 𓈎 𓃀 𓃀 𓈗 quib aqua cool pool 𒆸 𒇥 𒇧
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
@@ -185,3 +188,9 @@ PISCES ψάρι Fishar	♓
 
 𒀀𒋰𒄫 a-tap-piš et'happis canal-like
 𒀀𒋰𒄫 a-tap-piš waterphˡiš
+
+aᵇsur 𒀀𒋩  aᵠsur  "to urinate" •pisser/wasser
+
+ʷa'tu  [WASH]  𒀀𒅎;𒀀𒀀𒋗𒉀;𒀀𒋗𒉀  ʷa.tu15 ;  ʷa.tu17 ;  ʷa.tu5  "to wash, bathe" #ramāku 
+
+adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.dag 𑀩𑁂𑀟𑀕 beḍaga boat  𒀀𒁖 AB.PAR₃ ꠜꠥꠞꠣ búra ferry

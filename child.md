@@ -159,3 +159,5 @@ khered ⇔ 𓎼 𓂋 𓀁  خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ
 τέκνον téknon  
 
 Zazaki<PIE qeç diq tut, lorek, doman  
+
+abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reverse <> Göre

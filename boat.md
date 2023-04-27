@@ -8,6 +8,12 @@
 
 # Boat 배 bae (boat / belly) < πορθμεῖον porthmeîon ?
 
+𒀜 ᵇad boat 𒄑𒀜  ĝeš.ad  "log; plank; raft" 
+
+𒀀 𒁖 ba.dag 𑀩𑁂𑀟𑀕 beḍaga  बेडक beḍaka बेड beḍa ٻِيڙِي boat
+𒀀𒁖 adag ≈ ᠠᡩᠠ ada 𒄀𒀀𒁖  gi ʷa-dag  "water raft" :
+𒀀𒁖 AB.PAR₃ ꠜꠥꠞꠣ búra Fähre ferry
+
 shophan 𓊣𓅱[[𓊝]]𓏥 [[𓊝]] shâphoina ال سفينة ship.boat ⇔ 𓊡 phoenix𓆄𓅷𓅠 𓅮fleet  
 
 𒄑𒆤 ˢelapᵒⁿ :

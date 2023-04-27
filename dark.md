@@ -104,3 +104,5 @@ dark ⇔ Dreck @ [[track]]
 𒂄𒇻 	wart, pockmark?  
 
 𒍪𒈬𒊌 /sumug/ smog "darkness"
+
+abbununnu  [DARK DAY]  𒌓𒄷𒄭𒉣  abbununnu  "dark day" #ūmu da'mu dämmer dim dark noon nong 

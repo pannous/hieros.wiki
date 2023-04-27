@@ -11,6 +11,9 @@
 𒊏𒋗 	ra-šu rich, reach, rejoice  
 𒊏𒋗 	celebration, get, rejoicing, rich, to acquire  
 
+𒊏 raᵏ right (hand) in 𒀀𒁇𒊏  a-bar-raᵏ abaraᵏ عرق ʕaraʾ عرق 'araq •rich "sweat" #zūtu sweat
+
+
 𓐍 𓆓 𓇋 𓇋 𓏛 𓏥 | riches | ⇔ Güter goods  
 𓐍 𓏲 𓂧 𓐖 𓏛 𓀀 | richman | Krösos  
 𓐍 𓂤 𓏲 𓂧 𓈔 𓏛 𓏥 𓀀 | richman |  

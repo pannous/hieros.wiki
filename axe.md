@@ -10,6 +10,8 @@
 𒂆 AGA₃ ax  
 𒂇 AGA axe  
 
+
+𒍏𒀉𒀸𒃻  urud a2-aš-ĝar āšĝar "an ax" 
 𒍏𒄩𒍣𒅔 {urud}ha-zi-in "axe" <> adze
 
 Three near perfect matches for “axe”  

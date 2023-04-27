@@ -6,7 +6,8 @@ see [[alpha]] [[cow]] [[taur]]
 𓎡 𓄿 𓅱 𓃾 | cow |  
 𓎼 𓅱 𓃒 | class of bull | gaw PIE *gʷṓws “cow, bull, cattle” :  
 𓂓 𓃒 | Ka-bull | kar gorūpa گاو guruv गोरूप gâv گا ga ցուլ cʿul bull  
-𒁍 bu  bull in  𒀠𒁍 	al-pu 	[[bull]] ox [[𓃓]]  
+𒁍 bu  bull in  𒀠𒁍 	al-pu 	[[bull]] ox [[𓃓]] abur  𒀖𒌫 ab2-ur2  "rear cow" 
+
 
 𓄋 U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  
 

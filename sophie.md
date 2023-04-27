@@ -56,3 +56,5 @@
 𒌝𒈬𒄣     deep-thinking im-[[kopf]];)  
 
 𓋴 𓃀 𓈖 | inseminate | ^^ seminar [[seed]]  
+
+abgal  [SAGE]  𒉣𒈨𒅤;𒉣𒈨  abgal2 ;  abgal  "sage; priest" #apkallu 𒉣𒈨 gnome < gnost!

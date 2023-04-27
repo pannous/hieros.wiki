@@ -5,6 +5,7 @@
 
 𒉢𒁓 buru4 	  	bird of prey ( 𒁓 BUR )  
 𒉢𒅕 buru15 	 	bird of prey  
+𒉢𒁓𒄀𒄷 buru4-sig17 'burusig  < 𒀉𒉢𒁓𒄀𒄷 a2-buru4-sig17 mušen  "a bird" 
 
 [[missing]] __ bibra ≈ 𒋙𒋗 ≈ 𒋙𒆦·𒐀 piper bird  
 
@@ -13,6 +14,7 @@
 𓅭 𓏏 part duck, bird piteri ɸatar [[π]]ṭīr 𓅂 πετεινόν  
 
 𓅭𓏏 πετεινόν **piteri** ɸatar പറവ  పిట్ట (piṭṭa®) putnys Puten Puter [bird](bird) 𓊪[Tier](Tier)  
+
 
 
 # Tier

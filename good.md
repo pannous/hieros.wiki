@@ -171,3 +171,5 @@ gaudium “quiet, inner joy” g¬audium ?
 
 𒐼𒋗 ŠA-ŠU Sessel "furniture" ⇔ Besitz  
 𒐼𒂵 ŠA-GAᵈ Goods  
+
+abbun  [GRAIN]  𒀊𒁍𒈾;𒀊𒁍𒌝  ab-bu-na ;  ab-bu-um  "a qualification of grain" bueno? buena? buem? good

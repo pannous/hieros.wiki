@@ -107,3 +107,5 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 𒇗 bara9 = 𒁈 barag porch ≈ pouch bag Bauch  
 ⇔  
 𒇙 bara6 bright brown? 𒇃 me.en 𒈨𒂗 "a color term"  
+
+𒀊𒌁  paršu < βρότος brótos ab-tir #abtir "gore" Brut > Blut blood

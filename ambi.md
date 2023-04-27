@@ -95,3 +95,4 @@ bein⇔jaMB
 𒀀 mû [[Sumerian]] maim (water) მამა mɑmɑ = father  
 𒀀 ab (water) •hep аб abba = father  
 
+𒌑𒀀𒀀𒋙  u₂ a-bu4-šu2 abušu "plant, bush" #amuššu  ambi

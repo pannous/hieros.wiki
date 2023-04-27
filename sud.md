@@ -1,4 +1,4 @@
-# sud  
+# sud
 
 SUD 𒋤  
 SUD2    𒋥  

@@ -6,6 +6,8 @@ Teil [[2]] [[dual]] entzwei
 
 𒁕 𒇻𒌑 dalû דָּלָה dālā draw water  
 
+𒀉𒉿 a2tal2 a'tal [SPREAD]  "'to spread the arms'" 
+
 𒆸 dil in dilim₃ 𒇌 ≈ 𒆸𒅎  
 𒇥 dul₂/ḫab₂ dull deep(en) ⇔ Teil  
 
