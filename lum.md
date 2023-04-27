@@ -1,6 +1,6 @@
 # lum
 
-𒈝   LUM / gum
+𒈝   LUM / gum / num2
 𒈞   LUM / LUM  
 𒈟   LUM / LUM GAR / GAR  
 𒀀𒈝  A LUM  
