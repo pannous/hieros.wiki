@@ -4,6 +4,8 @@
 𓉔 𓄿 𓏛 𓏥||time|hour  
 𓉔 𓄿 𓅱 𓏛 𓏥||life-time| era < houra  
 
+𒀉 AR ≈ hour "time"
+
 𒌨 𒊏 ur-ra Uhr [hora](https://en.wikipedia.org/wiki/Horae) hour 🌣𓇳: day time  
 
 āra/i- 'time' era Ära @ Luwian ⇔ far (long)  
