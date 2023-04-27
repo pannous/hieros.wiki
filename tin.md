@@ -1,5 +1,7 @@
 Bronzen alloys developed slowly and gradually by first selecting harder [[copper]], then by (sub)conciously adding arsene and finnaly by adding **tin**. We suggest that this development is responsible for linguistic connections between old words for copper and tin.  
 
+[[𒍐]] tu₃ tin
+
 𒀭 ⲑⲣⲁ •DRAᵒⁿ  𓇳 sundra ⇔ 𒀭 starn [[𓇼]]  
 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] ⇔ stern  
 𒀭𒈾 ᴰna tina “tin” < ⲑⲣⲁⲛ ! ⇔ DINGIR dinar?  

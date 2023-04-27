@@ -3,6 +3,9 @@ over < [[super]] > 𐤏𐤋𐤉
 𒂊𒄵 e-bir (cross) over
 𒂊𒇷 eᵛli oᵛri over
 
+[[%]] cuneiform '%' denotes 'OVER', e.g. AN over AN = AN%AN = 𒀭%𒀭 := 𒀮
+
+
 BIR	𒄵
 BIR4	𒂔
 BIR5	𒉆

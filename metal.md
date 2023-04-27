@@ -152,7 +152,8 @@ arsenic bronze before tin bronze, all three likely related
 
 
 # tin
-tin < ⲑⲣⲁⲛ !  
+[[𒍐]] tu₃  tin
+tin < ⲑⲣⲁⲛ ≈ tu₃.urudᵒⁿ
 𒀭𒈾𒆪 an-na-ku  	lead, tin  ⇔ aqua [[𒀀]] ?  
 𒀭𒈾  an-na "tin or lead" #annaku  
 𒀭𒈾 ᴰna *dinom *tiną tina tin ☑  
