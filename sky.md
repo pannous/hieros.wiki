@@ -9,7 +9,12 @@
 𓈎 𓃀 𓎛 𓅱 𓏁 𓅭 𓏥 𓈉 | sky | Kuppe "sky camber"
 
 
-𓈙 𓆄 𓅱 𓀭 | Shuᵇ | sky / air
+𓈙 𓆄 𓅱 𓀭 | Shuᵇ | sky ziku 
+
+𒇉  ziku "sky" zikum •spikum "the heavens" 𓋴 𓃀 𓇼 𓏤 'stars' #šamû 
+𒅎 zigara "skyʳ"  "the heavens" #šamû 
+
+
 
 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | asman azmin @ Persia! ažənna ajenna igenni @ Berber  
 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | sama@Hausa samo@Kush shimmel הימל 𐌷𐌹𐌼𐌹𐌽𐍃 sky[[men]] shamash  

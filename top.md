@@ -4,6 +4,12 @@
 
 𐤈 	ṭēt 	•crat:wheel/good 	ṭ [tˤ] 	𓄤  
 
+𒋸 tibir₄ ≈ top in 
+
+𒋳 TUGᵐ ≈ 𒂁 DUG 𒄭 DUG3 "good" #damāqu ≈ dugᵐᵃ dogma #zil₂ benificent"  
+
+𒋳 TUGʰ ≈ tough ≈ tof ≈ top
+
 [𓊜](𓊜) toppled vs boat [[𓊛]]  
 
 𓁶 𓊪 top 𒄭 DUB 👌 super hyper over [[𒌒]] UB •UP OB 𓁷  

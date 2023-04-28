@@ -23,6 +23,9 @@
 𓎛 𓋴 𓃀 𓐎 𓏛 ح س ب ḥ-s-b ϥⲓⲱⲡ guess, count, think, reckon, rechnen ⇔ spell Gospel?  
 𓎛 𓋴 𓃀 𓐎 𓏛 հաշվել hašvel < ha.safár סָפַר < 𐎒𐎔𐎗 spr ⇔ Ziffer  
 
+𒍨 ZIQ zog sogh > ZIB₂ zob soph סַף  "threshold"
+
+
 ح ص ف • ḥ-ṣ-f  
     related to intelligence  
     related to solidification and compaction  

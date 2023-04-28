@@ -4,6 +4,10 @@
 
 𒄿𒌑𒃷 • (y-ú-kan) yoke
 
+𒍝𒀊𒉼 za-ap-pan Zwang ζυγόν zugón "yoke" Zügel <> Gespann
+
+𒄑𒍣𒃶  ĝeš zi-gan zigan ζυγόν zugón  Zügeln საჭე sač̣e  #sikkānu "rudder"  •Speichen? 
+
 [[missing]]
 _  𒌋𒐀·𒋰𒈫 ≈ 𒌋𒐺𒈫 𒌋𒐺𒁹𒁹 #niri yoke
 
@@ -32,6 +36,6 @@ _  𒌋𒐀·𒋰𒈫 ≈ 𒌋𒐺𒈫 𒌋𒐺𒁹𒁹 #niri yoke
 
 𒄑𒋙𒂈 GIŠ.ŠUDUN "yoke"
 
-𒍝𒀊𒉼	za-ap-pan	Zwang ζυγόν zugón "yoke" Zügel <> Gespann
+
 
 𓋴 𓐪 𓂧 𓏌 𓅱 𓏏 𓂻 | sailing | < شِرَاع širāʿ < syrer vs Segel <> Seil Zügel

@@ -133,3 +133,7 @@ saama (“to receive”) → saak (“yield”) Uralic
 𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 | grains | quaerior(n) Kern corn / grairiun grairisun grains
 𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 | grains | drithë@Albanian  𓈎 TAR ⋍ QAR 𓏘 <> thresh ерне́ zjernjé σιτηρά sitirá seed
 𓈎 𓄿 𓇋 𓇋 𓈒 𓏥 | grains | <> tāno धाना dhānā
+
+olive seeds:
+𒄑 𒍢𒅕𒌈  ĝeš zi2-ir-dum zirdum > زَيْتُون zaytūn #serdu "olive" +++
+
