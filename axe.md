@@ -1,7 +1,8 @@
 Near perfect matches for “axe”  
 
 [[𒂆]] AGA₃ ax  
-[[𒂇]] AGA axe āšĝar ascia 
+[[𒂇]] AGA axe ascia āšĝar 𒍏𒀉𒀸𒃻 
+[[𒀉]] axe ≈ 𒀉𒄞 ox 
 [[𓌏]] axe ≠ [[𓊹]] Aššur
 [[𓌎]] adze  
 [[𓍇]] adze  
@@ -13,6 +14,9 @@ Near perfect matches for “axe”
 [[𓌏]] axe ἀξίνη axínē 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
 
 𒍏𒄩𒍣𒅔 ḫaṣṣinnum חצינא ḥaṣīnā (Schneide)[cut]
+
+agud  [OX]  𒀉𒄞  a2-gud  "an ox" 
+
 
 𒍏𒀉𒀸𒃻  urud a2-aš-ĝar āšĝar "an ax" 
 𒍏𒄩𒍣𒅔 {urud}ha-zi-in "axe" <> adze

@@ -3,6 +3,8 @@
 𒂇 AGAʳ [[axe]] ascia āšĝar 𒍏𒀉𒀸𒃻
 𒂇 AGAʳ in 𒂇𒃸 conquer (𒃸 KAR₂) √guerre [[gear]]
 
+𒀉𒃻  a2-ĝar  aĝar "a tool" 
+
 𒉬 akar	 a'gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu
 
 

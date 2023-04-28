@@ -3,6 +3,9 @@
 [[𓌷]] 𓂝 𓏏 𓏮 𓆄 𓆄 | (dual) judgement | [[maat]] > measure  
 𓅐 𓏏 𓊌 | weight | meter ⲙⲉⲧⲣⲏ measure Maß  
 
+𒉘  aĝ2  #madādu "to meter, to measure" 
+
+
 [[𓄟]] 𒈨𒃻𒊑 me-šá-ri mešári mosari •measure "justice" <> ⲙⲉⲉ Moses commandments
 
 𒌑 kūš ≈ 𒋢 kuš  

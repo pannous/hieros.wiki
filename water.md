@@ -12,6 +12,9 @@ See [𓈗](𓈗) for egyptian variants
 
 [[pot]] 𜎯 𔕷 𔕹 𐃢 𓎺 𓎻 𓐐 𓊸 𓈞 𓈟 Braut
 
+
+𒀀 bu₄dur₅ ≈ [[water]] 💧 💦 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑
+
 [[𒀀]]𒀀𒋻 µwater 𓈗  
 𒀀𒇉  ÍD •iter 𓇋 𓏏 𓂋 𓈘 water (sic)  
 𒀀 𒅎 ᵕa.tu15 •water "wash, bathe"  
@@ -22,6 +25,7 @@ See [𓈗](𓈗) for egyptian variants
 𒀀𒌤𒀀 a-de2-a  √[[water]]  
 
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 | dew, pouring rain | water ⇔ wet-rain Wettern weather see 𓊪 𓏏 𓇯 Petrus [[air]] 
+𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑
 𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒇉 ÍD.Rhein  
 𓇋 𓏏 𓂋 𓈘 | river | √water  > ⋍Eider, Oder, ⋍iΘter : Ister! iterate +++  
 𓇋 𓏏 𓏲 𓂋 𓈗 𓈘 𓈇 𓏤 | river | water  

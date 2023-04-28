@@ -5,7 +5,7 @@
 [[𒋃]] ŠID Schnitt < 𒋃 kid₄ 𒋺 kid₂ 	‘cut’ 
 
 
-𒋻 qud, qut, kud, kut [[cut]] 𒋻𒄑 nakiṣ ≈ 𒈾𒆜 nakaṣ "cut off neck"  
+𒋻 qud, qut, kud, kut [[cut]] 𒋻𒄑 nakiṣ ≈ 𒈾𒆜 nakaṣ "cut off neck"  𒀫𒋻 castrate !
 
 𓌪 ⋍ [[𓌫]] 𓌨 katá ⇔ 󴜧 󴜨 󴜩 󴜪 󴜫 󴜬 󴜭 cut, knife, grind  
 

@@ -51,3 +51,7 @@ ii 12' 𒌑𒈠𒀪𒂊𒊒 𒇽𒊩𒁉𒋙𒌦
 ii 12 ú-ma-ʾe-e-ru LÚ.rak-bé-šú-un  
 ii 12 ú- 𓅓 𓂝 𓃭 𓏤 𓃭 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓌝 󳈑
 ii 12 they dispatched their mounted messenger(s)  
+
+
+𒋢𒀀𒂷𒇲 kuš'aĝala  •GeSäckel [SACK]  
+𒋢𒀉𒂷𒇲  kuš a-ĝa2-la2 ;  kuš a2-ĝa2-la2  "leather sack" #naruqqu 

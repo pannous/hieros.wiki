@@ -4,11 +4,11 @@
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō  
 𒄭 = 𒎗 Ši ⇔ 𒃻 šá 𒋩 ŠAR 𒐼 ⇔ Ashur 𒀭𒊹 Aššur 𒀸𒐼  
 
+𒀭𒌓 Šamaš  
+
 𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 [[𓇳]] υθν θυν > [[sun]]  
 𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 [[𓇳]] Aten > •atno > anno 𓆳 aŋŋanɪ 𒈬𒀭𒈾 年 𑀜 𓆳 נג 𜎝	𜎜 [[𒀭]] [𓇼](𓇼) ⇔ [[ante]]  
 𒌓 UTU® 𓇋 𓏏 𓆵 𓇳 iteration 𓆳 𓆴 𓆵 𓆶 [[season]]  
-
-
 
 # SOL > HEL
 𒁲 solᶥᵐ silim [[salam]] ☮ 𒊩
@@ -20,7 +20,6 @@
 🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
 🌕 𒌗 סהרא sahrā ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 
-𒀭𒌓 Šamaš  
 
 𒂍𒎌 ˢemeš 	𒉊 ˢemeš₂ 	SUMMER 𒂍𒈨𒌍 ˢe₂-me-eš semester  Akk. 𒉊 ˢummuʳ (𒂍 ˢe •SE ⋍ [[𒊓]] SA )
 
@@ -83,8 +82,13 @@
 ʃɪŋarɪn shiñarᵒⁿ! suwayan	sary sarı™ "yellow" ⇔ sárga Sára™ 🌞 Sem,Turk   keldaine⋍geld,gold sar=green 🗸  
 zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 yellow, white, bright  
 
-# gyne
-gün  
+# young
+
+# gyne / gent
+‘gün’ die Sonne
+
+𒌓 gün in ᵏargentum 𒆬𒌓 •KÙBAR silver metal 
+
 Sarah … vs son  
 
 
@@ -239,3 +243,4 @@ sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹!
 𒌓 ≈ 𒁓 in 𒌓𒋗𒈬 𒁓𒋗𒈬 par-šu-muⁿ pur-šu-mu [[old]] [[person]] पुराण purāṇa  
 
 suk  
+

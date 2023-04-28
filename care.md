@@ -9,6 +9,9 @@ care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]
 
 𓐍 𓇋 𓇋 𓀔 gyerek chired [[child]] ⇔ [[care]] chérie  
 
+𒀫  zur •zar care  "to take care of" #kunnû kümmern
+
+
 𒋼𒀀 kar… ᵏharbor √[[care]] 𒅗𒊒  ka-ru (bank, port, quay)
 𒋼𒀀 ka₁₁ quay
 

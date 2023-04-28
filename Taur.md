@@ -66,6 +66,9 @@ Secondary:
 𓋴 𓌳 𓃒 | wild bull | ষণ্ড śônḍ (𓌳 new 牛 牜⺧ niú ) centaur  
 𓋴 𓌳 𓃒 | wild bull | گاو نر gâv-e nar  
 
+𒋻 qud ≈ CUT 𒀫𒋻 castrate 𒋻 ˢṭar sterilize @ Stier [[taur]] 𒋻 ṭar
+
+
 𓌻 dear ≠ 𓌸 (ami)care  
 
 𓁹 𓂋 𓅱 𓏛 𓏥 | cattle-tax | Steuer < Stier/stier/stare! 𓁹  skattur > cattle !  

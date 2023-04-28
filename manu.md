@@ -24,6 +24,10 @@
 𒅎𒉡 im-nu manu 𓂠 𓂟 "hand out"
 
 
+𒀉 𒇲  a2-la2 manu-cula "manacles"  
+
+
+
 # ramānu OWN, [[SELF]] 𓆓 𓋴
 𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑
 ramānī 𒊏𒈠𒉌 

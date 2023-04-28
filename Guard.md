@@ -19,6 +19,13 @@
 
 [[𒀴]] ʷARAD ward < guard
 
+
+𒃮 TUḪ as suffix “do'er” 𓀜 -ter -do'er -does -dus -tus in
+𒀀𒅆   ᵍweir
+𒀀𒅆𒃮 Werter "canal worker, channel guard"
+
+𒄀𒀠  gi'al #kadaru Gatter "reed fencing"  ( 𒀠 al ≈ der )
+
 𒆪𒁺𒌨𒊑 kudurri "guard" in 
 𒀭𒀝 𒆪𒁺𒌨𒊑 𒋀 Nabû-kudurriⁿuṣur "guard my heir" Nebuchadnesar 𓈖 𓍇 𓏌 𓁹 nadzar
 
@@ -105,3 +112,5 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru <> Gatter
 ⇔  
 𒆠𒊭𒁺 	ki-ša-du ⲕⲓⲑⲁⲣⲁ kithara / kithadra ⲁ  
 𒆠𒊭𒁺 	neck  
+
+𒉿𒈾 pi-na phinas fence : 𒄀𒀠𒉿𒈾  gi al-PI-na al PIna "reed fence"

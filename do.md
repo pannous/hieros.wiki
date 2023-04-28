@@ -5,10 +5,21 @@
 [[𒁲]] DI do?  
 
 
+𒆕 -DO as suffix “do” 𓂞 𓂡 𓀜  
+𒃮𒁀𒀠 ga-ba-al gabal Kabale "a fight" Akk. qablu?  
+𒃮𒁀𒀠𒆕 "to be hostile, to challenge" gabaldo Gewalt 
 
--DO as suffix [[do]] 𓂞 𓂡 𓀜  
-𒃮𒁀𒀠 ga-ba-al gabal "a fight" Akk. qablu?  
-𒃮𒁀𒀠𒆕 "to be hostile, to challenge"  
+𒂃 TUḪ tit ≈ Tat 
+𒃮 TUḪ as suffix “do'er” 𓀜 -ter -do'er -does -dus -tus in
+𒀀𒅆   ᵍweir
+𒀀𒅆𒃮 Werter "canal worker, channel guard" <> 𒀴 ʷARAD ward
+
+𒃮 TUḪ do'er see 𒇻 LU -ler -er 
+
+𒆕 -DO < -ZA 𒍝
+𒀫𒍝𒅈   zur-za-ar zurzar Surren "a sound" 
+𒀫𒍝𒅈𒍝  zur-za-ar za    surrend "to make noise" 
+
 
 DO [[𓂡]][[𓂞]] [[𓂦]] [𓀝](𓀝) 𓂩 𓂫 𓂧 done [[don]] [[tun]] [[𓂓]][[tum]] kartam suffix vs [[make]]  
 DONE⋍ -ed -id suffix @ Kush 𓂞 DO  

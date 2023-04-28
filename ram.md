@@ -4,11 +4,16 @@
 
 𒇻 LU lamb/ram
 
-𒆸𒌅  rim-tu Rind 
-𒆸𒌅  wild cow  
+
+𒀀𒇻 bu₄lu bull #alu mû'ru ru.ma "ram" 
+
+𒄠 ʳam #rīmu "wild bull" 
 
 𒊑𒈬  ri-mu ram  
 𒊑𒈬  wild bull  
+
+𒆸𒌅  rim-tu Rind 
+𒆸𒌅  wild cow  
 
 𓊸 Ram = Bock 𓃜  
 ⇔ [[sheep]] 𓋴 [[𓃜]] [[𓃛]]  

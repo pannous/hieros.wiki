@@ -7,6 +7,7 @@
 𒆕𒋡𒊒 kak-qa-ruᵒⁿ ground
 𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE
 
+𒂍𒉣  agrun  "cella; bedroom; a ritual building;" #agarunnu @ ground  #kummu ≈ Kammer ;  šutukku 
 
 # Grenze
 

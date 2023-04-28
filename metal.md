@@ -45,7 +45,7 @@ ORE 𓂂
 ORE1 𓈒  
 ORE2 𓃊  
 ORE3 𓃋  
-[[𒍏]] URUDˢ  𒔁  Erz  
+[[𒍏]] URUDˢ  𒔁  Erz arsene 
 [[𒀜]][[𒄬]] #erûˢ Erz ad-hal "copper" Akk. erû  
 𓌈 𓋞 ἄργυρος argent silver  
 
@@ -251,3 +251,5 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 𒀸𒉡𒃲𒇻 	alabaster  
 
 mirror 	𒋗𒄩;𒋗𒄩𒍣𒆷	šu-ha; šu-ha.zi-la	𓋹 𓏤 𓈔  / 𓌴 𓁹 𓄿 𓅱 𓁷 𓏤 𓈔  ⇔ Hand-Silver  
+
+agugPI  [OBJECT]  𒀀𒈖 𒉿  a-gug2-PI / AB.GAR5.PE / A.LU3.WE  "a metal item"  

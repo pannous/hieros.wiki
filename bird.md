@@ -60,6 +60,8 @@ BIRD
 парранда (tg) (parranda)  
 папа (papa)  
 𒁂 BAG papagei 𒄷 Black Huhn (iṣṣūru)  
+पक्षी pakṣī
+पखेरू pakherū 𒀀𒈪𒀀𒈪𒄷  bu₄-ĝi6-a-ĝi6 "a bird"
 བྱ (bya)  
 paxaro  
 pisin  

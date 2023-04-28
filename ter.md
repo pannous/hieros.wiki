@@ -7,6 +7,11 @@
 [[ism]] < tamam [تمام](https://en.m.wiktionary.org/wiki/تمام) entirety [[𓊃]] [[com]]pleteness  
 [[𐀳]] te® ⇔ [[ter]]… three [[3]]  
 
+𒃮 TUḪ ≈ -ter -doer -[[tian]] in
+
+𒀀𒅆 ᵍweir
+𒀀𒅆𒃮 Werter "canal worker, channel guard"
+
 
 # 𓊃 𒋼 TEMEN "zementᵒⁿ" foundation
 𒁴𒈨𒂗 tem-me-en temmēnu :

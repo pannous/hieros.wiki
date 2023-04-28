@@ -148,6 +148,14 @@ Hypothisis: Ablaut?
 𒌘 month  
 𒌗  moon  
 
+Hypothisis: gunu ⋍ con 𓎛 𓈖 𓂝  
+
+Hypothisis: something 𒋗 يَد yad > إيد ʾīd ⇔ with & et [[𒌋]] add 𓂞 da-  
+𒄉 AD₂GÍR a dagger < 𒄈 GÍR [[GER]] 个 gèr  
+
+Hypothisis: Softening ?  
+𒊭 ša < tha < 𒋗 šu + TA 𒋫  
+
 Hypothisis: permutation  
 GUD 𒄞 ⇔ DUG 𒂁 [[reverse]]  
 
@@ -157,22 +165,19 @@ Hypothisis: causative 𒋗 šu ?
 𒅊 SIG₇ = IGI-[[gunû]] : green (eye) [[𒅆]][[𒆦]]  
 𒁺 RE₆ > 𒁼 root => se'root  𒁼 šuršu (source) !  
 
-Hypothisis: gunu ⋍ con 𓎛 𓈖 𓂝  
+Hypothisis: 'S' modifier 𒀾 AŠ₂ 𒐺 ᵛáš 
+𒁺 RE₆ > 𒁼 se'root 𒁼 šuršu (source) !  
+𒂆 AGA₃ ax > 𒂇 AGAˢ āšĝar axe 
 
-Hypothisis: something 𒋗 يَد yad > إيد ʾīd ⇔ with & et [[𒌋]] add 𓂞 da-  
-𒄉 AD₂GÍR a dagger < 𒄈 GÍR [[GER]] 个 gèr  
-
-Hypothisis: Softening ?  
-𒊭 ša < tha < 𒋗 šu + TA 𒋫  
-
-Hypothisis: add round 'R' sound? gunûr grunû ?  
-𒊔 saĝ gunu [[𒊕]] => 𒊨 šur2
-KIR 𒄫 cry <= [[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]  
-𒅊 IGI-gunû = AGAR4 green (eye) [[𒅆]][[𒆦]]  
+Hypothisis: add round 'R' sound? gunûr grunû ergonû ?
+𒂵 GAʳ > 𒂶 gara₂ [[gunu]]
+𒂆 AGA₃ ax > 𒂇 AGAˢ / AGAʳ āšĝar axe 
+𒊔 saĝ [[𒊕]] => 𒊨 šur₂
+𒄩 ḪA/KU => KIR 𒄫 cry <= [[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]  
+𒅆 IGI => 𒅊 AGAR4 green (eye) [[𒅆]][[𒆦]]  (𒅊 IGI-gunû)
 [[𒁺]]𒆦 => 𒁼  Saat => source  
 
 for R Hypothisis see -[[er]] -ier verb suffix  
-
 
 Gunification may introduce an 's' or an 'r' in
 [[𒂆]] AGA₃ ax  
@@ -180,6 +185,8 @@ Gunification may introduce an 's' or an 'r' in
 
 Unlikely: 't' modifier
 𒂆 ax 𒂇 Axt
+𒁺 RE₆ > 𒁼 root => se'root  𒁼 šuršu (source) !  
+𒁺 ĝire? => 𒁼 Sart [[seed]] => source  (𒁺𒆦)
 
 𒆦 ≠ 𒀾  
 𒀾 AŠ₂ AŠ2 ASH₂ ASH2  

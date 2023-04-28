@@ -75,6 +75,7 @@ In some cases a split reading is strongly supported by [[Coptic]], but even this
 𒌓 TAM time  
 𒌓 PER PAR BABBAR [[bright]]  
 𒌓 LAH la7 liḫ liš ḫiš Licht 日 [[light]] solara 𓇳 RA  
+𒌓 Šamaš 𒀭𒌓 sun'[[ra]] 𒌓 •rat radiate
 
 [[𒋻]] esirra :  
 𒋻 SILA calla street sluice 𒀀𒋻  
@@ -83,3 +84,12 @@ In some cases a split reading is strongly supported by [[Coptic]], but even this
 𒋻 qud, qut [[cut]] ḫaš  
 𒋻 •šud shade, shadow, side-wall  
 𒋻 šel šil sil  
+
+[[Ambi]] Partial wildcard:
+𒀀 A : eau aqua
+𒀀 BA AB Ob hebb
+𒀀 C aqua?
+𒀀 D/T/S forms NOT attested standalone, only in 𒀀𒇉 ÍD water
+𒀀 mû ≈ मेंह mẽh 𓈗 [[mar]] maim 💧 💦
+
+

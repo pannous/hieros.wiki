@@ -288,3 +288,5 @@ For comments, questions, remarks,… join the [discussion](https://github.com/pa
 Suggested reading: [Grammar](Grammar), [Pronouns](Pronouns) and [Numbers](Numbers) & [Axioms](Axioms)  
 
 ![image](https://user-images.githubusercontent.com/516118/36503030-10d18802-174c-11e8-96db-219ebc69ab35.png)  
+
+𒂍𒉣  agrun  "cella; bedroom; a ritual building;" #agarunnu @ ground  #kummu ≈ Kammer ;  šutukku 
