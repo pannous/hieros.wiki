@@ -77,3 +77,7 @@ versus
 בְּדִיל b’dil ⇔ Abteil (separate Spart Span ⲑⲣⲁ)  
 
 🜩 [[jupiter]] vs salpeter  
+
+
+𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ tilt "copper" 𒀜𒄬 thał ≈ tiń ?
+𒀜𒄬 ad! ≈ yeð еҙ "copper" erz aes жез jez jezin jeltzin Zinn

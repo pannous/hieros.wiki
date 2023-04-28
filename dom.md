@@ -1,6 +1,6 @@
 [[𐁄]] DWO dad  دادور dâdvar դատավոր datavor dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  
 
-domus : house  
+domus : house  𒀉𒁮 a.dam "habitation" domestic domos 
 dom : [[DON]] (river)lord  
 dom : [[DON]] 𓂞 give  
 dom : [[DON]] 𓂞 doing  
@@ -10,6 +10,7 @@ dom : [[DON]] *dʰóh₁mos put
 DOM ⋍ DON : Lord  
 
 𐁄	DWO  
+
 
 DOM doom deem “judge”[[ment]] думать dúmat 𐌳𐍉𐌼𐍃 dums dōms 𐌳𐍉𐌼𐌾𐌰𐌽 dumɕen dōme  
 

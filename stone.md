@@ -6,18 +6,18 @@
 
 𓇋 𓈖 𓂋 𓊌  ≈ אֶבֶן évenʳ < 𐤀𐤁𐤍 ʾbn rock 𓂋 𓊌  
 
-# sun ≈ stone ?  
+# sun ≈ stone ?
 𒎎 [[𒌓]][[𒉌]] سینگ sing 𐫀𐫘𐫗𐫃 "stone"  
 𒎎 [[𒌓]][[𒉌]] ☼ solana ≈ शिला śilā "stone" ⇔ silicone silex “flint, silica” 𒊩 SAL  
 𒎎 [[𒌓]][[𒉌]] bir.nit "burned" •bini™ 𐤀𐤁𐤍 ʾbn > אֶבֶן éven® 𓇋 𓈖 𓂋 𓊌 vνnir "stone"  
 𒎎 [[𒌓]][[𒉌]] 𓇶 rocaᵒⁿ rock "stone" ⇔ trocken 𓇶 | dry  
 𒎎 [[𒌓]][[𒉌]] ☼ gün ≈ khẽnẽ "stone" جندل cendel ⇔ candle  
 
-# burned  
+# burned
 𒎎 [[𒌓]][[𒉌]] bir.nit  
 𒉌𒄑 par4 	≈ petra (ligature)  
 
-# πέτρα pétra petro petri bed-rock  
+# πέτρα pétra petro petri bed-rock
 𓃀 𓇋 𓏏 𓊌 | block (of stone) |  ⇔ 𒌒𒄣 	ᶜup-qu 	block  
 
 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 pétra ⇔ 𔖃 𔖈 𔖂 pa [[POT]] 𔕾 PITHOS πίθος pa.zi 𔖈𔕻 zi •TH θ  
@@ -34,7 +34,7 @@
 𒄯 𒊓 𒉡 ḫur.sa.nᵘ  [[kur]][[shan]] 山 mountain  
 
 
-# rock  
+# rock
 ر ج م	r-ʒ-m	rock'ma رَجَمَ rajama “to stone; to curse”  
 
 𓅙 𓃀 𓏏 𓊌 | brick | 𒌑𒉺𒀜 ú-pa-at "brick" ⇔  
@@ -42,9 +42,9 @@
 𒌨𒁉𒌅 	ur-bi-tu ⇔ πέτρα build baut beith  
 𒌨𒁉𒌅 	a stone  
 
-# burned > bint  
+# burned > bint
 
-# Bint > Nit  
+# Bint > Nit
 
 𒎎 NI+IT •nit 𓇋 𓈖 𓏏 (𓊌) le'bint 𐎍𐎁𐎐𐎚 lbnt  
 
@@ -56,10 +56,15 @@
 𐤀𐤁𐤍 ʾbn ⇔ heben heaven hiefen  
 𐤀𐤁𐤍 ʾbn ⇔ •marbon marbel  
 
-# chert ⇔ [[hard]]  
+# chert ⇔ [[hard]]
 
 𓊌 la'ES λᾶας lâas “S” laos < λίθος líthos litho le'tho  
 
 [[𓊌]] λᾶας l'nas NAᵒˢ  
 
 𒆠𒆗 bad4 [[Beith]] apītu petra "hard ground"  
+
+𒀜𒄬 ᵖad-hał пӑхӑр păh̬ăr "copper" ≈ petra
+𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ "copper"    ≈  lith 
+𒀜𒄬 ʳad-hal ރަތުލޯ ratulō ≈ 𒍏 URUDUˡ ≈ Erz
+

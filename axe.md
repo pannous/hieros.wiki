@@ -1,23 +1,26 @@
+Near perfect matches for “axe”  
+
+[[𒂆]] AGA₃ ax  
+[[𒂇]] AGA axe āšĝar ascia 
 [[𓌏]] axe ≠ [[𓊹]] Aššur
 [[𓌎]] adze  
 [[𓍇]] adze  
-[[𓍈]] measure/nadzer  
+[[𓍈]] measure/nadzer [[mace]]
 [[𓍉]] choiceᵖ 𓊃 𓍉 𓏏 𓊪 𓄘 𓄘 𓄘  #stp stab  
 [[𓈔]] chop Keil ⇔ 𓃀 𓈔 Beil 𓌏⋍𓊹  
 [[𓈔]] σκέπαρνον sképarnon 𓍇  
 [𓄘](𓄘)  Haxen  
-[[𓌏]] axe ἀξίνη axínē <  
-𒂆 AGA₃ ax  
-𒂇 AGA axe  
+[[𓌏]] axe ἀξίνη axínē 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
 
+𒍏𒄩𒍣𒅔 ḫaṣṣinnum חצינא ḥaṣīnā (Schneide)[cut]
 
 𒍏𒀉𒀸𒃻  urud a2-aš-ĝar āšĝar "an ax" 
 𒍏𒄩𒍣𒅔 {urud}ha-zi-in "axe" <> adze
 
-Three near perfect matches for “axe”  
+Near perfect matches for “axe”  
 1. 𓐍 𓊪 𓈙   								kirvis@Balt √[[kerb]]  
 2. 𓈘 𓈖 𓃀 𓈔             ἀξίνη axínē Äxten…  
-3. 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔  גַּרְזֶן גרזן garzen ☑  
+3. 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔  גַּרְזֶן גרזן garzen ☑  𒂇 AGA® āšĝar 𒍏𒀉𒀸𒃻 
 4. 𓃀 𓈔 bárd beil  
 
 𔔼 | axe | बन्चरो bancaro ⇔ 𔖝 PAN  
@@ -28,6 +31,9 @@ Three near perfect matches for “axe”
 𔔼 | axe | pilakku Beil ⇔ poly voll…  
 𔔼 | axe | балта balta palta 𓃀 𓏏 𓌏 panta 𔖝  
 𔔼 | axe | #ASCIA “axe” 𐌰𐌵𐌹𐌶𐌹 ⇔ 𔔣 Erz ARGENTUM  
+
+[[𒂇]] AGA axe < [[mace]] in 𒂇𒁺𒈾 мегеж megež ≈ ажакьа aẑakʲʼa
+
 
 Beil:axe
 pelican  πελεκάν (pelekán), πέλεκυς (pélekus, “hatchet”).  
@@ -94,6 +100,7 @@ gā̀tarī גַּרְזֶן garzen [[GER]]
 𒋻𒌍𒉡 	ḫas-sin-nu 𒍏𒄩𒍣𒅔 ḫaṣṣinnu 𒍏 {ARD} 𒄩 Ḫa 𒍣 ZIⁿ 𒅔 NIⁿ  
 𒋻𒌍𒉡 	axe  
 
+# sinus <> axis?
+𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
 
-
-
+agasilig  [AX]  𒂇𒍂  aga-silig  "a type of ax" #agasalakku 

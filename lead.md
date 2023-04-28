@@ -20,6 +20,8 @@
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | johda johdattaa@Uralic *johtadak !  
 𓂧 𓎛 𓏏 𓏮 𓈓 | lead | dvéret ⇔  עוֹפֶרֶת oféret  ⇔ 𒀀 𒁈 abaru(tum)  
 
+𒀀 ab in 𒀀𒈖;𒀀𒁈;𒀀𒃼  aᵇgar5 ;  a-bar2 ;  a-gar3  "lead" #abārum vs agar  e2-gar ;  e2-gar8 𒂍𒃻;𒂍𒋞;
+
 𒀀 𒁈     | a-bar2    | lead | #abāru > *blīwī Blei ⇔ blue-[[black]] :  
 𒀀 𒁀 𒀸   | a-ba-rum | lead | #abārum #abāru™ עוֹפֶרֶת oféret  
 𒀀 𒁀 𒀸   | a-ba-rum | lead | •(ab)führen büuran  

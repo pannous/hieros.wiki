@@ -25,6 +25,7 @@ Uraeus – Rearing Cobra
 
 𒆪 KUR ≠ [[𒂉]] DUR ⚠️ [[crown]] ⇔ [[throne]]  
 
+𒂇 𒂆  aga aga₃ᵒⁿ  "tiara, crown" #agûʳ.ᵒⁿ a crown 
 
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s  

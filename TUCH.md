@@ -16,6 +16,9 @@
 [[𓌧]] 𓏏 𓏏 𓁷 𓏤 ⲥⲧⲁϫⲟⲩⲗ spider Spinne 织 Chi Nu Giane  
 [[𓌦]] [[𓈘]] dokmaçy Tuch-machen "[[weave]]"  
 𓄥 𓏏 𓉻 𓏏 | a textile fabric | √text…  
+𓈘 𓏏 𓏥 | weavers, servants, underlings | 
+𒀜 𒆤 | adkid | ткач tkač tkalec Schalk тоқушы toquşy @ Tuch tech
+𒋺 ≈ 𓌦 TAK₄ ≈ Tuch in 𒋺 kid2 ≈ 𒆤 kid 
 
 𓊵 𓏏 𓊪 𒋫𒉺𒌅 ta-pa-tu Tapete tapet τάπης tápēs “carpet” from Iraninan  
 𓊵 𓏏 𓊪 a textile or garment  
@@ -79,3 +82,5 @@ Classical Mongolian ᠲᠤᠭ (tug), ultimately from Old Chinese 纛 (OC *duːɡ
 𓌻 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐 | weavers | תָּפַר tafár reverse 𓀀 𓏏 𓇋 𓇋 𓂋  vs Töpfer  
 
 тено́ in веретено́ > 𒁄 balak פלך פֶּלֶך pélekh Akk. pilaqqu "spindle"  
+
+todo : merge with [[Tech]]

@@ -194,3 +194,7 @@ aᵇsur 𒀀𒋩  aᵠsur  "to urinate" •pisser/wasser
 ʷa'tu  [WASH]  𒀀𒅎;𒀀𒀀𒋗𒉀;𒀀𒋗𒉀  ʷa.tu15 ;  ʷa.tu17 ;  ʷa.tu5  "to wash, bathe" #ramāku 
 
 adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.dag 𑀩𑁂𑀟𑀕 beḍaga boat  𒀀𒁖 AB.PAR₃ ꠜꠥꠞꠣ búra ferry
+
+ᶠaddir  [FORD]  𒀀𒉺𒄐𒉻𒋛𒀀;  ᶠaddir ford < port 𒉺𒄐!
+
+𒌓 BIR₂ in 𒀀𒌓𒁺𒀀  ab.biru.du  "breach, water outlet; gushing water" a'ea (sic!)

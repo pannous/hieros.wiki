@@ -6,7 +6,7 @@
 
 𒀖 L'AB 𒀚 Leib LIBIŠ "body"
 
-𒁁 BÀD body "corpse" (Gebein)
+𒁁 BÀD body "corpse" (Gebein) in 𒇿;𒇼;𒇽𒁁  ᵇadda ; LU₂×BAD …
 
 𒁁 ≈ 𓏱 µbody muerty (jambi)
 

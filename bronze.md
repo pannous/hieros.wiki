@@ -8,6 +8,8 @@
 𒍏 urud : **Erz** 𓋹 (copperz)  
 𒍐 urud : red-copper-**[[rod]]** [[𓈘]] [[𓈐]]  
 
+𒀜𒄬 ᵖadḫał пӑхӑр păh̬ăr "copper" 
+
 𓋹 𓏤 𓈔 | mirror  
 
 𒌓𒅗𒁇 zabar bronze [[reverse]] [[𒅗]] •copper ⇔ 𓋹 𓏤 zoo…  

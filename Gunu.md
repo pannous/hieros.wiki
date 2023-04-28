@@ -173,6 +173,14 @@ KIR 𒄫 cry <= [[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]
 
 for R Hypothisis see -[[er]] -ier verb suffix  
 
+
+Gunification may introduce an 's' or an 'r' in
+[[𒂆]] AGA₃ ax  
+[[𒂇]] AGAˢ axe āšĝar
+
+Unlikely: 't' modifier
+𒂆 ax 𒂇 Axt
+
 𒆦 ≠ 𒀾  
 𒀾 AŠ₂ AŠ2 ASH₂ ASH2  
 𒀾 > 𒐺 ᵛáš : wish  

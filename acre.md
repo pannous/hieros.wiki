@@ -26,3 +26,6 @@
 
 [[Wanderwort]]  
 acre Acker akal 𓎟 cal @ Berber  
+
+
+agar  [MEADOW]  𒀀𒃼;𒅊;𒇋;𒆻;𒀀𒁕𒅈  a-gar3 ;  agar4 ;  agar2 ;  agar3 ;  a-da-ar  "meadow" #ugāru acker acre

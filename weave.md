@@ -1,16 +1,25 @@
+# weave
+
+weave webend < υφαντής yfantís < 𓎛 𓃀 𓋴 𓋳 ὕφασμα **húphasma** [[ὕ]]φασ[[μα]]
+
 [[𓌦]]  
-[[𓈘]]
-𓈘 𓈇 𓀀 𓏥 𓁐 | weavers | weavers
+𒆤 KIT ≈ kutoa “weave” > 𓋴 𓐍 𓏏 𓍢 skut "weave"
+𒀜𒆤 adkid ткач tkač "weaver" tkalec Schalk ≈
 𓈘 𓏏 𓏥 | weavers, servants, underlings |
+𓈘 𓈇 𓀀 𓏥 𓁐 | weavers | weavers
 𓇯 𓈘 𓀀 𓁐 𓏥 | foreman of weavers | 
 𓄓 𓈘 𓈇 𓏤 | Overseer of weavers | 
+[[𓈘]]
 🕸
 ϩ  
+
+𓋴 𓐍 𓏏 𓌦 | weave | < сотка́ть sotkátʹ > kutoja ткать …  
+𓋴 𓐍 𓏏 𓍢 | weave | ˢcord γέρδιος gérdios > 𒆤 KIT Kittel kutoa “weave” 
 
 
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
 
-𓋴 𓐍 𓏏 𓍢 | weave, mould (bricks) | 
+𓋴 𓐍 𓏏 𓍢 | weave, mould (bricks) | 𒆤 KIT ≈ kutoa “weave” < cord γέρδιος gérdios
 𓋴 𓍿 𓍬 | weave, spin (yarn) | sző@Hungarian Sack… δec texō
 𓋴 𓐍 𓏏 𓌦 | weave | scert < тӗрт tĕrt √turn > teixir tech tex тъкати tŭkati tisser @ tissue Tuch  
 𓌦 𓏏 𓐍 𓏴 𓀜 | weave | tkać tecer ткае tkae texō tech dokumak ຖັກ thak токуу toquu тоқу toqw ถัก tàk тукырга tuqırga

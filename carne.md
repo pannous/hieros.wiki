@@ -24,3 +24,6 @@ carne: my [common](con) flesh:
 
 𓋴𓊪𓂋[[𓄭]] spare-rib spare-carne :  
 𓋴𓊪𓂋[[𓄭]] sprechen s'[[preach]] *sprekaną speak s'pre.kaną super.kaną [[carne]] se.kaną sagjaną  
+
+# meat
+𒋠𒇴 #muddulu adkin  "preserved meat" #kirrētu <> carne

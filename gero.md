@@ -32,3 +32,5 @@ my elder brothers
 
 # [[pro]] [[pre]] paleo <> [[pale]] <> [[old]]
 𓍯𓏏𓈐 [[part]] पुराना purānā παλαιός palaiós  பழைய paḻaiya [[peculiar]] 古い ふるい furui פֿאַרלעגן farlegn
+
+𒀀𒃻𒅗  A.GAR.KA AGARKA  "part of temple" khangeri √core guard <> храм chrám ἱερόν hierón < gero

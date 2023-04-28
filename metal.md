@@ -59,7 +59,9 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 
 # [[copper]] metal
 
-𒍏 URUD "red" Erz  
+𒍏 URUD "red" réz Erz  
+
+𒀜𒄬 #erûˢ Erz ad-hal "copper" Akk. erû ⇔ [[𒍏]] URUDˢ  𒔁  Erz  
 
 𒆬𒌓 •KÙBAR silver  
 
@@ -83,6 +85,14 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 
 𒄒𒉺𒌅 	kip-pa-tu  
 𒄒𒉺𒌅 	circle, hoop, ring  
+
+
+[[𒀜]] [[𒄬]]
+𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ tilt "copper" a'lith ≈ 𒍏 urud
+𒀜𒄬 ad-hal "secret, copper" (??)  fatal? a'tin ??
+𒀜𒄬 ad-hal четԓёчеԓ četḷjočeḷ ???
+𒀜𒄬 ad! ≈ yeð еҙ "copper" erz aes жез jez jezin jeltzin Zinn
+𒀜𒄬 ma.ad мед med ≈ 𒄬
 
 # silver
 𒆬𒌓 sol☼bar 🜛  ☽ 

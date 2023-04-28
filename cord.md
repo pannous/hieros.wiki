@@ -13,6 +13,11 @@ yarn garn
 𓂝 𓈎 𓄿 𓍢 a type of rope|a'cord  
 𓂝 𓈎 𓄿 [[𓂭]] 𓂭 [[𓍢]] 𓏤 a type of rope| a'cord (di 𓂭𓂭 digit)  
 
+𓋴 𓐍 𓏏 𓍢 | weave | ˢcord γέρδιος gérdios > 𒆤 KIT Kittel kutoa “weave” 
+
+𒆤 KIT ≈ κλωστήρ klōstḗr cluster of cords "skein"
+
+
 შეკრავს ʃɛ kˀr ɑvs = tie  
 
 [[𒄣]] KUM QUM GUM 𓊃 𓍿 𓎀 string, thread ⇔ [[cord]] [[com]]  

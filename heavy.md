@@ -9,6 +9,8 @@ heavy see [[dense]]
 βαρύς barús “heavy” => s'bar schwer *swer- “heavy, grave, serious”  ⇔ super ?  
 ⲃⲁⲣⲟⲥ ⇔ Barren bar 𒁇 𓃀  
 
+𒀀 ab in 𒀀𒁈;𒀀𒈖;𒀀𒃼  a-bar2; aᵇgar5; aᵇgar3  "lead" #abārum ≈ barium [[heavy]]
+
 [[bear]] burden  
 
 ˢbear => schwer  
