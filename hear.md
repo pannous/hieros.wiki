@@ -1,6 +1,6 @@
 [𓄔](𓄔)  
 
-𓋴 𓅓 𓄔 სმენა smena semaⁿᵗ [[sense]]
+𓋴 𓅓 𓄔 სმენა smena semaⁿᵗ [[sense]]  [𓄣](https://github.com/pannous/hieros/wiki/%F0%93%84%A3) 𓏤 [[mind]]
 
 𒅖𒈠𒀀 ʰiš 𐌷𐌰𐌿𐍃 hörs "hear" 𓄔
 
