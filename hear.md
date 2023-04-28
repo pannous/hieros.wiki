@@ -13,13 +13,15 @@ Hase 𓃹 𐌷𐌰𐌿𐍃𐌴𐌹𐌽𐍃 hassu; ʰuznu; ʰuznu; "hear" 𓄔
 # [[sense]] semaⁿᵗ sintî
 𓋴 𓆓 𓄔 𓅓 #sḏm hear < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian [[causative]]  
 ⇔  
-𓋴 𓅓 𓄔 semaⁿᵗ 𒊺𒈬 še-mu 𐎌𐎎𐎓 šmʿ hear/sense ისმენს [is](causative)[mɛns](ment) ⇔ σῆμα sêma, “mark, sign, token”  
+𓋴 𓅓 𓄔 semaⁿᵗ 𒊺𒈬 še-mu 𐎌𐎎𐎓 šmʿ hear/sense ისმენს [is](causative)[mɛns](ment) 
 𓋴 𓅓 𓄔 [[𒅆]][[𒈨]][[𒂊]] šimee [[sense]]/[[hear]]  
-𓋴 𓅓 𓄔 suma سننا sunnā "hear" <> Sinne
+𓋴 𓅓 𓄔 suma سننا sunnā "hear" <> Sinne  
 𓋴 𓅓 𓄔  𒊺𒈬 	še-mu ሰማ säma 𐎌𐎎𐎓 šmʿ ⇔ Stimme  
 𓋴 𓅓 𓄔 [[𒊺]][[𒈠]][[𒀀]] sema hear/sense ⇔ se[mant](mind)ic  
 𓋴 𓅓 𓄔  𒄿𒊺𒈪 i-še-mi listen/sense  
 𓋴 𓅓 𓄔 𒊺 ⇔ sounds ⇔ [[sing]]  [l](al)'[[ism]] = listen  
+
+⇔ σῆμα sêma, “mark, sign, token”  
 
 # [[ism]]
 𒅖𒈠𒀀 iš-ma-a "hearing" < ţēmu
