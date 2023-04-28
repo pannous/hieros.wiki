@@ -14,7 +14,7 @@
 𓅭 | fatten | √dick⋍duck [[mast]]⋍mesut𓄟  son/gyn ⋍ 𓈎 𓈖 𓄃 gantz⋍gans 𓅬  
 
 𓈎 𓈖 𓄃 | fat | ⲕⲉⲛⲓ ↔ ⲕⲉⲛⲓⲱⲧ ⲕⲉⲛⲓⲱⲟⲩⲧ !  
-𓈎 𓈖 𓄃 | fat | χονδρός khondrós <> ϧⲟⲧ ↔ ϧⲑⲁⲓ •jõt
+𓈎 𓈖 𓄃 | fat | ქონი koni χονδρός khondrós <> ϧⲟⲧ ↔ ϧⲑⲁⲓ •jõt
 𓈎 𓈖 𓄃 | fat | •girˢni ≈ 𒄑𒉌 GIŠ.NI greaseⁿ 
 𓈎 𓈖 𓄃 | fat | gantz @ Basque  
 𓈎 𓈖 𓄃 | fat | Tran тарһн tarhn  ᡐᠠᠷᡎᡇᠨ tarɣun < тарган targan@Mongol trekns@LIT ++++  vs boran  
@@ -26,6 +26,8 @@
 ⇔  
 𓈎 𓈖 𓇋 𓇋 𓐏  | yellow | jaune  
 𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 | yellow |  
+
+𓈎 𓈖 𓄃 < ცხიმი cximi Schmiere
 
 causative  
 
