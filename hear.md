@@ -1,5 +1,7 @@
 [𓄔](𓄔)  
 
+𓋴 𓅓 𓄔 სმენა smena semaⁿᵗ [[sense]]
+
 𒅖𒈠𒀀 ʰiš 𐌷𐌰𐌿𐍃 hörs "hear" 𓄔
 
 Hase 𓃹 𐌷𐌰𐌿𐍃𐌴𐌹𐌽𐍃 hassu; ʰuznu; ʰuznu; "hear" 𓄔
