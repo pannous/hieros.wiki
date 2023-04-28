@@ -1,21 +1,21 @@
 [𓄔](𓄔)  
 
-𓋴 𓅓 𓄔 სმენა smena semaⁿᵗ [[sense]]  [𓄣](https://github.com/pannous/hieros/wiki/%F0%93%84%A3) 𓏤 [[mind]]
-
 𒅖𒈠𒀀 ʰiš 𐌷𐌰𐌿𐍃 hörs "hear" 𓄔
 
-Hase 𓃹 𐌷𐌰𐌿𐍃𐌴𐌹𐌽𐍃 hassu; ʰuznu; ʰuznu; "hear" 𓄔
+𓃹 𐌷𐌰𐌿𐍃𐌴𐌹𐌽𐍃 Hasens hassu; ʰuznu; ʰuznu; "hear" 𓄔 <> hare 𓃹  
 
 𓄔 аҳара ɑħɑrɑ a'hear < 𓇥𓂋𓆓𓄔 Ohr < yuri <  ყური qˀuri ყერი q̇eri Gehör, Ohr  
 
-𔑒 #AUDIRE hear 𔑒 ⋍ 𓇥𓂋 ?  
+#AUDIRE hear 𔑒 ⋍ 𓇥𓂋 ?  
 
-# [[sense]] semaⁿᵗ sintî
+𓋴 𓅓 𓄔 სმენა smena semaⁿᵗ [[sense]]  [𓄣](https://github.com/pannous/hieros/wiki/%F0%93%84%A3) 𓏤 [[mind]]
+
+# [[sense]] 
 𓋴 𓆓 𓄔 𓅓 #sḏm hear < 𓄔 Stimmen 𒌈𒈠𒀀𒀭 /tummān/ ear@Luwian [[causative]]  
 ⇔  
 𓋴 𓅓 𓄔 semaⁿᵗ 𒊺𒈬 še-mu 𐎌𐎎𐎓 šmʿ hear/sense ისმენს [is](causative)[mɛns](ment)   
 𓋴 𓅓 𓄔 [[𒅆]][[𒈨]][[𒂊]] šimee [[sense]]/[[hear]]  
-𓋴 𓅓 𓄔 suma سننا sunnā "hear" <> Sinne  
+𓋴 𓅓 𓄔 suma سننا sunnā "hear" <> Sinne sintî  
 𓋴 𓅓 𓄔  𒊺𒈬 	še-mu ሰማ säma 𐎌𐎎𐎓 šmʿ ⇔ Stimme  
 𓋴 𓅓 𓄔 [[𒊺]][[𒈠]][[𒀀]] sema hear/sense ⇔ se[mant](mind)ic  
 𓋴 𓅓 𓄔  𒄿𒊺𒈪 i-še-mi listen/sense  
