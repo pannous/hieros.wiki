@@ -2,45 +2,45 @@
 
 𓌨 𓂋 ground  
 
-𓌨 𓂋 𒆠𒁴 KIʳtim "netherworld" 
+𓌨 𓂋 𒆠𒁴 KIʳtim "netherworld"  
 
-𒆕𒋡𒊒 kak-qa-ruᵒⁿ ground
-𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE
+𒆕𒋡𒊒 kak-qa-ruᵒⁿ ground  
+𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE  
 
-𒂍𒉣  agrun  "cella; bedroom; a ritual building;" #agarunnu @ ground  #kummu ≈ Kammer ;  šutukku 
+𒂍𒉣  agrun  "cella; bedroom; a ritual building;" #agarunnu @ ground  #kummu ≈ Kammer ;  šutukku  
 
-# Grenze
+# Grenze  
 
-𓇥 𓂋 𓂝 𓅱 𓏮 | limit |  Grenze граница granica  ⲁⲩⲣⲏϫ⳼ > ⲩⲣⲏϫ⳼ γrnzι
+𓇥 𓂋 𓂝 𓅱 𓏮 | limit |  Grenze граница granica  ⲁⲩⲣⲏϫ⳼ > ⲩⲣⲏϫ⳼ γrnzι  
 
-𓎼 𓂋 𓎛 𓂢 𓏛 | end, cessation |
+𓎼 𓂋 𓎛 𓂢 𓏛 | end, cessation |  
 
 𓎼 𓋴 𓐛 | side, border (of land), half, half-aroura | Grenze ⇔  
 
-𒆠𒋩𒊒 	ki-sur-ru Grenze "border" 
+𒆠𒋩𒊒 	ki-sur-ru Grenze "border"  
 
-𒅆 IGI Auge < Augen in 𒅆𒆳𒍝 ᵃganzer #kanisurru "earth"
+𒅆 IGI Auge < Augen in 𒅆𒆳𒍝 ᵃganzer #kanisurru "earth"  
 
-𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE
+𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE  
 
-𓌢 𓈖 𓏌 𓅱 𓏏 𓆱 𓏥 | (pl.) flagstaff | κοντάρι kontári 3 <> Grenzen 𓎼 𓋴 𓐛 ? <> 𓎙 𓆓 𓈇 𓏤 
-𓌢 𓈖 𓏌 𓅱 𓏏 𓆱 𓏥 | (pl.) flagstaff | 杆儿 gānr / 杆子 gǎnzi <> Grenzen 𓇥 𓂋 <> 𓎝 𓎛 𓇋 𓇋 𓏏 𓏥  <> 𓐍 𓈖 𓊄 𓊠 ?
+𓌢 𓈖 𓏌 𓅱 𓏏 𓆱 𓏥 | (pl.) flagstaff | κοντάρι kontári 3 ⇔ Grenzen 𓎼 𓋴 𓐛 ? ⇔ 𓎙 𓆓 𓈇 𓏤  
+𓌢 𓈖 𓏌 𓅱 𓏏 𓆱 𓏥 | (pl.) flagstaff | 杆儿 gānr / 杆子 gǎnzi ⇔ Grenzen 𓇥 𓂋 ⇔ 𓎝 𓎛 𓇋 𓇋 𓏏 𓏥  ⇔ 𓐍 𓈖 𓊄 𓊠 ?  
 
-𓏶 𓐝 𓐙 𒈦𒃷𒄿 maškáni "site" place 
+𓏶 𓐝 𓐙 𒈦𒃷𒄿 maškáni "site" place  
 
-𓎼 𓋴 𓐛 course ≈ 𓋴 𓈖 𓍿 𓍰 ?
+𓎼 𓋴 𓐛 course ≈ 𓋴 𓈖 𓍿 𓍰 ?  
 
-𓐍 𓈖 𓊄 𓊠 | traverse (region), travel, spread | 𓐍 𓈖 𓏏 𓊝
+𓐍 𓈖 𓊄 𓊠 | traverse (region), travel, spread | 𓐍 𓈖 𓏏 𓊝  
 
 𓐍 𓈖 𓏏 𓅯 𓂻 | alighting | Grunden ( Landung )  
 
-𓏏 𓎡 𓈖 𓂻 | border (on) | √Kante de.kant > dakat ⇔  sekante Grenze > 𓎡 𓈖 𓂻
+𓏏 𓎡 𓈖 𓂻 | border (on) | √Kante de.kant > dakat ⇔  sekante Grenze > 𓎡 𓈖 𓂻  
 
-𓏅 𓐎 <> frontier 𓎙 fence, fat < vórot ⇔ 𐍆𐍂𐌰𐌸𐌾𐌰𐌽 frontier ⇔ ventar  
+𓏅 𓐎 ⇔ frontier 𓎙 fence, fat < vórot ⇔ 𐍆𐍂𐌰𐌸𐌾𐌰𐌽 frontier ⇔ ventar  
 
-𓎙 carret Grenze
+𓎙 carret Grenze  
 
-𒇫 gurun₄ Alternative of 𒄧 gurun
+𒇫 gurun₄ Alternative of 𒄧 gurun  
 
 𓉐 𓏤 𓌨 𓂋 𓏮 | ground floor | phoor-ground  
 
@@ -103,10 +103,10 @@ Ton Thome אֲדָמָה adamá אֶרֶץ érets [[earth]] <  gweryd [[ground]]
 𒀀𒂵𒉡 	a-ga-run-nu  
 𒀀𒂵𒉡 	cella  
 
-𒉆 nam ≈ 𓏠 Gamen in 𒉆𒊏𒍢 G'raⁿzi ground
+𒉆 nam ≈ 𓏠 Gamen in 𒉆𒊏𒍢 G'raⁿzi ground  
 
 𒃮 GABA < kilp < •Karba thorax 𓇥𓂋 Grenze krūškurvis կրծքավանդակ krckʿavandak կուրծք kurckʿ Gurgel  
 
-# throw @ ground
-𓀒 ⇔ [[𓀢]] ≈ [[𒉩]] in
-𓋴 𓐍 𓀒 | throw | •sqrt ≈ 𒈈 = 𒉩𒆠 ˢgurud @ [[ground]]
+# throw @ ground  
+𓀒 ⇔ [[𓀢]] ≈ [[𒉩]] in  
+𓋴 𓐍 𓀒 | throw | •sqrt ≈ 𒈈 = 𒉩𒆠 ˢgurud @ [[ground]]  

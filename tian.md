@@ -9,7 +9,7 @@
 𒀭 •Tingir  
 
 
-𒃮 TUḪ ≈ -ter -doer -[[tian]] in
+𒃮 TUḪ ≈ -ter -doer -[[tian]] in  
 
-𒀀𒅆 ᵍweir
-𒀀𒅆𒃮 Werter "canal worker, channel guard"
+𒀀𒅆 ᵍweir  
+𒀀𒅆𒃮 Werter "canal worker, channel guard"  

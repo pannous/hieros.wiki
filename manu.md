@@ -1,4 +1,4 @@
-𓂠 ma… ≈ 𓂟 [[manu]] manual <> [[main]]
+𓂠 ma… ≈ 𓂟 [[manu]] manual ⇔ [[main]]  
 
 𓂠 ⋍ 𓅓 M :  
 𓂠 𓏏 𓁐  [[mother]]  
@@ -19,27 +19,27 @@
 
 𐀖 mi 𔗷 𔗸 arm ⋍ 𓂟 manu  
 
-•[[manu]] 𒈠 ≈ 𒐺𒁹 ≈ 𒋗 ŠU : 𓂠 ≈ 𓂟
+•[[manu]] 𒈠 ≈ 𒐺𒁹 ≈ 𒋗 ŠU : 𓂠 ≈ 𓂟  
 
-𒅎𒉡 im-nu manu 𓂠 𓂟 "hand out"
+𒅎𒉡 im-nu manu 𓂠 𓂟 "hand out"  
 
 
 𒀉 𒇲  a2-la2 manu-cula "manacles"  
 
 
 
-# ramānu OWN, [[SELF]] 𓆓 𓋴
-𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑
-ramānī 𒊏𒈠𒉌 
-ramānikunu 𒊏𒈠𒉌𒆪𒉡
-ramānišunu 𒊏𒈠𒉌𒋗𒉡,𒊏𒈠𒉌𒋙𒉡
-ramānuš 𒊏𒈠𒉡𒍑,𒊏𒌋𒌋𒍑 
-ramānišu 𒊏𒈠𒉌𒋙, rama𒉌𒋙
-ramāniya 𒊏𒈠𒉌𒅀, rama𒉌𒐊
-ramānša 𒊏𒌋𒌋𒃻
-𓂋 𓂠 𓂟 ?
-𓂋 𓌗 𓏝 𓄣 𓏤  ?
-𓂧 𓄿 𓂋 𓌗 𓏝 𓄣 𓏤 | self denial, self control |
+# ramānu OWN, [[SELF]] 𓆓 𓋴  
+𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑  
+ramānī 𒊏𒈠𒉌  
+ramānikunu 𒊏𒈠𒉌𒆪𒉡  
+ramānišunu 𒊏𒈠𒉌𒋗𒉡,𒊏𒈠𒉌𒋙𒉡  
+ramānuš 𒊏𒈠𒉡𒍑,𒊏𒌋𒌋𒍑  
+ramānišu 𒊏𒈠𒉌𒋙, rama𒉌𒋙  
+ramāniya 𒊏𒈠𒉌𒅀, rama𒉌𒐊  
+ramānša 𒊏𒌋𒌋𒃻  
+𓂋 𓂠 𓂟 ?  
+𓂋 𓌗 𓏝 𓄣 𓏤  ?  
+𓂧 𓄿 𓂋 𓌗 𓏝 𓄣 𓏤 | self denial, self control |  
 
 
 𒄠 𒉡 am-nu manû COUNT, deliver ⇔  

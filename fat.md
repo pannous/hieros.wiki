@@ -1,12 +1,12 @@
-𒉌 ṣal => שֶׁמֶן shémen "oil" @ sesame [[semen]]
+𒉌 ṣal => שֶׁמֶן shémen "oil" @ sesame [[semen]]  
 
 𓂋 𓏤 𓅭 𓄞 𓂧 𓐏 | fattened goose | fat⋍fed 𓄞 𓂧 𓐏  
 
-𓎙 𓂧 𓏌 𓏥 | fat | ዘይት zäyt 
-𓎙 𓂧 𓏌 𓏥 | fat | زَيْت zayt
-𓎙 𓂧 𓏌 𓏥 | fat | ზეთი zeti
-𓎙 𓂧 𓏌 𓏥 | fat | ձեթ jetʿ
-𓎙 𓂧 𓏌 𓏥 | fat | ϧⲟⲧ ↔ ϧⲑⲁⲓ , ϧⲟⲑ ↔ ϧⲑⲁⲓ
+𓎙 𓂧 𓏌 𓏥 | fat | ዘይት zäyt  
+𓎙 𓂧 𓏌 𓏥 | fat | زَيْت zayt  
+𓎙 𓂧 𓏌 𓏥 | fat | ზეთი zeti  
+𓎙 𓂧 𓏌 𓏥 | fat | ձեթ jetʿ  
+𓎙 𓂧 𓏌 𓏥 | fat | ϧⲟⲧ ↔ ϧⲑⲁⲓ , ϧⲟⲑ ↔ ϧⲑⲁⲓ  
 
 ϧⲟⲧ ↔ ϧⲑⲁⲓ 	 to be fat  
 ϧⲟⲑ ↔ ϧⲑⲁⲓ 	 to be fat  
@@ -14,8 +14,8 @@
 𓅭 | fatten | √dick⋍duck [[mast]]⋍mesut𓄟  son/gyn ⋍ 𓈎 𓈖 𓄃 gantz⋍gans 𓅬  
 
 𓈎 𓈖 𓄃 | fat | ⲕⲉⲛⲓ ↔ ⲕⲉⲛⲓⲱⲧ ⲕⲉⲛⲓⲱⲟⲩⲧ !  
-𓈎 𓈖 𓄃 | fat | ქონი koni χονδρός khondrós <> ϧⲟⲧ ↔ ϧⲑⲁⲓ •jõt
-𓈎 𓈖 𓄃 | fat | •girˢni ≈ 𒄑𒉌 GIŠ.NI greaseⁿ 
+𓈎 𓈖 𓄃 | fat | ქონი koni χονδρός khondrós ⇔ ϧⲟⲧ ↔ ϧⲑⲁⲓ •jõt  
+𓈎 𓈖 𓄃 | fat | •girˢni ≈ 𒄑𒉌 GIŠ.NI greaseⁿ  
 𓈎 𓈖 𓄃 | fat | gantz @ Basque  
 𓈎 𓈖 𓄃 | fat | Tran тарһн tarhn  ᡐᠠᠷᡎᡇᠨ tarɣun < тарган targan@Mongol trekns@LIT ++++  vs boran  
 𓈎 𓈖 𓄃 | fat | գեր ger Geronnen? grease gurdus crassus gordo kyra kövér! gemuk  قەڵەو qellew  gruby  
@@ -27,7 +27,7 @@
 𓈎 𓈖 𓇋 𓇋 𓐏  | yellow | jaune  
 𓈎 𓈖 𓇋 𓇋 𓏏 𓏊 | yellow |  
 
-𓈎 𓈖 𓄃 < ცხიმი cximi Schmiere
+𓈎 𓈖 𓄃 < ცხიმი cximi Schmiere  
 
 causative  
 

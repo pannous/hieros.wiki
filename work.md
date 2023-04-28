@@ -1,4 +1,4 @@
-# work 𓅡𓎡𓂡
+# work 𓅡𓎡𓂡  
 
 [[𓂓]] •dvrkar / kvrkar  
 
@@ -34,10 +34,10 @@ Pack Esel [[𓃘]] 𓎤 𓊪 ⇔
 𒀀𒁀𒆪 	a-ba-ku  
 𒀀𒁀𒆪 	to [[lead]] away  
 
-𒀉 AR in Arbeit ergos 𒀉𒊨 a2kuš2 "toil, labor" #manahtu 𓂠 𓂟 [[manu]] manual work
+𒀉 AR in Arbeit ergos 𒀉𒊨 a2kuš2 "toil, labor" #manahtu 𓂠 𓂟 [[manu]] manual work  
 
 𒀉𒅍 a.gur₃ worker "laborer"  ⇔ 𒀀𒅍 ʷa-gur₃ "a carrier" a.il2 (sic)  
-𒀉𒅍  a2-il2 𒀀𒅍  a-il2  "carrier" Eil-Bote  𒀀𒅍 ba'gur₃ "packer"
+𒀉𒅍  a2-il2 𒀀𒅍  a-il2  "carrier" Eil-Bote  𒀀𒅍 ba'gur₃ "packer"  
 
 
 𒀉𒊨 #manahtu a2-kuš2  "toil, labor" => "weariness, fatigue"  
@@ -63,7 +63,7 @@ lipa-me   "Dienst"    < lipa-   "Diener" √labor
 𓃭 𓂝 𓉐 | labour establishment | 𒊊 lābu : labor  
 
 𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | workmen | laborer  
-# leeward layers < labor lebanon lift levante
+# leeward layers < labor lebanon lift levante  
 𓊡 layar ⲗⲁⲩⲟ #lauo (sic)  
 
 𓁹 𒅆 work @ bench  

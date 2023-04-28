@@ -1,15 +1,15 @@
 [𓇲](𓇲)  
 
-𓇶 rāduⁿ ≈ 𓇲 rain
+𓇶 rāduⁿ ≈ 𓇲 rain  
 
-𓇶 𒀀𒀭𒎌 #zunni 𓇶 snow rayn rain
-𓇶 ҫумӑр śumăr
+𓇶 𒀀𒀭𒎌 #zunni 𓇶 snow rayn rain  
+𓇶 ҫумӑр śumăr  
 
-𒅐 AĜAR5 ақәоура akʷowra а-қәа́ a-kʷá ᠠᡤᠠ aga √[[aqua]] "rain" 
-𒅐 AĜAR5 > ہور hawar, hawr ہاور háwr "rain"
-𒅐 AĜAR5 ≈ Schauer "rain" < зэр zer 𑄏𑄧𑄢𑄴 jhar
+𒅐 AĜAR5 ақәоура akʷowra а-қәа́ a-kʷá ᠠᡤᠠ aga √[[aqua]] "rain"  
+𒅐 AĜAR5 > ہور hawar, hawr ہاور háwr "rain"  
+𒅐 AĜAR5 ≈ Schauer "rain" < зэр zer 𑄏𑄧𑄢𑄴 jhar  
 
-𒅐 AĜAR5 անձրև anjrew ⴰⵏⵣⴰⵔ anzar ( Ĝ > NG ) "rain"
+𒅐 AĜAR5 անձրև anjrew ⴰⵏⵣⴰⵔ anzar ( Ĝ > NG ) "rain"  
 
 AĜAR5   𒅐   "rainshower, downpour" Akk. rādu  
 AĜAR6   𒅎𒂂   "rainshower, downpour" Akk. rādu  

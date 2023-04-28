@@ -1,6 +1,6 @@
 care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]  
 
-[[𓄣]] coeur core <> [[guard]]
+[[𓄣]] coeur core ⇔ [[guard]]  
 [[𓂋]] цур cur “at”  
 [[𓂋]] à according [[preposition] : to, of, …  
 [[𓐍]] 𓂋  care(of) [[preposition] :  with, near, under (a king), speak (to), by (of agent)  
@@ -9,11 +9,11 @@ care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]
 
 𓐍 𓇋 𓇋 𓀔 gyerek chired [[child]] ⇔ [[care]] chérie  
 
-𒀫  zur •zar care  "to take care of" #kunnû kümmern
+𒀫  zur •zar care  "to take care of" #kunnû kümmern  
 
 
-𒋼𒀀 kar… ᵏharbor √[[care]] 𒅗𒊒  ka-ru (bank, port, quay)
-𒋼𒀀 ka₁₁ quay
+𒋼𒀀 kar… ᵏharbor √[[care]] 𒅗𒊒  ka-ru (bank, port, quay)  
+𒋼𒀀 ka₁₁ quay  
 
 𓁹 𓉔 𓂋 𓏜 | take care!  
 
@@ -39,4 +39,4 @@ miscēre = mix, e.g. [miscegenation](https://en.wiktionary.org/wiki/miscegenatio
 
 Japanese: 気にする (ja) (ki ni suru), 気にかける (ki ni kakeru) care  
 
-𒅗𒊒𒌑 ka-ru-ú karū before, previously
+𒅗𒊒𒌑 ka-ru-ú karū before, previously  

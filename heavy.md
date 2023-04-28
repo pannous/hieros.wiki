@@ -1,21 +1,21 @@
 heavy see [[dense]]  
 
-𒂂	 dugud dick
+𒂂	 dugud dick  
 
-𒋗𒉿𒀀𒊒𒍑	suwārus schwer "heavy" 𒆪𒉿𒀭𒍪𒍑 kuwanzus 
+𒋗𒉿𒀀𒊒𒍑	suwārus schwer "heavy" 𒆪𒉿𒀭𒍪𒍑 kuwanzus  
 
 ⲃⲁⲣⲟⲥ 	 🇬🇷 weight, burden, load, heaviness  
 βαρύς barús [[bear]] 𓃀 burden 𓏎 bring 𓊄 𓃀 𓏏 𓏛 | burden [[port]] 𓉐  
 βαρύς barús “heavy” => s'bar schwer *swer- “heavy, grave, serious”  ⇔ super ?  
 ⲃⲁⲣⲟⲥ ⇔ Barren bar 𒁇 𓃀  
 
-𒀀 ab in 𒀀𒁈;𒀀𒈖;𒀀𒃼  a-bar2; aᵇgar5; aᵇgar3  "lead" #abārum ≈ barium [[heavy]]
+𒀀 ab in 𒀀𒁈;𒀀𒈖;𒀀𒃼  a-bar2; aᵇgar5; aᵇgar3  "lead" #abārum ≈ barium [[heavy]]  
 
 [[bear]] burden  
 
 ˢbear => schwer  
 
-# metal bars
+# metal bars  
 𒀀 𒁀 𒀸   |	a-ba-rum | lead | ⇔ barium √bary heavy ⇔ plumbum  
 [[𒆬]][[𒌓]] •KÙBAR ብሩር bərur SilBer  
 𒄖𒁀𒊒 	gu-ba-ru  (copper) bar, (metal) bar, ingot  
@@ -26,10 +26,10 @@ heavy see [[dense]]
 𒀭𒁇 𒋤  an-bar-sug4  "iron" ^^  
 𒀭𒁇  an-bar "iron"  
 
-# groß great grand
-agyr@Turk	gyr® ǧvr schwer 𒋗𒉿𒀀𒊒𒍑		 /suwārus/
-agyr ~ urgə@Tungusic  urge?
-gran@zazaki
+# groß great grand  
+agyr@Turk	gyr® ǧvr schwer 𒋗𒉿𒀀𒊒𒍑		 /suwārus/  
+agyr ⋍ urgə@Tungusic  urge?  
+gran@zazaki  
 
 𒅗𒁀𒌅 	ka-ba-tu •barito  
 𒅗𒁀𒌅 	to be(come) heavy  

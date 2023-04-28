@@ -1,10 +1,10 @@
 [[𒀠]]  AL ال  "(compound verb nominal element)"  
 
-[[𓍋]] ≈ [[𓍌]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç
+[[𓍋]] ≈ [[𓍌]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç  
 
-[[𒆷]] LA ≈ 𒀸𒀼𒁹 al "from"
+[[𒆷]] LA ≈ 𒀸𒀼𒁹 al "from"  
 
-𒀠  [[al]]  "(compound verb nominal element)" 
+𒀠  [[al]]  "(compound verb nominal element)"  
 
 
 The semitic prefix and suffix al is very recognizable  

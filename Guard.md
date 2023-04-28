@@ -1,5 +1,5 @@
-# 𓐍 𓂤 𓏏 𓏛 𓏥 guard
-𓀸 𓐍 𓏏 𓏛 𓏥 | overseer, administrator | guard
+# 𓐍 𓂤 𓏏 𓏛 𓏥 guard  
+𓀸 𓐍 𓏏 𓏛 𓏥 | overseer, administrator | guard  
 [[𓂤]]  
 𓉗 hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
 [[𓉕]]  
@@ -9,27 +9,27 @@
 [[𓄣]] √cure ხურავს  xurɑvs secure বন্ধ করা bôndh kôra סָגַר sagár 𐎒𐎂𐎗 sera къовла  qʼɔ͡ʊlə аркра   ɑrkʼrɑ SHUT  
 [[𓄣]] [[care]] ™  
 [[󳈓]] guard ⇔ 𓎼 𓅱 𓃒 gaw "cow" 󳈒 󳈓 󳈔 󳈕 󳈖 [[herd]] < 𓃒  
-[[𒆤]] GEᵈ [[𓊀]] gate < guard < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu 
-[[𒂕]] ⋍ 𒌈 egir₄ [[guard]] ≈ cored : Wehr ≈ weir ☑
+[[𒆤]] GEᵈ [[𓊀]] gate < guard < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu  
+[[𒂕]] ⋍ 𒌈 egir₄ [[guard]] ≈ cored : Wehr ≈ weir ☑  
 
 
-[[𒋼]] GALLAx GALLAₓ 𒋼𒇲 GALLA "guard" “policeman”
+[[𒋼]] GALLAx GALLAₓ 𒋼𒇲 GALLA "guard" “policeman”  
 
-𒄢𒋾 gul-ti  guarded place ( 𒊬 𒌅 sar-tu )
+𒄢𒋾 gul-ti  guarded place ( 𒊬 𒌅 sar-tu )  
 
-[[𒀴]] ʷARAD ward < guard
+[[𒀴]] ʷARAD ward < guard  
 
 
-𒃮 TUḪ as suffix “do'er” 𓀜 -ter -do'er -does -dus -tus in
-𒀀𒅆   ᵍweir
-𒀀𒅆𒃮 Werter "canal worker, channel guard"
+𒃮 TUḪ as suffix “do'er” 𓀜 -ter -do'er -does -dus -tus in  
+𒀀𒅆   ᵍweir  
+𒀀𒅆𒃮 Werter "canal worker, channel guard"  
 
-𒄀𒀠  gi'al #kadaru Gatter "reed fencing"  ( 𒀠 al ≈ der )
+𒄀𒀠  gi'al #kadaru Gatter "reed fencing"  ( 𒀠 al ≈ der )  
 
-𒆪𒁺𒌨𒊑 kudurri "guard" in 
-𒀭𒀝 𒆪𒁺𒌨𒊑 𒋀 Nabû-kudurriⁿuṣur "guard my heir" Nebuchadnesar 𓈖 𓍇 𓏌 𓁹 nadzar
+𒆪𒁺𒌨𒊑 kudurri "guard" in  
+𒀭𒀝 𒆪𒁺𒌨𒊑 𒋀 Nabû-kudurriⁿuṣur "guard my heir" Nebuchadnesar 𓈖 𓍇 𓏌 𓁹 nadzar  
 
-Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru <> Gatter
+Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter  
 
 𜑳𜎅 kut guard  
 𜑳𜎅𜑔 I guarded  
@@ -61,7 +61,7 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru <> Gatter
 𓋾 𓈎 𓏏 | sceptre | ⋍? ḫapṭu > ḫaṭṭu  [[𒄑]][[𒉺]] hattu < guard  
 𓋾 𓈎 𓏏 | sceptre | კვერთხი ḳvertxi √[[guard]] 𓈎 qvr  
 
-𓊃 𓆑 𓐍 𓇋 𓇋 𓍼 𓂻 | guard | ṡvguaryd secure 
+𓊃 𓆑 𓐍 𓇋 𓇋 𓍼 𓂻 | guard | ṡvguaryd secure  
 
 
 𓃀 𓎂 𓄿 | protect  
@@ -113,4 +113,4 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru <> Gatter
 𒆠𒊭𒁺 	ki-ša-du ⲕⲓⲑⲁⲣⲁ kithara / kithadra ⲁ  
 𒆠𒊭𒁺 	neck  
 
-𒉿𒈾 pi-na phinas fence : 𒄀𒀠𒉿𒈾  gi al-PI-na al PIna "reed fence"
+𒉿𒈾 pi-na phinas fence : 𒄀𒀠𒉿𒈾  gi al-PI-na al PIna "reed fence"  

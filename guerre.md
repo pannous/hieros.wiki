@@ -1,34 +1,34 @@
-# guerre
+# guerre  
 
 𒉽 KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 
-𒉬 akar	 a'gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu
+𒉬 akar	 a'gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu  
 
-𒄑𒀉𒃸 ĝeš'a₂kar₂ = 𒉬 akar "gear"
+𒄑𒀉𒃸 ĝeš'a₂kar₂ = 𒉬 akar "gear"  
 
-𒂆 𒂇 āšĝar 𒍏𒀉𒀸𒃻 axe
+𒂆 𒂇 āšĝar 𒍏𒀉𒀸𒃻 axe  
 
-𒉽𒃻 KÚR-šá enemy 𓐍 𓏏 𓆑 𓀀 𒉽𒎌 KÚR[dan]𓏥 𐎌𐎗𐎗 šrr™ "enemy"
-𒂷𒊑 ga-ri [[enemy]] 
+𒉽𒃻 KÚR-šá enemy 𓐍 𓏏 𓆑 𓀀 𒉽𒎌 KÚR[dan]𓏥 𐎌𐎗𐎗 šrr™ "enemy"  
+𒂷𒊑 ga-ri [[enemy]]  
 𒄀𒊒 	ge-ru guerre 	attack, to be hostile to ⇔ gir 𓂻  
-𒅅𒆠𒊒  ik-ki-ru guerre, be hostile
-𒃼 GAR ≈ guerre in 𒃼𒋥 qar-rad ᵍwarrior
+𒅅𒆠𒊒  ik-ki-ru guerre, be hostile  
+𒃼 GAR ≈ guerre in 𒃼𒋥 qar-rad ᵍwarrior  
 𒃼𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  
-𒆠𒆘  karaš 	√guerre "military camp" Akk. karāšu
-𒄿𒄀𒊏 i-gi-ra make war
-𒍚𒆜 #guana  "battle" guernica (ligature)
+𒆠𒆘  karaš 	√guerre "military camp" Akk. karāšu  
+𒄿𒄀𒊏 i-gi-ra make war  
+𒍚𒆜 #guana  "battle" guernica (ligature)  
 
-𒃸 KAR₂ ≈ guerre in
-𒂇𒃸;𒂆𒃸  aga-kar2 ;  aga3-kar2 aga kar #kalû ;  kaşāru    "conquer; surround; besiege; to defeat;" 
+𒃸 KAR₂ ≈ guerre in  
+𒂇𒃸;𒂆𒃸  aga-kar2 ;  aga3-kar2 aga kar #kalû ;  kaşāru    "conquer; surround; besiege; to defeat;"  
 
-𒈙	GUG5 "Krieg, Kampf" (𒈗 King vs King)
+𒈙	GUG5 "Krieg, Kampf" (𒈗 King vs King)  
 
-akar	¿ 	gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu
-akar  ¿   gear "util" 
+akar	¿ 	gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu  
+akar  ¿   gear "util"  
 
 
-𒉠 MURUB₄ martial 
-𒉠 #qablu qabli  ( 𒉠 , 𒃮 𒇷 )  ; qablu  ( 𒃮 𒇻 ) qabalšu  ( 𒋡 𒁄 𒋙 ) Kabale > quarrel > guerre 
+𒉠 MURUB₄ martial  
+𒉠 #qablu qabli  ( 𒉠 , 𒃮 𒇷 )  ; qablu  ( 𒃮 𒇻 ) qabalšu  ( 𒋡 𒁄 𒋙 ) Kabale > quarrel > guerre  
 
 𓇉𓂝𓏮[[𓅪]] gvar > war  
 
@@ -63,4 +63,4 @@ guerre < courir •𓐍𓂻 < [[circle]]
 𒆟  gir₁₁ girth ⇔ Gurt girder girdle cord  *gʰerdʰ- “to encircle“  
 𒆟  gir₁₁ | yoke | ярмо́ jarmó ꙗрьмъ jarĭmŭ ⇔ 𒂡 ḫir PIE *h₂er- “to join”  
 
-𒀀𒈾𒃼 a-na-qar ana'guer "tear down" (cities to the ground)
+𒀀𒈾𒃼 a-na-qar ana'guer "tear down" (cities to the ground)  

@@ -1,11 +1,11 @@
-# TECH
+# TECH  
 
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
 
-𒀜 𒆤 | atkid | ткач tkač tkalec тоқушы toquşy @ Tuch tech "weaver"
-𒀜 𒆤 | adkid | audėja "weaver"
+𒀜 𒆤 | atkid | ткач tkač tkalec тоқушы toquşy @ Tuch tech "weaver"  
+𒀜 𒆤 | adkid | audėja "weaver"  
 
-𒋺 ≈ 𓌦 TAK₄ ≈ Tuch in 𒋺 kid2 ≈ 𒆤 kid 
+𒋺 ≈ 𓌦 TAK₄ ≈ Tuch in 𒋺 kid2 ≈ 𒆤 kid  
 
 𓌦 𓏏 𓐍 𓏴 𓀜 | weave | √TECH √[[Tuch]] textile ткать TUKU5 𒋳 TAG  
 𓌦 𓏏 𓐍 𓏴 𓀜 | weave | tkać tecer ткае tkae texō tech  
@@ -108,4 +108,4 @@ Astonishing wanderwort Thekeln,Tech,Tuch-Machen :
 
 ت ق ن   t-q-n  technic:skill  
 
-todo : merge with [[Tuch]]
+todo : merge with [[Tuch]]  

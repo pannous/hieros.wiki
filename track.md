@@ -1,4 +1,4 @@
-# track  طُرُق ṭuruq طْريق ṭrīq the.rêge ڕێگە
+# track  طُرُق ṭuruq طْريق ṭrīq the.rêge ڕێگە  
 
 Central root of a many-branched linguistic tree:  
 
@@ -20,7 +20,7 @@ track ط ر ق ṭ-r-q דֶּרֶךְ dérekh “[[road]]” सड़क
 د م ن	d-m-n	dung @ 𓏠 𓈖 𓃒  
 د ق ع	d-q-æ	dug:soil  
 
-𒂃 TUḪᴿ ≈ TIR in 𒂃𒆸 ≈ 𒌁𒆸 TIR.KÙ® track, tread
+𒂃 TUḪᴿ ≈ TIR in 𒂃𒆸 ≈ 𒌁𒆸 TIR.KÙ® track, tread  
 
 [[𒋻]] esirra :  
 𒋻 TAR track  

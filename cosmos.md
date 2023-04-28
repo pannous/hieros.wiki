@@ -1,20 +1,20 @@
-# cosmos 𒆧𒆳 kiš-mat
+# cosmos 𒆧𒆳 kiš-mat  
 
-𒆠𒊹 kišar ≈ 𒆧𒆠 ≈ 𒆧𒆳 kiš-mat [[cosmos]]
-𒆠𒊹 ki-šar₂ horizon, everywhere, the whole earth, totality
+𒆠𒊹 kišar ≈ 𒆧𒆠 ≈ 𒆧𒆳 kiš-mat [[cosmos]]  
+𒆠𒊹 ki-šar₂ horizon, everywhere, the whole earth, totality  
 
-𒊹 ŠAR₂ ǦEOR [[Geo]]® ♁ kiššatum (“totality, world”) 
-𒊹 🌍 🌎 🌏 ᴳERDE earth [[ε]] Ε≠E! <> [[𓊖]]
-𒆕 𒋡𒊑 qaqari ǦEOR 𒋡𒊑𒆕 •ᴳERDE
+𒊹 ŠAR₂ ǦEOR [[Geo]]® ♁ kiššatum (“totality, world”)  
+𒊹 🌍 🌎 🌏 ᴳERDE earth [[ε]] Ε≠E! ⇔ [[𓊖]]  
+𒆕 𒋡𒊑 qaqari ǦEOR 𒋡𒊑𒆕 •ᴳERDE  
 
-𒄒𒋥 kib-rat four quarters of the cosmos
-𒅆𒆳 halib  Halbwelt hell! "Netherworld" Akk. irkala
+𒄒𒋥 kib-rat four quarters of the cosmos  
+𒅆𒆳 halib  Halbwelt hell! "Netherworld" Akk. irkala  
 
-𒆜𒐋  zikura [[circle]] "earth" #erşetu 
+𒆜𒐋  zikura [[circle]] "earth" #erşetu  
 
 𒇉 engur “underground (waters)” 𒀀𒇉  ID₂ water nārum  
-𒇉 zikum ziku "sky" 𓈙 𓆄 𓅱 𓀭 | Shuᵇ | sky 
-𒇉 zikum "the heavens" •spikum  𓋴 𓃀 𓇼 𓏤 'stars' #šamû
+𒇉 zikum ziku "sky" 𓈙 𓆄 𓅱 𓀭 | Shuᵇ | sky  
+𒇉 zikum "the heavens" •spikum  𓋴 𓃀 𓇼 𓏤 'stars' #šamû  
 
 In the Egyptian [cosmos](kish) and geography,  
 duality [𓈋](𓈋)[𓈇](𓈇)[𓅒](𓅒)  
@@ -175,5 +175,5 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 𒆧𒆳𒅕𒋛𒋾    kiš-mat kišmat ⲕⲟⲥⲙⲟⲥ κόσμος cosmos [[𒆳]]  
 
 
-𒌋𒂵 zahān 𓊃 ≈  𒌑𒋫𒄴 u-ta-ah utu 𒌓 ≈ 𒊓𒈬𒌋 sa-mu-u ˢHimmel sky heavens
+𒌋𒂵 zahān 𓊃 ≈  𒌑𒋫𒄴 u-ta-ah utu 𒌓 ≈ 𒊓𒈬𒌋 sa-mu-u ˢHimmel sky heavens  
 

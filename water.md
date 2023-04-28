@@ -2,18 +2,18 @@ WATER roots (continuum)
 
 See [𓈗](𓈗) for egyptian variants  
 
-𒀀𒆗  a.kal aquaˡ #illu    
+𒀀𒆗  a.kal aquaˡ #illu  
 
 [[𒀀]] mû [[𒈨]] ME maim marine “water” in  
 𒄯𒈝𒆳 𒈨   ḫur-ḫum-mat.me  water -foam [[𒄯]]  
 
-𓈞 ≈ 𒅁 •BR ( old reading ) > 𒅁 ʰIB <> 𓎛 𓃀 𓃀 𓈅 𓈗 hybro hydro hygro
-𓈞 = 𒁓 burᵒⁿ in 𒁓𒌅   bur-tu “cistern, well”  𒁓𒋢  pur-su “bowl” <> 
+𓈞 ≈ 𒅁 •BR ( old reading ) > 𒅁 ʰIB ⇔ 𓎛 𓃀 𓃀 𓈅 𓈗 hybro hydro hygro  
+𓈞 = 𒁓 burᵒⁿ in 𒁓𒌅   bur-tu “cistern, well”  𒁓𒋢  pur-su “bowl” ⇔  
 
-[[pot]] 𜎯 𔕷 𔕹 𐃢 𓎺 𓎻 𓐐 𓊸 𓈞 𓈟 Braut
+[[pot]] 𜎯 𔕷 𔕹 𐃢 𓎺 𓎻 𓐐 𓊸 𓈞 𓈟 Braut  
 
 
-𒀀 bu₄dur₅ ≈ [[water]] 💧 💦 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑
+𒀀 bu₄dur₅ ≈ [[water]] 💧 💦 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑  
 
 [[𒀀]]𒀀𒋻 µwater 𓈗  
 𒀀𒇉  ÍD •iter 𓇋 𓏏 𓂋 𓈘 water (sic)  
@@ -24,8 +24,8 @@ See [𓈗](𓈗) for egyptian variants
 𒀀𒌤  a-de2 "flood, flood season, flooding"  
 𒀀𒌤𒀀 a-de2-a  √[[water]]  
 
-𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 | dew, pouring rain | water ⇔ wet-rain Wettern weather see 𓊪 𓏏 𓇯 Petrus [[air]] 
-𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑
+𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 | dew, pouring rain | water ⇔ wet-rain Wettern weather see 𓊪 𓏏 𓇯 Petrus [[air]]  
+𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑  
 𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒇉 ÍD.Rhein  
 𓇋 𓏏 𓂋 𓈘 | river | √water  > ⋍Eider, Oder, ⋍iΘter : Ister! iterate +++  
 𓇋 𓏏 𓏲 𓂋 𓈗 𓈘 𓈇 𓏤 | river | water  
@@ -38,7 +38,7 @@ See [𓈗](𓈗) for egyptian variants
 𓏲 𓂧 𓎛 𓀜 wa[tern](3) (pour out, pour off) [𓏂](𓏂) 𓈗  
 𓎘 𓎛 𓏌 𓂝 wat[urn](urn) (pour out, pour off) [𓋫](𓋫) 𓈗  
 
-𓏌 𓏌 𓏌 𓇯 𓀭 Nun [[9]] 𓈖 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god" ≈
+𓏌 𓏌 𓏌 𓇯 𓀭 Nun [[9]] 𓈖 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god" ≈  
 𓊪 𓏏 𓇯 𓀭 ‘Ptah’, Petrus ⇔ [[water]] [[weather]] Dio Piter, God Father, Saint Peter  
 𓊪 𓅮 𓊃 𓏋 | water pot|POᵗZa > Wasser Fass phoze / vase ⇔ poti² flask  
 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 | primaeval god| PROTHEUS phoδeru.teye ⋍ Petrus weather water.theï  
@@ -46,25 +46,25 @@ See [𓈗](𓈗) for egyptian variants
 𓃀 𓄑 𓈞 𓇋 𓇋 𓏏 𓈉 | firmament | ⇔ [wasser](water)  
 𓄿 𓊃 𓂋 𓏏 𓇯 | heaven, sky | ⇔ [weiß](white) [wasser](water) ⇔ 𓄿 𓊃 𓐎 bald  أَصْلَع ʾaṣlaʿ ⇔ ash  
 
-eau < ab < Ob < ebb < h₂ep > 𒍱 AB×A ABAᵗ a bath
-eau < ab < Ob < Ebbe < Elbe alba (white) 
+eau < ab < Ob < ebb < h₂ep > 𒍱 AB×A ABAᵗ a bath  
+eau < ab < Ob < Ebbe < Elbe alba (white)  
 
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep- ⇔ ϩⲟⲣⲡ horp “wet”  
-𓎛 𓃀 𓃀 𓈅 𓈗 | water| < 𓈎 𓃀 𓃀 𓈗 quib aqua cool pool 𒆸 𒇥 𒇧
+𓎛 𓃀 𓃀 𓈅 𓈗 | water| < 𓈎 𓃀 𓃀 𓈗 quib aqua cool pool 𒆸 𒇥 𒇧  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
 𓎛 𓃀 𓃀 𓏏 𓈗 | water| Hwabbter  
-<>
-𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 
+⇔  
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile |  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒉿 ha-a-pi /hāpi-, hāpa-/ HAP  (Luwian) PIE *h₂ep:  āp “water” अप् áp “water”  
-𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒉺𒀸 ḫa-pa-aš ḫapaaš “river”
-𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒁉𒅖 ha-a-pi-iš /ḫāpis/ river 
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒉺𒀸 ḫa-pa-aš ḫapaaš “river”  
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒁉𒅖 ha-a-pi-iš /ḫāpis/ river  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
-𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒀊𒈾𒀸 (ḫa-a-ap-na-aš /hāpna-/) Palaic
-𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄷𒁓  Hubur "watercourse" vs Euphrates 
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒀊𒈾𒀸 (ḫa-a-ap-na-aš /hāpna-/) Palaic  
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄷𒁓  Hubur "watercourse" vs Euphrates  
 
-Lycian: 𐊜𐊂𐊀 (χba), 𐊜𐊂𐊀𐊆 (χbai, “to irrigate”)
+Lycian: 𐊜𐊂𐊀 (χba), 𐊜𐊂𐊀𐊆 (χbai, “to irrigate”)  
 
-Proto-Celtic: *abū (“river”)  𐌀𐌀𐌐𐌀 (aapa)
+Proto-Celtic: *abū (“river”)  𐌀𐌀𐌐𐌀 (aapa)  
 
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ יבדל abteil (separate)  
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ rapids, raptures, drippings  
@@ -163,7 +163,7 @@ water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
 [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 [[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
-# Gewässer
+# Gewässer  
 כ־ב־ס =>  
 כְּבִיסָה a washing, A laundering  
 
@@ -190,15 +190,15 @@ PISCES ψάρι Fishar	♓
 𒉿𒀀𒅈𒊭        /wārsa/ water, Wasser @ Luwian  
 
 
-𒀀𒋰𒄫 a-tap-piš et'happis canal-like
-𒀀𒋰𒄫 a-tap-piš waterphˡiš
+𒀀𒋰𒄫 a-tap-piš et'happis canal-like  
+𒀀𒋰𒄫 a-tap-piš waterphˡiš  
 
-aᵇsur 𒀀𒋩  aᵠsur  "to urinate" •pisser/wasser
+aᵇsur 𒀀𒋩  aᵠsur  "to urinate" •pisser/wasser  
 
-ʷa'tu  [WASH]  𒀀𒅎;𒀀𒀀𒋗𒉀;𒀀𒋗𒉀  ʷa.tu15 ;  ʷa.tu17 ;  ʷa.tu5  "to wash, bathe" #ramāku 
+ʷa'tu  [WASH]  𒀀𒅎;𒀀𒀀𒋗𒉀;𒀀𒋗𒉀  ʷa.tu15 ;  ʷa.tu17 ;  ʷa.tu5  "to wash, bathe" #ramāku  
 
-adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.dag 𑀩𑁂𑀟𑀕 beḍaga boat  𒀀𒁖 AB.PAR₃ ꠜꠥꠞꠣ búra ferry
+adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.dag 𑀩𑁂𑀟𑀕 beḍaga boat  𒀀𒁖 AB.PAR₃ ꠜꠥꠞꠣ búra ferry  
 
-ᶠaddir  [FORD]  𒀀𒉺𒄐𒉻𒋛𒀀;  ᶠaddir ford < port 𒉺𒄐!
+ᶠaddir  [FORD]  𒀀𒉺𒄐𒉻𒋛𒀀;  ᶠaddir ford < port 𒉺𒄐!  
 
-𒌓 BIR₂ in 𒀀𒌓𒁺𒀀  ab.biru.du  "breach, water outlet; gushing water" a'ea (sic!)
+𒌓 BIR₂ in 𒀀𒌓𒁺𒀀  ab.biru.du  "breach, water outlet; gushing water" a'ea (sic!)  
