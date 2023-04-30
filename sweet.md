@@ -3,7 +3,9 @@
 𓇜 𓏤 𓏛 | sweet, pleasant | ⇔ 𓇛  
 𓇜 𓏤 𓌽 𓏥 | dates |  
 
-𓆱𓇛 | sweet | nec=flag/root  
+𓆱 𓇛 | sweet | nec=flag/root  
+
+𒍥 ZID seed, [[sweet]] flour 𓐩 𓏌 𓏥 | 𓂷 𓈓 flour  
 
 𓃀 𓈖 𓂋 𓇋 𓏏 𓇜 | sweetness | benryt benroot ⇔ 甘 艮 gan-root  
 𓃀 𓈖 𓂋 𓇋 𓇜 𓏛 | sweet, pleasant | bheasan'ryt / pleasant  

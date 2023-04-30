@@ -1,7 +1,9 @@
 [𓏐](𓏐) ⋍ [[𓏏]]  
 
-𓂧 𓈎 𓌽 | flour, powder | dough  
+𓂧 𓈎 𓌽 | flour | dough  دَقِيق daqīq ዱቄት duḳet бурдук burduk textli 
+𓂧 𓈎 𓌽 | flour, powder | 
 𓂧 𓈎 𓂷 𓈓 | flour, powder |  
+
 
 𒉌𒌅 	dik-tu dough  
 

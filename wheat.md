@@ -13,9 +13,11 @@
 
 𒅆𒌋𒌋 ši-man šiman "wheat" се̄м sʹēm seemen@Uralic PIE *séh₁mn̥ semen < tohum toxum тұқым туораах бурдук  
 
+𒍥 ZID seed, sweet flour <> 
+
 𐀯-𐀵	si-to	σιτάρι sitári	σιτηρά sitirá [[seed]] •'grain'  σιτάριον sitárion “wheat”  στάρι stári > starch  
 
-𓏏 𓏐 𓏒 𓏥 σῖτος sîtos "bread" (weakened s)  
+𓏏 𓏐 𓏒 𓏥 σῖτος sîtos "bread" (weakened s) <> [[dough]] [[Teig]]
 
 [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] 𓇗 šaʕīr ⇔ σιτάρι ⇔ 𓇓 sedge  
 
