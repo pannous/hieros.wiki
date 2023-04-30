@@ -32,3 +32,5 @@ vs:
 𓎡 𓏏 𓎡 𓏏 𓀁 | quiet | quiet! / chut-chut  
 
 𒀀𒀀 οὐ ohn ⇔ anti duplication ⇔ 𐀃𐀄 ?  
+
+𒅆𒅆 bad₅ ≈ beat in 𒅆𒅆𒅆𒅆	bad₅bad₅ “defeat”	#dabdû •beat (in battle)  [[dual]] [[duplication]]

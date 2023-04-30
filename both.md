@@ -1,4 +1,4 @@
-# both  
+# both
 
 𒀊 ⇔ [[both]] [[beide]]  
 
@@ -13,8 +13,11 @@
 
 [[𓏏]] 𓏮 | (enclitic part.) forsooth, pray | beide beten both bitte but 𓏏 𓏮 danken  
 
+𓃀 𓃀 beide Poden
+𒅆𒅆 beide Augen [[bad]]
+𒅆𒅆 bad₅ ≈ beat in 𒅆𒅆𒅆𒅆	bad₅bad₅ “defeat”	#dabdû •beat (in battle)  [[dual]] [[duplication]]
 
-# binary  
+# binary
 
 𓃀 𓈖 𓏏 𓏮 | two baboons (which greet the morning sun) | Viannas +++ ⇔ Venus! bonobos (dual)  
 𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) |  

@@ -97,3 +97,5 @@ In Arabic, bahrayn is the dual form of bahr ("sea")
 
 𓈋 𓃒 in  
 NL7	[[𓈦]]	nome six, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱𓏏𓊖 #ḫꜣswwt (Xois) Ξόης Ξόις سخا Sakha •ksont Buto 𓃒  
+
+𒅆𒅆 bad₅ ≈ beat in 𒅆𒅆𒅆𒅆	bad₅bad₅ “defeat”	#dabdû •beat (in battle)  [[dual]] [[duplication]]
