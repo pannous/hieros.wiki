@@ -105,3 +105,6 @@ Degen ⇔ dacun "sharp" šulihun, šolonggo, sliceing
 
 ⲣⲉϥⲁⲙⲟⲛⲓ 	 m. shepherd  𓌗 𓏠 𓈖 𓃒 𓀸 √rig ⇔ 𓋴𓌗 سارح særəḥ  𓃀 𓍢 𓇩 𓌗 𓋿 berger  
 ⲣⲉϥⲁⲙⲟⲛⲓ   m. shepherd  ποιμήν poimḗn (ⲣ pro!)  
+
+𒇻 sheep <> sleep 𒅇
+𒅇𒁲;𒅇𒊑;𒅇𒊓𒂵  u₃sa₂ᶠ ;  u₃di5 ;  u₃sa-ga  "sleep" #šittu  

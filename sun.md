@@ -6,11 +6,13 @@
 
 𒀭𒌓 Šamaš  
 
+𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne gün [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone” 
+
 𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 [[𓇳]] υθν θυν > [[sun]]  
 𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 [[𓇳]] Aten > •atno > anno 𓆳 aŋŋanɪ 𒈬𒀭𒈾 年 𑀜 𓆳 נג 𜎝	𜎜 [[𒀭]] [𓇼](𓇼) ⇔ [[ante]]  
 𒌓 UTU® 𓇋 𓏏 𓆵 𓇳 iteration 𓆳 𓆴 𓆵 𓆶 [[season]]  
 
-# SOL > HEL  
+# SOL > HEL
 𒁲 solᶥᵐ silim [[salam]] ☮ 𒊩  
 𒄭𒀭 HA •Hel  
 𒄭 güne 🌞 ≈ 𒋙𒀭 |ŠU₂.AN| kunga2 < 𒌓 kum4 •charm "(be) hot"  
@@ -30,7 +32,7 @@
 𒀀𒀭 ŠEĜ3	 /seng/ (ver)sängen  
 𒀀𒀭 ŠEĜ3 še7 šèg? šemₓ ≈ Šamaš  
 
-# Sun [[season]]  
+# Sun [[season]]
 𒈬 šattum sannat ሰነት sänät 𐎌𐎐𐎚 šnt [šanatu](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C5%A1anat-)  
 
 
@@ -53,9 +55,9 @@
 
 𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God ⇔ Salam (peaceful)  
 
-# SUN ⇔ [[SHINE]] 𔗵  
+# SUN ⇔ [[SHINE]] 𔗵
 
-# SUN ⇔ Stern 𓇼  
+# SUN ⇔ Stern 𓇼
 𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” "Shamash is the planet Saturn"  
 
 𒄭 ḪI •HEL 𒄭 ŠAR₂ 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60 [[𓐍]] CHR •circle  KUR [[𓊖]] …  
@@ -69,7 +71,7 @@
 𓇳 gün ≈ 𒉺 kun2 	(shine)bright  
 
 
-# Sarah 𓊃𓅱𓇳  
+# Sarah 𓊃𓅱𓇳
 𓊃𓅱𓇳 #śwʳᵃ #śwⁿ 𔗆 sa₄ sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
@@ -78,13 +80,13 @@
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / shade ☑  
 
 
-# jaune  
+# jaune
 ʃɪŋarɪn shiñarᵒⁿ! suwayan	sary sarı™ "yellow" ⇔ sárga Sára™ 🌞 Sem,Turk   keldaine⋍geld,gold sar=green 🗸  
 zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 yellow, white, bright  
 
-# young  
+# young
 
-# gyne / gent  
+# gyne / gent
 ‘gün’ die Sonne  
 
 𒌓 gün in ᵏargentum 𒆬𒌓 •KÙBAR silver metal  
@@ -221,25 +223,25 @@ sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹!
 
 𓋴 𓅓 𓋴 𓅱 𓀀 | elder, eldest| Samsonior > [[senior]]  
 
-# dry  
+# dry
 𓇶 | dry, dried | dray drei [[3]] 𓇶 > ray 𓇳 ra  
 [[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
 🌞 gün ⇔ 干 gān  
 
-# sun ⇔ fire  
+# sun ⇔ fire
 𒌓 PIᴿ PIR₂  
 
-# burn ⇔ bright  
+# burn ⇔ bright
 𒌓 PIᴿ PIR₂  
 
-# sun ≈ stone ?  
+# sun ≈ stone ?
 𒎎 [[𒌓]][[𒉌]] سینگ sing 𐫀𐫘𐫗𐫃 "stone"  
 𒎎 [[𒌓]][[𒉌]] ☼ solana ≈ शिला śilā "stone" ⇔ silicone silex “flint, silica” 𒊩 SAL  
 𒎎 [[𒌓]][[𒉌]] bir.nit "burned" •bini™ 𐤀𐤁𐤍 ʾbn > אֶבֶן éven® 𓇋 𓈖 𓂋 𓊌 vνnir "stone"  
 𒎎 [[𒌓]][[𒉌]] 𓇶 rocaᵒⁿ rock "stone" ⇔ trocken 𓇶 | dry  
 𒎎 [[𒌓]][[𒉌]] ☼ gün ≈ khẽnẽ "stone" جندل cendel ⇔ candle  
 
-# old sun : paleo šamaš  
+# old sun : paleo šamaš
 𒌓 ≈ 𒁓 in 𒌓𒋗𒈬 𒁓𒋗𒈬 par-šu-muⁿ pur-šu-mu [[old]] [[person]] पुराण purāṇa  
 
 suk  

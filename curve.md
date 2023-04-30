@@ -6,6 +6,8 @@
 
 [[𓏘]] Kerbe ⇔ curve  
 
+𓈎 𓋴 𓌟 •qurbs Gerippe 𒍜𒋾 ucuˢti costa 
+
 [[𒄥]] gur "curve"
 [[𒃵]] gur2  "curve"
 [[𒋽]] gur8 "curve" ≈ [[circle]]

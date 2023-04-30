@@ -6,6 +6,10 @@ see [[metal]]s
 𓆗/𓆚 CobRa 𓇴𓏤 𓆘  
 𓃶 ♑ [[capre]][cor](kur)n copper vs tin 𓋹 𓃶 Θankh  
 
+𒆉𒁇  zabar₃ •copper bronze
+𒌓𒊕𒁇 zabar "(to be) bright, pure; arrowhead; weapon; metal mirror; (to be) shiny; measuring vessel made of bronze; a metal bowl; bronze" #ebbu ;  hutpu ;  kakku ;  mušālu ;  namru ;  qû ;  sappu ;  siparru
+
+
 𒀜[[𒄬]] #erûˢ Erz ad-hal "copper" Akk. erû ⇔ [[𒍏]] URUDˢ  𒔁  Erz  
 𒀜[[𒄬]] ad-hal "secret, copper" (??)  fatal? a'tin ??
 𒀜[[𒄬]] ad-hal четԓёчеԓ četḷjočeḷ ???

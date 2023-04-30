@@ -1,4 +1,4 @@
-# 𓐍 𓂤 𓏏 𓏛 𓏥 guard  
+# 𓐍 𓂤 𓏏 𓏛 𓏥 guard
 𓀸 𓐍 𓏏 𓏛 𓏥 | overseer, administrator | guard  
 [[𓂤]]  
 𓉗 hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
@@ -114,3 +114,5 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 𒆠𒊭𒁺 	neck  
 
 𒉿𒈾 pi-na phinas fence : 𒄀𒀠𒉿𒈾  gi al-PI-na al PIna "reed fence"  
+
+𒃥  ʰusi  "storeroom" #qarītu  <<

@@ -1,4 +1,4 @@
-# sweet  
+# sweet
 
 𓇜 𓏤 𓏛 | sweet, pleasant | ⇔ 𓇛  
 𓇜 𓏤 𓌽 𓏥 | dates |  
@@ -14,6 +14,7 @@
 
 𓂨 𓏏 | sweet savour, fragrance | scent / light ← led  
 
+𒍠 ZAG 色 sáikᵗ ≈ [[sweet]] 甘 #dašpuᶥᵗ 
 
 𓇛 | sweet (of flavour, odour) |  dolçament ⇔ smooth?  
 𓇛 | sweet (of flavour, odour) |  bomboană bombon ?  

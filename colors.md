@@ -297,3 +297,22 @@ grass ≈ green
 
 
 nur ⇔ narange orange ?  
+
+
+
+
+𒍠 ZAG 色 sáik ZA₃ 色 sè szín ; color, colour, paint
+
+𒍠 ZAG Zeugnis "sign" "token" 
+
+𒍠 ZA₃ 𒍦 zib #şibbu צֶבַע zéva (color) Ziffer tēafor (paint) *taubrą (“magic”)
+
+𒍠 #šimtu סִימָן simán semn semantic [[sign]] (mark) 𓊗 •śimpti 𓊃 𓊪 𓊗 šimᵖti 𒋆𒋾 sami "color"
+
+
+𒍠 ZA₃ 𒍦 zib #şibbu צֶבַע zéva (color) √dye < √dip > ṣip
+Akkadian 𒍝𒁍𒌑 (/ṣabû/, “to soak, to bathe”) <> soup soap
+Arabic صَبَغَ ṣabaḡa, “to dye”
+Aramaic צְבַע ṣəbaʿ, “to dip, to dye”
+Ge'ez ጸብኀ ṣäbḫä, “to dip” 
+

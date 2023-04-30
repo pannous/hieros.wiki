@@ -1,8 +1,8 @@
-𒄿𒌑 𒃷 i-ú-kan yoke *yugóm explicit  
+𒄿𒌑𒃷 ᶜi-ú-kan yoke *yugóm explicit  
 
 𓎆 ≈ Ո (Hathor yoke)  
 
-𒄿𒌑𒃷 • (y-ú-kan) yoke  
+𒄿𒌑𒃷 • (y-ú-kan) ᶻyoke  
 
 𒍝𒀊𒉼 za-ap-pan Zwang ζυγόν zugón "yoke" Zügel ⇔ Gespann  
 

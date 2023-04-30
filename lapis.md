@@ -1,6 +1,13 @@
 Lapis lazuli  
 
-# [[phono-semantic-matching]]  
+𒍝𒆳 zagin 𒎎𒍝𒆳 na4 za-gin3  "shining; lapis lazuli" #uqnû
+
+𒍝𒆳 zagin ≈ 𓐍𓋴𓃀𓂧𓈒𓏥 reverse
+
+𒎎 𒍝𒆳𒀀  na4 za-gin₃duru5 zaginduru  "lapis"  (sic!)  𒀀 ≈ 𓃀𓂧𓈒𓏥 bad bath petra
+𒎎𒍝𒆳𒄑𒀸  na4 za-gin₃ĝeš-dili zaginĝešdili  "string of lapis lazuli beads"  
+
+# [[phono-semantic-matching]]
 
 La piece l'azure  
 Piece of Blue  

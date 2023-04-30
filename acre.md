@@ -1,4 +1,4 @@
-# acre  
+# acre
 
 𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ [[KUR]]  
 
@@ -29,3 +29,6 @@ acre Acker akal 𓎟 cal @ Berber
 
 
 agar  [MEADOW]  𒀀𒃼;𒅊;𒇋;𒆻;𒀀𒁕𒅈  a-gar3 ;  agar4 ;  agar2 ;  agar3 ;  a-da-ar  "meadow" #ugāru acker acre  
+
+
+𒌑𒊩;𒇇𒊩;𒊩𒆸·(𒄞𒄞)?;𒆸·(𒄞𒄞)𒁲𒌓  ʷu₂sal ;  ʷušallu Wieserl "meadow, pasture" #aburriš ;  

@@ -38,3 +38,5 @@ Female syllable ⇔ [[con]]sort [[kin]]
 gymne •gymene sym-[[man]]  
 
 𒌍 𒌋𒌋  [[sin]]niš  gynes women <> yin 阴
+
+𒎎 [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone” 𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne 

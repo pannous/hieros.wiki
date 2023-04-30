@@ -12,3 +12,5 @@
 
 𒌓 [[Sun]] "UTU" Šamaš 𒀭𒌓  
 𒌗  «Sîn»  "ITI" Moon  𒀭𒌍 ⲁⲃⲟⲧ ɑouːt 𒀭𒂗𒍪 জোন zün  
+
+𒌋𒂵  utah  "heaven" #šamû  

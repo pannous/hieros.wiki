@@ -5,6 +5,8 @@
 
 𓊨 ≈ 𒋃 in 𒋃𒁺 šid-du "side"
 
+𒍑 #šiddu  side
+
 𒋃 ŠID side  𒍠 ZAᵈ side ZAG
 𒋃 #rit ≈ [[right]] 𒍠 side 𒋃 ŠID 
 

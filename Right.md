@@ -19,6 +19,8 @@
 
 𒍠 zak[[µ]] 𐎘𐎋𐎎 ṯkm “shoulder” ⇔ rücken / right  
 
+𒍥 ZID [[right]] side  𒍥𒁺  zid-du  "righteous"
+
 
 𓅆 Greift 𓅆 𓏏 𓏮    غَرْب ḡrb “west” ⇔ West 𓋀 𓊿  
 

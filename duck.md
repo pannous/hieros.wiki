@@ -3,6 +3,8 @@
 𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ⋍ duck™ ዳክየ dakyä ⋍ اردک ordak 𓇳𓅭 itik “a duck”  
 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula?  
 
+[[𓄜]] ≈ 𒌉 TUR Tochter in 𒍖𒌉 [[duck]] [[tier]]
+
 𓅭 𓏏 θυγάτηρ daughter  
 
 𓅬𓅭𓅱 pollo fowl pullus "Jungen" young-ones <> 𓄿 𓊪 𓂧 𓅬

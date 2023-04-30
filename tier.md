@@ -1,6 +1,7 @@
 𓅂 𓄛  
 𓂧𓂋𓄛  
 [[𓃒]] Taur  
+[[𓄜]] ≈ 𒌉 TUR Tochter in 𒍖𒌉 [[duck]]
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
 [[𓄜]] tail  [𓄛](𓄛) 𒌋𒌋𒌆𒇻   man-tul-lu vs  
 [[𓅂]] tyw® طير ṭīr 𒋻𒊒 tar-ru < πTier ptero [[𓆃]] [🐦 bird](bird) madár  
@@ -72,7 +73,7 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 𓂝 𓆑 𓄿 𓂡 | devour, tear off | devour ⋍ tear  
 
 Große (Rabi) Raubtiere distinguishable through ablaut:  
-# Raub => leap Laub lauf  
+# Raub => leap Laub lauf
 Fox lape  
 Wolf lupus  
 Lion Labi Raub__  
@@ -82,7 +83,7 @@ Rabe
 Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian  
 
 
-# BAD  
+# BAD
 𓈋 𓏴 𓅪 txar ⋍ star(ling) 𓅂 @ Bas  
 
 𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++  

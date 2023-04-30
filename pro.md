@@ -4,6 +4,10 @@
 
 𒋗𒌓 su-par "over the top" [[super]]  
 
+𒌓 ≈pro… in 𒌓𒌌  u4-ul  "consent" approve #annu  con.sun™ 
+
+
+
 [[𒌑]] ᵛúʳ ᶠú úᵛʳ ʷú  < [[pro]]verbs  𒉺  
 
 𒅁 ≈ 𒁹𒀸𒁹𒁹 ≈ 𒁹𒐺𒁹𒁹 ≈ 𒇻 hyper iPro  
@@ -109,3 +113,6 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 𒇙 bara6 bright brown? 𒇃 me.en 𒈨𒂗 "a color term"  
 
 𒀊𒌁  paršu < βρότος brótos ab-tir #abtir "gore" Brut > Blut blood
+
+𓃀 𓏮 𓄿 𓏲 𓏮 𓀢 Pro… Boss 𒍀  ᵇušum #bašmu "first and foremost; noble;" #ašaredu erst aristo 
+

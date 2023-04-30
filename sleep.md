@@ -1,4 +1,4 @@
-# sleep  
+# sleep
 
 𓁀 ⲉⲛⲕⲟⲧ “sleep” ⇔ [[night]] 𓈖 𓌰 nächtigen  
 
@@ -18,3 +18,9 @@ noma    ኖመ  𓈖 𓌰 𓅓 𓂝 𓁀   ⲉⲛⲕⲟⲧ   √night  𓐪 𓂧
 𓋴 𓃀 𓇼 ⇔ night dawn 𓂧 𓍯 𓅱 𓇼 :  
 𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star | => צַפְרָא ṣap̄rā (morning) > صَبَاح ṣabāḥ صبح sobh ਸਵੇਰ saver  सुबह subah  => sober  
 𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star | => [[dawn]] [[dorn]] [[3]]  
+
+
+
+𒇻 sheep <> sleep 𒅇
+𒇆𒄞  us5  "sheep" #lahru 𒇻 
+𒅇𒁲;𒅇𒊑;𒅇𒊓𒂵  u₃sa₂ᶠ ;  u₃di5 ;  u₃sa-ga  "sleep" #šittu  

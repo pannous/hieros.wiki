@@ -7,6 +7,7 @@
 [[𒍠]] ⇔ 𓂋 𓏠 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side |  
 𒍠   imittu ܝܡܝܢܐ   yammīnâ የመን  yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )   ⇔ [[Maat]] ™  
 
+𓆄 𓏏 𓅂 ≈ 𒌓𒋙𒍑 ʷutušuš šamšiᵗ "sunset; the West" Europe #ereb ερεβος غَرْب ḡrb [[𓊿]][[𓅂]]
 
 𓆄 𓏏 𓅂 West < पश्चिम paścima batı බටහිර baṭahira barat अपरा aparā ≠ पूर्व pūrv vostok  
 𓆄 𓏏 𓅂 West vesüd [[bu]]#swt  

@@ -12,6 +12,9 @@
 
 𒄫 piš ⇔ 𒄩 fish    (𒈦𒄷𒌋𒉿𒄿𒀀𒀸 parḫūwayas ⋍ fish ) > ዓሣ ʿaśa fish @ wasser  
 
+𒍑𒄩  ᶠuš'ku₆  "a fish" ( 𒍑  ᶠuš ≈ Fuß ) 
+
+
 [[𒋄]] ≈ 𒋃 ≈ 𒂷 bisaĝ "basket" ᵇfiscus ⇔ fish 𒂷𒄩 bisaĝ  
 
 𐁆	PU2 phish ⋍ Ψ ψ psi 𐁕 Poseidon  

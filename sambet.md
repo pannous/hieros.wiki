@@ -8,6 +8,9 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃 𓊪 𓊗
 
 𓊗 •śimpti 𓊃 𓊪 𓊗 šimᵖti 𒋆 𒋾 "fate"  <> [[sambet]]
 
+𒍠 ZA₃ "sign" 𒍦 zib #şibbu #šimtu "a mark; mark, token; colour, paint" [[sambet]] ?
+
+
 𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star |  צַפְרָא ṣap̄rā > صَبَاح ṣabāḥ (𓂧 𓍯 𓅱 diva / star )  
 
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | [[sane]]… [[SAMBET]] [[PSM]] !  

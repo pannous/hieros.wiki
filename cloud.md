@@ -7,6 +7,10 @@
 𓈎 𓂋 𓊡 ქარი kʰɑri (wind) ქრის kʰris (blow) ქუხს kʰuxs (thunder) ქუხილი kʰuxili (thunder)  
 𓈎 𓂋 𓊡 qvrot > coort որոտ  ʋɔɾɔt  
 
+𒍢𒆷  ze₂la zelaᵈ "cloud" 
+
+
+𒌋𒁍 	uʳpu | cloud | #erpetu ⇔ peret 𓉐 𓂋 𓏏 𓇳 
 𒌋𒁍 	u-pu | cloud | ամպ ampᵘ  
 𒌋𒁍 	u-bu | cloud | ܥܝܒܐ ʿaybā +++  
 𒌋𒁍 	u-bu | cloud | abun 云 ᵇyùn / panganud  
@@ -25,3 +29,5 @@
 
 𒌋𒁍 	u-pu ⇔ part 𓉐 𓂋 𓏏  
 𒌋𒁍 	cloud, half iku as surface or capacity measure  
+
+
