@@ -3,6 +3,14 @@
 𓄟 Moses Messiah @ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN reverse reanalysis  
 𓄟 mašḫu "deity" (plural •masani) @ Kassite ≈ Guian ethnonym  
 
+𓊹 ≈ 𒈦 ≈ 𒈧 ≈ 𓄤 :
+
+ 𒈦𒋗𒁍𒁍 maš-šu-gid₂ Mose-Gott "diviner" 
+𒈧𒋗𒄄𒄄 maš₂šu-gi² Mose-Gott "diviner" goat-guide <> magi ?
+
+
+𓊹 banner in 𒁍 béʳ in #bārû 𒈧𒋗𒁍𒁍 
+
 [[Mother]] Goddess ?
 
 𓆎 𓅓 𓏏 𓊖 •Khamutur •Kurmuzur 𒆳𒈬𒀫 Kur.muṣur Khmet ⲕⲏⲙⲉ kēme™ "Egypt"

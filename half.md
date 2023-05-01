@@ -13,4 +13,6 @@
 𒄭 hi 𜎼 𜏇 hu half 𔓷 haˡ half halb > -habe -have ⵀ hb ھب ⵁ h @ Tifinagh  
 
 𒌍 ba3 part  "half; thirty" Akk. bāmtu; šalāšā  
-𒈦 mišlu "half"  
+
+𒈦 MAŠ < MAD [[mid]] in 𒈦 medi mišlu "half"
+𒈦 MAŠ [[mesh]] < MAD in 𐎎𐎄𐎍 madl 𒈦𒈝 mašlum	basket

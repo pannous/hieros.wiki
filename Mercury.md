@@ -1,6 +1,8 @@
-☿ her.máš 𒈧 Hermes
+☿ her.máš 𒈧 Hermes 
 
-𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 … [[𓌝]] ma.rukub ⇔ Mercury  
+𒉺𒁽𒂊𒄀 maškimegiʳ	messenger 
+
+𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 [[𓌝]] ma.rukub 𒈥𒁍𒁕	mar-gid₂da, 𒄑𒈥 mar.ĝeš  ⇔ Mercury  
 
 𓃭 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 󳈑 ≈ 𒇽𒊩𒁉𒋙𒌦 "messenger" ( 𒁉 ⋍ 𒑙 𓃀𓃀 Boten )
 
@@ -61,3 +63,5 @@ Venus is normally called either “the phoenix bird” or “the heron bird” a
 𒇽𒀀𒆥 MU-KIN  მაცნე macne manzo masinja messenger
 𒇽𒀀𒆥 MU.LÚ.A-KIN מַלְאָךְ mal'akhᵒⁿ < mercury
 𒇽𒀀𒆥 LÚ AⁿKIN > angel
+
+𒉺𒁽  maškim 

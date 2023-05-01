@@ -3,6 +3,8 @@
 𒌋𒌋 MAN 𓀀 & women 𓁐 = 𒌍 𒌋𒌋 sin-niš gynes female  
 [[𒌋𒌋]] [[king]] & 𒌍 𒌋𒌋 queen ≈ [[gyne]]  
 
+𒈫 𒐖 𒌋𒌋 "man" companion companion, partner  man 2ⁿᵈ 𒌋𒌋 #tappû 𒋰 
+
 𓀀 man ⋍ andro 2nd partner of [[𓊹]] 
 𓀀 𓀀 men man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
@@ -337,6 +339,9 @@ Manes : Manicheans [[Menes]] [voynych](http://lcweb2.loc.gov/service/gdc/scd0001
 𒀀𒈨𒇻   a-me-lu •adamer?  
 𒀀𒈨𒇻   man  
 
+𒈠𒆷  ma-la neighbor
+
+man ≈ [[𓐝]] [[𓐛]] mere mǣre (border, part) 𒈥 part(ner) 𒈠𒆷
 
 𓏠 𓈖 𓏏 𓂾 | thigh of man |  man-thigh  ⲁⲗⲟϫ ᵀaloč Taille  
 𓏠 𓈖 𓏏 𓂾 | thigh | मांडी māṇḍī •mnros ⲙⲏⲣⲟⲥ mēros μηρός mērós μηρός mirós  

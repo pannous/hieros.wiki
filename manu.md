@@ -6,6 +6,8 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
 
+𒈨;𒈨𒀀;𒈨;𒈠𒀀;𒈠𒀀𒀀 me;me-a;ma6;ma-a;ma-a-a mea mā where?, whither?
+
 𓄣 𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan 𒈨𒄿𒉡 mì-i-nu mīnu [[manner]] comment "how?"  
 
 𓂜 𓈖 ⲘⲘⲞⲚ manu mḗ mò 𐀃𐀄 ≈ 𒀀𒀀 a/mû/a μή mḗ 没 mò méi 𓂜  ( 𐀃 𐀄 home/hammer)  没 meí ≈ 𒀀𓂜 (💧 mû + 𓂟 [[manu]] )  

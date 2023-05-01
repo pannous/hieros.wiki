@@ -1,4 +1,13 @@
-[𓄟](𓄟) Mnaiss 𓋤 𓄠  
+[𓄟](𓄟) Mnaiss 𓋤 𓄠 [[Menes]]ᵘˢ 
+𓄟 Moses Messiah @ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN reverse reanalysis  
+𓄟 mašḫu "deity" (plural •masani) @ Kassite ≈ Guian ethnonym  
+
+𓊹 ≈ 𒈦 ≈ 𒈧 ≈ 𓄤 :
+
+ 𒈦𒋗𒁍𒁍 maš-šu-gid₂ "diviner" 
+𒈧𒋗𒁍𒁍 maš₂šu-gid₂ Mose-Gott goat-guide 𒈧𒊕 𓃶 𓋹
+
+𒈦𒋢	 mas-su	master, leader, expert
 
 𓇳 𓄟 𓋴 𓋴 Raj Moses = Ramesses
 

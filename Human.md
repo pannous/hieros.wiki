@@ -8,6 +8,7 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 
 𒀀𒉿𒇻𒌅  a-wi-lu-tu  •a'viraty humanity (Lamm < ram)  •viramtion ⇔ virality  
 
+
 consistently hidden 𓅓 im
 𓂋 𓍿 𓀀 <≈ 𓂋 𓅓 𓍿 𓀀 | humans |  ( 𓂋 rim, mouth )
 
@@ -183,7 +184,9 @@ Hopeless endevour. The only thing pretty certain is that these words have seemin
 
 𓂋 𓍿 𓀀 | humans | Lakhmids ⇔ 𓆎 > Semites > Hamites  
 
-
+𒈦𒋰 maš-tab double twin توم tōm  
+𒈦𒈫 maš-min Mensch? 孖生 mā₁sāng₁  
+𒈦𒈫 gemini gemina gemello geminis 𒉌𒋗 nišu
 
 𒉌𒋗  ni-šu nišu 𓈖𓏥 nous “humanity, people” ⇔ Pater Noster ⇔ [[π]]nt  
 𓊪 𓃹 𓈖 𓅂 𓌙 𓀭 𓀭 𓀭 Punter Panta Phoenicians  

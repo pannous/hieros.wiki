@@ -4,3 +4,6 @@
 
 𒂖𒇻 	el-lu •holy  
 𒂖𒇻 	(ritually) pure  
+
+𒁍 púʳ pure in 𒅁𒁍 eb-buʳ (pure, bright, clean)  
+

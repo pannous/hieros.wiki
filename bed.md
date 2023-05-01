@@ -1,6 +1,11 @@
 [[𓉐]] Port > [[𓉧]] Beith [[𓁀]] Bett 𓃀 𓏏 𓈇 [[𓊅]] Baut > Hut [[𓉗]] [[𓉔]] 𓎛 𓏏 𓂝 𓆱 𓏤 = bed  
 
+𐎎𐎉𐎚 mṭt Matte mat
+
 [[𐎎]][[𐎉]][[𐎚]] mbeṭt Bett/[[Mat]]te מיטה מִטָּה  
+
+𒄑𒈠𒀠𒌈;𒄑𒈠𒀀𒀠𒌈  ĝeš ma-al-tum;ĝeš ma-a-al-tum mayaltum “bed” maˡt > mat
+
 
 𓊏 𓊪 𓏏 𓉐 | chapel, summer-house, bedroom | … bed  
 

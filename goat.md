@@ -117,6 +117,10 @@ kid 𓄡 𓄡𓇋𓇋𓂋𓏏𓀔 [chird](child) [[PRO]]creation
 
 Ziege@Zagros ציג  
 
+Ziege Zudj Gud goad
+𒈧 𒍚𒁕 	maš₂uzud	•maš₂zud [[mast]]goat breed-goat 
+
+
 The wild bezoar ibex of the Zagros Mountains is the likely original ancestor of probably all domestic goats today.[6]  
 
 Neolithic farmers began to herd wild goats primarily for easy access to milk and meat, as well as to their dung, which was used as fuel; and their bones, hair, and sinew were used for clothing, building, and tools.[1] The earliest remnants of domesticated goats dating 10,000 years before present are found in Ganj Dareh in Iran. Goat remains have been found at archaeological sites in Jericho, Choga Mami,[8] Djeitun, and Çayönü, dating the domestication of goats in Western Asia at between 8,000 and 9,000 years ago. The first arrival of goat herders in [[China]] is attested at the [[Shimao]] site.  

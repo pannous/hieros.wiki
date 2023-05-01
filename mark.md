@@ -25,6 +25,7 @@ Superroot connected to binding contracts, marriages, markets, meters and [[word]
 𓅓 𓂝 𓎡 𓀜 𓐍 𓅱 𓂤 𓏛||guarded and protected| mark/lock  
 𓅓 𓂝 𓍑 𓄿 𓇋 𓇋 𓏲 𓌙 𓏥 𓀀||Medjay, Police|  
 
+𓅓 𓂝 𓃭 𓏤 𓎡 … 𓏲 𓍘 𓇋 𓆱 [[𓌝]] @ market
 
 𓂄  
 𓂅  

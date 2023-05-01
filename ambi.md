@@ -96,3 +96,7 @@ bein⇔jaMB
 𒀀 ab (water) •hep аб abba = father  
 
 𒌑𒀀𒀀𒋙  u₂ a-bu4-šu2 abušu "plant, bush" #amuššu  ambi
+
+𐎎𐎉𐎚 mṭt Matte mat mbeṭt [[bed]]  [[ambi]]
+
+𒈥 mar ≈ -mere “part” μέρ- (dissect) in "winnow" <> member 𓂾 mell mal 'limb' μέλος melody

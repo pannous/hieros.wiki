@@ -9,6 +9,11 @@
 [[𓊢]]  MAST: '𓊢',  
 [[𓅰]]  MASTENTE: '𓅰',  
 
+# Mast (breed-)
+𒈧𒍚𒁕 	maš₂uzud	•maš₂zud mastgoat breed- goat 
+
+[[𓅰]]  MASTENTE: '𓅰',  
+
 
 𓅓 𓆓 𓏏 | oil | Mast… mischt ⇔ miDad@Arab medad@Pers ++ JNA mshkh, mishkha / owl : oil / +++ƒ? deep!? /  
 
@@ -18,3 +23,6 @@
 
 𓍅 maß,mass,mesh[ur]𓊵  Mast𓍅𓆱 -μός -mos 𐀔 𓍆  
 
+𒈠𒁲𒌈	ma-sa₂tum masatum	mast "lance?"
+
+𒄑𒈠𒁍 mast pole 𒁍 púˡ 

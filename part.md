@@ -12,11 +12,12 @@ IE *part- 'to divide' > separate
 𒈦 MAŠ ≈ 𒈦 mišlu "half" 𒌍 ba3 𒈦 ba7 𒁇 bar part  
 
 [[𓉐]]  
-[[𓐝]] [[𓐛]] mere mǣre (border, part)  
+[[𓐝]] [[𓐛]] mere mǣre (border, part) 𒈥 
 𓄇 𓄂 𔒔 •part pard ⇔ pharaoh 𔒔  
 [[𓄇]] Pard  
 [[𓏶]] մաս mas "part"  
-[[𒈦]] մաս mas "part"  
+[[𒈦]] մաս mas "part" [[ambi]] :
+[[𒈥]] mar ≈ -mere “part” μέρ- (dissect) in "winnow" <> member 𓂾 mell mal 'limb' μέλος melody
 [[𓐣]] 𓂝 𓏛  
 [[𓍏]] open  
 [[𓄋]] U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  

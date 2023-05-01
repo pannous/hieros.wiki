@@ -3,7 +3,9 @@
 
 𓇥 𓂋 𒈪𒈲 miṣir "border" ma.ṣir <> [[march]] [[marsh]] [[Mizraim]]
 
-𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark ++  
+𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark Morast Moor :
+
+𒈣𒃡	ma₂ur₃	ma'ur	«moor» "shallows"	the place where a water course becomes too shallow to allow boats to pass 	
 
 𓎔 𓏏 𓇇 | Delta marshes| #mḥt mud-marsh ⇔ [[North]] / Flood  
 

@@ -15,7 +15,7 @@ ummedada 	𒌝𒈨𒁕 	Amme, mother
 emeda3 		𒎘𒁕 	Amme, mother
 emeda   	𒌼𒈨𒁕 	Amme, mother
 
-
+𒆳 mat < 𒈠𒁕	ma-da	mada 𓊖 medina 𓈉 •matria  	land, country; earth, land "[[mother]]" [[mud]]
 
 𓅐 𓏏 𓁐   mother|Mut.IA ⲙⲁⲥ ⲙⲁⲩ magt  
 𓅐 𓂋 𓏏 𓁐   mother [[nature]] (vulture)  

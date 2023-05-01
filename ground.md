@@ -9,7 +9,7 @@
 
 𒂍𒉣  agrun  "cella; bedroom; a ritual building;" #agarunnu @ ground  #kummu ≈ Kammer ;  šutukku  
 
-# Grenze  
+# Grenze
 
 𓇥 𓂋 𓂝 𓅱 𓏮 | limit |  Grenze граница granica  ⲁⲩⲣⲏϫ⳼ > ⲩⲣⲏϫ⳼ γrnzι  
 
@@ -107,6 +107,6 @@ Ton Thome אֲדָמָה adamá אֶרֶץ érets [[earth]] <  gweryd [[ground]]
 
 𒃮 GABA < kilp < •Karba thorax 𓇥𓂋 Grenze krūškurvis կրծքավանդակ krckʿavandak կուրծք kurckʿ Gurgel  
 
-# throw @ ground  
+# throw @ ground
 𓀒 ⇔ [[𓀢]] ≈ [[𒉩]] in  
 𓋴 𓐍 𓀒 | throw | •sqrt ≈ 𒈈 = 𒉩𒆠 ˢgurud @ [[ground]]  

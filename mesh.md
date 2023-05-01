@@ -1,7 +1,18 @@
-# mesh  
+# mesh
 
 𓄟 𓋴 𓋴 𓋳 | tunic | messes-tuch/tunich  
 𓄟 𓋴 𓋴 𓍱 | tunic | Maschen ++ ⇔ gamaschen,garments +++++++ DEEN / mesh Maschenetz Nerz see Sumer!! ++ / messe-schnitt  
+
+𜏔 ⇔ 𒈦𒋗 mašu  mesh-basket
+
+𒈦 MAŠ mesh in  𒈦𒉌𒌝;𒈦𒈝	maš-li₂um; maš-lum mesh-basket 
+
+𒈦 MAŠ < MAD in 𐎎𐎄𐎍 madlᵘᵐ mašlum mesh-basket <> Mädel Magt ?
+
+𒈠𒁲𒀊 masab #masabbu mesh-basket	𒄀𒈠𒁲𒀊;𒈠𒁲𒀊;𒈠𒁲;𒄀𒈠𒉺𒅁	gi ma-sa₂ab;ma-sa₂ab;ma-sa₂;gi ma-sab	#masabbu  
+
+𒈠𒊬	ma-sar fish-storage mesh=basket 
+
 
 𓋳 garment ⇔ gwarm > thermo [[𓄛]]  
 𓋳 qumāšun قُمَاشٌ gMON+āš 𓏠+𓋴 Gamaschen  قماشة ʾumāša [[mesh]]  
@@ -18,3 +29,5 @@
 𓈖 𓍿 𓈖 𓍿 𓏏 𓌗 | bladder | ⇔ mesh Netz  
 
 𓄟 𓋴 𓋴 𓈔 𓈖 𓂚 𓀜 | mail-shirt | Messing / mesh-stieren / mesh-tücher  
+
+𒂁𒈦𒄩𒈝 dug maš-ha-lum mašhalum mesh sieve <> basket

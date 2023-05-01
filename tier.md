@@ -1,4 +1,4 @@
-𓅂 𓄛  
+𓅂 𓄛 𓄜 
 𓂧𓂋𓄛  
 [[𓃒]] Taur  
 [[𓄜]] ≈ 𒌉 TUR Tochter in 𒍖𒌉 [[duck]]
@@ -100,3 +100,7 @@ animals of the steppe (Sahara)
 𒍢 ZEⁿ [[zoo]]ⁿ live ⇔ TI ♀ ⋍ 𒋾 Thianᵏ 𓋹 Tin Zinn  
 
 𒀷 ASAL2 •Assel 🐛  
+
+
+𒈧𒀲 maš₂anše 𓏠 𓈖 𓃒 "animals"
+𒈦𒀲	maš-anše  𓏠 𓈖 𓃒 مواشي mawaši "cattle" 

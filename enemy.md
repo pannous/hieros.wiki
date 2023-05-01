@@ -3,7 +3,9 @@
 թշնամի  tʰəʃnɑmi > tusnemy դուշման dušman [[2nd]] fiend⇔friend  
 opponent ⇔ partner ⇔ nemesis (retribution)  
 
-𒉽𒎌
+𒇽𒉽	lu₂kur₂	stranger
+
+𒉽𒎌 kur₂mes <> krumm, [[queer]] 𓀡 ξένο /•creno/
 𒂵𒊑 ga-ri גֵּר ger stranger, foreigner 𓇥 𓂋 𓇥 𓂋 𓅱 𓀢 𓏥 𓀀  
 𒂵𒊑 ga-ri guerry ≠ garrison "enemies" 
 𒂵𒊑𒅀 ga-re-ia gareia™ "enemy" 
