@@ -13,6 +13,9 @@
 𒌓 UTU® 𓇋 𓏏 𓆵 𓇳 iteration 𓆳 𓆴 𓆵 𓆶 [[season]]  
 
 # SOL > HEL
+𒉌	sul in sulim 𒋢𒅆; 𒋢𒉌𒅎	su-lim; su-li₂im #šalummatu;	“radiance”		 #rašubbatu 𓇳 𓋴 𓃀 𓄿 𓇼 𓇳
+
+
 𒁲 solᶥᵐ silim [[salam]] ☮ 𒊩  
 𒄭𒀭 HA •Hel  
 𒄭 güne 🌞 ≈ 𒋙𒀭 |ŠU₂.AN| kunga2 < 𒌓 kum4 •charm "(be) hot"  

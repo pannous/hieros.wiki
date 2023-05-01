@@ -58,3 +58,11 @@ It is astonishing that Egyptians didn't write carpet with 𓃀 even though the r
 𒉅 bur₅ /bir/ bird <> locust in
 𓅭 𓈖 𓈟 𓄿 | locust | саранча́ sarančá скака́лец skakálec karkalec Kakalaken! kulkusirkka  
 𓊃 𓈖 𓈟 𓅓 | locust | 𓆧
+
+
+𒄞 GUD ≈ DUG 
+𒋭 good  DUG₃TA 𒄭𒋫  "sweet, honey, syrup" #LAL lolly
+𒋭 𒋫𒄭 TA•ḪI   ≈ [[top]] ţābu (good) 𒋫𒁍	ṭabu "top" good, sweet  𒋫𒄭 ṭābum “pleasant”  
+𒋭 TA•ḪIᵐ ⵜⴰⵎⵎⵏⵜ tammnt "honey" 𒄭 ḪIⁿ  𓆤 𓏏 𓏌 𓏥 
+𒋭 ţābu ≈ dišpu 𒁹𒁍 diš-puʳ debora ܕܒܫܐ deḇšā דְּבַשׁ dvash  bee-honey, syrup
+

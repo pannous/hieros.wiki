@@ -13,6 +13,8 @@ Soft gamma
 𒂷𒂷 ĝar < ĝa2-ĝa2  
 𓅨 𓅩  
 𓅪 𓅫  
+𓎼 Giebel Gabel 𒀉𒃻	a₂ĝar
+[[𓐍]] gyro  
 
 
 

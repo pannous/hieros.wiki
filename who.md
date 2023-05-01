@@ -4,6 +4,9 @@
 𓊪𓍢 wan  
 𓊪𓅱 who, [[the]] [[one]]  
 𓊪𓅱 who > [[ha]]  
+
+𒀀𒁀 a'ba ≈ a'pu 𓇋 𓊪 𓅱 a'who ?
+
 𓇋 𓊪 𓅱 ⋍= 𓇋 𓊪 𓆑 who  
 𓇋 𓊪 𓅱 ⋍= 𓇋 𓊪 𓈖 wen,wem,welche(r/s) these one  
 𓊪 𓏏 𓂋 	who / what ⇔ welcher whether whother 	’what are’, welcher, wos, was  

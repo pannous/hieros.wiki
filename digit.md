@@ -1,8 +1,7 @@
 [[𓂭]] point(er)  
 𓂭 stain ⇔ dian[ger]  
 
-𓂷 𓈒 𓏥  
- δεῖγμα (deîgma) zeigen  
+𓂷 𓈒 𓏥   δεῖγμα (deîgma) zeig 
 
 𓆓 𓃀 𓂝 𓂭 thumb  
 
