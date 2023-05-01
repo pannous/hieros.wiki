@@ -6,7 +6,7 @@ Q2  [[𓊩]]   stool   Stuhl   portable seat       stl stul
 𓏏 𓏤 | altar | al𓏤TAR𓏏 ! table? pitar Bitter  
 𓊵 𓏏 𓊪 | altar | та́р : алта́р altár •al Tarp? tabru ⇔ table  
 
-
+[[𒁾]] TUB  **tablet** 
 
 𒍎 banšur  bench!  
 𒍂 banšurₓ bench bʰeg.igi "table"  

@@ -6,7 +6,8 @@ opponent ⇔ partner ⇔ nemesis (retribution)
 𒇽𒉽	lu₂kur₂	stranger
 
 𒉽𒎌 kur₂mes <> krumm, [[queer]] 𓀡 ξένο /•creno/
-𒂵𒊑 ga-ri גֵּר ger stranger, foreigner 𓇥 𓂋 𓇥 𓂋 𓅱 𓀢 𓏥 𓀀  
+𒂵𒊑 ga-ri גֵּר ger stranger, foreigner 
+𒇽𒉽𒉽𒊏	lu₂kur₂kur₂ra kurkura 𓇥 𓂋 𓇥 𓂋 𓅱 𓀢 𓏥 𓀀 stranger 
 𒂵𒊑 ga-ri guerry ≠ garrison "enemies" 
 𒂵𒊑𒅀 ga-re-ia gareia™ "enemy" 
 𒂵𒊑𒅀 gatrivia :

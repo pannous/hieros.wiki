@@ -1,4 +1,4 @@
-# weave  
+# weave
 
 weave webend < υφαντής yfantís < 𓎛 𓃀 𓋴 𓋳 ὕφασμα **húphasma** [[ὕ]]φασ[[μα]]  
 
@@ -31,7 +31,7 @@ weave < weben < •vephain ὑφαίνω > huphaínō < 𓎛 𓃀 𓋳 > बु�
 austi < *h₂éwes- < 𓎛 𓃀 𓋴 𓋳 ὕφασμα > húphasma   ⇔ 𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 [ewes](sheep)!  
 
 
-# Conflicting double connection:  
+# Conflicting double connection:
 𒆳𒍝𒅖;𒆳𒍝𒋡	kurza-; kur-za-iš; kur-za-qa "weave"	kürzen;) > kutoa kuduma kude ihquiti < тъкати tŭkati "weave" > [[cut]]  
 𒆳𒍝𒋡 kurzaq ⇔ ngërthej!  
 𒆳𒍝𒋡 kurzaq ⇔ •khörüsmək > hörümək  

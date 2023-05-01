@@ -1,3 +1,4 @@
+DE 𒁲 DI
 DE2 𒌤  
 DE3 𒉈 NE  
 DE6 𒁺 RE₆  

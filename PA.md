@@ -30,8 +30,6 @@ As [[Gender]] ligature…
 
 [[𒉼]] PAN  𒉺𒉡 pa.nu "bowing"  𒌀𒉺𒉡 	til-pa-nu “bow”  ( 𒌀 = 𓌕 ) ≈ 𒍗 𒉺𒉡  
 
-
-
 𐎔 binary  
 𐎔 bā 八 丷 bar	٨ восьмой [[8]]  
 
@@ -42,6 +40,11 @@ As [[Gender]] ligature…
 比		bǐ  
 白 bái  
 阝𠂤 阜 邑 bu bhu fu pu …  
+
+# pair > peur
+𒉺 pa.luĝ in plunge 
+𒉺 Fa.luĝ₂ in Flucht 
+𒉺 Fa.lu9	flare
 
 # peculiar partners
 Early on there was a correspondence between PA and QA  

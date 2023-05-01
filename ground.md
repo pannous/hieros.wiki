@@ -4,6 +4,10 @@
 
 𓌨 𓂋 𒆠𒁴 KIʳtim "netherworld"  
 
+𒃷 (MAŠ.GAN2 /maškanu/)
+𐎂𐎗𐎐 grn גֹּרֶן góren (threshing) floor <> grain
+𐎂𐎗𐎐 grn ጕርን gʷərn ጎርን gorn ጉርን gurn ^^
+
 𒆕𒋡𒊒 kak-qa-ruᵒⁿ ground  
 𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE  
 

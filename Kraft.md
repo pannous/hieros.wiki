@@ -98,3 +98,5 @@ nike
 
 𓇋 𓂋 𓏏   | duty | υποχρέωση ypochréosi <> hypocrate <> Kraft
 𓇋 𓂋 𓏏   | duty | պարտք partkʿ > Pflicht ward <> guard 𓀸 𓐍 𓏏 𓏛 𓏥 
+
+ἀρχός arkhós “leader”

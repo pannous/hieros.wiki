@@ -15,6 +15,9 @@
 [[𒉠]] 𒌓𒁴 MURUB₄ tam-tim "middle of the sea"  
 [[𒈨]]  
 
+𓅓 𓂝 𓃭 𓏤 𓎡 … 𓏲 𓍘 𓇋 𓆱 𓌝  𒈥𒁍𒁕 mar-gid₂-da margida cart, wagon 
+
+
 𓈗 amaru [FLOOD] 𒀀𒈠𒊒;𒀀𒈠𒂗;𒂊𒈠𒊒 a-ma-ru; a-ma-ru12; e-ma-ru "flood; emergency"
 
 𓈗 MAR wanderword  

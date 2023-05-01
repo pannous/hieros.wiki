@@ -7,3 +7,5 @@
 
 
 𒀉𒌀𒄿𒄷𒄭 	ᵐit-til i-mut  an owl  
+
+𒆷𒆷𒊑𒄷	la-la-ri mušen "owl" #qadû 

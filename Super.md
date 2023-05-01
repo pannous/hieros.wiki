@@ -1,6 +1,6 @@
-# SUPER sûr[[pro]]  
+# SUPER sûr[[pro]]
 
-# 𓁷 [[Top]]® > Cop [[Super]] guber govern Duper Hyper über over up ob  
+# 𓁷 [[Top]]® > Cop [[Super]] guber govern Duper Hyper über over up ob
 
 𒆥 𒂊𒁍 qe-e-pu cop gubernat "governor"  
 
@@ -117,9 +117,11 @@ Jumper Jumbo < •TCMPAR
 
 𒂊𒇷 eᵛli oᵛri over #eli @ Semite վրա vra فوق 𐌿𐍆𐌰𐍂 ὑπέρ hyper  အပေါ် pau …위에 wi-e …우에 u-e  
 
-# ŠI.PIR super good  
+# ŠI.PIR super good
 𒊩𒅆𒎕 #damqati damn good  
 𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)  
 
 𒄑𒄽     is-hup super… overwhelm  
 𒄑𒄷𒌒𒈠 is-ḫu-up-ma supermacy overwhelm  
+
+𒇽𒁺𒁀	lu₂gub-ba	ecstatic super duper (𒁺 du)

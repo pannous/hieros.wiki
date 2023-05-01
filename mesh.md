@@ -13,6 +13,7 @@
 
 𒈠𒊬	ma-sar fish-storage mesh=basket 
 
+𓋳 𒄀𒈠𒀭𒉆;𒄀𒈠𒉆	gi ma-an-sim;gi ma-sim "sieve" !	mansim	Maschen mesh
 
 𓋳 garment ⇔ gwarm > thermo [[𓄛]]  
 𓋳 qumāšun قُمَاشٌ gMON+āš 𓏠+𓋴 Gamaschen  قماشة ʾumāša [[mesh]]  
