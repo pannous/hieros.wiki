@@ -5,6 +5,9 @@
 𓋴 𓇋 𓎛 𓃶  šľachtic "noble" 
 𓋴 𓇋 𓎛 𓃶  sir syrer super ?
 𓋴 𓇋 𓎛 𓃶  ευγενής ˢevgenís 𓋹 𓈖 𓐍
+𓋴 𓇋 𓎛 𓃶  esahi exalted
+
+𒀭𒋫𒅅	an-ta-ĝal₂ antaĝal	נאצל ᵃnéétsal notable noble (𒀭𒋫 ἀνώτερος anṓteros)
 
 
 

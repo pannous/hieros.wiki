@@ -1,4 +1,4 @@
-2 double 𓈋 < dabr ⋍ደብር ⋍ ⲧⲱⲩ tvr > tell 𓏏𓏏 󴄬  
+𓈋 2 double  < dabr ⋍ደብር ⋍ ⲧⲱⲩ tvr > tell 𓏏𓏏 󴄬  
 
 
 2 dvał [𓈋](𓈋) dual duo dos 2 多 🌙 dale ᎣᏓᎸᎢ odalvi dził Tal دره dareh valley  

@@ -4,6 +4,9 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 
 [[𓏅]]𓈖𓏏 front [[Kante]] > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí, ⲁⲑ 𓂜 𒀭𒋫 AN.TA (upper)  
 
+𒀭 AN ante in 𒀭𒉌 an.niᵏ ante'I [[ego]] me man moon 𒀭
+𒀭 AN ante in 𒀭𒌫 ant.UR₂ einder "horizon"
+
 𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those" [[article]]
 
 𒀀𒁲 aⁿdi 𒁕 idi 𒀉 IT idû yad 𓂞 > 𐩺𐩵 yd 𐎊𐎄 yd in-di ante at ad to "before" ≈ Hante "hand"

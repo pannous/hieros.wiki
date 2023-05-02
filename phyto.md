@@ -79,3 +79,5 @@ palūs palūdis  swamp, marsh, morass, bog, fen, pool
 pelce “puddle” Lithuanian  
 
 पल्वल palvala, “pool, pond”  𓊪  
+
+𒀳 APIN aPˡin plowⁿ in 𒀳𒇲 planter

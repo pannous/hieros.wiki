@@ -3,13 +3,18 @@
 𓃀 𓂧 𓏏 𓇣 | emmer | бурдук burduk (grain, crop) ⇔ flour bread ⇔ barley? pšeńca?  
 
 # dough
-
 [𓏏](𓏏)  
 [[𓏐]]  
 [[𓏑]]  
 [[𓏒]]  
-
 𓏏 𓏐 𓏳 𓏥 dough, Teig  
+
+# wildcard "bread"
+𒀸 aš 𓏏 عيش ʿēš "bread" < հաց hacʿ ⴰⵖⵔⵓⵎ aɣrum
+𒀸 TA 𓏏 Teig  тамак tamak dough flour bread
+𒀸 INA ≈ нан نان nan "bread" π.INA pan
+𒀸 •ek ⲟⲉⲓⲕ oeik #akalu հաց hacʿ икмәк ikmäk ⴰⵖⵔⵓⵎ aɣrum לחמא lakhmā lakhmo خِبِز ḵebez قرص gərṣ  
+
 
 𓏐 𓏳 𓏥 | bread, loaf |  
 𓏑 𓉐 𓊃 𓈖 𓏒 | Brezeln |  

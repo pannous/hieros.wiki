@@ -134,3 +134,6 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 տարեց tarecʿ vs 𒌉 TUR तरुण taruṇ / tinir tiny, young 
 
 𒀀𒁀𒀠  a-ba-al abal  abaᵃˡ αὖος "dry" ob¬
+
+𒀭𒋫	an-ta ante ἀνώτερος anṓteros = 1/under
+𒀭𒋫𒅅	an-ta-ĝal₂ נאצל ᵃnéétsal noble +++ 

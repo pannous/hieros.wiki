@@ -6,6 +6,10 @@ see
 [𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ sank™  
 [[𒉭]] RÍN ring/egg shape  
 
+𒀭𒍝𒀊𒌈 an-za-ab-tum #anşabtu 
+𒀭𒍝𒀊𒌈 an-za-ab-tum an'zāb'tum טַבַּעַת tabá'atᵘᵐ
+𒅔𒍝𒀊𒌈 in'za-ab-tum in'zāb'tum טַבַּעַת tabá'atᵘᵐ
+
 𒆸 rim Riemen in 𒄀𒆸𒈬 gi-rim-mu  
 𒆸 rin Ring   in  𒄑𒆸𒉡 giš-rin-nu  
 

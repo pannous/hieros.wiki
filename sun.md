@@ -249,3 +249,11 @@ sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹!
 
 suk  
 
+𒀭 < Zeus in 𒀭𒋫 ზედა zeda 
+𒀭 Šamaš < Zem in 𒀭𒋫 ზემოთა zemota "upper"
+
+# sun <> signs
+𒀭𒉣 an-zil #anzillu Anzeichen نشان niśān	 abomination
+इशारा iśārā اشاره ešâre إِشَارَة ʔišāra "sign" 
+
+

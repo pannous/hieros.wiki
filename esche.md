@@ -1,5 +1,8 @@
 [𓆱](𓆱)[𓆭](𓆭) עץ Esche 𒄑 🗸  
 
+𓇋 𓈙 𓆭 ≈ Esche [[𒀷]] asal 𓋴 𓆭 
+
+
 Quechuan  
 
 51 tree sacha s’Esche ⇔ Saxen!? forest sachakuna  

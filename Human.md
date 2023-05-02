@@ -2,6 +2,7 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 
 [[VIR]] wir [[man]]  
 
+𒉌 𒋗  ni-šu nišu 𓈖 𓆓 𓐩 𓋴 𓅪 𓀀 commoner "Nietsche" √nieder
 𒉌 𒋗  ni-šu nišu 𓈖𓏥 nous “humanity, people” ⇔ Pater Noster ⇔ [[π]]nt nation  H₂nerᵒˢ honoris @ PIE
 𒉌 𒅆  pa-ši pan-ši PAN “humanity, people” (binary [[π]]ni)  
 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | [[𓎟]] PAN!!  

@@ -1,5 +1,7 @@
 [𓏐](𓏐) ⋍ [[𓏏]]  
 
+𒀸 TA 𓏏 Teig dough flour bread
+
 𓂧 𓈎 𓌽 | flour | dough  دَقِيق daqīq ዱቄት duḳet бурдук burduk textli 
 𓂧 𓈎 𓌽 | flour, powder | 
 𓂧 𓈎 𓂷 𓈓 | flour, powder |  

@@ -199,3 +199,12 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 
 𒊾 ŠEG₉=kiši "ant"
+
+
+𒀭 𒈪  an-ĝi6  anĝi ≈ night negir ग्रहण grahaṇa "eclipse"
+
+𒊮.𒂗.𒆕  SHA₃.EN => ANŠE reverse
+
+
+𒊏𒌅  ra-ṭu √rota toru труба́ trubá > tube 
+𒊏𒌅  pipe
