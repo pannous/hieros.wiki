@@ -4,6 +4,8 @@
 
 𓊊 bauᵒⁿ пен pen “wall” [[bend]]  
 
+𒁀𒀭𒄄	ba-an-gi4	 bangi	√bend taper, bevel, slant, incline   biseau 
+
 𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm (verb and noun)  
 𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake (verb and noun)  
 

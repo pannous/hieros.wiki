@@ -9,6 +9,8 @@ While permutations themselves can simply be genetic mutations of words, somethin
 
 See rotated / [[permuted]] words  
 
+[[article]] as [[ortho]][[cul]] orthographic little orientation a'rotation markers see [[ma]]
+
 door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃  
 𓂋 𓅱 𓏏 𓊀 | door | • 𓊀 𓏏 𓅱 𓂋 [[door]]  
 𓂋 𓅱 𓏏 [[𓊀]] door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃 haurds ⲣⲟ™ [[𓉐]] [[ⲣ]]ⲟ •ports  
@@ -208,3 +210,4 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 𒊏𒌅  ra-ṭu √rota toru труба́ trubá > tube 
 𒊏𒌅  pipe
+

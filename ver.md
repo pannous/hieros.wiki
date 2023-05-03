@@ -1,4 +1,9 @@
 [𓅩](𓅩)  
+
+𒁇	bar <> [[ver]] (compound verb verbal element) 
+
+𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]] ᵛúʳ verb
+
 ver- German [[causative]] prefix ⇔ [[faire]] [[er]]- ⇔ [[zer]]-  
 
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ [[faire]] > [[re]]-… [[ⲉⲣ]]- er-… ver… ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  

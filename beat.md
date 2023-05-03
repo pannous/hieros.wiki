@@ -15,3 +15,6 @@ bat 把 ba
 
 
 𒅁𒁀𒌓 ibatu abbau, beat "destroy"
+
+
+𒅆𒅆𒅆𒅆	bad5-bad5	defeat in battle	badbad	#dabdû di²beat > defeat	#dabdû 

@@ -220,6 +220,26 @@ https://en.wiktionary.org/wiki/%CE%B1%E1%BC%B0%CE%B3%CF%85%CF%80%CE%B9%CF%8C%CF%
 
 "irregular pattern PIE *k > Proto-Germanic *k"
 
+# Corruption
+Often the reconstruction of words is too conservative:
+when the corroded reconstruction of a word results in a sequence of vowels, one should consider longer variants:
+
+Despite 𒀀 a/mû/bu4 being within the realms of the [[wildcard-fallacy]], one should consider all forms based on it:
+
+𒀀𒅇𒀀;𒀀𒄷𒋛𒀀  a-u₃-a;a-u5-a a'u'a ferryman veerman (𒀀 mû mein ≈ man ) מַעְבּוֹרַאי ma'aborai  
+𒀀𒉺𒄐𒉻𒋛𒀀  au  towman  towman of a boat  a'u A-PA-GISAL-PAD-SI-A > apgi'l'osio  #āgilu   
+𒀀𒌑;𒀀𒅇;𒀀𒄷𒋛;𒅇;𒄷𒋛  a-u₂;a-u₃;a-u5;u₃;u5  high water  a'u over ≠ Ebbe  hyper ≈ hygh hoch(wasser)  
+
+[[father]]
+The reconstruction of 'father' 𓇋 𓏏 𓆑 𓀀 as #jt is absurd, given longer forms are known 
+𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita @ [[basque]] ⇔ Eidam Adam Alter, Eltern vs 𒇻 UTU≈aita
+𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita <> ᚺᚨᛁᛏᛖ haite 𐌷𐌰𐌹𐍄𐌰𐌽 haitan heissen father-names bin …
+𓇋 𓏏 𓆑 𓀀 | father | [[π]]ⲓⲟϯ ↔ ⲓⲱⲧ (p)eiōt (p)eiote < Pjotre  
+
+The Coptic form is corroded so that it hides the 𓆑 ƒ component of father, however ommiting it in reconstructions is a big faux-pas, even if very common:
+𜎼𜎅𜏧 ᵛAtta father (𜎼 VA < PA 𓊪 )
+𐌰𐍄𐍄𐌰 Vatta ( not atta! see [[𐌰]] [[alpha]] and [[alphabetic-change]]  )  
+
 
 …  
 

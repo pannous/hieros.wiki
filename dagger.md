@@ -8,7 +8,8 @@
 
 # “fist” 𓆑 𓐍 𓂝 [[𓂬]]
 
-𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | pugnale √pūgnus “[[fist]]” poniard punhal  +++?  
+𓃀 𓅡 𓎼 𓇓 𓏲 𓇮 | dagger | badger > 𒁀𒁯 ba-dar badar 𒁀𒁕𒊏; ba-da-ra badara beater < #pattaru "dagger, weapon"
+𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | pugnale √pūgnus punch “[[fist]]” poniard punhal  +++?  
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | bodež бодеж pistoda ⇔ fist  
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | µbagsun® դաշույն ᵇdašuyn دشنه dašne  
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | Beil battle-axe балта  balta ⇔ beak 𓃀 𓇋 𓎡 𓅅 𓆀 𓆁 back  
@@ -17,6 +18,8 @@
 𓃀 𓅡 𓎼 𓇓 𓏲 𓈔  | dagger | •podaga > [bu]dagger ⋍ [[π]]daggers / •dagsur  
 𓃀 𓅡 𓎼 𓇓 𓏲 𓇮   | dagger | big? бодеж [[sword]] 𓇓 𓏲 𓏚 !  
 𓃀 𓅡 𓎼 𓇓 𓏲 𓇮   | dagger | kopáč “digger” reverse  
+
+badge bagea, bagia “sign, emblem”
 
 # sword as possible component
 𓇓 𓏲 𓇮  

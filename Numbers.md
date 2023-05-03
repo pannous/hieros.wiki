@@ -659,3 +659,7 @@ nominate him!
 4ʳᵈ չոռորդ  chorord 
 5ʳᵈ հինգերորդ ᶠhinkyerord
 …
+
+𒌉	banda₃	quotient	quotient	banda	pondil > podíl  πηλίκο pension ≈ tension quo.tient  bölüm بهر‎ bahr	#bandû 
+𒌉𒁕;𒋞𒅂;𒅂  ban₃-da;banda5;banda4   stanchion, support  𓃀 подпора podpora 𓃀 banda  
+𒁀𒀭𒂵𒀾;𒁀𒂵𒃻	ba-an-ga-aš₂;ba-ga-ša₂	thirty-SIX	thirty-six 	bangaš	10*36 = 360 Wende < pan (all)

@@ -1,3 +1,5 @@
+𒌈 ᴴIB > hyper in 𒌈𒊏𒀸 [[fly]]
+
 Hyper 𓇋 𓃀 𓀤  < [Super](Super) < چاپ cáp  
 
 √hypo *h₃ewp “down”  | hyper *h₃ewp  “up, over” =>  

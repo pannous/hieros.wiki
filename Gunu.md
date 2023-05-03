@@ -3,6 +3,8 @@ gunû is an ubiquitous ligature sign modification adding four vertical or horizo
 
 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒑕 𒑑 𒀼 𒈛 𒉣 ⇔ [[šešig]] [[tenu]] [[nutillu]] 𒈠  
 
+𒉣 nuĝ ≈ ĝun in gunu 𒁇𒉣 paragon = diagonal
+
 e.g. 𒅆 => 𒅊  
 
 𒎙 'gunu' / 𒊺 ŠE-'gunu' => [[šešig]]  𒌨 =>	𒌪  

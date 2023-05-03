@@ -41,3 +41,5 @@ Elusive / lost / silent -tum (french -ent)
 
 
 Mahātmā  Mahā.tmā "great-souled" "venerable"  
+
+𒀀𒅈𒌈 mu.ar{tum} մարջան marǰan مَرْجَان marjān 𓈗 "coral"

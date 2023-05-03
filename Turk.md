@@ -138,3 +138,5 @@ The silence of ğ was captured perfectly by philosophical logicians:
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δaphat ⇔ સ્વાદ svād स्वाद svād® ⇔ savôr ++  
 
 𓀋 𓏪 | profession | [[𓂓]] kär@Turk  
+
+𒌇 tuku

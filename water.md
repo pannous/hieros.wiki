@@ -2,7 +2,7 @@ WATER roots (continuum)
 
 See [𓈗](𓈗) for egyptian variants  
 
-𒀀𒆗  a.kal aquaˡ #illu  
+𒀀 𒆗  a.kal aquaˡ #illu  
 
 [[𒀀]] mû [[𒈨]] ME maim marine “water” in  
 𒄯𒈝𒆳 𒈨   ḫur-ḫum-mat.me  water -foam [[𒄯]]  
@@ -203,3 +203,5 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 ᶠaddir  [FORD]  𒀀𒉺𒄐𒉻𒋛𒀀;  ᶠaddir ford < port 𒉺𒄐!  
 
 𒌓 BIR₂ in 𒀀𒌓𒁺𒀀  ab.biru.du  "breach, water outlet; gushing water" a'ea (sic!)  
+
+𒀀𒌑;𒀀𒅇;𒀀𒄷𒋛;𒅇;𒄷𒋛  a-u₂;a-u₃;a-u5;u₃;u5    water   high water  a'u over ≠ Ebbe  hyper ≈ hygh hoch(wasser)

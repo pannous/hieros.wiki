@@ -1,3 +1,5 @@
+𓌢 𓈖 𓏮 
+
 [[con]]  
 
 [[send]] 𒈾𒋙𒉌 na'šuni™  bring (an/syn…)

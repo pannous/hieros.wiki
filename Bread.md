@@ -12,7 +12,7 @@
 # wildcard "bread"
 𒀸 aš 𓏏 عيش ʿēš "bread" < հաց hacʿ ⴰⵖⵔⵓⵎ aɣrum
 𒀸 TA 𓏏 Teig  тамак tamak dough flour bread
-𒀸 INA ≈ нан نان nan "bread" π.INA pan
+𒀸 INA ≈ нан نان nan "bread" π.INA pan 𒀸𒀸 aš.INA 𒊺 ; 𒊺𒌁	ašnan; ašnan₂	grain	cereals
 𒀸 •ek ⲟⲉⲓⲕ oeik #akalu հաց hacʿ икмәк ikmäk ⴰⵖⵔⵓⵎ aɣrum לחמא lakhmā lakhmo خِبِز ḵebez قرص gərṣ  
 
 

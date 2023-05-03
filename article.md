@@ -6,7 +6,9 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 𒀀 dur5; duru5 duru₅ dur₅ der δε (el) (de), δεν (el) (den) [[article]]  
 
-𒀀 a  
+𓂧 / 𒁀 as article for 𓈖 𓎼 𓄔 𓀀 nigher [[dwarf]] nichtig √nieder 𒀭𒍝 anca 𓂜 [[anti]] 
+
+𒀀 a 𒀀 bu 𒁀 ba [[π]] 𓃀 𓍢 𓇩 [[bu]]
 
 𓇑 UNA UNO #na [[1]]  
 𓇑 [[nam]] 𒉆 nämlicher 那 𒉌 ni [[𒉈]] ne Nekheb 𓇑 𓃀 𓏌 𓊖  
@@ -126,3 +128,4 @@ The ubiquitous suffix [[𓏮]] is represented in sumeric [[min]] [[men]]
  ⲛⲉⲙ- 	 mix with  
  ϧⲉⲛ-	 mix with (agent) "mische den"  
 
+article as [[ortho]][[cul]] orthographic little orientation a'rotation markers see [[reverse]]

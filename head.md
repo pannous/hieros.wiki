@@ -1,6 +1,5 @@
 # [[𓁶]] 𓊪 top ⇔ Haupt [[𓁷]] [[capital]]
 
-
 PIE *ḱerh₂- 	sere	𐭫𐭥𐭩𐭱𐭤  سر sar	"head"
 
 kokë, krye, krenë	"kuck "Kugel" crown cranial "head" @ Albanian <> Gurgel
@@ -32,3 +31,4 @@ capital > cephal > Kopf™ > Haupt > head
 
 𓂋𓎡[[𓄯]]  
 
+𒀀 •HA in 𒀀𒍝𒀜 ha.a.ad head < Haupt < cept 𒍝𒀀𒀜 capital

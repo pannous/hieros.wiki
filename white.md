@@ -11,6 +11,8 @@ bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ⋍  وَتِد watid “stake, peg, r
 𐩠 hell 𐩺 white  
 𐤅 waw how?  
 
+𒀀𒀀 alba white "old" <> alter [[𒀀]]
+
 𒌓 UTU UD húd hot white *h₂eydʰ- “burn; fire” 
 𒌓 UTU ≈ été = summer ≈ Šamaš  
 

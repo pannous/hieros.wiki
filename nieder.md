@@ -20,6 +20,8 @@
 
 𒈈 #nadû 	𓀒 nieder(werfen) 𒈈 gurud 𒉩𒆠 gurud2 	𓀒@ground 𒉩
 
+𓂧 / 𒁀 as article for 𓈖 𓎼 𓄔 𓀀 nigher [[dwarf]] nichtig √nieder 𒀭𒍝 anca 𓂜 [[anti]] 
+
 𒀜𒁲  ad-di  addi
 𒀜𒁕𒀀 ad-da-a addâ "under"
 𒀜𒁲 ad-di addi

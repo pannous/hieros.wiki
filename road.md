@@ -1,4 +1,9 @@
-𓈘 𓈐 𒈱𒋞 MURGU मार्ग mārga 𓅓 𓂝 𓍿 𓇱 road 𓅓 𓍿 𓃒 𒄯𒊏 mur-raᵈ 
+𓈘 𓈐 
+𒈱𒋞 MURGU मार्ग mārga 𓅓 𓂝 𓍿 𓇱 road 𓅓 𓍿 𓃒 𒄯𒊏 mur-raᵈ 
+
+𒈝 water-road
+
+𒌫 ÚR weir ᵛur₂ weir ⲉⲓⲟⲟⲣ ⲓⲟⲣ ᵛior [[river]] [[rhein]] RU [[𒊒]]  <> fjord 𓈘 ᵛiorod 𓈐 via [[road]]
 
 𓍯𓄿𓏏𓈐 ᵍroad > 𓍯𓏏𓈐 ὁδός hodós 𓈘
 [𓈐](𓈐)  󴂬 󴂭 󴂮 󴂯 󴂰 󴂱 󴂲 󴂳 󴂴 󴂵 󴂶 󴄝 󴄞 󴄟 󴄠 󴄡 󴄢 󴄣 󴄤 󴄥 󳽻 󳽼

@@ -29,6 +29,8 @@
 
 # small
 𒌉 #zihruti ≈ chird ≈ Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𒌉 ṣeḫrum vs [[great]]  
+𒇽𒌉𒁕  lu₂ banda₃da puny "small" "Bengel"
+
 
 # little lad
 𒇽𒌉 lu₂tur child
@@ -131,7 +133,7 @@ Unfortunately there were strong (linguistic) connections between child and serf 
 ٻارُ ḇāru 𐌱𐌰𐍂𐌽 barn børn бер ber бала bala ٻال ḇāl Balg bocah putra 𓅭𓇳  
 
 𒍑𒂵 bunga "Bengel"  Akk. lagu; lakû; लड़का laṛkā बालक bālak Balg  
-
+𒇽𒌉𒁕  lu₂ banda₃da [puny](small) banda ben born Bengel @ band [[Bund]] <> brat 𓋴 𓃀 𓇼 𓏤 banda₃ wendig "wise"
 𒁑 buluĝ 𒉽𒉽 buluĝ3 𒁆 buluĝ5 balag Balg 𓅡 𓎡 𓀀 Pfuck "foster child, novice"  
 
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : petite [[𐎄]] बेटा beṭā बेटी beṭī παιδί paidí παίδιον paídion בַּת bat [[born]] bambino pikin  

@@ -23,6 +23,10 @@
 
 [[𒁁]] /bař/ brachio brought #bat  
 
+𓂝 arm <> [[manu]] in
+𒀾 𒈹;𒀾𒈽 արմունկ armunk արմուկն armukn "elbow" āřa آرنج âranj aren
+
+
 
 # M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :
 

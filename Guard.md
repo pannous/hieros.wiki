@@ -116,3 +116,5 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 𒉿𒈾 pi-na phinas fence : 𒄀𒀠𒉿𒈾  gi al-PI-na al PIna "reed fence"  
 
 𒃥  ʰusi  "storeroom" #qarītu  <<
+
+𒀀𒌅	a-tu	doorkeeper?	a priest or cultic functionary 	ward a'guard

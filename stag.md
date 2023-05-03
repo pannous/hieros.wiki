@@ -4,7 +4,9 @@
 
 𒄎 𒄊·𒇻𒅆;𒇻𒅆	lulim;lu-lim
 
-𒀉𒇻𒅆  a₂.lu.lim; Alulim 'stag';  Ἄλωρος λάφι láfi Läufer
+𒀉 𒇻𒅆  a₂.lu.lim; Alulim 'stag';  Ἄλωρος λάφι láfi Läufer
+
+𒀀𒀀𒈝	aya-lum	stag
 
 First early 'king' whose name appears first on numerous Sumerian King Lists.  
 Ruled for many millelia.  
