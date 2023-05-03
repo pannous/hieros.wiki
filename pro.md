@@ -1,20 +1,21 @@
 # pro > par (equal [[pair]])
 
-𒉺 •pro > per > PA  
+Excessive prefix in myriad similar forms and meanings:  
+[[proto]] protho first fore for pre per für para  
+
+[[𒉺]] •pro > per > PA  
 
 𒋗𒌓 su-par "over the top" [[super]]  
 
-𒌓 ≈pro… in 𒌓𒌌  u4-ul  "consent" approve #annu  con.sun™ 
-
+[[𒌓]] ≈pro… in 𒌓𒌌  u4-ul  "consent" approve #annu  con.sun™ 
 
 [[𒌑]] ᵛúʳ ᶠú úᵛʳ ʷú  < [[pro]]verbs  𒉺  
 
-𒅁 ≈ 𒁹𒀸𒁹𒁹 ≈ 𒁹𒐺𒁹𒁹 ≈ 𒇻 hyper iPro  
+[[𒅁]] ≈ 𒁹𒀸𒁹𒁹 ≈ 𒁹𒐺𒁹𒁹 ≈ 𒇻 hyper iPro  
 
-𒉿 PIᴿ in 𒉿𒊕𒋾 piʳsak-ti pro-sagt vorhersage "oracle"  
+[[𒉿]] PIᴿ in 𒉿𒊕𒋾 piʳsak-ti pro-sagt vorhersage "oracle"  
 
-Excessive prefix in myriad similar forms and meanings:  
-[[proto]] protho first fore for pre per für para  
+[[𒊳]]	bir₉		(compound verb verbal element) 	
 
 ρρρ pϱσ pros ⋍ plus + [[ρ]]  
 

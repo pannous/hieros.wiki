@@ -187,7 +187,9 @@ cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))
 𒈨𒉌 mì-ni "number" 𓏠 𓈖 [[Menge]]  
 𒄠𒉡 am-nu number manû COUNT  
 
-𒉅𒄭𒀀 BURU₅.ḪI.A locusts (plural,locative?) #erbû [[reverse]]  
+𒅕𒁍  ir-bu | locust | irbu #erbu #erbû  אַרְבֶּה arbé  (straight forward!)  
+𒅕𒁍  ir-bu | locust | 𒁍𒅕 bu-ir 𒉅𒄭𒀀 BURU₅.ḪI.A ⲃⲣⲟⲩ ⲃⲣⲟⲩⲕⲟⲥ ⲃⲣⲟⲩⲭⲟⲥ   
+
 
 𒆷 𒈨𒉌 la mì-ni numberless i.e. countless unmengen 
 

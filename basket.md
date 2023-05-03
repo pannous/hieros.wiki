@@ -1,6 +1,7 @@
 [[𓇥]]  
 [[𓎯]]  
 [[𒄽]]𒁍 	a basket  
+[[𒂷]] 𒋃 𒋄  bisaĝ bisaĝ₃ bisaĝ₂ bisaĝet "basket"
 [[𒋄]] ≈ 𒋃 ≈ 𒂷 bisaĝ "basket" ᵇfiscus ⇔ fish 𒂷𒄩 bisaĝ  
 [[𒋄]] ≈ 𒋃 ≈ 𒂷 bisan panier pànye κόφινος kóphinos coffin  
 𒉺𒅁𒁍 basket ≈ sabbu sappu in  
@@ -8,8 +9,9 @@
 # mesh
 𒈠𒉺𒅁𒁍  ma-sab-bu masabbu       (ma as preterminant / bound !  
 𜏔 ⇔ mašu 𒈦𒋗  maš-šu mesh   (a carrying basket or board)
-𒈦𒉌𒌝;𒈦𒈝	maš-li₂um; maš-lum mesh-basket 𐎎𐎄𐎍 madlᵘᵐ mašlum ( 𒈦 MAŠ < MAD )
+𒈦𒉌𒌝 𒈦𒈝	maš-li₂um  maš-lum mesh-basket 𐎎𐎄𐎍 madlᵘᵐ mašlum ( 𒈦 MAŠ < MAD )
 𒋢𒈦𒇷𒌝 kuš maš-li-um
+
 
 
 

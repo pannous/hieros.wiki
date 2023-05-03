@@ -148,3 +148,8 @@ see [[𒁍]]
 𐤕𐤁𐤓𐤇 tbrḥ depart (peace)  
 
 𒇽𒈨𒂗 	daparu depart/defeat mean? remain?  
+
+𒄵 ≈ part in 𒄵 ≈ 𒊳 ≈ 𒁉𒁉𒉘 	bir;bi-bi-re;bir9	disperse √part
+
+𒄵 𒊳 bir part disperse ≈
+𒊮 𒊶 𒊳	bir7;bir6;bir9 √part break 
