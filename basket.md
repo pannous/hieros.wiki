@@ -1,16 +1,16 @@
 [[𓇥]]  
 [[𓎯]]  
 [[𒄽]]𒁍 	a basket  
-[[𒂷]] 𒋃 𒋄  bisaĝ bisaĝ₃ bisaĝ₂ bisaĝet "basket"
+[[𒂷]] 𒋃 𒋄  bisaĝ bisaĝ₃ bisaĝ₂ bisaĝet "basket"  
 [[𒋄]] ≈ 𒋃 ≈ 𒂷 bisaĝ "basket" ᵇfiscus ⇔ fish 𒂷𒄩 bisaĝ  
 [[𒋄]] ≈ 𒋃 ≈ 𒂷 bisan panier pànye κόφινος kóphinos coffin  
 𒉺𒅁𒁍 basket ≈ sabbu sappu in  
 𒄀𒉺𒅁𒁍  gi-sap-pu gisappu    a basket  (𒄀 as determinant / bound !  
-# mesh
+# mesh  
 𒈠𒉺𒅁𒁍  ma-sab-bu masabbu       (ma as preterminant / bound !  
-𜏔 ⇔ mašu 𒈦𒋗  maš-šu mesh   (a carrying basket or board)
-𒈦𒉌𒌝 𒈦𒈝	maš-li₂um  maš-lum mesh-basket 𐎎𐎄𐎍 madlᵘᵐ mašlum ( 𒈦 MAŠ < MAD )
-𒋢𒈦𒇷𒌝 kuš maš-li-um
+𜏔 ⇔ mašu 𒈦𒋗  maš-šu mesh   (a carrying basket or board)  
+𒈦𒉌𒌝 𒈦𒈝	maš-li₂um  maš-lum mesh-basket 𐎎𐎄𐎍 madlᵘᵐ mašlum ( 𒈦 MAŠ < MAD )  
+𒋢𒈦𒇷𒌝 kuš maš-li-um  
 
 
 
@@ -30,10 +30,10 @@ Korb корпа korpa korg کارو khaaro ὑριχός hurikhós koori
 
 κάνιστρο kánistro kannestru canister kwàndō  
 
-# xeno root
+# xeno root  
 𐍄𐌰𐌹𐌽𐌾𐍉 टोकरी ṭokrī ټوکرۍ  ṭokrᶕy, 𐍃𐍀𐍅𐍂𐌴𐌹𐌳𐌰 شکرۍ  škrǝy, څکی ckay, سوغځۍ suǧjə́y ⇔ סַל sal  𐍃𐌽𐍉𐍂𐌾𐍉 snōrjō Schnur?  
 
-# pot
+# pot  
 پتاړ patãṛ, پتورۍ  paturáy, پچۍ pačǝ́y pùot’ę́ną బుట్ట buṭṭa  
 
 basket ≈ سبت sabat permutation  

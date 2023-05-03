@@ -1,8 +1,8 @@
 [𓅩](𓅩)  
 
-𒁇	bar <> [[ver]] (compound verb verbal element) 
+𒁇	bar ⇔ [[ver]] (compound verb verbal element)  
 
-𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]] ᵛúʳ verb
+𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]] ᵛúʳ verb  
 
 ver- German [[causative]] prefix ⇔ [[faire]] [[er]]- ⇔ [[zer]]-  
 

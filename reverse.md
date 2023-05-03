@@ -9,7 +9,7 @@ While permutations themselves can simply be genetic mutations of words, somethin
 
 See rotated / [[permuted]] words  
 
-[[article]] as [[ortho]][[cul]] orthographic little orientation a'rotation markers see [[ma]]
+[[article]] as [[ortho]][[cul]] orthographic little orientation a'rotation markers see [[ma]]  
 
 door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃  
 𓂋 𓅱 𓏏 𓊀 | door | • 𓊀 𓏏 𓅱 𓂋 [[door]]  
@@ -102,7 +102,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?
+# RE prefix indicating reading direction vs [[µ]] ?  
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
@@ -188,28 +188,28 @@ cuirass (der Kürass = Brustharnisch ⲑⲁⲣⲙⲓ ⋍ tharnisch :)))
 𒄠𒉡 am-nu number manû COUNT  
 
 𒅕𒁍  ir-bu | locust | irbu #erbu #erbû  אַרְבֶּה arbé  (straight forward!)  
-𒅕𒁍  ir-bu | locust | 𒁍𒅕 bu-ir 𒉅𒄭𒀀 BURU₅.ḪI.A ⲃⲣⲟⲩ ⲃⲣⲟⲩⲕⲟⲥ ⲃⲣⲟⲩⲭⲟⲥ   
+𒅕𒁍  ir-bu | locust | 𒁍𒅕 bu-ir 𒉅𒄭𒀀 BURU₅.ḪI.A ⲃⲣⲟⲩ ⲃⲣⲟⲩⲕⲟⲥ ⲃⲣⲟⲩⲭⲟⲥ  
 
 
-𒆷 𒈨𒉌 la mì-ni numberless i.e. countless unmengen 
+𒆷 𒈨𒉌 la mì-ni numberless i.e. countless unmengen  
 
 𒀭𒌫 ᶞan-ʰur2  "horizon"  
 
-𒊩 MUN νύμφα númpha "bride" [[reverse]]
+𒊩 MUN νύμφα númpha "bride" [[reverse]]  
 
 𒃦   GA₂×ŠE+TUR ≈ ŠE×GA₂+TUR ≈ EŠ.AG+TUR esaĝtur !!  
 
-enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
+enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku  
 
 
-𒊾 ŠEG₉=kiši "ant"
+𒊾 ŠEG₉=kiši "ant"  
 
 
-𒀭 𒈪  an-ĝi6  anĝi ≈ night negir ग्रहण grahaṇa "eclipse"
+𒀭 𒈪  an-ĝi6  anĝi ≈ night negir ग्रहण grahaṇa "eclipse"  
 
-𒊮.𒂗.𒆕  SHA₃.EN => ANŠE reverse
+𒊮.𒂗.𒆕  SHA₃.EN => ANŠE reverse  
 
 
-𒊏𒌅  ra-ṭu √rota toru труба́ trubá > tube 
-𒊏𒌅  pipe
+𒊏𒌅  ra-ṭu √rota toru труба́ trubá > tube  
+𒊏𒌅  pipe  
 

@@ -2,17 +2,17 @@
 
 𓃀 𓂧 𓏏 𓇣 | emmer | бурдук burduk (grain, crop) ⇔ flour bread ⇔ barley? pšeńca?  
 
-# dough
+# dough  
 [𓏏](𓏏)  
 [[𓏐]]  
 [[𓏑]]  
 [[𓏒]]  
 𓏏 𓏐 𓏳 𓏥 dough, Teig  
 
-# wildcard "bread"
-𒀸 aš 𓏏 عيش ʿēš "bread" < հաց hacʿ ⴰⵖⵔⵓⵎ aɣrum
-𒀸 TA 𓏏 Teig  тамак tamak dough flour bread
-𒀸 INA ≈ нан نان nan "bread" π.INA pan 𒀸𒀸 aš.INA 𒊺 ; 𒊺𒌁	ašnan; ašnan₂	grain	cereals
+# wildcard "bread"  
+𒀸 aš 𓏏 عيش ʿēš "bread" < հաց hacʿ ⴰⵖⵔⵓⵎ aɣrum  
+𒀸 TA 𓏏 Teig  тамак tamak dough flour bread  
+𒀸 INA ≈ нан نان nan "bread" π.INA pan 𒀸𒀸 aš.INA 𒊺 ; 𒊺𒌁	ašnan; ašnan₂	grain	cereals  
 𒀸 •ek ⲟⲉⲓⲕ oeik #akalu հաց hacʿ икмәк ikmäk ⴰⵖⵔⵓⵎ aɣrum לחמא lakhmā lakhmo خِبِز ḵebez قرص gərṣ  
 
 
@@ -29,11 +29,11 @@
 𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Käse! ++ / ⇔ Gänse :)  
 𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Šīr (شیر) ^^ dough :(  
 
-𓈙 𓇋 𓆓 𓏏 𓈓 | dough | σῖτος sîtos "bread" 𐎒𐎒𐎆 𓆤 ssw
-𓈙 𓇋 𓆓 𓏏 𓈓 | dough | щӏакхъуэ ṣ̂ākχ°ă "bread"
+𓈙 𓇋 𓆓 𓏏 𓈓 | dough | σῖτος sîtos "bread" 𐎒𐎒𐎆 𓆤 ssw  
+𓈙 𓇋 𓆓 𓏏 𓈓 | dough | щӏакхъуэ ṣ̂ākχ°ă "bread"  
 𓈙 𓇋 𓆓 𓏏 𓈓 | dough | це́ста cjésta чуста čusta śěsto ⇔  σταῖς staîs těsto Teig ++++ 生面团 shēngmiàntuán  
 
-щӏакхъуэ (ṣ̂ākχ°ă
+щӏакхъуэ (ṣ̂ākχ°ă  
 
 𓂧 𓅱 𓈋 𓅱 𓈒 𓈒 𓈒 | type of grain | dual? ⇔ dough?  
 𓂧 𓈎 𓌽 | flour, powder | dough  

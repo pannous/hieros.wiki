@@ -1,10 +1,10 @@
-𓌢 𓈖 𓏮 
+𓌢 𓈖 𓏮  
 
 [[con]]  
 
-[[send]] 𒈾𒋙𒉌 na'šuni™  bring (an/syn…)
+[[send]] 𒈾𒋙𒉌 na'šuni™  bring (an/syn…)  
 
-𒂗𒉆 #sanut senator 𒊺 ≈ 𒐑 in 𒉆 SIM SÍN šīm [[sym]] [[syn]] 
+𒂗𒉆 #sanut senator 𒊺 ≈ 𒐑 in 𒉆 SIM SÍN šīm [[sym]] [[syn]]  
 
 ϫⲓⲛ- ⋍ -ing  
 
@@ -204,6 +204,6 @@ bajrwou = ouejrwou ↔ ouoji - door	post : ⲃⲁϫⲓⲛⲓ ↔ fenetre fenster
 ϫⲓⲛϯ 	 m. giving, selling, fighting  
 ϫⲓⲛϭⲓϯⲡⲓ 	 tasting  
 
-ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind
-ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison
-ϫⲓⲛⲥⲱⲛϩ 	 m. binding
+ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind  
+ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison  
+ϫⲓⲛⲥⲱⲛϩ 	 m. binding  

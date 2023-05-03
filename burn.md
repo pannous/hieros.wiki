@@ -1,7 +1,7 @@
 [𓊮](𓊮)  
 
-𒉈 bar₅ne burn 
-𒉋 bir₉ne brenne
+𒉈 bar₅ne burn  
+𒉋 bir₉ne brenne  
 
 𓉔 𓅱 𓏏 𓊮 | be burnt | ⇔ [[heat]]  
 𓉔 𓅱 𓏏 𓊮 | be burnt | ārdēre ≠ cremāre  

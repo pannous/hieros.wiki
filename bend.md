@@ -4,12 +4,12 @@
 
 𓊊 bauᵒⁿ пен pen “wall” [[bend]]  
 
-𒁀𒀭𒄄	ba-an-gi4	 bangi	√bend taper, bevel, slant, incline   biseau 
+𒁀𒀭𒄄	ba-an-gi4	 bangi	√bend taper, bevel, slant, incline   biseau  
 
 𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm (verb and noun)  
 𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake (verb and noun)  
 
-𓊡 𓏲 •wind < [[bent]] in 𓃀 𓏏 𓊡
+𓊡 𓏲 •wind < [[bent]] in 𓃀 𓏏 𓊡  
 
 𓊪 𓈖 𓂝 𓇋 𓇋 | reversal | ܦܢܐ pna פָּנָה pānâ (turn, return)  
 

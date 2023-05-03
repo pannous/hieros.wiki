@@ -4,7 +4,7 @@
 [[𒈠]] -[[ma]] universal word suffix ⇔ tum [[𒌈]]  
 [[𒌝]] -um ᵘᵐ  
 [[𒈨]] -me @ Elamite (omittable!)  
-[[𒀀]] mû / [[bu]] as article
+[[𒀀]] mû / [[bu]] as article  
 [[𓄣]] -men ment  
 [[𓏠]] men  
 [[𔒅]] ma ⋍ 𔒄 ma = 𔒃 MA 𔘅 ma2?  
@@ -16,15 +16,15 @@
 
 [[gunu]] 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩  ⇔ 𒋗 šu 𒀼  ⇔ [[šešig]] [[tenu]] [[nutillu]]  
 
-𒋾 TI	 •Tink 𜏂𜐶𜎦 tãk[[ma]] takme “life”
-𓋹 •Zink > կյանք   kjankʰ > [[sank]] > ⲱⲛϧ ˢōnx ⲱⲛϩ 
+𒋾 TI	 •Tink 𜏂𜐶𜎦 tãk[[ma]] takme “life”  
+𓋹 •Zink > կյանք   kjankʰ > [[sank]] > ⲱⲛϧ ˢōnx ⲱⲛϩ  
 
 
 [[𓅓]][[𓁹]] ma.[[ge]] [[make]] < [[mir]] 𓁹  
 
 [[ⲙ]] μαι ⋍ moi verb suffix ( < [[mir]] )  
 
--ma greek noun suffix: aroma asthma coma comma enigma drama glaucoma lemma schema plasma trauma…
+-ma greek noun suffix: aroma asthma coma comma enigma drama glaucoma lemma schema plasma trauma…  
 -ma ᵐ universal noun suffix  
 -ma akkadian suffix (oblique) [[𒌝]] um  
 𒁾𒊬 dubsar, “scribe” #ṭupšarrum  
@@ -439,4 +439,4 @@ which led to latin reading:
 ⲙⲉⲧⲣⲉϥϯⲟⲩⲃⲉ 	 f. oppo-sition  
 ⲙⲉⲧⲣⲉϥϯ 	 f. generosity, charity  
 
-𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind
+𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind  

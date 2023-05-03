@@ -1,12 +1,12 @@
-# House of the Stag
+# House of the Stag  
 
-𒄎 stag ≈ siᵗigi 𒅆
+𒄎 stag ≈ siᵗigi 𒅆  
 
-𒄎 𒄊·𒇻𒅆;𒇻𒅆	lulim;lu-lim
+𒄎 𒄊·𒇻𒅆;𒇻𒅆	lulim;lu-lim  
 
-𒀉 𒇻𒅆  a₂.lu.lim; Alulim 'stag';  Ἄλωρος λάφι láfi Läufer
+𒀉 𒇻𒅆  a₂.lu.lim; Alulim 'stag';  Ἄλωρος λάφι láfi Läufer  
 
-𒀀𒀀𒈝	aya-lum	stag
+𒀀𒀀𒈝	aya-lum	stag  
 
 First early 'king' whose name appears first on numerous Sumerian King Lists.  
 Ruled for many millelia.  

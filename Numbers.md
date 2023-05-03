@@ -1,10 +1,10 @@
 NUMBERS  
 
-𒉌 𒄿 𒁀 ni-iᵐ-ba number
+𒉌 𒄿 𒁀 ni-iᵐ-ba number  
 
-𒈪𒐊𒉡 mi-i-nu "number" vs manner (nu-)miᵇ-iʳ-nu ?
+𒈪𒐊𒉡 mi-i-nu "number" vs manner (nu-)miᵇ-iʳ-nu ?  
 
-𒆰 NUMUN member <> [[numbers]]
+𒆰 NUMUN member ⇔ [[numbers]]  
 
 10⁰ = 𐄇 ≈ 𓏤  
 10¹ = 𐄐 ≈ 𓏏  
@@ -39,7 +39,7 @@ AEGEAN :
 𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000  
 
 
-𓏠 𓈖 [[Menge]]  𒈨𒉌 mì-ni "number" [[reverse]]
+𓏠 𓈖 [[Menge]]  𒈨𒉌 mì-ni "number" [[reverse]]  
 
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 primaeval (god) | Protheus 1 [[proto]] protho 𓇋 փետուր pʿetur be[reshid](𒅗) בראשית first [[𓇯]]𓀭  
 
@@ -200,7 +200,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 2	twya 亚   ? 丫yā:fork  
 2 tawi 𓈇𓈃 dawlant(AR)=state tián 田 vs län.[DER|𓇾](DER|𓇾)  
 2 men 𒋰𒈫 MIN 门 門 mén zusammen [𓊃](𓊃)  𒋰dab double  
-2 mene man 𒌋𒌋 20 𒌋𒌋𒀀𒀭 twenty two.a.an(utu) / maⁿ.a.an
+2 mene man 𒌋𒌋 20 𒌋𒌋𒀀𒀭 twenty two.a.an(utu) / maⁿ.a.an  
 2 nier 𐦊 2✕2@Sin > ńila  𐦊𐦊 4/0  
 2 zwei 𓊃 dzwo  𓊃 𓎡 𓂋 𓆭 ⋍= decor/zier/יטר[ע](ע)/ditcor  
 2/½ dis 𓊃 sys ≠ syn ++  
@@ -254,10 +254,10 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 8 𓋴|𓋴 čičman 6 + 2 / •crcman 3 + 5 (khamsa 𔑂 )  
 8 𓎛𓏠𓈖𓅱 čičman! vs ičman “7”  
 8 𓎛𓏠𓈖𓅱 अष्टम aṣṭamaⁿ  
-8 𓋴 𓏠 𓈖 𒐍 USSU(min) 𓋴 𓏠 𓈖 ( 2 * 4 ) 𒐍 DIŠ.min
-8 𓋴 𓏠 𓈖 𒐍 ስምንት semment ሰማንቱ sämantu ሰማኒ sämani  ፰ 8
-8 𓋴 𓏠 𓈖 𒐍 שְׁמוֹנֶה shmóne שְׁמוֹנָה shmoná
-8 𓋴 𓏠 𓈖 𒐍 #samne  @ Akkadian 𒈫·𒐋 0…7 𒅓 ≈ #8
+8 𓋴 𓏠 𓈖 𒐍 USSU(min) 𓋴 𓏠 𓈖 ( 2 * 4 ) 𒐍 DIŠ.min  
+8 𓋴 𓏠 𓈖 𒐍 ስምንት semment ሰማንቱ sämantu ሰማኒ sämani  ፰ 8  
+8 𓋴 𓏠 𓈖 𒐍 שְׁמוֹנֶה shmóne שְׁמוֹנָה shmoná  
+8 𓋴 𓏠 𓈖 𒐍 #samne  @ Akkadian 𒈫·𒐋 0…7 𒅓 ≈ #8  
 8 oshamana 𓎛𓏠𓈖𓅱 #Hmnw Akkadian 'samānā shamanu tmanya ثَمَانِيَة ṯamāniya 8-menno vs 7 , 3  
 8 oshn 𓍵?	𓋴|𓋴? 	greek:oxta  
 8 Ogdoad	𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓏤𓇋𓇋𓅱𓀭𓏪 	8 Gods vs En'Nead 9 Gods  
@@ -267,9 +267,9 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 8 hast.emen  acht.iemen @PERS  
 8 kahdeksan 2-10  yhdeksän = 1-10  vs seitsemän साथ𓊃 = 7 + 1? ≠ 𓋴𓏠𓈖 8  
 8 восьмой ⋍ bosmony ϣⲙⲟⲩⲛ vs 9 𓊪𓋴𓆓 :  
-9 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god"
-9 Neptune <> Nebo.theon [[𓋞]] 7+2
-9 Neptune (neb'zehn "next-[[ten]]" →10 )  ≈ ninεᵗʸ ( epsilon ) ≈
+9 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god"  
+9 Neptune ⇔ Nebo.theon [[𓋞]] 7+2  
+9 Neptune (neb'zehn "next-[[ten]]" →10 )  ≈ ninεᵗʸ ( epsilon ) ≈  
 9 Poseidonon? [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓)[[𓏲]] #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
 9 #psD(w) 𓊪𓋴𓆓𓏲 Poseidon? ψ coptic ⲮⲒⲤ fish = 𓈖 naun <=> neun … a strech, but *postulated* in [paper](http://www.academia.edu/16403755/Phoenician_origins_of_numerals)  
 9 #psD(w) 𓊪𓋴𓆓 phthiδ phthis𓆑snake ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra sHindra  𓊽𐤎  
@@ -341,8 +341,8 @@ Orders of magniture:
 𓄤	0: never cut?? head:[empty]hand  𓄤𓂋𓅱 herzeru/zHerow zero = base  
 𓏤	1.zeh 𓏺  einzeln Z1    1st order	甲 jiǎ  子 zǐ(ffer)  
 𓎆	10 Zehn (tent 𓎆 V20)   2nd order  𓎆𓎆𓎆𓎆𓎆     60 shittiyn shit-teen'	𐎌𐎌𐎌iym sixty / three score  
-𓍢	100 Hun3rd/Hun'tau 𓍢 𓅱 𓃡 ☑ 3rd order 𓊃 centipede cien : hund hantel 巴 百 bǎi 𓐍𓂸𓏏kent=3!! 
-𓆼	1.000 4ᵗʰTow-Zehn (𓍢𓎆)  ♀  早 zǎo ꜩau-cent giant 千 qiān CHIA? 𓆼 1.000 Kilo 千 1.000 qiān 𓐍𓆼𓄿𓅱
+𓍢	100 Hun3rd/Hun'tau 𓍢 𓅱 𓃡 ☑ 3rd order 𓊃 centipede cien : hund hantel 巴 百 bǎi 𓐍𓂸𓏏kent=3!!  
+𓆼	1.000 4ᵗʰTow-Zehn (𓍢𓎆)  ♀  早 zǎo ꜩau-cent giant 千 qiān CHIA? 𓆼 1.000 Kilo 千 1.000 qiān 𓐍𓆼𓄿𓅱  
 𓂭 10.000 5ᵗʰ pen pent pointer ≈ 万 Wanne = WAN 万! 𓆼𓄿 𓆼𓅱𓎸  'Myriade' 10000 𓆼 1000  ⇔ 万 wandern 𓆓𓃀𓂝𓂭  span 万 wàn  
 𓂭	10.000 D50  𓂭 point   'zig' pHan=> 万 wàn =10.000 王 wuáng  戊 wù  5th order Myriade µ  
 𓆐	100.000 6th order   (S)hequa  I8   𓆐  I7   𓆏   Heqat frog goddess  巳 sì  己 jǐ  
@@ -418,20 +418,20 @@ Enigma :
 
 소리다 1 2 3 Seum ᵇni da®  
 
-# 3 [[season]]s three-suns
+# 3 [[season]]s three-suns  
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 seasons of the month
+# 3 seasons of the month  
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 
-# year = 12 months à 30 days
+# year = 12 months à 30 days  
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
 ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  
@@ -577,9 +577,9 @@ AEGEAN :
 
 𐄽 ≠ left liquid liter  
 
-# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡
+# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡  
 
-# WEIGHT
+# WEIGHT  
 
 𐀸 we weight 𐄸 𐀸𐀸 mina 𐁚 SWA zwein second  
 
@@ -616,50 +616,50 @@ thirty-four talents (and) twenty minas of reddish gold …
 𒶣  
 𒷆  
 
-# Dents and notches
-Possibly all signs were connected to numbers, but some decidedly and more frequently:
-[[𓏏]] tell ≈ zähl
-[[𓎆]] dent ≈ ten ≠ dot
-[[𓆼]] kilo <> ☾↓𓏏 Keil(schrift) cuneiform
-[[𒊹]] šar 
-for all other notches see [[dent]]
+# Dents and notches  
+Possibly all signs were connected to numbers, but some decidedly and more frequently:  
+[[𓏏]] tell ≈ zähl  
+[[𓎆]] dent ≈ ten ≠ dot  
+[[𓆼]] kilo ⇔ ☾↓𓏏 Keil(schrift) cuneiform  
+[[𒊹]] šar  
+for all other notches see [[dent]]  
 
-# rigs and knots
-[[𓌗]] rig rechnen mit knoten
-[[𓂋]] Reuse creel
-[[𓏲]] weir 
+# rigs and knots  
+[[𓌗]] rig rechnen mit knoten  
+[[𓂋]] Reuse creel  
+[[𓏲]] weir  
 [[𓃀]] [[bind]]  
-[[𓍿]] cord record
-[[𓊃]] zone count 
-[[𓐍]] korb 𓇥
-[[𓋴]] sum
-[[𓉔]]
-[[𓏴]]
+[[𓍿]] cord record  
+[[𓊃]] zone count  
+[[𓐍]] korb 𓇥  
+[[𓋴]] sum  
+[[𓉔]]  
+[[𓏴]]  
 
-[[𓌗]] rig rechnen mit knoten
-𓐎 𓏛 | count, reckon |
-𓂋 𓐍 𓏜 𓅓 | know of |
-𓂋 𓐍 𓏛 𓀀 | wise man | rek'mer > 𐎈𐎋𐎎 ḥkm
-𓂋 𓐍 𓏜 𓅓 | •wise | •rakam > חָכָם ḥāḵām חַכִּים ḥakkīm حَكِيم ḥakīm  > Persian خاخام xâxâm Turk haham
+[[𓌗]] rig rechnen mit knoten  
+𓐎 𓏛 | count, reckon |  
+𓂋 𓐍 𓏜 𓅓 | know of |  
+𓂋 𓐍 𓏛 𓀀 | wise man | rek'mer > 𐎈𐎋𐎎 ḥkm  
+𓂋 𓐍 𓏜 𓅓 | •wise | •rakam > חָכָם ḥāḵām חַכִּים ḥakkīm حَكِيم ḥakīm  > Persian خاخام xâxâm Turk haham  
 
-𓄿 𓅓 𓅱 𓅳 𓇋 feathers 
+𓄿 𓅓 𓅱 𓅳 𓇋 feathers  
 
-𒆰 NUMUN member “seed” offspring <> [[name]] [[numbers]]
+𒆰 NUMUN member “seed” offspring ⇔ [[name]] [[numbers]]  
 
-𒄿𒉆𒁍𒌋 i-nam-bu-u "name, call"
+𒄿𒉆𒁍𒌋 i-nam-bu-u "name, call"  
 
 𒄿𒉆𒁍𒌋 𒍣𒄫𒋙  
 i-nam-bu-u zi-kir-šú  
-a'number δecree šú
-nominate him! 
+a'number δecree šú  
+nominate him!  
 
 
-# ordinals
-3ʳᵈ եռորդ   yerord 
-4ʳᵈ չոռորդ  chorord 
-5ʳᵈ հինգերորդ ᶠhinkyerord
-…
+# ordinals  
+3ʳᵈ եռորդ   yerord  
+4ʳᵈ չոռորդ  chorord  
+5ʳᵈ հինգերորդ ᶠhinkyerord  
+…  
 
-𒌉	banda₃	quotient	quotient	banda	pondil > podíl  πηλίκο pension ≈ tension quo.tient  bölüm بهر‎ bahr	#bandû 
+𒌉	banda₃	quotient	quotient	banda	pondil > podíl  πηλίκο pension ≈ tension quo.tient  bölüm بهر‎ bahr	#bandû  
 𒌉𒁕;𒋞𒅂;𒅂  ban₃-da;banda5;banda4   stanchion, support  𓃀 подпора podpora 𓃀 banda  
-𒁀𒀭𒂵𒀾;𒁀𒂵𒃻	ba-an-ga-aš₂;ba-ga-ša₂	thirty-SIX	thirty-six 	bangaš	10*36 = 360 Wende < pan (all)
+𒁀𒀭𒂵𒀾;𒁀𒂵𒃻	ba-an-ga-aš₂;ba-ga-ša₂	thirty-SIX	thirty-six 	bangaš	10*36 = 360 Wende < pan (all)  

@@ -2,18 +2,18 @@ bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ⋍  وَتِد watid “stake, peg, r
 
 𓇅 𓌉 white > letter [waw](https://en.wikipedia.org/wiki/W) 𓎘 𓎗 Y 𐩠 𐤅 ו 𐡅 V 𐩺 ᵛyodh vs P ᚹ ƿ vs 𓏲 ﻭ ܘ 𐩥 vs qoph 𓎗 𐩤  
 
-𓋴 𓌉 𓆓 𓇶 | white | 𒅆𒈪𒌓 ši-mi-ut S-P-T sapêd (ambi)
+𓋴 𓌉 𓆓 𓇶 | white | 𒅆𒈪𒌓 ši-mi-ut S-P-T sapêd (ambi)  
 
-𓋴 𓃀 𓇼 𓏤 | •[[bright]] | •white "wise" sophists 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος 
+𓋴 𓃀 𓇼 𓏤 | •[[bright]] | •white "wise" sophists 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος  
 
 𓇅      𓌉  
 𐩠 heʸ  𐩺 ᵛyodh  
 𐩠 hell 𐩺 white  
 𐤅 waw how?  
 
-𒀀𒀀 alba white "old" <> alter [[𒀀]]
+𒀀𒀀 alba white "old" ⇔ alter [[𒀀]]  
 
-𒌓 UTU UD húd hot white *h₂eydʰ- “burn; fire” 
+𒌓 UTU UD húd hot white *h₂eydʰ- “burn; fire”  
 𒌓 UTU ≈ été = summer ≈ Šamaš  
 
 𓄿 𓏏 𓀜 | blanch | √[[white]] ⇔  
@@ -46,7 +46,7 @@ fig
 
 𓋴 𓌉 𓆓 𓇶 S-P-T sapêd… [ash](causative)-white shining strahlend  
 𓋴 𓈙 𓊪 𓇳 S-P-R saphir… 𓋴 𓃀 𓄿 [[𓇼]] 𓇳 [s](causative)-pyro  
-𓋴 𓈙 𓊪 𓇶 | be white, be bright| سپید sapêd spyt સફેદ saphed श्वेत śveta swhite سفید safid सफ़ेद safed сафед sıpe® silver
+𓋴 𓈙 𓊪 𓇶 | be white, be bright| سپید sapêd spyt સફેદ saphed श्वेत śveta swhite سفید safid सफ़ेद safed сафед sıpe® silver  
 𓋴 𓈙 𓊪 𓇳 | be white, be bright| • sysphyra  
 𓋴 𓈙 𓊪 𓇶 | be white, be bright| ⇔ aspen espen™  
 𓋴 𓈙 𓊪 𓇳 | be white, be bright| ⇔ sheep Schaf Schwan swan savant = weise  

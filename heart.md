@@ -5,21 +5,21 @@
 
 
 1. 𒊮 •kord cordial coeur cœur “heart” PIE *ḱḗr Kerze 心 ko̞ko̞ɺo̞ 	'heart'  
-2. 𒊮 ≈ 𒑊𒐈 ≈ [[L]]libbu  “heart” 𒈜𒁍 lib-bu heart <> Leib 
+2. 𒊮 ≈ 𒑊𒐈 ≈ [[L]]libbu  “heart” 𒈜𒁍 lib-bu heart ⇔ Leib  
 3. 𒊮 šag4 “sack” ⇔ 𓋳?  
 
 𒊮𒅕 ŠÀ.ER ⋍ शहर śahr саар saar сахар saxar шагьар šahar şəhər шаар şaar শহর śôhôr શહેર śaher शहर śahar شهر шаҳр šahr  
 𒆠 𒅕 KI.ER = core coeur heart *kara@Finnic [[𓊖]] [[KUR]] Akkadian #qereb !  
 
-𒀚 lipiš 	[[Leib]] love:rage, #libbu
-𒀚 şurru ≈ heart
+𒀚 lipiš 	[[Leib]] love:rage, #libbu  
+𒀚 şurru ≈ heart  
 
 𔘓 coeur ♡ ⇔ corn horn  
 𔗴 heart ⇔ 𔐛 head 𔐚 #FRONS forehead 𔐛  
 
-𓄣 corement Kamin Kerzen Herz = Heiz-Organ 
+𓄣 corement Kamin Kerzen Herz = Heiz-Organ  
 
-# affection [[care]]
+# affection [[care]]  
 ἀγαπάω agapáō > אגב ʾḡḇ >  𐎀𐎅𐎁 ảhb > אָהַב ʾaháḇ  أَحَبَّ ʾaḥabba al'haba love  
 а-гәаҧха-ра (a-g°apxa-ra, “to like, wish, love”) гуапэ (g°āpă), Kabardian гуапэ (g°āpă, “nice, cordial, pleasurable”),  
 all three containing the Northwest Caucasian word for “heart”, Adyghe гу g° агəы	ɑɡəɨ  
@@ -38,5 +38,5 @@ heart in early [[Sumerian]]
 
 ii 75 𒌷  𒋗𒀀𒌓   𒊍𒁁  𒂟𒄭𒀀𒅀      𒌑𒊺𒆗   𒌑𒊺𒈨     𒀸 𒊮𒁉  
 ii 75 URU šu-a-tú aṣ-bat ERIM.ḪI.A-ia ú-še-rib ú-še-šib ina lìb-bi  
-ii 75 Ort that aṣ-battle, Heeren yo   en-šerib & sesibt𓊨 inne Leibe > lebe !
+ii 75 Ort that aṣ-battle, Heeren yo   en-šerib & sesibt𓊨 inne Leibe > lebe !  
 ii 75 I seized that city (Memphis) (and then) made my troops enter (and) reside there.  

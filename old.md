@@ -1,26 +1,26 @@
 𓀗 𓏏 𓈖 𓀘  
 
-# gero ⇔ galore 𒃲
+# gero ⇔ galore 𒃲  
 
 𒌉  𒃲  
 TUR GAL  
 young and old  
 
-# [[gero]] ⇔ [[great]]
+# [[gero]] ⇔ [[great]]  
 γηραιός gero кәрі kärı ծեր cer garry карт qart qa-ra@Elamite ⇔  كَبير kabīr  
 Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  
 𓈖𓐍𓐍 | old | ngũru √kũrũ kulukulu @ Bantu  
 
-# gealtert 𒃲 GAL.TUM
+# gealtert 𒃲 GAL.TUM  
 قَدِيم qadīm "old"  
 
 
 
-# [[pre]] [[fore]] bad
+# [[pre]] [[fore]] bad  
 𓅬𓅭𓅱 pollo fowl pullus "Jungen" young-ones ⇔ 𓄿 𓊪 𓂧 𓅬  
 [[𒁍]] púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
 [[𒁁]] bad badr /bař/ pareo paleo "old"  
-[[𒁀]] baʳ baˡ in 𒁀𒁀𒀀 paleo "old man" babaya
+[[𒁀]] baʳ baˡ in 𒁀𒁀𒀀 paleo "old man" babaya  
 𒁀 baʳ [[part]] [[break]] (𓎛𓋴)𓃀[[𓏴]]𓌪𓂡 kes-part @Ural  
 
 𒁀𒁀𒀀 ba.ba.ya10 bejahrt paršumu "old (man)" baba.yearo ⇔ 𒅀 ya yo 𒄿 yi I  
@@ -71,7 +71,7 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 𒆷𒁍  la-bu Löwe  
 𒆷𒁍  lion  
 
-# dumm & dunkel tenebre > senil senior
+# dumm & dunkel tenebre > senil senior  
 𓏏 𓈖 𓀘||old age|Don senior / seni'l   陈	chen2 vs 旧	jiu4 gero gu , 叟	sou3 ⇔ SIR  
 𓏏 𓈖 𓇋 𓀘||grow old| 𒅆𒁍𒌅  ši-bu-tu Siechtum  
 𓏏 𓈖 𓇋 𓀘||old age|senior / seni'l  
@@ -84,7 +84,7 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 
 𒅆𒁍  ši-bu senior 70 •sophist  
 
-# [[gray]] grau gero hiero
+# [[gray]] grau gero hiero  
 𓎡 𓎛 𓎡 𓎛 𓀘||old man|Greis +++ 𓎡 𓋴 𓀓  
 𓎡 𓎛 𓎡 𓎛 𓀘 | old | zahar •cahar gero [[doubling]]  
 𓎡 𓋴 𓅱 𓀘||bowings|Xun ξον ksun ⇔ *kzenit τόξον = bow ⇔ ξ  
@@ -108,7 +108,7 @@ pure? proto!
 𓇋 𓋴 𓇑 | old | aged 𓀗 < 𓇋 𓇩 𓋴 𓆰 𓏛 ancient  
 𓇋 𓋴 𓇑 | old | παλιός paliós (excessive reading)  
 
-# [[SENIOR]]
+# [[SENIOR]]  
 𓀙   s'r [[sir]] < senior  
 𓍿 𓈖 𓇋 𓀘 | old man | << senior consul?  
 𓏏 𓈖 𓇋 𓀘 old age, tenor > senior  
@@ -134,16 +134,16 @@ old   and  dilapidated
 
 𓈖 𓐍 𓐍||be old, old age|necro… 낡다 nakda! niage™ ⇔ nacht nioxe 年迈 niánmài / niggard / nan:hard  
 
-# geros ⇔ groß [[great]] of [[year]]s
+# geros ⇔ groß [[great]] of [[year]]s  
 μεγάλος groß [[me]]gálos  
 
-# gero ⇔ galore
+# gero ⇔ galore  
 𒋀𒎌𒅀    𒃲 𒎌  
 ŠEŠ.MEŠ-ia GAL.MEŠ  
 my elder brothers  
 哥 古老 gē gǔlǎo  
 
-# [[pro]] [[pre]] paleo ⇔ [[pale]] ⇔ [[old]]
+# [[pro]] [[pre]] paleo ⇔ [[pale]] ⇔ [[old]]  
 𓍯𓏏𓈐 [[part]] पुराना purānā παλαιός palaiós  பழைய paḻaiya [[peculiar]] 古い ふるい furui פֿאַרלעגן farlegn  
 
 
@@ -151,7 +151,7 @@ my elder brothers
 જૂનું jūnũ vs young  
 տարեց tarecʿ vs 𒌉 TUR तरुण taruṇ / tinir tiny, young  
 
-# other
+# other  
 Hittite: 𒈪𒅀𒄷𒉿𒀭𒍝 (miyaḫuwanz) <<< motuʻa  
 
 стари́й (starýj)  

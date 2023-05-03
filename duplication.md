@@ -33,7 +33,7 @@ vs:
 
 𒀀𒀀 οὐ ohn ⇔ anti duplication ⇔ 𐀃𐀄 ?  
 
-𒅆𒅆 bad₅ ≈ beat in 𒅆𒅆𒅆𒅆	bad₅bad₅ “defeat”	#dabdû •beat (in battle)  [[dual]] [[duplication]]
+𒅆𒅆 bad₅ ≈ beat in 𒅆𒅆𒅆𒅆	bad₅bad₅ “defeat”	#dabdû •beat (in battle)  [[dual]] [[duplication]]  
 
-𒄵 ≈ part in 𒄵 ≈ 𒊳 ≈ 𒁉𒁉𒉘 	bir;bi-bi-re;bir9	dis-bir : disperse √part
-𒄵 𒊳 bir ≈ 𒊮 𒊶 𒊳	bir7;bir6;bir9 √part break
+𒄵 ≈ part in 𒄵 ≈ 𒊳 ≈ 𒁉𒁉𒉘 	bir;bi-bi-re;bir9	dis-bir : disperse √part  
+𒄵 𒊳 bir ≈ 𒊮 𒊶 𒊳	bir7;bir6;bir9 √part break  

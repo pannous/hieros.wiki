@@ -1,4 +1,4 @@
-𒌈 ᴴIB > hyper in 𒌈𒊏𒀸 [[fly]]
+𒌈 ᴴIB > hyper in 𒌈𒊏𒀸 [[fly]]  
 
 Hyper 𓇋 𓃀 𓀤  < [Super](Super) < چاپ cáp  
 
@@ -12,4 +12,4 @@ Hyper 𓇋 𓃀 𓀤  < [Super](Super) < چاپ cáp
 
 ფრიადი (priadi) ⇔ [[proto]]  
 
-𒅁 ˢIB in 𒉺𒅁 sab šap (ligature)  super > hyper
+𒅁 ˢIB in 𒉺𒅁 sab šap (ligature)  super > hyper  

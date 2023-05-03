@@ -1,11 +1,11 @@
-𒌉 #zihruti ≈ chird ≈ Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru
-𒌉 cul.de ≈ child
+𒌉 #zihruti ≈ chird ≈ Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru  
+𒌉 cul.de ≈ child  
 
-𒌉	banda₃ puny ≈ 𒌉𒁕	banda₃da tiny
-𒁀𒀭𒍝	ba-an-za	winzig Winzling "dwarf"
-𒁀𒍝 ba-za ba-ca ≈ pico pygmy "dwarf" <> poco 
+𒌉	banda₃ puny ≈ 𒌉𒁕	banda₃da tiny  
+𒁀𒀭𒍝	ba-an-za	winzig Winzling "dwarf"  
+𒁀𒍝 ba-za ba-ca ≈ pico pygmy "dwarf" ⇔ poco  
 
-𒍼 ⁿgi/tur [[nieder]] 
+𒍼 ⁿgi/tur [[nieder]]  
 
 𓈖 𓆓 𓋴 𓅪 niedjes nichtig [𓂜](𓂜) niedlich niedrig nidari #NDM nizar@P nikkā nicu 𓈖𓐍𓅪 (small) mikra! নিগনি (nigoni): [[mouse]]  
 𓈖𓐍𓅪 mnikra minicule  մուկ muk مشک mušk мы́шка mýška mouse 𓆓𓋴 小鼠 xiǎoshǔ  
@@ -33,4 +33,4 @@ other words for small:
 𓈖𓐍𓅪 nizar@Persian nikkā@Punjabi nicu@Sicilian => consistent with [PIE](PIE) genes in Egypt  
 
 
-𒉋	bil₂	sour	(to be)sour	bil	ଆମ୍ବିଳିଆ ambiḷia आंबट āmbaṭ ≈ amber hapu herb ≈ bar ປ້ຽວ piāu reverse 
+𒉋	bil₂	sour	(to be)sour	bil	ଆମ୍ବିଳିଆ ambiḷia आंबट āmbaṭ ≈ amber hapu herb ≈ bar ປ້ຽວ piāu reverse  

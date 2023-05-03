@@ -1,4 +1,4 @@
-# pro > par (equal [[pair]])
+# pro > par (equal [[pair]])  
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para  
@@ -7,7 +7,7 @@ Excessive prefix in myriad similar forms and meanings:
 
 𒋗𒌓 su-par "over the top" [[super]]  
 
-[[𒌓]] ≈pro… in 𒌓𒌌  u4-ul  "consent" approve #annu  con.sun™ 
+[[𒌓]] ≈pro… in 𒌓𒌌  u4-ul  "consent" approve #annu  con.sun™  
 
 [[𒌑]] ᵛúʳ ᶠú úᵛʳ ʷú  < [[pro]]verbs  𒉺  
 
@@ -15,13 +15,13 @@ Excessive prefix in myriad similar forms and meanings:
 
 [[𒉿]] PIᴿ in 𒉿𒊕𒋾 piʳsak-ti pro-sagt vorhersage "oracle"  
 
-[[𒊳]]	bir₉		(compound verb verbal element) 	
+[[𒊳]]	bir₉		(compound verb verbal element)  
 
 ρρρ pϱσ pros ⋍ plus + [[ρ]]  
 
 𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro first 	erst առաջին araxēn  𐘎 ZO super  
 
-[[𓋹]] pro > [[vir]] bio vita
+[[𓋹]] pro > [[vir]] bio vita  
 
 [[𓏤]] 1st [[𒀸]] [[aš]]  vs [[𓌡]] [𓌠](𓌠) (har)poone > one [[𓌠]] bone [𓄹](𓄹) vs 𓌟 [𓇑](𓇑)[[𓇓]][[𓇔]]  
 [[𓏤]] erst < first < bereshid בראשית > proto  
@@ -44,7 +44,7 @@ Excessive prefix in myriad similar forms and meanings:
 PU  𒊒 𓂋 pà  
 RUᵇ 𒊒 𓂋 RUⁿ rund [[𓅱]] RU[[™]] rotaᵐ  
 
-# PRO as verb !
+# PRO as verb !  
 
 amīcōs parāre ― befriend ⇔  pariō “to produce” and properus “ready”  
 PIE *per- “produce, procure, bring forward, bring forth” prepare provide furnish comparo apparō purpose  
@@ -92,7 +92,7 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 
 𓂝 𓊪 𓂋 𓐢 𓏜 | provide, equip (with), man (a vessel), aquire, incur (injury) | apropriate? offer aphuire aquire  
 
-# in [[Front]] < im Vor…
+# in [[Front]] < im Vor…  
 𓅓 𓄂 𓏤 mahir 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  ⇔ [[mayor]]  
 
 𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage 𒁍𒊑 buᵗri fodder 𐍆𐍉𐌳𐍂 fōdrą food pābulum ⇔ Fahr Fuhre?  
@@ -112,8 +112,8 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 ⇔  
 𒇙 bara6 bright brown? 𒇃 me.en 𒈨𒂗 "a color term"  
 
-𒀊𒌁  paršu < βρότος brótos ab-tir #abtir "gore" Brut > Blut blood
+𒀊𒌁  paršu < βρότος brótos ab-tir #abtir "gore" Brut > Blut blood  
 
-𓃀 𓏮 𓄿 𓏲 𓏮 𓀢 Pro… Boss 𒍀  ᵇušum #bašmu "first and foremost; noble;" #ašaredu erst aristo 
+𓃀 𓏮 𓄿 𓏲 𓏮 𓀢 Pro… Boss 𒍀  ᵇušum #bašmu "first and foremost; noble;" #ašaredu erst aristo  
 
-𒀀𒊏𒍪;𒁺𒍪;𒊏𒍪	a-ra-zu;ra₂zu;ra-zu	supplication	ᵖarazu	про́сьба prósʹba
+𒀀𒊏𒍪;𒁺𒍪;𒊏𒍪	a-ra-zu;ra₂zu;ra-zu	supplication	ᵖarazu	про́сьба prósʹba  
