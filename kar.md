@@ -97,3 +97,5 @@ A similar related sign 𓊖 to city 𓊕 is less ubiquitous and less stable but 
 
 𒇫 gurun₄ Alternative of 𒄧 gurun  
 
+lower town (Akkadian karum, where the Assyrian traders lived)
+

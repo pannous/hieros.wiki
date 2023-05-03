@@ -17,7 +17,9 @@
 𔘓 coeur ♡ ⇔ corn horn  
 𔗴 heart ⇔ 𔐛 head 𔐚 #FRONS forehead 𔐛  
 
-# affection
+𓄣 corement Kamin Kerzen Herz = Heiz-Organ 
+
+# affection [[care]]
 ἀγαπάω agapáō > אגב ʾḡḇ >  𐎀𐎅𐎁 ảhb > אָהַב ʾaháḇ  أَحَبَّ ʾaḥabba al'haba love  
 а-гәаҧха-ра (a-g°apxa-ra, “to like, wish, love”) гуапэ (g°āpă), Kabardian гуапэ (g°āpă, “nice, cordial, pleasurable”),  
 all three containing the Northwest Caucasian word for “heart”, Adyghe гу g° агəы	ɑɡəɨ  
