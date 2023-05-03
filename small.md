@@ -33,3 +33,4 @@ other words for small:
 𓈖𓐍𓅪 nizar@Persian nikkā@Punjabi nicu@Sicilian => consistent with [PIE](PIE) genes in Egypt  
 
 
+𒉋	bil₂	sour	(to be)sour	bil	ଆମ୍ବିଳିଆ ambiḷia आंबट āmbaṭ ≈ amber hapu herb ≈ bar ປ້ຽວ piāu reverse 
