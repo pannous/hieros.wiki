@@ -1,6 +1,19 @@
-# kiln  
+# kiln
 
-𒆠𒊒  ki-ru  کوره kure քուրա kʿura քուրայ kʿuray горн gorn kohó horno caldera “kiln” ⇔ cairn ⇔ cook  
+# tin worker "smith" 𒌣 simugᵗ
+ 
+𒈊 dinigᵒ₃ ≈ 锻工 duàngōng "smith"
+𒈊 dinigʳ₃ 𐎚𐎐𐎐𐎗 tannūrᵍ <> 𒁾𒉄 tabira 𒋼𒁉𒊒 te-bi-ru /tebīruⁿ/ Töpfer դարբին darbin smith 
+
+# kiln furnace oven
+𓏏 𓍔 𓄿 𓉐 | kiln | तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor
+𒈊 dinigʳ₃ 𒁲𒉌𒅅  ti-ni-ʒar •dinʒar तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor
+𒈊 dinigʳ₃ 𒁲𒉌𒅅  ti-ni-ig 𐎚𐎐𐎐𐎗 tnnr  تَنُّور tannūrᵍ "furnace, oven" תַּנּוּר tannūr تنور tanur танӯр tanür <
+𒈊 dinig₃ 𒁲𒉌𒅅  ti-ni-ig tahunga@Austronesian "kiln" ܐܲܬܘܼܢܵܐ āttuna ᏗᎦᏘᏗᎢ digatidii-
+𒈊 dinig₃ 𒁲𒉌𒅅  di-ni-ig dinig  kiln, furnace; air vent; smith, metalworker; 
+
+
+𒆠𒊒  ki-ru #kūru کوره kure քուրա kʿura քուրայ kʿuray горн gorn kohó horno caldera “kiln” ⇔ cairn ⇔ cook  
 𒆠𒊒  kiln, oven  
 
 𒆠𒉡𒉡     ki-nu-nu | brazier | kiln  
@@ -10,14 +23,14 @@
 
 𓂝 𓐍 𓊮  мангал mangal > مِنْقَل minqal ++++ > μαγκάλι magkáli > Kelle 𓐍 Teller  
 
-𓏏 𓍔 | kiln | 𒌋𒌅𒉡  u-tu-nu تون tun @PERS < ϫⲁϩⲛⲓ “oven” [[tech]]ne  
+𓏏 𓍔 | kiln | 𒌋𒌅𒉡  u-tu-nu  ܐܲܬܘܼܢܵܐ āttuna تون tun @PERS < ϫⲁϩⲛⲓ “oven” [[tech]]ne  
 𓏏 𓍔 𓄿 𓉐 | kiln | therme ⇔ Tűz [[𓍑]] 𓊮  
 𓏏 𓍔 𓄿 𓉐 | kiln | therme ⇔ [[charm]] Kamin ⲕⲁⲙⲓⲛⲟⲥ 🇬🇷 f. oven, furnace, kiln  
 𓏏 𓍔 𓄿 𓉐 | kiln | áith < भट्टा bhaṭṭā 𓉐 vs فَرْن farn:furnice fire  
 
 [[𓌨]]  
 
-𒆠𒊒  ki-ru kīru  
+𒆠𒊒  ki-ru kīru 𒄥𒄥 gur-gur /qurqurru/ гъукӏэ ğʷukʼe [[cook]]
 𒌋𒀜  gir   kīru >  
 
 kiln (for lime or bitumen)  
@@ -56,3 +69,5 @@ kiln (for lime or bitumen)
 
 𒊑𒁺𒊭𒆧𒃰𒋼  re-du ša kiš-kat-te  
 𒊑𒁺𒊭𒆧𒃰𒋼  remove from the kiln???  
+
+𒈊 dinig₃ kiln, smith nappašu;nappāhu  𒈾𒉺𒄷 na-pa-ḫu /nappāḫu/  𒈾𒍣𒆪 na-si2-ku /nāsiku/ smith

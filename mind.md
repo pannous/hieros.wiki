@@ -2,6 +2,8 @@
 
 [[𓄣]] [[ment]]  
 
+[[deem]] 𒁶𒈠 𒁆𒈠 dimma #ţēmu dämmer denk 
+
 [[𒂄]] #mindê ≈ 𓏠 𓈖 𓃒  𒂄 zu7 ≈ 𒍪 zu "sei" "as if" 𒐊𒄄𒅔 i.gi₄.in 𒂄 "then again" <> 
 
 𒀀 𒆳 a-mat mãt mind "will"

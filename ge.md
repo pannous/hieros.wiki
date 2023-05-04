@@ -59,3 +59,5 @@ compare: -ra -rɑ -iere
 Definative reanalysis between bud, पत्ता pattā पत्ती pattī (Blatt,phyth) and 𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus) !  
 
 𓎼 𓄿 𓃀 𓏏 | leaf | [[Ge]]Blätt  
+
+𒇺 GeLade > Kelle "ladle" ?

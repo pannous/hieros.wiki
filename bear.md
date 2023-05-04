@@ -1,6 +1,10 @@
 # bear ⇔ [ⲃⲁⲣⲟⲥ](heavy)
 
-𒊊 PIRIĜ [[𒊍]] ursa  
+󳧖 ≈ 𓃟 in 𓂧𓃀𓃯 ≈ djambšau 𓃟 𒈚𒂄  dim₃šah₂ "hippo"
+󳧖 ≈ 𓃯 in 𓂧𓃀𓃯  𒁕𒁍 da-buʳ דבא debā the Bear 𒈚𒋚 dim₃-šah ?
+
+𒊊 PIRIĜ 󳧖 ≈ 𓃟 pork 
+𒊍 ᵖursa ≠ 𓃗 ross 𒍽
 
 1. [[heavy]] burden  
 
@@ -48,7 +52,7 @@ Alviri-Vidari: پورسوغ (pursuğ) = Bär
 Ugaritic 𐎄𐎁 1. BärB ⇔ Bird=𐎄, ...  
 Ugaritic 𐎄𐎁 (d-b) :  
 Hebrew: דבא debā ܕܒܐ debo ድብ dəb  = Bär ⋍ דאבא (de’vā’) = Wolf (schlau) vs  
-Hebrew: דבא debā دبّ m debb Depp/Doof  
+Hebrew: דבא debā دبّ m debb Depp/Doof  𒈚𒋚	dim₃-šah ?
 Georgian: დათვი datvi ⋍ דבא  
 
 

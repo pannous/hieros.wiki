@@ -155,3 +155,5 @@ Mongolian: мод mod > wood 木的
 𒄑𒄷𒊓 tree ծառ t͡sɑrᵘⁿ green  
 
 𓋴𓆭 ash 𒀀 𒌁 eša "a fine flour" ⚠️
+
+𒄑𒁾𒊏𒀭	ĝeš'dub-ra-an	ĝunᵈiperⁿ juniperⁿ dubran	𐎄𐎔𐎗𐎐 dprn	#daprānu 

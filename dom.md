@@ -1,5 +1,8 @@
 [[𐁄]] DWO dad  دادور dâdvar դատավոր datavor dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  
 
+𒌑𒄑𒈪	dimuš "shelter"
+𒌑𒄑𒈪	dimuš "den, nest" dunkel 𒈪 [[dim]] dark 
+
 domus : house  𒀉𒁮 a.dam "habitation" domestic domos 
 dom : [[DON]] (river)lord  
 dom : [[DON]] 𓂞 give  

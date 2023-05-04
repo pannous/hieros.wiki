@@ -2,6 +2,9 @@
 𓎁
 𓊄 
 
+𓎁 ≠ 𓈝 𓅓 caminar 
+𓎁 ≈ 𓊄 zieh
+𓎁 ≈ 𓍿 𓎀 𓏔 𓏕
 
 𓍿 𓊃 𓋭 | tie on | zieh-fest 
 

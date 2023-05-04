@@ -13,6 +13,15 @@
 𔗈 Tiere ⇔ 𔖸 three 3 tarris@Luwian  
 [[𒅔]] gir12 	𒉾 gilim2 "Tier" animal animate:  
 
+𒁲 DI ≈ drome in dromedar 🐫 𒁲𒁉𒀉	ti-bi-id тибе tibe > deve "camel"(toe)
+𒁲 DI < 𓎁 𓊄 zieh #zj "go"
+
+𓎁 ≠ 𓈝 𓅓 caminar 
+𓎁 ≈ 𓊄 zieh
+𓎁 ≈ 𓍿 𓎀 𓏔 𓏕
+
+
+
 𒄷 ḪUʳ < Tier ?  
 
 𒌨 ḪUL hound  

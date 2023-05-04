@@ -13,6 +13,8 @@ Proto-Indo-European *gʷʰer- *wer- “to burn”, Hittite  (warnuzi) Slavonic �
 
 𒅆𒂟 gurum₂ charm "burn"
 
+charm > κάμινος káminos Kamin => 𓆎 
+
 
 𒀝𒈬 AK-MU charm ⲭⲣⲱⲙ burn  
 𒀝𒈬 AK-ŊU Agni अग्नि  

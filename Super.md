@@ -12,9 +12,9 @@
 
 𒍢 𒅕 ẒIᵖIR super sûr "against"  
 
-
 𒅁 ˢIB in 𒉺𒅁 sab šap (ligature)  super > hyper  
 
+𒉌𒌇 šûpû important
 
 [Kur](kur) G-B-R > C-P-R Super roots  
 

@@ -1,5 +1,7 @@
 # deem obdúmat [[DOM]] doom
 
+𒁶𒈠 𒁆𒈠 dimma #ţēmu dämmer denk deem
+
 𓄣𓏤  | think   | ment > vermeinen, vermuten  
 𓄣𓏤  | think   | ment > miettiä ⇔ ду́мати dúmaty уду́мати udúmaty обду́мывать obdúmyvat обду́мать obdúmat ⇔ deem !!  
 

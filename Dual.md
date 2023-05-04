@@ -1,5 +1,6 @@
-𓈋 2 double  < dabr ⋍ደብር ⋍ ⲧⲱⲩ tvr > tell 𓏏𓏏 󴄬  
+In Germanic the dual is lost but traces can be seen in the rare "R" plural
 
+𓈋 2 double  < dabr ⋍ደብር ⋍ ⲧⲱⲩ tvr 𒋛𒀀	diri 𓈋 > tell 𓏏𓏏 󴄬  
 
 2 dvał [𓈋](𓈋) dual duo dos 2 多 🌙 dale ᎣᏓᎸᎢ odalvi dził Tal دره dareh valley  
 dual [[𓏏]]𓏏 [[Teil]] 𓄜 𓄛 < [[tear]] [[track]] [[drag]]  
@@ -34,6 +35,11 @@ Provocative reading:  suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [
 A lost dual form is related to the old plural suffix  
 二 èr -er Haus => Häuser  child=>children  
 二 ni -en Straße => Strassen  
+
+𒁴𒁴 dim² Türme tower
+𒍘𒍘 du₉ دریغ dariğ Trauer #2*dun bědování دژوان dožvân
+𓁹𓁹 ⲓⲣⲓ,ⲓⲉⲣ eyer 2 Eier eye(s)   
+𓃀𓃀 पैर [[pair]] پیر perna Latin 󳠖  punro pa по পা pierna ⇔ 발 bal parsa [[𓄙]] Ferse √[[part]] πόρ pór
 
 
 All plural / dual forms -r -n -ti are present in Egyptian and confused:  

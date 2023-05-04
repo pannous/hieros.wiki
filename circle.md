@@ -325,6 +325,8 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 𒄒𒉺𒌅   kip-pa-tu kippatu •kirbaith  
 𒄒𒉺𒌅   circle, hoop, ring  
 
+ϭⲣⲱ ↔ ϭⲗⲟ surround
+
 𓂝 𓂋 𓆑 𓂬 | surround | #꜂rft orbit (Sun, Geb and Nut)  
 
 𓍲 𓈖 𓍢 𓏳 | encircle | schnuren / ø  

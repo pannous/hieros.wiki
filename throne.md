@@ -2,6 +2,8 @@
 
 𔕊 #throne 𐙪 ⇔ 𓇯 𔕒 𔕓 𔕋𔕌𔕍𔕎  ?  
 
+𒇯 DU₆ dais TI throne 𔖕 𔖔 𔑢 𓊌 #di'u 𒀭
+
 𓊨 𓏏 𓉐 | seat, throne, place, grounds (of house), department, office, storehouse, position, rank of official |  
 𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy ( 𓈎 TAR ⋍ QAR 𓏘 )  
 
