@@ -8,5 +8,11 @@
 
 [[𓂞]] DA √give  
 
+𒁕𒊑	da-ri	dari support		√dar = give	
+
 𒁕𒆷	dala; da-la	toleo@Swahili Teilen, stellen "sacrifice, offering"  
 𒁕𒆷	dala; da-la dar(bietung) 𐎄𐎁𐎈 dbḥ ضَحَّى ḍaḥḥā дарение darenie θύω thúō tarjous 𓊵 𓏏 𓊪 > Ha.Tavil ⇔ tuer:töten  
+
+𒁺;𒂵;𒉈;𒌤;𒅕;	de6;de₃;de₂;ir;	dar ≈ trag "carry"
+𒂵 ga give, carry
+𒉈

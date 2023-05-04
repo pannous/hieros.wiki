@@ -18,14 +18,15 @@ Uraeus – Rearing Cobra
 
 𓋙 Khepresh (blue crown or war crown) uraeus 	New Kingdom pharaohs in battle and ceremonies  
 
-𓄿 𓏏 𓆑 𓅂 | Atef-crown |  
+𓄿 𓏏 𓆑 𓅂 | Atef-crown | ዘውድ a'zäwd cepter
 𓄿 𓏏 𓆑 𓋚 | Atef crown | Athen?  
 𓄿 𓏏 𓆑 𓅱 𓁕 | Atef crown | 𓋚  
-
 
 𒆪 KUR ≠ [[𒂉]] DUR ⚠️ [[crown]] ⇔ [[throne]]  
 
 𒂇 𒂆  aga aga₃ᵒⁿ  "tiara, crown" #agûʳ.ᵒⁿ a crown  
+
+𒈦𒄘𒃼 ring crown dalla dallagù ≈ թագ tʿag tac таж taj تَاج tāj тид tid  ዘውድ zäwd cepter  #kamkammatu 
 
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s  

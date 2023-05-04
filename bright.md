@@ -9,6 +9,11 @@
 𓅱 𓃀 𓐍 𓏴 𓏛 | be bright | mBright  
 𓅱 𓃀 𓐍 𓏴 𓋳 | be bright | ⋍be bright  
 
+𒈦𒄘𒃼 ≈ 𒁇𒄘𒃼 bargùgarᵗ bright (=> 𒁓 bur  )
+
+bright as noun and verb:
+𒁔;𒆪	bur₂;bu7	light; to glow, shine
+
 𒌓 BIR2 [[bright]] BABBAR PER PAR PIR 𒎕 PIR 𒁖 PAR₃	
 𒁔 BÚR [[bright]], [[break]], [[part]], release  
 𒁑 = 𒁔 bulug₂ light 𒁔 BÚRᵘᵍ bright  

@@ -21,3 +21,10 @@ see
 𒊏𒅗𒋢 	to bind  ☑  
 
 𒉿𒌀𒌅 	cord, string
+
+
+𒆪 KUR ≠ [[𒂉]] DUR ⚠️ [[crown]] ⇔ [[throne]]  
+
+𒂇 𒂆  aga aga₃ᵒⁿ  "tiara, crown" #agûʳ.ᵒⁿ a crown  
+
+𒈦𒄘𒃼 ring crown dalla dallagù ≈ թագ tʿag tac таж taj تَاج tāj тид tid  ዘውድ zäwd cepter  #kamkammatu 

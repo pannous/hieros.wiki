@@ -76,3 +76,6 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 𓊪 𓈙 𓈖 𓏴 | (bones), separate (combatants), slice (bread) | potködlɩnɩ@Uralic ɨpetyaka pecete@Peru  
 
 𒀊 𒊒𒋢 ab-ru-su part, separate  
+
+𒁔;𒁓	bur₂;bur	free, release, ; to reveal; to spread out, cover	
+𒁔;𒁓	bur₂;bur 	buri ≈ free bur < √par™	#pašāru;šuparruru  separate

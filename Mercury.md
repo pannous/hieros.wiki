@@ -22,6 +22,7 @@ Mercury @ [[Mehrgarh]]
 
 [[𒂇]] MIR in 𒀀𒂇 a-mir emir emissar "messenger" <> Merkur 
 
+☿ ≈ 𒁮 in 𒁮𒃼	damʳgar₃ da'mercar merchant , trader !
 
 # ♀ & ☿
 𓃀 𓈖 𓅣 | 𓈖 𓃀 [[Nabu]] 𒀭𒀝 [[Venus]] [[reverse]] complement pair !  

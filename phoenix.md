@@ -150,3 +150,5 @@ Phoenix 凤 feng ⇔ 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan
 
 𓎡 𓆑 𓍘 𓅱 𓈉 | Crete !| Koufonisi (island) ⇔ Phoenitia  
 𓐍 𓏏 𓍔 𓄿 𓈉 | Hatti  
+
+𒁍 púˡ in palm 𒁍𒁍𒄿 date palm <> [[phoenix]]

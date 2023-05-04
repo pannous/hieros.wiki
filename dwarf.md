@@ -1,4 +1,4 @@
-# dwarf  
+# dwarf
 𓈖 𓈗 | dwarf | √nieder / Neger nano nain < νᾶνος nânos 난쟁이 nanjaeng'i ⇔ 男 nán гном hnom  
 𓈖 𓈗 | dwarf | mini minion  
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dwergh (germanic n⇔r shift) +++ √dwindle?  
@@ -8,7 +8,7 @@
 
 𓂧 / 𒁀 as article for 𓈖 𓎼 𓄔 𓀀 nigha nichtig √ nieder 𒀭𒍝 anca 𓂜 [[anti]]  
 
-# small  
+# small
 𒁀𒍝 ba-za ba-ca ≈ pico pygmy "dwarf"  
 𒁀𒀭𒍝	ba-an-za	puny winzig Winzling "dwarf"  
 𒁀𒀭𒍝	ba-an-za banza ⇔	𒌉	banda₃ puny ≈ 𒌉𒁕	banda₃da tiny  

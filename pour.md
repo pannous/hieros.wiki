@@ -1,4 +1,4 @@
-[[𓀆]]  
+𓀆  
 [𓀆](𓀆)  
 [𓃂](𓃂) [pour](pour)  
 [𓇅](𓇅) papyr  
@@ -21,3 +21,5 @@
 [[𓇲]] ਬਾਰਸ਼ bāraś   [[pour]]os @ boreal? beriesel?  
 
 vs [schütt](schütt)en  
+
+𒌤 #šapāku separate pour

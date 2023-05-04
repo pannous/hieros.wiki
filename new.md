@@ -10,6 +10,9 @@
 ⲙⲃⲉⲣⲓ    newly, recently  
 ⲛⲃⲉⲣⲓ    (ⲓⲣⲓ make) new , renew "neuern" 
 
+𒂕 eĝir gnior junior [[new]]
+
+
 𓄤 fair ≈ früh in 𓄤 𓀀 𓏥 | young men, recruits | прызыўні́к pryzyŭník
 𓄤 novair ≈ nova in 𓄤 𓀀 𓏥 навабра́нец navabránjec "recruits"
 

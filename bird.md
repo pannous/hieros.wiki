@@ -3,9 +3,14 @@
 𒉆 𒉅 ≈ 𒄷𒎕 🦗 bir₅ bur₅ 𒎕 PIR₂ praying mantis ⇔ bird  
 𒊻 bazbazₓ bazbaz 	𒊺𒄷𒄷 ba-ba-za #paspasu bibad.mušen 𒊺𒄷𒌉𒄷  	"a bird"  
 
+𒇡 buru₁₅ 𓅨 𓅩 very broad : bird 𒋧 swarm
+
 𒉢𒁓 buru4 	  	bird of prey ( 𒁓 BUR )  
 𒉢𒅕 buru15 	 	bird of prey  
 𒉢𒁓𒄀𒄷 buru4-sig17 'burusig  < 𒀉𒉢𒁓𒄀𒄷 a2-buru4-sig17 mušen  "a bird"  
+𒉢𒁓𒂂	buru₄dugud	flock	(of crows) 	burudugud		
+
+𒉅𒄷	ˢburu₅ sparrow #işşᵇūru 𓅨 𓅩 𓅪 𓅫
 
 [[missing]] __ bibra ≈ 𒋙𒋗 ≈ 𒋙𒆦·𒐀 piper bird  
 
@@ -16,8 +21,13 @@
 𓅭𓏏 πετεινόν **piteri** ɸatar പറവ  పిట్ట (piṭṭa®) putnys Puten Puter [bird](bird) 𓊪[Tier](Tier)  
 
 
+𒆤𒄷𒄷 buru6 mušen •kite
 
-# Tier  
+𒄖𒌫𒄷 gu-ur₂ crow
+
+
+
+# Tier
 𓅂 tyw طير (ṭīr) ܛܝܪܐ (ṭayrâ) طَائِر (ṭāʾir) тиртя (tirtya) 鳥 とり tori  [Tier](Tier) = bird >  
 tɕiau चिड़िया (ciṛiyā)  鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu > guirá madár  
 цъиу c’iw @ Ossetian < Skythian  
@@ -113,7 +123,7 @@ G47	|[𓅷](𓅷)	|TA	|phain.chick (man)
 G54	|[𓅾](𓅾)	|snD	|Ganter  
 H2	|[𓆀](𓆀)	|pq	|beak  
 
-# extended  
+# extended
 󳮮 󳮯 󳮰 󳮱 󳮲 󳮳 󳮴 󳮵 󳮶 󳮷 󳮸 󳮹 󳮺 󳮻 󳮼 󳮽 󳮾 󳮿 󳯀 󳯁 󳯂 󳯃 󳯄 󳯅 󳯆 󳯇 󳯈 󳯉 󳯊 󳯋 󳯌 󳯍 󳯎 󳯏 󳯐 󳯑 󳯒 󳯓 󳯔 󳯕 󳯖 󳯗 󳯘 󳯙 󳯚 󳯛 󳯜 󳯝 󳯞 󳯟 󳯠 󳯡 󳯢 󳯣 󳯤 󳯥 󳯦 󳯧 󳯨 󳯩 󳯪 󳯫 󳯬 󳯭 󳯮 󳯯 󳯰 󳯱 󳯲 󳯳 󳯴 󳯵 󳯶 󳯷 󳯸 󳯹 󳯺 󳯻 󳯼 󳯽 󳯾 󳯿 󳰀 󳰁 󳰂 󳰃 󳰄 󳰅 󳰆 󳰇 󳰈 󳰉 󳰊 󳰋 󳰌 󳰍 󳰎 󳰏 󳰐 󳰑 󳰒 󳰓 󳰔 󳰕 󳰖 󳰗 󳰘 󳰙 󳰚 󳰛 󳰜 󳰝 󳰞 󳰟 󳰠 󳰡 󳰢 󳰣 󳰤 󳰥 󳰦 󳰧 󳰨 󳰩 󳰪 󳰫 󳰬 󳰭 󳰮 󳰯 󳰰 󳰱 󳰲 󳰳 󳰴 󳰵 󳰶 󳰷 󳰸 󳰹 󳰺 󳰻 󳰼 󳰽 󳰾 󳰿 󳱀 󳱁 󳱂 󳱃 󳱄 󳱅 󳱆 󳱇 󳱈 󳱉 󳱊 󳱋 󳱌 󳱍 󳱎 󳱏 󳱐 󳱑 󳱒 󳱓 󳱔 󳱕 󳱖 󳱗 󳱘 󳱙 󳱚 󳱛 󳱜 󳱝 󳱞 󳱟 󳱠 󳱡 󳱢 󳱣 󳱤 󳱥 󳱦 󳱧 󳱨 󳱩 󳱪 󳱫 󳱬 󳱭 󳱮 󳱯 󳱰 󳱱 󳱲 󳱳 󳱴 󳱵 󳱶 󳱷 󳱸 󳱹 󳱺 󳱻 󳱼 󳱽 󳱾 󳱿 󳲀 󳲁 󳲂 󳲃 󳲄 󳲅 󳲆 󳲇 󳲈 󳲉 󳲊 󳲋 󳲌 󳲍 󳲎 󳲏 󳲐 󳲑 󳲒 󳲓 󳲔 󳲕 󳲖 󳲗 󳲘 󳲙 󳲚 󳲛 󳲜 󳲝 󳲞 󳲟 󳲠 󳲡 󳲢 󳲣 󳲤 󳲥 󳲦 󳲧 󳲨 󳲩 󳲪 󳲫 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 󳲸 󳲹 󳲺 󳲻 󳲼 󳲽 󳲾 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 󳳆 󳳇 󳳈 󳳉 󳳊 󳳋 󳳌 󳳍 󳳎 󳳏 󳳐 󳳑 󳳒 󳳓 󳳔 󳳕 󳳖 󳳗 󳳘 󳳙 󳳚 󳳛 󳳜 󳳝 󳳞 󳳟 󳳠 󳳡 󳳢 󳳣 󳳤 󳳥 󳳦 󳳧 󳳨 󳳩 󳳪 󳳫 󳳬 󳳭 󳳮 󳳯 󳳰 󳳱 󳳲 󳳳 󳳴 󳳵 󳳶 󳳷 󳳸 󳳹 󳳺 󳳻 󳳼 󳳽 󳳾 󳳿 󳴀 󳴁 󳴂 󳴃 󳴄 󳴅 󳴆 󳴇 󳴈 󳴉 󳴊 󳴋 󳴌 󳴍 󳴎 󳴏 󳴐 󳴑 󳴒 󳴓 󳴔 󳴕 󳴖 󳴗 󳴘 󳴙 󳴚 󳴛 󳴜 󳴝 󳴞 󳴟 󳴠 󳴡 󳴢 󳴣 󳴤 󳴥 󳴦 󳴧 󳴨 󳴩 󳴪 󳴫 󳴬 󳴭 󳴮 󳴯 󳴰 󳴱 󳴲 󳴳 󳴴 󳴵 󳴶 󳴷 󳴸 󳴹 󳴺 󳴻 󳴼 󳴽 󳴾 󳴿 󳵀 󳵁 󳵂 󳵃 󳵄 󳵅 󳵆 󳵇 󳵈 󳵉 󳵊 󳵋 󳵌 󳵍 󳵎 󳵏 󳵐 󳵑 󳵒 󳵓 󳵔 󳵕 󳵖 󳵗 󳵘 󳵙 󳵚 󳵛 󳵜 󳵝 󳵞 󳵟 󳵠 󳵡 󳵢 󳵣 󳵤 󳵥 󳵦 󳵧 󳵨 󳵩 󳵪 󳵫 󳵬 󳵭 󳵮 󳵯 󳵰 󳵱 󳵲 󳵳 󳵴 󳵵 󳵶 󳵷 󳵸 󳵹 󳵺 󳵻 󳵼 󳵽 󳵾 󳵿 󳶀 󳶁 󳶂 󳶃 󳶄 󳶅 󳶆 󳶇 󳶈 󳶉 󳶊 󳶋 󳶌 󳶍 󳶎 󳶏 󳶐 󳶑 󳶒 󳶓 󳶔 󳶕 󳶖 󳶗 󳶘 󳶙 󳶚 󳶛 󳶜 󳶝 󳶞 󳶟 󳶠 󳶡 󳶢 󳶣 󳶤 󳶥 󳶦 󳶧 󳶨 󳶩 󳶪 󳶫 󳶬 󳶭 󳶮 󳶯 󳶰 󳶱 󳶲 󳶳 󳶴 󳶵 󳶶 󳶷 󳶸 󳶹 󳶺 󳶻 󳶼 󳶽 󳶾 󳶿  
 
 𒇻𒁍𒌓𒉣𒄷 udu-bu-adab [[mušen]] “a bird”  

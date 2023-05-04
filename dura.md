@@ -5,8 +5,12 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 𓊽 𓏏 [[dura]]tion
 
 𒁺𒊒 	du-ru dura 	eternity, permanence  
+𒁺𒊑 du-ri eternal
+𒁕𒊑 da-ri eternal
 𒁕𒊒 	da-ru [[dura]] eternal, lasting  
+𒁕 𒌷 da-ri₂ Daur
 𒁕𒊏𒀀𒋾 da-ra-a-ti darāti duraty eternal duration  
+
 
 𒁍 GID₂ great : to be long #ᵈarkum #ᵈarākum (“long”) 
 𒁍𒁕 SIR.DA #ᵈaraku  𒀀𒋆𒌅 a-rik-tu arc length

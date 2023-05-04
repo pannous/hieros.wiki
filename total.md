@@ -2,12 +2,15 @@
 
 𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali
 
+𒁕 ta₂da in 𒁕𒃶 totality 𒃶 GAN ganz [[con]] 𒃶 KÁM [[com]]
+
 𔖞 TALA/TAL total  
 𔖞 kall ka-ru @ LINEAR-A ⇔  
 𔖝 all #OMNIS  ⇔  
 𔔼 pan πάντοτε  
 
 [[𓎟]] [[𓆴]] πάντοτε always, at all times ⇔ [[tit]]  
+
 
 العداد iladad [[total]] = [[numbers]]  
 𒁕𒀜𒈪 da-ad-mi  

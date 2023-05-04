@@ -6,6 +6,11 @@
 [[𓃝]] bock  
 [[𓄇]] panther  
 
+[[𒁇]] BAR [[𓃀]] ⇔ b  
+[[𒁁]] bad, badr /bař/  
+[[𒑙]] 𒆯  
+
+
 𓃀 _? 𓅣  Venus /Ba'ah/ later form [[Ba]] ???  
 𓃀 𓈖 𓅣 Venus ≈ [[phoenix]]  
 

@@ -4,6 +4,8 @@
 
 [[𒁁]] /bař/ brachio brought  
 
+𒁍𒌓𒁇	BU-UD-bar	impure (male)	bu'udbar	but-pure bad¬pure #amēlu haršu 
+
 𒅆𒅆 BAD₅.BAD₅ dibat > defeat  
 
 𒆠𒆗 bad4 [[Beith]] apītu petra "hard ground"  

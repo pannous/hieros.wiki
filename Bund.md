@@ -2,6 +2,7 @@ Band Bund
 
 strong PIE [[Eurasian]] root for group affinity  
 
+
 [[𓊹]] Bander > banner بنديرة bandēra  
 [[𓇩]]   bundles ⇔ fascies  
 
@@ -25,8 +26,6 @@ strong PIE [[Eurasian]] root for group affinity
 
 𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | nature-Bund? ⇔ နယ်မြေ nai-mre  
 
-
-
 𓅱 𓈅 𓏤 district  
 
 𓃀 𓂝 𓈖 𓏏 𓅿 | neck | Bund/boyun@Turk neck… 𓈖𓅘𓎛𓃀𓄹𓏏 nḥbt 𓅘  
@@ -35,3 +34,5 @@ strong PIE [[Eurasian]] root for group affinity
 
 ⲙⲟⲣⲥ     f. bundle, girdle used as purse mBörse  
 ⲙⲏⲓⲣⲓ, ⲙⲟⲩⲣ  f. bundle  
+
+𒌉 [[kin]]der <> Bund in 𒁮𒌉𒁕	damᵘban₃da	wife	

@@ -4,6 +4,8 @@ Teil [[2]] [[dual]] entzwei
 
 𒍮 thigh tuǐ 腿 Taille Teil 𒍮  
 
+𒊑 dal Teil 𒊑 Reihe row
+
 𒁕 𒇻𒌑 dalû דָּלָה dālā draw water  
 
 𒀉𒉿 a2tal2 a'tal [SPREAD]  "'to spread the arms'" 

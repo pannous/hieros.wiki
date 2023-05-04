@@ -27,6 +27,10 @@ Superroot connected to binding contracts, marriages, markets, meters and [[word]
 
 𓅓 𓂝 𓃭 𓏤 𓎡 … 𓏲 𓍘 𓇋 𓆱 [[𓌝]] @ market
 
+market merchants messengers @ [[mercury]]
+☿ ≈ 𒁮 in 𒁮𒃼	damʳgar₃ da'mercar merchant , trader #tamkāru 
+
+
 𓂄  
 𓂅  
 𓂆  

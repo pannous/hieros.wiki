@@ -53,3 +53,5 @@ The Egyptians appear to have used a purely lunar calendar prior to the establish
 𓍯 𓐍 𓇇 | flood | wr-kr ⇔ water? 𓇉 𓄿 𓇋 𓇋 𓏏 𓈗 𓍇 𓏌 𓇋 𓇋 𓈘 schwartz zwroid  
 𓎔 𓎛 𓈙 | inundate (land) | gärten.. / flowher / floodher / nähren  
 𓎛 𓅓 𓎔 | inundate (land) | CANAL √drome?  
+
+𒂘;𒄦;𒆳 buru14;gur7;gur16 summer, harvest  buru vs  𓉐 𓂋 𓏏 𓇳 (Frühjahr, before harvest!) #ebûru 

@@ -106,3 +106,7 @@ dark ⇔ Dreck @ [[track]]
 𒍪𒈬𒊌 /sumug/ smog "darkness"
 
 abbununnu  [DARK DAY]  𒌓𒄷𒄭𒉣  abbununnu  "dark day" #ūmu da'mu dämmer dim dark noon nong 
+
+
+# [[dunkel]] ≈ dim ≈ [[dark]] 𓆎 chamber
+𓎡 𓄿 𓊪 𓏲 | crocodile | champsai 𒁮𒋚 dam-šah تمساح tamsãh ⲉⲙⲥⲁϩ 𓆎 𓅓 𓊃 𓎛 𓆊 
