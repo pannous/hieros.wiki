@@ -56,3 +56,17 @@
 
 𒍠 ZAG ceght cept 𓁷 “forehead, front”
 
+
+# pair < [[part]]
+𓃀 ⲫⲁⲧ ⋍ ⲣⲁⲧ [p](ⲣ)rat  
+𓃀 پیر pair | Urdu  
+𓃀 पैर [[pair]] | Hindi  
+𓃀 perna Latin  => pierna Spanish  
+
+𒂍𒉺𒈾 	e₂paʳna	perna > pair, front	
+𒂊𒉺𒈾 	e-paʳna
+𒂊𒁀𒀭 	e-baʳan
+𒂍𒁀𒀭 	e₂baʳan 	
+𒂍𒁀   	e₂baʳ a-pair
+
+𒋰 dab₂ #tāpalu doppel [[double]] •di-pair

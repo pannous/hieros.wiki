@@ -5,6 +5,9 @@ Central root of a many-branched linguistic tree:
 [[drag]] [[trag]]  
 dice [[duce]] dào 道 doceō teach docket **docu**ment [[token]] < [[take]] < **trag** **[[track]]** 道 > [[𓈍]] [[tag]] 𓏴 > ✓ tick ticket ⇔ [[title]] [[tablet]] tread treat tret tram trample 𓇼 𓏏 𓇳 Tag [[𒌓]]?  
 
+𒁺𒍑 du-us₂ 𒄭𒍑 du₁₀us₂ ≈ τρίβος tríbos track? <> friend
+
+
 track *dorga  доро́га doróha 도로 doro [[road]] reversed  
 
 tract ⇔ direct [[𓂧]] 𓏏 𓏤  

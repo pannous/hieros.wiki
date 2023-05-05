@@ -13,12 +13,13 @@
 𓊡 𓏲 •wind < [[bent]] in 𓃀 𓏏 𓊡  
 𓏃 𓈖 𓏏 𓊝 sail upstream, travel southward ⇔ 𓋴 𓊪 𓈖 𓂝 𓊛  spinᵈ  
 
-
 𒇥 bu₄  
 𒇧 bu₅  √pust  
 𒇧 bul  "blow"  
 𒇡 bul₅ [[blow]]  
 𒇌 bun Böen [[wind]] 𒅎 𒇌 𒇍 𒇎  
+
+𒅎𒇌 oven vent < wind 
 
 # tornado
 𓊡 𓏲 #ṯꜣw 𒅎 TU tahoː@Brahui #ṯꜣw •thawa? тӧв töv@Uralic tuul Karelian: tuuli √turn? tornado  

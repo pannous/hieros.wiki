@@ -1,8 +1,12 @@
 [[𓏏]] [[𓏏]] [[𓏝]] total  
 
+𓈋 [[toTal]]ity 
+
 𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali
 
 𒁕 ta₂da in 𒁕𒃶 totality 𒃶 GAN ganz [[con]] 𒃶 KÁM [[com]]
+
+𒂉 dur ≈ 𓈋 toTal < todar 𓎛 𓇳 𓎛 tarata duratio todos
 
 𔖞 TALA/TAL total  
 𔖞 kall ka-ru @ LINEAR-A ⇔  
@@ -46,3 +50,5 @@ from tōtus “all, whole, entire”, of unknown origin. Perhaps related to Osca
 
 ⇔ moribund mortals = man  
 ⇔ totem clan titles  
+
+𒂉 ضَرَطَ ḍaraṭa = toot ≈ tout 

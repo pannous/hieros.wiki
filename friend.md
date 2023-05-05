@@ -1,3 +1,10 @@
+𒁺𒍑𒊓  	du-us₂sa dost "2ⁿᵈ" friend
+𒌅𒍑𒊓 	du₂us₂sa dost "2ⁿᵈ" friend
+𒄭𒊓     	du10-sa  dost "2ⁿᵈ" friend
+𒄭𒍑𒊓  	du10-us₂sa dost "2ⁿᵈ" friend @ 𒄭𒍑 Dusche / τρίβος tríbos track/path/bath
+
+𒀲𒅆𒂠;𒀲𒅆𒂠·(𒀲𒅆𒁳)	dusu₂;dusu x (|ANŠE.IGI.DIB|)	equid	donkey	
+
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” 𓅓 𓋴 𓀙 κουνούπι kounoúpi 𓐍 𓈖 𓌰 euphemism :  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | con[[opus]] ⋍ comrade  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con AMIGO 𓌰 𓅓 𓋴 𓁒 𓀀 ⇔ a'Mücke ⇔ amicare [[𓌸]] 𓂋  

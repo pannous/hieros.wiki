@@ -1,9 +1,12 @@
 # kiln
 
+𒅎𒇌 oven ≈ vent [[wind]]
+
 # tin worker "smith" 𒌣 simugᵗ
  
-𒈊 dinigᵒ₃ ≈ 锻工 duàngōng "smith"
-𒈊 dinigʳ₃ 𐎚𐎐𐎐𐎗 tannūrᵍ <> 𒁾𒉄 tabira 𒋼𒁉𒊒 te-bi-ru /tebīruⁿ/ Töpfer դարբին darbin smith 
+𒈊 dinigʳ ≈ DINGIR 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] 
+𒈊 dinigʳ 𐎚𐎐𐎐𐎗 tannūrᵍ tannour <> 𒁾𒉄 tabira 𒋼𒁉𒊒 te-bi-ru /tebīruⁿ/ Töpfer դարբին darbin smith 
+𒈊 dinigʳ ≈ 𒅎𒇌 duruna₂ 𒅎𒋾𒉡𒌨 ti-nu-ur #tinûru tannour ∋ [[tin]]
 
 # kiln furnace oven
 𓏏 𓍔 𓄿 𓉐 | kiln | तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor
@@ -71,3 +74,5 @@ kiln (for lime or bitumen)
 𒊑𒁺𒊭𒆧𒃰𒋼  remove from the kiln???  
 
 𒈊 dinig₃ kiln, smith nappašu;nappāhu  𒈾𒉺𒄷 na-pa-ḫu /nappāḫu/  𒈾𒍣𒆪 na-si2-ku /nāsiku/ smith
+
+𒈊 dinigᵒ ≈ 锻工 duàngōng "smith" < s'mitin' in 𒅎𒋾𒉡𒌨 ˢmi-ti-nu-ur #tinûru

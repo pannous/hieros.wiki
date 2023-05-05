@@ -9,6 +9,13 @@ Bronzen alloys developed slowly and gradually by first selecting harder [[copper
 𒀭𒈾𒆪 	an-na-ku ≠ Nickel  
 𒀭𒈾𒆪 	lead, tin  
 
+𒈊 dinigʳ ≈ DINGIR 𒀭𒈾 ⲑⲣⲁⲛ tin [[kiln]] furnace
+𒈊 dinigʳ 𐎚𐎐𐎐𐎗 tannūrᵍ tannour <> 𒁾𒉄 tabira 𒋼𒁉𒊒 te-bi-ru /tebīruⁿ/ Töpfer դարբին darbin smith 
+𒈊 dinigʳ ≈ 𒅎𒇌 duruna₂ 𒅎𒋾𒉡𒌨 ti-nu-ur #tinûru tannour ∋ [[tin]]
+
+# kiln furnace oven
+𓏏 𓍔 𓄿 𓉐 | kiln | तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor
+
 Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [[𒋾]] since ancient times.  
 
 𒁷 TIN < ⲑⲣⲁⲛ stern:σίτερος:stanna [Ištar](Isis) [𓊨](𓊨)[𓏣](𓏣)  < ♀[𓋹](𓋹) Θankh > Zink > אָנְכָא ānḵā नाग 𒀭𒈾 anaku > nāgá [𓊖](𓊖) [[nagar]]  
