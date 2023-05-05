@@ -16,6 +16,7 @@
 [[𒁲]] DI 
 [[𒉌]] DIG 
 [[𒌇]] TUK 
+[[𒌉]] DUMU Tom توم tōm in 𒌉𒋰 Θωμᾶς توأم tawʔam تَوْأَم tawʔam תאמא "twin"
 [[𒀭]] dingir •Twinger <> andro [[𓊹]] #nTr
 
 𒅆𒈾 	ši-na •zwin שני shnai  

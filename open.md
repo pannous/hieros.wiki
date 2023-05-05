@@ -1,6 +1,6 @@
 [𓍏](𓍏)  ⲁⲟⲩⲱⲛ ouphvn/apourwn open  
 𓅱 𓊪 [[𓄋]] | open| open up #wp  
-𓄋 𓊪 𓏴 | open, open up, inaugurate, part, separate, divide, judge, discern, distinguish, take|  
+𓄋 𓊪 𓏴 | open, open up, inaugurate, part, separate, divide, judge, discern, distinguish, take| #paţāru  
 [[𒀊]] ap open…  
 𒀊𒌅 	ap-tu apertūra (window) opening, overture  
 𒀀𒁍 	a-pu 1. open, hole, opening in the ground 2. father  

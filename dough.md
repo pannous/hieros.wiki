@@ -6,6 +6,7 @@
 𓂧 𓈎 𓌽 | flour, powder | 
 𓂧 𓈎 𓂷 𓈓 | flour, powder |  
 
+𒂃 duh 𓏏𓏏 dough 𓏏𓏏 bran™ 𒈭𒄷 dah-hu
 
 𒉌𒌅 	dik-tu dough  
 

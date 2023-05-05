@@ -1,4 +1,5 @@
-# dense дэнс dēnsus PIE *dens- (“thick, dense, massive”).  
+# dense дэнс dēnsus PIE *dens- (“thick, dense, massive”).
+
 𓂧 𓈖 𓋴 𓍖 𓊌 þungur tungur tung dank "heavy"  
 𓂧 𓈖 𓋴 𓍖 𓊌 þyngd дэнс dense = weight(y) dank   ⇔ жин jin težina тегло́ tegló dagsen ?  
 𓂧 𓈖 𓋴 𓍖 𓏜  წონა čˀɔnɑ… ˈt͡sɑnəɾ ծանր canr წონა c̣ona (•con…?) Armenian ∈ PIE ⇔ 𓎷 cone stone cân nặng trọng lượng 重量  
