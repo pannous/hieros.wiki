@@ -102,7 +102,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?  
+# RE prefix indicating reading direction vs [[µ]] ?
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
@@ -213,3 +213,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒊏𒌅  ra-ṭu √rota toru труба́ trubá > tube  
 𒊏𒌅  pipe  
 
+
+𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 ennam "what"

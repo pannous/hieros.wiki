@@ -4,7 +4,7 @@
 𓂠 𓏏 𓁐  [[mother]]  
 
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
-𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  
+𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆	ennam "what"
 
 𒈨;𒈨𒀀;𒈨;𒈠𒀀;𒈠𒀀𒀀 me;me-a;ma6;ma-a;ma-a-a mea mā where?, whither?
 
@@ -14,6 +14,8 @@
 
 [[𓂜]] manu ≠ 𓇋 𓏠 𓈖 𓊿 amen = right !  
 
+
+𓂠 𓂟 𓀀 𒌣 umun Amun  "ruler" [[rex]] 𒅇𒈬𒌦 u₃-mu-un Ammon √regal
 𓇋 𓏠 𓈖 𓊿 | right(hand) | 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
 𓇋 𓏠 𓈖 𓊿 | right(hand) | 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
 

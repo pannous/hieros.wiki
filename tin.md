@@ -3,15 +3,16 @@ Bronzen alloys developed slowly and gradually by first selecting harder [[copper
 [[𒍐]] tu₃ tin
 
 𒀭 ⲑⲣⲁ •DRAᵒⁿ  𓇳 sundra ⇔ 𒀭 starn [[𓇼]]  
-𒀭𒈾 ⲑⲣⲁⲛ [[tin]] ⇔ stern  
-𒀭𒈾 ᴰna tina “tin” < ⲑⲣⲁⲛ ! ⇔ DINGIR dinar?  
-
-𒀭𒈾𒆪 	an-na-ku ≠ Nickel  
-𒀭𒈾𒆪 	lead, tin  
+𒀭𒈾 ⲑⲣⲁⲛ [[tin]] ⇔ stern tran? 
+𒀭𒈾 ᴰna tina “tin” < ⲑⲣⲁⲛ! ⇔ DINGIR dinar :  
 
 𒈊 dinigʳ ≈ DINGIR 𒀭𒈾 ⲑⲣⲁⲛ tin [[kiln]] furnace
 𒈊 dinigʳ 𐎚𐎐𐎐𐎗 tannūrᵍ tannour <> 𒁾𒉄 tabira 𒋼𒁉𒊒 te-bi-ru /tebīruⁿ/ Töpfer դարբին darbin smith 
 𒈊 dinigʳ ≈ 𒅎𒇌 duruna₂ 𒅎𒋾𒉡𒌨 ti-nu-ur #tinûru tannour ∋ [[tin]]
+
+
+𒀭𒈾𒆪 	an-na-ku ≠ Nickel  
+𒀭𒈾𒆪 	lead, tin  
 
 # kiln furnace oven
 𓏏 𓍔 𓄿 𓉐 | kiln | तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor

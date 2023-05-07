@@ -11,6 +11,9 @@
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ  
 𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian  
 
+𓂠 𓂟 𓀀
+𒌣 umun Amun  "ruler" [[rex]] 𓇋 𓏠 𓈖 𓅆 right(hand) 𒅇𒈬𒌦 u₃-mu-un Ammon 
+
 者 もの mono person (Synonym: 人 hito )
 
 𒋝𒊒 zík-ru 𓊃 𓇋 𓀀 Zeuger [[sir]] "man"  

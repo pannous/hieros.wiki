@@ -5,6 +5,8 @@
 
 𒌫 ÚR weir ᵛur₂ weir ⲉⲓⲟⲟⲣ ⲓⲟⲣ ᵛior [[river]] [[rhein]] RU [[𒊒]]  ⇔ fjord 𓈘 ᵛiorod 𓈐 via [[road]]  
 
+𒆜 casa-calla
+
 𓍯𓄿𓏏𓈐 ᵍroad > 𓍯𓏏𓈐 ὁδός hodós 𓈘  
 [𓈐](𓈐)  󴂬 󴂭 󴂮 󴂯 󴂰 󴂱 󴂲 󴂳 󴂴 󴂵 󴂶 󴄝 󴄞 󴄟 󴄠 󴄡 󴄢 󴄣 󴄤 󴄥 󳽻 󳽼  
 [[𒊒]] round radians 𓏹 󴩛  𒊒𒁺 rudu "chariot" @ road  

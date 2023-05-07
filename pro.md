@@ -17,6 +17,9 @@ Excessive prefix in myriad similar forms and meanings:
 
 [[𒊳]]	bir₉		(compound verb verbal element)  
 
+𒂍 por™ ≈ 𒂊 •bar 
+
+
 ρρρ pϱσ pros ⋍ plus + [[ρ]]  
 
 𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro first 	erst առաջին araxēn  𐘎 ZO super  

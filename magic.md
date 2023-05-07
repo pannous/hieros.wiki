@@ -1,7 +1,7 @@
 𒅶	KA× ME+GI "magic" ≈ emeĝarₓ |KA×(ME.GAR)|
-𒅴𒃻 KA×ME+GAR ≈ 𒂊𒈨𒃻 e-me-ĝar emeĝarₓ "Magier"
+𒅴𒃻 KA×ME+GAR ≈ 𒂊𒈨𒃻 e-me-ĝar emeĝarₓ "Magier" vs 𒅴𒂠 emeĝir "Sumerian"
 
-emeĝarĝarₓ  (|KA×(ME.GAR.GAR.RA)|)
+emeĝarĝarₓ  (|KA×(ME.GAR.GAR.RA)|) Magierer
 
 მაგია magia
 մոգություն mogutʿyun

@@ -16,7 +16,6 @@
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓  
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
-
 🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
 🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar #uskāru ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 
@@ -223,3 +222,5 @@ arma- (moon) [Hittite arma-] ⇔ һара hara[[ma]] آی.ماہ ay.máh jꜥḥ
 
 
 𒌓𒊬  u4-sakar usakar  "crescent moon; moon; crescent-shaped object; semi-circular line; half wheel" #uskāru ;  warhu  
+sîn ≈ scend in 𒇯𒁺 ed₃ 𒌗𒁺 ascend ➙ crescend descend
+

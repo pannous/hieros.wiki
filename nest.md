@@ -2,7 +2,7 @@
 
 𓊃 𓈙 𓏮 𓅹  |  nest | zhnízdo Genist  
 𓊃 𓈙 𓈙 𓅹 | nest| •cynesšos #qinnuˢ [[𒇦]] [[𒆼]] 𒀊𒋭 <> [[kin]]
-𓊃 𓈙  | nest| cynester Genist  
+𓊃 𓈙  | nest| cynester Genist 𒂷𒁲 gnes.di knosso nest 
 𓈙 𓈙 𓅸 | nest | 𓈙 = [[𒎎]] NA(Tᶥ) [[𒉌]][[𒌓]] NI+zT nît ⇔ nation  
 𓈙 𓈙 𓉐 | nest | petr(stone) :  
 𓅸𓉐 | nest|ბუდე Bude [[𓉐]] pesä আবাস abaś բույն buyn (nest)  

@@ -19,6 +19,10 @@ adam ⇔ red crown
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ  
 𓊿 West 𓋀𓏏𓏏𓈉 ⇔ mount?  
 
+
+𒌣 umun Amun "lord; master; ruler" [[rex]] 𓇋 𓏠 𓈖 𓅆 right(hand)
+𒅇𒈬𒌦 u₃-mu-un Ammon "lord; master; ruler"
+
 𒃞 men •gmen g+m+en ᵍammon Amun
 𒃞 ᶠera₃ [[Führer]]
 

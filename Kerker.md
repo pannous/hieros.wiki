@@ -19,6 +19,10 @@ cárcere কারাগার karagar کاراگار kārāgār  சிறை c
 
 𓊨 ϣⲧⲉⲕⲟ šteko ⇔ Stätte Stadt city  
 
+𒂍𒃲	e₂gal	prison	
+𒂍𒄖𒆷	e₂gu-la	egula	Kuhle Kerker	"prison"
+𒂍𒂠	e₂EŠ₂	por.isᵒⁿ prison	 ( e'EŠ	sic )
+
 
 𒆠𒌵  (ki-uri /Kiuri/) Akkad , land of Akka[de](2)  ⇔ Kerker  
 

@@ -1,13 +1,23 @@
-[[𓍊]]𓅓𓆓𓏏 Metz Meißel 𓍐  
+𒈮 𓍊 𓍛 𓍐 𓌂 𓌃 ματσόλα matsóla mace mallet hammare [[hammer]]
+
+𒈮 ≈ 𓍊 astonishing wanderword with deep links
+
+[[𓍊]]𓅓𓆓𓏏 Metz Meißel 𓍐  木槌 mùchuí 
 [[𓍛]] 'Hermes' Meißel [[Mace]] мөчир möčir 
 [[𓍛]] Majesty (Machtsymbol)  
 [[𓌂]]𓅓𓏏 𓏥 Macht ⇔ [[Machete]]  
-[[𓌑]] spaten?  
 [[𓌃]] mot / bat  
 [[𓆢]][[𓍊]] Narmer  
 [[𓌹]] hamour Hammer  𓄿𓄟𓋴[[𓌄]]  
 [[𒈮]] MUG [[mace]] [[𓍛]][[𓌉]][[𓌈]][[𓌇]][[𓍊]][[𓌆]]𓏤  
 [[𒈮]] MUG < 𒈠𒀭𒂵𒊏;𒁑	ma-an-ga-ra "chisel"	mangara	> mace	#maggaru 
+
+similar semantics with different phonetics
+[[𓍊]] [[𓍋]] [[𓍌]] [[𓍛]] [[𓉼]] [[𓌃]] 
+[[𓍎]] [[𓍍]] [[𓍏]] [[𓍐]] [[𓌑]] σφῦρα ma.sphûra spaten?   
+[[𓌂]] [[𓇅]] [[𓍙]] [[𓌉]] [[𓎗]] [[𓎘]] Wetz? …  
+
+
 
 # machete
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  

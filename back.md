@@ -2,6 +2,8 @@
 𓄖	#pH finito > ᵠhinter hind end  
 𓄙 re(verse) ر ك س	r-k-s	rücks- reverse +  
 
+𒂔	eden 𓄚 𓈖 back , upper side
+
 pack < prak? > rack  
 back < prak? > rück 𒂕 EĜER אָחוֹר acħer agter [[achter]] •aghter > "after"  
 back ⇔ Kuppe कूबड़ kūbaṛ™ reverse  

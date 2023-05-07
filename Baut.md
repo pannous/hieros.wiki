@@ -3,13 +3,14 @@
 [[𓊅]] > Hut 𓉗 𓉔  
 [[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]]  
 [[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]] < protect 𒀉𒂦𒅅 ?   
+[[𒂍]] BIT [[Baut]] beith 𓉐 port > place plate in 𒅔𒈾𒂍 in-na-bit entflieht  
 [[𓀨]] 𒀊𒋾𒅅𒈠 bautiq.me 𓀨 √patāqu build [[𓊅]]  
 [[𓀨]] baun < born
 [[𒂡]] ⇔ 𒂦 BAD3 Baut  ( 𜒩 𒂡 Ezen )
 𜒩 ⇔ 𜒫 BAD @Proto-Cuneiform  𜒩+𒀸 BAD3a 𜒫≈𜒩+𒀭 BAD3b
 𒄵𒌅 	bir-tu > “fort” ⇔ baut
 
-𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 | chapel| 📣Baut
+𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 | chapel| 📣 Baut
 𓏠 𓈖 𓈎 𓃀 𓉐 | chapel | monqapa(al) monk-chapel 𓂓𓉘  𓂓𓂋𓉬  Mönchs Kappelle < Qarbal 𓈎𓃀𓉐 
 𓏠 𓈖 𓈎 𓃀 𓉐 | chapel | <> mensa مصله masala
 

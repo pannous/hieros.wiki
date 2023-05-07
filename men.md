@@ -1,5 +1,7 @@
 𓏠 𓈖 𓃒  ≈ 󱁕  
 
+𒉌 •nait < •mat •mãt < #mindê in 𒂍𒉌𒂶 por.mat.gara > formatgeria √ferment ☑
+
 𒌑𒈠𒄠 ú-ma-am beast
 
 𓉧 mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
