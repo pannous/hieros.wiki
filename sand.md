@@ -4,3 +4,5 @@
 𓊌 stone ⇔ 𓊢 stand 𓎘𓅱𓊌 stela ⇔ ižđi a [[sand]]  
 
 𓂝 𓈒 𓏥 hondar @ basque  
+
+𓋸 𓏏 𓏤 | sandal, sole | #šēnu 

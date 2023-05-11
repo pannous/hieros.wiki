@@ -218,6 +218,8 @@ yuvarlak
 𓐍𓈖𓌰 둥근 dunggeun dangle dongle 党 dēng dàn:弹 dàn:蛋 dǎn:胆  
 𓐍𓈖𓌰 төңөлүк töñölük 𓐍ānulus 𓈙ānulus 𓈙𓈖𓍶  
 [[𓍶]] Schnur 𓍲𓈖𓏌𓅱𓍶 שnur > [[ա]]նուր anur > ānulus  
+𒂠𒄥 ešgur sgyro "ring" ≈ cheiro
+𒂠𒅗 eškiri sgyro "rope"
 
 𓐍 𓋴 𓋞  KU₃ʳGI χρῡσός khrūsós 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" ⇔ [[kreis]] 𓐍 𓋴  
 
@@ -314,8 +316,8 @@ Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning w
 PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
 [[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE *gʰel  
 [[𓁹]] *köŕ “eye” ⇔ circle  
-
-𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye  
+[[𓁹]] 𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye
+𒌋𒁵 [[𒌋]] [[𒁵]]
 
  *gʰel “round, spherical, stone”  
 

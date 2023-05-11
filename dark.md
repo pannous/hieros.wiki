@@ -28,6 +28,8 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 
 𒈪 GIǦ /ging/ <> караңгы karaŋgı <>
 
+𒋯 gansis "darkness"
+
 𒅤 kana₆ უკუნი uḳuni "dark" KA×GAN₂
 𒅸 kana₅ KA×MI	𓆎 chemie "dark"
 𒊝 kana₃ SAG×GIG ≈ schwarz

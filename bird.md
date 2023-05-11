@@ -135,3 +135,4 @@ aegithalos αἰγίθηλος a little song bird
 Bulis Βοῦλ-ις long-beaked bird that pecks out the eyes of fish. =>  pounx (πώυγξ) [[phoenix]]  
 
 to fear	тæрсын (tærsyn )		tearse dread  
+

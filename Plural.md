@@ -68,3 +68,7 @@ Maybe the dual was lost because of graphical confusion between [[𓏲]] & [[𓍢
 Hungarian  
 Suffix -k (plural suffix) -s, -es  
         hajó (“ship”) → hajók (“ships”)  
+
+
+𒃻𒃻𒊏     gar-gar-ra  •garimura ( im plural )
+𒂵𒂵𒊏 ga-ga-ra •gaimura #kumurrû [[com]] total sum

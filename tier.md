@@ -113,3 +113,5 @@ animals of the steppe (Sahara)
 
 𒈧𒀲 maš₂anše 𓏠 𓈖 𓃒 "animals"
 𒈦𒀲	maš-anše  𓏠 𓈖 𓃒 مواشي mawaši "cattle" 
+
+𒂗𒍥	en-zid	enzid	lead animal	

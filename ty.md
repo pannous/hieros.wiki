@@ -1,5 +1,6 @@
 [𓍔](𓍔) [𓍘](𓍘)𓏤 Tiegel (kiln/pestle) ≠ [𓍑](𓍑) 𓍒 𓏙 𓐬 𓐭 𓐢 𓐡  𓍓  
 
+[Adjectives](Adjectives) via suffix **-dy** gaudy 𒃲𒁲 galdi [[great]](ly) #tizqāru •qāru.tiz
 [Adjectives](Adjectives) via suffix **-tive** тү[[ү]] -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
 [Adjectives](Adjectives) via suffix **-ty** түү -tig -tive -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) -다 high => haugh*ty*  
 [Adjectives](Adjectives) via suffix **-ty** 𒋾 -ti -ty -tu 𒇷𒄷𒄭𒋾 lemutti [[evil]] sar-u-ti royal √[[zar]]

@@ -37,3 +37,7 @@ vs:
 
 𒄵 ≈ part in 𒄵 ≈ 𒊳 ≈ 𒁉𒁉𒉘 	bir;bi-bi-re;bir9	dis-bir : disperse √part  
 𒄵 𒊳 bir ≈ 𒊮 𒊶 𒊳	bir7;bir6;bir9 √part break  
+
+
+𒃻𒃻𒊏 	gar-gar-ra  •garimura
+𒂵𒂵𒊏 ga-ga-ra •gaimura #kumurrû [[com]] total sum

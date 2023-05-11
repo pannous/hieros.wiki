@@ -4,7 +4,7 @@
 𓂠 𓏏 𓁐  [[mother]]  
 
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
-𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆	ennam "what"
+𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 #minû 	ennam "what"
 
 𒈨;𒈨𒀀;𒈨;𒈠𒀀;𒈠𒀀𒀀 me;me-a;ma6;ma-a;ma-a-a mea mā where?, whither?
 

@@ -12,7 +12,7 @@ MA.EGIR [[𒈱]] 길 gil ڕێگە rêge орук oruk < سڑک saṛak [[street]
 
 [[𒋻]] esirra :  
 𒋻 SILA calla  
-𒋻 TAR track  
+𒋻 TAR track > شَارِع šāriʕ <> 𒂊 𒁍 ;𒂊 𒋓  e-sir₂ e-sir spreet ≈ street? 
 𒋻 KU course  
 
 𒋢𒇻 	su-lu calla  

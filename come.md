@@ -7,6 +7,9 @@
 𓇍 ج ي ء	ʒ-y-ʾ	jir:come  
 
 𓇍 come 𓂻 and 𓂽 go  
+
+𒂵𒈾;𒃷	ga-na;gana #gana 	go-now!	come on!
+
 𓂻 bein.ir bènniri@Sardinian venir 𓃀 vegner @Weg vs weg  
 𓂻 ari.ba  𐤁𐤀 bʾ בָּא ba [[𓂽]] arriba arrive 𓇍 #jwj va vs va  
 𓂽 جه geh  գալ gal gəlmək "come" @ goal 𐰚𐰠 kel کلادو kelādū келу kelu келир kelir килерге kilerge vs go  

@@ -1,5 +1,7 @@
 great < gravitu < 𒆏 𒌅 kab-tu [[capital]] <> [[super]]™
 
+[Adjectives](Adjectives) via suffix **-dy** gaudy 𒃲𒁲 galdi [[great]](ly) #tizqāru •qāru.tiz
+
 𒍢 •Ǵ in 𒍢𒊏𒀀𒋾 żi-ra-a-ti great 𓋴 𓂋 𓃱 ǧravit •ğrabit 𓐍 𓊪 𓈙 𓄗 •krapus 
 
 [𓈎](𓈎)𓄿𓅱[𓀠](𓀠)  

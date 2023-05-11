@@ -1,5 +1,7 @@
 𒄿𒌑𒃷 ᶜi-ú-kan yoke *yugóm explicit  
 
+𐎓𐎍 ʿl #yokel full reading [[𓏥]]
+
 𓎆 ≈ Ո (Hathor yoke)  
 
 𒄿𒌑𒃷 • (y-ú-kan) ᶻyoke  

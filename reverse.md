@@ -214,4 +214,11 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒊏𒌅  pipe  
 
 
-𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 ennam "what"
+𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 #minû  ennam "what"
+
+
+𒂠𒁇;𒐈𒁇 #purussûm [[reverse]] (𒁇 bar < puru)
+
+
+𒉆 SÍN > -ness [[reverse]] in 𒉆𒃴 cleverness, skilfulness 
+𒉆 NAMˢ > -ness ?

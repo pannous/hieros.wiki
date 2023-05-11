@@ -17,6 +17,8 @@ gate Getür Gatter Tor [[𓉿]] [[𓉻]]
 [[𓈋]] gate = [[door]]  द्वार dvār در dar দরজা dorja  դարպաս darpas دَروازٕ derweze 
 
 
+𒂵𒁺  ga-du gate? door jamb? 
+
 𒆎 KA2×KA2
 𒆍𒃲  KA2 GAL
 

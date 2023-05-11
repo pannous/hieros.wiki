@@ -1,6 +1,8 @@
+[[kin]]  
+
 [[com]]  𓃹 𓈖  
 
-[[kin]]  
+con < given in  𒂵𒁕 ga-da gada #qadum √gift "with" 
 
 𒂠 ḪUĜ	 /hung/ ≈ con @ Hindi  
 

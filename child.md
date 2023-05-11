@@ -173,3 +173,5 @@ Zazaki<PIE qeç diq tut, lorek, doman
 abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reverse ⇔ Göre  
 
 𒀉𒌓𒁺  a2-e3 (sic) "foster-child" #tarbûtu 𓃀  
+
+𒃶  gan   [[gene]] [[gyne]] bear young; child-bearing  

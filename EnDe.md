@@ -486,3 +486,9 @@ plenty	vielen…
 guilty	schuldig!!  
 race	rase  
 chicken	Kücken  
+
+# Winter
+𒂗𒋼𒂗 en-te-en
+𒂗𒋼𒈾 en-te-na
+𒉉    enten
+Ende < Wende > Winter

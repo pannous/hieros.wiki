@@ -11,6 +11,7 @@ Female syllable ⇔ [[con]]sort [[kin]]
 𒉿𒉿𒈾𒀸			/wānas/ woman @ womb =  
 𒉿𒈾𒀜𒋾𒅖		/wanattis/ woman  
 
+𒃶 	gan	[[gene]] [[gyne]]	bear young; child-bearing	
 
 𓐍 𓈖 𓌰 𓅓 𓏏 𓂉 𓁐 | prostitute | √[[gyne]] Nutte <!>  
 𓐍 𓈖 𓌰 𓅓 𓏏 𓁕   | nurse | •gynomate > negovatèljica  

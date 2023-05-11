@@ -11,6 +11,9 @@
 
 𒂠  eše2 		Ecke (area) ⇔ acre  
 
+𒀳 #ikkaru Ackerer 𒈬𒌦𒃼 man@acker
+𒀳 ᶠURU: furrow, farmer ֆերմեր fermer ფერმერი permeri
+𒀳 ᶠURU > ᶠULU فَلَّاح fallāḥ fellow farmer
 
 𒅅 ⇔ 𒂊 eg₂ •Ecke Egge 𒂊𒈬 Hecke Hagen •hark hergian harrow @ [[acre]]  
 

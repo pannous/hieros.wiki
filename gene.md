@@ -9,7 +9,7 @@ see [con](CON) [and](and) [add](add) creation genesis root and [PIE](PIE) for ge
 𒀾𒆲   as2-kun  accomplish
 𒀊𒆪𒉡 is-ku-nu accomplish
 
-
+𒃶 	gan	[[gene]] [[gyne]]	bear young; child-bearing	
 
 51	干	3	gan	gān	guard:shield,dry,ganges(bank),root,stem,main  
 352	根	gen1	GENE!	radical (chem.)/root/basis  

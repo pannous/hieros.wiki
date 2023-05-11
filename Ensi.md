@@ -8,6 +8,7 @@ ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord o
 ᵘMUNSIK 𒅇𒈬𒌦𒋛 Amun.Sik® Sugìr 𒋢𒄊 :  
 𒉺𒋼𒋛𒃻 PA.TE.SI.GAR Pater Sugìr 𒋢𒄊 Sieger @ Sakkara 𓊖  
 𒃻𒉺𒋼𒋛 GAR.PA.TE.SI guards  
+𒉺𒋼𒋛 PA.TE.SI patesiʳ "dream interpreter" <> भाषा bhāṣā, “language” siʳ <> seer?
 𒑐𒋼𒋛 pa.te.si patrons ⇔ 𓉐𓉻 pharaoh  
 𒉺𒋼𒋛𒃻 Patesi <> Puzur in
 

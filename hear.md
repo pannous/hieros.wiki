@@ -10,7 +10,7 @@
 
 𓋴 𓅓 𓄔 სმენა smena semaⁿᵗ [[sense]]  [𓄣](https://github.com/pannous/hieros/wiki/%F0%93%84%A3) 𓏤 [[mind]]  
 
-# [[sense]]  
+# [[sense]]
 𓋴 𓆓 𓄔 𓅓 #sḏm hear < 𓄔 Stimmen 𒌈𒈠𒀀𒀭 /tummān/ ear@Luwian [[causative]]  
 ⇔  
 𓋴 𓅓 𓄔 semaⁿᵗ 𒊺𒈬 še-mu 𐎌𐎎𐎓 šmʿ hear/sense ისმენს [is](causative)[mɛns](ment)  
@@ -23,7 +23,7 @@
 
 ⇔ σῆμα sêma, “mark, sign, token”  
 
-# [[ism]]  
+# [[ism]]
 𒅖𒈠𒀀 iš-ma-a "hearing" < ţēmu  
 𒅖𒈠𒀀 ʰiš-ma-a ≈ aşnawen ≈ 𐌷𐌰𐌿𐍃𐌴𐌹𐌽𐍃  
 
@@ -32,7 +32,7 @@
 𒉿 hear vari ouvir oír ἀΐω  
 𒉿 hear vs 𒅆 see ŠI  
 
-# Gehör gestier 𓃹 兔 tù  
+# Gehör gestier 𓃹 兔 tù
 𒄑𒌆𒉿 geštu2 	gis-tu2-pi cuneiform GIŠ.TUG₂.PI	ĝeštug2 geštug2 ĝeštu2 "hear"  
 𒄑𒌆𒉿 geštu ≈ •čucty чуць čucʹ чу́ти čúty κοέω caveō *(s)kewh₁- “to perceive”  
 𒄑𒌆𒉿 geštuᵐ ≈ GeStimme 𐎌𐎎𐎓 šmʿ 𓋴 𓅓 𓄔  

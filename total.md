@@ -24,6 +24,9 @@
 
 𓎟 churu "full" @Etruscan cheo@Portugese colmo@Italian толору toloru dolu@Turk тыр tyr 채우다 chae'uda ⇔ total  
 
+𒃻𒃻𒊏 	gar-gar-ra  •garimura ( im plural )
+𒂵𒂵𒊏 ga-ga-ra •gaimura #kumurrû [[com]] total sum
+
 𒆰𒆷𒌅 	kul-la-tu [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam [[𒆰]]  
 𒆰𒆷𒌅 	all of..., totality  
 

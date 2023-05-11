@@ -114,3 +114,5 @@ Ton Thome אֲדָמָה adamá אֶרֶץ érets [[earth]] <  gweryd [[ground]]
 # throw @ ground
 𓀒 ⇔ [[𓀢]] ≈ [[𒉩]] in  
 𓋴 𓐍 𓀒 | throw | •sqrt ≈ 𒈈 = 𒉩𒆠 ˢgurud @ [[ground]]  
+
+𒇉;𒅎𒄖𒊏	engur;im-gu-ra imgura im Grund	"underground" waters #engurru en'ground #apsû abyss
