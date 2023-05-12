@@ -14,3 +14,5 @@
 𓄡 𒅗𒊏𒊍𒋢; 𒅗𒊏𒄢; 𒅗𒊏𒅆; 𒅗𒊕𒄢; 𒅗𒊕; 𒋼𒀀𒊍𒋢; 𒋼𒀀𒋗𒌋𒀀; 𒋼𒀀𒋗𒊌𒅗; 𒋼𒀀𒋟𒌋𒀀  
 
 𒉌 NI mu5 mu₅ มัน mina man minyak "oil" 𒉌𒄄𒅔𒍪	#mindê 	[[mind]] 	“as if” i₃-gi4-in-zu	
+
+𒉣𒈨𒋳 #šipru #mūdū му́дар múdar "knowing, wise" 

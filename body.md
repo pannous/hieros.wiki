@@ -55,3 +55,7 @@ wassina- (a body) Wesen
 [[𒋢]]𒈬    soma my body  
 𒍮𒊒 zum-ru •somar “body”  
 𒍮𒊒 zum-ru •somar (mar⋍mere⋍μέρος méros [[part]] > body )  
+
+𒊩 gyneᵗ genital
+𒊩 vs 𒁀 in 𒀀𒂵 bu.ga back "rear" 𒀀𒁀 !?  
+

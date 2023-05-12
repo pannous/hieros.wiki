@@ -19,11 +19,18 @@
 
 𓋴 𓃀 𓇼 𓏤 | scolars | 𒆏𒍪𒍪   gab₂zu-zu "expert(s)"
 
-𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος "wise" ⇔ white  
+
+
+𒉣𒈨𒋳 #šipru #mūdū [[mind]] "knowing, wise"
+𒉣𒈨𒋳 #šipru specialist
 
 𒈨𒊏𒀀𒋾 sip-ra-a-ti supraty "instructions" 𓋴 𓃀 𓇼 𓄿 𓇋 𓇋 𓏛 𓏏 | teachings | speaking sbꜣyt 𓋴 𓃹 𓏪  
 
+𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος "wise" ⇔ white  
+
+# Ziffer
 סָפַר sāp̄ar, “to count”  
+
 𓎛 𓋴 𓃀 𓐎 𓏛 ح س ب ḥ-s-b ϥⲓⲱⲡ guess, count, think, reckon, rechnen ⇔ spell Gospel?  
 𓎛 𓋴 𓃀 𓐎 𓏛 հաշվել hašvel < ha.safár סָפַר < 𐎒𐎔𐎗 spr ⇔ Ziffer  
 

@@ -101,7 +101,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 10 𒁹𒁹 ≈ 𐎕 ≈ 𒈫 ≈ 𜎄 Zain 10 ≈ 𒁹+𒀸 ≈ 十 shí ( shu+yi 丨一 ) dutzend vs zwanzig 20  
 10 𒍝 ća 10,20,40? wie 𐎇 CETA [𒈫](𒅆) second 𐎕 Sade Zain 𐎑ZU 𐏂SSA  
 20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
-60 sisin ⲥ[[ⲉ]] ⲝ  
+60 sisin ⲥ[[ⲉ]] ⲝ #šūš ≈ 𒁹	geš₂ 𒍻𒂠𒌅 geštu ≈ šeštu ≈ sechzig 𒉆𒄑𒈫	nam-ĝeš₂ 𒈬𒍑 mu-uš !? <> 𒄤 gaz cuts
 70 sevhjn ϣϥⲉ 80 8mene 90 psdjw ^  
 100 cent ϢⲎⲦ #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
 1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱 Ϣⲟ@Coptic ⇔ sun?  
@@ -418,20 +418,20 @@ Enigma :
 
 소리다 1 2 3 Seum ᵇni da®  
 
-# 3 [[season]]s three-suns  
+# 3 [[season]]s three-suns
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 seasons of the month  
+# 3 seasons of the month
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 
-# year = 12 months à 30 days  
+# year = 12 months à 30 days
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
 ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  
@@ -577,9 +577,9 @@ AEGEAN :
 
 𐄽 ≠ left liquid liter  
 
-# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡  
+# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡
 
-# WEIGHT  
+# WEIGHT
 
 𐀸 we weight 𐄸 𐀸𐀸 mina 𐁚 SWA zwein second  
 
@@ -616,7 +616,7 @@ thirty-four talents (and) twenty minas of reddish gold …
 𒶣  
 𒷆  
 
-# Dents and notches  
+# Dents and notches
 Possibly all signs were connected to numbers, but some decidedly and more frequently:  
 [[𓏏]] tell ≈ zähl  
 [[𓎆]] dent ≈ ten ≠ dot  
@@ -624,7 +624,7 @@ Possibly all signs were connected to numbers, but some decidedly and more freque
 [[𒊹]] šar  
 for all other notches see [[dent]]  
 
-# rigs and knots  
+# rigs and knots
 [[𓌗]] rig rechnen mit knoten  
 [[𓂋]] Reuse creel  
 [[𓏲]] weir  
@@ -654,7 +654,7 @@ a'number δecree šú
 nominate him!  
 
 
-# ordinals  
+# ordinals
 3ʳᵈ եռորդ   yerord  
 4ʳᵈ չոռորդ  chorord  
 5ʳᵈ հինգերորդ ᶠhinkyerord  

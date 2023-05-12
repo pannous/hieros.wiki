@@ -20,6 +20,10 @@
 
 paɻam > பழம் (paḻam) ఫలము (phalamu) plum Pflaume  
 
+# berry <> ⲃⲉⲣⲓ
+𓂋 𓈖 𓊪 𓆶 𓆰 renew  
+ⲓⲣⲓ  ⲛ'ⲃⲉⲣⲓ = renew, erneuern, make new  (√ⲃⲉⲣⲓ [[pure]] [[new]] )  
+
 
 [[seed]], offspring => 𓅭 bu-ur biʓ ಬಿತ್ತು (bittu)  
 

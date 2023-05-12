@@ -12,6 +12,7 @@
 [[𒆤]] GEᵈ [[𓊀]] gate < guard < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu  
 [[𒂕]] ⋍ 𒌈 egir₄ [[guard]] ≈ cored : Wehr ≈ weir ☑  
 
+𒃼𒁺	gar₃-du	gardu guard, soldier	#qardu [[guerre]]
 
 [[𒋼]] GALLAx GALLAₓ 𒋼𒇲 GALLA "guard" “policeman”  
 

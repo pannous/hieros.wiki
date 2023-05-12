@@ -361,3 +361,5 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 𓍲 𓈖 𓏮 𓀁 | curse |  
 
 Hebrew akrur "to move in a circle"  
+
+𓊖 ≈ 𒆠𒆘 garaš₂ military camp 

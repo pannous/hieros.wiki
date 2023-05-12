@@ -1,4 +1,4 @@
-# gunû  
+# gunû
 gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:  
 
 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒑕 𒑑 𒀼 𒈛 𒉣 ⇔ [[šešig]] [[tenu]] [[nutillu]] 𒈠  
@@ -9,7 +9,7 @@ e.g. 𒅆 => 𒅊
 
 𒎙 'gunu' / 𒊺 ŠE-'gunu' => [[šešig]]  𒌨 =>	𒌪  
 
-# mesh gunu  
+# mesh gunu
 In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](https://www.unicode.org/L2/L2020/20193-proto-cuneiform.pdf) similar to  
 𒆜 kaskal  
 𜎤 𜎦 𜎧 in 𜓵 𜎯 𜎰  
@@ -40,7 +40,7 @@ Not commonly counted as gunu forms:
 𒌗 	𒌘 	𒌙 	𒌚  
 
 
-# gunû ≈ •khumu /khm/ ?  
+# gunû ≈ •khumu /khm/ ?
 𓆎 ≈ 𜎦 in  
 𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]  
 𜎦𜑊𜐶 ᵏMenik König “king”  
@@ -90,7 +90,7 @@ GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gar
 
 𒑏 𒑐 𒑑 𒑓  
 
-# Semantic significance ? [[causative]] ?  
+# Semantic significance ? [[causative]] ?
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
 𒅆 IGI Auge eye  
@@ -179,11 +179,15 @@ Hypothisis: add round 'R' sound? gunûr grunû ergonû ?
 𒅆 IGI => 𒅊 AGAR4 green (eye) [[𒅆]][[𒆦]]  (𒅊 IGI-gunû)  
 [[𒁺]]𒆦 => 𒁼  Saat => source  
 
-for R Hypothisis see -[[er]] -ier verb suffix  
+for R Hypothesis see -[[er]] -ier verb suffix  
 
 Gunification may introduce an 's' or an 'r' in  
 [[𒂆]] AGA₃ ax  
 [[𒂇]] AGAˢ axe āšĝar  
+
+-ier ≈ ill in
+𒄄 gi₄ˡˡ ki₂ˡˡ kill 
+𒄄 gi₄ᶻ <> 𒄤 GAZ cuts "kill"
 
 Unlikely: 't' modifier  
 𒂆 ax 𒂇 Axt  

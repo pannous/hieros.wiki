@@ -1,4 +1,8 @@
-# gero  
+# gero
+
+𒃼 GAR [[gero]] ghero heroic
+
+𒃻	GAR	•gero former, retired 
 
 hier hiero < gero ⋍ grey gray  
 
@@ -20,17 +24,17 @@ hier hiero < gero ⋍ grey gray
 𓎡 𓆑 𓄿 𓄖 | KLPA < кире kire > geri [[gero]]  
 𓎡 𓆑 𓄿 𓄖 | KLPA < кире kire > geri [[gero]] ⇔ Klapper Greis  
 
-# gero ⇔ year  
+# gero ⇔ year
 יעריק yerik "old"  
 
-# galore ⇔ gero  
+# galore ⇔ gero
 𒋀𒎌𒅀   𒃲𒎌  
 ŠEŠ.MEŠ-ia GAL.MEŠ  
 my elder brothers  
 哥 古老 gē gǔlǎo  
 
 
-# [[pro]] [[pre]] paleo ⇔ [[pale]] ⇔ [[old]]  
+# [[pro]] [[pre]] paleo ⇔ [[pale]] ⇔ [[old]]
 𓍯𓏏𓈐 [[part]] पुराना purānā παλαιός palaiós  பழைய paḻaiya [[peculiar]] 古い ふるい furui פֿאַרלעגן farlegn  
 
 𒀀𒃻𒅗  A.GAR.KA AGARKA  "part of temple" khangeri √core guard ⇔ храм chrám ἱερόν hierón < gero  

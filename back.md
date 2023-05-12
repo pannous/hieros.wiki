@@ -2,6 +2,8 @@
 𓄖	#pH finito > ᵠhinter hind end  
 𓄙 re(verse) ر ك س	r-k-s	rücks- reverse +  
 
+𒀀𒂵 bu.ga back "rear" 𒀀𒁀   𒁀 vs 𒊩 !?
+
 𒂔	eden 𓄚 𓈖 back , upper side
 
 pack < prak? > rack  
