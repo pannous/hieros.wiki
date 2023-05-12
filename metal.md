@@ -3,6 +3,8 @@
 [[𓈕]] metal ma.teiln ⇔ tin?  
 [[𓌈]]  
 
+𒀜𒄬 ma.adhal metal
+
 Metals are part of a syllable carousel, revolving around roots for 'shine'  
 
 # bar

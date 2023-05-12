@@ -15,6 +15,7 @@ see [[metal]]s
 𒀜[[𒄬]] ad-hal четԓёчеԓ četḷjočeḷ ???
 𒀜 𒄬 ʳad-hal ރަތުލޯ ratulō ≈ 𒍏 URUDUˡ
 𒀜𒄬 ᵖad-hal пӑхӑр păh̬ăr "copper" <> 𒌓𒅗𒁇 zabar bronze 
+𒀜𒄬 ma.adhal metal
 𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ tilt "copper" 𒀜𒄬 thał ≈ tiń ?
 𒀜𒄬 ad! ≈ yeð еҙ "copper" erz aes жез jez jezin jeltzin Zinn
 𒀜𒄬 ma.ad мед med ≈ 𒄬

@@ -8,6 +8,8 @@
 𒂼   d'ama dame <> Mama 
 𒂼𒈹 ᴰama-ᴰinana "goddess" [[𒁮]] Dame Diana 𓋹𓈖𓐍  
 
+dame <> domestic domus [[dom]] in 𐘦 DE 𐙁 MA
+𒀉𒁮  a₂dam a'dam  "habitation"   #namû 
 
 dame 𐘦 DE 𐙁 MA 𐀔 ma  
 mother 𐙁 MA 𐘦 DE®  

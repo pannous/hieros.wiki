@@ -8,6 +8,8 @@
 𒍑 gá 𒂷 geš 𒍑 g.uš Gatte/Gott  
 𒁕 GODA 𒂷𒁕 Guss 𒍑𒁕 գետ ɡɛt "river" Gotha good water  
 
+𒃶 gan ≈ 𓎼 #ganum
+
 𒄀 gi=ge=GIⁿ 𒄀 cane  
 𒆤 gí=gé=KID 𒆤 ghost 𒄇 gidim 𒆤 lil  
 𒁹   gì=gè=DIŠ 𒁹 Γ dash  
