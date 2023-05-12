@@ -4,13 +4,13 @@
 
 𓁷 𓏤 𓎟 𓀀 𓏥 𓁐 | everyone, everybody |  
 
-𒀖 L'AB 𒀚 Leib LIBIŠ "body"
+𒀖 L'AB 𒀚 Leib LIBIŠ "body"  
 
-𒁁 BÀD body "corpse" (Gebein) in 𒇿;𒇼;𒇽𒁁  ᵇadda ; LU₂×BAD …
+𒁁 BÀD body "corpse" (Gebein) in 𒇿;𒇼;𒇽𒁁  ᵇadda ; LU₂×BAD …  
 
-𒁁 ≈ 𓏱 µbody muerty (jambi)
+𒁁 ≈ 𓏱 µbody muerty (jambi)  
 
-𓏱 mwt ≠ 𒌀 mit 𓌕 ⋍ 𒁁 ⋍ 𒍗 <> dead [[body]]
+𓏱 mwt ≠ 𒌀 mit 𓌕 ⋍ 𒁁 ⋍ 𒍗 ⇔ dead [[body]]  
 
 wassina- (a body) Wesen  
 
@@ -56,6 +56,6 @@ wassina- (a body) Wesen
 𒍮𒊒 zum-ru •somar “body”  
 𒍮𒊒 zum-ru •somar (mar⋍mere⋍μέρος méros [[part]] > body )  
 
-𒊩 gyneᵗ genital
+𒊩 gyneᵗ genital  
 𒊩 vs 𒁀 in 𒀀𒂵 bu.ga back "rear" 𒀀𒁀 !?  
 

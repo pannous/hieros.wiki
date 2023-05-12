@@ -1,4 +1,4 @@
-# 𓐍 𓂤 𓏏 𓏛 𓏥 guard
+# 𓐍 𓂤 𓏏 𓏛 𓏥 guard  
 𓀸 𓐍 𓏏 𓏛 𓏥 | overseer, administrator | guard  
 [[𓂤]]  
 𓉗 hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
@@ -12,7 +12,7 @@
 [[𒆤]] GEᵈ [[𓊀]] gate < guard < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu  
 [[𒂕]] ⋍ 𒌈 egir₄ [[guard]] ≈ cored : Wehr ≈ weir ☑  
 
-𒃼𒁺	gar₃-du	gardu guard, soldier	#qardu [[guerre]]
+𒃼𒁺	gar₃-du	gardu guard, soldier	#qardu [[guerre]]  
 
 [[𒋼]] GALLAx GALLAₓ 𒋼𒇲 GALLA "guard" “policeman”  
 
@@ -116,6 +116,6 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 
 𒉿𒈾 pi-na phinas fence : 𒄀𒀠𒉿𒈾  gi al-PI-na al PIna "reed fence"  
 
-𒃥  ʰusi  "storeroom" #qarītu  <<
+𒃥  ʰusi  "storeroom" #qarītu  <<  
 
-𒀀𒌅	a-tu	doorkeeper?	a priest or cultic functionary 	ward a'guard
+𒀀𒌅	a-tu	doorkeeper?	a priest or cultic functionary 	ward a'guard  

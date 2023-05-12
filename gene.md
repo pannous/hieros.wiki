@@ -2,16 +2,16 @@ see [con](CON) [and](and) [add](add) creation genesis root and [PIE](PIE) for ge
 
 𒍢 ZE zoon ≈ [[gene]]  
 
-𒅖𒆪𒉡 is-ku-nu sa'gene "make"
-𒅖𒆪𒉡 is-ku-nu •skuvn schaffen 𓆣 
+𒅖𒆪𒉡 is-ku-nu sa'gene "make"  
+𒅖𒆪𒉡 is-ku-nu •skuvn schaffen 𓆣  
 
 
-𒀾𒆲   as2-kun  accomplish
-𒀊𒆪𒉡 is-ku-nu accomplish
+𒀾𒆲   as2-kun  accomplish  
+𒀊𒆪𒉡 is-ku-nu accomplish  
 
-𒌉𒁹 genna young small child jeunne
+𒌉𒁹 genna young small child jeunne  
 
-𒃶 	gan	[[gene]] [[gyne]]	bear young; child-bearing	
+𒃶 	gan	[[gene]] [[gyne]]	bear young; child-bearing  
 
 
 51	干	3	gan	gān	guard:shield,dry,ganges(bank),root,stem,main  
@@ -35,6 +35,6 @@ Genie 'Venus' Gvyn Queen Gyne:
 
 4239	埂	geng3		[channel](channel) for irrigation  
 
-𓏠 𓈖 𓃒 ≈ 󱁕 ≈ 𜑊 <>  𒉒 ᵍNINDA breed bull √[[gene]]
+𓏠 𓈖 𓃒 ≈ 󱁕 ≈ 𜑊 ⇔  𒉒 ᵍNINDA breed bull √[[gene]]  
 
-𒀾𒆲 as-kun sagen causeᵍ [[s]]gene
+𒀾𒆲 as-kun sagen causeᵍ [[s]]gene  

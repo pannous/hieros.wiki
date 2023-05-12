@@ -6,21 +6,21 @@ see [[metal]]s
 𓆗/𓆚 CobRa 𓇴𓏤 𓆘  
 𓃶 ♑ [[capre]][cor](kur)n copper vs tin 𓋹 𓃶 Θankh  
 
-𒆉𒁇  zabar₃ •copper bronze
-𒌓𒊕𒁇 zabar "(to be) bright, pure; arrowhead; weapon; metal mirror; (to be) shiny; measuring vessel made of bronze; a metal bowl; bronze" #ebbu ;  hutpu ;  kakku ;  mušālu ;  namru ;  qû ;  sappu ;  siparru
+𒆉𒁇  zabar₃ •copper bronze  
+𒌓𒊕𒁇 zabar "(to be) bright, pure; arrowhead; weapon; metal mirror; (to be) shiny; measuring vessel made of bronze; a metal bowl; bronze" #ebbu ;  hutpu ;  kakku ;  mušālu ;  namru ;  qû ;  sappu ;  siparru  
 
 
 𒀜[[𒄬]] #erûˢ Erz ad-hal "copper" Akk. erû ⇔ [[𒍏]] URUDˢ  𒔁  Erz  
-𒀜[[𒄬]] ad-hal "secret, copper" (??)  fatal? a'tin ??
-𒀜[[𒄬]] ad-hal четԓёчеԓ četḷjočeḷ ???
-𒀜 𒄬 ʳad-hal ރަތުލޯ ratulō ≈ 𒍏 URUDUˡ
-𒀜𒄬 ᵖad-hal пӑхӑр păh̬ăr "copper" <> 𒌓𒅗𒁇 zabar bronze 
-𒀜𒄬 ma.adhal metal
-𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ tilt "copper" 𒀜𒄬 thał ≈ tiń ?
-𒀜𒄬 ad! ≈ yeð еҙ "copper" erz aes жез jez jezin jeltzin Zinn
-𒀜𒄬 ma.ad мед med ≈ 𒄬
+𒀜[[𒄬]] ad-hal "secret, copper" (??)  fatal? a'tin ??  
+𒀜[[𒄬]] ad-hal четԓёчеԓ četḷjočeḷ ???  
+𒀜 𒄬 ʳad-hal ރަތުލޯ ratulō ≈ 𒍏 URUDUˡ  
+𒀜𒄬 ᵖad-hal пӑхӑр păh̬ăr "copper" ⇔ 𒌓𒅗𒁇 zabar bronze  
+𒀜𒄬 ma.adhal metal  
+𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ tilt "copper" 𒀜𒄬 thał ≈ tiń ?  
+𒀜𒄬 ad! ≈ yeð еҙ "copper" erz aes жез jez jezin jeltzin Zinn  
+𒀜𒄬 ma.ad мед med ≈ 𒄬  
 
-𒀜𒄬 adḫal "secret" ≈ adgal ≈ 𓂧 𓎼 𓀃 dagal duck deck versteck √hide
+𒀜𒄬 adḫal "secret" ≈ adgal ≈ 𓂧 𓎼 𓀃 dagal duck deck versteck √hide  
 
 [Tin](tin) and [copper](copper) have to be investigated together, as silver and gold. [Erz](Erz)e,Erden  
 

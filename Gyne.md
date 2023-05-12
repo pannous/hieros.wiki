@@ -1,18 +1,18 @@
-# gyne PIE gʷḗn queen
+# gyne PIE gʷḗn queen  
 [[gene]] [[genesis]] [[ge]][[nu]] [[genie]]  
 Female syllable ⇔ youth, gymnasium  
 Female syllable ⇔ [[con]]sort [[kin]]  
 
-𒊩𒆳 GEME₂ γᾰμος gamos ⲍⲁⲙⲟⲥ جنجۍ ǰanǰə́y bride@groom
-𒊩𒆳;𒄄𒅔	geme₂;gi4-in	geme gymne gini "female worker"	<> 𒌉𒁹 genna young [[child]]
+𒊩𒆳 GEME₂ γᾰμος gamos ⲍⲁⲙⲟⲥ جنجۍ ǰanǰə́y bride@groom  
+𒊩𒆳;𒄄𒅔	geme₂;gi4-in	geme gymne gini "female worker"	⇔ 𒌉𒁹 genna young [[child]]  
 
-𒌍 𒌋𒌋  sin-niš  gynes female women 
+𒌍 𒌋𒌋  sin-niš  gynes female women  
 
 ♀ [[Venus]]  
 𒉿𒉿𒈾𒀸			/wānas/ woman @ womb =  
 𒉿𒈾𒀜𒋾𒅖		/wanattis/ woman  
 
-𒃶 	gan	[[gene]] [[gyne]]	bear young; child-bearing	
+𒃶 	gan	[[gene]] [[gyne]]	bear young; child-bearing  
 
 𓐍 𓈖 𓌰 𓅓 𓏏 𓂉 𓁐 | prostitute | √[[gyne]] Nutte <!>  
 𓐍 𓈖 𓌰 𓅓 𓏏 𓁕   | nurse | •gynomate > negovatèljica  
@@ -23,7 +23,7 @@ Female syllable ⇔ [[con]]sort [[kin]]
 𒂼𒃶 ama-gan √[[gyne]] "breeding female animal child-bearing mother" #ummu walittu  
 𒂼 ≈ [[𒂷]]+[[𒀭]] GY+AN gyne gvyne Giana Gyne **queen**  > Anika Anna нана nana / ummu : Mother  
 
-𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana <> жаңа "new" "and"
+𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana ⇔ жаңа "new" "and"  
 
 𒃽 GAŠAN Geisha [[gyne]]s lady  
 𒃽 GAŠAN ga-ša-an rather than standard nin, "lady" in 𒅴𒊩 eme-sal “womens speech”  
@@ -39,6 +39,6 @@ Female syllable ⇔ [[con]]sort [[kin]]
 
 gymne •gymene sym-[[man]]  
 
-𒌍 𒌋𒌋  [[sin]]niš  gynes women <> yin 阴
+𒌍 𒌋𒌋  [[sin]]niš  gynes women ⇔ yin 阴  
 
-𒎎 [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone” 𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne 
+𒎎 [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone” 𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne  

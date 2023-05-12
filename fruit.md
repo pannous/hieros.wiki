@@ -8,10 +8,10 @@
 [[𒄒]]     kib/kip, qib/qip ⇔ 𒍦𒁀 ziba  
 𒄒 kib 𐀏𐀡 ka-po καρπός karpós 𓂧 𓄿 𓃀 •cheirbe "grape"  
 𒄒 DARA5 < Traube 𓂧 𓄿 𓃀 𓆳  [dried Dörr-Obst ] дыргъ dyrǧ @ Ossetian < Skythian  
-𒄒 DARA5 in 𓂧 𓄿 𓃀 𓆳 terebinth  𒁍𒌓𒉡 {dara}butnu
+𒄒 DARA5 in 𓂧 𓄿 𓃀 𓆳 terebinth  𒁍𒌓𒉡 {dara}butnu  
 𒄒 [[FRUIT]] ⇔ Bura / Purattu ⇔ pruma plum 𒄑𒄒 šennur  
 𒄒 Bura / Purattu ⇔ Euphrat 𒀀𒇉𒌓𒄒𒉣  
-𒄒 Bura < berry > #bulīlu abulillum  𒀀𒁍𒇸𒈝  a-bu-lil-lum  "boxthorn berry"  <<< specific!
+𒄒 Bura < berry > #bulīlu abulillum  𒀀𒁍𒇸𒈝  a-bu-lil-lum  "boxthorn berry"  <<< specific!  
 
 𒈦 bar/pár 𒈝 𒄧 𒊬 𒋃 𒆜 𒄒  
 
@@ -20,7 +20,7 @@
 
 paɻam > பழம் (paḻam) ఫలము (phalamu) plum Pflaume  
 
-# berry <> ⲃⲉⲣⲓ
+# berry ⇔ ⲃⲉⲣⲓ  
 𓂋 𓈖 𓊪 𓆶 𓆰 renew  
 ⲓⲣⲓ  ⲛ'ⲃⲉⲣⲓ = renew, erneuern, make new  (√ⲃⲉⲣⲓ [[pure]] [[new]] )  
 
@@ -57,7 +57,7 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 
 𓆹 bud Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
 
-# Perser Pfirsich peach fruit apricot / ᵍArmenian
+# Perser Pfirsich peach fruit apricot / ᵍArmenian  
 𒅈𒌋𒌋𒉡  ar-man-nu 𓄿𓃭𓆲𓇋𓇋𓈖𓄿 ꜣrmꜥynꜣ ἀρμενιακόν armeniakón +++  
 𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ  
 𒅈𒌋𒌋𒉡  apricot tree  
