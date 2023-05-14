@@ -11,7 +11,9 @@
 
 π𓂋 [[π]]rund  φάρυγξ phárunx, “throat” բերան beran burnà “mouth” frūmen “larynx, throat” > فَمّ famm
 
-# [[π]]mouth / pu[[ma]] pheme فَمّ famm famous
+bu[[raš]] 𓂋 phreš Fresse (vulgar) <> [[eat]]
+
+[[π]]mouth / pu[[ma]] pheme فَمّ famm famous
 
 le PUᵏ > lip pu.al bu𓂋
 𒅗 pû “mouth” بق boʿ  béal @ celtic!
