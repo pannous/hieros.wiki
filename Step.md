@@ -5,7 +5,7 @@
 𓊍 Steiger stǣger Stiege  
 [[𓊎]]
 
-see [[step]] pyramid [[𓉵]] [[𓉷]] [𓉴](𓉴) [[𓉶]]
+see step pyramid [[𓉵]] [[𓉷]] [𓉴](𓉴) [[𓉶]]
 
 
 𓋴 𓃀 𓂻 | overstep | step  
