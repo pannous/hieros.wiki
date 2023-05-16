@@ -9,6 +9,8 @@
 
 𒈦𒋢	 mas-su	master, leader, expert
 
+𓄟 Mnaiss <> King Manasseh of Judah (716–662 B.C.E.)
+
 𓇳 𓄟 𓋴 𓋴 Raj Moses = Ramesses
 
 𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"
