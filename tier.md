@@ -11,7 +11,7 @@
 [[𔑰]] te/de Tier 𔑯𔑰𔑱𔑲 donkey tête  
 [[𒄷]] ḪU… 𒄷𒌋𒄿𒋻𒊭 huitarsa 	haýwan[[tier]]ˢ @ Luwian (𒌋<v<w) "animal" > hayat  
 𔗈 Tiere ⇔ 𔖸 three 3 tarris@Luwian  
-[[𒅔]] gir12 	𒉾 gilim2 "Tier" animal animate:  
+[[𒅔]] gir12 𒁽 𒁽 gir²	𒉾 gilim2 𓂧𓂋𓄛 ćir "Tier" animal animate:  
 
 𒁲 DI ≈ drome in dromedar 🐫 𒁲𒁉𒀉	ti-bi-id тибе tibe > deve "camel"(toe)
 𒁲 DI < 𓎁 𓊄 zieh #zj "go"

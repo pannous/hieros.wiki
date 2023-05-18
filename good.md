@@ -7,6 +7,7 @@
 𒆯 KU7 / KUD good  
 𒄞 GUD 𒋭 good #LAL  
 𒄞 GUD ⋍ good property
+𒂁 	DUG "good" dag dagos@Celtic!
 𒂁 	DUG "good" kurun √grün √grund?  
 𒋳 TUGᵐ ≈ 𒂁 DUG 𒄭 DUG3 "good" #damāqu ≈ dugᵐᵃ dogma benedict beneficent 奇特な kidokuna  
 𒋫 TA  𒋭 [[top]]  
@@ -182,3 +183,4 @@ good vs mean
 
 𒌋𒌋 #tappû 𒋰 𒈫 𒐖 𒌋𒌋 "man" companion companion, partner  man 2ⁿᵈ 
 
+𓁦 𓋬 𓐒 󴠭 matis@Celtic maat

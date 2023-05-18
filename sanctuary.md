@@ -13,3 +13,11 @@ Medical institutions, referred to as Houses of Life are known to have been estab
 𓍿 𓇑 𓇑 𓈖 𓏏 𓉐||sanctuary at Memphis  
 𓈙 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓉐||sanctuary of Sokar  
 𓈙 𓍿 𓏏 𓉐||sanctuary of Sokar  
+
+
+
+𓃛 [[gene]] ≈ 𓃹 [[sein]] (wohn) in
+𓃛 𓅱 𓇋 𓇋 𓏏 𓉐 | sanctuary
+𓃛 𓅱 𓈖 𓇱 | sanctuary 
+𓃛 𓈖 𓈖 𓉐 | sanctuary
+𓃹 𓈖 𓏏 𓉐 | sanctuary | … native ?

@@ -31,3 +31,7 @@ Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)
 𓐍𓐍 Koks  
 
 𒂊𒄣 ᵏe-qu  = 𒂊𒄖 ᵏe-gu “kohl” ⇔ [kala](black) [char](𓐍) 𓐍 [[gray]] antimony  
+
+
+𒄖 guʳ ≈ 𒄴 𓐍 gray in 
+𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl ( kala = [[black]] [[colors]] 𒄴 ≈ [[𓐍]] ) ⇔ Kolk-[[Rabe]]  

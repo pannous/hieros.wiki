@@ -1,5 +1,7 @@
 [𓂋](𓂋) 𓂋𓂋𓂋 𓇠 𓌽 𓌾 𓌿 𓍀 Gerste  
 
+𒄀𒈾 giʳna <> [[grain]] vs [[cane]]
+
 grains =  
 [𓈎](𓈎) 𓄿 [𓅱](𓅱) 𓈒 𓏥  
 q.air.un.𓈒𓏥 ⋍  

@@ -13,6 +13,10 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who”  
 𓅓 𓂟 , 𓅓 𓂝 ምን  min ምንት mənt “what”  
 
+# memo memno mnemonic ment
+𓂟 𓈖 𓅘 𓎛 𓇱 = 𓏠 𓈖 𓎛 𓈒 𓏥 | wax | मोम momⁿ موم мом մոմ 蜜蜡  
+
+
 [[𓁹]] 𒈠𒈾𒀀𒋾	manāti "see"   𔖫𔐤𔓷	 •mana(ha) Proto-Anatolian *manā- PIE *mn-eh₂- ?  
 
 𓂋 el-man-da el-man-ti 	al'menta(l)	"think" 𒂖𒌋𒌋𒁕;𒂖𒌋𒌋𒋾;𒌌𒈠;𒂖𒈠; ul-ma lma-; el-ma;  

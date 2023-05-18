@@ -69,3 +69,9 @@ Achmoses
 𒂗𒎌𒅀  
 EN.MEŠ-ia  
 my lords 
+
+# Muskat? مَسْقَط masqaṭ Muscat capital of Oman "place of birth" 𓄟
+
+𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” κουνούπι kounoúpi +++ GRE
+𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | cunupi … 𓅓Mo𓋴S𓀙𓅯Qi𓏛𓏥Tor <> Con-MuskeTier? 
+𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | <> акәыбры aḳ°əbrə

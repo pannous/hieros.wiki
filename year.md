@@ -1,6 +1,6 @@
 𓆵 𓆶 𓆴 𓆳 󴌴 year  
 
-# [[Sun]] [[season]]  
+# [[Sun]] [[season]]
 𒈬 šattum sannat ሰነት sänät 𐎌𐎐𐎚 šnt [šanatu](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C5%A1anat-) 𒌓 ˢUTU ᶻUTU Zeit time "year"  
 𒈬𒀭𒈾 #sanat  𓇳☉☀☼🌞  vs  
 𒈬𒀭𒈾 •Monat mu.an.na 🌑🌒🌓🌔🌕🌖🌗🌘 [[𒈬]] 𒑱𒑱𒀸𒑱 [[𒌍]] [[month]] 𒀀𒉡 mû.nu moon "time" monsun  
@@ -13,7 +13,7 @@
 [[𓆳]] anno 𒀭𒌓 AN aŋŋanɪ 年 nián ein.jahr a-[[new]](year) ( 年 nián ⋍ 牛 niu oxen-count)  
 [[𓆳]] anno 𒀀𒉡 a-nu "time" 𒀭𒉌𒂊 an-ni-e an-ne-e aniversary "years"  
 
-[[𓆶]] 𒉿𒂖;𒁁𒌌	pi-el; be-ul	𓆶 piel beul bloaz ball = prom •prompe ⲣⲟⲙⲡⲉ во@Perm pai@Malay ປີ pī@Thai  
+[[𓆶]] 𒉿𒂖;𒁁𒌌	pi-el; be-ul	𓆶 piel beul bloaz/blēdnī@Celt ball = prom •prompe ⲣⲟⲙⲡⲉ во@Perm pai@Malay ປີ pī@Thai  
 [[𓆶]] 𒉿𒂖 piel ⇔ 𒎕 pir 𒈾𒎕 in 𒈾𒀊𒅕 napir 𜎂𜎯𜏳𜒋𜎊 [[nabu]] 𓇹/𓇳  
 [[𓆶]] பகல் pagal=day/time 󴃢  
 [[𓆳]] ja [[[𓆵]] Jahr year < tjahri տարի tɑɾi [[𓆴]] [𓆵]] ⇔ [[turn]]  

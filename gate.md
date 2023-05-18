@@ -16,6 +16,7 @@ gate Getür Gatter Tor [[𓉿]] [[𓉻]]
 [[𓊀]] gate = [[door]] Tor 𐎘𐎙𐎗 ṯġr שַׁעַר shá'ar (Scharnier)
 [[𓈋]] gate = [[door]]  द्वार dvār در dar দরজা dorja  դարպաս darpas دَروازٕ derweze 
 
+𒄀𒆕 𒄀𒆕𒀀  gi-du₃;gi-du₃-a gidua Gatter "reed fence"  #kikkišu 
 
 𒂵𒁺  ga-du gate? door jamb? 
 

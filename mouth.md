@@ -7,6 +7,11 @@
 𒉿𒄿𒋙𒉡 pi-i šú-nu Phressen "their mouths"  ( plural pronoun )
 
 
+𓅓 𓄈 mel₃ meli₂ مِل mil مل mol Maul монгон #nemlû ⲛⲁϩⲃⲓ nahbi •nambilu nam.hals? *mońŋe моңон Manchu ᠮᠣᠩᡤᠣᠨ monggon
+
+𓅓 𓄈 муйын muyın [[mouth]] Mangel mangle (gug, gulp) <> моңон ᠮᠣᠩᡤᠣᠨ monggon <> manque manger <> λαιμός laimós "neck"
+
+
 # [[π]]rund ⇔ front
 
 # π𓂋 [[π]]rund  φάρυγξ phárunx, “throat” բերան beran burnà “mouth” frūmen “larynx, throat” > فَمّ famm

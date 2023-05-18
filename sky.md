@@ -22,12 +22,10 @@
 
 𒀭 𒆠  an-ki "the universe, heaven and earth" •sunky > sky  
 
-# [[air]] ⋍ sky  
+# [[air]] ⋍ sky
 𓅃 𓄿 air < арв arv < europe 𓅆 !  
 
-
-
-
+𒌋𒈦𒆏	gira sky, heaven, concealment
 
 Maybe with modern reflections:  
 আকাশ akax  

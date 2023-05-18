@@ -1,12 +1,17 @@
 [[𓃱]]  
 [𓂻](𓂻)  
 [[𓈝]]  𓈙 𓂻 sh.ir ≈ [[gir]]
-[[𒆭]] kur₉, ku₄ /kur/ 𓂻 GIR courir "enter" <>
+[[𒄊]] gir₃ 𓂻
+[[𒁽]] gir5 courier carrier @ 𓂻 𓏮 
+[[𒁺]] gir7	courier carrier	"runner, trotter"
+[[𒆭]] kur₉, ku₄ /kur/ 𓂻 GIR courir "enter" 
 
+𓃱 ≈ 𓂻 in 𓂧𓂋𓄛 ćir 𒅔 gir₁₂ 𒉾 gilim₂ Getier 𓄜 Tier "animate things, rodent, (wild) animals, moving things"
 
-𒄈 ≈≟≈ 𒄊 GIR3, | ĝiri3 (giri3) [10822x] = foot; path; via, by means of, under the authority 𓌨 𓂋  
+𒄈 ≈≟≈ 𒄊 GIR3, | ĝiri₃ (giri3) [10822x] = foot; path; via, by means of, under the authority 𓌨 𓂋  
 
 𓂻 𓏮 𒄊 𒅀 GÌR.II "feet" 👢 foot-gear 
+
 
 𒄀𒊒 	ge-ru [[guerre]] 	attack, to be hostile to  
 𒃼 𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  

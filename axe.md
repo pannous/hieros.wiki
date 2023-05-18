@@ -22,6 +22,8 @@ Near perfect matches for “axe”
 𒍏𒀉𒀸𒃻  urud a2-aš-ĝar āšĝar "an ax"  
 𒍏𒄩𒍣𒅔 {urud}ha-zi-in "axe" ⇔ adze  
 
+𒍏𒂆 urudgiĝ > ardge > adze ≈ axe
+
 𔔼 | axe | बन्चरो bancaro ⇔ 𔖝 PAN  
 𔔼 | axe | ፋስ fas < πᾶς 𔖝 𔗣  
 𔔼 | axe | 𓐍 𓊪 𓈙 •karpaš < πᾶς 𔖝 𔗣  

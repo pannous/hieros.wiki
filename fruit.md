@@ -20,7 +20,11 @@
 
 paɻam > பழம் (paḻam) ఫలము (phalamu) plum Pflaume  
 
-# berry ⇔ ⲃⲉⲣⲓ  
+𒉋 PEL pyro  
+𒉋 PEL pear fruit
+𒉋 BIL₂ berry fruit
+
+# berry ⇔ ⲃⲉⲣⲓ
 𓂋 𓈖 𓊪 𓆶 𓆰 renew  
 ⲓⲣⲓ  ⲛ'ⲃⲉⲣⲓ = renew, erneuern, make new  (√ⲃⲉⲣⲓ [[pure]] [[new]] )  
 
@@ -57,7 +61,7 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 
 𓆹 bud Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
 
-# Perser Pfirsich peach fruit apricot / ᵍArmenian  
+# Perser Pfirsich peach fruit apricot / ᵍArmenian
 𒅈𒌋𒌋𒉡  ar-man-nu 𓄿𓃭𓆲𓇋𓇋𓈖𓄿 ꜣrmꜥynꜣ ἀρμενιακόν armeniakón +++  
 𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ  
 𒅈𒌋𒌋𒉡  apricot tree  

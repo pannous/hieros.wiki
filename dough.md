@@ -1,4 +1,4 @@
-[𓏐](𓏐) ⋍ [[𓏏]]  
+[𓏐](𓏐) ⋍ [[𓏏]]  <> 𓍔 𓍘 Tigel
 
 𒀸 TA 𓏏 Teig dough flour bread
 

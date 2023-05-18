@@ -7,8 +7,8 @@
 [Adjectives](Adjectives) via suffix **-ty** 𒌅 -tu limut-tu 𒅆𒌨𒌅 [[evil]]
 [Adjectives](Adjectives) via suffix **-ty** 𒌓 -tú -tig -tag -dag -day -utu 𒇷𒄷𒄭𒌓 le-mut-tú lemuttú [[evil]]
 [Adjectives](Adjectives) via suffix **-tis** -dis -𒑰  𒊩𒑰 saldis "siegreich" fortis "strong" candidis -ιδος -idos
+[Adjectives](Adjectives) via suffix **-tig***  𓇥 𓂋 𓇋 𓂡 kräftig "strong"
 [Adjectives](Adjectives) via suffix **-y** -ig -ive -[𓇋𓇋](𓇋𓇋) -𓏮  fun => funny 一二  
-
 
 
 

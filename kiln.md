@@ -1,5 +1,8 @@
 # kiln
 
+𒆠𒊒  ki-ruⁿ kīru 𒄥𒄥 gur-gur /qurqurru/ гъукӏэ ğʷukʼe [[cook]]
+𒌋𒀜  girⁿ   kīru  גִּיר gir կիր kir …
+
 𒅎𒇌 oven ≈ vent [[wind]]
 
 # tin worker "smith" 𒌣 simugᵗ
@@ -32,9 +35,6 @@
 𓏏 𓍔 𓄿 𓉐 | kiln | áith < भट्टा bhaṭṭā 𓉐 vs فَرْن farn:furnice fire  
 
 [[𓌨]]  
-
-𒆠𒊒  ki-ru kīru 𒄥𒄥 gur-gur /qurqurru/ гъукӏэ ğʷukʼe [[cook]]
-𒌋𒀜  gir   kīru >  
 
 kiln (for lime or bitumen)  
 → Akkadian: 𒌋𒀜 (kīru)  

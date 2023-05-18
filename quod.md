@@ -2,7 +2,7 @@
 
 𓐪 #qd ≠ 𓊧
 
-quote quiz chat  
+quote quiz chat  𒅗𒌤	gu₃de₂ say
 
 what which ⇔ [[genitive]] / possessive marker [[que]] [[𓆑]]  
 

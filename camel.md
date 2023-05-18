@@ -1,7 +1,8 @@
 🐪	 dromedary camel
 🐫	 bactrian camel
 
-🐪 𒃵𒂷 gammal camel < καμπούρα kampoúra "hump(back)" <> [[gamma]] 𒄑𒉽𒈿 ĝeš gam₃ #gamlu
+🐪 𒃵𒂷 gammal camel < καμπούρα kampoúra "hump(back)" <> [[gamma]] 𒄑𒉽𒈿 ĝeš gam₃ #gamlu :
+𒄘𒁄𒄑𒆕𒀀	gu₂ᵐbal-ĝiš-du₃-a "hump" guᵐbal <> Kuppel cupola Kübel “cup” 
 
 𒁲𒁉𒀉	di-bi-id dibid dia²pod deve "camel" <> toe 
 𒁲𒁉𒀉	ti-bi-id тибе tibe twi²feed tebe@Turk тӗве tĕve ᵗʔibil إِبِل  дөйә 驼 tuó туә tuə "camel" <> toe 

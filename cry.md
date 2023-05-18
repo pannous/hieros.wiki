@@ -2,7 +2,9 @@
 
 𓐍 𓂋 𓊤 𓃭 𓅱 𓀁 | voice, noise | cry 𒅗
 
-𒅗 KIR₄ gu₃ kiri₃ [[CRY]] “cry, sound, noise, voice”  
+𒅗 KIR₄ gu₃ kiri₃ [[CRY]] 𒅗𒄯 “cry, sound, noise, voice”  
+
+𒅗𒊏𒄴;𒅗𒊏	gu₃e₃ra	cry	"to shout"
 
 cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ huàn  
 

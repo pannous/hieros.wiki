@@ -1,4 +1,4 @@
-# guerre  
+# guerre
 
 𒉽 KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 
@@ -66,3 +66,5 @@ guerre < courir •𓐍𓂻 < [[circle]]
 𒆟  gir₁₁ | yoke | ярмо́ jarmó ꙗрьмъ jarĭmŭ ⇔ 𒂡 ḫir PIE *h₂er- “to join”  
 
 𒀀𒈾𒃼 a-na-qar ana'guer "tear down" (cities to the ground)  
+
+𒍚𒆜	guana	[[guerre]]s battle

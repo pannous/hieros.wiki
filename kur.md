@@ -268,6 +268,10 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒄯]] 𒄯𒊕 ḪUR.SAG  [[Kur]]Schan mountains 𓈋𓏤  
 [[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz EARTH ⇔ [[half]]  
 [[𒋳]] guruš4 TUKU®
+[[𒄥]] GUR in 𒄘𒄥 gu₂gur pile up ≈
+[[𒄘]] gu₂ in 𒄘𒃻𒃻  gu₂gar gu₂šáʳ "gather, pile up" gar-gar ≈
+[[𒂷]] ĝa₂ĝa₂ 𒄘𒂷𒂷 "gather" 𒅗𒆥;𒅗𒌺
+[[𒃻]] gar in 𒄘𒃻  gu₂gar  pile up gar-gar
 [[𒌴]] UR harvest, gather, grab < [[KUR]]  
 [[𒊹]] šar ŠÁRA schwarz [𒈪](𒈪)  𒅎 šāru:wind/clay/im.  
 [𓈉](𓈉)𓈊 ⋍ land [𓌨](𓌨) Kuras 𐎘𐎍𐎘 Circ 4/3 𒆳 Third Terra [𓇾](𓇾)  

@@ -124,3 +124,17 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 𐎋𐎔 ϣⲟⲡ > seventh 7  口 kou+pa   copa 𓇹𓊪  
 
 𓊪 𓇹	 palm παλάμη palámē ϩⲓⲟⲙⲉ ᵖhiome palm 𓇹⋍🌴  
+
+
+𒊩 gyneᵗ genital  
+𒊩 vs 𒁀 in 𒀀𒂵 bu.ga back "rear" 𒀀𒁀 !?  
+
+𒈨 <> 𒈨 limb  𒁇 bar 𓃀 𒁁 bad, badr /bař/ [[𒑙]] 𒆯 𒀊 
+𒈨 medullaᵐ medlaim 𒈨𒁶 medim •am'dim անդամ andam "limbs"
+𒈨 membrum member "limb"
+
+𒈨𒄭  me-hi tissue mehi  ה•meşi  #himşu maothran @ Gaelic mô
+𒈨𒄭  me-hi tissue(paper) ƒƒƒ ορμαθός ormathós 織物 おりもの orimono ύφασμα ýfasma πλέγμα plégma 
+
+𒆠𒉈;𒅲·(𒅥𒊮𒀀);𒅲;𒅲·(𒆈)  mel₃;meli x (|KA×GAR+ŠA₃ +A|);meli₂;meli x (|KA×U₂ |) neck  neck  meli    #nemlû 
+

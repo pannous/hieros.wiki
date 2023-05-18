@@ -2,14 +2,17 @@
 
 𒁕𒀊𒁀𒆪 da-ab-ba-ku 𓆓𓃀𓂧 δabaku > speak 𓆓𓂧 davk talk
 
-[𓆓](𓆓)𓂧 Dice 𓂧𓌪 [[𒅗]] DUG talk tongue ⇔ [[song]] = [[𒊕]] saĝ sagen  
-[𓆓](𓆓)𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / [[𒆠]] 𒉈 𒈠 qí-bí-ma :  
-[𓆓](𓆓)𓂧 discuss / qais/ quoth / quest / quatschen / cwæd / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  ⇔  Hadith  
+[[𓆓]] [[𓂧]] reading continuum between D-C / Q-D
 
-[𓆓](𓆓)𓂧 θātiy (old persian)  
-[[𓆓]]𓂧 diδe 𓆗𓆗 **dice** decir dictate justice  𓂧𓇓𓅱𓀁 call (to) : √dicer tratschen [𓆄](𓆄)𓆄𓆗𓆗  
-[[𓆓]]𓂧 дийца    dɪɪ̆t͡sə  
-[[𓆓]]𓂧 [[Ha]][dith](https://en.wikipedia.org/wiki/Hadith)  
+𓆓 𓂧 Dice 𓂧𓌪 [[𒅗]] DUG talk tongue ⇔ [[song]] = [[𒊕]] saĝ sagen  
+𓆓 𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / [[𒆠]] 𒉈 𒈠 qí-bí-ma :  
+𓆓 𓂧 discuss / qais/ quoth / quest / quatschen / cwæd / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  ⇔  Hadith  
+𓆓 𓂧 quote quiz chat 𒅗𒌤	gu₃de₂ say sais #šasû 𒅗𒁆	gu₃dub₂	shout
+
+𓆓 𓂧 θātiy (old persian)  
+𓆓 𓂧 diδe 𓆗𓆗 **dice** decir dictate justice  𓂧𓇓𓅱𓀁 call (to) : √dicer tratschen [𓆄](𓆄)𓆄𓆗𓆗  
+𓆓 𓂧 дийца    dɪɪ̆t͡sə  
+𓆓 𓂧 [[Ha]][dith](https://en.wikipedia.org/wiki/Hadith)  
 
 𓆓 𓇓 𓅱 𓀁 "cry out" "recite"
 𓆓 𓋴 𓂋 "schrei" "cry out"
@@ -52,12 +55,12 @@ dice [[duce]] doceō teach docket **docu**ment [[token]] < [[take]] < **[[track]
 Derived forms with [[𓅓]] [[𓂋]], and [[𓋴]] (all grammatically clear in Egypt but merged in derived languages) :  
 [[𓅓]]𓆓𓂧 mutter, [[mot]]  
 [[𓂋]]𓆓𓂧 redet…  
-[[𓋴]][[𓆓]]𓂧 sagt…  
+[[𓋴]]𓆓 𓂧 sagt…  
 
-𓋴 [[𓆓]] 𓂧  𐍃𐌰𐌲𐌲𐍅𐍃 Sanges     song,singing,recitation,book ⇔ 𓆓 𓂧 𓌃  𓏥  
-𓋴 [[𓆓]] 𓂧  𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰𐌽 aussingen 🤍     read,recite  
-𓋴 [[𓆓]] 𓂧  |relate, recount, talk (of)| sagt gesagt ⇔ qiz?  
-𓋴 [[𓆓]] 𓂧  |relate, recount, talk (of)| spelled 𐍃𐍀𐌹𐌻𐌻𐍉𐌽  
+𓋴 𓆓  𓂧  𐍃𐌰𐌲𐌲𐍅𐍃 Sanges     song,singing,recitation,book ⇔ 𓆓 𓂧 𓌃  𓏥  
+𓋴 𓆓  𓂧  𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰𐌽 aussingen 🤍     read,recite  
+𓋴 𓆓  𓂧  |relate, recount, talk (of)| sagt gesagt ⇔ qiz?  
+𓋴 𓆓  𓂧  |relate, recount, talk (of)| spelled 𐍃𐍀𐌹𐌻𐌻𐍉𐌽  
 
 𓋴 𓆓 𓂧||© relate, recount, talk (of)|s'chat g'dice / gefasel: φασί ⇔ pthisi= ⋍ phrase  
 𓋴 𓆓 𓂧 𓄿||© fatten|χοντρός chontrós +++?<< shether? trashë gras groß  
@@ -82,13 +85,13 @@ ge'fasel: φασί ⇔ pthisi= ⋍ phrase
 𓆓 𓂧 𓌃 𓏤 𓏥||pronounced|cited-/ chat_ ➙ sayd  
 
 
-𓋴 𓆓 𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰𐌽 [[𓆓]] 𐍃𐌰𐌲𐌲𐍅𐍃 Singen ⋍ Schlangen!  
+𓋴 𓆓 𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰𐌽 𓆓  𐍃𐌰𐌲𐌲𐍅𐍃 Singen ⋍ Schlangen!  
 
 𓆓𓂧𓈖[𓆑](𓆑) schnacken, schNattern vs talk [𓅭](𓅭)  
 ⲁϫⲟ          viper  
 ⲁϫⲟ[⳼](𓏭)    say (ϫⲟ⳼)  turu,tell@ Elamite  
 
-𓋴𓊪𓂋[[𓄭]] sprechen s'pre.kaną speak super.kaną se.kaną sagjaną sagen sagt 𓋴[[𓆓]]𓂧  𐍃𐌰𐌲𐌲𐍅𐍃  
+𓋴𓊪𓂋[[𓄭]] sprechen s'pre.kaną speak super.kaną se.kaną sagjaną sagen sagt 𓋴𓆓 𓂧  𐍃𐌰𐌲𐌲𐍅𐍃  
 
 write დაწერს  dɑ t͡sˀɛrs  dice touch do.scri.ban ⇔ яздан   jəz.dən  
 

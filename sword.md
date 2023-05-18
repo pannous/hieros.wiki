@@ -8,7 +8,9 @@
 # 𓌜 scimitar <> [[mace]] [[machete]] [[messer]]
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword, machete | μάχαιρα mákhaira 𐃉 мечь mečĭ meč mæki 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis "sword"
 
-𒄑 𒆪 GIŠ#kaki "sword" :
+𒄑𒁍𒁕 is.púʳ.da "spear"™ ≈sword≈ "lance" 𒁍 GID₂ in 𒀉𒁍𒁕  ar-gid2-da  #ariktu agida 
+
+𒄑𒆪 GIŠ#kaki "sword" :
 
 𒆪 KUR кард kard цирхъ cirq 𐌷𐌰𐌹𐍂𐌿𐍃 ḫairus חֶרֶב ẖérev "sword" <> [[𒆬]] KU₃
 𒆪 KUR > •kul kill ҡылыс qılıs кӏалден ḳalden <> 𒆬 KUˡ χαλκός khalkós <> gladius gladiator:
@@ -24,6 +26,7 @@
 𒆪 •ÇV ⲥⲏϥⲉ sēfe ሰይፍ säyf סַיִף sáyif
 
 𒄑𒆪𒎌 KUR.MEŠ [[guerre]]s Kämpfe 
+
 
 # 𓌜 scimitar <> [[mace]] [[machete]] [[messer]]
 
