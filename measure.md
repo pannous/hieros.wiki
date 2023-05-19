@@ -144,3 +144,5 @@ U18	𓍆	measure		pick in basin
 𒈬𒊓𒊒   muⁿsa-ru ⇔ mention memorial  
 𒈬𒊓𒊒   mu-sa-ru ⇔ [[measure]] mark  
 𒈬𒊓𒊒   inscription  
+
+𒄘𒁇  gu₂bar (copper) ingot 2. [[cup]] 3. a measure

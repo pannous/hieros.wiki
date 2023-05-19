@@ -1,5 +1,7 @@
 see [[metal]]s  
 
+𒄘𒁇	gu₂bar (copper) metal ingot 2. [[cup]] 3. a measure
+
 [[𒆬]] KU₃ Erz 𒍏 +𒆬=𒍐  (𒆬> 𒌋 )  
 [𓈕](𓈕) [𓈕](𓈕) copper chop [cone](cone) [tin](tin) [𓆩](𓆩)  
 𓈔 𓏏 𓏮 𓂡 coppersmith Copten  

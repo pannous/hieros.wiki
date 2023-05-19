@@ -1,7 +1,10 @@
 𓋀 𓏏 𓆅Fe+𓋴S+𓏏T > West < rav𓇳set > (r)occid  
 
-
 [[𓆄]][[𓏏]] ⋍ [[𓋀]] ⋍ 𓆄 𓋴 𓏏  
+
+𒌓𒋙𒍑;𒌓𒋙  utu-šu₂uš ;  utu-šuš2 ʷutušuš  "the West" "sunset" #šamši #ereb Europe  
+
+𒌓 vs 𒌗 moon 🌕 in 
 
 𓇋 𓏠 𓈖 𓏏 𓈉||the West|[[Immen]](https://dict.leo.org/german-english/Immen)-Tal [[Goth]] : 'Land of Beest/wasps/vest'  
 [[𒍠]] ⇔ 𓂋 𓏠 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side |  
@@ -26,7 +29,6 @@
 [[𓇋]]𓏠𓈖𓏏𓈉 Feather-Mount (West-Gebirge جبل⋍غَرْب) vs hither  
 [[𓋀]]𓏏 𓆅Fe+𓋴S+𓏏T > West < rav𓇳set > (r)occid  
 [[𓋅]]  
-
 
 𓃀 𓈖 𓅣 •bimenst > [[Venus]]t 𐏓𒐊 #imnu yemen [[right]] [[west]] vs [[east]] •Femnust?
 

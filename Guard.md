@@ -1,4 +1,4 @@
-# 𓐍 𓂤 𓏏 𓏛 𓏥 guard  
+# 𓐍 𓂤 𓏏 𓏛 𓏥 guard
 𓀸 𓐍 𓏏 𓏛 𓏥 | overseer, administrator | guard  
 [[𓂤]]  
 𓉗 hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
@@ -13,6 +13,8 @@
 [[𒂕]] ⋍ 𒌈 egir₄ [[guard]] ≈ cored : Wehr ≈ weir ☑  
 
 𒃼𒁺	gar₃-du	gardu guard, soldier	#qardu [[guerre]]  
+
+𒊥 gud₂ 𒄞𒌓 gu₄ʳud guard "hero, warrior" "jump, escape"
 
 [[𒋼]] GALLAx GALLAₓ 𒋼𒇲 GALLA "guard" “policeman”  
 
