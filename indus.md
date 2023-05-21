@@ -1,11 +1,11 @@
 DO NOT COPY ANY SIGNS OUTSIDE THIS FILE! they will be just a bunch of 𜓥𜓥𜓥𜓥 !  
 
-[[harappan]] for other private font  
-
 Completely unofficial mapping of private Unicode range 0xE000 to 0x1c540 so that Sublime text can render it.  
 
 [Download inofficial Font](http://pannous.com/files/IndusScript.ttf)  
 also contains semi official Linear-Elamite block!  
+
+[[harappan]] for other private font  
 
 Just so that one can work with the data, but not for communication!  
 
@@ -15,7 +15,7 @@ We don't know how abstract the script was and how much was rebus reading, but gi
 Like how Vikings would rarely think of "day" when seeing the letter ᛞ *dagaz ("day").  
 Multi-association might help further in abstraction, like when one would remember ᛞ also as daggers.  
 
-Many continuum connections, where does one SIGNS group start, where does it end?  
+Many continuum connections, where does one sign group start, where does it end?  
 There is a very limited set of ligatures,  
 only a few abstract signs are heavily altered, indicating a very limited set of abstract phonemes among:  
 About 100 clear clusters ± some more or less identifications! => syllabary ?  
@@ -50,16 +50,16 @@ The only rare ligatures seem to be:
 𜜢 ≈ 𜜷 ≈ 𜝀   in 𜯾 𜯿 𜰀  "forks"  
 
 ^   e.g. 𜜢 𜝂  "roof"  
-𜜢 𜝂 𜝅 𜝆 𜝇 𜡮 𜡧 			fork ligature with 𜜢 𜝬  
+𜜢 𜝂 𜝅 𜝆 𜝇 𜡮 𜡧 		ligatures of fork 𜜢 𜝬  
 𜜷 𜱠 𜱔  
 𓊤 𜬘 𜬊 𜬈 𜬍 𜬛   rudder in 4 shapes relevant? shape continuum 𓊤 rudder ⇔ ladle spoon?  
 𜫭 ≈ 𜬜 ≈ 𜬬 ?  
-𜎺 𜐽 𜬦 𜬧 𜬨    just like Elamite  
-𜕝 person 𜐧𐀪 p.riˢ person !  
+𜎺 𜐽 𜬦 𜬧 𜬨    just like [[Elamite]] 𜏝 𜏛  
+𜕝 person 𜐧人 𜐧𐀪 p.riˢ person !  
 𜗛 𜗜 most abstract man looks like 𐘒 MI! 𓏠 𓈖 𓃒 herder?  
 
 𜢿 𜣂 pfote ?  rare gammafication  𜪣 𜪦 𓋴 Γ !?  
-𜣧 𜤄  -''- ?  
+𜣧 𜤄  -''- ?  𜐙 li
 
 # leave and dots
 𜢧 𜢫 𓈘 𓈐  
@@ -67,11 +67,9 @@ The only rare ligatures seem to be:
 𜢳 𜢹 𜎋 𜎌  
 𜢪 𜢮 𜎄 𜎉 𜎊  
 
-
-
 𜑽𜑽 ≈ 𜢪 ≈ 𜎄 ≈ 𜎁 … ≈ 𜎂•𜎂 ?  
+𜖂 𜖐 
 𜖂 𜖎  
-𜖂 𜖐  
 𜖮 𜖱  
 𜙕 𜙖  •nau!  100%  𜎂 na 𒈾 na 𓈖 na   ( fish in water )  
 𜙕 𜱣  𜎁 ≈ 𜎂  simplified pretty sure  
@@ -108,7 +106,7 @@ The only rare ligatures seem to be:
 𜙓 BUT! fish+human can be in egg too 𜑾 B 𜑽 ob,heb,water!?  
 𜚏 easter egg ;)  
 
-𜪱 𜪴 𜪷  
+𜪱 𜪴 𜪷  ￪⼌
 
 𜦮 •kappa only abstract, heavily modified  
 𜦹 𜧁 𜧇 𜧑 𜧞 𜧐 =>  
@@ -159,27 +157,27 @@ Men ligatured:
 𜗪 double bow 𜑹 𜑺 ?  
 𜕝 person 𜐧𐀪 p.riˢ person !  
 𜕀 𜕌 𜕑 𜖁 𜕺 𜕙 𜕬 water carrier 𓂓 … significant (different) abstractions!  
-𜖂 𜖎 bull man exclusive water access  
+𜖂 𜖎 bull man exclusive water access 𒀭?
 
 Animals:  
-𜗹 cows (right facing with double ear)  
+𜗹 cows (right facing with double ear) ≈ 󱁕 ≈ 𓃒   
 𜘃 horse (left facing with single top ear)  
-𜘢 cat / mouse ? why falling?  
+𜘢 𜚑 cat / mouse ? why falling? 𓎔 flax ? 𒃰 GADA ?
 𜛺 beetle 𜛾 turned into abstract sign 𜗬  
 𜛺 𜛾 𜦮 𜦭 𜦳 𜦴 Käfer ⇔ 𜗬 𜦫 𜦬 ? 𜐳 𜐵 k Kappa 𜐻 p b beetle 𓆣 𓐍𓊪𓂋𓂋 see peculiar P⇔K  
 𜦸 would support 2≈bi≈beetle reading BUT 𜐳 kappa is locked in Elamite  
 𜛍 𜛗 worm and worm gunu very abstract ⇔ grammatical 𓆑 !  
 𜙸 bat? ⇔ 𜎻 𜐣 𜎺  
-𜘺 leg like 𔒗 li₃/lìᵍ •leg 𔒖 LIₓ 𓄙 RE 𓏯 𓄗 ϭⲁⲗⲁⲩϫ calauč jalka jalg the leg  
+𜘺 𜘹 leg like 𔒗 li₃/lìᵍ •leg 𔒖 LIₓ 𓄙 RE 𓏯 𓄗 ϭⲁⲗⲁⲩϫ calauč jalka jalg the leg  
 
 𜚑 𜚐 𜙻 𜙼 𜙽 mouse/scorpion ⇔ Huhn confusion  
 𜚭 what is this?  
-𜛉 𜛊  select ligature: hunted?  
+𜛉 𜛊  select ligature: 𜯝𜙽 𓍲𜙽 hung/hunted? 
 𜚒 birds much confusion, aleviated through eggs:  
-𜚃 𜑾 B 𜑽 phonetic support for bird, water bird??  
+𜚃 𜑾 B 𜑽 Elamite 𜑿 phonetic support for bird, water bird??  
 𜙓 BUT! fish+human can be in egg too 𜑾 B 𜑽 ob,heb,water!?  
 𜚏 easter egg ;)  
-𜜓 bee reminiscent of 𔓀 wá/wí bien  
+𜜓 bee reminiscent of 𔓀 wá/wí bien devash debora
 
 # plants
 
@@ -212,32 +210,34 @@ We don't have number tablets yet, so higher numbers could be any base
 𜡚 𜡛  
 𜡜 𜡝 𜡞 𜡟 𜡠  
 𜡡 𜡢 𜡣 𜡤  
+𜡸 𜡹 𜡺 𜡻  
+𜡳 𜡴 𜡵 𜡶 𜡷  
+𜡮 𜡯 𜡰 𜡱 𜡲  ⇔ 𔖸 𔖹 𔖸𔖱  
+𜡥 𜡦 𜡧 𜡨 3ʳᵈ
+𜡩 𜡪 𜡫 𜡬 𜡭 4 
 𜡋 8  
 𜡊 9  
 𜡇 𜡈 𜡉 3*4 dozens!  
 𜡕 𜡖 𜡗 4*4 = 16 𜡙 special (religios) purport?  
-𜡘 wtf ;)  
-𜡥 𜡦 𜡧 𜡨  
-𜡩 𜡪 𜡫 𜡬 𜡭  
-𜡮 𜡯 𜡰 𜡱 𜡲  ⇔ 𔖸 𔖹 𔖸𔖱  
-𜡳 𜡴 𜡵 𜡶 𜡷  
-𜡸 𜡹 𜡺 𜡻  
+𜡘 7+3 wtf ;)  
 𜡼 𜡽 𜡾  
 
-𜢄 𜢅 𜢊 moon and time 𓇹 𓇺 𓆳  
-𜣄  
+𜢄 𜢅 𜢊 moon and time 𓇹 𓇺 𓆳 𓆵 𓆶 𓆴 𓆳 𜑾 𜑽 𜑿 
+𜑽 "bow" in 𜗠 
+𜣎 "bow" in 𜗡 𜗢 𜗣 𜗤 𜗥 𜗦 𜗧 𜗨 𜗩 𜗪 𜗫  
 𜣉 𜣍 “bow”  
-𜣎 "bow" ?  
+𜣄  
 𜣻 horn clearly  
 
 # strange series
 𜣖 𜣘 𜣢 𜣧 𜣨 𜣩 𜣲 𜣻 could be at least 5 different clusters  
 𜥉 𜥗 𜥞 𜥟 𜥠 𜥢 𜥸 𜥼 𜥉 strange boomerang continuum  
-𜨆 𜨌 𜨍 𜨎 𜨠 𜨟 𜨥 𜨭 𜨓 𜨑 𜨐 𜨖 𜨌 𜨠 𜨘 𜨙  strange continuum  
+𜨌 𜨍 𜨎 𜨠 𜨟 | 𜨆 𜨥 𜨭 𜨓 𜨑 𜨐 𜨖 𜨌 𜨠 𜨘 𜨙  strange continuum  
 
 𜙕 𜙖 fish in 𜎂 nau! vs 𜎌 𜖎 men meander 𜖐 path 𜑾 / 𔗐 nau2 !  
 𜘨 𜘮 part of 𓍁 in Proto ( 𜘥 𜘦 𜘧 continuum dubious)  
 𜞰 𓂓 combining 𓆸𓆹 like in Egypt??? <<<  
+𜞰 𓂓 combining 𓂝 𓂞 ?
 𜞰 𓂓 ka supported by 𜛺 •kappa in 𜠁 𜠂 𜠃 𜠄 𜠅 𜠆 𜠇 with 𜟢𜟢 leaves/phyto? 𓇓𓇓?  
 𜞰 ≈ 𜠁 => 𜛾 ≈ 𓂋 ᵏring !? <<<  
 𜧻 𜨅 𒆳 𓂓 kur kar connection! ⇔ (carp grab 𓂝)  𜧵  𜧶  
@@ -254,6 +254,7 @@ We don't have number tablets yet, so higher numbers could be any base
 𜖰 male 𜗌 female ? 𓏠 feminine ? 𜑊 𜑎 [[nu]] 𒉡 女 𒊩 牛 niú  
 𜗕 𜗖 𜗗 men / mun 𒊩 ? minions minors ?  
 𜖸 bound captive?  
+𜕀 guru 𒅍 guru₃ "carrier" 𜕟  गुरु guru "grave"
 𜕺 march ?  
 𜗱 libation?  
 𜗙  ⇔ 𓀘 𓀙 𓀚 𓀛 𓀜 𓀝 𓀗  

@@ -283,7 +283,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒆸]] GUR4 (KUR4) groß great 𓋴𓂋[𓃱](𓃱)  𓈎𓄿𓅱𓀠   gir8 (kir3)  
 [[𒋛]] horn (sé=ZI,sú=ZU šu) corner keras *keron! 𒋛 𒋝  
 [[𒌵]] URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu ⇔ 𒃻 šá  city!  
-[[𒅍]] gur₃ carry 𒂵 ga.ri 𒂆 𒊏 𒋃  
+[[𒅍]] guru₃ carry 𜕀 guru "carrier" 𓈎𓄿𓅱𓀠 grave great
 𒌋[[𒀜]] gir kīru > kiln  [[wanderwort]]  
 [[𒃲]] *Gur [𓅨](𓅨) Gul ⇔ 𒐼 Šar ⇔ 𒆳 KÚR ⇔ 𒃼 Gar  
 [[𒌷]] Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters Γ𒂅𒂆 Gammas  

@@ -35,3 +35,7 @@ Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)
 
 𒄖 guʳ ≈ 𒄴 𓐍 gray in 
 𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl ( kala = [[black]] [[colors]] 𒄴 ≈ [[𓐍]] ) ⇔ Kolk-[[Rabe]]  
+
+𓈎 𓂋 𓂋 𓊡 | storm - cloud| •graut coort@LAT  कोहरा kohrād  > cloud <> Graupel
+
+gray <> गुरु guru "grave" 𜕀 guru 𒅍 guru₃ 𜕟 grieve (according Upanishad) <> agade

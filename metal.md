@@ -275,3 +275,7 @@ mirror
 
 agugPI  [OBJECT]  𒀀𒈖 𒉿  a-gug2-PI / AB.GAR5.PE / A.LU3.WE  "a metal item"  
 
+
+𒄘	gun₂ 𒄘𒌦 gu₂un √[[gene]]	yield; load;  √coin: rent, tax, tribute; a unit of weight		#biltu 
+𒄘 gùⁿ ganz 𒄘𒀭𒂠	gu₂an-še₃ 'total' 𒄘𒂗 gu.en 𒄘𒋛𒀀 gùⁿsi.a
+𒄘 gùˡ whole all [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam  𒅗𒆷𒈠 	ka-la-maⁿ [[𒆕]] kali "Keil" vs Kerbe

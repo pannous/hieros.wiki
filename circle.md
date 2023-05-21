@@ -4,6 +4,7 @@
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 •paćrad [[𓐍]] kraḍ Kreis >  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 ବୃତ୍ତ bruttô বৃত্ত britt porowhita پرهون parhun 𓍲 𓈖 𓏌 𓅱 𓍶 "circle"  
 
+
 [[𓃉]] [[𓋪]] [[𓐍]] [[𓍶]] [[𓊖]] [[𓏖]] [[𓏗]]  
 
 𓃉 𓋪 κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos, “ring” (ri/ri swap)  
@@ -13,12 +14,14 @@
 
 vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
 
-
 stone circles :  
+[[𒃵]] gur₂ gyro "circle" gyropath #kippatu
 [[𒆳]] kraḍ ŧřaŧa 𐎘𐎍𐎘 = third [[3]] @ Berber ⇔ kraḍ 𓐍 rad 𓇳  
 [[𒆳]] KUR cir crc 𐎘𐎍𐎘 3  
 [[𐘿]] QE® 𐀤 qe® cir/quar 3/4 kur/kir 𒆳/𒆠  
 [[𒄯]] 𒄯𒎌 ḪAR.MEŠ ḫarness "rings" "bracelets"  
+[[𒄥]] GUR gyro #târuⁿ turn, churn, return, bend, wrap, twist, [[wind]] 𓈎𓂋𓊡  kiertää torque στρέφω stréphō  
+
 
 [[𓏹]] circle grad (degree)  
 
@@ -32,6 +35,7 @@ stone circles :
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | corona 𓇳  
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | [[𓍶]] Schnur Schnörkel  
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | ⇔ Schnecke 𓋹 𓈖 𓐍  
+𓍲 𓈖 𓏌 𓅱 𓍶 | circle | šumutu 𒃵 𒌓
 
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 𓊪 𓏲 𓋹 𓈖 𓐍 •paćrad who ˢank "Life is a circle"  
 
@@ -73,8 +77,6 @@ PIE *kʷékʷlos •kʷérkʷr
 
 𓍬 ᴷWRK/ᴷWND < 𓏲 WR/WN  
 
-[[𒄥]] GUR gyro:turn, bend, wrap, twist, [[wind]] 𓈎𓂋𓊡  kiertää torque στρέφω stréphō  
-
 ## ⲭⲗⲟⲙ [[crown]] / circle
 ⲓⲣⲓ ⲛ ⲭⲗⲟⲙ   make a crown, circle  
 ⲭⲗⲟⲗ ⳼ ⲕⲉⲗⲱⲗ - ⲥⲩⲣⲗⲓⲛⲍ ϩⲁⲓⲣ.ⲭⲗⲟⲙ    m. crown, wreath  
@@ -113,9 +115,11 @@ dāyrá دايره | rudè, rudi Rad [[reverse]]
 د و ر d-ov-r  √tour circling  دَائِرَة dāʾira “circle” track … … …  
 د و ل d-ov-ł 𓈋 dual:alternate دَالَ dāla:rotate  
 𒆪𒆪 durunaₓ  drehen turn √circle (𒆪𒆪 ku.ku)  
-[[𒂡]] šir₃ | bind, tighten | serra zerren syr… 𓍿𓊃 <  gir₁₁ [[𒆟]] gurt girdle harness [[kur]]  
 [[𒋢]]𒂡𒂡 /šeršer/, “chains“ @ [[Kerker]]  
 [[𒉠]]𒂡𒂡 /šeršerratu/ “chains”  
+[[𒂡]] šir₃ | bind, tighten | serra zerren syr… 𓍿𓊃 <  gir₁₁ 
+[[𒆟]] gurt girdle harness [[kur]]  
+[[𒃵]] gur₂ gyro in 𒄑𒃵 Gurt girdle
 
 circle > Kugel  
 
@@ -363,3 +367,6 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 Hebrew akrur "to move in a circle"  
 
 𓊖 ≈ 𒆠𒆘 garaš₂ military camp  
+
+𒀠𒄘𒄘 [[al]] [[gurgel]] "twist" kierto kroutit криви́ти kryvýty kręcić
+twist torzió torque astorcu storcu στρίβω strívo strangle csavar סובב sovév

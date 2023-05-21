@@ -1,19 +1,30 @@
-# Keil < Kerb ⇔ [[scrape]]
+# Keil < Kerb ⇔ [[scrape]] ⇔ [[mace]]
+
+𒈮 𓍊 𓍛 𓍐 𓌂 𓌉 𓌑 𓌃
 
 𓈔 Keil 𓄹 ⇔ Beil 𓃀 𓈔  
 
-خ ل ل	ḵ-ł-ł	Kuhle:hole keil:caulk ++  
+خ ل ل	ḵ-ł-ł	Kuhle:hole keil:caulk 
 
-𒆰 KUL ⇔ BAL 𒁄 ⇔ BÚR 𒁔  
+𒆰 KUL ⇔ BAL 𒁄 ⇔ BÚR 𒁔 ≈ 𒆰 ⋍ 𒁁𒀸𒑱 BÀD [[part]] [[break]]  
 
-𒆰 ⋍ 𒁁 𒀸𒑱 BÀD [[part]] [[break]]  
+𒆰 ⋍ 𒄖 in 𒄖𒌌 gu-ul gul keilᵉⁿ
 
-[[𓄜]] ⇔ 𓐍 𓃀 𓄢 Kerbe  
+𒄢 gul keilᵉⁿ "to carve, cut; to engrave; to destroy; to break; to flatten;" 
+
+𒄢 ≈ 𒌌 in 𒄖𒌌 gu-ul gul keilᵉⁿ
 
 𒆕 kali [[all]] 𓎟
 𒉌 ZAL  NA/LI •nail •Nagel •Nagezahn ⇔ [[negro]] [[𒉌]][[𒆳]] !  
 
+
+[[𓄜]] ⇔ 𓐍 𓃀 𓄢 Kerbe  
+
+𓐍 𓈖 𓌰 [[Keil]] in 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 ≈ 𒆪𒇷;𒄖𒇷;𒅥𒇷  ku-li/gu5-li;gu-li;gu7-li guli  "friend, comrade" Kumpel
+
+
 [[𓂎]] χεῖλος kheîlos ceiling Keil (kerb)  
+
 
 Keil “keel-billed key wedge gib godet quoin coign cotter spline shim”  
 

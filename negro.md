@@ -62,3 +62,5 @@ T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN!
 
 𒆳𒉡𒆳𒋾  mat nu-kur-ti 𒆳 negerty  
 𒆳𒉡𒆳𒋾  enemy country  
+
+𒄘𒃻𒄯𒊏  gu₂niĝ₂ar₃-ra vetch; lentil?  guniĝara    

@@ -222,3 +222,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 𒉆 SÍN > -ness [[reverse]] in 𒉆𒃴 cleverness, skilfulness 
 𒉆 NAMˢ > -ness ?
+
+𒍀 gur₅ 𒄖𒌷 GU×URU usually URU x GU

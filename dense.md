@@ -25,6 +25,8 @@ Basque astun 𓊌 ⋍ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖�
 
 𒋗𒉿𒀀𒊒𒍑		 /suwārus/ schwer "heavy"  
 
+𒆸;𒅗;𒉌	gur4;gur14;gur1₃ grave, great "thick; big"	#ebû;rabû;kabru 
+
 # baryo bear burden
 𓃀 𒁇 bar  
 𓉐 port  

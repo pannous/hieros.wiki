@@ -1,8 +1,10 @@
 𓐍𓂋[[𓊤]] “cry“, abundant root, related to [[call]] [[howl]] [[kuon]] 犬 quǎn (dog,wolf) [[口]]丂 koǔ (+[[cow]])  
 
-𓐍 𓂋 𓊤 𓃭 𓅱 𓀁 | voice, noise | cry 𒅗
+𓐍𓂋 𓊤 𓃭 𓅱 𓀁 | voice, noise | cry 𒅗
 
 𒅗 KIR₄ gu₃ kiri₃ [[CRY]] 𒅗𒄯 “cry, sound, noise, voice”  
+
+𒅗𒊑𒀀	gu₃-ri-a "cry" 𒍀
 
 𒅗𒊏𒄴;𒅗𒊏	gu₃e₃ra	cry	"to shout"
 

@@ -1,5 +1,7 @@
 heavy see [[dense]]  
 
+𜕀 guru 𒅍 guru₃ 𜕟  गुरु guru "grave" grieve <> gray
+
 𒂂	 dugud dick  
 
 𒋗𒉿𒀀𒊒𒍑	suwārus schwer "heavy" 𒆪𒉿𒀭𒍪𒍑 kuwanzus  

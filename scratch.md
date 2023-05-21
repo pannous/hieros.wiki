@@ -30,3 +30,5 @@ scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root 
 ⇔  
 𒄭𒊒 	ḫe-ruᵛ carve  
 𒄭𒊒 	to dig  
+
+𒄢 cat 𒄢𒈝 Kater •catlim catˡ חֲתוּלָה khatulá חָתוּל khatúl cult gulᵗum ⇔ 
