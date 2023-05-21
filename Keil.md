@@ -71,3 +71,5 @@ krǫmpn “cramp” kopáč “digger”  dagger
 𒅅 Hecke ⇔ Äcker 𒀝𒆰𒇻 ak-kul-lu > 𒀠𒇻 ᶜal-lu kájlo [[Keil]] “hoe”  < [[𒆥]] GUR  
 
 1 ek Eck edge [[𒁹]] daš [[dagger]] 
+
+𒄬𒄬𒆷 	hal-hal-la halhala	¬heil killᵈ "completely destroyed"
