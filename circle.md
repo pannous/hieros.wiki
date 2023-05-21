@@ -370,3 +370,5 @@ Hebrew akrur "to move in a circle"
 
 𒀠𒄘𒄘 [[al]] [[gurgel]] "twist" kierto kroutit криви́ти kryvýty kręcić
 twist torzió torque astorcu storcu στρίβω strívo strangle csavar סובב sovév
+
+𒄬 ḪAL < 𒄬𒄬 kullern 

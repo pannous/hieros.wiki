@@ -7,11 +7,13 @@
 𒆯 KU7 / KUD good  
 𒄞 GUD 𒋭 good #LAL  
 𒄞 GUD ⋍ good property
+𒄘𒌇	gu₂tuku	gütig good "perfect; rich"
 𒂁 	DUG "good" dag dagos@Celtic!
 𒂁 	DUG "good" kurun √grün √grund?  
 𒋳 TUGᵐ ≈ 𒂁 DUG 𒄭 DUG3 "good" #damāqu ≈ dugᵐᵃ dogma benedict beneficent 奇特な kidokuna  
 𒋫 TA  𒋭 [[top]]  
 𒁵 MUN amen ≈ Erbamen "goodness, kindness" good deeds!  
+
 
 𒋻 KUD cut ≠ good
 
