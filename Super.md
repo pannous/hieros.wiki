@@ -1,8 +1,8 @@
 # SUPER sûr[[pro]]
 
-# 𓁷 [[Top]]® > Cop [[Super]] guber govern Duper Hyper über over up ob
+𓁷 [[Top]]® > Cop [[Super]] guber kabir الكبير greater (upper) govern Duper Hyper über over up ob
 
-𒆥 𒂊𒁍 qe-e-pu cop gubernat "governor"  
+𒆥 𒂊𒁍 qe-e-pu caliph cop gubernat "governor"  
 
 𒊕 ≈ 𒄑𒁹𒉺 [[super]]ior general = 𒋢𒌓𒊕 su-ut-saki  
 

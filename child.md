@@ -1,11 +1,14 @@
 𓇋 𓈖 𓊪 𓅂 infant ≈ imp [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child  
 
-𓄟 𓋴 ≈ 𒌉 𒎌 #mariˢ ≈ Marias Moses Marien [[𓆣]]  
+𓄟 𓋴 mustākos [child](https://github.com/pannous/hieros/wiki/child) @ celtic
 
-𓐍 𓇋 𓇋 𓀔  
+𓄟 𓋴 ≈ 𒌉𒎌 #mariˢ ≈ Marias Moses Marien [[𓆣]]  
+
 𓄡 𓇋 𓇋 𓂋 𓀔  
 
 𒍑𒂵 #šerru छोरी chorī "child, suckling"  
+
+𓐍 𓇋 𓇋 𓀔  
 
 # Kerl ≈ girl  
 𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  

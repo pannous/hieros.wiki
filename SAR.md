@@ -13,6 +13,7 @@ Schar sehr 	 多少 duōshao ⇔ 大dà [DAR](dar)
 🌕 סהרא sahrā סַהֲרָא sahărā [[moon]]  
 [[𓇳]] Sarah [[𒊓]][[𒄴]] sa-aḫ > solar  
 𓇳 Soⁿ[[Rad]]  
+𓊖 in [[𓊖]] sahar "city"
 煞 shā 刹 shā SEHR / EVIL [𓅫](𓅫)  !  
 砂 shā [[Sand]]! 沙 Shā #  
 数目 shùmù ∑ !!!  
