@@ -1,27 +1,27 @@
 [𓂋](𓂋)  [[ma]]rub₆  
 [[𒌙]]   ma.r mur murub₆ mouth / middle  
 [[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])  
-囗 kou kʲap@Luri Klappe
+囗 kou kʲap@Luri Klappe  
 
-𒉿𒄿 PIᴿIˢ ƥresse "mouth" Fresse (lost plural) π 𓂋
-𒉿𒄿𒋙𒉡 pi-i šú-nu Phressen "their mouths"  ( plural pronoun )
-
-
-𓅓 𓄈 mel₃ meli₂ مِل mil مل mol Maul монгон #nemlû ⲛⲁϩⲃⲓ nahbi •nambilu nam.hals? *mońŋe моңон Manchu ᠮᠣᠩᡤᠣᠨ monggon
-
-𓅓 𓄈 муйын muyın [[mouth]] Mangel mangle (gug, gulp) <> моңон ᠮᠣᠩᡤᠣᠨ monggon <> manque manger <> λαιμός laimós "neck"
+𒉿𒄿 PIᴿIˢ ƥresse "mouth" Fresse (lost plural) π 𓂋  
+𒉿𒄿𒋙𒉡 pi-i šú-nu Phressen "their mouths"  ( plural pronoun )  
 
 
-# [[π]]rund ⇔ front
+𓅓 𓄈 mel₃ meli₂ مِل mil مل mol Maul монгон #nemlû ⲛⲁϩⲃⲓ nahbi •nambilu nam.hals? *mońŋe моңон Manchu ᠮᠣᠩᡤᠣᠨ monggon  
 
-π𓂋 [[π]]rund  φάρυγξ phárunx, “throat” բերան beran burnà “mouth” frūmen “larynx, throat” > فَمّ famm
+𓅓 𓄈 муйын muyın [[mouth]] Mangel mangle (gug, gulp) ⇔ моңон ᠮᠣᠩᡤᠣᠨ monggon ⇔ manque manger ⇔ λαιμός laimós "neck"  
 
-bu[[raš]] [[𓁷]]𓂋 phreš Fresse (vulgar) <> [[eat]]
 
-[[π]]mouth / pu[[ma]] pheme فَمّ famm famous
+# [[π]]rund ⇔ front  
 
-le PUᵏ > lip pu.al bu𓂋
-𒅗 pû “mouth” بق boʿ  béal @ celtic!
+π𓂋 [[π]]rund  φάρυγξ phárunx, “throat” բերան beran burnà “mouth” frūmen “larynx, throat” > فَمّ famm  
+
+bu[[raš]] [[𓁷]]𓂋 phreš Fresse (vulgar) ⇔ [[eat]]  
+
+[[π]]mouth / pu[[ma]] pheme فَمّ famm famous  
+
+le PUᵏ > lip pu.al bu𓂋  
+𒅗 pû “mouth” بق boʿ  béal @ celtic!  
 𓊪 𓎼 𓂘 𓈅 | mouth (of valley) | Bach! piemond pota-mund (rebus)  
 𓄋 𓊪 𓏴  ⇔ 𒁍𒉿𒌅  
 𓎛 𓊪 𓂧 𓂐 | open (mouth) | •heʳpetu 𒁍𒉿𒌅 puʳ-pe-tu open the mouth  

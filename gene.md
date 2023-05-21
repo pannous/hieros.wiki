@@ -1,12 +1,12 @@
 see [con](CON) [and](and) [add](add) creation genesis root and [PIE](PIE) for gene haplogroups.  
 
-Gene > Sein 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺 gin "Sein"
+Gene > Sein 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺 gin "Sein"  
 
 𒍢 ZE zoon ≈ [[gene]]  
 
-𒄘	gun₂ 𒄘𒌦 gu₂un √[[gene]]	yield; load;  √coin: rent, tax, tribute; a unit of weight		#biltu 
-𒄘 gùⁿ ganz 𒄘𒀭𒂠	gu₂an-še₃ 'total' 𒄘𒂗 gu.en 𒄘𒋛𒀀 gùⁿsi.a
-𒄘 gùˡ whole all [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam  𒅗𒆷𒈠 	ka-la-maⁿ [[𒆕]] kali "Keil" vs Kerbe
+𒄘	gun₂ 𒄘𒌦 gu₂un √[[gene]]	yield; load;  √coin: rent, tax, tribute; a unit of weight		#biltu  
+𒄘 gùⁿ ganz 𒄘𒀭𒂠	gu₂an-še₃ 'total' 𒄘𒂗 gu.en 𒄘𒋛𒀀 gùⁿsi.a  
+𒄘 gùˡ whole all [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam  𒅗𒆷𒈠 	ka-la-maⁿ [[𒆕]] kali "Keil" vs Kerbe  
 
 𒅖𒆪𒉡 is-ku-nu sa'gene "make"  
 𒅖𒆪𒉡 is-ku-nu •skuvn schaffen 𓆣  

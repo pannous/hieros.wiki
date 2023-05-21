@@ -4,6 +4,6 @@
 [[𓇥]] Korb, bundle of flax showing balls  
 [[𓇉]]  
 
-𒃰 GADA 𒃰 kitû կտաւ ktaw кӱдели küdeli "flax"
-𒃰 GADAⁿ cotton ≈ кеден keden كَتَّان kattān "flax"
-𒃰 GADAⁿ ≈ guᵗnu 𒄖𒉡 gunu гиниб ginib "flax"
+𒃰 GADA 𒃰 kitû կտաւ ktaw кӱдели küdeli "flax"  
+𒃰 GADAⁿ cotton ≈ кеден keden كَتَّان kattān "flax"  
+𒃰 GADAⁿ ≈ guᵗnu 𒄖𒉡 gunu гиниб ginib "flax"  

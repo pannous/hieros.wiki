@@ -35,5 +35,5 @@ Semitic *katab- "to prick, cut, scratch, scrape", secondary: kitab
 
 ⇔ chip ⇔ ship?  
 
-𒄘 gùᵖ/KAᵖ in 𒄘𒍀 #kapāru chop "trim"
-𒍀 gur₅ guruⁿ grind grate chop
+𒄘 gùᵖ/KAᵖ in 𒄘𒍀 #kapāru chop "trim"  
+𒍀 gur₅ guruⁿ grind grate chop  

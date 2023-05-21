@@ -1,4 +1,4 @@
-# gray
+# gray  
 
 Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)  
 
@@ -6,7 +6,7 @@ Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)
 
 𓎼 𓂋 𓎛 𓇰 | night | gray gloomy ⇔ dark khem ⇔ quiet  
 
-𒄴 ≈ 𓐍 in 𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl ( kala = [[black]] [[colors]] )
+𒄴 ≈ 𓐍 in 𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl ( kala = [[black]] [[colors]] )  
 
 𓐍 kako = black  
 𓐍 gray grey  
@@ -33,9 +33,9 @@ Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)
 𒂊𒄣 ᵏe-qu  = 𒂊𒄖 ᵏe-gu “kohl” ⇔ [kala](black) [char](𓐍) 𓐍 [[gray]] antimony  
 
 
-𒄖 guʳ ≈ 𒄴 𓐍 gray in 
+𒄖 guʳ ≈ 𒄴 𓐍 gray in  
 𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl ( kala = [[black]] [[colors]] 𒄴 ≈ [[𓐍]] ) ⇔ Kolk-[[Rabe]]  
 
-𓈎 𓂋 𓂋 𓊡 | storm - cloud| •graut coort@LAT  कोहरा kohrād  > cloud <> Graupel
+𓈎 𓂋 𓂋 𓊡 | storm - cloud| •graut coort@LAT  कोहरा kohrād  > cloud ⇔ Graupel  
 
-gray <> गुरु guru "grave" 𜕀 guru 𒅍 guru₃ 𜕟 grieve (according Upanishad) <> agade
+gray ⇔ गुरु guru "grave" 𜕀 guru 𒅍 guru₃ 𜕟 grieve (according Upanishad) ⇔ agade  

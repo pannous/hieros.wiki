@@ -3,9 +3,9 @@
 𓊨[[𓃀]] sta.bid͡ʒi ბიჯი steps  
 𓊍 טיפס tipés 𓊨𓃀𓂾 @ tip, top (climb)  
 𓊍 Steiger stǣger Stiege  
-[[𓊎]]
+[[𓊎]]  
 
-see step pyramid [[𓉵]] [[𓉷]] [𓉴](𓉴) [[𓉶]]
+see step pyramid [[𓉵]] [[𓉷]] [𓉴](𓉴) [[𓉶]]  
 
 
 𓋴 𓃀 𓂻 | overstep | step  

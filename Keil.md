@@ -1,26 +1,26 @@
-# Keil < Kerb ⇔ [[scrape]] ⇔ [[mace]]
+# Keil < Kerb ⇔ [[scrape]] ⇔ [[mace]]  
 
-𒈮 𓍊 𓍛 𓍐 𓌂 𓌉 𓌑 𓌃
+𒈮 𓍊 𓍛 𓍐 𓌂 𓌉 𓌑 𓌃  
 
 𓈔 Keil 𓄹 ⇔ Beil 𓃀 𓈔  
 
-خ ل ل	ḵ-ł-ł	Kuhle:hole keil:caulk 
+خ ل ل	ḵ-ł-ł	Kuhle:hole keil:caulk  
 
 𒆰 KUL ⇔ BAL 𒁄 ⇔ BÚR 𒁔 ≈ 𒆰 ⋍ 𒁁𒀸𒑱 BÀD [[part]] [[break]]  
 
-𒆰 ⋍ 𒄖 in 𒄖𒌌 gu-ul gul keilᵉⁿ
+𒆰 ⋍ 𒄖 in 𒄖𒌌 gu-ul gul keilᵉⁿ  
 
-𒄢 gul keilᵉⁿ "to carve, cut; to engrave; to destroy; to break; to flatten;" 
+𒄢 gul keilᵉⁿ "to carve, cut; to engrave; to destroy; to break; to flatten;"  
 
-𒄢 ≈ 𒌌 in 𒄖𒌌 gu-ul gul keilᵉⁿ
+𒄢 ≈ 𒌌 in 𒄖𒌌 gu-ul gul keilᵉⁿ  
 
-𒆕 kali [[all]] 𓎟
+𒆕 kali [[all]] 𓎟  
 𒉌 ZAL  NA/LI •nail •Nagel •Nagezahn ⇔ [[negro]] [[𒉌]][[𒆳]] !  
 
 
 [[𓄜]] ⇔ 𓐍 𓃀 𓄢 Kerbe  
 
-𓐍 𓈖 𓌰 [[Keil]] in 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 ≈ 𒆪𒇷;𒄖𒇷;𒅥𒇷  ku-li/gu5-li;gu-li;gu7-li guli  "friend, comrade" Kumpel
+𓐍 𓈖 𓌰 [[Keil]] in 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 ≈ 𒆪𒇷;𒄖𒇷;𒅥𒇷  ku-li/gu5-li;gu-li;gu7-li guli  "friend, comrade" Kumpel  
 
 
 [[𓂎]] χεῖλος kheîlos ceiling Keil (kerb)  
@@ -70,6 +70,6 @@ krǫmpn “cramp” kopáč “digger”  dagger
 𒅅 ⇔ 𒂊 eg₂ •Ecke Egge 𒂊𒈬 Hecke Hagen •hark hergian harrow @ [[acre]]  
 𒅅 Hecke ⇔ Äcker 𒀝𒆰𒇻 ak-kul-lu > 𒀠𒇻 ᶜal-lu kájlo [[Keil]] “hoe”  < [[𒆥]] GUR  
 
-1 ek Eck edge [[𒁹]] daš [[dagger]] 
+1 ek Eck edge [[𒁹]] daš [[dagger]]  
 
-𒄬𒄬𒆷 	hal-hal-la halhala	¬heil killᵈ "completely destroyed"
+𒄬𒄬𒆷 	hal-hal-la halhala	¬heil killᵈ "completely destroyed"  

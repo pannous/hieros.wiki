@@ -17,16 +17,16 @@
 𑀓 BRAHMI LETTER KA = 4 (quarte)  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
 [[𒄯]] Ḫar Ḫur UR [[𓊖]] 𒄯𒊒  ḫur-ru hole < Kuhle < KUR  
-[[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú 𒃼 GAR 
+[[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú 𒃼 GAR  
 [[𔗜]] ku® 𓏓  
 [[𒆸]] KUR₄ KÙR kir₃ Karo 口 kǒu Quader square κύβος cube  
-[[𒇀]] gigir 𒇥 gigir2 𒄑𒇥 [[chariot]] 𒇀 ≈ 𒆸𒁁 KUR₄baṭ ≈ 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 
+[[𒇀]] gigir 𒇥 gigir2 𒄑𒇥 [[chariot]] 𒇀 ≈ 𒆸𒁁 KUR₄baṭ ≈ 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋  
 [[𒄥]] GUR⁴  
-[[𒈖]] GAR 𒃼 𒄫 
+[[𒈖]] GAR 𒃼 𒄫  
 [[𒆳]] KUR 𓊖 𒉽 KUR₂  
 [[𐘥]] KE  
 [[𒄫]] KIR⁴  
-[[𒆟]] kirid GIR₁₁ cross
+[[𒆟]] kirid GIR₁₁ cross  
 
 
 The central meanings of KUR were:  
@@ -52,7 +52,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [[𓈎]] cairn گرد gird 𓈎𓄿𓄿𓀠 го́рка górka урэкэн kukkula גִּבְעָה givᵍá 𐎂𐎁𐎓 gbʿ colle > Hügel 丘 おか oka "hill" 𐌷𐌻𐌰𐌹𐌽𐌴  
 [[𒆠]] Kurbeit > 𒆠𒁉𒋾 qí-bi-ti Gebot 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 [[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz [[EARTH]] ⇔ [[half]]  𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ acre  Ἕρση Hérsē "dew"  
-[[𒄯]] ḪAR •[[KAR]] "ring" kör karika gyűrű 고리 gori кру̑г кільце́ kilʹcé κύκλος kúklos ҳалқа halqa რგოლი rgoli
+[[𒄯]] ḪAR •[[KAR]] "ring" kör karika gyűrű 고리 gori кру̑г кільце́ kilʹcé κύκλος kúklos ҳалқа halqa რგოლი rgoli  
 [𓊖](𓊖) KAR = city כַּרְכָּא karkā > caer кар қала քաղաք kʿałakʿ гӏала хула  शहर नगर шахар ...  
 [𓐍](𓐍) Egyptian Letter *Kr/Cr/Chr/Scr gray/char-coal-black kara  
 [𓊖](𓊖) kaRoad 𓈎 𓄿 𓎛 𓊌 𓏥 mud-plaster ⇔ Granit?  راه râh ରାସ୍ତା raster streets طِريج ṭɪrij  
@@ -245,8 +245,8 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒊭]] KAR/ša 𓊖 𒌷𒄩𒀜𒌅𒊭 Ḫattuša = HattiKar Attica  
 [[𒃼]] Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigris  
 [[𒃼]] Gar 𒀀𒃼 (a[gar](kur)) [A.GAR3] **Acker** = 𒅊 A Gar > gal 𒃲  
-[[𒋼]] in 𒋼𒀀𒈨 gar.mi cairn, heaps [[𒋼𒀀]]
-[[𒃸]] KAR 𒋼𒀀 KA₁₁ quay 
+[[𒋼]] in 𒋼𒀀𒈨 gar.mi cairn, heaps [[𒋼𒀀]]  
+[[𒃸]] KAR 𒋼𒀀 KA₁₁ quay  
 [[𒆸]] *Berg / *Gebail : 𒆸 GaB 𒆸 uPQu block *PAQ 𒇇 bock (ewe) book?  
 [[♁]] Georbith Geos Geese [𓅬](𓅬) [Ge](https://en.wikipedia.org/wiki/Geb)b  
 [[𒄭]] ⋍ [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png)  
@@ -259,7 +259,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒀪]] GUD Gwδ cows [cattle](cattle)  
 [[𒊮]] ŠA® coeur [𓄣](𓄣) heart  
 [[𒄮]] SÙR kill?  
-[[𒀪]] ḪU ≈ Ku in 𒌑𒁀𒀪𒌋 u2-ba-hu-u "pack"
+[[𒀪]] ḪU ≈ Ku in 𒌑𒁀𒀪𒌋 u2-ba-hu-u "pack"  
 [[𒉽]] KÚR guerre ⚔ Krieg Kreuzzug  
 [[𒉽]] KUR [[𓏴]] Kreuz / cross  
 [[𒆜]] KASKAL  •cross •calla de camino (road)  
@@ -267,11 +267,11 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒄯]] 1. kursan slave  ⇔ Kerker = Kur ⇔ court 2. equal  
 [[𒄯]] 𒄯𒊕 ḪUR.SAG  [[Kur]]Schan mountains 𓈋𓏤  
 [[𒄯]] Ḫar հող hɔʁ 𓎟 haeretz EARTH ⇔ [[half]]  
-[[𒋳]] guruš4 TUKU®
-[[𒄥]] GUR in 𒄘𒄥 gu₂gur pile up ≈
-[[𒄘]] gu₂ in 𒄘𒃻𒃻  gu₂gar gu₂šáʳ "gather, pile up" gar-gar ≈
-[[𒂷]] ĝa₂ĝa₂ 𒄘𒂷𒂷 "gather" 𒅗𒆥;𒅗𒌺
-[[𒃻]] gar in 𒄘𒃻  gu₂gar  pile up gar-gar
+[[𒋳]] guruš4 TUKU®  
+[[𒄥]] GUR in 𒄘𒄥 gu₂gur pile up ≈  
+[[𒄘]] gu₂ in 𒄘𒃻𒃻  gu₂gar gu₂šáʳ "gather, pile up" gar-gar ≈  
+[[𒂷]] ĝa₂ĝa₂ 𒄘𒂷𒂷 "gather" 𒅗𒆥;𒅗𒌺  
+[[𒃻]] gar in 𒄘𒃻  gu₂gar  pile up gar-gar  
 [[𒌴]] UR harvest, gather, grab < [[KUR]]  
 [[𒊹]] šar ŠÁRA schwarz [𒈪](𒈪)  𒅎 šāru:wind/clay/im.  
 [𓈉](𓈉)𓈊 ⋍ land [𓌨](𓌨) Kuras 𐎘𐎍𐎘 Circ 4/3 𒆳 Third Terra [𓇾](𓇾)  
@@ -283,7 +283,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒆸]] GUR4 (KUR4) groß great 𓋴𓂋[𓃱](𓃱)  𓈎𓄿𓅱𓀠   gir8 (kir3)  
 [[𒋛]] horn (sé=ZI,sú=ZU šu) corner keras *keron! 𒋛 𒋝  
 [[𒌵]] URI  𒌵𒆠 Urkidu => 𒌵 akkadû Akkadian   (+jar 𓏌urn?) ⇔ *Urdu ⇔ 𒃻 šá  city!  
-[[𒅍]] guru₃ carry 𜕀 guru "carrier" 𓈎𓄿𓅱𓀠 grave great
+[[𒅍]] guru₃ carry 𜕀 guru "carrier" 𓈎𓄿𓅱𓀠 grave great  
 𒌋[[𒀜]] gir kīru > kiln  [[wanderwort]]  
 [[𒃲]] *Gur [𓅨](𓅨) Gul ⇔ 𒐼 Šar ⇔ 𒆳 KÚR ⇔ 𒃼 Gar  
 [[𒌷]] Uru ⋍ 𓊖 ⋍ 𓉗 Urban 𓊋 Quarters Γ𒂅𒂆 Gammas  
@@ -427,11 +427,11 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 𓊖 "shield" kurša@Hittite  
 𓊖 "Heer" kuršašša- (military) @ Luwian  
 
-# QUART
-𒍝 4 Ч ч četyre четꙑре ЧⲦⲞⲞⲨ qvtour quatro 
-𒆸 KUR₄ [[KUR]]4 𓊖 [[KUR]] 
-𒄯 UR5 ≈ four < 𒄯 ḪAR kör karika gyűrű 고리 gori кру̑г •[[KAR]] "ring"
-𒌴 UR₄ < gur₁₅ ≈ quart
+# QUART  
+𒍝 4 Ч ч četyre четꙑре ЧⲦⲞⲞⲨ qvtour quatro  
+𒆸 KUR₄ [[KUR]]4 𓊖 [[KUR]]  
+𒄯 UR5 ≈ four < 𒄯 ḪAR kör karika gyűrű 고리 gori кру̑г •[[KAR]] "ring"  
+𒌴 UR₄ < gur₁₅ ≈ quart  
 
 囗 [[kur]] =>  
 𒇻 𒋡𒊑;𒋡𒊑𒊑  kari; qa-ri; qa-ri-ri "lamb" < [[capre]]  
