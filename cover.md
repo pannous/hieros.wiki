@@ -1,8 +1,8 @@
 *cover* is a [Eurasian](PIE) super root  
 
-𓎡 𓄿 𓊪 𓄿 𓊪 𓇮||cover| חפז châpha  
-𓎡 𓄿 𓊪 𓏏 𓆳 covered  
-𓍿 𓊪 𓎛 𓏏 𓉐 cavern | cyphert covert  
+𓎡 𓄿 𓊪 𓄿 𓊪 𓇮 | cover | חפז châpha  
+𓎡 𓄿 𓊪 𓏏 𓆳 covered  < καλύπτω kalúptō 
+𓍿 𓊪 𓎛 𓏏 𓉐 cavern | cyphert covert @ Cyperus cave
 
 𓐍 𓆑 𓅱 Khufu cover guard "Protector" <> 𓎸 𓃝 Khnum 
 
@@ -23,16 +23,16 @@ Altaic: k[ā]p'á to cover, sack: Tung. *kup-; Mong. *kab-t-; Turk. *Kāp; Jpn. 
 𓀄 cover ⇔ kauern  
 
 𓎛 𓃀 𓋴 𓋳 garment, clothes, clothing, cloth, covering|Covers < cHeBers  
-𓎛 𓃀 𓋴 𓋳 𓁶 𓏤||cover the head|  
-𓎛 𓃀 𓋴 𓋳 𓁷 𓏤||be inaccessible to pleas (cover the face)|  
-𓎛 𓃀 𓋴 𓏏 𓅱||cloth|covas ⇔ chevans  חפף kâphâ : COVER ++ I18N ENDE SEM  
-𓎛 𓃀 𓋴 𓏏 𓅱 || Herbst™| harvest cover  
-𓎛 𓃀 𓋴 𓏲 𓋳 𓏥 𓏤||deception ?|  
+𓎛 𓃀 𓋴 𓋳 𓁶 𓏤 | cover the head|  
+𓎛 𓃀 𓋴 𓋳 𓁷 𓏤 | be inaccessible to pleas (cover the face)|  
+𓎛 𓃀 𓋴 𓏏 𓅱 | cloth|covas ⇔ chevans  חפף kâphâ : COVER ++ I18N ENDE SEM  
+𓎛 𓃀 𓋴 𓏏 𓅱  |  Herbst™| harvest cover καλύπτω kalúptō 
+𓎛 𓃀 𓋴 𓏲 𓋳 𓏥 𓏤 | deception ?|  
 
-𓎡 𓄿 𓊪 𓏏 𓆳||covers|copheth ++ ⇔ Kappen  
-𓎡 𓄿 𓊪 𓐡 𓉐||hut, hide (of fowler)|cover ⇔ carpet?  
-𓊶 𓊪 𓊋 𓀀||cover, roof over, hide oneself, take cover, droop (of eyebrows)|cover  
-𓈎 𓃀 𓎛 𓏂 𓈗||sky| qbH 𓎡𓈓 √COVER  ⇔ халлаан ciel? CURBAH? ουρανός ⇔ clouds  
+𓎡 𓄿 𓊪 𓏏 𓆳 | covers|copheth ++ ⇔ Kappen  
+𓎡 𓄿 𓊪 𓐡 𓉐 | hut, hide (of fowler)|cover ⇔ carpet?  
+𓊶 𓊪 𓊋 𓀀 | cover, roof over, hide oneself, take cover, droop (of eyebrows)|cover  
+𓈎 𓃀 𓎛 𓏂 𓈗 | sky| qbH 𓎡𓈓 √COVER  ⇔ халлаан ciel? CURBAH? ουρανός ⇔ clouds  
 
 𓎡 𓆑 𓄖 𓏛 | uncover, unclothe, deprive, despoil | √[[COVER]] ! إكشف करि  पर्दा ⋍ दूर  
 
@@ -47,7 +47,7 @@ cave
 cavern  
 …?  
 𓎡 𓆑 𓏛  uncover  
-𓎡 𓆑 𓄿 𓄖 𓏛||be discreet| << cover  
+𓎡 𓆑 𓄿 𓄖 𓏛 | be discreet| << cover  
 Koffer  
 ```  
 [Caveat emptor](https://en.wikipedia.org/wiki/Caveat_emptor)  
@@ -59,3 +59,5 @@ meaning high(est) head:cephal over above.
 
 Schatz < Schutz < Schultz < Schildh 𐍃𐌺𐌹𐌻𐌳𐌿𐍃 s'gilde  s'keyt  < sCOVERT > shed Halde Schale shell hall  
 
+𒄭𒇲	HI.la₂ [[cover]] (with hides) 	
+𒄭𒇲	HI.la₂ heil- < καλύπτω kalúptō <> occulō	

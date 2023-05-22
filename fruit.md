@@ -61,10 +61,34 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 
 𓆹 bud Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
 
-# Perser Pfirsich peach fruit apricot / ᵍArmenian
+# Perser pear Pfirsich peach fruit apricot / ᵍArmenian
 𒅈𒌋𒌋𒉡  ar-man-nu 𓄿𓃭𓆲𓇋𓇋𓈖𓄿 ꜣrmꜥynꜣ ἀρμενιακόν armeniakón +++  
 𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ  
 𒅈𒌋𒌋𒉡  apricot tree  
+
+
+𒄒 ≈ 𒆜 KAS ≈ haš in 
+𒈢 hašhur ≈ гру́ша hrúša [[𒈢]]	#hašhûru 
+𒈢 hašhur ܚܙܘܪܐ ḥazzūrā "apple(tree)" < 𒄭𒂗𒍪𒊒 /ḫinzūru/ խնձոր xnjor “apple” "Kugel"[[circle]]
+𒈠 MA gunu ⇔ 𒈢 ma.ḫinzūru manzar manzana mazá "apple" 
+𒈠 MA gunu ⇔ 𒈢 alma, mer, μῆλον mêlon, mālum melon "apple"  𒈢 [pō](bu)**ma** pōma pomme <> palm ball
+
+
+# pear
+𒄑𒈢𒈠𒁕	ĝeš hašhur-maʳda hašhurmada pear(tree)
+𒄑𒈢𒈠𒁕	hašhurmada  جَّاص ʔijjāṣ мурӯд murüd madra mazá 
+𒄑𒈢𒈠𒁕	hašhurmada  كُمَّثْرَى ܟܘܼܡܵܬܪܵܐ kumatra #kamiššaru 
+𒄑𒈢𒈠𒁕	hašhurmada > armud алмұрт almūrt
+
+
+𒄒 ≈ 𒆜 KAS кру́ша krúša ἀχράς akhrás אַגָּס agás
+𒄒 ≈ 𒆜 KAS кру́ша krúša кӕрдо kærdo кхор qor груша gruşa  Kruschkje 
+𒄒 ≈ 𒆜 KAS кру́ша krúša > hrúša > hašhur
+
+
+𓂧 𓊪 𓎛 𓏲 𓆭 𓂂 𓏥 	dpḥw > 𐎚𐎔𐎈 > תַּפּוּחַ tapúakh תפוח עץ > सेब seb® > ᵟapple > jabll > apple the.peach 
+𓂧 𓊪 𓎛 𓏲 𓆭 𓂂 𓏥 	ϫⲉⲙⲫⲉϩ čempheh "apple"
+
 
 
 
@@ -104,3 +128,8 @@ With cluster simplication in Hurrian (*β < *bhr-)
 
 𒄑𒃾𒅗 ĝeš ĝeshtin zug2 "a grape" #pillu ≈ fruit  
 
+
+𒄑𒈢;𒈢;𒄩𒋗𒌫;𒄑𒄩𒋗𒌫	ĝeš hašhur;hašhur;ha-šu-ur₂;ĝeš ha-šu-ur₂	hašhur	უშქური ʰuškuri  ოშქური ʰoşkuri ha.súrepli ӏаж ˀaž гӏеч ʻeč {fruit} ma.haš mazá ha.seb себ apple	
+
+𒈠 MA ⇔ 𒈢 marble 𒈢 hašhur ܚܙܘܪܐ ḥazzūrā "marble, apple"
+𒈠 MA ⇔ 𒈢 maroon macron ma.acorn

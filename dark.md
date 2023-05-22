@@ -15,6 +15,8 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 
 𒈪 GIG kukku₅ 𒈪𒈪 kuku₁₀ kaka κακο = dark => [[bad]]
 
+𓆎 ≈ 𒆚 KÁM ≈ 𒃶 KÁM in 𒃶𒅆 darken
+
 𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ  
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
 𓎡𓎡𓇰 < 𒈪 kako 𒂊𒆠𒇻 ᵏe-ke-lu “dark”  
@@ -79,7 +81,7 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 𒍪𒈬𒊌 (/sumug/)
 
 𓎡 𓈖 𓇋 𓀁 | sullenness | ⇔ суморан sumoran sombrío  
-𓎡 𓈖 𓎛 𓇰 | darkness | KMER = DARK = χμηρ = χmer = Schimmer !  
+𓎡 𓈖 𓎛 𓇰 | darkness | KMER = DARK = χμηρ = χmer = Schimmer ἀμαυρόω amauróō √moor darken 
 𓏏 𓈖 𓌰 𓅓 𓅱 𓇰 | darkness, gloom | tenebre dimmed doom dimma (𓅓𓅱bird:dommel) / tinieblas ES / tamsybė / temnota  
 𓏏 𓈖 𓌰 𓅓 𓅱 𓂻 | darkness, gloom | Dunkel… 𓏏𓈖𓌰  
 

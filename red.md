@@ -3,6 +3,7 @@ Red [colors](colors)
 𓂋 red = mouth @ Russian  
 𓂋 ratio 𒊑𒋗 	rešu [[head]]  
 
+𒀤 	#ruššû "red"
 𒊑𒋗𒌅 	ri-šu-tu «rosette»	reddening, redness  
 
 𒆬𒄀  𒍽𒀀  
@@ -27,6 +28,10 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 𓍿𓅓𓋴𓏞 ⋍ [[charm]]s 𓐍 𓅓 𓊮 ⲭⲣⲱⲙ fire! [[𓊮]] ⇔ घर्म gharma warmth ក្រហម grəhorm  
 𓍿𓅓𓋴𓏞 ⋍ χρῶμα khrôma “(chrome) color” ⇔ chromatics  
 𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[green](green) 𓎡𓄿⋍chroma/chlora  
+
+𓍿 𓅓 𓋴 𓏞 ⋍ crimson ≈ 𒄭𒈨𒁕 	he-me-da hemeda purple 	
+
+𒀤	hibiz	"red"	hibiscus  ἰβίσκος ibískos  “marsh mallow”	#ruššû 
 
 Kinaḫḫu "red-purple" see [[phoenix]]
 

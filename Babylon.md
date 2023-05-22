@@ -26,3 +26,7 @@
 # Byblos
 
 𒂦𒁾𒉄𒆠 bad3-tibira > Παντιβίβλος Pantibiblos ≠ Biblos by the river ≠ جُبَيْل Jebeil Byblos by the sea
+
+
+𒄽 𒁍 	ḫup-pu gap guvã cave cover gavrã حُفْرة ḥufra حرق ḥarʾ ⲭⲟⲗ hole  
+𒄽 𒁍 	ḫup-pu 𓉐 ⲃⲏⲃ bab™ cave, hole, den, nest @ [[Babylon]]

@@ -16,6 +16,10 @@
 𒄢 cat 𒄢𒈝 Kater catˡ cult gulᵗum ⇔ 
 𒄢 GUL ⇔ gold [[Keil]]
 
+# 𓍶 𓋪 𓃉
+𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त "hole" < कृत् kṛt "cut"
+𓃉 𓋪 Kreis *krītaną “to scratch; carve” κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos
+
 𒅅𒋢𒋢𒆪𒊒𒊻 ikᵘtsu-suᵖku-ru-uzᵉ 'cut'separate "devide"  
 
 𒀝𒆠𒋢 ak-ki-su caesur ≈ scissor  

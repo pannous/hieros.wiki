@@ -127,7 +127,12 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 
 
 𒊩 gyneᵗ genital  
-𒊩 vs 𒁀 in 𒀀𒂵 bu.ga back "rear" 𒀀𒁀 !?  
+𒊩 vs 𒁀 baᵗ butt in 𒀀𒁀 ≈ 𒀀𒂵 bu.ga back "rear" 
+
+𒍮 haš4 𒍨 haš₂ cosa coscia coxa cuisse quisse 𐎌𐎖 ha.šq “hip” Hüfts "abdomen; thigh"  
+𒍮 haš4 𒍨 haš₂ has @ Hun! ϩⲏ hēˢ ሆድ hodˢʰ 𓄡𓏏 ẖt "abdomen" ᎤᏍᏉᎵ ʰusquoli উদর ʰudor ʰvatsa kõht 𐌺𐌹𐌻𐌸𐌴𐌹 kilþei 
+
+𒍨𒁇  haš₂bar "belly; womb" hašbar ϩⲏ hēˢ {haš}փոր pʿor {haš}belly 腹 bók Bauch břicho búkur  배 bae #emšu 
 
 𒈨 <> 𒈨 limb  𒁇 bar 𓃀 𒁁 bad, badr /bař/ [[𒑙]] 𒆯 𒀊 
 𒈨 medullaᵐ medlaim 𒈨𒁶 medim •am'dim անդամ andam "limbs"
@@ -139,3 +144,4 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 𒆠𒉈;𒅲·(𒅥𒊮𒀀);𒅲;𒅲·(𒆈)  mel₃;meli x (|KA×GAR+ŠA₃ +A|);meli₂;meli x (|KA×U₂ |) neck  neck  meli    #nemlû 
 
 𒄖𒁺  gu-du gudu күт küt  "buttocks" Turkic *köt <> Kot hýždě zadek [[reverse]] < ചന്തി canti "hind"
+

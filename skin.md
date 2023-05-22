@@ -13,6 +13,8 @@ ma.aksum  ⴰⴽⵙⵓⵎ "skin"
 mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  
 masken մաշկ  mɑʃka 𓄟𓂓𓄛  𒋢 masak maškum “skin, leather” Proto-Afroasiatic *masak "skins" 
 
+𐎎𐎒𐎋 msk "mix; process (skin)"
+
 # tents
 𓇋 𓌳 𓂝 𓅓 𓉐 | tent | •scaim [[reverse]] mieść miotać tent ⇔  
 𓄚 𓈖 𓋳 | tent | σκηνή skiní σκηνή skēnḗ σκανά skaná "skins"  

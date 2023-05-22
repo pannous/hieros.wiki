@@ -8,6 +8,10 @@ Born > ben bin : son daughter siblings
 
 𒆕 #bani "ben, bearer" [[born]] [[bau]] build, create, creator, engender
 
+𒀤 hibira "son" Hebrew ha.born #māru 𓄟
+
+𒍑𒂵 #šerru छोरी chorī 
+
 
 [[bau]] 𓀨 :
 

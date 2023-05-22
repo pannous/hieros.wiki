@@ -32,3 +32,7 @@ scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root 
 𒄭𒊒 	to dig  
 
 𒄢 cat 𒄢𒈝 Kater •catlim catˡ חֲתוּלָה khatulá חָתוּל khatúl cult gulᵗum ⇔ 
+
+# 𓍶 𓋪 𓃉 𓋪
+𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त "hole" < कृत् kṛt "cut"
+𓃉 𓋪 Kreis *krītaną “to scratch; carve ” κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos

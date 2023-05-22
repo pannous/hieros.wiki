@@ -52,3 +52,5 @@ marsh ⇔ march :
 𓌷 𓂝 𓆀 𓈇 | bank (of river or lake) | ⇔ margin  
 𓌷 𓂝 𓈙 𓈅 𓏤 | bank (of river or lake) | marsh Marsch  
 𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | √Mare 𓈗 물가 mulga  
+
+√moor ἀμαυρόω amauróō darken 

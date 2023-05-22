@@ -28,3 +28,5 @@ Latin gentilis “of the same family or clan”, from gens “[Roman] clan”
 
 
 𓅭𓇳 sun tici <> child = dziecię τέκνον téknon
+
+𒍑𒂵 #šerru छोरी chorī 𒀤 hibira "son" Hebrew ha.born #māru 𓄟

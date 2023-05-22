@@ -15,6 +15,8 @@ care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]
 𒋼𒀀 kar… ᵏharbor √[[care]] 𒅗𒊒  ka-ru (bank, port, quay)  
 𒋼𒀀 ka₁₁ quay  
 
+𒋼𒀀 care in 𒄭𒇷𒋼𒀀  hi-liᵇ kar "love & care" 𒉀 hilib₂ 𒄭𒇷 hi-li "Leibesheil" sexy; pleasure; 
+
 𓁹 𓉔 𓂋 𓏜 | take care!  
 
 𓌸 𓂋 amicare ⇔ [[µ]][[CARE]]  

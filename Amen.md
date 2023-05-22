@@ -4,3 +4,8 @@
 1. Amen: ('so be it' etc)  
 2. Amun: Main god of the Egyptians  
 3. À Men: 𓋊Menes being the founding father of the children of Kh[men](Human)  
+
+# I am mine
+𒃶 KÁM 𒃶𒀀𒀭 he₂am₃ amen he'am "so be it!" 
+𒃶 GAN gene 𓃹 [[sein]] sei! 𒃶𒀀 he₂a hé "he be; be he; be it"
+𒃶 GAN 𓏠𓈖 [[gene]] [[gyne]] bear young; child-bearing  

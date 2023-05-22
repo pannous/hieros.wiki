@@ -1,4 +1,4 @@
-# gunû  
+# gunû
 gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:  
 
 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒑕 𒑑 𒀼 𒈛 𒉣 ⇔ [[šešig]] [[tenu]] [[nutillu]] 𒈠  
@@ -9,7 +9,7 @@ e.g. 𒅆 => 𒅊
 
 𒎙 'gunu' / 𒊺 ŠE-'gunu' => [[šešig]]  𒌨 =>	𒌪  
 
-# mesh gunu  
+# mesh gunu
 In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](https://www.unicode.org/L2/L2020/20193-proto-cuneiform.pdf) similar to  
 𒆜 kaskal  
 𜎤 𜎦 𜎧 in 𜓵 𜎯 𜎰  
@@ -40,7 +40,7 @@ Not commonly counted as gunu forms:
 𒌗 	𒌘 	𒌙 	𒌚  
 
 
-# gunû ≈ •khumu /khm/ ?  
+# gunû ≈ •khumu /khm/ ?
 𓆎 ≈ 𜎦 in  
 𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]  
 𜎦𜑊𜐶 ᵏMenik König “king”  
@@ -90,7 +90,7 @@ GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gar
 
 𒑏 𒑐 𒑑 𒑓  
 
-# Semantic significance ? [[causative]] ?  
+# Semantic significance ? [[causative]] ?
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
 𒅆 IGI Auge eye  
@@ -170,6 +170,7 @@ Hypothisis: causative 𒋗 šu ?
 Hypothisis: 'S' modifier 𒀾 AŠ₂ 𒐺 ᵛáš  
 𒁺 RE₆ > 𒁼 se'root 𒁼 šuršu (source) !  
 𒂆 AGA₃ ax > 𒂇 AGAˢ āšĝar axe  
+𒈠 MA ⇔ 𒈢 ma.ḫinzūru manzar manzana mazá maçã "apple" 
 
 Hypothisis: add round 'R' sound? gunûr grunû ergonû ?  
 𒂵 GAʳ > 𒂶 gara₂ [[gunu]]  
@@ -178,6 +179,20 @@ Hypothisis: add round 'R' sound? gunûr grunû ergonû ?
 𒄩 ḪA/KU => KIR 𒄫 cry <= [[𒄩]] KU/ḪA® [[Gunu]] Karpfen Coy [[𓅻]]  
 𒅆 IGI => 𒅊 AGAR4 green (eye) [[𒅆]][[𒆦]]  (𒅊 IGI-gunû)  
 [[𒁺]]𒆦 => 𒁼  Saat => source  
+𒈠 MA ⇔ 𒈢 марь maŕ мар mar mer μῆλον mêlon mālum melon mollë alma "apple"  
+𒈠 MA ⇔ 𒈢 мурӯд murüd мыӏэрысэ məʼɛrəsɛ 𒄑𒈢𒈠𒁕	hašhurmada  جَّاص ʔijjāṣ madra mazá
+
+Hypothisis: Ⲡ ⲡ form
+𓃀 𓍢 𓇩  ⋍ 𓊪 𓅮 𓄿 ⋍ Ⲡ ⲡ [[bu]] [[pi]] [[π]] form (rare!)
+𒈠 MA ⇔ 𒈢 pōma ፖም pom pomme <> palm ball
+𒅆 IGI 𒅊 πʳIGI bright
+𒁺 RE₆/GIN > 𒁼 origin 
+𒁺 RE₆ 𒁼 boarne πηγή pigí [[part]] աղբյուր ałbyur πroot
+𒂆 AGA₃ axe 𒂇 Beil
+
+Hypothisis: [[article]] al- ⲡ- -on
+𒈠 MA ⇔ 𒈢 alma / pōma "apple"  
+𒈠 MA ⇔ 𒈢 μῆλον mêlon "apple"  
 
 for R Hypothesis see -[[er]] -ier verb suffix  
 
