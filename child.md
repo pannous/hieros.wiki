@@ -10,7 +10,7 @@
 
 𒍑𒂵 #šerru छोरी chorī "child, suckling"  
 
-𓐍 𓇋 𓇋 𓀔  
+𓐍 𓇋 𓇋 𓀔 छोरी chorī 𒄷𒊒 ḫu.ru ḫuru 𒄯 huru
 
 # Kerl ≈ girl
 𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  

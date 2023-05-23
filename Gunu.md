@@ -26,6 +26,7 @@ In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](ht
 Identified variants of 𜏯 𜏱 𜏁 indicate that dots were (sometimes?) used as old gunu.  
 
 Not commonly counted as gunu forms:  
+[[𒅋]] ≈ 𒌈  
 [[𒉣]] NUN 𒀸𒁹𒁹𒁹𒁹 [[GUNU]] in 𒍪 ⋍ 𒄑·𒉣 𒀿 𒃷 𒅁 𒆱 𒈲  
 [[𒊺]] ŠE 𒐑  
 [[𒂡]] [[𒆟]] [[𒁈]]  

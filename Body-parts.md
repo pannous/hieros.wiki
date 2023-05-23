@@ -145,3 +145,7 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 
 𒄖𒁺  gu-du gudu күт küt  "buttocks" Turkic *köt <> Kot hýždě zadek [[reverse]] < ചന്തി canti "hind"
 
+𒌈 ᴴIB hip hype Hëft ≈ Hälfte halb IL [[𒅋]]  
+𒌈 ≈ 𒂕 egir₄ ⲕⲉⲣ ker "hip" 허리 heori  יָרֵךְ yarekh
+
+𒌈𒇲 hip-LA₂ λουρί lōrum lace leash lead λῶρος lôros “umbilical cord”

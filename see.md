@@ -13,6 +13,8 @@ siya-; ziya-; si-ya-nu-un; si-ya-h; si-ya-áš-na; zí-ya @ Elamite
 [𓏖](𓏖) [[𓏗]]  𐍃𐌰𐌹𐍈𐌰 sehen < segen/sagen 𒅆𒂟 SIG sigma sema sign ++  
 [𓏖](𓏖) [[𓏗]]  𐍃𐌰𐌹𐍈𐌰 sehen < gucken ku.kan gani@Hausa kàn 看 hand  
 
+𒅆𒁺 si.gub σκοπέω skopéō "see" ( 𒁺 gub < kop "keep" )
+
 [[𓁹]] [[see]]® Uralic сэй sei сима szem  
 
 𓂧 𓎼 𓁹 | see | PIE *derḱ  

@@ -173,8 +173,12 @@ Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam"
 # other associations
 𓇓 𓏏 𐀯-𐀵	si-to	σιτάρι sitári	[[𓊨]] [[𓇼]] [[𒀭]]  
 
+# 🟥 𓃗
+𒍽𒈠  ʳHUŠ-ma  "king" HUŠma rouge regime riçma <> مَلِك malik  #šarru 
+𒍽;𒄊 ʳhuš ʳhuš₂ rose •rouge ≈ rage "furious, angry; (to be) reddish, ruddy" #ezzu 
 
 # [[PRO]] про́са prósa Preußen? << Gothic !
+𓃗 P'Ross Führer
 
 # βασιλεύς µβαιλύς embassador boss ?
 

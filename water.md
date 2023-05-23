@@ -51,6 +51,7 @@ eau < ab < Ob < ebb < h₂ep > 𒍱 AB×A ABAᵗ a bath
 eau < ab < Ob < Ebbe < Elbe alba (white)  
 
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep- ⇔ ϩⲟⲣⲡ horp “wet”  
+𓎛 𓃀 𓃀 𓈅 𓈗 | water| 𒄷𒁓 Hubur "watercourse" or "netherworld"
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| < 𓈎 𓃀 𓃀 𓈗 quib aqua cool pool 𒆸 𒇥 𒇧  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
 𓎛 𓃀 𓃀 𓏏 𓈗 | water| Hwabbter  
@@ -164,7 +165,7 @@ water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
 [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 [[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
-# Gewässer  
+# Gewässer
 כ־ב־ס =>  
 כְּבִיסָה a washing, A laundering  
 

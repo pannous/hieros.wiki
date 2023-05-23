@@ -12,7 +12,7 @@
 𓅓 𓄈 муйын muyın [[mouth]] Mangel mangle (gug, gulp) ⇔ моңон ᠮᠣᠩᡤᠣᠨ monggon ⇔ manque manger ⇔ λαιμός laimós "neck"  
 
 
-# [[π]]rund ⇔ front  
+# [[π]]rund ⇔ front
 
 π𓂋 [[π]]rund  φάρυγξ phárunx, “throat” բերան beran burnà “mouth” frūmen “larynx, throat” > فَمّ famm  
 

@@ -1,7 +1,7 @@
 [[𓃱]]  
 [𓂻](𓂻)  
 [[𓈝]]  𓈙 𓂻 sh.ir ≈ [[gir]]
-[[𒄊]] gir₃ 𓂻
+[[𒄊]] gir₃ 𓂻 جري gerī courier "run"
 [[𒁽]] gir5 courier carrier @ 𓂻 𓏮 
 [[𒁺]] gir7	courier carrier	"runner, trotter"
 [[𒆭]] kur₉, ku₄ /kur/ 𓂻 GIR courir "enter" 
@@ -39,3 +39,5 @@ EGIR6   𒈱
 𒃻 gar
 
 𒀸 𒈪𒋾𒅅 𒃻𒊑 𒄿𒀀 ina mi-ti-iq gar-ri ya : in a mittig gir yo "in the course of my expedition"
+
+רָץ rats ruith@Gaelic rasen wetzen revîn run

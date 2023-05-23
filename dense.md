@@ -27,7 +27,7 @@ Basque astun 𓊌 ⋍ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖�
 
 𒆸;𒅗;𒉌	gur4;gur14;gur1₃ grave, great "thick; big"	#ebû;rabû;kabru  
 
-# baryo bear burden  
+# baryo bear burden
 𓃀 𒁇 bar  
 𓉐 port  
 𓏎 bring  
@@ -59,7 +59,7 @@ heavy mai nauyi   ⇔ 𓂧 𓈖𓋴  ma.ce naugi ⇔ Neige nieder
 𒄋 alim 𒂊𒈝 e-lum "bison; heavy, important" #ditānu kabtu kusarikku  
 
 
-# •du-qul-tu  
+# •du-qul-tu
 𒋗𒆰𒌅 	šu-qul-tu scale™ scaledom scaled “weight”  
 𒋗𒆰𒌅 	šu-qul-tu se.kaal™ “weight” scale  
 𒋗𒆰𒌅 	šu-qul-tu ⇔ se•kauriþa 𐌺𐌰𐌿𐍂𐌹𐌸𐌰 kuruz 𐌺𐌰𐌿𐍂𐌿𐍃 𐌺𐌰𐌿𐍂𐌴𐌹 kaurei™ PIE gʷréh₂us “weight”  

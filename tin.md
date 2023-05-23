@@ -16,6 +16,7 @@ Bronzen alloys developed slowly and gradually by first selecting harder [[copper
 
 # kiln furnace oven
 𓏏 𓍔 𓄿 𓉐 | kiln | तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor
+𓏏 𓍔 𓄿 𓉐 | kiln | #tinūru ܐܲܬܘܼܢܵܐ āttuna	imtuna 𒅎𒌅𒈾 im-tu-na 𒇌;𒇅;	immindu;immindu₂ (sic?)
 
 Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [[𒋾]] since ancient times.  
 

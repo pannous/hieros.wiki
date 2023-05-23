@@ -1,4 +1,4 @@
-# Keil < Kerb ⇔ [[scrape]] ⇔ [[mace]]  
+# Keil < Kerb ⇔ [[scrape]] ⇔ [[mace]]
 
 𒈮 𓍊 𓍛 𓍐 𓌂 𓌉 𓌑 𓌃  
 

@@ -6,6 +6,7 @@
 [[𓈋]] door ≈ track ? dual Tal
 [[𓈎]] 𓄿 𓂋 𓏏 | door-bolt | √Tür!arret 𓈎 TAR ⋍ QAR 𓏘 guard 
 [[𒂍]] ᴴÉ ⋍ [[𒂊]] Eˡ hall hole < 口 Kuhle  
+[[𒂍]] ᴴÉᵏ 𒅅 ᴴIG arc [[𓉿]] 
 [[𓉔]] hu-el; hi-el; el; e-el; e-ul; ú-el “door, gate”  
 [[𒋛]] in
 [[𒂖]] por™ 𓉐 men 门門 hall 𒂖 𒂊𒂖 𒂍𒂖 𒌑𒂖  

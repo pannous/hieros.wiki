@@ -1,4 +1,4 @@
-# CHARM хъарм qarm ج ح م	 ʒ-h-m  
+# CHARM хъарм qarm ج ح م	 ʒ-h-m
 
 [𓎃](𓎃)  
 [[𓊮]] | be warm, hot, have fever, become feverish |  
@@ -41,7 +41,7 @@ charm > κάμινος káminos Kamin => 𓆎
 𒄩𒈠𒌅 	ḫa-ma-ṭu ה meat  
 𒄩𒈠𒌅 	to burn (up), roast meat  
 
-# garen  
+# garen
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 𓈎 𓂋 𓂋 𓊮 | •roast, fry | kura-; ku-ra-at; ku-ra-ak @ Elamite  
 
@@ -172,3 +172,8 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 𒋼𒌅 	ḫim-ṭe-tu √charm  
 𒋼𒌅 	burning, heartburn?  
 
+
+# Grimm : red anger
+𒄊 GIR₃ @ Grimm anger 
+𒍽 𒄊	ʳhuš ʳhuš₂ •rouge ≈ rage  "furious, angry; (to be) reddish, ruddy"
+𒍽 ʳḪUŠ 𓃗 Ross 𒍽𒀀 ʳḪUŠ.A 𒀤 #ruššû rosa red !  

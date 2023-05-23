@@ -51,7 +51,7 @@ Many interpretations of the word existed. The Arabic lexicographer Fairuzabadi (
 
 Other interpretations took the word to be an active form of the root m-s-ḥ, meaning 'wiping', 'touching', etc. This interpretation was often connected to the idea of Jesus as healing the sick by 'touching' them, or because he purified believers by 'wiping' away their sins.[13] This latter interpretation, which among others was given by the Ismaili jurist al-Qāḍī al-Nu‘mān (died 974),[14] was often criticized because it violates the principle found throughout the Quran that every believer is responsible for their own virtues and sins, and that only God can forgive sin.[15]  
 
-# Moses Messiah Marschierer [[march]]iah  
+# Moses Messiah Marschierer [[march]]iah
 
 Finally, some interpreters of the Quran took the word masīḥ to be derived not from the root m-s-ḥ, but rather from the root s-y-ḥ, meaning 'to travel', believing Jesus to have received this title because of his itinerant lifestyle.  
 
@@ -72,7 +72,7 @@ Achmoses
 EN.MEŠ-ia  
 my lords  
 
-# Muskat? مَسْقَط masqaṭ Muscat capital of Oman "place of birth" 𓄟  
+# Muskat? مَسْقَط masqaṭ Muscat capital of Oman "place of birth" 𓄟
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” κουνούπι kounoúpi +++ GRE  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | cunupi … 𓅓Mo𓋴S𓀙𓅯Qi𓏛𓏥Tor ⇔ Con-MuskeTier?  

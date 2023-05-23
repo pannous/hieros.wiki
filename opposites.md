@@ -141,3 +141,8 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 𒋛𒀀	dirig	1. exceed 2. fall
 
 𓋴 𓏏 𓅱 𓏏 𓂻 stray vs [[steady]]
+
+
+# opposite religion?
+𒄾 ḫul  ≠ holy
+𒄾 KUŠ₈ ≠ kosher

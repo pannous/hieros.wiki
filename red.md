@@ -6,6 +6,10 @@ Red [colors](colors)
 𒀤 	#ruššû "red"
 𒊑𒋗𒌅 	ri-šu-tu «rosette»	reddening, redness  
 
+𒍽 𒄊	ʳhuš ʳhuš₂ •Ross 𒀤 	#ruššû "red"
+𒍽 𒄊	ʳhuš ʳhuš₂ rose •rouge ≈ rage  "reddish	furious, angry; (to be) reddish, ruddy"
+
+
 𒆬𒄀  𒍽𒀀  
 KÙ.GI  ḪUŠ.A    rosen-gold
 𓐍 𓋴 𓋞 ḪROSA  ( 𒍽 Ross/horse)
