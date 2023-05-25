@@ -183,3 +183,6 @@ abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reve
 𒌉𒁹 genna young small child jeunne  
 
 𒍑𒂵 #šerru छोरी chorī 𒀤  hibira  "son"   Hebrew ha.born #māru 𓄟
+
+# Junge youngel
+𒆥 KIN 𐌾𐌰𐌽 𒆥𒄄𒀀 (𒇽lu₂) kiĝ₂gi₄a kiĝgia Gänger гоне́ц gonécᶥ Küngel ᵞangel ἄγγελος ʰángelos "messenger" <> Kunde

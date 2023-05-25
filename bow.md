@@ -1,4 +1,4 @@
-[[𒉼]] PAN	𒌀𒉺𒉡 	til-pa-nu “bow”  
+[[𒉼]] PAN	𒌀𒉺𒉡 	til-pa-nu “bow” < ⲫⲓϯ phoi™ 𓌔 𓏏 𓏤 𓆱
 [𓌔](𓌔)𓏏 𓏤 𓆱  τόξον Tocharian  
 [𓌔](𓌔)𓏏 𓏤 𓎡𓎡𓏏 𐎋𐎛𐎏  curved  [[𓄏]]+ [[𓌕]]  
 [[𓉺]] 𓏏 𓌔 bolt vs bow & Pfeil  
@@ -24,10 +24,15 @@
 Rasputin: debauchee Wüstling (de) m, Verführer (de) m,  Lüstling (de) m  
 
 𓎡 𓊃 𓀓  bow ⇔ Greis?  [[𓀓]]  
-𓎡 𓋴 𓅱 𓀓 bowings Gesten  
+𓎡 𓋴 𓅱 𓀓 bowings Gesten 𒆠𒍝	 "bow down" corbar-se 
 𓎡 𓋴 𓅱 𓀘 bowings|Xun ξον ksun ⇔ *kzenit τόξον = bow ⇔ ξsan  
 𓈎 𓈖 𓃀 𓏲 𓂡 bend, bow : Knie-Beuge ;)  
 
+
+𒆠𒍝	kiʳza	bow down corbar-se kiʳzaⁿ κυρτώνω kyrtóno Füsseküssen  curvar curve croym krumm k'umuy <> grüsse Gruß greet
+𒆠𒍝 <>  𓌓 𓌔 bow قوس gōs  قَوْس qaws кӏуснэщаб kʷʼusnɛśab <> чӏорбутӏ čʼorbutʼ kauer krumm kaman 弓 gōng	
+
+𒆠𒍝 #šukênu <> signon ϭⲛⲟⲛ
 ϭⲛⲟⲛ , ϭⲛⲉ- 	 	bend, bow  
 ϫⲱⲃⲥ , ϫⲉⲃⲥ	 djobc  bend, bow  
 ϫⲱⲃⲓ ↔ ϫⲱⲃ 	 weak person  

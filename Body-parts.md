@@ -128,6 +128,8 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 
 𒊩 gyneᵗ genital  
 𒊩 vs 𒁀 baᵗ butt in 𒀀𒁀 ≈ 𒀀𒂵 bu.ga back "rear" 
+𒁀 ba •back in 𒆠𒆪 ki'bid₃ •butt "backside, ass" #kibid [[body-parts]]
+
 
 𒍮 haš4 𒍨 haš₂ cosa coscia coxa cuisse quisse 𐎌𐎖 ha.šq “hip” Hüfts "abdomen; thigh"  
 𒍮 haš4 𒍨 haš₂ has @ Hun! ϩⲏ hēˢ ሆድ hodˢʰ 𓄡𓏏 ẖt "abdomen" ᎤᏍᏉᎵ ʰusquoli উদর ʰudor ʰvatsa kõht 𐌺𐌹𐌻𐌸𐌴𐌹 kilþei 

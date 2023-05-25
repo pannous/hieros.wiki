@@ -150,3 +150,8 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 𒆗 KAL cul klein karg "rare, valuable" ≠
 𒆗 kalag (to be) strong, powerful, mighty; to reinforce; to provide for
 𒆗;𒆗𒆷;𒆗𒂵 kräftig ⇔ 𒄥 GUR 𒃲 [[GAL]] 𒆗;𒆗𒂵;𒆗𒆷;kalag;kal-ga;kal-la 
+
+# dark wheat ⚠️
+𒍼 krank sick (semantic sic:)
+𒍼 𒄃 •grain grano grûnë grurë قَمْح qamḥ 𑄉𑄧𑄟𑄴 gam gheg গম gom •gomg ≈ 𒍼 GING  חִיטָּה khitá "(black)wheat"
+

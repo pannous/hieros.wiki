@@ -8,6 +8,7 @@
 [[𐜵]] basket  󴛊 󴢏 󴞏 󴞐 󴢐 󴢎 󴞍  
 [[𓐎]]  
 [[𒄒]] kib 𐀏𐀡 ka-po καρπός karpós 𓂧 𓄿 𓃀 •cheirbe "grape" ⇔ korb  
+[[𒆠]] KIᴿBIT in 𒆡 Kürbis curbitus cucurbita चिर्भट cirbhaṭa (melon) <> Korb corbis “basket” corbīta “vessel”
 
 𓈎 𓂋 𓆑 𓋳 bag KORB ⇔  
 

@@ -4,6 +4,10 @@
 
 [[𒋃]] ŠID Schnitt < 𒋃 kid₄ 𒋺 kid₂ 	‘cut’  
 
+[[𒅏]] kid₇ cut, scratch, fell
+
+𒋺 𒋃 𒅏	kid₂ kid₄ kid7 •cut  "break off, pinch off"
+
 𒋻 qud, qut, kud, kut [[cut]] 𒋻𒄑 nakiṣ ≈ 𒈾𒆜 nakaṣ "cut off neck"  𒀫𒋻 castrate !  
 
 𓌪 ⋍ [[𓌫]] 𓌨 katá ⇔ 󴜧 󴜨 󴜩 󴜪 󴜫 󴜬 󴜭 cut, knife, grind  
@@ -15,6 +19,8 @@
 𒄢 •[[cut]]
 𒄢 cat 𒄢𒈝 Kater catˡ cult gulᵗum ⇔ 
 𒄢 GUL ⇔ gold [[Keil]]
+
+cut => quit 𒆠𒌓𒁺	ki-e₃	ki'e quitte "exit"
 
 # 𓍶 𓋪 𓃉
 𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त "hole" < कृत् kṛt "cut"

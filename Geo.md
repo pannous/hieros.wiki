@@ -2,6 +2,8 @@ Georbis  Γη  Γῆ Gêᵒⁿ ᵍorbis ᵍurbis Kreis
 
 𒆠 KIᵒ Geo "earth" 𓊖 𓈋 𓇾 𓈉 land …
 
+𒆠 KIᵒ Gaia in 𒆠𒁺	kiᵒreⁿ կայարան kayaran > gare "station" 
+
 𒊹 ŠAR₂ ǦEOR Geo® kiššatum (“totality, world”) 
 
 ♁ gaia⋍geo⋍gu古gǔ⋍ge⋍ki⋍'earthu ⏚ ⼟  

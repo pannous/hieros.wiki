@@ -14,6 +14,7 @@
 
 𒂗𒉌𒉡 	en-ni-nu  ⇔ 𒉡 nu "barley" ⇔ Emmer?  
 
+𒈪 MI MEʳ millet emmer in 𒍼 𒄃 grain Gerste "wheat" (semantic sic)
 
 grain : corn зерне́ zjernjé အဆန် hcan धान्य dhānya дән dän дон don  
 

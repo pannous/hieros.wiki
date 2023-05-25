@@ -1,4 +1,4 @@
-# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf  
+# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf
 
 σοφῐ́η sophíē Ionic  
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  
@@ -28,7 +28,7 @@
 
 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος "wise" ⇔ white  
 
-# Ziffer  
+# Ziffer
 סָפַר sāp̄ar, “to count”  
 
 𓎛 𓋴 𓃀 𓐎 𓏛 ح س ب ḥ-s-b ϥⲓⲱⲡ guess, count, think, reckon, rechnen ⇔ spell Gospel?  
@@ -41,7 +41,7 @@
     related to intelligence  
     related to solidification and compaction  
 
-# sharp ones  
+# sharp ones
 𓋴 𓊪 𓂧 𓏏 𓇮 Spitz ⇔ sharp spikes, sharp scholars 𓋴 𓃀 𓇼  
 𓋴 𓊪 𓂧 𓇮 | sharp | spitz, skilled, sly, spikes 𓇼  ⇔ Spieß 𓄏 𓄑  
 𓋴 𓊪 𓂧 𓅱 𓇮 | "the perceptive" | sapiens "Spitze" (elite)  
@@ -72,3 +72,5 @@
 𓋴 𓃀 𓈖 | inseminate | ^^ seminar [[seed]]  
 
 abgal  [SAGE]  𒉣𒈨𒅤;𒉣𒈨  abgal2 ;  abgal  "sage; priest" #apkallu 𒉣𒈨 gnome < gnost!  
+
+𒆠𒁔𒉘;𒆠𒁔𒊒 ki-bur₂re;ki-bur₂ru kibure  •kisbur הֶסבֵּר hesbér הִסְבִּיר hisbír explanation  شَرَحَ • (šaraḥa)?    
