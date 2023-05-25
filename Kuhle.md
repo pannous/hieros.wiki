@@ -14,3 +14,5 @@
 𒅗 KA 口 kǒu "ᵏhole" opening <> [[Kuhle]]
 𒅗 KA 口 kǒu 𒅴 kʲap@Luri Klappe "mouth"
 𒅗 KA 开	kai1 口 opening, origin, beginning, inception
+
+𒆠𒇲	ki'la₂ "dig"	kali(Malay) @Kuhle [[Keil]] <> cladhaich খান্দা khanda 𐌲𐍂𐌰𐌱𐌰𐌽 grave grafa חפר khafár cavar excavar
