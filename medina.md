@@ -2,6 +2,8 @@
 
 𐎎𐎄𐎐𐎚 mdnt מְדִינְתָּא məḏīntā  ܡܕ݂ܝܼܢ݇ܬܿܵܐ məḏīttā מדינה məḏînâ “state” مَدِينَة madīna™ madinat <> magnate
 
+𒆜 ≈ 𜎦 medina 𓅓 𓍿 𓈖 𓈐 <> 𜎦𜑊𜐶 Menik [[malik]] [[Menes]] König [[𒎗]] •karm?  
+
 𒆳 mat medina 
 𜏔	m… 	𜏠	ma 𜎥𜎦	me  𜓚	mi  𜎎𜎐	mo 𜎷	mu
 𔗘 mi 𓊕 ma[[don]]

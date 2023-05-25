@@ -1,4 +1,4 @@
-# SUPER sûr[[pro]]  
+# SUPER sûr[[pro]]
 
 𓁷 [[Top]]® > Cop [[Super]] guber kabir الكبير greater (upper) govern Duper Hyper über over up ob  
 
@@ -13,6 +13,10 @@
 𒍢 𒅕 ẒIᵖIR super sûr "against"  
 
 𒅁 ˢIB in 𒉺𒅁 sab šap (ligature)  super > hyper  
+
+𒈨 šip "spell" spruch
+
+𒈨 šip სუფთა supta •soaped šib •sieved صفی safi "clean, pure" 
 
 𒉌𒌇 šûpû important  
 
@@ -117,7 +121,7 @@ Jumper Jumbo < •TCMPAR
 
 𒂊𒇷 eᵛli oᵛri over #eli @ Semite վրա vra فوق 𐌿𐍆𐌰𐍂 ὑπέρ hyper  အပေါ် pau …위에 wi-e …우에 u-e  
 
-# ŠI.PIR super good  
+# ŠI.PIR super good
 𒊩𒅆𒎕 #damqati damn good  
 𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)  
 

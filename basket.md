@@ -8,6 +8,7 @@
 𒄀𒉺𒅁	gi-sab gisab খাচা khasaᵇ kosár case cask кош koš ко́шык m kóšyk ко́шница kóšnica корзи́на korzína [[Korb]]
 𒄀𒉺𒅁	gi-sab 𒄀𒉺𒅁𒁍  gi-sap-pu gisappu gisab  basket  (𒄀 as determinant / bound !  
 𒄀𒉺𒅁	{gi} sab™ سبت sabat səbət < زنبيل zanbīl զամբյուղ zambyuł
+𒄀 GIʳ 𒄀𒆜 Korb [[basket]] @ [[path]]
 
 
 # mesh

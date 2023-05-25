@@ -29,8 +29,9 @@ AYA4	𒆹
 𐰱	IC *YPC Ypsilon psi  
 ь ybsilent  
 
-𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence  
+𒄿𒅆𒄷𒋛	iʸšiˡu₅	silence	ʸsilentio silent (french) 𒄷𒋛 Ente	išiuᵃˡᵐᵃ	#salam [[calm]] #šaqummatu 
 
+𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence  
 
 𓐍 𓇋 𓇋 𓀔 gyerek Göre chi𓀔 𓐍 gyermek κοιλία koilía [[𓄡]]) child  𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד  
 

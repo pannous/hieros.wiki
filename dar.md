@@ -6,7 +6,7 @@
 
 [[𓍑]] 𓄿 𓂋 ḏꜣr darben “need”  
 
-[[𓂞]] DA √give  
+[[𓂞]] DA √give  دیاری dyarî darček darilo ذِرَاع ḏirāʿ direction 
 
 𒁕𒊑	da-ri	dari support		√dar = give	
 

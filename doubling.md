@@ -105,3 +105,5 @@ i-i-ti wāte waten "walk"
 𒅗 KA | kǒu 口 𒅴 kʲap@Luri Klappe "mouth"  
 
 𒁄𒁄 barullo brouhaha bruch brut "noise" 𒁄𒁄 boucan brüllen ⇔ bull  
+
+𓎡 𓎛 𓎡 𓎛 [[𓀗]] | old | 𒋼𒀀 kar² ghiero : gero γέρων

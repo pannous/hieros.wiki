@@ -4,8 +4,13 @@ kill კვლა ḳvla
 kill gyilkol@HUN  
 kill கொல் kol  
 kill कतल करना katal karnā  
-kill قتلول qatlawᶕl  
+kill قتلول qatlawᶕl 𓄡 𓂧 𓃀 𓀜 ϧⲁⲧⲉⲃᵃˡ
 kill قَتَلَ qatala ⇔ cattle  
+kill قَتَلَ qatala ⇔ [[cut]]
+kill 𒀪 kaz₈ کش kuš (e.g. in hindū-kuš 𒅖 )
+kill 𒄤 𒄣 𒀪	gaz gaz₂ kaz₈ کش kuš (abkratzen)
+kill 𒄄	gi₄	ki₂ kiˡˡ kill
+
 
 𓈎 𓌚 𓏜  				| throw |  =>  
 𓅓 𓂝 𓄿 𓌚 | stick | makila @ basque [[kill]] ⇔ [[mace]]  
@@ -23,9 +28,10 @@ kill قَتَلَ qatala ⇔ cattle
 𓌪 𓏏 𓏤 | knife | cutto ⇔ قَتَلَ qatala  
 𓌪 𓂝 | kill, destroy |  ϧⲁⲧⲉⲃ  
 
+𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃ stab √sterb +++ 
+𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃᵃˡ قتلول qatlawᶕl 
+𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉl قَتَلَ qatala (𓃀 leg reading)
 𓄡 𓂧 𓃀 𓀜 | kill | ch.δ.b  
-𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃ stab √sterb +++  
-𓄡 𓂧 𓃀 𓀜 | kill | chirpa δerpa √sterb  
 𓄡 𓂧 𓃀 𓀜 | kill | drepa dräpa drepe dræpæ < *drepaną “to hit, strike” ⇔ treffen  
 𓄡 𓂧 𓃀 𓀜 | kill | zabít@Czech  
 𓄡 𓂧 𓃀 𓀜 | kill | copâ copar > 𒄮 SÙR 𒄤 GAZ  

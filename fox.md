@@ -6,8 +6,9 @@ FOX ⇔ voŭk [[wolf]] [[jackal]] Luchs lynx [[lion]] Löwe Räuber rw ...
 𒈜 lub ⋍ աղվես ałves bualp ⇔ white ⇔  
 𒈜 lub ⋍ vulpi  
 
-𐍆𐌰𐌿𐌷𐍉 fauhōʳ Faucher  
 𐍆𐌰𐌿𐌷𐍉 fauhōˢ fox  
+𐍆𐌰𐌿𐌷𐍉 fauhōʳ Faucher  
+𐍆𐌰𐌿𐌷𐍉 FauKa₅ 𒈜𒀀 ( 𓅮 𓅯 article )
 
 狐狸 fù-lì wolf  աղվես [w]ałves  
 狐狸 fù-lì foxl  
@@ -31,12 +32,14 @@ Chamicuro: tus̈huli
 Cherokee: ᏧᎳ (tsula)  
 Assamese: শিয়াল (xial)  
 Bengali: শিয়াল (śiyal)  
-Köter cotal cocal coḳal:  
-Bats: ცოკალ (coḳal) jackal  
+
+# [[cat]] Köter cotal cocal coḳal:
+Sumerian: 𒈜 Ka₅ 𒈜𒀀 𐍆𐌰𐌿𐌷𐍉 FauKa₅
+Bats: ცოკალ coḳal jackal  
 cocal: 狐 ちちに, chichini  
-Choctaw: chula  
-guineu (ca) f, guilla (ca) f,  
-Avar: цер (cer)  
+Choctaw: chula guineu  guilla
+
+Avar: цер cer
 Basque: azeri  
 
 Ancient Greek δεῖρος (deîros)) ⇔ TIER ⇔ گرگ (fa) (gorg) =WOLF/KUR:Mountain  

@@ -14,3 +14,21 @@
 i-lab-bi-ru-ma ˢen-na-ḫu  
 dilapi'arum     seniore
 old   and  dilapidated
+
+
+    7: 𒂗 ˢen senator [[senior]] 𒇽 𒋾 𒁹𒎗𒎌 sanuti® (𒊺=>𒎗)
+
+senator
+
+סנגור sanegór "advocate"
+
+
+ 15970: 𓍲 𓈖 𓆓 𓏏 𓏮 𓀀 | wearer of a kilt | Senator Schnitt Sunit?
+ 15968: 𓍲 𓈖 𓇋 𓇋 𓏏 𓀀 𓏪 | entourage | Senatori Syn.etre σχοινίο𓍶=cord  Sunit? Bande 𓍲𓈖𓏏 !?
+ 15969: 𓍲 𓈖 𓇋 𓇋 𓏏 𓀘 𓀀 𓏥 | entourage | Senatoren Schnitter / 'Ring!' / Xniter? / knighter ?? NO
+  117: 𓍲 𓈖 𓏌 𓅱 𓏏 𓀭 𓏪 | entourage | Senatoren ⇔ 𒂗  
+
+ 𓅭 𓏥 𓉐 𓏥 | guards | sanitor / senators?
+
+
+    7: 𒂗𒉆 #sanut senator 𒊺 ≈ 𒐑 in 𒉆 SIM SÍN šīm [[sym]] [[syn]]  

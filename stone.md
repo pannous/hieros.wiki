@@ -13,6 +13,10 @@
 𒎎 [[𒌓]][[𒉌]] 𓇶 rocaᵒⁿ rock "stone" ⇔ trocken 𓇶 | dry  
 𒎎 [[𒌓]][[𒉌]] ☼ gün ≈ khẽnẽ "stone" جندل cendel ⇔ candle  
 
+# small stone
+𒊯 iškila 𓈙[[cul]] 𓊌 	石仔 sek6 seixo 자갈 ˢjagal Kiesel 小石 koishi zixir חַלּוּק ˣẖalúq  Kuller Kugel	#išqillatu 
+𒊯 pebble; container
+
 # burned
 𒎎 [[𒌓]][[𒉌]] bir.nit  
 𒉌𒄑 par4 	≈ petra (ligature)  

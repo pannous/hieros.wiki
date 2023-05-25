@@ -7,6 +7,8 @@
 
 𓋴 𓄜 𓃀 culiebra  > cobra™
 
+𒈲 sír < 𒈴 girₓ ≈ Kar (snake) 𒈲·𒆳 *kŕ̥miš  𓎡 𓄿 𓂓 𓏤 𓆙 worm 
+𒈴 gir/muš *kŕ̥miš  𓎡 𓄿 𓂓 𓏤 𓆙
 𒈲 muš ≈ 𒈦 MAŠ mas more مار mâr "serpent"
 𒈦 MAŠ ≈ 𒈲 muš in 𒈦𒆕𒎌 "serpent" ≈ حَنَش ḥanaš <> змия zmija
 

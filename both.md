@@ -28,3 +28,8 @@
 [[𓏏]] 𓏮 | (enclitic part.) forsooth, pray | beide beten both bitte but 𓏏 𓏮 danken  
 
 𒁉 •bos² ⇔ 𒋫 Taur²  
+
+
+2 < 2½ < 3
+𒋻 BU.TAR ≈ 𓌕 ⋍ 𒁁 ⋍ 𒍗 bad •bda₂! 𒋻 both
+𒋻 da₂ bu.da₂bu tube 𒆹𒋻 inᵇdaᵇ أُنْبُوب ʔunbūb 𓉐

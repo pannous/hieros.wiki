@@ -6,6 +6,7 @@
 
 𓐍 𓆑 𓅱 Khufu cover guard "Protector" <> 𓎸 𓃝 Khnum 
 
+𓌲 𒅗𒁀𒁍 ka-ba-bu kababuʳ "shield" 𓂚
 
 𓇋 𓎼 𓊪 𓇲 | overcast, cloud cover | a'coopertus 𓎼 𓊪 𓇲 [[cover]]'ed  
 

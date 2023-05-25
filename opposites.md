@@ -146,3 +146,7 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 # opposite religion?
 𒄾 ḫul  ≠ holy
 𒄾 KUŠ₈ ≠ kosher
+
+𒆗 KAL cul klein karg "rare, valuable" ≠
+𒆗 kalag (to be) strong, powerful, mighty; to reinforce; to provide for
+𒆗;𒆗𒆷;𒆗𒂵 kräftig ⇔ 𒄥 GUR 𒃲 [[GAL]] 𒆗;𒆗𒂵;𒆗𒆷;kalag;kal-ga;kal-la 

@@ -2,6 +2,8 @@
 
 gate < guard < [[court]]
 
+𒆍 ká 𒅗 KA 口 kǒu "ᵏhole" кав kav "opening gate"
+
 𒆍 ká spelled 𒅗𒀀 ka-a кав kav каву kawu капи́я kapíja kapu қақпа qaqpa 門 かど kado
 𒆍 káᵗ gate [[口]] [[𓉪]] [[𓉫]] [[𓊀]] [[guard]]  
 𒆍 káᵗ Kate kot cot cottage хата xata > hut casa > house 𒂍 É hall 

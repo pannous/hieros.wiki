@@ -16,6 +16,8 @@
 
 𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye  
 
+𒆠𒆥	ki kiĝ₂	•kuck to seek; to look (after)	#še'û 
+
 [[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE *gʰel  
 [[𓁹]] *köŕ “eye” ⇔ [[circle]]  
 

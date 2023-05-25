@@ -14,6 +14,10 @@ nominate him!
 
 [[𒉆]][[𒈬]]  [[NAM]][[MU]] name ⇔ [[mot]]  
 
+𒅗 #inim a name nomen noun
+𒅗 ᵠinim phoneme 𒂊𒉈𒉘	ᵠe-ne-eg₃	word, matter (of affairs)	<> pheme fame
+
+
 𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  
 𓂋 [[𓈖]] [[𓍷]] 'Reimen' Ruhm renommiert renominated name reknown ≠ renounce  
 𓂋 𓈖 [[ⲣ]]ⲁⲛ (ran) (Sahidic, Bohairic Coptic) ⇔ reign  

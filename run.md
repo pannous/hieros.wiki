@@ -14,6 +14,9 @@
 𒄸… 	hub₂ •Schub чуп čup 走跑 chéupǎo "run"
 
 
+𒋼𒀀 kar CURRERE "flee"
+𒋼𒀀 kar karport > harbor
+
 רָץ rats ruith@Gaelic rasen wetzen 
 
 𒆷𒊓𒈬 	ra-sa-mu rasen ⇔ reisen  

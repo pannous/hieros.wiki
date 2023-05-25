@@ -35,6 +35,7 @@ marsh ⇔ march :
 
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة AR++% !  
 
+𓅓 𓍿 𓈖 𓈐 | way | [[march]]in' 
 
 
 # [[Moses]] Messiah Marschierer

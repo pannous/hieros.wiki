@@ -9,6 +9,7 @@ word | meaning | preserved variants
 𓄿 [[𓋴]] [[𓐎]] | viscera | > ahscha ال أحشا  
 𓎛 [[𓃀]] [[𓅱]] 𓃒 | to bind | y'herbut يربط  
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count | ħseb @ Berber ⇔ [[7]] sieben sieve Ziffer 0 safár סָפַר < 𐎒𐎔𐎗 spr  
+𓇋 𓋴 𓊪 𓏏 𓄛 | quiver | ispatu 𒅖𒉺𒌅 iš-pa-tu 𒅖𒉺𒌈	iš-pa-tum #išpatu אַשְׁפָּה ʾašpā™ 𐎜𐎘𐎔𐎚 ủṯpt 
 [[𓈖]] [[𓊪]] [[𓂋]] 𓇋 𓇡 | grain | نَفَقَ nafaqa => 𐭭𐭠𐭯𐭪 nāfag = Nabel  
 [[𓂧]] [[𓈖]] [[𓎛]] [[𓆃]] |wing| ⲧⲉⲛϩ ডানা ḍana ⇔ down  
 𓂧 𓊪 𓇋 𓇋 [[𓆊]] | crocodile | champsai [t](the)msahh ⇔ 𓅓 𓊃 𓎛 𓆊  

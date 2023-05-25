@@ -79,8 +79,8 @@ bind ⇔ [[cord]]
 𒋆𒋢 	binding, bond, knot  
 
 
-𒊏𒅗𒋢 	ra-ka-su  rik𐍃 Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”  
-𒊏𒅗𒋢 	to bind  
+𒊏𒅗𒋢 	ra-ka-su #rakāsu rik𐍃 Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”  
+𒊏𒅗𒋢 	to bind  <> 𒆟	re-keš₂	kešed ᵏʔasara أَسَرَ 	
 ⇔  
 𒊏𒅗𒁍 	ra-ka-bu rück-up riggaᵇ (“to rig a horse”)  
 𒊏𒅗𒁍 	ra-ka-bu √ר־כ־ב r-c-b  

@@ -1,6 +1,6 @@
 # KAK
 
-[[𒆕]] ⇔ Eck,act, keil  
+[[𒆕]] ⇔ Eck,act,axe,axle,keil  
 
 [[𒆜]] KASKAL
 

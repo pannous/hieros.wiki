@@ -7,6 +7,8 @@ dice [[duce]] dào 道 doceō teach docket **docu**ment [[token]] < [[take]] < *
 
 𒁺𒍑 du-us₂ 𒄭𒍑 du₁₀us₂ ≈ τρίβος tríbos track? <> friend
 
+𒁺 DU/RE₆ 𒁽𒁽 দৌৰা doura "run" @ [[track]]
+
 
 track *dorga  доро́га doróha 도로 doro [[road]] reversed  
 
@@ -51,3 +53,5 @@ Tuareg
 draw < drag trag ⇔ [[track]] ⇔ treib  
 𒁕𒇻 	da-ru  
 𒁕𒇻 	draw (a needle or pin), water drawer, roam around, to move  
+
+𓍿 𓈖 tkan in 𓅓 𓍿 𓈖 𓈐 matkaⁿ [[track]]

@@ -1,6 +1,6 @@
 # dark [[𓐍]] Grau ⇔ Kerker
 
-دَاكِن dākin darkness
+𒅤 𒅸 𒊝 #adāruᵏ دَاكِن dākin darkness
 
 dark < dreck < [[track]]  
 dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn  
@@ -15,6 +15,8 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 
 𒈪 GIG kukku₅ 𒈪𒈪 kuku₁₀ kaka κακο = dark => [[bad]]
 
+
+
 𓆎 ≈ 𒆚 KÁM ≈ 𒃶 KÁM in 𒃶𒅆 darken
 
 𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ  
@@ -26,13 +28,14 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 𓎡𓎡𓇰 ⇔ čʰəɑz חשך חושך khóshekh  חֹשֶׁךְ “dark”  
 𓎡𓎡𓇰 ⇔ עֲלָטָה ᶜalatá [[2]] “darkness” ⇔ late  
 𓎡𓎡𓇰 ⇔ 𒂊𒆠𒇻 	e-ke-lu be(come) dark ⇔ Ekel ocult
+𓎡𓎡𓇰 ⇔ 𒈪 GIǦ /ging/ γνόφος gnóphos 𓂜 gloomy
 
+𒈪 GIǦ /ging/ <> караңгы karaŋgı <> 𓎡𓎡𓇰 konegra @ Kongo 
 
-𒈪 GIǦ /ging/ <> караңгы karaŋgı <>
+𒋯 gansis "darkness" @ Ganges
 
-𒋯 gansis "darkness"
-
-𒅤 kana₆ უკუნი uḳuni "dark" KA×GAN₂
+𒅤 kana₆ cendra "gloom"  
+𒅤 kana₆ უკუნი uḳuni "dark" KA×GAN₂ უკუნეთი uḳuneti
 𒅸 kana₅ KA×MI	𓆎 chemie "dark"
 𒊝 kana₃ SAG×GIG ≈ schwarz
 𒅤 kana₆ къарангы qarañı каранъа karaña караңгы karaŋgı <> krank 

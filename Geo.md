@@ -1,4 +1,6 @@
-Georbis  Γη  Γῆ Gêᵒⁿ orbis  
+Georbis  Γη  Γῆ Gêᵒⁿ ᵍorbis ᵍurbis Kreis
+
+𒆠 KIᵒ Geo "earth" 𓊖 𓈋 𓇾 𓈉 land …
 
 𒊹 ŠAR₂ ǦEOR Geo® kiššatum (“totality, world”) 
 

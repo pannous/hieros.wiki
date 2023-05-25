@@ -16,7 +16,7 @@
 𒃼 GAR ≈ guerre in 𒃼𒋥 qar-rad ᵍwarrior  
 𒃼𒁺	gar₃-du	gardu guard , soldier			#qardu  
 𒃼𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  
-𒆠𒆘  karaš 	√guerre "military camp" Akk. karāšu  
+𒆠𒆘  karaš 	√guerre "military camp" Akk. karāšu •Kreis 
 𒄿𒄀𒊏 i-gi-ra make war  
 𒍚𒆜 #guana  "battle" guernica (ligature)  
 
@@ -24,6 +24,9 @@
 𒂇𒃸;𒂆𒃸  aga-kar2 ;  aga3-kar2 aga kar #kalû ;  kaşāru    "conquer; surround; besiege; to defeat;"  
 
 𒈙	GUG5 "Krieg, Kampf" (𒈗 King vs King)  
+
+𒆕 •KA in কাঁড় kãr ܓܐܪܐ ܓܪܐ gērā giʾrā arrow @ guerre 𓂚 𓅱 𓌕 𓌇 𓉻 𓌖 <> 𒆕 DÙ <> [[𒋾]] TI 
+
 
 akar	¿ 	gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu  
 akar  ¿   gear "util"  

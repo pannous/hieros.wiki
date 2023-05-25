@@ -1,9 +1,11 @@
-# circle  ח-ג-ג chag ⇔ cruise course [[go]]
+# circle  ח-ג-ג chag ⇔ cruise course 𒆕 cycle [[go]]
 
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 •pasharad [[π]]"circle" ⇔ [[9]] new  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 •paćrad [[𓐍]] kraḍ Kreis >  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 ବୃତ୍ତ bruttô বৃত্ত britt porowhita پرهون parhun 𓍲 𓈖 𓏌 𓅱 𓍶 "circle"  
 
+
+𒊹 ŠAR₂ ǦEOR Geo® Georbis 𓎟² Γη  Γῆ Gêᵒⁿ kiššatum (“totality, world”) 
 
 [[𓃉]] [[𓋪]] [[𓐍]] [[𓍶]] [[𓊖]] [[𓏖]] [[𓏗]]  
 
@@ -19,6 +21,7 @@ stone circles :
 [[𒆳]] kraḍ ŧřaŧa 𐎘𐎍𐎘 = third [[3]] @ Berber ⇔ kraḍ 𓐍 rad 𓇳  
 [[𒆳]] KUR cir crc 𐎘𐎍𐎘 3  
 [[𐘿]] QE® 𐀤 qe® cir/quar 3/4 kur/kir 𒆳/𒆠  
+[[𒆠]] KIᵒ Geo "earth" 𓊖 Γη  Γῆ Gêᵒⁿ  
 [[𒄯]] 𒄯𒎌 ḪAR.MEŠ ḫarness "rings" "bracelets"  
 [[𒄥]] GUR gyro #târuⁿ turn, churn, return, bend, wrap, twist, [[wind]] 𓈎𓂋𓊡  kiertää torque στρέφω stréphō  
 
@@ -48,6 +51,22 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 כ־ר־ך k-r-kh strudel, at sign (the symbol @) kraken क्रॅकन krĕkan кра́кен kráken  
 כָּרַךְ “to tie up, to warp, to bind” ⇔ kraken *krankaz (“crooked”)  
 
+# sphere
+𒊹 σφαῖρα sphaîra სფერო spero сфе́ра sféra  sfære  
+𒊹 ŠAR₂
+𒊹 шар şar 
+⚫ كُرَة kura کره kore
+⚫ kürə 
+⚫ krogla Kugel 
+⚫ गोला golā گولا golā kule গোলক gōlok 
+⚫ glob globe
+⚫ គោល kool
+⚫ calabash Kürbis 
+⚫ כַּדּוּר kadúr ka'ur?
+⚫ գունդ gund •Gerund
+⚫ ᵍorbis ᵍurbis 
+⚫ gömb ?
+⚫ گوی guy <> Geo [[𒆠]] KIᵒ Γη  Γῆ Geo 𓊖
 
 # full circle 𓐍 ◍ ● 𒊹 ⚫ ⚪ “disk”
 
@@ -56,6 +75,8 @@ English often confuses the outer circle with the "filled inner circle" aka "disk
 Resulting in Unicode abcesses like  
 0x25CB  9675  WHITE CIRCLE  ○  
 0x25CF  9679  BLACK CIRCLE  ●  (makes no sense in dark mode or with font colors)  
+
+𒅗𒊹𒊹 "discuss" rhebus pun! inim šar₂šar₂ #amātu šutābulu 
 
 δισκάριο diskário ≈ 2-circle !?  
 चक्र cakra चक्का cakkā  
@@ -85,7 +106,8 @@ PIE *kʷékʷlos •kʷérkʷr
 𓎡 𓋴 𓎡 𓋴 𓀁 | bend |  
 𓎡 𓄿 𓂓 𓏤 𓆙 karka ⇔ ҡорт qort ʋɔɾtʰ  KAR™ qurd キキㇼ kikir krimb  
 
-𒄰𒄰𒈠𒌅  kam-kam-ma-tu "ring"  doubling  
+𒄰 𒄰𒈠𒌅  kam-kam-ma-tu "ring"  √cycle 
+𒄰𒄰𒈠𒌈  kam-kam-ma-tum "ring"  doubling
 
 𓍬 ᴷWRK/ᴷWND < 𓏲 WR/WN  
 
