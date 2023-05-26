@@ -17,3 +17,5 @@
 𒁺;𒂵;𒉈;𒌤;𒅕;	de6;de₃;de₂;ir;	dar ≈ trag "carry"
 𒂵 ga give, carry
 𒉈
+
+𐀁-𐀠-𐀆-𐀅-𐀵	e-pi-de-da-to	"distributed"

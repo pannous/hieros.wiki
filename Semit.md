@@ -4,6 +4,7 @@ see [[Semitic]]
 
 𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | aSiatan Semiten?  
 
+𐀁-𐀖-𐀵	ˢe-mi-to	Semit 'herder'	person paid for working rented animal or land
 
 Semit < Semint ?  
 1. miner  

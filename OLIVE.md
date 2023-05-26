@@ -1,4 +1,6 @@
-# OLIVE  
+# OLIVE
+
+ϫⲱⲓⲧ זיתא záyit زیتون zeytun зәйтүн zäytün ज़ैतून zaitūn ზეითუნი zeituni ზეთისხილი zetisxili "olive"
 
 ⵜⴰⵣⵉⵜⵓⵏⵜ tazitunt ზეთისხილი zetisxili  
 

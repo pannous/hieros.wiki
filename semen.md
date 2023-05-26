@@ -23,3 +23,5 @@
 
 [[Seed]] < Saat < SART [[𒆰]]  
 SAMEN = [SAR](https://en.wiktionary.org/wiki/%D8%B2%D8%B1%D8%B9#Arabic).[[MEN]] ? ⇔ Osir.men WasserMen [[𓂺]][[𓏥]]  
+
+𐀁-𐀨-𐀺	ˢe-ra-wo	"oil"  serum <> semen שֶׁמֶן shémen	 "oil"

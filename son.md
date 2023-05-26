@@ -5,8 +5,10 @@ son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son
 
 󳈤
 
-𓅭 𓇳 sœur 𒈬𒊒 seḫ-ru swésōr Geschwist  
+𓅭𓇳 sœur 𒈬𒊒 seḫ-ru swésōr Geschwist  
 𓅭𓇳 son ⋍ sun  
+𓅭𓇳 sA 𒐼𒀝 šak [[Elamite]] successor ˢEnkel
+𓅬 𓅭 γιος gios ≈ goose υἱός huiós 𐀂-𐀍	i-jo hiljiu  
 𓅬 𓅭 Ganter *GentiRa 𓅭𓇳  
 𓅬 𓅭 gentil “high-born, noble” genese genesis  
 Latin gentilis “of the same family or clan”, from gens “[Roman] clan”  

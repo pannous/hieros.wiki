@@ -103,7 +103,9 @@ TR/DR persian R1b branch
 2. ニ bi > birch 𐌱𐌰𐌲𐌼𐍃 bagms Baum pemë plum pa'm palm bishiyā̀ Busch bush पेड़ peṛ pear ⇔ [[fruit]] peach persea tree  
 3 tree three terek@[[track]] (Tatar!) дирахт درخت daraxt > रूख rūkh, Rute  
 
-# birch Borkum
+# ⲃⲱ bush birch Borkum 𐌱𐌰𐌲𐌼𐍃 Baum
+ⲃⲱ ⲛ'ϫⲱⲓⲧ [[olive]] tree
+
 迫 praːɡ "press" > 木白	 cypress 柏 bǎi bò	 BAUM BOREAL birch  
 
 # bow

@@ -222,6 +222,7 @@ Wanderwords not directly familiar to the English ear:
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ kerr, guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd  
 𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  
 
+ϫⲱⲓⲧ זיתא záyit زیتون zeytun зәйтүн zäytün ज़ैतून zaitūn ზეითუნი zeituni ზეთისხილი zetisxili "olive"
 
 
 Other wanderworts not attested in Egyptian: ?  

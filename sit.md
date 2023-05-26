@@ -93,3 +93,5 @@ to sit	бадын (badyn)		bottom
 
 𒐼𒋗 ŠA-ŠU Sessel "furniture" <> عفش ʕafšš
 𒐼𒂵 ŠA-GAᵈ Goods
+
+𐀁-𐀆-𐀂 ˢe-de-i ἕδος seat

@@ -1,4 +1,4 @@
-# House of the Stag  
+# House of the Stag
 
 𒄎 stag ≈ siᵗigi 𒅆  
 
@@ -7,6 +7,14 @@
 𒀉 𒇻𒅆  a₂.lu.lim; Alulim 'stag';  Ἄλωρος λάφι láfi Läufer  
 
 𒀀𒀀𒈝	aya-lum	stag  
+
+𒅀𒇷 ⲉⲓⲟⲩⲗ אַיָּל ayál
+
+𐀁-𐀨-𐀡 ˢe-ra-po cervo [[stag]]  
+
+𒀀𒀀𒈝	aya-lum	stag  
+
+𒅀𒇷 ⲉⲓⲟⲩⲗ אַיָּל ayál
 
 First early 'king' whose name appears first on numerous Sumerian King Lists.  
 Ruled for many millelia.  
@@ -22,6 +30,7 @@ hǰer.os : Hirsch ⇔ hurt, Gyros?
 𒀉𒇻𒅆 | stag | αρσενικό arsenikó  
 𒀉𒇻𒅆 | stag | deer > cervo > hjörtur  Hirsch  
 𒀉𒇻𒅆 | stag | •Ha₂.ru.še₃ Hirsch  
+
 
 λάφι n (láfi, “deer” (colloquial)  
 ελαφίνα f (elafína, “doe”  

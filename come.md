@@ -1,5 +1,7 @@
 [𓇍](𓇍)  
 
+𐀁-𐀒-𐀕-𐀜	e-ko-me-no …kommen comming (zu- …)
+
 𒀠𒆷𒄰𒈠 ʷal-la-kam-ma (I)walk-come(me)  I will come 
 
 𔑣 ar- arrive 𓇍 ar < jir < gir 𓂻 𓂽 𔑣 𔑦 𔗸 𔗷𔖱 va arriba 𓉔 𓄿 𓉔 𓃀 𓍁 𓀜 < 𓐍 𓊪 𓂋 𓆣  
@@ -30,4 +32,5 @@
 𓏏 𓎡 𓈖 𓂻 | come near| дојде dojde @ Macedonian! (𓎡 old T) Slavic *doxoďati дохо́ждам dohóždam доа́гям doágjam  
 𓏏 𓎡 𓈖 𓂻 | come near| أَتَى جا ʾatā gā (combined roots)  
 𓏏 𓎡 𓈖 𓂻 | come near| ἱκάνω ᵗhikánō ἥκω ᵗhḗkō ἱκνέομαι ᵗhiknéomai  ἵκω ᵗhíkō !!  
-𓏏 𓎡 𓈖 𓂻 | come near| at-kommen ⇔ आना ānā-come ankommen vs zukommen [[come]]  
+𓏏 𓎡 𓈖 𓂻 | come near| at-kommen ⇔ आना ānā-come ankommen 
+𓏏 𓎡 𓈖 𓂻 | come near| ad-kommen ⇔ 𐀁-𐀒-𐀕-𐀜	 ˢe-ko-me-no zu-kommen 
