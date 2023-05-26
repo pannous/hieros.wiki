@@ -6,7 +6,7 @@ Y < ĞY < ǦY < G 𒅆
 
 [[alphabet-change]]
 
-Y ≠ Υ ≠ Ⲩ ≠ 𐘞 !  
+𐀂 ≈ Y ≠ Υ ≠ Ⲩ ≠ 𐘞 !  
 
 Even though the same sign, all have different phonetic values, in a series of corruption and adoption:  
 
@@ -25,6 +25,8 @@ The y question is strongly related to the epsilon question.
 Gaza was written as עזה and is today mispronounced as עַזָּה 'áza.  
 
 Υ may have been adapted as gḫy ghy ǧy dj dg gs ע ⋍ γ[y](y)  
+
+𐀂 Y ψ G[[Ypsilon]] in gero > ᵍiero 𐀂-𐀁-𐀩-𐀄 i-e-re-u hiero "priest" 𓎳	 
 
 The [[alphabet-change]] change ypsilon is similar to the the phonetic corrosion of [[epsilon]].  
 As the greek grammarian observed both turned from silent(soft) to silent(inaudible).  

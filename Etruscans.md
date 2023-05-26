@@ -3,6 +3,13 @@ The decipherment of Etruscan is far from being successfully solved.
 𐌓𐌀𐌔𐌍𐌀 Rasna persona after 1200BC  
 https://en.wikipedia.org/wiki/Etruscan_civilization  
 
+# Red Ones
+To understand the Etruscan (𐌓𐌀𐌔𐌍𐌀 Rasna 𐌓𐌀𐌔𐌄𐌍𐌍𐌀 Rasenna ) one needs to investigate their connections with [[red]]
+ⲧⲱⲣϣ Τυρσηνοί Tyrsenoi Τυῤῥηνοί Tyrrhenian 𐌓𐌀𐌔𐌍𐌀 Rasna rose [[red]]
+𐌊𐌓𐌏𐌖𐌄 krove "blood" 𓍘 𓅓 𓋴 𓏞 kırmızı 𓍿 𓅓 𓋴 𓏞 crimson [[red]] 𓏏 𓅓 𓋴 𓏞 𓏜 *tyrmis 𓏏 𓄟 𓋴 𓏞 𓏜 
+𓂧 𓈙 𓂋 𓅟 | red | <> 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ˢερυθρό 🔴 [[red]] 𓅂 ≈ 𓅟 tara tyr
+
+
 Aeneas Sage tale: Virgil's Aeneid  
 The Aeneid explains that Aeneas is one of the few Trojans who were not killed or enslaved when Troy fell.  
 He was the progenitors of Romans.  

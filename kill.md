@@ -1,5 +1,8 @@
 [[𓌪]] see [[cup]] [[chop]]  
 
+𒆠𒈜 ki-lul kilul kill
+𒆠𒈜𒆷 ki-lul-la kilulla "murder"
+
 kill კვლა ḳvla  
 kill gyilkol@HUN  
 kill கொல் kol  

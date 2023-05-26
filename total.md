@@ -2,6 +2,9 @@
 
 𓈋 [[toTal]]ity 
 
+[[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ "total"
+[[𓎟]] = [[𒆕]] kali 
+
 𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali
 
 𒁕 ta₂da in 𒁕𒃶 totality 𒃶 GAN ganz [[con]] 𒃶 KÁM [[com]]

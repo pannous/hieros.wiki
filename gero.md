@@ -42,3 +42,7 @@ my elder brothers
 𒀀𒃻𒅗  A.GAR.KA AGARKA  "part of temple" khangeri √core guard ⇔ храм chrám ἱερόν hierón < gero  
 
 𒋼𒀀 kar gero senior 𓀘 <> 𓂻 carry currere harbor
+
+
+𐀂-𐀁-𐀩-𐀄 ᵍi-e-re-u [[gero]] > hiero "priest"
+𐀂-𐀁-𐀩-𐀄 yᵖ-ˢe-re-u •psieruˢ 𓊪 𓋴 𓆓 𓎳 priest 

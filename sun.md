@@ -1,4 +1,4 @@
-[[𓇳]] *RA < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa 𓇳 riũa @ Bantu  
+[[𓇳]] *RA 𓇳 rad 🔴 < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa 𓇳 riũa @ Bantu  
 𓇳 sundra ⇔ 𒀭 starn astra хур xur ašura  
 ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)  
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō  
@@ -83,6 +83,9 @@
 𓆄 𓅱 𓇳 | sun, sunlight | shuin / [[sun]] ray + / [[shine]] ⇔ [[swine]] (rhyme)  
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / shade ☑  
 
+# 𓇳 rad 🔴 red
+𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ερυθρό erythró [[red]] <> Eritrea erotic
+𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra 𓂧 𓈙 𓂋 𓅟 
 
 # jaune
 ʃɪŋarɪn shiñarᵒⁿ! suwayan	sary sarı™ "yellow" ⇔ sárga Sára™ 🌞 Sem,Turk   keldaine⋍geld,gold sar=green 🗸  

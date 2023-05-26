@@ -11,3 +11,5 @@
 
 [[much]] myriad > milliard
 [[more]] [[mega]] [[menge]]
+
+𐀕-𐀿-𐀁-𐀖 me-zo-ˢe-mi much in quantity

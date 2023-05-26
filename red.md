@@ -17,6 +17,8 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 𓂧 𓈙 𓂋 𓅟 | red | «rosette» reverse  
 𓂧 𓈙 𓂋 𓏏 𓈉  | das Rot : desert [[rebus]] [dash](stone)red  
 𓂧 𓈙 𓂋 𓅟 | red | •cšorri cherry ( 𓂧 χειρό ) gorri @ Basque  
+𓂧 𓈙 𓂋 𓅟 | red | <> 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ˢερυθρό 🔴 [[red]] 𓅂 ≈ 𓅟 tara tyr
+
 
 ⲙⲟⲣϣ mars ♂ [[marsh]] ⇔ tomate thomas 𓏏 𓄟 𓋴 𓏞 𓏜, 𓍘 𓅓 𓋴 𓏞, 𓍿 𓅓 𓋴 𓏞 𓂧 𓇋 𓏇 𓋳  
 ⲙⲟⲣϣ ma.rose rouge  
@@ -24,7 +26,7 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 
 ⲧⲱⲣϣ tōrš     𓏏 𓄟 𓋴 𓏞 𓏜 [[taur]]us?  𓏏𓄟 d.m/r? •derma de.merah !  
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok) #dšr  
-ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑  
+ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑ mitas@Hittite  
 
 𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint དམརཔོ dmrpo > ແດງ dǣng “red”  
 𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis qırmızı قرمز ghermez *kŕ̥miš “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל karmīl “red”  
@@ -121,3 +123,11 @@ Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσι�
 ☑  
 
 ح م ر	h-m-r	chrome:crimson:red  ⇔ copper  
+
+
+
+# Etruscans "Red Ones"
+To understand the [[Etruscan]]s (𐌓𐌀𐌔𐌍𐌀 Rasna 𐌓𐌀𐌔𐌄𐌍𐌍𐌀 Rasenna ) one needs to investigate their connections with [[red]]
+ⲧⲱⲣϣ Τυρσηνοί Tyrsenoi Τυῤῥηνοί Tyrrhenian 𐌓𐌀𐌔𐌍𐌀 Rasna rose [[red]]
+𐌊𐌓𐌏𐌖𐌄 krove "blood" 𓍘 𓅓 𓋴 𓏞 kırmızı 𓍿 𓅓 𓋴 𓏞 crimson [[red]] 𓏏 𓅓 𓋴 𓏞 𓏜 *tyrmis 𓏏 𓄟 𓋴 𓏞 𓏜 
+𓂧 𓈙 𓂋 𓅟 | red | <> 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ˢερυθρό 🔴 [[red]] 𓅂 ≈ 𓅟 tara tyr
