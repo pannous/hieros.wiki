@@ -86,6 +86,7 @@ part ⇨ depart 𓍼 𓂻
 part ⇨ fruit 𓍁𓈓𓏯𓌾𓏥  
 βαρύς barús, “heavy” => s'bar schwer *swer- “heavy, grave, serious”  ⇔ super ?  
 pierce ⇨ spear  
+mud => Schmutz 𒈬𒁍 mu-dur7 mudra6 Modder "dirt(y)"
 blade ⇨ split, spalt 𓋴 𓆑 𓏏 𓌪 sword Sebel™  
 Beil балта balta 𓌏  ⇨ spalt  
 [[metz]] ⇨ [[smite]]  

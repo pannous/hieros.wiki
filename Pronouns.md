@@ -1,4 +1,4 @@
-# Pronouns  
+# Pronouns
 
 Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- languages and European languages:  
 
@@ -10,27 +10,27 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 3rd s.m. 	|[𓆑](𓆑)	|-φ •qvr   | who,phe,phisšina,[[que]] •wer  
 3rd s.m. 	|[𓆑](𓆑)	|•sn 	|𓇓𓍢 su		|sein,son,su[𓍢](𓍢) [[𒋙]] šú [[𒋗]]su [[𒋗]][[𒉡]]šunu [[𒅆]][[𒈾]]šina  
 3rd s.f. 	|[𓋴](𓋴)	|-s 	|𓋴𓏭 si 𓋴𓏮, 𓋴 s 		|she, sie, es, 𒐼sa, 𒅆si  
-1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏥 nu 		|nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu nos n̥s-mé @ PIE  
+1st p. 		|[𓈖](𓈖)𓏪	|-nu 	|𓈖𓏥 nu 		|#nīnu,nu[𓍢](𓍢),nous,uns,on,[[𒉡]],[[𒉌]],𐎵Nu nos n̥s-mé @ PIE  
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏥 tn𓏥 		|ton,thine,τιμή 𒆪𒉡 [[𒆪]] [[𒉡]]  … 𐌅𐌍  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏥 sn𓏥 		|𒋙𒌦 šúun 𒋙𒉌šúni 𒅆𒈾 šina  𐌄𐌉𐌍 semn⋍them (their)  [𐌄](ε)  
 
 𓋴𓈖𓏥 šunūti 𒋗𒉡𒋾 𒋙𒉡𒋾  
 
-# plural 𓈖𓏥 -n  
+# plural 𓈖𓏥 -n
 Note the International [plural](Plural) marker -n 𓈖𓏥  
 Straßen… children… -𒉈𒉈 seine…  
 𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" 3ʳᵈ case ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  
 
-# bound plural:  
+# bound plural:
 𒉿𒄿𒋙𒉡 pi-i-šú-nu Phressen "their mouths"  ( bound plural pronouns )  
 
-# that  
+# that
 3rd neutrum 𓋴 𓏏 cet [[that]]  
 
-# who  
+# who
 𓏲 𓏥 | (suffix prn.) they, them, their | ⇔ [[who]] wem wen  
 
-# ante 𓈖 𓏏 …  
+# ante 𓈖 𓏏 …
 Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
 
 𓈖 𓏏  [[ANTE]] in Pronouns  
@@ -46,10 +46,10 @@ EG| |EN|note
 𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou (Dich,Dir,Dein)  
 𓏏 𓄿 der, die, das, that [𓏏](𓏏)[𓏏](𓏏) see [Reflexives](Reflexives)  [𓊪](𓊪)[𓅱](𓅱) who(n) ⋍ pwy (Celtic)  
 
-# ich ick ego 𐌿𐌲𐌺𐌰𐍂  
+# ich ick ego 𐌿𐌲𐌺𐌰𐍂
 ⚠️ 𒆪𒈠 ku.ma 𒁹𒆪 iku “anaku”  vs 𒆪𒉡 kunu 𓎡𓈖 thine 二²  
 
-# ego < enkwo < 𓏌𓎡𓍢 urnkwo/nurkwo  
+# ego < enkwo < 𓏌𓎡𓍢 urnkwo/nurkwo
 𒀀𒈾𒆪 a-na-ku < [[ante]]-Icku  
 
 The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in  
@@ -68,20 +68,20 @@ Ente 𓅱 ĝuĝa 𒈬𒂷 𓅱 𐊚𐊎𐊒 ẽmu 𓆂 niǎo 鸟 𓈖𓇋𓅱�
 
 It belongs to the Eurasian superfamilies which use m,w,n,g for first person consonants, but not say b,l,r,t (at least not in a leading position). Like "[mama](https://en.m.wikipedia.org/wiki/Mama_and_papa)" it might be anatomically prewired though.  
 
-# dyuk / kyut  
+# dyuk / kyut
 Astonishingly the second person is perfectly attested in [[Gothic]]: 𓎡𓏏𓍢 𐌾𐌿𐍄 ᵏyou-two  [[𓎡]] [[𐌾]]  
 
 The compound form 𓏏 𓅱 𓎡 Dich ⋍ դուք  dukʰ ⋍ تك tak combines t&k [𓏏](𓏏)&[𓎡](𓎡),  
 as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 ( Du Dein / Dir Dein / die Deinigen... )  
 
-# old forms  
+# old forms
 The hypothesized ancient forms of the ‘letters’  𓆑 𓎡 𓇋 𓅱 (see [Alphabet](Alphabet) and [Axioms](Axioms)) with slight shifts and dangling connotations play well into the above table:  
 [𓆑](𓆑) φ pthn⋍s*n:  φίδιn python snake [usually simply transcribed as ‘f’]  
 [𓎡](𓎡) *tcu: Kelle/cup/tasse [alt] vs jug, jar  
 [𓇋](𓇋) *fe feather/vieh ⇨ ve / we  
 [𓅱](𓅱) µω:= u, uu, w, ‘un, ‘en, mwn  
 
-# possessives  
+# possessives
 Compare "possessive adjectives"  
 -[𓏌](𓏌)[𓅱](𓅱) -URN! nord⇨ northern 𓎔𓎛𓅱𓇇  
  Late reading of «𓏌» as «o» meaning 'of'  
@@ -188,3 +188,7 @@ Köner "He, king"
 𓇓 𓅱 / 𓇓 𓏲 [[su]] [[se]] [[sein]] 𒋳𒑑 suv-va "him"  
 
 𒈬 ŊU/ĜU G̃U₁₀ ngô 我 I ≈ nous  “i14” “ia5”  my mine (1.st person [[pronouns]]) ⇔ ÑU ≈ nous 𓈖 𓏥  
+
+# mein(e)
+𓈖𓏥 𒈨𒂗𒉈𒂗  me-en-de₃-en menden "we"
+𓈖𓏥 𒈨𒂗𒉈𒂗  #nīnu "wir" 𐌌𐌉𐌓 mir 𓈗

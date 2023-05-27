@@ -293,3 +293,5 @@ In recent years, a list of 42 Positive Ideals was compiled by a group of prieste
 
 
 abaraša  [TRULY]  𒀀𒁀𒊏𒁺  a-ba-ra-ša4  "truly" #abarša <<<<
+
+𒈨𒌨  me-teš₂ praise  praise  meteš maat merits   

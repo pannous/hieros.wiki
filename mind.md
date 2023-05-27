@@ -1,6 +1,8 @@
-# mind  
+# mind
 
 [[𓄣]] [[ment]]  
+
+[[𓄣]] 𒊩𒅗  mi₂dug₄ [[mind]] [[care]]
 
 [[deem]] 𒁶𒈠 𒁆𒈠 dimma #ţēmu dämmer denk  
 

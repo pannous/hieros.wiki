@@ -31,11 +31,13 @@ duːša @ Brahui	𓆓 𓂧 𓆑 𓆙!! dužan 'sting' or Sanskrit dūṣa- 'pois
 𒋤 serpent SÍR 𓋴𓂋𓏮𓃱 "great" "long" 𒋓 ŠIR  
 
 # [[much]] mega long
+𒈲 MUŠ •mḥš mirša 𒂇𒁺	mir-ša₄	snake	☑
+𒈲 MUŠ •mḥš mirša مار mârˢ "serpent"
 𒈲 MUŠ •mḥš ≈ 𐎐𐎈𐎌 nḥš נָחָשׁ nāḥāš حَنَش ḥanaš ≈ h.maš
 𒈲 MUŠ MUSH 𒈲𒆷 much more 𒈶 mar @ [[Iran]] 𒀯
+𒈲 muš ≈ 𒈦 MAŠ mas more مار mâr "serpent"
 𒈲 MUŠ < могой mogoi муйки maciji @ Hausa ⇔ [ḥa](ה)naš naḥš nāg njoka 𑜂𑜥 nguu naka neke nākahi noha natter  
 𒈲 MUŠ •[[MARSH]] 𓆙  مار mâr مر mor@PERSIA 𓆙𓆑𓆓 𓆗  ⇔ [[MES]] 𓄟 tree  
-𒈲 muš ≈ 𒈦 MAŠ mas more مار mâr "serpent"
 𒈲 muš < mudlu < амаҭ amat mato maahiin змия́ zmijá змьи zmĭi 𓏱 murtlu 
 𒈲 muš <> мон mon man-og ተመን tämän 𓈖 meander
 

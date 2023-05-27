@@ -1,5 +1,89 @@
 Body parts are especially suitable to show the common origins or overlap of Semitic and Indoeuropean cultures:  
 
+
+D1  𓁶 head
+D2  𓁷 face
+D3  𓁸 hair
+D4  𓁹 eye D5  𓁺 D6  𓁻 D7  𓁼 D8  𓁽 D8A 𓁾 D9  𓁿 D10 𓂀
+D11 𓂁 D12 𓂂 D13 iris 𓂃 D14 brow 𓂄 D15 𓂅 D16 tolle 𓂆 D17 𓏏 𓇋 𓂇 तसवीर tasvir تصویر < form
+D18 𓂈 ear <> 𓄔
+D19 𓂉 nose
+D20 𓂊 snout
+D21 𓂋 mouth D22 𓂌 D23 𓂍
+D24 𓂎 lip D25 𓂏 spalt D26 𓂐 spit
+D27 𓂑 tit boob D27A  𓂒
+D28 𓂓 D29 𓂔 D30 𓂕 D31A  𓂖 D31 𓂗 D32 𓂘
+D33 𓂙 D34 𓂚 D34A  𓂛
+D35 𓂜 D36 𓂝 D37 𓂞 D38 𓂟 D39 𓂠 D40 𓂡 D41 𓂢 D42 𓂣 D43 𓂤 D44 𓂥 D45 𓂦 D66 𓃈 [[arm]] [[hand]]
+D46 𓂧 D46A  𓂨 hand, thumb
+D47 𓂩 D64 𓃆 palm
+D48 𓂪 D48A  𓂫 D49 𓂬 fist
+D50 𓂭 D50_2 𓂮 D50_3 𓂯 D50_4 𓂰 D50_5 𓂱 D50_6 𓂲 D50_7 𓂳 D50_8 𓂴 D50_9 𓂵 D50_V 𓂶 D51 𓂷 finger digit
+D52 𓂸 D52S  𓂹 D53 𓂺 penis sperma semen
+D54 𓂻 D54A  𓂼 D55 𓂽
+D56 𓂾 D57 𓂿 D58 𓃀 D59 𓃁 D60 𓃂 foot leg heel
+D61 𓃃 D62 𓃄 D63 𓃅
+D65 𓃇 
+
+
+F1  𓃾 horn
+F1A 𓃿 head
+F2  𓄀 stirn
+F3  𓄁
+F4  𓄂 front
+F5  𓄃 fat F6  𓄄 F7  𓄅 F8  𓄆 F9  𓄇
+F10 𓄈 throat
+F11 𓄉 neck
+F12 𓄊 Gurgel
+F13 𓄋 horn F14 𓄌 F15 𓄍
+F15A  𓄎
+F16 𓄏 ivory F17 𓄐
+F18 𓄑 zahn
+F19 𓄒 jaw
+F20 𓄓 Zunge tongue
+F21 𓄔 ear F21A  𓄕
+F22 𓄖 back
+F23 𓄗 leg calve hax F24 𓄘
+F25 𓄙 hoof
+F26 𓄚 body
+F27 𓄛 tail
+F28 𓄜
+F29 𓄝
+F30 𓄞
+F31 𓄟 mask
+F31A  𓄠
+F32 𓄡 scrotum
+F33 𓄢 stirz
+F34 𓄣 heart
+F35 𓄤 
+F36 𓄥 soma
+F37 𓄦 Grat
+F37A  𓄧
+F38 𓄨
+F39A  𓄩
+F39 𓄪
+F40 𓄫
+F41 𓄬
+F42 𓄭 rib
+F43 𓄮
+F44 𓄯 portion
+F45 𓄰
+F45A  𓄱
+F46 𓄲
+F46A  𓄳
+F46B  𓄴
+F47 𓄵
+F48 𓄶
+F49 𓄷
+F50 𓄸
+F51 𓄹 bone
+F51A  𓄺
+F51B  𓄻
+F51C  𓄼
+F52 𓄽
+F53 𓄾
+
+
 Eyen عين ʿayen  
 
 [Nose](https://en.wiktionary.org/wiki/nose/translations#Noun) nupsi  نيف nīf •pe.noz پونز ponz 𓆑 𓈖 𓆓 𓐩 𓂉  
@@ -151,3 +235,14 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 𒌈 ≈ 𒂕 egir₄ ⲕⲉⲣ ker "hip" 허리 heori  יָרֵךְ yarekh
 
 𒌈𒇲 hip-LA₂ λουρί lōrum lace leash lead λῶρος lôros “umbilical cord”
+
+[𓄒](𓄒)  
+
+𒄿𒋢  iᵃsu •joshua  
+𒄿𒋢  jaws, tree  
+
+𒈨𒍢  me-ze₂ meze maxilla "jaw, cheekbone"
+𒈨𒍢  me-ze₂ meze •magäč̣  < መንጋጋ mängaga > አገጭ ʾägäč̣ <> mālaᵒˢ mandō chew   
+𒈨𒍢  me-ze₂ meze •magäč̣ macık in elmacık kemiği
+
+𒈨𒍢  me-ze₂ [[reverse]] zigoma عَظْم وَجْنِيّ ʕaẓm wajniyy

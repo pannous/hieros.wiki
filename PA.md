@@ -23,6 +23,9 @@ As [[Gender]] ligature…
 
 ≠ ne…pas ⵐ ny@Tifinagh  
 
+# extremly rare [[ambi]]valent reading
+𒉺 mu₆ 	manly; young man 𓄟 ≈ 𒈩 mes 𒈬 mu son
+
 # derivation
 𓊪 Ⲡ ⲡ 𔗟 𐎲 𓉐 ?  
 

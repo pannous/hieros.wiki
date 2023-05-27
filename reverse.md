@@ -227,3 +227,8 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 𒅘𒋾;𒅴𒋼 immen₂ti;imminte  ᵗimminte "thirst" צימאון tsimaon 𒌓 ጥም ṭəm  𒌓 ʕaṭaš צָמָא tsamá ظَمَأ ẓamaʔ #şamû şūmu  
 𒅴𒄀 ᶻemengi 𓃙 𓈗 𓀜 ⋍ 𓏠  मेमना memnā lamb 
+
+𒄷𒄭;𒁁  mud;mud₂  blood 𒄷𒄭 dāmu  reverse daMudama doubling
+
+𒀯𒅊  mul-sig7  darkness 𒍪𒈬𒊌 /sumug/ reverse   <> ظَلَام ẓalām ظُلْمَة ẓulma
+𒀯𒅊  mul-sig7  darkness  darkness  mulsig  mallumo@Esperanto mal mull moll < murky mörker myrkur mrok <> muddy 𐎎𐎄𐎂𐎚 mdgt 𒌓𒄷𒄭 /udmud/  

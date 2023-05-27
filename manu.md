@@ -6,9 +6,12 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 #minû 	ennam "what"
 
-𒈨;𒈨𒀀;𒈨;𒈠𒀀;𒈠𒀀𒀀 me;me-a;ma6;ma-a;ma-a-a mea mā where?, whither?
-
-𒈨𒈾𒀀𒀭 me-na-am₃ menam mwen-um "when?" <> 𓐍 𓆑 𓏏 | cvnd | 𓍿 𓈖 𓌙 𓅯  | quando 𐍈𐌰𐌸𐍂𐍉 @ [[Kante]]  𓂝 
+𒈨 𒈨𒀀 𒈨 𒈠𒀀 𒈠𒀀𒀀 me me-a ma6 ma-a ma-a-a mea ¿mā? where?, whither?
+𒈨𒈾𒀀𒀭 	me-na am₃ menam mwhen-um "when?" <> 𓐍 𓆑 𓏏 | cvnd | 𓍿 𓈖 𓌙 𓅯  | quando 𐍈𐌰𐌸𐍂𐍉 @ [[Kante]]  𓂝 
+𒈨𒈾𒋫 	me-na ta	menata since when?	since when? (𒋫 [[de]] )
+𒈨𒈾𒂠 	me-na še₃	menaše how long? #matī #adī <>
+𒈨𒂠			me'še₃	  meše	 where to? ‘mwo zu’
+𒈨𒋫 		me-ta 		meta  	whence? (since) when?
 
 
 𓄣 𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan 𒈨𒄿𒉡 mì-i-nu mīnu [[manner]] comment "how?"  
@@ -108,3 +111,5 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𓇛 𓅓 𓂝 | question | demando  
 
 𓅓 mantis μάντις  : 𓐪 𓂧 𓏌 𓏏 𓅓 | praying mantis | [[𓐪]] 𓂧 𓏌 𓏏 дәуіт däwit ⇔ David 𓐪𓇼  !  
+
+¿mā?	吗?   么? ㄠ? 幺? yāo ya? 1. mono 麽 mó 𒈨𒅕𒂵 merga 1. micro 𓂜 minute men.not ?

@@ -5,6 +5,7 @@
 𒈬𒀭𒈾 #sanat  𓇳☉☀☼🌞  vs  
 𒈬𒀭𒈾 •Monat mu.an.na 🌑🌒🌓🌔🌕🌖🌗🌘 [[𒈬]] 𒑱𒑱𒀸𒑱 [[𒌍]] [[month]] 𒀀𒉡 mû.nu moon "time" monsun  
 
+
 𓇳 արեւ ɑˈɾɛv ⇔ Jahre [[year]]  
 
 [[𒌓]]𒎌 yearmer 𒌓𒎌 jourmer immi(mes) "days" ⇔ 𓇶 𓇳 ᵈrays dreh  
@@ -34,6 +35,8 @@
 𒈬𒀭𒈾  Monat ≈ Sonat 𓆴 𓆳 "year" #sanat.anno 𒊺  #sanna (George Smith Assurbanipal p.331)  
 ⇔  
 𒆳𒋾 yearly #santi 3  
+
+𒈬𒁄𒀀	mu-bal-a	next year 	mubal	míng.paleo 明 𓆶  𒉿𒂖 piel
 
 𓆳 ☼ ☉ ☀  
 
