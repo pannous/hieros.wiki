@@ -260,4 +260,5 @@ suk
 𒀭𒉣 an-zil #anzillu Anzeichen نشان niśān	 abomination
 इशारा iśārā اشاره ešâre إِشَارَة ʔišāra "sign" 
 
-
+# sun <> stars
+𓇽 ࡔࡅࡁࡀ šuba ⵙⴰ sa "seven" 𓋴 𓃀 𓇼 𓏤 'The Seven' in Sabianism (Mandaeism)
