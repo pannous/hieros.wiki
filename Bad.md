@@ -188,3 +188,4 @@ bad ⇔ ominous abominiation
 
 bad5 	𒅆𒅆 	beat, defeat #dabdû  
 
+𒈱 	murgu	"excrement"	murgu	murk ≈ Mist မစင် ma.cang मल mal  മലം malaṃ		#tabāštānu 

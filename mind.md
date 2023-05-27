@@ -18,3 +18,6 @@
 𒉌 NI mu5 mu₅ มัน mina man minyak "oil" 𒉌𒄄𒅔𒍪	#mindê 	[[mind]] 	“as if” i₃-gi4-in-zu  
 
 𒉣𒈨𒋳 #šipru #mūdū му́дар múdar "knowing, wise"  
+
+
+μανία mânie mania mad rage *mn̥yétor √mind 𒅺	murgu₃ murgu ma.rage	mageba in გაშმაგება gašmageba 	

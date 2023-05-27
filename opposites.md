@@ -3,6 +3,9 @@
 Egyptians love subtleties  
 [[𓀀]] ⋍ [[𓀂]]  
 
+For regualr opposites see [[antonyms]]:
+This page treats auto-antonyms or concepts of similar phonetics with opposite meanigs.
+
 
 opposites are often related, because in all other semantic dimensions they are identical, as can often be seen in the synthesis.  
 

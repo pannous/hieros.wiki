@@ -2,15 +2,18 @@
 [[𓈖]] 𐦊𓌳  
 [[𓆛]]  
 [[𒊩]]
+[[𒉡]] NU ≈ MU in 𒉡𒉭 ᵐnu.nus 𒊩 	munus µwoman <> nun 
+
 
 # [[MUN]]  feMinine
 [[𒊩]] feminine, woman, Minne  
 [[UM]] [[𒌝]] woman [[𒌝]]𒈠 Oma  
 
-# NIN  femiNine
+# NIN niña nun femiNine
 [[𒎏]] [NIN](nun)  
 [[𒊩𒈠]] NIN  nu nun niña   (feminine)  
-𓌢 𓈖 𓏏 𓁐 | sister | sinānatris ⇔ 𒈾𒀀𒈾𒀸𒊑𒅖  /nānasris/ ⇔ [[nun]]  
+𒉡𒉭 nu.nus 𒊩 	munus µwoman 
+𓌢 𓈖 𓏏 𓁐 | sister | #sinništu •snester sinānatris ⇔ 𒈾𒀀𒈾𒀸𒊑𒅖  /nānasris/ ⇔ [[nun]]  
 𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ niños niñas [[new]] youth [[generation]]s  ⇔ [[necro]]n  
 [[UM]] [[𒌝]]⋍[[𒉒]] [[NIN]]DA ⇔ [[Dame]]  
 𓈖𓈗 naine = dwarf < [naine](nun) “woman, wife” ⇔ [[gyne]] 𓈖𓈗 Ne[ger](slave)  

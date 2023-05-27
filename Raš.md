@@ -1,3 +1,5 @@
+𓁶 𓏤 𓇔 | ⲣⲏⲥ 	"south" raš 
+
 [[𒊕]] raš ratio (head) 
 
 𒊕 rēšu (SAG) ⇔ rede=sage  

@@ -2,6 +2,10 @@
 
 Superroot connected to binding contracts, marriages, markets, meters and [[word]]s  
 
+𒈱 murgu mark "draw, design" <> merge mal
+[[𒈱]][[𒋞]] MURGU ⇔ मार्ग mārga (road) [[march]] ⇔ [[𓈗]] [[mar]] 𒈱 MUR7
+
+
 𓅓 𓂝 𓎡||‘behold’| mark!? moyg:look  ויאמר qve yō·mer… "And said:"  
 𓅓 𓂝 𓈎 𓄿 𓏏 𓂭 𓂭||exactly!|marked! markant! m'akurat  تَمَامًا tamāman / precise<𓅓𓂝𓈎 pro!  
 

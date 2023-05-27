@@ -246,3 +246,9 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 𒈨𒍢  me-ze₂ meze •magäč̣ macık in elmacık kemiği
 
 𒈨𒍢  me-ze₂ [[reverse]] zigoma عَظْم وَجْنِيّ ʕaẓm wajniyy
+
+
+
+𒄯 ḪAR سَحَر saḥar 𓄥 "lung"
+
+𒄯 ḪAR хьера ḥʳera "mill" 𒄯 #mur [[mast]] pulmo πλεύμων pleúmōn "lung"
