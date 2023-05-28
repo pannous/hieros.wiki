@@ -22,6 +22,9 @@ te-em-ti / te-ip-ti for tempti "lord" hint at nasalizations in [[Elamite]]
 𒋩𒈪𒉡 	šur-mi-nu ܫܘܽܪܒܻܝܢܳܐ šurbinnā  cypress  
 
 
+𒅎𒂂; 𒅎	muru9;muru₃ #murû #imbaru explicit ambivalence!
+
+
 [[𓈋]] the [[peculiar]] ambivalent dual is captured in one word for [[𓈋]]⋍bridge : *qʷəmbər- “beam” [qʷ](pq)[[ambi]]  
 [[𓈋]]  𓆭 tree [[timber]] [[amber]]  
 

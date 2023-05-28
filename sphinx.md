@@ -32,3 +32,6 @@
 𒆠𒈤𒄷 	ki-maḫ-ḫu ⇔ kur [[mega]] kurgan قَبْر qabr grave ܩܰܘܪܳܐ qawro  
 𒆠𒈤𒄷 	ki-maḫ-ḫu ⇔ 𒈤 𓄂 sphinx !  
 𒆠𒈤𒄷 	grave, tomb  
+
+𒆠𒈤	ki-mah kimah #kimahhu Kammer chamber •comba tombe სამარე samare գերեզման gerezman!
+𒆠𒈤 grave; a cultic place; <> 𐎖𐎁𐎗 qbr Kuhle (𒈤 leo) qambra≈grabma

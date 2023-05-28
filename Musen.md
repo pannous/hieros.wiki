@@ -1,6 +1,10 @@
-𓅓𓅱𓅭 Musen 🎜 Meisen  
+𓅓𓅱𓅭 mušen Musen 🎜 Meisen < mutin 𒈬𒁷 𓅓𓅂 [[tier]]ᵘⁿ ᵐᵃ#işşūru 
+𓅓𓅱𓅭 Μοῦσα ⩻ mōs morals modus mode "nature"
+𓅓𓅱𓅭 Μοῦσα ⩻ Μονθια Monthia [[mind]] manner ? Μοντια Montia [[mount]] 
 
-𓅓  𒄷𒄭 mut   (𒀉𒌀𒄿𒄷𒄭 	it-til i-mut “an owl”)  
+𓅓 𒄷𒄭 mut   (𒀉𒌀𒄿𒄷𒄭 	it-til i-mut “an owl”)  
+
+𒄷 𒈬𒁷 𒈬𒋾𒅔	mušen mu-ti-in mu-tin	mutin "bird"
 
 [[𒄷]] mušen Mus/Hen Huhn = Bird  
 [𓄿](𓄿) [Har](Har)[bingers](Ba) Häher Heron  
@@ -15,7 +19,9 @@
 [𓅡](𓅡) Pfauchen (hiss)  
 [𓅰](𓅰) Mast?  
 
-𒄷 mıriçık @ [[Zazaki]]
+𒄷 mıriçık @ [[Zazaki]] µbiriç "bird"
+
+𒄷𒉅	mušen-buru₅ᵈ	"swarm of bird " σμήνος smínos stormo "flock" หมู่ mùuˢ 무리 muri
 
 𓎻 𓅡 𓏱 | soul, BA | ⲯⲩⲭⲏ psycho-moral מוסרי musarí 𒄷 mušen [[musen]]
 

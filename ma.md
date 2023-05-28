@@ -1,6 +1,7 @@
 [[𒈠]] MArine  
 [[𒈣]] MArine  
 [[𒈬]] MU, moi, me  
+[[𒈬]] MU- [[ma]]- em- im- in- 𒈬𒊬𒊏	mu-sar-ra	im-scarra	𒈬𒊬𒌑  mu.sar-ú im-scrúve in[[scribe]]™…
 [[𒈠]] -[[ma]] universal word suffix ⇔ tum [[𒌈]]  
 [[𒌝]] -um ᵘᵐ  
 [[𒈨]] -me @ Elamite (omittable!)  
@@ -34,6 +35,7 @@ ma- Arabic noun prefix =>
 ma- Austronesian adjective prefix:  malakí  = long / mega, maiklî = klein  
 mai- Hausa adjective prefix:  mai dauɗa = dirty  
 ma- ⲙⲉⲧ- meta prefix e.g. ⲙⲉⲧⲛⲏⲃ lordship √ 𓎟 ⲛⲏⲃ  
+[[𒈬]] MU- [[ma]]- em- im- in- 𒈬𒊬𒊏	mu-sar-ra	im-scarra	𒈬𒊬𒌑  mu.sar-ú im-scrúve in[[scribe]]™…
 
 [[ⲙ]] imperative  
 [[𓂟]] < [[𓂞]] : ϯ => ϯⲙ da => [[dom]] : give me 𓂟 ⲙⲟⲓ ⲙⲁ-  

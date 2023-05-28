@@ -247,6 +247,7 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 
 𒈨𒍢  me-ze₂ [[reverse]] zigoma عَظْم وَجْنِيّ ʕaẓm wajniyy
 
+𒌙;𒉠;𒊩𒇬;𒉠;𒂗𒈨𒇬  murub6;murub₄;murub₂;murub;murub₃ middle  middle; female genitals, vulva; buttocks, rump; knob; mouth; gate (of city or large building); space between, distance; link; hips  murub     #abullu;birītu;bişşūru;pinku;pû;qablu;qinnatu;ûru 
 
 
 𒄯 ḪAR سَحَر saḥar 𓄥 "lung"

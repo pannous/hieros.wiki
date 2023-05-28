@@ -158,3 +158,6 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 𒍼 krank sick (semantic sic:)
 𒍼 𒄃 •grain grano grûnë grurë قَمْح qamḥ 𑄉𑄧𑄟𑄴 gam gheg গম gom •gomg ≈ 𒍼 GING  חִיטָּה khitá "(black)wheat"
 
+
+𓇔 sur:süd
+𓇔 sour:sweet

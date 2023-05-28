@@ -2,6 +2,10 @@
 
 𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz IE *sker- ‘cut’  
 
+𒈬 𒊬𒊏	mu-sar-ra	im-scarra	inscription	musara #musarû 
+𒈬𒊬𒌑  mu.sar-ú   im-scrúve inscribed 𒅆𒋛𒀀 šcriṭir 
+
+
 ز ب ر	z-b-r	زَبَّرَ zabbara “to write” < scribe, case, cut stone  
 
 𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  ⇔ script  

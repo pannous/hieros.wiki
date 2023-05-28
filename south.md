@@ -1,6 +1,15 @@
 [[𓇔]] [[𓇗]] [𓇘](𓇘)  
 
-𓏅 𓈖 𓏏 𓅂 𓈇 
+𓇔 𓂋𓇓 R·SU #rsw ⲣⲏⲥ [[raš]] 𓁶 𓏤 𓇔 | the South | [[𓁶]] vs [[rück]]
+
+𓇔 𓇓𓂋 SU·R  suður > [[bu]]şûr başûr sûr *silatan "Süden" *salatan @Malay "south"
+
+𓇔 Res in 𓈣 (Sapi-Res)
+
+
+𓇔 𓏮 𓈅 | southern, south of, South |  
+
+𓁶 𓏤 𓇔 | ⲣⲏⲥ  [[raš]] "south" ≈ snout [[𓂊]] [[𓂉]] <> [[𓁶]]
 
 𓋴 𓏃 𓈖 𓏏 𓊛 | © take southward | SUND⇔SUDAN? •surnauti? > süden semit summit? +++  
 𓋴 𓏃 𓈖 𓏏 𓊛 | © take southward | κυβερνήτης kubernḗtēs ?  
@@ -18,14 +27,15 @@
 
 South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭𒌓 [[mizraim]]  [[sun]]  
 
+𓏅 𓈖 𓏏 𓅂 𓈇 
+
+
 𓇓 𓏏 𓈖 | King of Upper Egypt, king | Sultan  
-𓇔 𓏮 𓈅 | southern, south of, South |  
 𓇔 𓅱 𓌙 𓀀 𓏥 𓁐 | Southerners |  
 𓇑 𓃀 𓏌 𓏏 | Nekhbet (goddess) | patron of Upper Egypt 𓇗 ⇔ [[Nubia]] 𓏃 𓈖 𓏏 𓊛 ≠ 𓋟  
 𓇗 | Upper Egypt, Upper Egyptian |  
 
 
-𓁶 𓏤 𓇔 | the South | 
-𓁶 𓏤 𓇗 | the South | 
-
-𓁶 𓏤 𓇔 | ⲣⲏⲥ 	"south" raš 𓏅 𓈖 𓏏 𓈅 𓏤 front 
+𓁶 𓏤 𓇔 | the South | ˢ[[head]] ≈ Scheitel ≈ south(wards)
+𓁶 𓏤 𓇔 | the South |  ⲣⲏⲥ  [[raš]] [[𓁶]] <> [[𓂉]] [[𓂊]] Rüssel(wards)
+𓁶 𓏤 𓇗 | the South |  ⲣⲏⲥ "rück(werts)" [[back]] vs [[front]]  𓏅 𓈖 𓏏 𓈅 𓏤 [[front]] "south" direction!

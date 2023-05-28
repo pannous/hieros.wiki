@@ -4,6 +4,8 @@
 
 𓄟 𓋴 ≈ 𒌉𒎌 #mariˢ ≈ Marias Moses Marien [[𓆣]]  
 
+𓄟 𓋴 𐌼𐌴𐌲𐍃 mēgs mussa "son-in-law" 𒊩𒍑𒁲;𒊩𒍑𒊓;𒊩𒁲;𒊩𒍑𒁲𒌉  mussa;mi₂us₂sa;mi₂sa₂ mussa Mose нусо väimees
+
 𓄡 𓇋 𓇋 𓂋 𓀔  
 
 𓄡 𓏏 “ẖt” 𐌺𐌹𐌻𐌸𐌴𐌹 kilþei "womb" child 

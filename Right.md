@@ -9,6 +9,11 @@
 𓐤 𓂋 𓏤 𓇋 𓏏 𓇋 | judge | √right  
 𓐣 𓂝 𓏛 𓂋 𓇋 𓇋 𓏏 𓏛 | judge | ⇔ do-right, [[writ]]  
 
+# ambivalent [[right]] diRections!
+𓇔 𓂋𓇓 R·SU #rsw ⲣⲏⲥ [[raš]] 𓁶 𓏤 𓇔 | the South | [[𓁶]] vs [[rück]]  vs [[front]]  𓏅 𓈖 𓏏 𓈅 𓏤 "south" direction!
+RE- [[𒊑]] REᵏ [[rück]] prefix 
+
+
 𒍠 imittu ⇔ [[Maat]] ™  
 𒍠 al'imittu limit !  
 𒍠 imittu 𓇋 𓏠 𓈖 𓏏 𓈉  ܝܡܝܢܐ yammīnâ የመን yaman Yemen ( right side west )  
