@@ -24,6 +24,8 @@
 
 šarri, šarra (above, up) sûr < super 1400BC OR [[alpha]] orthograpyh intact!  
 
+surplus
+
 [[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-  
 
 𐀁-𐀠	e-pi epi ἐπί "on; upon" < über < super in

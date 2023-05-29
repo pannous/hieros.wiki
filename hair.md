@@ -20,6 +20,7 @@ hamanzer 	𒉺𒅁 	√hair:combed
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | 𒊺 / 𒊺𒂊 šeᵒⁿ @ Elamite ⇔ 𒊺	šeʳ šɛar shair  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | kuna 𒆪𒈾 @ Elamite  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | kundíi “hair” @Vai/Niger  
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | <> 𒃱	kinda CNIT 𒃰 cut Schneider 	barber, hairdresser #gallābu 𒅅 GAL = 𓌳  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | crinal	@Etruscan cranial  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | Schnitt  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | ašenkuk 𓁸 ≈ 采 cǎiᵏ  

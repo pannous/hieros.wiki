@@ -1,5 +1,7 @@
 𓎟 Kuhle ⋍ Quelle 𓈟 𓈞 Brunn/inn  
 
+𒆪	 KUˡ Kuhle "hole"
+
 𒇥 kala₃ "Kuhle" : "excavation, trench; storeroom" Akk. kalakku
 𒇥 kala₃ "Kuhle" 𒆠𒇲 ki.la₂  
 𒇥 kala3 LAGAB×U

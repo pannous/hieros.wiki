@@ -245,6 +245,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒊭]] KAR/ša 𓊖 𒌷𒄩𒀜𒌅𒊭 Ḫattuša = HattiKar Attica  
 [[𒃼]] Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigris  
 [[𒃼]] Gar 𒀀𒃼 (a[gar](kur)) [A.GAR3] **Acker** = 𒅊 A Gar > gal 𒃲  
+[[𒆦]] court 𓊖 in 𒆠𒁲 𒀠 kiʳdiᵃˡ 𒂦𒆦  bad₃ #kisal Kursaal "courtyard"
 [[𒋼]] in 𒋼𒀀𒈨 gar.mi cairn, heaps [[𒋼𒀀]]  
 [[𒃸]] KAR 𒋼𒀀 KA₁₁ quay  
 [[𒆸]] *Berg / *Gebail : 𒆸 GaB 𒆸 uPQu block *PAQ 𒇇 bock (ewe) book?  
@@ -427,7 +428,7 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 𓊖 "shield" kurša@Hittite  
 𓊖 "Heer" kuršašša- (military) @ Luwian  
 
-# QUART  
+# QUART
 𒍝 4 Ч ч četyre четꙑре ЧⲦⲞⲞⲨ qvtour quatro  
 𒆸 KUR₄ [[KUR]]4 𓊖 [[KUR]]  
 𒄯 UR5 ≈ four < 𒄯 ḪAR kör karika gyűrű 고리 gori кру̑г •[[KAR]] "ring"  

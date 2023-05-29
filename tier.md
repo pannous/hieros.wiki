@@ -20,7 +20,8 @@
 𓎁 ≈ 𓊄 zieh
 𓎁 ≈ 𓍿 𓎀 𓏔 𓏕
 
-
+𓂧𓂋𓄛 kiri₃ (Tiere) in 𒅗𒆪 kiri₃dab₅ 𒅗𒁳	 giri₁₇dab animal driver ( 𒆪 DAB dieb 𒁳 DʳB  [[drive]] )
+𓂧𓂋𓄛 kiri₃ @ circus 
 
 𒄷 ḪUʳ < Tier ?  
 

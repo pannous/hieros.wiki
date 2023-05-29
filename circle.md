@@ -43,6 +43,11 @@ stone circles :
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 𓊪 𓏲 𓋹 𓈖 𓐍 •paćrad who ˢank "Life is a circle"  
 
 
+# circus
+𓂧𓂋𓄛 kiri₃ @ circus
+𓂧𓂋𓄛 kiri₃ (Tiere) in 𒅗𒆪 kiri₃dab₅ 𒅗𒁳   giri₁₇dab animal driver ( 𒆪 DAB dieb 𒁳 DʳB  [[drive]] )
+khero > [[hero]]
+
 Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus “curve”.  
 Excessive PIE root *(s)ker “to cut” carve scar scrap scrape  
 
@@ -92,14 +97,31 @@ PIE *kʷékʷlos •kʷérkʷr
 # full whole vs hole
 
 # half circle 𓍶 𓋪
+
+# 𒆠 [[Kuhle]] hollow hole
+𓏘 𓂋 𓂋 𓏏 𓋪 crevice, hole
 𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त garta गर्त gorto গর্ত "hole" court cord कृत् kṛt [[cut]]
 𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त חור \ חֹר khor gavrã حُفْرة ḥufra حرق ḥarʾ ⲭⲟⲗ چاڵ çall "hole"
 𓏘 𓂋 𓂋 𓏏 𓋪 дира dira "hole"
-𓏘 𓂋 𓂋 𓏏 𓋪 соҡор soqor "hole" :
+𓏘 𓂋 𓂋 𓏏 𓋪 соҡор soqor "hole" 
+𓏘 𓂋 𓂋 𓏏 𓋪 𒆠𒅔𒁯 kindar kiʳin-dar •krinder 𓌨 𓂋 [[ground]] 𒆠𒁴 KIʳtim "netherworld"
 
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | саңар snare сангар sangar "hole" 
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | гъуанэ ğʷanɛ "hole"
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | անցք ancʿkʿ "hole"
+
+# hole ≈ hollow
+𓏘 𓂋 𓂋 𓏏 𓋪 gryden creux ღრუ ɣru κοιλότητα koilótita 
+𓏘 𓂋 𓂋 𓋪 • коруба koruba grop <> [[Korb]] grab grave каве́рна kavérna >> caivanca <> cave vaco vacuum 
+
+# Geo 𒆠 KIᵒ Gaia  Γῆ Gêᵒⁿ Geon
+𒆠𒅔𒁺 ki-in-du kindu  earth 𓊖 𓈋 𓇾 𓈉
+𒆠𒅔𒁯 kiʳin-dar kindar [[ground]] hole, crevice 
+
+𒆠 KIᵒ Geo "earth" 𓊖 𓈋 𓇾 𓈉 land …
+𒆠 KIᵒ Gaia in 𒆠𒁺  kiᵒreⁿ կայարան kayaran > gare "station" 
+𒊹 ŠAR₂ ǦEOR Geo® kiššatum (“totality, world”) 
+♁ Gaia ⋍ geo ⋍ gu古gǔ ⋍ ge ⋍ ki
 
 ## krumm krümm [[worm]] Gewürm
 𓐍 𓆼 𓄿 𓅓 𓂢  bend (arm in respect), bow down  
@@ -351,7 +373,11 @@ Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning w
 خرچنگ xarčang, “crab”  
 カニ kani 蟹 かに kani cancer < granchio < *kankros *karkros [[circle]] ⇔ таңқышаян (tañqışayan)  
 
+# grovel
+𒆸 kir₃ grovel 𓊌 stone (vs square !)
+𒄯 ḪAR քար kʿar kʰɑɾ ढुंगा kerre ქვა kva ကျောက် kyau' quartz chert "stone"
 PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
+
 [[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE *gʰel  
 [[𓁹]] *köŕ “eye” ⇔ circle  
 [[𓁹]] 𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye  

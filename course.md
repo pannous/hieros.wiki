@@ -1,4 +1,4 @@
-# course  
+# course
 
 𓎼 𓋴 𓐛 𓏏 𓂻 | speed, run, course |  
 𓐍 𓋴 𓍙 𓆑 𓅱 𓏏 𓊛 | sail upstream | course… cruise  

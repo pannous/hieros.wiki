@@ -17,11 +17,10 @@
 𓌪 𓋴 ≈ 𓋴 𓎡 *(s)ker 󴙫 “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]] caedō “I cut, hew”  
 
 𓌳 SIC 𓌳 𓄿 𓇋 𓃬 ṣecake सिंह sĩh "lion" <> SUKKAL MAḪ 𒈛 𒈤 singa 𓌳 чин čin <> Schnitt
-𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shirîkhân™ Schirkan™ शेर śer sher <> Schere 
+𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shirîkhân™ Schirkan™ शेर śer sher <> Schere שערער sherer
 𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shachal رش shachats 𓌳 <> cut
 
-
-cnit cut Schneider 𒃱	kinda	barber	barber, hairdresser #gallābu 𓌳  
+CNIT 𒃰 cut Schneider 𒃱	kinda	barber, hairdresser #gallābu 𒅅 GAL = 𓌳  
 
 
 𓄿 𓋴 𓐍 𓌴 | sickle | aˡSichel a sickle ⇔ 

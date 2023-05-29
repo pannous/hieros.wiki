@@ -18,6 +18,8 @@
 
 [[𓏳]] ⇔ [[𓏏]] طَعَام ṭaʿām TART 𓊔 ⇔ [[𓇾]]  
 
+𒆰 KUL 𓂓 𓏤 𓏳 𓏥 Kost אוכלא •kulma ჭამა č̣ama comida γεύμα gévma угоще́нье ugoščénje "meal" @ 𓎟  
+
 𓎡 𓎛 𓄿 𓏐 	| a meal | אֹכֶל ᶜókhel √cook carne comida ჭამა č̣ama 餐 cān  
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 

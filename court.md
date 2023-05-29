@@ -4,6 +4,9 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 
 [[𒆤]] GEᵈ [[𓊀]] [[gate]] < [[guard]] < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu < [[house]]
 
+[[𒆦]] court 𓊖 in 𒆠𒁲𒀠 kiʳdiᵃˡ 𒂦𒆦  bad₃ kisal "courtyard"
+
+
 𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne |  
 
 𓄤 𓆑 𓂋 𓏏 goods < [[court]]  
@@ -17,7 +20,11 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 𓈖𓇥𓂋𓏏𓀜 incarceration
 𓈖𓇥𓂋𓏏𓀜 underground 𓌨 <> [[necro]]polis
 
+𒆠𒁲𒀠
+
 # Kursaal
+𒆠𒁲𒀠 kisal;ki-sa₂al 𒆦
+
 𒆠𒊩𒇻 	ki-sal-lu Kursaal > Vorsaal  
 𒆠𒊩𒇻 	forecourt  
 

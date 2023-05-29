@@ -1,5 +1,7 @@
 [[𓊹]] 𓄤  the good God (gut & fair)  
 
+𒆠𒋾𒀧𒆷  ki-ti-il-la  kitila  godly Gottheit "deity"
+
 𓄟 Moses Messiah @ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN reverse reanalysis  
 𓄟 mašḫu "deity" (plural •masani) @ Kassite ≈ Guian ethnonym  
 

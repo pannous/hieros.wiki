@@ -2,12 +2,14 @@
 
 𓂊 𓂉  nose ⇔ Venus 𒈹 “face” MUŠ  
 
-𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout  
-𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque  
+𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout ϣⲁⲛⲧ- šant 
+𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque  ϣⲁⲓ šai
 
-𓋴 𓌢 𓈖 𓂉 | snout | 
+𓋴 𓌢 𓈖 𓂉 | snout | ϣⲁⲛⲧ šant 
 𓋴 𓈖 𓂉 𓀁 | smell | sense  
 𓋴 𓈖 𓂉 𓀁 | kiss | 𒈾𒊭𒄣  na-ša-qu  kiss “nose”  נישק nishék 𐎐𐎌𐎖 našaq 𓈖 𓌢 𓂉 reverse
+
+𓂉 fnḏ [[front]]
 
 𒊭𒈾𒋢 	ša-na-su
 𒊭𒈾𒋢 	to sneer, scoff at
@@ -32,7 +34,10 @@ kiss my feet
 
 𓎡 𓋴 𓅱 𓀓 | bowings | Geste <> kothau Kiss
 
-𒅯 KA x KAK, KIR14 = nose •kirhis :  
+𒅯 KA x KAK хъехъв qeqʷ "nose"
+𒅯 KIR₁₄ 𒅗 kiri₃ ცხვირი cxviri = nose •kirhis Geruchs Kolben 𓄂 քիթ kʿitʿ "nose"
+𒅯 KIR₁₄ᵐᵃ хамар xamar мара 𓄂 mara магьар mahar "nose" منخار minḵār <>
+𒅯 KIR₁₄sim خَشَم ḵašam "nose"
 
 
 # nupsi nuppel nubbel

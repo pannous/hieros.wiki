@@ -12,6 +12,8 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 
 𓐍 𓋴 𓋞  ḫurāṣum 𒄷𒊏𒍮 ḫu-ra-ṣu  𒄷𒊏𒍣𒅎 ḫu-ra-ṣi₂-im (genitive) 
 
+𓐍 𓋴 𓋞  kurasig 𒆬𒄀  #hurāşu χρῡσός khrūsós
+
 𓐍 𓋴 𓋞  KU₃ʳGI 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" <> [[kreis]] 𓐍 𓋴 𓋞  חָרוּץ ḥɔruṣ <> 𓅉 Horus
 
 𓐍 𓋴 𓋞  #khs kḫsi •KUʳǦI 𒆬𒄀 KU₃ʳGI 𒆬𒆠 KU₃.KI (Old Assyrian)

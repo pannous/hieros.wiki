@@ -1,5 +1,6 @@
 𒈿 NA2, NU2 √nieder lie (down) 𒀩 ALAN  
-𒈿𒁕 nud-da night => 𒂍𒈿 bed-chamber  
+
+𒈿𒁕 nud-da night => 𒂍𒈿 bed-chamber 𒆠𒈿 sleeping quarter, bed •corner  
 
 𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ @ Armenian  
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
