@@ -13,7 +13,7 @@
 
 [[KUR]] gairi “[[mountain]]”  
 
-𒆳𒂦	kur-bad₃ kurbad	κορυφή koruphḗᵗ copete 𓁶 "mountain top"
+𒆳 𒂦	kur-bad₃ kurbad	κορυφή koruphḗᵗ copete 𓁶 "mountain top"
 
 
 𒄯𒊓𒉡 	ḫur-sa-nu KurShanᶻ 山 mountain  

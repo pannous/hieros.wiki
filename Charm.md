@@ -11,6 +11,8 @@
 Proto-Indo-European *gʷʰer- “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma).  
 Proto-Indo-European *gʷʰer- *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti) garen  
 
+𒆳	 kur	to burn, light up	kur	charm		 	
+
 𒅆𒂟 gurum₂ charm "burn"  
 
 charm > κάμινος káminos Kamin => 𓆎  

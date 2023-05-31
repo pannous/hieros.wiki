@@ -13,7 +13,7 @@
 𒀀𒅆𒃮 Werter "canal worker, channel guard"  
 
 
-# 𓊃 𒋼 TEMEN "zementᵒⁿ" foundation  
+# 𓊃 𒋼 TEMEN "zementᵒⁿ" foundation
 𒁴𒈨𒂗 tem-me-en temmēnu :  
 te-me-en-šú; tem-me-en-šá; tem-me-en-ši; tem-me-en-šin; tem-me-en-šú; tem-me-en-šú-un.  
 𒋼 𒈨 𒂗 𒋙 ; 𒁴 𒈨 𒂗 𒃻 ; 𒁴 𒈨 𒂗 𒅆 ; 𒁴 𒈨 𒂗 𒊿 ; 𒁴 𒈨 𒂗 𒋙 ; 𒁴 𒈨 𒂗 𒋙 𒌦  

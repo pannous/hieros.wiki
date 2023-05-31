@@ -8,4 +8,4 @@
 
 𒀉 𒁺 	ᵐed-du | •edgy 𒌇𒆕  
 
-𒆳𒂦	kur-bad₃	kurbad	Kurˢbad Kur-Spitze "mountain top"
+𒆳 𒂦	kur-bad₃	kurbad	Kurˢbad Kur-Spitze "mountain top"
