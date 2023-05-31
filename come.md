@@ -34,3 +34,5 @@
 𓏏 𓎡 𓈖 𓂻 | come near| ἱκάνω ᵗhikánō ἥκω ᵗhḗkō ἱκνέομαι ᵗhiknéomai  ἵκω ᵗhíkō !!  
 𓏏 𓎡 𓈖 𓂻 | come near| at-kommen ⇔ आना ānā-come ankommen 
 𓏏 𓎡 𓈖 𓂻 | come near| ad-kommen ⇔ 𐀁-𐀒-𐀕-𐀜	 ˢe-ko-me-no zu-kommen 
+
+𒆪𒉡	ku-nu	kunu √con #sanāqu	•sneak "approach" <> [[come]]

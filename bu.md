@@ -1,4 +1,4 @@
-[abstract](abstract) [𓃀𓍢](𓃀𓍢)𓇩 [bu](bu)ch to turn adjectives into verbs [nouns](Nouns)  
+𓃀𓍢𓇩 [abstract](abstract) [𓃀𓍢](𓃀𓍢)𓇩 [bu](bu)ch to turn adjectives into verbs [nouns](Nouns)  
 
 [[𒁍]]   BU  
 

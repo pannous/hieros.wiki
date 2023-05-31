@@ -4,6 +4,8 @@
 
 𓇔 𓇓𓂋 SU·R  suður > [[bu]]şûr başûr sûr *silatan "Süden" *salatan @Malay "south"
 
+𓇔 𓇓𓂋 Sirocco south wind 
+
 𓇔 Res in 𓈣 (Sapi-Res)
 
 

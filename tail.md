@@ -1,9 +1,11 @@
+𓄜 𓄛 𓄢 𒆲
 [𓄛](𓄛) terî@Kurd tail [[𓄜]] ذَيْل ḏayl  
 [𓄢](𓄢) Schwanz 𓋴 𓂧 𓄢 Sterz stél  
 
-1. 𓄜 தோல் (tōl) 	തൊലി (/t̪oli/), തോല് (/t̪oːlɨ̆/) (hide), തോൽ (/t̪oːl/) (hide)  
-2. 𓋴 𓂧 𓄢  
-3. 𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓏥 , 𓐍 𓃀 𓊃 𓏏 𓄢  
+1. 𓄜 தோல் tōl	തൊലി t̪oli തോല് t̪oːlɨ̆  തോൽ t̪oːl (hide)  
+2. 𓋴 𓂧 𓄢 stert 
+3. 𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓏥 , 𓐍 𓃀 𓊃 𓏏 𓄢 •cibastu 𒍦𒁀𒌅	#zibbatu 𒆲 
+4. 𓐍 𓃀 𓄢 kvn 𒆲 kun 𓃡 κύon 
 
 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος krokódeilos
 
@@ -27,6 +29,8 @@
 𓐍 𓃀 𓄢  •kerb ⇔ capre [[𓃙]] 尻尾 しっぽ shippo : शेप śépa 𓄜 separate  
 
 𓐍 𓃀 𓄢  •kerba… > йиба yiba 尾巴 wěibā 尾巴 ui3bang buntut  
+
+𓐍 𓃀 𓄢 kabn > kavn kvn 𒆲 kun "canal outlet" "tail" !!
 
 
 𓋴 𓂧 𓄢 / 𓐍 𓃀 𓊃 𓏏 𓄢 ⇔ sporður 𓄛 ður  

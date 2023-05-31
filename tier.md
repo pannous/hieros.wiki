@@ -21,7 +21,11 @@
 𓎁 ≈ 𓍿 𓎀 𓏔 𓏕
 
 𓂧𓂋𓄛 kiri₃ (Tiere) in 𒅗𒆪 kiri₃dab₅ 𒅗𒁳	 giri₁₇dab animal driver ( 𒆪 DAB dieb 𒁳 DʳB  [[drive]] )
-𓂧𓂋𓄛 kiri₃ @ circus 
+𓂧𓂋𓄛 kiri₃ @ circus 𒆵 	kušu "animals, livestock" <> 𒆠𒊺𒅕;𒆪𒊺𒅕 cash profit
+𓂧𓂋𓄛 kiri₃ ∋ •cirbast 𓐍 𓃀 𓊃 𓏏 𓄢 | tail | 𒆲 #zibbatu 
+
+𓂧𓂋𓄛 kiri₃ <> 𓃡 κύon  ⇔ 𒆲 kun 𒆪𒌦	ku-un хайуан canavar կենդանի kendani гынник gynnik জানোয়ার "animal"  
+𓂧𓂋𓄛 kiri₃ <> 𓃡 κύon  ⇔ 𒆲 kun kvn kavn kabn 𓐍 𓃀 𓄢 "tail" @ kaleb 𓃡
 
 𒄷 ḪUʳ < Tier ?  
 

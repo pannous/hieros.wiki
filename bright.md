@@ -29,6 +29,8 @@ bright as noun and verb:
 𒁀𒊑𒊒 	ba-ri-ru √bright	glitter, radiance  
 𒁀𒊒 	ba-ru 	diviner, look at, to see  
 
+𒉺 •pra in "bright" 𒉺	 kun₂	"shine brightly"
+
 白 日 bái bright  ( <> 日 曰 臼 自 百 )
 
 𓃀 𓈎 [[𓆭]]	bright ⇔ birch (bagum Baum) Buche <>  𓏐 ≈ 白 ≈ 𓆇 •Buchegger "acorn" <> 𒌐 𒉭

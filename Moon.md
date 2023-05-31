@@ -19,6 +19,7 @@
 🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
 🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar #uskāru ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
 
+𒀯 MUL ≈ mun 🌕 in 𒆪𒀯 𒂵𒀯 kumul "cumin"
 
 𒌋𒌋 [[sir]] 𒌋𒌋𒎌 ṣarani "kings"  
 

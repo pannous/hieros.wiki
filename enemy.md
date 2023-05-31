@@ -4,7 +4,9 @@
 
 𒇽𒉽	lu₂kur₂	stranger
 
-𒉽𒎌 kur₂mes <> krumm, [[queer]] 𓀡 ξένο /•creno/
+𒉽 kur₂ 𒄥	 gur queer "strange" 𒉽 [[KURD]] stranger
+
+𒉽𒎌 kur₂mes <> krumm 𓀡 ξένο /•creno/
 𒂵𒊑 ga-ri גֵּר ger stranger, foreigner 
 𒄘𒉈𒊒	gu₂erim₂	√[[guerre]] hostile, enemy	
 𒇽𒉽𒉽𒊏	lu₂kur₂kur₂ra kurkura 𓇥 𓂋 𓇥 𓂋 𓅱 𓀢 𓏥 𓀀 stranger 

@@ -32,6 +32,8 @@
 
 [[𓌥]] ظُفْر ẓufr Zopferl  < *ṯ̣upr- or *ṯ̣ipr- nail claw  𒌢 ṣuprum  
 
+𒆳𒂦	kur-bad₃ kurbad	κορυφή koruphḗᵗ copete 𓁶 "mountain top"
+
 𓋴 𓃀 𓇼 | scolars | super duper ⇔ 𒁾𒉿  ṭup-pi 𒁾𒊬𒊒 tup-šar-ru  
 
 # top = good

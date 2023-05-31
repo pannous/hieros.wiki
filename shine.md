@@ -33,3 +33,6 @@ luna Old Latin losna, Proto-Italic *louksnā, PIE *lówksneh₂  *lewk- light �
 σελήνη selḗnē  selas-nā σέλας sélas PIE *swelō “dazzling light, a glare” [[shine]]  
 
 𒀸𒈨;𒀸𒈨𒌓𒊕𒁇	aš-me ašme šamšatu "radiance, shine" сияние sijanie 闪耀 shǎnyào	𒁇 #barīru
+
+
+𒉺	 kun₂	"shine brightly" 𒉺 •pra

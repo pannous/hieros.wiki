@@ -7,6 +7,10 @@
 
 𓄿 𓇋 𓋴 𓐏 aiǧ ≈ aiš "brain"
 
+𓇋 𓆛 𓈖 𓋴 𓅱 𓄹𓄹| testicles | Eierns Eier engus eggs
+𓇋 𓋴 𓄯 𓏲 𓏏 𓏥 𓄹 | testicles | אֶשֶׁךְ éshekh eista@Norse,Faroese! <> όρχις órchis
+
+
 [[𒅆]] IGI Aug  
 [[𒅆]] + [[𒊑]] IGI + RI Augur  
 [[𒅈]] = [[𒅆]] + [[𒊑]] IGI + IR  Äuger >  

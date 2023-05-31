@@ -27,6 +27,7 @@
 𓊡 𓏲 #ṯꜣw ⇔ 𓅱 𓏏 𓊡, 𓊡 𓅱 wind reverse  
 
 # storm çorᵐ
+𒆳 kur 𒅂	kir5	east; easterner; east wind
 𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  
 𓈙 𓆄 𓅱 𓀭 | Shuʳ | "Air" < "Sky" God ⇔ 𓆄 𓅱 𓇳 sun [[Salam]]  
 𒊭𒊒 	šaru wind  
@@ -238,3 +239,10 @@ rızgar @ Zazaki
 
 𒅎𒅆𒌨𒇻 	destructive wind  
 𒅎𒅆𒌨𒇻 	ᵡim-ḫul-lu χεῖμα kheîma winter / frost, cold / storm, tempest / calamity, distress, suffering  
+
+# cardinal winds
+𓇔 𓇓𓂋 Sirocco south wind 
+𓈙 𓆄 𓅱 𓀭 | Shuʳ | 𒊭𒊒 	šaru wind
+𒆳 kur 𒅂	kir5	east; easterner; east wind
+𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT "storm wind/cloud" 
+𒈬𒊒 	mu-ru 𒈨𒄷 	me-ḫu 𒅎 muru₃	𒅎 𒂂 muru9 mist <> cold mistral @ 𒂈 MIR "north" 𓎔 𓈗 #mḥʳ

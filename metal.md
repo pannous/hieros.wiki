@@ -128,8 +128,10 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 
 # [[gold]]
 𓐍 𓋴 𓋞 Kyros χρύσεος gold chryso christ:shine  
-𓋞  [[𒆬]] [[𒄀]] KU₃.GI  
+𓋞  [[𒆬]] [[𒄀]] KU₃.GI  •kuʳǧeo ≈ χρύσεος
 𒆬 𒄀 ≈ 𒌋𒍝 𒉺𒄭 ≈ 🜚 ≈ ☉ vs 🜛  
+𒆬𒌓𒆠 KUˡUD {𒆠} Gold {KIR≈χρύσεος} vs 𒆬𒌓 KÙˡBAR silber
+
 
 # [[lead]]
 
@@ -238,16 +240,20 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 𓌈𓋞𓈓 𐀀𐀓𐀫 a-ku-ro argentum अर्जुन árjuna արծաթ arcatʿ  ἀργός  
 𓌈 ἄργ Erz [[𒍏]] URUD  
 
-𒆬 KU.BAR Kupfer 𒆬 ⇔ •[cure](kur) 4+4 curve corner [[𓊋]] ...  
-[[𒆬]]𒌓 KÙ.BABBAR Silber ብሩር bərur  
+[[𒆬]] KU.BAR Kupfer 𒆬 ⇔ •[cure](kur) 4+4 curve corner [[𓊋]] ...  
+𒆬𒌓 KÙˡBAR silber 
+𒆬𒌓 {KUʳ}BAR ብሩር bərur   
+𒆬𒌓 KUˢBAR #kaspu [[𒍝]][[𒅈]][[𒁍]] ṣarpu 𒆬[𓇳](sarah) silver  
+𒆬𒌓 KÙ.BABBAR silver 
 𒆬[[𒌓]] KU₃.UTU •kvtu فِضَّة fiḍḍa silver  
 𒆬[[𒄀]] KU₃.GI 𓐍𓋴 Chryso gold vs ἄργυρος árgyros vs  
 𒆬𒌓 KU₃.UD  چاندی cá̃dí (Baluchi) cándí نگرہ արծաթ arcatʿ argat < argent ⇔ [güne](shine) 銀 ぎん gin / shirogane  
+𒆬𒌓𒆠 KUˡUD {𒆠} Gold {KIR≈χρύσεος #ᵏhurāşu } ⚠️
+
 [[𒆬]] Kyros Chryseo χρύσεος ⇔ γυρος Gyros 𓐍𓋴𓋞  
 𓐍𓋴𓋞  χρύσεος gold  
 𓐍𓋴𓃀𓂧𓈒𓏥 Kaspian KurSpat (lapiz lazuli)  𒍝𒆳 zagin 𒎎𒍝𒆳 na4 za-gin3  "shining; lapis lazuli" #uqnû  
 
-𒆬𒌓 kaspu [[𒍝]][[𒅈]][[𒁍]] ṣarpu 𒆬[𓇳](sarah) silver  
 
 # Kaspian
 𓐍 𓊃 𓃀 𓂧 𓈓 Kaspian (silver, lapiz…)  

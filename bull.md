@@ -11,13 +11,15 @@ see [[alpha]] [[cow]] [[taur]]
 𒀀𒇻 bu₄lu bull #alu mû'ru ru.ma "ram"  
 𒄠 ʳam #rīmu "wild bull"  
 
-
 𓄋 U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  
 
 𒁍 púʳ pull ⇔ [[pour]]  
 𒁍 púʳ par פר  bull in 𒀠𒁍  
 𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]  
 𒁍 bu  bull in 𒀠𒁍  
+
+𒆵 #būlu livestock, animals
+
 
 𒀠𒁍 	al-pu 	bull, ox [[𓃓]] [[𓃾]] α ( 𒀠 al ☑ ) alpha  
 

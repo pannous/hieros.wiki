@@ -6,6 +6,8 @@
 
 # pronto > [[proto]] fore
 
+𒊕𒆠 pūtum “forehead; front” bu.rᵒⁿ 𓃀𓍢𓇩𓂋𓏛𓏥  
+
 𓄂 𓏏 𓏤 [[head]] határ / front < [[panther]] pronto  > [[proto]] > panter 𓃮 pard  
 
 𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed  

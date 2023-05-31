@@ -6,12 +6,14 @@ cárcere কারাগার karagar کاراگار kārāgār  சிறை c
 
 [[𓌨]] [[Kur]] •Kerker "underground" (symmetry)  
 [[𓂓]][[𓊖]] “work center” 𓌨𓂋 kârakar mine worker  
-[[𒆳]] KUR Kerker prison ⇔ maintain@"mountain"  
+[[𒆳]] KUR Kerker prison underworld ⇔ maintain@"mountain"  
 [[𒆠]] Kurbeit ᴷArbeit [[𓉐]] בֵּית כֶּלֶא beit kéle בֵּית סֹהַר beit sóhar בֵּית הָאֲסוּרִים beit haasurím  
 [[𒀵]] 𒀴⋅𒆳 ARAD×KUR > ḪAR [[𒄯]]  
 [[𒂡]] šir₃ | bind | zerren syr… 𓍿𓊃 <  gir₁₁ 𒆟 [[kur]]  
 [[𒋢]]𒂡𒂡 /šeršer/, “chains“ @ Kerker  
 [[𒉠]]𒂡𒂡 /šeršerratu/ “chains”  
+[[𓆙]] 𓎡 𓄿 𓂓 𓏤 𓆙 𒄈𒈲 •ĝiri₂muš *kŕ̥miš worm kermi @ [[Kerker]] Kar > 𒈴 girₓ > 𒈲𒉿 ṣer serpent  
+
 [[𓌨]] [[Kur]] vs Turm טורמע turme тюрма tjurma төрмә törmä турма́ turmá türmə тьмьница tĭmĭnica цямні́ца cjamníca 𓏠 𓈖 ?  
 𓈖𓇥𓂋𓏏𓀜 Nieder:court "prison" 
 𓈖𓇥𓂋𓏏𓀜 incarceration

@@ -5,3 +5,5 @@
 𓁷 𓁶 𓄂 [[capital]] > cephal > [[Kopf]]™ > Haupt > [[head]]  
 
 𒅗 KAᵖ Kopf
+
+𒆳𒂦  kur-bad₃  kurbad copete Kurˢbad Kur-Spitze "mountain top"

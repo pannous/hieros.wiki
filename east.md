@@ -6,6 +6,12 @@
 
 𓏏 𓋁 𓏮 | east, eastern, left-hand, the East | 1. the East 2. [[Thai]] side  
 
+𒆳 kur 𒅂	kir5	east; easterner; east wind
+𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  𓈙 𓆄 𓅱 𓀭 | Shuʳ 
+
+𓐍 𓆼 𓋴 𓏏 𓈉 | far-east? | 𒆳 𒅂 Karsax خاور խաւար xawar xâvar=east/sun/west(obsolete) ;) ⇔ caspia?  
+
+
 𒍢𒌨 ṣi-taš ☼𓊢 east Ostenᵈ [[𓊢]]
 
 𓇿 𓅨 𓋫 | larboard | αριστερό aristeró ≠ stern ≠ starboard !  
@@ -27,7 +33,7 @@
 
 𓇼 𓄿 𓇳 dawn, morning  
 
-𓐍 𓆼 𓋴 𓏏 𓈉 | far-east? | Karsax خاور խաւար xawar xâvar=east/sun/west(obsolete) ;) ⇔ caspia?  
+
 
 
 Lebanon 𓂋𓏠𓈖𓈖𓈉 old form Ruben? Rugammon El'Gammon > Canaan? ⇔ Rwanda?  
