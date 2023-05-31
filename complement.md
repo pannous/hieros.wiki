@@ -66,3 +66,8 @@ It is astonishing that Egyptians didn't write carpet with 𓃀 even though the r
 𒋭 TA•ḪIᵐ ⵜⴰⵎⵎⵏⵜ tammnt "honey" 𒄭 ḪIⁿ  𓆤 𓏏 𓏌 𓏥 
 𒋭 ţābu ≈ dišpu 𒁹𒁍 diš-puʳ debora ܕܒܫܐ deḇšā דְּבַשׁ dvash  bee-honey, syrup
 
+
+
+𒉀 ˢnaĝa ˢnang أُشْنَان ʔušnān "potash, soap" <> WaschLaugen
+𒉀 ˢnama 𒈾𒈠 na-ma s'nama ሳሙና samuna shampoo صابون ṣabūn "soap"
+𒉀𒋢𒌒 naĝa su-ub  𒉀𒋳  naĝa sub₆ "rub with soap"    [[complement]]

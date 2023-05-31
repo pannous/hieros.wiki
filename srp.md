@@ -1,3 +1,5 @@
+[[syrup]]
+
 √s-r-p ⋍ gulp / slurp (drink)  
 
 𓋴 𓅨 𓂋 𓇋 𓀁 drink ‘gweari ⇔ aqua ger=drink@Lithvan ☑  

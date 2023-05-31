@@ -17,7 +17,7 @@ similar semantics with different phonetics
 [[𓍎]] [[𓍍]] [[𓍏]] [[𓍐]] [[𓌑]] σφῦρα ma.sphûra spaten?   
 [[𓌂]] [[𓇅]] [[𓍙]] [[𓌉]] [[𓎗]] [[𓎘]] Wetz? …  
 
-
+𓅓 𓍋 𓂋 𓏏 mortar 𒄣 ≈ 𒄤 naĝa₄ ≈ naĝa₃ 
 
 # machete
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  

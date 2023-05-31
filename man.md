@@ -5,6 +5,8 @@
 
 𒈫 𒐖 𒌋𒌋 "man" companion companion, partner  man 2ⁿᵈ 𒌋𒌋 #tappû 𒋰 
 
+𒉇 NAM₂ 𒌋𒌋 MAN "lord"
+
 𓀀 man ⋍ andro 2nd partner of [[𓊹]] 
 𓀀 𓀀 men man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  

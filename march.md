@@ -50,3 +50,5 @@ Some interpreters of the Quran took the word masīḥ to be derived not from the
 𐤅𐤕𐤌𐤀 𐤟 𐤌𐤇𐤍𐤕 𐤟 𐤏𐤋𐤉 𐤟 𐤂𐤁𐤋 
 w'tmʾ 𐤟 mḥnt 𐤟 ʿly 𐤟 gbl
 or a commander of the army [will rule/march] over Byblos 
+
+𒈾 na <> ma 𒈾𒊑 ≈ 𒈾𒁺𒁺	na-degₓ nadeg	 نَصِيحَة naṣīḥa مَشُورَة mašūra			"advice"

@@ -1,4 +1,7 @@
-𓊹 𓌢 𓈖 𓏏 𓂋 𓊸  
+𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 …(syn)ntr 𒈾𒊑 naᵗri 𒈾𒊑 na-degₓ 𒈾𒉈 na-de₃ "incense"
+
+𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 syntr Zünder
+
 𓇼 Sen tc er  
 In sen ser  
 Incense, incenso@Portugal  
@@ -6,7 +9,7 @@ sense, scent, zünd, kindle 𓌢  θυμ
 (In)Senϩⲉⲛ  1.ϣⲟϩⲉⲛ 	 	m. incense (coptic)  
 (i)na-izi: incense('incense'+'fire').  
 
-# 𓊹 𓌢 𓈖 𓏏 𓂋 𓊸  •burnter ≈ 𓊹 •banter
+𓊹 𓌢 𓈖 𓏏 𓂋 𓊸  •burnter ≈ 𓊹 •banter "incense"
 
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" بخور baḵūr incense
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bucket 𓃜 bock   ( Champollion )
@@ -35,10 +38,12 @@ grain 𓂋 > 𒆸 rin
 𓊹𓂨𓂋𓊸 ⇔ 𓎡𓊪[[𓊶]]  
 
 𒉿 𒄿 𒆪 𒌓 𒊑 𒉏  
-𓊹 I(n)qn d r num   "Qutrēnum"  
-⇔ kadidlo (incense)  
-⇔ pia, pious  
+𓊹 I(n)q  d r num   "Qutrēnum"  
+• CI5 tu d ro ⇔ kadidlo (incense)
 
+𒈾𒊑 naᵗri 
+𒈾𒊑 na-degₓ 
+𒈾𒉈 na-de₃
 
 𒆪 𒌓 QnD ⋍ Qad/Qat/Kat= Hand…  vs 𒋗  
 

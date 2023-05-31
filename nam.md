@@ -7,7 +7,6 @@
 
 𒉆 nam ≈ 𓏠 Gamen in 𒉆𒊏𒍢 G'ra-zi ground
 
-
 𒉆 > 𒉅  
 
 𒉆𒈠 nam-ma nämlich "one another"

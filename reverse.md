@@ -232,3 +232,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 𒀯𒅊  mul-sig7  darkness 𒍪𒈬𒊌 /sumug/ reverse   <> ظَلَام ẓalām ظُلْمَة ẓulma
 𒀯𒅊  mul-sig7  darkness  darkness  mulsig  mallumo@Esperanto mal mull moll < murky mörker myrkur mrok <> muddy 𐎎𐎄𐎂𐎚 mdgt 𒌓𒄷𒄭 /udmud/  
+
+𒉆 nam -ment [[reverse]]

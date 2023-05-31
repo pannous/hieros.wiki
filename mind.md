@@ -17,6 +17,9 @@
 
 𒉌 NI mu5 mu₅ มัน mina man minyak "oil" 𒉌𒄄𒅔𒍪	#mindê 	[[mind]] 	“as if” i₃-gi4-in-zu  
 
+𒉇 NAM₂ [[𒌋𒌋]] [[MAN]] "lord"
+𒉇 NAM₂ mens [[mind]] (fore)thought, plan(ning); understanding; instruction
+
 𒉣𒈨𒋳 #šipru #mūdū му́дар múdar "knowing, wise"  
 
 

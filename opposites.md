@@ -161,3 +161,5 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 
 𓇔 sur:süd
 𓇔 sour:sweet
+
+𓂜 𒉡 no ≠ 𒈾 na ≈ ναί naí אין ’ēn "yes" in 𒈾𒉆	na-nam	نَعَم naʕam  consent
