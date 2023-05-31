@@ -12,6 +12,12 @@ Estonian: jalg leg <> walk
 𒋃 LAG leg legal •legen? 
 𒋃 LAK in walk 𒀀𒋃 ʷal.lak ≈ 𒀠𒌨 ʷal-lik7 𐤏𐤋𐤉 ʿly 𒍽 leg
 
+𒁺 lah₆ ≈ leg	𓂾 ⇔ 𓄙 ⇔ 𓃀 in 𒀉𒌓𒁺  #tarbûtu <> trag
+𒁺 lah₆ 𒁺𒁺 laḫ₅ 𒁻 [[laḫ₄]] -ler 
+
+𒁺𒁺 	lah5 𒁻 lah4	bring	plural stem of 𒁲 de to bring	
+
+
 
 لنگ leng leg limb limp lug@ Kush  
 लङ्ग laṅga “lame" => लंबी lambī [[long]] langsam  

@@ -1,4 +1,4 @@
-# reanalysis  
+# reanalysis
 
 [[Alignment]] within the same language is called internal reanalysis.  
 [[Alignment]] within the same language family is called mediated reanalysis.  
@@ -6,7 +6,7 @@
 
 Reanalysis often arises through semantic [[permutation]]s.  
 
-# artificial example:  
+# artificial example:
 𓄋 ⲧⲁⲡ “[[top]]”  
 𓄋 ⲧⲁⲡ “[[horn]]” 𓎛 𓆰 𓈖𓄏 𓏤  
 𓄏 𓄋 triceratops  κέρας kéras “horn” ὤψ ṓps “face” [[reanalysis]]  
