@@ -11,7 +11,8 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 𒀀 a 𒀀 bu 𒁀 ba [[π]] 𓃀 𓍢 𓇩 [[bu]]  
 
 𓇑 UNA UNO #na [[1]]  
-𓇑 [[nam]] 𒉆 nämlicher 那 𒉌 ni [[𒉈]] ne Nekheb 𓇑 𓃀 𓏌 𓊖  
+𓇑 [[nam]] 𒉆 nämlicher 那 nà nèi 𒉌 ni [[𒉈]] ne Nekheb 𓇑 𓃀 𓏌 𓊖  
+𓇑 𒉈;𒉈𒂗;𒉈𒂊 ne;ne-en;ne-e this 𓊮
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
 𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those"  
 

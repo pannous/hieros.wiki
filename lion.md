@@ -10,16 +10,19 @@
 
 𓌳 𓄿 𓇋 𓃬 •marubarᶝ > maru  
 
+𓂋 𓏲 𓃭 #rw  >  𐀩-𐀺	 re-woⁿ > leo
+𓂋 𓏲 𓃭 [[ma]]rw >
+
 𒈤 𒌨 maḫu  
 𓌳 𓅱 𓃬 maru  
 𓌳 𓄿 𓇋 𓃬 #mꜣj  
 
-# mama-leone™ lion mane máo 髦 毛 maó
+𓌳 L 1. 𓌳 𓅱 𓃬 лъв ⲗⲁⲃⲟ 𒆷𒁍𒌝 lābum 𐌻𐌰𐌹𐍅𐌰 𐌋𐌄𐌖 Löwe lion < Räuber ܐܪܝܐ ʾaryā a'robber  
+𓌳 M 2. 𓌳 𓅱 𓃬 Maru mꜣj ⲙⲟⲩⲓ ⲙⲱⲟⲩⲓ ⲙⲟⲩⲉⲓ 𒌨𒈤 maḫu  "lion"
+𓌳 N 3. 𓌳 𓅱 𓃬 𒌨𒈤 nēšum "lion" 𓃬 ≈ 𓃮 nimrā נִמְרָא 𒉏𒊒 nim-ru 𒊊𒌉 nemur  leopard 
+𓌳 SIC  𓌳 𓄿 𓇋 𓃬 ṣecake सिंह sĩh "lion" <> SUKKAL MAḪ 𒈛 𒈤 singa 𓌳 чин čin <> Schnitt
+𓌳 SIC  𓌳 𓄿 𓇋 𓃬 shirîkhân™ 𒊊 ŠAKKAN₂ Schirkan™ शेर śer sher shachal رش shachats 𓌳 <> [[cut]]
 
-𓌳 𓄿 𓇋 𓃬 •marubarᶝ > Räuber  
-
-𓂋 𓏲 𓃭 #rw  >  
-𐀩-𐀺	 re-woⁿ  
 
 # lābu leaper leopard
 𒊊 lābu 𒆷𒁍 la-bu Löweⁿ lion  

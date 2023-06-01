@@ -7,7 +7,10 @@
 
 𓋴 𓌢 𓈖 𓂉 | snout | ϣⲁⲛⲧ šant 
 𓋴 𓈖 𓂉 𓀁 | smell | sense  
-𓋴 𓈖 𓂉 𓀁 | kiss | 𒈾𒊭𒄣  na-ša-qu  kiss “nose”  נישק nishék 𐎐𐎌𐎖 našaq 𓈖 𓌢 𓂉 reverse
+𓋴 𓈖 𓂉 𓀁 | kiss | Genasel 
+
+𒈾𒊭𒄣  na-ša-qu #našāqu “naseln” kiss  נישק nishék 𐎐𐎌𐎖 našaq 𓈖 𓌢 𓂉 reverse
+𒉈𒋢𒌒	ne-su-ub ne'sub	"naseln" to kiss	𓋴 𓌢 𓈖 𓂉 še suⁿub 𒊺𒋢𒌒
 
 𓂉 fnḏ [[front]]
 
