@@ -24,6 +24,7 @@ stone circles :
 [[𒆠]] KIᵒ Geo "earth" 𓊖 Γη  Γῆ Gêᵒⁿ  
 [[𒄯]] 𒄯𒎌 ḪAR.MEŠ ḫarness "rings" "bracelets"  
 [[𒄥]] GUR gyro #târuⁿ turn, churn, return, bend, wrap, twist, [[wind]] 𓈎𓂋𓊡  kiertää torque στρέφω stréphō  
+[[𒃸]] kar₂ in 𒉎𒃸𒃸  ni₂kar₂kar₂ encircle, circle around
 
 [[𓏹]] circle grad (degree)  
 

@@ -45,3 +45,5 @@ The Assyrian colonists and traders who were present in Anatolia at this time ref
 
 
 𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]  
+
+𒃻𒅮𒈾 ≈ 𒊺𒂗𒅮𒈾 še-en-bun₂na ≈ #šeleppûⁿ [[NL]]

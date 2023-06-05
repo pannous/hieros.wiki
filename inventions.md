@@ -139,14 +139,21 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 5000 BC: Seawall in Israel  
 * 5th millennium BC: Lacquer in China  
 * 5000–4500 BC: first preservation of old rowing **oars** in China!  
+* [[Ubaid]]
 * 5000-4000 BC: two tier settlement **hierarchy** in [Ubaid culture](https://en.wikipedia.org/wiki/Ubaid_period)  
-* 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites of less than 1 hectare  
+* 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites 
 * 4800 BC: **Sailing**! Kuwait, Ubaid 3  
 * 4800-4400 BC: **City Walls** to protect valuable oyster shell production in Dimini & Sesklo (founded 7500 BC!)  
 * 4700 BC **Irrigation** at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf  
 * 4500–3500 BC: **Lost-wax casting** in Israel or the Indus Valley  
 * 4400 BC: Fired **bricks** in China.  
-* 4th millennium specialized regional production centers:  
+* 5-4th BC: **[[secondary products revolution]]**
+* 4th BC: milk 𓌸𓂋𓏋, cheese, leather[𓄛](𓄛), 𓎛 ropes, 𓐛 lines, laces 𓎤, threads [[𓐩]], [𓋳](𓋳) textiles [[𓎙]] …  
+* 4th BC: **beasts of burden** :
+* 4th BC: animal-ard 𓍁 𓂋 𓏏 plowing with long irrigation furrows 
+* 4th BC: 4th millennium specialized regional production centers:  
+* 4th BC: woolworking => institutional sheep farming ( convertible husbandry )
+* 4th BC: wool => decline of flax freed land for the growth of cereals as well as sesame 
 ![](https://github.com/pannous/images/blob/db16ccf590ec33eaf127a5d0bff680a3ea024cc5/IMG_2759.jpg)  
 * 4000 BC?: [silver](https://en.wikipedia.org/wiki/Silver#History) Carpatho-Balkan zone, 3600BC [Tepe Sialk](https://en.wikipedia.org/wiki/Tepe_Sialk)  
 * 4000 BC artificial **harbor**, [Limantepe](https://en.wikipedia.org/wiki/Limantepe) Izmir, Anatolia  
@@ -155,16 +162,21 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 4000 BC: **Plumbing**. The earliest pipes were made of clay, and are found at the Temple of Bel at Nippur in Babylonia. Earthen pipes were later used in the Indus Valley c. 2700 BC for a city-scale urban drainage system, and more durable copper drainage pipes appeared in Egypt, by the time of the construction of the Pyramid of Sahure at Abusir, c.2400 BCE.  
 * 4000–3500 BC: **Wheel**: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture), reaching Harappa 3500 BC and China. Slow wheel tournette replaced by fast wheels after 3100 BC)  
 * 4000-3500 BC: specialized ropes from fibers of reed, palms, flax, grass, papyrus, leather, or hair (China 2800BC)  
+* [[Uruk]] widespread adoption of terracotta sickles
+* [[Uruk]] colonies, enclaves 𓄚 𓈖 𓏌 𓅱 𓉐 stations to control trade routes, often on high cliffs 
 * 3500-2500 BC: Wheeled **carts** replacing drawn **sledges**  
-* 3800-3500 BCE **ox-plough** Bubeneč, Czech Republic (replacing hoe [[𓌸]]and hand-ard 𓆱 𓏏 𓏤 rods) !  
-* 3630 BC: **Silk** garments (sericulture) in China  
-* 3500 BC: Domestication of the **horse** (maybe 1000 years earlier) as pack & drough animal, riding maybe later.  
+* 3800-3500 BCE **ox-plough** Bubeneč, Czech Republic (replacing hoe [[𓌸]] and hand-ard 𓆱 𓏏 𓏤 rods) !  
+* 3800 BC: Domestication of the **onager** wild [[donkey]] as pack & drough animal
+* 3500 BC: Domestication of the **horse** (maybe 1000 years earlier as food) riding maybe later.  
 * 3500 BC: **Wine** as general anesthesia in Sumer, after millennia of usage as durable **juice**  
+* 3630 BC: **Silk** garments (sericulture) in China  
 * 3500 BC: Very early Indus script signs in Pakistan http://news.bbc.co.uk/1/hi/sci/tech/334517.stm ⇔ King Scorpion  
 * 3500 BC: **Cylinder Seal** **emblem** in Uruk and Susa after stamp seals in the Halaf culture  
 * 3400-3100 BC: **tattoos** in southern Europe, after [[Ubaid]] and likely Upper Paleolithic  
 * 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)  
 * 3000 BC: Internationally Standardized weights!  
+* 3rd BC: (donkey) caravans 
+* 3rd BC: dromedary Arabia
 * 2800 BC: copper [**mirror**](https://en.wikipedia.org/wiki/Keros-Syros_culture#/media/File:Frying_pan_080714.jpg) or earlier  
 * 2600 BC: Cotton was woven and dyed for clothing in Harappa (see 5000BC Cotton threads)  
 * 2600 BC: "fowl for fighting" Harappa  

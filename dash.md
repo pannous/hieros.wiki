@@ -1,5 +1,8 @@
 𒁹 𒀹 𒀸 𒍻 𒑠 𒌀 𒇺 𒋙 𒑟 [[𓏤]] [[𓏯]] [[𓏰]] [[𓏺]] [[𒀸]] [[aš]] ⇔ [[𒁹]][[𒁹]] dash  
 𒁹 [[𒁹]] dash diš dis 𒀸 aš ⇔ [[dagger]] 𓄑 𓏤  
+
+𒁹 ≈ 𓏏 in early text of Fara & Abu Salabikh
+
 𓊌 таш taš dutse@Hausa 𒎎 𒁕𒄤 dagaz tas@Turk le'dash λίθος líthos stone ⋍ taš.on  
 𓏏 𓈙 𓃀 𓏴 smash  
 

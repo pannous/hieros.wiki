@@ -5,6 +5,8 @@
 
 𓆱 𓇛 | sweet | nec=flag/root  
 
+𒈬𒌓𒄀 mu-ud-gi mudgi  मीठा میٹھا mīṭhā matam @ Malay "sweetness"   
+
 𒍥 ZID seed, [[sweet]] flour 𓐩 𓏌 𓏥 | 𓂷 𓈓 flour  
 
 𓃀 𓈖 𓂋 𓇋 𓏏 𓇜 | sweetness | benryt benroot ⇔ 甘 艮 gan-root  

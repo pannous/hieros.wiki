@@ -233,4 +233,14 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒀯𒅊  mul-sig7  darkness 𒍪𒈬𒊌 /sumug/ reverse   <> ظَلَام ẓalām ظُلْمَة ẓulma
 𒀯𒅊  mul-sig7  darkness  darkness  mulsig  mallumo@Esperanto mal mull moll < murky mörker myrkur mrok <> muddy 𐎎𐎄𐎂𐎚 mdgt 𒌓𒄷𒄭 /udmud/  
 
-𒉆 nam -ment [[reverse]]
+𒉆 nam -[[ment]] [[reverse]]
+
+
+
+𓂋 𓈙 𓂉 ⲣⲁϣⲓ raši rejoice vs
+𓂋 𓈙 𓂋 𓈙 𓂉 (re)surūr سُرُور 𒃻𒄾𒄾 šá•rur 𓋴 𓏴 𓍑 𓁷 𓏤 𒃻𒄾 "joy" cheer [[reverse]] (if read upwards)
+
+𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout  
+𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque @ 𓃟 𒂄 ?
+
+𓇗 Music 𒊩𒍠 mi₂za₃ frequent [[reverse]] form of 𒍠𒊩 za₃mi₂ 

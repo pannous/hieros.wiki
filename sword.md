@@ -5,8 +5,8 @@
 𓊃 𓆑 𓏏 𓌪 | sword | ϫⲟⲣϯ knife, sword
 𓎡 𓆑 𓏏 𓌪 | gash |  
 
-# 𓌜 scimitar <> [[mace]] [[machete]] [[messer]]
-𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword, machete | μάχαιρα mákhaira 𐃉 мечь mečĭ meč mæki 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis "sword"
+# 𓌜 scimitar <> [[mace]] [[machete]] [[Messer]]
+𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword, machete | ⲙⲁⲭⲉⲣⲁ 	μάχαιρα mákhaira 𐃉 мечь mečĭ meč mæki 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis "sword"
 
 𒄑𒁍𒁕 is.púʳ.da "spear"™ ≈sword≈ "lance" 𒁍 GID₂ in 𒀉𒁍𒁕  ar-gid2-da  #ariktu agida 
 
@@ -31,7 +31,7 @@
 # 𓌜 scimitar <> [[mace]] [[machete]] [[messer]]
 
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | 
-𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword | μάχαιρα mákhaira мечь mečĭ meč mæki 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis "sword"
+𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword | ⲙⲁⲭⲉⲣⲁ μάχαιρα mákhaira мечь mečĭ meč mæki 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis "sword"
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة <> [[march]]
 
 𓅓 𓈙 𓂝 𓏏 𓈎 𓍜 | [blade]]  

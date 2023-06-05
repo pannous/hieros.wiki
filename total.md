@@ -7,7 +7,13 @@
 
 𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali
 
-𒁕 ta₂da in 𒁕𒃶 totality 𒃶 GAN ganz [[con]] 𒃶 KÁM [[com]]
+𒁕 ta₂da in 𒁕𒃶 totality 
+
+𒃶 GAN ganz [[con]] 𒃶 KÁM [[com]]
+
+𒄘 gùⁿ ganz 𒄘𒀭𒂠	gu₂an-še₃ 'total' 𒄘𒂗 gu.en 𒄘𒋛𒀀 gùⁿsi.a <> Grenze?
+
+𒆧 Kish cosmos [[Geo]]s Geons #ganzer 𒅆𒆳𒍝 	#kanisurru "earth"
 
 𒂉 dur ≈ 𓈋 toTal < todar 𓎛 𓇳 𓎛 tarata duratio todos
 

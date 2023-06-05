@@ -4,6 +4,8 @@
 
 𓅓 𒄷𒄭 mut   (𒀉𒌀𒄿𒄷𒄭 	it-til i-mut “an owl”)  
 
+𓇗 Music 𒊩𒍠 mi₂za₃ 𓇘 shaman 𓇖 śamar 𒍝𒈠𒊒 zamár זַמָּר 
+
 𒄷 𒈬𒁷 𒈬𒋾𒅔	mušen mu-ti-in mu-tin	mutin "bird"
 
 [[𒄷]] mušen Mus/Hen Huhn = Bird  

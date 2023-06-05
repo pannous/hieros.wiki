@@ -32,6 +32,8 @@
 dusk dawn  
 dare = dark night @ Hausa  
 
+𒃻 niĝ₂ @ [[night]] in 𒃻𒁖	niĝ₂barag₂ "quilt"
+
 => 𒍼 GIG sick  
 
 𓎛𓆰 𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 bed (…night)  ⇔ ناموسية nāmūsiyya? [[reanalysis]]!  

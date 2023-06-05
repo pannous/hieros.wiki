@@ -1,4 +1,4 @@
-# gyne PIE gʷḗn queen  
+# gyne PIE gʷḗn queen
 [[gene]] [[genesis]] [[ge]][[nu]] [[genie]]  
 Female syllable ⇔ youth, gymnasium  
 Female syllable ⇔ [[con]]sort [[kin]]  
@@ -25,6 +25,10 @@ Female syllable ⇔ [[con]]sort [[kin]]
 
 𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana ⇔ жаңа "new" "and"  
 
+
+# Geisha
+𒎏 GAŠAN 𒂵𒊭𒀭 𒂵𒃻𒀭 𒅗𒊭𒀭	ga-ša-an ga-ša₂an ka-ša-an lady, mistress	 (also male!)
+𒃽 GAŠAN 芸者 geisha(san) 芸子 geiko 芸妓 geigi 
 𒃽 GAŠAN Geisha [[gyne]]s lady  
 𒃽 GAŠAN ga-ša-an rather than standard nin, "lady" in 𒅴𒊩 eme-sal “womens speech”  
 𒃽 Geisha > [[Ische]]  

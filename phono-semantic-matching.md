@@ -19,6 +19,10 @@ Chinese has a large number of homo/heterotonal homophonous morphemes, which woul
 
 合羽 (kappa) for the Portuguese capa, a kind of raincoat. The characters can mean "wings coming together", as the pointed capa resembles a bird with wings folded together.  
 
+𓈙 𓏏 𓅂 𓆉 | turtle | schildpad ܣܠܘܦܝܬܐ sallōp̄īṯā 𒊺𒈜𒁍 #šeleppû 𒃻𒅮𒈾 •šáˡbuna ≈ 𒊺𒂗 𒅮 𒈾 še-en-bun₂na [[PSM]]
+
+Natural association of turtle with 𒊺 scales, but 𒈜 is clearly secondary phonetic
+
 # forced associations
 in times when syllabic signs and the letters of the alphabet where not abstract but defined through their ( [[rebus]] ) root, naturally all words using those signs became strongly associated. This was sometimes alleviated through [[complement]] orthograpyh.  
 

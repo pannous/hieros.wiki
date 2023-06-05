@@ -61,15 +61,17 @@ word | meaning | preserved variants
 𓂋 𓂧 𓂾 | steps | د ر ج	d-r-ʒ	step ⇔ Trab, direction  
 𓂋 𓐍 𓏏 𓂝 | wash (clothes) | רָחַץ rakháts رَحَضَ raḥaḍa ⇔ rect… reinige rags ر ح ض r-ḥ-ḍ رَجِسَ rajisa dreck  
 𓎛 𓆑 𓄿 𓅂 𓆙 | snake| Hafa أَفْعَى ʾafʿā חויא ḥewyā
+𓈙 𓏏 𓅂 𓆉 | turtle | schildpad ܣܠܘܦܝܬܐ sallōp̄īṯā 𒊺𒈜𒁍 #šeleppû 𒃻𒅮𒈾 •šáˡbuna ≈ 𒊺𒂗𒅮𒈾 še-en-bun₂na [[PSM]]
 
 preserved proper nouns:  
 𓃀 𓅮𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋  lake ‘bairkati Arabic ‘Birket‘ !! بركة vs البحيرة  
 
 also see [[wanderwort]]  
 
-𒁍 gazin{bu}  غُصَيْن  ḡuṣayn "stick"
+# Many Sumerian and Akkadian words found their way into Semitic branches almost unchanged:
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"
-𒉄 NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār "carpenter" 
-
+[[𒉄]] NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār "carpenter" 
 [[𒁼]] išdu = 𒋗𒁺 ŠU.DU 𒁼 išdu إِشَادَة ʔišāda 𐎊𐎒𐎄 ysd ייסוד yesud "foundation, base (of building)".
-
+[[𒁄]] balak 	פלך פֶּלֶך pélekh Akk. pilaqqu "spindle"  
+[[𒁍]] gazin  غُصَيْن  ḡuṣayn "stick"
+𒉏𒊒 nim-ru 𒊊𒌉 nemur  נִמְרָא nimrā 𓃮 “leopard”  𓌳 𓅱 𓃬 •nwmrw  

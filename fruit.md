@@ -50,7 +50,7 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 𓍁 𓏏 𓈒 𓏥 | fruit, seed, (in sense of offspring, posterity)| [[SART]] => SAAT seed ⇔?  
 
 𓁷 𓂋 𓂋 𓏏 𓆰 | [[flower]] | ⇔ [[fruit]] ⇔ flourish  
-𓅓 𓂝 𓂋 𓇟 𓏜 | success | mark? µphor ⇔ fructus fortunate fruition 𓇟 [[fruit]] εὐπραγία  
+𓅓 𓂝 𓂋 𓇟 𓏜 | success | merit ⇔ fructus fortunate fruition 𓇟 [[fruit]] εὐπραγία  
 𓅓 𓂝 𓂋 𓇟 𓏜 | success | амжилт  
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|moren mari μούρο moúro malve مېۋە mëwe میوه エマウリ emawri mango 莓果 méiguǒ  
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|makrone a'korn 𓇨 𐌰𐌺𐍂𐌰𐌽 [[𓂋]] @ Acker 𓂝𓉔𓇋𓍢  καρπός karpós ⇔ corpus körper  
@@ -66,13 +66,15 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ  
 𒅈𒌋𒌋𒉡  apricot tree  
 
-
-𒄒 ≈ 𒆜 KAS ≈ haš in 
-𒈢 hašhur ≈ гру́ша hrúša [[𒈢]]	#hašhûru 
-𒈢 hašhur ܚܙܘܪܐ ḥazzūrā "apple(tree)" < 𒄭𒂗𒍪𒊒 /ḫinzūru/ խնձոր xnjor “apple” "Kugel"[[circle]]
+# melon
+𓅓 𓂝 𓉔 𓇋 𓍢 𓏭| fruit | μῆλον mêlon mālum melon "apple"
 𒈠 MA gunu ⇔ 𒈢 ma.ḫinzūru manzar manzana mazá "apple" 
 𒈠 MA gunu ⇔ 𒈢 alma, mer, μῆλον mêlon, mālum melon "apple"  𒈢 [pō](bu)**ma** pōma pomme <> palm ball
 
+# Heinz
+𒄒 ≈ 𒆜 KAS ≈ haš in
+𒈢 hašhur ≈ гру́ша hrúša [[𒈢]]	#hašhûru 
+𒈢 hašhur ܚܙܘܪܐ ḥazzūrā "apple(tree)" < 𒄭𒂗𒍪𒊒 /ḫinzūru/ խնձոր xnjor “apple” "Kugel"[[circle]]
 
 # pear
 𒄑𒈢𒈠𒁕	ĝeš hašhur-maʳda hašhurmada pear(tree)

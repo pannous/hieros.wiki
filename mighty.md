@@ -10,7 +10,7 @@
 
 𒈠 𒇻𒌋𒋾 maᵍlu-u-ti megaloty > mighty
 
-
+𒊊 ≈ [[𓃮]] power, virility in Egyptian and Sumerian 𒊊𒅅 𒉈𒅅 neĝal megaˡ #emūqu [[mighty]]
 
 𒆗𒉡 	•crab ~ grave 
 𒆗𒉡 	great, mighty, poor, powerful, strong

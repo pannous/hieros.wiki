@@ -8,6 +8,8 @@
 [[𒀭]] Ding([[er]]) Theon > AN  e.g. 𒀭𒆗 Angel  
 [[𒀭]]𒈾 ⲑⲣⲁⲛ [[tin]] ⇔ stern  
 [[𒀯]] MUL multiple 3 stars (𒀯mul-triple/𒀯mul-tuple)  
+[[𒋼]] mul₂
+[[𒌌]] mul₄
 [[𒁯]] •Star DAR/TAR: 𒌋[[𒁯]] Venus:[[Ishtar]] [[Gyne]]:GÙN/gunû  
 [[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
 4 cardinal directions  
@@ -35,3 +37,5 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 𒀭𒅗𒁲𒈾𒋫 Ištaran  
 
 • Arabic ءَثْتَرْ (ʿaṯtar) : Hebrew עַשְׁתֹּרֶת (‘aštōreṯ) [Goddess Innana, Venus] with Sanskrit स्तृ (str̥) : Avestan 𐬀𐬯𐬙𐬀𐬭 (astar) [Star] (compare : Armenian աստղ առաւաւտին (astł aṙawawtin) [star-morning ; Venus])  
+
+𒀯𒀭	mul-an	mulan	heavenly star 

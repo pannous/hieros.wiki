@@ -1,4 +1,4 @@
-𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 …(syn)ntr 𒈾𒊑 naᵗri 𒈾𒊑 na-degₓ 𒈾𒉈 na-de₃ "incense"
+𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 …(syn)ntr 𒈾𒊑 naᵗri 𒈾𒊑 na-degₓ 𒈾 𒉈 na-de₃ "incense"
 
 𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 syntr Zünder
 

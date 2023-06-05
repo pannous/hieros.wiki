@@ -4,16 +4,25 @@
 
 [[𒆳]] Uruk : "one third city, one third garden, one third field" vs quarters [[𓊖]]  
 
-In the earlier half of the 5th millennium, [[Susa]] was more influential than southern Mesopotamia  
+Unlike the 'Ubaid' phenomenon which was polycentric and in which the association with the city of Ubaid is mostly a modern artifact, the later Uruk world system truly revolves around Uruk:  
 
-Unlike the 'Ubaid' phenomenon which was polycentric and in which the association with the city of Ubaid is mostly a modern artifact, the later Uruk phenomenon truly revolves around Uruk:  
+The early Uruk was a **consumer** of by then higher advanced mountainous regions:
+![](https://github.com/pannous/images/blob/db16ccf590ec33eaf127a5d0bff680a3ea024cc5/IMG_2759.jpg)
 
-Already by the Middle Uruk period and con- tinuing into the Late Uruk period, the heartland of the Uruk state expe- rienced an increase in population, with the number of settlements in the Uruk hinterland multiplying tenfold. In contrast to this, the number of settlements in the neighboring regions of northern Mesopotamia and the Susiana sharply decreased while coming under the influence of the Uruk culture.  
+This picture changed: Already by the Middle Uruk period and continuing into the Late Uruk period, the heartland of the Uruk state expe- rienced an increase in population, with the number of settlements in the Uruk hinterland multiplying tenfold. In contrast to this, the number of settlements in the neighboring regions of northern Mesopotamia and the Susiana sharply decreased while coming under the influence of the Uruk culture.  
 
-Ubaid  
-Eridu  
+Notably the technological progress of Egypt is more closely linked to [[Elam]] than to Uruk, but it is a close match. Susa and more importantly by a factor of five Anshan and their hinterlands were relatively on eye level with Uruk.
+
+# [[Ubaid]]
+
+# [[Eridu]]
+The sacred quarter of Eridu, site of the main monumental structures of the Ubaid period in Lower Mesopotamia, is poorly known for the Uruk period though Uruk Period pottery was found there.
+
+# Uruk
+colonies enclaves 
+stations to control trade routes, often on high cliffs in 
+
 Taljanky https://www.sciencenews.org/article/ancient-urban-megasites-may-reshape-history-first-cities  
-Uruk  
 
 https://thisviewoflife.com/blog/complex-societies-before-agriculture-gobekli-tepe/  
 

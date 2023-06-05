@@ -71,3 +71,5 @@ It is astonishing that Egyptians didn't write carpet with 𓃀 even though the r
 𒉀 ˢnaĝa ˢnang أُشْنَان ʔušnān "potash, soap" <> WaschLaugen
 𒉀 ˢnama 𒈾𒈠 na-ma s'nama ሳሙና samuna shampoo صابون ṣabūn "soap"
 𒉀𒋢𒌒 naĝa su-ub  𒉀𒋳  naĝa sub₆ "rub with soap"    [[complement]]
+
+𒅗 KIR₄ ≈ 𒅮 Kröte 𓆏 in 𓈙 𓏏 𓅂 𓆉 schildpad 𒊺𒈜𒁍 #šeleppû 𒃻𒅮𒈾 •šáˡbuna ≈ 𒊺𒂗𒅮𒈾 še-en-bun₂na
