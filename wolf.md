@@ -61,7 +61,18 @@ Kannada: ತೋಳ (kn) (tōḷa) Töle ⇔ Fox
 Komi-Zyrian: кӧин (köin) Chien [[dog]]  
 Koyraboro Senni: ganjihanŝi  
 
-ka5 kuon  
+# wolf ≈ [[dog]]
+𒌨 ʷUR in wolf 𒌨𒁇𒊏	ur-bar-ra	ʷurbara	
+𒌨 ᵇUR in 𒌨𒁇𒊏	#barbaru 
+𒌨 ᵠUR 𒌷 ᵠURU perro "dog" 𒌨𒌉 puppy 
+
+# wolf ≈ worgh Würger
+𒌨𒆠	ʷur-ki	urki ka5 kuon "dog"
+𒌨𒂠	ʷur-gir15	urgir	(domestic) dog "Würger"
+
+# wolf ⋍ tiger
+𒌨𒄊 ᵛUR.GÌR Würger վագր vagr "tiger"
+𒌨𒄖𒆷	 ᵛur-gu-la ᵛurgula Würger "lion"
 
 # wolf ⋍ Bär ?
 wolf wolgh valgh varg борз borz  

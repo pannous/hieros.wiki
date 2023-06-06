@@ -1,5 +1,8 @@
 K [𓎡](𓎡) 𒋡 > Ϭ c > σ s Hieratic Brahmi 𑀘 (90°)
 Kr 𓐍  Ϧ “KHEI”
+𓉻 𓊪 𓅱 #kꜣpw кровъ krovŭ cover "roof" 
+𓊶 𓊪 𓊋 𓀀 cover
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Demotic-character-k.png/57px-Demotic-character-k.png)  
 
 Ⱌ   Ci  Ц   /t͡s/   Tsi         Final form of Hebrew tsade ץ[30]  
@@ -126,3 +129,59 @@ Suffix -k ( plural suffix) -s, -es
 
 Slavic  
 kъ(n) ke, ku |  to, towards | √con [[com]]  
+
+
+k-  
+
+ka = 𒅗
+ká (ka₂) = 𒆍
+kà (ka₃) = 𒂵
+ka₄ = 𒋡
+ka₅ = 𒈜
+ka₆ = 𒋝𒋙𒁷, 𒉾
+ka₇ = 𒁽
+ka₈ = 𒁉
+ka₉ = 𒋃
+ka₁₀ = 𒈜𒀀
+ka₁₁ = 𒋼𒀀
+ka₁₃ = 𒄰, 𒄰
+ka₁₄ = 𒍪
+ka₁₅ = 𒆕
+ka₁₆ = 𒃶
+ke = 𒆠
+
+ké (ke₂) = 𒄀
+kè (ke₃) = 𒀝
+ke = 𒆤
+ki = 𒆠
+
+kí (ki₂) = 𒄀
+kì (ki₃) = 𒀝
+ki₄ = 𒆤
+ki₆ = 𒍪
+ki₇ = 𒆕
+ki₈ = 𒄄
+ku = 𒆪
+
+kú (ku₂) = 𒅥
+kù (ku₃) = 𒆬
+ku₄ = 𒆭
+ku₅ = 𒋻
+ku₆ = 𒄩
+ku₇ = 𒆯
+ku₈ = 𒄖
+ku₉ = 𒆰
+ku₁₀ = 𒈪
+ku₁₁ = 𒆠
+ku₁₃ = 𒄣
+ku₁₄ = 𒆲
+ku₁₅ = 𒄞
+ku₁₆ = 𒉈
+ku₁₇ = 𒄫
+ak = 𒀝
+
+àk (ak₃) = 𒋃
+ek = 𒅅  
+ik = 𒅅  
+uk = 𒊌  
+

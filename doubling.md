@@ -109,3 +109,5 @@ i-i-ti wāte waten "walk"
 𓎡 𓎛 𓎡 𓎛 [[𓀗]] | old | 𒋼𒀀 kar² ghiero : gero γέρων
 
 𒄷𒄭;𒁁  mud;mud₂ 𒄷𒄭 dāmu "blood" reverse daMudama doubling
+
+𒅲𒅲𒅅	mumun-ĝal₂	mumunĝal	manaaja ಮಾಂತ್ರಿಕ māntrika "exorcist"

@@ -1,6 +1,6 @@
 [[𓌃]] mot  
 
-𓌃 𒄷𒄭𒌅   mut-tu Mast®  
+𓌃 𒄷𒄭𒌅   mut-tu Mast® мокъ عَمُود ʕamūd 
 𓌃 𒄷𒄭𒌅   mut-tu “a pole” Marterpfahl?  
 𓌃 𒈬𒁺𒇻   mu-du-lu “a pole” ⇔ ma.tall?  
 

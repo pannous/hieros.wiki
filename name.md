@@ -1,4 +1,6 @@
 𒃻𒉆𒈠 šá-nam-ma someone se[[name]]
+𒃻𒉆	šánam #šumšu something #mimma
+𒃻𒈾𒈨 šáname something niĝname (sic) 𒉘𒀀𒋫𒈨𒀀	 aĝ₂a-ta-me-a anything	 	
 
 ∑   sumero = numero
 [[sambet]] = numbered
@@ -16,7 +18,6 @@ nominate him!
 
 𒅗 #inim a name nomen noun
 𒅗 ᵠinim phoneme 𒂊𒉈𒉘	ᵠe-ne-eg₃	word, matter (of affairs)	<> pheme fame
-
 
 𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  
 𓂋 [[𓈖]] [[𓍷]] 'Reimen' Ruhm renommiert renominated name reknown ≠ renounce  

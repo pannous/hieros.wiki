@@ -172,6 +172,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 3630 BC: **Silk** garments (sericulture) in China  
 * 3500 BC: Very early Indus script signs in Pakistan http://news.bbc.co.uk/1/hi/sci/tech/334517.stm ⇔ King Scorpion  
 * 3500 BC: **Cylinder Seal** **emblem** in Uruk and Susa after stamp seals in the Halaf culture  
+* 3500 BC: three tier settlement **hierarchy** in [[Uruk]] culture vs two in [[Ubaid]] 4500 BC
 * 3400-3100 BC: **tattoos** in southern Europe, after [[Ubaid]] and likely Upper Paleolithic  
 * 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)  
 * 3000 BC: Internationally Standardized weights!  

@@ -210,3 +210,90 @@ Y3	𓏞	mnhd
 Ⰴ   Dobro   Д   /d/     Dobro   kindness/good   Δ  
 
 [[丁]] Ting Ding sting  
+
+
+d- 	
+da = 𒁕 𓂞
+dá (da₂) = 𒋫 [[Taur]]
+dà (da₃) = 𒆕 dagger
+da₄ = 𒁮 Dame
+da₅ = 𒍏 DAB ⇔ 𒁾 DUB
+da₆ = 𒋳 Tuch
+da₇ = 𒌓 day
+da₈ = 𒁖 Dach
+da₉ = 𒌣
+da₁₀ = 𒄭
+da₁₁ = 𒅅
+da₁₂ = 𒅗
+da₁₃ = 𒋺
+de = 𒁲
+
+dé (de₂) = 𒌣
+dè (de₃) = 𒉈
+de₄ = 𒋼
+de₅ = 𒊑
+de₆ = 𒁺
+de₈ = 𒊹
+de₉ = 𒋾
+di = 𒁲
+
+dí (di₂) = 𒊹
+dì (di₃) = 𒋾
+di₄ = 𒌉
+di₅ = 𒊑
+di₆ = 𒁺
+di₇ = 𒉈
+di₈ = 𒌣
+di₁₁ = 𒁴
+di₁₂ = 𒋼
+du = 𒁺
+
+dú (du₂) = 𒌅
+dù (du₃) = 𒆕
+du₄ = 𒌈
+du₅ = 𒂅
+du₆ = 𒇯
+du₇ = 𒌌
+du₈ = 𒃮/𒂃
+du₉ = 𒁔
+du₁₀ = 𒄭
+du₁₁ = 𒅗
+du₁₂ = 𒌇
+du₁₃ = 𒌉
+du₁₄ = 𒇽𒉈, 𒈌
+du₁₅ = 𒄭𒁁, 𒄰
+du₁₆ = 𒌚
+du₁₇ = 𒉈
+du₁₉ = 𒌣
+du₂₀ = 𒁕
+du₂₄ = 𒂄
+du₂₅ = 𒀲𒀴
+du₂₆ = 𒋛𒀀
+ad = 𒀜
+
+ád (ad₂) = 𒄉
+àd (ad₃) = 𒇼
+ad₄ = 𒍞
+ad₅ = 𒌑𒄉
+ad₆ = 𒇽𒁁, 𒇿, 𒈕
+ed = 𒀉
+
+éd (ed₂) = 𒌓𒁺
+èd (ed₃) = 𒇯𒁺
+ed₄ = 𒇯𒁽
+id = 𒀉
+
+íd (id₂) = 𒀀𒇉
+ìd (id₃) = 𒇉
+id₄ = 𒌓𒀭𒋀𒆠
+id₅ = 𒀀
+id₆ = 𒀀𒇉𒃲
+id₇ = 𒀀𒇉𒁲
+id₈ = 𒌗
+id₉ = 𒌗𒀭𒋀𒆠
+ud = 𒌓
+
+úd (ud₂) = 𒀾
+ud₄ = 𒋸
+ud₅ = 𒍚
+ud₆ = 𒌋𒂵

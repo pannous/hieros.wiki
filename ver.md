@@ -1,5 +1,7 @@
 [𓅩](𓅩)  
 
+𒃡	ᵛur₃ "abundant"
+
 𒁇	bar ⇔ [[ver]] (compound verb verbal element)  
 
 𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]] ᵛúʳ verb  

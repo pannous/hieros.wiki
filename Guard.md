@@ -1,5 +1,5 @@
-# 𓐍 𓂤 𓏏 𓏛 𓏥 guard
-𓀸 𓐍 𓏏 𓏛 𓏥 | overseer, administrator | guard  
+# 𓐍 𓂤 𓏏 𓏛 𓏥 guard > ward
+𓀸 𓐍 𓏏 𓏛 𓏥 | overseer, administrator | guard kurator
 [[𓂤]]  
 𓉗 hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
 [[𓉕]]  
@@ -11,6 +11,8 @@
 [[󳈓]] guard ⇔ 𓎼 𓅱 𓃒 gaw "cow" 󳈒 󳈓 󳈔 󳈕 󳈖 [[herd]] < 𓃒  
 [[𒆤]] GEᵈ [[𓊀]] gate < guard < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu  
 [[𒂕]] ⋍ 𒌈 egir₄ [[guard]] ≈ cored : Wehr ≈ weir ☑  
+
+[[𒃡]] ʷur₃ Wehr [[ward]]
 
 𒃼𒁺	gar₃-du	gardu guard, soldier	#qardu [[guerre]]  
 

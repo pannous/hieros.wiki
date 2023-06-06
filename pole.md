@@ -13,6 +13,10 @@ pole ⇔ [[post]] pillar 𓉶 𓉺 𓎨
 𒄑𒋀𒆪 	giš-šaš-ku  
 𒄑𒋀𒆪 	a pole  
 
+𒃻 šá  in шест šest 𒃻𒁺 šáʳdu жердь žerdʹ  "pole"
+
+𓋄 𓋁 east  
+
 [[𒁴]] DIM Turm = post, pillar, pole; binding, knot, bond; plant  
 [[𒋻]] TAR tower in 𒋻𒆰𒇻 	tar-kul-lu  pole, wooden post  
 [[𒆰]] Keil  
@@ -21,7 +25,6 @@ pole ⇔ [[post]] pillar 𓉶 𓉺 𓎨
 𓊹 banter  
 𓆐 tadpole  
 𓉲 festival fest[[pole]] [[𓇅]]  
-𓋄 𓋁 east  
 
 bipolar [[bear]]  
 

@@ -1,7 +1,10 @@
 The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ 𓊚  
 𓇯 air  
-𓇯𓏏 air.[de](tenu)  
+𓇯𓏏 air.[de](tenu) Erde
 󴃙 earth  
+
+𒅁	#uraš earth
+
 
 𒀍 = 𒀊𒃲 ešgal •orb erşetu 𒅕𒋛𒌅 	er-se-tu earth[[tum]] Erden  
 

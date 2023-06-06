@@ -1,6 +1,6 @@
 𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 …(syn)ntr 𒈾𒊑 naᵗri 𒈾𒊑 na-degₓ 𒈾 𒉈 na-de₃ "incense"
 
-𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 syntr Zünder
+𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 syntr Zünder 𒃻𒈾𒊑𒂵  šá-na-degₓ(RI)-ga
 
 𓇼 Sen tc er  
 In sen ser  

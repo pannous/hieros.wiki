@@ -5,6 +5,8 @@
 𓌴𓊖 Nagar 1. Neo-Gar <> Novgorod, New York ( new gorky, newcastle )
 𓈖𓊖 Nagar 1. Nau[[Kar]] <> Naukratis
 
+𓊖 #nwt Novgorod 𒈾𒄖 na-guʳ [[NAGAR]] 𓊖 enclave see [[Uruk]]
+
 𓊖𓈖𓇋𓇋𓏲𓏏  Novgorod 'Niwt' (sic)  
 
 𓏌𓊖 Nagar <> 𒀭𒂗𒆠 ᵈEN-KI Enki Lord of the Earth, creator of mankind, 𒂊𒀀 Ea Ia Aos [[John]]

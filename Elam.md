@@ -3,6 +3,13 @@ see [[susa]] Todo: restore from git!?!?
 [[Elamite]]  
 𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú
 
+Capitals:
+[[Anshan]] up to the proto-elamite state 4th to 3rd millennium and [[Susa]] afterwards.
+
+Elam is initially referred to as Awan 𒀀𒉿𒀭𒆠 a-wa-anᴷᴵ "City / Country of Awan"
+
+Banesh near [[Anshan]] occupied from the sixth millennium BC
+
 # ʰElam 𒉏 𒈠𒆠
 Elamite 𒄬𒆷𒁶𒋾 ḫalla-tam₆-ti /haltamti/  
 Linear 𜎾𜎅𜏂𜏔𜎅𜏧 •Halʿtamʿti  
@@ -37,6 +44,11 @@ The Medes  𐎶𐎠𐎭 Māda- Μηδοι Mēdoi Latin: Medi 𒆳𒈠𒁕𒀀�
 𒋁 ŠEŠ2 Susa ⇔ Semi  
 𒂞 ŠEŠ4  Susa  
 𒂞 EREN Iran Elam  
+
+The rivalry between powers of Irak ( Eridu, Uruk, Sumer Akkad Babylon ) and Iran ( Ray Susa Anshan Jiroft )
+swang back and forth like a pendulum: 
+At the beginning and end of the [[Ubaid]] period, Iran was slightly higher developed than the alluvium, but in the [[Uruk]] period Susa II and Syrian Anatolian enclaves of Uruk reveal a clear dominance of Mesopotamian powers.
+In the Jamdat Nasr period the Uruk state disintegrated into balkanized city states 
 
 
 Elam "elevated" ⇔  

@@ -26,6 +26,9 @@ scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root 
 
 𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra… ☑ ++ !!  
 
+𓋴 𓈎 𓂋 𓂡 scar (wound, injury)
+𓋴 𓈎 𓂋 𓂡 strike <> scratch
+
 𒂊𒆠𒆪 	e-ke-ku •ᵍ-kar-çu  
 𒂊𒆠𒆪 	to scratch  
 

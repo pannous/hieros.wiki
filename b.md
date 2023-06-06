@@ -45,3 +45,74 @@ yi syllabary:  1974 by the local Chinese government --
 𓃀 𓈙 𓂐 | spit | pështyj @ Albanian 
 𓊪 𓋴 𓎼 𓂐 | spit | بصق báṣaqa@Semit  
 𓊪 𓊃 𓎼 𓄑 𓀁 | spit | beżaq@Semit   
+
+
+b- 	
+
+ba = 𒁀
+bá (ba₂) = 𒉺
+bà (ba₃) = 𒌍
+ba₄ = 𒂷
+ba₅ = 𒅮
+ba₆ = 𒌑
+ba₇ = 𒈦
+ba₈ = 𒂦
+ba₉ = 𒁁
+ba₁₀ = 𒉼
+ba₁₁ = 𒅤
+ba₁₃ = 𒈨
+ba₁₄ = 𒉽
+ba₁₅ = 𒁇
+be = 𒁁
+
+bé (be₂) = 𒁉
+bè (be₃) = 𒉌
+be₄ = 𒁀
+be₅ = 𒆪
+be₆ = 𒉿
+be₇ = 𒉈
+bi = 𒁉
+
+bí (bi₂) = 𒉈
+bì (bi₃) = 𒉿
+bi₄ = 𒁁𒁁
+bi₅ = 𒉋
+bi₆ = 𒁀
+bi₇ = 𒆪
+bi₉ = 𒄴
+bu = 𒁍
+
+bú (bu₂) = 𒆜
+bù (bu₃) = 𒅤
+bu₄ = 𒇥
+bu₅ = 𒇧, 𒇥
+bu₇ = 𒆪
+bu₈ = 𒁔
+bu₉ = 𒁑
+bu₁₀ = 𒉽𒉽
+bu₁₁ = 𒌑
+bu₁₂ = 𒌋
+bu₁₃ = 𒅮
+bu₁₄ = 𒇡
+bu₁₅ = 𒉻
+bu₁₆ = 𒉌
+bu₁₇ = 𒅗
+ab = 𒀊
+
+áb (ab₂) = 𒀖
+àb (ab₃) = 𒀜
+ab₄ = 𒀔
+eb = 𒅁
+
+éb (eb₂) = 𒌈
+ib = 𒅁
+
+íb (ib₂) = 𒌈
+ub = 𒌒
+
+úb (ub₂) = 𒂠
+ùb (ub₃) = 𒀚
+ub₄ = 𒇥
+ub₅ = 𒀛, 𒀚
+ub₆ = 𒀙
+
