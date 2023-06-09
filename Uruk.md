@@ -19,6 +19,7 @@ Notably the technological progress of Egypt is more closely linked to [[Elam]] t
 The sacred quarter of Eridu, site of the main monumental structures of the Ubaid period in Lower Mesopotamia, is poorly known for the Uruk period though Uruk Period pottery was found there.
 
 # Uruk world system
+
 [𓊖](𓊖) [[𒆠]] enclave quarters 
 [[𓊕]] town 𐍄𐌿𐌻𐌲𐌹𐌸𐌰 tulgiþa ma[[don]] [[[medina]] 
 [[𓈇]] tawi ظوحي tawahi 

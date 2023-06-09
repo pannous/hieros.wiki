@@ -4,8 +4,7 @@
 
 𒄷𒋛 U5 "wood" 
 
-𒈬 MU
-
+𒈬 MU 木 mù "wood"
 
 𒆧𒌅 qiš-tu | wood   | কাঠ kath 𓐍 𓆱 𓏏 #ḫt koad koɨd kwɑːt ᶜwood  
 𒆧𒌅 qiš™   | wood   | خَشَب ḵašab ≠ 材 cái  

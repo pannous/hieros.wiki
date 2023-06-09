@@ -1,4 +1,4 @@
-𒃻𒉆𒈠 šá-nam-ma someone se[[name]]
+𒃻 𒉆𒈠 šá-nam-ma someone se[[name]]
 𒃻𒉆	šánam #šumšu something #mimma
 𒃻𒈾𒈨 šáname something niĝname (sic) 𒉘𒀀𒋫𒈨𒀀	 aĝ₂a-ta-me-a anything	 	
 

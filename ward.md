@@ -1,6 +1,6 @@
 𓀸 ward < [[guard]] 𓀸 𓐍 𓏏 𓏛 𓏥
 
-[[𒌨]] ᵛUR [[vir]]
+[[𒌨]] ᵛUR [[vir]] 𓀀 man
 
 [[𒌨]] ᵛUR вардо vardo ward "servant"
 

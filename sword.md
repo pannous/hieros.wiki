@@ -5,6 +5,8 @@
 𓊃 𓆑 𓏏 𓌪 | sword | ϫⲟⲣϯ knife, sword
 𓎡 𓆑 𓏏 𓌪 | gash |  
 
+𒄈 ĝir [[GER]]™
+
 𒄈 ˢĝir₂ 𓋴 𓂋 𓈎 𓏏 𓆫 scorpion
 𒄈 ˢĝirᵈ [[sword]] razor
 
