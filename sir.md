@@ -2,10 +2,18 @@
 
 𒀭𒌋𒌋 𒀭𒉽 Azur Mazda see Mars ≈ 𜑰𜎐𜎅 Šimut 𒀭♂ •Sir Martʰ
 
+[[𓇓]] shar
+
+𓊃 𓇋 𓀀 Sir [[man]]  ⇔ senior зæронд zærond [[old]] [[gero]]nt  
+
+[[𒉪]] šer sir "lord"  
 [[𒋓]] ŠIR ≈ 
-[[𒁍]] SÍR 𓋴𓂋𓏮𓃱 "great"
+[[𒁍]] SÍR 𓋴 𓂋 𓏮 𓃱 "great"
 [[𒋤]] <> [[𒈲]] serpent  
 [[𒂔]] zir
+[[𒊕]]𒀸 SAĜʳ ᶻSieger 𓋴 𓇋 𓎛 𓃶 "noble" 𒉌𒍝𒀠 zal
+
+𒉣 NUN 𒉪 难男 nan: strong  2. zil, ṣil Teil share 3. 𒉪 šer 𒉣 NUNᵇᵃˡ noble
 
 [[Vesir]] Æsir असुर asura Ahura 
 
@@ -16,13 +24,12 @@
 
 𓋴 𓆼 𓄿 𓅱 𓀁 | remember | זָכַר zakhár secure store <> ז־כ־ר z-k-r "male" ?
 
-𓊃 𓇋 𓀀 Sir: man  
+𓊃 𓇋 𓀀 Sir: man 
 𓊃 𓀀 𓏤  sir: some man someone  
 𓊃 𓆰 𓏤 sir: man  
 𓊃 𓇋 𓏤 sir: man  
 𓊃 𓏤  sir: man (𓊃 [common](common)er > human )  
 
-𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]] [[gero]]nt  
 
 # 𓅭𓇳
 𒇽𒋗𒌓𒊕 | ˢEunuch | ⲥⲓⲟⲩⲣ siour סָרִיס sarís 𒌓 / ☼ / 𓅭𓇳 sir zar !? (  𒋗𒌓 cheiro/sū́ra/सूर ) 

@@ -81,7 +81,11 @@
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
 𓈙 𓈗 𓇳 | Summer (season) | #šmw “Harvest” ShaMarRa summer schumera ☑ [[𒌓]] Shamash  
 𓆄 𓅱 𓇳 | sun, sunlight | shuin / [[sun]] ray + / [[shine]] ⇔ [[swine]] (rhyme)  
-𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / shade ☑  
+
+# sun shade
+𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / 𓋺 shade ☑  
+𒆳𒁕𒆪	šad-da-ku shade, shadow  
+𒄑𒀭𒊨	ĝeš-an-dul₃	ĝešandul	"tree shade" 
 
 # 𓇳 rad 🔴 red
 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ερυθρό erythró [[red]] <> Eritrea erotic

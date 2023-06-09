@@ -7,5 +7,14 @@
 
 𒍨𒌈	haš₂tum ⲟⲩⲁⲑⲛⲓ "hole" ↔ ⲟⲩⲱⲧⲃ 
 
+𒅅	ĝal₂ খুল khul "to open" 
+
+囗 kouᵃˡ hole "opening"
+
+囗 kouᵃˡ Kehle "mouth"
+
+囗 kou kʲap@Luri Klappe "mouth"  
+
+囗 ≈ ㅂ ≈ 𓎟 Kuhle 𓎡 ⇔ [[gurgel]]
 
 

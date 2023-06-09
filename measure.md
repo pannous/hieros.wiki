@@ -7,6 +7,9 @@
 𓏠 𓈖 𓇋 𓏋 | jar, measure of capacity | ⇔ mina  
 𓏠 𓈖 𓏴 𓏌 | jar, measure of capacity | many [[Menge]]®  
 𓈖 𓍇 𓏌 𓁹 | see, sea | nadzar ⇔ measure ?  
+𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance | #mjḫꜣt [[measure]] Mathat <> MAß ⲙⲁϣⲓ muwazana
+𓍝 𒂟 scales 𒂟 sig₅ 𒄑𒂟 ĝeš rin₂
+
 
 موسوعة  mawsūʿa encyclopedia ⇔ **measure** / width / **wissen**  
 https://en.wiktionary.org/wiki/%D9%88_%D8%B3_%D8%B9#Arabic  

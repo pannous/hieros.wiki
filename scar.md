@@ -46,3 +46,5 @@ scrape > [[carve]] Kerbe PIE *gerbʰ- ⇔ [[craft]] engrave
 𓈉 𓏏 𓏤 Karst  
 
 ⇔ [[curve]]  
+
+𒄑𒃡	ĝeš ur₃	ĝeš ur	to harrow	ʰur₃ harrow		#šakāku #maškakātu 

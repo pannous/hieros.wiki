@@ -2,6 +2,11 @@
 [[𓂺]] Sperma semen essence  
 𔑰 de donkey < 𔑯𔑱𔑲 te tête ⇔ dick  
 
+𒈬 MUˡ male <>
+𒈬 MUˡ "mule" 𒄑𒐈 penis
+
+𒄑𒐈 ĝeš Geschlecht 𒄑𒐈𒆕	ĝeš₃du₃	copulate
+
 [𓂹](𓂹) Ständer 󳢈 󳢉 󳡫 󳟼 󳟽 󳟾 󳟿 󳛦 󳛧 󳛨 󳛩
 [[𓁤]]  
 

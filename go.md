@@ -1,6 +1,10 @@
 [𓂻](𓂻) courir ⇔ [[circle]]  ח-ג-ג chag ⇔ [[go]]  
 [[𓁹]] OKU- [[ge]] 𐌲𐌰  
 
+𒁺	ĝen gehn gehen "go"
+
+𒈠 ma [[march]]
+
 𒅍 ;𒂵𒋃	 gaĝ x (IL₂ );ga-aĝ₃ gaĝ /Gang/ 'going'	to carry	#našû 
 𒂵𒈾;𒃷	ga-na;gana #gana 	go-now!	come on!
 

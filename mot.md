@@ -2,6 +2,8 @@
 𓌃 𒄷𒄭𒌅 	mut-tu Mast®  
 𓌃 𒄷𒄭𒌅 	mut-tu “a pole” Marterpfahl?  
 𓌃 𒈬𒁺𒇻 	mu-du-lu “a pole” ⇔ ma.tall?  
+𓌃 𒈬𒈬𒌓𒊒	mu-ud-ru	scepter
+𓌃 𒉺 "scepter"
 
 ? 𒈠𒆪𒌅 	ma-ku-tu 	pole , post, staff  
 

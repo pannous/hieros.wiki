@@ -11,6 +11,8 @@
 [[𓆄]] in  𓈙 𓆄 𓅱 𓀭 Sky / air
 [𓊪](𓊪)[𓏏](𓏏) 𓇯 𓀭 Sky Father Petrus St. Peter proto Ptah
 
+αἴρω aírō ἀείρω aeírō erect "raise"
+
 𓊡 𓅱 𓈒 𓏥 | air
 
 ALL COMBINED in

@@ -244,3 +244,12 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque @ 𓃟 𒂄 ?
 
 𓇗 Music 𒊩𒍠 mi₂za₃ frequent [[reverse]] form of 𒍠𒊩 za₃mi₂ 
+
+𒉡 NU -ner in 𒉡𒊬 gardener [[reverse]]
+
+# reverse 𒄑
+𒄑 IS s- prefix <> -os suffix  [[reverse]]
+
+𒄑𒁔;𒄑𒁖;𒄑𒁓 {ĝeš}par{ĝeš} βρόχος (s)brókhos
+
+𒄑𒋗 šu{ĝeš} shackles

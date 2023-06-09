@@ -2,6 +2,24 @@
 
 𒅖𒈠𒀀 ʰiš 𐌷𐌰𐌿𐍃 hörs "hear" 𓄔  
 
+𒄑 ʰiš 𒄑 ≈ 𓂈 in 𒄑𒇲 listen 𒄑𒌇 hear
+
+𒄑𒌆𒉿𒊑	IS-tu₂…  'istamaʕa اِسْتَمَعَ [[make]] hear
+𒄑𒌆𒉿𒊑	IS-tu₂  l'isten listen 
+𒄑𒌆𒆕 to listen
+𒄑𒌆𒋧 to listen
+𒄑𒌆𒃻 IS-tu₂-ĝar ʔaṣḡā أَصْغَى "listen"
+𒄑𒌆𒉿𒂷𒂷  geštu₂ga₂ga₂ <> 𒄑𒌆𒁺 
+
+𓋴 𓆓 𓄔 𓅓 #sḏm istamaʕa اِسْتَمَعَ "listen" @ Stimme “voice” στόμα stóma “mouth”
+
+sent ⇔ sondieren  
+<?> σημαίνω(sēmaínō) sema:sign/[mano](mano) <?> σχῆμα (skhêma, “form, shape”  
+
+
+to listen, to ponder 	
+𒄑𒌆𒆕	ĝeštug₂du₃	ĝeštug du	to listen	l'ʔaṣḡā أَصْغَى‎ 
+
 𓃹 𐌷𐌰𐌿𐍃𐌴𐌹𐌽𐍃 Hasens hassu; ʰuznu; ʰuznu; "hear" 𓄔 ⇔ hare 𓃹  
 
 𓄔 аҳара ɑħɑrɑ a'hear < 𓇥𓂋𓆓𓄔 Ohr < yuri <  ყური qˀuri ყერი q̇eri Gehör, Ohr  
@@ -71,10 +89,16 @@ deprecated:
 𓋴 𓆷 𓄿 𓀃||pray (to)|spähen ⇔ spy  
 𓋴 𓃀 𓇋 𓀏||rebel|spy s'bassa ⇔  𓋴𓂸𓏏𓄔 ⋍ spitzel ?  
 𓋴𓅓𓂸𓏏𓄔 Szameit? Schmidt esprit  
-𓋴𓅓𓂸𓏏𓄔 > чу́вам (čúvam) ⇔ Schwanen? 𓂸  
+𓋴 𓅓 𓂸 𓏏 𓄔 > чу́вам (čúvam) ⇔ Schwanen? 𓂸  
 sent ⇔ sondieren  
 <?> σημαίνω(sēmaínō) sema:sign/[mano](mano) <?> σχῆμα (skhêma, “form, shape”  
-<?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 (stibna, “voice” στόμα (stóma, “mouth” Stephane phone > stumm!  
+<?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 stibna, “voice” στόμα stóma, “mouth” Stephane phone > stumm!  
 
 
 102	to hear	*klew-o-	Klang clever<claw? Kluft~votze		klevet	klywes	clywed	cluin, clois,cluinn	cluin, clasht	
+
+<?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 stibna Stephane phone > stumm!  
+
+𒄑𒌆𒉿𒊑	geštu₂ l'isten l'istamaʕa اِسْتَمَعَ @ Stimme
+
+𓋴 𓅓 𓂸 𓏏 𓄔 > чу́вам čúvam ⇔ Schwanen? 𓂸  

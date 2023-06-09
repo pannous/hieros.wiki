@@ -106,6 +106,9 @@ TR/DR persian R1b branch
 # ⲃⲱ bush birch Borkum 𐌱𐌰𐌲𐌼𐍃 Baum
 ⲃⲱ ⲛ'ϫⲱⲓⲧ [[olive]] tree
 
+𒄑 [[bu]]IS 𓃀 𓍢 𓇩 𓋴 𓆭
+𒄑 bush in 𒄑𒃶𒈾 bukānu pestle
+
 迫 praːɡ "press" > 木白	 cypress 柏 bǎi bò	 BAUM BOREAL birch  
 
 # bow
@@ -159,3 +162,8 @@ Mongolian: мод mod > wood 木的
 𓋴𓆭 ash 𒀀 𒌁 eša "a fine flour" ⚠️
 
 𒄑 𒁾𒊏𒀭	ĝeš'dub-ra-an	ĝunᵈiperⁿ juniperⁿ dubran	𐎄𐎔𐎗𐎐 dprn	#daprānu 
+
+𒄑 IS in 𓋴 𓆭
+𒄑 ᴴEC Hecke hedge  
+𒄑 IC in 𒄑𒋀 ᵃˡic-šeš عِرْقْسوس ᵃˡʕirgsūs licorice 
+𒄑 •IRC / •IRG? ^^ birch

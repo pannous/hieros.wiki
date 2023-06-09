@@ -1,4 +1,4 @@
-# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] )  
+# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] )
 
 𓈖 𓆓 𓇋 𓇋 𓏏 𓅪||baseness|√nieder нис- nis- ⇔ neigen ⇔ nichtig? [[𓂜]]  
 𓈖 𓈋 𓇋 𓇋 𓏏 𓄃||baseness|√nieder (voll 𓈋 dwl < der )  
@@ -21,6 +21,8 @@
 𒈈 #nadû 	𓀒 nieder(werfen) 𒈈 gurud 𒉩𒆠 gurud2 	𓀒@ground 𒉩  
 
 𓂧 / 𒁀 as article for 𓈖 𓎼 𓄔 𓀀 nigher [[dwarf]] nichtig √nieder 𒀭𒍝 anca 𓂜 [[anti]]  
+
+𒈿 nud 𒄷𒈿 nuˣ √nieder "lay down; lie down; be ill"
 
 𒀜𒁲  ad-di  addi  
 𒀜𒁕𒀀 ad-da-a addâ "under"  

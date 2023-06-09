@@ -120,3 +120,5 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 𓃀 𓏮 𓄿 𓏲 𓏮 𓀢 Pro… Boss 𒍀  ᵇušum #bašmu "first and foremost; noble;" #ašaredu erst aristo  
 
 𒀀𒊏𒍪;𒁺𒍪;𒊏𒍪	a-ra-zu;ra₂zu;ra-zu	supplication	ᵖarazu	про́сьба prósʹba  
+
+𒉽𒋀;𒉽𒂊𒋀	pa₄-šeš;pa5-šeš	pašeš	foremost	prosis first 		#ᶠašarēdu ᶠersteres

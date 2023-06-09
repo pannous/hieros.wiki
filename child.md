@@ -188,3 +188,8 @@ abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reve
 
 # Junge youngel
 𒆥 KIN 𐌾𐌰𐌽 𒆥𒄄𒀀 (𒇽lu₂) kiĝ₂gi₄a kiĝgia Gänger гоне́ц gonécᶥ Küngel ᵞangel ἄγγελος ʰángelos "messenger" <> Kunde
+
+
+σκύλαξ skúlax ≈ child "cub"
+
+𒌉 TUR > 𒊊𒌉 төлкө балаһы tölkö balahı "cub" 𒊊 PIRIĜ > balahı 

@@ -41,7 +41,9 @@ Pinikian / Piniker := Follower of the Phoenike (Pinikism?) religion:
     4. phoenix, the mythical bird derived from Egyptian mythology  
     5. (music) A guitar-like instrument invented by the Phoenicians  
 
- ფინიკის პალმა piniḳis ṗalma фи́никова fínikova φοῖνῐξ bu.nix 𐀛 ni 𐘝 NI νικύλεον نَخْلَة naḵla 𒄑[[𒊷]]
+ფინიკის პალმა piniḳis ṗalma фи́никова fínikova φοῖνῐξ bu.nix 𐀛 ni 𐘝 NI νικύλεον نَخْلَة naḵla 𒄑[[𒊷]]
+
+𒉾 peš₂ figs φοῖνῐξ phønike 𐘝 NI 𐀛 ni 𒃻 nig̃₂ in 𒃻𒉾 𒃻𒄃 Nager
 
 Interestingly almost all forms are already present in Linear-B  
 𐀡-𐀛-𐀑-𐀊 po-ni-ki-ja phoenix  

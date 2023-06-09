@@ -120,3 +120,8 @@ animals of the steppe (Sahara)
 𒈦𒀲	maš-anše  𓏠 𓈖 𓃒 مواشي mawaši "cattle" 
 
 𒂗𒍥	en-zid	enzid	lead animal	
+
+
+𒄷 ᵗḪUʳ 𓅂 tywʳ 𒋻𒊒 tarru ܛܝܪܐ ṭayrâ طَائِر ṭāʾir طير ṭīr = bird [[Tier]]  in
+𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉡𒌝𒈠𒄷 nu-um-ma numma 𓅂 
+𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉢𒉢𒁓𒁓𒄷𒄷	numma 𓅂

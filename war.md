@@ -21,6 +21,10 @@ war < guerre vs [[part]] separation 𒋛𒄭
 
 𒀞 taḥas  𓐮𓌕 τόξε [[𒋾]] [[𓂚]] 𓄝 𓀎 𓌓 𓌔 𒉼  
 
+# fight
+𒁍 buʳ боротися borotisja "fight" <> [[war]] battle
+𒁍 púˡ παλεύω palévo πολεμάω polemáo "fight" (with pole?)
+
 # Thor < Thunder 𓇱
 
 𔓢 Thor in 𔖖𔓢𔕙𔖪𔗔 {Thor}hu.za(sa₁) Tarḫunz Tarhuntᵒˢ "hunter" (stem: Tarḫunt) ⇔ Naḫunte  

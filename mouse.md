@@ -6,7 +6,11 @@
 
 𒉾 ποντικός pontikós pelė (lt) f, pelėnas m  
 
-𒉾 •µuš μῦς mûs mouse مشک mişk ми̏ш mȉš  [[µ]] ambi  
+𒉾 •µuš μῦς mûs mouse مشک mişk ми̏ш mȉš  [[µ]] ambi   𒉾 ≈ 𒈠 !
+
+𒉾 𒈠 𒈬𒈠 𒄑𒈠 "fig" 
+
+𒉾 peš₂ figs φοῖνῐξ [[phoenix]] phønike 𐘝 NI 𐀛 ni 𒃻 nig̃₂ in 𒃻𒉾 𒃻𒄃 Nager
 
 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 shrew | #humşīru 𒈝𒋛𒊒 
 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 shrew | #humşīru ha.mouse{Tier}

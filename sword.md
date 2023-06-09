@@ -5,6 +5,9 @@
 𓊃 𓆑 𓏏 𓌪 | sword | ϫⲟⲣϯ knife, sword
 𓎡 𓆑 𓏏 𓌪 | gash |  
 
+𒄈 ˢĝir₂ 𓋴 𓂋 𓈎 𓏏 𓆫 scorpion
+𒄈 ˢĝirᵈ [[sword]] razor
+
 # 𓌜 scimitar <> [[mace]] [[machete]] [[Messer]]
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword, machete | ⲙⲁⲭⲉⲣⲁ 	μάχαιρα mákhaira 𐃉 мечь mečĭ meč mæki 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis "sword"
 

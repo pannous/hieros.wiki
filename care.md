@@ -10,6 +10,8 @@ care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]
 
 𓐍 𓇋 𓇋 𓀔 gyerek chired [[child]] ⇔ [[care]] chérie  
 
+𒄊 ĝiri₃ 𒄌 ĝiri16 [[care]] of ( 𒈨𒊑 ᵍme.ri ) under the authority of someone; via, by means of
+
 𒆠 core  𒆠𒅕 kir heart 𒆠𒉘 [[care]] "love" 
 𒆠𒉘 kiʳaĝ 𒆥 kiĝ₂ каха́ць kaxácʹ "to love" 
 𒆠𒂵𒉘   ki-ga-aĝ₂

@@ -17,4 +17,4 @@
 𒆳𒄀𒄷 	kur-gi  mušen  kurgi "goose"
 𒆳𒄃𒄷 	kur-gi16 mušen kurgi "goose"
 
-
+𒈬 ĜU 𒄑 GEŠ 𒄷𒋛 "wood" <> goose

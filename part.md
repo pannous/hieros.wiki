@@ -8,6 +8,10 @@ IE *part- 'to divide' > separate <> [[break]]
 [[𒌍]] ba3 part  "half; thirty" šalāšā  
 [[𒈦]] ba7 ≈ 𒁁 part  "half; thirty" Akk. bāmtu; mišlu;  
 [[𒁇]] bar ≈ 𒁁 𓃀 𓂾  
+[[𒉻]] PAD paṭ [[part]] break, pierce into bits [[𓄋]] 
+[[𒉻]] PAD paṭ "portion" 
+[[𒁍]] púʳ in 
+[[𒉽]] pa₄ 𒉽𒂊 pa5 𒉽𒅖	pa6	par	parit @Malay "(small) canal, irrigation ditch" <> Bach փոս pʿos
 
 𒈦 MAŠ ≈ 𒈦 mišlu "half" 𒌍 ba3 𒈦 ba7 𒁇 bar part  
 

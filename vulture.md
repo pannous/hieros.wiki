@@ -15,6 +15,9 @@ Aelian describes the aegypius as "halfway between a vulture (gyps) and an eagle"
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar نَظَر naẓar nazar (Semit, Turk, Malay!)  נשר nesher  
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar nattoraliusaq ⇔ nattoralik (“eagle”) @ Greenlandic  
 
+𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉡𒌝𒈠𒄷 nu-um-ma numma 𓅂 [[tier]] 
+𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉢𒉢𒁓𒁓𒄷𒄷	numma mušen 
+
 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 | Nekhbet | •necro-ba'at  
 
 𓇑 𓃀 𓏌 𓏏  
