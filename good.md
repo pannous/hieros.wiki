@@ -3,9 +3,26 @@
 𐀁-𐀄	ᵍe-u good
 𐀁 -𐀄	ᵍe-u good
 
+
+Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
+
+𓋴 𓇋 𓎛 𓃶 saḫa sacret "good" <> 𓋴 𓆼 𓀁 זְכַרְיָה zəḵaryā
+
 𓋴 𓇋 𓎛 𓃶  noble, good ≈ [[goat]] 贵族 guìzú “noble”  
 
 𓋴 𓄤 𒋢𒋻𒌅 su-qut-tu  "beautiful" 𒋻 qut ≈ gut 𓄤 [[good]]  
+
+
+
+𒆗 sag8 sweet, good
+𒊷 sag9 sweet, good
+𒅆 sag₁₀  sweet, good
+𒅊	sag12 sweet, good
+𒆂 šeg₁₀ sweet, good
+
+𒆗 𒊷 𒅆 𒆂 𒅊 #sag	(to be) good, sweet, beautiful; goodness, good (thing) 	
+
+𓊃 𓈙 𓆸 sweet swag sehr-gut
 
 𒆯 KU7 / KUD good  
 𒄞 GUD 𒋭 good #LAL  
@@ -189,3 +206,17 @@ good vs mean
 𒌋𒌋 #tappû 𒋰 𒈫 𒐖 𒌋𒌋 "man" companion companion, partner  man 2ⁿᵈ  
 
 𓁦 𓋬 𓐒 󴠭 matis@Celtic maat  
+
+𒊓	sa	sa	lexical entry 	Sache 
+
+𒐼𒂵 ŠA-GAⁿ Sachen "goods"
+𒐼𒂵 ŠA-GAᵈ "the Goods"
+//////////////////////////
+𒁇𒋗𒅅	bar-šu-ĝal₂	baršuĝal	property 	pro.sache property 			property
+𒃻𒄘𒈾	niĝ₂gu₂na	šáguna niĝguna (sic)	utensils	šáguna Sachen		#unūtu 	utensils
+𒃻𒅅𒆷	niĝ₂gal₂la	šáĝala niĝĝala (sic)	possessions	"𒐼𒂵 ŠA-GAⁿ Sachen ""goods"""		#maršītu 	possessions
+𒃻𒄘𒈾	niĝ₂gu₂na	šáguna niĝguna (sic)	tribute, rent, tax	"šáguna Sachen ""goods"""		#biltu 	tribute
+𒃻𒄀𒈾;𒃻𒄀𒈾	niĝ₂gi-na;niĝ₂gen6-na	šágina niĝgina (sic)	truth	Sachen ≈ facts ( Sachlage )		#kīttu 	truth
+𒃻𒊬	niĝ₂sakar	šásakar niĝsakar (sic)	tool	…sakar Sache		#išqarrurtu 	tool
+𒃻𒋗	niĝ₂šu	šášu niĝšu (sic)	goods	šášu Sachen (cheiro)		#būšu 	goods
+𒃻𒋗𒅅	niĝ₂šu-ĝal₂	šášuĝal niĝšuĝal (sic)	goods 	šášu Sachen (cheiro)			goods

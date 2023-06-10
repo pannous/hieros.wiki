@@ -11,6 +11,9 @@ ride ⇔ Reck reçeᵇ ⇔ ridge rigga rig (“to rig a horse”) rüsten@Ross h
 𒊏𒆠𒁍 	ra-ki-bu Recke[Bur]  
 𒊏𒆠𒁍 	rider  
 ⇔  
+𒁺𒃮 ra₂gaba rider, messenger
+𒊏𒃮 ra-gaba rider, messenger
+⇔  
 𒊏𒅗𒁍 	ra-ka-bu reçe ⇔ ride  
 𒊏𒅗𒁍 	mount, to ride  
 ⇔  

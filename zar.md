@@ -1,6 +1,6 @@
 [[zar]] => [[shar]] <> [[sir]] 
 
-King < •cunki < 𒋢𒌦𒆠𒅕 zunki®  > 𒋛𒃻 SIGAR 𒋢𒄊 sugìr > •zuğir > zar > šarrum "king"  
+King < •cunki < 𒋢𒌦𒆠𒅕 zunki®  > 𒈗	saĝ₄ 𒋛𒃻 SIGAR 𒋢𒄊 sugìr > •zuğir > zar > šarrum "king"  
 
 𒌋𒌋 Puzur in 𒌋𒌋𒀭𒈹𒂞 Puzur Šušinak  
 𒅤𒊭 Puzur in 𒅤𒊭 𒀭𒈹𒂞 Puzur Šušinak <> 𒉺𒋼𒋛𒃻 PA.TE.SI [[Ensi]] 

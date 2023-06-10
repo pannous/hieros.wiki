@@ -4,6 +4,9 @@
 
 𓀒 ⇔ [[𓀢]] ≈ [[𒉩]]  
 
+𒃶 SAG₇ scatter, throw 𒉺𒃶	 sag₂ sag₃ strike (down)
+
+𓋴 𓐍 𓀒 | throw | 𒃶 SAG₇ scatter, throw
 𓋴 𓐍 𓀒 | throw | çekerden @ Zazaki  
 𓋴 𓐍 𓀒 | throw | •scrow 𒍏𒈫 ˢgurud  
 𓋴 𓐍 𓀒 | throw | •sqrt ≈ 𒈈 = 𒉩𒆠 ˢgurud 𒍏𒈫  
@@ -27,7 +30,7 @@
 
 𒍣 𒁍 se-sir s'throw  
 
-# Elusive  
+# Elusive
 𓈎 𓌙 𓏜 | create, carry out, throw | ok 𓈎:QR/TR   BUT inexplicible suffix/component:  
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) |  
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw | क्षिपति kṣipati  ⇔ 𓌳 sickle 𓋴 𓐍 𓀒 ⇔  

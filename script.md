@@ -122,3 +122,5 @@ The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?
 MU.SAR-ú  ši-ṭir  MU-ia  
 im-scrúve šcriṭir namu'ia 
 an inscribed object bearing my name 𓇑
+
+𓋴 𓆼 𓀁 זְכַרְיָה zəḵaryā זכר "remebered" 𓋴 𓇋 𓎛 𓃶 saḫa sacret "good" <> scribe script

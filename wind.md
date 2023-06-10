@@ -246,3 +246,6 @@ rızgar @ Zazaki
 𒆳 kur 𒅂	kir5	east; easterner; east wind
 𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT "storm wind/cloud" 
 𒈬𒊒 	mu-ru 𒈨𒄷 	me-ḫu 𒅎 muru₃	𒅎 𒂂 muru9 mist <> cold mistral @ 𒂈 MIR "north" 𓎔 𓈗 #mḥʳ
+
+# winter <> storm
+𒁇 𒈻 𒈹 𒀀𒈹 𒀀𒈹𒁲 𒈜 𒊺𒉣𒉣 𒍝𒈹𒁲 𒆒	sed₄ sed sed6 še₁₂ še₁8 še₁₁ še₁5 še5 šed5	sed	(to be) cold; to cool; winter	शीत śīta cold শীত śit winter cít содо sodo NE-Caucasian sad;)	+++	#kāşû;kuşu;kuşşu 

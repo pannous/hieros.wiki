@@ -8,7 +8,7 @@
 𓎙 𓂧 𓏌 𓏥 | fat | ձեթ jetʿ  
 𓎙 𓂧 𓏌 𓏥 | fat | ϧⲟⲧ ↔ ϧⲑⲁⲓ , ϧⲟⲑ ↔ ϧⲑⲁⲓ  
 
-𓄞 𓂧 𓐏 | fat | زَيْت zayt   
+𓄞 𓂧 𓐏 | fat | زَيْت zayt ≈ Scheide  
 
 ϧⲟⲧ ↔ ϧⲑⲁⲓ 	 to be fat  
 ϧⲟⲑ ↔ ϧⲑⲁⲓ 	 to be fat  

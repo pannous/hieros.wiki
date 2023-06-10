@@ -6,7 +6,7 @@ care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]
 [[𓂋]] à according [[preposition] : to, of, …  
 [[𓐍]] 𓂋  care(of) [[preposition] :  with, near, under (a king), speak (to), by (of agent)  
 [[𓏌]] 𓏤 'o'  (masc. pl.) of, belonging to  ⇔ [[𓂋]] care  
-[[𓌨]] ground  
+[[𓌨]] ground cêr 
 
 𓐍 𓇋 𓇋 𓀔 gyerek chired [[child]] ⇔ [[care]] chérie  
 

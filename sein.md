@@ -7,6 +7,8 @@ Sein < gene 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺
 [[𓃹]][[𓃺]] Being < 𒂗 [[𓆤]] 𓆥  
 [[𓆑]] [[𒁉]] Be Being, Es Bist  
 
+𒅊 𒊺  𒍢  se₁₂ še ze₂ sei zooᵒⁿ sein hausen "live , dwell"  ‘plural stem’
+
 𒅁𒁀𒋛  ib-ba-si be/sei
 𒁀𒀾𒋢𒌑 ba-as-su-u2 was/sei / were 
 

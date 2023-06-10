@@ -16,6 +16,7 @@ weave webend < υφαντής yfantís < 𓎛 𓃀 𓋴 𓋳 ὕφασμα **hú
 𓋴 𓐍 𓏏 𓌦 | weave | < сотка́ть sotkátʹ > kutoja ткать …  
 𓋴 𓐍 𓏏 𓍢 | weave | ˢcord γέρδιος gérdios > 𒆤 KIT Kittel kutoa “weave”  
 
+𓋴 𓐍 𓏏 𓍢 | weave | 𒉺𒃶	sag₃ сотка́ть sotkátʹ strike <> 𒉺 beat sag₂ "weave"
 
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
 

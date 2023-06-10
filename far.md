@@ -11,6 +11,10 @@ rn
 𒊑𒁶 ri-kim requiem "passage" <> far reach
 𒁶𒊑 gim-ri gimri 𓇥𓂋 gemære "extend"
 
+𒊑 RI remote 𓍯 𓄿 𓈐 far 
+
+𓎛 𓁷 𓂋 𓈐 հեռավոր heṙavor "distant" يىراق yiraq מרוחק [me](ma)rukhaq reach
+
 
 ⲟⲩⲉⲓ , ⲟⲩⲏⲟⲩ (q)	 	be distant,far reaching
  ⲉ- 	 be far from

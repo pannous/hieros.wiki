@@ -1,3 +1,4 @@
+[[𒈦]] SA₉ semi 1/2 MAŠ meso "half; middle, center"
 [𓏶](𓏶) [[center]] 中忠心脏  
 [[core]] [[𓐍]][[𓂋]]𓏏𓏛𓏥𓄣 court heart [[𓄣]]  
 𓌨 [[𓂋]] core Kern ядро́ jadró центр centre [[Center]] середи́на seredína  

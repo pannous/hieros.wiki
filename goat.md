@@ -2,7 +2,8 @@
 
 𓋴 𓇋 𓎛 𓃶  goat ǧiḫ[[tier]] 
 𓋴 𓇋 𓎛 𓃶  noble, good ≈ [[goat]] 贵族 guìzú “noble”
-𓋴 𓇋 𓎛 𓃶  šľachtic "noble"
+𓋴 𓇋 𓎛 𓃶  noble 𒊕𒀸	saĝ-dil "single; noble"
+𓋴 𓇋 𓎛 𓃶  noble šľachtic "noble" sacret "remembered"
 
 𓃶 goat 𓋴 𓇋 𓎛 𓃶 good 贵族 guìzú “noble” god[[tier]] ǧiḫ™ 
 𓃶 goat 𓌡 𓏏 𓏮 𓃶 | goat | ≈ goad ≈ 𓌡 𓏤 𓂝 𓃶 | goat

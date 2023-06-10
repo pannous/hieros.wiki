@@ -110,3 +110,5 @@ NL7	[[𓈦]]	nome six, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱�
 𒂉 dur 𓈋 σφῦρα sphûra Spur, Rain (Feldrand) ridge <> die Rampe ≈ rump :
 
 𒂉 dur 𓈋 دُبْر dubr buttocks =>
+
+𓈋 double ᵈheap 𒅖𒁾𒁀	sahar-dub-ba	saharduba	rubbish heap 𒄸 HUB₂ heap 

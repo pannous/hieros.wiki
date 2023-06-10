@@ -83,6 +83,7 @@ F51C  𓄼
 F52 𓄽
 F53 𓄾
 
+𒊓𒃲  sa-gal  sagal body-part
 
 Eyen عين ʿayen  
 

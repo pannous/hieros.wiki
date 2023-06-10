@@ -57,3 +57,5 @@ https://en.wiktionary.org/wiki/marr_frym%C3%AB
 ء ذ ي	ʾ-ḏ-y[make] damage  
 
 مَهَارَة mahāra skill  
+
+süpürmək sauber-mach sweep

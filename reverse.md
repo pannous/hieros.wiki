@@ -11,6 +11,12 @@ See rotated / [[permuted]] words
 
 [[article]] as [[ortho]][[cul]] orthographic little orientation a'rotation markers see [[ma]]  
 
+𓏶 𒈦 meso : semi
+
+𒈦 SA₉[[ma]] ≈ 𒈦 [[ma]]SA₉ MAŠ
+
+𒈦 MAŠ meso SA₉ semi 1/2 "half; middle, center"  𓏶 𓅓 𓏏 [[mid]] 𓏇 𓏏 𓏮 𓏜 𓄟 Mitte 
+
 door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃  
 𓂋 𓅱 𓏏 𓊀 | door | • 𓊀 𓏏 𓅱 𓂋 [[door]]  
 𓂋 𓅱 𓏏 [[𓊀]] door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃 haurds ⲣⲟ™ [[𓉐]] [[ⲣ]]ⲟ •ports  

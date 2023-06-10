@@ -111,3 +111,8 @@ i-i-ti wāte waten "walk"
 𒄷𒄭;𒁁  mud;mud₂ 𒄷𒄭 dāmu "blood" reverse daMudama doubling
 
 𒅲𒅲𒅅	mumun-ĝal₂	mumunĝal	manaaja ಮಾಂತ್ರಿಕ māntrika "exorcist"
+
+𒁲𒁲 sa₂di sadug
+
+# dual r
+𒊕𒊬𒊬	saĝ mu₂mu₂ saĝ mu®	shimmer shime to shine	

@@ -12,3 +12,9 @@
 𒄯 𒁀 𒋗 	ḫur-ba-šu | horror fear  
 𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost  
 𓎛  𓁷 𓂋 ḫair-ob-arse | horror / fear  
+
+𒅖 ≈ 𒁀·𒋗
+
+𒅖 saḫar sehorror [[terror]] [[horror]]
+𒅖 saḫar the hor-frost
+𒅖 saḫar soil, earth, dust, dirt •sahara clay

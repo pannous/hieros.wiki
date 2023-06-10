@@ -12,6 +12,11 @@
 𓐡 𓇋 𓇋 𓏏 𓏥 | terror, dread, respect |  
 𓐡 𓏏 𓏥 | terror, dread, respect |  
 
+𒅖 saḫar sehorror [[terror]] [[horror]]
+𒅖 saḫar the hor-frost
+𒅖 saḫar soil, earth, dust, dirt •sahara clay
+
+
 𓈖 𓂋 𓅱 𓅐 𓀝 •ᵈnamrirw <> tmerr 𓏱 mort
 
 # [[article]]

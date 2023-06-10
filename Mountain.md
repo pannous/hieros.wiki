@@ -2,8 +2,7 @@
 [[𓈉]] TUR طُور ṭūr ⲧⲟⲟⲩ toou 𓈋 #ḏw ደብር däbr dağ tērag טוּרָא ṭūrā 𓈉  
 [[𓈉]] [[𒆳]] gairi ደብር däbr •dǧebr gebirge جبل gabal !  
 [[𓈉]] #ḫst •karst ≈ [[𒅖]] kuš7 mountain
-[[𓈉]] #ḫst خِطَّة ḵiṭṭa خطه xatte šat  
-
+[[𓈉]] #ḫst خِطَّة ḵiṭṭa خطه xatte šat 𒊓𒌅	sa-tu	satu mountain saddle [[𓈋]]
 
 𒅎𒈨𒊑 𒊭𒁲 	im-me-ri ša-di  ( 𓃵 𓈉 χίμαιρα šat #ḫst خطه xatte)  
 𒅎𒈨𒊑 𒊭𒁲 	mountain/wild sheep  

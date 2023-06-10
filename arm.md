@@ -10,7 +10,7 @@
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm  
 [[𓂠]] ⋍ 𓂋𓂝 [[𓏌]]𓂝 reach, reich, carry 𓂋[𓂞](𓂞) [[𒂵]] GA  又 YAD 𓂞 ⋍ 及 jí  
 [[𓂠]] ⋍ 𓂠𓏏𓉐 (trans)port bare offer  
-[[𓂦]] [[𒂅]] SAĜ sacred ⇔ 𓋹 sankh  
+[[𓂦]] [[𒂅]] SAĜ sacred ⇔ 𓋹 sankh 𒊓𒆪 sa.ku "arm" 
 [[𓂡]] [[𒀉]] [[𒂇]] gacan@Somali 𓎛 𓈖 𓂝 ϭⲛⲁϩ cnah ϭⲛⲁⲩϩ cnauh ⇔ Knauf Kante ≠ Schienbein  
 [[𓂡]] [[𒂆]] ṭa [[TU]] [[DO]] > 𓋴 [[Ɣ]]amma Γ Gamma ?  
 [[𓂡]] [[𒂇]] AGA Ecke arc [[𓊋]] agitate ע  

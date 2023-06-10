@@ -4,6 +4,9 @@
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  
 σοφός sophós “skilled, clever”  
 
+𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 [[sophie]] "intelligence"
+𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 саве́т savjét soviet "advice, counsel; resolution"
+
 𓋴 𓃀 𓇼 | scolars | sophists [[sophie]] ⇔  
 𓋴 𓃀 𓇼 | scolars | speakers speaking speech ⇔ savoir savant  
 𓋴 𓃀 𓇼 | scolars | specialist √spectate speculators [[script]] sophists  

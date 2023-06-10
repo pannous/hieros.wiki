@@ -1,6 +1,6 @@
 [𓈗](𓈗) marine maim 𜎐 𜎑 𜎎 "sea" "water" ⇔ 海 ≈ 每 meǐ  
 [[𒈝]] NUM 𓈖 nem λιμήν limḗn ≈ marsa (harbor)  
-[[𒈱]][[𒋞]] MUR7 	MURGU 𓌻 𓂋 𓈘 river, way  
+[[𒈱]][[𒋞]] MUR7 	MURGU 𓌻 𓂋 𓈘 river, way  𒋟 𒅆	se₁₁ se₂₈ <> sea / see
 [[𒈠]] MA®  
 [[𒈣]][[𒊏]] MAra = ship SI [[𒋛]]  
 [[𓌻]]  

@@ -14,3 +14,26 @@
 𓎛𓋴 > eis (kalt)  
 
 𓏜 ?  
+
+kar קַר 𒆳 [[kur]]de kürᵒˢ κρύος krýos
+kard > सर्द sard > शीत śīt студе́н studén శీతల śītala sed 
+kard > kalt > cold káw̄i' 
+cold > cools > #kuşu kuşşu 
+cold > koid > 차다 chada > sod:
+cold > sold > sod:
+𒈻 	sed "cold, cool, winter" शीत śīta cold শীত śit winter cít sad содо sodo NE-Caucasian 
+𒈹 	sed6 
+𒀀𒈹 	še₁₂ 𒀀𒈹𒁲 še₁₈ 𒍝𒈹𒁲 še₅ 𒊺𒉣𒉣 še₁₅ սառը saṙə "cold"  
+𒆒	 	šed₅  sajuk суук suuk #kuşu kuşşu 	cold
+𒈜 	še₁₁ 
+𒁇 	sed₄ 𒁇 bar barojil@Romani بَارِد bārid պաղ pał pale frigid frusen freezing frost "cold"
+
+# outlier
+sulking салкын salkın салқын salqyn суық suyq سوغۇق soghuq 
+# outlier
+kard <> кезьыт keźyt
+
+# cooling coon
+찬 chan ঠাণ্ডা thanda зі́мні (zímni
+
+हिम him @ himalaya
