@@ -1,4 +1,4 @@
-𒋛 SI® 𜒚 sa ≈ 𔒂 sar 𔒂 sú® “horn” qarnu [[𓄏]] corn ˢ[[horn]] ⇔ Kar [[𓆓]]  < 𒋛𒀀 ṭir  ⇔ 𓇮 𜐰 < [[taur]] 
+𒋛 SI® 𜒚 sa ≈ 𔒂 sar 𔒂 sú® “horn” ቀርን qarnu [[𓄏]] corn ˢ[[horn]] ⇔ Kar [[𓆓]]  < 𒋛𒀀 ṭir  ⇔ 𓇮 𜐰 < [[taur]] 
 
 𓈎 𓋴 𓌟 𓄏 𓄋  
 
