@@ -1,8 +1,15 @@
-𓃀 𓇋 𓎡 𓅅 | falcon < bilkon > #bjkᵒⁿ ბაზი bazi pistrik ფალკონი palḳoni bicht Harbicht beak ⇔ [[bird]] pick 
+𓅅 𓅃 𓅆 𓅇 𓅈 𓅉 𓅊 𓅋 𓅌 𓅍 𓅏 𓊿 𓅉
+
+𓅅 𓅃 𓎟 noble horus ≈ 𓅉 𓅃 𓋞 <> 𓋟 #nbw noblig
+
+𓃀 𓇋 𓎡 𓅅 #bjk बाज bājᵏ बाज़ bāz ბაზი bazi pistrik "falcon"
+
+𓃀 𓇋 𓎡 𓅅 bayk ≈ baλk ფალკონი palḳoni Falkeⁿ "falcon"
+
+𓃀 𓇋 𓎡 𓅅 | falcon |[[hor]]#bjk Harbicht ⇔ [[bird]] pick beak 
 
 𓃀 𓇋 𓎡 𓅅 𓊛 | falcon ship of the king | 'beak' prow bow Bug @ [[boat]] bark barkasse beakon
 
-𓅅 𓅃 𓅆 𓅇 𓅈 𓅉 𓅊 𓅋 𓅌 𓅍 𓅏 𓊿
 
 𒊨 šur₂ < 𓅂 tywʳ Tier 𒋻𒊒 tarru ܛܝܪܐ ṭayrâ طَائِر ṭāʾir طير ṭīr in  𓈺 = 𓎤𓃀𓅂𓊖 κίρκος kírkos
 
@@ -38,3 +45,5 @@
 𓎛 𓏏 𓂡 | stroke (of falcon) | hit!
 
 𓅉 | Falcon of Gold | 𓅅 noble  𓅉 ≈ 𓅃𓋞 <> 𓋟 #nbw
+
+𓅅 𓅃 𓎟 noble horus ≈ 𓅉 𓅃 𓋞 <> 𓋟 #nbw
