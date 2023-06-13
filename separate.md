@@ -81,3 +81,5 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 𒁔;𒁓	bur₂;bur 	buri ≈ free bur < √par™	#pašāru;šuparruru  separate
 
 𒄑𒊒	ĝeš-šub	ĝeššub	lot, share
+
+𒋛𒀧 siᵖil split slit < separate

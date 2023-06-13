@@ -114,5 +114,9 @@ i-i-ti wāte waten "walk"
 
 𒁲𒁲 sa₂di sadug
 
+𓉔 𓃀 𓉔 𓃀 𓍁 | knead | 𒋃 silaĝ < دَلَكَ dalaka @ duo-leg 
+
+
 # dual r
 𒊕𒊬𒊬	saĝ mu₂mu₂ saĝ mu®	shimmer shime to shine	
+

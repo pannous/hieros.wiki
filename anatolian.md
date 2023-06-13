@@ -1429,3 +1429,8 @@ kumanu "when" <> comme "as"
 The characters that are transliterated as -h- and -hh- have often been interpreted as pharyngeal fricatives [ħ] and [ʕ]. However, they may have instead been uvular [χ] and [ʁ] or velar fricatives [x] and [ɣ]. In loans to Ugaritic, these sounds are transcribed with <ḫ> and <ġ>, while in Egyptian they are transcribed with 𓐍 ḫ and 𓎼 g.[28] As both of these languages had pharyngeal consonants, the Luwian sounds are unlikely to have been pharyngeal. 
 
 A noteworthy phonological development in Luwian is rhotacism; in some cases, d, l, and n becomes r. For example, *īdi ('he gets') becomes īri and wala- '(die') becomes wara-.
+
+# GPT (todo:check!)
+𔖣 (U+145A3): This sign represents a quote marker in the Anatolian Hieroglyphs script. It is often used to indicate quoted speech or text.
+
+𔓝 (U+143DD): This sign represents a name marker in the Anatolian Hieroglyphs script. It is used to mark names or titles of individuals.

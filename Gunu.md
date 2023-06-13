@@ -26,9 +26,10 @@ In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](ht
 Identified variants of 𜏯 𜏱 𜏁 indicate that dots were (sometimes?) used as old gunu.  
 
 Not commonly counted as gunu forms:  
-[[𒅋]] ≈ 𒌈  
-[[𒉣]] NUN 𒀸𒁹𒁹𒁹𒁹 [[GUNU]] in 𒍪 ⋍ 𒄑·𒉣 𒀿 𒃷 𒅁 𒆱 𒈲  
+[[𒅋]] ≈ 𒌈 ≈ 𒀧 
+[[𒀧]] IL ≈ 𒀠 AL ⋅ ŠE 𒊺 
 [[𒊺]] ŠE 𒐑  
+[[𒉣]] NUN 𒀸𒁹𒁹𒁹𒁹 [[GUNU]] in 𒍪 ⋍ 𒄑·𒉣 𒀿 𒃷 𒅁 𒆱 𒈲  
 [[𒂡]] [[𒆟]] [[𒁈]]  
 [[𒊓]] [[𒂍]] [[𒆍]] [[𒁖]] [[𒂊]] 𒂍 𒂎 𒂏 𒂐 𒂑 𒂒 𒂓  
 [[𒋗]] šu ⇔ 𒁕 𒀉 𒆏 𒂆 𒆷 [[𒍠]]  
@@ -172,6 +173,7 @@ Hypothisis: 'S' modifier 𒀾 AŠ₂ 𒐺 ᵛáš
 𒁺 RE₆ > 𒁼 se'root 𒁼 šuršu (source) !  
 𒂆 AGA₃ ax > 𒂇 AGAˢ āšĝar axe  
 𒈠 MA ⇔ 𒈢 ma.ḫinzūru manzar manzana mazá maçã "apple" 
+𒋛 SI => 𒋜 saʳ sor  سرخ sorx “red” => 𓂧 cheir 𒋗 šu in 𓂧 𓈙 𓂋 𓅟 csar чер čer
 
 Hypothisis: add round 'R' sound? gunûr grunû ergonû ?  
 𒂵 GAʳ > 𒂶 gara₂ [[gunu]]  
@@ -182,6 +184,13 @@ Hypothisis: add round 'R' sound? gunûr grunû ergonû ?
 [[𒁺]]𒆦 => 𒁼  Saat => source  
 𒈠 MA ⇔ 𒈢 марь maŕ мар mar mer μῆλον mêlon mālum melon mollë alma "apple"  
 𒈠 MA ⇔ 𒈢 мурӯд murüd мыӏэрысэ məʼɛrəsɛ 𒄑𒈢𒈠𒁕	hašhurmada  جَّاص ʔijjāṣ madra mazá
+𒋛 SI => 𒋜 saʳ sor  سرخ sorx “red” 𓂧 𓈙 𓂋 𓅟 dsar csar чер čer
+
+for R Hypothesis see -[[er]] -ier verb suffix  
+
+Gunification may introduce an 's' or an 'r' in  
+[[𒂆]] AGA₃ ax  
+[[𒂇]] AGAˢ axe āšĝar  
 
 Hypothisis: Ⲡ ⲡ form
 𓃀 𓍢 𓇩  ⋍ 𓊪 𓅮 𓄿 ⋍ Ⲡ ⲡ [[bu]] [[pi]] [[π]] form (rare!)
@@ -195,11 +204,10 @@ Hypothisis: [[article]] al- ⲡ- -on
 𒈠 MA ⇔ 𒈢 alma / pōma "apple"  
 𒈠 MA ⇔ 𒈢 μῆλον mêlon "apple"  
 
-for R Hypothesis see -[[er]] -ier verb suffix  
+Hypothisis: [[article]] 𓂧 [[de]] das 𒋗 šu
+𒋛 SI => 𒋜 saʳ sor  سرخ sorx “red” =>
+𓂧 𓈙 𓂋 𓅟 das Rot desarᵗ dsar csar чер čer
 
-Gunification may introduce an 's' or an 'r' in  
-[[𒂆]] AGA₃ ax  
-[[𒂇]] AGAˢ axe āšĝar  
 
 -ier ≈ ill in  
 𒄄 gi₄ˡˡ ki₂ˡˡ kill  

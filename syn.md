@@ -1,5 +1,7 @@
 𓌢 𓈖 𓏮  
 
+[[𓊃]] sys [[syn]] … [[𓋭]] [[𓋉]] [[𓋊]] [[com]]
+
 [[con]]  
 
 [[send]] 𒈾𒋙𒉌 na'šuni™  bring (an/syn…)  

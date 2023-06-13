@@ -1,5 +1,7 @@
 # strong
 
+𓍊 mighty νεκτά in 𓍊𓎟𓆑 Νεκτάνεβις Nectanebis 
+
 𒆗 𒄥 𒄨 
 
 𒁺𒌦𒉡  ˢdu-un-nuᵍ strong ≈ 𒆗 𒉪 

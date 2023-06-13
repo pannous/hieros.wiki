@@ -37,7 +37,10 @@ marsh ⇔ march :
 
 𓋴 𓐍 𓏏 𓏮 𓂻 | run | skriet@LAT Schritt/scourt/escort courant scout correr  
 𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | Scots s'courtry  
+𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | sug™ 𒆹 SUG	reed-bed, marsh
 𓅓 𓂝 𓐍𓈖𓈘 | low meadows | [[marsh]] < ma.[[ground]]  
+
+𓋴 𓇐 𓏮 𓆰 <> swamp 𒆹	sug 𓆷 sedges 𓇓 𒃻 šá  
 
 𓆞 𓄿 𓏏 𓈇 | marsh |  ?  
 

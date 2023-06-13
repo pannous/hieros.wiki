@@ -1,6 +1,8 @@
 𒋆 šimᵃˡ : smell, scent, aroma ⇔  
 𒋆 RIK RIQ Riech reek geruchs- erešu @ 𓂉 raš 𒅕 ir 𒆜 ir7 iro.ma ?
 
+𒋛𒅎 si-im 𒉆	sim	"smell, sniff"
+
 𒂊𒋛𒉡 	ᵍe-se-nu  
 𒂊𒋛𒉡 	to smell  
 

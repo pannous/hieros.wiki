@@ -10,3 +10,7 @@ see [[KUR]]
 [[𒆡]] KI x BAD  𒁁  
 [[𒆠]] KI®  
 [[𒋼𒀀]] ⋍ 𒋼𒀀 = 𒋼 𒀀  
+
+
+𓈎 𓂋 𓏏 𓂂 | depression, hollow place | Grotte  
+𓈎 𓂋 𓂋 𓏏 𓂂 | cavity | խորշ xorš חור khor соҡор carved > cavity < cor.dug 𒋛𒅗;𒇂;𒇄 soqor +++

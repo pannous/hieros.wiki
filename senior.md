@@ -4,6 +4,8 @@
 𓍲 𓈖 𓏌 𓏲 𓏏 𓀘 𓀀 𓏥 ≈ Senioren :
 𓍲 𓈖 𓏌 𓅱 𓏏 𓀭 𓏪 | entourage | Senatoren 
 
+𓋴 𓏠 𓈖 𓃒 sumun₂ 𒄢 "wild cow" 𒅇𒄢 <> 𒄢 senior "old; old wood, rot, decayed matter"
+
 𓊃 𓂝 𓎛 𓋩 𓏛||be noble  
 
 𓋴 𓅓 𓋴 𓅱 𓀀 | elder, eldest| Samsonior > senior

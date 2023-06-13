@@ -130,7 +130,7 @@ equal ⇨ sequel ?
 quest ⇨ sequester  
 rub ⇨ scrub  
 nose ⇨ nâšam 👃 (breath) 𓂊  
-nose نَفَا nafā ⇨  schnief schnupf 👃  
+nose نَفَا nafā ⇨ 𒉆 SÍN sniff schnief schnupf 👃 <> smell
 eat ⇨ seat,sit  
 eat ⇨ seed  
 mog => smoke (Celtic)  

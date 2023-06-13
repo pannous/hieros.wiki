@@ -16,13 +16,21 @@ Uraeus – Rearing Cobra
 𓋚 Atef	hedjet with ostrich feathers, worn by	Osiris,  
 𓋖 Pschent, Greek ψχεντ, Egyptian sḫm.tỉ, sekhemti (double crown) 	deshret and hedjet; uraeus and vulture 	pharaohs, and their Horus  
 
+
+# double crown
+𒄗 𒄖𒄖 confuse 
+𒄗 sah₄ στέφανος stéphanos ( binary )
+𒄗 διάδημα diádēma титэм titem കിരീടം kirīṭaṁ
+
 𓋙 Khepresh (blue crown or war crown) uraeus 	New Kingdom pharaohs in battle and ceremonies  
+
+𒋦 suhurᵒⁿ crown (of a tree); tuft, plume
 
 𓄿 𓏏 𓆑 𓅂 | Atef-crown | ዘውድ a'zäwd cepter
 𓄿 𓏏 𓆑 𓋚 | Atef crown | Athen?  
 𓄿 𓏏 𓆑 𓅱 𓁕 | Atef crown | 𓋚  
 
-𒆪 KUR ≠ [[𒂉]] DUR ⚠️ [[crown]] ⇔ [[throne]]  
+𒆪 KUR ≠ [[𒂉]] DUR ⚠️ [[crown]] ⇔ [[throne]] כֶּתֶר kéter किरीट kirīṭa 
 
 𒂇 𒂆  aga aga₃ᵒⁿ  "tiara, crown" #agûʳ.ᵒⁿ a crown  
 

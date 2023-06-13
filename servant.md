@@ -1,3 +1,5 @@
+[[𒋚]]  SUBUR servant [[slave]]
+
 [[𓉐]] 𐌰𐌽𐌳𐌱𐌰𐌷𐍄𐌹 andbahti embassy Amt 𓅡𓎡𓀀 ambactus servant 𓃀𓅡𓄿 butler  
 
 [[ambi]]gō go/drive around  

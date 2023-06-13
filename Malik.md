@@ -30,3 +30,8 @@ Malku=šarru (king/[[shar]]) in Kassite
 myakã
 
 導く みちびく michibiku
+
+𒉆 ≈ 𒌋𒌋 Amun 𒉆𒉺𒋼𒋛 ˢʸnamensik mensik > malik ?
+𒉆 ≈ 𒌋𒌋 Amun king in 𒉆𒂗  nam-en  ˢʸnamen syn-amun shar-amen the office of en-priest; kingship
+
+𒊮𒊨𒅇	šag₄kuš₂u₃	šag kušu	soothe, counsel "to soothe  to take counsel with"	#malāku @ malik	

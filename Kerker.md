@@ -47,3 +47,5 @@ cárcere কারাগার karagar کاراگار kārāgār  சிறை c
 ⇔ prison √prehension •parazen :  
 𓄚 𓈖 𓏏 𓉐 "center" زندان zendân зандана zandana سِجِن sijin zindan Sündenturm  
 
+
+𒉆𒋼𒀀𒆤	nam-kar-kid	ˢʸnamkarkid	prostitution 	

@@ -17,6 +17,9 @@ See rotated / [[permuted]] words
 
 𒈦 MAŠ meso SA₉ semi 1/2 "half; middle, center"  𓏶 𓅓 𓏏 [[mid]] 𓏇 𓏏 𓏮 𓏜 𓄟 Mitte 
 
+𒉆 nam -[[ment]] [[reverse]]
+
+
 door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃  
 𓂋 𓅱 𓏏 𓊀 | door | • 𓊀 𓏏 𓅱 𓂋 [[door]]  
 𓂋 𓅱 𓏏 [[𓊀]] door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃 haurds ⲣⲟ™ [[𓉐]] [[ⲣ]]ⲟ •ports  
@@ -226,8 +229,9 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒂠𒁇;𒐈𒁇 #purussûm [[reverse]] (𒁇 bar < puru)  
 
 
+𒉆 SIM -[[ism]] !
 𒉆 SÍN > -ness [[reverse]] in 𒉆𒃴 cleverness, skilfulness  
-𒉆 NAMˢ > -ness ?  
+𒉆 ˢNAMˢ > -(s)ness 
 
 𒍀 gur₅ 𒄖𒌷 GU×URU usually URU x GU  
 
@@ -238,9 +242,6 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 𒀯𒅊  mul-sig7  darkness 𒍪𒈬𒊌 /sumug/ reverse   <> ظَلَام ẓalām ظُلْمَة ẓulma
 𒀯𒅊  mul-sig7  darkness  darkness  mulsig  mallumo@Esperanto mal mull moll < murky mörker myrkur mrok <> muddy 𐎎𐎄𐎂𐎚 mdgt 𒌓𒄷𒄭 /udmud/  
-
-𒉆 nam -[[ment]] [[reverse]]
-
 
 
 𓂋 𓈙 𓂉 ⲣⲁϣⲓ raši rejoice vs

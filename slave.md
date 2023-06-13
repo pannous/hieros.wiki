@@ -1,6 +1,8 @@
 𒊩 SAL slave ⇔ schilf Schlifka שִׁפְחָה shifkhá “female slave”  
 𒊩 SAL Slavic slaves Σκλάβος Sklábos Serbs serves  
 
+[[𒋚]]  SUBUR servant [[slave]]
+
 # free saved slaves
 
 𒊩 SAL 𒊩𒎌 šal-meš salves save 𓋴 𓈖 𓃀 𓏜 salambus seelig (wegen leg) saalık sağlıq [[salam]]

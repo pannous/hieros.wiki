@@ -3,6 +3,7 @@
 𒁲 ☮ 𒊩 SAL [[salam]] < Garam 𓎼 𓂋 𓀁  
 𒁲 Salam 𒊓𒇷𒈬 	sa-li-mu salam peace  
 𒁲 salam 𒋛𒅆 si-lim 𒂄 𒈬 šul-mu "sau-wohl" well-being
+𒁲 silim #šulmu #šalāmu …
 [[𒁲]] SILIMᵇ (peace, health, healing) 𓋴 𓈖 𓃀 𓏜  (𓈖 𓃀 limb) safe  
 [[𒁲]] SILIM PIE *solh₂- “whole”  salvus “safe”  
 [[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜 ¬[[guerre]] secuream?  > salamt >  صَمْت ṣamt sanft 沉默 chénmò  
@@ -69,3 +70,15 @@
 
 𒈲𒆷𒇻 	mus-la-lu 	midday, siesta ⇔ salam  
 𒄠𒊭𒇷 	am-ša-li أَمْسِ ʾamsi  yesterday  
+
+
+𒋧 sig₁₀ sigᵒⁿ sigᵃˡ 𓏮 𓏌 | second, ˢequal | 𓏮 𓏌 ≈ 𒁲 sá 𓏇 similar 𒋧 SUMᵃˡ
+𒋧 sig₁₀ schweig- sigᵒⁿ sigᵃˡ sigᵃˡᵒⁿ siᵍlence ευ
+[[𒁲]] sá #mašālu [[salam]] calm ≈ ˢequalᵐᵃ :
+
+https://en.wiktionary.org/wiki/aequus#Latin
+𒋧 aequus "level, even, flat"
+
+𒋢𒈝;𒅗𒈝	su-lum;su₁₁-lum	sulum	contempt 
+
+𒅾

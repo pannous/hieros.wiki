@@ -75,3 +75,5 @@ also see [[wanderwort]]
 [[𒁄]] balak 	פלך פֶּלֶך pélekh Akk. pilaqqu "spindle"  
 [[𒁍]] gazin  غُصَيْن  ḡuṣayn "stick"
 𒉏𒊒 nim-ru 𒊊𒌉 nemur  נִמְרָא nimrā 𓃮 “leopard”  𓌳 𓅱 𓃬 •nwmrw  
+𒌑𒌋𒌋 𒁺	šam-man-du šamandar شَمَنْدَر  𒌑𒄢𒁯 u₂ sumun-dar 𒌑𒇰𒊬𒊬 sumundar "beetroot"
+

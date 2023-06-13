@@ -9,6 +9,7 @@ see [[alpha]] [[cow]] [[taur]]
 𒁍 bu  bull in  𒀠𒁍 	al-pu 	[[bull]] ox [[𓃓]] abur  𒀖𒌫 ab2-ur2  "rear cow"  
 𒊊 PIRIĜ bull ( male beast )
 
+
 𒀀𒇻 bu₄lu bull #alu mû'ru ru.ma "ram"  
 𒄠 ʳam #rīmu "wild bull"  
 
@@ -68,3 +69,10 @@ Complete reduction in alphabets
 𒁄𒁄 barullo brouhaha bruch brut "noise" 𒁄𒁄 boucan brüllen ⇔ bull  
 
 𒄞 bahar "potter"!  BAḪAR₂ 	𒁃	 ≈ 𒂔 BAḪAR₂ potter 𒁇𒂔 baḫar₃ 𒌋𒂔 baḫar₄ "potter" po'er (British)  
+
+𒀫 ⇔ 𒑱𒑙 ≈ 𒁁 BÀD /bař/ 𒁇 𓃀
+𒀫 būru 𒀬 pour   𓃂
+𒀫 būru 𒀬 prayer 𓀆 
+𒀫 būru [[𓃒]] [[𓃓]] par [[bull]] 
+𒀫 būru [[𓃔]] borjú 𓃀 𓎛 𓊃 𓄑 𓃔 "calf" 𐎓𐎂𐎍 ʿglᵇ ) born = son, “descendant”  
+𒀫 būru µbar AMAR [[𓃚]] [[𓃔]] [[𓃘]] [[𓃗]] Χίμαιρα [[𓃶]] > heir  

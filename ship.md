@@ -58,3 +58,8 @@ connecting two forms:
 𒄑𒆤𒎌 elappi® 𒆤 ≈ 𒋰𒐈 ≈ 𒐺𒁹𒋰 ≈ 𒈜 in 𒂊𒈜𒁍 Schlepper "ship"
 
 𓈐 road [𓍯](𓍯)𓏏[𓈐](𓈐)  رَافِد rāfid 𓈐 #ardi "tributaries" 3-[[path]]s rapids > raft
+
+
+𒋳 sub₆ σκεπάζω skepázo "coat" @ [[ship]] ?
+𒋳 sub₆ cobrir cover "coat"
+𒋳 sub₆ [[super]] complete, perfect

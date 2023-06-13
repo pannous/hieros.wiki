@@ -103,3 +103,8 @@ bein⇔jaMB
 𐎎𐎉𐎚 mṭt Matte mat mbeṭt [[bed]]  [[ambi]]
 
 𒈥 mar ≈ -mere “part” μέρ- (dissect) in "winnow" <> member 𓂾 mell mal 'limb' μέλος melody
+
+
+𒋳 šum 
+𒋳 sub₆  
+𒋳 suv ≈ 𒋰𒋰⋅𒀹 ≈ 𒃕  

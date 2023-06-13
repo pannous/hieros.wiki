@@ -9,10 +9,13 @@
 
 [[𓃉]] [[𓋪]] [[𓐍]] [[𓍶]] [[𓊖]] [[𓏖]] [[𓏗]]  
 
+𓂂 qurt 𓈎 𓂋 𓏏 𓂂 carved cavity 𒋛 𒇂 𒇄
+
 𓃉 𓋪 κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos, “ring” (ri/ri swap)  
 𓃉 𓋪 Kreis *(s)ker- “to bend, turn” *ᵏwreyt- “to turn” ⇔ [[wend]] [[bend]]  
 𓃉 𓋪 قُرْص qurṣ circle “disk” Kugel “pill” (plural أَقْرَاص ʾaqrāṣ) @ Arabic!  
 "no evidence that it might be borrowed." https://en.wiktionary.org/wiki/%D9%82_%D8%B1_%D8%B5#Arabic  
+
 
 vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
 

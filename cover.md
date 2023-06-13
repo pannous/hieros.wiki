@@ -1,6 +1,6 @@
 *cover* is a [Eurasian](PIE) super root  
 
-𓎡 𓄿 𓊪 𓄿 𓊪 𓇮 | cover | חפז châpha  
+𓎡 𓄿 𓊪 𓄿 𓊪 𓇮 | cover | חפז châpha  կափարիչ kapʿaričʿ խուփ xupʿ καπάκι kapáki капак kapak  хавтас xavtas
 𓎡 𓄿 𓊪 𓏏 𓆳 covered  < καλύπτω kalúptō 
 𓍿 𓊪 𓎛 𓏏 𓉐 cavern | cyphert covert @ Cyperus cave
 

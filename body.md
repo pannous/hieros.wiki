@@ -1,5 +1,7 @@
 [[𓃀]] ⇔ bones  
 
+بَدَن badan body
+
 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everybody, everyone |  
 
 𓁷 𓏤 𓎟 𓀀 𓏥 𓁐 | everyone, everybody |  
@@ -11,6 +13,13 @@
 𒁁 ≈ 𓏱 µbody muerty (jambi)  
 
 𓏱 mwt ≠ 𒌀 mit 𓌕 ⋍ 𒁁 ⋍ 𒍗 ⇔ dead [[body]]  
+
+# 𓃀 Gebein
+𒋢𒁇 skin & bone "body"
+𒋢𒁇	 su-bar 身𓃀 shēn 生𓃀 shēng	 "body"
+𒋢𒁇	 suʳbar corpu Körper 𒋢𒁇 KUŠ.bar
+
+𓃀 Gebein gejambe جسم gesm
 
 wassina- (a body) Wesen  
 

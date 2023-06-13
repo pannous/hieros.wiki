@@ -6,6 +6,8 @@
 
 𒉽 kur₂ 𒄥	 gur queer "strange" 𒉽 [[KURD]] stranger
 
+𒁽	gir₅ queer "strange" in 𒉆 𒁽	nam-gir₅	ˢʸnamgir	status as stranger
+
 𒉽𒎌 kur₂mes <> krumm 𓀡 ξένο /•creno/
 𒂵𒊑 ga-ri גֵּר ger stranger, foreigner 
 𒄘𒉈𒊒	gu₂erim₂	√[[guerre]] hostile, enemy	

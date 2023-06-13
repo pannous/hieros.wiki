@@ -16,7 +16,7 @@
 𒁹 dash belongs to a series of number (lacking from unicode)
 𒁹 dent :
 𒁹 ≈ 𓎆 ≈ 𒌋 10  graphically also other nicks, notches and scores
-𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10.  
+𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10 𒄑𒈫 30*2 ĝeš₂
 𒐕 g̃eš ≈ soiš ≈ soix in soixante :
 𒐕 𒌋𒐊 soixante-dix-cinq 75 french counting 
 

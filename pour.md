@@ -2,6 +2,8 @@
 [𓀆](𓀆)  
 [𓃂](𓃂) [pour](pour)  
 [𓇅](𓇅) papyr  
+[[𒀫]] būru [[𒀬]] pour   𓃂
+[[𒀫]] būru [[𒀬]] prayer 𓀆
 [[𒁍]] púʳ pull ⇔ [[pour]]  
 𒉺𒇻 	pa-lu pour (out) ⇔ pull, fill  
 [[𒁓]] BUR ⋍ bowl ⇔ [[pour]]  

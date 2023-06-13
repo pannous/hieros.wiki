@@ -13,3 +13,12 @@
 [[𓃗]]  घोड़ा ghoṛā Gaul khuras धेड़ा horse  
 
 𒄊𒀯 suhub2 Hufe hoof @ [[horse]]
+
+𒀲𒆳𒊏   {anše}  kur+ra ghoṛā "horse" khuras:
+𒀲𒆳𒊏𒍑 {anše} kur+ra+uš  khuras "horse" 
+𒀲𒆳𒊏𒍑 {anše} kur+ra+uš ᵉkhuras ekkus equus "horse" 
+𒀲𒍣𒍣 {ghoṛā} si₂si₂ horses
+𒀲𒍣 𒍣 {ghoṛā} si₂si₂ סוּס sus סוסיא sūsyā’ ܣܘܼܣܵܐ  susa   ܣܘܼܣܬܵܐ susta 
+𒀲𒍣𒍣 {Pferg} si₂si₂ Pegasus
+
+

@@ -162,3 +162,9 @@ see [[𒁍]]
 𒁔;𒁓	bur₂;bur 	buri ≈ free bur < √par™	#pašāru;šuparruru  separate
 
 𒇽𒈨𒂗	 daparu ≈	defeat, annihilation; (to be) resistant, obstinate	daparu ≈ dispair	#kamāru;karašû;šapşu 
+
+# break > frag
+парче́ parčé fragment
+фрагмент fragment
+פָּרוּר parur fragment
+רְסִיס resís Riss fragment

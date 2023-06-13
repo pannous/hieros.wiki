@@ -1,5 +1,7 @@
 # Semantic [[sense]]
 
+𒉆 NAM- SIM- -[[ism]] !
+
 abstract suffix  
 𓏛 -[[us]]-[[ma]] -**ism** -[[sum]] -[[sym]] -[[most]] -[[mes]] -[[ness]]  
 

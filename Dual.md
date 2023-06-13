@@ -32,14 +32,20 @@ Provocative reading:  suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [
 [𓃀](𓃀) Ein Bein (1 foot 1 podOn 1 podUs) on/as/us=1 eins  
 [𓂾](𓂾)[𓃀](𓃀) Beide Beine (2 poDi/feet) di=2  
 
+# N:R
 A lost dual form is related to the old plural suffix  
 二 èr -er Haus => Häuser  child=>children  
 二 ni -en Straße => Strassen  
 
+𒉣𒉪 nun => nir
 𒁴𒁴 dim² Türme tower
 𒍘𒍘 du₉ دریغ dariğ Trauer #2*dun bědování دژوان dožvân
 𓁹𓁹 ⲓⲣⲓ,ⲓⲉⲣ eyer 2 Eier eye(s)   
 𓃀𓃀 पैर [[pair]] پیر perna Latin 󳠖  punro pa по পা pierna ⇔ 발 bal parsa [[𓄙]] Ferse √[[part]] πόρ pór
+
+# 𒉣 nun => 𒉪 nir
+𒉆𒉣	nam-nun	ˢʸnamnun	magnificence 				magnificence
+𒉆𒉪	nam-nir	ˢʸnamnir	supremacy 				supremacy
 
 
 All plural / dual forms -r -n -ti are present in Egyptian and confused:  
@@ -112,3 +118,4 @@ NL7	[[𓈦]]	nome six, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱�
 𒂉 dur 𓈋 دُبْر dubr buttocks =>
 
 𓈋 double ᵈheap 𒅖𒁾𒁀	sahar-dub-ba	saharduba	rubbish heap 𒄸 HUB₂ heap 
+

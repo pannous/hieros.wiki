@@ -8,6 +8,10 @@
 𒍏 urud : **Erz** 𓋹 (copperz)  
 𒍐 urud : red-copper-**[[rod]]** [[𓈘]] [[𓈐]]  
 
+𒍏 ᵇURUD •burũds bronze ≈ brand in 
+𒍏 𒋛𒅎𒁕 SI-IM-DAˡ brand symbol 
+𒍏 𒋛𒅎𒁕 QA-IM-DA  chamizo   "brand, branding mark"  (𒋛 qarnu ᶜHorn)
+
 𒀜𒄬 ᵖadḫał пӑхӑр păh̬ăr "copper" 
 
 𓋹 𓏤 𓈔 | mirror  

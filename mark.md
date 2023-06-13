@@ -5,6 +5,9 @@ Superroot connected to binding contracts, marriages, markets, meters and [[word]
 𒈱 murgu mark "draw, design" <> merge mal
 [[𒈱]][[𒋞]] MURGU ⇔ मार्ग mārga (road) [[march]] ⇔ [[𓈗]] [[mar]] 𒈱 MUR7
 
+𒅎𒁕 IM-DA mizo mark in
+𒍏𒋛𒅎𒁕 QA-IM-DA  chamizo   "brand, branding mark"  (𒋛 qarnu ᶜHorn)
+𒍏𒋛𒅎𒁕 SI-IM-DAˡ #šamātu brand symbol 
 
 𓅓 𓂝 𓎡||‘behold’| mark!? moyg:look  ויאמר qve yō·mer… "And said:"  
 𓅓 𓂝 𓈎 𓄿 𓏏 𓂭 𓂭||exactly!|marked! markant! m'akurat  تَمَامًا tamāman / precise<𓅓𓂝𓈎 pro!  
@@ -34,6 +37,8 @@ Superroot connected to binding contracts, marriages, markets, meters and [[word]
 market merchants messengers @ [[mercury]]
 ☿ ≈ 𒁮 in 𒁮𒃼	damʳgar₃ da'mercar merchant , trader #tamkāru 
 
+𒅊𒀩;𒅊𒀩	uludin₂;uludin	sign, mark; form			#ittu;nabnītu 	form
+𒍚𒊕	ud₅-saĝ	udsaĝ	#markasu;riksu 	band
 
 𓂄  
 𓂅  

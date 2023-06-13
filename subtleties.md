@@ -30,7 +30,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 [[𓃀]] [[𓂾]] pod bein pair …  
 [[𓂽]] [[𓂻]] 𓂼  
 [[𓎛]] [[𓎝]]  
-[[𓋊]] [[𓋉]]  
+[[𓋊]] [[𓋉]] [[𓋭]] 
 [[𓄫]] [[𓄪]] [[𓄩]] [[𓄦]]  
 [[𓄛]] [[𓄜]] Tier tail deer der  
 [[𓄿]] [[𓅂]] ᵀh₃érō tɕiau [[Tier]]  

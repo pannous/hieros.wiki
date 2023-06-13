@@ -46,6 +46,9 @@
 
 ZÍZ||𒍩|emmer/wheat?|6?| work team?  
 
+𒋥 SUD2 sud₂ ŠÌTA ŠITA3 grind wheat 
+𒈥 ᵍrad grind 𒋥𒋥 
+
 
 𓋴 𓅱 𓏏 𓅱 𓏏 𓂻 | forth | soweit sodann  
 

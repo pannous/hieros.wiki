@@ -58,3 +58,5 @@ ii 12 they dispatched their mounted messenger(s)
 
 𒋢𒀀𒂷𒇲 kuš'aĝala  •GeSäckel [SACK]  
 𒋢𒀉𒂷𒇲  kuš a-ĝa2-la2 ;  kuš a2-ĝa2-la2  "leather sack" #naruqqu  
+
+𒍚𒊕	ud₅-saĝ	udsaĝ	#markasu;riksu 	band

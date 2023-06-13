@@ -2,6 +2,8 @@ great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™
 
 गुरु guru "great, grave" 𜕀 guru 𒅍 guru₃ 𜕟 grieve (according Upanishad) ⇔ agade  
 
+𒆸 gur₄ girth 𒉆𒆸 thickness
+
 𒆸;𒅗;𒉌	gur4;gur14;gur1₃ grave, great "thick; big"	#ebû;rabû;kabru  
 
 [Adjectives](Adjectives) via suffix **-dy** gaudy 𒃲𒁲 galdi [[great]](ly) #tizqāru •qāru.tiz  

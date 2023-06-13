@@ -20,6 +20,9 @@
 
 𒉌𒌇 šûpû important  
 
+𒋳 sub₆ cobrir cover over-coat
+𒋳 sub₆ •super complete, perfect
+
 [Kur](kur) G-B-R > C-P-R Super roots  
 
 šarri, šarra (above, up) sûr < super 1400BC OR [[alpha]] orthograpyh intact!  
@@ -133,3 +136,6 @@ Jumper Jumbo < •TCMPAR
 𒄑𒄷𒌒𒈠 is-ḫu-up-ma supermacy overwhelm  
 
 𒇽𒁺𒁀	lu₂gub-ba	ecstatic super duper (𒁺 du)  
+
+# Sumerian reading?
+𒊕 SAG 𒊕 𒊮𒂵𒉈𒆤 SAG ŠÀ-GA-NE-GÈ "on top of his heart" <> super

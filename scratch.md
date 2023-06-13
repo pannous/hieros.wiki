@@ -18,6 +18,14 @@ scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root 
 
 𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | PIE *(s)ker “to cut” carucate Scharte [[scratch]]  
 
+𒋦 SUḪUR scratch
+𒋦 SUḪUR scher! (cut hair)  
+𒋦 SUḪUR ≈ 𒎗𒋨𒎗 ŠAR² ≈ 𒎗𒋓𒎗 SIR 𒋓
+
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | 
+
+scratch <> scrape > schab 𒈰 sub₅ shave (sheep Schafe) 𒋗𒄿	 šuᵖi šuᵖi סַפָּר sapár	 barber	
+
 𒆠𒄯	 ki.hur	scratch(earth)	coçar კაწვრა ḳac̣vra გაკაწვრა gaḳac̣vra ӽарпть ẋarpț schaben 
 𒆠𒄯	 ki.hur	scratch(earth)	gërryej քերծել kʿercel քորել kʿorel karãi خَرْبَش ḵarbaš carve krabben krassen 
 𒆠𒄯	 ki.hur	scratch(earth)	grate גֵּרֵד geréd  긁다 s'gratar s'kratsima kratz scratch scărpina  خراشیدن xarâšidan ξύω xúō

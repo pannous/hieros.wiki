@@ -7,7 +7,10 @@
 
 𓋴 𓌢 𓈖 𓂉 | snout | ϣⲁⲛⲧ šant 
 𓋴 𓈖 𓂉 𓀁 | smell | sense  
-𓋴 𓈖 𓂉 𓀁 | kiss | Genasel 
+𓋴 𓈖 𓂉 𓀁 | kiss | [[Ge]]nasel [[causative]]
+
+𒉆 SÍN @ snout noƒe :
+𒉆 SIM 𒋛𒅎 si-im  "smell, sniff" 
 
 𒈾𒊭𒄣  na-ša-qu #našāqu “naseln” kiss  נישק nishék 𐎐𐎌𐎖 našaq 𓈖 𓌢 𓂉 reverse
 𒉈𒋢𒌒	ne-su-ub ne'sub	"naseln" to kiss	𓋴 𓌢 𓈖 𓂉 še suⁿub 𒊺𒋢𒌒

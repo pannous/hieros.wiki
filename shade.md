@@ -4,7 +4,7 @@
 
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | ⋍ shwid ☑  
 
-𒀭𒊨  an-dul3 𒀭𒊕 an-dul7  "shade" #şulūlu •shadulu  
+𒀭𒊨  ˢan-dul3 𒀭𒊕 an-dul7  "shade" #şulūlu •shadulu  
 
 𒄑𒀭𒊨	ĝeš-an-dul₃	ĝešandul	tree shade 
 

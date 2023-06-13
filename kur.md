@@ -11,6 +11,8 @@
 𐘾 𐀏 LINEAR-A/B SYLLABLE KA 𔕆 𔕇 𔕈 𐙝 𐙟  
 𐘿 𐀤 LINEAR-A/B SYLLABLE QE [[3]]/[[4]]  
 
+𓂂 qurt 𓈎 𓂋 𓏏 𓂂 
+
 𐘾 Ka 𐤈 Ṭa < CA  
 
 𒉽 Akkadian KUR₂ (Kreuz/cross/ guerre ) ⚔ 𒄈 [GÍR](GER)  
@@ -60,6 +62,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman գործ ɡɔɾż Gorki …  
 [𓐍](𓐍)[𓇳](𓇳) KurRad 𐀏𐃏𐀤𓊕〇 Kreis 𒄥 kurru كُرَة kura@AR! кура کره kore Gyros şar chariot > 𐃏 ROTA/[Ratha](Ratha)  
 [𓐍](𓐍)[𓇳](𓇳) Circle Kugel 𒄥 GUR गोला golyó គោល kool ку́ля f kúlja 구 gu globus globula ⇔ ball  
+[[𓂂]] khorᵗ 𓈎 𓂋 𓏏 𓂂 խորշ xorš חור khor соҡор carved cavity 
 [[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 | testicles |  ყვერი q̇veri კვერცხი ḳvercxi კუერცხი ḳuercxi  *ḳwerc₁x- 𓎛 𓌳 𓄿 𓆇 ?  
 [[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 чуурга çuurga@Tuvan  carreg@Welsh  
 [[𓊖]] ⇔ 𓌨 𓂋 𓅱 𓀀 𓏥 men | Kurio, Kurd @ Kur …  

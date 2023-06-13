@@ -37,6 +37,13 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 
 𓍿 𓅓 𓋴 𓏞 ⋍ crimson ≈ 𒄭𒈨𒁕 	he-me-da hemeda purple 	
 
+# SIʳ < ᶜhorn ≈ chrome
+𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ saʳ sor “red” PIE *ser- *sar- “red, pink”
+𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor 𒋢 червенина červenina
+𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor|su crimson red brown <> 𒍽 𒄊	ʳhuš 𒀤 	#ruššû "red" 
+𒋢𒅥	suʳgu₇ *sark- سرخ sorx “red”  sarks “red, pink”
+𒋢𒅥	suʳgu₇ sugu სიწითლე sic̣itle	redness, reddening	#rišûtu 𒊑𒋗𒌅 	ri-šu-tu «rosette» redness
+
 𒀤	hibiz	"red"	hibiscus  ἰβίσκος ibískos  “marsh mallow”	#ruššû 
 
 Kinaḫḫu "red-purple" see [[phoenix]]

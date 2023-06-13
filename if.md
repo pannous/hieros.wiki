@@ -45,3 +45,6 @@ Balkan: а́ко (bg)
 𓇋𓏲 𓇋𓈖 𓇋𓂋 even if [[when]] [[one]] ever  
 
 𓇋𓂋 eger <> ruguo ruo 若 < ROCK/Agade  
+
+𒋗𒃻𒌉𒇲𒁉	ŠU.GAR DUMU ᶠLA₂ BI	«sogar dann falls wenn»	"if, when"
+𒋗𒃻𒌉𒇲𒁉	ŠU.GAR.TUR.LAL-BI #tukumbi #šumma "if, when"
