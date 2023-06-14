@@ -1,4 +1,18 @@
-ḪAL [[𒄬]] half  
+𒄬 ḪAL half
+
+𒄮 sur₃ 𒋩 surᵐᵃ	semi #šinnû #mišlu meso <> [[middle]] 𓇷 𓇸 𔓷 ha "half" ☼ hel 𓇺 hill
+
+𒄮 sur sul shul hal half ?
+
+𔓷 ha half •hel 🌕🌞☼  
+𓇷 halb half-moon  
+𓇸 ¼ quarter-moon?  
+
+𒄮 sur <> זעורא zūrā zūro zero 𓂋 󳝧 󳚤 󳚧 ½ 𒊒 "small"
+
+𓇷 na-na-me-na month @ Elamite  
+𓇸 si-in month @ Elamite  
+
 
 𒁁⋍𒉽𒄬Pa[[Demi]] foot/calf  
 
@@ -18,3 +32,5 @@
 𒈦 MAŠ [[mesh]] < MAD in 𐎎𐎄𐎍 madl 𒈦𒈝 mašlum	basket
 
 𒄽𒁍 	ḫup-pu gap guvã gavrã حُفْرة ḥufra حرق ḥarʾ "hole" <> halb half
+
+ḪAL [[𒄬]] half  

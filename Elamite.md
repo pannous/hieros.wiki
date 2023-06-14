@@ -695,7 +695,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 peculiar : 𜐳 𜐴 𜒕 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum !  
 𜑜 ≈ 𔑈 pi in Luwian cursive  
 𜎮 pap [[𒉽]]  
-𜎩 pap [[𒉽]] 𓋴 𓃀 𓇼 𓏤 ϣⲟⲡ šop  
+𜎩 pe be 𓇽 ball pap [[𒉽]] 𓋴 𓃀 𓇼 𓏤 ϣⲟⲡ šop  
 𜎮 𜐻 𜎩 [[𒉺]] pair  
 
 # building special (careful!)

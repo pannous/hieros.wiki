@@ -2,6 +2,8 @@ Strong [[PIE]] root: Indo Europeans sang ritual praises towards the sun (gen)!
 
 𓐍 𓈖 𓏏 𓏪 chanteuses (female musicians) Chantesse ⇔ Kantate  
 
+𓇗 𓇖 śamar 𒍝𒈠𒊒 za-ma-ru zamár זַמָּר 
+
 ϫⲓⲛϩⲱⲥ singing [ϫⲓⲛ](syn)  
 
 𐍃𐌹𐌲𐌲𐍅𐌰𐌽 sing 唱歌 chànggē  

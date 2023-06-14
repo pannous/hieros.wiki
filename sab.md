@@ -1,4 +1,31 @@
-𒉺𒅁 sab (ligature)
+𒉺𒅁 sab šab šap (ligature) ≠ 𒊸	šab₆
+
+𒉺 𓃀 ϣⲟⲡ 𓋴𓃀𓏘 s'potar šepíqa šēpum ᠰᠠᠪᡠ sabu 𒊺𒉺 še-pa sepi ≈ 𒄊 𒊺𒁉𒄿 šepí spazier
+
+𒉺𒅁 šab ˢhip hips
+
+𒉺𒅁𒊒 šap-ru | thigh |
+
+
+𒉺𒅁 šab < corba 𒆭 ᵏerēbu <> 𒆠𒆗 ki-rib [[core]]ba 𓊖 :
+
+𒉺𒅁 šab < qab 𓈎 𓄿 𓃀 𓄲 𓈇 𓏤 middle, interior 𓈎 𓃀 𓄷 𓏛 
+
+𒉺𒅁 šab spalt [[separate]] middle 𓁷 𓄣 [[𓊠]] ?
+
+𒉺𒅁 šab ˢhip hips [[body-parts]] 
+
+𒉺𒅁 šab √spect inspect 
+
+𒉺𒅁 šab shape
+
+𒉺𒅁 šab schab [[scrape]], chop [[cut]] (trees)
+
+𒉺𒅁 šab₆ šab •sphere 𓋪 spherule ≈ 𒊹 𓊖 𓐍 𓆇 clay sealing, sealed bulla 𒅆𒋢 šiᵇsu šisu <> cypher Ziffer [[6]]
+
+𒀭𒉺𒅁𒌅 	an-sab-tu 𓋪
+𒀭𒉺𒅁𒌅 	earring
+
 
 ש𐀞 šop Schöpf 𓎡 𒅁 ˢIB
 ש𐀞 šop Schopf 𒊕 ≈ 𒄑𒁹𒉺 ≈ 𒅗 Kopf
@@ -33,7 +60,7 @@
 
 # SUB
 𒉺𒅁𒋗 	sap-šu sub… 𓋳 ≈ 𓋴 𓏠 [[manu]]
-𒉺𒅁𒋗 	(a garment)
+𒉺𒅁𒋗 	(a garment) @ hip?
 
 𒈠𒌅𒉺𒅁𒇷𒌅 	ma-tu ma-tu šap-li-tu √sub
 𒈠𒌅𒉺𒅁𒇷𒌅 	lower land
@@ -47,7 +74,7 @@
 𒉺𒅁𒊒 	šap-ru
 𒉺𒅁𒊒 	a temple official, thigh "Schäfer"
 
-𒉺 𒅁𒉺𒊒 	šap-pa-ru Schafbulle 𒁍 púʳ par פר 𒀠𒁍  
+𒉺𒅁𒉺𒊒 	šap-pa-ru Schafbulle 𒁍 púʳ par פר 𒀠𒁍  
 𒉺𒅁𒉺𒊒 	a wild animal, phps. wild ram
 <>
 𒉺𒅁𒌓𒌅 	sap-par-tu √separate <> 𓂧 𓃀 𓄏 𓄋 
@@ -61,9 +88,6 @@
 
 𒁉𒉺𒅁𒌅 	kaš-šap-tu / bi-pa-IB-TU
 𒁉𒉺𒅁𒌅 	sorceress ?? <> temple official 𒉺𒅁𒊒 	šap-ru ?
-
-𒀭𒉺𒅁𒌅 	an-sab-tu
-𒀭𒉺𒅁𒌅 	earring
 
 
 𒉺𒅁𒊓𒉺𒉡 	sap-sa-pa-nu

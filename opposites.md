@@ -163,3 +163,11 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 𓇔 sour:sweet
 
 𓂜 𒉡 no ≠ 𒈾 na ≈ ναί naí אין ’ēn "yes" in 𒈾𒉆	na-nam	نَعَم naʕam  consent
+
+
+𒁔 BÚR Berg PIE *bʰerǵʰ "haughty"
+𒁔 BÚR պարկեշտ parkešt apal pokorný blygsam 𐌷𐌰𐌿𐌽𐍃 hauns "humble" ≠ high ⚡︎
+
+𒁍 SÍR vs 𒄮 sur "half"
+𒁍 SÍR vs זעורא zūro 0 𒊒 "small"
+𒁍 SÍR "great" vs זעורא zūrā zūro 𒊒 RU "small"  𓂋 0 zero 𒊒 #saghiru صغير saghir  

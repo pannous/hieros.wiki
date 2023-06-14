@@ -9,6 +9,9 @@ e.g. 𒅆 => 𒅊
 
 𒎙 'gunu' / 𒊺 ŠE-'gunu' => [[šešig]]  𒌨 =>	𒌪  
 
+gunu especially in its form of 𒎙 𒊺 𒐑 may be related to [[𒉆]] NAM, phonetically as ablaut marker?
+𒄊𒀴 šakan₆ حَاكِم ˢḥākim "governor" => 𒉆𒄊𒀴 NAM šakan₆ ≈ حُكْمِة ˢhukmah "governorship"
+
 # mesh gunu
 In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](https://www.unicode.org/L2/L2020/20193-proto-cuneiform.pdf) similar to  
 𒆜 kaskal  
@@ -227,4 +230,3 @@ Unlikely: 't' modifier
 
 𒂈 ŠUDUN ≈ 𒋗𒁕 DAᵘᵐ ζυγόν zugón Zügeln  
 
-xxx  

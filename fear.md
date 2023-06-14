@@ -36,17 +36,22 @@ Very fluent R⇔L peur⇔pale forms:
 𓋴 𓂋 𓅾 кхера   qērə  
 𓋴 𓂋 𓅾 tsoro @ Hausa +++  
 
-𓋴 𓂋 𓅾 შიში šiši “Schiss” (vulgar)  
+𓋴 𓂋 𓅾 შიში šiši “Schiss” (vulgar)  (𓂋 𓅾 'os vulgar latin)
+
+# horror
 
 𒄯 𒁀 𒋗 ḫur-ba-šu | [[horror]] fear  
 𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost  
-𓎛  𓁷 𓂋 ḫair-ob-arse | horror / fear / terror / dread  
-
-𐎫𐎼𐎿𐎫𐎡𐎹 (t-r-s-t-i-y /tạrsatiy/)  
 
 𒄯 𒁀 𒋗 	ˢḫur-ba-šu  | 𓋴 𓂋 𓅾 | fear  
 𒄯 𒁀 𒋗 	ᵍḫur-ba-šu  | 𓋴 𓂋 𓅾 | Graus  
 
+# Terror
+𓎛 𓁷 𓂋 ḫair-ob-arse | ha.fear / horror / terror / dread  
+
+𐎫𐎼𐎿𐎫𐎡𐎹 (t-r-s-t-i-y /tạrsatiy/)  
+
+𒋼 TE teĝ₃ •tergh in 𒉆𒋼 sy•tergh  страх strax страх strah sy•teʳᵒ terror [[fear]]
 
 𓅾 𓏏 𓏤 	тæрсын tærsyn	tearse dread  ⇔ 𓅂 𓄛  
 

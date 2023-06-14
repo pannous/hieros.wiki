@@ -6,6 +6,8 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃 𓊪 𓊗
 7 𐍃𐌰𐌼𐌰𐌸 gesammt samst(tag) SAMBET(Tag) semaine(week) vs 𓁶 𓏤 𓇳 𓎆 ten day week  
 8 'samānā@Akkad 8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة  ṯamāniya ṯ⋍f!  
 
+𒉆 SIM/NAM •number numero = sumero شماره šomâre in 𒉆𒐊 "group of 5" [[sambet]]
+
 𓊗 •śimpti 𓊃 𓊪 𓊗 šimᵖti 𒋆 𒋾 "fate"  <> [[sambet]]
 
 𒍠 ZA₃ "sign" 𒍦 zib #şibbu #šimtu "a mark; mark, token; colour, paint" [[sambet]] ?

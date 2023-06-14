@@ -4,6 +4,10 @@
 𓏶 𓅓 𓏮 𓏏 𓏲 inmitten, in the midst of  
 𓇋 𓏶 𓏏 𓅱 | between, in the midst of  
 
+𒊸 šab ˢhip hips ➁ middle
+
+𒄮 sur₃ 𒋩 surᵐᵃ	semi #šinnû #mišlu meso <> [[middle]] see 𓇷 𓇸 𔓷 ha [[half]] ☼ hel 𓇺 hill
+
 𒌙   ma.utu mouth / middle  
 𒌙   murub₆ mouth / middle  
 
@@ -34,3 +38,6 @@
 𓇋 𓄿 𓏏 𓄦 𓏏 | back, spine (of man, animal), middle (of river, lake) |  
 
 𓂸 𓏏 𓂋 𓏏 𓇳 | midday | pointer tora ←+  
+
+
+𓐍 𓃀 𓊃 𓏏 𓄢 | tail | חצץ châptsats ⇔ cut חצות middle 

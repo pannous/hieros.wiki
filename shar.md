@@ -78,3 +78,7 @@ SAR [[𒊬]]|[[shar]] 👑 [[𓈙]]𓏤𓈉 garden [[𓋓]]
 𒋢𒁍𒊑 su-pu-ri super… (increase)  
 𒍢[[𒋥]] ṣi-rat < superaty exalted  
 𒊬𒋥 šarrat •Zaressa Zarin ⇔ [sartan](sultan)  
+
+𒄊𒀴	šakan₆	"governor" 	хаким xakim һаким ˢhakim حَاكِم ˢḥākim < shogun sharuking sargon ?
+
+shergen?

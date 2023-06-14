@@ -6,6 +6,12 @@
 
 Reanalysis often arises through semantic [[permutation]]s.  
 
+See [[phono-semantic-matching]] of [[wanderword]]s
+
+# hypothetical
+𒉆 SÍN "sin" 𒉆𒋳𒂵 SÍN-tag-ga Sündigen might have been semi-unsemantic common syn- prefix
+
+
 # artificial example:
 𓄋 ⲧⲁⲡ “[[top]]”  
 𓄋 ⲧⲁⲡ “[[horn]]” 𓎛 𓆰 𓈖𓄏 𓏤  
