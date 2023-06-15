@@ -1,5 +1,7 @@
 𓌂 𓀭 | mighty one, Power | 
 
+𒈮 Keil 𒆗 kal kala kalag "mighty" [[Kraft]]
+
 𒈮 MUG might ≈ 𓍊 mönktum 'potence'
 𒈮 MUG < munk 𓏠 𓈖 𓐍 𓍊 मङ्गल maṅgala 𓅓 𓆓 𓏏 𓆑 𓏏 𓍊  <> ♂ Mars
 𒈮 MUG < munk 𓏠 𓈖 𓐍 𓍊 𒈠𒀭𒂵𒊏; 𒁑	ma-an-ga-ra "chisel"	mangara	> mace	#maggaru 
