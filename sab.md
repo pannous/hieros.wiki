@@ -24,7 +24,7 @@
 𒉺𒅁 šab₆ šab •sphere 𓋪 spherule ≈ 𒊹 𓊖 𓐍 𓆇 clay sealing, sealed bulla 𒅆𒋢 šiᵇsu šisu <> cypher Ziffer [[6]]
 
 𒀭𒉺𒅁𒌅 	an-sab-tu 𓋪
-𒀭𒉺𒅁𒌅 	earring
+𒀭 𒉺𒅁𒌅 	earring
 
 
 ש𐀞 šop Schöpf 𓎡 𒅁 ˢIB

@@ -1,6 +1,8 @@
 [𓄽](𓄽)  
 
-[[scheide]]n [[schütt]]  shit scheiss schiess schied schuss shot 𓄝 [[sit]] [[steh]]  
+[[scheide]]n [[schütt]] shed shit scheiss schiess schied schuss shot 𓄝 [[sit]] [[steh]]  
+
+𒆪 šed₆ shit (vulgar) to defecate; excrement 𒆪 •CRU ☑
 
 𓅱 𓋴 𓈙 𓏏 | urine | us-shit aus-schütten שֶׁתֶן aus-schied  
 
@@ -23,9 +25,11 @@
 
 𓈙 𓏏 𓍃 𓅓 𓅯 𓀁 | be quarrelsome |  
 
-𓆑 𓎼 𓈖 | defecate, shit | √Fekalien  𓈖=L  
+𓆑 𓎼 𓈖 | defecate, shit |  αφοδεύω afodévo ( d ʒ g ) √Fekalien 𓈖=L  
 
 𒂖𒆗𒈜𒄷 	el-lab-buḫ-ḫu ⋍⋍  
 𒂖𒆗𒈜𒄷 	bladder  
 
 𒉩 AGARGARA	‘Acker Kacke’ "sheep droppings; fish-spawn"  #agargarû #piqannu  
+
+Scheiss сысыу sısıw

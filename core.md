@@ -11,9 +11,6 @@
 
 𒊸 šab < qab 𓈎 𓄿 𓃀 𓄲 𓈇 𓏤 middle, interior 𓈎 𓃀 𓄷 𓏛 [[core]]ba
 
-𒊸 šab ≈ 𓊖 𓐍 𓆇 clay sealing, sealed bulla
 
-𓐍 𓃀 𓊃 𓏏 𓄢 | tail | חצץ châptsats ⇔ cut חצות middle 
 
-𓌨 𓂋 𓅱 𓏮 | testicles | 
 

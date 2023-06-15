@@ -10,6 +10,8 @@
 
 𒌍𒈦 ušu®(maš) usur(pator) posser "power"
 
+𒉆 SÍN "sin" 𒉆𒋳𒂵 SÍN-tag-ga Sündigen
+
 
 Sumerograms     BA₃, EŠ, UŠU₃  
 Phonetic values     eš  

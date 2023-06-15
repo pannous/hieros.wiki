@@ -1,5 +1,7 @@
 𒀭 Ashur Assur Ašur < astro > [[star]] > [[Shar]] > Sir 
 
+𒊹	 šar₂ 𓁨 
+
 𒀭𒌋𒌋 𒀭𒉽 Azur Mazda see Mars ≈ 𜑰𜎐𜎅 Šimut 𒀭♂ •Sir Martʰ
 
 [[𓇓]] shar

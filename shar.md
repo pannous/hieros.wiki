@@ -1,5 +1,9 @@
 [[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > [[sultan]] <> [[sir]] [[syrer]] [[Ashur]]
 
+𒊬 	šar
+
+𒊹	 šar₂ star
+
 𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"  
 
 𓇑 𓇓 𓇔 𒎗 𒐼 𒃻 𒀸𒐼 𒋩 𒉻 šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  

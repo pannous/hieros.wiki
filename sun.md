@@ -169,12 +169,14 @@ sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]
 амра    ɑmrɑ    Sum.Ra  
 амра    ɑmrɑ    [[ma]]Ra  
 
+# dry
+dry = 𒌓 šarag 𒌓𒊬	šaragₓ 𒋗𒊒𒊌 šu-ru-ug šurug 𓋴 𓏲 𓈙 𓂋 𓇳 scorch "dry out" @ सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬
+dry = 𒌓 ցամաք żʰɑmɑkʰ < 𒀭𒌓 summer Šamaš  
+dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴 𓏲 𓈙 𓂋 𓇳  ʃr < 𓇶 Sarah 
+dry ≈ ʃrɛ 𓈙 𓂋 𓇳   
+dry > day Tag •track trocken getrocknet
 
-dry = ցամաք żʰɑmɑkʰ < 𒀭𒌓 summer Šamaš  
-dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴𓏲𓈙𓂋𓇳  ʃr < 𓇶 Sarah 𓈙𓂋𓇳 ʃrɛ⋍dry  
-dry > day Tag •track  
-
-MORNING ашара   ɑʂɑrɑ  
+# MORNING ашара ɑʂɑrɑ
 
 [[𒌓]]  
 旦	dan4	DAWN dayn 天 days  
@@ -268,3 +270,5 @@ suk
 
 # sun <> stars
 𓇽 ࡔࡅࡁࡀ šuba ⵙⴰ sa "seven" 𓋴 𓃀 𓇼 𓏤 'The Seven' in Sabianism (Mandaeism)
+
+𒊭𒀭𒊭𒊭	ša-an-ša-ša	šanšaša	(compound verb verbal element) 				cvve
