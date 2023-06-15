@@ -4,7 +4,7 @@
 𒊭𒆷𒄖 šalagu תלג שֶׁלֶג šéleḡ chilly chills
 
 𒊾 šegⁿᵒ snow 
-𒊾 šeg₉ 𒀀𒋙𒉀 šeg₄	•šeˡg salju •thelg < تلج talg תלגא "snow" @ Semitic
+𒊾 šeg₉ 𒀀𒋙𒉀 šeg₄	•šeˡg salju 𒊭𒆷𒄖 תלג שֶׁלֶג šéleḡ •thelg < تلج talg תלגא "snow" @ Semitic
 𒊾 <> 𒄊 GIR₃ gar 𐰴𐰺 kar قار қар qar хаар хар xar "snow" @ Turk
 𒊾 <> 𒊊 UG₂ •URSA 𒊍 AZ ass асы asə "snow"
 

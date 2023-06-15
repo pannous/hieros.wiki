@@ -14,3 +14,4 @@
 
 𓆞 𓄿 𓃀 | sickle | <<< bad ⇔ ⲉⲃⲁⲧⲉ ⲁⲃⲏⲧ ⲉⲃⲟⲧ “moon”  
 
+𒊺𒆥𒋻	ŠE.KIN kud	ŠEKIN'kud	sickle-cut  "to reap"

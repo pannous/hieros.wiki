@@ -99,3 +99,4 @@ A similar related sign 𓊖 to city 𓊕 is less ubiquitous and less stable but 
 
 lower town (Akkadian karum, where the Assyrian traders lived)  
 
+𒄒 kib 𐀏𐀡 kaʳpo καρπός karpós

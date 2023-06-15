@@ -40,3 +40,7 @@ TO semitic prefix [[causative]]
 
 𒂊𒁲𒋗 	ᵏe-de-šu חָדָשׁ khadásh  
 𒂊𒁲𒋗 	to be(come) new  | [[ge]]tāzā ताज़ा ! керда kerdas getusche? תדשא  
+
+# dık taga ?
+𒁍	sir₂ 𒊺𒅕 še-er	šer => сырдык sırdık bright
+𒉆 SÍN "sin" 𒉆𒋳𒂵 SÍN-tag-ga Sündigen

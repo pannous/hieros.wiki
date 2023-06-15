@@ -1,16 +1,25 @@
 [[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > [[sultan]] <> [[sir]] [[syrer]] [[Ashur]]
 
-𒊬 	šar
+𓅭 𓇳 SaRe
 
-𒊹	 šar₂ star
+𒈗 ≈ 𒃲 𒇽 <> 𓅨 ҡарлуғас qarluğas Karl Lugal charles regal
+
+𒈗 ≈ 𒃲 𒇽 <> ≈ 𓅨 ≈ 𓋴 𓅨 𓂋 shar •schwer < [[guard]]
+
+𒊬 	šar Schar ≈ 𒌋𒌋 Menge 
+
+𒊹	 šar₂ Schar ≈ 𒌋𒌋 Menge ⩾ 60² 
+
+𒊹	 šar₂ star 𓅪 𓅫
 
 𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"  
+
 
 𓇑 𓇓 𓇔 𒎗 𒐼 𒃻 𒀸𒐼 𒋩 𒉻 šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
 
 [[𒊭]] [𓇓](𓇓)  [[sultan]] < shartan > shar zar Sargon [[𒈗]]𒁺 [[hero]] [[Xerxes]]  
 
-𒌋𒌋𒎌 ṣarani => [[moon]]
+𒌋𒌋𒎌 ṣarani => [[moon]] 𒌋𒌋
 
 [[Vesir]] < [[Puzur]] [[π]][[zar]]
 
@@ -24,8 +33,9 @@
 
 𒋢𒄊 su-gìr > shar 𓇓 𓂋  
 𓇓 𓏏 𓈖 ⋍ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 𒋢𒄒;𒋢𒌦𒄊;𒋢𒌦𒆠𒅕;𒋢𒌦𒆠𒅁;𒋢𒌦𒆠𒄒  
-𓇓 𓏏 𓈖 ⋍ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 sunki; zunki; su-kip; su-un-gìr; su-un-ki-ir; su-un-ki-ip; su-un-ki-kip	 king congir  
-𓇳 sun-king RA-Moses …  
+𓇓 𓏏 𓈖 ⋍ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 sunki; zunki; su-kip; su-un-gìr; su-un-ki-ir; su-un-ki-ip; su-un-ki-kip king congir  
+𓇳 sun-king RA-Moses son of …  
+
 
 [[𓀻]] chair 🪑 •sher 𒊭 ša  
 
