@@ -1,3 +1,5 @@
+𒊬 ŠAR < •GAR : [[garden]]² 𒊬𒊬 kirûm [[𓈙]] 𓏤 𓈉,  [[𓋴]] 𓋴 𓂋 𓂧 𓇝,  [[𓏅]]𓏏 𓈙 𓏤 𓈅  ⇔ 𓋴 𓆣 𓂋 < zard  
+
 𓈙 𓏤 𓈉||garden|! ← sha1den? 𓈉 den > shan?  
 𓈙 𓈇 𓏤||lake, garden, pool, basin (for liquids), sea| sha2deen : garden 𓈙𓈇𓏤 chad SEA ⇔ ocean?  
 𓈙 𓈇 𓁷 𓂋 𓇯 𓏏||tomb garden|Stier ⇔ MinoTaurus Labyrinth?  
@@ -14,6 +16,8 @@
 
 𒂊𒁲𒉡 	e-di-nu “Eden” < ᵍeʳ-di-nu Garden  
 𒂊𒁲𒉡 	alone, desert, steppe  
+
+
 
 𒄑𒊬𒃾𒈾	ĝeš kiri6-ĝeštin-na	kiriĝeštinak	kiri…tin > garden > yardin	"vineyard"
 𒄑𒊬𒈤	 ĝeš kiri6-mah	pleasure garden, park 	kirimah	kiri… > garden > yardin		

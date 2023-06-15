@@ -6,6 +6,8 @@
 𒅆𒋛𒀀 ši-ṭir •šcriṭir inscribed
 𒊭𒋫𒊒 	šaʳ-ṭa-ru scriter "write"
 
+𒊮 šagʳ in 𒊮𒋧 ≈ 𓊃 𓐍 𓂋 𓅱 𓏛 [[scrit]] 𒋧 sig₁₀ secret 𒋧 šūmū scheme #şummuru σχῆμα schédio σχέδιο "plan, plot"
+
 # scrit scribe script
 𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  ⇔ script  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt  

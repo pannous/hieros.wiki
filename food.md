@@ -31,14 +31,22 @@
 𓂓 𓏤 𓏳 𓏥 | food | খাবার khabar စားစရာ ca:ca.ra kakae
 𓂓 𓏤 𓏳 𓏥 | food | খোৱাবস্তু khüabostu eat-feast/thing
 
+Kost to-eat zu-eat שָׁתָה shatá
+
 𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage porthiant 𒁍 𒊑 buᵗri fodder  
 
 𒃲𒃲𒇻 	qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
+
+𒌋𒆰𒇻 	u-kul-lu אָכַל occul => Essen fodder [[food]] [[eat]] 𓎟@𓎡 Proto-Semitic *ʔakal 
 
 口 кхалла  qəlːə Kehle: كل kal אָכַל occul 𓁹 গেলা gela : 𓅨 [[swallow]] gulp голта 𓋴𓅨𓂋  
 口-लेना kǒu-lenā खाना khānā kaon [[carne]] 𓊔 ખાવું khāvũ kauen 𓃖 𓏳  
 𒀀𒅗𒇻 	a-ka-lu  bread, food, loaf, to eat  
 
+אוֹכֵל ochél 
+אִכֵּל איכל  'ikél
+אֻכַּל אוכל  'ukál
+אֹכֶל אוכל 'ókhel
 
 𓐍 [[𓎡]] Korb 🗑 🧺  
 
@@ -48,7 +56,11 @@
 𒄿𒌍𒉡   festival  
 
 
-𒋫𒆰𒌅 	ta-kul-tu te.cult t'okul™ !  
+𒋫𒆰𒌅 	ta-kul-tu te.cult ᵗokul™ 
 𒋫𒆰𒌅 	(cultic) meal  
+
+𒊮𒃲	šag₄-gal	šaggal < takul @ skillet (tripod Tiegel) #ˢukullû   food, fodder	carne?
+
+
 
 
