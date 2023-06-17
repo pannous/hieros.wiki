@@ -3,6 +3,8 @@ NUMBERS
 𒉌 𒄿 𒁀 ni-iᵐ-ba number  
 
 𒈪𒐊𒉡 mi-i-nu "number" vs manner (nu-)miᵇ-iʳ-nu ?  
+𒈪𒉡𒌅 	miʳnu "count" <> Menge Minute minor vs
+𒈪𒉡𒌅 	nu.miʳ number [[reverse]]
 
 𒆰 NUMUN member ⇔ [[numbers]]  
 
@@ -56,6 +58,11 @@ Coudée-turin Lineal (ruler)
 [𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count, [com](CON)pute[𓅯](𓅯)  
 
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | tanga @ Bantu  
+𒋃 •CND count <> 𒋃 Schnitt 𒋃 Kante 𒋃 knead
+𒋃 ŠID •shadd عدّ ˢʕadd add "count" consider!  [ع](∑)
+𒋃 ŠID 세다 seda 数点 shǔdiǎn ˢἀριθ ˢarith schachert zählt 
+𒋃 ŠID счита́ть sčitátʹ чисти čisti [[count]]
+
 
 [𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[[𓅱]]  Numero = lumero @ Aragonese  
 [𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[[𓅱]] Numbirds နံပါတ် nampat  
@@ -418,20 +425,20 @@ Enigma :
 
 소리다 1 2 3 Seum ᵇni da®  
 
-# 3 [[season]]s three-suns  
+# 3 [[season]]s three-suns
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 seasons of the month  
+# 3 seasons of the month
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 
-# year = 12 months à 30 days  
+# year = 12 months à 30 days
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
 ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  
@@ -577,9 +584,9 @@ AEGEAN :
 
 𐄽 ≠ left liquid liter  
 
-# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡  
+# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡
 
-# WEIGHT  
+# WEIGHT
 
 𐀸 we weight 𐄸 𐀸𐀸 mina 𐁚 SWA zwein second  
 
@@ -616,7 +623,7 @@ thirty-four talents (and) twenty minas of reddish gold …
 𒶣  
 𒷆  
 
-# Dents and notches  
+# Dents and notches
 Possibly all signs were connected to numbers, but some decidedly and more frequently:  
 [[𓏏]] tell ≈ zähl  
 [[𓎆]] dent ≈ ten ≠ dot  
@@ -624,7 +631,7 @@ Possibly all signs were connected to numbers, but some decidedly and more freque
 [[𒊹]] šar  
 for all other notches see [[dent]]  
 
-# rigs and knots  
+# rigs and knots
 [[𓌗]] rig rechnen mit knoten  
 [[𓂋]] Reuse creel  
 [[𓏲]] weir  
@@ -654,7 +661,7 @@ a'number δecree šú
 nominate him!  
 
 
-# ordinals  
+# ordinals
 3ʳᵈ եռորդ   yerord  
 4ʳᵈ չոռորդ  chorord  
 5ʳᵈ հինգերորդ ᶠhinkyerord  

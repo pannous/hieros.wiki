@@ -1,14 +1,16 @@
 𓍿 toe vs zeh /ts/  
 [𓍿](𓍿) [[𓎀]] ⇔ 𓐝? 𓏔 𓏕  
-𐊢  CARIAN LETTER D  
 [[𔗔]] sa (english za french ca)  
 [[𓊆]] 𓏤  קִיר kir < court > سور sūr sure  
-[[𒄑]]  
+[[𒄑]] cis
+[[𒌋]] [[cosmos]]	šu₄	totality, world
 [[𓐝]] com?  
 [[ⲥ]] sc / st ⲥⲓⲩ stár siriᵘˢ sphere  
 கோ kō  
 தோ tō  
 തോ t̪o  
+𓂧 χειρό < dast
+𐊢  CARIAN LETTER D  
 
 𓄜 తోలు tōlu 𓄛  தோல் (tōl)  തൊലി (/t̪oli/), തോല് (/t̪oːlɨ̆/) (hide), തോൽ (/t̪oːl/) (hide)  
 

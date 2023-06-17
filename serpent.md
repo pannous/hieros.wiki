@@ -1,11 +1,16 @@
 **Serpent** < bend,bunt ثُعْبَان ṯuʿbān Thuban ⲧϩⲟϥ ϥⲉⲛⲧ سَرُپھ saruph سَرُف saruf 
 
-𓋴 𓄜 𓃀 [[𓆓]] 𓏏 particoloured snake  
+𓋴 𓄜 𓃀 𓆓 𓏏 | particoloured snake  
 𓋴 𓍋 𓃀 𓏏 𓆙 | particoloured snake  
+𓋴 𓍋 𓃀 𓆄 𓏏 𓏤 𓆃 𓏥 | many coloured of plummage (of Solar Horus) | 色  sè.bunt
 𓋴 𓃀 𓇋 [[𓆚]] rebel-serpent (a demon) সাপ xap
 𓋴 𓌬 𓏏 𓆗 guiding serpent (of god)  
 
 𓋴 𓄜 𓃀 culiebra  > cobra™
+
+𒍝𒈽 šuba 𒍝𒈹 	šuba₂	šuʳbunt 𓋴 𓍋 𓃀	multicoloured
+𒍝𒈽 šuba [[super]] manly; young man; •ǧubar  גַּבְרִי gavri 𓀀 גֶּבֶר géver giver Geber 
+𒍝𒈽 šuba 𒍝𒈹 	šuba₂	sauber pure; clear; bathed	
 
 𒈲 sír < 𒈴 girₓ ≈ Kar (snake) 𒈲·𒆳 *kŕ̥miš  𓎡 𓄿 𓂓 𓏤 𓆙 worm 
 𒈴 gir/muš *kŕ̥miš  𓎡 𓄿 𓂓 𓏤 𓆙

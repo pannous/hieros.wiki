@@ -17,6 +17,9 @@
 𒊯 iškila 𓈙[[cul]] 𓊌 	石仔 sek6 seixo 자갈 ˢjagal Kiesel 小石 koishi zixir חַלּוּק ˣẖalúq  Kuller Kugel	#išqillatu 
 𒊯 pebble; container
 
+"testicles" < testa “pot, shell” < таш taş "stoneˢ" 𒉢 šir зирх zirx zirχ 𓌨 𓂋 𓅱 ყვერი q̇veri чуурга çuurga 
+"testicles" 𓃀 𓇋 𓏏 𓊌 بَيْضَة bayḍa 𓆇𓆇 బుడ్డి buḍḍi <> pot [[beide]] [[Eier]] [[dual]]
+
 # burned
 𒎎 [[𒌓]][[𒉌]] bir.nit  
 𒉌𒄑 par4 	≈ petra (ligature)  

@@ -11,3 +11,8 @@
 𒆳𒁕𒊒 	a grass  
 
 [[𒆹]] sug	reed-bed, marsh
+
+𒄊 ≈ 𒀲 in
+𒄊𒀴 šagina 𒀲𒀴 šakkan₆ saxon 𓇓 shirkan [[shar]][[king]] general, governor-general #šakkanak	
+𒄊 šub₅ 𒍣𒍣𒂠 ṢIṢIŠE₃ "sedge" šubₓ 𓇓
+

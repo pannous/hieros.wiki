@@ -3,6 +3,8 @@
 𓂠 ⋍ 𓅓 M :  
 𓂠 𓏏 𓁐  [[mother]]  
 
+𒂠 SUMUNX 𒋗 ≈ 𒍧 sum₅ 𒋗 ŠU.manuₓ 𓂠 𓂟 
+
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 #minû 	ennam "what"
 

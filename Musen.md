@@ -2,6 +2,9 @@
 𓅓𓅱𓅭 Μοῦσα ⩻ mōs morals modus mode "nature"
 𓅓𓅱𓅭 Μοῦσα ⩻ Μονθια Monthia [[mind]] manner ? Μοντια Montia [[mount]] 
 
+𒄷 𒉅 𒉆
+𒄷 𒊑 𒈽 𒈹 𒈺 MUŠ
+
 𓅓 𒄷𒄭 mut   (𒀉𒌀𒄿𒄷𒄭 	it-til i-mut “an owl”)  
 
 𓇗 Music 𒊩𒍠 mi₂za₃ 𓇘 shaman 𓇖 śamar 𒍝𒈠𒊒 zamár זַמָּר 
@@ -24,6 +27,12 @@
 𒄷 mıriçık @ [[Zazaki]] µbiriç "bird"
 
 𒄷𒉅	mušen-buru₅ᵈ	"swarm of bird " σμήνος smínos stormo "flock" หมู่ mùuˢ 무리 muri
+
+𒈺  MUŠ₃ ≈ 𒄷 MUŠEN in 𒈽 ≈ 𒈹  (𒍝𒈽 šuba 𒍝𒈹 	šuba₂	sauber, serpent [[𒈽]] misch-farbig mix )
+𒈻 	sed शीत śīta "cold" <?> 𓅭𓏏
+𒈺  sed₃ šed₉ শীত
+𒈹 	sed₆ 𒀀𒈹 	še₁₂
+
 
 𓎻 𓅡 𓏱 | soul, BA | ⲯⲩⲭⲏ psycho-moral מוסרי musarí 𒄷 mušen [[musen]]
 

@@ -5,3 +5,5 @@
 
 𒋗𒋫𒁍𒇻 	šu-ta-bu-lu
 𒋗𒋫𒁍𒇻 	mixed
+
+𒈺  MUŠ₃ ≈ 𒄷 MUŠEN in 𒈽 ≈ 𒈹  (𒍝𒈽 šuba 𒍝𒈹 	šuba₂	sauber, serpent [[𒈽]] misch-farbig mix )

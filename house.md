@@ -6,3 +6,5 @@
 
 𒀀 HA < Hof < h₂ep < 𓎛 𓃀 𓃀 𓈅 𓈗 in [[house]] 𒀀 e4 𒂍 e₂ 𒂷 ĝa₂ 𒀀 hamû home
 
+𒆜 KAS 𒆝 casa  𒆜𒆸 𒆜𒇥 "dwelling"    #šubtu₆
+𒆜 KAS 𒆞 castra 𒆜𒆜𒆸𒆸  "encampment" #šubtu₇

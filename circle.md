@@ -99,6 +99,16 @@ Estonian: ketas
 Kreisscheibe Kreisfläche  
 PIE *kʷékʷlos •kʷérkʷr  
 
+# "Kugel" filled sphere (bulb ball)
+🪩 🏐 ⚾ ⚽ 🎾 🥎 🏀 🏈 🏉 🏏 🎈 🏑 🏓 🔮 🖲 🍙 💬 💭 💡
+
+
+𒉢 šir ша́рик šárik ბოლქვი bolkvi ബൾബ് baḷbŭ bulbo bulb 泡 pāoˡ βολβός bolbós volvós "bulb, balls"
+𒉢 šir зирх zirx zirχ 𓌨 𓂋 𓅱 ყვერი q̇veri чуурга çuurga "testicle" < testa “pot, shell” таш taş "stoneˢ" 
+𒉢 šir ша́рик šárik սոխուկ soxuk կոճղեզ kočłez कन्द kanda кӏэнкӏэ kʼɛnkʼɛ күкәй kükäy Kugeln
+
+𒉢 šir [[dual]] బుడ్డి buḍḍi بَيْضَة bayḍa មើម məəm Zwiebel Zwei-Ball [[bi]] <> pot
+
 # full whole vs hole
 
 # half circle 𓍶 𓋪

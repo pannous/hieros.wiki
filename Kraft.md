@@ -1,5 +1,7 @@
 # Kraft
 
+𓌂 #xrp Kraft 
+
 𓇥 𓂋 𓇋 𓂡 kräftig "strong"
 
 𓐍 𓊪 𓈙 𓄗 •krapus : Krafts > *kret- “strong, powerful”  κρατύς kratús क्रतु krátu 𐬑𐬭𐬀𐬙𐬎 xratu [[α]]=ƒa  
@@ -11,7 +13,7 @@
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | [[Kraft]] > great?  
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | al-ʾakbar < كَبِير kabīr כַּבִּיר  
 
-𓐍 𓂋 𓊪 𓂥 𓄣 𓏤 | having authority | ← [[grab]] controll crown  
+𓐍 𓂋 𓊪 𓂥 𓄣 𓏤 | having authority | κρατύς ← [[grab]] controll crown  
 
 𓐍 𒆜 𒄒 𒆙 𒉫 𒌩 力 lìrum •l'virum "force" ( KASKAL GIŠ%GIŠ KAL%KAL Kraft )
 
@@ -103,5 +105,9 @@ nike
 𓇋 𓂋 𓏏   | duty | պարտք partkʿ > Pflicht ward <> guard 𓀸 𓐍 𓏏 𓏛 𓏥 
 
 ἀρχός arkhós “leader”
+ἀρχή arkhḗ ⲁⲣⲭⲏ αρχή archí "authority" @ monarch(y) κρατύς 
+
 
 𓋴 𓅱 𓏏 𓊡  gut gust "wind-force"
+𓋴 𓅱 𓏏 𓊡 <> סַמְכוּת samkhút <> कुवत kuvat
+

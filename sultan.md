@@ -3,6 +3,12 @@
 𓇓 𓏏 	ⲟⲩⲣⲟ  shouros    ♂  
 𓇓 𓈞 𓏏 ⲟⲩⲣⲱ shouriš(a) ♀  
 
+𓇓 𓏏 سُلْطَة sulṭa "authority"
+
+𓇓 𓏏 #nwt nüfuz "authority" secondary reading
+
+𓇓 ≈ 𒋥 šita₃ <> σιτάρι <> 𓊾 [[standard]] ?
+
 𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"
 
 𓀻 𓀼 𓁖 [[seat]]  <> sultan 𓇓 𓏏 𓀻
