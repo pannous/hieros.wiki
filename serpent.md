@@ -8,7 +8,7 @@
 
 𓋴 𓄜 𓃀 culiebra  > cobra™
 
-𒍝𒈽 šuba 𒍝𒈹 	šuba₂	šuʳbunt 𓋴 𓍋 𓃀	multicoloured
+𒍝 𒈽 šuba 𒍝𒈹 	šuba₂	šuʳbunt 𓋴 𓍋 𓃀	multicoloured
 𒍝𒈽 šuba [[super]] manly; young man; •ǧubar  גַּבְרִי gavri 𓀀 גֶּבֶר géver giver Geber 
 𒍝𒈽 šuba 𒍝𒈹 	šuba₂	sauber pure; clear; bathed	
 

@@ -111,3 +111,6 @@ qırmısqa ≈ formaica  ( [[ant]] )
 
 𒊾 #šurpu šuruppû šurīpu [[peculiar]]
 𓐠 𓏤 𓂋 𓏤 𓏘 𓅱 𓇲 𓏤𓏤𓏤 | snow | sꜣrꜣq 𓐠𓂋𓏘 서리 seori •šaraq  𒊭𒆷𒄖 šalagu תלג שֶׁלֶג šéleḡ < תלג talag تلج
+
+
+𒍏𒆕 ≈ 𒄑𒆕 šukur spear ( [[peculiar]] 𒍏 Erz / 𒄑 wood )

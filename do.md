@@ -44,3 +44,9 @@ TO semitic prefix [[causative]]
 # dık taga ?
 𒁍	sir₂ 𒊺𒅕 še-er	šer => сырдык sırdık bright
 𒉆 SÍN "sin" 𒉆𒋳𒂵 SÍN-tag-ga Sündigen
+𒋗𒆥	šu-kin	šukin	prostration
+
+# 𒆪 dab₅ do
+𒋗𒆥𒆪	šu-kin dab₅	šukin dab	to prostrate oneself
+
+# 𒆪 KUR.dab₅ kartam

@@ -21,6 +21,7 @@ te-em-ti / te-ip-ti for tempti "lord" hint at nasalizations in [[Elamite]]
 
 𒋩𒈪𒉡 	šur-mi-nu ܫܘܽܪܒܻܝܢܳܐ šurbinnā  cypress  
 
+𒌋𒌋 binary 𒄑𒋗𒌫𒌋𒌋 šurmin שׁוּרְבִּינָא šurbinnā
 
 𒅎𒂂; 𒅎	muru9;muru₃ #murû #imbaru explicit ambivalence!
 
@@ -108,3 +109,4 @@ bein⇔jaMB
 𒋳 šum 
 𒋳 sub₆  
 𒋳 suv ≈ 𒋰𒋰⋅𒀹 ≈ 𒃕  
+𒁨

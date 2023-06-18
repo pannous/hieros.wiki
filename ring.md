@@ -6,6 +6,7 @@ see
 [𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ sank™  
 [[𒉭]] RÍN ring/egg shape  
 
+𒋗𒄥	šu-gur šugur #šugurru cygyr gyűrű кальцо́ kalcó κύκλος kúklos cearcall [[circle]]
 𒂠𒄥 ešgur sgyro "ring" ≈ cheiro
 𒂠𒅗 eškiri sgyro "rope"
 

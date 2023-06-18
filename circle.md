@@ -450,3 +450,7 @@ twist torzió torque astorcu storcu στρίβω strívo strangle csavar סוב�
 
 𒄒 ≈ 𒆜 KAS ≈ haš in [[fruit]]:
 [[𒈢]] hašhur 𒈢  #hašhûru ܚܙܘܪܐ ḥazzūrā "apple, marble, ball" "Kugel" [[circle]] < 𒄭𒂗𒍪𒊒 /ḫinzūru/ 
+
+
+[[𒄥]] gur "curve" => gyro #kanāšu; kanānu; kapāpu; qadādu
+𒄥 gurgur 𒌆𒋗𒄥𒊏 tug₂ šu-gur-ra šuʳgura sarıq šgura цюрба́н cjurbán "turban"

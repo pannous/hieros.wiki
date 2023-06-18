@@ -8,6 +8,7 @@ Sart זרע Saát [[𓇡]] Saat seed < śäktālye  zišša@Elamite
 𐀭	SA Samen 𐀭 Sesame …  
 
 𒊺𒆰	še-numun semen seed	
+𒋗𒆰 šu-numun semen seed
 
 𓅖 𓇋 𓇋 𓅱 𓈗 | semen, seed of man | man-sea™  
 𓅓 𓅓 𓈒 𓈒 𓈒 | seed corn of emmer ? | [[emmer]]  

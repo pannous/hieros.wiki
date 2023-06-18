@@ -6,6 +6,8 @@
 
 𒀭𒌓 Šamaš  
 
+𒀯 šun₂ "shine"
+
 𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne gün [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone” 
 
 𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 [[𓇳]] υθν θυν > [[sun]]  
@@ -59,6 +61,8 @@
 𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God ⇔ Salam (peaceful)  
 
 # SUN ⇔ [[SHINE]] 𔗵
+𒀯 šun₂ "shine"
+
 𒀸𒈨;𒀸𒈨𒌓𒊕𒁇	aš-me ašme šamšatu "radiance, shine" сияние sijanie 闪耀 shǎnyào	𒁇 #barīru
 
 𒋢𒅆 su-lim 𒋢𒉌𒅎	su-li₂im  sulim "awesome radiance"

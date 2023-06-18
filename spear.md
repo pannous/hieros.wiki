@@ -8,7 +8,9 @@ see sword : [[machete]] μάχαιρα mákhaira ma.ǧər
 
 𒀉𒁍𒁕  a2-gid2-da #ariktu "spear"  
 
+𒍏𒆕 ≈ 𒄑𒆕 šukur "spear" შუბი šubiʳ "lance"
 
+𓋴 𓂧 𓄢 •sučeiro šukur 𒍏𒆕 ≈ 𒄑𒆕 "spear"
 
 [[𓇼]] sphere ⇔ 𓇮 Dorn [[dagger]]  
 

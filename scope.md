@@ -7,6 +7,8 @@
 
 [[𓌈]] scepter 𓋴 𓌈 𓆓 𓏏  
 
+𒂙 šibir shepherd's staff
+𒂙 šibir šᶜibᵗir scepter
 
 see [[measure]]  
 

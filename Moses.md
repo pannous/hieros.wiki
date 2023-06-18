@@ -79,3 +79,6 @@ my lords
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” κουνούπι kounoúpi +++ GRE  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | cunupi … 𓅓Mo𓋴S𓀙𓅯Qi𓏛𓏥Tor ⇔ Con-MuskeTier?  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | ⇔ акәыбры aḳ°əbrə  
+
+# anointed Christ v0.1?
+𐎎𐎌𐎈 mšḥ annoint сма́зать smázatʹ 𒋁 šeš₂  šeš to anoint  schmieren 𐍃𐌰𐌻𐌱𐍉𐌽  salben   #pašāšu   anoint

@@ -85,3 +85,5 @@ kernel : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 cloth 	𒅅𒁷	ik-tin	кездеме kezdeme ткані́на tkanína туҡыма tuqıma permutated  < clothin' !?  aktin-filamente;) Kitteln?  ქსოვილი ksovili  сукно́ suknó techno ټوکر‎ ṭukər Tuch  textilia texta 	++!  
 
 𒉏 LAM Lamm in 𒃢𒉏 spring lamb  [[permuted]]
+
+𒋗𒉪;𒄑𒋗𒉪;𒋗𒊺𒅕 šunir #šurinnu "emblem" 	šušer ≈ شِعَار šiʕār 

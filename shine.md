@@ -1,6 +1,8 @@
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓  
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪 EN.ZU  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
+𒀯 šun₂ "shine"
+
 𔗵 sù shine ⇔ 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶  
 
 φαίνω phaínō piiun  piː-un ⋍ piːh-un bái 白 [[white]]  

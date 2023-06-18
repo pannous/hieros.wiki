@@ -1,6 +1,6 @@
 [𓍔](𓍔)  
 [[𓍘]]  
-𒋾
+
 TI	|	[[𒋾]]|[[𓋹]]Tink  
 TI	|	[[𒋾]]| 𓉻 dart, dort, door ( Tür : there )
 TI2	|	[[𒎗]]  
