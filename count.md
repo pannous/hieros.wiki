@@ -1,3 +1,14 @@
+count @ Hand-Kante
+count in 𒋗 quint 5
+ponder in 𔑂 penta 5 𔐨 𓂬
+
+𒋗 šu.ant
+𒋗 šuᵐᵃ ∑
+
+𒋙 šuš sixth 𒋙 ⅙ 𒑝 ⅓  𒑞 ⅔  
+
+𒌋𒋗  šuš-šu 
+
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | tanga @ Bantu  
 𓍿𓈖𓌙𓅯𓏌𓅱𓏜 count², quantity > ƙidaya @ Hausa  
 𓍿𓈖𓌙𓅯𓏌𓅱𓏜 taodin تعدين [[you]] count  

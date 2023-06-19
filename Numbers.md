@@ -500,25 +500,37 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒎗 𒃻 𒋩 𒉻 𒎕 𒀸𒃻 𒃻 𒊸 𒊺 𒉻 𒍩  
 
-
-𒐞  GESHU 600 𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10.  
-𒐞  𒐟 𒐠 𒐡 𒐢 … 3000  
-
 𒊹 ŠAR₂ 3600 𓎟 “all”  
 
 𒄭  𒐣   𒐤   𒐥   𒐦   𒐧   𒐨   𒐩   𒐪   𒐫   ŠAR₂ 3600*x  
 
 𒐬   𒐭   𒐮   𒐯   𒐰   𒐱   (šaru  36,000)  
 
-𒀸 aš 𒍗 uš ≠ 𒁁 𒑘  𒑙  𒁇  
+𒀸 1 aš 𒍗 uš ≠ 𒁁 𒑘  𒑙  𒁇  
 
-𒑚 ⅓   𒑛  ⅔ 𒑜 ⅚  𒑝 ⅓  𒑞 ⅔  𒋙  
+𒀸 1 aš erst eins
+
+𒀸 1 ina ≈ one (of)
+
+𒄬 ½ half 𒄭 hi 𒄮 𔓷 𓇷 𓇸
 
 𒑠 ¼ 𒑢 ¼  𒑡 ⅙ 𒑟 ⅛ aš 𒀸? 𒑣 ¼ GUR  𒑤 ½ GUR 𒄧   GURUN  𒍴 DAG  
 
-𒆪 𒌆 𒉇 𒑥 𒍵 𒋗 𒂠 𒅖  
+𒑚 ⅓  𒑛  ⅔ 𒑜 ⅚  
 
-𒌋  𒐴   𒐵   𒐶   𒐷   𒐸   𒐹   BURU  
+𒋙	⅙ 𒑝 ⅓  𒑞 ⅔  
+
+𒋙	šuš sixth ⅙  <>
+
+𒐞 GESHU 600 𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10
+
+𒐞  𒐟 𒐠 𒐡 𒐢 … 3000  
+
+𒌋 mono [[𒌋𒌋]] man min 𒌋𒌋𒌋 moons 𒌗 months [[𒈨𒌍]] meš [[𒎌]] mu.an.na Monat 𒈬𒀭𒈾 #sanat 🌕/🌞 [[year]]
+
+𒌋  𒐴   𒐵   𒐶   𒐷   𒐸   𒐹   BURU  ?
+
+𒆪 𒌆 𒉇 𒑥 𒍵 𒋗 𒂠 𒅖  
 
 
 ⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞ half bruch brüche fractions rationals 1/ 1/2 1/3 2/3 3/4  

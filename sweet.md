@@ -28,14 +28,21 @@
 𓇛 | sweet (of flavour, odour) | mahalimuyak  
 𓇛 | sweet (of flavour, odour) | καραμέλα karaméla ⇔ query?  
 
+
+
+𒈹𒂞  šušum #šûšu ≈ süß in 
+𒈹𒂞  šušum Süssholz نَبَات اَلسُّوس nabāt as-sūs عِرْقْسوس  ʕirgsūs licorice 
+𒈹𒂞  šušum женско биле žensko  
+
 𓇛 𓅓 𓂝 | question | ἐρώτημα erṓtēma ερώτημα erótima téma ⇔ thema theme  tema demando  
 𓇛 𓅓 𓏜 𓄣 𓏤 | joyful |  
 
 𓋴 𓃀 𓌟 𓆱 𓇛 𓇛 | Sweet flag ? |  
 
---  
-𓎡 𓈖 𓇋 𓀢 | sullenness |  
-𓎡 𓈖 𓈖 𓆱 | Sweet flag | ⇔Knesset?  
+# suggar cane
+
+𓎡 𓈖 𓇋 𓀢    | sullenness |  <> ?
+𓎡 𓈖 𓈖 𓆱 | Sweet flag | ⇔ [[cane]] ⇔ Knesset?
 
 𓐍 𓈖 𓌰 𓅓 𓂉 𓐎 | make sweet-smelling |  
 

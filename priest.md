@@ -12,19 +12,26 @@
 see [[𒋖]] prayer
 
 
-
-𒉣𒈨𒅤;𒉣𒈨	abgal₂;abgal	abgal	sage; priest	𒉣𒈨 gnome < gnost!		#apkallu 	sage
+𒉣𒈨𒅤;𒉣𒈨	abgal₂ #apkallu 	"sage; priest"	𒉣𒈨 gnome < gnost!		
 
 𒂼𒃲	ama-gal	amagal	grandmother; a priestess 	Groß Oma!			
 
-𒀀𒌅	ʷa-tu	ʷatu •ward	a priest or cultic functionary; doorkeeper?
-𒀀𒌅	
+𒀀𒌅	ᵇa-tu Pastor #pašīšu ʷa-tu	ʷatu •ward	a priest or cultic functionary; doorkeeper?
+
+𒀀𒌅 bu-tu <> Bhuddha
+
 𒁓;𒎎𒁓	bur;na₄ bur	bur	(food) offering, sacrifice; meal(-time); (stone) bowl; a priest	bural > bowl <<<		#abru;naptanu;nīqu;pūru 	bowl
+
 
 
 𒊩𒇬	emeš emezi eziₓ 	en-priest of Ea #ēnu ša Ea
 
-𒈨	išib	išib	sorcerer, magician; incantation priest, exorcist; pure; clear; a purification priest; incantation, spell	"me:magi  sip:spell 𒈨 šip სუფთა supta šib صفی safi ""clean"""		#ellu;išippu;pašīšu;ramku;āšipu;šiptu 	priest
+𒈨	me magi magician #ramku
+𒈨	išib spell
+𒈨	išibᵉʳ šiptu 7 scepter "sorcerer" 
+𒈨 šip სუფთა supta sauber šib صفی safi "clean, pure" 
+
+𒈨	išib	išib	sorcerer, magician; incantation priest, exorcist; pure; clear; a purification priest; incantation, spell	"me:magi  sip:spell 𒈨 šip სუფთა supta šib صفی safi ""clean"""		#ellu;išippu;pašīšu;ramku;āšipu; 	priest
 𒅗𒅲𒅅	ka-mu₇-ĝal₂	kamuĝal	incantation priest	@ chamber 𓇗 song? ϫⲉⲣⲉ ϫⲱⲟⲩⲓ ⲯⲁⲗⲙⲟⲥ  psalm		#wāšipu 	incantation
 𒇽𒆀𒆀;𒆀𒆀;𒇽𒅲𒅲;𒅗·𒃷@t𒅗·𒃷@t	lu₂mu₁₃-mu₁₃;mu₁₃-mu₁₃;lu₂mumun;muₓ(|KA×GAN₂ @t|)-muₓ(|KA×GAN₂ @t|)	lumumun	incantation priest 				priest
 𒈦𒈦	maš-maš	mašmaš	sorcerer, incantation priest	magician master		#ašīpu;mašmaš(š)u 	sorcerer
