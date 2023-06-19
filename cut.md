@@ -28,6 +28,11 @@ CNIT 𒃰 cut Schneider 𒃱	kinda	barber, hairdresser #gallābu 𒅅 GAL = 𓌳
 𓄿 𓋴 𓐍 𓌴 | sickle | [[scrape]ᵃˡ серп סערפּ срьпъ srĭpŭ  δρεπάνι दरांती ⇔ sterben  [𓌛](𓌛) chopper ⇔ scope   
 𓄿 𓋴 𓐍 𓌴 | sickle | ᵃˡ[[skin]] чин čin
 
+𒋳 sub₆ chop 
+𒋳 suv "saw" 
+𒋳 šuš₄ "to cut, fell; to trim, peel off"
+𒋳 šuš < TUG ¦ [[cut]] [[reverse]]
+
 
 𒄢 •[[cut]]
 𒄢 cat 𒄢𒈝 Kater catˡ cult gulᵗum ⇔ 

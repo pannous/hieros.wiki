@@ -1,4 +1,4 @@
-[[𓄙]] ¦  
+¦ [[𓄙]]   
 
 Todo: merge [[RTL]] [[right-to-left]] [[mirrored]] rotated [reverse](reverse)d  
 

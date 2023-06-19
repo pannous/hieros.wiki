@@ -8,7 +8,9 @@
 
 𓌲 𒅗𒁀𒁍 ka-ba-bu kababuʳ "shield" 𓂚
 
-𓇋 𓎼 𓊪 𓇲 | overcast, cloud cover | a'coopertus 𓎼 𓊪 𓇲 [[cover]]'ed  
+𒋙 šú [[super]] > cover
+
+𓇋 𓎼 𓊪 𓇲 | overcast, cloud cover | a'gopher 𓎼 𓊪 𓇲 cover
 
 cover in english and semitic languages are almost the same word, either very old cognates or a loan word.  
 However the semitic branch is much broader and at its center is the word  
