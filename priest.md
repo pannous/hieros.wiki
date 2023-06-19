@@ -20,7 +20,9 @@ see [[𒋖]] prayer
 
 𒀀𒌅 bu-tu <> Bhuddha
 
-𒁓;𒎎𒁓	bur;na₄ bur	bur	(food) offering, sacrifice; meal(-time); (stone) bowl; a priest	bural > bowl <<<		#abru;naptanu;nīqu;pūru 	bowl
+𒁓 pūru bural "priest	bural > bowl"
+
+𒁓;𒎎𒁓	bur;na₄ bur	bur	(food) offering, sacrifice; meal(-time); (stone) bowl; a priest	bural > bowl <<<		#abru;naptanu;nīqu; 	bowl
 
 
 
