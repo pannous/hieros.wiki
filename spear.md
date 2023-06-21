@@ -48,3 +48,5 @@ see sword : [[machete]] μάχαιρα mákhaira ma.ǧər
 𓃀 𓎛 𓋴 𓂡 | hunt | ⇔ bow? ⇔ spear 𐎕[[𐎄]] ṣbr/ṣd(sic) [[reverse]]  
 𓃀 𓎛 𓋴 𓂻 | hunt | Indonesian: buru berburu បរបាញ់ bɑɑ bañ  
 𓃀 𓎛 𓋴 𓂻 | hunt | be.hetz ⇔   𓎛 𓍿 𓏏 𓃤  hyena  , 𓄿 𓊃 𓍬 𓂻  
+
+𓌕 ≈ 𒋾 taxus (yew, javelin)

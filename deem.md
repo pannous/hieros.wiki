@@ -1,5 +1,7 @@
 # deem obdúmat [[DOM]] doom
 
+𒁮 dam deem "believe" ≈ 𒌓 TAM τῑμάω tīmáō “honour” "to trust; to believe"
+
 𒁶𒈠 𒁆𒈠 dimma #ţēmu dämmer denk deem
 
 𓄣𓏤  | think   | ment > vermeinen, vermuten  

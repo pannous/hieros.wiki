@@ -102,3 +102,5 @@ sent ⇔ sondieren
 𒄑𒌆𒉿𒊑	geštu₂ l'isten l'istamaʕa اِسْتَمَعَ @ Stimme
 
 𓋴 𓅓 𓂸 𓏏 𓄔 > чу́вам čúvam ⇔ Schwanen? 𓂸  
+
+𒂠 ᵐᵃEŠ <> manus in 𒋼𒂠 teᵐeš ድምፅ dəmṣ́ Stimmeˢ <> [[hear]] [[𒎌]] [[ment]] rebus

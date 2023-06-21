@@ -1,3 +1,5 @@
+[[𓏛]] 𓏥 -ment ments mens <> 𒎌 mes 
+[[𓏛]] 𓏥 in 𓌥 𓃀 𓅱 𓏛 𓏥  ḏbꜣwᵐ replacement (𓃀 𓅱 | place )  𒈭𒄷𒌝 dahᵇhu-um   tahhum
 [[𓏠]] garment [[𓋳]]  
 [[𓁷]] Mensch ⇔ منشان menšēn “because” ⇔ ment  
 [[𓄣]]𓏤 mind ⇔ heart  

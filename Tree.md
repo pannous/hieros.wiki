@@ -167,3 +167,6 @@ Mongolian: мод mod > wood 木的
 𒄑 ᴴEC Hecke hedge  
 𒄑 IC in 𒄑𒋀 ᵃˡic-šeš عِرْقْسوس ᵃˡʕirgsūs licorice 
 𒄑 •IRC / •IRG? ^^ birch
+
+
+𒀭𒁹𒀭 [[street]] visually tree crowns / milky way 𒋻 callaˣ ≈ galaxis  @ [[cosmos]] 

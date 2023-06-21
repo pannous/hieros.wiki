@@ -13,6 +13,8 @@ Teil [[2]] [[dual]] entzwei
 𒆸 dil in dilim₃ 𒇌 ≈ 𒆸𒅎  
 𒇥 dul₂/ḫab₂ dull deep(en) ⇔ Teil  
 
+𒌝 dih₂ دَاء dāʔ tehi teki@Toch. < die ≈ 𒌅  tur₅ "disease" <>  հիվանդություն doenza dolentia doleō ādl √*delh₁- Teil
+
 𒉺𒅁𒁲𒇻 sab-di-lu sub-teil "broken off"  
 
 𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  

@@ -2,6 +2,9 @@
 
 Central root of a many-branched linguistic tree:  
 
+𒋻 TAR track > tillaˣ > callaˣ ≈ galaxis
+𒋻 TAR track ≈ ˢtrack Strecke شَارِع šāriʕ सड़क saṛak 𒀭𒀹𒀭 #sūqu سكّة sekka 
+
 [[drag]] [[trag]]  
 dice [[duce]] dào 道 doceō teach docket **docu**ment [[token]] < [[take]] < **trag** **[[track]]** 道 > [[𓈍]] [[tag]] 𓏴 > ✓ tick ticket ⇔ [[title]] [[tablet]] tread treat tret tram trample 𓇼 𓏏 𓇳 Tag [[𒌓]]?  
 
@@ -13,7 +16,7 @@ dice [[duce]] dào 道 doceō teach docket **docu**ment [[token]] < [[take]] < *
 track *dorga  доро́га doróha 도로 doro [[road]] reversed  
 
 tract ⇔ direct [[𓂧]] 𓏏 𓏤  
-[[track]] طُرُق ṭuruq سكّة sekka सड़क saṛak Strecke ⇔ straight  
+track طُرُق ṭuruq سكّة sekka सड़क saṛak Strecke ⇔ straight  
 track ط ر ق ṭ-r-q דֶּרֶךְ dérekh “[[road]]” सड़क  
 [[track]] ^trogma δρόμος drómos droga доро́га doróha 도로 doro 道路 どうろ dōro [[road]] راه râh rue ル ru lu!  
 

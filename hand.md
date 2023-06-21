@@ -16,7 +16,10 @@ Kante vs Carpe
 𒆏 KAP  
 
 # Tatze
+
 𒋗 ⲧⲟⲧ tot ⲧⲱⲣⲓ tōri !? <<< "hand" <> Tat [[do]] / Du 2nd pers. pl
+
+𒋳 𒋷 𒋸 𒋹 tibir tibir₂ tibir₄ tibir₃ hand; fist
 
 𒋗 šu 手 shǒu hand 𐘈 SE 𐀮 se 𒅆 ši ≠ 𒂠 EŠ ≠ 𒍵 ≠ 𒑥 ≠ 𒌆 ≠ 𒑦 ≠ 𒅖 iš  
 

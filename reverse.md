@@ -260,3 +260,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒄑𒁔;𒄑𒁖;𒄑𒁓 {ĝeš}par{ĝeš} βρόχος (s)brókhos
 
 𒄑𒋗 šu{ĝeš} shackles
+
+𐎔 tab ¦ repeat  [[reverse]] 

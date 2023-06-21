@@ -1,4 +1,4 @@
-𓃀𓍢𓇩 [abstract](abstract) [𓃀𓍢](𓃀𓍢)𓇩 [bu](bu)ch to turn adjectives into verbs [nouns](Nouns)  
+𓃀𓍢𓇩 [abstract](abstract) 𓃀 𓅱 [[𓇩]] Buch marker to turn adjectives into verbs or [nouns](Nouns)  
 
 [[𒁍]]   BU  
 
@@ -8,7 +8,7 @@
 
 𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness | beauty  
 
-𓃀 𓅱 | place |  
+𓃀 𓅱 | place |  𓌥 𓃀 𓅱 𓏛 𓏥  ḏbꜣwᵐ replacement 𒈭𒄷𒌝	dahᵇhu-um	tahhum
 
 𓃀𓍢𓎟 all people ⇔ poly pan  
 

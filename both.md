@@ -17,6 +17,12 @@
 𒅆𒅆 beide Augen [[bad]]
 𒅆𒅆 bad₅ ≈ beat in 𒅆𒅆𒅆𒅆	bad₅bad₅ “defeat”	#dabdû •beat (in battle)  [[dual]] [[duplication]]
 
+𒋰 dab₂ double
+𒋰 di²bi ¦ [[beide]] [[both]] [[reverse]] 
+𒋰 tab two twins
+
+𓃀 𓃀 بدا bada "begin" 𒋰 tab 
+
 # binary
 
 𓃀 𓈖 𓏏 𓏮 | two baboons (which greet the morning sun) | Viannas +++ ⇔ Venus! bonobos (dual)  

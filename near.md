@@ -1,7 +1,8 @@
 1. 𓐍 𓂋 xuɽk kurz! 
 2. 𓂋 𓉔 𓅱 𓏥, 𓂋 𓏤 𓂝 𓏤 right(here)
 3. 𓍚 𓅱𓂻 𓆑  ?
-4. 𓏏 𓎡 𓈖 𓂻 tĕka ᵈyakın 𒋼𒄷 	ṭe-ḫuⁿ adjacent   !!
+4. 𓏏 𓎡 𓈖 𓂻 tĕka ᵈyakın 𒋼 teĝ₃ 𒋾 teĝ₄ "near" 𒋼𒄷 	ṭe-ḫuⁿ #ţehû adjacent  
+
 
 𓏏 𓎡 𓂻 | •near | daga@Tungusic దగ్గర daggara@Dravidian 𓐍 𓂋 "near" !
 𓏏 𓎡 𓈖 𓂻 | be near, approach, draw near, attack (someone), border (on) |  
@@ -12,6 +13,8 @@
 𓏏 𓎡 𓈖 𓂻 | come near| أَتَى جا ʾatā gā (combined roots)
 𓏏 𓎡 𓈖 𓂻 | come near| ἱκάνω ᵗhikánō ἥκω ᵗhḗkō ἱκνέομαι ᵗhiknéomai  ἵκω ᵗhíkō !!
 𓏏 𓎡 𓈖 𓂻 | come near| at-kommen <> आना ānā-come ankommen vs zukommen [[come]]
+𓏏 𓎡 𓈖 𓂻 | come near| 𒁾	tehi 𒌝 tehi₂ <>
+𓏏 𓎡 𓈖 𓂻 | be near | 𒋼𒄷 	ṭe-ḫuⁿ #ţehû 𒋼 teĝ₃ 𒋾 teĝ₄
 𓏏 𓎡 𓈖 𓂻 | be near | •takan/dakan dakat@Malay ជិត cɨt •ankit reverse next onkos@Celt  
 𓏏 𓎡 𓈖 𓂻 | be near | ᵈyakın @Turk < *daka- “follow” track'ing ☑  
 𓏏 𓎡 𓈖 𓂻 | be near | ᵈᵉvicino +++ at/the.vicinity vīcīnitās  vīcīnus “near” ⇔ vīcus Weg  

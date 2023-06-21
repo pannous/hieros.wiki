@@ -25,6 +25,11 @@
 
 𓃀 pro… przychodzić (pl) impf, przyjść (pl) pf; (by vehicle) przyjeżdżać (pl) impf, przyjechać (pl) pf  
 
+
+𒌝 um ≈ [[come]] in 
+
+𒁾	tehi 𒌝 tehi₂ 𒋼𒄷 ṭe-ḫu #ţehûⁿ 𓏏 𓎡 𓈖 𓂻 tĕkaⁿ 𒋼 teĝ₃ 𒋾 teĝ₄ доаѓа doaǵa [[near]] (verb and adjective)
+
 𓏏 𓎡 𓈖 𓂻 | be near, approach, draw near, attack (someone), border (on) |  
 𓏏 𓎡 𓈖 𓂻 | come near| tĕka teka @ Austronesian ⇔ take-on towards  
 𓏏 𓎡 𓈖 𓂻 | come near| datang @ Malay (𓎡 old T)  

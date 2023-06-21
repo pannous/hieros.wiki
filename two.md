@@ -11,6 +11,10 @@
 [[𓏙]] DU <> deo theo 
 [[𓇮]] DU
 [[𓏚]] DU 2 vs DURA 3 
+[[𓄋]] 𓏏 𓊪 ⲧⲁⲡ [[𒋰]] TAB 𓂧 𓃀 𓄏 "horn" :
+[[𒋫]] TA.pir 𓏏 𓊪 𓇋 𓅱 𓃒 two-horn 
+[[𒋰]] tabʳ toveri tovarăș towarzysz ἑταίρα hetaíra ἑταῖρος hetaîros társ
+[[𒋰]] DAB₂ double
 [[𒐀]] DIDLI  
 [[𒆕]] DU 
 [[𒁲]] DI 

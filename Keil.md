@@ -51,8 +51,9 @@ Keil > 𒅅 GÁL Egge®  < [[𒆥]] GUR
 
 
 
-𒀠𒇻  ᶜal-lu ⇔ 🍌 केला kelā Keilfrucht  
-𒀠𒇻  ᶜal-lu ⇔ 🍌 ⲁⲗⲗⲱⲕⲏ ↔ ⲁⲗⲗⲱⲕⲓ banana  
+𒀠𒇻  ᶜal-lu Keil hoe
+𒀠𒇻  ᶜal-lu Keil ⇔ 🍌 केला kelā Keilfrucht  
+𒀠𒇻  ᶜal-lu Keil ⇔ 🍌 ⲁⲗⲗⲱⲕⲏ ↔ ⲁⲗⲗⲱⲕⲓ banana  
 
 
 kirka ⇔ krumpáč ⇔ [[curve]]  
@@ -73,3 +74,5 @@ krǫmpn “cramp” kopáč “digger”  dagger
 1 ek Eck edge [[𒁹]] daš [[dagger]]  
 
 𒄬𒄬𒆷 	hal-hal-la halhala	¬heil killᵈ "completely destroyed"  
+
+𒋾𒆠𒀧	ti-ki-il	tikil	de'keil pointed 	

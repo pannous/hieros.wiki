@@ -11,9 +11,23 @@ MA.EGIR [[𒈱]] 길 gil ڕێگە rêge орук oruk < سڑک saṛak [[street]
 [[track]] δρόμος drómos droga доро́га doróha 도로 doro 道路 どうろ dōro [[road]] راه râh rue ル ru lu!  
 
 [[𒋻]] esirra :  
-𒋻 SILA calla  
+𒋻 SILA calla < 𒌵 tilla 𒀭𒀹𒀭 tilla₅ <
 𒋻 TAR track > شَارِع šāriʕ <> 𒂊 𒁍 ;𒂊 𒋓  e-sir₂ e-sir spreet ≈ street? 
 𒋻 KU course  
+
+𒀭𒁹𒀭 ≈ [[𓊖]]
+
+𒌵 			tillaᶜ < track 𒋻 TAR 
+𒀭𒀸𒀭		tilla₂
+𒀭𒁹𒀭 		tilla₃
+𒀭𒀸𒀀𒀭 	tilla₄
+𒀭𒀹𒀭 		tilla₅
+𒀭𒀭	 		tillaₓ	> calla street	
+
+𒀭𒁹𒀭 [[street]] visually milky way 𒋻 callaˣ ≈ galaxis  @ [[cosmos]] 
+
+𒀭𒀹𒀭 #sūqu شَارِع šāriʕ Strecke < ˢtrack 𒋻 TAR track 
+
 
 𒋢𒇻 	su-lu calla  
 𒋢𒇻 	lane, street ⇔ 𒇻 rue  

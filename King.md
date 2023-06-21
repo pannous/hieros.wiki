@@ -215,3 +215,5 @@ https://en.wikipedia.org/wiki/List_of_Elamite_kings
 𓈎 𓈖 𓈖 𓂡 | supremacy | Können / ⇔ queen, kunig
 𓈎 𓈖 𓇋 𓏲 𓂘 𓆱 | palanquin (Sänfte)| Queen-bare 
 𓈎 𓈖 𓏏 𓂡 | valour | Kühnheit kunhaz kunaz / ⇔
+
+𒄑𒄑𒌆 ĝeš taskarin  taškarin  king, tall, pure, luxuriant  !?
