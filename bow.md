@@ -1,4 +1,16 @@
-[[𒉼]] PAN	𒌀𒉺𒉡 	til-pa-nu “bow” < ⲫⲓϯ phoi™ 𓌔 𓏏 𓏤 𓆱
+𒉼 𓌔 𓌓 𓌒 𓂚 𓐮 𓌕 𓀎
+
+"bow" phoiᵗ ⲫⲓϯ bieg @ 𐌱𐌰𐌲𐌼𐍃 tir @ [[tree]] [[𒌁]] 
+
+𒉼 PAN пуньдь puņd̦ √bend 𓌔 𓏏 𓏤 #pḏt phoiᵗ ⲫⲓϯ 𓊪 𓂧 𓌒 widen 𓊪 𓆓 𓌒 stretch
+
+[[𒉼]] tir₅ 𒋛𒀀 tir₄ < тиӈур tiṇur τόξον tóxon <> τείνω teínō tendo tension þennan [[þ]]
+[[𒌁]] tir < тиӈур tiṇur Tanneʳ [[tree]]
+[[𒌁]] tir 	"bow" <> 𓌕 [[𒋾]] TIʳ تیر tîr তীর tīr "arrow" 𓉻 [[arc]]
+[[𒌁]] tir ≈ tilpanu 𒌀𒉺𒉡 til-pa-nu “bow” [[𒉼]] PAN	
+
+
+[[𒉼]] PAN	in tilPanu 𒌀𒉺𒉡 til-pa-nu “bow” < ⲫⲓϯ phoi™ 𓌔 𓏏 𓏤 𓆱
 [𓌔](𓌔)𓏏 𓏤 𓆱  τόξον Tocharian  
 [𓌔](𓌔)𓏏 𓏤 𓎡𓎡𓏏 𐎋𐎛𐎏  curved  [[𓄏]]+ [[𓌕]]  
 [[𓉺]] 𓏏 𓌔 bolt vs bow & Pfeil  
@@ -7,6 +19,7 @@
 [[𓐮]]  𓇾 𓐮 𓇿||(locality) Nubia|Ta-Bowten  
 𓀎 𓀀 𓏥|Bowtan,Boten|soldiers, army, infantry, gang (of workmen)|  
 𓀎 Gang 弓 Gong 冈 Gang:(b)ridge 杠 关  
+
 
 𒊒 PU 𓂋 pà  in  𒄑𒊒 gešbu Gespann "bow?"
 

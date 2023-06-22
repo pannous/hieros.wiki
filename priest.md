@@ -11,6 +11,7 @@
 
 see [[𒋖]] prayer
 
+𒌅 TUʳ 𒊺𒉇 ŠE.TU₉ տերտեր terter <> páter "priest"
 
 𒉣𒈨𒅤;𒉣𒈨	abgal₂ #apkallu 	"sage; priest"	𒉣𒈨 gnome < gnost!		
 

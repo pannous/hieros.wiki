@@ -48,3 +48,7 @@ Balkan: а́ко (bg)
 
 𒋗𒃻𒌉𒇲𒁉	ŠU.GAR DUMU ᶠLA₂ BI	«sogar dann falls wenn»	"if, when"
 𒋗𒃻𒌉𒇲𒁉	ŠU.GAR.TUR.LAL-BI #tukumbi #šumma "if, when"
+
+𒋗𒃻𒌉𒇲𒁉		tukumbi	if	⚠️		#šumma 	if
+
+𒈜𒁆𒋗𒃻𒌉𒇲		tukum	soon, perhaps; if	… ⚠️		#surri;šumma 	if

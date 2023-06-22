@@ -125,3 +125,5 @@ animals of the steppe (Sahara)
 𒄷 ᵗḪUʳ 𓅂 tywʳ 𒋻𒊒 tarru ܛܝܪܐ ṭayrâ طَائِر ṭāʾir طير ṭīr = bird [[Tier]]  in
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉡𒌝𒈠𒄷 nu-um-ma numma 𓅂 
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉢𒉢𒁓𒁓𒄷𒄷	numma 𓅂
+
+𒌅 TUʳ шарык šaryk •ST устагӏ ustağ ≠ stag sau "sheep" <> 𒇻 UDU Widder

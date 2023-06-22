@@ -1,7 +1,7 @@
 𒉇 ≈ 𒌆  
 [𓋳](𓋳)  
 𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
-𐂰 𐂭 𐂮 𐂯 𐂢 ≈ 𐂮𐘺 𐂮𓄜 ⇔ pelt haut [[hide]] [[skin]] 𐂡 𐃜 𐂣 𐂻  
+𐂰 𐂭 𐂮 𐂯 𐂢 ≈ 𐂮𐘺 𐂮𓄜 ⇔ თექა teka felt pelt haut [[hide]] [[skin]] 𐂡 𐃜 𐂣 𐂻  
 𓄛 derh ≈ [[TUCH]] 𔕩𔕪𔕬𔕫  
 𒌆⋍𒉇 TÚG² Tuch textile [tex](tech)tile 𓄥𓏏𓉻𓏏 Samt?  
 [[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  

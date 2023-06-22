@@ -17,6 +17,8 @@
 𒅖 saḫar soil, earth, dust, dirt •sahara clay
 
 
+𒋾 TIʳ 𓌕 til₃ tîr 𒉼 تیر tir তীর tīr bow & ᵗarrow 
+
 𓈖 𓂋 𓅱 𓅐 𓀝 •ᵈnamrirw <> tmerr 𓏱 mort
 
 # [[article]]
