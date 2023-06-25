@@ -4,6 +4,7 @@
 [[𓊀]] door = [[gate]]  guarder Getür Tor 𐎘𐎙𐎗 ṯġr שַׁעַר shá'ar (Scharnier)
 [[𓈋]] door = [[gate]] द्वार dvār در dar দরজা dorja  դարպաս darpas دَروازٕ derweze 
 [[𓈋]] door ≈ track ? dual Tal
+[[𓈋]] דירה dirá דיור diyúr "dwelling"
 [[𓈎]] 𓄿 𓂋 𓏏 | door-bolt | √Tür!arret 𓈎 TAR ⋍ QAR 𓏘 guard 
 [[𒂍]] ᴴÉ ⋍ [[𒂊]] Eˡ hall hole < 口 Kuhle  
 [[𒂍]] ᴴÉᵏ 𒅅 ᴴIG arc [[𓉿]] 
@@ -15,6 +16,7 @@
 [[𒂊]] in 𒂊𒂖 
 [[𒂍]] in 𒂍𒂖 
 [[𒌑]] in 𒌑𒂖  
+
 
 [[𓌨]] :
 𒅅 IG arc [[𓉿]] 

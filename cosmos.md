@@ -185,4 +185,4 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 
 # other possible galactic identifications
 
-𒌶 URIN orion?
+𒌶 URIN orion? (hunter) <> 𒌨𒉏

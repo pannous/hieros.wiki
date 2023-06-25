@@ -5,7 +5,7 @@
 𓃀 𓈞 𓄑		consisting of bronze	brunnze = bronze ☑*2 ++  
 𓃀 𓈞 𓄑		bronze brazzen brunnze	⇔  
 
-𒌓𒊕𒁇 zabar  bronze [[permuted]] ⇔ [[bright]] [[pure]]
+𒌓 𒊕 𒁇 zabar  bronze [[permuted]] ⇔ [[bright]] [[pure]]
 𒆉𒁇	 zabar₃ bronze [[permuted]]
 
 𒍏 urud : **Erz** 𓋹 (copperz)  
