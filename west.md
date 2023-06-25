@@ -2,7 +2,10 @@
 
 [[𓆄]][[𓏏]] ⋍ [[𓋀]] ⋍ 𓆄 𓋴 𓏏  
 
-𒌓𒋙𒍑;𒌓𒋙  utu-šu₂uš ;  utu-šuš2 ʷutušuš  "the West" "sunset" #šamši #ereb Europe  
+𒋙 šuš [[set]] in 𒌓𒋙 sunset 𒌓𒋙𒍑 utu-šu₂uš 𒌓𒋙 utu-šuš₂  utušuš  sunset; the West
+
+𒌓𒋙 utu-šuš2 𒌓𒋙𒍑 utu-šu₂uš    ʷutušuš  "the West" "sunset" #šamši #ereb Europe
+
 
 𒌓 vs 𒌗 moon 🌕 in 
 

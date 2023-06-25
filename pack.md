@@ -22,6 +22,8 @@ back < prak? > rück
 𒉺𒆥𒁺 	pa-qi-du
 𒉺𒆥𒁺 	carer (for s.o.) ≠ carry pack
 
+wolf … pack 𓃀 𓃥 in ἀλώπηξ alṓpēx “fox” 𓊃 𓄿 𓃀 𓃥 •zäbek < θεπέκ thepék "jackal"
+
 [[back]] => pack pa̍k box ⇔ bangs bing [[bind]]  
 
 Strong PIE root  

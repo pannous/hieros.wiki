@@ -27,6 +27,7 @@
 𓏏 𓎡 𓈖 𓂻 | attack | take-on attackin'  
 𓏏 𓎡 𓈖 𓂻 | attack | <> StraTegem
 𓏏 𓎡 𓈖 𓂻 | border (on) | √Kante de.kant > dakat ⇔  sekante Grenze > 𓎡 𓈖 𓂻
+𓏏 𓎡 𓈖 𓂻 | border (on) | •tsakᵒⁿ 𒍠 ZAG •ṢÁK шек şek сик sik "border" чек çek chek 
 
 𓐍 𓂋 | (preposition) with, near, under (a king), speak (to), by (of agent) | care
 𓐍 𓂋 𓀒 | (non-enclitic part.) and, further | car

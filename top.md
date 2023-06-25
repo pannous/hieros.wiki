@@ -94,3 +94,6 @@ good things were forbidden for slaves
 top vs mean
 
 𒌋𒌋 #tappû 𒋰 𒈫 𒐖 𒌋𒌋 "man" companion companion, partner  man 2ⁿᵈ 
+
+
+𒃡𒂦	ur₃-bad₃	urbad	rooftop 

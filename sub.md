@@ -12,3 +12,5 @@ sub = 1/super "under" sous-par
 𒌑𒉺𒅁𒁲𒇻 u2-sab-di-lu sub-teil "break off"
 
 𒋗𒇧𒀀𒈨 šu-pul'a-me [[sub]]… "depth" @ pool
+
+𒆠𒆠	mâtu šaplîtu #utte	lower land			

@@ -21,6 +21,12 @@
 
 𒋝𒊒 zík-ru Zeuger
 𒋝𒊒 zík-ru ז־כ־ר z-k-r "male" > ד־כ־ר d-k-r *ḏikar- “man; male; phallus” dick
+
+𒍝 zaʳ zar 𓊃 𓇋 𓀀 #zaʳ "man"
+𒍝 ṣaʳ sir 𓊃 𓇋 𓀀 #siʳ "man" [[sir]]
+
+𓊃 𓇋 𓀀 za 𒍝 zaⁿ …san [[son]] "man"
+𓊃 𓇋 𓀀 za 𒍝 zaʳ "man" <
 𓊃 𓇋 𓀀 Zeuger sir "man"
 𓊃 𓇋 𓀀 Zeuger  > Decker Dicker Digger  ذَكَرِيّ ḏakariyy ܕܟܪܢܝܐ deḵrānāyā 
 

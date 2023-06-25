@@ -2,10 +2,13 @@
 [[𓂡]] [[𒀉]] ⇔ 𓋴 𓂝 ⋍ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši 𒄿𒁺  
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du side [[shoulder]], arm  
 [[𓎿]] #m #gs  
+[[𓎙]] side ≈ ዘይት zäyt 𓎙 𓂧 𓏌 𓏥 | fat 
 
 𓊨 ≈ 𒋃 in 𒋃𒁺 šid-du "side"
 
 𒍑 #šiddu  side
+
+[[𒍑]] uš [[edge]] 𒄑𒁕 [[side]]
 
 𒋃 ŠID side  𒍠 ZAᵈ side ZAG
 𒋃 #rit ≈ [[right]] 𒍠 side 𒋃 ŠID 

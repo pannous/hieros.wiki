@@ -1,6 +1,8 @@
 𓃤 𓃧 𓃢 WOLF < varg < börü ⇔ perro 𓃡 𒁇𒁀𒊒 	bar-ba-ru wolf  
+𓃀 𓃥 wolf … [[pack]] in 𓃀 𓃥 ἀλώπηξ alṓpēx “fox” 𓊃 𓄿 𓃀 𓃥 •zäbek < θεπέκ thepék "jackal"
+𓃥 [[jackal]] [[fox]] [[dog]] 𓃡
 
-𓃧 #wpj wolf  
+𓃧 #wpj wolf Welpe 
 𓃨 #wpj-wꜣwt 𓌈𓃧 white wolf ⇔ *wĺ̥kʷos lykos  
 
 ديب  dīb Dieb ⇔ Räuber = [[fox]]  
@@ -114,3 +116,4 @@ wolf 	𒁺𒈠	duma; du-ma	tëme dumm ⇔ 𒌨𒁇𒊏 barbaru бирӕгъ bir�
 wolf 	𒁺𒈠	duma dumb ذِئْب ḏiʾb דֵּיבָא dêḇā Depp du-ip (ass)   dìga  
 wolf 	𒁺𒈠	duma δumb скуммьп skummʹp scum (Abschaum)   तोडेल्ली tōḍēl‍lī Dödel Töle Tollpatsch  
 
+𒌨𒌨 ʷUR.UR jackal <> [[wolf]] 𒌨 [[dog]]

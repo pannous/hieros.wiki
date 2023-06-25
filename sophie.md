@@ -7,21 +7,36 @@
 𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 [[sophie]] "intelligence"
 𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 саве́т savjét soviet "advice, counsel; resolution"
 
+# spectate => speculate
+
+𓋴 𓃀 𓇼 𓏤 | surveying instrument | spectroskope 𓁹 observe @ observatory 
+𓋴 𓃀 𓇼 𓏤 | scolars | סוֹפֵר sōp̄ēr 𐎒𐎔𐎗 spr /sāpiru/ [[scribe]] Schreiber סוֹפֵר sōp̄ēr philosopher sapiens  
+𓋴 𓃀 𓇼 | scolars | spectators 
+𓋴 𓃀 𓇼 | scolars | specialist 
 𓋴 𓃀 𓇼 | scolars | sophists [[sophie]] ⇔  
-𓋴 𓃀 𓇼 | scolars | speakers speaking speech ⇔ savoir savant  
-𓋴 𓃀 𓇼 | scolars | specialist √spectate speculators [[script]] sophists  
-𓋴 𓃀 𓇼 𓏤 | surveying instrument | spectroskope  
+𓋴 𓃀 𓇼 | scolars | sapiō > savant ˢoppinut
+𓋴 𓃀 𓇼 | scolars | speculators
+𓋴 𓃀 𓇼 | scolars | speakers speaking speech ⇔ savoir 
 𓋴 𓃀 𓇼 𓏤 |  spéir "sky" @Celtic  
 
 𓋴 𓃀 𓇼 𓏤 saˡbon ≈ galᵇan 𒃲𒀭𒍪 "wise" ? #ereš₅ erišti aristo… < 𓇼 𒀭 astro  
 
 𓋴 𓃀 𓇼 𓏤 | scolars |  حَبْر ˢḥabr learned man ⇔ חָבֵר ḥaḇér, “comrade” hebrew ink ?  
-𓋴 𓃀 𓇼 𓏤 | scolars | 𐎒𐎔𐎗 spr /sāpiru/ scribe Schreiber סוֹפֵר sōp̄ēr philosopher sapiens  
 𓋴 𓃀 𓇼 𓏤 | scolars | super duper ⇔ 𒁾𒉿  ṭup-pi 𒁾𒊬𒊒 tup-šar-ru  ء د ب ʾ-d-b [[top]] 𓋴 𓃀 𓇼 sharp≈ spitz 𓇮  
 𓋴 𓃀 𓇼 𓏤 | scolars | ⇔ scalar scale ⲙⲁϣⲓ [[measure]] 𓆠 𓈔  
 
-𓋴 𓃀 𓇼 𓏤 | scolars | 𒆏𒍪𒍪   gab₂zu-zu "expert(s)"  
+𓋴 𓃀 𓇼 𓏤 | scolars | 𒆏𒍪𒍪 gab₂zu-zu "expert(s)"  
 
+original reading or root may be similar to compute combine
+
+# cipher
+סָפַר safár "writing, book"
+
+# spectate => speculate => count [[numbers]]
+
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| ܚ-ܫ-ܒ ḥ-š-b thinking => count [[numbers]]
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < [[ha]] safár סָפַר < 𐎒𐎔𐎗 spr
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | ح س ب ḥ-s-b حَسَبَ ḥasaba հաշիւ hašiw ܚܫܒ kheshab חָשַׁב khasháv "calculate, compute"
 
 
 𒉣𒈨𒋳 #šipru #mūdū [[mind]] "knowing, wise"  

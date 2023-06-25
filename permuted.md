@@ -87,3 +87,7 @@ cloth 	𒅅𒁷	ik-tin	кездеме kezdeme ткані́на tkanína туҡы
 𒉏 LAM Lamm in 𒃢𒉏 spring lamb  [[permuted]]
 
 𒋗𒉪;𒄑𒋗𒉪;𒋗𒊺𒅕 šunir #šurinnu "emblem" 	šušer ≈ شِعَار šiʕār 
+
+
+𒌓𒊕𒁇 zabar  bronze [[permuted]]
+𒆉𒁇	 zabar₃ bronze [[permuted]]

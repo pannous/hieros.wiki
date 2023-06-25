@@ -26,6 +26,8 @@
 𓊡 𓏲 #ṯꜣw 大风 太风 tàifēng 𓊡  
 𓊡 𓏲 #ṯꜣw ⇔ 𓅱 𓏏 𓊡, 𓊡 𓅱 wind reverse  
 
+𒍪 ZU Zug "wind"  
+
 # storm çorᵐ
 𒆳 kur 𒅂	kir5	east; easterner; east wind
 𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  

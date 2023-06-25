@@ -114,3 +114,5 @@ qırmısqa ≈ formaica  ( [[ant]] )
 
 
 𒍏𒆕 ≈ 𒄑𒆕 šukur spear ( [[peculiar]] 𒍏 Erz / 𒄑 wood )
+
+𒄯 ḪARᵒˢ χρέος chréos 𒄯𒊏 ḪAR-RA ᵏḫara qer قەرز qerz къарз qˣarz "debt" <> бурж burž [[peculiar]] 

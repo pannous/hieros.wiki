@@ -14,6 +14,12 @@
 𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 [[𓇳]] Aten > •atno > anno 𓆳 aŋŋanɪ 𒈬𒀭𒈾 年 𑀜 𓆳 נג 𜎝	𜎜 [[𒀭]] [𓇼](𓇼) ⇔ [[ante]]  
 𒌓 UTU® 𓇋 𓏏 𓆵 𓇳 iteration 𓆳 𓆴 𓆵 𓆶 [[season]]  
 
+𓏏 •setting sun /
+𓏏 •rising sun in 
+𓏏 𓋁 𓏮 | East, sunrise | •turk شُرُوق šurūq זְרִיחָה <> Anatolia
+𓆄 𓏏 𓅂 | West, sunset | সূর্যাস্ত śurjasto
+
+
 # SOL > HEL
 𒉌	sul in sulim 𒋢𒅆; 𒋢𒉌𒅎	su-lim; su-li₂im #šalummatu;	“radiance”		 #rašubbatu 𓇳 𓋴 𓃀 𓄿 𓇼 𓇳
 
@@ -276,3 +282,14 @@ suk
 𓇽 ࡔࡅࡁࡀ šuba ⵙⴰ sa "seven" 𓋴 𓃀 𓇼 𓏤 'The Seven' in Sabianism (Mandaeism)
 
 𒊭𒀭𒊭𒊭	ša-an-ša-ša	šanšaša	(compound verb verbal element) 				cvve
+
+𓇶 ≈ 𓄠 𓋤 𓄟 mes in  𓅓 𓈙 𓃭 𓇶 mešrad ምሴት məset ማታ mata "evening"
+
+# sun rise
+𒌓𒌓𒁺 sunrise 𒁺 RE₆ ri₆ ra₂ 𓍟 rise 𓇳 𓇶
+𒌓𒌓𒁺 sunrise ಸೂರ್ಯೋದಯ sūryōdaya 𒁺 DU day
+[[east]]
+
+# sun set
+𒌓𒋙 sunset #šamši 𒋙 šuš [[set]] in 𒌓𒋙𒍑 utu-šu₂uš 𒌓𒋙 utu-šuš₂  utušuš  sunset; the West
+[[west]]

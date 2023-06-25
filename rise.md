@@ -1,9 +1,13 @@
-U40 [𓍟](𓍟)  
+U40 [[𓍟]]
 T13 [[𓌘]]   rise    rect    bow-string          richt errichten  
 U39 [[𓍞]]   rise    reiß    post of balance  
 
 [[𓇳]] rays [[𓇶]] ⇔ rise  
 [[𓇳]] 日出 rìchū sun-rise  
+
+[[𒌓]]
+[[𒁺]] RE₆ ri₆ ra₂ rise in 𒌓𒌓𒁺 sunrise (utu-e₃)
+
 
 [[𓁼]]  
 

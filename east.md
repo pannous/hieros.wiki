@@ -1,15 +1,23 @@
-[𓋁](𓋁)  
+𓋁 󴕞 󴕟 󴕠 󴕡 󴕢 󴕣 󴕤 󴕥 󴕦 󴕧 󴕨 󴕩 󴕪 󴕫 󴕬 󴖘 󴖙 󴖉 
+𔓛 #ORIENS [[𓋁]] east  
 
-󴕞 󴕟 󴕠 󴕡 󴕢 󴕣 󴕤 󴕥 󴕦 󴕧 󴕨 󴕩 󴕪 󴕫 󴕬 󴖘 󴖙 󴖉 
-
-𔓛 #ORIENS east  
+𓋁 𓈋·𓌉 𓈋·𓍋 ?
 
 𓏏 𓋁 𓏮 | east, eastern, left-hand, the East | 1. the East 2. [[Thai]] side  
+𓏏 𓋁 𓏮 | east, sunrise | •turk شُرُوق šurūq זריחה זְרִיחָה <> Anatolia
+𓏏 𓋁 𓏮 | east, sunrise | •turk شُرُوق šurūq ಸೂರ್ಯೋದಯ sūryōdaya
 
 𒆳 kur 𒅂	kir5	east; easterner; east wind
 𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  𓈙 𓆄 𓅱 𓀭 | Shuʳ 
 
 𓐍 𓆼 𓋴 𓏏 𓈉 | far-east? | 𒆳 𒅂 Karsax خاور խաւար xawar xâvar=east/sun/west(obsolete) ;) ⇔ caspia?  
+
+[[sun]] [[rise]]
+
+𒌓𒌓𒁺 sunrise 𒁺 RE₆ ri₆ ra₂ 𓍟 rise 𓇳 𓇶 日出 rìchū rojhilatin 
+𒌓𒌓𒁺 sunrise 𒁺 RE₆ ri₆ ra₂ 𓇳 𓇳 aurōra რიჟრაჟი rižraži ថ្ងៃរះ thngay rĕəh
+
+𓋴 𓈖 𓉔 𓊪 𓇳 | rise early |
 
 
 𒍢𒌨 ṣi-taš ☼𓊢 east Ostenᵈ [[𓊢]]

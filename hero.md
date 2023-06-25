@@ -6,6 +6,10 @@
 [[𓄿]] h₃érō “eagle, large bird” hawk < Hierakon  
 [[𓀪]] [[Ger]]os at [cir](kur)cus  
 [[𓅃]] [[𓅆]] 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 [[Horus]] ≈ Bundesadler
+
+[[𒌨]] ḪUL < hero 𒌨𒊕 UR-RIŠ "Heros"
+
+
 _ heir
 󳑔 󳑕 󳑖 󳑗 󳑘 󳑙 󳑚 󳑛 󳑜 󳑝 󳓭 󳓮 󳔁 󳔂 󳔃 󳔄 󳔅 󳔆 󳔇 󳔈 󳉮
 󳄔 󳄕 󳄖 heirat
@@ -68,3 +72,5 @@ Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals durin
 𓌴 𓐙 𓂝 𓏏 𓁦||rightness, orderly management|Maat™  
 
 Ⱈ   Heru    Heru    Х   /x/     Xěrъ    Kher        Unknown, similar to glagoli Ⰳ and Latin h[30]  
+
+𒌨𒂠  ur-gir₁₅ 𒌨𒆠 ur-ki [[dog]]

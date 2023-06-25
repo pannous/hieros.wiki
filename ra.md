@@ -1,4 +1,4 @@
-[𓇳](𓇳) ray ,rad² 𔗑 ru 𒉆𒊑𒊑 radiance
+[[𓇳]] ray ,rad² 𔗑 ru 𒉆𒊑𒊑 radiance
 [[𓇶]]  
 [[𓁿]] [[𓁹]] iri mira
 [[𓂋]] 𓎫 𓏓 UR 

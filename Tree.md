@@ -32,6 +32,13 @@
 𓅡 𓈎 𓆭 | tree, moringa arabica | 𐌱𐌰𐌲𐌼𐍃 Borkum Birke birch ⇔ [[book]]  
 𓃀 𓅡 𓄿 𓈎 𓆭 | tree, olive tree | 𐌱𐌰𐌲𐌼𐍃 Borkum Birke birch  
 
+𒄑𒍝𒁀𒀠  	ĝeš za-ba-al
+𒄑𒍝𒁀𒈝 	ĝeš za-ba-lum
+𒄑𒍝𒁀𒇴  	ĝeš za-ba-lam
+𒄑𒍝𒈽𒀕	 	ĝeš zabalam	"juniper"	zabalum	#supāluᵐ <> [[palm]] <> Baum
+
+𒄑𒋗𒁶 𒄑𒁶 timber <> 𒁶 dim₂ τέμνω témnō “I cut” <> 𒍝𒆳𒁶 𒍝𒁶 𒈯 stone cutter 
+
 𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ⋍ tree (PIE *dóru) < trewą Trieb struppe Gestrüpp strap strophe see [[book]]  
 
 𓍿 𓂋 𓏏 𓆭 | willow | ⲑⲱⲣⲓ thori ≈ tšιrι™  

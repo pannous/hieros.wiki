@@ -63,3 +63,8 @@ namru 𒉆𒊒
 namruma 𒉆𒊒𒈠
 namrūti 𒉆𒊒𒋾,𒉆𒊒𒌑𒋾
 namrūtu 𒉆𒊒𒋾 
+
+
+
+𒌓𒊕𒁇 zabar  bronze [[permuted]] ⇔ [[bright]] [[pure]]
+𒆉𒁇	 zabar₃ bronze [[permuted]]

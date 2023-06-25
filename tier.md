@@ -127,3 +127,5 @@ animals of the steppe (Sahara)
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉢𒉢𒁓𒁓𒄷𒄷	numma 𓅂
 
 𒌅 TUʳ шарык šaryk •ST устагӏ ustağ ≠ stag sau "sheep" <> 𒇻 UDU Widder
+
+𒌨𒌨 ᶱURᵇᶥ 𓊃 𓄿 𓃀 𓃤 siyārᵇ सियार "jackal" [[Tier]]

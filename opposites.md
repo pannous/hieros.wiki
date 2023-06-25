@@ -171,3 +171,20 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 𒁍 SÍR vs 𒄮 sur "half"
 𒁍 SÍR vs זעורא zūro 0 𒊒 "small"
 𒁍 SÍR "great" vs זעורא zūrā zūro 𒊒 RU "small"  𓂋 0 zero 𒊒 #saghiru صغير saghir  
+
+
+𒋙 šuš [[set]] in 𒌓𒋙 sunset #šamši 𒌓𒋙𒍑 utu-šu₂uš 𒌓𒋙 utu-šuš₂  utušuš  sunset; the West
+𒋙 šuš ≈ šuǧ ≈ sunk 𒇟 šuš₅ sink
+𒋙 šú [[sub]]
+𒋙 šú superᵈ "surface" spread > [[cover]]ᵈ => cloud سَحَابَة saḥāba 𒅎𒋛𒀀 ˢerpetu
+𒋙 šú superᵈ ˢoverwhelm ≠ 𒋙 šuš ⚠️ [[opposites]]
+
+# venus
+[[venus]] is the epitome of [[dual]]ity by being the morning / evening star.
+
+# east vostok west
+𓏏 •setting sun /
+𓏏 •rising sun in 
+𓏏 𓋁 𓏮 | East, sunrise | •turk شُرُوق šurūq זְרִיחָה <> Anatolia
+𓆄 𓏏 𓅂 | West, sunset | সূর্যাস্ত śurjasto
+

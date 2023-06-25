@@ -2,6 +2,8 @@
 
 𓌡 ⋍ 𐤂𓐟 spear > bir 1
 
+𒋻 •spear 𓅪 𓅫 sparrow 𒌑𒁐𒁕
+
 see sword : [[machete]] μάχαιρα mákhaira ma.ǧər  
 
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 spear ⇔ [[𓂺]] sperma !  

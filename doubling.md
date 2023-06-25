@@ -120,3 +120,8 @@ i-i-ti wāte waten "walk"
 # dual r
 𒊕𒊬𒊬	saĝ mu₂mu₂ saĝ mu®	shimmer shime to shine	
 
+𒌨𒌨 ᶱURᵇᶥ 𓊃 𓄿 𓃀 𓃤 siyārᵇ सियार "jackal" [[Tier]]
+𒌨𒌨 ʸUR.URᵃ יָרוֹרָא yārōrā [[jackal]]
+𒌨𒌨 ʸUR אִי
+
+𒀀𒀀 a¬a [[𓂜]] [[𒀀]] a¬ אִי í corroded [[doubling]] symmetry

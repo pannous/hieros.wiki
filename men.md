@@ -1,3 +1,5 @@
+[𓏠](𓏠) Gamen [[Ge]]-[Menge](Menge) [[Numbers]]  
+
 𓏠 𓈖 𓃒  ≈ 󱁕  
 
 [[𓄣]] -men noun-forming suffix ⇔ [[ment]] [[𒈨𒌍]] mes  
@@ -15,7 +17,6 @@
 
 [𓋉](𓋉) 𓊃 sym+[[mend]] = zusammen  
 
-[𓏠](𓏠) Gamen [Menge](Menge)  [[Numbers]]  
 
 [[𒃞]] MEN •gmen g+m+en  
 

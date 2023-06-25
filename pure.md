@@ -7,3 +7,6 @@
 
 𒁍 púʳ pure in 𒅁𒁍 eb-buʳ (pure, bright, clean)  
 
+
+𒌓𒊕𒁇 zabar  bronze [[permuted]] ⇔ [[bright]] [[pure]]
+𒆉𒁇	 zabar₃ bronze [[permuted]]

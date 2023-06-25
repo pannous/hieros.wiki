@@ -1,13 +1,19 @@
 di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹𐌽 दिन diná dienà 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag  
 
+𒌓 TAM [[time]]   
+𒌓 UTU a day 
+𒁺 DU day in 
+𒌓𒌓𒁺 sunrise 𒁺 DU day सूर्योदय sūryoday ಸೂರ್ಯೋದಯ sūryōdaya 
+𒌓𒌓𒁺 sunrise 𒁺 RE₆ ri₆ ra₂ 𓍟 rise 𓇳 𓇶 roj
+
+दिहाड़ा di[hāṛā](hour) houra < 𓋴𓅱𓇳𓏥 sahra օր ɔɾ 𓇳 ray ruz  
+
 𒅎𒈬  im-mu  PIE  ἦμαρ êmar “day” *h₂eh₃mr̥ “heat”  
 𒅎𒈬  daytime, heat (of day)  
 
 天 Theon *deywós “god” 帝 dì 天主 天神 老天  
 
 𓋴 𓋴 𓋴 𓅱 𓇳 𐍃𐌹𐌽𐍄𐌴𐌹𐌽𐍃 daily ⇔ [[syn]] sun turn  
-
-दिहाड़ा di[hāṛā](hour) houra < 𓋴𓅱𓇳𓏥 sahra օր ɔɾ 𓇳 ray ruz  
 
 𓇋 𓏏 𓂋 𓇳 iteration, [[dura]]tion, time ⇔ [[water]]s  
 𓇋 𓍿 𓂋 𓅱 𓆴 seasons, iterations  

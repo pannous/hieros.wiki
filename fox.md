@@ -1,5 +1,7 @@
 𓃢 𓃧 𓃤  
 
+𓃤 𓃥 𓃢 𓃦 <> [[wolf]] lupus 𓃀 𓃥 ἀλώπηξ alṓpēx [[fox]] 𓃧 
+
 FOX ⇔ voŭk [[wolf]] [[jackal]] Luchs lynx [[lion]] Löwe Räuber rw ...  
 
 [[𒈜]] LUPo lib ⋍ lub PIE *wlp-i "fox" ⇔ [[wolf]]  
@@ -137,3 +139,8 @@ Arapaho: wox = Bär ⋍ Fox
 𒈜 fox = 𓃥 ⋍ 𓋴𓍋𓃀[[𓃤]]  
 
 𒈜 fox ⇔ red / orange [[todo]]  
+
+
+
+# 𓃥 θώπεκας thópekas
+𓊃 𓄿 𓃀 𓃥 •zäbek < թեպեկ tʿepekᵒˢ > •çevekᵃˡ •çevkal > çakall > ܫܓܠ šəḡal jackal τσακάλι

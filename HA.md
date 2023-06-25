@@ -6,3 +6,4 @@
 [[𒄩]] ḪA® Karpfen Coy  
 [[𒄷]] ḪU Huhn  
 [[ה]] ha he [[the]] one [[article]]  
+[[𓎛]] ha in 𓎛 𓍿 𓏏 𓃤 ha.tzavoa צָבוֹעַ √hetz کوږ koẓ

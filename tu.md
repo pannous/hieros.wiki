@@ -1,4 +1,4 @@
-𒌅
+𒌅 TU to [[do]] [[doing]] -[[tum]] [[tion]]
 
 # tu
 𓏏  

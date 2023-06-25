@@ -182,3 +182,7 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 𒌋𒂵 zahān 𓊃 ≈  𒌑𒋫𒄴 u-ta-ah utu 𒌓 ≈ 𒊓𒈬𒌋 sa-mu-u ˢHimmel sky heavens  
 
 𒀭𒁹𒀭 [[street]] visually [[milky way]] 𒋻 callaˣ ≈ galaxis  @ [[cosmos]] ?
+
+# other possible galactic identifications
+
+𒌶 URIN orion?

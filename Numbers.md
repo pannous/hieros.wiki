@@ -1,10 +1,13 @@
 NUMBERS  
 
-𒉌 𒄿 𒁀 ni-iᵐ-ba number  
+𒉌 𒄿 𒁀 ni-i-ba  nība < 
+𒉌 𒄿 𒁀 ni-iᵐ-ba number > număra 
 
 𒈪𒐊𒉡 mi-i-nu "number" vs manner (nu-)miᵇ-iʳ-nu ?  
-𒈪𒉡𒌅 	miʳnu "count" <> Menge Minute minor vs
-𒈪𒉡𒌅 	nu.miʳ number [[reverse]]
+𒈪𒐊𒉡 mīnu מָנָה maná ܡܢܐ mna "count" <> 𓏠 𓈖 𓃒 [[Menge]] menghitung @
+𒈪𒉡𒌅 	minutuᵑ menghitung "count" @ [[Malay]]
+𒈪𒉡𒌅 	minutuʳ <> Minute minor 𓏠 𓈖 𓃒 Minotaur
+𒈪𒉡𒌅 	miʳnu™ nu.miʳ [[number]] [[reverse]]
 
 𒆰 NUMUN member ⇔ [[numbers]]  
 
@@ -15,6 +18,7 @@ NUMBERS
 10⁴ = 𐄫 ≈ point® ≈ 𓂭  
 10⁵ = ? ≈ 𒍽 LAK ?  
 10⁶ = 𓁨 ϩⲁϩ hah #ḥḥ hoch 𓎛𓄿𓁨 ḫa® 𓋴 𓂋 𓃱 𒁍 SÍR siôr 𓋴 𓇋 𓎛 𓃶 ⇔ līm  
+
 
 Proto-Cuneiform numbers / Elamite numbers not part of unicode yet  
 𒁹 ⚬ 𓈟 𜑹 𒃲 decimal  
@@ -57,31 +61,85 @@ Coudée-turin Lineal (ruler)
 [𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [[𓅱]] [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
 [𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count, [com](CON)pute[𓅯](𓅯)  
 
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | tanga @ Bantu  
-𒋃 •CND count <> 𒋃 Schnitt 𒋃 Kante 𒋃 knead
-𒋃 ŠID •shadd عدّ ˢʕadd add "count" consider!  [ع](∑)
+# count
+
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | tanga @ Bantu 
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | count > গোনা gōna[[tu]]
+𒋃 ŠID •shadd عدّ ʕadd 𒋃	#uttu₂ add ad+dire "count" consider!  [ع](∑)
 𒋃 ŠID 세다 seda 数点 shǔdiǎn ˢἀριθ ˢarith schachert zählt 
-𒋃 ŠID счита́ть sčitátʹ чисти čisti [[count]]
+𒋃 ŠID счита́ть sčitátʹ чисти čisti [[count]] <>
+𒋃 ŠID cut 𒋃 ŠND Schnitt  
+𒋃 •CND count 𒋃 Kante 𒋃 knead
+𒋃 •CND count recount 𓂋 𓐍 𓏜 [[reckon]] 𒍪 rēķināt rechnen
+
+# Ziffern
+صِفر sefrᵒ zero 0 Ziffer 0
+
+סָפַר safár cipher "writing, book"
+
+𓎛 𓋴 𓃀 𓐎 𓏛    | count, reckon | 𐎒𐎔𐎗 spr סָפַר safár "count" cifra Ziffer ≈ digit 𓂭
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel 
+
+# Zahl
+# tell
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl թիւ Teil tʿiw tell tellan telja თვლა tvla [[count]] ( L reading )
 
 
-[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[[𓅱]]  Numero = lumero @ Aragonese  
-[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[[𓅱]] Numbirds နံပါတ် nampat  
-[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[[𓅱]] Sumero شماره šomâre 数目 shùmù szám ∑ [sum](CON) संख्या saṃkhyā сан san  
-[𓍿](𓍿)[𓈖](𓈖)[𓌙](𓌙)[𓅯](𓅯)[𓏌](𓏌)[[𓅱]] Sumero شنبه [šambe](sambet) december  
-[𓍿](𓍿)[𓈖](𓈖) Zahl թիւ Teil tʿiw  
-𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < ha.safár סָפַר < 𐎒𐎔𐎗 spr  ++++ ⇔ Ziffer spare super sprech …? <<<  
-
-sumber > 𐎒𐎔𐎗 spr 𓋴 𓃀 𓅱 𓐎 separate סָפַר safár ziffero  
-sumber ⇔ number  
+# counting numbers
 sumero ⇔ numero  
+sumber ⇔ number  
+
+[[𓍿]] [[𓈖]] [[𓌙]] [[𓅯]] [[𓏌]] [[𓅱]]
+
+𓈖 𓌙 𓅯 𓏌 𓅱 Numbirds နံပါတ် nampat  
+𓈖 𓌙 𓅯 𓏌 𓅱 Numero = lumero @ Aragonese  ( L reading )
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl թիւ Teil tʿiw  tell თვლა tvla [[count]] ( L reading )
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero شماره šomâre 数目 shùmù szám ∑ [sum](CON) संख्या saṃkhyā сан san  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero شنبه šambe [[sambet]] december  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero < sumber > 𐎒𐎔𐎗 spr ה safár סָפַר < 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛
+
+# con
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[com]] [[sym]] [[syn]] 𓎛 𓈖 𓂝 hand ʰ[[and]] add et & 
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[sym]] [[sys]] számol "count" [[𓊃]] [[∑]]
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[syn]] [[sys]] sy- sanamak saymak санарга sanarga "count"
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[gain]] गणयति gaṇayati
+
+# add
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count > •gant > għadd <> गणयति gaṇayati
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count > •gant > għadd > عَدَّ ʕadda عدّ ʕadd 𒋃	#uttu₂ add <> arith ἀριθμέω
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[ha]]tanga hitung •huttuᵑ 𒋃	 #uttu₂
+
+
+[[𒋃]] •ŠND Schnitt •shadd ŠID 세다 seda 数点 shǔdiǎn счита́ть sčitátʹ чисти čisti [[cut]] #ʕuttu₂
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 •ʕttun    𒋃	#uttu₂	عَدَّ ʕadda	add, count, number (sic)
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count     𒋃 •CND    count, quantum "number"
+
+# reckon
+რიცხვი ricxvi = number رقِم ragim regime ριθμό rhythm arithmeo ἀριθμέω 
+𓂋 𓐍 𓏜 [[reckon]] recount rechnen räkna рахава́ць raxavácʹ 
+𓂋 𓐍 𓏜 [[reckon]] recount recognize "know"
+
+# name
+𓂋 𓈖 reign rīm ⇔ [[name]]
+
+# 𓋴 𓃀 𓇼 [[sophie]]
+ 
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < [[ha]] safár סָפַר < 𐎒𐎔𐎗 spr
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | ح س ب ḥ-s-b حَسَبَ ḥasaba հաշիւ hašiw ܚܫܒ kheshab חָשַׁב khasháv "calculate, compute"
+
+⇔ Ziffer separate spread spare [[super]] sprech
 
 [𓋹](𓋹) संख्या saṅkhyā अंक aṅk = $#  
 
-[𓆎](𓆎) [𓅓](𓅓) [𓏜](𓏜) ∑ **[com](com)pute** : total up, amount to, complete, put an end to, pay (to), profit, duty  
-∑ compute, comme, kommt zu ... macht Zusam[men](Menge), Summe, count, compter ⇔ censor  
+sumber < combine ≈ compute > count
+
+𓆎 𓅓 𓏜 **compute** total up, amount to, complete, put an end to, pay (to), profit, duty  
+[[𓆎]] [[𓅓]] [[𓏜]] ∑ [[com]]pute :
 [𓎸](𓎸) common Kommun Khnum (unite)  
 
-compute ⇔ [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic)  حَاسُوب ḥāsūb חָשַׁב հաշիւ ha.[saper](savoir) 数 shu ⇔  
+∑ compute, comme, kommt zu ... macht Zusam[men](Menge), Summe, count, compter ⇔ censor  
+
+compute ⇔ 𓎛 𓋴 𓃀 𓏴 [x](https://en.m.wiktionary.org/wiki/حسب#Arabic)  حَاسُوب ḥāsūb חָשַׁב հաշիւ ha.[saper](savoir) 数 shu ⇔  
 
 𓊃𓊪[𓊗](𓊗) ⇔ [compute](Numbers) > count 计算 jìsuàn  
 𓊃𓊪[𓊗](𓊗) ⇔ 𓎛 𓋴𓃀𓐎 okubala,kubara 𓁹.𓐎𓏛  
@@ -89,9 +147,16 @@ compute ⇔ [𓎛 𓋴 𓃀 𓏴](https://en.m.wiktionary.org/wiki/حسب#Arabic
 
 During the amost four millenia in which egyptian hieroglyphics where in use, surely ambivalent readings of the signs developed. Although the exact spoken forms of pharaonic numbers are forever lost to history, they seem to be similar to familiar European roots:  
 
+
+
+0 ˢhora   : zero   -> 1 [[🌕]] erst  
+1 minute  : mono   -> 2 [[𒌋𒌋]] [[min]] [[man]]
+2 secunde : second -> 3 [[☾☾☾]] ? 𓋴 𓃀 𓇼 𒀯 ?
+
+
 [[𓂋]] part fraction remainder 𓂋 𓏠 𓈖 𓂢 𓈇 [[side]], [[half]] [[𓐛]]  
 [[0]] none [𓂜](𓂜)𓈖  Nile nulla 𓄤𓈖𓆑𓂋 normal null  
-0 [[zero]] 𓊃𓊪[𓊗](𓊗) Ziffero 𓇳 sara星期日 xīngqīrì  
+0 [[zero]] 𓊃𓊪𓊗 [𓊗](𓊗) Ziffero 0 ≈ 𓇳 sara 🌞 𒌓 सूर sū́ra 🌕 𒌗 סהרא sahrā   星期日 xīngqīrì  
 1 wa'  [[𓅱]][𓂝](𓂝) uno [[𓏤]] ⲟⲩⲁ uoaⁿ ⇔ [[ego]]ⁿ [[ⲟ]] [[ⲩ]][[ⲁ]] first  
 2 tvi [𓍘](𓍘)[[𓇋]] = 𓏮 ⋍ [𓈇](𓈇) = tawin [[𓌢]]𓈖𓏮 twinᵗʳ 𓌢𓈖𓏮 ⲥⲛⲁⲩ secondⲩ שני shnai zwei  
 3 cird [𓐍](𓐍)[𓏏](𓏏) ⲅϯ thirdh 𐎘𐎍𐎘 shams ϣⲟⲙⲛ̄ⲧ 山𓈉 some/amount  
@@ -402,7 +467,6 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 [أعد](https://en.m.wiktionary.org/wiki/أعد) [[ready]] hott count  
 
 Enigma :  
-რიცხვი (ricxvi) = number rīm⇔[name](name) رقِم ragim regime ριθμό rhythm  
 թվել  tʰəvɛl tala tell tall tæl Teil צאָל tsol Zoll Zahl тоо թիվ tʿiv թիւ tʿiw aantal عَدَد ʿadad getal tala(k) luku лік lik liczba helu अंक ãka [𓋹](𓋹)  
 מִסְפָּר mispár 1 [Ziffer](Ziffer)  число́ (ru) n (čisló)  
 𓂋 αριθμός arithmós πλήθος plíthos poly Teil лік lik ellipse? αρι 𓂋 θμό ⇔ sum  

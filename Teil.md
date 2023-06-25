@@ -15,6 +15,8 @@ Teil [[2]] [[dual]] entzwei
 
 𒌝 dih₂ دَاء dāʔ tehi teki@Toch. < die ≈ 𒌅  tur₅ "disease" <>  հիվանդություն doenza dolentia doleō ādl √*delh₁- Teil
 
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl ציילן tseyln [[Teil]] թիւ tʿiw  tell თვლა tvla тоолох toolox [[count]] [[numbers]] ( L reading )
+
 𒉺𒅁𒁲𒇻 sab-di-lu sub-teil "broken off"  
 
 𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  

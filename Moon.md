@@ -17,7 +17,7 @@
 𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
 
 🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
-🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar #uskāru ⲟⲟϩ ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    "moon"  
+🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar #uskāru 🌙 ⲟⲟϩ   "moon"  crescent ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)    
 
 𒀯 MUL ≈ mun 🌕 in 𒆪𒀯 𒂵𒀯 kumul "cumin"
 

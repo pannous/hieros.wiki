@@ -1,5 +1,8 @@
+πάνθηρ pánthēr panter [[pan]] [[tier]]
+
 𓃭 𓃬 Leo  
 𓃮 LeoPard panter ≠ πnTr [[𓊹]] Bander  
+
 
 [𓍋](𓍋)[𓃀](𓃀)[𓏲](𓏲)[𓄛](𓄛)𓏪 L’Banther:  
 𓍋 𓃀 𓅱 𓃰 El’phanter  elefant  
@@ -43,3 +46,8 @@ L'EuPrath𓃮 & Tigris𓃬
 אריה Arier and Parther = Asian ethnonym  ⇔ Bharat@India  
 
 𓃭𓃬 #RW Räuber vs LW Läufer 𓃬 vs 𓃭 Lauer (lie,lying lion)  
+
+panther as compound 𓃀 𓃤 in [[jackal]] 
+𓊃 𓄿 𓃀 𓃤 | jackal| सियार siyār-panther <> λυκοπάνθηρ lukopánthēr “jackal“  
+𓋴 𓄜 𓃀 𓃤 | jackal | 
+𓋴 𓃀 𓃢   | jackal | 
