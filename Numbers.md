@@ -167,18 +167,17 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 7 sevHwn [[𓋴]][[𓆑]][[𓎛]][[𓅱]]	 ϣⲁϣϥⲉ svᵗšve 	greek:sebta? 七 qība seba@Arab ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 sephthen: sebt/cept 𓁶  
 8 ach.many [[𓎛]][𓏠](𓏠)[𓈖](𓈖)[[𓅱]] < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة ṯamāniya ṯ⋍f! 'samānā@Akkad  
 9 Poseidonon? [𓊪](𓊪)[[𓋴]][𓆓](𓆓) #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
-10 µTen [[ⲓ]] 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 ⲙⲏⲧ 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent [𓏏](𓏏) ten [[𒌋]] "DON" dah@persi ma.dan მეათე 1/10  
-10 𒁹 should have a numeric value of 5 (1,a,b,c,d?) because  
+10 µTen [[ⲓ]] 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 ⲙⲏⲧ 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent 𓏏 ten [[𒌋]] "DON" dah@persi ma.dan მეათე 1/10  
 10 𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem 2*5 )  
 10 𒁹𒁹 ≈ 𐎕 ≈ 𒈫 ≈ 𜎄 Zain 10 ≈ 𒁹+𒀸 ≈ 十 shí ( shu+yi 丨一 ) dutzend vs zwanzig 20  
 10 𒍝 ća 10,20,40? wie 𐎇 CETA [𒈫](𒅆) second 𐎕 Sade Zain 𐎑ZU 𐏂SSA  
 20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
 60 sisin ⲥ[[ⲉ]] ⲝ #šūš ≈ 𒁹	geš₂ 𒍻𒂠𒌅 geštu ≈ šeštu ≈ sechzig 𒉆𒄑𒈫	nam-ĝeš₂ 𒈬𒍑 mu-uš !? ⇔ 𒄤 gaz cuts  
-70 sevhjn ϣϥⲉ 80 8mene 90 psdjw ^  
+70 sevhjn ϣϥⲉ [[sambet]] 80 8mene 90 psdjw ^  
+100 𒋧 šum sem cem šimtas 𒋙*𒁹 𒌋¹⁰ 10*10 100 शंभर śambhar зуун zuun cent ϣⲉ šeᵐᵃ шъэᵐᵃ ŝɛ.meá מֵאָה 𐬯𐬀𐬙𐬆𐬨 satəm
 100 cent ϢⲎⲦ #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
 1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱 Ϣⲟ@Coptic ⇔ sun?  
-1000 𒅆 ŠI < 𒋾 TI thousand 1000 𓆼  
-1000 𒅆 ŠI = ǦI ( orthography!) kilo 𓆼  
+1000 𒅆 ŠI < 𒋾 TI thousand 1000 𓆼  𒅆 ŠI = ǦI ( orthography!) kilo 𓆼  
 10,000 "𓂭" 𓆓𓃀𓂝𓂭  Dba ⲧⲃⲁ (tba) ⇔ [[top]] Tauᵇsend  
 1,000,000 ϩⲁϩ hah hoch 𓎛𓄿[[𓁨]] [Ḥ3](https://en.wikipedia.org/wiki/Ha_(mythology))  "many" million ⇔ milan 𓀠 [Ḥeḥ](https://en.wikipedia.org/w/index.php?title=Hauhet)  
 ![](https://de.wikipedia.org/w/extensions/wikihiero/img/hiero_R12.png?03a57)  
@@ -203,10 +202,7 @@ Vis, vos, vay.
 https://maximumeffort.substack.com/p/a-brief-history-of-dik  
 
 
-
 1 - adnako 2 - dvako 3 - trako 4 - četvergo 5 - págo 6 - lágo 7 - ičman 8 - čičman  
-
-
 
 
 0 none [𓂜](𓂜)𓈖  

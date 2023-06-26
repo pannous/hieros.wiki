@@ -73,4 +73,4 @@ Tuvan: чырык (çırık)
 𒉡𒊑 nu-re نُور nūr : light 1/noir ⇔ [[nabu]] 𒀭𒀝  
 𒉡𒊒  nu-ru | light , shine | en-aura אוֹרָה  𓇶𓇳  
 
-
+𒉌 ṣal.ni shine #zal 𒂟 zalag _ zalag₂ 𒋢𒇻𒊌 su-lu-ug sulug 𒈜 zalag <> [[light]]
