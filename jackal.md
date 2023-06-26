@@ -44,4 +44,10 @@
 𒌨𒌨 թրթուր tʿrtʿur тыртыр tərtər tırtıl "caterpillar"
 𒌨𒌨 dhole "jackal" ತೋಳ tōḷa “wolf” [[𒌨]] [[dual]] 
 
+𒁫 zibin 𒁬	 zibin₂	caterpillar
+
+𒀮𒉿𒇻 	nap-pi-lu
+𒀮𒉿𒇻 	𒀮-pi-lu
+𒀮𒉿𒇻 	caterpillar : catta + pilōsa “hairy cat” 
+
 𓋴 𓃀 𓃢 <> 𓋴 𓃀 𓇋 𓀏 [[spy]] ?

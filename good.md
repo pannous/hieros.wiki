@@ -1,8 +1,10 @@
 # good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏
 
 𐀁-𐀄	ᵍe-u good
-𐀁 -𐀄	ᵍe-u good
+𐀁-𐀄	ᵍe-u good
 
+𒄞 GUD 𒋭 good #LAL  
+𒄞 GUD ⋍ goods property  
 
 Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 
@@ -12,7 +14,11 @@ Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 
 𓋴 𓄤 𒋢𒋻𒌅 su-qut-tu  "beautiful" 𒋻 qut ≈ gut 𓄤 [[good]]  
 
+𒋳 TUGᵐ ≈ 𒂁 DUG 𒄭 DUG3 дика dika "good" ≈ dugᵐᵃ dogma #damāqu 
 
+𒋳 TUGʳ ጥሩ ṭəru સારું sārũ خار xar sehr gut [[sir]]
+
+𒋳	zil₂	шӏу šʷʼuᵃˡ swell "good; benificent"   
 
 𒆗 sag8 sweet, good
 𒊷 sag9 sweet, good
@@ -25,8 +31,7 @@ Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 𓊃 𓈙 𓆸 sweet swag sehr-gut
 
 𒆯 KU7 / KUD good  
-𒄞 GUD 𒋭 good #LAL  
-𒄞 GUD ⋍ good property  
+
 𒄘𒌇	gu₂tuku	gütig good "perfect; rich"  
 𒂁 	DUG "good" dag dagos@Celtic!  
 𒂁 	DUG "good" kurun √grün √grund?  
@@ -38,6 +43,8 @@ Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 𒋻 KUD cut ≠ good  
 
 𒁕 GODA 𒂷𒁕 Guss 𒍑 𒁕 գետ ɡɛt "river" Gotha good water  
+
+𒄄 gi₄ <> good in 𒍣𒄄 "on good terms"
 
 𒁮 dame vs damn  
 𒊩𒅆𒌨𒌓 limᵇutu “bad” evil  

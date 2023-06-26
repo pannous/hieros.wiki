@@ -1,5 +1,9 @@
 [[𒋾]] TI	 [[𓋹]] Tink 
 
+[[𒅆]] ŠI.IGI Zeugung 𒅆𒄿 "life" 
+
+[[𒍣]] ziᵒⁿ 𓋹 Zoonk 
+
 [𓋹](𓋹)𐀼𐦞☥♀早单單
 
 𓋹𓈖𓐍 naᵞpištú 𒈾𒄫𒌓 na𓇑vista  [[peculiar]] נֶפֶשׁ néfesh en-psyche na¬fish 🐟 🐠 🐡 𒍖

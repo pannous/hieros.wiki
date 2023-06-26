@@ -1,6 +1,6 @@
 # zig
 
-𒂟 sig₅ sag₁₀ "zig zag"
+𒂟 sig₅ sag₁₀ "zig zag" Zug
 ZIG 𒍨  
 ZIG3    𒍣  
 

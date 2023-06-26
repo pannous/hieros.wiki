@@ -1,10 +1,13 @@
 The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ 𓊚  
 𓇯 air  
-𓇯𓏏 air.[de](tenu) Erde
-󴃙 earth  
+𓇯𓏏 air.de Erde 
+󴃙 earth 
 
-𒅁	#uraš earth
+𒅁	#uraš #erşetu "earth"
 
+𒆜𒐋  zikura [[circle]] "earth" #erşetu 𒆳*2 [[6]] vs 𒆠 𓊖
+
+𒆠𒁴 KI.tim Kurtum > Erden ‘earth’  
 
 𒀍 = 𒀊𒃲 ešgal •orb erşetu 𒅕𒋛𒌅 	er-se-tu earth[[tum]] Erden  
 
@@ -12,11 +15,6 @@ The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ �
 𒀍 𒀊·𒃲 AB·GAL irigal  
 𒀍 irigal irrigated earth erşetu  
 𒀕 urugal₂ 𒌷𒃲     -''-  
-
-𒆜𒐋  zikura [[circle]] "earth" #erşetu  
-
-
-𒆠𒁴 KI.tim Kurtum > Erden ‘earth’  
 
 [[𒆠]]𒅁𒊏𒀜 𒅕𒁉𒂊 ki-ib-ra-at er-bé-e-em 𓎟 urbis & orbis > kur पृथिवी pṛthivī [whole](pan) earth  
 

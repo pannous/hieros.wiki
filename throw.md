@@ -30,6 +30,21 @@
 
 𒍣 𒁍 se-sir s'throw  
 
+# throwstick
+𓌙 ≈ 𓌚
+𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw |
+𓂝 𓅓 𓂝 𓄿 𓌚 | throw the throw-stick | 
+𓂝 𓅓 𓂝 𓄿 𓏏 𓌚 | throw-stick | [[bu]]amarte [[𓏱]] ᵇᵘomerat bumerang
+𓂝 𓅓 𓄿 𓏏 𓏐 | throw-stick | <> arma @ army
+𓅓 𓂝 𓄿 𓌚 | stick | makila @ basque [[kill]] ⇔ [[mace]] [[𓏱]] rod 
+
+𓌙 𓅓 | throwstick | qumerang 𒉽𒈿 #gamlu 
+
+
+
+𓈎 𓌳 𓄿 𓌙 𓅯 𓏜 | throw | qu.m.air.an ? qoomerang / boomerang!  𒉽𒈿  zub
+𓈎 𓌳 𓄿 𓌙 𓅯 𓏜 | throw | #gamlu 
+
 # Elusive
 𓈎 𓌙 𓏜 | create, carry out, throw | ok 𓈎:QR/TR   BUT inexplicible suffix/component:  
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) |  
@@ -39,7 +54,6 @@
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | hammer | < qhmam' qhammer 𓈎 𓌚 𓏜 @ Kammer 𓉔 ?  
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw | ⇔ 𓌙 𓅓 | throwstick | qumerang  
 𓈎 𓌚 𓏜  				| throw |  =>  
-𓅓 𓂝 𓄿 𓌚 | stick | makila @ basque [[kill]] ⇔ [[mace]]  
 
 G readings  
 𓋴 𓐍 𓀒 | throw | jogar  

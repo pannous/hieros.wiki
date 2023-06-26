@@ -1,1 +1,1 @@
-see [[sirup]] for liquid root  
+see [[syrup]] for liquid root  

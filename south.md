@@ -1,12 +1,21 @@
 [[𓇔]] [[𓇗]] [𓇘](𓇘)  
 
+south ≈ šūti šūtu in 
+
+𒊬𒈤𒋗𒋾 	šar'meḫ šu-ti
+𒊬𒈤𒋗𒋾 	south wind
+
 𓇔 𓂋𓇓 R·SU #rsw ⲣⲏⲥ [[raš]] 𓁶 𓏤 𓇔 | the South | [[𓁶]] vs [[rück]]
 
 𓇔 𓇓𓂋 SU·R  suður > [[bu]]şûr başûr sûr *silatan "Süden" *salatan @Malay "south"
 
+𓇔 𓇓𓂋 SU·R  suður > ðurᵘᵐ דָּרוֹם darόm <> drome
+
 𓇔 𓇓𓂋 Sirocco south wind 
 
 𓇔 Res in 𓈣 (Sapi-Res)
+
+𒉆𓇔 nam.raš نیمروز nimruz
 
 
 𓇔 𓏮 𓈅 | southern, south of, South |  
@@ -18,6 +27,8 @@
 
 1 / meḫ  𒈨𒄷  #mehû  𓎔 #mḥ  𒂈 mir 𒅎𒂇 north (wind)
 
+
+
 𓇔 ≈
 𒊬𒈤𒋗𒋾 	šar meḫ šu-ti
 𒊬𒈤𒋗𒋾 	south wind
@@ -25,6 +36,13 @@
 𒃷𒄴𒈨𒌋	GAN₂ .|HI×NUN|.ME.U
 𒃷𒄴𒈨𒌋  GAN.AH.ME.U
 𒃷𒄴𒈨𒌋	violent south wind 
+
+
+𒍇𒇻 𒅎𒍇𒇻 𒅎𒍇 𒍇𒇻 𒅎𒄴𒈨𒌋 (tumu) ulu₂	 תימנא taymnā #alû  south (wind); a demon •Allah			
+𒍇𒇻 𒅎𒍇𒇻 𒅎𒍇 𒍇𒇻 𒅎𒄴𒈨𒌋 (mehê) šūti south (wind)
+𒍇𒇻 𒅎𒍇𒇻 𒅎𒍇 𒍇𒇻 𒅎𒄴𒈨𒌋 (mehû) šūtu south (wind)
+
+𒍇𒇻 ulu₃ 𒍇𒇻𒎌 •ulumeš ≈ 𒅎𒃷𒄴𒈨𒌋 ulumaš 𒅎𒄴𒈨𒌋𒃷	ulumaš₂	
 
 
 South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭𒌓 [[mizraim]]  [[sun]]  

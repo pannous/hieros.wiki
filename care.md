@@ -20,7 +20,7 @@ care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]
 [[𒆠]] care < ⵜⴰⵢⵔⵉ tayri
 
 
-𒀫  zur •zar care  "to take care of" #kunnû kümmern  
+𒀫  zur •care  "to take care of" #kunnû kümmern  
 
 
 𒋼𒀀 kar… ᵏharbor √[[care]] 𒅗𒊒  ka-ru (bank, port, quay)  
