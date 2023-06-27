@@ -110,3 +110,5 @@ bein⇔jaMB
 𒋳 sub₆  
 𒋳 suv ≈ 𒋰𒋰⋅𒀹 ≈ 𒃕  
 𒁨
+
+𒄱 #karmu خَرَاب ḵarāb חָרְבָּה khorbá  "ruin" [[ambi]]

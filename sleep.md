@@ -6,6 +6,13 @@
 
 𓋴 𓇥 𓂋 𓁀 snore  
 
+# sacken
+𒅇 sacke- 𒅇𒁲 u₃sag₄ usag 𒅇𒊓𒂵 u₃-sa-ga absacker <> спаць spacʹ "sleep"
+𓋴 𓆼 𓄿 𓇰  sakaʳ "sleep" sagakux@aleut ±  
+𓋴 𓇥 𓂋 𓁀 sakor "sleep"  
+𓋴 𓐍 𓈖 𓅯 sacken "sleep"
+
+
 𓐪 𓂧 𓂧 𓏌 𓁼  
 𓂝 𓂝 𓅱 𓏮 𓁺, 𓂝 𓂝 𓅂  @Abend???  
 

@@ -1,5 +1,7 @@
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] related megaroots  
 
+𓈋 saddle [[𒆳]] šat 𓈉  #ḫst #ḫasata ה.saddle 𒐼𒁕𒀀 sa-da-aˡ "mountains" 
+
 𒋙 šú ≈ state 𓊨𓀻 #kissat "nation" some abbreviation?  "Šem"  𒀲 𒋙 "Damascus" 𓍘 𓄟 𓊃 𓏘 𓅱 𓈉  
 
 𔕐 #Solium seat ⇔ [[Saal]]e  
@@ -56,7 +58,8 @@ set ⋍ ist ⋍ ištuda istuma ჯდომა ǯdoma ⋍ [[ism]]/[[tum]]
 
 seat < قعد gaʿad qagħad čokkáđ @ couch chukuy kukaa hocke crouch < κάθημαι káthēmai [[κᾰτᾰ]]- [[kata]] [[kartam]] [[𓀒]] 𓀋 car 𓌝 [[𓌨]] kârakar 𓂡 kardan [[𓂓]] kartan 𓀠 kur 𓊕 𓍷 𓀜 உட்கார் uṭkār (sit) 𓊖 kur cer čer 🪑 chair [[𓀻]] sèire sedere  
 
-seat ⇔ stätte [[city]] 𓊖 ⇔ xAst 𓈉  
+seat ⇔ stätte [[city]] 𓊖 ⇔ xAst 𓈉
+
 
 𓀉 ⇔ [[𓀊]] swear  
 
@@ -95,3 +98,7 @@ to sit	бадын (badyn)		bottom
 𒐼𒂵 ŠA-GAᵈ Goods
 
 𐀁-𐀆-𐀂 ˢe-de-i ἕδος seat
+
+sit <> settle #šittu "sleep"
+sit <> settle 𓎛 𓈞 𓋴 𓀉  "dwell" <> 𓋴 𓐍 𓈖 𓅯, 𓈞 𓅓 𓋴 𓁒, 𓈉 𓅂 𓏏 𓀏 𓏪 desert-dwellers
+

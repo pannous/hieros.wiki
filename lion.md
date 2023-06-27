@@ -11,11 +11,13 @@
 𓌳 𓄿 𓇋 𓃬 •marubarᶝ > maru  
 
 𓂋 𓏲 𓃭 #rw  >  𐀩-𐀺	 re-woⁿ > leo
-𓂋 𓏲 𓃭 [[ma]]rw >
+𓂋 𓏲 𓃭 #rw[[ma]] 𒌨𒈤	ur-mah urmah roamer
+𓂋 𓏲 𓃭 [[ma]]rw 
 
 𒈤 𒌨 maḫu  
-𓌳 𓅱 𓃬 maru  
+𓌳 𓅱 𓃬 maru [[𓅱]]
 𓌳 𓄿 𓇋 𓃬 #mꜣj  
+
 
 𓌳 L 1. 𓌳 𓅱 𓃬 лъв ⲗⲁⲃⲟ 𒆷𒁍𒌝 lābum 𐌻𐌰𐌹𐍅𐌰 𐌋𐌄𐌖 Löwe lion < Räuber ܐܪܝܐ ʾaryā a'robber  
 𓌳 M 2. 𓌳 𓅱 𓃬 Maru mꜣj ⲙⲟⲩⲓ ⲙⲱⲟⲩⲓ ⲙⲟⲩⲉⲓ 𒌨𒈤 maḫu  "lion"

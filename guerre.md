@@ -6,6 +6,8 @@
 
 𒄑𒀉𒃸 ĝeš'a₂kar₂ = 𒉬 akar "gear"  
 
+[[𒆕]] KAK ≈ Krieg in 𒄑𒆕 Kriegsgerät [[weapon]] 𒅗𒀝𒆕 #kakku цирхъ cirq [[guerre]]
+
 𒂆 𒂇 āšĝar 𒍏𒀉𒀸𒃻 axe  
 
 𒉽𒃻 KÚR-šá enemy 𓐍 𓏏 𓆑 𓀀 𒉽𒎌 KÚR[dan]𓏥 𐎌𐎗𐎗 šrr™ "enemy"  

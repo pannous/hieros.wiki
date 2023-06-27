@@ -1,20 +1,50 @@
-# spear ⋍ ǧər [[𓄢]] [[Ger]] ⇔ [[spit]]z
+# spear ⋍ ǧər [[𓄢]] [[Ger]] ⇔ [[spitz]]
+
+see [[sword]] : [[machete]] μάχαιρα mákhaira ma.ǧər μελία melía "spear" melee
+
+𓋴 𓂧 𓄢 sida šida  ≈ 𓋴 𓄝 𓏏 𓀜 | shoot, spear |
+
+𓋴 𓂧 𓄢 •ǧida гида gida gidda 𒀉𒁍𒁕 a₂-gid₂da {arma}gidda
+
+𓋴 𓂧 𓄢 •sidjar •sucheiro šukur 𒍏𒆕 ≈ 𒄑𒆕 "spear"
 
 𓌡 ⋍ 𐤂𓐟 spear > bir 1
 
-𒋻 •spear 𓅪 𓅫 sparrow 𒌑𒁐𒁕
+𒋻 •spear 𓅪 𓅫 sparrow 𒌑𒁐𒁕 #şibāru !
 
-see sword : [[machete]] μάχαιρα mákhaira ma.ǧər  
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear |  חֲנִית khanít κοντάριον kontárion tir
 
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 spear ⇔ [[𓂺]] sperma !  
+𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 <> κοντάριον kontárion ἐγχείη enkheíē  ἔγχος énkhos
+
+[[𓄏]] 𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  < [[separate]] 
+
+[[𓇮]] [[spear]] 𓋴 𓊪 𓂧 𓏏 Spitze spyd "spear"
+
+[[𓇮]] Speerspitze <> 𓋴 𓃀 𓇼 sphere 𓇮 spikes შუბი šubi σιβύνη sibúnē "spear"
+
+𒍏𒆕 ≈ 𒄑𒆕 šukur "spear" შუბი šubiʳ λόγχη lónkhē lança "lance"  𒉺𒆕 𒄑𒆕
+
+[[𒆕]] KAK خشت ḵištᵒⁿ ξυστόν xustón  𒀉𒁍𒁕 A₂-GID₂DA {arma}gidda гида gida кóпиe копиѥ kópie guw < gugh ≈ gag
+
+[[𒆕]] χαλκός khalkós "spear" <> 
+
+𒌓𒊕𒁇 zabar 𒆉𒁇	zabar₃ •copper …pure bright bronze permuted		
+𒌓𒊕𒁇 zabar 𒆉𒁇 zabar₃	#sappu #siparru "arrowhead, weapon" ≈ spear		
+
 
 𒀉𒁍𒁕  a2-gid2-da #ariktu "spear"  
 
-𒍏𒆕 ≈ 𒄑𒆕 šukur "spear" შუბი šubiʳ "lance"
+𒀉𒁍𒁕  a2-gid2-da {arma}gidda гида gida "spear" <> خشت ḵišt
 
-𓋴 𓂧 𓄢 •sučeiro šukur 𒍏𒆕 ≈ 𒄑𒆕 "spear"
+[[𓇼]] sphere ⇔ 𓇮 Dorn [[dagger]] 
 
-[[𓇼]] sphere ⇔ 𓇮 Dorn [[dagger]]  
+[[𓉻]] dart δόρυ dóry δόρυ dóru "spear" ≈ [[𒋾]] tîr 𓊃 𓈙 𓂋 𓌕 zšir •tsiǧr 𒋾 teĝ₄ τόξο 𓂚
+
+[[𓉻]] arc ἀρίγων arígōn αἰχμή aikhmḗ "spear
+
+
+
 
 𓋴 𓂧 𓄢 | tail | stert/Sterz/ǧəratj ⋍ 𐰴𐰆𐰑𐰺𐰆𐰸 qudruq ҡойроҡ qoyroq𐰑 рач rač̣̄  @rat ++++  
 𓋴 𓂧 𓄢 | tail | זָנָב zanáv '𓂧 as han' < spanz > पूंछ pūñch, Schwanz!, spear 𓄢 !  
@@ -37,7 +67,7 @@ see sword : [[machete]] μάχαιρα mákhaira ma.ǧər
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 | spear | javelin? ⇔ cannon umkhonto hrennen ⇔  
 
 
-𓊪 𓎛 𓄖 | attack… | poach? poach! to pierce; to spear, as fish BINGO ++++ :  
+𓊪 𓎛 𓄖 | attack… | poach? poach! to pierce  to spear, as fish BINGO ++++ :  
 𓊪 𓎛 𓄖 | reach, attain, finish, end by, attack, contest, spear, hit, surround, caught | ⋍ finish?  
 𓊪 𓎛 𓄖 𓂻 | reach, attain, finish, end by, attack, contest, spear, hit, surround, caught | forciern -  
 

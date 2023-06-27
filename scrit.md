@@ -22,6 +22,12 @@
 𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra™…  
 𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]] sticker  
 
+
+𒍣𒅅𒊒 zi-ik-ru zikru ज़िक्र zikr ذِكْر ḏikr "name, mention" <>
+
+𒍣𒄫 zi-kir decree  
+
+
 𒆳 šat ≈ scrit in 𒆳 mat ≈ [[mot]] [[𓌃]] in 𒀀𒆳 amat a word 𒋛𒆳 simᵇat symbol™ 
 
 𒋗𒊌𒆠𒀉	šukkit; šu-uk-kiʳit	•scrit "word" Schrift  

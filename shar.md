@@ -1,4 +1,4 @@
-[[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > [[sultan]] <> [[sir]] [[syrer]] [[Ashur]]
+[[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > [[sultan]] <> [[sir]] [[syrer]] [[Ashur]] [[Sargon]]
 
 𓅭 𓇳 SaRe
 
@@ -14,12 +14,11 @@
 
 𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"  
 
-
 𓇑 𓇓 𓇔 𒎗 𒐼 𒃻 𒀸𒐼 𒋩 𒉻 šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
 
-[[𒊭]] [𓇓](𓇓)  [[sultan]] < shartan > shar zar Sargon [[𒈗]]𒁺 [[hero]] [[Xerxes]]  
+[[𒊭]] [[chair]] [𓇓](𓇓)  [[sultan]] < shartan > shar zar Sargon [[𒈗]]𒁺 [[hero]] [[Xerxes]]  
 
-𒌋𒌋𒎌 ṣarani => [[moon]] 𒌋𒌋
+𒌋𒌋𒎌 ṣarani => shar 𒌋𒌋 [[moon]] shar ≈ 🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar <> monarch
 
 [[Vesir]] < [[Puzur]] [[π]][[zar]]
 
@@ -28,7 +27,7 @@
 𒊭 𓇓 [[shar]]/[[zar]] in 𒅤𒊭 Puzur 
 
 𓇓 𓏏 𓈖 sultan < šartan :  
-𓇓 𓏏 	ⲟⲩⲣⲟ  sharos    ♂  
+𓇓 𓏏 	ⲟⲩⲣⲟ  sharos    ♂  [[ⲟ]]
 𓇓 𓈞 𓏏 ⲟⲩⲣⲱ shariš(a) ♀  
 
 𒋢𒄊 su-gìr > shar 𓇓 𓂋  
@@ -36,9 +35,9 @@
 𓇓 𓏏 𓈖 ⋍ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 sunki; zunki; su-kip; su-un-gìr; su-un-ki-ir; su-un-ki-ip; su-un-ki-kip king congir  
 𓇳 sun-king RA-Moses son of …  
 
+[[𓀻]] chair 🪑 •sher 𒊭 ša <> 𓊨 seat < seabt <> 𓋴 𓃀 𓇼 𓏤 specialist sophist sophia
 
-[[𓀻]] chair 🪑 •sher 𒊭 ša  
-
+𓋴 𓐍 𓂋 𓇋 𓇋 𓏛 𓀀 | captain (of ship) | skhrvein > سروان sarvân > סֶרֶן séren šarawanaš ?  
 
 
 𒂠 ĜIR₁₅ 𓄂 𓂝 𓀀 => 𒂠𒊩 ϣⲉⲣⲓⲛ̀ⲟⲩⲣⲱ šeriǹourō "princess" @ shar 

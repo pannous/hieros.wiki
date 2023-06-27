@@ -38,7 +38,7 @@ south ≈ šūti šūtu in
 𒃷𒄴𒈨𒌋	violent south wind 
 
 
-𒍇𒇻 𒅎𒍇𒇻 𒅎𒍇 𒍇𒇻 𒅎𒄴𒈨𒌋 (tumu) ulu₂	 תימנא taymnā #alû  south (wind); a demon •Allah			
+𒍇𒇻 𒅎 𒍇𒇻 𒅎𒍇 𒍇𒇻 𒅎𒄴𒈨𒌋 (tumu) ulu₂	 תימנא taymnā #alû  south (wind); a demon •Allah			
 𒍇𒇻 𒅎𒍇𒇻 𒅎𒍇 𒍇𒇻 𒅎𒄴𒈨𒌋 (mehê) šūti south (wind)
 𒍇𒇻 𒅎𒍇𒇻 𒅎𒍇 𒍇𒇻 𒅎𒄴𒈨𒌋 (mehû) šūtu south (wind)
 

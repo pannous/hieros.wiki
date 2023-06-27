@@ -41,7 +41,6 @@
 𓌙 𓅓 | throwstick | qumerang 𒉽𒈿 #gamlu 
 
 
-
 𓈎 𓌳 𓄿 𓌙 𓅯 𓏜 | throw | qu.m.air.an ? qoomerang / boomerang!  𒉽𒈿  zub
 𓈎 𓌳 𓄿 𓌙 𓅯 𓏜 | throw | #gamlu 
 
