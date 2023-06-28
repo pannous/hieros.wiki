@@ -3,7 +3,7 @@
 𓃤 𓃥 <> 𓃢 𓃦 𓃧 𓃡 𓃫 𓃩 [[fox]] [[wolf]] [[dog]] hyena 
 [[𓃤]] [[𓃥]] <> [[𓃢]] [[𓃦]] [[𓃡]]
 
-𓃀 𓃥 ἀλώπηξ alṓpēx [[fox]] 𓃧 
+𓃀 𓃥 ἀλώπηξ alṓpēx ᵃˡ[[fox]] 𓃧 <> 𒈜 lub lupus
 
 𒌨𒌨 ʷUR.UR jackal <> [[wolf]] 𒌨 [[dog]] 
 𒌨𒌨 ʸUR.URᵃ יָרוֹרָא yārōrā [[jackal]]

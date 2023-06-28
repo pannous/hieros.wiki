@@ -4,3 +4,5 @@
 
 𒊕 SAĜ •SAKA < •DUKA 𒅗 DUG/KA 𒊕𒁺 δοκός dokós "beam" @ Dach
 
+𒋼𒀕 TEĜ₃ [[Dach]] dwelling
+𒋼𒀕 TEĜ ≈ Tisch	table; the most sacred part of a temple; seat, throne; dwelling, domicile, abode; temple		

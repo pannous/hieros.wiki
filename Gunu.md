@@ -150,35 +150,36 @@ Sign | Root | Base | meaning
 𒌙	|	UD GUNU | [[𒌓]] | Mond=>Middle moon murub?  
 𒌧	|	UN GUNU | [[𒌦]] | ane,on,one,me  
 
-Hypothisis: Ablaut?  
+Hypothesis: Ablaut?  
 𒌙 mouth  
 𒌘 month  
 𒌗  moon  
 
-Hypothisis: gunu ⋍ con 𓎛 𓈖 𓂝  
+Hypothesis: gunu ⋍ con 𓎛 𓈖 𓂝  
 
-Hypothisis: something 𒋗 يَد yad > إيد ʾīd ⇔ with & et [[𒌋]] add 𓂞 da-  
+Hypothesis: something 𒋗 يَد yad > إيد ʾīd ⇔ with & et [[𒌋]] add 𓂞 da-  
 𒄉 AD₂GÍR a dagger < 𒄈 GÍR [[GER]] 个 gèr  
 
-Hypothisis: Softening ?  
+Hypothesis: Softening ?  
 𒊭 ša < tha < 𒋗 šu + TA 𒋫  
 
-Hypothisis: permutation  
+Hypothesis: permutation  
 GUD 𒄞 ⇔ DUG 𒂁 [[reverse]]  
 
-Hypothisis: causative 𒋗 šu ?  
+Hypothesis: causative 𒋗 šu ?  
 𒅆 IGI Auge eye  
 𒅊 IGI{GUNU} be bright, shine, see  
 𒅊 SIG₇ = IGI-[[gunû]] : green (eye) [[𒅆]][[𒆦]]  
 𒁺 RE₆ > 𒁼 root => se'root  𒁼 šuršu (source) !  
+𒄈 GÍR => 𒄉 "grind" 𒄉 ul₄ ἀλέω aléō աղալ ałal "grind" 
 
-Hypothisis: 'S' modifier 𒀾 AŠ₂ 𒐺 ᵛáš  
+Hypothesis: 'S' modifier 𒀾 AŠ₂ 𒐺 ᵛáš  
 𒁺 RE₆ > 𒁼 se'root 𒁼 šuršu (source) !  
 𒂆 AGA₃ ax > 𒂇 AGAˢ āšĝar axe  
 𒈠 MA ⇔ 𒈢 ma.ḫinzūru manzar manzana mazá maçã "apple" 
 𒋛 SI => 𒋜 saʳ sor  سرخ sorx “red” => 𓂧 cheir 𒋗 šu in 𓂧 𓈙 𓂋 𓅟 csar чер čer
 
-Hypothisis: add round 'R' sound? gunûr grunû ergonû ?  
+Hypothesis: add round 'R' sound? gunûr grunû ergonû ?  
 𒂵 GAʳ > 𒂶 gara₂ [[gunu]]  
 𒂆 AGA₃ ax > 𒂇 AGAˢ / AGAʳ āšĝar axe  
 𒊔 saĝ [[𒊕]] => 𒊨 šur₂  
@@ -195,7 +196,7 @@ Gunification may introduce an 's' or an 'r' in
 [[𒂆]] AGA₃ ax  
 [[𒂇]] AGAˢ axe āšĝar  
 
-Hypothisis: Ⲡ ⲡ form
+Hypothesis: Ⲡ ⲡ form
 𓃀 𓍢 𓇩  ⋍ 𓊪 𓅮 𓄿 ⋍ Ⲡ ⲡ [[bu]] [[pi]] [[π]] form (rare!)
 𒈠 MA ⇔ 𒈢 pōma ፖም pom pomme <> palm ball
 𒅆 IGI 𒅊 πʳIGI bright
@@ -203,11 +204,14 @@ Hypothisis: Ⲡ ⲡ form
 𒁺 RE₆ 𒁼 boarne πηγή pigí [[part]] աղբյուր ałbyur πroot
 𒂆 AGA₃ axe 𒂇 Beil
 
-Hypothisis: [[article]] al- ⲡ- -on
+Hypothesis: [[article]] al- ⲡ- -on
 𒈠 MA ⇔ 𒈢 alma / pōma "apple"  
 𒈠 MA ⇔ 𒈢 μῆλον mêlon "apple"  
 
-Hypothisis: [[article]] 𓂧 [[de]] das 𒋗 šu
+Hypothesis: -on -ant -[[end]] [[gerund]]
+𒄈 GÍR => 𒄉 "grind" 
+
+Hypothesis: [[article]] 𓂧 [[de]] das 𒋗 šu
 𒋛 SI => 𒋜 saʳ sor  سرخ sorx “red” =>
 𓂧 𓈙 𓂋 𓅟 das Rot desarᵗ dsar csar чер čer
 

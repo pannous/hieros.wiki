@@ -24,7 +24,8 @@ the
 -p plural Delokutiv [[who]] 𓊪𓍢 in Elamite ⇔ article  
 sunki-p (sie, die) Könige  
 
- ምን  
+
+𓆑 ϥvr wer 𒄯 ur₅ er, her, one that same [[who]] "he"
 
 𓆑 ϩⲟϥ [[who]] ⇔ ϥⲉⲛⲧ 𓈖 𓏏 [[ante]] ⇔ 𐌼𐌰𐌸𐌰 Made  
 𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm  
@@ -38,3 +39,5 @@ sunki-p (sie, die) Könige
 [[𒀀]] Wasser ⇔ 𐍈 W… وقت 𓊪𓅮 what 𓊪𓅱 who 𓇋𓅱 wer wie wo wann warum was wasser? 𓊪𓏏𓂋 !?! ⇔ Wahrheit 𓇋𓍱𓈙𓋴𓏏? ist>echt?  
 
 [[𓆑]] [[𒁉]] Be Being, Es Bist ⇔ [[Sein]]  
+
+ ምን mən what  

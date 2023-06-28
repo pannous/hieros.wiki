@@ -1,3 +1,5 @@
+
+
 𒄸 ḪUB 𓄙 hoof < حافِر ḥāfir  < ha.Ferse פַּרְסָה parsa √[[part]]  
 𒄸 ḪUB 𓄙 hoof < حافِر ḥāfir  < خُفّ ḵuff < PIE *ḱoph₂ós Kufe 𓃘 carn  
 𒄸 ḪUB < Finnic: *kapja Iranian: *ćapʰás ὁπλή hoplḗ  
@@ -11,3 +13,6 @@
 𒆏 KAB, GAB2, GUB3  𓎼 𓄿 𓃀 𓂢 (left) arm  
 𒆎 KAB, GAB2, GUB3, ḪUB2  *gippala@Hittite "left"  
 
+
+𓉻 𓂝 𓄿 ⲓⲉⲃ , ⲓⲏⲃ hoof, claw <>
+𓋁 𓃀 𓌟 𓄹 𓏤  𒌢 umbin, umbinšeba nail, claw

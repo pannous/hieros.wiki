@@ -17,6 +17,7 @@ Since everyone is affected, one should not dismiss such connections due to polit
 
 Often these words are also related to sex workers, man and women, boys and girls  
 
+Armenians 𒄯 ur₅ ḪAR 𒌨 ʰur Hure whore чура čura kurwa "maid, female slave" 
 Arier orja  “slave” probably from *áryas “Aryan” ori уре ure вар var ⇔ whore अरि ari enemy  
 Andro ἀνδράποδον andrápodon "human [feet](servant)" 𓃀 𓎛 𓏮 𓂡  нево́ля nevólja  
 Andere ἀνδράποδον andrápodon [Unter](nieder)tan 𓈖𓆓 𓀀 𓁐 𓏏 serf, serfs, underling  √[[nieder]]𓏏 ⇔  
@@ -39,13 +40,14 @@ Dutch दास dā́sa dáasa 2nd = andere
 Dutch ethnonym Dahae found as Δάοι, Δάαι, Δαι or Δάσαι दस्यु dasyu, “[[bandit]], [[robber]]"  
 Dutch dogs 𒁕𒀝𒂵𒇻 daggālu dōʾēlu  דַּיָּילָא dayyālā δοῦλος doûlos δούλη doúlē [[dual]] society  
 dull doll δούλη þræll tràill travail 奴隷 どれい dorei  
+Hurrian 𒄯 ḪAR Hure whore чура čura kurwa "maid, female slave" 
+Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult quarters (mountain people, foreign foes)  
+Kurd 𓌨 𓂋 чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
+Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤  
 Neger 𓈖𓅘𓎛[[𓀏]] Negro Nubian 𓈖𓈗 dwarf nano νᾶνος נַנָּס naine “woman, wife” ⇔ [[gyne]] ne¬[[Ger]] 𓌨[[𓂋]] чура [[𓂓]] 𓊖 KurWorker ᶜvergs ⇔ Zwerge 𓈖𓌰𓅓 Mini :  
 Men მონა mona ⇔ אָמָה amá 𓌙𓅓𓀏  
 Mariners 𓅓 𓂝 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓌙 𓀀	 Syrian warrior	⇔ Martu 𓌻 mortal man  
 Tangier 𓌙 𓅓 𓀏 Asiatic ⇔ Salomon?  
-Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult quarters (mountain people, foreign foes)  
-Kurd 𓌨[[𓂋]] чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
-Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤  
 Partisan 𓈘 𓈇 𓏲 𓀀 𓏥 𓁐  
 Pack 𓅡𓎡𓀀  מִשְׁפָּחָה [mish](mesa)pakhá 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱ [household](family)  
 Spacken  שִׁפְחָה (shifkhá, “female slave”  Schiffer  

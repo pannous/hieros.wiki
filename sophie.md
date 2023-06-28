@@ -19,6 +19,8 @@
 𓋴 𓃀 𓇼 | scolars | speakers speaking speech ⇔ savoir 
 𓋴 𓃀 𓇼 𓏤 |  spéir "sky" @Celtic  
 
+𓋴 𓃀 𓇼 | scolars | 𓇼 𓃀 𓋴 umbisaĝ 𒋃 𒋄 ubišaga  [[reverse]] 𒋰𒋰𒉌𒉌𒁹𒁹
+
 𓋴 𓃀 𓇼 𓏤 saˡbon ≈ galᵇan 𒃲𒀭𒍪 "wise" ? #ereš₅ erišti aristo… < 𓇼 𒀭 astro  
 
 𓋴 𓃀 𓇼 𓏤 | scolars |  حَبْر ˢḥabr learned man ⇔ חָבֵר ḥaḇér, “comrade” hebrew ink ?  

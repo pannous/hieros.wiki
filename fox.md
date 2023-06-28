@@ -5,7 +5,7 @@
 FOX ⇔ voŭk [[wolf]] [[jackal]] Luchs lynx [[lion]] Löwe Räuber rw ...  
 
 [[𒈜]] LUPo lib ⋍ lub PIE *wlp-i "fox" ⇔ [[wolf]]  
-𒈜 lub ⋍ աղվես ałves bualp ⇔ white ⇔  
+𒈜 lub ⋍ ἀλώπηξ alṓpēx աղվես ałves 𓃀 𓃥 bualp ⇔ white ⇔  
 𒈜 lub ⋍ vulpi  
 
 𐍆𐌰𐌿𐌷𐍉 fauhōˢ fox  

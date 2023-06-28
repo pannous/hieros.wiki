@@ -4,6 +4,8 @@
 [[𒊩]]
 [[𒉡]] NU ≈ MU in 𒉡𒉭 ᵐnu.nus 𒊩 	munus µwoman <> nun 
 [[𒎏]] NIN 𒎐 nin9 nin₉ niña	sister	
+[[𒉣]] NUN •MAN male vs [[𒊩]] MUN [[nun]]
+
 
 # [[MUN]]  feMinine
 [[𒊩]] feminine, woman, Minne  

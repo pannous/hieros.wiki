@@ -7,11 +7,14 @@
 
 𒈣𒃡	ma₂ur₃	ma'ur	«moor» "shallows"	the place where a water course becomes too shallow to allow boats to pass 	
 
+𒇦 umahʳᵒˢ marshes
+
 𓎔 𓏏 𓇇 | Delta marshes| #mḥt mud-marsh ⇔ [[North]] / Flood  
 
 𒈠𒌅 ma-tu matu mat  Semitic root for land [[𒆳]] …  
 
 [𓈝](𓈝)𓅓𓏏𓂻 march (der Marsch)  
+
 
 𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | √Mare 𓈗 물가 mulga  
 𓌷 𓂝 𓏮 𓆀 𓈇 𓏤 | bank (of river or lake) |  

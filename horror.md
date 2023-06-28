@@ -18,3 +18,5 @@
 𒅖 saḫar sehorror [[terror]] [[horror]]
 𒅖 saḫar the hor-frost
 𒅖 saḫar soil, earth, dust, dirt •sahara clay
+
+𒄉 ul₄ 𒉡 ul₂ 𒄒 ulul 𒃷	ulul₂ in yallah < [[horror]] "terror"

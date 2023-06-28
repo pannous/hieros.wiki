@@ -3,3 +3,6 @@ Alternatively «et» flip expansion of 𒌋/[v](𒌋) through ve'et ו את : [[
 Alternatively [[𓎛]] 𓈖 𓂝 chand>[[con]]/[[hand]]>and>et &  
 
 [[𒌋]] [[ET]] > ESS [[𒌋𒌋]]  
+
+[[𒅇]]
+

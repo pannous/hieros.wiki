@@ -17,6 +17,7 @@
 𓏠 𓈖 𓄤 𓆑 𓂋 𓉴 𓊖||(locality) Memphis|Memn-fairs (white walls) < Gemäuern-bairo  
 
 
+𒌣	umun₂ [[main]] body, bulk, life-giving force 𓋹 𓈖 𓐍 ⲱⲛϧ umunḫ
 
 [[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ 	 m. arrest, restrain  
 

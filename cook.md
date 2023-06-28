@@ -1,5 +1,7 @@
 𒆬 KUG ⇔ cook  𒆬𒆪  kuk-ku cake! (kitchen/metal)  
 
+𒌑𒆪𒊌 u₂ku-uk	ukuk •cook "to burn"
+
 # [[charm]] > cure garen grill ⇔ craft
 𓈎 𓂋 𓂋 𓊮 | cook  | cure@Walloon qur@Thai គ្រូ grū charm [[char]] charred cogh⋍corr კოცონი kˀɔčʰɔni kochen camp  
 𓈎 𓂋 𓂋 𓊮 | cook  | kura-; ku-ra-at; ku-ra-ak | roast, fry | @ Elamite  

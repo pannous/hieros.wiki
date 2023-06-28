@@ -2,6 +2,8 @@
 𓏠 [Numbers](Numbers) have a strong [𓏶](𓏶) M/N/BR component  
 𓏠 𓈖 𓃒  
 
+𒌣 umun₂ [[main]] body, bulk, life-giving force 𓋹 𓈖 𓐍 ⲱⲛϧ umunḫ 
+
 𐄸 •[[Menge]] ≠ [[total]]
 
 𒈨𒉌 mì-ni Menge [[numbers]]

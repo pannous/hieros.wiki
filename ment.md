@@ -16,6 +16,8 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who”  
 𓅓 𓂟 , 𓅓 𓂝 ምን  min ምንት mənt “what”  
 
+ment > mes > 𒌆	umuš (fore)thought, plan(ning); understanding; instruction; consideration, sagacity #ţēmu 
+
 # memo memno mnemonic ment
 𓂟 𓈖 𓅘 𓎛 𓇱 = 𓏠 𓈖 𓎛 𓈒 𓏥 | wax | मोम momⁿ موم мом մոմ 蜜蜡  
 

@@ -1,4 +1,7 @@
-𓀗 𓏏 𓈖 𓀘  
+𒌌 UL:DU old  
+𒌌𒉌 ul-li₂ 𒌌𒇷 ul-li #ulli ole' ol' [[old]] 𒌓 day: distant time
+
+𓀗 𓏏 𓈖 𓀘 alden alten  𒌌𒉌 •ul:du.ni •ulduni
 
 # gero ⇔ galore 𒃲
 

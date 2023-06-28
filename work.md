@@ -1,8 +1,9 @@
-# work 𓅡𓎡𓂡  
+# work 𓅡𓎡𓂡
 
 [[𓂓]] •dvrkar / kvrkar  
 
 𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ  
+𓅡 𓎡 𓀀 | servant | Pflücker 𒌴 ur₄ 𒄯 ḪAR harvest "to pluck; to harvest" <> Plackerei
 𓅡 𓎡 𓂡 | WORK, work (for someone), pay taxes, work (horses), carry out (a task), enslave |  
 
 𒁓𒊭𒉡 	bur-ša-nu Burschen  
@@ -63,7 +64,7 @@ lipa-me   "Dienst"    < lipa-   "Diener" √labor
 𓃭 𓂝 𓉐 | labour establishment | 𒊊 lābu : labor  
 
 𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | workmen | laborer  
-# leeward layers < labor lebanon lift levante  
+# leeward layers < labor lebanon lift levante
 𓊡 layar ⲗⲁⲩⲟ #lauo (sic)  
 
 𓁹 𒅆 work @ bench  

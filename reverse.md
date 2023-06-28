@@ -262,3 +262,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒄑𒋗 šu{ĝeš} shackles
 
 𐎔 tab ¦ repeat  [[reverse]] 
+
+𒅁 •BR #pirištu 𒅁 ᵇuraš [[bu]]raš राज़ rāz راز ¦ सेर سر ser "secret"  [[reverse]] 

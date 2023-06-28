@@ -1,8 +1,9 @@
 # Kerker ⇔ [[kur]] court [[wanderwort]]
 
 Kerker carcer कारागार kārāgār ከርቼሌ kärčele כֶּלֶא kéle geôle cárcel karabus ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia εἱρκτή ᶜheirktḗ סֹהַר sóhar  
-
 cárcere কারাগার karagar کاراگار kārāgār  சிறை ciṟai சிறைச்சாலை ciṟaiccālai chirona ⇔ Keller Kuhle  
+
+𒈪𒈪	kukku₂ 	Kerker	"dark places" <> cellar 
 
 [[𓌨]] [[Kur]] •Kerker "underground" (symmetry)  
 [[𓂓]][[𓊖]] “work center” 𓌨𓂋 kârakar mine worker  
@@ -14,14 +15,24 @@ cárcere কারাগার karagar کاراگار kārāgār  சிறை c
 [[𒉠]]𒂡𒂡 /šeršerratu/ “chains”  
 [[𓆙]] 𓎡 𓄿 𓂓 𓏤 𓆙 𒄈𒈲 •ĝiri₂muš *kŕ̥miš worm kermi @ [[Kerker]] Kar > 𒈴 girₓ > 𒈲𒉿 ṣer serpent  
 
-[[𓌨]] [[Kur]] vs Turm טורמע turme тюрма tjurma төрмә törmä турма́ turmá türmə тьмьница tĭmĭnica цямні́ца cjamníca 𓏠 𓈖 ?  
+𒄯 ḪAR 𒄑𒄯𒄯 [[circle]] 𒄯𒎌 ḪAR.MEŠ harness 𒂡 ḪIR šir₃ 𒆟 gir₁₁ girth  "rings" "bracelets"  
+𒄯 ḪAR ʰur₅ Hure whore чура čura kurwa "maid, female slave" <> enslave, imprison 𒄯 KÍN confine 𓀏 <>
+𒄯 ḪAR քար kʿar kʰɑɾ	ढुंगा kerre  ქვა kva ကျောက် kyau' quartz chert حجر ħája  Ħaġra kura@Peru "stone"  
+
+# slave
+Hurrian 𒄯 ḪAR Hure whore чура čura kurwa "maid, female slave" 
+Kurd 𓌨 𓂋 чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
+Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult quarters (mountain people, foreign foes)  
+Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤  
+
+# ground court
+[[𓌨]] [[Kur]] vs Turm טורמע turme тюрма tjurma төрмә törmä турма́ turmá türmə тьмьница tĭmĭnica цямні́ца cjamníca 𓏠 𓈖 
 𓈖𓇥𓂋𓏏𓀜 Nieder:court "prison" 
 𓈖𓇥𓂋𓏏𓀜 incarceration
 𓈖𓇥𓂋𓏏𓀜 underground 𓌨
 
 𓊨 ϣⲧⲉⲕⲟ šteko ⇔ Stätte Stadt city  
 
-𒈪𒈪	kukku₂ 	Kerker	"dark places"
 
 𒂍𒃲	e₂gal	prison	
 𒂍𒄖𒆷	e₂gu-la	egula	Kuhle Kerker	"prison"

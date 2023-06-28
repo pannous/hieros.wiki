@@ -188,3 +188,7 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 𓏏 𓋁 𓏮 | East, sunrise | •turk شُرُوق šurūq זְרִיחָה <> Anatolia
 𓆄 𓏏 𓅂 | West, sunset | সূর্যাস্ত śurjasto
 
+# man vs woman
+[[𒉣]] NUN •MAN male vs [[𒊩]] MUN [[nun]]
+
+𒂡 šir₃ <> •short صغير ṣağīr small ≠ 𒁍 SÍR 𓋴 𓂋 𓏮 𓃱 "great"

@@ -12,6 +12,9 @@ im/am < hym < sym > [[syn]] ϫⲓⲛ- ⋍ -ing
 
 𓅓 ≈ ⲙⲁⲛ- locative gerund "where" wo-man-… 𓉧 
 
+[[GUNU]] Hypothesis: -on -ant -[[end]] [[gerund]]
+𒄈 GÍR => 𒄉 "grind" 
+
 ⲙⲁⲛⲁⲙⲣⲉ 	 m. bakery
 ⲙⲁⲛⲇⲣⲓⲧⲏⲥ 	 🇬🇷 monastery 
 ⲙⲁⲛⲙⲉⲗⲁ 	 m. ink vessel
