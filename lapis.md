@@ -1,5 +1,7 @@
 Lapis lazuli  
 
+# [[phono-semantic-matching]]
+
 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 वैडूर्य vaiḍūrya 𓃀 𓂧 𓈒 𓏥 •bιdura 𓃀 𓇋 𓏏 𓊌 petra 
 
 𒎎𒍝𒆳𒀀  la-za-kurᵇduru₅ ლაჟვარდი lažvardi…[[dura]] वैडूर्य vaiḍūrya 
@@ -14,7 +16,6 @@ Lapis lazuli
 𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  … 𓁹 Augen 𓂂 ?  𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 blue! ☑☑☑  
 𒊌 𒉡  uq-nu | lapis lazuli | < •aquarny > asurⁿ ⇔ azureⁿ blue  (see 𒊌 for R component)  
 𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  𒂟 𒍝 𒆳  NA4.ZA.GÌN  
-
 
 # [[phono-semantic-matching]]
 

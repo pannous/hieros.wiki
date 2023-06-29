@@ -25,6 +25,10 @@ AYA	𒀀𒀀
 AYA2	𒀀  
 AYA4	𒆹  
 
+𒐊 ia₂ ya fyaᵒⁿ fünf pyaⁿᵗ pent
+𒄿 ia₂ ya qyaⁿᵗ quint
+
+
 Ⲯ 	ⲯ 	700 	Epsi 	Ψ, ψ psi vs Ypsilon  
 𐰱	IC *YPC Ypsilon psi  
 ь ybsilent  

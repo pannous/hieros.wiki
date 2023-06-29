@@ -192,3 +192,5 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 [[𒉣]] NUN •MAN male vs [[𒊩]] MUN [[nun]]
 
 𒂡 šir₃ <> •short صغير ṣağīr small ≠ 𒁍 SÍR 𓋴 𓂋 𓏮 𓃱 "great"
+
+𓋴 𓇋 𓎛 𓃶  noble šľachtic "noble" vs schlecht
