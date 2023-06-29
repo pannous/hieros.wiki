@@ -18,10 +18,10 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 قَدِيم qadīm "old"  
 
 
-
 # [[pre]] [[fore]] bad
 𓅬𓅭𓅱 pollo fowl pullus "Jungen" young-ones ⇔ 𓄿 𓊪 𓂧 𓅬  
 [[𒁍]] púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍  ši-bu senior 70 •sophist  
+[[𒁍]] púˡ 𒌌 ᵠUL paleo [[old]] <> 𒌌 ᶠul fehl fail fault 𓂜
 [[𒁓]] bur <> paleo in 𒁓𒋗𒈠;𒁓𒋧𒈠;𒁓𒋗𒌝  bur-šu-ma;bur-šum₂ma;bur-šu-um "old" …
 [[𒁁]] bad badr /bař/ pareo paleo "old"  
 [[𒁀]] baʳ baˡ in 𒁀𒁀𒀀 paleo "old man" babaya  

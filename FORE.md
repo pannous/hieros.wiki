@@ -5,6 +5,8 @@ It belongs to the Eurasian [[PROTO]] pro per for für … preposition cluster wi
 
 [[proto]] [[PRE]] fore ⇔ 𐍆𐍂𐌰𐌼𐌰𐌻𐌳𐍂𐍉𐌶𐌰 formaldrōza (𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 formals) > aldrōz 𐌰𐌻𐌸𐌴𐌹𐍃 “alt” !!  
 
+[[𒉺]] PA •pro pre- fore overseer, foreman, instructor
+
 𒁍 púʳ [[pre]] पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍 	ši-bu senior •sophist  
 
 𓏅 𓈖 𓏏 𓅱 𓏜  Foreign fronture  (pronto ⇔ proto ⇔  posterior )  

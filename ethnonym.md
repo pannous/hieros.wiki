@@ -1,10 +1,15 @@
 Possible ethnonyms of [PIE](PIE) pioneer kinship/nations (already devided at this time) :  
 
+󳃶 󳃷 󳃸
+
 See [[name]]s  
 
 𒂞	EREN Aryan > Iran / [[Elam]]  
 
-󳃶 󳃷 󳃸
+𒌦 ≈ 𒆗𒉣 DAN.NUN •Dänen [[don]] “strongmen” 
+𒌦 ≈ 𒆗𒉣 KAL.NUN #kalammu ᴷAllemannen "all man"
+𒌦 ≈ 𒆗𒉣 KAL.MUN •Gauls
+
 
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | ethnonym Harabian > ال عربية Arabian ع-ب-ر ʿ-B-R "moving around" nomadic ʾaʿrāb Beduin  ʿarav "desert" "steppe"
 

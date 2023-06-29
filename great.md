@@ -16,6 +16,9 @@ great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™
 
 𒄊 GÌR™ 𒀴 ᵍÌR mighty 𒀴 ≈ 𒈮 ≈ 𓍊 
 
+𒄈 GÍR ⇔ 𒄉 "greatly"
+
+
 𒋛𒂡𒋾 si-hir-ti 𓋴𓂋𓃱 "extend"  
 
 𒍢𒅕𒊒 żi-ir-ru™ great "mighty"  

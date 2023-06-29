@@ -50,3 +50,5 @@ der < ter : aeternus “eternal”  aeviternus  *h₂eyu- ewig-[[turn]]ing
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit bādūř [[dura]] !  
 
 𒁺𒌒 ˢdu-ub.al stable, sound <> dura top
+
+𒌑𒂉𒂉𒈾	u₂dur₂durun-na	udurduruna	durᵒⁿ durᵘˢ دَرِيس darīs √dura gora орокто orokto άχυρο חציר "hay" !

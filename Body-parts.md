@@ -256,3 +256,5 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 𒄯 ḪAR хьера ḥʳera "mill" 𒄯 #mur [[mast]] pulmo πλεύμων pleúmōn "lung"
 
 𒊸 šab ˢhip hips [[body-parts]] ➁ middle
+
+𓏏 temple tell 𒌋𒅗𒇺 ugu-dili₂ "upper part of the skull or scalp"

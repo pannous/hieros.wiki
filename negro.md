@@ -6,6 +6,8 @@
 
 𒉭 negro in 𒍼 g̃ig ≈ 𒉭𒈪 𒂗𒉭𒁶 ennigi₂ #ennigûʳ  "a priest"  
 
+𒈿𒀀 nu₂a new < negra in 𒌓𒈿𒀀 ud-nu₂a udnua "New Moon, Dark Moon" <> noir negro 𒈿 NAX Nyx Nacht 𒈿 NUD night 
+
 Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)  
 
 𓐍 чёрный chernuigh  

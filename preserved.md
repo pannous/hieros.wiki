@@ -70,10 +70,11 @@ also see [[wanderwort]]
 
 # Many Sumerian and Akkadian words found their way into Semitic branches almost unchanged:
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"
+𒌑𒌋𒌋𒁺	šam-man-du šamandar شَمَنْدَر  𒌑𒄢𒁯 u₂ sumun-dar 𒌑𒇰𒊬𒊬 sumundar "beetroot"
+𒆠𒋢𒇻𒂠𒃻	KI.SU.LU.EŠ₂.GAR	kisu'luešgar جيش gēš لشکر laśkar ლაშქარი laškari leşker "army"
 [[𒉄]] NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār "carpenter" 
-[[𒁼]] išdu = 𒋗𒁺 ŠU.DU 𒁼 išdu إِشَادَة ʔišāda 𐎊𐎒𐎄 ysd ייסוד yesud "foundation, base (of building)".
+[[𒁼]] išdu ≈ 𒋗𒁺 ŠU.DU 𒁼 išdu إِشَادَة ʔišāda 𐎊𐎒𐎄 ysd ייסוד yesud "foundation, base (of building)".
 [[𒁄]] balak 	פלך פֶּלֶך pélekh Akk. pilaqqu "spindle"  
 [[𒁍]] gazin  غُصَيْن  ḡuṣayn "stick"
 𒉏𒊒 nim-ru 𒊊𒌉 nemur  נִמְרָא nimrā 𓃮 “leopard”  𓌳 𓅱 𓃬 •nwmrw  
-𒌑𒌋𒌋 𒁺	šam-man-du šamandar شَمَنْدَر  𒌑𒄢𒁯 u₂ sumun-dar 𒌑𒇰𒊬𒊬 sumundar "beetroot"
 

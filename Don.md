@@ -18,6 +18,7 @@ da-/ta- (to take) [IE *dó- (to give, to take, to exchange), CA *da- (to give)] 
 𒆗 ≈ 𒄑𒀀 Gishamu ≈ Kishon :  
 𒆗 DAN DON 𐦊 strong •strohm drome  
 
+𒌦 ≈ 𒆗𒉣 DAN.NUN •Dänen [[don]] “strongmen” 
 
 𓇮 𓏙 𓏏𓏏 𒁷 DON (give) 𓂞 dual  
 

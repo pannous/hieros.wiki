@@ -1,4 +1,7 @@
 # gyne PIE gʷḗn queen
+
+𒃽 ugunu₂ 'gyne "lady; mistress, proprietress"
+
 [[gene]] [[genesis]] [[ge]][[nu]] [[genie]]  
 Female syllable ⇔ youth, gymnasium  
 Female syllable ⇔ [[con]]sort [[kin]]  

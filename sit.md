@@ -102,3 +102,5 @@ to sit	бадын (badyn)		bottom
 sit <> settle #šittu "sleep"
 sit <> settle 𓎛 𓈞 𓋴 𓀉  "dwell" <> 𓋴 𓐍 𓈖 𓅯, 𓈞 𓅓 𓋴 𓁒, 𓈉 𓅂 𓏏 𓀏 𓏪 desert-dwellers
 
+𒋗𒁺 ŠU.DU > 𒁼 išdu إِشَادَة ʔišāda 𐎊𐎒𐎄 ysd ייסוד yesud "foundation, base (of building)".
+

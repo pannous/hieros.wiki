@@ -10,6 +10,12 @@
 𒄈 ˢĝir₂ 𓋴 𓂋 𓈎 𓏏 𓆫 scorpion
 𒄈 ˢĝirᵈ [[sword]] razor
 
+
+𒅊 ŠEʳ •šar "sword" şāru 𒉆𒅊 #namşāru 
+𒅊 ŠEʳ •šar •ǧar agar₄ ugur "sword" <> 𒆪 KUR
+𒅊 ŠEᵛʳ صُفْر ṣufr "yellow" 
+𒅊 ŠEʳ •šar sarı •ǧarı "green"
+
 # 𓌜 scimitar <> [[mace]] [[machete]] [[Messer]]
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword, machete | ⲙⲁⲭⲉⲣⲁ 	μάχαιρα mákhaira 𐃉 мечь mečĭ meč mæki 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis "sword"
 
@@ -18,6 +24,7 @@
 𒄑𒆪 GIŠ#kaki "sword" :
 
 𒆪 KUR кард kard цирхъ cirq 𐌷𐌰𐌹𐍂𐌿𐍃 ḫairus חֶרֶב ẖérev "sword" <> [[𒆬]] KU₃
+𒆪 KUR <> 𒅊 agar₄ ugur "sword"
 𒆪 KUR > •kul kill ҡылыс qılıs кӏалден ḳalden <> 𒆬 KUˡ χαλκός khalkós <> gladius gladiator:
 𒆪 KUR > •kul Gaulish *kladyos Celtic *kladiwos “sword” <> *kelh₂- [[keil]] “to beat, break”
 𒆪 •ÇUR ছুরি churi <> 𒄑𒆕𒀀 ҡорал qoral "weapon" герз gerz

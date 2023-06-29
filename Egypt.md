@@ -12,6 +12,8 @@ Likely but unattested are [[PSM]] associations of
 𓆎 𓅓 𓏏 𓊖 •Kurmuzur 𒆳𒈬𒀫 Kur.muṣur Khmet ⲕⲏⲙⲉ kēme™ "Egypt"
 𓆎 𓅓 𓏏 𓊖 •Kurmuzur 𓇾 𓂋 𓌻 𓇋 𓈙 𓊖 CarRaMišUr [[𒆳]][[𒈬]][[𒀫]] [[Mizraim]]
 
+𓃷 𒌋𒅗𒆪𒁉 ukubi #uqūpu u-gu₅-bi ugubi @ Egypt 𓎡 𓇋 𓇋 𓃷 ky •kubi gibbon 𓎼 𓇋 𓆑 gif 𓎼 𓄿 𓆑 Gaffe Qooph
+
 # [[Mose]]s Land
 𒆳𒈣𒃶 KUR.má-kan > Mosean ( 𓄟 secondary Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN )
 𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"

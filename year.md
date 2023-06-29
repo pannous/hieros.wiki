@@ -8,6 +8,8 @@
 
 𓇳 արեւ ɑˈɾɛv ⇔ Jahre [[year]]  
 
+𒌓 year in 𒌓	ʸah₃ يعجن ya'jin يجمع yajma' 𒄴 ʸuh يطحن yutḥin "to make paste"  לערבב le'arbev עירב irv 𓇳 orb 
+
 [[𒌓]]𒎌 yearmer 𒌓𒎌 jourmer immi(mes) "days" ⇔ 𓇶 𓇳 ᵈrays dreh  
 [[𒌗]] ʸaraḥ [[year]] [[month]]  
 [[𓆳]] annus 𒀭𒌓 AN.UTU 𔕺 ★uššaʳ ⋍ 𓋴 ⋍ 𓆳 ⋍ ussis@Luwian wīz@Hittite ⇔ Isis?  cuneiform  
