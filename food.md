@@ -43,7 +43,7 @@ Kost to-eat zu-eat שָׁתָה shatá
 口-लेना kǒu-lenā खाना khānā kaon [[carne]] 𓊔 ખાવું khāvũ kauen 𓃖 𓏳  
 𒀀𒅗𒇻 	a-ka-lu  bread, food, loaf, to eat  
 
-אוֹכֵל ochél 
+אוֹכֵל ochél 𒌑𒅥	u₂gu₇
 אִכֵּל איכל  'ikél
 אֻכַּל אוכל  'ukál
 אֹכֶל אוכל 'ókhel

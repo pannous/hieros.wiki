@@ -1,11 +1,20 @@
 Lapis lazuli  
 
-𒍝𒆳 zagin 𒎎𒍝𒆳 na4 za-gin3  "shining; lapis lazuli" #uqnû
+𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 वैडूर्य vaiḍūrya 𓃀 𓂧 𓈒 𓏥 •bιdura 𓃀 𓇋 𓏏 𓊌 petra 
 
-𒍝𒆳 zagin ≈ 𓐍𓋴𓃀𓂧𓈒𓏥 reverse
+𒎎𒍝𒆳𒀀  la-za-kurᵇduru₅ ლაჟვარდი lažvardi…[[dura]] वैडूर्य vaiḍūrya 
 
-𒎎 𒍝𒆳𒀀  na4 za-gin₃duru5 zaginduru  "lapis"  (sic!)  𒀀 ≈ 𓃀𓂧𓈒𓏥 bad bath petra
-𒎎𒍝𒆳𒄑𒀸  na4 za-gin₃ĝeš-dili zaginĝešdili  "string of lapis lazuli beads"  
+𒎎 𒍝𒆳𒀀  na4 za-gin₃ᵖduru5  (sic!)  zaginduru  "lapis" 
+
+𒍝𒆳 zagin ≈ 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥 reverse
+
+𒍝𒆳 zagin 𒎎𒍝𒆳 na4 za-gin3  "shining; lapis lazuli" #uqnû <> [[nur]]
+
+𒊌 lupus <> lapis
+𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  … 𓁹 Augen 𓂂 ?  𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 blue! ☑☑☑  
+𒊌 𒉡  uq-nu | lapis lazuli | < •aquarny > asurⁿ ⇔ azureⁿ blue  (see 𒊌 for R component)  
+𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  𒂟 𒍝 𒆳  NA4.ZA.GÌN  
+
 
 # [[phono-semantic-matching]]
 
@@ -25,7 +34,6 @@ Stone of Heaven
 
 Lapis is the Latin word for "stone" and lazulī is the genitive form of the Medieval Latin lazulum, which is taken from the Arabic لازورد lāzaward, itself from the Persian لاجورد lājevard. It means "sky" or "heaven";  
 
-
  لاجورد lājevard lāj:verde *ǵʰelh₃- “green” ⇔ glass  
  لاجورد lājevard  *varta- “stone” ⇔ petra  
 
@@ -39,7 +47,7 @@ Lapis is the Latin word for "stone" and lazulī is the genitive form of the Medi
 
 
 𓐍 𓋴 𓃀 𓆓 𓂂 | blue, blue-black | Kar-Schwartz ⇔  
-𓐍 𓊃 𓃀 𓂧 𓈓 | lapis lazuli | 𓐍 [Kar](black)-Spart 𓊃 𓃀 𓂧 𓈓  
+𓐍 𓊃 𓃀 𓂧 𓈓 | lapis lazuli | 𒍝𒆳𒀀 𓐍 [Kar](black)-Spart 𓊃 𓃀 𓂧 𓈓  
 𓐍 𓊃 𓃀 𓂧 𓈓 | lapis lazuli | 𓐍 (ka)lāzaward لَازَوَرْد  
 𓐍 𓊃 𓃀 𓂧 𓈓 | lapis lazuli | Kaspian™  ⇔ 𓐍 𓋴 [[𓋞]]  
 𓐍 𓊃 𓃀 𓂧 𓈓 | lapis lazuli | ≠ Asbest ἄσβεστος “unquenchable”  
@@ -49,9 +57,8 @@ Lapis is the Latin word for "stone" and lazulī is the genitive form of the Medi
 
 
 
-𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  … 𓁹 Augen 𓂂 ?  𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 blue! ☑☑☑  
-𒊌 𒉡  uq-nu | lapis lazuli | < •aquarny > asurⁿ ⇔ azureⁿ blue  (see 𒊌 for R component)  
-𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  𒂟 𒍝 𒆳  NA4.ZA.GÌN  
-
 𒄷𒆷𒇻   ḫu-la-lu  
 𒄷𒆷𒇻   a valuable stone  
+
+
+𒎎𒍝𒆳𒄑𒀸  na4 za-gin₃ĝeš-dili zaginĝešdili  "string of lapis lazuli beads"  𒆳𒀀 kur-duru₅ <> Kordel cord
