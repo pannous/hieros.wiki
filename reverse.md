@@ -264,3 +264,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𐎔 tab ¦ repeat  [[reverse]] 
 
 𒅁 •BR #pirištu 𒅁 ᵇuraš [[bu]]raš राज़ rāz راز ¦ सेर سر ser "secret"  [[reverse]] 
+
+𓂓 𓂋 𓇋 𓉬 | shrine | [[Kar]] [[KUR]] ¦ ра́ка ráka relicário [[reverse]]

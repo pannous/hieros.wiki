@@ -1,5 +1,7 @@
 # light
 
+𒌓 LAH la₇ liḫ 𒇺 liš Licht light solara 𓇳 日 <> 𒉌𒌓 lí.utᵘ 𒇷 LIᵗʰ 𒎎 lithᵒ 𓊌 <> 𒆪 𒉇 𒌆 ˡᶥTU  
+
 ## light
 Abkhaz: алашара (alašara) la'[sara](sun)  
 Aromanian: lunjinã ⇔ lune  

@@ -194,3 +194,7 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 𒂡 šir₃ <> •short صغير ṣağīr small ≠ 𒁍 SÍR 𓋴 𓂋 𓏮 𓃱 "great"
 
 𓋴 𓇋 𓎛 𓃶  noble šľachtic "noble" vs schlecht
+
+# 𒃲 GAL vs CUL
+𒊊 UG₂ •URSA 𒊍 AZ "bear" 󳧖 vs 
+𒊊 UGᵃˡ <> 𓅪 𓅫 [[cul]] klein "tiny, very small" [[opposites]]

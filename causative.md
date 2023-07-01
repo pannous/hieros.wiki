@@ -293,3 +293,4 @@ Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, 
 𒌑𒃻𒄭𒍪 ú-šá-ḫi-zu (úš)√ahāzu take, instruct  
 𒌑𒊬𒁍𒌑 úšarbuú  magnify √rabû "big" 𓅆 [[rabe]]  
 
+𒁺 gub •grab •keep 𒅇𒈠 vicory => 𒅇𒈠𒁺 achieve victory [[causative]] ? -[[do]] -[[re]]

@@ -9,6 +9,10 @@
 [[𓏒]]  
 𓏏 𓏐 𓏳 𓏥 dough, Teig  
 
+𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] product > fret > food  
+𒌑 ≈ 𒋰𒐈𒋰 prado "pasture" 𓇐 𓇏 ☑  
+𒌑 ≈ 𒋰𒐈𒋰 bread 
+
 # wildcard "bread"
 𒀸 aš 𓏏 عيش ʿēš "bread" < հաց hacʿ ⴰⵖⵔⵓⵎ aɣrum  
 𒀸 TA 𓏏 Teig  тамак tamak dough flour bread  

@@ -17,6 +17,11 @@
 
 𒆧 Kish cosmos [[Geo]]s Geons #ganzer 𒅆𒆳𒍝 	#kanisurru "earth"
 
+𒌋 GE₁₄ [[Geo]]s 𒄷𒋛 u₅ 𒌋	uᵃˡ [[all]] [[world]] 
+
+𒄷𒋛 ᵏhu.si #kiššatu cosmos, totality
+
+
 𒂉 dur ≈ 𓈋 toTal < todar 𓎛 𓇳 𓎛 tarata duratio todos
 
 𔖞 TALA/TAL total  

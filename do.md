@@ -4,6 +4,7 @@
 [[𓀜]]  
 [[𒁲]] DI do?  
 
+𒁺 DU -do 𒅇𒈠 vicory => 𒅇𒈠𒁺 achieve victory [[causative]] -[[re]] gub •grab •keep
 
 𒆕 -DO as suffix “do” 𓂞 𓂡 𓀜  
 𒃮𒁀𒀠 ga-ba-al gabal Kabale "a fight" Akk. qablu?  

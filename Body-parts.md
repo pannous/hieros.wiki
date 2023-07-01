@@ -258,3 +258,18 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 𒊸 šab ˢhip hips [[body-parts]] ➁ middle
 
 𓏏 temple tell 𒌋𒅗𒇺 ugu-dili₂ "upper part of the skull or scalp"
+𓏏 #tulû 𓏏𓏏 [[tit]] (bosom) 
+
+𒁛  𒁖𒆨·𒂵 𒁖𒆨·𒇻 GA/LU galac milk @ lamb
+
+𒁛     uburˢ
+𒁥     ubur₂
+𒅇𒁓    u₃-bur
+𒌑𒁉𒌨 u₂bi-ur uburˢ Brust breast  
+
+𓃀 𓈖 𓏏 𓏮 𓂒 𓂒 Brunst 𒁛 uburᵒⁿ 
+
+𓈟 BIR 𒁓 BUR (WELL) BRUN:BORn b-’-r bîr بير born 
+𓈞 𐌱𐍂𐌿𐌽 𐌱𐌰𐍂𐌽 بير bīrᵒⁿ Brunn  בארא bi’rā’  
+𓂒 uburˢ 𒁥 Brust breast < 𓃀 𓈖 𓏏 𓏮 𓂒 𓂒 Brunst > Brut
+

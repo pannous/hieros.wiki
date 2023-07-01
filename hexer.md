@@ -13,6 +13,8 @@ PIE *H4eğ- ‘mener, guider’ (a well-established root)
 
 [[ה]] 𓂓 𓇋 𓇋 𓏛 𓀭 ⇔ 𒁉 𒃻 𒉿 kaš-šá-pi caspar:sourcer  
 ה 𓂓 𓇋 𓇋 𓏏 𓏛 𓀭 ⇔ 𒁉 𒉺𒅁 𒋾 kaš-šap-ti:sorceress  
+ה 𓂓 𓇋 𓇋 𓏏 𓏛 𓀭 ⇔ 𜏇𜎅𜏂𜐲𜎂 hu-t-ta-k-na 𒄷𒌓𒋫𒀝𒈾 huttakna "my priestess"
+
 
 𓎂||protection|  
 𓎂||magician|charm ⇔ / chartom khar-tome' *hechatom ⇔ charlatan? / ܐܪܡ =2748: magician.  

@@ -8,6 +8,8 @@ see [[sword]] : [[machete]] μάχαιρα mákhaira ma.ǧər μελία melía 
 
 𓋴 𓂧 𓄢 •sidjar •sucheiro šukur 𒍏𒆕 ≈ 𒄑𒆕 "spear"
 
+𒅆𒁴 ši:ubri₂ 𒅆𒆕 ši:ubri •siubir ≈ spear	 [[peculiar]] #šukurru "spear, lance"
+
 𓌡 ⋍ 𐤂𓐟 spear > bir 1
 
 𒋻 •spear 𓅪 𓅫 sparrow 𒌑𒁐𒁕 #şibāru !

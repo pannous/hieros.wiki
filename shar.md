@@ -95,3 +95,6 @@ SAR [[𒊬]]|[[shar]] 👑 [[𓈙]]𓏤𓈉 garden [[𓋓]]
 𒄊𒀴	šakan₆	"governor" 	хаким xakim һаким ˢhakim حَاكِم ˢḥākim < shogun sharuking sargon ?
 
 shergen?
+
+
+𒌦 ≈ 𒆗𒉣 KAL.MUN •Gauls 𒃲𒇽 Gallu 𒈗 [[lugal]] 𒌦𒃲 "ruler" #šarru

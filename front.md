@@ -6,6 +6,9 @@
 
 # pronto > [[proto]] fore
 
+𒉺𒉌 pa-ni upon prono promo premi- front
+𒉺𒉡 	pa-nu first  
+
 𒊕𒆠 pūtum “forehead; front” bu.rᵒⁿ 𓃀𓍢𓇩𓂋𓏛𓏥  
 
 𓄂 𓏏 𓏤 [[head]] határ / front < [[panther]] pronto  > [[proto]] > panter 𓃮 pard  
@@ -18,7 +21,6 @@
 𒁍𒌅 	pu-tu “front”  
 𒁍𒌅 	forehead, brow ⇔ [[proto]]  
 
-𒉺𒉡 	pa-nu first  
 
 𒅆 #pan pone pronto [[front]] "before" @ Assurbanipal π𓅓 ? 
 

@@ -7,6 +7,9 @@
 [[𒉺]] ugula : overseer’s     𒇽𒉺 (LU₂.UGULA)  
 [[𒉺]][[𒈝]] UGULA-lum : overseer’s  
 [[𒉿]][[𒀝]][[𒈝]] wa-ak-lum Wache !  
+[[𒅆]] ši:IGI  
+[[𒅇]] sacke- 𒅇𒁲 u₃sag₄ usag 𓋴 𓆼 𓄿 𓇰 sakaʳ  𓋴 𓇥 𓂋 𓁀 sacker 𒅇𒊓𒂵 u₃-sa-ga absacker 𓋴 𓐍 𓈖 𓅯 sacken "sleep"
+[[𒅇]] ˢyok yok yo ùᵏ in 𒅇𒆪	u₃ku 𒅇𒆭 u₃ku₄ йоҡлау yoqlaw йоҡтау yoqtaw ئۇخلىماق uklamak “to sleep” <> usag
 
 𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye
 

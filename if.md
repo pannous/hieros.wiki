@@ -1,10 +1,12 @@
-𓇋𓂋 ifr 𓆃 iɣ @ Berber  
+𓇋 𓂋 ifr 𓆃 iɣ @ Berber  
 
 [𓇋](𓇋)[𓂋](𓂋) [[conditional]] if ⲓⲥϫⲉ , ⲓⲥϫⲉⲕ, ⲉϣⲱⲡ, ⲉⲓϫⲉ either  
 
 𓇋 𓂋 if … ever
 𓇋 𓂋 wäre … gar …
 𓇋 𓂋 ار ar @Persian! < eğer < अगर agar  
+
+𓇋 𓂋 whether 𒌓 UT.BAR
 
 Turkish: eğer [[WANDERWORT]]  
 Tungusic: aika

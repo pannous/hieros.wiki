@@ -41,9 +41,12 @@ stone circles :
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | ᵞrondo Rondel Runde round > rad  
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | corona 𓇳  
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | [[𓍶]] Schnur Schnörkel  
+𓍲 𓈖 𓏌 𓅱 𓍶 | circle | σύνορα sýnora Grenze "border"
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | саңар snare сангар sangar Senkel "hole" 𓍶 𓋪
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | ⇔ Schnecke 𓋹 𓈖 𓐍  
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | šumutu 𒃵 𒌓  
+
+
 
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 𓊪 𓏲 𓋹 𓈖 𓐍 •paćrad who ˢank "Life is a circle"  
 

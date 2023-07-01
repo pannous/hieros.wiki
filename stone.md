@@ -6,6 +6,12 @@
 
 𓇋 𓈖 𓂋 𓊌  ≈ אֶבֶן évenʳ < 𐤀𐤁𐤍 ʾbn rock 𓂋 𓊌  
 
+# pithos <> lithos
+
+𒎎 𒉌𒌓 lí.utᵘ lithᵒ 𒇷 LIᵗʰ 𓊌 stone
+
+remnants of some lost syllable xor article
+
 # sun ≈ stone ?
 𒎎 [[𒌓]][[𒉌]] سینگ sing 𐫀𐫘𐫗𐫃 "stone"  
 𒎎 [[𒌓]][[𒉌]] ☼ solana ≈ शिला śilā "stone" ⇔ silicone silex “flint, silica” 𒊩 SAL  

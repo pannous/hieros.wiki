@@ -35,7 +35,9 @@
 𓎡 𓊃 𓀓 | bend down, bow down, be prostrate | ⇔ kreis?  
 𓎡 𓊃 𓀓 𓂢 | bend down, bow down, be prostrate |  
 
-𓈎 𓈖 𓃀 𓏏 𓊋 | corner | corn-bend®  
+𓈎 𓂝 𓎛 𓂢 𓈇 | corner, bend (of stream), bight (of net) :
+𓈎 𓈖 𓃀 𓏏 𓊋 | corner | corn-[[bend]]®  curve  [[𒆬]] KU₃ʳ  
+
 
 𓃀 𓈖 𓏏 𓏮 𓂒 Brunst ⇔ [[bend]] curved <?>  
 𓃀 𓈖 𓏏 𓏢 pandura πανδοῦρα φοῖνῐξ ⇔ Band?  

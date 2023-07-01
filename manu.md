@@ -8,7 +8,7 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 #minû 	ennam "what"
 
-𒈨 𒈨𒀀 𒈨 𒈠𒀀 𒈠𒀀𒀀 me me-a ma6 ma-a ma-a-a mea ¿mā? where?, whither?
+𒈨 𒈨𒀀 𒈨 𒈠𒀀 𒈠𒀀𒀀 me me-a ma6 ma-a ma-a-a mea ¿mā? where?, whither?  𒀀𒇷 mali nali woliᶜ where?
 𒈨𒈾𒀀𒀭 	me-na am₃ menam mwhen-um "when?" <> 𓐍 𓆑 𓏏 | cvnd | 𓍿 𓈖 𓌙 𓅯  | quando 𐍈𐌰𐌸𐍂𐍉 @ [[Kante]]  𓂝 
 𒈨𒈾𒋫 	me-na ta	menata since when?	since when? (𒋫 [[de]] )
 𒈨𒈾𒂠 	me-na še₃	menaše how long? #matī #adī <>

@@ -35,3 +35,18 @@ MA.EGIR [[𒈱]] 길 gil ڕێگە rêge орук oruk < سڑک saṛak [[street]
 rodh raster रास्ता rāstā  
 
 𒃼𒊑𒋾 gar-ri-ti Gerade road "straight" street
+
+
+
+# cobble plaza
+
+𒌒 ˢUB in 𒌒𒇷𒀀 ˢUB.LI.A 𒋢𒇻 #sulû 𒋻 SILA [[street]]
+
+𒌒 ᶜUP in 𒌒𒇷𒀀 ᶜUB.LI.A •coblia calla < 𒌵 tilla 𒀭𒀹𒀭 tilla₅ < •tyblia ᵗUB.LI.A
+
+𒌒 ᶜUP in 𒌒 𒇷 𒀀 ᶜUB.LI.A •coblia cobblestone pavement 𒌒 ᶜUP 𒇷 GUB₂LIᵗʰ 𒀀 bu Kopfsteinpflaster [[calque]]
+
+𒌒 UP > P in 𒌒𒇷𒀀	up-liᵗ-a	ⲡⲗⲁⲧⲓⲁ platia πλατεῖα plateîa փողոց pʿołocʿ plaza <> platt flat palace place path  
+
+𒌒 UB > Uᵛ in 𒌒𒇷𒀀	 ub-li-a	ublia úᵇlica у́лица úlica [[street]] वीथी vīthī via
+
