@@ -12,3 +12,7 @@
 𒄑𒁍	ĝiškim	ĝiškim	sign, omen; trust, aid			#giskimmu;ittu;tukultu 	sign
 
 𒄿𒆠𒈥	i-ki-mar	ikimar 𒄿 •cinqmar sign, signal	cinkimar ≈ sigmaˡ ≈ sign		#şaddu 	sign
+
+𒀉 IT 𒀉𒀾 #īttu 𓏏𓇋𓏏𓂅  "sign" 𒐑𒁕𒀾 a₂aš₂ (sic)  
+
+𒀉𒀾	a₂aš₂	a'aš	sign	𓏏𓇋𓏏𓂅 title 𒀉 IT 𒀉𒀾 :		#īttu 	sign

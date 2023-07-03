@@ -44,7 +44,7 @@ rodh raster रास्ता rāstā
 
 𒌒 ᶜUP in 𒌒𒇷𒀀 ᶜUB.LI.A •coblia calla < 𒌵 tilla 𒀭𒀹𒀭 tilla₅ < •tyblia ᵗUB.LI.A
 
-𒌒 ᶜUP in 𒌒 𒇷 𒀀 ᶜUB.LI.A •coblia cobblestone pavement 𒌒 ᶜUP 𒇷 GUB₂LIᵗʰ 𒀀 bu Kopfsteinpflaster [[calque]]
+𒌒 ᶜUP in 𒌒𒇷𒀀 ᶜUB.LI.A •coblia cobblestone pavement 𒌒 ᶜUP 𒇷 GUB₂LIᵗʰ 𒀀 bu Kopfsteinpflaster [[calque]]
 
 𒌒 UP > P in 𒌒𒇷𒀀	up-liᵗ-a	ⲡⲗⲁⲧⲓⲁ platia πλατεῖα plateîa փողոց pʿołocʿ plaza <> platt flat palace place path  
 

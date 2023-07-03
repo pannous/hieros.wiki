@@ -20,3 +20,11 @@ vs  ممه mame @ mum,mammals
 𓎬 #tjt tyet Isis-knot, knot of Isis or girdle of Isis 𓊨 𓏏 𓆇 𓁐 ꜣst 'Steia 𓇼 <> 𓍯 𓃾 𓆷 Stier (f!) <> astra Astarte
 
 see [[title]] 
+
+𒁛 		ubur
+𒁥 		ubur₂
+𒅇𒁓 		u₃-bur
+𒌑𒁉𒌨	u₂bi-ur	uburˢ	Brust breast	
+
+
+

@@ -9,7 +9,13 @@
 𒁹 dasher 10 ᵈassur ዐሥር ʿäśśər  <> 𒀭𒁹 ᵈ[[Ashur]]
 
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
-Assyria Syria  
+
+
+# Assyria Syria
+Subartu Azuḥinum
+Subaria Assurinum
+Sy
+
 
 𓈙 𓆄 𓅱 𓀭 | Shu | "Sky" air God ⇔ Salam (peaceful) dry, Shu and Tefnut first couple of the Ennead  
 

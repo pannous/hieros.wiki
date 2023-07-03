@@ -10,7 +10,7 @@ di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹
 
 
 
-𒅎𒈬  im-mu  PIE  ἦμαρ êmar “day” ἡμέρᾱ hēmérā *h₂eh₃mr̥ “heat”  
+𒅎 𒈬  im-mu  PIE  ἦμαρ êmar “day” ἡμέρᾱ hēmérā *h₂eh₃mr̥ “heat”  
 𒅎𒈬  daytime, heat (of day)  
 
 天 Theon *deywós “god” 帝 dì 天主 天神 老天  
