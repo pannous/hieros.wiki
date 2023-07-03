@@ -11,11 +11,11 @@
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
 
 
-# Assyria Syria
+# Syria Assyria
 Subartu Azuḥinum
 Subaria Assurinum
-Sy
 
+𔖢𔖲 su.ri/a Syria 𔒂𔑵 sú.rú 𔒂𔑴 súru₂ 𔑳𔗑 ?
 
 𓈙 𓆄 𓅱 𓀭 | Shu | "Sky" air God ⇔ Salam (peaceful) dry, Shu and Tefnut first couple of the Ennead  
 

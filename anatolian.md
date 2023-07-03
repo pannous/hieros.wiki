@@ -9,7 +9,7 @@ Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Ae
 𔕱 ~ 𔒴 in styles
 𐘌 QA 𐀣 qa 𐀒 ko 𓄜 çor
 
-"SYLLABARY" not well organized into clean series, like egyptian or [[elamite]]
+"SYLLABARY" not well organized into clean series, compare egyptian or [[elamite]]
 
 𔖱 𔖲	| 	  A|ÄR	 E|I	ÜR|U	 O |  IA   |  
 ----|------|------|-------|--------|-------|--------------------  
@@ -31,7 +31,8 @@ Z	|𔖪	 za|𔐬	ƫà|𔖩 	zi|𔕹	zá |𔖀 	ze |𔖂𔖃𔕼
 Z	|𔒈	 zu|𔕻	zi|𔕠	zí|𔕺 	zi₃|𔒚	zi₄|𔗥 zu 𔗵 zú  
 W	|𔗬	 wi|𔓁	wì|𔓀 	wí|𔐃 	wi₄|𔓱𔕑	via|𔓩 wi 𔔻 wi₈ 𔗷 pπ 𓃀𓊪𓅮𓄿 apa  
 
-
+While previous syllabries were of the form 6*10=60 or 5*12+x this schema is 5*16=120+x at its core 
+Where x denotes a devine extra row of vowels. See [[Elamite]] and [[Linear-B]].
 
 𔖱 𔖲    A     ÄR  Á/E   I   ÜR  U   O   IA   
 VFH   𔗷  * 	𔗸 *  𔐓 ᵛÁ  𔓯 I 𔓰 ᵛIʳ  𔓱 iaᵗ 𔕐𔕑 ᵛIA 𔑻 ᵛU  𔖚 o 𔗘 𔖻 𔖷 •vir 𔖶 4 𓅩 
