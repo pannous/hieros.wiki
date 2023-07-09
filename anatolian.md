@@ -22,7 +22,7 @@ M	|𔒅𔒄 ma|𔘅	má|𔗘𔖻	mi|𔑿	mu |𔖶 	mi |𔗷 𔗸 𐀖 mi 𔖮 MI
 N	|𔐤	 na|𔑝	ná| 𔗐 	ni|𔓵 	ni₂|𔐽 	ni₃|𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
 P	|𔕹	 pa|𔕯	pu|𔑈 	pi|𔑉 	pi |𔓐 	paⁿ|  
 Q	|𔕰	 qi|𔖪	cz|𔕱 	cu|𔘰 	quʳ|	   |  
-R	|𔖱𔖲	 ra|𔖭	er|𔗳 	ri|𔗑 	ru |𔑵 	rú | 𔑳𔑴  
+R	|𔖱𔖲	 ra|𔖭	er|𔗳 	ri|𔗑 	ru |𔑵 	rú | 𔑳 𔑴  
 S	|𔗔	 sa|𔗦	sá|𔑷 	sà|𔗆 	sa₄|𔕮 	sa₅|𔔀 sa₆ 𔕣 sa₇ 𔖮 -s ˢ ᵒˢ 𔖫augment  
 Ś	|𔓉	 si|𔗾	sí|𔖎? 	śi|𔖢 	δʳ |𔒂 	sú |çu 𔗵 zúⁿ  
 T	|𔑰	 te|𔐞	tá|𔐫 	tà|𔐬 	tà |𔕦 	tu |𔓇 ta 𔑛 ta₆  
