@@ -1,11 +1,15 @@
-𓏲 𓏥 | (suffix prn.) they, them, their | <> who
+who <> 𓅮 𓅯 of what [[article]]
+
 
 𓊪𓍢 who wannan@[[Hausa]]  
 𓊪𓍢 wan  
 𓊪𓅱 who, [[the]] [[one]]  
 𓊪𓅱 who > [[ha]]  
 
-𒀀𒁀 a'ba ≈ a'pu 𓇋 𓊪 𓅱 a'who ?
+𓏲 𓏥 | (suffix prn.) they, them, their | 
+
+𒀀𒁀 a'ba ≈ a'pu 𓇋 𓊪 𓅱 a'who 𒀀𒁀𒀀 a-ba-a abâ [[ergative]]
+𒀀𒁀 of father 𓆑 
 
 𓇋 𓊪 𓅱 ⋍= 𓇋 𓊪 𓆑 who  
 𓇋 𓊪 𓅱 ⋍= 𓇋 𓊪 𓈖 wen,wem,welche(r/s) these one  
@@ -13,6 +17,7 @@
 𓊪 𓆑 wancan  𓈖𓏏 ( 𓈖 vain)  
 tan*  
 the  
+
 
 
 # who wie one

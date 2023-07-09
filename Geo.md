@@ -14,6 +14,8 @@ Georbis  Γη  Γῆ Gêᵒⁿ ᵍorbis ᵍurbis Kreis
 𒆠𒅔𒁺	ki-in-du kindu	earth	𓈋
 𒆠𒅔𒁯	kiʳin-dar	kindar [[ground]]	hole, crevice	
 
+𒄀 GIᵒⁿ in 𒄀𒈾 gi.na QANÛ [[cane]] <> 𓇔 "South"
+
 [[𓎤]] 𓃀 𓃀 𓈅 𓏥||earth|𓎤-b-br-𓈅 Corbis  Жер Cer [Kur](kur)beith q'habit  Sh-b-bn-𓈅  
 𓅬 𓃀 𓀭||(divinity) [Geb](geb) (the Earth god)| Ge.Buddha? Gupta 𓎤 𓃀 𓃀  
 𓅭 𓃀 𓀭	  [Geb](https://en.wikipedia.org/wiki/Geb)  Seb of serpents,  

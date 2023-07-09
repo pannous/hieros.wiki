@@ -165,6 +165,8 @@ Sumerian Grammatical suffixes
 
 -ene 'their  -bi (von)  
 
+[[of]] 𒀀𒁀 a-ba [[who]]  
+
 va name?  
 BUT id-da-sú ba-an-sum-mu  into the river they shall throw him  
 
