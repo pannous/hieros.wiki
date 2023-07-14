@@ -71,8 +71,10 @@ Venus is normally called either “the phoenix bird” or “the heron bird” a
 
 
 𒈹 Venus < Inanna < Susanna ⇔ [[Ishtar]]  
-𒈹 MUŠ Mother (Maria Venus)  
+𒈹 MUŠ Mother (Maria Venus) 𒂼 AMA 𒀭𒂼𒀭𒈹 "goddess" 
 𒈹 MUŠ Ma'Ishtar Mistress  
+
+
 
 𓂉 nose ⇔ Venus 𒈹 “face” MUŠ  
 

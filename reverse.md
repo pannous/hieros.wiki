@@ -266,3 +266,7 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒅁 •BR #pirištu 𒅁 ᵇuraš [[bu]]raš राज़ rāz راز ¦ सेर سر ser "secret"  [[reverse]] 
 
 𓂓 𓂋 𓇋 𓉬 | shrine | [[Kar]] [[KUR]] ¦ ра́ка ráka relicário [[reverse]]
+
+𓅓 𓂟, 𓅓 𓂝 ምንት mənt “what”  𒀀𒈾𒀀𒀭 a-na-am₃ anan anam 
+
+𒃲𒄑𒌆𒋼𒀀𒁺  azlaggalₓ(|GAL.GIŠ.TUG₂ .TE.A.DU|)  azlaggal

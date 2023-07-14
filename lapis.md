@@ -12,7 +12,8 @@ Lapis lazuli
 
 𒍝𒆳 zagin 𒎎𒍝𒆳 na4 za-gin3  "shining; lapis lazuli" #uqnû <> [[nur]]
 
-𒊌 lupus <> lapis
+
+𒊌 lupus 𒈜 <> lapis
 𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  … 𓁹 Augen 𓂂 ?  𓇋 𓁹 𓏏 𓅂 𓈒 𓏥 blue! ☑☑☑  
 𒊌 𒉡  uq-nu | lapis lazuli | < •aquarny > asurⁿ ⇔ azureⁿ blue  (see 𒊌 for R component)  
 𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  𒂟 𒍝 𒆳  NA4.ZA.GÌN  

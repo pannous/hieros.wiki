@@ -19,6 +19,9 @@ remnants of some lost syllable xor article
 𒎎 [[𒌓]][[𒉌]] 𓇶 rocaᵒⁿ rock "stone" ⇔ trocken 𓇶 | dry  
 𒎎 [[𒌓]][[𒉌]] ☼ gün ≈ khẽnẽ "stone" جندل cendel ⇔ candle  
 
+𒎎 ≈ 𒉌𒂵 in 𒎎𒀠𒉌𒂵	na₄ al-li₂ga	alliga	al'litho "stone"
+
+
 # small stone
 𒊯 iškila 𓈙[[cul]] 𓊌 	石仔 sek6 seixo 자갈 ˢjagal Kiesel 小石 koishi zixir חַלּוּק ˣẖalúq  Kuller Kugel	#išqillatu 
 𒊯 pebble; container

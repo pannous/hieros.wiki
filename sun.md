@@ -26,7 +26,9 @@
 
 𒁲 solᶥᵐ silim [[salam]] ☮ 𒊩  
 𒄭𒀭 HA •Hel  
+𒀭 ʸAN yón in 𒀭𒈾 'elyón עֶלְיוֹן "upper" 𒀭 John, the prophet 𒀭𒀭 Anu ܐܵܢܘܿ ʾānū ano "Jupiter"  
 𒄭 güne 🌞 ≈ 𒋙𒀭 |ŠU₂.AN| kunga2 < 𒌓 kum4 •charm "(be) hot"  
+
 
 𒄭 GAL гола gola ⲕⲁⲗ ⲕⲉⲗⲓ keli **knee**  
 

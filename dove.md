@@ -27,6 +27,8 @@
 𒋧𒈠𒌅 	sum-ma-tu  حَمَامَة ˢḥamāma™ 🕊 saeampati <> sympathy ☮ ?
 𒋧𒈠𒌅 	(female) dove, pigeon 𓈗 mar-patgiᵒⁿ merpati 
 
+𒊓𒄠𒈬𒊏𒆳 Sammuramat Semiramis Σεμίραμις "beloved dove" according to greek <> šmm rmm "high heavens"
+
 𒌨𒌅 	ᵏur-ṭu® کۆتر kotir طير ṭīr 𓅂 tyw®   @ ᵏur 𓊖 Tier    
 𒌨𒌅 	TÚG-ṭu® dúgva dove (TÚG ⋍ dog ≠ Himmelsratte )
 𒌨𒌅 	ur-ṭu •daš-ṭu ტორონჯი ṭoronǯi ?

@@ -104,4 +104,6 @@ Tocharian A [nātäk](ntr) “lord” (female counterpart nāśi “queen”; cf
 𒀭𒈾 an-na™ "upper"  
 𒀭𒋫  an-ta "upper" ≠ yonder ≠ under  
 
+𒇽𒀭𒋫	lu₂ an-ta	anta	companion, comrade	ante ander = 2nd
 
+𒀭𒋫	an-ta	anta	ἀνώτερος anṓteros "upper" ≠ under

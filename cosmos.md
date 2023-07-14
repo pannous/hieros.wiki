@@ -9,6 +9,8 @@
 𒊹 🌍 🌎 🌏 ᴳERDE earth [[ε]] Ε≠E! ⇔ [[𓊖]]  
 𒆕 𒋡𒊑 qaqari ǦEOR 𒋡𒊑𒆕 •ᴳERDE  
 
+𒀭𒆠𒋙𒀀 ki-šu-mû kišumû cosm "the extent of heaven and earth"
+
 [[𒌋]] cosmos #šu₄  totality, world
 
 𒄒𒋥 kib-rat four quarters of the cosmos  
@@ -186,3 +188,9 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 # other possible galactic identifications
 
 𒌶 URIN orion? (hunter) <> 𒌨𒉏
+
+𒀭 dingir ≈ duniya dūniyā̀ دُنْيَا dunyā "world, Earth" <>
+𒀭𒆠 an-ki anki  the universe, heaven and earth  uniquei  kainat كَائِن kāʔin أكوان ʔakwān ki-an mirrored  
+𒀭𒆠𒋙𒀀  an-ki-šu₂a  ankišua  the extent of heaven and earth   
+𒀭𒊮 an-šag₄  anšag the interior of heaven        #qereb šamê    heaven
+𒀭𒊹 an-šar₂  anšar the entirety of heaven  universe    #?    heaven

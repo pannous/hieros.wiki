@@ -5,6 +5,8 @@ Excessive prefix in myriad similar forms and meanings:
 
 [[𒉺]] •pro > per > PA  
 
+𐰋𐰃𐰼 bir bīr “one” بِرِنْجْ birinč “first” <> prince
+
 𒋗𒌓 su-par "over the top" [[super]]  
 
 [[𒌓]] ≈pro… in 𒌓𒌌  u4-ul  "consent" approve #annu  con.sun™  

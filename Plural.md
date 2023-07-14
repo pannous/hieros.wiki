@@ -20,6 +20,7 @@ Plural -η –ες -es not attested in Egypt (?), only via 𓋴𓈖𓏪 𓋴𓈖
 
 𒉿𒄿𒋙𒉡 pi-i-šú-nu Phressen "their mouths"  ( bound plural pronouns )
 
+-ne 𒉈 -me 𒈨 [[plural]]  
 
 Following our [Axioms](Axioms) we try to determine earlier more complete forms  
 

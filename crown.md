@@ -153,3 +153,5 @@ Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž
 𓐍 𓂝 𓈍 | rise (of sun), appear in glory (of god or king), be shining (of kings) | Crown > cone/shine +++  
 𓐍 𓈖 𓂧 𓅂 | throne | crownd  गडी gaḍī գահ سریر sarir cathaoir ríoga 玉座 ぎょくざ gyokuza  
 𓐍 𓈖 𓂧 𓊍 | throne | Kanda… chandelier ← ㅈcrowned  
+
+𒀭 AN 𒀉𒀭 a₂an date spadix (σπᾱ́δῑξ spā́dīx, “palm branch”) <> koçan Kolben tandan Tanne crown ?

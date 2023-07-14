@@ -7,6 +7,9 @@
 
 𒆪𒉿 -ku-wa- -que Luwian [particle](https://harjournal.com/wp-content/uploads/harassets/hara202001-00003.pdf)
 
+𒀝 -ak [[que]] genitive case marker 
+
+
 QUA ≈ ŠA  𒐼 𒎗 𒄭 [[4]]
 
 # Adjectives

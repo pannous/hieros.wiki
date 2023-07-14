@@ -198,3 +198,5 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 # 𒃲 GAL vs CUL
 𒊊 UG₂ •URSA 𒊍 AZ "bear" 󳧖 vs 
 𒊊 UGᵃˡ <> 𓅪 𓅫 [[cul]] klein "tiny, very small" [[opposites]]
+
+𒋻 KUR₅ krank 𒉆𒋻 sickness 𒀠𒋻 mighty 𒋻 TAR stark (Old English)

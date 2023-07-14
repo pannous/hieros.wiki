@@ -1,5 +1,7 @@
 [𓐩](𓐩)  
-
+𓎃 | protection | 
+𓎂 | protection | 
+𓍉 𓎂 | protect, do escort duty | 
 
 𓈖 𓂋 𓆂 𓂡 | protect? | 𐎐𐎙𐎗 nġr enguard (𓂋 𓆂 grain)
 
@@ -17,3 +19,16 @@
 
 # Not-Rettung
 𒈾𒊏𒊒𒋾 na-ra-ru-ti Not-Rettung "aid, help"  ⲛⲉⲙ-ϯⲧⲟⲧ⳼ 	 give hand, help, aid to
+
+# cover
+𒀭𒁺𒁀	 an-gub-ba	anguba	tutelary deity	
+
+𓐍 𓂤 cover "protect" <> Khufu
+𓐍 𓂤 𓅱 𓋽 | fan | 
+𓐍 𓂤 𓅱 𓏛 | protect, exclude, exempt, set aside, avoid,prevent | 
+𓐍 𓂤 𓅱 𓏛 𓃀 𓅡 𓄿 𓈎 𓆭 𓀹 | The Bright Protected One (the reigning king) | 
+
+𓐍 𓂤 𓏏 𓉐 | sanctuary | 
+𓐍 𓂤 𓏏 𓏛 𓏥 | protection | guard 
+𓐍 𓂤 𓅱 𓏛 𓏥 | protection | guard 
+𓐍 𓂤 𓏛 𓏮 𓅱 | protect | guarder / guarding

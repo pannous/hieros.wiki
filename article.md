@@ -15,6 +15,7 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 𓇑 𒉈;𒉈𒂗;𒉈𒂊 ne;ne-en;ne-e this 𓊮
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
 𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those"  
+𓇑 𒀀𒈾 a-na ana "what" (interrogative)
 
 𓇑 na ≈ nam 𒉆 na @ [[Zazaki]]  
 
@@ -130,3 +131,7 @@ The ubiquitous suffix [[𓏮]] is represented in sumeric [[min]] [[men]]
  ϧⲉⲛ-	 mix with (agent) "mische den"  
 
 article as [[ortho]][[cul]] orthographic little orientation a'rotation markers see [[reverse]]  
+
+𒈜 KA₅LUP ክራብ kərab crab 𒀠𒈜;𒀀𒇻 al-lub;a-lu [[ה]]allub crab 🦀 
+𒈜 KA₅LUP ≈ galambu in 𒀠𒈜 abu galambu ابو جلمبو "crab"  𓍋 𓍌 article
+

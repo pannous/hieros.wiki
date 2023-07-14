@@ -32,8 +32,10 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 
 
 # barzel “iron”
+𓃀 𓇋 𓈞 𓊌 | ⲃⲉⲛⲓⲡⲉ 𒈲 "iron" <>  baňa
 𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |  
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) |  
+
 𒌓𒉣𒇻 	par-zil-lu | iron | 𐤁𐤓𐤆𐤋 brzl /barzel/ “iron” פַּרְזְלָא ܦܪܙܠܐ parzəlā 𐎁𐎗 𐎏 𐎍 brḏl ⇔ bronzeˡ  
 𒌓𒉣𒇻 	par-zil-lu | iron | {fer} ferro < *ferzoᵐ > firon ƒ 𐤁𐤓𐤆𐤋 barzel ⇔ brutzel burn 𒌓𒌓 bretzel ;)  
 𒌓𒉣𒇻 	par-zil-lu | iron | {fer}želězo желе́зен ⋍ χαλκός > khalkós Proto-Sino-Tibetan *qhleks “(cast) iron”  +++  
@@ -41,12 +43,19 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𒌓𒉣𒇻 	par-zil-lu | iron | ⇔ •prīsarną > īsarną eisern iron *h₁ésh₂r̥ 𒄭𒄭 𓇳 sarną ⇔ shields Schalk χαλκό  
 𒌓𒉣𒇻 	par-zil-lu | iron | ⇔  parzelle “a small piece or part” unlikely  
 
-𓃀 𓇋 𓈞 𓈉 | mining region, a mine | Punt  
+𓃀 𓇋 𓈞 𓈉 | mining region, a mine | Bergwerk Pütt 
+𓃀 𓇋 𓈞 𓈉 | mining region, a mine | Punt baňa bánya <> مَنْجَم manjam ( jamb ambi )
 𓃀 𓇋 𓈞 𓊌 𓏥 | the produce (of a mine) | ⇔ 𒌓𒉣𒇻 parzillu produce @ Celle Zelle ⇔ 𓍄 sled  
 ⇔  
 𓃀 𓇋 𓄿 𓇋 𓇋 | wonder | प्रातिहार्य prāṭihāri  𓃀 𓇋 𓇋 𓍄 𓏛  
 𓃀 𓇋 𓅱 𓏪 | wonders, marvels | fantasia:φαντασία @ Punt > wunder  
 
+𒀭𒁇 an-bar / bar-an ferroⁿ reverse
+𒀭𒁇𒋤 	an-bar-su₃ barsu בַּרְזֶל barzel #parzillu ferros "iron"
+
+𒀭𒁇𒋤 <> 𒌓𒉣𒇻  deep connections   ☼ ☄  𒋤 𒉽𒉣 pa₄ … 
+
+𒀭𒁇 ain aânei آہن āhan नँ nã "iron"
 
 # Erz ore
 ἄρ ⇔ BAR ⇔ bronze  

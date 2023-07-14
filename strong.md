@@ -15,6 +15,8 @@
 
 𒆗 šeduⁿ ≈ ˢdan
 
+𒀉 = 𒐑 𒁕 sh.da in 𒀉𒉣𒅅 •šta₂nun-ĝal₂ strong 𒀉𒉣𒄄𒀀 •šta₂nun-gi-a strength
+𒀉 = 𒁕 𒐑 da.sh 𐀈-𐀰 do-so doso ≈ 𓂞 ⇔ dosis  
 
 𒆗 dannu daniš ⲇⲩⲛⲁⲧⲟⲥ δυνατός dynatós "strong" <> dynasty 
 

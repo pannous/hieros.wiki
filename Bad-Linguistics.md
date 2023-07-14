@@ -240,6 +240,9 @@ The Coptic form is corroded so that it hides the 𓆑 ƒ component of father, ho
 𜎼𜎅𜏧 ᵛAtta father (𜎼 VA < PA 𓊪 )
 𐌰𐍄𐍄𐌰 Vatta ( not atta! see [[𐌰]] [[alpha]] and [[alphabetic-change]]  )  
 
+# Names
+Calling bad linguists by name
+Robert W. Thomson considers the etymology of Haykʻ Հայք from Hayk Հայկ to be impossible, good scholars consider the connection between the two to be obvious. ( Armenia and its founding father)
 
 …  
 

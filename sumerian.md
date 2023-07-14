@@ -158,14 +158,55 @@ Sumerian Grammatical suffixes
 
 # Pronouns
 
--mu my  
--zu thy 𒍝 za 𓎡 ća Sie
--na -ni -bi (ihn,den, his) obscure  
--ne -me plural  
+-mu 𒈬 my 𒈨 me 𒈨𒂊 me-e ego 𒂷 g̃e₂₆ 𒂷𒂊 g̃e 𒂷 g̃a₂ 𒂷𒀀 g̃a 
+-zu 𒍪 thy 𒍝 za 𓎡 ća 𒍢 ze₂ Sie thou  
+-er 𒄯 ur₅ "he, one" 𓆑
 
--ene 'their  -bi (von)  
+-me 𒈨 -ne 𒉈 [[plural]]  𒍪𒉈𒉈 thine
 
-[[of]] 𒀀𒁀 a-ba [[who]]  
+-na 𒈾 -ni 𒉌 -bi (ihn, den, von, his) obscure  
+
+𒀀𒉈 a-ne /anē/ on "he, she" [[von]]
+𒂊𒉈 e-ne enē on "he, she" -ene 'their  -bi (von)  
+𒀀𒉈𒉈 a-ne-ne anēnē "they" 𓈖 𓏏 ante [[doubling]]
+𒀀𒉌 a-ni a-ne₂ ane “his/her”
+𒀀𒈾 a-na what (interrogative) <> [[article]] 𓇑 
+𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those"  
+
+𒋗𒉡𒋾 𒋙𒉡𒋾  𓋴 𓈖 𓏥 šunūti 
+
+obscure
+𒉌 ṣal ≈ del "his" 
+𒉌 ṣal ≈ su 𓇓 "his"
+𒉌 ṣal ≈ sin 𓆑 "his"
+𒉌 ᵛni ᵛné 𓆑 von 
+𒉌 ᵛÌ ᵛIÀ ≈ 𓆑 of (his) 
+
+
+# wer
+𒄵 bir ≈
+𒄯 ur₅ •wer  he, one, that, this same, this, this way, thus, so
+
+# who
+𒀀𒁀 a-ba [[who]] [[of]] father [[von]] 
+
+
+𒁉 be₂ “this”
+
+# where
+𒁀 bâ locative of 𒁉𒀀 bea “this” 
+𒁀 ba bâ “in this” locative case
+𒁀 bâk “of this” (genitive case)
+
+# que
+𒀝 -ak [[que]] genitive case marker 
+
+𒆠𒁀 ki-ba /kibâ/ there, on this place
+𒆠𒌓𒁀 ki-ud-ba /ki'udbâ/ there and then, once upon a time, formerly
+
+# de
+𒋫 ta [[de]] out of, thanks to, from, since, by means of, what (Emesal, interrogative) 
+
 
 va name?  
 BUT id-da-sú ba-an-sum-mu  into the river they shall throw him  
@@ -389,6 +430,13 @@ DLU2-KU-ra / en-sha3-kush2-an-na / en ki-en-gi / lugal kalam-ma / dumu e2-li-li-
 [[conditional]] den dé.en [[𒉈]] sei [[sein]] [[denn]]  
 [[conditional]] den ⇔ [[𒌋]] 10  
 
+# question particles
+𒋫;𒋫𒀀 ta;ta-a tant 𒋫𒀀 what reversed   #mīnum  what?
+𒀀𒈾 a-na ana what? as much as (math.) wen < qwen quin quanta?  
+𒀀𒈾𒀀𒀭  a-na-am₃  anam  what      #mīnu   what
+𒀀𒈾𒀸 a-na-aš anaš  why?  whence!?    #ammatu   
+𒀀𒈾𒈨𒀀;𒀀𒈾𒈨𒀀𒁉  a-na-me-a;a-na-me-a-bi  anamea  everything  any.ment anything     everything
+
 # Fully phonetic spellings:
 𒀭𒁕𒅅 an-da-ĝal2  "exalted" #elû šaqû  
 𒀭𒋫𒅅  an-ta-ĝal2  "exalted"  
@@ -423,3 +471,15 @@ PA.DÙN for hursag (mountain)
 GÌR.UNUG for gú.du8.a (KI) city Kuta (so what!!)  
 
 
+
+𒀀𒉈𒁕𒉡𒈨𒀀
+    a-ne-da nu-me-a
+    /anēda nûmeâ/
+    without him
+    (literally, “when it is not with him”)
+
+The /a/ of 𒀀𒉈𒉈 a-ne-ne /anēnē/ contracts with a preceding vowel:
+
+𒅆𒉈𒉈𒂠 ― igi-ne-ne-še₃ /igînēnēše/ ― before their eyes
+
+𒂍𒈬 ― e₂-g̃u₁₀ /eg̃ûm/ ― it's my house
