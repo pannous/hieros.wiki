@@ -2,7 +2,7 @@
 
 ### Historical Context
 
-𐀂𐀋𐀫 ʰi-je-ro ἱερό- hieró- holy, sacred, priestly
+𐀂 𐀋𐀫 ʰi-je-ro ἱερό- hieró- holy, sacred, priestly
 
 To linguists in the 19th centuries, it came as a revelation when they discovered that the old Persian and Sanskrit words for family members were virtually identical to [European](PIE) variants:  
 

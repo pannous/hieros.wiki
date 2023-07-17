@@ -30,7 +30,7 @@
 [[𒀴]] ʷARAD ward < guard  
 
 
-in 𐀃-𐀄-𐀬-𐀵 oᵍu-ru-to a [[guard]] (𐀃𐀄 ≈ 𒀀𒀀 aqua οὐ a¬ )
+in 𐀃-𐀄-𐀬-𐀵 oᵍu-ru-to a [[guard]] ( 𐀃 𐀄 ≈ 𒀀𒀀 aqua οὐ a¬ )
 
 
 𒃮 TUḪ as suffix “do'er” 𓀜 -ter -do'er -does -dus -tus in  

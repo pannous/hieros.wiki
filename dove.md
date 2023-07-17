@@ -26,7 +26,7 @@
 𒋧𒈠𒌅 	šum-ma-tu saeampati < •çaˡampati > columbus 
 𒋧𒈠𒌅 	sum-ma-tu  حَمَامَة ˢḥamāma™ 🕊 saeampati <> sympathy ☮ ?
 𒋧𒈠𒌅 	(female) dove, pigeon 𓈗 mar-patgiᵒⁿ merpati 
-
+𒊩
 𒊓𒄠𒈬𒊏𒆳 Sammuramat Semiramis Σεμίραμις "beloved dove" according to greek <> šmm rmm "high heavens"
 
 𒌨𒌅 	ᵏur-ṭu® کۆتر kotir طير ṭīr 𓅂 tyw®   @ ᵏur 𓊖 Tier    

@@ -16,7 +16,7 @@ Sargon's sons and greatsons gave rise to an enormous cult, after a "world empire
 
 𒈠𒀭𒅖𒌅𒋢 Ma-an-ish-tu-su Manishtusu, son of Sargon  and Queen Tashlultum <> [[Menes]] [[Amun]]
 
-𒂗𒃶𒌌𒀭𒈾 EN KÁM-ᵠUL-AN-NA Enheduanna 
+𒂗 𒃶 𒌌𒀭𒈾 EN KÁM-ᵠUL-AN-NA Enheduanna 
 
 
 Moses as founder of a world religion. 

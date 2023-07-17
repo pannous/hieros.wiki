@@ -7,6 +7,7 @@
 [[𓂞]] [[𓏙]] 	թև tʿew ⇔ [[top]]  
 [[𓂡]] [[𒀉]] ⇔ 𓋴𓂝 ⋍ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši 𒄿𒁺  
 [[𓂡]] [[𒀉]] ϣⲱⲃϣ šōbš s'[[opus]]  
+[[𓂡]] [[𒀉]] ϣⲱⲃϣ šōbš < gub
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm  
 [[𓂠]] ⋍ 𓂋𓂝 [[𓏌]]𓂝 reach, reich, carry 𓂋[𓂞](𓂞) [[𒂵]] GA  又 YAD 𓂞 ⋍ 及 jí  
 [[𓂠]] ⋍ 𓂠𓏏𓉐 (trans)port bare offer  

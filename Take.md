@@ -1,6 +1,6 @@
 [[𒁺]] take [[Duce]]  
 
-𓎁 𓀜 jṯj 'ṯaj ≈ take
+𓎁 𓀜 jṯj 'ṯaj ≈ take <> accept
 
 𒂁 duk ⋍ take 𒁺;𒁺𒄴;𒁺𒅖;	"conceive(d)"  
 

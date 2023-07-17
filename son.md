@@ -4,7 +4,7 @@ son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son
 [[𒌉]] DUMUˢ δohm 𓌢 twidomu tideimi- (a son) @ Luwian  
 
 𐀂-𐀋-𐀫 ʰi-je-ro ἱερός hieró-  holy, sacred
-𐀂-𐀋-𐀸	ʰi-je-we	heir "son" <> Erbe Erpel 𓅭
+𐀂-𐀋- 𐀸	ʰi-je-we	heir "son" <> Erbe Erpel 𓅭
 
 󳈤
 

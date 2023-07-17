@@ -265,7 +265,7 @@ H/I/J
 𐀍	jo *tscho as 𓍇	ax 𐀍 aj atze  
 
 K  
-𐀏	KAʳ 𓐍 kars 𐀏𐀅𐀖𐀊 cardamon 𐀏𐀨𐀩𐀸 carafe 𐀏𐀔 karma ackerz 𐀏-𐀐 kaˡke chalco- χάλκεα
+𐀏	KAʳ 𐀤 qe 𓐍 kars 𐀏𐀅𐀖𐀊 cardamon 𐀏𐀨𐀩𐀸 carafe 𐀏𐀔 karma ackerz 𐀏-𐀐 kaˡke chalco- χάλκεα
 𐁔 ≈ 𐀏	 KA 𒆠 [[kar]] as name / place prefix in 𐀏 𐀨𐀵 Lato 𐁔𐀓𐀵𐀆𐂕 
 𐀐	KE cat 𐠌	KI workar? erGO  cc/sc/sg/ng "Mango" --  ⇔ 𐘥 A_25  
 𐀑	KId cut 4Δ CVΔ 𐀑 Kittel  
@@ -322,8 +322,8 @@ OP
 
 Q/K/P 𐀏𐀤𐃏𓊖𓐍Θ  
 𐀤𐀣𐀒𓁷 Kopf/CePhal/Shyper ⇨ γκϝέ !!!  𐀣 γκϝέ.si.le.u = basileus! Chef Schäfer Spas γκBoss 𓄊pow's 𓄋  
-𐀤	qe 𓐍 'and' 𓎛𓂝 γκϝέ! qvasi 𓎛𓉻𓂝𓄿𓀔𓀀𓏥 cvase 𓏀 𐀏 *qphtr 4  kafe/karaffe ⇔ sharaph !  
-𐀤 pros/plus +  
+𐀤	qe 𓐍 [[que]] 'and' 𓎛𓂝 γκϝέ! qvasi 𓎛𓉻𓂝𓄿𓀔𓀀𓏥 cvase 𓏀 𐀏 *qphtr 4  kafe/karaffe ⇔ sharaph !  
+𐀤 pros/plus + <> ka 
 𐀦	qo 革 Gé gen san 𐀼 zan  𐀦	po?  
 𐀥	qi cVieh/cow 𐀥𐀨 chirad=baby 𓐍𓏤𓀔  𓎛𓇬𓈖 children / 𐀥𐀨 puert:birth/bos !  
 𐀣	qa/pa2 *Q/P 𐩤 	qoph 𐤒	ቀ  
