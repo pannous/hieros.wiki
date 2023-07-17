@@ -1,9 +1,12 @@
+https://www.unicode.org/roadmaps/smp/
+https://www.unicode.org/L2/L2022/22239-proto-cuneiform.pdf
+
 ≈𜒬 AK 𒀝 abstract!
 𜎡 AMA (𜓃+𒀭) vs 𜎡 dara door
 𜒎 AMA
-𜒌 AMAR
+𜒌 AMAR •amaru 𒊒
 𒌍 AMᵦ 𜎎 𜑟 𜑣 <> 𜒶 
-≈𓍁 APIN 𒀳
+≈ 𓍁 APIN 𒀳 with distinct 𓌹
 𜑼 •ba ≈ 𜑼𒀸 ba bow @ Proto-Cuneiform
 𜒫 BAD @Proto-Cuneiform > [[𒂦]] bàd baut  𜒫≈𜒩+𒀭 ?
 𜒩 ≈ 𒂡 Ezen
@@ -72,5 +75,8 @@ D ≈ 𜒧 tenu: Gar
 ISH (iš) [15x] = mountain; summer | 
 kuš7 (šuš3) [1587x] = high official, bureaucrat, civil servant 
 
+𓈐 ≈ RAD ≈ 𒈝 !
+sila
 
 
+𒀕 unug <> 𒂗 EN in [[Proto-Cuneiform]]

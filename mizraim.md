@@ -7,6 +7,9 @@ Misir ⋍ Egypt
 
 Mizraim מצרין miṣrēn ܡܨܪܝܢ miṣrēn "reign" lost end form
 
+Mit Rahina ميت رهينة mjt-rhnt 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 "Memphis" meaning "Road of the Ram-Headed Sphinxes"
+
+
 𓇥𓂋 𒈪𒈲 miṣir "border" ma.ṣir <> [[march]] [[marsh]] 
 
 “Genesis 47:11: This was the time when Joseph, through the command of Pharaoh, brought his father and siblings to the land of Egypt that was called the ‘land of Rameses”

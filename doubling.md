@@ -125,3 +125,13 @@ i-i-ti wāte waten "walk"
 𒌨𒌨 ʸUR אִי
 
 𒀀𒀀 a¬a [[𓂜]] [[𒀀]] a¬ אִי í corroded [[doubling]] symmetry
+
+
+```  
+   swine  𓂋  𓂋  𓏏  𓄜  𓏪  
+   boar   𓂋  𓂋  𓇋  𓃟  
+   sow    𓂋  𓂋  𓅱  𓏏  𓃟  
+𐀏-𐀫 ka-ro χοῖρος @GR  
+```  
+using full [[𓂋]] χοῖροn ⋍ corn  
+

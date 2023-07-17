@@ -16,6 +16,10 @@
 𒁲 DI ≈ drome in dromedar 🐫 𒁲𒁉𒀉	ti-bi-id тибе tibe > deve "camel"(toe)
 𒁲 DI < 𓎁 𓊄 zieh #zj "go"
 
+𒋖 TA ⇔ 𒋫 TAUR 𒆵 Tier creature 𓆈 Saurus 𒈲 sír 𒈲𒁕𒆸 dragóⁿ "gecko"
+
+
+
 𓎁 ≠ 𓈝 𓅓 caminar 
 𓎁 ≈ 𓊄 zieh
 𓎁 ≈ 𓍿 𓎀 𓏔 𓏕

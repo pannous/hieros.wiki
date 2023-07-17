@@ -10,6 +10,8 @@ PIE had a peculiar yet almost ubiquitous [[sound-change]] between
 
 K < q:=kʷ > P  
 
+TC 𐀤 QE quatro CE tetra
+
 CP cinque penj [[5]]  
 [[𒄿]]  
 [[𓄙]] CRY/PHR  
@@ -28,6 +30,8 @@ QV quod > what OK
 
 𒆪𒌦𒉪 ku-un-nir	:  
 𒆪𒌦𒉪 •pu-un-nir փանջարա pʿanǰara پنجره panjere پنجره pencere ⇔ पिञ्जर piñjara fenster	 window  
+
+𐀂 [[peculiar]] ᵍᵠ / ᵠᵍ 
 
 #confusion between K/P often lead to ø deletion  
 𒄿 "I"  
@@ -119,3 +123,5 @@ qırmısqa ≈ formaica  ( [[ant]] )
 
 
 𒌒 ˢUP Schopf in 𒌒 siùbhlach ਸਾਫ਼ sāph < ਸਪੱਸ਼ਟ sapaśśaṭ ≈ speak "to enunciate" <> 𒊕 SAG sagh [[peculiar]]
+
+𓊖 𓏏 Ort <> 𓉐 𓂋 𓇋 𓇋 𓏏 𓉐 𓏥 port běrtyl [[part]] [[peculiar]]

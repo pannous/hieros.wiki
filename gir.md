@@ -21,8 +21,8 @@ vs [gur](gur) [𓅨](𓅨)
 [[KUR]]  
 
 GIR 		𒄫  Gräte
-GIR2    𒄈  Ger
-GIR3    𒄊  gir 𓂻
+GIR2    𒄈  GÍR Ger 
+GIR3    𒄊  GÌR gir 𓂻
 GIR4    𒌋𒀜  
 GIR5    𒁽  gir 𓂻
 GIR6    𒁼  

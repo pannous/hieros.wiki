@@ -1,5 +1,7 @@
 Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Aegean.ttf) to see [[Anatolian]] and [[Linear-B]]/A documents.  
 
+https://linearb.xyz/
+
 Mycenaean:  
 
 see https://raw.githubusercontent.com/pannous/hieros/master/abc/Linear_B.tsv  
@@ -30,7 +32,7 @@ Linear B:
 10⁰ = 𐄇 ≈ 𓏤  
 10¹ = 𐄐 ≈ 𓏏  
 10² = 𐄙 ≈ 𓏲  
-10³ = 𐄢 ≈ 𓊖 ≈ kilo 𓆼  
+10³ = 𐄢 ≈ 𓊖 ≈ [[kilo]] 𓆼  
 10⁴ = 𐄫 ≈ point® ≈ 𓂭  
 10⁵ = ? 10⁶ = ?
 
@@ -263,7 +265,8 @@ H/I/J
 𐀍	jo *tscho as 𓍇	ax 𐀍 aj atze  
 
 K  
-𐀏	KA 𓐍 kars 𐀏𐀅𐀖𐀊 cardamon++ ackerz=karma 𐀏𐀔  𐀏𐀨𐀩𐀸 carafe ++  
+𐀏	KAʳ 𓐍 kars 𐀏𐀅𐀖𐀊 cardamon 𐀏𐀨𐀩𐀸 carafe 𐀏𐀔 karma ackerz 𐀏-𐀐 kaˡke chalco- χάλκεα
+𐁔 ≈ 𐀏	 KA 𒆠 [[kar]] as name / place prefix in 𐀏 𐀨𐀵 Lato 𐁔𐀓𐀵𐀆𐂕 
 𐀐	KE cat 𐠌	KI workar? erGO  cc/sc/sg/ng "Mango" --  ⇔ 𐘥 A_25  
 𐀑	KId cut 4Δ CVΔ 𐀑 Kittel  
 𐀒	KO 𐠊 KA Kopf qooph 'cock' ;)  
@@ -281,7 +284,7 @@ M
 𐀔	MA! 𐠔	MA 𐀔𐀲 = mash 𓄟 𓄠 𓋤 𐀔𐀏 MArsch/Mark  
 𐀖	MI µ Nvy! νvy 𓐛 𔗷 a 𓂝 अस aṃs 𔗷 𔗸 arm ⋍ 𓂟 
 𐀗	MO mono:single Manu 𐀗👈  
-𐀕	ME Mäh 𐀕𐀙 -manner -ment! (being/habend)  
+𐀕	MEʳ 𓍁 𐀄 𓌹 𓌸 𓌻  𐀄-𐀕 U-ME ≈ amore 𒀫 amar •calf vs Mäh   𐀕𐀙 -manner -ment! (being/habend) 
 𐀘	MU Muh:Kuh/Bos  
 𐀪	RI ER vir *renmin 亻人 rén 𐀪 rin  
 𐀪	MEn vs 𐂀 man/viri  
@@ -365,7 +368,7 @@ T
 𐀍   TJ Atze 𓍇 𓍉	𓍈 斤	Tjīn  Labyrintos 𐀅𐁆𐀪𐀵𐀍  
 
 U  
-𐀄	u au! Haue hoe! pfou!  𓌸 𐀄 < Hammer/Pflug 𐀄𐀈𐀫 = hydro / MWater  
+𐀄	u au! Haue hoe! pfou!  𓌸 𐀄 < Hammer/Pflug 𐀄𐀈𐀫 = hydro / MWater 𐀄 -ur -or -er -us male suffix vs 𐀊
 
 V / W / F / Ph  
 𐀷	wa wool pa3 Φάνης palace  

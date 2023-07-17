@@ -13,6 +13,8 @@ See [[28]] for 28/30 lunar mansions 𓉔 𓉧 Manazilu ʾl-Qamar
 𓏠𓈖𓏏𓏲𓅆 [Montu](https://en.wikipedia.org/wiki/Montu)  
 𓐍𓈖𓇓𓅱𓅆 [[Moon]]-god [Khonsu](https://en.wikipedia.org/wiki/Khonsu) chandra  
 
+𐀕-𐀜 me-no meno moon month 𐂵 "Anatolian God" [[Menes]] [[Amun]]  ?
+
 𓇹 𓇼 𓂧 𓎲 | monthly festival | •M.AN.D ⇔ Monat  
 
 𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>  

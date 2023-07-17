@@ -13,7 +13,12 @@
 
 𓄟 Mnaiss ⇔ King Manasseh of Judah (716–662 B.C.E.)  
 
-𓇳 𓄟 𓋴 𓋴 Raj Moses = Ramesses  
+𓇳 𓄟 𓋴 𓋴 Raj Moses = Ramesses, fathers Seti, Setnakhte
+
+𓇳 𓄟 𓋴 𓋴 Rimush 𒌷𒈬𒍑 Urumuuš, son of Sargon and Queen Tashlultum <> Abraham? 
+
+Moses as founder of a world religion. 
+The paralells between the myth of Rimuš's father, Ramesses and Moses are striking: orphan floating in a basket…
 
 𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"  
 𒆳𒈣𒃶 KUR.má-kan > Mákan > [[Mose]]an  

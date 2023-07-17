@@ -53,9 +53,9 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𒀭𒁇 an-bar / bar-an ferroⁿ reverse
 𒀭𒁇𒋤 	an-bar-su₃ barsu בַּרְזֶל barzel #parzillu ferros "iron"
 
-𒀭𒁇𒋤 <> 𒌓𒉣𒇻  deep connections   ☼ ☄  𒋤 𒉽𒉣 pa₄ … 
+𒀭𒁇 𒋤 <> 𒌓𒉣𒇻  deep connections   ☼ ☄  𒋤 𒉽𒉣 pa₄ … 
 
-𒀭𒁇 ain aânei آہن āhan नँ nã "iron"
+𒀭 𒁇 ain aânei آہن āhan नँ nã "iron" <> ᱢᱮᱬᱦᱮᱫ meṇhet
 
 # Erz ore
 ἄρ ⇔ BAR ⇔ bronze  
@@ -87,6 +87,18 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 
 կապար kapar “lead” @ Kaparten 𒊑𒆳 ri-kur  
 
+
+𒆬𒌓 •KÙBAR <> KUCAR :
+
+
+𐀏-𐀒	ka-ko  καυχός kaukhós (@caucasus?) < 𐀏𐀏𐀩𐀀 ka-ka-re-a ≈
+𐀏-𐀒	kaˡko  χαλκός khalkós chalco- in [[chalcolithic]] cauldron! > حَلْقُوس ḥalqūs 
+𐀏-𐀒	kaʳko  •karko حَرْقُوس ḥarqūs harkous harqous @ French <> carcass "urn" 𐃫 𓏋 𓏌
+𐀏-𐀐 kaˡke χάλκεα (neuter nominative/accusative/vocative plural of χάλκεος)
+𐀏-𐀐-𐀊-𐀠 	ka-ke-ja-pi	'of bronze' instrumental plural 'a pair of bronze (wheels)' ⇔ κὐκλα χάλκεα 
+𐀏-𐀐-𐀸	ka-ke-we		coppersmiths
+𐀏-𐀒-𐀆-𐀲	ka-ko-de-ta		bind with copper, 'bronze-bound wheels' ⇔ χαλκόδετος 
+
 𒀀𒈾𒆪 a-na-ku 𒀭𒈾𒆪 an-na-kuʳ  	lead, tin  
 
 𒄖𒁀𒊒 	gu-ba-ru (copper) bar  
@@ -106,6 +118,8 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𒄒𒉺𒌅 	kip-pa-tu  
 𒄒𒉺𒌅 	circle, hoop, ring  
 
+
+𐀏-𐀼	ka-za 'of bronze'? 
 
 𒆉𒁇  zabar₃ •copper bronze  
 𒌓𒊕𒁇 zabar "(to be) bright, pure; arrowhead; weapon; metal mirror; (to be) shiny; measuring vessel made of bronze; a metal bowl; bronze" #ebbu ;  hutpu ;  kakku ;  mušālu ;  namru ;  qû ;  sappu ;  siparru  
@@ -182,18 +196,28 @@ leiden leiten 𐍄𐌹𐌿𐌷𐌰𐌽 ziehen
 𒀀𒈖 𒉿 a-gug2-PI "a metal item" ⇔ արճիճ arčič [[lead]]  
 
 # arsene
+arsenic erz see [[copper]]
 arsenic bronze before tin bronze, all three likely related  
 𒀸𒄀𒄖 	aš-gi-guⁿ  
 𒀸𒄀𒄖 	(a mineral, phps.) arsenic ⇔ ash?  
 
 
 # tin
+
+𓋹 ☥ 𐀼 zaᵒⁿ Zinn Zink 𓋴 𓋹 𓈖 𓐍
+
+♀ 𖧂 🜠 tin > arsenic copper
+
 [[𒍐]] tu₃  tin  
 tin < ⲑⲣⲁⲛ ≈ tu₃.urudᵒⁿ  
 𒀭𒈾𒆪 an-na-ku  	lead, tin  ⇔ aqua [[𒀀]] ?  
 𒀭𒈾  an-na "tin or lead" #annaku  
 𒀭𒈾 ᴰna *dinom *tiną tina tin ☑  
 𒀭𒈾 ⲑⲣⲁⲛ ⇔ stern star  
+
+𐀏-𐀼	ka-za 'of bronze'? 
+
+
 
 𓂧 𓎛 𓏲 𓏭 𓈒 | lead (metal) |  
 𓂧 𓎛 𓏲 𓏭 𓈒 | tin (metal) |  𓂧 𓈖 𓋴 𓍖 𓊌 [[dense]] þungur tungur tung "heavy" dank  

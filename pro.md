@@ -1,7 +1,9 @@
 # pro > par (equal [[pair]]) < 𐎁𐎋𐎗 bkr בכור bkhor ?
 
 Excessive prefix in myriad similar forms and meanings:  
-[[proto]] protho first fore for pre per für para  
+[[proto]] protho first fore for pre per für para 
+
+𒁇	bar 𒊳 bir₉ 𒅕 ᵇIR (compound verb verbal elements)  [[𒁁]] bad badr /bař/ [[𒁀]] BA break part 
 
 [[𒉺]] •pro > per > PA  
 
@@ -16,8 +18,6 @@ Excessive prefix in myriad similar forms and meanings:
 [[𒅁]] ≈ 𒁹𒀸𒁹𒁹 ≈ 𒁹𒐺𒁹𒁹 ≈ 𒇻 hyper iPro  
 
 [[𒉿]] PIᴿ in 𒉿𒊕𒋾 piʳsak-ti pro-sagt vorhersage "oracle"  
-
-[[𒊳]]	bir₉		(compound verb verbal element)  
 
 𒂍 por™ ≈ 𒂊 •bar 
 

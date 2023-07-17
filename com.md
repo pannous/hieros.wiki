@@ -65,7 +65,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𒄯]]   KÍN [[con]] [[comme]] :  same, like  
 [[𒌺]] UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )
 [[𒁶]]  GIM KIM √com kin!  
-[[𒃶]] KÁM [[com]] GAN KAN ḫé 𒃶  
+[[𒃶]] KÁM [[com]] GAN KAN 𒃶 ḪÉ  𓎛 𓈖 𓂝 
 [[𒌍]] sin  
 [[𒈀]] kamû hanāqu  "to bind" 𒈀 𒂠𒇽𒇲 ᶠEŠ₂LU₂ Fessel ᶠešela
 

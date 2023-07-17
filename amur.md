@@ -101,6 +101,7 @@ vs 𓍁 eke, Egge אַקער m (aker) Acker ?
 
 مرحبا morhaben > moin (hello) < رَحِبَ [raḥiba](rabe) roomy, make spacious  
 
+
 [[𓍁]] Plough 𓌸𓂋 polygamos 𓌸𓂋 philie vs play [[𓏠]]  
 
 Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://github.com/pannous/hieros/wiki/%F0%93%8A%96)  
@@ -124,6 +125,8 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𒈪𒄫  𒀭𒎌 𒃲𒎌
 mi-gir DINGIR.MEŠ GAL.MEŠ
 favourite of the great gods
+
+𒁈 BÁRA barag "Barack" بَارَك bārak “blessed” 𒁈 BÁRA Führer "Barak" 𓏏 𓆤 debora 
 
 # α <> agápē
 ἀγάπη agápē > ага́п aháp > la'heb love

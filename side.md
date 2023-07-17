@@ -16,6 +16,8 @@
 𒁕 idû < šidu 𒋃𒁺 šid-du **side** , edge  
 𒀉 IT idû ≈ 𒁕 DA idû 𒀉𒅀 ˢÁ.IIᵈ [[side]]
 
+𒆏 GÙB "left (side) 𓎼 𓃀 𓏥 | side (of room) | Giebel •galba > 𐌷𐌰𐌻𐌱𐌰 > halb > half  𐌲𐌰-part? 
+
 𒆂	KA×ŠID "side"	𒌋 giguru "edge"
 𒆂	𒅗𒋃 𒅗𒁺 KA.DU "Kante"
 

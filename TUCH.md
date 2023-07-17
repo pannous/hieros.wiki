@@ -1,21 +1,22 @@
-𒉇 ≈ 𒌆  
+𒌆 ≈ 𒉇  
 [𓋳](𓋳)  
 𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
 𐂰 𐂭 𐂮 𐂯 𐂢 ≈ 𐂮𐘺 𐂮𓄜 ⇔ თექა teka felt pelt haut [[hide]] [[skin]] 𐂡 𐃜 𐂣 𐂻  
 𓄛 derh ≈ [[TUCH]] 𔕩𔕪𔕬𔕫  
 𓄜 𓄛 𓄢 <> tālea (“cutting taken from a plant”)
 𓄜 𓄛 𓄢 tailleur < tagler 𒇽𒌆 TUG.LU "fuller" 𓌦 𓏏 𓐍 𓏴 𓀜 tkać tecer ткае tkae texō 𒋳 TUKU   
-𒌆⋍𒉇 TÚG² Tuch textile [tex](tech)tile 𓄥𓏏𓉻𓏏 Samt?  
+𒌆⋍𒉇 TÚG² Tuch textile 
 𓌦 𓏏 𓐍 𓏴 𓀜 тъка́ч tǎkáč тъка́чка tǎkáčka teixidor 
 [[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
 [[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati  
 [[𒋸]] tibir₄ < 𒋳 TAG + 𒉇/𒌆 TUG₂  
 𒌇𒆠𒈨 tuk-ki-me "wool"  тик- tik "sew"  
 𒌇𒈾   tuk-na   "wool"@Elamite  
+𒌆 ᵗazlag₂ Takelage
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓋳 Totentuch shroud textile?  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Tayt, the goddess of weaving  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Habetrot (English goddess of weaving) Tatsuta-Hime (Japan)  
-𓌧 𓏏 𓏏 𓁷 𓏤 Tarantular ⇔ ᵀArachne (greek goddess of weaving)  
+𓌧 𓏏 𓏏 𓁷 𓏤 Tarantular (spider) ⇔ ᵀArachne (greek goddess of weaving)  
 𓌧 𓏏 𓏏 𓁷 𓏤 তাঁতী tãti তাঁতিনী tãtini
 [[𓌧]] 𓏏 𓏏 𓁷 𓏤 ⲥⲧⲁϫⲟⲩⲗ spider Spinne 织 Chi Nu Giane  
 [[𓌦]] [[𓈘]] dokmaçy Tuch-machen "[[weave]]"  
@@ -23,6 +24,9 @@
 𓈘 𓏏 𓏥 | weavers, servants, underlings |  
 𒀜 𒆤 | adkid | ткач tkač tkalec Schalk тоқушы toquşy @ Tuch tech  
 𒋺 ≈ 𓌦 TAK₄ ≈ Tuch in 𒋺 kid2 ≈ 𒆤 kid  
+
+
+𓄥 𓏏 𓉻 𓏏 | a textile fabric | Samt?  
 
 𓊵 𓏏 𓊪 𒋫𒉺𒌅 ta-pa-tu Tapete tapet τάπης tápēs “carpet” from Iraninan  
 𓊵 𓏏 𓊪 a textile or garment  

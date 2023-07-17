@@ -16,7 +16,7 @@
 𒉢𒁓 buru4 	  	bird of prey ( 𒁓 BUR )  
 𒉢𒅕 buru15 	 	bird of prey  
 𒉢𒁓𒄀𒄷 buru4-sig17 'burusig  < 𒀉𒉢𒁓𒄀𒄷 a2-buru4-sig17 mušen  "a bird"  
-𒉢𒁓𒂂	buru₄dugud	flock	(of crows) 	burudugud		
+𒉢𒁓𒂂	buru₄dugud	bird…flock	(of crows) 	burudugud		
 
 𒉅𒄷	ˢburu₅ sparrow #işşᵇūru 𓅨 𓅩 𓅪 𓅫
 

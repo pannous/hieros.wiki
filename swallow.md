@@ -33,3 +33,5 @@ four similar signs
 𓋴 𓅨 𓂋 SIM 𒉆 in 𓅨 𓂋 𓋴  вараксим varaksim "swallow"
 
 𓅨 𓅩 vs 𓅪 𓅫  𒉆𒌉𒌉𒇲	nam-di₄-di₄-la₂	ˢʸnamdidila	
+
+[𓄛](𓄛) terî@Kurd tail [[𓄜]] ذَيْل ḏayl ديل dīl شوال šwāl 

@@ -9,6 +9,7 @@
 [[𒁓]] BUR ⋍ bowl ⇔ [[pour]]  
 [[𓈞]] Brunn  
 [[𒁓]] ⋍ 𓈞  
+[[𒁈]]	bara₂	mix? 
 
 𒁓 ≈ 𒉌𒌇 ≈ 𒁉 BUR ≈ [[beer]]
 

@@ -23,8 +23,6 @@ tag < [[track]]
 𒌇𒆠𒈨 tuk-ki-me "wool"  
 
 
-
-
 𒋼  TEĜ3 •attach (Akk. ţehû)  
 [[𒋼]]  TEĜ [[tag]] : ornament !  
 

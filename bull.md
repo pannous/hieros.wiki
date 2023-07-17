@@ -32,6 +32,7 @@ see [[alpha]] [[cow]] [[taur]]
 
 
 𒁍 púʳˡ => parler = blöken @ barack  
+𒁍 púʳ [[causative]] spur sprech 
 
 Complete reduction in alphabets  
 

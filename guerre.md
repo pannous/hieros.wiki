@@ -12,17 +12,18 @@
 
 𒂆 𒂇 āšĝar 𒍏𒀉𒀸𒃻 axe  
 
+𒆠𒆘  garaš₂ garrison 𓊖 "military camp" Akk. karaš karāšu •Kreis 𓊖 
 𒉽𒃻 KÚR-šá enemy 𓐍 𓏏 𓆑 𓀀 𒉽𒎌 KÚR[dan]𓏥 𐎌𐎗𐎗 šrr™ "enemy"  
-𒆠𒆘	garaš₂	military camp 𓊖  
+𒄈 GÍR ⇔ [[𒉽]] KUR ⚔ guerre  𒄈𒍑 GÍR.NITA governaut general
 𒂷𒊑 ga-ri [[enemy]]  
 𒄀𒊒 	ge-ru guerre 	attack, to be hostile to ⇔ gir 𓂻  
 𒅅𒆠𒊒  ik-ki-ru guerre, be hostile  
 𒃼 GAR ≈ guerre in 𒃼𒋥 qar-rad ᵍwarrior  
 𒃼𒁺	gar₃-du	gardu guard , soldier			#qardu  
 𒃼𒊏𒁺  qar-ra-du guerre Garde  hero, warlike, warrior  
-𒆠𒆘  karaš 	√guerre "military camp" Akk. karāšu •Kreis 
 𒄿𒄀𒊏 i-gi-ra make war  
 𒍚𒆜 #guana  "battle" guernica (ligature)  
+
 
 𒃸 KAR₂ ≈ guerre in  
 𒂇𒃸;𒂆𒃸  aga-kar2 ;  aga3-kar2 aga kar #kalû ;  kaşāru    "conquer; surround; besiege; to defeat;"  

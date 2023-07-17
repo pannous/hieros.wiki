@@ -2,7 +2,8 @@
 
 Y ≠ Υ ≠ Ⲩ ≠ 𐘞 see G[[ypsilon]]
 
-𒄿  
+𐀂 𒐊 𓎼 ˠY ʿY ᵍI Iᵍ
+
 𒅀 ya yo I ego 𒅀 𒄿𒀀 ya ligature in 𒅀𒐊𒁕 ya-i-da wit "know" <> video "see"
 
 [𓇌](𓇌)  羽 yǔ feather [[dual]]  

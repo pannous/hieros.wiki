@@ -4,6 +4,7 @@
 [[𒀊]] ap open…  
 𒀊𒌅 	ap-tu apertūra (window) opening, overture  
 𒀀𒁍 	a-pu 1. open, hole, opening in the ground 2. father  
+𒁁 [[part]] in 𒁁;𒁀;𒁉	bad;ba;be₂ "open"	
 𒁁 BÀD باز bâz բաց bacʿ 'part เปิด bpə̀ət patúakh [[open]]  
 𒁁 apart opened فتوح aftūḥ offen  
 𓂘 פָּתוּחַ patúakh 𓊪 𓎼 𓂘 bəC/pet@Thai buɗe@Hausa ptaχ@Aramaic "open" 𓉐 𐀟

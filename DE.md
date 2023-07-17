@@ -7,6 +7,8 @@ DE6 𒁺 RE₆
 
 genetive/possessive marker de [[的]] [[𐀆]]  (e.g. cul-de-sac)  
 
+𒁕 DA (compound verb verbal element) 
+
 [[𒋫]] ta [[de]] out of, thanks to, from, since, by means of
 
 [[Adjective]] -[[ty]]  

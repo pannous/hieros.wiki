@@ -1,5 +1,9 @@
 [𓇨](𓇨)  
 [[𓂋]] 𐌰𐌺𐍂𐌰𐌽 аргуц ɑrɡučʰ ⇔ acorn, [[corn]] കുരു kuɾu  ⇔ seed  
+[[𓂋]] 𐀨-𐀏	ra-ka	ῥάξ rhṓx racēmus ῥάματα rhámata “bunch of grapes” 
+[[𓂋]] 𐀨𐀏	raka ῥάξ rhṓx Sanskrit रजनी rajanī, “grape, lac”, Persian رز (raz, “vine”) rrush (“grape”)
+[[𓂋]] रजनी rajanī resin ラッカー rakkā 래커 raekeo ಅರಗು aragu  لَكّ lakk λάκη láki лак lak लाक्षा lākṣā "lac" <> liquor !? 
+[[𓂋]] π.ῥάξ phruicht
 [[𓇟]] 𓅓𓂝𓂋𓇟𓏜  1. μούρο > malve 2. µphruit 3. … roots 𓂋 𓂧 𓌗 𓇟 𓏜  carrot 𓋴 𓇟 𓂋 𓂧 𓌗 growth ⇔ [[sirup]] ?  
 [[𓇜]] bien.root   𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | φοῖνιξ phoînix ⲃⲉⲗϩⲱⲗ belhōl بلحة balaḥa dates  
 [[𓇛]] nuts/naschen  𓈖 𓆓 𓇛 𓅓 ⇔ [[bu]]niξ φοῖνιξ ?  

@@ -1,8 +1,10 @@
 [[𒁺]] take [[Duce]]  
 
+𓎁 𓀜 jṯj 'ṯaj ≈ take
+
 𒂁 duk ⋍ take 𒁺;𒁺𒄴;𒁺𒅖;	"conceive(d)"  
 
-𒀀𒁖𒆠 take "remove"
+𒁖 TÁK take over 
 
 𒀀𒁖𒆠   𒅗𒈠  
 a-dak-ke ka-ma
@@ -14,18 +16,22 @@ I will remove you
 
 ذ خ ر   dh-ḵ-r  ⲑⲏⲥⲁⲩⲣⲟⲥ deck:guard:store… Theke  𓈙 𓏏 𓍔 (ver)steck 𓍁 𓉐 store-house  
 
-# nehmen annahme
-𒀜𒈬𒄴 adnamuḫ = annehmen (𒈬 name )
+# dieb
+𒁳 dab ≈ 𒆪 dab₅ 𒆪𒆪 dab² 𒇆 dabₓ take … ∞ 𓂞  𓊏 𓊪 𓂡  𓌃 𓏏 𓏮 𓂡 𓂥 𓂦 𓎁 𓀜
 
-𒉆𒋾  nam-til₃ /namtil/ life <  𒋾 til₃, “to live”  ⇔ nehmen = take  
+𓈙 𓊃 𓊪 𓊏 szιp ciapà capio "take" <> accept achieve accappō capture 
 
-𓅓 𓂝 Nehme !  
-𓅓 𓂝 𓈖 𓎡 take to yourself  [[𓌆]] 𓈖 𓎡  
-𓅓 𓊄 𓂡 Mission:  
+# grab
+carpe gripe [[grab]] greif گرفتن gereftan 
+
+𓂝 𓂞 𓂡 𓂥 𓂦 𓂤 ? brachio branch gebracht брать bratʹ => браць bracʹ brać  "take" 𓂝 prehendo prend 
+
+# por 𓉐 𓂋 𓂻 bring
+παίρνω paírno αἱρέω ᵖhairéō браць bracʹ bring: take
 
 
 # Fetch / pack
-𓅷 𓂷 𓂡 Fetch 𓎛 𓊪 𓏏 𓂘
+𓅷 𓂷 𓂡 Fetch 𓎛 𓊪 𓏏 𓂘 абаха abaxa pegar
 
 𓋴 𓏏 𓊪 [[𓍉]] 𓏥 | choice | 선택 seontaek … 擇 te̍k tho̍k tia̍k ɖˠæk̚ [[take]] 選擇 xuǎnzé choice  
 
@@ -44,7 +50,22 @@ I will remove you
 
 𒁕𒀀𒆠 da-a-ki dakill slaughtering "taking"
 
+أخذ ʾaḵad "take"
+
 # separate S-P-T = fetchᵈ zapᵈ snapᵈ "[[take]]" vs [[pass]]
 𓍉 𓊪 𓏏 𓄹 𓏥 				|  choice things | separate specialities
 𓋴 𓍿 𓊪 𓏏 𓍉 𓄗 𓄯 𓏥 | choice things | ძვირფასი ʒvirpasi
 
+# nehmen annahme ņemt nema
+𒀜𒈬𒄴 adnamuḫ = annehmen (𒈬 name )
+
+𒉆𒋾  nam-til₃ /namtil/ life <  𒋾 til₃, “to live”  ⇔ nehmen = take  
+
+𓅓 𓂝 Nehme !  
+𓅓 𓂝 𓈖 𓎡 take to yourself  [[𓌆]] 𓈖 𓎡  
+𓅓 𓊄 𓂡 Mission:  
+
+# lehn leihen
+लेना lenā "take"
+
+לָקַח lakákh "take" <<<

@@ -168,3 +168,5 @@ see [[𒁍]]
 фрагмент fragment
 פָּרוּר parur fragment
 רְסִיס resís Riss fragment
+
+φάρσος phársos 𓊖 city quarters
