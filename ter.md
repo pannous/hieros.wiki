@@ -12,6 +12,7 @@
 𒀀𒅆 ᵍweir  
 𒀀𒅆𒃮 Werter "canal worker, channel guard"  
 
+𓅂 𓄛 𓄜 
 
 # 𓊃 𒋼 TEMEN "zementᵒⁿ" foundation
 𒁴𒈨𒂗 tem-me-en temmēnu :  

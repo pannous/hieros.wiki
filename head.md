@@ -1,5 +1,7 @@
 # [[𓁶]] 𓊪 top ⇔ Haupt [[𓁷]] [[capital]]
 
+𓃾 𓄀 𔒃 𔑺 𔑾 𔒀 𔑻 Vieh 𔑿 MI Muh 𔒅 ma ~ 𔒄 ma = 𔒃 MA  𐙁 MA 
+
 PIE *ḱerh₂- 	sere	𐭫𐭥𐭩𐭱𐭤  سر sar	"head"  
 
 kokë, krye, krenë	"kuck "Kugel" crown cranial "head" @ Albanian ⇔ Gurgel  

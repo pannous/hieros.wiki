@@ -12,9 +12,12 @@ See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship
 Linear-A   𐘐 𐘑 𐚽 gender
 
 Linear-B  
+𐙼 vs 𐚲 𐜶 vs sau  𐂊 𐂋 pork
+
+𐙄   
 𐁂	AU   das Schwein hog [[swine]]  
 𐂊	SAU  die Sau sod! sog gilt  
-𐂋	ESAU der Eber boar pig pork  
+𐂋	ESAU der Eber boar pig pork [[bull]]
 
 # VIR 𓆑
 𐀞 pa' fēil 非 𐀸 vn 𐀺 > vir "male" person  
@@ -25,16 +28,16 @@ Micro ornament vi 𓇌 in hieratic ligatures
 * similar to 𐘠 ⋍ v «femme» in Linear B: 𐂆𐂈𐂊  soft m/v/u/o/w/f 𐁄DWO  
 
 neuter |male|female|comment  
------|----|----|--------------  
+------|----|----|--------------  
 𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴| 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂  
-𐁂 hog| 𐂋 (e)boar,pig|𐂊 sow,sod| swine  
+𐁂 hog | 𐂋 (e)boar,pig|𐂊 sow,sod| swine  
 𐀪 rin:man|𐂀 vir:man|𐁑𐂁 mul woman|𐁐 ⇔ 𓋹  
 𐂃horse|𐂅 asp,hippo|𐂄mare[马](马)|  
 𐀥 we⋍ovis|𐂇 ram/bock|𐂆eve| sheep  
 𐁒 qi⋍ goat |𐂉 bock  | 𐂈 sheep-goat| capre   gamma⋍ram  
 𐘏 qi⋍goat |𐘑 bock  | 𐚽/𐘐 she-goat|  𐛖 𐚽 𐘏+𐘤 capre 𐘏 qi ⋍ 𐘕 cattle  
 𐀘 mu:rind|𐂍 BA:bull|𐂌 mu'cow| 𐂌 BO:bos/vache?  
-𐘕 MU Muh |𐘖 amar bull| 𐘋 ME mäh | 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ vs poly  
+𐘕 MU Muh |𐘖 amar bull| 𐘋 ME mäh | 𐘕𐘘 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ vs poly  
 
 Collective / Kid forms might correspond to neuter  
 
@@ -59,6 +62,26 @@ The ti form can be closed delta / triangle 𐘠 : 𓏏 Δ 𐁑 𐂁 𐂄≠𐂃
 𐙱 𐚹 	𐚺 𐚻 𐚼 𐘫 perro  
 𐁒 𐘒 𐘓 𐘔 𐚾 missing female for "ram" in Linear-A  
 𐘕 𐘖 𐘋 𐛊 𐛋 𐀘  
+
+# cow vs bull
+
+𐙂 KU cow vs [[horn]] 𓃒 #ka <> 𐘠𐘠 TI.TI [[tit]]
+𐠞 pa 𐘂 PA 𐀞 pa 𒉺 PA 𐎔 PA bull 𓃝 #bꜣ "bull" par פר <> 𒁍 púʳ 
+
+𐙂 KU ≈ 𐘤 are probably equivalent in gender ligatures 
+𐘏 𐘑 𐚽 𐘐 
+𐁒 𐘒 𐘓 𐘔 𐚾 	 	
+𐘕 𐘖 𐘋 𐛂 𐛖
+
+# unexplained
+𐛖 𐘕·𐘸 KI 𐀑 ki kid [[goat]] 𓃶  𐘍·𐚠 <> 𓋹 𓈖 𓐍  𐘹 TU ?
+ 
+𐙚•WO 𐚊•WU woman vs viri 
+
+𐘢 PI 𐘊 PO 𐘫 PU    	p- 𐀞 pa 𐀟 pe 𐀠 pi
+
+
+Note the mixed form 𐚾 though!
 
 The "human" series is absent in Linear-A  
 𐀪 rin:man|𐂀 vir:man|𐁑𐂁 mul woman|𐁐  
@@ -108,6 +131,13 @@ It is possible, but unprovable, that the phonetic reading only developed under s
 𒋚  šah sah2 ŠAḪ, ŠAḪ2 sow/swine  
 𒋚  SHUBUR / ŠUBUR > εber > Eber @ Schuber Schuppen  
 
+# mothers vs virgins?
+𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]
+𐛣  𐙁𐙁 MA.MA
+𐛢  𐙁𐘘  MA.RU *580
+𐛡  𐙁𐘇 MA.A •mother
+
+
 # Gender in Chinese
 Mostly merely orthographic  
 他 tā 亻rén ⇔ 人 𐀪 rin ⇔ ἄρσην  
@@ -120,4 +150,5 @@ Todo: visualize the different gender suffixes in IE and neighboring languages
 # Notes
 The female 𐂊 Δ delta can be explicit as in δέλφαξ délphax sow ⇔ porks ferkel  
 
-𔓬 #MONS mountain ⇔ munus 𒊩 𐘠  
+𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠  
+[[𐙁]] mun 𒊩 𐀴 𐘠 feminine

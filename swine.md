@@ -1,5 +1,12 @@
 [𓃟](𓃟)  
 
+
+𐙄   
+𐁂	AU   das Schwein hog [[swine]]  
+𐂊	SAU  die Sau 𓁣 sod sog gilt  
+𐂋	ESAU der Eber boar pig pork [[bull]]
+
+
 𒋚 ŠAH 𒂄 	šah₂ Sau  
 𒂄 	ŠUL suhlen! ↔ Sau 𒋚 ŠAḪUL 𓃟  
 𒂄 	DUN dunkel dark ⇔ donkey 𓃘 𒀲 **  

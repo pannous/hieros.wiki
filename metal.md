@@ -31,6 +31,10 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𒌓𒊕𒁇 zabar 𓋴 𓋹 𓈖 𓐍  shiny; metal mirror; scepter? weapon; arrowhead;  
 
 
+𐂚	LB140 BRONZE  𐘯 NU 
+
+𐂛	LB141 GOLD  
+
 # barzel “iron”
 𓃀 𓇋 𓈞 𓊌 | ⲃⲉⲛⲓⲡⲉ 𒈲 "iron" <>  baňa
 𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |  
@@ -99,6 +103,12 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𐀏-𐀐-𐀸	ka-ke-we		coppersmiths
 𐀏-𐀒-𐀆-𐀲	ka-ko-de-ta		bind with copper, 'bronze-bound wheels' ⇔ χαλκόδετος 
 
+𐀲𐀨𐀯𐀊	ta-ra-si-ja	ταλανσία talents "copper"
+
+𒀜𒄬 ad-hal dhalᵒⁿ ταλαν > taian taian tin
+
+𒀀𒈾𒆪 a-na-ku < talanacu 𒌓𒆬 > ταλάνσιο
+
 𒀀𒈾𒆪 a-na-ku 𒀭𒈾𒆪 an-na-kuʳ  	lead, tin  
 
 𒄖𒁀𒊒 	gu-ba-ru (copper) bar  
@@ -154,6 +164,10 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𓋞  [[𒆬]] [[𒄀]] KU₃.GI  •kuʳǧeo ≈ χρύσεος
 𒆬 𒄀 ≈ 𒌋𒍝 𒉺𒄭 ≈ 🜚 ≈ ☉ vs 🜛  
 𒆬𒌓𒆠 KUˡUD {𒆠} Gold {KIR≈χρύσεος} vs 𒆬𒌓 KÙˡBAR silber
+
+𐂛	LB141 GOLD  
+
+
 
 
 # [[lead]]

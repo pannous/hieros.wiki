@@ -47,6 +47,10 @@ Herr Opi an der Pforte
 Al Abi aind al bab 𓉐  
 الأب عند الباب  
 
+𐀁𐀃 ˢe.oⁿ	[[sein]] εών ειμί  I am 
+𐀁𐀚𐀁𐀯	ˢe-ne-e-si	ενέενσι ειμί		they/there are
+
+
 The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akkadian:  
 
 𓈖 ⲛ- an, in … [[preposition]]  

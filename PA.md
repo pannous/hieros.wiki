@@ -2,6 +2,8 @@
 
 𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú  
 
+𓊪 𒇥 PÚ
+
 very strong sign/syllable throughout early writing systems  
 
 As [[Gender]] ligature…  

@@ -9,6 +9,11 @@
 
 𔕇 𔕈 𔕆 𐘾 𐀏 [[KA]] 𐊨 Q [[KAR]] [[KUR]]
 
+𐘾	KA > 𐤈 > 𐀤 Θ Ѳ ѳ Ⱚ 𐤕 ተ 𓏴 Thita theta THA TA T in
+
+𐀤 > 𐤈 > Θ Ѳ ѳ  in 𐀤𐀨𐀯𐀊 Κερασία Θηρασία Theresia
+𐀤-𐀵-𐀫-𐀡- 𐀠 qe-to-ro po-di quatro-pod τετράποδα
+
 [[𒆟]] kirid cross
 [[𒆟]] GIR₁₁
 [[𒆜]] KASKAL כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  

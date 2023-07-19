@@ -26,3 +26,7 @@ der des dem den
 dela del 'el 𐤋 ל  
 
 [𓏚](𓏚)  
+
+
+𐀁𐀠	 e-pi			επί	ˢepi < super	towards/on top
+𐀁𐀠𐀤	 e-pi-qe	επί	καί						towards/on top of <> δέ "de" 

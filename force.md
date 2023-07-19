@@ -1,8 +1,12 @@
-[𓂝](𓂝)   erő  
+𐛧 𐙇𐘾  [[guerre]] <> [[force]] [[vir]]
 
 𓐍𓊪𓈙𓄗 KRAFT zabr   رپزه  
 𓐍𓊪𓈙𓄗 chops! 𓄗𓄘 BiCeps  
 𓐍𓊪𓈙𓄗 ϣⲉ'ⲡϫⲱⲣⲓ Se-Force!  
+
+[𓂝](𓂝)   erő  
+
+
 F24 𓄗 chops! 𓄘 BiCeps: 𓐍𓊪𓈙𓄗  𓄗 CPS|KFTh 𓄘 = Kraft chazaq@HEB Haxe <𓄙> KFTh=Crete <𓄘> Taur!?!  
 
 𓋴 𓋹 𓈖 𓐍 strong strength

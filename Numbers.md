@@ -49,13 +49,36 @@ AEGEAN :
 𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  1000…9000  
 𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000  
 
-Linear-A
-𐝆 1/2
-𐝕 3/4
+
+[[Linear-A]] Numbers
+𐝆 1/2  𐝆𐙕 ? 
+𐝃 1/4  𐝄 𐝅 𐙽 𐘭 ? in 𐛴 	𐛵 𐛶
+𐝂 1/5
 𐝀 1/6
+𐝅 1/7 ? 
+𐝄 1/8 
 𐝇 1/16
-𐝁𐝁 ?
+𐝕  3/4 ( 1/2 + 1/4 ☑ )
+𐝃𐝄 ³⁄₈ ( 1/4 + 1/8 ☑)
+𐝁𐝁 𐝍 ?
+𐝑
+𐝒
+𐝎
+𐝏 
+𐝐
+𐝈
 𐝉 
+𐝊
+𐝋 
+𐝌
+𐝈𐝈
+𐝔 
+
+𐝓 ≈ 𐝂𐝂 ≠ 𐘽 "double mina"
+
+𐄁 word separator may often well be 𐄙 100
+𐄇 one '1' may often well be word separator 
+
 
 
 𓏠 𓈖 [[Menge]]  𒈨𒉌 mì-ni "number" [[reverse]]  

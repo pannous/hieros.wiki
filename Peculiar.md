@@ -125,3 +125,10 @@ qırmısqa ≈ formaica  ( [[ant]] )
 𒌒 ˢUP Schopf in 𒌒 siùbhlach ਸਾਫ਼ sāph < ਸਪੱਸ਼ਟ sapaśśaṭ ≈ speak "to enunciate" <> 𒊕 SAG sagh [[peculiar]]
 
 𓊖 𓏏 Ort <> 𓉐 𓂋 𓇋 𓇋 𓏏 𓉐 𓏥 port běrtyl [[part]] [[peculiar]]
+
+
+
+𐘾 •shield ܣܟܪܐ sakkərā sekar سپر separ 𐭮𐭯𐭥 sparˢ ϣⲉⲃϣⲓ šebši 
+𐘾 •shield •se'kielde
+𐘾 •shield ខែល khael
+𐘾 •shield kalasag

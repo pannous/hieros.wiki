@@ -1,5 +1,9 @@
 see [[alpha]] [[cow]] [[taur]]  
 
+[[𒉺]] PA 𐠞 pa 𐘂 PA 𐀞 pa π 𐎲 𐎔 par פר "bull" in [[gender]] ligatures	<> 𒁍 púʳ 
+
+𐎔 par pair paraitre = partner [[2]] ?
+
 [[𓂸]] phallus => bull “male”  
 [𓃒](𓃒) #ka see cow  
 [[𓃝]] #bꜣ see [[Khnum]] bock  

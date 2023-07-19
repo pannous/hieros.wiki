@@ -5,6 +5,8 @@
 
 𓆱 𓇛 | sweet | nec=flag/root  
 
+𐀱𐀼  su-za σύζα süß σύkyα> σύκα suggar "fig fruits"
+
 𒈬𒌓𒄀 mu-ud-gi mudgi  मीठा میٹھا mīṭhā matam @ Malay "sweetness"   
 
 𒍥 ZID seed, [[sweet]] flour 𓐩 𓏌 𓏥 | 𓂷 𓈓 flour  

@@ -304,7 +304,7 @@ N
 𐀛	ni	ᚾ  
 𐀛	nix / fix : figs!  
 𐀛	nü  
-𐀝	nu new 𐠚	 NEpo ny 𐀝	*55  
+𐀝	nu 𐚚 new 𐠚	 NEpo ny 𐀝	*55  
 𐀖	mi NV!  
 𐀜	no HNd ⇔ 𓇲 Train  
 𐀐 NG/SC 'ke' --  
@@ -399,7 +399,7 @@ Zo
 𐀿	zo zain=weapon 𐀿𐀷  zu ++ to  
 𐀿	co/ka 𐀺𐀿=worko cross  
 𐀽	ze thir3? PAIR!! 𐀨R  zähne?  
-𐁙	ZU Zoon/Tier? 𐙀 cFR⋍zFR 𐁉  
+𐁙	ZU Zoon/Tier? 𐙀 cFR⋍zFR 𐁉 saffron krokus knokus 
 
 Special:  
 𐁌	twe tBo tibi TWO 2 tits  
@@ -407,17 +407,18 @@ Special:
 𐁄	DWO DEVU DAD : Djudge [[dom]] dad دادور dâdvar դատավոր datavor  
 𐁅	NWA never ¬ NO 𓂜 𐁅 nix 𐀛	FIGS  
 𐁁	A3 ⋍ Ai:Egypt⋍ᵗAmerika 𓇿𓌻𓂋𓏮𓇜𓊖 ⋍ 𐁁 ⋍ 爱 Ai  
+𐁁	A3 arm hand (assistant?) vs 𐂐
 𐁂	AU Sau/boar  
 𐁀	A2 ⇔ dad? TAU? TWO ?  
-𐁃	DWE two2 vs 𐀒koqu⋍qooph  
-𐁇	PTE port! 𓉐 𓊪𓏏𓇯/󴃙 palast 𐀷  
+𐁃	DWE two2 vs 𐀒 koqu⋍qooph  
+𐁇	PTE part 𓉺 flute port 𓉐 𓊪𓏏𓇯/󴃙 palast 𐀷 
 𐁆	PU2 phish ⋍ Ψ ψ psi 𐁕  
 𐁈	RA2 ⇔ row  
 𐁉	RA3 Safran 𐁉 CFRa 𐁙 Käfra ++  
-𐁊	RO2 < σταυρός coeuros cross? heart 𐀶 tu tao << ξύλον  
+𐁊	RO2 𐀫… ro  < σταυρός coeuros cross? heart 𐀶 tu tao << ξύλον  
 𐁋	TA2 tower? 5 penTa?  
-𐁌	TWE TIT/TIBI? 2  
 𐁍	TWO tower? dough! Teig vs 2/3  
+𐁌	TWE TIT/TIBI? 2 tir [[bow]] & [[arrow]]
 
 𐀛 ni 𐘝 NI νικύλεον "fig"  
 νικύλεον· τὸ σῦκον ἐν ταῖς Κρητικαῖς γλώσσαις (attributed to Hermonax in Athenaeus Deipnosophistae 76e).  
@@ -682,7 +683,7 @@ cyperus	*124
 𐂗	LB132  
 𐂘	LB133 AREPA  
 𐂙	LB135 MERI  
-𐂚	LB140 BRONZE  
+𐂚	LB140 BRONZE  𐘯 NU 
 𐂛	LB141 GOLD  
 𐂜	LB142 •copper? <> 𐂴
 
@@ -718,7 +719,7 @@ cyperus	*124
 𐂸	LB177  
 𐂹	LB178  
 𐂺	LB179  
-𐂻	LB180 cloth? 
+𐂻	LB180 cloth? hides? 
 𐂼	LB181  
 𐂽	LB182  
 𐂾	LB183  

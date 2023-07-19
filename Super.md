@@ -31,6 +31,8 @@ surplus
 
 [[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-  
 
+𐀁𐀠	ˢe-pi	επί	epi < super [[𐀁]]
+
 𐀁-𐀠	e-pi epi ἐπί "on; upon" < über < super in
 𐀁-𐀠-𐀸-𐀴-𐀪-𐀍 e-pi-we-ti-ri-jo ἐφεστρίς 'upper garment'
 

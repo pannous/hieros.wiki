@@ -149,7 +149,8 @@ Men ligatured:
 𜖮 𜖯 𜖱 𜕇 𜖳 𜖵 𜖷 𜖸 𜖿 𜗀 𜗃 𜗇 𜗈 𜗉 𜗋 𜗞 𜗚 𜗕 𜗖 𜗘 𜗝 …  
 𜗟  gurt  
 𜗠 𜗡 𜗢 𜗪 𜗫 𜑾 𜑼 𜑹 B/P “bow” @ Indus (single + double with man!) p variant see pan 𒉼 𜗪 𜗫  
-𜗶 𜗷 shield?  
+𜗶 𜗷 shield? 𐛧 𐙇 𐘾 KA 𓇳 çara  𐤈 > 𐀤 Θ Ѳ ѳ Ⱚ 𐤕 ተ 𓏴 Thita theta THA TA T  
+𜗶 𜗷 shield? 𐛧 𐙇𐘾 <> 𜏏	to 𜏧 	ti 𜏂 ta 𜏝	tu  ⲑⲩⲣⲱⲛ thurōn تُرْس turs دِرع dirʿ "shield"
 𜗬 !? 𜦫 𜦬 𜦭 𜦮 demonic  
 𜗭 𜗮 𜗱 𜗲 𜗳 𜗴 libation?  
 𜗛 𜗜 most abstract man looks like 𐘒 MI! 𓏠 𓈖 𓃒 herder?  

@@ -74,8 +74,18 @@ Eck?
 The mountain root of the kar cluster, before it became to mean tell≈city/court can be reconstructed as  
 KAR<CAR<ZARD>TSAR>TAR  
 
+# TUR
+
 TUR ⇔ KUR may be branches of the same tree since both are attested and connectable roots for mountain:  
 𓈉:𓈋 3:2 ⲧⲟⲟⲩ! طُور ṭūr ተራራ tärara טוּרָא ṭūrā ⲧⲟⲟⲩ тағ tağ тау tau тав taw too սար sar ደብር däbr thaba  
+
+𐘾	KA 𐘿 QE 𐀤 qe > 𐤈 > Θ Ѳ ѳ T
+
+𐀤-𐀵-𐀫-𐀡- 𐀠 qe-to-ro po-di quatro-pod τετράποδα
+𐀤𐀨𐀯𐀊 Κερασία Θηρασία Theresia
+
+𐛧 𐙇 𐘾 kar 𜗶 𜗷 •çar [[Indus]]  thar 𜏏	to 𜏧 	ti 𜏂 ta 𜏝	tu تُرْس turs ⲑⲩⲣⲱⲛ thurōn "shield" 
+
 
 A similar related sign 𓊖 to city 𓊕 is less ubiquitous and less stable but still often recognisable:  
 [[𓊕]] town [[𓈇]] tawi ظوحي tawahi (suburb)  

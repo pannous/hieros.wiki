@@ -1,5 +1,7 @@
 tag < [[track]]  
 
+𐘾	KA > 𐤈 > 𐀤 Θ Ѳ ѳ Ⱚ 𐤕 ተ Thita theta THA TA T
+
 [[𓏴]] tau:[[token]]:tag:tick טייג  
 
 [[𒌓]] Tag  

@@ -1,13 +1,17 @@
 Sein < gene 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺
 
-[[𓃹]][[𓃺]] Sein 𒋗𒉡šunu 𒅆𒈾šina [[𓆑]] 𒋗 šu 𒊭 ša sei  
+𐀁𐀃 ˢe.oⁿ	[[sein]] εών ειμί  I am 
+𐀁𐀚𐀁𐀯	ˢe-ne-e-si	ενέενσι ειμί		they/there are
+𐀁𐀒𐀳	e-ko-te	έχοντες		having  (see also ‘ehei’)
+
+[[𓃹]][[𓃺]] Sein 𒋗𒉡 šunu 𒅆𒈾 šina [[𓆑]] 𒋗 šu 𒊭 ša sei  
 [[𓃹]][[𓃺]] اسكن escun  
 [[𓃹]][[𓃺]] 𐍅𐌹𐍃𐌰𐌽 [[𒀀]][[𒊭]][[𒀀]][[𒀭]][[𒍝]]  
 [[𓃹]][[𓃺]] Wesen [[𒄷]][[𒍑]] ḫu-uš hen हूं 𒀀𒀭 < [[𒂗]] EN  
 [[𓃹]][[𓃺]] Being < 𒂗 [[𓆤]] 𓆥  
 [[𓆑]] [[𒁉]] Be Being, Es Bist  
 
-𒅊 𒊺  𒍢  se₁₂ še ze₂ sei zooᵒⁿ sein hausen "live , dwell"  ‘plural stem’
+𒅊 se₁₂ 𒊺 še 𒍢 ze₂ sei zooⁿ sein hausen "live , dwell"  ‘plural stem’
 
 𒅁𒁀𒋛  ib-ba-si be/sei
 𒁀𒀾𒋢𒌑 ba-as-su-u2 was/sei / were 

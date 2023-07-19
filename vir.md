@@ -1,5 +1,7 @@
 # wirk force ≈ vir <> [[fire]]
 
+𐛧 𐙇𐘾	KA [[guerre]] <> [[vir]]
+
 𒆜 𒄒 𒆙 𒉫 𒌩 力 lìrum •l'virum "force" ( KASKAL GIŠ%GIŠ KAL%KAL Kraft )
 
 𒌷 ᵛURU [[vir]] 𒍇𒊒 u₁₈-ru 𒋀𒀊 uru₁₅ 𒂗 urunₓ wehrhaft viral "exalted; strong" 

@@ -1,4 +1,4 @@
-nine bows  
+[[9]] nine bows  
 
 Traditional Egyptian name for a confederation of 9 enemy tribes/nations.  
 

@@ -24,6 +24,8 @@
 𒄿𒄀𒊏 i-gi-ra make war  
 𒍚𒆜 #guana  "battle" guernica (ligature)  
 
+𐛧 𐙇𐘾	KA [[guerre]] <> [[vir]] force
+
 
 𒃸 KAR₂ ≈ guerre in  
 𒂇𒃸;𒂆𒃸  aga-kar2 ;  aga3-kar2 aga kar #kalû ;  kaşāru    "conquer; surround; besiege; to defeat;"  

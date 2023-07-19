@@ -12,10 +12,14 @@ see [[metal]]s
 𒌓𒊕𒁇 zabar "(to be) bright, pure; arrowhead; weapon; metal mirror; (to be) shiny; measuring vessel made of bronze; a metal bowl; bronze" #ebbu ;  hutpu ;  kakku ;  mušālu ;  namru ;  qû ;  sappu ;  siparru  
 
 
-𒀜[[𒄬]] #erûˢ Erz ad-hal "copper" Akk. erû ⇔ [[𒍏]] URUDˢ  𒔁  Erz  
-𒀜[[𒄬]] ad-hal "secret, copper" (??)  fatal? a'tin ??  
-𒀜[[𒄬]] ad-hal четԓёчеԓ četḷjočeḷ ???  
-𒀜 𒄬 ʳad-hal ރަތުލޯ ratulō ≈ 𒍏 URUDUˡ  
+𐀲𐀨𐀯𐀊	ta-ra-si-ja	ταλανσία talents "copper"
+
+𒀜𒄬 ad-hal dhalᵒⁿ ταλαν > taian > tin "copper"
+
+𒀜𒄬 #erûˢ [[𒀜]][[𒄬]] Erz ad-hal "copper" Akk. erû ⇔ [[𒍏]] URUDˢ  𒔁  Erz  
+𒀜𒄬 ad-hal "secret, copper" (??)  fatal? a'tin ??  
+𒀜𒄬 ad-hal четԓёчеԓ četḷjočeḷ ???  
+𒀜𒄬 ʳad-hal ރަތުލޯ ratulō ≈ 𒍏 URUDUˡ  
 𒀜𒄬 ᵖad-hal пӑхӑр păh̬ăr "copper" ⇔ 𒌓𒅗𒁇 zabar bronze  
 𒀜𒄬 ma.adhal metal  
 𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ tilt "copper" 𒀜𒄬 thał ≈ tiń ?  

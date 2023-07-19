@@ -7,6 +7,10 @@ A62	𓁇	Asiatic		Asiatic
 𓉻 𓂝 𓄿 𓄿 | Asiatic | Achaeans , Achaear airgaier
 𓉻 𓂝 𓄿 𓅓 | Asiatic | 
 
+𐀀𐀯𐀊𐀴𐀊	a-si-ja-ti-ja	Ασιάτιαι	Asiatia…	place name
+𐀀𐀯𐀹𐀊	a-si-wi-ja	ΑσίFια		Asivio  ethnic name
+𐀀𐀯𐀹𐀍	a-si-wi-jo	ΑσίFιος		Asivias ethnic name
+
 𒂔𒈾𒎌 ẓin-na-i insane "wild" @ Sinai 𓃘 asian 
 
 𓋫 𓍿 𓏏 𓈉 | Asiatics | Asiatics 𓋫 𓍿 𓏏 𓈉

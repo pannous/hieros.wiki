@@ -37,6 +37,12 @@ Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar t
 𓈖 𓏏 𓆑   ntof m, nətta m @ Tarifiyt Berber  
 𓈖 𓏏  ntos f, nəttaŧ f @ Tarifiyt Berber  
 
+# sein
+𓋴 𓈖 𓏪  ενέενσι 
+𐀁𐀃 ˢe.oⁿ  [[sein]] εών ειμί  I am , to be
+𐀁𐀚𐀁𐀯  ˢe-ne-e-si  ενέενσι ειμί    they/there are
+
+
 Later ante was simplified to 'taii/tau ⋍ to/de :  
 
 EG| |EN|note  
