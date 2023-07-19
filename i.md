@@ -1,6 +1,7 @@
 𓇋  
 [[𓇋]][𓀁](𓀁) ĩ ι  
 𒄿 I 𒐊 I₂, I2, Í, IÁ, IA2 ia₂
+𐀂 𐘚 Y yad
 𔐀 ego I  
 
 ER R > Я > [[ί]] > YA	> yo I  

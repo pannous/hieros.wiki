@@ -5,6 +5,10 @@ DE6 𒁺 RE₆
 
 [[𓏏]] to, at  
 
+[[𐀳]] te -θεν then [[de]] "of, away from a place(ablative)"
+
+d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
+
 genetive/possessive marker de [[的]] [[𐀆]]  (e.g. cul-de-sac)  
 
 𒁕 DA (compound verb verbal element) 

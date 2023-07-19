@@ -2,6 +2,7 @@
 [[𓎟]] = [[𒆕]] kali "Keil" vs Kerbe
 [[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ [[total]]
 
+𐀓𐀱𐀞	ku-su-pa	ξύμπαν >σύμπαν		whole
 
 𓎟 pan | nap 𒆗 nap 𓎟 ≈ 𓋞 kal-du ☑
 

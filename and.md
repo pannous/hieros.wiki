@@ -1,4 +1,4 @@
-𓎛𓈖𓂝 #hna ḫna con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
+𓎛𓈖𓂝 #hna ḫna ξύν! con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
 
 [AND](https://en.wiktionary.org/wiki/and#Translations)  
 END! used at the end of a list to indicate the last item  

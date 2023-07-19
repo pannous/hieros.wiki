@@ -2,6 +2,8 @@
 
 [[com]]  𓃹 𓈖  
 
+𓎛𓈖𓂝 #hna ḫna ξύν hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
+
 con < given in  𒂵𒁕 ga-da gada #qadum √gift "with" 
 
 𒂠 ḪUĜ	 /hung/ ≈ con @ Hindi  

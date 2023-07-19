@@ -8,5 +8,9 @@
 [[𒆪]] DAB5  
 [[𒆯]] daban, dabašin √der {[[𒋢]]}  
 
+[[𐀅]] da as in 𐀅𒆕 dagger
+
+d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
+
 
 大太头東 tai tall dari door tree tokyo east-turk-[kur](kur)  

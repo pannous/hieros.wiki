@@ -1,5 +1,9 @@
 who <> 𓅮 𓅯 of what [[article]]
 
+𓊪𓍢 who <> 𓃀 𓍢 𓇩 bu [[article]]
+
+𐀃 ᴴOᵐ / ʷOⁿ 
+𐀃 ≈ 𓊪𓍢 "who" introductory/prothetic world ‘who, in this manner’  (see also ‘jo-’)
 
 𓊪𓍢 who wannan@[[Hausa]]  
 𓊪𓍢 wan  

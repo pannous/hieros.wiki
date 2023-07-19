@@ -1,4 +1,6 @@
 𒉺 𓃀 𓃀 pod pair 𒉺𒂅 PA.DUN₃ piemont foothills
+ 
+p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa 
 
 𓊪 𒇥 PÚ pool "source" ≈ 𒆸 in
 𓊪 𒇥 bu4 botany phyto 𒄀𒆸 [canabis](cane) 𒌑𒀀𒇥𒋙 “plant”  

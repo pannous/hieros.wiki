@@ -21,6 +21,9 @@ Kr 𓐍  Ϧ “KHEI”
  kú/GU7 [[𒅥]] kau : eat אָכַל  
  kim [[𒁶]] [[Kin]], [[com]]  
 
+k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
+q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo  
+
 𓂓 KA 𒋡 KA 𒆐 kad2 𒆑  kad3  
 
 phone | sign | meaning  

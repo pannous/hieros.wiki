@@ -11,6 +11,10 @@ S ⇔ SH
 
 s' [[causative]]  
 
+s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
+
+
+
 @s [[šešig]]  @g [[gunu]]  
 
 𐂑 spice = s+beith 𓉔  s+bái:白  

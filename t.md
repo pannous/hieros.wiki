@@ -1,4 +1,8 @@
 𓏏 t ţ ț ƫ tz ŧ δ Þ ʧ  
+
+𓍿 tc 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
+
+
 [[𓏏]] tarıg "bread" > Teig, dough  
 c 	[[𓍿]]  
 D 	[[𓏏]]  Delle/Tell  
@@ -26,6 +30,7 @@ st      [[𓂑]] ⋍ Büste bust 𓃀𓏏𓄹 brust breast
 100 	𓍢 𓃡 chien 犬 chuàn 串 chain 吕 shù [[𓈙]]  
 1000   qt 𓆼 千  
 10000 pt? 𓂭  
+
 
 taur  𓃒  
 Tor/Port/Baut/Beith/Bett 𓉐𓉔  

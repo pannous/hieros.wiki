@@ -8,7 +8,15 @@ see https://raw.githubusercontent.com/pannous/hieros/master/abc/Linear_B.tsv
 
 Todo refactor as AEGEAN Linear script containing  
 
-see crypto-minoan.abc [[Anatolian]] Hieroglyphs  
+
+[[Linear-A]] :
+𐘀 𐘐 𐘠 𐘰 𐙀 𐙐 𐙠 𐙰 𐚀 𐚐 𐚠 𐚰 𐘁 𐘑 𐘡 𐘱 𐙁 𐙑 𐙡 𐙱 𐚁 𐚑 𐚡 𐚱 𐘂 𐘒 𐘢 𐘲 𐙂 𐙒 𐙢 𐙲 𐚂 𐚒 𐚢 𐚲 𐘃 𐘓 𐘣 𐘳 𐙃 𐙓 𐙣 𐙳 𐚃 𐚓 𐚣 𐚳 𐘄 𐘔 𐘤 𐘴 𐙄 𐙔 𐙤 𐙴 𐚄 𐚔 𐚤 𐚴 𐘅 𐘕 𐘥 𐘵 𐙅 𐙕 𐙥 𐙵 𐚅 𐚕 𐚥 𐚵 𐘆 𐘖 𐘦 𐘶 𐙆 𐙖 𐙦 𐙶 𐚆 𐚖 𐚦 𐚶 𐘇 𐘗 𐘧 𐘷 𐙇 𐙗 𐙧 𐙷 𐚇 𐚗 𐚧 𐚷 𐘈 𐘘 𐘨 𐘸 𐙈 𐙘 𐙨 𐙸 𐚈 𐚘 𐚨 𐚸 𐘉 𐘙 𐘩 𐘹 𐙉 𐙙 𐙩 𐙹 𐚉 𐚙 𐚩 𐚹 𐘊 𐘚 𐘪 𐘺 𐙊 𐙚 𐙪 𐙺 𐚊 𐚚 𐚪 𐚺 𐘋 𐘛 𐘫 𐘻 𐙋 𐙛 𐙫 𐙻 𐚋 𐚛 𐚫 𐚻 𐘌 𐘜 𐘬 𐘼 𐙌 𐙜 𐙬 𐙼 𐚌 𐚜 𐚬 𐚼 𐘍 𐘝 𐘭 𐘽 𐙍 𐙝 𐙭 𐙽 𐚍 𐚝 𐚭 𐚽 𐘎 𐘞 𐘮 𐘾 𐙎 𐙞 𐙮 𐙾 𐚎 𐚞 𐚮 𐚾 𐘏 𐘟 𐘯 𐘿 𐙏 𐙟 𐙯 𐙿 𐚏 𐚟 𐚯
+
+
+Linear B:  
+𐂀 𐂐 𐂠 𐂰 𐃀 𐃐 𐃠 𐃰 𐂁 𐂑 𐂡 𐂱 𐃁 𐃑 𐃡 𐃱 𐂂 𐂒 𐂢 𐂲 𐃂 𐃒 𐃢 𐃲 𐂃 𐂓 𐂣 𐂳 𐃃 𐃓 𐃣 𐃳 𐂄 𐂔 𐂤 𐂴 𐃄 𐃔 𐃤 𐃴 𐂅 𐂕 𐂥 𐂵 𐃅 𐃕 𐃥 𐃵 𐂆 𐂖 𐂦 𐂶 𐃆 𐃖 𐃦 𐃶 𐂇 𐂗 𐂧 𐂷 𐃇 𐃗 𐃧 𐃷 𐂈 𐂘 𐂨 𐂸 𐃈 𐃘 𐃨 𐃸 𐂉 𐂙 𐂩 𐂹 𐃉 𐃙 𐃩 𐃹 𐂊 𐂚 𐂪 𐂺 𐃊 𐃚 𐃪 𐃺 𐂋 𐂛 𐂫 𐂻 𐃋 𐃛 𐃫 𐂌 𐂜 𐂬 𐂼 𐃌 𐃜 𐃬 𐂍 𐂝 𐂭 𐂽 𐃍 𐃝 𐃭 𐂎 𐂞 𐂮 𐂾 𐃎 𐃞 𐃮 𐂏 𐂟 𐂯 𐂿 𐃏 𐃟 𐃯  
+
+Linear C: see crypto-minoan.abc [[Anatolian]] Hieroglyphs  
 𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐑𔐒𔐓𔐔𔐕𔐖𔐗𔐘𔐙𔐚𔐛𔐜𔐝𔐞𔐟  
 𔐠𔐡𔐢𔐣𔐤𔐥𔐦𔐧𔐨𔐩𔐪𔐫𔐬𔐭𔐮𔐯𔐰𔐱𔐲𔐳𔐴𔐵𔐶𔐷𔐸𔐹𔐺  
 𔐻𔐼𔐽𔐾𔐿𔑀𔑁𔑂𔑃𔑄𔑅𔑆𔑇𔑈𔑉𔑊𔑋𔑌𔑍𔑎𔑏𔑐𔑑𔑒𔑓𔑔𔑕𔑖𔑗𔑘𔑙  
@@ -26,8 +34,6 @@ see crypto-minoan.abc [[Anatolian]] Hieroglyphs
 𔗶𔗷𔗸𔗹𔗺𔗻𔗼𔗽𔗾𔗿𔘀𔘁𔘂𔘃𔘄𔘅𔘆𔘇𔘈𔘉𔘊𔘋𔘌𔘍𔘎𔘏𔘐𔘑𔘒𔘓𔘔𔘕𔘖𔘗𔘘𔘙𔘚𔘛𔘜𔘝𔘞  
 𔘟𔘠𔘡𔘢𔘣𔘤𔘥𔘦𔘧𔘨𔘩𔘪𔘫𔘬𔘭𔘮𔘯𔘰𔘱𔘲𔘳𔘴𔘵𔘶𔘷𔘸𔘹𔘺𔘻𔘼𔘽𔘾𔘿𔙀𔙁𔙂𔙃𔙄  
 
-Linear B:  
-𐂀 𐂐 𐂠 𐂰 𐃀 𐃐 𐃠 𐃰 𐂁 𐂑 𐂡 𐂱 𐃁 𐃑 𐃡 𐃱 𐂂 𐂒 𐂢 𐂲 𐃂 𐃒 𐃢 𐃲 𐂃 𐂓 𐂣 𐂳 𐃃 𐃓 𐃣 𐃳 𐂄 𐂔 𐂤 𐂴 𐃄 𐃔 𐃤 𐃴 𐂅 𐂕 𐂥 𐂵 𐃅 𐃕 𐃥 𐃵 𐂆 𐂖 𐂦 𐂶 𐃆 𐃖 𐃦 𐃶 𐂇 𐂗 𐂧 𐂷 𐃇 𐃗 𐃧 𐃷 𐂈 𐂘 𐂨 𐂸 𐃈 𐃘 𐃨 𐃸 𐂉 𐂙 𐂩 𐂹 𐃉 𐃙 𐃩 𐃹 𐂊 𐂚 𐂪 𐂺 𐃊 𐃚 𐃪 𐃺 𐂋 𐂛 𐂫 𐂻 𐃋 𐃛 𐃫 𐂌 𐂜 𐂬 𐂼 𐃌 𐃜 𐃬 𐂍 𐂝 𐂭 𐂽 𐃍 𐃝 𐃭 𐂎 𐂞 𐂮 𐂾 𐃎 𐃞 𐃮 𐂏 𐂟 𐂯 𐂿 𐃏 𐃟 𐃯  
 
 10⁰ = 𐄇 ≈ 𓏤  
 10¹ = 𐄐 ≈ 𓏏  
@@ -55,23 +61,25 @@ U+100Fx 	𐃰 	𐃱 	𐃲 	𐃳 	𐃴 	𐃵 	𐃶 	𐃷 	𐃸 	𐃹 	𐃺
 L=R  
 
 Linear-A :  
-A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O   𐘉 U  
-D- 𐘀 DA 𐘦 DE 𐘆 DI _ DO  _ DU  
+A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O   𐘉 U  𐙆 
+D- 𐘀 DA 𐘦 DE 𐘆 DI 𐙽•DO  𐚩•DU  
 J- 𐘱 JA 𐘧 JE / JI 𐙎•JO 𐙏•JU  
 K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU  
-M- 𐙁 MA 𐘋 ME 𐘒 MI /MO? 𐘕 MU  
-N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐙊•NO 𐘯 NU  
-P- 𐘂 PA _ PE  𐘢 PI 𐘊 PO 𐘫 PU    𐘜 PU ? 𐘪  
+M- 𐙁 MA 𐘋 ME 𐘒 MI 𐘩•MO? 𐘕 MU  
+N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐘩•NY 𐘯 NU 𐙊•NÆ 
+P- 𐘂 PA 𐙠•PE  𐘢 PI 𐘊 PO 𐘫 PU  
 Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴•QO / QU  
-R- 𐘴 RA 𐘙 RE 𐙕•RI 𐝁𐘁RO  𐘘 RU  
-S- 𐘞 SA 𐘈 SE 𐙛•SI 𐘤•SIo 𐘲 SU  
+R- 𐘴 RA 𐘙 RE 𐙕•RI 𐝁𐘁RO  𐘘 RU 𐚵 
+S- 𐘞 SA 𐘈 SE 𐙛•SI 𐙰•SO 𐘲 SU  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
-W- 𐘮 WA 𐘽•WR 𐘣 WI _ WO / WU  
+W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir
 Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  / ZU  
+
+𐄇 𐄈 𐄌 𐝆 1/2 𐝕 1/4 [[numbers]]
 
 Slightly adjusted:  
 𐘇 HA  𐘡 HE  𐘚 HI  𐘵 HO   𐘉 HU  
-𐘇 HAI 𐘡 heap 𐘚 Händ 𐘵 House 𐘉 Hammer  
+𐘇 Heim 𐘡 heap 𐘚 Händ 𐘵 House 𐘉 Hammer  
 
 Linear-B :  
 a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u  
@@ -89,13 +97,10 @@ w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo
 z- 𐀼 za 𐀽 ze 𐀿 zo  
 
 Slightly adjusted:  
-𐀀 Ha 𐀁 He 𐀂 i 𐀃 Ho 𐀄 Hu  
 
-𐀄 u≈a    in 𐀃𐀄 ≈ 𒀀𒀀 a¬a¬ o¬u ou οὐ ohne 𓂜  
-𐀄 Hammer in 𐀃𐀄 ≈ 𒀀𒀀 a/mû/a μή mḗ mei 𓂜  
-𐀄 (he)bu in 𐀃𐀄 ≈ 𒀀𒀀 ab/bu/без 𓂜 ⇔ philo le'bu liebe 𓄣 ♡ l'heb  
-𐀃 wohn?  in 𐀃𐀄 ≈ 𒀀𒀀 a¬a¬ ou οὐ ohne 𓂜  
-𐀃 home?  in 𐀃𐀄 ≈ 𒀀𒀀 a/mû/a μή mḗ mei 𓂜  
+𐀀 Ha 𐀁 He 𐀂 Hi 𐀃 Ho 𐀄 Hu  
+
+𐀀 Haᵐ 𐀁 Heᶴ 𐀂 Hyᵍ 𐀃 Hoⁿ 𐀄 Ḫuᵐ
 
 
 Cypriotic 9th BC - 300 BC < Cypro-Minoan 1500 BC ⇔ Linear-A !  

@@ -8,6 +8,8 @@ Q2  [[𓊩]]   stool   Stuhl   portable seat       stl stul
 
 [[𒁾]] TUB  **tablet** 
 
+𐀵 𐀟𐀼	to-pe-za	τoρπέζα τράπεζα
+
 𒍎 banšur  bench!  
 𒍂 banšurₓ bench bʰeg.igi "table"  
 𒍎 𒌷𒍏 bar.urud board ≈ bord ≈ 𓉐 "bench" @ Irish ☑  

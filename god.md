@@ -10,6 +10,12 @@
  𒈦𒋗𒁍𒁍 maš-šu-gid₂ Mose-Gott "diviner" 
 𒈧𒋗𒄄𒄄 maš₂šu-gi² Mose-Gott "diviner" goat-guide <> magi ?
 
+𓊹𓊹𓊹 Trinity
+𐀳 𐀃  te-o    θεόν    god
+𐀳𐀃𐀂 te-o-i  θεοίς   god
+𐀳𐀃𐀍 te-o-jo θεοίο   god
+𐀳𐀃𐀍 te-o-jo θεός    god
+
 
 𓊹 banner in 𒁍 béʳ in #bārû 𒈧𒋗𒁍𒁍 
 

@@ -272,3 +272,7 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒃲𒄑𒌆𒋼𒀀𒁺  azlaggalₓ(|GAL.GIŠ.TUG₂ .TE.A.DU|)  azlaggal
 
 𒍠 ZA₃ 𒈨𒍠 zà.mi frequent in [[Proto-Cuneiform]]
+
+𐀄𐀡 ᵍu-po ˢu-po sub под pod "under" 
+
+𐀵𐀭  to-sa τόσαι such

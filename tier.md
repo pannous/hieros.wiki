@@ -13,6 +13,10 @@
 𔗈 Tiere ⇔ 𔖸 three 3 tarris@Luwian  
 [[𒅔]] gir12 𒁽 𒁽 gir²	𒉾 gilim2 𓂧𓂋𓄛 ćir "Tier" animal animate:  
 
+[[𒁰]] DARA3 ⇔ [[𒁯]] DAR3 ⇔ 𒁱 DARA4 ⇔ 𓂧 𓈙 𓂋 Rotwild  [[𓃴]] [[𓄛]] deer  
+
+𒁰 <> 𒄊 <> 𒊊 󳧖 𓃬 𓃮
+
 𒁲 DI ≈ drome in dromedar 🐫 𒁲𒁉𒀉	ti-bi-id тибе tibe > deve "camel"(toe)
 𒁲 DI < 𓎁 𓊄 zieh #zj "go"
 

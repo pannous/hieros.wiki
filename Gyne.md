@@ -1,5 +1,8 @@
 # gyne PIE gʷḗn queen
 
+𐀓𐀙𐀊		ku-na-ja	γυναία "woman"
+𐀓𐀙𐀑𐀯	ku-na-ki-si	γυναιξί
+
 𒃽 ugunu₂ 'gyne "lady; mistress, proprietress"
 
 [[gene]] [[genesis]] [[ge]][[nu]] [[genie]]  

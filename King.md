@@ -24,6 +24,10 @@ Early names for this title are:
 [[Šar]] [[Shar]] shartan [[sultan]], reflected in [[zar]], xerces and caesar 𒌋𒌋  
 
 sunki-me  "Königtum"  < sunki-  "König" •cun'ki
+ƒunki:
+
+𐀷𐀙𐀏𐀵  wa-na-ka-to Fανάκτει  Phoenix wanax wanax, king,leader aristocrat
+𐀷𐀙𐀭   wa-na-sa    Fάνασσα Phoenicia Φάνης Phánēs Vanessa Venus queen
 
 # [[PRO]]… Führer Basil
 𒁈 BARA2, barag = [423x] ruler, king; dais, seat; [52x] sack; a part of an animal's body; [7x] mix  

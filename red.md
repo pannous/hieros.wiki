@@ -139,3 +139,12 @@ To understand the [[Etruscan]]s (𐌓𐌀𐌔𐌍𐌀 Rasna 𐌓𐌀𐌔𐌄𐌍
 ⲧⲱⲣϣ Τυρσηνοί Tyrsenoi Τυῤῥηνοί Tyrrhenian 𐌓𐌀𐌔𐌍𐌀 Rasna rose [[red]]
 𐌊𐌓𐌏𐌖𐌄 krove "blood" 𓍘 𓅓 𓋴 𓏞 kırmızı 𓍿 𓅓 𓋴 𓏞 crimson [[red]] 𓏏 𓅓 𓋴 𓏞 𓏜 *tyrmis 𓏏 𓄟 𓋴 𓏞 𓏜 
 𓂧 𓈙 𓂋 𓅟 | red | <> 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ˢερυθρό 🔴 [[red]] 𓅂 ≈ 𓅟 tara tyr
+
+
+
+𓃴 𔑳𔑴  da'roe da'reh ru@Anatolian
+DARA3	𒁰 𐀁𐀬𐀲𐀨	e-ru-ta-ra ἐρυθρός eruthrós “red” "deer"
+DARA4	𒁱  𐀁𐀬𐀲𐀨	e-ru-ta-ra ἐρυθρός eruthrós “red” "deer"
+
+𐀁𐀫𐀞𐀐𐀊	e-ro-pa-ke-ja	ελλοφάγεια		game (hunting) φάγεια Fänger ≈ Packer
+𐀁𐀫𐀞𐀐𐀲	e-ro-pa-ke-ta	ελλοφαγέτας		(deer) hunter (ελλός= young deer)

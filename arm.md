@@ -1,13 +1,15 @@
 𓂝 𓂞 𓂡 𓂠 𓂦 𓂟 𓂤 𓂢  
 
+[[𓂝]] [[𒁕]]
 [[𓂝]] [[𒀉]]  Letter Á AR Arm 𐌰𐍂𐌼𐍃 अस aṃs 𒀀[[𒄷]] ע aḫu, áhi meaning: arm [𓂝](𓂝) < μάρη márē brachiom  
-[[𓂞]] [[𒁕]] ⇔ [[𓏙]]𓂝 DA DAR DON IDUM idû [[𓂧]] دست даст dast! [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
+[[𓂡]] [[𒀉]] ϣⲱⲃϣ šōbš 𒀉 ≈ 𒁕 𒐑 š+abs šōbš < 𒆏 GÙB 
+[[𓂡]] [[𒆏]] GÙB GUB3 𓎼 𓃀 𓅡 GAB₂ (left) arm  𐀂-𐀠-𐀀 ᵍy-pi-a •gypia "arm" •Geberhand
+[[𓂞]] [[𒁕]] DA [[𓏙]]𓂝  DAR DON IDUM idû [[𓂧]] دست даст dast! [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
 [[𓂞]] [[𒁕]]  دراع derāʿ ذراع durā [[dura]] ذِرَاع ḏirāʿ direction ܕܪܥܢܐ draʿnā dar-reichen זרוע zró‘a throw  
 [[𓂞]] [[𒁕]] 𐤉 yōd [idû](do) 又 YAD 𒄿𒁺 	i-du yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
 [[𓂞]] [[𓏙]] 	թև tʿew ⇔ [[top]]  
 [[𓂡]] [[𒀉]] ⇔ 𓋴𓂝 ⋍ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši 𒄿𒁺  
 [[𓂡]] [[𒀉]] ϣⲱⲃϣ šōbš s'[[opus]]  
-[[𓂡]] [[𒀉]] ϣⲱⲃϣ šōbš < gub
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du [[side]] [[shoulder]], arm  
 [[𓂠]] ⋍ 𓂋𓂝 [[𓏌]]𓂝 reach, reich, carry 𓂋[𓂞](𓂞) [[𒂵]] GA  又 YAD 𓂞 ⋍ 及 jí  
 [[𓂠]] ⋍ 𓂠𓏏𓉐 (trans)port bare offer  

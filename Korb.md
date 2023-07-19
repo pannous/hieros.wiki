@@ -11,6 +11,8 @@
 [[𒄒]] kib 𐀏𐀡 ka-po καρπός karpós 𓂧 𓄿 𓃀 •cheirbe "grape" ⇔ korb  
 [[𒆠]] KIᴿBIT in 𒆡 Kürbis curbitus cucurbita चिर्भट cirbhaṭa (melon) <> Korb corbis “basket” corbīta “vessel”
 
+𐀵-𐀞	to-pa	τάρπη	basket … tarp > korb ?
+
 𓈎 𓂋 𓆑 𓋳 bag KORB ⇔  
 
 𓐍 cratis crātis  wickerwork, bundle of brush, fascine, hurdle  

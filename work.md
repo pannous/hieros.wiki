@@ -2,9 +2,17 @@
 
 [[𓂓]] •dvrkar / kvrkar  
 
-𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ  
+𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ Bücker Buckler buttler 
 𓅡 𓎡 𓀀 | servant | Pflücker 𒌴 ur₄ 𒄯 ḪAR harvest "to pluck; to harvest" <> Plackerei
 𓅡 𓎡 𓂡 | WORK, work (for someone), pay taxes, work (horses), carry out (a task), enslave |  
+𓅡 𓎡 𓂡 -ficiar -fector -factor @ factory
+
+# work force @ factory
+𐀺𐀒 	woʳko Fοργός Werker worker "maker"  
+𐀁𐀸  e-we  έFει effect
+𐀺𐀽𐀤	wo-ze(qe)	Fόρζει *Fόρκyω > όργω > έργω		to work
+𐀺𐀿	wo-zo	Fόρζων		working
+
 
 𒁓𒊭𒉡 	bur-ša-nu Burschen  
 𒁓𒊭𒉡 	servant  
@@ -68,3 +76,12 @@ lipa-me   "Dienst"    < lipa-   "Diener" √labor
 𓊡 layar ⲗⲁⲩⲟ #lauo (sic)  
 
 𓁹 𒅆 work @ bench  
+
+𐀐𐀨𐀕𐀄	ke-ra-me-u	κεραμεύς ceramic	potter
+𐀐𐀨𐀁𐀸	ke-ra-e-we  κεραέFει κεραεύς Horn worker 
+
+𐀁𐀸 e-we  έFει 
+
+
+𐀀𐀢𐀒 𐀺𐀒	aᵐpu-ko wo-ko	αμπυκο Fοργός		maker of ‘ampykes’
+𐀁𐀵 𐀺𐀒 eⁿto-woʳko	εντοσ Fοργοί	‘inside workers’

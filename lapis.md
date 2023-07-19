@@ -18,6 +18,10 @@ Lapis lazuli
 𒊌 𒉡  uq-nu | lapis lazuli | < •aquarny > asurⁿ ⇔ azureⁿ blue  (see 𒊌 for R component)  
 𒊌 𒉡  uq-nu | lapis lazuli | 𐎛𐎖𐎐𐎜 ỉqnủ  𒂟 𒍝 𒆳  NA4.ZA.GÌN  
 
+𐀓𐀷𐀜 ku-wa-no  κύFανος > κύανος    gemstone  ( lapis lazuli )
+𐀓𐀷𐀜 ku-wa-no < kusbano 𓐍 𓊃 𓃀 𓂧
+𐀓𐀷𐀜 ku-wa-no ukuano 𐎛 𐎖 𐎐𐎜 ỉqunu ỉqnủ
+
 # [[phono-semantic-matching]]
 
 La piece l'azure  

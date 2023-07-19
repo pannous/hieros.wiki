@@ -13,6 +13,8 @@
 𓏛 𓏏 𓏤 | book | διψάρα dipsára “writing-tablet; piece of leather” 𒋢! Mycenaean Greek 𐀇𐁇𐀨 di-pte-ra  
 
 
+𓆓 𓎛 𓂋 𓄛  qvhrino > Fρινός	𐀹𐀪𐀜	 wi-ri-no	leather 𐀹𐀪𐀚𐀍, 𐀹𐀪𐀚𐀃 leathern
+𓆓 𓎛 𓂋 𓄛  de'rino  ⇔ ῥινός  skin of man and animal
 
 
 𒀸𒅗𒁍 	aš-ka-pu  

@@ -10,6 +10,8 @@
 
 𒀭𐏓𒐊 Phoenitian ≈ 𐏓𒐊 Phüniᶠten 5+10 Fünfzehn 𓎆𓏾 fifteen vijftien 𓋹 Panj.dah …
 
+𐀷 𐀙𐀭 wa-na-sa Fάνασσα Phoenicia Φάνης Phánēs Vanessa Venus "queen"
+
 𜎯𜐪𜏌𜏵 Pinikir "Venus" = ᵛInanna  
 𒑙 𒉈 𒄀 𒌷 pi2-ne-ki-ri2 Pinekiri https://en.wikipedia.org/wiki/Pinikir  orthography??  
 𒁉 𒉈 𒄀 𒌷  … Pinekir Pinikir Pinigir Pirengir and Parakaras in this form also in Hurrian Anatolia !  

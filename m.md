@@ -12,6 +12,8 @@
 [[𓏠]] [[main]]
 [[𒈹]] M mim₂
 
+m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
+
 𐤌 	Mem 	mēm 	water 	m [m] 	𓈖 	מם 	ܡ 	ﻡ 	𐩣 	መ 	Μμ 	Mm 	Мм 𐎎𐎍 meri@Ugarit  
 𒈨  
 𐎶

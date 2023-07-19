@@ -6,6 +6,9 @@
 
 [[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]]  
 
+w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo   Ϝ ϝ wau 
+W- 𐘮 WA 𐘽•WR 𐘣 WI _ WO / WU  
+
 [[𓌉]] white > letter [waw](https://en.wikipedia.org/wiki/W) 𓎘 𓎗 Y 𐤅 ו 𐡅 V vs Y 𐩺	YODH vs P ᚹ ƿ vs 𓏲 ﻭ ܘ 𐩥 vs qoph 𓎗 𐩤  
 
 IPA Pronunciations /w/ /ʊ/ /β/ /ʋ/ /v/ /ɔ/  

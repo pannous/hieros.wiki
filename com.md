@@ -26,6 +26,10 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓎨]] #ḫnt < con… 𓎨 bnt/knt Kante •bant / •knot ⇔ [[contra]] !  
 [[𓄡]] šekjam kom @ Persia
 
+𓎛𓈖𓂝 #hna ḫna ξύν! con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
+
+𐀐𐀐𐀕𐀙	ke-ke-me-na	κεκειμένα common
+
 ⚠️ Careful ⚠ [[com]] > con… here may just be a common prefix of a more complicated word.  
 
 𓊃 𓏠 𓈖 𓏛 | allied | zusammen ⇔ cement : firm  

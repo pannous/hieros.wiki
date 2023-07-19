@@ -2,6 +2,8 @@
 
 𔕊 #throne 𐙪 ⇔ 𓇯 𔕒 𔕓 𔕋𔕌𔕍𔕎  ?  
 
+𐀵 𐀜 𐀤 toʳno(qe)  θόρνος (>θρόνος) throne, chair
+
 𒇯 DU₆ dais TI throne 𔖕 𔖔 𔑢 𓊌 #di'u 𒀭
 
 𓊨 𓏏 𓉐 | seat, throne, place, grounds (of house), department, office, storehouse, position, rank of official |  
