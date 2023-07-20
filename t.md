@@ -1,6 +1,6 @@
 𓏏 t ţ ț ƫ tz ŧ δ Þ ʧ  
 
-𓍿 tc 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
+𓍿 tc 𐘳 TA 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
 
 
 [[𓏏]] tarıg "bread" > Teig, dough  

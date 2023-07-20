@@ -33,6 +33,7 @@ Linear A sits firmly in the context of contemporary writing systems:
 𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B	 ( Mesopotamian, Aegean…, Ugaritic, [[Anatolian]] [[Elamite]] ) 
 
 The semantics can often be explained much earlier than the phonetics or the underlying language.
+Many animal [[gender]] series are identical to [[Linear-B]] :
 
 𐚲 𐜶 vs 𐙼 vs 
 𐙄  hog   
@@ -40,11 +41,12 @@ The semantics can often be explained much earlier than the phonetics or the unde
 𐂊  SAU  die Sau  𓆄 𓅱 𓃟 shoat 𒋰𒋾𒆲 #šahītu 𓃟 𓏏 sod 𓁣 sog gilt    
 𐂋  ESAU der Eber 𓇋 𓊪 𓎛 𓃟 boar pig pork [[bull]] 𒋚 SHUBUR / ŠUBUR > εber
 
-
+The [dictionary](https://github.com/pannous/hieros/blob/master/dicts/Linear-A.tsv) gives very little to work with https://lineara.xyz/ but the entries on top are:
 𐘇𐘬 	 AⁿDU	andu andro 𐀪
-𐘇𐘳𐘚𐙕𐘮𐘱 AⁿTA HI-𐙕-WA anta hierwa ( 𐘚 𐀂 ἱερεύς ἱερός ἅγιος ὑγιός hágio hugió 𓎛 𓂓 𓄿 𓀁 𓏪 𓋾 )
+𐘾𐘂 	 KA-PA	𐀏𐀡 ka-po καρπός karpós	"fruit"
 𐘻𐘯𐘃 	 MI-NU-TE minute ≈ manu 𐘻 established as hand
 𐘂𐘳𐘗 	 PA-TA-NE	potane <> 𐀡𐀴𐀛𐀊 πότνια potinia 'mistress'
+𐘇𐘳𐘚𐙕𐘮𐘱 AⁿTA HI-𐙕-WA anta hierwa ( 𐘚 𐀂 ἱερεύς ἱερός ἅγιος ὑγιός hágio hugió 𓎛 𓂓 𓄿 𓀁 𓏪 𓋾 )
 
 U+1060x 	𐘁 	𐘂 	𐘃 	𐘄 		𐘅 		𐘆 	𐘇 	𐘈 	𐘉 	𐘊 	𐘋 	𐘌 	𐘍 	𐘎 	𐙫
 U+1061x 	𐘐 	𐘑 	𐘒 	𐘓 	𐘔 	𐘕 	𐘖 	𐘗 	𐘘 	𐘙 	𐘚 	𐘛 	𐘜 	𐘝 	𐘞 	𐘟
@@ -73,6 +75,7 @@ U+1076x 	𐝠 	𐝡 	𐝢 	𐝣 	𐝤 	𐝥 	𐝦 	𐝧
 𐚰
 
 Refinements:
+𐙗 ≈ 𐂒 CYP cyperus looks much like the Linear-B form 𐂒 not 𐙗 
 𐙭 ≈ 𓄡 / 𓏇 180° with two strikes and line below
 𐙀 ≈ 𓄡 / 𓏇 180° with two strikes and line below
 𐙊 •NY •NÆ 𐀙 NA 𒉌 ni ligature 𐀙 二𐘞 ni.SA 𐙊 二𐘙 ni.re 二𐘤 ni•ku nike
@@ -317,7 +320,7 @@ Signs of interest:
 
 
 Countables (signs appearing distinctly before numbers, after a word) :
-𐙗 CYP
+𐙗 ≈ 𐂒 CYP
 𐙉 GRA <> 𐘌 QA
 𐝃𐝉
 𐘁
@@ -372,6 +375,7 @@ Prefix
 # Special
 𐁕 <> 𐁆	PU2 phish ⋍ Ψ ψ psi  
 𐚄 𔔓 	kī₄ court of cobra 𐚄 𓆑 𔔓 𓆓𓆕𓆔𓆘𓇴 
+𐂒 CYP	*126 
 
 # Signs explained
 𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]
@@ -381,6 +385,8 @@ Prefix
 
 𐘸 KI 𐀑 ki 𐘍·𐚠 <> 𓋹 𓈖 𓐍  𐘹 TU 
 
+# Speculation
+𐘱𐘞 	 JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'
 
 𐘁 𐘂 𐘃 𐘄 𐘅 	𐘆 𐘇 𐘈 𐘉 𐘊 𐘋 𐘌 𐘍 𐘎 𐙫
 𐘐 𐘑 𐘒 𐘓 𐘔 𐘕 𐘖 𐘗 𐘘 𐘙 𐘚 𐘛 𐘜 𐘝 𐘞 𐘟

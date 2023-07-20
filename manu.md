@@ -15,6 +15,8 @@
 𒈨𒂠			me'še₃	  meše	 where to? ‘mwo zu’
 𒈨𒋫 		me-ta 		meta  	whence? (since) when?
 
+𐘻𐘯𐘃 	 MI-NU-TE minute ≈ manu 𐘻 esteblished as hand
+
 
 𓄣 𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan 𒈨𒄿𒉡 mì-i-nu mīnu [[manner]] comment "how?"  
 

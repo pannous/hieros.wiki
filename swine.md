@@ -2,7 +2,7 @@
 
 
 𐙄   
-𐁂	AU   das Schwein hog [[swine]]  
+𐁂	AU   das Schwein •hog [[swine]]  
 𐂊	SAU  die Sau 𓁣 sod sog gilt  
 𐂋	ESAU der Eber boar pig pork [[bull]]
 

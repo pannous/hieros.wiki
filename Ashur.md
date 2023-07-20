@@ -10,6 +10,8 @@
 
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
 
+# 𓂀
+𐘱𐘞   JA-SA Yasser Yasir 𐘇 𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'
 
 # Syria Assyria
 Subartu Azuḥinum
