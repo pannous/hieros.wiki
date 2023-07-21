@@ -2,7 +2,7 @@
 
 𓂓 ≠ 𓊖 “Kar” is likely the most recognisable international sign cluster in the age of urbanization and syllabic writing from the 4th millennium BC. It combines a wonderword with a kind of wondersign, akin to the spread of alphabets throughout many cultures:  
 
-𒆳 kur кайа 𒆠 ki 𔗜 ku 𜐺	KU 𐘾 ka 𐀏 KA 𑁣 керла 𔕆 •KAR 𔕈 KA 𔕇 𐀤 𐘿 QE Ⱆ Uku 𒉽 KUR₂ 𒄯 Ḫar 𓊖 [1] 𒃸 kár 𒃼 gar  
+𒆳 kur кайа 𒆠 ki 𔗜 ku 𜐺	KU 𐘾 ka 𐀏 KA 𑁣 керла 𔕆 •KAR 𔕈 KA 𔕇 𐀤 𐘿 QE 𐊨 ʘ q /kʷ/ Ⱆ Uku 𒉽 KUR₂ 𒄯 Ḫar 𓊖 [1] 𒃸 kár 𒃼 gar  
 𓏓 𓊖 𜰸 𜰴 𒆠 perfect continuum in [[Indus]] script, though its value so far is unproven.  
 
 It combines two similar sounding concepts, Kreuz and Kreis ([[cross]] and [[circle]]) or Kreuz and Karos (cross and squares) into a very persistant phonetic and logographic unit of "KAR".  
@@ -17,7 +17,7 @@ Representatives of Kar can have all vowels a,e,i,o,u,…, so labeling this clust
 
 Representatives of Kar are visible in near all logographich systems.  
 
-𒆳 kur 𒆠 ki 𔗜 ku 𜐺	KU 𐘾 ka 𐀏 KA 𑁣 керла 𔕆 •KAR 𔕈 KA 𔕇 𐀤 𐘿 QE 𒉽 KUR₂ 𒄯 Ḫar 𓊖 [1] 𜐺 口 kǒu => 国 국 guk  
+𒆳 kur 𒆠 ki 𔗜 ku 𜐺	KU 𐘾 ka 𐀏 KA 𑁣 керла 𔕆 •KAR 𔕈 KA 𔕇 𐀤 𐘿 QE 𐊨 ʘ q 𒉽 KUR₂ 𒄯 Ḫar 𓊖 [1] 𜐺 口 kǒu => 国 국 guk  
 
 The phonetic R 𔖱 of 𔕆 KAR is often omitted in syllabic practice, reduced to 𔕈 KA, just as only the 'be' of beta (β) is used in alphabetic usage.  
 

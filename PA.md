@@ -1,6 +1,8 @@
 𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B	 ( Mesopotamian, Aegean…, Ugaritic)  
 
-𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú  
+𒉺 PA 𐝀 part ⅙
+
+𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú  𐘰 PA₃ 𐁖 
 
 𓊪 𒇥 PÚ
 

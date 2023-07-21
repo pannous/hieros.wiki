@@ -8,6 +8,9 @@
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ ⲁⲣⲓ [[faire]] > [[re]]-… [[ⲉⲣ]]- er-… ver… [faire](causative)  
 𓁹 ⲉⲣ faire ubiquitous coptic particle / prefix / half-verb [[be]]  
 
+𐀸𐀭	weʳsa Fεσσα √faire werk [[work]] [[make]]
+𐀁𐀸  e-weʳ  έFει effort
+
 
 𔖿 𔗬 -nuwa <> 𓊪 𓋴 𓆓 pose'don  «put into place» 'causative' suffix
 

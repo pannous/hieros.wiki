@@ -4,7 +4,15 @@
 
 𒄃 GE16 𒄀 GI 𒄃 GE "geometry" #qaštu  
 
+𒂊 ≈ 𐀁 ᵍE 
+
 [[𒂊]] ᵍe ʱe ᵏe ᵞe' [[a']] > 𓋴 causative  
+
+[[𐀁]] ᵍE 
+
+𐀁𐀩𐀄𐀳𐀨	ᵍe-re-u-te-ra	ελευθέρα	gelivtere geleutere deliver @ Goth Liberty
+
+𐀁𐀄𐀐𐀵𐀤	e-u-ke-to-qe	εύχετοι	gewünschtes	(he/she) wishes
 
 [[𒄀]] GI 𒄃 GE "geometry" #qaštu
 
@@ -21,6 +29,8 @@
 𐌲𐌰- GA- 𓄿- A- [[Hero]] [[ה]] ha article prefix? 𓎼𓄿- ?  
 
 [[go]] 𐌲𐌰- 𐍅𐌰- გა- ga- 𓋴𓏲- oku- 𓌴- [[𓁹]]- 𓌴𓁹- verb prefix  
+
+-𐌾𐌰 𐌾𐌰𐌽 𐌾𐌰𐌽𐌳𐍃 𐌾𐌿𐍃 𐌾𐌹𐍃 𐌲𐍃 𐌳𐍃 𐌺𐌴𐌹𐌽𐍃
 
 𒄀 𒂵 different spellings :  
 

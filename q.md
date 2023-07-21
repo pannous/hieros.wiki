@@ -7,6 +7,9 @@
 [𓆓](𓆓) dqju ?  
 [[क]]  
 
+Q- ᑫ-  𐘌 QA 𐘿 QE 𐘏 QI 𐙴 •QO / QU    	q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo  
+
+
 Q was a complex sound now simplified to C/K:  
 ტკივილი tˀkˀivili  Qual (pain)  
 

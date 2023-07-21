@@ -3,9 +3,11 @@
 [[𓏠]] garment [[𓋳]]  
 [[𓁷]] Mensch ⇔ منشان menšēn “because” ⇔ ment  
 [[𓄣]]𓏤 mind ⇔ heart  
+[[𓂞]] 𐀆𐀈𐀕𐀙 δεδομένα [[manu]] <> manner 
 [[𓅡]] | stork, soul | 𒀀𒊩𒄷 amun{bird}  amiamoko ( 𒄷 KU ʔak )  
 [[𒎌]] -ment in 𒉌𒎌 ointment
 [[𒉆]] nam -[[ment]] [[reverse]]
+
 
 𓄣 𓏤 -ment adjective suffix  
 𓄣𓏤 -ment -𐌼𐌿𐌽𐌹 ⇔ •[umni](https://en.wiktionary.org/wiki/-%F0%90%8C%BC%F0%90%8C%BF%F0%90%8C%BD%F0%90%8C%B9#Gothic) -𐌿𐌱𐌽𐌹 -ubni lieben ♡ 𓄣 -ung  
@@ -17,6 +19,8 @@
 𓅓 𓂟 , 𓅓 𓂝 ምን  min ምንት mənt “what”  
 
 ment > mes > 𒌆	umuš (fore)thought, plan(ning); understanding; instruction; consideration, sagacity #ţēmu 
+
+𐀐𐀐𐀕𐀙	ke-ke-me-na	κεκειμένα	conco'manner koko'ment co'common "common"
 
 # memo memno mnemonic ment
 𓂟 𓈖 𓅘 𓎛 𓇱 = 𓏠 𓈖 𓎛 𓈒 𓏥 | wax | मोम momⁿ موم мом մոմ 蜜蜡  

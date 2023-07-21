@@ -13,6 +13,7 @@
 𒌇𒆠𒈨 tuk-ki-me "wool"  тик- tik "sew"  
 𒌇𒈾   tuk-na   "wool"@Elamite  
 𒌆 ᵗazlag₂ Takelage
+𓌦 𓂝 | close (net) | 𐀆𐀓𐀶 δεκτυ "net" 𓍵 𓈖 𓏳 𓋥 
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓋳 Totentuch shroud textile?  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Tayt, the goddess of weaving  
 𓏏 𓍔 𓄿 𓇋 𓇋 𓏏 𓆗 Habetrot (English goddess of weaving) Tatsuta-Hime (Japan)  

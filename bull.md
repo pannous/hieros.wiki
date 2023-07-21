@@ -81,3 +81,5 @@ Complete reduction in alphabets
 𒀫 būru [[𓃒]] [[𓃓]] par [[bull]] 
 𒀫 būru [[𓃔]] borjú 𓃀 𓎛 𓊃 𓄑 𓃔 "calf" 𐎓𐎂𐎍 ʿglᵇ ) born = son, “descendant”  
 𒀫 būru µbar AMAR [[𓃚]] [[𓃔]] [[𓃘]] [[𓃗]] Χίμαιρα [[𓃶]] > heir  
+
+𐀄 amar 𐀕 ≈ 𓌹 𓂋 ≈ 𒀫 ≈ 𓌻 𓂋 𓂺 𓃓 Amar būru "fighting bull"

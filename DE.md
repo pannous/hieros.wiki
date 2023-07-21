@@ -9,7 +9,7 @@ DE6 𒁺 RE₆
 
 d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 
-genetive/possessive marker de [[的]] [[𐀆]]  (e.g. cul-de-sac)  
+genetive/possessive marker de [[的]] [[𐀆]] "of" (e.g. cul-de-sac)
 
 𒁕 DA (compound verb verbal element) 
 
@@ -30,3 +30,5 @@ dela del 'el 𐤋 ל
 
 𐀁𐀠	 e-pi			επί	ˢepi < super	towards/on top
 𐀁𐀠𐀤	 e-pi-qe	επί	καί						towards/on top of <> δέ "de" 
+
+𐀅𐁆𐀪𐀵𐀍	daˡpu₂-riⁿ-to-jo	δαφυρίνθοιο > λαβύρινθος	ᵈᵉlabyrinth  [[α]] [[de]] 

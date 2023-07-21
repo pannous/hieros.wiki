@@ -1,5 +1,8 @@
 see [[metal]]s  
 
+𐀏𐀒	ka-ko	χαλκός	chalkos	copper
+𐀏𐀐𐀊𐀠	ka-ke-ja-piʳ	χαλ'κείαφιʳ 𒆬 KU₃'copper!	
+
 𒄘𒁇	gu₂bar (copper) metal ingot 2. [[cup]] 3. a measure
 
 [[𒆬]] KU₃ Erz 𒍏 +𒆬=𒍐  (𒆬> 𒌋 )  

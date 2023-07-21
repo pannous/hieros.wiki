@@ -23,6 +23,13 @@
 [[𒌉]] DUMU Tom توم tōm in 𒌉𒋰 Θωμᾶς توأم tawʔam تَوْأَم tawʔam תאמא "twin"
 [[𒀭]] dingir •Twinger <> andro [[𓊹]] #nTr
 
+𐁄	dwo	δFο	> δυο	two [[2]]
+𐁄𐀍	dwo-jo δυFό zwei
+𐀉𐀺	du-wo δύο  two
+𐀉𐀺𐀄𐀠	du-wo-u-pi	δυFούπι (δύο)		consisting of two  (see also ‘dwo’)
+𐀇𐀹𐀊  di-wi-ja δFιά dvia in 𐀇𐀹𐀊𐀕𐀫	di-wi-ja-me-ro	δFιάμερον (>διήμερον)		two day period
+
+
 𒅆𒈾 	ši-na •zwin שני shnai  
 𒅆𒈾 	SIG₇-na™ second  
 𒅆𒈾 	two  

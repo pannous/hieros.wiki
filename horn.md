@@ -6,6 +6,8 @@
 
 𓈎 𓋴 𓌟  •qag ⇔  
 
+𐀐𐀨𐀁𐀸	ke-ra-e-we κεραέFει κεραεύς		horn worker
+
 玨 ≈ 羊羊 ≈ 玉玉 kak kˠʌk̚ gok giác jades!? "corner, horn" ⇔ 斑 琵 琶 ban bone …  
 
 [[𓄙]] carn खुर khur ក្រចក krɑcɑɑk K(Hufe) 𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость ჩლიქი  

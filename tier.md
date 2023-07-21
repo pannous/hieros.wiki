@@ -1,10 +1,11 @@
 𓅂 𓄛 𓄜 
 𓂧 𓂋 𓄛  
-[[𓃒]] Taur  
 [[𓄜]] ≈ 𒌉 TUR Tochter in 𒍖𒌉 [[duck]]
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
 [[𓄜]] tail  [𓄛](𓄛) 𒌋𒌋𒌆𒇻   man-tul-lu vs  
 [[𓅂]] tyw® طير ṭīr 𒋻𒊒 tar-ru < πTier ptero [[𓆃]] [🐦 bird](bird) madár  
+[[𓃒]] Taur <> 𓌻 𓂋 𓂺 𓃓 | fighting bull | 𒀫 amar 
+[[𓌻]] TAUR <> tear [[tie]] 𓌻 𓂋 𓍢 𓂡  amarrar "bind"
 [[𓆞]] #xa® чӏара	çʼərə  
 [[☽]] 𐌕𐌉𐌖𐌓 tiur տարի tari [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 [[𓂧]] deri (animal); ham (human) “skin”  

@@ -204,3 +204,5 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 
 ypsilon epsilon
 stumm stimmhaft
+
+𐀐𐀫𐀯	ke-ro-si	γεροσ geros <> 𐀒𐀺	ko-wo	κόρFος > κούρος	kouros	young man

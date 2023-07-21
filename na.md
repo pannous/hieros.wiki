@@ -2,6 +2,10 @@
 
 # na 𒈾 𓇑 ≠ 𓇓
 
+N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐙊•NO 𐘯 NU  
+n- 𐀙 na 𐀚 ne 𐀛 ni 𐀜 no 𐀝 nu  
+n- 𐠙 na	𐠚 ne	𐠛 ni 	𐠜 no 	𐠝 nu  
+
 [[Article]] [[𓇑]] na 那 أَنَّ ʾanna ⇔ [[∃]] 𓇋𓏲 ien إنّه ʔinno  
 
 [[𒈾]]   NA  

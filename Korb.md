@@ -8,8 +8,11 @@
 [[𒂷]] [[𒋃]] GÁ.rib 𒄀𒂷 Korb #bisaĝ "basket"  
 [[𐜵]] basket  󴛊 󴢏 󴞏 󴞐 󴢐 󴢎 󴞍  
 [[𓐎]]  
+[[𓊭]] 𐀒𐀠𐀙	ko-pi-na	κοφίνα > κόφινος ‘coffin?’ (>κόφινος= basket) < Korben
 [[𒄒]] kib 𐀏𐀡 ka-po καρπός karpós 𓂧 𓄿 𓃀 •cheirbe "grape" ⇔ korb  
 [[𒆠]] KIᴿBIT in 𒆡 Kürbis curbitus cucurbita चिर्भट cirbhaṭa (melon) <> Korb corbis “basket” corbīta “vessel”
+
+
 
 𐀵-𐀞	to-pa	τάρπη	basket … tarp > korb ?
 

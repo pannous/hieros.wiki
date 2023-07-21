@@ -23,8 +23,6 @@
 𒋃 ≈ 𒋄 ≈ 𒂷 ≈ in 𒄀𒂷 GÁ.rib Korb #bisaĝ "basket"  
 
 
-
-
 𒄀𒉺𒅁𒁍 gisappu ≈ kosár ко́шык kóšyk κίστη kístē cistell Kiste ⇔  
 
 Korb корпа korpa korg کارو khaaro ὑριχός hurikhós koori  
@@ -34,6 +32,11 @@ Korb корпа korpa korg کارو khaaro ὑριχός hurikhós koori
 καλάθι kaláthi კალათა ḳalata cult > סַל sal  
 
 κάνιστρο kánistro kannestru canister kwàndō  
+
+# Korben > coffin
+
+𐀒𐀠𐀙	ko-pi-na	κοφίνα > κόφινος ‘coffin?’ (>κόφινος= basket)
+
 
 # xeno root
 𐍄𐌰𐌹𐌽𐌾𐍉 टोकरी ṭokrī ټوکرۍ  ṭokrᶕy, 𐍃𐍀𐍅𐍂𐌴𐌹𐌳𐌰 شکرۍ  škrǝy, څکی ckay, سوغځۍ suǧjə́y ⇔ סַל sal  𐍃𐌽𐍉𐍂𐌾𐍉 snōrjō Schnur?  

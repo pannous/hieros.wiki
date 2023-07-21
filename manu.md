@@ -1,7 +1,11 @@
+𐀗 moⁿ PIE *mon-u- manu- 
+
 𓂠 ma… ≈ 𓂟 [[manu]] manual ⇔ [[main]]  
 
 𓂠 ⋍ 𓅓 M :  
 𓂠 𓏏 𓁐  [[mother]]  
+
+𓂞 𐀆𐀈𐀕𐀙 δεδομένα <> manner [[ment]]
 
 𒂠 SUMUNX 𒋗 ≈ 𒍧 sum₅ 𒋗 ŠU.manuₓ 𓂠 𓂟 
 

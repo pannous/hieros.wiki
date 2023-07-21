@@ -6,6 +6,7 @@
 𐂊	SAU  die Sau 𓁣 sod sog gilt  
 𐂋	ESAU der Eber boar pig pork [[bull]]
 
+𐀯𐁀𐀫 si-a2-ro σίαλος fat hogs ⇔ 
 
 𒋚 ŠAH 𒂄 	šah₂ Sau  
 𒂄 	ŠUL suhlen! ↔ Sau 𒋚 ŠAḪUL 𓃟  

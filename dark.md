@@ -1,11 +1,14 @@
-# dark [[𓐍]] Grau ⇔ Kerker
+# dark [[𓐍]] gray ⇔ Kerker
 
 𒅤 𒅸 𒊝 #adāruᵏ دَاكِن dākin darkness
 
 dark < dreck < [[track]]  
 dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn  
 
-𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | kikilia!!  
+𐀐𐀨𐀜	 ke-ra-no	kara gray 	dark, black <> grün?
+𐀐𐀨𐀜	 ke-la-no	κελαινός kala klamm calm cool	dark, black
+
+𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | kikilia!! 
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | 𒂊𒌅𒌅 	ᵍe-ṭu-tu !  
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ⋍ σκοτία darkness ⋍ scοtia ! GR+++  
 𓋴 𓎡 𓎡 𓅱 𓇰 | darkness | ⇔ obscure  

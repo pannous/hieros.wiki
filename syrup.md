@@ -19,6 +19,8 @@
 𒊷 ŠAᵗ sweet  
 
 
+𐀁𐀨𐀺 ˢe-ra-wo ᵞerapho έλαιον  ˢolive / oil 
+
 𒋭 syrup  
 
 𓋴 𓅨 𓂋 | drink | absorb ش ر ب š-r-b !  

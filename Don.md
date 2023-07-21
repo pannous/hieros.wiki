@@ -1,5 +1,7 @@
 [[𓂡]] [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦   vs tend  
 
+𓂞 𐀇𐀈𐀯	di-do-si δίδονσι > δίδω dedicated donation dosis
+
 𓂧 𓅱 𓂡 √[[don]] (give, place) > [[do]]  
 
 天 𐀪 tiān theon deon don 𐀪 大 𐂀 人  𒀭 Dingir ≈ Tingir 天 tiān  

@@ -4,7 +4,10 @@ Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)
 
 [[𓐍]] gray ⋍ char-coal-black @ Turk (хура,кiр,kirli), Slavic(černý), Mongolian (хар), Japanese (黒 くろ kuro), Hindi काला kālā, Bantu (**[umu](µ)**kara)  
 
-𐀐𐀨𐀜 	ke-ra-no	κελαινός काला kālā "dark, black"
+𐀐𐀨𐀜	 ke-ra-no	kara gray "dark, black" <> grün?
+𐀐𐀨𐀜	 ke-la-no	κελαινός काला kālā klamm calm cool	"dark, black"
+
+
 
 𓎼 𓂋 𓎛 𓇰 | night | gray gloomy ⇔ dark khem ⇔ quiet  
 

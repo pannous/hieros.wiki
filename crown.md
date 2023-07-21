@@ -1,8 +1,11 @@
-𓈍 crown CROWN ⲭⲗⲟⲙ ⇔ circle Kranz 𓎝  
+𓈍 crown CROWN ⲭⲗⲟⲙ ⇔ circle Kranz 𓎝 ⇔ throne
 
 𓋑 𓋒 𓋓 𓋔 𓋖 𓋘 𓋙 𓋚 𓋛  
 󴘂 󴘃 󴘄 󴘅 󴘆 󴘇 󴘈 󴘉 󴘊 󴘋 󴘌 󴘍 󴘎 󴘏 󴘐 󴘑 󴘒 󴘓 󴘔 󴘕 󴘖 󴘗 󴘘 󴘙 󴘚 󴘛 󴘜 󴘝 󴘞 󴘟 󴘠  
 󴘡 󴘢 󴘣 󴘤 󴘥 󴘦 󴘧 󴘨 󴘩 󴘪 󴘫 󴘬 󴘭 󴘮 󴘯 󴘰 󴘱 󴘲 󴘳 󴘴 󴘵 󴘶 󴘷 󴘸 󴘹 󴘺 󴘻 󴘼 󴘽 󴘾 󴘿 󴙀 󴙁 󴙂 󴙃 󴙄 󴙅 󴙆 󴙇 󴙈 󴙉 󴙊 󴙋 󴙌 󴙍  
+
+𐀒𐀫𐀜𐀸𐀭 ko-ro-no-we-sa  κορωνόFεσσα (κορωνός  •curve •crook •crown   (pot decoration)‘ko-ro-nο-’ like: (κορωνός= curved,crooked/κορώνη= sea-crow
+
 
 war crown see Mars  
 
@@ -17,10 +20,20 @@ Uraeus – Rearing Cobra
 𓋖 Pschent, Greek ψχεντ, Egyptian sḫm.tỉ, sekhemti (double crown) 	deshret and hedjet; uraeus and vulture 	pharaohs, and their Horus  
 
 
+𒋦 suhurᵒⁿ ≈ crown, canopy; tuft, plume; crown (of a tree)  
+𒄗 suhʳᵒⁿ ≈ crown
+𒈹 suh₁₀ crown
+
 # double crown
 𒄗 𒄖𒄖 confuse 
 𒄗 sah₄ στέφανος stéphanos ( binary )
-𒄗 διάδημα diádēma титэм titem കിരീടം kirīṭaṁ
+𒄗 διάδημα diádēma титэм titem കിരീടം kirīṭaṁ tiara
+
+𒃞 GA₂×ME+EN 𒇘𒂗 men₄ 𓋳 garment #agû “men” tiara, type of crown
+
+𒃲 crown in 𒈗 lugal  𒃲 𒇽  
+
+𒃲𒌺;𒆥𒃲 crown grandee; crown authority over land
 
 𓋙 Khepresh (blue crown or war crown) uraeus 	New Kingdom pharaohs in battle and ceremonies  
 
@@ -34,7 +47,14 @@ Uraeus – Rearing Cobra
 
 𒂇 𒂆  aga aga₃ᵒⁿ  "tiara, crown" #agûʳ.ᵒⁿ a crown  
 
+𒀀𒄖   a-guʳᵒⁿ  crown, flood, tiara, wall, wave !?  
+
 𒈦𒄘𒃼 ring crown dalla dallagù ≈ թագ tʿag tac таж taj تَاج tāj тид tid  ዘውድ zäwd cepter  #kamkammatu 
+
+# crown ≈ throne
+
+𒄘𒂗  gu₂en guʳen throne room, assembly room <> 𒈦𒄘𒃼
+
 
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s  
@@ -54,9 +74,6 @@ Uraeus – Rearing Cobra
 
 𓈖 𓏏 𓋔 | Crown | עֲטָרָה ⁿatará Tora ⇔ attire √trag >  
 Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž  
-
-
-𒀀𒄖 	a-gu  crown, flood, tiara, wall, wave !?  
 
 
 

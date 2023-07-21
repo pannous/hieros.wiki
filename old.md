@@ -9,6 +9,8 @@
 TUR GAL  
 young and old  
 
+𐀐𐀫𐀯𐀊    ke-ro-si-ja γερονσία (>γερουσία)        council of elders (‘court, senate’)
+
 # [[gero]] ⇔ [[great]]
 γηραιός gero кәрі kärı ծեր cer garry карт qart qa-ra@Elamite ⇔  كَبير kabīr  
 Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  

@@ -9,7 +9,7 @@
 [[𒅆]] IGI / 𒅆 ŠI 𒅊 si12 çım see 𜏌 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 ki  
 [[𒅇]] auch 𔗜 ku 𒆠 ki que “and” [[𒌋]]  
 [[𒋾]] TI  tawi- tāwīs [[2]]eye [[dual]]@Luwian  
-[[𐀊]] (i)ja yǎn eyen ain ghazal عَايَنَʿāyana "see" gaze  
+[[𐀊]] (i)ja(n) yǎn eyen ain ghazal عَايَنَʿāyana "see" gaze  
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮  
 
 𒅆𒈫 #eni •eyni •yeni yǎn 眼  

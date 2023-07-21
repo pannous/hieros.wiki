@@ -1,4 +1,4 @@
-# ama  
+# ama
 
 [[𒂼]] AMA mama  
 [[𒃣]] ama5 Heim  

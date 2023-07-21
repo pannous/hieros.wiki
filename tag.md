@@ -4,6 +4,9 @@ tag < [[track]]
 
 [[𓏴]] tau:[[token]]:tag:tick טייג  
 
+𓌥 𐀆 𐘦 𐀆𐀓𐀶 δεκτυ 𒊓𒆕𒀀 "net"  (toga, hair-net, fishing-net) √[[tag]]
+
+
 [[𒌓]] Tag  
 
 [[𒋰]] double tag together  

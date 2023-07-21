@@ -1,12 +1,19 @@
 # √capre = sheep / goat[[bock]]  𓃶 vs 𓃙
 
-𐁒 𐘒 𐘓 𐘔 𐚾 𐂉 𐂈  
+𐘏 QIᵖ 𐀥 qiᵖ [[capre]]
+𐤭 šiᵖ sheep @ Carian ☑  
 
-neuter|male|female|comment  
------|----|----|---  
-𐁒 qi⋍goat |𐂉 bock  | 𐂈 sheep-goat| capre   gamma⋍ram  
-𐘏 qi⋍goat |𐘑 bock  | 𐚽/𐘐 she-goat|  𐛖 𐚽 𐘏+𐘤 capre 𐘏 qi ⋍ 𐘕 cattle  
-𐀥 we⋍ovis |𐂇 ram/bock| 𐂆 ewe | sheep  
+[[gender]] scheme:
+
+neuter 		| male 				| female 			| collective / comment  
+----------|-------------|--------------|--------------------  
+𐙫 𐘇 𐘇 		| 𐘂 𐀞       		| 𐘠 𐀴 					| 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 𐀯 sie
+𐁒 goat 		| 𐂉 CAPER  		| 𐂈 she-goat 		| capre  gamma⋍ram  
+𐘒 goat 		| 𐘔 bock 			| 𐘓 she-goat 		| capre 𐚾 𐘔𐙂 KUᵖʳ פר 𐛯  ( 𐘤 ≈ 𐙂 KU ⚠ )
+𐀥 qi/we⋍ovis|𐂇 ram/bock | 𐂆 ewe  				| 𐀥 qiᵖ ≈ sheep  •qawe ≈ Schafe
+𐘏 QIᵖ sheep |𐘑 ram/bock | 𐚽/𐘐 ewe			| 𐘏 QI ⋍ 𐘕 cattle 𐘏 QIᵖ <> capre 
+
+
 
 caper capra •gabros •kaɸrāxs •hafraz •kápros κάπρος •kápras •káfrah •kapros PIE •kápros gabor gafr hæfer  
 

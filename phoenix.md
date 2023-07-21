@@ -154,3 +154,4 @@ Phoenix 凤 feng ⇔ 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan
 𓐍 𓏏 𓍔 𓄿 𓈉 | Hatti  
 
 𒁍 púˡ in palm 𒁍𒁍𒄿 date palm <> [[phoenix]]
+

@@ -5,7 +5,9 @@
 [[𒂈]] MIR šešig = yoke | mir (mer) [347x] = north 
 [[𐘱]] @ Mars 𐀀𐀩𐘱 	ᵐa-re-ja Mars	αρεία	Άρης	divine epithet
 
-
+𓁹 𓂋 𓄿 mira <> 
+𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | μάτια mátia mirati [[2]] [[moyer]] !
+𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | amurtu ≈ īmurūšuma 𒄿 𒈬 𒊒 𒋗 𒈠
 
 𒁱
 

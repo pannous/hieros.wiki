@@ -8,6 +8,8 @@ Letter 𒄀 GIᵒⁿ like
 
 𒄀𒆸 [[cannabis]] 𓊪 𒇥 bu4 botany phyto 𒌑𒀀𒇥𒋙 “plant”  
 
+𐀒𐀜  ko-no  cane, σκοίνος schinus 𓇑 Seggen, rush (plant)
+
 𒋡 𒉡  qa-nu  cane, reed, an insect (moth?)  
 
 𒃶 qan “[[cane]]” in   𒃶𒊭𒆷𒇻  qan ša-la-lu  a reed [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]]  

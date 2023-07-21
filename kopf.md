@@ -10,6 +10,7 @@
 𒅗 KAᵖ KAᵖʰ KAᶠ KAᵛ Kopf cephal ⇔ [[cover]]  
 𒅗 KAᵇ ≈ 𒅘 kab₂ ka·ab 𒅗𒀀 ≈ 𒊖 kabₓ chapter "test"
 
+𐀏𐀨𐀀𐀠	ka-ra-a-pi	καράαφι "with head"
 
 𓎛 𓂝 𓄻 𓏥 | body | khor[[bone]] •corpon [[corpus]] Körper Brust[[korb]]  
 𓎛 𓂝 𓄻 𓃒 | all people | [[herd]] ⇔ [[head]]s / bodies  

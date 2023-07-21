@@ -32,6 +32,21 @@ How on earth does one derive Hermes from [Azura Mazda](https://en.wikipedia.org/
 # Known cases of alphabetic change
 [[𓎡]] ⋍t > k (probably)  
 
+
+Orthographic reinterpretation over sound change
+
+If you take the g of γ to be read as in 'genie' and the φ ph as a soft p/b suddenly the word
+γραφή sounds very similar to schreibe (<> scribe Schrift script )!
+A hard reading of g as in graph may be a back formation.
+On the other hand an even harder reading of γραφή grave ≈ carve is conceivable.
+
+The point is: alphabetic entries often diverge into clusters of similar sounds and in retrospect it's impossible to say at which stage which branch was how advanced and which reading exactly was used.
+Thus it's accademically approriate to determine an approximant 'center' of a sound cluster but unscientific to insist that such center represents the actual reconstructed pronunciation.
+
+This is well understood by most [[Good-Linguistics]] but one can still read some presumed /pronunciations/ of ancient names, which is nonsensical; even more so for Sumerian where even the center of a cluster is often highly tentative.
+
+
+
 split of a sign 'van' intwo vν = ոn (this equality is valid today!)  
 
 There is a wide range of familiar and unfamiliar consonants humans can produce, much more than common alphabets of less than 30 signs could map:  

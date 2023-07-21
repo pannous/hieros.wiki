@@ -2,32 +2,113 @@ see [[Linear-B]] (for now)
 
 https://lineara.xyz/
 
+Linear-A sign list 2023 | Linear-B after devider
 
-𐘀 𐘐 𐘠 𐘰 𐙀 𐙐 𐙠 𐙰 𐚀 𐚐 𐚠 𐚰 𐘁 𐘑 𐘡 𐘱 𐙁 𐙑 𐙡 𐙱 𐚁 𐚑 𐚡 𐚱 𐘂 𐘒 𐘢 𐘲 𐙂 𐙒 𐙢 𐙲 𐚂 𐚒 𐚢 𐚲 𐘃 𐘓 𐘣 𐘳 𐙃 𐙓 𐙣 𐙳 𐚃 𐚓 𐚣 𐚳 𐘄 𐘔 𐘤 𐘴 𐙄 𐙔 𐙤 𐙴 𐚄 𐚔 𐚤 𐚴 𐘅 𐘕 𐘥 𐘵 𐙅 𐙕 𐙥 𐙵 𐚅 𐚕 𐚥 𐚵 𐘆 𐘖 𐘦 𐘶 𐙆 𐙖 𐙦 𐙶 𐚆 𐚖 𐚦 𐚶 𐘇 𐘗 𐘧 𐘷 𐙇 𐙗 𐙧 𐙷 𐚇 𐚗 𐚧 𐚷 𐘈 𐘘 𐘨 𐘸 𐙈 𐙘 𐙨 𐙸 𐚈 𐚘 𐚨 𐚸 𐘉 𐘙 𐘩 𐘹 𐙉 𐙙 𐙩 𐙹 𐚉 𐚙 𐚩 𐚹 𐘊 𐘚 𐘪 𐘺 𐙊 𐙚 𐙪 𐙺 𐚊 𐚚 𐚪 𐚺 𐘋 𐘛 𐘫 𐘻 𐙋 𐙛 𐙫 𐙻 𐚋 𐚛 𐚫 𐚻 𐘌 𐘜 𐘬 𐘼 𐙌 𐙜 𐙬 𐙼 𐚌 𐚜 𐚬 𐚼 𐘍 𐘝 𐘭 𐘽 𐙍 𐙝 𐙭 𐙽 𐚍 𐚝 𐚭 𐚽 𐘎 𐘞 𐘮 𐘾 𐙎 𐙞 𐙮 𐙾 𐚎 𐚞 𐚮 𐚾 𐘏 𐘟 𐘯 𐘿 𐙏 𐙟 𐙯 𐙿 𐚏 𐚟 𐚯
+𐘉 𐘠 𐘡 𐙛 𐘤 𐘇 𐘞 𐚏 𐚳 𐘟 𐙝 𐘾 𐛞 𐘿 𐙟 𐙞 𐙬 𐙪 𐚌 𐜢 𐚃 𐙿   | 𐀄 𐀴 𐀹 𐃂 𐀁 𐀠 𐀯 𐀀 𐀭 𐀋 𐃝 𐀏 𐃏 𐂜 𐀤 𐂓 𐀐 𐀆 𐁘 𐋀 𐋁 γ /ᵑkʷ/
+𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲  | 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐀝 𐁖 𐂚   𐊑 𐋅 /I/
+𐘃 𐝠 𐚎 𐘄 𐘅 𐘆 𐘇 𐘘 𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐙊 𐘩 𐘝 𐙴 𐙋 𐚕 𐛃 | 𐀳 𐀵 𐁀 𐀀 𐀇 𐀂 𐀙 𐀩 𐀚 𐀛 𐃓 𐀬 𐀮 𐂐 𐁅 𐀗 𐂕 𐂏 𐂒 𐀦 
+𐘶 𐘻 𐘼 𐙧 𐚋 𐚉 𐙆 𐘊 𐚈 𐚒 𐚝 𐛀 𐚗 𐚘 𐚂 𐙃 𐙗 𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 | 𐀍 𐀈 ≠ 𐀰 ≈ 𐀡 ≈ 𐘊 ≠ 𐙰 𐁈 𐃊 𐂦 𐀖 𐂕 𐂏 𐂒 𐀓 𐁁 𐀮 𐂩
+𐙖 𐙸 𐝃 𐙰 𐙽 𐙺 𐝅 𐘭 𐜏 𐜑 𐘴 𐝢 𐝥 𐙕 𐛝 𐜈 𐜟 𐚵 𐛁 𐛔  𐛓 𐚞 | 𐀍 𐀨 𐀽
+𐜌 𐜉 𐜊 𐜋 𐜍 𐜎 𐜒 𐜏 𐜉 𐜐 𐜑 𐜘 𐜗 𐜞 𐜓 𐜔 𐜕 𐜖          
+𐛌 𐘷 𐚜 𐘿 𐚸 𐘆 𐘺 𐙲 𐙱 𐘌 𐘍  𐙹 𐙭 𐚅 𐚇 𐙵 𐙉 𐘅 𐘄 𐘎 𐙘 𐜝 𐚙 𐜜 𐙢 𐙜 𐚍 | 𐃉 𐃋 𐀒 𐁃 𐀣 = 𐘌 𐀼 𐀿 
+𐙊 𐙉 𐛬 𐛭 𐛟 𐛱 𐛮 𐛯 𐛰 𐛲 𐛳 𐛴 𐛵 𐛶 𐛷 𐛸 𐛹   
+𐘥 𐘨 𐘧 𐘬 𐛍 𐚊 𐙚 𐙇 𐛧 𐛨 𐛩 𐛪 𐛫 𐙣 𐙤 𐙥 𐘤 𐙂 𐙙 𐛤 | 𐀭 𐀋 𐁅 𐂛 𐁔 𐂀 𐀪 𐁐 𐁑 𐂁 𐀺 𐃇 𐃘 𐃆 𐃈 
+𐙯 𐘢 𐙛 𐜠 𐙈 𐜣   𐛘 𐛙 𐛚 𐛛 𐛜  | 𐀠 𐀯 𐁄 𐃝 𐂪 𐂫 𓋳  𐃸 
+𐘦 𐙁 𐛠 𐛡 𐛢 𐛣 𐘡 𐛅 𐛆 | 𐀆 𐀐 𐀔  
+𐙢 𐚠 𐘹 𐛗 𐛺 𐘸 𐜧 𐜨 𐜩 𐜪 𐜫   | 𐃉 𐃋 𐀑 𐀶 𐂎  : 𐃔 𐃬 𐃞 𐃮 𐃭 𐂾 𐃩 𐃹 𐃰 𐃪 𐃫 𐂗 𐃢 𐃡 𐃱 𐃣 𐃳 𐃄 𐃟 𐃯 𐃤 𐃴 𐃥 𐃨 𐃦 𐃠 𐀉 𐃧 𐃷
+𐚠 𐚡 𐚢 𐚣 𐚤 𐚥 𐚦 𐚧 𐘦 𐚨 𐚩 𐚪 𐚫 𐚬 𐚭 𐚮 𐚯 𐚰 𐛄 𐜰 𐜱 𐜲 𐜳 𐜴 𐚛 𐜯 𐜬 𐜭 𐜮 𐚱 𐜵 | 
+𐘫 𐘪 𐘜 𐙦 𐘽 𐚚 𐘯 𐘰 𐘱 𐚔 𐛐 𐛑 𐛒 𐙩 𐜡 𐛕 | 𐀢 𐁕 𐁆 𐀉 𐁗 𐀜 𐀝 𐂚 𐁖 𐀊 𐁈 𐀸 𐁚
+𐘳 𐘲 𐘟 𐚓 𐚀 𐙠 𐙡 𐚁 𐜦 𐙮 𐙔 | 𐀲 𐀱 𐀟 𐂵 𐁓 𐃗 𐃃 𐂴   
+𐙅 𐛥 𐛦 𐙓 𐜇 𐜥 𐛇 𐘣 𐙳 | 𐁜 𐂰 𐀜 
+𐙌 𐘵 𐙐 𐙷 𐘮 𐝡 𐛏 𐛎 𐙏 𐙎 𐙍 𐝣 𐛿 𐜀 𐜁 𐜂 𐛻 𐛼 𐛽 𐛾 𐚄  | 𐂑 𐀃 𐀎 𐁗  𐀷 𐂧 𐂨 𐂸 𐂞 𐃒 𐁇 𐂖 𐃁 𐃛 𐃙 𐂬 𐂡 𐃁 𐃀 𐃑 𐃲 𐂱 𐂹 𐂺
+𐙼 𐚲 𐜶 𐙄 𐙀 𐙱 𐚖 𐚹 𐚺 𐚻 𐚼 𐘫 | 𐀢 𐁂 𐂋 𐂊 𐃶 𐂄 𐂅 𐂃 𐂂 𐂠 𐁙 𐁉
+𐘆 𐛈 𐛉 𐛊 𐛋 𐘋 𐘕 𐘖 𐛂 𐛖 𐘏 𐘑 𐚽 𐘐 𐘒 𐘓 𐘔 𐚾 𐛯 | 𐁒 𐂉 𐂍 𐀥 𐂇 𐂈 𐂆 𐀘 𐂌 𐀕 𐀄
+𐙒  𐝤  𐜃  𐜄   𐜅   𐜆  | 𐂻 𐂮 𐂯 𐂭 𐂢 𐃜 𐂣 𓉺 𐁇 𐃒 𐂞 𐁋 𐁍
+𐙻  𐚑  𐚟 𐜤 𐙶  𐚐 𐙾 𐚆   | ??? | 𐁝 𐁛  𐁊 𐂤 𐂚 𐀜 𐀓 𐃐 𐂲 𐂔  𐃅 𐃕  𐃵 𐂶  𐃖 𐂘 𐂙 𐃚 𐃺 𐂼 𐃝 𐂟  𐂿 𐃌 𐃍 𐃎  𐂝  𐂽 𐂥 𐃧 𐃷 𐂷 tree 
+𐝓 𐝂 𐝃 𐝄 𐝅 𐝆 𐝇 𐝈 𐝉 𐝊 𐝋 𐝌 | 𐀸 𐁚 𐂵 𐃔 𐁓 𐁌   
+𐝀 𐝁 𐝒 𐝍 𐝎 𐚶 𐝑 𐚷 𐝏 𐝐  𐝔 𐝕 𐝓 | 𐀞 𐀫
 
-??? 𐚑 𐚐
-𐘇 <> 𐁀 A2
+𐀜 𐘜 𐘪 
+𐁊
+𐂤 LB156 TURO2 cheese 𐀶𐁊
+𐂚 bronze 𐘰 PA₃ 𐙩?
 
-Linear-A :    										Linear-B :  
+
+Syllabary Linear-A:    										Linear-B :  
 A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O   𐘉 U  𐙆   	a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u 𐃂 
-D- 𐘀 DA 𐘦 DE 𐘆 DI 𐙽•DO  𐚩•DU    	d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
-J- 𐘱 JA 𐘧 JE / JI 𐙎•JO 𐙍𐙏•JU    	j- 𐀊 ja 𐀋 je 𐀍 jo 𐀎 ju  
+D- 𐘀 DA 𐘦 DE 𐘆 DI 𐚋•DO  𐚩•DU₂    	d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
+J- 𐘱 JA 𐘧 JE 𐙎 •JI 𐙽•JO 𐙏•JU     j- 𐀊 ja 𐀋 je 𐀍 jo 𐀎 ju  
 K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU    	k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
-M- 𐙁 MA 𐘋 ME 𐘒 MI 𐙗•MO 𐘕 MU    m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
+M- 𐙁 MA 𐘋 ME 𐘒 MI 𐙗•MO 𐘕 MU      m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
 N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐘩 NWA 𐘯 NU    	n- 𐀙 na 𐀚 ne 𐀛 ni 𐀜 no 𐀝 nu  
 P- 𐘂 PA 𐙠•PE  𐘢 PI 𐘊 PO 𐘫 PU    	p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu  
-Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴•QO / QU    		q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo  
-R- 𐘴 RA 𐘙 RE 𐙕•RI 𐝁𐘁RO  𐘘 RU 𐚵   	r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru  
-S- 𐘞 SA 𐘈 SE 𐘤≈𐙛•SI 𐙰•SO 𐘲 SU    		s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
+Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴 •QO / QU    	q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo  
+R- 𐘴 RA 𐘙 RE 𐚌•RI 𐝁𐘁 RO 𐘘 RU    	r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru  
+S- 𐘞 SA 𐘈 SE 𐘤≈𐙛•SI 𐙰•SO 𐘲 SU    	s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU    	t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
 W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir  	w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
 Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  / ZU    		z- 𐀼 za 𐀽 ze 𐀿 zo  
 
+R/L S/Š P/B series are collapsed W≈V≈F
 
-Syllabic signs ( appearing within proper words, but are not listed in official matrix ) :
-𐙕 •RI
-𐚌
-𐙠 P??
+
+# Syllabic signs
+( appearing within proper words, but are often ommited in matrix ) :
+
+𐝥 looks like wavy flag ≈ 𐊥 /r/ @ Carian
+𐝥 𔖰 𔖲 ra @ [[Anatolian]]
+𐝥 𐙕  •R / •L <> 𐀪 ri 𒇽 LÚ 
+𐘴 𐝢  RA / LA
+
+𐚌 𐙪 •RI 𐀪 𐂀 ri 𓎝 𓎛 𐠦 #ro or :
+𐚌 𐙪 𐋁 Ɡ @ Berber <> 𐙿 𓍱 ⴴ ɣ γ gʳ G₂ @ Berber  𐙬 𐙞 𐚃 𓍲 𓍶 #šn ǧn •gn 
+𐚌 𐙪 𐋁 γ /ᵑkʷ/ @ Carian 𐋀 𐁘 in Linear-B
+𐚌 𐙪 𐋁 𐋄 ĝ @ Carian Ϫ ϫ ʒ dʒ @ Coptic
+𐚌 𐙪 𐋁 𐋄 𐀋 JE < G in 𐀂𐀋𐀩𐀊 ʰiᵍ-e-re-ja Hexerin 𓎛 𓂓 𓄿 𓀁 𓏪 𓋾
+𐚌 𐜢 𐀆 de 𐚌 •dje ʒe ǵe 
+𐚌 𐜢 𐀐 ke ≈ kʷ
+
+𐘟 𐙠 •PE 𐀟 pe •PH φ 
+𐘟 𐙠 <> 𐂵 𐃗 [[moon]]
+𐁔 𐘨 •KR χρυσ
+𐙛 •ŠI ≈ 𐀯 si ≈ 𐘤 SI
+𐙛 <> 𐙯·𐘂 •sip
+𐙯 <> 𐙯·𐙫 𐘢 PI 𐀠 pi 
+𐙯 <> 𐀴 ti 𓏏 t
+𐘐 ewe? αἶγες? ⲱⲛϧ? sheep capre?  <>  𐘏 qi⋍goat | 𐘑 bock  | 𐚽 she-goat| 𐘏 qi ⋍ 𐘕 cattle   
+
+𐘬 DU dude <> 𐂁 ?
+
+prefix and suffix signs are ignored since they may be [[determinant]]s
+Other signs which do not appear within known words yet but fit the matrix nicely:
+
+# suggested matches
+
+Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near perfect regardless of the underlying language of Linear-A (possibly some Luwian dialect?), the following resemblances are proposed:
+
+
+𐀍 jo 𐙽 •JO  99% suffix in Linear-B so not used in Linear-A!
+𐀍 jo 𐙎 •JO₂ 
+𐀎 ju 𐙏 •JU    
+𐀰 so 𐙰 •SOᵖ 𓋴
+𐀈 do 𐚋 •DO 𐚉  …
+𐘫 PU 𐘜 PU₂ 𐘪 ?
+𐀉 du 𐚩 •DU
+𐀸 we 𐘽 •WR > RA₂
+𐀺 wo 𐙚•WO 𐚊•WU <> woman, vir [[gender]] 𐙪𐙚 ≈ 𐚌𐙚 
+𐀯 si 𐙛 •SI₂ <> 𐘤
+𐙆 <> 𔗷 A 𔗸 ar •arm 𐀖 mi [[manu]]
+𐀟 pe 𐙠 •PE <> 𐚓 𐚀 <>
+𐘟 𜑾 PA 𜑿  𜑹
+𐘊 PO 𐚒 P 𜎮 
+𐙦 𜎑 𜎏 𜎎 SO / MO ?
+ 
+𐂎 𐘹 𐙢  𐃉 𐃋 𐘹 TU dagger series
+𐚠 𐘹 𐛗 𐛺 𐘸 𐜧 𐜨 𐜩 𐜪 𐜫   |  𐀑 𐀶 𐂎
+
+𐚁 𐜦 𐙔  | 𐃃 hat
+𐙮 𐂴 𐂜 𐘿
+
 
 Linear A sits firmly in the context of contemporary writing systems:
 𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B	 ( Mesopotamian, Aegean…, Ugaritic, [[Anatolian]] [[Elamite]] ) 
@@ -43,8 +124,8 @@ Many animal [[gender]] series are identical to [[Linear-B]] :
 
 The [dictionary](https://github.com/pannous/hieros/blob/master/dicts/Linear-A.tsv) gives very little to work with https://lineara.xyz/ but the entries on top are:
 𐘇𐘬 	 AⁿDU	andu andro 𐀪
-𐘾𐘂 	 KA-PA	𐀏𐀡 ka-po καρπός karpós	"fruit"
-𐘻𐘯𐘃 	 MI-NU-TE minute ≈ manu 𐘻 established as hand
+𐘾 𐘂 	 KA-PA	𐀏𐀡 ka-po καρπός karpós	"fruit" <> 𐚰𐘾𐘁𐘰 KA-RO-PA₃
+𐘻𐘯𐘃 	 MI-NU-TE minute ≈ manu 𐘻 established as hand 𐀗 moⁿ PIE *mon-u- manu- 
 𐘂𐘳𐘗 	 PA-TA-NE	potane <> 𐀡𐀴𐀛𐀊 πότνια potinia 'mistress'
 𐘇𐘳𐘚𐙕𐘮𐘱 AⁿTA HI-𐙕-WA anta hierwa ( 𐘚 𐀂 ἱερεύς ἱερός ἅγιος ὑγιός hágio hugió 𓎛 𓂓 𓄿 𓀁 𓏪 𓋾 )
 
@@ -75,7 +156,7 @@ U+1076x 	𐝠 	𐝡 	𐝢 	𐝣 	𐝤 	𐝥 	𐝦 	𐝧
 𐚰
 
 Refinements:
-𐙗 ≈ 𐂒 CYP cyperus looks much like the Linear-B form 𐂒 not 𐙗 
+𐙗 ≈ 𐂒 CYP cyperus looks much like the Linear-B form 𐂒 not 𐙗 similar to 𐀗
 𐙭 ≈ 𓄡 / 𓏇 180° with two strikes and line below
 𐙀 ≈ 𓄡 / 𓏇 180° with two strikes and line below
 𐙊 •NY •NÆ 𐀙 NA 𒉌 ni ligature 𐀙 二𐘞 ni.SA 𐙊 二𐘙 ni.re 二𐘤 ni•ku nike
@@ -147,10 +228,22 @@ Numbers
 𐄇 one '1' may often well be word separator 
 
 
-Gender
+𐙉 GRA 𐂎 GRA "grain", units of measurement:
+𐛭 𐛴  𐛵   𐛶   𐛷   𐛸   𐛹  …
+Through extension, the following might denote numbers too: 𐘀 𐘯 𐘿 𐙂
+𐛬  𐙉𐘀 GRA+DA ?
+𐛰 𐙉𐘯 GRA+NU
+𐛱 𐙉𐘿 GRA+QE
+𐛲 𐙉𐙂  GRA+KU 
+
+On the other hand:
+𐛯 𐙉𐘔 <> 𐘒 cattle rations?
+𐛮 𐙉𐘐 <> 𐘏 𐘑 𐚽 sheep rations?
 
 
-𐁒 ⋍ 𐘏 same series in Linear B/A orthography 
+# Gender
+𐀥 qi ⋍ 𐘏 QI similar series in Linear B/A orthography 
+𐁒  
 𐘏 𐘑 𐚽 𐘐 see [[gender]]
 𐁒 𐘒 𐘓 𐘔 𐚾 	 	
 𐘕 𐘖 𐘋 𐛂 
@@ -164,14 +257,23 @@ Gender
 𐚽 𐘏𐘤 qi•cow [[capre]] cow ewe
 𐘐 𐘏𐙛 qi.si [[capre]] sheep 𐘏𐀴 qi.ti 
 𐙭  𐙱·𐘂 … ?
-𐙉 ≈ 𐘆 ≈ 𐘺 ≈ 𐙲 ≈ 𐙱 ≈ 𐘌 ≈ 𐘍	≈ 𐙹 ≈ 𐚇 ≈ 𐙵  !? :
+𐙉 ≈ 𐘆 ≈ 𐘺 ≈ 𐙲 ≈ 𐙱 ≈ 𐘌 = 𐀣 ≈ 𐘍 = 𐀼	≈ 𐙹 ≈ 𐚇 ≈ 𐙵  !? :
+ 
+𐙉 GRA 𐂎 GRA "grain", units of measurement:
+
+𐛬 	𐛭 	𐛮 𐛯 𐛰 	𐛱 	𐛲 	𐛳 	𐛴 	𐛵 	𐛶 	𐛷 	𐛸 	𐛹   
+𐛴 𐙉𐝃 GRA·¼ 
+𐛭  𐙉𐘂 GRA+PA (1/6)
+𐛵   𐛶   𐛷   𐛸   𐛹  … see numbers
+
 𐛬  𐙉𐘀 GRA+DA ?
-𐛭  𐙉𐘂 GRA+PA (male 𐙉?)
 𐛰 𐙉𐘯 GRA+NU
 𐛱 𐙉𐘿 GRA+QE
 𐛲 𐙉𐙂  GRA+KU 
-𐛴 𐙉𐝃 GRA·1/4 …
-𐛬 	𐛭 	𐛮 𐛯 𐛰 	𐛱 	𐛲 	𐛳 	𐛴 	𐛵 	𐛶 	𐛷 	𐛸 	𐛹   numerical list : day / week / month / year ?
+
+𐛯 𐙉𐘔 <> 𐘒 cattle rations?
+𐛮 𐙉𐘐 <> 𐘏 𐘑 𐚽 sheep rations?
+     
 𐚸 𐘆𐘿 DI+QE
 
 𐛣  𐙁𐙁 MA.MA
@@ -181,7 +283,6 @@ Gender
 𐚶  𐝁𐘁 RO·RO₂
 𐚳  𐘞𐘁 SA·RO
 𐚵  𐘞𐙕 SA·RI ≈ 𐘀𐙕 DA·RI
-𐙕𐙡
 𐚏  𐘞𐝇 / 𐘞𐘇 SA·A?  
 𐚎  𐝇·𐝇 ?	
 𐙫 	𐘇 NU
@@ -197,7 +298,7 @@ Gender
 𐛥 𐙓𐙅 
 𐛦 𐙓𐙅 
 
-  𐙕𐙡
+𐁊 ?
 
 
 consonant series:
@@ -214,6 +315,7 @@ consonant series:
 
 𐝃 𐙽 𐘭 𐝅 in 𐛴 	𐛵 𐛶
 𐘭 𐝃·𐘴 𐜑 ☑
+𐜏 𐀽 𐀨 ☑ 
 𐙖 𐙸 𐝃 𐘭 𐜑 𐘴 arm :
 𐜉 𐜊	𐜋	𐜍 	𐜎	𐜍 	𐜎 𐜏 𐜉 𐜐 𐜑 𐜗 𐜞
 𐜒 𐜓 𐜔 𐜕 	
@@ -272,7 +374,6 @@ consonant series:
 
 𐝉	 𐜶 𐜵
  
-𐙕
 
 OTHER:  	
 𐙌 ≈ 𐂑	LB123 SPICE aroma ☑
@@ -281,11 +382,11 @@ OTHER:
 
 𐛺 𐜡 	
 𐝂 𐝧 𐝓
-𐜠 𐙈 𐜣 𐘀𐙈 don deem “judge”	 𐙈𐘻 𓂦𓂞  𐘐𐙈 𐘐𐘹 
+
+𐜠 𐙈 𐜣 𐘀𐙈 𐁄 DWOⁿ don deem “judge”	 𐙈𐘻 𓂦𓂞  𐘐𐙈 𐘐𐘹 Δ**[[2]]
 𐚁 𐜦
 𐜤 	 	 
 
-𐛝 𐜈 𐜟 𐝥
 𐛍 𐚊 𐚚
 
 𐚹 	𐚺 	𐚻 	𐚼
@@ -304,8 +405,15 @@ OTHER:
 𐘆 DI ≈ 𐘷 TA₂ ≈ 𐚜 𐛌 𐚸 𐘿
 
 reverse signs
-𐝢 𐘴 RA / LA
+𐘴 𐝢  RA / LA
 𐝥 𐙕 •RI / •LI
+
+𐝥 𐙕 𐛝 𐛁 𐚵 𐜈 𐜟 
+𐛝 𐘻𐙕 
+𐛁 𐘚𐙕
+𐜟 𐙛𐙕
+𐜈 𐙡𐙕
+𐚵 𐘞𐙕 SA·RI ≈ 𐘀𐙕 DA·RI sir 𐀪 𜗚 𜗖 vir hero guard ?
 
 
 Signs of interest:
@@ -373,9 +481,12 @@ Prefix
 𐚞 Pan 𐂚 band? 𐘜 PU ? 𐘪  
 
 # Special
-𐁕 <> 𐁆	PU2 phish ⋍ Ψ ψ psi  
+𐘜 𐘪 𐁕 <> 𐁆	PU2 phish ⋍ Ψ ψ psi  
+
 𐚄 𔔓 	kī₄ court of cobra 𐚄 𓆑 𔔓 𓆓𓆕𓆔𓆘𓇴 
 𐂒 CYP	*126 
+
+𐘹 TU 𐠮 te 𐂎 ? 𐚙 𐙯 𐘢 𐙊 𐙉 𐘤 𐙭 𐙹 𐚅 𐚇 ?
 
 # Signs explained
 𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]

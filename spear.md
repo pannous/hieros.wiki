@@ -8,16 +8,19 @@ see [[sword]] : [[machete]] μάχαιρα mákhaira ma.ǧər μελία melía 
 
 𓋴 𓂧 𓄢 •sidjar •sucheiro šukur 𒍏𒆕 ≈ 𒄑𒆕 "spear"
 
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear |  חֲנִית khanít κοντάριον kontárion tir ++
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ה חֲנִית ḫe khanít > 𐀁𐀐𐀯	ʰe-keⁿsi έγχενσι  
+
+𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 spear ⇔ [[𓂺]] sperma !  
+𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 <> κοντάριον kontárion ἐγχείη enkheíē  ἔγχος énkhos
+
+
+
 𒅆𒁴 ši:ubri₂ 𒅆𒆕 ši:ubri •siubir ≈ spear	 [[peculiar]] #šukurru "spear, lance"
 
 𓌡 ⋍ 𐤂𓐟 spear > bir 1
 
 𒋻 •spear 𓅪 𓅫 sparrow 𒌑𒁐𒁕 #şibāru !
-
-𓎛 𓈖 𓇋 𓇋 𓏏 | spear |  חֲנִית khanít κοντάριον kontárion tir
-
-𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 spear ⇔ [[𓂺]] sperma !  
-𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 <> κοντάριον kontárion ἐγχείη enkheíē  ἔγχος énkhos
 
 [[𓄏]] 𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  < [[separate]] 
 

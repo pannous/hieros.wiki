@@ -16,6 +16,10 @@ Todo refactor as AEGEAN Linear script containing
 Linear B:  
 𐂀 𐂐 𐂠 𐂰 𐃀 𐃐 𐃠 𐃰 𐂁 𐂑 𐂡 𐂱 𐃁 𐃑 𐃡 𐃱 𐂂 𐂒 𐂢 𐂲 𐃂 𐃒 𐃢 𐃲 𐂃 𐂓 𐂣 𐂳 𐃃 𐃓 𐃣 𐃳 𐂄 𐂔 𐂤 𐂴 𐃄 𐃔 𐃤 𐃴 𐂅 𐂕 𐂥 𐂵 𐃅 𐃕 𐃥 𐃵 𐂆 𐂖 𐂦 𐂶 𐃆 𐃖 𐃦 𐃶 𐂇 𐂗 𐂧 𐂷 𐃇 𐃗 𐃧 𐃷 𐂈 𐂘 𐂨 𐂸 𐃈 𐃘 𐃨 𐃸 𐂉 𐂙 𐂩 𐂹 𐃉 𐃙 𐃩 𐃹 𐂊 𐂚 𐂪 𐂺 𐃊 𐃚 𐃪 𐃺 𐂋 𐂛 𐂫 𐂻 𐃋 𐃛 𐃫 𐂌 𐂜 𐂬 𐂼 𐃌 𐃜 𐃬 𐂍 𐂝 𐂭 𐂽 𐃍 𐃝 𐃭 𐂎 𐂞 𐂮 𐂾 𐃎 𐃞 𐃮 𐂏 𐂟 𐂯 𐂿 𐃏 𐃟 𐃯  
 
+𐂀 𐂁 
+𐂂 𐂃 𐂄 𐂅 𐂆 𐂇 𐂈 𐂉 𐂊 𐂋 𐂌 𐂍 
+𐂎 𐂏 𐂐 𐂑 𐂒 𐂓 𐂔 𐂕 𐂖 𐂗 𐂘 𐂙 𐂚 𐂛 𐂜 𐂝 𐂞 𐂟 𐂠 𐂡 𐂢 𐂣 𐂤 𐂥 𐂦 𐂧 𐂨 𐂩 𐂪 𐂫 𐂬 𐂭 𐂮 𐂯 𐂰 𐂱 𐂲 𐂳 𐂴 𐂵 𐂶 𐂷 𐂸 𐂹 𐂺 𐂻 𐂼 𐂽 𐂾 𐂿 𐃀 𐃁 𐃂 𐃃 𐃄 𐃅 𐃆 𐃇 𐃈 𐃉 𐃊 𐃋 𐃌 𐃍 𐃎 𐃏 𐃐 𐃑 𐃒 𐃓 𐃔 𐃕 𐃖 𐃗 𐃘 𐃙 𐃚 𐃛 𐃜 𐃝 𐃞 𐃟 𐃠 𐃡 𐃢 𐃣 𐃤 𐃥 𐃦 𐃧 𐃨 𐃩 𐃪 𐃫 𐃬 𐃭 𐃮 𐃯 𐃰 𐃱 𐃲 𐃳 𐃴 𐃵 𐃶 𐃷 𐃸 𐃹 𐃺 𐁐 𐁑 𐁒 𐁓 𐁔 𐁕 𐁖 𐁗 𐁘 𐁙 𐁚 𐁛 𐁜 𐁝
+
 Linear C: see crypto-minoan.abc [[Anatolian]] Hieroglyphs  
 𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐑𔐒𔐓𔐔𔐕𔐖𔐗𔐘𔐙𔐚𔐛𔐜𔐝𔐞𔐟  
 𔐠𔐡𔐢𔐣𔐤𔐥𔐦𔐧𔐨𔐩𔐪𔐫𔐬𔐭𔐮𔐯𔐰𔐱𔐲𔐳𔐴𔐵𔐶𔐷𔐸𔐹𔐺  
@@ -271,7 +275,7 @@ H/I/J
 
 K  
 𐀏	KAʳ 𐀤 qe 𓐍 kars 𐀏𐀅𐀖𐀊 cardamon 𐀏𐀨𐀩𐀸 carafe 𐀏𐀔 karma ackerz 𐀏-𐀐 kaˡke chalco- χάλκεα
-𐁔 ≈ 𐀏	 KA 𒆠 [[kar]] as name / place prefix in 𐀏 𐀨𐀵 Lato 𐁔𐀓𐀵𐀆𐂕 
+𐁔 𐘨 χρυσ ≈ 𐀏 KA 𒆠 [[kar]] as name / place prefix in 𐀏 𐀨𐀵 Lato 𐁔𐀓𐀵𐀆𐂕 
 𐀐	KE cat 𐠌	KI workar? erGO  cc/sc/sg/ng "Mango" --  ⇔ 𐘥 A_25  
 𐀑	KId cut 4Δ CVΔ 𐀑 Kittel  
 𐀒	KO 𐠊 KA Kopf qooph 'cock' ;)  
@@ -438,7 +442,7 @@ Unknown / doubtful:
 𐀎	*65  
 𐁙	ZU? Zoon! 𐙀 *TIER KFR? geZiefer  
 𐁙	*79  
-𐁚	SWA SW! Zwei Swain 22? ⇔ Mina!  
+𐁚	SWA SW! ≠ two Swain 22? ⇔ Mina!  
 𐁚	*82  
 𐁛	*83  
 𐁜	*86 Kiefer(?) @Vinka/Sumer!  
@@ -485,7 +489,7 @@ Unknown / doubtful:
 
 𐀘	*23  
 𐀘		MU  
-𐂌		LBO:Bos vs Muh/Kuh  
+𐂌		LBO:Bos Alp vs Muh/Kuh  
 𐂍		LBA:Bull  
 
 𐁂	AU  
@@ -1061,6 +1065,9 @@ neuter |male|female|comment
 𐘏 qi⋍goat |𐘑 bock  | 𐚽/𐘐 she-goat|  𐛖 𐚽 𐘏+𐘤 capre 𐘏 qi ⋍ 𐘕 cattle  
 𐀘 mu:rind|𐂍 BA:bull|𐂌 mu'cow| 𐂌 BO:bos/vache?  
 𐘕 MU Muh |𐘖 amar bull| 𐘋 ME mäh | 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ vs poly  
+
+⚠️ 𐀥 we 𐁒 qi confusion!
+⚠️ 𐀥 qi 𐁒 we !?
 
 Collective / Kid forms might correspond to neuter  
 

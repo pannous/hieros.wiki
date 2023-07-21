@@ -46,3 +46,6 @@ RE- [[𒊑]] REᵏ [[rück]] prefix
 
 𒄭𒀀𒌅 	ḫi-a-ṭu √critique ⇔ right 𒄭  
 𒄭𒀀𒌅 	check, to supervise, weigh (out)  
+
+𓎟 𓏏 Alice Alitha Ελευθία 𐀁𐀩𐀄𐀴𐀊 ᵍe-re-u-ti-ja Gelivertya "Liberty"  goddess’s name (= ‘the Deliverer’)
+𓎟 𓏏 Ελευθία 𐀁𐀩𐀄𐀴𐀊 ᵍe-re-u-ti-ja Gerechte?

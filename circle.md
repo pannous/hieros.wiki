@@ -459,3 +459,6 @@ twist torzió torque astorcu storcu στρίβω strívo strangle csavar סוב�
 𒄥 gurgur 𒌆𒋗𒄥𒊏 tug₂ šu-gur-ra šuʳgura sarıq šgura цюрба́н cjurbán "turban"
 
 𓍇 𓈖 𓏌 𓏲 Schnur шнур šnur šňůra 绳 shéng 𓈖 𓍇 𓏌 𓏲 𓎛 ⲛⲟϩ noh 縄 なわ nawa "rope"
+
+𓏲 spiral ≈ sphere  𐀒𐀑𐀩𐀊  ko-ki-re-ja κολχιρεία "spiral"
+

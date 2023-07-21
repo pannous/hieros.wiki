@@ -8,4 +8,13 @@
 [[𒁀]] 𒁀 [[𒇻]] 𓏎 𓈖 / 𓂟 𓊄 𓂻 present vs 𓅓 𓂝 𓊄 𓏮 𓂻 [[marsh]]  
 
 
+𒋢𒊒 	su-ru | send | cuir@Irish courier *(s)ker- “to turn, throw” <> zerren
+𒋢𒊒 	su-ru | send | > שלח shalákh "send" słać se'lỉk 𐎍𐎛𐎋 causative se'lu-  слати slati στέλλω stéllō  
+𒋢𒊒 	su-ru | send | ~ܫܕܪ šaddar send сун sun gửi со so zie 送 sòng שיקן shikn siųsti
+𒋢𒊒 	su-ru | send | < spedir 
+𒋢𒊒 	su-ru | bring | > sjell ጣለ ṭalä (mit)teilen 带来 dàilái جَلَبَ jalaba
+𒋢𒊒 	su-ru | bring | <> φέρω (s)phérō port
+𒋢𒊒 	su-ru | bring | <> thoir@Gaelic <> getirmek
+
+
 [[eigen]]  
