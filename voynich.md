@@ -78,13 +78,12 @@ Statistics rule out substitution cyphers of any non-tonal language, as well as '
 
 Cyphers which would break Zipfs law are also ruled out.  
 
-Word duplication or triplication is a puzzling feature of the Voynich script, but a grammatical feature of said languages especially if one makes the assumtion that tones are not represented in the transcription system.  
+Word duplication or triplication is a puzzling feature of the Voynich script, but a grammatical feature of said languages especially if one makes the assumtion that tones are not represented in the transcription system. In fact there is an [infamous 94 word long chinese poem](https://en.wikipedia.org/wiki/Lion-Eating_Poet_in_the_Stone_Den) in which every word is pronounced shi ([ʂɻ̩]) :  
+  
 
-In fact there is an infamous 94 word long chinese poem in which every word is pronounced shi ([ʂɻ̩]) :  
-https://en.wikipedia.org/wiki/Lion-Eating_Poet_in_the_Stone_Den  
+No one (including scholars at the Chinese Academy of Sciences in Beijing) has been able to find any clear examples of Asian symbolism or Asian science in the illustrations (except maybe for [[Lotus]] and Dragon) indicating that the document was produced in Europe after the return of the Marco Polo delegation.  
 
-
-The apparent division of the year into 360 days (rather than 365 days), in groups of 15 and starting with Pisces, are features of the Chinese agricultural calendar (jie qi, 節氣). No one (including scholars at the Chinese Academy of Sciences in Beijing) has been able to find any clear examples of Asian symbolism or Asian science in the illustrations (except maybe for [[Lotus]] and Dragon) indicating that the document was produced in Europe after the return of the Marco Polo delegation.  
+However, the apparent division of the year into 360 days (rather than 365 days), in groups of 15 and starting with Pisces, are features of the Chinese agricultural calendar (jie qi, 節氣). 
 
 The Voynich script originated in the 15th century CE, about a century after the return of Marco Polo from China and the very successful publication of his Livre des Merveilles du Monde or Devisement du Monde ("Description of the World"). It is important that the text was composed in a European context though, as evidenced by much of the iconography.  
 
@@ -110,18 +109,6 @@ The authors …
     worked at the VMS for many months, perhaps several years.  
     was fond of drawing naked women, (in a very stereotyped manner) but not naked men.  
 
-Buddhists chants? Who sings about flowers?  
-
-
-Speculative phonology of some numbers  
-1 ≈ 'o' ౧ ၁ ⇔ 𓂂 ain yin ≈ yi  
-2 ≈ २ 'r'  
-3 ≈ '9' ≈ ၃  ?  
-4 ≈ 'ˢ' 'ᶜ' ⇔ ၄ ༤  'ci' / 'si'  vs  𑁕 𑁪 ૪ ੪ ৪ 𑀫 MU 𔖻 𔑿 mi mu 𔗘 𒐼 le'mu 𒇹  
-5 ≈ '𓎆' ≈ 𑁖 ≈ ༥ II. ᵓ ٥ @ arabic ⇔ ه/و hu/wu ?  
-6 ≈ ꠉ บ ೬ ⇔ ៦ ๖ ໖ ၆ LO ល LY ឭ liao LLLA  ഴ LA  ல LA  ల PLA  ป LA ལ   BUT ౫ = 5 !  
-7 ≈ ౭ = ౭  si? qi?  
-8 ⇔ 0 ? P? pa 𐋨 ba ?  
 
 
 Two languages/dialects 4-5 hands  
@@ -145,6 +132,9 @@ Topic 3: okeol cheol gokeey gokeol okey cheor cheey shey sheol ckhey cheody ol c
 Topic 4: gokaiin al gokain gokeedy otaiin ar gokeey lkaiin chey gotaiin oteey lchedy chol chy raiin lkeey gotain chaiin otain  
 Topic 5: okaiin or gokain ol gokar chol gokaiin okar okaiin goal godaiin gokol otain okain okal chdy kaiin olkain gotaiin okol gokeo  
 
+
+Chinese phonology has a very limited set of consonants at the end of words, mostly n and g, rarely r and in Cantonese some exceptions. Words starting with consonants are mostly of the form a- wu- /u/ yi- /í/. This yields a very preliminary incomplete mapping:
+
 Map dy⇨ng d⇨ń l⇨ƞ o⇨í/yi go⇨yi'  
 
 Topic 0: cheng ńaiin sheng íƞ aiin chíƞ ír ar yi-keeng yi-keng yi-kain chey yi-keey yi-kaiin shey aƞ ńar chír ńaƞ íkaiin  
@@ -154,12 +144,26 @@ Topic 3: íkeíƞ cheíƞ yi-keey yi-keíƞ íkey cheír cheey shey sheíƞ ckhe
 Topic 4: yi-kaiin aƞ yi-kain yi-keeng ítaiin ar yi-keey ƞkaiin chey yi-taiin íteey ƞcheng chíƞ chy raiin ƞkeey yi-tain chaiin ítain  
 Topic 5: íkaiin ír yi-kain íƞ yi-kar chíƞ yi-kaiin íkar íkaiin yi-aƞ yi-ńaiin yi-kíƞ ítain íkain íkaƞ chng kaiin íƞkain yi-taiin íkíƞ yi-keí  
 
+At this stage ń,ƞ,n do not represent definitive sounds but are rather used to distinguish characters in the domain of the map.
+
+Speculative phonology of some numbers is consistent with above mapping: 
+1 ≈ 'o' ౧ ၁ ⇔ 𓂂 ain yin ≈ yi  
+2 ≈ २ 'r'  
+3 ≈ '9' ≈ ၃  ?  
+4 ≈ 'ˢ' 'ᶜ' ⇔ ၄ ༤  'ci' / 'si'  vs  𑁕 𑁪 ૪ ੪ ৪ 𑀫 MU 𔖻 𔑿 mi mu 𔗘 𒐼 le'mu 𒇹  
+5 ≈ '𓎆' ≈ 𑁖 ≈ ༥ II. ᵓ ٥ @ arabic ⇔ ه/و hu/wu ?  
+6 ≈ ꠉ บ ೬ ⇔ ៦ ๖ ໖ ၆ LO ល LY ឭ liao LLLA  ഴ LA  ல LA  ల PLA  ป LA ལ   BUT ౫ = 5 !  
+7 ≈ ౭ = ౭  si? qi?  
+8 ⇔ 0 ? P? pa 𐋨 ba ?  
+
 A similar very tentative mapping yields these most frequent words:
  'qíkiŋ': 132, 'ítuiŋ': 133, 'chng': 137, 'íkain': 137, 'µbu': 140, 'chøíïⁿ': 144, 'qíkar': 144, 'ain': 145, 'íten': 152, 'chuiŋ': 152, 'ítøng': 153, 'mí': 162, 'íkuiŋ': 173, 'qíkaïⁿ': 184, 'ḫaïⁿ': 187, 'ng': 188, 'ḫain': 195, 'chír': 196, 'muiŋ': 196, 'iŋ': 204, 'íken': 211, 'míïⁿ': 218, 'aïⁿ': 226, 'miŋ': 253, 'qíken': 264, 'qíkøng': 270, 'ḫar': 276, 'qíkain': 276, 'chøiŋ': 298, 'qíkung': 301, 'qíkuiŋ': 302, 'ír': 320, 'chíïⁿ': 335, 'ar': 347, 'møiŋ': 427, 'íïⁿ': 433, 'chøng': 451, 'en': 472, 'møng': 652, 'ḫen': 786, '不': 4301}
 
+d⇨ń poses a problem for the most frequent word, which would be ḫen under d⇨ḫ or ńan/nam under d⇨ń.
+
 The long tail is especially interesting since long words show combinations similar to qíngkøiŋ, miŋ'ckhíï …
 
-This is certainly not the final word but should encourage further research. In fact, in order to not introduce bias into further research, a full mapping is intentionally not provided here. In this context note that Cantonese does allow other consonats than 'n' 'g' at the end of words, though rarely.
+This is certainly not the final word but should encourage further research. In fact, in order to not introduce bias into further research, a full mapping is intentionally not provided here. In this context note that Cantonese does allow other consonants than 'n' 'g' at the end of words, though rarely. at the end of words, mostly n and g, rarely r and
 
 
 References and recommended further reading:  
