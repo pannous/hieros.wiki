@@ -1,5 +1,7 @@
 # lotus
 
+𑁍 LOTUS [[Brahmi]] sign 
+
 𓆼 lotus plant  
 
 𓊃 𓈙 𓈖 𓆰 Susanna ⋍ thousand 1000  
