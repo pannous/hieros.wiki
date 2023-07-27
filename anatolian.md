@@ -59,24 +59,28 @@ a is an often optional vowel!
 
 Rhoterized syllables "𔖲" r are mostely ommitted from unicode
 
-𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔙀𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐑𔐒𔐓𔐔𔐕𔐖𔐗𔐘𔐙𔐚𔐛𔐜𔐝𔐞𔐟
-𔐠𔐡𔐢𔐣𔐤𔐥𔐦𔐧𔐨𔐩𔐪𔐫𔕲𔐬𔐭𔐮𔐯𔐰𔐱𔐲𔐳𔐴𔐵𔐶𔐷𔐸𔐹𔐺
-𔐻𔐼𔐽𔐾𔐿𔑀𔑁𔑂𔑃𔑄𔑅𔑆𔑇𔑈𔑉𔑊𔑋𔔷𔑌𔑍𔑎𔑏𔑐𔑑𔑒𔑓𔑔𔑕𔑖𔑗𔑘𔑙
-𔑚𔑛𔑜𔑝𔑞𔑟𔑠𔑡𔑢𔑣𔑚𔑤𔑥𔑦𔑧𔑨𔑩𔑪𔑫𔑬𔑭𔑮𔑯𔑰𔑱𔑲𔑳𔑴𔑵𔑶𔑷𔑸
-𔑹𔑺𔑻𔑼𔑽𔑾𔑿𔒀𔒁𔒂𔒃𔒄𔒅𔒆𔒇𔒈𔒉𔒊𔒋𔒌𔒍𔒎𔒏𔒐𔒑𔒒𔒓𔒔𔒕𔒖𔒗𔒘
+𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔙀𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐕𔐖𔐗𔐘𔐓𔐔𔐚𔐛
+𔐑𔐒𔐙
+𔐜𔐝𔐞𔐟𔐠𔐡𔐢𔐣𔐤𔐥𔐦𔐧𔐨𔐩𔐪𔐫𔕲𔐬𔐭𔐮𔐯𔐰𔐱𔐲𔐳𔐴𔐵𔐶𔐷𔐸𔐹𔐺𔐻𔐼𔐽𔐾𔐿𔑀𔑁𔑂𔑃𔑄𔑅𔑆𔑇𔑈𔑉𔑊𔑋𔔷𔑌𔑍𔑎𔑏𔑐𔑑𔑒𔑓𔑔𔑕𔑖𔑗𔑘𔑙
+𔑚𔑛𔑜𔑝𔑞𔑟𔑠𔑡𔑢𔑣𔑚𔑤𔑥𔑦𔑧𔑨𔑩𔙄
+𔑪𔑫𔑬𔑭𔑮𔑯𔑰𔑱𔑲𔑳𔑴𔑵𔑶𔑷𔑸𔑹𔑺𔑻𔑼𔑽𔑾𔑿𔒀𔒁𔒂𔒃𔒄𔒅𔒆𔒇𔒈𔒉𔒊𔒋𔒌𔒍𔒎𔒏𔒐𔒑𔒒𔒓𔒔𔒕𔒖𔒗𔒘
 𔒙𔒚𔒛𔒜𔒝𔒞𔒟𔒠𔒡𔒢𔒣𔒤𔒥𔒦𔒧𔒨𔒩𔒪𔒫𔒬𔒭𔒮𔒯𔒰𔖗𔓛𔒱𔒲𔒳𔒴𔒵𔒶𔒷𔒸𔒹𔒺𔒻𔒼𔒽
 𔒾𔒿𔓁𔓖𔓀𔓂𔓃𔓄𔓅𔓆𔓇𔓈𔓉𔓊𔓋𔓌𔓍𔙅𔔸𔓑𔓒𔓓𔓔𔓕𔓗𔓘𔓙𔕴𔓚𔓜𔓝𔓞𔓟𔓠𔓡𔓢
 𔓣𔓤𔓥𔓦𔓧𔓨𔓩𔓪𔓫𔓬𔓭𔓮𔓯𔓰𔓱𔓲𔓳𔓴𔓵𔕐𔕑𔓶𔓷𔑓𔓸𔓹𔓺𔓻𔓼𔓽𔓾𔓿𔔀𔔁
 𔗕𔖢𔗖𔗗𔔂𔔃𔔄𔔅𔔆𔔇𔔈𔔉𔔊𔔋𔔌𔔍𔔎𔔏𔔐𔔑𔔒𔔓𔔔 
 𔔼𔔽𔔕𔔖𔔗𔔘𔔙𔔚𔔛𔔜𔔝𔔞𔔟𔔠𔔡𔔢𔔣𔔤≠𔗟𔔥𔔦𔔧𔖐𔔨𔔩𔗣𔗤𔗥𔘫𔔪𔔫𔔬𔔭𔔮𔕅
-𔔯𔔰𔔲𔔳𔔴𔔵𔔶𔔹𔔺𔔻𔔾𔔿𔕁𔕔𔕂𔔱𔕄𔕀𔕃𔕉𔕊𔕋𔕌𔕍𔕎𔕓𔕒
-𔕕𔕖𔕗𔕘𔕙𔕚𔕛𔕜𔕝𔕞𔕟𔕠𔕡𔕢𔖖𔕆𔕇𔕈𔕳𔓎𔓏𔓐𔕣𔕤𔕥𔕦𔕧𔕨𔕩𔕪𔕫𔕬𔕭𔕮𔕯𔕰𔕱𔕶𔕵
-𔖝𔖞𔖎𔘸𔖌𔖂𔖃𔖈𔕷𔕸𔕹𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔘱𔖁𔖄𔖅𔖆𔖇𔖉𔖊𔖋𔖍𔖏𔘹𔖑𔖒𔖓𔖔𔖕𔖘𔖙𔖚𔖛𔖜
-𔖟𔖠𔖡𔖣𔖤𔖥𔖦𔖧𔖨𔖩𔖪𔖫𔖬𔖭𔖮𔖯𔖰𔖱𔖲𔖳𔖴𔖵𔖶𔖷𔖸𔖹𔖺𔖻𔖼𔖽𔖾𔖿𔗀𔗁𔗂𔕔𔕂𔗃𔗄𔗅𔗆𔘷𔗇𔙂𔗈𔗉𔗊𔗋
-𔗌𔗍𔗎𔗏𔗐𔗑𔗒𔗓𔗔𔗘𔗙𔗚𔗛𔗜𔗝𔗞𔗟𔗠𔗡𔗢𔗦𔗧𔗨𔗩𔗪𔗫𔗬𔗭𔗮𔗯𔗰𔗱𔗲𔗳𔗴𔗵
-𔗶𔗷𔗸𔗹𔗺𔗻𔗼𔗽𔗾𔗿𔘀𔘁𔘂𔘃𔘄𔘅𔘆𔘇𔘈𔘉𔘊𔘋𔘌𔘳𔘍𔘎𔘏𔘐𔘑𔘒𔘓𔘔𔘕𔘖𔘗𔘘𔘙𔘚𔘛𔘜𔘝𔘞
-𔘟𔘠𔘡𔘢𔘣𔘤𔘥𔘦𔘧𔘨𔘩𔘪𔘬𔘭𔘮𔘯𔘰𔘲𔘴𔘵𔘶𔘺𔘻𔘼𔘾𔘽𔘿𔙁𔙃𔙄𔙆𔕏
+𔔯𔔰𔔲𔔳𔔴𔔵𔔶𔔹𔔺𔔻𔔾𔔿𔕁𔕔𔕂𔔱𔕄𔕀𔕉𔕊𔕋𔕌𔕍𔕎𔕓𔕒
+𔕕𔕘𔕚𔕛𔕜𔕔𔕂𔗃𔕝𔕡𔕢𔘪𔖘𔙂𔘷𔗇𔗆𔖖𔕆𔕇𔕈𔕳𔓎𔓏𔓐𔕣𔕤𔕥𔕦𔕧𔕨𔕩𔕪𔕫𔕬𔕭
+𔕮𔕯𔕰𔘕𔖋𔕞𔕱𔕶𔕵𔕖𔕗𔕙
+𔖓𔖔𔖕𔖝𔖞𔖎𔘸𔖌𔖂𔖃𔖈𔕷𔕸𔕹𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔘱𔖣𔖤𔖁𔖄𔖅𔖆𔖇𔖉𔖊𔖍𔖏𔘹𔖑𔖒𔖙𔖚𔖛𔖜𔘟𔘠𔘡
+𔘗𔘘𔘙𔕟𔕠𔗌𔗍
+𔖩𔖪𔖨𔗦𔗷𔗸𔗨𔗩𔗪𔗫𔗬𔗭𔗮𔗯𔗰𔗱𔗲𔗳𔘜𔘓𔗴𔗵𔗧𔙆𔗄𔖟𔖠𔖡𔖥𔖦𔖧𔘻𔘼𔘾  𔘔𔘖𔘚𔘛
+𔘭𔖫𔖬𔖭𔖮𔖯𔖰𔖱𔖲𔖳𔖴𔗅𔖵𔖶𔖷𔖸𔖹𔖺𔖻𔖼𔖽𔖾𔖿𔗀𔗈𔗉𔗁𔗂𔗊𔗋𔗎𔗏𔗐𔗑𔗒𔗓𔗔𔗘𔗙𔗚𔗛𔗜𔗝𔗞𔗟𔗠𔗡𔗢 
+𔘂𔗽𔗹𔗼𔘄𔘃
 
+𔗶𔗺𔗻𔗾𔗿𔘀𔘁𔘅𔘆𔘇𔘈𔘉𔘊𔘋𔘌𔘳𔘍𔘎𔘏𔘐𔘑𔘒𔘝𔘞𔙃
+𔘢𔘣𔘤𔘥𔘦𔘧𔘨𔘩𔘬𔘮𔘯𔘰𔘲𔘴𔘵𔘶𔘺𔘽𔘿𔙁𔕏
+𔕃
 # Luwian hieroglyphs "luwili" ≠ LINEAR-A
 Anatolian hieroglyphs are an indigenous logographic script native to central Anatolia, consisting of some 500 signs. They were once commonly known as Hittite hieroglyphs, but the language they encode proved to be Luwian, not Hittite. They are typologically similar to Egyptian hieroglyphs, but they are not known to have played the sacred role of hieroglyphs in Egypt. There is no demonstrable connection to Hittite cuneiform.
 
@@ -504,7 +508,7 @@ ahha (how, when) ahha~how ᵛahhaⁿ~when
 
 
 # Known MEANINGS (and correspondences)
-𔕰 kwi/kwa qui/qua/ que REL relative pronoun
+𔕰 kwi/kwa 𐀒 ku qui/qua/ que REL relative pronoun
 𔖖 #DEUS 𒀭 god ≠ 𔘪 𔘆 𓐪 𓇪 𓊹 <?> 𔕬 𔕦 𔘟 𔕭 𔓇 𔐬 𔖩 𔖪 𔗥 𔕠
 𔖖 #DEUS 𒋾𒉿𒊍 /tiwaz/ sun, Sun-god, God <> 𔓷 ha •Hel  ≠ 𔓏 
 𔖖 TEUS.UB = 𔖖𔓢 Tešup 𔕥 /TASU/TEŠUB/ Teshub 𐎚 𐎘 𐎁 TṮB •TEṮHUB 
@@ -753,7 +757,7 @@ ahha (how, when) ahha~how ᵛahhaⁿ~when
 𔗫 𐙿 𓍱 ⴴ g ڲ ɣ yag fricative @Tifinagh
 𓍲 𐚌 𓍵 𐀆 𐚃 𓍵 𓎛 ⴳ •g گ ɡ yag
 𔕊 𐙪 𔕋𔕌𔕍𔕎 throne
-𔔙 𐙐 __? 𔔚 𔔛 𔔜 𔔝 𐂬 𐘮 WA wohn domus
+𔔙 𐙐 __? 𔔚 𔔛 𔔜 𔔝 𐂬 𐘮 WA 𐘵 wohn domus
 𔖙 𐙡 Ω 𔖚 •oMEGA 
 𔖙 𐊶 CARIAN LETTER TT₂ Titan
 𔗽 laₓ 𐘙 le 𐀩 re 𔗹 hur
@@ -787,7 +791,7 @@ ahha (how, when) ahha~how ᵛahhaⁿ~when
 𔑑 𓂓 ka
 𔒾 𓂓 ka <> 𔓢 𔖺 ?
 𔕠 #vir (gēr)man 戈 个  
-𔘈 phyte<> baut 𔘇 𔘈 𔘉 𔘊 𓊅 
+𔘈 phyte <> baut 𔘇 𔘈 𔘉 𔘊 𓊅 
 𔘘 𔔹 la/li 
 𔘘 𔘗𔘗 𓆄𓆄 [[𓇋𓇋]]
 𔓇 #ta θρίξ ther / dregs  𓁸 hair?

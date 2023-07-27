@@ -4,7 +4,7 @@
 
 [[𓏠]]  
 [𓋉](𓋉)  
-[[𓋊]] Menes 𓋉 Khmin 𓃝 Khmun  
+[[𓋊]] [[Menes]] 𓋉 Khmin 𓃝 Khmun  
 [[𓄟]] Mnaiss ⇔ King Manasseh of Judah (716–662 B.C.E.)  
 
 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]]  

@@ -5,6 +5,8 @@
 3. And [[I]] ak [[ego]] 
 4. Question qui que qua? 𒆠 𒂊
 
+𔕰 kwi/kwa qui qua [[que]] 𐀒 ko 𐘺 •KO 𐀒 Q 
+
 𒆪𒉿 -ku-wa- -que Luwian [particle](https://harjournal.com/wp-content/uploads/harassets/hara202001-00003.pdf)
 
 𒀝 -ak [[que]] genitive case marker 

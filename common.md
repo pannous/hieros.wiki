@@ -1,6 +1,6 @@
 [[𓊃]][[𓏠]]𓈖  
 
-𐀐𐀐𐀕𐀙	ke-ke-me-na	κεκειμένα	cocommon conco'manner !
+𐀐𐀐𐀕𐀙	ke-ke-me-na	κεκειμένα	cocommon conco'manner koko'ment
 
 Zusammen [[con]] [[sym]]  
 

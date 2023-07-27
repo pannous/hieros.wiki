@@ -159,6 +159,9 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 𒍼 𒄃 •grain grano grûnë grurë قَمْح qamḥ 𑄉𑄧𑄟𑄴 gam gheg গম gom •gomg ≈ 𒍼 GING  חִיטָּה khitá "(black)wheat"
 
 
+sur:super 𒀀𒋩𒊏 ʷa-sur-ra   ʷasura  Wasser "water from the depths"
+
+
 𓇔 sur:süd
 𓇔 sour:sweet
 
@@ -205,4 +208,4 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 ypsilon epsilon
 stumm stimmhaft
 
-𐀐𐀫𐀯	ke-ro-si	γεροσ geros <> 𐀒𐀺	ko-wo	κόρFος > κούρος	kouros	young man
+𐀐𐀫𐀯	ke-ro-si	γεροσ geros <> 𐀒 𐀺	koʳwo	κόρFος > κούρος	kouros	young man

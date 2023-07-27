@@ -9,6 +9,8 @@
 
 Q- ᑫ-  𐘌 QA 𐘿 QE 𐘏 QI 𐙴 •QO / QU    	q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo  
 
+𐀒 ko 𐘺 •KO 𐀒 Q qooph 𓎼 𓇋 𓆑 / 𓎼 𓄿 𓆑  
+𔕰 kwi/kwa qui qua [[que]] 
 
 Q was a complex sound now simplified to C/K:  
 ტკივილი tˀkˀivili  Qual (pain)  

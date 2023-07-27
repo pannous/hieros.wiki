@@ -10,7 +10,7 @@
 𓅬𓅭𓅱 pollo fowl pullus "Jungen" young-ones <> 𓄿 𓊪 𓂧 𓅬
 𓅬 הpūr hipūr 𒄭𒁍𒌨 𒅁𒁍𒌨	 hi-pu-ur; ip-pu-ur	"goose"
 𓅭  •puer parrulo papero Erpel drake πάπια pápia bibi 
-𓅭𓏏 part duck, bird piteri ɸatar [[π]]ṭīr 𓅂 πετεινόν 
+𓅭𓏏 part duck, bird piteri ɸatar فتاة fatat in 𒊩𒀾𒃼 [[π]]ṭīr 𓅂 πετεινόν 
 𓅬𓏏 patë బాతు bātu "goose"
 𓅭𓏏 _𒉺𒋢 	pas'pa-su "duck"
 𓅭𓏏 pato bātu bat เป็ด bpèt pet ⚲ "drake" ♂ / "duck" ♀

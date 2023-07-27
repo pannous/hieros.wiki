@@ -23,6 +23,10 @@
 𓐕 𓏏 𓈉 | desert, necropolis | 
 𓐕 𓏏 𓊖 | estate | 
 
+# 𓏱 Mauretania
+𓌻 𓂋 𓅱 𓈉 | desert | Land of the dead 𓏱 
+𓌻 𓂋 𓅱 𓈉 | desert |  <> 𓊿 ምዕራብ məʿrab [[West]]
+
 𓌻 𓂋 𓅱 𓈉 | desert |  <~> 
 𓌻 𓂋 𓅱 𓀁 | desire |
 

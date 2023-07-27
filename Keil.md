@@ -2,6 +2,9 @@
 
 𒈮 𓍊 𓍛 𓍐 𓌂 𓌉 𓌑 𓌃  
 
+𐘸 𐀑 𐚠 𐘹 𐛗 𐃉 𐃋 𐙢 [[Keil]] series 𐀑 𐚠 𐜧 𐜨 𐜩 𐜪 𐜫 𐘸 KI 𐀑 ki
+
+
 𓈔 Keil 𓄹 ⇔ Beil 𓃀 𓈔  
 
 خ ل ل	ḵ-ł-ł	Kuhle:hole keil:caulk  

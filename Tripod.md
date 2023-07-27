@@ -2,7 +2,7 @@ Tripod is a fantastic IE root, as it combines the strong roots tri 3 and pod𓃀
 
 Phonetically and visually  
 
-𐚩 	𐚫 	𐚪	  𐚨  Tripodi  
+𐚩 𐚫 𐚪	𐚨  Tripodi  
 
 𐀴 ti •tri ⇔ 𐚩 𐚫 𐚪 𐚨  tripod  
 𐘦 DE 𐀆 de •drei 3  

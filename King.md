@@ -1,5 +1,9 @@
 𓌢 Kin <> Kingship was an important [[inventions]]  
 
+𐀓𐀙𐀊   ku-na-ja  γυναία  queen, woman
+𐀓𐀙𐀑𐀯  ku-na-ki-si γυναιξί [[gyne]]… woman
+𐀓𐀙𐀐𐀲  ku-na-ke-ta κυναγέτας ᵏhunter κυνηγός kynigós queen-nik König
+
 𒂷𒆠 GÁ~KI ≈ king
 𒂷𒆠 mal-ki [[malik]] "ruler"
 

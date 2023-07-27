@@ -96,6 +96,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 8000 BC: **Oversea** settlement of Mediteranian islands  
 * 8th millennium bark cloth Çatalhöyük bast fibers from oak => **barkcloth** Guangxi ⋍5900 BC => [[Austronesia]] 3000 BC  
 * 7900 BC: **deep sea fishing** (tuna), [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... see Whaling  
+* 7500 BC: stone walled water **well** Atlit Yam (-12 m < NN)
 * 7500 BC: **planned** hunt & work camp : **trading outpost**(Umm Dabaghiya)  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding  
 * 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo)  

@@ -16,6 +16,7 @@
 
 # Kerl ≈ girl
 𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  
+𔐰 child Göre ⋍ 𓂧 κόρη < 𐀒𐀷 koʳwa κόρFα kurva κούρη young woman, girl 𐀒𐀺 koʳwo κόρFος κούρος young man
 𔐱 child Kind ⋍ 𓂝 Kante [[kin]] កូន koun ᱜᱳᱱ gon [[gene]] 仔女 zai2 neoi5 τέκνον téknon  
 𔐰 kid ⋍ qātu ⋍ 𓂧 ча́до čádo ⇔ chick keiki چک cukk çağa qeç@Zazaki শিশু śiśu 𓌢 𒋀 šeš  
 𔐱 lad ⋍ yaldá ⋍ 𓂝 yad  
@@ -99,6 +100,9 @@ Guaraní: mitã
 𒅈𒁕𒌅   girl𓏏 vs Kerl  
 
 Unfortunately there were strong (linguistic) connections between child and serf / [[slave]]  
+
+𐀒𐀷 ko-wa κόρFα > κούρη κόρη kurva girvl young woman, girl
+𐀒𐀺 ko-wo κόρFος > κούρος     young man
 
 # early semitic divergence
 𒀀𒆷𒁺   a-la-du יַלְדָּה yaldá hilad child, lad  

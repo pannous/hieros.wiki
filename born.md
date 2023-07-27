@@ -2,7 +2,12 @@ Born > ben bin : son daughter siblings
 
 𓀔 [[𐎄]] बेटा beṭā बेटी beṭī [[born]] bambino  
 
-[[𒀫]] būru < borjú (calf 𐎓𐎂𐎍 ʿgl[ᵇ](bu) ) born = son, “descendant”  
+[[𒀫]] būru < borjú (calf 𐎓𐎂𐎍 ʿgl[ᵇ](bu) ) 
+
+𒀫 būru πουρο puer בְּרָא bərā پوره pure born "son, descendant" <> calf; young, youngster, chick [[𓅱]] > pollo
+
+𒀫 būru Bursche পুত্ৰ putro 𓅱 chick, son پسر pesa person 
+
 
 𒁀𒉌𒂊 ba-né-e bien "noble-born" (𒌉𒎌)
 

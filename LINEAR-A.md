@@ -5,21 +5,21 @@ https://lineara.xyz/
 Linear-A sign list 2023 | Linear-B after devider
 
 𐘉 𐘠 𐘡 𐙛 𐘤 𐘇 𐘞 𐚏 𐚳 𐘟 𐙝 𐘾 𐛞 𐘿 𐙟 𐙞 𐙬 𐙪 𐚌 𐜢 𐚃 𐙿   | 𐀄 𐀴 𐀹 𐃂 𐀁 𐀠 𐀯 𐀀 𐀭 𐀋 𐃝 𐀏 𐃏 𐂜 𐀤 𐂓 𐀐 𐀆 𐁘 𐋀 𐋁 γ /ᵑkʷ/
-𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲  | 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐀝 𐁖 𐂚   𐊑 𐋅 /I/
-𐘃 𐝠 𐚎 𐘄 𐘅 𐘆 𐘇 𐘘 𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐙊 𐘩 𐘝 𐙴 𐙋 𐚕 𐛃 | 𐀳 𐀵 𐁀 𐀀 𐀇 𐀂 𐀙 𐀩 𐀚 𐀛 𐃓 𐀬 𐀮 𐂐 𐁅 𐀗 𐂕 𐂏 𐂒 𐀦 
+𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲  | 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐀝 𐁖 𐂚   𐊑 𐋅 /I/ 
+𐘃 𐝠 𐚎 𐘄 𐘅 𐘆 𐘇 𐘘 𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐙊 𐘩 𐘝 𐙴 𐙋 𐚕 𐛃 | 𐀳 𐀵 𐁀 𐀀 𐀇 𐀂 𐀙 𐀩 𐀚 𐀛 𐃓 𐀬 𐀮 𐂐 𐁅 𐀗 𐂕 𐂏 𐂒 𐀦 𔘼 𔕭
 𐘶 𐘻 𐘼 𐙧 𐚋 𐚉 𐙆 𐘊 𐚈 𐚒 𐚝 𐛀 𐚗 𐚘 𐚂 𐙃 𐙗 𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 | 𐀍 𐀈 ≠ 𐀰 ≈ 𐀡 ≈ 𐘊 ≠ 𐙰 𐁈 𐃊 𐂦 𐀖 𐂕 𐂏 𐂒 𐀓 𐁁 𐀮 𐂩
 𐙖 𐙸 𐝃 𐙰 𐙽 𐙺 𐝅 𐘭 𐜏 𐜑 𐘴 𐝢 𐝥 𐙕 𐛝 𐜈 𐜟 𐚵 𐛁 𐛔  𐛓 𐚞 | 𐀍 𐀨 𐀽
 𐜌 𐜉 𐜊 𐜋 𐜍 𐜎 𐜒 𐜏 𐜉 𐜐 𐜑 𐜘 𐜗 𐜞 𐜓 𐜔 𐜕 𐜖          
 𐛌 𐘷 𐚜 𐘿 𐚸 𐘆 𐘺 𐙲 𐙱 𐘌 𐘍  𐙹 𐙭 𐚅 𐚇 𐙵 𐙉 𐘅 𐘄 𐘎 𐙘 𐜝 𐚙 𐜜 𐙢 𐙜 𐚍 | 𐃉 𐃋 𐀒 𐁃 𐀣 = 𐘌 𐀼 𐀿 
 𐙊 𐙉 𐛬 𐛭 𐛟 𐛱 𐛮 𐛯 𐛰 𐛲 𐛳 𐛴 𐛵 𐛶 𐛷 𐛸 𐛹   
 𐘥 𐘨 𐘧 𐘬 𐛍 𐚊 𐙚 𐙇 𐛧 𐛨 𐛩 𐛪 𐛫 𐙣 𐙤 𐙥 𐘤 𐙂 𐙙 𐛤 | 𐀭 𐀋 𐁅 𐂛 𐁔 𐂀 𐀪 𐁐 𐁑 𐂁 𐀺 𐃇 𐃘 𐃆 𐃈 
-𐙯 𐘢 𐙛 𐜠 𐙈 𐜣   𐛘 𐛙 𐛚 𐛛 𐛜  | 𐀠 𐀯 𐁄 𐃝 𐂪 𐂫 𓋳  𐃸 
+𐙯 𐘢 𐙛 𐜠 𐙈 𐜣   𐛘 𐛙 𐛚 𐛛 𐛜  | 𐀠 𐀯 𐁄 𐃝 𐂪 𐂫 𓋳  𐃸 𔘮 
 𐘦 𐙁 𐛠 𐛡 𐛢 𐛣 𐘡 𐛅 𐛆 | 𐀆 𐀐 𐀔  
 𐙢 𐚠 𐘹 𐛗 𐛺 𐘸 𐜧 𐜨 𐜩 𐜪 𐜫   | 𐃉 𐃋 𐀑 𐀶 𐂎  : 𐃔 𐃬 𐃞 𐃮 𐃭 𐂾 𐃩 𐃹 𐃰 𐃪 𐃫 𐂗 𐃢 𐃡 𐃱 𐃣 𐃳 𐃄 𐃟 𐃯 𐃤 𐃴 𐃥 𐃨 𐃦 𐃠 𐀉 𐃧 𐃷
-𐚠 𐚡 𐚢 𐚣 𐚤 𐚥 𐚦 𐚧 𐘦 𐚨 𐚩 𐚪 𐚫 𐚬 𐚭 𐚮 𐚯 𐚰 𐛄 𐜰 𐜱 𐜲 𐜳 𐜴 𐚛 𐜯 𐜬 𐜭 𐜮 𐚱 𐜵 | 
+𐚠 𐚡 𐚢 𐚣 𐚤 𐚥 𐚦 𐚧 𐚩 𐚪 𐚫 𐚨 𐘦 𐚬 𐚭 𐚮 𐚯 𐚰 𐛄 𐜰 𐜱 𐜲 𐜳 𐜴 𐚛 𐜯 𐜬 𐜭 𐜮 𐚱 𐜵 | 
 𐘫 𐘪 𐘜 𐙦 𐘽 𐚚 𐘯 𐘰 𐘱 𐚔 𐛐 𐛑 𐛒 𐙩 𐜡 𐛕 | 𐀢 𐁕 𐁆 𐀉 𐁗 𐀜 𐀝 𐂚 𐁖 𐀊 𐁈 𐀸 𐁚
-𐘳 𐘲 𐘟 𐚓 𐚀 𐙠 𐙡 𐚁 𐜦 𐙮 𐙔 | 𐀲 𐀱 𐀟 𐂵 𐁓 𐃗 𐃃 𐂴   
-𐙅 𐛥 𐛦 𐙓 𐜇 𐜥 𐛇 𐘣 𐙳 | 𐁜 𐂰 𐀜 
+𐘳 𐘲 𐘟 𐚓 𐚀 𐙠 𐙡 𐚁 𐜦 𐙮 𐙔 | 𐀲 𐀱 𐀟 𐂵 𐁓 𐃗 𐃃 𐂴 𔗧   
+𐙅 𐛥 𐛦 𐙓 𐜇 𐜥 𐛇 𐘣 𐙳 | 𔗧 𔖓 𔖔 𔖕 𐁜 𐂰 𐀜 
 𐙌 𐘵 𐙐 𐙷 𐘮 𐝡 𐛏 𐛎 𐙏 𐙎 𐙍 𐝣 𐛿 𐜀 𐜁 𐜂 𐛻 𐛼 𐛽 𐛾 𐚄  | 𐂑 𐀃 𐀎 𐁗  𐀷 𐂧 𐂨 𐂸 𐂞 𐃒 𐁇 𐂖 𐃁 𐃛 𐃙 𐂬 𐂡 𐃁 𐃀 𐃑 𐃲 𐂱 𐂹 𐂺
 𐙼 𐚲 𐜶 𐙄 𐙀 𐙱 𐚖 𐚹 𐚺 𐚻 𐚼 𐘫 | 𐀢 𐁂 𐂋 𐂊 𐃶 𐂄 𐂅 𐂃 𐂂 𐂠 𐁙 𐁉
 𐘆 𐛈 𐛉 𐛊 𐛋 𐘋 𐘕 𐘖 𐛂 𐛖 𐘏 𐘑 𐚽 𐘐 𐘒 𐘓 𐘔 𐚾 𐛯 | 𐁒 𐂉 𐂍 𐀥 𐂇 𐂈 𐂆 𐀘 𐂌 𐀕 𐀄
@@ -33,16 +33,18 @@ Linear-A sign list 2023 | Linear-B after devider
 𐂤 LB156 TURO2 cheese 𐀶𐁊
 𐂚 bronze 𐘰 PA₃ 𐙩?
 
+𐚩 𐚫 𐚪 𐚨 𐃠 TRI 𐃦 tripod 𐀴 ti •tri Topf 𐀉 du drei vs 𐀢 𐁕 𐚄 𐃦
+
 
 Syllabary Linear-A:    										Linear-B :  
 A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O   𐘉 U  𐙆   	a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u 𐃂 
-D- 𐘀 DA 𐘦 DE 𐘆 DI 𐚋•DO  𐚩•DU₂    	d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
+D- 𐘀 DA 𐘦 DE 𐘆 DI 𐚋•DO  𐚩 •DU₂    	d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 J- 𐘱 JA 𐘧 JE 𐙎 •JI 𐙽•JO 𐙏•JU     j- 𐀊 ja 𐀋 je 𐀍 jo 𐀎 ju  
 K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU    	k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
 M- 𐙁 MA 𐘋 ME 𐘒 MI 𐙗•MO 𐘕 MU      m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
 N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐘩 NWA 𐘯 NU    	n- 𐀙 na 𐀚 ne 𐀛 ni 𐀜 no 𐀝 nu  
 P- 𐘂 PA 𐙠•PE  𐘢 PI 𐘊 PO 𐘫 PU    	p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu  
-Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴 •QO / QU    	q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo  
+Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴 •QO / QU    	q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo 𐀒 qoo 
 R- 𐘴 RA 𐘙 RE 𐚌•RI 𐝁𐘁 RO 𐘘 RU    	r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru  
 S- 𐘞 SA 𐘈 SE 𐘤≈𐙛•SI 𐙰•SO 𐘲 SU    	s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU    	t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
@@ -64,7 +66,7 @@ R/L S/Š P/B series are collapsed W≈V≈F
 𐚌 𐙪 𐋁 Ɡ @ Berber <> 𐙿 𓍱 ⴴ ɣ γ gʳ G₂ @ Berber  𐙬 𐙞 𐚃 𓍲 𓍶 #šn ǧn •gn 
 𐚌 𐙪 𐋁 γ /ᵑkʷ/ @ Carian 𐋀 𐁘 in Linear-B
 𐚌 𐙪 𐋁 𐋄 ĝ @ Carian Ϫ ϫ ʒ dʒ @ Coptic
-𐚌 𐙪 𐋁 𐋄 𐀋 JE < G in 𐀂𐀋𐀩𐀊 ʰiᵍ-e-re-ja Hexerin 𓎛 𓂓 𓄿 𓀁 𓏪 𓋾
+𐚌 𐙪 𐋁 𐋄 𐀋 JE < G in 𐀂𐀋𐀩 𐀊 ʰiᵍ-e-re-jaⁿ Hexerin 𓎛 𓂓 𓄿 𓀁 𓏪 𓋾
 𐚌 𐜢 𐀆 de 𐚌 •dje ʒe ǵe 
 𐚌 𐜢 𐀐 ke ≈ kʷ
 
@@ -175,7 +177,8 @@ Refinements:
 𐘻 = 𐚋 looks very different, like 𓂠 ≈ 𓂟 [[manu]] vs 𐘻 ≠ 𐘼   𐝥𐚋 = 𐝥𐘻 ☑
 𐙕 •RI mostly looks like a wavy flag S|
 𐙁 MA mostly looks like a face with horns or ears ☺ or a circle with two lines, exactly like 𐙬 reverse <> 𐙮 𐙔
-𐙂 KU mostly looks like rotated 𐘈 𐘙 𐘤 that is 𐙙𐙤  like bow & arrow 𐙂 sometimes 𐘈 𐘙 𐘤 upside down!!
+
+𐙂 KU 𐀓 ku ≈ 𐙙𐙤 mostly looks like rotated 𐘈 𐘙 𐘤 that is like 𓌕𓐮 bow & arrow 𐙂 sometimes 𐘈 𐘙 𐘤 upside down!!
 𐙂 KU is probably equivalent to 𐘤 in [[gender]] ligatures vs 𐘂 PA 
 𐙂 KU 𐙙𐙤 ∑𐙤 sometimes looks like [[swallow]] with extra feet 
 𐘏 𐘑 𐚽 𐘐 see [[gender]]

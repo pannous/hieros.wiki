@@ -22,6 +22,8 @@ See [𓈗](𓈗) for egyptian variants
 𒀀𒋗 𒉀 ᵕa.tu5 •water "wash, bathe"  
 𒀀𒀀𒋗𒉀 ᵕa.tu17 •water "wash, bathe"  
 
+𒀀𒋩𒊏 ʷa-sur-ra   ʷasura  Wasser "water from the depths"
+
 𒀀𒌤  a-de2 "flood, flood season, flooding"  
 𒀀𒌤𒀀 a-de2-a  √[[water]]  
 

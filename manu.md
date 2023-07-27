@@ -1,4 +1,4 @@
-𐀗 moⁿ PIE *mon-u- manu- 
+𐀗 moⁿ PIE *mon-u- manu- 𔑿 mu 𔖻 mi [[4]] [[finger]]s
 
 𓂠 ma… ≈ 𓂟 [[manu]] manual ⇔ [[main]]  
 

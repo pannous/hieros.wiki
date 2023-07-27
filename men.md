@@ -1,6 +1,6 @@
 [𓏠](𓏠) Gamen [[Ge]]-[Menge](Menge) [[Numbers]]  
 
-𓏠 𓈖 𓃒  ≈ 󱁕  
+𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ   
 
 [[𓄣]] -men noun-forming suffix ⇔ manner [[ment]] [[𒈨𒌍]] mes  
 

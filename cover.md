@@ -64,3 +64,7 @@ Schatz < Schutz < Schultz < Schildh 𐍃𐌺𐌹𐌻𐌳𐌿𐍃 s'gilde  s'keyt
 
 𒄭𒇲	HI.la₂ [[cover]] (with hides) 	
 𒄭𒇲	HI.la₂ heil- < καλύπτω kalúptō <> occulō	
+
+
+𓎛 𓃀 𓋴 𓋳 ma.hrbst "covering" <>
+𓏱 morbid <> Mureybet مريبط 'covered'

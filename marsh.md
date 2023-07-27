@@ -1,6 +1,8 @@
 [[𒀂]] = 𒀀𒍗 A×MUERT marsh  
 [[𒀂]] = 𒀀𒁁 A×BAD AGAM agammum “Äcker,marsh”  
 
+𒀀𒊮 mû.šag •masak መስክ mäsk marsh 𓇐 ≈ 𓇏 ≈ [[𒃷]] [[field]] [[acre]]
+
 𓇥 𓂋 𒈪𒈲 miṣir "border" ma.ṣir <> [[march]] [[marsh]] [[Mizraim]]
 
 𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark Morast Moor :

@@ -43,6 +43,8 @@ few мæнги mængi мæнкъæй mænk’æj
 3 shamnt 𓐍𓂸𓏏 chnt/khmt/shamn𓏏 Ϣomte@COPT ⇔ Ξ ξan san 三!  
 3'rd order cent=100 ⇔ 𓐍kreis:pi[𓂸] 3.14 ⇔ [𓂸]  
 3 Samen 𓇡 'EŠ' 𒀼 '3' 𒐁 ≠ 𒌍 30 𒑋 𒐗 vs 7,8  
+6 tʊmɪn
+8 𓋴 𓏠 𓈖  𒐍 ስምንት semment ≠ seventh 
 9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu  
 
 𓋬𓂧𓏛𓀀𓁐𓏥 crowd ⇔ Math  

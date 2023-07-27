@@ -6,6 +6,13 @@ Lapis lazuli
 
 𒎎𒍝𒆳𒀀  la-za-kurᵇduru₅ ლაჟვარდი lažvardi…[[dura]] वैडूर्य vaiḍūrya 
 
+𒎎𒍝𒆳𒀀  zaᵇkur-duru₅ 𓐍 𓊃 𓃀 𓂧 𓈓 kurzabduru
+
+𓐍 𓊃 𓃀 𓂧 𓈓 •Kurspat
+𓐍 𓊃 𓃀 𓂧 𓈓 •kuzbaⁿδo > kusvaño > κύFανος 𐀓𐀷𐀜 ku-wa-no
+𓐍 𓊃 𓃀 𓂧 𓈓 •kuzbaⁿχειρό > kusvanqe > 𐀓𐀷𐀜𐀤  ku-wa-no-qe 
+
+
 𒎎 𒍝𒆳𒀀  na4 za-gin₃ᵖduru5  (sic!)  zaginduru  "lapis" 
 
 𒍝𒆳 zagin ≈ 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥 reverse
