@@ -108,7 +108,7 @@ The authors …
     did not give much tought to layout (bent and tilted lines, uneven line spacing, crooked template-drawn circles, overlapping ad overflowing diagrams, etc. etc.)  
     worked at the VMS for many months, perhaps several years.  
 
-The botanical images are about as scientific as medival third hand depictions of elephants and giraffes:
+<!-- The botanical images are about as scientific as medival third hand depictions of elephants and giraffes:
 
 ![](https://flashbak.com/wp-content/uploads/2020/04/elephant-medieval.jpg)
 ![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fflashbak.com%2Fwp-content%2Fuploads%2F2020%2F04%2Fmiddle-ages-elephants10-1200x1198.jpg&f=1&nofb=1&ipt=d8d9b7c6adab25c465273fc3ab3f1e5eca6f80f2ad04ffd56c0a4db318d379c2&ipo=images)
@@ -117,7 +117,7 @@ The botanical images are about as scientific as medival third hand depictions of
 ![](https://www.top10hq.com/wp-content/uploads/2018/03/Camelopards.jpg)
 
 We now know that the archetypes of the depicted animals are in fact real. Similar 'precision' seems to dominate the images of the botanical section.
-
+ -->
 
 # Topics and hands
 
