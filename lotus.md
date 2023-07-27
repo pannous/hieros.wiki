@@ -1,6 +1,6 @@
-# lotus
+# lotus  
 
-𑁍 LOTUS [[Brahmi]] sign 
+𑁍 LOTUS [[Brahmi]] sign  
 
 𓆼 lotus plant  
 
@@ -41,5 +41,5 @@ Definative reanalysis between
 𓊃 𓈙 𓈖 𓏴 𓀜 | © weave | spinnen?  
 𓊃 𓈙 𓈖 𓏴 𓍢 𓏥 | ropes, cordage | 'sehrschön' ⇔ Lotus  
 
-𓆼 λωτός = 30+70+300+6xx … changing this to 1000 according to the 28 stanca 'theory' requires Χ Ψ hackery
-so the only big coincidence of this 'theory' is not even a match?
+𓆼 λωτός = 30+70+300+6xx … changing this to 1000 according to the 28 stanca 'theory' requires Χ Ψ hackery  
+so the only big coincidence of this 'theory' is not even a match?  
