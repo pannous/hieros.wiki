@@ -133,9 +133,9 @@ Topic 4: gokaiin al gokain gokeedy otaiin ar gokeey lkaiin chey gotaiin oteey lc
 Topic 5: okaiin or gokain ol gokar chol gokaiin okar okaiin goal godaiin gokol otain okain okal chdy kaiin olkain gotaiin okol gokeo  
 
 
-Chinese phonology has a very limited set of consonants at the end of words, mostly n and g, rarely r and in Cantonese some exceptions. Words starting with consonants are mostly of the form a- wu- /u/ yi- /í/. This yields a very preliminary incomplete mapping:
+Chinese phonology has a very limited set of consonants at the end of words, mostly n and g, rarely r and in Cantonese some exceptions. Words starting with consonants are mostly of the form a- wu- /u/ yi- /í/. This motivates a very preliminary incomplete mapping:
 
-Map dy⇨ng d⇨ń l⇨ƞ o⇨í/yi go⇨yi'  
+Map d⇨ń dy⇨ng l⇨ƞ o⇨í/yi go⇨yi'  
 
 Topic 0: cheng ńaiin sheng íƞ aiin chíƞ ír ar yi-keeng yi-keng yi-kain chey yi-keey yi-kaiin shey aƞ ńar chír ńaƞ íkaiin  
 Topic 1: ńaiin chíƞ chír thy chy shíƞ shí cthíƞ cthír shír shy chí ng chaiin ńain yi-tchy ítchy cheír ńír they  
@@ -163,8 +163,7 @@ d⇨ń poses a problem for the most frequent word, which would be ḫen under d�
 
 The long tail is especially interesting since long words show combinations similar to qíngkøiŋ, miŋ'ckhíï …
 
-This is certainly not the final word but should encourage further research. In fact, in order to not introduce bias into further research, a full mapping is intentionally not provided here. In this context note that Cantonese does allow other consonants than 'n' 'g' at the end of words, though rarely. at the end of words, mostly n and g, rarely r and
-
+This is certainly not the final word but should encourage further research. In fact, in order to not introduce bias into further research, a full mapping is intentionally not provided here. 
 
 References and recommended further reading:  
 
