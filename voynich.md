@@ -1,4 +1,4 @@
-Folio 98 of the Voynich Manuscript contains Indo-Arabic numerals presumably annotating numbers:  
+Folio 49b (page 98) of the Voynich Manuscript contains Indo-Arabic numerals presumably annotating numbers:  
 
 ![Voynich numbers 1-5](https://user-images.githubusercontent.com/516118/255859045-5e8f1d0a-9cbb-456c-997a-08530b8dfa1b.png)  
 
@@ -107,23 +107,33 @@ The authors …
     had practically no geometric sensibility or education.  
     did not give much tought to layout (bent and tilted lines, uneven line spacing, crooked template-drawn circles, overlapping ad overflowing diagrams, etc. etc.)  
     worked at the VMS for many months, perhaps several years.  
-    was fond of drawing naked women, (in a very stereotyped manner) but not naked men.  
+
+The botanical images are about as scientific as medival third hand depictions of elephants and giraffes
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fflashbak.com%2Fwp-content%2Fuploads%2F2020%2F04%2F
+elephant-medieval.jpg&f=1&nofb=1&ipt=958fa4a83ce0ad3c16cac2b4c0113733cd20ac471e37ff48afbc568ab6b6fd3c&ipo=images)
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fflashbak.com%2Fwp-content%2Fuploads%2F2020%2F04%2Fmiddle-ages-elephants10-1200x1198.jpg&f=1&nofb=1&ipt=d8d9b7c6adab25c465273fc3ab3f1e5eca6f80f2ad04ffd56c0a4db318d379c2&ipo=images)
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fflashbak.com%2Fwp-content%2Fuploads%2F2020%2F04%2Fmiddle-ages-elephants1-1200x646.jpg&f=1&nofb=1&ipt=2bcbd232a3d1ad5aa339f7fc90ae4a19f658bbc195c778a49c55cb62075a1d61&ipo=images)
+![](https://blogs.bl.uk/.a/6a00d8341c464853ef0240a516355a200b-500wi)
+![](https://images2.minutemediacdn.com/image/upload/c_fit,f_auto,fl_lossy,q_auto,w_728/v1555922543/shape/mentalfloss/demonic-giraffe.png)
+![](https://www.top10hq.com/wp-content/uploads/2018/03/Camelopards.jpg)
+We now know that the archetypes of the depicted animals are in fact real. Similar 'precision' seems to dominate the images of the botanical section.
 
 
+# Topics and hands
 
 Two languages/dialects 4-5 hands  
 ![](https://user-images.githubusercontent.com/516118/255875240-d3099c41-b671-4ee0-aa86-700def761d25.png)  
 
 
-Topics cluster with specific words:  
-
-![](https://user-images.githubusercontent.com/516118/255875765-06c85bb7-d0a7-466b-bbcd-54faaa5cc639.png)  
-
 Topics are correlated with the different 'hands':  
 
 ![](https://user-images.githubusercontent.com/516118/255876020-edc5fea7-f254-4c72-b8ed-979dfd70efa3.png)  
 
-Most frequent words by topic:  
+Topics cluster with specific words:  
+
+![](https://user-images.githubusercontent.com/516118/255875765-06c85bb7-d0a7-466b-bbcd-54faaa5cc639.png)  
+
+Most frequent words by topic (using standard EVA transcription, NOT to be read phonetically):  
 
 Topic 0: chedy daiin shedy ol aiin chol or ar gokeedy gokedy gokain chey gokeey gokaiin shey al dar chor dal okaiin  
 Topic 1: daiin chol chor thy chy shol sho cthol cthor shor shy cho dy chaiin dain gotchy otchy cheor dor they  
@@ -162,6 +172,10 @@ A similar very tentative mapping yields these most frequent words:
 d⇨ń poses a problem for the most frequent word, which would be ḫen under d⇨ḫ or ńan/nam under d⇨ń.  
 
 The long tail is especially interesting since long words show combinations similar to qíngkøiŋ, miŋ'ckhíï …  
+
+Since ch has ligatures with P, t, k and f and is predominantly found at words starts, it's likely that ch denotes aspiration pʰ tʰ kʰ fʰ (bʰ?).
+
+As noted by Bowern [1], chedy and shedy (cheng/sheng) should be variants of the same word in order to match the zipf distribution, which seems very plausible and may hint at a lack of expertise on side of the original scribe when writing down what he heard.
 
 This is certainly not the final word but should encourage further research. In fact, in order to not introduce bias into further research, a full mapping is intentionally not provided here.  
 
