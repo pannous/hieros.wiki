@@ -1,30 +1,88 @@
-It's probably Romani written in a Syriac script. The users here claiming it's Hebrew or Turkic aren't linguists.
 
-the apparent division of the year into 360 days (rather than 365 days), in groups of 15 and starting with Pisces, are features of the Chinese agricultural calendar (jie qi, 節氣). The main argument against the theory is the fact that no one (including scholars at the Chinese Academy of Sciences in Beijing) has been able to find any clear examples of Asian symbolism or Asian science in the illustrations. Dragon!
+Folio 98 of the Voynich Manuscript contains Indo-Arabic numerals presumably annotating numbers.
 
-East Asian origins are supported by Character Entropy [0], the only halfways plausible alternative being other tonal languages maybe in the Niger-Congo, Malayo-Polynesian, or Tibeto-Burman families. 
+![Voynich numbers 1-5](https://user-images.githubusercontent.com/516118/255859045-5e8f1d0a-9cbb-456c-997a-08530b8dfa1b.png)
+
+Wether these annotations were contemporary and informed or later guesses, the repeating character sequences do hint at a true connection with numerals:
+
+![Voynich numbers repeated](https://user-images.githubusercontent.com/516118/255862071-a642ed29-1a3b-4965-a1ba-f56cbbf19daf.png)
+
+Interestingly numerals in the various derivatives of Brahmi scripts (in 5½ out of 7 cases) show a remarkable similarity:
+
+1 ≈ 'o' ౧ ၁ 
+2 ≈ २  
+3 ≈ '9' ≈ ၃ 
+4 ≈ 'ˢ' ≈ ၄     II. 'ᶜ' ≈ ༤
+5 ≈ '𓎆' ≈ 𑁖 ≈ ༥  II. 'ᵓ' ٥ @ arabic
+6 ≈ 'ꠉ' ≈ ೬ ?
+7 ≈ ౭ 
+8 ≈ 0 ≈ P ?
+
+While no extant Brahmi derived script matches the numerals perfectly, Myanmar with 4 out of 7 good matches comes closest:
+
+𑁍 LOTUS
+
+Brahmi 		|Telugu | Myanmar| Other
+------------|-------|--------|---------------
+𑁒 ONE 		| ౧		| ၁  	 |
+𑁓 TWO 		| ౨ 	| ၂ 	 | २ Devanagari
+𑁔 THREE 	| ౩ 		| ၃ 	 |
+𑁕 FOUR 		| ౪ 		| ၄ 	 | ༤ Tibetan
+𑁖 FIVE 		| ౫ 	| ၅ 	 | 𑁖 Brahmi
+𑁗 SIX 		| ౬ 		| ၆ 	 | ೬ Kannada
+𑁘 SEVEN 		| ౭ 		| ၇ 	 |
+𑁙 EIGHT 	|  ౮ 	| ၈ 	 |
+𑁚 NINE 		| ౯
+𑁛 TEN
+
+Six is the most problematic in this series, there is no (known) good approximation, in general the form might be closest to Brahmi signs for L.
+ꠉ บ <> ៦ ๖ ໖ ೬ ၆ <> LO  ល LY ឭ liao LLLA  ഴ LA  ல LA  ల PLA  ป LA ལ BUT ౫ = 5 !
+
+
+The representation of numbers using letters of derived Brahmi scripts was often used in various metrical compositions, which are poetic verses with specific rules for rhythm and syllabic count, especially during the classical period of Indian mathematics and astronomy (roughly from the 5th to the 12th century CE).
+
+Just like Roman alphabets don't reveal the underlying language, Brahmi derived signs are compatible with a wide swath of languages: All far eastern languages of countries that adopted Buddhism, e.g. :
+
+౧ telugu ->  Dravidian:Tamil,Telugu PIE:Pallava,Prakrit, Sanskrit!, Brahmic/Sharada 
+၁ myanmar ->  Burma: Sino-Tibetan  
+
+
+So other methods of linguistics need to be applied to make possible connections to language families:
+
+Word length distribution hints at any tonal language such as:
+![Vietnamese binomial](https://www.ic.unicamp.br/~stolfi/voynich/02-01-18-chinese-redux/fig/qoko-viqr-engl-latn.png)
+or Chinese:
+![Chinese binomial](https://www.ic.unicamp.br/~stolfi/voynich/02-01-18-chinese-redux/fig/chin-fxpy-binom.png)
+or other…
+
+Tonal languages are further dictated by Character Entropy [0], the only plausible alternatives to Sino-Tibeto-Burman origins being other tonal languages maybe in the Niger-Congo or Malayo-Polynesian families. 
  
-Vietnamese:
-https://www.ic.unicamp.br/~stolfi/voynich/02-01-18-chinese-redux/fig/qoko-viqr-engl-latn.png
-Chinese:
-https://www.ic.unicamp.br/~stolfi/voynich/02-01-18-chinese-redux/fig/chin-fxpy-binom.png
 
-Min Dong and Hakka belong to the Sino-Tibetan language family, specifically to the Chinese branch. The study [0] did not include pinyin or wade-gils transliterations of Mandarin, Cantonese or other Chinese dialects, so ancestral forms of these could be good candidates too. The Voynich script originated in the 15th century CE, about a century after the return of Marco Polo and the very successful publication of his Livre des Merveilles du Monde or Devisement du Monde ("Description of the World").
-It is important that the text was composed in a European context though, as evidenced by much of the iconography. 
+Min Dong and Hakka belong to the Sino-Tibetan language family, specifically to the Chinese branch. The study [0] did not include pinyin or wade-giles transliterations of Mandarin, Cantonese or other Chinese dialects, so ancestral forms of these could be good candidates too. The Voynich script originated in the 15th century CE, about a century after the return of Marco Polo and the very successful publication of his Livre des Merveilles du Monde or Devisement du Monde ("Description of the World"). It is important that the text was composed in a European context though, as evidenced by much of the iconography. 
 
-Statistics rule out substitution cyphers of any non-tonal language, as well as 'random' babbling since except for character entropy, the script has structural features and statistics very typical of real languages, specifically letter frequency curve. Cyphers which would break Zipfs law are also ruled out.
+Statistics rule out substitution cyphers of any non-tonal language, as well as 'random' babbling since the script has structural features and statistics very typical of real languages, specifically typical word and letter frequency curves. 
 
-Evidence:
+Cyphers which would break Zipfs law are also ruled out.
+
+Word duplication or triplication is a puzzling feature of the Voynich script, but a grammatical feature of said languages especially if one makes the assumtion that tones are not represented in the transcription system.
+
+In fact there is an infamous 94 word long chinese poem in which every word is pronounced shi ([ʂɻ̩]) :
+https://en.wikipedia.org/wiki/Lion-Eating_Poet_in_the_Stone_Den
+
+
+The apparent division of the year into 360 days (rather than 365 days), in groups of 15 and starting with Pisces, are features of the Chinese agricultural calendar (jie qi, 節氣). No one (including scholars at the Chinese Academy of Sciences in Beijing) has been able to find any clear examples of Asian symbolism or Asian science in the illustrations (except maybe for Lotus and Dragon) indicating that the document was produced in Europe after the return of the Marco Polo delegation. 
+
+
+Summary of Evidence:
 European symbolism with some middle eastern elements
-Tonal language with strong word-start word-end differentiation
-Voynich follows Zipfs law 
+Voynich vocabulary follows Zipfs law 
 Two dialects, five hands
 Brahmi numerals / numbers
 Chinese calendar ( 360 = 2 * 12 * 15 )
 Numerals coincide with letters, similar to Greek and Sanskrit ancestors.
 
-The author …
-    was generally inserted in the European culture.
+The authors …
+    were generally inserted in the European culture.
     had seen typical medieval herbals and astrological writings, and imitated that style.
     had good handwriting,
     had limited artistic abilities (the quality of drawings clearly improved as he worked on the VMS).
@@ -35,40 +93,89 @@ The author …
 
 Buddhists chants? Who sings about flowers?
 
-Chinese investigated:
-https://web.archive.org/web/20180928122339/http://graphometrie.free.fr/publications/Voynich_en.pdf
-Stolfi’s Chinese Voynich hypothesis https://www.ic.unicamp.br/~stolfi/voynich/02-01-18-chinese-redux/
 
-The representation of numbers using letters of derived Brahmi scripts was often used in various metrical compositions, which are poetic verses with specific rules for rhythm and syllabic count, especially during the classical period of Indian mathematics and astronomy (roughly from the 5th to the 12th century CE).
-
-Just like Roman alphabets don't reveal the underlying language, Brahmi derived signs are compatible with a wide swath of languages: All far eastern languages of countries that adopted Buddhism, e.g.
-telugu ONE  ౧ (Dravidian:Tamil,Telugu PIE:Pallava,Prakrit, Sanskrit!, Brahmic/Sharada )
-myanmar ONE ၁ (Burma: Sino-Tibetan)
-
-We need to rely on other evidence to establish which language family might have been encoded, specifically the evidence for a tonal language.
-
-
-
-Theory: Some member of the Marco Polo delegation tried to teach some (southern?) Chinese dialect to European scholars.
-
-1 ≈ 'o' ౧ ၁ <> 𓁹 𓂂 eyen ain yin ≠ 5
-2 ≈ २ ≠ ၃ :
-3 ≈ '9' ≈ ၃ <> و ೩ ౩ 
-4 ≈ 'ˢ' 'ᶜ' <> ༤ 𑁕 𑁪 ૪ ੪ ৪ 𑀫 MU 𒇹 𒐼 le'mu 𔗘𔖻  mi|𔑿  mu  <> ક ka qatre?
-5 ≈ '𓎆' ≈ 𑁖 ≈ ༥ II. ᵓ ٥ @ arabic
-6 ≈ reverse ꠉ บ <> ៦ ๖ ໖ ೬ ၆ <> LO  ល LY ឭ liao LLLA  ഴ LA  ல LA  ల PLA  ป LA ལ
-7 ≈ ౭ = ౭ <> ક ≠ 2 !!
+Speculative phonology of some numbers
+1 ≈ 'o' ౧ ၁ <> 𓂂 ain yin ≈ yi 
+2 ≈ २ 'r' 
+3 ≈ '9' ≈ ၃  ?
+4 ≈ 'ˢ' 'ᶜ' <> ၄ ༤  'ci' / 'si'  vs  𑁕 𑁪 ૪ ੪ ৪ 𑀫 MU 𔖻 𔑿 mi mu 𔗘 𒐼 le'mu 𒇹  
+5 ≈ '𓎆' ≈ 𑁖 ≈ ༥ II. ᵓ ٥ @ arabic <> ه/و hu/wu ?
+6 ≈ ꠉ บ ೬ <> ៦ ๖ ໖ ၆ LO ល LY ឭ liao LLLA  ഴ LA  ல LA  ల PLA  ป LA ལ   BUT ౫ = 5 !
+7 ≈ ౭ = ౭  si? qi?
 8 <> 0 ? P? pa 𐋨 ba ?
 
+Note that the series does [not repeat predictably after 5](https://camo.githubusercontent.com/338a2d6b8f43bea31b6d356b4b488fb62d7ce8d6ed81636d5370cf4f788d82c9/68747470733a2f2f707265766965772e726564642e69742f3775763833716b70336e6462312e706e673f77696474683d31313626666f726d61743d706e67266175746f3d7765627026733d64343066343138303966313836303365333432366634646666646136663932633863313863363032)
 
-[0] Character Entropy in Modern and Historical Texts: Comparison Metrics for an Undeciphered Manuscript
-Luke Lindemann, Claire Bowern https://arxiv.org/abs/2010.14697 May 20, 2021
-[1] The Linguistics of the Voynich Manuscript Claire L. Bowern and Luke Lindemann
+The three series look like
+P 1 2 3 4 5 6? 7? 
+P 1 2 3 4 5 6'? 
+P 1 2 3 4 5 X
+"3 4 6? 3"
+
+
+Two languages/dialects 4-5 hands
+![](https://user-images.githubusercontent.com/516118/255875240-d3099c41-b671-4ee0-aa86-700def761d25.png)
+
+
+Topics cluster with specific words:
+
+![](https://user-images.githubusercontent.com/516118/255875765-06c85bb7-d0a7-466b-bbcd-54faaa5cc639.png)
+
+Topics are correlated with the different 'hands':
+
+![](https://user-images.githubusercontent.com/516118/255876020-edc5fea7-f254-4c72-b8ed-979dfd70efa3.png)
+
+Topic 0: chedy daiin shedy ol aiin chol or ar gokeedy gokedy gokain chey gokeey gokaiin shey al dar chor dal okaiin
+Topic 1: daiin chol chor thy chy shol sho cthol cthor shor shy cho dy chaiin dain gotchy otchy cheor dor they
+Topic 2: aiin ar al or okar air otaiin oteos oteey okaiin otar oteody okal cheody chdy otal am dar ykar okey
+Topic 3: okeol cheol gokeey gokeol okey cheor cheey shey sheol ckhey cheody ol cheo oteey okey gokeody okol gokeedy chey dol
+Topic 4: gokaiin al gokain gokeedy otaiin ar gokeey lkaiin chey gotaiin oteey lchedy chol chy raiin lkeey gotain chaiin otain
+Topic 5: okaiin or gokain ol gokar chol gokaiin okar okaiin goal godaiin gokol otain okain okal chdy kaiin olkain gotaiin okol gokeo
+
+Map dy->ng d->ń l->ƞ o->í/yi go->yi'
+
+Topic 0: cheng ńaiin sheng íƞ aiin chíƞ ír ar yi-keeng yi-keng yi-kain chey yi-keey yi-kaiin shey aƞ ńar chír ńaƞ íkaiin
+Topic 1: ńaiin chíƞ chír thy chy shíƞ shí cthíƞ cthír shír shy chí ng chaiin ńain yi-tchy ítchy cheír ńír they
+Topic 2: aiin ar aƞ ír íkar air ítaiin íteís íteey íkaiin ítar íteíng íkaƞ cheíng chng ítaƞ am ńar ykar íkey
+Topic 3: íkeíƞ cheíƞ yi-keey yi-keíƞ íkey cheír cheey shey sheíƞ ckhey cheíng íƞ cheí íteey íkey yi-keíng íkíƞ yi-keeng chey ńíƞ
+Topic 4: yi-kaiin aƞ yi-kain yi-keeng ítaiin ar yi-keey ƞkaiin chey yi-taiin íteey ƞcheng chíƞ chy raiin ƞkeey yi-tain chaiin ítain
+Topic 5: íkaiin ír yi-kain íƞ yi-kar chíƞ yi-kaiin íkar íkaiin yi-aƞ yi-ńaiin yi-kíƞ ítain íkain íkaƞ chng kaiin íƞkain yi-taiin íkíƞ yi-keí
+
+
+References and recommended further reading:
+
+[0] Luke Lindemann, Claire Bowern : Character Entropy in Modern and Historical Texts https://arxiv.org/abs/2010.14697 May 20, 2021
+[1] Claire L. Bowern and Luke Lindemann: The Linguistics of the Voynich Manuscript 
 https://www.annualreviews.org/doi/pdf/10.1146/annurev-linguistics-011619-030613 November 11, 2020
-[2] Topic Modeling in the Voynich Manuscript
+[2] Rachel Sterneck, Annie Polish, Claire Bowern: Topic Modeling in the Voynich Manuscript https://arxiv.org/abs/2107.02858 
 [3] Cardan grille https://www.reddit.com/r/voynich/comments/oyeayi/a_cipher_wheel_inspired_by_rene_zandbergens_paper/
 [4] 360 degrees https://www.reddit.com/r/voynich/comments/dd4zj2/zodiac_and_moirogenesis_paranatellonta/
 [5] General Observations https://www.reddit.com/r/voynich/comments/mt18bu/some_general_observations/
+[6] Stolfi’s Chinese Voynich hypothesis https://www.ic.unicamp.br/~stolfi/voynich/02-01-18-chinese-redux/
+[7] Chinese investigated: https://web.archive.org/web/20180928122339/http://graphometrie.free.fr/publications/Voynich_en.pdf
+
+
+
+
+
+
+
+
+
+
+
+
+myanmar ONE ၁ 
+myanmar TWO ၂
+myanmar THREE   ၃
+myanmar FOUR    ၄
+myanmar FIVE    ၅
+myanmar SIX ၆
+myanmar SEVEN   ၇
+myanmar EIGHT   ၈
+
+
+
 
 l appears in front and end => n/ŋ?
 lk => ŋg => ŋ?
@@ -84,21 +191,11 @@ o'tchy => yixi ?
 go'tchy 
 
 
-Topic 0: chedy daiin shedy ol aiin chol or ar gokeedy gokedy gokain chey gokeey gokaiin shey al dar chor dal okaiin
-Topic 1: daiin chol chor thy chy shol sho cthol cthor shor shy cho dy chaiin dain gotchy otchy cheor dor they
-Topic 2: aiin ar al or okar air otaiin oteos oteey okaiin otar oteody okal cheody chdy otal am dar ykar okey
-Topic 3: okeol cheol gokeey gokeol okey cheor cheey shey sheol ckhey cheody ol cheo oteey okey gokeody okol gokeedy chey dol
-Topic 4: gokaiin al gokain gokeedy otaiin ar gokeey lkaiin chey gotaiin oteey lchedy chol chy raiin lkeey gotain chaiin otain
-Topic 5: okaiin or gokain ol gokar chol gokaiin okar okaiin goal godaiin gokol otain okain okal chdy kaiin olkain gotaiin okol gokeo
 
 
 
 
-
-
-
-
-α β ζγ δ ε ϝφ γζ η ι  θ κ λ μ νξ οω πφ ξ  ϱ ςσ ψ τ υ φ ω χ υ ζ ϊ ϋ ό ύ ώ ϐ
+α β ζγ δ ε ϝφ γζ η í  θ κ λ μ νξ οω πφ ξ  ϱ ςσ ψ τ υ φ ω χ υ ζ ϊ ϋ ό ύ ώ ϐ
 
 EVA:
 ' ,
@@ -106,12 +203,12 @@ a a
 b 𐌳  runic dax
 c cc/2
 d 8
-e ι  ιι:=u/ü
+e í  íí:=u/ü
 f f
-g g 8ι
+g g 8í
 h z ch/2 cc/2 
 i \
-j <> g 8ι
+j <> g 8í
 k k
 l 𓍲 ლ ok GEORGIAN LETTER LAS     
 m ry
@@ -256,30 +353,11 @@ Signs in quotes are best approximations and may be replaced with better approxim
 7 ~ ౭ = ౭ ≈ ક ≠ 2 !! II. III. ø breakof! 
 0 <> 8 = P? pa 𐋨 ba base / pass?
 
-The last 4 'numbers' on page 98 are 3 4 6 3
-The three series look like
-P 1 2 3 4 5 6? 7? 
-P 1 2 3 4 5 6'? 
-P 1 2 3 4 5 X
-"3 4 6? 3"
-3463
 
 Three Jewels (Triple Gem): The Buddha, the Dharma (teachings), and the Sangha (community of monks/nuns).
 Four Noble Truths: The central teachings of Buddhism on the nature of suffering and the path to its cessation.
 Noble Eightfold Path: The path leading to the end of suffering and the attainment of enlightenment.
 
-
-𑁍 LOTUS
-𑁒 ONE
-𑁓 TWO
-𑁔 THREE
-𑁕 FOUR
-𑁖 FIVE
-𑁗 SIX
-𑁘 SEVEN
-𑁙 EIGHT
-𑁚 NINE
-𑁛 TEN
 
 The numbers end after 5 and repeat at what would be 9, so at most 8 digits given
 The repetition only goes to 5 though 
@@ -306,24 +384,6 @@ The repetition only goes to 5 though
      12
 
 
-telugu ONE	౧ (Dravidian:Tamil,Telugu PIE:Pallava,Prakrit, Sanskrit!,Brahmic/Sharada )
-telugu TWO	౨
-telugu THREE	౩
-telugu FOUR	౪
-telugu FIVE	౫
-telugu SIX	౬
-telugu SEVEN	౭
-telugu EIGHT	౮
-telugu NINE	౯
-
-myanmar ONE	၁ (Burma: Sino-Tibetan)
-myanmar TWO	၂
-myanmar THREE	၃
-myanmar FOUR	၄
-myanmar FIVE	၅
-myanmar SIX	၆
-myanmar SEVEN	၇
-myanmar EIGHT	၈
 
 
 		 1 2 3 4 5 6 * *
@@ -375,32 +435,8 @@ myanmar EIGHT	၈
 
 
 
-frequent words:
-
-endings 
-ɣ
-
-r ~ 𓂋
-2 ~ 𓂋/al/le !
-or
-ox o𓍲
-ory
-ccor 
-ccior
-ccar / πar[a] / gar / der
-daɣ dar/das!
-da𓍲
-do𓍲
-8auR der?
-8aoR
-8auR
-8aR dar
-2ar leur?
-πو
-πoɣ
-πo2
-
-oHas  other?
+It's probably Romani written in a Syriac script. The users here claiming it's Hebrew or Turkic aren't linguists.
 
 
-oPary
+
+Theory: Some member of the Marco Polo delegation tried to teach some Chinese dialect to European scholars and convey some of the knowledge gathered on the journey. Thus the voynich script may represent a scientific linguistic chapter of Devisement du Monde which was either published separately or dropped from later copies for obvious reasons.
