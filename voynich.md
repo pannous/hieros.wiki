@@ -133,6 +133,8 @@ Topics are correlated with the different 'hands':
 
 ![](https://user-images.githubusercontent.com/516118/255876020-edc5fea7-f254-4c72-b8ed-979dfd70efa3.png)  
 
+Most frequent word by topic:
+
 Topic 0: chedy daiin shedy ol aiin chol or ar gokeedy gokedy gokain chey gokeey gokaiin shey al dar chor dal okaiin  
 Topic 1: daiin chol chor thy chy shol sho cthol cthor shor shy cho dy chaiin dain gotchy otchy cheor dor they  
 Topic 2: aiin ar al or okar air otaiin oteos oteey okaiin otar oteody okal cheody chdy otal am dar ykar okey  
