@@ -1,24 +1,24 @@
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] related megaroots  
 
-𓈋 saddle [[𒆳]] šat 𓈉  #ḫst #ḫasata ה.saddle 𒐼𒁕𒀀 sa-da-aˡ "mountains" 
+𓈋 saddle [[𒆳]] šat 𓈉  #ḫst #ḫasata ה.saddle 𒐼𒁕𒀀 sa-da-aˡ "mountains"  
 
 𒋙 šú ≈ state 𓊨𓀻 #kissat "nation" some abbreviation?  "Šem"  𒀲 𒋙 "Damascus" 𓍘 𓄟 𓊃 𓏘 𓅱 𓈉  
 
 𔕐 #Solium seat ⇔ [[Saal]]e  
 
-𒆹 •sud 𒄑𒅖𒉈 ĝeš-iš-de₃ 𒄑𒀸𒋼 •ša.te "seat" 𒆹 seat, shrine, chapel, chair, throne, dwelling #ašte₂
+𒆹 •sud 𒄑𒅖𒉈 ĝeš-iš-de₃ 𒄑𒀸𒋼 •ša.te "seat" 𒆹 seat, shrine, chapel, chair, throne, dwelling #ašte₂  
 
 ⲥⲏⲟⲩⲧ make to sit, seat  
 
 𓃀 𓂓 𓏏 𓁑 ብእሲት    bəʾəsit Braut /  
 𓈞 𓋴 𓏏 𓁑  ብእሲት    bəʾəsit Braut /  
 
-𒀀𒅆𒁍𒋾 a-ši-bu-ti ass-bottom ( 𒌷𒆰𒇷𒅎𒈨)
-𒀀𒅆𒁍𒋾 a-ši-bu-ti seaᵇt
-𒌑 𒊺𒅆𒁍 u-še-ši-bu seated (𒌋𒍣𒋛𒁍 u-se-si-bu sic ) 
+𒀀𒅆𒁍𒋾 a-ši-bu-ti ass-bottom ( 𒌷𒆰𒇷𒅎𒈨)  
+𒀀𒅆𒁍𒋾 a-ši-bu-ti seaᵇt  
+𒌑 𒊺𒅆𒁍 u-še-ši-bu seated (𒌋𒍣𒋛𒁍 u-se-si-bu sic )  
 
-𒅁𒈩𒋩𒊏𒀀𒋾 ip-sit-sur-ra-a-ti   OR : 𒈩 ≈ 𒋰𒐈̲ ≈ 𒋃 
-𒅁𒋃𒋩𒊏𒀀𒋾 ip-sit-sur-ra-a-ti seditious work
+𒅁𒈩𒋩𒊏𒀀𒋾 ip-sit-sur-ra-a-ti   OR : 𒈩 ≈ 𒋰𒐈̲ ≈ 𒋃  
+𒅁𒋃𒋩𒊏𒀀𒋾 ip-sit-sur-ra-a-ti seditious work  
 
 𓈞 𓋴 𓀔 | sit |  
 𓈞 𓋴 𓏏 𓀔 | site | orthography in Allen  
@@ -33,7 +33,7 @@
 𓈞 𓋴 𓀔 | sit | 𒀀𒈨; 𒀀𒅆𒅁; 𒀀𒅆𒁁; 𒀀𒅆𒁍; 𒀀𒅆𒁍𒋾; 𒀀𒅆𒁍𒌓; 𒀀𒈨𒌓  
 𒀀𒅆𒁍 wāšibu "one who sits" "inhabitant" Ansässiger  
 
-𒆪 šed6 	√sit "lavatory" Akk. bīt šitti
+𒆪 šed6 	√sit "lavatory" Akk. bīt šitti  
 
 seated sedated сѣдѣти sedět सीदति sīdati  
 ⇔ stop stand steady still stell [[steh]] stetig stay = ৱসতি vasati  
@@ -60,7 +60,7 @@ set ⋍ ist ⋍ ištuda istuma ჯდომა ǯdoma ⋍ [[ism]]/[[tum]]
 
 seat < قعد gaʿad qagħad čokkáđ @ couch chukuy kukaa hocke crouch < κάθημαι káthēmai [[κᾰτᾰ]]- [[kata]] [[kartam]] [[𓀒]] 𓀋 car 𓌝 [[𓌨]] kârakar 𓂡 kardan [[𓂓]] kartan 𓀠 kur 𓊕 𓍷 𓀜 உட்கார் uṭkār (sit) 𓊖 kur cer čer 🪑 chair [[𓀻]] sèire sedere  
 
-seat ⇔ stätte [[city]] 𓊖 ⇔ xAst 𓈉
+seat ⇔ stätte [[city]] 𓊖 ⇔ xAst 𓈉  
 
 
 𓀉 ⇔ [[𓀊]] swear  
@@ -85,24 +85,24 @@ residue => rest
 to sit	бадын (badyn)		bottom  
 
 
-𒀀𒅆𒁍𒋾 a-ši-bu-ti reside √seat sit
-āšib 𒀀𒅆𒅁,𒀀𒈨
-āšibat 𒀀𒅆𒁁
-āšibū 𒀀𒅆𒁍
-āšibūt 𒀀𒅆𒁍𒌓,𒀀𒈨𒌓
-āšibūti 𒀀𒅆𒁍𒋾 
+𒀀𒅆𒁍𒋾 a-ši-bu-ti reside √seat sit  
+āšib 𒀀𒅆𒅁,𒀀𒈨  
+āšibat 𒀀𒅆𒁁  
+āšibū 𒀀𒅆𒁍  
+āšibūt 𒀀𒅆𒁍𒌓,𒀀𒈨𒌓  
+āšibūti 𒀀𒅆𒁍𒋾  
 
-𒋢𒀜𒌅 su-at-tu •sat "joined"
+𒋢𒀜𒌅 su-at-tu •sat "joined"  
 
-𒆍 𒊑 kit-ri caiterin' ᶜaid
+𒆍 𒊑 kit-ri caiterin' ᶜaid  
 
-𒐼𒋗 ŠA-ŠU Sessel "furniture" <> عفش ʕafšš
-𒐼𒂵 ŠA-GAᵈ Goods
+𒐼𒋗 ŠA-ŠU Sessel "furniture" ⇔ عفش ʕafšš  
+𒐼𒂵 ŠA-GAᵈ Goods  
 
-𐀁-𐀆-𐀂 ˢe-de-i ἕδος seat
+𐀁-𐀆-𐀂 ˢe-de-i ἕδος seat  
 
-sit <> settle #šittu "sleep"
-sit <> settle 𓎛 𓈞 𓋴 𓀉  "dwell" <> 𓋴 𓐍 𓈖 𓅯, 𓈞 𓅓 𓋴 𓁒, 𓈉 𓅂 𓏏 𓀏 𓏪 desert-dwellers
+sit ⇔ settle #šittu "sleep"  
+sit ⇔ settle 𓎛 𓈞 𓋴 𓀉  "dwell" ⇔ 𓋴 𓐍 𓈖 𓅯, 𓈞 𓅓 𓋴 𓁒, 𓈉 𓅂 𓏏 𓀏 𓏪 desert-dwellers  
 
-𒋗𒁺 ŠU.DU > 𒁼 išdu إِشَادَة ʔišāda 𐎊𐎒𐎄 ysd ייסוד yesud "foundation, base (of building)".
+𒋗𒁺 ŠU.DU > 𒁼 išdu إِشَادَة ʔišāda 𐎊𐎒𐎄 ysd ייסוד yesud "foundation, base (of building)".  
 

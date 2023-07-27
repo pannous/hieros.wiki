@@ -1,15 +1,15 @@
 [[𒀂]] = 𒀀𒍗 A×MUERT marsh  
 [[𒀂]] = 𒀀𒁁 A×BAD AGAM agammum “Äcker,marsh”  
 
-𒀀𒊮 mû.šag •masak መስክ mäsk marsh 𓇐 ≈ 𓇏 ≈ [[𒃷]] [[field]] [[acre]]
+𒀀𒊮 mû.šag •masak መስክ mäsk marsh 𓇐 ≈ 𓇏 ≈ [[𒃷]] [[field]] [[acre]]  
 
-𓇥 𓂋 𒈪𒈲 miṣir "border" ma.ṣir <> [[march]] [[marsh]] [[Mizraim]]
+𓇥 𓂋 𒈪𒈲 miṣir "border" ma.ṣir ⇔ [[march]] [[marsh]] [[Mizraim]]  
 
-𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark Morast Moor :
+𓅓 𓂝 𓌨 𓂋 𓈇 𓏤 low lying land ⋍ marsh / Mark Morast Moor :  
 
-𒈣𒃡	ma₂ur₃	ma'ur	«moor» "shallows"	the place where a water course becomes too shallow to allow boats to pass 	
+𒈣𒃡	ma₂ur₃	ma'ur	«moor» "shallows"	the place where a water course becomes too shallow to allow boats to pass  
 
-𒇦 umahʳᵒˢ marshes
+𒇦 umahʳᵒˢ marshes  
 
 𓎔 𓏏 𓇇 | Delta marshes| #mḥt mud-marsh ⇔ [[North]] / Flood  
 
@@ -42,10 +42,10 @@ marsh ⇔ march :
 
 𓋴 𓐍 𓏏 𓏮 𓂻 | run | skriet@LAT Schritt/scourt/escort courant scout correr  
 𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | Scots s'courtry  
-𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | sug™ 𒆹 SUG	reed-bed, marsh
+𓋴 𓐍 𓏏 𓇏 𓈅 | marshland, field, country | sug™ 𒆹 SUG	reed-bed, marsh  
 𓅓 𓂝 𓐍𓈖𓈘 | low meadows | [[marsh]] < ma.[[ground]]  
 
-𓋴 𓇐 𓏮 𓆰 <> swamp 𒆹	sug 𓆷 sedges 𓇓 𒃻 šá  
+𓋴 𓇐 𓏮 𓆰 ⇔ swamp 𒆹	sug 𓆷 sedges 𓇓 𒃻 šá  
 
 𓆞 𓄿 𓏏 𓈇 | marsh |  ?  
 
@@ -61,4 +61,4 @@ marsh ⇔ march :
 𓌷 𓂝 𓈙 𓈅 𓏤 | bank (of river or lake) | marsh Marsch  
 𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | √Mare 𓈗 물가 mulga  
 
-√moor ἀμαυρόω amauróō darken 
+√moor ἀμαυρόω amauróō darken  

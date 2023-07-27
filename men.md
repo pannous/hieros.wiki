@@ -1,12 +1,12 @@
 [𓏠](𓏠) Gamen [[Ge]]-[Menge](Menge) [[Numbers]]  
 
-𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ   
+𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ  
 
 [[𓄣]] -men noun-forming suffix ⇔ manner [[ment]] [[𒈨𒌍]] mes  
 
-𒉌 •nait < •mat •mãt < #mindê in 𒂍𒉌𒂶 por.mat.gara > formatgeria √ferment ☑
+𒉌 •nait < •mat •mãt < #mindê in 𒂍𒉌𒂶 por.mat.gara > formatgeria √ferment ☑  
 
-𒌑𒈠𒄠 ú-ma-am beast
+𒌑𒈠𒄠 ú-ma-am beast  
 
 𓉧 mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
 𓉧 ⲙⲁⲛ- 𓅓 gerund locative, e.g. monastry  
@@ -29,6 +29,6 @@
 𒈨𒁲𒇻 	me-de-lu  
 𒈨𒁲𒇻 	bar, bolt  
 
-# [[manner]]
+# [[manner]]  
 
 𒁍𒉡 	bu-nu | appearance, face | φαινό in phenomena φαινόμενον phenomenon  

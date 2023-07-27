@@ -1,35 +1,35 @@
-# Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar
+# Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar  
 
-𒀭 ≈ 𒐀𒁹 
-𒀭 𒊹 ≈ 𒐀𒁹𒎗 Aššur
-𒀭𒊹 ≈ 𒐀𒐼 Aššur <>  𒃻 šá 𒀸𒐼 ≈ 𒋩 𒉻 šar Ašur 𒀭𒊹 Aštar 𓇼 [[Ishtar]]
+𒀭 ≈ 𒐀𒁹  
+𒀭 𒊹 ≈ 𒐀𒁹𒎗 Aššur  
+𒀭𒊹 ≈ 𒐀𒐼 Aššur ⇔  𒃻 šá 𒀸𒐼 ≈ 𒋩 𒉻 šar Ašur 𒀭𒊹 Aštar 𓇼 [[Ishtar]]  
 𒀭𒊹 ≈ 𒀸𒋩 Assur  
 
-𒁹 dašer 10 ᵈašur עֲסַר ʿăsar עַסְרָא ʿasrā 
-𒁹 dasher 10 ᵈassur ዐሥር ʿäśśər  <> 𒀭𒁹 ᵈ[[Ashur]]
+𒁹 dašer 10 ᵈašur עֲסַר ʿăsar עַסְרָא ʿasrā  
+𒁹 dasher 10 ᵈassur ዐሥር ʿäśśər  ⇔ 𒀭𒁹 ᵈ[[Ashur]]  
 
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
 
-# 𓂀
-𐘱𐘞   JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'
+# 𓂀  
+𐘱𐘞   JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
 
-# Syria Assyria
-Subartu Azuḥinum
-Subaria Assurinum
+# Syria Assyria  
+Subartu Azuḥinum  
+Subaria Assurinum  
 
-𒀀𒋛𒊑 a-si-ri asiri əsir يسير yasīr Asyrer "prisoner of war" <> 𓋴 𓐓 𓌇 𓋹 Syrian < 𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Sqiri գերի geri
- 
-𒀀𒋩𒊏 ʷa-sur-ra   ʷasura  Wasser "water from the depths"
+𒀀𒋛𒊑 a-si-ri asiri əsir يسير yasīr Asyrer "prisoner of war" ⇔ 𓋴 𓐓 𓌇 𓋹 Syrian < 𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Sqiri գերի geri  
 
-𒀸𒋗𒉿 aš-šu-wa /Aššuwa/ “northwest Anatolia”
-𐀀𐀯𐀹𐀊 a-si-wi-ja aswijaː 
-𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐 Asiatic
+𒀀𒋩𒊏 ʷa-sur-ra   ʷasura  Wasser "water from the depths"  
+
+𒀸𒋗𒉿 aš-šu-wa /Aššuwa/ “northwest Anatolia”  
+𐀀𐀯𐀹𐀊 a-si-wi-ja aswijaː  
+𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐 Asiatic  
 𓋫 𓏏 𓅂 𓏥 | Asiatics | Ᾰ̓σῐ́ᾱ Asíā  
-𓋫 𓍿 𓏏 𓈉 | Asiatics | 
-𓉻 𓂝 𓄿 𓄿 | Asiatic | 
+𓋫 𓍿 𓏏 𓈉 | Asiatics |  
+𓉻 𓂝 𓄿 𓄿 | Asiatic |  
 
 
-𔖢𔖲 su.ri/a Syria 𔒂𔑵 sú.rú 𔒂𔑴 súru₂ 𔑳𔗑 ?
+𔖢𔖲 su.ri/a Syria 𔒂𔑵 sú.rú 𔒂𔑴 súru₂ 𔑳𔗑 ?  
 
 𓈙 𓆄 𓅱 𓀭 | Shu | "Sky" air God ⇔ Salam (peaceful) dry, Shu and Tefnut first couple of the Ennead  
 
@@ -83,6 +83,6 @@ Cuneiform spellings Logograms 	Phonetic
 
 
 
-𒂍𒄯𒊕𒃲𒆳𒆳𒊏 𒂍 𒀭𒊹
-é-ḫur-sag-gal-kur-kur-ra É AN.ŠÁR
-Eḫursaggalkurkurra™ ( Eḫur-ziggurat ) , 𒂍(temple of) Aššur!    
+𒂍𒄯𒊕𒃲𒆳𒆳𒊏 𒂍 𒀭𒊹  
+é-ḫur-sag-gal-kur-kur-ra É AN.ŠÁR  
+Eḫursaggalkurkurra™ ( Eḫur-ziggurat ) , 𒂍(temple of) Aššur!  

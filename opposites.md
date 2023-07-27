@@ -1,10 +1,10 @@
-# opposites
+# opposites  
 
 Egyptians love subtleties  
 [[𓀀]] ⋍ [[𓀂]]  
 
-For regualr opposites see [[antonyms]]:
-This page treats auto-antonyms or concepts of similar phonetics with opposite meanigs.
+For regualr opposites see [[antonyms]]:  
+This page treats auto-antonyms or concepts of similar phonetics with opposite meanigs.  
 
 
 opposites are often related, because in all other semantic dimensions they are identical, as can often be seen in the synthesis.  
@@ -18,7 +18,7 @@ Examples:
 balt : black  
 𒅆𒌨 ḪUL evil (eye)  𒄷𒉿𒀊𒉺𒀸 huwappa-, “evil, badness”  *upo  
 
-🆚 vs versus obverse 𓁷 𓁶 opposite
+🆚 vs versus obverse 𓁷 𓁶 opposite  
 
 x 🆚 y  
 macro : micro  
@@ -75,12 +75,12 @@ lie ստել		əstɛl		a¬stell a'stell
 sit նստել	nəstɛl	ne¬stell hin'stell : set sit [[steh]]  
 
 
-# auto-antonyms autantonyms
+# auto-antonyms autantonyms  
 Words that mean one thing and the opposite  
 
 a ∧ ¬a => ø  
 
-# contronyms
+# contronyms  
 https://en.wikipedia.org/wiki/Auto-antonym  
 Words that are their own #antonyms  
 screen: both to conceal and to display (as with films)  
@@ -103,7 +103,7 @@ sanction: "approve" or "penalize".
 table: "to discuss a topic at a meeting" (British English) or "to postpone discussion of a topic" (American English)  
 eve: The period of time when something is just about to happen or to be introduced Antonyms: evening, winter  
 
-# near contronyms
+# near contronyms  
 appealing vs appalling  
 
 附 fù add  : 负 fù subtract (fehl, Fuhre)  
@@ -127,85 +127,85 @@ KUR Mountain ⇔
 𓏱 to kill  марын (maryn)  
 𓏱 to die   мæлын (mælyn)  
 
-𓊻 necro 
-𓋹𓈖𓐍 •nakhᵘᵐ נשם נָשַׁם nashám ܢܦܫ 𓂊 nâšam 👃 "breath, life"
+𓊻 necro  
+𓋹𓈖𓐍 •nakhᵘᵐ נשם נָשַׁם nashám ܢܦܫ 𓂊 nâšam 👃 "breath, life"  
 
-krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 shēntǐ 
-
-
-જૂનું jūnũ vs young
-տարեց tarecʿ vs 𒌉 TUR तरुण taruṇ / tinir tiny, young 
-
-𒀀𒁀𒀠  a-ba-al abal  abaᵃˡ αὖος "dry" ob¬
-
-𒀭𒋫	an-ta ante ἀνώτερος anṓteros = 1/under
-𒀭𒋫𒅅	an-ta-ĝal₂ נאצל ᵃnéétsal noble +++ 
-
-𒋛𒀀	dirig	1. exceed 2. fall
-
-𓋴 𓏏 𓅱 𓏏 𓂻 stray vs [[steady]]
+krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 shēntǐ  
 
 
-# opposite religion?
-𒄾 ḫul  ≠ holy
-𒄾 KUŠ₈ ≠ kosher
+જૂનું jūnũ vs young  
+տարեց tarecʿ vs 𒌉 TUR तरुण taruṇ / tinir tiny, young  
 
-𒆗 KAL cul klein karg "rare, valuable" ≠
-𒆗 kalag (to be) strong, powerful, mighty; to reinforce; to provide for
-𒆗;𒆗𒆷;𒆗𒂵 kräftig ⇔ 𒄥 GUR 𒃲 [[GAL]] 𒆗;𒆗𒂵;𒆗𒆷;kalag;kal-ga;kal-la 
+𒀀𒁀𒀠  a-ba-al abal  abaᵃˡ αὖος "dry" ob¬  
 
-# dark wheat ⚠️
-𒍼 krank sick (semantic sic:)
-𒍼 𒄃 •grain grano grûnë grurë قَمْح qamḥ 𑄉𑄧𑄟𑄴 gam gheg গম gom •gomg ≈ 𒍼 GING  חִיטָּה khitá "(black)wheat"
+𒀭𒋫	an-ta ante ἀνώτερος anṓteros = 1/under  
+𒀭𒋫𒅅	an-ta-ĝal₂ נאצל ᵃnéétsal noble +++  
 
+𒋛𒀀	dirig	1. exceed 2. fall  
 
-sur:super 𒀀𒋩𒊏 ʷa-sur-ra   ʷasura  Wasser "water from the depths"
+𓋴 𓏏 𓅱 𓏏 𓂻 stray vs [[steady]]  
 
 
-𓇔 sur:süd
-𓇔 sour:sweet
+# opposite religion?  
+𒄾 ḫul  ≠ holy  
+𒄾 KUŠ₈ ≠ kosher  
 
-𓂜 𒉡 no ≠ 𒈾 na ≈ ναί naí אין ’ēn "yes" in 𒈾𒉆	na-nam	نَعَم naʕam  consent
+𒆗 KAL cul klein karg "rare, valuable" ≠  
+𒆗 kalag (to be) strong, powerful, mighty; to reinforce; to provide for  
+𒆗;𒆗𒆷;𒆗𒂵 kräftig ⇔ 𒄥 GUR 𒃲 [[GAL]] 𒆗;𒆗𒂵;𒆗𒆷;kalag;kal-ga;kal-la  
+
+# dark wheat ⚠️  
+𒍼 krank sick (semantic sic:)  
+𒍼 𒄃 •grain grano grûnë grurë قَمْح qamḥ 𑄉𑄧𑄟𑄴 gam gheg গম gom •gomg ≈ 𒍼 GING  חִיטָּה khitá "(black)wheat"  
 
 
-𒁔 BÚR Berg PIE *bʰerǵʰ "haughty"
-𒁔 BÚR պարկեշտ parkešt apal pokorný blygsam 𐌷𐌰𐌿𐌽𐍃 hauns "humble" ≠ high ⚡︎
+sur:super 𒀀𒋩𒊏 ʷa-sur-ra   ʷasura  Wasser "water from the depths"  
 
-𒁍 SÍR vs 𒄮 sur "half"
-𒁍 SÍR vs זעורא zūro 0 𒊒 "small"
+
+𓇔 sur:süd  
+𓇔 sour:sweet  
+
+𓂜 𒉡 no ≠ 𒈾 na ≈ ναί naí אין ’ēn "yes" in 𒈾𒉆	na-nam	نَعَم naʕam  consent  
+
+
+𒁔 BÚR Berg PIE *bʰerǵʰ "haughty"  
+𒁔 BÚR պարկեշտ parkešt apal pokorný blygsam 𐌷𐌰𐌿𐌽𐍃 hauns "humble" ≠ high ⚡︎  
+
+𒁍 SÍR vs 𒄮 sur "half"  
+𒁍 SÍR vs זעורא zūro 0 𒊒 "small"  
 𒁍 SÍR "great" vs זעורא zūrā zūro 𒊒 RU "small"  𓂋 0 zero 𒊒 #saghiru صغير saghir  
 
 
-𒋙 šuš [[set]] in 𒌓𒋙 sunset #šamši 𒌓𒋙𒍑 utu-šu₂uš 𒌓𒋙 utu-šuš₂  utušuš  sunset; the West
-𒋙 šuš ≈ šuǧ ≈ sunk 𒇟 šuš₅ sink
-𒋙 šú [[sub]]
-𒋙 šú superᵈ "surface" spread > [[cover]]ᵈ => cloud سَحَابَة saḥāba 𒅎𒋛𒀀 ˢerpetu
-𒋙 šú superᵈ ˢoverwhelm ≠ 𒋙 šuš ⚠️ [[opposites]]
+𒋙 šuš [[set]] in 𒌓𒋙 sunset #šamši 𒌓𒋙𒍑 utu-šu₂uš 𒌓𒋙 utu-šuš₂  utušuš  sunset; the West  
+𒋙 šuš ≈ šuǧ ≈ sunk 𒇟 šuš₅ sink  
+𒋙 šú [[sub]]  
+𒋙 šú superᵈ "surface" spread > [[cover]]ᵈ => cloud سَحَابَة saḥāba 𒅎𒋛𒀀 ˢerpetu  
+𒋙 šú superᵈ ˢoverwhelm ≠ 𒋙 šuš ⚠️ [[opposites]]  
 
-# venus
-[[venus]] is the epitome of [[dual]]ity by being the morning / evening star.
+# venus  
+[[venus]] is the epitome of [[dual]]ity by being the morning / evening star.  
 
-# east vostok west
-𓏏 •setting sun /
-𓏏 •rising sun in 
-𓏏 𓋁 𓏮 | East, sunrise | •turk شُرُوق šurūq זְרִיחָה <> Anatolia
-𓆄 𓏏 𓅂 | West, sunset | সূর্যাস্ত śurjasto
+# east vostok west  
+𓏏 •setting sun /  
+𓏏 •rising sun in  
+𓏏 𓋁 𓏮 | East, sunrise | •turk شُرُوق šurūq זְרִיחָה ⇔ Anatolia  
+𓆄 𓏏 𓅂 | West, sunset | সূর্যাস্ত śurjasto  
 
-# man vs woman
-[[𒉣]] NUN •MAN male vs [[𒊩]] MUN [[nun]]
+# man vs woman  
+[[𒉣]] NUN •MAN male vs [[𒊩]] MUN [[nun]]  
 
-𒂡 šir₃ <> •short صغير ṣağīr small ≠ 𒁍 SÍR 𓋴 𓂋 𓏮 𓃱 "great"
+𒂡 šir₃ ⇔ •short صغير ṣağīr small ≠ 𒁍 SÍR 𓋴 𓂋 𓏮 𓃱 "great"  
 
-𓋴 𓇋 𓎛 𓃶  noble šľachtic "noble" vs schlecht
+𓋴 𓇋 𓎛 𓃶  noble šľachtic "noble" vs schlecht  
 
-# 𒃲 GAL vs CUL
-𒊊 UG₂ •URSA 𒊍 AZ "bear" 󳧖 vs 
-𒊊 UGᵃˡ <> 𓅪 𓅫 [[cul]] klein "tiny, very small" [[opposites]]
+# 𒃲 GAL vs CUL  
+𒊊 UG₂ •URSA 𒊍 AZ "bear" 󳧖 vs  
+𒊊 UGᵃˡ ⇔ 𓅪 𓅫 [[cul]] klein "tiny, very small" [[opposites]]  
 
-𒋻 KUR₅ krank 𒉆𒋻 sickness 𒀠𒋻 mighty 𒋻 TAR stark (Old English)
+𒋻 KUR₅ krank 𒉆𒋻 sickness 𒀠𒋻 mighty 𒋻 TAR stark (Old English)  
 
 
-ypsilon epsilon
-stumm stimmhaft
+ypsilon epsilon  
+stumm stimmhaft  
 
-𐀐𐀫𐀯	ke-ro-si	γεροσ geros <> 𐀒 𐀺	koʳwo	κόρFος > κούρος	kouros	young man
+𐀐𐀫𐀯	ke-ro-si	γεροσ geros ⇔ 𐀒 𐀺	koʳwo	κόρFος > κούρος	kouros	young man  

@@ -2,15 +2,15 @@
 𓏠 [Numbers](Numbers) have a strong [𓏶](𓏶) M/N/BR component  
 𓏠 𓈖 𓃒  
 
-𒌣 umun₂ [[main]] body, bulk, life-giving force 𓋹 𓈖 𓐍 ⲱⲛϧ umunḫ 
+𒌣 umun₂ [[main]] body, bulk, life-giving force 𓋹 𓈖 𓐍 ⲱⲛϧ umunḫ  
 
-𐄸 •[[Menge]] ≠ [[total]]
+𐄸 •[[Menge]] ≠ [[total]]  
 
-𒈨𒉌 mì-ni Menge [[numbers]]
+𒈨𒉌 mì-ni Menge [[numbers]]  
 
 𒆷 𒈨𒉌  𒇽𒂟𒎌 𒄑𒉼  
 la mì-ni LÚ.ERIM.MEŠ GIŠ.PAN  
-countless archers
+countless archers  
 
 ⲙⲁⲗⲗⲟⲛ more… ⇔ ameliorate  
 mostly M+N Mengen:  
@@ -43,8 +43,8 @@ few мæнги mængi мæнкъæй mænk’æj
 3 shamnt 𓐍𓂸𓏏 chnt/khmt/shamn𓏏 Ϣomte@COPT ⇔ Ξ ξan san 三!  
 3'rd order cent=100 ⇔ 𓐍kreis:pi[𓂸] 3.14 ⇔ [𓂸]  
 3 Samen 𓇡 'EŠ' 𒀼 '3' 𒐁 ≠ 𒌍 30 𒑋 𒐗 vs 7,8  
-6 tʊmɪn
-8 𓋴 𓏠 𓈖  𒐍 ስምንት semment ≠ seventh 
+6 tʊmɪn  
+8 𓋴 𓏠 𓈖  𒐍 ስምንት semment ≠ seventh  
 9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu  
 
 𓋬𓂧𓏛𓀀𓁐𓏥 crowd ⇔ Math  
@@ -201,7 +201,7 @@ Romansch: bler
 
 iii 52 𒊩𒆷𒌅 𒅗𒂍𒌅     𒀸 𒆷    𒈨𒉌   𒀾𒇻𒆷  
 iii 52 šal-la-tu ka-bit-tu? ina la   mì-ni  áš-lu-la  
-iii 52 sold captured        in nulla menge as-loore (aus-lure) <<< ++
-iii 52 I carried off substantial booty, (which was) without number, 
+iii 52 sold captured        in nulla menge as-loore (aus-lure) <<< ++  
+iii 52 I carried off substantial booty, (which was) without number,  
 
-𒈨𒈾𒉡 me-na-nu mi-na-nu "entirely"
+𒈨𒈾𒉡 me-na-nu mi-na-nu "entirely"  
