@@ -141,3 +141,6 @@ Jumper Jumbo < •TCMPAR
 
 # Sumerian reading?
 𒊕 SAG 𒊕 𒊮𒂵𒉈𒆤 SAG ŠÀ-GA-NE-GÈ "on top of his heart" <> super
+
+
+𒋗𒁍 šu.pur "sprout" #dubul 𒋗 ≈ 𓂧 δu 

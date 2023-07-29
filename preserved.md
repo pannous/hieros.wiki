@@ -78,3 +78,17 @@ also see [[wanderwort]]
 [[𒁍]] gazin  غُصَيْن  ḡuṣayn "stick"
 𒉏𒊒 nim-ru 𒊊𒌉 nemur  נִמְרָא nimrā 𓃮 “leopard”  𓌳 𓅱 𓃬 •nwmrw  
 
+# Egyptian locations
+Many Egyptian locations have their names derived from ancient names:
+دمنهور Damanhour  𓂧 𓏇 𓇋 𓇋 𓊖 𓏌 𓅄 domain horu "House/City/Settlement of Horus" ⲡϯⲙⲓⲛ̀ϩⲱⲣ תמנחור Temenkhūr
+ابو صير Abu Sir 𓉐 𓏤 𓊨 𓁹 𓀭 Abode Osiris'
+الفيوم Fayoum 𓅮 𓄿 𓇋 𓇋 𓆲 𓈗 𓈘  ( 𓆲 for 𓅓·𓂝 ) pa ym "The sea"
+أسيوط Asyūṭ Asyut Assiout ⲥⲓⲟⲟⲩⲧ ⲥⲓⲱⲟⲩⲧ Siōwt 𓎂 𓅱 𓏏 𓊖 •Schutz "the city that protects"
+أسوان ʾAswān Assouan Assuan Aswan Ⲥⲟⲩⲁⲛ Souan Syene 𓋴 𓃹 𓈖 𓏏 𓊖 swnt𓊖 Swenett  "trade" 𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt 
+Tell Basta 𓎰 Bastet @ Bubastis 
+Al Hatnoub "place of gold" noble hut
+Al-Ashmunayn Ashmunein Ashmounein 𐄎𓅱𓏌𓊖𓏏 "City of the Eight / Ogdoad" Ϣⲙⲟⲩⲛ Shmun 𓋉 Khemenu ḫmnw Hermoⁿpolis 
+
+many more … 
+. . .
+…

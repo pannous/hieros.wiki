@@ -1,5 +1,7 @@
 [𓁶](𓁶)  
 
+𒄭 dub₃ dobroć доброта "good" 👌  𒄭 DUG3 дика dika "good"
+
 𒋼 TE tête Θθ theta [[𒉭]]  𒌒  
 
 𐤈 	ṭēt 	•crat:wheel/good 	ṭ [tˤ] 	𓄤  

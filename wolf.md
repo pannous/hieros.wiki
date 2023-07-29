@@ -117,3 +117,5 @@ wolf 	𒁺𒈠	duma dumb ذِئْب ḏiʾb דֵּיבָא dêḇā Depp du-ip (
 wolf 	𒁺𒈠	duma δumb скуммьп skummʹp scum (Abschaum)   तोडेल्ली tōḍēl‍lī Dödel Töle Tollpatsch  
 
 𒌨𒌨 ʷUR.UR jackal <> [[wolf]] 𒌨 [[dog]]
+
+𓎂 𓅱 𓏏 𓊖 Lycopolis (ᴸAsyut) Λυκόπολις 𓃤 𓃧 𓃢 "wolf city"

@@ -1,6 +1,6 @@
 # good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏
 
-𐀁-𐀄	ᵍe-u good
+𐀁-𐀄	ᵍe-u good gaudi კეთილება ketileba
 𐀁-𐀄	ᵍe-u good
 
 𒄞 GUD 𒋭 good #LAL  
@@ -14,7 +14,7 @@ Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 
 𓋴 𓄤 𒋢𒋻𒌅 su-qut-tu  "beautiful" 𒋻 qut ≈ gut 𓄤 [[good]]  
 
-𒋳 TUGᵐ ≈ 𒂁 DUG 𒄭 DUG3 дика dika "good" ≈ dugᵐᵃ dogma #damāqu 
+𒋳 TUGᵐ ≈ 𒂁 DUG 𒄭 DUG3 дика dika "good" ≈ dugᵐᵃ dogma #damāqu dobroć доброта 
 
 𒋳 TUGʳ ጥሩ ṭəru સારું sārũ خار xar sehr gut [[sir]]
 

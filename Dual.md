@@ -2,6 +2,8 @@ In Germanic the dual is lost but traces can be seen in the rare "R" plural
 
 𓈋 2 double  < dabr ⋍ደብር ⋍ ⲧⲱⲩ tvr 𒋛𒀀	diri 𓈋 > tell 𓏏𓏏 󴄬  
 
+𓈋 du₆ᵃˡ 𒇯 tell
+
 2 dvał [𓈋](𓈋) dual duo dos 2 多 🌙 dale ᎣᏓᎸᎢ odalvi dził Tal دره dareh valley  
 dual [[𓏏]]𓏏 [[Teil]] 𓄜 𓄛 < [[tear]] [[track]] [[drag]]  
 dual vs duan 𓌢 𓈖 𓏌 𓏲 𓀀 𓀀 counterpart contestants companion ⇔ twin [[𓌢]] [[2]] [[dual]] ↔  
