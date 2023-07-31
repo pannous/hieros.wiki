@@ -1,6 +1,6 @@
-# Elamite
+# Elamite  
 
-𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú
+𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú  
 
 see [[Elam]] [[Susa]] 𜎒𜑰𜎂 Sušina @ Iran  
 see Medes  
@@ -29,21 +29,21 @@ Unfortunately these common number tablets are absent from egypt, so that details
 
 [Download Linear-Elamite Font](httpannous.cfilLinear-Elamite.ttf)  
 
-# Linear-Elamite Unicode range 0x1C380 …	(vs private range 0XE000 for research) (preliminary, use representatives!)
+# Linear-Elamite Unicode range 0x1C380 …	(vs private range 0XE000 for research) (preliminary, use representatives!)  
 𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡 𜎢 𜎣 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜓻 𜎲 𜎳 𜎴 𜎵 𜎶 𜎷 𜎸 𜎹 𜎺 𜎻 𜎼 𜎽 𜎾 𜎿 𜏀 𜏁 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉 𜏊 𜏋 𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𜏻 𜏼 𜏽 𜏾 𜏿 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜒊 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒒 𜒓 𜒔 𜒕 𜒖 𜒗 𜒘 𜒙 𜒚 𜒛 𜒜 𜒝 𜒞 𜒟 𜒠 𜒡 𜒢 𜒣 𜒤 𜒥 𜒦 𜒧 𜒨 𜒩 𜒪 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒳 𜒴 𜒵 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜓎 𜓏 𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓛 𜓜 𜓝 𜓞 𜓟 𜓠 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 𜓰 𜓱 𜓲 𜓳 𜓴 𜓵 𜓶 𜓷 𜓸 𜓹 𜓺 𜓻 𜓼 𜓽 𜓾 𜓿 𜔀 𜔁 𜔂 𜔃 𜔄 𜔅 𜔆 𜔇  
 Currently ≈ 385 signs, up from 358  
 
 [Cuneiform Syllabary](#Cuneiform-Syllabary) representation and [correspondences](#cuneiform-correspondences) see [bottom](#Cuneiform-Syllabary)  
 
-DOCUMENT ≈ dozen*khamsa 12*5 ≈ 𓎆 𓋴 𓏠 𓈖 ?
+DOCUMENT ≈ dozen*khamsa 12*5 ≈ 𓎆 𓋴 𓏠 𓈖 ?  
 
-# Linear-Elamite Syllabary in ancient IAOUEH ≈ YHWH form
+# Linear-Elamite Syllabary in ancient IAOUEH ≈ YHWH form  
 5*12|I	|A	|O	|U	|EЯ |𜎇 ø ʿ  
 ----|---|---|---|---|---|-----  
 Vʷ 	|𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎁•  
 Wᵠ	|𜐧	|𜐟	|𜒓?	|𜒙•	|𜏡	|𜎆  
 T 	|𜏧	|𜏂	|𜏏	|𜏝	|𜑠	|𜎅  
-S	|𜐰	|𜒚	|𜎏	|𜏼	|𜐐	|𜑭   
+S	|𜐰	|𜒚	|𜎏	|𜏼	|𜐐	|𜑭  
 Š 	|𜑰	|𜎊	|𜓗	|𜓘	|𜑷𜑶	|𜎗  𜑐!  
 Hˢ	|𜑯	|𜎽	|𜏇	|𜐾	|𜎺	|𜑐  𜎽 ha 𜎾 hal!  
 K 	|𜏌	|𜐩	|𜑳	|𜐺	|𜑤	|𜐳 𜐲 𜐵 𜐶 Kappa :  
@@ -79,7 +79,7 @@ z 	𜒣	|𜏥	za|𜐇	ze|𜐎𜐌	ci|𜎄 	zo|𜑇	zu|
 
 𜏻 lø≈loi/löi special!? ⇔ law oil œil 𓁹 ?  
 
-# Step 12
+# Step 12  
 𜐾𜑙𜎗𜎊𜒇 𜎇𜎆𜏻𜏵	hupuššan lawløri  
 𜎆𜏿𜎢𜎗(𜐕) wu₂lurošli (𜐙)  
 
@@ -345,13 +345,13 @@ cuneiform series 𒄰 ⇔ ?
 𜎾𜎅𜏂𜏩𜎅𜏧 Hatamtti  
 𜎽𜏂𜏩𜏧  Hatamti  La Medina 𜓟 [[𓋬]] [[demi]] 𜑝 Temi 𒋁 ŠEŠ₂ Susa 𒂞 EREN Iran Elam  
 
-𜏧 ti ≈ 𒆠 ki in 𒉏𒈠𒆠 ≈ 𜎽𜏂𜓝𜏧 Hatamti 
+𜏧 ti ≈ 𒆠 ki in 𒉏𒈠𒆠 ≈ 𜎽𜏂𜓝𜏧 Hatamti  
 
 
 
 𜑿𜎇𜐅𜎗 𜎊𜒇 Palaiš'šan  
 
-𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 Puzur Sušinak 𒅤𒊭 𒀭𒈹𒂞 puzur4 (ᵈin)šušinak 
+𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 Puzur Sušinak 𒅤𒊭 𒀭𒈹𒂞 puzur4 (ᵈin)šušinak  
 𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 Puzur Sušinak, famous first identified king in 9 inscriptions, as 𜎏𜎗𜎂𜐳 in 4  
 𜑰𜒇𜐣𜑯𜎗𜎼𜐳 Shi-in-pi–hi–ish-hu-k Shinpihišhuk Father of Puzur-I.  
 𜎂𜎯𜏳𜒋𜎊 Napirriša "Great God" 𒈾𒀊𒅕 napir (god)  
@@ -368,7 +368,7 @@ cuneiform series 𒄰 ⇔ ?
 𜑁 E "Oh!"  
 -𜑰 -𜎗 verbal suffix -š  
 
-# Old values:
+# Old values:  
 𜎆 is 𒍝 ZA in Early Dynastic I Period  
 𜎅 me man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES (vs 𜎅 t3!)  
 𜎅 me … what happened to it, didn't Desset himself use and promote it recently?  
@@ -385,23 +385,23 @@ cuneiform series 𒄰 ⇔ ?
 𜏝 𜓝  
 𜏙 𜏚 𜏛 𜏜  
 
-# [[Proto-Cuneiform]] correspondences
+# [[Proto-Cuneiform]] correspondences  
 𜓕≈𜒶≈𜎺≈𜎻≈𒆳 in  
 𓊌+𜒶= GEŠTIN Gestein stone! 𒃾	 𒃿	GEŠTIN×KUR  
 
 
-# Missing
+# Missing  
 𜏞 "proper" variants missing 𜏠 𜏡 𜏢 𜏣 OK, just uncommon representative of known cluster  
-𜓚 with stroke ≈ 𜐛𜒷 variant missing in font 𒈮
+𜓚 with stroke ≈ 𜐛𜒷 variant missing in font 𒈮  
 𜓟 ≈ 𜏪 ≈ __ Lamda 𜏔 la'medina  
 𜎑 ≈ 𜎎 missiunprecise?  
 
-# Added
-(not part of unicode, only private in [[font]])
+# Added  
+(not part of unicode, only private in [[font]])  
 𜔇 ≈ 𜒚 ≈ 𔒂 sar = horn (missing precise glyph!)  
-𜔆 ≈ 𜓚 ≈ 𜎷 ≈ 𜐛 ≈ 𜓻 / 𜒲  MU₂ mask masken skin # found
+𜔆 ≈ 𜓚 ≈ 𜎷 ≈ 𜐛 ≈ 𜓻 / 𜒲  MU₂ mask masken skin # found  
 
-# reflecting mirror ( often not represented in font!)
+# reflecting mirror ( often not represented in font!)  
 𜑽 𜑾  
 𜒣 𜒨  
 𜐌 𜐍  
@@ -432,7 +432,7 @@ cuneiform series 𒄰 ⇔ ?
 𜏞 𜏢  
 𜑃 𜎗 𜎘 𜎙  
 
-# rotations
+# rotations  
 𜏂 𜏃  
 𜒋 𜓕  
 𜑽 𜒀 𜑾 𜑿  
@@ -442,11 +442,11 @@ cuneiform series 𒄰 ⇔ ?
 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎  
 𜑊 𜑋 𜑌 𜑍 𜑎  
 
-# Duplication
+# Duplication  
 𜎼 𜏧 𜓃 𜏫 𜓅 𜐐 𜐏 𜐼 𜐲 𜐻 𜐶 𜑀 𜐽 𜔁 𜎭 𜔀 𜎼 𜓴  
 
 
-# DOT ligature most obvious:
+# DOT ligature most obvious:  
 𜒪 𜒥 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍  
 𜒡 𜒢 𜐬 𜐪 𜐻 𜐼 𜐷 𜐻 𜐾 𜐿 𜑁 𜑂 𜒍 𜒎 𜑯 𜑫 𜏦 𜏤 𜏍 𜏌 𜎫 𜎬 𜑿 𜑽 𜑦 𜑤 𜓲  
 𜎁 𜎇 𜎆 𜎅 𜎈 𜎉 𜎉 𜒝  
@@ -459,7 +459,7 @@ cuneiform series 𒄰 ⇔ ?
 𜏰:𜏯	 𔖿 nú 9 in 𜏰:𜏯  
 𜏰:𜒃  
 
-# cross
+# cross  
 𜎠:𜏕	 𜎝 𜎜 𔒴 nu  
 𜎮 ≠ 𜎜 𜎝 𜎞 𜎟 𜎠 𜎭 𜓎 seem to be similar:  
 𜎼 𜏏 𜓗 𜏕 𜏑 𜓘 𜏭  
@@ -471,10 +471,10 @@ cuneiform series 𒄰 ⇔ ?
 
 sometimes donts mark connection with the border 𜎡 vs 𜒯 but sometimes not 𜏏 𜓗 𜏕.  
 
-# multicross mashes
+# multicross mashes  
 𜔀 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 vs 𜎗 𜎘 𜎙  
 
-# mesh gunu
+# mesh gunu  
 In [[Proto-Cuneiform]] and in Elamite gunu was often [realized as a mesh](httpwww.unicode.oL2020193-proto-cuneiform.pdf) similar to  
 𒆜 KASKAL  
 𜎤 𜎦 𜎧 in 𜓵 𜎱 𜎲 𜎳 𜎴 𜎯 𜎰 𜓻  
@@ -504,14 +504,14 @@ Simplification of the gunu variants 𜐕 𜐔, 𜑤 𜑥 may suggest a 𒉺 P co
 
 
 
-# other ligatures
+# other ligatures  
 𜒢 in  𜏝 𜓝 𜒁  
 𜐈  in 𜒂 𜒅 𜒉 (some scripts)  𜑣? in 𜏩 𜏪  
 𜏊 in 𜏋 𜓠  
 
 … confusion see reflections above  
 
-# indentified cluste confusio continuum
+# indentified cluste confusio continuum  
 I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 𜒣  𒐊 𒍝 Y:Z 𒄿 𒍝 Y:Z  𐎡:𐏀 I:Z  
 𜏹 𜏺  
 W:B:P 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  
@@ -543,28 +543,28 @@ U₂ is renamed U
 I₂ is used for E when no proper E known  
 
 
-# Ligatures, connections and Variants
+# Ligatures, connections and Variants  
 subtleties do matter, so be very careful with premature "identification" of characters  
 Signs that look similar can be different and signs that look different on first sight can be homophones.  
 
 ??? What matters, what doesn't in clusters ???  
-# dots MAYBE don't matter in
+# dots MAYBE don't matter in  
 𜐪 = 𜐬 identified by whom? Desset?  
 
-# dots do matter in
+# dots do matter in  
 𜎒 ≠ 𜎐  
 
 
-# strokes matter in
+# strokes matter in  
 𜐾 hu₂ ≠ 𜑁 ʰE  
 𜐻 ≠ 𜐲 = 𜐳 ≠ 𜐼? peculiar confusion?  
 
-# orientation matters in
+# orientation matters in  
 
 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽  
 𜐻 𜐽 ≠ 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃  
 
-# ligatures
+# ligatures  
 
 Geometric Elamite part of Linear Elamite!  
 
@@ -572,19 +572,19 @@ Geometric Elamite part of Linear Elamite!
 L 𜎇 ⇔ 𜎢 R 𜎇 la 𜎢 ro 𒊑 RI ⇔ 𔖱 𔖲 𔖭  
 𜎇 ≠ 𐩤 𐡒 𐤒 𐘺 Q qoph 𜏌 ki  
 
-# R ⇔ N ?
+# R ⇔ N ?  
 𜎠 𜎜 𔒴 nu 𜎢 ru 𜒋 𜒏 𜒉 R … N  
 𜏕 𔕳 𔔭 𔐊  
 
-# two twist:
+# two twist:  
 𜏻 le lentil  
 𜎹 ligature 𜎆 𜎵  
 
-# Hook and rays significance unknown
+# Hook and rays significance unknown  
 𜎠 𜎜 ⇔ 𜏠  
 
 
-# Interesting other signs:
+# Interesting other signs:  
 𜒘 geo sank 𓋹  
 𜒓 lighthouse?  
 𜒒 house? gate?  
@@ -604,7 +604,7 @@ L 𜎇 ⇔ 𜎢 R 𜎇 la 𜎢 ro 𒊑 RI ⇔ 𔖱 𔖲 𔖭
 
 
 
-# A E I O U
+# A E I O U  
 𜐅  I 𜐂 𜐃 𜐅 Il 𓎟 all 𒀭 AN Inri Herr Lord 𒀭 𓎟 Al < 𓎡 𜐄 Keil?  
 𜎼  O ᵛA 𐩰 fe 𜎼 < 𓊪 p 𜎼 •φa 𜏠𜏡 φe in [[father]]  
 𜎼  O ᵛA •HA ech Har ḪI |[[𒄭]] ḪAR [[𒄯]] < [[Kur]] 𐀃 o  𜎼 < 𓊪 in Vater < Pater 𜎼 ≈ α  
@@ -613,10 +613,10 @@ L 𜎇 ⇔ 𜎢 R 𜎇 la 𜎢 ro 𒊑 RI ⇔ 𔖱 𔖲 𔖭
 𜑁	E  𐠁 E	𐠂 I	𐠀 A	 𜑁 •he 𜐾 hu₂ half  
 𜑁 𜑂 𜑀 one cluster according to Desset ⇔ 𜑀 •HE ⇔ 𜐾 HU  
 
-# indentified cluste confusio continuum
+# indentified cluste confusio continuum  
 I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 𜒣  
 
-# Ḫ  	𜑯	𜎺	𜏇	𜐾	𜑀	𜑐
+# Ḫ  	𜑯	𜎺	𜏇	𜐾	𜑀	𜑐  
 𜑯 hi 𜑫 he Helio halo < Solar 𜑭 ☼  
 𜑯 hi 𜑫 he heptá ἑπτά < Sept 7  
 𜑫 hi 𒄭 ḪI 𒄭𒆪𒌒𒋫𒀪 ḫikuptaḫ Egypt  
@@ -668,7 +668,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 
 
-# W V ⇔ B P
+# W V ⇔ B P  
 𜎆 𒌋 𓇋 f 𓆑 vij vipe ver 𜎆 ⇔ R 𜎢 𜎣  
 𜏡 Warka Uruk 𒌷 𒌨 UR  
 𜐟 𜐛 𜐜 𜐝 𜐞 𜐠 𜐡 𜐢  
@@ -677,7 +677,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎯 bi pithos 𒁉 BI beer  
 
 
-# P  𜎯  𜑾 	𜑹	𜒔	𜎩	𜐻  𜐧 𜎮
+# P  𜎯  𜑾 	𜑹	𜒔	𜎩	𜐻  𜐧 𜎮  
 𜎮 p  
 𜐻 p₂ Φ phι 𔗬 wi φ ψ Ψ  
 𜐣 pi 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 pi 𒉿 P WE 𒑱 W •piek  
@@ -698,7 +698,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎩 pe be 𓇽 ball pap [[𒉽]] 𓋴 𓃀 𓇼 𓏤 ϣⲟⲡ šop  
 𜎮 𜐻 𜎩 [[𒉺]] pair  
 
-# building special (careful!)
+# building special (careful!)  
 𜑵 𜑴 ≠ 𜑱 𜑳 𜑸 ≠ 𜑷 𜑰 ≈ 𜑶 𜑲 ?  
 𜑏 𐘮 WA 𐀷 wa wohn 𔔒 walls port 𐀉 du  
 𜑴 •part  
@@ -709,15 +709,15 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑱 𜑳 ku ≈ 𓉔 𒋛 < 𒆪𒊭𒊒 	ku-ša-ru shelter [[𒂡]] < casa 𒋛 < [[𒆟]] KEŠDA [[𓊨]]  
 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 naós ναός monumen nit (stones)  ≈ 𒃲 in some Proto-Elamite forms  
 
-# M 	𜓚	𜏠	𜎎	𜎷	𜎥	𜏔
-𜓚 MI •might 𒈮 MUG MUQ
+# M 	𜓚	𜏠	𜎎	𜎷	𜎥	𜏔  
+𜓚 MI •might 𒈮 MUG MUQ  
 𜓚 MIⁿ MU₂ 𜒷 𒊩 MUN 𓈟 𓈞 inn 𜑌 (feminine)  
 𜓚 with stroke ≈ 𜐛𜒷 variant missing in font  
 𜎷 ≈ 𜓚 ≈ 𜐛 ≈ 𜓻 MU₂ mask masken skin (missing precise glyph!)  
 𜎤 me @west mesh 𜎤 𜎦 = 𜎥 𜎨 me ≈ 𜎧 ?  (համաստեղություն hamastełutyun komstêr constellation ομάδα omáda "group")  
 𜎦 me ≈ 𓆎 km in 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”  ( 𜎦 ≈ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun χίμαιρα )  
 𜎥 me @east 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL [[menge]]  
-𜏠 ma ≈ 𒈾 na Napf in 𓏠 𓈖 𓏴 𓏌 𓏋 ≈ 𜏠 𜑊 𜎮 ma-ni-p 𒈠𒉌𒄿𒉿 ma-ni-i “manis” a cultic object of bronze
+𜏠 ma ≈ 𒈾 na Napf in 𓏠 𓈖 𓏴 𓏌 𓏋 ≈ 𜏠 𜑊 𜎮 ma-ni-p 𒈠𒉌𒄿𒉿 ma-ni-i “manis” a cultic object of bronze  
 𜏠 medin marina 𓈗  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜓟 La'medaⁿ ⇔ 𜒅 Nagar  
 𜏩 medina 𜓟𜏩 𜓕 lamda < 𜒋 ramda 𒇻  
@@ -725,7 +725,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜏔 mesh mašu 𒈦𒋗 [[basket]] 𓄟 𓋴 𓋴 𓋳 𓄛  
 𜎅 me OLD READING man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES (vs 𜎅 t³ 𓏛 𓏥  )  
 
-# N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇
+# N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇  
 𜎂 𜎃 𜔄 na ( neu new : zahn 𜎄 ! )  
 𜎂 二 ni 𐦊 𓈖 nau proven by indus (𜙖 𜎂𒈾𜎂 two sides of river surrounding fish vs 𜎌 !) 𓂜 𒉡 𐊾  carian letter ND  
 𜎂 𐘅 NA 𐘗 NE  
@@ -745,7 +745,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 𔖿 nu₂ ⇔  
 
-# L	𜐙	𜎇	?	𜏿	𜎫	𜓟
+# L	𜐙	𜎇	?	𜏿	𜎫	𜓟  
 𜎇 l la lane line lone 1  
 𜎫 li lines le'medaⁿ ⌘ 𒇻 LU'MAS 𒈦 ly lu lund land 𜏿 limit?  
 𜏻 le lentil li₃ Linse 𓎫 ⋍ 𜏵 𜏳 R  
@@ -755,7 +755,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜓟 𔘄 𐋎 𐊣 Λ λ deLa™ de Latum ⇔ deltam 𐊣 𔘰 @ Carian  
 𜓟 ≈ 𜏯 𜏰 𜏱 𜏲 << ?  
 
-# R	𜒋	𜏊	𜎢	𜏞	𜏵	𜏳
+# R	𜒋	𜏊	𜎢	𜏞	𜏵	𜏳  
 𓂋 ⋍ 𓎫 ≈ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 ir  
 𜏵 𜏳 𓎫 𓂋 ⋍ 𓁹 iris 𓁹 iri ראה ra'á  
 𜏵 𜏳 日 rì 𓇳  
@@ -772,7 +772,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎢 𜎣 𐀳 te® ⇔ [[ter]]… three [[3]]  
 
 
-# S	𜐰	𜒚	𜎒	𜏼	𜑶?  𜑭
+# S	𜐰	𜒚	𜎒	𜏼	𜑶?  𜑭  
 𜏼 𜏃 su₂ sarah 𜏊 𓇳  
 𜐰 𜒑 si 𔖢 su super 𜒦? spear spitze 𓋴 𓊪 𓂧 𓏏 𓇮 “spitz” 𓏙 ⇔ zu 𜐈 𜒨 𜐮 𜐯 𜐰  
 𜐰𜎼𜑐 siah ich sah "I saw"  
@@ -783,7 +783,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑭 𜑮 s @east solar sun 𓇳 𓇶 shine strahl 𜎗 ša  
 𜑩 𜑪 s @west  
 
-# Š Ç C ST TH
+# Š Ç C ST TH  
 𜎗 ša strahl  
 𜎗 ša® star 𜎗 𜎘 ⇔ 𜎙 𜎚 star stern 𒀭 𓇼 𓇽  
 𜓘 šo 𜓗 šu šar شهر šahr < sahar 𓊖 e.g. shahr-e sukhteh  
@@ -808,12 +808,12 @@ SAL4	 𒋡
 𜎊 circ [[3]] third vs 𜎄 zwo  
 𜎗 circ [[3]] third  
 
-# D := T
+# D := T  
 𜏧𜏂𜏏𜏝𜏨 [[demi]] δ≈σ semi  𜎾𜎅𜏂𜏔𜎅𜏧 ה Tamʿti ⇔ 𒋁 •Šamaša Σ [[sun]] 𜏧 𓇳 ⇔ [[𒌉]] ?  
 
-# T
+# T  
 𜏧𜏂𜏏𜏝𜏨 [[𓊕]] 𓈇 tawi twi [[2]] Teil tell town TUR vs [[KUR]] vs ma mount  
-𜏧 ti ≈ 𒆠 ki in 𒉏𒈠𒆠 ≈ 𜎽𜏂𜓝𜏧 Hatamti <> [[𓊖]] 
+𜏧 ti ≈ 𒆠 ki in 𒉏𒈠𒆠 ≈ 𜎽𜏂𜓝𜏧 Hatamti ⇔ [[𓊖]]  
 𜎅 t³ 𓏛 𓏥 terminal tri vs old reading 𜎅 me man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES  
 𜑝 𜑞 𜑟 𜑠 TE… ?? ⇔ ??  
 𒋁 ŠEŠ2 Susa ⇔ Semi  
@@ -823,7 +823,7 @@ SAL4	 𒋡
 𜏝 tu 𒄰 TU₇ ζω •ƫu Topf zop [soup](sirup)  
 
 
-# CZ	𜏥	𜎄	𜑇	𜐈	𜒣
+# CZ	𜏥	𜎄	𜑇	𜐈	𜒣  
 𜐂 𓎡 C < K  
 𜐂 𓎡 C ≈ Z  
 𜐂 𓎡 𜐇 𜐅 C < T in ration 𓎡 raš-cion 𒊕 + 𜐅 in Proto-Cuneiform  
@@ -842,12 +842,12 @@ SAL4	 𒋡
 𜐈 𜐌 z  
 𜒣 𜐌 𜒨 𜐍 z Δ δ d 𜒧 𓏏 !  
 
-# CONFUSION zones
+# CONFUSION zones  
 all city glyps with different phonetic values  
 𜒋 𜒏 𜒉 𜒈 R ⇔ N ⇔ S confusion zone, maybe via nran intermediates or endings …  
 𜐂 𜐃 𜐄 𜐅 𜐆 I® ≠ 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 ZI®  
 
-# NUMBER representation UNKNOWN in Linear Elamite, all non-cuneiform variants conjectures!
+# NUMBER representation UNKNOWN in Linear Elamite, all non-cuneiform variants conjectures!  
 1. 𜏌 ≈ 𒆠  •𜏌𜏳 ≈ 𒆠𒅕			 ki⋍ek  
 2. 𜎎 ≈ 𒈥 •𜏠𜏳 ≈ 𒈠𒅕  𒈥𒊏	 ma⋍man 𒌋𒌋 ⋍ min 𒈫 andro  
 3. 𜒨𜎅 ≈ 𜎊 ⋍ 𒍢𒋾 cirt  
@@ -866,7 +866,7 @@ all city glyps with different phonetic values
 𜐂 𜐅 𜐃 "5" based on correspondence to 𒐊 𒍝 I:Z 𜐅 𜐇 in Elamite 𒄿 𒍝 I:Z  𜐍 𜐃  
 
 
-## orthographic predictions based on cuneiform:
+## orthographic predictions based on cuneiform:  
 𜏼𜒇𜏌𜏳 sunkir  
 𜏃𜒉𜏌 sunki •cungi king  
 𜎄𜒉𜏌  zunki •cungi king  
@@ -886,7 +886,7 @@ Unless realized via doubling pp, t, kk, hh, šš, ll, rr, mm, nn	un und Halbvoka
 
 te-em-t te-ip-ti for tempti "lord" hint at nasalizations.  
 
-# Grammar
+# Grammar  
 
 Animate noun pronouns -suffixes  
 
@@ -908,22 +908,22 @@ u sunki-k hatamti-k ...		"ich, der König von Elam, ..."
 𜑐 iš / ish / isch / ich < ego Icke Ecken 𜑐  
 
 
-# Possessiv pronouns
+# Possessiv pronouns  
 1a. u₃-me von-mir ( LE u≠u₂ )  
 1b. u₃-pi of-I  
 1c. -i-pi-na ⋍ ip-na ⋍ upo o von I  
 2. nun nu-un ni-von  
 3. -r  𓆑 •ver for er  
 
-# Ich ego ( Elamite )
+# Ich ego ( Elamite )  
 𒅇 U3 [[ego]] ich in :  
 
-# we ⋍ me ( Elamite )
+# we ⋍ me ( Elamite )  
 𒅇𒉿 u₃-pi of-I ⇔ upon-I  
 𒅇𒈨 u₃-me of-me ( 𒅇 ego )  
 
 
-# Inanimate 3rd noun suffixes
+# Inanimate 3rd noun suffixes  
 -Ø  
 -me ([sunki-me] “kingdom, kingship”)  
 -n ([siya-n] “temple,” [muru-n] “earth”)  
@@ -944,7 +944,7 @@ Die enklitische Partike markiert das Ende von Phrasen und Sätzen, satzeinleiten
 
 Alle Substantive werden im Elamischen zunächst in zwei Hauptklassen (grammatische Geschlechter) eingeteilt, nämlich der Personenklasse (PK) oder Sachklasse (SK).  
 
-# [[ma]] marker
+# [[ma]] marker  
 -me like akkadian -um and greek (…) [[ma]] aroma asthma coma comma enigma drama glaucoma lemma schema plasma trauma…  
 
 Der Marke- hat eine abstrahierende Funktion, wie die folgenden Beispiele zeigen:  
@@ -988,7 +988,7 @@ Beispiele von Verben mit Stammesmodifikation
 
 
 
-# Cuneiform Correspondences
+# Cuneiform Correspondences  
 
 Before Elamite and Cuneiform diverged they had a very close semantic and pictographic correspondences.  
 
@@ -1004,7 +1004,7 @@ Oftentimes an indirect connection can be established, despite graphic and phonet
 
 Many signs have clear Egyptian counterparts without (used) cuneiform antagonists  𜏵 𜏳 𓎫  
 
-# best matches
+# best matches  
 See "all matches" for complete analysis and explanation  
 
 𒃰 GAN ubiquitous in Proto-Cuneiform and Proto-Elamite as ligature vessel is not identified yet.  
@@ -1021,14 +1021,14 @@ See [[anatolian]] for open versus closed forms.
 
 I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 𜒣 𜓥 𒐊 𒍝 Y:Z 𒅀 𒄿 𒍝 Y:I:Z  
 
-# All matches
+# All matches  
 
 𒌋 𜎆 , and • dot ligature (  pw? )  
 𒌋 𜒣 𜒨Z ?  
 
 #ø  
 
-# H
+# H  
 𒄭 hi 𜎼 ʰa  
 𒄭 hi 𜎼 𜏇 hu half 𔓷 haˡ halb ⵀ hb ھب ⵁ h @ Tifinagh  
 𒄩 ha 𜐾 hu 𒍝𒌋𒌋 za 2 𐎇 𒈫 𜒣  
@@ -1062,7 +1062,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒂊 e ? 𜑁 𜑂 𜎆 ? special orthography  
 
 𜓧𜓧  
-# P B W
+# P B W  
 𒉿 pe 𜐣 𒌋𒌋 ≈ 𜒣𜒣	𜐧 ≈ 𜐛 ≈ 𒈨 me  
 𒁀 ba vs 𜐻 p vs 𜑹 po  
 𒁀 ba 𜎯 ba bopot  
@@ -1078,7 +1078,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒉺 pair 𜎮 𜐻  
 𒉺 pa 𜎣 •pro>ro  
 
-# K G
+# K G  
 𒅆 IGI Auge eye 𜏌 KI 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 𓁹 𒅆 ŠI 𜓘 šo 𜓗 šu 𜏼 su  
 𒆠 kiʳ 𜏌 KI  
 𒆠 kiʳ 𜑤 𓐍 𓊖 Quadratur des Kreises  
@@ -1094,7 +1094,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒅅 ik 𜐳 k 𒌋𒌋 ≈ 𜒣𜒣  
 𒄀 ge ⋍ gi 	𜐩 𜐳 ?  
 
-# M
+# M  
 𒈨 me 𜎂 na ?  
 𒈨 me 𜐧 ≈ 𜐛 @ 𜓚 𜎷  
 
@@ -1112,7 +1112,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒈦 mas 𜎥 me 𒀯 MUL  
 𒈦 mas 𜎜 noˢ 𜎝 nuˢ  
 
-# N
+# N  
 𒀭 an 𜎝	no 𜎜 nu  abstract (anno)  
 𒂗 en 𜑊 𜑎 ni  
 𒌦 un  
@@ -1123,19 +1123,19 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒅔 in 𜒇 nagar	 𒊺 ⋍ 𜐧 ≈ 𜐛 @ 𜓚 𜎷 ?  
 𒌦 un unmatched  
 
-# T
+# T  
 𒋾 ti 𜎅 t  
 𒆪 da 𜏃 da 𜏂 tae :  
 𒋼 te 𜏂 ta 𜏧 𜏨 ti 𜏏 𜏝 tu  
 𒌓 ut ≈ 𜏧 ≈ 𓇳 ra  
 𒌅 tu 𒌈 tu4 𒁺 du 𒀜 at  ??  
 
-# 𒁹 dash 𒌇 𒆕 DU δu zu su
+# 𒁹 dash 𒌇 𒆕 DU δu zu su  
 𒌇 𒆕 𓏙  𓏚  𔖢 su 𜏼 su₂ 𜏃 𜐰 𜒑 𜒦 𜓔 𜓓  
 𒌇 𒆕 𓏙  𓏚  𜑠 𜏂 𜏨 𜏧 𜏏	 𜏝 tu  
 𒌇 𒆕 𜒣 𜐌 𜐎 𜐇 z zi ze  
 
-# Z
+# Z  
 z series is often realized with cuneiforms !  
 𒌇 𒆕 𜒣 𜐌 zi ze zahn:  
 𜎄 𐎕 𐎇 𒍝 ZA  
@@ -1163,7 +1163,7 @@ z series is often realized with cuneiforms !
 𒊺 še 𜎊 ša 𜎒 su 𜒚 sa  
 𒀾 aš 𜎊 ša  
 
-# L
+# L  
 𒇻 lu 𜎫 le  
 𒇷 le ⋍ li 𜐙 :  
 𒇷 LI •Linden "juniper" li 𜐘 𜐙 𜐕 𜐔 𜐖 𜐗 𜒤 林 lin.den10 𒊺  
@@ -1171,7 +1171,7 @@ z series is often realized with cuneiforms !
 𒌌 ul 𜓟 ( because 𒄠 = 𒄞⋅𒆳 ≈ 𜏰⋅𜎺 = 𜏜 )  
 
 𒆷 la 𜎇	𜏿 𜏻	left line linse?? bad match and missing cuneiform!  
-# R ⇔
+# R ⇔  
 𒊏 ra 𜒋 right  
 𒊒 ru 𜒋 round vs 𜏵	𜏳  𓎫  𒅆 𒅊  
 𒅕 ir 𜎣 𜎢 row 2⋅3  
@@ -1179,7 +1179,7 @@ z series is often realized with cuneiforms !
 𒌨 ur ≈ 𒌷 URU ≈ 𜏊 in 𜏋 𜓠 𓊖  
 𒌨 ur ≈ 𒌷 URU ≈ 𜏞 𓊖 𓇾 ter ? ^^  
 
-# Cuneiform Syllabary0  	𒅀 ya 𒄩 ha 𒀀 a 𒂊 e 	𒄭 hi 𒄿 i 	𒄷 hu 𒌋 u, 𒌑 ú 		𒄴 ah  b 𒉺 pa  𒁀 ba 𒁁 be 	𒉿 pe ⋍ pi 	𒁍 pu 		𒀊 ap 	𒅁 ip (𒌈 íp) 	𒌒 up  g 𒋡 ka4 	𒆠 ke ⋍ ki 𒄀 ge ⋍ gi 	𒆪 ku 		𒀝 ak 	𒅅 ik 	𒊌 uk  d 𒆪 da 	𒋼 te 	𒋾 ti 	𒌅 tu, 𒌈 tu4 𒁺 du 		𒀜 at 	  	𒌓 ut
+# Cuneiform Syllabary0  	𒅀 ya 𒄩 ha 𒀀 a 𒂊 e 	𒄭 hi 𒄿 i 	𒄷 hu 𒌋 u, 𒌑 ú 		𒄴 ah  b 𒉺 pa  𒁀 ba 𒁁 be 	𒉿 pe ⋍ pi 	𒁍 pu 		𒀊 ap 	𒅁 ip (𒌈 íp) 	𒌒 up  g 𒋡 ka4 	𒆠 ke ⋍ ki 𒄀 ge ⋍ gi 	𒆪 ku 		𒀝 ak 	𒅅 ik 	𒊌 uk  d 𒆪 da 	𒋼 te 	𒋾 ti 	𒌅 tu, 𒌈 tu4 𒁺 du 		𒀜 at 	  	𒌓 ut  
 š 	𒐼 šá (𒊮 šà) 	𒊺 še 	𒅆 ši 	𒋗 šu 		𒀾 aš 	𒆜 iš ⋍ uš  z 𒊓 sa 𒍝 ca 	𒋛 se ⋍ si 𒍢 ce ⋍ ci 	𒋢 su 		𒊍 ac 	𒄑 ic  
 l 	𒆷 la 	𒇷 le ⋍ li 	𒇻 lu 			𒌌 ul  
 m 	𒈠 ma 	𒈨 me 	𒈪 mi 	𒈬 mu 		𒄠 am 		𒌝 um  
@@ -1200,10 +1200,10 @@ There are 357 distinctive signs attested in the extant sources:
 
 [Dictionary](httpgithub.cpannohierblmastdicElamite.tsv)  
 
-# Text Specimens
+# Text Specimens  
       
 
-# Linear A correspondences
+# Linear A correspondences  
 
 U+1060x 	𐘁 	𐘂 	𐘃 	𐘄 		𐘅 		𐘆 	𐘇 	𐘈 	𐘉 	𐘊 	𐘋 	𐘌 	𐘍 	𐘎 	𐙫  
 U+1061x 	𐘐 	𐘑 	𐘒 	𐘓 	𐘔 	𐘕 	𐘖 	𐘗 	𐘘 	𐘙 	𐘚 	𐘛 	𐘜 	𐘝 	𐘞 	𐘟  
@@ -1255,7 +1255,7 @@ T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU
 W- 𐘮 WA 𐘽•WR 𐘣 WI _ W WU  
 Z- 𐘍 ZA 𐘼 Z ZI 𐘎 ZO ZU  
 
-[[Anatolian]]
+[[Anatolian]]  
 𔖱 𔖲	| 	  A|ÄR	 E|I	ÜR|U	 O |  IA   |  
 ----|------|------|-------|--------|-------|--------------------  
 V	|𔗷	  A|𔗸	ar|𔐓 	ᵛÁ|𔓯 	I  |𔓰 	ᵛIʳ|𔓱 iaᵗ 𔕐𔕑 ᵛIA 𔑻 ᵛU  𔖚 o 𔗘 𔖻 𔖷 •vir 𔖶 4 𓅩  
@@ -1295,7 +1295,7 @@ W	|𔗬	 wi|𔓁	wì|𔓀 	wí|𔐃 	wi₄|𔓱𔕑	via|𔓩 wi 𔔻 wi₈ 𔗷 
 𔖪 za 𔖩 zi 𜒣 z 𜐇 ZE 𜐎 "arrows"  
 
 
-Elamite
+Elamite  
 		|A	  |E	  |I	  |O 	  |U  
 --------|-----|-------|-------|-------|-------|-  
 ø 	𜎀 	|𜎼	 a|𜑁	 e|𜐅 	 i|𜎌	 o|𜎆 	 u|  
@@ -1317,7 +1317,7 @@ w 	𜎆	|𜐟	wa|𜎆		we|𜎆		vi|𜏡	wo|𜎆	 	wu|
 z 	𜒣	|𜏥	za|𜐇	ze|𜐎	ci|𜎄 	zo|𜑇	zu|  
 
 
-# Linear-Elamite Syllabary
+# Linear-Elamite Syllabary  
 x	|I	|A	|Oů	|U	|EЯ |𜎇 ø ʿ  
 ----|---|---|---|---|---|-----  
 Vʷ 	|𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎆  
@@ -1375,21 +1375,381 @@ A partial listing of spellings of "ERIM.MEŠ-pitati", by Amarna letter:
 
 The Shimashki or Simashki dynasty (𒈗𒂊𒋛𒈦𒄀𒆠, lugal-ene si-mash-giki "Kings of the country of Simashgi"), was an early dynasty of the ancient region of Elam, to the southeast of Babylonia, in approximately 2100-1900 BCE.  
 
-𜏠𜑊𜎮         𜒚𜎺𜎮       𜐾𜏳𜎅          𜑤𜒐𜒜𜎮           𜏇𜎅𜏂𜐲𜎂
-ma-ni-p      sa-hi-p    hu-r-t       ki-ri-pu-p       hu-t-ta-k-na
-𒈠𒉌𒄿𒉿    𒊓𒄭𒄿𒉿    𒄷𒌫tu3     𒄀𒊑𒉿     𒌒   𒄷𒌓𒋫𒀝𒈾
-ma-ni-i-pi  sa-hi-i-pi  hu-ur2-tu3   ki2-ri-pi   up   hu-ut-ta-ak-na
-/manip sahip hurt kerep op hutakna/ 
-“May the manis(?) of bronze be realized for my priests.”
+𜏠𜑊𜎮         𜒚𜎺𜎮       𜐾𜏳𜎅          𜑤𜒐𜒜𜎮           𜏇𜎅𜏂𜐲𜎂  
+ma-ni-p      sa-hi-p    hu-r-t       ki-ri-pu-p       hu-t-ta-k-na  
+𒈠𒉌𒄿𒉿    𒊓𒄭𒄿𒉿    𒄷𒌫tu3     𒄀𒊑𒉿     𒌒   𒄷𒌓𒋫𒀝𒈾  
+ma-ni-i-pi  sa-hi-i-pi  hu-ur2-tu3   ki2-ri-pi   up   hu-ut-ta-ak-na  
+/manip sahip hurt kerep op hutakna/  
+“May the manis(?) of bronze be realized for my priests.”  
 
-𜏠 𜑊 𜎮 ma-ni-p 𒈠𒉌𒄿𒉿 ma-ni-i “manis” a cultic object of bronze
-manis ≈ 𓏠 𓈖 𓏴 𓏌 |    ( 𜏠 ma ≈ 𒈾 na )
-manis ≈ 𓏠 𓈖 𓏴 𓏌 | jar | 𜏠 𜑊 𜎮 
-manis ≈ 𓏠 𓈖 𓇋 𓏋 | jar, measure of capacity | 
-manis ≈ 𓏠 𓈖 𓇋 𓏴 𓏌 | jar, measure of capacity |
-manis ≈ 𓏠 𓈖 𓈎 𓏏 𓏋 | jar ? | 
-manis ≈ 𓏠 𓈖 𓎂 𓎿 | jar (for liquids) | 
-manis ≈ 𓏠 𓈖 𓈙 𓍷 | cartouche ?
-manis ≈ 𓏠 𓈖 𓏌 𓅂 | monuments ?
-manis ≈ 𓏠 𓈖 𓐍 𓏏 𓋳 armament ?  <> 𓏠 𓈖 𓏛 | be firm
-9.660 	copper, bronze 	𒂊𒊑𒉌;𒊓𒄴;𒊓𒄭𒄿;𒋛𒄭𒆕	e-ri-ni; sa-h; sa-hi-i; si-hi-kak
+𜏠 𜑊 𜎮 ma-ni-p 𒈠𒉌𒄿𒉿 ma-ni-i “manis” a cultic object of bronze  
+manis ≈ 𓏠 𓈖 𓏴 𓏌 |    ( 𜏠 ma ≈ 𒈾 na )  
+manis ≈ 𓏠 𓈖 𓏴 𓏌 | jar | 𜏠 𜑊 𜎮  
+manis ≈ 𓏠 𓈖 𓇋 𓏋 | jar, measure of capacity |  
+manis ≈ 𓏠 𓈖 𓇋 𓏴 𓏌 | jar, measure of capacity |  
+manis ≈ 𓏠 𓈖 𓈎 𓏏 𓏋 | jar ? |  
+manis ≈ 𓏠 𓈖 𓎂 𓎿 | jar (for liquids) |  
+manis ≈ 𓏠 𓈖 𓈙 𓍷 | cartouche ?  
+manis ≈ 𓏠 𓈖 𓏌 𓅂 | monuments ?  
+manis ≈ 𓏠 𓈖 𓐍 𓏏 𓋳 armament ?  ⇔ 𓏠 𓈖 𓏛 | be firm  
+9.660 	copper, bronze 	𒂊𒊑𒉌;𒊓𒄴;𒊓𒄭𒄿;𒋛𒄭𒆕	e-ri-ni; sa-h; sa-hi-i; si-hi-kak  
+
+
+0x1c380 𜎀   LE1  
+0x1c381 𜎁   LE2  
+0x1c382 𜎂   LE3  
+0x1c383 𜎃   LE4  
+0x1c384 𜎄   LE5  
+0x1c385 𜎅   LE6  
+0x1c386 𜎆   LE7  
+0x1c387 𜎇   LE8  
+0x1c388 𜎈   LE9  
+0x1c389 𜎉   LE10  
+0x1c38a 𜎊   LE11  
+0x1c38b 𜎋   LE12  
+0x1c38c 𜎌   LE13  
+0x1c38d 𜎍   LE14  
+0x1c38e 𜎎   LE15  
+0x1c38f 𜎏   LE16  
+0x1c390 𜎐   LE17  
+0x1c391 𜎑   LE18  
+0x1c392 𜎒   LE19  
+0x1c393 𜎓   LE20  
+0x1c394 𜎔   LE21  
+0x1c395 𜎕   LE22  
+0x1c396 𜎖   LE23  
+0x1c397 𜎗   LE24  
+0x1c398 𜎘   LE25  
+0x1c399 𜎙   LE26  
+0x1c39a 𜎚   LE27  
+0x1c39b 𜎛   LE28  
+0x1c39c 𜎜   LE29  
+0x1c39d 𜎝   LE30  
+0x1c39e 𜎞   LE31  
+0x1c39f 𜎟   LE32  
+0x1c3a0 𜎠   LE33  
+0x1c3a1 𜎡   LE34  
+0x1c3a2 𜎢   LE35  
+0x1c3a3 𜎣   LE36  
+0x1c3a4 𜎤   LE37  
+0x1c3a5 𜎥   LE38  
+0x1c3a6 𜎦   LE39  
+0x1c3a7 𜎧   LE40  
+0x1c3a8 𜎨   LE41  
+0x1c3a9 𜎩   LE42  
+0x1c3aa 𜎪   LE43  
+0x1c3ab 𜎫   LE44  
+0x1c3ac 𜎬   LE45  
+0x1c3ad 𜎭   LE46  
+0x1c3ae 𜎮   LE47  
+0x1c3af 𜎯   LE48  
+0x1c3b0 𜎰   LE49  
+0x1c3b1 𜎱   LE50  
+0x1c3b2 𜎲   LE51  
+0x1c3b3 𜎳   LE52  
+0x1c3b4 𜎴   LE53  
+0x1c3b5 𜎵   LE54  
+0x1c3b6 𜎶   LE55  
+0x1c3b7 𜎷   LE56  
+0x1c3b8 𜎸   LE57  
+0x1c3b9 𜎹   LE58  
+0x1c3ba 𜎺   LE59  
+0x1c3bb 𜎻   LE60  
+0x1c3bc 𜎼   LE61  
+0x1c3bd 𜎽   LE62  
+0x1c3be 𜎾   LE63  
+0x1c3bf 𜎿   LE64  
+0x1c3c0 𜏀   LE65  
+0x1c3c1 𜏁   LE66  
+0x1c3c2 𜏂   LE67  
+0x1c3c3 𜏃   LE68  
+0x1c3c4 𜏄   LE69  
+0x1c3c5 𜏅   LE70  
+0x1c3c6 𜏆   LE71  
+0x1c3c7 𜏇   LE72  
+0x1c3c8 𜏈   LE73  
+0x1c3c9 𜏉   LE74  
+0x1c3ca 𜏊   LE75  
+0x1c3cb 𜏋   LE76  
+0x1c3cc 𜏌   LE77  
+0x1c3cd 𜏍   LE78  
+0x1c3ce 𜏎   LE79  
+0x1c3cf 𜏏   LE80  
+0x1c3d0 𜏐   LE81  
+0x1c3d1 𜏑   LE82  
+0x1c3d2 𜏒   LE83  
+0x1c3d3 𜏓   LE84  
+0x1c3d4 𜏔   LE85  
+0x1c3d5 𜏕   LE86  
+0x1c3d6 𜏖   LE87  
+0x1c3d7 𜏗   LE88  
+0x1c3d8 𜏘   LE89  
+0x1c3d9 𜏙   LE90  
+0x1c3da 𜏚   LE91  
+0x1c3db 𜏛   LE92  
+0x1c3dc 𜏜   LE93  
+0x1c3dd 𜏝   LE94  
+0x1c3de 𜏞   LE95  
+0x1c3df 𜏟   LE96  
+0x1c3e0 𜏠   LE97  
+0x1c3e1 𜏡   LE98  
+0x1c3e2 𜏢   LE99  
+0x1c3e3 𜏣   LE100  
+0x1c3e4 𜏤   LE101  
+0x1c3e5 𜏥   LE102  
+0x1c3e6 𜏦   LE103  
+0x1c3e7 𜏧   LE104  
+0x1c3e8 𜏨   LE105  
+0x1c3e9 𜏩   LE106  
+0x1c3ea 𜏪   LE107  
+0x1c3eb 𜏫   LE108  
+0x1c3ec 𜏬   LE109  
+0x1c3ed 𜏭   LE110  
+0x1c3ee 𜏮   LE111  
+0x1c3ef 𜏯   LE112  
+0x1c3f0 𜏰   LE113  
+0x1c3f1 𜏱   LE114  
+0x1c3f2 𜏲   LE115  
+0x1c3f3 𜏳   LE116  
+0x1c3f4 𜏴   LE117  
+0x1c3f5 𜏵   LE118  
+0x1c3f6 𜏶   LE119  
+0x1c3f7 𜏷   LE120  
+0x1c3f8 𜏸   LE121  
+0x1c3f9 𜏹   LE122  
+0x1c3fa 𜏺   LE123  
+0x1c3fb 𜏻   LE124  
+0x1c3fc 𜏼   LE125  
+0x1c3fd 𜏽   LE126  
+0x1c3fe 𜏾   LE127  
+0x1c3ff 𜏿   LE128  
+0x1c400 𜐀   LE129  
+0x1c401 𜐁   LE130  
+0x1c402 𜐂   LE131  
+0x1c403 𜐃   LE132  
+0x1c404 𜐄   LE133  
+0x1c405 𜐅   LE134  
+0x1c406 𜐆   LE135  
+0x1c407 𜐇   LE136  
+0x1c408 𜐈   LE137  
+0x1c409 𜐉   LE138  
+0x1c40a 𜐊   LE139  
+0x1c40b 𜐋   LE140  
+0x1c40c 𜐌   LE141  
+0x1c40d 𜐍   LE142  
+0x1c40e 𜐎   LE143  
+0x1c40f 𜐏   LE144  
+0x1c410 𜐐   LE145  
+0x1c411 𜐑   LE146  
+0x1c412 𜐒   LE147  
+0x1c413 𜐓   LE148  
+0x1c414 𜐔   LE149  
+0x1c415 𜐕   LE150  
+0x1c416 𜐖   LE151  
+0x1c417 𜐗   LE152  
+0x1c418 𜐘   LE153  
+0x1c419 𜐙   LE154  
+0x1c41a 𜐚   LE155  
+0x1c41b 𜐛   LE156  
+0x1c41c 𜐜   LE157  
+0x1c41d 𜐝   LE158  
+0x1c41e 𜐞   LE159  
+0x1c41f 𜐟   LE160  
+0x1c420 𜐠   LE161  
+0x1c421 𜐡   LE162  
+0x1c422 𜐢   LE163  
+0x1c423 𜐣   LE164  
+0x1c424 𜐤   LE165  
+0x1c425 𜐥   LE166  
+0x1c426 𜐦   LE167  
+0x1c427 𜐧   LE168  
+0x1c428 𜐨   LE169  
+0x1c429 𜐩   LE170  
+0x1c42a 𜐪   LE171  
+0x1c42b 𜐫   LE172  
+0x1c42c 𜐬   LE173  
+0x1c42d 𜐭   LE174  
+0x1c42e 𜐮   LE175  
+0x1c42f 𜐯   LE176  
+0x1c430 𜐰   LE177  
+0x1c431 𜐱   LE178  
+0x1c432 𜐲   LE179  
+0x1c433 𜐳   LE180  
+0x1c434 𜐴   LE181  
+0x1c435 𜐵   LE182  
+0x1c436 𜐶   LE183  
+0x1c437 𜐷   LE184  
+0x1c438 𜐸   LE185  
+0x1c439 𜐹   LE186  
+0x1c43a 𜐺   LE187  
+0x1c43b 𜐻   LE188  
+0x1c43c 𜐼   LE189  
+0x1c43d 𜐽   LE190  
+0x1c43e 𜐾   LE191  
+0x1c43f 𜐿   LE192  
+0x1c440 𜑀   LE193  
+0x1c441 𜑁   LE194  
+0x1c442 𜑂   LE195  
+0x1c443 𜑃   LE196  
+0x1c444 𜑄   LE197  
+0x1c445 𜑅   LE198  
+0x1c446 𜑆   LE199  
+0x1c447 𜑇   LE200  
+0x1c448 𜑈   LE201  
+0x1c449 𜑉   LE202  
+0x1c44a 𜑊   LE203  
+0x1c44b 𜑋   LE204  
+0x1c44c 𜑌   LE205  
+0x1c44d 𜑍   LE206  
+0x1c44e 𜑎   LE207  
+0x1c44f 𜑏   LE208  
+0x1c450 𜑐   LE209  
+0x1c451 𜑑   LE210  
+0x1c452 𜑒   LE211  
+0x1c453 𜑓   LE212  
+0x1c454 𜑔   LE213  
+0x1c455 𜑕   LE214  
+0x1c456 𜑖   LE215  
+0x1c457 𜑗   LE216  
+0x1c458 𜑘   LE217  
+0x1c459 𜑙   LE218  
+0x1c45a 𜑚   LE219  
+0x1c45b 𜑛   LE220  
+0x1c45c 𜑜   LE221  
+0x1c45d 𜑝   LE222  
+0x1c45e 𜑞   LE223  
+0x1c45f 𜑟   LE224  
+0x1c460 𜑠   LE225  
+0x1c461 𜑡   LE226  
+0x1c462 𜑢   LE227  
+0x1c463 𜑣   LE228  
+0x1c464 𜑤   LE229  
+0x1c465 𜑥   LE230  
+0x1c466 𜑦   LE231  
+0x1c467 𜑧   LE232  
+0x1c468 𜑨   LE233  
+0x1c469 𜑩   LE234  
+0x1c46a 𜑪   LE235  
+0x1c46b 𜑫   LE236  
+0x1c46c 𜑬   LE237  
+0x1c46d 𜑭   LE238  
+0x1c46e 𜑮   LE239  
+0x1c46f 𜑯   LE240  
+0x1c470 𜑰   LE241  
+0x1c471 𜑱   LE242  
+0x1c472 𜑲   LE243  
+0x1c473 𜑳   LE244  
+0x1c474 𜑴   LE245  
+0x1c475 𜑵   LE246  
+0x1c476 𜑶   LE247  
+0x1c477 𜑷   LE248  
+0x1c478 𜑸   LE249  
+0x1c479 𜑹   LE250  
+0x1c47a 𜑺   LE251  
+0x1c47b 𜑻   LE252  
+0x1c47c 𜑼   LE253  
+0x1c47d 𜑽   LE254  
+0x1c47e 𜑾   LE255  
+0x1c47f 𜑿   LE256  
+0x1c480 𜒀   LE257  
+0x1c481 𜒁   LE258  
+0x1c482 𜒂   LE259  
+0x1c483 𜒃   LE260  
+0x1c484 𜒄   LE261  
+0x1c485 𜒅   LE262  
+0x1c486 𜒆   LE263  
+0x1c487 𜒇   LE264  
+0x1c488 𜒈   LE265  
+0x1c489 𜒉   LE266  
+0x1c48a 𜒊   LE267  
+0x1c48b 𜒋   LE268  
+0x1c48c 𜒌   LE269  
+0x1c48d 𜒍   LE270  
+0x1c48e 𜒎   LE271  
+0x1c48f 𜒏   LE272  
+0x1c490 𜒐   LE273  
+0x1c491 𜒑   LE274  
+0x1c492 𜒒   LE275  
+0x1c493 𜒓   LE276  
+0x1c494 𜒔   LE277  
+0x1c495 𜒕   LE278  
+0x1c496 𜒖   LE279  
+0x1c497 𜒗   LE280  
+0x1c498 𜒘   LE281  
+0x1c499 𜒙   LE282  
+0x1c49a 𜒚   LE283  
+0x1c49b 𜒛   LE284  
+0x1c49c 𜒜   LE285  
+0x1c49d 𜒝   LE286  
+0x1c49e 𜒞   LE287  
+0x1c49f 𜒟   LE288  
+0x1c4a0 𜒠   LE289  
+0x1c4a1 𜒡   LE290  
+0x1c4a2 𜒢   LE291  
+0x1c4a3 𜒣   LE292  
+0x1c4a4 𜒤   LE293  
+0x1c4a5 𜒥   LE294  
+0x1c4a6 𜒦   LE295  
+0x1c4a7 𜒧   LE296  
+0x1c4a8 𜒨   LE297  
+0x1c4a9 𜒩   LE298  
+0x1c4aa 𜒪   LE299  
+0x1c4ab 𜒫   LE300  
+0x1c4ac 𜒬   LE301  
+0x1c4ad 𜒭   LE302  
+0x1c4ae 𜒮   LE303  
+0x1c4af 𜒯   LE304  
+0x1c4b0 𜒰   LE305  
+0x1c4b1 𜒱   LE306  
+0x1c4b2 𜒲   LE307  
+0x1c4b3 𜒳   LE308  
+0x1c4b4 𜒴   LE309  
+0x1c4b5 𜒵   LE310  
+0x1c4b6 𜒶   LE311  
+0x1c4b7 𜒷   LE312  
+0x1c4b8 𜒸   LE313  
+0x1c4b9 𜒹   LE314  
+0x1c4ba 𜒺   LE315  
+0x1c4bb 𜒻   LE316  
+0x1c4bc 𜒼   LE317  
+0x1c4bd 𜒽   LE318  
+0x1c4be 𜒾   LE319  
+0x1c4bf 𜒿   LE320  
+0x1c4c0 𜓀   LE321  
+0x1c4c1 𜓁   LE322  
+0x1c4c2 𜓂   LE323  
+0x1c4c3 𜓃   LE324  
+0x1c4c4 𜓄   LE325  
+0x1c4c5 𜓅   LE326  
+0x1c4c6 𜓆   LE327  
+0x1c4c7 𜓇   LE328  
+0x1c4c8 𜓈   LE329  
+0x1c4c9 𜓉   LE330  
+0x1c4ca 𜓊   LE331  
+0x1c4cb 𜓋   LE332  
+0x1c4cc 𜓌   LE333  
+0x1c4cd 𜓍   LE334  
+0x1c4ce 𜓎   LE335  
+0x1c4cf 𜓏   LE336  
+0x1c4d0 𜓐   LE337  
+0x1c4d1 𜓑   LE338  
+0x1c4d2 𜓒   LE339  
+0x1c4d3 𜓓   LE340  
+0x1c4d4 𜓔   LE341  
+0x1c4d5 𜓕   LE342  
+0x1c4d6 𜓖   LE343  
+0x1c4d7 𜓗   LE344  
+0x1c4d8 𜓘   LE345  
+0x1c4d9 𜓙   LE346  
+0x1c4da 𜓚   LE347  
+0x1c4db 𜓛   LE348  
+0x1c4dc 𜓜   LE349  
+0x1c4dd 𜓝   LE350  
+0x1c4de 𜓞   LE351  
+0x1c4df 𜓟   LE352  
+0x1c4e0 𜓠   LE353  
+0x1c4e1 𜓡   LE354  
+0x1c4e2 𜓢   LE355  
+0x1c4e3 𜓣   LE356  
+0x1c4e4 𜓤   LE357  
+0x1c4e5 𜓥   LE358  

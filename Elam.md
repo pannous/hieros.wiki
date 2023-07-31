@@ -1,16 +1,17 @@
 see [[susa]] Todo: restore from git!?!?  
 
 [[Elamite]]  
-𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú
+𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú  
 
-Capitals:
-[[Anshan]] up to the proto-elamite state 4th to 3rd millennium and [[Susa]] afterwards.
+Capitals:  
+[[Anshan]] up to the proto-elamite state 4th to 3rd millennium and [[Susa]] afterwards.  
 
-Elam is initially referred to as Awan 𒀀𒉿𒀭𒆠 a-wa-anᴷᴵ "City / Country of Awan"
+Elam is initially referred to as Awan 𒀀𒉿𒀭𒆠 a-wa-anᴷᴵ "City / Country of Awan"  
 
-Banesh near [[Anshan]] occupied from the sixth millennium BC
+Banesh near [[Anshan]] occupied from the sixth millennium BC  
 
-# ʰElam 𒉏 𒈠𒆠
+# ʰElam 𒉏𒈠𒆠  
+𒉏𒆠 NIM.KI "High Land" רמא el'rāmā @ Iran  
 Elamite 𒄬𒆷𒁶𒋾 ḫalla-tam₆-ti /haltamti/  
 Linear 𜎾𜎅𜏂𜏔𜎅𜏧 •Halʿtamʿti  
 Hebrew עֵילָם ʿēlām  
@@ -25,15 +26,21 @@ Much corruption of the name over the ages, but reconstructable via syllabaries:
 𜎾𜎅𜏂𜏔𜎅𜏧 Hatamtti  
 𜎽𜏂𜓝𜏧  Hatamti  La Medina 𜓟 [[𓋬]]  
 
-𜎽𜏂𜓝𜏧  Hatamti ≈ 𒉏𒈠𒆠 •Hut.MA 🛖
+𜎽𜏂𜓝𜏧  Hatamti ≈ 𒉏𒈠𒆠 •Hut.MA 🛖  
 
 "Middle Earth"  
 The Medes  𐎶𐎠𐎭 Māda- Μηδοι Mēdoi Latin: Medi 𒆳𒈠𒁕𒀀𒀀 {mat}Madaya 𒈠𒋬𒀀𒀀 Mātāya  
 𒆳 𒋬𒀀𒀀 𐎢 𐎺𐎩 ᵗhūja  
 
-# El'Limes
-𒌋𒀸𒋰𒆸𒈨𒄑 eli-mi-is limis boundary
-𒇷𒈪𒋾 li-mi-ti limit surrounding (cities round it)
+# Awan & Anshan  
+"The mighty kingdom of Awan defeated Ur and Sumer and held hegemony for 356 years"  
+
+# El'Lamm El'ram  
+𒇻 <?> 𒉏𒆠 רמא el'rāmā @ Iran  
+
+# El'Limes  
+𒌋𒀸𒋰𒆸𒈨𒄑 eli-mi-is limis boundary  
+𒇷𒈪𒋾 li-mi-ti limit surrounding (cities round it)  
 
 𜎾 ≈ 𒄬 HAL as determinant or article 𒄬 < 𒆳 :  
 
@@ -45,10 +52,10 @@ The Medes  𐎶𐎠𐎭 Māda- Μηδοι Mēdoi Latin: Medi 𒆳𒈠𒁕𒀀�
 𒂞 ŠEŠ4  Susa  
 𒂞 EREN Iran Elam  
 
-The rivalry between powers of Irak ( Eridu, Uruk, Sumer Akkad Babylon ) and Iran ( Ray Susa Anshan Jiroft )
-swang back and forth like a pendulum: 
-At the beginning and end of the [[Ubaid]] period, Iran was slightly higher developed than the alluvium, but in the [[Uruk]] period Susa II and Syrian Anatolian enclaves of Uruk reveal a clear dominance of Mesopotamian powers.
-In the Jamdat Nasr period the Uruk state disintegrated into balkanized city states 
+The rivalry between powers of Irak ( Eridu, Uruk, Sumer Akkad Babylon ) and Iran ( Ray Susa Anshan Jiroft )  
+swang back and forth like a pendulum:  
+At the beginning and end of the [[Ubaid]] period, Iran was slightly higher developed than the alluvium, but in the [[Uruk]] period Susa II and Syrian Anatolian enclaves of Uruk reveal a clear dominance of Mesopotamian powers.  
+In the Jamdat Nasr period the Uruk state disintegrated into balkanized city states  
 
 
 Elam "elevated" ⇔  
@@ -164,3 +171,13 @@ Given that Egypt had [very strong ties](https://en.wikipedia.org/wiki/Egypt%E2%8
 𒍯 74607 𒍯 1236F CUNEIFORM SIGN KAP ELAMITE ?  
 
 𒆍𒀭𒊏𒆠 Bāb𒀭raⁿ "Gate to Iran/Elam" [[Babylon]]  
+
+
+# Ishtar Esther Eastern  
+Ishtar may be associated with the Eastern Venus. ⇔ Queen Vashti  
+The Book of Esther "the Megillah" "the Scroll" takes place in Elam 5th BCE  
+Mordecai ≈  Marduk  
+The story of a Jewish woman in Persia, born as Hadassah but known as Esther, who becomes queen of Persia and thwarts a genocide of her people. Eating HamanTashen (transl. "Haman's pockets / ears")  
+on the 14th day of the Hebrew month of Adar  
+About the annual festival of Purim פּוּרִים "cleromancy גּוֹרָל lots" ⇔ πRam?  
+

@@ -1,22 +1,24 @@
 𓃀 𓇋 𓏏 •pot "vase" Topf deep [[reverse]]  
 
-𜎯 pi pithos 𜎰 po pot
+𜎯 pi pithos 𜎰 po pot  
 𔕷 pa pot beaker base vase  
-𔕹	 pa pot
-𐃢	 PITHOS pot vase LB*203 
+𔕹	 pa pot  
+𐃢	 PITHOS pot vase LB*203  
 
-𔕷 pa pot ≈ 𔕾 PITHOS πίθος "stone"
+𔕷 pa pot ≈ 𔕾 PITHOS πίθος "stone"  
 
-𒎎 [[𒌓]][[𒉌]] 𒉌𒌓 PIᵗNIʳ petraᵒⁿ পাথৰ pathor piedra batú peraᵒⁿ "stone" ପଥର pôthôrô <> pitch, bitumen
+𒅁 IB ⇔ [[𓆇]] [[𒉭]] bead بَيْض bayḍ בֵּיצָה 𓃀 𓇋 𓏏 pot / vase (in oval form)  
 
-𐎔𐎃𐎗 pᵗḫr potter 󳆔 󳆕 󳆖 󳆗 󳆘 󳆚 󳆙 
+𒎎 [[𒌓]][[𒉌]] 𒉌𒌓 PIᵗNIʳ petraᵒⁿ পাথৰ pathor piedra batú peraᵒⁿ "stone" ପଥର pôthôrô ⇔ pitch, bitumen  
 
-𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )
-𓊪 ≈ 𓈟 Brunn 
-𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋 <> [[water]]
-𓊪 ≈ 𓐦 pair
+𐎔𐎃𐎗 pᵗḫr potter 󳆔 󳆕 󳆖 󳆗 󳆘 󳆚 󳆙  
 
-[[𓎺]] [[𓎻]] [[𓐐]] [[𓊸]] <> [[burn]] [[incense]]
+𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )  
+𓊪 ≈ 𓈟 Brunn  
+𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋 ⇔ [[water]]  
+𓊪 ≈ 𓐦 pair  
+
+[[𓎺]] [[𓎻]] [[𓐐]] [[𓊸]] ⇔ [[burn]] [[incense]]  
 [[𓎿]]   pot > vase > FAss fazék => face faience pentola pignatta  
 [𓊛](𓊛) boat  
 𓎯 𓏏 𓏏		(divinity) Bastet Ⲟⲩⲃⲁⲥⲧⲉ [[𓎯]]  
@@ -26,8 +28,8 @@
 𒋼𒀀 𒉺𒌅 	(clay) pot  
 
 𒉺𒅁𒉺𒌅 	šap-pa-tu …pot  
-𒉺𒅁𒉺𒌅 	pa-bi-pa-tu …pot  𒉺𒅁 ≈ 𓃀 𓇋 𓏏 [[pod]] ligature!
-𒉺𒅁𒉺𒌅 	a pottery vessel  (•Schöpf-Topf)
+𒉺𒅁𒉺𒌅 	pa-bi-pa-tu …pot  𒉺𒅁 ≈ 𓃀 𓇋 𓏏 [[pod]] ligature!  
+𒉺𒅁𒉺𒌅 	a pottery vessel  (•Schöpf-Topf)  
 
 𒉺𒄩𒊒 	paᵗḫa-ru  
 𒉺𒄩𒊒 	potter, to gather  
@@ -78,8 +80,8 @@ badiye (Tartar)
 锅 guō  
 garnek ⇔ garen  
 
-𓏌 ≈ 𜎯 𔕷 𔕹 𐃢 pot in 
-𒋧𒈠𒌅 	sum-ma-tu 🕊 𓏠 𓈖 𓏌 𓏏 𓅭 ǧumen-pato :
-𒋧𒈠𒌅 	sum-ma-tu saeampati@Austronesian 🕊 sarampati ⇔ Malay merpati   
+𓏌 ≈ 𜎯 𔕷 𔕹 𐃢 pot in  
+𒋧𒈠𒌅 	sum-ma-tu 🕊 𓏠 𓈖 𓏌 𓏏 𓅭 ǧumen-pato :  
+𒋧𒈠𒌅 	sum-ma-tu saeampati@Austronesian 🕊 sarampati ⇔ Malay merpati  
 𒋧𒈠𒌅 	sum-ma-tu saeampati sarampati •salampati 𓆈 | dove | 🕊 salam  
 𒋧𒈠𒌅 	šum-ma-tu sarampati < •çorumpati > columbus +++!?  

@@ -1,23 +1,29 @@
-# wheat ⇔ barley 𓇗
+# wheat ⇔ barley 𓇗  
 
 𓃀 𓂧 𓏏 [[𓇣]] [[Proto]]… ? Einkorn vs Zweikorn barley, wheat ⇔ [[bright]]  
 𓃀 𓂧 𓏏 𓇣 | emmer | •pucda búza пуғдай puğday buğda бойҙай boyðay бидай bïday 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 > wheat ⇔ white ⇔ ble  
 𓃀 𓂧 𓏏 𓇣 | emmer | •pucda > ភោជ្ជសាលី phoocsaaləy  
 
+𓎝 𓇋 𓇋 𓏏 𓌽 | corn | wheat  
+
+𓎤 𓏤 𓌽 𓏥 #sšrᵒⁿ зърно zǎrno™ zrno [[corn]]  
+
 # sweet wheat 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 •žwyt… *gʷeyh₃tom  
 
-𒍩 ZIZ2 = work team  √sys  
+𓎤 𓏤 𓌽 𓏥 #sšr süßer ⇔ zizer  
+
+𒍩 ZIZ2 = work team  √sys [[sym]] szem "corn"  
 𒍩 ZIZ2 = wheat ziz₂ ⋍ σιτ :  
 
-# [[seed]] semen
+# [[seed]] semen  
 
 𒅆𒌋𒌋 ši-man šiman "wheat" се̄м sʹēm seemen@Uralic PIE *séh₁mn̥ semen < tohum toxum тұқым туораах бурдук  
 
-𒍥 ZID seed, sweet flour <> 
+𒍥 ZID seed, sweet flour ⇔  
 
 𐀯-𐀵	si-to	σιτάρι sitári	σιτηρά sitirá [[seed]] •'grain'  σιτάριον sitárion “wheat”  στάρι stári > starch  
 
-𓏏 𓏐 𓏒 𓏥 σῖτος sîtos "bread" (weakened s) <> [[dough]] [[Teig]]
+𓏏 𓏐 𓏒 𓏥 σῖτος sîtos "bread" (weakened s) ⇔ [[dough]] [[Teig]]  
 
 [[𓇑]] [[𓇓]] [[𓇔]] [[𓇗]] [[𓇖]] 𓇗 šaʕīr ⇔ σιτάρι ⇔ 𓇓 sedge  
 
@@ -28,7 +34,7 @@
 
 𓇣 𓂧 𓏏 𓌽 𓏥 | emmer | •χεtum kiššātum ZIZ₂[[tum]] [[𒍩]]  
 
-# seed Speicher
+# seed Speicher  
 𓊃 𓊪 𓏏 𓊗 | threshing-floor | 𒈦𒃷 spat ⇔ √separate > Spreu! Spikja “granary” Speicher spichlerz σιτοβολώνας  
 𓊘 𓏏 𓉐 | granary | •žít.bar  
 𓍲 𓏌 𓏏 𓊘 | granary | σιτα ⇔ Schnitt شُونَة šūna Schoner  
@@ -46,8 +52,8 @@
 
 ZÍZ||𒍩|emmer/wheat?|6?| work team?  
 
-𒋥 SUD2 sud₂ ŠÌTA ŠITA3 grind wheat 
-𒈥 ᵍrad grind 𒋥𒋥 
+𒋥 SUD2 sud₂ ŠÌTA ŠITA3 grind wheat  
+𒈥 ᵍrad grind 𒋥𒋥  
 
 
 𓋴 𓅱 𓏏 𓅱 𓏏 𓂻 | forth | soweit sodann  
@@ -65,3 +71,5 @@ Arabic has the most unusual form with حِنْطَة ḥinṭa, “wheat” <<< 
 
 𒊓𒆟𒊒 	sa-ḫir-ru  
 𒊓𒆟𒊒 	a net for carrying straw, barley etc.  
+
+דָּגָן dagán धान्य dhānya "corn"  

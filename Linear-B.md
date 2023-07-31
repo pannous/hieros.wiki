@@ -1,6 +1,6 @@
 Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Aegean.ttf) to see [[Anatolian]] and [[Linear-B]]/A documents.  
 
-https://linearb.xyz/
+https://linearb.xyz/  
 
 Mycenaean:  
 
@@ -9,16 +9,16 @@ see https://raw.githubusercontent.com/pannous/hieros/master/abc/Linear_B.tsv
 Todo refactor as AEGEAN Linear script containing  
 
 
-[[Linear-A]] :
-𐘀 𐘐 𐘠 𐘰 𐙀 𐙐 𐙠 𐙰 𐚀 𐚐 𐚠 𐚰 𐘁 𐘑 𐘡 𐘱 𐙁 𐙑 𐙡 𐙱 𐚁 𐚑 𐚡 𐚱 𐘂 𐘒 𐘢 𐘲 𐙂 𐙒 𐙢 𐙲 𐚂 𐚒 𐚢 𐚲 𐘃 𐘓 𐘣 𐘳 𐙃 𐙓 𐙣 𐙳 𐚃 𐚓 𐚣 𐚳 𐘄 𐘔 𐘤 𐘴 𐙄 𐙔 𐙤 𐙴 𐚄 𐚔 𐚤 𐚴 𐘅 𐘕 𐘥 𐘵 𐙅 𐙕 𐙥 𐙵 𐚅 𐚕 𐚥 𐚵 𐘆 𐘖 𐘦 𐘶 𐙆 𐙖 𐙦 𐙶 𐚆 𐚖 𐚦 𐚶 𐘇 𐘗 𐘧 𐘷 𐙇 𐙗 𐙧 𐙷 𐚇 𐚗 𐚧 𐚷 𐘈 𐘘 𐘨 𐘸 𐙈 𐙘 𐙨 𐙸 𐚈 𐚘 𐚨 𐚸 𐘉 𐘙 𐘩 𐘹 𐙉 𐙙 𐙩 𐙹 𐚉 𐚙 𐚩 𐚹 𐘊 𐘚 𐘪 𐘺 𐙊 𐙚 𐙪 𐙺 𐚊 𐚚 𐚪 𐚺 𐘋 𐘛 𐘫 𐘻 𐙋 𐙛 𐙫 𐙻 𐚋 𐚛 𐚫 𐚻 𐘌 𐘜 𐘬 𐘼 𐙌 𐙜 𐙬 𐙼 𐚌 𐚜 𐚬 𐚼 𐘍 𐘝 𐘭 𐘽 𐙍 𐙝 𐙭 𐙽 𐚍 𐚝 𐚭 𐚽 𐘎 𐘞 𐘮 𐘾 𐙎 𐙞 𐙮 𐙾 𐚎 𐚞 𐚮 𐚾 𐘏 𐘟 𐘯 𐘿 𐙏 𐙟 𐙯 𐙿 𐚏 𐚟 𐚯
+[[Linear-A]] :  
+𐘀 𐘐 𐘠 𐘰 𐙀 𐙐 𐙠 𐙰 𐚀 𐚐 𐚠 𐚰 𐘁 𐘑 𐘡 𐘱 𐙁 𐙑 𐙡 𐙱 𐚁 𐚑 𐚡 𐚱 𐘂 𐘒 𐘢 𐘲 𐙂 𐙒 𐙢 𐙲 𐚂 𐚒 𐚢 𐚲 𐘃 𐘓 𐘣 𐘳 𐙃 𐙓 𐙣 𐙳 𐚃 𐚓 𐚣 𐚳 𐘄 𐘔 𐘤 𐘴 𐙄 𐙔 𐙤 𐙴 𐚄 𐚔 𐚤 𐚴 𐘅 𐘕 𐘥 𐘵 𐙅 𐙕 𐙥 𐙵 𐚅 𐚕 𐚥 𐚵 𐘆 𐘖 𐘦 𐘶 𐙆 𐙖 𐙦 𐙶 𐚆 𐚖 𐚦 𐚶 𐘇 𐘗 𐘧 𐘷 𐙇 𐙗 𐙧 𐙷 𐚇 𐚗 𐚧 𐚷 𐘈 𐘘 𐘨 𐘸 𐙈 𐙘 𐙨 𐙸 𐚈 𐚘 𐚨 𐚸 𐘉 𐘙 𐘩 𐘹 𐙉 𐙙 𐙩 𐙹 𐚉 𐚙 𐚩 𐚹 𐘊 𐘚 𐘪 𐘺 𐙊 𐙚 𐙪 𐙺 𐚊 𐚚 𐚪 𐚺 𐘋 𐘛 𐘫 𐘻 𐙋 𐙛 𐙫 𐙻 𐚋 𐚛 𐚫 𐚻 𐘌 𐘜 𐘬 𐘼 𐙌 𐙜 𐙬 𐙼 𐚌 𐚜 𐚬 𐚼 𐘍 𐘝 𐘭 𐘽 𐙍 𐙝 𐙭 𐙽 𐚍 𐚝 𐚭 𐚽 𐘎 𐘞 𐘮 𐘾 𐙎 𐙞 𐙮 𐙾 𐚎 𐚞 𐚮 𐚾 𐘏 𐘟 𐘯 𐘿 𐙏 𐙟 𐙯 𐙿 𐚏 𐚟 𐚯  
 
 
 Linear B:  
 𐂀 𐂐 𐂠 𐂰 𐃀 𐃐 𐃠 𐃰 𐂁 𐂑 𐂡 𐂱 𐃁 𐃑 𐃡 𐃱 𐂂 𐂒 𐂢 𐂲 𐃂 𐃒 𐃢 𐃲 𐂃 𐂓 𐂣 𐂳 𐃃 𐃓 𐃣 𐃳 𐂄 𐂔 𐂤 𐂴 𐃄 𐃔 𐃤 𐃴 𐂅 𐂕 𐂥 𐂵 𐃅 𐃕 𐃥 𐃵 𐂆 𐂖 𐂦 𐂶 𐃆 𐃖 𐃦 𐃶 𐂇 𐂗 𐂧 𐂷 𐃇 𐃗 𐃧 𐃷 𐂈 𐂘 𐂨 𐂸 𐃈 𐃘 𐃨 𐃸 𐂉 𐂙 𐂩 𐂹 𐃉 𐃙 𐃩 𐃹 𐂊 𐂚 𐂪 𐂺 𐃊 𐃚 𐃪 𐃺 𐂋 𐂛 𐂫 𐂻 𐃋 𐃛 𐃫 𐂌 𐂜 𐂬 𐂼 𐃌 𐃜 𐃬 𐂍 𐂝 𐂭 𐂽 𐃍 𐃝 𐃭 𐂎 𐂞 𐂮 𐂾 𐃎 𐃞 𐃮 𐂏 𐂟 𐂯 𐂿 𐃏 𐃟 𐃯  
 
-𐂀 𐂁 
-𐂂 𐂃 𐂄 𐂅 𐂆 𐂇 𐂈 𐂉 𐂊 𐂋 𐂌 𐂍 
-𐂎 𐂏 𐂐 𐂑 𐂒 𐂓 𐂔 𐂕 𐂖 𐂗 𐂘 𐂙 𐂚 𐂛 𐂜 𐂝 𐂞 𐂟 𐂠 𐂡 𐂢 𐂣 𐂤 𐂥 𐂦 𐂧 𐂨 𐂩 𐂪 𐂫 𐂬 𐂭 𐂮 𐂯 𐂰 𐂱 𐂲 𐂳 𐂴 𐂵 𐂶 𐂷 𐂸 𐂹 𐂺 𐂻 𐂼 𐂽 𐂾 𐂿 𐃀 𐃁 𐃂 𐃃 𐃄 𐃅 𐃆 𐃇 𐃈 𐃉 𐃊 𐃋 𐃌 𐃍 𐃎 𐃏 𐃐 𐃑 𐃒 𐃓 𐃔 𐃕 𐃖 𐃗 𐃘 𐃙 𐃚 𐃛 𐃜 𐃝 𐃞 𐃟 𐃠 𐃡 𐃢 𐃣 𐃤 𐃥 𐃦 𐃧 𐃨 𐃩 𐃪 𐃫 𐃬 𐃭 𐃮 𐃯 𐃰 𐃱 𐃲 𐃳 𐃴 𐃵 𐃶 𐃷 𐃸 𐃹 𐃺 𐁐 𐁑 𐁒 𐁓 𐁔 𐁕 𐁖 𐁗 𐁘 𐁙 𐁚 𐁛 𐁜 𐁝
+𐂀 𐂁  
+𐂂 𐂃 𐂄 𐂅 𐂆 𐂇 𐂈 𐂉 𐂊 𐂋 𐂌 𐂍  
+𐂎 𐂏 𐂐 𐂑 𐂒 𐂓 𐂔 𐂕 𐂖 𐂗 𐂘 𐂙 𐂚 𐂛 𐂜 𐂝 𐂞 𐂟 𐂠 𐂡 𐂢 𐂣 𐂤 𐂥 𐂦 𐂧 𐂨 𐂩 𐂪 𐂫 𐂬 𐂭 𐂮 𐂯 𐂰 𐂱 𐂲 𐂳 𐂴 𐂵 𐂶 𐂷 𐂸 𐂹 𐂺 𐂻 𐂼 𐂽 𐂾 𐂿 𐃀 𐃁 𐃂 𐃃 𐃄 𐃅 𐃆 𐃇 𐃈 𐃉 𐃊 𐃋 𐃌 𐃍 𐃎 𐃏 𐃐 𐃑 𐃒 𐃓 𐃔 𐃕 𐃖 𐃗 𐃘 𐃙 𐃚 𐃛 𐃜 𐃝 𐃞 𐃟 𐃠 𐃡 𐃢 𐃣 𐃤 𐃥 𐃦 𐃧 𐃨 𐃩 𐃪 𐃫 𐃬 𐃭 𐃮 𐃯 𐃰 𐃱 𐃲 𐃳 𐃴 𐃵 𐃶 𐃷 𐃸 𐃹 𐃺 𐁐 𐁑 𐁒 𐁓 𐁔 𐁕 𐁖 𐁗 𐁘 𐁙 𐁚 𐁛 𐁜 𐁝  
 
 Linear C: see crypto-minoan.abc [[Anatolian]] Hieroglyphs  
 𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐑𔐒𔐓𔐔𔐕𔐖𔐗𔐘𔐙𔐚𔐛𔐜𔐝𔐞𔐟  
@@ -44,7 +44,7 @@ Linear C: see crypto-minoan.abc [[Anatolian]] Hieroglyphs
 10² = 𐄙 ≈ 𓏲  
 10³ = 𐄢 ≈ 𓊖 ≈ [[kilo]] 𓆼  
 10⁴ = 𐄫 ≈ point® ≈ 𓂭  
-10⁵ = ? 10⁶ = ?
+10⁵ = ? 10⁶ = ?  
 
 AEGEAN :  
 𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏     1…9  
@@ -65,21 +65,21 @@ U+100Fx 	𐃰 	𐃱 	𐃲 	𐃳 	𐃴 	𐃵 	𐃶 	𐃷 	𐃸 	𐃹 	𐃺
 L=R  
 
 Linear-A :  
-A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O   𐘉 U  𐙆 
+A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O   𐘉 U  𐙆  
 D- 𐘀 DA 𐘦 DE 𐘆 DI 𐙽•DO  𐚩•DU  
 J- 𐘱 JA 𐘧 JE / JI 𐙎•JO 𐙏•JU  
 K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU  
 M- 𐙁 MA 𐘋 ME 𐘒 MI 𐘩•MO? 𐘕 MU  
-N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐘩•NY 𐘯 NU 𐙊•NÆ 
+N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐘩•NY 𐘯 NU 𐙊•NÆ  
 P- 𐘂 PA 𐙠•PE  𐘢 PI 𐘊 PO 𐘫 PU  
 Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴•QO / QU  
-R- 𐘴 RA 𐘙 RE 𐙕•RI 𐝁𐘁RO  𐘘 RU 𐚵 
+R- 𐘴 RA 𐘙 RE 𐙕•RI 𐝁𐘁RO  𐘘 RU 𐚵  
 S- 𐘞 SA 𐘈 SE 𐙛•SI 𐙰•SO 𐘲 SU  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
-W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir
+W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir  
 Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  / ZU  
 
-𐄇 𐄈 𐄌 𐝆 1/2 𐝕 1/4 [[numbers]]
+𐄇 𐄈 𐄌 𐝆 1/2 𐝕 1/4 [[numbers]]  
 
 Slightly adjusted:  
 𐘇 HA  𐘡 HE  𐘚 HI  𐘵 HO   𐘉 HU  
@@ -104,7 +104,7 @@ Slightly adjusted:
 
 𐀀 Ha 𐀁 He 𐀂 Hi 𐀃 Ho 𐀄 Hu  
 
-𐀀 Haᵐ 𐀁 Heᶴ 𐀂 Hyᵍ 𐀃 Hoⁿ 𐀄 Ḫuᵐ
+𐀀 Haᵐ 𐀁 Heᶴ 𐀂 Hyᵍ 𐀃 Hoⁿ 𐀄 Ḫuᵐ  
 
 
 Cypriotic 9th BC - 300 BC < Cypro-Minoan 1500 BC ⇔ Linear-A !  
@@ -274,8 +274,8 @@ H/I/J
 𐀍	jo *tscho as 𓍇	ax 𐀍 aj atze  
 
 K  
-𐀏	KAʳ 𐀤 qe 𓐍 kars 𐀏𐀅𐀖𐀊 cardamon 𐀏𐀨𐀩𐀸 carafe 𐀏𐀔 karma ackerz 𐀏-𐀐 kaˡke chalco- χάλκεα
-𐁔 𐘨 χρυσ ≈ 𐀏 KA 𒆠 [[kar]] as name / place prefix in 𐀏 𐀨𐀵 Lato 𐁔𐀓𐀵𐀆𐂕 
+𐀏	KAʳ 𐀤 qe 𓐍 kars 𐀏𐀅𐀖𐀊 cardamon 𐀏𐀨𐀩𐀸 carafe 𐀏𐀔 karma ackerz 𐀏-𐀐 kaˡke chalco- χάλκεα  
+𐁔 𐘨 χρυσ ≈ 𐀏 KA 𒆠 [[kar]] as name / place prefix in 𐀏 𐀨𐀵 Lato 𐁔𐀓𐀵𐀆𐂕  
 𐀐	KE cat 𐠌	KI workar? erGO  cc/sc/sg/ng "Mango" --  ⇔ 𐘥 A_25  
 𐀑	KId cut 4Δ CVΔ 𐀑 Kittel  
 𐀒	KO 𐠊 KA Kopf qooph 'cock' ;)  
@@ -291,9 +291,9 @@ L⇨R
 M  
 𐀭	SAM ∑𐀋𐀭 sesamen 𓎛 Flax  Ḫχ𐀭 ξ 𓅘𓎛𓇳𓎛 ⇔ cocommune 𐀐𐀐  
 𐀔	MA! 𐠔	MA 𐀔𐀲 = mash 𓄟 𓄠 𓋤 𐀔𐀏 MArsch/Mark  
-𐀖	MI µ Nvy! νvy 𓐛 𔗷 a 𓂝 अस aṃs 𔗷 𔗸 arm ⋍ 𓂟 
+𐀖	MI µ Nvy! νvy 𓐛 𔗷 a 𓂝 अस aṃs 𔗷 𔗸 arm ⋍ 𓂟  
 𐀗	MO mono:single Manu 𐀗👈  
-𐀕	MEʳ 𓍁 𐀄 𓌹 𓌸 𓌻  𐀄-𐀕 U-ME ≈ amore 𒀫 amar •calf vs Mäh   𐀕𐀙 -manner -ment! (being/habend) 
+𐀕	MEʳ 𓍁 𐀄 𓌹 𓌸 𓌻  𐀄-𐀕 U-ME ≈ amore 𒀫 amar •calf vs Mäh   𐀕𐀙 -manner -ment! (being/habend)  
 𐀘	MU Muh:Kuh/Bos  
 𐀪	RI ER vir *renmin 亻人 rén 𐀪 rin  
 𐀪	MEn vs 𐂀 man/viri  
@@ -332,7 +332,7 @@ OP
 Q/K/P 𐀏𐀤𐃏𓊖𓐍Θ  
 𐀤𐀣𐀒𓁷 Kopf/CePhal/Shyper ⇨ γκϝέ !!!  𐀣 γκϝέ.si.le.u = basileus! Chef Schäfer Spas γκBoss 𓄊pow's 𓄋  
 𐀤	qe 𓐍 [[que]] 'and' 𓎛𓂝 γκϝέ! qvasi 𓎛𓉻𓂝𓄿𓀔𓀀𓏥 cvase 𓏀 𐀏 *qphtr 4  kafe/karaffe ⇔ sharaph !  
-𐀤 pros/plus + <> ka 
+𐀤 pros/plus + ⇔ ka  
 𐀦	qo 革 Gé gen san 𐀼 zan  𐀦	po?  
 𐀥	qi cVieh/cow 𐀥𐀨 chirad=baby 𓐍𓏤𓀔  𓎛𓇬𓈖 children / 𐀥𐀨 puert:birth/bos !  
 𐀣	qa/pa2 *Q/P 𐩤 	qoph 𐤒	ቀ  
@@ -377,7 +377,7 @@ T
 𐀍   TJ Atze 𓍇 𓍉	𓍈 斤	Tjīn  Labyrintos 𐀅𐁆𐀪𐀵𐀍  
 
 U  
-𐀄	u au! Haue hoe! pfou!  𓌸 𐀄 < Hammer/Pflug 𐀄𐀈𐀫 = hydro / MWater 𐀄 -ur -or -er -us male suffix vs 𐀊
+𐀄	u au! Haue hoe! pfou!  𓌸 𐀄 < Hammer/Pflug 𐀄𐀈𐀫 = hydro / MWater 𐀄 -ur -or -er -us male suffix vs 𐀊  
 
 V / W / F / Ph  
 𐀷	wa wool pa3 Φάνης palace  
@@ -403,7 +403,7 @@ Zo
 𐀿	zo zain=weapon 𐀿𐀷  zu ++ to  
 𐀿	co/ka 𐀺𐀿=worko cross  
 𐀽	ze thir3? PAIR!! 𐀨R  zähne?  
-𐁙	ZU Zoon/Tier? 𐙀 cFR⋍zFR 𐁉 saffron krokus knokus 
+𐁙	ZU Zoon/Tier? 𐙀 cFR⋍zFR 𐁉 saffron krokus knokus  
 
 Special:  
 𐁌	twe tBo tibi TWO 2 tits  
@@ -411,18 +411,18 @@ Special:
 𐁄	DWO DEVU DAD : Djudge [[dom]] dad دادور dâdvar դատավոր datavor  
 𐁅	NWA never ¬ NO 𓂜 𐁅 nix 𐀛	FIGS  
 𐁁	A3 ⋍ Ai:Egypt⋍ᵗAmerika 𓇿𓌻𓂋𓏮𓇜𓊖 ⋍ 𐁁 ⋍ 爱 Ai  
-𐁁	A3 arm hand (assistant?) vs 𐂐
+𐁁	A3 arm hand (assistant?) vs 𐂐  
 𐁂	AU Sau/boar  
 𐁀	A2 ⇔ dad? TAU? TWO ?  
 𐁃	DWE two2 vs 𐀒 koqu⋍qooph  
-𐁇	PTE part 𓉺 flute port 𓉐 𓊪𓏏𓇯/󴃙 palast 𐀷 
+𐁇	PTE part 𓉺 flute port 𓉐 𓊪𓏏𓇯/󴃙 palast 𐀷  
 𐁆	PU2 phish ⋍ Ψ ψ psi 𐁕  
 𐁈	RA2 ⇔ row  
 𐁉	RA3 Safran 𐁉 CFRa 𐁙 Käfra ++  
 𐁊	RO2 𐀫… ro  < σταυρός coeuros cross? heart 𐀶 tu tao << ξύλον  
 𐁋	TA2 tower? 5 penTa?  
 𐁍	TWO tower? dough! Teig vs 2/3  
-𐁌	TWE TIT/TIBI? 2 tir [[bow]] & [[arrow]]
+𐁌	TWE TIT/TIBI? 2 tir [[bow]] & [[arrow]]  
 
 𐀛 ni 𐘝 NI νικύλεον "fig"  
 νικύλεον· τὸ σῦκον ἐν ταῖς Κρητικαῖς γλώσσαις (attributed to Hermonax in Athenaeus Deipnosophistae 76e).  
@@ -687,26 +687,26 @@ cyperus	*124
 𐂗	LB132  
 𐂘	LB133 AREPA  
 𐂙	LB135 MERI  
-𐂚	LB140 BRONZE  𐘯 NU 
+𐂚	LB140 BRONZE  𐘯 NU  
 𐂛	LB141 GOLD  
-𐂜	LB142 •copper? <> 𐂴
+𐂜	LB142 •copper? ⇔ 𐂴  
 
 𐂝	LB145 WOOL  
-𐂞	LB146 𐂧 𐂬 𐂞
+𐂞	LB146 𐂧 𐂬 𐂞  
 𐂟	LB150  
 𐂠	LB151 HORN  
 𐂡	LB152  
-𐂢	LB153  𐂢 ≈ 𐂮𐘺 𐂮𓄜 𐂯𓄜 <> pelt haut [[hide]] [[skin]] 𐂡 𐃜 𐂣 𐂻 
+𐂢	LB153  𐂢 ≈ 𐂮𐘺 𐂮𓄜 𐂯𓄜 ⇔ pelt haut [[hide]] [[skin]] 𐂡 𐃜 𐂣 𐂻  
 𐂣	LB154  
-𐂤	LB156 TURO2 cheese 𐀶𐁊 tu-ryo @ Taur   
+𐂤	LB156 TURO2 cheese 𐀶𐁊 tu-ryo @ Taur  
 𐂥	LB157  
-𐂦	LB158  𓋴 𓊵 𓏏 𓊪 Stoff Stapel 𓊵 𓏏 𓊪 Teppich TOP quality [[phoenix]]ian products
+𐂦	LB158  𓋴 𓊵 𓏏 𓊪 Stoff Stapel 𓊵 𓏏 𓊪 Teppich TOP quality [[phoenix]]ian products  
 𐂧	LB159 CLOTH 𐂧 𐂬 𐂞 Garment 𓋳 𐂞 fur / rags?  
 𐂨	LB160  
-𐂩	LB161 •jar 𓆳 𓆵 garn? 𐀩 re 𐘙 𐘘 RU       𓆶 𓆴   
-𐂪	LB162 GARMENT pile? <<< <> 𐃂
-𐂫	LB163 ARMOUR <> 𐂪  𐃃	LB191 HELMET  
-𐂬	LB164 𐂧 𐂬 𐂞 
+𐂩	LB161 •jar 𓆳 𓆵 garn? 𐀩 re 𐘙 𐘘 RU       𓆶 𓆴  
+𐂪	LB162 GARMENT pile? <<< ⇔ 𐃂  
+𐂫	LB163 ARMOUR ⇔ 𐂪  𐃃	LB191 HELMET  
+𐂬	LB164 𐂧 𐂬 𐂞  
 𐂭	LB165  
 𐂮 	LB166  
 𐂯	LB167  
@@ -715,7 +715,7 @@ cyperus	*124
 𐂱	LB169  
 𐂲	LB170  
 𐂳	LB171  
-𐂴	LB172 <> 𐂜 
+𐂴	LB172 ⇔ 𐂜  
 𐂵	LB173 MONTH MOON LUNA  
 𐂶	LB174  
 
@@ -723,7 +723,7 @@ cyperus	*124
 𐂸	LB177  
 𐂹	LB178  
 𐂺	LB179  
-𐂻	LB180 cloth? hides? 
+𐂻	LB180 cloth? hides?  
 𐂼	LB181  
 𐂽	LB182  
 𐂾	LB183  
@@ -1031,10 +1031,10 @@ A proposal to include oracle bone script in Unicode is being prepared.[21] Codep
 𐄾	65854	𐄾	1013E	AEGEAN MEASURE SECOND SUBUNIT  
 𐄿	65855	𐄿	1013F	AEGEAN MEASURE THIRD SUBUNIT  
 
-# Gender 𓄿 𓅱 𓅮 𓅭 𓅬
+# Gender 𓄿 𓅱 𓅮 𓅭 𓅬  
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
-### Gender in Linear A/B 𐀠 𐀁 𐀴
+### Gender in Linear A/B 𐀠 𐀁 𐀴  
 
 𐙫 I 𐘇 A 𐘇 a neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
@@ -1046,7 +1046,7 @@ Linear-B
 𐂊	SAU  die Sau sod! sog gilt  
 𐂋	ESAU der Eber boar pig pork  
 
-# VIR 𓆑
+# VIR 𓆑  
 𐀞 pa' fēil 非 𐀸 vn 𐀺 > vir "male" person  
 𐘂 PA male පුරුෂ puruṣa පිරිමි pirimi (IE Sinhalese) ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
 
@@ -1066,8 +1066,8 @@ neuter |male|female|comment
 𐀘 mu:rind|𐂍 BA:bull|𐂌 mu'cow| 𐂌 BO:bos/vache?  
 𐘕 MU Muh |𐘖 amar bull| 𐘋 ME mäh | 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ vs poly  
 
-⚠️ 𐀥 we 𐁒 qi confusion!
-⚠️ 𐀥 qi 𐁒 we !?
+⚠️ 𐀥 we 𐁒 qi confusion!  
+⚠️ 𐀥 qi 𐁒 we !?  
 
 Collective / Kid forms might correspond to neuter  
 
@@ -1077,7 +1077,7 @@ Collective / Kid forms might correspond to neuter
 
 𐁒 ⋍ 𐘏 same series in Linear B/A orthography  
 
-# Mixed orthography
+# Mixed orthography  
 The linear A form 𐘠 TI (⋍ 𐀴 ti) occurs in Linear B  
 𐀥 => 𐂆 ≠ 𐂇  
 𐁒 => 𐂈 ≠ 𐂉  
