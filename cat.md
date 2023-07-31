@@ -1,5 +1,5 @@
 [𓄂](𓄂) a cat اسد כדול 𓃭  
-𓃠 󲁳 [[Cretan]]
+𓃠 󲁳 [[Cretan]]  
 𔑭 𔑫 𔑬 Anatolian  
 
 𓄂 [[𓄖]] 𒁇𒅗𒌅 	war-ka-tu rear  
@@ -11,10 +11,10 @@
 𓏇𓇋𓇋𓏏𓄛 Mincat Maneki-neko (招き猫) [manu](manu)  
 
 <p style="font: 20.0px Aegyptus">  
-󳤪 󳤫 󳤬 󳤭 󳤮 󳤯 󳤰 󳤱 󳧠 
+󳤪 󳤫 󳤬 󳤭 󳤮 󳤯 󳤰 󳤱 󳧠  
 </p>  
 
 狐 kitsune “fox”  
 
 
-𓌳 𓄿 𓇋 𓃬 | lion | Mai 
+𓌳 𓄿 𓇋 𓃬 | lion | Mai  

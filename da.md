@@ -1,6 +1,6 @@
 [𓉻](𓉻)  
 [[𓂞]] da ⇔ [[dom]] [[𓂟]] ϯⲙ (give) [[don]]  
-[[𒁕]] DAᵘ Daumen Dauer
+[[𒁕]] DAᵘ Daumen Dauer  
 [[𒆕]] DU/DA3  
 [[𒌇]] DU  
 [[𒁖]] DAG Dach dacia  
@@ -8,7 +8,7 @@
 [[𒆪]] DAB5  
 [[𒆯]] daban, dabašin √der {[[𒋢]]}  
 
-[[𐀅]] da as in 𓂧 / 𐀅𒆕 dagger
+[[𐀅]] da as in 𓂧 / 𐀅𒆕 dagger  
 
 d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 

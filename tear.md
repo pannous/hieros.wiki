@@ -1,10 +1,10 @@
-# tear ⇔ [[drag]] traction
+# tear ⇔ [[drag]] traction  
 
-󲂚 tear ≈ 𐀳 te 𐘃 TE tree
+󲂚 tear ≈ 𐀳 te 𐘃 TE tree  
 
 𓄜 Tail [[Teil]] (separate)  
 [[𓄛]] Tier [[tear]] ([[𓃮]]parat)  
-[[𒁯]]	dar	tear : break up, crush, grind; to split, split up; to cut open
+[[𒁯]]	dar	tear : break up, crush, grind; to split, split up; to cut open  
 [[𒋻]] TAR tear trennen [[separate]], cut off  
 𒋻 tar tear ≈ zerr zieh zuck in 𒆆  zukura "tear off"  
 

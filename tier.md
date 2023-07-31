@@ -1,11 +1,11 @@
-𓅂 𓄛 𓄜 𓄝 
+𓅂 𓄛 𓄜 𓄝  
 𓂧 𓂋 𓄛  
-[[𓄜]] ≈ 𒌉 TUR Tochter in 𒍖𒌉 [[duck]]
+[[𓄜]] ≈ 𒌉 TUR Tochter in 𒍖𒌉 [[duck]]  
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
 [[𓄜]] tail  [𓄛](𓄛) 𒌋𒌋𒌆𒇻   man-tul-lu vs  
 [[𓅂]] tyw® طير ṭīr 𒋻𒊒 tar-ru < πTier ptero [[𓆃]] [🐦 bird](bird) madár  
-[[𓃒]] Taur <> 𓌻 𓂋 𓂺 𓃓 | fighting bull | 𒀫 amar 
-[[𓌻]] TAUR <> tear [[tie]] 𓌻 𓂋 𓍢 𓂡  amarrar "bind"
+[[𓃒]] Taur ⇔ 𓌻 𓂋 𓂺 𓃓 | fighting bull | 𒀫 amar  
+[[𓌻]] TAUR ⇔ tear [[tie]] 𓌻 𓂋 𓍢 𓂡  amarrar "bind"  
 [[𓆞]] #xa® чӏара	çʼərə  
 [[☽]] 𐌕𐌉𐌖𐌓 tiur տարի tari [[𒋫]] [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 [[𓂧]] deri (animal); ham (human) “skin”  
@@ -16,25 +16,25 @@
 
 [[𒁰]] DARA3 ⇔ [[𒁯]] DAR3 ⇔ 𒁱 DARA4 ⇔ 𓂧 𓈙 𓂋 Rotwild  [[𓃴]] [[𓄛]] deer  
 
-𒁰 <> 𒄊 <> 𒊊 󳧖 𓃬 𓃮
+𒁰 ⇔ 𒄊 ⇔ 𒊊 󳧖 𓃬 𓃮  
 
-𒁲 DI ≈ drome in dromedar 🐫 𒁲𒁉𒀉	ti-bi-id тибе tibe > deve "camel"(toe)
-𒁲 DI < 𓎁 𓊄 zieh #zj "go"
+𒁲 DI ≈ drome in dromedar 🐫 𒁲𒁉𒀉	ti-bi-id тибе tibe > deve "camel"(toe)  
+𒁲 DI < 𓎁 𓊄 zieh #zj "go"  
 
-𒋖 TA ⇔ 𒋫 TAUR 𒆵 Tier creature 𓆈 Saurus 𒈲 sír 𒈲𒁕𒆸 dragóⁿ "gecko"
+𒋖 TA ⇔ 𒋫 TAUR 𒆵 Tier creature 𓆈 Saurus 𒈲 sír 𒈲𒁕𒆸 dragóⁿ "gecko"  
 
 
 
-𓎁 ≠ 𓈝 𓅓 caminar 
-𓎁 ≈ 𓊄 zieh
-𓎁 ≈ 𓍿 𓎀 𓏔 𓏕
+𓎁 ≠ 𓈝 𓅓 caminar  
+𓎁 ≈ 𓊄 zieh  
+𓎁 ≈ 𓍿 𓎀 𓏔 𓏕  
 
-𓂧𓂋𓄛 kiri₃ (Tiere) in 𒅗𒆪 kiri₃dab₅ 𒅗𒁳	 giri₁₇dab animal driver ( 𒆪 DAB dieb 𒁳 DʳB  [[drive]] )
-𓂧𓂋𓄛 kiri₃ @ circus 𒆵 	kušu "animals, livestock" <> 𒆠𒊺𒅕;𒆪𒊺𒅕 cash profit
-𓂧𓂋𓄛 kiri₃ ∋ •cirbast 𓐍 𓃀 𓊃 𓏏 𓄢 | tail | 𒆲 #zibbatu 
+𓂧𓂋𓄛 kiri₃ (Tiere) in 𒅗𒆪 kiri₃dab₅ 𒅗𒁳	 giri₁₇dab animal driver ( 𒆪 DAB dieb 𒁳 DʳB  [[drive]] )  
+𓂧𓂋𓄛 kiri₃ @ circus 𒆵 	kušu "animals, livestock" ⇔ 𒆠𒊺𒅕;𒆪𒊺𒅕 cash profit  
+𓂧𓂋𓄛 kiri₃ ∋ •cirbast 𓐍 𓃀 𓊃 𓏏 𓄢 | tail | 𒆲 #zibbatu  
 
-𓂧𓂋𓄛 kiri₃ <> 𓃡 κύon  ⇔ 𒆲 kun 𒆪𒌦	ku-un хайуан canavar կենդանի kendani гынник gynnik জানোয়ার "animal"  
-𓂧𓂋𓄛 kiri₃ <> 𓃡 κύon  ⇔ 𒆲 kun kvn kavn kabn 𓐍 𓃀 𓄢 "tail" @ kaleb 𓃡
+𓂧𓂋𓄛 kiri₃ ⇔ 𓃡 κύon  ⇔ 𒆲 kun 𒆪𒌦	ku-un хайуан canavar կենդանի kendani гынник gynnik জানোয়ার "animal"  
+𓂧𓂋𓄛 kiri₃ ⇔ 𓃡 κύon  ⇔ 𒆲 kun kvn kavn kabn 𓐍 𓃀 𓄢 "tail" @ kaleb 𓃡  
 
 𒄷 ḪUʳ < Tier ?  
 
@@ -96,7 +96,7 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 𓂝 𓆑 𓄿 𓂡 | devour, tear off | devour ⋍ tear  
 
 Große (Rabi) Raubtiere distinguishable through ablaut:  
-# Raub => leap Laub lauf
+# Raub => leap Laub lauf  
 Fox lape  
 Wolf lupus  
 Lion Labi Raub__  
@@ -106,7 +106,7 @@ Rabe
 Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian  
 
 
-# BAD
+# BAD  
 𓈋 𓏴 𓅪 txar ⋍ star(ling) 𓅂 @ Bas  
 
 𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++  
@@ -125,16 +125,16 @@ animals of the steppe (Sahara)
 𒀷 ASAL2 •Assel 🐛  
 
 
-𒈧𒀲 maš₂anše 𓏠 𓈖 𓃒 "animals"
-𒈦𒀲	maš-anše  𓏠 𓈖 𓃒 مواشي mawaši "cattle" 
+𒈧𒀲 maš₂anše 𓏠 𓈖 𓃒 "animals"  
+𒈦𒀲	maš-anše  𓏠 𓈖 𓃒 مواشي mawaši "cattle"  
 
-𒂗𒍥	en-zid	enzid	lead animal	
+𒂗𒍥	en-zid	enzid	lead animal  
 
 
-𒄷 ᵗḪUʳ 𓅂 tywʳ 𒋻𒊒 tarru ܛܝܪܐ ṭayrâ طَائِر ṭāʾir طير ṭīr = bird [[Tier]]  in
-𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉡𒌝𒈠𒄷 nu-um-ma numma 𓅂 
-𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉢𒉢𒁓𒁓𒄷𒄷	numma 𓅂
+𒄷 ᵗḪUʳ 𓅂 tywʳ 𒋻𒊒 tarru ܛܝܪܐ ṭayrâ طَائِر ṭāʾir طير ṭīr = bird [[Tier]]  in  
+𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉡𒌝𒈠𒄷 nu-um-ma numma 𓅂  
+𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉢𒉢𒁓𒁓𒄷𒄷	numma 𓅂  
 
-𒌅 TUʳ шарык šaryk •ST устагӏ ustağ ≠ stag sau "sheep" <> 𒇻 UDU Widder
+𒌅 TUʳ шарык šaryk •ST устагӏ ustağ ≠ stag sau "sheep" ⇔ 𒇻 UDU Widder  
 
-𒌨𒌨 ᶱURᵇᶥ 𓊃 𓄿 𓃀 𓃤 siyārᵇ सियार "jackal" [[Tier]]
+𒌨𒌨 ᶱURᵇᶥ 𓊃 𓄿 𓃀 𓃤 siyārᵇ सियार "jackal" [[Tier]]  

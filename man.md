@@ -3,20 +3,20 @@
 𒌋𒌋 MAN 𓀀 & women 𓁐 = 𒌍 𒌋𒌋 sin-niš gynes female  
 [[𒌋𒌋]] [[king]] & 𒌍 𒌋𒌋 queen ≈ [[gyne]]  
 
-𒈫 𒐖 𒌋𒌋 "man" companion companion, partner  man 2ⁿᵈ 𒌋𒌋 #tappû 𒋰 
+𒈫 𒐖 𒌋𒌋 "man" companion companion, partner  man 2ⁿᵈ 𒌋𒌋 #tappû 𒋰  
 
-𒉇 NAM₂ 𒌋𒌋 MAN "lord"
+𒉇 NAM₂ 𒌋𒌋 MAN "lord"  
 
-𓀀 man ⋍ andro 2nd partner of [[𓊹]] 
+𓀀 man ⋍ andro 2nd partner of [[𓊹]]  
 𓀀 𓀀 men man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
 𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ  
 𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian  
 
-𓂠 𓂟 𓀀
-𒌣 umun Amun  "ruler" [[rex]] 𓇋 𓏠 𓈖 𓅆 right(hand) 𒅇𒈬𒌦 u₃-mu-un Ammon 
+𓂠 𓂟 𓀀  
+𒌣 umun Amun  "ruler" [[rex]] 𓇋 𓏠 𓈖 𓅆 right(hand) 𒅇𒈬𒌦 u₃-mu-un Ammon  
 
-者 もの mono person (Synonym: 人 hito )
+者 もの mono person (Synonym: 人 hito )  
 
 𒋝𒊒 zík-ru 𓊃 𓇋 𓀀 Zeuger [[sir]] "man"  
 
@@ -31,11 +31,11 @@ Herr Ries "er" 𐀪 ri 󲀀 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽
 
 [[𓂜]] manu ≠ 𓇋 𓏠 もの𓈖 𓊿  
 
-# man <> many <> Menge
+# man ⇔ many ⇔ Menge  
 
 𒆷 𒈨𒉌  𒇽𒂟𒎌 𒄑𒉼  
 la mì-ni LÚ.ERIM.MEŠ GIŠ.PAN  
-countless archers
+countless archers  
 
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who”  
 𓅓 𓂟 , 𓅓 𓂝 ምን  min ምንት mənt “what”  
@@ -345,9 +345,9 @@ Manes : Manicheans [[Menes]] [voynych](http://lcweb2.loc.gov/service/gdc/scd0001
 𒀀𒈨𒇻   a-me-lu •adamer?  
 𒀀𒈨𒇻   man  
 
-𒈠𒆷  ma-la neighbor
+𒈠𒆷  ma-la neighbor  
 
-man ≈ [[𓐝]] [[𓐛]] mere mǣre (border, part) 𒈥 part(ner) 𒈠𒆷
+man ≈ [[𓐝]] [[𓐛]] mere mǣre (border, part) 𒈥 part(ner) 𒈠𒆷  
 
 𓏠 𓈖 𓏏 𓂾 | thigh of man |  man-thigh  ⲁⲗⲟϫ ᵀaloč Taille  
 𓏠 𓈖 𓏏 𓂾 | thigh | मांडी māṇḍī •mnros ⲙⲏⲣⲟⲥ mēros μηρός mērós μηρός mirós  
@@ -359,8 +359,8 @@ man ≈ [[𓐝]] [[𓐛]] mere mǣre (border, part) 𒈥 part(ner) 𒈠𒆷
 
 三菱 Mitsubishi "three rhombi"  
 
- 
-𒌦 UN people #nišu :
-𒉌𒋗  ᵍni-šu genesis
-𒉌𒋗  ᵐni-šu Menschen 𓄟
-𒉌𒋗  humanity, people <> human
+
+𒌦 UN people #nišu :  
+𒉌𒋗  ᵍni-šu genesis  
+𒉌𒋗  ᵐni-šu Menschen 𓄟  
+𒉌𒋗  humanity, people ⇔ human  

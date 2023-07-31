@@ -5,23 +5,23 @@
 [[𓄿]] 𒄩𒀀𒊏𒀸 ḫāras eagle ⇔ horus [[𓅃]]  
 [[𓄿]] h₃érō “eagle, large bird” hawk < Hierakon  
 [[𓀪]] [[Ger]]os at [cir](kur)cus  
-[[𓅃]] [[𓅆]] 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 [[Horus]] ≈ Bundesadler
-󲋯 󲋰 @ [[Crete]]
+[[𓅃]] [[𓅆]] 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 [[Horus]] ≈ Bundesadler  
+󲋯 󲋰 @ [[Crete]]  
 
 
-[[𒌨]] ḪUL < hero 𒌨𒊕 UR-RIŠ "Heros"
+[[𒌨]] ḪUL < hero 𒌨𒊕 UR-RIŠ "Heros"  
 
 
-_ heir
-󳑔 󳑕 󳑖 󳑗 󳑘 󳑙 󳑚 󳑛 󳑜 󳑝 󳓭 󳓮 󳔁 󳔂 󳔃 󳔄 󳔅 󳔆 󳔇 󳔈 󳉮
-󳄔 󳄕 󳄖 heirat
+_ heir  
+󳑔 󳑕 󳑖 󳑗 󳑘 󳑙 󳑚 󳑛 󳑜 󳑝 󳓭 󳓮 󳔁 󳔂 󳔃 󳔄 󳔅 󳔆 󳔇 󳔈 󳉮  
+󳄔 󳄕 󳄖 heirat  
 
 [Heraldry](stamp)  
 
-![󳲬 coat of arms eagle](http://img01.deviantart.net/2827/i/2013/065/4/a/coat_of_arms_eagle_by_chr1salbo-d5x5mtt.png)
-![󳲬 coat of arms rome](https://i.pinimg.com/736x/a0/53/89/a053892337c8c7c0c8ee33c0c2fd1e04.jpg)
+![󳲬 coat of arms eagle](http://img01.deviantart.net/2827/i/2013/065/4/a/coat_of_arms_eagle_by_chr1salbo-d5x5mtt.png)  
+![󳲬 coat of arms rome](https://i.pinimg.com/736x/a0/53/89/a053892337c8c7c0c8ee33c0c2fd1e04.jpg)  
 
-𔖡 𓎬 𓋹 #VITA #VIR 𔕖 𔕗 𐘍 𐀼 za 𓋹 sank™ 󴙾 𔓙 𔗆 sa₄ sun 󴃥 󴅃 󴃨 󴃭  󴁴 󴁶 󴤞 󴤟
+𔖡 𓎬 𓋹 #VITA #VIR 𔕖 𔕗 𐘍 𐀼 za 𓋹 sank™ 󴙾 𔓙 𔗆 sa₄ sun 󴃥 󴅃 󴃨 󴃭  󴁴 󴁶 󴤞 󴤟  
 
 
 𔐂  
@@ -36,8 +36,8 @@ _ heir
 
 𒌋 𒋫𒍑𒋾 𒃼𒊏𒁺𒋾𒅀  
 u ta-nit-ti qar-ra-du-ti-ia  
-v donatio qhero-dotia
-with the praise of my heroism 
+v donatio qhero-dotia  
+with the praise of my heroism  
 
 
 
@@ -75,4 +75,4 @@ Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals durin
 
 Ⱈ   Heru    Heru    Х   /x/     Xěrъ    Kher        Unknown, similar to glagoli Ⰳ and Latin h[30]  
 
-𒌨𒂠  ur-gir₁₅ 𒌨𒆠 ur-ki [[dog]]
+𒌨𒂠  ur-gir₁₅ 𒌨𒆠 ur-ki [[dog]]  

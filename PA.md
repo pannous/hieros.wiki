@@ -1,10 +1,10 @@
 𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B	󲃉  ( Mesopotamian, Aegean…, Ugaritic)  
 
-𒉺 PA 𐝀 part ⅙
+𒉺 PA 𐝀 part ⅙  
 
-𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú  𐘰 PA₃ 𐁖 
+𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú  𐘰 PA₃ 𐁖  
 
-𓊪 𒇥 PÚ
+𓊪 𒇥 PÚ  
 
 very strong sign/syllable throughout early writing systems  
 
@@ -16,7 +16,7 @@ As [[Gender]] ligature…
 [[𒉽]] pap 𒉽𒄬 pod 𓃀  
 [[𓂸]] phallus pipi  
 
-[[𐎁]] ≈ π in 𐎁𐎘𐎐 b.ṯ.n [[python]]
+[[𐎁]] ≈ π in 𐎁𐎘𐎐 b.ṯ.n [[python]]  
 
 𔖃 𔖈 pa pot 𔔣 𔔤 𓊪 𐎔 𔕹  
 
@@ -27,10 +27,10 @@ As [[Gender]] ligature…
 
 ≠ ne…pas ⵐ ny@Tifinagh  
 
-# extremly rare [[ambi]]valent reading
-𒉺 mu₆ 	manly; young man 𓄟 ≈ 𒈩 mes 𒈬 mu son
+# extremly rare [[ambi]]valent reading  
+𒉺 mu₆ 	manly; young man 𓄟 ≈ 𒈩 mes 𒈬 mu son  
 
-# derivation
+# derivation  
 𓊪 Ⲡ ⲡ 𔗟 𐎲 𓉐 ?  
 
 [[𓃀]] pair paw 𔑉 pi 𔑇 𔑈 𔐪𔖳 𔓊 podi [[𓃀]]  
@@ -48,12 +48,12 @@ As [[Gender]] ligature…
 白 bái  
 阝𠂤 阜 邑 bu bhu fu pu …  
 
-# pair > peur
-𒉺 pa.luĝ in plunge 
-𒉺 Fa.luĝ₂ in Flucht 
-𒉺 Fa.lu9	flare
+# pair > peur  
+𒉺 pa.luĝ in plunge  
+𒉺 Fa.luĝ₂ in Flucht  
+𒉺 Fa.lu9	flare  
 
-# peculiar partners
+# peculiar partners  
 Early on there was a correspondence between PA and QA  
 𐎲	B 𒄑 C bush  
 5 penta 5 quinta …  

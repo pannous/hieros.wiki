@@ -1,13 +1,13 @@
-[[𓇳]] ray ,rad² 𔗑 ru 𒉆𒊑𒊑 radiance
+[[𓇳]] ray ,rad² 𔗑 ru 𒉆𒊑𒊑 radiance  
 [[𓇶]]  
-[[𓁿]] [[𓁹]] iri mira
-[[𓂋]] 𓎫 𓏓 UR 
+[[𓁿]] [[𓁹]] iri mira  
+[[𓂋]] 𓎫 𓏓 UR  
 𓇳 ☉ 󲂬 󲀆 󲂭 󲂮 𐙟 𔗆 𔘷 𔗇 𔗛  
-󲂨 󲂩 𒀭 𓇼 🌞 ☀ ☼ 󲂪 󲂫 
+󲂨 󲂩 𒀭 𓇼 🌞 ☀ ☼ 󲂪 󲂫  
 
-󴁳 cobra
+󴁳 cobra  
 
-𒊏 ≈ 𒐺𒋰𒈫 <> 𒋥 rad
+𒊏 ≈ 𒐺𒋰𒈫 ⇔ 𒋥 rad  
 RA [[𒊏]] ⇔ [[𒆷]] LA  
 [[𒋃]] ra.ṭu [[𒂆]] right, derecia  
 

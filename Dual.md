@@ -1,20 +1,20 @@
-In Germanic the dual is lost but traces can be seen in the rare "R" plural
+In Germanic the dual is lost but traces can be seen in the rare "R" plural  
 
 𓈋 2 double  < dabr ⋍ደብር ⋍ ⲧⲱⲩ tvr 𒋛𒀀	diri 𓈋 > tell 𓏏𓏏 󴄬  
 
-𓈋 du₆ᵃˡ 𒇯 tell
+𓈋 du₆ᵃˡ 𒇯 tell  
 
 2 dvał [𓈋](𓈋) dual duo dos 2 多 🌙 dale ᎣᏓᎸᎢ odalvi dził Tal دره dareh valley  
 dual [[𓏏]]𓏏 [[Teil]] 𓄜 𓄛 < [[tear]] [[track]] [[drag]]  
 dual vs duan 𓌢 𓈖 𓏌 𓏲 𓀀 𓀀 counterpart contestants companion ⇔ twin [[𓌢]] [[2]] [[dual]] ↔  
 
-𓈋 ≈ 𒆴 ⲧⲟⲟⲩ toou® тау طُور ṭūr טוּרָא ṭūrā սար tour ተራራ tärara ⴰⴷⵔⴰⵔ 𓈉 𓇾 "mountain" tower [[land]] 
+𓈋 ≈ 𒆴 ⲧⲟⲟⲩ toou® тау طُور ṭūr טוּרָא ṭūrā սար tour ተራራ tärara ⴰⴷⵔⴰⵔ 𓈉 𓇾 "mountain" tower [[land]]  
 
 د و ل	d-ov-ł dual:alternate دَالَ dāla:rotate ⇔ track د و ر d-ov-r  √tour circle  
 
 𓈋 dule = sky @ Fula  
 
-𓈋 дубура dubura Berg
+𓈋 дубура dubura Berg  
 
 𒌇𒆕 DU 2 𓏙𓇮𓏚 DURA 3  
 
@@ -34,20 +34,20 @@ Provocative reading:  suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [
 [𓃀](𓃀) Ein Bein (1 foot 1 podOn 1 podUs) on/as/us=1 eins  
 [𓂾](𓂾)[𓃀](𓃀) Beide Beine (2 poDi/feet) di=2  
 
-# N:R
+# N:R  
 A lost dual form is related to the old plural suffix  
 二 èr -er Haus => Häuser  child=>children  
 二 ni -en Straße => Strassen  
 
-𒉣𒉪 nun => nir
-𒁴𒁴 dim² Türme tower
-𒍘𒍘 du₉ دریغ dariğ Trauer #2*dun bědování دژوان dožvân
-𓁹𓁹 ⲓⲣⲓ,ⲓⲉⲣ eyer 2 Eier eye(s)   
-𓃀𓃀 पैर [[pair]] پیر perna Latin 󳠖  punro pa по পা pierna ⇔ 발 bal parsa [[𓄙]] Ferse √[[part]] πόρ pór
+𒉣𒉪 nun => nir  
+𒁴𒁴 dim² Türme tower  
+𒍘𒍘 du₉ دریغ dariğ Trauer #2*dun bědování دژوان dožvân  
+𓁹𓁹 ⲓⲣⲓ,ⲓⲉⲣ eyer 2 Eier eye(s)  
+𓃀𓃀 पैर [[pair]] پیر perna Latin 󳠖  punro pa по পা pierna ⇔ 발 bal parsa [[𓄙]] Ferse √[[part]] πόρ pór  
 
-# 𒉣 nun => 𒉪 nir
-𒉆𒉣	nam-nun	ˢʸnamnun	magnificence 				magnificence
-𒉆𒉪	nam-nir	ˢʸnamnir	supremacy 				supremacy
+# 𒉣 nun => 𒉪 nir  
+𒉆𒉣	nam-nun	ˢʸnamnun	magnificence 				magnificence  
+𒉆𒉪	nam-nir	ˢʸnamnir	supremacy 				supremacy  
 
 
 All plural / dual forms -r -n -ti are present in Egyptian and confused:  
@@ -112,13 +112,13 @@ In Arabic, bahrayn is the dual form of bahr ("sea")
 𓈋 𓃒 in  
 NL7	[[𓈦]]	nome six, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱𓏏𓊖 #ḫꜣswwt (Xois) Ξόης Ξόις سخا Sakha •ksont Buto 𓃒  
 
-𒅆𒅆 bad₅ ≈ beat in 𒅆𒅆𒅆𒅆	bad₅bad₅ “defeat”	#dabdû •beat (in battle)  [[dual]] [[duplication]]
+𒅆𒅆 bad₅ ≈ beat in 𒅆𒅆𒅆𒅆	bad₅bad₅ “defeat”	#dabdû •beat (in battle)  [[dual]] [[duplication]]  
 
 
-𒂉 dur 𓈋 σφῦρα sphûra Spur, Rain (Feldrand) ridge <> die Rampe ≈ rump :
+𒂉 dur 𓈋 σφῦρα sphûra Spur, Rain (Feldrand) ridge ⇔ die Rampe ≈ rump :  
 
-𒂉 dur 𓈋 دُبْر dubr buttocks =>
+𒂉 dur 𓈋 دُبْر dubr buttocks =>  
 
-𓈋 double ᵈheap 𒅖𒁾𒁀	sahar-dub-ba	saharduba	rubbish heap 𒄸 HUB₂ heap 
+𓈋 double ᵈheap 𒅖𒁾𒁀	sahar-dub-ba	saharduba	rubbish heap 𒄸 HUB₂ heap  
 
-鬥 dou double-door-wing 𓉿 door-leaf 󲁄 󲁆 janah جناح 󲁅 󲁇 𓆓 𓈖 𓎛 𓆃  (door) wing 𓂧 𓈖 𓎛 𓆃 ⲧⲉⲛϩ tᵊnh ডানা ḍana :
+鬥 dou double-door-wing 𓉿 door-leaf 󲁄 󲁆 janah جناح 󲁅 󲁇 𓆓 𓈖 𓎛 𓆃  (door) wing 𓂧 𓈖 𓎛 𓆃 ⲧⲉⲛϩ tᵊnh ডানা ḍana :  

@@ -1,7 +1,7 @@
-# Gender 𓄿 𓅱 𓅮 𓅭 𓅬
+# Gender 𓄿 𓅱 𓅮 𓅭 𓅬  
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
-### Gender in Linear A/B 𐀠 𐀁 𐀴
+### Gender in Linear A/B 𐀠 𐀁 𐀴  
 
 𐙫 I 𐘇 A 𐘇 a 𐘯 NU neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
@@ -9,17 +9,17 @@ See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship
 𐙛 •SI 𐀯 si 𔐑𔐒 𔐏𔐐 SHE 𔓞 Ω womega 𓋹 vs 𐠣 ra	𐀪 ri •[[raš]] 𓍶 wr  
 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 mixed neuter ? 𐀴 ti ⋍ 𐙛 •SI 𐀯 si 𐘤•SI she? as in 𐘏 : 𐘑 : 𐚽/𐘐 she-goat sheep capre  
 
-Linear-A   𐘐 𐘑 𐚽 gender
+Linear-A   𐘐 𐘑 𐚽 gender  
 
 Linear-B  
-𐙼 vs 𐚲 𐜶 vs sau  𐂊 𐂋 pork
+𐙼 vs 𐚲 𐜶 vs sau  𐂊 𐂋 pork  
 
-𐙄   
+𐙄  
 𐁂	AU   das Schwein hog [[swine]]  
 𐂊	SAU  die Sau sod! sog gilt  
-𐂋	ESAU der Eber boar pig pork [[bull]]
+𐂋	ESAU der Eber boar pig pork [[bull]]  
 
-# VIR 𓆑
+# VIR 𓆑  
 𐀞 pa' fēil 非 𐀸 vn 𐀺 > vir "male" person  
 𐘂 PA male පුරුෂ puruṣa පිරිමි pirimi (IE Sinhalese) ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
 Micro ornament vi 𓇌 in hieratic ligatures  
@@ -28,51 +28,51 @@ Micro ornament vi 𓇌 in hieratic ligatures
 
 neuter 		| male 				| female 			| collective / comment  
 ----------|-------------|--------------|--------------------  
-𐙫 𐘇 𐘇 		| 𐘂 𐀞       		| 𐘠 𐀴 					| 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 𐀯 sie
-𐀪 ri:man 	| 𐂀 vir:man 	| 𐁑𐂁 mul woman 	| man 𐂀 vs 𐀪 human 𓂋 𓅓 𓍿 𓀀 Romans
+𐙫 𐘇 𐘇 		| 𐘂 𐀞       		| 𐘠 𐀴 					| 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 𐀯 sie  
+𐀪 ri:man 	| 𐂀 vir:man 	| 𐁑𐂁 mul woman 	| man 𐂀 vs 𐀪 human 𓂋 𓅓 𓍿 𓀀 Romans  
 𐁂 𐙄 hog 	| 𐂋 boar,pig	| 𐂊 sow,sod   	| swine  
-𐂃 horse 	| 𐂅 asp,hippo| 𐂄 mare 	马			| 
+𐂃 horse 	| 𐂅 asp,hippo| 𐂄 mare 	马			|  
 𐁒 goat 		| 𐂉 CAPER  		| 𐂈 she-goat 		| capre  gamma⋍ram  
-𐘒 goat 		| 𐘔 bock 			| 𐘓 she-goat 		| capre 𐚾 𐘔𐙂 KUᵖʳ פר 𐛯  ( 𐘤 ≈ 𐙂 KU ⚠ )
-𐀥 qi/we⋍ovis|𐂇 ram/bock | 𐂆 ewe  				| 𐀥 qiᵖ ≈ sheep  •qawe ≈ Schafe
-𐘏 QIᵖ sheep |𐘑 ram/bock | 𐚽/𐘐 ewe			| 𐘏 QI ⋍ 𐘕 cattle 𐘏 QIᵖ <> capre 
-𐀘 mu:Muh 	| 𐂍 BA:bull		| 𐂌 cow 				| 𐀕 me 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ mäh?  𐂍 beef
-𐘕 MU:Rind	| 𐘖 amar bull	| 𐘕𐘘 MuhKuh 		| 𐘋 ME 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ Menge 𐛖 cattle (𐘸 KI)  𐘕𐘘 SI ≠ Stier 
+𐘒 goat 		| 𐘔 bock 			| 𐘓 she-goat 		| capre 𐚾 𐘔𐙂 KUᵖʳ פר 𐛯  ( 𐘤 ≈ 𐙂 KU ⚠ )  
+𐀥 qi/we⋍ovis|𐂇 ram/bock | 𐂆 ewe  				| 𐀥 qiᵖ ≈ sheep  •qawe ≈ Schafe  
+𐘏 QIᵖ sheep |𐘑 ram/bock | 𐚽/𐘐 ewe			| 𐘏 QI ⋍ 𐘕 cattle 𐘏 QIᵖ ⇔ capre  
+𐀘 mu:Muh 	| 𐂍 BA:bull		| 𐂌 cow 				| 𐀕 me 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ mäh?  𐂍 beef  
+𐘕 MU:Rind	| 𐘖 amar bull	| 𐘕𐘘 MuhKuh 		| 𐘋 ME 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ Menge 𐛖 cattle (𐘸 KI)  𐘕𐘘 SI ≠ Stier  
 
-𐘇 Das Beil, the axe is not an animal
+𐘇 Das Beil, the axe is not an animal  
 
-The extremely strong [[taur]] root is missing in this table
-𐘄 TO 𐀵 to [[Taur]] according to Miguel Valério https://www.academia.edu/69149241 <> 𒋼 TE 
-𐘄 TO 𐀵 to top <> 𓄋 𓏏 𓊪 ⲧⲁⲡ 𒋰 TAB "horn" 𓂧 𓃀 𓄏 ⲧⲁⲡ
+The extremely strong [[taur]] root is missing in this table  
+𐘄 TO 𐀵 to [[Taur]] according to Miguel Valério https://www.academia.edu/69149241 ⇔ 𒋼 TE  
+𐘄 TO 𐀵 to top ⇔ 𓄋 𓏏 𓊪 ⲧⲁⲡ 𒋰 TAB "horn" 𓂧 𓃀 𓄏 ⲧⲁⲡ  
 
 
 𐘉 amar 𐀕 me 𐘉 U Au-Vieh  
 
-Historically cattle could mean small bovines and small ruminants
+Historically cattle could mean small bovines and small ruminants  
 
 𐘕 ≈ 𐘏𔖱 ra.ind 𓄚 : Rind  
-𐀘 ≈ 𐘏𐙫 ≈ 𐘏𐘇 Au Aᵐ ᵐA ≈ mu 
-𐀘 ≈ 𐘏𐙫 ≈ 𐘏𐘗 NE neuter
-𐀘 ≈ 𐘏𐙫 ≈ 𐘏𐘯 NU ≈ MU 𐘕
+𐀘 ≈ 𐘏𐙫 ≈ 𐘏𐘇 Au Aᵐ ᵐA ≈ mu  
+𐀘 ≈ 𐘏𐙫 ≈ 𐘏𐘗 NE neuter  
+𐀘 ≈ 𐘏𐙫 ≈ 𐘏𐘯 NU ≈ MU 𐘕  
 
-𐂍 L'BA : beef bull see [[alpha]] Alpvieh 
-𐂌 L'BO : bos vache
+𐂍 L'BA : beef bull see [[alpha]] Alpvieh  
+𐂌 L'BO : bos vache  
 
 The Linear-A series each contain one sign more, maybe a collective 𐚾 unless 𐚽 ≈ 𐘐 and 𐘋 ≈ 𐛖  
 
-The 𐀕 me 𐘋 ME (milk cow?) association is a bit strange.
+The 𐀕 me 𐘋 ME (milk cow?) association is a bit strange.  
 
-𐙼 𐚲 𐜶 
+𐙼 𐚲 𐜶  
 
- 
+
 Collective / Kid forms might correspond to neuter  
 
 𐘕 MU 𐀘 mu muh/Mäh  
-𐘖 MU 𐂍 •bull 
+𐘖 MU 𐂍 •bull  
 
-𐀥 qi ≈ 𐘏 QI <> 𐘕 𐁒 similar series in Linear B/A orthography
+𐀥 qi ≈ 𐘏 QI ⇔ 𐘕 𐁒 similar series in Linear B/A orthography  
 
-Linear A: 𐘆 𐛈 𐛉 𐛊 𐛋 𐘋 𐘕 𐘖 𐛂 𐛖 𐘏 𐘑 𐚽 𐘐 𐘒 𐘓 𐘔 𐚾
+Linear A: 𐘆 𐛈 𐛉 𐛊 𐛋 𐘋 𐘕 𐘖 𐛂 𐛖 𐘏 𐘑 𐚽 𐘐 𐘒 𐘓 𐘔 𐚾  
 
 𐠈 ju ⇔  
 𐠄 U ewe ovis 𐁒 𐘒 𐘓 𐘔 𐚾 羊 in [[oracle]] script !  
@@ -81,10 +81,10 @@ Linear A: 𐘆 𐛈 𐛉 𐛊 𐛋 𐘋 𐘕 𐘖 𐛂 𐛖 𐘏 𐘑 𐚽 𐘐 
 𐠏 la lamb ⋍ 𐠄 U ewe ovis 𐁒 𐘒 𐘓 𐘔  sheep-goat bock …  
 
 
-# Question
-(How) are kids, calfs and (pregnant) mothers represented in this scheme?
+# Question  
+(How) are kids, calfs and (pregnant) mothers represented in this scheme?  
 
-# Mixed orthography
+# Mixed orthography  
 The linear A form 𐘠 TI (⋍ 𐀴 ti) occurs in Linear B  
 𐀥 => 𐂆 ≠ 𐂇  
 𐁒 => 𐂈 ≠ 𐂉  
@@ -100,25 +100,25 @@ The ti form can be closed delta / triangle 𐘠 : 𓏏 Δ 𐁑 𐂁 𐂄≠𐂃
 𐁒 𐘒 𐘓 𐘔 𐚾 missing female for "ram" in Linear-A  
 𐘕 𐘖 𐘋 𐛊 𐛋 𐀘  
 
-# cow vs bull
+# cow vs bull  
 
-𐙂 KU cow vs [[horn]] 𓃒 #ka <> 𐘠𐘠 TI.TI [[tit]]
-𐠞 pa 𐘂 PA 𐀞 pa 𒉺 PA 𐎔 PA bull 𓃝 #bꜣ "bull" par פר <> 𒁍 púʳ 
+𐙂 KU cow vs [[horn]] 𓃒 #ka ⇔ 𐘠𐘠 TI.TI [[tit]]  
+𐠞 pa 𐘂 PA 𐀞 pa 𒉺 PA 𐎔 PA bull 𓃝 #bꜣ "bull" par פר ⇔ 𒁍 púʳ  
 
-𐙂 KU ≈ 𐘤 are probably equivalent in gender ligatures 
-𐘏 𐘑 𐚽 𐘐 
-𐁒 𐘒 𐘓 𐘔 𐚾 	 	
-𐘕 𐘖 𐘋 𐛂 𐛖
+𐙂 KU ≈ 𐘤 are probably equivalent in gender ligatures  
+𐘏 𐘑 𐚽 𐘐  
+𐁒 𐘒 𐘓 𐘔 𐚾  
+𐘕 𐘖 𐘋 𐛂 𐛖  
 
-# unexplained
-𐛖 𐘕·𐘸 KI 𐀑 ki kid [[goat]] 𓃶  𐘍·𐚠 <> 𓋹 𓈖 𓐍  𐘹 TU ?
- 
-𐙚•WO 𐚊•WU woman vs viri 
+# unexplained  
+𐛖 𐘕·𐘸 KI 𐀑 ki kid [[goat]] 𓃶  𐘍·𐚠 ⇔ 𓋹 𓈖 𓐍  𐘹 TU ?  
 
-𐘢 PI 𐘊 PO 𐘫 PU    	p- 𐀞 pa 𐀟 pe 𐀠 pi
+𐙚•WO 𐚊•WU woman vs viri  
+
+𐘢 PI 𐘊 PO 𐘫 PU    	p- 𐀞 pa 𐀟 pe 𐀠 pi  
 
 
-Note the mixed form 𐚾 though!
+Note the mixed form 𐚾 though!  
 
 The "human" series is absent in Linear-A  
 𐀪 rin:man|𐂀 vir:man|𐁑𐂁 mul woman|𐁐  
@@ -143,14 +143,14 @@ Interestingly some ligature series extend to non-animals:
 𔐑 sir 𓇓 ⇔ 𐙛 si ??  
 𔐑 #king ⇔ 𔐏 𔐐 𔐑 𔐒 lord 𔖙 ⇔ 𒃲 ⇔ [[𒈗]] = 𒃲 + 𒇽  
 
-# Gender in Luwian
+# Gender in Luwian  
 𔕠 #VIR (gēr)man 戈 个  
 𔑘 #FEMINA #MATER woman! oval eve => 𔐱 ⇔ 𔖙 𐙡 Ω 𔖚 𔖛 •oMEGA ⇔ femme.mata  
 𔑘 ia 𓏏 𓆇 theia 𐀴 ti theï  
 𔗽 laₓ 𐘙 le 𐀩 re 𔗹 hur (feminine Gender?) 𔗽 ⇔ 𐀴 ti ?  
 
 
-# Gender in Egyptian
+# Gender in Egyptian  
 Instead of ligature 𐘠 TI 𐀴 ti, 𓏏 ta is simply added to the end of a word,  
 either as orthographic convention or reflecting true phonetic formation in Semitic languages and beyond.  
 
@@ -158,7 +158,7 @@ swine,sow => sod
 
 It is possible, but unprovable, that the phonetic reading only developed under such orthographic convention.  
 
-# Gender ligatures in other systems … lost?
+# Gender ligatures in other systems … lost?  
 
 𒁍𒄩𒇻 	pu-ḫa-lu  
 
@@ -168,24 +168,24 @@ It is possible, but unprovable, that the phonetic reading only developed under s
 𒋚  šah sah2 ŠAḪ, ŠAḪ2 sow/swine  
 𒋚  SHUBUR / ŠUBUR > εber > Eber @ Schuber Schuppen  
 
-# mothers vs virgins?
-𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]
-𐛣  𐙁𐙁 MA.MA
-𐛢  𐙁𐘘  MA.RU *580
-𐛡  𐙁𐘇 MA.A •mother
+# mothers vs virgins?  
+𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]  
+𐛣  𐙁𐙁 MA.MA  
+𐛢  𐙁𐘘  MA.RU *580  
+𐛡  𐙁𐘇 MA.A •mother  
 
 
-# Gender in Chinese
+# Gender in Chinese  
 Mostly merely orthographic  
 他 tā 亻rén ⇔ 人 𐀪 rin ⇔ ἄρσην  
 她 tā 女	 nǚ ⇔ 妳 nin  
 地 de neutral genitive ⇔ tā 它  
 
-# Gender table / map
+# Gender table / map  
 Todo: visualize the different gender suffixes in IE and neighboring languages  
 
-# Notes
+# Notes  
 The female 𐂊 Δ delta can be explicit as in δέλφαξ délphax sow ⇔ porks ferkel  
 
 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠  
-[[𐙁]] mun 𒊩 𐀴 𐘠 feminine
+[[𐙁]] mun 𒊩 𐀴 𐘠 feminine  
