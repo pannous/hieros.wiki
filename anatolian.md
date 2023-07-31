@@ -1,5 +1,8 @@
 # Anatolian hieroglyphs 𔗎𔗏 𔗐
 
+Linear CH Cretan Hieroglyphs
+Linear CY Cypriotic Syllabary
+
 https://luwianforum.blogspot.com/ 2011 dead
 http://web-corpora.net/LuwianCorpus/ semi dead but useful á-tà = do
 

@@ -19,13 +19,13 @@
 𓄿 𓊪 𓂧 𓅬 | duck, bird |  
 
 
-# 🦇 bat vs بت bat 𓅭 🦆  
+# 🦇 bat vs بت bat 𓅭 🦆
 
 duck ⇔ drake  
 ордек ordek үрҙәк ürðäk өйрәк öyräk  
 
 
-# “goose”  
+# “goose”
 𓅭 gácsér "male duck"  
 
 𒍖 UZ, US, UŠ, UŠ_X fish? duck!  
@@ -49,9 +49,9 @@ _𒉺𒋢 	pas'pa-su | duck | बत्तख़ battax
 _𒉺𒋢 	pas'pa-su | duck | псычэт psəčăt псыкьэт psək’ăt !  
 _𒉺𒋢 	duck √bas (put-low) ⇔ patë “goose” 𒊻 uz  
 
-# duck vs [[fish]] “Taucher”  
+# duck vs [[fish]] “Taucher”
 Hebrew: דָּג dag "fish"  
 
-# father's …  
+# father's …
 𓅭 papero πάπια pápia bibi vs 𒍝𒈠𒈠 zamama; za-ma-ma "fowl" ⇔ fool  
 

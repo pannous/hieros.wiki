@@ -2,7 +2,10 @@
 
 𔑼 𔒁 𔒃 𔑺 𔑾 𔒀 𔑻 Vieh 𔑿 Muh 𓏠 𓈖 𓃒  
 
-# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]
+# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]] [[𐘄]] TO 𐀵 toʳ
+
+Taur <> 𓂧 𓂋 𓄛 𓄜 𓄝 Tier 𒋾 TIʳ 𐠯 ti ≈ 󲀕 󲀖 󲀗 tîr 𓌕 
+
 
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
 
@@ -13,7 +16,6 @@ Tier  𓂧 𓂋 𓄛 “Beast” ⇔ bos 𓃾
 𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier [[Tier]] [[herd]]®  
 
 [[☽]] տարի tari 𒋫 [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
-
 
 Taur:  
 Proto-Indo-European *táwros “bull, ox”  
@@ -140,7 +142,9 @@ bull ⇔ [[cow]] គោបា koo baa
 𓃾 α > [[𒀖]] AP 𓐑𓊪𓃒 ‘Apis’  
 alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]  
 
-𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox | tapir > tawrā > taur 
+𓏏 𓊪 𓇋 𓂉 𓃒 | ox | tapir > tawrā > taur 
+
 公牛 (zh) (gōngniú)  
 
 ⇔  σαῦρος saûros “lizard, reptile” •beast  
@@ -159,3 +163,12 @@ alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]
 
 
 𒀭𒋫 AN-TA ἀνώτερος anṓteros "upper" ⇔ [[Taur]]ᵒˢ  ( 𒀭 AN ἀνώ )
+
+
+
+𐘄 TO 𐀵 toʳ > •thro στό
+
+𐘄 TO 𐀵 to [[Taur]] according to Miguel Valério https://www.academia.edu/69149241 <> 𒋼 TE 
+𐘄 TO 𐀵 to top <> 𓄋 𓏏 𓊪 ⲧⲁⲡ 𒋰 TAB "horn" 𓂧 𓃀 𓄏 ⲧⲁⲡ
+
+

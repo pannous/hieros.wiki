@@ -1,4 +1,4 @@
-𐀅 da dagger 𔘙  
+𐀅 da dagger 󲀗 󲀘 󲀙   𐂎 𐙢 𐃉 𐃋 𔘙 𐘹 TU
 
 𒆕 DÙ •Dolch [[dagger]]  
 

@@ -2,7 +2,12 @@ see [[Linear-B]] (for now)
 
 https://lineara.xyz/  
 
-Linear-A sign list 2023 | Linear-B after devider  
+Linear-A sign | 
+[[Linear-B]]  
+Linear CH [[Cretan]] Hieroglyphs ≠
+Linear CY Cypriotic Syllabary ≠ [[Anatolian]] Hieroglyphs 
+
+Linear-A sign list 2023 | Linear-B after devider  :
 
 𐘉 𐘠 𐘡 𐙛 𐘤 𐘇 𐘞 𐚏 𐚳 𐘟 𐙝 𐘾 𐛞 𐘿 𐙟 𐙞 𐙬 𐙪 𐚌 𐜢 𐚃 𐙿   | 𐀄 𐀴 𐀹 𐃂 𐀁 𐀠 𐀯 𐀀 𐀭 𐀋 𐃝 𐀏 𐃏 𐂜 𐀤 𐂓 𐀐 𐀆 𐁘 𐋀 𐋁 γ /ᵑkʷ/  
 𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲  | 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐀝 𐁖 𐂚   𐊑 𐋅 /I/  
@@ -54,7 +59,7 @@ Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  / ZU    		z- 𐀼 za 𐀽 ze 𐀿 zo
 R/L S/Š P/B series are collapsed W≈V≈F  
 
 
-# Syllabic signs  
+# Syllabic signs
 ( appearing within proper words, but are often ommited in matrix ) :  
 
 𐝥 looks like wavy flag ≈ 𐊥 /r/ @ Carian  
@@ -84,7 +89,7 @@ R/L S/Š P/B series are collapsed W≈V≈F
 prefix and suffix signs are ignored since they may be [[determinant]]s  
 Other signs which do not appear within known words yet but fit the matrix nicely:  
 
-# suggested matches  
+# suggested matches
 
 Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near perfect regardless of the underlying language of Linear-A (possibly some Luwian dialect?), the following resemblances are proposed:  
 
@@ -244,7 +249,7 @@ On the other hand:
 𐛮 𐙉𐘐 ⇔ 𐘏 𐘑 𐚽 sheep rations?  
 
 
-# Gender  
+# Gender
 𐀥 qi ⋍ 𐘏 QI similar series in Linear B/A orthography  
 𐁒  
 𐘏 𐘑 𐚽 𐘐 see [[gender]]  
@@ -254,7 +259,7 @@ On the other hand:
 𐘖 amar bull 𐘋  ME mäh mun 𒊩 feminine  
 
 
-# Ligatures  
+# Ligatures
 𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴 | 𐘡 𐙛 𐘠𐘂  
 𐘑 𐘏𐘂 qi.pa [[capre]] bull ram  
 𐚽 𐘏𐘤 qi•cow [[capre]] cow ewe  
@@ -483,7 +488,7 @@ Prefix
 𐘆 DI 𐚸 town circle?  
 𐚞 Pan 𐂚 band? 𐘜 PU ? 𐘪  
 
-# Special  
+# Special
 𐘜 𐘪 𐁕 ⇔ 𐁆	PU2 phish ⋍ Ψ ψ psi  
 
 𐚄 𔔓 	kī₄ court of cobra 𐚄 𓆑 𔔓 𓆓𓆕𓆔𓆘𓇴  
@@ -491,7 +496,7 @@ Prefix
 
 𐘹 TU 𐠮 te 𐂎 ? 𐚙 𐙯 𐘢 𐙊 𐙉 𐘤 𐙭 𐙹 𐚅 𐚇 ?  
 
-# Signs explained  
+# Signs explained
 𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]  
 𐛣  𐙁𐙁 MA.MA  
 𐛢  𐙁𐘘  MA.RU *580  
@@ -499,7 +504,7 @@ Prefix
 
 𐘸 KI 𐀑 ki 𐘍·𐚠 ⇔ 𓋹 𓈖 𓐍  𐘹 TU  
 
-# Speculation  
+# Speculation
 𐘱𐘞 	 JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
 
 𐘁 𐘂 𐘃 𐘄 𐘅 	𐘆 𐘇 𐘈 𐘉 𐘊 𐘋 𐘌 𐘍 𐘎 𐙫  

@@ -39,7 +39,12 @@ neuter 		| male 				| female 			| collective / comment
 𐀘 mu:Muh 	| 𐂍 BA:bull		| 𐂌 cow 				| 𐀕 me 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ mäh?  𐂍 beef
 𐘕 MU:Rind	| 𐘖 amar bull	| 𐘕𐘘 MuhKuh 		| 𐘋 ME 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ Menge 𐛖 cattle (𐘸 KI)  𐘕𐘘 SI ≠ Stier 
 
+𐘇 Das Beil, the axe is not an animal
+
 The extremely strong [[taur]] root is missing in this table
+𐘄 TO 𐀵 to [[Taur]] according to Miguel Valério https://www.academia.edu/69149241 <> 𒋼 TE 
+𐘄 TO 𐀵 to top <> 𓄋 𓏏 𓊪 ⲧⲁⲡ 𒋰 TAB "horn" 𓂧 𓃀 𓄏 ⲧⲁⲡ
+
 
 𐘉 amar 𐀕 me 𐘉 U Au-Vieh  
 

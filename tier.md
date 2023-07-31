@@ -1,4 +1,4 @@
-𓅂 𓄛 𓄜 
+𓅂 𓄛 𓄜 𓄝 
 𓂧 𓂋 𓄛  
 [[𓄜]] ≈ 𒌉 TUR Tochter in 𒍖𒌉 [[duck]]
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  

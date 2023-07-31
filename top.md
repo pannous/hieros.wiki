@@ -2,10 +2,6 @@
 
 𒄭 dub₃ dobroć доброта "good" 👌  𒄭 DUG3 дика dika "good"
 
-𒋼 TE tête Θθ theta [[𒉭]]  𒌒  
-
-𐤈 	ṭēt 	•crat:wheel/good 	ṭ [tˤ] 	𓄤  
-
 𒋸 tibir₄ ≈ top in  
 
 𒋳 TUGᵐ ≈ 𒂁 DUG 𒄭 DUG3 "good" #damāqu ≈ dugᵐᵃ dogma #zil₂ benificent"  
@@ -21,6 +17,11 @@
 𓁶 ti-pi “neck” @ Elamite  
 
 𐂦 ≈ 𓊵 𓏏 𓊪 satisfy  
+
+𒋼 TE tête Θθ theta [[𒉭]]  𒌒  
+
+𐤈 	ṭēt 	•crat:wheel/good 	ṭ [tˤ] 	𓄤  
+
 
 𓍲 top in  𓍲 𓈖 𓏮 𓁸 𓏥 /tappānis/ 𒋰𒉺𒀀𒉌𒅖	 [[hair]] 𓍲 Tupet 头发 tóufa @ top 𓁶 @ Luwian  
 

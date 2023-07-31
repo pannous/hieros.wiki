@@ -16,6 +16,13 @@ Near perfect matches for “axe”
 [[𓈔]] σκέπαρνον sképarnon 𓍇  
 [𓄘](𓄘)  Haxen  
 [[𓌏]] axe ἀξίνη axínē 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
+󲀔 󲀓 @ [[Cretan]] >
+
+󲀸 󲀹 𐘇 𔘭 A axe
+
+󲀹 ≈ 𜐵 𜐶 𜐷 𜐻 𜐲 𜐳 𜐴 ?
+
+𓌹 hoeᵇ Hacke “hatchet” ʰaxe
 
 𒍏𒄩𒍣𒅔 ḫaṣṣinnum חצינא ḥaṣīnā (Schneide)[cut]  
 

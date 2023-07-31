@@ -24,7 +24,8 @@
 
 𓀀 he'er < [[GER]] [[ego]]® •Igor Kerl [Karl](man) 𓇋𓀀 I iḫe 𐦂 Letter HI  
 
-Herr Ries "er" 𐀪 ri 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽  
+
+Herr Ries "er" 𐀪 ri 󲀀 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽  
 
 [𓋊](𓋊)  
 

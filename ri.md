@@ -1,7 +1,7 @@
 𒊑 ri 𐎍 R/L IR 𒅕  
 𐋅 RI carian letter!  
 
-𐀪 ri  
+𐀪 ri 󲀀 
 
 IR [[𒅕]]  
 RI [[𒊑]]  

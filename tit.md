@@ -27,4 +27,5 @@ see [[title]]
 𒌑𒁉𒌨	u₂bi-ur	uburˢ	Brust breast	
 
 
-
+󲀄 boob ≈ Bub : 
+𒌉 dumu dud

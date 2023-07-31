@@ -20,7 +20,10 @@ Linear B:
 𐂂 𐂃 𐂄 𐂅 𐂆 𐂇 𐂈 𐂉 𐂊 𐂋 𐂌 𐂍  
 𐂎 𐂏 𐂐 𐂑 𐂒 𐂓 𐂔 𐂕 𐂖 𐂗 𐂘 𐂙 𐂚 𐂛 𐂜 𐂝 𐂞 𐂟 𐂠 𐂡 𐂢 𐂣 𐂤 𐂥 𐂦 𐂧 𐂨 𐂩 𐂪 𐂫 𐂬 𐂭 𐂮 𐂯 𐂰 𐂱 𐂲 𐂳 𐂴 𐂵 𐂶 𐂷 𐂸 𐂹 𐂺 𐂻 𐂼 𐂽 𐂾 𐂿 𐃀 𐃁 𐃂 𐃃 𐃄 𐃅 𐃆 𐃇 𐃈 𐃉 𐃊 𐃋 𐃌 𐃍 𐃎 𐃏 𐃐 𐃑 𐃒 𐃓 𐃔 𐃕 𐃖 𐃗 𐃘 𐃙 𐃚 𐃛 𐃜 𐃝 𐃞 𐃟 𐃠 𐃡 𐃢 𐃣 𐃤 𐃥 𐃦 𐃧 𐃨 𐃩 𐃪 𐃫 𐃬 𐃭 𐃮 𐃯 𐃰 𐃱 𐃲 𐃳 𐃴 𐃵 𐃶 𐃷 𐃸 𐃹 𐃺 𐁐 𐁑 𐁒 𐁓 𐁔 𐁕 𐁖 𐁗 𐁘 𐁙 𐁚 𐁛 𐁜 𐁝  
 
-Linear C: see crypto-minoan.abc [[Anatolian]] Hieroglyphs  
+Linear C: see [[Cretan]]
+󲀀 󲀁 󲀂 󲀃 󲀄 󲀅 󲀆 󲀇 󲀈 󲀉 󲀊 󲀋 󲀌 󲀍 󲀎 󲀏 󲀐 󲀑 󲀒 󲀓 󲀔 󲀕 󲀖 󲀗 󲀘 󲀙 󲀚 󲀛 󲀜 󲀝 󲀞 󲀟 󲀠 󲀡 󲀢 󲀣 󲀤 󲀥 󲀦 󲀧 󲀨 󲀩 󲀪 󲀫 󲀬 󲀭 󲀮 󲀯 󲀰 󲀱 󲀲 󲀳 󲀴 󲀵 󲀶 󲀷 󲀸 󲀹 󲀺 󲀻 󲀼 󲀽 󲀾 󲀿 󲁀 󲁁 󲁂 󲁃 󲁄 󲁅 󲁆 󲁇 󲁈 󲁉 󲁊 󲁋 󲁌 󲁍 󲁎 󲁏 󲁐 󲁑 󲁒 󲁓 󲁔 󲁕 󲁖 󲁗 󲁘 󲁙 󲁚 󲁛 󲁜 󲁝 󲁞 󲁟 󲁠 󲁡 󲁢 󲁣 󲁤 󲁥 󲁦 󲁧 󲁨 󲁩 󲁪 󲁫 󲁬 󲁭 󲁮 󲁯 󲁰 󲁱 󲁲 󲁳 󲁴 󲁵 󲁶 󲁷 󲁸 󲁹 󲁺 󲁻 󲁼 󲁽 󲁾 󲁿 󲂀 󲂁 󲂂 󲂃 󲂄 󲂅 󲂆 󲂇 󲂈 󲂉 󲂊 󲂋 󲂌 󲂍 󲂎 󲂏 󲂐 󲂑 󲂒 󲂓 󲂔 󲂕 󲂖 󲂗 󲂘 󲂙 󲂚 󲂛 󲂜 󲂝 󲂞 󲂟 󲂠 󲂡 󲂢 󲂣 󲂤 󲂥 󲂦 󲂧 󲂨 󲂩 󲂪 󲂫 󲂬 󲂭 󲂮 󲂯 󲂰 󲂱 󲂲 󲂳 󲂴 󲂵 󲂶 󲂷 󲂸 󲂹 󲂺 󲂻 󲂼 󲂽 󲂾 󲂿 󲃀 󲃁 󲃂 󲃃 󲃄 󲃅 󲃆 󲃇 󲃈 󲃉 󲃊 󲃋 󲃌 󲃍 󲃎 󲃏 󲃐 󲃑 󲃒 󲃓 󲃔 󲃕 󲃖 󲃗 󲃘 󲃙 󲃚 󲃛 󲃜 󲃝 󲃞 󲃟 󲃠 󲃡 󲃢 󲃣 󲃤 󲃥 󲃦 󲃧 󲃨 󲃩 󲃪 󲃫 󲃬 󲃭 󲃮 󲃯 󲃰 󲃱 󲃲 󲃳 󲃴 󲃵 󲃶 󲃷 󲃸 󲃹 󲃺 󲃻 󲃼 󲃽 󲃾 󲃿 󲄀 󲄁 󲄂 󲄃 󲄄 󲄅 󲄆 󲄇 󲄈 󲄉 󲄊 󲄋 󲄌 󲄍 󲄎 󲄏 󲄐 󲄑 󲄒 󲄓 󲄔 󲄕 󲄖 󲄗 󲄘 󲄙 󲄚 󲄛 󲄜 󲄝 󲄞 󲄟 󲄠 󲄡 󲄢 󲄣 󲄤 󲄥 󲄦 󲄧 󲄨 󲄩 󲄪 󲄫 󲄬 󲄭 󲄮 󲄯 󲄰 󲄱 󲄲 󲄳 󲄴 󲄵 󲄶 󲄷 󲄸 󲄹 󲄺 󲄻 󲄼 󲄽 󲄾 󲄿 󲅀 󲅁 󲅂 󲅃 󲅄 󲅅 󲅆 󲅇 󲅈 󲅉 󲅊 󲅋 󲅌 󲅍 󲅎 󲅏 󲅐 󲅑 󲅒 󲅓 󲅔 󲅕 󲅖 󲅗 󲅘 󲅙 󲅚 󲅛 󲅜 󲅝 󲅞 󲅟 󲅠 󲅡 󲅢 󲅣 󲅤 󲅥 󲅦 󲅧 󲅨 󲅩 󲅪 󲅫 󲅬 󲅭 󲅮 󲅯 󲅰 󲅱 󲅲 󲅳 󲅴 󲅵 󲅶 󲅷 󲅸 󲅹 󲅺 󲅻 󲅼 󲅽 󲅾 󲅿 󲆀 󲆁 󲆂 󲆃 󲆄 󲆅 󲆆 󲆇 󲆈 󲆉 󲆊 󲆋 󲆌 󲆍 󲆎 󲆏 󲆐 󲆑 󲆒 󲆓 󲆔 󲆕 󲆖 󲆗 󲆘 󲆙 󲆚 󲆛 󲆜 󲆝 󲆞 󲆟 󲆠 󲆡 󲆢 󲆣 󲆤 󲆥 󲆦 󲆧 󲆨 󲆩 󲆪 󲆫 󲆬 󲆭 󲆮 󲆯 󲆰 󲆱 󲆲 󲆳 󲆴 󲆵 󲆶 󲆷 󲆸 󲆹 󲆺 󲆻 󲆼 󲆽 󲆾 󲆿 󲇀 󲇁 󲇂 󲇃 󲇄 󲇅 󲇆 󲇇 󲇈 󲇉 󲇊 󲇋 󲇌 󲇍 󲇎 󲇏 󲇐 󲇑 󲇒 󲇓 󲇔 󲇕 󲇖 󲇗 󲇘 󲇙 󲇚 󲇛 󲇜 󲇝 󲇞 󲇟 󲇠 󲇡 󲇢 󲇣 󲇤 󲇥 󲇦 󲇧 󲇨 󲇩 󲇪 󲇫 󲇬 󲇭 󲇮 󲇯 󲇰 󲇱 󲇲 󲇳 󲇴 󲇵 󲇶 󲇷 󲇸 󲇹 󲇺 󲇻 󲇼 󲇽 󲇾 󲇿 󲈀 󲈁 󲈂 󲈃 󲈄 󲈅 󲈆 󲈇 󲈈 󲈉 󲈊 󲈋 󲈌 󲈍 󲈎 󲈏 󲈐 󲈑 󲈒 󲈓 󲈔 󲈕 󲈖 󲈗 󲈘 󲈙 󲈚 󲈛 󲈜 󲈝 󲈞 󲈟 󲈠 󲈡 󲈢 󲈣 󲈤 󲈥 󲈦 󲈧 󲈨 󲈩 󲈪 󲈫 󲈬 󲈭 󲈮 󲈯 󲈰 󲈱 󲈲 󲈳 󲈴 󲈵 󲈶 󲈷 󲈸 󲈹 󲈺 󲈻 󲈼 󲈽 󲈾 󲈿 󲉀 󲉁 󲉂 󲉃 󲉄 󲉅 󲉆 󲉇 󲉈 󲉉 󲉊 󲉋 󲉌 󲉍 󲉎 󲉏 󲉐 󲉑 󲉒 󲉓 󲉔 󲉕 󲉖 󲉗 󲉘 󲉙 󲉚 󲉛 󲉜 󲉝 󲉞 󲉟 󲉠 󲉡 󲉢 󲉣 󲉤 󲉥 󲉦 󲉧 󲉨 󲉩 󲉪 󲉫 󲉬 󲉭 󲉮 󲉯 󲉰 󲉱 󲉲 󲉳 󲉴 󲉵 󲉶 󲉷 󲉸 󲉹 󲉺 󲉻 󲉼 󲉽 󲉾 󲉿 󲊀 󲊁 󲊂 󲊃 󲊄 󲊅 󲊆 󲊇 󲊈 󲊉 󲊊 󲊋 󲊌 󲊍 󲊎 󲊏 󲊐 󲊑 󲊒 󲊓 󲊔 󲊕 󲊖 󲊗 󲊘 󲊙 󲊚 󲊛 󲊜 󲊝 󲊞 󲊟 󲊠 󲊡 󲊢 󲊣 󲊤 󲊥 󲊦 󲊧 󲊨 󲊩 󲊪 󲊫 󲊬 󲊭 󲊮 󲊯 󲊰 󲊱 󲊲 󲊳 󲊴 󲊵 󲊶 󲊷 󲊸 󲊹 󲊺 󲊻 󲊼 󲊽 󲊾 󲊿 󲋀 󲋁 󲋂 󲋃 󲋄 󲋅 󲋆 󲋇 󲋈 󲋉 󲋊 󲋋 󲋌 󲋍 󲋎 󲋏 󲋐 󲋑 󲋒 󲋓 󲋔 󲋕 󲋖 󲋗 󲋘 󲋙 󲋚 󲋛 󲋜 󲋝 󲋞 󲋟 󲋠 󲋡 󲋢 󲋣 󲋤 󲋥 󲋦 󲋧 󲋨 󲋩 󲋪 󲋫 󲋬 󲋭 󲋮 󲋯 󲋰 󲋱 󲋲 󲋳 󲋴 󲋵 󲋶 󲋷 󲋸 󲋹 󲋺 󲋻 󲋼 󲋽 󲋾 󲋿 󲌀 󲌁 󲌂 󲌃 󲌄 󲌅 󲌆 󲌇 󲌈 󲌉 󲌊 󲌋 󲌌 󲌍 󲌎 󲌏 󲌐 󲌑 󲌒 󲌓 󲌔 󲌕 󲌖 󲌗 󲌘 󲌙 󲌚 󲌛 󲌜 󲌝 󲌞 󲌟 󲌠 󲌡 󲌢 󲌣 󲌤 󲌥 󲌦 󲌧 󲌨 󲌩 󲌪 󲌫 󲌬 󲌭 󲌮 󲌯 󲌰 󲌱 󲌲 󲌳 󲌴 󲌵 󲌶 󲌷 󲌸 󲌹 󲌺 󲌻 󲌼 󲌽 󲌾 󲌿 󲍀 󲍁 󲍂 󲍃 󲍄 󲍅 󲍆 󲍇 󲍈 󲍉 󲍊 󲍋 󲍌 󲍍 󲍎 󲍏 󲍐 󲍑 󲍒 󲍓 󲍔 󲍕 󲍖 󲍗 󲍘 󲍙 󲍚 󲍛 󲍜 󲍝 󲍞 󲍟 󲍠 󲍡 󲍢 󲍣 󲍤 󲍥 󲍦 󲍧 󲍨 󲍩 󲍪 󲍫 󲍬 󲍭 󲍮 󲍯 󲍰 󲍱 󲍲 󲍳 󲍴 󲍵 󲍶 󲍷 󲍸 󲍹 󲍺 󲍻 󲍼 󲍽 󲍾 󲍿 󲎀 󲎁 󲎂 󲎃 󲎄 󲎅 󲎆 󲎇 󲎈 󲎉 󲎊 󲎋 󲎌 󲎍 󲎎 󲎏 󲎐 󲎑 󲎒 󲎓 󲎔 󲎕 󲎖 󲎗 󲎘 󲎙 󲎚 󲎛 󲎜 󲎝 󲎞 󲎟 󲎠 󲎡 󲎢 󲎣 󲎤 󲎥 󲎦 󲎧 󲎨 󲎩 󲎪 󲎫 󲎬 󲎭 󲎮 󲎯 󲎰 󲎱 󲎲 󲎳 󲎴 󲎵 󲎶 󲎷 󲎸 󲎹 󲎺 󲎻 󲎼 󲎽 󲎾 󲎿 󲏀 󲏁 󲏂 󲏃 󲏄 󲏅 󲏆 󲏇 󲏈 󲏉 󲏊 󲏋 󲏌 󲏍 󲏎 󲏏 󲏐 󲏑 󲏒 󲏓 󲏔 󲏕 󲏖 󲏗 󲏘 󲏙 󲏚 󲏛 󲏜 󲏝 󲏞 󲏟 󲏠 󲏡 󲏢 󲏣 󲏤 󲏥 󲏦 󲏧 󲏨 󲏩 󲏪 󲏫 󲏬 󲏭 󲏮 󲏯 󲏰 󲏱 󲏲 󲏳 󲏴 󲏵 󲏶 󲏷 󲏸 󲏹 󲏺
+
+Linear C: see cypro-minoan.abc [[Anatolian]] Hieroglyphs  
 𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐑𔐒𔐓𔐔𔐕𔐖𔐗𔐘𔐙𔐚𔐛𔐜𔐝𔐞𔐟  
 𔐠𔐡𔐢𔐣𔐤𔐥𔐦𔐧𔐨𔐩𔐪𔐫𔐬𔐭𔐮𔐯𔐰𔐱𔐲𔐳𔐴𔐵𔐶𔐷𔐸𔐹𔐺  
 𔐻𔐼𔐽𔐾𔐿𔑀𔑁𔑂𔑃𔑄𔑅𔑆𔑇𔑈𔑉𔑊𔑋𔑌𔑍𔑎𔑏𔑐𔑑𔑒𔑓𔑔𔑕𔑖𔑗𔑘𔑙  
@@ -37,6 +40,8 @@ Linear C: see crypto-minoan.abc [[Anatolian]] Hieroglyphs
 𔗌𔗍𔗎𔗏𔗐𔗑𔗒𔗓𔗔𔗕𔗖𔗗𔗘𔗙𔗚𔗛𔗜𔗝𔗞𔗟𔗠𔗡𔗢𔗣𔗤𔗥𔗦𔗧𔗨𔗩𔗪𔗫𔗬𔗭𔗮𔗯𔗰𔗱𔗲𔗳𔗴𔗵  
 𔗶𔗷𔗸𔗹𔗺𔗻𔗼𔗽𔗾𔗿𔘀𔘁𔘂𔘃𔘄𔘅𔘆𔘇𔘈𔘉𔘊𔘋𔘌𔘍𔘎𔘏𔘐𔘑𔘒𔘓𔘔𔘕𔘖𔘗𔘘𔘙𔘚𔘛𔘜𔘝𔘞  
 𔘟𔘠𔘡𔘢𔘣𔘤𔘥𔘦𔘧𔘨𔘩𔘪𔘫𔘬𔘭𔘮𔘯𔘰𔘱𔘲𔘳𔘴𔘵𔘶𔘷𔘸𔘹𔘺𔘻𔘼𔘽𔘾𔘿𔙀𔙁𔙂𔙃𔙄  
+
+
 
 
 10⁰ = 𐄇 ≈ 𓏤  
@@ -106,6 +111,11 @@ Slightly adjusted:
 
 𐀀 Haᵐ 𐀁 Heᶴ 𐀂 Hyᵍ 𐀃 Hoⁿ 𐀄 Ḫuᵐ  
 
+[[Anatolian]] Hieroglyphs ≠
+
+Linear CH Cretan Hieroglyphs ≠
+
+Linear CY Cypriotic Syllabary
 
 Cypriotic 9th BC - 300 BC < Cypro-Minoan 1500 BC ⇔ Linear-A !  
 A-	𐠀 A		𐠁 E		𐠂 I		𐠃 O		𐠄 Uʷ  
@@ -430,7 +440,7 @@ Special:
 Unknown / doubtful:  
 𐁒	*22 eve/Ram/Gamse/Goat  
 𐁓	*34 ⋍  Linear A   𐚓 Taur:Cattle?   10693  𐠓	LUn 𓇺 !!!! 𐘼 𐙧 𐘭 Lux Leucht Licht ?  
-𐁓'	*35  𐀓	ky ≠ 𐁓 *KO !?  
+𐁓'	*35 reverse 𐁓 ≈ 𐀓	ky ≠ 𐁓 *KO !?  
 𐁔	*47	 Cyro? 𐀋+O  
 𐁕	*49 ! << 𐀐⋍𐁕⋍𐘪⋍𐘜⋍𐁆 PU phish ⋍ psi  Bote/Puck/Pool << swamp ? 𐦈  
 𐁖	*56  
@@ -1031,10 +1041,10 @@ A proposal to include oracle bone script in Unicode is being prepared.[21] Codep
 𐄾	65854	𐄾	1013E	AEGEAN MEASURE SECOND SUBUNIT  
 𐄿	65855	𐄿	1013F	AEGEAN MEASURE THIRD SUBUNIT  
 
-# Gender 𓄿 𓅱 𓅮 𓅭 𓅬  
+# Gender 𓄿 𓅱 𓅮 𓅭 𓅬
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
-### Gender in Linear A/B 𐀠 𐀁 𐀴  
+### Gender in Linear A/B 𐀠 𐀁 𐀴
 
 𐙫 I 𐘇 A 𐘇 a neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
@@ -1046,7 +1056,7 @@ Linear-B
 𐂊	SAU  die Sau sod! sog gilt  
 𐂋	ESAU der Eber boar pig pork  
 
-# VIR 𓆑  
+# VIR 𓆑
 𐀞 pa' fēil 非 𐀸 vn 𐀺 > vir "male" person  
 𐘂 PA male පුරුෂ puruṣa පිරිමි pirimi (IE Sinhalese) ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
 
@@ -1077,7 +1087,7 @@ Collective / Kid forms might correspond to neuter
 
 𐁒 ⋍ 𐘏 same series in Linear B/A orthography  
 
-# Mixed orthography  
+# Mixed orthography
 The linear A form 𐘠 TI (⋍ 𐀴 ti) occurs in Linear B  
 𐀥 => 𐂆 ≠ 𐂇  
 𐁒 => 𐂈 ≠ 𐂉  

@@ -10,6 +10,8 @@
 [[𓄝]] 𒋾𒊏	ti'rah₂	ti'rah 𓂧 𓂋 𓄛 𓄜 𓄝 "to shoot an arrow" 
 [[𓀎]]
 
+󲀕 󲀖 󲀗
+
 [[𒋾]] TIʳ <>  
 [[𒌁]] tir 𓂚 ≈ tilpanu 𒌀𒉺𒉡 til-pa-nu “bow” [[𒉼]] PAN	
 
