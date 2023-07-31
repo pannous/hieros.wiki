@@ -1,4 +1,4 @@
-[𓅓](𓅓)  
+[𓅓](𓅓) 󲁶 
 [[𒄷]] [[Musen]]  
 𒄷𒄭 mut   (𒀉𒌀𒄿𒄷𒄭 	it-til i-mut “an owl”)  
 

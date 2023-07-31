@@ -37,7 +37,7 @@ Currently ≈ 385 signs, up from 358
 
 DOCUMENT ≈ dozen*khamsa 12*5 ≈ 𓎆 𓋴 𓏠 𓈖 ?  
 
-# Linear-Elamite Syllabary in ancient IAOUEH ≈ YHWH form
+# Linear-Elamite Syllabary in ancient IAOUEH ≈ YHWH form as shown on "Syllabary Fragment"
 5*12|I	|A	|O	|U	|EЯ |𜎇 ø ʿ  
 ----|---|---|---|---|---|-----  
 Vʷ 	|𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎁•  

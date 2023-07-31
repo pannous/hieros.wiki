@@ -4,7 +4,7 @@ Near perfect matches for “axe”
 3. 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔  גַּרְזֶן גרזן garzen ☑  𒂇 AGA® āšĝar 𒍏𒀉𒀸𒃻  
 4. 𓃀 𓈔 bárd Beil  
 
-[[𒂆]] AGA₃ ax  
+[[𒂆]] AGA₃ ax ἀξίνη axínē 
 [[𒂇]] AGA axe ascia 𐌰𐌵𐌹𐌶𐌹 aqizi āšĝar 𒍏𒀉𒀸𒃻  
 [[𒀉]] axe ≈ 𒀉𒄞 ox ∋ 𒊿 zin [[tin]] @ גרזן
 [[𓌏]] axe ≠ [[𓊹]] Aššur  
@@ -18,9 +18,14 @@ Near perfect matches for “axe”
 [[𓌏]] axe ἀξίνη axínē 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
 󲀔 󲀓 @ [[Cretan]] >
 
-󲀸 󲀹 𐘇 𔘭 A axe
+󲀸 󲀹 𐘇 𐀀 𔘭 A axe
 
 󲀹 ≈ 𜐵 𜐶 𜐷 𜐻 𜐲 𜐳 𜐴 ?
+
+󲀹 ≈ 𐙩 𐂚 bronze 𐘰 PA₃ Beil
+
+𐙰 𐀰
+
 
 𓌹 hoeᵇ Hacke “hatchet” ʰaxe
 

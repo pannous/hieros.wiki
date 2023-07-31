@@ -1,3 +1,5 @@
+𓂒𓂒
+
 𓏏 tell ≈ #tulû 𓏏𓏏 [[tit]] (bosom) 
 
 𓏏𓏏 tits τιτθός titthós teta 𐎘𐎄 ṯid Zitze 𓂒𓂒 ثَدْي ṯady ديد dēd ⇔ 𓃀 𓈖 𓏏 𓏏 𓂒 𓄹 𓏥  

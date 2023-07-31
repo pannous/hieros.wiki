@@ -6,6 +6,8 @@
 [[𓄿]] h₃érō “eagle, large bird” hawk < Hierakon  
 [[𓀪]] [[Ger]]os at [cir](kur)cus  
 [[𓅃]] [[𓅆]] 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 [[Horus]] ≈ Bundesadler
+󲋯 󲋰 @ [[Crete]]
+
 
 [[𒌨]] ḪUL < hero 𒌨𒊕 UR-RIŠ "Heros"
 

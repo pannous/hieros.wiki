@@ -1,4 +1,4 @@
-𓀔 󲀁
+𓀔 󲀁 󲃡 󲀂 󲃠
 
 𓇋 𓈖 𓊪 𓅂 infant ≈ imp [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child  
 

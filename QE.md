@@ -1,4 +1,4 @@
-𐘿 QE 𐀤 qe quarter circ [[3]] [[4]]
+󲁒 𐘿 QE 𐀤 qe quarter circ [[3]] [[4]]
 
 𐘾 KA 𐀏 ka [[kar]]
 

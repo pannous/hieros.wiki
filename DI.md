@@ -15,6 +15,6 @@
 [[𒄭]] DU in 𒌷𒄭 ERIDU 𒉣[[𒆠]]
 
 
-𐀇 di
+󲂴 𐀇 di
 
 d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  

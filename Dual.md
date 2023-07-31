@@ -121,3 +121,4 @@ NL7	[[𓈦]]	nome six, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱�
 
 𓈋 double ᵈheap 𒅖𒁾𒁀	sahar-dub-ba	saharduba	rubbish heap 𒄸 HUB₂ heap 
 
+鬥 dou double-door-wing 𓉿 door-leaf 󲁄 󲁆 janah جناح 󲁅 󲁇 𓆓 𓈖 𓎛 𓆃  (door) wing 𓂧 𓈖 𓎛 𓆃 ⲧⲉⲛϩ tᵊnh ডানা ḍana :

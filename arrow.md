@@ -10,14 +10,17 @@
 [[𓄝]] 𒋾𒊏	ti'rah₂	ti'rah 𓂧 𓂋 𓄛 𓄜 𓄝 "to shoot an arrow" 
 [[𓀎]]
 
-󲀕 󲀖 󲀗
+𐙇 𐛧 𐛨 𐛩 𐛪 𐛫 𐙣 𐙤 𐙥 𐘤 𐃇 𐃘 𐃆
 
-[[𒋾]] TIʳ <>  
-[[𒌁]] tir 𓂚 ≈ tilpanu 𒌀𒉺𒉡 til-pa-nu “bow” [[𒉼]] PAN	
+𒋾 TIʳ 𐠯 ti ≈ 󲀕 󲀖 󲀗 tîr 𓌕 •arrow  𐘠 TI  𔖪	 za 𔖩 	zi 𐘎 ZO 𐀿 zo 𐀵 to 𐘄 TO taur
 
-[[𒉼]]
+[[𒌁]] tir "bow" 𓂚 ≈ tilpanu 𒌀𒉺𒉡 til-pa-nu “bow” [[𒉼]] PAN	
 
-तीर tīr тир Türken ⋍= Kasachen ⋍ qarsoq = sagetar ☑  
+[[𒉼]] tir₅ 𐙂 𐙙 𐛤  𒋛𒀀 tir₄ < тиӈур tiṇur τόξον tóxon <> tension
+
+
+
+𓌕 तीर tīr তীর tīr тир Türken ⋍= Kasachen ⋍ qarsoq = sagetar ☑  
 [[𒆪]] TUŠ τόξε 𓌕𓄝 𓎁𓏏𓂡 ⇔ 𓌖𓌕𓂚 τόξον Tocharian  
 
 𒄑 𒋻 𒋫𒄷 𒌑𒊒 GIŠ.šil-ta-ḫu  

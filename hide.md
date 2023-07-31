@@ -6,6 +6,8 @@
 
 𐎈 HOTA  H+Y+T  Häute : animal (hides) 
 
+󲁖 󲁗
+
 𐂢 ≈ 𐂮𐘺 𐂮𓄜 𐂯𓄜 [[Linear-B]] Sign ideogram LB153 <> pelt haut hide [[skin]]  𐂡 𐃜 𐂣
 
 𒄭𒇲	HI.la₂ [[cover]] (with hides) 	
