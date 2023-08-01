@@ -1,9 +1,11 @@
-󲀅 𓁹 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅  
+󲀅 𓁹 𓁺 𓁻 𓁼 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅  
+󲀅 󲏓 󲃧 󲍘 󲊚 󲈟 󲀇 󲈓 󲃦 𐙀 𐁙 !  
+
 [[𓁹]] aja- (to make) [Hittite aia-]  
 [[𓁺]]  
 [[𓁻]]  
 [[𓁼]]  
-[[𓁹]] 𓁺 𓁻 𓁼 𓂋 ≈ 𓎫 𜏳 𜏴 𜏵 𜏶 𜏷 re/ri/ir in Elamite  
+[[𓁹]] 𓁺 𓁻 𓁼 𓂋 ≈ 𓎫 𜏳 𜏴 𜏵 𜏶 𜏷 re/ri/ir in Elamite ≠ 𜏿 𔐙
 [[𓂂]] [[𓂋]] iris  
 [[𓏗]]𓏗 iris [[eye]]r/n  
 [[𒅆]] IGI / 𒅆 ŠI 𒅊 si12 çım see 𜏌 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 ki  

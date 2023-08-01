@@ -10,7 +10,7 @@ Linear CY Cypriotic Syllabary ≠ [[Anatolian]] Hieroglyphs
 Linear-A sign list 2023 | Linear-B after devider  :  
 
 𐘉 𐘠 𐘡 𐙛 𐘤 𐘇 𐘞 𐚏 𐚳 𐘟 𐙝 𐘾 𐛞 𐘿 𐙟 𐙞 𐙬 𐙪 𐚌 𐜢 𐚃 𐙿   | 𐀄 𐀴 𐀹 𐃂 𐀁 𐀠 𐀯 𐀀 𐀭 𐀋 𐃝 𐀏 𐃏 𐂜 𐀤 𐂓 𐀐 𐀆 𐁘 𐋀 𐋁 γ /ᵑkʷ/  
-𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲  | 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐀝 𐁖 𐂚   𐊑 𐋅 /I/  
+𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲  | 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐀝 𐁖 𐂚 𐊑 𐋅 /I/  
 𐘃 𐝠 𐚎 𐘄 𐘅 𐘆 𐘇 𐘘 𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐙊 𐘩 𐘝 𐙴 𐙋 𐚕 𐛃 | 𐀳 𐀵 𐁀 𐀀 𐀇 𐀂 𐀙 𐀩 𐀚 𐀛 𐃓 𐀬 𐀮 𐂐 𐁅 𐀗 𐂕 𐂏 𐂒 𐀦 𔘼 𔕭  
 𐘶 𐘻 𐘼 𐙧 𐚋 𐚉 𐙆 𐘊 𐚈 𐚒 𐚝 𐛀 𐚗 𐚘 𐚂 𐙃 𐙗 𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 | 𐀍 𐀈 ≠ 𐀰 ≈ 𐀡 ≈ 𐘊 ≠ 𐙰 𐁈 𐃊 𐂦 𐀖 𐂕 𐂏 𐂒 𐀓 𐁁 𐀮 𐂩  
 𐙖 𐙸 𐝃 𐙰 𐙽 𐙺 𐝅 𐘭 𐜏 𐜑 𐘴 𐝢 𐝥 𐙕 𐛝 𐜈 𐜟 𐚵 𐛁 𐛔  𐛓 𐚞 | 𐀍 𐀨 𐀽  
@@ -29,7 +29,8 @@ Linear-A sign list 2023 | Linear-B after devider  :
 𐙼 𐚲 𐜶 𐙄 𐙀 𐙱 𐚖 𐚹 𐚺 𐚻 𐚼 𐘫 | 𐀢 𐁂 𐂋 𐂊 𐃶 𐂄 𐂅 𐂃 𐂂 𐂠 𐁙 𐁉  
 𐘆 𐛈 𐛉 𐛊 𐛋 𐘋 𐘕 𐘖 𐛂 𐛖 𐘏 𐘑 𐚽 𐘐 𐘒 𐘓 𐘔 𐚾 𐛯 | 𐁒 𐂉 𐂍 𐀥 𐂇 𐂈 𐂆 𐀘 𐂌 𐀕 𐀄  
 𐙒  𐝤  𐜃  𐜄   𐜅   𐜆  | 𐂻 𐂮 𐂯 𐂭 𐂢 𐃜 𐂣 𓉺 𐁇 𐃒 𐂞 𐁋 𐁍  
-𐙻  𐚑  𐚟 𐜤 𐙶  𐚐 𐙾 𐚆   | ??? | 𐁝 𐁛  𐁊 𐂤 𐂚 𐀜 𐀓 𐃐 𐂲 𐂔  𐃅 𐃕  𐃵 𐂶  𐃖 𐂘 𐂙 𐃚 𐃺 𐂼 𐃝 𐂟  𐂿 𐃌 𐃍 𐃎  𐂝  𐂽 𐂥 𐃧 𐃷 𐂷 tree  
+𐙻  𐚑  𐚟 𐜤 𐙶  𐚐 𐙾 𐚆  ??? | 𐁝 𐁛 𐁊 𐂤 𐂚 𐀜 𐀓 𐃐 𐂲 𐂔  𐃅 𐃕  𐃵 𐂶  𐃖 𐂘 𐂙 𐃚 𐃺 𐂼 𐃝 𐂟  𐂿 𐃌 𐃍 𐃎  𐂝  𐂽 𐂥 𐃧 𐃷 𐂷 
+𐝃 𐙽 𐘭 𐝅 𐛴 𐛵 𐛶 |
 𐝓 𐝂 𐝃 𐝄 𐝅 𐝆 𐝇 𐝈 𐝉 𐝊 𐝋 𐝌 | 𐀸 𐁚 𐂵 𐃔 𐁓 𐁌  
 𐝀 𐝁 𐝒 𐝍 𐝎 𐚶 𐝑 𐚷 𐝏 𐝐  𐝔 𐝕 𐝓 | 𐀞 𐀫  
 
@@ -54,7 +55,7 @@ R- 𐘴 RA 𐘙 RE 𐚌•RI 𐝁𐘁 RO 𐘘 RU    	r- 𐀨 ra 𐀩 re 𐀪 ri 
 S- 𐘞 SA 𐘈 SE 𐘤≈𐙛•SI 𐙰•SO 𐘲 SU    	s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU    	t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
 W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir  	w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
-Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  / ZU    		z- 𐀼 za 𐀽 ze 𐀿 zo  
+Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO 𐙀 ZU    		z- 𐀼 za 𐀽 ze 𐀿 zo 𐁙 zu 
 
 R/L S/Š P/B series are collapsed W≈V≈F  
 

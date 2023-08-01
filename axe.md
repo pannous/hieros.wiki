@@ -4,6 +4,7 @@ Near perfect matches for “axe”
 3. 𓈘 𓈖 𓃀 𓈔             ἀξίνη axínē Äxten… axeⁿ axes 
 4. 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔  גַּרְזֶן גרזן garzen ☑  𒂇 AGA® āšĝar 𒍏𒀉𒀸𒃻  
 
+[[𔔼]]
 [[𒂆]] AGA₃ ax ἀξίνη axínē  
 [[𒂇]] AGA axe ascia 𐌰𐌵𐌹𐌶𐌹 aqizi āšĝar 𒍏𒀉𒀸𒃻  
 [[𒀉]] axe ≈ 𒀉𒄞 ox ∋ 𒊿 zin [[tin]] @ גרזן  
@@ -16,7 +17,8 @@ Near perfect matches for “axe”
 [[𓈔]] σκέπαρνον sképarnon 𓍇  
 [𓄘](𓄘)  Haxen  
 [[𓌏]] axe ἀξίνη axínē 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
-󲀔 󲀓 @ [[Cretan]] >  
+
+󲀔 󲀓 @ [[Cretan]] > 𐃈 
 
 󲀸 󲀹 𐘇 𐀀 𔘭 A axe  
 
@@ -25,7 +27,6 @@ Near perfect matches for “axe”
 󲀹 ≈ 𐙩 𐂚 bronze 𐘰 PA₃ Beil  
 
 𐙰 𐀰  
-
 
 𓌹 hoeᵇ Hacke “hatchet” ʰaxe  
 
@@ -36,7 +37,7 @@ Near perfect matches for “axe”
 
 𒍏𒂆 urudgiĝ > ardge > adze ≈ axe  
 
-𔔼 | axe | बन्चरो bancaro ⇔ 𔖝 PAN  
+𔔼 | axe | बन्चरो bancaro ⇔ 𔖝 PAN 𐃈  
 𔔼 | axe | ፋስ fas < πᾶς 𔖝 𔗣  
 𔔼 | axe | 𓐍 𓊪 𓈙 •karpaš < πᾶς 𔖝 𔗣  
 𔔼 | axe | 𓐍 𓊪 𓈙 •kirpeš > kirves √ carve  

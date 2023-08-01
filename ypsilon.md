@@ -8,6 +8,9 @@ Y < ĞY < ǦY < G 𒅆
 
 𐀂 ≈ Y ≠ Υ ≠ Ⲩ ≠ 𐘞 !  
 
+𐘞 ˢypsilon syllable 'SA'
+𐊄	ᵍypsilon lycian letter G
+
 Even though the same sign, all have different phonetic values, in a series of corruption and adoption:  
 
 υ consonant corrupted into [silent](silent) (semi)vowel γ ⇨ gj ⇨ y j ⇨ i  …  

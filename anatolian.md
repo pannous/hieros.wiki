@@ -1,4 +1,4 @@
-# Anatolian hieroglyphs 𔗎𔗏 𔗐  
+# Anatolian hieroglyphs 𔗎𔗏 𔗐
 
 Linear CH Cretan Hieroglyphs  
 Linear CY Cypriotic Syllabary  
@@ -63,31 +63,42 @@ a is an often optional vowel!
 Rhoterized syllables "𔖲" r are mostely ommitted from unicode  
 
 𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔙀𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐕𔐖𔐗𔐘𔐓𔐔𔐚𔐛  
-𔐑𔐒𔐙  
-𔐜𔐝𔐞𔐟𔐠𔐡𔐢𔐣𔐤𔐥𔐦𔐧𔐨𔐩𔐪𔐫𔕲𔐬𔐭𔐮𔐯𔐰𔐱𔐲𔐳𔐴𔐵𔐶𔐷𔐸𔐹𔐺𔐻𔐼𔐽𔐾𔐿𔑀𔑁𔑂𔑃𔑄𔑅𔑆𔑇𔑈𔑉𔑊𔑋𔔷𔑌𔑍𔑎𔑏𔑐𔑑𔑒𔑓𔑔𔑕𔑖𔑗𔑘𔑙  
-𔑚𔑛𔑜𔑝𔑞𔑟𔑠𔑡𔑢𔑣𔑚𔑤𔑥𔑦𔑧𔑨𔑩𔙄  
-𔑪𔑫𔑬𔑭𔑮𔑯𔑰𔑱𔑲𔑳𔑴𔑵𔑶𔑷𔑸𔑹𔑺𔑻𔑼𔑽𔑾𔑿𔒀𔒁𔒂𔒃𔒄𔒅𔒆𔒇𔒈𔒉𔒊𔒋𔒌𔒍𔒎𔒏𔒐𔒑𔒒𔒓𔒔𔒕𔒖𔒗𔒘  
-𔒙𔒚𔒛𔒜𔒝𔒞𔒟𔒠𔒡𔒢𔒣𔒤𔒥𔒦𔒧𔒨𔒩𔒪𔒫𔒬𔒭𔒮𔒯𔒰𔖗𔓛𔒱𔒲𔒳𔒴𔒵𔒶𔒷𔒸𔒹𔒺𔒻𔒼𔒽  
-𔒾𔒿𔓁𔓖𔓀𔓂𔓃𔓄𔓅𔓆𔓇𔓈𔓉𔓊𔓋𔓌𔓍𔙅𔔸𔓑𔓒𔓓𔓔𔓕𔓗𔓘𔓙𔕴𔓚𔓜𔓝𔓞𔓟𔓠𔓡𔓢  
-𔓣𔓤𔓥𔓦𔓧𔓨𔓩𔓪𔓫𔓬𔓭𔓮𔓯𔓰𔓱𔓲𔓳𔓴𔓵𔕐𔕑𔓶𔓷𔑓𔓸𔓹𔓺𔓻𔓼𔓽𔓾𔓿𔔀𔔁  
-𔗕𔖢𔗖𔗗𔔂𔔃𔔄𔔅𔔆𔔇𔔈𔔉𔔊𔔋𔔌𔔍𔔎𔔏𔔐𔔑𔔒𔔓𔔔  
-𔔼𔔽𔔕𔔖𔔗𔔘𔔙𔔚𔔛𔔜𔔝𔔞𔔟𔔠𔔡𔔢𔔣𔔤≠𔗟𔔥𔔦𔔧𔖐𔔨𔔩𔗣𔗤𔗥𔘫𔔪𔔫𔔬𔔭𔔮𔕅  
-𔔯𔔰𔔲𔔳𔔴𔔵𔔶𔔹𔔺𔔻𔔾𔔿𔕁𔕔𔕂𔔱𔕄𔕀𔕉𔕊𔕋𔕌𔕍𔕎𔕓𔕒  
-𔕕𔕘𔕚𔕛𔕜𔕔𔕂𔗃𔕝𔕡𔕢𔘪𔖘𔙂𔘷𔗇𔗆𔖖𔕆𔕇𔕈𔕳𔓎𔓏𔓐𔕣𔕤𔕥𔕦𔕧𔕨𔕩𔕪𔕫𔕬𔕭  
-𔕮𔕯𔕰𔘕𔖋𔕞𔕱𔕶𔕵𔕖𔕗𔕙  
-𔖓𔖔𔖕𔖝𔖞𔖎𔘸𔖌𔖂𔖃𔖈𔕷𔕸𔕹𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔘱𔖣𔖤𔖁𔖄𔖅𔖆𔖇𔖉𔖊𔖍𔖏𔘹𔖑𔖒𔖙𔖚𔖛𔖜𔘟𔘠𔘡  
-𔘗𔘘𔘙𔕟𔕠𔗌𔗍  
-𔖩𔖪𔖨𔗦𔗷𔗸𔗨𔗩𔗪𔗫𔗬𔗭𔗮𔗯𔗰𔗱𔗲𔗳𔘜𔘓𔗴𔗵𔗧𔙆𔗄𔖟𔖠𔖡𔖥𔖦𔖧𔘻𔘼𔘾  𔘔𔘖𔘚𔘛  
-𔘭𔖫𔖬𔖭𔖮𔖯𔖰𔖱𔖲𔖳𔖴𔗅𔖵𔖶𔖷𔖸𔖹𔖺𔖻𔖼𔖽𔖾𔖿𔗀𔗈𔗉𔗁𔗂𔗊𔗋𔗎𔗏𔗐𔗑𔗒𔗓𔗔𔗘𔗙𔗚𔗛𔗜𔗝𔗞𔗟𔗠𔗡𔗢  
-𔘂𔗽𔗹𔗼𔘄𔘃  
+𔐙  
+𔐜𔐝𔐞𔐟𔐠𔐡𔐢𔐣𔐤𔐥𔐦𔐧𔐨𔐩𔐪𔐫𔕲𔐬𔐭𔐮𔐯𔐰𔐱𔐲𔐳𔐴𔐵𔐶𔐷𔐸𔐹𔐺𔐻𔐼𔐽𔐾𔐿𔑀𔑁𔑂𔑃𔑄𔑅𔑆𔑇𔑈𔑉𔑊𔑋𔔷𔑌𔑍𔑎𔘢
+𔑏𔑐𔑑𔑒𔑓𔑔𔑕𔗾𔑗
+𔑚𔑛𔑜𔑝𔑞𔑟𔑠𔑡𔑢𔑣𔑚𔑤𔑥𔑦𔑧𔑨𔑩𔔬  𔗧𔓊𔓋𔓌𔓍𔙅𔔸 𔙄 𔑙𔕕𔕉𔒗 𔘵𔘶𔘺
+𔑪𔑫𔑬𔑭𔑮𔑯𔑰𔑱𔑲𔑳𔑴𔑵𔑶𔑷𔑸𔑹𔑺𔑻𔑼𔑽𔑾𔑿𔒀𔒁𔒂𔒃𔒄𔒅𔒆𔒇𔒈𔒉𔒊𔒋𔒌𔒍𔒎𔒏𔙃𔒐𔒑𔒒𔒓𔒔𔒤𔒕𔒖𔒗 𔒘 𔑖 𔓇 𔘝 𔘞
+𔘋𔘌𔘳𔘐𔘑𔘻
+𔓢𔓣𔓙𔕴𔓭𔒙𔒚𔒛𔒜𔒝𔒞𔒟𔒠𔒡𔘩 𔒥𔒦𔒧𔒫
+𔒬𔒭𔒮𔒯𔒰𔖗𔓛𔒱𔒲𔒳𔒴𔒵𔒶𔒷𔒸𔒹𔒺𔒻𔒼𔒽𔓉 𔕩𔕪𔕫𔕬 𔕭
+𔒾𔒿𔓁𔓖𔓀𔓂𔓆𔓈𔔳𔔴𔔵𔔶
+𔓅𔑒 
+𔖩𔖪𔖨𔗦𔗷𔗸𔗨𔗩𔗪𔗫𔗬𔗰𔗳𔘜𔔯𔘓𔗴𔗵𔓟𔓠𔓡
+𔕥𔕨
+𔖡𔖥𔖦𔖧𔑓𔓸𔓹𔓺𔓻𔓼𔓽𔘻𔘼𔘾𔘣𔘤𔘥𔘦𔘧𔘨𔘬𔘯
+𔘲𔘴𔗶𔗻𔗿𔘀𔘁𔘆𔘽𔒢𔒣  𔘎𔘏    
+𔗱
+𔓉
+𔘂𔗽𔗹𔗼𔘄𔘃𔘰𔓃𔕰𔕶𔕞𔕱𔗺𔙆
 
-𔗶𔗺𔗻𔗾𔗿𔘀𔘁𔘅𔘆𔘇𔘈𔘉𔘊𔘋𔘌𔘳𔘍𔘎𔘏𔘐𔘑𔘒𔘝𔘞𔙃  
-𔘢𔘣𔘤𔘥𔘦𔘧𔘨𔘩𔘬𔘮𔘯𔘰𔘲𔘴𔘵𔘶𔘺𔘽𔘿𔙁𔕏  
-𔕃  
-# Luwian hieroglyphs "luwili" ≠ LINEAR-A  
+
+
+𔕊𔕋𔕌𔕍𔕎 𔕧𔓜𔕦𔗮𔗯𔓝𔓞𔙁𔕒𔕓 𔖙𔖚𔖛𔖜𔘟𔘠𔘡 𔘕𔖋𔕞𔕱𔕶𔕵𔕖𔕗𔕙   𔘮 𔔫 
+
+𔓾𔓿𔔀𔔁𔘒
+𔓓𔓔𔓑𔓒𔘚𔓚𔓘𔓕𔓗𔓶𔓷𔖘𔗲𔑘𔗆𔘷𔗇𔙂𔖖𔕆𔕇𔕈𔕳𔓎𔓏𔓐𔕣𔕤𔕃 𔗋𔗎𔗏𔗐𔗑𔗒𔗓𔗔𔗘𔗙𔗚𔗛𔗜𔗝𔗠𔗡𔗢   
+𔗕𔖢𔗖𔗭𔗗𔐑𔐒𔓬𔓮𔓲𔓯𔓰𔓱𔔂𔔃𔔄𔔅𔔆𔔇𔔈𔔉𔔊𔔋𔔌𔔍𔔎𔔏𔔐𔔑𔔒𔔓𔔔𔓪𔓫𔔭𔔮𔕅𔕏𔘇𔘈𔔥𔘉𔘊  
+𔔼𔔽𔔕𔔖𔔗𔔘𔔙𔔚𔔛𔔜𔔝𔔞𔔟𔔠𔔡𔔢𔔣𔔤≠𔗟𔗞𔔦𔔧𔘍𔘛𔖐𔔨𔔥𔓄𔓨𔔩𔗣𔗤𔗥𔘫𔔪𔓤𔓩𔓥𔓦𔓧𔓳𔓴𔓵𔒪𔒩𔕑𔕐𔘔𔘖 
+
+𔔹𔔺𔘗𔘘𔘙𔕟𔕠𔔲𔘪𔗧𔕚𔗌𔗍𔖁   𔕂𔘿𔕜𔗃𔕔𔕛𔕝 𔔾𔔿𔕁 𔒨𔔻 𔕡 𔕢  𔔱𔕄𔕀 𔖓𔖔𔖕𔖝𔖞 
+𔘅𔖎𔘸𔕯𔕮𔖌𔖂𔖃𔖈𔕷𔕸𔕹𔗞𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔘱𔖣𔖤  𔖄𔖅𔖆𔖇𔖉𔖊𔖍𔖏𔘹 𔕘 𔔰 𔖑𔖒
+𔗄𔖟𔖠𔘭𔖫𔖬𔖭𔖮𔖯𔖰𔖱𔖲𔖳𔖴𔗅𔖵𔖶𔖷𔖸𔖹𔖺𔖻𔖼𔖽𔖾𔖿𔗀𔗈𔗉𔗁𔗂𔗊
+
+
+# Luwian hieroglyphs "luwili" ≠ LINEAR-A
 Anatolian hieroglyphs are an indigenous logographic script native to central Anatolia, consisting of some 500 signs. They were once commonly known as Hittite hieroglyphs, but the language they encode proved to be Luwian, not Hittite. They are typologically similar to Egyptian hieroglyphs, but they are not known to have played the sacred role of hieroglyphs in Egypt. There is no demonstrable connection to Hittite cuneiform.  
 
-# bilingual Hittite-Luwian environment  
+# bilingual Hittite-Luwian environment
 Earliest development within a bilingual Hittite-Luwian environment. For example, the sign which has the form of a "taking" or "grasping" hand has the value /ta/, which is precisely the Hittite word ta-/da- "to take," in contrast with the Luwian cognate of the same meaning which is la-.  
 
 The first inscriptions confirmed as Luwian date to the Late Bronze Age, ca. 14th to 13th centuries BC.  
@@ -98,7 +109,7 @@ Distribution centered around Neša/Kanesh-Purushanda/Tarsos with whole Anatolia 
 
 Neša gave rise to nešili aka Hittite.  
 
-# nuwaʿum ⋍ Luwian  
+# nuwaʿum ⋍ Luwian
 The Assyrian colonists and traders who were present in Anatolia at this time refer to the local people as nuwaʿum without any differentiation.  
 
 𔐱𔕬𔗬𔑰𔖱 FILIA tú-wa-ta-r "daughter" 𒁺𒌓𒋻𒊑𒄿𒀀𒋾𒅖 (duttariyatis)  
@@ -110,7 +121,7 @@ Luwian was probably spoken over a larger geographic region than Hittite.[1] Also
 
 𔖶 𔖷 𔖯 𔐰 𔐲 𔔲  
 
-# Vowel sings are all V/F sounds like hebrew v/u!  
+# Vowel sings are all V/F sounds like hebrew v/u!
 𔖱 𔖲 ra 𔖭 𔖮 𔖰 ri 𓎫 𓂋 𐀨 ra/la  
 𔗷 A/ʰE/•V vνn 𓆑 "he"  => 𔗷𔕦/𔗷𔑣 "feed" 𔗷 < pin?  
 𔗸 •ᵛÄ ≠ 𔖨 #si 𔗦 𐙆 TWE 𔔴 𔔵 𔘗 𔘘  
@@ -144,20 +155,20 @@ B/F series see P / •V ^^
 𔕡 ḫa 𔕢 kar …?  
 𔖪 •ca⋍za 𔖪𔖱𔖪 za-r-za "heart"@Luwian 𒍝𒀀𒅈𒍝  {UZU}zārza 𒍝  
 
-# D see T  
+# D see T
 𔑰 de donkey < 𔑯𔑱𔑲 te tête  
 𔐞 tá/ti/di 𓂞 to do? 𒋫?  
 𔗎𔗏 •di in medina  
 
-# E  
+# E
 𔗷 A/E/•V  
 
-# F / B series see P / •V and false vowel series:  
+# F / B series see P / •V and false vowel series:
 𔗷 ᵛA 𔗸 •VÄ 𔐓 face 𔓯 wade 𔓰 𔓱 •fall •false •flow 𔕑 via 𔑻 Vieh viscera? "bowls"  
 
-# G see K  
+# G see K
 
-# H Ḫ C Q  
+# H Ḫ C Q
 𔘰 hwi/hwa qu ⋍ 𔕱 ⋍ 𐀹 ᶜwi CURRERE 𔑥 ʰwalk / run  
 𔕰 kwi/kwa qui/qua REL (old hwi hwa) ⇔ 𔗴 𔘓 𔕱 𔕞 𔘕 𔖋 𔖄  
 𔕱 ke/ge 𔕞 ??  
@@ -178,7 +189,7 @@ B/F series see P / •V ^^
 𔖈 hú •Henkel-pot 𔕷 pa  
 𔗳 kiₓ •ḫiₓ hexa < cix < six 6  
 
-# K  
+# K
 𔗜 ku 𒆠 ki "que" and 𒌋 𒅇  
 𔗧 ka/ga  ≠ 𔓊 𔔕 𔘵 𔕠 zí  
 𔐾 ka₂/ká 𓌨 katá  𔐾𔐞 ká.tá 𔐽𔐞 nì.dá •nieder 𔐽 𒉡 𒉌 NI / NU 𓂜 𓌨 ⋍ 𒉌 ⇔ knee?  
@@ -189,7 +200,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 
 ƒ 𔒄𔒅 ma 𔒄 ka/ga cow/gaw 𔑺𔑻𔑼𔑽  
 
-# L  
+# L
 𔓊 la₁ ⋍ ◁ 𔕟 𔖓 with 𔖱 form 𔑎 ⇔ 𔖔 ta 𔖕 𔘢  li ⇔  𔔹 𔔺 𓌫  
 𔓊 la₁ langue 𔓊𔓋𔓌𔓍𔙅𔔸 tongue ⇔ 𔐖 #LOQUI speak talk  
 
@@ -211,7 +222,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔒖 𔒗 li₃/lì LI leg 𔒗 ⇔ 𓄙 RE rind 𔕉 reverse 𔒘 nail?  
 𔒖 lì ⋍ leather 𔒯 𔒭 𔒬 𔒮 ƒƒƒ  
 
-# M  
+# M
 𔗷 a 𓂝 a अस aṃs 𔗷 𐀖 mi 𔗸 arm ⋍ 𓂟 manu  
 𔘅 /ma2?/ @Payne ≠ 𔖎/𔘸/𔘺 pa ?  
 𔒅 ma ⋍ mäh 𐘋 ME mäh 𐀘 mu 𐘕 MU muh even in orthography!! ⇔ 𐠖 mi 𐘒 MI 𐘏 Kuh  
@@ -239,7 +250,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔖰 𔖮 𔖭 1. mono 2. -man(s) suffix 3. MINUS -- ⇔ 𔖰 𔖮 𔖭 -er -os -on  
 
 
-# N  
+# N
 𔐤 na 𔐥 𔐣 •nach (after, post) ! nimm/nass? 𐠙 na ! 𔕑 ⇔ 𔐥 gnost  
 𔑝 na₂/nà ⇔ 𔐽 ni₃/nì nieder 𔑟 𔑝𔑛 nà.ta₆ ⇔ 𔑞𔑠𔑡𔑢  
 𔗐 ᶜniᶜ nick notche nix Niesche  𔗋:𔖬 𔗎𔗏 𔗐 𔖶 𔖷 𓍿 con knee knick gon gn ñ -ing vs dent 𓎆  
@@ -248,9 +259,9 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔒴 nu 𐀛 ni  ≠ 𔒴 #chisel 𔕳 nation 𓄟 木 mù  
 𔖿 nu₂/nú neun nine 9  
 
-# O see A , … :  
+# O see A , … :
 
-# P B PH V W  
+# P B PH V W
 𔓐 paₓ paⁿ #PANIS (not used as syllable?)  
 𔕹 => 𔕷 𔖈 pa / 𔕹 zá pot ≠ 𔕮 sa5 (unicode lacks laddered narrow 𔕹 for pa CONFUSION!)  
 𔕷 𔖈 pa ≠ hú 𔖈 heart 𔖃 cœur 𔖂 zi za zarza COR •čarča  
@@ -262,7 +273,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔑈 pi 𔑉 pai- pijama pipišša pay! "give" ⇔ 𔘅 𔑇 #ponere put gepay>gebe  
 𔑉 pi 𐘂 PA 𔖳 paw 𔑈 𔑇 𔐪𔖳 𔑅 𔖳 bi ≠ 𔐫 ta take!  
 
-# W => V => PH  
+# W => V => PH
 𔗬 wa/wiᵒ 𓊪𓍢 who •po 𐠡 po 𐘊 PO 𐀡 po 𐤐 pe հ ⋍ ף 𒉿 PI bì wey > yey ⴻ ə ه 𔘢 𔗬𔖱 ligature •[[pro]] ⵓ u w و ۉ yu  
 
 𔓁 wà/wìʳ 𔓖 •part 𔖳 ⇔ 𔓂 wohn/bau  
@@ -275,12 +286,12 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔔻 wa/wi₈ 𐀸 we •pa/pi palice/piston 𔔻 𓍛 𓌹 ⲁⲑⲏⲣ  
 𔖶 #VIR •vier 4 “man” 𔖷 mi male man 𒌋𒌋 vs 𔖻 2*2=4  
 
-# Q  
+# Q
 𔘰 hwi/hwaʳ 𔘄𔖭 qu ⋍ 𔕱 ⋍ 𐀹 ᶜwi CURRERE ʰwalk / run 𔑥 𔕃 𔑤  
 𔕰 kwi/kwa qui/qua REL (old hwi hwa) ⇔ 𔗴 𔘓 𔕱 𔕞 𔘕 𔖋 𔖄  
 𔕱 ke/ge 𔕞 ?? 𔕶 •kein 𔕵 NEG! 𔕱  
 
-# R 𔖱 𔖲 𔖭 𔖮 𔖰 𓎫 𓂋  
+# R 𔖱 𔖲 𔖭 𔖮 𔖰 𓎫 𓂋
 𔖱 𔖲 ra 𔖭 𔖮 𔖰 ri •rise 𐀪	ri 人 rén ⇔ 𔗑 ru 1ˢᵗ erˢᵗ erst prosto pros proto first fraction 𔖱 ⅟ ½ ⅓ ⅔ ¼ 1/r  
 𔖭 -er ≠ 𔖮 -us -os -sa₈ UNUS suffix -man(s) ⇔ 𔖰 MINUS  
 𔖭 ra •erase 𔖰 MINUS  𔖮 -sans  (⇔ 𔖕 vacant 𔔚 destroy …)  
@@ -290,7 +301,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔑳 ru₂/rú rog roh рог *rágas "antler" ramuro ⇔  鹿角 lùjiǎo  
 𔑴  ru₂/rú roe(deer) Reh(bock)  Hirsch ⇔ *raihą PIE *rey- “spotted, streaked”  ≠ *hrugną  
 
-# S  
+# S
 
 𔗔 sa₁ shoot,seal,stopf,schopf 𔗩𔘥 ₛhair 𔗒 hi 𔗓 hi 𔗔⇔𓐮𓌓𓌔𓉻𓄝  𔗔 c  
 𔗦 sa₂/sá ⋍ 𔑒 ⋍ 𔓉 𔗮 si 𔗯   #zwie 𔗦 𐙆 TWE 2 zwirn/twist/…?  
@@ -313,7 +324,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔗵 śu/zú/sù  sun-shine 𔗆 sa₄ ⇔ south 𔒷𔓃𔒳𔓉  
 𔒂 sú •çurᵒⁿ ˢhorn  
 
-# T=D series vs T=Z(ts/δ) vs Z⋍TH series  
+# T=D series vs T=Z(ts/δ) vs Z⋍TH series
 
 𔑰 ta₁/te [[Tier]]/tête ⋍ 𔑰 de donkey < 𔑯𔑱𔑲 te tête  
 𔐞 ta₂/tá ti / di 𓂞 "bone" with 𔖢 ⋍ 𔘩𔙂 ⇔  
@@ -336,7 +347,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 
 𔐬 tà/ƫa/za •Zopf •Tolle (pig)tail (turn/zwirbel)  
 
-# Z=ts/δ vs Z=ś vs Z⋍TH vs Z⋍C !!! 𔖩 𔖪 bad series !!!  
+# Z=ts/δ vs Z=ś vs Z⋍TH vs Z⋍C !!! 𔖩 𔖪 bad series !!!
 𔖩 zi •δi 𐠯 di 𔓫 +++ 𔔰 𔗋𔖩𔘸  
 𔖪 za 𐘎 ZO ⇔ 𔕑 zeus?  
 𔖪 za •co 𒍜.𒍝𒀀𒅈𒍝  {UZU}zārza 𔖪𔖱𔖪 za-r-za [[𔖂]] heart @Luwian #COR  
@@ -362,12 +373,12 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 
 
 
-# syllables of unknown value:  
+# syllables of unknown value:
 _ ⋍ 𔘄 𔖍 𔖨 𔔬  zipfelmuetze  
 𔕈 𔕇 ⇔ 𔕣 sa₇ şar 𔕆 cir kur  
 
 
-# modifier LIGATURES  
+# modifier LIGATURES
 𔖫 :𔒊 𔐓:𔐔 𔕻:𔕼 𔓊:𔙅 𔐤:𔐥 𔐿:𔑀 𔗋:𔖬  
 𔗎𔗏 in 𔘎 𔓺 𔓻 𔒉  
 𔕇 𐀤 𔔴:𔔵 𔔂:𔔃 𔔴𔔴:𔔶 𔑤:𔑥:𔕃  
@@ -410,7 +421,7 @@ changing the sound values is not unprecedented:
 𔖰 𔖮 𔖭 1. one  2. -on  3. ohne  
 𔖰 #LIGNUM (fire)wood, tree ???  
 
-# CURSIVES  
+# CURSIVES
 
 # some sings might be redundant due to outline style and cursive simplifications:  
 # highly cursive signs point to frequent syllables:  
@@ -442,7 +453,7 @@ changing the sound values is not unprecedented:
 𔔙 𔔚  
 
 
-# UNRESOLVED … many  
+# UNRESOLVED … many
 Other signs of INTEREST:  
 
 𔔁 "pa/pha/ha" ? •patch/path  
@@ -503,14 +514,14 @@ Other signs of INTEREST:
 𔑅  
 𓉥𓏓@E  
 
-# special orthography  
+# special orthography
 ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when  
 
 
 
 
 
-# Known MEANINGS (and correspondences)  
+# Known MEANINGS (and correspondences)
 𔕰 kwi/kwa 𐀒 ku qui/qua/ que REL relative pronoun  
 𔖖 #DEUS 𒀭 god ≠ 𔘪 𔘆 𓐪 𓇪 𓊹 <?> 𔕬 𔕦 𔘟 𔕭 𔓇 𔐬 𔖩 𔖪 𔗥 𔕠  
 𔖖 #DEUS 𒋾𒉿𒊍 /tiwaz/ sun, Sun-god, God ⇔ 𔓷 ha •Hel  ≠ 𔓏  
@@ -721,7 +732,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 
 
 
-# PREPOSITIONS prefixes / suffixes  
+# PREPOSITIONS prefixes / suffixes
 
 𔑏 #SUPER above 𔑐  
 𔑀 #CUM with  
@@ -740,7 +751,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 
 
 
-# Possible correspondenceS  
+# Possible correspondenceS
 ##################################################################  
 𔕭 tù 𐀇 di 𒁾 dub / ṭup "scribe" (proven!)  
 𔘭 𐘇 A 𓌹 hoeᵇ  
@@ -893,7 +904,7 @@ _ 𔕱 𔘸 𔘹 𐙚 𐘸 KI
 𔒷 𓇗  
 𔒹 𓇖  
 
-# numbers  
+# numbers
 𔗆 𔗇 sara 0 zero  
 𔖭 𔖮 𔖰 𔖱 𔖲 1 [[𓏤]] [[𓏯]] [[𓏰]] [[𓏺]] [[𒀸]]  
 𔖳 𔖴 𔗅 2 [[𓏮]] [[𓏭]] [[𓏻]]  
@@ -924,7 +935,7 @@ _ 7 verflixt?
 𔗆  
 
 
-# People  
+# People
 𔐕 #HEROS hero  
 𔐌 heroine?  
 𔐌 #STATUA column  
@@ -942,7 +953,7 @@ _ 7 verflixt?
 𔐏𔐐 𔐑𔐒 𐙛 •SI 𐀯 si 𐘤•SI she? as in 𐘏 : 𐘑 : 𐚽/𐘐 she-goat  ⇔ 𐘠 TI 𐀴 ti 𓏏 ta female! 𐀺 WOman 𐘠  
 𔕄 •Mariannu charioteer #auriga 𔕃 𓌝  
 
-# Body parts and aspects  
+# Body parts and aspects
 𔐙 𓁹 eye ⇔ moye vs  
 𔘚 𓂋 ?  
 𔐍 tongue?  
@@ -956,7 +967,7 @@ _ 7 verflixt?
 𔗯 𔗮 𔗭 ?? ≠ 𔓜 #luna moon 𔗓  
 𔐬 << Inana knot? turn abstract from hand ƒƒ  
 
-# feet  
+# feet
 𔑣 #pes foot  
 𔗷𔑣 "feed" 𔗷𔕦 to feed !!  
 𔑛 #CRUS leg 𔑟 cross  
@@ -983,7 +994,7 @@ _ 7 verflixt?
 
 𔕉 𔒖 𔒗 𓄙  reverse Ferse back heel ⇔ appa(n) 𒂕  
 
-# Hands / arm  
+# Hands / arm
 𔑁𔑂𔑃𔑄𔐺  
 𔐨𔐩𔐸𔐹𔐪𔐫𔐬  
 𔑇𔐭𔐮𔑈𔐯  
@@ -997,10 +1008,10 @@ _ 7 verflixt?
 𔑑 𓂓 ka  
 𔐱𔕬𔗬𔑰𔖱 FILIA tú-wa-ta-r "daughter" 𒁺𒌓𒋻𒊑𒄿𒀀𒋾𒅖 (duttariyatis)  
 
-# Organs  
+# Organs
 𔓥 𔓦 𔓧 𓌡 VIA+AREA => viscera? <<<  
 
-# Animals, some mysterious (are what they are)  
+# Animals, some mysterious (are what they are)
 𔒡 𓅱 /•ᵃw/ avis  
 𔒚 𓅂 /zi₄/ طير ṭīr 🐦 Tier tyw® 𓅂  
 𔒞 𓄿 𔒠 𔒟 #aquila Aar eagle /ara/ 𓄿 ☑  
@@ -1037,7 +1048,7 @@ _ 7 verflixt?
 
 𔒐  
 
-𔙃 𒋚 ŠUBUR > εber > Eber > boar ⇔ pork pig  
+𔙃 𒋚 ŠUBUR > εber > Eber > boar ⇔ 𔔁 PA pork pig  
 𔙃 𒋚 šah 𓆄 𓅱 𓃟 sow 𒊭𒄷 ša-ḫuⁿ swine 𓆷 𓄿 𓂸 𓃟  
 
 𔒑 𓆧 •mantis 𓏠 𓈖 𓏏 𓐪 𓆧  ϣϫⲏⲟⲩ™ 𓐪 𓂧 𓏌 𓏏 𓅓  
@@ -1050,7 +1061,7 @@ _ 7 verflixt?
 𔓀 •beetle/insect  
 
 
-# MYSTICAL  
+# MYSTICAL
 
 𔒕 𓄚 rind>hind>ind •INTERNAL inner center  
 𔒒 #SPHINX Persia?  
@@ -1072,7 +1083,7 @@ _ 7 verflixt?
 
 𔓙 sunᵏ 𓋹 𔖡 #VITA  
 
-# Animal parts?  
+# Animal parts?
 𔒈 za₄/zà •zungeˡⁿ #LINGERE lick  
 𔓊 la₁ langue #lingua tongue 𔓊𔓋𔓌𔓍𔙅𔔸 ⇔ 𔐖 #LOQUI speak talk  
 𔒂 sú •çurⁿ #CORNU ˢhorn  
@@ -1090,7 +1101,7 @@ _ 7 verflixt?
 𔒯 #IANUS यान yāna, “path” (why?) ?  
 
 
-# Plants / parts?  
+# Plants / parts?
 𔒲 Telipinu, last king of the Hittites Old Kingdom, living in 16th century BC, reigned c. 1525-1500 BC  
 
 𔓛 𓋁 #ORIENS east !  
@@ -1191,7 +1202,7 @@ _ 7 verflixt?
 𔔘 AEDIFICARE erect build  
 𔔕 𓂢 Elle < Kehle ⇔ calla 𒋞  
 
-#  
+# 
 𔔣 •bar 𒆬𒌓 •KÙBAR ARGENTUM silver ⇔ 𔔤 𔔦 𔔢 𔔥  
 𔔮 LAPIS -- too sepecific •PETRA stone  
 𔔭 STELE 𔔭 𔗬𔗐𔖪 /waniᵗ/za •ponts ⇔ [phønit](phoenix) [[baut]] 石碑 bēi bia pî ⇔ 𔖔 batu basurek, prasasti  
@@ -1203,7 +1214,7 @@ _ 7 verflixt?
 𔔬  
 𔕅  
 
-# flasks vessels 𓏋 ≠ 𓄣 CONFUSION 𔕷 pot ≠ heart 𔖂 𔖃 𔖈 𔕙 hu  
+# flasks vessels 𓏋 ≠ 𓄣 CONFUSION 𔕷 pot ≠ heart 𔖂 𔖃 𔖈 𔕙 hu
 𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔖁  
 𔕷𔖈𔖂𔖃𔖄𔖅𔖆𔖇𔖉𔖊𔖋𔖌𔖑𔖒𔘸𔘹𔔫  
 𓏇 𓏈 𓏉 𓏊 𓏋 𓎵 𓎶 𓎷 𓎸 𓎹 𓎺 𓎻  
@@ -1214,7 +1225,7 @@ _ 7 verflixt?
 𔕘 𓏃 𓏅 ≠ 𓎂  
 
 
-# TOOLS  
+# TOOLS
 
 𔘝 #FALX “sickle” false/sic   ⇔ 𓌳 𓌴 𓌷 ☽ 𓌛 𓌜  
 
@@ -1239,7 +1250,7 @@ _ 7 verflixt?
 𔔱 𔕄 𔕀 𔕨 zu(wa) •Zange 𔕔 𔕂  
 𔔹 𔔺 𓌫 blade?  
 
-# OTHER  
+# OTHER
 𔕓 LECTUS select, read?  
 𔕕 /SARA/sari/ ? <<<  
 𔕖 mà •maza •Maria? monk?  𔕖 𐘍 𐀼 za 𓋹 sank  
@@ -1279,7 +1290,7 @@ _ 7 verflixt?
 
 𓐧  
 𔘟  
-# cuneiform https://en.wikipedia.org/wiki/Luwian_language#Cuneiform_Luwian  
+# cuneiform https://en.wikipedia.org/wiki/Luwian_language#Cuneiform_Luwian
 
 Compared to cuneiform Hittite, logograms are rare. Instead, most writing is done with the syllabic characters. A striking feature is the consistent use of 'full-writing' to indicate long vowels, even at the beginning of words. In this system a long vowel is indicated by writing it twice. For example, īdi "he goes" is written i-i-ti rather than i-ti, and ānda "in" is written a-an-ta rather than an-ta.  
 
@@ -1321,7 +1332,7 @@ Lycian alphabet, almost roman but some insights!
 𐊙 AN  ?  
 𐊚 EN  When?  NG NK++  
 
-# Tiny dictionary same as Anatolian.dic  
+# Tiny dictionary same as Anatolian.dic
 
 https://lrc.la.utexas.edu/lex/languages/Luw  
 
