@@ -1,5 +1,7 @@
 𓅭 #sa  
 
+𐘞 𐀭 sa 𓇑 𓇓  
+
 SA	𒊓 ≈ 𒅕
 SA2	𒁲 second  
 ŠA  𒐼 𒎗 𒄭 ŠAR₂ ˢḫe qua que

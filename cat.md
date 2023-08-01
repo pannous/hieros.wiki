@@ -2,6 +2,8 @@
 𓃠 󲁳 [[Cretan]]  
 𔑭 𔑫 𔑬 Anatolian  
 
+𐙁 MA 󲍲 mao 猫 maō 𓏇𓇋𓅱𓃠 miuw
+
 𓄂 [[𓄖]] 𒁇𒅗𒌅 	war-ka-tu rear  
 
 [𓏇](𓏇)[𓇋](𓇋)[𓅱](𓅱)[[𓃠]] Miw Miau Minkat ⲉⲙⲱⲟⲩⲓ ↔ ⲉⲙⲟⲩ 	 cats  

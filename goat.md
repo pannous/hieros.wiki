@@ -1,4 +1,4 @@
-𓃶 vs 𓃙 𓃚 𓃵 𓃘 𓃲 𓃴  
+𓃶 vs 𓃙 𓃚 𓃵 𓃘 𓃲 𓃴 󲁠 
 
 𓋴 𓇋 𓎛 𓃶  goat ǧiḫt [[tier]] 
 𓋴 𓇋 𓎛 𓃶  noble, good ≈ [[goat]] 贵族 guìzú “noble”

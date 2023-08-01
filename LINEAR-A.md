@@ -21,7 +21,7 @@ Linear-A sign list 2023 | Linear-B after devider  :
 𐙯 𐘢 𐙛 𐜠 𐙈 𐜣   𐛘 𐛙 𐛚 𐛛 𐛜  | 𐀠 𐀯 𐁄 𐃝 𐂪 𐂫 𓋳  𐃸 𔘮  
 𐘦 𐙁 𐛠 𐛡 𐛢 𐛣 𐘡 𐛅 𐛆 | 𐀆 𐀐 𐀔  
 𐙢 𐚠 𐘹 𐛗 𐛺 𐘸 𐜧 𐜨 𐜩 𐜪 𐜫   | 𐃉 𐃋 𐀑 𐀶 𐂎  : 𐃔 𐃬 𐃞 𐃮 𐃭 𐂾 𐃩 𐃹 𐃰 𐃪 𐃫 𐂗 𐃢 𐃡 𐃱 𐃣 𐃳 𐃄 𐃟 𐃯 𐃤 𐃴 𐃥 𐃨 𐃦 𐃠 𐀉 𐃧 𐃷  
-𐚠 𐚡 𐚢 𐚣 𐚤 𐚥 𐚦 𐚧 𐚩 𐚪 𐚫 𐚨 𐘦 𐚬 𐚭 𐚮 𐚯 𐚰 𐛄 𐜰 𐜱 𐜲 𐜳 𐜴 𐚛 𐜯 𐜬 𐜭 𐜮 𐚱 𐜵 |  
+𐚠 𐚡 𐚢 𐚣 𐚤 𐚥 𐚦 𐚧 𐚩 𐚪 𐚫 𐚨 𐘦 𐚬 𐚭 𐚮 𐚯 𐚰 𐛄 𐜰 𐜱 𐜲 𐜳 𐜴 𐚛 𐜬 𐜭 𐜮 𐚱 𐜵 𐜯 |  
 𐘫 𐘪 𐘜 𐙦 𐘽 𐚚 𐘯 𐘰 𐘱 𐚔 𐛐 𐛑 𐛒 𐙩 𐜡 𐛕 | 𐀢 𐁕 𐁆 𐀉 𐁗 𐀜 𐀝 𐂚 𐁖 𐀊 𐁈 𐀸 𐁚  
 𐘳 𐘲 𐘟 𐚓 𐚀 𐙠 𐙡 𐚁 𐜦 𐙮 𐙔 | 𐀲 𐀱 𐀟 𐂵 𐁓 𐃗 𐃃 𐂴 𔗧  
 𐙅 𐛥 𐛦 𐙓 𐜇 𐜥 𐛇 𐘣 𐙳 | 𔗧 𔖓 𔖔 𔖕 𐁜 𐂰 𐀜  
@@ -59,7 +59,7 @@ Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  / ZU    		z- 𐀼 za 𐀽 ze 𐀿 zo
 R/L S/Š P/B series are collapsed W≈V≈F  
 
 
-# Syllabic signs  
+# Syllabic signs
 ( appearing within proper words, but are often ommited in matrix ) :  
 
 𐝥 looks like wavy flag ≈ 𐊥 /r/ @ Carian  
@@ -89,7 +89,7 @@ R/L S/Š P/B series are collapsed W≈V≈F
 prefix and suffix signs are ignored since they may be [[determinant]]s  
 Other signs which do not appear within known words yet but fit the matrix nicely:  
 
-# suggested matches  
+# suggested matches
 
 Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near perfect regardless of the underlying language of Linear-A (possibly some Luwian dialect?), the following resemblances are proposed:  
 
@@ -181,7 +181,8 @@ Refinements:
 𐚈 looks like 𐙗 𐜙 	𐜚 𐜛 	𐙨 	𐝦 𐝧 𐚘 𐚈  
 𐘻 = 𐚋 looks very different, like 𓂠 ≈ 𓂟 [[manu]] vs 𐘻 ≠ 𐘼   𐝥𐚋 = 𐝥𐘻 ☑  
 𐙕 •RI mostly looks like a wavy flag S|  
-𐙁 MA mostly looks like a face with horns or ears ☺ or a circle with two lines, exactly like 𐙬 reverse ⇔ 𐙮 𐙔  
+𐙁 MA 󲍲 mao 猫 maō 𓏇𓇋𓅱𓃠 miuw mostly looks like a face with ears ☺ or exactly like 𐙬 reverse ⇔ 𐙮 𐙔  
+
 
 𐙂 KU 𐀓 ku ≈ 𐙙𐙤 mostly looks like rotated 𐘈 𐘙 𐘤 that is like 𓌕𓐮 bow & arrow 𐙂 sometimes 𐘈 𐘙 𐘤 upside down!!  
 𐙂 KU is probably equivalent to 𐘤 in [[gender]] ligatures vs 𐘂 PA  
@@ -208,23 +209,30 @@ AEGEAN Numbers:
 
 Numbers  
 
-  󲉵 󲀲 󲋐 󲀳 󲈸 󲈪 󲈫  󲈾 󲈿  󲊃 󲊄 󲊂  
-󲆚 󲆛 󲆜 󲆝 󲆞 󲍽 󲆠 󲆡 󲆢 󲆣 󲆤  
+# Cretian
+󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡  
+󲆢 󲆣 󲈲 󲀵 󲀶 󲈸 󲈪 󲈫 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱 󲆛 󲆜 󲆞  
+󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴  󲈭 󲉷 󲆥 󲈾 󲈿 󲊃 󲊄 󲊂  
+
+# Fractions 𓂋 󳚢 󳚣 󳚤 󳚥 󳚦 󳚧 󳚨 󳚩 󳝧 󲀊
+⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞
+
+𐝐  𐝃 𐙽 𐘭 𐝅 in 𐛴 𐛵 𐛶    
 𐝆 1/2  𐝆𐙕 ?  󲉟 󲅈 󲅉 󲍔  
-𐝃 1/4  𐝄 𐙽 𐘭 𐝅 in 𐛴 	𐛵 𐛶  󲌐 󲅆 󲅇 󲇉 󲀴  
-𐝂 1/5  
-𐝀 1/6  
-𐝅 1/7 ?  󲆥  
+_ 1/3  ? 
+𐝃 1/4  
+𐝂 1/5 ≠ 𐀸 𐘽
+𐝀 1/6    󲉵 󲆚 
+𐝅 1/7 ?  󲆥 󲈾 󲈿 
 𐝄 1/8  󲀵 󲀶 󲈲 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱  
 𐝇 1/16  
-𐝕  3/4 ( 1/2 + 1/4 ☑ )  
+𐝕 3/4 ( 1/2 + 1/4 ☑ )  
 𐝃𐝄 ³⁄₈ ( 1/4 + 1/8 ☑)   󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴 󲈭 󲉷  
 𐝁𐝁 𐝍 ?  
 𐝑  
 𐝒  
 𐝎  
 𐝏  
-𐝐  
 𐝈  
 𐝉  
 𐝊  
@@ -252,7 +260,7 @@ On the other hand:
 𐛮 𐙉𐘐 ⇔ 𐘏 𐘑 𐚽 sheep rations?  
 
 
-# Gender  
+# Gender
 𐀥 qi ⋍ 𐘏 QI similar series in Linear B/A orthography  
 𐁒  
 𐘏 𐘑 𐚽 𐘐 see [[gender]]  
@@ -262,7 +270,7 @@ On the other hand:
 𐘖 amar bull 𐘋  ME mäh mun 𒊩 feminine  
 
 
-# Ligatures  
+# Ligatures
 𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴 | 𐘡 𐙛 𐘠𐘂  
 𐘑 𐘏𐘂 qi.pa [[capre]] bull ram  
 𐚽 𐘏𐘤 qi•cow [[capre]] cow ewe  
@@ -358,7 +366,7 @@ consonant series:
 
 𐙘 𐘎 𐜝 𐚙 𐜜 𐙣 	𐙤 	𐙥  
 𐙗 𐜙 	𐜚 𐜛 	𐙨 	𐝦 𐝧 𐚘 𐚈  
-𐙎 •JO 𐙏 •JU yard 𐂸 𐀎 ju  
+𐙎 •JO 𐙏 •JU yard 𐂸 𐀎 ju 𐙍
 𐘮 wa ward wanax wohn port 𓊪 𒇥 pool ⇔ abstract!  
 𐜂 𐙎𐘣 WI ⇔ 𐙍 wine  
 𐙍 VIN(yard) vineyard  
@@ -433,9 +441,9 @@ Signs of interest:
 𓂓 𐚂 𐙃 ?  
 𓃀 𐙾 rare 𐚐  
 𐙓 •URU but also as countable/suffix?  
-
+𐘩 NWA
 𓊹 𐚞 𐚆 𓊪 𓃀 rare  
- 	𐘧 	 	𐘩 	𐘪 	𐘫 	𐘬  
+ 	𐘧 	 	 	𐘪 	𐘫 	𐘬  
 
 
 Countables (signs appearing distinctly before numbers, after a word) :  
@@ -491,7 +499,7 @@ Prefix
 𐘆 DI 𐚸 town circle?  
 𐚞 Pan 𐂚 band? 𐘜 PU ? 𐘪  
 
-# Special  
+# Special
 𐘜 𐘪 𐁕 ⇔ 𐁆	PU2 phish ⋍ Ψ ψ psi  
 
 𐚄 𔔓 	kī₄ court of cobra 𐚄 𓆑 𔔓 𓆓𓆕𓆔𓆘𓇴  
@@ -499,7 +507,7 @@ Prefix
 
 𐘹 TU 𐠮 te 𐂎 ? 𐚙 𐙯 𐘢 𐙊 𐙉 𐘤 𐙭 𐙹 𐚅 𐚇 ?  
 
-# Signs explained  
+# Signs explained
 𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]  
 𐛣  𐙁𐙁 MA.MA  
 𐛢  𐙁𐘘  MA.RU *580  
@@ -507,7 +515,7 @@ Prefix
 
 𐘸 KI 𐀑 ki 𐘍·𐚠 ⇔ 𓋹 𓈖 𓐍  𐘹 TU  
 
-# Speculation  
+# Speculation
 𐘱𐘞 	 JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
 
 𐘁 𐘂 𐘃 𐘄 𐘅 	𐘆 𐘇 𐘈 𐘉 𐘊 𐘋 𐘌 𐘍 𐘎 𐙫  

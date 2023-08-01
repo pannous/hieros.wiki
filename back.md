@@ -31,7 +31,7 @@ back baya @ [[Hausa]]
 
 back => [[pack]]  
 
-# Brücke > rück  
+# Brücke > rück
 rücken => festrücken 𒊑𒆧 ri-kis: rack [rig](bind) => [[ride]]  
 zurgi ზურგი => festzurren  
 
@@ -50,7 +50,7 @@ an Šenkt   á'šenk (zurück reciproke šarāku ⇔ 𒊿 schenk via RN; 𒉽�
 
 ⲫⲁϩⲟⲩ phaḫou পাছা pacha buttocks   ⇔ back  
 
-# pack @ Pack(Vieh)  
+# pack @ Pack(Vieh)
 𒉺𒄩 paha; pa-ha Pack-Esel Pferd  
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | hump | ⇔ {ass}equippe 𓃘 𓃗 => 𒊍 Egyptian Horse = ass?  

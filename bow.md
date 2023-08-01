@@ -1,4 +1,9 @@
+🏹 󲄲 󲋼 󲋾
+
 𒉼 𓌔 𓌓 𓌒 𓂚 𓐮 𓌕 𓀎
+
+𓋋 two bows tied horizontally
+𓋌 two bows tied vertically
 
 "bow" phoiᵗ ⲫⲓϯ bieg @ 𐌱𐌰𐌲𐌼𐍃 tir @ [[tree]] [[𒌁]] 
 

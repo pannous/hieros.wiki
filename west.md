@@ -26,6 +26,11 @@
 [[𓅆]] غَرْب gharb “west” qərb ... ⇔  ערובה ʿrōbā Europe  
 [[𓅆]] غَرْب gharb <> 𒆏 GÚB 𓎼𓃀𓅡 GAB₂ "left arm"
 
+𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ Yemen (West of Mesopotamia, Susa, Elam … )
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
+𓇋 𓏠 𓈖 𓅆 | Amun | ⇔ [[amen]] (right!) Oh Jemine / Herr Jemine < o Jesu Domine
+
 𓆄𓅱𓏏𓁸||feather| 𓆄v𓅱t𓏏3[[𓁸]] vs shoot [[𓄝]] ⇔ Scots  
 𓆄 𓏏 𓏤 feather 𓆄 𓅱 𓏏 𓆃  
 𓆄 𓏏 𓅂 west / right(side/doing)  

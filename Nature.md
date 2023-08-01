@@ -41,3 +41,5 @@ Vultures feature _very_ prominently in the iconography of Gobekli Tepe, Çatalh�
 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 | Nekhbet | •[[necro]]baⁿat
 
 𓈖 𓇑 𓇑 𓏏 𓇯  𓇯  󴃙 | lower heaven | [[NATURE]] ⇔ night  
+
+𓊹 ⲛⲟⲩϯ Nout 𓊹𓏏𓂋𓏲𓆱 Nature God / goddess

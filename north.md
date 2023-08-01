@@ -20,4 +20,7 @@
 𓎔 𓏏 𓏮 𓈇||North|Norter: / Nord / North  
 𓎔 𓏏 𓏮 𓈇||(adj.) northern|  
 
+𓎔 𓎛 𓇇
+𓂧 𓇋 𓇋 𓏏 𓇇 Delta "Lower Egypt"
+
 𓐍 𓂧 𓊛||travel downstream, northwards, flow (of water), North| Kurd?  

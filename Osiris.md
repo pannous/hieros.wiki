@@ -1,12 +1,13 @@
 𓂀 Horus eye = Osiris  
-[[𓊩]] 𓁹 Horseyer = Osiris  
+[[𓊩]] 𓁹 Horseyer HorseIris = Osiris  
 𓁹 𓊩 (divinity) Osiris as[[Tyrant]]  
-𓊨 𓁹||Osiris|Astair 𓇼𓇽 > 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29)  
-𓊨 𓁹 𓀭||Osiris| a'stair Stier Stigma  
-[[𓄺]] 𓂋 𓀭||(divinity) Osiris| ⇔ [Osteo](bone)r Australis  
-𓄺 𓂋 𓀭||(divinity) Osiris| Quasiris Кость Kostkar  
-[[𓄺]] 𓂋 𓀭||(divinity) Osiris|  Qursai ⋍ K[[horn]]ed  
-𓊨 𓁹||Osiris|Astair / Maystair / Maysit / Sitmoy / Mayosit / Mayost / Mayosti vs Mayesty, Hermaiesti  
+𓊨 𓁹 | Osiris | Astair 𓇼𓇽 > 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29)  
+𓊨 𓁹 𓀭 | Osiris |  a'stair Stier Stigma  
+[[𓄺]] 𓂋 𓀭 | (divinity) Osiris |  ⇔ [Osteo](bone)r Australis  
+𓄺 𓂋 𓀭 | (divinity) Osiris |  Quasiris Кость Kostkar  
+[[𓄺]] 𓂋 𓀭 | (divinity) Osiris |   Qursai ⋍ K[[horn]]ed  
+𓁹 𓊨 | Osiris | Astair / Moystair / may-star / master vs Mayesty, Hermaiesti  
+𓁹 𓊨 | Osiris | < Augurus Augustus 𒅆 𒅊 IGI > SI
 
 𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | God of War <> Mars 𓅃 𓈌 󳓒 
 𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)
@@ -23,7 +24,7 @@ Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam"
 
 𓃹 𓈖 𓈖 𓄤 𓅱 𓀭 | Onnophris (a name of Osiris) | Schöner Paris ;)  
 
-𓉪 𓏏 𓏏||the shrouded one (of Osiris)(title of Vizier)|  
+𓉪 𓏏 𓏏 | the shrouded one (of Osiris)(title of Vizier)|  
 
 𓂀 Osiris cut into pieces by brother [[Seth]]  
 𓂀 Ymir, killed by brothers Odin, Vili and Vé  
