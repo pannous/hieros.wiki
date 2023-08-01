@@ -20,7 +20,7 @@ V	|𔗷	  A|𔗸	ar|𔐓 	ᵛÁ|𔓯 	I  |𔓰 	ᵛIʳ|𔓱 iaᵗ 𔕐 í 𔕑 �
 B	|𔑺	 bø|𔗬	be|𔓀	bé|𔓁 	bè |𔐃 	be₄|𔓱 •bh 𔓩 way 𔔻 Be₈  𔑛 πta₆ baut  
 Ḫ	|𔓷	 ha|𔓟	ḫá|𔗒𔗓	hi|𔕙 	hu |𔖈 	húʳ| 𔕡 haₓ  𔕘 hí ♡ 
 K	|𔗧	 ka|𔐾	ká|𔗳 	ki| 𔔓 	kī₄|𔗜 	ku |𔖂 COR 𔖫ǧ  
-L	|𔓊	 la|𔗲	lá|𔗽	la|𔔹 	li₁|𔗲 	liá|𔒗 lì 𔒖 LIₓ 𔕦 lta₄  
+L	|𔓊	 la|𔗲	lá|𔗽	la|𔔹 	li₁|𔗲 lu liá|𔒗 lì 𔒖 LIₓ 𔕦 lta₄  
 M	|𔒅𔒄 ma|𔘅	má|𔗘𔖻	mi|𔑿	mu |𔖶 	mi |𔗷 𔗸 𐀖 mi 𔖮 MINUS 𔑾𔒁  
 N	|𔐤	 na|𔑝	ná| 𔗐 	ni|𔓵 	ni₂|𔐽 	ni₃|𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
 P	|𔕹	 pa|𔕯	pu|𔑈 	pi|𔑉 	pi |𔓐 	paⁿ|  
@@ -28,8 +28,8 @@ Q	|𔕰	 qi|𔖪	cz|𔕱 	cu|𔘰 	quʳ|	   |
 R	|𔖱𔖲	 ra|𔖭	er|𔗳 	ri|𔗑 	ru |𔑵 	rú | 𔑳 𔑴  
 S	|𔗔	 sa|𔗦	sá|𔑷 	sà|𔗆 	sa₄|𔕮 	sa₅|𔔀 sa₆ 𔕣 sa₇ 𔖮 -s ˢ ᵒˢ 𔖫augment  
 Ś	|𔓉	 si|𔗾	sí|𔖎? 	śi|𔖢 	δʳ |𔒂 	sú |çu 𔗵 zúⁿ  
-T	|𔑰	 te|𔐞	tá|𔐫 	tà|𔐬 	tà |𔕦 	tu |𔓇 ta 𔑛 ta₆  
-T	|𔑣	 tá|𔘟	tí|𔙄 	tì|𔑢 	tu |𔕬 	tú |𔕭 tù 𔕦 ta₄ 𔔈 tu² 𓈋 𓈇  
+T	|𔑣	 tá|𔑰	 te|𔙄 	tì|𔑡𔑢 	tu |𔕬 	tú |𔕭 tù 𔕦 tì/ta₄ 𔔈 tu₄² 𓈋 𓈇  
+T	|𔐞	tá |𔐫 	tà|𔘟	tí|𔐬 	tà |𔕦 	tu |𔓇 ta 𔑛 ta₆  
 Z	|𔖪	 za|𔐬	ƫà|𔖩 	zi|𔕹	zá |𔖀 	ze |𔖂𔖃𔕼  
 Z	|𔒈	 zu|𔕻	zi|𔕠	zí|𔕺 	zi₃|𔒚	zi₄|𔗥 zu 𔗵 zú  
 W	|𔗬	 wi|𔓁	wì|𔓀 	wí|𔐃 	wi₄|𔓱𔕑	via|𔓩 wi 𔔻 wi₈ 𔗷 pπ 𓃀𓊪𓅮𓄿 apa  
@@ -43,7 +43,7 @@ B     𔑺 Bø 𔗬 be 𔓀 bé 𔓁 bè 𔐃 be₄ 𔓱 •bh 𔓩 way 𔔻 Be�
 CḪH   𔓷 ha 𔓟 ḫá 𔗒𔗓 hiʳ 𔕙 huʳ/h u 𔖈 húʳ (♡)  
 DT    𔑰 ta:do  𔐞 tá/ti/di:do 𔗎𔗏 •di  
 KG    𔗧 ka 𔐾 ka₂ 𔗳 kiₓ 𔔓 ki₄ 𔗜 ku 𔖂 COR 𔖫 š/ǧ  
-L     𔓊 la₁ 𔗲 lái₂ 𔗽 laₓ 𔔹 li₁ 𔕦 lea/ta₄ 𔗲 liá₂  𔒗 li₃/lì 𔒖 LIₓ   ⇔ 𐘙 le 𐀩 re 𔗹 𓄙 RE 𓏯 l 𔖱 𔖲 ra  𓎫 𓂋 𔖭 𔖮 𔖰  
+L     𔓊 la₁ 𔗲 lu lái₂ 𔗽 laₓ 𔔹 li₁ 𔕦 lea/ta₄ 𔗲 liá₂  𔒗 li₃/lì 𔒖 LIₓ   ⇔ 𐘙 le 𐀩 re 𔗹 𓄙 RE 𓏯 l 𔖱 𔖲 ra  𓎫 𓂋 𔖭 𔖮 𔖰  
 M     𔒅 ma ⋍ 𔒄 ma = 𔒃 MA 𔘅 ma2? 𔗘 𔖻 mi 𔑿 mu 𔑾𔒀𔒁 𔖶 male man 𔖭 mono 𔖮 MINUS 𔗄 mille 𔗷 𔗸 𐀖 mi  
 N     𔐤 na 𔑝 na₂ 𔗐 niᶜ 𔓵 ni₂ 𔐽 ni₃ 𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
 P     𔕷/𔕹 pa 𔖎/𔕯 pu 𔑈 pi 𔑉 pi 𔓐 paⁿ  
@@ -69,13 +69,13 @@ Rhoterized syllables "𔖲" r are mostely ommitted from unicode
 𔑪𔑫𔑬𔑭𔑮𔑯𔑰𔑱𔑲𔑳𔑴𔑵𔑶𔑷𔑸𔑹𔑺𔑻𔑼𔑽𔑾𔑿𔒀𔒁𔒂𔒃𔒄𔒅𔒆𔒇𔒈𔒉𔒊𔒋𔒌𔒍𔒎𔒏𔙃𔒐𔒑𔒒𔒓𔒔𔒤𔒕𔒖𔒗 𔒘 𔑖 𔓇 𔘝 𔘞
 𔓢𔓣𔓙𔕴𔓭𔒙𔒚𔒛𔒜𔒝𔒞𔒟𔒠𔒡𔘩 𔒥𔒦𔒧𔒫
 𔘋𔘌𔘳𔘐𔘑𔘻𔗱 𔒬𔒭𔒮𔒯𔒰𔖗𔓛𔒱𔒲𔒳𔒴𔒵𔒶𔒷𔒸𔒹𔒺𔒻𔒼𔒽𔓉 𔕩𔕪𔕬𔕫𔕭 
-𔒾𔒿𔓁𔓖𔓀𔓂𔓆𔓈𔔳𔔴𔔵𔔶𔓅𔑒𔖩𔖪𔖨𔗦𔗷𔗸𔗨𔗩𔗪𔗫𔗬𔗰𔗳𔘜𔔯𔘓𔗴𔗵𔓟𔓠𔓡𔘏 𔕥𔕨𔓉𔖡𔖥𔖦𔖧𔑓𔓸𔓹𔘎𔓺𔓻𔓼𔓽𔘻𔘼𔘾𔘣𔘤𔘥𔘦𔘧𔘨
+𔒾𔒿𔓁𔓖𔓀𔓂𔓆𔓈𔔳𔔴𔔵𔔶𔓅𔑒𔖩𔖪𔖨𔗦𔗷𔗸𔗨𔗩𔗪𔗫𔗬𔗰𔗳𔘜𔔯𔘓𔗴𔕱𔕰 𔗵𔓟𔓠𔓡𔘏 𔕥𔕨𔓉𔖡𔖥𔖦𔖧𔑓𔓸𔓹𔘎𔓺𔓻𔓼𔓽𔘻𔘼𔘾𔘣𔘤𔘥𔘦𔘧𔘨
 𔘂𔗽𔗹𔗼𔘄𔘃𔘰𔓃𔕰𔕶𔕞𔕱 𔕗𔖡𓋹𔕴𔓙 𔕊𔕋𔕌𔕍𔕎 𔕧𔓜𔕦𔗮𔗯𔓝𔓞𔙁𔕒𔕓 𔖙𔖚𔖛𔖜𔘟𔘠𔘡 𔘕𔖋𔕞𔕱𔕶𔕵𔕖𔕗𔕙   
 𔓓𔓔𔓑𔓒𔐙𔘚𔓚𔓘𔘒𔔁𔔀𔓿𔓾𔗺𔓕𔓗𔓶𔓷𔖘𔗲𔑘𔗆𔘷𔗇𔙂𔖖𔕆𔕇𔕈𔕳𔓎𔓏𔓐𔕣𔕤𔕃 𔗋𔗎𔗏𔗐𔗑𔗒𔗓𔗔𔗘𔗙𔗚𔗛𔗜𔗝𔗠𔗡𔗢𔘒
 𔗕𔖢𔗖𔗭𔗗𔐑𔐒𔓬𔓮𔓲𔓯𔓰𔓱𔔂𔔃𔔄𔔅𔔆𔔇𔔈𔔉𔔊𔔋𔔌𔔍𔔎𔔏𔔐𔔑𔔒𔔓𔔔𔓪𔓫𔔭𔔮𔕅𔕏𔘇𔘈𔔥𔘉𔘊  
 𔔼𔔽𔔕𔔖𔔗𔔘𔔙𔔚𔔛𔔜𔔝𔔞𔔟𔔠𔔡𔔢𔔣𔔤≠𔗟𔗞𔔦𔔧𔘍𔘛𔖐𔔨𔔥𔓄𔓨𔔩𔗣𔗤𔗥𔘫𔔪𔓤𔓩𔓥𔓦𔓧𔙆𔓳𔓴𔓵𔒪𔒩𔕑𔕐𔘔𔘖 
 𔔹𔔺𔘗𔘘𔘙𔕟𔕠𔔲𔘪𔗧𔕚𔗌𔗍𔖁 𔕂𔘿𔕜𔗃𔕔𔕛𔕝 𔔾𔔿𔕁 𔒨𔔻 𔕡 𔕢  𔔱𔕄𔕀 𔖓𔖔𔖕𔖝𔖞 
-𔘅𔖎𔘸𔕯𔕮𔖌𔖂𔖃𔖈𔕷𔕸𔕹𔗞𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔘱𔖣𔖤  𔖄𔖅𔖆𔖇𔖉𔖊𔖍𔖏𔘹 𔕘 
+𔘅𔖎𔘸𔕯𔕮𔖌𔖂𔖃𔖈𔕷𔕸𔕹𔗞 𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔘱𔖣𔖤 𔖆𔖇𔖏𔖍𔘹𔖉𔖊 𔕘 𔖄𔖅
 𔗄𔖟𔖠𔘭𔖫𔖬𔖭𔖮𔖯𔖰𔖱𔖲𔖳𔖴𔗅𔖵𔖶𔖷𔖸𔖹𔖺𔖻𔖼𔖽𔖾𔖿𔗀𔗈𔗉𔗁𔗂𔗊
 𔔫𔖑𔖒𔘮𔔰𔘬𔘯𔘲𔘴𔗶𔗻𔗿𔘀𔘁𔘆𔘽𔒢𔒣
 
@@ -136,12 +136,12 @@ B/F series see P / •V ^^
 # C see H K and Z!  
 # C /t͡ʃ/ => H Ḫ /x/ !  
 𔗳 ci vs 𔗳 ri => 𔗳 •ḫi  
-𔕡 ḫa 𔕢 kar …?  
+𔕡 ḫa 𔕢 kar house? 
 𔖪 •ca⋍za 𔖪𔖱𔖪 za-r-za "heart"@Luwian 𒍝𒀀𒅈𒍝  {UZU}zārza 𒍝  
 
 # D see T
 𔑰 de donkey < 𔑯𔑱𔑲 te tête  
-𔐞 tá/ti/di 𓂞 to do? 𒋫?  
+𔐞 tá/ti/di Tat 𓂞 to do? 𒋫?  
 𔗎𔗏 •di in medina  
 
 # E
@@ -367,7 +367,7 @@ _ ⋍ 𔘄 𔖍 𔖨 𔔬  zipfelmuetze
 𔗎𔗏 in 𔘎 𔓺 𔓻 𔒉  
 𔕇 𐀤 𔔴:𔔵 𔔂:𔔃 𔔴𔔴:𔔶 𔑤:𔑥:𔕃  
 𔗆 𔗘:𔗛 𔘷 𔗇 𔒶 𔙂  
-𔑘 𔐵:𔐱 _:𔗬 𔒴:𔕳 𔕻:𔕺 𔗵  
+𔑘 𔐵:𔐱 𐘊:𔗬 𔒴:𔕳 𔕻:𔕺 𔗵  
 𔗘 𔗘:𔗙𔗚 𔔆:𔔇 𔗆:𔗛  
 𔖢 𔗖𔗗𔗕  
 𔘔 𔕞:𔘕  
@@ -604,7 +604,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔖭 ra "human" 𐀪	ri 𔖭 𔖮 𔖰 𔖱 𔖲 ri 𐂀 𓂋 𓍿 𓀀 人 rén  
 𔐊 •scalp •nous < 𔒴 nu ☑  
 𔕞 𔕱 SCALPRUM scraper ⋍ 𔒴 <<< !?  
-𔖛 /ura/ •ver 𓅩 very great (𔖚+𔖳 𔖙+𓏮 𔖙+𔖵 𔖙+𓂻 𔖙+𓂽 styles)  
+𔖙 #ur 𔖛 #ura/ •ver 𓅩 very great (𔖚+𔖳 𔖙+𓏮 𔖙+𔖵 𔖙+𓂻 𔖙+𓂽 styles)  
 𔖙 #magnus 𔖚:𔖛 Ω:MEGA 𔖻 great => 𔐏𔐐𔐑𔐒 lord  
 𔐒 #lord = 𔐒 = 𔐑 + 𔖙 [[𒈗]] = 𒃲 + 𒇽  
 𔐑 •sir 𓇓 ⇔ 𐙛 si ?  
@@ -769,7 +769,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔔻 wa 𐀸 we  
 𔓬 𐘡 𐀁 E 𐘠 𔓬 𔓮 𔓲  
 𔔲 𐀅 Da D𒀸 as 𔕟 𔕠 𔘙 gēr dagger :  
-𔗬 wø •po 𐠡 po 𐘊 PO 𐀡 po 𐤐 pe հ ⋍ ף 𒉿 PI bì wey > yey ⴻ ə ه 𔘢 𔗬𔖱 ligature •[[pro]] ⵓ u w و ۉ yu  
+𔗬 wø wa wi be •po 𐠡 po 𐘊 PO 𐀡 po 𐤐 pe հ ⋍ ף 𒉿 PI bì wey > yey ⴻ ə ه 𔘢 𔗬𔖱 ligature •[[pro]] ⵓ u w و ۉ yu  
 𔓐 𐘿 𐀤 QE cake ⵆ kh yak ⴾ k@Tifinagh  
 𔕈 𐘾 KA  
 𔕇 𐀏 KA 𐘿 𐀤 QE 𐙝 𐙟 KUR 𐊨 Q 𓐍 Kʳ 𔗘𔗙𔗚𔗛𔗜𔗝  
@@ -1041,7 +1041,7 @@ _ 7 verflixt?
 𔒦𔒧𔒪𔒩𔒫 𓆑 •ver •serpent  
 
 𔓀 wà/wì ⋍ εὐ "good"  
-𔓀 wà/wì •bono⋍Biene ⋍𔓁 𔓁 Wabe?  
+𔓀 wà/wì wasp •bono⋍Biene ⋍ 𔓁 𔓁 Wabe?  
 𔓀 •beetle/insect  
 
 

@@ -1,4 +1,4 @@
-[𓄲](𓄲)  دَارَ dāra dreh turn taviri 돌다 dolda točit  
+[𓄲](𓄲)  دَارَ dāra dreh turn taviri 돌다 dolda točit <> tornado turbulance 
 [[𓍍]] drill  
 [𓈅](𓈅)  
 [[𓈄]] [[turn]]  #trn tongue of land ⇔ trenn ⇔  [[terrain]] 𓇾  
@@ -6,6 +6,8 @@
 [[𓎙]] 𓏤 𓆱 | spool, reel | √dreh? √circ √rad?  
 𓂝 𓎙 𓂧 𓆱 | reel | во́рот vórot √rad +++ =>  
 𓂧 𓈖 𓂧 𓈖 𓂻 | traverse (a place, a way) | ziehen ! ++ ← / drehn  
+
+𔐬 tàʳ  󲃗 󲃘 󲃙 󲃛 󲊭 󲊥 󲊟 󲍟 󲍯 󲎱 󲌕 󲎳 󲊾 󲊇 󲎶 󲎊 󲁚 | 𐂲 𓏲 wr 𐀸 we 
 
 𒆪𒆪 durunaₓ	drehen turn √circle (𒆪𒆪 ku.ku)  
 
