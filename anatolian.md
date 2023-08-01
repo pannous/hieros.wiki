@@ -16,10 +16,10 @@ Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Ae
 
 𔖱 𔖲	| 	  A|ÄR	 E|I	ÜR|U	 O |  IA   |  
 ----|------|------|-------|--------|-------|--------------------  
-V	|𔗷	  A|𔗸	ar|𔐓 	ᵛÁ|𔓯 	I  |𔓰 	ᵛIʳ|𔓱 iaᵗ 𔕐𔕑 ᵛIA 𔑻 ᵛU  𔖚 o 𔗘 𔖻 𔖷 •vir 𔖶 4 𓅩  
+V	|𔗷	  A|𔗸	ar|𔐓 	ᵛÁ|𔓯 	I  |𔓰 	ᵛIʳ|𔓱 iaᵗ 𔕐 í 𔕑 ᵛIA 𔑻 ᵛU  𔖚 o 𔗘 𔖻 𔖷 •vir 𔖶 4 𓅩 𔗨 ᵛaₓ
 B	|𔑺	 bø|𔗬	be|𔓀	bé|𔓁 	bè |𔐃 	be₄|𔓱 •bh 𔓩 way 𔔻 Be₈  𔑛 πta₆ baut  
-Ḫ	|𔓷	 ha|𔓟	ḫá|𔗒𔗓	hi|𔕙 	hu |𔖈 	húʳ|♡  
-K	|𔗧	 ka|𔐾	ká|𔗳 	ki|𔔓 	kī₄|𔗜 	ku |𔖂 COR 𔖫ǧ  
+Ḫ	|𔓷	 ha|𔓟	ḫá|𔗒𔗓	hi|𔕙 	hu |𔖈 	húʳ| 𔕡 haₓ  𔕘 hí ♡ 
+K	|𔗧	 ka|𔐾	ká|𔗳 	ki| 𔔓 	kī₄|𔗜 	ku |𔖂 COR 𔖫ǧ  
 L	|𔓊	 la|𔗲	lá|𔗽	la|𔔹 	li₁|𔗲 	liá|𔒗 lì 𔒖 LIₓ 𔕦 lta₄  
 M	|𔒅𔒄 ma|𔘅	má|𔗘𔖻	mi|𔑿	mu |𔖶 	mi |𔗷 𔗸 𐀖 mi 𔖮 MINUS 𔑾𔒁  
 N	|𔐤	 na|𔑝	ná| 𔗐 	ni|𔓵 	ni₂|𔐽 	ni₃|𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
@@ -62,38 +62,22 @@ a is an often optional vowel!
 
 Rhoterized syllables "𔖲" r are mostely ommitted from unicode  
 
-𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔙀𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐕𔐖𔐗𔐘𔐓𔐔𔐚𔐛  
-𔐙  
+𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔙀𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐕𔐖𔐗𔐘𔐓𔐔𔐚𔐛    
 𔐜𔐝𔐞𔐟𔐠𔐡𔐢𔐣𔐤𔐥𔐦𔐧𔐨𔐩𔐪𔐫𔕲𔐬𔐭𔐮𔐯𔐰𔐱𔐲𔐳𔐴𔐵𔐶𔐷𔐸𔐹𔐺𔐻𔐼𔐽𔐾𔐿𔑀𔑁𔑂𔑃𔑄𔑅𔑆𔑇𔑈𔑉𔑊𔑋𔔷𔑌𔑍𔑎𔘢
 𔑏𔑐𔑑𔑒𔑓𔑔𔑕𔗾𔑗
 𔑚𔑛𔑜𔑝𔑞𔑟𔑠𔑡𔑢𔑣𔑚𔑤𔑥𔑦𔑧𔑨𔑩𔔬  𔗧𔓊𔓋𔓌𔓍𔙅𔔸 𔙄 𔑙𔕕𔕉𔒗 𔘵𔘶𔘺
 𔑪𔑫𔑬𔑭𔑮𔑯𔑰𔑱𔑲𔑳𔑴𔑵𔑶𔑷𔑸𔑹𔑺𔑻𔑼𔑽𔑾𔑿𔒀𔒁𔒂𔒃𔒄𔒅𔒆𔒇𔒈𔒉𔒊𔒋𔒌𔒍𔒎𔒏𔙃𔒐𔒑𔒒𔒓𔒔𔒤𔒕𔒖𔒗 𔒘 𔑖 𔓇 𔘝 𔘞
-𔘋𔘌𔘳𔘐𔘑𔘻
 𔓢𔓣𔓙𔕴𔓭𔒙𔒚𔒛𔒜𔒝𔒞𔒟𔒠𔒡𔘩 𔒥𔒦𔒧𔒫
-𔒬𔒭𔒮𔒯𔒰𔖗𔓛𔒱𔒲𔒳𔒴𔒵𔒶𔒷𔒸𔒹𔒺𔒻𔒼𔒽𔓉 𔕩𔕪𔕫𔕬 𔕭
-𔒾𔒿𔓁𔓖𔓀𔓂𔓆𔓈𔔳𔔴𔔵𔔶
-𔓅𔑒 
-𔖩𔖪𔖨𔗦𔗷𔗸𔗨𔗩𔗪𔗫𔗬𔗰𔗳𔘜𔔯𔘓𔗴𔗵𔓟𔓠𔓡
-𔕥𔕨
-𔖡𔖥𔖦𔖧𔑓𔓸𔓹𔓺𔓻𔓼𔓽𔘻𔘼𔘾𔘣𔘤𔘥𔘦𔘧𔘨𔘬𔘯
-𔘲𔘴𔗶𔗻𔗿𔘀𔘁𔘆𔘽𔒢𔒣  𔘎𔘏    
-𔗱
-𔓉
-𔘂𔗽𔗹𔗼𔘄𔘃𔘰𔓃𔕰𔕶𔕞𔕱𔗺𔙆
-
-
-
-𔕊𔕋𔕌𔕍𔕎 𔕧𔓜𔕦𔗮𔗯𔓝𔓞𔙁𔕒𔕓 𔖙𔖚𔖛𔖜𔘟𔘠𔘡 𔘕𔖋𔕞𔕱𔕶𔕵𔕖𔕗𔕙   𔘮 𔔫 
-
-𔓾𔓿𔔀𔔁𔘒
-𔓓𔓔𔓑𔓒𔘚𔓚𔓘𔓕𔓗𔓶𔓷𔖘𔗲𔑘𔗆𔘷𔗇𔙂𔖖𔕆𔕇𔕈𔕳𔓎𔓏𔓐𔕣𔕤𔕃 𔗋𔗎𔗏𔗐𔗑𔗒𔗓𔗔𔗘𔗙𔗚𔗛𔗜𔗝𔗠𔗡𔗢   
+𔘋𔘌𔘳𔘐𔘑𔘻𔗱 𔒬𔒭𔒮𔒯𔒰𔖗𔓛𔒱𔒲𔒳𔒴𔒵𔒶𔒷𔒸𔒹𔒺𔒻𔒼𔒽𔓉 𔕩𔕪𔕬𔕫𔕭 
+𔒾𔒿𔓁𔓖𔓀𔓂𔓆𔓈𔔳𔔴𔔵𔔶𔓅𔑒𔖩𔖪𔖨𔗦𔗷𔗸𔗨𔗩𔗪𔗫𔗬𔗰𔗳𔘜𔔯𔘓𔗴𔗵𔓟𔓠𔓡𔘏 𔕥𔕨𔓉𔖡𔖥𔖦𔖧𔑓𔓸𔓹𔘎𔓺𔓻𔓼𔓽𔘻𔘼𔘾𔘣𔘤𔘥𔘦𔘧𔘨
+𔘂𔗽𔗹𔗼𔘄𔘃𔘰𔓃𔕰𔕶𔕞𔕱 𔕗𔖡𓋹𔕴𔓙 𔕊𔕋𔕌𔕍𔕎 𔕧𔓜𔕦𔗮𔗯𔓝𔓞𔙁𔕒𔕓 𔖙𔖚𔖛𔖜𔘟𔘠𔘡 𔘕𔖋𔕞𔕱𔕶𔕵𔕖𔕗𔕙   
+𔓓𔓔𔓑𔓒𔐙𔘚𔓚𔓘𔘒𔔁𔔀𔓿𔓾𔗺𔓕𔓗𔓶𔓷𔖘𔗲𔑘𔗆𔘷𔗇𔙂𔖖𔕆𔕇𔕈𔕳𔓎𔓏𔓐𔕣𔕤𔕃 𔗋𔗎𔗏𔗐𔗑𔗒𔗓𔗔𔗘𔗙𔗚𔗛𔗜𔗝𔗠𔗡𔗢𔘒
 𔗕𔖢𔗖𔗭𔗗𔐑𔐒𔓬𔓮𔓲𔓯𔓰𔓱𔔂𔔃𔔄𔔅𔔆𔔇𔔈𔔉𔔊𔔋𔔌𔔍𔔎𔔏𔔐𔔑𔔒𔔓𔔔𔓪𔓫𔔭𔔮𔕅𔕏𔘇𔘈𔔥𔘉𔘊  
-𔔼𔔽𔔕𔔖𔔗𔔘𔔙𔔚𔔛𔔜𔔝𔔞𔔟𔔠𔔡𔔢𔔣𔔤≠𔗟𔗞𔔦𔔧𔘍𔘛𔖐𔔨𔔥𔓄𔓨𔔩𔗣𔗤𔗥𔘫𔔪𔓤𔓩𔓥𔓦𔓧𔓳𔓴𔓵𔒪𔒩𔕑𔕐𔘔𔘖 
-
-𔔹𔔺𔘗𔘘𔘙𔕟𔕠𔔲𔘪𔗧𔕚𔗌𔗍𔖁   𔕂𔘿𔕜𔗃𔕔𔕛𔕝 𔔾𔔿𔕁 𔒨𔔻 𔕡 𔕢  𔔱𔕄𔕀 𔖓𔖔𔖕𔖝𔖞 
-𔘅𔖎𔘸𔕯𔕮𔖌𔖂𔖃𔖈𔕷𔕸𔕹𔗞𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔘱𔖣𔖤  𔖄𔖅𔖆𔖇𔖉𔖊𔖍𔖏𔘹 𔕘 𔔰 𔖑𔖒
+𔔼𔔽𔔕𔔖𔔗𔔘𔔙𔔚𔔛𔔜𔔝𔔞𔔟𔔠𔔡𔔢𔔣𔔤≠𔗟𔗞𔔦𔔧𔘍𔘛𔖐𔔨𔔥𔓄𔓨𔔩𔗣𔗤𔗥𔘫𔔪𔓤𔓩𔓥𔓦𔓧𔙆𔓳𔓴𔓵𔒪𔒩𔕑𔕐𔘔𔘖 
+𔔹𔔺𔘗𔘘𔘙𔕟𔕠𔔲𔘪𔗧𔕚𔗌𔗍𔖁 𔕂𔘿𔕜𔗃𔕔𔕛𔕝 𔔾𔔿𔕁 𔒨𔔻 𔕡 𔕢  𔔱𔕄𔕀 𔖓𔖔𔖕𔖝𔖞 
+𔘅𔖎𔘸𔕯𔕮𔖌𔖂𔖃𔖈𔕷𔕸𔕹𔗞𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔘱𔖣𔖤  𔖄𔖅𔖆𔖇𔖉𔖊𔖍𔖏𔘹 𔕘 
 𔗄𔖟𔖠𔘭𔖫𔖬𔖭𔖮𔖯𔖰𔖱𔖲𔖳𔖴𔗅𔖵𔖶𔖷𔖸𔖹𔖺𔖻𔖼𔖽𔖾𔖿𔗀𔗈𔗉𔗁𔗂𔗊
-
+𔔫𔖑𔖒𔘮𔔰𔘬𔘯𔘲𔘴𔗶𔗻𔗿𔘀𔘁𔘆𔘽𔒢𔒣
 
 # Luwian hieroglyphs "luwili" ≠ LINEAR-A
 Anatolian hieroglyphs are an indigenous logographic script native to central Anatolia, consisting of some 500 signs. They were once commonly known as Hittite hieroglyphs, but the language they encode proved to be Luwian, not Hittite. They are typologically similar to Egyptian hieroglyphs, but they are not known to have played the sacred role of hieroglyphs in Egypt. There is no demonstrable connection to Hittite cuneiform.  
@@ -191,11 +175,11 @@ B/F series see P / •V ^^
 
 # K
 𔗜 ku 𒆠 ki "que" and 𒌋 𒅇  
+𔔓 ki₄ 𓉪 𓉫 court house 𓊖 𓉔 √kar/cobra  
 𔗧 ka/ga  ≠ 𔓊 𔔕 𔘵 𔕠 zí  
 𔐾 ka₂/ká 𓌨 katá  𔐾𔐞 ká.tá 𔐽𔐞 nì.dá •nieder 𔐽 𒉡 𒉌 NI / NU 𓂜 𓌨 ⋍ 𒉌 ⇔ knee?  
 𔗳 ki •ḫiₓ hexa < cix < six ☑ 𔗴 𔗵 𔗩 ⇔ 𔖿 nú neun!  
 _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩  
-𔔓 ki₄ 𓉪 𓉫 court house 𓊖 𓉔 √kar/cobra  
 𔖂 COR coeur heart ⋍ 𔖈 hú ⋍ 𔕙 hu •cor 𔖂 /za/  
 
 ƒ 𔒄𔒅 ma 𔒄 ka/ga cow/gaw 𔑺𔑻𔑼𔑽  

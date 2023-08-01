@@ -12,6 +12,7 @@
 [[𔖶]] male man 𔖭 mono 𔖮 MINUS 𔗄 mille 𔗘 𔖻 mi 𔑿 mu 𔑾𔒀𔒁  
 [[𐙁]] MA mun 𔓬 #MONS <> 𒊩 MUNUS feminine [[gender]]
 [[𐀔]] ma
+[[𔕖]] mà 
 
 𓉧 ⲙⲁⲛ- <> 𒉆 NAM
 𓅓 gerund locative, mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  

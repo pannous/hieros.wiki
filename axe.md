@@ -18,6 +18,8 @@ Near perfect matches for “axe”
 [𓄘](𓄘)  Haxen  
 [[𓌏]] axe ἀξίνη axínē 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
 
+𔔿 𔕁 𔔾 tuzzi <> adze
+
 󲀔 󲀓 @ [[Cretan]] > 𐃈 
 
 󲀸 󲀹 𐘇 𐀀 𔘭 A axe  
