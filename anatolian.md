@@ -1,18 +1,11 @@
 # Anatolian hieroglyphs 𔗎𔗏 𔗐
 
-Linear CH Cretan Hieroglyphs  
-Linear CY Cypriotic Syllabary  
+Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Aegean.ttf) to see Anatolian and [[Linear-B]]/A documents.  
 
-https://luwianforum.blogspot.com/ 2011 dead  
-http://web-corpora.net/LuwianCorpus/ semi dead but useful á-tà = do  
+≠ Linear CH [[Cretan]] Hieroglyphs 
+≠ Linear CY Cypriotic Syllabary see [[Linear-B]]
 
-Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Aegean.ttf) to see [[Anatolian]] and [[Linear-B]]/A documents.  
-
-𔗴 / 𔕱 := 𔕰 for simplicity! (𔗴:𔖤≠𔗔?)  
-𔕱 ⋍ 𔒴 in styles  
-𐘌 QA 𐀣 qa 𐀒 ko 𓄜 çor  
-
-"SYLLABARY" not well organized into clean series, compare egyptian or [[elamite]]  
+Anatolian "SYLLABARY" not well organized into clean series (yet?) , compare egyptian or [[elamite]]  
 
 𔖱 𔖲	| 	  A|ÄR	 E|I	ÜR|U	 O |  IA   |  
 ----|------|------|-------|--------|-------|--------------------  
@@ -36,6 +29,27 @@ W	|𔗬	 wi|𔓁	wì|𔓀 	wí|𔐃 	wi₄|𔓱𔕑	via|𔓩 wi 𔔻 wi₈ 𔗷 
 
 While previous syllabries were of the form 6*10=60 or 5*12+x this schema is 5*16=120+x at its core  
 Where x denotes a devine extra row of vowels. See [[Elamite]] and [[Linear-B]].  
+
+
+Anatolian Hieroglyphs sorted:
+𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔙀𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐕𔐖𔐗𔐘𔐓𔐔𔐚𔐛 𔑏𔑐𔑑𔑒𔑓𔑔𔑕𔗾𔑗   
+𔐜𔐝𔐞𔐟𔐠𔐡𔐢𔐣𔐤𔐥𔐦𔐧𔐨𔐩𔐪𔐫𔕲𔐬𔐭𔐮𔐯𔐰𔐱𔐲𔐳𔐴𔐵𔐶𔐷𔐸𔐹𔐺𔐻𔐼𔐽𔐾𔐿𔑀𔑁𔑂𔑃𔑄𔑅𔑆𔑇𔑈𔑉𔑊𔑋𔔷𔑌𔑍𔑎𔘢
+𔑚𔑛𔑜𔑝𔑞𔑟𔑠𔑡𔑢𔑣𔑚𔑤𔑥𔑦𔑧𔑨𔑩𔔬  𔗧𔓊𔓋𔓌𔓍𔙅𔔸 𔙄 𔑙𔕕𔕉𔒗 𔘵𔘶𔘺
+𔑪𔑫𔑬𔑭𔑮𔑯𔑰𔑱𔑲𔑳𔑴𔑵𔑶𔑷𔑸𔑹𔑺𔑻𔑼𔑽𔑾𔑿𔒀𔒁𔒂𔒃𔒄𔒅𔒆𔒇𔒈𔒉𔒊𔒋𔒌𔒍𔒎𔒏𔙃𔒐𔒑𔒒𔒓𔒔𔒤𔒕𔒖𔒗 𔒘 𔑖 𔓇 𔘝 𔘞
+𔓢𔓣𔓙𔕴𔓭𔒙𔒚𔒛𔒜𔒝𔒞𔒟𔒠𔒡𔘩 𔒥𔒦𔒧𔒫 𔘋𔘌𔘳𔘐𔘑𔘻𔗱 𔒬𔒭𔒮𔒯𔒰𔖗𔓛𔒱𔒲𔒳𔒴𔒵𔒶𔒷𔒸𔒹𔒺𔒻𔒼𔒽𔓉 𔕩𔕪𔕬𔕫𔕭
+𔒾𔒿𔘣𔓁𔓖𔓀𔓂𔓆𔓈𔔳𔔴𔔵𔔶𔓅𔑒𔖩𔖪𔖨𔗦𔗷𔗸𔗨𔗩𔗪𔗫𔗬𔗰𔗳𔘜𔔯𔘓𔗴𔕱𔕰 𔗵𔓟𔓠𔓡𔘏 𔕥𔕨𔓉𔖡𔖥𔖦𔖧𔑓𔓸𔓹𔘎𔓺𔓻𔓼𔓽𔘻𔘼𔘾𔘤𔘥𔘦𔘧𔘨
+𔘂𔗽𔗹𔗼𔘄𔘃𔘰𔓃𔕰𔕶𔕞𔕱 𔕗𔖡𓋹𔕴𔓙 𔕊𔕋𔕌𔕍𔕎 𔕧𔓜𔕦𔗮𔗯𔓝𔓞𔙁𔕒𔗒𔗓𔗔𔖙𔖚𔖛𔖜𔘟𔘠𔘡𔙁𔕒𔕓 𔘕𔖋𔕞𔕱𔕶𔕵𔕖𔕗𔕙   
+𔓓𔓔𔓑𔓒𔐙𔘚𔓚𔓘𔘒𔔁𔔀𔓿𔓾𔗺𔓕𔓗𔓶𔓷𔖘𔗲𔑘𔗆𔘷𔗇𔙂𔖖𔕆𔕇𔕈𔕳𔓎𔓏𔓐𔕣𔕤𔕃 𔗋𔗎𔗏𔗐𔗑𔗘𔗙𔗚𔗛𔗜𔗝𔗠𔗡𔗢𔘒
+𔗕𔖢𔗖𔗭𔗗𔐑𔐒𔓬𔓮𔓲𔓯𔓰𔓱𔔂𔔃𔔄𔔅𔔆𔔇𔔈𔔉𔔊𔔋𔔌𔔍𔔎𔔏𔔐𔔑𔔒𔔓𔔔𔓪𔓫𔔭𔔮𔕅𔕏𔘇𔘈𔔥𔘉𔘊  
+𔔼𔔽𔔕𔔖𔔗𔔘𔔙𔔚𔔛𔔜𔔝𔔞𔔟𔔠𔔡𔔢𔔣𔔤≠𔗟𔗞𔔦𔔧𔘍𔘛𔖐𔔨𔔥𔓄𔓨𔔩𔗣𔗤𔗥𔘫𔔪𔓤𔓩𔓥𔓦𔓧𔙆𔓳𔓴𔓵𔒪𔒩𔕑𔕐𔘔𔘖 
+𔔹𔔺𔘗𔘘𔘙𔕟𔕠𔔲𔘪𔗧𔕚𔗌𔗍𔖁 𔕂𔘿𔕜𔗃𔕔𔕛𔕝 𔔾𔔿𔕁 𔒨𔔻 𔕡 𔕢  𔔱𔕄𔕀 𔖓𔖔𔖕𔖝𔖞 
+𔘅𔖎𔘸𔕯𔕮𔖌𔖂𔖃𔖈𔕷𔕸𔕹𔗞 𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔘱𔖣𔖤 𔖆𔖇𔖏𔖍𔘹𔖉𔖊 𔕘 𔖄𔖅 𔔫𔖑𔖒𔘮𔔰𔘬𔘯𔘲𔘴𔗶𔗻𔗿𔘀𔘁𔘆𔘽𔒢𔒣
+𔗄𔖟𔖠𔘭𔖫𔖬𔖭𔖮𔖯𔖰𔖱𔖲𔖳𔖴𔗅𔖵𔖶𔖷𔖸𔖹𔖺𔖻𔖼𔖽𔖾𔖿𔗀𔗈𔗉𔗁𔗂𔗊
+
+
+https://luwianforum.blogspot.com/ 2011 dead  
+http://web-corpora.net/LuwianCorpus/ semi dead but useful á-tà = do  
+
 
 𔖱 𔖲    A     ÄR  Á/E   I   ÜR  U   O   IA  
 VFH   𔗷  * 	𔗸 *  𔐓 ᵛÁ  𔓯 I 𔓰 ᵛIʳ  𔓱 iaᵗ 𔕐𔕑 ᵛIA 𔑻 ᵛU  𔖚 o 𔗘 𔖻 𔖷 •vir 𔖶 4 𓅩  
@@ -62,22 +76,6 @@ a is an often optional vowel!
 
 Rhoterized syllables "𔖲" r are mostely ommitted from unicode  
 
-𔐀𔐁𔐂𔐃𔐄𔐅𔐆𔐇𔐈𔐉𔙀𔐊𔐋𔐌𔐍𔐎𔐏𔐐𔐕𔐖𔐗𔐘𔐓𔐔𔐚𔐛    
-𔐜𔐝𔐞𔐟𔐠𔐡𔐢𔐣𔐤𔐥𔐦𔐧𔐨𔐩𔐪𔐫𔕲𔐬𔐭𔐮𔐯𔐰𔐱𔐲𔐳𔐴𔐵𔐶𔐷𔐸𔐹𔐺𔐻𔐼𔐽𔐾𔐿𔑀𔑁𔑂𔑃𔑄𔑅𔑆𔑇𔑈𔑉𔑊𔑋𔔷𔑌𔑍𔑎𔘢
-𔑏𔑐𔑑𔑒𔑓𔑔𔑕𔗾𔑗
-𔑚𔑛𔑜𔑝𔑞𔑟𔑠𔑡𔑢𔑣𔑚𔑤𔑥𔑦𔑧𔑨𔑩𔔬  𔗧𔓊𔓋𔓌𔓍𔙅𔔸 𔙄 𔑙𔕕𔕉𔒗 𔘵𔘶𔘺
-𔑪𔑫𔑬𔑭𔑮𔑯𔑰𔑱𔑲𔑳𔑴𔑵𔑶𔑷𔑸𔑹𔑺𔑻𔑼𔑽𔑾𔑿𔒀𔒁𔒂𔒃𔒄𔒅𔒆𔒇𔒈𔒉𔒊𔒋𔒌𔒍𔒎𔒏𔙃𔒐𔒑𔒒𔒓𔒔𔒤𔒕𔒖𔒗 𔒘 𔑖 𔓇 𔘝 𔘞
-𔓢𔓣𔓙𔕴𔓭𔒙𔒚𔒛𔒜𔒝𔒞𔒟𔒠𔒡𔘩 𔒥𔒦𔒧𔒫
-𔘋𔘌𔘳𔘐𔘑𔘻𔗱 𔒬𔒭𔒮𔒯𔒰𔖗𔓛𔒱𔒲𔒳𔒴𔒵𔒶𔒷𔒸𔒹𔒺𔒻𔒼𔒽𔓉 𔕩𔕪𔕬𔕫𔕭 
-𔒾𔒿𔓁𔓖𔓀𔓂𔓆𔓈𔔳𔔴𔔵𔔶𔓅𔑒𔖩𔖪𔖨𔗦𔗷𔗸𔗨𔗩𔗪𔗫𔗬𔗰𔗳𔘜𔔯𔘓𔗴𔕱𔕰 𔗵𔓟𔓠𔓡𔘏 𔕥𔕨𔓉𔖡𔖥𔖦𔖧𔑓𔓸𔓹𔘎𔓺𔓻𔓼𔓽𔘻𔘼𔘾𔘣𔘤𔘥𔘦𔘧𔘨
-𔘂𔗽𔗹𔗼𔘄𔘃𔘰𔓃𔕰𔕶𔕞𔕱 𔕗𔖡𓋹𔕴𔓙 𔕊𔕋𔕌𔕍𔕎 𔕧𔓜𔕦𔗮𔗯𔓝𔓞𔙁𔕒𔕓 𔖙𔖚𔖛𔖜𔘟𔘠𔘡 𔘕𔖋𔕞𔕱𔕶𔕵𔕖𔕗𔕙   
-𔓓𔓔𔓑𔓒𔐙𔘚𔓚𔓘𔘒𔔁𔔀𔓿𔓾𔗺𔓕𔓗𔓶𔓷𔖘𔗲𔑘𔗆𔘷𔗇𔙂𔖖𔕆𔕇𔕈𔕳𔓎𔓏𔓐𔕣𔕤𔕃 𔗋𔗎𔗏𔗐𔗑𔗒𔗓𔗔𔗘𔗙𔗚𔗛𔗜𔗝𔗠𔗡𔗢𔘒
-𔗕𔖢𔗖𔗭𔗗𔐑𔐒𔓬𔓮𔓲𔓯𔓰𔓱𔔂𔔃𔔄𔔅𔔆𔔇𔔈𔔉𔔊𔔋𔔌𔔍𔔎𔔏𔔐𔔑𔔒𔔓𔔔𔓪𔓫𔔭𔔮𔕅𔕏𔘇𔘈𔔥𔘉𔘊  
-𔔼𔔽𔔕𔔖𔔗𔔘𔔙𔔚𔔛𔔜𔔝𔔞𔔟𔔠𔔡𔔢𔔣𔔤≠𔗟𔗞𔔦𔔧𔘍𔘛𔖐𔔨𔔥𔓄𔓨𔔩𔗣𔗤𔗥𔘫𔔪𔓤𔓩𔓥𔓦𔓧𔙆𔓳𔓴𔓵𔒪𔒩𔕑𔕐𔘔𔘖 
-𔔹𔔺𔘗𔘘𔘙𔕟𔕠𔔲𔘪𔗧𔕚𔗌𔗍𔖁 𔕂𔘿𔕜𔗃𔕔𔕛𔕝 𔔾𔔿𔕁 𔒨𔔻 𔕡 𔕢  𔔱𔕄𔕀 𔖓𔖔𔖕𔖝𔖞 
-𔘅𔖎𔘸𔕯𔕮𔖌𔖂𔖃𔖈𔕷𔕸𔕹𔗞 𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔘱𔖣𔖤 𔖆𔖇𔖏𔖍𔘹𔖉𔖊 𔕘 𔖄𔖅
-𔗄𔖟𔖠𔘭𔖫𔖬𔖭𔖮𔖯𔖰𔖱𔖲𔖳𔖴𔗅𔖵𔖶𔖷𔖸𔖹𔖺𔖻𔖼𔖽𔖾𔖿𔗀𔗈𔗉𔗁𔗂𔗊
-𔔫𔖑𔖒𔘮𔔰𔘬𔘯𔘲𔘴𔗶𔗻𔗿𔘀𔘁𔘆𔘽𔒢𔒣
 
 # Luwian hieroglyphs "luwili" ≠ LINEAR-A
 Anatolian hieroglyphs are an indigenous logographic script native to central Anatolia, consisting of some 500 signs. They were once commonly known as Hittite hieroglyphs, but the language they encode proved to be Luwian, not Hittite. They are typologically similar to Egyptian hieroglyphs, but they are not known to have played the sacred role of hieroglyphs in Egypt. There is no demonstrable connection to Hittite cuneiform.  
@@ -94,6 +92,9 @@ Distribution centered around Neša/Kanesh-Purushanda/Tarsos with whole Anatolia 
 Neša gave rise to nešili aka Hittite.  
 
 # nuwaʿum ⋍ Luwian
+
+𒉡𒉿 𒉢𒉿 ?
+
 The Assyrian colonists and traders who were present in Anatolia at this time refer to the local people as nuwaʿum without any differentiation.  
 
 𔐱𔕬𔗬𔑰𔖱 FILIA tú-wa-ta-r "daughter" 𒁺𒌓𒋻𒊑𒄿𒀀𒋾𒅖 (duttariyatis)  
@@ -181,8 +182,12 @@ B/F series see P / •V ^^
 𔗳 ki •ḫiₓ hexa < cix < six ☑ 𔗴 𔗵 𔗩 ⇔ 𔖿 nú neun!  
 _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩  
 𔖂 COR coeur heart ⋍ 𔖈 hú ⋍ 𔕙 hu •cor 𔖂 /za/  
+𔗴 / 𔕱 := 𔕰 for simplicity! (𔗴:𔖤≠𔗔?)  
+𔕱 ⋍ 𔒴 in styles  
+𐘌 QA 𐀣 qa 𐀒 ko 𓄜 çor  
 
 ƒ 𔒄𔒅 ma 𔒄 ka/ga cow/gaw 𔑺𔑻𔑼𔑽  
+
 
 # L
 𔓊 la₁ ⋍ ◁ 𔕟 𔖓 with 𔖱 form 𔑎 ⇔ 𔖔 ta 𔖕 𔘢  li ⇔  𔔹 𔔺 𓌫  
@@ -329,6 +334,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔕦 tu/ta₄ ⋍ zu (=tsu) 𔕦 (zu vs open ends OK) 𔕦 tu ⋍ 𔘟 ti₄  
 𔔈 tu² 𓈋 𓈇 tawi ظوحي tawahi ≠ town 𓊕 𔔆 #REGIO kingdom 𔐑-tum 𔔇 tooth  
 
+𔐬 tà ≈ 𔐞	 tá 𔐫 tà 𓂧 da 𐀅 hänDe
 𔐬 tà/ƫa/za •Zopf •Tolle (pig)tail (turn/zwirbel)  
 
 # Z=ts/δ vs Z=ś vs Z⋍TH vs Z⋍C !!! 𔖩 𔖪 bad series !!!
@@ -722,11 +728,11 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔑀 #CUM with  
 𔐿 #SUB/INFRA below 𔐾𔐞 ká.tá #SUB2/INFRA2  
 𔐽 ni₃/nì 𔐽𔐞 nì.dá •nieder 𔐽 𒉡 𒉌 NI / NU 𓂜 𓌨 ⋍ 𒉌  
-𔐾 ka₂/ká 𓌨 katá  𔐾𔐞 ká.tá #INFRA #SUB  
+𔐾 ka₂/ká 𓌨 katá [[care]]  𔐾𔐞 ká.tá #INFRA #SUB  
 𔑑𔐚 #VERSUS toward (toe-frõt)  
 𔐎 #PRAE /pari/ pre, before ⇔ preach 𔐖 sprech  
 𔐣 #POST /appa/ʳ after appaᶜ back 𔐣 ⋍ 𔐤 na 𔐥 na𔖫 𔐣 /nach/  𒂕-an a-ap-pa-an behind  
-𔖝 #omnis all  
+𔖝 #omnis all pan / poly <> falx / Beil 𔔼
 𔕶 𔕵 #NEG negation 𔕴  
 𔓸 #FINES limit, boundary? 𔓸 ⋍ 𔑓 area •AR < KAR 𓌨 𓂋  
 𔓹 #ARHA 𔓸𔓷 •ar.ha  𓂋 𓅱 𓇋 𓂻 arway 𔓷 𔓸 ≠ 𔓷 𔗷 𔗸 𔓹 "away"  
@@ -756,7 +762,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𓍲 𐚌 𓍵 𐀆 𐚃 𓍵 𓎛 ⴳ •g گ ɡ yag  
 𔕊 𐙪 𔕋𔕌𔕍𔕎 throne  
 𔔙 𐙐 __? 𔔚 𔔛 𔔜 𔔝 𐂬 𐘮 WA 𐘵 wohn domus  
-𔖙 𐙡 Ω 𔖚 •oMEGA  
+𔖙 𐙡 Ω 𔖚 #ur 𓅩 •oMEGA ☑ 
 𔖙 𐊶 CARIAN LETTER TT₂ Titan  
 𔗽 laₓ 𐘙 le 𐀩 re 𔗹 hur  
 𔓪 𐀬 ru ? 𔖚 ⇔ 𔓫 𐠯 di  
@@ -871,9 +877,10 @@ _ 𔕱 𔘸 𔘹 𐙚 𐘸 KI
 𔒴 𓆰 𒐼 𒃻 𒋩 𒉻 šar  
 𔒼 𓏣 ?  
 𔒨 𓎛  
-𔔻 𓍛 #malleus  
-𔔻 𓎛 𓌹 ⲁⲑⲏⲣ hammer  
-𔔻 𐠐 ma.leus le limes ∞  
+𔔻 /wa/ վարզ varz vasara <> булава́ bulavá baton:
+𔔻 𓍛 𓍙 𓌉 #malleus mace 
+𔔻 𐠐 ma.LE ma.aleh אלה le limes ∞  
+𔔻 𓎛 𓌹 ⲁⲑⲏⲣ āmurs hammer  
 𔒴 𔕳 𔔭 𔐊 𔕲 <<< 𔕳 #avus ancestor <<<  
 𔒴 𔒳 𓇊 𓇇 𓇉  
 𔕳 𓇊  
@@ -952,10 +959,11 @@ _ 7 verflixt?
 𔐬 << Inana knot? turn abstract from hand ƒƒ  
 
 # feet
-𔑣 #pes foot  
+𔑣 #pes foot 𔗷 paw 𓂢 Pfote! 
 𔗷𔑣 "feed" 𔗷𔕦 to feed !!  
 𔑛 #CRUS leg 𔑟 cross  
-𔑛 𓃀 •B/P Bein  
+𔑛 𓃀 •B/P Bein 𓃀 𓍢 𓇩 [[bu]]Ta poDa :
+𔑛 [[π]]ta 𔑛 ta₆ 𔑡𔑢 tu 𔙄 tì /podi/ [[pi]]-forms <> 𔗷𔑣 trophe
 𔑜 𐘂 PA path 𓈐  
 𔑟 𔑞 𔑠 podi/pair  
 𔑝 𔑡 𔑢 Bein 𓂾 𓃀 𓏎 bring ?  

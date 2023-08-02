@@ -39,6 +39,23 @@ akar	¿ 	gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu
 akar  ¿   gear "util"  
 
 
+# guerre & gram
+𓈍 𓂝 𓏲 𓆱 𓏥 | weapons, arms | 𓂝 𓏲 arms!
+
+𓈍 𓂝 𓂋 𓂡 | rage | •curiva ≈ zuřivost
+𓈍 𓂝 𓂋 𓂡 | rage | … ᶜfuria, furor, fury
+
+𓈍 𓂝 𓂋 𓂡 | rage | tërbim
+𓈍 𓂝 𓂋 𓂡 | rage | takeru@taç düh@Hun tuh@Chin 火头 whuǒtóu Wut ~rise ^^  
+𓈍 𓂝 𓂋 𓂡 | rage | 𓈎 𓈖 𓂧 𓃷 𓂡 grantig? Zanger>Zank ? ⇔up-roar croar crage ⇔ kreisch
+
+𓈍 𓂝 𓂋 𓂡 | rage | … 𓂋 𓂡 raiba raivo 𐎼𐎥𐎶 ragam rage რისხვა risxva raseri λύσσα
+
+𓋴 𓈍 𓂝 𓂋 𓀁 | enrage | scorn 
+
+
+
+
 𒉠 MURUB₄ martial  
 𒉠 #qablu qabli  ( 𒉠 , 𒃮 𒇷 )  ; qablu  ( 𒃮 𒇻 ) qabalšu  ( 𒋡 𒁄 𒋙 ) Kabale > quarrel > guerre  
 

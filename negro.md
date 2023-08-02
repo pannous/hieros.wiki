@@ -1,18 +1,20 @@
-# negro 𓐍 [[na]]kara > night ⇔ [[𓌰]] Ink
+# negro
 
-𒉌 •nail •Nagel ⇔ [[negro]] [[𒉌]][[𒆳]] !  
+𒉌 •nail •Nagel ⇔ 
 
-[[𒉌]][[𒆳]] ni-kar negro black (ṣal-mat Sumer [[schwarz]] sic! wth!)  
+𒉌𒆳 ni-kar negro black ( [[𒉌]] [[𒆳]] ṣal-mat Sumer [[schwarz]] sic! wth! <> 𒉌 oil )  
 
 𒉭 negro in 𒍼 g̃ig ≈ 𒉭𒈪 𒂗𒉭𒁶 ennigi₂ #ennigûʳ  "a priest"  
+
+𓈖 𓐍 / 𓇑 𓐍  en-kara / [[na]][[kara]] > night ⇔ [[𓌰]] Ink
+
+𓈖 𓂋 𓐍 𓅓 | black-fear | narco √necro √negro ⋍noir  
 
 𒈿𒀀 nu₂a new < negra in 𒌓𒈿𒀀 ud-nu₂a udnua "New Moon, Dark Moon" <> noir negro 𒈿 NAX Nyx Nacht 𒈿 NUD night 
 
 Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)  
 
 𓐍 чёрный chernuigh  
-
-𓈖 𓂋 𓐍 𓅓 | black-fear | √necro √negro ⋍noir  
 
 
 𒈾𒂷𒄴 na-ĝa₂ah Neger negro "barbarian" #nuᵍwā'u 𒉢𒉿? 𒉡𒉿?

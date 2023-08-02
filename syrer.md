@@ -26,6 +26,8 @@ SIR [[𒁍]] | stretched, long |
 !()[https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Demotic-character-pr-%EA%9C%A5%EA%9C%A3.png/40px-Demotic-character-pr-%EA%9C%A5%EA%9C%A3.png]  
 
 
+𓊃 𓂋 𓃜 | ram, sheep | [[Syrer]] ?
+
 
 𒀀𒋛𒊒 	a-si-ru  
 𒀀𒋛𒊒 	captive, prisoner of war  

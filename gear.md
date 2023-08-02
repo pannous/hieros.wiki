@@ -11,3 +11,6 @@
 𒆕𒋻 kuksu₂	𒋻 kuksu 𒋻 KU KU₅ Egge? ‘gear’ "a garden tool"  
 
 𒀉 A₂ [[arm]] also [[gear]] weapon  
+
+# gear
+𓈍 𓏥 | weapons, furniture, utensils, implements | 𓐍 𓂝 𓈍 gear

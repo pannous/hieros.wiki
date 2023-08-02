@@ -18,6 +18,7 @@
 
 ⲕⲟⲗⲗⲁⲣⲓⲟⲛ collar ring
 
+
 vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
 
 stone circles :  
@@ -112,11 +113,9 @@ PIE *kʷékʷlos •kʷérkʷr
 
 𒉢 šir [[dual]] బుడ్డి buḍḍi بَيْضَة bayḍa មើម məəm Zwiebel Zwei-Ball [[bi]] <> pot
 
-# full whole vs hole
+# full whole vs hole :
 
-# half circle 𓍶 𓋪
-
-# 𒆠 [[Kuhle]] hollow hole
+## 𒆠 [[Kuhle]] hollow hole
 𓏘 𓂋 𓂋 𓏏 𓋪 crevice, hole
 𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त garta गर्त gorto গর্ত "hole" court cord कृत् kṛt [[cut]]
 𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त חור \ חֹר khor gavrã حُفْرة ḥufra حرق ḥarʾ ⲭⲟⲗ چاڵ çall "hole"
@@ -131,6 +130,19 @@ PIE *kʷékʷlos •kʷérkʷr
 # hole ≈ hollow
 𓏘 𓂋 𓂋 𓏏 𓋪 gryden creux ღრუ ɣru κοιλότητα koilótita 
 𓏘 𓂋 𓂋 𓋪 • коруба koruba grop <> [[Korb]] grab grave каве́рна kavérna >> caivanca <> cave vaco vacuum 
+
+## half circle 𓋪 𓍶 𓈍
+𓈍 crown 𓁹𓈖𓈍 ⲓⲣⲓ ⲛ ⲭⲗⲟⲙ make a crown, circle
+𓐍 𓂝 𓈍 ⲭⲗⲟⲙ, ϯⲭⲗⲟⲙ
+
+𓍲 𓈖 𓏌 𓍶 | circle | עיגול ᵍigúl (𓈖 L !)  
+𓍲 𓈖 𓏌 𓍶 | *Kranz |  
+𓍲 𓈖 𓏌 𓍶 | *Schnur | σχοινίον = cord 𓍿 𓍶 𓊃  
+
+𓈙 𓈖 𓍶 | ring | Saum 𒄯 #semiri @Akkadian šà-mi; si-mi-it-tum @Elamite  
+𓈙 𓈖 𓍶 | ring | Strang στρογγύλος strongúlos ([[round]])  
+𓈙 𓈖 𓍶 | ring | <?> σύνορο sýnoro = border [[syn]][[𓍯]] 𓎼 𓋴 𓐛 𓏤  
+
 
 # Geo 𒆠 KIᵒ Gaia  Γῆ Gêᵒⁿ Geon
 𒆠𒅔𒁺 ki-in-du kindu  earth 𓊖 𓈋 𓇾 𓈉

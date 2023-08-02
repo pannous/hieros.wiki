@@ -13,8 +13,10 @@
 
 [[𓏘]] QAR ⋍ [[𓈎]] TAR  
 [[𒆪]] KUR ≠ [[𒂉]] DUR ⚠️  
-[[𓈍]] crown [[𓎝]] ≠ throne [[𓊩]] 𒄑𒆪  tânj tâj taç تاج tag tiara כ־ת־ר k-t-r kéter, “crown”  
+[[𓈍]] #xaʳ 𓏏·𜐟 <> throne
+[[𓈍]] crown [[𓎝]] ≠ throne 𓈍 ≈ 𓏏·𜐟 [[𓊩]] 𒄑𒆪  tânj tâj taç تاج tag tiara כ־ת־ר k-t-r kéter, “crown”  
 [[𓈍]] הִכְתִּיר hikhtír synthesis  
+
 
 [[𓊭]]	qrsw	curse cushion kussī Kissen chest 𓊬 𓉬  
 

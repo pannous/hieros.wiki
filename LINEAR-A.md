@@ -85,7 +85,7 @@ R/L S/Š P/B series are collapsed W≈V≈F
 𐙯 ⇔ 𐀴 ti 𓏏 t  
 𐘐 ewe? αἶγες? ⲱⲛϧ? sheep capre?  ⇔  𐘏 qi⋍goat | 𐘑 bock  | 𐚽 she-goat| 𐘏 qi ⋍ 𐘕 cattle  
 
-𐘬 DU dude ⇔ 𐂁 ?  
+𐘬 DU dude ⇔ 𐂁 𐂩 ?  
 
 prefix and suffix signs are ignored since they may be [[determinant]]s  
 Other signs which do not appear within known words yet but fit the matrix nicely:  

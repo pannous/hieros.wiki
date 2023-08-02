@@ -1,5 +1,22 @@
 # sheep < [[capre]]
 
+𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcwoƒ Schaf 𓃙 
+𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcשoƒ scšoƒ 𓃙 
+𓋴 𓃜 𓃛 | sheep, ram | ǧavre <> [[capre]]
+
+𓊃 𓂋 𓃜 | ram, sheep | [[Syrer]] ?
+𓊃 𓂋 𓃜 | ram, sheep | sarp > Schaf خروف xarūf ☑
+𓊃 𓂋 𓃜 | ram, sheep | crp <> capri كَبْش kabš 
+𓊃 𓂋 𓃜 | ram, sheep | ⲉⲥⲱⲟⲩ eswor 
+
+# ibex bock
+𓃵 > 𓃲 > 𓃶 > 𓃙
+𓇋 𓁺 | Barbary sheep | 
+𓇋 𓃀 𓏡 𓅱 𓃲  | Barbary sheep | <> ewe
+𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 | Barbary sheep | <> 𓇋 𓃀 𓄫 ibex = 𓈖 𓇋 𓄫 𓅂 
+𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 | Barbary sheep | 𓇋 𓃀 <> Barbary  баӏкӏ bạkʼ
+
+
 
 𒇻 Lamm < ram  
 𒇻 UDU / UTU < ʰaita@Latvian < hidu 𒄭𒁺	hi-du@Elam < •ǧudu 𒇇 𒄞 GUD [[goat]] [[cattle]] kaṭh "sheep"  

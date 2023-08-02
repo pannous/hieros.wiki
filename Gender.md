@@ -32,7 +32,7 @@ neuter 		| male 				| female 			| collective / comment
 𐀪 ri:man 	| 𐂀 vir:man 	| 𐁑𐂁 mul woman 	| man 𐂀 vs 𐀪 human 𓂋 𓅓 𓍿 𓀀 Romans  
 𐁂 𐙄 hog 	| 𐂋 boar,pig	| 𐂊 sow,sod   	| swine  
 𐂃 horse 	| 𐂅 asp,hippo| 𐂄 mare 	马			|  
-𐁒 goat 		| 𐂉 CAPER  		| 𐂈 she-goat 		| capre  gamma⋍ram 𓍕
+𐁒 goat 		| 𐂉 CAPER  		| 𐂈 she-goat 		| capre  gamma⋍ram 𓍕 𓋴 𓃜 𓃛 | sheep, ram 
 𐘒 goat 		| 𐘔 bock 			| 𐘓 she-goat 		| capre 𐚾 𐘔𐙂 KUᵖʳ פר 𐛯  ( 𐘤 ≈ 𐙂 KU ⚠ )  
 𐀥 qi/we⋍ovis|𐂇 ram/bock | 𐂆 ewe  				| 𐀥 qiᵖ ≈ sheep  •qawe ≈ Schafe  
 𐘏 QIᵖ sheep |𐘑 ram/bock | 𐚽/𐘐 ewe			| 𐘏 QI ⋍ 𐘕 cattle 𐘏 QIᵖ ⇔ capre  

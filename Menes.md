@@ -3,6 +3,7 @@ The main gods and founding father of Egypt conspicuously have M-N in their names
 𓏠 Menes first pharaoh according to Manetho
 𓏠 Menes 𓏠 "Men" name of Hor-Aha, heir of Narmer, Athotís Uenéphes = In-nebw ≈ Anubis
 𓏠 Main god [[Min]] according to Manetho <> 
+𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ , ⲙⲁⲛⲉⲥⲱⲟⲩ manager man'of'sheep ⲉⲥⲱⲟⲩ sheep "shepherd"
 [[𓋊]] Menes 𓋉 Khmin 𓃝 Khmun [[com]]mon  
 [[𓄟]] Mnaiss 
 [[𓀸]] [[Amun]] 𓇋 𓏠 𓈖 𓅆 𓀮  “√right” “Westerner”
