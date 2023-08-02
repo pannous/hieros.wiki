@@ -7,20 +7,20 @@
 𓄺 𓂋 𓀭 | (divinity) Osiris |  Quasiris Кость Kostkar  
 [[𓄺]] 𓂋 𓀭 | (divinity) Osiris |   Qursai ⋍ K[[horn]]ed  
 𓁹 𓊨 | Osiris | Astair / Moystair / may-star / master vs Mayesty, Hermaiesti  
-𓁹 𓊨 | Osiris | < Augurus Augustus 𒅆 𒅊 IGI > SI
+𓁹 𓊨 | Osiris | < Augurus Augustus 𒅆 𒅊 IGI > SI  
 
-𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | God of War <> Mars 𓅃 𓈌 󳓒 
-𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)
-𓅃 𓈌 󳓒 | Mars | the star of Miysis (“the fierce lion”, God of War ) wearing Atef crown of Osiris
-𓅃 𓈌 󳓒 | Mars | “Horus of the horizon”, also a relatively well attested god’s name outside of astronomy. 𓁳 Miysis
+𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | God of War ⇔ Mars 𓅃 𓈌 󳓒  
+𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)  
+𓅃 𓈌 󳓒 | Mars | the star of Miysis (“the fierce lion”, God of War ) wearing Atef crown of Osiris  
+𓅃 𓈌 󳓒 | Mars | “Horus of the horizon”, also a relatively well attested god’s name outside of astronomy. 𓁳 Miysis  
 
 
-𒉺𒋼𒋛𒃻 Patesi <> Puzur in
+𒉺𒋼𒋛𒃻 Patesi ⇔ Puzur in  
 
-𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊 𒀴 𒈣𒋾 𒉏𒆠
-Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam" 
+𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊 𒀴 𒈣𒋾 𒉏𒆠  
+Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam"  
 
-𓁹 Eyen ENSI  𒂗 ENᵘˢ 𒊩𒂗 munus-ensi “female seer” QED <> 𓂀  Osiris 𓊨 𓁹 𓊩
+𓁹 Eyen ENSI  𒂗 ENᵘˢ 𒊩𒂗 munus-ensi “female seer” ☑ ⇔ 𓂀  Osiris 𓊨 𓁹 𓊩  
 
 𓃹 𓈖 𓈖 𓄤 𓅱 𓀭 | Onnophris (a name of Osiris) | Schöner Paris ;)  
 

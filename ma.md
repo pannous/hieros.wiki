@@ -1,7 +1,7 @@
 [[𒈠]] MArine  
 [[𒈣]] MArine  
 [[𒈬]] MU, moi, me  
-[[𒈬]] MU- [[ma]]- em- im- in- 𒈬𒊬𒊏	mu-sar-ra	im-scarra	𒈬𒊬𒌑  mu.sar-ú im-scrúve in[[scribe]]™…
+[[𒈬]] MU- [[ma]]- em- im- in- 𒈬𒊬𒊏	mu-sar-ra	im-scarra	𒈬𒊬𒌑  mu.sar-ú im-scrúve in[[scribe]]™…  
 [[𒈠]] -[[ma]] universal word suffix ⇔ tum [[𒌈]]  
 [[𒌝]] -um ᵘᵐ  
 [[𒈨]] -me @ Elamite (omittable!)  
@@ -10,11 +10,11 @@
 [[𓏠]] men  
 [[𔒅]] ma ⋍ 𔒄 ma = 𔒃 MA 𔘅 ma2?  
 [[𔖶]] male man 𔖭 mono 𔖮 MINUS 𔗄 mille 𔗘 𔖻 mi 𔑿 mu 𔑾𔒀𔒁  
-[[𐙁]] MA mun 𔓬 #MONS <> 𒊩 MUNUS feminine [[gender]]
-[[𐀔]] ma
-[[𔕖]] mà 
+[[𐙁]] MA mun 𔓬 #MONS ⇔ 𒊩 MUNUS feminine [[gender]]  
+[[𐀔]] ma  
+[[𔕖]] mà  
 
-𓉧 ⲙⲁⲛ- <> 𒉆 NAM
+𓉧 ⲙⲁⲛ- ⇔ 𒉆 NAM  
 𓅓 gerund locative, mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
 
 
@@ -40,7 +40,7 @@ ma- Arabic noun prefix =>
 ma- Austronesian adjective prefix:  malakí  = long / mega, maiklî = klein  
 mai- Hausa adjective prefix:  mai dauɗa = dirty  
 ma- ⲙⲉⲧ- meta prefix e.g. ⲙⲉⲧⲛⲏⲃ lordship √ 𓎟 ⲛⲏⲃ  
-[[𒈬]] MU- [[ma]]- em- im- in- 𒈬𒊬𒊏	mu-sar-ra	im-scarra	𒈬𒊬𒌑  mu.sar-ú im-scrúve in[[scribe]]™…
+[[𒈬]] MU- [[ma]]- em- im- in- 𒈬𒊬𒊏	mu-sar-ra	im-scarra	𒈬𒊬𒌑  mu.sar-ú im-scrúve in[[scribe]]™…  
 
 [[ⲙ]] imperative  
 [[𓂟]] < [[𓂞]] : ϯ => ϯⲙ da => [[dom]] : give me 𓂟 ⲙⲟⲓ ⲙⲁ-  

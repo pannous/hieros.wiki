@@ -12,5 +12,5 @@
 
 𒀉 A₂ [[arm]] also [[gear]] weapon  
 
-# gear
-𓈍 𓏥 | weapons, furniture, utensils, implements | 𓐍 𓂝 𓈍 gear
+# gear  
+𓈍 𓏥 | weapons, furniture, utensils, implements | 𓐍 𓂝 𓈍 gear  

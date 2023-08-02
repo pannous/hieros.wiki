@@ -4,7 +4,7 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 𒑰 dis/daš dies/das word divider  
 
-𒀀 dur5; duru5 duru₅ dur₅ der δε (el) (de), δεν (el) (den) , 'a' article
+𒀀 dur5; duru5 duru₅ dur₅ der δε (el) (de), δεν (el) (den) , 'a' article  
 
 𓂧 / 𒁀 as article for 𓈖 𓎼 𓄔 𓀀 nigher [[dwarf]] nichtig √nieder 𒀭𒍝 anca 𓂜 [[anti]]  
 
@@ -13,10 +13,10 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 𓇑 UNA UNO #na [[1]]  
 𓇑 [[nam]] 𒉆 nämlicher 那 nà nèi 𒉌 ni [[𒉈]] ne Nekheb 𓇑 𓃀 𓏌 𓊖  
-𓇑 𒉈;𒉈𒂗;𒉈𒂊 ne;ne-en;ne-e this 𓊮
+𓇑 𒉈;𒉈𒂗;𒉈𒂊 ne;ne-en;ne-e this 𓊮  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
 𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those"  
-𓇑 𒀀𒈾 a-na ana "what" (interrogative)
+𓇑 𒀀𒈾 a-na ana "what" (interrogative)  
 
 𓇑 na ≈ nam 𒉆 na @ [[Zazaki]]  
 
@@ -133,11 +133,11 @@ The ubiquitous suffix [[𓏮]] is represented in sumeric [[min]] [[men]]
 
 article as [[ortho]][[cul]] orthographic little orientation a'rotation markers see [[reverse]]  
 
-𒈜 KA₅LUP ክራብ kərab crab 𒀠𒈜;𒀀𒇻 al-lub;a-lu [[ה]]allub crab 🦀 
-𒈜 KA₅LUP ≈ galambu in 𒀠𒈜 abu galambu ابو جلمبو "crab"  𓍋 𓍌 article
+𒈜 KA₅LUP ክራብ kərab crab 𒀠𒈜;𒀀𒇻 al-lub;a-lu [[ה]]allub crab 🦀  
+𒈜 KA₅LUP ≈ galambu in 𒀠𒈜 abu galambu ابو جلمبو "crab"  𓍋 𓍌 article  
 
 
-𓇑 ≈ [[ϯ]] [[tau]] ≈ the ?
-𓈍 crown 𓐍 𓂝 𓈍 ϯⲭⲗⲟⲙ, ⲭⲗⲟⲙ 
-𓁹𓈖𓈍 ⲓⲣⲓ ⲛ ⲭⲗⲟⲙ 	 make a crown, circle
+𓇑 ≈ [[ϯ]] [[tau]] ≈ the ?  
+𓈍 crown 𓐍 𓂝 𓈍 ϯⲭⲗⲟⲙ, ⲭⲗⲟⲙ  
+𓁹𓈖𓈍 ⲓⲣⲓ ⲛ ⲭⲗⲟⲙ 	 make a crown, circle  
 

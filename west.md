@@ -2,18 +2,18 @@
 
 [[𓆄]][[𓏏]] ⋍ [[𓋀]] ⋍ 𓆄 𓋴 𓏏  
 
-𒋙 šuš [[set]] in 𒌓𒋙 sunset 𒌓𒋙𒍑 utu-šu₂uš 𒌓𒋙 utu-šuš₂  utušuš  sunset; the West
+𒋙 šuš [[set]] in 𒌓𒋙 sunset 𒌓𒋙𒍑 utu-šu₂uš 𒌓𒋙 utu-šuš₂  utušuš  sunset; the West  
 
-𒌓𒋙 utu-šuš2 𒌓𒋙𒍑 utu-šu₂uš    ʷutušuš  "the West" "sunset" #šamši #ereb Europe
+𒌓𒋙 utu-šuš2 𒌓𒋙𒍑 utu-šu₂uš    ʷutušuš  "the West" "sunset" #šamši #ereb Europe  
 
 
-𒌓 vs 𒌗 moon 🌕 in 
+𒌓 vs 𒌗 moon 🌕 in  
 
 𓇋 𓏠 𓈖 𓏏 𓈉||the West|[[Immen]](https://dict.leo.org/german-english/Immen)-Tal [[Goth]] : 'Land of Beest/wasps/vest'  
 [[𒍠]] ⇔ 𓂋 𓏠 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side |  
 𒍠   imittu ܝܡܝܢܐ   yammīnâ የመን  yaman Yemen 𓇋𓏠𓈖𓏏𓈉 ( right side west )   ⇔ [[Maat]] ™  
 
-𓆄 𓏏 𓅂 ≈ 𒌓𒋙𒍑 ʷutušuš šamšiᵗ "sunset; the West" Europe #ereb ερεβος غَرْب ḡrb [[𓊿]][[𓅂]]
+𓆄 𓏏 𓅂 ≈ 𒌓𒋙𒍑 ʷutušuš šamšiᵗ "sunset; the West" Europe #ereb ερεβος غَرْب ḡrb [[𓊿]][[𓅂]]  
 
 𓆄 𓏏 𓅂 West < पश्चिम paścima batı බටහිර baṭahira barat अपरा aparā ≠ पूर्व pūrv vostok  
 𓆄 𓏏 𓅂 West vesüd [[bu]]#swt  
@@ -24,12 +24,12 @@
 [[𓊿]] Amun #IMNT immense “west”  
 [[𓅆]] Greif غَرْب ḡrb غُرَاب ḡurāb Rabe [[big]]  
 [[𓅆]] غَرْب gharb “west” qərb ... ⇔  ערובה ʿrōbā Europe  
-[[𓅆]] غَرْب gharb <> 𒆏 GÚB 𓎼𓃀𓅡 GAB₂ "left arm"
+[[𓅆]] غَرْب gharb ⇔ 𒆏 GÚB 𓎼𓃀𓅡 GAB₂ "left arm"  
 
-𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ Yemen (West of Mesopotamia, Susa, Elam … )
+𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ Yemen (West of Mesopotamia, Susa, Elam … )  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
-𓇋 𓏠 𓈖 𓅆 | Amun | ⇔ [[amen]] (right!) Oh Jemine / Herr Jemine < o Jesu Domine
+𓇋 𓏠 𓈖 𓅆 | Amun | ⇔ [[amen]] (right!) Oh Jemine / Herr Jemine < o Jesu Domine  
 
 𓆄𓅱𓏏𓁸||feather| 𓆄v𓅱t𓏏3[[𓁸]] vs shoot [[𓄝]] ⇔ Scots  
 𓆄 𓏏 𓏤 feather 𓆄 𓅱 𓏏 𓆃  
@@ -40,7 +40,7 @@
 [[𓋀]]𓏏 𓆅Fe+𓋴S+𓏏T > West < rav𓇳set > (r)occid  
 [[𓋅]]  
 
-𓃀 𓈖 𓅣 •bimenst > [[Venus]]t 𐏓𒐊 #imnu yemen [[right]] [[west]] vs [[east]] •Femnust?
+𓃀 𓈖 𓅣 •bimenst > [[Venus]]t 𐏓𒐊 #imnu yemen [[right]] [[west]] vs [[east]] •Femnust?  
 
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐏓𒐊 #imnu 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
@@ -121,12 +121,12 @@ The modern connotations of 'Lybians' have little to do with the Egyptian [[ethno
 [[𒌓]][[𒋙]] erebu, “to set, occident, west” (Akkadian)  
 𐤏𐤓𐤁 ʿereb Abend vs Arab!  
 
-# West = Death
+# West = Death  
 [[𓊿]] ምዕራብ məʿrab מערבא ma‘rbā  
 мағриб (tg) (maġrib) => Magreb  
 மேற்கு (ta) (mēṟku) ⇔ [[Merkur]] [[Amerika]]  
 **[[Mark]]** > [[Malik]]  
-𓌻  𓂋  𓅱  𓈉  desert  "Mauretania" Land of the dead <> 𓏱 
+𓌻  𓂋  𓅱  𓈉  desert  "Mauretania" Land of the dead ⇔ 𓏱  
 
 
 ⇔ Gerber, guard?  
@@ -140,8 +140,8 @@ vakarai
 
 ii 2 𒂷𒆠   𒃲𒎌   𒃻 𒍢𒌨 𒌋 𒅆𒆷𒀭  
 ii 2 mal-ki GAL.MEŠ šá ṣi-taš u ši-la-an  
-ii 2 maliki große   šá ☼𓊢east u. sol☼layn 
-ii 2 great rulers from east and west
+ii 2 maliki große   šá ☼𓊢east u. sol☼layn  
+ii 2 great rulers from east and west  
 
 
 

@@ -1,4 +1,4 @@
-# 𓅾 fear
+# 𓅾 fear  
 
 Very fluent R⇔L peur⇔pale forms:  
 
@@ -26,7 +26,7 @@ Very fluent R⇔L peur⇔pale forms:
 𒁍𒈛𒌅 	pu-ruḫ-tu •Flucht < •Furcht  
 𒁍𒈛𒌅 	fear(someness) ⇔ beast 𒁍𒇻 	•puᵏ-ru  
 
-# •GVR
+# •GVR  
 𒅆  ҡурҡыу qurqïw “fear”  
 
 𓋴 𓂋 𓅾 Graus <  
@@ -36,9 +36,9 @@ Very fluent R⇔L peur⇔pale forms:
 𓋴 𓂋 𓅾 кхера   qērə  
 𓋴 𓂋 𓅾 tsoro @ Hausa +++  
 
-𓋴 𓂋 𓅾 შიში šiši “Schiss” (vulgar)  (𓂋 𓅾 'os vulgar latin)
+𓋴 𓂋 𓅾 შიში šiši “Schiss” (vulgar)  (𓂋 𓅾 'os vulgar latin)  
 
-# horror
+# horror  
 
 𒄯 𒁀 𒋗 ḫur-ba-šu | [[horror]] fear  
 𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost  
@@ -46,12 +46,12 @@ Very fluent R⇔L peur⇔pale forms:
 𒄯 𒁀 𒋗 	ˢḫur-ba-šu  | 𓋴 𓂋 𓅾 | fear  
 𒄯 𒁀 𒋗 	ᵍḫur-ba-šu  | 𓋴 𓂋 𓅾 | Graus  
 
-# Terror
+# Terror  
 𓎛 𓁷 𓂋 ḫair-ob-arse | ha.fear / horror / terror / dread  
 
 𐎫𐎼𐎿𐎫𐎡𐎹 (t-r-s-t-i-y /tạrsatiy/)  
 
-𒋼 TE teĝ₃ •tergh in 𒉆𒋼 sy•tergh  страх strax страх strah sy•teʳᵒ terror [[fear]]
+𒋼 TE teĝ₃ •tergh in 𒉆𒋼 sy•tergh  страх strax страх strah sy•teʳᵒ terror [[fear]]  
 
 𓅾 𓏏 𓏤 	тæрсын tærsyn	tearse dread  ⇔ 𓅂 𓄛  
 

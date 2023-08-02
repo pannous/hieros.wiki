@@ -2,18 +2,18 @@
 
 𔕊 #throne 𐙪 ⇔ 𓇯 𔕒 𔕓 𔕋𔕌𔕍𔕎  ?  
 
-𐀵 𐀜 𐀤 toʳno(qe)  θόρνος (>θρόνος) throne, chair
+𐀵 𐀜 𐀤 toʳno(qe)  θόρνος (>θρόνος) throne, chair  
 
-𒇯 DU₆ dais TI throne 𔖕 𔖔 𔑢 𓊌 #di'u 𒀭
+𒇯 DU₆ dais TI throne 𔖕 𔖔 𔑢 𓊌 #di'u 𒀭  
 
 𓊨 𓏏 𓉐 | seat, throne, place, grounds (of house), department, office, storehouse, position, rank of official |  
 𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy ( 𓈎 TAR ⋍ QAR 𓏘 )  
 
-𒍝 thetraᵒⁿ ṣa wie si 四  𓀺 seat Stuhl стул 𓀻 in 𒄑𒄖𒍝 GUʳZA chaisse/seat/[[throne]]
+𒍝 thetraᵒⁿ ṣa wie si 四  𓀺 seat Stuhl стул 𓀻 in 𒄑𒄖𒍝 GUʳZA chaisse/seat/[[throne]]  
 
 [[𓏘]] QAR ⋍ [[𓈎]] TAR  
 [[𒆪]] KUR ≠ [[𒂉]] DUR ⚠️  
-[[𓈍]] #xaʳ 𓏏·𜐟 <> throne
+[[𓈍]] #xaʳ 𓏏·𜐟 ⇔ throne  
 [[𓈍]] crown [[𓎝]] ≠ throne 𓈍 ≈ 𓏏·𜐟 [[𓊩]] 𒄑𒆪  tânj tâj taç تاج tag tiara כ־ת־ר k-t-r kéter, “crown”  
 [[𓈍]] הִכְתִּיר hikhtír synthesis  
 
@@ -28,7 +28,7 @@
 
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ 𐤊𐤎𐤀 ksʾ **[[chair]]**s kyrios [[𓋞]]  
-𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kursəyā כורסיא  कुर्सी kursī كُرْسِيّ καρέκλα karékla 𓊭 qrsw 
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kursəyā כורסיא  कुर्सी kursī كُرْسِيّ καρέκλα karékla 𓊭 qrsw  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑𒄖𒍝 kussī  
 𒀀𒄖 a-gu KURᵒⁿ “crown” [[𓈍]]  
 

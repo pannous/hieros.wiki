@@ -1,10 +1,10 @@
-# Pharaoh
+# Pharaoh  
 
 [[𓉐]][[𓉻]] mighty house  
 
-𔔓 𐜯 por-aha 𐘇 𐀀 𔘭 [[axe]] 
+𔔓 𐜯 por-aha 𐘇 𐀀 𔘭 [[axe]]  
 
-𒁈 BÁRA [[Führer]] <> [[pro]]… portar приводи́ть privodítʹ привести́ privestí
+𒁈 BÁRA [[Führer]] ⇔ [[pro]]… portar приводи́ть privodítʹ привести́ privestí  
 
 !()[https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Demotic-character-pr-%EA%9C%A5%EA%9C%A3.png/40px-Demotic-character-pr-%EA%9C%A5%EA%9C%A3.png]  
 

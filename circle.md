@@ -1,22 +1,22 @@
-# circle  ח-ג-ג chag ⇔ cruise course 𒆕 cycle [[go]]
+# circle  ח-ג-ג chag ⇔ cruise course 𒆕 cycle [[go]]  
 
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 •pasharad [[π]]"circle" ⇔ [[9]] new  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 •paćrad [[𓐍]] kraḍ Kreis >  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 ବୃତ୍ତ bruttô বৃত্ত britt porowhita پرهون parhun 𓍲 𓈖 𓏌 𓅱 𓍶 "circle"  
 
 
-𒊹 ŠAR₂ ǦEOR Geo® Georbis 𓎟² Γη  Γῆ Gêᵒⁿ kiššatum (“totality, world”) 
+𒊹 ŠAR₂ ǦEOR Geo® Georbis 𓎟² Γη  Γῆ Gêᵒⁿ kiššatum (“totality, world”)  
 
-[[𓃉]] [[𓋪]] [[𓐍]] [[𓍶]] [[𓊖]] [[𓏖]] [[𓏗]] [[𓇵]] 
+[[𓃉]] [[𓋪]] [[𓐍]] [[𓍶]] [[𓊖]] [[𓏖]] [[𓏗]] [[𓇵]]  
 
-𓂂 qurt 𓈎 𓂋 𓏏 𓂂 carved cavity 𒋛 𒇂 𒇄
+𓂂 qurt 𓈎 𓂋 𓏏 𓂂 carved cavity 𒋛 𒇂 𒇄  
 
 𓃉 𓋪 ⲕⲣⲓⲕⲟⲥ κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos, “ring” (ri/ri swap)  
 𓃉 𓋪 Kreis *(s)ker- “to bend, turn” *ᵏwreyt- “to turn” ⇔ [[wend]] [[bend]]  
 𓃉 𓋪 قُرْص qurṣ circle “disk” Kugel “pill” (plural أَقْرَاص ʾaqrāṣ) @ Arabic!  
 "no evidence that it might be borrowed." https://en.wiktionary.org/wiki/%D9%82_%D8%B1_%D8%B5#Arabic  
 
-ⲕⲟⲗⲗⲁⲣⲓⲟⲛ collar ring
+ⲕⲟⲗⲗⲁⲣⲓⲟⲛ collar ring  
 
 
 vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
@@ -29,7 +29,7 @@ stone circles :
 [[𒆠]] KIᵒ Geo "earth" 𓊖 Γη  Γῆ Gêᵒⁿ  
 [[𒄯]] 𒄯𒎌 ḪAR.MEŠ ḫarness "rings" "bracelets"  
 [[𒄥]] GUR gyro #târuⁿ turn, churn, return, bend, wrap, twist, [[wind]] 𓈎𓂋𓊡  kiertää torque στρέφω stréphō  
-[[𒃸]] kar₂ in 𒉎𒃸𒃸  ni₂kar₂kar₂ encircle, circle around
+[[𒃸]] kar₂ in 𒉎𒃸𒃸  ni₂kar₂kar₂ encircle, circle around  
 
 [[𓏹]] circle grad (degree)  
 
@@ -42,8 +42,8 @@ stone circles :
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | ᵞrondo Rondel Runde round > rad  
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | corona 𓇳  
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | [[𓍶]] Schnur Schnörkel  
-𓍲 𓈖 𓏌 𓅱 𓍶 | circle | σύνορα sýnora Grenze "border"
-𓍲 𓈖 𓏌 𓅱 𓍶 | circle | саңар snare сангар sangar Senkel "hole" 𓍶 𓋪
+𓍲 𓈖 𓏌 𓅱 𓍶 | circle | σύνορα sýnora Grenze "border"  
+𓍲 𓈖 𓏌 𓅱 𓍶 | circle | саңар snare сангар sangar Senkel "hole" 𓍶 𓋪  
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | ⇔ Schnecke 𓋹 𓈖 𓐍  
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | šumutu 𒃵 𒌓  
 
@@ -52,10 +52,10 @@ stone circles :
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 𓊪 𓏲 𓋹 𓈖 𓐍 •paćrad who ˢank "Life is a circle"  
 
 
-# circus
-𓂧𓂋𓄛 kiri₃ @ circus
-𓂧𓂋𓄛 kiri₃ (Tiere) in 𒅗𒆪 kiri₃dab₅ 𒅗𒁳   giri₁₇dab animal driver ( 𒆪 DAB dieb 𒁳 DʳB  [[drive]] )
-khero > [[hero]]
+# circus  
+𓂧𓂋𓄛 kiri₃ @ circus  
+𓂧𓂋𓄛 kiri₃ (Tiere) in 𒅗𒆪 kiri₃dab₅ 𒅗𒁳   giri₁₇dab animal driver ( 𒆪 DAB dieb 𒁳 DʳB  [[drive]] )  
+khero > [[hero]]  
 
 Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus “curve”.  
 Excessive PIE root *(s)ker “to cut” carve scar scrap scrape  
@@ -65,24 +65,24 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 כ־ר־ך k-r-kh strudel, at sign (the symbol @) kraken क्रॅकन krĕkan кра́кен kráken  
 כָּרַךְ “to tie up, to warp, to bind” ⇔ kraken *krankaz (“crooked”)  
 
-# sphere
+# sphere  
 𒊹 σφαῖρα sphaîra სფერო spero сфе́ра sféra  sfære  
-𒊹 ŠAR₂
-𒊹 шар şar 
-⚫ كُرَة kura کره kore
-⚫ kürə 
-⚫ krogla Kugel 
-⚫ गोला golā گولا golā kule গোলক gōlok 
-⚫ glob globe
-⚫ គោល kool
-⚫ calabash Kürbis 
-⚫ כַּדּוּר kadúr ka'ur?
-⚫ գունդ gund •Gerund
-⚫ ᵍorbis ᵍurbis 
-⚫ gömb ?
-⚫ گوی guy <> Geo [[𒆠]] KIᵒ Γη  Γῆ Geo 𓊖
+𒊹 ŠAR₂  
+𒊹 шар şar  
+⚫ كُرَة kura کره kore  
+⚫ kürə  
+⚫ krogla Kugel  
+⚫ गोला golā گولا golā kule গোলক gōlok  
+⚫ glob globe  
+⚫ គោល kool  
+⚫ calabash Kürbis  
+⚫ כַּדּוּר kadúr ka'ur?  
+⚫ գունդ gund •Gerund  
+⚫ ᵍorbis ᵍurbis  
+⚫ gömb ?  
+⚫ گوی guy ⇔ Geo [[𒆠]] KIᵒ Γη  Γῆ Geo 𓊖  
 
-# full circle 𓐍 ◍ ● 𒊹 ⚫ ⚪ “disk”
+# full circle 𓐍 ◍ ● 𒊹 ⚫ ⚪ “disk”  
 
 English often confuses the outer circle with the "filled inner circle" aka "disk"  
 
@@ -90,7 +90,7 @@ Resulting in Unicode abcesses like
 0x25CB  9675  WHITE CIRCLE  ○  
 0x25CF  9679  BLACK CIRCLE  ●  (makes no sense in dark mode or with font colors)  
 
-𒅗𒊹𒊹 "discuss" rhebus pun! inim šar₂šar₂ #amātu šutābulu 
+𒅗𒊹𒊹 "discuss" rhebus pun! inim šar₂šar₂ #amātu šutābulu  
 
 δισκάριο diskário ≈ 2-circle !?  
 चक्र cakra चक्का cakkā  
@@ -103,37 +103,37 @@ Estonian: ketas
 Kreisscheibe Kreisfläche  
 PIE *kʷékʷlos •kʷérkʷr  
 
-# "Kugel" filled sphere (bulb ball)
-🪩 🏐 ⚾ ⚽ 🎾 🥎 🏀 🏈 🏉 🏏 🎈 🏑 🏓 🔮 🖲 🍙 💬 💭 💡
+# "Kugel" filled sphere (bulb ball)  
+🪩 🏐 ⚾ ⚽ 🎾 🥎 🏀 🏈 🏉 🏏 🎈 🏑 🏓 🔮 🖲 🍙 💬 💭 💡  
 
 
-𒉢 šir ша́рик šárik ბოლქვი bolkvi ബൾബ് baḷbŭ bulbo bulb 泡 pāoˡ βολβός bolbós volvós "bulb, balls"
-𒉢 šir зирх zirx zirχ 𓌨 𓂋 𓅱 ყვერი q̇veri чуурга çuurga "testicle" < testa “pot, shell” таш taş "stoneˢ" 
-𒉢 šir ша́рик šárik սոխուկ soxuk կոճղեզ kočłez कन्द kanda кӏэнкӏэ kʼɛnkʼɛ күкәй kükäy Kugeln
+𒉢 šir ша́рик šárik ბოლქვი bolkvi ബൾബ് baḷbŭ bulbo bulb 泡 pāoˡ βολβός bolbós volvós "bulb, balls"  
+𒉢 šir зирх zirx zirχ 𓌨 𓂋 𓅱 ყვერი q̇veri чуурга çuurga "testicle" < testa “pot, shell” таш taş "stoneˢ"  
+𒉢 šir ша́рик šárik սոխուկ soxuk կոճղեզ kočłez कन्द kanda кӏэнкӏэ kʼɛnkʼɛ күкәй kükäy Kugeln  
 
-𒉢 šir [[dual]] బుడ్డి buḍḍi بَيْضَة bayḍa មើម məəm Zwiebel Zwei-Ball [[bi]] <> pot
+𒉢 šir [[dual]] బుడ్డి buḍḍi بَيْضَة bayḍa មើម məəm Zwiebel Zwei-Ball [[bi]] ⇔ pot  
 
-# full whole vs hole :
+# full whole vs hole :  
 
-## 𒆠 [[Kuhle]] hollow hole
-𓏘 𓂋 𓂋 𓏏 𓋪 crevice, hole
-𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त garta गर्त gorto গর্ত "hole" court cord कृत् kṛt [[cut]]
-𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त חור \ חֹר khor gavrã حُفْرة ḥufra حرق ḥarʾ ⲭⲟⲗ چاڵ çall "hole"
-𓏘 𓂋 𓂋 𓏏 𓋪 дира dira "hole"
-𓏘 𓂋 𓂋 𓏏 𓋪 соҡор soqor "hole" 
-𓏘 𓂋 𓂋 𓏏 𓋪 𒆠𒅔𒁯 kindar kiʳin-dar •krinder 𓌨 𓂋 [[ground]] 𒆠𒁴 KIʳtim "netherworld"
+## 𒆠 [[Kuhle]] hollow hole  
+𓏘 𓂋 𓂋 𓏏 𓋪 crevice, hole  
+𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त garta गर्त gorto গর্ত "hole" court cord कृत् kṛt [[cut]]  
+𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त חור \ חֹר khor gavrã حُفْرة ḥufra حرق ḥarʾ ⲭⲟⲗ چاڵ çall "hole"  
+𓏘 𓂋 𓂋 𓏏 𓋪 дира dira "hole"  
+𓏘 𓂋 𓂋 𓏏 𓋪 соҡор soqor "hole"  
+𓏘 𓂋 𓂋 𓏏 𓋪 𒆠𒅔𒁯 kindar kiʳin-dar •krinder 𓌨 𓂋 [[ground]] 𒆠𒁴 KIʳtim "netherworld"  
 
-𓍲 𓈖 𓏌 𓅱 𓍶 | circle | саңар snare сангар sangar "hole" 
-𓍲 𓈖 𓏌 𓅱 𓍶 | circle | гъуанэ ğʷanɛ "hole"
-𓍲 𓈖 𓏌 𓅱 𓍶 | circle | անցք ancʿkʿ "hole"
+𓍲 𓈖 𓏌 𓅱 𓍶 | circle | саңар snare сангар sangar "hole"  
+𓍲 𓈖 𓏌 𓅱 𓍶 | circle | гъуанэ ğʷanɛ "hole"  
+𓍲 𓈖 𓏌 𓅱 𓍶 | circle | անցք ancʿkʿ "hole"  
 
-# hole ≈ hollow
-𓏘 𓂋 𓂋 𓏏 𓋪 gryden creux ღრუ ɣru κοιλότητα koilótita 
-𓏘 𓂋 𓂋 𓋪 • коруба koruba grop <> [[Korb]] grab grave каве́рна kavérna >> caivanca <> cave vaco vacuum 
+# hole ≈ hollow  
+𓏘 𓂋 𓂋 𓏏 𓋪 gryden creux ღრუ ɣru κοιλότητα koilótita  
+𓏘 𓂋 𓂋 𓋪 • коруба koruba grop ⇔ [[Korb]] grab grave каве́рна kavérna >> caivanca ⇔ cave vaco vacuum  
 
-## half circle 𓋪 𓍶 𓈍
-𓈍 crown 𓁹𓈖𓈍 ⲓⲣⲓ ⲛ ⲭⲗⲟⲙ make a crown, circle
-𓐍 𓂝 𓈍 ⲭⲗⲟⲙ, ϯⲭⲗⲟⲙ
+## half circle 𓋪 𓍶 𓈍  
+𓈍 crown 𓁹𓈖𓈍 ⲓⲣⲓ ⲛ ⲭⲗⲟⲙ make a crown, circle  
+𓐍 𓂝 𓈍 ⲭⲗⲟⲙ, ϯⲭⲗⲟⲙ  
 
 𓍲 𓈖 𓏌 𓍶 | circle | עיגול ᵍigúl (𓈖 L !)  
 𓍲 𓈖 𓏌 𓍶 | *Kranz |  
@@ -144,30 +144,30 @@ PIE *kʷékʷlos •kʷérkʷr
 𓈙 𓈖 𓍶 | ring | <?> σύνορο sýnoro = border [[syn]][[𓍯]] 𓎼 𓋴 𓐛 𓏤  
 
 
-# Geo 𒆠 KIᵒ Gaia  Γῆ Gêᵒⁿ Geon
-𒆠𒅔𒁺 ki-in-du kindu  earth 𓊖 𓈋 𓇾 𓈉
-𒆠𒅔𒁯 kiʳin-dar kindar [[ground]] hole, crevice 
+# Geo 𒆠 KIᵒ Gaia  Γῆ Gêᵒⁿ Geon  
+𒆠𒅔𒁺 ki-in-du kindu  earth 𓊖 𓈋 𓇾 𓈉  
+𒆠𒅔𒁯 kiʳin-dar kindar [[ground]] hole, crevice  
 
-𒆠 KIᵒ Geo "earth" 𓊖 𓈋 𓇾 𓈉 land …
-𒆠 KIᵒ Gaia in 𒆠𒁺  kiᵒreⁿ կայարան kayaran > gare "station" 
-𒊹 ŠAR₂ ǦEOR Geo® kiššatum (“totality, world”) 
-♁ Gaia ⋍ geo ⋍ gu古gǔ ⋍ ge ⋍ ki
+𒆠 KIᵒ Geo "earth" 𓊖 𓈋 𓇾 𓈉 land …  
+𒆠 KIᵒ Gaia in 𒆠𒁺  kiᵒreⁿ կայարան kayaran > gare "station"  
+𒊹 ŠAR₂ ǦEOR Geo® kiššatum (“totality, world”)  
+♁ Gaia ⋍ geo ⋍ gu古gǔ ⋍ ge ⋍ ki  
 
-## krumm krümm [[worm]] Gewürm
+## krumm krümm [[worm]] Gewürm  
 𓐍 𓆼 𓄿 𓅓 𓂢  bend (arm in respect), bow down  
 𓎡 𓋴 𓎡 𓋴 𓀁 | bend |  
 𓎡 𓄿 𓂓 𓏤 𓆙 karka ⇔ ҡорт qort ʋɔɾtʰ  KAR™ qurd キキㇼ kikir krimb  
 
-𒄰 𒄰𒈠𒌅  kam-kam-ma-tu "ring"  √cycle 
-𒄰𒄰𒈠𒌈  kam-kam-ma-tum "ring"  doubling
+𒄰 𒄰𒈠𒌅  kam-kam-ma-tu "ring"  √cycle  
+𒄰𒄰𒈠𒌈  kam-kam-ma-tum "ring"  doubling  
 
 𓍬 ᴷWRK/ᴷWND < 𓏲 WR/WN  
 
-## ⲭⲗⲟⲙ [[crown]] / circle
+## ⲭⲗⲟⲙ [[crown]] / circle  
 ⲓⲣⲓ ⲛ ⲭⲗⲟⲙ   make a crown, circle  
 ⲭⲗⲟⲗ ⳼ ⲕⲉⲗⲱⲗ - ⲥⲩⲣⲗⲓⲛⲍ ϩⲁⲓⲣ.ⲭⲗⲟⲙ    m. crown, wreath  
 
-## circle
+## circle  
 စကြာ ca.kra chakra  
 چرخ čarx  
 𐫝𐫍𐫡 čahr (char⇔Schnörkel!)  
@@ -197,7 +197,7 @@ dçyrgl > •dçyngl > dongle
 ديرة dayira dairəⁿ > turn đường tròn  
 dāyrá دايره | rudè, rudi Rad [[reverse]]  
 
-# churn ⇔ turn ⇔ travel through
+# churn ⇔ turn ⇔ travel through  
 د و ر d-ov-r  √tour circling  دَائِرَة dāʾira “circle” track … … …  
 د و ل d-ov-ł 𓈋 dual:alternate دَالَ dāla:rotate  
 𒆪𒆪 durunaₓ  drehen turn √circle (𒆪𒆪 ku.ku)  
@@ -211,18 +211,18 @@ circle > Kugel
 
 𓋴 𓄲 𓂋 𓂻 | cause to circulate| circle ⇔ 𓋴 𓄲 𓂋 +++  
 
-# curve
+# curve  
 [[𓏘]] curve Kerbe ⇔ [[carve]]  
 [[𓎼]] ?  
 
-# circular object
+# circular object  
 круг kruh  
 кръг krǎg ⇔ Krug, Kreis  
 circolo (it) m, cerchio  
 çember ⇔ chamber (old house form)  
 𐀤-𐀫 qe-ro   bracelet  
 
-# curl cwrl : quirl
+# curl cwrl : quirl  
 𓌗 [[cord]] ⇔ Garn > yarn  
 [[𓎛]] hernia  
 𓎛 *kert- “to weave, twist together”  
@@ -232,12 +232,12 @@ completly eroded letter:
 curl > [𓏲](𓏲) wrl > wr > w [𓍢](𓍢) > و w/v/u > vowel e  
 
 
-# [[churn]]
+# [[churn]]  
 
 𓍱 | GN/GrN | [[Garn]] 𓍱 ⋍ corn 𓌽  
 𓍲 | XrN=Rin(d) | 𓍲 CHrN churn ⋍ Corn/Grain 𓍱γ 𓂋 𓎫  
 
-# round 𓂋 𓎫 •Gerundung  𓐍𓈖𓂧
+# round 𓂋 𓎫 •Gerundung  𓐍𓈖𓂧  
 [[𒊒]] round radians 𓏹  
 గుండ్రని guṇḍrani  
 գնդաձև gndajew  
@@ -275,7 +275,7 @@ tròn ⇔ [[turn]] > tundhu tondo tunnu  << deep root
 둥근 dunggeun ⇔ 𓂓𓂓𓌨𓌨[[𓊖]][[𓊖]] Kerker = dungeon  
 •GWN > 圆 yuán  
 
-# round (no sharp angles)
+# round (no sharp angles)  
 غونډ (ps) (ǧunḍ), ګرد (gërd)  
 kulatý glatt  
 cruinn, crom  
@@ -286,7 +286,7 @@ rotondo (plump)
 գուլ    ɡul (blunt)  
 χείρ ձեռք ձɛrkʰ chirog 𓂧 ⇔ 𓐍𓈖𓂧 (round/flat hand)  
 
-# round (complete)
+# round (complete)  
 regolare regular rōnaki  
 rund  
 cruinn  
@@ -298,7 +298,7 @@ mayogl מעוגל  = arrondi
 yuvarlak  
 
 
-# Ring
+# Ring  
 [[𒉭]] RÍN ⇔ (eye)rings?  
 𓐍 [[kur]] 고리 gori karika gyűrű évgyűrű kör cringe 𓐍𓈖 hring riņķis  
 𓐍 [[kur]] •kurgan кру̑г Krug gear year jar Jahr  
@@ -313,7 +313,7 @@ yuvarlak
 
 𓐍 𓋴 𓋞  KU₃ʳGI χρῡσός khrūsós 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" ⇔ [[kreis]] 𓐍 𓋴  
 
-# course (circular round)
+# course (circular round)  
 𒁽 kaku √circle courir "run"  
 𒁽𒁽 GIR₅ giro  
 kierros  
@@ -323,20 +323,20 @@ cricket (or alternatively, grasshopper) ⇔ stapel
 
 𓐍 𓊪 𓂻  kar'βαίν 𐍈𐌰𐌹𐍂𐌱𐌰𐌽 caravan 𐎣𐎠𐎼 •Kurfahren ⇔ [[safari]]  (travel)  
 
-# ≠ curse
+# ≠ curse  
 𓍲 𓈖 𓏮 𓀁 | curse | shun? ⇔ schimpfen  
 𓈎 𓂋 𓋴 𓌟 𓀄 | burial | curse™  
 𓎡 𓋴 𓎡 𓋴 𓀁 | bend | cursed:curved ϥⲉⲛⲧ worm ⲁⲕⲓⲛⲟⲥ ⲁⲯⲓⲛ  
 𓊹 𓌨 | curse  
 
-# [[ground]]
+# [[ground]]  
 
 𓈎 𓄿 𓇋 𓇋 𓏏 𓈇 𓏤 | high ground, arable land |  
 𓄤 𓂋 𓅱 | ground level, base | [[zero]](un)ᵈᵉ > ground :  
 𓐍 𓈖 𓏏 𓈙 𓂉 𓈘 | orchard ? | ground ⋍ green garden  
 [[𓌨]] 𓂋 𓅱 𓈇 𓏤  
 
-# Out of tree words:
+# Out of tree words:  
 𓎫 مندل mandal ⇔ מַעְגָּל ma'agál mandel  
 
 [[kur]] vs square [[karo]]  [[𒄯]] [[𒆠]] [[𒆸]] [[口]] kǒu  
@@ -403,9 +403,9 @@ Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning w
 خرچنگ xarčang, “crab”  
 カニ kani 蟹 かに kani cancer < granchio < *kankros *karkros [[circle]] ⇔ таңқышаян (tañqışayan)  
 
-# grovel
-𒆸 kir₃ grovel 𓊌 stone (vs square !)
-𒄯 ḪAR քար kʿar kʰɑɾ ढुंगा kerre ქვა kva ကျောက် kyau' quartz chert "stone"
+# grovel  
+𒆸 kir₃ grovel 𓊌 stone (vs square !)  
+𒄯 ḪAR քար kʿar kʰɑɾ ढुंगा kerre ქვა kva ကျောက် kyau' quartz chert "stone"  
 PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
 
 [[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE *gʰel  
@@ -415,7 +415,7 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 
  *gʰel “round, spherical, stone”  
 
-# Korb
+# Korb  
 𓐍 𓎡 𓇥 𓎦  
 
 𒄒𒉺𒌅   kip-pa-tu kippatu •kirbaith  
@@ -436,7 +436,7 @@ PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof
 𓄲 𓈖 𓂻 | go round (a place), travel round (a region), encircle (with) | Törn  
 𓄷 𓈖 𓂻 | go round (a place), travel round (a region) |  
 
-# out of line readings:
+# out of line readings:  
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | پرهون parhun  
 
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳  𓊪 𓏲  𓋹 𓈖 𓐍 •paćrad who ˢank "Life is a circle"  
@@ -463,14 +463,14 @@ twist torzió torque astorcu storcu στρίβω strívo strangle csavar סוב�
 
 𒄬 ḪAL < 𒄬𒄬 kullern  
 
-𒄒 ≈ 𒆜 KAS ≈ haš in [[fruit]]:
-[[𒈢]] hašhur 𒈢  #hašhûru ܚܙܘܪܐ ḥazzūrā "apple, marble, ball" "Kugel" [[circle]] < 𒄭𒂗𒍪𒊒 /ḫinzūru/ 
+𒄒 ≈ 𒆜 KAS ≈ haš in [[fruit]]:  
+[[𒈢]] hašhur 𒈢  #hašhûru ܚܙܘܪܐ ḥazzūrā "apple, marble, ball" "Kugel" [[circle]] < 𒄭𒂗𒍪𒊒 /ḫinzūru/  
 
 
-[[𒄥]] gur "curve" => gyro #kanāšu; kanānu; kapāpu; qadādu
-𒄥 gurgur 𒌆𒋗𒄥𒊏 tug₂ šu-gur-ra šuʳgura sarıq šgura цюрба́н cjurbán "turban"
+[[𒄥]] gur "curve" => gyro #kanāšu; kanānu; kapāpu; qadādu  
+𒄥 gurgur 𒌆𒋗𒄥𒊏 tug₂ šu-gur-ra šuʳgura sarıq šgura цюрба́н cjurbán "turban"  
 
-𓍇 𓈖 𓏌 𓏲 Schnur шнур šnur šňůra 绳 shéng 𓈖 𓍇 𓏌 𓏲 𓎛 ⲛⲟϩ noh 縄 なわ nawa "rope"
+𓍇 𓈖 𓏌 𓏲 Schnur шнур šnur šňůra 绳 shéng 𓈖 𓍇 𓏌 𓏲 𓎛 ⲛⲟϩ noh 縄 なわ nawa "rope"  
 
-𓏲 spiral ≈ sphere  𐀒𐀑𐀩𐀊  ko-ki-re-ja κολχιρεία "spiral"
+𓏲 spiral ≈ sphere  𐀒𐀑𐀩𐀊  ko-ki-re-ja κολχιρεία "spiral"  
 

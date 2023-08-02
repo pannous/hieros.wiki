@@ -29,8 +29,8 @@ Linear-A sign list 2023 | Linear-B after devider  :
 𐙼 𐚲 𐜶 𐙄 𐙀 𐙱 𐚖 𐚹 𐚺 𐚻 𐚼 𐘫 | 𐀢 𐁂 𐂋 𐂊 𐃶 𐂄 𐂅 𐂃 𐂂 𐂠 𐁙 𐁉  
 𐘆 𐛈 𐛉 𐛊 𐛋 𐘋 𐘕 𐘖 𐛂 𐛖 𐘏 𐘑 𐚽 𐘐 𐘒 𐘓 𐘔 𐚾 𐛯 | 𐁒 𐂉 𐂍 𐀥 𐂇 𐂈 𐂆 𐀘 𐂌 𐀕 𐀄  
 𐙒  𐝤  𐜃  𐜄   𐜅   𐜆  | 𐂻 𐂮 𐂯 𐂭 𐂢 𐃜 𐂣 𓉺 𐁇 𐃒 𐂞 𐁋 𐁍  
-𐙻  𐚑  𐚟 𐜤 𐙶  𐚐 𐙾 𐚆  ??? | 𐁝 𐁛 𐁊 𐂤 𐂚 𐀜 𐀓 𐃐 𐂲 𐂔  𐃅 𐃕  𐃵 𐂶  𐃖 𐂘 𐂙 𐃚 𐃺 𐂼 𐃝 𐂟  𐂿 𐃌 𐃍 𐃎  𐂝  𐂽 𐂥 𐃧 𐃷 𐂷 
-𐝃 𐙽 𐘭 𐝅 𐛴 𐛵 𐛶 |
+𐙻  𐚑  𐚟 𐜤 𐙶  𐚐 𐙾 𐚆  ??? | 𐁝 𐁛 𐁊 𐂤 𐂚 𐀜 𐀓 𐃐 𐂲 𐂔  𐃅 𐃕  𐃵 𐂶  𐃖 𐂘 𐂙 𐃚 𐃺 𐂼 𐃝 𐂟  𐂿 𐃌 𐃍 𐃎  𐂝  𐂽 𐂥 𐃧 𐃷 𐂷  
+𐝃 𐙽 𐘭 𐝅 𐛴 𐛵 𐛶 |  
 𐝓 𐝂 𐝃 𐝄 𐝅 𐝆 𐝇 𐝈 𐝉 𐝊 𐝋 𐝌 | 𐀸 𐁚 𐂵 𐃔 𐁓 𐁌  
 𐝀 𐝁 𐝒 𐝍 𐝎 𐚶 𐝑 𐚷 𐝏 𐝐  𐝔 𐝕 𐝓 | 𐀞 𐀫  
 
@@ -55,12 +55,12 @@ R- 𐘴 RA 𐘙 RE 𐚌•RI 𐝁𐘁 RO 𐘘 RU    	r- 𐀨 ra 𐀩 re 𐀪 ri 
 S- 𐘞 SA 𐘈 SE 𐘤≈𐙛•SI 𐙰•SO 𐘲 SU    	s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU    	t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
 W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir  	w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
-Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO 𐙀 ZU    		z- 𐀼 za 𐀽 ze 𐀿 zo 𐁙 zu 
+Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO 𐙀 ZU    		z- 𐀼 za 𐀽 ze 𐀿 zo 𐁙 zu  
 
 R/L S/Š P/B series are collapsed W≈V≈F  
 
 
-# Syllabic signs
+# Syllabic signs  
 ( appearing within proper words, but are often ommited in matrix ) :  
 
 𐝥 looks like wavy flag ≈ 𐊥 /r/ @ Carian  
@@ -90,7 +90,7 @@ R/L S/Š P/B series are collapsed W≈V≈F
 prefix and suffix signs are ignored since they may be [[determinant]]s  
 Other signs which do not appear within known words yet but fit the matrix nicely:  
 
-# suggested matches
+# suggested matches  
 
 Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near perfect regardless of the underlying language of Linear-A (possibly some Luwian dialect?), the following resemblances are proposed:  
 
@@ -210,21 +210,21 @@ AEGEAN Numbers:
 
 Numbers  
 
-# Cretian
+# Cretian  
 󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡  
 󲆢 󲆣 󲈲 󲀵 󲀶 󲈸 󲈪 󲈫 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱 󲆛 󲆜 󲆞  
 󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴  󲈭 󲉷 󲆥 󲈾 󲈿 󲊃 󲊄 󲊂  
 
-# Fractions 𓂋 󳚢 󳚣 󳚤 󳚥 󳚦 󳚧 󳚨 󳚩 󳝧 󲀊
-⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞
+# Fractions 𓂋 󳚢 󳚣 󳚤 󳚥 󳚦 󳚧 󳚨 󳚩 󳝧 󲀊  
+⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞  
 
-𐝐  𐝃 𐙽 𐘭 𐝅 in 𐛴 𐛵 𐛶    
+𐝐  𐝃 𐙽 𐘭 𐝅 in 𐛴 𐛵 𐛶  
 𐝆 1/2  𐝆𐙕 ?  󲉟 󲅈 󲅉 󲍔  
-_ 1/3  ? 
+_ 1/3  ?  
 𐝃 1/4  
-𐝂 1/5 ≠ 𐀸 𐘽
-𐝀 1/6    󲉵 󲆚 
-𐝅 1/7 ?  󲆥 󲈾 󲈿 
+𐝂 1/5 ≠ 𐀸 𐘽  
+𐝀 1/6    󲉵 󲆚  
+𐝅 1/7 ?  󲆥 󲈾 󲈿  
 𐝄 1/8  󲀵 󲀶 󲈲 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱  
 𐝇 1/16  
 𐝕 3/4 ( 1/2 + 1/4 ☑ )  
@@ -261,7 +261,7 @@ On the other hand:
 𐛮 𐙉𐘐 ⇔ 𐘏 𐘑 𐚽 sheep rations?  
 
 
-# Gender
+# Gender  
 𐀥 qi ⋍ 𐘏 QI similar series in Linear B/A orthography  
 𐁒  
 𐘏 𐘑 𐚽 𐘐 see [[gender]]  
@@ -271,7 +271,7 @@ On the other hand:
 𐘖 amar bull 𐘋  ME mäh mun 𒊩 feminine  
 
 
-# Ligatures
+# Ligatures  
 𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴 | 𐘡 𐙛 𐘠𐘂  
 𐘑 𐘏𐘂 qi.pa [[capre]] bull ram  
 𐚽 𐘏𐘤 qi•cow [[capre]] cow ewe  
@@ -367,7 +367,7 @@ consonant series:
 
 𐙘 𐘎 𐜝 𐚙 𐜜 𐙣 	𐙤 	𐙥  
 𐙗 𐜙 	𐜚 𐜛 	𐙨 	𐝦 𐝧 𐚘 𐚈  
-𐙎 •JO 𐙏 •JU yard 𐂸 𐀎 ju 𐙍
+𐙎 •JO 𐙏 •JU yard 𐂸 𐀎 ju 𐙍  
 𐘮 wa ward wanax wohn port 𓊪 𒇥 pool ⇔ abstract!  
 𐜂 𐙎𐘣 WI ⇔ 𐙍 wine  
 𐙍 VIN(yard) vineyard  
@@ -442,7 +442,7 @@ Signs of interest:
 𓂓 𐚂 𐙃 ?  
 𓃀 𐙾 rare 𐚐  
 𐙓 •URU but also as countable/suffix?  
-𐘩 NWA
+𐘩 NWA  
 𓊹 𐚞 𐚆 𓊪 𓃀 rare  
  	𐘧 	 	 	𐘪 	𐘫 	𐘬  
 
@@ -500,7 +500,7 @@ Prefix
 𐘆 DI 𐚸 town circle?  
 𐚞 Pan 𐂚 band? 𐘜 PU ? 𐘪  
 
-# Special
+# Special  
 𐘜 𐘪 𐁕 ⇔ 𐁆	PU2 phish ⋍ Ψ ψ psi  
 
 𐚄 𔔓 	kī₄ court of cobra 𐚄 𓆑 𔔓 𓆓𓆕𓆔𓆘𓇴  
@@ -508,7 +508,7 @@ Prefix
 
 𐘹 TU 𐠮 te 𐂎 ? 𐚙 𐙯 𐘢 𐙊 𐙉 𐘤 𐙭 𐙹 𐚅 𐚇 ?  
 
-# Signs explained
+# Signs explained  
 𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]  
 𐛣  𐙁𐙁 MA.MA  
 𐛢  𐙁𐘘  MA.RU *580  
@@ -516,7 +516,7 @@ Prefix
 
 𐘸 KI 𐀑 ki 𐘍·𐚠 ⇔ 𓋹 𓈖 𓐍  𐘹 TU  
 
-# Speculation
+# Speculation  
 𐘱𐘞 	 JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
 
 𐘁 𐘂 𐘃 𐘄 𐘅 	𐘆 𐘇 𐘈 𐘉 𐘊 𐘋 𐘌 𐘍 𐘎 𐙫  

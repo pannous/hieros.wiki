@@ -1,9 +1,9 @@
 [𓎔](𓎔) [𓇊](𓇊)  
 [[𓇇]]𓆤 HorNeith, Symbol of North  
 
-𒂈 MIR šešig = yoke | mir (mer) [347x] = north 
+𒂈 MIR šešig = yoke | mir (mer) [347x] = north  
 
-𓎔 #mḥ® mnor => norde  <= 𒂈 MIR ☑
+𓎔 #mḥ® mnor => norde  <= 𒂈 MIR ☑  
 𓎔 𓏏 𓅂 𓈇 𓌙 𓀀 𓏥 mḥtj > northerner  
 
 𓋋 Neith 𓋌 MaNeithu  ⇔ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun  
@@ -20,7 +20,7 @@
 𓎔 𓏏 𓏮 𓈇||North|Norter: / Nord / North  
 𓎔 𓏏 𓏮 𓈇||(adj.) northern|  
 
-𓎔 𓎛 𓇇
-𓂧 𓇋 𓇋 𓏏 𓇇 Delta "Lower Egypt"
+𓎔 𓎛 𓇇  
+𓂧 𓇋 𓇋 𓏏 𓇇 Delta "Lower Egypt"  
 
 𓐍 𓂧 𓊛||travel downstream, northwards, flow (of water), North| Kurd?  

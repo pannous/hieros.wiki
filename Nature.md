@@ -32,14 +32,14 @@ Vultures feature _very_ prominently in the iconography of Gobekli Tepe, Çatalh�
 
 
 
-𓇑 el'k ⲛ̀ⲭⲁ article na
-𓇑 𓃀 𓏌 𓊖 | (locality) El Kab | ⲛ̀ⲭⲁⲃ Enkhab Nekheb companion city Nekhen (Hierakonpolis)
+𓇑 el'k ⲛ̀ⲭⲁ article na  
+𓇑 𓃀 𓏌 𓊖 | (locality) El Kab | ⲛ̀ⲭⲁⲃ Enkhab Nekheb companion city Nekhen (Hierakonpolis)  
 𓇑 𓃀 𓏌 𓊖 | (locality) El Kab | Nekheb, with shrine of Nekhbet  
-𓇑 𓃀 𓏌 𓊖 | (locality) El Kab | Kab ur (Kur) Shubur, Eileithyias polis :
-𓇑 𓃀 𓏌 𓏏 | Nekhbet (goddess) | Nekhebit patron of Upper Egypt 𓇗 , Εἰλείθυια Eileithyia Ἐλυσία Elysia 
+𓇑 𓃀 𓏌 𓊖 | (locality) El Kab | Kab ur (Kur) Shubur, Eileithyias polis :  
+𓇑 𓃀 𓏌 𓏏 | Nekhbet (goddess) | Nekhebit patron of Upper Egypt 𓇗 , Εἰλείθυια Eileithyia Ἐλυσία Elysia  
 
-𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 | Nekhbet | •[[necro]]baⁿat
+𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 | Nekhbet | •[[necro]]baⁿat  
 
 𓈖 𓇑 𓇑 𓏏 𓇯  𓇯  󴃙 | lower heaven | [[NATURE]] ⇔ night  
 
-𓊹 ⲛⲟⲩϯ Nout 𓊹𓏏𓂋𓏲𓆱 Nature God / goddess
+𓊹 ⲛⲟⲩϯ Nout 𓊹𓏏𓂋𓏲𓆱 Nature God / goddess  

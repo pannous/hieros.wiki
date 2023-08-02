@@ -1,20 +1,20 @@
-# sheep < [[capre]]
+# sheep < [[capre]]  
 
-𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcwoƒ Schaf 𓃙 
-𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcשoƒ scšoƒ 𓃙 
-𓋴 𓃜 𓃛 | sheep, ram | ǧavre <> [[capre]]
+𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcwoƒ Schaf 𓃙  
+𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcשoƒ scšoƒ 𓃙  
+𓋴 𓃜 𓃛 | sheep, ram | ǧavre ⇔ [[capre]]  
 
-𓊃 𓂋 𓃜 | ram, sheep | [[Syrer]] ?
-𓊃 𓂋 𓃜 | ram, sheep | sarp > Schaf خروف xarūf ☑
-𓊃 𓂋 𓃜 | ram, sheep | crp <> capri كَبْش kabš 
-𓊃 𓂋 𓃜 | ram, sheep | ⲉⲥⲱⲟⲩ eswor 
+𓊃 𓂋 𓃜 | ram, sheep | [[Syrer]] ?  
+𓊃 𓂋 𓃜 | ram, sheep | sarp > Schaf خروف xarūf ☑  
+𓊃 𓂋 𓃜 | ram, sheep | crp ⇔ capri كَبْش kabš  
+𓊃 𓂋 𓃜 | ram, sheep | ⲉⲥⲱⲟⲩ eswor  
 
-# ibex bock
-𓃵 > 𓃲 > 𓃶 > 𓃙
-𓇋 𓁺 | Barbary sheep | 
-𓇋 𓃀 𓏡 𓅱 𓃲  | Barbary sheep | <> ewe
-𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 | Barbary sheep | <> 𓇋 𓃀 𓄫 ibex = 𓈖 𓇋 𓄫 𓅂 
-𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 | Barbary sheep | 𓇋 𓃀 <> Barbary  баӏкӏ bạkʼ
+# ibex bock  
+𓃵 > 𓃲 > 𓃶 > 𓃙  
+𓇋 𓁺 | Barbary sheep |  
+𓇋 𓃀 𓏡 𓅱 𓃲  | Barbary sheep | ⇔ ewe  
+𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 | Barbary sheep | ⇔ 𓇋 𓃀 𓄫 ibex = 𓈖 𓇋 𓄫 𓅂  
+𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 | Barbary sheep | 𓇋 𓃀 ⇔ Barbary  баӏкӏ bạkʼ  
 
 
 
@@ -38,7 +38,7 @@ Since both the -r and the -s in the suffix of kabš/capr are loaded in PIE langu
 𒅆𒉺𒌅 	ši'pa-tu բուրդ burd •peltis capela pile felpa Fell™ fleece  
 𒅆𒉺𒌅 	fleece, sheep wool  
 
-𒍣 𒂊 𒉌 ze-ᶠe-ni Schafen sheep
+𒍣 𒂊 𒉌 ze-ᶠe-ni Schafen sheep  
 
 
 𒇽𒉺𒇻 LU₂.SIPA / 𒉺 𒇻 SIPAD šìp shepherd (ligature)  
@@ -63,7 +63,7 @@ caprice ⇔ surprise rise
 𓊃 𓂋 𓃜||ram, sheep|crp capri sheep? syrer? zyram? serb?  
 𓊃 𓂋 𓃜 ||ram, sheep|zrm the ram syram [[bu]]ram ⇔ бара́н barán  
 
-# ewe
+# ewe  
 𒇇 u3 ewe  
 𐀥	OVIS ávi-  
 𓃛	Vieh eVe  
@@ -75,7 +75,7 @@ caprice ⇔ surprise rise
 
 𓃀 𓅡 𓇋 𓇋 | foot-ewer  
 
-# [[bock]]
+# [[bock]]  
 𒁍𒃵𒌅 	bu-qam-tu  
 𒁍𒃵𒌅 	ewe lamb  
 𒁍 buᵏ 𒂊𒁍 	e-pu to bake  
@@ -108,7 +108,7 @@ Punic: 𐤔 s (sheep)
 
 𒊑 𒂍𒌝 re'ûm, “to pasture” «roam»  رَاعِي rāʿī “herdsman” רֹעֶה roʿɛ̂ “herdsman”  
 
-# sharp carve
+# sharp carve  
 Degen ⇔ dacun "sharp" šulihun, šolonggo, sliceing  
 𓈖 𓈙 𓅓 𓌪 | cut, sharpen ? |  
 𓌒 | sharpen (a knife) |  
@@ -123,5 +123,5 @@ Degen ⇔ dacun "sharp" šulihun, šolonggo, sliceing
 ⲣⲉϥⲁⲙⲟⲛⲓ 	 m. shepherd  𓌗 𓏠 𓈖 𓃒 𓀸 √rig ⇔ 𓋴𓌗 سارح særəḥ  𓃀 𓍢 𓇩 𓌗 𓋿 berger  
 ⲣⲉϥⲁⲙⲟⲛⲓ   m. shepherd  ποιμήν poimḗn (ⲣ pro!)  
 
-𒇻 sheep <> sleep 𒅇
+𒇻 sheep ⇔ sleep 𒅇  
 𒅇𒁲;𒅇𒊑;𒅇𒊓𒂵  u₃sa₂ᶠ ;  u₃di5 ;  u₃sa-ga  "sleep" #šittu  

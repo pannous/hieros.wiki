@@ -1,24 +1,24 @@
-# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!
+# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
 [[arm]]  
 
 𒈩𒌅 	rit-tu •right hand  
-𒈩𒋾 ʷrit-ti wrist
+𒈩𒋾 ʷrit-ti wrist  
 
 [[𐀨]] ra ⋍ 𓂋𓂝𓂞 ⇔ [[right]]  
 
 𓐤 𓂋 𓏤 𓇋 𓏏 𓇋 | judge | √right  
 𓐣 𓂝 𓏛 𓂋 𓇋 𓇋 𓏏 𓏛 | judge | ⇔ do-right, [[writ]]  
 
-# ambivalent [[right]] diRections!
-𓇔 𓂋𓇓 R·SU #rsw ⲣⲏⲥ [[raš]] 𓁶 𓏤 𓇔 | the South | [[𓁶]] vs [[rück]]  vs [[front]]  𓏅 𓈖 𓏏 𓈅 𓏤 "south" direction!
-RE- [[𒊑]] REᵏ [[rück]] prefix 
+# ambivalent [[right]] diRections!  
+𓇔 𓂋𓇓 R·SU #rsw ⲣⲏⲥ [[raš]] 𓁶 𓏤 𓇔 | the South | [[𓁶]] vs [[rück]]  vs [[front]]  𓏅 𓈖 𓏏 𓈅 𓏤 "south" direction!  
+RE- [[𒊑]] REᵏ [[rück]] prefix  
 
 
-# main
-𓂠 𓂟 manu, la main 󲇨 󲃪 󲃫 󲀎 󲎙 󲀍 󲀛 𐀖 mi 𓂝 
+# main  
+𓂠 𓂟 manu, la main 󲇨 󲃪 󲃫 󲀎 󲎙 󲀍 󲀛 𐀖 mi 𓂝  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
-𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ Yemen (West of Mesopotamia, Susa, Elam … )
+𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ Yemen (West of Mesopotamia, Susa, Elam … )  
 
 𒍠 imittu ⇔ [[Maat]] ™  
 𒍠 al'imittu limit !  
@@ -30,7 +30,7 @@ RE- [[𒊑]] REᵏ [[rück]] prefix
 
 𒍠 zak[[µ]] 𐎘𐎋𐎎 ṯkm “shoulder” ⇔ rücken / right  
 
-𒍥 ZID [[right]] side  𒍥𒁺  zid-du  "righteous"
+𒍥 ZID [[right]] side  𒍥𒁺  zid-du  "righteous"  
 
 
 𓅆 Greift 𓅆 𓏏 𓏮    غَرْب ḡrb “west” ⇔ West 𓋀 𓊿  
@@ -53,5 +53,5 @@ RE- [[𒊑]] REᵏ [[rück]] prefix
 𒄭𒀀𒌅 	ḫi-a-ṭu √critique ⇔ right 𒄭  
 𒄭𒀀𒌅 	check, to supervise, weigh (out)  
 
-𓎟 𓏏 Alice Alitha Ελευθία 𐀁𐀩𐀄𐀴𐀊 ᵍe-re-u-ti-ja Gelivertya "Liberty"  goddess’s name (= ‘the Deliverer’)
-𓎟 𓏏 Ελευθία 𐀁𐀩𐀄𐀴𐀊 ᵍe-re-u-ti-ja Gerechte?
+𓎟 𓏏 Alice Alitha Ελευθία 𐀁𐀩𐀄𐀴𐀊 ᵍe-re-u-ti-ja Gelivertya "Liberty"  goddess’s name (= ‘the Deliverer’)  
+𓎟 𓏏 Ελευθία 𐀁𐀩𐀄𐀴𐀊 ᵍe-re-u-ti-ja Gerechte?  

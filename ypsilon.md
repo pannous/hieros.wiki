@@ -1,15 +1,15 @@
-Y < ע < 𓁹 > 𐤏 ʿayin > ʿen  according to https://en.wikipedia.org/wiki/History_of_the_alphabet
+Y < ע < 𓁹 > 𐤏 ʿayin > ʿen  according to https://en.wikipedia.org/wiki/History_of_the_alphabet  
 
-𓁹 eyen < Augen ≈ IGI 𒅆
+𓁹 eyen < Augen ≈ IGI 𒅆  
 
-Y < ĞY < ǦY < G 𒅆
+Y < ĞY < ǦY < G 𒅆  
 
-[[alphabet-change]]
+[[alphabet-change]]  
 
 𐀂 ≈ Y ≠ Υ ≠ Ⲩ ≠ 𐘞 !  
 
-𐘞 ˢypsilon syllable 'SA'
-𐊄	ᵍypsilon lycian letter G
+𐘞 ˢypsilon syllable 'SA'  
+𐊄	ᵍypsilon lycian letter G  
 
 Even though the same sign, all have different phonetic values, in a series of corruption and adoption:  
 
@@ -29,7 +29,7 @@ Gaza was written as עזה and is today mispronounced as עַזָּה 'áza.
 
 Υ may have been adapted as gḫy ghy ǧy dj dg gs ע ⋍ γ[y](y)  
 
-𐀂 Y ψ G[[Ypsilon]] in gero > ᵍiero 𐀂-𐀁-𐀩-𐀄 i-e-re-u hiero "priest" 𓎳	 
+𐀂 Y ψ G[[Ypsilon]] in gero > ᵍiero 𐀂-𐀁-𐀩-𐀄 i-e-re-u hiero "priest" 𓎳  
 
 The [[alphabet-change]] change ypsilon is similar to the the phonetic corrosion of [[epsilon]].  
 As the greek grammarian observed both turned from silent(soft) to silent(inaudible).  
@@ -51,4 +51,4 @@ eve-silon
 
 𐌙  KHE << ψ ʿpsi Kḫypsilon ע γ  
 
-Y Gabelung 
+Y Gabelung  

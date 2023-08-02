@@ -1,4 +1,4 @@
-# SUPER sûr[[pro]]
+# SUPER sûr[[pro]]  
 
 𓁷 [[Top]]® > Cop [[Super]] guber kabir الكبير greater (upper) govern Duper Hyper über over up ob  
 
@@ -23,7 +23,7 @@
 𒋳 sub₆ cobrir cover over-coat  
 𒋳 sub₆ •super complete, perfect  
 
-[[𐘞]] <> Y ˢypsilon [[ypsilon]] 
+[[𐘞]] ⇔ Y ˢypsilon [[ypsilon]]  
 
 [Kur](kur) G-B-R > C-P-R Super roots  
 
@@ -132,7 +132,7 @@ Jumper Jumbo < •TCMPAR
 
 𒂊𒇷 eᵛli oᵛri over #eli @ Semite վրա vra فوق 𐌿𐍆𐌰𐍂 ὑπέρ hyper  အပေါ် pau …위에 wi-e …우에 u-e  
 
-# ŠI.PIR super good
+# ŠI.PIR super good  
 𒊩𒅆𒎕 #damqati damn good  
 𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)  
 
@@ -141,7 +141,7 @@ Jumper Jumbo < •TCMPAR
 
 𒇽𒁺𒁀	lu₂gub-ba	ecstatic super duper (𒁺 du)  
 
-# Sumerian reading?
+# Sumerian reading?  
 𒊕 SAG 𒊕 𒊮𒂵𒉈𒆤 SAG ŠÀ-GA-NE-GÈ "on top of his heart" ⇔ super  
 
 

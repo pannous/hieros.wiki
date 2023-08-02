@@ -5,7 +5,7 @@
 [[𓁺]]  
 [[𓁻]]  
 [[𓁼]]  
-[[𓁹]] 𓁺 𓁻 𓁼 𓂋 ≈ 𓎫 𜏳 𜏴 𜏵 𜏶 𜏷 re/ri/ir in Elamite ≠ 𜏿 𔐙
+[[𓁹]] 𓁺 𓁻 𓁼 𓂋 ≈ 𓎫 𜏳 𜏴 𜏵 𜏶 𜏷 re/ri/ir in Elamite ≠ 𜏿 𔐙  
 [[𓂂]] [[𓂋]] iris  
 [[𓏗]]𓏗 iris [[eye]]r/n  
 [[𒅆]] IGI / 𒅆 ŠI 𒅊 si12 çım see 𜏌 𜏵 𜏶 𜏷 𜏸 𜏹 𜏺 ki  

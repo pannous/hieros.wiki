@@ -1,20 +1,20 @@
-# guerre
+# guerre  
 
 𒉽 KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 
 𒉬 akar	 a'gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu  
 
-𒃪 GA₂×U guerre Krieg "battle" #ula₂
+𒃪 GA₂×U guerre Krieg "battle" #ula₂  
 
 𒄑𒀉𒃸 ĝeš'a₂kar₂ = 𒉬 akar "gear"  
 
-[[𒆕]] KAK ≈ Krieg in 𒄑𒆕 Kriegsgerät [[weapon]] 𒅗𒀝𒆕 #kakku цирхъ cirq [[guerre]]
+[[𒆕]] KAK ≈ Krieg in 𒄑𒆕 Kriegsgerät [[weapon]] 𒅗𒀝𒆕 #kakku цирхъ cirq [[guerre]]  
 
 𒂆 𒂇 āšĝar 𒍏𒀉𒀸𒃻 axe  
 
-𒆠𒆘  garaš₂ garrison 𓊖 "military camp" Akk. karaš karāšu •Kreis 𓊖 
+𒆠𒆘  garaš₂ garrison 𓊖 "military camp" Akk. karaš karāšu •Kreis 𓊖  
 𒉽𒃻 KÚR-šá enemy 𓐍 𓏏 𓆑 𓀀 𒉽𒎌 KÚR[dan]𓏥 𐎌𐎗𐎗 šrr™ "enemy"  
-𒄈 GÍR ⇔ [[𒉽]] KUR ⚔ guerre  𒄈𒍑 GÍR.NITA governaut general
+𒄈 GÍR ⇔ [[𒉽]] KUR ⚔ guerre  𒄈𒍑 GÍR.NITA governaut general  
 𒂷𒊑 ga-ri [[enemy]]  
 𒄀𒊒 	ge-ru guerre 	attack, to be hostile to ⇔ gir 𓂻  
 𒅅𒆠𒊒  ik-ki-ru guerre, be hostile  
@@ -24,7 +24,7 @@
 𒄿𒄀𒊏 i-gi-ra make war  
 𒍚𒆜 #guana  "battle" guernica (ligature)  
 
-𐛧 𐙇𐘾	KA [[guerre]] <> [[vir]] force
+𐛧 𐙇𐘾	KA [[guerre]] ⇔ [[vir]] force  
 
 
 𒃸 KAR₂ ≈ guerre in  
@@ -32,26 +32,26 @@
 
 𒈙	GUG5 "Krieg, Kampf" (𒈗 King vs King)  
 
-𒆕 •KA in কাঁড় kãr ܓܐܪܐ ܓܪܐ gērā giʾrā arrow @ guerre 𓂚 𓅱 𓌕 𓌇 𓉻 𓌖 <> 𒆕 DÙ <> [[𒋾]] TI 
+𒆕 •KA in কাঁড় kãr ܓܐܪܐ ܓܪܐ gērā giʾrā arrow @ guerre 𓂚 𓅱 𓌕 𓌇 𓉻 𓌖 ⇔ 𒆕 DÙ ⇔ [[𒋾]] TI  
 
 
 akar	¿ 	gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu  
 akar  ¿   gear "util"  
 
 
-# guerre & gram
-𓈍 𓂝 𓏲 𓆱 𓏥 | weapons, arms | 𓂝 𓏲 arms!
+# guerre & gram  
+𓈍 𓂝 𓏲 𓆱 𓏥 | weapons, arms | 𓂝 𓏲 arms!  
 
-𓈍 𓂝 𓂋 𓂡 | rage | •curiva ≈ zuřivost
-𓈍 𓂝 𓂋 𓂡 | rage | … ᶜfuria, furor, fury
+𓈍 𓂝 𓂋 𓂡 | rage | •curiva ≈ zuřivost  
+𓈍 𓂝 𓂋 𓂡 | rage | … ᶜfuria, furor, fury  
 
-𓈍 𓂝 𓂋 𓂡 | rage | tërbim
-𓈍 𓂝 𓂋 𓂡 | rage | takeru@taç düh@Hun tuh@Chin 火头 whuǒtóu Wut ~rise ^^  
-𓈍 𓂝 𓂋 𓂡 | rage | 𓈎 𓈖 𓂧 𓃷 𓂡 grantig? Zanger>Zank ? ⇔up-roar croar crage ⇔ kreisch
+𓈍 𓂝 𓂋 𓂡 | rage | tërbim  
+𓈍 𓂝 𓂋 𓂡 | rage | takeru@taç düh@Hun tuh@Chin 火头 whuǒtóu Wut ⋍rise ^^  
+𓈍 𓂝 𓂋 𓂡 | rage | 𓈎 𓈖 𓂧 𓃷 𓂡 grantig? Zanger>Zank ? ⇔up-roar croar crage ⇔ kreisch  
 
-𓈍 𓂝 𓂋 𓂡 | rage | … 𓂋 𓂡 raiba raivo 𐎼𐎥𐎶 ragam rage რისხვა risxva raseri λύσσα
+𓈍 𓂝 𓂋 𓂡 | rage | … 𓂋 𓂡 raiba raivo 𐎼𐎥𐎶 ragam rage რისხვა risxva raseri λύσσα  
 
-𓋴 𓈍 𓂝 𓂋 𓀁 | enrage | scorn 
+𓋴 𓈍 𓂝 𓂋 𓀁 | enrage | scorn  
 
 
 
@@ -94,4 +94,4 @@ guerre < courir •𓐍𓂻 < [[circle]]
 
 𒀀𒈾𒃼 a-na-qar ana'guer "tear down" (cities to the ground)  
 
-𒍚𒆜	guana	[[guerre]]s battle
+𒍚𒆜	guana	[[guerre]]s battle  

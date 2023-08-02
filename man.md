@@ -31,9 +31,9 @@ Herr Ries "er" 𐀪 ri 󲀀 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽
 
 [[𓂜]] manu ≠ 𓇋 𓏠 もの𓈖 𓊿  
 
-# man ⇔ many ⇔ Menge
+# man ⇔ many ⇔ Menge  
 
-𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ , ⲙⲁⲛⲉⲥⲱⲟⲩ manager man'of'sheep ⲉⲥⲱⲟⲩ sheep => shepherd
+𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ , ⲙⲁⲛⲉⲥⲱⲟⲩ manager man'of'sheep ⲉⲥⲱⲟⲩ sheep => shepherd  
 
 
 𒆷 𒈨𒉌  𒇽𒂟𒎌 𒄑𒉼  

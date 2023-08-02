@@ -1,23 +1,23 @@
-# negro
+# negro  
 
-𒉌 •nail •Nagel ⇔ 
+𒉌 •nail •Nagel ⇔  
 
-𒉌𒆳 ni-kar negro black ( [[𒉌]] [[𒆳]] ṣal-mat Sumer [[schwarz]] sic! wth! <> 𒉌 oil )  
+𒉌𒆳 ni-kar negro black ( [[𒉌]] [[𒆳]] ṣal-mat Sumer [[schwarz]] sic! wth! ⇔ 𒉌 oil )  
 
 𒉭 negro in 𒍼 g̃ig ≈ 𒉭𒈪 𒂗𒉭𒁶 ennigi₂ #ennigûʳ  "a priest"  
 
-𓈖 𓐍 / 𓇑 𓐍  en-kara / [[na]][[kara]] > night ⇔ [[𓌰]] Ink
+𓈖 𓐍 / 𓇑 𓐍  en-kara / [[na]][[kara]] > night ⇔ [[𓌰]] Ink  
 
 𓈖 𓂋 𓐍 𓅓 | black-fear | narco √necro √negro ⋍noir  
 
-𒈿𒀀 nu₂a new < negra in 𒌓𒈿𒀀 ud-nu₂a udnua "New Moon, Dark Moon" <> noir negro 𒈿 NAX Nyx Nacht 𒈿 NUD night 
+𒈿𒀀 nu₂a new < negra in 𒌓𒈿𒀀 ud-nu₂a udnua "New Moon, Dark Moon" ⇔ noir negro 𒈿 NAX Nyx Nacht 𒈿 NUD night  
 
 Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)  
 
 𓐍 чёрный chernuigh  
 
 
-𒈾𒂷𒄴 na-ĝa₂ah Neger negro "barbarian" #nuᵍwā'u 𒉢𒉿? 𒉡𒉿?
+𒈾𒂷𒄴 na-ĝa₂ah Neger negro "barbarian" #nuᵍwā'u 𒉢𒉿? 𒉡𒉿?  
 
 𓈖 [[𓅘]] 𓎛 𓀏 | Negro | Nubian  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
@@ -31,7 +31,7 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dnergh > dwergh [[dwarf]] dwindle?  
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dunkel √negro ⇔ dengue dinga(hot)   ⇔ гном gnom  
 
-# negro ⇔ [[necro]]
+# negro ⇔ [[necro]]  
 [𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury  
 [𓊹](𓊹)𓌨𓂋𓈉 Negro  netherworld > nTr nighter  
 [𓊹](𓊹)𓌨𓂋𓈉 Grab negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  
@@ -72,4 +72,4 @@ T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN!
 
 𒄘𒃻𒄯𒊏  gu₂niĝ₂ar₃-ra vetch; lentil?  guniĝara  
 
-𓌻 𓂋 𓅱 𓈉 | desert | Mauretan > Moor ἀμαυρόω amauróō [[dark]]en 
+𓌻 𓂋 𓅱 𓈉 | desert | Mauretan > Moor ἀμαυρόω amauróō [[dark]]en  
