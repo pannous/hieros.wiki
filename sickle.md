@@ -15,3 +15,5 @@
 𓆞 𓄿 𓃀 | sickle | <<< bad ⇔ ⲉⲃⲁⲧⲉ ⲁⲃⲏⲧ ⲉⲃⲟⲧ “moon”  
 
 𒊺𒆥𒋻	ŠE.KIN kud	ŠEKIN'kud	sickle-cut  "to reap"
+
+𓄿 𓐍 𓌳 •falcon in 𓄿 𓋴 𓐍 𓌴 | sickle | •falsk 𔘝 #FALX “sickle”  

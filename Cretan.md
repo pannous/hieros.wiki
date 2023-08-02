@@ -91,16 +91,17 @@ Sorted:
 
 󲎣 󲄬 󲄭 󲈧 󲀤 󲆋 󲆌 󲆒 󲈶 | ≠ 𔓇 𓅾  
 󲍪 󲆏 󲉕 󲌂 󲌃 󲌄 󲌅 󲌔 󲁷 󲁸 󲁹 󲁺 󲁻 󲁶 󲏭  󲏗 󲎒 󲎓 󲎔 󲋋 | 𓅨 𓅩 𓅪 𓅫 𓅬 𓅭 𓅱 !  
-󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𔓀 wà/wì ⋍ εὐ "good"  𔓀 wà wasp •bono⋍Biene 𔓀 •beetle ⋍ 𔓁 𔓁 Wabe? ≠ 𐘋 ME miel  
-󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦  
-󲂂 󲏊 󲋜 󲋞 󲏶 |  
-󲏯 󲏰 󲌿 󲍀  󲌻 󲌼 󲎦 󲉝    󲏸 󲎠 󲎡  󲄲 󲋼 󲋾  
-󲁢 󲁣 󲇔 󲃲 󲃳 󲀻 󲊳 󲍧 | 𐘄 TO 𐀵 toʳ [[taur]]  
-󲋛 󲁩 󲎟 󲍥 󲏮 | Widder ʷHathor 𓈎 𓋴 𓌟 𓄏 𓄋  
+󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𔓀 wá/wí ⋍ εὐ "good"  𔓀 wà wasp 𔓀 𔓁 𔓖 wà/wì/bè bee •bono⋍Biene 𔓀 •beetle ⋍ 𔓁 Wabe? ≠ 𐘋 ME miel  
+󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 fly
+󲂂 󲏊 󲋜 󲋞 󲏶 |  spider
+󲏯 󲏰 󲌿 󲍀  󲌻 󲌼 󲎦 󲉝 | 𓆫 scorpion
+󲏸 󲎠 󲎡  󲄲 󲋼 󲋾 | moth 
 󲎘 󲋀 󲁲 󲍲 󲌘 󲊨 󲁳 󲏃 󲌪 󲌫 | 𐙁 MA 󲍲 mao 猫 maō 𓏇𓇋𓅱𓃠 miuw  
-󲋴 󲋵 󲋶 󲋷  󲋹  󲌀 󲌁 󲋥 󲌆 | 𓄚  
-󲏞 󲏘 󲏙 󲏚 󲏜 󲌋 󲏳 󲏹 󲁠 󲁨 󲋣 : 󲏺 󲌉 󲌊 󲍫 󲋝 󲁭 󲋊 󲋌 󲏵 󲏷 󲍵 󲌖 󲌗  
-󲁫 󲌧 󲋢 󲏱 󲏲 󲋗 | 𔙃 𔔁 pork pig  
+󲋛 󲁩 󲎟 󲍥 󲏮 | Widder 󴋮 󴋯 ʷHathor 𓈎 𓋴 𓌟 𓄏 𓄋  
+󲁢 󲁣 󲇔 󲃲 󲃳 󲀻 󲊳 󲍧 | [[Taur]] 𐘄 TO 𐀵 toʳ 
+󲋴 󲋵 󲋶 󲋷  󲋹  󲌀 󲌁 󲋥 󲌆 | 𓄚 Taurus zodiac constillation?
+󲏞 󲏘 󲏙 󲏚 󲏜 󲌋 󲏳 󲏹 󲁠 󲁨 󲋣 : 󲏺 󲌉 󲌊 󲍫 󲋝 󲁭 󲋊 󲋌 󲏵 󲏷 󲍵 󲌖 󲌗 | ibex capre capricorn 
+󲁫 󲌧 󲋢 󲏱 󲏲 󲋗 | 𔙃 𔔁 pork pig <> Bear Ursa Mayor / minor 
 󲈉 󲃶 󲃷 󲁤 󲅻 | 𐘏 QI 𐀥 qi sheep 𐘑 𐂇 𐂆 𐘐 𐚽 ⋍ 𐘕 cattle  
 󲇀 󲃺 󲉼 󲁥 󲁦 󲁧 󲇃 󲃻 󲊽 󲎷 | 𐁒 𐘒 𐂉 𐘔 𐂈 𐘓 𐚾 𐘔𐙂 𔑷 capre 𓍕 gender  
 󲋻 󲍡 󲁡 󲉤 󲈠 󲃴 󲃵 󲎯 󲉅  | 𓃾 𓄀 𔑺 ≈ 𔒅 ma ⋍ 𔒄 ma = 𔒃 MA 𐘕 MU 𐀘 mu 𐘖 𐂍 BA 𐂌𐘕𐘘 𐀕 me 𐛖 𐘸 KI 𔑺 𔑾 𔒀 𔑻 𔑿  

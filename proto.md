@@ -15,6 +15,11 @@ Excessive prefix in myriad similar forms and meanings:
 # pronto
 𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed
 
+𓊃 𓊪 𓏏 𓊗 𓌐 first
+𓊃 𓊪 𓏏 𓊗 𓏮 second …
+
+𓌐 first
+
 𒂍 BIT better 𒂍𒊒𒋾 bit-ru-ti [[proto]] "prime" (quality)
 
 𒁍𒌅 	pu-tu “front”  

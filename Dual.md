@@ -1,5 +1,9 @@
 In Germanic the dual is lost but traces can be seen in the rare "R" plural  
 
+[[doubling]] has special orthographic provenance:
+
+𓏏𓏏 Teti ≈ Tyréis
+
 𓈋 2 double  < dabr ⋍ደብር ⋍ ⲧⲱⲩ tvr 𒋛𒀀	diri 𓈋 > tell 𓏏𓏏 󴄬  
 
 𓈋 du₆ᵃˡ 𒇯 tell  
@@ -34,7 +38,7 @@ Provocative reading:  suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [
 [𓃀](𓃀) Ein Bein (1 foot 1 podOn 1 podUs) on/as/us=1 eins  
 [𓂾](𓂾)[𓃀](𓃀) Beide Beine (2 poDi/feet) di=2  
 
-# N:R  
+# N:R
 A lost dual form is related to the old plural suffix  
 二 èr -er Haus => Häuser  child=>children  
 二 ni -en Straße => Strassen  
@@ -45,7 +49,7 @@ A lost dual form is related to the old plural suffix
 𓁹𓁹 ⲓⲣⲓ,ⲓⲉⲣ eyer 2 Eier eye(s)  
 𓃀𓃀 पैर [[pair]] پیر perna Latin 󳠖  punro pa по পা pierna ⇔ 발 bal parsa [[𓄙]] Ferse √[[part]] πόρ pór  
 
-# 𒉣 nun => 𒉪 nir  
+# 𒉣 nun => 𒉪 nir
 𒉆𒉣	nam-nun	ˢʸnamnun	magnificence 				magnificence  
 𒉆𒉪	nam-nir	ˢʸnamnir	supremacy 				supremacy  
 

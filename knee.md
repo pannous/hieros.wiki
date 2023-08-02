@@ -14,4 +14,4 @@ Another Semitic reading was added later:
 
 𒉣 nuĝ ≈ ĝun in gunu 𒁇𒉣 paragon = diagonal  
 
-
+𓎸𓃝 Khnum

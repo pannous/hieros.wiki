@@ -1,3 +1,5 @@
+[[𓀻]] 𓀼 𓁖 𓀻𓊃𓊃 𓈙𓊪𓋴𓋴𓀻𓏥 
+
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] related megaroots  
 
 𓈋 saddle [[𒆳]] šat 𓈉  #ḫst #ḫasata ה.saddle 𒐼𒁕𒀀 sa-da-aˡ "mountains"  
@@ -14,8 +16,9 @@
 𓈞 𓋴 𓏏 𓁑  ብእሲት    bəʾəsit Braut /  
 
 𒀀𒅆𒁍𒋾 a-ši-bu-ti ass-bottom ( 𒌷𒆰𒇷𒅎𒈨)  
-𒀀𒅆𒁍𒋾 a-ši-bu-ti seaᵇt  
-𒌑 𒊺𒅆𒁍 u-še-ši-bu seated (𒌋𒍣𒋛𒁍 u-se-si-bu sic )  
+𒀀𒅆𒁍𒋾 a-ši-bu-ti seaᵇt 𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 
+𒌑 𒊺𒅆𒁍 u-še-ši-bu seated (𒌋𒍣𒋛𒁍 u-se-si-bu sic ) <> mastaba
+
 
 𒅁𒈩𒋩𒊏𒀀𒋾 ip-sit-sur-ra-a-ti   OR : 𒈩 ≈ 𒋰𒐈̲ ≈ 𒋃  
 𒅁𒋃𒋩𒊏𒀀𒋾 ip-sit-sur-ra-a-ti seditious work  

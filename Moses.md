@@ -87,3 +87,5 @@ my lords
 
 # anointed Christ v0.1?
 𐎎𐎌𐎈 mšḥ annoint сма́зать smázatʹ 𒋁 šeš₂  šeš to anoint  schmieren 𐍃𐌰𐌻𐌱𐍉𐌽  salben   #pašāšu   anoint
+
+[In the Westcar Papyrus] … Medjedu … the chief lector folds aside the water to allow the retrieval of the amulet, then folds the water back. … knows the number of secret rooms in the shrine of Thoth. 

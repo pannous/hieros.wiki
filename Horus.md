@@ -11,11 +11,13 @@
 󳱳 󳱴 󳱵 󳱶 󳱷 󳱸 󳱹 󳱺 󳱻 󳱼 󳱽 󳱾 󳱿 
 󳲀 󳲁 󳲂 󳲃 󳲄 󳲅 󳲑 󳲒 󳲓 󳲔 Sakara?
 󳲆 󳲇 󳲈 󳲉 󳲊 󳲋 nome
-󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴉑 󴉒 󴉓 󴌡 󴌢 Hathor
+󴉑 󴉒 󴉓  󴌡 󴌢 Hathor
+󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 󴊃 horus name , honory title 𓊁 "serek"
 󳲕 󳲖 󳲗 󳲘 󳲙 󳲚 󳲛 󳲜 󳲝 󳲞 󳲟 󳲠 󳲡 󳲢 󳲣 
 󳲤 󳲥 󳲦 󳲧 󳲨 󳲩 󳲪 󳲫 
 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 Heraldy
 󴄔 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 horizon [[horus]]-zone
+
 
 # 𓅉 𓅃𓋞 Horus-of-Gold, Golden Horus, Gold Horus titulary name
 𓐍 𓋴 𓋞  KU₃ʳGI 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" <> [[kreis]] 𓐍 חָרוּץ ḥɔruṣ <> Horus

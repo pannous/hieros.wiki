@@ -1,1 +1,1 @@
-see confusing [[subtleties]]  
+[[subtleties]] confusion

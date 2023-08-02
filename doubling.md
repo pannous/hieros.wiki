@@ -118,7 +118,11 @@ i-i-ti wāte waten "walk"
 
 
 # dual r
-𒊕𒊬𒊬	saĝ mu₂mu₂ saĝ mu®	shimmer shime to shine	
+doubling has special orthographic provenance:
+
+𓏏𓏏 Teti ≈ Tyréis
+
+𒊕𒊬𒊬	saĝ.mu₂mu₂ saĝmu®	shimmer shime to shine	
 
 𒌨𒌨 ᶱURᵇᶥ 𓊃 𓄿 𓃀 𓃤 siyārᵇ सियार "jackal" [[Tier]]
 𒌨𒌨 ʸUR.URᵃ יָרוֹרָא yārōrā [[jackal]]
@@ -134,4 +138,5 @@ i-i-ti wāte waten "walk"
 𐀏-𐀫 ka-ro χοῖρος @GR  
 ```  
 using full [[𓂋]] χοῖροn ⋍ corn  
+
 

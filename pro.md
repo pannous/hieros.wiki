@@ -21,6 +21,10 @@ Excessive prefix in myriad similar forms and meanings:
 
 𒂍 por™ ≈ 𒂊 •bar 
 
+𓄂 𓏏 𓏤 proto [[pard]] "beginning"
+𓄂 𓏏 𓏤 prow (of ship), forepart (of animal), forehead
+
+𓌐
 
 ρρρ pϱσ pros ⋍ plus + [[ρ]]  
 

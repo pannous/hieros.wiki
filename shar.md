@@ -1,5 +1,7 @@
 [[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > [[sultan]] <> [[sir]] [[syrer]] [[Ashur]] [[Sargon]]
 
+[[𓂦]] Tosorthros 
+
 𓅭 𓇳 SaRe
 
 𒈗 ≈ 𒃲 𒇽 <> 𓅨 ҡарлуғас qarluğas Karl Lugal charles regal
@@ -17,6 +19,10 @@
 𓇑 𓇓 𓇔 𒎗 𒐼 𒃻 𒀸𒐼 𒋩 𒉻 šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
 
 [[𒊭]] [[chair]] [𓇓](𓇓)  [[sultan]] < shartan > shar zar Sargon [[𒈗]]𒁺 [[hero]] [[Xerxes]]  
+
+•car [[chair]] •caesar
+•car > caliph 𓃡󴊇 ≈ 𓃫󴊇 in throne name of Peribsen, Khasekhemwy
+
 
 𒌋𒌋𒎌 ṣarani => shar 𒌋𒌋 [[moon]] shar ≈ 🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar <> monarch
 

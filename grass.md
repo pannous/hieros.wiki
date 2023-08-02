@@ -4,6 +4,7 @@
 
 𒍤 grass in 𒍤𒆸 gug4
 
+
 𓁸 𓏥 ሣዕር śāʿər 𐎘𐎍𐎘 Scheer [[s]][[hair]] ⲥⲓⲙ •ćerma ⇔  
 
 𓍲 𓈖 𓏮 𓁸 𓏥  ⲥⲓⲙ ⇔ sym Schnitt  
@@ -26,7 +27,11 @@
 
 Akkadian:  
 
-𒌑𒇷𒀀𒊬 dīšu ⇔ dresch турун thresh tṛ́ṇa 𓍲𓈖𓏌𓏲𓁸 тикше  
+𒌑𒇷𒀀𒊬 dīšu ⇔ dresch турун thresh tṛ́ṇa 𓍲 𓈖𓏌𓏲𓁸 тикше  
+𒌑𒇷𒀀𒊬 dīšu ܬܕܐܐ דֶּשֶׁא déshe “grass”  𓂦 תדשא bring forth < תַּדְשֵׁא דָּשָׁא dashá to sprout (grass) 
+דֶּשֶׁא déshe > 𓆰 ש עֵשֶׂב 'ésev  herb , vegetation, lawn
+חָצֵר khatsér [[cut]]
+יָרָק yarak [[green]]
 
 𒉺𒁺 	pa-du padure pasture  
 𒉺𒁺 	a grass, imprison, to confine  

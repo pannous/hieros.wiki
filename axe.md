@@ -16,7 +16,9 @@ Near perfect matches for “axe”
 [[𓈔]] chop Keil ⇔ 𓃀 𓈔 Beil 𓌏⋍𓊹  
 [[𓈔]] σκέπαρνον sképarnon 𓍇  
 [𓄘](𓄘)  Haxen  
+[[𓌏]] Hacke “hatchet” 𓌏 𓎛 𓂡 | hew | 𓌸 hoe, hacking up 
 [[𓌏]] axe ἀξίνη axínē 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
+[[𓌏]] •phax •fax ≈ falx 𔘝 #FALX “sickle” ≈ 𓄿 𓐍 𓌳 •falcon in 𓄿 𓋴 𓐍 𓌴 | sickle | •falsk 
 
 𔔿 𔕁 𔔾 tuzzi ⇔ adze  
 
@@ -55,7 +57,7 @@ Beil:axe
 pelican  πελεκάν (pelekán), πέλεκυς (pélekus, “hatchet”).  
 Compare Sanskrit परशु (paraśú, “axe”) and Ossetian фӕрӕт (færæt, “axe”). This word often considered a Wanderwort, with similarity to Akkadian 𒁄 (pilakku, pilaqqu, “wooden handle; spindle, harp”), itself from Sumerian 𒁄 (balag, “wooden handle; spindle, harp; possibly a split piece of wood or wooden wedge”); compare Arabic فَلَقَ‎ (falaqa, “to split apart”) and πέλεκκον (pélekkon, “axe handle”). This has led some to suggest that the Proto-Indo-European terms are ultimately borrowed through the Akkadian or a Semitic source. Furnée points to βέλεκκος (bélekkos, “kind of pulse”), suggesting a Pre-Greek origin.  
 
-# [[part]] [[beat]]  
+# [[part]] [[beat]]
 𒉻𒊒 	pat-ru  
 𒉻𒊒 	dagger, sword  
 ⇔  
@@ -116,7 +118,7 @@ gā̀tarī גַּרְזֶן garzen [[GER]]
 𒋻𒌍𒉡 	ḫas-sin-nu 𒍏𒄩𒍣𒅔 ḫaṣṣinnu 𒍏 {ARD} 𒄩 Ḫa 𒍣 ZIⁿ 𒅔 NIⁿ  
 𒋻𒌍𒉡 	axe  
 
-# sinus ⇔ axis?  
+# sinus ⇔ axis?
 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
 
 agasilig  [AX]  𒂇𒍂  aga-silig  "a type of ax" #agasalakku  

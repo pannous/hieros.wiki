@@ -5,6 +5,7 @@
 
 [[𓇯]] air ⲁⲏⲣ 🇬🇷  / area ⇔ Urea [[sky]] 
 [[𓇯]] Ea 𒀭𒂗𒆠 ᵈEN-KI
+[[𓇯]] [[𓇼]] heaven
 [[𓁨]] 
 [[𓄿]] Aar = air ⇔ ether 𓅂  
 [[𓇋]] feather > ether > e'er > air ( British > Bri'ish )

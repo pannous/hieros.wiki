@@ -1,5 +1,9 @@
 [[zar]] => [[shar]] <> [[sir]] 
 
+[[𓂦]] Tosorthros 
+
+𓃡󴊇 ≈ 𓃫󴊇 caliph in throne name of Peribsen
+
 King < •cunki < 𒋢𒌦𒆠𒅕 zunki®  > 𒈗	saĝ₄ 𒋛𒃻 SIGAR 𒋢𒄊 sugìr > •zuğir > zar > šarrum "king"  
 
 𒌋𒌋 Puzur in 𒌋𒌋𒀭𒈹𒂞 Puzur Šušinak  

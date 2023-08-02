@@ -1,4 +1,4 @@
-𓎸 𓃝 Khnum Khnemu "Divine Potter" and "Lord of created things from himself". 
+𓎸𓃝 Khnum Khnemu "Divine Potter" and "Lord of created things from himself". 
 
 𓎸 𓅱 𓀭 ẖnmw, Koinē Greek: Χνοῦβις
 
