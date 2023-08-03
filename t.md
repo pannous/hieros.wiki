@@ -8,7 +8,7 @@ c 	[[𓍿]]
 D 	[[𓏏]]  Delle/Tell  
 δ 	[[𓂧]]  dast/cheiro  
 t       𓏏 Tell/Delle/citadel [[𓊘]]  
-ta  [[𓏝]] [[𓇿]] ⇔ ter 𓇾 [[3]]  
+ta  [[𓏝]] [[𓇿]] 𓋱 ⇔ ter 𓇾 [[3]]  
 two [𓈇](𓈇) tawi [𓏮](𓏮) [[2]]  
 ten [[𓎆]]
 tz      𓏏 tits 𓏏𓏏[[𓂑]][[𓂒]] ••  

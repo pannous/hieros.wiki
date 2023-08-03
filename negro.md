@@ -1,4 +1,4 @@
-# negro  
+# negro
 
 𒉌 •nail •Nagel ⇔  
 
@@ -31,7 +31,7 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dnergh > dwergh [[dwarf]] dwindle?  
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dunkel √negro ⇔ dengue dinga(hot)   ⇔ гном gnom  
 
-# negro ⇔ [[necro]]  
+# negro ⇔ [[necro]]
 [𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury  
 [𓊹](𓊹)𓌨𓂋𓈉 Negro  netherworld > nTr nighter  
 [𓊹](𓊹)𓌨𓂋𓈉 Grab negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  

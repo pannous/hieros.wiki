@@ -1,5 +1,5 @@
 K [[𓎡]] 𒋡 > Ϭ c > σ s Hieratic Brahmi 𑀘 (90°)
-Kr 𓐍  Ϧ “KHEI”
+Kr 𓐍 Khr Ϧ “KHEI”
 𓉻 𓊪 𓅱 #kꜣpw кровъ krovŭ cover "roof" 
 𓊶 𓊪 𓊋 𓀀 cover
 

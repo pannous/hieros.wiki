@@ -2,7 +2,7 @@
 
 𔑼 𔒁 𔒃 𔑺 𔑾 𔒀 𔑻 Vieh 𔑿 Muh 𓏠 𓈖 𓃒  
 
-# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]] 󲁢 󲁣 [[𐘄]] TO 𐀵 toʳ  
+# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]] 󲁢 󲁣 [[𐘄]] TO 𐀵 toʳ
 
 Taur ⇔ 𓂧 𓂋 𓄛 𓄜 𓄝 Tier 𒋾 TIʳ 𐠯 ti ≈ 󲀕 󲀖 󲀗 tîr 𓌕  
 
@@ -37,17 +37,21 @@ Taurᵘˢ Pan-Eurasian wanderword and mega root (Stier Torrero Minotaur, ...)
 
 Interestingly but unsurprisingly, Egyptian has the longest roots:  
 
-𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr <> [[capre]] cattle  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > ta phallus > al phallus > alpu bull बैल bail віл  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > team-pair  
 𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  Tapaïn > boyinturuq boyunduruk  
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > deppert "Hornochse" (foolish) 
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > [par](bull)  
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ⵜⴰⴼⵓⵏⴰⵙⵜ tafunast "cow"
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Taper :  
-[[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ  
+
+𒋰 TAB 𓄋 ⲧⲁⲡ > corn > horn(tip) 𓎛 𓆰 𓈖 𓄏 𓏤 horn ቀርን qarn 
+
+𒋫𒁉𒄷 	ta-bi-ḫu  butcher  
 
 𒋭 ţābu 𒋫𒁍 ṭa-bu top  “good, sweet”  
 
-𒋫𒁉𒄷 	ta-bi-ḫu  butcher  
 
 
 Feminine form of Taur:  
@@ -114,7 +118,7 @@ Unusual consistent reading 𓌻 AmaTa ?
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑  
 
-# [[cheese]]  
+# [[cheese]]
 τυρί tyrí τυρός turós 𐀶-𐀫	tu-ro	Mycenaean: 𐀶𐁊 tu-ryo 𐂤 sīrs  
 
 Taur ⇔ Bauer > bull  

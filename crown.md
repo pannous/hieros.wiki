@@ -1,4 +1,4 @@
-𓈍 crown CROWN ⲭⲗⲟⲙ ⇔ circle Kranz 𓎝 ⇔ throne
+𓈍 crown CROWN ⲭⲗⲟⲙ ⇔ circle 𓌤 Kranz 𓎝 ⇔ throne 𓈏
 
 𓋑 𓋒 𓋓 𓋔 𓋖 𓋘 𓋙 𓋚 𓋛  
 󴘂 󴘃 󴘄 󴘅 󴘆 󴘇 󴘈 󴘉 󴘊 󴘋 󴘌 󴘍 󴘎 󴘏 󴘐 󴘑 󴘒 󴘓 󴘔 󴘕 󴘖 󴘗 󴘘 󴘙 󴘚 󴘛 󴘜 󴘝 󴘞 󴘟 󴘠  

@@ -87,3 +87,9 @@ see [[sword]] : [[machete]] μάχαιρα mákhaira ma.ǧər μελία melía 
 𓃀 𓎛 𓋴 𓂻 | hunt | be.hetz ⇔   𓎛 𓍿 𓏏 𓃤  hyena  , 𓄿 𓊃 𓍬 𓂻  
 
 𓌕 ≈ 𒋾 taxus (yew, javelin)
+
+𓍋 sting, pain
+𓍋 𓃀 𓀁 hope sperâ espérer <> smera [[ambi]]
+𓍋 𓅓 𓂋 𓅪 mer in Schmerz "pain"
+𓍋 𓅓 𓂋 𓅪 mer in δῆγμα dêgmaʳ stigmaʳ "sting"
+𓍋 𓅓 𓂋 𓅪 mer in mourning "pain"

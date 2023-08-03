@@ -66,7 +66,7 @@ Sorted:
 󲂺 󲂻 󲏫 󲅲 | 𓈉 𔔉 𔔊 𔔋 𓈖  
 󲀄 󲄘 󲄙 󲋇 󲎕 󲎰 󲊏 󲏆 󲌇 󲂵 󲂶 󲂷 󲇗 󲈎 | 𔔂𔔂 𔔃𔔃 𔔇 𔔆 𔔈 𓈋  𐙈 𐜣 𐙈 𐁄 𓋬 𓐒 󴠭 󴠮 󴠯 󴠰 𐜠 𓂒𓂒  
 󲊬 | 𐂱 𐃲 𔔓 𐜯  
-󲌡 | 𜐜 𜐝 𜐞 𜐟 𜐠 𜐛 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  
+󲌡 | 𓌤 𜐜 𜐝 𜐞 𜐟 𜐠 𜐛 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  
 󲄛 󲄜 󲀟 󲌢 󲉜 󲀠 󲌎 󲎾 󲎤 󲎥 󲌌 󲍆| 𔔌𔔍𔔎𔔏𔔐𔔑𔔒𔔓𔔔 𐚄 𓊀 𓉐 castle gate  𔔄 𔔅  
 󲅝 󲃋 󲃌 󲃍 󲆎 󲈯 󲊜 󲉳 󲆔 󲇞 󲅶 󲅷 󲏪 󲏥 󲅵 | 𓏏 Δ 𓏚 𓏙 󲍆 > 𐀁 e 𐘡 E 𐀴 ti 𐃂 𐙛 𐀠 𐘠 𐘉 𐀹 𐀯  
 󲅬 󲀡 | 𐘐 𐘏 QI 𐀥 qi 𐘑 𐂇 𐂆 𐘐 𐚽 ⋍ 𐘕  
@@ -97,7 +97,7 @@ Sorted:
 󲏯 󲏰 󲌿 󲍀  󲌻 󲌼 󲎦 󲉝 | 𓆫 scorpion
 󲏸 󲎠 󲎡  󲄲 󲋼 󲋾 | moth 
 󲎘 󲋀 󲁲 󲍲 󲌘 󲊨 󲁳 󲏃 󲌪 󲌫 | 𐙁 MA 󲍲 mao 猫 maō 𓏇𓇋𓅱𓃠 miuw  
-󲋛 󲁩 󲎟 󲍥 󲏮 | Widder 󴋮 󴋯 ʷHathor 𓈎 𓋴 𓌟 𓄏 𓄋  
+󲋛 󲁩 󲎟 󲍥 󲏮 | Widder 󴋮 󴋯 ʷHathor 𓋏 Ba’at Bat 𓄋 𓄏  
 󲁢 󲁣 󲇔 󲃲 󲃳 󲀻 󲊳 󲍧 | [[Taur]] 𐘄 TO 𐀵 toʳ 
 󲋴 󲋵 󲋶 󲋷  󲋹  󲌀 󲌁 󲋥 󲌆 | 𓄚 Taurus zodiac constillation?
 󲏞 󲏘 󲏙 󲏚 󲏜 󲌋 󲏳 󲏹 󲁠 󲁨 󲋣 : 󲏺 󲌉 󲌊 󲍫 󲋝 󲁭 󲋊 󲋌 󲏵 󲏷 󲍵 󲌖 󲌗 | ibex capre capricorn 

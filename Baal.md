@@ -1,3 +1,5 @@
+𓋏 Ba’at Bat
+
 [[𒂗]] ⋍ 𒉺𒋼𒋛𒃻 Patesi ≈ [[puzur]] > pa'ria > [[𒂗]] Baal  
 
 𒁁𒉌 bar.ni > prince > be.eli baal bel

@@ -30,7 +30,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 [[𓃀]] [[𓂾]] pod bein pair …  
 [[𓂽]] [[𓂻]] 𓂼  
 [[𓎛]] [[𓎝]]  
-[[𓋊]] [[𓋉]] [[𓋭]] 
+[[𓋊]] [[𓋉]] 
 [[𓄫]] [[𓄪]] [[𓄩]] [[𓄦]]  
 [[𓄛]] [[𓄜]] Tier tail deer der  
 [[𓄿]] [[𓅂]] ᵀh₃érō tɕiau [[Tier]]  
@@ -80,11 +80,11 @@ similar to 𓃹≠𓃺 ?
 [[𓎺]] ⋍ [[𓎻]] ⋍ [[𓐐]]  
 [[𓏯]] [[𓏰]] -cul -al -l (little ligatures)  
 [[𓈘]] [[𓈐]] rod road रोड roḍ river  
-[[𓈙]] [[𓊌]] [[𓈚]] [[𓋷]] [[𓐚]] [[𓏝]] shadᵒⁿ stone  
+[[𓈙]] [[𓊌]] [[𓈚]] [[𓋱]] [[𓋷]] [[𓐚]] [[𓏝]] shadᵒⁿ stone  
 [[𓋰]] [[𓏳]] [[𓈀]] [[𓆷]] ⚠️  
 [[𓊔]] [[𓏕]] 𓋰  
 [[𓏖]]𓏖 [[𓏗]]𓏗 𓊘𓊘 𓊙𓊙  
-𓌒 𓌓 𓌔  
+[[𓋊]] [[𓋉]] [[𓋭]] 𓌓 𓌔 𓎙 𓎚 𓌒 𓉿
 𓇪 𓐪 𓊧 𓌱 𓌰  
 𓊧 𓌱 𓌪 𓌫 𓌭 𓌮 𓌯  
 𓋾 𓋿 𓌀 𓌁  
