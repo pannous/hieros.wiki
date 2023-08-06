@@ -7,6 +7,8 @@
 [[𓊖]]  
 𔕝  
 
+󳷼 󳺙 croco
+
 𔕇 𔕈 𔕆 𐘾 𐀏 [[KA]] 𐊨 Q [[KAR]] [[KUR]]
 
 𐘾	KA > 𐤈 > 𐀤 Θ Ѳ ѳ Ⱚ 𐤕 ተ 𓏴 Thita theta THA TA T in

@@ -5,6 +5,12 @@
 [[𓃶]] bock
 [[𓊪]] p~b (see below)
 
+𓅡 is both the earliest and most widespread glyph to serve as an logogram for bꜣ, among  
+E10 𓃝 G53 𓅽 and possibly F9 𓄇 with the same meaning.  
+
+𓊸𓅡 <> 𓊸𓃝 <> 𓊸𓅡 <> 𓅽 Ba
+
+
 [[𐇚]]  ba≈bow @ Proto-Cuneiform
 
 [[𒁁]] be=BAD:  [[𓉐]] port, part, פֶּתַח [[open]] [[𓍏]][[𓃀]]  

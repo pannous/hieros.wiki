@@ -1,4 +1,7 @@
 𓃤 𓃧 𓃢 WOLF < varg < börü ⇔ perro 𓃡 𒁇𒁀𒊒 	bar-ba-ru wolf  
+
+nome: 󳣁 󳣂 󳣉 󳣁 󳣂 󳦂 󳦃 󳦇 
+
 𓃀 𓃥 wolf … [[pack]] in 𓃀 𓃥 ἀλώπηξ alṓpēx “fox” 𓊃 𓄿 𓃀 𓃥 •zäbek < θεπέκ thepék "jackal"
 𓃥 [[jackal]] [[fox]] [[dog]] 𓃡
 

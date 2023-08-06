@@ -1,6 +1,8 @@
 [[𓍷]] [[𓍸]] 󴣋 󴣌 󴣍 󴣎 󴣏 󴣐 [[cartouche]] name
 𓊁 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 󴊃 horus name, honory title  󴊇·… "serekh" 𓋴 𓂋 𓐍  <>
 
+𓇳 reign 𒀭 ʳan 𓂋 𓈖 reign 𓍷 regnum name of raj / Godkings
+
 𓂋 𓐍 𓏜 reckon "know" <> regency
 
 𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  "name"

@@ -2,8 +2,12 @@
 
 𒆠𒋾𒀧𒆷  ki-ti-il-la  kitila  godly Gottheit "deity"
 
+𓇳 reign 𒀭 ʳan 𓂋 𓈖 reign 𓍷 regnum name of raj / Godkings
+
 𓄟 Moses Messiah @ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN reverse reanalysis  
 𓄟 mašḫu "deity" (plural •masani) @ Kassite ≈ Guian ethnonym  
+
+𓊹 ≈ 𒈦 ≈ 𒀭
 
 𓊹 ≈ 𒈦 ≈ 𒈧 ≈ 𓄤 :
 
@@ -11,7 +15,7 @@
 𒈧𒋗𒄄𒄄 maš₂šu-gi² Mose-Gott "diviner" goat-guide <> magi ?
 
 𓊹𓊹𓊹 Trinity
-𐀳 𐀃  te-o    θεόν    god
+𐀳𐀃  te-o    θεόν    god
 𐀳𐀃𐀂 te-o-i  θεοίς   god
 𐀳𐀃𐀍 te-o-jo θεοίο   god
 𐀳𐀃𐀍 te-o-jo θεός    god

@@ -1,6 +1,8 @@
 𓄖	#pH back  
 𓄖	#pH finito > ᵠhinter hind end  
 𓄙 re(verse) ر ك س	r-k-s	rücks- reverse +  
+[𓍕](𓍕)  
+[[𓐠]]  [[𓐟]]  букъ  bu͡ʊqʼ back bug : [[bend]]  
 
 𒀀𒂵 bu.ga back "rear" 𒀀𒁀   𒁀 vs 𒊩 !?  
 
@@ -23,7 +25,6 @@ Brücke bridge ☑
 
 back baya @ [[Hausa]]  
 
-[𓍕](𓍕)  [[𓐠]]  [[𓐟]]  букъ  bu͡ʊqʼ back bug : [[bend]]  
 
 [[𓄪]]  ⋍ [[𓄩]] ⋍ [[𓄦]] in posterior posture [[spine]] (back)  椎 zhui  
 
@@ -31,7 +32,7 @@ back baya @ [[Hausa]]
 
 back => [[pack]]  
 
-# Brücke > rück  
+# Brücke > rück
 rücken => festrücken 𒊑𒆧 ri-kis: rack [rig](bind) => [[ride]]  
 zurgi ზურგი => festzurren  
 
@@ -50,7 +51,7 @@ an Šenkt   á'šenk (zurück reciproke šarāku ⇔ 𒊿 schenk via RN; 𒉽�
 
 ⲫⲁϩⲟⲩ phaḫou পাছা pacha buttocks   ⇔ back  
 
-# pack @ Pack(Vieh)  
+# pack @ Pack(Vieh)
 𒉺𒄩 paha; pa-ha Pack-Esel Pferd  
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | hump | ⇔ {ass}equippe 𓃘 𓃗 => 𒊍 Egyptian Horse = ass?  

@@ -1,6 +1,6 @@
 # CHARM хъарм qarm ج ح م	 ʒ-h-m
 
-[𓎃](𓎃)  
+[𓎃](𓎃) charm <> sign 𓋩 𓎃 𓎄
 [[𓊮]] | be warm, hot, have fever, become feverish |  
 [[𒉘]] EM3 •charm  
 𒌓 kum4 •charm "(be) hot"  

@@ -192,6 +192,7 @@ Animals:
 𜟹 𜟺 𜟻 𜟼 𜟽 𜟾  ≈ 𒐼 𒃻 šá 𒋩 ŠAR 𒉻 ŠUK Ašur [[Ashur]] 𒃻 GAR [[𓆰]] [[grass]] …  
 𜟹 𜟺 𜟻 𜟼 𜟽 𜟾  ≈ [[𓇊]] [[𓇇]] [[𓇉]] [[𓆰]] ŠAR > hor  
 𜟹 𜟺 𜟻 𜟼 𜟽 𜟾  ≈ 𓆷 𓇐 𓇏 𓊽𓊽𓊽 #swamp …  
+󲂌 󲍝 󲊿 󲂏 󲂐 󲉈 󲇈 󲇖 󲆕 󲈍 󲄓 󲄔 󲄕 󲉔 | 𐙴 𐙋 𜎜 NU 𔒴 nu 𐊵 /n/ 𐊜 𔕳 󲆑 𐀚 NE nord 𓇉 𓇊 𓇇 𓆰 𐚕 𐀂 𐀙 𐀦 𐛗 𐛺  
 
 
 # Abstract signs

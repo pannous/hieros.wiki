@@ -10,6 +10,8 @@
 [[𓄝]] 𒋾𒊏	ti'rah₂	ti'rah 𓂧 𓂋 𓄛 𓄜 𓄝 "to shoot an arrow"  
 [[𓀎]]  
 
+𓐬 𓐧 𓐭
+
 𐙇 𐛧 𐛨 𐛩 𐛪 𐛫 𐙣 𐙤 𐙥 𐘤 𐃇 𐃘 𐃆  
 
 𒋾 TIʳ 𐠯 ti ≈ 󲀕 󲀖 󲀗 tîr 𓌕 •arrow  𐘠 TI  𔖪	 za 𔖩 	zi 𐘎 ZO 𐀿 zo 𐀵 to 𐘄 TO taur  

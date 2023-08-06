@@ -4,6 +4,7 @@ NUMBERS
 2 𓏮 𓏭 𓏻
 3 𓏥 𓏦 𓏧 𓏨  𓏩 𓏪  𓏫  𓏬  
 
+Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ Ⅵ Ⅶ Ⅷ Ⅸ Ⅹ Ⅺ Ⅻ Ⅼ
 
 𒉌 𒄿 𒁀 ni-i-ba  nība < 
 𒉌 𒄿 𒁀 ni-iᵐ-ba number > număra 

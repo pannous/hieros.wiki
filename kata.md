@@ -1,5 +1,6 @@
-The t of kata® is hidden in
+󴜩 󴜪 󴜫 󴜬 󴜧 󴜨 [[cut]]
 
+The t of kata® is hidden in
 𓌨 𓂋 ϧⲁⲧⲁⲣ⳼ katar κατά katá κάτω káto 𒆠𒋫 kita cata- (ϧ Khai) ʱunder, downwards  𓐍𓂋[[𓀒]]  
 𓌨𓂋 ϧⲁⲧⲁⲣ⳼ ϧⲁ- ϧⲁⲣⲟ⳼ hinter ᵏunder [[𓌨]] care ⇔ [[ante]]  
 𓌨 च्यवते cyavate, “to come forth, to fall down” 

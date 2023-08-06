@@ -5,6 +5,9 @@
 [𓌛](𓌛)  
 [[☽]] σελήνη selḗnē  
 
+[[𓄒]] 󳪕 󳪖  
+
+
 𓄿 𓋴 𓐍 𓌴 | sickle | aˡSichel sickle ⇔ 
 𓄿 𓋴 𓐍 𓌴 | sickle | [[scar]]ᵃˡ чарла čarla
 𓄿 𓋴 𓐍 𓌴 | sickle | [[scrape]ᵃˡ серп סערפּ срьпъ srĭpŭ  δρεπάνι दरांती ⇔ sterben   

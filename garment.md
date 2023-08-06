@@ -1,6 +1,9 @@
 [𓋳](𓋳)  
 
+𓋯 in Pharaoh 󴛄
+
 𐂧  
+
 
 𒌆 I₆ 	衣 yī yǐ Tuch "cloth" [[garment]]  
 

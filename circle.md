@@ -1,5 +1,8 @@
 # circle  ח-ג-ג chag ⇔ cruise course 𒆕 cycle [[go]]
 
+󴘼 󴘽 󴘾 󴘿 󴙀 󴙌 󴙍 󴚸 󴚹 󴚺 󴚻 󴚼 󴚽 󴚾 󴚿 
+󴈏 󴈐 󴈑 󴈒 󴈓 󴈔 󴈕 󴈖
+
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 •pasharad [[π]]"circle" ⇔ [[9]] new  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 •paćrad [[𓐍]] kraḍ Kreis >  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 ବୃତ୍ତ bruttô বৃত্ত britt porowhita پرهون parhun 𓍲 𓈖 𓏌 𓅱 𓍶 "circle"  
@@ -144,7 +147,9 @@ PIE *kʷékʷlos •kʷérkʷr
 𓈙 𓈖 𓍶 | ring | <?> σύνορο sýnoro = border [[syn]][[𓍯]] 𓎼 𓋴 𓐛 𓏤  
 
 󲌡 | 𓌤 collier 𜐜 𜐝 𜐞 𜐟 𜐠 𜐛 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  
-
+𓋜
+𓋝 𓋧 𓋨
+𓋩
 
 # Geo 𒆠 KIᵒ Gaia  Γῆ Gêᵒⁿ Geon
 𒆠𒅔𒁺 ki-in-du kindu  earth 𓊖 𓈋 𓇾 𓈉  
