@@ -1,7 +1,12 @@
 see [[susa]] Todo: restore from git!?!?  
 
+𒂊𒇴 E.lam 𒂊𒆷𒉏 e.la.NIM 𒂍𒉆 é-nam 𒀀𒆷𒈠 a-la-ma Elam
+
 [[Elamite]]  
 𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú  
+
+𒉏 NIM/NEM/NUM nàm, ni₇, nim, nù, num 
+𒉏 ≈ 𒆕𒁹 ≈ 𒋖 tu₈ tum₄
 
 Capitals:  
 [[Anshan]] up to the proto-elamite state 4th to 3rd millennium and [[Susa]] afterwards.  
@@ -10,7 +15,7 @@ Elam is initially referred to as Awan 𒀀𒉿𒀭𒆠 a-wa-anᴷᴵ "City / Cou
 
 Banesh near [[Anshan]] occupied from the sixth millennium BC  
 
-# ʰElam 𒉏𒈠𒆠  
+# ʰElam 𒉏𒈠𒆠
 𒉏𒆠 NIM.KI "High Land" רמא el'rāmā @ Iran  
 Elamite 𒄬𒆷𒁶𒋾 ḫalla-tam₆-ti /haltamti/  
 Linear 𜎾𜎅𜏂𜏔𜎅𜏧 •Halʿtamʿti  
@@ -32,13 +37,13 @@ Much corruption of the name over the ages, but reconstructable via syllabaries:
 The Medes  𐎶𐎠𐎭 Māda- Μηδοι Mēdoi Latin: Medi 𒆳𒈠𒁕𒀀𒀀 {mat}Madaya 𒈠𒋬𒀀𒀀 Mātāya  
 𒆳 𒋬𒀀𒀀 𐎢 𐎺𐎩 ᵗhūja  
 
-# Awan & Anshan  
+# Awan & Anshan
 "The mighty kingdom of Awan defeated Ur and Sumer and held hegemony for 356 years"  
 
-# El'Lamm El'ram  
+# El'Lamm El'ram
 𒇻 <?> 𒉏𒆠 רמא el'rāmā @ Iran  
 
-# El'Limes  
+# El'Limes
 𒌋𒀸𒋰𒆸𒈨𒄑 eli-mi-is limis boundary  
 𒇷𒈪𒋾 li-mi-ti limit surrounding (cities round it)  
 
@@ -173,7 +178,7 @@ Given that Egypt had [very strong ties](https://en.wikipedia.org/wiki/Egypt%E2%8
 𒆍𒀭𒊏𒆠 Bāb𒀭raⁿ "Gate to Iran/Elam" [[Babylon]]  
 
 
-# Ishtar Esther Eastern  
+# Ishtar Esther Eastern
 Ishtar may be associated with the Eastern Venus. ⇔ Queen Vashti  
 The Book of Esther "the Megillah" "the Scroll" takes place in Elam 5th BCE  
 Mordecai ≈  Marduk  

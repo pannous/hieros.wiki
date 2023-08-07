@@ -1,7 +1,7 @@
 𒊑 ri 𐎍 R/L IR 𒅕  
 𐋅 RI carian letter!  
 
-𐀪 ri 󲀀  
+𐀪 ri 󲀀 𓂋 𓐍 𓇋 𓇋 𓏏 𓅛 𓀀 𓏥 𓁐 "mankind,  subjects, common folk" 
 
 IR [[𒅕]]  
 RI [[𒊑]]  

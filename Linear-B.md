@@ -737,6 +737,7 @@ cyperus	*124
 𐂮 	LB166  
 𐂯	LB167  
 𐂰	LB168  𔕬 tú • Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
+𐂰 LB168  <> 𔗧 ka 𔓊 la
 
 𐂱	LB169  
 𐂲	LB170  
@@ -1057,10 +1058,10 @@ A proposal to include oracle bone script in Unicode is being prepared.[21] Codep
 𐄾	65854	𐄾	1013E	AEGEAN MEASURE SECOND SUBUNIT  
 𐄿	65855	𐄿	1013F	AEGEAN MEASURE THIRD SUBUNIT  
 
-# Gender 𓄿 𓅱 𓅮 𓅭 𓅬  
+# Gender 𓄿 𓅱 𓅮 𓅭 𓅬
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
-### Gender in Linear A/B 𐀠 𐀁 𐀴  
+### Gender in Linear A/B 𐀠 𐀁 𐀴
 
 𐙫 I 𐘇 A 𐘇 a neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
@@ -1072,7 +1073,7 @@ Linear-B
 𐂊	SAU  die Sau sod! sog gilt  
 𐂋	ESAU der Eber boar pig pork  
 
-# VIR 𓆑  
+# VIR 𓆑
 𐀞 pa' fēil 非 𐀸 vn 𐀺 > vir "male" person  
 𐘂 PA male පුරුෂ puruṣa පිරිමි pirimi (IE Sinhalese) ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
 
@@ -1103,7 +1104,7 @@ Collective / Kid forms might correspond to neuter
 
 𐁒 ⋍ 𐘏 same series in Linear B/A orthography  
 
-# Mixed orthography  
+# Mixed orthography
 The linear A form 𐘠 TI (⋍ 𐀴 ti) occurs in Linear B  
 𐀥 => 𐂆 ≠ 𐂇  
 𐁒 => 𐂈 ≠ 𐂉  

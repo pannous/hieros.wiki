@@ -1,3 +1,4 @@
+[[𓇩]]
 𓏞 𓏛 | writing, depiction, record, papyrus roll, letter, document |  
 𓏛 𓏏 𓏤 𓍼 | papyrus-roll |  
 𓏛 𓏏 𓏤  | papyrus roll, book, letter, dispatch | le'ter t.𓏤   ≠ [[3]] !?  
