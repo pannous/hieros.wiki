@@ -89,7 +89,7 @@ Sorted:
 󲃜 󲃝 󲃞 󲃟  
 
 󲎣 󲄬 󲄭 󲈧 󲀤 󲆋 󲆌 󲆒 󲈶 | ≠ 𔓇 𓅾  
-󲍪 󲆏 󲉕 󲌂 󲌃 󲌄 󲌅 󲌔 󲁷 󲁸 󲁹 󲁺 󲁻 󲁶 󲏭  󲏗 󲎒 󲎓 󲎔 󲋋 | 𓅨 𓅩 𓅪 𓅫 𓅬 𓅭 𓅱 !  
+󲍪 󲆏 󲉕 󲌂 󲌃 󲌄 󲌅 󲌔 󲁷 󲁸 󲁹 󲁺 󲁻 󲁶 󲏭  󲏗 󲎒 󲎓 󲎔 󲋋 | 𓅨 𓅩 𓅪 𓅫 𓅬 𓅭 𓅱 𓅓 𓅮 𓅯 𓅷 !  
 󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𔓀 wá/wí ⋍ εὐ "good"  𔓀 wà wasp 𔓀 𔓁 𔓖 wà/wì/bè bee •bono⋍Biene 𔓀 •beetle ⋍ 𔓁 Wabe? ≠ 𐘋 ME miel  
 󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 fly
 󲂂 󲏊 󲋜 󲋞 󲏶 |  spider
@@ -151,177 +151,177 @@ https://fontlibrary.org/en/font/cretan-hieroglyphs
 0xF2018 󲀘  CH015
 0xF2019 󲀙  dagger  𐂎 𐙢 𐃉 𐃋 𔘙 𐘹 TU  
 0xF201a 󲀚 𓂦 𓂥 𓂡 ? ⇔ 󲀍 𓂝  CH016
-0xF201b 󲀛  CH01
-0xF201c 󲀜  
+0xF201b 󲀛  CH017
+0xF201c 󲀜  CH018
 0xF201d 󲀝  
 0xF201e 󲀞 𐁑 𐂁  
-0xF201f 󲀟  
+0xF201f 󲀟  CH019
 0xF2020 󲀠  
-0xF2021 󲀡  
-0xF2022 󲀢  
-0xF2023 󲀣  
-0xF2024 󲀤  
-0xF2025 󲀥  
-0xF2026 󲀦  𐁑 ?  
-0xF2027 󲀧  
-0xF2028 󲀨 𓌕? 𐀅?  
-0xF2029 󲀩 𓌻 ?  
+0xF2021 󲀡  CH020
+0xF2022 󲀢  CH021
+0xF2023 󲀣  CH022
+0xF2024 󲀤  CH023
+0xF2025 󲀥  CH024
+0xF2026 󲀦  𐁑 ?  CH023b!
+0xF2027 󲀧  CH025
+0xF2028 󲀨 𓌕? 𐀅?  CH026
+0xF2029 󲀩 𓌻 ?  CH027
 0xF202a 󲀪 𓌻 ?  
-0xF202b 󲀫 𓏢 ?  
+0xF202b 󲀫 𓏢 ?  CH028
 0xF202c 󲀬  
-0xF202d 󲀭  
+0xF202d 󲀭  CH029
 0xF202e 󲀮  
-0xF202f 󲀯 𐘘 𐀚 ≠ 󲂍 󲂏 󲂐 󲂎 𐀩  
+0xF202f 󲀯 𐘘 𐀚 ≠ 󲂍 󲂏 󲂐 󲂎 𐀩  CH030
 0xF2030 󲀰  
-0xF2031 󲀱  !  
-0xF2032 󲀲  𓋴  
+0xF2031 󲀱  !  CH031
+0xF2032 󲀲  𓋴  CH032
 0xF2033 󲀳  
 0xF2034 󲀴 𓋿  
-0xF2035 󲀵 𓌡 ?  
-0xF2036 󲀶  
-0xF2037 󲀷  
-0xF2038 󲀸 󲀹 𐘇 𐀀 𔘭 A axe 󲃏  
+0xF2035 󲀵 𓌡 ?  CH033
+0xF2036 󲀶  CH034!
+0xF2037 󲀷  CH035
+0xF2038 󲀸 󲀹 𐘇 𐀀 𔘭 A axe 󲃏  CH036
 0xF2039 󲀹 ≈ 𜐵 𜐶 𜐷 𜐻 𜐲 𜐳 𜐴 ? ≈ 𐙩 𐂚 bronze 𐘰 PA₃ Beil ?  
-0xF203a 󲀺  
-0xF203b 󲀻  
-0xF203c 󲀼 zink 𐀼 za sank šonk 𓋴 𓋹 𓈖 𓐍 ⲱⲛϧ 𓃶  
-0xF203d 󲀽  
+0xF203a 󲀺  CH037
+0xF203b 󲀻  CH038
+0xF203c 󲀼 zink 𐀼 za sank šonk 𓋴 𓋹 𓈖 𓐍 ⲱⲛϧ 𓃶  CH039
+0xF203d 󲀽  CH040
 0xF203e 󲀾 𐘌 QA 𐀣 qa ≠ 𐘺•KO 𐀒 ko 𐀑 ki kettle  
-0xF203f 󲀿  
+0xF203f 󲀿  CH041
 0xF2040 󲁀  
 0xF2041 󲁁  
-0xF2042 󲁂 𓊋 [[𒂅]] [[𒋁]] [[𓂝]]  
-0xF2043 󲁃  
-0xF2044 󲁄 𐘱 JA  
+0xF2042 󲁂 𓊋 [[𒂅]] [[𒋁]] [[𓂝]]  CH042
+0xF2043 󲁃  CH043
+0xF2044 󲁄 𐘱 JA  CH044
 0xF2045 󲁅  
 0xF2046 󲁆  
 0xF2047 󲁇 𓉿  
-0xF2048 󲁈 𐘯 NU 𐀝 nu  
-0xF2049 󲁉 ⇔ 𜑅 𜑆 𜑇  
+0xF2048 󲁈 𐘯 NU 𐀝 nu  CH045
+0xF2049 󲁉 ⇔ 𜑅 𜑆 𜑇  CH046
 0xF204a 󲁊  
-0xF204b 󲁋 𓎸 𓎹  
+0xF204b 󲁋 𓎸 𓎹  CH047
 0xF204c 󲁌  
-0xF204d 󲁍  
-0xF204e 󲁎  
+0xF204d 󲁍  CH048
+0xF204e 󲁎  CH049
 0xF204f 󲁏  
-0xF2050 󲁐  
-0xF2051 󲁑  <<<  
-0xF2052 󲁒  𐘿 QE 𐀤 qe  
-0xF2053 󲁓  𓐍  
-0xF2054 󲁔  𜑤  𐂜 :  
-0xF2055 󲁕  𐂴 𐙮 𐙔  
-0xF2056 󲁖  
-0xF2057 󲁗  ≈ 𐂮𐘺 𐂮𓄜 𐂯𓄜 𐂢  
-0xF2058 󲁘  ship / boat 𐙅 𐛥 𐛦  [[𓊠]] [[𓊟]] [[𓊞]] [[𓊛]]  
+0xF2050 󲁐  CH050
+0xF2051 󲁑  <<< CH051 
+0xF2052 󲁒  𐘿 QE 𐀤 qe  CH052
+0xF2053 󲁓  𓐍  CH053
+0xF2054 󲁔  𜑤  𐂜 : CH054 
+0xF2055 󲁕  𐂴 𐙮 𐙔  CH054b!
+0xF2056 󲁖  CH055
+0xF2057 󲁗  ≈ 𐂮𐘺 𐂮𓄜 𐂯𓄜 𐂢  CH056
+0xF2058 󲁘  ship / boat 𐙅 𐛥 𐛦  [[𓊠]] [[𓊟]] [[𓊞]] [[𓊛]]  CH057
 0xF2059 󲁙  
-0xF205a 󲁚  
-0xF205b 󲁛  <<⇔>  
-0xF205c 󲁜  
+0xF205a 󲁚  CH058
+0xF205b 󲁛  <<⇔> CH059 
+0xF205c 󲁜  CH060
 0xF205d 󲁝  
 0xF205e 󲁞  
-0xF205f 󲁟 𐘞 SA 𐀭 sa  
-0xF2060 󲁠  𓃶 vs 𓃙 𓃚 𓃵 𓃘 𓃲 𓃴  
+0xF205f 󲁟 𐘞 SA 𐀭 sa  CH060d!
+0xF2060 󲁠  𓃶 vs 𓃙 𓃚 𓃵 𓃘 𓃲 𓃴  CH061
 0xF2061 󲁡 𓃾 𓄀 𓃒 𓃓 𓃽 𒋫 alpha 𔒃 𔑺 𔑾 𔒀 𔑼 𔒁 𔑻 Vieh 𔑿 Muh 𓏠 𓈖 𓃒 𔒄 ka/ga cow/gaw heifer 𓃖 𔑺  
-0xF2062 󲁢 Taur 𐘄 TOʳ 𐀵 toʳ > •thro  
+0xF2062 󲁢 Taur 𐘄 TOʳ 𐀵 toʳ > •thro  CH063
 0xF2063 󲁣  
-0xF2064 󲁤  
-0xF2065 󲁥  
+0xF2064 󲁤  CH064
+0xF2065 󲁥  CH065
 0xF2066 󲁦  
 0xF2067 󲁧  
-0xF2068 󲁨  
-0xF2069 󲁩  
-0xF206a 󲁪  
-0xF206b 󲁫  
-0xF206c 󲁬  
-0xF206d 󲁭 𓃢 𓃭 󳢳 󳢴  
-0xF206e 󲁮  
+0xF2068 󲁨  CH066
+0xF2069 󲁩  CH067
+0xF206a 󲁪  CH068
+0xF206b 󲁫  CH069
+0xF206c 󲁬  CH070
+0xF206d 󲁭 𓃢 𓃭 󳢳 󳢴  CH071
+0xF206e 󲁮  CH072
 0xF206f 󲁯  
-0xF2070 󲁰  
+0xF2070 󲁰  CH073
 0xF2071 󲁱  
-0xF2072 󲁲  
-0xF2073 󲁳 𓃠  
-0xF2074 󲁴  
-0xF2075 󲁵  
-0xF2076 󲁶 owl 𓅓 omega  
-0xF2077 󲁷  
-0xF2078 󲁸  
-0xF2079 󲁹  
-0xF207a 󲁺  
-0xF207b 󲁻  
-0xF207c 󲁼 𓆑 ?  
+0xF2072 󲁲  CH074
+0xF2073 󲁳 𓃠  CH075
+0xF2074 󲁴  CH076
+0xF2075 󲁵  CH077
+0xF2076 󲁶 owl 𓅓 omega  CH078
+0xF2077 󲁷  CH079
+0xF2078 󲁸  CH080
+0xF2079 󲁹  CH081
+0xF207a 󲁺  CH082
+0xF207b 󲁻  CH083
+0xF207c 󲁼 𓆑 ?  CH084
 0xF207d 󲁽  
 0xF207e 󲁾 𓈖 ?  
 0xF207f 󲁿  
 0xF2080 󲂀  
 0xF2081 󲂁  
-0xF2082 󲂂 arachne ⇔ 𐘥 KE 𐀐 ke  
-0xF2083 󲂃  
+0xF2082 󲂂 arachne ⇔ 𐘥 KE 𐀐 ke  CH085
+0xF2083 󲂃  CH086
 0xF2084 󲂄  
-0xF2085 󲂅  
-0xF2086 󲂆  
+0xF2085 󲂅  CH087
+0xF2086 󲂆  CH088
 0xF2087 󲂇  
 0xF2088 󲂈  
-0xF2089 󲂉  
-0xF208a 󲂊  
-0xF208b 󲂋 <<  
-0xF208c 󲂌  
+0xF2089 󲂉  CH089
+0xF208a 󲂊  CH090
+0xF208b 󲂋 <<  CH091
+0xF208c 󲂌  CH092
 0xF208d 󲂍 𐀩 ≠ 󲀯 𐘘 𐀚 󲀰  
 0xF208e 󲂎  
 0xF208f 󲂏  
 0xF2090 󲂐  
-0xF2091 󲂑  
-0xF2092 󲂒  
+0xF2091 󲂑  CH093
+0xF2092 󲂒  CH094
 0xF2093 󲂓  
 0xF2094 󲂔  𐙿 𓍱 ⴴ ɣ γ ⇔ 𐚌 𐙪 𐋁 Ɡ @  
-0xF2095 󲂕  
-0xF2096 󲂖  
-0xF2097 󲂗 𐘃 TE 𐀳 te tree  
+0xF2095 󲂕  CH095
+0xF2096 󲂖  CH096
+0xF2097 󲂗 𐘃 TE 𐀳 te tree  CH097
 0xF2098 󲂘  
-0xF2099 󲂙  
+0xF2099 󲂙  CH098
 0xF209a 󲂚 tear ≈ 𐀳 te 𐘃 TE tree  
-0xF209b 󲂛  
+0xF209b 󲂛  CH099
 0xF209c 󲂜  
-0xF209d 󲂝  
+0xF209d 󲂝  CH100
 0xF209e 󲂞  
-0xF209f 󲂟  
+0xF209f 󲂟 CH101 
 0xF20a0 󲂠  
 0xF20a1 󲂡  
-0xF20a2 󲂢  
-0xF20a3 󲂣  
+0xF20a2 󲂢  CH102
+0xF20a3 󲂣  CH103
 0xF20a4 󲂤  
-0xF20a5 󲂥 𐀛 ni 𐘝 NI νικύλεον nikuleon ≈ نَخْلَة naḵla "date palm; date, fig"  
-0xF20a6 󲂦  
-0xF20a7 󲂧  
-0xF20a8 󲂨 𒀭 𓇼 🌞 ☀ ☼ 𓇳 ☉  
+0xF20a5 󲂥 CH104 𐀛 ni 𐘝 NI νικύλεον nikuleon ≈ نَخْلَة naḵla "date palm; date, fig"  
+0xF20a6 󲂦  CH105
+0xF20a7 󲂧  CH106
+0xF20a8 󲂨 𒀭 𓇼 🌞 ☀ ☼ 𓇳 ☉  CH107
 0xF20a9 󲂩 𒀭 𓇼  
-0xF20aa 󲂪 <<  
+0xF20aa 󲂪 <<  CH108
 0xF20ab 󲂫  
-0xF20ac 󲂬  
+0xF20ac 󲂬  CH109
 0xF20ad 󲂭  
-0xF20ae 󲂮  
-0xF20af 󲂯  
+0xF20ae 󲂮  CH110
+0xF20af 󲂯  CH111
 0xF20b0 󲂰  
-0xF20b1 󲂱 ka [[𐘾]] KA [[𐀏]] ka [[kar]] 𐊨 ʘ q  
+0xF20b1 󲂱 ka [[𐘾]] KA [[𐀏]] ka [[kar]] 𐊨 ʘ q  CH112
 0xF20b2 󲂲 kar ka/ro cross  
 0xF20b3 󲂳 ro 𐝁 𐘁 RO 𐀫 ro  
-0xF20b4 󲂴  𐀇 di 𐘆 DI  
-0xF20b5 󲂵 𓈋 𓈉 ⲧⲟⲟⲩ! طُور ṭūr ተራራ tärara טוּרָא ṭūrā ⲧⲟⲟⲩ тағ tağ тау tau тав taw too սար sar ደብር däbr thaba  
+0xF20b4 󲂴  𐀇 di 𐘆 DI  CH113
+0xF20b5 󲂵 CH114 𓈋 𓈉 ⲧⲟⲟⲩ! طُور ṭūr ተራራ tärara טוּרָא ṭūrā ⲧⲟⲟⲩ тағ tağ тау tau тав taw too սար sar ደብር däbr thaba  
 0xF20b6 󲂶 domes ⇔ 𒌉 DUMU  
 0xF20b7 󲂷 Berg boob 𒌉 Bub  
-0xF20b8 󲂸 𜎔 𜎕 𜎖 𜎌 𜎍 𜎋 𜎎 𜎏 𜎐 𜎑 𜎒  
+0xF20b8 󲂸 𜎔 𜎕 𜎖 𜎌 𜎍 𜎋 𜎎 𜎏 𜎐 𜎑 𜎒  CH115
 0xF20b9 󲂹  
-0xF20ba 󲂺  
+0xF20ba 󲂺  CH116
 0xF20bb 󲂻  
-0xF20bc 󲂼  
-0xF20bd 󲂽  
-0xF20be 󲂾  
-0xF20bf 󲂿 whale?  
-0xF20c0 󲃀 head of ?  
-0xF20c1 󲃁  
-0xF20c2 󲃂  
+0xF20bc 󲂼  CH117
+0xF20bd 󲂽  CH118
+0xF20be 󲂾  CH119
+0xF20bf 󲂿 whale?  CH120
+0xF20c0 󲃀 head of ?  CH121
+0xF20c1 󲃁  CH122
+0xF20c2 󲃂  CH123
 0xF20c3 󲃃  
-0xF20c4 󲃄  
-0xF20c5 󲃅  
+0xF20c4 󲃄  CH124
+0xF20c5 󲃅  CH125
 0xF20c6 󲃆  
 0xF20c7 󲃇  
 0xF20c8 󲃈 𐀳 te 𐘗  
