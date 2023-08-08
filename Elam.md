@@ -8,6 +8,10 @@ see [[susa]] Todo: restore from git!?!?
 𒉏 NIM/NEM/NUM nàm, ni₇, nim, nù, num 
 𒉏 ≈ 𒆕𒁹 ≈ 𒋖 tu₈ tum₄
 
+One woman was called E-la-mì-tum
+
+meni of Hatamti
+
 Capitals:  
 [[Anshan]] up to the proto-elamite state 4th to 3rd millennium and [[Susa]] afterwards.  
 

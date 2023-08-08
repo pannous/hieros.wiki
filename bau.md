@@ -8,8 +8,7 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [[𒁈]] preike(stuhl) barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  
 [[𒅁]]𒉌  ib.ni bauen build ≠ ebenen √[[bau]]  
 [[𒂍]] 𒂍𒊒 	pit-ru | pit-raw plot  “(mythical) unbuilt plot, waste space”  
-
-𓅙 𓃀 𓏏 𓊌 brick ⲧⲱⲃⲉ tōbe ጡብ ṭub طُوبَة ṭūba 𑐀𑐟𑐥𑐵 atapā adobe tubali tube > τούβλο toúvlo = Tölpel (blockhead) ☑  
+[[𓅙]] 𓃀 𓏏 𓊌 brick ⲧⲱⲃⲉ tōbe ጡብ ṭub طُوبَة ṭūba 𑐀𑐟𑐥𑐵 atapā adobe tubali tube > τούβλο toúvlo = Tölpel (blockhead) ☑  
 
 
 𒂊𒁍𒊻𒍑 e-bu-us erbaut (he)built ⇔ opus  
