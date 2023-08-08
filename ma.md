@@ -1,3 +1,5 @@
+[[𓅓]] [[𓁹]] ma.[[ge]] [[make]] < [[mir]] 𓁹  
+
 [[𒈠]] MArine  
 [[𒈣]] MArine  
 [[𒈬]] MU, moi, me  
@@ -14,6 +16,7 @@
 [[𐀔]] ma  
 [[𔕖]] mà  
 
+
 𓉧 ⲙⲁⲛ- ⇔ 𒉆 NAM  
 𓅓 gerund locative, mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
 
@@ -26,7 +29,6 @@
 𓋹 •Zink > կյանք   kjankʰ > [[sank]] > ⲱⲛϧ ˢōnx ⲱⲛϩ  
 
 
-[[𓅓]][[𓁹]] ma.[[ge]] [[make]] < [[mir]] 𓁹  
 
 [[ⲙ]] μαι ⋍ moi verb suffix ( < [[mir]] )  
 

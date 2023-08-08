@@ -39,6 +39,9 @@ neuter 		| male 				| female 			| collective / comment
 𐀘 mu:Muh 	| 𐂍 BA:bull		| 𐂌 cow 				| 𐀕 me ox 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ mäh?  𐂍 beef  
 𐘕 MU:Rind	| 𐘖 amar bull	| 𐘕𐘘 MuhKuh 		| 𐘋 ME 𐛊 𐛋 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ Menge 𐛋 𐛖 cattle (𐘸 KI)  𐘕𐘘 SI ≠ Stier  
 
+𐀘 mu móskhos 𐂍 ‘young bull / calf’ Arm. mozi ‘calf’
+
+
 𐘇 Das Beil, axe is not ox
 
 The extremely strong [[taur]] root is missing in this table  

@@ -10,6 +10,10 @@
 [[𓄝]] 𒋾𒊏	ti'rah₂	ti'rah 𓂧 𓂋 𓄛 𓄜 𓄝 "to shoot an arrow"  
 [[𓀎]]  
 
+𐘄 TO 𐀵 to 󲀕 tóxon toxeûma "arrow" 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 (Sean Whalen / stlatos )
+𐠯 ti 𐘠 TIʳ 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 𔖪	 za 𔖩 	zi  𓌕 𒌀 𒋾 
+
+
 𓐬 𓐧 𓐭
 
 𐙇 𐛧 𐛨 𐛩 𐛪 𐛫 𐙣 𐙤 𐙥 𐘤 𐃇 𐃘 𐃆  

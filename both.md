@@ -39,3 +39,5 @@
 2 < 2½ < 3
 𒋻 BU.TAR ≈ 𓌕 ⋍ 𒁁 ⋍ 𒍗 bad •bda₂! 𒋻 both
 𒋻 da₂ bu.da₂bu tube 𒆹𒋻 inᵇdaᵇ أُنْبُوب ʔunbūb 𓉐
+
+𐀣 qa 𐘌 QA *H₂ambhi ‘two / both / on both sides’ > amphoreús ‘two-handled jar with narrow neck’

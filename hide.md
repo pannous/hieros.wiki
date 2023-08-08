@@ -14,3 +14,6 @@
 𒄭𒇲	HI.la₂ heil- < καλύπτω kalúptō ⇔ occulō  
 
 𓎛 𓂝 𓉐 house < hut < [[hide]] ⇔ [[skin]] [[𓄛]] [[tent]] ⇔ heissen  
+
+𓄚 𓈖 𓏏 𓄛 •Hunte > Häute > [[hide]]s
+𓄚 𓈖 𓄛    skin <> 𓄚 𓈖 𓋳 σκηνή skēnḗ "tent"

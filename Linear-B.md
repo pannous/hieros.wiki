@@ -318,6 +318,7 @@ M
 𐀔	MA! 𐠔	MA 𐀔𐀲 = mash 𓄟 𓄠 𓋤 𐀔𐀏 MArsch/Mark  
 𐀖	MI µ Nvy! νvy 𓐛 𔗷 a 𓂝 अस aṃs 𔗷 𔗸 arm ⋍ 𓂟  
 𐀗	MO mono:single Manu 𐀗👈  
+𐀕 ME miel 𓆤 󲂄 󲂃 宓 mì 必 bì bee
 𐀕	MEʳ 𓍁 𐀄 𓌹 𓌸 𓌻  𐀄-𐀕 U-ME ≈ amore 𒀫 amar •calf vs Mäh   𐀕𐀙 -manner -ment! (being/habend)  
 𐀘	MU Muh:Kuh/Bos  
 𐀪	RI ER vir *renmin 亻人 rén 𐀪 rin  
@@ -372,6 +373,7 @@ R
 𐀨	REGal=LEGal 𐀨 𐚆  
 𐀨 re ⊾ rect(angle) !  
 𐀨	Rad𓇳 / Lad 𐀨   𐀥𐀨 child < puert:birth  
+𐀬 ru RUNGO rhúgkhos pig’s snout? 
 𐀬	ru RY RW  𐀁𐀬𐀲=eryt  
 𐀬	lu	≠ ¬LA 𐀬wROng  
 𐀩	Le (re) lance ⇔ 𐀪	ri/vir 𐂀  

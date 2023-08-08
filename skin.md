@@ -1,5 +1,9 @@
 # skin
 
+𓄚 𓈖 𓄛 skin
+
+𓄚 𓈖 𓏏 𓄛 •Hunte > Häute > hides
+
 [[𒋢]]
 
 [𓄛](𓄛)  

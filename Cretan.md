@@ -16,8 +16,8 @@ Unsorted:
 
 
 Sorted:  
-󲀀 󲍤 󲉣 󲀥 󲀦 󲅁 󲅀 󲀧 󲌳 󲇒 󲎎  | 𐀪 ri 𐘬 𐛍 sir 𓀜 𓀝 𓀂 𓀁 er vir 𒇽 𐙇 𐚊 𐙚 𐘥 𐘨 𐘧  󴩮
-󲃤 󲃥 󲄪 󲄫 󲀜 󲎆 󲀝 󲀞 󲈖 󲉋 | 𐂁 𐁑 𐁐	mul female  
+󲀀 󲍤 󲉣 󲀥 󲀦 󲅁 󲅀 󲀧 󲌳 󲇒 󲎎  | 𐀪 ri 𐘬 𐛍 sir 𓀜 𓀝 𓀂 𓀁 er vir 𒇽 𐙇 𐚊 𐙚 𐘥 𐘨 𐘧 󲅀 𐀙 na andro- 󴩮 
+󲃤 󲃥 󲄪 󲄫 󲀜 󲎆 󲀝 󲀞 󲈖 󲉋 | 𐂁 𐁑 𐁐	mul female 𐀼 za 
 󲏟 󲀁 󲀂 󲃠 󲃡 󲌈 󲋡 󲏅 󲇥 | 𓀔 𓀂 𓀁  
 󲏩 󲀃 󲈒 󲃢 | 𐀒 ko Kopf qooph (Serra, Soldani)  
 󲉛 󲃣 󲇽 󲅺 | ^^  
@@ -30,14 +30,14 @@ Sorted:
 󲂌 󲍝 󲊿 󲂏 󲂐 󲉈 󲇈 󲇖 󲆕 󲈍 󲄓 󲄔 󲄕 󲉔 | 𐙴 𐙋 𜎜 NU 𔒴 nu 𐊵 /n/ 𐊜 𔕳 󲆑 𐀚 NE nord 𓇉 𓇊 𓇇 𓆰 𐃐 𐚕 𐀂 𐀙 𐀦 𐛗 𐛺  
 󲀯 󲅳 󲅴 󲀰 | 𔘼 𐘘 RU 𐀬 ru ≈ 󲂍 󲂐 󲇬 󲂎 | 𐀩 re 𐘤  󲅹 󲍈 󲆅 󲅥 󲅦  𜟹 𜟺 𜟻 𜟼 𜟽 𜟾
 󲌑 󲌙 󲂴 | 𐀇 di 𐘆 DI 𐛃  𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐙊  𜎅 𜯡 
-󲄳 󲇶 󲄴 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 󲀗 󲀘 󲍷 󲉍 󲀙 󲇼 󲄶 󲄷 󲄸 󲏦 | 𓌕 𒌀 𒋾 𐠯 ti	𐘠 TI 𔖪	 za 𔖩 	zi 𓉻 𐂎 𐘹 𐙢 𐃉 𐃋 𐘹 TU dagger  
+󲄳 󲇶 󲄴 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 󲀗 󲀘 󲍷 󲉍 󲀙 󲇼 󲄶 󲄷 󲄸 󲏦 | 𓌕 𒌀 𒋾 𐠯 ti	𐘠 TI 𔖪	 za 𔖩 	zi 𓉻 𐂎 𐘹 𐙢 𐃉 𐃋 𐘹 TU dagger 𐘄 TO tóxon toxeûma
 󲆟 󲆫 󲉶 󲆭 󲈺 󲇡 󲆲 󲆳 󲉪 󲅌 󲆘 󲅍 󲅎 󲉨 󲅏 󲍴 󲉴 󲃑 󲃒 | 𔖱 𔖲 ra 𔖭	er 𓇅 𓌉 𓎗 𜎇 ⇔ 󲉡 󲆦 𐘁  
 󲇇 󲅑 󲅒 󲅏 󲉉 󲅐 󲍳 󲊹 󲎬 󲊞 󲊆 󲍇 󲎞 󲊯 󲊘 | 𜎆 𜎅 𜎂 𐘤 𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐀞 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐀡 𐂚 𐊑 𐋅 𐙩 𐜡 𐛕  
-󲈗 󲅓 󲅔 󲇚 󲅕 󲂚 󲅖 󲅗 󲇁 󲂙 󲉺 󲇜 󲃅 | 𒋰 𒀀 𜎄 𐀝 𐁖 𐀳 𐚚 𐀋 𐀭 sa 𓇓 𔗳 ri 𜎢 󲅖 𐘃 TE tear :
+󲈗 󲅓 󲅔 󲇚 󲅕 󲂚 󲅖 󲅗 󲇁 󲂙 󲉺 󲇜 󲃅 | 𒋰 𒀀 𜎄 𐀝 𐁖 𐀳 𐚚 𐀋 𐀭 sa 𓇓 𔗳 ri 𓈘 𓈐 𜎢 󲅖 𐘃 TE tear : 
 󲂗 󲂘 󲂢 󲇕 󲎌 󲄊 󲄋 󲉞 󲍄 | 𐘃 𐝠 TE tree dendron 𓆭 𓆮 󳽷 󳽸 󳽹 󳽺 󳽳 󳽴 󳽵 󳽽 󳽻  󳽾 𐂷 󳽿 󳾀  
 󲂝 󲊁 󲆄 󲂞 󲄌 󲈈 | 𔓇 󳽶 󳾇 𓆱 𐙗 𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 ( Serra )  
 󲂛 󲂜 󲇏 󲊼 󲈮 󲍮 󲎛 󲎿 󲇵 󲂟 󲂠 󲄎 󲄏 󲄐 󲄑 󲄒 󲎽 󲎼 󲄍 󲇴 󲂡 󲈁 | 𓆰 󳾁 󳾅 󳾆 󳾂 󳾃 󳾄 ___ ? 𐚂  
-󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡  | 𐝆 𐝃 fractions  
+󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡  | 𐝆 𐝃 fractions 𐀄 u •hook 
 󲆢 󲆣 󲈲 󲀵 󲀶 󲈸 󲈪 󲈫 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱 󲆛 󲆜 󲆞  | 𐝐 𓍈 𓍇   𓋴 𓇑 𓇓 𓇔 𓇗 𓇖  
 󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴  󲈭 󲉷 󲆥 󲈾 󲈿 󲊃 󲊄 󲊂 󲃈 󲃉  | 𐝆 𐝃 𐝂 𐝀 𐝅 𐝄 𐝕 𐝃𐝄 𐝁𐝁 𐝇 𐝔 fractions  
 󲈣 󲅜 | 𜎒 𜎏 𐙦 𐘽 𐘫 𐘪 𐘜 𐚚 𓈗 𒈝 𒋞 𒈱 𓈐 𓈘 𜡼 𜡽
@@ -49,7 +49,7 @@ Sorted:
 󲎅 󲎹 󲎸 󲇙 󲄦 󲍞 󲀹 󲀸 󲆖 󲄧 󲃏 󲈽 | 𐘇 𐀀 𔘭 A 𐀀-𐀒-𐀰-𐀚	 a-ko-so-ne ἀξίνη axínē 𒍏𒄩𒍣𒅔 ḫaṣṣinnu axe  
 󲈄 󲈇 󲄀 󲁞 󲄁 󲁟 󲁜 󲁝 󲎀 󲍢 󲍅 󲁪 | ass 𐘞 S 𐀭 sa •za 𔒈 zu  
 󲅼 󲅽 󲂒 󲇓 󲂓 󲂔 󲊝 󲊻 | 𓎫  
-󲂽 󲌲 | 𐘫 𐘪 𐘜  󲃦 󲈟 
+󲂽 󲌲 | 󲈟 󲃦  𐘫 𐘪 𐘜  
 󲀊 󲀅 󲀇 󲈓 󲃦 󲏓 󲃧 󲍘 󲊚 󲈟 | 𐙀 𐁙 ≠ 𐁉   𓁹 𓁺 𓁻 𓁼 𜏵	𜏳 𜏴 𜏶 𜏷 𜏵 𜏿 𓎫 𔐙 𓂋  
 󲊒 󲂮 󲂬 󲀆 󲂭 󲊊 󲏝 󲌺 󲋂 󲀈 󲅞 󲅟 󲌵 󲋸 󲉘 󲉆 󲉽 󲇻 󲇸 󲆑 󲉢 | 𓊖 𐙝 𓇳 ☉ 𐙟 𔗆 𔘷 𔗇 𔗛 𓇵 𔕳 𔓎 𔓏  
 󲅠 󲅡 󲇿 󲈀 󲁒 󲂑 󲈩 󲁓  | 𓐍 𔓐 𐘿 QE 𐀤 qe ʘ q  
@@ -78,7 +78,7 @@ Sorted:
 󲎜 󲄠 󲄡 󲁉 󲁊 󲇠 | 𜑅 𜑆 𜑇 @ Elamite  
 󲁖 󲁗 | ≈ 𐂮𐘺 𐂮𓄜 𐂯𓄜 𐂢 𐂡 𐙒  𐝤  𐜃  𐜄   𐜅   𐜆  | 𐂻  
 󲎍 󲉀 󲄢 󲄣 󲁘 󲁙 󲊅 󲂾 󲂿 󲋫 󲋬  
-󲀽 󲀾 󲇝 󲄹 󲄺 󲄻 󲎝 󲄼 󲁋 󲁌 󲊣 󲋅 󲊌  | 󲀽 󲀾 𐘌 QA 𐀣 qa "kettle / can"  
+󲀽 󲀾 󲇝 󲄹 󲄺 󲄻 󲎝 󲄼 󲁋 󲁌 󲊣 󲋅 󲊌  | 𐘗 NE ≈ 󲄹 ne oínē 󲀽 󲀾 𐘌 QA 𐀣 qa "kettle / can"  
 󲄾 󲄽 󲇹 󲁐 󲎇 󲆇 󲆈 󲈨 󲆉 󲄿 󲉒 󲉫 󲁍 󲁎 󲁏 󲈞 󲈁 󲅭 󲇟 󲅪 󲉃 󲅩 󲅫| 󲄾 𐀣 qa carafe Kübel 𐘴 𐝢 ⚡︎  
 󲎖 󲀫 󲅂 󲅃 󲏈 󲀬 󲌓 󲉧 󲉹 | 𐚏 𐚳 𐘞 SA 𐀭 sa 𓏣 󴩱 󴩲 sistrum  𓏢 harp 𐚎 𐘄 𐘅  
 󲅾 󲇆 󲆆 󲌒 󲂇 󲇎 󲇑 󲂈 󲉊 󲉥 󲄇 󲉾 󲉿 󲂉 󲂊 󲊧 󲇭 󲇮 󲆍 󲂅 󲀼 󲉮 󲉯 󲉰 󲉱 󲄈 󲂆 󲈐 󲈑 | 𐁉  
@@ -90,7 +90,8 @@ Sorted:
 
 󲎣 󲄬 󲄭 󲈧 󲀤 󲆋 󲆌 󲆒 󲈶 | ≠ 𔓇 𓅾  
 󲍪 󲆏 󲉕 󲌂 󲌃 󲌄 󲌅 󲌔 󲁷 󲁸 󲁹 󲁺 󲁻 󲁶 󲏭  󲏗 󲎒 󲎓 󲎔 󲋋 | 𓅨 𓅩 𓅪 𓅫 𓅬 𓅭 𓅱 𓅓 𓅮 𓅯 𓅷 !  
-󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𔓀 wá/wí ⋍ εὐ "good"  𔓀 wà wasp 𔓀 𔓁 𔓖 wà/wì/bè bee •bono⋍Biene 𔓀 •beetle ⋍ 𔓁 Wabe? ≠ 𐘋 ME miel  
+󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𔓀 wá/wí ⋍ εὐ "good" 𔓀 wà wasp 𔓀 𔓁 𔓖 wà/wì/bè bee •bono⋍Biene 
+󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𐀕 ME mélitta mélissa miel 𓆤 󲂄 󲂃 宓 mì 必 bì bee 𔓀 •beetle ⋍ 𔓁 Wabe? 
 󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 fly
 󲂂 󲏊 󲋜 󲋞 󲏶 |  spider
 󲏯 󲏰 󲌿 󲍀  󲌻 󲌼 󲎦 󲉝 | 𓆫 scorpion
@@ -124,6 +125,7 @@ Unmatched | 𐙻  𐚑  𐚟 𐜤 𐙶  𐚐 𐙾 𐚆 𐙱 𐚖 𐚹 𐚺 𐚻 
 
 
 https://fontlibrary.org/en/font/cretan-hieroglyphs  
+CH Cretan Hieroglyphs or Conventonalized pictographs
 0xF2000 󲀀  𐀪 ri   CH001
 0xF2001 󲀁 󲃡 󲀂 󲃠 𓀔  CH002
 0xF2002 󲀂 󲃠 󲀁 󲃡 𓀔  
@@ -146,7 +148,7 @@ https://fontlibrary.org/en/font/cretan-hieroglyphs
 0xF2013 󲀓 𓌏 𓊹  CH012
 0xF2014 󲀔  
 0xF2015 󲀕  •arrow 𓌕 𒋾 TIʳ  CH013
-0xF2016 󲀖  𐠯 ti 𒋾 TI ☑	𐘠 TI  𔖪	 za 𔖩 	zi 𐘎 ZO 𐀿 zo 𐀵 to 𐘄 TO  
+0xF2016 󲀖  𐠯 ti 𒋾 TI ☑	𐘠 TI  𔖪	 za 𔖩 	zi 𐘎 ZO 𐀿 zo 𐀵 to 𐘄 TO TOKS <> tóxon ‘bow’ 
 0xF2017 󲀗  CH014
 0xF2018 󲀘  CH015
 0xF2019 󲀙  dagger  𐂎 𐙢 𐃉 𐃋 𔘙 𐘹 TU  
@@ -503,69 +505,74 @@ https://fontlibrary.org/en/font/cretan-hieroglyphs
 0xF2176 󲅶  CHIC094
 0xF2177 󲅷  
 0xF2178 󲅸  CHIC095
-0xF2179 󲅹  
-0xF217a 󲅺  
-0xF217b 󲅻  
-0xF217c 󲅼  
+0xF2179 󲅹  CHIC096
+XXXXXXXXXXXXXXXXXXXXX
+0xF217a 󲅺  CHIC151
+0xF217b 󲅻  CHIC152
+0xF217c 󲅼  CHIC153
 0xF217d 󲅽  
-0xF217e 󲅾  
-0xF217f 󲅿  
+0xF217e 󲅾  CHIC154
+0xF217f 󲅿  CHIC155
 0xF2180 󲆀  
-0xF2181 󲆁  
+0xF2181 󲆁  CHIC156
 0xF2182 󲆂  
-0xF2183 󲆃  
-0xF2184 󲆄  
-0xF2185 󲆅  
-0xF2186 󲆆  
-0xF2187 󲆇  
-0xF2188 󲆈  
-0xF2189 󲆉  
-0xF218a 󲆊  
-0xF218b 󲆋  
-0xF218c 󲆌  
-0xF218d 󲆍  
-0xF218e 󲆎  
-0xF218f 󲆏  
-0xF2190 󲆐  
-0xF2191 󲆑  
-0xF2192 󲆒  
-0xF2193 󲆓  
-0xF2194 󲆔  
-0xF2195 󲆕  
-0xF2196 󲆖  
-0xF2197 󲆗  
-0xF2198 󲆘  
-0xF2199 󲆙  
-0xF219a 󲆚  
-0xF219b 󲆛  
+0xF2183 󲆃  CHIC157
+0xF2184 󲆄  CHIC158
+0xF2185 󲆅  CHIC159
+0xF2186 󲆆  CHIC159b!!! 
+0xF2187 󲆇  CHIC160
+0xF2188 󲆈  CHIC161
+0xF2189 󲆉  CHIC162
+0xF218a 󲆊  CHIC163
+0xF218b 󲆋  CHIC164
+0xF218c 󲆌  CHIC165
+0xF218d 󲆍  CHIC166
+0xF218e 󲆎  CHIC167
+0xF218f 󲆏  CHIC168
+0xF2190 󲆐  CHIC169
+0xF2191 󲆑  CHIC170
+0xF2192 󲆒  CHIC171
+0xF2193 󲆓  CHIC172
+0xF2194 󲆔  CHIC173
+0xF2195 󲆕  CHIC174
+0xF2196 󲆖  CHIC175
+0xF2197 󲆗  CHIC176
+0xF2198 󲆘  CHIC177
+0xF2199 󲆙  CHIC178
+0xF219a 󲆚  CHIC179
+0xF219b 󲆛  CHIC180
 0xF219c 󲆜  
-0xF219d 󲆝  
-0xF219e 󲆞  
-0xF219f 󲆟  
-0xF21a0 󲆠  
+0xF219d 󲆝 CHIC181 
+0xF219e 󲆞  CHIC182 wth = 180
+XXXXXXXXXXXXXXXXXXXXX
+0xF219f 󲆟  CHIC301
+0xF21a0 󲆠  CHIC302
 0xF21a1 󲆡  
-0xF21a2 󲆢  
-0xF21a3 󲆣  
-0xF21a4 󲆤  
-0xF21a5 󲆥  
-0xF21a6 󲆦  
+0xF21a2 󲆢  CHIC303
+0xF21a3 󲆣  CHIC304
+0xF21a4 󲆤  CHIC305
+0xF21a5 󲆥  CHIC306
+0xF21a6 󲆦  CHIC307
 0xF21a7 󲆧  
-0xF21a8 󲆨  
-0xF21a9 󲆩  
-0xF21aa 󲆪  
-0xF21ab 󲆫  
-0xF21ac 󲆬  
-0xF21ad 󲆭  
-0xF21ae 󲆮  
-0xF21af 󲆯  
-0xF21b0 󲆰  
+0xF21a8 󲆨  CHIC308
+0xF21a9 󲆩  CHIC309
+XXXXXXXXXXXXXXXXXXXXX
+0xF21aa 󲆪  CHIC401
+0xF21ab 󲆫  CHIC402
+0xF21ac 󲆬  CHIC403
+0xF21ad 󲆭  CHIC404
+0xF21ae 󲆮  CHIC405
+0xF21af 󲆯  CHIC405
+XXXXXXXXXXXXXXXXXXXXX
+0xF21b0 󲆰  CHIC501
 0xF21b1 󲆱  
-0xF21b2 󲆲  
+0xF21b2 󲆲  CHIC502
 0xF21b3 󲆳  
-0xF21b4 󲆴  
-0xF21b5 󲆵  
-0xF21b6 󲆶  
-0xF21b7 󲆷  
+XXXXXXXXXXXXXXXXXXXXX
+0xF21b4 󲆴 CHIC601 
+0xF21b5 󲆵  CHIC602
+0xF21b6 󲆶  CHIC603
+0xF21b7 󲆷  CHIC604
 0xF21b8 󲆸  
 0xF21b9 󲆹  
 0xF21ba 󲆺  
@@ -574,6 +581,8 @@ https://fontlibrary.org/en/font/cretan-hieroglyphs
 0xF21bd 󲆽  
 0xF21be 󲆾  
 0xF21bf 󲆿  
+
+# other signs; mainly from seals
 0xF21c0 󲇀  
 0xF21c1 󲇁  
 0xF21c2 󲇂  

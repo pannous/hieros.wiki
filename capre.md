@@ -38,3 +38,5 @@ caper capra •gabros •kaɸrāxs •hafraz •kápros κάπρος •kápras 
 
 
 𒊩𒃢 kir11 capre "lamb"
+
+vs kápros ‘boar’
