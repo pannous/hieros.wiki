@@ -1,5 +1,5 @@
 1800 BC  
-Cretan hieroglyphs are a hieroglyphic writing system used in early Bronze Age Crete, during the Minoan era. They predate Linear A by about a century, but the two writing systems continued to be used in parallel for most of their history.  
+CH… Cretan hieroglyphs are a hieroglyphic writing system used in early Bronze Age Crete, during the Minoan era. They predate Linear A by about a century, but the two writing systems continued to be used in parallel for most of their history.  
 
 Languages	Unknown; possibly "Minoan"  
 
@@ -32,7 +32,7 @@ Sorted:
 󲌑 󲌙 󲂴 | 𐀇 di 𐘆 DI 𐛃  𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐙊  𜎅 𜯡 
 󲄳 󲇶 󲄴 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 󲀗 󲀘 󲍷 󲉍 󲀙 󲇼 󲄶 󲄷 󲄸 󲏦 | 𓌕 𒌀 𒋾 𐠯 ti	𐘠 TI 𔖪	 za 𔖩 	zi 𓉻 𐂎 𐘹 𐙢 𐃉 𐃋 𐘹 TU dagger  
 󲆟 󲆫 󲉶 󲆭 󲈺 󲇡 󲆲 󲆳 󲉪 󲅌 󲆘 󲅍 󲅎 󲉨 󲅏 󲍴 󲉴 󲃑 󲃒 | 𔖱 𔖲 ra 𔖭	er 𓇅 𓌉 𓎗 𜎇 ⇔ 󲉡 󲆦 𐘁  
-󲇇 󲅑 󲅒 󲅏 󲉉 󲅐 󲍳 󲊹 󲎬 󲊞 󲊆 󲍇 󲎞 󲊯 󲊘 | 𜎆 𜎅 𜎂 𐘤 𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐂚 𐊑 𐋅 𐙩 𐜡 𐛕  
+󲇇 󲅑 󲅒 󲅏 󲉉 󲅐 󲍳 󲊹 󲎬 󲊞 󲊆 󲍇 󲎞 󲊯 󲊘 | 𜎆 𜎅 𜎂 𐘤 𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐀞 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐂚 𐊑 𐋅 𐙩 𐜡 𐛕  
 󲈗 󲅓 󲅔 󲇚 󲅕 󲂚 󲅖 󲅗 󲇁 󲂙 󲉺 󲇜 󲃅 | 𒋰 𒀀 𜎄 𐀝 𐁖 𐀳 𐚚 𐀋 𐀭 sa 𓇓 𔗳 ri 𜎢 󲅖 𐘃 TE tear :
 󲂗 󲂘 󲂢 󲇕 󲎌 󲄊 󲄋 󲉞 󲍄 | 𐘃 𐝠 TE tree dendron 𓆭 𓆮 󳽷 󳽸 󳽹 󳽺 󳽳 󳽴 󳽵 󳽽 󳽻  󳽾 𐂷 󳽿 󳾀  
 󲂝 󲊁 󲆄 󲂞 󲄌 󲈈 | 𔓇 󳽶 󳾇 𓆱 𐙗 𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 ( Serra )  
