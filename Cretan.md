@@ -32,7 +32,7 @@ Sorted:
 󲌑 󲌙 󲂴 | 𐀇 di 𐘆 DI 𐛃  𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐙊  𜎅 𜯡 
 󲄳 󲇶 󲄴 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 󲀗 󲀘 󲍷 󲉍 󲀙 󲇼 󲄶 󲄷 󲄸 󲏦 | 𓌕 𒌀 𒋾 𐠯 ti	𐘠 TI 𔖪	 za 𔖩 	zi 𓉻 𐂎 𐘹 𐙢 𐃉 𐃋 𐘹 TU dagger  
 󲆟 󲆫 󲉶 󲆭 󲈺 󲇡 󲆲 󲆳 󲉪 󲅌 󲆘 󲅍 󲅎 󲉨 󲅏 󲍴 󲉴 󲃑 󲃒 | 𔖱 𔖲 ra 𔖭	er 𓇅 𓌉 𓎗 𜎇 ⇔ 󲉡 󲆦 𐘁  
-󲇇 󲅑 󲅒 󲅏 󲉉 󲅐 󲍳 󲊹 󲎬 󲊞 󲊆 󲍇 󲎞 󲊯 󲊘 | 𜎆 𜎅 𜎂 𐘤 𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐀞 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐂚 𐊑 𐋅 𐙩 𐜡 𐛕  
+󲇇 󲅑 󲅒 󲅏 󲉉 󲅐 󲍳 󲊹 󲎬 󲊞 󲊆 󲍇 󲎞 󲊯 󲊘 | 𜎆 𜎅 𜎂 𐘤 𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐀞 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐀡 𐂚 𐊑 𐋅 𐙩 𐜡 𐛕  
 󲈗 󲅓 󲅔 󲇚 󲅕 󲂚 󲅖 󲅗 󲇁 󲂙 󲉺 󲇜 󲃅 | 𒋰 𒀀 𜎄 𐀝 𐁖 𐀳 𐚚 𐀋 𐀭 sa 𓇓 𔗳 ri 𜎢 󲅖 𐘃 TE tear :
 󲂗 󲂘 󲂢 󲇕 󲎌 󲄊 󲄋 󲉞 󲍄 | 𐘃 𐝠 TE tree dendron 𓆭 𓆮 󳽷 󳽸 󳽹 󳽺 󳽳 󳽴 󳽵 󳽽 󳽻  󳽾 𐂷 󳽿 󳾀  
 󲂝 󲊁 󲆄 󲂞 󲄌 󲈈 | 𔓇 󳽶 󳾇 𓆱 𐙗 𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 ( Serra )  
@@ -124,34 +124,34 @@ Unmatched | 𐙻  𐚑  𐚟 𐜤 𐙶  𐚐 𐙾 𐚆 𐙱 𐚖 𐚹 𐚺 𐚻 
 
 
 https://fontlibrary.org/en/font/cretan-hieroglyphs  
-0xF2000 󲀀  𐀪 ri  
-0xF2001 󲀁 󲃡 󲀂 󲃠 𓀔  
+0xF2000 󲀀  𐀪 ri   CH001
+0xF2001 󲀁 󲃡 󲀂 󲃠 𓀔  CH002
 0xF2002 󲀂 󲃠 󲀁 󲃡 𓀔  
-0xF2003 󲀃 𓁷  
-0xF2004 󲀄 𒌉 dumu 𓂒𓂒 mammal boob tits  
-0xF2005 󲀅 𓁹 𓁺  
-0xF2006 󲀆 ra 𓇳 𐙟 𔗆 𔘷 𔗇 𔗛 󴁳 𔗑 ru  
-0xF2007 󲀇 ≈ 󲀅  
-0xF2008 󲀈 𐙝 𐙞 𐙬  
-0xF2009 󲀉  
-0xF200a 󲀊 𓂋  
-0xF200b 󲀋 𐘩 𓂜 nix  
+0xF2003 󲀃 𓁷  CH003
+0xF2004 󲀄 CH004 𒌉 dumu 𓂒𓂒 mammal boob tits  
+0xF2005 󲀅 𓁹 𓁺  CH005
+0xF2006 󲀆 ra 𓇳 𐙟 𔗆 𔘷 𔗇 𔗛 󴁳 𔗑 ru  CH005b
+0xF2007 󲀇 ≈ 󲀅  CH005c
+0xF2008 󲀈 𐙝 𐙞 𐙬  CH005d
+0xF2009 󲀉  CH005e
+0xF200a 󲀊 𓂋  CH006
+0xF200b 󲀋 𐘩 𓂜 nix  CH007
 0xF200c 󲀌 ni  
-0xF200d 󲀍 𓂝  
+0xF200d 󲀍 𓂝 CH008 
 0xF200e 󲀎  
-0xF200f 󲀏 𓂧 da 𐀅  
-0xF2010 󲀐 𓂩  
-0xF2011 󲀑 𓂾 𓃀  
-0xF2012 󲀒 𓄙  
-0xF2013 󲀓 𓌏 𓊹  
+0xF200f 󲀏 𓂧 da 𐀅  CH009
+0xF2010 󲀐 𓂩  CH010
+0xF2011 󲀑 𓂾 𓃀  CH011
+0xF2012 󲀒 𓄙  CH011b
+0xF2013 󲀓 𓌏 𓊹  CH012
 0xF2014 󲀔  
-0xF2015 󲀕  •arrow 𓌕 𒋾 TIʳ  
+0xF2015 󲀕  •arrow 𓌕 𒋾 TIʳ  CH013
 0xF2016 󲀖  𐠯 ti 𒋾 TI ☑	𐘠 TI  𔖪	 za 𔖩 	zi 𐘎 ZO 𐀿 zo 𐀵 to 𐘄 TO  
-0xF2017 󲀗  
-0xF2018 󲀘  
+0xF2017 󲀗  CH014
+0xF2018 󲀘  CH015
 0xF2019 󲀙  dagger  𐂎 𐙢 𐃉 𐃋 𔘙 𐘹 TU  
-0xF201a 󲀚 𓂦 𓂥 𓂡 ? ⇔ 󲀍 𓂝  
-0xF201b 󲀛  
+0xF201a 󲀚 𓂦 𓂥 𓂡 ? ⇔ 󲀍 𓂝  CH016
+0xF201b 󲀛  CH01
 0xF201c 󲀜  
 0xF201d 󲀝  
 0xF201e 󲀞 𐁑 𐂁  
