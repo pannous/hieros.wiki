@@ -191,7 +191,8 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 2 secunde : second -> 3 [[☾☾☾]] ? 𓋴 𓃀 𓇼 𒀯 ?
 
 
-[[𓂋]] part fraction remainder 𓂋 𓏠 𓈖 𓂢 𓈇 [[side]], [[half]] [[𓐛]]  
+[[𓂋]] ⅟ reverse part fraction remainder 𓂋 𓏠 𓈖 𓂢 𓈇 [[side]], [[half]] [[𓐛]]  
+
 [[0]] none [𓂜](𓂜)𓈖  Nile nulla 𓄤𓈖𓆑𓂋 normal null  
 0 [[zero]] 𓊃𓊪𓊗 [𓊗](𓊗) Ziffero 0 ≈ 𓇳 sara 🌞 𒌓 सूर sū́ra 🌕 𒌗 סהרא sahrā   星期日 xīngqīrì  
 1 wa'  [[𓅱]][𓂝](𓂝) uno [[𓏤]] ⲟⲩⲁ uoaⁿ ⇔ [[ego]]ⁿ [[ⲟ]] [[ⲩ]][[ⲁ]] first  
@@ -212,7 +213,8 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 60 sisin ⲥ[[ⲉ]] ⲝ #šūš ≈ 𒁹	geš₂ 𒍻𒂠𒌅 geštu ≈ šeštu ≈ sechzig 𒉆𒄑𒈫	nam-ĝeš₂ 𒈬𒍑 mu-uš !? ⇔ 𒄤 gaz cuts  
 70 sevhjn ϣϥⲉ [[sambet]] 80 8mene 90 psdjw ^  
 100 𒋧 šum sem cem šimtas 𒋙*𒁹 𒌋¹⁰ 10*10 100 शंभर śambhar зуун zuun cent ϣⲉ šeᵐᵃ шъэᵐᵃ ŝɛ.meá מֵאָה 𐬯𐬀𐬙𐬆𐬨 satəm
-100 cent ϢⲎⲦ #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
+100 ϢⲎⲦ cent #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
+100 ϢⲎⲦ ≈ 𓆑 𓈖 𓏏 ϥⲉⲛⲧ in hieratic ≈ 𓍢 in hieratic with more horns for 100, 200, 300 …
 1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱 Ϣⲟ@Coptic ⇔ sun?  
 1000 𒅆 ŠI < 𒋾 TI thousand 1000 𓆼  𒅆 ŠI = ǦI ( orthography!) kilo 𓆼  
 10,000 "𓂭" 𓆓𓃀𓂝𓂭  Dba ⲧⲃⲁ (tba) ⇔ [[top]] Tauᵇsend  

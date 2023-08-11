@@ -7,9 +7,28 @@ Linear-A sign |
 Linear CH [[Cretan]] Hieroglyphs ≠  
 Linear CY Cypriotic Syllabary ≠ [[Anatolian]] Hieroglyphs  
 
-Linear-A sign list 2023 | Linear-B after devider  :  
 
-𐘉 𐘠 𐘡 𐙛 𐘤 𐘇 𐘞 𐚏 𐚳 𐘟 𐙝 𐘾 𐛞 𐘿 𐙟 𐙞 𐙬 𐙪 𐚌 𐜢 𐚃 𐙿   | 𐀄 𐀴 𐀹 𐃂 𐀁 𐀠 𐀯 𐀀 𐀭 𐀋 𐃝 𐀏 𐃏 𐂜 𐀤 𐂓 𐀐 𐀆 𐁘 𐋀 𐋁 γ /ᵑkʷ/  
+Syllabary Linear-A:					 Linear-B :  
+A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O 𐘉 U  𐙆		a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u 𐃂  
+D- 𐘀 DA 𐘦 DE 𐘆 DI 𐚋•DO  𐚩 •DU₂		d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
+J- 𐘱 JA 𐘧 JE 𐙎 •JI 𐙽•JO 𐙏•JU		j- 𐀊 ja 𐀋 je 𐀍 jo 𐀎 ju  
+K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU		k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
+M- 𐙁 MA 𐘋 ME 𐘒 MI 𐙗•MO 𐘕 MU		m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
+N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐘩 NWA 𐘯 NU		n- 𐀙 na 𐀚 ne 𐀛 ni 𐀜 no 𐀝 nu  
+P- 𐘂 PA 𐙠•PE  𐘢 PI 𐘊 PO 𐘫 PU		p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu  
+Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴 •QO / QU		q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo 𐀒 qoo  
+R- 𐘴 RA 𐘙 RE 𐚌•RI 𐝁𐘁 RO 𐘘 RU		r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru  
+S- 𐘞 SA 𐘈 SE 𐘤≈𐙛•SI 𐙰•SO 𐘲 SU		s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
+T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU		t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
+W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir	 	w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
+Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO 𐙀 ZU			z- 𐀼 za 𐀽 ze 𐀿 zo 𐁙 zu  
+
+R/L S/Š P/B series are collapsed W≈V≈F  
+
+
+Linear-A sign list | Linear-B after devider  :  
+
+𐘉 𐘠 𐘡 𐙛 𐘤 𐘇 𐘞 𐚏 𐚳 𐘟 𐙝 𐘾 𐛞 𐘿 𐙟 𐙞 𐙬 𐙪 𐚌 𐜢 𐚃 𐙿	| 𐀄 𐀴 𐀹 𐃂 𐀁 𐀠 𐀯 𐀀 𐀭 𐀋 𐃝 𐀏 𐃏 𐂜 𐀤 𐂓 𐀐 𐀆 𐁘 𐋀 𐋁 γ /ᵑkʷ/  
 𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲  | 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐀝 𐁖 𐂚 𐊑 𐋅 /I/  
 𐘃 𐝠 𐚎 𐘄 𐘅 𐘆 𐘇 𐘘 𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐙊 𐘩 𐘝 𐙴 𐙋 𐚕 𐛃 | 𐀳 𐀵 𐁀 𐀀 𐀇 𐀂 𐀙 𐀩 𐀚 𐀛 𐃓 𐀬 𐀮 𐂐 𐁅 𐀗 𐂕 𐂏 𐂒 𐀦 𔘼 𔕭  
 𐘶 𐘻 𐘼 𐙧 𐚋 𐚉 𐙆 𐘊 𐚈 𐚒 𐚝 𐛀 𐚗 𐚘 𐚂 𐙃 𐙗 𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 | 𐀍 𐀈 ≠ 𐀰 ≈ 𐀡 ≈ 𐘊 ≠ 𐙰 𐁈 𐃊 𐂦 𐀖 𐂕 𐂏 𐂒 𐀓 𐁁 𐀮 𐂩  
@@ -18,10 +37,10 @@ Linear-A sign list 2023 | Linear-B after devider  :
 𐛌 𐘷 𐚜 𐘿 𐚸 𐘆 𐘺 𐙲 𐙱 𐘌 𐘍  𐙹 𐙭 𐚅 𐚇 𐙵 𐙉 𐘅 𐘄 𐘎 𐙘 𐜝 𐚙 𐜜 𐙢 𐙜 𐚍 | 𐃉 𐃋 𐀒 𐁃 𐀣 = 𐘌 𐀼 𐀿  
 𐙊 𐙉 𐛬 𐛭 𐛟 𐛱 𐛮 𐛯 𐛰 𐛲 𐛳 𐛴 𐛵 𐛶 𐛷 𐛸 𐛹  
 𐘥 𐘨 𐘧 𐘬 𐛍 𐚊 𐙚 𐙇 𐛧 𐛨 𐛩 𐛪 𐛫 𐙣 𐙤 𐙥 𐘤 𐙂 𐙙 𐛤 | 𐀭 𐀋 𐁅 𐂛 𐁔 𐂀 𐀪 𐁐 𐁑 𐂁 𐀺 𐃇 𐃘 𐃆 𐃈  
-𐙯 𐘢 𐙛 𐜠 𐙈 𐜣   | 𐀠 𐀯 𐁄 𐃝 𐂪 𐂫 𓋳  𐃸 𔘮  
+𐙯 𐘢 𐙛 𐜠 𐙈 𐜣	| 𐀠 𐀯 𐁄 𐃝 𐂪 𐂫 𓋳  𐃸 𔘮  
 𐛘 𐛙 𐛚 𐛛 𐛜  
 𐘦 𐙁 𐛠 𐛡 𐛢 𐛣 𐘡 𐛅 𐛆 | 𐀆 𐀐 𐀔  
-𐙢 𐚠 𐘹 𐛗 𐛺 𐘸 𐜧 𐜨 𐜩 𐜪 𐜫   | 𐃉 𐃋 𐀑 𐀶 𐂎  : 𐃔 𐃬 𐃞 𐃮 𐃭 𐂾 𐃩 𐃹 𐃰 𐃪 𐃫 𐂗 𐃢 𐃡 𐃱 𐃣 𐃳 𐃄 𐃟 𐃯 𐃤 𐃴 𐃥 𐃨 𐃦 𐃠 𐀉 𐃧 𐃷  
+𐙢 𐚠 𐘹 𐛗 𐛺 𐘸 𐜧 𐜨 𐜩 𐜪 𐜫	| 𐃉 𐃋 𐀑 𐀶 𐂎  : 𐃔 𐃬 𐃞 𐃮 𐃭 𐂾 𐃩 𐃹 𐃰 𐃪 𐃫 𐂗 𐃢 𐃡 𐃱 𐃣 𐃳 𐃄 𐃟 𐃯 𐃤 𐃴 𐃥 𐃨 𐃦 𐃠 𐀉 𐃧 𐃷  
 𐚠 𐚡 𐚢 𐚣 𐚤 𐚥 𐚦 𐚧 𐚩 𐚪 𐚫 𐚨 𐘦 𐚬 𐚭 𐚮 𐚯 𐚰 𐛄 𐜰 𐜱 𐜲 𐜳 𐜴 𐚛 𐜬 𐜭 𐜮 𐚱 𐜵 𐜯 |  
 𐘫 𐘪 𐘜 𐙦 𐘽 𐚚 𐘯 𐘰 𐘱 𐚔 𐛐 𐛑 𐛒 𐙩 𐜡 𐛕 | 𐀢 𐁕 𐁆 𐀉 𐁗 𐀜 𐀝 𐂚 𐁖 𐀊 𐁈 𐀸 𐁚  
 𐘳 𐘲 𐘟 𐚓 𐚀 𐙠 𐙡 𐚁 𐜦 𐙮 𐙔 | 𐀲 𐀱 𐀟 𐂵 𐁓 𐃗 𐃃 𐂴 𔗧  
@@ -29,7 +48,7 @@ Linear-A sign list 2023 | Linear-B after devider  :
 𐙌 𐘵 𐙐 𐙷 𐘮 𐝡 𐛏 𐛎 𐙏 𐙎 𐙍 𐝣 𐛿 𐜀 𐜁 𐜂 𐛻 𐛼 𐛽 𐛾 𐚄  | 𐂑 𐀃 𐀎 𐁗  𐀷 𐂧 𐂨 𐂸 𐂞 𐃒 𐁇 𐂖 𐃁 𐃛 𐃙 𐂬 𐂡 𐃁 𐃀 𐃑 𐃲 𐂱 𐂹 𐂺  
 𐙼 𐚲 𐜶 𐙄 𐙀 𐙱 𐚖 𐚹 𐚺 𐚻 𐚼 𐘫 | 𐀢 𐁂 𐂋 𐂊 𐃶 𐂄 𐂅 𐂃 𐂂 𐂠 𐁙 𐁉  
 𐘆 𐛈 𐛉 𐛊 𐛋 𐘋 𐘕 𐘖 𐛂 𐛖 𐘏 𐘑 𐚽 𐘐 𐘒 𐘓 𐘔 𐚾 𐛯 | 𐁒 𐂉 𐂍 𐀥 𐂇 𐂈 𐂆 𐀘 𐂌 𐀕 𐀄  
-𐙒  𐝤  𐜃  𐜄   𐜅   𐜆  | 𐂻 𐂮 𐂯 𐂭 𐂢 𐃜 𐂣 𓉺 𐁇 𐃒 𐂞 𐁋 𐁍  
+𐙒  𐝤  𐜃  𐜄	𐜅	𐜆  | 𐂻 𐂮 𐂯 𐂭 𐂢 𐃜 𐂣 𓉺 𐁇 𐃒 𐂞 𐁋 𐁍  
 𐙻  𐚑  𐚟 𐜤 𐙶  𐚐 𐙾 𐚆  ??? | 𐁝 𐁛 𐁊 𐂤 𐂚 𐀜 𐀓 𐃐 𐂲 𐂔  𐃅 𐃕  𐃵 𐂶  𐃖 𐂘 𐂙 𐃚 𐃺 𐂼 𐃝 𐂟  𐂿 𐃌 𐃍 𐃎  𐂝  𐂽 𐂥 𐃧 𐃷 𐂷  
 𐝃 𐙽 𐘭 𐝅 𐛴 𐛵 𐛶 |  
 𐝓 𐝂 𐝃 𐝄 𐝅 𐝆 𐝇 𐝈 𐝉 𐝊 𐝋 𐝌 | 𐀸 𐁚 𐂵 𐃔 𐁓 𐁌  
@@ -41,24 +60,6 @@ Linear-A sign list 2023 | Linear-B after devider  :
 𐂚 bronze 𐘰 PA₃ 𐙩?  
 
 𐚩 𐚫 𐚪 𐚨 𐃠 TRI 𐃦 tripod 𐀴 ti •tri Topf 𐀉 du drei vs 𐀢 𐁕 𐚄 𐃦  
-
-
-Syllabary Linear-A:    										Linear-B :  
-A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O   𐘉 U  𐙆   	a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u 𐃂  
-D- 𐘀 DA 𐘦 DE 𐘆 DI 𐚋•DO  𐚩 •DU₂    	d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
-J- 𐘱 JA 𐘧 JE 𐙎 •JI 𐙽•JO 𐙏•JU     j- 𐀊 ja 𐀋 je 𐀍 jo 𐀎 ju  
-K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU    	k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
-M- 𐙁 MA 𐘋 ME 𐘒 MI 𐙗•MO 𐘕 MU      m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
-N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐘩 NWA 𐘯 NU    	n- 𐀙 na 𐀚 ne 𐀛 ni 𐀜 no 𐀝 nu  
-P- 𐘂 PA 𐙠•PE  𐘢 PI 𐘊 PO 𐘫 PU    	p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu  
-Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴 •QO / QU    	q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo 𐀒 qoo  
-R- 𐘴 RA 𐘙 RE 𐚌•RI 𐝁𐘁 RO 𐘘 RU    	r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru  
-S- 𐘞 SA 𐘈 SE 𐘤≈𐙛•SI 𐙰•SO 𐘲 SU    	s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
-T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU    	t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
-W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir  	w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
-Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO 𐙀 ZU    		z- 𐀼 za 𐀽 ze 𐀿 zo 𐁙 zu  
-
-R/L S/Š P/B series are collapsed W≈V≈F  
 
 
 # Syllabic signs
@@ -112,31 +113,32 @@ Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near p
 𐘟 𜑾 PA 𜑿  𜑹  
 𐘊 PO 𐚒 P 𜎮  
 𐙦 𜎑 𜎏 𜎎 SO / MO ?  
+𐝆 𓐞 ½  <> 𓐝 𓂋 mere / meso
 
 𐂎 𐘹 𐙢  𐃉 𐃋 𐘹 TU dagger series  
-𐚠 𐘹 𐛗 𐛺 𐘸 𐜧 𐜨 𐜩 𐜪 𐜫   |  𐀑 𐀶 𐂎  
+𐚠 𐘹 𐛗 𐛺 𐘸 𐜧 𐜨 𐜩 𐜪 𐜫	|  𐀑 𐀶 𐂎  
 
 𐚁 𐜦 𐙔  | 𐃃 hat  
 𐙮 𐂴 𐂜 𐘿  
 
 
 Linear A sits firmly in the context of contemporary writing systems:  
-𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B	 ( Mesopotamian, Aegean…, Ugaritic, [[Anatolian]] [[Elamite]] )  
+𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B		( Mesopotamian, Aegean…, Ugaritic, [[Anatolian]] [[Elamite]] )  
 
 The semantics can often be explained much earlier than the phonetics or the underlying language.  
 Many animal [[gender]] series are identical to [[Linear-B]] :  
 
 𐚲 𐜶 vs 𐙼 vs  
 𐙄  hog  
-𐁂  AU   das Schwein [[swine]]  
+𐁂  AU	das Schwein [[swine]]  
 𐂊  SAU  die Sau  𓆄 𓅱 𓃟 shoat 𒋰𒋾𒆲 #šahītu 𓃟 𓏏 sod 𓁣 sog gilt  
 𐂋  ESAU der Eber 𓇋 𓊪 𓎛 𓃟 boar pig pork [[bull]] 𒋚 SHUBUR / ŠUBUR > εber  
 
 The [dictionary](https://github.com/pannous/hieros/blob/master/dicts/Linear-A.tsv) gives very little to work with https://lineara.xyz/ but the entries on top are:  
-𐘇𐘬 	 AⁿDU	andu andro 𐀪  
-𐘾 𐘂 	 KA-PA	𐀏𐀡 ka-po καρπός karpós	"fruit" ⇔ 𐚰𐘾𐘁𐘰 KA-RO-PA₃  
-𐘻𐘯𐘃 	 MI-NU-TE minute ≈ manu 𐘻 established as hand 𐀗 moⁿ PIE *mon-u- manu-  
-𐘂𐘳𐘗 	 PA-TA-NE	potane ⇔ 𐀡𐀴𐀛𐀊 πότνια potinia 'mistress'  
+𐘇𐘬 		AⁿDU	andu andro 𐀪  
+𐘾 𐘂 		KA-PA	𐀏𐀡 ka-po καρπός karpós	"fruit" ⇔ 𐚰𐘾𐘁𐘰 KA-RO-PA₃  
+𐘻𐘯𐘃 		MI-NU-TE minute ≈ manu 𐘻 established as hand 𐀗 moⁿ PIE *mon-u- manu-  
+𐘂𐘳𐘗 		PA-TA-NE	potane ⇔ 𐀡𐀴𐀛𐀊 πότνια potinia 'mistress'  
 𐘇𐘳𐘚𐙕𐘮𐘱 AⁿTA HI-𐙕-WA anta hierwa ( 𐘚 𐀂 ἱερεύς ἱερός ἅγιος ὑγιός hágio hugió 𓎛 𓂓 𓄿 𓀁 𓏪 𓋾 )  
 
 U+1060x 	𐘁 	𐘂 	𐘃 	𐘄 		𐘅 		𐘆 	𐘇 	𐘈 	𐘉 	𐘊 	𐘋 	𐘌 	𐘍 	𐘎 	𐙫  
@@ -171,7 +173,7 @@ Refinements:
 𐙀 ≈ 𓄡 / 𓏇 180° with two strikes and line below  
 𐙊 •NY •NÆ 𐀙 NA 𒉌 ni ligature 𐀙 二𐘞 ni.SA 𐙊 二𐘙 ni.re 二𐘤 ni•ku nike  
 𐘿 QE 𐀤 qe  
-𐘃 TE often looks like 𐀳 te ⇔ three 𐂷	 tree  
+𐘃 TE often looks like 𐀳 te ⇔ three 𐂷		tree  
 𐘣 and 𐙓 often look alike  
 𐘢 ≈ 𐘣 ?  
 𐚫 ≈ 𓇶 ?  
@@ -182,7 +184,7 @@ Refinements:
 𐛥 ≈	𐛦 probably identical  
 𐙗 looks like 𐙨 𐚈  
 𐚈 looks like 𐙗 𐜙 	𐜚 𐜛 	𐙨 	𐝦 𐝧 𐚘 𐚈  
-𐘻 = 𐚋 looks very different, like 𓂠 ≈ 𓂟 [[manu]] vs 𐘻 ≠ 𐘼   𐝥𐚋 = 𐝥𐘻 ☑  
+𐘻 = 𐚋 looks very different, like 𓂠 ≈ 𓂟 [[manu]] vs 𐘻 ≠ 𐘼	𐝥𐚋 = 𐝥𐘻 ☑  
 𐙕 •RI mostly looks like a wavy flag S|  
 𐙁 MA 󲍲 mao 猫 maō 𓏇𓇋𓅱𓃠 miuw mostly looks like a face with ears ☺ or exactly like 𐙬 reverse ⇔ 𐙮 𐙔  
 
@@ -204,9 +206,9 @@ Refinements:
 
 
 AEGEAN Numbers:  
-𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏     1…9  
+𐄇 𐄈 𐄉 𐄊 𐄋 𐄌 𐄍 𐄎 𐄏		 1…9  
 𐄐 𐄑 𐄒 𐄓 𐄔 𐄕 𐄖 𐄗 𐄘  10…90  
-𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡    100…900  
+𐄙 𐄚 𐄛 𐄜 𐄝 𐄞 𐄟 𐄠 𐄡		100…900  
 𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  1000…9000  
 𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000  
 
@@ -225,12 +227,12 @@ Numbers
 _ 1/3  ?  
 𐝃 1/4  
 𐝂 1/5 ≠ 𐀸 𐘽  
-𐝀 1/6    󲉵 󲆚  
+𐝀 1/6		󲉵 󲆚  
 𐝅 1/7 ?  󲆥 󲈾 󲈿  
 𐝄 1/8  󲀵 󲀶 󲈲 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱  
 𐝇 1/16  
 𐝕 3/4 ( 1/2 + 1/4 ☑ )  
-𐝃𐝄 ³⁄₈ ( 1/4 + 1/8 ☑)   󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴 󲈭 󲉷  
+𐝃𐝄 ³⁄₈ ( 1/4 + 1/8 ☑)	󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴 󲈭 󲉷  
 𐝁𐝁 𐝍 ?  
 𐝑  
 𐝒  
@@ -251,7 +253,7 @@ _ 1/3  ?
 
 
 𐙉 GRA 𐂎 GRA "grain", units of measurement:  
-𐛭 𐛴  𐛵   𐛶   𐛷   𐛸   𐛹  …  
+𐛭 𐛴  𐛵	𐛶	𐛷	𐛸	𐛹  …  
 Through extension, the following might denote numbers too: 𐘀 𐘯 𐘿 𐙂  
 𐛬  𐙉𐘀 GRA+DA ?  
 𐛰 𐙉𐘯 GRA+NU  
@@ -286,7 +288,7 @@ On the other hand:
 𐛬 	𐛭 	𐛮 𐛯 𐛰 	𐛱 	𐛲 	𐛳 	𐛴 	𐛵 	𐛶 	𐛷 	𐛸 	𐛹  
 𐛴 𐙉𐝃 GRA·¼  
 𐛭  𐙉𐘂 GRA+PA (1/6)  
-𐛵   𐛶   𐛷   𐛸   𐛹  … see numbers  
+𐛵	𐛶	𐛷	𐛸	𐛹  … see numbers  
 
 𐛬  𐙉𐘀 GRA+DA ?  
 𐛰 𐙉𐘯 GRA+NU  
@@ -326,7 +328,7 @@ On the other hand:
 consonant series:  
 
 𐙖 OLE 𐂐	LB122 OLIVE oil  
-𐜊 	 𐙖𐘇 OLE+A  
+𐜊 		𐙖𐘇 OLE+A  
 𐜎  𐙖𐘡 OLE+E  
 𐜋  𐙖𐘉 OLE+U (sic?)  
 𐜓  𐙖𐘸 OLE+KI  
@@ -354,7 +356,7 @@ consonant series:
 𐚅 ≈ 𐙹 ≈ 𐘍	≈ 𐚇 ⇔ 𐙉 ≈ 𐘆 ≈ 𐘺 ≈ 𐙲 ≈ 𐙱 ≈ 𐘌 ≈ 𐙵  
 𐙞 𐙬 𐙪 𐙿 𐚌 𐚃  
 𐘥 KE 𐀋	je 𐘧 JE  
-𐁔 𐘨 χρυσ cross 𐠎 KUros 𐀓𐀬𐀰 ku-ru-so	 χρυσός 𐂛	GOLD 𓐍 𓋴 𓋞 chrysos	 𐀓𐀬𐀱  < 𐀏𐀭 𐀋  
+𐁔 𐘨 χρυσ cross 𐠎 KUros 𐀓𐀬𐀰 ku-ru-so		χρυσός 𐂛	GOLD 𓐍 𓋴 𓋞 chrysos		𐀓𐀬𐀱  < 𐀏𐀭 𐀋  
 𓇳 𐙟 so.rad  
 𓊖 𐘾 𐀏 [[kar]] 𓏓  
 𓐍 𐘿 𐀤 qe kr 𐙉 GRA ⇔ 𓎘 script 𓄡 𓎡 𓂋 𓐬  
@@ -377,11 +379,11 @@ consonant series:
 𐛻 𐙎𐘃 TE  
 𐜁 𐙍𐘾 KA court  
 𐛽 𐛾 	𐙍𐘮  
-𐛿 𐜀 𐝣	  𐙍𐘴 𐙍𐝢 RA LA ⇔ palace  
+𐛿 𐜀 𐝣		 𐙍𐘴 𐙍𐝢 RA LA ⇔ palace  
 𐘰 PA₃ 𐘂 PA  
 𐘪 𐘫 PU ⇔  
 𐘦 𐘮 •mansion 𐙁 ma 𐘮 palace 𓊪 pa 𜒔 @ Elamite 𐙳 𜑰𜑷𜑶	school  
-𐘮 𐝡 𐛏 𐛎 𜑊 𜑋 𜑌 𜑍 𜑎   𓏠 𓈖 monumen naós ναός nit (stones)  
+𐘮 𐝡 𐛏 𐛎 𜑊 𜑋 𜑌 𜑍 𜑎	𓏠 𓈖 monumen naós ναός nit (stones)  
 𐙷 𜑏 Elamite 𜑐  
 𐘯 𐘰 𐛐 𐛑 𐛒 𐘱 𐚔 𐙳 moy 𒀀 mû  
 𐘯 NU 𐚚 𐠚 meander [[naut]] 二² 𜑎 ni 𐙖 𐙸 OLE 𒉌 NI oil  
@@ -391,10 +393,10 @@ consonant series:
 
 𐙒 𐝤  𐜃 	𐜄 	𐜅 	𐜆 hides  
 𐛘 	𐛙 	𐛚 	𐛛 	𐛜 vs 𐙔  
-𐚠  𐜧  𐚡  	𐜨 	𐜩 	𐜪 	𐜫   𐚠𐝃 𐚡𐘘 𐚡𐘴 𐚡𐙘  
-𐚥 𐚧	 𐚦 𐜯 𐚱 𐜵  
+𐚠  𐜧  𐚡  	𐜨 	𐜩 	𐜪 	𐜫	𐚠𐝃 𐚡𐘘 𐚡𐘴 𐚡𐙘  
+𐚥 𐚧		𐚦 𐜯 𐚱 𐜵  
 
-𐝉	 𐜶 𐜵  
+𐝉		𐜶 𐜵  
 
 
 OTHER:  
@@ -405,7 +407,7 @@ OTHER:
 𐛺 𐜡  
 𐝂 𐝧 𐝓  
 
-𐜠 𐙈 𐜣 𐘀𐙈 𐁄 DWOⁿ don deem “judge”	 𐙈𐘻 𓂦𓂞  𐘐𐙈 𐘐𐘹 Δ**[[2]]  
+𐜠 𐙈 𐜣 𐘀𐙈 𐁄 DWOⁿ don deem “judge”		𐙈𐘻 𓂦𓂞  𐘐𐙈 𐘐𐘹 Δ**[[2]]  
 𐚁 𐜦  
 𐜤  
 
@@ -420,7 +422,7 @@ OTHER:
 𐛩 𐙇𐙣  𓌕𓐮𓀂 𓀎 𐀵𐀒𐀰𐀲 	to-ko-so-ta	τοξότας	archer  
 𐛩 𐙇𐙣  •hunter 𓅂 𓄛 𓄜 𓄝 𒋾 𒊏 ti'rah₂ 𓉻  
 𐛪 𐙇𐙤  𓌕 tîr 𓌓 𓌔 𒉼 tir 𐙂 KU 𓉻 dart ⇔ 𓂚 τόξε 𒀞 taḥas  
-𐛫 𐙇𐙥	 𐙙𐙤  like bow & arrow  
+𐛫 𐙇𐙥		𐙙𐙤  like bow & arrow  
 𐛫 •shoot 𓋴 𓄝 𓏏 ⇔ 𐎕𐎄 ṣd hunt, shoot صَادَ ṣāda  
 
 
@@ -446,7 +448,7 @@ Signs of interest:
 𐙓 •URU but also as countable/suffix?  
 𐘩 NWA  
 𓊹 𐚞 𐚆 𓊪 𓃀 rare  
- 	𐘧 	 	 	𐘪 	𐘫 	𐘬  
+ 	𐘧 					𐘪 	𐘫 	𐘬  
 
 
 Countables (signs appearing distinctly before numbers, after a word) :  
@@ -519,7 +521,7 @@ Prefix
 𐘸 KI 𐀑 ki 𐘍·𐚠 ⇔ 𓋹 𓈖 𓐍  𐘹 TU  
 
 # Speculation
-𐘱𐘞 	 JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
+𐘱𐘞 		JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
 
 𐘁 𐘂 𐘃 𐘄 𐘅 	𐘆 𐘇 𐘈 𐘉 𐘊 𐘋 𐘌 𐘍 𐘎 𐙫  
 𐘐 𐘑 𐘒 𐘓 𐘔 𐘕 𐘖 𐘗 𐘘 𐘙 𐘚 𐘛 𐘜 𐘝 𐘞 𐘟  

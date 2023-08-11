@@ -40,6 +40,9 @@
 𒂄𒇻𒈬 	šul-lu-mu •salam  
 𒂄𒇻𒈬 	to pay off in full ⇔ Schuld shild (“debt, fault, guilt”) sċyld kaltė PIE *skel- ⇔ sell sold *selh₁-  
 
+
+𓋴 𓌬 𓅓 𓏜 | statue | 𐎕𐎍𐎎 ṣlm ᵖsalm تمثال temsāl 𓌬 𓌫 𔔹 la/li₁ 
+
 𓎼 𓂋 𓀁 | silence | ⲭⲁ ⲣⲱϥ  
 𓎼 𓂋 𓀁 | silence | chalāre խաղաղ xałał kluss χαλάω khaláō calm χαλάω [[silent]]  
 𓎼 𓂋 𓀁 | silence | خاموشی khâmuši xâmuši ख़ामोशी xāmośī  

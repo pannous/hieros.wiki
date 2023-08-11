@@ -10,6 +10,9 @@
 
 𓋴 𓃀 𓀁 𓈖 𓎡 | •causal form of  
 
+𓇼 ≈ 𒀭 in 𓋴 𓃀 𓇼 sapiENt [[sapiENs]] 𒀭 AN ≈ EN
+
+
 𓃀 𓀁 𓈖 𓎡 𓏮 𓀁 | think | pense bedenken 𐌸𐌰𐌲𐌺𐌾𐌰𐌽  
 
 𓐟 gnostic 𓊌 gneiss  

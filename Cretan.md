@@ -15,11 +15,98 @@ Unsorted:
 󲀀 󲀁 󲀂 󲀃 󲀄 󲀅 󲀆 󲀇 󲀈 󲀉 󲀊 󲀋 󲀌 󲀍 󲀎 󲀏 󲀐 󲀑 󲀒 󲀓 󲀔 󲀕 󲀖 󲀗 󲀘 󲀙 󲀚 󲀛 󲀜 󲀝 󲀞 󲀟 󲀠 󲀡 󲀢 󲀣 󲀤 󲀥 󲀦 󲀧 󲀨 󲀩 󲀪 󲀫 󲀬 󲀭 󲀮 󲀯 󲀰 󲀱 󲀲 󲀳 󲀴 󲀵 󲀶 󲀷 󲀸 󲀹 󲀺 󲀻 󲀼 󲀽 󲀾 󲀿 󲁀 󲁁 󲁂 󲁃 󲁄 󲁅 󲁆 󲁇 󲁈 󲁉 󲁊 󲁋 󲁌 󲁍 󲁎 󲁏 󲁐 󲁑 󲁒 󲁓 󲁔 󲁕 󲁖 󲁗 󲁘 󲁙 󲁚 󲁛 󲁜 󲁝 󲁞 󲁟 󲁠 󲁡 󲁢 󲁣 󲁤 󲁥 󲁦 󲁧 󲁨 󲁩 󲁪 󲁫 󲁬 󲁭 󲁮 󲁯 󲁰 󲁱 󲁲 󲁳 󲁴 󲁵 󲁶 󲁷 󲁸 󲁹 󲁺 󲁻 󲁼 󲁽 󲁾 󲁿 󲂀 󲂁 󲂂 󲂃 󲂄 󲂅 󲂆 󲂇 󲂈 󲂉 󲂊 󲂋 󲂌 󲂍 󲂎 󲂏 󲂐 󲂑 󲂒 󲂓 󲂔 󲂕 󲂖 󲂗 󲂘 󲂙 󲂚 󲂛 󲂜 󲂝 󲂞 󲂟 󲂠 󲂡 󲂢 󲂣 󲂤 󲂥 󲂦 󲂧 󲂨 󲂩 󲂪 󲂫 󲂬 󲂭 󲂮 󲂯 󲂰 󲂱 󲂲 󲂳 󲂴 󲂵 󲂶 󲂷 󲂸 󲂹 󲂺 󲂻 󲂼 󲂽 󲂾 󲂿 󲃀 󲃁 󲃂 󲃃 󲃄 󲃅 󲃆 󲃇 󲃈 󲃉 󲃊 󲃋 󲃌 󲃍 󲃎 󲃏 󲃐 󲃑 󲃒 󲃓 󲃔 󲃕 󲃖 󲃗 󲃘 󲃙 󲃚 󲃛 󲃜 󲃝 󲃞 󲃟 󲃠 󲃡 󲃢 󲃣 󲃤 󲃥 󲃦 󲃧 󲃨 󲃩 󲃪 󲃫 󲃬 󲃭 󲃮 󲃯 󲃰 󲃱 󲃲 󲃳 󲃴 󲃵 󲃶 󲃷 󲃸 󲃹 󲃺 󲃻 󲃼 󲃽 󲃾 󲃿 󲄀 󲄁 󲄂 󲄃 󲄄 󲄅 󲄆 󲄇 󲄈 󲄉 󲄊 󲄋 󲄌 󲄍 󲄎 󲄏 󲄐 󲄑 󲄒 󲄓 󲄔 󲄕 󲄖 󲄗 󲄘 󲄙 󲄚 󲄛 󲄜 󲄝 󲄞 󲄟 󲄠 󲄡 󲄢 󲄣 󲄤 󲄥 󲄦 󲄧 󲄨 󲄩 󲄪 󲄫 󲄬 󲄭 󲄮 󲄯 󲄰 󲄱 󲄲 󲄳 󲄴 󲄵 󲄶 󲄷 󲄸 󲄹 󲄺 󲄻 󲄼 󲄽 󲄾 󲄿 󲅀 󲅁 󲅂 󲅃 󲅄 󲅅 󲅆 󲅇 󲅈 󲅉 󲅊 󲅋 󲅌 󲅍 󲅎 󲅏 󲅐 󲅑 󲅒 󲅓 󲅔 󲅕 󲅖 󲅗 󲅘 󲅙 󲅚 󲅛 󲅜 󲅝 󲅞 󲅟 󲅠 󲅡 󲅢 󲅣 󲅤 󲅥 󲅦 󲅧 󲅨 󲅩 󲅪 󲅫 󲅬 󲅭 󲅮 󲅯 󲅰 󲅱 󲅲 󲅳 󲅴 󲅵 󲅶 󲅷 󲅸 󲅹 󲅺 󲅻 󲅼 󲅽 󲅾 󲅿 󲆀 󲆁 󲆂 󲆃 󲆄 󲆅 󲆆 󲆇 󲆈 󲆉 󲆊 󲆋 󲆌 󲆍 󲆎 󲆏 󲆐 󲆑 󲆒 󲆓 󲆔 󲆕 󲆖 󲆗 󲆘 󲆙 󲆚 󲆛 󲆜 󲆝 󲆞 󲆟 󲆠 󲆡 󲆢 󲆣 󲆤 󲆥 󲆦 󲆧 󲆨 󲆩 󲆪 󲆫 󲆬 󲆭 󲆮 󲆯 󲆰 󲆱 󲆲 󲆳 󲆴 󲆵 󲆶 󲆷 󲆸 󲆹 󲆺 󲆻 󲆼 󲆽 󲆾 󲆿 󲇀 󲇁 󲇂 󲇃 󲇄 󲇅 󲇆 󲇇 󲇈 󲇉 󲇊 󲇋 󲇌 󲇍 󲇎 󲇏 󲇐 󲇑 󲇒 󲇓 󲇔 󲇕 󲇖 󲇗 󲇘 󲇙 󲇚 󲇛 󲇜 󲇝 󲇞 󲇟 󲇠 󲇡 󲇢 󲇣 󲇤 󲇥 󲇦 󲇧 󲇨 󲇩 󲇪 󲇫 󲇬 󲇭 󲇮 󲇯 󲇰 󲇱 󲇲 󲇳 󲇴 󲇵 󲇶 󲇷 󲇸 󲇹 󲇺 󲇻 󲇼 󲇽 󲇾 󲇿 󲈀 󲈁 󲈂 󲈃 󲈄 󲈅 󲈆 󲈇 󲈈 󲈉 󲈊 󲈋 󲈌 󲈍 󲈎 󲈏 󲈐 󲈑 󲈒 󲈓 󲈔 󲈕 󲈖 󲈗 󲈘 󲈙 󲈚 󲈛 󲈜 󲈝 󲈞 󲈟 󲈠 󲈡 󲈢 󲈣 󲈤 󲈥 󲈦 󲈧 󲈨 󲈩 󲈪 󲈫 󲈬 󲈭 󲈮 󲈯 󲈰 󲈱 󲈲 󲈳 󲈴 󲈵 󲈶 󲈷 󲈸 󲈹 󲈺 󲈻 󲈼 󲈽 󲈾 󲈿 󲉀 󲉁 󲉂 󲉃 󲉄 󲉅 󲉆 󲉇 󲉈 󲉉 󲉊 󲉋 󲉌 󲉍 󲉎 󲉏 󲉐 󲉑 󲉒 󲉓 󲉔 󲉕 󲉖 󲉗 󲉘 󲉙 󲉚 󲉛 󲉜 󲉝 󲉞 󲉟 󲉠 󲉡 󲉢 󲉣 󲉤 󲉥 󲉦 󲉧 󲉨 󲉩 󲉪 󲉫 󲉬 󲉭 󲉮 󲉯 󲉰 󲉱 󲉲 󲉳 󲉴 󲉵 󲉶 󲉷 󲉸 󲉹 󲉺 󲉻 󲉼 󲉽 󲉾 󲉿 󲊀 󲊁 󲊂 󲊃 󲊄 󲊅 󲊆 󲊇 󲊈 󲊉 󲊊 󲊋 󲊌 󲊍 󲊎 󲊏 󲊐 󲊑 󲊒 󲊓 󲊔 󲊕 󲊖 󲊗 󲊘 󲊙 󲊚 󲊛 󲊜 󲊝 󲊞 󲊟 󲊠 󲊡 󲊢 󲊣 󲊤 󲊥 󲊦 󲊧 󲊨 󲊩 󲊪 󲊫 󲊬 󲊭 󲊮 󲊯 󲊰 󲊱 󲊲 󲊳 󲊴 󲊵 󲊶 󲊷 󲊸 󲊹 󲊺 󲊻 󲊼 󲊽 󲊾 󲊿 󲋀 󲋁 󲋂 󲋃 󲋄 󲋅 󲋆 󲋇 󲋈 󲋉 󲋊 󲋋 󲋌 󲋍 󲋎 󲋏 󲋐 󲋑 󲋒 󲋓 󲋔 󲋕 󲋖 󲋗 󲋘 󲋙 󲋚 󲋛 󲋜 󲋝 󲋞 󲋟 󲋠 󲋡 󲋢 󲋣 󲋤 󲋥 󲋦 󲋧 󲋨 󲋩 󲋪 󲋫 󲋬 󲋭 󲋮 󲋯 󲋰 󲋱 󲋲 󲋳 󲋴 󲋵 󲋶 󲋷 󲋸 󲋹 󲋺 󲋻 󲋼 󲋽 󲋾 󲋿 󲌀 󲌁 󲌂 󲌃 󲌄 󲌅 󲌆 󲌇 󲌈 󲌉 󲌊 󲌋 󲌌 󲌍 󲌎 󲌏 󲌐 󲌑 󲌒 󲌓 󲌔 󲌕 󲌖 󲌗 󲌘 󲌙 󲌚 󲌛 󲌜 󲌝 󲌞 󲌟 󲌠 󲌡 󲌢 󲌣 󲌤 󲌥 󲌦 󲌧 󲌨 󲌩 󲌪 󲌫 󲌬 󲌭 󲌮 󲌯 󲌰 󲌱 󲌲 󲌳 󲌴 󲌵 󲌶 󲌷 󲌸 󲌹 󲌺 󲌻 󲌼 󲌽 󲌾 󲌿 󲍀 󲍁 󲍂 󲍃 󲍄 󲍅 󲍆 󲍇 󲍈 󲍉 󲍊 󲍋 󲍌 󲍍 󲍎 󲍏 󲍐 󲍑 󲍒 󲍓 󲍔 󲍕 󲍖 󲍗 󲍘 󲍙 󲍚 󲍛 󲍜 󲍝 󲍞 󲍟 󲍠 󲍡 󲍢 󲍣 󲍤 󲍥 󲍦 󲍧 󲍨 󲍩 󲍪 󲍫 󲍬 󲍭 󲍮 󲍯 󲍰 󲍱 󲍲 󲍳 󲍴 󲍵 󲍶 󲍷 󲍸 󲍹 󲍺 󲍻 󲍼 󲍽 󲍾 󲍿 󲎀 󲎁 󲎂 󲎃 󲎄 󲎅 󲎆 󲎇 󲎈 󲎉 󲎊 󲎋 󲎌 󲎍 󲎎 󲎏 󲎐 󲎑 󲎒 󲎓 󲎔 󲎕 󲎖 󲎗 󲎘 󲎙 󲎚 󲎛 󲎜 󲎝 󲎞 󲎟 󲎠 󲎡 󲎢 󲎣 󲎤 󲎥 󲎦 󲎧 󲎨 󲎩 󲎪 󲎫 󲎬 󲎭 󲎮 󲎯 󲎰 󲎱 󲎲 󲎳 󲎴 󲎵 󲎶 󲎷 󲎸 󲎹 󲎺 󲎻 󲎼 󲎽 󲎾 󲎿 󲏀 󲏁 󲏂 󲏃 󲏄 󲏅 󲏆 󲏇 󲏈 󲏉 󲏊 󲏋 󲏌 󲏍 󲏎 󲏏 󲏐 󲏑 󲏒 󲏓 󲏔 󲏕 󲏖 󲏗 󲏘 󲏙 󲏚 󲏛 󲏜 󲏝 󲏞 󲏟 󲏠 󲏡 󲏢 󲏣 󲏤 󲏥 󲏦 󲏧 󲏨 󲏩 󲏪 󲏫 󲏬 󲏭 󲏮 󲏯 󲏰 󲏱 󲏲 󲏳 󲏴 󲏵 󲏶 󲏷 󲏸 󲏹 󲏺  
 
 
+Syllabary Linear-A:					 Linear-B :  
+A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O 𐘉 U  𐙆		a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u 𐃂  
+D- 𐘀 DA 𐘦 DE 𐘆 DI 𐚋•DO  𐚩 •DU₂	d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
+J- 𐘱 JA 𐘧 JE 𐙎 •JI 𐙽•JO 𐙏•JU		j- 𐀊 ja 𐀋 je 𐀍 jo 𐀎 ju  
+K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU		k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
+M- 𐙁 MA 𐘋 ME 𐘒 MI 𐙗•MO 𐘕 MU		m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
+N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐘩 NO 𐘯 NU		n- 𐀙 na 𐀚 ne 𐀛 ni 𐀜 no 𐀝 nu  
+P- 𐘂 PA 𐙠•PE  𐘢 PI 𐘊 PO 𐘫 PU		p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu  
+Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴 •QO / QU		q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo 𐀒 qoo  
+R- 𐘴 RA 𐘙 RE 𐚌•RI 𐝁𐘁 RO 𐘘 RU		r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru  
+S- 𐘞 SA 𐘈 SE 𐘤≈𐙛•SI 𐙰•SO 𐘲 SU		s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
+T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU		t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
+W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU 	 	w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
+Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO 𐙀 ZU			z- 𐀼 za 𐀽 ze 𐀿 zo 𐁙 zu  
+
+
+Phaistos
+𐇬 󲃼 ho/au
+𐇐 𐇔 ir/ri 𐇑 irokese 
+𐇕 󲃤 󲃥 󲄪 󲄫 󲀜 󲎆 󲀝 󲀞 󲈖 󲉋 𐁑 𐂁 𐁐 
+𐇒 | 󲏩 󲀃 󲈒 󲃢 | 𐇑 𐀒 ko ob
+𐇓 𓀏   
+󲎍 𐇨 
+𐇶 󲂎 𐀩 re
+𐇛 𐘿 QE
+𐇢 𐘞 SA 𓆱 ast zweig
+𐇩 𔒂 	sú ceras horn 
+𐇼 𐘽 •wr 𓈘 𓍯𓄿𓏏𓈐 
+𐇼 𐘽 𜎏 𜎎 so/mo 
+𐇵 󲇅 𐘥 KE > HE ?
+𐇚 󲄲 𐙂 KU toʳ bow 
+𐇺 󲇞 󲅝 𜐙 li 𐊣 Λ deLata
+𐇡 󲃛 ṯc
+𐇭 󲁦 mi 𔒅 𔒄 ma
+𐇝 󲃊 ta  
+𐇖 𓏡 𓊪 boob / bottle / pot ?
+𐇞 󲁑 󲀔 󲌦 󲀓 𓌏 𔔼 𓌎 p>b>falx  [[𓌎]] 𓃀 𓈔 bárd ≈ 𓌎 𓏏 𓅱 𓇶 𓏥 [[bright]] halberd Hellebarde axe 
+𐇣 𐇗 󲅄!
+𐇘 𐃃 helm?
+𐇟 | 󲀘 󲍷 󲉍 󲀙 󲇼 󲄶 󲄷 󲄸 dagger ?
+𐇠 𓎫 r? 
+𐇙 󲌱 
+𐇲 󲂉 󲉥 <>
+𐇜 󲄊 te ?
+𐇴 󲊓 󲊔 𓎝 !
+𐇦 𓌉 𓇅 𓌂 ʷḥḏ ˢḥḏ …
+𐇪 𓄜 𓄛 󲁖 󲁗 𐂮𐘺 𐂮𓄜 𐂯𓄜 
+𐇻 𐂢 𐂡 𐂻 𐙒  𐝤  𐜃  𐜄   𐜅   𐜆   
+𐇱 󲄅 pi 
+𐇸 󲁆 ja 
+𐇹  󲎣 ze 𓆎 kh?
+𐇥   vs 𐇢 𐘞 SA
+𐇳    
+𐇷 
+𐇤 bau / 𓏠 mau 
+𐇫    
+𐇰  
+𐇧   
+
+
+
+Tentative Cretan Syllabary
+A	 󲄦 ᴴA 	󲅷 ᴴE 	󲅘 ᴴO 	󲆃 Oʳ 󲃼 ho/au 󲁱 ᵏhou 󲌛 󲄀 
+D	 󲃮 da 	󲅝 de 	󲂴 di 	[ 󲆆 do? 󲅜 du? ]
+J	 󲁆 ja 		󲆢 jo? 	󲆁 ju 	[ 󲄞 ]
+K	 󲊒 ka 	󲂂 ke?	󲂩 ke?	󲄲 ku ? [ 󲊫 󲁓 󲁔 󲁕 󲀺 󲆝 󲏯 ]
+M	 󲎘 ma 	󲃴 me 	󲁦 mi 	󲂝 mo? 	󲃴 mu [ 󲁶 󲇨]  
+N	 ? na 	󲇝 ne?	󲋎 ni 	󲃩 no 	󲂏 nu  [ 󲁾 󲃐 󲂂 󲂜 󲅓 vs zo]
+P	 󲅐 pa 		󲄲 pe 	󲄅 pi 	󲄨 po 	󲌧 pu [󲅑 󲂰 󲄝 󲄤 󲀿 wa 󲁈 𐀟 pe 󲄛 pr ] 
+Q	 󲏩 qa 	󲄾 qa?	󲅡 qe 	󲅻 qi?	 󲉥 qo?  ? 𐙴 󲀾 qa/qo?
+R	 󲎮 ra 	󲂎 re 	󲀀 ri 	󲆦 ro 	󲀯 ru 󲈺 r 󲂭 ˢray [ 󲀊 󲄮 𐇠 ]
+S	 󲎀 sa 		󲃅 sa 	󲃭 se 	󲅼 si? 	󲄚 su [ 󲄀 󲁟 󲎀 󲍢 󲍅 󲁪 ass 󲅂  󲅬 si? 󲂩 󲂪 󲌵 𓇼 𓇽 ]
+T	 󲃊 ta 	󲄊 te 	󲆗 ti 	󲁣 to 	[ 󲄘 󲃛 ṯc 󲅕 te 󲅵 ti 󲁪~𔑰 te  󲃙~𔐬 tà	󲄛~𔕦 tüʳ 󲄌~𔓇 ta ]
+Bʷ 󲄤 wa		󲃓 we 	󲃤 wo 	󲅑 ᵠw		[ 󲍥 ba 󲊗 b/w… 󲋒 󲅢 󲅜 󲄅 𐘢 pi ]
+Z	 󲀼 za 		󲎣 ze 	󲀕 zo	󲀅 zu 	[ 󲆎 z 𜒣 󲁉 za 󲅓 zo 󲄠 zu 󲆍? ]
+C	 󲇷 𐇩 󲊤 󲄘 		󲂺 š 
+
+The K series is most intermittent 
+
+󲂜 󲅈 󲆢 󲆞 123 
+󲅜 󲄮 󲅼 󲊪  󲉑 󲊫 󲁈    
+󲌱 󲅄 𐇗
+󲎍 𐇨 󲀽 󲄾 󲏛 󲆍 󲊬 󲁂 󲌡
+󲋴 󲂂 󲍪 󲁷 󲏸 󲁠 󲁦 󲎣 󲍕 | 𐇮 𐇯
+󲁖 󲁗 maskin hides le'der
+
+
 Sorted:  
 󲀀 󲍤 󲉣 󲀥 󲀦 󲅁 󲅀 󲀧 󲌳 󲇒 󲎎  | 𐀪 ri 𐘬 𐛍 sir 𓀜 𓀝 𓀂 𓀁 er vir 𒇽 𐙇 𐚊 𐙚 𐘥 𐘨 𐘧 󲅀 𐀙 na andro- 󴩮 
-󲃤 󲃥 󲄪 󲄫 󲀜 󲎆 󲀝 󲀞 󲈖 󲉋 | 𐂁 𐁑 𐁐	mul female 𐀼 za 
-󲏟 󲀁 󲀂 󲃠 󲃡 󲌈 󲋡 󲏅 󲇥 | 𓀔 𓀂 𓀁  
-󲏩 󲀃 󲈒 󲃢 | 𐀒 ko Kopf qooph (Serra, Soldani)  
+󲃤 󲃥 󲄪 󲄫 󲀜 󲎆 󲀝 󲀞 󲈖 󲉋 | 𐂁 𐁑 𐁐	mul female woman 𐙚•WO 𐚊•WU 𐀹 wi 𐀺 wo   𐀼 za 
+󲏟 󲀁 󲀂 󲃠 󲃡 󲌈 󲋡 󲏅 󲇥 | 𓀔 𓀂 𓀁 𐇐 𐇓 𐇔 𐇕
+󲏩 󲀃 󲈒 󲃢 | 𐇑 𐇒  𐀒 ko Kopf qooph (Serra, Soldani)  
 󲉛 󲃣 󲇽 󲅺 | ^^  
 󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 󲂖  | 𔘢 𐀖 mi 𓂝 main 𓂠 𓂟 manu 𐀗 moⁿ 𓂝 ams arm 𐚋 𐚉 𐙽 𐀍 jo yad 𐘶 𐚝 𐚘 𐙧 𐙅  
 󲉻 󲃬 󲊷 󲊸 󲃭 󲀏 󲋆 | 𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐀮 𐂐 𐀗 𐂕 𐂏 𐂒 𐘈 𐁁 SE ≈ 𐚿 ≈ 𐘤 SI ≈ 手 shǒu 𒋗 ŠU  
@@ -29,12 +116,12 @@ Sorted:
 󲋍 󲋎 󲈜 󲈝 󲈡 󲊀 󲍺 󲍻 󲂣 󲉬 󲏨 󲂤 󲈦 󲂥 󲇩 󲄉 󲂦 󲅿 󲆀 | 𐀛 ni 𐘝 NI nix 𐀭 𐀋 𐃓 𐀬  
 󲂌 󲍝 󲊿 󲂏 󲂐 󲉈 󲇈 󲇖 󲆕 󲈍 󲄓 󲄔 󲄕 󲉔 | 𐙴 𐙋 𜎜 NU 𔒴 nu 𐊵 /n/ 𐊜 𔕳 󲆑 𐀚 NE nord 𓇉 𓇊 𓇇 𓆰 𐃐 𐚕 𐀂 𐀙 𐀦 𐛗 𐛺  
 󲀯 󲅳 󲅴 󲀰 | 𔘼 𐘘 RU 𐀬 ru ≈ 󲂍 󲂐 󲇬 󲂎 | 𐀩 re 𐘤  󲅹 󲍈 󲆅 󲅥 󲅦  𜟹 𜟺 𜟻 𜟼 𜟽 𜟾
-󲌑 󲌙 󲂴 | 𐀇 di 𐘆 DI 𐛃  𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐙊  𜎅 𜯡 
+󲌑 󲌙 󲂴 | 𐀇 di 𐘆 DI 𐛃  𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐙊  𜎅 𜯡   󲊢 󲄅 󲄄 󲄳
 󲄳 󲇶 󲄴 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 󲀗 󲀘 󲍷 󲉍 󲀙 󲇼 󲄶 󲄷 󲄸 󲏦 | 𓌕 𒌀 𒋾 𐠯 ti	𐘠 TI 𔖪	 za 𔖩 	zi 𓉻 𐂎 𐘹 𐙢 𐃉 𐃋 𐘹 TU dagger 𐘄 TO tóxon toxeûma
 󲆟 󲆫 󲉶 󲆭 󲈺 󲇡 󲆲 󲆳 󲉪 󲅌 󲆘 󲅍 󲅎 󲉨 󲅏 󲍴 󲉴 󲃑 󲃒 | 𔖱 𔖲 ra 𔖭	er 𓇅 𓌉 𓎗 𜎇 ⇔ 󲉡 󲆦 𐘁  
 󲇇 󲅑 󲅒 󲅏 󲉉 󲅐 󲍳 󲊹 󲎬 󲊞 󲊆 󲍇 󲎞 󲊯 󲊘 | 𜎆 𜎅 𜎂 𐘤 𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐀞 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐀡 𐂚 𐊑 𐋅 𐙩 𐜡 𐛕  
 󲈗 󲅓 󲅔 󲇚 󲅕 󲂚 󲅖 󲅗 󲇁 󲂙 󲉺 󲇜 󲃅 | 𒋰 𒀀 𜎄 𐀝 𐁖 𐀳 𐚚 𐀋 𐀭 sa 𓇓 𔗳 ri 𓈘 𓈐 𜎢 󲅖 𐘃 TE tear : 
-󲂗 󲂘 󲂢 󲇕 󲎌 󲄊 󲄋 󲉞 󲍄 | 𐘃 𐝠 TE tree dendron 𓆭 𓆮 󳽷 󳽸 󳽹 󳽺 󳽳 󳽴 󳽵 󳽽 󳽻  󳽾 𐂷 󳽿 󳾀  
+󲂗 󲂘 󲂢 󲇕 󲎌 󲄊 󲄋 󲉞 󲍄 | 𐘃 𐝠 TE tree dendron 𐇳 𐇲 𐇷 𓆭 𓆮 󳽷 󳽸 󳽹 󳽺 󳽳 󳽴 󳽵 󳽽 󳽻  󳽾 𐂷 󳽿 󳾀  
 󲂝 󲊁 󲆄 󲂞 󲄌 󲈈 | 𔓇 󳽶 󳾇 𓆱 𐙗 𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 ( Serra )  
 󲂛 󲂜 󲇏 󲊼 󲈮 󲍮 󲎛 󲎿 󲇵 󲂟 󲂠 󲄎 󲄏 󲄐 󲄑 󲄒 󲎽 󲎼 󲄍 󲇴 󲂡 󲈁 | 𓆰 󳾁 󳾅 󳾆 󳾂 󳾃 󳾄 ___ ? 𐚂  
 󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡  | 𐝆 𐝃 fractions 𐀄 u •hook 
@@ -45,7 +132,7 @@ Sorted:
 󲄲 󲋼 󲋾  | 𒉼 𓌔 𓌓 𓌒 𓐮 𓌕 𓋋 𓋌 𓂚 𓀎 𐙇 𐛧 𐛨 𐛩 𐛪 𐛫 𐙣 𐙤 𐙥 𐘤 𐙂 𐙙 𐛤  
 󲄮 󲄯 󲌤 󲏇 󲀢 | 𓍉 𓍇 𓍈  <<<  
 󲄯 ≈ 󲏧 󲅮 󲅮 󲉏 󲅧 | 𐝥 𐙕 𐘴 𐝢 𐘀 𐀅 da 𔖱 𔖲 ra 𔖭	 er רֶגֶל régel  
-󲄨 󲄩 󲀔 󲀓 󲌦 󲇣 󲁑 | 𓌏 𓌎 𓈔 𐚗 𐚘 𔔼 "P" ပုဆိန် pu.hcin •phas ፋስ fas 𔔼 Beil balta 斧头 pú-thâu 斧头 fǔtóu:  
+󲄨 󲄩 󲀔 󲀓 󲌦 󲇣 󲁑 | 𓌏 𓌎 𐇞 𓈔 𐚗 𐚘 𔔼 "P" ပုဆိန် pu.hcin •phas ፋስ fas 𔔼 Beil balta 斧头 pú-thâu 斧头 fǔtóu:  
 󲎅 󲎹 󲎸 󲇙 󲄦 󲍞 󲀹 󲀸 󲆖 󲄧 󲃏 󲈽 | 𐘇 𐀀 𔘭 A 𐀀-𐀒-𐀰-𐀚	 a-ko-so-ne ἀξίνη axínē 𒍏𒄩𒍣𒅔 ḫaṣṣinnu axe  
 󲈄 󲈇 󲄀 󲁞 󲄁 󲁟 󲁜 󲁝 󲎀 󲍢 󲍅 󲁪 | ass 𐘞 S 𐀭 sa •za 𔒈 zu  
 󲅼 󲅽 󲂒 󲇓 󲂓 󲂔 󲊝 󲊻 | 𓎫  
@@ -62,6 +149,7 @@ Sorted:
 󲏖 󲎨 󲎄 󲃓 󲆩 󲃔 󲋓 󲃖 󲊩 󲎋 󲃕  | 𔗨 𐀸 we 𓄶 •Wirbel 𐘽 •WR •RW RA₂ •river  
 󲃗 󲃘 󲃙 󲃛 󲊭 󲊥 󲊟 󲍟 󲍯 󲎱 󲌕 󲎳 󲊾 󲊇 󲎶 󲎊 󲁚 󲋲 󲋳 󲍦 󲋺 | 𔐬 tàʳ √tor/turb/turn  𐂲 𓏲 wr 𐀸 we  
 󲉑 󲆙 󲅣 󲅤 󲃁 󲎺 󲎏 󲎗 󲇤 󲃂 󲃃 󲍣| 𐙈 𐜣 𐙈 𐁄 𔕱 𔕰 𔘰  
+󲆞 󲆝 󲏛 󲀺 󲀚 󲃊 󲃎 󲃛 󲏢 󲏣 | 𐇝 𐇳 𐇷  'B' #115a #070 #083? | 𐘳 TA 𐀲 ta | 𓍿 𐚂 𐃂 𐙃 𓊽 𒄑 C 𓂓 Ka 󲂷  
 󲂺 󲂻 󲏫 󲅲 | 𓈉 𔔉 𔔊 𔔋 𓈖  
 󲀄 󲄘 󲄙 󲋇 󲎕 󲎰 󲊏 󲏆 󲌇 󲂵 󲂶 󲂷 󲇗 󲈎 | 𔔂𔔂 𔔃𔔃 𔔇 𔔆 𔔈 𓈋  𐙈 𐜣 𐙈 𐁄 𓋬 𓐒 󴠭 󴠮 󴠯 󴠰 𐜠 𓂒𓂒  
 󲊬 | 𐂱 𐃲 𔔓 𐜯  
@@ -77,22 +165,20 @@ Sorted:
 󲊋 󲍐 󲉗 󲍾 󲁄 󲁅 󲁆 󲁇 󲁈 󲈏 󲄞 󲄟 󲇄 󲉐 󲎃 | 󲁄 󲁆 𐘱 JA 𐀊 ja 󲁄 󲁆 janah جناح 󲁅 󲁇 鬥 door-wing 𓉿 vs 𐀊 𜏵	𜏳 𜏴 𜏶 𜏷 eye 𓁹  
 󲎜 󲄠 󲄡 󲁉 󲁊 󲇠 | 𜑅 𜑆 𜑇 @ Elamite  
 󲁖 󲁗 | ≈ 𐂮𐘺 𐂮𓄜 𐂯𓄜 𐂢 𐂡 𐙒  𐝤  𐜃  𐜄   𐜅   𐜆  | 𐂻  
-󲎍 󲉀 󲄢 󲄣 󲁘 󲁙 󲊅 󲂾 󲂿 󲋫 󲋬  
+󲎍 󲉀 󲄢 󲄣 󲁘 󲁙 󲊅 󲂾 󲂿 󲋫 󲋬 | 𓊠 𓊝 
 󲀽 󲀾 󲇝 󲄹 󲄺 󲄻 󲎝 󲄼 󲁋 󲁌 󲊣 󲋅 󲊌  | 𐘗 NE ≈ 󲄹 ne oínē 󲀽 󲀾 𐘌 QA 𐀣 qa "kettle / can"  
 󲄾 󲄽 󲇹 󲁐 󲎇 󲆇 󲆈 󲈨 󲆉 󲄿 󲉒 󲉫 󲁍 󲁎 󲁏 󲈞 󲈁 󲅭 󲇟 󲅪 󲉃 󲅩 󲅫| 󲄾 𐀣 qa carafe Kübel 𐘴 𐝢 ⚡︎  
 󲎖 󲀫 󲅂 󲅃 󲏈 󲀬 󲌓 󲉧 󲉹 | 𐚏 𐚳 𐘞 SA 𐀭 sa 𓏣 󴩱 󴩲 sistrum  𓏢 harp 𐚎 𐘄 𐘅  
-󲅾 󲇆 󲆆 󲌒 󲂇 󲇎 󲇑 󲂈 󲉊 󲉥 󲄇 󲉾 󲉿 󲂉 󲂊 󲊧 󲇭 󲇮 󲆍 󲂅 󲀼 󲉮 󲉯 󲉰 󲉱 󲄈 󲂆 󲈐 󲈑 | 𐁉  
-󲌱 󲍂 󲋘 󲏠 󲋠 󲀭 󲀮 󲇾 󲅄 󲅅 󲍨 | 𔓑 𔓒 𜐘 𜐙 𜐕 𜐔 𜐖 𜐚 𜓬 𜓫 𜐗 𐀶 𐁊 tu-ro cheese  
+󲅾 󲇆 󲆆 󲌒 󲂇 󲇎 󲇑 󲂈 󲉊 󲉥 󲄇 󲉾 󲉿 󲂉 󲂊 󲊧 󲇭 󲇮 󲆍 󲂅 󲀼 󲉮 󲉯 󲉰 󲉱 󲄈 󲂆 󲈐 󲈑 | 𐁉 𐇳 𐇲 𐇷  
+󲌱 󲍂 󲋘 󲏠 󲋠 󲀭 󲀮 󲇾 󲅄 󲅅 󲍨 |𐇗 𔓑 𔓒 𜐘 𜐙 𜐕 𜐔 𜐖 𜐚 𜓬 𜓫 𜐗 𐀶 𐁊 tu-ro cheese  
 
-󲆞 󲆝 󲏛 󲀺 󲀚 󲃊 󲃎 󲃛 󲏢 󲏣 'B' #115a #070 #083? | 𐘳 TA 𐀲 ta | 𓍿 𐚂 𐃂 𐙃 𓊽 𒄑 C 𓂓 Ka 󲂷  
 
 󲃜 󲃝 󲃞 󲃟  
-
 󲎣 󲄬 󲄭 󲈧 󲀤 󲆋 󲆌 󲆒 󲈶 | ≠ 𔓇 𓅾  
 󲍪 󲆏 󲉕 󲌂 󲌃 󲌄 󲌅 󲌔 󲁷 󲁸 󲁹 󲁺 󲁻 󲁶 󲏭  󲏗 󲎒 󲎓 󲎔 󲋋 | 𓅨 𓅩 𓅪 𓅫 𓅬 𓅭 𓅱 𓅓 𓅮 𓅯 𓅷 !  
 󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𔓀 wá/wí ⋍ εὐ "good" 𔓀 wà wasp 𔓀 𔓁 𔓖 wà/wì/bè bee •bono⋍Biene 
 󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𐀕 ME mélitta mélissa miel 𓆤 󲂄 󲂃 宓 mì 必 bì bee 𔓀 •beetle ⋍ 𔓁 Wabe? 
-󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 fly
+󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 fly <> 󲄴
 󲂂 󲏊 󲋜 󲋞 󲏶 |  spider
 󲏯 󲏰 󲌿 󲍀  󲌻 󲌼 󲎦 󲉝 | 𓆫 scorpion
 󲏸 󲎠 󲎡  󲄲 󲋼 󲋾 | moth 
@@ -102,13 +188,13 @@ Sorted:
 󲋴 󲋵 󲋶 󲋷  󲋹  󲌀 󲌁 󲋥 󲌆 | 𓄚 Taurus zodiac constillation?
 󲏞 󲏘 󲏙 󲏚 󲏜 󲌋 󲏳 󲏹 󲁠 󲁨 󲋣 : 󲏺 󲌉 󲌊 󲍫 󲋝 󲁭 󲋊 󲋌 󲏵 󲏷 󲍵 󲌖 󲌗 | ibex capre capricorn 
 󲁫 󲌧 󲋢 󲏱 󲏲 󲋗 | 𔙃 𔔁 pork pig <> Bear Ursa Mayor / minor 
+󲃼 󲃽 󲊉 󲇌 󲃾 󲃿 󲊛 󲎫 󲎚 󲏔 󲁯 󲁰 󲁱 󲁬 󲈅 󲁮 | 𐙄 𐁂 𐂋 𐂊 hog / sau / wau / 𐁂 AU 𐙼 𐚲 𐜶 𐀢 ?  
 󲈉 󲃶 󲃷 󲁤 󲅻 | 𐘏 QI 𐀥 qi sheep 𐘑 𐂇 𐂆 𐘐 𐚽 ⋍ 𐘕 cattle  
 󲇀 󲃺 󲉼 󲁥 󲁦 󲁧 󲇃 󲃻 󲊽 󲎷 | 𐁒 𐘒 𐂉 𐘔 𐂈 𐘓 𐚾 𐘔𐙂 𔑷 capre 𓍕 gender  
 󲋻 󲍡 󲁡 󲉤 󲈠 󲃴 󲃵 󲎯 󲉅  | 𓃾 𓄀 𔑺 ≈ 𔒅 ma ⋍ 𔒄 ma = 𔒃 MA 𐘕 MU 𐀘 mu 𐘖 𐂍 BA 𐂌𐘕𐘘 𐀕 me 𐛖 𐘸 KI 𔑺 𔑾 𔒀 𔑻 𔑿  
 󲃸 󲁪 󲍅 󲎲 󲈵 󲎧 󲍛 󲌍 󲉄 󲃹 | 𔑱 𔑲 𔑯 𔑰 te 𒋼 tête de donkey … 𐃶 𐂄 𐂅 𐂃 𐂂 deer  
-󲃼 󲃽 󲊉 󲇌 󲃾 󲃿 󲊛 󲎫 󲎚 󲏔 󲁯 󲁰 󲁱 󲁬 󲈅 󲁮 | 𐙄 𐁂 𐂋 𐂊 hog / sau / wau / 𐁂 AU 𐙼 𐚲 𐜶 𐀢 ?  
 󲈥 󲃀 | 𔑷 𐙐 𐘵 O 𐀃 o ox (Serra) 𓁷 𓁶 𒌒ob ?? ⇔ 𐙄 𐁂 AU ⚡︎  vs 󲆃 󲍼 𐙌 𐂑 aroma  
-󲍸 󲁛 󲊐 󲊑 󲌜  
+󲍸 󲁛 󲊐 󲊑 󲌜 𐇰 | 𓆛 𓆟 𓆜 𓆝 𓆞  yún 𓇋 𓆛 𓈖 yǎn [[𒌶]] URIM 𓆛 𓂋 𓅓 𓆛 𓂻 ⲣⲁⲙⲓ rami 𓃀 𓅱 𓏏 𓆜 𓏥 Butt
 󲋨 󲍕 󲂕 󲍿 | 𓅾 𓆈 ≠ 󲀅 𓁹 󲃦 𐙀 𐁙 ≠ 𐁉  
 
 󲏐 | 𔘿 𔕂 𔕔 ≬ 𓋌 𜎾 𜏀 𜏢 𜏠 𜎿 𜎽 𜏡 𜏣 𓋋  
@@ -116,13 +202,15 @@ Sorted:
 󲆸 󲆹 󲆺 󲆻 󲆼 󲆽 󲆾 󲆿  
 OTHER:    󲂧 󲃇  󲌽 󲏏 󲋕  󲉂   󲊍 󲊙 󲋈  󲇯 󲇰 󲇱 󲇲 󲇳 󲉭 󲀉 󲇛 󲈼  󲉌  󲎁 󲎩 󲎪 󲇋 󲇍 󲂼 󲈋     󲈕  
 󲏴  󲏕 󲏤  󲁴  󲌝 󲌞 󲌟 󲌠  󲌨   󲍑 󲍒 󲍬  󲏒 󲊓 󲊔  󲎑 󲀨 󲀣 󲋟 󲋱  
-󲌛 󲋔 󲀩 󲀪  | 𓌹 𓌻 ?
+󲌛 󲋔 󲀩 󲀪  | 𓌹 𓌻 ? 𐙦
 󲋭 󲋮 | 𓂾󲍐𓍊𓍊𓍊 𓃀𜐰𜐰𜐰  
 󲎈 󲉚 󲆐 󲋉 <<  󴉱 󴉲 
 󲋯 󲋰  
 Unmatched | 𐙻  𐚑  𐚟 𐜤 𐙶  𐚐 𐙾 𐚆 𐙱 𐚖 𐚹 𐚺 𐚻 𐚼 𐘫 𐀢 ?  
 
-
+Phaistos
+𐇐 𐇑 𐇒 𐇓 𐇔 𐇕 
+𐇖 𐇗 𐇘 𐇙 𐇚 𐇛 𐇜 𐇝 𐇞 𐇟 𐇠 𐇡 𐇢 𐇣 𐇤 𐇥 𐇦 𐇧 𐇨 𐇩 𐇪 𐇫 𐇬 𐇭 𐇮 𐇯 𐇰 𐇱 𐇲 𐇳 𐇴 𐇵 𐇶 𐇷 𐇸 𐇹 𐇺 𐇻 𐇼
 
 https://fontlibrary.org/en/font/cretan-hieroglyphs  
 CH Cretan Hieroglyphs or Conventonalized pictographs

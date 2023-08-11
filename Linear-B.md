@@ -8,6 +8,67 @@ see https://raw.githubusercontent.com/pannous/hieros/master/abc/Linear_B.tsv
 
 Todo refactor as AEGEAN Linear script containing  
 
+Linear-A :  
+A- 𐘇 ᴴA  𐘡 ᴴE  𐘚 ᴴI  𐘵 ᴴO  𐘉 ᴴU  𐙆  
+D- 𐘀 DA 𐘦 DE 𐘆 DI 𐙽•DO  𐚩•DU  
+J- 𐘱 JA 𐘧 JE / JI 𐙎•JO 𐙏•JU  
+K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU  
+M- 𐙁 MA 𐘋 ME 𐘒 MI 𐘩•MO? 𐘕 MU  
+N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐘩•NY 𐘯 NU 𐙊•NÆ  
+P- 𐘂 PA 𐙠•PE  𐘢 PI 𐘊 PO 𐘫 PU  
+Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴•QO / QU  
+R- 𐘴 RA 𐘙 RE 𐙕 •RI 𐝁𐘁RO  𐘘 RU 𐚵  
+S- 𐘞 SA 𐘈 SE 𐙛•SI 𐙰•SO 𐘲 SU  
+T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
+W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir  
+Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  / ZU    
+
+𐄇 𐄈 𐄌 𐝆 1/2 𐝕 1/4 [[numbers]]  
+
+Linear-B :  
+a- 𐀀 ʰa 𐀁 ʰe 𐀂 ʰi 𐀃 ʰo 𐀄 ʰu  
+d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
+j- 𐀊 ja 𐀋 je 𐀍 jo 𐀎 ju  
+k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
+m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
+n- 𐀙 na 𐀚 ne 𐀛 ni 𐀜 no 𐀝 nu  
+p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu  
+q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo  
+r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru  
+s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
+t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
+w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
+z- 𐀼 za 𐀽 ze 𐀿 zo  
+
+Slightly adjusted:  
+𐀀 Haᵐ 𐀁 Heᶴ 𐀂 Hyᵍ 𐀃 Hoⁿ 𐀄 Ḫuᵐ  
+
+[[Anatolian]] Hieroglyphs ≠  
+
+Linear CH Cretan Hieroglyphs ≠  
+
+Linear CY Cypriotic Syllabary  
+
+Cypriotic 9th BC - 300 BC < Cypro-Minoan 1500 BC ⇔ Linear-A !  
+A-	𐠀 A		𐠁 E		𐠂 I		𐠃 O		𐠄 Uʷ  
+d- 	𐠭 da 	𐠮 de	𐠯 di	𐠰 do 	𐠱 du  
+j- 	𐠅 ja 	𐠆 		𐠈 ju  
+k- 	𐠊 ka	𐠋 ke	𐠌 ki 	𐠍 ko	𐠎 ku  
+m- 	𐠔 ma	𐠕 me 	𐠖 mi 	𐠗 mo 	𐠘 mu  
+n- 	𐠙 na	𐠚 ne	𐠛 ni 	𐠜 no 	𐠝 nu  
+p- 	𐠞 pa	𐠟 pe 	𐠠 pi 	𐠡 po 	𐠢 pu  
+ks- 𐠷 qa	𐠸 qe  
+r- 	𐠣 ra	𐠤 re	𐠥 ri	𐠦 ro	𐠧 ru  
+l- 	𐠏 la	𐠐 le 	𐠑 li	𐠒 	lo 	𐠓 lu  
+s- 	𐠨 sa	𐠩 se	𐠪 si	𐠫 so	𐠬 su  
+t- 	𐠭 ta 	𐠮 te	𐠯 ti	𐠰 to 	𐠱 tu  
+w- 	𐠲 wa	𐠳 we	𐠴 wi	𐠵 wo  
+z- 	𐠼 za			𐠿 zo  
+th- see d- = t-  
+g-  see k- = kh-  
+
+
+
 
 [[Linear-A]] :  
 𐘉 𐘠 𐘡 𐙛 𐘤 𐘇 𐘞 𐚏 𐚳 𐘟 𐙝 𐘿 𐘾 𐛞 𐙟 𐙞 𐙬 𐙪 𐚌 𐜢 𐚃 𐙿 𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲 𐘃 𐝠 𐚎 𐘄 𐘅 𐘆 𐘇 𐘘 𐚿 𐚴 𐘈 𐘤 𐘙 𐘚 𐘛 𐙊 𐘩 𐘝 𐙴 𐙋 𐚕 𐛃 𐘶 𐘻 𐘼 𐙧 𐚋 𐚉 𐙆 𐘊 𐚈 𐚒 𐚝 𐛀 𐚗 𐚘 𐚂 𐙃 𐙗 𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 𐙖 𐙸 𐝃 𐙰 𐙽 𐙺 𐝅 𐘭 𐜏 𐜑 𐘴 𐝢 𐝥 𐙕 𐛝 𐜈 𐜟 𐚵 𐛁 𐛔  𐛓 𐚞 𐜌 𐜉 𐜊 𐜋 𐜍 𐜎 𐜒 𐜏 𐜉 𐜐 𐜑 𐜘 𐜗 𐜞 𐜓 𐜔 𐜕 𐜖 𐛌 𐘷 𐚜 𐘿 𐚸 𐘆 𐘺 𐙲 𐙱 𐘌 𐘍 𐙹 𐙭 𐚅 𐚇 𐙵 𐙉 𐘅 𐘄 𐘎 𐙘 𐜝 𐚙 𐜜 𐙢 𐙜 𐚍 𐙊 𐙉 𐛬 𐛭 𐛟 𐛱 𐛮 𐛯 𐛰 𐛲 𐛳 𐛴 𐛵 𐛶 𐛷 𐛸 𐛹 𐘥 𐘨 𐘧 𐘬 𐛍 𐚊 𐙚 𐙇 𐛧 𐛨 𐛩 𐛪 𐛫 𐙣 𐙤 𐙥 𐘤 𐙂 𐙙 𐛤 𐙯 𐘢 𐙛 𐜠 𐙈 𐜣 𐛘 𐛙 𐛚 𐛛 𐛜 𐘦 𐙁 𐛠 𐛡 𐛢 𐛣 𐘡 𐛅 𐛆 𐙢 𐚠 𐘹 𐛗 𐛺 𐘸 𐜧 𐜨 𐜩 𐜪 𐜫 𐃦 𐃠 𐀉 𐃧 𐃷 𐚠 𐚡 𐚢 𐚣 𐚤 𐚥 𐚦 𐚧 𐚩 𐚪 𐚫 𐚨 𐘦 𐚬 𐚭 𐚮 𐚯 𐚰 𐛄 𐜰 𐜱 𐜲 𐜳 𐜴 𐚛 𐜬 𐜭 𐜮 𐚱 𐜵 𐜯 𐘫 𐘪 𐘜 𐙦 𐘽 𐚚 𐘯 𐘰 𐘱 𐚔 𐛐 𐛑 𐛒 𐙩 𐜡 𐛕 𐘳 𐘲 𐘟 𐚓 𐚀 𐙠 𐙡 𐚁 𐜦 𐙮 𐙔 𐙅 𐛥 𐛦 𐙓 𐜇 𐜥 𐛇 𐘣 𐙳 𐙌 𐘵 𐙐 𐙷 𐘮 𐝡 𐛏 𐛎 𐙏 𐙎 𐙍 𐝣 𐛿 𐜀 𐜁 𐜂 𐛻 𐛼 𐛽 𐛾 𐚄  𐂱 𐂹 𐂺 𐙼 𐚲 𐜶 𐙄 𐙀 𐙱 𐚖 𐚹 𐚺 𐚻 𐚼 𐘫 𐘆 𐛈 𐛉 𐛊 𐛋 𐘋 𐘕 𐘖 𐛂 𐛖 𐘏 𐘑 𐚽 𐘐 𐘒 𐘓 𐘔 𐚾 𐛯 𐙒 𐝤 𐜃 𐜄 𐜅 𐜆  𐙻 𐚑 𐚟 𐜤 𐙶 𐚆 𐙾 𐚐  𐝃 𐙽 𐘭 𐝅 𐝔 𐛴 𐛵 𐛶 𐝓 𐝂 𐝃 𐝄 𐝅 𐝆 𐝐 𐝏 𐝇 𐝕 𐝓 𐝈 𐝉 𐝊 𐝋 𐝌 𐝀 𐝁 𐝒 𐝍 𐝎 𐚶 𐝑 𐚷  
@@ -33,6 +94,8 @@ Linear B sorted:
 𐃅 𐃵   𐃺  
 𐂱 𐂲  𐂶  
 𐁕 𐁗 𐁘  𐁛 𐃚 𐁜 𐁝  𐂘 𐂙 𐂥  𐃕 𐃖 𐂿 ??  
+
+Linear C: see Cypriotic Syllabary below
 
 Linear C: see [[Cretan]]  
 󲀀 󲍤 󲏟 󲀁 󲀂 󲃠 󲃡 󲌈 󲋡 󲏅 󲇥 󲉛 󲏩 󲀃 󲃢 󲃣 󲇽 󲅺 󲃤 󲃥 󲄪 󲄫 󲀜 󲎆 󲀝 󲀞 󲈖 󲉋 󲉣  󲀥 󲀦 󲅁 󲅀 󲀧 󲌳 󲇒 󲎎 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 󲇨 󲉻 󲃬 󲊷 󲊸 󲃭 󲀏 󲃮 󲃯 󲇂 󲋧 󲉎 󲀐 󲅸 󲏧 󲅮 󲅮 󲉏 󲅧 󲎮 󲀑 󲍙 󲀒 󲃰 󲁵 󲃱 󲌏 󲈌 󲈤 󲃄 󲅰 󲇫 󲋤 󲎭 󲍌 󲍍 󲃩 󲀋 󲃨 󲀌 󲋍 󲋎 󲈜 󲈝 󲈡 󲊀 󲍺 󲍻 󲂣 󲉬 󲏨 󲂤 󲈦 󲂥 󲇩 󲄉 󲂦 󲅿 󲆀 󲂧 󲌯 󲂌 󲍝 󲌮 󲌑 󲊿 󲂏 󲂐 󲉈 󲇈 󲇖 󲆕 󲈍 󲄓 󲄔 󲄕 󲉔 󲀯 󲅳 󲅴 󲀰 󲂴 󲄳 󲇶 󲄴 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 󲀗 󲀘 󲍷 󲉍 󲀙 󲇼 󲄶 󲄷 󲄸 󲏦 󲆟 󲆫 󲉶 󲆭 󲈺 󲇡 󲆲 󲆳 󲉪 󲅌 󲆘 󲅍 󲅎 󲉨 󲅏 󲍴 󲉴 󲃑 󲃒 󲇇 󲅑 󲅒 󲅏 󲉉 󲅐 󲍳 󲊹 󲎬 󲊞 󲊆 󲍇 󲎞 󲊯 󲊘 󲈗 󲅓 󲅔 󲇚 󲅕 󲅖 󲅗 󲇁 󲃇 󲉺 󲇜 󲃅 󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲀲 󲋐 󲀳 󲀵 󲀶 󲈸 󲈪 󲈫 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱 󲈲 󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴  󲈭  󲈾 󲈿  󲊃 󲊄 󲊂 󲆚 󲆛 󲆜 󲆝 󲆞 󲍽 󲆠 󲆡 󲆢 󲆣 󲆥  󲉷 󲈄 󲈇 󲄀 󲄁 󲁜 󲁝 󲁞 󲁟 󲍢 󲎀 󲈛 󲁼 󲁽 󲁾 󲁿 󲂀 󲂁 󲅊 󲅋 󲅘 󲅙 󲇺 󲇦 󲂸 󲂹 󲍗 󲍰 󲍓 󲉠 󲃐 󲍱   󲈣 󲅜 󲅼 󲅽 󲂒 󲇓 󲂓 󲂔 󲊝 󲂙 󲂚 󲂗 󲂘 󲂢 󲇕 󲎌 󲄊 󲄋 󲉞 󲍄  󲂝 󲊁 󲆄 󲂞 󲄌 󲈈  󲂛 󲂜 󲇏 󲊼 󲈮 󲍮 󲎛 󲎿 󲎼 󲎽 󲇵 󲂟 󲂠 󲄎 󲄏 󲄐 󲄑 󲄒 󲄍 󲇴 󲂡 󲈁  󲂽 󲌲 󲀊 󲀅 󲀇 󲈓 󲃦 󲏓 󲃧 󲍘 󲊚 󲈟 󲊒 󲀆 󲂬 󲂭 󲊊 󲀈 󲅞 󲅟 󲌵 󲉘 󲉆 󲉽 󲅠 󲅡 󲇿 󲈀 󲁒 󲁓 󲁔 󲁕 󲋸 󲀉 󲃚 󲇪 󲄰 󲄱 󲊶 󲋂 󲂑 󲈩 󲆑 󲉢 󲌭 󲇅 󲂨 󲌺 󲂮 󲊠 󲊱 󲊮 󲎢 󲇊 󲂩 󲏬 󲍶 󲍹 󲂪 󲂫 󲈢 󲄖 󲄗 󲊫 󲋙 󲂱 󲅛 󲋽 󲂲 󲉡 󲅚 󲋑 󲂳 󲎂 󲆦 󲊂 󲆧 󲆰 󲆱 󲎐 󲍩 󲉩 󲅱 󲅨 󲏄 󲋦 󲊡 󲏡 󲏝 󲏂 󲆤 󲆬 󲈆 󲆮 󲆯 󲇸 󲇻 󲈘 󲈙 󲆪 󲈚 󲂯 󲂰 󲊕 󲊖 󲃛 󲏢 󲏣 󲃛 󲊈 󲊤 󲏎 󲇐 󲇷 󲅯 󲃆 󲊎 󲏑 󲍠 󲍊 󲎻 󲊻 󲌚  󲊲 󲊴 󲋚 󲊺 󲌸 󲋖 󲋁 󲊵 󲊦 󲎉 󲊪 󲍏  󲌩 󲌬 󲌣 󲌥 󲎵 󲌰 󲋿 󲌆 󲌾 󲏉 󲋪 󲍃 󲏋 󲍎 󲂋 󲍜 󲋩 󲏁 󲍉 󲍋 󲌴 󲌶 󲌷 󲌹 󲍁 󲋄 << 󲏖 󲎨 󲎄 󲃓 󲆩 󲃔 󲋓 󲃖 󲊩 󲃕 󲎋 󲎊 󲃗 󲃘 󲃙 󲊭 󲊥 󲊟 󲍟 󲍯 󲊇 󲎱 󲌕 󲎳 󲊾 󲋺 󲎶 󲁚 󲋲 󲋳 󲍦   󲉑 󲆙 󲅣 󲅤 󲃁 󲎺 󲎏 󲎗 󲇤 󲃂 󲃃 󲍣 󲀄 󲄘 󲄙 󲋇 󲎕 󲎰 󲊏 󲏆 󲌇 󲂵 󲂶 󲂷 󲇗 󲈎 󲂺 󲂻 󲏫 󲅲 󲊬 󲎅 󲎹 󲎸 󲇙 󲄦 󲍞 󲀹 󲀸 󲆖 󲄧 󲃏 󲈽 󲄨 󲄩 󲀔 󲀓 󲌦 󲇣 󲁑   󲄲 󲋼 󲋾 󲄮 󲄯 󲌤 󲏇 󲀢 󲃈 󲃉 󲅶 󲅷 󲏪 󲏥 󲅵 󲅝 󲃋 󲃌 󲃍 󲆎 󲈯 󲉳 󲆔 󲇞 󲀺 󲀚 󲃊 󲃎 󲅬 󲀡 󲇧 󲉲 󲆓 󲈊 󲁃 󲄝 󲄤 󲄥 󲇘 󲆊 󲋃 󲏀 󲀿 󲁀 󲉓 󲁁 󲄛 󲄜 󲀟 󲌢 󲉜 󲀠 󲌎 󲎾 󲈕 󲎤 󲎥 󲌌 󲍆 󲆁 󲆂 󲍚 󲋏 󲊰 󲁂 󲄚 󲉸 󲉖  󲆨 󲋒 󲋒 󲅢 󲎴 󲏌 󲏍 󲀱  󲆃 󲍼 󲍐 󲉗 󲍾 󲁄 󲁅 󲁆 󲁇 󲁈 󲈏 󲄞 󲄟 󲇄 󲉐 󲎃 󲎜 󲄠 󲄡 󲁉 󲁊 󲇠 󲁖 󲁗 󲎍 󲉀 󲄢 󲄣 󲁘 󲁙 󲊅 󲂾 󲂿 󲋫 󲋬 󲀽 󲀾 󲇝 󲄹 󲄺 󲄻 󲎝 󲄼 󲁋 󲁌 󲊣 󲋅 󲊌 󲁍 󲁎 󲁏 󲈞 󲄾 󲄽 󲇹 󲁐 󲎇 󲆇 󲆈 󲈨 󲆉 󲄿 󲉒 󲉫   󲅭 󲇟 󲅪 󲉃 󲅩 󲅫 󲀼 󲂅 󲎖 󲀫 󲅂 󲅃 󲏈 󲀬 󲌓 󲉧 󲉹 󲅾 󲇆 󲆆 󲌒 󲂇 󲇎 󲇑 󲂈 󲉊 󲉥 󲄇 󲉾 󲉿 󲂉 󲂊 󲊧 󲇭 󲇮 󲆍 󲂅 󲉮 󲉯 󲉰 󲉱 󲄈 󲂆 󲈐 󲈑 󲌱 󲍂 󲋘 󲏠 󲋠 󲀭 󲀮 󲇾 󲅄 󲅅 󲍨 󲎣 󲄬 󲄭 󲈧 󲀤 󲆋 󲆌 󲆒 󲈶 󲁢 󲁣 󲇔 󲃲 󲃳 󲀻 󲉌 󲊳 󲍧 󲋛 󲁩 󲍥 󲎟 󲏮 󲎘 󲋀 󲁲 󲍲 󲌘 󲊨 󲍪 󲆏 󲉕 󲌂 󲌃 󲌄 󲌅 󲌔 󲁷 󲁸 󲁹 󲁺 󲁻 󲁶 󲏭  󲏗 󲎒 󲎓 󲎔 󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇  󲈔 󲋴 󲋵 󲋶 󲋷 󲏷 󲋹  󲌀 󲌁 󲋥 󲁠 󲁨 󲌨 󲋢 󲋣 󲋗 󲁫 󲁭  󲁳 󲏃 󲌪 󲌫 󲍫 󲌉 󲌊 󲌋 󲏹 󲏺 󲏘 󲏙 󲏚 󲏜  󲏞 󲌧 󲏱 󲏲 󲏳 󲋝 󲍭 󲏵 󲍵 󲌖 󲌗 󲋊 󲋌 󲋋 󲇀 󲈉 󲈅 󲊉 󲇌 󲉤 󲉼 󲈠 󲈥 󲇃 󲃀 󲋻 󲍡 󲁡 󲁤 󲁥 󲁦 󲁧 󲁮 󲁯 󲁰 󲁱 󲁬 󲁪  󲍅 󲎷  󲊛 󲎫 󲌍 󲎚 󲎲 󲈵 󲃴 󲃵 󲃶 󲃷 󲃸 󲃹 󲃺 󲃻 󲃼 󲃽 󲃾 󲃿 󲎧 󲏔 󲍛 󲎯  󲉅 󲉄 󲅻 󲊽 󲄄 󲊢 󲄅 󲄆 󲂂 󲏊 󲋜 󲋞 󲏶 󲏯 󲏰 󲌿 󲍀  󲌻 󲌼 󲎦 󲉝   󲏸 󲎠 󲎡  󲄲 󲋼 󲋾  󲍸 󲁛 󲊐 󲊑 󲌜 󲋨 󲍕 󲂕 󲍿 󲌡 󲃜 󲃝 󲃞 󲃟 󲆸 󲆹 󲆺 󲆻 󲆼 󲆽 󲆾 󲆿 󲊋  󲏏 󲋕 󲉁 󲉂    󲊍 󲊙 󲊜 󲏒  󲋆 󲋈   󲇯 󲇰 󲇱 󲇲 󲇳 󲉭  󲌙 󲀨 󲋔 󲀩 󲀪 󲌛 󲀣 󲇛 󲂖 󲎑 󲍑 󲍒 󲌠 󲎁 󲏕  󲈼  󲂼 󲈋  󲏐 󲎩 󲎪 󲇋 󲇍     󲈒   󲊓 󲊔 󲏤 󲁴 󲌝 󲌞 󲌟   󲍬 󲋟 󲋱 󲋭 󲋮 󲏴 󲌽  󲋯 󲋰 󲎈 󲉚 󲆐 󲋉 󲏛  
@@ -73,82 +136,19 @@ AEGEAN :
 𐄢 𐄣 𐄤 𐄥 𐄦 𐄧 𐄨 𐄩 𐄪  1000…9000  
 𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000  
 
-U+1008x 	𐂀 	𐂁 	𐂂 	𐂃 	𐂄 	𐂅 	𐂆 	𐂇 	𐂈 	𐂉 	𐂊 	𐂋 	𐂌 	𐂍 	𐂎 	𐂏  
-U+1009x 	𐂐 	𐂑 	𐂒 	𐂓 	𐂔 	𐂕 	𐂖 	𐂗 	𐂘 	𐂙 	𐂚 	𐂛 	𐂜 	𐂝 	𐂞 	𐂟  
-U+100Ax 	𐂠 	𐂡 	𐂢 	𐂣 	𐂤 	𐂥 	𐂦 	𐂧 	𐂨 	𐂩 	𐂪 	𐂫 	𐂬 	𐂭 	𐂮 	𐂯  
-U+100Bx 	𐂰 	𐂱 	𐂲 	𐂳 	𐂴 	𐂵 	𐂶 	𐂷 	𐂸 	𐂹 	𐂺 	𐂻 	𐂼 	𐂽 	𐂾 	𐂿  
-U+100Cx 	𐃀 	𐃁 	𐃂 	𐃃 	𐃄 	𐃅 	𐃆 	𐃇 	𐃈 	𐃉 	𐃊 	𐃋 	𐃌 	𐃍 	𐃎 	𐃏  
-U+100Dx 	𐃐 	𐃑 	𐃒 	𐃓 	𐃔 	𐃕 	𐃖 	𐃗 	𐃘 	𐃙 	𐃚 	𐃛 	𐃜 	𐃝 	𐃞 	𐃟  
-U+100Ex 	𐃠 	𐃡 	𐃢 	𐃣 	𐃤 	𐃥 	𐃦 	𐃧 	𐃨 	𐃩 	𐃪 	𐃫 	𐃬 	𐃭 	𐃮 	𐃯  
-U+100Fx 	𐃰 	𐃱 	𐃲 	𐃳 	𐃴 	𐃵 	𐃶 	𐃷 	𐃸 	𐃹 	𐃺  
+U+1008x   𐂀   𐂁   𐂂   𐂃   𐂄   𐂅   𐂆   𐂇   𐂈   𐂉   𐂊   𐂋   𐂌   𐂍   𐂎   𐂏  
+U+1009x   𐂐   𐂑   𐂒   𐂓   𐂔   𐂕   𐂖   𐂗   𐂘   𐂙   𐂚   𐂛   𐂜   𐂝   𐂞   𐂟  
+U+100Ax  𐂠   𐂡   𐂢   𐂣   𐂤   𐂥   𐂦   𐂧   𐂨   𐂩   𐂪   𐂫   𐂬   𐂭   𐂮   𐂯
+U+100Bx 𐂰   𐂱   𐂲   𐂳   𐂴   𐂵   𐂶   𐂷   𐂸   𐂹   𐂺   𐂻   𐂼   𐂽   𐂾   𐂿
+U+100Cx 𐃀   𐃁   𐃂   𐃃   𐃄   𐃅   𐃆   𐃇   𐃈   𐃉   𐃊   𐃋   𐃌   𐃍    𐃏 
+U+100Dx   𐃐   𐃑   𐃒   𐃓   𐃔   𐃕   𐃖   𐃗   𐃘   𐃙   𐃚   𐃛   𐃜   𐃝 𐃞 𐃟
+U+100Ex   𐃠   𐃡   𐃢   𐃣   𐃤   𐃥   𐃦   𐃧   𐃨   𐃩   𐃪   𐃫   𐃬   𐃭   𐃮   𐃯 
+U+100Fx   𐃰   𐃱   𐃲   𐃳   𐃴   𐃵   𐃶   𐃷   𐃸   𐃹   𐃺  
 
 L=R  
 
-Linear-A :  
-A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O   𐘉 U  𐙆  
-D- 𐘀 DA 𐘦 DE 𐘆 DI 𐙽•DO  𐚩•DU  
-J- 𐘱 JA 𐘧 JE / JI 𐙎•JO 𐙏•JU  
-K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU  
-M- 𐙁 MA 𐘋 ME 𐘒 MI 𐘩•MO? 𐘕 MU  
-N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐘩•NY 𐘯 NU 𐙊•NÆ  
-P- 𐘂 PA 𐙠•PE  𐘢 PI 𐘊 PO 𐘫 PU  
-Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴•QO / QU  
-R- 𐘴 RA 𐘙 RE 𐙕 •RI 𐝁𐘁RO  𐘘 RU 𐚵  
-S- 𐘞 SA 𐘈 SE 𐙛•SI 𐙰•SO 𐘲 SU  
-T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
-W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir  
-Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  / ZU  
 
-𐄇 𐄈 𐄌 𐝆 1/2 𐝕 1/4 [[numbers]]  
 
-Slightly adjusted:  
-𐘇 HA  𐘡 HE  𐘚 HI  𐘵 HO   𐘉 HU  
-𐘇 Heim 𐘡 heap 𐘚 Händ 𐘵 House 𐘉 Hammer  
-
-Linear-B :  
-a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u  
-d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
-j- 𐀊 ja 𐀋 je 𐀍 jo 𐀎 ju  
-k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
-m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
-n- 𐀙 na 𐀚 ne 𐀛 ni 𐀜 no 𐀝 nu  
-p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu  
-q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo  
-r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru  
-s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
-t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
-w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
-z- 𐀼 za 𐀽 ze 𐀿 zo  
-
-Slightly adjusted:  
-
-𐀀 Ha 𐀁 He 𐀂 Hi 𐀃 Ho 𐀄 Hu  
-
-𐀀 Haᵐ 𐀁 Heᶴ 𐀂 Hyᵍ 𐀃 Hoⁿ 𐀄 Ḫuᵐ  
-
-[[Anatolian]] Hieroglyphs ≠  
-
-Linear CH Cretan Hieroglyphs ≠  
-
-Linear CY Cypriotic Syllabary  
-
-Cypriotic 9th BC - 300 BC < Cypro-Minoan 1500 BC ⇔ Linear-A !  
-A-	𐠀 A		𐠁 E		𐠂 I		𐠃 O		𐠄 Uʷ  
-d- 	𐠭 da 	𐠮 de	𐠯 di	𐠰 do 	𐠱 du  
-j- 	𐠅 ja 	𐠆 		𐠈 ju  
-k- 	𐠊 ka	𐠋 ke	𐠌 ki 	𐠍 ko	𐠎 ku  
-m- 	𐠔 ma	𐠕 me 	𐠖 mi 	𐠗 mo 	𐠘 mu  
-n- 	𐠙 na	𐠚 ne	𐠛 ni 	𐠜 no 	𐠝 nu  
-p- 	𐠞 pa	𐠟 pe 	𐠠 pi 	𐠡 po 	𐠢 pu  
-ks- 𐠷 qa	𐠸 qe  
-r- 	𐠣 ra	𐠤 re	𐠥 ri	𐠦 ro	𐠧 ru  
-l- 	𐠏 la	𐠐 le 	𐠑 li	𐠒 	lo 	𐠓 lu  
-s- 	𐠨 sa	𐠩 se	𐠪 si	𐠫 so	𐠬 su  
-t- 	𐠭 ta 	𐠮 te	𐠯 ti	𐠰 to 	𐠱 tu  
-w- 	𐠲 wa	𐠳 we	𐠴 wi	𐠵 wo  
-z- 	𐠼 za			𐠿 zo  
-th- see d- = t-  
-g-  see k- = kh-  
 
 Cypriotic correspondences (direct/abstraction)  
 𐠳 we in the old Italic alphabet 𐠳 occurs where today G occurs, which was absent then, and I was |. Thus 𐠳 ⋍ •gwe ?  
@@ -431,7 +431,7 @@ Zo
 𐀿	co/ka 𐀺𐀿=worko cross  
 𐀽	ze thir3? PAIR!! 𐀨R  zähne?  
 𐁙	ZU Zoon/Tier? 𐙀 cFR⋍zFR 𐁉 saffron krokus knokus  
-𐁙 ZU 𐙀  
+𐁙 ZU 𐙀 see 󲈟 󲀅 𒅆 
 
 Special:  
 𐁌	twe tBo tibi TWO 2 tits  
@@ -1219,3 +1219,7 @@ Interestingly some ligature series extend to non-animals:
 𐁌 LINEAR B SYLLABLE LB087 TWE *87
 𐁍 LINEAR B SYLLABLE LB091 TWO *91
  
+
+Slightly adjusted:  
+𐘇 HA  𐘡 HE  𐘚 HI  𐘵 HO   𐘉 HU  
+𐘇 Heim 𐘡 heap 𐘚 Händ 𐘵 House 𐘉 Hammer  

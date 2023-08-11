@@ -5,6 +5,8 @@
 𓃀 𓅡 𓄿 𓈎 bright, oily ⇔  
 𓃀 𓅡 𓂓 𓇼 morning |  בוקר bvakar  
 
+[[𓌎]] bárd ≈ [[bright]] halberd Hellebarde 𓌎 𓏏 𓅱 𓇶 𓏥 | brightness | 
+
 𓅡 𓈎 | bright |  
 𓅱 𓃀 𓐍 𓏴 𓏛 | be bright | mBright  
 𓅱 𓃀 𓐍 𓏴 𓋳 | be bright | ⋍be bright  

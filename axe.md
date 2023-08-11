@@ -1,15 +1,14 @@
 Near perfect matches for “axe”  
 1. 𓐍 𓊪 𓈙   								kirvis@Balt √[[kerb]] [[chop]] [[carve]]  
-2. 𓃀 𓈔 									bárd Beil  
+2. 𓃀 𓈔 									bárd Beil 𓌎 𓏏 𓅱 𓇶 𓏥 | brightness  
 3. 𓈘 𓈖 𓃀 𓈔             ἀξίνη axínē Äxten… axeⁿ axes  
 4. 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔  גַּרְזֶן גרזן garzen ☑  𒂇 AGA® āšĝar 𒍏𒀉𒀸𒃻  
 
-[[𔔼]]  
 [[𒂆]] AGA₃ ax ἀξίνη axínē  
 [[𒂇]] AGA axe ascia 𐌰𐌵𐌹𐌶𐌹 aqizi āšĝar 𒍏𒀉𒀸𒃻  
 [[𒀉]] axe ≈ 𒀉𒄞 ox ∋ 𒊿 zin [[tin]] @ גרזן  
 [[𓌏]] axe ≠ [[𓊹]] Aššur  
-[[𓌎]] adze  
+[[𓌎]] bárd ≈ [[bright]] Hellebarde halberd
 [[𓍇]] adze  
 [[𓍈]] measure/nadzer [[mace]]  
 [[𓍉]] choiceᵖ 𓊃 𓍉 𓏏 𓊪 𓄘 𓄘 𓄘  #stp stab  
@@ -19,6 +18,7 @@ Near perfect matches for “axe”
 [[𓌏]] Hacke “hatchet” 𓌏 𓎛 𓂡 | hew | 𓌸 hoe, hacking up 
 [[𓌏]] axe ἀξίνη axínē 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
 [[𓌏]] •phax •fax ≈ falx 𔘝 #FALX “sickle” ≈ 𓄿 𓐍 𓌳 •falcon in 𓄿 𓋴 𓐍 𓌴 | sickle | •falsk 
+[[𔔼]] 𐇞 Fallbeil
 
 𔔿 𔕁 𔔾 tuzzi ⇔ adze  
 

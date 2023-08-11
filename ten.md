@@ -1,8 +1,11 @@
 𓎆
 [[𓎆]] < [[𓎅]] TENT [[𓐡]] Tenne [𓇭](𓇭)  
 [[𓎆]] [[𓎭]] [[𒌋]] 10 [[𒀹]] tenû (turned)  
+𓎆 ≈ 𐘠 in hieratic
+[[𐘠]] TIⁿ 𐀴 tiⁿ <> tongue <> [[𓌕]]
 [[𐏓]] ⋍ [[𓌙]] tian  
 [[𒋧]] ŠÚM [[10]] shén 什 十 shí  
+[[𒋧]] [[100]] 𓆑 ≈ ϢⲎⲦ CENT 𓆑 𓈖 𓏏 ϥⲉⲛⲧ
 [[𒀭]] 𒀭𒈾 [[tin]] ⇔ dēnārius dinar dēnī (“ten each”) ?  
 
 30 תלתין tlāthīn tlāth.īn / tra.teen reanalysis

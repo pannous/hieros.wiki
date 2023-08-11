@@ -1,8 +1,9 @@
 𒀉𒀾 #īttu IT.aš₂  a₂aš₂  "sign" 
-
-𓏏 𓇋 𓏏 𓂅||(written) sign| [tattoo](tattoo) **title** 𓍷𓂇 schatulle ⇔ statue, status, statute :  
+[[𓀾]]
+𓏏 𓇋 𓂇 тасвир təsvir तसवीर tasvir تصویر < צוּרָה “form, shape” character species face
+𓏏 𓇋 𓏏 𓂅||(written) sign| [[tattoo]] **title** 𓍷𓂇 schatulle ⇔ statue, status, statute :  
 𓏏 𓅱 𓏏 𓀾||**statue**, image, figure, likeness| sotdae sTatue Shinto [[𓊌]] 𓏏𓅱𓏏𓀾 vs ^^ taint  
-𓏏 𓅱 𓏏 𓀾||•**[Totem](https://en.wikipedia.org/wiki/Totem)**| 𐌸𐌹𐌿𐌳𐌰𐌽𐍉𐌽 𐌸𐌹𐌿𐌳... [Tutelary](https://en.wikipedia.org/wiki/Tutelary_deity) Volk/City Gods  
+𓏏 𓅱 𓏏 𓀾||•**[Totem](https://en.wikipedia.org/wiki/Totem)**| 𐌸𐌹𐌿𐌳𐌰𐌽𐍉𐌽 𐌸𐌹𐌿𐌳... [Tutelary](https://en.wikipedia.org/wiki/Tutelary_deity) Volk/City Gods testament 
 𓏏 𓅱 𓏏 𓀾||•**Devata** |Diwata Devad Tonás Dainas Dianas **Genies** Chao Thi (เจ้าที่) [[Deus]] Tudigong Dakini  
 𓏏 𓅱 𓏏 𓀾||• Druiten | 𐌸𐌹𐌿𐌳𐌰𐌽 Druiden tribe **token**  
 
