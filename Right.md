@@ -1,12 +1,12 @@
-# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!
+# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!  
 [[arm]]  
 
-ⲣⲉϥϭⲓ- right-
-ⲣⲉϥϭ- rider
-ⲣⲉϥϫⲉ- Rede
+ⲣⲉϥϭⲓ- right-  
+ⲣⲉϥϭ- rider  
+ⲣⲉϥϫⲉ- Rede  
 
-ⲁⲧϭⲓⲥⲃⲱ      untaught [[anti]]-
-ⲣⲉϥϭⲓⲥⲃⲱ     taught  ( ⲥⲃⲱ sophie )
+ⲁⲧϭⲓⲥⲃⲱ      untaught [[anti]]-  
+ⲣⲉϥϭⲓⲥⲃⲱ     taught  ( ⲥⲃⲱ sophie )  
 
 𒈩𒌅 	rit-tu •right hand  
 𒈩𒋾 ʷrit-ti wrist  
@@ -16,12 +16,12 @@
 𓐤 𓂋 𓏤 𓇋 𓏏 𓇋 | judge | √right  
 𓐣 𓂝 𓏛 𓂋 𓇋 𓇋 𓏏 𓏛 | judge | ⇔ do-right, [[writ]]  
 
-# ambivalent [[right]] diRections!
+# ambivalent [[right]] diRections!  
 𓇔 𓂋𓇓 R·SU #rsw ⲣⲏⲥ [[raš]] 𓁶 𓏤 𓇔 | the South | [[𓁶]] vs [[rück]]  vs [[front]]  𓏅 𓈖 𓏏 𓈅 𓏤 "south" direction!  
 RE- [[𒊑]] REᵏ [[rück]] prefix  
 
 
-# main
+# main  
 𓂠 𓂟 manu, la main 󲇨 󲃪 󲃫 󲀎 󲎙 󲀍 󲀛 𐀖 mi 𓂝  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  

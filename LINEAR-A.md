@@ -62,7 +62,7 @@ Linear-A sign list | Linear-B after devider  :
 𐚩 𐚫 𐚪 𐚨 𐃠 TRI 𐃦 tripod 𐀴 ti •tri Topf 𐀉 du drei vs 𐀢 𐁕 𐚄 𐃦  
 
 
-# Syllabic signs
+# Syllabic signs  
 ( appearing within proper words, but are often ommited in matrix ) :  
 
 𐝥 looks like wavy flag ≈ 𐊥 /r/ @ Carian  
@@ -92,12 +92,12 @@ Linear-A sign list | Linear-B after devider  :
 prefix and suffix signs are ignored since they may be [[determinant]]s  
 Other signs which do not appear within known words yet but fit the matrix nicely:  
 
-# suggested matches
+# suggested matches  
 
 Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near perfect regardless of the underlying language of Linear-A (possibly some Luwian dialect?), the following resemblances are proposed:  
 
-𐙴 •QO 𐀦 qo
-𐙋 •NU 𔒴 nu 𜎜 NU 𜎝 NO ( Anatolian / Elamite ! )
+𐙴 •QO 𐀦 qo  
+𐙋 •NU 𔒴 nu 𜎜 NU 𜎝 NO ( Anatolian / Elamite ! )  
 𐀍 jo 𐙽 •JO  99% suffix in Linear-B so not used in Linear-A!  
 𐀍 jo 𐙎 •JO₂  
 𐀎 ju 𐙏 •JU  
@@ -113,7 +113,7 @@ Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near p
 𐘟 𜑾 PA 𜑿  𜑹  
 𐘊 PO 𐚒 P 𜎮  
 𐙦 𜎑 𜎏 𜎎 SO / MO ?  
-𐝆 𓐞 ½  <> 𓐝 𓂋 mere / meso
+𐝆 𓐞 ½  ⇔ 𓐝 𓂋 mere / meso  
 
 𐂎 𐘹 𐙢  𐃉 𐃋 𐘹 TU dagger series  
 𐚠 𐘹 𐛗 𐛺 𐘸 𐜧 𐜨 𐜩 𐜪 𐜫	|  𐀑 𐀶 𐂎  
@@ -214,12 +214,12 @@ AEGEAN Numbers:
 
 Numbers  
 
-# Cretian
+# Cretian  
 󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡  
 󲆢 󲆣 󲈲 󲀵 󲀶 󲈸 󲈪 󲈫 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱 󲆛 󲆜 󲆞  
 󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴  󲈭 󲉷 󲆥 󲈾 󲈿 󲊃 󲊄 󲊂  
 
-# Fractions 𓂋 󳚢 󳚣 󳚤 󳚥 󳚦 󳚧 󳚨 󳚩 󳝧 󲀊
+# Fractions 𓂋 󳚢 󳚣 󳚤 󳚥 󳚦 󳚧 󳚨 󳚩 󳝧 󲀊  
 ⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞  
 
 𐝐  𐝃 𐙽 𐘭 𐝅 in 𐛴 𐛵 𐛶  
@@ -265,7 +265,7 @@ On the other hand:
 𐛮 𐙉𐘐 ⇔ 𐘏 𐘑 𐚽 sheep rations?  
 
 
-# Gender
+# Gender  
 𐀥 qi ⋍ 𐘏 QI similar series in Linear B/A orthography  
 𐁒  
 𐘏 𐘑 𐚽 𐘐 see [[gender]]  
@@ -275,7 +275,7 @@ On the other hand:
 𐘖 amar bull 𐘋  ME mäh mun 𒊩 feminine  
 
 
-# Ligatures
+# Ligatures  
 𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴 | 𐘡 𐙛 𐘠𐘂  
 𐘑 𐘏𐘂 qi.pa [[capre]] bull ram  
 𐚽 𐘏𐘤 qi•cow [[capre]] cow ewe  
@@ -504,7 +504,7 @@ Prefix
 𐘆 DI 𐚸 town circle?  
 𐚞 Pan 𐂚 band? 𐘜 PU ? 𐘪  
 
-# Special
+# Special  
 𐘜 𐘪 𐁕 ⇔ 𐁆	PU2 phish ⋍ Ψ ψ psi  
 
 𐚄 𔔓 	kī₄ court of cobra 𐚄 𓆑 𔔓 𓆓𓆕𓆔𓆘𓇴  
@@ -512,7 +512,7 @@ Prefix
 
 𐘹 TU 𐠮 te 𐂎 ? 𐚙 𐙯 𐘢 𐙊 𐙉 𐘤 𐙭 𐙹 𐚅 𐚇 ?  
 
-# Signs explained
+# Signs explained  
 𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]  
 𐛣  𐙁𐙁 MA.MA  
 𐛢  𐙁𐘘  MA.RU *580  
@@ -520,7 +520,7 @@ Prefix
 
 𐘸 KI 𐀑 ki 𐘍·𐚠 ⇔ 𓋹 𓈖 𓐍  𐘹 TU  
 
-# Speculation
+# Speculation  
 𐘱𐘞 		JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
 
 𐘁 𐘂 𐘃 𐘄 𐘅 	𐘆 𐘇 𐘈 𐘉 𐘊 𐘋 𐘌 𐘍 𐘎 𐙫  

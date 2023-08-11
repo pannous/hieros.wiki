@@ -8,17 +8,17 @@ Near perfect matches for “axe”
 [[𒂇]] AGA axe ascia 𐌰𐌵𐌹𐌶𐌹 aqizi āšĝar 𒍏𒀉𒀸𒃻  
 [[𒀉]] axe ≈ 𒀉𒄞 ox ∋ 𒊿 zin [[tin]] @ גרזן  
 [[𓌏]] axe ≠ [[𓊹]] Aššur  
-[[𓌎]] bárd ≈ [[bright]] Hellebarde halberd
+[[𓌎]] bárd ≈ [[bright]] Hellebarde halberd  
 [[𓍇]] adze  
 [[𓍈]] measure/nadzer [[mace]]  
 [[𓍉]] choiceᵖ 𓊃 𓍉 𓏏 𓊪 𓄘 𓄘 𓄘  #stp stab  
 [[𓈔]] chop Keil ⇔ 𓃀 𓈔 Beil 𓌏⋍𓊹  
 [[𓈔]] σκέπαρνον sképarnon 𓍇  
 [𓄘](𓄘)  Haxen  
-[[𓌏]] Hacke “hatchet” 𓌏 𓎛 𓂡 | hew | 𓌸 hoe, hacking up 
+[[𓌏]] Hacke “hatchet” 𓌏 𓎛 𓂡 | hew | 𓌸 hoe, hacking up  
 [[𓌏]] axe ἀξίνη axínē 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
-[[𓌏]] •phax •fax ≈ falx 𔘝 #FALX “sickle” ≈ 𓄿 𓐍 𓌳 •falcon in 𓄿 𓋴 𓐍 𓌴 | sickle | •falsk 
-[[𔔼]] 𐇞 Fallbeil
+[[𓌏]] •phax •fax ≈ falx 𔘝 #FALX “sickle” ≈ 𓄿 𓐍 𓌳 •falcon in 𓄿 𓋴 𓐍 𓌴 | sickle | •falsk  
+[[𔔼]] 𐇞 Fallbeil  
 
 𔔿 𔕁 𔔾 tuzzi ⇔ adze  
 
@@ -57,7 +57,7 @@ Beil:axe
 pelican  πελεκάν (pelekán), πέλεκυς (pélekus, “hatchet”).  
 Compare Sanskrit परशु (paraśú, “axe”) and Ossetian фӕрӕт (færæt, “axe”). This word often considered a Wanderwort, with similarity to Akkadian 𒁄 (pilakku, pilaqqu, “wooden handle; spindle, harp”), itself from Sumerian 𒁄 (balag, “wooden handle; spindle, harp; possibly a split piece of wood or wooden wedge”); compare Arabic فَلَقَ‎ (falaqa, “to split apart”) and πέλεκκον (pélekkon, “axe handle”). This has led some to suggest that the Proto-Indo-European terms are ultimately borrowed through the Akkadian or a Semitic source. Furnée points to βέλεκκος (bélekkos, “kind of pulse”), suggesting a Pre-Greek origin.  
 
-# [[part]] [[beat]]
+# [[part]] [[beat]]  
 𒉻𒊒 	pat-ru  
 𒉻𒊒 	dagger, sword  
 ⇔  
@@ -118,7 +118,7 @@ gā̀tarī גַּרְזֶן garzen [[GER]]
 𒋻𒌍𒉡 	ḫas-sin-nu 𒍏𒄩𒍣𒅔 ḫaṣṣinnu 𒍏 {ARD} 𒄩 Ḫa 𒍣 ZIⁿ 𒅔 NIⁿ  
 𒋻𒌍𒉡 	axe  
 
-# sinus ⇔ axis?
+# sinus ⇔ axis?  
 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
 
 agasilig  [AX]  𒂇𒍂  aga-silig  "a type of ax" #agasalakku  

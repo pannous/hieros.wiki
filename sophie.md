@@ -1,27 +1,27 @@
-# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf
+# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf  
 
-𓋴 𓃀 𓇼 𓏤 | [[sophie]] doctrine, teaching | ⲥⲁⲃⲟ ⲥⲃⲱ [[𒇴]] ešēbu uššubu <> [[𒍪]] zu
+𓋴 𓃀 𓇼 𓏤 | [[sophie]] doctrine, teaching | ⲥⲁⲃⲟ ⲥⲃⲱ [[𒇴]] ešēbu uššubu ⇔ [[𒍪]] zu  
 
 σοφῐ́η sophíē Ionic  
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  
 σοφός sophós “skilled, clever”  
 
-𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 [[sophie]] "intelligence"
-𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 саве́т savjét soviet "advice, counsel; resolution"
+𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 [[sophie]] "intelligence"  
+𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 саве́т savjét soviet "advice, counsel; resolution"  
 
-# spectate => speculate
+# spectate => speculate  
 
-𓋴 𓃀 𓇼 𓏤 | surveying instrument | spectroskope 𓁹 observe @ observatory 
+𓋴 𓃀 𓇼 𓏤 | surveying instrument | spectroskope 𓁹 observe @ observatory  
 𓋴 𓃀 𓇼 𓏤 | scolars | סוֹפֵר sōp̄ēr 𐎒𐎔𐎗 spr /sāpiru/ [[scribe]] Schreiber סוֹפֵר sōp̄ēr philosopher sapiens  
-𓋴 𓃀 𓇼 | scolars | spectators 
-𓋴 𓃀 𓇼 | scolars | specialist 
+𓋴 𓃀 𓇼 | scolars | spectators  
+𓋴 𓃀 𓇼 | scolars | specialist  
 𓋴 𓃀 𓇼 | scolars | sophists [[sophie]] ⇔  
-𓋴 𓃀 𓇼 | scolars | sapiō > savant ˢoppinut
-𓋴 𓃀 𓇼 | scolars | speculators
-𓋴 𓃀 𓇼 | scolars | speakers speaking speech ⇔ savoir 
+𓋴 𓃀 𓇼 | scolars | sapiō > savant ˢoppinut  
+𓋴 𓃀 𓇼 | scolars | speculators  
+𓋴 𓃀 𓇼 | scolars | speakers speaking speech ⇔ savoir  
 𓋴 𓃀 𓇼 𓏤 |  spéir "sky" @Celtic  
 
-𓋴 𓃀 𓇼 | scolars | 𓇼 𓃀 𓋴 umbisaĝ 𒋃 𒋄 ubišaga  [[reverse]] 𒋰𒋰𒉌𒉌𒁹𒁹
+𓋴 𓃀 𓇼 | scolars | 𓇼 𓃀 𓋴 umbisaĝ 𒋃 𒋄 ubišaga  [[reverse]] 𒋰𒋰𒉌𒉌𒁹𒁹  
 
 𓋴 𓃀 𓇼 𓏤 saˡbon ≈ galᵇan 𒃲𒀭𒍪 "wise" ? #ereš₅ erišti aristo… < 𓇼 𒀭 astro  
 
@@ -31,16 +31,16 @@
 
 𓋴 𓃀 𓇼 𓏤 | scolars | 𒆏𒍪𒍪 gab₂zu-zu "expert(s)"  
 
-original reading or root may be similar to compute combine
+original reading or root may be similar to compute combine  
 
-# cipher
-סָפַר safár "writing, book"
+# cipher  
+סָפַר safár "writing, book"  
 
-# spectate => speculate => count [[numbers]]
+# spectate => speculate => count [[numbers]]  
 
-𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| ܚ-ܫ-ܒ ḥ-š-b thinking => count [[numbers]]
-𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < [[ha]] safár סָפַר < 𐎒𐎔𐎗 spr
-𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | ح س ب ḥ-s-b حَسَبَ ḥasaba հաշիւ hašiw ܚܫܒ kheshab חָשַׁב khasháv "calculate, compute"
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| ܚ-ܫ-ܒ ḥ-š-b thinking => count [[numbers]]  
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < [[ha]] safár סָפַר < 𐎒𐎔𐎗 spr  
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | ح س ب ḥ-s-b حَسَبَ ḥasaba հաշիւ hašiw ܚܫܒ kheshab חָשַׁב khasháv "calculate, compute"  
 
 
 𒉣𒈨𒋳 #šipru #mūdū [[mind]] "knowing, wise"  
@@ -50,7 +50,7 @@ original reading or root may be similar to compute combine
 
 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος "wise" ⇔ white  
 
-# Ziffer
+# Ziffer  
 סָפַר sāp̄ar, “to count”  
 
 𓎛 𓋴 𓃀 𓐎 𓏛 ح س ب ḥ-s-b ϥⲓⲱⲡ guess, count, think, reckon, rechnen ⇔ spell Gospel?  
@@ -63,7 +63,7 @@ original reading or root may be similar to compute combine
     related to intelligence  
     related to solidification and compaction  
 
-# sharp ones
+# sharp ones  
 𓋴 𓊪 𓂧 𓏏 𓇮 Spitz ⇔ sharp spikes, sharp scholars 𓋴 𓃀 𓇼  
 𓋴 𓊪 𓂧 𓇮 | sharp | spitz, skilled, sly, spikes 𓇼  ⇔ Spieß 𓄏 𓄑  
 𓋴 𓊪 𓂧 𓅱 𓇮 | "the perceptive" | sapiens "Spitze" (elite)  
@@ -95,4 +95,4 @@ original reading or root may be similar to compute combine
 
 abgal  [SAGE]  𒉣𒈨𒅤;𒉣𒈨  abgal2 ;  abgal  "sage; priest" #apkallu 𒉣𒈨 gnome < gnost!  
 
-𒆠𒁔𒉘;𒆠𒁔𒊒 ki-bur₂re;ki-bur₂ru kibure  •kisbur הֶסבֵּר hesbér הִסְבִּיר hisbír explanation  شَرَحَ • (šaraḥa)?    
+𒆠𒁔𒉘;𒆠𒁔𒊒 ki-bur₂re;ki-bur₂ru kibure  •kisbur הֶסבֵּר hesbér הִסְבִּיר hisbír explanation  شَرَحَ • (šaraḥa)?  

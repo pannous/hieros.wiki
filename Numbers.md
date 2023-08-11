@@ -1,19 +1,19 @@
 NUMBERS  
 
-1 𓏤 
-2 𓏮 𓏭 𓏻
+1 𓏤  
+2 𓏮 𓏭 𓏻  
 3 𓏥 𓏦 𓏧 𓏨  𓏩 𓏪  𓏫  𓏬  
 
-Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ Ⅵ Ⅶ Ⅷ Ⅸ Ⅹ Ⅺ Ⅻ Ⅼ
+Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ Ⅵ Ⅶ Ⅷ Ⅸ Ⅹ Ⅺ Ⅻ Ⅼ  
 
-𒉌 𒄿 𒁀 ni-i-ba  nība < 
-𒉌 𒄿 𒁀 ni-iᵐ-ba number > număra 
+𒉌 𒄿 𒁀 ni-i-ba  nība <  
+𒉌 𒄿 𒁀 ni-iᵐ-ba number > număra  
 
 𒈪𒐊𒉡 mi-i-nu "number" vs manner (nu-)miᵇ-iʳ-nu ?  
-𒈪𒐊𒉡 mīnu מָנָה maná ܡܢܐ mna "count" <> 𓏠 𓈖 𓃒 [[Menge]] menghitung @
-𒈪𒉡𒌅 	minutuᵑ menghitung "count" @ [[Malay]]
-𒈪𒉡𒌅 	minutuʳ <> Minute minor 𓏠 𓈖 𓃒 Minotaur
-𒈪𒉡𒌅 	miʳnu™ nu.miʳ [[number]] [[reverse]]
+𒈪𒐊𒉡 mīnu מָנָה maná ܡܢܐ mna "count" ⇔ 𓏠 𓈖 𓃒 [[Menge]] menghitung @  
+𒈪𒉡𒌅 	minutuᵑ menghitung "count" @ [[Malay]]  
+𒈪𒉡𒌅 	minutuʳ ⇔ Minute minor 𓏠 𓈖 𓃒 Minotaur  
+𒈪𒉡𒌅 	miʳnu™ nu.miʳ [[number]] [[reverse]]  
 
 𒆰 NUMUN member ⇔ [[numbers]]  
 
@@ -51,34 +51,34 @@ AEGEAN :
 𐄫 𐄬 𐄭 𐄮 𐄯 𐄰 𐄱 𐄲 𐄳  10000…90000  
 
 
-[[Linear-A]] Numbers
-𐝆 1/2  𐝆𐙕 ? 
-𐝃 1/4  𐝄 𐝅 𐙽 𐘭 ? in 𐛴 	𐛵 𐛶
-𐝂 1/5
-𐝀 1/6
-𐝅 1/7 ? 
-𐝄 1/8 
-𐝇 1/16
-𐝕  3/4 ( 1/2 + 1/4 ☑ )
-𐝃𐝄 ³⁄₈ ( 1/4 + 1/8 ☑)
-𐝁𐝁 𐝍 ?
-𐝑
-𐝒
-𐝎
-𐝏 
-𐝐
-𐝈
-𐝉 
-𐝊
-𐝋 
-𐝌
-𐝈𐝈
-𐝔 
+[[Linear-A]] Numbers  
+𐝆 1/2  𐝆𐙕 ?  
+𐝃 1/4  𐝄 𐝅 𐙽 𐘭 ? in 𐛴 	𐛵 𐛶  
+𐝂 1/5  
+𐝀 1/6  
+𐝅 1/7 ?  
+𐝄 1/8  
+𐝇 1/16  
+𐝕  3/4 ( 1/2 + 1/4 ☑ )  
+𐝃𐝄 ³⁄₈ ( 1/4 + 1/8 ☑)  
+𐝁𐝁 𐝍 ?  
+𐝑  
+𐝒  
+𐝎  
+𐝏  
+𐝐  
+𐝈  
+𐝉  
+𐝊  
+𐝋  
+𐝌  
+𐝈𐝈  
+𐝔  
 
-𐝓 ≈ 𐝂𐝂 ≠ 𐘽 "double mina"
+𐝓 ≈ 𐝂𐝂 ≠ 𐘽 "double mina"  
 
-𐄁 word separator may often well be 𐄙 100
-𐄇 one '1' may often well be word separator 
+𐄁 word separator may often well be 𐄙 100  
+𐄇 one '1' may often well be word separator  
 
 
 
@@ -98,80 +98,80 @@ Coudée-turin Lineal (ruler)
 [𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [[𓅱]] [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
 [𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count, [com](CON)pute[𓅯](𓅯)  
 
-# count
+# count  
 
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | tanga @ Bantu 
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | count > গোনা gōna[[tu]]
-𒋃 ŠID •shadd عدّ ʕadd 𒋃	#uttu₂ add ad+dire "count" consider!  [ع](∑)
-𒋃 ŠID 세다 seda 数点 shǔdiǎn ˢἀριθ ˢarith schachert zählt 
-𒋃 ŠID счита́ть sčitátʹ чисти čisti [[count]] <>
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | tanga @ Bantu  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | count > গোনা gōna[[tu]]  
+𒋃 ŠID •shadd عدّ ʕadd 𒋃	#uttu₂ add ad+dire "count" consider!  [ع](∑)  
+𒋃 ŠID 세다 seda 数点 shǔdiǎn ˢἀριθ ˢarith schachert zählt  
+𒋃 ŠID счита́ть sčitátʹ чисти čisti [[count]] ⇔  
 𒋃 ŠID cut 𒋃 ŠND Schnitt  
-𒋃 •CND count 𒋃 Kante 𒋃 knead
-𒋃 •CND count recount 𓂋 𓐍 𓏜 [[reckon]] 𒍪 rēķināt rechnen
+𒋃 •CND count 𒋃 Kante 𒋃 knead  
+𒋃 •CND count recount 𓂋 𓐍 𓏜 [[reckon]] 𒍪 rēķināt rechnen  
 
-# Ziffern
-صِفر sefrᵒ zero 0 Ziffer 0
+# Ziffern  
+صِفر sefrᵒ zero 0 Ziffer 0  
 
-סָפַר safár cipher "writing, book"
+סָפַר safár cipher "writing, book"  
 
-𓎛 𓋴 𓃀 𓐎 𓏛    | count, reckon | 𐎒𐎔𐎗 spr סָפַר safár "count" cifra Ziffer ≈ digit 𓂭
-𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel 
+𓎛 𓋴 𓃀 𓐎 𓏛    | count, reckon | 𐎒𐎔𐎗 spr סָפַר safár "count" cifra Ziffer ≈ digit 𓂭  
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | reckoning, account | հաշվել hašvel  
 
-# Zahl
-# tell
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl թիւ Teil tʿiw tell tellan telja თვლა tvla [[count]] ( L reading )
+# Zahl  
+# tell  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl թիւ Teil tʿiw tell tellan telja თვლა tvla [[count]] ( L reading )  
 
 
-# counting numbers
+# counting numbers  
 sumero ⇔ numero  
 sumber ⇔ number  
 
-[[𓍿]] [[𓈖]] [[𓌙]] [[𓅯]] [[𓏌]] [[𓅱]]
+[[𓍿]] [[𓈖]] [[𓌙]] [[𓅯]] [[𓏌]] [[𓅱]]  
 
 𓈖 𓌙 𓅯 𓏌 𓅱 Numbirds နံပါတ် nampat  
-𓈖 𓌙 𓅯 𓏌 𓅱 Numero = lumero @ Aragonese  ( L reading )
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl թիւ Teil tʿiw  tell თვლა tvla [[count]] ( L reading )
+𓈖 𓌙 𓅯 𓏌 𓅱 Numero = lumero @ Aragonese  ( L reading )  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl թիւ Teil tʿiw  tell თვლა tvla [[count]] ( L reading )  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero شماره šomâre 数目 shùmù szám ∑ [sum](CON) संख्या saṃkhyā сан san  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero شنبه šambe [[sambet]] december  
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero < sumber > 𐎒𐎔𐎗 spr ה safár סָפַר < 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero < sumber > 𐎒𐎔𐎗 spr ה safár סָפַר < 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛  
 
-# con
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[com]] [[sym]] [[syn]] 𓎛 𓈖 𓂝 hand ʰ[[and]] add et & 
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[sym]] [[sys]] számol "count" [[𓊃]] [[∑]]
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[syn]] [[sys]] sy- sanamak saymak санарга sanarga "count"
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[gain]] गणयति gaṇayati
+# con  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[com]] [[sym]] [[syn]] 𓎛 𓈖 𓂝 hand ʰ[[and]] add et &  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[sym]] [[sys]] számol "count" [[𓊃]] [[∑]]  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[syn]] [[sys]] sy- sanamak saymak санарга sanarga "count"  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[gain]] गणयति gaṇayati  
 
-# add
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count > •gant > għadd <> गणयति gaṇayati
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count > •gant > għadd > عَدَّ ʕadda عدّ ʕadd 𒋃	#uttu₂ add <> arith ἀριθμέω
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[ha]]tanga hitung •huttuᵑ 𒋃	 #uttu₂
+# add  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count > •gant > għadd ⇔ गणयति gaṇayati  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count > •gant > għadd > عَدَّ ʕadda عدّ ʕadd 𒋃	#uttu₂ add ⇔ arith ἀριθμέω  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[ha]]tanga hitung •huttuᵑ 𒋃	 #uttu₂  
 
 
-[[𒋃]] •ŠND Schnitt •shadd ŠID 세다 seda 数点 shǔdiǎn счита́ть sčitátʹ чисти čisti [[cut]] #ʕuttu₂
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 •ʕttun    𒋃	#uttu₂	عَدَّ ʕadda	add, count, number (sic)
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count     𒋃 •CND    count, quantum "number"
+[[𒋃]] •ŠND Schnitt •shadd ŠID 세다 seda 数点 shǔdiǎn счита́ть sčitátʹ чисти čisti [[cut]] #ʕuttu₂  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 •ʕttun    𒋃	#uttu₂	عَدَّ ʕadda	add, count, number (sic)  
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count     𒋃 •CND    count, quantum "number"  
 
-# reckon
-რიცხვი ricxvi = number رقِم ragim regime ριθμό rhythm arithmeo ἀριθμέω 
-𓂋 𓐍 𓏜 [[reckon]] recount rechnen räkna рахава́ць raxavácʹ 
-𓂋 𓐍 𓏜 [[reckon]] recount recognize "know"
+# reckon  
+რიცხვი ricxvi = number رقِم ragim regime ριθμό rhythm arithmeo ἀριθμέω  
+𓂋 𓐍 𓏜 [[reckon]] recount rechnen räkna рахава́ць raxavácʹ  
+𓂋 𓐍 𓏜 [[reckon]] recount recognize "know"  
 
-# name
-𓂋 𓈖 reign rīm ⇔ [[name]]
+# name  
+𓂋 𓈖 reign rīm ⇔ [[name]]  
 
-# 𓋴 𓃀 𓇼 [[sophie]]
- 
-𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < [[ha]] safár סָפַר < 𐎒𐎔𐎗 spr
-𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | ح س ب ḥ-s-b حَسَبَ ḥasaba հաշիւ hašiw ܚܫܒ kheshab חָשַׁב khasháv "calculate, compute"
+# 𓋴 𓃀 𓇼 [[sophie]]  
 
-⇔ Ziffer separate spread spare [[super]] sprech
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < [[ha]] safár סָפַר < 𐎒𐎔𐎗 spr  
+𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | ح س ب ḥ-s-b حَسَبَ ḥasaba հաշիւ hašiw ܚܫܒ kheshab חָשַׁב khasháv "calculate, compute"  
+
+⇔ Ziffer separate spread spare [[super]] sprech  
 
 [𓋹](𓋹) संख्या saṅkhyā अंक aṅk = $#  
 
-sumber < combine ≈ compute > count
+sumber < combine ≈ compute > count  
 
 𓆎 𓅓 𓏜 **compute** total up, amount to, complete, put an end to, pay (to), profit, duty  
-[[𓆎]] [[𓅓]] [[𓏜]] ∑ [[com]]pute :
+[[𓆎]] [[𓅓]] [[𓏜]] ∑ [[com]]pute :  
 [𓎸](𓎸) common Kommun Khnum (unite)  
 
 ∑ compute, comme, kommt zu ... macht Zusam[men](Menge), Summe, count, compter ⇔ censor  
@@ -186,9 +186,9 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 
 
 
-0 ˢhora   : zero   -> 1 [[🌕]] erst  
-1 minute  : mono   -> 2 [[𒌋𒌋]] [[min]] [[man]]
-2 secunde : second -> 3 [[☾☾☾]] ? 𓋴 𓃀 𓇼 𒀯 ?
+0 ˢhora   : zero   ⇨ 1 [[🌕]] erst  
+1 minute  : mono   ⇨ 2 [[𒌋𒌋]] [[min]] [[man]]  
+2 secunde : second ⇨ 3 [[☾☾☾]] ? 𓋴 𓃀 𓇼 𒀯 ?  
 
 
 [[𓂋]] ⅟ reverse part fraction remainder 𓂋 𓏠 𓈖 𓂢 𓈇 [[side]], [[half]] [[𓐛]]  
@@ -212,9 +212,9 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
 60 sisin ⲥ[[ⲉ]] ⲝ #šūš ≈ 𒁹	geš₂ 𒍻𒂠𒌅 geštu ≈ šeštu ≈ sechzig 𒉆𒄑𒈫	nam-ĝeš₂ 𒈬𒍑 mu-uš !? ⇔ 𒄤 gaz cuts  
 70 sevhjn ϣϥⲉ [[sambet]] 80 8mene 90 psdjw ^  
-100 𒋧 šum sem cem šimtas 𒋙*𒁹 𒌋¹⁰ 10*10 100 शंभर śambhar зуун zuun cent ϣⲉ šeᵐᵃ шъэᵐᵃ ŝɛ.meá מֵאָה 𐬯𐬀𐬙𐬆𐬨 satəm
+100 𒋧 šum sem cem šimtas 𒋙*𒁹 𒌋¹⁰ 10*10 100 शंभर śambhar зуун zuun cent ϣⲉ šeᵐᵃ шъэᵐᵃ ŝɛ.meá מֵאָה 𐬯𐬀𐬙𐬆𐬨 satəm  
 100 ϢⲎⲦ cent #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
-100 ϢⲎⲦ ≈ 𓆑 𓈖 𓏏 ϥⲉⲛⲧ in hieratic ≈ 𓍢 in hieratic with more horns for 100, 200, 300 …
+100 ϢⲎⲦ ≈ 𓆑 𓈖 𓏏 ϥⲉⲛⲧ in hieratic ≈ 𓍢 in hieratic with more horns for 100, 200, 300 …  
 1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla  千 1.000 qiān 𓐍𓆼𓄿𓅱 Ϣⲟ@Coptic ⇔ sun?  
 1000 𒅆 ŠI < 𒋾 TI thousand 1000 𓆼  𒅆 ŠI = ǦI ( orthography!) kilo 𓆼  
 10,000 "𓂭" 𓆓𓃀𓂝𓂭  Dba ⲧⲃⲁ (tba) ⇔ [[top]] Tauᵇsend  
@@ -524,20 +524,20 @@ Enigma :
 
 소리다 1 2 3 Seum ᵇni da®  
 
-# 3 [[season]]s three-suns
+# 3 [[season]]s three-suns  
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 seasons of the month
+# 3 seasons of the month  
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 
-# year = 12 months à 30 days
+# year = 12 months à 30 days  
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
 ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  
@@ -607,11 +607,11 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 𒀸 1 aš 𒍗 uš ≠ 𒁁 𒑘  𒑙  𒁇  
 
-𒀸 1 aš erst eins
+𒀸 1 aš erst eins  
 
-𒀸 1 ina ≈ one (of)
+𒀸 1 ina ≈ one (of)  
 
-𒄬 ½ half 𒄭 hi 𒄮 𔓷 𓇷 𓇸
+𒄬 ½ half 𒄭 hi 𒄮 𔓷 𓇷 𓇸  
 
 𒑠 ¼ 𒑢 ¼  𒑡 ⅙ 𒑟 ⅛ aš 𒀸? 𒑣 ¼ GUR  𒑤 ½ GUR 𒄧   GURUN  𒍴 DAG  
 
@@ -619,15 +619,15 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 𒋙	⅙ 𒑝 ⅓  𒑞 ⅔  
 
-𒋙	šuš sixth ⅙  <>
+𒋙	šuš sixth ⅙  ⇔  
 
-𒐞 GESHU 600 𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10
+𒐞 GESHU 600 𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10  
 
 𒐞  𒐟 𒐠 𒐡 𒐢 … 3000  
 
-𒌋 mono [[𒌋𒌋]] man min 𒌋𒌋𒌋 moons 𒌗 months [[𒈨𒌍]] meš [[𒎌]] mu.an.na Monat 𒈬𒀭𒈾 #sanat 🌕/🌞 [[year]]
+𒌋 mono [[𒌋𒌋]] man min 𒌋𒌋𒌋 moons 𒌗 months [[𒈨𒌍]] meš [[𒎌]] mu.an.na Monat 𒈬𒀭𒈾 #sanat 🌕/🌞 [[year]]  
 
-𒌋  𒐴   𒐵   𒐶   𒐷   𒐸   𒐹   BURU  ?
+𒌋  𒐴   𒐵   𒐶   𒐷   𒐸   𒐹   BURU  ?  
 
 𒆪 𒌆 𒉇 𒑥 𒍵 𒋗 𒂠 𒅖  
 
@@ -695,9 +695,9 @@ AEGEAN :
 
 𐄽 ≠ left liquid liter  
 
-# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡
+# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡  
 
-# WEIGHT
+# WEIGHT  
 
 𐀸 we weight 𐄸 𐀸𐀸 mina 𐁚 SWA zwein second  
 
@@ -734,7 +734,7 @@ thirty-four talents (and) twenty minas of reddish gold …
 𒶣  
 𒷆  
 
-# Dents and notches
+# Dents and notches  
 Possibly all signs were connected to numbers, but some decidedly and more frequently:  
 [[𓏏]] tell ≈ zähl  
 [[𓎆]] dent ≈ ten ≠ dot  
@@ -742,7 +742,7 @@ Possibly all signs were connected to numbers, but some decidedly and more freque
 [[𒊹]] šar  
 for all other notches see [[dent]]  
 
-# rigs and knots
+# rigs and knots  
 [[𓌗]] rig rechnen mit knoten  
 [[𓂋]] Reuse creel  
 [[𓏲]] weir  
@@ -772,7 +772,7 @@ a'number δecree šú
 nominate him!  
 
 
-# ordinals
+# ordinals  
 3ʳᵈ եռորդ   yerord  
 4ʳᵈ չոռորդ  chorord  
 5ʳᵈ հինգերորդ ᶠhinkyerord  
