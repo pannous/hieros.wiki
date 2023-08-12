@@ -71,7 +71,7 @@ Phaistos
 𐇷  
 𐇤 bau / 𓏠 mau  
 𐇫  
-𐇰 󲊐 󲊑 
+𐇰 󲊐 󲊑 󲌜 
 𐇧  
 
 
