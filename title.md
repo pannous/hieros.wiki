@@ -14,13 +14,13 @@ Totems invented rather late: first found example 11.5 ka
 
 𓎬 #tjt tyet Isis-knot, knot of Isis or girdle of Isis 𓊨 𓏏 𓆇 𓁐 ꜣst 'Steia 𓇼 ⇔ 𓍯 𓃾 𓆷 Stier (f!) ⇔ astra Astarte  
 
-# Royal [[king]] titles  
+# Royal [[king]] titles
 󳲌 ≈ 𓅃 𓊁 Horus name 󳲌 󳲍 󳲎 󳲏  
 𓅉 ≈ 𓅃𓋞 bik-nbw  Golden Horus name  
 𓆥 #nswt-bjtj Nesu Bity pronoun  
 𓅒 Nebty name  
 
-# cartouche [[𓍷]] [[𓍸]] 󴣋 󴣌 󴣍 󴣎 󴣏 󴣐  
+# cartouche [[𓍷]] [[𓍸]] 󴣋 󴣌 󴣍 󴣎 󴣏 󴣐
 
 
 vs Schrift:  

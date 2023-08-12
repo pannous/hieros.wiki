@@ -8,4 +8,6 @@
 [[𒋧]] [[100]] 𓆑 ≈ ϢⲎⲦ CENT 𓆑 𓈖 𓏏 ϥⲉⲛⲧ  
 [[𒀭]] 𒀭𒈾 [[tin]] ⇔ dēnārius dinar dēnī (“ten each”) ?  
 
+𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day
+
 30 תלתין tlāthīn tlāth.īn / tra.teen reanalysis  

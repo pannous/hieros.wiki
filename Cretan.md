@@ -71,7 +71,7 @@ Phaistos
 𐇷  
 𐇤 bau / 𓏠 mau  
 𐇫  
-𐇰  
+𐇰 󲊐 󲊑 
 𐇧  
 
 
@@ -194,7 +194,7 @@ Sorted:
 󲋻 󲍡 󲁡 󲉤 󲈠 󲃴 󲃵 󲎯 󲉅  | 𓃾 𓄀 𔑺 ≈ 𔒅 ma ⋍ 𔒄 ma = 𔒃 MA 𐘕 MU 𐀘 mu 𐘖 𐂍 BA 𐂌𐘕𐘘 𐀕 me 𐛖 𐘸 KI 𔑺 𔑾 𔒀 𔑻 𔑿  
 󲃸 󲁪 󲍅 󲎲 󲈵 󲎧 󲍛 󲌍 󲉄 󲃹 | 𔑱 𔑲 𔑯 𔑰 te 𒋼 tête de donkey … 𐃶 𐂄 𐂅 𐂃 𐂂 deer  
 󲈥 󲃀 | 𔑷 𐙐 𐘵 O 𐀃 o ox (Serra) 𓁷 𓁶 𒌒ob ?? ⇔ 𐙄 𐁂 AU ⚡︎  vs 󲆃 󲍼 𐙌 𐂑 aroma  
-󲍸 󲁛 󲊐 󲊑 󲌜 𐇰 | 𓆛 𓆟 𓆜 𓆝 𓆞  yún 𓇋 𓆛 𓈖 yǎn [[𒌶]] URIM 𓆛 𓂋 𓅓 𓆛 𓂻 ⲣⲁⲙⲓ rami 𓃀 𓅱 𓏏 𓆜 𓏥 Butt  
+󲍸 󲁛 󲌜 󲊐 󲊑 | 𐇰 𓆛 𓆟 𓆜 𓆝 𓆞  yún 𓇋 𓆛 𓈖 yǎn [[𒌶]] URIM 𓆛 𓂋 𓅓 𓆛 𓂻 ⲣⲁⲙⲓ rami 𓃀 𓅱 𓏏 𓆜 𓏥 Butt  
 󲋨 󲍕 󲂕 󲍿 | 𓅾 𓆈 ≠ 󲀅 𓁹 󲃦 𐙀 𐁙 ≠ 𐁉  
 
 󲏐 | 𔘿 𔕂 𔕔 ≬ 𓋌 𜎾 𜏀 𜏢 𜏠 𜎿 𜎽 𜏡 𜏣 𓋋  
@@ -670,7 +670,7 @@ XXXXXXXXXXXXXXXXXXXXX
 0xF21be 󲆾  
 0xF21bf 󲆿  
 
-# other signs; mainly from seals  
+# other signs; mainly from seals
 0xF21c0 󲇀  
 0xF21c1 󲇁  
 0xF21c2 󲇂  

@@ -8,7 +8,7 @@ di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹
 
 दिहाड़ा di[hāṛā](hour) houra < 𓋴𓅱𓇳𓏥 sahra օր ɔɾ 𓇳 ray ruz  
 
-
+𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day
 
 𒅎 𒈬  im-mu  PIE  ἦμαρ êmar “day” ἡμέρᾱ hēmérā *h₂eh₃mr̥ “heat”  
 𒅎𒈬  daytime, heat (of day)  

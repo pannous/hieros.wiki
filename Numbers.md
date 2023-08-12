@@ -342,7 +342,8 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 4 vither 𓇋𓆑𓂧  'jfdt'  vither vier ! +++ ftetra  四 sì.tr  
 4 feaThD	𓇋𓆑𓂧		fourth  
 4 fodu 𓆑𓂧𓅱  ЧⲦⲞⲞⲨ  Qvatour  𓆑𓂧𓅱 fdw kvetur four  
-4 ftd 𓇋𓆑𓂧𓂢𓏥 4uadrieren  
+4 ftd 𓇋𓆑𓂧𓂢𓏥 4uadre
+4 𓎳 four ≈ fest? #4 Ifrah Numbers p. 176 'no known explanation'
 4 qvart 𓊖𐀏𐃏𐀤 	 fåhrt 4  cart quart 4  fiat💸 ? ⇔ KUR  
 4 qvrth 𓊖𓏴		quarter ⇔ qvrth : cross 𓏴𓊖 Kreis  
 4 Kurt/Fort 𓊖	⇔ 4 portas  𓎳𓊮𓅨  Kurt 𓊖 Qus  
@@ -350,6 +351,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 4 for	𓏃			fore, vor, … vs  𓏅 phnt  
 4 ńila  𐦊𐦊 @Uralic,Drawidian < nier 𐦊 2✕2@ Korean,Chinese,…  
 4 ńvir  𐦊𐦊 > ^^  
+
 5 ⲡⲓⲉ  
 5 phnt	𓏅 𓏆𓈖𓏏	Pfund,front,pent,πέντε… 𓏺𓏺𓏺𓏺𓏺   Ⲧⲟⲩ ƒoyf  
 5 punch 𓏅 punsch panj  
@@ -369,6 +371,8 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 7 seitsemän साथ𓊃 Zusammen ⇔ semaine sambe  
 7 sep 𓊏 𓊪 𓇹  šzep ϣⲟⲡ šop (1/7ᵗʰ)  
 7/8 !? Toth s'Ibis 𓅞		Thoth=Thepth? 𓇼𓏮 5+2 = 6+1=si+en=7  1/7=𓊏S'Pn sieben,span  
+7 𓁶 [[cept]] ≈ sept "seven" ☑  Ifrah Numbers p. 176
+8 𓁶𓇳 cept+solo see 7 + 1
 8 𓋴|𓋴 čičman 6 + 2 / •crcman 3 + 5 (khamsa 𔑂 )  
 8 𓎛 𓏠 𓈖𓅱 čičman! vs ičman “7”  
 8 𓎛 𓏠 𓈖𓅱 अष्टम aṣṭamaⁿ  
@@ -386,14 +390,17 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 8 hast.emen  acht.iemen @PERS  
 8 kahdeksan 2-10  yhdeksän = 1-10  vs seitsemän साथ𓊃 = 7 + 1? ≠ 𓋴𓏠𓈖 8  
 8 восьмой ⋍ bosmony ϣⲙⲟⲩⲛ vs 9 𓊪𓋴𓆓 :  
+9 neun 𓌳 ≈ neon new!
+9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu 9 Ennead(9-Gods greekƒ!) ⇔ pvasser: duan 2x5 𓇽 = 10 ? 𓇷 Anubis? ⇔  
 9 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god"  
 9 Neptune ⇔ Nebo.theon [[𓋞]] 7+2  
 9 Neptune (neb'zehn "next-[[ten]]" →10 )  ≈ ninεᵗʸ ( epsilon ) ≈  
 9 Poseidonon? [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓)[[𓏲]] #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
 9 #psD(w) 𓊪𓋴𓆓𓏲 Poseidon? ψ coptic ⲮⲒⲤ fish = 𓈖 naun <=> neun … a strech, but *postulated* in [paper](http://www.academia.edu/16403755/Phoenician_origins_of_numerals)  
-9 #psD(w) 𓊪𓋴𓆓 phthiδ phthis𓆑snake ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra sHindra  𓊽𐤎  
+9 #psD 𓊪𓋴𓆓 p'siδ ≈ π'tiš ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra sHindra  𓊽𐤎 pro-tis = 1←10
+9 𓇶 psD "shine" ≈ nine
 9 kadesh=neu/neun: 𓇷𓏏𓀭𓏥 Ennead (9 gods) 𓇷𓈖 new moon  
-9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu 9 Ennead(9-Gods greekƒ!) ⇔ pvasser: duan 2x5 𓇽 = 10 ? 𓇷 Anubis? ⇔  
+9 𓁶𓏤𓏤 cept+2 see 7 + 2
 9 yhdeksän = 1-10  
 9 དགུ dgu ⵜⵥⴰ tisʿa = 10-1 ⋍ 𑁣 = 90 (nein-ten;) negen++ 九 kiú [kur](kur) kilenc 10-1  
 10 𓎆 dash das dix تسعة tisʿa = 10-1  
@@ -401,8 +408,14 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 10 Shin ⵜ vs sir 𑀓 = 4 @Brahmi  
 10 tent 𓎆   2nd order  [𓏏](𓏏) ten @ sumer ("DON")  
 10 dent 𓎆 'zahn' Zehn vs Zehen dah@persi  ma.dan :  
+10 dayn in 𓂋𓎆𓎆𓎆 = 1/30 = one day
+10 dayn in 𓂋𓏤𓏤𓏤𓏤𓏤𓂋𓎆𓎆𓎆 = 1/5 + 1/30 = 7/30 = one week / semaine
 10 µTen 𓎆 #mDw vs #mDj  ⲘⲎⲦ / ⲘⲦⲈ @copt umpteen 5x2 µ⋍1x10 5x2 decim 2x5 µtwon:  ⲘⲎⲦ⋍Ten backwards  
 10 µTen 𓎆 umpteen pathun பத்து [the](the) ten  
+10 𓅂 tywn ≈ ten 𓅃 falCon Horus added to nonead, nine divinities of Heliopolis (Ifrah p.177)
+14 𓅃𓎳 10+4 semaine
+17 𓁶𓎆 see cept ≈ sept 7
+19 𓌳 𓎆 neon see nine 9
 20 µTwenty! 𓎆𓎆 #mdwtj ! 10*2 / 2*10 30maabe 40qvame? 50djjw 60sisin 70sevhjn 80 8mene 90 poseidón psdjw  
 20 decan DOM/DON/Dean = Judge  decan 20 𒁲 decans ⇔ 𒌗 𒌚  month  
 100 cent 𓍢 #št #šnt shund' 𓊃 centipede=cenpod𓊃𓊪𓅮!!   ϢⲎⲦ = ShmHt ShHnT = cent  
