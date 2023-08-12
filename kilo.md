@@ -1,4 +1,4 @@
-[𓆼](𓆼) > Ϧ  
+[[𓆼]] ⚸ > Ϧ  
 [[𒆰]]	KUL ≈
 [[𒋡]] K Kilo in 𒊺𒋡 ≈ 𒉣𒋡 ≈ 𓆼  in [[Proto-Cuneiform]]!
 

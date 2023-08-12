@@ -26,6 +26,8 @@
 
 𓋴 𓋹 𓈖 𓐍 ⇔ 𔒒 [[sphinx]]  
 
+󲊡 󲋦 󲅨 󲏄 󲌭 󲇅 󲂨 󲊮 󲎢 󲇊 󲂩 󲏬 󲏂 󲍶 󲍹 󲂪 󲂫 󲈢 󲄖 󲄗 | ☀ ☼ 🌞 𒀭 𓇼 ♀ "morning star"
+
 # zwein
 Venus binary double star ( morning and evening star )  
 [[𓋹]] [𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ [[sank]]™ < •zwank < •çphnk [[ⲱ]]  

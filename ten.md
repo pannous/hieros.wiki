@@ -1,6 +1,7 @@
 𓎆  
 [[𓎆]] < [[𓎅]] TENT [[𓐡]] Tenne [𓇭](𓇭)  
 [[𓎆]] [[𓎭]] [[𒌋]] 10 [[𒀹]] tenû (turned)  
+𓎆 ≠ 󲆪 1 in [[Cretan]]
 𓎆 ≈ 𐘠 in hieratic  
 [[𐘠]] TIⁿ 𐀴 tiⁿ ⇔ tongue ⇔ [[𓌕]]  
 [[𐏓]] ⋍ [[𓌙]] tian  

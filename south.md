@@ -25,6 +25,8 @@ south ≈ šūti šūtu in
 𓋴 𓏃 𓈖 𓏏 𓊛 | © take southward | SUND⇔SUDAN? •surnauti? > süden semit summit? +++  
 𓋴 𓏃 𓈖 𓏏 𓊛 | © take southward | κυβερνήτης kubernḗtēs ?  
 
+𓇾 𓐮 𓏏 𓇿 𓈉 | Terra South <> ta-seti
+
 1 / meḫ  𒈨𒄷  #mehû  𓎔 #mḥ  𒂈 mir 𒅎𒂇 north (wind)
 
 

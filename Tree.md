@@ -2,7 +2,9 @@
 
 𓋴𓆭 GIŠ 𒄑 > 𓋴𓆭 ash Esche 𒀀𒋗𒄷 	a-šu-ḫu espe ⇔ spear  
 
-𓋴𓆭 ʿṣ 𐎓𐎕 ыяш ıyaş "wood" ağaç < GIŠ 𒄑 ⇔ 𒄷𒊌 hu-uk Hecke 𒄷𒄴𒋗?  
+𓋴𓆭 ʿṣ 𒄑 IS 𐎓𐎕 ыяш ıyaş "wood" ağaç < GIŠ 𒄑 ⇔ 𒄷𒊌 hu-uk Hecke 𒄷𒄴𒋗?  
+
+𓋴𓆭 ash 树 shù ой oj "forest"
 
 𒉣 ṣil silva "forest" in [[𒌁]] [[tree]]s  
 

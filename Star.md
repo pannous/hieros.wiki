@@ -17,6 +17,9 @@
 
 𒅄 𒋲·𒆳 𒇹²·𒍝²·𒆳 ĝeštae Gestirn 𒄑 cis "cyprus" ≈ 𒆜 
 
+𓌕 aster 𓊃𓈙𓂋𓌕 ˢtîr [[𒋾]] [[𓄝]] Strahl australis 𓇾 𓐮 𓏏 𓇿 𓈉 <> Ta-Seti [[shoot]]ing stars
+
+𒀭𒊹 ≈ 𒐀𒁹𒎗 Aššur 𒀸𒋩 [[Ashur]]
 
 Stars and [[planets]] = cows and sheep  
 In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), cows are an allusion to the stars in the night sky.  

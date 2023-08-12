@@ -300,6 +300,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 2 toe  𓌟 T19 toe,two,thun  𓌟  
 2 ta 𓌟 = 𓏏𓂝  to/te (𓂝Orm/𓂝Elle)  
 2 ti 𓌟     𓈎 𓋴 𓌟 кость kostĭ (bone binary) 
+2 πta 𐤁	ב β beta "2" [[both]] in Greek and Semitic [[numbers]]
 2 𓌡𓌡 
 2 𓈙𓈖𓅱𓇋 sνnui ⋍ zwein  ⇔ twin  
 2 𓈙𓈖𓅱𓇋 snuni šina@Akkat  eth'nen@Arab  
@@ -403,6 +404,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 9 𓁶𓏤𓏤 cept+2 see 7 + 2
 9 yhdeksän = 1-10  
 9 དགུ dgu ⵜⵥⴰ tisʿa = 10-1 ⋍ 𑁣 = 90 (nein-ten;) negen++ 九 kiú [kur](kur) kilenc 10-1  
+10 • 
 10 𓎆 dash das dix تسعة tisʿa = 10-1  
 10 Ashera [[𒀭]] yishi 一十  
 10 Shin ⵜ vs sir 𑀓 = 4 @Brahmi  
@@ -420,6 +422,11 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 20 decan DOM/DON/Dean = Judge  decan 20 𒁲 decans ⇔ 𒌗 𒌚  month  
 100 cent 𓍢 #št #šnt shund' 𓊃 centipede=cenpod𓊃𓊪𓅮!!   ϢⲎⲦ = ShmHt ShHnT = cent  
 100 hund-taut 𓅱𓍢 100 𓃡𓍢 chien 100 犬 quǎn czien 𓌕 ⇦ ḫunt cent ṣādē 𐤑 ?    whun𓍢dreht/wound𓍢thread  
+100 #šnt ≈ 𓍲 𓈖 𓏌 𓅱 𓍶 𓋪 𐙝 𐄙 :
+100 #šnt ≈ 𓋪 𐙝 𐄙 𓇳 sun :
+100 𓋪 𐙝 𐄙 (Ifrah p. 179; 1900-1200 BC) <> 𓇳 ra ring 
+100 𓏲 ra < հարիւր 	hariwr 	hariwr  
+100 𔖱 𔖲 r (Ifrah p. 179; 2000 BC)
 1000 𓆼 xilia KILO 𓆼calla #kha 千 1.000 qiān 𓐍𓆼𓄿𓅱     kHazar@Armenian saHasra@Sanskrit   ! vs milia!  Ϣⲟ@Coptic  
 1000 (FRüh)Tow-Zehn 𓍢x𓎆=𓆼  (Tow-cien-tent-oan-nuacht 1111.0 vs 1001 nights)  
 1000 līmi @ Akkad  mille@Ro Lilie𓆼 ⇔ limes   (k?)alif@Arab,Beja xilili@GR lily=sosan. Susan Tausend viel wie Sand?  

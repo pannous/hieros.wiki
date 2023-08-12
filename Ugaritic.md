@@ -2,6 +2,14 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Ugaritic-alphabet-chart.svg/1104px-Ugaritic-alphabet-chart.svg.png)  
 
+In [[Numbers]] order:
+1 𐎀 𐤀
+2 𐎁 𐤁
+3 𐎂 𐤂 𐎃 
+4 𐎄 𐤃
+5 𐎅 𐤄 7
+… ?
+
 rearranged and slightly modified:  
 
 _|_|EG|__|NAME|modern|see|note s  
@@ -9,7 +17,7 @@ _|_|EG|__|NAME|modern|see|note s
 A|𐤀|[[𓌸]][[𓃾]]𓂣|[[𐎀]]|ᵓALPA|α|𐎓|[[𒀀]] Pha Fa fo [brA]…  1 AINzen 10  anon ¬ 𐎐 naun  
 B|𐤁|[[𓃀]]𓃀|[[𐎁]]|BETA|b [[𒁇]]bar|[[𐎄]]| pedi  a bi v di 𓉔𓉐 prt [[𐎄]]  
 C|𐤂|[[𓋴]]|[[𐎂]]|GAMLA|Γ|𐎑 ZU 𓍿 𐎋 Car|𐎓𐎗Cur 𓊖  𐎇CETA CTHaar: 𐎃KHA𐎕Zaden 𐎙GHAIN 𐎂≠𒁹 dash  
-D|𐤃|[[𓏏]][[𓂧]]|[[𐎏]]|DHALta|Δ D|𐎘THA|𐎁 *brD 𐎄*blDT Bdt 𓉔 Beth 𐎊DVY! PT 𓉐   Dar/Weil 𐎃dHair dreh  
+D|𐤃|[[𓏏]][[𓂧]]|[[𐎏]]|DHALta|Δ D|𐎘THA|𐎁 *brD fourth 𐎄*blDT Bdt 𓉔 Beth 𐎊DVY! PT 𓉐   Dar/Weil 𐎃dHair dreh  
 E|𐤄|𐤇 [[𓇋]] |[[𐎅]]|HE / HO|E|dHøme|𐎅 3 thrEes sHen?  
 F|𐤅|[[𓆑]][[𓇋]] |[[𐎛]]|ƒIr|F|ƒir |𐎛 4 Fieder Vieh fur ʾu 𐎜 𓊪Ur 𓊖𓏌  
 G|𐤂|𓎼|[[𐎙]]|GHAIN|¬ Γ x c|Kein|𐎙 ¬ [[𒉡]] [[Nein]] ↔ shun 𐎌7 6𐎘  

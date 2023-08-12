@@ -1,5 +1,7 @@
 # both
 
+β beta "2" in Greek and Semitic [[numbers]]
+
 𒀊 ⇔ [[both]] [[beide]]  
 
 [[𓃀]]𓃀𓏲𓏮 bab𓉐 / bath𓏁  

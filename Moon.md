@@ -4,6 +4,8 @@
 
 𒌋 𒌋𒌋 𒌋𒌋𒌋 𒌍 see [[man]] [[𒌋]] [[𒌋𒌋]] [[𒌍]] [[𒎙]] #mes #man #nis [[moon]]s  
 
+󲈘 󲆪 󲈚 󲂯 󲂰 󲊕 󲊖 󲊴 | 󴃰 mono [[1]] one see [[Numbers]] 𜢄 𜢅 𜢆 𜢇 𜢈 𜢉 𜢊 𜢋
+
 𒈬 MUⁿ ≈ moon in  𒀸𒐑 ≈ 𒀸 𒌋𒌋𒌋 [[𒌍]] 𒈬𒀭𒈾 sanat "year" vs Monat 2*30 𒐑 60 days / 6 double moons  
 
 𐀕-𐀜 me-no meno moon month 𐂵  

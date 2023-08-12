@@ -32,3 +32,6 @@
 𒄑 𒋻 𒋫𒄷 𒌑𒊒 GIŠ.šil-ta-ḫu  
 
 buluĝ 	𒁑 	 ≈ bulun βελόνη belónē "needle" ⇔ βέλος (bélos, “arrow, dart”)  
+
+󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI [[fly]] 󲄄 ⇔ 󲄴 Pfeil
+

@@ -297,3 +297,7 @@ Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, 
 
 क्षेपयति kṣepayati “to cause to be thrown”
 
+# ablaut causatives
+fall <> fell
+Haut <> häuten
+…
