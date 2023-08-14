@@ -12,6 +12,8 @@ SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at
 
 𓂧 𓊪 𓏏 𓊛 chipot > ship, pott, boat <> depot @ 𓎡 𓆑 𓏏 > Crete
 
+𓎛 𓂝 𓅱 𓊛 Kahn canoe
+
 𒄑𒆤𒎌 KID.mes <> 𓊡 sail cloth
 𒄑𒆤𒎌 cutter Kutter < chvoter < chipot® ?
 𒄑𒆤𒎌 catamaran (Tamil கட்டு kaṭṭu tie” மரம் maram “tree, wood” 木 mù®)

@@ -4,7 +4,8 @@ see [[alpha]] [[cow]] [[taur]]
 
 𐎔 par pair paraitre = partner [[2]] ?
 
-[[𓂸]] phallus => bull “male”  
+[[𓂸]] phallus => 𒉢	 pil₆	 “male”  
+[[𓂸]] phallus => 𓂸𓃒 bull 
 [𓃒](𓃒) #ka see cow  
 [[𓃝]] #bꜣ see [[Khnum]] bock  
 𓎡 𓄿 𓅱 𓃾 | cow |  
@@ -12,6 +13,8 @@ see [[alpha]] [[cow]] [[taur]]
 𓂓 𓃒 | Ka-bull | kar gorūpa گاو guruv गोरूप gâv گا ga ցուլ cʿul bull  
 𒁍 bu  bull in  𒀠𒁍 	al-pu 	[[bull]] ox [[𓃓]] abur  𒀖𒌫 ab2-ur2  "rear cow"  
 𒊊 PIRIĜ bull ( male beast )
+
+[[𒀫]] Amar būru bull calf
 
 
 𒀀𒇻 bu₄lu bull #alu mû'ru ru.ma "ram"  

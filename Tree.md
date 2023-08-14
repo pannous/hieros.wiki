@@ -179,3 +179,6 @@ Mongolian: мод mod > wood 木的
 
 
 𒀭𒁹𒀭 [[street]] visually tree crowns / milky way 𒋻 callaˣ ≈ galaxis  @ [[cosmos]] 
+
+夲 tao1 本 ben3 木 mù	 木树	mushù 
+

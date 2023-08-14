@@ -205,6 +205,7 @@ Early roots of this [image](image) may go back to [Shamanism.png](Shamanism.png)
 𒍨 𒍮 ZIG = thigh  
 
 # [[BAD]] ⇔ [[MOON]] !?
+𓇺 #jb 𐁓 𐀟 pe 𐘟 𜑾 𜑿 pa 𐤐 p φ ph ⇔ 𐂵 𐃗 𐙠 phase ?
 bad ⇔ ⲉⲃⲁⲧⲉ ⲁⲃⲏⲧ ⲉⲃⲟⲧ “moon”  
 bad ⇔ ominous abominiation  
 яман yaman ⇔ moon  

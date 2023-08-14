@@ -15,6 +15,10 @@ Kante vs Carpe
 
 𒆏 KAP  
 
+𓊏 𓊪 𓇹 | palm (of hand) | •çaph каф כַּף كَفّ *kapp kaf kikofi כַּפִּית kapit “teaspoon”
+𓊏 𓊪 𓇹 | palm (of hand) | ափ ᶴapʿ 𐌻𐍉𐍆𐌰 手 shǒu-palm ຝ່າ fā  хъат qxat Hand Kappe
+𓊏 𓊪 𓇹 | palm (of hand) | stapa-myo@Amazon
+
 # Tatze
 
 𒋗 ⲧⲟⲧ tot ⲧⲱⲣⲓ tōri !? <<< "hand" <> Tat [[do]] / Du 2nd pers. pl

@@ -68,3 +68,11 @@ Schatz < Schutz < Schultz < Schildh 𐍃𐌺𐌹𐌻𐌳𐌿𐍃 s'gilde  s'keyt
 
 𓎛 𓃀 𓋴 𓋳 ma.hrbst "covering" <>
 𓏱 morbid <> Mureybet مريبط 'covered'
+
+
+𓊏 𓊪 𓇹 | palm (of hand) | •çaph каф כַּף كَفّ *kapp kaf kikofi כַּפִּית kapit “teaspoon”
+𓊏 𓊪 𓇹 | palm (of hand) | ափ ᶴapʿ 𐌻𐍉𐍆𐌰 手 shǒu-palm ຝ່າ fā  хъат qxat Hand Kappe Kuppel cover
+𓊏 𓊪 𓏏 𓉐 | chapel | chapter (Domkapitel)
+𓊏 𓊪 𓏏 𓉐 | chamber, bedroom | 󴇷 •chambed
+𓊏 𓊪 𓏏 𓉐 | summer-house |
+

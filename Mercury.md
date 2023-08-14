@@ -1,5 +1,8 @@
 ☿ her.máš 𒈧 Hermes 
 
+𓎛 𓏠 𓈖  𓏌𓊖𓐁 Hermoⁿpolis ϣⲙⲟⲩⲛ Eshmun الأشمونين  Ἑρμόπολις Hermopolis "The eight" 8ᵗʰ
+𓋴 𓏠 𓈖  ϣⲙⲟⲩⲛ #ḫmn Ḫmnw Khemenu "eight" Eshmun ≈ Thoth ≈ Hermes ≈ Mercury
+
 𒉺𒁽𒂊𒄀 maškimegiʳ	messenger 
 
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 [[𓌝]] ma.rukub 𒈥𒁍𒁕	mar-gid₂da, 𒄑𒈥 mar.ĝeš  ⇔ Mercury  

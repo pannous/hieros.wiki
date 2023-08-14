@@ -81,3 +81,6 @@ pelce “puddle” Lithuanian
 पल्वल palvala, “pool, pond”  𓊪  
 
 𒀳 APIN aPˡin plowⁿ in 𒀳𒇲 planter
+
+𓈙 𓊃 𓊏 𓊪 𓏏 𓆰 𓏥 | cucumber | cucambota ≈ šuzambota
+

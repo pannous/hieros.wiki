@@ -1,5 +1,7 @@
 # front <> south
 
+𓏅 fore- four [[4]] 𓏅 𓈖 𓏏 pre[[ante]] front
+
 𓏃 𓏄 𓏅 𓏆 ⇔ 𔕘 𒈹  ≠ 𓋣 𓇐 [[𓇏]] [[𓆷]]  ≠ 𓃃 𓃄 𓃅 ≠  
 
 𓁷 𓁶 𓂉 𓂊 𔐚 #FRONS forehead 𔐛  

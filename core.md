@@ -12,5 +12,8 @@
 𒊸 šab < qab 𓈎 𓄿 𓃀 𓄲 𓈇 𓏤 middle, interior 𓈎 𓃀 𓄷 𓏛 [[core]]ba
 
 
+𒉠 ᶜURUB₄ 𒆭 ᵏerēbu •qarbal corebaˡ 𒆠𒆗 ki-rib 𒆠𒆗 qé-reb corba [[core]] into
+ 
+
 
 

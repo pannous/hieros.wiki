@@ -349,10 +349,10 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 4 qvrth 𓊖𓏴		quarter ⇔ qvrth : cross 𓏴𓊖 Kreis  
 4 Kurt/Fort 𓊖	⇔ 4 portas  𓎳𓊮𓅨  Kurt 𓊖 Qus  
 4 fʷaɗə		Proto-Chadic ⇔ fourth fdw fâzw-  
-4 for	𓏃			fore, vor, … vs  𓏅 phnt  
 4 ńila  𐦊𐦊 @Uralic,Drawidian < nier 𐦊 2✕2@ Korean,Chinese,…  
 4 ńvir  𐦊𐦊 > ^^  
-
+4 fore- 𓏅 four 𓏅 𓈖 𓏏 pre[[ante]] front 𓏃 𓏅 phnt  
+5 𓏄 quint pent 𓏅 𓈖 𓏏 4+1 𓏃 𓏄 𓏅 𓏆 confusion
 5 ⲡⲓⲉ  
 5 phnt	𓏅 𓏆𓈖𓏏	Pfund,front,pent,πέντε… 𓏺𓏺𓏺𓏺𓏺   Ⲧⲟⲩ ƒoyf  
 5 punch 𓏅 punsch panj  

@@ -1,3 +1,5 @@
+𓂸 𓏏 𓏲 𓏏 𓂺 𓏥 | seed | < deed
+
 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥 | seed | < [[shoot]]  
 
 Spreu sperma serum սերմ  sɛɾm [sārm](https://en.wiktionary.org/wiki/s%C4%81rm) [[𒆰]] SAMEN! sumero > numero! •NUMUN 𓈖𓈗𓈖 [[min]]  
@@ -15,6 +17,7 @@ Sart זרע Saát [[𓇡]] Saat seed < śäktālye  zišša@Elamite
 
 semen ⇔ wheat 𒅆𒌋𒌋 ši-man šiman "wheat"  
 seed ⇔ [[wheat]]  
+
 
 𒋢𒌓	 su-ud	sud	seed "plant"
 
