@@ -1,13 +1,13 @@
-☿ her.máš 𒈧 Hermes 
+☿ her.máš 𒈧 Hermes  
 
-𓎛 𓏠 𓈖  𓏌𓊖𓐁 Hermoⁿpolis ϣⲙⲟⲩⲛ Eshmun الأشمونين  Ἑρμόπολις Hermopolis "The eight" 8ᵗʰ
-𓋴 𓏠 𓈖  ϣⲙⲟⲩⲛ #ḫmn Ḫmnw Khemenu "eight" Eshmun ≈ Thoth ≈ Hermes ≈ Mercury
+𓎛 𓏠 𓈖  𓏌𓊖𓐁 Hermoⁿpolis ϣⲙⲟⲩⲛ Eshmun الأشمونين  Ἑρμόπολις Hermopolis "The eight" 8ᵗʰ  
+𓋴 𓏠 𓈖  ϣⲙⲟⲩⲛ #ḫmn Ḫmnw Khemenu "eight" Eshmun ≈ Thoth ≈ Hermes ≈ Mercury  
 
-𒉺𒁽𒂊𒄀 maškimegiʳ	messenger 
+𒉺𒁽𒂊𒄀 maškimegiʳ	messenger  
 
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 [[𓌝]] ma.rukub 𒈥𒁍𒁕	mar-gid₂da, 𒄑𒈥 mar.ĝeš  ⇔ Mercury  
 
-𓃭 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 󳈑 ≈ 𒇽𒊩𒁉𒋙𒌦 "messenger" ( 𒁉 ⋍ 𒑙 𓃀𓃀 Boten )
+𓃭 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 󳈑 ≈ 𒇽𒊩𒁉𒋙𒌦 "messenger" ( 𒁉 ⋍ 𒑙 𓃀𓃀 Boten )  
 
 𒀭♀  
 ≠  
@@ -21,19 +21,19 @@
 
 Mercury @ [[Mehrgarh]]  
 
-𓄟 [[Moses]] Messiah [cosmic](cosmos) [Messengers](Ba) <> [Hermes](Mercury) ? 
+𓄟 [[Moses]] Messiah [cosmic](cosmos) [Messengers](Ba) ⇔ [Hermes](Mercury) ?  
 
-[[𒂇]] MIR in 𒀀𒂇 a-mir emir emissar "messenger" <> Merkur 
+[[𒂇]] MIR in 𒀀𒂇 a-mir emir emissar "messenger" ⇔ Merkur  
 
-☿ ≈ 𒁮 in 𒁮𒃼	damʳgar₃ da'mercar merchant , trader !
+☿ ≈ 𒁮 in 𒁮𒃼	damʳgar₃ da'mercar merchant , trader !  
 
-# ♀ & ☿
+# ♀ & ☿  
 𓃀 𓈖 𓅣 | 𓈖 𓃀 [[Nabu]] 𒀭𒀝 [[Venus]] [[reverse]] complement pair !  
 
 
 As other Mercury deifications, Nabu was the god of literacy, rational arts, scribes, and wisdom. "prophet" secondary?  
 
-# Mercury ≈ Spicary
+# Mercury ≈ Spicary  
 𒀯𓎼𓅱 MUL.GUR Mercury  ≈ SUB.GUR 𓇼𓎼𓅱 ≈ 𓋴 𓃀 𓎼 𓅱 "Mercury"  
 
 𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite!  
@@ -63,9 +63,9 @@ Venus is normally called either “the phoenix bird” or “the heron bird” a
 כּוֹכַב חַמָּה‎ (kokháv khamá)  
 
 
-𒇽𒀀𒆥 LÚ.A-KIN messenger
-𒇽𒀀𒆥 MU-KIN  მაცნე macne manzo masinja messenger
-𒇽𒀀𒆥 MU.LÚ.A-KIN מַלְאָךְ mal'akhᵒⁿ < mercury
-𒇽𒀀𒆥 LÚ AⁿKIN > angel
+𒇽𒀀𒆥 LÚ.A-KIN messenger  
+𒇽𒀀𒆥 MU-KIN  მაცნე macne manzo masinja messenger  
+𒇽𒀀𒆥 MU.LÚ.A-KIN מַלְאָךְ mal'akhᵒⁿ < mercury  
+𒇽𒀀𒆥 LÚ AⁿKIN > angel  
 
-𒉺𒁽  maškim 
+𒉺𒁽  maškim  

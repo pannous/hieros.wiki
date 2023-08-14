@@ -4,7 +4,7 @@
 
 𓊊 bauᵒⁿ пен pen “wall” [[bend]]  
 
-𓇺 #jbᵗ ⲁⲃⲏⲧ 𐁓 𐀟 pe 𐘟 𜑾 𜑿 pa 𐤐 p φ ph ⇔ 𐂵 𐃗 𐙠 phase < ⲉⲃⲁⲧⲉ ⲁⲃⲏⲧ ⲉⲃⲟⲧ "moon" <> [[𓉐]]
+𓇺 #jbᵗ ⲁⲃⲏⲧ 𐁓 𐀟 pe 𐘟 𜑾 𜑿 pa 𐤐 p φ ph ⇔ 𐂵 𐃗 𐙠 phase < ⲉⲃⲁⲧⲉ ⲁⲃⲏⲧ ⲉⲃⲟⲧ "moon" ⇔ [[𓉐]]  
 
 𒁀𒀭𒄄	ba-an-gi4	 bangi	√bend taper, bevel, slant, incline   biseau  
 
@@ -37,10 +37,10 @@
 𓎡 𓊃 𓀓 | bend down, bow down, be prostrate | ⇔ kreis?  
 𓎡 𓊃 𓀓 𓂢 | bend down, bow down, be prostrate |  
 
-𓈎 𓂝 𓎛 𓂢 𓈇 | corner, bend (of stream), bight (of net) :
+𓈎 𓂝 𓎛 𓂢 𓈇 | corner, bend (of stream), bight (of net) :  
 𓈎 𓈖 𓃀 𓏏 𓊋 | corner | corn-[[bend]]®  curve  [[𒆬]] KU₃ʳ  
 
-𓏘 𓂝 𓃀 𓄶 coreba "amid" see akkadian
+𓏘 𓂝 𓃀 𓄶 coreba "amid" see akkadian  
 
 𓃀 𓈖 𓏏 𓏮 𓂒 Brunst ⇔ [[bend]] curved <?>  
 𓃀 𓈖 𓏏 𓏢 pandura πανδοῦρα φοῖνῐξ ⇔ Band?  

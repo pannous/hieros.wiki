@@ -1,6 +1,6 @@
 𒀭 𓇼 𓇻 𓇽 󴁾 󴁿 󴂀 󴂁 󴂂 󴂃 󴂄 󴂅 󴂆 󴂇 󴃯 󴃰 󴃱 󴃲 󴃳 󴃴  
 [𓅆](𓅆)  
-[[𓅩]]
+[[𓅩]]  
 [[𓇼]] Sabturn 𓋴 𓃀 𓇼 spikes > Saturn, Sabath < [[Sambet]]  
 [[𓇽]] Du’ort dort dwAt **Tot**  
 [[𓇻]] δwA: star δuan : stern  
@@ -8,25 +8,25 @@
 [[𒀭]] Ding([[er]]) Theon > AN  e.g. 𒀭𒆗 Angel  
 [[𒀭]]𒈾 ⲑⲣⲁⲛ [[tin]] ⇔ stern  
 [[𒀯]] MUL multiple 3 stars (𒀯mul-triple/𒀯mul-tuple)  
-[[𒋼]] mul₂
-[[𒌌]] mul₄
+[[𒋼]] mul₂  
+[[𒌌]] mul₄  
 [[𒁯]] •Star DAR/TAR: 𒌋[[𒁯]] Venus:[[Ishtar]] [[Gyne]]:GÙN/gunû  
 [[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
 4 cardinal directions  
 4 [[side]]s sidere sīdus “star; constellation” ⇔ [[set]] [[sit]] [[steh]] Stunden  
 
-𒅄 𒋲·𒆳 𒇹²·𒍝²·𒆳 ĝeštae Gestirn 𒄑 cis "cyprus" ≈ 𒆜 
+𒅄 𒋲·𒆳 𒇹²·𒍝²·𒆳 ĝeštae Gestirn 𒄑 cis "cyprus" ≈ 𒆜  
 
-𓌕 aster 𓊃𓈙𓂋𓌕 ˢtîr [[𒋾]] [[𓄝]] Strahl australis 𓇾 𓐮 𓏏 𓇿 𓈉 <> Ta-Seti [[shoot]]ing stars
+𓌕 aster 𓊃𓈙𓂋𓌕 ˢtîr [[𒋾]] [[𓄝]] Strahl australis 𓇾 𓐮 𓏏 𓇿 𓈉 ⇔ Ta-Seti [[shoot]]ing stars  
 
-𒀭𒊹 ≈ 𒐀𒁹𒎗 Aššur 𒀸𒋩 [[Ashur]]
+𒀭𒊹 ≈ 𒐀𒁹𒎗 Aššur 𒀸𒋩 [[Ashur]]  
 
 Stars and [[planets]] = cows and sheep  
 In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), cows are an allusion to the stars in the night sky.  
 
 стъалы st’aly  
 
-𓋴 𓃀 𓇼 𓏤 | star | •CCB 𐩫𐩥𐩫𐩨 kwkb ኮከብ kokäb old "cis" reading <>
+𓋴 𓃀 𓇼 𓏤 | star | •CCB 𐩫𐩥𐩫𐩨 kwkb ኮከብ kokäb old "cis" reading ⇔  
 
 𓋴 𓃀 𓄿 𓇼 𓇳 sbtara star  
 
@@ -41,4 +41,4 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 
 • Arabic ءَثْتَرْ (ʿaṯtar) : Hebrew עַשְׁתֹּרֶת (‘aštōreṯ) [Goddess Innana, Venus] with Sanskrit स्तृ (str̥) : Avestan 𐬀𐬯𐬙𐬀𐬭 (astar) [Star] (compare : Armenian աստղ առաւաւտին (astł aṙawawtin) [star-morning ; Venus])  
 
-𒀯𒀭	mul-an	mulan	heavenly star 
+𒀯𒀭	mul-an	mulan	heavenly star  

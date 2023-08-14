@@ -1,17 +1,17 @@
-[[𓂋]]
-[[𓏒]]
-[[𓏓]]
+[[𓂋]]  
+[[𓏒]]  
+[[𓏓]]  
 [[𓊖]] KUR > [[𒆠]] KI® [[𒄥]] GUR > GOR > [JER](https://en.m.wikipedia.org/wiki/Jerusalem) > SUR > YUR > HUR > UR (city, dwelling, abode, home etc)  
-[[𓏌]] urn / nur [[𒈾]] NA <> Nagar
+[[𓏌]] urn / nur [[𒈾]] NA ⇔ Nagar  
 
-[[𒌨]] UR war wolf
-[[𒌫]] UR₂
+[[𒌨]] UR war wolf  
+[[𒌫]] UR₂  
 [[𒌷]] URU  < [[𒆳]] Kur < Cer[[3]] < Ter [[𓇾]]  
-[[𒃡]] UR3	
-[[𒌴]] UR₄ ≈ [[𒅕]] IR 
-[[𒄯]] UR5 ≈ four [[4]]
+[[𒃡]] UR3  
+[[𒌴]] UR₄ ≈ [[𒅕]] IR  
+[[𒄯]] UR5 ≈ four [[4]]  
 
-𒌶𒆠 𒋀 𒀕 𒆠 𒋀𒀊𒆠 Urim 𒋀𒀕𒆠 Uru أُوْر ʾūr אוּר
+𒌶𒆠 𒋀 𒀕 𒆠 𒋀𒀊𒆠 Urim 𒋀𒀕𒆠 Uru أُوْر ʾūr אוּר  
 
 
 𒌫 UR2 [[UR]]™ root base basic basis limbs cover  

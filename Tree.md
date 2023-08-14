@@ -4,15 +4,15 @@
 
 𓋴𓆭 ʿṣ 𒄑 IS 𐎓𐎕 ыяш ıyaş "wood" ağaç < GIŠ 𒄑 ⇔ 𒄷𒊌 hu-uk Hecke 𒄷𒄴𒋗?  
 
-𓋴𓆭 ash 树 shù ой oj "forest"
+𓋴𓆭 ash 树 shù ой oj "forest"  
 
 𒉣 ṣil silva "forest" in [[𒌁]] [[tree]]s  
 
 𒌁	TIR trees Tannen Ten 10 𒊺 + Nen 𒉣 twins [[2]] 20 Twenty  
 
-𒄑𒀀𒁀  ĝeš ABA
+𒄑𒀀𒁀  ĝeš ABA  
 
-𒄟 𒄑𒄟 𒄑𒃿 𒄑𒄠 𒄑𒋥 𒄑 ildag ildakku тирек tirek adāru "poplar tree"
+𒄟 𒄑𒄟 𒄑𒃿 𒄑𒄠 𒄑𒋥 𒄑 ildag ildakku тирек tirek adāru "poplar tree"  
 
 𒄑𒄷𒊓 tree ծառ t͡sɑr ∋ 𒄷 = 𓅂 թռչուն tʿṙčʿun  طير ṭīr 𒋻𒊒 tarru  
 
@@ -34,12 +34,12 @@
 𓅡 𓈎 𓆭 | tree, moringa arabica | 𐌱𐌰𐌲𐌼𐍃 Borkum Birke birch ⇔ [[book]]  
 𓃀 𓅡 𓄿 𓈎 𓆭 | tree, olive tree | 𐌱𐌰𐌲𐌼𐍃 Borkum Birke birch  
 
-𒄑𒍝𒁀𒀠  	ĝeš za-ba-al
-𒄑𒍝𒁀𒈝 	ĝeš za-ba-lum
-𒄑𒍝𒁀𒇴  	ĝeš za-ba-lam
-𒄑𒍝𒈽𒀕	 	ĝeš zabalam	"juniper"	zabalum	#supāluᵐ <> [[palm]] <> Baum
+𒄑𒍝𒁀𒀠  	ĝeš za-ba-al  
+𒄑𒍝𒁀𒈝 	ĝeš za-ba-lum  
+𒄑𒍝𒁀𒇴  	ĝeš za-ba-lam  
+𒄑𒍝𒈽𒀕	 	ĝeš zabalam	"juniper"	zabalum	#supāluᵐ ⇔ [[palm]] ⇔ Baum  
 
-𒄑𒋗𒁶 𒄑𒁶 timber <> 𒁶 dim₂ τέμνω témnō “I cut” <> 𒍝𒆳𒁶 𒍝𒁶 𒈯 stone cutter 
+𒄑𒋗𒁶 𒄑𒁶 timber ⇔ 𒁶 dim₂ τέμνω témnō “I cut” ⇔ 𒍝𒆳𒁶 𒍝𒁶 𒈯 stone cutter  
 
 𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ⋍ tree (PIE *dóru) < trewą Trieb struppe Gestrüpp strap strophe see [[book]]  
 
@@ -64,7 +64,7 @@
 𓋴𓆭 ssəžžāŧ < taddagt ?  
 𓋴𓆭 asklu < axlijj ?  
 
-# Tree
+# Tree  
 𒌁 TIR/TER tree(s)  
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  
@@ -112,15 +112,15 @@ TR/DR persian R1b branch
 2. ニ bi > birch 𐌱𐌰𐌲𐌼𐍃 bagms Baum pemë plum pa'm palm bishiyā̀ Busch bush पेड़ peṛ pear ⇔ [[fruit]] peach persea tree  
 3 tree three terek@[[track]] (Tatar!) дирахт درخت daraxt > रूख rūkh, Rute  
 
-# ⲃⲱ bush birch Borkum 𐌱𐌰𐌲𐌼𐍃 Baum
-ⲃⲱ ⲛ'ϫⲱⲓⲧ [[olive]] tree
+# ⲃⲱ bush birch Borkum 𐌱𐌰𐌲𐌼𐍃 Baum  
+ⲃⲱ ⲛ'ϫⲱⲓⲧ [[olive]] tree  
 
-𒄑 [[bu]]IS 𓃀 𓍢 𓇩 𓋴 𓆭
-𒄑 bush in 𒄑𒃶𒈾 bukānu pestle
+𒄑 [[bu]]IS 𓃀 𓍢 𓇩 𓋴 𓆭  
+𒄑 bush in 𒄑𒃶𒈾 bukānu pestle  
 
 迫 praːɡ "press" > 木白	 cypress 柏 bǎi bò	 BAUM BOREAL birch  
 
-# bow
+# bow  
 𒋡𒄠𒌉	qa-am-ban	弓 keng @ bowm@Baum < 𐌱𐌰𐌲𐌼 Bauğm Bogen ☑  qumerang 弓 ken keng gōng  
 
 from locative:  
@@ -160,7 +160,7 @@ Mongolian: мод mod > wood 木的
 𒊬𒁀𒌅 |poplar|	sar-ba-tu sarbatu سپیدار sepidâr √white +++  
 𒅋𒁖𒆪   ˢᵖil-dak-ku   shpel derek  
 
-# mes
+# mes  
 𓆭 мас (Tung.) “tree” 木	mù	mushù 树 meččä metsä “forest”  
 𓆭 мӯрр (mūrr) “tree” 木	mù ⇔ mhyrre muorra  
 
@@ -168,17 +168,17 @@ Mongolian: мод mod > wood 木的
 
 𒄑𒄷𒊓 tree ծառ t͡sɑrᵘⁿ green  
 
-𓋴𓆭 ash 𒀀 𒌁 eša "a fine flour" ⚠️
+𓋴𓆭 ash 𒀀 𒌁 eša "a fine flour" ⚠️  
 
-𒄑 𒁾𒊏𒀭	ĝeš'dub-ra-an	ĝunᵈiperⁿ juniperⁿ dubran	𐎄𐎔𐎗𐎐 dprn	#daprānu 
+𒄑 𒁾𒊏𒀭	ĝeš'dub-ra-an	ĝunᵈiperⁿ juniperⁿ dubran	𐎄𐎔𐎗𐎐 dprn	#daprānu  
 
-𒄑 IS in 𓋴 𓆭
+𒄑 IS in 𓋴 𓆭  
 𒄑 ᴴEC Hecke hedge  
-𒄑 IC in 𒄑𒋀 ᵃˡic-šeš عِرْقْسوس ᵃˡʕirgsūs licorice 
-𒄑 •IRC / •IRG? ^^ birch
+𒄑 IC in 𒄑𒋀 ᵃˡic-šeš عِرْقْسوس ᵃˡʕirgsūs licorice  
+𒄑 •IRC / •IRG? ^^ birch  
 
 
-𒀭𒁹𒀭 [[street]] visually tree crowns / milky way 𒋻 callaˣ ≈ galaxis  @ [[cosmos]] 
+𒀭𒁹𒀭 [[street]] visually tree crowns / milky way 𒋻 callaˣ ≈ galaxis  @ [[cosmos]]  
 
-夲 tao1 本 ben3 木 mù	 木树	mushù 
+夲 tao1 本 ben3 木 mù	 木树	mushù  
 

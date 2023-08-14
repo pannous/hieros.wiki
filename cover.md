@@ -1,16 +1,16 @@
 *cover* is a [Eurasian](PIE) super root  
 
-𓎡 𓄿 𓊪 𓄿 𓊪 𓇮 | cover | חפז châpha  կափարիչ kapʿaričʿ խուփ xupʿ καπάκι kapáki капак kapak  хавтас xavtas
-𓎡 𓄿 𓊪 𓏏 𓆳 covered  < καλύπτω kalúptō 
-𓍿 𓊪 𓎛 𓏏 𓉐 cavern | cyphert covert @ Cyperus cave
+𓎡 𓄿 𓊪 𓄿 𓊪 𓇮 | cover | חפז châpha  կափարիչ kapʿaričʿ խուփ xupʿ καπάκι kapáki капак kapak  хавтас xavtas  
+𓎡 𓄿 𓊪 𓏏 𓆳 covered  < καλύπτω kalúptō  
+𓍿 𓊪 𓎛 𓏏 𓉐 cavern | cyphert covert @ Cyperus cave  
 
-𓐍 𓆑 𓅱 Khufu cover guard "Protector" <> 𓎸 𓃝 Khnum 
+𓐍 𓆑 𓅱 Khufu cover guard "Protector" ⇔ 𓎸 𓃝 Khnum  
 
-𓌲 𒅗𒁀𒁍 ka-ba-bu kababuʳ "shield" 𓂚
+𓌲 𒅗𒁀𒁍 ka-ba-bu kababuʳ "shield" 𓂚  
 
-𒋙 šú [[super]] > cover
+𒋙 šú [[super]] > cover  
 
-𓇋 𓎼 𓊪 𓇲 | overcast, cloud cover | a'gopher 𓎼 𓊪 𓇲 cover
+𓇋 𓎼 𓊪 𓇲 | overcast, cloud cover | a'gopher 𓎼 𓊪 𓇲 cover  
 
 cover in english and semitic languages are almost the same word, either very old cognates or a loan word.  
 However the semitic branch is much broader and at its center is the word  
@@ -29,7 +29,7 @@ Altaic: k[ā]p'á to cover, sack: Tung. *kup-; Mong. *kab-t-; Turk. *Kāp; Jpn. 
 𓎛 𓃀 𓋴 𓋳 𓁶 𓏤 | cover the head|  
 𓎛 𓃀 𓋴 𓋳 𓁷 𓏤 | be inaccessible to pleas (cover the face)|  
 𓎛 𓃀 𓋴 𓏏 𓅱 | cloth|covas ⇔ chevans  חפף kâphâ : COVER ++ I18N ENDE SEM  
-𓎛 𓃀 𓋴 𓏏 𓅱  |  Herbst™| harvest cover καλύπτω kalúptō 
+𓎛 𓃀 𓋴 𓏏 𓅱  |  Herbst™| harvest cover καλύπτω kalúptō  
 𓎛 𓃀 𓋴 𓏲 𓋳 𓏥 𓏤 | deception ?|  
 
 𓎡 𓄿 𓊪 𓏏 𓆳 | covers|copheth ++ ⇔ Kappen  
@@ -62,17 +62,17 @@ meaning high(est) head:cephal over above.
 
 Schatz < Schutz < Schultz < Schildh 𐍃𐌺𐌹𐌻𐌳𐌿𐍃 s'gilde  s'keyt  < sCOVERT > shed Halde Schale shell hall  
 
-𒄭𒇲	HI.la₂ [[cover]] (with hides) 	
-𒄭𒇲	HI.la₂ heil- < καλύπτω kalúptō <> occulō	
+𒄭𒇲	HI.la₂ [[cover]] (with hides)  
+𒄭𒇲	HI.la₂ heil- < καλύπτω kalúptō ⇔ occulō  
 
 
-𓎛 𓃀 𓋴 𓋳 ma.hrbst "covering" <>
-𓏱 morbid <> Mureybet مريبط 'covered'
+𓎛 𓃀 𓋴 𓋳 ma.hrbst "covering" ⇔  
+𓏱 morbid ⇔ Mureybet مريبط 'covered'  
 
 
-𓊏 𓊪 𓇹 | palm (of hand) | •çaph каф כַּף كَفّ *kapp kaf kikofi כַּפִּית kapit “teaspoon”
-𓊏 𓊪 𓇹 | palm (of hand) | ափ ᶴapʿ 𐌻𐍉𐍆𐌰 手 shǒu-palm ຝ່າ fā  хъат qxat Hand Kappe Kuppel cover
-𓊏 𓊪 𓏏 𓉐 | chapel | chapter (Domkapitel)
-𓊏 𓊪 𓏏 𓉐 | chamber, bedroom | 󴇷 •chambed
-𓊏 𓊪 𓏏 𓉐 | summer-house |
+𓊏 𓊪 𓇹 | palm (of hand) | •çaph каф כַּף كَفّ *kapp kaf kikofi כַּפִּית kapit “teaspoon”  
+𓊏 𓊪 𓇹 | palm (of hand) | ափ ᶴapʿ 𐌻𐍉𐍆𐌰 手 shǒu-palm ຝ່າ fā  хъат qxat Hand Kappe Kuppel cover  
+𓊏 𓊪 𓏏 𓉐 | chapel | chapter (Domkapitel)  
+𓊏 𓊪 𓏏 𓉐 | chamber, bedroom | 󴇷 •chambed  
+𓊏 𓊪 𓏏 𓉐 | summer-house |  
 
