@@ -53,7 +53,7 @@ BAR7    𒉈
 BARA2   𒁈  
 BARGI   𒌐  
 
-# 𓃢 𓃧 𓃨 𒁇𒁀𒊒 	bar-ba-ru > vargh > wolf ⇔ [[bright]]  
+# 𓃢 𓃧 𓃨 𒁇𒁀𒊒 	bar-ba-ru > vargh > wolf ⇔ [[bright]]
 
 𓃧 #wpj [[wolf]]  
 𓃨 #wpj-wꜣwt 𓌈𓃧 white wolf ⇔ *wĺ̥kʷos lykos  
