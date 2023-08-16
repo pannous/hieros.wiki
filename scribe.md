@@ -41,3 +41,6 @@ recorded on this inscribed object
 
 
 𒂟 ZÁLAG ≈ zirati "forces" zabi •zʳabi™ •serbi serfs conscripts ERIN.mes armies ≈ 𒁕 ≈ 𒀸𒐺𒈫 
+
+𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scrape]] <> [[bring]]
+𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]

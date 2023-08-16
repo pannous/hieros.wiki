@@ -36,7 +36,7 @@ neuter 		| male 				| female 			| collective / comment
 𐘒 goat 		| 𐘔 bock 			| 𐘓 she-goat 		| capre 𐚾 𐘔𐙂 KUᵖʳ פר 𐛯  ( 𐘤 ≈ 𐙂 KU ⚠ )  𐠄 Uʷ ewe
 𐀥 qi/we⋍ovis|𐂇 ram/bock | 𐂆 ewe  				| 𐀥 qiᵖ ≈ sheep  •qawe ≈ Schafe 𔒊 
 𐘏 QIᵖ sheep |𐘑 ram/bock | 𐚽/𐘐 ewe			| 𐘏 QI ⋍ 𐘕 cattle 𐘏 QIᵖ ⇔ capre  
-𐀘 mu:Muh 	| 𐂍 BA:bull		| 𐂌 cow 				| 𐀕 me ox 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ mäh?  𐂍 beef  
+𐀘 mu:Muh 	| 𐂍 BA:bull		| 𐂌 cow 				| 𐀕 me ox 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ 𔒁 𔑾 Minotaur mäh?  𐂍 beef  
 𐘕 MU:Rind	| 𐘖 amar bull	| 𐘕𐘘 MuhKuh 		| 𐘋 ME 𐛊 𐛋 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ Menge 𐛋 𐛖 cattle (𐘸 KI)  𐘕𐘘 SI ≠ Stier  
 
 𐀘 mu móskhos 𐂍 ‘young bull / calf’ Arm. mozi ‘calf’

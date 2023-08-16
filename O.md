@@ -1,5 +1,7 @@
 [𓂝](𓂝)  
 
+[[𓏌]] …'o'… of < orb / von < ᶠurn
+
 O ≠ 𐤏 ס Solar Hel division as eary as 𒄭 ḫiˡ vs 𒄭 ŠAR₂ 
 
 𒉌 ṣal > ˢέλαιο о́лио ólio ˢoil < ṣal

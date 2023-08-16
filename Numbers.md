@@ -4,13 +4,14 @@ NUMBERS
 2 𓏮 𓏭 𓏻  
 3 𓏥 𓏦 𓏧 𓏨  𓏩 𓏪  𓏫  𓏬  
 
-Z15X1  
+Orders (⁰) ¹ ² ³ ⁴ ⁵ ⁶ ⁷
 𓏺 𓏻 𓏼 𓏽 𓏾 𓏿 𓐀 𓐁 𓐂 𓐃 1…9 𓐄 𓐅 𓐆 𓐇 𓐈 𓐉 𓐊 𓐋 𓐌  
 𓎆 𓎇 𓎈 𓎉 𓎊 𓎋 𓎌 𓎍 𓎎 10…90 𓎏 𓎐 𓎑 𓎒  
 𓏲
-𓆼⚸
-𓂭
-𓁨
+𓆼 ⚸
+𓂭 
+𓆐 
+𓁨 highest
 
 𓂋𔖱 fractions 1/r 󳝧 ⅟ 𓂋𓏻 ½ 𓂋𓏼 ⅓ 𓂋𓏽 ¼ 𓂋𓎆 1/10 … 󳚤 ⅔ 󳚧 ¾  󳚣 … 󳚥 ? 󳚦 󳚩 󳚨 ½ᵏ!  
 
@@ -35,13 +36,14 @@ AEGEAN :
 
 𒆰 NUMUN member ⇔ [[numbers]]  
 
-10⁰ = 𐄇 ≈ 𓏤  
-10¹ = 𐄐 ≈ 𓏏  
-10² = 𐄙 ≈ 𓏲  
-10³ = 𐄢 ≈ 𓊖 ≈ kilo 𓆼  
-10⁴ = 𐄫 ≈ point® ≈ 𓂭  
-10⁵ = ? ≈ 𒍽 LAK ?  
-10⁶ = 𓁨 ϩⲁϩ hah #ḥḥ hoch 𓎛𓄿𓁨 ḫa® 𓋴 𓂋 𓃱 𒁍 SÍR siôr 𓋴 𓇋 𓎛 𓃶 ⇔ līm  
+Order | base
+1 | 10⁰ = 𐄇 ≈ 𓏤  
+2 | 10¹ = 𐄐 ≈ 𓏏  
+3 | 10² = 𐄙 ≈ 𓏲  
+4 | 10³ = 𐄢 ≈ 𓊖 ≈ kilo 𓆼  
+5 | 10⁴ = 𐄫 ≈ point® ≈ 𓂭  
+6 | 10⁵ = ? ≈ 𒍽 LAK ?  
+7 | 10⁶ = 𓁨 ϩⲁϩ hah #ḥḥ hoch 𓎛𓄿𓁨 ḫa® 𓋴 𓂋 𓃱 𒁍 SÍR siôr 𓋴 𓇋 𓎛 𓃶 ⇔ līm  
 
 
 Proto-Cuneiform numbers / Elamite numbers not part of unicode yet  
@@ -430,6 +432,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 1000 𓆼 xilia KILO 𓆼calla #kha 千 1.000 qiān 𓐍𓆼𓄿𓅱     kHazar@Armenian saHasra@Sanskrit   ! vs milia!  Ϣⲟ@Coptic  
 1000 (FRüh)Tow-Zehn 𓍢x𓎆=𓆼  (Tow-cien-tent-oan-nuacht 1111.0 vs 1001 nights)  
 1000 līmi @ Akkad  mille@Ro Lilie𓆼 ⇔ limes   (k?)alif@Arab,Beja xilili@GR lily=sosan. Susan Tausend viel wie Sand?  
+1000 mire 𓁹 ≈ ↀ mille in old Roman
 10000 𓆓𓃀𓂝𓂭  Dba tba@copt Tva tau? egal  
 10000 ešer-līmi @ Akkad xiliami@Gr/Ro  exa-līmi   LTR!!  
 10000 𒍽 LAK horses ʰešer-līmi @ Akkad  
@@ -480,11 +483,11 @@ Orders of magniture:
 𓄤	0: never cut?? head:[empty]hand  𓄤𓂋𓅱 herzeru/zHerow zero = base  
 𓏤	1.zeh 𓏺  einzeln Z1    1st order	甲 jiǎ  子 zǐ(ffer)  
 𓎆	10 Zehn (tent 𓎆 V20)   2nd order  𓎆𓎆𓎆𓎆𓎆     60 shittiyn shit-teen'	𐎌𐎌𐎌iym sixty / three score  
-𓍢	100 Hun3rd/Hun'tau 𓍢 𓅱 𓃡 ☑ 3rd order 𓊃 centipede cien : hund hantel 巴 百 bǎi 𓐍𓂸𓏏kent=3!!  
+𓍢	100 Hun3rd/Hun'tau 𓍢 𓅱 𓃡 ☑ 3rd order 𓊃 centipede cien : hund hecto- hantel 巴 百 bǎi 𓐍𓂸𓏏kent=3!!  
 𓆼	1.000 4ᵗʰTow-Zehn (𓍢𓎆)  ♀  早 zǎo ꜩau-cent giant 千 qiān CHIA? 𓆼 1.000 Kilo 千 1.000 qiān 𓐍𓆼𓄿𓅱  
 𓂭 10.000 5ᵗʰ pen pent pointer ≈ 万 Wanne = WAN 万! 𓆼𓄿 𓆼𓅱𓎸  'Myriade' 10000 𓆼 1000  ⇔ 万 wandern 𓆓𓃀𓂝𓂭  span 万 wàn  
 𓂭	10.000 D50  𓂭 point   'zig' pHan=> 万 wàn =10.000 王 wuáng  戊 wù  5th order Myriade µ  
-𓆐	100.000 6th order   (S)hequa  I8   𓆐  I7   𓆏   Heqat frog goddess  巳 sì  己 jǐ  
+𓆐	100.000 6th order (S)hequa  I8   𓆐  I7  𓎛 𓀜 𓆏   Heqat frog goddess  巳 sì  己 jǐ 𒅊 ᴴIGI 𒍽 LAK 
 𓁨	1.000.000 7th order Hohei(TR?) Hauhet #HH (hoch,high,die Höhe) C11 𓁨  Mil-IAN ♀  百万=Million 100.Myriaden 1000.Gods  
 ```  
 Myriade µ Mile-Horden => Sha Ш  山 shān Scheich   nomen Nummero # Un.ge.Ziffert 𓆣 1/re-ziphrok  

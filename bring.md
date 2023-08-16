@@ -1,6 +1,8 @@
 𓈞 ⋍ 𓈟 Brunn ⇔  
 𓏎 𓈖 მოიტანს mɔitˀɑns 𐌼𐌰𐌹𐌸𐌼𐍃 mizdan @ Goth (Mitgift) mit.don  ta med ⇔ [[mission]] ⇔ getirmek นำ nam ⇔ [[nehm]]  
 
+
+
 [[𒉈]] bil ≈ 𒉋 BIR₉ in 𒌑𒉈𒌋𒉌 ú-bil-u-ni über-bringen
 
 [[𒁺]] [[Take]] [[Duce]] : [[bring]]  
@@ -15,6 +17,16 @@
 𒋢𒊒 	su-ru | bring | > sjell ጣለ ṭalä (mit)teilen 带来 dàilái جَلَبَ jalaba
 𒋢𒊒 	su-ru | bring | <> φέρω (s)phérō port
 𒋢𒊒 	su-ru | bring | <> thoir@Gaelic <> getirmek
+𒋢𒊒 	suᵏruᵛ | bring | 𓋴 𓐍 𓊪 𓂻
 
 
 [[eigen]]  
+
+
+𓌬 | conduct
+𓎁 𓀜 | conduct
+𓊄 𓃀 𓏮 𓂻 | conduct (to), spend, send, go, travel, attain, watch over, pass (time), attain (good repute), approach | 
+𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]
+𓋴 𓐍 𓂋 𓏜 | plan, counsel, determination, governance, conduct | [[scrape]] ?
+𓋴 𓌫 𓅓 𓏛 𓏥 | guidance, procedure, conduct, business | 
+𓋴 𓈙 𓌬 | conduct | 

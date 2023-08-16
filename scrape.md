@@ -46,3 +46,6 @@ scrape away
 
 𒆪𒊓𒁍 	ku-sa-pu  
 𒆪𒊓𒁍 	crumb, scrap  
+
+𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scribe]] <> [[bring]]
+𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]

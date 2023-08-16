@@ -8,10 +8,10 @@ Whether these annotations were contemporary and informed or later guesses, the r
 
 Interestingly numerals in the various derivatives of Brahmi scripts (in 5½ out of 7 cases) show a remarkable resemblance to Voynich numbers :  
 
-1 ≈ 'o' ౧ ၁  
+1 ≈ 𑇑 ౧ ၁  
 2 ≈ २  
-3 ≈ '9' ≈ ၃  
-4 ≈ 'ˢ' ≈ ၄     II. 'ᶜ' ≈ ༤  
+3 ≈ '9' ≈ ৩ ≈ ၃  
+4 ≈ ၄    II. 'ᶜ' ≈ ༤  
 5 ≈ '𓎆' ≈ 𑁖 ≈ ༥  II. 'ᵓ' ٥ @ arabic  
 6 ≈ 'ꠉ' ≈ ೬ ?  
 7 ≈ ౭  
@@ -21,16 +21,20 @@ While no extant Brahmi derived script matches the numerals perfectly, Myanmar wi
 
 Brahmi 		|Telugu | Myanmar| Other  
 ------------|-------|--------|---------------  
-𑁒 ONE 		| ౧		| ၁  	 |  
+𑁒 ONE 		| ౧		| ၁  	 | 𑇑 Sharada 
 𑁓 TWO 		| ౨ 	| ၂ 	 | २ Devanagari  
-𑁔 THREE 	| ౩ 		| ၃ 	 |  
-𑁕 FOUR 		| ౪ 		| ၄ 	 | ༤ Tibetan  
-𑁖 FIVE 		| ౫ 	| ၅ 	 | 𑁖 Brahmi  
-𑁗 SIX 		| ౬ 		| ၆ 	 | ೬ Kannada  
+𑁔 THREE 	| ౩ 		| ၃ 	 | ৩ Bengali 
+𑁕 FOUR 		| ౪ 		| ၄ 	 | ༤ Tibetan S Bengali Burmese
+𑁖 FIVE 		| ౫ 	| ၅ 	 | 𑁖 Brahmi Bengali ৫ ≈ c Sindhi ५ Nepali-Marathi-Gurkhali 
+𑁗 SIX 		| ౬ 		| ၆ 	 | ೬ Kannada early form! 300BC-700CE Andraha … Nepali 12th CE 
 𑁘 SEVEN 		| ౭ 		| ၇ 	 |  
 𑁙 EIGHT 	| ౮ 		| ၈ 	 |  
 𑁚 NINE 		| ౯  
 𑁛 TEN  
+
+For more matches see Georges Ifrah "The Universal History of Numbers" p.368… 
+
+Even though ೬ is the best extant match for Voynich '6', φ forms were widespread in the first millennium AD.
 
 Note that the series does [not repeat predictably after 5](https://github.com/pannous/hieros/assets/516118/18b5530b-5648-4fd5-a2f6-478bb1f06031)  
 

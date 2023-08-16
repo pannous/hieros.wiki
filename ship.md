@@ -74,3 +74,6 @@ connecting two forms:
 𒋳 sub₆ σκεπάζω skepázo "coat" @ [[ship]] ?
 𒋳 sub₆ cobrir cover "coat"
 𒋳 sub₆ [[super]] complete, perfect
+
+𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]
+𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scrape]] <> [[bring]]

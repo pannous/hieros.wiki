@@ -185,7 +185,7 @@ Sorted:
 󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𔓀 wá/wí ⋍ εὐ "good" 𔓀 wà wasp 𔓀 𔓁 𔓖 wà/wì/bè bee •bono⋍Biene  
 󲊗 󲂃 󲄃 󲄂 󲇢 󲂄 󲉙 󲉇 | 𐀕 ME mélitta mélissa miel 𓆤 󲂄 󲂃 宓 mì 必 bì bee 𔓀 •beetle ⋍ 𔓁 Wabe?  
 󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI fly 󲄄 ⇔ 󲄴  
-󲂂 󲏊 󲋜 󲋞 󲏶 |  spider  
+󲂂 󲏊 󲋜 󲋞 󲏶 | 🕷	🕸	 spider ἀράχνη arákhnē 𓎛 𓏠 𓈖  
 󲏯 󲏰 󲌿 󲍀  󲌻 󲌼 󲎦 󲉝 | 𓆫 scorpion  
 󲏸 󲎠 󲎡  󲄲 󲋼 󲋾 | moth  
 󲎘 󲋀 󲁲 󲍲 󲌘 󲊨 󲁳 󲏃 󲌪 󲌫 | 𐙁 MA 󲍲 mao 猫 maō 𓏇𓇋𓅱𓃠 miuw  

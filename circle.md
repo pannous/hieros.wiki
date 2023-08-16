@@ -14,7 +14,7 @@
 
 [[𓃉]] [[𓋪]] [[𓐍]] [[𓍶]] [[𓊖]] [[𓏖]] [[𓏗]] [[𓇵]]  
 
-𓂂 qurt 𓈎 𓂋 𓏏 𓂂 carved cavity 𒋛 𒇂 𒇄  
+𓂂 qurt 𓈎 𓂋 𓏏 𓂂 carved cavity 𒋛 𒇂 𒇄 see [[fruit]]
 
 𓃉 𓋪 ⲕⲣⲓⲕⲟⲥ κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos, “ring” (ri/ri swap)  
 𓃉 𓋪 Kreis *(s)ker- “to bend, turn” *ᵏwreyt- “to turn” ⇔ [[wend]] [[bend]]  
