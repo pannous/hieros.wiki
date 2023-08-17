@@ -2,14 +2,6 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Ugaritic-alphabet-chart.svg/1104px-Ugaritic-alphabet-chart.svg.png)  
 
-In [[Numbers]] order:
-1 𐎀 𐤀
-2 𐎁 𐤁
-3 𐎂 𐤂 𐎃 
-4 𐎄 𐤃
-5 𐎅 𐤄 7
-… ?
-
 rearranged and slightly modified:  
 
 _|_|EG|__|NAME|modern|see|note s  

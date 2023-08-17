@@ -62,7 +62,7 @@ Linear-A sign list | Linear-B after devider  :
 𐚩 𐚫 𐚪 𐚨 𐃠 TRI 𐃦 tripod 𐀴 ti •tri Topf 𐀉 du drei vs 𐀢 𐁕 𐚄 𐃦  
 
 
-# Syllabic signs  
+# Syllabic signs
 ( appearing within proper words, but are often ommited in matrix ) :  
 
 𐝥 looks like wavy flag ≈ 𐊥 /r/ @ Carian  
@@ -92,7 +92,7 @@ Linear-A sign list | Linear-B after devider  :
 prefix and suffix signs are ignored since they may be [[determinant]]s  
 Other signs which do not appear within known words yet but fit the matrix nicely:  
 
-# suggested matches  
+# suggested matches
 
 Since the syllabic correspondence between Linear-A and [[Linear-B]] seems near perfect regardless of the underlying language of Linear-A (possibly some Luwian dialect?), the following resemblances are proposed:  
 
@@ -168,14 +168,22 @@ U+1076x 	𐝠 	𐝡 	𐝢 	𐝣 	𐝤 	𐝥 	𐝦 	𐝧
 𐚰  
 
 Refinements:  
+𐘉 ≈ H open 
+𐘇 longer shaft and curved blades 󲀹 󲀸 ☑
+𐄈 ≈ ¦ <> 𐄊!
+𐘥 ≈ 𒊑	𒀸 disconnects other lines, so 1+6 strokes 󳻄 󳻖 𓆣 vs 󲂂 󲏊 󲋜 󲋞 󲏶 🕷
+𐘭 ≈ 𓂾 with dot (knee) in middle
 𐙗 ≈ 𐂒 CYP cyperus looks much like the Linear-B form 𐂒 not 𐙗 similar to 𐀗  
 𐙭 ≈ 𓄡 / 𓏇 180° with two strikes and line below  
-𐙀 ≈ 𓄡 / 𓏇 180° with two strikes and line below  
+𐙀 ≈ 𓄡 / 𓏇 180° with two strikes and line below
+𐙋 ≈ 󲆆 󲉥 …  in https://lineara.xyz/charts/ even though we have 𐙋 ≈ 󲇖 󲄓 󲄕 … in [[Cretan]] split?
 𐙊 •NY •NÆ 𐀙 NA 𒉌 ni ligature 𐀙 二𐘞 ni.SA 𐙊 二𐘙 ni.re 二𐘤 ni•ku nike  
 𐘿 QE 𐀤 qe  
-𐘃 TE often looks like 𐀳 te ⇔ three 𐂷		tree  
+𐘃 TE mostly looks like 𐀳 te ⇔ three 𐂷		tree  
 𐘣 and 𐙓 often look alike  
 𐘢 ≈ 𐘣 ?  
+𐙜 ≈ 𓏐 always! vs 𐘸 vs 𐘹
+𐝕 ≈ 𐝆 𐝃 ☑ 
 𐚫 ≈ 𓇶 ?  
 𐙩 often 90° rotated  
 𐘅 often three dots  
@@ -184,12 +192,15 @@ Refinements:
 𐛥 ≈	𐛦 probably identical  
 𐙗 looks like 𐙨 𐚈  
 𐚈 looks like 𐙗 𐜙 	𐜚 𐜛 	𐙨 	𐝦 𐝧 𐚘 𐚈  
-𐘻 = 𐚋 looks very different, like 𓂠 ≈ 𓂟 [[manu]] vs 𐘻 ≠ 𐘼	𐝥𐚋 = 𐝥𐘻 ☑  
 𐙕 •RI mostly looks like a wavy flag S|  
 𐙁 MA 󲍲 mao 猫 maō 𓏇𓇋𓅱𓃠 miuw mostly looks like a face with ears ☺ or exactly like 𐙬 reverse ⇔ 𐙮 𐙔  
-
-
-𐙂 KU 𐀓 ku ≈ 𐙙𐙤 mostly looks like rotated 𐘈 𐘙 𐘤 that is like 𓌕𓐮 bow & arrow 𐙂 sometimes 𐘈 𐘙 𐘤 upside down!!  
+𐙁 MA ≈ 𓃾 with two eyes! 𐙁 MA ≈ 𔑾 𔒀 mu 𐙁 MA ≈ 𔒃 
+𐘱 evenly spaced
+𐘻 ≈ 𐚋 looks very different, like 𓂠 ≈ 𓂟 [[manu]] vs 𐘻 ≠ 𐘼	𐝥𐚋 = 𐝥𐘻 ☑  
+𐘻 has 2 clear incisions, similar to 𐀮 without arm, looks like paw in https://lineara.xyz/charts/
+𐘈 ≈ 𐀮 has 4 fingers and thumb! vs 𐘚
+𐘬 circular head and sometimes π legs
+𐙂 KU 𐀓 ku ≈ 𐙙𐙤 mostly looks like rotated 𐘈 𐘙 𐘤 ≈ like 𓌕𓐮 bow & arrow 𐙂 sometimes 𐘈 𐘙 𐘤 upside down!!  
 𐙂 KU is probably equivalent to 𐘤 in [[gender]] ligatures vs 𐘂 PA  
 𐙂 KU 𐙙𐙤 ∑𐙤 sometimes looks like [[swallow]] with extra feet  
 𐘏 𐘑 𐚽 𐘐 see [[gender]]  
@@ -214,12 +225,12 @@ AEGEAN Numbers:
 
 Numbers  
 
-# Cretian  
+# Cretian
 󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡  
 󲆢 󲆣 󲈲 󲀵 󲀶 󲈸 󲈪 󲈫 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱 󲆛 󲆜 󲆞  
 󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴  󲈭 󲉷 󲆥 󲈾 󲈿 󲊃 󲊄 󲊂  
 
-# Fractions 𓂋 󳚢 󳚣 󳚤 󳚥 󳚦 󳚧 󳚨 󳚩 󳝧 󲀊  
+# Fractions 𓂋 󳚢 󳚣 󳚤 󳚥 󳚦 󳚧 󳚨 󳚩 󳝧 󲀊
 ⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞  
 
 𐝐  𐝃 𐙽 𐘭 𐝅 in 𐛴 𐛵 𐛶  
@@ -231,7 +242,7 @@ _ 1/3  ?
 𐝅 1/7 ?  󲆥 󲈾 󲈿  
 𐝄 1/8  󲀵 󲀶 󲈲 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱  
 𐝇 1/16  
-𐝕 3/4 ( 1/2 + 1/4 ☑ )  
+𐝕 3/4 ( 𐝆 + 𐝃 1/2 + 1/4 ☑ )  
 𐝃𐝄 ³⁄₈ ( 1/4 + 1/8 ☑)	󲆴 󲆵 󲆶 󲆷 󲈻 󲈳 󲈴 󲈭 󲉷  
 𐝁𐝁 𐝍 ?  
 𐝑  
@@ -265,7 +276,7 @@ On the other hand:
 𐛮 𐙉𐘐 ⇔ 𐘏 𐘑 𐚽 sheep rations?  
 
 
-# Gender  
+# Gender
 𐀥 qi ⋍ 𐘏 QI similar series in Linear B/A orthography  
 𐁒  
 𐘏 𐘑 𐚽 𐘐 see [[gender]]  
@@ -275,7 +286,7 @@ On the other hand:
 𐘖 amar bull 𐘋  ME mäh mun 𒊩 feminine  
 
 
-# Ligatures  
+# Ligatures
 𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴 | 𐘡 𐙛 𐘠𐘂  
 𐘑 𐘏𐘂 qi.pa [[capre]] bull ram  
 𐚽 𐘏𐘤 qi•cow [[capre]] cow ewe  
@@ -504,7 +515,7 @@ Prefix
 𐘆 DI 𐚸 town circle?  
 𐚞 Pan 𐂚 band? 𐘜 PU ? 𐘪  
 
-# Special  
+# Special
 𐘜 𐘪 𐁕 ⇔ 𐁆	PU2 phish ⋍ Ψ ψ psi  
 
 𐚄 𔔓 	kī₄ court of cobra 𐚄 𓆑 𔔓 𓆓𓆕𓆔𓆘𓇴  
@@ -512,7 +523,7 @@ Prefix
 
 𐘹 TU 𐠮 te 𐂎 ? 𐚙 𐙯 𐘢 𐙊 𐙉 𐘤 𐙭 𐙹 𐚅 𐚇 ?  
 
-# Signs explained  
+# Signs explained
 𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]  
 𐛣  𐙁𐙁 MA.MA  
 𐛢  𐙁𐘘  MA.RU *580  
@@ -520,7 +531,7 @@ Prefix
 
 𐘸 KI 𐀑 ki 𐘍·𐚠 ⇔ 𓋹 𓈖 𓐍  𐘹 TU  
 
-# Speculation  
+# Speculation
 𐘱𐘞 		JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
 
 𐘁 𐘂 𐘃 𐘄 𐘅 	𐘆 𐘇 𐘈 𐘉 𐘊 𐘋 𐘌 𐘍 𐘎 𐙫  
