@@ -98,6 +98,13 @@ emergent =>
 
 𓌸𓂋 Amur 𒌋𒌋 Menes ?  
 
+# King ≈ Priest
+𓍛 ḥm hammer ⇔ 𓍋 #mer  
+𓍛 kómer כֹּמֶר "priest"  
+𓍛 Kahn ካህን kahn ࡊࡀࡄࡍࡀ kahna כָּהֲנָא kāhănā כֹּהֵן kōhḗn Cohen kuhani כהן kohen 𐤊𐤄𐤍 khn 𐎋𐎅𐎐 khn "priest"
+𓍛 Kahn kunigas ຄຸນພໍ່ khun phǭ king-priest ᚴᚢᚾᚢᚴᛁ kunuki
+𓍛 ϩⲟⲛⲧ hontʳ 𓊹 𓍛 •ḥm-ntr 𒂗 ENᵗ ᴴENᵗ •[[hand]] "priest" chant <> song
+
 # [[𓇗]] barley ⇔ basileús ?
 
 𓇡 [[𓇗]] | barley | •šamīr > Emmer 𓇣  

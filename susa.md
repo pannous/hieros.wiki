@@ -38,6 +38,8 @@ Puzur-Šušina(k) Ensi of Susa,  šagin of Elam"
  šu-ši-na  
  šu-š-na  
 
+𒀀𒅆𒂞	er₂šeš₄	Heul Suse "weep(er)"
+
 # Susa known as Royal City
 Famous emblem : 𐇵 Lotus flower / Royal Rosette  
 

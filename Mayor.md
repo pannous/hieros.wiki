@@ -1,12 +1,12 @@
-# vizier  
+# vizier
 𓁹  
 𓌵 𓁹  
 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | mirati  
 
-# Mayor Mark  
+# Mayor Mark
 ܡܪܝܐ  māryā "Lord" ≈ Mark ≈ [[malik]] [[king]]  
 
-𓅓 𓂋 | overseer | mayor major mayer ⇔ admire mire miracle 𓁹 𓌵  
+𓅓 𓂋 | overseer | mayor major mayer მმართველი mmartveli ⇔ admire mire miracle 𓁹 𓌵  
 
 𜎦𜒇𜑊𜏳 Menir “king” ⇔ 𓋊 [[Min]]  
 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”   ( 𓋊 Menes 𓋉 Khmin 𓃝 Khmun )  

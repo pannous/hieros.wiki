@@ -1,7 +1,19 @@
 # Kerker ⇔ [[kur]] court [[wanderwort]]
 
+# prison
 Kerker carcer कारागार kārāgār ከርቼሌ kärčele כֶּלֶא kéle geôle cárcel karabus ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia εἱρκτή ᶜheirktḗ סֹהַר sóhar  
-cárcere কারাগার karagar کاراگار kārāgār  சிறை ciṟai சிறைச்சாலை ciṟaiccālai chirona ⇔ Keller Kuhle  
+cárcere carcere কারাগার karagar کاراگار kārāgār  சிறை ciṟai சிறைச்சாலை ciṟaiccālai chirona 
+ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia εἱρκτή heirktḗ кара-бажың kara-bajıñ
+
+# prison ≈ cell
+כֶּלֶא kéle جېل ǰel جېلخانه ǰelxāná
+⇔ cellar Keller Kuhle  
+
+# prison ≈ tower
+төрмә törmä тӱрме türme tàmnica Turm "prison"
+
+# prison : bind
+բանտ bant बन्दीघर bandīghar "Bucht"
 
 𒈪𒈪	kukku₂ 	Kerker	"dark places" <> cellar 
 
@@ -55,8 +67,11 @@ Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤
 ⇔ criminal  
 𓐍 𓈖 𓂋 𓇋 𓍕 𓅪 |  criminal , prisoner | Gauner գողանալ	ɡɔʁɑnɑl ganove  
 
-⇔ prison √prehension •parazen :  
+# prison √prehension •parazen :
 𓄚 𓈖 𓏏 𓉐 "center" زندان zendân зандана zandana سِجِن sijin zindan Sündenturm  
+𓄚 𓈖 𓏏 𓉐 Knast "prison"
+𓄚 𓈖 𓏏 𓉐 زندان zendân "prison" <> سِجِن  síjen
+𒂍𒉆𒀵 … ward guard 
 
 
 𒉆𒋼𒀀𒆤	nam-kar-kid	ˢʸnamkarkid	prostitution 	

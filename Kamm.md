@@ -1,3 +1,4 @@
+[[𓍛]] ḥm
 [[𓆎]] Kamm comb  
 [[𓏠]] kam "stone"  
 𓊌 ⋍ 𓈙 ⋍ 𓏠 Kamin ка́мінь káminʹ ка́мень kámjen akmiņs akmens maen mein @ Breton Mauern "stone"  

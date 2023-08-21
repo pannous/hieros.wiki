@@ -1,5 +1,6 @@
 [[𓂸]] פִּין pin 
 [[𓂺]] Sperma semen essence  
+[[𓍛]] ḥm hammer ?
 𔑰 de donkey < 𔑯𔑱𔑲 te tête ⇔ dick  
 
 𒈬 MUˡ male <>

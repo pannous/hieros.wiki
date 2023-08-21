@@ -4,6 +4,7 @@
 [[𒂇]] mir 𒁹𒐺𒋙𒋙 ≈ 𒁹𒐺𒈫 ≈ 𒐈𒐺𒁹 [[𒂆]]
 [[𒂈]] MIR šešig = yoke | mir (mer) [347x] = north 
 [[𐘱]] @ Mars 𐀀𐀩𐘱 	ᵐa-re-ja Mars	αρεία	Άρης	divine epithet
+𓅓 𓂋 mayor მმართველი mmartveli
 
 𓁹 𓂋 𓄿 mira <> 
 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | μάτια mátia mirati [[2]] [[moyer]] !

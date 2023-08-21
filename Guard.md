@@ -133,3 +133,5 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 𒀀𒌅	a-tu	doorkeeper?	a priest or cultic functionary 	ward a'guard  
 
 𒃥	GA₂×ŠE #qarītu guard  storeroom	#usi	 GA·ŠE ᵍusi casa ᡥᠠᡧᠠ haša "storeroom" <> haus chânyi 储藏室 chǔcángshì 
+
+𒂗 ᵇensi 𓆤 Bonze 𒉺𒋼𒋛𒃻 Patesi ≈ [[puzur]] 𓆥 Potentat  ⲡⲁⲅⲁⲣⲭⲟⲥ pagarkhos ⲉⲡⲁⲣⲭⲟⲥ eparkhos

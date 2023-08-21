@@ -2,6 +2,8 @@
 
 [[𓏠]] main remain 𓏠 𓈖 𓏛  per**man**ent permanência permanent  
 
+[[𒂗]] EN
+
 𒈪𒉡𒌋 me-nu-u remain, keep
 
 𓏠 𓈖 𓏛||remain|'main  gemein?  

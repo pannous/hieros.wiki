@@ -1,10 +1,12 @@
 see, sea, look, lake  
 
-
 𒈾 𒈲 	| see, look | na-zir  ( vs 𒂔 zir ?)
 𒈾 𒋫 𒇻 	  | see, look | na-ṭa-raᵐ naṭara  
 𓈖 𓍇 𓏌 𓁹  | see, look | na-adze-urn nadzurⁿ  نَظَرَ naẓara < [mandzar]  
 𓈖 𓍯 𓄿 𓁺 | see, look | 𐌽𐌹𐌿𐌷𐍃𐌴𐌹 ?  
+
+𒂗𒉡𒌦𒀝	en-nu-uĝ₃ to guard, to watch
+𒂗𒉡𒂷;𒂗·𒉣;𒂗𒉡𒌦;𒂗𒉡𒂦;𒂗𒌦𒂷 Eunuch [[guard]]
 
 𐌽𐌹𐌿𐌷𐍃𐌴𐌹𐌽 nachsehen ansehen anäugen vinayen निगाह करना nigāh karnā  نگاه کردن negâh kardan  
 𐌱𐌹𐌽𐌹𐌿𐌷𐍃𐌾𐌰𐌽 benιuḫsɕen beneugsen ⋍ 𓈖 𓍇 𓏌 𓁹 benäugen beneigen abneigen abwägen  

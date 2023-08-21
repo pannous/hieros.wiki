@@ -45,3 +45,5 @@ kill 𒄄	gi₄	ki₂ kiˡˡ kill
 𓄡 𓂧 𓃀 𓌫 𓂡 | kill | ϧⲁⲧⲉ ⇔ قَتَلَ qatala قتل qtal ktill kill  
 
 𓋴 𓌳 𓄿 𓌪 𓅓 𓌪 𓂝 | kill, destroy  
+
+𓆼 𓄿 𓃀 𓃯 •Kilbo 𓂧 𓃀 𓃯 Chipo ḫꜣb hippo  

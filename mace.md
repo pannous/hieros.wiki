@@ -23,7 +23,7 @@ similar semantics with different phonetics
 𒅴 𒍠𒂵𒁇𒁇	eme-zag-ga-bar-bar	emezagabarbar	driveling  
 
 
-# machete  
+# machete
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  
 [𓌜](𓌜) scimitar sword ?  
 [[𓌳]] sickle  

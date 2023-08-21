@@ -19,7 +19,7 @@ Kante vs Carpe
 𓊏 𓊪 𓇹 | palm (of hand) | ափ ᶴapʿ 𐌻𐍉𐍆𐌰 手 shǒu-palm ຝ່າ fā  хъат qxat Hand Kappe  
 𓊏 𓊪 𓇹 | palm (of hand) | stapa-myo@Amazon  
 
-# Tatze  
+# Tatze
 
 𒋗 ⲧⲟⲧ tot ⲧⲱⲣⲓ tōri !? <<< "hand" ⇔ Tat [[do]] / Du 2nd pers. pl  
 
@@ -29,11 +29,11 @@ Kante vs Carpe
 
 𒋗 ϫⲓϫ čič >  
 
-# Geste  
+# Geste
 𒋗 his 𒄿𒅖𒊭𒊑𒅖 īssaris "hand" < PIE *ǵʰós-to- “hand” *ǵʰes   ⇔ እጅ ʾəǧ Tungi: гар gar  
 Somali: gacan Goschen *käci, from Proto-Finno-Ugric *käte. >  
 
-# Quaddel  
+# Quaddel
 𓎛 𓈖 𓂝 hannu < [[con]]  
 HAND hannu @ Hausa  
 HAND 汉汗 < KANTE > [[𒋗]] qātu 𒋡𒌅  qa-tu > get > ᵍyòud ㄡ又 > yad 𓂞 > 𐩺𐩵 yd 𐎊𐎄 yd  
@@ -45,7 +45,7 @@ HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त h
 𔐰 child Göre ⋍ 𓂧 χειρό  
 𔐱 child Kind ⋍ 𓂝 Kante  
 
-# Hand > End  
+# Hand > End
 𒋡𒌅  qa-tu | hand | Quaddel  
 𒋡𒌅  qaⁿtu | hand | ᴷHand Kante  
 𒋡𒌅  qaⁿtu | hand | ᴷHand Kante Hand > End!  
@@ -80,9 +80,10 @@ PUNCH [[5]] ㄆㄡ攵攴 𐍆𐍂𐌰𐌿𐌾𐌰 vs
 𓊢 ⋍ stand 𓋴𓊢𓂝 𓋴𓊣 ⇔ hand 𓂝𓏏  
 
 
-# Geste ⇔ Gast ⇔ ghost ?  
+# Geste ⇔ Gast ⇔ ghost ?
 PIE *ǵʰós-to- “hand”  
 हस्त hasta from Proto-Indo-Iranian *ȷ́ʰástas Doublet of हस्त (hast), a tatsama.  
 
-# ǵʰós-to ⇔ •to-gos dast ?  
+# ǵʰós-to ⇔ •to-gos dast ?
 
+𓍛 Kahn ካህን כֹּהֵן kōhḗn Cohenᵗ 𐎋𐎅𐎐 khn ϩⲟⲛⲧ hontʳ 𓊹 𓍛 •ḥm-ntr 𒂗 ENᵗ ᴴENᵗ •[[hand]] "priest"
