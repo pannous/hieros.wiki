@@ -13,6 +13,8 @@ surprisingly diversive words : old roots, not [[wanderword]]
 𓄚 𓈖 𓋳 σκηνή skēnḗ skins (tent) ⲥⲕⲉⲡⲏ 𓎃  
 𓄚 𓈖 𓋳 tent/Zelt tabernāculum tentōrium  
 
+𓍿 𓈖 𓆑 𓇋 𓇋 𓏏 𓋳 tent "sail" 𓊡 𓏲 #ṯꜣwⁿ <> 𓌢 𓈖 𓂉 scent  
+
 𓇋 𓌳 𓂝 𓅓 𓉐 •jalam ≈ 𒍝𒇴	za-lam zalam	𒍝𒇴𒃻 "tent"  
 𓇋 𓌳 𓂝 𓅓 𓉐 •ʿSIC.a.m ʿscama 𓄚 𓋳 σκανά skaná 𓄚 𓈖 𓋳 σκηνή skēnḗ σκηνή skiní "tent" ⇔ [[skin]]s [[𓌳]]  
 𓇋 𓌳 𓂝 𓅓 𓉐 •ʿSIC.am  sʿcama 𓄚 ≈ خيمة ḵēma "tent" ኀይመት ḫäymät Heimat Heime (tents) 𓄚 𓈖 𓋳 (𓈖 old mn)  

@@ -92,3 +92,8 @@ The extra '𓃀 𓏏' could also be a specific 'kind' of east wind, could belong
 𒉆 nam ≈ 𓈖  in  𒉆𒊑𒊑 nam.ri.ri 𓈖 𓂋 𓅱 𓅐 𓀝 :
 𒉆 •der •ter in  𒉆𒊑𒊑 terror ذُعْر ḏuʿr tmerr τρόμος trómos δεῖμα deîma אֵימָה eimá 𓅱 𓅐 𓀝
 𒉆 •ha ה in      𒉆𒊑𒊑 horror هَوْل hawl ὀρρωδία orrhōdía
+
+# complicated bound [[article]]
+𓈖 𓄓 𓋴 𓄻 [[la]]onge =  langue :  
+𓈖 𓄓 𓋴 𓄻 [[the]]onge = tongue :  
+𓊃 𓈖 𓎡 𓄓 Zunge (tongue) 𐍄𐌿𐌲𐌲𐍉  

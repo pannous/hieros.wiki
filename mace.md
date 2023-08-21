@@ -4,6 +4,7 @@
 
 [[𓍊]]𓅓𓆓𓏏 Metz Meißel 𓍐  木槌 mùchuí 
 [[𓍛]] 'Hermes' Meißel [[Mace]] мөчир möčir 
+[[𓍛]]  Ἑρμῆς 𒊩𒇬	emeš emezi (SAL+LAGAR)	priest <> en	
 [[𓍛]] Majesty (Machtsymbol)  
 [[𓌂]]𓅓𓏏 𓏥 Macht ⇔ [[Machete]]  
 [[𓌃]] mot / bat  
@@ -18,6 +19,9 @@ similar semantics with different phonetics
 [[𓌂]] [[𓇅]] [[𓍙]] [[𓌉]] [[𓎗]] [[𓎘]] Wetz? …  
 
 𓅓 𓍋 𓂋 𓏏 mortar 𒄣 ≈ 𒄤 naĝa₄ ≈ naĝa₃ 
+
+𒅴 𒍠𒂵𒁇𒁇	eme-zag-ga-bar-bar	emezagabarbar	driveling 
+
 
 # machete
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  

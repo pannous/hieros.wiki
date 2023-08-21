@@ -3,8 +3,16 @@
 
 [[𓌹]] [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]]  
 
-Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר má'ger möger ⇔ [[measure]] ?  
+𓌻Ti-𓌹MUR ♡ ⲙⲉ amore < amigar amicare 𓌸 מעדר má'ger möger ⇔ [[measure]] ?  
 
+𓌻 𓂋 𓄈 𓏏 𓆱 | throat  
+𓌻 𓂋 𓇋 𓆱 tower (sounding-pole)  
+𓌻 𓂋 𓅱 | ⋍ tree  
+𓇋 𓌻 𓂋 𓄔 | “deaf” | أَطْرَش ʾaṭraš 
+𓌻 𓂋 𓅱 𓇋 𓇋 𓏏 𓏮 | dear-ones  
+𓌻 𓂋 𓅱 𓈉 | desert  
+𓌻 𓂋 | desire  
+𓌻 𓂋 𓅱 𓍘 𓇋 | the well-beloved | dear teuer true 
 
 𒈥 mar = 𓌻 amore 𒈠𒉿𒊒 	ma-ya-ru mayaru	مِحْرَاث  miḥrāṯ  
 𒈥 mar = 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 [[𓃗]][[𓌝]] ⇔ amicare  

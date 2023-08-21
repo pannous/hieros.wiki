@@ -52,3 +52,5 @@ der < ter : aeternus “eternal”  aeviternus  *h₂eyu- ewig-[[turn]]ing
 𒁺𒌒 ˢdu-ub.al stable, sound <> dura top
 
 𒌑𒂉𒂉𒈾	u₂dur₂durun-na	udurduruna	durᵒⁿ durᵘˢ دَرِيس darīs √dura gora орокто orokto άχυρο חציר "hay" !
+
+𒇯𒁺 du₆re √[[dura]] s'duraⁿ "strengthen"

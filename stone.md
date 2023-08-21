@@ -6,6 +6,8 @@
 
 𓇋 𓈖 𓂋 𓊌  ≈ אֶבֶן évenʳ < 𐤀𐤁𐤍 ʾbn rock 𓂋 𓊌  
 
+𓇋 𓈖 𓂋 𓊌  ≈ énir ≈ 𒎎 ni•ra ni•pra
+
 # pithos <> lithos
 [[𓅙]] 𓃀 𓏏 𓊌 brick ⲧⲱⲃⲉ tōbe ጡብ ṭub طُوبَة ṭūba 𑐀𑐟𑐥𑐵 atapā adobe tubali tube > τούβλο toúvlo = Tölpel (blockhead) ☑  
 

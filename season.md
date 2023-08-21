@@ -1,6 +1,7 @@
 # 3 seasons à 4 [[month]]s 𒌗 𒌚 ⇔ 𒌓 [[year]]
 
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | trime three suns  
+𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | timer timen زمان zamān زمان ziman 
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | turn ⇔ khuriega year  
 𓏏 𓂋 𓅱 𓆵 | (dual) seasons |  

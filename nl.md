@@ -5,6 +5,10 @@ In the PIE-Semitic sprachbund, the natural medium-probability [sound-shift](soun
 𒉏 e'Nam elam ?  
 𒉏 Elam yiram ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻  
 
+𒇷	en₃
+𒇷 LI
+
+al
 Orthographically:  
 l ⋍ ן (n)  
 ל ⋍ [[𓌳]] l:m new  

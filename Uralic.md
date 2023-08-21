@@ -54,3 +54,6 @@ rotten mäda: 	Madig ^^
 
 [[Erzya]] notable for some clean cognates:  
 𓋴 𓈖 𓃀 𓏜 šumbra шумбра somber [[sane]] healthy  
+
+𓎼 𓄿 𓃀 𓏏 𓆰 кор kor phyto … 
+𓎼 𓄿 𓃀 𓏏 𓆰 GeBlätt ფოთოლი potoli πέταλον pétalon petals पत्ता pattā पत्ती pattī 

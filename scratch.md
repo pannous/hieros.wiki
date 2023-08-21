@@ -12,7 +12,7 @@ scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root 
 ح ر ب	h-r-b	Heer, guerre  
 خ ر ط	ḵ-r-th	kreis:scratch:turnery  
 
-𓐍 𓏏 𓂷 𓂡 | carve, engrave | grate+++ > [[cut]] grabar grábháil scrape < graphit [p already lost !]  
+𓐍 𓏏 𓂷 𓂡 | carve, engrave | grate גֵּרֵד geréd > [[cut]] grabar grábháil scrape < graphit [p already lost !]  
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | kaivertaa  
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | χαράσσω kharássō  
 
@@ -51,3 +51,5 @@ scratch <> scrape > schab 𒈰 sub₅ shave (sheep Schafe) 𒋗𒄿	 šuᵖi šu
 # 𓍶 𓋪 𓃉 𓋪
 𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त "hole" < कृत् kṛt "cut"
 𓃉 𓋪 Kreis *krītaną “to scratch; carve ” κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos
+
+𒇯𒁺;𒌗𒁺	 du₆re дра́пать drápatʹ 𒌗𒁺 ʸaraḥ.du ξύω גֵּרֵד geréd ˢgërrith scratch		

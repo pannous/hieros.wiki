@@ -187,7 +187,7 @@ Sorted:
 󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI fly 󲄄 ⇔ 󲄴  
 󲂂 󲏊 󲋜 󲋞 󲏶 | 🕷	🕸	 spider ἀράχνη arákhnē 𓎛 𓏠 𓈖  
 󲏯 󲏰 󲌿 󲍀  󲌻 󲌼 󲎦 󲉝 | 𓆫 scorpion  
-󲏸 󲎠 󲎡  󲄲 󲋼 󲋾 | moth  
+󲏸 󲎠 󲎡  󲄲 󲋼 󲋾 | moth 𒇸 ? 
 󲎘 󲋀 󲁲 󲍲 󲌘 󲊨 󲁳 󲏃 󲌪 󲌫 | 𐙁 MA 󲍲 mao 猫 maō 𓏇𓇋𓅱𓃠 miuw  
 󲋛 󲁩 󲎟 󲍥 󲏮 | Widder 󴋮 󴋯 󳡷  ʷHathor 𓋏 Ba’at Bat 𓄋 𓄏  
 󲁢 󲁣 󲇔 󲃲 󲃳 󲀻 󲊳 󲍧 | [[Taur]] 𐘄 TO 𐀵 toʳ  

@@ -21,6 +21,8 @@
 
 𓅓 𓆓 𓂧 motto <> [[mot]]
 
+𒅴𒋤 eme-mus = lisan zimi 'speech of adornment' 𓆓 𓆑 ⇔ @ [[Mizraim]] 𓆎 𓅓 𓏏 𓊖
+
 [[𒁲]] DI present participle and infinitive stem of [[𒅗]] (du₁₁, dug₄ /dug/, “to talk, speak”  
 
 [[𒅗]] DUG ⇔ [[𒊔]] SAG šogh = Schopf (enough) 𒊕 SAG > sagen  
