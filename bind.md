@@ -98,3 +98,5 @@ zurig ⇔ √ר־כ־ב r-c-b rück-up
 𓌗 rig rigga ⇔ ligare (bind) ⇔ [[ride]]  
 
 𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ to bind [[syn]] [[[con]] !  
+
+𒈀𒇲 ešela		¬Seil		#hanāqu;kalû;kamû "bound"

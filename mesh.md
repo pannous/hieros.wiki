@@ -5,6 +5,8 @@
 
 𜏔 ⇔ 𒈦𒋗 mašu  mesh-basket
 
+𒂠 ᵐEŠ mesh
+
 𒈦 MAŠ mesh in  𒈦𒉌𒌝;𒈦𒈝	maš-li₂um; maš-lum mesh-basket 
 
 𒈦 MAŠ < MAD in 𐎎𐎄𐎍 madlᵘᵐ mašlum mesh-basket <> Mädel Magt ?

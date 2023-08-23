@@ -2,7 +2,7 @@
 
 𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ  
 
-[[𓄣]] -men noun-forming suffix ⇔ manner [[ment]] [[𒈨𒌍]] mes  
+[[𓄣]] -men noun-forming suffix ⇔ manner [[ment]] [[𒈨𒌍]] mes e.g. bitumen 
 
 𒉌 •nait < •mat •mãt < #mindê in 𒂍𒉌𒂶 por.mat.gara > formatgeria √ferment ☑  
 

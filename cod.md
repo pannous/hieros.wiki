@@ -6,6 +6,8 @@
 
 𒄩 KU₆ cod kaːtn @ Benyadu "fish"  
 
+𒄞 GUD <> 𒄞𒄩 GU₄ku₆ carp #eštub #arsuppu 
+
 [[𒄩]] KU kɔ̌s cod 魚 GU YU ⻥  
 
 𒅈𒁍  ᶜar-sup-pu  carp  

@@ -103,3 +103,5 @@ vs ቀዳም (ti) (ḳädam) :
 𓊃𓊪𓊗 ἑβδομάς sebdomás 7-times/dayns > επταήμερο eptaḯmero  
 
 𓈖 𓎟 𓃀 𓏏 𓍮 | basket | …𓃀𓏏𓍮 پتاړ patãṛ  سبد sabad ⇔ sambet ?  
+
+𒂍𒌓 e₂ud 𒌓 ʷũtu Wende 𓁶 𓏤 𓇳 𓎆 "week"

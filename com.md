@@ -239,3 +239,6 @@ From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-Euro
 𒍮𒌝𒑙 zu3-um-bi3  zoomber;) "carriages" <> konflis калама́жка f (kalamážka) ?
 
 𒆪𒉡	ku-nu	kunu √con #sanāqu	•sneak "approach" <> [[come]]
+
+#hanāqu;kalû;kamû "bound" 𒈀𒇲 ešela		¬Seil		
+

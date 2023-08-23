@@ -1,4 +1,4 @@
-# guerre  
+# guerre
 
 𒉽 KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 
@@ -11,6 +11,11 @@
 [[𒆕]] KAK ≈ Krieg in 𒄑𒆕 Kriegsgerät [[weapon]] 𒅗𒀝𒆕 #kakku цирхъ cirq [[guerre]]  
 
 𒂆 𒂇 āšĝar 𒍏𒀉𒀸𒃻 axe  
+
+
+𒍽 ≈ 𓃗 घोड़ा ghoṛāˢ 𓎼 𓄿 𓍯 𓄿 𓄛  𓏪  Ghauras 𓃗  “horse“ ⇔ γοργός gorgós उग्र  [[𒀲]][[𒆳]][[𒊏]] kur+ra 
+
+𒂟𒍽 battle #erimhuš
 
 𒆠𒆘  garaš₂ garrison 𓊖 "military camp" Akk. karaš karāšu •Kreis 𓊖  
 𒉽𒃻 KÚR-šá enemy 𓐍 𓏏 𓆑 𓀀 𒉽𒎌 KÚR[dan]𓏥 𐎌𐎗𐎗 šrr™ "enemy"  
@@ -39,7 +44,7 @@ akar	¿ 	gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu
 akar  ¿   gear "util"  
 
 
-# guerre & gram  
+# guerre & gram
 𓈍 𓂝 𓏲 𓆱 𓏥 | weapons, arms | 𓂝 𓏲 arms!  
 
 𓈍 𓂝 𓂋 𓂡 | rage | •curiva ≈ zuřivost  

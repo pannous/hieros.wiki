@@ -2,6 +2,7 @@ Medical institutions, referred to as Houses of Life are known to have been estab
 [[𓋹]]𓉐 ? [[sane]] [[sankt]]  
 [[𓋩]] [[𓉐]]||[[f]]ort|sanctuary [[guard]]  
 𓍿 𓈖 𓈖 𓏏 𓉐||sanctuary at Memphis  
+[[𓄚]] σκ sek:cut secure section inner sanctuary
 
 [[𒁈]] barack ⇔ [[baut]] [[𓉧]][[𓉨]][[𓊅]]  sanctuaries [[sanctuary]]  
 

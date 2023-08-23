@@ -30,3 +30,7 @@
 
 𒄽 𒁍 	ḫup-pu gap guvã cave cover gavrã حُفْرة ḥufra حرق ḥarʾ ⲭⲟⲗ hole  
 𒄽 𒁍 	ḫup-pu 𓉐 ⲃⲏⲃ bab™ cave, hole, den, nest @ [[Babylon]]
+
+مستودع الحبوب Mustawda' al-hubub "grain store"
+
+𒇓

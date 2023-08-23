@@ -3,7 +3,7 @@
 # prison
 Kerker carcer कारागार kārāgār ከርቼሌ kärčele כֶּלֶא kéle geôle cárcel karabus ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia εἱρκτή ᶜheirktḗ סֹהַר sóhar  
 cárcere carcere কারাগার karagar کاراگار kārāgār  சிறை ciṟai சிறைச்சாலை ciṟaiccālai chirona 
-ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia εἱρκτή heirktḗ кара-бажың kara-bajıñ
+ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia кара-бажың kara-bajıñ εἱρκτή heirktḗ 𒆳 KUR 𒄯 ḪAR
 
 # prison ≈ cell
 כֶּלֶא kéle جېل ǰel جېلخانه ǰelxāná
@@ -30,6 +30,8 @@ cárcere carcere কারাগার karagar کاراگار kārāgār  சி
 𒄯 ḪAR 𒄑𒄯𒄯 [[circle]] 𒄯𒎌 ḪAR.MEŠ harness 𒂡 ḪIR šir₃ 𒆟 gir₁₁ girth  "rings" "bracelets"  
 𒄯 ḪAR ʰur₅ Hure whore чура čura kurwa "maid, female slave" <> enslave, imprison 𒄯 KÍN confine 𓀏 <>
 𒄯 ḪAR քար kʿar kʰɑɾ	ढुंगा kerre  ქვა kva ကျောက် kyau' quartz chert حجر ħája  Ħaġra kura@Peru "stone"  
+
+𒂍𒄯𒊏 e₂ʰur₅ra / ᵏe₂ur₅ra
 
 # slave
 Hurrian 𒄯 ḪAR Hure whore чура čura kurwa "maid, female slave" 

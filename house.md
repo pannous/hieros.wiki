@@ -14,6 +14,7 @@
 
 𒆜 KAS 𒆝 casa  𒆜𒆸 𒆜𒇥 "dwelling"    #šubtu₆  
 𒆜 KAS 𒆞 castra 𒆜𒆜𒆸𒆸  "encampment" #šubtu₇  
+𒆜 KAS <> 𒋢𒀊	kuš eš₃ 𓄚 tent, pavilion, shrine
 
 [[cartouche]] vs horus name  
 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴉑 󴉒 󴉓  󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊  

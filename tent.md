@@ -4,11 +4,10 @@ surprisingly diversive words : old roots, not [[wanderword]]
 
 𓄚 𓈖 𓋳 σκανά skaná σκηνή skēnḗ σκηνή skiní ⇔ [[skin]]s  
 
-
 𓄚 very enigmatic xenotic oxymoron syllable, thankfully rarely used  
 𓄚 OX  
-𓄚 σκ sek:cut  
-𓄚 TC/[C'T](cut) [[centaur]] [[center]]  
+𓄚 σκ sek:cut secure section inner [[sanctuary]]
+𓄚 TC/[C'T](cut) [[centaur]] [[center]]  𒋢 𒀊	kuš.eš₃ KUŠ.AB "tent"
 
 𓄚 𓈖 𓋳 σκηνή skēnḗ skins (tent) ⲥⲕⲉⲡⲏ 𓎃  
 𓄚 𓈖 𓋳 tent/Zelt tabernāculum tentōrium  

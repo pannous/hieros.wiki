@@ -67,3 +67,6 @@ The Egyptians appear to have used a purely lunar calendar prior to the establish
 𓎛 𓅓 𓎔 | inundate (land) | CANAL √drome?  
 
 𒂘;𒄦;𒆳 buru14;gur7;gur16 summer, harvest  buru vs  𓉐 𓂋 𓏏 𓇳 (Frühjahr, before harvest!) #ebûru 
+
+# week semaine
+𒂍𒌓 e₂ud 𒌓 ʷũtu Wende 𓁶 𓏤 𓇳 𓎆 "week"

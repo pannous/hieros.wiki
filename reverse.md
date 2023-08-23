@@ -276,3 +276,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𐀄𐀡 ᵍu-po ˢu-po sub под pod "under" 
 
 𐀵𐀭  to-sa τόσαι such
+
+𒃥 GA₂×ŠE asag 𒃥 'ŠE·GA₂ asag 𒀀𒊕 a-sag 𒆬𒀭 esaĝ heir
