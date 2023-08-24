@@ -12,7 +12,6 @@
 
 𒂆 𒂇 āšĝar 𒍏𒀉𒀸𒃻 axe  
 
-
 𒍽 ≈ 𓃗 घोड़ा ghoṛāˢ 𓎼 𓄿 𓍯 𓄿 𓄛  𓏪  Ghauras 𓃗  “horse“ ⇔ γοργός gorgós उग्र  [[𒀲]][[𒆳]][[𒊏]] kur+ra 
 
 𒂟𒍽 battle #erimhuš

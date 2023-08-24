@@ -8,3 +8,4 @@
 𒄑𒆏 ĝeš kab •gam		#gamlu
 𒄑𒆥ĝeš KIN	 •gam		#gamlu
 𒄑𒉽𒈿 ĝeš gam₃      #gamlu /gamᵃ/ : crook	shepherd's crook, bent stick, haft, hilt  #šikru
+

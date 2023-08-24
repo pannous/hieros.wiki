@@ -4,6 +4,8 @@
 [[𓇉]]  
 [[𓆰]]  
 
+[[𒄯]]
+
 see [hair](hair) [her](her)  
 
 Har Hor Häher Horus Harbicht Hor[bird](bird) Harbinger  

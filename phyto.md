@@ -92,3 +92,5 @@ pelce “puddle” Lithuanian
 𓎼 𓄿 𓃀 𓏏 𓆰 GePrat یپراق yaprak पत्र patra पर्ण parṇa گِڵا gilla pelg پاڼه pâṇa <>
 
 𓃀 𓆰 φύλλον phúllon phylo- falevél folliage bulung leaf Laub 
+
+סרפד sirpád "nettle"

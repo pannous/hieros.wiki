@@ -22,6 +22,7 @@ Vadda born-I
 𒅁𒉌  ib.ni bauen build ≈ ebenen √[[bau]]  
 𒅁𒈾𒀀  ib.na.a being "made"  
 
+𓊅 𓊆 𓊇 𓊈 𓊉 𓊊 𓊋 𓉨
 
 𓊅 󴇢 󴇣 󴇤 󴇥 󴇦 󴇧 󴇨 󴇩 󴇪 󴇫 󴇬 󴇭 󴇮  
 𓊀 󴇔 󴇕 󴇖 󴇗 󴇘 󴇙 󴇚 󴇛 󴇜 󴇝 󴇞  
@@ -34,6 +35,8 @@ Vadda born-I
 󴅝 󴅞 󴅟 󴅠 󴅡 󴅢 󴅣 󴅤 󴅥 󴅦 󴅧 󴅨 󴅩 󴅪 󴅫 󴅬 󴅭 󴅮 󴅯 󴅰 󴅱 󴅲 󴅳 󴅴 󴅵 󴅶 󴅷 󴅸 󴅹 󴅺 󴅻 󴅼 󴅽 󴅾 󴅿 󴆀 󴆁 󴆂 󴆃 󴆄 󴆅 󴆆 󴆇 󴆈 󴆉 󴆊 󴆋 󴆌 󴆍 󴆎 󴆏 󴆐 󴆑 󴆒 󴆓 󴆔  
 
 󳂊 󳂋 󳂌 󳂍 󳂎 󳂏 󳂐 bauer builder  
+
+󴆋
 
 𒁁𒆷𒋾𒊏	be-la-ti-ra	builder! ढ़ई baṛhaī.ter वर्धकि ᵇvardhaki "carpenter"  
 

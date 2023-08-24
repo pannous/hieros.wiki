@@ -1,5 +1,7 @@
 [𓏯](𓏯) not often (foreign?)  
 
+Ր/ł/ƚ  
+
 𒐈 ≠ [[𐎍]] R ≈ L in hear™ 𒊮 ≈ 𒑊𒐈 ≈ Leib 𓄣 ♡  𒐺 ≈ 𒈜
 
 𒂖 ≈ 𒋙𒋰𒐈 EL 

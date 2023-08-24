@@ -6,12 +6,12 @@
 
 Taur ⇔ 𓂧 𓂋 𓄛 𓄜 𓄝 Tier 𒋾 TIʳ 𐠯 ti ≈ 󲀕 󲀖 󲀗 tîr 𓌕  
 
-
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
 
 [[𒋫]] [[𒀫]] ZUR < Taur 𓃒 𒆳𒀫𒊑  KUR.ṣur-ri Tyre ⇔ Stier  
 
-Tier  𓂧 𓂋 𓄛 “Beast” ⇔ bos 𓃾  
+
+Taurᵘˢ ≈ Saurᵘˢ 𓂧 𓂋 𓄛 [[𓆈]] “Beast”  ⇔ bos 𓃾 [[Tier]] 
 
 𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier [[Tier]] [[herd]]®  
 
@@ -60,17 +60,21 @@ Hebrew: תורתא f (tōrtā, tōrto) Taur+ta
 Syriac: ܬܘܪܬܐ f (tōrtā, tōrto)  
 
 Secondary:  
-𐂤		65700	𐂤	 TURO2 cheese 𐀶𐁊 tu-ryo @ Taur  
+𐂤	 TURO2 cheese 𐀶𐁊 tu-ryo τυρός turós τυρί тыри́ tyrí тара tara @ Taur "cheese"
 
+𒋩 ŠAR/sur in 𒂵𒋩 саар saar сауу sauuʳ саах хир- ˢhir- খিৰোৱা khirüa ᵍахьара ᵍaxʲara GA.sur to milk   
+𒋩 ŠAR/sur in 𒂵𒋩 <> сꙑръ syrŭ сыр сыръ сиръ syr сыр sır sььra sūris siers caseus "cheese"
 
-𓋴 𓌳 𓄿 𓅓 𓃒 | wild bull | 𒄞𒌉 šulum  ⇔ Sturm / storm  
-𓋴 𓌳 𓃒 | wild bull | Stier [[𓂹]]  
+𓋴 𓌳 𓃒 <> גְּבִינָה g'viná ଛେନା chena
+
 𓋴 𓌳 𓃒 | wild bull | ሶር sor 𒋗𒌑𒊒 šūru < taur  
+𓋴 𓌳 𓃒 | wild bull | Stier [[𓂹]]  
 𓋴 𓌳 𓃒 | wild bull | #sMA 'Sumerer'  
 𓋴 𓌳 𓃒 | wild bull | 𒀭[[𒀫]]𒌓  
 𓋴 𓌳 𓃒 | wild bull | sonni sõnn@Uralic ☉☀☼🌞 ⇔ 𓇼𓇶𓇳 Rind  
 𓋴 𓌳 𓃒 | wild bull | ষণ্ড śônḍ (𓌳 new 牛 牜⺧ niú ) centaur  
 𓋴 𓌳 𓃒 | wild bull | گاو نر gâv-e nar  
+𓋴 𓌳 𓄿 𓅓 𓃒 | wild bull | 𒄞𒌉 šulum  ⇔ Sturm / storm  
 
 𒋻 qud ≈ CUT 𒀫𒋻 castrate 𒋻 ˢṭar sterilize @ Stier [[taur]] 𒋻 ṭar  
 
@@ -174,5 +178,4 @@ alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]
 
 𐘄 TO 𐀵 to [[Taur]] according to Miguel Valério https://www.academia.edu/69149241 ⇔ 𒋼 TE  
 𐘄 TO 𐀵 to top ⇔ 𓄋 𓏏 𓊪 ⲧⲁⲡ 𒋰 TAB "horn" 𓂧 𓃀 𓄏 ⲧⲁⲡ  
-
 

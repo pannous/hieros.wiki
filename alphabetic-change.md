@@ -68,6 +68,7 @@ Lateral tap/flap 				ɺ̥ 	ɺ 			ɭ̥̆ 	ɭ̆ 		ʎ̆ 		ʟ̆
 The following sometimes only hints to affinity of sounds without representing the true english pendant.  
 
 Candidates for such fundamental shifts in mapping characters to sounds are:  
+[[г]] H < G  ( Ukraine )
 [[𓎛]] H < Ḫ ḫ ḥ < HR < TR  
 [[ϩ]] R > Ḫ > H  
 [[հ]] ᵖh>h  

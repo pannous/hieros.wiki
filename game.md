@@ -8,7 +8,7 @@
 
 ešemen  	𒆠𒂊𒉈𒁲 ki.eᵐne gammon "game, play; skipping rope"
 ešemen2 	𒆠𒂊𒉈𒁲𒀭𒈹
-ešemen3  	𒂠𒄾 eš…
+ešemen3  	𒂠 𒄾 eš…
 ešemen5 	𒁉  	a'gamen
 ešen    	𒂊𒊿 a'game  #keppû #mēlultu
 

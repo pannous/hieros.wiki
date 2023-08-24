@@ -27,7 +27,7 @@ vīsus vision wissen
  ⲛⲉⲙ- 	 mix with
  ϧⲉⲛ-	 mix with (agent)
 
-𒂵𒁕 ga-da gada #qadum √gift given "with" 
+𒂵𒁕 ga-da gada #qadum ᵍadd √gift given "with" <> 𓂝 𓂞 yad 𓎛𓈖𓂝 •conda 
 
 𒀉
 

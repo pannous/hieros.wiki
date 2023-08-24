@@ -77,3 +77,4 @@ Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤
 
 
 𒉆𒋼𒀀𒆤	nam-kar-kid	ˢʸnamkarkid	prostitution 	
+

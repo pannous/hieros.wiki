@@ -483,3 +483,13 @@ twist torzió torque astorcu storcu στρίβω strívo strangle csavar סוב�
 
 𓏲 spiral ≈ sphere  𐀒𐀑𐀩𐀊  ko-ki-re-ja κολχιρεία "spiral"  
 
+# pea
+𒄘𒃲𒆷 	gu₂gal-la	gugala "Kugel"	chickpea? 	
+chícharo "pea"
+ცერცვი cercvi
+грашок grašok  горо́х goróx грах grah 
+гаро́х haróx гаро́шак haróšak hrách herne Erbse αρακάς arakás
+кхоь qö
+žirnis
+zirnis 
+… <> ዐተር ʿätär

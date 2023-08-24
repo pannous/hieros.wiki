@@ -12,6 +12,8 @@
 
 𒃻	GAR	•gero former, retired  
 
+𒃲 GAL عاقل ʕāgil < •gubil < كبير kabīr "mature" 
+
 hier hiero < gero ⋍ grey gray  
 
 𓊃 𓇋 𓀀  sir ⇔ senior зæронд zærond [[old]] [[gero]]nt  

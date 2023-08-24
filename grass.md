@@ -4,6 +4,14 @@
 
 𒍤 grass in 𒍤𒆸 gug4
 
+𒂵𒊕𒊬 	ga-raš sar
+𒆠𒆘𒊬 		garaš₂ sar
+𒆜𒂵𒊬 	garaš₄ sar
+𒆠𒆗𒊬 		garaš₅ sar
+𒆠𒆘𒊬 		garaš sar
+𒂵	 			ga	garaš	grass "leek" #karašu kurāt كرات  Kraut ≈ sors ≈ garlic  πράσο práso 		
+𒂵𒊕𒊕𒊬	ga-raš-saĝ sar	garašsaĝ	"leek"
+
 
 𓁸 𓏥 ሣዕር śāʿər 𐎘𐎍𐎘 Scheer [[s]][[hair]] ⲥⲓⲙ •ćerma ⇔  
 

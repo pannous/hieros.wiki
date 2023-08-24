@@ -1,3 +1,8 @@
+Sambet ≈ [[𒌓]] [[𒂍]] [Shamas](sun) [[Beith]]  ( 𒌓 TAM > ŠAM )
+
+𒂍𒌓	 e₂ud  House of the Sun  week(days)
+𒂍𒌓 e₂ud	ʷeũd	Wende week 𒌚	
+
 SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃 𓊪 𓊗  
 [7](7) stars (5 planets 𓇻 + 𓇳 𓇹 )  
 7 simple times 𓊃𓊪𓊗  
@@ -12,7 +17,6 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃 𓊪 𓊗
 𓊗 •śimpti 𓊃 𓊪 𓊗 šimᵖti 𒋆 𒋾 "fate"  <> [[sambet]]
 
 𒍠 ZA₃ "sign" 𒍦 zib #şibbu #šimtu "a mark; mark, token; colour, paint" [[sambet]] ?
-
 
 𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star |  צַפְרָא ṣap̄rā > صَبَاح ṣabāḥ (𓂧 𓍯 𓅱 diva / star )  
 

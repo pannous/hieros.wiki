@@ -1,4 +1,4 @@
-[[𒃲]] [𓅨](𓅨)[𓅪](𓅪)  
+[[𒃲]] [𓅨](𓅨)[𓅪](𓅪) vor fore- former 
 𒅅 GAL ĝal2
 𒉣𒈨 ABGAL sage  
 

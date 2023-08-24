@@ -109,3 +109,4 @@ sit ⇔ settle 𓎛 𓈞 𓋴 𓀉  "dwell" ⇔ 𓋴 𓐍 𓈖 𓅯, 𓈞 𓅓 �
 
 𒋗𒁺 ŠU.DU > 𒁼 išdu إِشَادَة ʔišāda 𐎊𐎒𐎄 ysd ייסוד yesud "foundation, base (of building)".  
 
+𒂍 𒆪	e₂šed₆	ešedak	lavatory	#bīt šitti 𒆪 šed₆ sit / shit

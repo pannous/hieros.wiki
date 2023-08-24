@@ -234,3 +234,5 @@ Unlikely: 't' modifier
 
 𒂈 ŠUDUN ≈ 𒋗𒁕 DAᵘᵐ ζυγόν zugón Zügeln  
 
+# gunu as word
+𒁯 gunuₓ (SI@g) <> 𒋜 su₄ 𒋠	sig₂ գյուղ gyuğⁿ 村 cūn #gunu "dwelling"

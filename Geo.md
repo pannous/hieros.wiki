@@ -13,6 +13,9 @@ Georbis  Γη  Γῆ Gêᵒⁿ ᵍorbis ᵍurbis Kreis
 # Γῆ Gêᵒⁿ Geon < [[ground]]
 𒆠𒅔𒁺	ki-in-du kindu	earth	𓈋
 𒆠𒅔𒁯	kiʳin-dar	kindar [[ground]]	hole, crevice	
+𒃷 GAN₂ ground
+𒃷 GAN₂ ≈ Geon in 𒇽𒃷𒁍 geometer agrimensor  землеме́р zemlemér 𒇽𒃷𒁍 Geon.gid₂ geodéta геодези́ст geodesist
+
 
 𒄀 GIᵒⁿ in 𒄀𒈾 gi.na QANÛ [[cane]] <> 𓇔 "South"
 

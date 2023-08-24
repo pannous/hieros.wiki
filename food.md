@@ -61,6 +61,7 @@ Kost to-eat zu-eat שָׁתָה shatá
 
 𒊮𒃲	šag₄-gal	šaggal < takul @ skillet (tripod Tiegel) #ˢukullû   food, fodder	carne?
 
+𒍝𒄢𒆗	|ZA.GUL|.KAL •zacul •zukal ϩⲕⲟ अकाल ᵍakāl #ᶻgugkalqulul 기근 го́лад اکال <> okel 	"famine"
 
 
 
