@@ -7,6 +7,9 @@
 
 𒉇 NAM₂ 𒌋𒌋 MAN "lord"  
 
+𒉌𒉌	mu₅ni “man”	𒉌𒉌 i₃-li₂	ilí 𒉌𒉌 ≈ 𒇽 LÚ “man”	 ≈ mãli ≈	#amēlu “man”  
+
+
 𓀀 man ⋍ andro 2nd partner of [[𓊹]]  
 𓀀 𓀀 men man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  

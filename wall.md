@@ -1,6 +1,6 @@
 𓊋 𒌷 𒁁  
 𓉕  
-𓈋 dívál দেৱাল dewal “wall”  
+𓈋 dívál দেৱাল dewal 𒆕 DÙ “wall” in 𒅎𒆕𒀀 Lehm dívál "mud wall"
 𓊆 𓏤  wall  
 𓉨  
 𓉧  

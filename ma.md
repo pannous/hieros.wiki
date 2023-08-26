@@ -449,3 +449,9 @@ which led to latin reading:
 ⲙⲉⲧⲣⲉϥϯ 	 f. generosity, charity  
 
 𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind  
+
+
+ma may have make / [[moye]] 𓁹 𓁻 connotations in 
+𓅓 𓂝 𓈙 𓂋 𓃭 𓇶 "evening watch" 𓌘 𓅱 𓁹 / 𓍟 𓁻 𓁶 𓏤 𒅆𒂟 vigil séra ≈ 𒂟 surₓ 
+𓅓 𓂝 𓈙 𓂋 𓃭 𓇶 ma.séra "supper" see 𓇶 [Sarahʸ](sun) [[3]] 
+

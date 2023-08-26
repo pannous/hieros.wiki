@@ -190,3 +190,4 @@ The story of a Jewish woman in Persia, born as Hadassah but known as Esther, who
 on the 14th day of the Hebrew month of Adar  
 About the annual festival of Purim פּוּרִים "cleromancy גּוֹרָל lots" ⇔ πRam?  
 
+𒅆𒉏	igi-nim	iginim	upper land	<> Elam!

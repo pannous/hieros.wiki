@@ -5,3 +5,5 @@
 [[𓄊]]𓋴𓂋𓂡   ⇔ [[Kraft]]  
 [[ma]]groß macros megalos > mega [[gal]] [[make]][[rise]]  
 [[𓅆]] Greif غَرْب ḡrb غُرَاب ḡurāb kolkrabe crow rabe  
+
+𒃻𒋗𒂂	GAR.ŠU	#immal₃ immens groß; gross "very plentiful; goods, property, possessions, livestock"

@@ -1,3 +1,5 @@
+[[𓈍]] 󴂩 vs 𓇶
+
 𓆓𓇳𓈖 = 旦 dàn dawn Tan@Turk  
 
 𓆓  
