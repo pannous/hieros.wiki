@@ -1,6 +1,8 @@
-𒌋𒅗 UGU #eli 𒌋𒀸𒋰𒁹𒋰𒁹
+𒌋𒅗 UGU #ᶜeli 𒌋𒀸𒋰𒁹𒋰𒁹 ceiling
  𒅗  KA     ≈ 𒀸𒋰𒁹𒋰𒁹 
 
+𒄿𒊑 ᶜi-ri •çiri [[high]] šar.qum	#šaqûm 𓋴 𓂋 𓃱 great 𒁍 SÍR 'long'
+𒄿𒊑 iri > [[eli]]
 
 
 𒌌 ≈ 𒌋𒄑𒑊 UL <> eli 𒌋𒀸𒋰𒆸 ≈ 𒌋𒀸𒋰𒁹𒋰𒁹 ≈ 𒌋𒆳𒆸 ≈ 𒌋𒅗 UGUᴰ agade <> 𒂂 DUGUD

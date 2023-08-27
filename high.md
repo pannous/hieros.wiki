@@ -2,6 +2,8 @@
 
 𓋴 𓂋 𓃱 great 𒁍 SÍR 'long'
 
+𒄿𒊑 ᶜi-ri •çiri [[high]] šar.qum	#šaqûm 
+
 square  
 
 𓈎 𓄿 𓏏 𓀠||height|grait great height ++  

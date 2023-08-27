@@ -5,6 +5,8 @@ The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ �
 
 𒅁	#uraš #erşetu "earth"
 
+𒌷 URUˢ [[earth]] 𒌷𒃲 𒀕 𒀍 earth, land; underworld; grave
+
 𒆜𒐋  zikura [[circle]] "earth" #erşetu 𒆳*2 [[6]] vs 𒆠 𓊖
 
 𒆠𒁴 KI.tim Kurtum > Erden ‘earth’  
