@@ -64,10 +64,17 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 
 𓉐 𓂋 𓍁 𓈓 | fruit | 	𒄷𒌨𒉿;𒍦𒁀	hurpi; hu-ur-pi; 𓉔𓂋𓉐 pruih reverse!  
 
+# gourd
+[[peculiar]] reading
+𒆳𒁲𒈝	kur-di-lum	kurdilum	#kurdillu fruit tree			
+𓂧 𓏘 𓂋 𓏏 𓂷 …qurt ≈ (the) gourd "fruit"
+𓉐 𓂋 𓏏 𓍁 𓈓 gourd @ [[garden]] ≈ [[guard]] gate
+𓍁 𓂋 𓏏       gourd "fruit"
+
 # … root
 𓂧 𓏘 𓂋 𓏏 𓂷 digrit > digit 
 𓂧 𓏘 𓂋 𓏏 𓂷 𓂂 digrit > Traube
-𓂧 𓏘 𓂋 𓏏 𓂷 𓂂 𓏥 digrit > date 𓂂 qurt "fruit trees"
+𓂧 𓏘 𓂋 𓏏 𓂷 𓂂 𓏥 digrit > date 𓂂 "fruit trees"
 
 𓃀 𓈖 𓂋 𓇋 𓇜 𓈒 𓏥 | φοῖνιξ phoînix ⲃⲉⲗϩⲱⲗ belhōl بلحة balaḥa dates “bien-roots” ≠ bananas 
 𓃀 𓂋 𓈖 𓇋 𓇜 𓈒 𓏥 | Birne pear prune <> plum

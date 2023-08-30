@@ -111,3 +111,5 @@ ma (being) => mätön -ma-ton dont-be!  (kärsiä.mätön) un¬gedultig
 
 
 ⲙⲉⲧⲣⲉϥⲁⲙⲟⲛⲓ ⲛⲧⲉⲛ- 	 f. endurance   met'reqva.ment  
+
+𒆬 𒅅 kudus קדוש ka'dosh <> ቅዱስ ḳədus keramat "holy"

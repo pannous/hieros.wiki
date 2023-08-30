@@ -4,7 +4,7 @@ great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™
 
 𒆸 gur₄ girth 𒉆𒆸 thickness
 
-𒆸;𒅗;𒉌	gur4;gur14;gur1₃ grave, great "thick; big"	#ebû;rabû;kabru  
+𒆸 gur4 𒅗 gur14 𒉌	 gur₁₃ grave, great "thick; big"	#ebû;rabû;kabru  𒃻𒆸 plentiful 𓋴𓂋𓃱 
 
 [Adjectives](Adjectives) via suffix **-dy** gaudy 𒃲𒁲 galdi [[great]](ly) #tizqāru •qāru.tiz  
 

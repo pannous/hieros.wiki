@@ -3,6 +3,7 @@ CH… Cretan hieroglyphs are a hieroglyphic writing system used in early Bronze 
 
 Languages	Unknown; possibly "Minoan"  
 
+Signs look markedly different with font Aegean, see abc/Cretan.html
 
 [[Anatolian]] Hieroglyphs ≠  
 

@@ -278,3 +278,7 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𐀵𐀭  to-sa τόσαι such
 
 𒃥 GA₂×ŠE asag 𒃥 'ŠE·GA₂ asag 𒀀𒊕 a-sag 𒆬𒀭 esaĝ heir
+
+𒀲 donkey [[𒂄]]𒆬 dun.ku ¦ 𒆬𒂄 •kurdon κέρδος kérdos кары́сць karýscʹ [[𓄙]] reverse
+
+𒆳 𒊮 kuršag центр гор "center of the mountains" <> 山岳の中心 sangaku…

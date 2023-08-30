@@ -31,6 +31,8 @@ kiss my feet
 𒅗 KA KIR₄ ცხვირი čʰxviri	хамар khamar จมูก camùuk "nose" སྣ་ཁུག sna khug 	snout <> 𒅗 KAG
 𒅗 KA քիթ	kʰitʰ	кӏыт-ы́р ḳɨt-ɨ́r خشم ḵešim xēš "nose" <> 𒈾𒊭𒄣 na-ša-qu 𓈖 𓌢 𓂉  נישק nishék 𐎐𐎌𐎖 našaq 
 
+𓊏 ⲥⲟⲃⲧ 𒆏	GAB KAB Gebiss Kabel חבל khével #kappu حبل الأنف ᵏḥabl al-'anf	 "wing of a horse bit; nose-rope" #şerretu 
+
 𐀩-𐀀	re-aῥίς rhís / ῥῑ́ν rhī́n / Riecher “nose”   ⇔ rhinoceros PSM  𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout  
 
 

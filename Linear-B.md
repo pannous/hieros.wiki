@@ -6,6 +6,8 @@ Mycenaean:
 
 see https://raw.githubusercontent.com/pannous/hieros/master/abc/Linear_B.tsv  
 
+Signs look markedly different with font Aegean, see abc/Aegean.html
+
 Todo refactor as AEGEAN Linear script containing  
 
 Linear-A :  

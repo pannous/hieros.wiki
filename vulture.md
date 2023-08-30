@@ -42,3 +42,6 @@ nattoraq “eagle’s beak”  => “crookedly whittled bone, part of towlines f
 
 
 𓁹 𓄿  رَخَم raḵam, “Egyptian vulture”  
+
+# Zoroastarianism
+Vultures play an important role in Zoroastarianism by eating the dead.

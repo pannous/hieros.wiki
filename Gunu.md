@@ -132,7 +132,7 @@ Sign | Root | Base | meaning
 𒆖	|	KAK × IGI GUNU|𒆕|  
 𒆱	|	KUL GUNU |[[𒆰]]|  
 𒇋	|	LAGAB × IGI GUNU| [[𒆸]]𒅊𒅆  
-𒇯	|	LAGAR GUNU| [[𒇬]]|𒇰  
+𒇯	|	LAGAR GUNU| [[𒇬]]|𒇰  𒆠𒇯 KI•LAGAN  खलिहान khalihan
 [[𒈢]]	|	MA GUNU |[[𒈠]]| alma, mer, μῆλον mêlon, mazana : apple  
 𒈯	|	MUG GUNU | 𒈮| MUNSUB ⇔ [[monk]]  zadim; za-dim2 [128x] stone-cutter; bow-maker  
 𒈽	|	MUSH3 GUNU | [[𒄷]]|| 𓅓 [[Musen]] big bird  

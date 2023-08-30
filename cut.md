@@ -280,3 +280,5 @@ slice”, kāt n. “round piece of sugar cane cut off”, kātlī f. “slice�
 𒆳𒍝𒅖;𒆳𒍝𒋡	kurza-; kur-za-iš; kur-za-qa	"weave" kürzen;) > kutoa kuduma kude "weave" > [[cut]]  
 
 چطل chaṭal "fork" ϣⲗⲓⲧ šlit
+
+குத்து kuttu "pierce"

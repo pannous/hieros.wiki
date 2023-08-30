@@ -132,3 +132,11 @@ qırmısqa ≈ formaica  ( [[ant]] )
 𐘾 •shield •se'kielde
 𐘾 •shield ខែល khael
 𐘾 •shield kalasag
+
+
+# gourd <> fruit
+𒆳𒁲𒈝	kur-di-lum	kurdilum	#kurdillu fruit tree			
+𓉐 𓂋 𓏏 𓍁 𓈓 gourd @ [[garden]] ≈ [[guard]] gate
+𓍁 𓂋 𓏏       gourd / fruit
+𓂧 𓏘 𓂋 𓏏 𓂷 ć'qurt d'qurt ≈ (the) gourd
+

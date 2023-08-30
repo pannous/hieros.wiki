@@ -483,3 +483,7 @@ The /a/ of 𒀀𒉈𒉈 a-ne-ne /anēnē/ contracts with a preceding vowel:
 𒅆𒉈𒉈𒂠 ― igi-ne-ne-še₃ /igînēnēše/ ― before their eyes
 
 𒂍𒈬 ― e₂-g̃u₁₀ /eg̃ûm/ ― it's my house
+
+# compound nouns
+compound noun order is inverse to Germanic etc:
+𒆠𒆤 place(of)mat(s) matted place 

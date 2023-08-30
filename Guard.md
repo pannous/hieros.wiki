@@ -9,6 +9,8 @@
 [[𓄣]] √cure ხურავს  xurɑvs secure বন্ধ করা bôndh kôra סָגַר sagár 𐎒𐎂𐎗 sera къовла  qʼɔ͡ʊlə аркра   ɑrkʼrɑ SHUT  
 [[𓄣]] [[care]] ™  
 [[󳈓]] guard ⇔ 𓎼 𓅱 𓃒 gaw "cow" 󳈒 󳈓 󳈔 󳈕 󳈖 [[herd]] < 𓃒  
+[[𓊏]] 𓈙 𓊃 𓊪 𓊏 [[separate]] ⲥⲃⲑⲁⲓⲟⲩ ↔ ⲥⲟⲃⲧ fences ⇔ 𓊏 𓊪 𓇹 seventh  
+𒊺 še < dix 10 in 𒆠𒊺𒅕 ki.δe.er גידר gidér Gatter çitle cercar clôture "fence" <> [[close]]ure 
 
 [[𒆤]] GEᵈ [[𓊀]] gate < guard < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu  
 [[𒄄]] GI₄ [[guard]] in 𒅖𒄄	sahar-gi₄	dust-guard

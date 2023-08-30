@@ -295,3 +295,8 @@ suk
 # sun set
 𒌓𒋙 sunset #šamši 𒋙 šuš [[set]] in 𒌓𒋙𒍑 utu-šu₂uš 𒌓𒋙 utu-šuš₂  utušuš  sunset; the West
 [[west]]
+
+# 𒅆 ≈ 𒌓  𓁹 ≈ 𓇳
+𒄿𒅆	i-ši	iši	radiance #šalummatum 
+
+𒃟	itima (GA₂×MI)	itima	shrine, chapel	a'tomb timo deem Denkmal Turm türbe? GA₂×MI chamber		#kişşu chaisse

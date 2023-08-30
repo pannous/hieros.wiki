@@ -43,7 +43,8 @@
 𒋭 𒋮 ţābu 𒋫𒁍 ṭabu [[top]]
 𒄞 GUD 𒋭 good
 𒄠 AM in 𒄠 ḫamāṭu ≈ 𒀫 amar ≈ AM 𒄠 •MAᵘⁿᵗ 𓏠 𓈖 𓃒 ammonite ≈ 𒋛
-
+𒂷 GÁ ≈ goat in 𒃢 ≈ 𒂷𒉺 GÁ×PA [[capre]] كَبْش kabš כֶּבֶשׂ kéḇeś 𐤊𐤁𐤔 kbš “sheeps” 𐁒 𐘒 𐀥 𐘏 
+𒂷 GÁ ≈ chorn ?
 
 ☽ տարի tari 𐌕𐌉𐌖𐌓 tiur [[𒋫]] [[taur]]ᵒⁿ > corn > horn  
 
