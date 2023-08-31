@@ -39,6 +39,10 @@ The complement reading of 𓈎 𓍜 can be inferred:
 
 𓄿 𓊪 𓂧 𓅬 | duck, bird | Erpel a'pato [[𓅭]]𓏏  
 
+𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ⋍ duck™ ዳክየ dakyä ⋍ اردک ordak 𓇳𓅭 itik “a duck”  
+𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula™ ⋍ drake  ( L via ll 𓇋 𓇋 𓏏 carian 𓏏 𐊣 Λ deLata cul≈let )
+
+
 # very strong Aᵐ M [[complement]] dialectic
 𒀉𒄣𒊒 •šōb-qu-ru ⋍  Schöpfkelle  “spoon” < ϣⲱⲃ šōbᵒⁿ  
 𒀉𒄣𒊒    ᵐ-qu-ru ⇔ مغرفة mḡarfa  “spoon”  чӏакъв č'aq'w  

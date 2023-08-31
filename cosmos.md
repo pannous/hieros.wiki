@@ -194,3 +194,5 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 𒀭𒆠𒋙𒀀  an-ki-šu₂a  ankišua  the extent of heaven and earth   
 𒀭𒊮 an-šag₄  anšag the interior of heaven        #qereb šamê    heaven
 𒀭𒊹 an-šar₂  anšar the entirety of heaven  universe    #?    heaven
+
+𒆣 kislah₂ 𒆠𒌓 kislah 𒆠𒆗 kislah₃   uncultivated, uninhabited, cleared land; empty house lot

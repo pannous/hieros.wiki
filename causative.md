@@ -303,3 +303,6 @@ Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, 
 fall <> fell
 Haut <> häuten
 …
+
+
+𒇲	la₂ line / row Reihe <> serial sıralı "ordered"

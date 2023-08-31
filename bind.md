@@ -92,6 +92,9 @@ bind ⇔ [[cord]]
 
 => [[𓌝]] 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/  
 
+𒇲;𒆷;𒇳 la₂;la;lal₂ la  to bind, binding  lotu lidh lier ligi lligar ligāre PIE *leyǵ “to bind” رَبَطَ rabaṭa <> lasso  lligar ≈ nugar <> yoke! <++   
+
+
 ## zurren
 zurgi ზურგი = [[back]] zurück #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
 zurig ⇔ √ר־כ־ב r-c-b rück-up  

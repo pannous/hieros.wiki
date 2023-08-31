@@ -18,6 +18,9 @@ _  𒌋𒐀·𒋰𒈫 ≈ 𒌋𒐺𒈫 𒌋𒐺𒁹𒁹 #niri yoke
 𒉌𒄿𒊒 ni-i-ru 𒆟  •ñir 𒆟  gir₁₁ | yoke | ярмо́ jarmó ꙗрьмъ jarĭmŭ ⇔ 𒂡 ḫir PIE *h₂er- “to join”  
 𒉌𒄿𒊑 ni-i-ri niri “yoke” 𓅘 𓎛 𓃀 𓏴 𓂡 vs zugón "yoke"	↔ Zügel  vs *yugóm "yoke" Joch  
 
+𒇲;𒆷;𒇳 la₂;la;lal₂ la  to bind , binding  lotu lidh lier ligi lligar ligāre PIE *leyǵ “to bind” رَبَطَ rabaṭa <> lasso  lligar ≈ nugar <> yoke! <++   
+
+
 
   𒀊𒊭𒉡 	ab-ša-nu apis'harness  
   𒀊𒊭𒉡 	harness, yoke  

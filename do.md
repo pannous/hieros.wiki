@@ -3,6 +3,7 @@
 [[𓂡]] [[𒀉]]⇔ [idû](do) 又 YAD yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
 [[𓀜]]  
 [[𒁲]] DI do?  
+[[𒋳]] TAG TUKU 𓋭 -[[do]] suffix
 [[𐀈]] do 𓂞 don / dose
 
 d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
