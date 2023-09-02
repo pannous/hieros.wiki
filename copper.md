@@ -1,7 +1,12 @@
 see [[metal]]s  
 
+♀ copper see 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] see 𒀭𒈹 [[venus]] çupan
+🜨 copper-acids "verdigris" 𓐍 green-gray  
+
 𐀏𐀒	ka-ko	χαλκός	chalkos	copper
 𐀏𐀐𐀊𐀠	ka-ke-ja-piʳ	χαλ'κείαφιʳ 𒆬 KU₃'copper!	
+
+♀ copper <> çoban çupan چوبان çoban çolpan 𓋴 𓃀 𓄿 𓇼 𓇳 "Venus" 
 
 𒄘𒁇	gu₂bar (copper) metal ingot 2. [[cup]] 3. a measure
 
@@ -47,3 +52,6 @@ Sicily [chisel](chisel) [Susa](Susa) スズ suzu @ Scythian
 Qoph, Cobra, Käfer, Copper, Kopf, (ver)Käufter?, Schopf, Haupt, Koban, quib, gypt, keep … ? <<  
 
 ⲁⲗⲕⲟⲡⲣⲟⲥ 	 🇬🇷 m. a brittle metal used in making red ink ⇔ copper  
+
+🜨 ≈ ♀ शुक्र śukra শুক্ৰ গ্ৰহ xukro groh သောကြာ sau:kra ዘሃራ zähara الزُّهَرَة az-zuhara Зөһрә Zöhrä 𒀭𒈹 Ištar "Venus"
+

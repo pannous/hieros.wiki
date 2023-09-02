@@ -160,3 +160,7 @@ With cluster simplication in Hurrian (*β < *bhr-)
 𓋴 𓅓 𓅱 𓆰 𓏥 | •figs •fruits | 𐍃𐌼𐌰𐌺𐌺𐌰! smȍkva смо̏ква smokey Schmeck;)    ++
 
 
+# pomegranate naranja lemon
+𒉡𒌫𒈠 nurmû նուռն nuṙn νάριν nárin նուռ nuṙ انار anâr ნარი nari нар nar "pomegranate" <>
+𒉡𒌫𒈠 nurmû ≈ 𒉡𒊏𒀭𒋾 nu-ra-an-ti nuranti <> naranja  
+𒉡𒌫𒈠 nurmûⁿ ≈ 𐎍𐎗𐎎𐎐 lrmn ⲗⲉϩⲙⲉⲛ lehmen <> lemon <> ሩማን ruman ሮማን roman

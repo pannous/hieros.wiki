@@ -1,6 +1,6 @@
 ### Power
 
-[𓅢](𓅢) Pfau 𒆑 ≈ 𒉾
+[𓅢](𓅢) [[𓅡]] Pfau 𒆑 ≈ 𒉾
 [[𓄈]] boss basileo ⇔ bos [[𓃾]][[𓃒]] bull  
 [[𓄊]]  
 [[𓅜]] 𓐍 𓏛 ἀρχή arkhḗ …archy (authority, power) Wache  

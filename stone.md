@@ -13,6 +13,8 @@
 
 𒎎 𒉌𒌓 lí.utᵘ lithᵒ 𒇷 LIᵗʰ 𓊌 stone
 
+λιτός litós "schlicht" al'таш 𓊌
+
 remnants of some lost syllable xor article
 
 # sun ≈ stone ?

@@ -15,6 +15,8 @@
 [[𒆤]] GEᵈ [[𓊀]] gate < guard < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu  
 [[𒄄]] GI₄ [[guard]] in 𒅖𒄄	sahar-gi₄	dust-guard
 [[𒃼]] 𒃼𒁺	gar₃-du	gardu guard, soldier	#qardu [[guerre]]  
+[[𒆸]] GUR₄ guard 𒆸 LAGAB "block" •gab "rail, fence, side-wall"
+
 
 [[𒃡]] ʷur₃ Wehr [[ward]]
 

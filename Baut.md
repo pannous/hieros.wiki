@@ -7,8 +7,10 @@
 [[𓀨]] 𒀊𒋾𒅅𒈠 bautiq.me 𓀨 √patāqu build [[𓊅]]  
 [[𓀨]] baun < born
 [[𒂡]] ⇔ 𒂦 BAD3 Baut  ( 𜒩 𒂡 Ezen )
+[[𒆸]] LAGAB "block" 𓊪 pahýl pařez barrier बाधा bādhā 
 𜒩 ⇔ 𜒫 BAD @Proto-Cuneiform  𜒩+𒀸 BAD3a 𜒫≈𜒩+𒀭 BAD3b
 𒄵𒌅 	bir-tu > “fort” ⇔ baut
+
 
 𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 | chapel| 📣 Baut
 𓏠 𓈖 𓈎 𓃀 𓉐 | chapel | monqapa(al) monk-chapel 𓂓𓉘  𓂓𓂋𓉬  Mönchs Kappelle < Qarbal 𓈎𓃀𓉐 

@@ -81,6 +81,12 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 
 # [[copper]] metal
 
+♀ copper see 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] see 𒀭𒈹 [[venus]] 
+🜨 copper-acids "verdigris" 𓐍 green-gray  
+
+𐀏𐀒	ka-ko	χαλκός	chalkos	copper
+𐀏𐀐𐀊𐀠	ka-ke-ja-piʳ	χαλ'κείαφιʳ 𒆬 KU₃'copper!	
+
 𒄘𒁇	gu₂bar (copper) ingot 2. [[cup]] 3. a measure  
 
 𒍏 URUD "red" réz Erz  
@@ -225,7 +231,7 @@ arsenic bronze before tin bronze, all three likely related
 [[𒍐]] tu₃  tin  
 tin < ⲑⲣⲁⲛ ≈ tu₃.urudᵒⁿ  
 𒀭𒈾𒆪 an-na-ku  	lead, tin  ⇔ aqua [[𒀀]] ?  
-𒀭𒈾  an-na "tin or lead" #annaku  
+𒀭𒈾  an-na "tin or lead" #annaku <> copper 
 𒀭𒈾 ᴰna *dinom *tiną tina tin ☑  
 𒀭𒈾 ⲑⲣⲁⲛ ⇔ stern star  
 

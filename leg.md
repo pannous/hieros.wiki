@@ -17,7 +17,9 @@ Estonian: jalg leg <> walk
 
 𒁺𒁺 	lah5 𒁻 lah4	bring	plural stem of 𒁲 de to bring	
 
-
+# 𓍏 𓃀 𓅡 leg ≈ laq
+𒋃𒋃𒄣 	laq-laq-qu लकलक laklak لَقْلَق laqlaq λελέκι leléki 𓍏 𓃀 𓅡 "stork"  <> 𒀀𒊩𒄷
+𒋃𒋃𒄣 	laq-laq-qu لَقْلَق lãqlaq longleg
 
 لنگ leng leg limb limp lug@ Kush  
 लङ्ग laṅga “lame" => लंबी lambī [[long]] langsam  

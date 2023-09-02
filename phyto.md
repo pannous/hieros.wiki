@@ -94,3 +94,5 @@ pelce “puddle” Lithuanian
 𓃀 𓆰 φύλλον phúllon phylo- falevél folliage bulung leaf Laub 
 
 סרפד sirpád "nettle"
+
+𒆸 LAGAB "block" 𓊪 pahýl pařez "stump" <> пун pun, pen, talpón

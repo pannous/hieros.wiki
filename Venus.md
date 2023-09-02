@@ -26,20 +26,28 @@
 
 𓋴 𓋹 𓈖 𓐍 ⇔ 𔒒 [[sphinx]]  
 
-󲊡 󲋦 󲅨 󲏄 󲌭 󲇅 󲂨 󲊮 󲎢 󲇊 󲂩 󲏬 󲏂 󲍶 󲍹 󲂪 󲂫 󲈢 󲄖 󲄗 | ☀ ☼ 🌞 𒀭 𓇼 ♀ "morning star"
 
 # zwein
 Venus binary double star ( morning and evening star )  
 [[𓋹]] [𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ [[sank]]™ < •zwank < •çphnk [[ⲱ]]  
 
+
+
 # 𒀭𒌋𒐊 Ishtar 𓇼 Isis ᵛInanna
 𒀭𒌋𒐊 ᵈ15 fünfteenᵘˢ ≈ Venus ᵛInanna  
 𒀭𒌋𒐊 ᵈ15 Ishtar 𓇼 star ⇔ Astra [[Ashur]]  
 
+# Shining Star
+󲊡 󲋦 󲅨 󲏄 󲌭 󲇅 󲂨 󲊮 󲎢 󲇊 󲂩 󲏬 󲏂 󲍶 󲍹 󲂪 󲂫 󲈢 󲄖 󲄗 | ☀ ☼ 🌞 𒀭 𓇼 ♀ "morning star"
+♀ ዘሃራ zähara الزُّهَرَة az-zuhara Зөһрә Zöhrä 𒀭𒈹 Ištar "Venus"
+♀ शुक्र śukra শুক্ৰ গ্ৰহ xukro groh သောကြာ sau:kra 
+♀ •Sarah > Hera > Ἔρως Érōs Вене́ра Venéra "Venus"
+
 # •Ispar < Ἕσπερος Hésperos "West Star"
 
 Hesperus & Phosphorus 
-𓋴 𓃀 𓄿 𓇼 𓇳
+𓋴 𓃀 𓄿 𓇼 𓇳  ה'sper π'spor 
+𓋴 𓃀 𓄿 𓇼 𓇳  <> چوبان çoban çupan çoban çolpan "Venus" @ Turkic / Mongolic
 
 https://en.wikipedia.org/wiki/Hesperus   West Star
 https://en.wikipedia.org/wiki/Phosphorus East Star "Astraios"
@@ -67,9 +75,9 @@ Venus is normally called either “the phoenix bird” or “the heron bird” a
 
 𔑘 #FEMINA 𒉿𒈾𒀜𒋾𒅖 wanattis ⇔ [phoenit](phoenix) native 𓄟 𓅸  
 
-♀ Venus < [[gyne]] gʷḗn queen  
+♀ Venus < [[gyne]] gʷḗn [[queen]] •Gjana: 
 
-♀ Venus < Janus < Devus Deivan 𔗢 /TANA/ Diana ♀ ?  
+♀ Venus < ᵈJanus / ᵍJana < Devus / Deva Deivan 𔗢 /TANA/ Diana ♀ ?  
 
 ♀ gʷḗn ⇔ Kunde Kunigunde ?  
 
@@ -136,6 +144,7 @@ After the Old Babylonian period, Dilbat replaced Ninsi’anna as a name for Venu
 [[𓃹]]  
 Unut (Wenet or Wenut) - A protective goddess worshipped at Hermopolis and known as "The Swift One". She was depicted as a woman with a rabbit's head or a serpent with a rabbit's head and is often referred to as "the rabbit goddess". She was associated with the god Wenenu, depicted as a man with a rabbit's head, who was an aspect of Osiris or sometimes Ra. She is known primarily from amulets showing her image.  
 
+♀ Афродїта Afrodita Ἀφροδίτη Aphrodite Afro-Deity
 Aphrodite @ Africa ( Hesperus south of Atlas )
 Hesperides = Nymphs = Atlantides
 
@@ -144,3 +153,5 @@ Hesperides = Nymphs = Atlantides
 皖 wǎn    bright; bright star •[[Venus]] Anhui
 
 𒀭𒁀𒌑 •ᵈba-u₂ Bau (healing and fertility goddess, daughter of Anu, wife of Ning̃irsuk)
+
+𓋴 𓃀 𓄿 𓇼 𓇳  <> چوبان çoban çupan çoban <> Cobain Kopernik Copernicus Kepler 
