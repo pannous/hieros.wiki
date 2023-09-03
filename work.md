@@ -32,6 +32,8 @@
 𓊪 𓏏 𓎛 | “create” |potah ဖန်တီး hpanti 𒁀𒉡 ba-nu banu •bauen बनाना banānā បង្ក bɑngkɑɑ ဖန် hpan  
 𓊪 𓏏 𓎛 | “create” | آفریدن âfaridan בָּרָא bará  
 
+𓅡 𓎡 𓂡 •paduk 𒋛𒄑𒉻𒂁 Sieges Paddug "wage earner" <> 𒇷𒇷𒁉𒋝𒄷 ?
+
 Pack Esel [[𓃘]] 𓎤 𓊪 ⇔  
 
 ج ه د	ʒ-ι-d	Jud:geht:work ⇔ gather  

@@ -3,6 +3,8 @@
 
 𒄀𒈾 giʳna ⇔ [[grain]] vs [[cane]]  
 
+𒊺𒈗 ripe grain <> [[crown]]
+
 grains =  
 [𓈎](𓈎) 𓄿 [𓅱](𓅱) 𓈒 𓏥  
 q.air.un.𓈒𓏥 ⋍  

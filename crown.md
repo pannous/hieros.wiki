@@ -7,8 +7,6 @@
 𐀒𐀫𐀜𐀸𐀭 ko-ro-no-we-sa  κορωνόFεσσα (κορωνός  •curve •crook •crown   (pot decoration)‘ko-ro-nο-’ like: (κορωνός= curved,crooked/κορώνη= sea-crow
 
 
-war crown see Mars  
-
 https://en.wikipedia.org/wiki/Crowns_of_Egypt  
 
 
@@ -18,7 +16,7 @@ Uraeus – Rearing Cobra
 𓋔 Deshret (red crown) 	uraeus pharaohs of Lower Egypt and the desert Red Land; the deities Horus, Wadjet and Neith  
 𓋚 Atef	hedjet with ostrich feathers, worn by	Osiris,  
 𓋖 Pschent, Greek ψχεντ, Egyptian sḫm.tỉ, sekhemti (double crown) 	deshret and hedjet; uraeus and vulture 	pharaohs, and their Horus  
-
+𓋙 Khepresh (blue crown or war crown) uraeus see [[Mars]] New Kingdom pharaohs in battle and ceremonies  
 
 𒋦 suhurᵒⁿ ≈ crown, canopy; tuft, plume; crown (of a tree)  
 𒄗 suhʳᵒⁿ ≈ crown
@@ -31,11 +29,9 @@ Uraeus – Rearing Cobra
 
 𒃞 GA₂×ME+EN 𒇘𒂗 men₄ 𓋳 garment #agû “men” tiara, type of crown
 
-𒃲 crown in 𒈗 lugal  𒃲 𒇽  
+𒃲 crown in 𒈗 lugal  𒃲 𒇽  <> 𒊺𒈗 [[grain]] 
 
 𒃲𒌺;𒆥𒃲 crown grandee; crown authority over land
-
-𓋙 Khepresh (blue crown or war crown) uraeus 	New Kingdom pharaohs in battle and ceremonies  
 
 𒋦 suhurᵒⁿ crown (of a tree); tuft, plume
 
