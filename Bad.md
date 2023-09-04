@@ -129,6 +129,7 @@ bad ⇔ ominous abominiation
 
 # mean > mal
 𓏠 𓈖 𓅪  𓀀 | sick man |  
+𒀠𒈤𒈤 al-mah-mah ¬maha mal sick? 
 
 # 𓏱 mar > mal
 𓍋 𓅓 𓂋 𓅁 | sick man, displeasing | √mur 𓏱  mortal > mal malade ⇔ misery  

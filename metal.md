@@ -80,7 +80,6 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𒍐 URUDU red-copper-rod [[𓈘]] [[𓈐]] ⇔ pure bar 𒁇  
 
 # [[copper]] metal
-
 ♀ copper see 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] see 𒀭𒈹 [[venus]] 
 🜨 copper-acids "verdigris" 𓐍 green-gray  
 

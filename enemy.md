@@ -1,5 +1,7 @@
 # enemy
 
+enemy ≈ un¬amigo ≈ inimīcus <> anemigu ≈ nemìg ≈ anmik 
+
 𓐍 𓋴 𓍙 𓆑 | opponent|
 
 𒇽𒉽	lu₂kur₂	stranger

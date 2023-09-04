@@ -5,7 +5,7 @@
 𓎡 𓄿 𓅱 | çarun | GREEN | GRÜN/𒊬kiri*/κρῑ́νω/𒊬šar/sharun 𓆶/𓆴!𓇅𓇆 rejuvenate ⋍ 𓍯𓆓𓇅𓅱 ⋍ 𓍱𓇆 !?  𓋴𓇅𓆓 ⇨REIN  
 𓎡 𓄿 𓅱 | yaraq | GREEN | RTL: 𓅱𓄿𓎡 verdge viridis (old 𓎡 Tasse)  
 
-𓐍 green-gray 🜨 "verdigris" copper-acids 𓄿 𓐍 | grow green
+𓐍 green-gray 🜨 "verdigris" copper -acids 𓄿 𓐍 | grow green
 
 𒂁 	kurun √grün "good" √grund?  
 

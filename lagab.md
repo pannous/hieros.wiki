@@ -8,4 +8,4 @@
 [[𒀶]] ARGAB  
 [[𒀿]] AŠGAB  
 [[𒆏]] GAB2 GÚB [[𓂢]] [[geber]] [[grab]]  
-𒉢𒁓𒆷	lagaš	Lager	storehouse	#nakamtu 
+𒉢 𒁓𒆷	lagaš	Lager	storehouse	#nakamtu 

@@ -48,4 +48,5 @@ leqê 𒋾𒂊 Lese legen
 leqe 𒇷𒂊𒄀,𒇷𒄀
 leqi 𒇷𒂊𒆠
 
-
+# 𓍏 𓃀 𓅡 leg ≈ laq
+𒇷𒇷𒁉𒋝𒄷;𒈜𒈜𒁉𒋝𒄷;𒇷𒇷𒄀𒅊𒅊𒄷

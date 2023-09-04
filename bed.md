@@ -4,6 +4,9 @@
 
 [[𐎎]][[𐎉]][[𐎚]] mbeṭt Bett/[[Mat]]te מיטה מִטָּה  
 
+𒄑𒈿 eršu עַרְסָא ʿarsā < •artha < ዐራት ʿärat < •hartha 𓎛 𓂝 𓍘 𓇋 𓆱 𓏤 #ḥꜥtj "bed"
+𒄑𒈿 eršu עַרְסָא ʿarsā ma.arsā 𒈥𒋗 mar-šu maršu 𒄑𒈥𒋳   ĝeš mar-šum maršum "bed"
+
 𒄑𒈠𒀠𒌈;𒄑𒈠𒀀𒀠𒌈  ĝeš ma-al-tum;ĝeš ma-a-al-tum mayaltum “bed” maˡt > mat
 
 

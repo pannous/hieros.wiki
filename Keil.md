@@ -4,6 +4,7 @@
 
 𐘸 𐀑 𐚠 𐘹 𐛗 𐃉 𐃋 𐙢 [[Keil]] series 𐀑 𐚠 𐜧 𐜨 𐜩 𐜪 𐜫 𐘸 KI 𐀑 ki
 
+𒁹 #ikkillu Keilerei "lamentation; clamor, uproar" 𒀸 makkaš₂ [[mace]]
 
 𓈔 Keil 𓄹 ⇔ Beil 𓃀 𓈔  
 

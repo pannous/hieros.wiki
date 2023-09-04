@@ -11,6 +11,8 @@ PIE *H4eğ- ‘mener, guider’ (a well-established root)
 𓎛 𓂓 𓏛 𓏪 𓀭||god of Magic|  
 𓎛 𓂓 𓏥||magic, magic spells|Heka: Hexer / ⇔Herkules?  
 
+𒇽𒅗𒅗𒈠 lu'HeKa man? 囗囗魅 he/kou mèi "magical expert"
+
 [[ה]] 𓂓 𓇋 𓇋 𓏛 𓀭 ⇔ 𒁉 𒃻 𒉿 kaš-šá-pi caspar:sourcer  
 ה 𓂓 𓇋 𓇋 𓏏 𓏛 𓀭 ⇔ 𒁉 𒉺𒅁 𒋾 kaš-šap-ti:sorceress  
 ה 𓂓 𓇋 𓇋 𓏏 𓏛 𓀭 ⇔ 𜏇𜎅𜏂𜐲𜎂 hu-t-ta-k-na 𒄷𒌓𒋫𒀝𒈾 huttakna "my priestess"

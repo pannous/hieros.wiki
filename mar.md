@@ -17,6 +17,7 @@
 
 𓅓 𓂝 𓃭 𓏤 𓎡 … 𓏲 𓍘 𓇋 𓆱 𓌝  𒈥𒁍𒁕 mar-gid₂-da margida cart, wagon 
 
+𓈗 مَرْسًى marsan "port" <> 𒈥𒊓;𒈥𒐼	mar-sa;mar-sa₃	marsa	military depot 	
 
 𓈗 amaru [FLOOD] 𒀀𒈠𒊒;𒀀𒈠𒂗;𒂊𒈠𒊒 a-ma-ru; a-ma-ru12; e-ma-ru "flood; emergency"
 
@@ -71,3 +72,4 @@ nie überquerte das Meer
 𒈥𒆠𒋾 mar-𒆠-ti •marbeith mabet "sanctuary" @ Turk <> مَرْفَأ marfaʔ
 𒈥𒆠𒋾 mar-ki-ti mar-ti-ki menedék menhely 망명 亡命) mangmyeong <> 門 门 ⻔
 
+𒄑𒈥𒋳	ĝeš mar-šum	maršum	bed	ma.eršuᵐᵃ 𒄑 𒈿  עַרְסָא maʿarsā

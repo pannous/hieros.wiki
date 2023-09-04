@@ -90,3 +90,5 @@ remnants of some lost syllable xor article
 𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ "copper"    ≈  lith 
 𒀜𒄬 ʳad-hal ރަތުލޯ ratulō ≈ 𒍏 URUDUˡ ≈ Erz
 
+# masonry
+𒈦 MAŠ masonry in 𒎎𒈦𒁕	na₄ maš-da mašda	"stone" <> Marmor marble <> mace

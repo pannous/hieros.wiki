@@ -8,7 +8,7 @@
 [[𓍛]] Majesty (Machtsymbol)  
 [[𓌂]]𓅓𓏏 𓏥 Macht ⇔ [[Machete]]  
 [[𓌃]] mot / bat  
-[[𓆢]][[𓍊]] Narmer  
+[[𓆢]] [[𓍋]] 𓆢 [[𓍊]] Narmer  
 [[𓌹]] hamour Hammer  𓄿𓄟𓋴[[𓌄]]  
 [[𒈮]] MUG [[mace]] [[𓍛]][[𓌉]][[𓌈]][[𓌇]][[𓍊]][[𓌆]]𓏤  
 [[𒈮]] MUG < 𒈠𒀭𒂵𒊏;𒁑	ma-an-ga-ra "chisel"	mangara	> mace	#maggaru  
@@ -22,6 +22,7 @@ similar semantics with different phonetics
 
 𒅴 𒍠𒂵𒁇𒁇	eme-zag-ga-bar-bar	emezagabarbar	driveling  
 
+𒈦 MAŠ masonry in 𒎎𒈦𒁕	na₄ maš-da mašda	"stone" <> Marmor marble <> mace
 
 # machete
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  
@@ -54,3 +55,4 @@ _𒂵𒊏𒁍 [[scrape]]
 
 𓇥 𓂋 gemære 𓇋 𓐝 𓅓 𓇥 𓂋 𓊅 Gemäuer •Gemäuçer @ [[mace]]  
 
+𒁹 #ikkillu Keilerei "lamentation; clamor, uproar" 𒀸 makkaš₂ [[mace]]

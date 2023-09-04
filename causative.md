@@ -306,3 +306,5 @@ Haut <> häuten
 
 
 𒇲	la₂ line / row Reihe <> serial sıralı "ordered"
+
+λιτός litós => s'lit ≈ schlicht <> stone ?

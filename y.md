@@ -46,3 +46,5 @@ In turkic y can often be traced back to y < ğ < ǧ < ҫ ⋍ ś
 𓋴 𓇋 𓅓 𓇲 | •rain | samgari > یَامْغُورْ yāmğūr  
 𓋴 𓇋 𓅓 𓇲 | fog, mist | 𒅎𒁀𒊒 ᵡim-ba-ru  [[𒅎]] [[𓇲]] !  
 
+y < g < k in 
+enemy ≈ anemigu ≈ nemìg ≈ anmik @ Albanian

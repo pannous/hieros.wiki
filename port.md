@@ -14,3 +14,5 @@ Very old full reading of 𓇋 𓇋 fur < φέρε as in 𓉔 𓇋 𓇋 𓏏 𓇯
 𒌑𒆦𒋰𒄭𒊒 u2-paḥ-hi-ru packer "gather" (𒈜 le'paḥ <> (wolf…)pack) 𓉐 𓂋 𓂻 port
 
 ᶠaddir  [FORD]  𒀀𒉺𒄐𒉻𒋛𒀀;  ᶠaddir ford < port 𒉺𒄐!
+
+mar

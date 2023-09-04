@@ -1,5 +1,7 @@
 see [[phyto]]  
 
+𒈦 MAŠ ≈ 木树 mùshù ≈ bush in 𒄑𒈦 "plant"
+
 𒇡 bul5 “plant” ⇔ 𒆸 ≈ 𓊪 in 𒇥 PÚ "pool"  
 
 𒀳 APIN aPˡin plowⁿ in 𒀳𒇲 planter  

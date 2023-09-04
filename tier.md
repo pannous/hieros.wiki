@@ -142,3 +142,9 @@ animals of the steppe (Sahara)
 
 𓆈 σαῦρ saur 𓈙 𓄿 𓆈 ⇔ SÍR [[𒋤]] <> [[𒈲]] 𓋴 𓄜 𓆑,  𓋴 𓌬 𓏏 𓆗, 𓋴 𓍋 𓃀 𓏏 𓆙 serpent 𓋴 𓂋 𓏮 𓃱 "great"
 𓆈 ⇔ 𓋴 𓅨 𓂋 sehr viel [[8]] order 
+
+
+
+𒈦𒆕  maš-da₃
+𒈧𒆕	maš₂da₃	mašda	𓄟 𓋴 𓁒 𓃴	 gazelle calf <>
+𒈧𒁰	maš₂tarah	mašdara	young wild goat? 

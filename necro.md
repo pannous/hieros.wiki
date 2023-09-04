@@ -34,3 +34,6 @@ necō => necat@Latin "he kills, he murders"  <> [[cut]]
 𓈖 𓆓 𓇛 𓅓 ⲛⲟⲩⲧⲉⲙ <> 𓂜𓏱 •nec.muer™ nectar  "immortal"  *neḱ- (“perish, disappear”) + *-tr̥h₂ (“overcoming”) <> necro
 
 𒅃 kiši₁₁ chaos : "the Netherworld" Akk. kurnugi [[kar]] [[negro]] / [[necro]]
+
+𒇽𒃻𒋧𒆠 		lu₂niĝ₂sig₁₀-ge₅	
+𒇽 𒃻𒆠𒋧𒂵	lu₂niĝ₂ki-sig₁₀-ga luniĝkisiga	le necroseur "funerary carer"

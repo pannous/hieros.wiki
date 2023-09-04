@@ -5,6 +5,11 @@
 [[𒁯]] DAR deer ⇔ [[der]] 𓄛 Rotwild  
 [[𒂉]] DUR2 [[dura]]  
 
+𒈦𒆕  maš-da₃
+𒈧𒆕	maš₂da₃	mašda	𓄟 𓋴 𓁒 𓃴	 gazelle calf <>
+
+𒈧𒁰	maš₂tarah	mašdara	young wild goat? 
+
 [[𓍑]] 𓄿 𓂋 ḏꜣr darben “need”  
 
 [[𓂞]] DA √give  دیاری dyarî darček darilo ذِرَاع ḏirāʿ direction 

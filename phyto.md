@@ -2,7 +2,7 @@
 
 PAD 𒉻 paṭ phyto plant  
 
-𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota  
+𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota पौधा paudhā plants
 
 𒌑 úᵈ 2. wood 𓆱 𓏏 𓏤  
 𒌑 úᵈ 3. weed 𓃀 𓏏 𓆰 / 𓆰 𓏏 𓏥 < phyto 𒇥  
@@ -96,3 +96,5 @@ pelce “puddle” Lithuanian
 סרפד sirpád "nettle"
 
 𒆸 LAGAB "block" 𓊪 pahýl pařez "stump" <> пун pun, pen, talpón
+
+Baum birch बिरूवा birūwā "plant"

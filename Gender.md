@@ -41,6 +41,8 @@ neuter 		| male 				| female 			| collective / comment
 
 𐀘 mu móskhos 𐂍 ‘young bull / calf’ Arm. mozi ‘calf’
 
+𐘏 ≈ 𒈦 MAŠ < 𒈧 máš ≈ 𐀘 mu <> 𐀕 me
+
 
 𐘇 Das Beil, axe is not ox
 
