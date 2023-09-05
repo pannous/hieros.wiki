@@ -1,51 +1,51 @@
-[[𓍷]] [[𓍸]] 󴣋 󴣌 󴣍 󴣎 󴣏 󴣐 [[cartouche]] name
-𓊁 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 󴊃 horus name, honory title  󴊇·… "serekh" 𓋴 𓂋 𓐍  <>
+[[𓍷]] [[𓍸]] 󴣋 󴣌 󴣍 󴣎 󴣏 󴣐 [[cartouche]] name  
+𓊁 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 󴊃 horus name, honory title  󴊇·… "serekh" 𓋴 𓂋 𓐍  ⇔  
 
-𓇳 reign 𒀭 ʳan 𓂋 𓈖 reign 𓍷 regnum name of raj / Godkings
+𓇳 reign 𒀭 ʳan 𓂋 𓈖 reign 𓍷 regnum name of raj / Godkings  
 
-𓂋 𓐍 𓏜 reckon "know" <> regency
+𓂋 𓐍 𓏜 reckon "know" ⇔ regency  
 
-𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  "name"
+𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  "name"  
 𓂋 𓈖 ⲣⲁⲛ ran (Sahidic, Bohairic Coptic) "name" ⇔ reign  
 𓂋 𓈖 reign regnum regency raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
-𓂋 𓈖 [[𓍷]] Erinnerung 
+𓂋 𓈖 [[𓍷]] Erinnerung  
 𓂋 𓈖 [[𓍷]] 'Reimen' Ruhm renommiert renominated name reknown ≠ renounce  
-𓂋 𓈖 suna @ Hausa (𓂋⋍os) ⇔ ⲉⲛ in [[ⲗ]][[ⲉ]]ⲛ :
+𓂋 𓈖 suna @ Hausa (𓂋⋍os) ⇔ ⲉⲛ in [[ⲗ]][[ⲉ]]ⲛ :  
 𓂋 𓈖 ⲗⲉⲛ (len) (Fayyumic Coptic) •le'sun 𓂋 𓈖 suna ⇔ Lesung  
 𓂋 𓈖  名 	meŋ míng (wegen 𓂋 Mund)  
 𓂋 𓈖  rememnon ⇔ remember  
 
 𓂋 𓈖  ism (latin os + mn ) *šim- Proto-Afroasiatic *sim- "name" [[semit]]  
 
-# The honorary conventions to add 𓇳 behind the name was not recorded by Greeks:
-𓊽 ˢtojdh in 𓇳𓊽𓆑 Ῥατοίσης Rá-toises Rhatoisēs Radjedef 𓇳𓊽𓆑 Djed-f-re Djedefre (modern)
+# The honorary conventions to add 𓇳 behind the name was not recorded by Greeks:  
+𓊽 ˢtojdh in 𓇳𓊽𓆑 Ῥατοίσης Rá-toises Rhatoisēs Radjedef 𓇳𓊽𓆑 Djed-f-re Djedefre (modern)  
 
-𒉆 NAM name™ "determined order; will, testament; fate, destiny" nomen es'omen 
-𒉆 نمره numero = sumero شماره ¦ 𒊑𒐑 reimen 𓂋 𓈖 
+𒉆 NAM name™ "determined order; will, testament; fate, destiny" nomen es'omen  
+𒉆 نمره numero = sumero شماره ¦ 𒊑𒐑 reimen 𓂋 𓈖  
 
-𒃻𒉆𒈠 šá-nam-ma someone se[[name]]
-𒃻𒉆	šánam #šumšu something #mimma
-𒃻𒈾𒈨 šáname something niĝname (sic) 𒉘𒀀𒋫𒈨𒀀	 aĝ₂a-ta-me-a anything	 	
+𒃻𒉆𒈠 šá-nam-ma someone se[[name]]  
+𒃻𒉆	šánam #šumšu something #mimma  
+𒃻𒈾𒈨 šáname something niĝname (sic) 𒉘𒀀𒋫𒈨𒀀	 aĝ₂a-ta-me-a anything  
 
-∑  sumero = numero
-[[sambet]] = numbered
+∑  sumero = numero  
+[[sambet]] = numbered  
 
-𒄿𒉆𒁍𒌋 i-nam-bu-u "name, call"
+𒄿𒉆𒁍𒌋 i-nam-bu-u "name, call"  
 
 𒄿𒉆𒁍𒌋 𒍣𒄫𒋙  
 i-nam-bu-u zi-kir-šú  
-a'number δecree šú
-nominate him! 
+a'number δecree šú  
+nominate him!  
 
-𒆰 NUMUN member “seed” offspring <> [[name]] [[numbers]]
+𒆰 NUMUN member “seed” offspring ⇔ [[name]] [[numbers]]  
 
 [[𒉆]][[𒈬]]  [[NAM]][[MU]] name ⇔ [[mot]]  
 
-𒅗 #inim a name nomen noun
-𒅗 ᵠinim phoneme 𒂊𒉈𒉘	ᵠe-ne-eg₃	word, matter (of affairs)	<> pheme fame
+𒅗 #inim a name nomen noun  
+𒅗 ᵠinim phoneme 𒂊𒉈𒉘	ᵠe-ne-eg₃	word, matter (of affairs)	⇔ pheme fame  
 
 
-# reign <> name ⇔ year
+# reign ⇔ name ⇔ year  
 𓂋 𓈖 𓊪 ⲣⲟⲙⲡⲓ 𓆵 𓆶 ⇔ 𒈬 MU months, name, year, [[season]] 𒊑 demotic  rnpt  
 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔 renew  
 𓆵 𓆶, 𓇋 𓆵 𓇳 , 𓏏 𓂋 𓇋 𓆵 𓇳, 𓈖 𓂋 𓇋 𓆵 𓇳, 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔, 𓆶, 𓆳 regnal year ⲗⲁⲙⲡⲓ  
@@ -55,8 +55,8 @@ nominate him!
 
 𒈬𒊬 𒌑   𒅆𒋛𒀀   𒈬𒅀  
 MU.SAR-ú  ši-ṭir  MU-ia  
-im-scrúve šcriṭir namu'ia 
-an inscribed object bearing my name 𓇑
+im-scrúve šcriṭir namu'ia  
+an inscribed object bearing my name 𓇑  
 
 
 𒆷𒀀𒈠𒀭  'lāman' name  
@@ -100,13 +100,13 @@ Sumero means número
 
 
 
-# FAME
+# FAME  
 There are hundreds of euphemism for this 𓂸 delicate object.  
 
 𒈬 MU wood 木	 mù [[𓄟]] ⇔  
 𒈬 MU man's [[𓂸]] fame (vulgar) ⇔  
 𒈬 Šatti 𓋴𓂸𓏏𓄔 (Semitic)  
 
-𓂋 𓐍 𓐍 𓏮 𓏛 | celebrated | recktiter
-𓂋 𓐍 𓇋 𓇋 𓏏 𓏥 | subjects, common folk, mankind | 
+𓂋 𓐍 𓐍 𓏮 𓏛 | celebrated | recktiter  
+𓂋 𓐍 𓇋 𓇋 𓏏 𓏥 | subjects, common folk, mankind |  
 

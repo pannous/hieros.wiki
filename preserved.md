@@ -9,7 +9,7 @@ word | meaning | preserved variants
 𓄿 [[𓋴]] [[𓐎]] | viscera | > ahscha ال أحشا  
 𓎛 [[𓃀]] [[𓅱]] 𓃒 | to bind | y'herbut يربط  
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count | ħseb @ Berber ⇔ [[7]] sieben sieve Ziffer 0 safár סָפַר < 𐎒𐎔𐎗 spr  
-𓇋 𓋴 𓊪 𓏏 𓄛 | quiver | ispatu 𒅖𒉺𒌅 iš-pa-tu 𒅖𒉺𒌈	iš-pa-tum #išpatu אַשְׁפָּה ʾašpā™ 𐎜𐎘𐎔𐎚 ủṯpt 
+𓇋 𓋴 𓊪 𓏏 𓄛 | quiver | ispatu 𒅖𒉺𒌅 iš-pa-tu 𒅖𒉺𒌈	iš-pa-tum #išpatu אַשְׁפָּה ʾašpā™ 𐎜𐎘𐎔𐎚 ủṯpt  
 [[𓈖]] [[𓊪]] [[𓂋]] 𓇋 𓇡 | grain | نَفَقَ nafaqa => 𐭭𐭠𐭯𐭪 nāfag = Nabel  
 [[𓂧]] [[𓈖]] [[𓎛]] [[𓆃]] |wing| ⲧⲉⲛϩ ডানা ḍana ⇔ down  
 𓂧 𓊪 𓇋 𓇋 [[𓆊]] | crocodile | champsai [t](the)msahh ⇔ 𓅓 𓊃 𓎛 𓆊  
@@ -60,37 +60,37 @@ word | meaning | preserved variants
 𒅕𒁀 	er-ba | [[𓊖]] 40 | ኣርባዓ ʾarbaʿa ארבעין arb‘īn  אַרְבָּעִים arba'ím  
 𓂋 𓂧 𓂾 | steps | د ر ج	d-r-ʒ	step ⇔ Trab, direction  
 𓂋 𓐍 𓏏 𓂝 | wash (clothes) | רָחַץ rakháts رَحَضَ raḥaḍa ⇔ rect… reinige rags ر ح ض r-ḥ-ḍ رَجِسَ rajisa dreck  
-𓎛 𓆑 𓄿 𓅂 𓆙 | snake| Hafa أَفْعَى ʾafʿā חויא ḥewyā
-𓈙 𓏏 𓅂 𓆉 | turtle | schildpad ܣܠܘܦܝܬܐ sallōp̄īṯā 𒊺𒈜𒁍 #šeleppû 𒃻𒅮𒈾 •šáˡbuna ≈ 𒊺𒂗𒅮𒈾 še-en-bun₂na [[PSM]]
+𓎛 𓆑 𓄿 𓅂 𓆙 | snake| Hafa أَفْعَى ʾafʿā חויא ḥewyā  
+𓈙 𓏏 𓅂 𓆉 | turtle | schildpad ܣܠܘܦܝܬܐ sallōp̄īṯā 𒊺𒈜𒁍 #šeleppû 𒃻𒅮𒈾 •šáˡbuna ≈ 𒊺𒂗𒅮𒈾 še-en-bun₂na [[PSM]]  
 
 preserved proper nouns:  
 𓃀 𓅮𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋  lake ‘bairkati Arabic ‘Birket‘ !! بركة vs البحيرة  
 
 also see [[wanderwort]]  
 
-# Many Sumerian and Akkadian words found their way into Semitic branches almost unchanged:
-𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"
-𒌑𒌋𒌋𒁺	šam-man-du šamandar شَمَنْدَر  𒌑𒄢𒁯 u₂ sumun-dar 𒌑𒇰𒊬𒊬 sumundar "beetroot"
-𒆠𒋢𒇻𒂠𒃻	KI.SU.LU.EŠ₂.GAR	kisu'luešgar جيش gēš لشکر laśkar ლაშქარი laškari leşker "army"
-[[𒉄]] NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār "carpenter" 
-[[𒁼]] išdu ≈ 𒋗𒁺 ŠU.DU 𒁼 išdu إِشَادَة ʔišāda 𐎊𐎒𐎄 ysd ייסוד yesud "foundation, base (of building)".
+# Many Sumerian and Akkadian words found their way into Semitic branches almost unchanged:  
+𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
+𒌑𒌋𒌋𒁺	šam-man-du šamandar شَمَنْدَر  𒌑𒄢𒁯 u₂ sumun-dar 𒌑𒇰𒊬𒊬 sumundar "beetroot"  
+𒆠𒋢𒇻𒂠𒃻	KI.SU.LU.EŠ₂.GAR	kisu'luešgar جيش gēš لشکر laśkar ლაშქარი laškari leşker "army"  
+[[𒉄]] NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār "carpenter"  
+[[𒁼]] išdu ≈ 𒋗𒁺 ŠU.DU 𒁼 išdu إِشَادَة ʔišāda 𐎊𐎒𐎄 ysd ייסוד yesud "foundation, base (of building)".  
 [[𒁄]] balak 	פלך פֶּלֶך pélekh Akk. pilaqqu "spindle"  
-[[𒁍]] gazin  غُصَيْن  ḡuṣayn "stick"
+[[𒁍]] gazin  غُصَيْن  ḡuṣayn "stick"  
 𒉏𒊒 nim-ru 𒊊𒌉 nemur  נִמְרָא nimrā 𓃮 “leopard”  𓌳 𓅱 𓃬 •nwmrw  
-𒈠𒁖𒆪 madakku مِدَقَّة midaqqa "pestle"
-𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"
+𒈠𒁖𒆪 madakku مِدَقَّة midaqqa "pestle"  
+𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
 
-# Egyptian locations
-Many Egyptian locations have their names derived from ancient names:
-دمنهور Damanhour  𓂧 𓏇 𓇋 𓇋 𓊖 𓏌 𓅄 domain horu "House/City/Settlement of Horus" ⲡϯⲙⲓⲛ̀ϩⲱⲣ תמנחור Temenkhūr
-ابو صير Abu Sir 𓉐 𓏤 𓊨 𓁹 𓀭 Abode Osiris'
-الفيوم Fayoum 𓅮 𓄿 𓇋 𓇋 𓆲 𓈗 𓈘  ( 𓆲 for 𓅓·𓂝 ) pa ym "The sea"
-أسيوط Asyūṭ Asyut Assiout ⲥⲓⲟⲟⲩⲧ ⲥⲓⲱⲟⲩⲧ Siōwt 𓎂 𓅱 𓏏 𓊖 •Schutz "the city that protects"
-أسوان ʾAswān Assouan Assuan Aswan Ⲥⲟⲩⲁⲛ Souan Syene 𓋴 𓃹 𓈖 𓏏 𓊖 swnt𓊖 Swenett  "trade" 𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt 
-Tell Basta 𓎰 Bastet @ Bubastis 
-Al Hatnoub "place of gold" noble hut
-Al-Ashmunayn Ashmunein Ashmounein 𐄎𓅱𓏌𓊖𓏏 "City of the Eight / Ogdoad" Ϣⲙⲟⲩⲛ Shmun 𓋉 Khemenu ḫmnw Hermoⁿpolis 
+# Egyptian locations  
+Many Egyptian locations have their names derived from ancient names:  
+دمنهور Damanhour  𓂧 𓏇 𓇋 𓇋 𓊖 𓏌 𓅄 domain horu "House/City/Settlement of Horus" ⲡϯⲙⲓⲛ̀ϩⲱⲣ תמנחור Temenkhūr  
+ابو صير Abu Sir 𓉐 𓏤 𓊨 𓁹 𓀭 Abode Osiris'  
+الفيوم Fayoum 𓅮 𓄿 𓇋 𓇋 𓆲 𓈗 𓈘  ( 𓆲 for 𓅓·𓂝 ) pa ym "The sea"  
+أسيوط Asyūṭ Asyut Assiout ⲥⲓⲟⲟⲩⲧ ⲥⲓⲱⲟⲩⲧ Siōwt 𓎂 𓅱 𓏏 𓊖 •Schutz "the city that protects"  
+أسوان ʾAswān Assouan Assuan Aswan Ⲥⲟⲩⲁⲛ Souan Syene 𓋴 𓃹 𓈖 𓏏 𓊖 swnt𓊖 Swenett  "trade" 𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt  
+Tell Basta 𓎰 Bastet @ Bubastis  
+Al Hatnoub "place of gold" noble hut  
+Al-Ashmunayn Ashmunein Ashmounein 𐄎𓅱𓏌𓊖𓏏 "City of the Eight / Ogdoad" Ϣⲙⲟⲩⲛ Shmun 𓋉 Khemenu ḫmnw Hermoⁿpolis  
 
-many more … 
-. . .
-…
+many more …  
+. . .  
+…  

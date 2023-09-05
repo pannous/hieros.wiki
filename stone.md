@@ -6,42 +6,42 @@
 
 𓇋 𓈖 𓂋 𓊌  ≈ אֶבֶן évenʳ < 𐤀𐤁𐤍 ʾbn rock 𓂋 𓊌  
 
-𓇋 𓈖 𓂋 𓊌  ≈ énir ≈ 𒎎 ni•ra ni•pra
+𓇋 𓈖 𓂋 𓊌  ≈ énir ≈ 𒎎 ni•ra ni•pra  
 
-# pithos <> lithos
+# pithos ⇔ lithos  
 [[𓅙]] 𓃀 𓏏 𓊌 brick ⲧⲱⲃⲉ tōbe ጡብ ṭub طُوبَة ṭūba 𑐀𑐟𑐥𑐵 atapā adobe tubali tube > τούβλο toúvlo = Tölpel (blockhead) ☑  
 
-𒎎 𒉌𒌓 lí.utᵘ lithᵒ 𒇷 LIᵗʰ 𓊌 stone
+𒎎 𒉌𒌓 lí.utᵘ lithᵒ 𒇷 LIᵗʰ 𓊌 stone  
 
-λιτός litós "schlicht" al'таш 𓊌
+λιτός litós "schlicht" al'таш 𓊌  
 
-remnants of some lost syllable xor article
+remnants of some lost syllable xor article  
 
-# sun ≈ stone ?
+# sun ≈ stone ?  
 𒎎 [[𒌓]][[𒉌]] سینگ sing 𐫀𐫘𐫗𐫃 "stone"  
 𒎎 [[𒌓]][[𒉌]] ☼ solana ≈ शिला śilā "stone" ⇔ silicone silex “flint, silica” 𒊩 SAL  
 𒎎 [[𒌓]][[𒉌]] bir.nit "burned" •bini™ 𐤀𐤁𐤍 ʾbn > אֶבֶן éven® 𓇋 𓈖 𓂋 𓊌 vνnir "stone"  
 𒎎 [[𒌓]][[𒉌]] 𓇶 rocaᵒⁿ rock "stone" ⇔ trocken 𓇶 | dry  
 𒎎 [[𒌓]][[𒉌]] ☼ gün ≈ khẽnẽ "stone" جندل cendel ⇔ candle  
 
-𒎎 ≈ 𒉌𒂵 in 𒎎𒀠𒉌𒂵	na₄ al-li₂ga	alliga	al'litho "stone"
+𒎎 ≈ 𒉌𒂵 in 𒎎𒀠𒉌𒂵	na₄ al-li₂ga	alliga	al'litho "stone"  
 
-𒎎;𒈾;𒎎𒈾	 na₄;na;na₄ stone(weight)	gneiᵒˢ gneiss @ 𒉌 mu₅NI มัน mina 
+𒎎;𒈾;𒎎𒈾	 na₄;na;na₄ stone(weight)	gneiᵒˢ gneiss @ 𒉌 mu₅NI มัน mina  
 
 
-# small stone
-𒊯 iškila 𓈙[[cul]] 𓊌 	石仔 sek6 seixo 자갈 ˢjagal Kiesel 小石 koishi zixir חַלּוּק ˣẖalúq  Kuller Kugel	#išqillatu 
-𒊯 pebble; container
+# small stone  
+𒊯 iškila 𓈙[[cul]] 𓊌 	石仔 sek6 seixo 자갈 ˢjagal Kiesel 小石 koishi zixir חַלּוּק ˣẖalúq  Kuller Kugel	#išqillatu  
+𒊯 pebble; container  
 
-"testicles" < testa “pot, shell” < таш taş "stoneˢ" 𒉢 šir зирх zirx zirχ 𓌨 𓂋 𓅱 ყვერი q̇veri чуурга çuurga 
-"testicles" 𓃀 𓇋 𓏏 𓊌 بَيْضَة bayḍa 𓆇𓆇 బుడ్డి buḍḍi <> pot [[beide]] [[Eier]] [[dual]]
+"testicles" < testa “pot, shell” < таш taş "stoneˢ" 𒉢 šir зирх zirx zirχ 𓌨 𓂋 𓅱 ყვერი q̇veri чуурга çuurga  
+"testicles" 𓃀 𓇋 𓏏 𓊌 بَيْضَة bayḍa 𓆇𓆇 బుడ్డి buḍḍi ⇔ pot [[beide]] [[Eier]] [[dual]]  
 
-# burned
+# burned  
 𒎎 [[𒌓]][[𒉌]] bir.nit  
-𒎎𒈾 •birᵏin.na  𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle" ☑
+𒎎𒈾 •birᵏin.na  𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle" ☑  
 𒉌𒄑 par4 	≈ petra (ligature)  
 
-# πέτρα pétra petro petri bed-rock
+# πέτρα pétra petro petri bed-rock  
 𓃀 𓇋 𓏏 𓊌 | block (of stone) |  ⇔ 𒌒𒄣 	ᶜup-qu 	block  
 [[𓅙]] 𓃀 𓏏 𓊌 brick ⲧⲱⲃⲉ tōbe ጡብ ṭub طُوبَة ṭūba 𑐀𑐟𑐥𑐵 atapā adobe tubali tube > τούβλο toúvlo = Tölpel (blockhead) ☑  
 
@@ -59,7 +59,7 @@ remnants of some lost syllable xor article
 𒄯 𒊓 𒉡 ḫur.sa.nᵘ  [[kur]][[shan]] 山 mountain  
 
 
-# rock
+# rock  
 ر ج م	r-ʒ-m	rock'ma رَجَمَ rajama “to stone; to curse”  
 
 𓅙 𓃀 𓏏 𓊌 | brick | 𒌑𒉺𒀜 ú-pa-at "brick" ⇔  
@@ -67,9 +67,9 @@ remnants of some lost syllable xor article
 𒌨𒁉𒌅 	ur-bi-tu ⇔ πέτρα build baut beith  
 𒌨𒁉𒌅 	a stone  
 
-# burned > bint
+# burned > bint  
 
-# Bint > Nit
+# Bint > Nit  
 
 𒎎 NI+IT •nit 𓇋 𓈖 𓏏 (𓊌) le'bint 𐎍𐎁𐎐𐎚 lbnt  
 
@@ -81,7 +81,7 @@ remnants of some lost syllable xor article
 𐤀𐤁𐤍 ʾbn ⇔ heben heaven hiefen  
 𐤀𐤁𐤍 ʾbn ⇔ •marbon marbel  
 
-# chert ⇔ [[hard]]
+# chert ⇔ [[hard]]  
 
 𓊌 la'ES λᾶας lâas “S” laos < λίθος líthos litho le'tho  
 
@@ -89,9 +89,9 @@ remnants of some lost syllable xor article
 
 𒆠𒆗 bad4 [[Beith]] apītu petra "hard ground"  
 
-𒀜𒄬 ᵖad-hał пӑхӑр păh̬ăr "copper" ≈ petra
-𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ "copper"    ≈  lith 
-𒀜𒄬 ʳad-hal ރަތުލޯ ratulō ≈ 𒍏 URUDUˡ ≈ Erz
+𒀜𒄬 ᵖad-hał пӑхӑр păh̬ăr "copper" ≈ petra  
+𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ "copper"    ≈  lith  
+𒀜𒄬 ʳad-hal ރަތުލޯ ratulō ≈ 𒍏 URUDUˡ ≈ Erz  
 
-# masonry
-𒈦 MAŠ masonry in 𒎎𒈦𒁕	na₄ maš-da mašda	"stone" <> Marmor marble <> mace
+# masonry  
+𒈦 MAŠ masonry in 𒎎𒈦𒁕	na₄ maš-da mašda	"stone" ⇔ Marmor marble ⇔ mace  

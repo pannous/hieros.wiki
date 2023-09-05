@@ -4,14 +4,14 @@ NUMBERS
 2 𓏮 𓏭 𓏻  
 3 𓏥 𓏦 𓏧 𓏨  𓏩 𓏪  𓏫  𓏬  
 
-Orders (⁰) ¹ ² ³ ⁴ ⁵ ⁶ ⁷
+Orders (⁰) ¹ ² ³ ⁴ ⁵ ⁶ ⁷  
 𓏺 𓏻 𓏼 𓏽 𓏾 𓏿 𓐀 𓐁 𓐂 𓐃 1…9 𓐄 𓐅 𓐆 𓐇 𓐈 𓐉 𓐊 𓐋 𓐌  
 𓎆 𓎇 𓎈 𓎉 𓎊 𓎋 𓎌 𓎍 𓎎 10…90 𓎏 𓎐 𓎑 𓎒  
-𓏲
-𓆼 ⚸
-𓂭 
-𓆐 
-𓁨 highest
+𓏲  
+𓆼 ⚸  
+𓂭  
+𓆐  
+𓁨 highest  
 
 𓂋𔖱 fractions 1/r 󳝧 ⅟ 𓂋𓏻 ½ 𓂋𓏼 ⅓ 𓂋𓏽 ¼ 𓂋𓎆 1/10 … 󳚤 ⅔ 󳚧 ¾  󳚣 … 󳚥 ? 󳚦 󳚩 󳚨 ½ᵏ!  
 
@@ -36,9 +36,9 @@ AEGEAN :
 
 𒆰 NUMUN member ⇔ [[numbers]]  
 
-𒉆 NAM نمره numero = sumero شماره SIM 𒉆 ∑ 
+𒉆 NAM نمره numero = sumero شماره SIM 𒉆 ∑  
 
-Order | base
+Order | base  
 1 | 10⁰ = 𐄇 ≈ 𓏤  
 2 | 10¹ = 𐄐 ≈ 𓏏  
 3 | 10² = 𐄙 ≈ 𓏲  
@@ -108,7 +108,7 @@ Coudée-turin Lineal (ruler)
 [𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [[𓅱]] [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
 [𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count, [com](CON)pute[𓅯](𓅯)  
 
-# count
+# count  
 
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | tanga @ Bantu  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | count > গোনা gōna[[tu]]  
@@ -119,7 +119,7 @@ Coudée-turin Lineal (ruler)
 𒋃 •CND count 𒋃 Kante 𒋃 knead  
 𒋃 •CND count recount 𓂋 𓐍 𓏜 [[reckon]] 𒍪 rēķināt rechnen  
 
-# Ziffern
+# Ziffern  
 صِفر sefrᵒ zero 0 Ziffer 0  
 
 סָפַר safár cipher "writing, book"  
@@ -132,7 +132,7 @@ Coudée-turin Lineal (ruler)
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl թիւ Teil tʿiw tell tellan telja თვლა tvla [[count]] ( L reading )  
 
 
-# counting numbers
+# counting numbers  
 sumero ⇔ numero  
 sumber ⇔ number  
 
@@ -145,13 +145,13 @@ sumber ⇔ number
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero شنبه šambe [[sambet]] december  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero < sumber > 𐎒𐎔𐎗 spr ה safár סָפַר < 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛  
 
-# con
+# con  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[com]] [[sym]] [[syn]] 𓎛 𓈖 𓂝 hand ʰ[[and]] add et &  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[sym]] [[sys]] számol "count" [[𓊃]] [[∑]]  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[syn]] [[sys]] sy- sanamak saymak санарга sanarga "count"  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[gain]] गणयति gaṇayati  
 
-# add
+# add  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count > •gant > għadd ⇔ गणयति gaṇayati  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count > •gant > għadd > عَدَّ ʕadda عدّ ʕadd 𒋃	#uttu₂ add ⇔ arith ἀριθμέω  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[ha]]tanga hitung •huttuᵑ 𒋃	 #uttu₂  
@@ -161,15 +161,15 @@ sumber ⇔ number
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 •ʕttun    𒋃	#uttu₂	عَدَّ ʕadda	add, count, number (sic)  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count     𒋃 •CND    count, quantum "number"  
 
-# reckon
+# reckon  
 რიცხვი ricxvi = number رقِم ragim regime ριθμό rhythm arithmeo ἀριθμέω  
 𓂋 𓐍 𓏜 [[reckon]] recount rechnen räkna рахава́ць raxavácʹ  
 𓂋 𓐍 𓏜 [[reckon]] recount recognize "know"  
 
-# name
+# name  
 𓂋 𓈖 reign rīm ⇔ [[name]]  
 
-# 𓋴 𓃀 𓇼 [[sophie]]
+# 𓋴 𓃀 𓇼 [[sophie]]  
 
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < [[ha]] safár סָפַר < 𐎒𐎔𐎗 spr  
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | ح س ب ḥ-s-b حَسَبَ ḥasaba հաշիւ hašiw ܚܫܒ kheshab חָשַׁב khasháv "calculate, compute"  
@@ -224,7 +224,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 70 sevhjn ϣϥⲉ [[sambet]] 80 8mene 90 psdjw ^  
 100 𒋧 šum sem cem šimtas 𒋙*𒁹 𒌋¹⁰ 10*10 100 शंभर śambhar зуун zuun cent ϣⲉ šeᵐᵃ шъэᵐᵃ ŝɛ.meá מֵאָה 𐬯𐬀𐬙𐬆𐬨 satəm  
 100 ϢⲎⲦ cent #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
-100 ϢⲎⲦ ≈ 𓆑 𓈖 𓏏 ϥⲉⲛⲧ in hieratic ≈ 𓍢 in hieratic with more horns for 100, 200, 300 …  𓏲 Wende
+100 ϢⲎⲦ ≈ 𓆑 𓈖 𓏏 ϥⲉⲛⲧ in hieratic ≈ 𓍢 in hieratic with more horns for 100, 200, 300 …  𓏲 Wende  
 1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla ⚸ 千 1.000 qiān 𓐍𓆼𓄿𓅱 Ϣⲟ@Coptic ⇔ sun?  
 1000 𒅆 ŠI < 𒋾 TI thousand 1000 𓆼  𒅆 ŠI = ǦI ( orthography!) kilo 𓆼  
 10,000 "𓂭" 𓆓𓃀𓂝𓂭  Dba ⲧⲃⲁ (tba) ⇔ [[top]] Tauᵇsend  
@@ -267,8 +267,8 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 0 sara [𓇳](𓇳) zero 𒄭  
 0 𓎫 mull/null  
 0 𓊪 O ⇔ 𓂋/𓎛 1/∞  𓈒𓏸𓇳 solo 0 vs 1 [𓆇](𓆇) ego,ich,yek  
-1 𓈒 𓏸 𓇳 solo, see Universal History of Numbers page 176
-1 󴃰 [[moon]] mono
+1 𓈒 𓏸 𓇳 solo, see Universal History of Numbers page 176  
+1 󴃰 [[moon]] mono  
 1 mono… 𓅓 𓂝 𓅡 𓎆 𓎆 𓎆 𓌡 ! ☑  
 1 mono 𓅱𓂝 ⇔ mine 𓈖  𓈖  𓎡  
 1 Ik 𓏤 yek (Ich vs Du 2)  
@@ -295,7 +295,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 1 𓏌𓎡𓀀 ikinsi Ik/wir 𓇋𓀀 birinci (first-one) vs !!  
 2  𓎡𓀀 ikinci  youg 𓎡𓀀 kaksi  [𓀀](𓀀)⋍[sir](sir)/Sie/sensai second-one  
 2 ★cecünci ⋍ second  
-2 𓇳󴃰 see 1
+2 𓇳󴃰 see 1  
 2 tawi 𓈇 two lands  
 2 ta'owm = twin  
 2 tvi 𓏮 = 𓍘𓇋 !  
@@ -303,9 +303,9 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 2 toe  𓃅  (toe=Zeh!)  
 2 toe  𓌟 T19 toe,two,thun  𓌟  
 2 ta 𓌟 = 𓏏𓂝  to/te (𓂝Orm/𓂝Elle)  
-2 ti 𓌟     𓈎 𓋴 𓌟 кость kostĭ (bone binary) 
-2 πta 𐤁	ב β beta "2" [[both]] in Greek and Semitic [[numbers]]
-2 𓌡𓌡 
+2 ti 𓌟     𓈎 𓋴 𓌟 кость kostĭ (bone binary)  
+2 πta 𐤁	ב β beta "2" [[both]] in Greek and Semitic [[numbers]]  
+2 𓌡𓌡  
 2 𓈙𓈖𓅱𓇋 sνnui ⋍ zwein  ⇔ twin  
 2 𓈙𓈖𓅱𓇋 snuni šina@Akkat  eth'nen@Arab  
 2 ꜩwin 𓌢	    T22 twin, zwein cin@COPT cn snw/ßwn@EGY son Sohn çun@Albany zwon kin(D) չin ɕin च𐋆  
@@ -347,8 +347,8 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 4 vither 𓇋𓆑𓂧  'jfdt'  vither vier ! +++ ftetra  四 sì.tr  
 4 feaThD	𓇋𓆑𓂧		fourth  
 4 fodu 𓆑𓂧𓅱  ЧⲦⲞⲞⲨ  Qvatour  𓆑𓂧𓅱 fdw kvetur four  
-4 ftd 𓇋𓆑𓂧𓂢𓏥 4uadre
-4 𓎳 four ≈ fest? #4 Ifrah Numbers p. 176 'no known explanation'
+4 ftd 𓇋𓆑𓂧𓂢𓏥 4uadre  
+4 𓎳 four ≈ fest? #4 Ifrah Numbers p. 176 'no known explanation'  
 4 qvart 𓊖𐀏𐃏𐀤 	 fåhrt 4  cart quart 4  fiat💸 ? ⇔ KUR  
 4 qvrth 𓊖𓏴		quarter ⇔ qvrth : cross 𓏴𓊖 Kreis  
 4 Kurt/Fort 𓊖	⇔ 4 portas  𓎳𓊮𓅨  Kurt 𓊖 Qus  
@@ -356,13 +356,13 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 4 ńila  𐦊𐦊 @Uralic,Drawidian < nier 𐦊 2✕2@ Korean,Chinese,…  
 4 ńvir  𐦊𐦊 > ^^  
 4 fore- 𓏅 four 𓏅 𓈖 𓏏 pre[[ante]] front 𓏃 𓏅 phnt  
-5 𓏄 quint pent 𓏅 𓈖 𓏏 4+1 𓏃 𓏄 𓏅 𓏆 confusion
+5 𓏄 quint pent 𓏅 𓈖 𓏏 4+1 𓏃 𓏄 𓏅 𓏆 confusion  
 5 ⲡⲓⲉ  
 5 phnt	𓏅 𓏆𓈖𓏏	Pfund,front,pent,πέντε… 𓏺𓏺𓏺𓏺𓏺   Ⲧⲟⲩ ƒoyf  
 5 punch 𓏅 punsch panj  
 5 punch [𓂬](𓂬) πυγμή pugmḗ pugno panj πέντ[ε](ε) بونية bonia  
 5 point 𓂧 𓇋 𓏏  [sic] 𓇼 χoit 𓂭 point 5th order pent planet phunfth 5 五 wǔ 	PAN-theon 𓇼 = 5 AN 𓇻  
-5 pent 𓃀 𓇼 5 five, also used for numbers up to nine 𓇼𓏤=6 𓇼𓏤𓏤=7 𓇼𓏤𓏤𓏤=8 𓇼𐄊=9
+5 pent 𓃀 𓇼 5 five, also used for numbers up to nine 𓇼𓏤=6 𓇼𓏤𓏤=7 𓇼𓏤𓏤𓏤=8 𓇼𐄊=9  
 5 [ⲉ](ⲉ) psi'on  
 5 quīnque •qⲓmq khamsa@Arab  
 5 chanith 𓂧𓇋𓏏 ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 djw dqujen 5 ?  'HandKante'  
@@ -376,12 +376,12 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 7 seitsemän साथ𓊃 Zusammen ⇔ semaine sambe  
 7 sep 𓊏 𓊪 𓇹  šzep ϣⲟⲡ šop (1/7ᵗʰ)  
 7/8 !? Toth s'Ibis 𓅞		Thoth=Thepth? 𓇼𓏮 5+2 = 6+1=si+en=7  1/7=𓊏S'Pn sieben,span  
-7 𓁶 [[cept]] ≈ sept "seven" ☑  Ifrah Numbers p. 176
-8 𓁶𓇳 cept+solo see 7 + 1
+7 𓁶 [[cept]] ≈ sept "seven" ☑  Ifrah Numbers p. 176  
+8 𓁶𓇳 cept+solo see 7 + 1  
 8 𓋴|𓋴 čičman 6 + 2 / •crcman 3 + 5 (khamsa 𔑂 )  
 8 𓎛 𓏠 𓈖𓅱 čičman! vs ičman “7”  
 8 𓎛 𓏠 𓈖𓅱 अष्टम aṣṭamaⁿ  
-8 𓅞 principal divinity of 𓎛𓏠𓈖𓅱𓊖 Khemenu ( Hermopolis <> 𓎛 𓏠 𓈖 Herman )
+8 𓅞 principal divinity of 𓎛𓏠𓈖𓅱𓊖 Khemenu ( Hermopolis ⇔ 𓎛 𓏠 𓈖 Herman )  
 8 𓋴 𓏠 𓈖 𒐍 USSU(min) 𓋴 𓏠 𓈖 ( 2 * 4 ) 𒐍 DIŠ.min  
 8 𓋴 𓏠 𓈖 𒐍 ስምንት semment ሰማንቱ sämantu ሰማኒ sämani  ፰ 8  
 8 𓋴 𓏠 𓈖 𒐍 שְׁמוֹנֶה shmóne שְׁמוֹנָה shmoná  
@@ -395,46 +395,46 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 8 hast.emen  acht.iemen @PERS  
 8 kahdeksan 2-10  yhdeksän = 1-10  vs seitsemän साथ𓊃 = 7 + 1? ≠ 𓋴𓏠𓈖 8  
 8 восьмой ⋍ bosmony ϣⲙⲟⲩⲛ vs 9 𓊪𓋴𓆓 :  
-9 neun 𓌳 ≈ neon new!
+9 neun 𓌳 ≈ neon new!  
 9 neun 𓇸 = naun 𓈖 𓈗 anew 𓌳 neu 9 Ennead(9-Gods greekƒ!) ⇔ pvasser: duan 2x5 𓇽 = 10 ? 𓇷 Anubis? ⇔  
 9 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god"  
 9 Neptune ⇔ Nebo.theon [[𓋞]] 7+2  
 9 Neptune (neb'zehn "next-[[ten]]" →10 )  ≈ ninεᵗʸ ( epsilon ) ≈  
 9 Poseidonon? [𓊪](𓊪)[𓋴](𓋴)[𓆓](𓆓)[[𓏲]] #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
 9 #psD(w) 𓊪𓋴𓆓𓏲 Poseidon? ψ coptic ⲮⲒⲤ fish = 𓈖 naun <=> neun … a strech, but *postulated* in [paper](http://www.academia.edu/16403755/Phoenician_origins_of_numerals)  
-9 #psD 𓊪𓋴𓆓 p'siδ ≈ π'tiš ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra sHindra  𓊽𐤎 pro-tis = 1←10
-9 𓇶 psD "shine" ≈ nine
+9 #psD 𓊪𓋴𓆓 p'siδ ≈ π'tiš ⇔ Akkadian tiše, Arabic “tisa” aššadhig Hydra sHindra  𓊽𐤎 pro-tis = 1←10  
+9 𓇶 psD "shine" ≈ nine  
 9 kadesh=neu/neun: 𓇷𓏏𓀭𓏥 Ennead (9 gods) 𓇷𓈖 new moon  
-9 𓁶𓏤𓏤 cept+2 see 7 + 2
+9 𓁶𓏤𓏤 cept+2 see 7 + 2  
 9 yhdeksän = 1-10  
 9 དགུ dgu ⵜⵥⴰ tisʿa = 10-1 ⋍ 𑁣 = 90 (nein-ten;) negen++ 九 kiú [kur](kur) kilenc 10-1  
-10 • 
+10 •  
 10 𓎆 dash das dix تسعة tisʿa = 10-1  
 10 Ashera [[𒀭]] yishi 一十  
 10 Shin ⵜ vs sir 𑀓 = 4 @Brahmi  
 10 tent 𓎆   2nd order  [𓏏](𓏏) ten @ sumer ("DON")  
 10 dent 𓎆 'zahn' Zehn vs Zehen dah@persi  ma.dan :  
-10 dayn in 𓂋𓎆𓎆𓎆 = 1/30 = one day
-10 dayn in 𓂋𓏤𓏤𓏤𓏤𓏤𓂋𓎆𓎆𓎆 = 1/5 + 1/30 = 7/30 = one week / semaine
+10 dayn in 𓂋𓎆𓎆𓎆 = 1/30 = one day  
+10 dayn in 𓂋𓏤𓏤𓏤𓏤𓏤𓂋𓎆𓎆𓎆 = 1/5 + 1/30 = 7/30 = one week / semaine  
 10 µTen 𓎆 #mDw vs #mDj  ⲘⲎⲦ / ⲘⲦⲈ @copt umpteen 5x2 µ⋍1x10 5x2 decim 2x5 µtwon:  ⲘⲎⲦ⋍Ten backwards  
 10 µTen 𓎆 umpteen pathun பத்து [the](the) ten  
-10 𓅂 tywn ≈ ten 𓅃 falCon Horus added to nonead, nine divinities of Heliopolis (Ifrah p.177)
-14 𓅃𓎳 10+4 semaine
-17 𓁶𓎆 see cept ≈ sept 7
-19 𓌳 𓎆 neon see nine 9
+10 𓅂 tywn ≈ ten 𓅃 falCon Horus added to nonead, nine divinities of Heliopolis (Ifrah p.177)  
+14 𓅃𓎳 10+4 semaine  
+17 𓁶𓎆 see cept ≈ sept 7  
+19 𓌳 𓎆 neon see nine 9  
 20 µTwenty! 𓎆𓎆 #mdwtj ! 10*2 / 2*10 30maabe 40qvame? 50djjw 60sisin 70sevhjn 80 8mene 90 poseidón psdjw  
 20 decan DOM/DON/Dean = Judge  decan 20 𒁲 decans ⇔ 𒌗 𒌚  month  
 100 cent 𓍢 #št #šnt shund' 𓊃 centipede=cenpod𓊃𓊪𓅮!!   ϢⲎⲦ = ShmHt ShHnT = cent  
 100 hund-taut 𓅱𓍢 100 𓃡𓍢 chien 100 犬 quǎn czien 𓌕 ⇦ ḫunt cent ṣādē 𐤑 ?    whun𓍢dreht/wound𓍢thread  
-100 #šnt ≈ 𓍲 𓈖 𓏌 𓅱 𓍶 𓋪 𐙝 𐄙 :
-100 #šnt ≈ 𓋪 𐙝 𐄙 𓇳 sun :
-100 𓋪 𐙝 𐄙 (Ifrah p. 179; 1900-1200 BC) <> 𓇳 ra ring 
+100 #šnt ≈ 𓍲 𓈖 𓏌 𓅱 𓍶 𓋪 𐙝 𐄙 :  
+100 #šnt ≈ 𓋪 𐙝 𐄙 𓇳 sun :  
+100 𓋪 𐙝 𐄙 (Ifrah p. 179; 1900-1200 BC) ⇔ 𓇳 ra ring  
 100 𓏲 ra < հարիւր 	hariwr 	hariwr  
-100 𔖱 𔖲 r (Ifrah p. 179; 2000 BC)
+100 𔖱 𔖲 r (Ifrah p. 179; 2000 BC)  
 1000 𓆼 xilia KILO 𓆼calla #kha 千 1.000 qiān 𓐍𓆼𓄿𓅱     kHazar@Armenian saHasra@Sanskrit   ! vs milia!  Ϣⲟ@Coptic  
 1000 (FRüh)Tow-Zehn 𓍢x𓎆=𓆼  (Tow-cien-tent-oan-nuacht 1111.0 vs 1001 nights)  
 1000 līmi @ Akkad  mille@Ro Lilie𓆼 ⇔ limes   (k?)alif@Arab,Beja xilili@GR lily=sosan. Susan Tausend viel wie Sand?  
-1000 mire 𓁹 ≈ ↀ mille in old Roman
+1000 mire 𓁹 ≈ ↀ mille in old Roman  
 10000 𓆓𓃀𓂝𓂭  Dba tba@copt Tva tau? egal  
 10000 ešer-līmi @ Akkad xiliami@Gr/Ro  exa-līmi   LTR!!  
 10000 𒍽 LAK horses ʰešer-līmi @ Akkad  
@@ -489,7 +489,7 @@ Orders of magniture:
 𓆼	1.000 4ᵗʰTow-Zehn (𓍢𓎆)  ♀  早 zǎo ꜩau-cent giant 千 qiān CHIA? 𓆼 1.000 Kilo 千 1.000 qiān 𓐍𓆼𓄿𓅱  
 𓂭 10.000 5ᵗʰ pen pent pointer ≈ 万 Wanne = WAN 万! 𓆼𓄿 𓆼𓅱𓎸  'Myriade' 10000 𓆼 1000  ⇔ 万 wandern 𓆓𓃀𓂝𓂭  span 万 wàn  
 𓂭	10.000 D50  𓂭 point   'zig' pHan=> 万 wàn =10.000 王 wuáng  戊 wù  5th order Myriade µ  
-𓆐	100.000 6th order (S)hequa  I8   𓆐  I7  𓎛 𓀜 𓆏   Heqat frog goddess  巳 sì  己 jǐ 𒅊 ᴴIGI 𒍽 LAK 
+𓆐	100.000 6th order (S)hequa  I8   𓆐  I7  𓎛 𓀜 𓆏   Heqat frog goddess  巳 sì  己 jǐ 𒅊 ᴴIGI 𒍽 LAK  
 𓁨	1.000.000 7th order Hohei(TR?) Hauhet #HH (hoch,high,die Höhe) C11 𓁨  Mil-IAN ♀  百万=Million 100.Myriaden 1000.Gods  
 ```  
 Myriade µ Mile-Horden => Sha Ш  山 shān Scheich   nomen Nummero # Un.ge.Ziffert 𓆣 1/re-ziphrok  
@@ -561,20 +561,20 @@ Enigma :
 
 소리다 1 2 3 Seum ᵇni da®  
 
-# 3 [[season]]s three-suns
+# 3 [[season]]s three-suns  
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 seasons of the month
+# 3 seasons of the month  
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 
-# year = 12 months à 30 days
+# year = 12 months à 30 days  
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
 ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  
@@ -732,9 +732,9 @@ AEGEAN :
 
 𐄽 ≠ left liquid liter  
 
-# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡
+# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡  
 
-# WEIGHT
+# WEIGHT  
 
 𐀸 we weight 𐄸 𐀸𐀸 mina 𐁚 SWA zwein second  
 
@@ -771,7 +771,7 @@ thirty-four talents (and) twenty minas of reddish gold …
 𒶣  
 𒷆  
 
-# Dents and notches
+# Dents and notches  
 Possibly all signs were connected to numbers, but some decidedly and more frequently:  
 [[𓏏]] tell ≈ zähl  
 [[𓎆]] dent ≈ ten ≠ dot  
@@ -779,7 +779,7 @@ Possibly all signs were connected to numbers, but some decidedly and more freque
 [[𒊹]] šar  
 for all other notches see [[dent]]  
 
-# rigs and knots
+# rigs and knots  
 [[𓌗]] rig rechnen mit knoten  
 [[𓂋]] Reuse creel  
 [[𓏲]] weir  
@@ -809,7 +809,7 @@ a'number δecree šú
 nominate him!  
 
 
-# ordinals
+# ordinals  
 3ʳᵈ եռորդ   yerord  
 4ʳᵈ չոռորդ  chorord  
 5ʳᵈ հինգերորդ ᶠhinkyerord  
