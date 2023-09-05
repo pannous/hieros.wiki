@@ -10,3 +10,7 @@
 
 𒌓𒊕𒁇 zabar  bronze [[permuted]] ⇔ [[bright]] [[pure]]
 𒆉𒁇	 zabar₃ bronze [[permuted]]
+
+𒊭𒊑 šari #ašāru chiarire klär- "purify, (make) clear, explain"
+
+𒊭𒁲𒊑 𒊭𒁲𒁲 𒊭𒁲  šadiri šadi² to make clear, explain; to consecrate, purify; to separate; to clear out, cut out

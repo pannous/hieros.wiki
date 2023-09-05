@@ -1,6 +1,6 @@
 # mill Mühle μύλη múlē μύλος mýlos
 
-mere = part [[𓐝]] [[𓐛]] mǣre 
+mere = part [[𓐝]] [[𓐛]] mǣre 𓍋 mortar
 mar = crush 𓋴 𓎛 𓅓 𓍖 grind 𓋴 𓏲 𓅠 𓅓 𓂝 >
 
 𒄯 KÍN •khan in טַחֲנָה takhánah :

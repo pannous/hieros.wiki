@@ -20,11 +20,14 @@
 # The honorary conventions to add 𓇳 behind the name was not recorded by Greeks:
 𓊽 ˢtojdh in 𓇳𓊽𓆑 Ῥατοίσης Rá-toises Rhatoisēs Radjedef 𓇳𓊽𓆑 Djed-f-re Djedefre (modern)
 
+𒉆 NAM name™ "determined order; will, testament; fate, destiny" nomen es'omen 
+𒉆 نمره numero = sumero شماره ¦ 𒊑𒐑 reimen 𓂋 𓈖 
+
 𒃻𒉆𒈠 šá-nam-ma someone se[[name]]
 𒃻𒉆	šánam #šumšu something #mimma
 𒃻𒈾𒈨 šáname something niĝname (sic) 𒉘𒀀𒋫𒈨𒀀	 aĝ₂a-ta-me-a anything	 	
 
-∑   sumero = numero
+∑  sumero = numero
 [[sambet]] = numbered
 
 𒄿𒉆𒁍𒌋 i-nam-bu-u "name, call"

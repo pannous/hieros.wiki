@@ -36,6 +36,8 @@ AEGEAN :
 
 𒆰 NUMUN member ⇔ [[numbers]]  
 
+𒉆 NAM نمره numero = sumero شماره SIM 𒉆 ∑ 
+
 Order | base
 1 | 10⁰ = 𐄇 ≈ 𓏤  
 2 | 10¹ = 𐄐 ≈ 𓏏  

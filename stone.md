@@ -26,6 +26,8 @@ remnants of some lost syllable xor article
 
 𒎎 ≈ 𒉌𒂵 in 𒎎𒀠𒉌𒂵	na₄ al-li₂ga	alliga	al'litho "stone"
 
+𒎎;𒈾;𒎎𒈾	 na₄;na;na₄ stone(weight)	gneiᵒˢ gneiss @ 𒉌 mu₅NI มัน mina 
+
 
 # small stone
 𒊯 iškila 𓈙[[cul]] 𓊌 	石仔 sek6 seixo 자갈 ˢjagal Kiesel 小石 koishi zixir חַלּוּק ˣẖalúq  Kuller Kugel	#išqillatu 
@@ -36,6 +38,7 @@ remnants of some lost syllable xor article
 
 # burned
 𒎎 [[𒌓]][[𒉌]] bir.nit  
+𒎎𒈾 •birᵏin.na  𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle" ☑
 𒉌𒄑 par4 	≈ petra (ligature)  
 
 # πέτρα pétra petro petri bed-rock
