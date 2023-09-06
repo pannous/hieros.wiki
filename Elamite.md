@@ -67,7 +67,7 @@ d 	𜎅	|𜏂	da|𜑠	de|𜏧𜏨	di|𜏏	do|𜏝	du|
 ḫ 	𜎳𜑐	|𜎽	ḫa|𜎺	ḫe|𜑯	ḫi|𜏇	ḫo|𜐾	ḫu|𜎾 hal  
 k 	𜐳𜐲𜐶	|𜐩	ka|𜑤	ke|𜏌	ki|𜐺	ko|𜑳	kū|  
 l 	𜓟	|𜎇	la|𜎫	le|𜐙	li|𜏻		lø|𜏿	 	lu|  
-m 	𜏔	|𜏠	ma|𜎥𜎦	me|𜓚	mi|𜎎𜎐	mo|𜎷ƒ	mu|  
+m 	𜏔	|𜏠	ma|𜎥𜎦	me|𜓚	mi|𜎎𜎐𜎑	mo|𜎷ƒ	mu|  
 n 	𜒉𜒇	|𜎂	na|𜐪	ne|𜑊𜑎	ni|𜎝	no|𜎜	nu|  
 p 	𜎮𜐻	|𜑾	pa|𜎩	pe|𜎯	pi|𜑹	po|𜒔𜒜	pu|𜐣 py  
 r 	𜏳	|𜏊	ra|𜒋𜒐	re|𜏵		ri|𜎢	ro|𜏞	ru|  
@@ -555,7 +555,6 @@ Signs that look similar can be different and signs that look different on first 
 # dots do matter in
 𜎒 ≠ 𜎐  
 
-
 # strokes matter in
 𜐾 hu₂ ≠ 𜑁 ʰE  
 𜐻 ≠ 𜐲 = 𜐳 ≠ 𜐼? peculiar confusion?  
@@ -722,7 +721,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜏠 medin marina 𓈗  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜓟 La'medaⁿ ⇔ 𜒅 Nagar  
 𜏩 medina 𜓟𜏩 𜓕 lamda < 𜒋 ramda 𒇻  
-𜎎 moʳ 𓈗 [[mar]] 𜎎@east 𜎐@west 𜎑≈𜎎 (missiunprecise)?  
+𜎎 moʳ 𜎑 ma 𓈗 [[mar]] 𜎎@east 𜎐@west 𜎑≈𜎎 (missiunprecise)?  
 𜏔 mesh mašu 𒈦𒋗 [[basket]] 𓄟 𓋴 𓋴 𓋳 𓄛  
 𜎅 me OLD READING man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES (vs 𜎅 t³ 𓏛 𓏥  )  
 

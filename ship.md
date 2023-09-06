@@ -1,6 +1,8 @@
 [𓊝](𓊝) [[𓊞]] [𓊛](𓊛) [𓊜](𓊜) [𓊠](𓊠) [[𓏝]]? [[𓊡]][𓅱](𓅱)  
 SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at  
 
+𓊛 𓊜 󲎍 𐇨 󲁘 󲁙 𐛥 𐙓𐙅 𓊛 ≈ 𓏘·𓊠 𓊟 𓊞 [[ship]] [[boat]] many readings
+
 󴎏 󴎐 󴎑 󴎒 󴎓 󴎔 󴎕 󴎖 󴎗 󴎘 󴎙 󴎚 󴎛 󴎜 󴎝 󴎞 󴎟 󴎠 󴎡 󴎢 󴎣 󴎤 󴎥 󴎦 󴎧 
 󴎨 󴎩 󴎪 󴎫 󴎬 󴎭 󴎮 󴎯 󴎰 󴎱 󴎲 󴎳 󴎴 󴎵 󴎶 󴎷 󴎸 󴎹 󴎺 󴎻 󴎼 󴎽 󴐰 
 󴎾 󴎿 󴏀 󴏁 󴏂 󴏃 󴐱 󴐲 󴐳 󴐴 󴐵 󴐶 󴐷 󴐸 󴐹 󴐺 󴑠 󴑡 󴑢  󴐼 󴐽 󴐾 󴐿 󴑀 󴑁 󴑂 󴑃 󴑄 󴑅 
@@ -77,3 +79,5 @@ connecting two forms:
 
 𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]
 𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scrape]] <> [[bring]]
+
+PIE *seh₂ip- "cram" stopf?

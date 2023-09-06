@@ -17,7 +17,7 @@
 
 𓂋 𓈖  ism (latin os + mn ) *šim- Proto-Afroasiatic *sim- "name" [[semit]]  
 
-# The honorary conventions to add 𓇳 behind the name was not recorded by Greeks:  
+# The honorary conventions to add 𓇳 behind the name was not recorded by Greeks:
 𓊽 ˢtojdh in 𓇳𓊽𓆑 Ῥατοίσης Rá-toises Rhatoisēs Radjedef 𓇳𓊽𓆑 Djed-f-re Djedefre (modern)  
 
 𒉆 NAM name™ "determined order; will, testament; fate, destiny" nomen es'omen  
@@ -45,7 +45,7 @@ nominate him!
 𒅗 ᵠinim phoneme 𒂊𒉈𒉘	ᵠe-ne-eg₃	word, matter (of affairs)	⇔ pheme fame  
 
 
-# reign ⇔ name ⇔ year  
+# reign ⇔ name ⇔ year
 𓂋 𓈖 𓊪 ⲣⲟⲙⲡⲓ 𓆵 𓆶 ⇔ 𒈬 MU months, name, year, [[season]] 𒊑 demotic  rnpt  
 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔 renew  
 𓆵 𓆶, 𓇋 𓆵 𓇳 , 𓏏 𓂋 𓇋 𓆵 𓇳, 𓈖 𓂋 𓇋 𓆵 𓇳, 𓂋 𓈖 𓊪 𓅱 𓆴 𓀔, 𓆶, 𓆳 regnal year ⲗⲁⲙⲡⲓ  
@@ -100,7 +100,7 @@ Sumero means número
 
 
 
-# FAME  
+# FAME
 There are hundreds of euphemism for this 𓂸 delicate object.  
 
 𒈬 MU wood 木	 mù [[𓄟]] ⇔  

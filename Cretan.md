@@ -37,38 +37,40 @@ Phaistos
 𐇐 𐇔 ir/ri 𐇑 irokese  
 𐇕 󲃤 󲃥 󲄪 󲄫 󲀜 󲎆 󲀝 󲀞 󲈖 󲉋 𐁑 𐂁 𐁐  
 𐇒 | 󲏩 󲀃 󲈒 󲃢 | 𐇑 𐀒 ko ob  
-𐇓 𓀏  
-󲎍 𐇨  
+𐇓 𓀏 •ˢqr… 𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 / 𓐍 𓊪 𓊪 𓀏 captured ˢcriminal <> grab
+󲎍 𐇨 󲁘 󲁙 𓊛 𓊜 𐛥 𐙓𐙅 boat many readings
 𐇶 󲂎 𐀩 re  
 𐇛 𐘿 QE  
 𐇢 𐘞 SA 𓆱 ast zweig  
 𐇩 𔒂 	sú ceras horn  
-𐇼 𐘽 •wr 𓈘 𓍯𓄿𓏏𓈐  
-𐇼 𐘽 𜎏 𜎎 so/mo  
-𐇵 󲇅 𐘥 KE > HE ?  
+𐇼 𐘽 𐀸 we water 𒀀 bu₄ 𒀀 bu₄dur₅ 𓇋 𓏏 𓂋 𓈘 𓈐 𒌫 𒈱 𒋞 𒈝 𐇼 𐘽 𜎌 𜎍 vo @ Elamite
+𐇼 𐘽 S 𜎏 𜎒 𜎐 so 𓈗 sea θάλασσα thellësi 𜎊 𜒝  @ Elamite
+𐇼 𐘽 𜎎 mo 𜎐 𜎑 ma 𒀀 mû 𓈗 mar 
+𐇵 󲇅 𐘥 KE > HE ? 𒀭 
 𐇚 󲄲 𐙂 KU toʳ bow  
-𐇺 󲇞 󲅝 𜐙 li 𐊣 Λ deLata  
-𐇡 󲃛 ṯc  
-𐇭 󲁦 mi 𔒅 𔒄 ma  
-𐇝 󲃊 ta  
-𐇖 𓏡 𓊪 boob / bottle / pot ?  
+𐇺 󲇞 󲅝 𐊣 Λ deLata 𜐙 li "L" @ Carian 𒊩 MUN 
+𐇡 󲃛 ṯc 𓊋 𓊆 𓍿 
+𐇭 𔒄 ma 󲁦 mi 𔒅 
+𐇝 󲃊 taB  
+𐇖 𓏡 𓊪 boob / bottle / pot ? 𜎯	pi 𜒔 pu
 𐇞 󲁑 󲀔 󲌦 󲀓 𓌏 𔔼 𓌎 p>b>falx  [[𓌎]] 𓃀 𓈔 bárd ≈ 𓌎 𓏏 𓅱 𓇶 𓏥 [[bright]] halberd Hellebarde axe  
 𐇣 𐇗 󲅄!  
 𐇘 𐃃 helm?  
+𐇟 | 𐀑 ki 𐘸 KI ?
 𐇟 | 󲀘 󲍷 󲉍 󲀙 󲇼 󲄶 󲄷 󲄸 dagger ?  
+𐇦 𓌉 𓇅 𓌂 ᵖḥḏ ʷḥḏ ˢḥḏ …  
+𐇙 󲌱 𓍊 𓍛 𓍐 𓌂 𒈮 
 𐇠 𓎫 r?  
-𐇙 󲌱  
 𐇲 󲂉 󲉥 ⇔  
 𐇜 󲄊 te ?  
 𐇴 󲊓 󲊔 𓎝 !  
-𐇦 𓌉 𓇅 𓌂 ʷḥḏ ˢḥḏ …  
-𐇪 𓄜 𓄛 󲁖 󲁗 𐂮𐘺 𐂮𓄜 𐂯𓄜  
+𐇪 𓄜 𓄛 󲁖 󲁗 𐂮𐘺 𐂮𓄜 𐂯𓄜  hide skin leather pelter tier 
 𐇻 𐂢 𐂡 𐂻 𐙒  𐝤  𐜃  𐜄   𐜅   𐜆  
-𐇱 󲄅 pi  
-𐇸 󲁆 ja  
+𐇱 󲄅 pi bee beetle 
+𐇸 󲁆 󲁄 [[𐘱]] 𐀊 󲁅 󲁇 𓉿 鬥 JA janah جناح 
 𐇹  󲎣 ze 𓆎 kh?  
-𐇥   vs 𐇢 𐘞 SA  
 𐇳  	󲋎 󲃨 󲂜 󲏛 󲆍 n/dj ? 
+𐇥   vs 𐇢 𐘞 SA  
 𐇷  
 𐇤 bau / 𓏠 mau  
 𐇫  

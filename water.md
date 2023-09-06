@@ -1,31 +1,25 @@
-WATER roots (continuum)  
+𓈗 WATER roots (continuum)  
 
-See [𓈗](𓈗) for egyptian variants  
+𐇼 𐘽 𐀸 we 𒀀 bu₄ 𒀀 bu₄dur₅ water 𓇋 𓏏 𓂋 𓈘 𓈐 𒌫 𒈱 𒋞 𒈝 𐘽 𜎌 𐇼 𜎍 vo @ [[Elamite]]
+𐇼 𜎎 mo 𜎐 𜎑 ma [[𓈗]] [[mar]] 💧 💦 𒀀 mû ≈ मेंह mẽh maim 
 
-𒀀 𒆗  a.kal aquaˡ #illu  
-
-[[𒀀]] mû [[𒈨]] ME maim marine “water” in  
-𒄯𒈝𒆳 𒈨   ḫur-ḫum-mat.me  water -foam [[𒄯]]  
+[[𒀀]] mû [[𒈨]] ME maim marine “water” in  𒄯𒈝𒆳 𒈨   ḫur-ḫum-mat.me  water -foam [[𒄯]]  
 
 𓈞 ≈ 𒅁 •BR ( old reading ) > 𒅁 ʰIB ⇔ 𓎛 𓃀 𓃀 𓈅 𓈗 hybro hydro hygro  
 𓈞 = 𒁓 burᵒⁿ in 𒁓𒌅   bur-tu “cistern, well”  𒁓𒋢  pur-su “bowl” ⇔  
 
 [[pot]] 𜎯 𔕷 𔕹 𐃢 𓎺 𓎻 𓐐 𓊸 𓈞 𓈟 Braut  
 
-𒀀 bu₄dur₅ ≈ [[water]] 💧 💦 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑  
-
+𒀀𒆗  a.kal aquaˡ #illu  
 𒀀𒋩𒊏 ʷa-sur-ra  ʷasura Wasser water (from the depths)  
-
-[[𒀀]]𒀀𒋻 µwater 𓈗  
+𒀀𒌤  ʷa-de2 "flood, flood season, flooding"  
+𒀀𒌤𒀀 ʷa-de2-a  √[[water]]  
+𒀀 bu₄dur₅ ≈ [[water]] 💧 💦 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑  
+𒀀𒀀𒋻 µwater 𓈗  
 𒀀𒇉  ÍD •iter 𓇋 𓏏 𓂋 𓈘 water (sic)  
 𒀀 𒅎 ᵕa.tu15 •water "wash, bathe"  
 𒀀𒋗 𒉀 ᵕa.tu5 •water "wash, bathe"  
 𒀀𒀀𒋗𒉀 ᵕa.tu17 •water "wash, bathe"  
-
-𒀀𒋩𒊏 ʷa-sur-ra   ʷasura  Wasser "water from the depths"  
-
-𒀀𒌤  a-de2 "flood, flood season, flooding"  
-𒀀𒌤𒀀 a-de2-a  √[[water]]  
 
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 | dew, pouring rain | water ⇔ wet-rain Wettern weather see 𓊪 𓏏 𓇯 Petrus [[air]]  
 𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑  
@@ -167,7 +161,7 @@ water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
 [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 [[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
-# Gewässer  
+# Gewässer
 כ־ב־ס =>  
 כְּבִיסָה a washing, A laundering  
 

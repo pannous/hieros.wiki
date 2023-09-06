@@ -8,6 +8,8 @@
 𒌷 𒂍  UR-BIT urbis orbis orbit 𓊖
 BEITH < PALACE > PLACE ?
 
+مَعْبَد maʕbad "temple"
+
 Baias Box "stall"
 
 𒁁𒊒𒌅 	be-ru-tu “Berg, mound” > [[beith]]  

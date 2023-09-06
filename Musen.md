@@ -1,9 +1,10 @@
-𓅓𓅱𓅭 mušen Musen 🎜 Meisen < mutin 𒈬𒁷 𓅓𓅂 [[tier]]ᵘⁿ ᵐᵃ#işşūru 
-𓅓𓅱𓅭 Μοῦσα ⩻ mōs morals modus mode "nature"
-𓅓𓅱𓅭 Μοῦσα ⩻ Μονθια Monthia [[mind]] manner ? Μοντια Montia [[mount]] 
+𒄷 𓅓𓅱𓅭 mušen Musen 🎜 Meisen < mutin 𒈬𒁷 𓅓𓅂 [[tier]]ᵘⁿ ᵐᵃ#işşūru 
+𒄷 𓅓𓅱𓅭 Μοῦσα ⩻ mōs morals modus mode "nature"
+𒄷 𓅓𓅱𓅭 Μοῦσα ⩻ Μονθια Monthia [[mind]] manner ? Μοντια Montia [[mount]] 
 
-𒄷 𒉅 𒉆
-𒄷 𒊑 𒈽 𒈹 𒈺 MUŠ
+𓄟 𓃔 μόσχος móskhos մոզի mozi PIE *mosǵʰ-o- “young animal (even of birds)” 
+
+𒄷 𒉅 𒉆 𒄷 𒊑 𒈽 𒈹 𒈺 MUŠ
 
 𓅓 𒄷𒄭 mut   (𒀉𒌀𒄿𒄷𒄭 	it-til i-mut “an owl”)  
 
