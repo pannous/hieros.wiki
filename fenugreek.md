@@ -1,4 +1,4 @@
-# fenugreek  
+# fenugreek
 
 one or the most impressive wanderwords of the ancients  
 
@@ -14,7 +14,7 @@ one or the most impressive wanderwords of the ancients
 𒋎 ŠEMBULUGX	 ŠIM×KUŠU2  
 𒋍 ŠEMBI	 ŠIM×IGI-gunû  
 
-# 𒋆 šimᵃˡ smell, aroma 𓌢 𓈖 𓂉 scent sense  
+# 𒋆 šimᵃˡ smell, aroma 𓌢 𓈖 𓂉 scent sense
 
 
 

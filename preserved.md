@@ -68,7 +68,7 @@ preserved proper nouns:
 
 also see [[wanderwort]]  
 
-# Many Sumerian and Akkadian words found their way into Semitic branches almost unchanged:  
+# Many Sumerian and Akkadian words found their way into Semitic branches almost unchanged:
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
 𒌑𒌋𒌋𒁺	šam-man-du šamandar شَمَنْدَر  𒌑𒄢𒁯 u₂ sumun-dar 𒌑𒇰𒊬𒊬 sumundar "beetroot"  
 𒆠𒋢𒇻𒂠𒃻	KI.SU.LU.EŠ₂.GAR	kisu'luešgar جيش gēš لشکر laśkar ლაშქარი laškari leşker "army"  
@@ -79,8 +79,13 @@ also see [[wanderwort]]
 𒉏𒊒 nim-ru 𒊊𒌉 nemur  נִמְרָא nimrā 𓃮 “leopard”  𓌳 𓅱 𓃬 •nwmrw  
 𒈠𒁖𒆪 madakku مِدَقَّة midaqqa "pestle"  
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
+𒌑𒁀𒇸𒌅 šam-ba-lil-tu šambaliltu şembelîlk@[[Kurd]] شنبلیله šambalile@Persia “fenugreek”  
+𒊭𒁀𒇸𒌅 šabbaliltu שִׁבְּלִילְתָא šibbəlīləṯā ܫܒܠܝܠܬܐ šebbəlīltā 𓍲 𓈖 𓏮 𓁸 𓏥 𓇾 𓈇 𓏤 𓆰 𓇠  
 
-# Egyptian locations  
+
+
+
+# Egyptian locations
 Many Egyptian locations have their names derived from ancient names:  
 دمنهور Damanhour  𓂧 𓏇 𓇋 𓇋 𓊖 𓏌 𓅄 domain horu "House/City/Settlement of Horus" ⲡϯⲙⲓⲛ̀ϩⲱⲣ תמנחור Temenkhūr  
 ابو صير Abu Sir 𓉐 𓏤 𓊨 𓁹 𓀭 Abode Osiris'  
