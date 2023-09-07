@@ -242,3 +242,5 @@ From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-Euro
 
 #hanāqu;kalû;kamû "bound" 𒈀𒇲 ešela		¬Seil		
 
+𒃻𒃻 šášá sys ∑ ҡушыу quşıw кошуу koşuu <> #kumurrû كومة kōma 𐎖𐎎𐎕 qumṣ cumulus √com "addition"
+

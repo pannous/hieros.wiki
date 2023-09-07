@@ -90,3 +90,7 @@
 ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader  
 
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen Horus hier? •[[Sir]] (ⲟ=𐤏) ⇔ [[Zar]]  
+
+𒃻𒃻 šáʳ σωρός sōrós "addition"
+𒃻𒃻 šášá sys ∑ ҡушыу quşıw кошуу koşuu הוֹסָפָה hosafa l'sys lisäys <> [[com]] كومة kōma #kumurrû "addition"
+𒃻𒃻 niĝ₂ĝar	šáĝar "addition"	(sic)

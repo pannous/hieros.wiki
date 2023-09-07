@@ -1,6 +1,6 @@
 𓅭 #sa  
 
-𐘞 𐀭 sa 𓇑 𓇓  
+𐘞 𐀭 sa 𓇑 𓇓  𒃻 šá
 
 SA	𒊓 ≈ 𒅕
 SA2	𒁲 second  

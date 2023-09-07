@@ -80,4 +80,4 @@ connecting two forms:
 𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]
 𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scrape]] <> [[bring]]
 
-PIE *seh₂ip- "cram" stopf?
+𓊗 PIE *seh₂ip- "cram" stopf?
