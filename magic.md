@@ -26,8 +26,11 @@ emeĝarĝarₓ  (|KA×(ME.GAR.GAR.RA)|) Magierer
 سېھىرگەرلىك sëhirgerlik emeĝarĝarₓ (|KA×(ME.GAR.GAR.RA)|)
 
 # sorcery
+𒃻𒅲𒊑𒀀 šá-uš₇-ri-a sorcery "witchcraft" niĝ₂uš₇-ri-a Negroserei (sic)
+
 сиқыр siqyr > سِحْر siḥr sehr <> seher sorcery ≈ سېھىرگەرلىك sëhirgerlik sehrgarlik
 сиқыр siqyr > ˢheka 𓎛 𓂓 𓄿 𓀁
+
 
 # Hexerei
 𓋾 hag heks

@@ -109,3 +109,5 @@ vs ቀዳም (ti) (ḳädam) :
 𓈖 𓎟 𓃀 𓏏 𓍮 | basket | …𓃀𓏏𓍮 پتاړ patãṛ  سبد sabad ⇔ sambet ?  
 
 𒂍𒌓 e₂ud 𒌓 ʷũtu Wende 𓁶 𓏤 𓇳 𓎆 "week"
+
+𒃻𒈨𒃻 niĝ₂me-ĝar šámeĝar šamaš? "jubilation; prosperity"

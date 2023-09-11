@@ -24,6 +24,9 @@
 𒉇 NAM₂ [[𒌋𒌋]] [[MAN]] "lord"
 𒉇 NAM₂ mens [[mind]] (fore)thought, plan(ning); understanding; instruction
 
+𒃻𒌣	niĝ₂umun niĝumun gnoment "knowledge" √mens μανθάνω manthánō omandama ""learn"""			
+𒃻𒌣𒀀	niĝ₂umun-a	šáumuna niĝumuna (sic)	example 	<> ^^ mental миҫал miθal مَثَل‎ maṯal  নমুনা nomuna ≈ niĝumuna	!!! <<<+++		example
+
 𒉣𒈨𒋳 #šipru #mūdū му́дар múdar "knowing, wise"  
 
 

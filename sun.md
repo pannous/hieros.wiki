@@ -300,3 +300,5 @@ suk
 𒄿𒅆	i-ši	iši	radiance #šalummatum 
 
 𒃟	itima (GA₂×MI)	itima	shrine, chapel	a'tomb timo deem Denkmal Turm türbe? GA₂×MI chamber		#kişşu chaisse
+
+𒃻𒈨𒃻 niĝ₂me-ĝar šámeĝar šamaš? "jubilation; prosperity"

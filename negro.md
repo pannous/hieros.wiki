@@ -73,3 +73,5 @@ T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN!
 𒄘𒃻𒄯𒊏  gu₂niĝ₂ar₃-ra vetch; lentil?  guniĝara  
 
 𓌻 𓂋 𓅱 𓈉 | desert | Mauretan > Moor ἀμαυρόω amauróō [[dark]]en  
+
+𒉡𒃻𒊏 nu-ĝar-ra 𒃻𒉡𒃻𒊏	 niĝ₂nu-ĝar-ra	niĝnuĝara #nulliātu •negligence	malice; maliciousness √𓂜𓈖?

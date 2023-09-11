@@ -12,6 +12,9 @@
 𓉧 ⲙⲁⲛ- 𓅓 gerund locative, e.g. monastry  
 𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind  
 
+men <> [[mind]]
+mental миҫал miθal مَثَل maṯal "example"
+𒃻𒌣𒀀 niĝumuna ≈ နမူနာ na.muna نمونه nemune नमूना namūnā "example"
 
 [[𓅱]] [[𓀀]] mon mine mein  
 

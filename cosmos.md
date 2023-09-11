@@ -3,7 +3,7 @@
 𒆧𒆳 kiš-mat kišmat cosmos 
 
 𒆠𒊹 kišar ≈ 𒆧𒆠 ≈ 𒆧𒆳 [[cosmos]]  
-𒆠𒊹 ki-šar₂ horizon, everywhere, the whole earth, totality  
+𒆠𒊹 ki-šar₂ horizon, everywhere, the whole earth, totality 𒃻𒆠𒊹 
 
 𒊹 ŠAR₂ ǦEOR [[Geo]]® ♁ kiššatum (“totality, world”)  
 𒊹 🌍 🌎 🌏 ᴳERDE earth [[ε]] Ε≠E! ⇔ [[𓊖]]  

@@ -282,3 +282,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒀲 donkey [[𒂄]]𒆬 dun.ku ¦ 𒆬𒂄 •kurdon κέρδος kérdos кары́сць karýscʹ [[𓄙]] reverse
 
 𒆳 𒊮 kuršag центр гор "center of the mountains" <> 山岳の中心 sangaku…
+
+𒃻𒄈  niĝ₂ĝir₂ •ĝirniĝ  κεραυνός keraunós "lightning bolt"

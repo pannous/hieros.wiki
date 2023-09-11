@@ -54,3 +54,7 @@ It may have been an abstract [[ablaut]] marker.
 
 ⇔ 𓃀𓍢 [[bu]] [[being]]- [[pro]]- -ung  
 ⇔ [[𒁴]] -tim ⋍ [[𒌈]] -tum abstract noun suffix ⇔ -tion -ty (Reichtum, freedom…)  
+
+𒉆 nam <> 𒃻 niĝ₂ in 𒃻𒌣𒀀 niĝumuna ≈ နမူနာ na.muna نمونه nemune नमूना namūnā "example" √ ment
+
+

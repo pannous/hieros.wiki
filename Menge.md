@@ -205,3 +205,8 @@ iii 52 sold captured        in nulla menge as-loore (aus-lure) <<< ++
 iii 52 I carried off substantial booty, (which was) without number,  
 
 𒈨𒈾𒉡 me-na-nu mi-na-nu "entirely"  
+
+
+𒃻𒌣𒀀 niĝumuna ≈ နမူနာ na.muna نمونه nemune नमूना namūnā "example" <> ex-many
+many <> [[men]] <> [[mind]] mental миҫал miθal مَثَل maṯal "example"
+

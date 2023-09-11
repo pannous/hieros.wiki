@@ -2,6 +2,8 @@
 
 [[𓊃]] sys [[syn]] … [[𓋭]] [[𓋉]] [[𓋊]] [[com]]
 
+𒃻 šá/niĝ₂ abstract prefix 
+
 [[con]]  
 
 [[send]] 𒈾𒋙𒉌 na'šuni™  bring (an/syn…)  

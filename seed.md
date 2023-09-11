@@ -18,8 +18,9 @@ Sart זרע Saát [[𓇡]] Saat seed < śäktālye  zišša@Elamite
 semen ⇔ wheat 𒅆𒌋𒌋 ši-man šiman "wheat"  
 seed ⇔ [[wheat]]  
 
-
 𒋢𒌓	 su-ud	sud	seed "plant"
+
+𒃻𒌅𒄷𒌝	šátuhum ⲟⲩⲧⲁϩ ˢoutah Saat 	"fruit"
 
 𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári  
 𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | ⇔ seed 𓋴 𓇟 𓂋 𓂧 𓌗  

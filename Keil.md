@@ -21,13 +21,14 @@
 𒆕 kali [[all]] 𓎟  
 𒉌 ZAL  NA/LI •nail •Nagel •Nagezahn ⇔ [[negro]] [[𒉌]][[𒆳]] !  
 
-
 [[𓄜]] ⇔ 𓐍 𓃀 𓄢 Kerbe  
 
 𓐍 𓈖 𓌰 [[Keil]] in 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 ≈ 𒆪𒇷;𒄖𒇷;𒅥𒇷  ku-li/gu5-li;gu-li;gu7-li guli  "friend, comrade" Kumpel  
 
 
 [[𓂎]] χεῖλος kheîlos ceiling Keil (kerb)  
+
+𓍇 in 𓈖 𓍇 𓏌 𓅱 𓎛 𓍢 ⲛⲟϩ noh <> niĝgi… 𒄀𒃻𒄃𒈠	gi niĝ₂gilim-ma	niĝgilima	rope 	
 
 
 Keil “keel-billed key wedge gib godet quoin coign cotter spline shim”  
