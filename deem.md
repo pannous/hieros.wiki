@@ -2,7 +2,13 @@
 
 𒁮 dam deem "believe" ≈ 𒌓 TAM τῑμάω tīmáō “honour” "to trust; to believe"
 
+𒁮 dam 𒃌 ţēmu ду́ма dúma *dōmaz deeming 𒃌;𒈠𒀠𒂵 ma-al-ga malga ≈ #milku ≈ merke- 
+
+𒃌;𒈠𒀠𒂵 (fore)thought, plan(ning); understanding; instruction, advice
+
 𒁶𒈠 𒁆𒈠 dimma #ţēmu dämmer denk deem
+
+[[𓄣]]𓏤 [[ment]] menoz мысль myslʹ mendim 𐌼𐌹𐍄𐍉𐌽𐍃  מחשבה manaʻo νόημα nóēma
 
 𓄣𓏤  | think   | ment > vermeinen, vermuten  
 𓄣𓏤  | think   | ment > miettiä ⇔ ду́мати dúmaty уду́мати udúmaty обду́мывать obdúmyvat обду́мать obdúmat ⇔ deem !!  

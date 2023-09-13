@@ -1,4 +1,4 @@
-# mill Mühle μύλη múlē μύλος mýlos  
+# mill Mühle μύλη múlē μύλος mýlos
 
 mere = part [[𓐝]] [[𓐛]] mǣre 𓍋 mortar  
 mar = crush 𓋴 𓎛 𓅓 𓍖 grind 𓋴 𓏲 𓅠 𓅓 𓂝 >  
@@ -11,12 +11,12 @@ mar = crush 𓋴 𓎛 𓅓 𓍖 grind 𓋴 𓏲 𓅠 𓅓 𓂝 >
 
 𒂡𒄯 miller  
 
-# 𓐩 ⋍ 𒆜 כַּרְסֹ cross of windmill in  
+# 𓐩 ⋍ 𒆜 כַּרְסֹ cross of windmill in
 𒆜𒋛𒁖𒆪 | miller |	𓐩 𓏌 𓅱 𒊩𒆳𒄯 kur…  
 𒆜𒋛𒁖𒆪 | miller |	karsi… @ כַּרְסֹמֶת karsomet “mill”  
 𒆜𒋛𒁖𒆪 | miller |	kar-si dak-kuⁿ {[[grain]]} dakkuⁿ طَحَّان ṭaḥḥān ⇔ مَطْحَنَة maṭḥana >  млын mlyn  
 
-# 𓐩 ≈ 𓏶 𒈦 matsin maš more in  
+# 𓐩 ≈ 𓏶 𒈦 matsin maš more in
 𓐩 𓏌 𓂝 | grind | matsin  
 𓐩 𓏌 𓅱 | miller | 𒊩𒆳𒄯 geme₂ara₃  
 𓐩 𓏌 𓏥 | flour | Mehl  

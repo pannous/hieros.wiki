@@ -5,7 +5,7 @@
 𒀊𒌅 	ap-tu apertūra (window) opening, overture  
 𒀀𒁍 	a-pu 1. open, hole, opening in the ground 2. father  
 𒁁 [[part]] in 𒁁;𒁀;𒁉	bad;ba;be₂ "open"	
-𒁁 BÀD باز bâz բաց bacʿ 'part เปิด bpə̀ət patúakh [[open]]  
+𒁁 BÀD باز bâz բաց bacʿ [[part]] เปิด bpə̀ət patúakh 𒁆 #petû [[open]]  
 𒁁 apart opened فتوح aftūḥ offen  
 𓂘 פָּתוּחַ patúakh 𓊪 𓎼 𓂘 bəC/pet@Thai buɗe@Hausa ptaχ@Aramaic "open" 𓉐 𐀟
 𓎛 𓊪 𓂧 𓂐 apertus 𓉐 (Apparat zum Mund öffnen)  
@@ -13,6 +13,9 @@
 𓃹 𓈖 𓉿 𓂡 | open, open up, rip open| 'oppen  
 𓈌 𓅡 | open ⋍| !  
 𓋴 𓃹 𓈖 𓉿 𓂡 | © open| sesame? shoppen?  separante?  
+
+𒁆 ĝal₂ 𒅅 ĝal₂ খুল khul "to open"
+
 
 𓍏 𓃀 𓏏 𓏛 | opening|   𒉿𒌅 	pe-tu petu פָּתוּחַ patúakh apiart aberto √[[part]] “to open” odprt  
 𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ⋍ part ?  

@@ -1,5 +1,7 @@
 𓋏 Ba’at Bat
 
+𒁷 #balāṭum ♡ 𓋹 symbol of life, to live <> [[baal]]at 𓏏 𒁷 tin/tén ♀ [[tin]] ≈ [[𒋾]] TIʳ tîr  
+
 [[𒂗]] ⋍ 𒉺𒋼𒋛𒃻 Patesi ≈ [[puzur]] > pa'ria > [[𒂗]] Baal  
 
 𒁁𒉌 bar.ni > prince > be.eli baal bel

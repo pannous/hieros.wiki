@@ -40,6 +40,8 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |  
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) |  
 
+𒄑 𒄊 ĝeš-ĝiri₃ fetters @ feet πέδη pédē пу́та púta peia Fessel @ Fuß @ Kerker ferros @ iron !
+
 𒌓𒉣𒇻 	par-zil-lu | iron | 𐤁𐤓𐤆𐤋 brzl /barzel/ “iron” פַּרְזְלָא ܦܪܙܠܐ parzəlā 𐎁𐎗 𐎏 𐎍 brḏl ⇔ bronzeˡ  
 𒌓𒉣𒇻 	par-zil-lu | iron | {fer} ferro < *ferzoᵐ > firon ƒ 𐤁𐤓𐤆𐤋 barzel ⇔ brutzel burn 𒌓𒌓 bretzel ;)  
 𒌓𒉣𒇻 	par-zil-lu | iron | {fer}želězo желе́зен ⋍ χαλκός > khalkós Proto-Sino-Tibetan *qhleks “(cast) iron”  +++  

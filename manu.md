@@ -49,7 +49,7 @@
 
 𒊘  urum3  "male" #zikaru  
 
-# ramānu OWN, [[SELF]] 𓆓 𓋴  
+# ramānu OWN, [[SELF]] 𓆓 𓋴
 𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑  
 ramānī 𒊏𒈠𒉌  
 ramānikunu 𒊏𒈠𒉌𒆪𒉡  

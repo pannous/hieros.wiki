@@ -14,7 +14,7 @@
 
 men <> [[mind]]
 mental миҫал miθal مَثَل maṯal "example"
-𒃻𒌣𒀀 niĝumuna ≈ နမူနာ na.muna نمونه nemune नमूना namūnā "example"
+𒃻𒌣𒀀 niĝumuna ≈ နမူနာ na.muna نمونه nemune नमूना namūnā "example" <> [[many]]
 
 [[𓅱]] [[𓀀]] mon mine mein  
 

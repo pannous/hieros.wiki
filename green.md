@@ -24,7 +24,7 @@
 
 𓆰 𓏏 𓏮 | cultivator | herbi / verdue?  
 
-SAR [[𒊬]] < GAR garden [[green]]s : vegetables **zard** خَضْرَاء ḵaḍrāʾ > हरा harā  
+SAR [[𒊬]] < GAR garden greens greenery : vegetables **zard** خَضْرَاء ḵaḍrāʾ > हरा harā  
 
 Pashto: زرغون zarǧun 𒊬 [sar](shar)gon [[garden]] > हरित् harit.on  
 Hausa: kore chlor  𓎡 𓄿 𓅱  

@@ -113,3 +113,9 @@ ma (being) => mätön -ma-ton dont-be!  (kärsiä.mätön) un¬gedultig
 ⲙⲉⲧⲣⲉϥⲁⲙⲟⲛⲓ ⲛⲧⲉⲛ- 	 f. endurance   met'reqva.ment  
 
 𒆬 𒅅 kudus קדוש ka'dosh <> ቅዱስ ḳədus keramat "holy"
+
+𒁮 dam 𒃌 ţēmu ду́ма dúma *dōmaz deeming 𒃌;𒈠𒀠𒂵 ma-al-ga malga ≈ #milku ≈ merke- 
+𒃌;𒈠𒀠𒂵 (fore)thought, plan(ning); understanding; instruction, advice
+𒁶𒈠 𒁆𒈠 dimma #ţēmu dämmer denk deem
+𓄣 𓏤 [[ment]] menoz мысль myslʹ mendim 𐌼𐌹𐍄𐍉𐌽𐍃  מחשבה manaʻo νόημα nóēma
+

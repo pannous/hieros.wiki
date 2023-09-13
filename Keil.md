@@ -25,6 +25,7 @@
 
 𓐍 𓈖 𓌰 [[Keil]] in 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 ≈ 𒆪𒇷;𒄖𒇷;𒅥𒇷  ku-li/gu5-li;gu-li;gu7-li guli  "friend, comrade" Kumpel  
 
+𒁆 ĝal₂ 𒅅 ĝal₂ খুল khul "to open" <> 𓊪 𓎼 𓇷 𓂡 , 𓊪 𓎼 𓇋 𓀁
 
 [[𓂎]] χεῖλος kheîlos ceiling Keil (kerb)  
 

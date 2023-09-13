@@ -69,4 +69,4 @@ Meluhha = [[Mehrgarh]]
 𓈙 𓏏 𓍔 𓄿 𓇋 𓇋 𓏜 | mysterious, secret, hidden, difficult |  𓄿steckt
 
 # east
-מִזְרָח mizrakh
+מִזְרָח mizrakh  मशरिक़ maśriq
