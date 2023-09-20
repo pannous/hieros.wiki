@@ -1,8 +1,9 @@
 S ⇔ SH  
 [𓋴](𓋴) S Γ ˢ -𐍃  󴚱 [[𓋿]]  
 [[𓈙]] Š S C 
+[[𓐟]] #sꜣ
+[[𓐠]] (late letter S against ambivalence)  
 [[𓊃]] Z Ś ṣ ṡ 
-[[𓐠]] (late letter S against ambivalence) vs  
 [[𓆄]] ß s sh  
 [[𒋙]] ŠU2  
 [[𒋛]] SI  

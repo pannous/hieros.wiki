@@ -80,3 +80,7 @@ While 𓅱 as infix or suffix the important component is ᵂR in prefix its Wʳ 
 
 
 𒑙𒋃 bi-rit be[[side]] [[proto]] [[right]] 𒑙𒋃 bi-ŠID beside 
+
+𒅆𒁺	palil 𒅆𒂠𒁺𒂟 palil₂	•parir •paril	first and foremost, pre-eminent	
+
+𒊕𒌓𒁺	saĝ e₃	take precedence 	head.pro(to)

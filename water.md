@@ -201,4 +201,15 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 
 𒌓 BIR₂ in 𒀀𒌓𒁺𒀀  ab.biru.du  "breach, water outlet; gushing water" a'ea (sic!)  
 
+𒇥 PÚ 𓊪 "pool" "well" 𒇧 PUL "source" 𒌋𒍠 puzur₃
+𒇥 PÚ 𓊪 "pond" পুখুৰী pukhuri पोखर pokhar baltã быуа bıwa пруд prud бөгет böget bassa ≈
+𒇥 PÚ 𓊪 "pond" ⲃⲉⲣϭⲱⲧ bercōt 𐎁𐎗𐎋𐎚 brkt بِرْكَة birka <> 𓈞 𒁓 bỉr 𐎁𐎛𐎗 Brunn
+𒇥 PÚ 𓊪 "pit" pant 𒇥𒊕 փոս pʿos poço βόθρος bóthros βάραθρον bárathron buraco בור bor บ่อ bɔ̀ɔ Bohrloch brezno  
+𒇥 PÚ 𓊪 "footing" 𓃀 
+𒇥 PÚ _  βάθος báthos পোতন püton бочина́? "depth" <> bary profound <> 𐌳𐌹𐌿𐍀𐌴𐌹 diupei 𐌳𐌹𐌿𐍀𐌹𐌸𐌰 diupiþa deep 𓏏 𓈗 
+𒇥 PÚ 𓊪 "pool" "source" <> *bʰudʰmḗn πυθμήν puthmḗn πύνδαξ púndax बुध्न budhna Boden 本 běn بن bon “bottom, root”
+
+
 𒀀𒌑;𒀀𒅇;𒀀𒄷𒋛;𒅇;𒄷𒋛  a-u₂;a-u₃;a-u5;u₃;u5    water   high water  a'u over ≠ Ebbe  hyper ≈ hygh hoch(wasser)  
+
+

@@ -3,6 +3,7 @@
 [[𒀕]] [[beith]] < [[bau]]t 𒀊 [[abode]] [[𓉔]][[𓉐]] [[Bett]]  
 [[𓉔]] Beith > [[Hut]] / House  
 [[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]]  
+[[𒌷]] #ala in 𒍂  ala.igi a'Liege ˢala.igi  #silig "bed" <> beith
 [[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]]  
 [[𒂍]] bīt < part port 𓉐
 𒌷 𒂍  UR-BIT urbis orbis orbit 𓊖

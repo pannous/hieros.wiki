@@ -10,6 +10,11 @@ PAD 𒉻 paṭ phyto plant
 
 𒌑𒀀𒀀𒋙  u₂ a-bu4-šu2 abušu "plant, bush" #amuššu  ambi  
 
+𒉺 PA in 𒉺𒉺𒀠 пъпка pǎpka  boboc пупы́шка pupýška buko búp "bud"
+𒉺 PAᵈ in 𒉺𒉺𒀠 botão буто́н butón brote botón  "bud" <> [[phyto]] botany
+𒉺 PAʳ in 𒉺𒉺𒀠 бөрө börö بُرْعُم burʕum burĝono brocho bourgeon boccio بوژنه bužne pung "bud"
+𒉺 PAˡ in 𒉺𒉺𒀠  blanzun pollone "bud" <> pollen / papillon?
+𒉺 PA in 𒉺𒉺𒀠 pumpurs pɔɔnlɔɔkphkaa ពន្លកផ្កា bimbó 蕾 pung "bud" 
 
 𒋾 /bih/ vita < biota > [[bu]] TI 𒋾   (𒂗𒋾𒅋     Ebih-Il e-bih-il EN-TI-IL)  
 

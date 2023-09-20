@@ -5,7 +5,7 @@ Central root of a many-branched linguistic tree:
 𒋻 TAR track > tillaˣ > callaˣ ≈ galaxis
 𒋻 TAR track ≈ ˢtrack Strecke شَارِع šāriʕ सड़क saṛak 𒀭𒀹𒀭 #sūqu سكّة sekka 
 
-[[drag]] [[trag]]  
+[[drag]] [[trag]] дорогу dorogu track
 dice [[duce]] dào 道 doceō teach docket **docu**ment [[token]] < [[take]] < **trag** **[[track]]** 道 > [[𓈍]] [[tag]] 𓏴 > ✓ tick ticket ⇔ [[title]] [[tablet]] tread treat tret tram trample 𓇼 𓏏 𓇳 Tag [[𒌓]]?  
 
 𒁺𒍑 du-us₂ 𒄭𒍑 du₁₀us₂ ≈ τρίβος tríbos track? <> friend

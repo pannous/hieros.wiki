@@ -210,3 +210,4 @@ iii 52 I carried off substantial booty, (which was) without number,
 𒃻𒌣𒀀 niĝumuna ≈ နမူနာ na.muna نمونه nemune नमूना namūnā "example" <> ex-many
 many <> [[men]] <> [[mind]] mental миҫал miθal مَثَل maṯal "example"
 
+𒄑𒊒 lot, share множество množestvo mängd Menge

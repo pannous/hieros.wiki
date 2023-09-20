@@ -1,14 +1,18 @@
+𒄷 𒉅 𒉆 𒄷 𒊑 𒈽 𒈹 𒈺 MUŠ
+
 𒄷 𓅓𓅱𓅭 mušen Musen 🎜 Meisen < mutin 𒈬𒁷 𓅓𓅂 [[tier]]ᵘⁿ ᵐᵃ#işşūru 
 𒄷 𓅓𓅱𓅭 Μοῦσα ⩻ mōs morals modus mode "nature"
 𒄷 𓅓𓅱𓅭 Μοῦσα ⩻ Μονθια Monthia [[mind]] manner ? Μοντια Montia [[mount]] 
 
+𒈹 MUŠ Muse "musician" in 𒈹 #zanaru 𓇗
+𒍠𒈾𒊒 zan-na-ru zannaru 𒍝𒈾𒊒 ZA.NA.RU zanaru 𒈹 
+𒍠𒈾𒊒 	1. musician, lyre 2. canal, river, watercourse 3. stele 
+
+𓇗 Music 𒊩𒍠 mi₂za₃ 𓇘 shaman 𓇖 śamar 𒍝𒈠𒊒 zamár זַמָּר ≈ zanaru 𒈹 
+
 𓄟 𓃔 μόσχος móskhos մոզի mozi PIE *mosǵʰ-o- “young animal (even of birds)” 
 
-𒄷 𒉅 𒉆 𒄷 𒊑 𒈽 𒈹 𒈺 MUŠ
-
 𓅓 𒄷𒄭 mut   (𒀉𒌀𒄿𒄷𒄭 	it-til i-mut “an owl”)  
-
-𓇗 Music 𒊩𒍠 mi₂za₃ 𓇘 shaman 𓇖 śamar 𒍝𒈠𒊒 zamár זַמָּר 
 
 𒄷 𒈬𒁷 𒈬𒋾𒅔	mušen mu-ti-in mu-tin	mutin "bird"
 

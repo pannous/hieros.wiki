@@ -8,3 +8,5 @@ PU3	| [[𒅤]] | bù=PÙ pheme π.mouth 𒂖 𓊪
 
 [[𒁍]] púʳ béʳ buʳ buᵏ buˡ  
 [[𒁍]] PU₂ ≈ po @ Elamite  
+
+[[𒈜]] 	puḫ

@@ -94,3 +94,5 @@
 𒃻𒃻 šáʳ σωρός sōrós "addition"
 𒃻𒃻 šášá sys ∑ ҡушыу quşıw кошуу koşuu הוֹסָפָה hosafa l'sys lisäys <> [[com]] كومة kōma #kumurrû "addition"
 𒃻𒃻 niĝ₂ĝar	šáĝar "addition"	(sic)
+
+𒊕	saĝ ≈ سرمایه sermaye سرمایه sarmâye <> sir 사름 sareum cara سر ستون sar sotun 

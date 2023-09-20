@@ -17,6 +17,10 @@ Estonian: jalg leg <> walk
 
 𒁺𒁺 	lah5 𒁻 lah4	bring	plural stem of 𒁲 de to bring	
 
+𒄊 ĝiri₃ GÌR እግር ʾəgr "leg" <> gear geh- go  ¦ 𒄊 ĝiriᵍ Geregel رجل regl reverse
+
+𒄊 ĝiriᵍ ϭⲁⲗⲟϫ caloč geLeg caločʰ [[calf]]
+
 # 𓍏 𓃀 𓅡 leg ≈ laq
 𒋃𒋃𒄣 	laq-laq-qu लकलक laklak لَقْلَق laqlaq λελέκι leléki 𓍏 𓃀 𓅡 "stork"  <> 𒀀𒊩𒄷
 𒋃𒋃𒄣 	laq-laq-qu لَقْلَق lãqlaq longleg

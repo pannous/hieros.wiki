@@ -150,3 +150,8 @@ Stunde vs dhoura:
 
 𒌶 𒋀 [[𓌢]] URIN / ŠEŠ “standard” ⇔ (adels) Stand status rank  
 𒂞	𒋁	EREN ŠEŠ2 Elam / Susa  
+
+
+𒍠𒈾𒊒 	zan-na-ru 𒈹 zanaru 𒍝𒈾𒊒 ZA.NA.RU
+𒍠𒈾𒊒 	1. stele 2. a lyre, musician 3. canal, river, watercourse
+

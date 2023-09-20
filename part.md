@@ -13,6 +13,8 @@ IE *part- 'to divide' > separate <> [[break]]
 [[𒁍]] púʳ in 
 [[𒉽]] pa₄ 𒉽𒂊 pa5 𒉽𒅖	pa6	par	parit @Malay "(small) canal, irrigation ditch" <> Bach փոս pʿos
 
+𒉽𒄬 Pa… | 𒉽𒄬 pa₄-hal  pahal Sumerian  ⇔ [𓏶](𓏶)𒈦+ (hind)[[part]] 𒄬 demi half 𒈜 haunch, leg, lap
+
 𒈦 MAŠ ≈ 𒈦 mišlu "half" 𒌍 ba3 𒈦 ba7 𒁇 bar part  
 
 [[𓉐]]  

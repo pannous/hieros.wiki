@@ -1,6 +1,6 @@
 # DUB
 
-𒁾   DUB TAB tablet  
+𒁾   DUB TAB tablet  𒋰
 
 DUB2    𒂀  
 DUB3    𒄭  

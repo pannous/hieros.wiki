@@ -1,5 +1,5 @@
 𓅓 [[𒄷]] mušen Musen 
-[[𓅓]] [[𓆲]]  
+[[𓅓]] [[𓆲]] ɱ  
 [[𓐝]] #M imper… mǣre mere (border, part)  
 [[𓐛]] #im 𐀖 mi mǣre mere (border, part) 
 [[𓐙]]	#mAa  
@@ -11,12 +11,14 @@
 [[𓈗]] ⲙⲱⲟⲩ ⲙⲱⲩ 𓈖  
 [[𓏠]] [[main]]
 [[𒈹]] M mim₂
+[[𒈬]] mu ɱ µ[[ĝ]] mg gm gamma 𒈬𒍑 𒂷 𒄑 
 
 m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
 
 𐤌 	Mem 	mēm 	water 	m [m] 	𓈖 	מם 	ܡ 	ﻡ 	𐩣 	መ 	Μμ 	Mm 	Мм 𐎎𐎍 meri@Ugarit  
 𒈨  
 𐎶
+
 
 MA  |   S    | Meaning  
 -   |   - |    -  

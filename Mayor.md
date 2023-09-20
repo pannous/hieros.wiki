@@ -17,6 +17,8 @@
 
 𓌳 𓄿 𓇋 𓃬 | lion | Mai 𓄂 mayor ⇔ 𓏇 𓇋 𓅱 𓃠  
 
+𓄂 𓂝 𓀀 •kḫatzhan 𒄩𒍠𒉡 Ḫa-zan-nu hazannu 𒄩𒍝𒈝	ha-za-num₂ hazanum "headman mayor"  “Hassan”  
+
 𒈛 𒈤 SUKKAL MAḪ, 𓎟 maḫa, exalted vizier  
 
 𒈤 = 𓄂 in 𒈤𒊑 maḫ-ri 𓅓 𓄂 𓏏 𓏤 "before" im Vorsitz ⇔ mayor 𓅓 𓂋  

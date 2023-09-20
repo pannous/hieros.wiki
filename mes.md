@@ -13,7 +13,8 @@
 𓄟 𓋤 𓄠 Moses ⇔ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN "sun"s reverse  
 
 𓏪 [[𓏥]] 𓏼  
-[mus](https://en.wiktionary.org/wiki/-mus#Finnish) ⇔ [[ma]]  
-[mus](https://en.wiktionary.org/wiki/-mus#Finnish) ⇔ -[[ism]]  
+[mus](https://en.wiktionary.org/wiki/-mus#Finnish) ⇔ [[ma]]  ⇔ -[[ism]]   
 
 𒈩𒇻 	miš-lu  half meso.al  
+
+𒄑 ĝeš ≈ mẽš in 𒄑𒁍 ĝeš-kim₃ ≈ 𒈬𒄀	≈ muˢgim₇ <> 木树 mùshù [[mes]] tree of life

@@ -20,9 +20,13 @@ similar semantics with different phonetics
 
 𓅓 𓍋 𓂋 𓏏 mortar 𒄣 ≈ 𒄤 naĝa₄ ≈ naĝa₃  
 
+𒈬 𒈬𒌓𒊒 mu mu-ud-ru mudru ≈ ĝidru ≈ scepter?
+
 𒅴 𒍠𒂵𒁇𒁇	eme-zag-ga-bar-bar	emezagabarbar	driveling  
 
 𒈦 MAŠ masonry in 𒎎𒈦𒁕	na₄ maš-da mašda	"stone" <> Marmor marble <> mace
+
+𒈬𒄀	≈ muˢgim₇ ≈ 𒄑𒁍 ᵐĝeš-kim₃ "pestle"
 
 # machete
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  

@@ -140,3 +140,4 @@ qırmısqa ≈ formaica  ( [[ant]] )
 𓍁 𓂋 𓏏       gourd / fruit
 𓂧 𓏘 𓂋 𓏏 𓂷 ć'qurt d'qurt ≈ (the) gourd
 
+𒉺𒄷𒈾 paḫuna <> #kappum "wing"

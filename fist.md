@@ -11,3 +11,5 @@
 
 𒋳 𒋷 𒋸 𒋹 tibir tibir₂ tibir₄ tibir₃ hand; fist
 𒋳 tibir <> тупаница tupanica
+
+𒉾 ;𒆒;𒊯;𒆓	peš;peš₅;peš₄;peš₆	peš	thick; wide	paks paksu παχύς pakhús πυκνός puknós 𓂬 𔐨

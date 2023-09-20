@@ -83,3 +83,5 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 𒄑𒊒	ĝeš-šub	ĝeššub	lot, share
 
 𒋛𒀧 siᵖil split slit < separate
+
+𒊓𒁇𒋤	sa-bar-sud sabarsud •separations	composition division notation 	

@@ -1,6 +1,8 @@
 𓇋 𓏏 𓆑 father (like 𓇋 feather/ 𓆑 python) > attav UTU [[𒌓]] (sic)  
 𓊪 𓏏 𓇯 Ptah pater Petrus = Saint Peter , sky father > weather  
 
+𒉽 pap papa 𜎼𜎅𜏧 father
+
 The f component of father was consistently 'lost' amongst many branches of the alphabet:  
 
 𓊪 𓏏 𓇯 𓀭 Ptah > दिवि ftvi > [[ि]] divi [[deus]] sky  
@@ -57,3 +59,5 @@ enemy
 fat  
 
 𒂍𒀜𒁕	e₂ad-da	patrimony	patrimony	e'addak	(ge)vatter(schaft) … <<	#bīt abīšu 
+
+𒉺 PA patre in 𒄑𒉺 скі́петр skípjetr 𒄑𒉺 ᵠhaţţu #hattu

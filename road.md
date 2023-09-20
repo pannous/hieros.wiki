@@ -10,6 +10,7 @@
 𒆜 casa-calla
 
 𓍯𓄿𓏏𓈐 ᵍroad > 𓍯𓏏𓈐 ὁδός hodós 𓈘  
+𓈘 rod = river in Persian 𒊏𒌅 ra-ṭu #rāţu [[canal]] in Akkadian <> 𒊏𒆠𒁍 
 [𓈐](𓈐)  󴂬 󴂭 󴂮 󴂯 󴂰 󴂱 󴂲 󴂳 󴂴 󴂵 󴂶 󴄝 󴄞 󴄟 󴄠 󴄡 󴄢 󴄣 󴄤 󴄥 󳽻 󳽼  
 [[𒊒]] round radians 𓏹 󴩛  𒊒𒁺 rudu "chariot" @ road  
 [[𒋥]] Rad/t  

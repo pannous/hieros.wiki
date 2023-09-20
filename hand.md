@@ -87,3 +87,9 @@ PIE *ǵʰós-to- “hand”
 # ǵʰós-to ⇔ •to-gos dast ?
 
 𓍛 Kahn ካህን כֹּהֵן kōhḗn Cohenᵗ 𐎋𐎅𐎐 khn ϩⲟⲛⲧ hontʳ 𓊹 𓍛 •ḥm-ntr 𒂗 ENᵗ ᴴENᵗ •[[hand]] "priest"
+
+𓂩 Schale 𒋹 𒋵  silig₂ silig₄ "(cupped) hand" 
+𓂩 𒋹 𒋵 #qātu [[hand]] [[Kante]]
+𓂩 𒋹 𒋵 #rittu [[right]]
+𓂩 𒋹 𒋵 #lupnu [[left]]
+𓂩 𒋹 𒋵 𒋳 TAG take

@@ -2,7 +2,11 @@
 
 𒉺 PA 𐝀 part ⅙  
 
-𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú  𐘰 PA₃ 𐁖  
+𒉺 PA patre in 𒄑𒉺 скі́петр skípjetr 𒄑𒉺 ᵠhaţţu #hattu
+
+𒉺 PA patre feather ptero in 𒉺 pa 𒁇 pa₉ "wing, branch, frond"
+
+𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú  𐘰 PA₃ 𐁖 ᵠαἰχμή
 
 𓊪 𒇥 PÚ  
 
@@ -63,3 +67,11 @@ Early on there was a correspondence between PA and δA
 
 𒉺𒌅 pa-tu pathos  
 𒉺𒌅 paʳtu paˣtu Furcht fear  
+
+𒄈𒉺 ≈ 𒄈𒋰 ĝir₂tab ≈ •ˢĝirpa scorpion  
+
+
+𒉺 PA > Pfeil in 𒉺𒆕 PA.KAK pa.kök •pacaq ≈ башаҡ başaq پیکان peykân Pfeilspitze "arrowhead" 
+𒉺 PA > paksi ≈ punta de flecha 𒉺𒆕 "arrowhead" 
+
+𒋠𒉺	siki-pa	sikipa	head hair (𒋠 siki Zeug silk… "wool")

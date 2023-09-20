@@ -123,3 +123,5 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𓅓 mantis μάντις  : 𓐪 𓂧 𓏌 𓏏 𓅓 | praying mantis | [[𓐪]] 𓂧 𓏌 𓏏 дәуіт däwit ⇔ David 𓐪𓇼  !  
 
 ¿mā?	吗?   么? ㄠ? 幺? yāo ya? 1. mono 麽 mó 𒈨𒅕𒂵 merga 1. micro 𓂜 minute men.not ?  
+
+𒄊𒈠𒀭	ĝiri₃-ma-an	ĝiri'man	(•foot+hand-)basin 

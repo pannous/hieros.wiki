@@ -26,6 +26,8 @@ Excessive prefix in myriad similar forms and meanings:
 
 𓌐
 
+𒅆𒁺	palil 𒅆𒂠𒁺𒂟 palil₂	•parir •paril	first and foremost, pre-eminent	
+
 ρρρ pϱσ pros ⋍ plus + [[ρ]]  
 
 𐘁 𐝁 RO 𐘁 ur 𐀫 ᵖro pro first 	erst առաջին araxēn  𐘎 ZO super  

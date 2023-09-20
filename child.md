@@ -158,8 +158,11 @@ Unfortunately there were strong (linguistic) connections between child and serf 
 𓈞 𓋴 𓀔 | sit | 𒀀𒈨; 𒀀𒅆𒅁; 𒀀𒅆𒁁; 𒀀𒅆𒁍; 𒀀𒅆𒁍𒋾; 𒀀𒅆𒁍𒌓; 𒀀𒈨𒌓  
 𒀀𒅆𒁍 wāšibu "one who sits" "inhabitant" Ansässiger  
 
-person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā bint ben [[bone]] bin παῖς  
+[[𒉾]] PEŠ₂ < [[birth]] 
+𒉾 PEŠ₂ person puer[[son]] Burschen Bursche बच्चा baccā बेटा beṭā bint ben [[bone]] bin παῖς  
 παῖς paîs fils παίδιον paídion paedo pedo pedi παιδί paidí потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן béten बेटा beṭā  
+𒉾 PẼŠ 𓊪 𓈖 𓏌 𓅱 𓄛 ποντικός pontikós pelė pelėnas
+𒉾 "Mäuse, mice" ≈ 𓄟 𓋴 mustākos [[child]] @ celtic 𒉾𒌉𒍣 ᵐpeš-tur-zi descendants
 
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chiredja 𓐍𓇋𓇋𓀔 gyerek երեխա erexa ילד ро́жба róžba Rotzbengel, Racker, Bursche ⇔ Bauch  
 𓐍𓇋𓇋𓀔 gyer[[mek]] [[𓄡]] round-belly-make ⇔ потомък potomǎk (pot=belly) पेट peṭ בֶּטֶן béten बेटा beṭā  
@@ -201,3 +204,8 @@ abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reve
 σκύλαξ skúlax ≈ child "cub"  
 
 𒌉 TUR > 𒊊𒌉 төлкө балаһы tölkö balahı "cub" 𒊊 PIRIĜ > balahı  
+
+
+
+𒉾 PEŠ₂ < pedi παιδί "descendants" 𒉾 "Mäuse" ≈ 𓄟 𓋴 mustākos [[child]] @ celtic 𒉾𒌉𒍣 ᵐpeš-tur-zi descendants
+𒉾 PEŠ₂ < [[birth]] "to give birth (to); pregnant; pregnancy"

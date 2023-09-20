@@ -9,7 +9,6 @@
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 •paćrad [[𓐍]] kraḍ Kreis >  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 ବୃତ୍ତ bruttô বৃত্ত britt porowhita پرهون parhun 𓍲 𓈖 𓏌 𓅱 𓍶 "circle"  
 
-
 𒊹 ŠAR₂ ǦEOR Geo® Georbis 𓎟² Γη  Γῆ Gêᵒⁿ kiššatum (“totality, world”)  
 
 [[𓃉]] [[𓋪]] [[𓐍]] [[𓍶]] [[𓊖]] [[𓏖]] [[𓏗]] [[𓇵]]  
@@ -31,10 +30,12 @@ stone circles :
 [[𒆳]] kraḍ ŧřaŧa 𐎘𐎍𐎘 = third [[3]] @ Berber ⇔ kraḍ 𓐍 rad 𓇳  
 [[𒆳]] KUR cir crc 𐎘𐎍𐎘 3  
 [[𐘿]] QE® 𐀤 qe® cir/quar 3/4 kur/kir 𒆳/𒆠  
-[[𒆠]] KIᵒ Geo "earth" 𓊖 Γη  Γῆ Gêᵒⁿ  
+[[𒆠]] KIʳ KIᵒ Geo "earth" 𓊖 Γη  Γῆ Gêᵒⁿ  
 [[𒄯]] 𒄯𒎌 ḪAR.MEŠ ḫarness "rings" "bracelets"  
 [[𒄥]] GUR gyro #târuⁿ turn, churn, return, bend, wrap, twist, [[wind]] 𓈎𓂋𓊡  kiertää torque στρέφω stréphō  
 [[𒃸]] kar₂ in 𒉎𒃸𒃸  ni₂kar₂kar₂ encircle, circle around  
+[[𒄊]] courir <> 𒄊𒆸 "to circle" <> 
+[[𒄊]] ĝiri₃ course 𒄊𒍑	 ĝiri₃-us₂	ĝirus	"track"	gyros կուրս kurs <> 𓃗 horse
 
 [[𓏹]] circle grad (degree)  
 
@@ -493,3 +494,6 @@ chícharo "pea"
 žirnis
 zirnis 
 … <> ዐተር ʿätär
+
+𒄊𒋛	ĝiri₃sig₉	ĝiri sig	to serve someone/something, perform service 
+

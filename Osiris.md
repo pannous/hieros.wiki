@@ -7,6 +7,7 @@
 𓄺 𓂋 𓀭 | (divinity) Osiris |  Quasiris Кость Kostkar  
 [[𓄺]] 𓂋 𓀭 | (divinity) Osiris |   Qursai ⋍ K[[horn]]ed  
 𓁹 𓊨 | Osiris | Astair / Moystair / may-star / master vs Mayesty, Hermaiesti  
+𓁹 𓊨 | Osiris | Astair / Moystair اَلْمُشْتَرِي al-muštarī "Jupiter" vs 𓍛
 𓁹 𓊨 | Osiris | < Augurus Augustus 𒅆 𒅊 IGI > SI  
 
 𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | God of War ⇔ Mars 𓅃 𓈌 󳓒  

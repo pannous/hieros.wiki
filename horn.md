@@ -61,10 +61,12 @@
 𓎛𓆰𓈖𓄏 قرن ʾarn < horn < corn (capricorn, triceratops…) 𒋛 •sérn < 𒋛 قَرْن qarn •kernt > ቀንድ ḳänd > قرن garn  
 𓎛𓆱𓈖𓏌𓏏 horn… קֶרֶן qéren  
 
-horn ⇔ [[bone]] :  
+horn ⇔ 𓃀 [[bone]] :  
+𒄊𒉻𒁺 ĝiri₃-pad-ra₂  ĝiri'padra кӏерепӏ kʼerepʼ  হাড় haṛ'bone [[horn]]…𓃀𓂾 רְמָא garmā "bone"
 horn < korn κέρας ⇔ corner [[𓊋]] is a very strong PIE root,  
 probably with old Semitic linkage [[cover]]n  
 korn > crown < 𓈎𓃀𓄿𓏏𓄏 𓏤 crown (of head) < [[cover]]ed  
+
 
 Kiefer: 𓆼𓄿𓃀𓃀[[𓄒]]𓄒 cabeiro : tusk  
 Jibher:jbḥ 𓄑 ivory tusk  

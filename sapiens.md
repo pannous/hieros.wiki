@@ -1,4 +1,4 @@
-# sapiens  
+# sapiens
 
 [[𒍪]] zu ≈  
 [[𒇴]] ešēbu uššubu 𓋴 𓃀 𓇼 𓄿 𓀜  
@@ -12,6 +12,7 @@
 
 𓇼 ≈ 𒀭 in 𓋴 𓃀 𓇼 sapiENt [[sapiENs]] 𒀭 AN ≈ EN  
 
+𒁲	sa₂ intelligence, resolution; advice, counsel
 
 𓃀 𓀁 𓈖 𓎡 𓏮 𓀁 | think | pense bedenken 𐌸𐌰𐌲𐌺𐌾𐌰𐌽  
 

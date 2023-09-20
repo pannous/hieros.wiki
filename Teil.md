@@ -2,6 +2,9 @@ Tail 𓄢 𓄜 𓄛 < [[tear]] [[Track]] [[drag]]
 Teil [[2]] [[dual]] entzwei  
 [𓊒](𓊒)  [[cut]] < geteilt? Hebrew: abdil  
 
+𒁶 dim₂ ≈ [tome](Teil) in 𒉼𒁶 "τοξοτόμος" toxotomos "bow maker" ([[𒉼]] tir₅ ≈ τοξ )
+𒁶 dim₂ τέμνω témnō “I cut” in 𒍝𒆳𒁶 𒍝𒁶 𒈯 stone cutter <> 𒄑𒋗𒁶 𒄑𒁶 timber carver
+
 𒍮 thigh tuǐ 腿 Taille Teil 𒍮  
 
 𒊑 dal Teil 𒊑 Reihe row

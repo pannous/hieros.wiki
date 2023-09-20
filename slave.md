@@ -30,6 +30,7 @@ Bürger? 𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ
 Burschen 𒁓𒊭𒉡 	bur-ša-nu •[Bursche](work)  𓅡 ≠ 𒁓 servant  
 Bulgar? 𓅡 𓎡 𓂡 | WORK, work (for someone), pay taxes, work (horses), carry out (a task), enslave |  
 Courtesan 𓐍 𓏏 𓏏 [[𓉐]] 𓏤		house-servant	 ⋍ guard  
+
 Courtesan 𓐩 𓏌 𓏏 𓏮 𓁐 𓏪		maidservants  
 Courtesan 𓂓 𓄿 𓇋 𓁸 | whore | Kuria@GR 𓐍 𓈖 𓌰 𓅓 𓏏 𓂉 𓁐 | prostitute |  
 Cretains 𓐍𓏏𓆑𓀀 Captured 𓐍 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪 𓌡 𓂝 𓏏 𓀏 captives  
@@ -51,7 +52,7 @@ Tangier 𓌙 𓅓 𓀏 Asiatic ⇔ Salomon?
 Partisan 𓈘 𓈇 𓏲 𓀀 𓏥 𓁐  
 Pack 𓅡𓎡𓀀  מִשְׁפָּחָה [mish](mesa)pakhá 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱ [household](family)  
 Spacken  שִׁפְחָה (shifkhá, “female slave”  Schiffer  
-Serb serf servus servant schreiber schrubber  
+Serb serf servus servant schreiber schrubber 𒄊𒋛	ĝiri₃sig₉	ĝiri sig	to serve s.o. < Kurva < Kurba
 Slavic slaves Σκλάβος Sklábos  
 
 [[Work]]er whores  

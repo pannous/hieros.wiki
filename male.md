@@ -13,3 +13,6 @@ mêre mare ≠ male mule
 𒉢 duri der! "male" article  
 
 𒉢	pil₆ "male" <> 𒌓 PIR BIR₂ 𒎕 PI 𒌓 PIRIĜ2 bright
+
+𒉽 pap papa [[father]] [[brother]] male :
+𒉽 pap •prepo first and foremost, pre-eminent, virile; primus

@@ -1,5 +1,7 @@
-[𓆃](𓆃)  wing @ fink :  
+[[𒉺]] PA patre ptero in 𒉺 pa 𒁇 pa₉ bar "wing; branch, frond"
+[[𒉺]] PA ≈ 𒉺𒄷𒈾 paḫuna •phinga "wing" #kappum
 [[𓇋]] feather ⇔ fiffike @ Hausa  
+[𓆃](𓆃)  wing @ fink :  
 𓄿 𓊪 𓂧 𓅬 | duck, bird | arbid > bird avis #apd  optero [[π]][[tier]] !  
 𓎼 𓃀 𓅬 | goose | goophe gooƒse (𓃀 Fuß ptero) •goptero ?  
 𓎼 𓃀 𓅬 | goose | 𒀀𒃮𒁍 	a-gap-pu 	wing  

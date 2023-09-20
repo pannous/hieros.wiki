@@ -8,6 +8,8 @@
 𒀜𒊒𒌓 	ad-ruᵛud drove @ road drive-back
 𒀜𒊒𒊻 ad-ruᵛus drove
 
+𒆪 dab₅ •Trab in 𒅗𒆪 kiri₃-dab₅ 𒅗𒁳 giri₁₇-dab 𒀉𒆪  a₂dab₅ •Trab ≈ driver 
+
 # drive (motivate)
 tarmo @Fin/Karelian Ugric *tärmä  þarmr Swedish tarm ⇔ thermo 𓏏 𓍔 𓄿 𓊮  
 draivi  
@@ -67,3 +69,6 @@ Treiben < 𓃒 [[Taur]][[ben]]
 GIM ti-bu-ut BURU₅.ḪI.A  
 kīma treibut praying (mantis)
 like a swarm of locust
+
+اِقْتَرَبَ iqtaraba  𐎖𐎗𐎁 qᵗrb Getreibe "approach" 
+

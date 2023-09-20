@@ -5,13 +5,20 @@
 
 "bow" phoiᵗ ⲫⲓϯ bieg @ 𐌱𐌰𐌲𐌼𐍃 tir @ [[tree]] [[𒌁]]  
 
+bow Bogen 𒁀𒈾 baᵍna
+
+𒄑𒉼 ĝeš'pana 𒄑𒊒 gešbuⁿ 𒊺𒉣𒉣 ĝeš'panaₓ Gespann 𒁀𒈾 ba-na bana pana
+
 𒉼 PAN пуньдь puņd̦ √bend 𓌔 𓏏 𓏤 #pḏt phoiᵗ ⲫⲓϯ 𓊪 𓂧 𓌒 widen 𓊪 𓆓 𓌒 stretch  
 
 [[𒉼]] tir₅ 𒋛𒀀 tir₄ < тиӈур tiṇur τόξον tóxon ⇔ τείνω teínō tendo tension þennan [[þ]]  
+[[𒉼]] tir₅ ≈ τοξ in 𒉼 𒁶 "τοξοτόμος" toxotomos "bow maker"
 [[𒌁]] tir < тиӈур tiṇur Tanneʳ [[tree]]  
 [[𒌁]] tir 	"bow" ⇔ 𓌕 [[𒋾]] TIʳ تیر tîr তীর tīr "arrow" 𓉻 [[arc]]  
 [[𒌁]] tir ≈ tilpanu 𒌀𒉺𒉡 til-pa-nu “bow” [[𒉼]] PAN  
 
+𓐮 ≈ ∑ in 𓐮 𓏏 Sudan
+𓐮 ≈ 𒄑𒉼 •IS-PAN Spann
 
 [[𒉼]] PAN	in tilPanu 𒌀𒉺𒉡 til-pa-nu “bow” < ⲫⲓϯ phoi™ 𓌔 𓏏 𓏤 𓆱  
 [𓌔](𓌔)𓏏 𓏤 𓆱  τόξον Tocharian  
@@ -22,7 +29,6 @@
 [[𓐮]]  𓇾 𓐮 𓇿||(locality) Nubia|Ta-Bowten  
 𓀎 𓀀 𓏥|Bowtan,Boten|soldiers, army, infantry, gang (of workmen)|  
 𓀎 Gang 弓 Gong 冈 Gang:(b)ridge 杠 关  
-
 
 𒊒 PU 𓂋 pà  in  𒄑𒊒 gešbu Gespann "bow?"  
 
@@ -56,3 +62,5 @@ Rasputin: debauchee Wüstling (de) m, Verführer (de) m,  Lüstling (de) m
 ⲫⲓϯ 	 	f. bow (arcus)  
 
 ⲕⲁⲗⲁⲛⲕⲁϩ ↔ ⲕⲁⲗ 	 elbow ⇔ Knie-Kehle Keil  
+
+𒄑𒉼𒁶;𒁀𒈾𒁶;𒉼𒁶𒁶;𒉼𒁶	ĝeš pana-dim₂;ba-na-dim₂;pana-dim₂dim₂;pana-dim₂	panadim	bow maker 
