@@ -3,4 +3,4 @@
 
 𓂝 •carp™ > [cubit](https://en.wikipedia.org/wiki/Cubit) cubitum "elbow"
 
-𒄩𒋦 𒋦𒄩 ku₆ suhur /	suhur ku₆	carp 𒄩
+𒄩𒋦 𒋦𒄩 ku₆ suhur /	suhur ku₆	carp 𒄩 𒋦

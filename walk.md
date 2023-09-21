@@ -33,6 +33,9 @@
 
 ἔρχομαι érkhomai herkomme
 
+
+𓊄 #zj ziehen
+
 𓂾 leg vs regal  
 
 𒁺 RE₆ regen regeln [[𓂾]] rekeln  > 𒁺𒁺 laḫ₅ 𒁻 laḫ₄ walk הָלַךְ halákh  

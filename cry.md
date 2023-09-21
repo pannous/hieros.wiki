@@ -2,6 +2,8 @@
 
 𓐍𓂋 𓊤 𓃭 𓅱 𓀁 | voice, noise | cry 𒅗  
 
+𒄗𒀀𒀭 suh-am₃ scream
+
 𒅗 KIR₄ gu₃ kiri₃ [[CRY]] 𒅗𒄯 “cry, sound, noise, voice”  
 
 𒅗𒊑𒀀	gu₃-ri-a "cry" 𒍀  
