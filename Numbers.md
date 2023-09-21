@@ -652,7 +652,9 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 𒑠 ¼ 𒑢 ¼  𒑡 ⅙ 𒑟 ⅛ aš 𒀸? 𒑣 ¼ GUR  𒑤 ½ GUR 𒄧   GURUN  𒍴 DAG  
 
-𒑚 ⅓  𒑛  ⅔ 𒑜 ⅚  
+𒑚 ⅓ šušana (šurš ≈ third 𐎘𐎍𐎘 )
+𒑛 ⅔ šanabi (šan ≈ zwein)
+𒑜 ⅚  
 
 𒋙	⅙ 𒑝 ⅓  𒑞 ⅔  
 

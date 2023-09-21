@@ -8,7 +8,7 @@
 𓋴 𓈖 𓃀 𓏜 | (adj.) healthy | sanibus ⇔ σόος (sóos), σῶος (sôos), σῷος sôios save salvatio  
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | [[PSM]] zone!  
 
-
+сайн sajn sain @ Mongolic *sayin сән sän һайн ˢhajn
 
 
 ii 2 šal-meš a-tu-ra a-na KUR aš-šur.KI  

@@ -150,3 +150,5 @@ Hindi: जुलाहा (hi) m (julāhā), बुनकर (hi) m (bunkar)
 Assamese: তাঁতী (tãti), শিপিনী f (xipini), তাঁতিনী f (tãtini), বোৱনী f (büni), জোলা (züla)
 
 𒃻𒌆  šátug съд sǎd-tuch სათავსი satavsi  საცავი sacavi  säiliö-tech niĝtug (sic) [[tuch]] garment container
+
+𒊮𒋝 šag₄-sig  šagsig  "weft" sack zeug < уто́к utók въ́тък vǎ́tǎk vetülékfonal <> Tuch

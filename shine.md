@@ -5,6 +5,9 @@
 
 𔗵 sù shine ⇔ 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶  
 
+𒋢𒉌𒅎 su-ni-im shinin' "awesome radiance"
+𒋢𒉌𒅎 su-li-im 𒋢𒅆 sulim @ solar
+
 φαίνω phaínō piiun  piː-un ⋍ piːh-un bái 白 [[white]]  
 [[bright]] [[white]] בהיר brigh.de 밝다 bakda պայծառ  pɑjżɑr φιαρός φωτεινός [[fire]]y photonos  
 

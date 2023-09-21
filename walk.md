@@ -10,6 +10,7 @@
 𒀀𒇷𒋻 ʷa-li-kut walked [[march]]  
 𒅋𒇷𒅗 il-li-ka ʷillika "went"  
 𒅋𒌨𒄠𒈠 il-lik-am-ma wailkame walk/come/came
+𒀠𒋡𒀀 ʰal-qa-a הָלַךְ halákh
 𒀠𒋡𒀀 ʷal-qa-a walked "took, brought"  
 𒀠𒋡𒀀 ʰal-qa-a hulk, leach "take"  
 𒀠𒋡𒀀 ʰal-qaʳa carry
@@ -17,8 +18,20 @@
 𒈠𒋃 ma•rak [[march]]  
 
 𒅈𒁲 ᵐar-dj [[march]]
-𒅈𒁲 ʷar-di warten > wade
+𒅈𒁲 ʷar-di warten > wade < walten
 
+# wade
+𐎠𐎡𐎫𐎡𐎹 a-i-t-i-y aitiy
+𒄿𒄿𒀀𒀜𒋫 i-ya-at-ta
+𐀂𐀍𐀳 i-jo-te
+
+# complex forms
+εἶμῐ eîmi 
+εἰμῐ́ eimí 
+ἐλαύνω elaúnō
+ἦλθον êlthon
+
+ἔρχομαι érkhomai herkomme
 
 𓂾 leg vs regal  
 

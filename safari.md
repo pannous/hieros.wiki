@@ -2,6 +2,13 @@
 
 𓊄 𓃀 𓂻 𓏭 | travel | safari  
 
+𓊄 𓃀 𓏮 𓂻 #subar 𓋴 𓉐 s'part 𒁻 sub₂ imperfect plural stem of ĝento go
+
+𓊄 𓃀 𓏮 𓂻 spurt 𒅖𒁍𒊏 is-pu-ra 𓋴 𓉐 𓂻 𓏎 transport, bring, send 𐀟-𐀩	ˢpe-re  
+
+𓊄 𓃀 𓏮 𓂻 s'arriba s’approcher < 𐎖𐎗𐎁 qrb < [[𐎖]] qᵗrb < اِقْتَرَبَ iqtaraba "approach" 
+
+
 [[causative]] of far/fahr(fair), see [[part]]  
 
 far => safari  𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 journey  ⇔ 𓍯 𓄿 𓈐 far  

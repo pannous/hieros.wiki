@@ -15,3 +15,4 @@ Soma: famous serum ⇔ blood?
 𒁁𒈠 šum-ma … šum-ma [[comme]] … (or) comme … (with … or with)  
 𒁁𒈠 šum-ma … šum-ma[rum] [[𓃹]]𓃺 sei … sei (either … or)  
 
+𒄢;𒅇𒄢	sumun₂;u₃-sun₂	sumun	soaking vessel; beer mash

@@ -6,6 +6,8 @@
 𒄞 GUD 𒋭 good #LAL  
 𒄞 GUD ⋍ goods property  
 
+[[sane]] сайн sajn sain @ Mongolic *sayin сән sän һайн ˢhajn
+
 Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 
 𓋴 𓇋 𓎛 𓃶 saḫa sacret "good" <> 𓋴 𓆼 𓀁 זְכַרְיָה zəḵaryā

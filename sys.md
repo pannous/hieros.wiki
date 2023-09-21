@@ -8,3 +8,5 @@
 
 ϫⲓⲛϣⲁϣⲛⲓ 	 m. attainment  
 ϫⲓⲛϣⲁⲛϣ 	 m. nourishment  
+
+𒄗	suh₃ •such confuse, confusion ( pictoral ) <> [[sys]]

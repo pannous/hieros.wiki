@@ -3,6 +3,7 @@
 𓄙 re(verse) ر ك س	r-k-s	rücks- reverse +  
 [𓍕](𓍕)  
 [[𓐠]]  [[𓐟]]  букъ  bu͡ʊqʼ back bug : [[bend]]  
+𓐠 ≈ 𓐟 ≈ 𒆹 SUG  شُرُوق šurūq zurück "back"
 
 𒀀𒂵 bu.ga back "rear" 𒀀𒁀   𒁀 vs 𒊩 !?  
 

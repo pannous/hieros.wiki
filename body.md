@@ -65,4 +65,7 @@ wassina- (a body) Wesen
 𒍮𒊒 zum-ru •somar “body”  
 𒍮𒊒 zum-ru •somar (mar⋍mere⋍μέρος méros [[part]] > body )  
 
+𒋢	 SU	#šīru ≈ carne	flesh; body; entrails (omen) #zumru ≈ shpru 𓆣 body 𒋢𒁇 su-bar subar
+
 # [[BODY-PARTS]]
+

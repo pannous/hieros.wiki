@@ -19,12 +19,15 @@
 𓏏 𓋁 𓏮 | East, sunrise | •turk شُرُوق šurūq זְרִיחָה <> Anatolia
 𓆄 𓏏 𓅂 | West, sunset | সূর্যাস্ত śurjasto
 
+# SOL ≈ SUN
+𒋢𒉌𒅎 su-li₂im 𒋢𒅆 sulim @ solar
+𒋢𒉌𒅎 su-ni-im shinin' "awesome radiance"
 
 # SOL > HEL
 𒉌	sul in sulim 𒋢𒅆; 𒋢𒉌𒅎	su-lim; su-li₂im #šalummatu;	“radiance”		 #rašubbatu 𓇳 𓋴 𓃀 𓄿 𓇼 𓇳
 
-
 𒁲 solᶥᵐ silim [[salam]] ☮ 𒊩  
+
 𒄭𒀭 HA •Hel  
 𒀭 ʸAN yón in 𒀭𒈾 'elyón עֶלְיוֹן "upper" 𒀭 John, the prophet 𒀭𒀭 Anu ܐܵܢܘܿ ʾānū ano "Jupiter"  
 𒄭 güne 🌞 ≈ 𒋙𒀭 |ŠU₂.AN| kunga2 < 𒌓 kum4 •charm "(be) hot"  

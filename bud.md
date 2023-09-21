@@ -1,5 +1,6 @@
 # bud 𓆹
 
+𒁁 BÀD bud 𓆹 𓄢 "reed shoot" #gi'sun <> 𒉻 paṭ [[phyto]]
 
 𓎛𓃀𓏏𓆰 [[herb]]s [[reanalysis]] :  
 

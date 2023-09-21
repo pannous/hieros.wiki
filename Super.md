@@ -10,6 +10,10 @@
 
 𒋗𒌓 šu-par₂ super … über… "about…, concerning"  
 
+𒉺𒀠;𒉺𒂍;𒊮𒀊𒊏	šabra;šabra₂;ša₃-ab-ra šabra #šabrû superior chief®	"chief administrator"
+
+𒉺𒀠𒂍	šabra-e₂	šabra'ek	estate administrator 
+
 𒍢 𒅕 ẒIᵖIR super sûr "against"  
 
 𒅁 ˢIB in 𒉺𒅁 sab šap (ligature)  super > hyper  

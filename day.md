@@ -6,6 +6,8 @@ di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹
 𒌓𒌓𒁺 sunrise 𒁺 DU day सूर्योदय sūryoday ಸೂರ್ಯೋದಯ sūryōdaya 
 𒌓𒌓𒁺 sunrise 𒁺 RE₆ ri₆ ra₂ 𓍟 rise 𓇳 𓇶 roj
 
+𒊭𒅗𒂵	ša-dug₄-ga	šaduga	yesterday?
+
 दिहाड़ा di[hāṛā](hour) houra < 𓋴𓅱𓇳𓏥 sahra օր ɔɾ 𓇳 ray ruz  
 
 𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day
