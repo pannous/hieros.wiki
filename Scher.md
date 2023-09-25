@@ -1,4 +1,4 @@
-# scher  
+# scher
 
 [[𒋠]] šārtu [[hair]] < [[Scher]]  
 𒋠 SÍK silk/Zeug  
@@ -19,3 +19,5 @@
 ⲥⲣⲱⲙ ↔ ⲥⲱⲣⲉⲙ     unconsciousness  
 
 𓋳𓌥𓃀𓋲 garment?  
+
+≠ [[search]]

@@ -11,6 +11,7 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 [[𓅙]] 𓃀 𓏏 𓊌 brick ⲧⲱⲃⲉ tōbe ጡብ ṭub طُوبَة ṭūba 𑐀𑐟𑐥𑐵 atapā adobe tubali tube > τούβλο toúvlo = Tölpel (blockhead) ☑  
 𒉺 pa ≈ in 𒉺𒈜 [[Bau]] բույն buyn •den => cella <> pulp?
 
+𐰋 b² bo bú Bau 𐌱𐌰𐌿𐌰𐌹𐌽𐍃 bauains Bebauung building bolig obydlí bizileku bizitoki "dwelling"
 
 𒂊𒁍𒊻𒍑 e-bu-us erbaut (he)built ⇔ opus  
 

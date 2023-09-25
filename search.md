@@ -1,4 +1,4 @@
-# search  
+# search
 
 
 𓎛 𓎛 𓂻 search => ⲁⲧϧⲟⲧϧⲉⲧ     adj. un-searchable  
@@ -16,6 +16,8 @@
 𓆓 𓂝 𓂋 𓆱 𓂻 | seek | search ++ ⲧϧⲟ !  
 
 𓆱 𓏜 | search out, investigate, seek, probe, palpate (wound), plan (work), take thought (for) |  
+
+𒋗𒊭𒀭𒊭𒊭	šu ša-an-ša-ša	šu'šanšaša	šaša ≈ chercher "to search"
 
 𓋴 𓂚 𓂡 | © make to vie (with) | search ?  
 

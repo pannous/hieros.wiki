@@ -41,6 +41,8 @@ Contrast the repetitive component of re- versus the causative component of germa
 TO [[DO]] semitic prefix [[causative]]  
 תראה t'ira to'voire   let the … be seen  
 
+𒋗𒄷𒍖 šu hu-uz s'heiz to burn
+
 𒁲𒋗  de-šu   to sprout  
 
 In Cuneiform it may be expressed via  
@@ -78,6 +80,8 @@ Causative or intensive forms are also formed with the doubled D-stem. გა [[D
 𓁹 (ad)mire ⇨ 𓊃 𓅠 𓅓 𓎛 𓁹 | cause to see  
 
 Some forms might have arisen through S>Š>H>° erosion  
+
+breit => spread / ausbreiten (clear form)
 
 part ⇨ separate  𓐝 ⇨ 𓐛 𓈈 𓊒 𓄇 𓄂 𓄖  
 part ⇨ separate  𓉐 ⇨ 𓏙 𓉐 𓂋 𓂻 depart  
@@ -308,3 +312,8 @@ Haut <> häuten
 𒇲	la₂ line / row Reihe <> serial sıralı "ordered"
 
 λιτός litós => s'lit ≈ schlicht <> stone ?
+
+
+𒁶 dim₂ τέμνω témnō “I cut” in 𒍝𒆳𒁶 𒍝𒁶 𒈯 stone cutter <> 𒄑𒋗𒁶 𒄑𒁶 timber carver
+𒁶 dim₂ ≈ [tome](Teil) in [[𒉼]] tir₅ ≈ τοξ in 𒉼𒁶 "τοξοτόμος" toxotomos "bow maker"
+𒁶 šidim Stämm- 𓊨 𓊾 𓍒 𓊢  "builder, architect" causative

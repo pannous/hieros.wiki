@@ -3,6 +3,7 @@
 ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)  
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō  
 𒄭 = 𒎗 Ši ⇔ 𒃻 šá 𒋩 ŠAR 𒐼 ⇔ Ashur 𒀭𒊹 Aššur 𒀸𒐼  
+𒌓
 
 𒀭𒌓 Šamaš  
 

@@ -5,6 +5,7 @@
 
 𓂋 𓐍 𓏜 reckon "know" ⇔ regency  
 
+𓂋 𓈖 रोना ronā ⲣⲓⲙⲉ rime "Ruf" [[cry]]
 𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  "name"  
 𓂋 𓈖 ⲣⲁⲛ ran (Sahidic, Bohairic Coptic) "name" ⇔ reign  
 𓂋 𓈖 reign regnum regency raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  

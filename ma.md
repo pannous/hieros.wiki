@@ -16,7 +16,6 @@
 [[𐀔]] ma  
 [[𔕖]] mà  
 
-
 𓉧 ⲙⲁⲛ- ⇔ 𒉆 NAM  
 𓅓 gerund locative, mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  
 
@@ -43,6 +42,8 @@ ma- Austronesian adjective prefix:  malakí  = long / mega, maiklî = klein
 mai- Hausa adjective prefix:  mai dauɗa = dirty  
 ma- ⲙⲉⲧ- meta prefix e.g. ⲙⲉⲧⲛⲏⲃ lordship √ 𓎟 ⲛⲏⲃ  
 [[𒈬]] MU- [[ma]]- em- im- in- 𒈬𒊬𒊏	mu-sar-ra	im-scarra	𒈬𒊬𒌑  mu.sar-ú im-scrúve in[[scribe]]™…  
+
+ma ≈ [[bu]] in מַשׂוֹר masór ⲃⲁϣⲟⲩⲣ bašour #šaššāru sharrë sierra Säge® "saw"
 
 [[ⲙ]] imperative  
 [[𓂟]] < [[𓂞]] : ϯ => ϯⲙ da => [[dom]] : give me 𓂟 ⲙⲟⲓ ⲙⲁ-  

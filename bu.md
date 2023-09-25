@@ -18,6 +18,9 @@
 ብእሲ     bəʾəsi  (𓃀 𓍢 𓇩) 𓊃 𓀀  
 ብእሲት    bəʾəsit (𓃀 𓍢 𓇩) 𓊃 𓏏 𓁐, 𓃀 𓂓 𓏏 𓁑  
 
+# jambe
+bu ≈ ma in מַשׂוֹר masór ⲃⲁϣⲟⲩⲣ bašour #šaššāru sharrë sierra Säge® "saw"
+
 𓃀𓍢 as [[article]] developed into coptic :  
 
 π pi ⇔ p[[the]] ⇔ bder  [[pi]]noqio [[𓂊]]  

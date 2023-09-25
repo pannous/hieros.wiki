@@ -141,3 +141,6 @@ qırmısqa ≈ formaica  ( [[ant]] )
 𓂧 𓏘 𓂋 𓏏 𓂷 ć'qurt d'qurt ≈ (the) gourd
 
 𒉺𒄷𒈾 paḫuna <> #kappum "wing"
+
+
+𒋗𒋼𒀀	šu.kar	spare		#šūzubu 

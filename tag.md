@@ -6,16 +6,19 @@ tag < [[track]]
 
 𓌥 𐀆 𐘦 𐀆𐀓𐀶 δεκτυ 𒊓𒆕𒀀 "net"  (toga, hair-net, fishing-net) √[[tag]]
 
+𒋳	TAG touch, deco
+
+𒋳	TAG thigh ≈ 𒌇𒈾 tuk-na [[Tuch]]
+
+[[𒋳]] 𓏏𓉔𓂾	touch,attack  
 
 [[𒌓]] Tag  
 
 [[𒋰]] double tag together  
 
+𒋾 teĝ take in 𒋗𒋾 šu'teĝ₄ 𒋗𒋼	šu'teĝ₃ take, accept
+
 𒋾 TIᵍʳ taxon τάξις táxis "order" <> 𓐮 τόξον tóxon “bow” vs arrow
-
-𒋳	TAG thigh ≈ 𒌇𒈾 tuk-na [[Tuch]]
-
-[[𒋳]] 𓏏𓉔𓂾	touch,attack  
 
 𓋲 [[Tuch]] textile 𓋲 󴙡 󴙢  
 󴙣 󴗗 󴗘 󴙤 󴙥 󴙦 󴙧 ⇔ tag ⇔ count ?  

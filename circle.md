@@ -497,3 +497,4 @@ zirnis
 
 𒄊𒋛	ĝiri₃sig₉	ĝiri sig	to serve someone/something, perform service 
 
+𒇟 #zirqu circus šuš₅ @ [[sau]]  "bedding or feed for animals"  

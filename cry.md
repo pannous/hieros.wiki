@@ -1,6 +1,8 @@
 𓐍𓂋[[𓊤]] “cry“, abundant root, related to [[call]] [[howl]] [[kuon]] 犬 quǎn (dog,wolf) [[口]]丂 koǔ (+[[cow]])  
 
-𓐍𓂋 𓊤 𓃭 𓅱 𓀁 | voice, noise | cry 𒅗  
+𓐍𓂋 𓊤 𓃭 𓅱 𓀁 | voice, noise | cry 𒅗 δακρύω dakrúō 
+
+𓂋 ⲣⲓⲙⲉ rime "Ruf" <> [[name]]
 
 𒄗𒀀𒀭 suh-am₃ scream
 
@@ -13,7 +15,7 @@
 cry kū 哭 < 吅犬 口 koǔ 犬 quǎn > 唤 huan4  howl / call  口奂 koǔ huàn  
 
 
-𓎡𓉔𓄿𓀁𓂡 cry  
+𓎡𓉔𓄿𓀁𓂡 κλαίω cry call
 𓎡𓉔𓄿𓏝 raise (the voice)  
 𓎡𓇋𓀁 cry out | [𐌵𐌹𐍃𐍃](chat)  
 𓐍𓂋[[𓊤]]𓃭𓅱𓀁 voice, noise|cry  

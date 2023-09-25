@@ -247,3 +247,5 @@ From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-Euro
 
 𒃻𒃻 šášá sys ∑ ҡушыу quşıw кошуу koşuu <> #kumurrû كومة kōma 𐎖𐎎𐎕 qumṣ cumulus √com "addition"
 
+𒋗𒋧	 šu'šum₂	sysym?	"to entrust"
+

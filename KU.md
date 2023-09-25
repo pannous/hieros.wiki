@@ -1,4 +1,4 @@
-𒆪 𒄩  
+𒆪 𒄩 𒆬 
 ŠAR 𒊬 < •[[SCAR]] (in) scribe  सब्ज़ sabz  
 ḪI | [[𒄭]] | ≠ [[𒆸]]  
 
@@ -45,3 +45,5 @@ KUŠU	|	[[𒌋𒊊]] |
 KUŠU2	|	[[𒆵]] |  
 KUŠU4	|	[[𒊨]] |  
 KUŠUM4	|	[[𒌋𒊊]] |  
+
+𒊿 ;𒍏𒊿	šen;urud šen	šen	cauldron	x قزان‎ ʔazaan < казан قزان‎ kazan qozon Kesseln 𒆬𒊿 •KU.šen	<++	#ruqqu 

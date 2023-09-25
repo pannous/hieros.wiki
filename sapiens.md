@@ -1,5 +1,7 @@
 # sapiens
 
+𒋗𒉽𒉽	šu.pa₄ šupa sapien-	prudent 	 #šu'dim₄ 
+
 [[𒍪]] zu ≈  
 [[𒇴]] ešēbu uššubu 𓋴 𓃀 𓇼 𓄿 𓀜  
 𓋴 𓃀 𓇼 𓄿 𓀜 “teaching, learning” ⲥⲁⲃⲟ ⲥⲃⲱ ‘learn’ ⇔  𓋴 𓂋 𓐍 𓏜  

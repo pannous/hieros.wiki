@@ -11,6 +11,8 @@
 
 𓆓 𓏏 𓇾 ⇔ durati ⇔ ṣir-ti 𒈲𒋾 ?  
 
+𒋗𒌅𒌅	šu'tu-tu šu'tutu "withstand" ≈ steady stative stand
+
 𒆤𒌅 	kit-tu 𓆓 𓏏 𓇾  
 𒆤𒌅 	kit-tu ⇔ getreu certain steady  
 𒆤𒌅 	steadiness, truth, reliability  

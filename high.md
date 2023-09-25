@@ -24,3 +24,4 @@ square
 𓍯 𓄿 𓃀 𓏏 𓈇||high-lying agriculural land| arabit™ ⇔ arable  
 𓍯 𓄿 𓀜 ||far, long ago, go|reach rachowq@SEM  
 
+𒄭𒀀 ḪI.A ⲁⲓⲁⲓ aiai <> 𒈨𒌍 maha "increase"
