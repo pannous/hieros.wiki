@@ -19,7 +19,8 @@ U3  | 𒌋/𒌑/𒅇 | [[sumerian]] [[conditional]] 𓇋𓂋 ار ar < اگر ag
 U4	| [[𒌓]] | Uhr  
 U5	| [[𒄷𒋛]] | Uhu  
 U6	| [[𒅆𒂍]] | see(sic)  
-U8	| [[𒇇]] | ewe u3-wi  
+U8	| [[𒇇]] | ewe u₈ u3-wi  
+U10 | [[𒁱]] | ewe u₁₀ ≈ 𒇇𒊩	 u₈ munus
 U11	| [[𒄷]] | Uhu  
 U18	| [[𒍇]] | [Ur](kur)  
 U19	| [[𒌷]] | [Ur](kur)  

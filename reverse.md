@@ -284,3 +284,6 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒆳 𒊮 kuršag центр гор "center of the mountains" <> 山岳の中心 sangaku…
 
 𒃻𒄈  niĝ₂ĝir₂ •ĝirniĝ  κεραυνός keraunós "lightning bolt"
+
+𒇬 LAGAR ⋍ LAGAB [[𒆸]] •Lager 𒉣𒇬 / 𒂍𒉣𒇬 e₂tur₃ #tarbaşu  animal stall < •s'tur
+

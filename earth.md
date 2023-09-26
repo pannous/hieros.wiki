@@ -3,6 +3,8 @@ The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ �
 𓇯𓏏 air.de Erde 
 󴃙 earth 
 
+𒌋 GE₁₄ 󴃙 [[Geo]] 𒄷𒋛 u₅ 𒌋	uᵃˡ [[all]] [[world]] [[earth]] 𒄷𒋛 ᵏhu.si #kiššatu cosmos, totality
+
 𒅁	#uraš #erşetu "earth"
 
 𒌷 URUˢ [[earth]] 𒌷𒃲 𒀕 𒀍 earth, land; underworld; grave

@@ -17,8 +17,10 @@
 𒋢𒃶𒉌𒉡 	•ṭau-ban-ni-nu 
 𒋢𒃶𒉌𒉡 	Tauben, doves
 
-𒋢𒃶𒉌𒉡 	su-kan-ni-nu #sukannīnu 
+𒋢𒃶𒉌𒉡 	su-kan-ni-nu #sukannīnu <> гүн тэнгэр gün tenger <> יוֹנָה yoná
 𒋢𒃶𒉌𒉡   dove, pigeon
+
+𒌅𒄷	tum₁₂ mušen	tum	tuviᵐᵃ > dayami > summatu > حَمَام ḥamām "wild dove" <> columba
  
 𒋧𒈠𒌅 	sum-ma-tu saeampati@Austronesian sarampati <> Malay merpati   +++?
 𒋧𒈠𒌅 	sum-ma-tu saeampati sarampati ϭⲣⲟⲙⲡⲓ š'rompiᵗ ☑

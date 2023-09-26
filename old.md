@@ -140,6 +140,9 @@ old   and  dilapidated
 
 𓈖 𓐍 𓐍||be old, old age|necro… 낡다 nakda! niage™ ⇔ nacht nioxe 年迈 niánmài / niggard / nan:hard  
 
+# tall
+𒌀;𒋾 til;til₃ [[total]] complete(d); old, long-lasting; till the end
+
 # geros ⇔ groß [[great]] of [[year]]s
 μεγάλος groß [[me]]gálos  
 

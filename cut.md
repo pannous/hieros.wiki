@@ -6,6 +6,8 @@
 
 [[𒅏]] kid₇ cut, scratch, fell
 
+[[𒆑]] KAD₃ in 𒅎𒆑 IM.KAD₃ #tukₓ "take down, cut"
+
 𒋺 𒋃 𒅏	kid₂ kid₄ kid7 •cut  "break off, pinch off"
 
 𒋻 qud, qut, kud, kut [[cut]] 𒋻𒄑 nakiṣ ≈ 𒈾𒆜 nakaṣ "cut off neck"  𒀫𒋻 castrate !  
@@ -22,10 +24,11 @@
 𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shirîkhân™ Schirkan™ शेर śer sher <> Schere שערער sherer
 𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shachal رش shachats 𓌳 <> cut
 
-𓄚 σκⁿ sek:cut 𓄚 schneid- => skin / hide
+𓄚 σκⁿ sek:cut 𓄚 schneid- => skin / hide 
 
 CNIT 𒃰 cut Schneider 𒃱	kinda	barber, hairdresser #gallābu 𒅅 GAL = 𓌳  
 
+√section sectiō sectus secāre “to cut” [[causative]] <> saw
 
 𓄿 𓋴 𓐍 𓌴 | sickle | aˡSichel a sickle ⇔ 
 𓄿 𓋴 𓐍 𓌴 | sickle | [[scar]]ᵃˡ чарла čarla

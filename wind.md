@@ -23,6 +23,7 @@
 
 # tornado
 𓊡 𓏲 #ṯꜣw 𒅎 TU tahoː@Brahui #ṯꜣw •thawa? тӧв töv@Uralic tuul Karelian: tuuli √turn? tornado  
+𓊡 𓏲 #ṯꜣw 𒅎 #tumu tumult wind 	
 𓊡 𓏲 #ṯꜣw 大风 太风 tàifēng 𓊡  
 𓊡 𓏲 #ṯꜣw ⇔ 𓅱 𓏏 𓊡, 𓊡 𓅱 wind reverse  
 

@@ -7,6 +7,7 @@
 
 [[𓄒]] 󳪕 󳪖  
 
+𒂅 SAĜ ≈ sickle "adze" 
 
 𓄿 𓋴 𓐍 𓌴 | sickle | aˡSichel sickle ⇔ 
 𓄿 𓋴 𓐍 𓌴 | sickle | [[scar]]ᵃˡ чарла čarla
@@ -20,3 +21,5 @@
 𒊺𒆥𒋻	ŠE.KIN kud	ŠEKIN'kud	sickle-cut  "to reap"
 
 𓄿 𓐍 𓌳 •falcon in 𓄿 𓋴 𓐍 𓌴 | sickle | •falsk 𔘝 #FALX “sickle”  
+
+√section sectiō sectus secāre “to cut” <> saw

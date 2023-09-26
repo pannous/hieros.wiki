@@ -5,6 +5,8 @@
 [[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ "total"
 [[𓎟]] = [[𒆕]] kali 
 
+𒌀;𒋾	til;til₃	complete(d); old, long-lasting; till the end
+
 𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali
 
 ⲑⲱⲟⲩⲧⲥ ↔ ⲑⲱⲟⲩϯ 	ŧoutˢ assembly
