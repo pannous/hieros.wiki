@@ -10,6 +10,8 @@
 
 خ ل ل	ḵ-ł-ł	Kuhle:hole keil:caulk  
 
+𒆰 kul ≈ clé ≈ key ≈ Keil "bolt" (also visually!) 𒄑𒊕𒆰;𒄑𒊕𒄢
+
 𒆰 KUL ⇔ BAL 𒁄 ⇔ BÚR 𒁔 ≈ 𒆰 ⋍ 𒁁𒀸𒑱 BÀD [[part]] [[break]]  
 
 𒆰 ⋍ 𒄖 in 𒄖𒌌 gu-ul gul keilᵉⁿ  

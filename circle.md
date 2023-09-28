@@ -498,3 +498,14 @@ zirnis
 𒄊𒋛	ĝiri₃sig₉	ĝiri sig	to serve someone/something, perform service 
 
 𒇟 #zirqu circus šuš₅ @ [[sau]]  "bedding or feed for animals"  
+
+
+
+𒌢 | wheel | 𒌢 ≈  𒃰𒋺𒌫 GAD… gudumu ᎦᏆᏙᏗ gaquadodi
+𒌢 | wheel | 𒌢 ≈  𒃰𒌫𒋺… ÚR·GAD <> [[rad]]
+𒌢 | wheel | 𒌢 ≈  𒃰𒌫𒋺… ÚR·TAK₄ <> rota ≈ ראָד [[rad]]
+𒌢 | wheel | 𒌢 ≈  𒃰𒌫𒋺… GAD·ÚR… چرخ чарх čarx kerék <> circle גַּלְגַּל gálgal
+𒌢 | wheel | 𒌢 ≈  𒃰𒋺𒌫 … TAK₄ÚR ചക്രം cakraṁ சக்கரம் cakkaram
+
+𒌢 UMBIN "wheel"
+𒌢 UMBIN 𓋁 𓃀 𓌟 𓄹 𓏤  (finger/toe-)nail; claw; hoof; finger, toe

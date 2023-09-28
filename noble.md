@@ -7,6 +7,12 @@
 𓋴 𓇋 𓎛 𓃶  ευγενής ˢevgenís 𓋹 𓈖 𓐍
 𓋴 𓇋 𓎛 𓃶  esahi exalted
 
+# sir > sal
+𒉌𒍝𒀠	zal სულგრძელი sulgrʒeli "noble"
+𒉌𒍝𒀠	zal soylu / asil "noble" @ Turk
+𒉌𒍝𒀠	zal za-al	zal "noble" asil אציל \ אָצִיל atsíl אצילה \ אֲצִילָה atsilá > אַדלמאַן adel(ig) <> Graph Zahl
+𒉌𒍝𒀠	zal šlechtic  "noble" <> schlecht
+
 𒀭𒋫𒅅	an-ta-ĝal₂ antaĝal	נאצל ᵃnéétsal notable noble (𒀭𒋫 ἀνώτερος anṓteros)
 
 

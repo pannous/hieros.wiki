@@ -32,6 +32,17 @@
 
 𓋨 𓏏 𓏛 𓏥||precious things, treasures|𓏏𓐍 treasure  
 
+𒉘 aĝ₂ 𐌀𐌂𐌉𐌋 acil 𐌀𐌂𐌄𐌋 acel asi ese asia esine "a thing"
+𒉘 aĝ₂ /ang/ ⲉⲛⲕⲁ the.enka ens@Latin "thing"
+𒉘 ⁿaĝ₂ 𒃻 niĝ₂ ነገር nägär "thing" <> ნივთი nivti
+𒉘 ⁿaĝ₂ 𒃻 niĝ₂ /ning/ نانْكْ nēŋ @Turkic  𐰤𐰭 neŋ
+𒉘 ᵛaĝ₂ vec Proto-Slavic *věťь <> wealth?
+𒉘 ˢaĝ₂ 𒃻 šáᵍⁿ seikka "Sachen" 𒃻 šá•g̃in 𒉒 
+𒉘 ʰaĝ₂ حاجة ḥāga "thing"
+𒉘 aĝ₂ အရာ a.ra "thing"
+
+𒉘 aĝ₂ ≈ 𓍉 axe/adze in 
+
 𓍉 𓏏 𓄹 𓏥||(collective n.) choice things (of food)|  
 𓋴 𓏏 𓊪 𓏏 𓍉 𓏥||(collective n.) choice things (of food)| stipêtio > special  
 𓊃 𓍉 𓏏 𓊪 𓄘 𓄘 𓄘||(collective n.) choice things (of food)|  

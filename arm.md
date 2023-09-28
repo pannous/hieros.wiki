@@ -30,6 +30,7 @@
 𓂝 arm ⇔ [[manu]] in  
 𒀾 𒈹;𒀾𒈽 արմունկ armunk արմուկն armukn "elbow" āřa آرنج âranj aren  
 
+𒋗 šu 手 shǒu 𐘈 SE 𐀮 se "hand" <> ϣⲱⲃϣ šōbš ϣⲱⲡϣ šōpš [[arm]]
 
 
 # M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :

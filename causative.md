@@ -160,6 +160,7 @@ cure ⇨ secure
 butter ⇨ زُبْدَة zubda
 date,daur? ⇨ sedate 
 Lehm Leim ⇨ slime
+rad => scratch in 𒌢	 wheel => 𒌢𒇲	to scratch	
 edge ⇨ sedge  
 ⲃⲣⲁ 𓉐 𓂋 𓏏 𓍁 𓈓 fruit, seed ⇨ ⲥⲡⲟⲣⲁ spore ⲥⲡⲉⲣⲙⲁ sperma seed  
 ⲣⲱⲧ , ⲣⲉⲧ ⇨  sprout  

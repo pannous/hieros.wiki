@@ -212,3 +212,6 @@ stumm stimmhaft
 𐀐𐀫𐀯	ke-ro-si	γεροσ geros ⇔ 𐀒 𐀺	koʳwo	κόρFος > κούρος	kouros	young man  
 
 𒀅	 isiš₃ laugh/wail 
+
+𒊊 ug₂ tiny <> 𒊊 ˡUG₂ •Lux a large cat; a mythical lion
+𒊊 ug₂ tiny <> 𒊌/𒊍 large cat 

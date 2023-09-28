@@ -53,3 +53,7 @@ scratch <> scrape > schab 𒈰 sub₅ shave (sheep Schafe) 𒋗𒄿	 šuᵖi šu
 𓃉 𓋪 Kreis *krītaną “to scratch; carve ” κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos
 
 𒇯𒁺;𒌗𒁺	 du₆re дра́пать drápatʹ 𒌗𒁺 ʸaraḥ.du ξύω גֵּרֵד geréd ˢgërrith scratch		
+
+
+# rad => scratch [[causative]]
+𒌢	 wheel => 𒌢𒇲	to scratch	car <> քերծել kʿercel גֵּרֵד geréd gratar coçar <> [[cut]]

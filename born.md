@@ -8,6 +8,7 @@ Born > ben bin : son daughter siblings
 
 𒀫 būru Bursche পুত্ৰ putro 𓅱 chick, son پسر pesa person 
 
+𒌉 banda₃ [[born]] Bund
 
 𒁀𒉌𒂊 ba-né-e bien "noble-born" (𒌉𒎌)
 

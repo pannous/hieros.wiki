@@ -96,6 +96,7 @@ ii 2 great rulers from east and west
 
 # south east
 𒊓𒋾𒌝 		sa-ti-um satium	 east wind; easterner; east  			
+𒊓𒋾𒌝 		sa-ti-um satium  Sūðēast southeast Şarkı Sharqī Šyg'ys 东风 Sīfēng
 𒅎𒊕𒋾𒌝 	tumu sa₁₂ti-um
 𒅎𒊕𒌅𒌝 tumu sa₁₂tu-um
 𒅎𒊕𒉐 	tumu sa₁₂tum₃

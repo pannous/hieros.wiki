@@ -15,4 +15,4 @@ Very old full reading of 𓇋 𓇋 fur < φέρε as in 𓉔 𓇋 𓇋 𓏏 𓇯
 
 ᶠaddir  [FORD]  𒀀𒉺𒄐𒉻𒋛𒀀;  ᶠaddir ford < port 𒉺𒄐!
 
-mar
+𒌑 ≈ 𒋰𒐈𒋰 √bear [[port]] 𓉐 𓂋 𓏏 𓉐 load
