@@ -88,6 +88,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 9000 BC: **Mudbricks**, and **clay mortar** in Jericho.  
 * 9000 BC: **rammed** earth **walls** in Fertile Crescent, later stabilized with lime or blood!  
 * 8500 BC: **millet** cultivation 南庄头 Nánzhuāngtóu (& pottery)  
+* 8400 BC [woven sandals](https://www.oregonencyclopedia.org/articles/fort_rock_sandals/) in Oregon! => 6200 BC [woven sandals](https://www.smithsonianmag.com/smart-news/archaeologists-uncover-9500-year-old-woven-baskets-and-europes-oldest-sandals-180983001/) found in Spain 
 * 8000 BC: polished granite and [alabaster jars](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_B) (in Near East before pottery)  
 * 8000 BC: [Gesher](https://en.wikipedia.org/wiki/Gesher_(archaeological_site)) basalt axes and various other tools, exported  
 * 8000 BC Byblos arrowheads replaced the Mureybetian types, and other technological improvements  

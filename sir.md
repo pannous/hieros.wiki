@@ -96,3 +96,6 @@
 𒃻𒃻 niĝ₂ĝar	šáĝar "addition"	(sic)
 
 𒊕	saĝ ≈ سرمایه sermaye سرمایه sarmâye <> sir 사름 sareum cara سر ستون sar sotun 
+
+# sir > sal
+𒉌𒍝𒀠	zal za-al	zal "noble"

@@ -58,7 +58,7 @@ Just like Roman alphabets don't reveal the underlying language, Brahmi derived s
 
 In any case the letter frequency distribution of Voynich is typical for a real language written with an alphabet or an abjad, so while the numbers could be Brahmic, the full syllabary is certainly not used:  
 
-![](https://user-images.githubusercontent.com/516118/255827957-b729b568-6911-4e3c-9524-46649de27c65.jpeg)  
+![letter-rank-zipfs-law](https://user-images.githubusercontent.com/516118/255827957-b729b568-6911-4e3c-9524-46649de27c65.jpeg)  
 
 
 So other methods of linguistics need to be applied to make possible connections to language families:  
@@ -71,10 +71,10 @@ or other…
 
 Tonal languages are further dictated by Character Entropy [0], the only plausible alternatives to Sino-Tibeto-Burman origins of the language (not the script!) being other tonal languages maybe in the Niger-Congo or Malayo-Polynesian families.  
 
-![](https://user-images.githubusercontent.com/516118/255825334-73e954fb-51c3-4cf7-ba23-a51e503f0f17.png)  
+![character-entropy](https://user-images.githubusercontent.com/516118/255825334-73e954fb-51c3-4cf7-ba23-a51e503f0f17.png)  
 
 
-![](https://user-images.githubusercontent.com/516118/255823147-4459a14c-c4fa-48e9-a45c-9c34d4256ac4.png)  
+![bigrams](https://user-images.githubusercontent.com/516118/255823147-4459a14c-c4fa-48e9-a45c-9c34d4256ac4.png)  
 
 Min Dong and Hakka belong to the Sino-Tibetan language family, specifically to the Chinese branch. The study [0] did not include pinyin or wade-giles transliterations of Mandarin, Cantonese or other Chinese dialects, so ancestral forms of these could be good candidates too.  
 

@@ -47,6 +47,8 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 
 𒀤	hibiz	"red"	hibiscus  ἰβίσκος ibískos  “marsh mallow”	#ruššû 
 
+𒋢 KUŠ ≈ Kirsch in 𒋢𒅥	su-gu₇	sugu	redness, reddening
+
 Kinaḫḫu "red-purple" see [[phoenix]]
 
 ⇔  
