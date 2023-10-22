@@ -7,5 +7,10 @@ There are four words for 'land':
 
 𔓤 #terra land 𓇾  
 
+𓐍 𓃭 𓈇 𓏥 | low-lying land | 
+
+𓐍 𓅜 𓏏 𓈅 | arable land | 
+
+𜐾𜏳𜎅 ḫurt "land" [[Elamite]] / Iranian ?
 
 related: 𓇿 𓈄 𓈅 𓊔 𓊕  

@@ -6,6 +6,8 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 
 [[𒆦]] court 𓊖 in 𒆠𒁲𒀠 kiʳdiᵃˡ 𒂦𒆦  bad₃ kisal "courtyard"
 
+𓐍 𓅜 𓏏 𓈅 | arable land | 𜐾𜏳𜎅 ḫurt "land" 
+
 𐀐𐀫 𐀯 𐀊    ke-ro-si-ja γερονσία (>γερουσία)        council of elders (‘court, senate’)
 
 𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne |  

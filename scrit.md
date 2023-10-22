@@ -11,6 +11,7 @@
 # scrit scribe script
 𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  ⇔ script  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt  
+𓍼	𓈙 𓂝 𓏏 | scroll | scrit script (𓂝 crp) Schriftrolle 
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant|χειρit™ > scrit Schrift script  ⇔ write [[𓏟]]  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant|cherīd™ drīt > reed [𓇅](𓇅) 𓏞  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| ≠ deed (sic) dates dict [[dice]]  

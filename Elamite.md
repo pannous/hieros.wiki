@@ -41,15 +41,15 @@ DOCUMENT ≈ dozen*khamsa 12*5 ≈ 𓎆 𓋴 𓏠 𓈖 ?
 # Linear-Elamite Syllabary in ancient IAOUEH ≈ YHWH form as shown on "Syllabary Fragment"
 5*12|I	|A	|O	|U	|EЯ |𜎇 ø ʿ  
 ----|---|---|---|---|---|-----  
-Vʷ 	|𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎁•  
+Vʷ 	|𜐂𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎁•  
 Wᵠ	|𜐧	|𜐟	|𜒓?	|𜒙•	|𜏡	|𜎆  
 T 	|𜏧	|𜏂	|𜏏	|𜏝	|𜑠	|𜎅  
-S	|𜐰	|𜒚	|𜎏	|𜏼	|𜐐	|𜑭  
+S	|𜐰	|𜒚	|𜎏	|𜏼	|𜐐	|𜑭𜑩𜑪  
 Š 	|𜑰	|𜎊	|𜓗	|𜓘	|𜑷𜑶	|𜎗  𜑐!  
-Hˢ	|𜑯	|𜎽	|𜏇	|𜐾	|𜎺	|𜑐  𜎽 ha 𜎾 hal!  
+Hˢ	|𜑯	|𜎽	|𜏇	|𜎼𜐾	|𜎺	|𜑐  𜎽 ha 𜎾 hal!  
 K 	|𜏌	|𜐩	|𜑳	|𜐺	|𜑤	|𜐳 𜐲 𜐵 𜐶 Kappa :  
 P	|𜎯	|𜑾 𜑿	|𜑹	|𜒔	|𜎩	|𜐻 𜎮 𜐣 pi₁/•ᵠi:=wi 𜐧  
-M	|𜓚	|𜏠	|𜎎	|𜎷	|𜎥	|𜏩 𜏔  
+M	|𜓚	|𜏠	|𜎎	|𜎷	|𜎥	|𜏩 𜏔 𜏐 𜏚 
 N	|𜑊𜑎	|𜎂	|𜎝	|𜎜	|𜐪	|𜒉 𜒇   𜑽  
 L	|𜐙	|𜎇	|𜏻	|𜏿	|𜎫	|𜓟  
 R	|𜒋	|𜏊	|𜎢	|𜏞	|𜏵	|𜏳  
@@ -60,18 +60,18 @@ This table is still partially tentative and forced into our limited knowledge an
 Elamite (alpha-)syllabary in modern form  
 •		|A	  |E I₂	  |I	  |O Ů U₁ |U U₂  
 --------|-----|-------|-------|-------|-------|------  
-ø 	𜎀 	|𜎼	 a|𜑁	 e|𜐅 	 i|𜎌	 o|𜎆 	 u|  
+ø 	𜎀 	|𜎼	 a|𜑁	 e|𜐅𜐂	 i|𜎌	 o|𜎆 	 u|  
 b 	𜐻𜎮	|𜑾	ba|𜎩	be|𜎯	bi|𜑹	bo|𜒔	bu|𜐣 by/wy  
 c 	𜒣	|𜏥	ca|𜐇	ce|𜐎	ci|𜎄 	c2|𜑇	cu|  
 d 	𜎅	|𜏂	da|𜑠	de|𜏧𜏨	di|𜏏	do|𜏝	du|  
 ḫ 	𜎳𜑐	|𜎽	ḫa|𜎺	ḫe|𜑯	ḫi|𜏇	ḫo|𜐾	ḫu|𜎾 hal  
 k 	𜐳𜐲𜐶	|𜐩	ka|𜑤	ke|𜏌	ki|𜐺	ko|𜑳	kū|  
 l 	𜓟	|𜎇	la|𜎫	le|𜐙	li|𜏻		lø|𜏿	 	lu|  
-m 	𜏔	|𜏠	ma|𜎥𜎦	me|𜓚	mi|𜎎𜎐	mo|𜎷ƒ	mu|  
+m 	𜏔𜏐	|𜏠	ma|𜎥𜎦	me|𜓚	mi|𜎎𜎐	mo|𜎷ƒ	mu|  
 n 	𜒉𜒇	|𜎂	na|𜐪	ne|𜑊𜑎	ni|𜎝	no|𜎜	nu|  
-p 	𜎮𜐻	|𜑾	pa|𜎩	pe|𜎯	pi|𜑹	po|𜒔𜒜	pu|𜐣 py  
+p 	𜎮𜐻	|𜑾𜑿	pa|𜎩	pe|𜎯	pi|𜑹	po|𜒔𜒜	pu|𜐣 py  
 r 	𜏳	|𜏊	ra|𜒋𜒐	re|𜏵		ri|𜎢	ro|𜏞	ru|  
-s 	𜑭	|𜒚	sa|𜑶	se|𜐰	si|𜎒	so|𜏼	 	su|  
+s 	𜑭	|𜒚	sa|𜑶	se|𜐰	si|𜎒	so|𜏼	𜏃 	su|  
 š 	𜎗	|𜎊 	ša|𜑷	še|𜑰	šr|𜓘	šo|𜓗	šu|𜑐 iš/ich  
 t 	𜎅	|𜏂	ta|𜑟𜑠𜑞	te|𜏧	ti|𜏏	to|𜏝	tu|  
 vᵠ 	𜎁 	|𜎼	va|𜑁	ve|𜐅 	vi|𜎌	vo|𜒓? 	vu|  
@@ -80,9 +80,33 @@ z 	𜒣	|𜏥	za|𜐇	ze|𜐎𜐌	ci|𜎄 	zo|𜑇	zu|
 
 𜏻 lø≈loi/löi special!? ⇔ law oil œil 𓁹 ?  
 
+# Bilingual
+Akkadian - Elamite script ( https://www.academia.edu/99256495/ Iranian?)
+![](https://upload.wikimedia.org/wikipedia/commons/c/c7/Bilingual_Linear_Elamite_Akkadian_inscription_of_king_Kutik-Inshushinak_Table_of_the_Lion_Louvre_Museum_Sb_17.jpg)
+
+𜏃𜑐𜑞𜏳 𜐂𜒇𜎏𜑰𜎂𜐳𜏌𜏳  		suhter in-sušinak.kir
+𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 𜐌𜏐𜎅  			puzur sušina.k zemt
+𜎽𜎅𜑿𜐳 𜎏𜑷𜑊𜏳  					ḫatpak sušeni.r
+𜑶𜐻𜐳 𜐾𜏳𜎅 𜎽𜏂𜏚𜏧𜏳  		šepk ḫurt hatamti.r
+𜑰𜑰𜐳 𜑰𜒉𜐣𜑩𜑐𜎼𜐳 		šiši.k šinpishhuk
+
+(Akkadian) translation:
+To the god Inshushinak, his lord, Puzur-Inshushinak,
+Governor of Susa, Regent of the land of Elam, Son of Shimbishhuk
+
+𜏃𜑐𜑞𜏳 suhter "God" •ᵖsunter 𓊹 𓏏 𓂋 ⲫⲛⲟⲩϯ
+𜐌𜏐𜎅 zemt "lord" 𓊃 𓇋 𓀀 
+𜎽𜎅𜑿𜐳 ḫatpak "governor" 𓄂 𓏏 𓏤 / 𓋾 𓉗 𓏏 𓊖
+𜑶𜐻𜐳 šep.k "regent of"
+𜐾𜏳𜎅 ḫurt "land"
+𜑰𜑰𜐳 šiši.k "son of"
+
 # Step 12
 𜐾𜑙𜎗𜎊𜒇 𜎇𜎆𜏻𜏵	hupuššan lawløri  
 𜎆𜏿𜎢𜎗(𜐕) wu₂lurošli (𜐙)  
+
+𜏼𜑐𜑞𜏳 suhter "God" in context of akkadian https://www.academia.edu/99256495/
+![](https://upload.wikimedia.org/wikipedia/commons/c/c7/Bilingual_Linear_Elamite_Akkadian_inscription_of_king_Kutik-Inshushinak_Table_of_the_Lion_Louvre_Museum_Sb_17.jpg)
 
 𜏼𜑐𜑞𜏳 suhter "cabinet" Schachter Schachtel •Šach/Sach-Truhe  
 𜏼𜑐𜑞𜏳 suhter "cabinet" •scepter > skápur (s)kabati  
@@ -181,7 +205,7 @@ external duplication ≈ internal?
 𜒲 mo? ≈ 𜐛𜒲  
 𜒱 𜎫 le? leaves (leaf/leave)  
 𜒮 𜒯 to/šo  
-𜓫 𜓬 ≠ 𜐅 ? c ç ć !  
+𜓫 𜓬 ≠ 𜐅 𜐂 ? c ç ć !  
 𜓫 𜓬 ≈ 𜎶 𜎷 𜎸  
 𐠃 O		𐠄 U  
 𜑉 ≈ 𐘃𐘃 tr 𓇓𓇓 sh 𓇑𓇑 na  
@@ -455,10 +479,15 @@ cuneiform series 𒄰 ⇔ ?
 𜎅 𜒥 𜑩 𜑪 𜑮 𜑭 𜏾 𜏿 𜏠 𜏡 𜎒 𜎐 𜎖 𜎔 𜎕 𜓻  
 𜎞 𜎟 𜎠 𜎼 𜏕 𜓃 𜒰  
 𜑃 𜎗 𜎘 𜎙  
-𜓇 ≠ 𜒥 𜑬 𜑩 𜑪 𜑫  
+𜓇 ≠ 𜒥 𜑬 𜑩 𜑪 𜑫 𜑮 𜑭 
 𜒥 𜑫 𜑯  7  
 𜏰:𜏯	 𔖿 nú 9 in 𜏰:𜏯  
 𜏰:𜒃  
+𜑶 𜑷 𜑰
+
+# s->š gunu forms ?
+𜏃 su 𜓗	šu
+𜑶	se 𜑷	še 𜑰	šir
 
 # cross
 𜎠:𜏕	 𜎝 𜎜 𔒴 nu  

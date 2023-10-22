@@ -1,7 +1,14 @@
 [[𓌢]] son ⋍ [[Zahn]] [in sumerian](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
 son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son  
 
+𓌢𓏏 sister Geschwist
+
+𜑰𜑰𜐳 šiši.k "son of" [[Elamite]] / 
+
 [[𒌉]] DUMUˢ δohm 𓌢 twidomu tideimi- (a son) @ Luwian  
+
+[[sys]] symmetry!
+
 
 𐀂-𐀋-𐀫 ʰi-je-ro ἱερός hieró-  holy, sacred
 𐀂-𐀋- 𐀸	ʰi-je-we	heir "son" <> Erbe Erpel 𓅭

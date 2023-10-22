@@ -2,9 +2,9 @@
 
 The peculiar P⇔K connection of PIE is well attested through the [[Indus]] association of  
 𓆣 𓐍𓊪𓂋𓂋 Käfer with the abstract letter kappa:  
-𜐵 k kappa 𜐻 p b beetle  
-
+𜐳 𜐲 𜐶 𜐵 k vs 𜐻 p b beetle in [[Elamite]] :
 𜛺 𜛾 𜦮 𜦭 𜦳 𜦴 ⇔ 𜐳 perfect continuum, supported by many side forms.  
+
 
 PIE had a peculiar yet almost ubiquitous [[sound-change]] between  
 

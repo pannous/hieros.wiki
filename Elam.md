@@ -41,6 +41,12 @@ Much corruption of the name over the ages, but reconstructable via syllabaries:
 The Medes  𐎶𐎠𐎭 Māda- Μηδοι Mēdoi Latin: Medi 𒆳𒈠𒁕𒀀𒀀 {mat}Madaya 𒈠𒋬𒀀𒀀 Mātāya  
 𒆳 𒋬𒀀𒀀 𐎢 𐎺𐎩 ᵗhūja  
 
+# ḫat < ḫurt
+𜐾𜏳𜎅 ḫurt "land" 
+𓐍 𓅜 𓏏 𓈅 | arable land | 
+𓐍 𓃭 𓈇 𓏥 | low-lying land | 
+<> Ela'mat [[𒆳]] KUR/MAT
+
 # Awan & Anshan
 "The mighty kingdom of Awan defeated Ur and Sumer and held hegemony for 356 years"  
 

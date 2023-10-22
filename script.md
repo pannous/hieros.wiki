@@ -10,6 +10,8 @@
 
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | graph γραφή γράφω gráphō “scratch, carve”  
 
+𓍼	𓈙 𓂝 𓏏 | scroll | [[scrit]] script (𓂝 crp) Schriftrolle 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) |  
+
 The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?  
 𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” 𐀇𐁇𐀨 di-pte-ra  διψάρα dipsára  
 𓅷 𓅱 𓍼 | book | पुस्तक pustaka <  𐎱𐎺𐎿𐎫𐎠 pavastā पवस्त pavasta  
