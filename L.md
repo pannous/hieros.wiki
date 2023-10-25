@@ -25,8 +25,7 @@ Other L's
 [[𓂢]] Elle  
 [[𓄿]] Lär   لا  ل as in ءمل armen : work عَمَل ʿamal  
 
-𒾗 𐠑 li •Elle L
-
+𒾗 𐠑 li •Elle L 𒇲 𒇳  LAL  
 
 IL  𒅋  
 IL2 𒅍  

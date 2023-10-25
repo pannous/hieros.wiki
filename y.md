@@ -48,3 +48,5 @@ In turkic y can often be traced back to y < ğ < ǧ < ҫ ⋍ ś
 
 y < g < k in 
 enemy ≈ anemigu ≈ nemìg ≈ anmik @ Albanian
+
+ "Ia(w)" 𐤀𐤋𐤔𐤉 ʾlšyᵖʳ ʾalašiya / al'šyᵖʳ "Cyprus" see [[y]]

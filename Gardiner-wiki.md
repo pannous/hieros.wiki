@@ -708,7 +708,7 @@
 |-  
 | <hiero>F39</hiero> || F39 || U+1312A || &#x1312A; ||   ||   ||  
 |-  
-| <hiero>F40</hiero> || F40 || U+1312B || &#x1312B; || 3u<br>--<br>([Egyptian biliteral signs|bil.](Egyptian biliteral signs|bil.))  || spine, issuing fluid  
+| <hiero>F40</hiero> || F40 || U+1312B || &#x1312B; || 3u<br>--<br>([Egyptian biliteral signs|bil.](Egyptian biliteral signs|bil.))  || spineˢ, issuing fluid  
   || to be long, length, ''to extend''<br>Pharaoh: '''Extent of Happiness'''-(for Egypt-Land), <hiero>F40:F34</hiero>, (on ''[Relief](Relief)s'')<br>(i.e. the '''''Welfare of the Nation''''')  
 
 |-  
