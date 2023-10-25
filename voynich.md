@@ -1,5 +1,17 @@
 Folio 49b (page 98) of the Voynich Manuscript contains Indo-Arabic numerals presumably annotating numbers:  
 
+https://www.kreativekorp.com/software/fonts/voynich/
+
+󿐀
+󿐀
+U+FF400
+EVA+69
+V101+69
+    
+󿐁
+󿐁
+
+
 ![Voynich numbers 1-5](https://user-images.githubusercontent.com/516118/255859045-5e8f1d0a-9cbb-456c-997a-08530b8dfa1b.png)  
 
 Whether these annotations were contemporary and informed or later guesses, the repeating character sequences do hint at a true connection with numerals:  
@@ -12,7 +24,7 @@ Interestingly numerals in the various derivatives of Brahmi scripts (in 5½ out 
 2 ≈ २  
 3 ≈ '9' ≈ ৩ ≈ ၃  
 4 ≈ ၄    II. 'ᶜ' ≈ ༤  
-5 ≈ '𓎆' ≈ 𑁖 ≈ ༥  II. 'ᵓ' ٥ @ arabic  
+5 ≈ '𓎆' ≈ 𑁖 ≈ ༥  II. 'ᵓ' ٥ @ arabic  𑁖 5 "pancha" ≈ 𐨤 "p" @ Kharosthi
 6 ≈ 'ꠉ' ≈ ೬ ?  
 7 ≈ ౭  
 8 ≈ 0 ≈ P ?  
@@ -31,6 +43,10 @@ Brahmi 		|Telugu | Myanmar| Other
 𑁙 EIGHT 	| ౮ 		| ၈ 	 |  
 𑁚 NINE 		| ౯  
 𑁛 TEN  
+
+
+The Myanmar variant is especially interesting as it is close to Brahmi derived Tai Le script in Yunan, China.
+Phags-pa, a very different Brahmi alphabet, was historically used during the Yuan dynasty for various languages, including Chinese. Similarly Marchen script is unlike Voynich script.
 
 For more matches see Georges Ifrah "The Universal History of Numbers" p.368… 
 

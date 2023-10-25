@@ -15,3 +15,12 @@ wir ⋍ [[man]] ⇔ wǒ:[mén](min)  我门
 𒀀𒉿𒇻𒌅 	a-wi-lu-tu 	•a'viraty humanity (Lamm<ram)  •viramtion ⇔ virality  
 
 ¬lirum = delirium  dē- “out of” + līra “track, rut” 𒆜 ☑
+
+[[men]] = [[vir]] <> warrior
+𓏠 𓈖 𓆑 𓂋 𓏏 𓇛 | band (for arm or ankle) | 
+𓏠 𓈖 𓆑 𓄿 𓏏 𓀀 𓏥 | trained soldiers, assult troops, infantry, soldiers | 
+𓏠 𓈖 𓆑 𓄿 𓏏 𓀎 𓏪 | trained soldiers, assult troops, infantry, soldiery | 
+𓏠 𓈖 𓆑 𓇋 𓇋 𓏏 𓀘 𓏪 | trained soldiers, assult troops, infantry, soldiers | 
+𓏠 𓈖 𓆑 𓇋 𓏏 𓇋 𓀎 𓏪 | trained soldiers, assult troops, infantry, soldiers | 
+𓏠 𓈖 𓆑 𓏏 𓀀 𓏪 | trained soldiers, assault troops, infantry, soldiery | 
+𓏠 𓈖 𓆑 𓏏 𓀙 𓏪 | minsnthier➙(m)infntrie trained soldiers, assault troops, infantry | 

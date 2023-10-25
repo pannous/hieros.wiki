@@ -52,3 +52,8 @@ w'tmʾ 𐤟 mḥnt 𐤟 ʿly 𐤟 gbl
 or a commander of the army [will rule/march] over Byblos 
 
 𒈾 na <> ma 𒈾𒊑 ≈ 𒈾𒁺𒁺	na-degₓ nadeg	 نَصِيحَة naṣīḥa مَشُورَة mašūra			"advice"
+
+
+𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة AR++% !
+𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword | /*mashaut/ μάχαιρα Machete 
+𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword | ma.saif@AR "sword" Per seyf ← ał mndzł المنجل

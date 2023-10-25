@@ -80,3 +80,13 @@ While 𓅱 as infix or suffix the important component is ᵂR in prefix its Wʳ 
 
 
 𒑙𒋃 bi-rit be[[side]] [[proto]] [[right]] 𒑙𒋃 bi-ŠID beside 
+
+# peri pre
+𓊪 𓄡 𓂋 𓏏 𓄲 𓏛 𓏥 | prescription, remedy | 
+𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 pasharad [[π]]"circle" ⇔ [[9]] new  
+𓊪 𓄡 𓂋 𓏏 𓄲 𓇳 | transitory state (description of life) | peri… proto… apo… 
+
+𓊪 𓄡 𓄲 𓏏 𓀎 𓏥 | (frontier) patrol | περιοδεύω periodeúō!  period! 
+𓊪 𓄡 𓂋 𓏏 𓀀 𓏥 | frontier (patrol) | pohraničí pierobeža √Pier𓂾𓂽POD partiointi! 
+𓊪 𓄡 𓂋 𓏏 𓀀 𓏥 | frontier patrol | frontier<Pxront  𓊪𓄡𓂋𓏏 ++<< pro.guard? posten?  ←
+

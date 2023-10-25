@@ -1,5 +1,7 @@
 war < guerre vs [[part]] separation 𒋛𒄭  
 
+𓅱 𓂝 𓅱 𓂡 | warriors, soldiers | 𓀎 𓀀 𓏥 
+
 𒃼𒊏𒁺 	qar-ra-du guerre Garde  
 𒃼𒊏𒁺 	hero, warlike, warrior  
 

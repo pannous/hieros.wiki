@@ -71,6 +71,11 @@ Often more similar to Linear-A than Linear-b !
 𒾰 <> 𐘌 QA
 𒾰 <> quart [[4]]
 
+𒿏 •qw4
+𒿠 𜏌 ki 𐀒 ko 𐘺 •KO
+𒿗 ≈ 𐘦 DE 𐘆 DI dash таш  
+𒿗 ≈ 𐀉 du 𐀇 di  
+
 𒾴 ≈ 𐀎 ju
 
 𒿪 <> 𐀁 ʰe
@@ -148,10 +153,6 @@ Often more similar to Linear-A than Linear-b !
 𒿘 ≠ 𐘼 ZE 
 𒿯 <> 𐘧 JE 
 
-𒿏 •qw4
-𒿠 𜏌 ki 𐀒 ko 𐘺 •KO
-𒿗 ≈ 𐘦 DE 𐘆 DI dash таш  
-𒿗 ≈ 𐀉 du 𐀇 di  
 
 𒿝 ≈ 𐠖 mi
 𒿫 ≈ 𐠔 ma	

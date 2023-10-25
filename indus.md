@@ -238,7 +238,8 @@ We don't have number tablets yet, so higher numbers could be any base
 𜥉 𜥗 𜥞 𜥟 𜥠 𜥢 𜥸 𜥼 𜥉 strange boomerang continuum  
 𜨌 𜨍 𜨎 𜨠 𜨟 | 𜨆 𜨥 𜨭 𜨓 𜨑 𜨐 𜨖 𜨌 𜨠 𜨘 𜨙  strange continuum  
 
-𜙕 𜙖 fish in 𜎂 nau! vs 𜎌 𜖎 men meander 𜖐 path 𜑾 / 𔗐 nau2 !  
+𜙕 𜙖 PIE peysḱ 𒾙 𒿲 ≈ 𐠟 pe in
+𜙕 𜙖 𜱣 fish in 𐠚 ≈ 𒾫 ≈ 𜎂 naᵘ vs 𜎌 𜖎 men meander 𜖐 path 𜑾 / 𔗐 nau2 !  
 𜘨 𜘮 part of 𓍁 in Proto ( 𜘥 𜘦 𜘧 continuum dubious)  
 𜞰 𓂓 combining 𓆸𓆹 like in Egypt??? <<<  
 𜞰 𓂓 combining 𓂝 𓂞 ?  
