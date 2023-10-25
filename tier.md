@@ -23,7 +23,7 @@
 
 𒋖 TA ⇔ 𒋫 TAUR 𒆵 Tier creature 𓆈 Saurus 𒈲 sír 𒈲𒁕𒆸 dragóⁿ "gecko"  
 
-
+𒋾𒆷	 ti-la tila	теля́ teljá теле teľa teļš "calf" vitulus m, vitula f, vitellus m, vitella f < taur
 
 𓎁 ≠ 𓈝 𓅓 caminar  
 𓎁 ≈ 𓊄 zieh  

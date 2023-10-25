@@ -1,5 +1,9 @@
 Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible  
 
+Sasanian empire / Sassanid Empire / Eran Shahr "Land of Kings / Empire of the Iranians"
+
+The Shahanshah was the sole regent, head of state and head of government of the empire.
+
 𒌷𒋗𒃻𒀭 URU.šu-šá-an Susaⁿ
 
 𒈹𒂞𒆠 Susa  
@@ -17,6 +21,7 @@ Iran <> EREN  𒄑𒂞 [[Elam]]
 𜰫 ≈ 𜰽 Karun river ?  
 
 𒋗𒀭𒈾𒆠 Šuanna [[Babylon]] ≠ Susanna Susa !?  
+
 
 𜎾𜎅𜏂𜏔𜎅𜏧 ה Tamʿti ⇔ 𒋁 •Šamaša  
 𜑝 𜑞 𜑟 𜑠 Temi Demi Semi 𜑝 ≈ 𒋁  

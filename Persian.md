@@ -1,5 +1,7 @@
 [[https://github.com/pannous/hieros/blob/master/abc/persian.tsv]]  
 
+𒈥𒄩𒅆𒆠 Mar-ḫa-ši Marhasi Waraḫše Parhasi Barhasi Parhasi 𒁀𒊏𒄴𒋧𒆠 pa2-ra-ah-shum2-ki Parahshum
+
 A	𐎠	Ar E O ø	𐎠~ω phair		
 U	𐎢	O U	Ur!	עֵ < Q Kur 𐎓𐎠 𐎓𐎨!	
 I	𐎡	I Y EE 𓇌 	𐎹I Y 𐎡 IN!!!		

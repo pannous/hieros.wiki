@@ -2,6 +2,7 @@ see [[susa]] Todo: restore from git!?!?
 
 𒂊𒇴 E.lam 𒂊𒆷𒉏 e.la.NIM 𒂍𒉆 é-nam 𒀀𒆷𒈠 a-la-ma Elam
 
+
 [[Elamite]]  
 𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú  
 
@@ -18,6 +19,9 @@ Capitals:
 Elam is initially referred to as Awan 𒀀𒉿𒀭𒆠 a-wa-anᴷᴵ "City / Country of Awan"  
 
 Banesh near [[Anshan]] occupied from the sixth millennium BC  
+
+West of Persia and Indus ( Parahshum and Meluhha )
+𒈥𒄩𒅆𒆠 Mar-ḫa-ši Marhasi Waraḫše Parhasi Barhasi Parhasi 𒁀𒊏𒄴𒋧𒆠 pa2-ra-ah-shum2-ki Parahshum
 
 # ʰElam 𒉏𒈠𒆠
 𒉏𒆠 NIM.KI "High Land" רמא el'rāmā @ Iran  

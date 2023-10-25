@@ -6,7 +6,7 @@
 [[𒉒]] NINDA
 [[MUN]] feminine  
 [[UM]] [[𒌝]] woman [[𒌝]]𒈠 Oma  
-[[𒉣]] NUN [[𒉪]] [[𒉩]]  
+[[𒉣]] NUN [[𒉪]] [[𒉩]] ⲛⲟⲙ , ⲛⲁⲙ "pine, tamarisk,cypress"
 
 # first lady
 𒎏 ereš 1ˢᵗ 𒁮 dame 𒂖	EL el

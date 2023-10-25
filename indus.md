@@ -93,6 +93,8 @@ The only rare ligatures seem to be:
 𜱤  
 𜗞 𜗚  
 
+Cypriotic series: 𒾫 	𒾬 	𒾭 	𒾮 	𒾯 𒾪 	
+
 # 𓈖 nam ⇔ numbers 𒉆 !?
 𜎂•𜎂 nau  𜎂𜎂•𜎂𜎂 meander, because 8 : 𓋴 𓏠 𓈖 samana 𜎒•𜎎 !?!  
 𜡼 𜡽 𜡾  
