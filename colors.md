@@ -44,6 +44,9 @@ well attested color words:
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | ≈ granit 🟨!  
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | ⋍ ξανθός xanthós Ξανθός ⇔ citron κίτρινος ˈcitrinos ≈ •quintron Quittengelb +++  
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | kholid > gold / kholbid > gelb  
+🟦 𓈖 नील nīl “blue” 🐃 𓈖 [[negro]] <> black
+🔵 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥 | blue, blue-black (of hair) | 𓃀 𓂧, 𓃀 𓆓 > black, blue
+⚫ 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 | blue, blue-black, lapis lazuli |
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
 𓐍 graun Green color chlora [𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍](𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
 [𓐍](𓐍) [[gray]] grau char kara  > color kala كحال хура chrome  

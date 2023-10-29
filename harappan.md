@@ -1,9 +1,8 @@
-A sign list of the Indus Script with private font range 0xE000 …
+A sign list of the Indus Script with private local font range 0xE000 …
 
 see [[Indus]]
 
 Asko Parpola (Deciphering the Indus Script)
-
  
 
                        

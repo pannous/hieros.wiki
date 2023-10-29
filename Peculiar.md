@@ -142,3 +142,5 @@ qırmısqa ≈ formaica  ( [[ant]] )
 
 𐠡 po 
 𐠷 qa	𐠸 qe
+
+𐠊 ka < 𒾣 ka < 𐀏 ka < 𐘾 KA  <> 𒾥 ≈ 𐙛•SI 𐀯 si sword 𒾤 ≈ 𐃉 𐘢 PI pugnale 𓃀 𓎼 𓇓 𓅱 𓌑 dagger

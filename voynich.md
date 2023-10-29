@@ -2,14 +2,6 @@ Folio 49b (page 98) of the Voynich Manuscript contains Indo-Arabic numerals pres
 
 https://www.kreativekorp.com/software/fonts/voynich/
 
-󿐀
-󿐀
-U+FF400
-EVA+69
-V101+69
-    
-󿐁
-󿐁
 
 
 ![Voynich numbers 1-5](https://user-images.githubusercontent.com/516118/255859045-5e8f1d0a-9cbb-456c-997a-08530b8dfa1b.png)  
@@ -20,12 +12,12 @@ Whether these annotations were contemporary and informed or later guesses, the r
 
 Interestingly numerals in the various derivatives of Brahmi scripts (in 5½ out of 7 cases) show a remarkable resemblance to Voynich numbers :  
 
-1 ≈ 𑇑 ౧ ၁  
-2 ≈ २  
-3 ≈ '9' ≈ ৩ ≈ ၃  
-4 ≈ ၄    II. 'ᶜ' ≈ ༤  
-5 ≈ '𓎆' ≈ 𑁖 ≈ ༥  II. 'ᵓ' ٥ @ arabic  𑁖 5 "pancha" ≈ 𐨤 "p" @ Kharosthi
-6 ≈ 'ꠉ' ≈ ೬ ?  
+1 ≈ 𑇑 ౧ ၁  EVA 'o' 󿐔 
+2 ≈ २      EVA 'r' 󿐃 
+3 ≈ '9' ≈ ৩ ≈ ၃  EVA 'y' 󿐗 ?
+4 ≈ ၄    II. 'ᶜ' ≈ ༤  EVA 󿐆 'e' 󿐌 'c' 󿐏 'h' ?
+5 ≈ '𓎆' ≈ 𑁖 ≈ ༥  II. 'ᵓ' ٥ @ arabic  𑁖 5 "pancha" ≈ 𐨤 "p" @ Kharosthi EVA 󿐛 'v' ?
+6 ≈ 󿐢 ≈ 'ꠉ' ≈ ೬ ?  EVA 
 7 ≈ ౭  
 8 ≈ 0 ≈ P ?  
 

@@ -1,4 +1,19 @@
-duDO NOT COPY ANY SIGNS OUTSIDE THIS FILE! they will be just a bunch of 𜓥𜓥𜓥𜓥 !  
+DO NOT COPY ANY SIGNS OUTSIDE THIS FILE! they will be just a bunch of 𜓥𜓥𜓥𜓥 !  
+
+Since the symbol of harappan traders as used on seals was the Indian buffalo, and we know the name of the Indus Civilization was 
+𒈨𒈛𒄩𒆠 Meluhha, Meluḫḫa or Melukhkha (Sumerian Me-luḫ-ḫa KI / Me-luḫ-ku KUR), 
+We may tentatively associate these words via
+🐃 म्हैस Mhais From Sanskrit महिष mahiṣa "buffalo" <> Hindi भैंस (bhains) <> aparānta 
+🐃 𒁍 bullock @ Balochistan Bos gaurus:
+🐃 𒁍 black cow? Bhavnagar
+🐃 𒁍 black cow? Greek "Gedrosia" <> cattle نيل گائي Neel Gai नील nīl, “blue” + गाय gāy “cow”
+🐃 𒁍 𒈛 luḫ "clean" <> Pakistan  پاک pak, “pure, holy, immaculate, chaste, undefiled” coined in 1933!!
+🐃 𒁍 <> भारत  Bhārat بھارت Sanskrit Bhārata भरत "bearing" <> 𓉐 𓂋 𓏏 𓂻 port fire carrier <> Persian
+🐃 𒁍 <> Mumbai / Bombay / Porbandar ?
+
+Indo-Aryan words mleccha (Sanskrit) and milakkha/milakkhu (Pali) do not have an Indo-European etymology but were used to refer to non-Aryan people.
+
+mēlukku "western extremity" ≈ aparānta   
 
 Completely unofficial mapping of private Unicode range 0xE000 to 0x1c540 so that Sublime text can render it.  
 

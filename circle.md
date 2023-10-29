@@ -52,6 +52,7 @@ stone circles :
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | ⇔ Schnecke 𓋹 𓈖 𓐍  
 𓍲 𓈖 𓏌 𓅱 𓍶 | circle | šumutu 𒃵 𒌓  
 
+𓎼 𓈖 𓄡 𓏏 𓇼 "star" genistar gemini Gestirn concert <<<
 
 
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 𓊪 𓏲 𓋹 𓈖 𓐍 •paćrad who ˢank "Life is a circle"  

@@ -1,6 +1,7 @@
 𒀭 𓇼 𓇻 𓇽 󴁾 󴁿 󴂀 󴂁 󴂂 󴂃 󴂄 󴂅 󴂆 󴂇 󴃯 󴃰 󴃱 󴃲 󴃳 󴃴  
 [𓅆](𓅆)  
 [[𓅩]]  
+[[𓇼]] 𓎼 𓈖 𓄡 𓏏 𓇼 "star" genistar gemini Gestirn concert <> 𓍲 𓈖 𓏌 𓅱 𓍶 circle <<<
 [[𓇼]] Sabturn 𓋴 𓃀 𓇼 spikes > Saturn, Sabath < [[Sambet]]  
 [[𓇽]] Du’ort dort dwAt **Tot**  
 [[𓇻]] δwA: star δuan : stern  
@@ -26,7 +27,7 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 
 стъалы st’aly  
 
-𓋴 𓃀 𓇼 𓏤 | star | •CCB 𐩫𐩥𐩫𐩨 kwkb ኮከብ kokäb old "cis" reading ⇔  
+𓋴 𓃀 𓇼 𓏤 | star | •CCB 𐩫𐩥𐩫𐩨 kwkb ኮከብ kokäb old "cis" reading 
 
 𓋴 𓃀 𓄿 𓇼 𓇳 sbtara star  
 
@@ -42,3 +43,9 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 • Arabic ءَثْتَرْ (ʿaṯtar) : Hebrew עַשְׁתֹּרֶת (‘aštōreṯ) [Goddess Innana, Venus] with Sanskrit स्तृ (str̥) : Avestan 𐬀𐬯𐬙𐬀𐬭 (astar) [Star] (compare : Armenian աստղ առաւաւտին (astł aṙawawtin) [star-morning ; Venus])  
 
 𒀯𒀭	mul-an	mulan	heavenly star  
+
+
+𐘥 #KE цӏцӏа ccʼa ⲥⲓⲟⲩ 𒀯 kakkabu 𐎋𐎁𐎋𐎁 כוכבא kōḵəḇā ኮከብ kokäb ကြယ် krai khao 星 chheⁿ ふし husi
+𐘥 #KE <> 𒄩𒀸𒋼𒅕𒍝 kusterza / ḫasterza > ἀστήρ astḗr > ⵉⵜⵔⵉ itri "star" 
+
+

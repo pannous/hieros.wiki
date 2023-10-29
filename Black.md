@@ -20,6 +20,8 @@
 𓈖 𓇋 𓎡 𓂢 𓀀 | evil doer | √Nicht? Neger :(  
 𓈖 𓆑 𓅪 | wrong | נכון nakhon = true ƒ  
 𓈖 𓈗 | dwarf | √nieder / Neger  
+𓈖 negro <> 𓈖 नील nīl “blue” 🐃 <> black
+
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, [[dwarf]] | dunkel √negro  
 𓏏 𓍃 𓅓 𓂜 negative  
 𓏏 𓉔 𓂾 𓂻 | neglect  

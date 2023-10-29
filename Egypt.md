@@ -39,8 +39,9 @@ Obsessed with [[steady]]ness, we may connect
 𒍣𒁍  zbi-bu სვავი svavi “vulture”  
 𒍣𒁍  (designation of locust), vulture 𓄿 𓅐  
 
-Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠) [Magan](https://en.wikipedia.org/wiki/Magan_(civilization)) 𒈣𒃶 Mekkan Mecca  
+Meluḫḫa or Melukhkha (Me-luḫ-ḫaKI 𒈨𒈛𒄩𒆠) likely [[Indus]] 'beyond the sea' ?
 [[mergar]] 𒈨𒈛𒄩𒆠 Melukhkha ⇔ [[merika]] [[tamerika]] 𓇿 𓌻 𓂋 𓏮 𓇜 𓊖 [[egypt]]  
+[Magan](https://en.wikipedia.org/wiki/Magan_(civilization)) 𒈣𒃶 Mekkan Mecca  
 
 House of the Soul of Ptah or  
 House of the Copta, predecessors of [Copts](https://en.wikipedia.org/wiki/Copt) ⲁⲫⲱⲧ ↔ ⲉⲫⲱⲧ  
@@ -52,8 +53,8 @@ Other names:
 
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 CarMis® ⲭⲏⲙⲓ khēmi (Bahairic) ⲕⲏⲙⲉ kēmes (Sahidic)  
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 māt muṣur 𒆳𒈬𒀫   𒆳=[𓇾](𓇾)  
-𓇾𓌻𓂋𓇋𓈙𓊖 M_R.I.S.UR ⇔ Masar مصر mesr MarsUr 𓈙𓊖  Mars ♂ | Merser ☿ MERKUR  
-  𓌻𓂋𓇋𓈙 Masur ⇔ Mason 𓈙 | (Stein)Metz :  
+𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 M_R.I.S.UR ⇔ Masar مصر mesr MarsUr 𓈙𓊖  Mars ♂ | Merser ☿ MERKUR  
+  𓌻𓂋𓇋𓈙 Marsur ⇔ Mason 𓈙 | (Stein)Metz :  
 𓇾𓌻𓂋𓇋𓈙𓊖 M*R.I𓈙 ⇔ מִצְרַיִם mitsráyim Mizraim מצרין miṣrēn Miseren Мисар मिस्र  
   𓌻𓂋𓇋𓈙 ⇔ מצ Miz MUS 𓇗 Music Mistel Misery Mystery Myth famoser  
 𓇾𓂋𓌻𓇋 CarMi® ⲭⲏⲙⲓ khēmi [𓆎](𓆎) ⲕⲏⲙⲉ kēme ⇔ kolm=**3**@FIN golbmɑ  

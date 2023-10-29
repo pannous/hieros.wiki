@@ -13,7 +13,9 @@ Kante vs Carpe
 𔔷 𔑊 𔑋 𔑌 𔑍 𔑎 𔑏 𔑐 𔑑 𔑒 𔑓 𔑔 𔑕 𔑉  
 𔑑 𓂓 ka  
 
-𒆏 KAP  
+𐠋 ke 
+
+𒆏 KAP [[carp]] [[hand]]
 
 𓊏 𓊪 𓇹 | palm (of hand) | •çaph каф כַּף كَفّ *kapp kaf kikofi כַּפִּית kapit “teaspoon”  
 𓊏 𓊪 𓇹 | palm (of hand) | ափ ᶴapʿ 𐌻𐍉𐍆𐌰 手 shǒu-palm ຝ່າ fā  хъат qxat Hand Kappe  

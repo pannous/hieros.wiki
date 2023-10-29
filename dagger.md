@@ -6,7 +6,7 @@
 
 𔕠 zíʳ δir sir (man) ⇔ 𔕟 [[ger]] da²[[ger]] [[dagger]]  
 
-# “fist” 𓆑 𓐍 𓂝 [[𓂬]]  
+# “fist” 𓆑 𓐍 𓂝 [[𓂬]]
 
 𓃀 𓅡 𓎼 𓇓 𓏲 𓇮 | dagger | badger > 𒁀𒁯 ba-dar badar 𒁀𒁕𒊏; ba-da-ra badara beater < #pattaru "dagger, weapon"  
 𓃀 𓎼 𓇓 𓅱 𓌑 | dagger | pugnale √pūgnus punch “[[fist]]” poniard punhal  +++?  
@@ -21,12 +21,12 @@
 
 badge bagea, bagia “sign, emblem”  
 
-# sword as possible component  
+# sword as possible component
 𓇓 𓏲 𓇮  
 𓇓 𓏲 𓈔  
 𓇓 𓅱 𓌑  
 
-# dagger  
+# dagger
 
 𒁺𒅆𒌝𒅕𒊏  du-ši-um-ir-ra   daǧeumira ⇔ dagger ⇔ damask 𒁺𒋗𒌝𐎹;𒁺𒅆𒌝;  
 
@@ -34,7 +34,7 @@ badge bagea, bagia “sign, emblem”
 𓂧 𓋴 𓌪 | knife | 𒁺𒅆𒌝 du-igi-um duigium Degen ☑  
 𓂧 𓋴 𓌪 | knife | dagger Degen dague dāo 刀 thikë dācus @ Dacian? older! ([[𓋴]] as in girafe) ⇔ [[dash]]  
 
-# sharp carve  
+# sharp carve
 Degen ⇔ dacun "sharp" šulihun, šolonggo, sliceing  
 𓈖 𓈙 𓅓 𓌪 | cut, sharpen ? |  
 𓌒 | sharpen (a knife) |  
@@ -100,13 +100,13 @@ T35 𓌱   knif    mess    'butcher''s knife'
 𓈙 𓂝 𓏏 𓄬 𓌪 | knife | ⇔ cut / ⇔ spade  
 𓈙 𓂝 𓏏 𓄬 𓏛 𓌪 | knife | cut ⇔ off?  
 
-# Geschenkt gift  
+# Geschenkt gift
 𒄀𒄈 /gir/  𓎼 𓂋  𓍆  𓏏 •Girft > “gift” ⇔ grate(ful) ⇔ 𓎼 𓇋 𓏏 𓎣 gebend *gebaną 𓄫 𓅱 𓏏 𓂝  ϭⲣⲏϫⲓ  
 
 
 dagger ⇔ 𓈔 Keil?  
 
-# 𓇮 dirk > dagger  
+# 𓇮 dirk > dagger
 
    thorn, spine   𓋴  𓂋  𓏏  𓇮  
 sarit > שית shayit  
@@ -116,7 +116,7 @@ sarit ⇔ šastrī
 𓋴 𓆑 𓏏 𓌪 | knife | SNT,CVT,SVK,CVK SAX сэ     seax šastrī! savik סַכִּין scian@Irish skin sowu@Paraguay  
 𓋴 𓆑 𓏏 𓌪 | knife | Schnitt,knaiv…++ Sachsen سِكِّين sikkīn⇔sickle^^ चाक़ू CVT>couteau cãtsut 𓋴𓆑 Sensen  
 
-# stechen stick (s)Tick  
+# stechen stick (s)Tick
     *(s)tig-yé-ti (ye-present)[2]  
         Proto-Hellenic: *stiďďō  
             Ancient Greek: στίζω (stízō)  
@@ -172,9 +172,9 @@ Irish: dochar = harm
 Kush: dagaal = fight  
 
 
-# dig stick  
+# dig stick
 
 թիակ tʿiak 铁锹 tiěqiāo “shovel”  
 
-# digit  
+# digit
 𓂭 𓂷  
