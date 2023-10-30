@@ -12,12 +12,21 @@ Whether these annotations were contemporary and informed or later guesses, the r
 
 Interestingly numerals in the various derivatives of Brahmi scripts (in 5½ out of 7 cases) show a remarkable resemblance to Voynich numbers :  
 
-1 ≈ 𑇑 ౧ ၁  EVA 'o' 󿐔 
-2 ≈ २      EVA 'r' 󿐃 
-3 ≈ '9' ≈ ৩ ≈ ၃  EVA 'y' 󿐗 ?
-4 ≈ ၄    II. 'ᶜ' ≈ ༤  EVA 󿐆 'e' 󿐌 'c' 󿐏 'h' ?
-5 ≈ '𓎆' ≈ 𑁖 ≈ ༥  II. 'ᵓ' ٥ @ arabic  𑁖 5 "pancha" ≈ 𐨤 "p" @ Kharosthi EVA 󿐛 'v' ?
-6 ≈ 󿐢 ≈ 'ꠉ' ≈ ೬ ?  EVA 
+1 ≈ 󿐔 EVA 'o' 
+2 ≈ 󿐃 EVA 'r' 
+3 ≈ 󿐗 EVA 'y' 
+4 ≈ 󿐌 EVA 'c' 󿐆 'e' 󿐏 'h' ?
+5 ≈ 𓎆 EVA 'v' 󿐛 ?
+6 ≈ 󿐢 EVA 'k'
+7 ≈ 󿐊 EVA 's'
+8 ≈ 󿐡 EVA 'p'
+
+1 ≈ 𑇑 ౧ ၁ ᧑ 
+2 ≈ २      
+3 ≈ 󿐗 ≈ 𑽒 ≈ ৩ ≈ ၃  
+4 ≈ 󿐆 ≈ ၄ ≈ ༤  
+5 ≈ 𓎆 ≈ 𑁖 ≈ ༥  II. 'ᵓ' ٥ @ arabic  𑁖 5 "pancha" ≈ 𐨤 "p" @ Kharosthi 
+6 ≈ 󿐢 ≈ 'ꠉ' ≈ ೬ ≈ 𑽖 ?   
 7 ≈ ౭  
 8 ≈ 0 ≈ P ?  
 
@@ -25,9 +34,9 @@ While no extant Brahmi derived script matches the numerals perfectly, Myanmar wi
 
 Brahmi 		|Telugu | Myanmar| Other  
 ------------|-------|--------|---------------  
-𑁒 ONE 		| ౧		| ၁  	 | 𑇑 Sharada 
+𑁒 ONE 		| ౧		| ၁  	 | 𑇑 Sharada, Kawi, ൧ ୧ ᧑ Tai Lue
 𑁓 TWO 		| ౨ 	| ၂ 	 | २ Devanagari  
-𑁔 THREE 	| ౩ 		| ၃ 	 | ৩ Bengali 
+𑁔 THREE 	| ౩ 		| ၃ 	 | ৩ Bengali 𑽒 Kawi 
 𑁕 FOUR 		| ౪ 		| ၄ 	 | ༤ Tibetan S Bengali Burmese
 𑁖 FIVE 		| ౫ 	| ၅ 	 | 𑁖 Brahmi Bengali ৫ ≈ c Sindhi ५ Nepali-Marathi-Gurkhali 
 𑁗 SIX 		| ౬ 		| ၆ 	 | ೬ Kannada early form! 300BC-700CE Andraha … Nepali 12th CE 
@@ -177,6 +186,24 @@ Speculative phonology of some numbers is consistent with above mapping:
 6 ≈ ꠉ บ ೬ ⇔ ៦ ๖ ໖ ၆ LO ល LY ឭ liao LLLA  ഴ LA  ல LA  ల PLA  ป LA ལ   BUT ౫ = 5 !  
 7 ≈ ౭ = ౭  si? qi?  
 8 ⇔ 0 ? P? pa 𐋨 ba ?  
+
+Comparing the EVA readings to modern Chinese:
+
+1 ≈ 󿐔 EVA 'o' yi
+2 ≈ 󿐃 EVA 'r' er 
+3 ≈ 󿐗 EVA 'y' san ⚠️ σ
+4 ≈ 󿐌 EVA 'c' si 󿐆 'e' 󿐏 'h' 
+5 ≈ 󿐛 EVA 'v' wu
+6 ≈ 󿐢 EVA 'k' liao ⚠️
+7 ≈ 󿐊 EVA 's' qi
+8 ≈ 󿐡 EVA 'p' ba
+
+6 out of 8 EVA mappings match the expected phonology reasonably well!
+Note that we don't know which Sino-Tibetan dialect exactly is represented, nor do we know with 100% certainty the phonology of reconstructed Chinese dialects, thus 'reasonably well' in this context is the best we can hope for.
+
+If there is any reason in thes mapping it frees the EVA l 󿐚
+
+Note that a reading of '󿐔' as í / yi was already dictated by the phone frequencies of Chinese!
 
 A similar very tentative mapping yields these most frequent words:  
  'qíkiŋ': 132, 'ítuiŋ': 133, 'chng': 137, 'íkain': 137, 'µbu': 140, 'chøíïⁿ': 144, 'qíkar': 144, 'ain': 145, 'íten': 152, 'chuiŋ': 152, 'ítøng': 153, 'mí': 162, 'íkuiŋ': 173, 'qíkaïⁿ': 184, 'ḫaïⁿ': 187, 'ng': 188, 'ḫain': 195, 'chír': 196, 'muiŋ': 196, 'iŋ': 204, 'íken': 211, 'míïⁿ': 218, 'aïⁿ': 226, 'miŋ': 253, 'qíken': 264, 'qíkøng': 270, 'ḫar': 276, 'qíkain': 276, 'chøiŋ': 298, 'qíkung': 301, 'qíkuiŋ': 302, 'ír': 320, 'chíïⁿ': 335, 'ar': 347, 'møiŋ': 427, 'íïⁿ': 433, 'chøng': 451, 'en': 472, 'møng': 652, 'ḫen': 786, '不': 4301}  
