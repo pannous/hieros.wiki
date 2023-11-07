@@ -29,7 +29,8 @@ Bisexagesimal numbering of grain products was similar
 
 Unfortunately these common number tablets are absent from egypt, so that details of the common anchestries divergence are lost.  
 
-# Linear-Elamite Unicode range 0x1C380 …	(vs private range 0XE000 for research) (preliminary, use representatives!)
+# Linear-Elamite Unicode range 0x1C380 …
+(vs private range 0XE000 for research) (preliminary, use representatives!)
 
 𜎀 𜎁 𜎂 𜎃 𜎄 𜎅 𜎆 𜎇 𜎈 𜎉 𜎊 𜎋 𜎌 𜎍 𜎎 𜎏 𜎐 𜎑 𜎒 𜎓 𜎔 𜎕 𜎖 𜎗 𜎘 𜎙 𜎚 𜎛 𜎜 𜎝 𜎞 𜎟 𜎠 𜎡 𜎢 𜎣 𜎤 𜎥 𜎦 𜎧 𜎨 𜎩 𜎪 𜎫 𜎬 𜎭 𜎮 𜎯 𜎰 𜎱 𜓻 𜎲 𜎳 𜎴 𜎵 𜎶 𜎷 𜎸 𜎹 𜎺 𜎻 𜎼 𜎽 𜎾 𜎿 𜏀 𜏁 𜏂 𜏃 𜏄 𜏅 𜏆 𜏇 𜏈 𜏉 𜏊 𜏋 𜏌 𜏍 𜏎 𜏏 𜏐 𜏑 𜏒 𜏓 𜏔 𜏕 𜏖 𜏗 𜏘 𜏙 𜏚 𜏛 𜏜 𜏝 𜏞 𜏟 𜏠 𜏡 𜏢 𜏣 𜏤 𜏥 𜏦 𜏧 𜏨 𜏩 𜏪 𜏫 𜏬 𜏭 𜏮 𜏯 𜏰 𜏱 𜏲 𜏳 𜏴 𜏵 𜏶 𜏷 𜏹 𜏺 𜏸 𜏻 𜏼 𜏽 𜏾 𜏿 𜐀 𜐁 𜐂 𜐃 𜐄 𜐅 𜐆 𜐇 𜐈 𜐉 𜐊 𜐋 𜐌 𜐍 𜐎 𜐏 𜐐 𜐑 𜐒 𜐓 𜐔 𜐕 𜐖 𜐗 𜐘 𜐙 𜐚 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨 𜐩 𜐪 𜐫 𜐬 𜐭 𜐮 𜐯 𜐰 𜐱 𜐲 𜐳 𜐴 𜐵 𜐶 𜐷 𜐸 𜐹 𜐺 𜐻 𜐼 𜐽 𜐾 𜐿 𜑀 𜑁 𜑂 𜑃 𜑄 𜑅 𜑆 𜑇 𜑈 𜑉 𜑊 𜑋 𜑌 𜑍 𜑎 𜑏 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑛 𜑜 𜑝 𜑞 𜑟 𜑠 𜑡 𜑢 𜑣 𜑤 𜑥 𜑦 𜑧 𜑨 𜑩 𜑪 𜑫 𜑬 𜑭 𜑮 𜑯 𜑰 𜑱 𜑲 𜑳 𜑴 𜑵 𜑶 𜑷 𜑸 𜑹 𜑺 𜑻 𜑼 𜑽 𜑾 𜑿 𜒀 𜒁 𜒂 𜒃 𜒄 𜒅 𜒆 𜒇 𜒈 𜒉 𜒊 𜒋 𜒌 𜒍 𜒎 𜒏 𜒐 𜒑 𜒒 𜒓 𜒔 𜒕 𜒖 𜒗 𜒘 𜒙 𜒚 𜒛 𜒜 𜒝 𜒞 𜒟 𜒠 𜒡 𜒢 𜒣 𜒤 𜒥 𜒦 𜒧 𜒨 𜒩 𜒪 𜒫 𜒬 𜒭 𜒮 𜒯 𜒰 𜒱 𜒲 𜒳 𜒴 𜒵 𜒶 𜒷 𜒸 𜒹 𜒺 𜒻 𜒼 𜒽 𜒾 𜒿 𜓀 𜓁 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍 𜓎 𜓏 𜓐 𜓑 𜓒 𜓓 𜓔 𜓕 𜓖 𜓗 𜓘 𜓙 𜓚 𜓛 𜓜 𜓝 𜓞 𜓟 𜓠 𜓡 𜓢 𜓣 𜓤  extra: 𜓥 𜓦  𜓧 𜓨  𜓩 𜓪 𜓫 𜓬 𜓭 𜓰 𜓱 𜓲 𜓳 𜓴 𜓵 𜓶 𜓷 𜓸 𜓹 𜓺 𜓻 𜓼 𜓽 𜓾 𜓿 𜔀 𜔁 𜔂 𜔃 𜔄 𜔅 𜔆 𜔇  
 Currently ≈ 385 signs, up from 358  
@@ -38,7 +39,9 @@ Currently ≈ 385 signs, up from 358
 
 DOCUMENT ≈ dozen*khamsa 12*5 ≈ 𓎆 𓋴 𓏠 𓈖 ?  
 
-# Linear-Elamite Syllabary in ancient IAOUEH ≈ YHWH form as shown on "Syllabary Fragment"
+# Linear-Elamite Syllabary
+in ancient IAOUEH ≈ YHWH form as shown on "Syllabary Fragment"
+
 5*12|I	|A	|O	|U	|EЯ |𜎇 ø ʿ  
 ----|---|---|---|---|---|-----  
 Vʷ 	|𜐂𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎁•  
@@ -58,8 +61,8 @@ Z 	|𜑅?	|𜏥	|𜎄	|𜑇	|𜐇𜐎|𜒣
 This table is still partially tentative and forced into our limited knowledge and cultural phonetic prejudice, that is: some reconstructed sounds are best approximations to our own system, while possibly fundamentally different. Fortunately chinese like tɕʰ… clusters seem to be absent.  
 
 Elamite (alpha-)syllabary in modern form  
-•		|A	  |E I₂	  |I	  |O Ů U₁ |U U₂  
---------|-----|-------|-------|-------|-------|------  
+•		|A	  |E I₂	  |I	  	|O Ů U₁ |U U₂   | ?
+----|-----|-------|-------|-------|-------|------  
 ø 	𜎀 	|𜎼	 a|𜑁	 e|𜐅𜐂	 i|𜎌	 o|𜎆 	 u|  
 b 	𜐻𜎮	|𜑾	ba|𜎩	be|𜎯	bi|𜑹	bo|𜒔	bu|𜐣 by/wy  
 c 	𜒣	|𜏥	ca|𜐇	ce|𜐎	ci|𜎄 	c2|𜑇	cu|  
@@ -80,318 +83,6 @@ z 	𜒣	|𜏥	za|𜐇	ze|𜐎𜐌	ci|𜎄 	zo|𜑇	zu|
 
 𜏻 lø≈loi/löi special!? ⇔ law oil œil 𓁹 ?  
 
-# Bilingual
-Akkadian - Elamite script ( https://www.academia.edu/99256495/ Iranian?)
-![](https://upload.wikimedia.org/wikipedia/commons/c/c7/Bilingual_Linear_Elamite_Akkadian_inscription_of_king_Kutik-Inshushinak_Table_of_the_Lion_Louvre_Museum_Sb_17.jpg)
-
-𜏃𜑐𜑞𜏳 𜐂𜒇𜎏𜑰𜎂𜐳𜏌𜏳  		suhter in-sušinak.kir
-𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 𜐌𜏐𜎅  			puzur sušina.k zemt
-𜎽𜎅𜑿𜐳 𜎏𜑷𜑊𜏳  					ḫatpak sušeni.r
-𜑶𜐻𜐳 𜐾𜏳𜎅 𜎽𜏂𜏚𜏧𜏳  		šepk ḫurt hatamti.r
-𜑰𜑰𜐳 𜑰𜒉𜐣𜑩𜑐𜎼𜐳 		šiši.k šinpishhuk
-
-(Akkadian) translation:
-To the god Inshushinak, his lord, Puzur-Inshushinak,
-Governor of Susa, Regent of the land of Elam, Son of Shimbishhuk
-
-𜏃𜑐𜑞𜏳 suhter "God" •ᵖsunter 𓊹 𓏏 𓂋 ⲫⲛⲟⲩϯ
-𜐌𜏐𜎅 zemt "lord" 𓊃 𓇋 𓀀 
-𜎽𜎅𜑿𜐳 ḫatpak "governor" 𓄂 𓏏 𓏤 / 𓋾 𓉗 𓏏 𓊖
-𜑶𜐻𜐳 šep.k "regent of"
-𜐾𜏳𜎅 ḫurt "land"
-𜑰𜑰𜐳 šiši.k "son of"
-
-# Step 12
-𜐾𜑙𜎗𜎊𜒇 𜎇𜎆𜏻𜏵	hupuššan lawløri  
-𜎆𜏿𜎢𜎗(𜐕) wu₂lurošli (𜐙)  
-
-𜏼𜑐𜑞𜏳 suhter "God" in context of akkadian https://www.academia.edu/99256495/
-![](https://upload.wikimedia.org/wikipedia/commons/c/c7/Bilingual_Linear_Elamite_Akkadian_inscription_of_king_Kutik-Inshushinak_Table_of_the_Lion_Louvre_Museum_Sb_17.jpg)
-
-𜏼𜑐𜑞𜏳 suhter "cabinet" Schachter Schachtel •Šach/Sach-Truhe  
-𜏼𜑐𜑞𜏳 suhter "cabinet" •scepter > skápur (s)kabati  
-𜏼𜑐𜑞𜏳 suhter "cabinet" save<ша́фа šáfa< שאַפֿע shafe שאַפֿקע shafke<szafa  
-𜏼𜑐𜑞𜏳 suhter "cabinet" Schaup≈schååp≈shop≈skåp≈шкаф škaf spižka ئىشكاپ ishkap اشکاف eškâf  
-𜏼𜑐𜑞𜏳 suhter "cabinet" szekrény skříň Schrank  
-𜏼𜑐𜑞𜏳 suhter "cabinet" shelf cupboard closet locker ⇔ კარადა ḳarada  
-𓐍 𓏏 𓅓 𓋩 𓉐 | chest, storehouse, fort |  
-
-𜎩𜓟𜏧𜐩𜏻𜏔 Peltikalim™ Baal Theo-Kaloim {theonym}   (𜓟 exact form missing)  
-
-𜑳𜑰𜐳 kušik constructed, created, begotten  
-𜑳𜎅𜑔 kuth guard , I guarded  
-
-𜑳 kū 𜑳𜎅 kūt "guard" ḥāṭa 𓉗 Hut 𜑳𜎅𜑔 kūt.ḫ I guarded  
-
-𜐇𜏩𜎅 𜎼𜐺𜐫 zemt akone "King ᶻArgon"  
-
-
-
-# Step 11  
-𜐩 ≈ 𜐫 ≠ 𜐪 in  
-𜎼𜐲𜐩𜏊 𜎩𜎅𜒇𜏊 akkara petnra "whoever rebels"  
-𜎼𜐵𜐫𜏊 𜏝𜐻 𜐅𜎧𜏠 𜓻𜎗 𜏧𜒇𜏊 akkara tup₂ imema piš tinra "whoever donates a dedication on the inscription of his [Sušinak]"  
-𜎼𜐵𜐫𜐪𜏊 ak.k.ka.ne.ra "whoever" ? 𜐩𜐫𜐪 scribal error or deep reason?  
-𜐪  
-𜎼𜐲𜐩𜏊 𜎩𜎅𜒇𜏊  
-
-
-𜐰𜎼𜑐 siah ich sah "I saw"  
-𜐰𜎼𜒇 sian stone temple szentély saint sanctuary @ Zion 寺庙 sìmiào chrám ναός naós reversed  
-𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃𓏏 𓁐 zant жанчы́на žančýna ⇔ ξανθός xanthos: blond 𒃽 	GAŠAN  
-𜐩𜒣𜏥𜐲𜎂 kazzakna •may he be struck? (?)  
-𜐇𜏩𜎅 𜎼𜒇𜏦𜏵 zemt anzari King of Anshan  
-
-# may …  
-𜎩𜎅 𜎇𜎽𜐲𜎂    pet lahakna "rebellion﹖ be supressed﹖"  
-𜏊𜑭 𜎽𜓟𜏠𜐲𜎂 ras halmakna "opponent﹖ disappear"  
-𜎊𜏊 𜎩𜏧𜏳 𜏌𜑾𜐲𜎂 šara petir kipakna "enemy be subdued﹖"  
-
-𜑿𜎅𜏊 𜐅𜏳 𜏊𜐻𜑿𜎗 patra ir rap₂paš "he enslaved (the city) under him" [ Insušinak enslaved Huposan ]  
-
-# secondary translation  
-𜎩𜎅 𜎇𜎽𜐲𜎂    pet lahakna  
-𜏊𜑭 𜎽𜓟𜏠𜐲𜎂 ras halmakna  
-𜎊𜏊 𜎩𜏧𜏳 𜏌𜑾𜐲𜎂 šara petir kipakna  
-
-𓊪 𓏏 𓎛 𓀭 𓀠  
-𓇳 𓉔 𓇋 𓇋 𓀁  
-𓇶 𓊪 𓏏 𓇯 𓀭 𓀢  
-
-𜑿𜎅𜏊 𜐅𜏳 𜏊𜐻𜑿𜎗 patra ir rap₂paš  
-
-# Step 10  
-
-𜒔 ≈ 𜒜 𜒳 𜑔 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜  
-𜒔 ≈ 𜒜 form missing Desset step 10  
-
-𜏠𜑊𜎮  𜒚𜎺𜎮  𜐾𜏳𜎅  𜑤𜒐𜒔𜎮     𜏇𜎅𜏂𜐲𜎂  
-manip sahėp hurt ki₂ripu₂p huttakna  
-may mani of bronze be used by my priests﹖  
-
-𜏠𜑊𜎮 manip  
-𜒚𜎺𜎮 sahėp  
-𜐾𜏳𜎅 hurt  
-𜑤𜒐𜒔𜎮 ki₂ripu₂p (𜑤𜒋𜎂)  𜒔≈𜒜 form missing Desset step 10  
-𜏇𜎅𜏂𜐲𜎂 huttakna  
-
-# Step 9  
-
-𜏌𜎅𜏧𜒇  𜐇𜏔𜓚  𜎜𜒇 𜑤𜒋𜎂    𜑯𜎳𜐙𜎂  
-kittin zemmi nun ki₂rina hih₂-li/na  
-may I obtain prosperity﹖ for a long time by worshiping you  
-
-
-𜏌𜎅𜏧𜒇 kittin  
-𜐇𜏔𜓚 zemmi  
-𜎜𜒇 nun  
-𜑤𜒋𜎂 ki₂rina / kere  
-𜑯𜎳𜐙/𜎂 hih₂-li/na  [[NL]]  
-
-𜐎𜏔𜎅 𜎼𜎆𜐟𜑊𜏳	zemt awwanir  
-𜎜 𜎆𜑞𜒇𜏧 nu uv.tenti : you who lead (tend)  
-
-
-Unmatched hapax:  
-external duplication ≈ internal?  
-𜒛 ≈ 𓎛 because horn 𓎛𓆰𓈖𓄏 ≈ 𜒚 ≈ 𓎛 ≈ θρίξ  
-𜏈 @ PE  
-𜔀  
-𜔁  
-𜓴 𜏧  
-𜓭  
-𜏉 𜏊  
-𜒶 𜒷 𜐗 ≠ 𜐔  
-𜒲 mo? ≈ 𜐛𜒲  
-𜒱 𜎫 le? leaves (leaf/leave)  
-𜒮 𜒯 to/šo  
-𜓫 𜓬 ≠ 𜐅 𜐂 ? c ç ć !  
-𜓫 𜓬 ≈ 𜎶 𜎷 𜎸  
-𐠃 O		𐠄 U  
-𜑉 ≈ 𐘃𐘃 tr 𓇓𓇓 sh 𓇑𓇑 na  
-𜎺 𜎻 𜎵 𜎹  ≈ 𜎻 PE-M101  
-𜎜 ≈ 𜎟  
-
-
-𜐀 𜐁 ri 𜏵  
-𜑶 ŠE/SE? too subtle?  
-𜓗 𜓘  šo/šu too subtle  ( 𜓘 missing?  
-𜏏 𜏝  to/tu too subtle?  𜓘≠𜏏 PROVEN!  
-𜐏 𜐐 su / se  
-𜐑 𜐒 𜐓 𜐗 su / se  
-𜐧 wi 𜐢 wa pair vs φi φa << pi pa 𜐣 pi₁ (sic)  
-𜐧 𜐢 𜐟 φi φa phaínō φαίνω "shine" vs crown!  
-
-# overcrowded rows  
-While the I,I₂ and U,U₂ columns in Desset's schema can easily by split into I,E,U,O some fields are still overcrowded, unless they are variants:  
-𜎳 vs 𜑐  
-𜐻 vs 𜎮  
-
-𜏤 ma 𜏠 wa 𜏡 we ≠ 𜏥 za  
-𜏤 𜏠 𜏡 ⇔ ♂ ♀ ☿ ?  
-♂ ♀ ☿ ♃ ♄ ⇔ 𜐅	𜎼	𜎌	𜎆 𜑁  
-
-𜐣 py also has to be in the φi/wi column because it doesn't fit in the P column.  
-𜐻 𜎮 one of these might likely fit the vacant φo/wo spot for similar reasons  
-
-𓊪 ≈ 𜒙𜒓 φu/φo=:wu because 𓊪 , vacancy, 𜒓 pyramid/pyro/photo/lighthouse, compare  
-𓊪 ≈ 𜏠𜏡 φe ⇔ 𜎼 alpha 𐩰 fe in ancient south arabic, 𜎼 (al)φa as header  
-𜒙 •wu ≈ 𐊻 Carian letter UU  𐊻 pur 𐊭 tur 𜏌 kur 𐊽 K₂  
-
-𜎢𜎣 𒊑 𐋅 Carian letter II  
-
-# Egyptian correspondences  
-𜑊  
-𜒔 𓉺 𜑙 𓎨 𜑜 𜑚 𜓒 pu₂ po py pillar pipe beduin 𓌔 bow flute 𓎨 both sides •bhnt [[𓉥]] 𓊁 palace  
-𜑐 𓎨  
-
-
-# Numbers  
-Numbers in Elamite are unknown. Candidates: 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍  
-The Syllabary itself uses very Mesopotamian numbers though: 5 vowels * 12 consonants = 60 syllables the proven basis of Proto-Elamite number tablets. Speculation: The external 5 'heavenly' vowels and 12 alphabetic signs may correspond to the 5 planets and 12 months/zodiacs/gods. Sun and Moon dont fit in this schema exept for the extra 'zero' whole. 0≈ø≈𓇳  
-
-Counting sheep UDU. IDIM .MES 𒇻𒅂𒈨𒌍  Widder = "planets" ( Akkadian bibbu ≈ 𒅂 )  
-
-3  𒀯 "Three Stars Each" per zodiac relevance?  
-5  [[planets]]  
-6  work days (modern concept), important multiplier in Sexagesimal system!  
-7  celestial bodies (planets, sun and moon)  
-10  Decans (36 decans)  
-12  dozen consonants (times two via ligature??)  
-12  zodiacs 𒀯 star groups (3*4) not attested until 1000BC **  
-12  year orbit of Jupiter along the ecliptic, used to define Babylonian zodiacs  
-13  cursed number (mixing 12 consonants with holy vocal row)  
-36  Egyptian decans form a year ( 6*6 / 3*12 / 3*10+6 )  
-60  A bi-monthly period of 60 days (six decans) constitutes a half-[[season]] ( minutes in hour )  
-100  𓅱 𓏲 10 decans, significance? counting 𓅱 Animals and Slaves.  
-360 Six half-seasons + 5 gods constitute a year ( seconds in hour )  
-
-** Sumerian or an Elamite(!) origin for these Babylonian constellations was proposed  
-
-The best evidence for early Mesopotamian constellations and star names still remains with texts dated to the 2nd-millennium BCE (circa 1800 BCE). There is no evidence of any established system of any of astral omens or astronomy in the Sumerian sources. There are no cuneiform texts from the 3rd-millennium BCE containing records of astronomical observations. However, the eminent assyriologist Hermann Hunger ("The Cultic Calendars of the Ancient Near East." in The Journal of the American Oriental Society, October-December, 1996) states: "While there is no doubt that the sky was observed in Sumerian times for the purpose of omens and probably also in connection with cultic actions, this is not astronomy, which involves measuring and computing." Systematic astronomical observations are not indicated as being part of Sumerian tradition. Their cosmology contains mythic elements. The extent to which Sumerian myths related to astronomical objects i.e., planets, remains uncertain.  
-
-# Moon God  
-
-𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite!  
-𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾 𒎕    napir "moon" / "god"  𒀭𒌗  𓇺  
-𓎟 ≈ 𓇳  @ 𜎂𜎯𜏳𜒋𜎊         Napirriša "Great God" 𒀭𒌓  
-𓋞 ≈ ☿  𒀭𒀝 Nabû "Mercury"  •Ñabu ≈ •Ǧabu : ?  
-𓇼 ≈ ☿  𓋴 𓃀 𓎼 𓅱 "Mercury" ≈ 𓋴 𓃀 𓇼 𓏤 "star"  
-
-𒀭☿ 𒀭𒀝 Mercury [[Nabu]]ry  
-≠  
-𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars  
-
-𒌗 ≈ 𒎕 PIR is similar to late forms of the sun sign:  
-𒌓 ≈ 𒑊𒁹 para päivä (sun)  
-
-𒎕 PIR, essence of "moon" ☾ ☽ see 𜑾 𜑿	 𜑹	pa po 🌗 🌓 also see perihel perifery [[π]]  
-
-𒉿𒂖 pi-el piel "year" 𒊩+ mun+si ≈ 𒋜 su₄ sun + moon  
-𒁁𒌌		bel; ; be-ul Baal  
-
-# Nahunte The Shining (Sun)  
-𒈾𒄷𒋼 na-hu-te ⇔ ANᵃʰUTU 𒀭𒌓  
-𒈾𒄴𒄷𒌦𒋼 na-ˢh-hu-un-te  √𒄷𒌦 shine ≈ [[sun]]  
-𒈾𒄭𒋾	; ; na-hi-ti	𒀭𒌓 AN.UTU √𒄷𒌦 shine! ⇔  
-𔖖𔓢𔕙𔖪𔗔 Tarhunt 𓆼 ⇔ 𓋞 Nabû (God)  
-𒄷𒌦;𒄷𒉌𒅔 ˢhun; ˢhu-un; ˢhu-ni-in shine  
-𒀭𒀝 ܢܵܒܼܘܿ ⇔  > sun Šutruk-Nakhunte  
-
-
--𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
--𜎗 suffix -X like Asterix≈/Asterich/!  
-
-cuneiform series 𒄰 ⇔ ?  
-
-𜑾𜑟𜐲 𜎂𜎳𜐾𜒇𜑟 patek Nahhunte "shephard Nahunte" •Napᶥrunte  
-
-𜎽𜐪𜐲 𜎯𜐪𜏌𜏵𜐲 hanek pinekirik "beloved of Pinekir" = [[Venus]]  
-
-𜎂𜎯 Napi nabu Neptun association through double water 𜎂𜎯  ⇔ 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) |  
-
-𜐙𜑾𜏳 𜎂𜎯𜒋𜎊𜏌 Lipar Napi-riša.ki  
-𜎫𜐩𜏡 𜒋𜎗𜎊𜏵 likawe rišshaki "great Likawe" ⇔ Lugal  
-𜎫𜐩𜏡 𜒋𜎊𜏵 likawe rishari   "great Likawe"  
-
-
-𜑇𜏌𜐲 zukik king  
-𜐇𜏩𜎅 𜑇𜏌𜐲 zemt zukik King of kings?  
-
-𜓗𜎅𜎦 𜎊𜎅𜎦 šutme šatme 𒌓™ 𒌗™ ≈ 𒆳𒋾 𒌑𒈠 𒀸 šattiᵐ šamma Year after year  
-
-
-𜐩𜎅𜎢 katru (an epiphet)  
-𜐩𜎅𜏞 katru  
-
-
-𜑰𜎐𜎅 Šimut 𒀭♂ [[Mars]] •Ašur-Martʰ 𒀭𒉽 𒀭𒌋𒌋  Šumudu  
-
-𜑐 needs special attention as its grammatical rule of -h/-š and 𜑐 ≈ 𓈉 #ḫst •ḫrst [[3]]  
-𜑐 iš / ish / isch / ich < ego Icke Ecken 𜑐 (compare 𔓷)  
-
-𜎇𜑊 𜎊𜏳𜑐 lani šarih I fashioned silver  
-𜎇𜑊 𜎊𜒋𜑐 lani šarich I fashioned silver  
-
-𜏂𜐶𜎦 takme "life" 𒋾 •Tiank 動物 dòngwù  
-
-𒈨 me/we ≈ 𒉿 we/pe @ Elamite  
-
-
-
-𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”   ( 𓋊 Menes 𓋉 Khmin 𓃝 Khmun )  
-𜎦𜒇𜑊𜏳 Menir “king” ⇔ 𓋊 [[Min]]  
-
-𜎽𜑐𜒔𜑐 hašpuš haᵘšᶥbuš 𐌷𐌰𐌿𐍃𐌾𐌰𐌽 /hoᵃʃen/ horchen hören hear  [[𐌾]] peculiar  
-𜎽𜑐𜒔𜎗 hahpaš  
-𜎽𜒔𜎗   hapaš “hear” ≠ haptic  
-𜎽𜒔-   hapaⁿ ⇔ 𒉿 ᵛuznu אֹזֶן  ᵠózen  
-
-𒈬𒌉 mu-tur	 Mutter "female" 𒈬𒄴𒋾𒅕𒊑;𒈬𒄴𒋾𒁁; mu-h-ti-ir-ri; mu-h-ti-be;  
-𒀜 𒁕 𒀜𒋫 ᵛAtda ᵛAtta "father  
-
-𜎼𜎅𜏧 ᵛAtta father (𜎼 VA < PA 𓊪) 𐌰𐍄𐍄𐌰  
-𜐇𜏩𜎅 zemt Lord ⇔ 𓊃 𓀀 𓏤 sir  
-
-𜎼𜎅𜏧 𜐇𜏩𜏧𜐲 ᵛAtta Zemtikᵉ "my Lord Father" Locutive  
-
-𜐅𜏂𜎅𜏝 Itattu Itatu I  
-
-𜐇𜏩𜑇  
-
-𜓝 mirr missed added  
-
-𜎅 •term' 𓏛 𓏥 terminal  
-𜎅 as letter is problematic µTa maTa Tama Mata taMa lamDa laMeda ?  
-𜎅 it is important that it is somewhat optional in orthography, like the Elamite cuneiform [[𒈨]] me  
-
-𜎾𜎅𜏂𜏩𜎅𜏧 •Halʿtamʿti  𒁹𒄬𒆷𒁶𒋾 haltamti > Elᵗamtu > Elᵗam > 𒉏𒈠𒆠 elamtu [[Elam]]  
-𜎾𜎅𜏂𜏩𜎅𜏧 Halᵐtamti  
-𜎾𜎅𜏂𜏩𜎅𜏧 Hatamtti  
-𜎽𜏂𜏩𜏧  Hatamti  La Medina 𜓟 [[𓋬]] [[demi]] 𜑝 Temi 𒋁 ŠEŠ₂ Susa 𒂞 EREN Iran Elam  
-
-𜏧 ti ≈ 𒆠 ki in 𒉏𒈠𒆠 ≈ 𜎽𜏂𜓝𜏧 Hatamti  
-
-
-
-𜑿𜎇𜐅𜎗 𜎊𜒇 Palaiš'šan  
-
-𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 Puzur Sušinak 𒅤𒊭 𒀭𒈹𒂞 puzur4 (ᵈin)šušinak  
-𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 Puzur Sušinak, famous first identified king in 9 inscriptions, as 𜎏𜎗𜎂𜐳 in 4  
-𜑰𜒇𜐣𜑯𜎗𜎼𜐳 Shi-in-pi–hi–ish-hu-k Shinpihišhuk Father of Puzur-I.  
-𜎂𜎯𜏳𜒋𜎊 Napirriša "Great God" 𒈾𒀊𒅕 napir (god)  
-𜎂𜎯𜒋𜎊  Napiriša "Great God"  𒀭𒀝 Nabu.Riese (god)  
-
-𜑰𜓟𜎽𜎽 Šilhaha  
-
-𜑁𜑾𜏳𜏧 Eparti Ebarat Ebarti II Epartid/Sukkalmah dynasty Ebert@Euphrat!?    Desset 2018: 132  
-
-𜑰𜒇𜎯𜑭 𜏇𜏌𜏳 Šinpis Hůkir  
-𜎏𜑷𜑊𜏳 Šušenir  
-
-𜎔 wo "I"  
-𜑁 E "Oh!"  
--𜑰 -𜎗 verbal suffix -š  
 
 # Old values:
 𜎆 is 𒍝 ZA in Early Dynastic I Period  
@@ -1391,6 +1082,322 @@ The value me for is additionally confirmed by the fact that both the cuneiform E
 𐦊 ≈ 𓋞 ♒︎ [[Nabu]] 𒀭𒀝  
 𐦊 nauti 𐊾 ND carian letter  
 
+# CORPUS & Vocabulary
+
+
+# Bilingual
+Akkadian - Elamite script ( https://www.academia.edu/99256495/ Iranian?)
+![](https://upload.wikimedia.org/wikipedia/commons/c/c7/Bilingual_Linear_Elamite_Akkadian_inscription_of_king_Kutik-Inshushinak_Table_of_the_Lion_Louvre_Museum_Sb_17.jpg)
+
+𜏃𜑐𜑞𜏳 𜐂𜒇𜎏𜑰𜎂𜐳𜏌𜏳  		suhter in-sušinak.kir
+𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 𜐌𜏐𜎅  			puzur sušina.k zemt
+𜎽𜎅𜑿𜐳 𜎏𜑷𜑊𜏳  					ḫatpak sušeni.r
+𜑶𜐻𜐳 𜐾𜏳𜎅 𜎽𜏂𜏚𜏧𜏳  		šepk ḫurt hatamti.r
+𜑰𜑰𜐳 𜑰𜒉𜐣𜑩𜑐𜎼𜐳 		šiši.k šinpishhuk
+
+(Akkadian) translation:
+To the god Inshushinak, his lord, Puzur-Inshushinak,
+Governor of Susa, Regent of the land of Elam, Son of Shimbishhuk
+
+𜏃𜑐𜑞𜏳 suhter "God" •ᵖsunter 𓊹 𓏏 𓂋 ⲫⲛⲟⲩϯ
+𜐌𜏐𜎅 zemt "lord" 𓊃 𓇋 𓀀 
+𜎽𜎅𜑿𜐳 ḫatpak "governor" 𓄂 𓏏 𓏤 / 𓋾 𓉗 𓏏 𓊖
+𜑶𜐻𜐳 šep.k "regent of"
+𜐾𜏳𜎅 ḫurt "land"
+𜑰𜑰𜐳 šiši.k "son of"
+
+# Step 12
+𜐾𜑙𜎗𜎊𜒇 𜎇𜎆𜏻𜏵	hupuššan lawløri  
+𜎆𜏿𜎢𜎗(𜐕) wu₂lurošli (𜐙)  
+
+𜏼𜑐𜑞𜏳 suhter "God" in context of akkadian https://www.academia.edu/99256495/
+![](https://upload.wikimedia.org/wikipedia/commons/c/c7/Bilingual_Linear_Elamite_Akkadian_inscription_of_king_Kutik-Inshushinak_Table_of_the_Lion_Louvre_Museum_Sb_17.jpg)
+
+𜏼𜑐𜑞𜏳 suhter "cabinet" Schachter Schachtel •Šach/Sach-Truhe  
+𜏼𜑐𜑞𜏳 suhter "cabinet" •scepter > skápur (s)kabati  
+𜏼𜑐𜑞𜏳 suhter "cabinet" save<ша́фа šáfa< שאַפֿע shafe שאַפֿקע shafke<szafa  
+𜏼𜑐𜑞𜏳 suhter "cabinet" Schaup≈schååp≈shop≈skåp≈шкаф škaf spižka ئىشكاپ ishkap اشکاف eškâf  
+𜏼𜑐𜑞𜏳 suhter "cabinet" szekrény skříň Schrank  
+𜏼𜑐𜑞𜏳 suhter "cabinet" shelf cupboard closet locker ⇔ კარადა ḳarada  
+𓐍 𓏏 𓅓 𓋩 𓉐 | chest, storehouse, fort |  
+
+𜎩𜓟𜏧𜐩𜏻𜏔 Peltikalim™ Baal Theo-Kaloim {theonym}   (𜓟 exact form missing)  
+
+𜑳𜑰𜐳 kušik constructed, created, begotten  
+𜑳𜎅𜑔 kuth guard , I guarded  
+
+𜑳 kū 𜑳𜎅 kūt "guard" ḥāṭa 𓉗 Hut 𜑳𜎅𜑔 kūt.ḫ I guarded  
+
+𜐇𜏩𜎅 𜎼𜐺𜐫 zemt akone "King ᶻArgon"  
+
+
+
+# Step 11  
+𜐩 ≈ 𜐫 ≠ 𜐪 in  
+𜎼𜐲𜐩𜏊 𜎩𜎅𜒇𜏊 akkara petnra "whoever rebels"  
+𜎼𜐵𜐫𜏊 𜏝𜐻 𜐅𜎧𜏠 𜓻𜎗 𜏧𜒇𜏊 akkara tup₂ imema piš tinra "whoever donates a dedication on the inscription of his [Sušinak]"  
+𜎼𜐵𜐫𜐪𜏊 ak.k.ka.ne.ra "whoever" ? 𜐩𜐫𜐪 scribal error or deep reason?  
+𜐪  
+𜎼𜐲𜐩𜏊 𜎩𜎅𜒇𜏊  
+
+
+𜐰𜎼𜑐 siah ich sah "I saw"  
+𜐰𜎼𜒇 sian stone temple szentély saint sanctuary @ Zion 寺庙 sìmiào chrám ναός naós reversed  
+𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃𓏏 𓁐 zant жанчы́на žančýna ⇔ ξανθός xanthos: blond 𒃽 	GAŠAN  
+𜐩𜒣𜏥𜐲𜎂 kazzakna •may he be struck? (?)  
+𜐇𜏩𜎅 𜎼𜒇𜏦𜏵 zemt anzari King of Anshan  
+
+# may …  
+𜎩𜎅 𜎇𜎽𜐲𜎂    pet lahakna "rebellion﹖ be supressed﹖"  
+𜏊𜑭 𜎽𜓟𜏠𜐲𜎂 ras halmakna "opponent﹖ disappear"  
+𜎊𜏊 𜎩𜏧𜏳 𜏌𜑾𜐲𜎂 šara petir kipakna "enemy be subdued﹖"  
+
+𜑿𜎅𜏊 𜐅𜏳 𜏊𜐻𜑿𜎗 patra ir rap₂paš "he enslaved (the city) under him" [ Insušinak enslaved Huposan ]  
+
+# secondary translation  
+𜎩𜎅 𜎇𜎽𜐲𜎂    pet lahakna  
+𜏊𜑭 𜎽𜓟𜏠𜐲𜎂 ras halmakna  
+𜎊𜏊 𜎩𜏧𜏳 𜏌𜑾𜐲𜎂 šara petir kipakna  
+
+𓊪 𓏏 𓎛 𓀭 𓀠  
+𓇳 𓉔 𓇋 𓇋 𓀁  
+𓇶 𓊪 𓏏 𓇯 𓀭 𓀢  
+
+𜑿𜎅𜏊 𜐅𜏳 𜏊𜐻𜑿𜎗 patra ir rap₂paš  
+
+# Step 10  
+
+𜒔 ≈ 𜒜 𜒳 𜑔 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜  
+𜒔 ≈ 𜒜 form missing Desset step 10  
+
+𜏠𜑊𜎮  𜒚𜎺𜎮  𜐾𜏳𜎅  𜑤𜒐𜒔𜎮     𜏇𜎅𜏂𜐲𜎂  
+manip sahėp hurt ki₂ripu₂p huttakna  
+may mani of bronze be used by my priests﹖  
+
+𜏠𜑊𜎮 manip  
+𜒚𜎺𜎮 sahėp  
+𜐾𜏳𜎅 hurt  
+𜑤𜒐𜒔𜎮 ki₂ripu₂p (𜑤𜒋𜎂)  𜒔≈𜒜 form missing Desset step 10  
+𜏇𜎅𜏂𜐲𜎂 huttakna  
+
+# Step 9  
+
+𜏌𜎅𜏧𜒇  𜐇𜏔𜓚  𜎜𜒇 𜑤𜒋𜎂    𜑯𜎳𜐙𜎂  
+kittin zemmi nun ki₂rina hih₂-li/na  
+may I obtain prosperity﹖ for a long time by worshiping you  
+
+
+𜏌𜎅𜏧𜒇 kittin  
+𜐇𜏔𜓚 zemmi  
+𜎜𜒇 nun  
+𜑤𜒋𜎂 ki₂rina / kere  
+𜑯𜎳𜐙/𜎂 hih₂-li/na  [[NL]]  
+
+𜐎𜏔𜎅 𜎼𜎆𜐟𜑊𜏳	zemt awwanir  
+𜎜 𜎆𜑞𜒇𜏧 nu uv.tenti : you who lead (tend)  
+
+
+Unmatched hapax:  
+external duplication ≈ internal?  
+𜒛 ≈ 𓎛 because horn 𓎛𓆰𓈖𓄏 ≈ 𜒚 ≈ 𓎛 ≈ θρίξ  
+𜏈 @ PE  
+𜔀  
+𜔁  
+𜓴 𜏧  
+𜓭  
+𜏉 𜏊  
+𜒶 𜒷 𜐗 ≠ 𜐔  
+𜒲 mo? ≈ 𜐛𜒲  
+𜒱 𜎫 le? leaves (leaf/leave)  
+𜒮 𜒯 to/šo  
+𜓫 𜓬 ≠ 𜐅 𜐂 ? c ç ć !  
+𜓫 𜓬 ≈ 𜎶 𜎷 𜎸  
+𐠃 O		𐠄 U  
+𜑉 ≈ 𐘃𐘃 tr 𓇓𓇓 sh 𓇑𓇑 na  
+𜎺 𜎻 𜎵 𜎹  ≈ 𜎻 PE-M101  
+𜎜 ≈ 𜎟  
+
+
+𜐀 𜐁 ri 𜏵  
+𜑶 ŠE/SE? too subtle?  
+𜓗 𜓘  šo/šu too subtle  ( 𜓘 missing?  
+𜏏 𜏝  to/tu too subtle?  𜓘≠𜏏 PROVEN!  
+𜐏 𜐐 su / se  
+𜐑 𜐒 𜐓 𜐗 su / se  
+𜐧 wi 𜐢 wa pair vs φi φa << pi pa 𜐣 pi₁ (sic)  
+𜐧 𜐢 𜐟 φi φa phaínō φαίνω "shine" vs crown!  
+
+# overcrowded rows  
+While the I,I₂ and U,U₂ columns in Desset's schema can easily by split into I,E,U,O some fields are still overcrowded, unless they are variants:  
+𜎳 vs 𜑐  
+𜐻 vs 𜎮  
+
+𜏤 ma 𜏠 wa 𜏡 we ≠ 𜏥 za  
+𜏤 𜏠 𜏡 ⇔ ♂ ♀ ☿ ?  
+♂ ♀ ☿ ♃ ♄ ⇔ 𜐅	𜎼	𜎌	𜎆 𜑁  
+
+𜐣 py also has to be in the φi/wi column because it doesn't fit in the P column.  
+𜐻 𜎮 one of these might likely fit the vacant φo/wo spot for similar reasons  
+
+𓊪 ≈ 𜒙𜒓 φu/φo=:wu because 𓊪 , vacancy, 𜒓 pyramid/pyro/photo/lighthouse, compare  
+𓊪 ≈ 𜏠𜏡 φe ⇔ 𜎼 alpha 𐩰 fe in ancient south arabic, 𜎼 (al)φa as header  
+𜒙 •wu ≈ 𐊻 Carian letter UU  𐊻 pur 𐊭 tur 𜏌 kur 𐊽 K₂  
+
+𜎢𜎣 𒊑 𐋅 Carian letter II  
+
+# Egyptian correspondences  
+𜑊  
+𜒔 𓉺 𜑙 𓎨 𜑜 𜑚 𜓒 pu₂ po py pillar pipe beduin 𓌔 bow flute 𓎨 both sides •bhnt [[𓉥]] 𓊁 palace  
+𜑐 𓎨  
+
+
+# Numbers  
+Numbers in Elamite are unknown. Candidates: 𜓂 𜓃 𜓄 𜓅 𜓆 𜓇 𜓈 𜓉 𜓊 𜓋 𜓌 𜓍  
+The Syllabary itself uses very Mesopotamian numbers though: 5 vowels * 12 consonants = 60 syllables the proven basis of Proto-Elamite number tablets. Speculation: The external 5 'heavenly' vowels and 12 alphabetic signs may correspond to the 5 planets and 12 months/zodiacs/gods. Sun and Moon dont fit in this schema exept for the extra 'zero' whole. 0≈ø≈𓇳  
+
+Counting sheep UDU. IDIM .MES 𒇻𒅂𒈨𒌍  Widder = "planets" ( Akkadian bibbu ≈ 𒅂 )  
+
+3  𒀯 "Three Stars Each" per zodiac relevance?  
+5  [[planets]]  
+6  work days (modern concept), important multiplier in Sexagesimal system!  
+7  celestial bodies (planets, sun and moon)  
+10  Decans (36 decans)  
+12  dozen consonants (times two via ligature??)  
+12  zodiacs 𒀯 star groups (3*4) not attested until 1000BC **  
+12  year orbit of Jupiter along the ecliptic, used to define Babylonian zodiacs  
+13  cursed number (mixing 12 consonants with holy vocal row)  
+36  Egyptian decans form a year ( 6*6 / 3*12 / 3*10+6 )  
+60  A bi-monthly period of 60 days (six decans) constitutes a half-[[season]] ( minutes in hour )  
+100  𓅱 𓏲 10 decans, significance? counting 𓅱 Animals and Slaves.  
+360 Six half-seasons + 5 gods constitute a year ( seconds in hour )  
+
+** Sumerian or an Elamite(!) origin for these Babylonian constellations was proposed  
+
+The best evidence for early Mesopotamian constellations and star names still remains with texts dated to the 2nd-millennium BCE (circa 1800 BCE). There is no evidence of any established system of any of astral omens or astronomy in the Sumerian sources. There are no cuneiform texts from the 3rd-millennium BCE containing records of astronomical observations. However, the eminent assyriologist Hermann Hunger ("The Cultic Calendars of the Ancient Near East." in The Journal of the American Oriental Society, October-December, 1996) states: "While there is no doubt that the sky was observed in Sumerian times for the purpose of omens and probably also in connection with cultic actions, this is not astronomy, which involves measuring and computing." Systematic astronomical observations are not indicated as being part of Sumerian tradition. Their cosmology contains mythic elements. The extent to which Sumerian myths related to astronomical objects i.e., planets, remains uncertain.  
+
+# Moon God  
+
+𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite!  
+𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾 𒎕    napir "moon" / "god"  𒀭𒌗  𓇺  
+𓎟 ≈ 𓇳  @ 𜎂𜎯𜏳𜒋𜎊         Napirriša "Great God" 𒀭𒌓  
+𓋞 ≈ ☿  𒀭𒀝 Nabû "Mercury"  •Ñabu ≈ •Ǧabu : ?  
+𓇼 ≈ ☿  𓋴 𓃀 𓎼 𓅱 "Mercury" ≈ 𓋴 𓃀 𓇼 𓏤 "star"  
+
+𒀭☿ 𒀭𒀝 Mercury [[Nabu]]ry  
+≠  
+𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars  
+
+𒌗 ≈ 𒎕 PIR is similar to late forms of the sun sign:  
+𒌓 ≈ 𒑊𒁹 para päivä (sun)  
+
+𒎕 PIR, essence of "moon" ☾ ☽ see 𜑾 𜑿	 𜑹	pa po 🌗 🌓 also see perihel perifery [[π]]  
+
+𒉿𒂖 pi-el piel "year" 𒊩+ mun+si ≈ 𒋜 su₄ sun + moon  
+𒁁𒌌		bel; ; be-ul Baal  
+
+# Nahunte The Shining (Sun)  
+𒈾𒄷𒋼 na-hu-te ⇔ ANᵃʰUTU 𒀭𒌓  
+𒈾𒄴𒄷𒌦𒋼 na-ˢh-hu-un-te  √𒄷𒌦 shine ≈ [[sun]]  
+𒈾𒄭𒋾	; ; na-hi-ti	𒀭𒌓 AN.UTU √𒄷𒌦 shine! ⇔  
+𔖖𔓢𔕙𔖪𔗔 Tarhunt 𓆼 ⇔ 𓋞 Nabû (God)  
+𒄷𒌦;𒄷𒉌𒅔 ˢhun; ˢhu-un; ˢhu-ni-in shine  
+𒀭𒀝 ܢܵܒܼܘܿ ⇔  > sun Šutruk-Nakhunte  
+
+
+-𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
+-𜎗 suffix -X like Asterix≈/Asterich/!  
+
+cuneiform series 𒄰 ⇔ ?  
+
+𜑾𜑟𜐲 𜎂𜎳𜐾𜒇𜑟 patek Nahhunte "shephard Nahunte" •Napᶥrunte  
+
+𜎽𜐪𜐲 𜎯𜐪𜏌𜏵𜐲 hanek pinekirik "beloved of Pinekir" = [[Venus]]  
+
+𜎂𜎯 Napi nabu Neptun association through double water 𜎂𜎯  ⇔ 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) |  
+
+𜐙𜑾𜏳 𜎂𜎯𜒋𜎊𜏌 Lipar Napi-riša.ki  
+𜎫𜐩𜏡 𜒋𜎗𜎊𜏵 likawe rišshaki "great Likawe" ⇔ Lugal  
+𜎫𜐩𜏡 𜒋𜎊𜏵 likawe rishari   "great Likawe"  
+
+
+𜑇𜏌𜐲 zukik king  
+𜐇𜏩𜎅 𜑇𜏌𜐲 zemt zukik King of kings?  
+
+𜓗𜎅𜎦 𜎊𜎅𜎦 šutme šatme 𒌓™ 𒌗™ ≈ 𒆳𒋾 𒌑𒈠 𒀸 šattiᵐ šamma Year after year  
+
+
+𜐩𜎅𜎢 katru (an epiphet)  
+𜐩𜎅𜏞 katru  
+
+
+𜑰𜎐𜎅 Šimut 𒀭♂ [[Mars]] •Ašur-Martʰ 𒀭𒉽 𒀭𒌋𒌋  Šumudu  
+
+𜑐 needs special attention as its grammatical rule of -h/-š and 𜑐 ≈ 𓈉 #ḫst •ḫrst [[3]]  
+𜑐 iš / ish / isch / ich < ego Icke Ecken 𜑐 (compare 𔓷)  
+
+𜎇𜑊 𜎊𜏳𜑐 lani šarih I fashioned silver  
+𜎇𜑊 𜎊𜒋𜑐 lani šarich I fashioned silver  
+
+𜏂𜐶𜎦 takme "life" 𒋾 •Tiank 動物 dòngwù  
+
+𒈨 me/we ≈ 𒉿 we/pe @ Elamite  
+
+
+
+𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”   ( 𓋊 Menes 𓋉 Khmin 𓃝 Khmun )  
+𜎦𜒇𜑊𜏳 Menir “king” ⇔ 𓋊 [[Min]]  
+
+𜎽𜑐𜒔𜑐 hašpuš haᵘšᶥbuš 𐌷𐌰𐌿𐍃𐌾𐌰𐌽 /hoᵃʃen/ horchen hören hear  [[𐌾]] peculiar  
+𜎽𜑐𜒔𜎗 hahpaš  
+𜎽𜒔𜎗   hapaš “hear” ≠ haptic  
+𜎽𜒔-   hapaⁿ ⇔ 𒉿 ᵛuznu אֹזֶן  ᵠózen  
+
+𒈬𒌉 mu-tur	 Mutter "female" 𒈬𒄴𒋾𒅕𒊑;𒈬𒄴𒋾𒁁; mu-h-ti-ir-ri; mu-h-ti-be;  
+𒀜 𒁕 𒀜𒋫 ᵛAtda ᵛAtta "father  
+
+𜎼𜎅𜏧 ᵛAtta father (𜎼 VA < PA 𓊪) 𐌰𐍄𐍄𐌰  
+𜐇𜏩𜎅 zemt Lord ⇔ 𓊃 𓀀 𓏤 sir  
+
+𜎼𜎅𜏧 𜐇𜏩𜏧𜐲 ᵛAtta Zemtikᵉ "my Lord Father" Locutive  
+
+𜐅𜏂𜎅𜏝 Itattu Itatu I  
+
+𜐇𜏩𜑇  
+
+𜓝 mirr missed added  
+
+𜎅 •term' 𓏛 𓏥 terminal  
+𜎅 as letter is problematic µTa maTa Tama Mata taMa lamDa laMeda ?  
+𜎅 it is important that it is somewhat optional in orthography, like the Elamite cuneiform [[𒈨]] me  
+
+𜎾𜎅𜏂𜏩𜎅𜏧 •Halʿtamʿti  𒁹𒄬𒆷𒁶𒋾 haltamti > Elᵗamtu > Elᵗam > 𒉏𒈠𒆠 elamtu [[Elam]]  
+𜎾𜎅𜏂𜏩𜎅𜏧 Halᵐtamti  
+𜎾𜎅𜏂𜏩𜎅𜏧 Hatamtti  
+𜎽𜏂𜏩𜏧  Hatamti  La Medina 𜓟 [[𓋬]] [[demi]] 𜑝 Temi 𒋁 ŠEŠ₂ Susa 𒂞 EREN Iran Elam  
+
+𜏧 ti ≈ 𒆠 ki in 𒉏𒈠𒆠 ≈ 𜎽𜏂𜓝𜏧 Hatamti  
+
+
+
+𜑿𜎇𜐅𜎗 𜎊𜒇 Palaiš'šan  
+
+𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 Puzur Sušinak 𒅤𒊭 𒀭𒈹𒂞 puzur4 (ᵈin)šušinak  
+𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 Puzur Sušinak, famous first identified king in 9 inscriptions, as 𜎏𜎗𜎂𜐳 in 4  
+𜑰𜒇𜐣𜑯𜎗𜎼𜐳 Shi-in-pi–hi–ish-hu-k Shinpihišhuk Father of Puzur-I.  
+𜎂𜎯𜏳𜒋𜎊 Napirriša "Great God" 𒈾𒀊𒅕 napir (god)  
+𜎂𜎯𜒋𜎊  Napiriša "Great God"  𒀭𒀝 Nabu.Riese (god)  
+
+𜑰𜓟𜎽𜎽 Šilhaha  
+
+𜑁𜑾𜏳𜏧 Eparti Ebarat Ebarti II Epartid/Sukkalmah dynasty Ebert@Euphrat!?    Desset 2018: 132  
+
+𜑰𜒇𜎯𜑭 𜏇𜏌𜏳 Šinpis Hůkir  
+𜎏𜑷𜑊𜏳 Šušenir  
+
+𜎔 wo "I"  
+𜑁 E "Oh!"  
+-𜑰 -𜎗 verbal suffix -š  
+
 
 piṭātu  
 Use of pí, Egyptian archers  
@@ -1423,6 +1430,8 @@ manis ≈ 𓏠 𓈖 𓈙 𓍷 | cartouche ?
 manis ≈ 𓏠 𓈖 𓏌 𓅂 | monuments ?  
 manis ≈ 𓏠 𓈖 𓐍 𓏏 𓋳 armament ?  ⇔ 𓏠 𓈖 𓏛 | be firm  
 9.660 	copper, bronze 	𒂊𒊑𒉌;𒊓𒄴;𒊓𒄭𒄿;𒋛𒄭𒆕	e-ri-ni; sa-h; sa-hi-i; si-hi-kak  
+
+
 
 
 0x1c380 𜎀   LE1  

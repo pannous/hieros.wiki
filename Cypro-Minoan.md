@@ -31,14 +31,14 @@ d-	𒾒 da 	𒾕 de 	𒾦 di	 	𒾖 do 	𒾳 δu ≈ 𐠱 tu ≈ su
 k- 	𒾣 ka	𒿧?ke	𒿈ᵒki	𒿐 ko	𒿧 ku  
 m- 𒾻𒿫 ma	𒿮 me 	𒿝 mi 	𒿎!mo	𒾯 mu  
 n- 	𒿡 na	𒾫 ne	𒾑 ni 	𒿯•no 𒿆 nu 𒾞•ny 𒿣𒿤𒿥•ainᵗ 𒾟
-p- 	𒾔 pa 	𒿲 pe 	𒾩? pi 𒾙 po 	𒾱 pu	 𒾪
+p- 	𒾔 pa 	𒿲 pe 	𒾩?pi 	𒾙 po 	𒾱 pu	 𒾪
 l- 	𐠏 la	𒾢 le 	𒾗 li 	𒾓 	lo 	𒿜 lu  𒾨 •ly 
-r- 	𒿛 ra 	_ re  𒾧•ri 	𒾓 ro 	𒾾•ru  
+r- 	𒿛 ra 	𒾢•re  𒾧•ri 	𒾓 ro 	𒾾•ru  
 s- 	𒿔 sa	𒾲 se	𒾥 si	𒿅•so	𒿑•su ≈ 𒾳 δu  
 t-	𒾒 ta 	𒾕 te 	𒾦 ti	 	𒾖 to 	𒾳 tu ≈ 𐠱 tu  𒿁 te
 wᵐ 	𒿭 wa	𒾐 we 	𒿩 wi	𒾦?wo  _ wu
 y-	𒿇 ja 	𒾯?je	𒾝•ej 	𒾴 jo  𒾴 ju  
-x• 	𒿬 za	𒾰 qa	𒾘 zwa 𒿭 𒿯 ksa / kse / xa / ja / je 
+x• 	𒿬 za	𒾰 qa	𒾘 zwa 𒿭 𒿯 ksa / kse / xa / ja / je / ñga
 
 Cypriotic 900 BC - 300 BC
 A-	𐠀 A		𐠁 E		𐠂 I		𐠃 O		𐠄 Uʷ  

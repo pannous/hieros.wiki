@@ -182,7 +182,7 @@ Speculative phonology of some numbers is consistent with above mapping:
 2 ≈ २ 'r'  
 3 ≈ '9' ≈ ၃  ?  
 4 ≈ 'ˢ' 'ᶜ' ⇔ ၄ ༤  'ci' / 'si'  vs  𑁕 𑁪 ૪ ੪ ৪ 𑀫 MU 𔖻 𔑿 mi mu 𔗘 𒐼 le'mu 𒇹  
-5 ≈ '𓎆' ≈ 𑁖 ≈ ༥ II. ᵓ ٥ @ arabic ⇔ ه/و hu/wu ?  
+5 ≈ '𓎆' ≈ 𑁖 ≈ ༥ II. ᵓ ٥ @ arabic ⇔ ه/و hu/wu ? 
 6 ≈ ꠉ บ ೬ ⇔ ៦ ๖ ໖ ၆ LO ល LY ឭ liao LLLA  ഴ LA  ல LA  ల PLA  ป LA ལ   BUT ౫ = 5 !  
 7 ≈ ౭ = ౭  si? qi?  
 8 ⇔ 0 ? P? pa 𐋨 ba ?  
@@ -191,19 +191,26 @@ Comparing the EVA readings to modern Chinese:
 
 1 ≈ 󿐔 EVA 'o' yi
 2 ≈ 󿐃 EVA 'r' er 
-3 ≈ 󿐗 EVA 'y' san ⚠️ σ
+3 ≈ 󿐗 EVA 'y' san ⚠️ σ 'ng' in -dy
 4 ≈ 󿐌 EVA 'c' si 󿐆 'e' 󿐏 'h' 
 5 ≈ 󿐛 EVA 'v' wu
 6 ≈ 󿐢 EVA 'k' liao ⚠️
 7 ≈ 󿐊 EVA 's' qi
 8 ≈ 󿐡 EVA 'p' ba
 
-6 out of 8 EVA mappings match the expected phonology reasonably well!
+5 out of 8 EVA mappings match the expected phonology reasonably well!
 Note that we don't know which Sino-Tibetan dialect exactly is represented, nor do we know with 100% certainty the phonology of reconstructed Chinese dialects, thus 'reasonably well' in this context is the best we can hope for.
 
 If there is any reason in thes mapping it frees the EVA l 󿐚
 
 Note that a reading of '󿐔' as í / yi was already dictated by the phone frequencies of Chinese!
+Note that a reading of '󿐌' as 'c' is cheating since it only occurs in compound signs!
+
+The following reading is especially problematic
+3 ≈ 󿐗 EVA 'y' san ⚠️ because it almost certainly has to map to word final 'g' ( 'ng' in -dy )
+Maybe it is a tone marker? 
+
+https://www.voynichese.com/#/f9v/exa:dy/0
 
 A similar very tentative mapping yields these most frequent words:  
  'qíkiŋ': 132, 'ítuiŋ': 133, 'chng': 137, 'íkain': 137, 'µbu': 140, 'chøíïⁿ': 144, 'qíkar': 144, 'ain': 145, 'íten': 152, 'chuiŋ': 152, 'ítøng': 153, 'mí': 162, 'íkuiŋ': 173, 'qíkaïⁿ': 184, 'ḫaïⁿ': 187, 'ng': 188, 'ḫain': 195, 'chír': 196, 'muiŋ': 196, 'iŋ': 204, 'íken': 211, 'míïⁿ': 218, 'aïⁿ': 226, 'miŋ': 253, 'qíken': 264, 'qíkøng': 270, 'ḫar': 276, 'qíkain': 276, 'chøiŋ': 298, 'qíkung': 301, 'qíkuiŋ': 302, 'ír': 320, 'chíïⁿ': 335, 'ar': 347, 'møiŋ': 427, 'íïⁿ': 433, 'chøng': 451, 'en': 472, 'møng': 652, 'ḫen': 786, '不': 4301}  
