@@ -2,7 +2,7 @@
 
 [Download Linear-Elamite Font](http://files.pannous.com/Linear-Elamite.ttf)  
 
-𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú  
+𒇽𒂊𒆷𒈬𒌑 [LÚ] e-la-mu-ú [Leute] Elamites 
 
 see [[Elam]] [[Susa]] 𜎒𜑰𜎂 Sušina @ Iran  
 see Medes  
