@@ -1,12 +1,12 @@
-𓊪 𒉺 𓃀 𓃀 pod pair 𒉺𒂅 PA.DUN₃ piemont foothills
- 
-p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa 
+𓊪 𒉺 𓃀 𓃀 pod pair 𒉺𒂅 PA.DUN₃ piemont foothills  
 
-𓊪 𒇥 PÚ pool "source" ≈ 𒆸 in
+p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa  
+
+𓊪 𒇥 PÚ pool "source" ≈ 𒆸 in  
 𓊪 𒇥 bu4 botany phyto 𒄀𒆸 [canabis](cane) 𒌑𒀀𒇥𒋙 “plant”  
 𓊪 𑀩 b @ Brahmi vs π 𑀪 𓉐 bh  
 
-𓊪 ≈ պ ⰱ in hieratic! ⇔ 𐎜 𓇏 𓇐 bog  𓆷 <> 𓋴𓃀𓏘 ше́па <> 𐘫
+𓊪 ≈ պ ⰱ in hieratic! ⇔ 𐎜 𓇏 𓇐 bog  𓆷 ⇔ 𓋴𓃀𓏘 ше́па ⇔ 𐘫  
 
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bowl bucket 𓃜 bock   ( Champollion )  
 𓊪 ≈ 𓈟 Brunn  
@@ -30,11 +30,11 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 
 𓆶 pure 𓊪 𓅱 𓆶 𒉿𒂖;𒁁𒌌	pi-el; be-ul piel beul bloaz  
 
-𒎕 PIR > vier [[4]]
+𒎕 PIR > vier [[4]]  
 
-𒁹𒁹𒁹𒁹 ≈ p(r) in   micro radical component 
-𒂍 ≈ 𒋰𒁹𒁹𒁹𒁹 ≈ 𓉐 [[port]]
-𒉣 ≈ 𒀸𒁹𒁹𒁹𒁹 "prince" 𒉣 #rubi •Erbe rubûm  see [[p]] [[r]]
+𒁹𒁹𒁹𒁹 ≈ p(r) in   micro radical component  
+𒂍 ≈ 𒋰𒁹𒁹𒁹𒁹 ≈ 𓉐 [[port]]  
+𒉣 ≈ 𒀸𒁹𒁹𒁹𒁹 "prince" 𒉣 #rubi •Erbe rubûm  see [[p]] [[r]]  
 
 
 
