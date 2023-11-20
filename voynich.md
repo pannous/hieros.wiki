@@ -241,3 +241,7 @@ https://www.annualreviews.org/doi/pdf/10.1146/annurev-linguistics-011619-030613 
 Theory: Some member(s) of the Marco Polo delegation tried to teach some Chinese dialect to European scholars and convey some of the knowledge gathered on the journey. Thus the voynich script may represent a scientific and linguistic chapter of Devisement du Monde which was either published separately or dropped from later copies for obvious reasons.  
 
 Further reading and updated information at https://github.com/pannous/hieros/wiki/voynich  
+
+
+Noteworthy 
+okeo in same position on moon chart https://www.voynichese.com/#/f68r2/exa:okeo/751

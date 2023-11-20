@@ -34,6 +34,7 @@ See [[name]]s
 𓂓𓂜 Karman > German [Human](Human) Khemen 𓐍𓊖  
 𓂓𓌙 Kartan > Kurden 𓋫 𓍿 𓏏 𓈉 Kartae Kulter Kelten Celt [Getae](Getae) Gutian Kassite 
 Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite ⇔ 𓆼 𓃭 𓈉 ?  
+[[Goth]] Gaul, Gal Bangladesh "land of BenGal" 𓊌 ≈ 𓈇 𓇾 𓈋 𓈉
 Shirkan Schurken Syrian  
 𓌙 Tan Don Danes -tian  
 𓀘 Deutscher 𓂧𓈙𓂋𓅱𓏯 (red/blood) Dutch þeudō توده tōda total toutes 𒌅𒍖𒍣𒅖? strong? [[tat]]=>[[do]]  

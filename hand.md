@@ -89,3 +89,12 @@ PIE *ǵʰós-to- “hand”
 # ǵʰós-to ⇔ •to-gos dast ?
 
 𓍛 Kahn ካህን כֹּהֵן kōhḗn Cohenᵗ 𐎋𐎅𐎐 khn ϩⲟⲛⲧ hontʳ 𓊹 𓍛 •ḥm-ntr 𒂗 ENᵗ ᴴENᵗ •[[hand]] "priest"
+
+
+# hide @ hand
+𓇋 𓏠 𓈖 | secret, conceal, hidden, hide | 𐌲𐌰𐌿𐌼𐌾𐌰𐌽 gaumjan gaumijaną Turkish gömmek  העלים he'elím
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
+𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ  
+𓇋 𓏠 𓈖 𓅆 | Amun |  
+
