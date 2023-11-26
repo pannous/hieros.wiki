@@ -1,5 +1,7 @@
 DO NOT COPY ANY SIGNS OUTSIDE THIS FILE! they will be just a bunch of 𜓥𜓥𜓥𜓥 !  
 
+Words and phrases here are written left to right (inverse LTR on stamp/seal images!)
+
 Since the symbol of harappan traders as used on seals was the Indian buffalo, and we know the name of the Indus Civilization was 
 𒈨𒈛𒄩𒆠 Meluhha, Meluḫḫa or Melukhkha (Sumerian Me-luḫ-ḫa KI / Me-luḫ-ku KUR), 
 We may tentatively associate these words via
@@ -35,6 +37,49 @@ There is a very limited set of ligatures,
 only a few abstract signs are heavily altered, indicating a very limited set of abstract phonemes among:  
 About 100 clear clusters ± some more or less identifications! => syllabary ?  
 
+# Transcriptive / Notational
+We follow Steve [[Bontas]] arguments that Harappan is likely a mixture of transcriptive and notational writing.
+As a contrieved example: "04/03/2022 rec. from M. Vahia Rs. 8000 for 4 oz. silver tokens"
+
+# Fields
+Transcriptive and notational elements can be grouped into patterned 'fields':
+P Field preamble 𜰦𜠋 𜱉𜡞  DEVA(ti) 𒀭 𓇼 𓇽 #dwa
+M Field middle metrics   𜯲𜯽𜦽  𜙊𜙗𜙕𜙡𜙭𜙊𜝪𜙊𜠜 𜬙𜡡
+C Field complex center 𜜢𜪕  𜚭𜤾𜨫 𜛗 𜦽
+T Field terminal 𜭒 𜣖 IS 
+
+𜗡 𜣎
+
+Trying to do analysis befor dissecting these 'fields' can yield unhelpful statistics.
+
+# Patterned vs Complex:
+Patterned: Are resolvable into several canonical sign fields,
+Complex: Are not resolvable into repetitive sign fields; signs are distributed far more randomly.
+
+## Metrics M Field
+
+### 7 ‘weights’
+𜙊 𜙗 𜙕 𜙡 𜙭 𜙊𜝪 𜙊𜠜  2ˣ ?
+
+### O Subfield
+𜯲 𜯽 𜦽
+
+### meter
+𜬙 𜡡 ma-tra
+
+𜫭 𜬜 𜫱 𜫵 𜮥 𜫭𜠜 𜫭𜡡 …
+𜭒 𜭨 𜭮 𜭽 𜮃 𜮆
+
+### 𜙊 numerics
+𜙊𜡡
+𜙊𜡩
+𜙊𜠰
+…
+𜙊 𜜢 peysḱ ≈ peso ≈ psi ψ :
+𜜢 ≈ 𜜷 pala “staff/weight”
+
+
+
 # Gunu
 
 # internal [[gunu]] as in [[Proto-Sumerian]]
@@ -51,6 +96,11 @@ About 100 clear clusters ± some more or less identifications! => syllabary ?
 𜘺 𜘹  
 𜛍 𜛗 see external gunu  
 𜫭 ≈ 𜬜 ≈ 𜬬 ? itself ligature modifier(s)  
+
+# mirror reflections
+𜦽 𜧟
+𜧀 𜧢
+𜣎  𜗡 𜗪 𜣕
 
 # Ligatures
 
@@ -128,6 +178,7 @@ Cypriotic series: 𒾫 	𒾬 	𒾭 	𒾮 	𒾯 𒾪
 𜦮 •kappa only abstract, heavily modified  
 𜦹 𜧁 𜧇 𜧑 𜧞 𜧐 =>  
 
+𜰦 DEVA 𒀭 𓇼 𓇽 #dwa
 𜰦 kar pops up occasionally but may be a concrete ligature  
 𜰦 𜗃 𜮠 𜮢 𜮧 𜰫 ≈ 𜰽 𜗃 •car •course 𜮠 𜮢 carpe grab kaʳ 𓂓 𜮧 ? vs 𜮥  
 
@@ -166,10 +217,11 @@ Men ligatured:
 𜖮 𜖯 𜖱 𜕇 𜖳 𜖵 𜖷 𜖸 𜖿 𜗀 𜗃 𜗇 𜗈 𜗉 𜗋 𜗞 𜗚 𜗕 𜗖 𜗘 𜗝 …  
 𜗟  gurt  
 𜗠 𜗡 𜗢 𜗪 𜗫 𜑾 𜑼 𜑹 B/P “bow” @ Indus (single + double with man!) p variant see pan 𒉼 𜗪 𜗫  
+𜗠 𜗡 𜗢 𜗪 𜗫 dhana 𓌙 𓀂 𓀁 𓀜 𓀝 tan
 𜗶 𜗷 shield? 𐛧 𐙇 𐘾 KA 𓇳 çara  𐤈 > 𐀤 Θ Ѳ ѳ Ⱚ 𐤕 ተ 𓏴 Thita theta THA TA T  
 𜗶 𜗷 shield? 𐛧 𐙇𐘾 <> 𜏏	to 𜏧 	ti 𜏂 ta 𜏝	tu  ⲑⲩⲣⲱⲛ thurōn تُرْس turs دِرع dirʿ "shield"
 𜗬 !? 𜦫 𜦬 𜦭 𜦮 demonic  
-𜗭 𜗮 𜗱 𜗲 𜗳 𜗴 libation?  
+𜗭 𜗮 𜗱 𜗲 𜗳 𜗴 libation? man
 𜗛 𜗜 most abstract man looks like 𐘒 MI! 𓏠 𓈖 𓃒 herder?  
 𜗀 bow man ligature ⇔ 𒉼 bow  
 𜗪 double bow 𜑹 𜑺 ?  
@@ -226,22 +278,26 @@ Animals:
 We don't have number tablets yet, so higher numbers could be any base  
 𓎆 𜠹 𜠺 𜠻 𜠼  egyptian tens? ( decimals also Elamite )  
 𜡂 𜡃 𜡄 𜡅 𜡆 𜡍 𜡎 𜡏 𜡐 𜡑 𜡒 𜡓 𜡔 …  
-𜡚 𜡛  
-𜡜 𜡝 𜡞 𜡟 𜡠  
-𜡡 𜡢 𜡣 𜡤  
 𜡸 𜡹 𜡺 𜡻  
+𜡚 𜡛  
+𜠜 𜡜 𜡝 𜡞 𜡟 𜡠  
+𜡡 𜡢 𜡣 𜡤  
 𜡳 𜡴 𜡵 𜡶 𜡷  
 𜡮 𜡯 𜡰 𜡱 𜡲  ⇔ 𔖸 𔖹 𔖸𔖱  
 𜡥 𜡦 𜡧 𜡨 3ʳᵈ  
-𜡩 𜡪 𜡫 𜡬 𜡭 4  
-𜡋 8  
+𜠥 𜠦 𜠧 𜠨 𜠩 𜠪 ≈ 𓏽 4
+𜡩 𜡪 𜡫 𜡬 𜡭 𜠫 𜠬 𜠭 𜠮 5 
+𜠯 𜠰 𜠱 𜠲  ≈ 𓏿 
+𜠳 𜠴 𜠵  ≈ 𓐀 
+𜠶 ≈ 𓐁 𜠷 𜠸
+𜡋 8 
 𜡊 9  
 𜡇 𜡈 𜡉 3*4 dozens!  
 𜡕 𜡖 𜡗 4*4 = 16 𜡙 special (religios) purport?  
 𜡘 7+3 wtf ;)  
 𜡼 𜡽 𜡾  
 
-𜢄 𜢅 𜢊 moon and time 𓇹 𓇺 𓆳 𓆵 𓆶 𓆴 𓆳 𜑾 𜑽 𜑿  
+𜢄 𜢅 𜢊 moon and time 𓇹 𓇺 𓆳 𓆵 𓆶 𓆴 𓆳 𜑾 𜑽 𜑿  raj(an) vs 𓎫 luna
 𜑽 "bow" in 𜗠  
 𜣎 "bow" in 𜗡 𜗢 𜗣 𜗤 𜗥 𜗦 𜗧 𜗨 𜗩 𜗪 𜗫  
 𜣉 𜣍 “bow”  
@@ -429,7 +485,8 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 𜯐 𜯑 𜯒 𜯓 𜯔 𜯕 𜯖 𜯗 𜯘 𜯙 𜯚 𜯛  
 𜯜 𜯝 𜯞 𜯟 𜯠 𜯡 𜯢 𜯣  
 𜯤 𜯥 𜯦 𜯧 𜯨 𜯩 𜯪 𜯫 𜯬 𜯭 𜯮 𜯯  
-𜯰 𜯱 𜯲 𜯳 𜯴 𜯵 𜯶 𜯷 𜯸 𜯹 𜯺 𜯻 𜯼 𜯽 𜯾 𜯿 𜰀 𜰁 𜰂  
+𜯰 𜯱 
+𜯲 𜯳 𜯴 𜯵 𜯶 𜯷 𜯸 𜯹 𜯺 𜯻 𜯼 𜯽 𜯾 𜯿 𜰀 𜰁 𜰂  
 𜰃 𜰄 𜰅 𜰆 𜰇 𜰈 𜰉 𜰊 𜰋 𜰌 𜰍 𜰎 𜰏 𜰐 𜰑 𜰒 𜰓 𜰔 𜰕 𜰖 𜰗 𜰘 𜰙 𜰚 𜰛 𜰜 𜰝 𜰞 𜰟  
 𜰠 𜰡 𜰢 𜰣 𜰤 𜰥 𜰦 𜰧 𜰨 𜰩 𜰪 𜰫  
 𜰬 𜰭 𜰮 𜰯 𜰰 𜰱 𜰲 𜰳 𜰴 𜰵 𜰶 𜰷 𜰸 𜰹 𜰺 𜰻 𜰼 𜰽 𜰾 𜰿 𜱀 𜱁 𜱂 𜱃  
