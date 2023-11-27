@@ -1,1 +1,0 @@
-[[gyne]] => [[genesis]]  gate  

@@ -1,1 +1,0 @@
-../fix-wiki.sh

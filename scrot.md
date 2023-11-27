@@ -1,1 +1,0 @@
-[𓄡](𓄡) scrotum / ciki @ Hausa  

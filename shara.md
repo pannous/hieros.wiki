@@ -1,1 +1,0 @@
-[[𓇳]] Sahara Sahra Shara Sara Samsun Sandra Sam Sun  

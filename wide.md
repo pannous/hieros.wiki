@@ -1,8 +1,0 @@
-𒄫 piš ⇔ 𒄩 peš "wide" 𒊻𒋢 ᵖus-su 𒈾𒉺𒋗 	na-pa-šu ! 𒁄𒄭𒅖 • (palḫis) broad, flat, wide  
-
-𒁄𒄭𒅖 • (palḫis) broad, flat, wide
-
-𓋴 𓐍 𓎸 𓏛 | wide | scope √pot
-𓋴 𓐍 𓎺 𓏛 | wide | sacanika  šadanika @ Elamite √Kanne
-
-
