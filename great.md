@@ -1,0 +1,73 @@
+great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™  
+
+गुरु guru "great, grave" 𜕀 guru 𒅍 guru₃ 𜕟 grieve (according Upanishad) ⇔ agade  
+
+𒆸 gur₄ girth 𒉆𒆸 thickness
+
+𒆸;𒅗;𒉌	gur4;gur14;gur1₃ grave, great "thick; big"	#ebû;rabû;kabru  
+
+[Adjectives](Adjectives) via suffix **-dy** gaudy 𒃲𒁲 galdi [[great]](ly) #tizqāru •qāru.tiz  
+
+𒍢 •Ǵ in 𒍢𒊏𒀀𒋾 żi-ra-a-ti great 𓋴 𓂋 𓃱 ǧravit •ğrabit 𓐍 𓊪 𓈙 𓄗 •krapus  
+
+[𓈎](𓈎)𓄿𓅱[𓀠](𓀠)  
+[𓅨](𓅨)  
+𓋴𓂋[𓃱](𓃱)  
+
+𒄊 GÌR™ 𒀴 ᵍÌR mighty 𒀴 ≈ 𒈮 ≈ 𓍊 
+
+𒄈 GÍR ⇔ 𒄉 "greatly"
+
+
+𒋛𒂡𒋾 si-hir-ti 𓋴𓂋𓃱 "extend"  
+
+𒍢𒅕𒊒 żi-ir-ru™ great "mighty"  
+
+
+
+[[𓄊]]𓋴𓂋𓂡   ⇔ [[Kraft]]  
+خ ي ر	ḵ-y-r	kyrie:great,good ⇔ 𓄣 heart gırd@zazaki  
+𓐍 𓊪 𓈙 𓄗 •krapus : Kraft > *kret- “strong, powerful”  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu) [[α]]!  
+𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | [[Kraft]] ⇔ great?  
+𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | constellation of the Great Bear | al-ʾakbar < كَبِير kabīr כַּבִּיר  
+
+[[𒃲]] gal 𒆗𒂵 kal-ga great  
+
+# gero ⇔ [[great]]
+хераб χerab "old", great of age  
+γηραιός gero кәрі kärı ծեր cer garry карт qart qa-ra@Elamite ⇔  كَبير kabīr  
+Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  
+𓈖𓐍𓐍 | old | ngũru √kũrũ kulukulu @ Bantu  
+旧 giū gau6  jiou4 ⇔ [[year]]ed  
+
+
+
+# galore ⇔ [[gero]]
+𒋀𒎌𒅀   𒃲𒎌  
+ŠEŠ.MEŠ-ia GAL.MEŠ  
+my elder brothers  
+哥 古老 gē gǔlǎo  
+
+𓐍 𓈖 𓏛 𓄤 | good | grand गन्ध gandhá beauty  
+
+𓋬 𓄥 | grand total | Summe  
+𓇼 𓄥 | grand total |  
+
+𓅨 𓂋 very (much, big …) < Phrat 𓅨 𓂋 𓈘 𓈇 𓏤 פְּרָת P'rát ⇔ [[great]]  
+𓄲 𓂋 𓂻 𓅨 𓂋 𓈘 𓈇 𓏤 | River Euphrates | …  𒀀𒇉𒌓𒄒𒉣 Purattu  𒌑𒅁𒊏𒌅𒅖 ú-ip-ra-tu-iš  
+
+𒀀𒇉𒌓𒄒 𒉣  
+
+# grand •ğrabit
+𒊐 rap راد râd "generous"  
+
+
+# turm vs tiny
+𒌉 TUR तरुण taruṇ / tinir tiny, young  
+𒌉 TUR צָעִיר tsa'ir *ṣaɣir- "small, young”  
+𒌉 TUR > 𒌉 ṣeḫrum “small, young” صَغِير ṣaḡīr vs 𓋴𓂋𓃱 SIR [[𒁍]] ṣir [[𒈲]] [[great]]  
+
+
+𒀝𒁀𒀀 ag-ba-a gebat "command" ⇔ Allahu akbar (mighty)?  
+
+abigal  [FUNCTIONARY]  𒀀𒁉𒃲;𒀀𒉈𒀀𒃲;𒀀𒁉𒅅;𒀉𒁉𒅅  a-bi-gal ;  a-bi2-a-gal ;  a-bi-ĝal2 ;  a2-bi-ĝal2  "person associated with funerals" #qabbiru  #abigallu •Abbe!  

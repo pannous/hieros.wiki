@@ -1,0 +1,1 @@
+𐁀𐀳𐀫	ˢa-te-ro έτερος cetera [[other]] ϩⲓⲑⲟⲩⲱ⳼ [[next]]

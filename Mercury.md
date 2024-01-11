@@ -1,0 +1,68 @@
+☿ her.máš 𒈧 Hermes 
+
+𒉺𒁽𒂊𒄀 maškimegiʳ	messenger 
+
+𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 [[𓌝]] ma.rukub 𒈥𒁍𒁕	mar-gid₂da, 𒄑𒈥 mar.ĝeš  ⇔ Mercury  
+
+𓃭 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 󳈑 ≈ 𒇽𒊩𒁉𒋙𒌦 "messenger" ( 𒁉 ⋍ 𒑙 𓃀𓃀 Boten )
+
+𒀭♀  
+≠  
+𒀭☿ 𒀭𒀝 Mercury 𒂗𒆠 [[Nabu]]ry  
+≠  
+𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars  
+
+𒀭𒀝 Nabu (a god)  
+𒈾𒀊𒅕 napir "god" in [[Elamite]]  
+𒈾𒉈𒅁  
+
+Mercury @ [[Mehrgarh]]  
+
+𓄟 [[Moses]] Messiah [cosmic](cosmos) [Messengers](Ba) <> [Hermes](Mercury) ? 
+
+[[𒂇]] MIR in 𒀀𒂇 a-mir emir emissar "messenger" <> Merkur 
+
+☿ ≈ 𒁮 in 𒁮𒃼	damʳgar₃ da'mercar merchant , trader !
+
+# ♀ & ☿
+𓃀 𓈖 𓅣 | 𓈖 𓃀 [[Nabu]] 𒀭𒀝 [[Venus]] [[reverse]] complement pair !  
+
+
+As other Mercury deifications, Nabu was the god of literacy, rational arts, scribes, and wisdom. "prophet" secondary?  
+
+# Mercury ≈ Spicary
+𒀯𓎼𓅱 MUL.GUR Mercury  ≈ SUB.GUR 𓇼𓎼𓅱 ≈ 𓋴 𓃀 𓎼 𓅱 "Mercury"  
+
+𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite!  
+𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾𒎕    napir "moon" / "god"  𒀭𒌗  𓇺  
+𓎟 ≈ 𓇳  @ 𜎂𜎯𜏳𜒋𜎊         Napirriša "Great God" 𒀭𒌓  
+𓋞 ≈ ☿  𒀭𒀝 Nabûᵏ "Mercury"  •Ñabuᵏ ≈ •Ǧabuᵍ : ?  
+𓇼 ≈ ☿  𓋴 𓃀 𓎼 𓅱 "Mercury" ≈ 𓋴 𓃀 𓇼 𓏤 "star" ⇔ Shabtai = Saturn  
+
+The two inner Planets are distinguished from the three outer Planets which are called ᵗhorus….  
+
+𓋴 𓃀 𓎼 𓅱 | Mercury | #sbg.w ⇔ “Ibis” Thot and/or Seth !?  
+𓋴 𓅱 𓎼 𓄿 | Mercury | #swgȝ "Schwanker" because of unsteady movement ⇔ quicksilver  
+𓇓 𓅱 𓏏 𓏮 𓁣 | Seth | •Šwrty / Šwnty  ⇔ [[swine]] ⇔ Mercury  
+
+
+The name of Mercury, sbg.w, and due to phonetic developments later also swgȝ, is of totally unknown meaning. There is a possible connection of this name with biblical Hebrew sekwi in Job 38, 36 where the word is used in parallelism with “Ibis” in connection with wisdom, and thus is likely to have a relation to the Egyptian god Thot (probably also present in phonetic rendering in this passage), who is the counterpart of Greek Hermes and Latin Mercury (Pope, 1973, p. 302; von Lieven, 1999, p. 125, note 261). An individual note in one subtype of images of this form, especially from the Ramesside Period, should also be mentioned. It is given for Mercury and says, “Seth in the evening twilight, a god in the morning twilight” (Neugebauer & Parker, 1969, p. 180). This implies that the identity of Mercury as an evening and morning star was recognized, even though he was evaluated somewhat differently from a religious perspective, depending on his phase.  
+
+Overall, all three outer planets are linked to different forms of the falcon-headed god Horus, especially connected with royalty. Venus is linked with his father Osiris, and Mercury with Seth, the brother, enemy, and killer of Osiris, who killed him. Given also that the Sun and Moon are masculine in Egyptian conception, this means that the moving celestial bodies are conceived exclusively as male entities in Ancient Egypt, quite in contrast to many other ancient cultures.  
+
+The epithets of the planets do not contain anything that gives essential and permanent characteristics for any single planet; they would be possible for any of them at certain times. Rather, they are indications of actual stages at specific moments. For reasons which cannot exactly be explained, such a depiction with ephemeral captions became codified as the classical sky image in Egypt for a very long time.  
+
+
+
+𓃀 𓈖 𓅣 Venus ≈ [[phoenix]]  
+Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ •ⲓⲛⲥⲓⲛⲓ ⋍ venucin ⇔ wankel schwank : Mercury  
+
+כּוֹכַב חַמָּה‎ (kokháv khamá)  
+
+
+𒇽𒀀𒆥 LÚ.A-KIN messenger
+𒇽𒀀𒆥 MU-KIN  მაცნე macne manzo masinja messenger
+𒇽𒀀𒆥 MU.LÚ.A-KIN מַלְאָךְ mal'akhᵒⁿ < mercury
+𒇽𒀀𒆥 LÚ AⁿKIN > angel
+
+𒉺𒁽  maškim 

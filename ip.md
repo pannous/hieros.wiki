@@ -1,0 +1,1 @@
+[[𒅁]] ib≈ip in [[Elamite]]

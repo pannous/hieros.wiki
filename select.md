@@ -1,0 +1,16 @@
+# auslese auslege select
+ušalqû 𒌑𒊩𒄣𒌋 ú-šal'qu-u ausleǧe
+ušalqû 𒌑𒊩𒆪𒌋 
+ileqqû 𒄿leq𒆪𒌑
+alqâ 𒀠𒋡𒀀 elect
+alqâšši 𒀠𒋡𒀸𒅆
+ilqâššu 𒀧𒋡𒀸𒋙
+ilqû 𒀧𒆪𒌋,𒀧𒆪𒌑
+ilqûni 𒀧𒆪𒌋𒉌,𒀧𒆪𒌑𒉌
+alqâššu 𒀠𒋡𒀸𒋙
+alqâššunūti 𒀠𒋡𒀸𒋙𒉡𒋾
+leqê 𒋾𒂊
+leqe 𒇷𒂊𒄀,𒇷𒄀
+leqi 𒇷𒂊𒆠
+
+# (Wein) Lese lyse 

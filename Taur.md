@@ -1,0 +1,161 @@
+𒋫 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 𒋫 [[Taur]]/[[cattle]] [[𒄞]] gudeal [[cow]]® үгеҙ ügeð  𓃖 𓃕  
+
+𔑼 𔒁 𔒃 𔑺 𔑾 𔒀 𔑻 Vieh 𔑿 Muh 𓏠 𓈖 𓃒  
+
+# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]]
+
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
+
+[[𒋫]] [[𒀫]] ZUR < Taur 𓃒 𒆳𒀫𒊑  KUR.ṣur-ri Tyre ⇔ Stier  
+
+Tier  𓂧 𓂋 𓄛 “Beast” ⇔ bos 𓃾  
+
+𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier [[Tier]] [[herd]]®  
+
+[[☽]] տարի tari 𒋫 [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
+
+
+Taur:  
+Proto-Indo-European *táwros “bull, ox”  
+Proto-Semitic       *ṯawr >  
+
+Taur 𐎘𐎗 ṯr 𐩻𐩥𐩧 ṯwr תורא tawrā ثَوْر ṯawr ሶር sor  שׁוֹר šor 𒋗𒌑𒊒 šūrum  
+𒄞[[𒌉]] GU4.TUR Getier šu-lum تاول tāvel ثور ṯōr שׁוֹר šor ⇔ Stier  
+
+Kartvelian ხარი xari  
+
+Taurᵘˢ Pan-Eurasian wanderword and mega root (Stier Torrero Minotaur, ...)  
+[[𒋫]] [[𓄀]] [[𓃒]] [[𓃓]] [[𓃽]] [[𓃾]] ... [𓌻](𓌻)  [[Turk]] [[Oxus]] [[8]]  
+[[Tier]] Tail 𓄢 𓄜 𓄛 < tear Track drag  
+𓈋 dual [[𓏏]]𓏏 dvał duo dos 2 多 🌙 dale Tal valley  
+𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 [[Taur]]/[[cattle]] [[𒄞]] gudeal үгеҙ ügeð  
+𓏏 [[Teil]] 𐌲𐌰𐌳𐌰𐌹𐌻𐌾𐌰𐌽 geteilt [[Çatalhöyük]] çatal "fork" [[cut]]  
+
+[[𓇼]] tauraro stern ⇔ Stier taur 𓃾  
+
+Interestingly but unsurprisingly, Egyptian has the longest roots:  
+
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > ta phallus > al phallus > alpu bull बैल bail віл  
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > team-pair  
+𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  Tapaïn > boyinturuq boyunduruk  
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > [par](bull)  
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Taper :  
+[[𓄋]] ⲧⲁⲡ > corn > horn 𓎛𓆰𓈖[[𓄏]]𓏤 horn  ቀርን  qarn ≠ 𓄋 ⲧⲁⲡ  
+
+𒋭 ţābu 𒋫𒁍 ṭa-bu top  “good, sweet”  
+
+𒋫𒁉𒄷 	ta-bi-ḫu  butcher  
+
+
+Feminine form of Taur:  
+ⵜⴰⴼⵓⵏⴰⵙⵜ tafunast ⇔ Tapir  
+Hebrew: תורתא f (tōrtā, tōrto) Taur+ta  
+Syriac: ܬܘܪܬܐ f (tōrtā, tōrto)  
+
+Secondary:  
+𐂤		65700	𐂤	 TURO2 cheese 𐀶𐁊 tu-ryo @ Taur  
+
+
+𓋴 𓌳 𓄿 𓅓 𓃒 | wild bull | 𒄞𒌉 šulum  ⇔ Sturm / storm  
+𓋴 𓌳 𓃒 | wild bull | Stier [[𓂹]]  
+𓋴 𓌳 𓃒 | wild bull | ሶር sor 𒋗𒌑𒊒 šūru < taur  
+𓋴 𓌳 𓃒 | wild bull | #sMA 'Sumerer'  
+𓋴 𓌳 𓃒 | wild bull | 𒀭[[𒀫]]𒌓  
+𓋴 𓌳 𓃒 | wild bull | sonni sõnn@Uralic ☉☀☼🌞 ⇔ 𓇼𓇶𓇳 Rind  
+𓋴 𓌳 𓃒 | wild bull | ষণ্ড śônḍ (𓌳 new 牛 牜⺧ niú ) centaur  
+𓋴 𓌳 𓃒 | wild bull | گاو نر gâv-e nar  
+
+𒋻 qud ≈ CUT 𒀫𒋻 castrate 𒋻 ˢṭar sterilize @ Stier [[taur]] 𒋻 ṭar  
+
+
+𓌻 dear ≠ 𓌸 (ami)care  
+
+𓁹 𓂋 𓅱 𓏛 𓏥 | cattle-tax | Steuer < Stier/stier/stare! 𓁹  skattur > cattle !  
+𓁹 𓂋 𓅱 𓏛 𓏥 | cattle-tax | հարկ hark <  տուրք turkʿ Taur.que > tax टैक्स ṭaiks  តាក់ tak  
+
+
+𓈘 𓈇 𓃒 𓏥 | bulls | 𓈘 Tauri  
+𓏏 𓉐 𓃒 𓏥 | stalled cattle | Taur ⋍ Tor [[𓉐]]  
+𓇬 𓈋 𓃒 𓏥 | short-horned cattle | centaur?  
+
+
+𓎛 𓏏 𓂋 𓃒 Ox-[[Taur]] √tear/track/drag  
+𓎛 𓏏 𓂋 𓃒 | yoke (of oxen) | моюнтурук moyunturuq  𓏠𓈖𓏏𓃒𓏪  moyun™ “Muh𓏥” [[track]]  
+𓎛 𓏏 𓂋 𓃒 | yoke (of oxen) | boyinturuq boyunduruk  𓊪𓇋𓅱𓃒! bo𓏥-[[drag]]  
+
+
+𓍿 𓈖 𓏏 𓏏 𓃒 𓏥 | sacred cattle | sainttaur  
+
+Taur = 𓏏 + 𓃒 Auer UR Oxe 𐌰𐌿𐌷𐍃𐌰 m (auhsa) 𐰈𐰛𐰈𐰕 𐰈𐰛𐰈z /öküz/ ökör  
+
+
+Unusual consistent reading 𓌻 AmaTa ?  
+𓌻 𓂋 𓄈 𓏏 𓆱 | throat |  
+𓌻 𓂋 𓇋 𓇋 | fighting bull | Mauri / Tauris!  
+𓌻 𓂋 𓇋 𓇋 𓂸 𓃓 | fighting bull | ⇔ Marduk 𒀭[[𒀫]]𒌓  
+𓌻 𓂋 𓂺 𓃓 | fighting bull |  
+𓌻 𓂋 𓂋 𓏏 𓉕 𓉐 | street, avenue (of statues) | matarroad > maur-road  Tret ⇔ track  
+
+
+𓈞 𓏏 𓄰 | womb, vulva, uterus | gastēro@Stier,guest ☑ ++++++  
+𓈞 𓏏 𓃒 | womb, uterus | uterus@Taurus! ++++ husterā < gastēro > hysteria?  
+𓈞 𓏏 𓄰 | womb, uterus | uterus@Taurus! ++++  garbha-sthāna  
+𓈞 𓏏 𓄰 | cow | gastēro@Stier ⇔ gudea  
+𓈞 𓏏 𓄰 | cow | [[cattle]]  
+
+
+𓐍 𓆼 𓄿 𓅱 𓏏 𓄛 | hide (of animal) | ⇔ der card  
+
+ⲧⲱⲣϣ tōrš either unrelated to taurus, or 𓄟 needs examiniation, yielding •taumrus?  
+ⲧⲱⲣϣ tōrš     𓏏 𓄟 𓋴 𓏞 𓏜    red  
+ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
+ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑  
+
+# [[cheese]]
+τυρί tyrí τυρός turós 𐀶-𐀫	tu-ro	Mycenaean: 𐀶𐁊 tu-ryo 𐂤 sīrs  
+
+Taur ⇔ Bauer > bull  
+bull פר par ⇔ [[𒀫]] BURU: bull-calf  
+bull बैल bail boi  
+bull бугъа buġa > оҕус ᵇoğus ᵇochse ox  
+bull бугъа buġa býk бик bik ביק bik בוהײַ buhay (Yiddish)  
+bull Bummal ᵇannimal ?? <?> 𐌁𐌖𐌌 bum banteng  
+bull bovulo ⇔ buffalo  
+bull βοῦς boûs bos böse  
+bull ⇔ [[cow]] គោបា koo baa  
+
+
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox | Tapir > ταῦρος  => 𒋫 Taur vs Bauer 𒁍 púʳ par פר [[bull]]  
+
+[[𒋫]] [[ⲁ]] ⋍ [[𐌳]] dha ALTA al𐌸a ≠ alpha pha [[α]] [[𒁍]]  
+
+1000 𓆼 Kilo Cow Ϧ 1000 Taursend 1000 אלפא ’alpā’  1000  𒇷𒈬 li-mu 𒇻 Lamm  
+
+
+
+[𓃾](𓃾) [α](alpha) al’phai : das Alp Vieh  
+𓃾 [[α]] al’phais : bos (buffallo)  
+𓃾 α al’phal : the bull [[𒄞]] alpu α [[𓂸]][[𓂹]]  
+𓃾 α > [[𒀖]] AP 𓐑𓊪𓃒 ‘Apis’  
+alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]  
+
+𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  
+公牛 (zh) (gōngniú)  
+
+⇔  σαῦρος saûros “lizard, reptile” •beast  
+
+𒁲𒋫𒉡 	di-ta-nu  
+𒁲𒋫𒉡 	bison  
+
+𒁕𒁕𒊒 	da-da-ru •the Taurus  
+𒁕𒁕𒊒 	(a foetid plant, phps.) centaury  
+
+𒌅𒊏𒄷 	tu-ra-ḫu  
+𒌅𒊏𒄷 	mountain goat, wild goat  
+
+𒊭𒄷𒀀𒉿 	ša-ḫu a-pi  
+𒊭𒄷𒀀𒉿 	wild boar  
+
+
+𒀭𒋫 AN-TA ἀνώτερος anṓteros "upper" ⇔ [[Taur]]ᵒˢ  ( 𒀭 AN ἀνώ )

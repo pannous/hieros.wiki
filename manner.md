@@ -1,0 +1,10 @@
+see [[ment]]  
+
+manner = how something is handled ( [[manu]] )
+
+𐀺𐀿		wo-zo	Fόρζων		working
+𐀺𐀿𐀕𐀙	wo-zo-me-na	Fορζομένα		being worked/well-made
+𐀺𐀿𐀕𐀜	wo-zo-me-no	Fορζομένα		being worked/well-made
+
+
+𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  

@@ -1,0 +1,34 @@
+[[𒌋]] ve[[et]] ו את [[𓍢]]  
+
+𓎛𓈖𓂝 #hna ḫna con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with 
+
+AD5 𒌑𒄉 add & v'et with  
+
+𐀃-𐀅	 		o-da	 				with, et & ( vs 𐀃-𐀄 ohne )  
+𐀃-𐀅-𐁌-𐀲	o-da-twe-ta		with [[tooth]]  
+𐀃-𐀅-𐀃	o-da-o and also, with, too  
+𐀃-𐀅-𐁀	o-da-a and/oder ⇔ weder 𐀃-𐀄-𐀤	o-u-qe		neither  
+
+In Egyptian only the 'reflection' of with is attested:  
+
+𓅓 [[mit]] | tom to'im 𓅓  [[con]] 𓎛 𓈖 𓂝  
+
+
+# wit
+𐀞-𐀿	pa-zo	wise sage ⇔ 𓊪 𓏏 𓂋 photor > video *weyd- see, behold  wit գիւտ giwt [[ge]]wit विद्या vidyā́ वेद्या vedyā́ Veda  
+vīsus vision wissen  
+>>: >> ἀΐδηλος  εἴδωλον eídōlon ἴδρις ídris ἰδέᾱ idéā idea  
+
+𔑀 #cum with  
+𔐿 #sub/infra below  
+
+ⲑⲱq , ⲑⲟϩ , ⲑⲉϧ	 mix, stir…
+ ⲉ-	 mix with
+ ⲛⲉⲙ- 	 mix with
+ ϧⲉⲛ-	 mix with (agent)
+
+𒂵𒁕 ga-da gada #qadum √gift given "with" 
+
+𒀉
+
+𒀉𒃩 ʷid-dan with? "belonging"

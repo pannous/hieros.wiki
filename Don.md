@@ -1,0 +1,78 @@
+[[𓂡]] [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦   vs tend  
+
+𓂞 𐀇𐀈𐀯	di-do-si δίδονσι > δίδω dedicated donation dosis
+
+𓂧 𓅱 𓂡 √[[don]] (give, place) > [[do]]  
+
+天 𐀪 tiān theon deon don 𐀪 大 𐂀 人  𒀭 Dingir ≈ Tingir 天 tiān  
+
+da-/ta- (to take) [IE *dó- (to give, to take, to exchange), CA *da- (to give)] 𓂧 𓅱 𓂡 / 𓂞 !!!  
+
+𒁺𒉌𒄴;𒁺𒉌𒄩;𒁺𒈾𒀸;𒁺𒈾𒋡;𒇷;𒇷𒄴;𒇷𒅅 duna-; duni-; du-ni-h; du-ni-ha; du-na-áš; du-na-qa don	"give"  
+𒁺𒈠;𒁺𒈠𒅖 take 	duma; du-ma; du-ma-iš	⇔ don @ Elamite  
+
+# donations  
+𒁺𒌦 𒄣 DU-UN-KU Dank "favour"  
+
+[[𓂜]] [[𓈖]]  
+
+# Don [[𓈖]]  
+𒆗 ≈ 𒄑𒀀 Gishamu ≈ Kishon :  
+𒆗 DAN DON 𐦊 strong •strohm drome  
+
+𒌦 ≈ 𒆗𒉣 DAN.NUN •Dänen [[don]] “strongmen” 
+
+𓇮 𓏙 𓏏𓏏 𒁷 DON (give) 𓂞 dual  
+
+𒀭𒂗 ᴰen Don “lord” e.g. 𒀭𒂗𒆠 ᴰen-ki “Enki”  
+
+𓎟 𓀭 𓏏 𓍃 𓅓 | Lord-of-All | Al domaine ultimo  
+
+𓍿 𓈖 𓇋 𓀘 | old man | ⇔ don senior consul  
+𓏏 𓈖 𓇋 𓀘 old age, tenor > senior  
+
+DON => dean dekan / DEEM / DOOM / DOM 𐁄	DWO  
+𒁲𒉡 	di-nu  
+𒁲𒉡 	decision, legal deeming  
+
+𒁕𒄿𒉡 da.i.nu  
+𒁲 𒂗 di.en  deen  
+
+Don < दरिया dariyān > [[Rhein]]  
+Don = PIE Water God @Damaskus?  
+Donau Don.Venus Danube [[𓋞]][[𓋟]] Don.Ister ♀ 𖧂 POON pons?  
+Dniester Don.Ister ♀  
+Donez Don.Assur Don.[[𓃘]][[𓃗]] 𓊃𓊃𓅓𓃗 **Ass Madiyan**@Pahlavi  
+Dnieper [[𓃯]] დინება dinɛbɑ current Don.Jupiter Don.[[𓃗]] Don.Ypr Дняпро  
+Jordan (Old Don)  
+…  
+
+Ingulz : Anglo-Saxon homeland  
+
+𓂜𓈖 denial Donau/Nile 2*Nein  
+
+[[𓋹]] 𓈖 𓐍 dangle/danken ϫⲓⲛϣⲉⲡϩⲙⲟⲧ m. thanksgiving  
+
+
+𒁲𒉡𒃵𒊒 	di-nu di-nu gam-ru  
+𒁲𒉡𒃵𒊒 	completed case << 𒃵𒊒 [[com]] ++  
+
+𒁲𒉡𒁕𒉡 	di-nu da-nu •[[don]]  
+𒁲𒉡𒁕𒉡 	to pass verdict  
+
+𒄿𒁷𒉡 	ᶜi-tin-nuᵗ سازنده sâzande  <<?>> строител҄ь stroitelʹĭ  (telʹĭ ⋍ DON give)  
+𒄿𒁷𒉡 	builder בַּנַּאי banai Bauner [[bau]] 𒁷  
+
+
+tangār 𒁮𒃼 tamkārum 𒌓𒅗𒊒 	tam-ka-ru | merchant | تاجر tāgir  
+
+𓇓 𓏏 𓈖 sultan < šartan < [[shar]][[don]] < [[zar]][[don]] ⇔ 𐌸𐌹𐌿𐌳𐌰𐌽 þiudan  
+
+𓏎 𓈖 მოიტანს mɔitˀɑns 𐌼𐌰𐌹𐌸𐌼𐍃 mizdan @ Goth (Mitgift) mit.don ⇔ [[mission]]  
+
+
+
+du10 	𒄭  
+du14 	𒈌  𒇽 •don ≈ 𒆕𒉈 DU3:  
+du17 	𒉈  
+dim3 	𒈗  	don  

@@ -1,0 +1,31 @@
+𓋴 𓂋 𓃱 giraffe gira™ [[great]] [[groß]] երկար	jɛɾkɑɾ გრძელი	ɡrd͡zɛli ǧira šira
+𓋴 𓍿 𓄿 𓋴 𓏲 | stretched | ≈
+
+SIR [[𒁍]] | stretched, long | 
+ṣir [[𒈲]] great 𒈲𒋾 ṣirti exalted  
+
+[[𒌋𒌋]] [[sir]] [[zar]] 𒌋𒌋𒎌 ṣarani "kings"
+
+𓋴 𓇋 𓎛 𓃶 < 𒃻𒄣𒋾 šá-qu-ti šáquti "high"
+
+𓋴 𓇋 𓎛 𓃶 | exalted | 𒍢𒊏𒀀𒋾 ṣi-ra-a-ti 
+𓋴 𓇋 𓎛 𓃶 syrer > [[sir]] : noble, exalted (one) 𒍢𒊒 ṣiru 𒍢𒋥 ṣirat  
+𓊃𓂝𓎛𓋩𓏛 syrer ⇔ [[zar]] 𒊬𒊑 šarri shar [[sultan]] (king)  
+𓊃𓂝𓎛𓋩𓏛 syrer ⇔ sacha, sacro-[[sankt]]  
+𓍿𓂋𓀀𓁐𓏥 syrer : [[human]] ⇔ [cyrer](kur) kurden german kaiman 𓍿𓂋  
+
+𒁍 SÍR sehr reich "rich" siôr@Romance sir@Elamite ⇔ 𓋴 𓇋 𓎛 𓃶 noble Syrer syrian  
+𒁍 SÍR siôr ⇔ sieur sire sir < senior ??  
+𒁍 SÍR ⇔ 𒍢𒊒 ṣi-ru@Akkad "exalted"  
+
+
+ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen  •[[Sir]] (ⲟ=𐤏) ⇔ Zar  
+ⲟⲩⲣⲟ < ⲣ̄ⲣⲟ ᵖᵃr̄ro ⲫⲁⲣⲁⲱ (pharaō), Hebrew פַּרְעֹה and Ancient Greek φαραώ pharaṓ pharaoh  
+ⲣ̄ⲣⲟ ⇔ π.roy ⲟⲩⲣⲟ rex regal regent raj  
+
+!()[https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Demotic-character-pr-%EA%9C%A5%EA%9C%A3.png/40px-Demotic-character-pr-%EA%9C%A5%EA%9C%A3.png]  
+
+
+
+𒀀𒋛𒊒 	a-si-ru  
+𒀀𒋛𒊒 	captive, prisoner of war  

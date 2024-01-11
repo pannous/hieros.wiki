@@ -1,0 +1,51 @@
+# right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!
+[[arm]]  
+
+𒈩𒌅 	rit-tu •right hand  
+𒈩𒋾 ʷrit-ti wrist
+
+[[𐀨]] ra ⋍ 𓂋𓂝𓂞 ⇔ [[right]]  
+
+𓐤 𓂋 𓏤 𓇋 𓏏 𓇋 | judge | √right  
+𓐣 𓂝 𓏛 𓂋 𓇋 𓇋 𓏏 𓏛 | judge | ⇔ do-right, [[writ]]  
+
+# ambivalent [[right]] diRections!
+𓇔 𓂋𓇓 R·SU #rsw ⲣⲏⲥ [[raš]] 𓁶 𓏤 𓇔 | the South | [[𓁶]] vs [[rück]]  vs [[front]]  𓏅 𓈖 𓏏 𓈅 𓏤 "south" direction!
+RE- [[𒊑]] REᵏ [[rück]] prefix 
+
+
+𒍠 imittu ⇔ [[Maat]] ™  
+𒍠 al'imittu limit !  
+𒍠 imittu 𓇋 𓏠 𓈖 𓏏 𓈉  ܝܡܝܢܐ yammīnâ የመን yaman Yemen ( right side west )  
+𒍠     ⇔ 𓂋 𓏠 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side |  
+
+
+𒍠 ⇔ 𓂋 𓏠 𓈖 𓂢 | shoulder, arm, uprights (of ladder), side |  
+
+𒍠 zak[[µ]] 𐎘𐎋𐎎 ṯkm “shoulder” ⇔ rücken / right  
+
+𒍥 ZID [[right]] side  𒍥𒁺  zid-du  "righteous"
+
+
+𓅆 Greift 𓅆 𓏏 𓏮    غَرْب ḡrb “west” ⇔ West 𓋀 𓊿  
+
+𓌴 𓐙 𓂝 | (adv.) aright |  
+𓌴 𓐙 𓂝 𓂻 | lead, guide, direct, send, despatch, throw out (rope from ship) |  دليل daɽiɽ = direct +++  
+𓌴 𓐙 𓂝 𓈇 | bank (of river or lake) | mWatt  
+𓌴 𓐙 𓂝 𓏏 𓁦 | rightness, orderly management | Maat™  
+𓌴 𓐙 𓂝 𓏏 𓅂 𓏛 𓀀 𓏥 | just men, the righteous (the blessed dead) |  
+𓌷 𓂝 𓏜 | (adj. and v.) rightful (of property), rightly belong (to)  
+𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 | (adv.) truth, right-doing, righteousness, justice, rightness, orderly management |  
+𓌷 𓂝 𓅂 𓁦 𓏥 | just men, the righteous (the blessed dead) |  
+
+𓄛 ⋍ 𐁇 in 𐀇𐁇𐀨 di-pte-ra /diptera/ διφθέρᾱ  
+
+
+𒀀𒋆𒌅 	a-rik-tu <<  
+𒀀𒋆𒌅 	(yoke-)shaft, a kind of spear, length  
+
+𒄭𒀀𒌅 	ḫi-a-ṭu √critique ⇔ right 𒄭  
+𒄭𒀀𒌅 	check, to supervise, weigh (out)  
+
+𓎟 𓏏 Alice Alitha Ελευθία 𐀁𐀩𐀄𐀴𐀊 ᵍe-re-u-ti-ja Gelivertya "Liberty"  goddess’s name (= ‘the Deliverer’)
+𓎟 𓏏 Ελευθία 𐀁𐀩𐀄𐀴𐀊 ᵍe-re-u-ti-ja Gerechte?
