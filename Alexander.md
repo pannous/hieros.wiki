@@ -1,5 +1,5 @@
 Ἀλέξανδρος Aléxandros  
- from ἀλέξω (aléxō, “I defend” + ἀνδρ- (andr-), the stem of ἀνήρ (anḗr, “man”.  
+ from ἀλέξω (aléxō, “I defend” + ἀνδρ- andro-, the stem of ἀνήρ anḗr “man”.  
 
 Might be a word with 100 etymologies and connotations.  
 
