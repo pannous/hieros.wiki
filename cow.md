@@ -1,5 +1,6 @@
 𓎡 𓄿 𓅱 𓃾 #kꜣw cow 𒄞 GU4 ga@Kurd guruv گو geow güe cow โค koo Kuh 𓃾 אָקס ёгюз ögüz үгеҙ ügeð 𒄞 GUD 公牛 gōngniú "ox" 
 
+[[𓃛]] 𓆩𓃛𓀷 Khayu 
 
 [𓃒](𓃒) #ka in 𓈪 Ka-Ka'm Ka-khem nome
 

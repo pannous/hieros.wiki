@@ -1,4 +1,5 @@
-[[𓇳]] *RA 𓇳 rad 🔴 < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 ri4 rana@ Hausa 𓇳 riũa @ Bantu  
+[[𓇳]] *RA árì 𓇳 rad 🔴 < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 rì rana@ Hausa 𓇳 riũa @ Bantu  
+𓇳 árì @ Sudanic
 𓇳 sundra ⇔ 𒀭 starn astra хур xur ašura  
 ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)  
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō  
@@ -194,7 +195,7 @@ dry > day Tag •track trocken getrocknet
 旦	dan4	DAWN dayn 天 days  
 暾      *tʰuːn  “rising sun”  
 曙	shu[n]  dawn  xù[n] 旭  
-岁	sui4	suns	years/age  
+岁	sui4	sana@Sudanic suns	years/age  
 世  shì  zooⁿ life/age/generation/era/world/lifetime  
 生 shēng 𓋹  
 晒	shai4   shine@sun : to sun  
@@ -244,7 +245,7 @@ dawn > δwn > sun ?
 𒂊𒆗𒌑𒅆 	e-reb šam-ši 𓅆  
 𒂊𒆗𒌑𒅆 	sunset  
 
-岁	 suì	suns	year/years old/age (a measure word)	岁 山夕 shān xī  
+岁	 suì sana suns	year/years old/age (a measure word)	岁 山夕 shān xī  
 
 sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹!  
 

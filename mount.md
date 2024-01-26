@@ -19,7 +19,7 @@
 
 𒄯𒊕 ḪUR.SAG  
 
-[[𒆳]] KUR 𒄯 ḫar < ḫur < [[kur]] 
+[[𒆳]] KUR 𒄯 ḫar < ḫur < [[kur]] kùrá @ Sudanic
 
 [[𒄯]] [[𒃻]] [[𒌋𒌋]] mountains 
 

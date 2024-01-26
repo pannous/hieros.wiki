@@ -1,4 +1,4 @@
-# fish < butt [[𓆛]] [[𓆜]] [[𓆝]] [[𓆞]] [[𓆟]] bass barse perch Barsch 𓆠  
+# fish < butt [[𓆛]] [[𓆜]] [[𓆝]] [[𓆞]] [[𓆟]] bass barse perch Barsch 𓆠
 
 𓆛 𓆜 𓆝 𓆞 𓆟  
 󳺞 󳺟 󳺠 󳺡 󳺢 󳺣 󳺤 󳺥 󳺦 󳺧 󳺨 󳺩 󳺪 󳺫 󳺬 󳺭 󳺮 󳺯 󳺰 󳺱 󳺲 󳺳 󳺴 󳺵 󳺶 󳺷 󳺸 󳺹 󳺺 󳺻 󳺼 󳺽 󳺾 󳺿  
@@ -50,7 +50,7 @@
 𒆒 peš₅ | wide | breed broad breit প্রশস্ত prôśôśt вердь verd̦ ⇔ brasse pearth (fish)  
 
 
-# [[bad]] fish ⋍ butt  
+# [[bad]] fish ⋍ butt
 
 𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | ɸowtus fuath fuathaich ⇔ fear PIE *pew ᵖodiar ōdī hate Pfuiteufel!  
 
@@ -61,11 +61,11 @@
 
 𓃀 𓋴 𓆝 •fish [[𓋴]]⋍Γ  بَلِقْ balïq beluga balık пулă балык “fish” ⇔ 𓃀 𓅱 𓏏 𓆜 Pott-Wal  
 
-# carp [[cod]]  
+# carp [[cod]]
 𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋 Karpfen 𒅈𒁍  ᶜar-sup-pu  carp > cod  
 cod < *kuddô PIE *gewt- (“pouch, sack”) ⇔ perch [[fish]]  
 
-# ⲣⲁⲙⲓ  
+# ⲣⲁⲙⲓ
 𓂋 𓅓 𓆛 𓂻     fish    ⲣⲁⲙⲓ rami yiram > arrain @ Rhein  
 𓂋 𓅓 𓆛 𓂻     fish    •rhimba ры́ба rýba ри́ба ríba @ river  (𓅓 ambi)  
 𓂋 𓅓 𓆛 𓂻     fish    Alamblak: yiram < pira(m) / reverse  
@@ -77,12 +77,12 @@ cod < *kuddô PIE *gewt- (“pouch, sack”) ⇔ perch [[fish]]
 𒅗𒈠𒊒 	a fish  
 
 
-# Neun-Auge [[𒈾]]  
+# Neun-Auge [[𒈾]]
 𒉡 𒉡 	nu-nu nunu “fish” ܢܘܢܐ nūnā נוּנָא nūnā  𒀀𒈾𒈾 नैना nainā yan  
 𒉡𒉡 	nuᵐnuᵍ namak namas  ⇔ سمك samak  
 𒈾𒈾  NA•ÑA ञ nyā न्या ငါး nga: 鱼 ngṳ̀  ⇔ [[ГГ]]  
 
-# 𒈾 nar 𓈖 𓂝 𓂋 𓆛 ܢܘܢܐ nūnā  
+# 𒈾 nar 𓈖 𓂝 𓂋 𓆛 ܢܘܢܐ nūnā
 [[𓆛]] yún 𓇋𓆛𓈖 Janus Fin,  Ein-Auge = 𒀀𒈾𒈾 नैना a'nainā ɔlɔ "fish" ⇔ oil œil  
 [[𓆛]] Neun-Auge ⇔ 𒀀𒈾𒈾 नैना nainā 𒉡𒉡 nunu "fish" 𓁹𓁹 魚 鱼 nyie4 ငါး nga: ыннээн ynnėėn na @ Japanese  
 [[𓆛]] Narmer  𓈖 𓂝 𓂋 𓆛 | cat-fish | [[𓆢]] Naur = Fish ™ ⇔ Nord(see) /  
@@ -130,9 +130,9 @@ cod < *kuddô PIE *gewt- (“pouch, sack”) ⇔ perch [[fish]]
 𓐍 𓆑 𓂝 𓂬 𓏤 | [[fetch]]|grab  
 𓎡 𓆑 𓂝 𓂬 | captures,booty| gifts?  
 
-# MEDICINE  դեղ dɛɣ doc ≠  
+# MEDICINE  դեղ dɛɣ doc ≠
 
-# duck vs [[fish]]  
+# duck vs [[fish]]
 ձուկ δuk [dʰǵʰu](https://en.m.wiktionary.org/wiki/ձուկ#Armenian) דָּג dag דאג “Tauch” 𓅭 𓆛 𓏥 Dorsch 𒄩 KU₆  
 
 𓎛 𓃀 𓅭 𓆛 𓏥 | catch (of fish and fowl)|  

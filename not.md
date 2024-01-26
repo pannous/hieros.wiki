@@ -7,11 +7,11 @@
 
 𒍝𒂊𒈾 za-e-na ohne Sie "except you"  
 
-# Not @ [[naut]] 𓈖  
+# Not @ [[naut]] 𓈖
 𓈖 𓆑 𓄿 𓂋 𓇾 𓈇 𓏤 | lost | never-terra?  
 𓈖 𓂋 𓂡 | fear (someone), overawe | √Not ⇔ emergency  
 
-# Not-Rettung  
+# Not-Rettung
 𒈾𒊏𒊒𒋾 na-ra-ru-ti Not-Rettung "aid, help"  ⲛⲉⲙ-ϯⲧⲟⲧ⳼ 	 give hand, help, aid to  
 
 𓈖 𓂋 𓆂 𓂡 | protect? | 𐎐𐎙𐎗 nġr enguard (𓂋 𓆂 grain)  

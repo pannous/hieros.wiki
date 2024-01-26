@@ -1,8 +1,8 @@
 [[𓆓]] [𓆑](𓆑) [[𓆙]] [[𓆚]] [[𓆘]] [[𓋵]]  ϩⲟϥ snoq snake  
 
-𓆑 ϥⲉ® ƒ ph
+𓆑 ϥⲉ® ƒ ph ow áwí @ Sudanic
 
-𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm  
+𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm <> phyt ≈ wíː-t @ Sudanic
 𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake serpent 𒋤 SÍR Tier.[[bent]] تعبان tiʿbān
 
 𓋴 𓄜 𓃀 𓆓 𓏏 | particoloured snake| [[serpent]] +++ (ser=tier++:)  

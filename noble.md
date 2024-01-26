@@ -1,4 +1,5 @@
-[[𓋟]] #nbw noble
+[[𓎟]] Neb noble  'lord'
+[[𓋟]] #nbw noble "gold"
 [[𓋞]] ἄριστος aristocrate 𒃲𒍪 erištiₓ	𒂊𒊑𒅖𒋾 e-ri-iš-ti 𒂊𒊑𒅖𒌈 #eršu "wise" 
 𓋴 𓇋 𓎛 𓃶  noble, [[good]] ≈ [[goat]] 贵族 guìzú “noble”
 𓋴 𓇋 𓎛 𓃶  sir syrer super "noble" <> 𒋓 ŠIR 𒁍 SÍR  𒍢𒊏𒀀𒋾 żi-ra-a-ti great 𓋴 𓂋 𓃱 ǧravit
@@ -12,4 +13,5 @@
 
 
 𓃶 велмо́жа velmóža [[𒈧]] máš 𒈦 MAŠ ⇔ 𓄟 ⇔ ♂ ☿ ♀ 
+
 

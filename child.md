@@ -71,7 +71,7 @@
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 chird / child छोरी chorī زارۆک zarok zurryet! scird ѥti [[kid]]  𓄡 karś  ከርሥ ☑  
 𓄡 𓇋 𓇋 𓂋 𓏏 𓀔 kreatura kriatura@Ladino  
 𓅭 𓇳 Sarah [[𓇳]] > 𓅭𓇳 ϣⲉⲣⲓ šeri ϣⲉⲉⲣⲉ šeere soeure chérie  
-𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭𓏏 (daughter)  
+𓈙 𓂋 𓇋 𓏏 𓅁 /𓅪 šrjt ⇔ 𓅭 [Sart](seed) zꜣt 𓅭 𓏏 (daughter) دُخْتَر doxtar "girl"
 [𓆣](𓆣)[𓂋](𓂋)𓇋𓇋𓀀 ⋍chard = child ⇔ Marien 𓆣  
 𓄟 𓋴 𓏯 child  «Mäuschen» Maise / Mose / [[𓄟]] µNaisser / Messil / ಮಗು magu@Kannada / منداڵ mindall@Kurdish  
 𓐍 𓈖 𓀔 𓀀 Kind < 𓈖 𓐍 𓈖 𓀔 𓀀 Nachkommen ⲛⲉⳕϫⲉ Ahnen-Kind (child) maanak child-rich  

@@ -6,7 +6,7 @@
 𒂁 𒀀𒇷𒁀  dug a-gub2-ba  aguba "a cultic vessel for water" #agubbû a aqua cup  
 
 
-𓈎 𓃀 𓎛 𓎯 cold water	𓈎𓎛 ⋍cold بَارِد (auqa)bārid 𓃀𓎛 frigid gelato хало́дны xalódny kylmä ⇔ calm  κρύος krýos < cypriot 𓈎𓃀𓎛𓎯 ?  
+𓈎 𓃀 𓎛 𓎯 cold water	𓈎𓎛 ⋍cold بَارِد (auqa)bārid 𓃀𓎛 frigid gelato хало́дны xalódny kylmä ⇔ calm  κρύος krýos < cypriot 𓈎 𓃀 𓎛 𓎯 ?  
 𓈎 𓃀 𓎛 𓎯 > 춥다 chupda > 𓈎𓎛 cold > 차다 chada > qasa gasa चिसो ciso  
 𓈎 𓃀 𓎛 𓎯 > •qaprid > سارد sard  > սառը saṙə  салкын salkın  суук suuk سوغۇق soghuq soaked šaltas < cold  
 𓈎 𓃀 𓎛 𓎯 •krpvoς > κρύος krýos chiri chill cold ⇔ krepier? ⇔ quick?  
@@ -22,7 +22,7 @@ kard > kalt > kältse > 𒈻 #kuşu kuşşu ቀዝቃዛ ḳäzḳaza
 cold > 𒆒 KAD₄ koid > 차다 chada > sod:
 cold > sold > sod:
 𒈻 	sed "cold, cool, winter" शीत śīta cold শীত śit winter cít sad содо sodo NE-Caucasian 
-𒈹 	sed6 
+𒈹 	sed6 sudi @ Sudanic
 𒀀𒈹 	še₁₂ 𒀀𒈹𒁲 še₁₈ 𒍝𒈹𒁲 še₅ 𒊺𒉣𒉣 še₁₅ սառը saṙə "cold"  
 𒆒	 	šed₅  sajuk суук suuk #kuşu kuşşu суық suyq سوغۇق soghuq sulking салкын salkın салқын salqyn 
 

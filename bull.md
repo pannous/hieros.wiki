@@ -4,6 +4,8 @@ see [[alpha]] [[cow]] [[taur]]
 
 𐎔 par pair paraitre = partner [[2]] ?
 
+𓐑𓊪𓏲𓃒 hapi hapuˡˡ  vs 𓃀𓏏𓃝 Baat
+
 [[𓂸]] phallus => 𒉢	 pil₆	 “male”  
 [[𓂸]] phallus => 𓂸𓃒 bull 
 [𓃒](𓃒) #ka see cow  

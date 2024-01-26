@@ -1,5 +1,7 @@
 Metals are part of a syllable carousel, revolving around roots for 'shine':  
 
+𓅉 Gold Horus
+
 𓐍 𓋴 𓋞  χρῡσός khrūsós “gold” chryso christ:shine  
 
 𓋞 𓋟 𓋠 𓋡 𓋢 𓋣  

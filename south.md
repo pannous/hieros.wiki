@@ -61,3 +61,12 @@ South = [☉](sun)𓄟 სამხრეთი  samašr.ɛtʰi > Šamaš 𒀭�
 𓁶 𓏤 𓇔 | the South | ˢ[[head]] ≈ Scheitel ≈ south(wards)
 𓁶 𓏤 𓇔 | the South |  ⲣⲏⲥ  [[raš]] [[𓁶]] <> [[𓂉]] [[𓂊]] Rüssel(wards)
 𓁶 𓏤 𓇗 | the South |  ⲣⲏⲥ "rück(werts)" [[back]] vs [[front]]  𓏅 𓈖 𓏏 𓈅 𓏤 [[front]] "south" direction!
+
+𓋞 𓋟 "golden south" Nubia النوبيون Noba Nobī  جَنُوب janūb جنوب jonub "south"
+although there is no such usage of the term as an ethnonym or toponym that can be found in known Egyptian texts
+
+Meroitic nob, meaning "slave"
+
+ج ن ب j-n-b “to go aside”, “to go far off in a direction”, ”to remove to a distance”, “to be remote”, “to change” or “to veer”, “to take off one's clothes” or “to lay them aside”
+
+https://en.wikipedia.org/wiki/Nobiin_language

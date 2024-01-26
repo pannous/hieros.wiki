@@ -8,7 +8,7 @@
 𓅡 is both the earliest and most widespread glyph to serve as an logogram for bꜣ, among  
 E10 𓃝 G53 𓅽 and possibly F9 𓄇 with the same meaning.  
 
-𓊸𓅡 <> 𓊸𓃝 <> 𓊸𓅡 <> 𓅽 Ba
+𓊸 𓅡 <> 𓊸𓃝 <> 𓊸𓅡 <> 𓅽 Ba
 
 
 [[𐇚]]  ba≈bow @ Proto-Cuneiform

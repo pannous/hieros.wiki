@@ -2,6 +2,7 @@
 [[𓍿]] [[𓎀]] šama	sīma@OEN ገመድ gämäd   σχοινί shoini  綱 ちな china 綱 つな tsuna ⇔ Strang, Saum (rope)  
 [𓊃](𓊃) cym sym zam سَوِيًّا sawiyyan   ج م ر	ʒ-m-r	sammel! collect  
 [𓋉](𓋉) cym Khmn Khem=Min [[com]] con  
+[[𓌞]] Shem ≈ sym "follow"
 [[𓆛]] ⲥⲱⲙ 𓋴 𓇋 𓆛 𓈖 𓏲 𓂡 rub together ⇔ [[sym]] zusammen ⇔ swim?  
 [[𓌳]] scimatar ?  
 [[𔐟]]  

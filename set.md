@@ -2,7 +2,6 @@
 
 see [[Seth]] [[𓃫]] [𓃩](𓃩) [[𓃪]] [[𓁣]]
 
-
 ⇨ sit steh ST  
 
 𓋴 𓈎 𓌇 set up …  

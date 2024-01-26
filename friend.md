@@ -27,6 +27,9 @@
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative |  [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]]  
 
+# born brother
+[[𒁛]] Ubara in 𒁛𒁺𒁺 Ubara-Tutu Ubartutu "Friend of Tutu" 𓏏𓏏𓍷
+
 friend •borned ⇔ 𓁒 born/birth ⇔ [[bear]]  
 
 𓁒 𓀀 partner 𓋴 𓁒 𓀀 sportler 𓐍 𓈖 𓌰 𓅓 𓋴 𓏏 [gynmast]  

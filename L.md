@@ -1,4 +1,5 @@
 [𓏯](𓏯) not often (foreign?)  
+𓂃
 
 Ր/ł/ƚ  
 

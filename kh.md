@@ -3,6 +3,8 @@
 𓌨 Kher 'Kherty' 𓌨𓏏𓇋 𓃝  
 𓆎 KHEM
 𓄂 KHAT
+𓄡 KH child in 𓅓𓄡𓀷 Mekh
+
 
 𓆼 #kha 1000 Kilo 千 1.000 qiān ~ 𓐍𓆼𓄿𓅱 ! 
 
