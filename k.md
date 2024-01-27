@@ -2,7 +2,7 @@ K [[𓎡]] 𒋡 > Ϭ c > σ s Hieratic Brahmi 𑀘 (90°)
 Kr 𓐍 Khr Ϧ “KHEI”
 𓉻 𓊪 𓅱 #kꜣpw кровъ krovŭ cover "roof" 
 𓊶 𓊪 𓊋 𓀀 cover
-
+𓂓
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Demotic-character-k.png/57px-Demotic-character-k.png)  
 
 Ⱌ   Ci  Ц   /t͡s/   Tsi         Final form of Hebrew tsade ץ[30]  

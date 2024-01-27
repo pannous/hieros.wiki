@@ -1,7 +1,7 @@
 [[𒆕]] DU **do**,create,build [[bau]]n  
 [[𓂞]] [[𒁕]] ⇔ [[𓏙]]𓂝 DA DON IDUM idû [[𓂧]] [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
 [[𓂡]] [[𒀉]]⇔ [idû](do) 又 YAD yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
-[[𓀜]]  
+[[𓀜]] zadan 𓀝 "hit, do"
 [[𒁲]] DI do?  
 [[𒋳]] TAG TUKU 𓋭 -[[do]] suffix
 [[𐀈]] do 𓂞 don / dose

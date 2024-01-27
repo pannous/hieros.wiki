@@ -3,6 +3,8 @@ Nomes Süd [[𓈶]] [[𓈷]] [[𓈸]] [[𓈹]] [[𓈺]] [[𓈻]] [[𓈼]] [[𓈽
 
 https://en.wikipedia.org/wiki/Nome_(Egypt)
 
+𓈖𓅓𓋴 Nemes - striped head-dress [[crown]] of [[pharaoh]]s @ nomes
+
 # nomes of Lower Egypt
 NL1	[[𓈠]]	first,  𓊅 𓌉 White Walls, capital 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 Memphis, God	Ptah
 NL2	[[𓈡]]	second, ≠ 𓍜 capital 𓐍𓋉𓅓𓊖 Khem, God Horus   

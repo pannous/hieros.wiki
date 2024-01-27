@@ -10,7 +10,7 @@
 https://en.wikipedia.org/wiki/Crowns_of_Egypt  
 
 
-Nemes - striped head-dress of pharaohs  
+𓈖𓅓𓋴 Nemes - striped head-dress of pharaohs @ nomes
 Uraeus – Rearing Cobra  
 𓋑 Hedjet (white crown) 	vulture 	pharaohs of Upper Egypt; the deities Horus and Nekhbet  
 𓋔 Deshret (red crown) 	uraeus pharaohs of Lower Egypt and the desert Red Land; the deities Horus, Wadjet and Neith  

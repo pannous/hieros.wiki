@@ -2,6 +2,8 @@
 
 𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz IE *sker- ‘cut’  
 
+graph > فرح harf "letter" < ح ر ف ḥ-r-f  חָרַף ḥarap “to scrape, sharpen"
+
 𒈬 𒊬𒊏	mu-sar-ra	im-scarra	inscription	musara #musarû 
 𒈬𒊬𒌑  mu.sar-ú   im-scrúve inscribed 𒅆𒋛𒀀 šcriṭir 
 
@@ -16,7 +18,7 @@
 𒁾𒊬𒊒 	tup-šar-ru טפסר tafsar 𐎒𐎔𐎗 spr +++  
 𒁾𒊬𒊒 	scribe ⇔ סופֿר soyfer  
 
-𓋴 𓆼 𓀁 זְכַרְיָה zəḵaryā זכר "remebered" 𓋴 𓇋 𓎛 𓃶 saḫa sacret "good" 
+𓋴 𓆼 𓀁 זְכַרְיָה zəḵaryā זכר "remebered" 𓋴 𓇋 𓎛 𓃶 saḫa sacred "good" 
 
 𒄭𒀀𒌅 	ḫi-a-ṭu √critique ⇔ right 𒄭  
 𒄭𒀀𒌅 	check, to supervise, weigh (out)  

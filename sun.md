@@ -1,6 +1,7 @@
 [[𓇳]] *RA árì 𓇳 rad 🔴 < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 rì rana@ Hausa 𓇳 riũa @ Bantu  
 𓇳 árì @ Sudanic
 𓇳 sundra ⇔ 𒀭 starn astra хур xur ašura  
+𓇳 Sahure 𓇳𓇐𓅱  𓇳𓃃𓅱 𓇳𓃄𓅱 𓇳𓃅𓅱 "close to Re"
 ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)  
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō  
 𒄭 = 𒎗 Ši ⇔ 𒃻 šá 𒋩 ŠAR 𒐼 ⇔ Ashur 𒀭𒊹 Aššur 𒀸𒐼  
