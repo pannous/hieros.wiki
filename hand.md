@@ -98,3 +98,20 @@ PIE *ǵʰós-to- “hand”
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ  
 𓇋 𓏠 𓈖 𓅆 | Amun |  
 
+# 🧤 glove ≈ hand…
+𒆏 carpe 𓂧 χειρίς kheirís χειρόκτιο кара kara, каранаш karanaš கையுறை kaiyuṟai
+𒆏 KAP كَفّ kaff قُفَّاز quffāz Kufe <> 𒌒𒉡 cup כְּפָפָה kfafá колкап kolkap qolçaq, qolşaq
+𒋡𒌅 KAⁿTU Kante™ ≈ guante gant γάντι gánti  kindaz kesztyű aaqqat 𒋗 qātu 𒋡𒌅 𒂵𒋾
+
+𓂠 𓂟 maneg mą̂nmųną mănușă maneẑa ≈ [[manu]]
+
+𓂧 दस्ताना dastānā ≈ dost دستکش dastkeš дастпӯшак dastpüšak
+
+🥊 पन्जा panjā [[5]] 𓃀 perčanku pirštinė poryru
+
+𓃀 手套 shǒutào hanske Handschuh হাতমোজা hatmüza Handmütze
+👗 Rock рукави́ца rukavíca ձեռէք jeṙēkʿ
+
+miotag mitten 𓐇 𓏽
+
+𓃀 boot ≈ foot 𓃀 əlcək əllik လက်အိတ် lak-it الدیون eldiven 𓂧

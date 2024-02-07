@@ -1,5 +1,7 @@
 Dravidian shares strong areal features with the Indo-Aryan languages, which have been attributed to a substratum influence from Dravidian.[38]  
 
+[Dravidian.tsv](https://github.com/pannous/swadesh/blob/master/Dravidian.tsv)
+
 Dravidian languages display typological similarities with the Uralic language group, suggesting to some a prolonged period of contact in the past.[39]  
 
 

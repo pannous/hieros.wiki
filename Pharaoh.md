@@ -78,6 +78,7 @@ Scorpion II
 1. Menes	󴥾𓏠𓈖𓇋 Μήν Μήνης Ménés of This Μιν [[Min]] 𓋊 𓋉 Khmin 𓃝 Khmun    ⚭ 𓋋𓊵 Neithhotep
 Narmer	𓆢𓍋󴇚 𓆢󴡨󴇚 <> 𓇅𓆜𓀷 Wazner
 Hor-Aha	𓅃𓉻 ≈ 𓅃𓋹
+𓆢𓍋 ~ Min wegen 𓍊 monk und 𓆢 ~ 𒀭𒊹 Min star / மீன் mīṉ fish in [[dravidian]]
 
 
 2. Athotís @ Memphis	𓍷𓏏𓏏𓇋 ⥋ 𓏏𓇋𓅱𓀷 anatomy
