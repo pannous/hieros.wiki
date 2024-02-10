@@ -25,18 +25,19 @@
 
 [[𒉼]] tir₅ 𐙂 𐙙 𐛤  𒋛𒀀 tir₄ < тиӈур tiṇur τόξον tóxon ⇔ tension  
 
-失 shī tìe dìe 大 daì 太 tai
+失 shī tìe dìe 大 daì 太 tai 铁 tïe tin tight titan "iron/weapon"  
 
 失 shī Schießer 𓊃 𓈙 𓂋 𓌕 Schiesser Schütze Schutz Schuß [[shoot]] [[shot]]
 
 失 shī zhì 𓊃 𓈙 𓂋 𓌕 Zischer
 
 𓌕 तीर tīr তীর tīr тир Türken ⋍= Kasachen ⋍ qarsoq = sagetar ☑  
+
 [[𒆪]] TUŠ τόξε 𓌕𓄝 𓎁𓏏𓂡 ⇔ 𓌖𓌕𓂚 τόξον Tocharian  
 
 𒄑 𒋻 𒋫𒄷 𒌑𒊒 GIŠ.šil-ta-ḫu  
 
 buluĝ 	𒁑 	 ≈ bulun βελόνη belónē "needle" ⇔ βέλος (bélos, “arrow, dart”)  
 
-󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI [[fly]] 󲄄 ⇔ 󲄴 Pfeil <> pull
+󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI [[fly]] 󲄄 ⇔ 󲄴 Pfeil <> pull te[[ar]]
 
