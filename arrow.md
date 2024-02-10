@@ -39,5 +39,6 @@
 
 buluĝ 	𒁑 	 ≈ bulun βελόνη belónē "needle" ⇔ βέλος (bélos, “arrow, dart”)  
 
-󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI [[fly]] 󲄄 ⇔ 󲄴 Pfeil <> pull te[[ar]]
+󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI [[fly]] 󲄄 ⇔ 󲄴 Pfeil <>
+ [[pull]] [[tear]] [[drag]] 
 
