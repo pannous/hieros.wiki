@@ -11,6 +11,8 @@
 𓀀 | [[MONK]] | lector (priest) |  
 𓀀 | MIN | soul priest | <> [[Amun]] [[Amen]]
 
+[[𓐧]]
+
 𓇼 𓏏 𓏤 | priesthood |  
 𓇼 𓏏 𓏤 𓀀 𓏥 | priesthood, staff
 𓇼 𓇳 𓏏 𓀀 𓏪 | priesthood | 
@@ -22,13 +24,6 @@
 𓃂 𓈗 𓀀 | Wab priest | Pfuscher
 
 𓀆 𓃀 𓅱 𓏏 | priestly service | tri?but
-
-𓃢 𓅱 𓏏 𓐎 𓏤 𓍘 𓇋 | a priest | ←
-
-𓆑 𓎡 𓏏 𓏮 𓁸 | shorn priest | Fakir
-𓇋 𓇋 𓂡 𓀀 | soul priest |  
-
-[[𓐧]]
 
 𒍬 #bārûˢ ≈ par.uz 𒍬 priest "diviner" 
 
@@ -87,3 +82,10 @@ see [[𒋖]] prayer
 LAGAR,𒇬,𒇬,𒇬,𒇬,sharman, priest,vs LU=man! 
 
 𒂗,'*Man''kind',Bal / lord / priest 
+
+𓃢 𓅱 𓏏 𓐎 𓏤 𓍘 𓇋 | a priest | ←
+
+𓆑 𓎡 𓏏 𓏮 𓁸 | shorn priest | Fakir
+𓇋 𓇋 𓂡 𓀀 | soul priest |  
+
+
