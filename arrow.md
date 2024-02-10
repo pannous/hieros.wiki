@@ -4,7 +4,8 @@
 [[𓌇]] Arr (t)ARX  
 [[𓉻]] dart dAXA,ARC,ACH*,ASH,ØRX,ARZ,Arc(h),AHO: Pharaoh 𓉐𓉻 =  
 [[𓌖]] guerre  
-[[𓌕]] = [[𒋾]] TI [[𒈧]] تیر tîr 𒉼 তীর tīr ⋍ 𓄝 ⋍ 𓄜 ⋍ Tier < Tiger ⋍ 𐭲𐭢𐭫 tigr = 𓌕  
+[[𓌕]] =  
+[[𒋾]] TI [[𒈧]] تیر tîr 𒉼 তীর tīr ⋍ 𓄝 ⋍ 𓄜 ⋍ Tier < Tiger ⋍ 𐭲𐭢𐭫 tigr = 𓌕  
 [[𓂚]] Teti Hor-[[Aha]]  
 [[𓂚]] 𓐮 𓌕 𓌔 𓌓 𓌒 bow ≈ arrow 𒌁 tir 𒄑𒌁  
 [[𓄝]] 𒋾𒊏	ti'rah₂	ti'rah 𓂧 𓂋 𓄛 𓄜 𓄝 "to shoot an arrow"  
