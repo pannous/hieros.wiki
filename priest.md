@@ -8,7 +8,7 @@
 𓋴 𓅓 𓀀 | a priest | Shaman
 𓋴 𓐧 | priest | Shaman @ [[moon]]
 
-𓀀 | MONK | lector (priest) |  
+𓀀 | [[MONK]] | lector (priest) |  
 𓀀 | MIN | soul priest | <> [[Amun]] [[Amen]]
 
 𓇼 𓏏 𓏤 | priesthood |  
