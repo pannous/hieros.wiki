@@ -29,15 +29,17 @@
 
 𒌋𒌋 [[sir]] 𒌋𒌋𒎌 ṣarani "kings"  
 
-𓇳 արեւ ɑˈɾɛv ⇔ Jahre  
+𓇋 𓂝 𓎛 | moon | jꜥḥ יָרֵחַ yaréakh  
+𓇳 արեւ ɑˈɾɛv ⇔ Jahre [[year]]
+ 
+𒈬𒀭𒈾  MU.AN.NA Moon "year"  
+𒈬𒀭𒈾  MU.AN.NA [[ma]]anno "year" ⇔ 𒀭 John 𓆵.anno 𓆳.anno  
+
+
 𒌗  Le'Sîn լուսին lusin luˈsin lu'ne  "moon"  
 
 𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 ?  
 
-𒈬𒀭𒈾  MU.AN.NA Moon "year"  
-𒈬𒀭𒈾  MU.AN.NA [[ma]]anno "year" ⇔ 𒀭 John 𓆵.anno 𓆳.anno  
-
-𓇋 𓂝 𓎛 | moon | ⇔ Jahr  
 
 [[𓐧]] [[Amun]] [[monk]] shaman
 
