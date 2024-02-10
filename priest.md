@@ -1,5 +1,12 @@
 [𓎳](𓎳)  
 
+[[𓐧]]
+
+[[𓂗]] | soul priest
+
+
+
+
 𒍬 #bārûˢ ≈ par.uz 𒍬 priest "diviner" 
 
 𒁓 BURˢᵗ 𒁓𒌫 priest <> 𒎎𒁓
