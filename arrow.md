@@ -27,7 +27,7 @@
 
 失 shī tìe dìe 大 daì 太 tai
 
-失 shī Schiesser Schütze
+失 shī Schießer 𓊃 𓈙 𓂋 𓌕 Schiesser Schütze Schuß [[shoot]] [[shot]]
 
 𓌕 तीर tīr তীর tīr тир Türken ⋍= Kasachen ⋍ qarsoq = sagetar ☑  
 [[𒆪]] TUŠ τόξε 𓌕𓄝 𓎁𓏏𓂡 ⇔ 𓌖𓌕𓂚 τόξον Tocharian  
