@@ -39,6 +39,8 @@
 
 𓇋 𓂝 𓎛 | moon | ⇔ Jahr  
 
+[[𓐧]] [[Amun]] [[monk]] shaman
+
 [[𒌋𒌋]] [[ambi]]valent ☾☾ buean bulan buran binary бега bega φεγγάρι phẽgarι  
 𒁹𒌝𒌋𒌋𒀠𒁕𒀀𒊺  ᵐum-man-al-da-a-še Ummanaldašu = Ḫumban-ḫaltaš II  •ʰum-ban-al-da-a-še!  
 
