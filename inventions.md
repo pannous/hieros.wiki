@@ -1,4 +1,5 @@
 [Timeline_of_historic_inventions@wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
+[[archaic-inventions]]
 [paleolithic-inventions](paleolithic-inventions)  
 [neolithic-inventions](neolithic-inventions)  
 [[chalcolithic]] inventions  
@@ -8,6 +9,8 @@ Arsenic bronzes started earlier and in Anatolia, Caucasus, the Balkans.
 Cold copper working was already part of the early European farmers before they reached the Danube [and beyond](https://en.wikipedia.org/wiki/Old_Copper_Complex)  
 
 The dating of inventions is very tentative, a 'first' find might point to the general region, later broad adoption of an invention can be distant from its origin. Also there are often many stages of an invention, as becomes evident in the development of strings and ropes, which first occurred naturally and later were refined by thicker and thicker multi-plyed strings into proper cords. Interestingly hemp ropes reached China only 2800 BC!   A similar multi step development of clay vessels, fired clay and proper ceramics is much easier to trace because of the durability of clay objects.  
+
+Archaic inventions are those that predate mankind: Singing, poking and building can already be observed in other animals;
 
 One of the most important invention of mankind: bow-and-arrow is archeologically hard to distinguish from other arrow techniques, such as pygmy blow arrows. Arrowheads first appeared 70k BP in South Africa, 48k BP Sri Lanka, and became global after the last glacial. 9000 BC well preserved Holmegaard [[bow]] in Denmark.
 

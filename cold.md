@@ -1,7 +1,8 @@
 𓈎 𓃀 𓃀	 (adj. and v.) cool, cold, cooling (of remedy), calm, quiet, be purified, take one's ease  
 𓈎 𓃀 𓃀  qur.ba > קֹר qor[[bar]]
+𓈎 𓃀 𓃀  qu.bar > [[pure]]
 𓈎 𓃀 𓃀  [qu](causative)bār[id](de) [[duplication]]=>long vowel  
-𓈎 𓃀 𓃀  quᵐbard  برودة buruda رد bard bròst > frost 𓈎 𓃀 qvr 𐍆𐍂𐌹𐌿𐍃 gefrier…
+𓈎 𓃀 𓃀  quᵐbard  برودة buruda بَارِد bārid رد bard bròst > frost 𓈎 𓃀 qvr 𐍆𐍂𐌹𐌿𐍃 gefrier…
 𓈎 𓃀 𓃀  qubārid > quiet kylmä "cold" <> calm 
 𓈎 𓃀 𓃀  qubārid > purified ⇔ pour [[𓎿]] [[𓏂]]  
 𓈎 𓃀 𓃀  quorbid > ցուրտ cʿurt > хо́лад cold

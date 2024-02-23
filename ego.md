@@ -1,16 +1,18 @@
-[[𒂷]]𒂊 ĝá-e Ego Gwo 我 ngo5 [[eigen]]  < [[hegen]] @ [[𓀂]] hacke  
+𒂷𒂊 ĝá-e Ego [[𒂷]] Gwo 我 ngo5 [[eigen]]  < [[hegen]] @ [[𓀂]] hacke  
+
+𒌑𒊌 ú-uk /ūk/ @ Hittite
 
 𒅇 ù u₃ uk ick ich [[ego]] 𜎌 𜎆 wo we @ Elamite  
 
 𒅀 ya yo I  
 
 𓀁 ᶥⲕᶥ EGO ich [[pronouns]]  
-𓀁 क qui que ki  
+𓀁 क qui [[que]] ki  
 
 -𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
 -𜎗 suffix -X like Asterix≈/Asterich/!  
 
-# ego < enkwo  
+# ego < enkwo
 𒀀𒈾𒆪 a-na-ku  
 
 [[𓁹]] me=ego/eye/I  
@@ -23,8 +25,8 @@ From Proto-Philippine *ʔakúʔ, from Proto-Malayo-Polynesian *(i-)aku, from Pro
 
 waga 我が "my; our" and ware 我 "I; oneself; thou" [[are]]  
 
-𒌑𒆠𒂖 (ú-ke-el, “myself” 𓎛 𓄹 𓄹 𓄹 𓀀  
-𒌑𒆠𒆷 (ú-ki-la, “myself” 𓎛 𓄹 𓄹 𓄹 𓀀  
+𒌑𒆠𒂖 ú-ke-el, “myself” 𓎛 𓄹 𓄹 𓄹 𓀀  
+𒌑𒆠𒆷 ú-ki-la, “myself” 𓎛 𓄹 𓄹 𓄹 𓀀  
 
 The complicated form for "I" 𓏌𓎡𓍢 urkwoʳ is echoed in  
 Gothic 𐌿𐌲𐌺𐌰𐍂 ugkar and Hittite 𒌑[𒊌](Geier) •wekhoʳ > ego Ick, Ich, wez (us,our)  
@@ -55,7 +57,7 @@ Hungarian ego:
 
 https://en.wiktionary.org/wiki/Appendix:Hungarian_possessive_suffixes  
 
-# wo we wir   connected to ich ego via  
+# wo we wir   connected to ich ego via
 𜏼𜑐𜑞𜏳 suhter "cabinet" save<ша́фа šáfa< שאַפֿע shafe שאַפֿקע shafke<szafa  
 
 

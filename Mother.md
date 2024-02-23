@@ -40,6 +40,8 @@ emeda   	𒌼𒈨𒁕 	Amme, mother
 𓈙 𓅓 𓏏 | mother-in-law | 𓈙 > सासू sāsū/𐍃𐍅𐌰𐌹𐌷𐍂𐍉/swaihrō/socrus/սկեսուր/skesur/uošvė/husbands-mother  
 𓈙 𓅓 𓏏 | mother-in-law | Shem ⇔ Semit ?  
 
+ma.uterus μήτρα "womb" mḗtra <>  ὑστέρα hustéra hysteria
+
 [[𓌸]] < amicare < •m.d.r < mother  
 
 my.dear teuer 𓌹 𓌸 𓌻 עָדַר 'adár hoe מעדר má'der 𓌸 מ[[ע]]דר má'ɠer [[ma]]care 𓌸 amicare “möger” 𓌸 amur  

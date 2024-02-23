@@ -2,6 +2,9 @@
 [𓇅](𓇅) papyr  
 [𓀆](𓀆)  
 
+𓈎 𓃀 𓃀  qu.bar > pure see [[cold]] :
+𓈎 𓃀 𓃀	 (adj. and v.) cool, cold, cooling (of remedy), calm, quiet, be purified, take one's ease  
+
 𒂖𒇻 	el-lu •holy  
 𒂖𒇻 	(ritually) pure  
 
