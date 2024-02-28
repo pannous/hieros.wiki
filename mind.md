@@ -26,5 +26,6 @@
 
 𒉣𒈨𒋳 #šipru #mūdū му́дар múdar "knowing, wise"  
 
+𓇋 𓏶 𓅱 𓏥 𓄡 𓏏 𓏤 | thoughts |
 
 μανία mânie mania mad rage *mn̥yétor √mind 𒅺	murgu₃ murgu ma.rage	mageba in გაშმაგება gašmageba 	

@@ -143,5 +143,4 @@ ii 2 mal-ki GAL.MEŠ šá ṣi-taš u ši-la-an
 ii 2 maliki große   šá ☼𓊢east u. sol☼layn  
 ii 2 great rulers from east and west  
 
-
-
+𓇋 𓌳 𓄿 𓅓 | tent | jlam @ yemen?

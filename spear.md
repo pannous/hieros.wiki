@@ -14,7 +14,7 @@ see [[sword]] : [[machete]] μάχαιρα mákhaira ma.ǧər μελία melía 
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 spear ⇔ [[𓂺]] sperma !  
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 <> κοντάριον kontárion ἐγχείη enkheíē  ἔγχος énkhos
 
-
+𓇋 𓋴 𓊪 𓂋 𓏤 | whip | сыбыртҡы 'sıbırtqı sferza <> spear
 
 𒅆𒁴 ši:ubri₂ 𒅆𒆕 ši:ubri •siubir ≈ spear	 [[peculiar]] #šukurru "spear, lance"
 
