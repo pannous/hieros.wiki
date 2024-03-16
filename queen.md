@@ -1,7 +1,7 @@
 queen ⇔ [[zar]]in [[shar]]iin  
 queen ⇔ [[gyne]]  
 
-queen ⇔ 𓃀 𓈖 𓅣 [[Venus]]
+queen [[𓆤]] ⇔ 𓃀 𓈖 𓅣 [[Venus]]
 
 𓇓 𓈞 𓏏 | queen | Sultan-Braut ⲟⲩⲣⲱ  
 𓇓 𓈞 𓏏 𓁐 | queen |   ⇔ ⲃⲁⲥⲓⲗⲓⲥ , -ⲓⲥⲥⲁ  
@@ -13,5 +13,7 @@ Wang 王 主 huáng 皇 妻子 qizi
 kWanax kwenigin  
 König Königin  
 King Queen  
+
+Hohefels Venus fed obese with honey
 
 𒊬𒊏𒊍 šar-ra-as ⇔ цари́ца caríca cȁrica  

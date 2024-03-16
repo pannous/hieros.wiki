@@ -140,3 +140,4 @@ doubling has special orthographic provenance:
 using full [[𓂋]] χοῖροn ⋍ corn  
 
 
+𓇋 𓐍 𓐍 𓅱 𓇶 | dusk | krēsla <> 𓐍 Kreis

@@ -1,4 +1,6 @@
-[[𓌪]] see [[cup]] [[chop]]  
+[[𓌪]] see [[cup]] [[chop]] [[cut]] 
+
+𓆼 𓇋 𓇋 𓏏 𓀒 | slaughter, massacre | killed cut 
 
 𒆠𒈜 ki-lul kilul kill
 𒆠𒈜𒆷 ki-lul-la kilulla "murder"

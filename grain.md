@@ -90,3 +90,8 @@ Dagan 𒀭𒁕[[𒃶]] Deo Grain, GAN, KAN ḫé 𒃶
 
 esaĝ      𒃥   GA₂×ŠE granary  
 esaĝtur   𒃦   GA₂×ŠE+TUR "grain-store"  
+
+
+# Getreide
+𓆱 𓐍 𓏏 𓅂 𓈇 𓏤 | threshing-floor | 𒈠𒀝𒊏𒈾𒋾 /MA.AG.RA.NA.TI/ magrattu
+𓆱 𓐍 𓏏 𓌫 𓂡 | carve, engrave | *grate grind grain ^^

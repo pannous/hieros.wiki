@@ -18,6 +18,8 @@ surprisingly diversive words : old roots, not [[wanderword]]
 𓇋 𓌳 𓂝 𓅓 𓉐 •ʿSIC.a.m ʿscama 𓄚 𓋳 σκανά skaná 𓄚 𓈖 𓋳 σκηνή skēnḗ σκηνή skiní "tent" ⇔ [[skin]]s [[𓌳]]  
 𓇋 𓌳 𓂝 𓅓 𓉐 •ʿSIC.am  sʿcama 𓄚 ≈ خيمة ḵēma "tent" ኀይመት ḫäymät Heimat Heime (tents) 𓄚 𓈖 𓋳 (𓈖 old mn)  
 
+𓆭 𓅓 𓉐 | tent |
+
 𓋴 𓆭 ϣⲉ še 𒄑 cis ≈ sic in σκηνή skiní [[𓆭]] :  
 𓆭 𓅱 𓉐 šator "tent"  
 𓆭 𓅱 𓉐 Tannentore tentōrium tents  

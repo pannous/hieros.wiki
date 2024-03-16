@@ -25,13 +25,19 @@
 𒀖 ≠ 𒁷 ≠ 𒆕 [[taur]] 𒋫 𒄞 Apis 𒀖 ≠ 𒆨 piš [[fish]] 
 𒀖 ≈ 𒌋𒋰 ≠ 𒌋𒑙 ≈ 𒀫 <> 𒋰𒌋𒋰𒁹 ≈ 𒋰𒋰𒁹 ≈ 𒀊 AB  <> 𒍨
 
-# horn tips
+# curved horn tips
 𓄋 𓏏 𓊪 ⲧⲁⲡ 𒋰 TAB "horn"
 𒋰 TAB 𓂧 𓃀 𓄏 ⲧⲁⲡ @ 𓏏 𓊪 𓇋 𓅱 𓃒 Tapir > tawr 𒋰𒑱 > [[Taur]] 𒋰𒈫 ≈ 𒋛 
 
 𓂧 𓃀 𓄏 | horn (of animal), wing (of army) | 𒋰 TAB ⲧⲁⲡ δabor Derb Horn ⇔ 𓄛 ⵜⵉⵙⴽⵜ tiskt tatĩ tusk
 𓂧 𓃀 𓄏 | horn | kub @ Hmong
 𓂧 𓃀 𓄏 | horn | pembe ?
+𓂧 𓃀 𓄏 | horn | χειρό •cerba :
+
+𓆷 𓈎 𓃀 | rhinoceros | #šꜣqb •šꜣqꜣrb 𓄏𓃟 :
+𓆷 𓈎 𓃀 | rhinoceros | sarvi… sarv *śarwe сюро śuro szarv *ćr̥Hwa- 𐬯𐬭𐬏 srū سرو “horn” 𐬯𐬭𐬎𐬎𐬁 PIE *ḱerh₂ 𒀖 AP/AB₂
+𓆷 𓈎 𓃀 | rhinoceros | curved cerba 𓈎 গঁড় gõr اَلْقَرْن al-qarn קַרְנַף karnaf керик kerik kerk ܟܪܟܕܢܐ karkǝḏānā хирс xirs
+𓆷 𓈎 𓃀 | rhinoceros | <> мөгезборын mögezborın <> triceratops
 
 𒋰 TAB ≈ 𓂧 𓃀 𓄏 ⲧⲁⲡ "horn"
 𒋰 TAB @ Tapir > 𒋫 TAwr 𒋰𒑱 > [[Taur]] ≈ 𒁁 bař 𒑙 būru [[𓃒]] [[𓃓]] bri ро̑г •[[horn]] 𒋰𒈫 ≈ 𒋛

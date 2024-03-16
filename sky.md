@@ -14,6 +14,8 @@
 𒇉  ziku "sky" zikum •spikum "the heavens" 𓋴 𓃀 𓇼 𓏤 'stars' #šamû  
 𒅎 zigara "skyʳ"  "the heavens" #šamû  
 
+𓆼 𓃀 𓋴 𓅱 𓇼 𓏥  | the starry sky | cielo porsetāre!!
+𓆼 𓅡 𓋴 𓇼 𓇼 𓇼 | the starry sky | Tausend-Stern 
 
 
 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 | supports of sky | asman azmin @ Persia! ažənna ajenna igenni @ Berber  

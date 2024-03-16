@@ -2,7 +2,7 @@
 
 𒈿𒁕 nud-da night => 𒂍𒈿 bed-chamber 𒆠𒈿 sleeping quarter, bed •corner  
 
-𓎡𓎡[[𓇰]] = [[𒈪]] GIG գիշեր ɡiʃɛɾ @ Armenian  
+𓎡𓎡[[𓇰]] = [[𒈪]] GIG gece@Turk kēče գիշեր ɡiʃɛɾ @ Armenian  
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
 𓎡𓎡𓇰 = 𒈪 GIG ≈ 𒈬𒅆 G̃U₁₀-IGI "night" ( 𒈬𒅆 mu-ši sic! )  
 𓎡𓎡𓇰 < [[𒈪]] kako [[𓐍]] ([[black]]/[[night]])  

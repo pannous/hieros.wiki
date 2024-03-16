@@ -7,6 +7,8 @@
 far => safari  𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 journey  ⇔ 𓍯 𓄿 𓈐 far  
 fahr => safari 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 (travel) < caporeía 𓐍 𓊪 𓂻 = travel ⇔ [[curve]]  
 
+𓆷 𓄿 𓂻 | travel | spa'ir / spalier / spazier Safari <> swine
+
 sa'fahren = travel ⇔ separate depart bear(bore,born)  
 
 𓊃 𓊪 𓊗 | venture | Safari  

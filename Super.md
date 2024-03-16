@@ -1,4 +1,4 @@
-# SUPER sûr[[pro]]  
+# SUPER sûr[[pro]]
 
 𓁷 [[Top]]® > Cop [[Super]] guber kabir الكبير greater (upper) govern Duper Hyper über over up ob  
 
@@ -69,6 +69,8 @@ su-ut-saki
 
 𓋴 𓏏 𓊪 𓅱 𓍉 𓏛 𓏥 | the choicest | steepest? styper > super ?  
 
+𓆷 𓄿 𓂝 𓏛 | begin, be the first, spring, originate | supreme 𓆷𓄿𓂸𓃟 Span > swine
+
 [[opposites]]  
 𓌨 •car زیر zir 𒃻𒊏	šára ≠ sûr < super  
 sub | super | 𒉺𒅁𒇻 	šap-lu sub-low low(er)  
@@ -132,7 +134,7 @@ Jumper Jumbo < •TCMPAR
 
 𒂊𒇷 eᵛli oᵛri over #eli @ Semite վրա vra فوق 𐌿𐍆𐌰𐍂 ὑπέρ hyper  အပေါ် pau …위에 wi-e …우에 u-e  
 
-# ŠI.PIR super good  
+# ŠI.PIR super good
 𒊩𒅆𒎕 #damqati damn good  
 𒅆𒎕𒁕 damqatu damn'good benefits (𒁕 droit:right)  
 
@@ -141,7 +143,7 @@ Jumper Jumbo < •TCMPAR
 
 𒇽𒁺𒁀	lu₂gub-ba	ecstatic super duper (𒁺 du)  
 
-# Sumerian reading?  
+# Sumerian reading?
 𒊕 SAG 𒊕 𒊮𒂵𒉈𒆤 SAG ŠÀ-GA-NE-GÈ "on top of his heart" ⇔ super  
 
 

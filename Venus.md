@@ -12,6 +12,8 @@
 
 𐀷 𐀙𐀭 wa-na-sa Fάνασσα Phoenicia Φάνης Phánēs Vanessa Venus "queen"
 
+[[𓆤]] Biene, queen [[𓆤]] 
+
 𜎯𜐪𜏌𜏵 Pinikir "Venus" = ᵛInanna  
 𒑙 𒉈 𒄀 𒌷 pi2-ne-ki-ri2 Pinekiri https://en.wikipedia.org/wiki/Pinikir  orthography??  
 𒁉 𒉈 𒄀 𒌷  … Pinekir Pinikir Pinigir Pirengir and Parakaras in this form also in Hurrian Anatolia !  

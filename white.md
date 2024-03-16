@@ -2,6 +2,8 @@ bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ⋍  وَتِد watid “stake, peg, r
 
 𓇅 𓌉 white > letter [waw](https://en.wikipedia.org/wiki/W) 𓎘 𓎗 Y 𐩠 𐤅 ו 𐡅 V 𐩺 ᵛyodh vs P ᚹ ƿ vs 𓏲 ﻭ ܘ 𐩥 vs qoph 𓎗 𐩤  
 
+𓇅 vs 𓇆 | green | verde ≈ wadj ?
+
 𓋴 𓌉 𓆓 𓇶 | white | 𒅆𒈪𒌓 ši-mi-ut S-P-T sapêd (ambi)  
 
 𓋴 𓃀 𓇼 𓏤 | •[[bright]] | •white "wise" sophists 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος  
