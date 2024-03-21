@@ -24,6 +24,8 @@ Excessive prefix in myriad similar forms and meanings:
 𓄂 𓏏 𓏤 proto [[pard]] "beginning"
 𓄂 𓏏 𓏤 prow (of ship), forepart (of animal), forehead
 
+𓁷 per in 𓋴 𓎛 𓁷 𓂋 𓈐 | separate, to distance | Sinuhe B272 p.142
+
 𓌐
 
 ρρρ pϱσ pros ⋍ plus + [[ρ]]  
