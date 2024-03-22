@@ -34,6 +34,7 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 𓍿𓅓𓋴𓏞 ⋍ crimson 𓍘 𓅓 𓋴 𓏞 kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴 “red”  ក្រហម krɑhɑɑm  
 𓍿𓅓𓋴𓏞 ⋍ [[charm]]s 𓐍 𓅓 𓊮 ⲭⲣⲱⲙ fire! [[𓊮]] ⇔ घर्म gharma warmth ក្រហម grəhorm  
 𓍿𓅓𓋴𓏞 ⋍ χρῶμα khrôma “(chrome) color” ⇔ chromatics  
+𓂧 𓇋 𓏇 𓋳 | red linen | •χειρόιμιˢ  crimson
 𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[green](green) 𓎡𓄿⋍chroma/chlora  
 
 𓍿 𓅓 𓋴 𓏞 ⋍ crimson ≈ 𒄭𒈨𒁕 	he-me-da hemeda purple 	

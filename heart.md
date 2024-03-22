@@ -5,7 +5,7 @@
 
 
 1. 𒊮 •kord cordial coeur cœur “heart” PIE *ḱḗr Kerze 心 ko̞ko̞ɺo̞ 	'heart'  
-2. 𒊮 ≈ 𒑊𒐈 ≈ [[L]]libbu  “heart” 𒈜𒁍 lib-bu 𓄂 ⲗⲁⲃⲟ ≈ 𓄂𓏏𓏮𓄣 ≈ 𒊮 libbu ⇔ Leib  
+2. 𒊮 ≈ 𒑊𒐈 ≈ [[L]]libbu  “heart” 𒈜 𒁍 lib-bu 𓄂 ⲗⲁⲃⲟ ≈ 𓄂𓏏𓏮𓄣 ≈ 𒊮 libbu ⇔ Leib  
 3. 𒊮 šag4 “sack” ⇔ 𓋳?  
 
 𒊮𒅕 ŠÀ.ER ⋍ शहर śahr саар saar сахар saxar шагьар šahar şəhər шаар şaar শহর śôhôr શહેર śaher शहर śahar شهر шаҳр šahr  

@@ -18,7 +18,11 @@ boz/boc < •bozc < [[bu]]ziege ⇔ berg part? gebirge <?> caprico
 Archi баӏкӏ (baˤk')  
 Aromanian: birbec  
 
-كَبْش m (kabš)  bock reverse  
+[[𓃝]] كَبْش kabš [[sheep]] [[capre]] bock reverse  
+
+𓊃 𓂋 𓃝 the ram[[bock]]
+𓊃 𓂋 𓃝 zar ≈ •qar ≈ خروف xarūf 𓃀𓃝 #bꜣ Schafbulle Schafbock [[sheep]] [[bull]]
+
 
 bock > αἴξ ?  
 𓃵 ibex bok Bock באָק بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi  
