@@ -1,7 +1,7 @@
 [𓂻](𓂻) courir ⇔ [[circle]]  ח-ג-ג chag ⇔ [[go]]  
 [[𓁹]] OKU- [[ge]] 𐌲𐌰  
 
-𒁺	ĝen gehn gehen "go"
+𒁺	ĝen gehn gehen "go" 가
 
 𒈠 ma [[march]]
 

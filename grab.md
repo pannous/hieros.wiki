@@ -16,6 +16,8 @@ grab ⇔ carve ⇔ scrit 𓆱 𓐍 𓏏 𓌫 𓂡 𓍅
 grab ⇔ grave (dig, [[chop]] )  𓐍 𓏏 𓂷  
 grab ⇔ Kraft  
 
+𓐍 𓃀 𓋴 𓍅 | hack up (earth) | chops grabe… carve…
+
 # Grab
 𓐍 𓂋 𓉐 | tomb | κρυπτή crypt Gruft Grab grave 𐌷𐌻𐌰𐌹𐍅 Ugric *čikere > sír
 𓈎 𓂋 𓊭 | tomb | قبر qbar ܩܲܒ݂ܪܵܐ qaḇrāʾ ҡәбер qäber Gebahre гробни́ца grobníca 
@@ -57,3 +59,5 @@ Gerber = Scratcher ? tanner girder  garbiar curtidor kožar ⇔ בורסקאי b
 
 
 https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/gabulu  
+
+𓐍 𓃀 𓅡 𓄿 𓌻 𓅪 | destroy | √carve grab?

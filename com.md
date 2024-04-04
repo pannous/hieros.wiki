@@ -243,3 +243,5 @@ From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-Euro
 
 #hanāqu;kalû;kamû "bound" 𒈀𒇲 ešela		¬Seil		
 
+
+圈 quān juān chain confine(ment)

@@ -29,3 +29,9 @@ cave
 
 
  gīrbin “number”, Old Church Slavonic жрѣбии (žrěbii, “lot, tallymark”, Ancient Greek γράφειν (gráphein, “to scratch, etch”.  
+
+𓐍 𓃀 𓋴 𓍅 | hack up (earth) | chops grabe… carve…
+𓐍 𓃀 𓊃 𓏴 | ploughlands | جریب jerib < گریب girīb(us) +++ Ackerbaus <> گِرِفْتَن grab/grib/гра́бить 
+𓐍 𓃀 𓋴 𓅱 𓈇 𓏥 | ploughlands | acreibis აკრი (aḳri) έικρ n (éikr)
+
+𓐍 𓃀 𓅡 𓄿 𓌻 𓅪 | destroy | √carve grab ?
