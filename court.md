@@ -1,5 +1,9 @@
 # court
 
+𓐍 𓂋 𓏏 𓏛 𓏥 		| court | state, condition, affairs, concerns, requirements, products (of a place) | [[core]]
+𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤 | court | wish, desire, favour | √ᶜheart [[𓄣]] cared cravet greed greatings …
+
+
 see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]  
 
 [[𒆤]] GEᵈ [[𓊀]] [[gate]] < [[guard]] < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu < [[house]]

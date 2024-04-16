@@ -60,6 +60,19 @@ polished granite and alabaster jars before pottery
 There was considerable overlap between the development status as even today there are hunter gatherer societies.  
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
 
+* 800.000 ? Rafts using bamboo, logs or reeds 
+* ~ 12,000 ya ? Dugout canoes require more advanced tools, like axes, adzes and chisels, initially made from flint 
+* ~ 10,000 BCE ![Petroglyph of boat near Caspian Sea](https://www.iro.umontreal.ca/~vaucher/History/Ships/Prehistoric_Craft/img/Gobustan_petroglyph_small.jpg)
+* ~ 9,500 BCE ? (cirumstancial evidence) Coracles use wicker baskets for the frame. 
+* In Europe leather (reindeer) hide is used to hunt swimming reindeer
+* ~ 8040 BC - 7510 BC  first proven boat! 3 meter wood ['Pesse' canoe](https://en.wikipedia.org/wiki/Pesse_canoe)
+* In North America, Indians developped the birchbark canoe
+* Kayak is a traditional boat made by stretching seal skins over a framework of light driftwood or whalebone and then coating it with whale fat.
+* 6,500 BCE, Northern Nigeria 8 meter [Dafuna canoe](https://en.wikipedia.org/wiki/Dufuna_canoe)
+* Skin boats using leather or bark over a wood frame
+* **wood planks** allowed the construction of large ships for war and commerce around 3,000 BCE. 
+* 5000 BC Oldest proven [Mediteranian vessels](https://www.smithsonianmag.com/smart-news/five-canoes-discovered-northwest-of-rome-are-oldest-boats-ever-found-in-the-mediterranean-180984014/)
+
 * ? Ka: [[basket]]s  
 * ? Ka: care for the dead  
 * ? Ka: hunter-collectors built up stores for long-term food security  
