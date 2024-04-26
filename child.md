@@ -144,6 +144,8 @@ Unfortunately there were strong (linguistic) connections between child and serf 
 
 παῖς paîs fils < παιδί  
 
+# [[pico]]
+
 # [[Born]] > בֵּן ben
 ٻارُ ḇāru 𐌱𐌰𐍂𐌽 barn børn бер ber бала bala ٻال ḇāl Balg bocah putra 𓅭𓇳  
 
