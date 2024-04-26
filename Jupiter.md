@@ -36,3 +36,5 @@ Shabtáy •Šabturn [[Saturn]]
 
 
  ئەرەنتىر‎ (erentir) (archaic), ئوڭاي‎ (ongay)
+
+𓎛 𓐑 𓊪 𓅭 #ḥpy #Hapy <> Jupiter ?
