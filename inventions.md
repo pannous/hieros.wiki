@@ -67,7 +67,10 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? food preservation and conservation Drying, smoking, fermenting, salting, pickling, etc. , adding honey (for sugar)  
 * ? fire => hearth => oven brewery kiln furnace  
 * ? drained tent cities via shoveled ditch trenches => brick and pipe drainage  
-*  
+* 23 ka Ohalo II flint sickles, grain planting
+* 23 ka Ohalo II basalt bowls! and stone mortars?
+* 23 ka Ohalo II and Mal'ta **huts** (wood, ivory) half below ground
+* 16 ka Wadi Hammeh 27 **circular stone buildings** 14m radius, pole support
 * 14 ka Shubayqa Jordan **baked bread**  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 13 ka: dentistry in italy (bitumen fillings) ⇨ 7000 BC in Baluchistan drill  
