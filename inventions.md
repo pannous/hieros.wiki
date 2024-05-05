@@ -69,7 +69,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? fire => hearth => oven brewery kiln furnace  
 * ? drained tent cities via shoveled ditch trenches => brick and pipe drainage  
 ? bead shells perforated
-* 23 ka Ohalo II **flint sickles**, grain and fruit planting (13/100 species = half of 90,000 seeds)
+* 23 ka Ohalo II handled **flint sickles**, grain and fruit planting (13/100 species = half of 90,000 seeds)
 * 23 ka Ohalo II Bromus oat grass as **bait fodder**?  Rubus brambles preservation
 * 23 ka Ohalo II **basalt bowls** 
 * 23 ka Ohalo II and Mal'ta **huts** ([brushwood](https://en.wiktionary.org/wiki/brushwood), ivory) half below ground
