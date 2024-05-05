@@ -73,7 +73,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 23 ka Ohalo II Bromus oat grass as **bait fodder**?  Rubus brambles preservation
 * 23 ka Ohalo II **basalt bowls** 
 * 23 ka Ohalo II , Ein Gev, Azariq and Mal'ta **huts** ([brushwood](https://en.wiktionary.org/wiki/brushwood), tamarisk, ivory) half below ground: base camp?
-* 22 ka stone **mortar and pestle** (Kerbaran culture levante)
+* 22 ka stone **mortar and pestle** (Kerbaran culture levante) “intentional cultivation”  
 * 22 ka Karaneh 1000 **pierced shells** from Mediterranean and Red Seas ( 130 km and 270 km distance)
 either worn as necklaces, headdresses, sewn onto clothing or attached to other artifacts (put on burned hut)  
 * 16 ka **shaft straighteners**  (Çakmaktepe Khiamian culture)
