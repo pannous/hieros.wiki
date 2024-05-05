@@ -84,6 +84,15 @@ didgeridoo < proto-flutes
 TOYS: attles, dolls, spinning tops, and balls, toy propellers out of strips of long leaves  
 game using spinning tops made from a rainforest gourd, beeswax, bark fibre and hardwood. ??  
 
+Before the arrival of modern farmers, both Aboriginal Australians and Papuans engaged in forms of plant management that were sophisticated yet distinctively different from conventional agriculture. 
+
+**Aboriginal Australians**:
+Aboriginal plant management was characterized by a blend of horticulture and wild harvesting rather than formal cultivation. They practiced fire-stick farming, which involved the deliberate setting of fires to manage landscapes and encourage the growth of beneficial plant species. This form of environmental management promoted the abundance of particular plants that were useful for food, medicinal purposes, and tool-making. Key species included various fruits, nuts, seeds, and tubers such as the yam daisy. These practices ensured sustainable food sources and supported the stability and health of ecosystems.
+
+**Papuans**:
+In contrast, Papuans developed a more recognizable form of agriculture that included the deliberate cultivation of plants. They are known for early forms of agriculture in the highlands, dating back at least 10,000 years(introduced by sea farers?). Key crops included taro, yams, and bananas, among others. Papuans practiced shifting cultivation, where land was cleared, cultivated for several years, and then left fallow to regenerate. This type of cultivation is part of a broader swidden or slash-and-burn agriculture system. Papuans also engaged in the cultivation of sugarcane, various roots, and leafy vegetables, employing complex multi-cropping strategies to maximize yield and minimize risk.
+
+
 Tents? and Houses?  
 Early Signs of both before Gobekli Tepe: Stone circles as foundation/tent-poles?  
 
