@@ -101,6 +101,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 9000 BC: [White ware](https://en.wikipedia.org/wiki/White_Ware) burned lime **containers**  
 * 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
 * 9000 BC: **Square Houses**, explosive rapid growth of the use of cereals in near East  
+* 9000 BC: house type with **underfloor channels** in Taş Tepeler  
 * 9000 BC: **Mudbricks**, and **clay mortar** in Jericho.  
 * 9000 BC: **rammed** earth **walls** in Fertile Crescent, later stabilized with lime or blood!  
 * 8500 BC: **millet** cultivation 南庄头 Nánzhuāngtóu (& pottery)  
