@@ -55,8 +55,9 @@ Upper Paleolithic to Early Mesolithic
 * 23 ka: **gardening** : intensive usage of plants in the Levant, Ohalo II site  
 * 20 ka: **string** **cordage** found on **fired clay** in Europe, two-ply laid **rope** 7 mm diameter 15 ka  
 * 19 ka: Bullroarer in Ukraine[62]  
-* 18 ka: First and only **settlement** [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)  
+* 18 ka: First **settlements** [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)  
 * 18 ka: painted stones and plaquettes, Kebaran and Europe  
+* 18 ka: pestle and mortar grain grinders spread to egypt
 * 17 ka - 13 ka: [communal](https://ancientegyptonline.co.uk/paleolithic/) **storage**, communal graves, signs of [violence](war)  
 * 16 ka: _**Pottery**_ in China, Korea, Japan[63]  
 * 14.5 ka: **Bread** in Jordan[64][65]  
