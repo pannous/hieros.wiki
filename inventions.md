@@ -74,6 +74,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 23 ka Ohalo II **basalt bowls** 
 * 23 ka Ohalo II and Mal'ta **huts** ([brushwood](https://en.wiktionary.org/wiki/brushwood), ivory) half below ground: base camp?
 * 22 ka stone **mortar and pestle** (Kerbaran culture levante)
+* 22 ka Karaneh 1000 **pierced shells** from Mediterranean and Red Seas ( 130 km and 270 km distance)
 * 16 ka **shaft straighteners**  (Çakmaktepe Khiamian culture)
 * 16 ka Wadi Hammeh 27 **circular stone buildings** 14m radius, pole support
 * 14 ka Shubayqa Jordan **baked bread**  
