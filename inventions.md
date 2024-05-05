@@ -1,5 +1,6 @@
 [Timeline_of_historic_inventions@wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
-pre human inventions: **nests, beds, shelter, stick angler hooks, scratchers , rock hammer clubs and anvils,  sponges** 
+pre human inventions:  
+**nests, beds, shelter, stick angler hooks, scratchers , rock hammer clubs and anvils,  sponges, cups (leaves)** 
 [paleolithic-inventions](paleolithic-inventions)  
 [neolithic-inventions](neolithic-inventions)  
 [[chalcolithic]] inventions  
