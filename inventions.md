@@ -71,8 +71,8 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 23 ka Ohalo II flint sickles, grain planting
 * 23 ka Ohalo II basalt bowls! and stone mortars? 
 * 23 ka Ohalo II and Mal'ta **huts** (wood, ivory) half below ground
-* 22 ka stone **mortar and pestle**
-* 16 ka shaft straighteners  (Çakmaktepe Khimian culture)
+* 22 ka stone **mortar and pestle** (Kerbaran culture levante)
+* 16 ka shaft straighteners  (Çakmaktepe Khiamian culture)
 * 16 ka Wadi Hammeh 27 **circular stone buildings** 14m radius, pole support
 * 14 ka Shubayqa Jordan **baked bread**  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
