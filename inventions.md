@@ -58,6 +58,7 @@ There was considerable overlap between the development status as even today ther
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
 
 * ? Ka: [[basket]]s  
+* ? Ka: plant fiber strings and threads (bone needles?)
 * ? Ka: care for the dead  
 * ? Ka: hunter-collectors built up stores for long-term food security  
 * ? ka: kites, ditches, traps and fences?  
