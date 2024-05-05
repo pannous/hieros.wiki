@@ -94,6 +94,14 @@ Aboriginal plant management was characterized by a blend of horticulture and wil
 In contrast, Papuans developed a more recognizable form of agriculture that included the deliberate cultivation of plants. They are known for early forms of agriculture in the highlands, dating back at least 10,000 years(introduced by sea farers?). Key crops included taro, yams, and bananas, among others. Papuans practiced shifting cultivation, where land was cleared, cultivated for several years, and then left fallow to regenerate. This type of cultivation is part of a broader swidden or slash-and-burn agriculture system. Papuans also engaged in the cultivation of sugarcane, various roots, and leafy vegetables, employing complex multi-cropping strategies to maximize yield and minimize risk.
 
 
+
+**Aboriginal Australians**:
+Aboriginal Australians utilized a variety of natural materials for constructing **shelters**, depending on the climate and region. In the arid and desert regions, shelters were often made from branches and brush, sometimes covered with earth or sand for insulation. In forested and coastal areas, materials such as bark (especially from trees like the paperbark) and leaves were more commonly used. While animal skins were used for various purposes such as cloaks, bags, and water containers, there is no widespread evidence of their use in making tents or large shelters. Their shelters were typically temporary and designed to suit the nomadic aspects of their lifestyle, which involved moving within their traditional lands according to seasonal availability of food and water resources.
+
+**Papuans**:
+In Papua New Guinea, traditional shelters and houses were mostly constructed from plant materials like wood, bamboo, and leaves, including the iconic stilt houses in coastal and swampy areas designed to protect against flooding and pests. In the highlands, materials like grass and tree ferns were used for thatching. Papuans utilized animal hides for various tools and ornaments, but not typically for shelter. Their communities often involved more permanent village setups compared to the more nomadic lifestyle of many Aboriginal Australian groups.
+
+
 Tents? and Houses?  
 Early Signs of both before Gobekli Tepe: Stone circles as foundation/tent-poles?  
 
