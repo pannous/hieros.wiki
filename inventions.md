@@ -1,3 +1,6 @@
+pre human inventions:  
+**nests, beds, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils,  sponges, cups (leaves)** 
+
 [Timeline_of_historic_inventions@wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
 [[archaic-inventions]]
 [paleolithic-inventions](paleolithic-inventions)  
@@ -74,6 +77,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 5000 BC Oldest proven [Mediteranian vessels](https://www.smithsonianmag.com/smart-news/five-canoes-discovered-northwest-of-rome-are-oldest-boats-ever-found-in-the-mediterranean-180984014/)
 
 * ? Ka: [[basket]]s  
+* ? Ka: plant fiber strings and threads (bone needles?)
 * ? Ka: care for the dead  
 * ? Ka: hunter-collectors built up stores for long-term food security  
 * ? ka: kites, ditches, traps and fences?  
@@ -83,11 +87,21 @@ The following list gives estimates of carbon dating, the true inventions might h
 * ? food preservation and conservation Drying, smoking, fermenting, salting, pickling, etc. , adding honey (for sugar)  
 * ? fire => hearth => oven brewery kiln furnace  
 * ? drained tent cities via shoveled ditch trenches => brick and pipe drainage  
-*  
+? bead shells perforated
+* 23 ka Ohalo II handled **flint sickles**, grain and fruit planting (13/100 species = half of 90,000 seeds)
+* 23 ka Ohalo II Bromus oat grass as **bait fodder**?  Rubus brambles preservation
+* 23 ka Ohalo II **basalt bowls** 
+* 23 ka Ohalo II , Ein Gev, Azariq and Mal'ta **huts** ([brushwood](https://en.wiktionary.org/wiki/brushwood), tamarisk, ivory) half below ground: base camp?
+* 22 ka stone **mortar and pestle** (Kerbaran culture levante) “intentional cultivation”  
+* 22 ka Karaneh 1000 **pierced shells** from Mediterranean and Red Seas ( 130 km and 270 km distance)
+either worn as necklaces, headdresses, sewn onto clothing or attached to other artifacts (put on burned hut)  
+* 16 ka **shaft straighteners**  (Çakmaktepe Khiamian culture)
+* 16 ka Wadi Hammeh 27 **circular stone buildings** 14m radius, pole support
 * 14 ka Shubayqa Jordan **baked bread**  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 13 ka: dentistry in italy (bitumen fillings) ⇨ 7000 BC in Baluchistan drill  
-* 12 ka: chert arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)? usage as **awls** and **drills**  
+* 12 ka: Ein Gev tools for spinning **thread**  
+* 12 ka: **chert** arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)? usage as **awls** **drills** knives 
 * 12-11 ka: **Agriculture** in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) [Karaca](https://en.wikipedia.org/wiki/Karaca_Da%C4%9F)  
 * 12–11 ka: **Domestication** of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
 * 11.5 ka houses were built on the ground level (before: half below ground)  
@@ -97,10 +111,13 @@ The following list gives estimates of carbon dating, the true inventions might h
 * 11 ka: Constructed stone monument, **megaliths** – Göbekli Tepe, in Turkey  
 * 11 ka: vat-fulls of **porridge** and **stew**, made from grain coarsely ground and processed on an almost industrial scale ⇨ [gobekli](https://www.nature.com/articles/d41586-021-01681-w)  
 * 11 ka: gobekli 10,000 grinding stones and nearly 650 carved stone platters and vessels, up to 200 litres of liquid  
-* 9000 BC: Polished basalt axe & [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing?  
+* 9700 BC Khiam worship of the Woman and the Bull
+* ? ka: Sultanian replaced Khiam microliths by **bifacial core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze).
+* 9000 BC: Polished **basalt axe** & [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing? [lentil](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Lentil) domestication
 * 9000 BC: [White ware](https://en.wikipedia.org/wiki/White_Ware) burned lime **containers**  
 * 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
 * 9000 BC: **Square Houses**, explosive rapid growth of the use of cereals in near East  
+* 9000 BC: house type with **underfloor channels** in Taş Tepeler  
 * 9000 BC: **Mudbricks**, and **clay mortar** in Jericho.  
 * 9000 BC: **rammed** earth **walls** in Fertile Crescent, later stabilized with lime or blood!  
 * 8500 BC: **millet** cultivation 南庄头 Nánzhuāngtóu (& pottery)  

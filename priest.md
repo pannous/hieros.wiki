@@ -1,4 +1,29 @@
+[𓍛](https://github.com/pannous/hieros/wiki/%F0%93%8D%9B) ḥm [𓇅](https://github.com/pannous/hieros/wiki/%F0%93%87%85)
+
 [𓎳](𓎳)  
+
+[[𓂗]] | soul priest
+
+𓄥 𓄿 | priest (who clothed the god) | Shaman
+𓋴 𓅓 𓀀 | a priest | Shaman
+𓋴 𓐧 | priest | Shaman @ [[moon]]
+
+𓀀 | [[MONK]] | lector (priest) |  
+𓀀 | MIN | soul priest | <> [[Amun]] [[Amen]]
+
+[[𓐧]]
+
+𓇼 𓏏 𓏤 | priesthood |  
+𓇼 𓏏 𓏤 𓀀 𓏥 | priesthood, staff
+𓇼 𓇳 𓏏 𓀀 𓏪 | priesthood | 
+𓃹 𓈖 𓏏 𓇼 𓏥 | priesthood | santana
+
+
+𓃂 | serve as priest | to pure => purist
+𓃂 𓈗 | serve as priest |  
+𓃂 𓈗 𓀀 | Wab priest | Pfuscher
+
+𓀆 𓃀 𓅱 𓏏 | priestly service | tri?but
 
 𒍬 #bārûˢ ≈ par.uz 𒍬 priest "diviner" 
 
@@ -57,3 +82,10 @@ see [[𒋖]] prayer
 LAGAR,𒇬,𒇬,𒇬,𒇬,sharman, priest,vs LU=man! 
 
 𒂗,'*Man''kind',Bal / lord / priest 
+
+𓃢 𓅱 𓏏 𓐎 𓏤 𓍘 𓇋 | a priest | ←
+
+𓆑 𓎡 𓏏 𓏮 𓁸 | shorn priest | Fakir
+𓇋 𓇋 𓂡 𓀀 | soul priest |  
+
+
