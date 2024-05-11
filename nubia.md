@@ -15,6 +15,8 @@
 𓊃 𓏏 𓐮 𓇿 𓈉 𓀀 𓏼 | Setian | Sudanese Ta-setis “Nubians” Satan s ⋍ Opponents  
 𓇿 𓈅 𓊪 𓅘 𓎛 𓋴 | Nubia | strange mix of above  
 
+𓏃 𓈖 𓏏 #ḫnt •ḫnubt cənub جنوب gunūb™ "south" <> ה[[nubia]]™
+
 
 𓋞 𓋟 "golden south" Nubia النوبيون Noba Nobī  جَنُوب janūb جنوب jonub "south"
 although there is no such usage of the term as an ethnonym or toponym that can be found in known Egyptian texts

@@ -6,7 +6,7 @@
 [[𓍛]] 'Hermes' Meißel [[Mace]] мөчир möčir  
 [[𓍛]]  Ἑρμῆς 𒊩𒇬	emeš emezi (SAL+LAGAR)	priest ⇔ en  
 [[𓍛]] Majesty (Machtsymbol)  
-[[𓌂]]𓅓𓏏 𓏥 Macht ⇔ [[Machete]]  
+[[𓌂]]𓅓𓏏 𓏥 Macht ⇔ [[Machete]] mattock (Maurerhammer, Breithacke, Haueisen) 
 [[𓌃]] mot / bat  
 [[𓆢]] [[𓍋]] 𓆢 [[𓍊]] Narmer  
 [[𓌹]] hamour Hammer  𓄿𓄟𓋴[[𓌄]]  

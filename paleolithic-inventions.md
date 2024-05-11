@@ -1,5 +1,9 @@
 [inventions](inventions) [wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
 
+
+Lower Paleolithic & pre human [[archaic-inventions]]:  
+∞, singing, nests, beds, twich roofs, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils,  sponges, cups , chisel, lever , spades… , medicine, [raft](boat) ?
+
 Middle Paleolithic  
 
 The dawn of homo sapiens around 300 ka coincides with the start of the Middle Paleolithic period. Towards the middle of this 250,000-year period, humans begin to migrate out of Africa, and the later part of the period shows the beginning of long-distance trade, religious rites and other behavior associated with Behavioral modernity.  
@@ -31,6 +35,11 @@ Three different innovation events relating to **fire**:
 * 70-60 ka: oldest **needle**, at Sibudu  
 [Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)  
 * ? ka Baskets and nets  
+* ? ka 𓐎 bucket  
+
+[[FIRE]] camps , fire clearing , torch , hardening
+[[FIRE]] => [[cook]] cooking, roasting, grilling
+𒆬 KUG ⇔ cook  𒆬𒆪  kuk-ku [[cake]] (kitchen/metal) 𒌑𒆪𒊌 u₂ku-uk	"to burn"
 
 Upper Paleolithic to Early Mesolithic  
 

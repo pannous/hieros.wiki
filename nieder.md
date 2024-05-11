@@ -14,6 +14,9 @@
 𓈖 𓆓 𓐩 𓋴 𓅪  𓀀 | commoner, citizen |  normal 𓈖𓆓𓀀 - 𓐩𓋴𓅪𓀀 Bürger?  
 𓈖 𓆓 𓋴 𓅱 𓅪  𓏥 | low estate | Niesche ++  
 
+𓏄 𓏅 𓏆 𓏃 𓈖 𓏏 #ḫnt #Khent Kante nieder "down south" vs hinter [[𓄖]]𓏏  
+
+
 [√nadû](oracc.museum.upenn.edu/rinap/rinap5/sig?☣%40rinap%2Frinap5%25akk%3Aad-di%3Dnadû[throw (down)%2F%2Fplace]V´V%24addi)  
 
 √nadû 𓀒 nieder THROW DOWN [[don]] place, lay, put down 𓂞𒋗  

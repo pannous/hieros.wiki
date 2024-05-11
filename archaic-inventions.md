@@ -1,7 +1,11 @@
-Archaic inventions are those that predate mankind: 
+Archaic inventions are those that predate [[paleolithic-inventions]] of mankind: 
+
 • singing
 • poking-sticks 
 • building (nests)
+
+nests, beds, roofs, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils,  sponges, cups (leaves) , chisel, lever , spades… , medicine, [raft](boat) ?
+
 
 can already be observed in other animals
 

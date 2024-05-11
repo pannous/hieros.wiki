@@ -29,3 +29,5 @@
 𓇋 𓏶 𓅱 𓏥 𓄡 𓏏 𓏤 | thoughts |
 
 μανία mânie mania mad rage *mn̥yétor √mind 𒅺	murgu₃ murgu ma.rage	mageba in გაშმაგება gašmageba 	
+
+𓇋 𓅱 𓐍 𓅓 𓂜 | ignorant | 𓅱 𓐍 wren.k ≈ wrong 𓅓 𓂜 m.nt ≈ ment

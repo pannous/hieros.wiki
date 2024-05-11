@@ -7,15 +7,31 @@ south ≈ šūti šūtu in
 
 𓇔 𓂋𓇓 R·SU #rsw ⲣⲏⲥ [[raš]] 𓁶 𓏤 𓇔 | the South | [[𓁶]] vs [[rück]]
 
-𓇔 𓇓𓂋 SU·R  suður > [[bu]]şûr başûr sûr *silatan "Süden" *salatan @Malay "south"
+𓇔 𓇓𓂋 SU·R  Spanish: sur [[π]]şûr başûr "base, south" 
 
-𓇔 𓇓𓂋 SU·R  suður > ðurᵘᵐ דָּרוֹם darόm <> drome
+𓇔 𓇓𓂋 SU·R  suður > [[bu]]şûr başûr sûr *silatan "Süden" sul *salatan @Malay "south"
+
+𓇔 𓇓𓂋 SU·R  suður > ðurᵘᵐ דרום dorem דָּרוֹם darόm <> drome
 
 𓇔 𓇓𓂋 Sirocco south wind 
 
 𓇔 Res in 𓈣 (Sapi-Res)
 
 𒉆𓇔 nam.raš نیمروز nimruz
+
+
+𓏃 𓈖 𓏏 #ḫnt [[ה]]nótos νότος nieder "south"
+𓏃 𓈖 𓏏 #ḫnt кӑнтӑр kănt̬ăr Kanton "south" 
+𓏃 𓈖 𓏏 #khnt көньяҡ könyaq™ "south"
+𓏃 𓈖 𓏏 #ḫnt •ḫnubt cənub cenüp جنوب gunūb™ ᏧᎦᏃᏮᎢ "south" <> ה [[nubia]]™ जनूब janūb 
+
+[[reverse]]
+𓏃 𓈖 𓏏 #khnt တောင် taung "south" [[reverse]]
+𓏃 𓈖 𓏏 #ḫnt ডান ḍan down 𓏃 𓏏 𓈖 reverse 南 nàng
+𓏃 𓈖 𓏏 #khn™ দক্ষিণ dokkhin "south"  दक्षिण dakṣiṇa 
+𓏃 𓈖 𓏏 #ḫnt תימנא taymnā "south"
+𓏃 𓈖 ™ #xn™ दक्षिण dakṣiṇ दक्खिन dakkhin दक्खण dakkhaṇ दखन dakhan <> xeno
+𓏃 𓏏 𓈖 selatan "south" salatan *silatan Volapük: sulüd "Süden" 
 
 
 𓇔 𓏮 𓈅 | southern, south of, South |  

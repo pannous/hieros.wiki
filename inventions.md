@@ -1,11 +1,10 @@
-pre human inventions:  
-**nests, beds, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils,  sponges, cups (leaves)** , Heilpflanzen
+[[archaic-inventions]] pre human inventions:  
+nests, beds, roofs, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils,  sponges, cups (leaves) , chisel, lever , spades… , [[axe]]s, medicine, [raft](boat) ?
 
 [Timeline_of_historic_inventions@wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
-[[archaic-inventions]]
 [paleolithic-inventions](paleolithic-inventions)  
 [neolithic-inventions](neolithic-inventions)  
-[[chalcolithic]] inventions  
+[[chalcolithic]] inventions ∞ 
 Bronze Age on wikipedia is inprecise/outdated:  
 Arsenic bronzes started earlier and in Anatolia, Caucasus, the Balkans.  
 
@@ -63,7 +62,7 @@ polished granite and alabaster jars before pottery
 There was considerable overlap between the development status as even today there are hunter gatherer societies.  
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
 
-* 800.000 ? Rafts using bamboo, logs or reeds 
+* 800.000 ? Rafts using bamboo, logs or reeds see [[boat]]s
 * ~ 12,000 ya ? Dugout canoes require more advanced tools, like axes, adzes and chisels, initially made from flint 
 * ~ 10,000 BCE ![Petroglyph of boat near Caspian Sea](https://www.iro.umontreal.ca/~vaucher/History/Ships/Prehistoric_Craft/img/Gobustan_petroglyph_small.jpg)
 * ~ 9,500 BCE ? (cirumstancial evidence) Coracles use wicker baskets for the frame. 
@@ -76,10 +75,17 @@ The following list gives estimates of carbon dating, the true inventions might h
 * **wood planks** allowed the construction of large ships for war and commerce around 3,000 BCE. 
 * 5000 BC Oldest proven [Mediteranian vessels](https://www.smithsonianmag.com/smart-news/five-canoes-discovered-northwest-of-rome-are-oldest-boats-ever-found-in-the-mediterranean-180984014/)
 
+In the hierarchy of inventions, axes play an important role with many very different models developing over time
+𓈔 𓌎 𓍈 𓍇 𓍉 𓌏 𒂆 𒂇 𒀉
+
+* ? Ka: tranchet axes ( Acheulean & Mesolithic )
+* ? Ka: **blunt polished axes** ( Neolithic )
+* ? Ka: log [[path]]ways (Europe pathways of half-logs )
 * ? Ka: [[basket]]s  
 * ? Ka: plant fiber strings and threads (bone needles?)
 * ? Ka: care for the dead  
 * ? Ka: hunter-collectors built up stores for long-term food security  
+* ? Ka: clearing forests as hunting ground (deer love grass)
 * ? ka: kites, ditches, traps and fences?  
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
 * ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
@@ -114,6 +120,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 9700 BC Khiam worship of the Woman and the Bull
 * ? ka: Sultanian replaced Khiam microliths by **bifacial core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze).
 * 9000 BC: Polished **basalt axe** & [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing? [lentil](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Lentil) domestication
+* 9000 BC: wooden poled huts / **tepee** and [[boat]]s in Europe before settlers! Howick, Star Carr
 * 9000 BC: [White ware](https://en.wikipedia.org/wiki/White_Ware) burned lime **containers**  
 * 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
 * 9000 BC: **Square Houses**, explosive rapid growth of the use of cereals in near East  

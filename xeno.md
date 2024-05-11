@@ -21,3 +21,5 @@ Some sounds are not  truly  complicated but just sit in the middle between two f
 greek semi < [[δ]][[ε]]μη⋍dsemi > demi  
 
 of these foreign sounds result in [[sound change]]s and ultimately the disappearance and appreciation into vowels  
+
+𓏃 𓈖 ™ #xn™ दक्षिण dakṣiṇ दक्खिन dakkhin दक्खण dakkhaṇ दखन dakhan <> xeno
