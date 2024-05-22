@@ -43,3 +43,5 @@ Cognate with Ancient Greek φλέω phléō, “to abound” φλύω phlúō �
 𓈘 | weaver | ὑφαίνω huphaínō  explicit river connection!
 𓎛 𓃀 𓋴 𓋳 húphasma ὕφασμα "cloth" vs [[Tuch]] @ Tigris ? 
 𓉗𓏏𓉐𓂓𓏤𓊪𓏏𓎛 [[Egypt]] <> hide, carpet
+
+π Ahramat Branch = "pyramid branch" of the nile, now dried up

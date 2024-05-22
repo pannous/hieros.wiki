@@ -2,6 +2,8 @@
 
 [[𓂓]] •dvrkar / kvrkar  
 
+𓅜 𓐍 𓅱 𓏛 𓏥 | work 
+≈
 𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ Bücker Buckler buttler 
 𓅡 𓎡 𓀀 | servant | Pflücker 𒌴 ur₄ 𒄯 ḪAR harvest "to pluck; to harvest" <> Plackerei
 𓅡 𓎡 𓂡 | WORK, work (for someone), pay taxes, work (horses), carry out (a task), enslave |  

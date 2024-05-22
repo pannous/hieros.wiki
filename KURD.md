@@ -11,3 +11,5 @@
 𓐍 𓏏 𓆑 𓀀 | enemy | χθρός *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet 𓐍𓏏𓆑 !  
 
 𒇽 𒉽𒎌 𒅀 LÚ.KÚRᵗMEŠ-ia  "my enemies"  
+
+𓅜 𓐍 𓅂 | a remote people | Achaeans √Kurd …
