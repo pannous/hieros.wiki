@@ -167,6 +167,7 @@ glyph|meaning|note
 𓂋 𓏏 𓈖 𓏌 𓈉||Retenu (Syria)|RitenPa-Retune = Palestine  
 𓆎 𓅓 𓅨 𓂋 𓈉|region|Khem??  
 𓅱 𓂧 𓂋 𓏏 𓈉|region|> Ort  
+𓋴 𓅓 𓂧 𓏏 𓈅 𓀀 𓏥 | subjects, subordinates | sämtliche Semiten √sym √total Deutsch
 𓅱 𓎛 𓏏 𓈉|village|> Ort  
 𓅱 𓎛 𓏏 𓊖|village|> Ort < Maht?  
 𓅱 𓎛 𓇋 𓇋 𓏏 𓊖|village| hurriet  
@@ -225,3 +226,5 @@ Darius I statue subject countries ( 𐎭𐎠𐎼𐎹𐎺𐎢𐏁 דָּרְיָ�
 𓇿 𓈅 𓊪 𓍿 𓅓 𓎛 𓅱 | Libya | Terra 𐎱𐎢𐎫𐎠𐎹𐎠 p-u-t-a-y-a (-mahw)  
 𓇿 𓈅 𓊪 𓅘 𓎛 𓋴 | Nubia | Satrap Nubhes?  
 𓅓 𓂝 𓎼 | Maka | 𐎶𐎣  
+
+alisteinen (fi) alamainen (fi), mañiye m (male), mañiya f (female); subordinates ;)

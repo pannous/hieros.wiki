@@ -1,4 +1,4 @@
-# Band [[2]] ⇔ [[PAN]]  
+# Band [[2]] ⇔ [[PAN]]
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷 [[pan]]/[[par]]ᵗ/[[band]] ⇔ 𓏲 𓍢 𓍬 wr/wn/wnd  
 
@@ -72,3 +72,17 @@ penis ?
 𓅱 𓂧 𓈖 | record (royal titulary) | ⋍writing ⇔ Band ™  
 
 𓅓 𓐍 𓏏 𓃀 𓏏 𓊌 | an ornament (of gold) | Makrit-Band ?  << specific!  
+
+𓐎 𓏏 𓀜 |	bandage, bind |
+𓐎 𓂝 	| bandage, bind |
+𓐎 𓂝 𓀀 |	embalmer, bandager |
+𓐎 𓏏 𓂡 𓀀 | embalmer, bandager |
+𓅱 𓏏 𓐎 𓀀 |embalmer, bandager | @
+𓅱 𓏏 𓍔 𓅂 𓏲 𓋳 𓏤 𓏥 | bandages, wrappings | ≈
+𓅱 𓏏 𓎫 | bandage, bind | ≈
+𓏲 𓏏 𓐎  | bandage | Gewinde ≈
+𓋴 𓅱 𓂧 𓅱 𓂧 | bandage | Gewinde… < Gebinde :
+𓋴 𓃀 𓈖 𓍱 |  bandage | #sbn ⲥⲉⲃⲉⲛ seben! Gebinde (ver)Band 
+𓂬 𓊪 𓋳 |  bandage | punch ≈ bandage
+𓂣 𓊪 𓋳 |  bandage | 𓅷 𓄿 𓅓 𓍱 
+𓐎 𓏏 𓅱 𓍱 |	mummywrapping | 𓏏 𓅱 𓍱 Tuch ?

@@ -80,7 +80,6 @@ Narmer	𓆢𓍋󴇚 𓆢󴡨󴇚 <> 𓇅𓆜𓀷 Wazner
 Hor-Aha	𓅃𓉻 ≈ 𓅃𓋹
 𓆢𓍋 ~ Min wegen 𓍊 monk und 𓆢 ~ 𒀭𒊹 Min star / மீன் mīṉ fish in [[dravidian]]
 
-
 2. Athotís @ Memphis	𓍷𓏏𓏏𓇋 ⥋ 𓏏𓇋𓅱𓀷 anatomy
 Teti ≠ Iti ≠ Ita !
 Djer	𓍷𓇋𓏏𓄿   
@@ -100,11 +99,11 @@ Septi 𓈈𓈈󴥾 ⩮ Qenti ⩮ Den
 
 3. Kenkenés Cencenes <> 𓂧𓈖
 Khenthap 𓐍𓈖𓏏𓀾 𓎛𓐑𓊪𓀭 Musician of Hapi "mother" •queenth of harp
-Merneith 𓌹𓂋𓋎 !
-
+Merneith 𓌹𓂋𓋎  mother of 󳲌𓂧𓈖 Den Don Daniel (5.)
+<>
 4. Vavenephis @ Cho < •Babenep ~
 Merbapen	𓌸𓂋𓊸𓊪𓈖𓍷  ⥋ ( 󴓤 𓐐 )
-Merbiapen 𓌻𓂋𓍅𓊪𓈖 
+Merbiapen 𓌻𓂋𓍅𓊪𓈖 <> Merneith
 Meribiap  𓌻𓂋𓈞𓊪󴥾
 Miebîdós	𓍷𓌻𓂋𓈞𓊪 ⥋  Niebaïs@Manetho
 
@@ -121,7 +120,9 @@ Qenti	 𓂧𓈖𓏏 ⥋
 Kénkenes	𓂧𓈖 ~ Cencenes (4.)
 Qenqen	𓂧𓈖 ≈
 Den	󳲌𓂧𓈖  Dewen Udimu "Oúsaphaîdos" "Khasti"
+Den	󳲌𓂧𓈖  [[Don]] Daniel 'God is my Judge' @ Susa! Shush-e Daniyal
 Sepati 𓍷𓈈𓈈 𓍷𓈐? see Itaⁿ 󳲌𓈈 Djet/Djer
+Daniel & Seth in the Abrahamic religions, was the third son of Adam and Eve.
 
 6. Niebais
 Anedjib	𓍷󳁥 ⥋

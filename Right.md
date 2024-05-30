@@ -26,6 +26,8 @@ RE- [[𒊑]] REᵏ [[rück]] prefix
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ Yemen (West of Mesopotamia, Susa, Elam … )  
+Yemen (right of Arabia when facing the sunrise)
+Benjamin <> Amun
 
 𒍠 imittu ⇔ [[Maat]] ™  
 𒍠 al'imittu limit !  

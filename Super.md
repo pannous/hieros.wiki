@@ -150,3 +150,5 @@ Jumper Jumbo < •TCMPAR
 𒋗𒁍 šu.pur "sprout" #dubul 𒋗 ≈ 𓂧 δu  
 
 𒈌	𒇽 •don ≈ 𒆕𒉈 DU₃:;𒉈 du₁₄;du₁₇	dud	combat, strife, discord, quarrel	युद्ध ᵈyuddh Streit  جنگ وجدل jang o ᵈjadal झगड़ा jhagadā ცუდი კრება tsudi kreba discord  
+
+𒀀𒊭𒊑𒁺 	a-ša-re-du 1. [[serpent]] 2. super, first and foremost, pre-eminent

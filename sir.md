@@ -84,9 +84,12 @@
 𓋴 𓇋 𓎛 [𓃶](𓃶) nobles syrier sharifa : officials  
 𓋴 𓂝 𓎛 [[𓋩]]||rank, dignity, dignities (Plural), honours (Plural)| sharif ⇔ Sacre [Sankt](sankt) [𓋩](𓋩) [𓃶](𓃶)  
 
+
 ⇔ [𓁷](𓁷) 𓂋 Super Ober Herr  
 
 
 ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader  
 
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen Horus hier? •[[Sir]] (ⲟ=𐤏) ⇔ [[Zar]]  
+
+𓋴 𓅁 | head of family |

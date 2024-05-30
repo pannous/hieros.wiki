@@ -149,3 +149,4 @@ Khmer: ជាងតម្បាញ (chéangtâmbanh)
 Hindi: जुलाहा (hi) m (julāhā), बुनकर (hi) m (bunkar)
 Assamese: তাঁতী (tãti), শিপিনী f (xipini), তাঁতিনী f (tãtini), বোৱনী f (büni), জোলা (züla)
 
+𓐎 𓏏 𓅱 𓍱 |   mummywrapping | 𓏏 𓅱 𓍱 Tuch ?

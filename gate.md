@@ -48,6 +48,9 @@ gate < grind ?
 # bab
 [[𒁀]]𒁍 	ba-bu 	door, gate @ Babel [[Babylon]]
 
+𓋴 𓃀 𓐍 𓏏 𓉓   | portal | shop?gate 
+𓋴 𓃀 𓇼 𓄿 𓉐 | door •jamb |#sippu 𒍠𒂃	za₃-du₈	zadu	"doorjamb" < "shoulder" side
+
 # [[door]] [[pass]]
 GATE Tor դարպաս  dɑɾpɑs дарбаза (ky) (darbaza) द्वार (hi) m (dvār) دوار‎ m (dvār), دَرْوازَہ‎ (darvāza),   εξώθυρα exóthyra  دەرۋازا‎ (derwaza)  darvoza (uz) дарвоза (tg) (darvoza), дар (tg) (dar)  دروازه‎ (ps) f (darwāza)  tarangkahan  dergeh (ku), derwaze (ku) द्वार (hi) m (dvār)
 Persian: در‎ (fa) (dar), دروازه‎ (fa) (darvâze)

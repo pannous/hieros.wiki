@@ -71,3 +71,5 @@ from tōtus “all, whole, entire”, of unknown origin. Perhaps related to Osca
 ⇔ totem clan titles  
 
 𒂉 ضَرَطَ ḍaraṭa = toot ≈ tout 
+
+𓋴 𓅓 𓂧 𓏏 𓈅 𓀀 𓏥 | subjects, subordinates | sämtliche Semiten √sym√tota Deutsch

@@ -4,7 +4,8 @@
 
 𓏏𓏏 tits τιτθός titthós teta 𐎘𐎄 ṯid Zitze 𓂒𓂒 ثَدْي ṯady ديد dēd ⇔ 𓃀 𓈖 𓏏 𓏏 𓂒 𓄹 𓏥  
 [𓆴](𓆴) Zeit at [[𒌓]] ... a.d.  
-[[𒃮]] ≠ 𒂃  TUḪ, DU8 (𐎔𒊺 DUDŠE ) tits 𓏏𓏏  
+[[𒃮]] ≠ 𒂃  TUḪ, DU₈ (𐎔𒊺 DUDŠE ) tits 𓏏𓏏  
+𒂃 ≈ 𒌅𒇻 tulu 𒅕𒌅 ᵇir-ˢtu breast 𒌅 <> 𒌉 DUMU
 𒋼𒂊𒋫𒀭 te-e-ta-an Titten (vulgar) tits  
 
 𓏏𓏏 Zitze 𓂒𓂒 čižži дзидзи ʒiʒi ծիծ cic цицка cicka ⲕⲓϥⲓ कुच kuca ⲕⲓϥⲓ 𓂒𓂒  
@@ -15,12 +16,12 @@
 
 𒇖 akkan akan "nipple, teat, udder" Akk. şertu  
 
-𓎟𓆴 πάντοτε always, at all times ⇔ [[total]]  
-
 vs  ممه mame @ mum,mammals  
 
-𒌓 tit : Zeit (time)  
+# 𒌓 tit : Zeit (time)
 𓏏 𓄿 𓄿 𓏏 𓏯 𓇳 ta'at 𒌓 tit Zeit "this time" ⇔ 𓄿 horus hour hawk  
+
+𓎟𓆴 πάντοτε always, at all times ⇔ [[total]]  
 
 𓎬 #tjt tyet Isis-knot, knot of Isis or girdle of Isis 𓊨 𓏏 𓆇 𓁐 ꜣst 'Steia 𓇼 ⇔ 𓍯 𓃾 𓆷 Stier (f!) ⇔ astra Astarte  
 

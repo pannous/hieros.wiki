@@ -308,3 +308,5 @@ Haut <> häuten
 𒇲	la₂ line / row Reihe <> serial sıralı "ordered"
 
 λιτός litós => s'lit ≈ schlicht <> stone ?
+
+𓋴 𓃀 | lowing (of cattle) | se𓃀boh/bah Geblök Gebrüll …

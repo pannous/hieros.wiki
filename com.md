@@ -245,3 +245,12 @@ From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-Euro
 
 
 圈 quān juān chain confine(ment)
+
+
+𓋴 𓅓 𓀁 | help, succour | <> sammeln? √zusamm √sym… 
+𓋴 𓅓 𓀁 | help, succour | √sym సాయం sāyaṁ <> सहाय sahāya.mu/mak
+𓋴 𓅓 𓀁 | help, succour | √sym √com көмө kömö кумек kumek کمک komak cúnamh +++
+𓋴 𓅓 𓀁 | help, succour | مُسَاعَدَة musāʕada
+
+
+𓋴 𓅓 𓂧 𓏏 𓈅 𓀀 𓏥 | (collective n.) subjects, subordinates, compulsary labour | sämtlich <> smite Semite

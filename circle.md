@@ -219,7 +219,7 @@ dāyrá دايره | rudè, rudi Rad [[reverse]]
 
 circle > Kugel  
 
-𓋴 𓄲 𓂋 𓂻 | cause to circulate| circle ⇔ 𓋴 𓄲 𓂋 +++  
+𓋴 𓄲 𓂋 𓂻 | cause to circulate| stirr / circle ⇔ 𓋴 𓄲 𓂋 
 
 # curve
 [[𓏘]] curve Kerbe ⇔ [[carve]]  
@@ -494,3 +494,4 @@ chícharo "pea"
 žirnis
 zirnis 
 … <> ዐተር ʿätär
+

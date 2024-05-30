@@ -1,4 +1,4 @@
-# lotus  
+# lotus
 
 𑁍 LOTUS [[Brahmi]] sign  
 
@@ -11,7 +11,9 @@
 𓊃 𓈙 𓈙 𓈖 𓆸 | lotus |  Silily Laila Lilie / ciCylon / Sicily  
 
 
-𓆹 bud Blüte 𓆸 phyto [[𓆰]] Blatt plant  
+𓆹 bud 𓆺 Blüte 𓆸 phyto [[𓆰]] Blatt plant  
+
+𓇕 𓇚 𓇊 𓇈
 
 𓎛𓃀𓏏𓆰 [[herb]]s [[reanalysis]] :  
 

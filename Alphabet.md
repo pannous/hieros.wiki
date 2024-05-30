@@ -10,7 +10,7 @@ Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc)
 
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.
 
-𓄿 𓂝 𓃀 𓍿 𓏏 𓂧 𓇋 𓇋 𓎼 𓉔 𓇋 𓆳 𓎡 𓐍 𓏯 𓅓 𓈖 𓏲 𓊪 𓏘 𓂋 𓍯 𓋴 𓏏 𓅱 𓅳 𓏴 𓏭 𓊃
+𓂝 𓃀 𓍿 𓏏 𓂧 𓇋 𓇋 𓎼 𓉔 𓇋 𓆳 𓎡 𓐍 𓏯 𓅓 𓈖 𓏲 𓊪 𓏘 𓂋 𓍯 𓋴 𓏏 𓅱 𓅳 𓏴 𓏭 𓊃 + 𓄿 𓎛 𓈙
 
 The following are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [Gardinger signs](Gardiner-signs). You can search and enter those signs with the online [Dictionary/Keyboard](http://hieros.pannous.com/)  
 
@@ -26,6 +26,7 @@ E|[𓇋](𓇋)|fEather 𓏭|fEδer leicht (V)ι,e,i,a,ey ו ee↔i
 F|[𓇋](𓇋)|Fieder[𓆑](𓆑)|𓇏fen 𓇌Viper phython=PhSn=:ϝn φϑظ  
 G|[𓎼](𓎼)|Ɠiebel[𓏘](𓏘)|Kübel piK γ,κ,Γ,g,χ [𓌨](𓌨)[𓊖](𓊖)𒆸Gur  𒂷ĝa Korb  
 H|[𓉔](𓉔)|HOuse| Hair[𓎛](𓎛)𓍢𓏲 Hundreh[𓅱](𓅱)𓏲=100 hE𒂍  
+Ḫ|[[𓎛]]|Ḫelix|
 I|[𓇋](𓇋)|fIeder|[𓏤](𓏤) (V)ι,e,a,ey,𓇌,ee=i,y  
 J|[𓆳](𓆳)|𓇋𓇋|Jahr[𓇺](𓇺)year [𓆓](𓆓)dj Ja?𓆶𓆴 [Jana](Inanna)  
 K|[𓎡](𓎡)|Kelle| [𓆼](𓆼) kilo k-l-l=[𓎟](𓎟) 𓎡𓎡𓇰  
@@ -36,7 +37,7 @@ N|[𓈖](𓈖)|NiL[𓌳](𓌳)|NAUtik 𓈖𓏤=𒈾 NAr.mer [𓈗](𓈗)mnuwave 
 O|[𓍯](𓍯)|όριο|rho ϱ 𓍯rogue 𓂣A&O𓂝 o < p𓊪/k口/m𓂋/r𓂋/w𓊪/wh[𓏲](𓏲)/h𓉔  
 Po|[𓊪](𓊪)|pad𐦈/pool| who𓊪[𓏲](𓏲)  𒉺𐠞匹pǐ πⲠב𐀡𐠡Ⳁϱρрro pan ἀπο  
 Q|[𓏘](𓏘)|Quarꜩ| 𓈎𓏇𓇋𓇋 Gummi 𓌽[𓂋](𓂋)Gersten Korn [𓎡](𓎡)⋍q [𓎼](𓎼)[𓐎](𓐎)[𓁷](𓁷)𐀣  
-R|[𓂋](𓂋)|eaR|ohR àr arse ϱρрrot=Mund@Rus  [𓏲](𓏲)round roài® 𓂌𓂍rayns  الفم  
+R|[𓂋](𓂋)|eaR|ohR àr arse ϱρрrot=Mund@Rus  [𓏲](𓏲)round roài® 𓂌 𓂍 reciproke rayns  الفم  
 R|𓍢[𓏲](𓏲)ϱ| 𓍯𓍢𓏲 |rogue rhound⋍100  
 S|[𓋴](𓋴)|[𓏏](𓏏)[𓆓](𓆓)|S'S C'S ß Γ ʃ δ 𓏏 Ⲋ𓆓 Shad[𓈙](𓈙)Sea  
 T|[𓏏](𓏏)|Teig|Dough 𓏏𓏏TiT tick𓏴tag𓏵Tag [𓏏](𓏏)th⋍s [[𓍔]] [[𓍘]] [𓄜](𓄜)[𓄛](𓄛)  
@@ -46,6 +47,7 @@ W|[𓅳](𓅳)|uu[𓏲](𓏲)𓍢|ων waw 𓍢rwound 𐀸 𓎛wHr wΩm -mos µh
 X|[𓏴](𓏴)|𓏵|𐄂χX 𐠷=CS 𓎡𓋴 𓍲𓏴 ticks✓ [𓂧](𓂧)[end] Ξξ  
 Y|[𓏭](𓏭)|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 义羽Yǔstice 𐀂Y [𓎡](𓎡)yek/juɠ  
 Z|[𓊃](𓊃)|Zone| zusam syn [𓍿](𓍿),ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑  
+Sh|[[𓈙]]|sea sluice 𓈙𓈇 شط Shatt
 Sh|[𓈉](𓈉)|Schanze|山ШшЩщ [𓆷](𓆷)swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[𓈋](𓈋)[𓈙](𓈙)  
 
 This list is obviously a modern arrangement, what constitues a letter in the Egyptian Alphabet was not as clear cut: 

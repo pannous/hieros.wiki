@@ -62,3 +62,5 @@ Four 2+2 [[side]]s [[𒂡]] festivals or aspects of [[Venus]] [[Ishtar]] [[𒀭]
 
 𒑙 𒋃 bi-rit
 𒑙𒋃 bi-ŠID beside !
+
+𓋴 𓃀 𓇼 𓄿 𓉐 | door •jamb |#sippu 𒍠𒂃	za₃-du₈	zadu	"door jamb" < "shoulder" side

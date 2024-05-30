@@ -319,3 +319,4 @@ Arabic صَبَغَ ṣabaḡa, “to dye”
 Aramaic צְבַע ṣəbaʿ, “to dip, to dye”
 Ge'ez ጸብኀ ṣäbḫä, “to dip” 
 
+𓋴 𓂧 𓅓 𓏝 | paint (the eyes, body) | scheirma <> ρώμα chróma !

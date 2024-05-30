@@ -41,6 +41,7 @@ MI2 |   [[𒊩]]   |  Minne
 MIN |   [[𒈫]]   |  [[men]]  
 MIN3    |   [[𒌋𒌋]] |   moons  
 MITUM2  |   [[𒆪𒅂]]  
+MÛ  |   [[𒀀]] | 𒀀𒁍𒄷 owl! [[𓅓]] 
 MU  |   [[𒈬]]    | my  
 MU2 |   [[𒊬]]   |  home  
 MUD |   [[𒄷𒄭]]  |  [[musen]] [[𓅓]]  

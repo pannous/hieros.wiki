@@ -8,9 +8,12 @@
 
 𓋴 𓄜 𓃀 culiebra  > cobra™
 
-𒍝 𒈽 šuba 𒍝𒈹 	šuba₂	šuʳbunt 𓋴 𓍋 𓃀	multicoloured
+𓋴 𓃀 𓈖 𓂻 | glide away (of snakes), steer off course, diverge | spin++ / ⇔
+
+𒍝𒈽 šuba 𒍝𒈹 	šuba₂	šuʳbunt 𓋴 𓍋 𓃀	multicoloured
 𒍝𒈽 šuba [[super]] manly; young man; •ǧubar  גַּבְרִי gavri 𓀀 גֶּבֶר géver giver Geber 
 𒍝𒈽 šuba 𒍝𒈹 	šuba₂	sauber pure; clear; bathed	
+
 
 𒈲 sír < 𒈴 girₓ ≈ Kar (snake) 𒈲·𒆳 *kŕ̥miš  𓎡 𓄿 𓂓 𓏤 𓆙 worm 
 𒈴 gir/muš *kŕ̥miš  𓎡 𓄿 𓂓 𓏤 𓆙
@@ -18,7 +21,8 @@
 𒈦 MAŠ ≈ 𒈲 muš in 𒈦𒆕𒎌 "serpent" ≈ حَنَش ḥanaš <> змия zmija
 
 # 𓋴 𓄜
-𒋛𒊒 	si-ru serpent #šerah 
+𒈨𒁍 	šib-bu serpent "a fierce mythical snake"
+𒋛𒊒 	si-ru serpent #šerah 𒀀𒊭𒊑𒁺 	a-ša-re-du (mythical poisonous) snake, horned viper 
 ṣēru “snake” [[𒈲]][[𒈶]] ⇔ θήρ [[𓄛]]  
 
 SÍR 𒁍 serpent 𒋤 [[𒈲]] 𒉽𒀸𒑓 AŠ.PAB.BAN2 𒉽𒍗𒑓 PAB.BADᵒⁿ python  
@@ -75,3 +79,5 @@ serpent spoil ⇔ 𓆑 𓈖 𓏏 𓆑
 serpent spoil σήπομαι sḗpomai!  ხრწნა xrc̣na  
 
 <?> rohad rothad rot  
+
+𒀀𒊭𒊑𒁺 	a-ša-re-du 1. [[serpent]] 2. [[super]]: first and foremost, pre-eminent
