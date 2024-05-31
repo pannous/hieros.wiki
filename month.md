@@ -189,6 +189,8 @@ Month 12 = Jupiter? 𓇋 𓊪 𓏏 𓄛 𓁐||Twelfth month (name and festival)|
 
 𓂋 𓈖 𓏲 𓏏 𓏏 𓆗||Renenutet (the Harvest- goddess)|"also transliterated Ernūtet" … / Erntet ++++!  
 
+𓏠 𓈖 𓐍 𓏏 | the third month | month cirth
+
 𓈙 𓆑 𓇣 𓏏 𓏤||the sixth month|Σεβαστός (Sebastós, “august, venerable” august=6/8 december=10/12 ←  
 𓈙 𓆑 𓇣 𓏏 𓏤||the sixth month|Junit < Schvnvit / Schnitt ? S…ix?  
 
@@ -199,7 +201,7 @@ Month 12 = Jupiter? 𓇋 𓊪 𓏏 𓄛 𓁐||Twelfth month (name and festival)|
 𓋴 𓌢 𓈖 𓏏 𓏥 𓏥 𓏐 𓏗 𓏊||festival of the 6th day of lunar month|  
 𓌢 𓈖 𓏏 𓏐 𓏊 𓏒 𓏥||festival of the 6th day of lunar month|/  
 
-ⲥⲓⲃⲓⲣ			2nd month of the arabic calender	 ⲡⲥⲓⲃⲓⲣ ↔ ⲡⲁⲱⲡⲓ[r]		february! FEBER phaophEr sibir?  
+ⲥⲓⲃⲓⲣ			2nd month of the arabic calender	 ⲡⲥⲓⲃⲓⲣ ↔ ⲡⲁⲱⲡⲓ[r]	february! FEBER phaophEr sibir?  
 
 
 
