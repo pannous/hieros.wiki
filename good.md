@@ -20,6 +20,8 @@ Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 
 𒋳	zil₂	шӏу šʷʼuᵃˡ swell "good; benificent"   
 
+𒀀𒀸𒋗𒍑 a-aš-šu-uš süß, sweet, good
+
 𒆗 sag8 sweet, good
 𒊷 sag9 sweet, good
 𒅆 sag₁₀  sweet, good

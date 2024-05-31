@@ -26,6 +26,9 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓎨]] #hnt hinder/hinter 𓎛 𓆰 𓈖 𓏏 𓎨 > Ende 𓈋  
 [[𓎨]] #ḫnt < con… 𓎨 bnt/knt Kante •bant / •knot ⇔ [[contra]] !  
 [[𓄡]] šekjam kom @ Persia
+[[𓇦]] [[𓇧]]  •Saum సాయము sāyamu cúnamh "help" 𓂧 𓌳 𓇦 δµ ≈ sm "bind"
+[[𓇦]] [[𓇧]]  δέσμη désmi 𓂧 𓇦 𓌳 bundle of flax!
+
 
 𓎛𓈖𓂝 #hna ḫna ξύν! con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
 

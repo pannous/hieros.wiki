@@ -8,7 +8,7 @@
 
 𒀭𒌓 Šamaš  
 
-𒀯 šun₂ "shine"
+𒀯 šun₂ "shine" 🟡
 
 𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne gün [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone” 
 
@@ -50,7 +50,6 @@
 # Sun [[season]]
 𒈬 šattum sannat ሰነት sänät 𐎌𐎐𐎚 šnt [šanatu](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C5%A1anat-)  
 
-
 ṣ́ 	ፀ solar θ thalath  
 
 𒀭 Deon(ger) ⇔  
@@ -70,12 +69,19 @@
 
 𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God ⇔ Salam (peaceful)  
 
-# SUN ⇔ [[SHINE]] 𔗵
-𒀯 šun₂ "shine"
+# SUN ⇔ [[SHINE]] 𔗵 𓇶
+𒀯 šun₂ "shine" 
 
 𒀸𒈨;𒀸𒈨𒌓𒊕𒁇	aš-me ašme šamšatu "radiance, shine" сияние sijanie 闪耀 shǎnyào	𒁇 #barīru
 
 𒋢𒅆 su-lim 𒋢𒉌𒅎	su-li₂im  sulim "awesome radiance"
+
+🟡 YELLOW  դեղին   dɛɣin   dejaune 🌞  
+
+𓇳 sheer "pure, clear" durchscheinend
+
+# 𓇶 Strahl
+astral :
 
 # SUN ⇔ Stern 𓇼
 𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” "Shamash is the planet Saturn"  
@@ -207,8 +213,6 @@ dry > day Tag •track trocken getrocknet
 𓈍 corona crown  
 𓇳 circle ⇔ square [[𒌓]] 日 [[𒄴]]  
 𓇳 sara ⇔ 0 [[zero]] : 星期日 xīngqīrì day 0 ([[ring]])  
-
-YELLOW  դեղին   dɛɣin   dejaune 🌞  
 
 𐍃𐌰𐌲𐌲𐍅𐍃 songs 唱 chàng  
 𐍃𐌹𐌲𐌲𐍅𐌰𐌽 [[sing]] 唱歌 chànggē  

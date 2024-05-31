@@ -36,7 +36,8 @@ dare = dark night @ Hausa
 
 => 𒍼 GIG sick  
 
-𓎛𓆰 𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 bed (…night)  ⇔ ناموسية nāmūsiyya? [[reanalysis]]!  
+
+𓎛𓆰𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 bed (…night)  ⇔ ناموسية nāmūsiyya? [[reanalysis]]!  
 𓎛𓆰𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 bed বিছানা bichana[kit]?  
 𓎛𓆰𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 bed > 𓎛𓆰night > ᎦᏂᏟ ganitli >  
 𓎛𓆰𓈖𓎡𓇋𓇋𓏏𓂠𓉐 𓏥 bed 床 chhn̂g™  
@@ -59,3 +60,5 @@ dare = dark night @ Hausa
 
 𒈦𒈾𒀭𒍝	párnanza house por𓉐manzana permanenz  
 𒈦 𒈾𒀭𒍝 MAŠ nanza maison @ night  
+
+𓋴 𓇛 𓅓 𓁀 | rest | sweet slumber √𓇛:nut:ⲛⲟⲧⲉ(ⲙ) ≈ √night 

@@ -63,8 +63,7 @@ bind ⇔ [[cord]]
 
 𒁁 BÀD '**part** separate un[[bind]]  
 
-𓅓 𓂝 𓆭 | make fast, bind | 1. [[mend]] 2. bind  
-
+𓅓 𓂝 𓆭 | make fast, bind | ⲙⲟⲩⲣ 1. 𓏠 𓏏 𓐪 [[mend]] 2. bind  
 
 𒋆𒌅 rik-tu √rect <<<<  
 𒋆𒌅 	appropriate symbol, characteristic, destiny, fate, mark, testament, token, what is fixed, will  
