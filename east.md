@@ -3,9 +3,22 @@
 
 𓋁 𓈋·𓌉 𓈋·𓍋 ?
 
+
+𓏏 𓋁 𓏮 | The East |  The East
+𓏏 𓋁 𓏮 | The East |  дорно dorno [[dawn]]
+𓏏 𓋁 𓏮 | The East |  •Tzamin in مشرق زمین mašreq-zamin <> 𒅎
+𓏏 𓋁 𓏮 | The East |  itä, itämaat, idamaa, idamaad ≈ east
+𓏏 𓋁 𓏮 | The East |  Turk > Шарқ Šarq  شُرُوق šurūq ಸೂರ್ಯೋದಯ sūryōdaya شرق šarq схід sxid
+𓏏 𓋁 𓏮 | The East |  Thai 東方／东方 Dōngfāng, 東洋／东洋 Dōngyáng
+𓏏 𓋁 𓏮 | The East | (Ana)Tolia ανατολή anatolí
 𓏏 𓋁 𓏮 | east, eastern, left-hand, the East | 1. the East 2. [[Thai]] side  
-𓏏 𓋁 𓏮 | east, sunrise | •turk شُرُوق šurūq זריחה זְרִיחָה <> Anatolia
-𓏏 𓋁 𓏮 | east, sunrise | •turk شُرُوق šurūq ಸೂರ್ಯೋದಯ sūryōdaya
+𓏏 𓋁 𓏮 | east, sunrise | •turk شُرُوق šurūq <> Anatolia
+𓏏 𓋁 𓏮 | east, sunrise | •turk זריחה זְרִיחָה zrikhá sunrise и́згрев ízgrev
+𓏏 𓋁 𓏮 | sunrise | day [[dawn]]
+𓏏 𓋁 𓏮 | sunrise | طوغمه doğma
+𓏏 𓋁 𓏮 | sunrise | 天	上 tiānshàng
+𓏏 𓋁 𓏮 | sunrise | ᦎᦱᦞᧃᦀᦸᧅᧈ ṫaavan˙ʼoak¹ ថ្ងៃរះ thngay rĕəh
+𓏏 𓋁 𓏮 | sunrise | •turk सूर्योदय sūryoday 𓇳 𓏏 𓋁 𓏮 ortus ++
 
 𒆳 kur 𒅂	kir5	east; easterner; east wind
 𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  𓈙 𓆄 𓅱 𓀭 | Shuʳ 
