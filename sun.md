@@ -80,6 +80,7 @@
 
 𓇳 sheer "pure, clear" durchscheinend
 
+
 # 𓇶 Strahl
 astral :
 
@@ -294,9 +295,24 @@ suk
 𓇶 ≈ 𓄠 𓋤 𓄟 mes in  𓅓 𓈙 𓃭 𓇶 mešrad ምሴት məset ማታ mata "evening"
 
 # sun rise
+зара́ zará зара́нак zarának זריחה זְרִיחָה zrikhá ცისკარი cisḳari 
+зора́ zorá شُرُوق šurūq 
+solopgang zonsopgang crăparea zilei 
+зоря́ (uk) f (zorjá), зірни́ця f (zirnýcja), світа́нок (uk) m (svitánok), світа́ння n (svitánnja)
+𓇳𓇳 რიჟრაჟი rižraži 𐌿𐍂𐍂𐌿𐌽𐍃 urruns
 𒌓𒌓𒁺 sunrise 𒁺 RE₆ ri₆ ra₂ 𓍟 rise 𓇳 𓇶
-𒌓𒌓𒁺 sunrise ಸೂರ್ಯೋದಯ sūryōdaya 𒁺 DU day
+𒌓𒌓𒁺 sunrise ಸೂರ್ಯೋದಯ sūryōdaya 𒁺 DU day [[dawn]]
 [[east]]
+𓐍 𓂝 𓈍 | rise (of sun) | al Garbe ƒ <> Chronons
+𓐍 𓂝 𓈍 | rise (of sun), sunrise | •kuraq > شُرُوق šurūq זריחה \ זְרִיחָה zrikhá  
+𓐍 𓂝 𓈍 | rise (of sun), sunrise | सूर्योदय sūryoday सूर्योदय sūryodaya заря́ zarjá
+𓐍 𓂝 𓈍 | rise (of sun), sunrise | πkura ≈ بُكُور bukūr
+𓐍 𓂝 𓈍 | rise (of sun), sunrise | გარიჟრაჟი (garižraži) ცისკარი (cisḳari)
+𓅱 𓎼 𓃀 𓇶 | rise (of sun) | огрев ogrev +++ *grěvъ “shining, warmth” => изгрев izgrev “sunrise” <> огрева
+𓅱 𓎼 𓃀 𓇶 | rise (of sun) | mugvayn ➙ Morgen PIE  *merkʷ- “to blink, twinkle”
+𓅱 𓎼 𓃀 𓇶 | rise (of sun) | 𓅱 𓎼 wake بُكُور bukūr reverse
+𓅱 𓎼 𓃀 𓇶 | rise (of sun) | sólarupprás
+𓅱 𓎼 𓃀 𓇶 | rise (of sun) | 𓃀 𓇶 برآمدن bar-âmadan
 
 # sun set
 𒌓𒋙 sunset #šamši 𒋙 šuš [[set]] in 𒌓𒋙𒍑 utu-šu₂uš 𒌓𒋙 utu-šuš₂  utušuš  sunset; the West

@@ -26,10 +26,10 @@
 𓏏 𓋁 𓏮 | The East |  itä, itämaat, idamaa, idamaad ≈ east
 𓏏 𓋁 𓏮 | The East |  Turk > Шарқ Šarq  شرق šarq схід sxid
 𓏏 𓋁 𓏮 | The East |  Thai 東方／东方 Dōngfāng, 東洋／东洋 Dōngyáng
-𓏏 𓋁 𓏮 | The East | (Ana)Tolia ανατολή anatolí
+𓏏 𓋁 𓏮 | The East, sunrise | طلوع tolu' (Ana)Tolia ανατολή anatolí
 𓏏 𓋁 𓏮 | east, eastern, left-hand, the East | east / eastern
 𓏏 𓋁 𓏮 | sunrise | day [[dawn]]
-𓏏 𓋁 𓏮 | sunrise | طوغمه doğma
+𓏏 𓋁 𓏮 | sunrise | طوغمه doğma دمیدن damidan
 𓏏 𓋁 𓏮 | sunrise | 天	上 tiānshàng
 𓏏 𓋁 𓏮 | sunrise | ᦎᦱᦞᧃᦀᦸᧅᧈ ṫaavan˙ʼoak¹ ថ្ងៃរះ thngay rĕəh
 𓏏 𓋁 𓏮 | sunrise | •turk सूर्योदय sūryoday 𓇳 𓏏 𓋁 𓏮 ortus ++

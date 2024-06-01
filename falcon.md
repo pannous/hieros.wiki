@@ -1,6 +1,6 @@
 𓅅 𓅃 𓅆 𓅇 𓅈 𓅉 𓅊 𓅋 𓅌 𓅍 𓅏 𓊿 𓅉
 
-𓅅 𓅃 𓎟 noble horus ≈ 𓅉 𓅃 𓋞 <> 𓋟 #nbw noblig
+𓅅 𓅃 𓎟 noble horus ≈ 𓅉 𓅃 𓋞 <> 𓋟 #nbw nobelig
 
 𓃀 𓇋 𓎡 𓅅 #bjk बाज bājᵏ बाज़ bāz ბაზი bazi pistrik "falcon"
 
@@ -10,14 +10,16 @@
 
 𓃀 𓇋 𓎡 𓅅 𓊛 | falcon ship of the king | 'beak' prow bow Bug @ [[boat]] bark barkasse beakon
 
+𓏏 𓅉 | Falcon of Gold | طوغان doğan  డేగ ḍēga тʼолхаскр tʼolxaskr  隼
+𓏏 𓅉 | Falcon of Gold | <> 𓅂 tywʳ :
 
 𒊨 šur₂ < 𓅂 tywʳ Tier 𒋻𒊒 tarru ܛܝܪܐ ṭayrâ طَائِر ṭāʾir طير ṭīr in  𓈺 = 𓎤𓃀𓅂𓊖 κίρκος kírkos
 
 𒊨 šur₂ > ˢhorus ἱέραξ hiérax 
 
-𒊨 šur₂ صقر ṣaʔr < 𒊔 saĝ صَقْر ṣaqr صقر ṣagir, ṣagur > сокол sokol "falcon"
+𒊨 šur₂ صقر ṣaʔr < 𒊔 saĝ صَقْر < డేగ ḍēga > ṣaqr صقر ṣagir, ṣagur > сокол sokol "falcon"
 
-𒊨 šur₂ < 𒊨𒆕𒄷	sur₂du₃ surdu	mušen #surdû "falcon" 
+𒊨 šur₂ < 𒊨𒆕𒄷	sur₂du₃ surdu	mušen #surdû "falcon"  <> 𒆕 du₃ dagger డేగ ḍēga 
 
 𒊨 šur₂ < 𒊨𒆕𒄷 < surdu	< შავარდენი šavardeni "falcon"
 

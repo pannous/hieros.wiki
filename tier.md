@@ -25,6 +25,9 @@
 
 𒋾 𒆷	 ti-la tila	теля́ teljá теле teľa teļš "calf" vitulus m, vitula f, vitellus m, vitella f < taur
 
+𓏏 𓅨 𓂋 𓀜 | be clean | tīrs tersus 
+𓏏 𓅨 𓂋 𓀜 | cleanse | טיהר tihér 
+
 𓎁 ≠ 𓈝 𓅓 caminar  
 𓎁 ≈ 𓊄 zieh  
 𓎁 ≈ 𓍿 𓎀 𓏔 𓏕  
