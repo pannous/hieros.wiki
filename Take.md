@@ -69,3 +69,7 @@ carpe gripe [[grab]] greif گرفتن gereftan
 लेना lenā "take"
 
 לָקַח lakákh "take" <<<
+
+𒁺 DU:kin ঢোকা ḍhōka to go into, to enter, to come into  [[take]] to
+𒄊𒆪	ĝiri₃dab₅ to take to the road
+𒋗𒋺;𒁆	šu taka₄;šu takaₓ(BALAG)	šu taka	  to send,	to take to

@@ -21,6 +21,8 @@ Teil [[2]] [[dual]] entzwei
 
 𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  
 
+𓏥 𓏮 𓏏 𓅱 𓂻 | five parts | 5-tome vs atom
+
 𓏏 tumulus թումբ tʿumb τύμβος tomb temple dome tepe 𓊵  
 𓏏 [[Teil]][[ma]] τάμνω támnō tome  
 [[𓍸]] demi δemi σemi semi (halb) schnitt[𓍷](𓍷)  

@@ -5,6 +5,12 @@
 𓇋 𓂋 𓌗 | drive away (from) |  
 𓂧 𓂋 𓀜 | destroy | ⋍ ⇔ [[Troy]]  
 
+𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | drome δρόμος drómos <+++
+𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | treiben 𐌳𐍂𐌴𐌹𐌱𐌰𐌽 𓂾 Bein
+𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | tocar (pt), tanger 
+𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | terel(mak) sürmek @ 
+𓏏 𓉐 𓃒 𓏥 | stalled cattle | [[Taur]] Tier 𓄛 ⋍ Tor ≠ Torben Thorbjørn
+
 𒀜𒊒𒌓 	ad-ruᵛud drove @ road drive-back
 𒀜𒊒𒊻 ad-ruᵛus drove
 

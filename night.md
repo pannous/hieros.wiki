@@ -62,3 +62,5 @@ dare = dark night @ Hausa
 𒈦 𒈾𒀭𒍝 MAŠ nanza maison @ night  
 
 𓋴 𓇛 𓅓 𓁀 | rest | sweet slumber √𓇛:nut:ⲛⲟⲧⲉ(ⲙ) ≈ √night 
+
+𓏥 𓏥 𓈖 𓏏 𓎱 | festival of the 6th day of lunar month | 6th night?

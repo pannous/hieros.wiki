@@ -77,3 +77,6 @@ connecting two forms:
 
 𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]
 𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scrape]] <> [[bring]]
+
+𓏮 𓏮 𓏮 𓏮 𓈖 𓏏 𓅂 𓊛 | a ship | 8-naut
+𓏮 𓏮 𓏮 𓏮 𓌵 | a ship | 8 Master
