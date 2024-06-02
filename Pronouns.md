@@ -200,3 +200,4 @@ Köner "He, king"
 𓈖𓏥 𒈨𒂗𒉈𒂗  #nīnu "wir" 𐌌𐌉𐌓 mir 𓈗
 
 من man من min "mine" Persian / Kurdish 𓅱
+

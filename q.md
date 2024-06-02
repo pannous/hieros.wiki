@@ -1,4 +1,4 @@
-[𓏘](𓏘) qur cairn  
+[𓏘](𓏘) qur cairn ḳ 
 [𓊖](𓊖) [kur](kur) [gorod](gorod)  
 [𓐍](𓐍) kreis circle  
 [[𐍈]] ƕO •QUO  

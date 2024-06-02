@@ -1,4 +1,4 @@
-𓃀 𓇋 𓏏 •pot "vase" Topf deep [[reverse]]  
+𓃀 𓇋 𓏏 𓎸 •pot  ποτήρ potḗr ⲁⲫⲟⲧ aphot "vase" Topf deep [[reverse]] <> [[cup]] [[jar]]
 
 𜎯 pi pithos 𜎰 po pot  
 𔕷 pa pot beaker base vase  
@@ -85,3 +85,9 @@ garnek ⇔ garen
 𒋧𒈠𒌅 	sum-ma-tu saeampati@Austronesian 🕊 sarampati ⇔ Malay merpati  
 𒋧𒈠𒌅 	sum-ma-tu saeampati sarampati •salampati 𓆈 | dove | 🕊 salam  
 𒋧𒈠𒌅 	šum-ma-tu sarampati < •çorumpati > columbus +++!?  
+
+
+[[pot]]  
+𓊃 𓈖 𓃀 𓏏 𓎿 | jar | Zinn-Pot צִנְצֶנֶת tzintzénet
+
+ποτήρ Bottich π𓎡 ? 

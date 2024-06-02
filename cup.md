@@ -1,4 +1,4 @@
-[𓎡](𓎡) Letter c / k  
+[𓎡](𓎡) Letter c / k  κούπα koúpa
 
 𒄘𒁇	gu₂bar (copper) ingot 2. [[cup]] 3. a measure
 

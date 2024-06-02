@@ -314,6 +314,8 @@ solopgang zonsopgang crăparea zilei
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | sólarupprás
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | 𓃀 𓇶 برآمدن bar-âmadan
 
+𓏏 𓃹 𓈖 | rise, raise | steigen <>  salire sorgere
+
 # sun set
 𒌓𒋙 sunset #šamši 𒋙 šuš [[set]] in 𒌓𒋙𒍑 utu-šu₂uš 𒌓𒋙 utu-šuš₂  utušuš  sunset; the West
 [[west]]

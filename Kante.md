@@ -30,3 +30,8 @@ HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त h
 𒂠 EŠ ⋍ [[𒋗]] ŠU  手 shǒu 𐀮 se 𒅆 ši ≠ 𒂠 EŠ ≠ 𒍵 ≠ 𒅖 iš  
 𒂠 ḫun ⋍ hands in  𒂠𒍪  ḫun-zu  
 𒂠 ḫun ⋍ [[𓃹]] [[sein]]  
+
+
+# Hand Kante
+𓆓 𓈖 𓎛 𓆃 ⲧⲉⲛϩ тамэ tāmă janāḥ дамэ dāmă ডানা ḍana djanat جَنَاح 
+𓂧 𓈖 𓎛 𓆃  kənf ክንፍ  (wing) ganat كَنَف kanaf қанат kanat כָּנָף kanáf 𐎋𐎐𐎔 ⇔  
