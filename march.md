@@ -57,3 +57,5 @@ or a commander of the army [will rule/march] over Byblos
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة AR++% !
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword | /*mashaut/ μάχαιρα Machete 
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword | ma.saif@AR "sword" Per seyf ← ał mndzł المنجل
+
+𓈖 𓉕 𓅓 𓊛 | travel, traverse | נסע nasá™ ! ن ز ع n-z-ʕ <> march

@@ -3,6 +3,8 @@
 ⲟⲩⲛ ⲟⲩⲟⲛ     there is one  
 ⲙⲙⲟⲛ ⲟⲩⲟⲛ    there is none  
 
+𓊗 𓏤 once, one time 𓈖 𓊃 𓊪 𓊗 | at once | 
+
 [[𓃀𓍢]]𓎟 all people, every[[one]] ⇔ pan poly …  
 
 𓇋𓈖 𓇋𓅱 𓇋𓏲 𓇋𓂋 [[when]] [[one]] ever  
@@ -29,5 +31,5 @@ alone ⇔ solo ⇔ apart ⇔ getrennt entteilt entzwei twine ⇔ [[dual]]
 
 
 
-# who wie one  
+# who wie one
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳  𓊪 𓏲  𓋹 𓈖 𓐍 •paćrad who ˢank "Life is a circle"  

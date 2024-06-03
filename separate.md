@@ -10,6 +10,8 @@
 [[𓄏]] [[𓄋]] 𓈎 𓋴 𓌟  𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  
 [[𓍉]] 𓊪 𓏏 𓄹 𓏥 separate specialities  
 
+𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated
+
 [[𒆪]] •ÇVR™ [[sword]] sværd < spada sputa < spatha < σπάθη spáthē *sph₂dʰh₁éh₂ ⇔ [[separate]]  
 [[𒁓]] bur [[𒁔]] bur₂ [[part]] #pašāru #šuparruru separate "spread"  
 

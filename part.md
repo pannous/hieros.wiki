@@ -26,6 +26,7 @@ IE *part- 'to divide' > separate <> [[break]]
 [[𓍏]] open  
 [[𓄋]] U < V < W < B < P part ⋍ [par](bull) פָּרָה ⋍ 𓄋 ⋍ 𓃾 ⋍ α ⋍ a ⋍ ou  
 [[𓄋]] 𓊪 𓏲 𓏏 𓏴 𓀁 apart > aber, but 𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ⋍ part ?  
+[[𓊪]] 𓎼 𓇷 𓂡 [[part]] open ⴱ B 𓇷 bowl
 [[𒁁]] BÀD  
 𒉿 𒌅 	pe-tu petu פָּתוּחַ patúakh apiart aberto “to open” odprt < part !  
 

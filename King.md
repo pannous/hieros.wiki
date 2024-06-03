@@ -47,9 +47,13 @@ sunki-me  "Königtum"  < sunki-  "König" •cun'ki
 
 𓇓 𓏏 𓈖  𐌸𐌹𐌿𐌳𐌰𐌽 þiudan “king” ⇔  
 𓇓 𓏏 𐀯-𐀵	si-to	σιτάρι sitári	σιτηρά sitirá [[seed]] •'grain'  σιτάριον sitárion “wheat”  στάρι stári > starch  
-𓇓 𓏏 𓈖 sultan  [[reverse]] :  “nesut“ nɛsuːt honorary [[permutation]]  נָסִיךְ nasik "prince"  
 𓇓 𓏏 𓈖 sultan < surtan < [[shar]]tan < [[zar]]tan ⇔ 𐌸𐌹𐌿𐌳𐌰𐌽 þiudan  
+𓇓 𓏏 𓈖 sultan  [[reverse]] :  “nesut“ nɛsuːt honorary [[permutation]]  נָסִיךְ nasik "prince"  
 𓇓 سُلْت sult = rye  
+
+𓈖 𓇓 𓏏 nesut confirmed:
+𓈖 𓊃 𓅱 𓅆 | King | Enzu ⇔ Ensi [[𒂗]] !  
+
 
 # 𓇔 Roggen rye ⇔ Ray Raj Rex Regul regent 𓇓 𓏏 𓈖
 

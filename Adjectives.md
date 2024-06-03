@@ -102,3 +102,7 @@ Two distinct forms tig/lig might have arisen or been reanalyzed from
 𓃀 𓂓 𓁑 [[𓏜]] | be pregnant | bir.ka.nun[[𓁑]].te[[𓏜]]  
 
 [mai](make) @ Hausa  
+
+
+𓅯 [[al]] ᵃˡ [[adjective]] [[article]] in
+𓈖 𓊪 𓅯 𓈗 | be wet | µnupᵃˡ مُبَلَّل muballal مُبْتَلّ mubtall

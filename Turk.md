@@ -17,6 +17,9 @@ The path from the Oxus tribe of the Oghuz via the Persian Seljuk empire to Anato
 
 Recent linguistic, genetic and archaeological evidence suggests that the earliest Turkic peoples descended from agricultural communities in Northeastern China and wider Northeast Asia, who moved westwards into Mongolia in the late 3rd millennium BC, where they adopted a pastoral lifestyle. [[https://en.wikipedia.org/wiki/Turkic_peoples]]  
 
+These signals might be highly misleading:
+We predict that refined paleogenetic analysis will reveal the "west migration" of Turks to be a mere backflow.
+
  Many vastly differing ethnic groups have throughout history become part of the Turkic peoples through language shift, acculturation, conquest, intermixing, adoption and religious conversion.  
 
 So the influence proto Turkish had on IE languages is constricted to rather late branches: possibly Germanic (via ancestors of Gothic) and definately Persian and Indian. Likewise influence from north-eastern IE languages into Turkish are plausible to continuously occur since the contact with proto Tocharians.  

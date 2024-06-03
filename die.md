@@ -8,3 +8,5 @@
 𓏏 𓄿 𓇋 𓇋 𓆑der/die Seine  
 𓏏 𓏐 𓀭 Toth sweet tooth ?  
 𓎟 𓏏 𓆗 Alice Alles : die Welt  
+
+𓏏 Berber article ifr/frhu ≈ froh  => tifrat die Freude

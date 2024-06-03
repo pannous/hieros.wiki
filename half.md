@@ -5,8 +5,11 @@
 𒄮 sur sul shul hal half ?
 
 𔓷 ha half •hel 🌕🌞☼  
-𓇷 halb half-moon  
+ⵀ h b 	ھ ب 	h b 	yah = Tuareg yab	Halb 
+ⴱ ה B ≈  𓊪 𓎼 𓎸 pug (bowl, Becher) 𓊪 𓎼 𓇷 𓂡 [[part]] open
+𓇷 halb half-moon  𓊪 𓊃 𓂧 𓈖 𓇷 | the new moon and its festival | Fasten Fest passover
 𓇸 ¼ quarter-moon?  
+
 
 𒄮 sur <> זעורא zūrā zūro zero 𓂋 󳝧 󳚤 󳚧 ½ 𒊒 "small"
 
