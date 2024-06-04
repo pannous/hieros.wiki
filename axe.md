@@ -2,25 +2,32 @@ Near perfect matches for “axe”
 1. 𓐍 𓊪 𓈙   								kirvis@Balt √[[kerb]] [[chop]] [[carve]]  
 2. 𓃀 𓈔 									bárd Beil 𓌎 𓏏 𓅱 𓇶 𓏥 | brightness  
 3. 𓈘 𓈖 𓃀 𓈔             ἀξίνη axínē Äxten… axeⁿ axes  
-4. 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔  גַּרְזֶן גרזן garzen ☑  𒂇 AGA® āšĝar 𒍏𒀉𒀸𒃻  
+4. 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔  גַּרְזֶן גרזן garzen ☑  kirvis √carve 𒂇 AGA® 𒍏𒀉𒀸𒃻 āšĝarˢ  𐌰𐌵𐌹𐌶𐌹 aqizi
 
 In the hierarchy of inventions, axes play an important role with many very different models developing over time
 
-[[𒂆]] AGA₃ ax ἀξίνη axínē  
+[[𒂆]] AGA₃ ax ἀξίνη axínē 𒍏𒄩𒍣𒅔 ḫaṣṣinnu 
+[[𒂆]] ᵃGÍN  ἀξίνη axínē կացին kacʻin ຂວານ khuān ขวาน kwǎan колу́н kolún 
+[[𒂆]] GIĜ₄ cognée "axe"  
 [[𒂇]] AGA axe ascia 𐌰𐌵𐌹𐌶𐌹 aqizi āšĝar 𒍏𒀉𒀸𒃻  
 [[𒀉]] axe ≈ 𒀉𒄞 ox ∋ 𒊿 zin [[tin]] @ גרזן  
 [[𓌏]] axe ≠ [[𓊹]] Aššur  
 [[𓌎]] bárd ≈ [[bright]] Hellebarde halberd  
-[[𓍇]] adze  
+[[𓍇]] adze диг dig 𔔿 𔕁 𔔾 tuzzi 
 [[𓍈]] measure/nadzer [[mace]]  
 [[𓍉]] choiceᵖ 𓊃 𓍉 𓏏 𓊪 𓄘 𓄘 𓄘  #stp stab  
 [[𓈔]] chop Keil ⇔ 𓃀 𓈔 Beil 𓌏⋍𓊹  
 [[𓈔]] σκέπαρνον sképarnon 𓍇  
-[𓄘](𓄘)  Haxen  
 [[𓌏]] Hacke “hatchet” 𓌏 𓎛 𓂡 | hew | 𓌸 hoe, hacking up  
 [[𓌏]] axe ἀξίνη axínē 𐀀-𐀒-𐀰-𐀚	a-ko-so-ne	axes  
-[[𓌏]] •phax •fax ≈ falx 𔘝 #FALX “sickle” ≈ 𓄿 𓐍 𓌳 •falcon in 𓄿 𓋴 𓐍 𓌴 | sickle | •falsk  
-[[𔔼]] 𐇞 Fallbeil  
+[[𔔼]] 𐇞 𓃀 𓈔 Fallbeil بالطه balta √spalt [[part]]
+[[𓌏]] 𓃀 𓈔 •phax •fax ≈ falx 𔘝 فاس fas 斧子 fǔzi 斧头 fǔtóu تبر teber
+[[𓌏]] 𔘝 #FALX “sickle” ≈ 𓄿 𓐍 𓌳 •falcon in •falsk 𓄿 𓋴 𓐍 𓌴 | sickle 
+[[𓌳]] 𓄿 𓋴 𓐍 𓌴  ≈ a'секꙑра sekyra szekerce siekiera scure секи́ра sekíra "axe" <>
+[[𔔼]] 𓐍 𓊪 𓈙 •kirpeš kirvis [[carve]] 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 גַּרְזֶן גרזן garzen ☑  
+[[𓄘]] Haxen 𓐍 𓊪 𓈙 𓄗 𓀜 ≈ "battle-axe" "Ursa Mayor"
+[[𓌹]] [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]] האַק hak Hacke hoeᵇ “hatchet” ʰaxe <> plough 𓃀 𓈔
+[[𓌪]] কুঠাৰ kuthar cutter "axe" [[cut]]
 
 𔔿 𔕁 𔔾 tuzzi ⇔ adze  
 
@@ -28,13 +35,11 @@ In the hierarchy of inventions, axes play an important role with many very diffe
 
 󲀸 󲀹 𐘇 𐀀 𔘭 A axe  
 
-󲀹 ≈ 𜐵 𜐶 𜐷 𜐻 𜐲 𜐳 𜐴 ?  
+󲀹 ≈ 𜐵 𜐶 𜐷 𜐻 𜐲 𜐳 𜐴 Kappaˢ 𓐍 𓊪 𓈙?  
 
 󲀹 ≈ 𐙩 𐂚 bronze 𐘰 PA₃ Beil  
 
 𐙰 𐀰  
-
-𓌹 hoeᵇ Hacke “hatchet” ʰaxe  
 
 𒍏𒄩𒍣𒅔 ḫaṣṣinnum חצינא ḥaṣīnā (Schneide)[cut]  
 
@@ -95,6 +100,7 @@ Compare Sanskrit परशु (paraśú, “axe”) and Ossetian фӕрӕт (fæ
 𓐍 𓊪 𓈙 | battle-axe | chopper kapak <?> топоръ toporŭ  تبر tabar  
 
 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | גַּרְזֶן גרזן garzen +++  
+𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | kirvis… < 𓐍 𓊪 𓈙 Kerbs
 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | কুঠাৰ kuthar  கோடரி kōṭari [[cut]] (QA 𓏘 ⋍ 𓈎 TAR) ++?  
 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | thadër@Albanian  
 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 | axe | •Tarar <?> топоръ toporŭ  تبر tabar the.Beil balta  ⇔ 斧头 pó͘-thâu ++? <<<  
@@ -105,7 +111,8 @@ machada ⇔ [[Machete]] ma[[cut]]
 
 𒍏𒄩𒍣𒅔 hazin < [[𓈔]] [[erz]] [[𒍏]]𒄩𒍣  
 
-𓈘 𓈖 𓄣 𓃀 | axe | ნაჯახი naǯaxi una.axe  
+𓈘 𓈖 𓄣 𓃀 | axe | ნაჯახი naǯaxi una.axe   
+𓈘 𓈖 𓄣 𓃀 | axe | … 𓄣 𓃀 Hieb-Beil [[𓌹]] [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]] hoeᵇ 
 𓈘 𓈖 𓃀 𓈔 | axe |  𒍏𒄩𒍣𒅔 hazin 𓃀 > HackeⁿBeil 𓌏  
 𓈘 𓈇 𓈖 𓃀 𓈔 | axe | MaGeRodni? > roden (uprooting, rid trees)  
 𓈘 𓈇 𓈖 𓃀 𓈔 | axe | 刀 katana かたな ⇔ कुठार kuṭhāra √cut  

@@ -5,6 +5,7 @@ nests, beds, roofs, shelter, stick angler hooks, decoration, scratchers , rock h
 [paleolithic-inventions](paleolithic-inventions)  
 [neolithic-inventions](neolithic-inventions)  
 [[chalcolithic]] inventions ∞ 
+[[modern-inventions]] ∞² 
 Bronze Age on wikipedia is inprecise/outdated:  
 Arsenic bronzes started earlier and in Anatolia, Caucasus, the Balkans.  
 
@@ -80,6 +81,13 @@ In the hierarchy of inventions, axes play an important role with many very diffe
 
 * ? Ka: tranchet axes ( Acheulean & Mesolithic )
 * ? Ka: **blunt polished axes** ( Neolithic )
+* ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
+
+Proto-Neolithic inventions:
+𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏
+
+Also see late [[paleolithic-inventions]]
+
 * ? Ka: log [[path]]ways (Europe pathways of half-logs )
 * ? Ka: [[basket]]s  
 * ? Ka: plant fiber strings and threads (bone needles?)
@@ -88,7 +96,6 @@ In the hierarchy of inventions, axes play an important role with many very diffe
 * ? Ka: clearing forests as hunting ground (deer love grass)
 * ? ka: kites, ditches, traps and fences?  
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
-* ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
 * ? medicine => 5000BC amputation France  
 * ? food preservation and conservation Drying, smoking, fermenting, salting, pickling, etc. , adding honey (for sugar)  
 * ? fire => hearth => oven brewery kiln furnace  

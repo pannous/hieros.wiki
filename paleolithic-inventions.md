@@ -1,8 +1,16 @@
 [inventions](inventions) [wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
 
+https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
 
 Lower Paleolithic & pre human [[archaic-inventions]]:  
-∞, singing, nests, beds, twich roofs, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils,  sponges, cups , chisel, lever , spades… , medicine, [raft](boat) ?
+∞, singing, nests, beds, twich roofs, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils, sponges, cups , chisel, lever , spades… , medicine, [raft](boat) ?
+
+Distinctively human:
+900 kya - 40 kya: Boats[11][12]
+500 kya: Hafting in South Africa by Homo heidelbergensis[13]
+450 kya - 500 kya: Woodworking construction in Zambia by Homo heidelbergensis[14]
+400 kya: Pigments in Zambia by Homo heidelbergensis[15]
+400 kya - 300 kya: Spears in Germany[16][17] likely by Homo heidelbergensis
 
 Middle Paleolithic  
 
@@ -34,6 +42,8 @@ Three different innovation events relating to **fire**:
 * 70-60 ka: Oldest **arrows** (evidence of blow-arrows, throw-arrows, spear-heads or bow-and-arrow technology)  
 * 70-60 ka: oldest **needle**, at Sibudu  
 [Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)  
+61 kya - 62 kya: Cave **painting** in Spain by Neanderthal?
+
 * ? ka Baskets and nets  
 * ? ka 𓐎 bucket  
 
@@ -61,13 +71,16 @@ Upper Paleolithic to Early Mesolithic
 * 28 ka: **Rope**[59]  
 * 28 ka: Phallus in Germany[60]  
 * 26 ka: **Ceramic Figurines** in Europe.[61] (not pottery)  
+
+The following could be called proto-neolithic [[inventions]] since they constitute the beginning of farming, sedentarism, and domestication (dog only):
+
 * 23 ka: **gardening** : intensive usage of plants in the Levant, Ohalo II site  
 * 20 ka: **string** **cordage** found on **fired clay** in Europe, two-ply laid **rope** 7 mm diameter 15 ka  
 * 19 ka: Bullroarer in Ukraine[62]  
 * 18 ka: First **settlements** [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)  
 * 18 ka: painted stones and plaquettes, Kebaran and Europe  
 * 18 ka: pestle and mortar grain grinders spread to egypt
-* 17 ka - 13 ka: [communal](https://ancientegyptonline.co.uk/paleolithic/) **storage**, communal graves, signs of [violence](war)  
+* 17 ka - 13 ka: [communal](https://ancientegyptonline.co.uk/paleolithic/) **storage**, communal graves, signs of [violence](war)
 * 16 ka: _**Pottery**_ in China, Korea, Japan[63]  
 * 14.5 ka: **Bread** in Jordan[64][65]  
 * 14 ka: Dentistry in northern Italy[66]  
