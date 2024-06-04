@@ -5,6 +5,8 @@
 
 [[𓆄]]	сис (sis)  
 
+𓆄 𓅱 𓏏 𓏮 𓋛 | plumes (as diadem) | βvti [[feather]]s
+
 putmaš; pu-ut-ma-áš @ Elamite 𓇋[[𒈨𒌍]] 𓇋𓏥 feathers  
 
 

@@ -152,3 +152,10 @@ Jumper Jumbo < •TCMPAR
 𒈌	𒇽 •don ≈ 𒆕𒉈 DU₃:;𒉈 du₁₄;du₁₇	dud	combat, strife, discord, quarrel	युद्ध ᵈyuddh Streit  جنگ وجدل jang o ᵈjadal झगड़ा jhagadā ცუდი კრება tsudi kreba discord  
 
 𒀀𒊭𒊑𒁺 	a-ša-re-du 1. [[serpent]] 2. super, first and foremost, pre-eminent
+
+𓊶 𓊪 𓈖 𓏏 𓊛 | (seagoing) ship | Shiponit++ Kypanaut ←
+
+# super > sûr :
+𓋴 𓂋 𓃱 | giraffe | GIR.affe: Γroß  G+R=GIR! ? | giraffer / zarrafa @AR 
+𓋴 𓂋 𓀙 | nobleman, magistrate | Syrer™ सरदार sardar signore
+𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe

@@ -13,3 +13,5 @@ hut hide Haut house hose ⇔ ciel sky ⇔ cwd “scrotum” ⇔
 𓎛 𓂝 𓍘 𓇋 𓆱 𓏤 “bed” #ḥꜥtj ዐራት ʿärat 𒄑𒈿 ⇔ hearth Hert  
 
 𒇻 UDU / UTU < ʰaita@Latvian < hidu 𒄭𒁺	hi-du@Elam < •ǧudu 𒇇 𒄞 GUD [[goat]] [[cattle]] kaṭh "sheep"  
+
+𓊶 𓊪 𓉐 | hut, hide (of fowler) | capanno cabane  

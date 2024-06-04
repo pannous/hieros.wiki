@@ -2,6 +2,8 @@
 
 𒉽 KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 
+𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre ≈ giraffe ≈ anGriff
+
 𒉬 akar	 a'gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu  
 
 𒃪 GA₂×U guerre Krieg "battle" #ula₂  
@@ -14,7 +16,7 @@
 
 𒍽 ≈ 𓃗 घोड़ा ghoṛāˢ 𓎼 𓄿 𓍯 𓄿 𓄛  𓏪  Ghauras 𓃗  “horse“ ⇔ γοργός gorgós उग्र  [[𒀲]][[𒆳]][[𒊏]] kur+ra 
 
-𒂟𒍽 battle #erimhuš
+𒂟𒍽 battle #ᵍerimhuš
 
 𒆠𒆘  garaš₂ garrison 𓊖 "military camp" Akk. karaš karāšu •Kreis 𓊖  
 𒉽𒃻 KÚR-šá enemy 𓐍 𓏏 𓆑 𓀀 𒉽𒎌 KÚR[dan]𓏥 𐎌𐎗𐎗 šrr™ "enemy"  

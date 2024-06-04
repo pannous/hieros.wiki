@@ -117,3 +117,7 @@ Tocharian A [nātäk](ntr) “lord” (female counterpart nāśi “queen”; cf
 𒀭𒋫	an-ta	anta	ἀνώτερος anṓteros "upper" ≠ under
 
 𓏅 fore- four [[4]] 𓏅 𓈖 𓏏 pre[[ante]] front
+
+𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | need @ Uralic  呢啲 nīdī neīdī ēnei jene
+𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämät @ Uralic
+𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämliche nazur : na'ur : nar nieser vs dieser?

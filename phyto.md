@@ -98,3 +98,5 @@ pelce “puddle” Lithuanian
 𒆸 LAGAB "block" 𓊪 pahýl pařez "stump" <> пун pun, pen, talpón
 
 Baum birch बिरूवा birūwā "plant"
+
+𓂝 𓈙 𓇫 | cedar | ash plane QED☑

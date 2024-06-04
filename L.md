@@ -1,4 +1,4 @@
-[𓏯](𓏯) not often (foreign?)  
+[𓏯](𓏯) λ not often (foreign?)  
 𓂃
 
 Ր/ł/ƚ  

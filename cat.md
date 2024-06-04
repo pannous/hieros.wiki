@@ -20,3 +20,6 @@
 
 
 𓌳 𓄿 𓇋 𓃬 | lion | Mai  
+
+𓊪 𓐍 𓏏 𓃭 | Pakhet (She who scratches ) | PuCat / PowCat 
+𓊪 𓐍 𓏏 𓃭 | Pakhet (She who scratches ) | ᵖwho ˢcratch √kratz

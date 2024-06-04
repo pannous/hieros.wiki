@@ -2,6 +2,7 @@ Band Bund
 
 strong PIE [[Eurasian]] root for group affinity  
 
+𓊵 𓊪 𓏏 | bundle (of herbs) | botte @FR ~bundle <> Bund
 
 [[𓊹]] Bander > banner بنديرة bandēra  
 [[𓇩]]   bundles ⇔ fascies  

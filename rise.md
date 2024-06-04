@@ -70,3 +70,6 @@ causative form:
 
 𒂊𒇻 	e-lu  
 𒂊𒇻 	arise, exalted, high, tall, to be high, to cross over, to go up  
+
+tall طَلَعَ ṭalaʕa يَطْلُعُ yaṭluʕu to go up, ascend, rise
+𓏏 𓋁 𓏮 | The East | طلوع tolu' (Ana)Tolia ανατολή anatolí ( sun rise )

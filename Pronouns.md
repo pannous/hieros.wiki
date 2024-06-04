@@ -201,3 +201,7 @@ Köner "He, king"
 
 من man من min "mine" Persian / Kurdish 𓅱
 
+# ante
+𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | need @ Uralic  呢啲 nīdī neīdī ēnei jene
+𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämät @ Uralic
+𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämliche nazur : na'ur : nar nieser vs dieser?

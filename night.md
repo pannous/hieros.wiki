@@ -66,3 +66,6 @@ dare = dark night @ Hausa
 𓏥 𓏥 𓈖 𓏏 𓎱 | festival of the 6th day of lunar month | 6th night?
 
 𓈖 𓉔 𓊃 𓂡 | wake | נֵעוֹר ne'ór נעור@אנה~Nacht[wache]?
+
+𓅱 𓐍 𓇰 | night | wake
+𓅱 𓐍 𓏏 𓇰 | darkness | µnight

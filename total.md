@@ -7,6 +7,8 @@
 
 𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali
 
+[[𓋬]] accumulate ∑ compile 𓋬 𓂋 total 𓋬 𓂧 𓏏 𓇳 
+
 ⲑⲱⲟⲩⲧⲥ ↔ ⲑⲱⲟⲩϯ 	ŧoutˢ assembly
 
 𒁕 ta₂da in 𒁕𒃶 totality 

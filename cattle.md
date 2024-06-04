@@ -3,6 +3,8 @@
 GU4 [[𒄞]] [[cow]] GUD cattle  
 ⇔ goat کَٹھ kaṭh  
 
+𓋉 𓐍 𓏏 𓃒 | cow | cattle
+
 𓈞 𓏏 𓄰 | cow | [[cattle]]  
 𓈞𓏏𓏯 cattle 𓃾 𓈞𓏏𓄰 ⇔ kettle 𓈞  
 𓋩𓏤𓃒𓏥 cattle ⇔ Kette [[𓋩]]𓋧  

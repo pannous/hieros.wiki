@@ -1,9 +1,11 @@
 # CHARM хъарм qarm ج ح م	 ʒ-h-m
 
-[𓎃](𓎃) charm <> sign 𓋩 𓎃 𓎄
+[𓎃](𓎃) charm ϧⲏⲙ "heat" ϧⲙⲟⲙ <> sign 𓋩 𓎃 𓎄
 [[𓊮]] | be warm, hot, have fever, become feverish |  
 [[𒉘]] EM3 •charm  
 𒌓 kum4 •charm "(be) hot"  
+
+thermo ⲧⲙⲟ , ⲧⲙϩⲉ- , ⲧⲉⲙⲙⲟ⳼ 	set on fire, kindle; blaze, burn m. burning, heat
 
 𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i)  
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  
@@ -165,6 +167,8 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 𓆓 𓂝 𓃀 𓏏 𓈒 𓏥 | charcoal, soot | ϫⲉⲃⲥ coal  
 𓆓 𓂝 𓌠 𓃀 | coal-black |  
 𓆓 𓂝 𓏏 𓐎 𓏥 | vein (of ore) | žílat , žilka / slot > soot  
+
+ⲥⲁϩϯ 	 	kindle fire, heat ~ ⲥⲁϩϯ ↔ charmt
 
 charcoal was a main trade item in wood deplored centers, as it carries a much higer energy per weight ratio and can thus be brought much more easily from the periferal.  
 

@@ -1,5 +1,7 @@
 [𓍶](𓍶) Š𐤏mnega 𓍲 𓈖 𓏌 𓍶 > Omega Ω ω  
 
+Omega < Menge in 𓋬 𓏏 𓁐 | crowd | 
+
 𔓞 𔓝 | 󴋯 󴋮 
 
 𔖋  

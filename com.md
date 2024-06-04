@@ -29,6 +29,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓇦]] [[𓇧]]  •Saum సాయము sāyamu cúnamh "help" 𓂧 𓌳 𓇦 δµ ≈ sm "bind"
 [[𓇦]] [[𓇧]]  δέσμη désmi 𓂧 𓇦 𓌳 bundle of flax!
 [[𓏠]] 𓈖 •Gemein common in 𓏠 𓈖 𓎂 𓎿 container …
+[[𓋬]] accumulate ∑ compile 𓋬 𓂋 total 𓋬 𓂧 𓏏 𓇳 
 
 𓎛𓈖𓂝 #hna ḫna ξύν! con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
 

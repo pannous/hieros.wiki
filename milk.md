@@ -47,9 +47,12 @@ Assamese: গাখীৰ gakhir
 
 ⲉⲣⲱϯ шура [shirba](sirup) ⇔ chilb 𐎈𐎍𐎁 ḥlb  ⇔ child 𓐍𓏤[[𓀔]]  
 
-𓋆 𓏏 𓏏 𓏌 | milk, cream | latte@tit [[𓂑]]𓂑 leche@Luxor=𓋆  
+𓋆 𓏏 𓏏 𓂦 𓂋 𓏏 𓎸 | milky wine ? | 
+𓋆 𓏏 𓏏 𓏌 | milk, cream | latte@tit [[𓂑]]𓂑 liquor leche@Luxor=𓋆  
+𓋆 𓏏 𓏏 𓏌 | milk, cream | दूध dūdh 𑀤𑀼𑀤𑁆𑀥 duddha दुग्ध dugdhá دۄد dọd دود dud
 𓏏 𓏏 𓏋 | milk, cream | tej@HUN < toya=tit 𓏏𓏏 (breast) ☑  
 𓏏 𓏏 𓏌 | milk, cream | दूध dūdh  
+
 Zitzer 𓊃𓄡𓂋𓂒𓂒  Tits 𓏏 𓏏  
 Awadhi: दूध (dūdh)  
 Gujarati: દૂધ n (dūdh)  
