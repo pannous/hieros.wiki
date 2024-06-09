@@ -8,6 +8,8 @@ cave
 
 𓐍 𓊪 𓈙 | axe | 𔔼 •kirpeš > kirves √ carve  
 
+[[𓈔]] [[carve]] 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 גַּרְזֶן גרזן garzen ☑  kirvis 
+
 
 [[𒆰]] Keil cull  
 

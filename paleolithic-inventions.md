@@ -3,14 +3,14 @@
 https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
 
 Lower Paleolithic & pre human [[archaic-inventions]]:  
-∞, singing, nests, beds, twich roofs, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils, sponges, cups , chisel, lever , spades… , medicine, [raft](boat) ?
+∞, singing, nests, beds, twich roofs, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils, sponges, cups, chisel, lever, spades… , medicine, [raft](boat) ?
 
 Distinctively human:
-900 kya - 40 kya: Boats[11][12]
-500 kya: Hafting in South Africa by Homo heidelbergensis[13]
-450 kya - 500 kya: Woodworking construction in Zambia by Homo heidelbergensis[14]
-400 kya: Pigments in Zambia by Homo heidelbergensis[15]
-400 kya - 300 kya: Spears in Germany[16][17] likely by Homo heidelbergensis
+900 kya - 40 kya: **Boats**
+500 kya: **Hafting** in South Africa by Homo heidelbergensis
+450 kya - 500 kya: Woodworking **construction** in Zambia by Homo heidelbergensis
+400 kya: **Pigments** in Zambia by Homo heidelbergensis
+400 kya - 300 kya: **Spears** in Germany likely by Homo heidelbergensis
 
 Middle Paleolithic  
 
@@ -25,23 +25,21 @@ Three different innovation events relating to **fire**:
 
 * c. 320 ka: **trade** and **long-distance transportation** of resources (e.g. obsidian), use of pigments  
 * c. 300 ka: Cultural spread of the Levallois technique across hominin subpopulations  
-* 279 ka: Early **stone-tipped projectile weapons** in Ethiopia[23]  
+* 279 ka: Early **stone-tipped projectile weapons** in Ethiopia  
 * 250 ka: small **[flake-tools](https://en.wikipedia.org/wiki/Levallois_technique)**  
 * c. 200 ka: **grass sleeping mats**, their ash as **insecticide**, Border Cave workshop near fire  
-* c. 200 ka: **Glue** in Central Italy by neanderthals.[24] More complicated compound adhesives developed by homo sapiens have been found from c. 70 ka Sibudu, South Africa[25] and have been regarded as a sign of cognitive advancement.[26]  
-* 170-83 ka: Animal hides as **Clothing** (among anatomically modern humans in Africa).[27]  
-* Some other evidence suggests that humans may have begun wearing clothing as far back as 100,000 to 500,000 years ago.[28]  
-* 164-47 ka: **Heat treating** of stone blades in South Africa.[29]  
-* 135-100 ka: **Beads** in Israel and Algeria[30]  
+* c. 200 ka: **Glue** in Central Italy by neanderthals. More complicated compound adhesives developed by homo sapiens have been found from c. 70 ka Sibudu, South Africa and have been regarded as a sign of cognitive advancement.  
+* 170-83 ka: Animal hides as **Clothing** (among anatomically modern humans in Africa). Some other evidence suggests that humans may have begun wearing clothing as far back as 100,000 to 500,000 years ago.  
+* 164-47 ka: **Heat treating** of stone blades in South Africa.  
+* 135-100 ka: **Beads** in Israel and Algeria  
 * 100 ka: Ostrich eggshells **bottles**, [crystal collection](https://www.sciencealert.com/someone-in-the-kalahari-collected-crystals-a-whopping-100-000-years-ago)  
-* 100 ka: Compound **paints** made in South Africa[31][32][33]  
-* 100 ka: structure: [series of sandstone blocks](https://ancientegyptonline.co.uk/paleolithic/) set in a semi-circle with a 180cm by 120cm oval foundation dug 30cm deep  
-* 100 ka: **Funerals** (in the form of **burial**) in [Israel](https://en.wikipedia.org/wiki/Burial#History)/[Kenya](https://www.reuters.com/lifestyle/science/childs-burial-78000-years-ago-kenya-was-homo-sapiens-milestone-2021-05-05/)[34]  
-* 90 ka: **Harpoons** in the Democratic Republic of the Congo.[35]  
-* 77 ka: **Beds** in South Africa[36] **Artistic markings** **counting**?  
+* 100 ka: Compound **paints** made in South Africa  
+* 100 ka: structure: [series of sandstone blocks](https://ancientegyptonline.co.uk/paleolithic/) set in a semi-circle with a 180cm by 120cm oval foundation dug 30cm deep ƒ??  
+* 100 ka: **Funerals** (in the form of **burial**) in [Israel](https://en.wikipedia.org/wiki/Burial#History)/[Kenya](https://www.reuters.com/lifestyle/science/childs-burial-78000-years-ago-kenya-was-homo-sapiens-milestone-2021-05-05/)  
+* 90 ka: **Harpoons** in the Democratic Republic of the Congo.  
+* 77 ka: **Beds** in South Africa **Artistic markings** **counting**?  
 * 70-60 ka: Oldest **arrows** (evidence of blow-arrows, throw-arrows, spear-heads or bow-and-arrow technology)  
-* 70-60 ka: oldest **needle**, at Sibudu  
-[Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)  
+* 70-60 ka: oldest **needle**, at Sibudu [Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)
 61 kya - 62 kya: Cave **painting** in Spain by Neanderthal?
 
 * ? ka Baskets and nets  
@@ -56,37 +54,39 @@ Upper Paleolithic to Early Mesolithic
 50 ka has been regarded by some as the beginning of Behavioral modernity, defining the Upper Paleolithic period, which lasted nearly 40,000 years (though some research dates the beginning of behavioral modernity earlier to the Middle Paleolithic). This is characterized by the widespread observation of religious rites, artistic expression and the appearance of tools made for purely intellectual or artistic pursuits.  
 
 * 47ka IUP Initial Upper Paleolithic toolkit replacing Neanderthals, with **beads and necklaces**  
-* 49-30 ka: **Ground stone tools** – fragments of an axe in Australia date to 49-45 ka, more appear in Japan closer to 30 ka, and elsewhere closer to the Neolithic.[42][43]  
-* 47 ka: **mines** in Swaziland, and extracted hematite for red pigment ochre.[44][45]  
+* 49-30 ka: **Ground stone tools** – fragments of an axe in Australia date to 49-45 ka, more appear in Japan closer to 30 ka, and elsewhere closer to the Neolithic.  
+* 47 ka: **mines** in Swaziland, and extracted hematite for red pigment ochre.  
 * 44 ka: **Long Flint Knives** (Ahmarian)  
-* 44–42 ka: **Tally sticks** (see Lebombo bone) in Swaziland[46]  
-* 43.7 ka: Cave **painting** in Indonesia[47][48]  
-* 40-20 ka: Domestication of the Grey Wolf[49]  
+* 44–42 ka: **Tally sticks** (see Lebombo bone) in Swaziland  
+* 43.7 ka: Cave **painting** in Indonesia … 
+* 40-20 ka: Domestication of the Grey Wolf  
 * 40 ka: three-ply **cord** from a Neanderthal site  
-* 37 ka: **Mortar and pestle** in Southwest Asia.[50]  
-* 36 ka: Hemp **Weaving** – Indirect evidence from Czechia[51], Georgia[52] and Moravia.[53] The earliest actual piece of woven cloth was found in Çatalhöyük, Turkey[54][55]  
+* 37 ka: **Mortar and pestle** in Southwest Asia.  
+* 36 ka: Hemp **Weaving** – Indirect evidence from Czechia, Georgia and Moravia. The earliest actual piece of woven cloth was found in Çatalhöyük, Turkey  
 * 36 ka: Hemp **Weaving** for **bags** and **sacks**?  
-* 35 ka: **Flute** in Germany[56] 70 ka South Africa?  
-* 33-10 ka: **Star chart** in France[57] and Spain.[58] **Symbolism**  
-* 28 ka: **Rope**[59]  
-* 28 ka: Phallus in Germany[60]  
-* 26 ka: **Ceramic Figurines** in Europe.[61] (not pottery)  
+* 35 ka: **Flute** in Germany 70 ka South Africa?  
+* 33-10 ka: **Star chart** in France and Spain. **Symbolism**  
+* 28 ka: **Rope**  
+* 28 ka: Phallus in Germany  
+* 26 ka: **Ceramic Figurines** in Europe. (not pottery)  
 
-The following could be called proto-neolithic [[inventions]] since they constitute the beginning of farming, sedentarism, and domestication (dog only):
+The following could be called proto-neolithic [[inventions]] since they constitute the beginning of farming, sedentarism, and domestication (dogs only):
 
+* 25 ka: prehistoric **quern** 龙王产 Longwangchan !
 * 23 ka: **gardening** : intensive usage of plants in the Levant, Ohalo II site  
 * 20 ka: **string** **cordage** found on **fired clay** in Europe, two-ply laid **rope** 7 mm diameter 15 ka  
-* 19 ka: Bullroarer in Ukraine[62]  
+* 19 ka: Bullroarer in Ukraine  
 * 18 ka: First **settlements** [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)  
 * 18 ka: painted stones and plaquettes, Kebaran and Europe  
 * 18 ka: pestle and mortar grain grinders spread to egypt
 * 17 ka - 13 ka: [communal](https://ancientegyptonline.co.uk/paleolithic/) **storage**, communal graves, signs of [violence](war)
-* 16 ka: _**Pottery**_ in China, Korea, Japan[63]  
-* 14.5 ka: **Bread** in Jordan[64][65]  
-* 14 ka: Dentistry in northern Italy[66]  
+* 16 ka: _**Pottery**_ in China, Korea, Japan  
+* 14.5 ka: **Bread** in Jordan  
+* 14.2 ka: **dog** buried beside humans (Bonn-Oberkassel) !
+* 14 ka: Dentistry in northern Italy  
 * 14 ka: subterranean stone foundations for tents, No traces of mudbrick yet  
 * 11 ka: [[war ]]! Jebel Sahaba in Sudan  
-
+* 9.5 ka: child buried with a **cat** (Cyprus)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/2/2d/Engraved_Plaquette_with_bird_image_from_Ein_Qashish_South%2C_Jezreel_Valley%2C_Israel%2C_Kebaran_and_Geometric_Kebaran_deposits_%28ca._23ka_and_ca._16.5ka_BP%29.jpg)  
 
@@ -138,7 +138,7 @@ The Harifians are viewed as migrating out of the Fayyum and the eastern deserts 
 
 [[Neolithic]]  
 
-Around 6000 BC, Neolithic settlements appear all over Egypt.[19] Studies based on morphological, genetic, and archaeological data have attributed these settlements to migrants from the Fertile Crescent  
+Around 6000 BC, Neolithic settlements appear all over Egypt. Studies based on morphological, genetic, and archaeological data have attributed these settlements to migrants from the Fertile Crescent  
 
 
 [[Neolithic inventions]]  

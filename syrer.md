@@ -18,6 +18,8 @@ SIR [[𒁍]] | stretched, long |
 𒁍 SÍR siôr ⇔ sieur sire sir < senior ??  
 𒁍 SÍR ⇔ 𒍢𒊒 ṣi-ru@Akkad "exalted"  
 
+𓋴 𓂋 𓃱 𓂻 | show (something, someone) | gir@Lith! share! 
+𓋴 𓂋 𓏮 𓃱 | foretell, make known | [[graph]] @Seher
 
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen  •[[Sir]] (ⲟ=𐤏) ⇔ Zar  
 ⲟⲩⲣⲟ < ⲣ̄ⲣⲟ ᵖᵃr̄ro ⲫⲁⲣⲁⲱ (pharaō), Hebrew פַּרְעֹה and Ancient Greek φαραώ pharaṓ pharaoh  

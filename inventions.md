@@ -76,6 +76,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * **wood planks** allowed the construction of large ships for war and commerce around 3,000 BCE. 
 * 5000 BC Oldest proven [Mediteranian vessels](https://www.smithsonianmag.com/smart-news/five-canoes-discovered-northwest-of-rome-are-oldest-boats-ever-found-in-the-mediterranean-180984014/)
 
+
 In the hierarchy of inventions, axes play an important role with many very different models developing over time
 𓈔 𓌎 𓍈 𓍇 𓍉 𓌏 𒂆 𒂇 𒀉
 
@@ -90,17 +91,19 @@ Also see late [[paleolithic-inventions]]
 
 * ? Ka: log [[path]]ways (Europe pathways of half-logs )
 * ? Ka: [[basket]]s  
+* ? Ka: herbal [[medicine]] is pre-human, surgery neolithic?
 * ? Ka: plant fiber strings and threads (bone needles?)
 * ? Ka: care for the dead  
 * ? Ka: hunter-collectors built up stores for long-term food security  
 * ? Ka: clearing forests as hunting ground (deer love grass)
 * ? ka: kites, ditches, traps and fences?  
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
-* ? medicine => 5000BC amputation France  
 * ? food preservation and conservation Drying, smoking, fermenting, salting, pickling, etc. , adding honey (for sugar)  
 * ? fire => hearth => oven brewery kiln furnace  
 * ? drained tent cities via shoveled ditch trenches => brick and pipe drainage  
 ? bead shells perforated
+
+* 25 ka: prehistoric **quern** 龙王产 Longwangchan !
 * 23 ka Ohalo II handled **flint sickles**, grain and fruit planting (13/100 species = half of 90,000 seeds)
 * 23 ka Ohalo II Bromus oat grass as **bait fodder**?  Rubus brambles preservation
 * 23 ka Ohalo II **basalt bowls** 
@@ -147,6 +150,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 7500 BC: **planned** hunt & work camp : **trading outpost**(Umm Dabaghiya)  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding  
 * 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo)  
+* 7500 BC: child buried with a **cat** (Cyprus)
 * 7000 BC: **Tanned leather** in the Indus Valley site of [[Mehrgarh]], Pakistan.  
 * 7000 BC: **Dental drill** in Mehrgarh, Pakistan.  
 * 7000 BC: **Alcohol fermentation** – specifically **mead**, in China  
@@ -218,6 +222,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 3500 BC: Domestication of the **horse** (maybe 1000 years earlier as food) riding maybe later.  
 * 3500 BC: **Wine** as general anesthesia in Sumer, after millennia of usage as durable **juice**  
 * 3630 BC: **Silk** garments (sericulture) in China  
+* 3500 BC: **Ploughing** on a site in Bubeneč, Czech Republic
 * 3500 BC: Very early Indus script signs in Pakistan http://news.bbc.co.uk/1/hi/sci/tech/334517.stm ⇔ King Scorpion  
 * 3500 BC: **Cylinder Seal** **emblem** in Uruk and Susa after stamp seals in the Halaf culture  
 * 3500 BC: three tier settlement **hierarchy** in [[Uruk]] culture vs two in [[Ubaid]] 4500 BC
@@ -229,6 +234,8 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 2800 BC: copper [**mirror**](https://en.wikipedia.org/wiki/Keros-Syros_culture#/media/File:Frying_pan_080714.jpg) or earlier  
 * 2600 BC: Cotton was woven and dyed for clothing in Harappa (see 5000BC Cotton threads)  
 * 2600 BC: "fowl for fighting" Harappa  
+…
+[[modern-inventions]] ∞² 
 
 Standardized specialized [[professions]]  
 
