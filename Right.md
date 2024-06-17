@@ -64,3 +64,6 @@ Benjamin <> Amun
 
 𓎟 𓏏 Alice Alitha Ελευθία 𐀁𐀩𐀄𐀴𐀊 ᵍe-re-u-ti-ja Gelivertya "Liberty"  goddess’s name (= ‘the Deliverer’)  
 𓎟 𓏏 Ελευθία 𐀁𐀩𐀄𐀴𐀊 ᵍe-re-u-ti-ja Gerechte?  
+
+𓂝 𓈎 𓂻 | enter (into) | erker έρχο enter GR +++ / ⇔ shaqur / urge a'kur?
+𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 𓄣 𓏤 | straightforward | <> έρχο right <> akkurat

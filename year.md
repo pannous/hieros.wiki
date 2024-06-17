@@ -17,7 +17,7 @@
 [[𓆳]] anno 𒀀𒉡 a-nu "time" 𒀭𒉌𒂊 an-ni-e an-ne-e aniversary "years"  
 
 [[𓆶]] 𒉿𒂖;𒁁𒌌	pi-el; be-ul	𓆶 piel beul bloaz/blēdnī@Celt ball = prom •prompe ⲣⲟⲙⲡⲉ во@Perm pai@Malay ປີ pī@Thai  
-[[𓆶]] 𒉿𒂖 piel ⇔ 𒎕 pir 𒈾𒎕 in 𒈾𒀊𒅕 napir 𜎂𜎯𜏳𜒋𜎊 [[nabu]] 𓇹/𓇳  
+[[𓆶]] 𒉿𒂖 piel ⇔ 𒎕 pir byárg 𒈾𒎕 in 𒈾𒀊𒅕 napir 𜎂𜎯𜏳𜒋𜎊 [[nabu]] 𓇹/𓇳  
 [[𓆶]] பகல் pagal=day/time 󴃢  
 [[𓆳]] ja [[[𓆵]] Jahr year < tjahri տարի tɑɾi [[𓆴]] [𓆵]] ⇔ [[turn]]  
 [[𓆵]] ⲣⲟⲙⲡⲓ ⋍ 𓇳 [[Ra]]'[[ambi]] 𓇋𓆵𓇳 #rnpt ⲣⲟⲙⲡⲉ  ⲗⲁⲙⲡⲓ (Fayyumic) ⇔ lampion  

@@ -18,3 +18,5 @@
 𒆳𒄃𒄷 	kur-gi16 mušen kurgi "goose"
 
 𒈬 ĜU 𒄑 GEŠ 𒄷𒋛 "wood" <> goose
+
+27	FEATHER	𓆄 𓅱 𓏏 𓆃 | feather | 깃 git @ goosen	kòs-ō	kˈus-na

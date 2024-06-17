@@ -1,3 +1,5 @@
+𓊌 ≠ 𓈙
+
 𓊌 ⇔ 𓊨 𓊍 stair дур dur dura  
 
 𓊌 𒎎 stænihte stony  

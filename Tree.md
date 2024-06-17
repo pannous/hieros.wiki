@@ -161,7 +161,7 @@ Mongolian: мод mod > wood 木的
 𒅋𒁖𒆪   ˢᵖil-dak-ku   shpel derek  
 
 # mes
-𓆭 мас (Tung.) “tree” 木	mù	mushù 树 meččä metsä “forest”  
+𓆭 мас (Tung.) “tree” 木	mù	mushù 树 meččä metsä “forest” mˈic-a mið @ Omotic 
 𓆭 мӯрр (mūrr) “tree” 木	mù ⇔ mhyrre muorra  
 
 вирь⋍bor* boreal forest  
@@ -183,3 +183,5 @@ Mongolian: мод mod > wood 木的
 夲 tao1 本 ben3 木 mù	 木树	mushù  
 
 𓈙𓍯𓃀𓆭 šwꜣb •shrub "Persea tree"
+
+𓋴𓆭 šišār 'a tree' @ Brahui  "'A' … never enough!!"

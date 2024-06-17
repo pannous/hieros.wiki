@@ -5,7 +5,29 @@ Mycenaean 𐁁𐀓𐀠𐀴𐀍 ai-ku-pi-ti-jo (egyptian)
 
 𒄀 GI •Egypt via 𓇓 , 𓆥 and 𒆬𒄀 KU₃.GI 𓐍 𓋴 𓋞 χρῡσός [[gold]]
 
-𒉌 ṣal < δal 𓏙 𓏚 Δ deltaˡ in 𒉌𒌇𒆠 Dilmun <> 𒀭𒐏𒋰𒁀 Dimtaba / Nimintabba 
+Simplified Four Quarters of the world:
+1.) Sumer & Akkad
+2.) Indus 
+3.) Northern Arabian Peninsular (Dilmun)
+4.) Yemen, Oman & Egypt
+
+One of these great maritime trading partners must be Egypt:
+𒉌𒌇𒆠 Dilmun/Telmun see [[𒉌]] was Arabia, Bahrain, and Qatar <> Yemen
+𒈨𒈛𒄩𒆠 Meluḫḫa is provably? [[Indus]] 
+𒈣𒃶𒆠 Magan ≈ "Makkan" "Makran" ≈ Baluchistan ≈ Pakistan [[Indus]] 𜧞 ≈ 𒃶 🐃 ?
+𒈣𒃶 Magan ≈ 𒃶 KÁM ≈ 𓆎 Khem <> 𓃝 𓄅 Khnum  Magan ≈ Ma'in @ Yemen
+𒈥𒄩𒅆𒆠 Marḫaši near Elam ≈ [[Jiroft]] ? ≈
+𒁀𒊏𒄴𒋧𒆠 pa2-ra-ah-shum2-ki Parhasi Barhasi Waraḫše [[Persian]]
+
+So Magan is the best and only candidate for Egypt.
+
+Akkadian campaigns against Magan took place in the twenty-third century BCE
+=> need for fortifications, Naram-Sin and Manishtusu, wrote of campaigning against '32 lords of Magan'
+Naram-Sin gave the Akkadian title Malek to the defeated ruler of Magan (here just Yemen?)
+honoured the Magan King Manium by naming the city of Manium-Ki in Mesopotamia after him!
+[[Menes]]
+
+Magan was famed for its shipbuilding and its maritime capabilities: one Magan ship was capable of carrying around 20 tons of cargo, making each a formidable vessel.
 
 𒎏𒀀𒉌 "his lady" <> 𓇓 𓈖 𓏏 𓁐 <> 𓆥 
 

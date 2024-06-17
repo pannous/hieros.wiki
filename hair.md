@@ -25,7 +25,7 @@ hamanzer 	𒉺𒅁 	√hair:combed
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | Schnitt  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | ašenkuk 𓁸 ≈ 采 cǎiᵏ  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | ˠanẓad @ Berber  
-𓍲 𓈖 𓏮 𓁸 𓏥 | hair | suma @ Hausa timo@cush  
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | Saum suma @ Hausa sōm-ā @ Omotic timo@cush  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | 𒋰𒉺𒀀𒉌𒅖		/tappānis/ hair 𓍲 Tupet 头发 tóufa @ top 𓁶 @ Luwian  
 
 𒍨   Zicken-Haar & Ziegen-Bart 🐐 𓃶 𒈧 ⇔ Zoonk 𓋹  

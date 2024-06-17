@@ -203,3 +203,5 @@ abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reve
 σκύλαξ skúlax ≈ child "cub"  
 
 𒌉 TUR > 𒊊𒌉 төлкө балаһы tölkö balahı "cub" 𒊊 PIRIĜ > balahı  
+
+𓄟 maɬ 'son' @ Brahui AE mal child baby: ma-ul Kind, Baby.   @ Elamite   

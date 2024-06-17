@@ -80,6 +80,8 @@ also see [[wanderwort]]
 𒈠𒁖𒆪 madakku مِدَقَّة midaqqa "pestle"  
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
 
+𓎛 𓃀 𓋴 𓋳 hrbs > halbis yalbis להלביש lehalbish يلبس "clothe"
+
 # Egyptian locations
 Many Egyptian locations have their names derived from ancient names:  
 دمنهور Damanhour  𓂧 𓏇 𓇋 𓇋 𓊖 𓏌 𓅄 domain horu "House/City/Settlement of Horus" ⲡϯⲙⲓⲛ̀ϩⲱⲣ תמנחור Temenkhūr  

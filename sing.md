@@ -6,6 +6,9 @@ Strong [[PIE]] root: Indo Europeans sang ritual praises towards the sun (gen)!
 
 ϫⲓⲛϩⲱⲥ singing [ϫⲓⲛ](syn)  
 
+sugguŕ 'bard, poet' @ Brahui
+𒋗𒆪𒊑 šu-ku-ri šukuri singer <> šukkit speech, talk, word	@ Elamite	 
+
 𐍃𐌹𐌲𐌲𐍅𐌰𐌽 sing 唱歌 chànggē  
 𐍃𐌰𐌲𐌲𐍅𐍃 songs 唱 chàng  
 choire saýra söyle 🌣 Solo Hel-Sänger Helsinki  

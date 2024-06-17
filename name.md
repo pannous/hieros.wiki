@@ -12,6 +12,7 @@
 𓂋 𓈖 reign regnum regency raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
 𓂋 𓈖 [[𓍷]] Erinnerung  
 𓂋 𓈖 [[𓍷]] 'Reimen' Ruhm renommiert renominated name reknown ≠ renounce  
+𓂋 𓈖 sunð sūn-ā	 sum-ˈa sȕm	@ Omotic 
 𓂋 𓈖 suna @ Hausa (𓂋⋍os) ⇔ ⲉⲛ in [[ⲗ]][[ⲉ]]ⲛ :  
 𓂋 𓈖 ⲗⲉⲛ (len) (Fayyumic Coptic) •le'sun 𓂋 𓈖 suna ⇔ Lesung  
 𓂋 𓈖  名 	meŋ míng (wegen 𓂋 Mund)  

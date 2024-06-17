@@ -219,7 +219,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 3500-2500 BC: Wheeled **carts** replacing drawn **sledges**  
 * 3800-3500 BCE **ox-plough** Bubeneč, Czech Republic (replacing hoe [[𓌸]] and hand-ard 𓆱 𓏏 𓏤 rods) !  
 * 3800 BC: Domestication of the **onager** wild [[donkey]] as pack & drough animal
-* 3500 BC: Domestication of the **horse** (maybe 1000 years earlier as food) riding maybe later.  
+* 3500 BC: Domestication of the **horse** as food, but riding only 2200 BC!
 * 3500 BC: **Wine** as general anesthesia in Sumer, after millennia of usage as durable **juice**  
 * 3630 BC: **Silk** garments (sericulture) in China  
 * 3500 BC: **Ploughing** on a site in Bubeneč, Czech Republic
@@ -230,10 +230,11 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)  
 * 3000 BC: Internationally Standardized weights!  
 * 3rd BC: (donkey) caravans 
-* 3rd BC: dromedary Arabia
+* 3rd BC: dromedary domestication Arabia
 * 2800 BC: copper [**mirror**](https://en.wikipedia.org/wiki/Keros-Syros_culture#/media/File:Frying_pan_080714.jpg) or earlier  
 * 2600 BC: Cotton was woven and dyed for clothing in Harappa (see 5000BC Cotton threads)  
 * 2600 BC: "fowl for fighting" Harappa  
+* 2200 BC: War [[chariot]] and **horse riding** (2ⁿᵈ domestication, big one, previously food)
 …
 [[modern-inventions]] ∞² 
 

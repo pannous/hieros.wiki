@@ -7,6 +7,8 @@
 [[𓏶]] 𐌼𐌰𐍄𐌹𐌳 Mast 𓏶𓃒 𐎎𐎏 meat mange Mahl ماكلة mākla מָזוֹן mazón  
 [[𓇬]] #wmnw mange 𓇬 𓀁 𓅱 𓏒 𓏥 Mahl
 
+𒀜𒁕 ᶠad-da ᶠadda fodder, animal food 	ađđina 'a fodder grass' Elamite / Brahui
+
 𓆓 𓂧 𓃀 𓏏 | 📣 bread
 
 𒁍𒊑 buᵗri fodder vs 𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage [[food]]

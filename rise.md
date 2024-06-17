@@ -8,6 +8,7 @@ U39 [[𓍞]]   rise    reiß    post of balance
 [[𒌓]]
 [[𒁺]] RE₆ ri₆ ra₂ rise in 𒌓𒌓𒁺 sunrise (utu-e₃)
 
+ⲣⲁⲛⲥⲉ ranse - promote
 
 [[𓁼]]  
 

@@ -6,6 +6,8 @@
 𓋴 𓃀 𓇋 [[𓆚]] rebel-serpent (a demon) সাপ xap
 𓋴 𓌬 𓏏 𓆗 guiding serpent (of god)  
 
+𓋴 𓂝 𓂋 𓇋 𓇋 𓏏 𓈐 𓆘 | uraerus | Serpent ( 𓇋𓇋 biⁿ [[feather]] )
+
 𓋴 𓄜 𓃀 culiebra  > cobra™
 
 𓋴 𓃀 𓈖 𓂻 | glide away (of snakes), steer off course, diverge | spin++ / ⇔

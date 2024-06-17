@@ -42,6 +42,7 @@ Interestingly but unsurprisingly, Egyptian has the longest roots:
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > team-pair  
 𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  Tapaïn > boyinturuq boyunduruk  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > deppert "Hornochse" (foolish) 
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρο <> •tsapu ≈ zebu 🐃 @ Indus ?
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > [par](bull)  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ⵜⴰⴼⵓⵏⴰⵙⵜ tafunast "cow"
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Taper :  
@@ -173,9 +174,14 @@ alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]
 𒀭𒋫 AN-TA ἀνώτερος anṓteros "upper" ⇔ [[Taur]]ᵒˢ  ( 𒀭 AN ἀνώ )  
 
 
-
 𐘄 TO 𐀵 toʳ > •thro στό  
 
 𐘄 TO 𐀵 to [[Taur]] according to Miguel Valério https://www.academia.edu/69149241 ⇔ 𒋼 TE  
 𐘄 TO 𐀵 to top ⇔ 𓄋 𓏏 𓊪 ⲧⲁⲡ 𒋰 TAB "horn" 𓂧 𓃀 𓄏 ⲧⲁⲡ  
 
+𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ manager manadero "herder" man@[[taur]] ⲥⲱⲟⲩⲃⲉⲛ grass/know
+𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ man@ⲉⲥⲱⲟⲩ "sheep" => shepherd
+
+𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 tail @ [[taur]]
+𜦾 𜧟 ≈ opposing 𜧢 𓃾 𓃒 in bull fight image but 𜛺 ≈ 𜛾 ≈ 𜦮 ≠ 𜗹  8 legs :(
+𜦾 ≈ α ≈ 𒁍 ≈ 𒀫 aˡbūru 𒀠𒁍 al-puʳ first [[proto]] character ᚠ Fehu ≈ Vieh

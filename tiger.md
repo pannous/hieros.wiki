@@ -21,3 +21,5 @@
 𓌢 𓎼 𓂋 𓈉 | (locality) Babylonia | [Sumgar](Sumer) / Twaiger : 2-river Tigris !  
 
 חידקל \ חִדֶּקֶל (khidékel)  
+
+𜞶  𜰄𜞳 white and blue Nile?  [[Euphrat]] and [[Tigris]]

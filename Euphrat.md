@@ -11,6 +11,8 @@
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 
 𓎛 𓊪 𓈘 | Nile | 
 
+# Indian
+𜞶  𜰄𜞳 white and blue Nile?  [[Euphrat]] and [[Tigris]]
 
 EU ⇔ 𒀀𒀀𒋻 µWater [[𓈗]] EAU  
 EU ⇔ [[𒀀]]𒇉 ÍD.r 𓇋 𓏏 𓂋 𓈘 [[water]]  

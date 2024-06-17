@@ -212,3 +212,5 @@ stumm stimmhaft
 𐀐𐀫𐀯	ke-ro-si	γεροσ geros ⇔ 𐀒 𐀺	koʳwo	κόρFος > κούρος	kouros	young man  
 
 𒀅	 isiš₃ laugh/wail 
+
+𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 macciT	manche™ "few" ≈ much many

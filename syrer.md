@@ -8,6 +8,7 @@ SIR [[𒁍]] | stretched, long |
 
 𓋴 𓇋 𓎛 𓃶 < 𒃻𒄣𒋾 šá-qu-ti šáquti "high"  
 
+𓋴 𓂝 𓎛 𓃶 | honour  | sharaf@Cush ღირსება ghirseba - dignity
 𓋴 𓇋 𓎛 𓃶 | exalted | 𒍢𒊏𒀀𒋾 ṣi-ra-a-ti  
 𓋴 𓇋 𓎛 𓃶 syrer > [[sir]] : noble, exalted (one) 𒍢𒊒 ṣiru 𒍢𒋥 ṣirat  
 𓊃𓂝𓎛𓋩𓏛 syrer ⇔ [[zar]] 𒊬𒊑 šarri shar [[sultan]] (king)  

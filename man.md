@@ -9,11 +9,12 @@
 
 𒉌𒉌	mu₅ni “man”	𒉌𒉌 i₃-li₂	ilí 𒉌𒉌 ≈ 𒇽 LÚ “man”	 ≈ mãli ≈	#amēlu “man”  
 
+𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ man@ⲉⲥⲱⲟⲩ "sheep" => shepherd
 
-𓀀 man ⋍ andro 2nd partner of [[𓊹]]  
-𓀀 𓀀 men man@Pers me,my,mein,mine  
-𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
-𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ  
+𓀀 man ⋍ andro 2nd partner of [[𓊹]] mono 
+𓀀 𓀀 men man@Pers me,my,mein,mine 𒈠𒅕 ma-ir "two" [[dual]] @ Elamite
+𓀀 𓀀 𓀀 man,men,human,many [[Menge]]  𒈨𒌍 MESᵗʰ 𒎌 musiT "three" @ Brahui 
+𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 macciT	manche™ "few" ≈ much many
 𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian  
 
 𓂠 𓂟 𓀀  
@@ -29,6 +30,8 @@
 
 
 Herr Ries "er" 𐀪 ri 󲀀 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽  
+
+arē (pl. arisk) 'male individual' @ Brahui <> Elamite 𒊒𒄴 ruh
 
 [𓋊](𓋊)  
 

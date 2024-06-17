@@ -33,6 +33,14 @@ AEGEAN :
 𒈪𒉡𒌅 	minutuᵑ menghitung "count" @ [[Malay]]  
 𒈪𒉡𒌅 	minutuʳ ⇔ Minute minor 𓏠 𓈖 𓃒 Minotaur  
 𒈪𒉡𒌅 	miʳnu™ nu.miʳ [[number]] [[reverse]]  
+𒌋𒌋𒅕𒋻𒁷𒈾 man-ir-kut-tin-na "ingesamt" @ Elamite
+
+mānīd 'number of, collection of' @ Brahui
+
+𓀀 man ⋍ andro 2nd partner of [[𓊹]] mono 
+𓀀 𓀀 men man@Pers me,my,mein,mine 𒈠𒅕 ma-ir "two" [[dual]] @ Elamite
+𓀀 𓀀 𓀀 man,men,human,many [[Menge]]  𒈨𒌍 MESᵗʰ 𒎌 musiT "three" @ Brahui 
+𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 [[𔖻]] mi @manu 𔑁
 
 𒆰 NUMUN member ⇔ [[numbers]]  
 

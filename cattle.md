@@ -1,7 +1,8 @@
-[𓄱](𓄱) [[𓄰]] [[𓃒]] 𓃾𓃿𓄀  
+[𓄱](𓄱) [[𓄰]] [[𓃒]] 
 
-GU4 [[𒄞]] [[cow]] GUD cattle  
-⇔ goat کَٹھ kaṭh  
+cattle: kid goats and other small hoof animals
+
+𓃾𓃿𓄀 cattle < capitālis “of the head” <> [[herd]] as [[head]] [[count]]
 
 𓋉 𓐍 𓏏 𓃒 | cow | cattle
 
@@ -13,3 +14,11 @@ GU4 [[𒄞]] [[cow]] GUD cattle
 censor 𓈞𓏏𓄰 count 𓍿𓈖𓏌𓅱𓏛𓏥  
 
 𓇋 𓄿 𓏏 𓅱 𓉔 jHerden טשערעדע tšerede < cared catered [[cattle]] көтөү көтү kötü  
+
+GU4 [[𒄞]] [[cow]] GUD cattle  ⇔ [[goat]] کَٹھ kaṭh  
+
+𓃙 hēŧ hid	kid goat, she-goat 𒄭𒁺 hi-du hidu sheep, ewe <> cattle @ Elamite / Brahui
+
+
+sheep @ [[cattle]] :
+𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ man@ⲉⲥⲱⲟⲩ "sheep" => shepherd

@@ -39,5 +39,6 @@ vs:
 𒄵 𒊳 bir ≈ 𒊮 𒊶 𒊳	bir7;bir6;bir9 √part break  
 
 
-𒃻𒃻𒊏 	gar-gar-ra  •garimura
-𒂵𒂵𒊏 ga-ga-ra •gaimura #kumurrû [[com]] total sum
+𒃻𒃻𒊏 	gar-gar-ra  •garimura giɽ @ Brahui / Elamite > kAll 𓎟
+𒂵𒂵𒊏 ga-ga-ra •gaimura #kumurrû [[com]] "total, sum"
+

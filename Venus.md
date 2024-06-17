@@ -8,6 +8,8 @@
 
 𓃀 𓈖 𓅣 •bimen > 𐏓𒐊 #imnu yemen [[right]] [[west]] vs [[east]]
 
+𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) | ⇔ 
+
 𒀭𐏓𒐊 Phoenitian ≈ 𐏓𒐊 Phüniᶠten 5+10 Fünfzehn 𓎆𓏾 fifteen vijftien 𓋹 Panj.dah …
 
 𐀷 𐀙𐀭 wa-na-sa Fάνασσα Phoenicia Φάνης Phánēs Vanessa Venus "queen"

@@ -19,6 +19,11 @@ Excessive prefix in myriad similar forms and meanings:
 
 [[𒉿]] PIᴿ in 𒉿𒊕𒋾 piʳsak-ti pro-sagt vorhersage "oracle"  
 
+[[α]] 𜦾 𜧟 ≈ opposing 𓃾 𓃒 in bull fight image
+
+α ≈ 𒁍 ≈ 𒀫 aˡbūru 𒀠𒁍 al-puʳ first proto character ᚠ Fehu ≈ Vieh
+
+
 𒂍 por™ ≈ 𒂊 •bar 
 
 𓄂 𓏏 𓏤 proto [[pard]] "beginning"

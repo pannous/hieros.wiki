@@ -190,3 +190,7 @@ bad ⇔ ominous abominiation
 bad5 	𒅆𒅆 	beat, defeat #dabdû  
 
 𒈱 	murgu	"excrement"	murgu	murk ≈ Mist မစင် ma.cang मल mal  മലം malaṃ		#tabāštānu 
+
+# sour
+𓈙 𓂋 𓅪 شَرَّ šarra "bad" <> 𓈙 𓂋 𓂋 𓅪 short(lived)
+𓋴 𓂝 𓍯 𓄿 𓐎 | cause to go bad | sour…

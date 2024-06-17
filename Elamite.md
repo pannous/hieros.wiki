@@ -2,6 +2,8 @@
 
 [Download Linear-Elamite Font](http://files.pannous.com/Linear-Elamite.ttf)  
 
+The closest living relative of Elamite may be [[Brahui]]
+
 𒇽𒂊𒆷𒈬𒌑 [LÚ] e-la-mu-ú [Leute] Elamites  
 
 see [[Elam]] [[Susa]] 𜎒𜑰𜎂 Sušina @ Iran  

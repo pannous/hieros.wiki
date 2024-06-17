@@ -28,6 +28,7 @@ capital > cephal > Kopf™ > Haupt > head
 
 𓂋 𓊪 𓏏 | presiding goddess (of city) | > capital [[head]]  
 
+tèːt-à	tête toːy-ˈa	dȅb Top huːpʼ-e Haupt @ Omotic
 
 ϫⲱϫ , ⲁⲛϫⲱϫ , ϫⲁϫ- 	 	head, capital 𐌷𐌰𐌿𐌱𐌹𐌸 Schopfs ⇔ djvd dutt djead > head  
 

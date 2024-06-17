@@ -12,6 +12,19 @@ We may tentatively associate these words via
 🐃 𒁍 𒈛 luḫ "clean" <> Pakistan  پاک pak, “pure, holy, immaculate, chaste, undefiled” coined in 1933!!
 🐃 𒁍 <> भारत  Bhārat بھارت Sanskrit Bhārata भरत "bearing" <> 𓉐 𓂋 𓏏 𓂻 port fire carrier <> Persian
 🐃 𒁍 <> Mumbai / Bombay / Porbandar ?
+🐃 𒁍 <> 𜦾 𜧟 ?
+
+Mleccha म्लेच्छ mlecchá considered non-Vedic "barbarians" in Vedic Sanskrit.
+
+To Aryan Vedic people Mleccha people were any foreigners: Śākas, Huns, Chinese, Greeks, Kambojas, Pahlavas, Bahlikas and Rishikas. The Barbaras, Kiratas, Paradas, Saka-Greeks, Indo-Greeks, Pulindas, Scythians,[5] Kushans,[6] Kinnaras,[7] Tusharas, Nishadas, Türks and Arabs were also mlecchas.
+
+Cognates in Middle Indo-Aryan languages: Pali milakkha, and Prakrit mliccha, from the latter of which originate Sindhi milis, Punjabi milech, Western Pahari melech (dirty), Odia mḷecha, Bengali myaloch (dirty)
+Pali, the older Prakrit uses the term milakkha. It also employs milakkhu
+
+Mleccha deśa (Mleccha country) to the west (of modern India)
+
+𒈣𒃶 Magan ≈  "Makkan" "Makran" ≈ Baluchistan ≈ Pakistan [[Indus]] AND/OR
+𒈣𒃶 Magan <> 𒃶 KÁM  <> 𓃝 𓄅 Khnum 𒃶 KÁM ≈ 𓆎 Khem [[Egypt]]
 
 Indo-Aryan words mleccha (Sanskrit) and milakkha/milakkhu (Pali) do not have an Indo-European etymology but were used to refer to non-Aryan people.
 
@@ -68,7 +81,9 @@ Complex: Are not resolvable into repetitive sign fields; signs are distributed f
 𜬙 𜡡 ma-tra
 
 𜫭 𜬜 𜫱 𜫵 𜮥 𜫭𜠜 𜫭𜡡 …
-𜭒 𜭨 𜭮 𜭽 𜮃 𜮆
+𜮝 𜭒 𜭨 𜭮 𜭽 𜮃 𜮆 𜭼 "jar" / urn / variants sometimes solo as logogram
+
+in terminal position (grammatical marker?)
 
 ### 𜙊 numerics
 𜙊𜡡
@@ -78,7 +93,31 @@ Complex: Are not resolvable into repetitive sign fields; signs are distributed f
 𜙊 𜜢 peysḱ ≈ peso ≈ psi ψ :
 𜜢 ≈ 𜜷 pala “staff/weight”
 
+# allographs
+𜝀 ≈ 𜜢 ≈ 𜜷 ≈ 𜜮 … clear allographs according to Parpola etc :
+• Continuum 𜜢 𜜣 𜜤 𜜥 𜜦 𜜧 𜜨 𜜩 𜜪 𜜫 𜜬 𜜭 𜜮 𜜯 𜜰 𜜱 𜜲 𜜳 𜜴 𜜵 𜜶 𜜷 𜜸 𜜹 𜜺 𜜻 𜜼 𜜽 𜜾 𜜿 𜝀 𜜘 𜜙 𜜚 𜜛 𜜜 𜜝 𜜞 𜜟 𜜠 𜜡 
+• They appear in identical frequent contexts 𜭒𜜢𜪕 ≈ 𜭒𜜮𜪕  / 𜯾 𜯿 𜰀 / 𜮝 𜭒 …
 
+𜤯 and 𜕦 allographs in common sequence 𜕦𜯿𜤯 ≈ 𜕠𜯾𜤻 (23 times +) …
+
+𜕀 𜕁 𜕂 𜕃 𜕄 𜕅 𜕆 𜕇 𜕈 𜕉 𜕊 𜕋 𜕌 𜕍 𜕎 𜕏 𜕐 𜕑 𜕒 𜕓 𜕔 𜕕 𜕖 𜕗 𜕘 𜕙 𜕚 𜕛 𜕜 𜕝  
+𜕞 𜕟 𜕠 𜕡 𜕢 𜕣 𜕤 𜕥 𜕦 𜕧 𜕨 𜕩 𜕪 𜕫 𜕬 𜕭 𜕮 𜕯 𜕰 𜕱 𜕲 𜕳 𜕴 𜕵 𜕶 𜕷 𜕸 
+
+𜤯 𜤰 𜤱 𜤲 𜤳 𜤴 𜤵 𜤶 𜤷 𜤸 𜤹 𜤺 𜤻 
+
+𜤯 allographs versus counting especially for 𜤯 with 3,4,5 / 𜤻 0 𜤼 8 bars exception
+
+OR slightly different yet very similar meaning (unlikely?).
+
+Wells: 𜜢 ≈ 𜜷 must be separate graphemes as their ligatures are different graphemes ƒ
+
+Notably signs of this frequent sequence 𜕠𜯾𜤻 can appear in this special ligature:
+𜯲 𜯾 
+𜤻 𜤼
+𜜤 𜝁
+
+𜰸 𓊖 𜰴 𒆠 IDENTICAL continuum 𜯫 𜯬 𜯭 𜯮 𜯯 likely allographs 𜰨 ≈ 𜱈 ≈ 𜱉 also 𜨪 !
+𜡞 𜨪 𜢓 ≈ 𜡞 𜰨 ≈ 𜡞 𜱈 at start of texts ending with 𜭒𜜢𜪕 (with fish+count in middle)
 
 # Gunu
 
@@ -101,6 +140,11 @@ Complex: Are not resolvable into repetitive sign fields; signs are distributed f
 𜦽 𜧟
 𜧀 𜧢
 𜣎  𜗡 𜗪 𜣕
+𜢅 𜢓   
+
+similar but distinct usage 
+𜢅 in 𜭒 𜢅 and 𜠋 𜢅 
+𜢓 only in 𜣖 𜡃 𜢓 / 𜮝 𜡃 𜢓 / 𜭒 𜡃 𜢓
 
 # Ligatures
 
@@ -111,7 +155,7 @@ The only rare ligatures seem to be:
 # external [[gunu]]
 𜛍 𜛗  
 𜖮 𜗕 𜗖 ⇔ 𜗋  
-𜞈 ≈ 𔖻 ≈ 𜎂•𜎂 ≈ 𜑾𜑽  in   𜤼 𜤯 𜤱  
+𜞈 ≈ 𔖻 ≈ 𜎂•𜎂 ≈ 𜑾𜑽  in   𜤼 𜤯 𜤱 𜤻 
 𜜢 ≈ 𜜷 ≈ 𜝀   in 𜯾 𜯿 𜰀  "forks"  
 
 ^   e.g. 𜜢 𜝂  "roof"  
@@ -144,19 +188,21 @@ The only rare ligatures seem to be:
 
 
 # Examples of the well recognizable 𜎂•𜎂 nau 𜎂𜎂•𜎂𜎂 meander ligatures:
-𜪜  •boat / kahn   𓊪/口  
-𜪜  •path / course 𓊪/口  
-𜝁  •nau 𐊵 N @ Carian 𓈖  
-𜝁  river fork, mouth, delta?  
-𜞶  white and blue Nile?  
-𜤼 ≈ 𜎂𜎂𓌹𜎂𜎂 𓈗 mar •Marine given the water connection, mr+n  
+𜪜  𜪕 •boat / kahn   𓊪/口  
+𜪜  𜪕 •path / course 𓊪/口  
+𜝁  𜜤 •nau 𐊵 N @ Carian 𓈖  
+𜝁  𜜤 river fork, mouth, delta?  
+𜤼  𜤻 ≈ 𜎂𜎂𓌹𜎂𜎂 𓈗 mar •Marine given the water connection, mr+n  
 𜤼 ≈ 𜎂𜎂𓌹𜎂𜎂 Apin ≈ 𓎛 𓃀 𓃀 𓈅 𓈗 h₂ep-  ( 𒀳 )  
+𜣕  𜣎 "bow" in 𜣎 𜗡 𜑽 𜗠
 𜣕  •boat (bow@water) / 𓎡 kahn / 𜣎 d… r… 𜣑 z… ? could be anything ;)  
-𜯾 𜯿 𜰀  𜜢 ≈ 𜜷 ≈ 𜝀 ?  
-𜧐  
-𜢢 𜢤  
-𜱤  
-𜗞 𜗚  
+𜞶  𜰄𜞳 white and blue Nile?  [[Euphrat]] and [[Tigris]]
+𜯾 𜯿 𜰀  𜯲  𜜢 ≈ 𜜷 ≈ 𜝀 ?  
+𜧐 𜧌 
+𜢢 𜢤 𜢌 ? 
+𜱤 𜜞 𜜳 𜜢 𜜷 𜝀 ?
+𜗞 𜖮  
+𜗝 𜗚  <> 𜗕 𜗖 𜗘 
 
 Cypriotic series: 𒾫 	𒾬 	𒾭 	𒾮 	𒾯 𒾪 	
 
@@ -230,9 +276,8 @@ Men ligatured:
 𜖂 𜖎 bull man exclusive water access 𒀭?  
 
 Animals:  
-𜗹 cows (right facing with double ear) ≈ 󱁕 ≈ 𓃒  
+𜗹 cows (right facing with double ear/horn) ≈ 󱁕 ≈ 𓃒  
 𜘃 horse (left facing with single top ear)  
-𜘢 𜚑 cat / mouse ? why falling? 𓎔 flax ? 𒃰 GADA ?  
 𜛺 beetle 𜛾 turned into abstract sign 𜗬  
 𜛺 𜛾 𜦮 𜦭 𜦳 𜦴 Käfer ⇔ 𜗬 𜦫 𜦬 ? 𜐳 𜐵 k Kappa 𜐻 p b beetle 𓆣 𓐍𓊪𓂋𓂋 see peculiar P⇔K  
 𜦸 would support 2≈bi≈beetle reading BUT 𜐳 kappa is locked in Elamite  
@@ -240,14 +285,33 @@ Animals:
 𜙸 bat? ⇔ 𜎻 𜐣 𜎺  
 𜘺 𜘹 leg like 𔒗 li₃/lìᵍ •leg 𔒖 LIₓ 𓄙 RE 𓏯 𓄗 ϭⲁⲗⲁⲩϫ calauč jalka jalg the leg  
 
+𜘢 𜚑 cat / mouse ? why falling? 𓎔 flax ? 𒃰 GADA ?  
 𜚑 𜚐 𜙻 𜙼 𜙽 mouse/scorpion ⇔ Huhn confusion  
 𜚭 what is this?  
 𜛉 𜛊  select ligature: 𜯝𜙽 𓍲𜙽 hung/hunted?  𓊾 𓅛 𓅚 lapwing?
 𜚒 birds much confusion, aleviated through eggs:  
 𜚃 𜑾 B 𜑽 Elamite 𜑿 phonetic support for bird, water bird??  
-𜙓 BUT! fish+human can be in egg too 𜑾 B 𜑽 ob,heb,water!?  
+𜙓 BUT! fish+human? can be in egg too 𜑾 B 𜑽 ob,heb,water!?  
 𜚏 easter egg ;)  
 𜜓 bee reminiscent of 𔓀 wá/wí bien devash debora  
+
+𜦾 𜧟 ≈ K Kappa <> [[capre]] 𓃶 vs 𓃙 | [[grab]]
+𜦾 𜧟 capa ≈ zebu ? 𓏏 𓊪 𓇋 𓅱 𓃒 ταῦρο •tsapu ≈ zebu 🐃 𒀫𒁍 
+𜦾 𜧟 ≈ horn? 𐀐𐀨 ke-ra κεραs 𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ** kaɕe **Кость**  
+𜦾 𜧟 ≈ opposing 𜧢 𓃾 𓃒 in bull fight image but 𜛺 ≈ 𜛾 ≈ 𜦮 ≠ 𜗹  8 legs :(
+𜦾 ≈ α ≈ 𒁍 ≈ 𒀫 aˡbūru 𒀠𒁍 al-puʳ first [[proto]] character ᚠ Fehu ≈ Vieh
+𜦾 𜧟 𜦹 𜦺 𜦻 𜦼 𜦽 𜦾 𜦿 𜧀 𜧁 𜧂 𜧃 𜧄 𜧅 𜧆 𜧇 𜧈 𜧉 𜧊 𜧋 𜧌 𜧍 𜧎 𜧏 𜧐 𜧟 𜧠 𜧡 𜧢 𜦫 𜦬 
+𜧑 𜧒 𜧓 𜧔 𜧕 hump and dewlap of the zebu 🐃 ?
+𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 [[tail]] @ [[tier]] / [[taur]] 𓄛 𓄜 𓄝 ?
+𜧞 ≈ 𒃶 in 𒈣𒃶 Magan ≈  "Makkan" "Makran" ≈ Baluchistan ≈ Pakistan [[Indus]]
+𜧞 ≈ 𒃶 ≈ 𒁉𒉌 ≈ 𒄞𒉌 🐃 𓃝 𓄅 𓆎 ?
+
+𜦾 ≈ α ≈ antlers 𜧑 ? 𓎛 𓐑 𓊪 𓃒 / 𓅭 Hapis vs 𓌸 𓂋 𓅨 𓉕 Mnevis Bull
+
+𜗬 𜦫 𜦬 <> herder? 𓄂 𓏏 𓆼 / 𓋾 𓈎 𓀀   ( both have 𓆼 & 𓈎 k/q at end!)
+
+𜧟 𒁍 pack "clean" <> Pakistan  پاک pak, “pure, holy”
+
 
 # plants
 
@@ -263,6 +327,8 @@ Animals:
 𜟹 𜟺 𜟻 𜟼 𜟽 𜟾  ≈ 𓆷 𓇐 𓇏 𓊽𓊽𓊽 #swamp …  
 𜟹 𜟺 𜟻 𜟼 𜟽 𜟾  ≈ 󲇖 󲆕 󲈍 󲄓 󲄔 󲄕 󲉔 󲂌 󲍝 󲊿 󲂏 󲂐 󲉈 󲇈 | 𐙴 𐙋 𜎜 NU 𔒴 nu 𐊵 
 
+𜤸 ≈ 𜤯 ≈ 𜤻 hoe with 𜜢 grass/wheet/hand below  ( 𜝀 ≈ 𜜢 ≈ 𜜷 ≈ 𜜮 ≈  <> 𜗕 ) <> 𜝅 𜝆
+𜜢 ≈ 𜠢 𜠣 𜠤 𜠥 𜠦 𜠧 𜠨 3/4/5 ?
 
 # Abstract signs
 𜪣 𜪦 𓋴 Γ !?  
@@ -281,6 +347,7 @@ We don't have number tablets yet, so higher numbers could be any base
 𜡸 𜡹 𜡺 𜡻  
 𜡚 𜡛  
 𜠜 𜡜 𜡝 𜡞 𜡟 𜡠  
+𜠋 𜠌 𜠍 𜠎 𜠏 𜠐 𜠑 𜠒 𜠓 𜠔 𜠕 𜠖 𜠗
 𜡡 𜡢 𜡣 𜡤  
 𜡳 𜡴 𜡵 𜡶 𜡷  
 𜡮 𜡯 𜡰 𜡱 𜡲  ⇔ 𔖸 𔖹 𔖸𔖱  
@@ -296,6 +363,7 @@ We don't have number tablets yet, so higher numbers could be any base
 𜡕 𜡖 𜡗 4*4 = 16 𜡙 special (religios) purport?  
 𜡘 7+3 wtf ;)  
 𜡼 𜡽 𜡾  
+
 
 𜢄 𜢅 𜢊 moon and time 𓇹 𓇺 𓆳 𓆵 𓆶 𓆴 𓆳 𜑾 𜑽 𜑿  raj(an) vs 𓎫 luna
 𜑽 "bow" in 𜗠  
@@ -373,18 +441,18 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 𜛋 𜛌 𜛍 𜛎 𜛏 𜛐 𜛑 𜛒 𜛓 𜛔 𜛕 𜛖 𜛗 𜛘 𜛙 𜛚 𜛛 𜛜 𜛝 𜛞 𜛟 𜛠 𜛡 𜛢 𜛣 𜛤 𜛥 𜛦 𜛧 𜛨 𜛩 𜛪 𜛫 𜛬 𜛭 𜛮 𜛯 𜛰 𜛱 𜛲 𜛳 𜛴 𜛵 𜛶 𜛷 𜛸 𜛹  
 𜛺 𜛻 𜛼 𜛽 𜛾 𜛿 𜜀 𜜁 𜜂 𜜃 𜜄 𜜅 𜜆 𜜇 𜜈 𜜉 𜜊 𜜋 𜜌 𜜍 𜜎 𜜏 𜜐 𜜑  
 𜜒 𜜓 𜜔 𜜕 𜜖 𜜗  
-𜜘 𜜙 𜜚 𜜛 𜜜 𜜝 𜜞 𜜟 𜜠 𜜡 𜜢 𜜣 𜜤 𜜥 𜜦 𜜧 𜜨 𜜩 𜜪 𜜫 𜜬 𜜭 𜜮 𜜯 𜜰 𜜱 𜜲 𜜳 𜜴 𜜵 𜜶 𜜷 𜜸 𜜹 𜜺 𜜻 𜜼 𜜽 𜜾 𜜿 𜝀  
-𜝁 𜝂 𜝃 𜝄 𜝅 𜝆 𜝇  
 𜝈 𜝉 𜝊 𜝋 𜝌 𜝍 𜝎 𜝏  
 𜝐 𜝑 𜝒 𜝓 𜝔 𜝕 𜝖 𜝗 𜝘 𜝙 𜝚 𜝛 𜝜 𜝝 𜝞 𜝟 𜝠  
-𜝡  
-𜝢  
-𜝣  
-𜝯  
+𜜘 𜜙 𜜚 𜜛 𜜜 𜜝 𜜞 𜜟 𜜠 𜜡 𜜢 𜜣 𜜤 𜜥 𜜦 𜜧 𜜨 𜜩 𜜪 𜜫 𜜬 𜜭 𜜮 𜜯 𜜰 𜜱 𜜲 𜜳 𜜴 𜜵 𜜶 𜜷 𜜸 𜜹 𜜺 𜜻 𜜼 𜜽 𜜾 𜜿 𜝀  
+𜝁 𜝂 𜝃 𜝄 𜝅 𜝆 𜝇  
 𜝤 𜝥 𜝦 𜝧 𜝨 𜝩 𜝪 𜝫 𜝬 𜝭 𜝮 𜝰 𜝱 𜝲 𜝳 𜝴 𜝵 𜝶 𜝷  
 𜝸 𜝹 𜝺 𜝻 𜝼 𜝽 𜝾 𜝿 𜞀 𜞁 𜞂 𜞃  
 𜞄 𜞅 𜞆 𜞇 𜞈 𜞉 𜞊 𜞋 𜞌 𜞍 𜞎 𜞏 𜞐 𜞑 𜞒 𜞓 𜞔 𜞕 𜞖 𜞗 𜞘 𜞙 𜞚 𜞛  
 𜞜 𜞝 𜞞 𜞟 𜞠 𜞡 𜞢  
+𜝡  
+𜝢  
+𜝣  
+𜝯  
 𜞣  
 𜞦 𜞧 𜞨 𜞩 𜞪 𜞫 𜞬 𜞭  
 𜞮 𜞯 𜞤 𜞥  
@@ -436,6 +504,7 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 𜦫 𜦬  
 𜦭 𜦮 𜦯 𜦰 𜦱 𜦲 𜦳 | 𐚌 𐙪 𐋁 𐋄 𐀋 𔕊 𔕋 𔕌 𔕍 𔕎
 𜦴 𜦵 𜦶 𜦷 𜦸  | 𜐳 𜐲 𜐵 𜐶 K
+𜦾 𜧟
 𜦹 𜦺 𜦻 𜦼 𜦽 𜦾 𜦿 𜧀  
 𜧁 𜧂 𜧃 𜧄 𜧅 𜧆  
 𜧇 𜧈 𜧉 𜧊 𜧋 𜧌 𜧍 𜧎 𜧏  
@@ -476,8 +545,8 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 𜭈 𜭉 𜭊 𜭋 𜭌  
 𜬬 𜬭 𜬮 𜬯 𜬰 𜬱 𜬲 𜬳 𜬴 𜬵 𜬶 𜬷 𜬸 𜬹 𜬺 𜬻 𜬼 𜬽 𜬾 𜬿 𜭀 𜭁 𜭂 𜭃 𜭄 𜭅  
 𜭆 𜭇  
-𜭍 𜭎 𜭏 𜭐 𜭑 𜭒 𜭓 𜭔 𜭕 𜭖 𜭗 𜭘 𜭙 𜭚 𜭛 𜭜 𜭝 𜭞 𜭟 𜭠 𜭡 𜭢 𜭣 𜭤 𜭥 𜭦 𜭧 𜭨 𜭩 𜭪 𜭫 𜭬 𜭭 𜭮 𜭯 𜭰 𜭱 𜭲 𜭳 𜭴 𜭵 𜭶 𜭷 𜭸 𜭹 𜭺 𜭻 𜭼 𜭽 𜭾 𜭿 𜮀 𜮁 𜮂 𜮃 𜮄 𜮅  
-𜮆 𜮇 𜮈 𜮉 𜮊 𜮋 𜮌 𜮍 𜮎 𜮏 𜮐 𜮑 𜮒 𜮓 𜮔 𜮕 𜮖 𜮗 𜮘 𜮙 𜮚 𜮛 𜮜 𜮝 𜮞 𜮟 𜮠 𜮡 𜮢 𜮣 𜮤  
+𜭙 𜭍 𜭎 𜭏 𜭐 𜭑 𜭒 𜭓 𜭔 𜭕 𜭖 𜭗 𜭘 𜭙 𜭚 𜭛 𜭜 𜭝 𜭞 𜭟 𜭠 𜭡 𜭢 𜭣 𜭤 𜭥 𜭦 𜭧 𜭨 𜭩 𜭪 𜭫 𜭬 𜭭 𜭮 𜭯 𜭰 𜭱 𜭲 𜭳 𜭴 𜭵 𜭶 𜭷 𜭸 𜭹 𜭺 𜭻 𜭼 𜭽 𜭾 𜭿 𜮀 𜮁 𜮂 𜮃 𜮄 𜮅  
+𜮝 𜮆 𜮇 𜮈 𜮉 𜮊 𜮋 𜮌 𜮍 𜮎 𜮏 𜮐 𜮑 𜮒 𜮓 𜮔 𜮕 𜮖 𜮗 𜮘 𜮙 𜮚 𜮛 𜮜 𜮝 𜮞 𜮟 𜮠 𜮡 𜮢 𜮣 𜮤  
 𜮥 𜮦 𜮧 𜮨 𜮩 𜮪  
 𜮫 𜮬 𜮭 𜮮 𜮯 𜮰 𜮱 𜮲 𜮳 𜮴 𜮵 𜮶  
 𜮷 𜮸 𜮹 𜮺 𜮻 𜮼 𜮽 𜮾 𜮿 𜯁 𜯀  
@@ -487,7 +556,7 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 𜯤 𜯥 𜯦 𜯧 𜯨 𜯩 𜯪 𜯫 𜯬 𜯭 𜯮 𜯯  
 𜯰 𜯱 
 𜯲 𜯳 𜯴 𜯵 𜯶 𜯷 𜯸 𜯹 𜯺 𜯻 𜯼 𜯽 𜯾 𜯿 𜰀 𜰁 𜰂  
-𜰃 𜰄 𜰅 𜰆 𜰇 𜰈 𜰉 𜰊 𜰋 𜰌 𜰍 𜰎 𜰏 𜰐 𜰑 𜰒 𜰓 𜰔 𜰕 𜰖 𜰗 𜰘 𜰙 𜰚 𜰛 𜰜 𜰝 𜰞 𜰟  
+𜰃 𜰄 𜰅 𜰆 𜰇 𜰈 𜰉 𜰊 𜰋 𜰌 𜰍 𜰎 𜰏 𜰐 𜰑 𜰒 𜰓 𜰔 𜰕 𜰖 𜰗 𜰘 𜰙 𜰚 𜰛 𜰜 𜰝 𜰞 𜰟 𜞶 𜞳 
 𜰠 𜰡 𜰢 𜰣 𜰤 𜰥 𜰦 𜰧 𜰨 𜰩 𜰪 𜰫  
 𜰬 𜰭 𜰮 𜰯 𜰰 𜰱 𜰲 𜰳 𜰴 𜰵 𜰶 𜰷 𜰸 𜰹 𜰺 𜰻 𜰼 𜰽 𜰾 𜰿 𜱀 𜱁 𜱂 𜱃  
 𜱄 𜱅 𜱆 𜱇 𜱈 𜱉 𜱊 𜱋  
@@ -495,7 +564,7 @@ representatives: 𜜛 𜜙 𜜢 𜜿 𜜧 𜜹 𜜻 𜝀 𜝁 𜝂 𜝅 𜝆 �
 
 𜱣 𜱤 𜱥 𜱦 𜱧 𜱨 𜱩 𜱪 𜱫 𜱬 𜱭 𜱮 𜱌  late additions ;)  
 
-𜰸 𓊖 𜰴 𒆠 IDENTICAL continuum  
+𜰸 𓊖 𜰴 𒆠 IDENTICAL continuum likely allographs 𜰨 ≈ 𜱈 ≈ 𜱉 also 𜨪 !
 
 𜫞 between palace and field 𓉥  𓊁  [[𓇐]] [[𓇏]] [[𓆷]]  ⇔ 𐝔 𐁗 ≠ 𓃃 𓃄 𓃅  <<<  
 𜦚 𜦖 𜦗 𜦘 𜦙 3 legs??  
@@ -2370,3 +2439,26 @@ MAN 卐 Manji
 0x1cc6d 𜱭  
 0x1cc6e 𜱮  
 
+
+https://wiki.digitalclassicist.org/Interactive_Corpus_of_Indus_Texts
+Andreas Fuls https://www.youtube.com/watch?v=FK5LM07sI74
+
+The following criteria seem appropriate for identifying two or more graphs as variants of a single grapheme. 
+(1) The potential variants (e.g. 𜝀 ≈ 𜜢 ≈ 𜜷 ≈ 𜜮) bear a reasonable resemblance to each other, so that they can be assumed to represent one and the same object. The likelihood of their being identical is increased if intermediate forms establish a continuum between the variants
+(2) Two signs meeting the above condition occur only in almost identical contexts. (In our example, the signs Y and Y are each found paired with much the same two dozen signs. The signs also occur interchangeably in other contexts, such as the very common sequence VYd: VYa, or preceded by numerals, or as the last sign in an inscription.) Allographs may have a complementary distribution among different types of object, i.e. one may not appear in the same situations as the other (for instance, the copper tablets have only the variant 𜜮). 
+(3) If there are any ligatures (composite signs) composed of the same signs, they may behave in the same way as the simple signs. (Thus, when the signs Y and Y are ligatured with a circle, their distribution shows that the resulting signs  𜯾 𜯿 𜰀  behave as allographs.)
+
+Wells & Fuls only merge into allographs if they are quite sure 
+=> 702 signs versus 386 Parpola ... so far so reasonable
+
+Wells & Fuls make bad arguments: 𜱈 ≠ 𜱉 because they appear in same inscription.
+However 𜱈 ≈ 𜱉 are indistinguishable in said inscription!!
+
+Wells & Fuls make bad arguments: 
+They discount doubling 𜦾 𜧟 but [[doubling]] graphemes clearly is special 𜦴 𜦵 𜦶 𜦷 𜦸  
+
+https://www.youtube.com/watch?v=hwv-jKUudeQ Parpola
+
+Opposing 𜦾 𜧟 ≈ 𓃾 𓃒 in bull fight image
+
+α ≈ 𒁍 ≈ 𒀫 aˡbūru 𒀠𒁍 al-puʳ first [[proto]] character ᚠ Fehu ≈ Vieh

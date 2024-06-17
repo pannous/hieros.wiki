@@ -21,4 +21,5 @@ NU17	[[𓉈]]	seventeenth nome 𓉈 Input Inpu (Anpu), God Anubis! 	Saka (Cynopo
 𓃹 𓈖 𓃥 ≈ 𒌨𒌨 chini chenille canīcula “little dog” "caterpillar"
 
 
+
 狸 tatake or tatage raccoon dog  

@@ -47,3 +47,7 @@ Conclusion: The composers of the Rgveda, "Aryans" must have been present at the 
 The split of [R1a](https://en.wikipedia.org/wiki/Haplogroup_R1a) (M420) is computed to ca. 22,000 years ago. Of the European  R1a-M417  samples,  more  than  96%  were  assigned to R1a-Z282, whereas 98.4% of the 490 Central and South Asian R1a lineages belonged to hg R1a-Z93.” There is a common ancestor for the European branch of R1a (Z282) and Indian branch of R1a (M780) but neither is a parent of the other.  
 
 Keep in mind that the Harappa culture was by far the most populous of its time (west of China), just like the Hindi are now.  
+
+
+https://wiki.digitalclassicist.org/Interactive_Corpus_of_Indus_Texts
+Andreas Fuls https://www.youtube.com/watch?v=FK5LM07sI74

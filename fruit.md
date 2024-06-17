@@ -13,9 +13,12 @@
 𒄒 kib 𐀏𐀡 ka-po 𐂓	 KAPO καρπός karpós 𐘾𐘂 KA-PA 𓂧 𓄿 𓃀 •cheirbe "grape"  
 𒄒 DARA5 < Traube 𓂧 𓄿 𓃀 𓆳  [dried Dörr-Obst ] дыргъ dyrǧ @ Ossetian < Skythian  
 𒄒 DARA5 in 𓂧 𓄿 𓃀 𓆳 terebinth  𒁍𒌓𒉡 {dara}butnu  
+𒄒 DARA₅ > dalagga @ Somali	
 𒄒 [[FRUIT]] ⇔ Bura / Purattu ⇔ pruma plum 𒄑𒄒 šennur  
 𒄒 Bura / Purattu ⇔ Euphrat 𒀀𒇉𒌓𒄒𒉣  
 𒄒 Bura < berry > #bulīlu abulillum  𒀀𒁍𒇸𒈝  a-bu-lil-lum  "boxthorn berry"  <<< specific!  
+
+Coptic: ⲡⲉⲣⲉ (pere) "crops or produce"
 
 𒇥 PÚ "pool" "pond" "fruit orchard"
 

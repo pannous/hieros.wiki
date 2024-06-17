@@ -23,6 +23,7 @@
 
 ⲕⲟⲗⲗⲁⲣⲓⲟⲛ collar ring  
 
+𓐍 kār "round" @ Omotic / zūːrà-kībbí 
 
 vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
 

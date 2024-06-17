@@ -14,6 +14,7 @@ C10 𓁦 Maat 𓁧 "justice" 𓋬 𓐒 Ma`at [[𓁦]] merito morality µWahrheit
 𓁧 Ma'at mꜣꜥt /ˈmuʀʕat/ Wahrheit, morals …  
 
 𓌴 𓐙 𓂝 𓏛 | good | mirë@Albanian ⇔ moral merits maat  
+𓌴 𓐙 𓂝 𓏛 | good | māʔār @ Omotic
 
 𓅓 𓂝 𓂋 𓇟 𓏜 | success | merit амжилт ⇔ fructus fortunate fruition 𓇟 [[fruit]] εὐπραγία  
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭 | fruit|moren mari μούρο moúro malve مېۋە mëwe میوه エマウリ emawri mango 莓果 méiguǒ  

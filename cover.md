@@ -78,3 +78,10 @@ Schatz < Schutz < Schultz < Schildh 𐍃𐌺𐌹𐌻𐌳𐌿𐍃 s'gilde  s'keyt
 𓊏 𓊪 𓏏 𓉐 | chamber, bedroom | 󴇷 •chambed  
 𓊏 𓊪 𓏏 𓉐 | summer-house |  
 
+
+𓋴 𓂧 𓎼 𓀃 𓂻 | conceal (from) | ge'Decke (ver)stecke +++
+𓋴 𓂧 𓎼 𓀃 𓂻 𓏥 | hidden things | 𓎼 𓄿 𓀃  <>  𒆳𒀀𒋛 κρύπτα (krypta) 𒄯𒅅 (kulu)
+𓋴 𓂧 𓎼 𓄿 𓀃 𓂻 | conceal (from) | أشياء ʾašyāʾ… 𓎼 𓀃 𓂻 गुह्य guhya / gunu / 藏 cáng
+𓋴 𓂧 𓎼 𓏜 | hidden place |  (ver)Steck!
+𓋴 𓂧 𓐍 𓀓 | conceal (from) | (ver)steck <> 𓐍 𓀓 𒆳𒀀𒋛 κρύπτα (krypta) 𒄯𒅅 (kulu)
+𓋴 𓂧 𓐍 𓀃 | conceal (from) | (ab/ver/zu)√decke

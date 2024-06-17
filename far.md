@@ -8,6 +8,8 @@ rn
 𓍯 𓄿 𓈐 | vra! | far (from), long ago, for a long time past, go | rachiyq / rachowq @HEB ++ 'roady' / ruku rikhqa rahuqo distance, far / reach'ing / rad ready / raqa@Assyr escape vs throw ⇔ Rache ⇔ Schreck!?
 𓈐 | far (from), long ago, for a long time past, go | 
 
+𓈐 | far (from) | weit weg : wòːk-à
+
 𒊑𒁶 ri-kim requiem "passage" <> far reach
 𒁶𒊑 gim-ri gimri 𓇥𓂋 gemære "extend"
 

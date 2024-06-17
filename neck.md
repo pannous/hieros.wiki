@@ -13,11 +13,12 @@
 𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend⇔knick,genick,neck ⇔ 𓐍𓐍𓄈 gurgel ++ 𓋭𓅿? 𓋧? ⇔ Bund, Bein: +++  
 𓃀 𓂝 𓈖 𓏏 𓅿 | neck | Bund/boyun@Turk neck… 𓈖𓅘𓎛𓃀𓄹𓏏 nḥbt 𓅘 𓄉 neck 𓄈	 mac 목 mok    ++++  
 𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend⇔ Hals-Band, Bund, Bein, boyun: ++  
-𓃀 𓃀 𓏲 𓏮 𓄹 𓄹 | collar-bones | boob/brust-Bein 𓈙𓃀𓃀𓄈𓄹 gullet  
+𓃀 𓃀 𓏲 𓏮 𓄹 𓄹 | collar-bones | boob/brust-Bein 𓈙𓃀𓃀𓄈𓄹 gullet  bork-ˈa	bár "neck" @ Omotic
 
 𓂝 𓐍 𓅓 𓄈 | front of neck | ⇔ Adam's apple?  
 
 𓐍 𓐍 𓄈 Gurgel კისერი ḳiseri <> 
+𓐍 𓄈 kʼoːr-e "neck" @ Omotic
 𓐍 𓄈 Kehle 𓋭 𓅿 collar കഴുത്ത് kaḻuttŭ   <> Kinn Kieme … 𒆠𒉈;𒅲;𒅲;𒅲·(𒆈) (𒅥𒊮𒀀) "neck"
 𓐍 𓄈 گردن gardan
 

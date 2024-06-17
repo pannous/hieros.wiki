@@ -69,6 +69,7 @@ cod < *kuddô PIE *gewt- (“pouch, sack”) ⇔ perch [[fish]]
 𓂋 𓅓 𓆛 𓂻     fish    ⲣⲁⲙⲓ rami yiram > arrain @ Rhein  
 𓂋 𓅓 𓆛 𓂻     fish    •rhimba ры́ба rýba ри́ба ríba @ river  (𓅓 ambi)  
 𓂋 𓅓 𓆛 𓂻     fish    Alamblak: yiram < pira(m) / reverse  
+𓂋 𓅓 𓆛 𓂻     fish   	ōrú mol-ˈa @ Omotic
 
  ELAM  
 

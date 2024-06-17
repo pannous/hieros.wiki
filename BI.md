@@ -7,3 +7,5 @@
 
 [[ⴱ]] B
 [[ⵀ]] b @ [[Berber]]
+
+[[α]] 𜦾 𜧟 ≈ opposing 𓃾 𓃒 in bull fight image

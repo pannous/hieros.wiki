@@ -1,6 +1,10 @@
+# black
+
 𓐍 𓐍 kara/kala > char/coal 𓆓 𓂝  
 
 𓐍 𓐍 blue-black color  
+
+𓐍 kàr-á	 kɐrt- kareð @ Omotic
 
 𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl ( kala = [[black]] [[colors]] 𒄴 ≈ [[𓐍]] ) <> Kolk-[[Rabe]]
 

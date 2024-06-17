@@ -1,6 +1,8 @@
 𓄜 𓄛 𓄢 𒆲
 [𓄛](𓄛) terî@Kurd tail [[𓄜]] ذَيْل ḏayl ديل dīl شوال šwāl [[swallow]]
-[𓄢](𓄢) Schwanz 𓋴 𓂧 𓄢 Sterz stél  
+[𓄢](𓄢) Schwanz 𓋴 𓂧 𓄢 Sterz stél 𓂧 𓂋 𓄛 sʼˈer-a 
+[[𓄓]] únk tail ≈ tongue
+
 
 1. 𓄜 தோல் tōl	തൊലി t̪oli തോല് t̪oːlɨ̆  തോൽ t̪oːl (hide)  
 2. 𓋴 𓂧 𓄢 stert 

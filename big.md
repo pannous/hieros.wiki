@@ -25,3 +25,6 @@
 
 
 𒂔𒊐𒅆 EDIN.rap-ši  •widen-rabuš  wide-spread
+
+# daria
+大 dar-a 

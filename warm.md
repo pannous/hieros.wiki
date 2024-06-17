@@ -1,4 +1,4 @@
-# warm < gʷʰer(ma) <  [[CHARM]]  
+# warm < gʷʰer(ma) <  [[CHARM]]
 
 Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma).  
 Proto-Indo-European *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti).  
@@ -12,4 +12,4 @@ Proto-Indo-European *wer- “to burn”, Hittite  (warnuzi) Slavonic варит�
 *gʷʰer.ma charm = PIE for warm  
 charm = Semitic for warm  
 
-charm 𓐍𓅓𓊮 घर्म gharma [[warm]]  
+charm 𓐍𓅓𓊮 घर्म gharma [[warm]] gùm-ū @ Omotic

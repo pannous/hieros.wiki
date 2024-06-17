@@ -1,6 +1,6 @@
 𒈿 NA2, NU2 √nieder lie (down) 𒀩 ALAN  
 
-𒈿𒁕 nud-da night => 𒂍𒈿 bed-chamber 𒆠𒈿 sleeping quarter, bed •corner  
+𒈿𒁕 nud-da ˈunt-a night => 𒂍𒈿 bed-chamber 𒆠𒈿 sleeping quarter, bed •corner  
 
 𓎡𓎡[[𓇰]] = [[𒈪]] GIG gece@Turk kēče գիշեր ɡiʃɛɾ @ Armenian  
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
@@ -10,6 +10,7 @@
 𓎡𓎡𓇰 = night ⇔ negro : black gray ([[Γ]]Γ=NG orthography!)  
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
 𓎡𓎡𓇰 ⇔ čʰəɑz חשך חושך khóshekh  חֹשֶׁךְ “dark”  
+𓎡𓎡𓇰 kʼamm-a 
 
 𒈪 MI µnight µnegro [[𒍼]] GIG •ǦIG sick night  
 

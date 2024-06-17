@@ -2,7 +2,7 @@
 
 𓈎 𓋴 𓌟 𓄏 𓄋  
 
-𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость** > עצם etzem Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁ 𒄩𒀀𒀸𒊭 ḫāssa …  
+𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ** kaɕe **Кость** > עצם etzem Osteo  𒄩𒀀𒀸𒊭 •h₃ésth₁ 𒄩𒀀𒀸𒊭 ḫāssa …   
 
 𓈎 𓋴 𓌟  •qag ⇔  
 

@@ -16,7 +16,7 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 
 𓂧 𓈙 𓂋 𓅟 | red | «rosette» reverse  
 𓂧 𓈙 𓂋 𓏏 𓈉  | das Rot : desert [[rebus]] [dash](stone)red  
-𓂧 𓈙 𓂋 𓅟 | red | •cšorri cherry ( 𓂧 χειρό ) gorri @ Basque  
+𓂧 𓈙 𓂋 𓅟 | red | •cšorri cherry ( 𓂧 χειρό ) gorri @ Basque ᶜšēʔ-à @ Omotic
 𓂧 𓈙 𓂋 𓅟 | red | <> 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ˢερυθρό 🔴 [[red]] 𓅂 ≈ 𓅟 tara tyr
 
 
