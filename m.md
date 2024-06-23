@@ -1,7 +1,8 @@
 𓅓 [[𒄷]] mušen Musen 󲎘 ma
 [[𓅓]] [[𓆲]] 𓅱 ?
+[[𓐝]] #M ≈ ⵎ M @ Berber
 [[𓐝]] #M imper… mǣre mere (border, part)  
-[[𓐛]] #im 𐀖 mi mǣre mere (border, part) 
+[[𓐛]] #im 𓐛 ≈ م m 𐀖 mi mǣre mere (border, part) 
 [[𓐙]]	#mAa  
 [[𓆎]]	 #km  
 [[𓄱]] [[𓄰]] 𓍕  󴬱 󴭌 gamma @ mammal [[mast]] vs 𓌢 𓄥 [[com]] sym syn  

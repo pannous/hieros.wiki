@@ -4,6 +4,7 @@
 [[𓊮]] | be warm, hot, have fever, become feverish |  
 [[𒉘]] EM3 •charm  
 𒌓 kum4 •charm "(be) hot"  
+𒌓 kum₄ חום khóm καῦμα kaûma "heat" <> θέρμη thérmē :
 
 thermo ⲧⲙⲟ , ⲧⲙϩⲉ- , ⲧⲉⲙⲙⲟ⳼ 	set on fire, kindle; blaze, burn m. burning, heat
 

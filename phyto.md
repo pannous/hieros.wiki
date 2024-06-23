@@ -100,3 +100,5 @@ pelce “puddle” Lithuanian
 Baum birch बिरूवा birūwā "plant"
 
 𓂝 𓈙 𓇫 | cedar | ash plane QED☑
+
+𓂝 𓈖 𓃀 𓇋 𓇋 𓏏 𓆰 | measure for reed-stalks | cane-pot/phyt

@@ -126,3 +126,9 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 
 𓂧 𓏇 | harbor, harbour | مِينَاء ᵟmīnāʔ λιμήν limḗn λιμάνι limáni лиман liman lemon  𓏇  	נָמֵל namél
 𓂧 𓏇 | harbor, harbour | menedék reverse @ Hungarian
+
+𓂝 𓈖 𓂝 𓃷 monkey ( 𓂝 manu) <> 
+𓂝 𓈖 𓂝 𓇋 𓇋 𓀁 | complain, complaint | mourn
+𓂝 𓈖 𓂧 𓅪 | few, scarcity, fewness, be diminished | minute / minimal @ manu
+
+𓂝 𓈖 𓅂 𓈓 | myrrh | मुण्ड muṇḍ (𓂝:manu) पिण्ड piṇḍa  զմուռս zmuṙs مُرّ murr ...

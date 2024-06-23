@@ -15,3 +15,5 @@ Latin superlative in
 𒅖𒈠𒀀 iš-ma-a "hearing" 𓋴 𓅓 𓄔
 
 𓋴 𓅓 𓄔 semaⁿ hear/sense [[ism]] IŠ-MU 𒅖𒈬 <> 𒅖 kuš₇ > •haiš 𐌷𐌰𐌿𐍃 hörs "hear" 
+
+𓂝 𓈙 𓅓 𓅆 | image (of god) | ism

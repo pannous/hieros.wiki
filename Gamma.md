@@ -1,4 +1,6 @@
-[𓋴](𓋴)  Letter G 𒂷 GÁ/MA' [[Gamma]] Γ [[𓄓]]  
+𓋴 Γ γ 𓍱
+
+[[𓋴]] [[𓍱]]  Letter G 𒂷 GÁ/MA' [[Gamma]] Γ [[𓄓]]  
 𒃵 Gamma in 𒀲𒃵𒂷𒎌 ANŠE GAM.MAL.MEŠ camel s
 𒃵 GAM עומק ≈ 𒆚 KÁM
 

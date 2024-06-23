@@ -36,4 +36,5 @@ Letter 𒄀 GIᵒⁿ like
 
 𒊑 RI ⇔ 𒄀 GI  𓎛 𓆰 𓈖 [[cane]] ⇔ reed  
 
-𓈎 𓈖 | mat | κάνης kánēs √cane  
+𓈎 𓈖 | mat | κάνης kánēs √cane <>  קָנֶה kaneh: 
+𓂝 𓈖 𓃀 𓆰 | reed-stalk (for matting) | קָנֶה kaneh <> 𓎛𓆑𓂋 ḥfr

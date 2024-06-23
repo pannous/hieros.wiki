@@ -17,6 +17,7 @@
 𓊏 𓊪 𓇹 | palm (of hand) | 手 shǒu-palm? stapa-myo@Amazon  
 𓊏 𓊪 𓂧 | palm (of hand) | span / Pfote / cheiro  
 
+𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) | ⇔ 
 
 𓋭 | model (face of sphinx) | face  
 

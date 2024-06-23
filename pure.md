@@ -2,6 +2,8 @@
 [𓇅](𓇅) papyr  
 [𓀆](𓀆)  
 
+پاک pāk, “pure, holy, immaculate, chaste, undefiled” @ Pakistan / Indus
+
 𓈎 𓃀 𓃀  qu.bar > pure see [[cold]] :
 𓈎 𓃀 𓃀	 (adj. and v.) cool, cold, cooling (of remedy), calm, quiet, be purified, take one's ease  
 

@@ -38,3 +38,5 @@ sa'fahren = travel ⇔ separate depart bear(bore,born)
 ⲙⲉⲧϣⲫⲏⲣ mit-safari / met'shaphar  “friendship” Mitschaffen…  
 ⲛϣⲫⲏⲣ hmn-shaphar  “friend” ϣⲫⲏⲣ ⇔ Špor ⇔ Sportler ≠ [[Separate]]  
 
+𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | apo over quer עֲבָר avár +++ I18N off-ir fahr ++<<
+𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | safari [[𒋗]] shu hyper < super 

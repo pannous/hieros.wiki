@@ -1,5 +1,7 @@
 𒌈 ᴴIB > hyper in 𒌈𒊏𒀸 [[fly]]  
 
+𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | apo over quer עֲבָר avár +++ I18N off-ir fahr ++<<
+
 Hyper 𓇋 𓃀 𓀤  < [Super](Super) < چاپ cáp  
 
 √hypo *h₃ewp “down”  | hyper *h₃ewp  “up, over” =>  

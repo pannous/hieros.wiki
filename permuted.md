@@ -91,3 +91,5 @@ cloth 	𒅅𒁷	ik-tin	кездеме kezdeme ткані́на tkanína туҡы
 
 𒌓𒊕𒁇 zabar  bronze [[permuted]]
 𒆉𒁇	 zabar₃ bronze [[permuted]]
+
+𓂝 𓈖 𓂧 𓅱 𓇳 | dawn | ein dawn / 𓂧 𓂝 𓅱 𓈖 permuted

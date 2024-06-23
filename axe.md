@@ -14,7 +14,7 @@ In the hierarchy of inventions, axes play an important role with many very diffe
 [[𓌏]] axe ≠ [[𓊹]] Aššur  
 [[𓌎]] bárd ≈ [[bright]] Hellebarde halberd  
 [[𓍇]] adze диг dig 𔔿 𔕁 𔔾 tuzzi 
-[[𓍈]] measure/nadzer [[mace]]  
+[[𓍈]] measure/nadzer [[mace]] 𓂝 𓈖 𓏏 𓍈 | pick | antz / handz
 [[𓍉]] choiceᵖ 𓊃 𓍉 𓏏 𓊪 𓄘 𓄘 𓄘  #stp stab  
 [[𓈔]] chop Keil ⇔ 𓃀 𓈔 Beil 𓌏⋍𓊹  
 [[𓈔]] σκέπαρνον sképarnon 𓍇  
