@@ -113,3 +113,7 @@ sit ⇔ settle 𓎛 𓈞 𓋴 𓀉  "dwell" ⇔ 𓋴 𓐍 𓈖 𓅯, 𓈞 𓅓 �
 
 El √si# 'settle down, establish' (E16, E5a, E18a):
 OE sik settled down, established: si-ik es faßte Fuß (?).
+
+
+𓀁 [[sit]] in
+𓈖 𓎛 𓀁 | pray for, prayer | 𒉆𒋖 namšita 𒋖 

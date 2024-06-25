@@ -38,8 +38,8 @@ or a commander of the army [will rule/march] over Byblos
 
 𐤅𐤉𐤂𐤋 𐤟 𐤀𐤓𐤍 𐤟 𐤆𐤍 
 wygl 𐤟 ʾrn 𐤟 zn
-and would remove [this](article) coffin [[urn]],
-
+and (would) remove [this](article) coffin [[urn]],
+𐤅
 𐤕𐤇𐤕𐤎𐤐 𐤟 𐤇𐤈𐤓 𐤟 𐤌𐤔𐤐𐤈𐤄 
 tḥtsp 𐤟 ḥṭr 𐤟 mšpṭh
 then his imperial scepter shall break 
@@ -51,7 +51,7 @@ the [[throne]] of his kingship shall overturn,
 
 𐤅𐤍𐤇𐤕 𐤟 𐤕𐤁𐤓𐤇 𐤟 𐤏𐤋 𐤟 𐤂𐤁𐤋 
 wnḥt 𐤟 tbrḥ 𐤟 ʿl 𐤟 gbl
-and [[peace]] shall de[[part]] from [[Byblos]]
+and [[peace]] shall de[[part]] from [[Byblos]] (•𓈖 𓆱 𓐍 𓏏 𓂡 | victory)
 
 𐤅𐤄𐤀 𐤟 𐤉𐤌𐤇 𐤎𐤐𐤓 𐤆 
 whʾ 𐤟 ymḥ spr z
@@ -60,3 +60,7 @@ And as to him, [if] he shall erase this inscription,
 𐤋𐤐𐤐 𐤟 𐤔𐤁𐤋 
 lpp 𐤟 šbl (?)
 «some curse»
+
+𓈖 𓆱 𓐍 𓏏 𓂡 | victory| νίκη nike.toir @ greek ++++ nvictory/πvinci/win <> knechten
+𓈖 𓆱 𓐍 𓏏 𓏏 𓂡 | victory| 𓈖 𓍇 𓏌 𓅱 𓎛 𓂡 𓍢 | bind (enemies) | vinciō “bind”
+𓈖 𓆱 𓐍 𓏏 𓏏 𓂡 | victory| <> 𓈖 𓎡 𓏏 𓏴 𓏛 | profit, advantage | nVictory?

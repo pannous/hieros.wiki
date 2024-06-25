@@ -3,6 +3,9 @@
 𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcwoƒ Schaf 𓃙  
 𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcשoƒ scšoƒ 𓃙  
 𓋴 𓃜 𓃛 | sheep, ram | ǧavre ⇔ [[capre]]  
+𓋴 𓃜 𓃛 | sheep | s'ba / s'pu / she-bull <> 𓃜 𓂸 phallo 
+
+𓃛 𓃙  ewe अवि avi 𒇻𒅖 ḫāwis *h₂ówis Schafies 
 
 𓊃 𓂋 𓃜 | ram, sheep | [[Syrer]] ?  
 𓊃 𓂋 𓃜 | ram, sheep | sarp > Schaf خروف xarūf ☑  

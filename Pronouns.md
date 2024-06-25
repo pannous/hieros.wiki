@@ -37,6 +37,15 @@ Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar t
 𓈖 𓏏 𓆑   ntof m, nətta m @ Tarifiyt Berber  
 𓈖 𓏏  ntos f, nəttaŧ f @ Tarifiyt Berber  
 
+
+Berber Pronouns
+𓈖 𓏏 𓏌 𓎡 𓍢 ntche - أنا 𓈖 𓏏 ante-icke
+𓎡 (𓎡)		chake - أنت you-que
+𓈖 𓏏 𓆑 natta - هو
+𓈖 𓏥    nchny - نحن nous we
+𓋴 𓈖 𓏪   sizissane - منهم them
+
+
 # sein
 𓋴 𓈖 𓏪  ενέενσι 
 𐀁𐀃 ˢe.oⁿ  [[sein]] εών ειμί  I am , to be

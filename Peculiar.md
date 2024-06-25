@@ -147,3 +147,5 @@ qırmısqa ≈ formaica  ( [[ant]] )
 
 
 𜦾 𜧟 ≈ Kappa? see indus
+
+𓅚 pewit / peewit (Kiebitz)
