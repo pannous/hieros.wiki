@@ -1,6 +1,7 @@
 [[𒁺]] take [[Duce]]  
 
-𓎁 𓀜 jṯj 'ṯaj ≈ take <> accept
+𓎁 𓀜 jṯj 'ṯaj take <> accept cakaw / takaw "steal" @ Malay
+𓇋 𓅷 𓄿 𓀜 | steal | #jṯꜣ jeet jatten @ Dutch << ידיים yadáyim “two hands”  <> 偷嘢 tau1 je5 [[take]]
 
 𒂁 duk ⋍ take 𒁺;𒁺𒄴;𒁺𒅖;	"conceive(d)"  
 

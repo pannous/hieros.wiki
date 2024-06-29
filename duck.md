@@ -3,6 +3,8 @@
 𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ⋍ duck™ ዳክየ dakyä ⋍ اردک ordak 𓇳𓅭 itik “a duck”  
 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula™ ⋍ drake  ( L via ll 𓇋 𓇋 𓏏 carian 𓏏 𐊣 Λ deLata cul≈let )
 
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | ذَكَرِيّ ḏakariyy duck #ṯay.sen teuto 
+
 [[𓄜]] ≈ 𒌉 TUR Tochter in 𒍖𒌉 [[duck]] [[tier]]  
 
 𓅭 𓏏 θυγάτηρ daughter  

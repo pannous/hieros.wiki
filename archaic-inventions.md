@@ -1,13 +1,30 @@
-Archaic inventions are those that predate [[paleolithic-inventions]] of mankind: 
+# Archaic inventions
+
+Archaic inventions are those that can already be observed in other animals and are
+predating [[paleolithic-inventions]] of mankind:
 
 • singing
 • poking-sticks 
-• building (nests)
-
-nests, beds, roofs, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils,  sponges, cups (leaves) , chisel, lever , spades… , medicine, [raft](boat) ?
-
-
-can already be observed in other animals
+• building:
+• nests
+• beds
+• roofs
+• shelter
+• stick angler hooks
+• decoration
+• scratchers 
+• rock hammer 
+• clubs and anvils
+• sponges
+• cups (leaves) 
+• chisel
+• lever (Hebel)
+• spades… 
+• herbal medicine
+• raft as [[boat]] ?
+• social norms, taboo and tasks 
+• secret stash 
+• territorial borders, markers and mental maps 
 
 
 • Tool Use: Primates, birds (such as crows and some raptors), and even octopuses use objects in their environment as tools for obtaining food, self-defense, and solving problems.

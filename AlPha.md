@@ -64,3 +64,6 @@ Likely it was just an orthographic convention: al'pha = [pha](alpha) at beginnin
 [[𒀊]] abbe < papa  
 
 𓃒 𐤀𐤋𐤐 ʾlp ⇔ help  PIE *ḱelb-, *ḱelp- ⇔ [[kalb]]  
+
+# Alwa
+Wacht > Acht

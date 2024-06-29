@@ -251,6 +251,10 @@ Robert W. Thomson considers the etymology of Haykʻ Հայք from Hayk Հայկ 
 
 
 …  
+# misguided petty debates
+"an academic field—marked by petty fighting, misguided ideological debates"
+https://www.tabletmag.com/sections/arts-letters/articles/yiddishland
+
 
 # Unwarranted connections
 dziewięć девѧть *devętь  ultimately from Proto-Indo-European *h₁néwn̥.  

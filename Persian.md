@@ -1,5 +1,7 @@
 [[https://github.com/pannous/hieros/blob/master/abc/persian.tsv]]  
 
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn पुरुष puruṣa > vyriškas vyrų > vir
+
 𒈥𒄩𒅆𒆠 Mar-ḫa-ši Marhasi Waraḫše Parhasi Barhasi Parhasi 𒁀𒊏𒄴𒋧𒆠 pa2-ra-ah-shum2-ki Parahshum
 
 A	𐎠	Ar E O ø	𐎠~ω phair		

@@ -22,6 +22,8 @@ Pinikian / Piniker := Follower of the Phoenike (Pinikism?) religion:
 𓊪 𓃹 𓈖 𓏏  Punt ⇔ Phoenitia ill defined oceanic loconym / ethnonym  
 𓊪 𓃹 𓈖 𓏏  Punt ⇔ (Greek) Opone in Somalia or (Biblical) land of Put or Havilah. Ethiopia  
 
+𓅷 Phoenix Phoenit
+
 [[𓅠]] find < phoenit पाना pānā™  
 
 𓃀 𓅡 बक baka ( crane ) ⇔ 𓍑 𓏏 𓊌 𓅭 | crane | trane  

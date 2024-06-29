@@ -10,5 +10,9 @@
 
 󳜗 󳜘 󳜙 󳜚 󳜛 󳜜 󳜝 󳜞 󳜟 󳜠 󳜡 󳜢 󳜣 󳜤 󳜥 󳜦 󳜧 󳜨 󳜩 󳜪 󳜫 󳜬 󳜭 󳜮 󳜯 󳜰 󳜱 󳜲 󳜳 󳜴 󳜵 󳜶 󳜷 󳜸 󳜹 󳜺 󳜻 󳜼 󳜽 󳜾 󳜿 󳝀 󳝁 󳝂 󳝃 󳝄 󳝅 󳝆 󳝇
 
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa > vyriškas vyrų > vir  > արու aru ер er
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen > ἄρσην ᵖársēn <> person pêre pria @ Malay
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man”
+
 elusive plural  
 Kinder childeren 人  

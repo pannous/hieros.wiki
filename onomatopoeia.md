@@ -25,3 +25,6 @@ https://en.m.wikipedia.org/wiki/Bouba/kiki_effect
 squabble •s'quabble ⋍ quarrel  
 
 𓂋  𓂋  𓇋  𓃟 ⇔ roar [[onomatopoeia]]  
+
+# onomatopoeia Pater [[π]] / t
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen > ἄρσην ᵖársēn <> person pêre pria @ Malay

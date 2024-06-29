@@ -108,3 +108,9 @@ Korean: 곰 (ko) (gom)
 pai- (to give) [Hittite] ပေး pe: patsa 拨 peq 把 pa3 把 ba3 бө- ʙö- буми bumi < bermek берүү биэр bier √bear  
 pijama- (given)  ponere  
 pipišša- (to give) [Hittite pai-]  ^^  
+
+𓅷 𓈍 𓂝 𓆱 𓏥 | weapon bearer |
+
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn <> person pêre pria @ Malay 
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man” 
+< pariō “to spawn, to beget”

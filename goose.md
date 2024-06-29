@@ -1,4 +1,4 @@
-# [[𓅬]] goose
+# [[𓅬]] goose < Ganter 𓅷 ?
 
 𓅬 𓅭 𓅾  󳳈 󳳉 󳳊 󳳋 󳳌 󳳍 󳳎 󳳏 󳶞 󳶟 󳶠 󳶡 󳶢 󳶣 󳶤 󳶥 󳶦
 
@@ -20,3 +20,6 @@
 𒈬 ĜU 𒄑 GEŠ 𒄷𒋛 "wood" <> goose
 
 27	FEATHER	𓆄 𓅱 𓏏 𓆃 | feather | 깃 git @ goosen	kòs-ō	kˈus-na
+
+Ganter Gans > [[goose]] in
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | 𓍿 𓈖 𓅷 𓏏 𓊍  𐌲𐌿𐌼𐌰𐌺𐌿𐌽𐌳𐍃 gumakunds "male"

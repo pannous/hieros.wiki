@@ -7,6 +7,7 @@ ubiquitous particle
 
 𐀞-𐀨	pa-ra	before (preposition)  
 
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn पुरुष puruṣa > vyriškas vyrų > vir
 
 𓉐 𓂋 𓏏 𓂻 𓅓 𓂋 | from ...to | prej protho *promo- παρά pará -অৰ পৰা -or pora ἀπό apó ពី pii? frae  
 𓉐 𓂋 𓏏 𓂻 𓅓 𓂋 | from ...to | •protomar > fro'm … à  𓅓 𓂋 marh > nach  

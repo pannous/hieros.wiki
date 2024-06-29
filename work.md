@@ -91,3 +91,5 @@ lipa-me   "Dienst"    < lipa-   "Diener" √labor
 
 𐀀𐀢𐀒 𐀺𐀒	aᵐpu-ko wo-ko	αμπυκο Fοργός		maker of ‘ampykes’
 𐀁𐀵 𐀺𐀒 eⁿto-woʳko	εντοσ Fοργοί	‘inside workers’
+
+wrought > rot

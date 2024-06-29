@@ -22,6 +22,8 @@ distinguished aita from Väter.
 
 𐎱𐎡𐎫𐎠 p-i-t-a /pitā/  
 
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen > ἄρσην ᵖársēn <> person pêre
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | #ṯay πата ata <> [[father]]
 𓆤 boss  
 𓆤 bit ⇔ patron  
 𓅭 bat ⇔ patron  

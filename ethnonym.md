@@ -16,6 +16,7 @@ See [[name]]s
 𓀘 Heros Hieros < [[Gero]]… :  
 𓀀 argaz  > aryaz@Tarifit (man) amdan [[Adam]] afgan  
 𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian [[GER]][[MAN]]  
+𓄿 ᵖArier < 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 male, man | पुरुष puruṣa ἄρσην ᵖársēn
 𓀘 Aryan (blood) արյուն  aɾjun ⇔ jeun արիւն ariwn արեան- arean- @Arterien?  
 𓃭 אַרְיָא [[ma]]ʾaryā Arier ⴰⵢⵔⴰⴷ ayrad առիւծ aṙiwc арыҫлан arïθlan aristocracy  
 𓃭 Marians Marianna™ Mariner Marines  
@@ -34,6 +35,7 @@ See [[name]]s
 𓂓𓂜 Karman > German [Human](Human) Khemen 𓐍𓊖  
 𓂓𓌙 Kartan > Kurden 𓋫 𓍿 𓏏 𓈉 Kartae Kulter Kelten Celt [Getae](Getae) Gutian Kassite 
 Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite ⇔ 𓆼 𓃭 𓈉 ?  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn पुरुष puruṣa > vyriškas vyrų > vir
 [[Goth]] Gaul, Gal Bangladesh "land of BenGal" 𓊌 ≈ 𓈇 𓇾 𓈋 𓈉
 Shirkan Schurken Syrian  
 𓌙 Tan Don Danes -tian  
