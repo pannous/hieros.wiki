@@ -282,3 +282,5 @@ slice”, kāt n. “round piece of sugar cane cut off”, kātlī f. “slice�
 چطل chaṭal "fork" ϣⲗⲓⲧ šlit
 
 குத்து kuttu "pierce"
+
+𓆑 𓂧 𓈎 𓍢 | sever, divide, part | قَطَعَ qaṭaʕa kitkeä katkaista cut reverse

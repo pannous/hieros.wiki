@@ -3,6 +3,7 @@
 𒆳𒁕𒆪	šad-da-ku shade, shadow  
 
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | ⋍ shwid ☑  
+𓆄 𓅱 𓏏 𓇳 | shadow, shade | 𓋺 𓏏 𓏤
 
 𒀭𒊨  ˢan-dul3 𒀭𒊕 an-dul7  "shade" #şulūlu •shadulu  
 

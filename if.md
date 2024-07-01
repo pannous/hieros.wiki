@@ -4,7 +4,7 @@
 
 𓇋 𓂋 if … ever
 𓇋 𓂋 wäre … gar …
-𓇋 𓂋 ار ar @Persian! < eğer < अगर agar  
+𓇋 𓂋 ار ar @Persian! < eğer < अगर agar اگر agar > •ajar > #jr
 
 𓇋 𓂋 whether 𒌓 UT.BAR
 

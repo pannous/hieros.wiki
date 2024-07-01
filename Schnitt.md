@@ -1,6 +1,6 @@
 [𓌫](𓌫) CNT>[[CUT]] ⇔ Schmied  
-𓍲𓈖𓏮[[𓁸]] schnitt ⇔ schnur 𓍿𓈖𓏌𓅱𓏛𓏥  
-𓍲𓈖𓂧𓇋𓇋𓏏𓋳 kilt, apron | schnitt  
+𓍲 𓈖 𓏮 [[𓁸]] schnitt ⇔ schnur 𓍿𓈖𓏌𓅱𓏛𓏥  
+𓍲 𓈖 𓂧 𓇋 𓇋 𓏏 𓋳 kilt, apron | schnitt  
 𓍲 𓏌 𓏏 𓊘 granary < schnitt = hay!  
 
 𓂧 𓈖 𓌪 | cut off (heads), kill (someone) | Schnitt שְׁחִיטָה shḥitá ++  
@@ -17,3 +17,12 @@
 𓈙 𓎡 𓂋 𓇋 𓇋 𓐬 𓀀 | coiffeur |  
 
 𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
+
+
+[se](causative)'[[cut]]  
+SECT …  [[𓆱]]?  
+SICKLE 𓌛 𓌜  
+𓄿 𓋴 𓐍 𓌴 | sickle | a'Sichel  
+𓄿 𓋴 𓐍 𓌳 | reap | a'secāre  
+
+𓆄 𓏲 𓏏 𓅪 | emptiness | სიცარიელე sic'arielee <> sect <> 𓆑 𓎡 𓁸 𓅪

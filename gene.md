@@ -46,3 +46,5 @@ Genie 'Venus' Gvyn Queen Gyne:
 𓏠 𓈖 𓃒 ≈ 󱁕 ≈ 𜑊 ⇔  𒉒 ᵍNINDA breed bull √[[gene]]  
 
 𒀾𒆲 as-kun sagen causeᵍ [[s]]gene  
+
+𓆑 𓎼 𓈖 | defecate, shit | 𓆑-gene <> √Fekalien

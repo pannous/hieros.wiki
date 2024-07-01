@@ -49,3 +49,6 @@ Semit @ [[swamp]] שׁ־ו־ם š-w-m 𓋴 𓇐 𓅓
 𒍝𒁴𒈬 	za-dim-mu <<<  
 𒍝𒁴𒈬 	lapidary (gem cutter, deemer, dealer …)  lapidārius “of stones” ⇔ lapis “stone”  
 
+𓆄 𓏏 𓅂 | (pl.) Westerners | Feathterⁿ ⇔ Western  ←
+𓆄 𓏏 𓏤 | right-doing, righteousness | ˢ[[ortho]] 𓆄 𓅱 𓏏 𓏤 justiᵒˢ 
+𓆄 𓏏 𓏤 𓀀 𓏥 | (collective n.) neighbours | siders™ ⇔ city

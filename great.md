@@ -40,6 +40,11 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 𓈖𓐍𓐍 | old | ngũru √kũrũ kulukulu @ Bantu  
 旧 giū gau6  jiou4 ⇔ [[year]]ed  
 
+# great ≈ Kröte ≈ Krösos
+𓆏 Kröte 𓂋 𓅱 𓂧 𓆏  
+𓆏 ≈ 𓆐 Heqat frog goddess 100.000  
+𓂋 𓅱 𓂧 𓆏 𓏜 | successful, succeed | reich rich <> great grate gerate követ seguir réussir
+καταφέρνω kataférno κατορθώνω katorthóno
 
 
 # galore ⇔ [[gero]]

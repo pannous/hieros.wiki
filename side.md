@@ -4,7 +4,7 @@
 [[𓎿]] #m #gs  
 [[𓎙]] side ≈ ዘይት zäyt 𓎙 𓂧 𓏌 𓏥 | fat 
 
-𓆄 | side | Shui'
+𓆄 𓏏 𓏤 | side | ≈ shuit
 
 𓊨 ≈ 𒋃 in 𒋃𒁺 šid-du "side"
 

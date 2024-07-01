@@ -13,3 +13,5 @@
 𓐍 𓐍 𓄈 kingu nkíngó neck Genick @ Bantu  
 
 
+ⲙⲁⲍⲟⲥ magic Magier Maggiᵒⁿ ≈ μάγγανον mánganon, “contrivance, means of enchantment” 
+

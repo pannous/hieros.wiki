@@ -285,4 +285,7 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 𓋴 𓃀 𓐍 𓏏 𓊀   | portal | • 𓏏 𓐍 𓃀 𓊀 díszkapu reverse 𓃀 𓏏 𓐍 𓊀 pórtico 
 
+𓆑 𓂧 𓈎 𓍢 | sever, divide, part | قَطَعَ qaṭaʕa  kitkeä katkaista cut reverse 
 
+# cut > cuth > c-s cease …
+կիսել kisel قَسَّمَ qassama

@@ -1,5 +1,6 @@
 𓆎 𓅓 𓏏 𓊖 Khmet ⲕⲏⲙⲉ kēme™
 𓆎 𓅓 𓏏 𓊖 •Kurmutzur 𒆳𒈬𒀫 Kur.muṣur
+𓆎 𓅓 𓏏 𓊖 comet ☄ meteorᶥᵐ 
 
 Misir ⋍ Egypt  
 
@@ -67,3 +68,5 @@ Meluhha = [[Mehrgarh]]
 𓈙 𓏏 𓍔 | mysterious, secret, hidden, difficult | <> [[Seth]]
 𓈙 𓏏 𓍔 𓄿 𓏜 | mysterious, secret, hidden, difficult | 
 𓈙 𓏏 𓍔 𓄿 𓇋 𓇋 𓏜 | mysterious, secret, hidden, difficult |  𓄿steckt
+
+Mizraim => Mestraim "Mestraïmus" in Manetho

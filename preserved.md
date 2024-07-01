@@ -61,7 +61,9 @@ word | meaning | preserved variants
 𓂋 𓂧 𓂾 | steps | د ر ج	d-r-ʒ	step ⇔ Trab, direction  
 𓂋 𓐍 𓏏 𓂝 | wash (clothes) | רָחַץ rakháts رَحَضَ raḥaḍa ⇔ rect… reinige rags ر ح ض r-ḥ-ḍ رَجِسَ rajisa dreck  
 𓎛 𓆑 𓄿 𓅂 𓆙 | snake| Hafa أَفْعَى ʾafʿā חויא ḥewyā  
-𓈙 𓏏 𓅂 𓆉 | turtle | schildpad ܣܠܘܦܝܬܐ sallōp̄īṯā 𒊺𒈜𒁍 #šeleppû 𒃻𒅮𒈾 •šáˡbuna ≈ 𒊺𒂗𒅮𒈾 še-en-bun₂na [[PSM]]  
+𓈙 𓏏 𓅂 𓆉 | turtle | schildpad ܣܠܘܦܝܬܐ sallōp̄īṯā 𒊺𒈜𒁍 #šeleppû 𒃻𒅮𒈾 •šáˡbuna ≈ 𒊺𒂗𒅮𒈾 še-en-bun₂na [[PSM]]𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt সওদাগর śôwdagôr सौदागर სოვდაგარი sovdagari  سوداگر sowdâgar sövdəgər
+  
+
 
 preserved proper nouns:  
 𓃀 𓅮𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋  lake ‘bairkati Arabic ‘Birket‘ !! بركة vs البحيرة  

@@ -116,3 +116,6 @@ VOICE   ձայն    δɑjn    "sayin ⇔ տոն     tɔn   Ton"
 𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 "chapel" Baut
 
 𓎡 𓇋 𓇋 𓆓 𓂧 ceteri citation "other reading" varia lectio Glosse Textvariante
+
+𒌋𒁵𒉈𒂁𒆪 	u-mun-ne-duk-ku
+𒌋𒁵𒉈𒂁𒆪 	letter     √duct  𓏠 / common / 𓃒 leather ?
