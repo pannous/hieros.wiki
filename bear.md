@@ -114,3 +114,6 @@ pipišša- (to give) [Hittite pai-]  ^^
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn <> person pêre pria @ Malay 
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man” 
 < pariō “to spawn, to beget”
+
+
+𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ʰú-še-bil 𓉔 𓃀 𓂻 house [[bear]] [[bring]] ?

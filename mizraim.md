@@ -70,3 +70,5 @@ Meluhha = [[Mehrgarh]]
 𓈙 𓏏 𓍔 𓄿 𓇋 𓇋 𓏜 | mysterious, secret, hidden, difficult |  𓄿steckt
 
 Mizraim => Mestraim "Mestraïmus" in Manetho
+
+𓎸 𓅓 𓏏 𓈙 •krimitse > קרעניצע krenitse *krinica крини́ця krynýcja “spring”  [[𓈟]] [[𓈞]]  

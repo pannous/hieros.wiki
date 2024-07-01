@@ -66,3 +66,5 @@ Noun [[gerund]] suffix -ing: dancing as prefix [[𒉆]] [[nam]]... ⋍ [[im]] Ta
 
 𓍯 𓄿 𓈐  | far | 𒊒 𒆪𒌋𒋾 ru-ku-u-ti <> 𒊒𒁺 rukub 𓃭 𓏤 𓎡 𓄿 𓃀 𓌝 [[ride]]  
 
+𓎛 𓈎 𓂋 𓅪   hunger
+𓎛 𓈎 𓂋 𓏏 𓅪 hungry™

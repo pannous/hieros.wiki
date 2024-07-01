@@ -6,8 +6,6 @@
 
 𒌑𒊏𒀀 ᶠu2-ra-a fuhre "send"
 
-
-
 [𓊄](𓊄)  
 
 𓋴[𓃹](𓃹)𓈖[[𓌕]] 'send' გაგზავნის ɡɑ'ɡzɑvn  ge.gsen.do gesendet  
@@ -18,6 +16,16 @@
 𓋴 𓂝 𓈎 𓂻 | send | s.hand.tar 𐍃𐌰𐌽𐌳𐌾𐌰𐌽 şandin göndərmək ສົ່ງ song 送 sàng сун sun s.a.tar ܫܕܪ šaddar +++?  
 𓋴 𓂝 𓈎 𓂻 | send | ղրկել s'łrkel > 𐎍𐎛𐎋 lỉk  
 
+
+# harbinger
+𓉔 𓄿 𓃀 𓂻 | send so./sth. | ⲉⲃⲟⲗ ⲥⲁⲃⲟⲗ ⲃⲟϯ⳼ BOTE!! ἀφίη ἀποστέλλ abbestell>Apostel 
+𓉔 𓄿 𓃀 𓂻 | send so./sth. | ⲟⲩⲱⲣⲉⲡ ⲟⲩⲉⲣⲡ #ouerp werfen
+
+𓉔 𓂻 | come down, descend tackle etc.... | herbei / herab…
+
+𓈙 𓃀 𓏴 | send (message, words) | sendBote 
+𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ú-še-bil (trans)sport
+𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ʰú-še-bil 𓉔 𓃀 𓂻 house-bring
 
 
 𒌑𒊺𒁉𒆷 𒀀𒁲 𒅆𒅀  

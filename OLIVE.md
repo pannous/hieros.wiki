@@ -47,6 +47,6 @@ zirdum ⇔ [Sard](seed)
 
 𓌙 𓏌 𓏌 𓏌 𓎯 | one of the seven sacred oils | 
 
-𓌻 𓂋 𓎛 𓏏 𓏌 𓏥 | oil, grease | murky…  𓆓 𓏏 𓏤
+𓌻 𓂋 𓎛 𓏏 𓏌 𓏥 | oil, grease | murky…  myrrh myrtle Myrte 𒉌 NIʳ in mu₅ 𓆓 𓏏 𓏤
 
 𓎛 𓆰 𓈖 | canna | cane, plant | 𒌑 šammu <?> 𒉌 šaman oil 

@@ -70,3 +70,8 @@ dare = dark night @ Hausa
 
 𓅱 𓐍 𓇰 | night | wake
 𓅱 𓐍 𓏏 𓇰 | darkness | µnight
+
+
+𓎸 ≈ 𓎛 𓈖 𓏌 in 
+𓎸 𓏏 | mistress | 
+𓎛 𓈖 𓏌 𓏏 𓁐 | mistress | •conute

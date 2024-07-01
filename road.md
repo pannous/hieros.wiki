@@ -1,7 +1,7 @@
 𓈘 𓈐  
 𒈱𒋞 MURGU मार्ग mārga 𓅓 𓂝 𓍿 𓇱 road 𓅓 𓍿 𓃒 𒄯𒊏 mur-raᵈ  
 
-𒈝 water-road #mālaku 
+𒈝 water-road #mālaku māróad 𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore |
 
 𒌫 ÚR weir ᵛur₂ weir ⲉⲓⲟⲟⲣ ⲓⲟⲣ ᵛior [[river]] [[rhein]] RU [[𒊒]]  ⇔ fjord 𓈘 ᵛiorod 𓈐 via [[road]]  
 
