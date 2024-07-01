@@ -67,3 +67,7 @@ Benjamin <> Amun
 
 𓂝 𓈎 𓂻 | enter (into) | erker έρχο enter GR +++ / ⇔ shaqur / urge a'kur?
 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 𓄣 𓏤 | straightforward | <> έρχο right <> akkurat
+
+
+𓆄 | side | Shui' <> right side
+𓆄 | right-doing, righteousness | Shui ⇔ Justice

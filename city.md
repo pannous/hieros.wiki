@@ -31,3 +31,10 @@ Chogha Mish Tappeh-ye Choghā Mīsh (Persian language; چغامیش čoġā mī�
 𒌷 𒁁𒇻𒋾 URU be-lu-ti Cur Belati ≈ Car Pitale > capital city
 
 𒈠𒄩𒍪 𒃲𒌑 ma-ha-zu rab-u2 medina mahas gravitu "big city"
+
+# city tablets / covenant
+Kudurrus
+dālu "water buckets" (round / cylindrical / globular )
+banduddû "water buckets" held by "apkallu" eagle-men "wise sages" <≈ abgal
+cone female date palm flower cluster to pollinate the male (still done today)
+

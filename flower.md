@@ -46,3 +46,5 @@ ghvl > ყვავილი q̇vavili ծաղիկ całik 画 が gáꜜ 画 hual
 
 Elamite-Kartvelian-Thai:  
 flower 	mi-ik-ki	მუღვა̈ჲ muɣväy 𓇬 ma.cük  цуьк  မွၵ်ႇ màuk མེ་ཏོག me tog མེན་ཏོག mentok  ma.huă 花  
+
+cone female date palm flower cluster to pollinate the male (still done today)

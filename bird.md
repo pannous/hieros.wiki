@@ -1,3 +1,5 @@
+𓅿 | duck, bird | 𓅭 𓏏 
+
 𒄷 ≈  
 𒉅 buru5  	bird / locust  
 𒉆 𒉅 ≈ 𒄷𒎕 🦗 bir₅ bur₅ 𒎕 PIR₂ praying mantis ⇔ bird  

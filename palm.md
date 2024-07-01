@@ -31,3 +31,4 @@
 𒄑𒊷 gišimmaru gešimmar [[ge]] šimmar < ተምር tämər תַּמְרָא tamrā תמר tāmār ܬܡܪܬܐ tmarṯā …
 𒄑𒊷 фи́никова fínikova φοῖνῐξ phoînix [[phoenix]] φοῖνῐξ bu.nix 𐀛 ni 𐘝 NI νικύλεον نَخْلَة naḵla 
 
+cone female date palm flower cluster to pollinate the male (still done today)

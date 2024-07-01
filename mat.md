@@ -33,3 +33,5 @@
 [[𐎎]][[𐎉]][[𐎚]] mbeṭt Bett/[[Mat]]te מיטה מִטָּה  
 
 𒄑𒈠𒀠𒌈;𒄑𒈠𒀀𒀠𒌈  ĝeš ma-al-tum;ĝeš ma-a-al-tum mayaltum “bed” maˡt > mat
+
+mats made from tamarisk twigs

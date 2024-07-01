@@ -1,5 +1,9 @@
 DO NOT COPY ANY SIGNS OUTSIDE THIS FILE! they will be just a bunch of 𜓥𜓥𜓥𜓥 !  
 
+This page is mostly about the undeciphered Indus Script.
+For other aspects of the Harappan Civilization see ... here?
+
+
 Words and phrases here are written left to right (inverse LTR on stamp/seal images!)
 
 Since the symbol of harappan traders as used on seals was the Indian buffalo, and we know the name of the Indus Civilization was 

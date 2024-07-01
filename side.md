@@ -4,6 +4,8 @@
 [[𓎿]] #m #gs  
 [[𓎙]] side ≈ ዘይት zäyt 𓎙 𓂧 𓏌 𓏥 | fat 
 
+𓆄 | side | Shui'
+
 𓊨 ≈ 𒋃 in 𒋃𒁺 šid-du "side"
 
 𒍑 #šiddu  side
@@ -64,3 +66,6 @@ Four 2+2 [[side]]s [[𒂡]] festivals or aspects of [[Venus]] [[Ishtar]] [[𒀭]
 𒑙𒋃 bi-ŠID beside !
 
 𓋴 𓃀 𓇼 𓄿 𓉐 | door •jamb |#sippu 𒍠𒂃	za₃-du₈	zadu	"door jamb" < "shoulder" side
+
+𓆄 | side | Shui' <> [[right]] side
+𓆄 | right-doing, righteousness | Shui ⇔ Justice

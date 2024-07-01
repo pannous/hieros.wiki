@@ -15,6 +15,7 @@
 [[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
 4 cardinal directions  
 4 [[side]]s sidere sīdus “star; constellation” ⇔ [[set]] [[sit]] [[steh]] Stunden  
+sidereal (of or relating to the stars) 
 
 𒅄 𒋲·𒆳 𒇹²·𒍝²·𒆳 ĝeštae Gestirn 𒄑 cis "cyprus" ≈ 𒆜  
 

@@ -67,3 +67,4 @@ Likely it was just an orthographic convention: al'pha = [pha](alpha) at beginnin
 
 # Alwa
 Wacht > Acht
+Wehr > Ehr
