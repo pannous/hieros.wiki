@@ -1,10 +1,10 @@
-# bear ⇔ [ⲃⲁⲣⲟⲥ](heavy)
+# bear ⇔ [ⲃⲁⲣⲟⲥ](heavy)  
 
-󳧖 ≈ 𓃟 in 𓂧𓃀𓃯 ≈ djambšau 𓃟 𒈚𒂄  dim₃šah₂ "hippo"
-󳧖 ≈ 𓃯 in 𓂧𓃀𓃯  𒁕𒁍 da-buʳ דבא debā the Bear 𒈚𒋚 dim₃-šah ?
+󳧖 ≈ 𓃟 in 𓂧𓃀𓃯 ≈ djambšau 𓃟 𒈚𒂄  dim₃šah₂ "hippo"  
+󳧖 ≈ 𓃯 in 𓂧𓃀𓃯  𒁕𒁍 da-buʳ דבא debā the Bear 𒈚𒋚 dim₃-šah ?  
 
-𒊊 PIRIĜ 󳧖 ≈ 𓃟 pork 
-𒊍 ᵖursa ≠ 𓃗 ross 𒍽
+𒊊 PIRIĜ 󳧖 ≈ 𓃟 pork  
+𒊍 ᵖursa ≠ 𓃗 ross 𒍽  
 
 1. [[heavy]] burden  
 
@@ -25,12 +25,12 @@
 𓄿 𓍿 𓊪 𓀋 | load | a'товар à top'ar <<++? > بار bar bare *bʰer- [[bear]] ппар p̄ar բեռ beṙ φόρημα phórē  
 
 𒁀𒁀𒇻 	ba-ba-lu | bring, leader, to carry | √ bear  
-𒌑𒁉𒇻 ú-bi-lu ü-bearu bring over
+𒌑𒁉𒇻 ú-bi-lu ü-bearu bring over  
 
 𒌑𒂟𒁉𒌅 𒌑𒁉𒇻 𒀉𒋾𒋙  
-ú-ṣab-bi-tu ú-bi-lu it-ti-šú
-u-seized    ü-bearu withi su
-taken with him
+ú-ṣab-bi-tu ú-bi-lu it-ti-šú  
+u-seized    ü-bearu withi su  
+taken with him  
 
 
 𒂟𒁉𒇻 	zab-bi-lu  
@@ -52,7 +52,7 @@ Alviri-Vidari: پورسوغ (pursuğ) = Bär
 Ugaritic 𐎄𐎁 1. BärB ⇔ Bird=𐎄, ...  
 Ugaritic 𐎄𐎁 (d-b) :  
 Hebrew: דבא debā ܕܒܐ debo ድብ dəb  = Bär ⋍ דאבא (de’vā’) = Wolf (schlau) vs  
-Hebrew: דבא debā دبّ m debb Depp/Doof  𒈚𒋚	dim₃-šah ?
+Hebrew: דבא debā دبّ m debb Depp/Doof  𒈚𒋚	dim₃-šah ?  
 Georgian: დათვი datvi ⋍ דבא  
 
 
@@ -68,7 +68,7 @@ Akkadian: 𒊍 (asu)
 Armenian: արջ (hy) (arǰ) ⋍ Arian=Lion ƒ <  
 Ladin: lors  ⇔ URS / LUX (>>>)  
 
-# Bär ⇔
+# Bär ⇔  
 бёрю (börü) пӱӱр (püür) = wolf  
 भेड़िया (hi) bheṛiyā = wolf  
 борз borz = wolf  
@@ -77,7 +77,7 @@ valgh
 wolgh  
 wolf  
 
-# µbär => mar…
+# µbär => mar…  
 𒈥𒄖 	mar-gu •marka ме́чка méčka мышъэ məŝă мафа мядзве́дзь амшә умӄа umqa  
 𒈥𒄖 	mar-gu µ.ἄρκος µ.árkos 𒄯𒁖𒂵𒀸 µḫartakkaš µ.ἄρκτος  
 𒈥𒄖 	mar-gu ຫມີ mī gấu  
@@ -109,11 +109,11 @@ pai- (to give) [Hittite] ပေး pe: patsa 拨 peq 把 pa3 把 ba3 бө- ʙö-
 pijama- (given)  ponere  
 pipišša- (to give) [Hittite pai-]  ^^  
 
-𓅷 𓈍 𓂝 𓆱 𓏥 | weapon bearer |
+𓅷 𓈍 𓂝 𓆱 𓏥 | weapon bearer |  
 
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn <> person pêre pria @ Malay 
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man” 
-< pariō “to spawn, to beget”
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn ⇔ person pêre pria @ Malay  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man”  
+< pariō “to spawn, to beget”  
 
 
-𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ʰú-še-bil 𓉔 𓃀 𓂻 house [[bear]] [[bring]] ?
+𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ʰú-še-bil 𓉔 𓃀 𓂻 house [[bear]] [[bring]] ?  

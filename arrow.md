@@ -11,11 +11,11 @@
 [[𓄝]] 𒋾𒊏	ti'rah₂	ti'rah 𓂧 𓂋 𓄛 𓄜 𓄝 "to shoot an arrow"  
 [[𓀎]]  
 
-𐘄 TO 𐀵 to 󲀕 tóxon toxeûma "arrow" 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 (Sean Whalen / stlatos )
-𐠯 ti 𐘠 TIʳ 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 𔖪	 za 𔖩 	zi  𓌕 𒌀 𒋾 
+𐘄 TO 𐀵 to 󲀕 tóxon toxeûma "arrow" 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 (Sean Whalen / stlatos )  
+𐠯 ti 𐘠 TIʳ 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 𔖪	 za 𔖩 	zi  𓌕 𒌀 𒋾  
 
 
-𓐬 𓐧 𓐭
+𓐬 𓐧 𓐭  
 
 𐙇 𐛧 𐛨 𐛩 𐛪 𐛫 𐙣 𐙤 𐙥 𐘤 𐃇 𐃘 𐃆  
 
@@ -27,9 +27,9 @@
 
 失 shī tìe dìe 大 daì 太 tai 铁 tïe tin tight titan "iron/weapon"  
 
-失 shī Schießer 𓊃 𓈙 𓂋 𓌕 Schiesser Schütze Schutz Schuß [[shoot]] [[shot]]
+失 shī Schießer 𓊃 𓈙 𓂋 𓌕 Schiesser Schütze Schutz Schuß [[shoot]] [[shot]]  
 
-失 shī zhì 𓊃 𓈙 𓂋 𓌕 Zischer
+失 shī zhì 𓊃 𓈙 𓂋 𓌕 Zischer  
 
 𓌕 तीर tīr তীর tīr тир Türken ⋍= Kasachen ⋍ qarsoq = sagetar ☑  
 
@@ -39,6 +39,6 @@
 
 buluĝ 	𒁑 	 ≈ bulun βελόνη belónē "needle" ⇔ βέλος (bélos, “arrow, dart”)  
 
-󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI [[fly]] 󲄄 ⇔ 󲄴 Pfeil <>
- [[pull]] [[tear]] [[drag]] 
+󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI [[fly]] 󲄄 ⇔ 󲄴 Pfeil ⇔  
+ [[pull]] [[tear]] [[drag]]  
 

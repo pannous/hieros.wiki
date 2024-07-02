@@ -30,10 +30,10 @@
 𒌋𒌋 [[sir]] 𒌋𒌋𒎌 ṣarani "kings"  
 
 𓇋 𓂝 𓎛 | moon | jꜥḥ יָרֵחַ yaréakh  
-𓇳 արեւ ɑˈɾɛv ⇔ Jahre [[year]]
+𓇳 արեւ ɑˈɾɛv ⇔ Jahre [[year]]  
 
-Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early centre of worship.
- 
+Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early centre of worship.  
+
 𒈬𒀭𒈾  MU.AN.NA Moon "year"  
 𒈬𒀭𒈾  MU.AN.NA [[ma]]anno "year" ⇔ 𒀭 John 𓆵.anno 𓆳.anno  
 
@@ -43,7 +43,7 @@ Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early c
 𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 ?  
 
 
-[[𓐧]] [[Amun]] [[monk]] shaman
+[[𓐧]] [[Amun]] [[monk]] shaman  
 
 [[𒌋𒌋]] [[ambi]]valent ☾☾ buean bulan buran binary бега bega φεγγάρι phẽgarι  
 𒁹𒌝𒌋𒌋𒀠𒁕𒀀𒊺  ᵐum-man-al-da-a-še Ummanaldašu = Ḫumban-ḫaltaš II  •ʰum-ban-al-da-a-še!  
@@ -153,7 +153,7 @@ Montu monad "nomad" ≠ Khonsu
 𓇺 Iah 月 yuèri ayyur [[YEAR]] yua @ Berber 曰yuē 日rì  于 Yú  
 𓇺 ⋍ 𓁹 🌝 🌚 aggur agur ayyur yua yr “sky-eye®”  
 
-# 𓇹 𓇺 mount ⇔ tell ⛰
+# 𓇹 𓇺 mount ⇔ tell ⛰  
 🌙 TAL 달 tal タtar tjahr 多 duor dyear 多 Day Taλ  
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋 🌙 TAL Teller Teil 10tel 10er 𓂌𓂍  
 ☽ dayax dags 𐌳𐌰𐌲𐍃 ⇔ day! duo 多  
@@ -185,7 +185,7 @@ neu     𓇸	9 neun	ichneumon
 ♢ ἀδάμας (ⲁⲇⲁⲙⲁⲥ adámas/adáman, “a diamond” Highest of Ores ⋄❖♢♦⛋🔶🔷🔸🔹  
 [[𒌋𒌋]] man admin  
 
-# LUNA
+# LUNA  
 la lune  
 le moon 🍋lemon (yellow [color](color))  
 luna Old Latin losna, Proto-Italic *louksnā, PIE *lówksneh₂  *lewk- light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
@@ -195,7 +195,7 @@ luna Old Latin losna, Proto-Italic *louksnā, PIE *lówksneh₂  *lewk- light �
 
 moon measurement: Menge [𓏠](𓏠) 𓈖 𓏴 𓏌 ⇔ [Numbers](Numbers)  
 
-# Mother / Father moon ? ⲉⲃⲁⲧⲉ / empathy
+# Mother / Father moon ? ⲉⲃⲁⲧⲉ / empathy  
 𓅐 Mother [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)𓏯𓅐  ⲛⲟϣⲉⲣ = vulture  n-sh-r  
 𓅐 Mother [Nature](cosmos) [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)𓏯𓅐  ⲛⲟϣⲉⲣ = vulture  n-sh-r  
 Early roots of this [image](image) may go back to [Shamanism.png](Shamanism.png) and [göbekli tepe](https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe), as does [𓅐](𓅐) and the [city](http://www.egyptprivatetourguide.com/wp-content/uploads/2017/05/Ancient-Egyptian-art-the-Libyan-palette2.png) ![covenante](http://gobeklitepe.info/wp-content/uploads/Gobeklitepe_Galeri_008.jpg)  
@@ -212,7 +212,7 @@ Early roots of this [image](image) may go back to [Shamanism.png](Shamanism.png)
 
 𒍨 𒍮 ZIG = thigh  
 
-# [[BAD]] ⇔ [[MOON]] !?
+# [[BAD]] ⇔ [[MOON]] !?  
 𓇺 #jb 𐁓 𐀟 pe 𐘟 𜑾 𜑿 pa 𐤐 p φ ph ⇔ 𐂵 𐃗 𐙠 phase ?  
 bad ⇔ ⲉⲃⲁⲧⲉ ⲁⲃⲏⲧ ⲉⲃⲟⲧ “moon”  
 bad ⇔ ominous abominiation  
@@ -238,8 +238,8 @@ arma- (moon) [Hittite arma-] ⇔ һара hara[[ma]] آی.ماہ ay.máh jꜥḥ
 𒌓𒊬  u4-sakar usakar  "crescent moon; moon; crescent-shaped object; semi-circular line; half wheel" #uskāru ;  warhu  
 sîn ≈ scend in 𒇯𒁺 ed₃ 𒌗𒁺 ascend ➙ crescend descend  
 
-𒌗  «Sîn»  <> 𒂍𒌓𒊬 ሰኞ säño Monday
+𒌗  «Sîn»  ⇔ 𒂍𒌓𒊬 ሰኞ säño Monday  
 
-𓏠 𓈖 𓏌 𓏲 𓅪  𓏥 | pain | mourning menno;) <> menstruation
-𓏠 𓈖 𓏏 𓅪  𓏥 | malady, what is harmful, suffering | maniac manady>malady +++
-𓏠 𓈖 𓏏 𓏴 𓏥 | malady | mental? / menstrual? / ⇔montu? / ⇔maimed
+𓏠 𓈖 𓏌 𓏲 𓅪  𓏥 | pain | mourning menno;) ⇔ menstruation  
+𓏠 𓈖 𓏏 𓅪  𓏥 | malady, what is harmful, suffering | maniac manady>malady +++  
+𓏠 𓈖 𓏏 𓏴 𓏥 | malady | mental? / menstrual? / ⇔montu? / ⇔maimed  

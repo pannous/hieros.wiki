@@ -1,8 +1,8 @@
 [[𓄉]] [[𓄊]] [[𓄈]] [[𓆂]] [[𓅿]] [[𓅬]] ج ي د	ʒ-y-d	ϧⲁϧ "neck"  
 
-𒄘
+𒄘  
 
-𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | ⲛⲁϩⲃⲓ  [[𓅘]] #neck…  neck-bone™ nḥbt 
+𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | ⲛⲁϩⲃⲓ  [[𓅘]] #neck…  neck-bone™ nḥbt  
 ⲛⲁϩⲃⲓ ↔ ⲛⲟϩⲉⲃ 	 neck  
 ⲛⲁϩⲃⲓⲟⲩⲓ ↔ ⲛⲟϩⲉⲃ 	 necks  
 ⲛⲁϣⲧ.ⲛⲁϩⲃⲓ 	 adj. stiff-necked  
@@ -11,32 +11,32 @@
 ⲱⲗⲓ ⲛⲧ.ⲛⲁϩⲃⲓ 	 take off neckbehead  
 ⲙⲉⲧ.ⲛⲁϣⲧ.ⲛⲁϩⲃⲓ 	 f. obstinacy  
 
-𓃀 𓂝 𓈖 𓏏 𓄻 | neck | պարանոց paranocʿ փող pʿoł عُنُق ʕunuq @ Arab nyak @ Hungarian "neck" 
+𓃀 𓂝 𓈖 𓏏 𓄻 | neck | պարանոց paranocʿ փող pʿoł عُنُق ʕunuq @ Arab nyak @ Hungarian "neck"  
 𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend⇔knick,genick,neck ⇔ 𓐍𓐍𓄈 gurgel ++ 𓋭𓅿? 𓋧? ⇔ Bund, Bein: +++  
 𓃀 𓂝 𓈖 𓏏 𓅿 | neck | Bund/boyun@Turk neck… 𓈖𓅘𓎛𓃀𓄹𓏏 nḥbt 𓅘 𓄉 neck 𓄈	 mac 목 mok    ++++  
 𓃀 𓂝 𓈖 𓏏 𓄻 | neck | bend⇔ Hals-Band, Bund, Bein, boyun: ++  
-𓃀 𓃀 𓏲 𓏮 𓄹 𓄹 | collar-bones | boob/brust-Bein 𓈙𓃀𓃀𓄈𓄹 gullet  bork-ˈa	bár "neck" @ Omotic
+𓃀 𓃀 𓏲 𓏮 𓄹 𓄹 | collar-bones | boob/brust-Bein 𓈙𓃀𓃀𓄈𓄹 gullet  bork-ˈa	bár "neck" @ Omotic  
 
 𓂝 𓐍 𓅓 𓄈 | front of neck | ⇔ Adam's apple?  
 
-𓐍 𓐍 𓄈 Gurgel კისერი ḳiseri <> 
-𓐍 𓄈 kʼoːr-e "neck" @ Omotic
-𓐍 𓄈 Kehle 𓋭 𓅿 collar കഴുത്ത് kaḻuttŭ   <> Kinn Kieme … 𒆠𒉈;𒅲;𒅲;𒅲·(𒆈) (𒅥𒊮𒀀) "neck"
-𓐍 𓄈 گردن gardan
+𓐍 𓐍 𓄈 Gurgel კისერი ḳiseri ⇔  
+𓐍 𓄈 kʼoːr-e "neck" @ Omotic  
+𓐍 𓄈 Kehle 𓋭 𓅿 collar കഴുത്ത് kaḻuttŭ   ⇔ Kinn Kieme … 𒆠𒉈;𒅲;𒅲;𒅲·(𒆈) (𒅥𒊮𒀀) "neck"  
+𓐍 𓄈 گردن gardan  
 
-𓅓 𓄈 mel₃ meli₂ مِل mil مل mol Maul монгон #nemlû ⲛⲁϩⲃⲓ nahbi •nambilu nam.hals? *mońŋe моңон Manchu ᠮᠣᠩᡤᠣᠨ monggon
+𓅓 𓄈 mel₃ meli₂ مِل mil مل mol Maul монгон #nemlû ⲛⲁϩⲃⲓ nahbi •nambilu nam.hals? *mońŋe моңон Manchu ᠮᠣᠩᡤᠣᠨ monggon  
 
-𓅓 𓄈 муйын muyın [[mouth]] Mangel mangle (gug, gulp) <> моңон ᠮᠣᠩᡤᠣᠨ monggon <> manque manger <> λαιμός laimós 
+𓅓 𓄈 муйын muyın [[mouth]] Mangel mangle (gug, gulp) ⇔ моңон ᠮᠣᠩᡤᠣᠨ monggon ⇔ manque manger ⇔ λαιμός laimós  
 
-𒋻 qud, qut, kud, kut [[cut]] 𒄤 GAZ
+𒋻 qud, qut, kud, kut [[cut]] 𒄤 GAZ  
 𒋻𒄑 nakiṣ ≈ 𒈾 𒆜 nakaṣ "cut off neck"  
 
-𓋭 𓅿 | neck | 𓐍 𓄈 Kehle collar കഴുത്ത് kaḻuttŭ 
-𓋭 𓅿 | neck | kunka ≈ 𓊃 [[con]]
+𓋭 𓅿 | neck | 𓐍 𓄈 Kehle collar കഴുത്ത് kaḻuttŭ  
+𓋭 𓅿 | neck | kunka ≈ 𓊃 [[con]]  
 𓋭 𓅿 | neck | 𓋭 sama 𓊃 ⋍ 𓅿 swan !!  
-𓋭 𓅿 | neck | ճիտ čit ≈ 𓊃 sys
-𓋭 𓅿 | neck | վիզ viz ≈ 𓊃 z
-𓋭 𓅿 | neck | 𓃀 𓂝 𓈖 𓏏 𓅿 = 𓋭[𓅿](𓅿)  պարանոց paranocʿ "neck"
+𓋭 𓅿 | neck | ճիտ čit ≈ 𓊃 sys  
+𓋭 𓅿 | neck | վիզ viz ≈ 𓊃 z  
+𓋭 𓅿 | neck | 𓃀 𓂝 𓈖 𓏏 𓅿 = 𓋭[𓅿](𓅿)  պարանոց paranocʿ "neck"  
 
 
 𐀵-𐀨-𐀐	to-ra-ke	thorax > throat  
@@ -45,11 +45,11 @@
 
 ⲕⲓⲑⲁⲣⲁ , ⲕⲩⲑⲁⲣⲁ 	 🇬🇷 f. lyre, thorax ⋍ ⲑⲁⲣⲁˣ •cⲑara ⇔ •ćoraç dry  
 
-𒆠𒊭𒁺 	ki-ša-du ⲕⲓⲑⲁⲣⲁ kithara / kithadara ⲁ  კისერი ḳiseri
+𒆠𒊭𒁺 	ki-ša-du ⲕⲓⲑⲁⲣⲁ kithara / kithadara ⲁ  კისერი ḳiseri  
 𒆠𒊭𒁺 	bank, neck  
 
 
-# Gurgel
+# Gurgel  
 𓐍 𓐍 𓄈 | neck, throat | gurgel ⇔  
 𓐍 𓂝 𓅓 𓏲 𓄈 𓄹 | גָּרוֹן *geromino garon gorge гъ̀рло gueille गला galā Kehle  
 
@@ -68,7 +68,7 @@ gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծ
 𒄘𒆪 	•tir'ku thorax “neck”  
 𒄘𒆪 	tik-ku “neck” (sic) ⇔ think?  
 
-# other
+# other  
 
 𓎝 𓎛 | necklace | wickel  
 𓎝 𓎛 𓏲 𓆰 | wreath, garland, necklace |  

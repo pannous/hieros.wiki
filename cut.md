@@ -1,12 +1,12 @@
-## CUT ⇔ [[CHOP]] ϣⲱⲡ
+## CUT ⇔ [[CHOP]] ϣⲱⲡ  
 
 [[𒃰]] GAD [[cut]] coat Kleid 𓋮 𓋳 garment  
 
 [[𒋃]] ŠID Schnitt < 𒋃 kid₄ 𒋺 kid₂ 	‘cut’  
 
-[[𒅏]] kid₇ cut, scratch, fell
+[[𒅏]] kid₇ cut, scratch, fell  
 
-𒋺 𒋃 𒅏	kid₂ kid₄ kid7 •cut  "break off, pinch off"
+𒋺 𒋃 𒅏	kid₂ kid₄ kid7 •cut  "break off, pinch off"  
 
 𒋻 qud, qut, kud, kut [[cut]] 𒋻𒄑 nakiṣ ≈ 𒈾𒆜 nakaṣ "cut off neck"  𒀫𒋻 castrate !  
 
@@ -16,37 +16,37 @@
 
 𓌪 𓋴 ≈ 𓋴 𓎡 *(s)ker 󴙫 “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]] caedō “I cut, hew”  
 
-𒍢 zi₂ 𒍣 zi 𒅊 ziₓIGI √sec =>
+𒍢 zi₂ 𒍣 zi 𒅊 ziₓIGI √sec =>  
 
-𓌳 SIC 𓌳 𓄿 𓇋 𓃬 ṣecake सिंह sĩh "lion" <> SUKKAL MAḪ 𒈛 𒈤 singa 𓌳 чин čin <> Schnitt
-𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shirîkhân™ Schirkan™ शेर śer sher <> Schere שערער sherer
-𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shachal رش shachats 𓌳 <> cut
+𓌳 SIC 𓌳 𓄿 𓇋 𓃬 ṣecake सिंह sĩh "lion" ⇔ SUKKAL MAḪ 𒈛 𒈤 singa 𓌳 чин čin ⇔ Schnitt  
+𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shirîkhân™ Schirkan™ शेर śer sher ⇔ Schere שערער sherer  
+𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shachal رش shachats 𓌳 ⇔ cut  
 
-𓄚 σκⁿ sek:cut 𓄚 schneid- => skin / hide
+𓄚 σκⁿ sek:cut 𓄚 schneid- => skin / hide  
 
 CNIT 𒃰 cut Schneider 𒃱	kinda	barber, hairdresser #gallābu 𒅅 GAL = 𓌳  
 
 
-𓄿 𓋴 𓐍 𓌴 | sickle | aˡSichel a sickle ⇔ 
-𓄿 𓋴 𓐍 𓌴 | sickle | [[scar]]ᵃˡ чарла čarla
-𓄿 𓋴 𓐍 𓌴 | sickle | [[scrape]ᵃˡ серп סערפּ срьпъ srĭpŭ  δρεπάνι दरांती ⇔ sterben  [𓌛](𓌛) chopper ⇔ scope   
-𓄿 𓋴 𓐍 𓌴 | sickle | ᵃˡ[[skin]] чин čin
+𓄿 𓋴 𓐍 𓌴 | sickle | aˡSichel a sickle ⇔  
+𓄿 𓋴 𓐍 𓌴 | sickle | [[scar]]ᵃˡ чарла čarla  
+𓄿 𓋴 𓐍 𓌴 | sickle | [[scrape]ᵃˡ серп סערפּ срьпъ srĭpŭ  δρεπάνι दरांती ⇔ sterben  [𓌛](𓌛) chopper ⇔ scope  
+𓄿 𓋴 𓐍 𓌴 | sickle | ᵃˡ[[skin]] чин čin  
 
-𒋳 sub₆ chop 
-𒋳 suv "saw" 
-𒋳 šuš₄ "to cut, fell; to trim, peel off"
-𒋳 šuš < TUG ¦ [[cut]] [[reverse]]
+𒋳 sub₆ chop  
+𒋳 suv "saw"  
+𒋳 šuš₄ "to cut, fell; to trim, peel off"  
+𒋳 šuš < TUG ¦ [[cut]] [[reverse]]  
 
 
-𒄢 •[[cut]]
-𒄢 cat 𒄢𒈝 Kater catˡ cult gulᵗum ⇔ 
-𒄢 GUL ⇔ gold [[Keil]]
+𒄢 •[[cut]]  
+𒄢 cat 𒄢𒈝 Kater catˡ cult gulᵗum ⇔  
+𒄢 GUL ⇔ gold [[Keil]]  
 
-cut => quit 𒆠𒌓𒁺	ki-e₃	ki'e quitte "exit"
+cut => quit 𒆠𒌓𒁺	ki-e₃	ki'e quitte "exit"  
 
-# 𓍶 𓋪 𓃉
-𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त "hole" < कृत् kṛt "cut"
-𓃉 𓋪 Kreis *krītaną “to scratch ; carve” κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos
+# 𓍶 𓋪 𓃉  
+𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त "hole" < कृत् kṛt "cut"  
+𓃉 𓋪 Kreis *krītaną “to scratch ; carve” κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos  
 
 𒅅𒋢𒋢𒆪𒊒𒊻 ikᵘtsu-suᵖku-ru-uzᵉ 'cut'separate "devide"  
 
@@ -71,7 +71,7 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 
 𔕿 #culter knife  𔕺𔕻𔕼𔕽𔕾𔖀𔖁  
 
-# (under)cut ⇔ reduce (lower) :
+# (under)cut ⇔ reduce (lower) :  
 𓌨𓂋 ϧⲁⲧⲁⲣ⳼ katar κατά katá κάτω káto cata- (ϧ Khai) ʱunder, downwards  
 𓌨𓂋 ϧⲁⲧⲁⲣ⳼ ϧⲁ- ϧⲁⲣⲟ⳼ hinter ᵏunder [[𓌨]] care ⇔ [[ante]]  
 
@@ -163,7 +163,7 @@ Schneide [[Scheide]] sheat sheathe 𓄞
 𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam  
 
 
-# [[scrit]] script
+# [[scrit]] script  
 𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc  
 𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE *kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
 𓎡 𓄿 𓏏 𓀁 | plan | [[causative]] σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”  
@@ -233,7 +233,7 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 𓎛 𓆰 𓈖 𓏏 𓈙       swampy lake, watercourse    chemp ⋍ swamp / ⇔ / Kanal! :  
 𓎛 𓆰 𓈖 𓏏 𓏯 𓈘 𓈇       swampy lake, watercourse  
 
-# ⋍ slaughter
+# ⋍ slaughter  
 𓋴 𓆑 𓏏 𓌪 𓀜 | slaughter | 𓆑 > lui lach  
 𓊃 𓆑 𓏏 𓌪 𓀜 | slaughter | Schnitt ⇔ [[cut]]  
 𓈙 𓂝 𓏏 𓌪 𓏥 | slaughter | 𓂝 > L (Elle)  
@@ -279,8 +279,8 @@ slice”, kāt n. “round piece of sugar cane cut off”, kātlī f. “slice�
 
 𒆳𒍝𒅖;𒆳𒍝𒋡	kurza-; kur-za-iš; kur-za-qa	"weave" kürzen;) > kutoa kuduma kude "weave" > [[cut]]  
 
-چطل chaṭal "fork" ϣⲗⲓⲧ šlit
+چطل chaṭal "fork" ϣⲗⲓⲧ šlit  
 
-குத்து kuttu "pierce"
+குத்து kuttu "pierce"  
 
-𓆑 𓂧 𓈎 𓍢 | sever, divide, part | قَطَعَ qaṭaʕa kitkeä katkaista cut reverse
+𓆑 𓂧 𓈎 𓍢 | sever, divide, part | قَطَعَ qaṭaʕa kitkeä katkaista cut reverse  

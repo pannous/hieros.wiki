@@ -1,6 +1,6 @@
 𓈖 [[𓈖]] ŋ ƞ ɲ ɳ n̥ ñ ⁿ 𐦊  
 
-[[𐦊]]𓏤 ≈ 𒿡 ≈ 𐠙 na ≈ 𐦊𓏤𓏤 ni 𐦊𓏤𓏤𓏤𓏤 ne 𒾑 ≈ 𒾫 ≈ 𐠚 ne ⵏ n 𜎂 na
+[[𐦊]]𓏤 ≈ 𒿡 ≈ 𐠙 na ≈ 𐦊𓏤𓏤 ni 𐦊𓏤𓏤𓏤𓏤 ne 𒾑 ≈ 𒾫 ≈ 𐠚 ne ⵏ n 𜎂 na  
 [[𐦊]] ≈ 𓋞 ♒︎ [[Nabu]] 𒀭𒀝  
 [[𐦊]] nauti 𐊾 ND carian letter  
 [𓂜](𓂜)  
@@ -9,16 +9,16 @@
 [[𓌳]] ⲛⲁⲩ < mire [[𓌵]]  
 [[𔗐]] niᶜ in Anatolian (former Elamite value revised)  
 [[𒀭]] AN  
-[[𒉡]] NU < [[𒉌]]  no [[𓂜]]
+[[𒉡]] NU < [[𒉌]]  no [[𓂜]]  
 [[𒉌]] NI 𒅔 IN  
 [[𒎎]] NI+IT •nit 𓇋 𓈖 𓏏 (𓊌) ᵇint le'bint 𐎍𐎁𐎐𐎚 lbnt  
 [[𒈾]] NA ≈ 𒀭 in Elamite  
 [[𒉢]]  NU11 nur 1/noir = light  
-[[𒉣]] NUN  <>  𒌦 UN
-[[女]]	nǚ nin 尼 ní, nì Buddhist nun
-[[𒊩]] nun nin
-[[𒉣]] NUN 𒉪 难 男 nán/nán strong / male 𒉣 •MAN 𒉩 ≈ 𒈑  ≈ 𒇽 in  𒈈 = 𒉩𒆠 
-[[𒉈]] NE
+[[𒉣]] NUN  ⇔  𒌦 UN  
+[[女]]	nǚ nin 尼 ní, nì Buddhist nun  
+[[𒊩]] nun nin  
+[[𒉣]] NUN 𒉪 难 男 nán/nán strong / male 𒉣 •MAN 𒉩 ≈ 𒈑  ≈ 𒇽 in  𒈈 = 𒉩𒆠  
+[[𒉈]] NE  
 [[𔕴]] NEG 𔕶 NEG₂ ná 𔕵 NEG₃ negation 𔓙 𓅐 𓇳 𓆃 ⲛⲟϣⲉⲣ نَسْر nasr  
 [[𜎂]] most helpful ligature in Elamite and Indus:  
 

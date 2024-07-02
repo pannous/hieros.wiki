@@ -1,4 +1,4 @@
-# BOTE
+# BOTE  
 
 ⲃⲟϯ⳼ ↔ ⲟⲩⲱϯ      to send : bide so. do sth.  
 ⲃⲱⲣⲡ ↔ ⲟⲩⲱⲣⲡ     to send ↔ bote bear [[𓂾]] [[𓃀]]  

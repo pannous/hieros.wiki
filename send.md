@@ -1,10 +1,10 @@
-𒈾𒋙𒉌 na'šuni™ send / bring (an… / [[syn]] )
+𒈾𒋙𒉌 na'šuni™ send / bring (an… / [[syn]] )  
 
-𒀾𒁍𒊒 ašpúruᵗ 𓋴 𓉐 𓂻 transport "send"
-𒀾𒁍𒊏 ášpura 𓋴𓉐𓂻 spur™ aus-port
-𒀾𒁓 ášpur
+𒀾𒁍𒊒 ašpúruᵗ 𓋴 𓉐 𓂻 transport "send"  
+𒀾𒁍𒊏 ášpura 𓋴𓉐𓂻 spur™ aus-port  
+𒀾𒁓 ášpur  
 
-𒌑𒊏𒀀 ᶠu2-ra-a fuhre "send"
+𒌑𒊏𒀀 ᶠu2-ra-a fuhre "send"  
 
 [𓊄](𓊄)  
 
@@ -17,24 +17,24 @@
 𓋴 𓂝 𓈎 𓂻 | send | ղրկել s'łrkel > 𐎍𐎛𐎋 lỉk  
 
 
-# harbinger
-𓉔 𓄿 𓃀 𓂻 | send so./sth. | ⲉⲃⲟⲗ ⲥⲁⲃⲟⲗ ⲃⲟϯ⳼ BOTE!! ἀφίη ἀποστέλλ abbestell>Apostel 
-𓉔 𓄿 𓃀 𓂻 | send so./sth. | ⲟⲩⲱⲣⲉⲡ ⲟⲩⲉⲣⲡ #ouerp werfen
+# harbinger  
+𓉔 𓄿 𓃀 𓂻 | send so./sth. | ⲉⲃⲟⲗ ⲥⲁⲃⲟⲗ ⲃⲟϯ⳼ BOTE!! ἀφίη ἀποστέλλ abbestell>Apostel  
+𓉔 𓄿 𓃀 𓂻 | send so./sth. | ⲟⲩⲱⲣⲉⲡ ⲟⲩⲉⲣⲡ #ouerp werfen  
 
-𓉔 𓂻 | come down, descend tackle etc.... | herbei / herab…
+𓉔 𓂻 | come down, descend tackle etc.... | herbei / herab…  
 
-𓈙 𓃀 𓏴 | send (message, words) | sendBote 
-𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ú-še-bil (trans)sport
-𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ʰú-še-bil 𓉔 𓃀 𓂻 house [[bear]] [[bring]] ?
+𓈙 𓃀 𓏴 | send (message, words) | sendBote  
+𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ú-še-bil (trans)sport  
+𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ʰú-še-bil 𓉔 𓃀 𓂻 house [[bear]] [[bring]] ?  
 
 
 𒌑𒊺𒁉𒆷 𒀀𒁲 𒅆𒅀  
 ú-še-bi-la a-di IGI-ia  
 
-𒌑𒊺𒉈 ú-še-bil super-bringen "send"
-𒌑𒊺𒉈 ú-se-NE  send [[do]]
+𒌑𒊺𒉈 ú-še-bil super-bringen "send"  
+𒌑𒊺𒉈 ú-se-NE  send [[do]]  
 
 𒆠𒀀𒄠 𒀾𒁓 𒋗𒈠  
-ki-a-am áš-pur šu-ma
-comme'espora šuma
-send as message
+ki-a-am áš-pur šu-ma  
+comme'espora šuma  
+send as message  

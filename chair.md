@@ -5,11 +5,11 @@
 𓊨 qari stand [𓊢](𓊢)[𓊾](𓊾)  
 [[𓊨]] [qur](kur) Stätte  
 
-[[𒁈]] BÁRA preike(stuhl) 𒉺𒊩𒆠 pa-rak-ki preachers-throne-dais > [[Baal]] 
+[[𒁈]] BÁRA preike(stuhl) 𒉺𒊩𒆠 pa-rak-ki preachers-throne-dais > [[Baal]]  
 
-[[𓀻]] 𓀻 𓀼 𓁖 seat stuhl 󳃈 󳃉 󳃊 󳃋 󳃌 󳃍 󳃎 󳃏 󳃐 󳃑 󳃒 󳃓 󳃔 󳃕 󳃖 cinnamon 
+[[𓀻]] 𓀻 𓀼 𓁖 seat stuhl 󳃈 󳃉 󳃊 󳃋 󳃌 󳃍 󳃎 󳃏 󳃐 󳃑 󳃒 󳃓 󳃔 󳃕 󳃖 cinnamon  
 
-𓊪 𓌈 𓆓 𓅱 | chair | ~podest 
+𓊪 𓌈 𓆓 𓅱 | chair | ⋍podest  
 
 
 𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne | throyt throne@Troy ( 𓈎 TAR ⋍ QAR 𓏘 )  
@@ -90,7 +90,7 @@ Tajik: сандали (sandali)
 
 ⲑⲣⲟⲛⲟⲥ 	 🇬🇷 m. seat, chair, throne, chair of state ⇔ kurion krönig  
 
-𒐼𒋗 ŠA-ŠU Sessel "furniture"
+𒐼𒋗 ŠA-ŠU Sessel "furniture"  
 
 ⲧⲟⲧⲥ m (tots) totze ha eareth phruit  
 
@@ -100,4 +100,4 @@ Tajik: сандали (sandali)
 
 Arabic ثور (t̠wr) : Hebrew שור (šwr) with Sanskrit स्थूर (stʰūra) : Avestan 𐬯𐬙𐬀𐬊𐬭𐬀 (staora) [Bull, Ox]. • Arabic ثأر (ṯʾar) [Revenge] has a probable cognate with Sanskrit स्थार (stʰāra) (Archaic स्थाल (stʰāla)) (Taking a Stand) traditionally traced to the same root as स्थूर ; ष्ठा [to stand].  
 
-Somali: kursi cagaha (footstool)
+Somali: kursi cagaha (footstool)  

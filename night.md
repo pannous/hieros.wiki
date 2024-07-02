@@ -10,7 +10,7 @@
 𓎡𓎡𓇰 = night ⇔ negro : black gray ([[Γ]]Γ=NG orthography!)  
 𓎡𓎡𓇰 ⇔ [[𒂂]] DUGUD dunkel/dark (2𓎡 du-kell [[duplication]])  
 𓎡𓎡𓇰 ⇔ čʰəɑz חשך חושך khóshekh  חֹשֶׁךְ “dark”  
-𓎡𓎡𓇰 kʼamm-a 
+𓎡𓎡𓇰 kʼamm-a  
 
 𒈪 MI µnight µnegro [[𒍼]] GIG •ǦIG sick night  
 
@@ -33,7 +33,7 @@
 dusk dawn  
 dare = dark night @ Hausa  
 
-𒃻 niĝ₂ @ [[night]] in 𒃻𒁖	niĝ₂barag₂ "quilt"
+𒃻 niĝ₂ @ [[night]] in 𒃻𒁖	niĝ₂barag₂ "quilt"  
 
 => 𒍼 GIG sick  
 
@@ -62,16 +62,16 @@ dare = dark night @ Hausa
 𒈦𒈾𒀭𒍝	párnanza house por𓉐manzana permanenz  
 𒈦 𒈾𒀭𒍝 MAŠ nanza maison @ night  
 
-𓋴 𓇛 𓅓 𓁀 | rest | sweet slumber √𓇛:nut:ⲛⲟⲧⲉ(ⲙ) ≈ √night 
+𓋴 𓇛 𓅓 𓁀 | rest | sweet slumber √𓇛:nut:ⲛⲟⲧⲉ(ⲙ) ≈ √night  
 
-𓏥 𓏥 𓈖 𓏏 𓎱 | festival of the 6th day of lunar month | 6th night?
+𓏥 𓏥 𓈖 𓏏 𓎱 | festival of the 6th day of lunar month | 6th night?  
 
-𓈖 𓉔 𓊃 𓂡 | wake | נֵעוֹר ne'ór נעור@אנה~Nacht[wache]?
+𓈖 𓉔 𓊃 𓂡 | wake | נֵעוֹר ne'ór נעור@אנה⋍Nacht[wache]?  
 
-𓅱 𓐍 𓇰 | night | wake
-𓅱 𓐍 𓏏 𓇰 | darkness | µnight
+𓅱 𓐍 𓇰 | night | wake  
+𓅱 𓐍 𓏏 𓇰 | darkness | µnight  
 
 
-𓎸 ≈ 𓎛 𓈖 𓏌 in 
-𓎸 𓏏 | mistress | 
-𓎛 𓈖 𓏌 𓏏 𓁐 | mistress | •conute
+𓎸 ≈ 𓎛 𓈖 𓏌 in  
+𓎸 𓏏 | mistress |  
+𓎛 𓈖 𓏌 𓏏 𓁐 | mistress | •conute  

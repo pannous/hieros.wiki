@@ -2,26 +2,26 @@
 [[𓂡]] [[𒀉]] ⇔ 𓋴 𓂝 ⋍ 𒁕+[[𒊺]] ŠE 𐀮 se ⇔ 手 shǒu [[𒋗]] šu hand 𒅆 ši 𒄿𒁺  
 [[𓂡]] [[𒀉]] 𒄿𒁺 ˢi-du side [[shoulder]], arm  
 [[𓎿]] #m #gs  
-[[𓎙]] side ≈ ዘይት zäyt 𓎙 𓂧 𓏌 𓏥 | fat 
+[[𓎙]] side ≈ ዘይት zäyt 𓎙 𓂧 𓏌 𓏥 | fat  
 
-𓆄 𓏏 𓏤 | side | ≈ shuit
+𓆄 𓏏 𓏤 | side | ≈ shuit  
 
-𓊨 ≈ 𒋃 in 𒋃𒁺 šid-du "side"
+𓊨 ≈ 𒋃 in 𒋃𒁺 šid-du "side"  
 
-𒍑 #šiddu  side
+𒍑 #šiddu  side  
 
-[[𒍑]] uš [[edge]] 𒄑𒁕 [[side]]
+[[𒍑]] uš [[edge]] 𒄑𒁕 [[side]]  
 
-𒋃 ŠID side  𒍠 ZAᵈ side ZAG
-𒋃 #rit ≈ [[right]] 𒍠 side 𒋃 ŠID 
+𒋃 ŠID side  𒍠 ZAᵈ side ZAG  
+𒋃 #rit ≈ [[right]] 𒍠 side 𒋃 ŠID  
 
 𒁕 idû < šidu 𒋃𒁺 šid-du **side** , edge  
-𒀉 IT idû ≈ 𒁕 DA idû 𒀉𒅀 ˢÁ.IIᵈ [[side]]
+𒀉 IT idû ≈ 𒁕 DA idû 𒀉𒅀 ˢÁ.IIᵈ [[side]]  
 
-𒆏 GÙB "left (side) 𓎼 𓃀 𓏥 | side (of room) | Giebel •galba > 𐌷𐌰𐌻𐌱𐌰 > halb > half  𐌲𐌰-part? 
+𒆏 GÙB "left (side) 𓎼 𓃀 𓏥 | side (of room) | Giebel •galba > 𐌷𐌰𐌻𐌱𐌰 > halb > half  𐌲𐌰-part?  
 
-𒆂	KA×ŠID "side"	𒌋 giguru "edge"
-𒆂	𒅗𒋃 𒅗𒁺 KA.DU "Kante"
+𒆂	KA×ŠID "side"	𒌋 giguru "edge"  
+𒆂	𒅗𒋃 𒅗𒁺 KA.DU "Kante"  
 
 4 cardinal directions, steerings  
 
@@ -60,12 +60,12 @@ Four 2+2 [[side]]s [[𒂡]] festivals or aspects of [[Venus]] [[Ishtar]] [[𒀭]
 
 𒋗𒈨𒇻 | the left (hand, side) | 	šu-me-lu شُمال šumāl 𒆏 ϣⲙⲟⲩⲗ šmoul 𐎌𐎎𐎀𐎍 šmảl סְמָלָא‎ səmālā ܣܡܠܐ  
 
-𒋛𒀉𒊒 si-id-ru side, line (of battle…)
+𒋛𒀉𒊒 si-id-ru side, line (of battle…)  
 
-𒑙 𒋃 bi-rit
-𒑙𒋃 bi-ŠID beside !
+𒑙 𒋃 bi-rit  
+𒑙𒋃 bi-ŠID beside !  
 
-𓋴 𓃀 𓇼 𓄿 𓉐 | door •jamb |#sippu 𒍠𒂃	za₃-du₈	zadu	"door jamb" < "shoulder" side
+𓋴 𓃀 𓇼 𓄿 𓉐 | door •jamb |#sippu 𒍠𒂃	za₃-du₈	zadu	"door jamb" < "shoulder" side  
 
-𓆄 | side | Shui' <> [[right]] side
-𓆄 | right-doing, righteousness | Shui ⇔ Justice
+𓆄 | side | Shui' ⇔ [[right]] side  
+𓆄 | right-doing, righteousness | Shui ⇔ Justice  

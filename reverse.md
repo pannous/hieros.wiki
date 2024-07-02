@@ -1,4 +1,4 @@
-¦ [[𓄙]]   
+¦ [[𓄙]]  
 
 Todo: merge [[RTL]] [[right-to-left]] [[mirrored]] rotated [reverse](reverse)d  
 
@@ -11,13 +11,13 @@ See rotated / [[permuted]] words
 
 [[article]] as [[ortho]][[cul]] orthographic little orientation a'rotation markers see [[ma]]  
 
-𓏶 𒈦 meso : semi
+𓏶 𒈦 meso : semi  
 
-𒈦 SA₉[[ma]] ≈ 𒈦 [[ma]]SA₉ MAŠ
+𒈦 SA₉[[ma]] ≈ 𒈦 [[ma]]SA₉ MAŠ  
 
-𒈦 MAŠ meso SA₉ semi 1/2 "half; middle, center"  𓏶 𓅓 𓏏 [[mid]] 𓏇 𓏏 𓏮 𓏜 𓄟 Mitte 
+𒈦 MAŠ meso SA₉ semi 1/2 "half; middle, center"  𓏶 𓅓 𓏏 [[mid]] 𓏇 𓏏 𓏮 𓏜 𓄟 Mitte  
 
-𒉆 nam -[[ment]] [[reverse]]
+𒉆 nam -[[ment]] [[reverse]]  
 
 
 door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃  
@@ -111,7 +111,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?
+# RE prefix indicating reading direction vs [[µ]] ?  
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
@@ -229,63 +229,63 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𒂠𒁇;𒐈𒁇 #purussûm [[reverse]] (𒁇 bar < puru)  
 
 
-𒉆 SIM -[[ism]] !
+𒉆 SIM -[[ism]] !  
 𒉆 SÍN > -ness [[reverse]] in 𒉆𒃴 cleverness, skilfulness  
-𒉆 ˢNAMˢ > -(s)ness 
+𒉆 ˢNAMˢ > -(s)ness  
 
 𒍀 gur₅ 𒄖𒌷 GU×URU usually URU x GU  
 
 𒅘𒋾;𒅴𒋼 immen₂ti;imminte  ᵗimminte "thirst" צימאון tsimaon 𒌓 ጥም ṭəm  𒌓 ʕaṭaš צָמָא tsamá ظَمَأ ẓamaʔ #şamû şūmu  
-𒅴𒄀 ᶻemengi 𓃙 𓈗 𓀜 ⋍ 𓏠  मेमना memnā lamb 
+𒅴𒄀 ᶻemengi 𓃙 𓈗 𓀜 ⋍ 𓏠  मेमना memnā lamb  
 
-𒄷𒄭;𒁁  mud;mud₂  blood 𒄷𒄭 dāmu  reverse daMudama doubling
+𒄷𒄭;𒁁  mud;mud₂  blood 𒄷𒄭 dāmu  reverse daMudama doubling  
 
-𒀯𒅊  mul-sig7  darkness 𒍪𒈬𒊌 /sumug/ reverse   <> ظَلَام ẓalām ظُلْمَة ẓulma
-𒀯𒅊  mul-sig7  darkness  darkness  mulsig  mallumo@Esperanto mal mull moll < murky mörker myrkur mrok <> muddy 𐎎𐎄𐎂𐎚 mdgt 𒌓𒄷𒄭 /udmud/  
+𒀯𒅊  mul-sig7  darkness 𒍪𒈬𒊌 /sumug/ reverse   ⇔ ظَلَام ẓalām ظُلْمَة ẓulma  
+𒀯𒅊  mul-sig7  darkness  darkness  mulsig  mallumo@Esperanto mal mull moll < murky mörker myrkur mrok ⇔ muddy 𐎎𐎄𐎂𐎚 mdgt 𒌓𒄷𒄭 /udmud/  
 
 
-𓂋 𓈙 𓂉 ⲣⲁϣⲓ raši rejoice vs
-𓂋 𓈙 𓂋 𓈙 𓂉 (re)surūr سُرُور 𒃻𒄾𒄾 šá•rur 𓋴 𓏴 𓍑 𓁷 𓏤 𒃻𒄾 "joy" cheer [[reverse]] (if read upwards)
+𓂋 𓈙 𓂉 ⲣⲁϣⲓ raši rejoice vs  
+𓂋 𓈙 𓂋 𓈙 𓂉 (re)surūr سُرُور 𒃻𒄾𒄾 šá•rur 𓋴 𓏴 𓍑 𓁷 𓏤 𒃻𒄾 "joy" cheer [[reverse]] (if read upwards)  
 
 𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout  
-𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque @ 𓃟 𒂄 ?
+𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque @ 𓃟 𒂄 ?  
 
-𓇗 Music 𒊩𒍠 mi₂za₃ frequent [[reverse]] form of 𒍠𒊩 za₃mi₂ 
+𓇗 Music 𒊩𒍠 mi₂za₃ frequent [[reverse]] form of 𒍠𒊩 za₃mi₂  
 
-𒉡 NU -ner in 𒉡𒊬 gardener [[reverse]]
+𒉡 NU -ner in 𒉡𒊬 gardener [[reverse]]  
 
-# reverse 𒄑
-𒄑 IS s- prefix <> -os suffix  [[reverse]]
+# reverse 𒄑  
+𒄑 IS s- prefix ⇔ -os suffix  [[reverse]]  
 
-𒄑𒁔;𒄑𒁖;𒄑𒁓 {ĝeš}par{ĝeš} βρόχος (s)brókhos
+𒄑𒁔;𒄑𒁖;𒄑𒁓 {ĝeš}par{ĝeš} βρόχος (s)brókhos  
 
-𒄑𒋗 šu{ĝeš} shackles
+𒄑𒋗 šu{ĝeš} shackles  
 
-𐎔 tab ¦ repeat  [[reverse]] 
+𐎔 tab ¦ repeat  [[reverse]]  
 
-𒅁 •BR #pirištu 𒅁 ᵇuraš [[bu]]raš राज़ rāz راز ¦ सेर سر ser "secret"  [[reverse]] 
+𒅁 •BR #pirištu 𒅁 ᵇuraš [[bu]]raš राज़ rāz راز ¦ सेर سر ser "secret"  [[reverse]]  
 
-𓂓 𓂋 𓇋 𓉬 | shrine | [[Kar]] [[KUR]] ¦ ра́ка ráka relicário [[reverse]]
+𓂓 𓂋 𓇋 𓉬 | shrine | [[Kar]] [[KUR]] ¦ ра́ка ráka relicário [[reverse]]  
 
-𓅓 𓂟, 𓅓 𓂝 ምንት mənt “what”  𒀀𒈾𒀀𒀭 a-na-am₃ anan anam 
+𓅓 𓂟, 𓅓 𓂝 ምንት mənt “what”  𒀀𒈾𒀀𒀭 a-na-am₃ anan anam  
 
-𒃲𒄑𒌆𒋼𒀀𒁺  azlaggalₓ(|GAL.GIŠ.TUG₂ .TE.A.DU|)  azlaggal
+𒃲𒄑𒌆𒋼𒀀𒁺  azlaggalₓ(|GAL.GIŠ.TUG₂ .TE.A.DU|)  azlaggal  
 
-𒍠 ZA₃ 𒈨𒍠 zà.mi frequent in [[Proto-Cuneiform]]
+𒍠 ZA₃ 𒈨𒍠 zà.mi frequent in [[Proto-Cuneiform]]  
 
-𐀄𐀡 ᵍu-po ˢu-po sub под pod "under" 
+𐀄𐀡 ᵍu-po ˢu-po sub под pod "under"  
 
-𐀵𐀭  to-sa τόσαι such
+𐀵𐀭  to-sa τόσαι such  
 
-𒃥 GA₂×ŠE asag 𒃥 'ŠE·GA₂ asag 𒀀𒊕 a-sag 𒆬𒀭 esaĝ heir
+𒃥 GA₂×ŠE asag 𒃥 'ŠE·GA₂ asag 𒀀𒊕 a-sag 𒆬𒀭 esaĝ heir  
 
-𒀲 donkey [[𒂄]]𒆬 dun.ku ¦ 𒆬𒂄 •kurdon κέρδος kérdos кары́сць karýscʹ [[𓄙]] reverse
+𒀲 donkey [[𒂄]]𒆬 dun.ku ¦ 𒆬𒂄 •kurdon κέρδος kérdos кары́сць karýscʹ [[𓄙]] reverse  
 
-𒆳 𒊮 kuršag центр гор "center of the mountains" <> 山岳の中心 sangaku…
+𒆳 𒊮 kuršag центр гор "center of the mountains" ⇔ 山岳の中心 sangaku…  
 
-𓋴 𓃀 𓐍 𓏏 𓊀   | portal | • 𓏏 𓐍 𓃀 𓊀 díszkapu reverse 𓃀 𓏏 𓐍 𓊀 pórtico 
+𓋴 𓃀 𓐍 𓏏 𓊀   | portal | • 𓏏 𓐍 𓃀 𓊀 díszkapu reverse 𓃀 𓏏 𓐍 𓊀 pórtico  
 
-𓆑 𓂧 𓈎 𓍢 | sever, divide, part | قَطَعَ qaṭaʕa  kitkeä katkaista cut reverse 
+𓆑 𓂧 𓈎 𓍢 | sever, divide, part | قَطَعَ qaṭaʕa  kitkeä katkaista cut reverse  
 
-# cut > cuth > c-s cease …
-կիսել kisel قَسَّمَ qassama
+# cut > cuth > c-s cease …  
+կիսել kisel قَسَّمَ qassama  

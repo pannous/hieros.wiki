@@ -13,15 +13,15 @@ Kante vs Carpe
 𔔷 𔑊 𔑋 𔑌 𔑍 𔑎 𔑏 𔑐 𔑑 𔑒 𔑓 𔑔 𔑕 𔑉  
 𔑑 𓂓 ka  
 
-𐠋 ke 
+𐠋 ke  
 
-𒆏 KAP [[carp]] [[hand]]
+𒆏 KAP [[carp]] [[hand]]  
 
 𓊏 𓊪 𓇹 | palm (of hand) | •çaph каф כַּף كَفّ *kapp kaf kikofi כַּפִּית kapit “teaspoon”  
 𓊏 𓊪 𓇹 | palm (of hand) | ափ ᶴapʿ 𐌻𐍉𐍆𐌰 手 shǒu-palm ຝ່າ fā  хъат qxat Hand Kappe  
 𓊏 𓊪 𓇹 | palm (of hand) | stapa-myo@Amazon  
 
-# Tatze
+# Tatze  
 
 𒋗 ⲧⲟⲧ tot ⲧⲱⲣⲓ tōri !? <<< "hand" ⇔ Tat [[do]] / Du 2nd pers. pl  
 
@@ -31,11 +31,11 @@ Kante vs Carpe
 
 𒋗 ϫⲓϫ čič >  
 
-# Geste
+# Geste  
 𒋗 his 𒄿𒅖𒊭𒊑𒅖 īssaris "hand" < PIE *ǵʰós-to- “hand” *ǵʰes   ⇔ እጅ ʾəǧ Tungi: гар gar  
 Somali: gacan Goschen *käci, from Proto-Finno-Ugric *käte. >  
 
-# Quaddel
+# Quaddel  
 𓎛 𓈖 𓂝 hannu < [[con]]  
 HAND hannu @ Hausa  
 HAND 汉汗 < KANTE > [[𒋗]] qātu 𒋡𒌅  qa-tu > get > ᵍyòud ㄡ又 > yad 𓂞 > 𐩺𐩵 yd 𐎊𐎄 yd  
@@ -47,7 +47,7 @@ HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त h
 𔐰 child Göre ⋍ 𓂧 χειρό  
 𔐱 child Kind ⋍ 𓂝 Kante  
 
-# Hand > End
+# Hand > End  
 𒋡𒌅  qa-tu | hand | Quaddel  
 𒋡𒌅  qaⁿtu | hand | ᴷHand Kante  
 𒋡𒌅  qaⁿtu | hand | ᴷHand Kante Hand > End!  
@@ -82,40 +82,40 @@ PUNCH [[5]] ㄆㄡ攵攴 𐍆𐍂𐌰𐌿𐌾𐌰 vs
 𓊢 ⋍ stand 𓋴𓊢𓂝 𓋴𓊣 ⇔ hand 𓂝𓏏  
 
 
-# Geste ⇔ Gast ⇔ ghost ?
+# Geste ⇔ Gast ⇔ ghost ?  
 PIE *ǵʰós-to- “hand”  
 हस्त hasta from Proto-Indo-Iranian *ȷ́ʰástas Doublet of हस्त (hast), a tatsama.  
 
-# ǵʰós-to ⇔ •to-gos dast ?
+# ǵʰós-to ⇔ •to-gos dast ?  
 
-𓍛 Kahn ካህን כֹּהֵן kōhḗn Cohenᵗ 𐎋𐎅𐎐 khn ϩⲟⲛⲧ hontʳ 𓊹 𓍛 •ḥm-ntr 𒂗 ENᵗ ᴴENᵗ •[[hand]] "priest"
+𓍛 Kahn ካህን כֹּהֵן kōhḗn Cohenᵗ 𐎋𐎅𐎐 khn ϩⲟⲛⲧ hontʳ 𓊹 𓍛 •ḥm-ntr 𒂗 ENᵗ ᴴENᵗ •[[hand]] "priest"  
 
 
-# hide @ hand
-𓇋 𓏠 𓈖 | secret, conceal, hidden, hide | 𐌲𐌰𐌿𐌼𐌾𐌰𐌽 gaumjan gaumijaną Turkish gömmek  העלים he'elím
+# hide @ hand  
+𓇋 𓏠 𓈖 | secret, conceal, hidden, hide | 𐌲𐌰𐌿𐌼𐌾𐌰𐌽 gaumjan gaumijaną Turkish gömmek  העלים he'elím  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ  
 𓇋 𓏠 𓈖 𓅆 | Amun |  
 
-𓉔 𓂧 𓂢 𓂡 | assault | <> hostis (enemy, attacker)
-𓉔 𓂧 𓂝 | attack | HIT / houdzoum الهجوم / AR++%
-𓉔 𓂧 𓉔 𓂧 𓂻 | charge (of army) | هجوم hujūm (dual) הסתערות hist'arut shtuma 
+𓉔 𓂧 𓂢 𓂡 | assault | ⇔ hostis (enemy, attacker)  
+𓉔 𓂧 𓂝 | attack | HIT / houdzoum الهجوم / AR++%  
+𓉔 𓂧 𓉔 𓂧 𓂻 | charge (of army) | هجوم hujūm (dual) הסתערות hist'arut shtuma  
 
-# 🧤 glove ≈ hand…
-𒆏 carpe 𓂧 χειρίς kheirís χειρόκτιο кара kara, каранаш karanaš கையுறை kaiyuṟai
-𒆏 KAP كَفّ kaff قُفَّاز quffāz Kufe <> 𒌒𒉡 cup כְּפָפָה kfafá колкап kolkap qolçaq, qolşaq
-𒋡𒌅 KAⁿTU Kante™ ≈ guante gant γάντι gánti  kindaz kesztyű aaqqat 𒋗 qātu 𒋡𒌅 𒂵𒋾
+# 🧤 glove ≈ hand…  
+𒆏 carpe 𓂧 χειρίς kheirís χειρόκτιο кара kara, каранаш karanaš கையுறை kaiyuṟai  
+𒆏 KAP كَفّ kaff قُفَّاز quffāz Kufe ⇔ 𒌒𒉡 cup כְּפָפָה kfafá колкап kolkap qolçaq, qolşaq  
+𒋡𒌅 KAⁿTU Kante™ ≈ guante gant γάντι gánti  kindaz kesztyű aaqqat 𒋗 qātu 𒋡𒌅 𒂵𒋾  
 
-𓂠 𓂟 maneg mą̂nmųną mănușă maneẑa ≈ [[manu]]
+𓂠 𓂟 maneg mą̂nmųną mănușă maneẑa ≈ [[manu]]  
 
-𓂧 दस्ताना dastānā ≈ dost دستکش dastkeš дастпӯшак dastpüšak
+𓂧 दस्ताना dastānā ≈ dost دستکش dastkeš дастпӯшак dastpüšak  
 
-🥊 पन्जा panjā [[5]] 𓃀 perčanku pirštinė poryru
+🥊 पन्जा panjā [[5]] 𓃀 perčanku pirštinė poryru  
 
-𓃀 手套 shǒutào hanske Handschuh হাতমোজা hatmüza Handmütze
-👗 Rock рукави́ца rukavíca ձեռէք jeṙēkʿ
+𓃀 手套 shǒutào hanske Handschuh হাতমোজা hatmüza Handmütze  
+👗 Rock рукави́ца rukavíca ձեռէք jeṙēkʿ  
 
-miotag mitten 𓐇 𓏽
+miotag mitten 𓐇 𓏽  
 
-𓃀 boot ≈ foot 𓃀 əlcək əllik လက်အိတ် lak-it الدیون eldiven 𓂧
+𓃀 boot ≈ foot 𓃀 əlcək əllik လက်အိတ် lak-it الدیون eldiven 𓂧  

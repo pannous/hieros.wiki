@@ -25,4 +25,4 @@ SICKLE 𓌛 𓌜
 𓄿 𓋴 𓐍 𓌴 | sickle | a'Sichel  
 𓄿 𓋴 𓐍 𓌳 | reap | a'secāre  
 
-𓆄 𓏲 𓏏 𓅪 | emptiness | სიცარიელე sic'arielee <> sect <> 𓆑 𓎡 𓁸 𓅪
+𓆄 𓏲 𓏏 𓅪 | emptiness | სიცარიელე sic'arielee ⇔ sect ⇔ 𓆑 𓎡 𓁸 𓅪  

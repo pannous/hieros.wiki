@@ -1,39 +1,39 @@
 𒊕 SAĜ •SAKA < •DUKA 𒅗 DUG/KA δ!  
 
-𒁕𒀊𒁀𒆪 da-ab-ba-ku 𓆓𓃀𓂧 δabaku > speak 𓆓𓂧 davk talk
+𒁕𒀊𒁀𒆪 da-ab-ba-ku 𓆓𓃀𓂧 δabaku > speak 𓆓𓂧 davk talk  
 
-[[𓆓]] [[𓂧]] reading continuum between D-C / Q-D
+[[𓆓]] [[𓂧]] reading continuum between D-C / Q-D  
 
 𓆓 𓂧 Dice 𓂧𓌪 [[𒅗]] DUG talk tongue ⇔ [[song]] = [[𒊕]] saĝ sagen  
 𓆓 𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / [[𒆠]] 𒉈 𒈠 qí-bí-ma :  
 𓆓 𓂧 discuss / qais/ quoth / quest / quatschen / cwæd / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  ⇔  Hadith  
-𓆓 𓂧 quote quiz chat 𒅗𒌤	gu₃de₂ say sais #šasû 𒅗𒁆	gu₃dub₂	shout
+𓆓 𓂧 quote quiz chat 𒅗𒌤	gu₃de₂ say sais #šasû 𒅗𒁆	gu₃dub₂	shout  
 
 𓆓 𓂧 θātiy (old persian)  
 𓆓 𓂧 diδe 𓆗𓆗 **dice** decir dictate justice  𓂧𓇓𓅱𓀁 call (to) : √dicer tratschen [𓆄](𓆄)𓆄𓆗𓆗  
 𓆓 𓂧 дийца    dɪɪ̆t͡sə  
 𓆓 𓂧 [[Ha]][dith](https://en.wikipedia.org/wiki/Hadith)  
 
-𓆓 𓇓 𓅱 𓀁 "cry out" "recite"
-𓆓 𓋴 𓂋 "schrei" "cry out"
+𓆓 𓇓 𓅱 𓀁 "cry out" "recite"  
+𓆓 𓋴 𓂋 "schrei" "cry out"  
 
-𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 "chapel" Baut
+𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 "chapel" Baut  
 
-𓅓 𓆓 𓂧 motto <> [[mot]]
+𓅓 𓆓 𓂧 motto ⇔ [[mot]]  
 
-𒅴𒋤 eme-mus = lisan zimi 'speech of adornment' 𓆓 𓆑 ⇔ @ [[Mizraim]] 𓆎 𓅓 𓏏 𓊖
+𒅴𒋤 eme-mus = lisan zimi 'speech of adornment' 𓆓 𓆑 ⇔ @ [[Mizraim]] 𓆎 𓅓 𓏏 𓊖  
 
 [[𒁲]] DI present participle and infinitive stem of [[𒅗]] (du₁₁, dug₄ /dug/, “to talk, speak”  
 
 [[𒅗]] DUG ⇔ [[𒊔]] SAG šogh = Schopf (enough) 𒊕 SAG > sagen  
 
-𓆓 copra > quvraⁿ > quran
-𓆓 copra > Geb in 𓆓𓂧 "Gebot"
-𒋡𒁍 	qa-pu "Gebot" quopt > quote
-𒋡𒁍 	command, speak, to say 2. to fall down, collapse
-𒀝𒁀𒀀 ag-ba-a Gebot "command" 
-𒀝𒁀𒀀 ag-ba-a gebat "commanded" <> mighty?
-𒅅𒁍𒉌 ig-bu(ni) 
+𓆓 copra > quvraⁿ > quran  
+𓆓 copra > Geb in 𓆓𓂧 "Gebot"  
+𒋡𒁍 	qa-pu "Gebot" quopt > quote  
+𒋡𒁍 	command, speak, to say 2. to fall down, collapse  
+𒀝𒁀𒀀 ag-ba-a Gebot "command"  
+𒀝𒁀𒀀 ag-ba-a gebat "commanded" ⇔ mighty?  
+𒅅𒁍𒉌 ig-bu(ni)  
 
 dhikr 'remembrance'  
 
@@ -43,7 +43,7 @@ QUOTH < [[𒅗]][[𒆤]] kiti <
 [𒆠𒁉𒋾](kur) qí-bi-ti **Gebot** 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 𒆠𒉈𒈠 qí-bí-ma [quoth](chat)  
 
-# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :
+# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :  
 𓌃 𓂧 𓏏 𓏜  MATTER  
 𓌃 𓂧 𓏏 𓏜 | matter, affair |  
 𓌃 𓂧 𓏏 𓈓 | 𐌼𐌰𐌸𐌻𐌴𐌹𐌽 “speech,discourse” | [[mouth]]eln mauscheln  masln ⇔ [quasseln](chat)  
@@ -113,9 +113,9 @@ VOICE   ձայն    δɑjn    "sayin ⇔ տոն     tɔn   Ton"
 𓆓𓂧 s'lange ⇔ 𔓊 la₁ langue 𔓊𔓋𔓌𔓍𔙅𔔸 tongue ⇔ 𔐖 #LOQUI speak talk  
 
 
-𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 "chapel" Baut
+𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 "chapel" Baut  
 
-𓎡 𓇋 𓇋 𓆓 𓂧 ceteri citation "other reading" varia lectio Glosse Textvariante
+𓎡 𓇋 𓇋 𓆓 𓂧 ceteri citation "other reading" varia lectio Glosse Textvariante  
 
-𒌋𒁵𒉈𒂁𒆪 	u-mun-ne-duk-ku
-𒌋𒁵𒉈𒂁𒆪 	letter     √duct  𓏠 / common / 𓃒 leather ?
+𒌋𒁵𒉈𒂁𒆪 	u-mun-ne-duk-ku  
+𒌋𒁵𒉈𒂁𒆪 	letter     √duct  𓏠 / common / 𓃒 leather ?  

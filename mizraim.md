@@ -1,35 +1,35 @@
-𓆎 𓅓 𓏏 𓊖 Khmet ⲕⲏⲙⲉ kēme™
-𓆎 𓅓 𓏏 𓊖 •Kurmutzur 𒆳𒈬𒀫 Kur.muṣur
-𓆎 𓅓 𓏏 𓊖 comet ☄ meteorᶥᵐ 
+𓆎 𓅓 𓏏 𓊖 Khmet ⲕⲏⲙⲉ kēme™  
+𓆎 𓅓 𓏏 𓊖 •Kurmutzur 𒆳𒈬𒀫 Kur.muṣur  
+𓆎 𓅓 𓏏 𓊖 comet ☄ meteorᶥᵐ  
 
 Misir ⋍ Egypt  
 
-Мисар Misar Мысыр Mısır মিছৰ misor মিশর miśôr
+Мисар Misar Мысыр Mısır মিছৰ misor মিশর miśôr  
 
-Mizraim מצרין miṣrēn ܡܨܪܝܢ miṣrēn "reign" lost end form
+Mizraim מצרין miṣrēn ܡܨܪܝܢ miṣrēn "reign" lost end form  
 
-Mit Rahina ميت رهينة mjt-rhnt 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 "Memphis" meaning "Road of the Ram-Headed Sphinxes"
-
-
-𓇥𓂋 𒈪𒈲 miṣir "border" ma.ṣir <> [[march]] [[marsh]] 
-
-“Genesis 47:11: This was the time when Joseph, through the command of Pharaoh, brought his father and siblings to the land of Egypt that was called the ‘land of Rameses”
-
-[[𓄟]] [[𓇓]] [[𓇳]] [[𓏥]] Mes-su-ra-(im)
-𓄟 𓇓 𓇳 𓏥 Mizraim ⋍ Ramses 
-𓄟 𓋴𓋴 𓇳 𓏥 Mizraim ⋍ Ramses
+Mit Rahina ميت رهينة mjt-rhnt 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 "Memphis" meaning "Road of the Ram-Headed Sphinxes"  
 
 
-# [[Mose]]s Land
-𒆳𒈬𒀫 māt muṣur
-𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"
-𒆳𒈣𒃶 KUR.má-kan > Mákan > [[Mose]]ian 
+𓇥𓂋 𒈪𒈲 miṣir "border" ma.ṣir ⇔ [[march]] [[marsh]]  
+
+“Genesis 47:11: This was the time when Joseph, through the command of Pharaoh, brought his father and siblings to the land of Egypt that was called the ‘land of Rameses”  
+
+[[𓄟]] [[𓇓]] [[𓇳]] [[𓏥]] Mes-su-ra-(im)  
+𓄟 𓇓 𓇳 𓏥 Mizraim ⋍ Ramses  
+𓄟 𓋴𓋴 𓇳 𓏥 Mizraim ⋍ Ramses  
+
+
+# [[Mose]]s Land  
+𒆳𒈬𒀫 māt muṣur  
+𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"  
+𒆳𒈣𒃶 KUR.má-kan > Mákan > [[Mose]]ian  
 
 𒀝𒁍𒋢   𒈪𒈲 𒆳𒈬𒀫  
 ak-bu-su   mi-ṣir KUR.mu-ṣur  
-akbusu     miṣir      Mosur  ( 𓇥𓂋 𒈪𒈲 miṣir "border" )
-akeᵐbuṭu 𓃀 miter 𓇾  Mutzur 𓆎 𓅓 𓏏 𓊖
-I set foot on the territory of [Misir](Egypt)
+akbusu     miṣir      Mosur  ( 𓇥𓂋 𒈪𒈲 miṣir "border" )  
+akeᵐbuṭu 𓃀 miter 𓇾  Mutzur 𓆎 𓅓 𓏏 𓊖  
+I set foot on the territory of [Misir](Egypt)  
 
 
 misery mystery  
@@ -59,16 +59,16 @@ Meluhha = [[Mehrgarh]]
 
 𒈪𒊑𒍣𒅕 Mirizir = Belet (Ishtar)  
 
-𓌳 𓄿 𓇋 𓂋 𓌗 𓅪  𓏥 | misery | no apparent connection to Mizraim
+𓌳 𓄿 𓇋 𓂋 𓌗 𓅪  𓏥 | misery | no apparent connection to Mizraim  
 
-𓂀 𓊨 𓁹 𓀭 mystery Mizraim via old names :
-𓎛 𓇉 𓄿 𓊪 𓏛 | (adj.) secret, mysterious | 
-𓎛 𓂝 𓊪 𓈗 | Nile |
-𓎛 𓐑 𓊪 𓅭 | Apis Bull | 
-𓈙 𓏏 𓍔 | mysterious, secret, hidden, difficult | <> [[Seth]]
-𓈙 𓏏 𓍔 𓄿 𓏜 | mysterious, secret, hidden, difficult | 
-𓈙 𓏏 𓍔 𓄿 𓇋 𓇋 𓏜 | mysterious, secret, hidden, difficult |  𓄿steckt
+𓂀 𓊨 𓁹 𓀭 mystery Mizraim via old names :  
+𓎛 𓇉 𓄿 𓊪 𓏛 | (adj.) secret, mysterious |  
+𓎛 𓂝 𓊪 𓈗 | Nile |  
+𓎛 𓐑 𓊪 𓅭 | Apis Bull |  
+𓈙 𓏏 𓍔 | mysterious, secret, hidden, difficult | ⇔ [[Seth]]  
+𓈙 𓏏 𓍔 𓄿 𓏜 | mysterious, secret, hidden, difficult |  
+𓈙 𓏏 𓍔 𓄿 𓇋 𓇋 𓏜 | mysterious, secret, hidden, difficult |  𓄿steckt  
 
-Mizraim => Mestraim "Mestraïmus" in Manetho
+Mizraim => Mestraim "Mestraïmus" in Manetho  
 
 𓎸 𓅓 𓏏 𓈙 •krimitse > קרעניצע krenitse *krinica крини́ця krynýcja “spring”  [[𓈟]] [[𓈞]]  

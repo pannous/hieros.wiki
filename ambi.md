@@ -15,15 +15,15 @@ AMBI [[𓌰]] [[𓅓]] ύπι > [[PRO]] > BR / FR ?
 te-em-ti / te-ip-ti for tempti "lord" hint at nasalizations in [[Elamite]]  
 
 
-𒁁 ≈ 𓏱 µbody muerty (jambi)
+𒁁 ≈ 𓏱 µbody muerty (jambi)  
 
 [[𒈪]] MI / µBi  
 
 𒋩𒈪𒉡 	šur-mi-nu ܫܘܽܪܒܻܝܢܳܐ šurbinnā  cypress  
 
-𒌋𒌋 binary 𒄑𒋗𒌫𒌋𒌋 šurmin שׁוּרְבִּינָא šurbinnā
+𒌋𒌋 binary 𒄑𒋗𒌫𒌋𒌋 šurmin שׁוּרְבִּינָא šurbinnā  
 
-𒅎𒂂; 𒅎	muru9;muru₃ #murû #imbaru explicit ambivalence!
+𒅎𒂂; 𒅎	muru9;muru₃ #murû #imbaru explicit ambivalence!  
 
 
 [[𓈋]] the [[peculiar]] ambivalent dual is captured in one word for [[𓈋]]⋍bridge : *qʷəmbər- “beam” [qʷ](pq)[[ambi]]  
@@ -99,19 +99,19 @@ bein⇔jaMB
 𒀀 mû [[Sumerian]] maim (water) მამა mɑmɑ = father  
 𒀀 ab (water) •hep аб abba = father  
 
-𒌑𒀀𒀀𒋙  u₂ a-bu4-šu2 abušu "plant, bush" #amuššu  ambi
+𒌑𒀀𒀀𒋙  u₂ a-bu4-šu2 abušu "plant, bush" #amuššu  ambi  
 
-𐎎𐎉𐎚 mṭt Matte mat mbeṭt [[bed]]  [[ambi]]
+𐎎𐎉𐎚 mṭt Matte mat mbeṭt [[bed]]  [[ambi]]  
 
-𒈥 mar ≈ -mere “part” μέρ- (dissect) in "winnow" <> member 𓂾 mell mal 'limb' μέλος melody
+𒈥 mar ≈ -mere “part” μέρ- (dissect) in "winnow" ⇔ member 𓂾 mell mal 'limb' μέλος melody  
 
 
-𒋳 šum 
+𒋳 šum  
 𒋳 sub₆  
 𒋳 suv ≈ 𒋰𒋰⋅𒀹 ≈ 𒃕  
-𒁨
+𒁨  
 
-𒄱 #karmu خَرَاب ḵarāb חָרְבָּה khorbá  "ruin" [[ambi]]
+𒄱 #karmu خَرَاب ḵarāb חָרְבָּה khorbá  "ruin" [[ambi]]  
 
 
-Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian
+Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian  
