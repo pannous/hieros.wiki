@@ -38,7 +38,7 @@ Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 𒂁 	DUG "good" dag dagos@Celtic!  
 𒂁 	DUG "good" kurun √grün √grund?  
 𒋳 TUGᵐ ≈ 𒂁 DUG 𒄭 DUG3 "good" #damāqu ≈ dugᵐᵃ dogma benedict beneficent 奇特な kidokuna  
-𒋫 TA  𒋭 [[top]]  
+𒋫 TA  𒋭 [[top]] 𓊵 𓏏 𓊪 𓏏 𓏛 #ţubtu 𒌑	u₂ peace  
 𒁵 MUN amen ≈ Erbamen "goodness, kindness" good deeds!  
 𒉌	mu5	moyen mieux "good, beautiful"
 

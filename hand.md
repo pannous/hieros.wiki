@@ -98,6 +98,10 @@ PIE *ǵʰós-to- “hand”
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ  
 𓇋 𓏠 𓈖 𓅆 | Amun |  
 
+𓉔 𓂧 𓂢 𓂡 | assault | <> hostis (enemy, attacker)
+𓉔 𓂧 𓂝 | attack | HIT / houdzoum الهجوم / AR++%
+𓉔 𓂧 𓉔 𓂧 𓂻 | charge (of army) | هجوم hujūm (dual) הסתערות hist'arut shtuma 
+
 # 🧤 glove ≈ hand…
 𒆏 carpe 𓂧 χειρίς kheirís χειρόκτιο кара kara, каранаш karanaš கையுறை kaiyuṟai
 𒆏 KAP كَفّ kaff قُفَّاز quffāz Kufe <> 𒌒𒉡 cup כְּפָפָה kfafá колкап kolkap qolçaq, qolşaq

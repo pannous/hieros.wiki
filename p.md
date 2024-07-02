@@ -17,6 +17,8 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 𓊪 ≈ 𓍏 𓍐 pounce beat ?  
 𓊪 ≈ ph ≈ [[𓇦]]	flax  
 
+𓊪 ≈ 𓊗 pie
+
 𓊪 𓏲 𓇋 𓏲 𜐻 p₂ Φ phι 𔗬 wi 𓊪|𓊪 φ ψ Ψ [[part]]  
 
 𓊪 @ [[𓐠]] [[SP]]  

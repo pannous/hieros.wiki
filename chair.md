@@ -99,3 +99,5 @@ Tajik: сандали (sandali)
 [𓊪](𓊪) [𓌈](𓌈) 𓆓 𓅱 chair ⋍podest  
 
 Arabic ثور (t̠wr) : Hebrew שור (šwr) with Sanskrit स्थूर (stʰūra) : Avestan 𐬯𐬙𐬀𐬊𐬭𐬀 (staora) [Bull, Ox]. • Arabic ثأر (ṯʾar) [Revenge] has a probable cognate with Sanskrit स्थार (stʰāra) (Archaic स्थाल (stʰāla)) (Taking a Stand) traditionally traced to the same root as स्थूर ; ष्ठा [to stand].  
+
+Somali: kursi cagaha (footstool)

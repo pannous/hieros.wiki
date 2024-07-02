@@ -31,6 +31,8 @@
 
 𓇋 𓂝 𓎛 | moon | jꜥḥ יָרֵחַ yaréakh  
 𓇳 արեւ ɑˈɾɛv ⇔ Jahre [[year]]
+
+Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early centre of worship.
  
 𒈬𒀭𒈾  MU.AN.NA Moon "year"  
 𒈬𒀭𒈾  MU.AN.NA [[ma]]anno "year" ⇔ 𒀭 John 𓆵.anno 𓆳.anno  

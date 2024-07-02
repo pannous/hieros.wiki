@@ -27,6 +27,8 @@ Early names for this title are:
 
 [[Šar]] [[Shar]] shartan [[sultan]], reflected in [[zar]], xerces and caesar 𒌋𒌋  
 
+𓆷 𓏤 šar used in Canaanite personal name 𓇋 𓃀 𓆷 𓏤 Abi-šar "my father is king"
+
 sunki-me  "Königtum"  < sunki-  "König" •cun'ki
 ƒunki:
 

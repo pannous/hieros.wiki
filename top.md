@@ -18,6 +18,8 @@
 
 𐂦 ≈ 𓊵 𓏏 𓊪 satisfy  
 
+𓊵 𓏏 𓊪 𓏏 𓏛 #ţubtu 𒌑	u₂ peace √top [[good]] 𒋫 TA  𒋭 [[top]] 
+
 𒋼 TE tête Θθ theta [[𒉭]]  𒌒  
 
 𐤈 	ṭēt 	•crat:wheel/good 	ṭ [tˤ] 	𓄤  

@@ -17,4 +17,17 @@
 
 𒈠𒁖𒌅 ma-dak-tu fortress, stronghold
 
+# Capital of the Median, Achaemenid and Parthian empires!
+𒀝𒈠𒆪𒈾 Agmadana @ Elamite  𐡀𐡇𐡌𐡕𐡀 Aḥməṯā or Ἐκβάτανα 
+𒆳𒀀𒃵𒋫𒉡 ᴷᵁᴿAgamtanu current-day Hamadan
+Ecbatana Ἀγβάτανα < Old Persian: 𐏃𐎥𐎶𐎫𐎠𐎴 Hagmatāna or Haŋmatāna
+Persian: هگمتانه; Middle Persian: 𐭠𐭧𐭬𐭲𐭠𐭭; Parthian: 𐭀𐭇𐭌𐭕𐭍 Ahmadān
+literally "meating place" according to Darius the Great's inscription at Bisotun;  also an important city during the Seleucid and Sasanian empires
+Capital of Hamadan County in Hamadan province on Hagmatana Hill (Tappe-ye Hagmatāna).
+in the foothills of the 3,574-meter Alvand Mountain
 
+occupied by the Assyrians in 1100 BCE; the Ancient Greek historian, Herodotus, states that it was the capital of the Medes, around 700 BCE. 
+
+According to Herodotus, Ecbatana was chosen as the Medes' capital in 678 BC by Deioces, the first ruler of the Medes. Herodotus said that it had seven walls.
+
+Other old legends attribute the origin of Ecbatana to the legendary Semiramis or Jamshid

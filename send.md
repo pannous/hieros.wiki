@@ -25,7 +25,7 @@
 
 𓈙 𓃀 𓏴 | send (message, words) | sendBote 
 𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ú-še-bil (trans)sport
-𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ʰú-še-bil 𓉔 𓃀 𓂻 house-bring
+𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ʰú-še-bil 𓉔 𓃀 𓂻 house [[bear]] [[bring]] ?
 
 
 𒌑𒊺𒁉𒆷 𒀀𒁲 𒅆𒅀  

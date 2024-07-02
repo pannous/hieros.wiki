@@ -2,6 +2,8 @@
 
 𓂊 𓂉  nose ⇔ Venus 𒈹 “face” MUŠ  
 
+[[𓂉]] raš Rüssel Riech- aroma @ 𓃟 <> smell sense
+
 𓈙 𓂋 𓏏 𓂉 𓄹 srout ⋍ snout ϣⲁⲛⲧ- šant 
 𓈙 𓂋 𓏏 𓂉 𓄹 sudur @ Basque  ϣⲁⲓ šai
 
@@ -9,7 +11,7 @@
 𓋴 𓈖 𓂉 𓀁 | smell | sense  
 𓋴 𓈖 𓂉 𓀁 | kiss | [[Ge]]nasel [[causative]]
 
-𒉆 SÍN @ snout noƒe :
+𒉆 SÍN @ snout noƒe @ 𓃟 ? :
 𒉆 SIM 𒋛𒅎 si-im  "smell, sniff" 
 
 𒈾𒊭𒄣  na-ša-qu #našāqu “naseln” kiss  נישק nishék 𐎐𐎌𐎖 našaq 𓈖 𓌢 𓂉 reverse
@@ -88,3 +90,4 @@ titita- (a nose) [Hittite titita-] ???
 𓐍 𓈖 𓌰 𓅓 𓂉 𓀁 | breathe| huminga 𓌰 𓅓 𓂉 𓀁 HIM@AR <> atmen?
 𓐍 𓈖 𓌰 𓅓 𓂉 𓀁 | breathe (air), smell (odours), make sweet-smelling | Kin'mes scent / Kiemen:breath++  ⇔ Himmel:Luft
 𓐍 𓈖 𓌰 𓅓 𓂉 𓀁 | belabour (with blows), glad, gladden | ⇔kiemen@AR breath / Himmel ++++ / knesset ⇔ genesen / Kin'mesver Schnt / Verschnitt  / Kindes Schnute
+

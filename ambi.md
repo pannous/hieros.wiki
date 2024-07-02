@@ -112,3 +112,6 @@ bein⇔jaMB
 𒁨
 
 𒄱 #karmu خَرَاب ḵarāb חָרְבָּה khorbá  "ruin" [[ambi]]
+
+
+Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian
