@@ -1,5 +1,8 @@
 𓉔 𓃀 𓏮 𓅞 #hb, hīb •hībi² hībᵘˢ hībis "ibis" <> (spoon)bill, beak
 
+First Predynastic [[Pharaoh]]
+1 	𓉔 𓄿 𓃀 𓏯 	Hab 	"Ibis" 	hAb 		𓅞
+
 # sekwi סכוי לַשֶּׂכְוִי in Job 38:36
 
 𓋴 𓃀 𓎼 𓅱 | Mercury | #sbg.w ⇔ “Ibis” Thot and/or Seth <> 𓆌 Sobek

@@ -7,6 +7,7 @@
 36 forty-minute "hours" that divided the Egyptian night, as well as the  
 36 ten-day "weeks" (decans)  
 
+𓏏 𓂋 𓇋 𓆶 𓇳 tropoi / horoi (periods of three months) according to Manetho <> tropic zodiac
 
 Greco-Roman iconographic forms as their familiar counterparts (e.g. the Ram, Taurus, Scorpio, and Capricorn)  
 Ursa Minor depicted as a [[jackal]]  

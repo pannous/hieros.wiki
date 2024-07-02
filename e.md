@@ -12,6 +12,8 @@ ẽ
 end < Wende < •vnt < finito 
 Ende < [[ε]]nde < Schwinde  
 
+Alphabetic-Change
+
 [𓇋](𓇋) ether < feather [𓇋](𓇋)  
 
 E | sign | meaning  

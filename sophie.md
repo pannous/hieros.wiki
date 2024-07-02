@@ -105,3 +105,6 @@ https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%AF%D8%A7
 𓆄 𓏲 𓅪 𓀀 | needy man | Schwelger
 
 ambition <> trade? 
+
+Josephus "Antiquities of the Jews and Against Apion" 
+Eusebius see Manetho from Sebennytos [[Pharaoh]] list 

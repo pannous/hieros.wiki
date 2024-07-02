@@ -2,6 +2,7 @@ TIMES: '𓊗' * × 1.stern 2.ter 3.rd 4th 5t
 
 𓏏 𓄿 𓄿 𓏏 𓏯 𓇳 ta'at 𒌓 tit Zeit "this time" ( Allen Ba p.300…)
 
+𓏏 𓂋 𓇋 𓆵 𓇳 | tropoi | horoi 1/3 year according to Manetho
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | timer timen زمان zamān زمان ziman 𓊃 𓊗
 
 ⵉⵜⵔⵉ itri "star" < ἀστήρ astḗr

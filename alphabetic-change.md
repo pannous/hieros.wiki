@@ -246,3 +246,5 @@ This is the case with so many Egyptian words that a true suspicion arises that i
 Early in the history of rhebus syllabic writing started the process of atomization, extraction of phonetic and semantic components out of and into ligatures!
 <!-- todo -->
 
+# Corruption or orthography?
+[[Pharaoh]] Οὐενέφης Vavenephis Uenephés : Ue ~ Va.ve 

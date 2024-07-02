@@ -2,6 +2,8 @@
 
 𖧂	POON @Bamum  
 
+♀ ≈ 𓄤 𓆑 𓂋 Aphrodité "The fairest" = Venus
+
 𓋹 𓈖 𓐍 ⲱⲛϧ Phoenike [[Venus]] ⲱ  
 
 𓃀 𓈖 𓅣 Venus ≈ Phoenike [[phoenix]] ⚲  

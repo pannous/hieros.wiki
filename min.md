@@ -1,3 +1,10 @@
+𓋊 𓋉
+[[𓏠]]  
+[𓋉](𓋉)  
+[[𓋊]] [[Menes]] 𓋉 Khmin 𓃝 Khmun  
+[[𓄟]] Mnaiss ⇔ King Manasseh of Judah (716–662 B.C.E.)  
+
+
 1. mono "first suborder" 2ⁿᵈ order !  
 2. 𒈫 𒐖 𒑖 𒋰 𒋰 𒐀 𒑊 𒑲 min mina minute :  
 2. 𐄸 𐀸𐀸 2 * mina 𒈠𒈾 minute 2ⁿᵈ 𐀸 weight order •[[Menge]] ≠ [[total]] ⇔ 𐁚 second  
@@ -10,10 +17,6 @@
 [[𒌋𒌋]] man [[menes]] [[amun]]  [[admin]]  
 [[𒌋𒌋]] man ⇔ moon 𒌋  
 
-[[𓏠]]  
-[𓋉](𓋉)  
-[[𓋊]] [[Menes]] 𓋉 Khmin 𓃝 Khmun  
-[[𓄟]] Mnaiss ⇔ King Manasseh of Judah (716–662 B.C.E.)  
 
 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]] <> [[𓏠]] manager
 

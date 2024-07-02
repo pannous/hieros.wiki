@@ -35,6 +35,82 @@ Royal Annals 1st to 5th dynasties => Palermo & "Cairo Annals Stone"
 𓃫󴊇
 1. Eusebius / Africanus via Manetho
 
+# Manetho Gods and Semigods
+1 Hephaestus, discoverer of fire 𓍒 𓍑 𓊮 Ptah God of craftsmen and creation 
+2 Helios (the Sun) 𓇳 ≈ Hera
+3 Sosis (Air) 𓈙 𓆄 𓅱 𓀭
+3b Agathodaemén 𓅜 𓐍 𓏏 𓏳 (good spirit)
+4 Cronos (Time) 𓆵 ≈ 𓏏 𓂋 𓇋 𓆵 𓇳 Tartarus <> Saturn "shining"
+5 Osiris 𓊨 𓁹 𓀭 / 𓁹 𓊩 / 𓂀 & Isis 𓊨 𓏏 𓆇 𓁐 
+6 Typhon, brother of Osiris, son of Hera and Cronus / Gaia and Tartarus
+7 Horus / Orus, 𓅆 𓅃 son of Osiris and Isis.
+
+# Demigods
+7 Horus / Orus 𓅆 𓅃
+8 Ares 𓄿 <> Mars
+9 Anubis 𓇋 𓈖 𓊪 𓁣 @ 𓉈 𓅂 
+9b Amusis 𓄟
+10 Héraclés vs Hermés Mercury "glittering"
+11 Apollô 𓎛 𓐑 𓊪 𓅭 !?
+11b Apion 𓎛 𓐑 𓊪 𓅭 "the grammarian" ☑ **
+12 Ammôn 𓇋 𓏠 𓈖 𓅆 Amun 𓀮 
+13 Tithoês 𓅞 𓏏 𓏮 𓁟 / 𓏏 𓇋 𓅱 𓀷
+14 Sôsus 𓈙 𓆄 𓅱 𓀭 ?
+15 Zeus Jupiter:  𓊪 𓏏 𓎛 𓀭 Ptah Phaethon "radiant"
+
+𓄤𓆑𓂋 Aphrodité "The fairest" Venus
+
+
+After the Gods, Demigods reigned for 1255 years, and again another line of kings held sway for 1817 years: then came thirty more kings of Memphis,’ reigning for 1790 years ; and then again ten kings of This, reigning for 350 years. There followed the rule of Spirits of the Dead (νεκυες ἡμίθεοι) and Demigods, for 5813 years. 
+
+# Heroes
+I Spirits of the Dead Demigods
+II Mineus 𓏠 𓈖 𓇋 𓋉 𓋊 
+III Bochus and eight other kings 𓐑 𓊪 𓏲 𓃒
+IV Necherocheus and seven other kings 𓈖 𓅘 𓎛 <> νεκυες ἡμίθεοι 𓅜 𓋺 / 𓈖 󴟢 𓀷 ?
+V  Similarly seventeen other kings 
+VI. Similarly twenty-one other kings for 258 years.
+VII. Othoi and seven other kings for 203 years.
+VIII. Similarly fourteen other kings for 140 years.
+IX. Similarly twenty other kings for 409 years.
+X. Similarly seven other kings for 204 years.
+
+
+Thereafter, the kingship passed from one to another in unbroken succession down to Bydis (Bites) 𓆤 𓆥 through 13,900 years. 11,985 lunar years, or 969 solar years plus 1058 solar years.
+
+( A year might here mean month or decan )
+
+Five Egyptian tribes (casts?) which formed thirty dynasties, comprising those whom they call Gods, Demigods, Spirits of the Dead, and mortal men.
+
+Egregori (or ‘ Watchers ’) descended to earth in the general cosmic year 1000, held converse with men, and taught them that the orbits of the two luminaries, being marked by the twelve signs of the Zodiac, are composed of 360 parts.
+
+Mizraim Mestraim (dual!) •Menstraim Menes 𓋉 𓋊 
+Mestraim lived not long after the Flood. For after the Flood, Cham (or Ham), son of Noah, begat Aegyptus or [Mestraim](Mizraim)
+
+Compare with 𒁹𒀭𒂗𒉺𒇻𒋙𒉡 Berossos Babylonian King list, invention of the semi-circular sundial hollowed out of a cubical block.
+
+# two dynasties of nine Demigods
+214 years out of 858 horoi (periods of three months) or tropoi 𓏏 𓂋 𓇋 𓆶 𓇳
+
+Here ends the First Book of Manetho, which contains a period of 2100 years.
+
+XI.  A dynasty of kings of Diospolis, for 60 years.
+XII. A dynasty of kings of Bubastus, for 153 years.
+XIII. A dynasty of kings of Tanis, for 184 years.
+XIV. A dynasty of kings of Sebennytus, for 224 years.
+XV. A dynasty of kings of Memphis, for 318 years.
+XVI. A dynasty of kings of Héliopolis, for 221 years.
+XVII. A dynasty of kings of Hermupolis, for 260 years.
+
+The Second Book continues the record down to the Seventeenth Dynasty, and comprises 1520 years.
+
+Africanus increases by 20 years the period from Adam to the Flood, Eusebius keeps to the sound reckoning of 2242 years in agreement with Scripture. ( see Narmer	𓆢𓍋󴇚 ≈ Narachô first king, Noah’s son ). In regard to the period from the Flood down to Abraham and Moses, both have gone astray by 130 years.
+
+These are the Egyptian dynasties:
+
+Africanus and Eusebius differ starkly in dates and names:
+“The astonishing variations between their figures are an eloquent testimony to what may happen to numbers in a few centuries through textual corruption.”
+
 # 0th Dynasty (Turin 𓇓𓆤𓍷! ) see 1st !
 Row Sign	Name 	Notes 	Transliteration 	
 1 	𓉔𓄿𓃀𓏯 	Hab 	"Ibis" 	hAb 		𓅞
@@ -74,13 +150,22 @@ Scorpion II
 𓇅𓆜𓀷 Wazner Wazenez, Wadjenedj, Wenegbu?   𓆜𓀷 Ner <> 𓆢𓍋 Narmer
 𓅓𓄡𓀷 Mekh  
 
+This/Theny, near Girga, seat of the First and Second Dynasties. 
+The cemetery of the First Dynasty kings was near Abydos
+
 # 1st Dynasty 3100 - 2890 BC
-1. Menes	󴥾𓏠𓈖𓇋 Μήν Μήνης Ménés of This Μιν [[Min]] 𓋊 𓋉 Khmin 𓃝 Khmun    ⚭ 𓋋𓊵 Neithhotep
+Several variants for each king according to sources:
+
+1. Menes	󴥾𓏠𓈖𓇋 Μήν Μήνης Ménés Μιν [[Min]] 𓋊 𓋉 Khmin 𓃝 Khmun    
+Menes ⚭ 𓋋𓊵 Neithhotep 
+Mênês according Manetho, Min in Herodotus deliverance of Ménas by a crocodile 𓆊
 Narmer	𓆢𓍋󴇚 𓆢󴡨󴇚 <> 𓇅𓆜𓀷 Wazner
+Narachô first king, Noah’s son as of Manetho (@ Cham )
 Hor-Aha	𓅃𓉻 ≈ 𓅃𓋹
 𓆢𓍋 ~ Min wegen 𓍊 monk und 𓆢 ~ 𒀭𒊹 Min star / மீன் mīṉ fish in [[dravidian]]
 
-2. Athotís @ Memphis	𓍷𓏏𓏏𓇋 ⥋ 𓏏𓇋𓅱𓀷 anatomy
+2. Ἄθωθις Athotís Athôthis @ Memphis	𓍷𓏏𓏏𓇋 ⥋ 𓏏𓇋𓅱𓀷 
+"his anatomical works are extant, for he was a physician"
 Teti ≠ Iti ≠ Ita !
 Djer	𓍷𓇋𓏏𓄿   
 Djer	󳲌𓈈 ≈ see Den 𓈈𓈈󴥾 
@@ -91,55 +176,57 @@ Itiᵗᶥ 𓇋𓏏𓍘󴥾 itty ittj •itity Itetj 󳲌𓈈 ≈ Djet/Djer
 Ita   𓇋𓏏𓄿󴥾  𓇋𓏏𓅂󴥾  𓇋𓏏𓅐󴥾 vulture?
 Iti	𓍷𓈈𓈈 Itui? 𓅂
 Itaⁿ	𓍷𓈈𓈈?  
-Itui	𓍷𓈈𓈈?
+Itui	𓍷𓈈𓈈? <> Ἄθωθις Athotís doubling
 Tiuᵗᶥ 𓏏𓇋𓅱𓀷
 Teti  𓏏𓏏𓇋󴥾 =
 Teti I 𓏏𓏏𓇋𓏭
 Septi 𓈈𓈈󴥾 ⩮ Qenti ⩮ Den
 
-3. Kenkenés Cencenes <> 𓂧𓈖
+3. Κενκένης Kenkenés Cencenes <> 𓂧𓈖
 Khenthap 𓐍𓈖𓏏𓀾 𓎛𓐑𓊪𓀭 Musician of Hapi "mother" •queenth of harp
 Merneith 𓌹𓂋𓋎  mother of 󳲌𓂧𓈖 Den Don Daniel (5.)
 <>
-4. Vavenephis @ Cho < •Babenep ~
+4. Οὐενέφης Vavenephis ~
+Uenephés @ Africanus "famine, built the pyramids near Cho/Kôchôme"
 Merbapen	𓌸𓂋𓊸𓊪𓈖𓍷  ⥋ ( 󴓤 𓐐 )
 Merbiapen 𓌻𓂋𓍅𓊪𓈖 <> Merneith
 Meribiap  𓌻𓂋𓈞𓊪󴥾
-Miebîdós	𓍷𓌻𓂋𓈞𓊪 ⥋  Niebaïs@Manetho
+Miebîdós	𓍷𓌻𓂋𓈞𓊪 ⥋ 6. Niebaïs@Manetho Anedjib	𓍷󳁥
 
-5. Usaphais 
+5. Οὐσαφάϊς Usaphais Usaphaïs
 Enezib	𓎚𓄣 =
 Anedjib 𓍷𓎚󴞦 =
 Hor-Adjib 󳲌𓎚󴞦
 
+(Qe)beh …𓃀𓎛𓅆 ⥋
 Qa'a	󳲌𓏘𓂝 ⥋
-(Qe)beh …𓃀𓎛𓅆
-
 Qenti	 𓐖𓏏𓏭 ⥋ 
 Qenti	 𓂧𓈖𓏏 ⥋
-Kénkenes	𓂧𓈖 ~ Cencenes (4.)
+Kénkenes	𓂧𓈖 ~ Cencenes (4.) ≈ 𓍷𓂓𓂸𓂸𓂸 (2.) ?
 Qenqen	𓂧𓈖 ≈
-Den	󳲌𓂧𓈖  Dewen Udimu "Oúsaphaîdos" "Khasti"
+Den	󳲌𓂧𓈖  Dewen Udimu Udymu "Oúsaphaîdos" "Khasti"
 Den	󳲌𓂧𓈖  [[Don]] Daniel 'God is my Judge' @ Susa! Shush-e Daniyal
 Sepati 𓍷𓈈𓈈 𓍷𓈐? see Itaⁿ 󳲌𓈈 Djet/Djer
 Daniel & Seth in the Abrahamic religions, was the third son of Adam and Eve.
 
-6. Niebais
+6. Νιεβάϊς Niebais ⥋ 4. Uenephés
 Anedjib	𓍷󳁥 ⥋
 Adjib	𓍷󳉇 ⥋
+Miebidos ⥋
 
-7. Mempses@Manetho
+7. Σεμἔμψης Mempses@Manetho
 Semempsés	𓅒𓋴𓍋𓄡 
 Semerkhet	󳲌𓋴󴡨𓐍/󳲌𓋴𓍋𓎡/󳲌𓋴𓍋𓄡? ⥋
 Semerkhet 𓅒𓆥𓉗 𓇓𓊵 𓏌𓏌𓏌 !? 󴠔 ≈ Ⴤ ⑂ Y ⵖ Џ џ ᵞ
 Semsu 󳁥󴥾
 Semsen 𓋴𓅓𓋴𓅓 @ Turin
 Simpson Samson 𓇳 …
+"many portents and a great pestilence occurred."
 
 Sneferka 󳲌𓋴𓄤𓂓
 
-8. Vibenthis @ Manetho
-Bienékhes! <> Bau-netjer  𓊹𓅢 2nd
+8. Οὐβιένθης Ubienthês / Vibenthis @ Manetho
+Biênechês / Bienékhes! <> Bau-netjer  𓊹𓅢 see 2nd Dynasty 
 Qebeh	𓍷𓏘𓃀𓎛𓏁 𓏘𓃀𓎛󴥾
 Qaᵇa	󳲌𓏘𓂝 "Sen" old senior
 (Qe)beh …𓃀𓎛𓅆 @ Turin
@@ -153,64 +240,80 @@ Hotepsekhemwy 𓊵󴠔󴠔 	Sehotep
 1. Βοηθός Boéthos @ Manetho  "𓃝 Mendesian goat god"
 Bedjau	𓊵𓌂𓌂⥋ 󴪿 ≈ 󴠔 ≈ 𓍋 ≈ 𓌂 ≈ 󴠔 ≈ Ⴤ 
 Bedjau 𓍷𓃀𓍑𓅱󴪿  Bochos in Bubastus @ Eusebius 
+"a chasm opened at Bubastus, and many perished."
 
-3. Binéthris / Biophis
+2a.
+Nebra	󳲌𓇳𓎟 <> Neter-Ren / Ren-nebu
+Raneb	󳲌𓇳𓎟 󳲌𓊵󴠔󴠔 "development of sun worship and the cult of Ra"
+Καιέχως Kaiechés 𓎟 see 2b. / 4b.
+
+3.  Binothris / Biophis
 Baunetjer	𓊵𓌂𓌂⥋𓍷𓃀𓍑𓅱
 Banetjer	𓃝𓊹𓈖
 Binóthris	𓃝𓊹𓈖
 Ba 				󳲌𓃀𓃝  
 Bau-netjer  𓊹𓅢
 Ba-netjeru 𓍷𓎻𓅡𓊹𓏏𓂋𓅱  (Followed by Wadjenes	𓍷𓇅𓄓𓏤𓄹 in Saqqara)
-Banetjer  𓊸𓃝𓊹𓈖 =
+Banetjer  󴥾𓊸𓃝𓊹𓈖 =
 Nynetjer  𓊸𓃝𓊹𓈖 Ninetjer 𓃔𓎟 Ren-nebu 𓊹𓃔 Neter-Ren
-Nebra	󳲌𓇳𓎟 <> Neter-Ren / Ren-nebu 
-Raneb	󳲌𓇳𓎟 󳲌𓊵󴠔󴠔
 
-2. Kaiechés / Kaichóos Chóos
+2b. / 4b. Καιέχως Kaiechés / Kaichóos Chóos according Syncellus
 Kakau	𓍷𓂓𓂸𓂸𓂸 Kakaw Kaíechós	
+"In his reign the bulls Apis at Memphis and Mnevis at Heliopolis, and the Mendesian goat were worshipped as gods"
+
+4. uncertain
 Wadjenes 	𓍷𓇅𓄓𓏤𓄹  Wadjlas @ Saqqara 
-Wadjenes	𓇅𓈖𓋴 <> Weneg flower 
-Weneg-Nebty 𓆥 𓅒 𓏼󳾮𓏼  
-
-4. Tlas	𓇅𓈖𓋴 ( 𓈖 N->L )
-Nubnefer	𓋞𓄤 Nebra 󳲌𓇳𓎟
+Wadjenes	󴥾𓇅𓈖𓋴 <> Weneg flower :
+Weneg-Nebty 𓆥 𓅒 𓏼󳾮𓏼 ~ 𓏼𓇅𓏼  
+Tlas	𓇅𓈖𓋴 ( 𓈖 N->L )
+Wadjlas 𓇅𓈖𓋴 / 𓍷𓇅𓄓𓏤𓄹
 Ougotlas	𓇅𓈖𓋴 
-
+Nubnefer	𓋞𓄤 Nebra 󳲌𓇳𓎟
 
 5. Sethenes	~ 𓋴𓈖𓂧𓇋 @ Manetho
 Sendi	𓋴𓈖𓂧𓇋
 Senedj	𓋴𓈖𓂧𓇋
 Senedj 𓍷 𓅾  
+
+5b uncertain:
 Peribsen	𓃫󴊇𓉐𓄣𓋴𓈖
-Bebti	𓃫󴊇𓉐𓄣𓋴𓈖
+Bebti	𓃫󴊇𓉐𓄣?
 Sekhemib 𓇓𓆤 𓋴𓌂𓄣 𓉐 <> Sekhemkhet	𓋴𓌂𓄡
+Sekhemib-Perenmaat
 
-6. Chairês
+6. Chairês ~ 𓇳𓂓󴥾 ?
+Kakau	𓍷𓂓𓂸𓂸𓂸 Kakaw Kaíechós	
+
 7. Nephercherês
-Neferkara	𓇳𓄤𓂓󴥾  <> 𓇳𓄤𓁹𓂓󴥾!
+Neferkara I	𓇳𓄤𓂓󴥾  <> 𓇳𓄤𓁹𓂓󴥾!
 Néphercherés	𓇳𓄤𓂓 
-Nefer.Kasokarᵃ	𓄤𓂓𓊃𓎡𓂋 ^^
+Nefer.Kaśokar	𓄤𓂓𓊃𓎡𓂋 ^^
 
-8. Sesôchris
-Sesóchris	𓄤𓂓𓊃𓎡𓂋 < •cesóchris ^^
+7b / 8b / 9
+Khasekhem	𓃫󴊇𓈍𓌂
+Khasekhemwy	𓃫󴊇󴂩󴠔󴠔  󴂪󴠔󴠔
+
+8. Sesôchris ≠ Σέσωστρις Sesostris @ Herodotus see Senusret much later
+Sesóchris	𓄤𓂓𓊃𓎡𓂋 < •Casóchris 
 Horus Saˢᵒ 𓅃𓊃𓄃?
 Djadjay	𓍑𓍑𓁶𓇋𓇋
 Hudjefa _𓆓𓆑𓄿 'missing/erased'
 
-Khasekhem	𓃫󴊇𓈍𓌂
-Khasekhemwy	𓃫󴊇󴂩󴠔󴠔  󴂪󴠔󴠔
-Chenerês	𓃫󴊇𓈍𓌂
+9. Chenerês 𓃫󴊇𓈍𓌂 see 7/8
 
 # 3rd Dynasty 2686 - 2613 BC 'Old Kingdom'
-1. Necheróphês Necherôchis
+1. Necheróphês Necherôchis <> 𓈖 𓅘 𓎛 ?
 Nebka	𓍷𓎟𓂓𓏤 
+
 2. Tosórthros	𓂦𓎃 Sesorthos Asclepios
 Djoser	𓂦𓎃  Netjerikhet
 Tyréis	𓂦𓏏𓏏:𓏏𓏏𓇋 Tyris
+
 5. Tosertasis
 (Djoser-)Teti	𓂦𓏏𓏏:𓏏𓏏𓇋  ≈⥋
 Sekhemkhet	𓋴𓌂𓄡
 Sedjes	𓊃𓆓𓋴
+
 3. Mesôchris
 Necherôchis	𓇳𓄤𓂓
 Necherôphes	𓇳𓄤𓂓
@@ -294,3 +397,12 @@ Nitocris, the noblest and loveliest of the women of her time
 Scemiophris (Sebeknofruré‘) <> Thamphthis 4th
 
 First Intermediate Period
+
+Joseph was governor of Egypt, and in whose reign thereafter 
+Moses, —he who saw God,— led the Hebrews in their exodus from Egypt,
+
+# Inachus
+The founder of the First Dynasty of kings of Argos, Inachus is said to have died twenty generations before the Fall of Troy, 1.6. circa 1850 B.c. Aegyptus and Danaus were fifth in descent from Inachus:
+
+** Much confusion between Gods, Demigods and later persona:
+Apiôn the grammarian, born in Upper Egypt, lived at Rome in the time of Tiberius, Gaius, and Claudius: Tiberius called him by the nickname of “cymbalum mundi”. As leader of the anti-Jewish movement, Apiôn was later attacked by Josephus in his Contra Apionem. The quotation from Apiôn appears to derive in part from the History of Ptolemy of Mendés: see Tatian, Or. adversus Graecos, § 38, in Migne, Patrologia Graeca, vi. 880-882, and in Miiller, F.H.G. iv. p. 485 (quoted in F.H.G. ii. p. 533). (Ptolemy of Mendés dated the Exodus to the reign of Amésis, who was contemporary with Inachus. Apiônin the fourth volume of his Aegyptiaca (in five volumes) stated that Auaris was destroyed by Amésis.) Much matter must have been common to the works of Ptolemy of Mendés and Apiôn: cf. Africanus in Eusebius, Praepar. Evang. x. 10, ‘‘ Apiôn says that in the time of Inachus Moses led out the Jews’’. Cf. Fr. 52, 1, 53,9: 4 The founder

@@ -48,6 +48,7 @@ round 	𒅕𒉿	irpi; ir-pi
 
 𓆳 𓏏 𓏤 | year  
 
+𓏏 𓂋 𓇋 𓆶 𓇳  | tropoi | horoi 1/3 year according to Manetho
 𓏏 𓂋 𓆵 𓇳 | time, season | √turn iteration ⇔ [[water]]  
 
 𓈖 𓂋 𓇋 𓆵 𓇳 𓂋 𓇋 𓆵 𓇳 | periodically | 年 nián nyearn  
