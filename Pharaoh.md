@@ -24,9 +24,9 @@ Ancient: βασίλειον n (basíleion)
 Much confusion in early dynasties:
 Hard to reconcile contemporary 󳲌 Horus names with later 𓍷 serekh / cartouche names and …
 󳲌 Archeology  𓊁 Serekh
-𓍷 Saqqara Tablet (original ok??)
+𓍷 Saqqara / 󴣎󴣏 Sakkara Tablet (original ok??)
 𓍷 Karnak King List (3rd Dynasty …)
-𓅆 Royal Canon of Turin  𓇓𓆤𓍷 Shubit titles 𓆥 
+󴣎󴣏𓅆 Royal Canon of Turin  𓇓𓆤𓍷 Shubit titles 𓆥 
 󴥾  Abydos King List (best original preserved! [link](https://en.wikipedia.org/wiki/Abydos_King_List) )
 󴊃 󴫇 𓀷 Palermo Stone, 9 predynastic pharaohs of Lower Egypt, ONE fragment of Royal Annals:
 Royal Annals 1st to 5th dynasties => Palermo & "Cairo Annals Stone"
@@ -245,9 +245,10 @@ Bedjau 𓍷𓃀𓍑𓅱󴪿  Bochos in Bubastus @ Eusebius
 2a.
 Nebra	󳲌𓇳𓎟 <> Neter-Ren / Ren-nebu
 Raneb	󳲌𓇳𓎟 󳲌𓊵󴠔󴠔 "development of sun worship and the cult of Ra"
-Καιέχως Kaiechés 𓎟 see 2b. / 4b.
 
-3.  Binothris / Biophis
+2b. Καιέχως Kaiechés Kaichôos Cechous Choos 𓎟 see 2b. / 4b.
+
+3.  Binothris / Βίοφις Biophis
 Baunetjer	𓊵𓌂𓌂⥋𓍷𓃀𓍑𓅱
 Banetjer	𓃝𓊹𓈖
 Binóthris	𓃝𓊹𓈖
@@ -293,45 +294,65 @@ Nefer.Kaśokar	𓄤𓂓𓊃𓎡𓂋 ^^
 Khasekhem	𓃫󴊇𓈍𓌂
 Khasekhemwy	𓃫󴊇󴂩󴠔󴠔  󴂪󴠔󴠔
 
-8. Sesôchris ≠ Σέσωστρις Sesostris @ Herodotus see Senusret much later
+8. Σέσωχρις Sesôchris ≠ Σέσωστρις Sesostris @ Herodotus see Senusret much later
 Sesóchris	𓄤𓂓𓊃𓎡𓂋 < •Casóchris 
 Horus Saˢᵒ 𓅃𓊃𓄃?
 Djadjay	𓍑𓍑𓁶𓇋𓇋
 Hudjefa _𓆓𓆑𓄿 'missing/erased'
 
-9. Chenerês 𓃫󴊇𓈍𓌂 see 7/8
+9. Chenerês 𓃫󴊇𓈍𓌂 see 7/8b
 
 # 3rd Dynasty 2686 - 2613 BC 'Old Kingdom'
-1. Necheróphês Necherôchis <> 𓈖 𓅘 𓎛 ?
+1. Νεχερώφης Necheróphês 𓇳𓄤𓂓 Necherôchis <> 𓈖 𓅘 𓎛 ?
 Nebka	𓍷𓎟𓂓𓏤 
 
-2. Tosórthros	𓂦𓎃 Sesorthos Asclepios
+2. Τόσορθρος Tosórthros	𓂦𓎃 Sesorthos Asclepios
 Djoser	𓂦𓎃  Netjerikhet
+
+3a. Tosertasis
+Teti 󴥾𓏏𓏏𓇋
 Tyréis	𓂦𓏏𓏏:𓏏𓏏𓇋 Tyris
-
-5. Tosertasis
+Djoserti
 (Djoser-)Teti	𓂦𓏏𓏏:𓏏𓏏𓇋  ≈⥋
-Sekhemkhet	𓋴𓌂𓄡
-Sedjes	𓊃𓆓𓋴
 
-3. Mesôchris
-Necherôchis	𓇳𓄤𓂓
+3b. Sekhemkhet	𓋴𓌂𓄡
+
+4a. Sedjes	𓊃𓆓𓋴󴥾
+
+4.
+Mesôchris
+Necherôchis	𓇳𓄤𓂓 see 1.
 Necherôphes	𓇳𓄤𓂓
 Neferkarê	𓇳𓄤𓂓
-4. Sôÿphis
+Neferkare
+Nebkare
+Nebka
+Nebtawy
+
+4x. Hudjefa means "erased" or "missing"
+Hudjefa I 󴣎𓎛𓆓𓆑𓄿𓅯𓅩󴣏𓅆  @ Turin
+Hudjefa 𓍷𓄑𓆓𓆑𓅰  @ Sakkara •fowl 𓅰 ≈ 𓅯𓅪
+
+4. Sôÿphis see 2. Djoser / 8. Sêphuris ?
+5. Tósertasis see Djoserti see 3.
+
+5x. Huni (Turin) <>
+5y. Senakht	𓍛𓈖𓆱 
+
+6. see 𓇳𓄤𓂓
 7. Achés 󳲌𓏘𓋑 ?
 8. Séphuris
-Senakht	𓍛𓈖𓆱 ≈ Nebka?
 9. Kerpherés
 Khaba	𓈍𓅡𓏘𓋑
-Qahedjet	󳲌𓏘𓋑  <> Hudjefa _𓆓𓆑𓄿 'missing/erased'
-Huni	𓎛𓏏 / 𓎛𓏲𓏏 𓍷𓇓𓏏𓈖𓎛 Nisut-Hu, Ny-Suteh, Hu-en-nisut Hw.t-njswt.-hw ("Hut-nisut-hu")
+Qahedjet	󳲌𓏘𓋑  <> Hudjefa 'missing/erased'
+⚠️ Huni	𓎛𓏏 / 𓎛𓏲𓏏 𓍷𓇓𓏏𓈖𓎛 Nisut-Hu, Ny-Suteh, Hu-en-nisut Hw.t-njswt.-hw ("Hut-nisut-hu")
 7. Áches ^^  very [african](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Huni-StatueHead_BrooklynMuseum.png/200px-Huni-StatueHead_BrooklynMuseum.png)
+
 
 
 # 4th Dynasty 2613 - … BC
 1. Sôris
-Sneferu	𓋴 𓄤 𓅱
+Sneferu	𓋴𓄤𓅱
 Nebmaat	󳲌𓎟𓁦
 2. Cheops ~ Chabryês ~ Suphis I, II
 Khufu	𓐍𓆑𓅱

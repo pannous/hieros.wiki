@@ -51,3 +51,6 @@ panther as compound 𓃀 𓃤 in [[jackal]]
 𓊃 𓄿 𓃀 𓃤 | jackal| सियार siyār-panther <> λυκοπάνθηρ lukopánthēr “jackal“  
 𓋴 𓄜 𓃀 𓃤 | jackal | 
 𓋴 𓃀 𓃢   | jackal | 
+
+serpopard
+𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre!! +++-

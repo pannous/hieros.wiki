@@ -83,3 +83,6 @@ serpent spoil σήπομαι sḗpomai!  ხრწნა xrc̣na
 <?> rohad rothad rot  
 
 𒀀𒊭𒊑𒁺 	a-ša-re-du 1. [[serpent]] 2. [[super]]: first and foremost, pre-eminent
+
+[serpopard](https://en.wikipedia.org/wiki/Serpopard) ≠ 󳩙
+𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre

@@ -4,3 +4,6 @@
 
 𒉈𒋗 	pil-šu < •[[pard]]  
 𒉈𒋗 	breach, lion  
+
+[serpopard](https://en.wikipedia.org/wiki/Serpopard) ≠ 󳩙
+𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre
