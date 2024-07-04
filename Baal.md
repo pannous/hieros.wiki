@@ -1,4 +1,4 @@
-𓋏 Ba’at Bat
+𓋏 Ba’at Bat 𓆤
 
 [[𒂗]] ⋍ 𒉺𒋼𒋛𒃻 Patesi ≈ [[puzur]] > pa'ria > [[𒂗]] Baal  
 
@@ -18,4 +18,6 @@ lord ⇔ [[en]] 𒂗
 
 𒁈 BÁRA preike(stuhl) 𒉺𒊩𒆠 pa-rak-ki preachers-throne-dais > [[Baal]] 
 
-balat < [[Braut]]
+Balat < [[Braut]]
+
+𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 | Nekhbet | •[[necro]] Balat / Banat

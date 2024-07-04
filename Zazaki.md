@@ -16,9 +16,9 @@ Zazaki has very strong connections to known forms:
 
 𓋴𓃀𓏘 šepíqa > saqe	 "leg"
 
-𓂾 ⲣⲁⲧ	 reez "knee" <> race
+𓂾 ⲣⲁⲧ	 reez "knee" <> ratz race rest?
 
-𒅆 ŠI çım "eye"
+𒅆 ŠI çım "eye" (dual) 𒌋 qve 𒈨 me
 
 𓃀 𓂓 𓁸 | lock of hair |  bu.khair bu.hair beard por	 "hair"@[[Zazaki]]
 
