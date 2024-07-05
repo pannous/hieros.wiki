@@ -10,7 +10,7 @@ Linear CY Cypriotic Syllabary ≠ [[Anatolian]] Hieroglyphs
 
 Syllabary Linear-A:					 Linear-B :  
 A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O 𐘉 U  𐙆		a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u 𐃂  
-D- 𐘀 DA 𐘦 DE 𐘆 DI 𐚋•DO  𐚩 •DU₂		d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
+D- 𐘀 DA 𐘦 DE 𐘆 DI 𐚋•DO  𐚩 •DU₂	d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 J- 𐘱 JA 𐘧 JE 𐙎 •JI 𐙽•JO 𐙏•JU		j- 𐀊 ja 𐀋 je 𐀍 jo 𐀎 ju  
 K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU		k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
 M- 𐙁 MA 𐘋 ME 𐘒 MI 𐙗•MO 𐘕 MU		m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
@@ -20,7 +20,7 @@ Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴 •QO / QU		q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo �
 R- 𐘴 RA 𐘙 RE 𐚌•RI 𐝁𐘁 RO 𐘘 RU		r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru  
 S- 𐘞 SA 𐘈 SE 𐘤≈𐙛•SI 𐙰•SO 𐘲 SU		s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU		t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
-W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir	 	w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
+W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU 	 	w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  vir
 Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO 𐙀 ZU			z- 𐀼 za 𐀽 ze 𐀿 zo 𐁙 zu  
 
 R/L S/Š P/B series are collapsed W≈V≈F  

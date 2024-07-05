@@ -16,7 +16,7 @@ Zazaki has very strong connections to known forms:
 
 𓋴𓃀𓏘 šepíqa > saqe	 "leg"
 
-𓂾 ⲣⲁⲧ	 reez "knee" <> ratz race rest?
+𓂾 ⲣⲁⲧ	 reez "knee" <> רָץ rats ratz race "run" rest?
 
 𒅆 ŠI çım "eye" (dual) 𒌋 qve 𒈨 me
 

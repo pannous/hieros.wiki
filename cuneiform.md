@@ -2,6 +2,12 @@
 
 The original scheme of syllables might be replaced or enhanced with a rich repertoire of sounds, similar to Caucasian languages ց cʿ. Over several millenia there must have been enormous creolic pressure to simplify the system phonetically. On the other hand, conflicting languages and merging consonant clusters might result in exotic sounds.  
 
+There is deep logic embedded in cuneiform signs everywhere.
+It's almost like chinese mixing semantic and phonetic radicals :
+
+𒁁 related to limbs =>
+𒁺 GUB ≈ 𒆏 KAB, GAB2, GUB3 𒁁 + 𒀸𒁹  + 𒂠 ≈ 𒋗 [[left]] [[hand]] vs 𓂾 leg
+
 https://cdli.ox.ac.uk/wiki/sign_lists  
 
 |  | -a | -e | -i | -u |  

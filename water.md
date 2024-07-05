@@ -27,6 +27,11 @@ See [𓈗](𓈗) for egyptian variants
 𒀀𒌤  a-de2 "flood, flood season, flooding"  
 𒀀𒌤𒀀 a-de2-a  √[[water]]  
 
+𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | √water ++? ~Iter : river
+
+
+𓇋 𓂧 𓎩 | pouring rain | #jdr √water
+𓇋 𓂧 𓏏 𓇲 | pouring rain | √wet √water Wetter𓇲 Gewitter
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 | dew, pouring rain | water ⇔ wet-rain Wettern weather see 𓊪 𓏏 𓇯 Petrus [[air]]  
 𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑  
 𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒇉 ÍD.Rhein  

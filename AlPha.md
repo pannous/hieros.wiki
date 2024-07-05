@@ -1,6 +1,5 @@
 [𓃾](𓃾) α  
 
-
 The first letter 'alpha' in modern [Alphabet](Alphabet)s  
 
 [Originally read al'Pha](https://www.academia.edu/25578233/Re-reading_the_letter_%F0%93%83%BE_al.phall_in_ancient_Hebrew), so not just 'a', but 'pha','fai'  
@@ -11,7 +10,7 @@ The Fe rune ᚠ (Old Norse fé; Old English feoh) represents the f-sound in the 
 
 [𓃾](𓃾) α  ἄλφα 𐤀 ʾ “aleph”  
 
-𒀠𒁍 	al-pu 	bull ox  
+𒀠𒁍 	al-pu 	bull ox   𒁍 ≈ α
 
 𒀠𒁍 	al eph ef eƒ e ⋍ a/o  
 

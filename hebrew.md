@@ -1,9 +1,19 @@
 [𓐑](𓐑)  
 [[𓐢]]
 
-𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 
+The current consensus is that from its origins well into the first
+millennium (including a number of uses in the Bible itself), Hebrew is not an
+ethnic term, but a socio-economic one.
+
+𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | #Apiru Hebrew
 𓈘 | weaver | Hebrew <> worker
 
+# Juden?
+𓇋 𓂧 𓎛 𓇋 𓇋 𓇇 𓊖 𓀀 | marsh-man | Fischer ++ / Watery / ~Idher : river
+𓇋 𓂧 𓎛 𓇋 𓇋 𓇇 𓀀 | marsh-man | #jdhy Jude?
+𓇋 𓂧 𓏇 𓇋 𓋳 | red linen | •jid'mir ≈ كتان أحمر kittan ahmar
+
+see [[Phoenician]] [[Byblos]]
 
 A   𐤀   ܐהא  
 B   𐤁   ב  

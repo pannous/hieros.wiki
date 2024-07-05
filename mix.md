@@ -1,3 +1,5 @@
+𐎎𐎒𐎋 msk misch, mix, combine
+
 𒊹	 šar₂	𒄭 hurl 𒄩𒄩𒄩	HA-HA-HA ? "mix"
 𒊹	 šar₂	𒄭 stirr 	խառնել xaṙnel श्रीणाति śrīṇāti "mix" 
 𒊹	 šar₂ ma.šar 𒈠𒊏𒋢 ma-ra-su marasu (𒋢 maskin) 𐎎𐎒𐎋 msk mesclar mischer меша meša "mix"	 

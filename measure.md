@@ -1,3 +1,4 @@
+𓐖 
 [[𓍅]] ≈ [[𓍆]] meter metric [[math]]  
 𓅐 𓏏 𓊌 | weight | meter ⲙⲉⲧⲣⲏ measure Maß  
 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 | (dual) judgement | [[maat]] > measure  

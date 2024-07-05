@@ -139,10 +139,13 @@ zai4 再  Zai#2 second    again/once more/re-/second/another  RE: 冉 rǎn
 带   dai4    δon dzone < SYN/TONG    band/belt/girdle/ribbon/area/zone/region/wear/carry/lead/bring/consists of/show/and  
 => dao, to …  
 
-# TONG / TAM > con / com
+# TONG / TAM > con / com > jam join
+ضَمَّ ḍamma جَمَعَ jamaʕa
 [[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !
 𒍑𒌓𒍝 uš-tam-za "gather" ∑𓊃 
 
+# HAM
+համատեղել hamateġel combine > îmbina
 
 
 [CONCHA](cowry) 🐚𓆩 The Linear Pottery Culture worked them into belt buckles (ζώνη,ζώννυ)  

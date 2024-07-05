@@ -64,3 +64,12 @@ lpp 𐤟 šbl (?)
 𓈖 𓆱 𓐍 𓏏 𓂡 | victory| νίκη nike.toir @ greek ++++ nvictory/πvinci/win <> knechten
 𓈖 𓆱 𓐍 𓏏 𓏏 𓂡 | victory| 𓈖 𓍇 𓏌 𓅱 𓎛 𓂡 𓍢 | bind (enemies) | vinciō “bind”
 𓈖 𓆱 𓐍 𓏏 𓏏 𓂡 | victory| <> 𓈖 𓎡 𓏏 𓏴 𓏛 | profit, advantage | nVictory?
+
+# Purple
+𓃀 𓋴 𓋳 < •phoenician  ( 𓃀 Bein )
+𓇋 𓂧 𓏇 𓇋 𓋳 | red linen | •admi 𓃀 𓋴 𓋳 פשתן אדום pishtan adom
+
+# Juden?
+𓇋 𓂧 𓎛 𓇋 𓇋 𓇇 𓀀 | marsh-man | #jdhy Jude?
+𓇋 𓂧 𓏇 𓇋 𓋳 | red linen | •jid'mir ≈ كتان أحمر kittan ahmar
+
