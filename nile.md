@@ -41,6 +41,7 @@ Cognate with Ancient Greek φλέω phléō, “to abound” φλύω phlúō �
 # possible secondary connections with
 𓎛 𓂝 𓊪 𓏮 𓈘 | the Nile | •Harpy
 Hephaestus, discoverer of fire 𓍒 𓍑 𓊮 Ptah God of craftsmen and creation
+𓏢 harp 󴩯 󴩰 󴩱 󴩲 󴩻 󴩼 󴩽 󴩾 󴩿 󴪀 󴪁 󴪇
 𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | sailors | Hebrew 𓐑 𓂋 𓅱 𓐢 rowers @ Nile 
 𓈘 | weaver | ὑφαίνω huphaínō  explicit river connection!
 𓎛 𓃀 𓋴 𓋳 húphasma ὕφασμα "cloth" vs [[Tuch]] @ Tigris ? 

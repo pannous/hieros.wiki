@@ -22,8 +22,18 @@
 wnḥt 𐤟 tbrḥ 𐤟 ʿl 𐤟 gbl  	
 and [[peace]] shall de[[part]] from [[Byblos]]
 
-# Byblos Syllabary
+# Byblos Syllabary 18th BC
 No unicode proposal yet
+
+https://en.wikipedia.org/wiki/Byblos_syllabary
+
+known from ten inscriptions in Byblos, also 4 in Egypt, Italy, and Megiddo 
+
+right to left, inscribed on both sides
+
+tablets by hammering chisels into bronze 225 ,459, 40, 17, 48 & 84 characters
+
+Four fragments of stone steles: documents a, g, h, and j, with 116, 37, 7, and 13 characters respectively. The characters are carefully carved, with conspicuous interlinear baselines ("monumental style")
 
 Posener (1969) concluded on the basis of palaeographical features of Hieratic that the terminus ante quem for the formation of the Byblos script could be set in the nineteenth century BC.
 
@@ -51,23 +61,24 @@ Hathor <> 𓋏 Bat <> Balat B‘LT
 
 
 
-T 𐘀 ⟝ + † ⭡ 𓆭 𐘄 𐤎 𓊽 ⵐ 士 ꔠ ⫦ ⫣ X 𐋄 𐀋 𐀋 ϫ 𒆜 𜎦 ⵌ ⵋ ⵣ 𐠀 𐤂 ᖌ 𓋴 𐀛 𐝁𐘁 𓄱 𐀙 𓍕 ϫ ⴵ 𓍱 𓍲 󴣇 󴣇̍ ᪲󴣇 𓍵 𓍴 𓇟 𐚃 𓇜 𓍶 ⴷ ⵌ ⵐ ⵜ ⵣ ⵤ ⵥ
+T 𐘀 ⟝ + † ⭡ 𓆭 𐘄 𐤎 𓊽 ⵐ 士 ꔠ ⫦ ⫣ X 𐋄 𐀋 𐀋 ϫ 𒆜 𜎦 ⵌ ⵋ ⵣ 𐠀 𐤂 ᖌ 𓋴 𐀛 𐝁𐘁 𓄱 𐀙 𓍕 ϫ ⴵ  ⴷ ⵌ ⵐ ⵜ ⵣ ⵤ ⵥ
 𔖚 𜏃  Y̲ 𒿙 ƴ  𓍲 𝈲 < 
    
 
-⌤
+
 
 T E15 
 𐘀 H7 ⟝ H6
 + † G17 ⵜ 𐝁 𐘁
-⭡ 𓆭 E12 B1
+⭡ 𓆭 E12 B1 𜒑
 𐘄 B3
 𐤎 𓊽 B2
-𐘂 E17 ⵐ 𜎣
+𐘂 E17 ⵐ 𜎣 𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 
 士 B7
-ꔠ E18 ⫦ ≠ ⫣ ʜ 𓐖 𝄩 𐋏 E2
-X H1 𐘧 𔕂𔘿𔕜𔗃𔕔𔕛𔕝
+ꔠ E18 ⫦ ≠ ⫣ ʜ 𐋅 𓐖 𓊃 𝄩 𐋏 E₂
+X H1 𐘧 𔕂𔘿𔕜𔗃𔕔𔕛𔕝 󴛰 󴝕 󴛱 󴛲 󴛳  
 𐋄 F1 NG 𐀭 SA 𐀋 𐀋 JE ϫ DJ 𒾯  ⤯ ⤧  ⵅ ⚔ Ҳ 𒿧 𒿨 𒿩 𒿪  𒿫 𒿬 𒿭 𒿮 𒿯 <> 𒿙
+𜎵 F1 JN 𜎵 𜎻 𜎺 part of 𜏰 𜏙 𜏚 𜏛 𜏜 ≠ 𜏝   𜎹 ligature 𜎆 𜎵  Ϫ ϫ  ʒ Janjan j dʒ 
 ⨳ H2 𜎦 𒆜 <> ⵌ 𔔁
 ⵌ I2
 _ E16 ⵋ ⵣ 𝙸 <> Y̲
@@ -80,10 +91,10 @@ _ E16 ⵋ ⵣ 𝙸 <> Y̲
 ᒉ G8 
 ੧̍ G16
 ੧ E20
-_ I3 ㇁̷⺨㇁̵㇁ <> 𐤁 𐋆 ? <> A14
+_ I3 ㇁̷⺨㇁̵㇁ <> 𐤁 𐋆 ? <> A14 𐚋•DO 𐙽•JO
 » H5 >>  <> 𓐑 	𐊾
 ⴷ G14 Tifinagh Yad
-⩕ G13  Ѧ Cyrillic yus ᗗ <> ⨳ 𐋄
+⩕ G13 𜒵 Ѧ Cyrillic yus ᗗ <> ⨳ 𐋄
 ◹ F3
 𓂝 A13 I10?
 󴟙 H4 𓌻 󲀪
@@ -116,20 +127,52 @@ _ E24 <> 𐤂 𐤓 𓇋
 _ G4   𝚕 ⩪ ん ~
 2 G10
 𐋃 G5 I9
-SS I12 𐘽
+SS I12 𐘽 •WR 𜎌 o 𜎎	mo
 𔔖 D1 𓊋 󲁂  
 𐊺 E4 𑀩 𓊪 ≠ ⧄ :
 Ͷ̅ D3 И̅ ≈ 
 𓉔 D2 ⴽ
-П D4 Π ⨅ PE PI 𓊪 𓉐
-ꕼ D5 gboo @ Vai @ Liberia 󲁆 ja 𓉿 door jamb  ┥
-ћ tshe ⵄ ђ dje tshe: Ћ 	Saturn: ♄ ꖷ vai mu 
+П D4 Π ⨅ PE PI 𓊪 𓉐 𜑶 𜑷 𜑲
+ꕼ D5  ┥ 𐊮 SH 𓌕𓐮 󲍐 󲉗 󲍾 󲁄 󲁅 󲁆 󲁇 󲄞 󲄟 󲇄 󲉐 󲎃 | 󲁄 󲁆 𐘱 JA 𐀊 ja 󲁄 󲁆 janah جناح 󲁅 󲁇 鬥 𓉿
+
+_ G6 ??? 𐙎 Ⴞ  Ƕ Ԣ ??? ћ tshe ⵄ ђ dje tshe: Ћ 	Saturn: ♄ ꖷ vai mu 𐎠 
+
+𐊿 D8 UU 𐘮 WA 𐀷 wa 𓏼 𓏽 𓐃 𐎍 A m ⩋ lambda ᚃ fearn 𐘮 𐀷 𐂸 𔔒 ▥
+𐂸 D6 ^^
+𔔒 D7 𓏠𓈖 
+𜏃 G7 𜏄 𜏇 𜏼 𜏃 su₂ 𜏼𜒇𜏌𜏳 sunkir ≈ 𜏃𜒉𜏌 sunki •cungi king 
+ⴵ E13  dj 𜑀 𜐾 𜐿 𜑁 𜑂 𜑃 𜐻 𜐼 𜐽  𜑀 •HE ⇔ 𜐾 ᵏHU 𜔁 𜐳 𜐲 𜐵 𜐶 Kappa
+🜁	F6 
+_ H3 𜒶 ⨻ 🜂 ⌤
+𜐮 E10 𜐂 𜐆 𜐃 𜐄 𜐅 
+󴨵 G15 󴨇 󴨘 <> 𓍲 ᪲󴣇  𓎿
+Ո E23 𓎆 
+Ո̍ G1 𐀴 ti 𔗽 𐚊•WU
+Ո̵ E22
+Ո·T E25 
+Ո·Y B10
+𐊫 A17 O Carian 𜑩𜑪 Søl ○
+
+O̅ E3 𔓞 𐠣 𓍶 
+𔖚 E11 𔗓 𔓜 𔖙 𓇹
+𓁹 A12 𓂋
+𓍱 E21
+𓍲 E21' 󴣇
+󴣇̍ F5
+𓇟 A21 𐚃
+᪲󴣇 D9 乂
+𓍴 E26!
+𓍲·Λ G12  ̊·𐊾 𐊾̊ 𓐑 𐊾𑍦 	  𜒵 <> 𓍵 𓇜 𓍶
+𓍲·Λ·_ G11
+𓍲̶ F4 𓎬 
+̊·𐘄 F2 ≈ 𓋹
+A1 … 𓄿 𓅱 𓅐 𓅪 𓅬 𓅭 𓅓 𓅃 𓆤 󲂄 󲂃 ?
 
 
-𔖙𔖚 𔗓 𔓜
-
+ 
+𜒍 𜒎
 ⚺
-Ⴞ 
+ 
 𒾜
 𓊪 
 𓏴
@@ -161,13 +204,13 @@ SS I12 𐘽
 0x0331	817	COMBINING MACRON BELOW	̱ underline
 0x0332	818	COMBINING LOW LINE BELOW	̲ underline
 0x0335	821	COMBINING SHORT STROKE OVERLAY	̵ 	strikethrough 
-0x0336	822	COMBINING LONG STROKE OVERLAY	̶ 	strikethrough 
+0x0336	822	COMBINING LONG STROKE OVERLAY	𓍲̶ 	strikethrough 
 
 Y
 
 
 𐀙 na
-🜁	
+
 𔗕
 𔔖 󲁂 𓊋
 
@@ -258,8 +301,6 @@ Signs which might have inspired the reduced Byblos Syllabary:
 𓆗 𓆓 
 𓁶 ⲣ
 𓏶 
-𓄿 𓅱 𓅐 𓅪 𓅬 𓅭 𓅓 𓅃 ? 
-𓆤 󲂄 󲂃 
 𓊽 𐤎
 𓇓
 𓇑 

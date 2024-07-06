@@ -348,7 +348,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎽 𜎿 ha (𜏀 𜏁 la ) ha ḪUR [[𒄯]] 𔓟 ḫá Heugarbe ?  
 𜎾 hal 𒄬 ḪAL 𒄬 half ⇔ [[demi]] medes ! vs 𜐾  
 𜏠 𜏡 𜏢 𜏣 HAL vs 𜏤 𜏥 za vs 𜏟  
-𜐾 𜑀 huʳ 𜏖 hour glass 𜐽 𜑁 𜑂 𜑀 Eˡ •hel Hälfte  
+𜐾 𜑀 huʳ 𜏖 hour glass ⧖ ⧗ ⌛ 𜐽 𜑁 𜑂 𜑀 Eˡ •hel Hälfte  
 𜐾 𜑀 hu₂ 𜏇 ho 𔓷 hal half ⇔ 𜑁 Eˡ  
 𜎺 he 𔕙 huʳ 𔕙 𜑐  
 𜑐 H 𜑖 𓇯 heaven 𔗓𔗒 hi Himmel  

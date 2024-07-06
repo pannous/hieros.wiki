@@ -20,4 +20,5 @@ t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
 t- 𜏂 ta 𜏧 	ti 𜏏	to 𜏝	tu  𜑟𜑠𜑞	te 𜎅 t 		
 
+𐀴 ti 𐠯 ti
 𐘠 TI 𐠯 ti	 𔖪	 za 𔖩 	zi

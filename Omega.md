@@ -1,5 +1,7 @@
 [𓍶](𓍶) Š𐤏mnega 𓍲 𓈖 𓏌 𓍶 > Omega Ω ω  
 
+𔖚 E11 𔗓 𔓜 𔖙
+
 Omega < Menge in 𓋬 𓏏 𓁐 | crowd | 
 
 𔓞 𔓝 | 󴋯 󴋮 
