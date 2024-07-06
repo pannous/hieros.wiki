@@ -10,6 +10,7 @@ PAD 𒉻 paṭ phyto plant
 
 𒌑𒀀𒀀𒋙  u₂ a-bu4-šu2 abušu "plant, bush" #amuššu  ambi  
 
+𓇇 bushel Büschel bush @ [Pishon](nile)
 
 𒋾 /bih/ vita < biota > [[bu]] TI 𒋾   (𒂗𒋾𒅋     Ebih-Il e-bih-il EN-TI-IL)  
 

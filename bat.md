@@ -1,9 +1,9 @@
 [[𒁁]] bat, bad, badr /bař/ 𒑙 brachio [[part]]  
 
-𓎛 𓊪 𓏏 𓂘 | embrace | ဖက် hpak[t] ≈ pack ≠ beat  
-
 𓅭 𓏏 pato bātu bat "duck"
 𓄿 𓊪 𓂧 𓅬 | duck , bird | apad avid  ⇔ [[𓅭]] bat = duckyt  
+
+𓎛 𓊪 𓏏 𓂘 | embrace | ဖက် hpak[t] ≈ pack ≠ beat  
 
 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 duckyt ≈ 𓅭 bat 
 𓂧 𓂋 𓎼 𓇋 𓇋 𓏏 𓅭 | bat (mammal) | 🦇 dracula™ 

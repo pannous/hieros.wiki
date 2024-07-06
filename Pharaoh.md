@@ -36,7 +36,7 @@ Royal Annals 1st to 5th dynasties => Palermo & "Cairo Annals Stone"
 1. Eusebius / Africanus via Manetho
 
 # Manetho Gods and Semigods
-1 Hephaestus, discoverer of fire 𓍒 𓍑 𓊮 Ptah God of craftsmen and creation 
+1 Hephaestus 𓎛 𓐑 𓊪 𓅭, discoverer of fire 𓍒 𓍑 𓊮 Ptah God of craftsmen and creation 
 2 Helios (the Sun) 𓇳 ≈ Hera
 3 Sosis (Air) 𓈙 𓆄 𓅱 𓀭
 3b Agathodaemén 𓅜 𓐍 𓏏 𓏳 (good spirit)

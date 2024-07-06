@@ -1,3 +1,5 @@
+𓇇 𓇾 𓊖 #mḥw-tꜣᶥᵐ Mizraim •Miḥuterim
+
 𓆎 𓅓 𓏏 𓊖 Khmet ⲕⲏⲙⲉ kēme™  
 𓆎 𓅓 𓏏 𓊖 •Kurmutzur 𒆳𒈬𒀫 Kur.muṣur  
 𓆎 𓅓 𓏏 𓊖 comet ☄ meteorᶥᵐ  

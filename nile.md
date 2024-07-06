@@ -5,6 +5,8 @@ The name Nile (Νεῖλος) is surely related to readings of [[𓈖]] n…
 𓈖 نهر nahr nāru 𐎐𐎅𐎗 nhr נהרא ܢܲܗܪܵܐ nahrā נהר nahar 𒀀𒇉 nārum  “river”  
  
 Other names:  
+𓎛 𓂋 𓊪 𓈙 𓀭 #Harpis [[nile]] 
+𓎛 𓐑 𓊪 𓅭 | Hapy, the Nile | #ḥp “Apis” Apion
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄩𒀀𒁉𒅖 /ḫāpis/ river (Luwian) PIE *h₂ep:  āp “water” अप् áp “water”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𔓳𔓷𔕷𔐞 hapat river  (Luwian)
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
@@ -36,12 +38,20 @@ Pishon ⇔ one of these forms for [[fish]] :
 Pish ⇔ Fluss *plew- “to fly, flow”  ⇔ fluō *bʰlewH- “to overflow” possibly *bʰleh₁- “to swell, blow”  
 Cognate with Ancient Greek φλέω phléō, “to abound” φλύω phlúō “to boil over”  
 
-
 # possible secondary connections with
 𓎛 𓂝 𓊪 𓏮 𓈘 | the Nile | •Harpy
+Hephaestus, discoverer of fire 𓍒 𓍑 𓊮 Ptah God of craftsmen and creation
 𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | sailors | Hebrew 𓐑 𓂋 𓅱 𓐢 rowers @ Nile 
 𓈘 | weaver | ὑφαίνω huphaínō  explicit river connection!
 𓎛 𓃀 𓋴 𓋳 húphasma ὕφασμα "cloth" vs [[Tuch]] @ Tigris ? 
 𓉗𓏏𓉐𓂓𓏤𓊪𓏏𓎛 [[Egypt]] <> hide, carpet
+𓎛 𓂋 𓊪 𓈙 𓀭 #Harpis <> Herpes Therapy <> horror terror
+𓎛 𓂋 𓊪 𓈙 𓀭 #Harpis <> 𓅃𓃒 HorApis vs Serapis
+𓎛 𓐑 𓊪 𓅭 #ḥp 𓐑 𓊪 𓏲 𓃒 “Apis” Apion Bison @ [Pishon](nile) Bos [[bull]] [[𓃒]]
+𓅭 pute poulet poule “hen” Latin pullus πῶλος (pôlos, “foal; young girl”)
+𓐑   𐊾 /ND/ /ⁿd/ naut delta 
+𓇇 bushel Büschel bush
+𓇇 𓇾 𓊖 [[Mizraim]]
+harvest
 
 π Ahramat Branch = "pyramid branch" of the nile, now dried up

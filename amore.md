@@ -1,6 +1,8 @@
 𓌸 𓌹 [𓌸](𓌸)[𓌻](𓌻)𓍁  
 
-𓌸𓂋
+𓌸𓂋 Amore
+
+𓌸𓇳 Amara
 
 𐀄 u ≈ a in humor ≈ amore
 

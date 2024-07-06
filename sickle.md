@@ -1,9 +1,12 @@
-[𓌜](𓌜) scimitar [[sword]] ?  
-[[𓌳]]  
+[[𓌳]] sickle 𓊃 𓐍 𓌴 𓂡
 [[𓌴]]  
 [[𓌷]] machete  
 [𓌛](𓌛)  
-[[☽]] σελήνη selḗnē  
+[𓌜](𓌜) scimitar [[sword]] ?  
+[[☽]] σελήνη selḗnē ☾ סַהַר sáhar.mḗnē μήνη ⇔ nin [[𒊩]]   
+[[⚳]] Ceres
+[[☭]]
+[[⚸]] Lilith
 
 [[𓄒]] 󳪕 󳪖  
 

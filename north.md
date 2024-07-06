@@ -1,5 +1,6 @@
 [𓎔](𓎔) [𓇊](𓇊)  
 [[𓇇]]𓆤 HorNeith, Symbol of North  
+[[𓐑]]	 𐊾 
 
 𒂈 MIR šešig = yoke | mir (mer) [347x] = north  
 

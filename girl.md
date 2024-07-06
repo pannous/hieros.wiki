@@ -4,6 +4,8 @@
 
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 | girl | 𓇋-child > יַלְדָּה yaldá 
 
+𓅭 pute poulet poule “hen” Latin pullus πῶλος pôlos “foal; young girl”
+
 # Göre = Girl + Kerl
 
 𓐍 𓇋 𓇋 𓀔 Göre κόρη kórē [[child]]

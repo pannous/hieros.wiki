@@ -5,6 +5,8 @@
 𓄞 𓂧 𓅱 | skin, water-skin | sheath
 𓄞 𓂧 𓄛 | skin, water-skin | 
 
+𓄞 𓂧 𓏏 𓊖 | Crocodilopolis | 𓄞 𓂧 𓏏 ≈ 𓄞 codil
+
 [[𓈔]] Schneide Scheide 𓈙 𓂝 𓏏 𓈎 𓍜 shoulder  
 
 𒊩𒍑 sheath (of a dagger) 

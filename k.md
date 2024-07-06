@@ -21,6 +21,7 @@ Kr 𓐍 Khr Ϧ “KHEI”
  kú/GU7 [[𒅥]] kau : eat אָכַל  
  kim [[𒁶]] [[Kin]], [[com]]  
 
+K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU    
 k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
 q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo  
 

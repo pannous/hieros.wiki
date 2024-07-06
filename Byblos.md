@@ -49,6 +49,132 @@ After first Intermediate, when Levante gained new trading partners?
 Hathor <> 𓋏 Bat <> Balat B‘LT 
 "The Semites writing these [[Alphabet]] texts (on a sphinx) appear to equate Hathor with their goddess, Ba‘alat."  “the Lady of Byblos”
 
+
+
+T 𐘀 ⟝ + † ⭡ 𓆭 𐘄 𐤎 𓊽 ⵐ 士 ꔠ ⫦ ⫣ X 𐋄 𐀋 𐀋 ϫ 𒆜 𜎦 ⵌ ⵋ ⵣ 𐠀 𐤂 ᖌ 𓋴 𐀛 𐝁𐘁 𓄱 𐀙 𓍕 ϫ ⴵ 𓍱 𓍲 󴣇 󴣇̍ ᪲󴣇 𓍵 𓍴 𓇟 𐚃 𓇜 𓍶 ⴷ ⵌ ⵐ ⵜ ⵣ ⵤ ⵥ
+𔖚 𜏃  Y̲ 𒿙 ƴ  𓍲 𝈲 < 
+   
+
+⌤
+
+T E15 
+𐘀 H7 ⟝ H6
++ † G17 ⵜ 𐝁 𐘁
+⭡ 𓆭 E12 B1
+𐘄 B3
+𐤎 𓊽 B2
+𐘂 E17 ⵐ 𜎣
+士 B7
+ꔠ E18 ⫦ ≠ ⫣ ʜ 𓐖 𝄩 𐋏 E2
+X H1 𐘧 𔕂𔘿𔕜𔗃𔕔𔕛𔕝
+𐋄 F1 NG 𐀭 SA 𐀋 𐀋 JE ϫ DJ 𒾯  ⤯ ⤧  ⵅ ⚔ Ҳ 𒿧 𒿨 𒿩 𒿪  𒿫 𒿬 𒿭 𒿮 𒿯 <> 𒿙
+⨳ H2 𜎦 𒆜 <> ⵌ 𔔁
+ⵌ I2
+_ E16 ⵋ ⵣ 𝙸 <> Y̲
+𐠀 C1 CYPRIOT A  𐘥 KE
+↿ E19 󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡 
+𐤂 H8 𓍈𓌙 ⥌ ⨡ ᖌ	
+ᒋ H8' 𓋴 ᥬ ⎧ ſ ⌠ 𐊩 B 𐊬 D2
+𐤓 A16 ≠ 𐤁
+𓇋 I4
+ᒉ G8 
+੧̍ G16
+੧ E20
+_ I3 ㇁̷⺨㇁̵㇁ <> 𐤁 𐋆 ? <> A14
+» H5 >>  <> 𓐑 	𐊾
+ⴷ G14 Tifinagh Yad
+⩕ G13  Ѧ Cyrillic yus ᗗ <> ⨳ 𐋄
+◹ F3
+𓂝 A13 I10?
+󴟙 H4 𓌻 󲀪
+ᔪ E7 ᕍ la ᕊ ᔭ 𓌳 ל! <> E6
+ᔪ̅ E6
+ट E8 ᔪ̅ ᔪ ਟ ਦ ƹ ﻉ ح ϩ 47x frequent!
+さ E9 ⚳ ⚸ 𓌜 ᘭ ♁ 𐋆
+S G10 𐀸 󲏖 󲎨 󲎄 󲃓 󲆩 󲃔 󲋓 󲃖 󲊩 󲎋 󲃕 
+_ I1 ⚡︎⚡︎ 𐊪  𒿝 𐋂 𐋄 ⵖ 𒾙𒾙 𔘣
+𝖶 A15 W
+ᨓ C2  ΛΛΛ 𐦊 𓈖 (3 peaks)
+⌇ A20 𓈖 ⧚ (4 peaks) ξ 
+y B11 ƴ 𒿙 Y 27x frequent
+𝚈 E5 Y̲ B4  open ꔌ ߐ  🝁 wav fee o  
+Y̵ E14 ұ 
+𓄱̲ G3 𝚼 ϒ̲ ⥾̱ <> 𓄱 B12 
+
+_ B8 ℷ ⱹ נ 𓇑 n/g 20x <> 𓇓 ≈
+𓇑 B9 B6 G2 5x+6x+1x = 11x
+Y̵ E14 ұ 17x
+𐀛 B13 󲂥 𐘝 NI 𜎜 nu  νικύλεον nikuleon ≈ نَخْلَة naḵla "date palm, fig"
+𓄱 B12 𐁒 ≠ 𐀋 𐀋
+_ E1 E2 G2'
+_ A14 <> I3 ㇁̷ ≈
+ᖷ I5
+_ E24 <> 𐤂 𐤓 𓇋 
+౻ G9 Ҹ ꖇ ሣ
+𝈲 B5 Kappa
+ユ A18 ~ I7 ~ G4 ~ A18 ~ G10 
+_ G4   𝚕 ⩪ ん ~
+2 G10
+𐋃 G5 I9
+SS I12 𐘽
+𔔖 D1 𓊋 󲁂  
+𐊺 E4 𑀩 𓊪 ≠ ⧄ :
+Ͷ̅ D3 И̅ ≈ 
+𓉔 D2 ⴽ
+П D4 Π ⨅ PE PI 𓊪 𓉐
+ꕼ D5 gboo @ Vai @ Liberia 󲁆 ja 𓉿 door jamb  ┥
+ћ tshe ⵄ ђ dje tshe: Ћ 	Saturn: ♄ ꖷ vai mu 
+
+
+𔖙𔖚 𔗓 𔓜
+
+⚺
+Ⴞ 
+𒾜
+𓊪 
+𓏴
+𓊾
+𓌴 𓌳 𓌛 𓌜
+𓊃 ≠ 𓐖 
+𓍲 𓍵 ≈ 𓃾  with horns
+𓉔
+𓁹
+𓆗 𓆓 
+𓁶 𐤓 ⲣ 	rēš
+𓏶 
+𓄿 𓅱 𓅐 𓅪 𓅬 𓅭 𓅓 𓅃 ? 
+𓆤 󲂄 󲂃 
+𓇓
+𓇑 
+
+◸ ◹
+
+
+𐘀 DA 𐀅 da Ͱ ⊦ 
+
+
+0x1AB2   ᪲󴣇   COMBINING INFINITY
+
+0x030D	781	COMBINING VERTICAL LINE ABOVE	̍
+
+0x0305	773	COMBINING OVERLINE	̅ x̅
+0x0331	817	COMBINING MACRON BELOW	̱ underline
+0x0332	818	COMBINING LOW LINE BELOW	̲ underline
+0x0335	821	COMBINING SHORT STROKE OVERLAY	̵ 	strikethrough 
+0x0336	822	COMBINING LONG STROKE OVERLAY	̶ 	strikethrough 
+
+Y
+
+
+𐀙 na
+🜁	
+𔗕
+𔔖 󲁂 𓊋
+
+0x0335	821	COMBINING SHORT STROKE OVERLAY	̵ 	strikethrough 
+𔖢𔗖
+𓄱 𐁒 𐘒 𓄰 𓍕  
+
 Also compare Byblos Syllabary with Linear-A / B / C
 𐘄 TO B3 <> 士 B7
 𐘂 PA E17
@@ -57,9 +183,6 @@ Also compare Byblos Syllabary with Linear-A / B / C
 𐀋 je
 𐀛 ni
 𐝁𐘁 RO 𐀫 ro
-𐀙 na
-
-𓄱 𐁒 𐘒 𓄰 𓍕  
 
 ϫ 
 ⧖ ⴵ 㐅̲̅ BERBER YAJ
@@ -117,7 +240,7 @@ Y	𐊻
 xz	𐋂  /st/ 𐋃
 𐤉	𐋆 A18 / A14 F
 󲄲	"𝈣 	𐊹- 	⊲- 	𐊮-  𐤧- " 𓌔 𓌕𓐮  𒉼
-𓐑 	𐊾   
+𓐑 	𐊾 /ND/ /ⁿd/ naut delta 𐱄 AT  
 
 
 Signs which might have inspired the reduced Byblos Syllabary:

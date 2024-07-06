@@ -27,8 +27,11 @@ See [𓈗](𓈗) for egyptian variants
 𒀀𒌤  a-de2 "flood, flood season, flooding"  
 𒀀𒌤𒀀 a-de2-a  √[[water]]  
 
-𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | √water ++? ~Iter : river
+𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | •ᵛidhu ביצה bitza
+𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | •ᵛidhru √water ++? ~Iter : river 𒀀𒇉 ÍD
+𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | եղտիւր ełtiwr
 
+𓇆 𓅩 𓈗 | Mediterranean Sea | wꜣḏ-wr ≈ water "big green"  [[PSM]]
 
 𓇋 𓂧 𓎩 | pouring rain | #jdr √water
 𓇋 𓂧 𓏏 𓇲 | pouring rain | √wet √water Wetter𓇲 Gewitter

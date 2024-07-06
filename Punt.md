@@ -1,4 +1,5 @@
 𓊪 𓃹 𓈖 𓏏  Punt <> "frontier" 𓏃 𓏄 𓏅 𓏆 front 𒉺𒉌
+𓊪 𓃹 𓈖 𓏏  Punt >> Djibouti <> gabouti "plate" gabood plateau 𓇹 #pꜣḫt 
 𓊪 𓃹 𓈖 𓏏  Punt > [[Phoenix]] ^^ fantasy wonderland
 𓊪 𓃹 𓈖 𓏏  •Paraneptun [[𓋞]] ≈ Paradies  ( 𓃹 𓈖 𓃀 = ארנב Arneb אַרְנָב arnáv )
 1) Pbunnyt Punt [𓊝](𓊝) shâphoina ال سفينة  

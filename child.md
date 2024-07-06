@@ -1,12 +1,14 @@
 𓀔 󲀁 󲃡 󲀂 󲃠  
 
-𓇋 𓈖 𓊪 𓅂 infant ≈ imp [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal child  
+𓀔𓈖𓈖 niño niña
+
+𓇋 𓈖 𓊪 𓅂 infant ≈ imp [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chil  
+
+𓄟 𓋴 𐌼𐌴𐌲𐍃 mēgs mussa "son-in-law" 𒊩𒍑𒁲;𒊩𒍑𒊓;𒊩𒁲;𒊩𒍑𒁲𒌉  mussa;mi₂us₂sa;mi₂sa₂ mussa Mose нусо väimees  
 
 𓄟 𓋴 mustākos [child](https://github.com/pannous/hieros/wiki/child) @ celtic  
 
-𓄟 𓋴 ≈ 𒌉𒎌 #mariˢ ≈ Marias Moses Marien [[𓆣]]  
-
-𓄟 𓋴 𐌼𐌴𐌲𐍃 mēgs mussa "son-in-law" 𒊩𒍑𒁲;𒊩𒍑𒊓;𒊩𒁲;𒊩𒍑𒁲𒌉  mussa;mi₂us₂sa;mi₂sa₂ mussa Mose нусо väimees  
+𓄟 𓋴 ≈ 𒌉𒎌 #mariᵐᶥˢ ≈ Marias Moses Marien [[𓆣]]  
 
 𓄡 𓇋 𓇋 𓂋 𓀔  
 
@@ -15,6 +17,8 @@
 𒍑𒂵 #šerru छोरी chorī "child, suckling"  
 
 𓐍 𓇋 𓇋 𓀔 छोरी chorī 𒄷𒊒 ḫu.ru ḫuru 𒄯 huru  
+
+𓅭 πῶλος pôlos “foal; young girl” Pute poulet poule “hen” Latin pullus 
 
 # Kerl ≈ girl
 𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  

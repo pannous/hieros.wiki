@@ -1,7 +1,9 @@
 𔒒 #SPHINX 󳦢 󳦣 󳦤 󳦥 󳦦 󳦧 󳦨 󳦩 󳦪 󳦫 󳦬 󳦭 󳦮 󳦯 󳦰 󳦱 󳦲 󳦳 󳦴
 
-𓊏 𓊪 𓏲 𓏯 sp.p.vn.𓏯  Σφίγξ σφίγγω (sphíngō, “to squeeze, to strangle” (whence also sphincter)  
+𓅃 𓐝 𓈌 | sphinx
+
 𓊏 𓊪 𓏲 𓏯 šzp.p.vn.𓏯  sphinx  
+𓊏 𓊪 𓏲 𓏯 sp.p.vn.𓏯  Σφίγξ σφίγγω (sphíngō, “to squeeze, to strangle” (whence also sphincter)  
 
 𓊏 𓊪 𓅱 𓏯 | sphinx | sphinkel ⇔ zwinker  
 𓊏 𓊪 𓅱 | sphinx | sphounx ⇔ phounix, statue, δφαίν devine shine 2 zwein(boss/lion):basileon  *cephaleonus  
