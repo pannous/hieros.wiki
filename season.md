@@ -7,6 +7,8 @@
 𓏏 𓂋 𓅱 𓆵 | (dual) seasons |  
 𓏏 𓂋 𓅱 | (pl.) seasons  |  
 
+𓏏 𓂋 𓇋 𓆴 𓆰 | reed | ☑ rite of time 𓆴
+
 [[𓆵]] 𐎰𐎼𐎭 (θ-r-d /θarda/) "year" [[3]] <>
 [[𒈬]] [[season]] šatti •third three-suns 𓏏 𓂋 𓇋 𓆵 𓇳  
 [[𒈬]] MU 1 2 3 ene mene mine mo / ene mene mu / ene mene miste  

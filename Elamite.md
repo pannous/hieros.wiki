@@ -348,8 +348,9 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎽 𜎿 ha (𜏀 𜏁 la ) ha ḪUR [[𒄯]] 𔓟 ḫá Heugarbe ?  
 𜎾 hal 𒄬 ḪAL 𒄬 half ⇔ [[demi]] medes ! vs 𜐾  
 𜏠 𜏡 𜏢 𜏣 HAL vs 𜏤 𜏥 za vs 𜏟  
+𜐾 𜑀 ⴵ YAJ 𐩸 zayn 𜐾 𜐿 𜑁 𜑂 𜑃 𜐻 𜐼 𜐽 𜑀 •dj •dz djour
 𜐾 𜑀 huʳ 𜏖 hour glass ⧖ ⧗ ⌛ 𜐽 𜑁 𜑂 𜑀 Eˡ •hel Hälfte  
-𜐾 𜑀 hu₂ 𜏇 ho 𔓷 hal half ⇔ 𜑁 Eˡ  
+𜐾 𜑀 hu₂ 𜏇 ho 𔓷 hal half 𜏄 ה.al.fe 𐩰 fe 𐩥 waw ⇔ 𜑁 Eˡ  
 𜎺 he 𔕙 huʳ 𔕙 𜑐  
 𜑐 H 𜑖 𓇯 heaven 𔗓𔗒 hi Himmel  
 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𓇯 𓇲 𓋣 𓇰 𓇱 󴁣 󴁤 󴁥 󴁦 󴁧 󴁨 󴁩 󴁪 󴁫 󴁬 󴁭 󴁮 󴁯 󴁰 󴁱 󴃒 󴃓 󴃔 󴃕 󴃖 󴃗 󴃘 󴃙  
@@ -496,15 +497,16 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 
 # S	𜐰	𜒚	𜎒	𜏼	𜑶?  𜑭
-𜏼 𜏃 su₂ sarah 𜏊 𓇳  
 𜐰 𜒑 si 𔖢 su super 𜒦? spear spitze 𓋴 𓊪 𓂧 𓏏 𓇮 “spitz” 𓏙 ⇔ zu 𜐈 𜒨 𜐮 𜐯 𜐰  
 𜐰𜎼𜑐 siah ich sah "I saw"  
 𜒚 sa ≈ 𔒂 sar = horn ⇔ 𓇮 𜐰  
 𜎒 sea seat 𔕐 sit 𜎏 SS vs 𜎎 mar 𜎐 𓈗 𒈝 NUM 𔓳 𔓴 𔓵  
 𜎒 Susa 𜎒𜑰𜎂 Sušina shining Susanna 𓇶  
 𜎒 su old reading šu 𜎏 𜎐 𜎑 𜎒 ≠ 𜎎 , now 𜎐 𜎑 ma!  
+𜏼 𜏃 su₂ 𒄮 sur₃ 𓇳 šure 𓇷 סהרא sahrā 𒌗 𒌓 𒄭 𒌓 semi ⵙ sol 𜏄 𜏇 Hˢ @ [[Byblos]] 
 𜑭 𜑮 s @east solar sun 𓇳 𓇶 shine strahl 𜎗 ša  
-𜑩 𜑪 s @west  
+𜑩 𜑪 s @west sarah 𓇳 𔗑 ru 𜏊	RA  
+
 
 # Š Ç C ST TH
 𜎗 ša strahl  
@@ -581,6 +583,7 @@ all city glyps with different phonetic values
 𜎂 na 𓂜 no 0 null 𒅔𒈾 inna ≠ 1 einer (1 inauguration)  
 𜎇 la nulla 0:1 𜎢 erst  
 𜎆 vu < bi  1:2 𜎢 er 二  
+𜎆 two ≈ 𐩻 thaw 
 𜎅 di < t3  2:3  di:dri  
 𜎂 ni 二	 2:4  men 2:4  
 𜎂 ni 4 Nile നാൽ- n̪aːl- ⇔ 𔖻 mi 𒇹  

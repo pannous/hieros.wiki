@@ -60,115 +60,111 @@ Hathor <> 𓋏 Bat <> Balat B‘LT
 "The Semites writing these [[Alphabet]] texts (on a sphinx) appear to equate Hathor with their goddess, Ba‘alat."  “the Lady of Byblos”
 
 
+T 𐘀 + † ⭡ 𐘄 𐘂 士 𐤎 ꔠ X 𐋄 ⨳ ⵋ 𐠀 ↿ ᖌ ᒋ 𐤓 𓇋 ᒉ ੧̍ ੧ ㇁̵ » ⴷ ⩕ ◹ 𓂝 󴟙 ᔪ ᔪ̅ ट さ S ⚡︎⚡︎ 𝖶 ᨓ ⌇ y 𝚈 Y̵ 𓄱̲ ⱹ 𓇑 Y̵ 𐀛 𓄱 𐀴·u 𐤉 ᖷ ౻ 𐤊 ユ ん 2 𐋃 𐘽 𔔖 𑀩 ⧄ 𓉔 П ꕼ 𐙎 𐊿 𐂸 𔔒 𜏃 ⴵ 🜁 ⨻ 𜐮 󴨵 Ո Ո̍ Ո̵ 𔗽 Ո·Y 𐊫 O̅ 𔖚 𓁹 𓍱 𓍲 󴣇̍ 𓇟 ᪲󴣇 𓍴 𓍲·Λ 𓍲·Λ·_ 𓍲̶ ̊·𐘄 𐀸 𓆓 𓅐 …
 
-T 𐘀 ⟝ + † ⭡ 𓆭 𐘄 𐤎 𓊽 ⵐ 士 ꔠ ⫦ ⫣ X 𐋄 𐀋 𐀋 ϫ 𒆜 𜎦 ⵌ ⵋ ⵣ 𐠀 𐤂 ᖌ 𓋴 𐀛 𐝁𐘁 𓄱 𐀙 𓍕 ϫ ⴵ  ⴷ ⵌ ⵐ ⵜ ⵣ ⵤ ⵥ
-𔖚 𜏃  Y̲ 𒿙 ƴ  𓍲 𝈲 < 
-   
-
-
-
-T E15 
-𐘀 H7 ⟝ H6
-+ † G17 ⵜ 𐝁 𐘁
-⭡ 𓆭 E12 B1 𜒑
-𐘄 B3
-𐤎 𓊽 B2
-𐘂 E17 ⵐ 𜎣 𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 
-士 B7
-ꔠ E18 ⫦ ≠ ⫣ ʜ 𐋅 𓐖 𓊃 𝄩 𐋏 E₂
-X H1 𐘧 𔕂𔘿𔕜𔗃𔕔𔕛𔕝 󴛰 󴝕 󴛱 󴛲 󴛳  
-𐋄 F1 NG 𐀭 SA 𐀋 𐀋 JE ϫ DJ 𒾯  ⤯ ⤧  ⵅ ⚔ Ҳ 𒿧 𒿨 𒿩 𒿪  𒿫 𒿬 𒿭 𒿮 𒿯 <> 𒿙
-𜎵 F1 JN 𜎵 𜎻 𜎺 part of 𜏰 𜏙 𜏚 𜏛 𜏜 ≠ 𜏝   𜎹 ligature 𜎆 𜎵  Ϫ ϫ  ʒ Janjan j dʒ 
-⨳ H2 𜎦 𒆜 <> ⵌ 𔔁
-ⵌ I2
-_ E16 ⵋ ⵣ 𝙸 <> Y̲
-𐠀 C1 CYPRIOT A  𐘥 KE
-↿ E19 󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡 
-𐤂 H8 𓍈𓌙 ⥌ ⨡ ᖌ	
-ᒋ H8' 𓋴 ᥬ ⎧ ſ ⌠ 𐊩 B 𐊬 D2
-𐤓 A16 ≠ 𐤁
-𓇋 I4
-ᒉ G8 
-੧̍ G16
-੧ E20
-_ I3 ㇁̷⺨㇁̵㇁ <> 𐤁 𐋆 ? <> A14 𐚋•DO 𐙽•JO
-» H5 >>  <> 𓐑 	𐊾
-ⴷ G14 Tifinagh Yad
-⩕ G13 𜒵 Ѧ Cyrillic yus ᗗ <> ⨳ 𐋄
-◹ F3
-𓂝 A13 I10?
-󴟙 H4 𓌻 󲀪
-ᔪ E7 ᕍ la ᕊ ᔭ 𓌳 ל! <> E6
-ᔪ̅ E6
-ट E8 ᔪ̅ ᔪ ਟ ਦ ƹ ﻉ ح ϩ 47x frequent!
-さ E9 ⚳ ⚸ 𓌜 ᘭ ♁ 𐋆
-S G10 𐀸 󲏖 󲎨 󲎄 󲃓 󲆩 󲃔 󲋓 󲃖 󲊩 󲎋 󲃕 
-_ I1 ⚡︎⚡︎ 𐊪  𒿝 𐋂 𐋄 ⵖ 𒾙𒾙 𔘣
-𝖶 A15 W
-ᨓ C2  ΛΛΛ 𐦊 𓈖 (3 peaks)
-⌇ A20 𓈖 ⧚ (4 peaks) ξ 
-y B11 ƴ 𒿙 Y 27x frequent
-𝚈 E5 Y̲ B4  open ꔌ ߐ  🝁 wav fee o  
-Y̵ E14 ұ 
-𓄱̲ G3 𝚼 ϒ̲ ⥾̱ <> 𓄱 B12 
-
-_ B8 ℷ ⱹ נ 𓇑 n/g 20x <> 𓇓 ≈
-𓇑 B9 B6 G2 5x+6x+1x = 11x
-Y̵ E14 ұ 17x
-𐀛 B13 󲂥 𐘝 NI 𜎜 nu  νικύλεον nikuleon ≈ نَخْلَة naḵla "date palm, fig"
-𓄱 B12 𐁒 ≠ 𐀋 𐀋
-_ E1 E2 G2'
-_ A14 <> I3 ㇁̷ ≈
-ᖷ I5
-_ E24 <> 𐤂 𐤓 𓇋 
-౻ G9 Ҹ ꖇ ሣ
-𝈲 B5 Kappa
-ユ A18 ~ I7 ~ G4 ~ A18 ~ G10 
-_ G4   𝚕 ⩪ ん ~
-2 G10
-𐋃 G5 I9
-SS I12 𐘽 •WR 𜎌 o 𜎎	mo
-𔔖 D1 𓊋 󲁂  
-𐊺 E4 𑀩 𓊪 ≠ ⧄ :
-Ͷ̅ D3 И̅ ≈ 
-𓉔 D2 ⴽ
-П D4 Π ⨅ PE PI 𓊪 𓉐 𜑶 𜑷 𜑲
-ꕼ D5  ┥ 𐊮 SH 𓌕𓐮 󲍐 󲉗 󲍾 󲁄 󲁅 󲁆 󲁇 󲄞 󲄟 󲇄 󲉐 󲎃 | 󲁄 󲁆 𐘱 JA 𐀊 ja 󲁄 󲁆 janah جناح 󲁅 󲁇 鬥 𓉿
-
-_ G6 ??? 𐙎 Ⴞ  Ƕ Ԣ ??? ћ tshe ⵄ ђ dje tshe: Ћ 	Saturn: ♄ ꖷ vai mu 𐎠 
-
-𐊿 D8 UU 𐘮 WA 𐀷 wa 𓏼 𓏽 𓐃 𐎍 A m ⩋ lambda ᚃ fearn 𐘮 𐀷 𐂸 𔔒 ▥
-𐂸 D6 ^^
-𔔒 D7 𓏠𓈖 
-𜏃 G7 𜏄 𜏇 𜏼 𜏃 su₂ 𜏼𜒇𜏌𜏳 sunkir ≈ 𜏃𜒉𜏌 sunki •cungi king 
-ⴵ E13  dj 𜑀 𜐾 𜐿 𜑁 𜑂 𜑃 𜐻 𜐼 𜐽  𜑀 •HE ⇔ 𜐾 ᵏHU 𜔁 𜐳 𜐲 𜐵 𜐶 Kappa
-🜁	F6 
-_ H3 𜒶 ⨻ 🜂 ⌤
-𜐮 E10 𜐂 𜐆 𜐃 𜐄 𜐅 
-󴨵 G15 󴨇 󴨘 <> 𓍲 ᪲󴣇  𓎿
-Ո E23 𓎆 
-Ո̍ G1 𐀴 ti 𔗽 𐚊•WU
-Ո̵ E22
-Ո·T E25 
-Ո·Y B10
-𐊫 A17 O Carian 𜑩𜑪 Søl ○
-
-O̅ E3 𔓞 𐠣 𓍶 
-𔖚 E11 𔗓 𔓜 𔖙 𓇹
-𓁹 A12 𓂋
-𓍱 E21
-𓍲 E21' 󴣇
-󴣇̍ F5
-𓇟 A21 𐚃
-᪲󴣇 D9 乂
-𓍴 E26!
-𓍲·Λ G12  ̊·𐊾 𐊾̊ 𓐑 𐊾𑍦 	  𜒵 <> 𓍵 𓇜 𓍶
-𓍲·Λ·_ G11
-𓍲̶ F4 𓎬 
-̊·𐘄 F2 ≈ 𓋹
-A1 … 𓄿 𓅱 𓅐 𓅪 𓅬 𓅭 𓅓 𓅃 𓆤 󲂄 󲂃 ?
+See byblos.tsv :
+≈	NR	#	Compare	Tentative Phonetics
+T	E15	18	???	t?
+𐘀	H7	1+5	⟝ H6 𓂧 <> 𐘇 A	d
++	G17	33	 ⵜ 𐝁 𐘁 † 𓏶 mid 𒈦 maš/pár	ro
+⭡	B1 	3+2	E12 𜒑 𓆭  𐠯 ti	s / zi / tir ?
+𐘄	B3	22	<> πt :	t?
+𐘂	E17	2-	ⵐ 𜎣 𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𓃀 	pa
+士	B7	2		^
+𐤎	B2	4	𓊽	xs/dj
+ꔠ	E18	7+2+2+1	⫦ ≠ ⫣ ʜ 𐋅 𓐖 𓊃 𝄩 𐋏 E₂ 𐘇 A	HE HA
+X	H1	10	𓏴 𐘧 𔕂𔘿𔕜𔗃𔕔𔕛𔕝 󴛰 󴝕 󴛱 󴛲 󴛳  	Jʳ
+𐋄	F1	8	𐀋 𐀋 JE ϫ DJ 𒾯  JN 𜎵 𜎻 𜎺  Ϫ ϫ  ʒ Janjan j dʒ 	NG / JN
+⨳	H2	1+1	𜎦 𒆜 <> I2 ⵌ 𔔁 	K…
+ⵋ E16	2	ⵣ 𝙸 <> Y̲	 
+𐠀	C1	1	CYPRIOT A  𐘥 KE	k…
+↿	E19	18	 󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡 𓍈𓌙 ⥌ ⨡ 	g 1
+ᖌ	H8 	1	𐤂 ^^	hk?
+ᒋ	H8'	1	𓋴 Ր ᥬ ⎧ ſ ⌠ 𐊩 B 𐊬 D₂ see G8 vs E19	s/b?
+𐤓	A16	15	𓁶 ≈ 𓂉 raš ≠  𓁶 𓊪 top 𐤁	r
+𓇋	I4	1	see B8	ƒj
+ᒉ	G8	36!	see H8 vs E19	s/P?
+੧̍	G16	2		wn?
+੧	E20	3		wr?
+㇁̵	I3	1	㇁̷⺨㇁ <> 𐤁 𐋆 ? <> A14 𐚋•DO 𐙽•JO	do?
+»	H5	4	>>  𓐑 𐊾 	 
+ⴷ	G14	2	Tifinagh Yad	d
+⩕	G13	21!	𜒵 Ѧ Cyrillic yus ᗗ <> ⨳ 𐋄	δ
+◹	F3	7	𓊾	s't
+𓂝	A13	3	I10?	a
+󴟙	H4	1	𓌻 󲀪	mr
+ᔪ	E7	63!	ᕍ la ᕊ ᔭ 𓌳 ל! <> E6	l
+ᔪ̅	E6	29!	≈	l/m/n
+ट	E8	47!	ᔪ̅ ᔪ ਟ ਦ ƹ ﻉ ح ϩ 	ꜣ Ꜣ article ain/al/um
+さ	E9	2	⚳ ⚸ 𓌜 ᘭ ♁ 𐋆 ^^	^ sic 
+S	G10	1	𐀸 󲏖 󲎨 󲎄 󲃓 󲆩 󲃔 󲋓 󲃖 󲊩 󲎋 󲃕 	wr
+⚡︎⚡︎	I1	2	𐊪  𒿝 𐋂 𐋄 ⵖ 𒾙𒾙 𔘣 ≠ 𓄱	 
+𝖶	A15	10	W 𔘣	∑
+ᨓ	C2	8	 ΛΛΛ 𐦊 𓈖 (3 peaks)	n
+⌇	A20	2	𓈖 ⧚ (4 peaks) ξ 	n
+y	B11	27!	ƴ 𒿙 Y 	gy
+𝚈	E5	26!	Y̲ B4  open ꔌ ߐ  🝁 fee o  	ᵍwav 
+Y̵	E14	17	ұ 	ᵍy
+𓄱̲	G3	25!	𝚼 ϒ̲ ⥾̱ <> 𓄱 B12  𔘣	 
+ⱹ 	B8	20!	𓇋 (hieratic form) see I4 ℷ נ 𓇑 n/g 20x <> 𓇓 ≈	fj / gj
+𓇑	B9	5+6+1	B6 G2 	1n
+Y̵	E14	17	ұ 	 
+𐀛	B13	3	"󲂥 𐘝 NI 𜎜 nu  νικύλεον nikuleon ≈ نَخْلَة naḵla ""date palm, fig"""	ny
+𓄱	B12	6	𐁒 𐀭 SA  ≠ 𐀋 𐀋  	sheep/goat
+𐀴·u	E1	9+1+3	G2' E2	t?
+𐤉	A14	8	<> I3 ㇁̷ ≈	yõd
+ᖷ	I5	1	╕ 𐤄 ^^	ƒv
+_	E24	2	<> 𐤂 𐤓 𓇋 	ƒv
+౻	G9	1	Ҹ ꖇ ሣ	š
+𐤊	B5	15!	𝈲 Kappa	k
+ユ	A18	10	~ I7 ~ G4 ~ A18 ~ G10 	z
+ん	G4	1	  𝚕 ⩪  ~	z
+2	G10	21	𓄿 hieratic	ar
+𐋃	G5	1+1	I9	st
+SS	I12	1	𐘽 •WR 𜎌 o 𜎎 mo	wr?
+𔔖	D1	15	▟  𒌷 𔔖 𓊋 󲁂  ◰	ᶜur
+𑀩	E4	4	𐊺 𓊪 ≈	hof/ph
+⧄	D3	30	Ͷ̅ И̅ ≈ 	h
+𓉔	D2	24	(reflected) ⴽ	H
+П	D4	26	Π ⨅ PE PI 𓊪 𓉐 𜑶 𜑷 𜑲	Pʳ
+ꕼ	D5	6	 ┥ 𐊮 SH 𓌕𓐮 󲍐 󲉗 󲍾 󲁄 󲁅 󲁆 󲁇 󲄞 󲄟 󲇄 󲉐 󲎃 | 󲁄 󲁆 𐘱 JA 𐀊 ja 󲁄 󲁆 janah جناح 󲁅 󲁇 鬥 𓉿	ja
+𐙎	G6	28	"ƒ?  Ⴞ  Ƕ Ԣ ??? ћ tshe ⵄ ђ dje tshe: Ћ 	Saturn: ♄ ꖷ vai mu 𐎠 "	 
+𐊿	D8	4	UU 𐘮 WA 𐀷 wa 𓏼 𓏽 𓐃 𐎍 A m ⩋ lambda ᚃ fearn 𐘮 𐀷 𐂸 𔔒 ▥	wuᵗ
+𐂸	D6	4	^^	4u₄
+𔔒	D7	1	𓏠𓈖 	5u₅
+𜏃	G7	18!	𜏄 𜏇 𜏼 𜏃 su₂ 𜏼𜒇𜏌𜏳 sunkir ≈ 𜏃𜒉𜏌 sunki •cungi king 	 
+ⴵ	E13	5	 dj 𜑀 𜐾 𜐿 𜑁 𜑂 𜑃 𜐻 𜐼 𜐽  𜑀 •HE ⇔ 𜐾 ᵏHU 𜔁 𜐳 𜐲 𜐵 𜐶 Kappa	ç/ð
+🜁	F6	2		 
+⨻	H3	2	𜒶 🜂 ⌤	 
+𜐮	E10	16	𜐂 𜐆 𜐃 𜐄 𜐅 	 
+󴨵	G15	6	󴨇 󴨘 <> 𓍲 ᪲󴣇  𓎿	p/b/v/f
+Ո	E23	11	𓎆 	t…
+Ո̍	G1	18	𐀴 ti 𔗽 𐚊•WU	t…
+Ո̵	E22	25		d/t…
+𔗽	E25	2	Ո·T ^^ 𐀴 ti	d/t…
+Ո·Y	B10	2	𔗼 <> snake @ gobekli	d/t…
+𐊫	A17	19	O Carian 𜑩𜑪 Søl ○	O
+O̅	E3	5	𔓞 𐠣 𓍶 	om(g)
+𔖚	E11	15	𔗓 𔓜 𔖙 𓇹	om(p)
+𓁹	A12	7	𓂋	ᵐiʳ egyiⁿ 
+𓍱	E21	1		š
+𓍲	E21'	5	󴣇	š
+󴣇̍	F5	25		š?
+𓇟	A21	10	𐚃	š?
+᪲󴣇	D9	17	乂	š?
+𓍴	E26!	2		sank?
+𓍲·Λ	G12	3	 ̊·𐊾 𐊾̊ 𓐑 𐊾𑍦   𜒵 <> 𓍵 𓇜 𓍶	^
+𓍲·Λ·_	G11	1		^
+𓍲̶	F4	1	𓎬 	^
+̊·𐘄	F2	1	≈ 𓋹	^
+𐀸	A10	1	 <> G10 S	
+𓆓	A19	20	𓆗	n/q
+𓅐 	A3	8+8	𓄿 A4 ?	vl / ar 
+…	A1…	1+1…	𓅱 𓅪 𓅬 𓅭 𓅓 𓅃 𓆤 󲂄 󲂃 ?	 
+			MISSING: 𓆑	
 
 
+astonishingly many signs are part of GREEK INSTRUMENTAL NOTATION
  
 𜒍 𜒎
 ⚺

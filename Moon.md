@@ -10,7 +10,7 @@
 
 𐀕-𐀜 me-no meno moon month 𐂵  
 
-𔓷 ha half •hel 🌕🌞☼  
+𔓷 ha half •hel 🌕🌞☼ 𜏄 𜏇 H  
 𓇷 halb half-moon  
 𓇸 ¼ quarter-moon?  
 

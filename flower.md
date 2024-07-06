@@ -1,6 +1,6 @@
 UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte plant pod biotic  
 
-𓆸 ⋍ 𓆹  ≠ 𓋯
+𓆸 ⋍ 𓆹  ≠ 𓋯 𐚈
 𓇬 𓆻 󳾓 󳾔 󳾕 󳾖 󳾗 󳾘 󳾙 󳾚 󳾛 󳾜 󳾝 󳾞 󳾟 󳾠 󳾡 󳾢 󳾣 󳾤 󳾥 󳾦 󳾧 󳾨 󳾩 󳾪 󳾫 󳾬 󳾭 󳾮 󳾯 󳾰 󳾱 󳾲 󳾳 󳾴  󳿇 󳿈 󳿉 󳿊 󴀫 󴀬 󴀭 󴀮 <> leaf
 
 𓋈 𓋇 flower with horns R20 R21  

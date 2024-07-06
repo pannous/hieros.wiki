@@ -1,4 +1,4 @@
-𓆵 𓆶 𓆴 𓆳 󴌴 year  
+𓆵 𓆶 𓆴 𓆳 󴌴 year 󳻸 󳻹 󳻺 󳻻 󳻼 󳻽 󳻾 󳻿 󳼀 󳼁 󳾈 󳾉 󳾊 󳾋 󳾌 󴁢 󴀼 󴌴  
 
 # [[Sun]] [[season]]
 𒈬 šattum sannat ሰነት sänät 𐎌𐎐𐎚 šnt [šanatu](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C5%A1anat-) 𒌓 ˢUTU ᶻUTU Zeit time "year"  

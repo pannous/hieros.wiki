@@ -10,9 +10,13 @@
 𓇷 halb half-moon  𓊪 𓊃 𓂧 𓈖 𓇷 | the new moon and its festival | Fasten Fest passover
 𓇸 ¼ quarter-moon?  
 
+󴍅 hall ≈ 𓉔
+
 𓌽 hordeum 𓇠 ⲥⲟⲩⲟ  ? 
 
 𒄮 sur <> זעורא zūrā zūro zero 𓂋 󳝧 󳚤 󳚧 ½ 𒊒 "small"
+
+𓇳 šure
 
 𓇷 na-na-me-na month @ Elamite  
 𓇸 si-in month @ Elamite  
