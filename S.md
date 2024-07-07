@@ -1,7 +1,7 @@
-𓋴 S ⇔ SH 𓇓 𓋿
+𓋴 S ⇔ SH 𓇓 𓋿  
 [𓋴](𓋴) S Γ ˢ -𐍃  󴚱 [[𓋿]]  
-[[𓈙]] Š S C 
-[[𓊃]] Z Ś ṣ ṡ ς σ Σ
+[[𓈙]] Š S C  
+[[𓊃]] Z Ś ṣ ṡ ς σ Σ  
 [[𓐠]] (late letter S against ambivalence) vs  
 [[𓆄]] ß s sh  
 [[𒋙]] ŠU2  
@@ -23,7 +23,7 @@ S | sign | meaning
 --|------|---------  
 SA	|	[[𒊓]] | sinews ⇔ Seile?  4/8?  
 SA2	|	[[𒁲]] | Sa:Stadt  
-SA6	|	[[𒊷]] |   
+SA6	|	[[𒊷]] |  
 SA11	|	[[𒋜]] | sa:she,her  
 SA12	|	[[𒊕]] | 首 shǒu shoulder/Schopf  
 SAG	|	[[𒊕]] | sag > talk 𒅗 DUG  
@@ -40,7 +40,7 @@ SAL4	|	[[𒋡]] | shekel / Kilo k
 SAMANX	|	[[𒂠𒁍𒂠𒉣𒂠𒌅]] | lol  
 SANGA2	|	[[𒊫]] |[sanct](𓋹) saĝa2 = [12x] priest  
 SAR	|	[[𒊬]]|[[shar]] 👑 [[𓈙]]𓏤𓈉 garden 𓋓  
-ṣe  | [[𒍢]]
+ṣe  | [[𒍢]]  
 SE2	|	[[𒍣]]|zieh ↑ 𒍣 ZIⁿ ZEⁿ 10 𒋧 SEⁿ  
 SE3	|	[[𒋧]] |10 SEⁿ ⇔ ŠEⁿ [[𒊺]]  
 SE12	|[[𒅊]]| IGI gunu  
@@ -90,7 +90,7 @@ SISKUR	|	[[𒀬]] | ⋍sacrifice 𒀫 AMAR × ŠE [[𒊺]] <<
 SU | sign | meaning  
 --|------|---------  
 šu | [[𒋗]] | 手 shǒu hand 𐀮 se 𒅆 ši  2. su,she,sein [[𒋙]]  
-SUr	|	[[𒋢]] | DER: [[leather]]  ṣú ZU ≈ ŚA ṣā 𒈫 za 𒍝
+SUr	|	[[𒋢]] | DER: [[leather]]  ṣú ZU ≈ ŚA ṣā 𒈫 za 𒍝  
 SU3	|	[[𒋤]] | serpent  
 SU4	|	[[𒋜]] | 𓂧 𓈙 𓂋 𓅟 red [[𒋗]]  
 SU6	|	[[𒅾]] | 𒅗 SU  
@@ -136,7 +136,7 @@ SUŠ2	|	[[𒉌]]
 
 
 IS3	| 𒀊  
-IS IŠ | 𒅖 | 
+IS IŠ | 𒅖 |  
 LATIN SMALL LETTER LONG S       ſ  
 
 see [[sh]]  [[su]]  

@@ -1,8 +1,8 @@
-# Peculiar
+# Peculiar  
 
 The peculiar P⇔K connection of PIE is well attested through the [[Indus]] association of  
 𓆣 𓐍𓊪𓂋𓂋 Käfer with the abstract letter kappa:  
-𜐳 𜐲 𜐶 𜐵 k vs 𜐻 p b beetle in [[Elamite]] :
+𜐳 𜐲 𜐶 𜐵 k vs 𜐻 p b beetle in [[Elamite]] :  
 𜛺 𜛾 𜦮 𜦭 𜦳 𜦴 ⇔ 𜐳 perfect continuum, supported by many side forms.  
 
 
@@ -10,7 +10,7 @@ PIE had a peculiar yet almost ubiquitous [[sound-change]] between
 
 K < q:=kʷ > P  
 
-TC 𐀤 QE quatro CE tetra
+TC 𐀤 QE quatro CE tetra  
 
 CP cinque penj [[5]]  
 [[𒄿]]  
@@ -31,7 +31,7 @@ QV quod > what OK
 𒆪𒌦𒉪 ku-un-nir	:  
 𒆪𒌦𒉪 •pu-un-nir փանջարա pʿanǰara پنجره panjere پنجره pencere ⇔ पिञ्जर piñjara fenster	 window  
 
-𐀂 [[peculiar]] ᵍᵠ / ᵠᵍ 
+𐀂 [[peculiar]] ᵍᵠ / ᵠᵍ  
 
 #confusion between K/P often lead to ø deletion  
 𒄿 "I"  
@@ -108,46 +108,46 @@ LU₅ 	𒈜 LIK λύκος lúkos
 𒀠 ᵍAL < CAL [[Keil]]  𒀠𒇻 ᶜal-lu kájlo “hoe”  
 
 
-Typical PIE [[peculiar]] qᵛ => f
-qırmısqa ≈ formaica  ( [[ant]] )
+Typical PIE [[peculiar]] qᵛ => f  
+qırmısqa ≈ formaica  ( [[ant]] )  
 
 
 
-𒊾 #šurpu šuruppû šurīpu [[peculiar]]
-𓐠 𓏤 𓂋 𓏤 𓏘 𓅱 𓇲 𓏤𓏤𓏤 | snow | sꜣrꜣq 𓐠𓂋𓏘 서리 seori •šaraq  𒊭𒆷𒄖 šalagu תלג שֶׁלֶג šéleḡ < תלג talag تلج
+𒊾 #šurpu šuruppû šurīpu [[peculiar]]  
+𓐠 𓏤 𓂋 𓏤 𓏘 𓅱 𓇲 𓏤𓏤𓏤 | snow | sꜣrꜣq 𓐠𓂋𓏘 서리 seori •šaraq  𒊭𒆷𒄖 šalagu תלג שֶׁלֶג šéleḡ < תלג talag تلج  
 
 
-𒍏𒆕 ≈ 𒄑𒆕 šukur spear ( [[peculiar]] 𒍏 Erz / 𒄑 wood )
+𒍏𒆕 ≈ 𒄑𒆕 šukur spear ( [[peculiar]] 𒍏 Erz / 𒄑 wood )  
 
-𒄯 ḪARᵒˢ χρέος chréos 𒄯𒊏 ḪAR-RA ᵏḫara qer قەرز qerz къарз qˣarz "debt" <> бурж burž [[peculiar]] 
-
-
-𒌒 ˢUP Schopf in 𒌒 siùbhlach ਸਾਫ਼ sāph < ਸਪੱਸ਼ਟ sapaśśaṭ ≈ speak "to enunciate" <> 𒊕 SAG sagh [[peculiar]]
-
-𓊖 𓏏 Ort <> 𓉐 𓂋 𓇋 𓇋 𓏏 𓉐 𓏥 port běrtyl [[part]] [[peculiar]]
+𒄯 ḪARᵒˢ χρέος chréos 𒄯𒊏 ḪAR-RA ᵏḫara qer قەرز qerz къарз qˣarz "debt" ⇔ бурж burž [[peculiar]]  
 
 
+𒌒 ˢUP Schopf in 𒌒 siùbhlach ਸਾਫ਼ sāph < ਸਪੱਸ਼ਟ sapaśśaṭ ≈ speak "to enunciate" ⇔ 𒊕 SAG sagh [[peculiar]]  
 
-𐘾 •shield ܣܟܪܐ sakkərā sekar سپر separ 𐭮𐭯𐭥 sparˢ ϣⲉⲃϣⲓ šebši 
-𐘾 •shield •se'kielde
-𐘾 •shield ខែល khael
-𐘾 •shield kalasag
+𓊖 𓏏 Ort ⇔ 𓉐 𓂋 𓇋 𓇋 𓏏 𓉐 𓏥 port běrtyl [[part]] [[peculiar]]  
 
 
-# gourd <> fruit
-𒆳𒁲𒈝	kur-di-lum	kurdilum	#kurdillu fruit tree			
-𓉐 𓂋 𓏏 𓍁 𓈓 gourd @ [[garden]] ≈ [[guard]] gate
-𓍁 𓂋 𓏏       gourd / fruit
-𓂧 𓏘 𓂋 𓏏 𓂷 ć'qurt d'qurt ≈ (the) gourd
 
-𐠡 po 
-𐠷 qa	𐠸 qe
-
-𐠊 ka < 𒾣 ka < 𐀏 ka < 𐘾 KA  <> 𒾥 ≈ 𐙛•SI 𐀯 si sword 𒾤 ≈ 𐃉 𐘢 PI pugnale 𓃀 𓎼 𓇓 𓅱 𓌑 dagger
+𐘾 •shield ܣܟܪܐ sakkərā sekar سپر separ 𐭮𐭯𐭥 sparˢ ϣⲉⲃϣⲓ šebši  
+𐘾 •shield •se'kielde  
+𐘾 •shield ខែល khael  
+𐘾 •shield kalasag  
 
 
-𜦾 𜧟 ≈ Kappa? see indus
+# gourd ⇔ fruit  
+𒆳𒁲𒈝	kur-di-lum	kurdilum	#kurdillu fruit tree  
+𓉐 𓂋 𓏏 𓍁 𓈓 gourd @ [[garden]] ≈ [[guard]] gate  
+𓍁 𓂋 𓏏       gourd / fruit  
+𓂧 𓏘 𓂋 𓏏 𓂷 ć'qurt d'qurt ≈ (the) gourd  
 
-𓅚 pewit / peewit (Kiebitz)
+𐠡 po  
+𐠷 qa	𐠸 qe  
 
-ᒉ	G8 𐤐 pē ᒋ H8 ᒉ̍ G16' vs 𑀔 KHA  E19   	P / Q
+𐠊 ka < 𒾣 ka < 𐀏 ka < 𐘾 KA  ⇔ 𒾥 ≈ 𐙛•SI 𐀯 si sword 𒾤 ≈ 𐃉 𐘢 PI pugnale 𓃀 𓎼 𓇓 𓅱 𓌑 dagger  
+
+
+𜦾 𜧟 ≈ Kappa? see indus  
+
+𓅚 pewit / peewit (Kiebitz)  
+
+ᒉ	G8 𐤐 pē ᒋ H8 ᒉ̍ G16' vs 𑀔 KHA  E19   	P / Q  

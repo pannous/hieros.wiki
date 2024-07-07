@@ -1,6 +1,6 @@
-# math [[Maat]] Ma'at 𓁦 Wahrheit
+# math [[Maat]] Ma'at 𓁦 Wahrheit  
 
-𐙁 MA 𓐒 𓋬
+𐙁 MA 𓐒 𓋬  
 
 ⇔ 𓍆 [[measure]] meter [𓌼](𓌼)   metric  
 
@@ -9,4 +9,4 @@
 [[𒈦]]𒈦 mašmaššu (magician) ⇔ [[math]] [[magic]] [[charm]]  
 
 
-𒌈 ᴴIB über in 𒌈𒋺 Übertrag 'over-take' remainder (math)
+𒌈 ᴴIB über in 𒌈𒋺 Übertrag 'over-take' remainder (math)  

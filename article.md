@@ -2,9 +2,9 @@ Explicit articles in the egyptian language are a late invention and are represen
 
 See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬  
 
-[[𓏏]] Berber article ifr/frhu ≈ froh  => tifrat die Freude
+[[𓏏]] Berber article ifr/frhu ≈ froh  => tifrat die Freude  
 
-[[𓍋]]
+[[𓍋]]  
 
 𒑰 dis/daš dies/das word divider  
 

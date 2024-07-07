@@ -1,6 +1,6 @@
 [𓉔](𓉔) [[𓉧]] [[𒆍]]  
 
-𐤇 [ḥaṣir](https://en.wikipedia.org/wiki/Proto-Sinaitic_script) mansion
+𐤇 [ḥaṣir](https://en.wikipedia.org/wiki/Proto-Sinaitic_script) mansion  
 
 [[𒂍]] [[口]] [[𓉐]] [[𓉪]] [[𓉫]] [[𓊀]]  [[𒄭]] huš  
 
@@ -16,7 +16,7 @@
 
 𒆜 KAS 𒆝 casa  𒆜𒆸 𒆜𒇥 "dwelling"    #šubtu₆  
 𒆜 KAS 𒆞 castra 𒆜𒆜𒆸𒆸  "encampment" #šubtu₇  
-𒆜 KAS <> 𒋢𒀊	kuš eš₃ 𓄚 tent, pavilion, shrine
+𒆜 KAS ⇔ 𒋢𒀊	kuš eš₃ 𓄚 tent, pavilion, shrine  
 
 [[cartouche]] vs horus name  
 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴉑 󴉒 󴉓  󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊  

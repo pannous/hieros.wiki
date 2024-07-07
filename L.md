@@ -1,16 +1,16 @@
 [𓏯](𓏯) λ not often (foreign?)  
-𓂃
+𓂃  
 
 Ր/ł/ƚ  
 
-𒐈 ≠ [[𐎍]] R ≈ L in hear™ 𒊮 ≈ 𒑊𒐈 ≈ Leib 𓄣 ♡  𒐺 ≈ 𒈜
+𒐈 ≠ [[𐎍]] R ≈ L in hear™ 𒊮 ≈ 𒑊𒐈 ≈ Leib 𓄣 ♡  𒐺 ≈ 𒈜  
 
-𒂖 ≈ 𒋙𒋰𒐈 EL 
+𒂖 ≈ 𒋙𒋰𒐈 EL  
 
 Other L's  
 
 [[𓌳]] ל lamed=goad(TR?)  
-[[𓍋]] ≈ [[𓍌]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç
+[[𓍋]] ≈ [[𓍌]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç  
 [[𓈖]] niL  ¬ ł/ƚ/Ր/r 0 nulla NO=LA EU/SEM  
 [[𓈖]] NiLa 0,ø [[𓂜]][[𓈖]] Null=La 𓌳𐤋לlL [[lys]]  
 [[𓂋]] Reis/Leis [[𓎫]]  
@@ -47,10 +47,10 @@ L [[𒁇]] [[𒇲]] [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]
  lú [[𒇽]] Leute  
  lu [[𒇻]] 🐑 Lamm  
 
-AL  [[𒀠]]
-EL  [[𒂖]]
-UL  [[𒌌]]
-IL [[𒅋]] IL > 𒅍 IL2
+AL  [[𒀠]]  
+EL  [[𒂖]]  
+UL  [[𒌌]]  
+IL [[𒅋]] IL > 𒅍 IL2  
 
 
 E | sign | meaning  
@@ -77,14 +77,14 @@ LE2	|	[[𒉌]] |
 LEM4	|	[[𒉈]] |  
 LI	|	[[𒇷]] |  
 LI2	|	[[𒉌]] |  
-LI9	|	[[𒉈]] | NE 
+LI9	|	[[𒉈]] | NE  
 LIB	|	[[𒈜]] |  
 LIBIR	|	[[𒅆𒂠]] |  
 LIBIŠ	|	[[𒀚]] |  
 LID	|	[[𒀖]] |  
 LID2	|	[[𒉌]] |  
-LIK | [[𒌨]]
-LIG | [[𒌨]]
+LIK | [[𒌨]]  
+LIG | [[𒌨]]  
 LIGIMA	|	[[𒅆𒌉𒌉]] |  
 LIL	|	[[𒇸]] |  
 LIL2	|	[[𒆤]] |  
@@ -104,36 +104,36 @@ LUL	|	[[𒈜]] |
 LUM	|	[[𒈝]] |  
 LUNGA3	|	[[𒋋]] |  
 
-𒌨 ḪUL / LIQ 
+𒌨 ḪUL / LIQ  
 
-UL:
-UL  [[𒌌]]
-ULU3  𒍇
-ULUŠIN3 𒀾𒀭
-UTUL5 𒁟
-UTUL10  𒀖𒇻
-ABUL  𒆍𒃲
-ABULA 𒆍𒃲
-BUL 𒇧
-BULUG 𒁑
-DUL 𒌋𒌆
-DUL3  𒊨
-DUL7  𒊕
-DULX  𒌨𒀀
-GUL 𒄢
-ḪUL 𒅆𒌨
-ḪUL2  𒄾
-ḪULU  𒅆𒌨
-ḪULUḪ 𒈛
-KUL 𒆰
-LUL 𒈜
-MUL 𒀯
-ŠUDUL2  𒌋𒌆
-ŠUL 𒂄
-TUKUL 𒆪
-UGULA 𒉺
+UL:  
+UL  [[𒌌]]  
+ULU3  𒍇  
+ULUŠIN3 𒀾𒀭  
+UTUL5 𒁟  
+UTUL10  𒀖𒇻  
+ABUL  𒆍𒃲  
+ABULA 𒆍𒃲  
+BUL 𒇧  
+BULUG 𒁑  
+DUL 𒌋𒌆  
+DUL3  𒊨  
+DUL7  𒊕  
+DULX  𒌨𒀀  
+GUL 𒄢  
+ḪUL 𒅆𒌨  
+ḪUL2  𒄾  
+ḪULU  𒅆𒌨  
+ḪULUḪ 𒈛  
+KUL 𒆰  
+LUL 𒈜  
+MUL 𒀯  
+ŠUDUL2  𒌋𒌆  
+ŠUL 𒂄  
+TUKUL 𒆪  
+UGULA 𒉺  
 
-𒅁 ≈ 𒁹𒀸𒁹𒁹 IB… hyper?
+𒅁 ≈ 𒁹𒀸𒁹𒁹 IB… hyper?  
 
 
 [[𓇺]] [[𓇹]] mound mouth [[𓂌]] [[𓂋]] many [[𓏠]] maisno [[𓂜]] mini  

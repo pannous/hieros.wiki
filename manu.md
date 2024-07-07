@@ -1,8 +1,8 @@
 𐀗 moⁿ PIE *mon-u- manu- 𔑿 mu 𔖻 mi [[4]] [[finger]]s  
 
-󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand 
+󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand  
 
-𐤉 mein ≈ I in 𐤔𐤋𐤉 syn-I / sillī "my"
+𐤉 mein ≈ I in 𐤔𐤋𐤉 syn-I / sillī "my"  
 
 𓂠 ma… ≈ 𓂟 manu manual 𐀔 ma 𐙁 ⇔ [[main]]  
 
@@ -51,7 +51,7 @@
 
 𒊘  urum3  "male" #zikaru  
 
-# ramānu OWN, [[SELF]] 𓆓 𓋴
+# ramānu OWN, [[SELF]] 𓆓 𓋴  
 𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑  
 ramānī 𒊏𒈠𒉌  
 ramānikunu 𒊏𒈠𒉌𒆪𒉡  
@@ -126,11 +126,11 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 
 ¿mā?	吗?   么? ㄠ? 幺? yāo ya? 1. mono 麽 mó 𒈨𒅕𒂵 merga 1. micro 𓂜 minute men.not ?  
 
-𓂧 𓏇 | harbor, harbour | مِينَاء ᵟmīnāʔ λιμήν limḗn λιμάνι limáni лиман liman lemon  𓏇  	נָמֵל namél
-𓂧 𓏇 | harbor, harbour | menedék reverse @ Hungarian
+𓂧 𓏇 | harbor, harbour | مِينَاء ᵟmīnāʔ λιμήν limḗn λιμάνι limáni лиман liman lemon  𓏇  	נָמֵל namél  
+𓂧 𓏇 | harbor, harbour | menedék reverse @ Hungarian  
 
-𓂝 𓈖 𓂝 𓃷 monkey ( 𓂝 manu) <> 
-𓂝 𓈖 𓂝 𓇋 𓇋 𓀁 | complain, complaint | mourn
-𓂝 𓈖 𓂧 𓅪 | few, scarcity, fewness, be diminished | minute / minimal @ manu
+𓂝 𓈖 𓂝 𓃷 monkey ( 𓂝 manu) ⇔  
+𓂝 𓈖 𓂝 𓇋 𓇋 𓀁 | complain, complaint | mourn  
+𓂝 𓈖 𓂧 𓅪 | few, scarcity, fewness, be diminished | minute / minimal @ manu  
 
-𓂝 𓈖 𓅂 𓈓 | myrrh | मुण्ड muṇḍ (𓂝:manu) पिण्ड piṇḍa  զմուռս zmuṙs مُرّ murr ...
+𓂝 𓈖 𓅂 𓈓 | myrrh | मुण्ड muṇḍ (𓂝:manu) पिण्ड piṇḍa  զմուռս zmuṙs مُرّ murr ...  

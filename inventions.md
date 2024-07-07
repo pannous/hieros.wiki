@@ -1,11 +1,11 @@
 [[archaic-inventions]] pre human inventions:  
-nests, beds, roofs, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils,  sponges, cups (leaves) , chisel, lever , spades… , [[axe]]s, medicine, [raft](boat) ?
+nests, beds, roofs, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils,  sponges, cups (leaves) , chisel, lever , spades… , [[axe]]s, medicine, [raft](boat) ?  
 
 [Timeline_of_historic_inventions@wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
 [paleolithic-inventions](paleolithic-inventions)  
 [neolithic-inventions](neolithic-inventions)  
-[[chalcolithic]] inventions ∞ 
-[[modern-inventions]] ∞² 
+[[chalcolithic]] inventions ∞  
+[[modern-inventions]] ∞²  
 Bronze Age on wikipedia is inprecise/outdated:  
 Arsenic bronzes started earlier and in Anatolia, Caucasus, the Balkans.  
 
@@ -13,9 +13,9 @@ Cold copper working was already part of the early European farmers before they r
 
 The dating of inventions is very tentative, a 'first' find might point to the general region, later broad adoption of an invention can be distant from its origin. Also there are often many stages of an invention, as becomes evident in the development of strings and ropes, which first occurred naturally and later were refined by thicker and thicker multi-plyed strings into proper cords. Interestingly hemp ropes reached China only 2800 BC!   A similar multi step development of clay vessels, fired clay and proper ceramics is much easier to trace because of the durability of clay objects.  
 
-Archaic inventions are those that predate mankind: Singing, poking and building can already be observed in other animals;
+Archaic inventions are those that predate mankind: Singing, poking and building can already be observed in other animals;  
 
-One of the most important invention of mankind: bow-and-arrow is archeologically hard to distinguish from other arrow techniques, such as pygmy blow arrows. Arrowheads first appeared 70k BP in South Africa, 48k BP Sri Lanka, and became global after the last glacial. 9000 BC well preserved Holmegaard [[bow]] in Denmark.
+One of the most important invention of mankind: bow-and-arrow is archeologically hard to distinguish from other arrow techniques, such as pygmy blow arrows. Arrowheads first appeared 70k BP in South Africa, 48k BP Sri Lanka, and became global after the last glacial. 9000 BC well preserved Holmegaard [[bow]] in Denmark.  
 
 
 Before the rise of the [Brotherhood of Copper Kings](home), the early farmers spread their culture, technology and inventions within well connected networks, here dubbed International Farming Society, sometimes the Megaliths.  
@@ -63,61 +63,61 @@ polished granite and alabaster jars before pottery
 There was considerable overlap between the development status as even today there are hunter gatherer societies.  
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
 
-* 800.000 ? Rafts using bamboo, logs or reeds see [[boat]]s
-* ~ 12,000 ya ? Dugout canoes require more advanced tools, like axes, adzes and chisels, initially made from flint 
-* ~ 10,000 BCE ![Petroglyph of boat near Caspian Sea](https://www.iro.umontreal.ca/~vaucher/History/Ships/Prehistoric_Craft/img/Gobustan_petroglyph_small.jpg)
-* ~ 9,500 BCE ? (cirumstancial evidence) Coracles use wicker baskets for the frame. 
-* In Europe leather (reindeer) hide is used to hunt swimming reindeer
-* ~ 8040 BC - 7510 BC  first proven boat! 3 meter wood ['Pesse' canoe](https://en.wikipedia.org/wiki/Pesse_canoe)
-* In North America, Indians developped the birchbark canoe
-* Kayak is a traditional boat made by stretching seal skins over a framework of light driftwood or whalebone and then coating it with whale fat.
-* 6,500 BCE, Northern Nigeria 8 meter [Dafuna canoe](https://en.wikipedia.org/wiki/Dufuna_canoe)
-* Skin boats using leather or bark over a wood frame
-* **wood planks** allowed the construction of large ships for war and commerce around 3,000 BCE. 
-* 5000 BC Oldest proven [Mediteranian vessels](https://www.smithsonianmag.com/smart-news/five-canoes-discovered-northwest-of-rome-are-oldest-boats-ever-found-in-the-mediterranean-180984014/)
+* 800.000 ? Rafts using bamboo, logs or reeds see [[boat]]s  
+* ⋍ 12,000 ya ? Dugout canoes require more advanced tools, like axes, adzes and chisels, initially made from flint  
+* ⋍ 10,000 BCE ![Petroglyph of boat near Caspian Sea](https://www.iro.umontreal.ca/⋍vaucher/History/Ships/Prehistoric_Craft/img/Gobustan_petroglyph_small.jpg)  
+* ⋍ 9,500 BCE ? (cirumstancial evidence) Coracles use wicker baskets for the frame.  
+* In Europe leather (reindeer) hide is used to hunt swimming reindeer  
+* ⋍ 8040 BC - 7510 BC  first proven boat! 3 meter wood ['Pesse' canoe](https://en.wikipedia.org/wiki/Pesse_canoe)  
+* In North America, Indians developped the birchbark canoe  
+* Kayak is a traditional boat made by stretching seal skins over a framework of light driftwood or whalebone and then coating it with whale fat.  
+* 6,500 BCE, Northern Nigeria 8 meter [Dafuna canoe](https://en.wikipedia.org/wiki/Dufuna_canoe)  
+* Skin boats using leather or bark over a wood frame  
+* **wood planks** allowed the construction of large ships for war and commerce around 3,000 BCE.  
+* 5000 BC Oldest proven [Mediteranian vessels](https://www.smithsonianmag.com/smart-news/five-canoes-discovered-northwest-of-rome-are-oldest-boats-ever-found-in-the-mediterranean-180984014/)  
 
 
-In the hierarchy of inventions, axes play an important role with many very different models developing over time
-𓈔 𓌎 𓍈 𓍇 𓍉 𓌏 𒂆 𒂇 𒀉
+In the hierarchy of inventions, axes play an important role with many very different models developing over time  
+𓈔 𓌎 𓍈 𓍇 𓍉 𓌏 𒂆 𒂇 𒀉  
 
-* ? Ka: tranchet axes ( Acheulean & Mesolithic )
-* ? Ka: **blunt polished axes** ( Neolithic )
+* ? Ka: tranchet axes ( Acheulean & Mesolithic )  
+* ? Ka: **blunt polished axes** ( Neolithic )  
 * ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
 
-Proto-Neolithic inventions:
-𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏
+Proto-Neolithic inventions:  
+𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏𓌏  
 
-Also see late [[paleolithic-inventions]]
+Also see late [[paleolithic-inventions]]  
 
-* ? Ka: log [[path]]ways (Europe pathways of half-logs )
+* ? Ka: log [[path]]ways (Europe pathways of half-logs )  
 * ? Ka: [[basket]]s  
-* ? Ka: herbal [[medicine]] is pre-human, surgery neolithic?
-* ? Ka: plant fiber strings and threads (bone needles?)
+* ? Ka: herbal [[medicine]] is pre-human, surgery neolithic?  
+* ? Ka: plant fiber strings and threads (bone needles?)  
 * ? Ka: care for the dead  
 * ? Ka: hunter-collectors built up stores for long-term food security  
-* ? Ka: clearing forests as hunting ground (deer love grass)
+* ? Ka: clearing forests as hunting ground (deer love grass)  
 * ? ka: kites, ditches, traps and fences?  
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
 * ? food preservation and conservation Drying, smoking, fermenting, salting, pickling, etc. , adding honey (for sugar)  
 * ? fire => hearth => oven brewery kiln furnace  
 * ? drained tent cities via shoveled ditch trenches => brick and pipe drainage  
-? bead shells perforated
+? bead shells perforated  
 
-* 25 ka: prehistoric **quern** 龙王产 Longwangchan !
-* 23 ka Ohalo II handled **flint sickles**, grain and fruit planting (13/100 species = half of 90,000 seeds)
-* 23 ka Ohalo II Bromus oat grass as **bait fodder**?  Rubus brambles preservation
-* 23 ka Ohalo II **basalt bowls** 
-* 23 ka Ohalo II , Ein Gev, Azariq and Mal'ta **huts** ([brushwood](https://en.wiktionary.org/wiki/brushwood), tamarisk, ivory) half below ground: base camp?
+* 25 ka: prehistoric **quern** 龙王产 Longwangchan !  
+* 23 ka Ohalo II handled **flint sickles**, grain and fruit planting (13/100 species = half of 90,000 seeds)  
+* 23 ka Ohalo II Bromus oat grass as **bait fodder**?  Rubus brambles preservation  
+* 23 ka Ohalo II **basalt bowls**  
+* 23 ka Ohalo II , Ein Gev, Azariq and Mal'ta **huts** ([brushwood](https://en.wiktionary.org/wiki/brushwood), tamarisk, ivory) half below ground: base camp?  
 * 22 ka stone **mortar and pestle** (Kerbaran culture levante) “intentional cultivation”  
-* 22 ka Karaneh 1000 **pierced shells** from Mediterranean and Red Seas ( 130 km and 270 km distance)
+* 22 ka Karaneh 1000 **pierced shells** from Mediterranean and Red Seas ( 130 km and 270 km distance)  
 either worn as necklaces, headdresses, sewn onto clothing or attached to other artifacts (put on burned hut)  
-* 16 ka **shaft straighteners**  (Çakmaktepe Khiamian culture)
-* 16 ka Wadi Hammeh 27 **circular stone buildings** 14m radius, pole support
+* 16 ka **shaft straighteners**  (Çakmaktepe Khiamian culture)  
+* 16 ka Wadi Hammeh 27 **circular stone buildings** 14m radius, pole support  
 * 14 ka Shubayqa Jordan **baked bread**  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 13 ka: dentistry in italy (bitumen fillings) ⇨ 7000 BC in Baluchistan drill  
 * 12 ka: Ein Gev tools for spinning **thread**  
-* 12 ka: **chert** arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)? usage as **awls** **drills** knives 
+* 12 ka: **chert** arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)? usage as **awls** **drills** knives  
 * 12-11 ka: **Agriculture** in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) [Karaca](https://en.wikipedia.org/wiki/Karaca_Da%C4%9F)  
 * 12–11 ka: **Domestication** of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
 * 11.5 ka houses were built on the ground level (before: half below ground)  
@@ -127,11 +127,11 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 11 ka: Constructed stone monument, **megaliths** – Göbekli Tepe, in Turkey  
 * 11 ka: vat-fulls of **porridge** and **stew**, made from grain coarsely ground and processed on an almost industrial scale ⇨ [gobekli](https://www.nature.com/articles/d41586-021-01681-w)  
 * 11 ka: gobekli 10,000 grinding stones and nearly 650 carved stone platters and vessels, up to 200 litres of liquid  
-* 10 ka: 90m²+80m²Terrazzo **concrete** lime mortar plaster at 850°C @ Taštepler & Kfar HaHoresh
-* 9700 BC Khiam worship of the Woman and the Bull
-* ? ka: Sultanian replaced Khiam microliths by **bifacial core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze).
-* 9000 BC: Polished **basalt axe** & [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing? [lentil](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Lentil) domestication
-* 9000 BC: wooden poled huts / **tepee** and [[boat]]s in Europe before settlers! Howick, Star Carr
+* 10 ka: 90m²+80m²Terrazzo **concrete** lime mortar plaster at 850°C @ Taštepler & Kfar HaHoresh  
+* 9700 BC Khiam worship of the Woman and the Bull  
+* ? ka: Sultanian replaced Khiam microliths by **bifacial core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze).  
+* 9000 BC: Polished **basalt axe** & [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing? [lentil](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Lentil) domestication  
+* 9000 BC: wooden poled huts / **tepee** and [[boat]]s in Europe before settlers! Howick, Star Carr  
 * 9000 BC: [White ware](https://en.wikipedia.org/wiki/White_Ware) burned lime **containers**  
 * 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
 * 9000 BC: **Square Houses**, explosive rapid growth of the use of cereals in near East  
@@ -147,11 +147,11 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 8000 BC: **Oversea** settlement of Mediteranian islands  
 * 8th millennium bark cloth Çatalhöyük bast fibers from oak => **barkcloth** Guangxi ⋍5900 BC => [[Austronesia]] 3000 BC  
 * 7900 BC: **deep sea fishing** (tuna), [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... see Whaling  
-* 7500 BC: stone walled water **well** Atlit Yam (-12 m < NN)
+* 7500 BC: stone walled water **well** Atlit Yam (-12 m < NN)  
 * 7500 BC: **planned** hunt & work camp : **trading outpost**(Umm Dabaghiya)  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding  
 * 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo)  
-* 7500 BC: child buried with a **cat** (Cyprus)
+* 7500 BC: child buried with a **cat** (Cyprus)  
 * 7000 BC: **Tanned leather** in the Indus Valley site of [[Mehrgarh]], Pakistan.  
 * 7000 BC: **Dental drill** in Mehrgarh, Pakistan.  
 * 7000 BC: **Alcohol fermentation** – specifically **mead**, in China  
@@ -192,21 +192,21 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 5000 BC: Seawall in Israel  
 * 5th millennium BC: Lacquer in China  
 * 5000–4500 BC: first preservation of old rowing **oars** in China!  
-* [[Ubaid]]
+* [[Ubaid]]  
 * 5000-4000 BC: two tier settlement **hierarchy** in [Ubaid culture](https://en.wikipedia.org/wiki/Ubaid_period)  
-* 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites 
+* 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites  
 * 4800 BC: **Sailing**! Kuwait, Ubaid 3  
 * 4800-4400 BC: **City Walls** to protect valuable oyster shell production in Dimini & Sesklo (founded 7500 BC!)  
 * 4700 BC **Irrigation** at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf  
 * 4500–3500 BC: **Lost-wax casting** in Israel or the Indus Valley  
 * 4400 BC: Fired **bricks** in China.  
-* 5-4th BC: **[[secondary products revolution]]**
+* 5-4th BC: **[[secondary products revolution]]**  
 * 4th BC: milk 𓌸𓂋𓏋, cheese, leather[𓄛](𓄛), 𓎛 ropes, 𓐛 lines, laces 𓎤, threads [[𓐩]], [𓋳](𓋳) textiles [[𓎙]] …  
-* 4th BC: **beasts of burden** :
-* 4th BC: animal-ard 𓍁 𓂋 𓏏 plowing with long irrigation furrows 
+* 4th BC: **beasts of burden** :  
+* 4th BC: animal-ard 𓍁 𓂋 𓏏 plowing with long irrigation furrows  
 * 4th BC: 4th millennium specialized regional production centers:  
-* 4th BC: woolworking => institutional sheep farming ( convertible husbandry )
-* 4th BC: wool => decline of flax freed land for the growth of cereals as well as sesame 
+* 4th BC: woolworking => institutional sheep farming ( convertible husbandry )  
+* 4th BC: wool => decline of flax freed land for the growth of cereals as well as sesame  
 ![](https://github.com/pannous/images/blob/db16ccf590ec33eaf127a5d0bff680a3ea024cc5/IMG_2759.jpg)  
 * 4000 BC?: [silver](https://en.wikipedia.org/wiki/Silver#History) Carpatho-Balkan zone, 3600BC [Tepe Sialk](https://en.wikipedia.org/wiki/Tepe_Sialk)  
 * 4000 BC artificial **harbor**, [Limantepe](https://en.wikipedia.org/wiki/Limantepe) Izmir, Anatolia  
@@ -215,29 +215,29 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 4000 BC: **Plumbing**. The earliest pipes were made of clay, and are found at the Temple of Bel at Nippur in Babylonia. Earthen pipes were later used in the Indus Valley c. 2700 BC for a city-scale urban drainage system, and more durable copper drainage pipes appeared in Egypt, by the time of the construction of the Pyramid of Sahure at Abusir, c.2400 BCE.  
 * 4000–3500 BC: **Wheel**: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture), reaching Harappa 3500 BC and China. Slow wheel tournette replaced by fast wheels after 3100 BC)  
 * 4000-3500 BC: specialized ropes from fibers of reed, palms, flax, grass, papyrus, leather, or hair (China 2800BC)  
-* [[Uruk]] widespread adoption of terracotta sickles
-* [[Uruk]] colonies, enclaves 𓄚 𓈖 𓏌 𓅱 𓉐 stations to control trade routes, often on high cliffs 
+* [[Uruk]] widespread adoption of terracotta sickles  
+* [[Uruk]] colonies, enclaves 𓄚 𓈖 𓏌 𓅱 𓉐 stations to control trade routes, often on high cliffs  
 * 3500-2500 BC: Wheeled **carts** replacing drawn **sledges**  
 * 3800-3500 BCE **ox-plough** Bubeneč, Czech Republic (replacing hoe [[𓌸]] and hand-ard 𓆱 𓏏 𓏤 rods) !  
-* 3800 BC: Domestication of the **onager** wild [[donkey]] as pack & drough animal
-* 3500 BC: Domestication of the **horse** as food, but riding only 2200 BC!
+* 3800 BC: Domestication of the **onager** wild [[donkey]] as pack & drough animal  
+* 3500 BC: Domestication of the **horse** as food, but riding only 2200 BC!  
 * 3500 BC: **Wine** as general anesthesia in Sumer, after millennia of usage as durable **juice**  
 * 3630 BC: **Silk** garments (sericulture) in China  
-* 3500 BC: **Ploughing** on a site in Bubeneč, Czech Republic
+* 3500 BC: **Ploughing** on a site in Bubeneč, Czech Republic  
 * 3500 BC: Very early Indus script signs in Pakistan http://news.bbc.co.uk/1/hi/sci/tech/334517.stm ⇔ King Scorpion  
 * 3500 BC: **Cylinder Seal** **emblem** in Uruk and Susa after stamp seals in the Halaf culture  
-* 3500 BC: three tier settlement **hierarchy** in [[Uruk]] culture vs two in [[Ubaid]] 4500 BC
+* 3500 BC: three tier settlement **hierarchy** in [[Uruk]] culture vs two in [[Ubaid]] 4500 BC  
 * 3400-3100 BC: **tattoos** in southern Europe, after [[Ubaid]] and likely Upper Paleolithic  
 * 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)  
 * 3000 BC: Internationally Standardized weights!  
-* 3rd BC: (donkey) caravans 
-* 3rd BC: dromedary domestication Arabia
+* 3rd BC: (donkey) caravans  
+* 3rd BC: dromedary domestication Arabia  
 * 2800 BC: copper [**mirror**](https://en.wikipedia.org/wiki/Keros-Syros_culture#/media/File:Frying_pan_080714.jpg) or earlier  
 * 2600 BC: Cotton was woven and dyed for clothing in Harappa (see 5000BC Cotton threads)  
 * 2600 BC: "fowl for fighting" Harappa  
-* 2200 BC: War [[chariot]] and **horse riding** (2ⁿᵈ domestication, big one, previously food)
-…
-[[modern-inventions]] ∞² 
+* 2200 BC: War [[chariot]] and **horse riding** (2ⁿᵈ domestication, big one, previously food)  
+…  
+[[modern-inventions]] ∞²  
 
 Standardized specialized [[professions]]  
 

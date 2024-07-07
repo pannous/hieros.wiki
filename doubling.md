@@ -1,4 +1,4 @@
-𒋰 dab₂ double
+𒋰 dab₂ double  
 
 Duplication of signs and letters very often have special orthographic meaning:  
 
@@ -85,7 +85,7 @@ See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 �
 
 𒈝𒋛𒊒 	ḫum'si-ru •kumā' 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 | shrew | ⇔ Hamster Tier ⇔ 鼠 tshr  щур ščur  
 
-# Luwian orthography
+# Luwian orthography  
 
 https://en.wikipedia.org/wiki/Luwian_language#Cuneiform_Luwian  
 
@@ -106,29 +106,29 @@ i-i-ti wāte waten "walk"
 
 𒁄𒁄 barullo brouhaha bruch brut "noise" 𒁄𒁄 boucan brüllen ⇔ bull  
 
-𓎡 𓎛 𓎡 𓎛 [[𓀗]] | old | 𒋼𒀀 kar² ghiero : gero γέρων
+𓎡 𓎛 𓎡 𓎛 [[𓀗]] | old | 𒋼𒀀 kar² ghiero : gero γέρων  
 
-𒄷𒄭;𒁁  mud;mud₂ 𒄷𒄭 dāmu "blood" reverse daMudama doubling
+𒄷𒄭;𒁁  mud;mud₂ 𒄷𒄭 dāmu "blood" reverse daMudama doubling  
 
-𒅲𒅲𒅅	mumun-ĝal₂	mumunĝal	manaaja ಮಾಂತ್ರಿಕ māntrika "exorcist"
+𒅲𒅲𒅅	mumun-ĝal₂	mumunĝal	manaaja ಮಾಂತ್ರಿಕ māntrika "exorcist"  
 
-𒁲𒁲 sa₂di sadug
+𒁲𒁲 sa₂di sadug  
 
-𓉔 𓃀 𓉔 𓃀 𓍁 | knead | 𒋃 silaĝ < دَلَكَ dalaka @ duo-leg 
+𓉔 𓃀 𓉔 𓃀 𓍁 | knead | 𒋃 silaĝ < دَلَكَ dalaka @ duo-leg  
 
 
-# dual r
-doubling has special orthographic provenance:
+# dual r  
+doubling has special orthographic provenance:  
 
-𓏏𓏏 Teti ≈ Tyréis
+𓏏𓏏 Teti ≈ Tyréis  
 
-𒊕𒊬𒊬	saĝ.mu₂mu₂ saĝmu®	shimmer shime to shine	
+𒊕𒊬𒊬	saĝ.mu₂mu₂ saĝmu®	shimmer shime to shine  
 
-𒌨𒌨 ᶱURᵇᶥ 𓊃 𓄿 𓃀 𓃤 siyārᵇ सियार "jackal" [[Tier]]
-𒌨𒌨 ʸUR.URᵃ יָרוֹרָא yārōrā [[jackal]]
-𒌨𒌨 ʸUR אִי
+𒌨𒌨 ᶱURᵇᶥ 𓊃 𓄿 𓃀 𓃤 siyārᵇ सियार "jackal" [[Tier]]  
+𒌨𒌨 ʸUR.URᵃ יָרוֹרָא yārōrā [[jackal]]  
+𒌨𒌨 ʸUR אִי  
 
-𒀀𒀀 a¬a [[𓂜]] [[𒀀]] a¬ אִי í corroded [[doubling]] symmetry
+𒀀𒀀 a¬a [[𓂜]] [[𒀀]] a¬ אִי í corroded [[doubling]] symmetry  
 
 
 ```  
@@ -140,7 +140,7 @@ doubling has special orthographic provenance:
 using full [[𓂋]] χοῖροn ⋍ corn  
 
 
-𓇋 𓐍 𓐍 𓅱 𓇶 | dusk | krēsla <> 𓐍 Kreis
+𓇋 𓐍 𓐍 𓅱 𓇶 | dusk | krēsla ⇔ 𓐍 Kreis  
 
 
-𐘥 KE ≈ ኮከብ kokäb 𓋴 𓃀 𓇼  كَوْكَب kawkab < 𐎋𐎁𐎋𐎁 kbkb kabkab 𒀮 𒀯 kakkabum
+𐘥 KE ≈ ኮከብ kokäb 𓋴 𓃀 𓇼  كَوْكَب kawkab < 𐎋𐎁𐎋𐎁 kbkb kabkab 𒀮 𒀯 kakkabum  
