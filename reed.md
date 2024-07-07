@@ -10,6 +10,8 @@
 
 𒊑 RI ⇔ 𒄀 GI  𓎛 𓆰 𓈖 [[cane]] ⇔ reed  
 
+𒊑 הRIᶴ חורש חֹרֶשׁ horesh "thicket"
+
 𒆠 KI ⋍ 𒆤 KID ⋍ 𒋢 KUŠ ⋍ 𒄀 GI  in  
 
 𒆠𒋢 	ki-su  

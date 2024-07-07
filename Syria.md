@@ -37,10 +37,10 @@ Qdš Kadesh (in Syria)
 𓊃 𓅭 𓄿 𓇋 𓇋 𓅱 𓂡 𓏥 | (pl.) guardians, wardens | Syriener ⇔ Sinner
 𓊑 𓏏 𓏤 | office, function | ⇔ curator / syri 
 𓋴 𓄞 𓂧 𓁻 𓉐 | window | شرجم šarjam чӳрече čüreče شرْجم šɘržɘm s… شُبَّاك šubbāk AR < tʰirez@syria? 
-𓌻 𓂋 𓍢 𓇋 𓏪 𓇋 𓈖 | Syrian warrior | Mauri / Tauri
 𓎡 𓆑 𓍘 𓅱 𓈉 | (locality) Crete ! |  Kaptara in Syrian texts of Mari
 𓏏 𓈖 𓏌 𓏲 𓌙 𓅯 𓈉 | Retenu (Syria) | DanUru~JorDAN Dark-land! ++++ ⇔ Turn und Taxis? … return?
 𓏏 𓉔 𓅱 𓂋 𓀀 | a Syrian warrior | TecHoner / ⇔ Tocharians Teschner
 𓐪 𓂧 𓏌 𓏏 𓏏 𓆭 | a conifer (from Syria) | 
+𓌻 𓂋 𓍢 𓇋 𓏪 𓇋 𓈖 | Syrian warrior | Mauri / Tauri
 𓅓 𓂝 𓂋 𓏤 𓇋 𓇋 𓈖 𓄿 𓌙 𓀀 | Syrian warrior | Mariners marines
 𓅖 𓂋 𓏤 𓇋𓇋 𓈖 𓄿 | Mariannu | Mariannar (charioteers) 'syrische' Krieger-Kaste +++

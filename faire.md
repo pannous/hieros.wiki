@@ -38,3 +38,5 @@ Ladin: vester [[IST]]
 𓋴 𓈖 𓃀 𓏜 sane.bar ⇔ wunderbar *-bēriz -bearing faire ⇔ -able, -ible  
 
 𒁷 ≈ 𒌋𒁇𒌋 bar ≈ [[faire]] ≈ 𒆕
+
+𐤐𐤏𐤋 pan [[faire]] pʿl "do"

@@ -83,3 +83,4 @@ bâtisseux builder
 𓊪 𓏏 𓎛 | “create” |potah ဖန်တီး hpanti 𒁀𒉡 ba-nu banu •bauen बनाना banānā បង្ក bɑngkɑɑ ဖန် hpan  
 𓊪 𓏏 𓎛 | “create” | آفریدن âfaridan בָּרָא bará  
 
+𐤐𐤋𐤔 Baunos plš architect @ palace

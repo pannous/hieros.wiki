@@ -12,4 +12,4 @@
 
 𒂍𒁽;𒂍𒆜;𒂍𒁽𒈨;𒂍𒁽𒂠;𒂍𒁽𒋫 port𒆜casa-calla 𒂍≈𓉔 [[road]] "path"-house  
 
-𔔀 pē 𐤐 פ 𐡐 ܦ ف pint "corner" @ [Sinaitic](https://en.wikipedia.org/wiki/Proto-Sinaitic_script)  𔔀 [path](Anatolian) 𓃀 𓏲 𓊋 bow bend 
+𔔀 pē 𐤐 פ 𐡐 ܦ ف pint "corner" @ [Sinaitic](https://en.wikipedia.org/wiki/Proto-Sinaitic_script) / [[Anatolian]] 𓃀 𓏲 𓊋 bow bend 

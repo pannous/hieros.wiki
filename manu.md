@@ -2,6 +2,8 @@
 
 󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand 
 
+𐤉 mein ≈ I in 𐤔𐤋𐤉 syn-I / sillī "my"
+
 𓂠 ma… ≈ 𓂟 manu manual 𐀔 ma 𐙁 ⇔ [[main]]  
 
 𓂠 ⋍ 𓅓 M :  

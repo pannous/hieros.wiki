@@ -499,7 +499,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 
 # S	𜐰	𜒚	𜎒	𜏼	  𜑭
 𜑶 ša 𐨭	SHA @ Kharoshthi
-𜑶 šaʳ ה ḥaṣir 𐤇 ה𓉔 "courtyard, mat" Ⲏⲟⲩ 
+𜑶 šaʳ ה ḥaṣir 𐤇 ה 𓉔 "courtyard, mat" Ⲏⲟⲩ 
 𜐰 𜒑 si 𔖢 su super 𜒦? spear spitze 𓋴 𓊪 𓂧 𓏏 𓇮 “spitz” 𓏙 ⇔ zu 𜐈 𜒨 𜐮 𜐯 𜐰  
 𜐰𜎼𜑐 siah ich sah "I saw"  
 𜒚 sa ≈ 𔒂 sar = horn ⇔ 𓇮 𜐰  

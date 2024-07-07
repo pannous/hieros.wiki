@@ -1,6 +1,6 @@
 # Byblos
 
-𒁺𒆷 GUB.LA #Gubla גבל  𐤂𐤁𐤋 GBL Gebal جُبَيْل Jubayl
+𒁺𒆷 GUB.LA #Gubla גבל  𐤂𐤁𐤋 GBL Gebail جُبَيْل Jubayl [[𐤋]] NL
 
 #Gubla < Gubna > Givna
 
@@ -73,7 +73,7 @@ Hathor <> 𓋏 Bat <> Balat B‘LT
 
 T 𐘀 + ⭡ 𐘄 𐘂 士 𐤎 ꔠ X 𐋄 ⨳ 𐠀 ⵋ 𐩡 ᖌ ᒋ 𐤓 𓇋 ᒉ ੧̍ ੧ ㇁̵ » ⴷ ⩕ ◹ 𓂝 󴟙 ᔪ ᔪ̅ ट さ S 𝈿 ᨓ 󲁾 𝖶 y Y̵ ⴤ̱ 𐀛 𓄱 𓄱̲ ⱹ 𓇑 𐨖 𐋆 ᖷ 𐙸 ౻ 𐤊 𑀲 ユ 2 𐋃 𜎋 󴇱 𑀩 ⧄ 𓉔 П ꕼ 𐙎 𑀪 𐊿 𐂸 󴋝 𜏃 ⴵ ⨺ ⨻ ▽̌ 󴨵 Ո Ո̍ Ո̵ 󲅬     Ո·Y 𐊫 O̅ 𔗓 𔐙 𐙿 𓍲 𐚌 𐚃 ᪲󴣇 𓍴 𐊾̊ 𐀵̊ 𔖡 𐀸 𓆓 𓅐 …
 
-See byblos.tsv :
+See [byblos.tsv](https://github.com/pannous/hieros/blob/master/abc/byblos.tsv) :
 ≈	NR	#	Compare	Tentative Phonetics
 T	E15	18	???	t?
 𐘀	H7	1+5	⟝ H6 𓂧 <> 𐘇 A	d

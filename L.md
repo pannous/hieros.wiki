@@ -9,6 +9,7 @@
 
 Other L's  
 
+[[𓌳]] ל lamed=goad(TR?)  
 [[𓍋]] ≈ [[𓍌]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç
 [[𓈖]] niL  ¬ ł/ƚ/Ր/r 0 nulla NO=LA EU/SEM  
 [[𓈖]] NiLa 0,ø [[𓂜]][[𓈖]] Null=La 𓌳𐤋לlL [[lys]]  
@@ -16,7 +17,6 @@ Other L's
 [[𓂋]] Reuse/weir/creel [[𓎫]]  
 [[𓏸]] líng [[𓋪]] 〇 ring  
 [[𓇷]] lune [[𓇸]] moon  
-[[𓌳]] ל lamed=goad(TR?)  
 [[𓃭]] leo (as in cleopathra)  
 [[𓂅]] Locke  
 [[𓍢]] [[𓏲]] lunte land vs  
