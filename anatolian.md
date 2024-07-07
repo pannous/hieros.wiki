@@ -123,7 +123,7 @@ Luwian was probably spoken over a larger geographic region than Hittite.[1] Also
 𔓱 ia ⋍ 𔓱 ĩ ü  𔖬 ia (sic) 𐀁 e 𐘡 E  
 𔕑 ia ⋍ •false a¬ 𔕶 𔕵 = 𓂜 ⇔ 𔓱 𔓯 𔓰 a¬…  
 𔕑 ia ⋍ •fluss Aue water ob river 𓈘 𓈐 ⇔ 𔒪 𔓵 ní nau 𓈖 𔓴 𔓳 𔕐 ⇔  𔑜 Bach / fluss …  
-𔕑 ia ⋍ #VIA 𔓾 𔔀 sa₆ street 𔓿 road 𔗅  
+𔕑 ia ⋍ #VIA 𔓾 𔔀 sa₆ street 𔓿 road 𔗅 [[path]]
 𔕑 ia ⋍ •id ⲁⲧ anti  
 𔕑 ia ⋍ •ÍD 𒀀𒇉 ÍD iter 𓇋𓏏𓂋𓈘 water  river hapat  
 𔕑 ia ⇔ 𔓵 ní 𔓴 𔒪 𓈖 nau 𔕶 𔕵 negation ☑  
@@ -1446,3 +1446,5 @@ A noteworthy phonological development in Luwian is rhotacism; in some cases, d, 
 𔖣 (U+145A3): This sign represents a quote marker in the Anatolian Hieroglyphs script. It is often used to indicate quoted speech or text.  
 
 𔓝 (U+143DD): This sign represents a name marker in the Anatolian Hieroglyphs script. It is used to mark names or titles of individuals.  
+
+𔔀 pē 𐤐 פ 𐡐 ܦ ف pint "corner" @ [Sinaitic](https://en.wikipedia.org/wiki/Proto-Sinaitic_script)  𔔀 [path](Anatolian) 𓃀 𓏲 𓊋 bow bend 

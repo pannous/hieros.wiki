@@ -1,5 +1,7 @@
 𓌴 𓁹 𓄿 𓄿  [[mir]] mvoyer  
 
+𓋴 𓃀 𓇼 | scolars | scopists σκόπος skópos “seeing” [[sophie]] > see
+
 [[𒅆]] IGI / 𒅆 ŠI 𒆠𒆥  ki kiĝ₂ •kuck "seek" "look" L'IGI  #še'û 
 
 𒅆𒍣 SI ligature see  

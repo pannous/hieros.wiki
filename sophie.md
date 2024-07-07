@@ -1,6 +1,9 @@
 # sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf
 
-𓋴 𓃀 𓇼 𓏤 | [[sophie]] doctrine, teaching | ⲥⲁⲃⲟ ⲥⲃⲱ [[𒇴]] ešēbu uššubu ⇔ [[𒍪]] zu  
+𓋴 𓃀 𓇼 𓏤 | sophie, doctrine, teaching | ⲥⲁⲃⲟ ⲥⲃⲱ [[𒇴]] ešēbu uššubu ⇔ [[𒍪]] zu  
+
+sophie < scopia [[𓋴]] SC 
+
 
 σοφῐ́η sophíē Ionic  
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  
@@ -13,6 +16,7 @@
 
 𓋴 𓃀 𓇼 𓏤 | surveying instrument | spectroskope 𓁹 observe @ observatory  
 𓋴 𓃀 𓇼 𓏤 | scolars | סוֹפֵר sōp̄ēr 𐎒𐎔𐎗 spr /sāpiru/ [[scribe]] Schreiber סוֹפֵר sōp̄ēr philosopher sapiens  
+𓋴 𓃀 𓇼 | scolars | scopists σκόπος skópos “seeing”
 𓋴 𓃀 𓇼 | scolars | spectators  
 𓋴 𓃀 𓇼 | scolars | specialist  
 𓋴 𓃀 𓇼 | scolars | sophists [[sophie]] ⇔  

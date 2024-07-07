@@ -112,7 +112,7 @@ z 	𜒣	|𜏥	za|𜐇	ze|𜐎𜐌	ci|𜎄 	zo|𜑇	zu|
 𜏞 "proper" variants missing 𜏠 𜏡 𜏢 𜏣 OK, just uncommon representative of known cluster  
 𜓚 with stroke ≈ 𜐛𜒷 variant missing in font 𒈮  
 𜓟 ≈ 𜏪 ≈ __ Lamda 𜏔 la'medina  
-𜎑 ≈ 𜎎 missiunprecise?  
+𜎑 ≈ 𜎎 missig / unprecise?  
 
 # Added
 (not part of unicode, only private in [[font]])  
@@ -445,7 +445,8 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜏠 medin marina 𓈗  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜓟 La'medaⁿ ⇔ 𜒅 Nagar  
 𜏩 medina 𜓟𜏩 𜓕 lamda < 𜒋 ramda 𒇻  
-𜎎 moʳ 𓈗 [[mar]] 𜎎@east 𜎐@west 𜎑≈𜎎 (missiunprecise)?  
+𜎎 moʳ 𓈗 [[mar]] 𜎎@east 𜎐@west 𜎑≈𜎎 (missing/unprecise)?  
+𜎎 mo ⧚ 󴃁 maym  @ Sinaitic see [[Byblos]]
 𜏔 mesh mašu 𒈦𒋗 [[basket]] 𓄟 𓋴 𓋴 𓋳 𓄛  
 𜎅 me OLD READING man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES (vs 𜎅 t³ 𓏛 𓏥  )  
 
@@ -496,7 +497,9 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎢 𜎣 𐀳 te® ⇔ [[ter]]… three [[3]]  
 
 
-# S	𜐰	𜒚	𜎒	𜏼	𜑶?  𜑭
+# S	𜐰	𜒚	𜎒	𜏼	  𜑭
+𜑶 ša 𐨭	SHA @ Kharoshthi
+𜑶 šaʳ ה ḥaṣir 𐤇 ה𓉔 "courtyard, mat" Ⲏⲟⲩ 
 𜐰 𜒑 si 𔖢 su super 𜒦? spear spitze 𓋴 𓊪 𓂧 𓏏 𓇮 “spitz” 𓏙 ⇔ zu 𜐈 𜒨 𜐮 𜐯 𜐰  
 𜐰𜎼𜑐 siah ich sah "I saw"  
 𜒚 sa ≈ 𔒂 sar = horn ⇔ 𓇮 𜐰  
@@ -1295,7 +1298,8 @@ The best evidence for early Mesopotamian constellations and star names still rem
 𒌗 ≈ 𒎕 PIR is similar to late forms of the sun sign:  
 𒌓 ≈ 𒑊𒁹 para päivä (sun)  
 
-𒎕 PIR, essence of "moon" ☾ ☽ see 𜑾 𜑿	 𜑹	pa po 🌗 🌓 also see perihel perifery [[π]]  
+𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾  
+𒎕 PIR, essence of "moon" ☾ ☽ see 𜑾 𜑿	 𜑹	pa po 🌗 🌓 also see perihel perifery [[π]]resh 𐩧 resh @ old arabic arabian vs 𐤓 [[raš]] 𜑽 𜑾 𜑿 𜑻 
 
 𒉿𒂖 pi-el piel "year" 𒊩+ mun+si ≈ 𒋜 su₄ sun + moon  
 𒁁𒌌		bel; ; be-ul Baal  

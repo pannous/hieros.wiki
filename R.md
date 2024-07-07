@@ -1,6 +1,7 @@
 𒊑  
 𓂋 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 re/ri/ir in Elamite  
 𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾  
+𐩧 resh @ old arabic arabian vs 𐤓 [[raš]] 𜑽 𜑾 𜑿 𜑻 
 ⵔ R @ Berber  
 𓇳 RA REЯ  
 𔖱 𔖲 r  

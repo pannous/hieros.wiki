@@ -149,3 +149,5 @@ qırmısqa ≈ formaica  ( [[ant]] )
 𜦾 𜧟 ≈ Kappa? see indus
 
 𓅚 pewit / peewit (Kiebitz)
+
+ᒉ	G8 𐤐 pē ᒋ H8 ᒉ̍ G16' vs 𑀔 KHA  E19   	P / Q

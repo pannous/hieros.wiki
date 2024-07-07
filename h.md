@@ -1,4 +1,4 @@
-𓉔 ḫ ה ƕ ḥ h₁ h₂ h₃ Ḫ =: KH 
+𓉔 ḫ ה ƕ ḥ h₁ h₂ h₃ Ḫ =: KH 𐨱 HA
 [[𓉔]] hut house heim hall  
 [𓎛](𓎛) Ḫ ḫ ḥ  
 [[𒄩]] ᴿḪa > 

@@ -142,7 +142,6 @@ todo : merge with [[Tech]]
 Hausa: masā̀ƙī m
 Arabic: نَسَّاج m (nassāj), نَسَّاجَة f (nassāja)
 
-
 Sanskrit: तंतुवाय (taṃtuvāya), कोलिक (sa) m (kolika)
 Khmer: ជាងតម្បាញ (chéangtâmbanh)
 
@@ -150,3 +149,5 @@ Hindi: जुलाहा (hi) m (julāhā), बुनकर (hi) m (bunkar)
 Assamese: তাঁতী (tãti), শিপিনী f (xipini), তাঁতিনী f (tãtini), বোৱনী f (büni), জোলা (züla)
 
 𓐎 𓏏 𓅱 𓍱 |   mummywrapping | 𓏏 𓅱 𓍱 Tuch ?
+
+𓎛 Tuch textile in 𓎛 𓃀 𓋴 𓋳 پارچه ה pârče ⇔ parchment pergament περγαμηνή

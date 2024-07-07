@@ -1,6 +1,6 @@
 𐀗 moⁿ PIE *mon-u- manu- 𔑿 mu 𔖻 mi [[4]] [[finger]]s  
 
-󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]]  
+󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand 
 
 𓂠 ma… ≈ 𓂟 manu manual 𐀔 ma 𐙁 ⇔ [[main]]  
 

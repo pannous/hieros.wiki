@@ -39,6 +39,16 @@ Posener (1969) concluded on the basis of palaeographical features of Hieratic th
 
 Dunand contributed two key notions which have served as the basis for a number of later analyses concerning the Byblos script. On the one hand, the fact that the script had been elaborated under the di- rect influence of Egyptian hieroglyphs and Hieratic signs; on the other hand, the fact that the system of the Byblos script could have been the source of Phoenician alphabetic signs (Dunand 1945, 130-131).
 
+# Decipherment
+undeciphered, but some segments are likely:
+
+⧄Y̵ᔪ̅+ 𐩡𐩡𐩡𐩡𐩡𐩡𐩡 bišnat 7  "In they year 7"
+Supported also by 
+b ⧄ ≈ 𓊪 / 𓉔 beith …
+š Y̵ ≈ 𐘞 SA Linear-A 𓉽
+n ᔪ̅ ≈ 𝈿 𐩬 nun ነ ≈ 𓌳 [[new]] 
+t + ≈ ተ TA  𐨠	THA	taw
+
 # The Alphabet
 
 Holmstedt, in Early Alphabet, argues that the same powers that invented the Byblos Syllabary also invented the "Byblian Alphabet" which spread to its trading outposts in Egypt:
@@ -84,7 +94,7 @@ X	H1	10	𓏴 𐘧 𔕂𔘿𔕜𔗃𔕔𔕛𔕝 󴛰 󴝕 󴛱 󴛲 󴛳  	Jʳ
 𐤓	A16	15	𓁶 ≈ 𓂉 raš ≠  𓁶 𓊪 top 𐤁	r
 𓇋	I4	1	see B8	ƒj
 ᒉ	G8	36!	see H8 vs E19	s/P?
-੧̍	G16	2		wn?
+੧̍	G16	2	ᒉ̍	wn?
 ੧	E20	3		wr?
 ㇁̵	I3	1	㇁̷⺨㇁ <> 𐤁 𐋆 ? <> A14 𐚋•DO 𐙽•JO	do?
 »	H5	4	>>  𓐑 𐊾 	 
@@ -193,6 +203,13 @@ astonishingly many signs are part of GREEK INSTRUMENTAL NOTATION
 
 
 0x1AB2   ᪲󴣇   COMBINING INFINITY
+𐙪 𐋁
+
+🜄 ▽ ▿
+▽̌
+𐀴
+0x0306	774	COMBINING BREVE	̆
+0x030C	780	COMBINING CARON	̌
 
 0x030D	781	COMBINING VERTICAL LINE ABOVE	̍
 
@@ -201,6 +218,9 @@ astonishingly many signs are part of GREEK INSTRUMENTAL NOTATION
 0x0332	818	COMBINING LOW LINE BELOW	̲ underline
 0x0335	821	COMBINING SHORT STROKE OVERLAY	̵ 	strikethrough 
 0x0336	822	COMBINING LONG STROKE OVERLAY	𓍲̶ 	strikethrough 
+0x030A	778	COMBINING RING ABOVE	̊
+
+
 
 Y
 

@@ -51,7 +51,7 @@ i|𑀯|𓎗|v|viᵈ #wD
 j|𑀬|?|y| ⚓ 𓋹 ?
 K|𑀓|𓊖|K| KUR [[𒉽]] 𐀏 KA 𐊨 Q 𑁣 керла 𓐍
 L|𑀮|𓏯|l|𓃭<> h:𑀳 <> ḷ:𑀴
-ⲙ|𑀫|𓅓|m|م 𐀔 ma 𓅓
+ⲙ|𑀫|𓅓|m|م 𐀔 ma 𓅓 𒄷
 נ|𑀗|𓈖|ṅ|n
 n|𑀡|𐦊|n|נג 工	 gōng 𐀙 na
 ñ|𑀜|𓆳|ñ|נג anno ?  year
@@ -60,7 +60,7 @@ p|𑀩|𓊪|b|bhoi pho
 π|𑀪|𓉐|bh|port
 Q|𑀓|𓊖|K| 𐊨 Q [[𒉽]] KUR 𐀏 KA 𑁣 керла 𓐍
 Q|𑀙|𓐍|ch|𐤒 𓁷 qōp qoph? φ	 
-r|𑀭𑀸|𓎫|𑀭|rhein 𓂋𓂝𓄿𓈖 <> l
+r|𑀭𑀸|𓎫|𑀭|rhein 𓂋𓂝𓄿𓈖 <> lam 𐩡
 ∑|𑀰|𓇶|ś|sarah samaš sh sch 𑀰 𐊰 carian S ∑ ש 𓈉 𐀯	si 𐙛 si 𐙙 𐙦 𐘫 chien? 
 θ|𑀞|𓇳|ṭh|sarah 𓇶 > solar disc ☼ ס σ 
 Θ|𑀣|𓇳|th|sarah 𓇶 > solar disc ☼ ס σ 
