@@ -25,6 +25,8 @@ and [[peace]] shall de[[part]] from [[Byblos]]
 # Byblos Syllabary 18th BC
 No unicode proposal yet
 
+Seemingly combining and extracting the best of Egyptian and Near East traditions.
+
 https://en.wikipedia.org/wiki/Byblos_syllabary
 
 known from ten inscriptions in Byblos, also 4 in Egypt, Italy, and Megiddo 
@@ -69,8 +71,7 @@ After first Intermediate, when Levante gained new trading partners?
 Hathor <> 𓋏 Bat <> Balat B‘LT 
 "The Semites writing these [[Alphabet]] texts (on a sphinx) appear to equate Hathor with their goddess, Ba‘alat."  “the Lady of Byblos”
 
-
-T 𐘀 + † ⭡ 𐘄 𐘂 士 𐤎 ꔠ X 𐋄 ⨳ ⵋ 𐠀 ↿ ᖌ ᒋ 𐤓 𓇋 ᒉ ੧̍ ੧ ㇁̵ » ⴷ ⩕ ◹ 𓂝 󴟙 ᔪ ᔪ̅ ट さ S ⚡︎⚡︎ 𝖶 ᨓ ⌇ y 𝚈 Y̵ 𓄱̲ ⱹ 𓇑 Y̵ 𐀛 𓄱 𐀴·u 𐤉 ᖷ ౻ 𐤊 ユ ん 2 𐋃 𐘽 𔔖 𑀩 ⧄ 𓉔 П ꕼ 𐙎 𐊿 𐂸 𔔒 𜏃 ⴵ 🜁 ⨻ 𜐮 󴨵 Ո Ո̍ Ո̵ 𔗽 Ո·Y 𐊫 O̅ 𔖚 𓁹 𓍱 𓍲 󴣇̍ 𓇟 ᪲󴣇 𓍴 𓍲·Λ 𓍲·Λ·_ 𓍲̶ ̊·𐘄 𐀸 𓆓 𓅐 …
+T 𐘀 + ⭡ 𐘄 𐘂 士 𐤎 ꔠ X 𐋄 ⨳ 𐠀 ⵋ 𐩡 ᖌ ᒋ 𐤓 𓇋 ᒉ ੧̍ ੧ ㇁̵ » ⴷ ⩕ ◹ 𓂝 󴟙 ᔪ ᔪ̅ ट さ S 𝈿 ᨓ 󲁾 𝖶 y Y̵ ⴤ̱ 𐀛 𓄱 𓄱̲ ⱹ 𓇑 𐨖 𐋆 ᖷ 𐙸 ౻ 𐤊 𑀲 ユ 2 𐋃 𜎋 󴇱 𑀩 ⧄ 𓉔 П ꕼ 𐙎 𑀪 𐊿 𐂸 󴋝 𜏃 ⴵ ⨺ ⨻ ▽̌ 󴨵 Ո Ո̍ Ո̵ 󲅬     Ո·Y 𐊫 O̅ 𔗓 𔐙 𐙿 𓍲 𐚌 𐚃 ᪲󴣇 𓍴 𐊾̊ 𐀵̊ 𔖡 𐀸 𓆓 𓅐 …
 
 See byblos.tsv :
 ≈	NR	#	Compare	Tentative Phonetics

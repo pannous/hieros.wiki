@@ -4,6 +4,8 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 [[𓏏]] Berber article ifr/frhu ≈ froh  => tifrat die Freude
 
+[[𓍋]]
+
 𒑰 dis/daš dies/das word divider  
 
 𒀀 dur5; duru5 duru₅ dur₅ der δε (el) (de), δεν (el) (den) , 'a' article  
