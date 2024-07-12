@@ -12,6 +12,8 @@ END! used at the end of a list to indicate the last item
 ![](https://user-images.githubusercontent.com/516118/114433073-adb13f80-9bc1-11eb-9a64-9681a2fadf03.png)  
 𒌑 U ú vs [[aug]] [[𒅇]] u. & आणि āṇi and  
 
+[[𓂢]] [[𒌑]] Ú #ammatum "Elle" #KÙŠ
+
 # auch 𐌰𐌿𐌺
 𒀝 AK 𒀀𒀝;𐎹𒀝;𒄿𒀝;𒀀𒀀𒀝  ayak; a-ak; ya-ak 𐌰𐌿𐌺 auk auch ye'ek	 "and" @ Elamite  
 𒅇 •ak •auch 𐌰𐌿𐌺 •Eck  

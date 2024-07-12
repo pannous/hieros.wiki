@@ -1,4 +1,6 @@
-"Taucher" "diver" doveʳ 
+𒁲 ☮ 🕊	 𐇯 	 PHAISTOS
+
+"Taucher" "diver" doveʳ <> salam peace
 
 𒌅𒆸𒄷 			tu-gur₄ mušen tugur dúgva "dove"
 𒌅𒋽𒄷 		tu-gur₈ mušen

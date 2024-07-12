@@ -11,6 +11,8 @@
 𒉺𒉌 pa-ni upon prono promo premi- front
 𒉺𒉡 	pa-nu first  
 
+𒅆 igi… gegen… facing…  𒅆 𒍪 igi zu "against you; in front of you" #pānum
+
 𒊕𒆠 pūtum “forehead; front” bu.rᵒⁿ 𓃀𓍢𓇩𓂋𓏛𓏥  
 
 𓄂 𓏏 𓏤 [[head]] határ / front < [[panther]] pronto  > [[proto]] > panter 𓃮 pard  

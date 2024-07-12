@@ -1,4 +1,4 @@
-# howl  
+# howl
 
 [[cry]] > call > howl  
 
@@ -25,3 +25,5 @@ kū 哭 < 吅犬 口 koǔ 犬 quǎn 𓍿𓊃𓅓[[𓃡]] czyιm
 唱   chang4  CHANT [[SING]]  call    chàng:唱:⿰口昌 koǔ chāng  
 
 ≠ how ≠ who ϩⲟϥ 𓆑  
+
+𓎡 𓇋 𓇋 𓃷  ka'i Guaraní 猴 kâu > 猴 hóu [[howl]] [[call]] [[cry]]

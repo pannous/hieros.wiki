@@ -214,3 +214,36 @@ Köner "He, king"
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | need @ Uralic  呢啲 nīdī neīdī ēnei jene
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämät @ Uralic
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämliche nazur : na'ur : nar nieser vs dieser?
+
+
+# [[Akkadian]]
+Selbständiges Personalpronomen
+Singular Nom. Gen./Akk. Dat. Plural Nom. Gen./Akk. Dat
+1. P. c. anāku jâti jâšim nīnu niāti niāšim
+2. P. m. attā kâti (kâta) kâšim attunu kunūti kunūšim
+2. P. f. attī kâti kâšim attina kināti kināšim
+3. P. m. šū šuāti šuāšim šunu šunūti šunūšim
+3. P. f. šī šuāti (šiāti) šuāšim (šiāšim) šina šināti šināšim
+
+Personalpronomen in Keilschrift
+Sg. Nom. Gen./Akk. Dat. | Pl. Nom. Gen./Akk. Dat.
+1. P. c. 𒀀𒈾 𒆪, 𒅀𒋾, 𒅀𒅆 | 𒅎 𒉌𒉡 𒉌𒀀𒋾 𒉌𒀀𒅆𒅎
+2. P. m. 𒀜𒋫 𒅗𒋾, 𒅗𒀀 𒋾 𒅗 𒅆𒅎 | 𒀜𒌅𒉡 𒆪𒉡𒋾 𒆪𒉡𒅆𒅎
+2. P. f. 𒀜𒋾 𒅗𒋾, 𒅗𒀀 𒋾 𒅗𒅆𒅎 | 𒀜𒋾𒈾 𒆠𒈾𒋾 𒆠𒈾𒅆𒅎
+3. P. m. 𒋗𒌑 𒋗𒀀 𒋾 𒋗𒀀𒅆𒅎 𒋗𒉡 𒋗𒉡𒋾 𒋗𒉡𒅆𒅎
+3. P. f. 𒅆𒄿 𒋗𒀀 𒋾 𒋗𒀀𒅆𒅎, 𒅆 𒀀𒅆𒅎 𒅆𒈾 𒅆𒈾𒋾 𒅆𒈾𒅆𒅎
+
+Suffigiertes Personalpronomen (Possessivpronomen, Dat.- und Akkusativpronomen)
+Gen. = Poss. Akk. Dat. Gen.= Poss. Akk. Dat. Singular Plural
+1. c. -ī, -ja -ni -am, -m, -nim 1. c. -ni -niāti -niāšim
+2. m. -ka -ka -kum 2. m. -kunu -kunūti -kunūšim
+2. f. -ki -ki -kim 2. f. -kina -kināti -kināšim
+3. m. -šu -šu -šum 3. m. -šunu -šunūti -šunūšim
+3. f. -ša -ši -šim 3. f. -šina -šināti -šināšim
+
+Gen.= Poss. Akk. Dat. Gen. = Poss. Akk. Dat. Sg. Pl.
+1. c. 𒄿, 𒅀 𒉌 𒄠 , 𒉏 1. c. 𒉌 𒉌𒀀𒋾 𒉌𒀀𒅆𒅎
+2. m. 𒅗 𒅗 𒄣, 𒆪𒌝 2. m. 𒆪𒉡 𒆪𒉡𒋾 𒆪𒉡𒅆𒅎
+2. f. 𒆠 𒆠 𒆠𒅎 2. f. 𒆠𒈾 𒆠𒈾𒋾 𒆠𒈾𒅆𒅎
+3. m. 𒋗 𒋗 𒋳 , 𒋗𒌝 3. m. 𒋗𒉡 𒋗𒉡𒋾 𒋗𒉡𒅆𒅎
+3. f. 𒊭 𒅆 𒅆𒅎 3. f. 𒅆𒈾 𒅆𒈾𒋾 𒅆𒈾𒅆𒅎

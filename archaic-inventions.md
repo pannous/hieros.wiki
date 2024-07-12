@@ -25,6 +25,15 @@ predating [[paleolithic-inventions]] of mankind:
 • social norms, taboo and tasks 
 • secret stash 
 • territorial borders, markers and mental maps 
+• playing games
+• simulation
+• pointing
+• counting
+• words
+• theft 
+• pretending
+• depots
+• adornments 
 
 
 • Tool Use: Primates, birds (such as crows and some raptors), and even octopuses use objects in their environment as tools for obtaining food, self-defense, and solving problems.

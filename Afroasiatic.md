@@ -1,4 +1,4 @@
-# Afroasiatic  
+# Afroasiatic
 
 https://en.wikipedia.org/wiki/Afroasiatic_languages  
 
@@ -6,3 +6,4 @@ Neolithic languages family with estimates ranging from 10000BC to 18kya. Since t
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Interrelations_between_branches_of_Afro-Asiatic.svg/600px-Interrelations_between_branches_of_Afro-Asiatic.svg.png)  
 
+The oldest evidence of burial customs in the Horn of Africa comes from cemeteries in Somalia dating back to the 4th millennium BC.

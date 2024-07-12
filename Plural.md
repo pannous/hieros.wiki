@@ -10,6 +10,13 @@ Plural wr 𓅱 see [[saxon]]ic plural marker **-er** : Haus ⇨ Häuser
 
 Plural wren 𓅱 see atypical form child ⇨ child**ren**  
 
+𒈨 as [[plural]] 𒈨𒌍 ME.EŠ MEŠ 𒎌 **masses** much Mehrzahl [[many]] manches 
+
+[[𒎌]] ≈ 𒄭𒀀 ḫia ≈ -i plural @Akkadian,Latin :  
+
+𒀀𒃼𒎌 a-gar-i Äcker acres  
+
+
 All plural / dual forms -r -n -ti are present in Egyptian and confused:  
 
 𓁹 eye   ⲓⲣⲓ,ⲓⲉⲣ 1. eyer erst / 2 Eier  

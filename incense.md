@@ -2,6 +2,8 @@
 
 𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 syntr Zünder 𒃻𒈾𒊑𒂵  šá-na-degₓ(RI)-ga
 
+𓊹 @ [[Punt]]
+
 𓇼 Sen tc er  
 In sen ser  
 Incense, incenso@Portugal  

@@ -14,9 +14,17 @@ wir ⋍ [[man]] ⇔ wǒ:[mén](min)  我门
 
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn पुरुष puruṣa > vyriškas vyrų > vir
 
-𒀀𒉿𒇻𒌅 	a-wi-lu-tu 	•a'viraty humanity (Lamm<ram)  •viramtion ⇔ virality  
+𒇽 LÚ = awīlum "man"
 
-¬lirum = delirium  dē- “out of” + līra “track, rut” 𒆜 ☑
+𒀀𒉿𒇻 a-wi-raᵐ vir "man" in 
+
+Hammurabi ("šumma awīlum awīlam", if a man another man…)
+𒀀𒉿𒈝 a-wi-lum awīlum (subject)
+𒀀𒉿𒇴   a-wi-lam awīlam (object)
+
+𒌉 𒀀𒉿𒅆 awīlim / awīlum class 𒌉 -dom kingdom 
+
+𒀀𒉿𒇻𒌅 	a-wi-lu-tu 	•viratuᵐ humanity (Lamm<ram)  •viramtion ⇔ virality  
 
 [[men]] = [[vir]] <> warrior
 𓏠 𓈖 𓆑 𓂋 𓏏 𓇛 | band (for arm or ankle) | 
@@ -25,4 +33,6 @@ wir ⋍ [[man]] ⇔ wǒ:[mén](min)  我门
 𓏠 𓈖 𓆑 𓇋 𓇋 𓏏 𓀘 𓏪 | trained soldiers, assult troops, infantry, soldiers | 
 𓏠 𓈖 𓆑 𓇋 𓏏 𓇋 𓀎 𓏪 | trained soldiers, assult troops, infantry, soldiers | 
 𓏠 𓈖 𓆑 𓏏 𓀀 𓏪 | trained soldiers, assault troops, infantry, soldiery | 
-𓏠 𓈖 𓆑 𓏏 𓀙 𓏪 | minsnthier➙(m)infntrie trained soldiers, assault troops, infantry | 
+𓏠 𓈖 𓆑 𓏏 𓀙 𓏪 | minsnthier➙(m)infntrie t
+
+¬lirum = delirium  dē- “out of” + līra “track, rut” 𒆜 ☑

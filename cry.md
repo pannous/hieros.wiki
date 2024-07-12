@@ -49,6 +49,7 @@ tear dakru lacrima ↔ ⲣⲓⲙⲓ ⲉⲣⲙⲱⲟⲩⲓ 𓁿	⇔ mir
 
 吼   hou3    HOWL    roar (of a lion)    hǒu:吼:⿰口孔 koǔ kǒng  
 
+𓎡 𓇋 𓇋 𓃷  ka'i Guaraní 猴 kâu > 猴 hóu [[howl]] [[call]] [[cry]]
 
 [[𓁿]] raye / rain ⇔ [[cry]]  
 

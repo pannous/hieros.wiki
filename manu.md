@@ -16,6 +16,15 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 #minû 	ennam "what"  
 
+mannum wer?
+mīnum was?
+ana mīnim warum?
+ammīni(m) warum?
+mamman jemand
+mimma etwas
+mimma šumšu alles
+mimmû- alles von
+
 𒈨 𒈨𒀀 𒈨 𒈠𒀀 𒈠𒀀𒀀 me me-a ma6 ma-a ma-a-a mea ¿mā? where?, whither?  𒀀𒇷 mali nali woliᶜ where?  
 𒈨𒈾𒀀𒀭 	me-na am₃ menam mwhen-um "when?" ⇔ 𓐍 𓆑 𓏏 | cvnd | 𓍿 𓈖 𓌙 𓅯  | quando 𐍈𐌰𐌸𐍂𐍉 @ [[Kante]]  𓂝  
 𒈨𒈾𒋫 	me-na ta	menata since when?	since when? (𒋫 [[de]] )  
@@ -51,7 +60,7 @@
 
 𒊘  urum3  "male" #zikaru  
 
-# ramānu OWN, [[SELF]] 𓆓 𓋴  
+# ramānu OWN, [[SELF]] 𓆓 𓋴
 𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑  
 ramānī 𒊏𒈠𒉌  
 ramānikunu 𒊏𒈠𒉌𒆪𒉡  

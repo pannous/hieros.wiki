@@ -14,6 +14,8 @@
 𓈖 𓆓 𓐩 𓋴 𓅪  𓀀 | commoner, citizen |  normal 𓈖𓆓𓀀 - 𓐩𓋴𓅪𓀀 Bürger?  
 𓈖 𓆓 𓋴 𓅱 𓅪  𓏥 | low estate | Niesche ++  
 
+𒀴 níta, nitaḫ √[[nieder]] underling "man" [Nutte](nu) ⇔ mnakku  
+
 𓏄 𓏅 𓏆 𓏃 𓈖 𓏏 #ḫnt #Khent Kante nieder "down south" vs hinter [[𓄖]]𓏏  
 
 

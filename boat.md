@@ -6,6 +6,11 @@
 
 𐀡-𐀴-𐀫	po-ti-ro	boaters, sailors  
 
+𒄑𒈣 marine  
+𒄑𒈣𒋾𒆷	ĝeš ma₂ti-la lifeboat
+
+[Beden](https://en.wikipedia.org/wiki/Beden) Beden-seyed Beden-safar
+
 In the hierarchy of important [[inventions]], boats and [[oar]]s are difficult to rank.
 
 log  𓆭 𓆮 󳽷
@@ -29,8 +34,8 @@ hull boat
 
 shophan 𓊣𓅱[[𓊝]]𓏥 [[𓊝]] shâphoina ال سفينة ship.boat ⇔ 𓊡 phoenix𓆄𓅷𓅠 𓅮fleet  
 
-𒄑𒆤 ˢelapᵒⁿ :
-𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper 'the lupi' sea-wolf <> 𓊡 sail cloth
+𒄑𒆤 ˢelap :
+𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper 'the lupo' sea-wolf <> 𓊡 sail cloth
 𒂊𒈜𒁍 	boat, ship @Aleppo?  
 
 𒆠𒇷 ki-li "Kiel" “boat” <> [[Keil]]
@@ -71,3 +76,30 @@ Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[E
 𓊜 Kanu kentern?  
 
 
+
+ 𒀜;𒄑𒀜	ad;ĝeš ad	ᵇAD	log; plank; raft	boat ≈ 𒀜 ᵇAD bead		
+𒄑𒀀𒋫;𒄑𒀜	ĝeš a-ta;ĝeš AD	ᵇad	wooden raft; plank of a boat	board @ boat		#uddi elippi 
+𒄀𒀀𒁖	gi ʷa-dag 	ʷadag	raft	"ᠠᡩᠠ ada ""water raft"" 𒀀𒁖 ba.dag 𑀩𑁂𑀟𑀕 beḍaga boat 𒀀𒁖 AB.PAR₃ ꠜꠥꠞꠣ búra ferry"		
+𒇿;𒇼;𒇽·𒎙·𒁁;𒁁𒇽;𒇽·𒃵;𒇽·𒎙;𒇽𒆦𒍗	ᵇadda;ᵇadda₂;adₓ(LU₂ @s×BAD);adₓ(BAD.LU₂ );adₓ(LU₂×GAM);adₓ(LU₂ @s);a-da ᵇaddaₓ(LU₂ @g.UŠ₂ )	ᵇadda	corpse; wreck (of a boat)	body (corpse) 		#pagru;šalamtu 
+𒀀𒉺𒄐𒉻𒋛𒀀	au	a'u	towman of a boat	A PA GISAL PAD SI A > apgi'l'osio  #āgilu 		#āgilu 
+𒁀𒀠;𒁄;𒀡;𒀦;𒄫𒂖	ba-al;bal;bal₃;bal₄;pe-el	bal	to dig, excavate; to unload (a boat)	փորել pʿorel ܚܦܪ‎ ħpar foui <> bury bergen 	+++	#herû 
+𒁄;𒉋	bal;bil₂	bala	to rotate, turn over, cross; to pour out, libate, make a libation; reign, rotation, turn, term of office; to revolt; to hoist, draw (water); to transfer (boats over weirs etc. blocking a stream); to carry; to boil (meat in water); to change, transgress (the terms of an agreement); conversion (math.)	√ball <> wend <<		#elû;nabalkutu;nakāru;naqû;palû;tabāku 
+𒄑𒂍𒈣	ĝeš e₂ma₂	ema	boat cabin	portmarin תָּא מְגוּרִים‎ megurím		#hinnu 
+𒁍	gid₂	gid	to drag, tow (a boat upstream); to pass along, transfer; to flay?; to milk	guide? 		#šadādu seduce?
+𒄑𒅆·	ĝeš IGI.X	IGIX	part of boat 	…		
+𒇽𒈣	lu₂ma₂	luma	boatman 	luntraș al'mar @ 𒈝 মাল্লা malla նավավար navavar		
+𒈣;𒄑𒈣	ma₂;ĝeš ma₂	ma	ship, boat	marine		#eleppu 
+𒈣𒁕	ma₂da	ma da	to sail a boat 	mate		
+𒈣𒁍;𒄑𒈣𒁍	ma₂gid₂;ĝeš ma₂gid₂	ma gid	to haul (a boat)	moor		#? 
+𒈣𒀀𒉺𒄐𒉻𒋛𒀀;𒉻𒂁𒄑𒋛	ma₂addir;ma₂addirₓ(PAD.DUG.GIŠ.SI)	ma'addir	ferryboat; boat for hire	mare-water		#nēberu;elep igri 
+𒈣𒂕	ma₂eĝir	ma'eĝir	stern (lit. boat back) 	++		
+𒈣𒂆	ma₂GIN₂	maGIN	boat-builder 	mar.gene		
+𒈣𒇲;𒄑𒈣𒇲;𒄀𒈣𒇲	ma₂la₂;ĝeš ma₂la₂;gi ma₂la₂	mala	freight boat 	mara		
+𒈣𒁺𒁺𒃲;𒈠𒁻𒃲	ma₂lah₅-gal;ma-lah₄-gal	malahgal	head boatman 	mar mate		
+𒈣𒊕	ma₂saĝ	masaĝ	prow (lit. boat head) 	mũi  pramac	-	
+𒄑𒈣𒋢;𒄑𒈣𒋤	ĝeš ma₂su;ĝeš ma₂su₃	masu	deep-draught boat 	√mar marseille		
+𒄑𒈣𒋾𒆷	ĝeš ma₂ti-la	matila	lifeboat	martila @ maritime		#muballittu 
+𒈣𒃡	ma₂ur₃	ma'ur	the place where a water course becomes too shallow to allow boats to pass 	moor		
+𒈪𒌷𒍝	mi-ri₂za	miriza	plank, board; boat pole	@ 𓈗 marine		#parīsu 
+𒄑𒅇𒋡𒆷	ĝeš-u₃-sal₄-la	ĝešusala	part of boat 	…		
+𒃡	ur₃	ur	to go along; to wipe clean; to beat, sweep away; to drag; to raise a boat	𓂻 IR		#bâ'u;kapāru;šabāţu 

@@ -1,3 +1,5 @@
+[[𓊹]] @ Punt = 𓇾 𓊹
+
 𓊪 𓃹 𓈖 𓏏  Punt <> "frontier" 𓏃 𓏄 𓏅 𓏆 front 𒉺𒉌
 𓊪 𓃹 𓈖 𓏏  Punt >> Djibouti <> gabouti "plate" gabood plateau 𓇹 #pꜣḫt 
 𓊪 𓃹 𓈖 𓏏  Punt > [[Phoenix]] ^^ fantasy wonderland
@@ -6,8 +8,14 @@
 2) Phasant [𓅡](𓅡) ?  
 3) [[Phoenix]] [𓅣](𓅣) [𓋹](𓋹) [𓋁](𓋁) ?  
 
-Ill defined locative, sometimes over-localized as Ethyopia, more correctly "frontier" or land of the [[Phoenix]]ians.
+𓊪 𓃹 𓈖 𓏏 𓈉 Pwene™ Opone, Ὀπώνη ἐμπόριον as later known by the ancient Greeks
+𓊪 𓃹 𓈖 𓏏 𓈉 Opone emporium : Modern District and Port Hafun حافون African tip 
 
+Ill defined locative, sometimes over-localized as Ethyopia, Somalia, Djibouti, Horn of Africa, more correctly "frontier" or land of the [[Phoenix]]ians.
+
+According to Homer [[Phoenician]]s came from the Red Sea, thus linking them with Punt.
+
+𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 [[incense]], aromatic resins, cinnamon @ Punt via India from Lanka
 
 𓇿 𓈅 𓊪 𓍿 𓅓 𓎛 𓅱 | Libya | Terra 𐎱𐎢𐎫𐎠𐎹𐎠 p-u-t-a-y-a (-mahw)  
 𓇿 𓈅 𓊪 𓅘 𓎛 𓋴 | Nubia | Terra Punes < Punt  

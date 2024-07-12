@@ -1,6 +1,9 @@
 See  [Mergar](Mergar)/Mehrghar for Harappan civilization  
 compare [Oxus](Oxus) Civilization and [china](china)  
 
+In India there are still Malay language groups!
+These must either be the true indigenous or the very first wave of wailers and sailors 8000-5000 BC
+
 
 Strong trade links between Bhuddist India and Greco-Roman Egypt:
 Berenike dwarfed the terrestrial Silk Road in economic importance and helped sustain the Roman Empire for centuries

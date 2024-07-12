@@ -243,3 +243,5 @@ sîn ≈ scend in 𒇯𒁺 ed₃ 𒌗𒁺 ascend ➙ crescend descend
 𓏠 𓈖 𓏌 𓏲 𓅪  𓏥 | pain | mourning menno;) ⇔ menstruation  
 𓏠 𓈖 𓏏 𓅪  𓏥 | malady, what is harmful, suffering | maniac manady>malady +++  
 𓏠 𓈖 𓏏 𓏴 𓏥 | malady | mental? / menstrual? / ⇔montu? / ⇔maimed  
+
+Moon God Almaqah Almuqh @ Yemen

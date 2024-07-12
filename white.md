@@ -7,7 +7,10 @@ bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ⋍  وَتِد watid “stake, peg, r
 
 𓋴 𓌉 𓆓 𓇶 | white | 𒅆𒈪𒌓 ši-mi-ut S-P-T sapêd (ambi)  
 
-𓋴 𓃀 𓇼 𓏤 | •[[bright]] | •white "wise" sophists 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος  
+𓋴 𓃀 𓇼 𓏤 | •bright | •white "wise" sophists 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος  
+
+𒌓 bar [[bright]]
+𒌓 #peṣûm weiß
 
 𓌉 𓃀 𐤋𐤁𐤍 lbn /laban/ white  
 

@@ -54,3 +54,5 @@ Balkan: а́ко (bg)
 𒋗𒃻𒌉𒇲𒁉		tukumbi	if	⚠️		#šumma 	if
 
 𒈜𒁆𒋗𒃻𒌉𒇲		tukum	soon, perhaps; if	… ⚠️		#surri;šumma 	if
+
+𓇋 𓂋 ≈ 𓆄 𓂋 𒋳𒈠 	šum-ma sei… if in case (legal case) 𓂋 mouth

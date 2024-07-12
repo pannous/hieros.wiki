@@ -8,6 +8,8 @@
 
 𓊃 𓇋 𓀀 Sir [[man]]  ⇔ senior зæронд zærond [[old]] [[gero]]nt  
 
+𓊃 𓇋 𓀀 #zikarum 𒀴 ÈR ᵛÌR [[vir]] #wardum "man" #NÍTA 
+
 𓋴 𓂋 𓃱    | giraffe  | 𒁍 SÍR √groß high
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | सरदार sardar signore Syrer™ 

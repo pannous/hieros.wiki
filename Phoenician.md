@@ -1,7 +1,8 @@
 ![Early Phoenician seal, dedicated to goddess Kubaba by Matrunna, daughter of Aplahanda, 19th century BCE](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Image_from_page_35_of_%22Ancient_seals_of_the_Near_East%22_%281940%29.jpg/330px-Image_from_page_35_of_%22Ancient_seals_of_the_Near_East%22_%281940%29.jpg) 
 
-
 The Phoenicians were a Semitic-speaking people of somewhat unknown origin who emerged in the Levant around 3000 BC.
+
+According to Homer they came from the Red Sea, thus linking them with [[Punt]].
 
 It is debated whether Phoenicians were actually distinct from the broader group of Semitic-speaking peoples known as Canaanites Φοινίκη peculiar Qvoinikin? 𐤊𐤍𐤏𐤍@Knossos  𒆳𒆠𒈾𒄴𒈾 KUR.ki-na-aḫ-na Kinâḫna Χνᾶ כנען 
 

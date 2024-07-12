@@ -20,7 +20,10 @@ monkey vs frog 󳕊 󳕋 󳕌 󳕍 󳕎
 
 ⇔ Gibbon حِبْن ḥibn, “monkey” ⇔ Chimpanzoo𓄛  
 # gibbon gaboon ᵍape ᵍAffeʳ
-𓎡 𓇋 𓇋 𓃷	ky •kubi 𒌋𒅗𒆪𒁉 ukubi ugubi #uqūpu @ Egypt
+𓎡 𓇋 𓇋 𓃷	key कपि kapi کپی kapi կապիկ kapik 𒌋𒅗𒆪𒁉 ukubi ugubi #uqūpu 
+𓎡 𓇋 𓇋 𓃷  కపి kapi குரங்கு kuraṅku ಕೋಡಂಗಿ kōḍaṅgi కోఁతి kōnti కోతి kōti @ Dravidian 
+𓎡 𓇋 𓇋 𓃷  kōti, krōti <> kera, cewe kerek, ketek  @ Malay <> to steal
+𓎡 𓇋 𓇋 𓃷  ka'i Guaraní 猴 kâu > 猴 hóu [[howl]] [[call]] [[cry]]
 𓎼 𓇋 𓆑		gif < •gib < •guiph < Qooph
 𓎼 𓇋 𓆑		monkey	Qooph ⇔ Gibbon Gaffe  
 𓎼 𓄿 𓆑		monkey	Gaffe(n) ⇔ Qoophe, Gaffer ⇔ ape, Affen < gaboon, gibbon ⇨ bonobo, ono, avno, Affen  

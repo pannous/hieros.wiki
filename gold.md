@@ -1,8 +1,10 @@
 Metals are part of a syllable carousel, revolving around roots for 'shine':  
 
-𓅉 Gold Horus
+𓅉 Gold Horus חָרוּץ ḥɔrúṣ “gold” 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/
 
 𓐍 𓋴 𓋞  χρῡσός khrūsós “gold” chryso christ:shine  
+
+𓈎 𓅱 𓂋 𓂡 "gold miner" 
 
 𓋞 𓋟 𓋠 𓋡 𓋢 𓋣  
 
@@ -65,3 +67,5 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 
 𓋞 𓃀 𓅱 𓏥 | gold | #nbw [[nobel]] secondary reading
 𓋞 𓃀 𓅱 𓏥 | gold | (Kom Ombo) Ombi ternary reading
+
+𓐍 𓂝 𓅱 𓂧 𓊋 𓏛 | rich | => Krösos 𓈎 𓅱 𓂋 𓂡 "gold miner" 

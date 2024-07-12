@@ -23,3 +23,7 @@
 𒊺𒆥𒋻	ŠE.KIN kud	ŠEKIN'kud	sickle-cut  "to reap"
 
 𓄿 𓐍 𓌳 •falcon in 𓄿 𓋴 𓐍 𓌴 | sickle | •falsk 𔘝 #FALX “sickle”  
+
+
+𒂆 GÍN coin 🪙 šiqlum „Sekel“ "shekel" ⇔ 𒄘𒌦 GUN coin "talent"  
+𒂆 GIĜ4 GIĜ₄ cognée "axe" <> [[sickle]] <> shekel 𒂇 AGA argent 🪙  

@@ -1,11 +1,13 @@
 [𓀦](𓀦)  
 
+
 𓂾 leg vs regal  
 𒁺𒁺 laḫ₅ vs 𒁺 RE₆  
 
 𒁺𒁺 laḫ₅ 𒁻 laḫ₄ walk הָלַךְ halákh  
 𒀠𒌨 ʷal-lik7 walk "march"  
 𒀠 𒆷 𒆪 ʷal-la-ku walker "messenger"  
+𒄿𒀧𒆷𒀝 ʷi-il-la-ak  walk 𓂾 go
 𒀀𒋃 ʷa-lak walk "advance"   𒀀𒋃 ᵐa-lak march
 𒀀𒇷𒋻 ʷa-li-kut walked [[march]]  
 𒅋𒇷𒅗 il-li-ka ʷillika "went"  

@@ -20,10 +20,14 @@
 [[𓂢]] [[𒆷]] LA Elle left  𓃀 𓂝 𓃀 𓂝 𓏏 𓉐 flow, flood, Fluss ⇔ Bad  
 [[𓂢]] [[𒆏]] 1. LA Elle left  
 [[𓂢]] [[𒆏]] 2. GÚB ע grab 𓎼𓄿𓃀𓂢 [[𒆏]]𒁍 kappu carpe 𓎼𓄿𓃀𓂢 [[grab]] right arm [[TU]]  <?> 𓎼𓂋𓍅𓏛  
-[[𓂢]] [[𒆏]] kappu ⇔ 𔐾 ka₂/ká 𓌨 katá 𔐾𔐞 ká.tá #INFRA #SUB "under" [[care]]  
+[[𓂢]] [[𒆏]] kappu ⇔ 𔐾 ka₂/ká 𓌨 katá 𔐾𔐞 ká.tá #INFRA #SUB "under" [[care]][[𓂢]] [[𒌑]] Ú #ammatum "Elle" #KÙŠ 
+[[𓂢]] [[𒌑]] Ú [[and]] 𓎛𓈖𓂝
+
 [[𓂟]] [[manu]] 𓏠𓈖𓇋𓄿𓂢 a part of the arm [𓂜](𓂜) μάρη márē = arm  
 [[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]] ע  
 [[𓂤]] ?  
+
+
 
 [[𒁁]] /bař/ brachio brought #bat  
 

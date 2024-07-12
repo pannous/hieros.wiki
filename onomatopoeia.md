@@ -5,6 +5,8 @@
 𓂝 𓈖 𓂝 𓇋 𓇋 𓀁 | complain, complaint | annoy @ 𓃷 ++++ EN/PR
 𓂝 𓈖 𓂝 𓈖 𓀁 | complain, complaint | anony / oh-no oh-no / annoy @ 𓃷
 
+𓎡 𓇋 𓇋 𓃷  ka'i Guaraní 猴 kâu > 猴 hóu [[howl]] [[call]] [[cry]]
+
 The question of onomatopoeia is near orthogonal to the question of relatedness:  
 
 scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root *(s)ker “to cut” ⇔ scrape [[script]] …  

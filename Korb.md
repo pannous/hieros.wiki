@@ -1,5 +1,6 @@
 [𓇥](𓇥) ϫⲱⲃⲉ 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣  
-[[𓎦]] ⇔ [[bag]] [[𓎤]]  
+[[𓎦]] ⇔ [[bag]]
+[[𓎤]]
 [[𓐍]] Korb 🗑 🧺 (from side / above)  
 [[𐀏]] in 𐀏-𐀨-𐀵 ka-ra-to Korb "basket"  
 [[𒄃]] •głb •grb <> [[Korb]]
