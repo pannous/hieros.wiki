@@ -104,3 +104,7 @@ shergen?
 
 
 𒌦 ≈ 𒆗𒉣 KAL.MUN •Gauls 𒃲𒇽 Gallu 𒈗 [[lugal]] 𒌦𒃲 "ruler" #šarru
+
+
+𒍝𒅈 sà-ar 𓎼 𓂋 𓍅 𓆭 | liar | 
+𒍝𒅈 liar

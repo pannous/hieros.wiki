@@ -1,8 +1,18 @@
-# deem obdúmat [[DOM]] doom
+# deem obdúmat [[DOM]] doom <> [[don]]
 
 𒁮 dam deem "believe" ≈ 𒌓 TAM τῑμάω tīmáō “honour” "to trust; to believe"
 
 𒁶𒈠 𒁆𒈠 dimma #ţēmu dämmer denk deem
+
+
+𒁲𒉏 di-nim
+𒁲𒉏 deeming, legal case
+
+𒁲𒉆 di-nam
+𒁲𒉆 deeming, legal decision
+
+𒁕𒀀𒀀𒉡𒌝 daʸa-a-nu-um dayyānum
+𒁕𒀀𒀀𒉡𒌝 deen, judge
 
 𓄣𓏤  | think   | ment > vermeinen, vermuten  
 𓄣𓏤  | think   | ment > miettiä ⇔ ду́мати dúmaty уду́мати udúmaty обду́мывать obdúmyvat обду́мать obdúmat ⇔ deem !!  

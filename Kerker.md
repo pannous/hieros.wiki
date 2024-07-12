@@ -78,3 +78,9 @@ Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤
 
 𒉆𒋼𒀀𒆤	nam-kar-kid	ˢʸnamkarkid	prostitution 	
 
+
+
+𒀀𒊏𒀭 a-ra-an  
+𒀀𒊏𒀭 a-ra•hel uriḫullu 	conventional penalty 	Hurrian 	
+𒀀𒊏𒀭 a-ra•hel uriḫull-	<> ка́ра kára κύρωση kýrosi korvaus @ Kerker
+𒀀𒊏𒀭 penalty

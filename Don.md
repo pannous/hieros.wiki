@@ -1,5 +1,7 @@
 [[𓂡]] [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦   vs tend  
 
+Deen see [[Deem]] "judge"
+
 󳲌 𓂧 𓈖 Den Don Daniel, founding father [[pharaoh]] of 1.st dynasty 'God is my Judge'
 
 𓂞 𐀇𐀈𐀯	di-do-si δίδονσι > δίδω dedicated donation dosis

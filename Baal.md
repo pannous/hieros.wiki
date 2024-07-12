@@ -11,6 +11,8 @@
 𒁁𒇻 	be-lu < Baal < Ba'al < bassileo [[𓆤]]  
 𒁁𒇻 	come to an end, lord, proprietor, to be extinguished  
 
+𒁁𒂖 be-el "owner"
+
 𒂖 𒊩⋅𒋛  mun⋅si ≈ sun & moon in 𒉿𒂖 "year" /piel/ /bel/ 𒁁𒌌 ⇔ Baal  
 
 𒁁𒇻 Baal < PIR in Napir [[nabu]] 𓎟 𓋞 ⇔ poly  

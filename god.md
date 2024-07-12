@@ -94,7 +94,7 @@ C1 …  𓁛 𓁜 𓁝 𓁞 𓁟 𓁠 𓁡 𓁢 𓁣 𓁤 𓁥 𓁦 𓁧 𓁨 �
 المتين 	Al-Matīn 	The Firm  
 ...  
 
-𓎟 Allah أله El:[Lord](god)  
+𓎟 Allah أله El:[Lord](god) 𒄿𒅆 I-LIM 
 
 𐌲𐌿𐌸 God Jupiter COPT Gupta ⲥⲉⲃⲏⲥ 𐌸 ⋍ ⲑⲉⲟ Deus Theus Zeus  
 

@@ -20,3 +20,7 @@ ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord o
 𒑐𒋼𒋛 pa.te.si patrons ⇔ 𓉐𓉻 pharaoh  
 
 𒂗 ≈ 𒀸𒋙𒋙 ≈ 𒀸𒋙𒋙𒐺𒋙𒋙 ≈ 𒁰 deer <> zar ? 
+
+
+𒍝𒅈 sà-ar 𓎼 𓂋 𓍅 𓆭 | liar | 
+𒍝𒅈 liar

@@ -12,6 +12,8 @@ gate < guard < [[court]]
 𒆍𒌋 ≈ 𒅗𒀭𒄀𒁲𒊑𒄖𒌋 ka-an'gi-di-ri-gu-u Kain?-Gatter(igung?) ≈ ba-ab i-zu-tu bāb … ?
 𒆍×𒆍 𒆎 KA2×KA2 𒅗𒀭𒈫𒈾𒁉𒄀𒇷𒈬𒌋 ka-an'min-na'bi-gi-li-mu-u Kamen 門 … 𒅘𒊑 nak-ri hostile
 
+𒆍𒃲 ABUL [[𓉐]] "city gate"
+
 gate = [[port]] [[𓉐]]
 
 gate Getür Gatter Tor [[𓉿]] [[𓉻]] 

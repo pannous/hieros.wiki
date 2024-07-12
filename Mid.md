@@ -5,6 +5,7 @@
 𒈦 MAŠ < MAD [[mid]] in 𒈦 medi mišlu "half"
 𒈦 MAŠ [[mesh]] < MAD in 𐎎𐎄𐎍 madl 𒈦𒈝 mašlum	basket
 
+ⲘⲎⲎⲢⲈ, ⲘⲈⲈⲢⲈ, ⲘⲈⲢⲈ (mtr) - midday
 
 𒄷𒄭𒋫𒌅 	mut-ta-tu mitte “middle, half”  
 

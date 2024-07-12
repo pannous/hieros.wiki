@@ -2,6 +2,8 @@
 
 𓋴 𓃀 𓇼 𓏤 | sophie, doctrine, teaching | ⲥⲁⲃⲟ ⲥⲃⲱ [[𒇴]] ešēbu uššubu ⇔ [[𒍪]] zu  
 
+𓈙 𓊪 𓀻 𓏥 
+
 sophie < scopia [[𓋴]] SC  
 
 
@@ -112,3 +114,22 @@ ambition ⇔ trade?
 
 Josephus "Antiquities of the Jews and Against Apion"  
 Eusebius see Manetho from Sebennytos [[Pharaoh]] list  
+
+𒀀𒅆𒁍  a-si-bu
+𒀀𒅆𒁍     magician, sorcerer 𓈙𓊪𓋴𓋴𓀻𓏥
+𒀀𒅆𒁍     (a (mythical?) bovid), battering ram, exorcist, incantation priest, magician, sorcerer
+
+𒅆𒁍  ši-bu  <> 𒁍 paleo
+𒅆𒁍  elder, old (person)
+<<<<> 
+𒅆𒁍  ši-bu √spec 
+𒅆𒁍 witness
+
+𒅆𒁍𒌅     ši-bu-tu <> Siechtum
+𒅆𒁍𒌅     old age
+
+𒅆𒄵𒊒     ši-bir-ru •shepherd’s
+𒅆𒄵𒊒     shepherd’s staff
+
+𒉿𒅆𒁍     wa-ši-pu
+𒉿𒅆𒁍     incantation
