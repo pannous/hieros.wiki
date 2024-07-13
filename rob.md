@@ -3,7 +3,15 @@
 ر ب ح	r-b-h	rob:gain, profit, success, victory ⇔ rapture  
 ر ب ب	r-b-b	rebe:rise:grow rabbi:master  
 
-𓂝 𓍯 𓄿 𓏏 𓂝 | robbery | harhobat ≈ ḫʳubut 𒄷𒁍𒌓 ʳḫubut  
+
+𒄩𒀊𒁀𒌈 ʳḫa-ab-ba-tum
+𒄩𒀊𒁀𒌈 robber™
+
+𒄷 𒌒𒌓    𒄴𒁍𒌓𒈠 ʳḫu-ub-tam iḫ-bu-ut-ma  
+𒄷𒌒𒌓    𒄴𒁍𒌓𒈠 Raubtum erbäuten
+𒄷𒌒𒌓    𒄴𒁍𒌓𒈠 commit a robbery 
+
+𓂝 𓍯 𓄿 𓏏 𓂝 | robbery | arrvataᵐ < ʳḫubut 𒄷𒁍𒌓 ʳḫūbtam Raubtum
 𓂝 𓍯 𓄿 𓏏 𓂝 | robbery | o'robatori ryöstö@FIN ruberia(s) rablás rapinato ограбле́ние ograblénije  
 𓂝 𓍯 𓄿 𓇋 𓇋 | robber | 'robberio < grabitës [[grab]]  
 𓂝 𓍯 𓄿 𓇋 𓇋 𓀜 𓀀 | robber, he who is robbed | rapinatore (Rauben-Tuer) ^^^  

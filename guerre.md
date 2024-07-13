@@ -8,6 +8,8 @@
 
 𒃪 GA₂×U guerre Krieg "battle" #ula₂  
 
+𒄯 ᵍḪAR guerre in 𒄯𒊏𒀭 ᵍḫar-ra-an  "campaign"
+
 𒄑𒀉𒃸 ĝeš'a₂kar₂ = 𒉬 akar "gear"  
 
 [[𒆕]] KAK ≈ Krieg in 𒄑𒆕 Kriegsgerät [[weapon]] 𒅗𒀝𒆕 #kakku цирхъ cirq [[guerre]]  

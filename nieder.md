@@ -74,3 +74,8 @@ heavy   mai nauyi   ⇔ 𓂧 𓈖𓋴  ma.ce naugi ⇔ neige
 
 𓈖 𓇋 𓏲 𓂢 𓏌 | bowl | 󴃙 ⇔ Napf  *𐌷𐌽𐌰𐍀𐍀𐍃  ← √nieder Niesche?  
 𓈖 𓇑 𓇑 𓏏 𓇯  𓇯  󴃙 | lower heaven | nature ¬ not-air (gespiegelt++) 󴃙 not.terre √nieder?  
+
+𒉌𒅆 ni-ši  Menschen <> nieder
+𒉌𒅆 ni-igi Nigger
+𒉌𒅆 oil-te Leute
+𒉌𒅆 people
