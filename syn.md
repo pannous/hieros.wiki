@@ -8,6 +8,8 @@
 
 𒂗𒉆 #sanut senator 𒊺 ≈ 𒐑 in 𒉆 SIM SÍN šīm [[sym]] [[syn]]  
 
+𒅔 = 𒊺𒉌 ŠE.NI ᶴIN
+
 ϫⲓⲛ- ⋍ -ing  
 
 ϫⲓⲛ- Common SYN- CON- !!! ϥⲟϫ TAN.ZEN [tha[in]+ä(n)+syn]  

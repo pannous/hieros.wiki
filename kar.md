@@ -116,3 +116,9 @@ lower town (Akkadian karum, where the Assyrian traders lived)
 
 
 𐀒𐀩𐀳	ko-re-te	κορέτερ	courtier	official title (‘mayor’)  
+
+𓏘 qar
+𒋼𒀀 #kar kār 
+𒋼𒀀 te-a Deich
+𒋼𒀀 te.mû dam 
+𒋼𒀀 embankment

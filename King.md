@@ -68,7 +68,7 @@ sunki-me  "Königtum"  < sunki-  "König" •cun'ki
  ⲗⲉⲟⲩⲗⲏⲥ reoulees  "ruler" or "governor."  
 
 
-𒊑𒂍𒌝 re-ᵍe-um™ regum regent 𒉺𒇻 SIPA “shepard” rē'ûm  רֹעֶה roʿɛ̂ “herdsman” رَاعِي rāʿī => roy roi [[king]]  
+𒊑𒂍𒌝 re-ᵍe-um™ regum regent 𒉺𒇻 SIPA 𒉺𒁳 SIPAD “shepard” rē'ûm  רֹעֶה roʿɛ̂ “herdsman” رَاعِي rāʿī => roy roi [[king]]  
 𒊑𒄿𒌝 (re-i-um)  
 𒊑𒅀𒌝 (re-ya-um)  
 

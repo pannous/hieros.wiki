@@ -71,3 +71,5 @@ Benjamin <> Amun
 
 𓆄 | side | Shui' <> right side
 𓆄 | right-doing, righteousness | Shui ⇔ Justice
+
+𒊑𒅅𒊓𒋾 ri-ik-sa-ti riksātī contract

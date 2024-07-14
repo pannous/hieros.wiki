@@ -119,3 +119,7 @@ PIE *ǵʰós-to- “hand”
 miotag mitten 𓐇 𓏽  
 
 𓃀 boot ≈ foot 𓃀 əlcək əllik လက်အိတ် lak-it الدیون eldiven 𓂧  
+
+
+# possession
+𒂵𒋾 qá-ti possession

@@ -34,6 +34,8 @@
 𒀝𒁀𒀀 ag-ba-a Gebot "command"  
 𒀝𒁀𒀀 ag-ba-a gebat "commanded" ⇔ mighty?  
 𒅅𒁍𒉌 ig-bu(ni)  
+𒅅𒁉𒋳 iqbīšum 𓆓 𓂧 / 𓆓 𓂧 𓆑 / 𓆓 𓂧 𓇓  quoth : he said (𒋳 to him)
+𒋳𒁉𒄿 taq-bi-i talk-babbel
 
 dhikr 'remembrance'  
 
@@ -43,7 +45,7 @@ QUOTH < [[𒅗]][[𒆤]] kiti <
 [𒆠𒁉𒋾](kur) qí-bi-ti **Gebot** 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 𒆠𒉈𒈠 qí-bí-ma [quoth](chat)  
 
-# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :  
+# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :
 𓌃 𓂧 𓏏 𓏜  MATTER  
 𓌃 𓂧 𓏏 𓏜 | matter, affair |  
 𓌃 𓂧 𓏏 𓈓 | 𐌼𐌰𐌸𐌻𐌴𐌹𐌽 “speech,discourse” | [[mouth]]eln mauscheln  masln ⇔ [quasseln](chat)  

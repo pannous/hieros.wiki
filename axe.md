@@ -134,3 +134,6 @@ agasilig  [AX]  𒂇𒍂  aga-silig  "a type of ax" #agasalakku
 
 𓈎 𓄿 𓂋 𓏤 𓈔 | axe | gā̀tarī cutter કુહાડી kuhāḍī  
 𓈎 𓄿 𓂋 𓏤 𓈔 | axe | gā̀tarī 𒊿 dur₁₀zin גַּרְזֶן גרזן garzen  
+
+𒅅𒆠𒅖 ik-ki-is "axe"
+𒅅𒆠𒅖 cut down (tree)

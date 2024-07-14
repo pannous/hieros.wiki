@@ -51,3 +51,5 @@ Permutations may represent different states, variants or branches of a root, e.g
 
 𒄑𒈿 eršu עַרְסָא ʿarsā  فرش farš ዐራት ʿärat 𓎛 𓏏 𓂝 𓆱 𓏤 “bed”  
 
+𒅕𒉘𒋳 er-re-šum errēšum
+𒅕𒉘𒋳 tenant farmer

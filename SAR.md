@@ -1,14 +1,15 @@
 Schar sehr 	 多少 duōshao ⇔ 大dà [DAR](dar)  
 
 𓇑 𓇓 𓇔  
-𒐼 𒀸𒐼 𒎗 𒃻 𒋩 𒉻 šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
-𒋩 ŠAR SUR 𒀸𒐼 šá 𒀸𒃻 [[𒃻]] GAR  
-𒇋 ŠARA2 square  
-𒊬 SAR shar [[scribe]]  
-𒊹 ŠAR 3600 ⋍ [𓅨](𓅨) Schar ⇔ [[𓐍]] [[Gyro]] 𓀠 [QAR](https://github.com/pannous/hieros/wiki/kur)  
-𒀭𒊹 Aššur  Ashur  
+𒐼 𒀸𒐼 𒎗 𒃻 𒋩 𒉻 ŠAʳ šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] 
+𒋩 ŠUR SUR 𒀸𒐼 šá 𒀸𒃻 [[𒃻]] GAR  
+𒊸 ŠAR₂ SHAR2 𒊺 SHE 𒉻 ŠUK  
+𒊬 ŠAR SAR shar [[scribe]]  
+𒊹 ŠAR₂ 3600 ⋍ [𓅨](𓅨) Schar ⇔ [[𓐍]] [[Gyro]] 𓀠 [QAR](https://github.com/pannous/hieros/wiki/kur)  
 𒄭 ŠAR₂ 𒊮 SHA₃  
 𒐣 ŠAR*2  
+𒇋 ŠARA2 square  
+𒀭𒊹 Aššur  Ashur  
 🌞 Sarah  सौर saur suria მზიური sorelh серло serlo [[sun]]  
 🌕 סהרא sahrā סַהֲרָא sahărā [[moon]]  
 [[𓇳]] Sarah [[𒊓]][[𒄴]] sa-aḫ > solar  

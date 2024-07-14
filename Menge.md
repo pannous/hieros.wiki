@@ -12,6 +12,8 @@
 la mì-ni LÚ.ERIM.MEŠ GIŠ.PAN  
 countless archers  
 
+𒈠𒆷 ma-la mal "however much"
+
 𒆷 𒈨𒉌 | countless | անհամար anhamar  বেশুমার beśumar 不∑ számtalan
 𒆷 𒈨𒉌 | countless | αμέτρητος amétritos nenumărabil innumerable എണ്ണമറ്റ eṇṇamaṟṟa sin número
 𒆷 𒈨𒉌 | countless | lukematon

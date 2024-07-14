@@ -372,7 +372,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 5 point 𓂧 𓇋 𓏏  [sic] 𓇼 χoit 𓂭 point 5th order pent planet phunfth 5 五 wǔ 	PAN-theon 𓇼 = 5 AN 𓇻  
 5 pent 𓃀 𓇼 5 five, also used for numbers up to nine 𓇼𓏤=6 𓇼𓏤𓏤=7 𓇼𓏤𓏤𓏤=8 𓇼𐄊=9  
 5 [ⲉ](ⲉ) psi'on  
-5 quīnque •qⲓmq khamsa@Arab  
+5 quīnque •qⲓmq khamsa@Arab 𒄩𒈬𒍑𒁴 ḫamuštim 5th 
 5 chanith 𓂧𓇋𓏏 ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 djw dqujen 5 ?  'HandKante'  
 5 #dwj (sic) 𓂧𓇋𓏏  
 5 ⲧⲓⲟⲩ 'djw' ψyn?	fünf/pent  which 'd'? ƭ <<< Ⲧoɣ Ϯo  ⇔ pstuan𓇼  

@@ -125,6 +125,10 @@ Eusebius see Manetho from Sebennytos [[Pharaoh]] list
 𒅆𒁍  ši-bu √spec 
 𒅆𒁍 witness
 
+𒅆𒁉 ši-bi 𓋴 𓃀 𓇼 𓏤  savant све́дка свиде́… شَاهِد šāhid <> সাখী śakhi Zeuge 
+𒅆𒁉 ši-bi ≈ ǧi-bi 𓋴 𓃀 𓇼 𓏤 गवाह gavāh
+𒅆𒁉 witness
+
 𒅆𒁍𒌅     ši-bu-tu <> Siechtum
 𒅆𒁍𒌅     old age
 

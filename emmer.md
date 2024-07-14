@@ -2,6 +2,9 @@
 
 𓅓 𓂝  𓌨  𓂋  𓉐 | granary | ամբար ambar-grain  
 
+𒊺𒄠 še-am še'um #âm emmer
+𒊺𒄠 šeʾam šiprim ječam ячме́нь jačmén мух muχ barley / grain
+
 𒂗𒉌𒉡 	en-ni-nu  
 𒂗𒉌𒉡 	a kind of cereal | emmer ?  
 

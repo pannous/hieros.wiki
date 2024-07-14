@@ -62,10 +62,12 @@ Four 2+2 [[side]]s [[𒂡]] festivals or aspects of [[Venus]] [[Ishtar]] [[𒀭]
 
 𒋛𒀉𒊒 si-id-ru side, line (of battle…)  
 
-𒑙 𒋃 bi-rit  
+𒑙𒋃 bi-rit  
 𒑙𒋃 bi-ŠID beside !  
 
 𓋴 𓃀 𓇼 𓄿 𓉐 | door •jamb |#sippu 𒍠𒂃	za₃-du₈	zadu	"door jamb" < "shoulder" side  
 
 𓆄 | side | Shui' ⇔ [[right]] side  
 𓆄 | right-doing, righteousness | Shui ⇔ Justice  
+
+𒄩𒆷 ḪA.LA half zītta side "share"

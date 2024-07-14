@@ -19,12 +19,16 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 
 𒈾𒂷𒄴 na-ĝa₂ah Neger negro "barbarian" #nuᵍwā'u 𒉢𒉿? 𒉡𒉿?  
 
-𓈖 [[𓅘]] 𓎛 𓀏 | Negro | Nubian  
+𓈖 𓅘 𓎛 𓀏 | •Negro | Nubian  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
 𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
 𓈖 𓅘 𓎛 𓃀 𓄹  | neck | neck-bone™  
 𓈖 𓅘 𓎛   | Nubia | •Nughbiast  ⇔ Negro.Beith ?  
 𓈖 𓎛 𓊃 𓏏    | Nubia | #Nḥst  strange corruption, explainable as two components:  
+𒈾𒀝𒊒𒌝 na-ak-ru-um nakrum "enemy"
+
+
+
 𓊃 𓏏 𓐮 𓇿 𓈉 | #Setia | Sudan Ta-seti “Nubia”  
 
 
@@ -73,3 +77,8 @@ T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN!
 𒄘𒃻𒄯𒊏  gu₂niĝ₂ar₃-ra vetch; lentil?  guniĝara  
 
 𓌻 𓂋 𓅱 𓈉 | desert | Mauretan > Moor ἀμαυρόω amauróō [[dark]]en  
+
+𒉡𒄑𒊬 NU.giš.KIRI6
+𒉡𒄑𒊬 nukaribbum …
+𒉡𒄑𒊬 nóng 农 
+𒉡𒄑𒊬 gardener

@@ -89,3 +89,8 @@ dim3 	𒈗  	don
 
 𒄿𒈾𒀜𒁲𒅔 i-na-ad-di-in entreichen
 𒄿𒈾𒀜𒁲𒅔 give, pay √don
+
+𒀉𒁲𒅔 iddin a'don
+𒀉𒁲𒅔 iddin yeetin'
+𒀉𒁲𒅔 give
+

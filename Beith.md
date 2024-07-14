@@ -32,3 +32,4 @@ Baias Box "stall"
 𒂍𒆪𒄯𒊑 	bit ku-mur-re  Bett-Kammer  
 𒂍𒆪𒄯𒊑 	storehouse  
 
+𒁉𒊭 bi-ša property

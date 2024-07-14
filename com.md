@@ -248,6 +248,8 @@ From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-Euro
 
 𒆪𒉡	ku-nu	kunu √con #sanāqu	•sneak "approach" <> [[come]]
 
+𒅔 = 𒊺𒉌 ŠE.NI ᶴIN
+
 #hanāqu;kalû;kamû "bound" 𒈀𒇲 ešela		¬Seil		
 
 
