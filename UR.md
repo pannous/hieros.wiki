@@ -14,6 +14,10 @@
 
 𒌶𒆠 𒋀 𒀕 𒆠 𒋀𒀊𒆠 Urim 𒋀𒀕𒆠 Uru أُوْر ʾūr אוּר  
 
+𒉣𒆠 Eridu
+𒀕𒆠 Uruk
+𒌓𒀕𒆠 Larsa
+𒋀𒀕𒆠 Ur
 
 𒌫 UR2 [[UR]]™ root base basic basis limbs cover  
 𒌫 ÚR [[river]] [[rhein]] RU [[𒊒]]  

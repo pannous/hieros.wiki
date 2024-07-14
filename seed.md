@@ -21,7 +21,9 @@ seed ⇔ [[wheat]]
 
 𒋢𒌓	 su-ud	sud	seed "plant"
 
-𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári  
+𒊺 ŠE² सस्य sasya! 𓎤 𓏤 𓌽 𓏥 #sšr 𓋴 𓍱 𓂋 𓌽 𓏥 ŠE'um šiprim σῖτος grain [[seed]]
+
+𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári <> жито žito grain
 𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | ⇔ seed 𓋴 𓇟 𓂋 𓂧 𓌗  
 
 𓉻 𓂝 𓄿 𓂝 𓂺 | divine seed (sperm) |  

@@ -9,3 +9,5 @@ ASILAX	𒂬
 ASILAL	𒂰
 ASILAL3	𒂢
 ASILAL4	𒂤
+
+silver 𒆬𒌓

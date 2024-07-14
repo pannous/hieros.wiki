@@ -40,8 +40,15 @@
 𒌨𒌅 	ur-ṭu
 𒌨𒌅 	a dove
 <>
-𒌨𒊭𒉡 	ur-ša-nu
+𒌨𒊭𒉡 	ur-ša-nu <> יוֹנָה ˢyoná
+𒌨𒊭𒉡 	pi?ša-nu pisin pidgeon
 𒌨𒊭𒉡 	wild dove
+<>
+𒀀𒄯𒊓𒉡    a-ur₅-sa-nu
+𒀀𒄯𒊓𒉡    a-mur-sa-nu
+𒀀𒄯𒊓𒉡    a-mur-… mirahpati მტრედი mṭredi ϭⲣⲟⲟⲙⲡⲉ ϭⲣⲟⲙⲡⲓ crompi 
+𒀀𒄯𒊓𒉡    a-mur-…  𓏠 𓈖 𓏌 𓅱 𓅭 𓇡 
+𒀀𒄯𒊓𒉡    wild pigeon ≈ dove
 
 [[complement]] :
 𓆈 | dove | ⋍ •salampati 🕊 sarampati! > columbus saeampati 𒋧𒈠𒌅 sum-ma-tu “dove” ⇔   

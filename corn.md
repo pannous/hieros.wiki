@@ -8,6 +8,8 @@
 
 𓂋 cereal > غَلَّة ḡalla) =>  غَلَّ ḡalla, “to yield”  
 
+𓎤 corn ŠE 𓎤𓏤𓌽𓏥 #sšr 𓋴 𓍱 𓂋 𓌽 𓏥 𓊘𓌽 শস্য śosśo 𒊺 ŠE'um šiprim grain 
+
 <?> Greek  
 κεχρί kechrí  
 κριθάρι krithári  

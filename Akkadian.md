@@ -374,3 +374,5 @@ Deklination in Keilschrift und Transliteration
 šar-ra-am šar-ra-tam be-el-tam da-an-na-am da-an-na-ta-am
 šar-ru šar-ra-tum be-le-tum da-an-nu-tum da-an-na-tum
 šar-ri šar-ra-tim be-le-tim da-an-nu-tim da-an-na-ti-im
+
+𒌝 -um -on superfluous Akkadian suffix <> 𒍑 -uš -us

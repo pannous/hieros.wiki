@@ -17,6 +17,21 @@
 Subartu Azuḥinum  
 Subaria Assurinum  
 
+𓋴 𓂋 𓀔 𓀀 𒍢𒄭𒅕𒈠 ṣe-ḫe-er-[m]a ṣeḫerma "•green" "young"
+
+𒀀𒄯𒊒     a-ᵍḪAR-RU ≈ Ašur
+𒀀𒄯𒊒     toponym for Syria and the West, younger child 
+
+𒀀𒄯𒊒     a(mu)-ur₅-ru Amurru
+𒀀𒄯𒊒     a-mur-ru Amurru
+𒀀𒄯𒊒     (a cultic performer), Amorite(s), Amurru, junior, ruffian, scoundrel, social inferior, toponym for Syria and the West, younger child 𓌸 𓂋
+
+𒀀𒄯𒊓𒉡    a-mur-sa-nu
+𒀀𒄯𒊓𒉡    a-mur-… mirahpati ϭⲣⲟⲟⲙⲡⲉ ϭⲣⲟⲙⲡⲓ crompi
+𒀀𒄯𒊓𒉡    a-mur-…  𓏠 𓈖 𓏌 𓅱 𓅭 𓇡 
+𒀀𒄯𒊓𒉡    wild pigeon
+
+
 𒀀𒋛𒊑 a-si-ri asiri əsir يسير yasīr Asyrer "prisoner of war" ⇔ 𓋴 𓐓 𓌇 𓋹 Syrian < 𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Sqiri գերի geri  
 
 𒀀𒋩𒊏 ʷa-sur-ra   ʷasura  Wasser "water from the depths"  

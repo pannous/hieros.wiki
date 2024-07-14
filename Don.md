@@ -86,3 +86,6 @@ dim3 	𒈗  	don
 
 𒄿𒈾𒀜𒁲𒅔 i-na-ad-di-in
 𒄿𒈾𒀜𒁲𒅔 give up, hand out (*ent-don)
+
+𒄿𒈾𒀜𒁲𒅔 i-na-ad-di-in entreichen
+𒄿𒈾𒀜𒁲𒅔 give, pay √don

@@ -2,7 +2,8 @@
 
 𓃀𓃀𓂋𓏤𓈉 Babylon Babarion Barbar/Baba.land𓈉  
 𓂋
-𒆍𒀭𒊏𒆠 Bāb.Iraⁿ 𓇼𓊹 Inri "Gate of God(s)"  
+𒆍𒀭𒊏𒆠 Bāb.Iraⁿ 𓇼𓊹 Inri "Gate of God(s)" <> Theran 𓊹 𓏏 𓂋  𓊹 𓈖
+𒆍𒀭𒊏𒆠 Bab.Iluⁿ [[PSM]]
 ⇔  
 𒆍 bābu [[door]] / [[gate]]  
 𓉐 باب bāb  

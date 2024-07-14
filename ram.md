@@ -13,9 +13,12 @@
 𒇻 LU lamb/ram  
 
 
+
+
 𒀀𒇻 bu₄lu bull #alu mû'ru ru.ma "ram"  
 
 𒄠 ʳam #rīmu "wild bull"  
+𒄠 ʳam #rīmi 𒄞𒄠 GU₄AM "wild ox"
 
 𒊑𒈬  ri-mu ram  
 𒊑𒈬  wild bull  

@@ -1,6 +1,9 @@
 [𓂋](𓂋) 𓂋𓂋𓂋 𓇠 𓌽 𓌾 𓌿 𓍀 Gerste  
 [[󲅼]]
 
+𒊺 ŠE'um šiprim grain corn
+𒊺 ŠE 𓎤 𓏤 𓌽 𓏥 #sšr 𓊘𓌽	শস্য śosśo!
+
 𒄀𒈾 giʳna ⇔ [[grain]] vs [[cane]]  
 
 𒊺𒈗 ripe grain <> [[crown]]

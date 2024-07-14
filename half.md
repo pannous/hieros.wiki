@@ -39,6 +39,8 @@
 𒈦 MAŠ < MAD [[mid]] in 𒈦 medi mišlu "half"
 𒈦 MAŠ [[mesh]] < MAD in 𐎎𐎄𐎍 madl 𒈦𒈝 mašlum	basket
 
+𓏇  𒈪𒅖𒆷𒉌 mi-iš-la-ni miš'lani meso < mitte "half" 
+
 𒄽𒁍 	ḫup-pu gap guvã gavrã حُفْرة ḥufra حرق ḥarʾ "hole" <> halb half
 
 ḪAL [[𒄬]] half  

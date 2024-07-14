@@ -19,3 +19,6 @@ see [[Seth]] [[𓃫]] [𓃩](𓃩) [[𓃪]] [[𓁣]]
 šá-nam-ma ina GIŠ.GU.ZA-ka ú-še-šab
 someone ina chaisse kyou u'sesshab
 make someone else sit on your throne. 
+
+𒅁𒊺𒁴 ep-še-tim op-set™
+𒅁𒊺𒁴 prepare, set up

@@ -18,7 +18,7 @@
 𓆓𓆑 نَفْس (ar) nafs ⇔ nakas𓆑phyth(on)  
 𓆓𓆑 phython'y 𓆑ponoʻī  
 
-
+𒋗𒌑 šu-u he (himself) <> 𒊭 ša 𓇓 su 𒋗 šu [[que]]
 
 𓆓𓆑 εαυτός selbst ⇔ ipso ipsa itse пос pos pats pati  
 sadiri selber [[bd]]  

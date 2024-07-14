@@ -34,3 +34,10 @@
 𐤅𐤕𐤌𐤀 𐤟 𐤌𐤇𐤍𐤕 𐤟 𐤏𐤋𐤉 𐤟 𐤂𐤁𐤋 
 w'tmʾ 𐤟 mḥnt 𐤟 ʿly 𐤟 gbl
 or a commander of the army [will rule/ march] over Byblos 
+
+𒄿𒇷𒅅𒋗 𒄿𒅋𒆷𒀝 i-li-ik.šu i-il-la-ak 
+𒄿𒇷𒅅𒋗 𒄿𒅋𒆷𒀝 "walk his walk" i.e. perform his ilkum-service
+
+𒄿𒇷𒅅 𒀀𒁉𒋗 𒀀𒆷𒄭𒁁 𒆷 𒄿𒇷𒄿
+ʷi-li-ik a-bi.šu ʷa-la-kam la ʷi-le-i
+cannot perform his father’s ilkum-service

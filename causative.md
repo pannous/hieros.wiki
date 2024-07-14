@@ -117,7 +117,7 @@ bend ⇨ serpent ⇔  ἕρπω (hérpō) [harpy](harpy)!
 guard,wehr ⇨ gewähr (guarantee, warranty)  
 fahr ⇨ safari 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 (travel) < caporeía 𓐍 𓊪 𓂻 = travel ⇔ [[curve]]  
 far ⇨ safari  𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 journey  ⇔ 𓍯 𓄿 𓈐 far  
-semen ⇨ sesame  
+semen ⇨ sesame  𒊺𒄑𒉌 še.is.mu₅ 𒊭𒈦𒌑𒈬 	ša-maš-šam-mu
 lone ⇨ silence, [[salam]]  
 Kante ⇨ Secante  
 greg ⇨ segregate  
