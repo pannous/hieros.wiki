@@ -10,7 +10,7 @@ Female syllable ⇔ youth, gymnasium
 Female syllable ⇔ [[con]]sort [[kin]]  
 
 𒊩𒆳 GEME₂ γᾰμος gamos ⲍⲁⲙⲟⲥ جنجۍ ǰanǰə́y bride@groom  
-𒊩𒆳;𒄄𒅔	geme₂;gi4-in	geme gymne gini "female worker"	⇔ 𒌉𒁹 genna young [[child]]  
+𒊩𒆳;𒄄𒅔	geme₂;gi₄in	geme gymne gini "female worker"	⇔ 𒌉𒁹 genna young [[child]]  
 
 𓋴 𓆛 | woman who breast feeds | 𓁔 Gyne / Syne?
 
