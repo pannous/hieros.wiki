@@ -38,3 +38,9 @@ A62	𓁇	Asiatic		Asiatic
 𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | over quer עֲבָר avár +++ I18N off-ir fahr ++<<
 𓂝 𓊪 𓅱 𓂋 𓏤 | an Asiatic people | Ophuri ➙ Ephraim Abru = / Hebrew / Afrikan
 𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | sailors, workmen | Afrikan < Ap.Row <> Hapiru? aviation
+
+
+𒆵 ≈ 𒀴 in 
+𒆵 #aššatum Asiatin [[asian]]
+𒆵 #nadītum Nutte <> 𓏏 ≈ 𒌓 utu/tam 
+𒆵 GEME 𒊩𒆳 GEME₂ [[gyne]] female slave vs 𒀴 ᵛÌR ʷARAD male worker

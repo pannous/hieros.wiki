@@ -11,3 +11,6 @@
 
 судзын (suʒyn)	цæфсун (cæfsun)  
 
+
+𒐊𒃲𒇻𒌑𒅆 i-ḳal-lu-u2-ši iqallûši 
+𒐊𒃲𒇻𒌑𒅆 burn (a woman) <> έγκαυ călŏr “heat” <> Ikarus 

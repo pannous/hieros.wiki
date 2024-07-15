@@ -33,3 +33,6 @@ Baias Box "stall"
 𒂍𒆪𒄯𒊑 	storehouse  
 
 𒁉𒊭 bi-ša property
+
+𒉿𒀸𒁀𒀜 wa-aš-ba-at √habit @ beith
+𒉿𒀸𒁀𒀜 live, living in

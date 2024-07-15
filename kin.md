@@ -1,5 +1,5 @@
 [𓌢](𓌢)  
-𒆠 𒉌 qi-ni kin
+𒆠𒉌 qi-ni kin
 [[𒁶]]𒋾 kimtu  𒁶𒌅 	kim-tu common kin'dom “family”  
 [[𒆥]] KIN	𒇐
 [[syn]] [[con]] [[com]] [[gyne]]  οικογένεια oikogéneia  
@@ -13,6 +13,8 @@ goni "blood" @ Zazaki
 
 𒌺 UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )
 
+𒊩𒆳 GEME₂ γᾰμος gamos ⲍⲁⲙⲟⲥ جنجۍ ǰanǰə́y bride@groom  
+𒊩𒆳;𒄄𒅔	geme₂;gi₄in	geme gymne gini "female worker"	⇔ 𒌉𒁹 genna young
 
 
 𓀊 𓀀 𓁐 𓏥		associates, family  

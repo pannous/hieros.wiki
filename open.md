@@ -36,6 +36,13 @@
 𓅱 𓎼 𓋴 𓌪 𓂝 | cut open, gut (fish etc..)|un.gut/cut / cui.gut/cut  
 𓅱 隹开 | Kü=cui隹➙开kāi=open|  
 
+
+𒅁𒋼𒈠 	ip-te-ma
+𒅁𒋼𒈠 	open(ed), release(d)
+
+𒅁𒋼𒋼 ip-te-te
+𒅁𒋼𒋼 open (ed)
+
 𒅅𒋺 gal… খোলা khüla  खुल्ला khullā کھلا khulā ꠈꠥꠟꠣ kúla "open"
 𒅅𒋺 gal… ачылгъан açılğan ≈ 开着 kāizhe  𒅅𒋺  gal.tak <> ἀνοικτός an¬oiktós
 

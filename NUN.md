@@ -58,3 +58,6 @@ woman ,эмэгтэй (emegtej),"MAGT, oma.ta"
 ⇔ [[con]]sort [[kin]]  ⇔ youth, gymnasium  
 
 𓎼 𓂜 𓈖 𓀉||weak|⇔ 𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ niño new youth  
+
+
+𒀀𒉿𒅋𒌓 a-wi-il-tam awīltam woman vs [[vir]]

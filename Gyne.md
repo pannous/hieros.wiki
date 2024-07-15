@@ -9,8 +9,10 @@
 Female syllable ⇔ youth, gymnasium  
 Female syllable ⇔ [[con]]sort [[kin]]  
 
-𒊩 𒆳 GEME₂ γᾰμος gamos ⲍⲁⲙⲟⲥ جنجۍ ǰanǰə́y bride@groom  
+𒊩𒆳 GEME₂ γᾰμος gamos ⲍⲁⲙⲟⲥ جنجۍ ǰanǰə́y bride@groom  
 𒊩𒆳;𒄄𒅔	geme₂;gi4-in	geme gymne gini "female worker"	⇔ 𒌉𒁹 genna young [[child]]  
+
+𓋴 𓆛 | woman who breast feeds | 𓁔 Gyne / Syne?
 
 𒌍 𒌋𒌋  sin-niš  gynes female women  
 
@@ -52,3 +54,5 @@ gymne •gymene sym-[[man]]
 𒌍 𒌋𒌋  [[sin]]niš  gynes women ⇔ yin 阴  
 
 𒎎 [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone” 𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne  
+
+𓋴 𓄟 𓋴 𓏯 | deliver (woman) |
