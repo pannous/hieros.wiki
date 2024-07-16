@@ -1,4 +1,4 @@
-𒈮 𓍊 𓍛 𓍐 𓌂 𓌃 ματσόλα matsóla mace mallet hammare [[hammer]]  
+𒈮 𓍊 𓍛 𓍐 𓌂 𓌃 𓏱 ματσόλα matsóla mace mallet hammare [[hammer]] µbeat 𒉺 
 
 𒈮 ≈ 𓍊 astonishing wanderword with deep links  
 
@@ -52,6 +52,9 @@ _𒂵𒊏𒁍 [[scrape]]
 
 𒈠𒊭𒁺 	ma-ša-du  𐎎𐎃𐎕 mḫṣ ⇔ mace 𒈠𒄩𒍮 maḫāṣum מָחַץ māḥaṣ  
 𒈠𒊭𒁺 	to beat, strike (with disease)  
+
+𒈠𒄩𒍣𒅎 ma-ḫa-ṣí-im
+𒈠𒄩𒍣𒅎 beating
 
 𓇥 𓂋 gemære 𓇋 𓐝 𓅓 𓇥 𓂋 𓊅 Gemäuer •Gemäuçer @ [[mace]]  
 

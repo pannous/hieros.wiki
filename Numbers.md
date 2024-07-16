@@ -71,6 +71,7 @@ the same numerals can appear in different numerical systems with different value
 
 [[Linear-A]] Numbers  
 𐝆 1/2  𐝆𐙕 ?  
+_ 1/3 ?
 𐝃 1/4  𐝄 𐝅 𐙽 𐘭 ? in 𐛴 	𐛵 𐛶  
 𐝂 1/5  
 𐝀 1/6  
@@ -660,7 +661,9 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 𒑠 ¼ 𒑢 ¼  𒑡 ⅙ 𒑟 ⅛ aš 𒀸? 𒑣 ¼ GUR  𒑤 ½ GUR 𒄧   GURUN  𒍴 DAG  
 
-𒑚 ⅓  𒑛  ⅔ 𒑜 ⅚  
+𒑚 ⅓  šalšat 1/3 𒊭𒇻𒍑𒌓 ša-lu-uš-tam šaluštam
+𒑛  ⅔ 
+𒑜 ⅚  
 
 𒋙	⅙ 𒑝 ⅓  𒑞 ⅔  
 
