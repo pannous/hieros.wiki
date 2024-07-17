@@ -52,3 +52,8 @@ baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτ�
 
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱		horse chariot | 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/ Cannanean: markabti Akkadian: narkabtu  
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱		horse chariot | մարտակառք martakaṙkʿ… מֶרְכָּבָה merkāḇā ⇔ مَرْكَب markab, “ship, saddle”  
+
+
+𒋼𒅁𒋾𒁴 te-ep-ti-tim تَهْذِيب tahḏīb
+𒋼𒅁𒋾𒁴 cultivation
+<> 𒅁𒋾𒁴 ep-ti-tim 𐭠𐭡𐭠𐭣𐭠𐭭𐭩𐭤 ʾbʾdʾnyh /ābādānīh/ opus

@@ -8,6 +8,7 @@
 𓆓 𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / [[𒆠]] 𒉈 𒈠 qí-bí-ma :  
 𓆓 𓂧 discuss / qais/ quoth / quest / quatschen / cwæd / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  ⇔  Hadith  
 𓆓 𓂧 quote quiz chat 𒅗𒌤	gu₃de₂ say sais #šasû 𒅗𒁆	gu₃dub₂	shout  
+𓆓 𓂧 𒅅𒋫𒁉 iq-ta-bi quoth
 
 𓆓 𓂧 θātiy (old persian)  
 𓆓 𓂧 diδe 𓆗𓆗 **dice** decir dictate justice  𓂧𓇓𓅱𓀁 call (to) : √dicer tratschen [𓆄](𓆄)𓆄𓆗𓆗  
@@ -33,6 +34,7 @@
 𒋡𒁍 	command, speak, to say 2. to fall down, collapse  
 𒀝𒁀𒀀 ag-ba-a Gebot "command"  
 𒀝𒁀𒀀 ag-ba-a gebat "commanded" ⇔ mighty?  
+𒅅𒋫𒁉 iq-ta-bi quoth
 𒅅𒁍𒉌 ig-bu(ni)  
 𒅅𒁉𒋳 iqbīšum 𓆓 𓂧 / 𓆓 𓂧 𓆑 / 𓆓 𓂧 𓇓  quoth : he said (𒋳 to him)
 𒋳𒁉𒄿 taq-bi-i talk-babbel

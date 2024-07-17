@@ -14,6 +14,10 @@ END! used at the end of a list to indicate the last item
 
 [[𓂢]] [[𒌑]] Ú #ammatum "Elle" #KÙŠ
 
+𒌑 further furthermore:
+
+𒈠 maˢ moreover "and"
+
 # auch 𐌰𐌿𐌺
 𒀝 AK 𒀀𒀝;𐎹𒀝;𒄿𒀝;𒀀𒀀𒀝  ayak; a-ak; ya-ak 𐌰𐌿𐌺 auk auch ye'ek	 "and" @ Elamite  
 𒅇 •ak •auch 𐌰𐌿𐌺 •Eck  

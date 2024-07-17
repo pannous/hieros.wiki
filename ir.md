@@ -7,5 +7,7 @@ irba [[𓇍]] #ỉỉ #jj <> [[𓇋𓇋]]
 gir [𓅨](𓅨)[𓃱](𓃱) gvery  
 eyer [𓁹](𓁹) #iri 𒀀𒅆	er₂ «ir> = fair : = meye' = [[make]] / do  
 
+ḫarrānim journey
+
 [[𓂡]][[𓂞]] [[𓂦]] yi = to do @ Hausa  
 𒃡	ur₃ "to go along" ≈ 𒃣	ur₁₄

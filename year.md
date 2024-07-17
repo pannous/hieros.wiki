@@ -5,6 +5,7 @@
 𒈬𒀭𒈾 #sanat  𓇳☉☀☼🌞  vs  
 𒈬𒀭𒈾 •Monat mu.an.na 🌑🌒🌓🌔🌕🌖🌗🌘 [[𒈬]] 𒑱𒑱𒀸𒑱 [[𒌍]] [[month]] 𒀀𒉡 mû.nu moon "time" monsun  
 
+𒈬 𒐈 𒄰 3 years
 
 𓇳 արեւ ɑˈɾɛv ⇔ Jahre [[year]]  
 

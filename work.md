@@ -9,6 +9,8 @@
 𓅡 𓎡 𓂡 | WORK, work (for someone), pay taxes, work (horses), carry out (a task), enslave |  
 𓅡 𓎡 𓂡 -ficiar -fector -factor @ factory
 
+𓅡 𓎡 𓀀 𒈦𒂗𒆕 MAŠ.EN.KAK "workman"
+
 # work force @ factory
 𐀺𐀒 	woʳko Fοργός Werker worker "maker"  
 𐀸𐀭	weʳsa Fεσσα √faire werk [[work]] [[make]]

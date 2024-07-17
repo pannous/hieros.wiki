@@ -17,6 +17,8 @@
 
 𓇳 𓄟 𓋴 𓋴 Rimush 𒌷𒈬𒍑 Urumuuš, son of Sargon and Queen Tashlultum <> Abraham? 
 
+𓇳 𓄟 𓋴 𓋴 remorse & mercy @ Hammurabi
+
 Moses as founder of a world religion. 
 The paralells between the myth of Rimuš's father, Ramesses and Moses are striking: orphan floating in a basket…
 

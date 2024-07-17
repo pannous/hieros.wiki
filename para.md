@@ -29,3 +29,7 @@ to look at
 
 
 𐀡 -𐀃-𐀁-𐀐-𐀳-𐀪-𐀊	po-o-e-ke-te-ri-ja	pokers nippers  
+
+
+𒉺𒃼𒊭 pa-gàr-ša <> paragon
+𒉺𒃼𒊭 protect (herself)

@@ -8,7 +8,9 @@
 𒀀𒄩𒌅 	a-ḫa-tu ⇔ achim  
 𒀀𒄩𒌅 	sister  
 
+𒀸𒊭𒀜  aš-ša-at
 𒀸𒊭𒌅 	aš-ša-tu  
+𒀸𒊭𒌓 	aš-ša-tam 
 𒀸𒊭𒌅 	wife  
 
 𒁮 aššatu  

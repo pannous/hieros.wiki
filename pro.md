@@ -137,3 +137,7 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 𒉽𒋀;𒉽𒂊𒋀	pa₄-šeš;pa5-šeš	pašeš	foremost	prosis first 		#ᶠašarēdu ᶠersteres
 
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn पुरुष puruṣa > vyriškas vyrų > vir
+
+
+𒉺𒃼𒊭 pa-gàr-ša <> paragon
+𒉺𒃼𒊭 protect (herself)

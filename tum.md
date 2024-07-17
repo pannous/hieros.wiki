@@ -7,7 +7,7 @@
 We use '™' as abbrevation for TUM < terminal [[𓏛]]  
 
 [[𒁴]] -tim ⋍ 𒌈 -tum  
-𒌈 -tum abstract noun suffix ⇔ -[[tion]] -[[ty]]  
+𒌈 -tum abstract noun suffix ⇔ -[[tion]] -[[ty]] -[[𒁴]] tim
 𒌈 tum e.g. Reichtum  
 𒌈 dom e.g. freedom  > [[ism]]  
 
@@ -15,7 +15,6 @@ We use '™' as abbrevation for TUM < terminal [[𓏛]]
 𒉌𒅅𒌈	(ṣal)li₂ig-tum	“selection”  
 
 𒌅 TU -[[ty]] -[[tum]] 𒀊𒁍𒌅 	ab-bu-tu  fatherhood  
-
 
 
 [[𒉆]] SÍN šīm  
@@ -43,3 +42,10 @@ Elusive / lost / silent -tum (french -ent)
 Mahātmā  Mahā.tmā "great-souled" "venerable"  
 
 𒀀𒅈𒌈 mu.ar{tum} մարջան marǰan مَرْجَان marjān 𓈗 "coral"  
+
+𒅗𒅆𒅆 ka-ši-ši Kassierer
+𒅗𒅆𒅆 debt-exactor
+
+𒆠𒅖𒊭𒁴 ki-iš-ša-tim Kassierertum
+𒆠𒅖𒊭𒁴 debt servitude
+

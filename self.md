@@ -19,6 +19,7 @@
 𓆓𓆑 phython'y 𓆑ponoʻī  
 
 𒋗𒌑 šu-u he (himself) / this / said… <> 𒊭 ša 𓇓 su 𒋗 šu [[que]]
+𒅆𒐊 ši-i she (herself) / this / said / self / aforesaid
 
 𓆓𓆑 εαυτός selbst ⇔ ipso ipsa itse пос pos pats pati  
 sadiri selber [[bd]]  

@@ -42,3 +42,7 @@
 󴍣 󴍨 󴍩 󴍪 󴍫 󴍬 󴍭 󴍮 󴍯 󴍰 󴍱 󴍲 󴍳 󴍴 󴍵 󴍶 󴍷 󴍸 󴍹 󴍺 󴍻 󴍼 󴍽 󴍾 󴍿 󴎀 󴎁 󴎂 󴎃 󴎄  󴎉 󴎊 󴎋 󴎌 󴎎 󴋆 󴋇 󴍊 󴌿 󴍂  
 
 𒋛𒄀𒀀 MAL.GE.A gagîm  communal house
+
+𒐊𒄷𒊻𒈠 i-ḫu-uz-ma īḫuz-ma
+𒐊𒄷𒊻 i-ḫu-uz a'house
+𒐊𒄷𒊻 marry

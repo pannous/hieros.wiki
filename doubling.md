@@ -144,3 +144,11 @@ using full [[𓂋]] χοῖροn ⋍ corn
 
 
 𐘥 KE ≈ ኮከብ kokäb 𓋴 𓃀 𓇼  كَوْكَب kawkab < 𐎋𐎁𐎋𐎁 kbkb kabkab 𒀮 𒀯 kakkabum  
+
+
+𒅗𒅆𒅆 ka-ši-ši Kassierer
+𒅗𒅆𒅆 debt-exactor
+
+
+𒈪𒅎𒈨𒂊 mimmê property <> маёмасць majómascʹ majetek omaisuus менчик mencik
+𒈪𒅎𒈨𒂊 mimmê property <> مَال māl مُلْك mulk milk мүлік mülık emlak 

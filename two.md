@@ -37,3 +37,5 @@
 𒁉 •bos² ⇔ 𒋫 Taur²  
 
 both  
+
+𒍑𒋫𒊭𒈾𒈠 uš-ta-ša-na-ma twice

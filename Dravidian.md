@@ -57,3 +57,7 @@ maaNavi 	student ⇔ ⲙⲁⲑⲏⲧⲏⲥ mathe maat:truth
 
 Fish is reconstructed as "min", compare Nem=🌢 𓈖 Mean [Menes](Menes)⋍Narmer and nun=fish in semitic groups.  
 𓎔 𓎛 𓇋 𓇋 𓏏 𓆛 𓏥 Nauhrith ⇔ [Narmer](Narmer)  or Filhith ⇔ fillet fi'ish filth 𓊠  
+
+
+𒉆 𒇽 𒍇 nam-lu2-ulu3 mankind
+𒉆𒇽𒍇 namruulu ≈ నరులు narulu @ Dravidian

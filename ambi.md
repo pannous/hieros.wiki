@@ -115,3 +115,5 @@ bein⇔jaMB
 
 
 Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian  
+
+𒈠 µbut µboat ambivalence

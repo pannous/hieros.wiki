@@ -18,6 +18,8 @@ wir ⋍ [[man]] ⇔ wǒ:[mén](min)  我门
 
 𒀀𒉿𒇻 a-wi-raᵐ vir "man" in 
 
+𒄩𒉿𒊑 ḫāwirī ϩⲁⲓ ϩⲉⲓ (first) husband, man  <> sir
+
 Hammurabi ("šumma awīlum awīlam", if a man another man…)
 𒀀𒉿𒈝 a-wi-lum awīlum (subject)
 𒀀𒉿𒇴   a-wi-lam awīlam (object)

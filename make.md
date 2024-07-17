@@ -2,7 +2,7 @@
 𓁹 ⇔ 𒄿𒉡 	eyeⁿ, job  
 𓁹 ⲓⲣⲓ [[faire]]  
 
-𒈠 MA ≈ 目	 mù ≈ 𓁹 moy/mir in -𒈠 [[make]] suffix [[𓌵]]
+𒈠 MA ≈ 目	 mù ≈ 𓁹 moy/mir in -𒈠 [[make]] [[𒈠]] suffix [[𓌵]]
 
 𒋾 TI ⋍ 𒅆 SI see (after it)  
 𒋾 TI to do [[𓁹]] 𒁕𒀀𒌋𒄿𒅖 	/dāuīs/ "eye" video :  

@@ -22,6 +22,9 @@ eat eţ ečč šš essen @ Berber
 𒀀𒅗𒇻 	a-ka-lu  
 𒀀𒅗𒇻 	bread, food , loaf, to eat  
 
+𒀀𒅗𒅆 a-ka-lim
+𒀀𒅗𒅆 something to eat 
+
 𒌋𒆰𒇻 	u-kul-lu  
 𒌋𒆰𒇻 	provisions, subsistence  
 

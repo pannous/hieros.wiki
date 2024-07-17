@@ -375,8 +375,12 @@ man ≈ [[𓐝]] [[𓐛]] mere mǣre (border, part) 𒈥 part(ner) 𒈠𒆷
 
 三菱 Mitsubishi "three rhombi"  
 
+𒈬𒋾 muti (former) husband
+𒈬𒐼 mu-sà
 
 𒌦 UN people #nišu :  
 𒉌𒋗  ᵍni-šu genesis  
 𒉌𒋗  ᵐni-šu Menschen 𓄟  
 𒉌𒋗  humanity, people ⇔ human  
+
+𒄩𒉿𒊑 ḫāwirī

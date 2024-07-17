@@ -14,7 +14,7 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 2nd p. 		|𓏏𓈖𓏪	|-tn 	|𓍿𓈖𓏥 tn𓏥 		|ton,thine,τιμή 𒆪𒉡 [[𒆪]] [[𒉡]]  … 𐌅𐌍  
 3rd p. 		|𓋴𓈖𓏪	|-sn 	|𓋴𓈖𓏥 sn𓏥 		|𒋙𒌦 šúun 𒋙𒉌šúni 𒅆𒈾 šina  𐌄𐌉𐌍 semn⋍them (their)  [𐌄](ε)  
 
-𓋴𓈖𓏥 šunūti 𒋗𒉡𒋾 𒋙𒉡𒋾  
+𓋴𓈖𓏥 šunūti 𒋗𒉡𒋾 𒋙𒉡𒋾 they
 
 # plural 𓈖𓏥 -n
 Note the International [plural](Plural) marker -n 𓈖𓏥  
@@ -215,6 +215,7 @@ Köner "He, king"
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämät @ Uralic
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämliche nazur : na'ur : nar nieser vs dieser?
 
+𒋗𒉡 šunu seine / their 𓋴 𓈖 𓏥 
 
 # [[Akkadian]]
 Selbständiges Personalpronomen

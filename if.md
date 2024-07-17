@@ -56,3 +56,4 @@ Balkan: а́ко (bg)
 𒈜𒁆𒋗𒃻𒌉𒇲		tukum	soon, perhaps; if	… ⚠️		#surri;šumma 	if
 
 𓇋 𓂋 ≈ 𓆄 𓂋 𒋳𒈠 	šum-ma sei… if in case (legal case) 𓂋 mouth
+𓇋 𓂋 ≈ 𒀀𒋳𒈠 a-šum-ma assume as… (𓂋 os latin roman reading)
