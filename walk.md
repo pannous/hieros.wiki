@@ -42,3 +42,5 @@ or a commander of the army [will rule/ march] over Byblos
 𒄿𒇷𒅅 𒀀𒁉𒋗 𒀀𒆷𒄭𒁁 𒆷 𒄿𒇷𒄿
 ʷi-li-ik a-bi.šu ʷa-la-kam la ʷi-le-i
 cannot perform his father’s ilkum-service
+
+𒉿𒍣 waṣí vas goes out

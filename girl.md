@@ -6,6 +6,8 @@
 
 𓅭 pute poulet poule “hen” Latin pullus πῶλος pôlos “foal; young girl”
 
+𒂍𒄄𒀀 É.GI₄A girl "bride"
+
 # Göre = Girl + Kerl
 
 𓐍 𓇋 𓇋 𓀔 Göre κόρη kórē [[child]]

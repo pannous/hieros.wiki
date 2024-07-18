@@ -141,3 +141,6 @@ The Greek forms of Egypt (Αἴγυπτος) were borrowed from Late Egyptian (A
 emoji ≈ emoticon emotion? e (絵, 'picture') + moji (文字, 'character') [[mot]]
 
 𓇆 𓅩 𓈗 | Mediterranean Sea | wꜣḏ-wr ≈ water "big green"  [[PSM]]
+
+cemetery κοιμητήριον (koimētḗrion), from κοιμάω (koimáō, “I put to sleep”) PSM
+𓏱 muert <> coma

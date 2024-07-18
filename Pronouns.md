@@ -215,7 +215,7 @@ Köner "He, king"
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämät @ Uralic
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämliche nazur : na'ur : nar nieser vs dieser?
 
-𒋗𒉡 šunu seine / their 𓋴 𓈖 𓏥 
+𒋗𒉡 šunu seine / their 𓋴 𓈖 𓏥 both [[two]] [[2]]
 
 # [[Akkadian]]
 Selbständiges Personalpronomen
@@ -248,3 +248,13 @@ Gen.= Poss. Akk. Dat. Gen. = Poss. Akk. Dat. Sg. Pl.
 2. f. 𒆠 𒆠 𒆠𒅎 2. f. 𒆠𒈾 𒆠𒈾𒋾 𒆠𒈾𒅆𒅎
 3. m. 𒋗 𒋗 𒋳 , 𒋗𒌝 3. m. 𒋗𒉡 𒋗𒉡𒋾 𒋗𒉡𒅆𒅎
 3. f. 𒊭 𒅆 𒅆𒅎 3. f. 𒅆𒈾 𒅆𒈾𒋾 𒅆𒈾𒅆𒅎
+
+
+𒋆 šim
+𒅆𒅎 ši-im
+𒅆𒅎 sie-ihm 
+𒅆𒅎 him to she, he to her (suffix or free)
+
+𒆠𒆷𒇷 𒋗𒉡 𒐊𒃲𒇻𒌑 𒋗𒉡𒋾
+kalali  sunu i'ḳallū sunt
+all two shall be burned

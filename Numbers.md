@@ -657,6 +657,8 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 𒀸 1 ina ≈ one (of)  
 
+𒈦 ½ meso "half"
+
 𒄬 ½ half 𒄭 hi 𒄮 𔓷 𓇷 𓇸  
 
 𒑠 ¼ 𒑢 ¼  𒑡 ⅙ 𒑟 ⅛ aš 𒀸? 𒑣 ¼ GUR  𒑤 ½ GUR 𒄧   GURUN  𒍴 DAG  

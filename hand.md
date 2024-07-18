@@ -123,3 +123,7 @@ miotag mitten 𓐇 𓏽
 
 # possession
 𒂵𒋾 qá-ti possession
+
+# Quasten
+𒆠𒅖𒋾 qí-iš-ti qīšti
+𒆠𒅖𒋾 take (shares) <> hand

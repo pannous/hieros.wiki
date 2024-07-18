@@ -10,6 +10,9 @@
 𒂊𒁍  e-pu  𒁍 buᵏ bake 𒁍 buˡ “full”  
 𒂊𒁍  to bake, to be thick ⇔ Gebäck bulk  
 
+𒐊𒁍 i-pu √opus
+𒐊𒁍 he put, he made
+
 𒂊𒁍𒍑 e-bu-us erbaut (he)built
 
 opus [[𓆣]] schaffe shop opera opfer operation  

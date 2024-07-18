@@ -82,3 +82,6 @@ https://en.wiktionary.org/wiki/aequus#Latin
 𒋢𒈝;𒅗𒈝	su-lum;su₁₁-lum	sulum	contempt 
 
 𒅾
+
+𒌑𒊭𒇴 ú-ša-lam salam
+𒌑𒊭𒇴 out-sell, repay (dowry) <> 𒁲 ☮ 𒊩 SAL

@@ -13,6 +13,9 @@ The f component of father was consistently 'lost' amongst many branches of the a
 𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita @ [[basque]] ⇔ Eidam Adam Alter, Eltern vs 𒇻 UTU≈aita  
 𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita ⇔ ᚺᚨᛁᛏᛖ haite 𐌷𐌰𐌹𐍄𐌰𐌽 haitan heissen father-names bin …  
 
+𒀀𒋫 ᵛa-ta
+𒀀𒋫(=𒁉) "sic" orthography not sic @ Hammurabi
+
 This subtle [corruption](bad-linguistics) was noticed by ancient grammarians and may have even been the namegiver of a later misinterpreted 'ï' iota ιώτα ≈ ⲓⲟϯ eiōt.  
 While today iota often refers to the tiny yodh י dot on top of the ι, turning 'ι' into 'i', originally it may have  
 distinguished aita from Väter.  
@@ -59,3 +62,4 @@ enemy
 fat  
 
 𒂍𒀜𒁕	e₂ad-da	patrimony	patrimony	e'addak	(ge)vatter(schaft) … <<	#bīt abīšu 
+

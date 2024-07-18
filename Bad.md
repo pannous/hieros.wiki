@@ -114,6 +114,8 @@ original full reading of 𓃀 𓇋 𓈖 𓅪 "bane" might connect to bad, böse 
 𓃛 𓅱 𓇋 𓇋 𓏏 𓅪  𓏥 | wrongdoing | ⋍Isfet 𓇋 𓊃 𓆑 𓏏 𓅪  
 
 
+𒈠𒂵𒀠 ma-ga-al very bad(ly) 𓅪
+
 𓇋 𓊃 𓆑 𓏏 𓅪  
 
 # mean < moon

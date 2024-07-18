@@ -11,3 +11,12 @@
 𐌷𐌰𐌹𐌻𐍃  heilig / healed / healthy wealthy whole well < *kóh₂ilus  
 
 𒀭𒊬 [[𒂵]]𒉌 𒈗𒌷, *Shar-kali-Sharri   king of [[all]] kings  
+
+𓎟 
+
+𒀭	ilu	ilu	god	Allah		#ilu 
+𒄿𒇻	i-lu	ilu	joyful song; lament	1/wail | wail		#niûtu;qubû 
+𒄿𒇻𒀀𒇷	i-lu-a-li	iluali	mourner	Heuler		#lallāru ≈ Leier
+hail halelujah
+kyrie eleison ἐλέησον eléēson 
+from ἐλεέω eleéō, “to have pity, to be merciful” PSM

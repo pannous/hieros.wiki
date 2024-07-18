@@ -2,10 +2,17 @@
 
 [[Mother]] [[Nature]] 𓈖𓏏𓂋𓏯𓅐  ⲛⲟϣⲉⲣ = vulture ⇔ nurture vs male 'nTr' [𓊹](𓊹) andro(medar)  
 
+𓅐 𓏏 𓁐   mother|Mut.IA ⲙⲁⲥ ⲙⲁⲩ magt  
+𓅐 𓂋 𓏏 𓁐   mother [[nature]] (vulture)  
+𓄟 𓋴 𓏏 𓁒  maestra / mesther / mother mistress  (Marista?) ⲙⲁⲥ  
+
 𒈹 MUŠ [[Mother]] Maria [[Venus]] ᵛInanna < Susanna :  
 𒈹 MUŠ Ma'Ishtar Mistress  
 
 𐎶𐎠𐎫𐎠 (m-a-t-a /mātā/)
+
+𒌝𒈠𒋾 um-ma-tiʳ mother
+𒌝𒈠𒁴 um-ma-tim mothers ( semitic [[plural]] )
 
 eme2 	𒌝𒈨 	|UM.ME| Amme "wet nurse" Akk. mušēniqtu
 emeda 	𒌝𒈨 	Amme, mother
@@ -17,10 +24,8 @@ emeda   	𒌼𒈨𒁕 	Amme, mother
 
 𒆳 mat < 𒈠𒁕	ma-da	mada 𓊖 medina 𓈉 •matria  	land, country; earth, land "[[mother]]" [[mud]]
 
-𓅐 𓏏 𓁐   mother|Mut.IA ⲙⲁⲥ ⲙⲁⲩ magt  
-𓅐 𓂋 𓏏 𓁐   mother [[nature]] (vulture)  
-𓄟 𓋴 𓏏 𓁒  maestra / mesther / mother mistress  (Marista?) ⲙⲁⲥ  
-𓂝 𓅓 𓂝 𓏏 𓈇 𓏥|a'MUD|mud Matsch < mulch < muldeins < 𐌼𐌿𐌻𐌳𐌴𐌹𐌽𐍃  
+𓂝 𓅓 𓂝 𓏏 𓈇 𓏥 | mud | Matsch < mulch < muldeins < 𐌼𐌿𐌻𐌳𐌴𐌹𐌽𐍃  
+𓂝 𓅓 𓂝 𓏏 𓈇 𓏥 | mud, muddy ground, mud-flat |  мода muta@Uralic mitu@Quechua 
 𓂸 𓏏 𓁐   mother|Schamuts חָמוֹת < 𓈙 𓅓 𓏏 Schwiegermutter > ϣⲱⲙⲓ  
 𓂸 𓏏 𓁐   mother|parent > 𓂸 penith  
 𓂸 𓏏 𓁐   mother|⇔ Braut ?  

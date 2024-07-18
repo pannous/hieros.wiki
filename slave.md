@@ -187,3 +187,5 @@ Greek coine:
 
 𒆠𒆳𒌅 	ki-nat-tu  
 𒆠𒆳𒌅 	employee, menial  
+
+𒆳 mat in 𒊩𒆳 ᵍamāt / geme₂ [[slave]] 𒊩𒆳𒄭𒀀 amātim slaves

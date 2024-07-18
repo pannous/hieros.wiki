@@ -34,8 +34,14 @@
 𒅆𒈾 	SIG₇-na™ second  
 𒅆𒈾 	two  
 
+𒆠𒆷𒆷 𒋗𒉡 ki-la-la šu-nu 
+𒆠𒆷𒆷 𒋗𒉡 kila šunu
+𒆠𒆷𒆷 𒋗𒉡 𓎟 𓋴 𓈖 𓏥 
+𒆠𒆷𒆷 𒋗𒉡 all two, the two of them, both of them [[pronouns]]
+
 𒁉 •bos² ⇔ 𒋫 Taur²  
 
 both  
 
 𒍑𒋫𒊭𒈾𒈠 uš-ta-ša-na-ma twice
+

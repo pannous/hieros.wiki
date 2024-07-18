@@ -1,5 +1,5 @@
 𓆱 𓏏 𓏤||posterior| achter (low german / dutch): behind,beyond  
-𓈌 𓏏 𓏤 #ꜣḫt Achter  [[𓈌]]  
+𓈌 𓏏 𓏤 #ꜣḫt Achter  [[𓈌]]  𒉿𒅈𒅗 wa-ar-ka wārka
 [[𒂕]] EĜER אָחוֹר acħer agter [[achter]] •aghter > "after"  
 [[𓇥]] 𓂋 𓀜 | end, hinder |  
 atrás behind @ Portu  ⇔ detrás  

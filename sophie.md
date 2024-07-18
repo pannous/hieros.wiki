@@ -14,6 +14,8 @@ sophie < scopia [[𓋴]] SC
 𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 [[sophie]] "intelligence"  
 𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 саве́т savjét soviet "advice, counsel; resolution"  
 
+𓊗 šiābum 𓊃 𓊪 𓊗 fate, destiny √ “to determine”  <> 𓋴 𓃀 𓇼 𓏤 spectate 
+
 # spectate => speculate
 
 𓋴 𓃀 𓇼 𓏤 | surveying instrument | spectroskope 𓁹 observe @ observatory  

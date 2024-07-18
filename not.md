@@ -108,3 +108,6 @@ She's not my wife.
 𓏇 ≠ 𒁲𒇻 	de-lu 	single, unique  
 
 𒀭𒉣𒇻 	an-zil-lu 	abomination, taboo  
+
+𒅔𒈾𒊍𒍝𒄴 in-na-az-za-aḫ entzieh ≠ einzieh
+𒅔𒈾𒊍𒍝𒄴 disinherited
