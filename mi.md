@@ -7,4 +7,4 @@
 [[𒈨]] mi/me mi3/mi2 𒈨𒉌 mì-ni Menge 
 
 𒈠𒊭𒇻 	ma-ša-lu misil 𓏇 equal  
-𒈪𒀉𒄩𒊑𒅖 mi-it-ḫa-ri-iš 
+𒈪𒀉𒄩𒊑𒅖 mi-it-ḫa-ri-iš 𓏇 equally

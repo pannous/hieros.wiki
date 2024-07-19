@@ -1,5 +1,7 @@
 [[𒁍]]   BU  
 
+[[𒁀]] BA ≈ 𓃀 𓍢 𓇩  in  𒊺𒁀 𒉌𒁀 𒅇 𒆥𒁀  food, oil and clothing 
+
 𓃀 𓍢 𓇩 [abstract](abstract) 𓃀 𓅱 [[𓇩]] Buch marker to turn adjectives into verbs or [nouns](Nouns)  
 
 𓃀 𓍢 𓇩  ⋍ 𓊪 𓅮 𓄿 ⋍ Ⲡ ⲡ ⋍ [[π]]  

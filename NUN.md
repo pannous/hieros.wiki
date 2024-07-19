@@ -2,6 +2,7 @@
 [[𓈖]] 𐦊𓌳  
 [[𓆛]]  
 [[𒊩]]
+[[𒉡]] NU ≈ nun in 𒉡𒁖 "nun" ≈ 𒉡𒍼 ḳadištam qadištam "holy-woman"
 [[𒉡]] NU ≈ MU in 𒉡𒉭 ᵐnu.nus 𒊩 	munus µwoman <> nun 
 [[𒎏]] NIN 𒎐 nin9 nin₉ niña	sister	
 [[𒉣]] NUN •MAN male vs [[𒊩]] MUN [[nun]]

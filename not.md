@@ -121,6 +121,9 @@ She's not my wife.
 𒈾𒊓𒄭𒅎 disinherit, disown
 
 
-𒀭𒁺𒊏𒅈 an-du-ra-ar andurār 
+𒀭𒁺𒊏𒅈 an-du-ra-ar 𓂜 andurār 
 𒀭𒁺𒊏𒅈 @andro @Andorra! አርነት ʾärnät
 𒀭𒁺𒊏𒅈 freedom
+
+𒈾𒊓𒄭𒅎 na-sa-ḫi-im 𓂜 𓏎 𓋴 𓎛 𓁷 𓂋 𓐡 𓈐 
+𒈾𒊓𒄭𒅎 remove (child) 𓂜 𓋴 𓍿 𓊃 𓍞 

@@ -40,3 +40,16 @@ Ladin: vester [[IST]]
 𒁷 ≈ 𒌋𒁇𒌋 bar ≈ [[faire]] ≈ 𒆕  
 
 𐤐𐤏𐤋 pan [[faire]] pʿl "do"  
+
+# fait
+
+𒌑𒌌 𒀀𒁉 𒀜𒋫 𒌑𒌌 𒌝𒈪 𒀜𒋾
+“ul abī atta; ul ummī atti”
+“you are not my father ; you are not my mother”  PUN
+
+𒀜 ᶠad / ᶠád / ᶠát father #abu 
+
+𒀜𒋫 at-ta as-toi est-toi
+𒀜𒋫 you (are)
+𒀜𒋾 at-ti as-tu est-tu
+𒀜𒋾 you (are) (feminine) <> fait faire

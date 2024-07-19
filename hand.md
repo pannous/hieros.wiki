@@ -124,6 +124,9 @@ miotag mitten 𓐇 𓏽
 # possession
 𒂵𒋾 qá-ti possession
 
+𒂵𒀜 qá-at •guard
+𒂵𒀜 hand, care
+
 # Quasten
 𒆠𒅖𒋾 qí-iš-ti qīšti
 𒆠𒅖𒋾 take (shares) <> hand

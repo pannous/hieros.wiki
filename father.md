@@ -16,6 +16,19 @@ The f component of father was consistently 'lost' amongst many branches of the a
 𒀀𒋫 ᵛa-ta
 𒀀𒋫(=𒁉) "sic" orthography not sic @ Hammurabi
 
+𒌑𒌌 𒀀𒁉 𒀜𒋫 𒌑𒌌 𒌝𒈪 𒀜𒋾
+“ul abī atta; ul ummī atti”
+“you are not my father; you are not my mother”  (pun:)
+
+𒀜 ᶠad / ᶠád / ᶠát father #abu 
+
+𒀜𒋫 at-ta as-toi est-toi
+𒀜𒋫 you (are)
+
+𒀜𒋾 at-ti as-tu est-tu
+𒀜𒋾 you (are) (feminine)
+
+
 This subtle [corruption](bad-linguistics) was noticed by ancient grammarians and may have even been the namegiver of a later misinterpreted 'ï' iota ιώτα ≈ ⲓⲟϯ eiōt.  
 While today iota often refers to the tiny yodh י dot on top of the ι, turning 'ι' into 'i', originally it may have  
 distinguished aita from Väter.  

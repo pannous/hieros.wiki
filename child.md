@@ -10,11 +10,11 @@
 
 𓄟 𓋴 ≈ 𒌉𒎌 #mariᵐᶥˢ ≈ Marias Moses Marien [[𓆣]]  
 
-𓄡 𓇋 𓇋 𓂋 𓀔  
-
 𓄡 𓏏 “ẖt” 𐌺𐌹𐌻𐌸𐌴𐌹 kilþei "womb" child  
 
-𒍑𒂵 #šerru छोरी chorī "child, suckling"  
+𓄡 𓇋 𓇋 𓂋 𓀔 𒍢𒄴𒊏𒄠 ṣe-eḫ-ra-am ṣeḫram ṣeḫra "baby"
+
+𓄡 𓇋 𓇋 𓂋 𓀔 𒍑𒂵 #šerru छोरी chorī "child, suckling"  
 
 𓐍 𓇋 𓇋 𓀔 छोरी chorī 𒄷𒊒 ḫu.ru ḫuru 𒄯 huru  
 
@@ -209,3 +209,6 @@ abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reve
 𒌉 TUR > 𒊊𒌉 төлкө балаһы tölkö balahı "cub" 𒊊 PIRIĜ > balahı  
 
 𓄟 maɬ 'son' @ Brahui AE mal child baby: ma-ul Kind, Baby.   @ Elamite   
+
+𒍢𒄴𒊏𒄠 ṣe-eḫ-ra-am ṣeḫram ṣeḫra 𒍑𒂵 #šerru छोरी chorī  𓄡 𓇋 𓇋 𓂋 𓀔   
+𒍢𒄴𒊏𒄠 baby, youngster <> 𒌉 TUR •țär צָעִיר tsa'ir ṣaɣir ṣeḫrum "small"

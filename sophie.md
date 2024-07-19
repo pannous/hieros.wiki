@@ -2,6 +2,9 @@
 
 𓋴 𓃀 𓇼 𓏤 | sophie, doctrine, teaching | ⲥⲁⲃⲟ ⲥⲃⲱ [[𒇴]] ešēbu uššubu ⇔ [[𒍪]] zu  
 
+𒅆𒁉𒅕 𒂵𒋾 ši-pí-ir qáⁿti "super hand" 𓆰 𓈖 𓏏 𓎨 𓏛 𓏥 Kenntnis √cane
+𒅆𒁉𒅕 𒂵𒋾 craft 𓎨 𓏏 𓏛 𓏥 
+
 𓈙 𓊪 𓀻 𓏥 
 
 sophie < scopia [[𓋴]] SC  

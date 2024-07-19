@@ -53,3 +53,6 @@ miscēre = mix, e.g. [miscegenation](https://en.wiktionary.org/wiki/miscegenatio
 Japanese: 気にする (ja) (ki ni suru), 気にかける (ki ni kakeru) care  
 
 𒅗𒊒𒌑 ka-ru-ú karū before, previously  
+
+𒂵𒀜 qá-at •guard
+𒂵𒀜 hand , care

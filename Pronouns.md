@@ -259,3 +259,7 @@ Gen.= Poss. Akk. Dat. Gen. = Poss. Akk. Dat. Sg. Pl.
 𒆠𒆷𒇷 𒋗𒉡 𒐊𒃲𒇻𒌑 𒋗𒉡𒋾
 kalali  sunu i'ḳallū sunt
 all two shall be burned
+
+𒌑𒌌 𒀀𒁉 𒀜𒋫 𒌑𒌌 𒌝𒈪 𒀜𒋾
+“ul abī atta; ul ummī atti”
+“you are not my father; you are not my mother,” 

@@ -12,6 +12,9 @@
 𓍝 𒂟 scales 𒂟 sig₅ 𒄑𒂟 ĝeš rin₂
 
 
+𒂊𒈬𒊌 e-mu-uḳ √Maß measure
+𒂊𒈬𒊌 size
+
 موسوعة  mawsūʿa encyclopedia ⇔ **measure** / width / **wissen**  
 https://en.wiktionary.org/wiki/%D9%88_%D8%B3_%D8%B9#Arabic  
 [[scope]] [[see]] [[savoir]] ?  

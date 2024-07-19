@@ -91,3 +91,9 @@ my lords
 𐎎𐎌𐎈 mšḥ annoint сма́зать smázatʹ 𒋁 šeš₂  šeš to anoint  schmieren 𐍃𐌰𐌻𐌱𐍉𐌽  salben   #pašāšu   anoint
 
 [In the Westcar Papyrus] … Medjedu … the chief lector folds aside the water to allow the retrieval of the amulet, then folds the water back. … knows the number of secret rooms in the shrine of Thoth. 
+
+
+𒈬𒊺𒉌𒅅𒁴 mu-še-ni-iq-tim 𐎎𐎌𐎐𐎖𐎚 mšnqt Nichte 
+𒈬𒊺𒉌𒅅𒁴 mu-še-ni-iq-tim 𓄟 𓋴 𓈖 𓌰 𓅓 𓁕 "nurse" 𓈖 𓌰 𓅓 𓁕 奶妈 nǎimā 
+𒈬𒊺𒉌𒅅𒁴 mušēniqtim 𓏠 𓈖 𓂝 𓁕 "nurse" 𒊩 nūtrix 
+𒈬𒊺𒉌𒅅𒁴 wet-nurse 𓐍 𓈖 𓌰 𓅓 𓏏 𓁕  кърма́чка kǎrmáčka ծծմայր 
