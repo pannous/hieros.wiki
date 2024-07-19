@@ -95,3 +95,5 @@ round 	𒅕𒉿	irpi; ir-pi
 𓏏 𓂋 𓅱 𓆵 | (dual) seasons | thru-year ! ← 3-sun 3-seasons  
 𓏏 𓂋 𓆵 𓇳 | time, season | turn ⇔ khuriega year  
 𓏏 𓂋 𓇋 𓆵 𓏮 𓅱 𓇳 𓇳 | (dual/3) seasons | tri-jahren trisuns / three-yearen sunsuns / three-suns = seasons (4 / Trier! / ⇔ san.dray day! dry dreh … 'Tag' removed! day is Anglic invention/import!  
+
+𒊭𒀜𒁴 ša-at-tim šattim zeiten suntime

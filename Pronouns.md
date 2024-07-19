@@ -249,6 +249,7 @@ Gen.= Poss. Akk. Dat. Gen. = Poss. Akk. Dat. Sg. Pl.
 3. m. 𒋗 𒋗 𒋳 , 𒋗𒌝 3. m. 𒋗𒉡 𒋗𒉡𒋾 𒋗𒉡𒅆𒅎
 3. f. 𒊭 𒅆 𒅆𒅎 3. f. 𒅆𒈾 𒅆𒈾𒋾 𒅆𒈾𒅆𒅎
 
+𒌑𒀀 -ú-a -my -mine e.g. 𒌉𒎌𒌑𒀀 "my childen"
 
 𒋆 šim
 𒅆𒅎 ši-im

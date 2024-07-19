@@ -110,4 +110,17 @@ She's not my wife.
 𒀭𒉣𒇻 	an-zil-lu 	abomination, taboo  
 
 𒅔𒈾𒊍𒍝𒄴 in-na-az-za-aḫ entzieh ≠ einzieh
-𒅔𒈾𒊍𒍝𒄴 disinherited
+𒅔𒈾𒊍𒍝𒄴 disinherit(ed)
+
+𒀀𒈾𒍝𒄴 a-na-sà-aḫ 𓂜 enterbe, enteigne
+𒀀𒈾𒍝𒄴 𐌹𐌽𐍅𐌹𐌳𐌰𐌽 inwidan infitior
+𒀀𒈾𒍝𒄴 disinherit, disown
+
+𒈾𒊓𒄭𒅎 na-sa-ḫi-im 𓂜 enterbe
+𒈾𒊓𒄭𒅎 насле́дства lišítʹ naslédstva
+𒈾𒊓𒄭𒅎 disinherit, disown
+
+
+𒀭𒁺𒊏𒅈 an-du-ra-ar andurār 
+𒀭𒁺𒊏𒅈 @andro @Andorra! አርነት ʾärnät
+𒀭𒁺𒊏𒅈 freedom
