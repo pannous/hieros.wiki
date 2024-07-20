@@ -1,15 +1,15 @@
 [𓍏](𓍏)  ⲁⲟⲩⲱⲛ ouphvn/apourwn open  
-𒅁 ᵒIB 𒅁𒋼 [[open]]ed 
+𒅁 ᵒIB 𒅁𒋼 [[open]]ed  
 𓅱 𓊪 [[𓄋]] | open| open up #wp  
 𓄋 𓊪 𓏴 | open, open up, inaugurate, part, separate, divide, judge, discern, distinguish, take| #paţāru  
-𓊪 𓎼 𓇷 𓂡 [[part]] open ⴱ ה B ≈ 𓇷 bowl 𓊪 𓎼 𓎸 (pug, Becher) 
+𓊪 𓎼 𓇷 𓂡 [[part]] open ⴱ ה B ≈ 𓇷 bowl 𓊪 𓎼 𓎸 (pug, Becher)  
 [[𒀊]] ap open…  
 𒀊𒌅 	ap-tu apertūra (window) opening, overture  
 𒀀𒁍 	a-pu 1. open, hole, opening in the ground 2. father  
-𒁁 [[part]] in 𒁁;𒁀;𒁉	bad;ba;be₂ "open"	
+𒁁 [[part]] in 𒁁;𒁀;𒁉	bad;ba;be₂ "open"  
 𒁁 BÀD باز bâz բաց bacʿ 'part เปิด bpə̀ət patúakh [[open]]  
 𒁁 apart opened فتوح aftūḥ offen  
-𓂘 פָּתוּחַ patúakh 𓊪 𓎼 𓂘 bəC/pet@Thai buɗe@Hausa ptaχ@Aramaic "open" 𓉐 𐀟
+𓂘 פָּתוּחַ patúakh 𓊪 𓎼 𓂘 bəC/pet@Thai buɗe@Hausa ptaχ@Aramaic "open" 𓉐 𐀟  
 𓎛 𓊪 𓂧 𓂐 apertus 𓉐 (Apparat zum Mund öffnen)  
 𓃹 𓉿 | open up| hoppen obun(ny) ++  
 𓃹 𓈖 𓉿 𓂡 | open, open up, rip open| 'oppen  
@@ -38,14 +38,14 @@
 𓅱 隹开 | Kü=cui隹➙开kāi=open|  
 
 
-𒅁𒋼𒈠 	ip-te-ma
-𒅁𒋼𒈠 	open(ed), release(d)
+𒅁𒋼𒈠 	ip-te-ma  
+𒅁𒋼𒈠 	open(ed), release(d)  
 
-𒅁𒋼𒋼 ip-te-te
-𒅁𒋼𒋼 open (ed)
+𒅁𒋼𒋼 ip-te-te  
+𒅁𒋼𒋼 open (ed)  
 
-𒅅𒋺 gal… খোলা khüla  खुल्ला khullā کھلا khulā ꠈꠥꠟꠣ kúla "open"
-𒅅𒋺 gal… ачылгъан açılğan ≈ 开着 kāizhe  𒅅𒋺  gal.tak <> ἀνοικτός an¬oiktós
+𒅅𒋺 gal… খোলা khüla  खुल्ला khullā کھلا khulā ꠈꠥꠟꠣ kúla "open"  
+𒅅𒋺 gal… ачылгъан açılğan ≈ 开着 kāizhe  𒅅𒋺  gal.tak ⇔ ἀνοικτός an¬oiktós  
 
 
 𒀀𒇧𒇻 	a-bul-lu  

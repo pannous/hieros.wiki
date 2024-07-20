@@ -13,20 +13,20 @@ The f component of father was consistently 'lost' amongst many branches of the a
 𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita @ [[basque]] ⇔ Eidam Adam Alter, Eltern vs 𒇻 UTU≈aita  
 𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita ⇔ ᚺᚨᛁᛏᛖ haite 𐌷𐌰𐌹𐍄𐌰𐌽 haitan heissen father-names bin …  
 
-𒀀𒋫 ᵛa-ta
-𒀀𒋫(=𒁉) "sic" orthography not sic @ Hammurabi
+𒀀𒋫 ᵛa-ta  
+𒀀𒋫(=𒁉) "sic" orthography not sic @ Hammurabi  
 
-𒌑𒌌 𒀀𒁉 𒀜𒋫 𒌑𒌌 𒌝𒈪 𒀜𒋾
-“ul abī atta; ul ummī atti”
-“you are not my father; you are not my mother”  (pun:)
+𒌑𒌌 𒀀𒁉 𒀜𒋫 𒌑𒌌 𒌝𒈪 𒀜𒋾  
+“ul abī atta; ul ummī atti”  
+“you are not my father; you are not my mother”  (pun:)  
 
-𒀜 ᶠad / ᶠád / ᶠát father #abu 
+𒀜 ᶠad / ᶠád / ᶠát father #abu  
 
-𒀜𒋫 at-ta as-toi est-toi
-𒀜𒋫 you (are)
+𒀜𒋫 at-ta as-toi est-toi  
+𒀜𒋫 you (are)  
 
-𒀜𒋾 at-ti as-tu est-tu
-𒀜𒋾 you (are) (feminine)
+𒀜𒋾 at-ti as-tu est-tu  
+𒀜𒋾 you (are) (feminine)  
 
 
 This subtle [corruption](bad-linguistics) was noticed by ancient grammarians and may have even been the namegiver of a later misinterpreted 'ï' iota ιώτα ≈ ⲓⲟϯ eiōt.  
@@ -38,8 +38,8 @@ distinguished aita from Väter.
 
 𐎱𐎡𐎫𐎠 p-i-t-a /pitā/  
 
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen > ἄρσην ᵖársēn <> person pêre
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | #ṯay πата ata <> [[father]]
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen > ἄρσην ᵖársēn ⇔ person pêre  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | #ṯay πата ata ⇔ [[father]]  
 𓆤 boss  
 𓆤 bit ⇔ patron  
 𓅭 bat ⇔ patron  
@@ -49,7 +49,7 @@ distinguished aita from Väter.
 𒋫𒀀𒋾𒅖		/tātis/ dad, father	@ Luwian  
 
 
-# [[𓅷]] der Puter π [[𓅂]]
+# [[𓅷]] der Puter π [[𓅂]]  
 
 𒀜 𒁕 𒀸 [v]ad-da-aš father ἄττα (átta), Gothic 𐌰𐍄𐍄𐌰  
 𒀜𒁕𒍪 [v]ad-da-zu father petrus 𐌰𐍄𐍄𐌰 Peterson  
@@ -74,5 +74,5 @@ enemy
 
 fat  
 
-𒂍𒀜𒁕	e₂ad-da	patrimony	patrimony	e'addak	(ge)vatter(schaft) … <<	#bīt abīšu 
+𒂍𒀜𒁕	e₂ad-da	patrimony	patrimony	e'addak	(ge)vatter(schaft) … <<	#bīt abīšu  
 

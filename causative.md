@@ -86,7 +86,7 @@ part ⇨ depart 𓍼 𓂻
 part ⇨ fruit 𓍁𓈓𓏯𓌾𓏥  
 βαρύς barús, “heavy” => s'bar schwer *swer- “heavy, grave, serious”  ⇔ super ?  
 pierce ⇨ spear  
-mud => Schmutz 𒈬𒁍 mu-dur7 mudra6 Modder "dirt(y)"
+mud => Schmutz 𒈬𒁍 mu-dur7 mudra6 Modder "dirt(y)"  
 blade ⇨ split, spalt 𓋴 𓆑 𓏏 𓌪 sword Sebel™  
 Beil балта balta 𓌏  ⇨ spalt  
 [[metz]] ⇨ [[smite]]  
@@ -117,7 +117,7 @@ bend ⇨ serpent ⇔  ἕρπω (hérpō) [harpy](harpy)!
 guard,wehr ⇨ gewähr (guarantee, warranty)  
 fahr ⇨ safari 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 (travel) < caporeía 𓐍 𓊪 𓂻 = travel ⇔ [[curve]]  
 far ⇨ safari  𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 journey  ⇔ 𓍯 𓄿 𓈐 far  
-semen ⇨ sesame  𒊺𒄑𒉌 še.is.mu₅ 𒊭𒈦𒌑𒈬 	ša-maš-šam-mu
+semen ⇨ sesame  𒊺𒄑𒉌 še.is.mu₅ 𒊭𒈦𒌑𒈬 	ša-maš-šam-mu  
 lone ⇨ silence, [[salam]]  
 Kante ⇨ Secante  
 greg ⇨ segregate  
@@ -130,7 +130,7 @@ equal ⇨ sequel ?
 quest ⇨ sequester  
 rub ⇨ scrub  
 nose ⇨ nâšam 👃 (breath) 𓂊  
-nose نَفَا nafā ⇨ 𒉆 SÍN sniff schnief schnupf 👃 <> smell
+nose نَفَا nafā ⇨ 𒉆 SÍN sniff schnief schnupf 👃 ⇔ smell  
 eat ⇨ seat,sit  
 eat ⇨ seed  
 mog => smoke (Celtic)  
@@ -153,9 +153,9 @@ reed ⇨ scrit, secret, script, crypt
 ancle ⇨ Senkel 𓋸𓎬𓋹 (san'dal straps )  
 count ⇨ second  ƒ  
 cure ⇨ secure  
-butter ⇨ زُبْدَة zubda
-date,daur? ⇨ sedate 
-Lehm Leim ⇨ slime
+butter ⇨ زُبْدَة zubda  
+date,daur? ⇨ sedate  
+Lehm Leim ⇨ slime  
 edge ⇨ sedge  
 ⲃⲣⲁ 𓉐 𓂋 𓏏 𓍁 𓈓 fruit, seed ⇨ ⲥⲡⲟⲣⲁ spore ⲥⲡⲉⲣⲙⲁ sperma seed  
 ⲣⲱⲧ , ⲣⲉⲧ ⇨  sprout  
@@ -180,7 +180,7 @@ cold ⇨ scald ƒ
 column/caller ⇨ scalar ?  
 ay ⇨ say  
 allo ⇨ salut  
-maim ⇨ •simaim 𒍣𒅎𒈠𒄠 sí-im-ma-am 𓇶 𓄻 √maim wound  𒀭𒌓
+maim ⇨ •simaim 𒍣𒅎𒈠𒄠 sí-im-ma-am 𓇶 𓄻 √maim wound  𒀭𒌓  
 plane ⇨ planet  
 grab ⇨ 𓎼 𓂋 𓍅 𓏲 𓀜 ⇨ shikâr شكار šekâr ⇔ ϭⲱⲣϫ search, hunt  
 [faire](faire) ⇨ sphere  
@@ -219,11 +219,11 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓏏 𓎡 𓈖 𓂻 | cause to approach, induct (into), cut short, bring on (doom), execute (judgements) | (voll)strecken  
 𓋴 𓐪 𓂧 𓈒 𓀨 | cause to build | s'parta s'builda  
 
-### Egyptian causative forms without known correspondence:
+### Egyptian causative forms without known correspondence:  
 𓋴 𓌴 𓁹 𓄿 𓅱 | renovate, renew | < 𓌴 new  shine?  
 𓋴 𓌴 𓁹 𓄿 𓂋 𓌗 | impoverish | ϩⲏⲕⲓ ?  
 
-### Coptic prefixes
+### Coptic prefixes  
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
@@ -235,7 +235,7 @@ er- ⲉ-  to
 [[main]] => remain  
 main => [[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ   arrest, restrain  
 
-# 𒋗 šu
+# 𒋗 šu  
 𒄩kud:cod-fish ⇨ 𒋗𒄩 šu'kud Catcher: Fisher  (causative/always [[reverse]])  
 
 ge-…  german prefix (Gesicht, Gehör, Glaube)  
@@ -243,7 +243,7 @@ be-…  german prefix (Begriff, believe)
 q’…  q’nosva 𓂉 ყნოსვა q̇nosva (smell) 𓐍.[[nose]]𓂉  
 𓐍…   𓐍𓈖[[𓌰]]𓂉𓏥   q’nosva 𓂉 ყნოსვა q̇nosva (smell) ☑  
 
-# Compare passive/abstract marker
+# Compare passive/abstract marker  
 be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal)| bat < বাদুড় baduṛ < bu.𓂧𓂋[[𓄛]]  
 
 𓄋 𓊪 𓀁 | judge(ing) |  
@@ -251,7 +251,7 @@ be- [[bu]]-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat
 
 𓋴 𓂧 𓈙 𓂋 𓅱 𓅪  𓏥 | reddening | se'dasher (causative)  
 
-# 𒉆 [[nam]]
+# 𒉆 [[nam]]  
 𒉆𒊑 nam-ri ار nawru "light" like ray 𓇳 !  
 
 𓈖 𓆑 𓏏 𓊡 𓏲 | breath | naut? ( atem [[reverse]] )  ⇨  
@@ -291,23 +291,23 @@ Naht => स्नायति snāyati Schneider √νέω néō, Näher, Naht, 
 
 𓊪 𓈖 𓏏 | (seagoing) ship | phønit 𓊡 @ 𓊝 ⇔ causative سفينة sphynea ⇔ shipphoineat  
 
-# Akkadian bound causative úš… 𓋴
+# Akkadian bound causative úš… 𓋴  
 𒌑𒊺𒆗𒈠 ú-še-rib-ma I made enter (úš)√erēbu "enter"  
 𒌑𒃻𒄭𒍪 ú-šá-ḫi-zu (úš)√ahāzu take, instruct  
 𒌑𒊬𒁍𒌑 úšarbuú  magnify √rabû "big" 𓅆 [[rabe]]  
 
-𒁺 gub •grab •keep 𒅇𒈠 vicory => 𒅇𒈠𒁺 achieve victory [[causative]] ? -[[do]] -[[re]]
+𒁺 gub •grab •keep 𒅇𒈠 vicory => 𒅇𒈠𒁺 achieve victory [[causative]] ? -[[do]] -[[re]]  
 
-क्षेपयति kṣepayati “to cause to be thrown”
+क्षेपयति kṣepayati “to cause to be thrown”  
 
-# ablaut causatives
-fall <> fell
-Haut <> häuten
-…
+# ablaut causatives  
+fall ⇔ fell  
+Haut ⇔ häuten  
+…  
 
 
-𒇲	la₂ line / row Reihe <> serial sıralı "ordered"
+𒇲	la₂ line / row Reihe ⇔ serial sıralı "ordered"  
 
-λιτός litós => s'lit ≈ schlicht <> stone ?
+λιτός litós => s'lit ≈ schlicht ⇔ stone ?  
 
-𓋴 𓃀 | lowing (of cattle) | se𓃀boh/bah Geblök Gebrüll …
+𓋴 𓃀 | lowing (of cattle) | se𓃀boh/bah Geblök Gebrüll …  

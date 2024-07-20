@@ -6,17 +6,17 @@
 [[𓃀]] bone 뼈 ppyeo ǂàã ba.one pa.on bone 骨 ふに, funi 骨 ほね hone  Bein, Gebein  
 [[𓃀]] пакарь pakarʹ ракьа ᴾrakḷa  [[р]] [[pro]]  
 
-[[𓃀]] ≈ 𒄊𒉻𒁺 GÌR.PAD.DU POD ≈ Bein ≈ "bone"
+[[𓃀]] ≈ 𒄊𒉻𒁺 GÌR.PAD.DU POD ≈ Bein ≈ "bone"  
 
 𓈎 𓋴 𓌟 qrs™ **Кость** > עצם etzem  𒄩𒀀𒀸𒊭 •h₃ésth₁ 𒄩𒀀𒀸𒊭 ḫāssa  
 𓈎 𓋴 𓌟 kassu; qa-as-su; kás-su @ Elamite  
-𓈎 𓋴 𓌟 qrs™ **Кость** > Osteo ὀστέον 𒂊𒋆𒌅 	ᵏe-sem-tu eṣemti 𒄊𒉻𒁺
+𓈎 𓋴 𓌟 qrs™ **Кость** > Osteo ὀστέον 𒂊𒋆𒌅 	ᵏe-sem-tu eṣemti 𒄊𒉻𒁺  
 𓈎 𓋴 𓌟 **ⲕⲁⲥ** = Кость ⇔ Csont ⇔ süňk?  
 𓈎 𓋴 𓌟 **ⲕⲁⲥ**[[ma]] > عَظْم ʿaẓm, “bone” 𓊃𓊪𓄻  
 
 𓈎 𓋴 𓌟 ⲕⲁⲥ ⇔ 𒄑𒋗 	giš-šu  hip-bone  
 
-𓈎 𓋴 𓌟 qrs ≈ 𒄊𒉻𒁺 GÌRˢPAD.DU •qirspat?
+𓈎 𓋴 𓌟 qrs ≈ 𒄊𒉻𒁺 GÌRˢPAD.DU •qirspat?  
 
 
 ⇔ ⲁⲕⲟⲛⲏ 	 🇬🇷 f. whetstone, bone ?  

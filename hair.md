@@ -6,8 +6,8 @@
 
 𔗒 hair > ʰarriš @ Berber  
 
-hursaĝ  	𒉺𒂅 	√hair:barber 𒉺
-hamanzer 	𒉺𒅁 	√hair:combed
+hursaĝ  	𒉺𒂅 	√hair:barber 𒉺  
+hamanzer 	𒉺𒅁 	√hair:combed  
 
 𓁸 θρίξ THER / DREGS 3  >  
 
@@ -20,7 +20,7 @@ hamanzer 	𒉺𒅁 	√hair:combed
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | 𒊺 / 𒊺𒂊 šeᵒⁿ @ Elamite ⇔ 𒊺	šeʳ šɛar shair  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | kuna 𒆪𒈾 @ Elamite  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | kundíi “hair” @Vai/Niger  
-𓍲 𓈖 𓏮 𓁸 𓏥 | hair | <> 𒃱	kinda CNIT 𒃰 cut Schneider 	barber, hairdresser #gallābu 𒅅 GAL = 𓌳  
+𓍲 𓈖 𓏮 𓁸 𓏥 | hair | ⇔ 𒃱	kinda CNIT 𒃰 cut Schneider 	barber, hairdresser #gallābu 𒅅 GAL = 𓌳  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | crinal	@Etruscan cranial  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | Schnitt  
 𓍲 𓈖 𓏮 𓁸 𓏥 | hair | ašenkuk 𓁸 ≈ 采 cǎiᵏ  
@@ -38,7 +38,7 @@ balla 	𒃻 𒊕𒂵𒂅 𒂡𒂷 	 "wig" šar sag.ga.TUN šir₃.ga2 #zikari up
 balla2 	𒃻𒊕𒂵𒂅𒂡𒊩 	 	"wig" šar sag.ga.TUN šir₃.ga2 #zikari upur sinništi; upur zikari  
 
 
-# mat Matte 𓃶 𒈧
+# mat Matte 𓃶 𒈧  
 Latvian: mats մազ maz  
 
 𓃀 𓂓 𓁸 | lock of hair |  bu.khair bu.hair beard por	 "hair"@[[Zazaki]]  
@@ -53,7 +53,7 @@ Latvian: mats մազ maz
 
 𒀀𒃻 a-ĝar 𒂷𒅈 ĝa2-ar 𒃻 ĝar "depilation fluid"  
 
-# [[Hair]] 𓄟 ⇔ 𓄟 𓂓 [[𓄛]] derma "skin"
+# [[Hair]] 𓄟 ⇔ 𓄟 𓂓 [[𓄛]] derma "skin"  
 մազ   mɑz  мас   məs   mesh, ma.shair ⇔ 𓄟𓂓𓄛  
 თმა   tʰmɑ  tʰ𓄟 therma derma 𓄛 Tolle.ma 𐍄𐌰𐌲𐌻 tagl τρίχα trícha.ma  
 
@@ -61,8 +61,8 @@ Latvian: mats մազ maz
 𒌋𒈛𒄷 	hair (of head), scepter  
 
 
-𒀊𒁍𒋾 ab-bu-tiᵒⁿ 𓃀 𓁸 𓀁  fashion? 
-𒀊𒁍𒋾 abbuti ≈ 𒀊𒌅 	ap-tu aptu <> 𓉔 𓄿 𓅱 𓀜 corvee 𓉔 𓄿 𓀋  
-𒀊𒁍𒋾 abbuti ≈ नापित nāpitá 𓈖 𓈙 𓏏 𓁸 
-𒀊𒁍𒋾 abbuti ≈ aput <> 𓄋 𓊪 𓏏 | top knot (of hair) | 
-𒀊𒁍𒋾 hair style <> 
+𒀊𒁍𒋾 ab-bu-tiᵒⁿ 𓃀 𓁸 𓀁  fashion?  
+𒀊𒁍𒋾 abbuti ≈ 𒀊𒌅 	ap-tu aptu ⇔ 𓉔 𓄿 𓅱 𓀜 corvee 𓉔 𓄿 𓀋  
+𒀊𒁍𒋾 abbuti ≈ नापित nāpitá 𓈖 𓈙 𓏏 𓁸  
+𒀊𒁍𒋾 abbuti ≈ aput ⇔ 𓄋 𓊪 𓏏 | top knot (of hair) |  
+𒀊𒁍𒋾 hair style ⇔  

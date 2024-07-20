@@ -9,12 +9,12 @@
 
 𒉌𒉌	mu₅ni “man”	𒉌𒉌 i₃-li₂	ilí 𒉌𒉌 ≈ 𒇽 LÚ “man”	 ≈ mãli ≈	#amēlu “man”  
 
-𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ man@ⲉⲥⲱⲟⲩ "sheep" => shepherd
+𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ man@ⲉⲥⲱⲟⲩ "sheep" => shepherd  
 
-𓀀 man ⋍ andro 2nd partner of [[𓊹]] mono 
-𓀀 𓀀 men man@Pers me,my,mein,mine 𒈠𒅕 ma-ir "two" [[dual]] @ Elamite
-𓀀 𓀀 𓀀 man,men,human,many [[Menge]]  𒈨𒌍 MESᵗʰ 𒎌 musiT "three" @ Brahui 
-𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 macciT	manche™ "few" ≈ much many
+𓀀 man ⋍ andro 2nd partner of [[𓊹]] mono  
+𓀀 𓀀 men man@Pers me,my,mein,mine 𒈠𒅕 ma-ir "two" [[dual]] @ Elamite  
+𓀀 𓀀 𓀀 man,men,human,many [[Menge]]  𒈨𒌍 MESᵗʰ 𒎌 musiT "three" @ Brahui  
+𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 macciT	manche™ "few" ≈ much many  
 𓀀 𓌙 మనిషి maniṣi மனிதன் maṉitaṉ "human" @ Dravidian  
 
 𓂠 𓂟 𓀀  
@@ -31,20 +31,20 @@
 
 Herr Ries "er" 𐀪 ri 󲀀 𒊒𒄴 ruh 𒊒𒌑 ruú 人 rén ⇔ LU 𒇽  
 
-arē (pl. arisk) 'male individual' @ Brahui <> Elamite 𒊒𒄴 ruh
+arē (pl. arisk) 'male individual' @ Brahui ⇔ Elamite 𒊒𒄴 ruh  
 
 [𓋊](𓋊)  
 
 [[𓂜]] manu ≠ 𓇋 𓏠 もの𓈖 𓊿  
 
 
-# man <> manner
-instrumental [[ma]]-
+# man ⇔ manner  
+instrumental [[ma]]-  
 
-𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman | maⁿ Kanute 
+𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman | maⁿ Kanute  
 
 
-# man ⇔ many ⇔ Menge
+# man ⇔ many ⇔ Menge  
 
 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ , ⲙⲁⲛⲉⲥⲱⲟⲩ manager man'of'sheep ⲉⲥⲱⲟⲩ sheep => shepherd  
 
@@ -375,29 +375,29 @@ man ≈ [[𓐝]] [[𓐛]] mere mǣre (border, part) 𒈥 part(ner) 𒈠𒆷
 
 三菱 Mitsubishi "three rhombi"  
 
-𒈬𒋾 muti (former) husband
-𒈬𒐼 mu-sà
+𒈬𒋾 muti (former) husband  
+𒈬𒐼 mu-sà  
 
 𒌦 UN people #nišu :  
 𒉌𒋗  ᵍni-šu genesis  
 𒉌𒋗  ᵐni-šu Menschen 𓄟  
 𒉌𒋗  humanity, people ⇔ human  
 
-[[vir]]
-𒄩𒉿𒊑 ḫāwirī ≈ 𒀀𒉿𒈝 a-wiʳlim
+[[vir]]  
+𒄩𒉿𒊑 ḫāwirī ≈ 𒀀𒉿𒈝 a-wiʳlim  
 
-§ 196 "eye for an eye"
-𒋳𒈠 𒀀𒉿𒈝   𒐊𒅔 𒌉  𒀀𒉿𒅆    𒄴𒋰𒁉𒀉      𒐊𒅔 𒋗 𒌑𒄩𒀊𒉺𒁺
-šum-ma a-wiʳlum iʸin DUMU a-wiʳlim úḫˢtap-pí-id   iʸin šu úʳḫa-ap-pa-du
-If a man has blinded the eye of a Son of Man, his eye will be blinded.
+§ 196 "eye for an eye"  
+𒋳𒈠 𒀀𒉿𒈝   𒐊𒅔 𒌉  𒀀𒉿𒅆    𒄴𒋰𒁉𒀉      𒐊𒅔 𒋗 𒌑𒄩𒀊𒉺𒁺  
+šum-ma a-wiʳlum iʸin DUMU a-wiʳlim úḫˢtap-pí-id   iʸin šu úʳḫa-ap-pa-du  
+If a man has blinded the eye of a Son of Man, his eye will be blinded.  
 
 
 
-§ 200 "tooth for a tooth"
-𒋳𒈠 𒀀𒉿𒈝 𒅆𒅔𒉌 𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 𒀉𒋫𒁲 𒅆𒅔𒈾 𒋗 𒐊𒈾𒀜𒁺𒌑
-šum-ma a-wi-lum ši-in-ni a-wi-lim me-eḫ-ri šu it-ta-di ši-in-na šu i-na-ad-du-ú
-šumma awīlum šinni awīlim meḫrīšu ittadi, šinnašu inaddû.
-If a man has knocked out the tooth of a man of his own rank, his tooth will be knocked out.
+§ 200 "tooth for a tooth"  
+𒋳𒈠 𒀀𒉿𒈝 𒅆𒅔𒉌 𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 𒀉𒋫𒁲 𒅆𒅔𒈾 𒋗 𒐊𒈾𒀜𒁺𒌑  
+šum-ma a-wi-lum ši-in-ni a-wi-lim me-eḫ-ri šu it-ta-di ši-in-na šu i-na-ad-du-ú  
+šumma awīlum šinni awīlim meḫrīšu ittadi, šinnašu inaddû.  
+If a man has knocked out the tooth of a man of his own rank, his tooth will be knocked out.  
 
-𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 a-wi-lim me-eḫ-ri šu 
-𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 man of his own rank
+𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 a-wi-lim me-eḫ-ri šu  
+𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 man of his own rank  

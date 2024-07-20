@@ -1,18 +1,18 @@
-# gyne PIE gʷḗn queen
+# gyne PIE gʷḗn queen  
 
-𐀓𐀙𐀊		ku-na-ja	γυναία "woman"
-𐀓𐀙𐀑𐀯	ku-na-ki-si	γυναιξί
+𐀓𐀙𐀊		ku-na-ja	γυναία "woman"  
+𐀓𐀙𐀑𐀯	ku-na-ki-si	γυναιξί  
 
-𒃽 ugunu₂ 'gyne "lady; mistress, proprietress"
+𒃽 ugunu₂ 'gyne "lady; mistress, proprietress"  
 
 [[gene]] [[genesis]] [[ge]][[nu]] [[genie]]  
 Female syllable ⇔ youth, gymnasium  
 Female syllable ⇔ [[con]]sort [[kin]]  
 
-𒊩𒆳 GEME₂ γᾰμος gamos ⲍⲁⲙⲟⲥ جنجۍ ǰanǰə́y bride@groom #amat 
+𒊩𒆳 GEME₂ γᾰμος gamos ⲍⲁⲙⲟⲥ جنجۍ ǰanǰə́y bride@groom #amat  
 𒊩𒆳;𒄄𒅔	geme₂;gi₄in	geme gymne gini "female worker"	⇔ 𒌉𒁹 genna young [[child]]  
 
-𓋴 𓆛 | woman who breast feeds | 𓁔 Gyne / Syne?
+𓋴 𓆛 | woman who breast feeds | 𓁔 Gyne / Syne?  
 
 𒌍 𒌋𒌋  sin-niš  gynes female women  
 
@@ -34,9 +34,9 @@ Female syllable ⇔ [[con]]sort [[kin]]
 𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana ⇔ жаңа "new" "and"  
 
 
-# Geisha
-𒎏 GAŠAN 𒂵𒊭𒀭 𒂵𒃻𒀭 𒅗𒊭𒀭	ga-ša-an ga-ša₂an ka-ša-an lady, mistress	 (also male!)
-𒃽 GAŠAN 芸者 geisha(san) 芸子 geiko 芸妓 geigi 
+# Geisha  
+𒎏 GAŠAN 𒂵𒊭𒀭 𒂵𒃻𒀭 𒅗𒊭𒀭	ga-ša-an ga-ša₂an ka-ša-an lady, mistress	 (also male!)  
+𒃽 GAŠAN 芸者 geisha(san) 芸子 geiko 芸妓 geigi  
 𒃽 GAŠAN Geisha [[gyne]]s lady  
 𒃽 GAŠAN ga-ša-an rather than standard nin, "lady" in 𒅴𒊩 eme-sal “womens speech”  
 𒃽 Geisha > [[Ische]]  
@@ -55,4 +55,4 @@ gymne •gymene sym-[[man]]
 
 𒎎 [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone” 𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne  
 
-𓋴 𓄟 𓋴 𓏯 | deliver (woman) |
+𓋴 𓄟 𓋴 𓏯 | deliver (woman) |  

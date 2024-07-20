@@ -10,12 +10,12 @@
 [[𓄏]] [[𓄋]] 𓈎 𓋴 𓌟  𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  
 [[𓍉]] 𓊪 𓏏 𓄹 𓏥 separate specialities  
 
-𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated
+𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated  
 
 [[𒆪]] •ÇVR™ [[sword]] sværd < spada sputa < spatha < σπάθη spáthē *sph₂dʰh₁éh₂ ⇔ [[separate]]  
 [[𒁓]] bur [[𒁔]] bur₂ [[part]] #pašāru #šuparruru separate "spread"  
 
-𓋴 𓎛 𓁷 𓂋 𓈐 | separate, to distance |
+𓋴 𓎛 𓁷 𓂋 𓈐 | separate, to distance |  
 
 𓋴 𓃀 𓏏 𓏮 𓈙 𓈅 𓏤 | enclosure | separate(ion) se'períbolos περίβολος  
 
@@ -80,15 +80,15 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 
 𒀊 𒊒𒋢 ab-ru-su part, separate  
 
-𒁔;𒁓	bur₂;bur	free, release, ; to reveal; to spread out, cover	
-𒁔;𒁓	bur₂;bur 	buri ≈ free bur < √par™	#pašāru;šuparruru  separate
+𒁔;𒁓	bur₂;bur	free, release, ; to reveal; to spread out, cover  
+𒁔;𒁓	bur₂;bur 	buri ≈ free bur < √par™	#pašāru;šuparruru  separate  
 
-𒄑𒊒	ĝeš-šub	ĝeššub	lot, share
+𒄑𒊒	ĝeš-šub	ĝeššub	lot, share  
 
-𒋛𒀧 siᵖil split slit < separate
+𒋛𒀧 siᵖil split slit < separate  
 
-𒐊𒊺𒅁𒁉𒊒 i-šeᵗeb-bé-ru   ( 𒊺 seed )
-𒐊𒊺𒅁𒁉𒊒 stab, break (bone)
-≈
-𒐊𒊺𒅁𒁉𒊒 i-še-eb-bé-ruᵗ
-𒐊𒊺𒅁𒁉𒊒 separate, break (bone)
+𒐊𒊺𒅁𒁉𒊒 i-šeᵗeb-bé-ru   ( 𒊺 seed )  
+𒐊𒊺𒅁𒁉𒊒 stab, break (bone)  
+≈  
+𒐊𒊺𒅁𒁉𒊒 i-še-eb-bé-ruᵗ  
+𒐊𒊺𒅁𒁉𒊒 separate, break (bone)  

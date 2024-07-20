@@ -1,6 +1,6 @@
-# permuted
+# permuted  
 
-# forms of permutation
+# forms of permutation  
 permutation appears in  
 * letters  
 * signs  
@@ -10,11 +10,11 @@ permutation appears in
 * semantics  
 
 
-# Semantic permutation
+# Semantic permutation  
 
 Semantic permutation means two compounds of a word get 'flipped', that is the first compound is suddenly interpreted with the meaning of the second and vice versa. This is especially prevalent in symbolic systems and liturgic languages, and related to [[phono-semantic-matching]] in [[wanderwort]]s.  
 
-## examples
+## examples  
 
 Medieval Latin foresta probably represents the fusion of two earlier words: one taken as an adaptation of the Late Latin phrase forestis silva (“the outside woods”), mistaking forestis for woods  
 
@@ -30,7 +30,7 @@ Todo! possible examples:
 Very common is the permutation of prefix and suffix stems  
 See [[ma]] [[ge]] [[se]] [[to]] -𐍃  
 
-# Letter and sign permutation
+# Letter and sign permutation  
 
 Many words of Egyptian have matches in Semitic and PIE languages if one allows for reverse right-to-left reading of the signs. These are not necessary to assert broad matches in the dictionary and might be due to [[chance]], but since permutation is a proven mechanism of language evolution, and some forms migth factually (but unprovably) be related through permutation, we leave them here. In any case they can serve as mnemonics.  
 
@@ -76,7 +76,7 @@ kernel : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 [[𓇓]] 𓏏 [[𓈖]]  “nesut“ nɛsuːt honorary [[permutation]]  נָסִיךְ nasik "prince"  
 
-𒀭𒀝 𒆪𒁺𒌨𒊑 𒋀 Nabû-kudurriⁿuṣur "guard my heir" Nebuchadnesar [[permuted]]
+𒀭𒀝 𒆪𒁺𒌨𒊑 𒋀 Nabû-kudurriⁿuṣur "guard my heir" Nebuchadnesar [[permuted]]  
 
 𓈖𓏏𓂋𓏯𓅐 ⲛⲟϣⲉⲣ "vulture"  
 𓈖𓂋𓏏𓏯𓅐 ⲛⲟϣⲉⲣ "vulture" (latin 𓂋 os) / permutation  
@@ -84,14 +84,14 @@ kernel : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 cloth 	𒅅𒁷	ik-tin	кездеме kezdeme ткані́на tkanína туҡыма tuqıma permutated  < clothin' !?  aktin-filamente;) Kitteln?  ქსოვილი ksovili  сукно́ suknó techno ټوکر‎ ṭukər Tuch  textilia texta 	++!  
 
-𒉏 LAM Lamm in 𒃢𒉏 spring lamb  [[permuted]]
+𒉏 LAM Lamm in 𒃢𒉏 spring lamb  [[permuted]]  
 
-𒋗𒉪;𒄑𒋗𒉪;𒋗𒊺𒅕 šunir #šurinnu "emblem" 	šušer ≈ شِعَار šiʕār 
+𒋗𒉪;𒄑𒋗𒉪;𒋗𒊺𒅕 šunir #šurinnu "emblem" 	šušer ≈ شِعَار šiʕār  
 
 
-𒌓𒊕𒁇 zabar  bronze [[permuted]]
-𒆉𒁇	 zabar₃ bronze [[permuted]]
+𒌓𒊕𒁇 zabar  bronze [[permuted]]  
+𒆉𒁇	 zabar₃ bronze [[permuted]]  
 
-𓂝 𓈖 𓂧 𓅱 𓇳 | dawn | ein dawn / 𓂧 𓂝 𓅱 𓈖 permuted
+𓂝 𓈖 𓂧 𓅱 𓇳 | dawn | ein dawn / 𓂧 𓂝 𓅱 𓈖 permuted  
 
-𒈾𒆏𒋾 na-kap-ti कनपट्टी kanᵊpaṭṭī 𓎼 𓌳 𓄿 𓄹 an@cepter "temple"
+𒈾𒆏𒋾 na-kap-ti कनपट्टी kanᵊpaṭṭī 𓎼 𓌳 𓄿 𓄹 an@cepter "temple"  

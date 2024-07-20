@@ -1,4 +1,4 @@
-𓋊 𓋉
+𓋊 𓋉  
 [[𓏠]]  
 [𓋉](𓋉)  
 [[𓋊]] [[Menes]] 𓋉 Khmin 𓃝 Khmun  
@@ -18,7 +18,7 @@
 [[𒌋𒌋]] man ⇔ moon 𒌋  
 
 
-𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]] <> [[𓏠]] manager
+𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]] ⇔ [[𓏠]] manager  
 
 Manishtushu (𒈠𒀭𒅖𒌅𒋢, Ma-an-ish-tu-su)[2] was the third king of the Akkadian Empire, reigning from c. 2270 BC until his assassination in 2255 BC (Middle Chronology).[3] He was the son of Sargon the Great, the founder of the Akkadian Empire, and he was succeeded by his son, Naram-Sin.  
 
@@ -29,14 +29,14 @@ Manishtushu (𒈠𒀭𒅖𒌅𒋢, Ma-an-ish-tu-su)[2] was the third king of the
 
 [[menge]]  
 
-𓌨 𓂋 𓅱 𓀀 𓏥 | men | andro (2.nd) under(ling) ≈ Ander = [[2]].
+𓌨 𓂋 𓅱 𓀀 𓏥 | men | andro (2.nd) under(ling) ≈ Ander = [[2]].  
 
 plural  
 
 𓄿 𓈎 𓏲 𓅪  𓏥 | ruin, misfortune | خَرَاب a'ḵarāb => iɣrman ighrman (ruins) +++  
 
 
-§ 196 "eye for an eye"
-𒋳𒈠 𒀀𒉿𒈝   𒐊𒅔 𒌉  𒀀𒉿𒅆    𒄴𒋰𒁉𒀉      𒐊𒅔 𒋗 𒌑𒄩𒀊𒉺𒁺
-šum-ma a-wiʳlum iʸin DUMU a-wiʳlim úḫˢtap-pí-id   iʸin šu úʳḫa-ap-pa-du
-If a man has blinded the eye of a Son of Man, his eye will be blinded.
+§ 196 "eye for an eye"  
+𒋳𒈠 𒀀𒉿𒈝   𒐊𒅔 𒌉  𒀀𒉿𒅆    𒄴𒋰𒁉𒀉      𒐊𒅔 𒋗 𒌑𒄩𒀊𒉺𒁺  
+šum-ma a-wiʳlum iʸin DUMU a-wiʳlim úḫˢtap-pí-id   iʸin šu úʳḫa-ap-pa-du  
+If a man has blinded the eye of a Son of Man, his eye will be blinded.  

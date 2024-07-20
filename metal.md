@@ -1,4 +1,4 @@
-# metal
+# metal  
 [[𒆬]] KU₃ 𒆬 𒈨 𒀀 meᵗaᵃˡ [[Erz]] 𒍏+𒆬=𒍐  
 [[𓈕]] metal ma.teiln ⇔ tin?  
 [[𓌈]]  
@@ -7,7 +7,7 @@
 
 Metals are part of a syllable carousel, revolving around roots for 'shine'  
 
-# bar
+# bar  
 [[𒆬]][[𒌓]] •KÙBAR  
 𒄖𒁀𒊒 	gu-ba-ru (copper) bar, (metal) bar, ingot  
 [[bear]]  
@@ -18,7 +18,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𒍐 URUDU 𒍏 URUD Erz  
 𒎎𒌑𒊒𒌈;𒎎𒌑𒊒𒌅  na4 u₂ru-tum ;  na4 u₂ru-tu #uruttu   "a stone"  
 
-# [[bronze]] ⇔ [[bright]] vs brown
+# [[bronze]] ⇔ [[bright]] vs brown  
 𓃀 𓈞 𓄑 𓍖 𓈔 𓈓  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓  
 𓃀 𓇋 𓄿 𓈅 𓈞  
@@ -31,12 +31,12 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𒌓𒊕𒁇 zabar 𓋴 𓋹 𓈖 𓐍  shiny; metal mirror; scepter? weapon; arrowhead;  
 
 
-𐂚	LB140 BRONZE  𐘯 NU 
+𐂚	LB140 BRONZE  𐘯 NU  
 
 𐂛	LB141 GOLD  
 
-# barzel “iron”
-𓃀 𓇋 𓈞 𓊌 | ⲃⲉⲛⲓⲡⲉ 𒈲 "iron" <>  baňa
+# barzel “iron”  
+𓃀 𓇋 𓈞 𓊌 | ⲃⲉⲛⲓⲡⲉ 𒈲 "iron" ⇔  baňa  
 𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |  
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) |  
 
@@ -47,21 +47,21 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𒌓𒉣𒇻 	par-zil-lu | iron | ⇔ •prīsarną > īsarną eisern iron *h₁ésh₂r̥ 𒄭𒄭 𓇳 sarną ⇔ shields Schalk χαλκό  
 𒌓𒉣𒇻 	par-zil-lu | iron | ⇔  parzelle “a small piece or part” unlikely  
 
-𓃀 𓇋 𓈞 𓈉 | mining region, a mine | Bergwerk Pütt 
-𓃀 𓇋 𓈞 𓈉 | mining region, a mine | Punt baňa bánya <> مَنْجَم manjam ( jamb ambi )
+𓃀 𓇋 𓈞 𓈉 | mining region, a mine | Bergwerk Pütt  
+𓃀 𓇋 𓈞 𓈉 | mining region, a mine | Punt baňa bánya ⇔ مَنْجَم manjam ( jamb ambi )  
 𓃀 𓇋 𓈞 𓊌 𓏥 | the produce (of a mine) | ⇔ 𒌓𒉣𒇻 parzillu produce @ Celle Zelle ⇔ 𓍄 sled  
 ⇔  
 𓃀 𓇋 𓄿 𓇋 𓇋 | wonder | प्रातिहार्य prāṭihāri  𓃀 𓇋 𓇋 𓍄 𓏛  
 𓃀 𓇋 𓅱 𓏪 | wonders, marvels | fantasia:φαντασία @ Punt > wunder  
 
-𒀭𒁇 an-bar / bar-an ferroⁿ reverse
-𒀭𒁇𒋤 	an-bar-su₃ barsu בַּרְזֶל barzel #parzillu ferros "iron"
+𒀭𒁇 an-bar / bar-an ferroⁿ reverse  
+𒀭𒁇𒋤 	an-bar-su₃ barsu בַּרְזֶל barzel #parzillu ferros "iron"  
 
-𒀭𒁇 𒋤 <> 𒌓𒉣𒇻  deep connections   ☼ ☄  𒋤 𒉽𒉣 pa₄ … 
+𒀭𒁇 𒋤 ⇔ 𒌓𒉣𒇻  deep connections   ☼ ☄  𒋤 𒉽𒉣 pa₄ …  
 
-𒀭 𒁇 ain aânei آہن āhan नँ nã "iron" <> ᱢᱮᱬᱦᱮᱫ meṇhet
+𒀭 𒁇 ain aânei آہن āhan नँ nã "iron" ⇔ ᱢᱮᱬᱦᱮᱫ meṇhet  
 
-# Erz ore
+# Erz ore  
 ἄρ ⇔ BAR ⇔ bronze  
 ORE 𓂂  
 ORE1 𓈒  
@@ -79,12 +79,12 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𒍏 URUD : **Erz** 𓋹 (copperz) 𓉻 𓏏 𓊌 / 𓌇 / 𓌈 / 𓍄  
 𒍐 URUDU red-copper-rod [[𓈘]] [[𓈐]] ⇔ pure bar 𒁇  
 
-# [[copper]] metal
-♀ copper see 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] see 𒀭𒈹 [[venus]] 
+# [[copper]] metal  
+♀ copper see 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] see 𒀭𒈹 [[venus]]  
 🜨 copper-acids "verdigris" 𓐍 green-gray  
 
-𐀏𐀒	ka-ko	χαλκός	chalkos	copper
-𐀏𐀐𐀊𐀠	ka-ke-ja-piʳ	χαλ'κείαφιʳ 𒆬 KU₃'copper!	
+𐀏𐀒	ka-ko	χαλκός	chalkos	copper  
+𐀏𐀐𐀊𐀠	ka-ke-ja-piʳ	χαλ'κείαφιʳ 𒆬 KU₃'copper!  
 
 𒄘𒁇	gu₂bar (copper) ingot 2. [[cup]] 3. a measure  
 
@@ -97,22 +97,22 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 կապար kapar “lead” @ Kaparten 𒊑𒆳 ri-kur  
 
 
-𒆬𒌓 •KÙBAR <> KUCAR :
+𒆬𒌓 •KÙBAR ⇔ KUCAR :  
 
 
-𐀏-𐀒	ka-ko  καυχός kaukhós (@caucasus?) < 𐀏𐀏𐀩𐀀 ka-ka-re-a ≈
-𐀏-𐀒	kaˡko  χαλκός khalkós chalco- in [[chalcolithic]] cauldron! > حَلْقُوس ḥalqūs 
-𐀏-𐀒	kaʳko  •karko حَرْقُوس ḥarqūs harkous harqous @ French <> carcass "urn" 𐃫 𓏋 𓏌
-𐀏-𐀐 kaˡke χάλκεα (neuter nominative/accusative/vocative plural of χάλκεος)
-𐀏-𐀐-𐀊-𐀠 	ka-ke-ja-pi	'of bronze' instrumental plural 'a pair of bronze (wheels)' ⇔ κὐκλα χάλκεα 
-𐀏-𐀐-𐀸	ka-ke-we		coppersmiths
-𐀏-𐀒-𐀆-𐀲	ka-ko-de-ta		bind with copper, 'bronze-bound wheels' ⇔ χαλκόδετος 
+𐀏-𐀒	ka-ko  καυχός kaukhós (@caucasus?) < 𐀏𐀏𐀩𐀀 ka-ka-re-a ≈  
+𐀏-𐀒	kaˡko  χαλκός khalkós chalco- in [[chalcolithic]] cauldron! > حَلْقُوس ḥalqūs  
+𐀏-𐀒	kaʳko  •karko حَرْقُوس ḥarqūs harkous harqous @ French ⇔ carcass "urn" 𐃫 𓏋 𓏌  
+𐀏-𐀐 kaˡke χάλκεα (neuter nominative/accusative/vocative plural of χάλκεος)  
+𐀏-𐀐-𐀊-𐀠 	ka-ke-ja-pi	'of bronze' instrumental plural 'a pair of bronze (wheels)' ⇔ κὐκλα χάλκεα  
+𐀏-𐀐-𐀸	ka-ke-we		coppersmiths  
+𐀏-𐀒-𐀆-𐀲	ka-ko-de-ta		bind with copper, 'bronze-bound wheels' ⇔ χαλκόδετος  
 
-𐀲𐀨𐀯𐀊	ta-ra-si-ja	ταλανσία talents "copper"
+𐀲𐀨𐀯𐀊	ta-ra-si-ja	ταλανσία talents "copper"  
 
-𒀜𒄬 ad-hal dhalᵒⁿ ταλαν > taian taian tin
+𒀜𒄬 ad-hal dhalᵒⁿ ταλαν > taian taian tin  
 
-𒀀𒈾𒆪 a-na-ku < talanacu 𒌓𒆬 > ταλάνσιο
+𒀀𒈾𒆪 a-na-ku < talanacu 𒌓𒆬 > ταλάνσιο  
 
 𒀀𒈾𒆪 a-na-ku 𒀭𒈾𒆪 an-na-kuʳ  	lead, tin  
 
@@ -134,7 +134,7 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𒄒𒉺𒌅 	circle, hoop, ring  
 
 
-𐀏-𐀼	ka-za 'of bronze'? 
+𐀏-𐀼	ka-za 'of bronze'?  
 
 𒆉𒁇  zabar₃ •copper bronze  
 𒌓𒊕𒁇 zabar "(to be) bright, pure; arrowhead; weapon; metal mirror; (to be) shiny; measuring vessel made of bronze; a metal bowl; bronze" #ebbu ;  hutpu ;  kakku ;  mušālu ;  namru ;  qû ;  sappu ;  siparru  
@@ -147,7 +147,7 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𒀜𒄬 ad! ≈ yeð еҙ "copper" erz aes жез jez jezin jeltzin Zinn  
 𒀜𒄬 ma.ad мед med ≈ 𒄬  
 
-# silver
+# silver  
 𒆬𒌓 sol☼bar 🜛  ☽  
 [[𒆬]][[𒌓]] KÙ.BABBAR Silber ብሩር bərur  
 𒆜𒁍 	kas-pu kaspum ⇔  
@@ -159,23 +159,23 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 
 𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 luna  
 
-# coin
+# coin  
 𒄘𒌦 GUN coin 🪙 "talent" ☼ gün  
 𒂆 GÍN coin 🪙 "shekel"  
 𒂇 AGA argent 🪙  
 
-# [[gold]]
+# [[gold]]  
 𓐍 𓋴 𓋞 Kyros χρύσεος gold chryso christ:shine  
-𓋞  [[𒆬]] [[𒄀]] KU₃.GI  •kuʳǧeo ≈ χρύσεος
+𓋞  [[𒆬]] [[𒄀]] KU₃.GI  •kuʳǧeo ≈ χρύσεος  
 𒆬 𒄀 ≈ 𒌋𒍝 𒉺𒄭 ≈ 🜚 ≈ ☉ vs 🜛  
-𒆬𒌓𒆠 KUˡUD {𒆠} Gold {KIR≈χρύσεος} vs 𒆬𒌓 KÙˡBAR silber
+𒆬𒌓𒆠 KUˡUD {𒆠} Gold {KIR≈χρύσεος} vs 𒆬𒌓 KÙˡBAR silber  
 
 𐂛	LB141 GOLD  
 
 
 
 
-# [[lead]]
+# [[lead]]  
 
 𒊑𒆳 ri-kur	lead (noun) @Elamite 	rigor?  raṣāṣ արճիճ arčič  
 𒊑𒆳 ri-kur	lead ⇔ կապար kapar @ Kaparten 𒆳  aqerloq  кургаш qurgaş коргошун qorğoşun kurşun <  
@@ -214,27 +214,27 @@ leiden leiten 𐍄𐌹𐌿𐌷𐌰𐌽 ziehen
 
 𒀀𒈖 𒉿 a-gug2-PI "a metal item" ⇔ արճիճ arčič [[lead]]  
 
-# arsene
-arsenic erz see [[copper]]
+# arsene  
+arsenic erz see [[copper]]  
 arsenic bronze before tin bronze, all three likely related  
 𒀸𒄀𒄖 	aš-gi-guⁿ  
 𒀸𒄀𒄖 	(a mineral, phps.) arsenic ⇔ ash?  
 
 
-# tin
+# tin  
 
-𓋹 ☥ 𐀼 zaᵒⁿ Zinn Zink 𓋴 𓋹 𓈖 𓐍
+𓋹 ☥ 𐀼 zaᵒⁿ Zinn Zink 𓋴 𓋹 𓈖 𓐍  
 
-♀ 𖧂 🜠 tin > arsenic copper
+♀ 𖧂 🜠 tin > arsenic copper  
 
 [[𒍐]] tu₃  tin  
 tin < ⲑⲣⲁⲛ ≈ tu₃.urudᵒⁿ  
 𒀭𒈾𒆪 an-na-ku  	lead, tin  ⇔ aqua [[𒀀]] ?  
-𒀭𒈾  an-na "tin or lead" #annaku <> copper 
+𒀭𒈾  an-na "tin or lead" #annaku ⇔ copper  
 𒀭𒈾 ᴰna *dinom *tiną tina tin ☑  
 𒀭𒈾 ⲑⲣⲁⲛ ⇔ stern star  
 
-𐀏-𐀼	ka-za 'of bronze'? 
+𐀏-𐀼	ka-za 'of bronze'?  
 
 
 
@@ -252,14 +252,14 @@ Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [
 
 𒁷 TIN [𓍿](𓍿) [CON](CON)  
 
-# iron
+# iron  
 𒀭𒁇  an-bar "iron" #parzillu 𒁇…  
 𒀭𒁇 𒋤  an-bar-sug4  "iron" #parzillu  
 
 𓌁 𓅓 𓅱 𓋞 𓈒 𓏥 | fine gold, electrum | al.ectrum  
 𓌁 𓅓 𓋞 𓈒 𓏥 | fine gold, electrum |  
 
-# unknown
+# unknown  
 𒀭𒋫𒋩𒊏 an-ta-sur-ra "a metal" #antasurrû  𒀭𒋫 anta=upper  
 
 
@@ -293,21 +293,21 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 𓌈 ἄργ Erz [[𒍏]] URUD  
 
 [[𒆬]] KU.BAR Kupfer 𒆬 ⇔ •[cure](kur) 4+4 curve corner [[𓊋]] ...  
-𒆬𒌓 KÙˡBAR silber 
-𒆬𒌓 {KUʳ}BAR ብሩር bərur   
+𒆬𒌓 KÙˡBAR silber  
+𒆬𒌓 {KUʳ}BAR ብሩር bərur  
 𒆬𒌓 KUˢBAR #kaspu [[𒍝]][[𒅈]][[𒁍]] ṣarpu 𒆬[𓇳](sarah) silver  
-𒆬𒌓 KÙ.BABBAR silver 
+𒆬𒌓 KÙ.BABBAR silver  
 𒆬[[𒌓]] KU₃.UTU •kvtu فِضَّة fiḍḍa silver  
 𒆬[[𒄀]] KU₃.GI 𓐍𓋴 Chryso gold vs ἄργυρος árgyros vs  
 𒆬𒌓 KU₃.UD  چاندی cá̃dí (Baluchi) cándí نگرہ արծաթ arcatʿ argat < argent ⇔ [güne](shine) 銀 ぎん gin / shirogane  
-𒆬𒌓𒆠 KUˡUD {𒆠} Gold {KIR≈χρύσεος #ᵏhurāşu } ⚠️
+𒆬𒌓𒆠 KUˡUD {𒆠} Gold {KIR≈χρύσεος #ᵏhurāşu } ⚠️  
 
 [[𒆬]] Kyros Chryseo χρύσεος ⇔ γυρος Gyros 𓐍𓋴𓋞  
 𓐍𓋴𓋞  χρύσεος gold  
 𓐍𓋴𓃀𓂧𓈒𓏥 Kaspian KurSpat (lapiz lazuli)  𒍝𒆳 zagin 𒎎𒍝𒆳 na4 za-gin3  "shining; lapis lazuli" #uqnû  
 
 
-# Kaspian
+# Kaspian  
 𓐍 𓊃 𓃀 𓂧 𓈓 Kaspian (silver, lapiz…)  
 𒆜𒍢𒊏	kás-zí-ra	𒆬 KÙˢ ġ°č̣̍ă гъукӏэ ковачка kovačka  𐎈𐎗𐎌 ḥrš  smith, blacksmith  
 
@@ -338,4 +338,4 @@ agugPI  [OBJECT]  𒀀𒈖 𒉿  a-gug2-PI / AB.GAR5.PE / A.LU3.WE  "a metal ite
 𒄘 gùⁿ ganz 𒄘𒀭𒂠	gu₂an-še₃ 'total' 𒄘𒂗 gu.en 𒄘𒋛𒀀 gùⁿsi.a  
 𒄘 gùˡ whole all [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam  𒅗𒆷𒈠 	ka-la-maⁿ [[𒆕]] kali "Keil" vs Kerbe  
 
-𒄈𒉌 GÍR.ZAL karzil lancet (𒌓𒊕𒁇 bronze ZABAR)
+𒄈𒉌 GÍR.ZAL karzil lancet (𒌓𒊕𒁇 bronze ZABAR)  
