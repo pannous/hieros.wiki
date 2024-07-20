@@ -45,6 +45,10 @@
 
 𓏇  𒈪𒅖𒆷𒉌 mi-iš-la-ni miš'lani meso < mitte "half" 
 
+𒈪𒅆𒀧 𒉛 𒋗 𒐊𒊭𒃲
+mišil    šīmīšu išaqqal
+he'll weigh out half his value (𒉛 sam₂ "sum")
+
 𒄽𒁍 	ḫup-pu gap guvã gavrã حُفْرة ḥufra حرق ḥarʾ "hole" <> halb half
 
 ḪAL [[𒄬]] half  

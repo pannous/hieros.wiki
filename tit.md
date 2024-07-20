@@ -11,6 +11,8 @@
 𓏏𓏏 Zitze 𓂒𓂒 čižži дзидзи ʒiʒi ծիծ cic цицка cicka ⲕⲓϥⲓ कुच kuca ⲕⲓϥⲓ 𓂒𓂒  
 𓏏𓏏 sȉsa sisë soso кеке (keke) (tits) > שָׁד төш töş <> 𓍑 tűz 𓋴 𓍑 𓏏 "breast-"
 
+𒁛 tulâ 𓏏 𓏮 𓂒 𓂒 vs 𓃀 𓈖 𓏏 𓏮 𓂒 𓂒 Brunst 𒁛 uburᵒⁿ / uburᵃˢ breast
+
 𓆷 𓄿 𓆷 | bosom | sȉsa sisë soso
 𓆷 𓄿 𓆷 | bosom | •spaspa пазва ˢpazva ˢprsa ˢbusto ˢBüste <> στήθος stíthos tits
 

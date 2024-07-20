@@ -86,3 +86,9 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 𒄑𒊒	ĝeš-šub	ĝeššub	lot, share
 
 𒋛𒀧 siᵖil split slit < separate
+
+𒐊𒊺𒅁𒁉𒊒 i-šeᵗeb-bé-ru   ( 𒊺 seed )
+𒐊𒊺𒅁𒁉𒊒 stab, break (bone)
+≈
+𒐊𒊺𒅁𒁉𒊒 i-še-eb-bé-ruᵗ
+𒐊𒊺𒅁𒁉𒊒 separate, break (bone)

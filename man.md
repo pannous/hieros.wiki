@@ -383,4 +383,21 @@ man ≈ [[𓐝]] [[𓐛]] mere mǣre (border, part) 𒈥 part(ner) 𒈠𒆷
 𒉌𒋗  ᵐni-šu Menschen 𓄟  
 𒉌𒋗  humanity, people ⇔ human  
 
-𒄩𒉿𒊑 ḫāwirī
+[[vir]]
+𒄩𒉿𒊑 ḫāwirī ≈ 𒀀𒉿𒈝 a-wiʳlim
+
+§ 196 "eye for an eye"
+𒋳𒈠 𒀀𒉿𒈝   𒐊𒅔 𒌉  𒀀𒉿𒅆    𒄴𒋰𒁉𒀉      𒐊𒅔 𒋗 𒌑𒄩𒀊𒉺𒁺
+šum-ma a-wiʳlum iʸin DUMU a-wiʳlim úḫˢtap-pí-id   iʸin šu úʳḫa-ap-pa-du
+If a man has blinded the eye of a Son of Man, his eye will be blinded.
+
+
+
+§ 200 "tooth for a tooth"
+𒋳𒈠 𒀀𒉿𒈝 𒅆𒅔𒉌 𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 𒀉𒋫𒁲 𒅆𒅔𒈾 𒋗 𒐊𒈾𒀜𒁺𒌑
+šum-ma a-wi-lum ši-in-ni a-wi-lim me-eḫ-ri šu it-ta-di ši-in-na šu i-na-ad-du-ú
+šumma awīlum šinni awīlim meḫrīšu ittadi, šinnašu inaddû.
+If a man has knocked out the tooth of a man of his own rank, his tooth will be knocked out.
+
+𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 a-wi-lim me-eḫ-ri šu 
+𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 man of his own rank

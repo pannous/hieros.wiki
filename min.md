@@ -34,3 +34,9 @@ Manishtushu (𒈠𒀭𒅖𒌅𒋢, Ma-an-ish-tu-su)[2] was the third king of the
 plural  
 
 𓄿 𓈎 𓏲 𓅪  𓏥 | ruin, misfortune | خَرَاب a'ḵarāb => iɣrman ighrman (ruins) +++  
+
+
+§ 196 "eye for an eye"
+𒋳𒈠 𒀀𒉿𒈝   𒐊𒅔 𒌉  𒀀𒉿𒅆    𒄴𒋰𒁉𒀉      𒐊𒅔 𒋗 𒌑𒄩𒀊𒉺𒁺
+šum-ma a-wiʳlum iʸin DUMU a-wiʳlim úḫˢtap-pí-id   iʸin šu úʳḫa-ap-pa-du
+If a man has blinded the eye of a Son of Man, his eye will be blinded.

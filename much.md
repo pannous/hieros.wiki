@@ -15,3 +15,8 @@
 𐀕-𐀿-𐀁-𐀖 me-zo-ˢe-mi much in quantity
 
 𒈧 𒍪 mas:more amass "interest"
+
+𒈦
+
+𒈨𒄴𒊑 me-eḫ-ri meḫrī მწკრივი mc̣ḳrivi مرتبه mertebe
+𒈨𒄴𒊑 rank
