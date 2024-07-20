@@ -1,5 +1,7 @@
 # wirk force ≈ vir <> [[fire]]
 
+warring warrior class
+
 𐛧 𐙇𐘾	KA [[guerre]] <> [[vir]]
 
 𒆜 𒄒 𒆙 𒉫 𒌩 力 lìrum •l'virum "force" ( KASKAL GIŠ%GIŠ KAL%KAL Kraft )
@@ -24,11 +26,13 @@ Hammurabi ("šumma awīlum awīlam", if a man another man…)
 𒀀𒉿𒈝 a-wi-lum awīlum (subject)
 𒀀𒉿𒇴   a-wi-lam awīlam (object)
 
-𒌉 𒀀𒉿𒅆 awīlim / awīlum class 𒌉 -dom kingdom 
+𒌉𒀀𒉿𒅆 awīlim / awīlum class 𒌉 -dom kingdom 
 
 𒀀𒉿𒇻𒌅 	a-wi-lu-tu 	•viratuᵐ humanity (Lamm<ram)  •viramtion ⇔ virality  
 
 𒀀𒉿𒅋𒌓 a-wi-il-tam awīltam woman!
+
+In Hammurabi members of the Awilum class see much lenience
 
 [[men]] = [[vir]] <> warrior
 𓏠 𓈖 𓆑 𓂋 𓏏 𓇛 | band (for arm or ankle) | 

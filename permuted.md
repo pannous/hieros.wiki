@@ -93,3 +93,5 @@ cloth 	𒅅𒁷	ik-tin	кездеме kezdeme ткані́на tkanína туҡы
 𒆉𒁇	 zabar₃ bronze [[permuted]]
 
 𓂝 𓈖 𓂧 𓅱 𓇳 | dawn | ein dawn / 𓂧 𓂝 𓅱 𓈖 permuted
+
+𒈾𒆏𒋾 na-kap-ti कनपट्टी kanᵊpaṭṭī 𓎼 𓌳 𓄿 𓄹 an@cepter "temple"

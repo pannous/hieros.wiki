@@ -59,3 +59,10 @@ Latvian: mats մազ maz
 
 𒌋𒈛𒄷 	u-ruḫ-ḫu ⇔ roggen [[grain]]  
 𒌋𒈛𒄷 	hair (of head), scepter  
+
+
+𒀊𒁍𒋾 ab-bu-tiᵒⁿ 𓃀 𓁸 𓀁  fashion? 
+𒀊𒁍𒋾 abbuti ≈ 𒀊𒌅 	ap-tu aptu <> 𓉔 𓄿 𓅱 𓀜 corvee 𓉔 𓄿 𓀋  
+𒀊𒁍𒋾 abbuti ≈ नापित nāpitá 𓈖 𓈙 𓏏 𓁸 
+𒀊𒁍𒋾 abbuti ≈ aput <> 𓄋 𓊪 𓏏 | top knot (of hair) | 
+𒀊𒁍𒋾 hair style <> 

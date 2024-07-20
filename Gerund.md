@@ -15,6 +15,10 @@ im/am < hym < sym > [[syn]] ϫⲓⲛ- ⋍ -ing
 [[GUNU]] Hypothesis: -on -ant -[[end]] [[gerund]]
 𒄈 GÍR => 𒄉 "grind" 
 
+𒐊𒈾 𒐊𒁺𒌑 i-na ᵛi-du-ú
+𒐊𒈾 𒐊𒁺𒌑 wittingly
+
+
 ⲙⲁⲛⲁⲙⲣⲉ 	 m. bakery
 ⲙⲁⲛⲇⲣⲓⲧⲏⲥ 	 🇬🇷 monastery 
 ⲙⲁⲛⲙⲉⲗⲁ 	 m. ink vessel

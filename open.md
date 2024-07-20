@@ -1,4 +1,5 @@
 [𓍏](𓍏)  ⲁⲟⲩⲱⲛ ouphvn/apourwn open  
+𒅁 ᵒIB 𒅁𒋼 [[open]]ed 
 𓅱 𓊪 [[𓄋]] | open| open up #wp  
 𓄋 𓊪 𓏴 | open, open up, inaugurate, part, separate, divide, judge, discern, distinguish, take| #paţāru  
 𓊪 𓎼 𓇷 𓂡 [[part]] open ⴱ ה B ≈ 𓇷 bowl 𓊪 𓎼 𓎸 (pug, Becher) 

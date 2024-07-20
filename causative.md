@@ -180,6 +180,7 @@ cold ⇨ scald ƒ
 column/caller ⇨ scalar ?  
 ay ⇨ say  
 allo ⇨ salut  
+maim ⇨ •simaim 𒍣𒅎𒈠𒄠 sí-im-ma-am 𓇶 𓄻 √maim wound  𒀭𒌓
 plane ⇨ planet  
 grab ⇨ 𓎼 𓂋 𓍅 𓏲 𓀜 ⇨ shikâr شكار šekâr ⇔ ϭⲱⲣϫ search, hunt  
 [faire](faire) ⇨ sphere  

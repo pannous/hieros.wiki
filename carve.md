@@ -37,3 +37,10 @@ cave
 𓐍 𓃀 𓋴 𓅱 𓈇 𓏥 | ploughlands | acreibis აკრი (aḳri) έικρ n (éikr)
 
 𓐍 𓃀 𓅡 𓄿 𓌻 𓅪 | destroy | √carve grab ?
+
+
+𒌑𒃲𒇷𒁍 ú-gal-li-bu ≠ gelobe swear 
+𒌑𒃲𒇷𒁍 ú-gal-li-bu ≈ גילח 'giléakh >  حَلَقَ ḥalaqa "shave" <> הִתְגַלֵּחַ hitgaleach
+𒌑𒃲𒇷𒁍 ú-gal-li-bu < ҡырыу qırıw ξυρέω carve
+𒌑𒃲𒇷𒁍 ú-gal-li-bu @ 𒋗𒐊 gallābum "barber"
+𒌑𒃲𒇷𒁍 shave 
