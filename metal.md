@@ -1,4 +1,4 @@
-# metal  
+# metal
 [[𒆬]] KU₃ 𒆬 𒈨 𒀀 meᵗaᵃˡ [[Erz]] 𒍏+𒆬=𒍐  
 [[𓈕]] metal ma.teiln ⇔ tin?  
 [[𓌈]]  
@@ -7,7 +7,7 @@
 
 Metals are part of a syllable carousel, revolving around roots for 'shine'  
 
-# bar  
+# bar
 [[𒆬]][[𒌓]] •KÙBAR  
 𒄖𒁀𒊒 	gu-ba-ru (copper) bar, (metal) bar, ingot  
 [[bear]]  
@@ -18,7 +18,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𒍐 URUDU 𒍏 URUD Erz  
 𒎎𒌑𒊒𒌈;𒎎𒌑𒊒𒌅  na4 u₂ru-tum ;  na4 u₂ru-tu #uruttu   "a stone"  
 
-# [[bronze]] ⇔ [[bright]] vs brown  
+# [[bronze]] ⇔ [[bright]] vs brown
 𓃀 𓈞 𓄑 𓍖 𓈔 𓈓  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓  
 𓃀 𓇋 𓄿 𓈅 𓈞  
@@ -35,7 +35,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 
 𐂛	LB141 GOLD  
 
-# barzel “iron”  
+# barzel “iron”
 𓃀 𓇋 𓈞 𓊌 | ⲃⲉⲛⲓⲡⲉ 𒈲 "iron" ⇔  baňa  
 𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |  
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) |  
@@ -61,7 +61,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 
 𒀭 𒁇 ain aânei آہن āhan नँ nã "iron" ⇔ ᱢᱮᱬᱦᱮᱫ meṇhet  
 
-# Erz ore  
+# Erz ore
 ἄρ ⇔ BAR ⇔ bronze  
 ORE 𓂂  
 ORE1 𓈒  
@@ -79,7 +79,7 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𒍏 URUD : **Erz** 𓋹 (copperz) 𓉻 𓏏 𓊌 / 𓌇 / 𓌈 / 𓍄  
 𒍐 URUDU red-copper-rod [[𓈘]] [[𓈐]] ⇔ pure bar 𒁇  
 
-# [[copper]] metal  
+# [[copper]] metal
 ♀ copper see 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] see 𒀭𒈹 [[venus]]  
 🜨 copper-acids "verdigris" 𓐍 green-gray  
 
@@ -147,7 +147,7 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𒀜𒄬 ad! ≈ yeð еҙ "copper" erz aes жез jez jezin jeltzin Zinn  
 𒀜𒄬 ma.ad мед med ≈ 𒄬  
 
-# silver  
+# silver
 𒆬𒌓 sol☼bar 🜛  ☽  
 [[𒆬]][[𒌓]] KÙ.BABBAR Silber ብሩር bərur  
 𒆜𒁍 	kas-pu kaspum ⇔  
@@ -159,12 +159,12 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 
 𒆷𒀀𒉌	lani; la-a-ni	"silver" 𒆬 ⋍ 𒆷 ⋍ 🌙 luna  
 
-# coin  
+# coin
 𒄘𒌦 GUN coin 🪙 "talent" ☼ gün  
 𒂆 GÍN coin 🪙 "shekel"  
 𒂇 AGA argent 🪙  
 
-# [[gold]]  
+# [[gold]]
 𓐍 𓋴 𓋞 Kyros χρύσεος gold chryso christ:shine  
 𓋞  [[𒆬]] [[𒄀]] KU₃.GI  •kuʳǧeo ≈ χρύσεος  
 𒆬 𒄀 ≈ 𒌋𒍝 𒉺𒄭 ≈ 🜚 ≈ ☉ vs 🜛  
@@ -175,7 +175,7 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 
 
 
-# [[lead]]  
+# [[lead]]
 
 𒊑𒆳 ri-kur	lead (noun) @Elamite 	rigor?  raṣāṣ արճիճ arčič  
 𒊑𒆳 ri-kur	lead ⇔ կապար kapar @ Kaparten 𒆳  aqerloq  кургаш qurgaş коргошун qorğoşun kurşun <  
@@ -214,14 +214,14 @@ leiden leiten 𐍄𐌹𐌿𐌷𐌰𐌽 ziehen
 
 𒀀𒈖 𒉿 a-gug2-PI "a metal item" ⇔ արճիճ arčič [[lead]]  
 
-# arsene  
+# arsene
 arsenic erz see [[copper]]  
 arsenic bronze before tin bronze, all three likely related  
 𒀸𒄀𒄖 	aš-gi-guⁿ  
 𒀸𒄀𒄖 	(a mineral, phps.) arsenic ⇔ ash?  
 
 
-# tin  
+# tin
 
 𓋹 ☥ 𐀼 zaᵒⁿ Zinn Zink 𓋴 𓋹 𓈖 𓐍  
 
@@ -252,14 +252,18 @@ Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [
 
 𒁷 TIN [𓍿](𓍿) [CON](CON)  
 
-# iron  
+# tainted vs pure
+𒃩 DAN₃ clean [[pure]] 
+𒆬 KU₃ clean 𒆬𒌓 [[pure]] 
+
+# iron
 𒀭𒁇  an-bar "iron" #parzillu 𒁇…  
 𒀭𒁇 𒋤  an-bar-sug4  "iron" #parzillu  
 
 𓌁 𓅓 𓅱 𓋞 𓈒 𓏥 | fine gold, electrum | al.ectrum  
 𓌁 𓅓 𓋞 𓈒 𓏥 | fine gold, electrum |  
 
-# unknown  
+# unknown
 𒀭𒋫𒋩𒊏 an-ta-sur-ra "a metal" #antasurrû  𒀭𒋫 anta=upper  
 
 
@@ -307,7 +311,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 𓐍𓋴𓃀𓂧𓈒𓏥 Kaspian KurSpat (lapiz lazuli)  𒍝𒆳 zagin 𒎎𒍝𒆳 na4 za-gin3  "shining; lapis lazuli" #uqnû  
 
 
-# Kaspian  
+# Kaspian
 𓐍 𓊃 𓃀 𓂧 𓈓 Kaspian (silver, lapiz…)  
 𒆜𒍢𒊏	kás-zí-ra	𒆬 KÙˢ ġ°č̣̍ă гъукӏэ ковачка kovačka  𐎈𐎗𐎌 ḥrš  smith, blacksmith  
 
@@ -339,3 +343,4 @@ agugPI  [OBJECT]  𒀀𒈖 𒉿  a-gug2-PI / AB.GAR5.PE / A.LU3.WE  "a metal ite
 𒄘 gùˡ whole all [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam  𒅗𒆷𒈠 	ka-la-maⁿ [[𒆕]] kali "Keil" vs Kerbe  
 
 𒄈𒉌 GÍR.ZAL karzil lancet (𒌓𒊕𒁇 bronze ZABAR)  
+

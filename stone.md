@@ -4,6 +4,8 @@
 
 𓊌 𒎎 stænihte stony  
 
+𓐪 = 𒁶 šidim šitim 𓊌 𓐪 stoner, stone cutter 𓐪 𓊅 𓀜 𓀀 таш 
+
 𔕻 zi •TH θ => 𔖃 𔖈 𔖂 pa [[pot]] 𔕾 PITHOS πίθος stone 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 𐎔 𔖳  
 
 𓇋 𓈖 𓂋 𓊌  ≈ אֶבֶן évenʳ < 𐤀𐤁𐤍 ʾbn rock 𓂋 𓊌  

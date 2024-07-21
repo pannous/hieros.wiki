@@ -1,4 +1,4 @@
-# gyne PIE gʷḗn queen  
+# gyne PIE gʷḗn queen
 
 𐀓𐀙𐀊		ku-na-ja	γυναία "woman"  
 𐀓𐀙𐀑𐀯	ku-na-ki-si	γυναιξί  
@@ -22,6 +22,8 @@ Female syllable ⇔ [[con]]sort [[kin]]
 
 𒃶 	gan	[[gene]] [[gyne]]	bear young; child-bearing  
 
+𒍑 uš ≈ youth 𒍑𒂵 •gynes
+
 𓐍 𓈖 𓌰 𓅓 𓏏 𓂉 𓁐 | prostitute | √[[gyne]] Nutte <!>  
 𓐍 𓈖 𓌰 𓅓 𓏏 𓁕   | nurse | •gynomate > negovatèljica  
 𓐍 𓈖 𓌰 𓅓 𓏏 𓁕   | nurse |  Kinders-Mutter q’nutrice-mother  
@@ -34,7 +36,7 @@ Female syllable ⇔ [[con]]sort [[kin]]
 𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana ⇔ жаңа "new" "and"  
 
 
-# Geisha  
+# Geisha
 𒎏 GAŠAN 𒂵𒊭𒀭 𒂵𒃻𒀭 𒅗𒊭𒀭	ga-ša-an ga-ša₂an ka-ša-an lady, mistress	 (also male!)  
 𒃽 GAŠAN 芸者 geisha(san) 芸子 geiko 芸妓 geigi  
 𒃽 GAŠAN Geisha [[gyne]]s lady  

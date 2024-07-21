@@ -6,6 +6,9 @@
 
 𐀡-𐀴-𐀫	po-ti-ro	boaters, sailors  
 
+𒄑𒈣 giš.MÁ
+𒄑𒈣 boat
+
 𒄑𒈣 marine  
 𒄑𒈣𒋾𒆷	ĝeš ma₂ti-la lifeboat
 
@@ -103,3 +106,11 @@ Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[E
 𒈪𒌷𒍝	mi-ri₂za	miriza	plank, board; boat pole	@ 𓈗 marine		#parīsu 
 𒄑𒅇𒋡𒆷	ĝeš-u₃-sal₄-la	ĝešusala	part of boat 	…		
 𒃡	ur₃	ur	to go along; to wipe clean; to beat, sweep away; to drag; to raise a boat	𓂻 IR		#bâ'u;kapāru;šabāţu 
+
+
+𒈣𒁺𒁺 MÁ.LAḪ5 malāḫum < мара́к marák 
+𒈣𒁺𒁺 sailor
+≈
+𒈣𒁶𒁶 MA₂-GIM ≈ mai gina jirgi ≈ madugu na jirgi ≈ ameyza ughar ≈ mvuvi …
+𒈣𒁶𒁶 MA₂-GIM-GIM •MA₂RA-GIM > malāḫim ملاح mallāḥ মাল্লা malla amellal galama
+𒈣𒁶𒁶 boat-builder, boatman

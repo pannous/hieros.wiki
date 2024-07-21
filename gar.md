@@ -6,7 +6,7 @@ Soft gamma
 [[𒐼]] =
 [[𒃻]] GAR 𒈟  𒀀𒃻 a ĝar irrigate  
 [[𒄫]] GAR2 GAR₂ GÁR GIR KIR [[cry]] [[𓅃]] HOR [[𒄷]] [[𒄩]] KU/ḪA® carp Coy
-[[𒃼]]   GAR3 GÀR 
+[[𒃼]]   GAR3 GÀR ḳar
 [[𒈖]] 	 GAR5
 [[𒇬]]   LAGAR  
 [[𒋞]] gar8  

@@ -38,13 +38,13 @@ arē (pl. arisk) 'male individual' @ Brahui ⇔ Elamite 𒊒𒄴 ruh
 [[𓂜]] manu ≠ 𓇋 𓏠 もの𓈖 𓊿  
 
 
-# man ⇔ manner  
+# man ⇔ manner
 instrumental [[ma]]-  
 
 𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman | maⁿ Kanute  
 
 
-# man ⇔ many ⇔ Menge  
+# man ⇔ many ⇔ Menge
 
 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ , ⲙⲁⲛⲉⲥⲱⲟⲩ manager man'of'sheep ⲉⲥⲱⲟⲩ sheep => shepherd  
 

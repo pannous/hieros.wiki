@@ -9,6 +9,8 @@
 
 sophie < scopia [[𓋴]] SC  
 
+𒅆𒁉𒅕 ši-pí-ir Schaffen 𓆣 𓎨 𓍍 <> Hand, Kenntnis
+𒅆𒁉𒅕 craft, work, profession
 
 σοφῐ́η sophíē Ionic  
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  

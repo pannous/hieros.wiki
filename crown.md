@@ -167,4 +167,11 @@ Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž
 𓐍 𓈖 𓂧 𓅂 | throne | crownd  गडी gaḍī գահ سریر sarir cathaoir ríoga 玉座 ぎょくざ gyokuza  
 𓐍 𓈖 𓂧 𓊍 | throne | Kanda… chandelier ← ㅈcrowned  
 
+𒃉 G̃A₂×EN ≈ djaen ≈ DAN2 crown, tiara (a kind of crown or turban)
+𒃉 DAN₂ ≈ 𒃩 DAN3	 ≈ 𒃋 DAN4	
+𒃉 G̃A₂×EN •njen MENₓ 𒃞 men 𒇙 men₄ crown, tiara (a kind of crown or turban)
+
 𒀭 AN 𒀉𒀭 a₂an date spadix (σπᾱ́δῑξ spā́dīx, “palm branch”) <> koçan Kolben tandan Tanne crown ?
+
+
+

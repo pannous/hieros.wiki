@@ -12,6 +12,7 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 
 𓋴 𓃀 𓏏 𓏮 𓊅 | rampart | GeBaute Wälle ⇔ parapeito de terra, baluarte, bastion  
 
+𒐊𒁍𒍑 i-pu-uš erbaut (he)built ⇔ opus 𓊅
 𒂊𒁍𒊻𒍑 e-bu-us erbaut (he)built ⇔ opus  
 
 𒀜   𒁀𒉌𒅀  

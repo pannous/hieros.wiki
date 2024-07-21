@@ -152,3 +152,8 @@ using full [[𓂋]] χοῖροn ⋍ corn
 
 𒈪𒅎𒈨𒂊 mimmê property <> маёмасць majómascʹ majetek omaisuus менчик mencik
 𒈪𒅎𒈨𒂊 mimmê property <> مَال māl مُلْك mulk milk мүлік mülık emlak 
+
+
+𒈣𒁶𒁶 MA₂-GIM ≈ mai gina jirgi ≈ madugu na jirgi ≈ ameyza ughar ≈ mvuvi …
+𒈣𒁶𒁶 MA₂-GIM-GIM •MA₂RA-GIM > malāḫim malāḫum ملاح মাল্লা malla amellal galama
+𒈣𒁶𒁶 boat-builder, boatman

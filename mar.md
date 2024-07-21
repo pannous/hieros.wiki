@@ -74,3 +74,10 @@ nie überquerte das Meer
 𒈥𒆠𒋾 mar-ki-ti mar-ti-ki menedék menhely 망명 亡命) mangmyeong <> 門 门 ⻔
 
 𒄑𒈥𒋳	ĝeš mar-šum	maršum	bed	ma.eršuᵐᵃ 𒄑 𒈿  עַרְסָא maʿarsā
+
+
+𒈣𒁺𒁺 MÁ.LAḪ5 malāḫum مَلَّاح mallāḥ < мара́к marák marinarius marinellus 
+𒈣𒁺𒁺 marine, sailor
+≈
+𒈣𒁶𒁶 MA₂-GIM-GIM •MA₂RA-GIM > malāḫim ملاح mallāḥ মাল্লা malla amellal galama
+𒈣𒁶𒁶 boat-builder, boatman

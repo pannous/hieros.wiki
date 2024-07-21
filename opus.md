@@ -13,9 +13,11 @@
 𒐊𒁍 i-pu √opus
 𒐊𒁍 he put, he made
 
-𒂊𒁍𒍑 e-bu-us erbaut (he)built
+𒐊𒁍𒍑 i-pu-uš erbaut (he)built 
+𒂊𒁍𒍑 e-bu-us erbaut (he)built ⇔ opus  
+𒂊𒁍𒊻𒍑 e-bu-us erbaut (he)built 𓊅 𒁶 𓐪
 
-opus [[𓆣]] schaffe shop opera opfer operation  
+ᵏopus [[𓆣]] schaffe shop opera opfer operation  
 
 # [[𓂡]] opus in
 𓂝 𓍯 𓂡 ha[rob]]ˢ 𒄷𒁍𒌓 ʳḫubut  (ˢ≈𓋴 in 𓂡 opus)  

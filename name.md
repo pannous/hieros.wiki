@@ -113,3 +113,5 @@ There are hundreds of euphemism for this 𓂸 delicate object.
 𓂋 𓐍 𓐍 𓏮 𓏛 | celebrated | recktiter  
 𓂋 𓐍 𓇋 𓇋 𓏏 𓏥 | subjects, common folk, mankind |  
 
+𒊏𒈠𒉌 ra-ma-ni 
+𒊏𒈠𒉌 reknown, own
