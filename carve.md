@@ -24,7 +24,7 @@ cave
 
 𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]]  
 
-# 𓍶 𓋪 𓃉  
+# 𓍶 𓋪 𓃉
 𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त "hole" < कृत् kṛt "cut"  
 𓃉 𓋪 Kreis *krītaną “to scratch; carve” κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos  
 
@@ -44,3 +44,8 @@ cave
 𒌑𒃲𒇷𒁍 ú-gal-li-bu < ҡырыу qırıw ξυρέω carve  
 𒌑𒃲𒇷𒁍 ú-gal-li-bu @ 𒋗𒐊 gallābum "barber"  
 𒌑𒃲𒇷𒁍 shave  
+
+
+𒅅𒆠𒅁 ik-ki-ip <> 𓂧 𓃀 𓄏 | horn | 𓄋 𓊪 𓏲
+𒅅𒆠𒅁 ik-kiʳip kerb- carve ≠ кров krov krev crúor ☑
+𒅅𒆠𒅁 gore (with horns) cornear coger ≠ ἔαρ éar

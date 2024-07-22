@@ -6,6 +6,9 @@ tag < [[track]]
 
 𓌥 𐀆 𐘦 𐀆𐀓𐀶 δεκτυ 𒊓𒆕𒀀 "net"  (toga, hair-net, fishing-net) √[[tag]]
 
+𒋳 TAG
+𒁖 TAG2
+𒋺 TAG₄ ≈ 𒍠 ZAG 
 
 [[𒌓]] Tag  
 

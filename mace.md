@@ -59,3 +59,16 @@ _𒂵𒊏𒁍 [[scrape]]
 𓇥 𓂋 gemære 𓇋 𓐝 𓅓 𓇥 𓂋 𓊅 Gemäuer •Gemäuçer @ [[mace]]  
 
 𒁹 #ikkillu Keilerei "lamentation; clamor, uproar" 𒀸 makkaš₂ [[mace]]
+
+
+𒅎𒋫𒄩𒊍 im-ta-ḫa-aṣ imtaḫaṣ 𓅓 𓂝 𓆓 𓂧 𓐦 𓂡 •madδaḫaṣu ? 𓌃 𓏱 
+𒅎𒋫𒄩𒊍 strike, struck <> em.touch? 𓆼 𓄿 𓂝 𓂡 
+<>
+𒅎𒄩𒍪 im-ḫa-sú imḫassū √ mace
+𒅎𒄩𒍪 strike
+≈
+𒈠𒄩𒍣 ma-ḫa-ṣí maḫaṣī 𒉺 maḫāṣu 𐎎𐎃𐎕 mḫṣ 󳲌 𓐦 𓅱 Medjedu ☑ mëshoj 𓐓 𓌇 ?
+𒈠𒄩𒍣 strike
+≈
+𒈠𒄩𒍣𒅎 ma-ḫa-ṣí-im maḫāṣim √ mace 𒈮 𓍊 𓍛 𓍐 𓌂 𓌃 𓏱
+𒈠𒄩𒍣𒅎 hit

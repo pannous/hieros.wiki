@@ -254,7 +254,12 @@ dawn > δwn > sun ?
 𒂊𒆗𒌑𒅆 	e-reb šam-ši 𓅆  
 𒂊𒆗𒌑𒅆 	sunset  
 
+# suns = years
+𒊭𒈾𒀜 šanat [[year]] 𒆳𒌅  šat-tu 	“Zeit” 
+𒈬 šattim vs 𒈬𒀭𒈾  MU.AN.NA "Moon" 𒀭𒈾 ˢanno ᵐanno
+
 岁	 suì sana suns	year/years old/age (a measure word)	岁 山夕 shān xī  
+
 
 sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹!  
 

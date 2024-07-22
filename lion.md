@@ -11,7 +11,7 @@
 𓌳 𓄿 𓇋 𓃬 •marubarᶝ > maru  
 
 𓂋 𓏲 𓃭 #rw  >  𐀩-𐀺	 re-woⁿ > leo
-𓂋 𓏲 𓃭 #rw[[ma]] 𒌨𒈤	ur-mah urmah roamer
+𓂋 𓏲 𓃭 #rw[[ma]] 𒌨𒈤	ur-mah urmah roamer roar-mach [[make]]
 𓂋 𓏲 𓃭 [[ma]]rw 
 
 𒈤 𒌨 maḫu  

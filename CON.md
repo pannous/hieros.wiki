@@ -8,6 +8,8 @@ con < given in  𒂵𒁕 ga-da gada #qadum √gift "with"
 
 𒂠 ḪUĜ	 /hung/ ≈ con @ Hindi  
 
+𒄿 ᶜI cinq [[5]] ≈ prefix con vs 𒐊 ᵠI "re" !?
+
 ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind  
 ϫⲓⲛⲥⲱⲛϩ 	 m. binding  
 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison  

@@ -1,5 +1,6 @@
-𓂻
+𓂻 𓂽 RE
 IR  [[𒅕]] rob, bring 𓂻 
+ÌR 𒀴 #warad warden, slave
 UR₄ [[𒌴]]  
 RI [[𒊑]] Re irre  
 gir [𓂻](𓂻) marschier 𓈝 𓊄 𓎁 𓂼 𓂻 𓂽 𓂾 𓃀 𓏎  

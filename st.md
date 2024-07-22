@@ -94,3 +94,6 @@ set => flat, simple ?    سَادَج (sādaj) *sādag ساده sāda
 𒊺𒌅 	še-tu  
 𒊺𒌅 	(hunting) net, leave remaining, to be  
 
+𒍑𒋼𒇷𒀀𒀸 uš-te-li-a-aš aufstelle-
+𒍑𒋼𒇷𒀀𒀸 bring up (refloat boat)
+

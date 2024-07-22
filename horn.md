@@ -84,3 +84,7 @@ Jibher:jbḥ 𓄑 ivory tusk
 𓍿𓈖𓄏 ziehen ⇔ Zahn?  
 早儿 zaoʳn  
 角儿 jiaoʳn  
+
+𒅅𒆠𒅁 ik-ki-ip <> 𓂧 𓃀 𓄏 | horn | 𓄋 𓊪 𓏲
+𒅅𒆠𒅁 ik-kiʳip kerb- carve ≠ кров krov krev crúor ☑
+𒅅𒆠𒅁 gore (with horns) cornear coger ≠ ἔαρ éar

@@ -127,3 +127,7 @@ She's not my wife.
 
 𒈾𒊓𒄭𒅎 na-sa-ḫi-im 𓂜 𓏎 𓋴 𓎛 𓁷 𓂋 𓐡 𓈐 
 𒈾𒊓𒄭𒅎 remove (child) 𓂜 𓋴 𓍿 𓊃 𓍞 
+
+𒄿𒄖(𒊩𒆳) ≈
+𒈨𒄖𒁴 me-gu-tim
+𒈨𒄖𒁴 negligence <> [[negative]]

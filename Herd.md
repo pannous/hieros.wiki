@@ -8,6 +8,10 @@
 
 # herd < [[care]] > kel
 
+𒇇 𒇻 𒄭𒀀 U8.UDU.ḪI.A עֵדֶר 'edér отар otar Häad hjörð झुंड jhuṇḍ < череда́ čeredá
+𒇇𒇻𒄭𒀀 ʰU₈UDU հոտ hot < قطيع ʔaṭīʕ < قَطِيع qaṭīʕ kudde көтү kötü ≈ cattle
+𒇇𒇻𒄭𒀀 herd, flocks 
+
 𒆰𒇻 	kul-lu  
 𒆰𒇻 	to hold < herd < drive PIE •kel-  κέλλω kéllō कलयति kalayati Tocharian B käl- ⇔ cattle  
 𓋴 𓎛 𓁷 𓂋 𓐡 𓈐 | drive away | scare ⇔ Keil 𒆰  

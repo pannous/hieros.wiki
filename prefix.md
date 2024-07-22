@@ -13,14 +13,21 @@ see [[article]]s
 [[syn]] [[sym]] [[com]]  
 
 //////////////////////////
+𒈾 na-
+𒄿𒈾 ina- see 𒈾
+𒄿 ᶜI ≈ ġe ka- ku- 𒐊 ᵠIⁿ  [[5]] prefix επαν- epan- "again" (re- ex- back-)
+𒀉 ʷIT 𒀉𒋫 ʷit-ta with, wider- prefix <> 𒀉𒋾 ʷit-ti ʷitti with
+𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]]  ᵛúʳ verb παρά pará 𓃀	
+
+𒁇	bar	cvve	(compound verb verbal element) 	bar	
 𒀠	al	cvne	(compound verb nominal element) 	al	al	
-𒁇	bar	cvve	(compound verb verbal element) 	bar	𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]] ᵛúʳ verb παρά pará 𓃀	
 𒊳	bir9	cvve	(compound verb verbal element) 	bir		
 𒁕	da	cvve	(compound verb verbal element) 	da		
 𒇷	en₃	cvne	(compound verb nominal element) 	en		
 𒂊𒉈	e-ne	cvne	(compound verb nominal element) 	ene		
 𒆕𒌓	gag-dag₂	cvne	(compound verb nominal element) 	gagdag		
-𒍀𒍑;𒍀𒊒𒍑	guru5-uš;gur5-ru-uš	cvne	(compound verb nominal element) 	guruš		
+𒍀𒍑;𒍀𒊒𒍑	guru5-uš;gur5-ru-uš	cvne	(compound verb nominal element) 	guruš	
+
 𒄭	HI	cvne	(compound verb nominal element) 	HI		
 𒄸;𒄸	hub₂;hub	cvve	(compound verb verbal element) 	hub		
 𒄷𒍖	hu-uz	cvve	(compound verb verbal element) 	huz		

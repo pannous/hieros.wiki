@@ -11,7 +11,12 @@
 𒁁𒇻 	be-lu < Baal < Ba'al < bassileo [[𓆤]]  
 𒁁𒇻 	come to an end, lord, proprietor, to be extinguished  
 
-𒁁𒂖 be-el "owner" …
+"owner"
+𒁁 BÀD patron პატრონი ṗaṭroni propietari 
+𒁁𒂖 beˢel "owner" …  𒁁𒊩 be.sal 𒁁𒋛 be.si Besitzer 
+𒁁𒂖 beˢel basileús 𓆤 𓆥 poseedor possessor <> 𒋛𒁁 صاحب ṣāḥiba
+𒁁𒂖 be-el(si) вла̑сница 
+𒁁𒇷 beᵐli pemilik punya মালিক مالک mâlek 𓆤
 
 𒂖 𒊩⋅𒋛  mun⋅si ≈ sun & moon in 𒉿𒂖 "year" /piel/ /bel/ 𒁁𒌌 ⇔ Baal  
 

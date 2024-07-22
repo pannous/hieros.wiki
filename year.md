@@ -1,7 +1,12 @@
 𓆵 𓆶 𓆴 𓆳 󴌴 year 󳻸 󳻹 󳻺 󳻻 󳻼 󳻽 󳻾 󳻿 󳼀 󳼁 󳾈 󳾉 󳾊 󳾋 󳾌 󴁢 󴀼 󴌴  
 
+
+# suns = years
 # [[Sun]] [[season]]
+𒊭𒈾𒀜 šanat [[year]] 𒆳𒌅  šat-tu 	“Zeit” 
 𒈬 šattum sannat ሰነት sänät 𐎌𐎐𐎚 šnt [šanatu](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C5%A1anat-) 𒌓 ˢUTU ᶻUTU Zeit time "year"  
+𒈬 šattim vs 𒈬𒀭𒈾  MU.AN.NA "Moon" 𒀭𒈾 ˢanno ᵐanno
+
 𒈬𒀭𒈾 #sanat  𓇳☉☀☼🌞  vs  
 𒈬𒀭𒈾 •Monat mu.an.na 🌑🌒🌓🌔🌕🌖🌗🌘 [[𒈬]] 𒑱𒑱𒀸𒑱 [[𒌍]] [[month]] 𒀀𒉡 mû.nu moon "time" monsun  
 

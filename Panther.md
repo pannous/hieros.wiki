@@ -3,6 +3,7 @@
 𓃭 𓃬 Leo  
 𓃮 LeoPard panter ≠ πnTr [[𓊹]] Bander  
 
+𓄂 ≈ 𒉺𒉌 pa-ni oversee(er) <> [[front]]
 
 [𓍋](𓍋)[𓃀](𓃀)[𓏲](𓏲)[𓄛](𓄛)𓏪 L’Banther:  
 𓍋 𓃀 𓅱 𓃰 El’phanter  elefant  
@@ -54,3 +55,8 @@ panther as compound 𓃀 𓃤 in [[jackal]]
 
 serpopard
 𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre!! +++-
+
+𓄂 in 
+𒉺𒉌 𒀀𒊮 𒋗 𒌑𒅗𒊻𒍥𒅎
+pa-ni A.ŠÀ šu ú-zu-uz-zi-im 
+oversee his field 

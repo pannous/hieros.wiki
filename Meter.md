@@ -5,6 +5,9 @@
 
 𒉘  aĝ2  #madādu "to meter, to measure"  
 
+𒄿𒈠𒀜𒁕𒀜 i-ma-ad-da-ad √meter
+𒄿𒈠𒀜𒁕𒀜 measure out
+
 
 [[𓄟]] 𒈨𒃻𒊑 me-šá-ri mešári mosari •measure "justice" ⇔ ⲙⲉⲉ Moses commandments  
 

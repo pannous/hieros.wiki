@@ -285,7 +285,13 @@ slice”, kāt n. “round piece of sugar cane cut off”, kātlī f. “slice�
 
 குத்து kuttu "pierce"  
 
-𒐊𒈾𒀝𒆠𒋢 i-na-ak-ki-su ent¬cut
-𒐊𒈾𒀝𒆠𒋢 cut-off
+𒄿𒈾 𒀝𒆠𒋢 i-na ak-ki-su ent¬cuts EinSchnitt
+𒄿𒈾𒀝𒆠𒋢 inakisuʳ اِنْكَسَرَ inkásar <> Kaiser Schnitt
+𒄿𒈾𒀝𒆠𒋢 cut-off
+<>
+𒀉𒋫 𒆠𒅖 it-ta ki-is through-cuts
+𒀉𒋫𒆠𒅖 ittakis
+𒀉𒋫𒆠𒅖 cut (through?)
+
 
 𓆑 𓂧 𓈎 𓍢 | sever, divide, part | قَطَعَ qaṭaʕa kitkeä katkaista cut reverse  
