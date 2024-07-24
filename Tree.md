@@ -4,6 +4,8 @@
 
 𓋴𓆭 ʿṣ 𒄑 IS 𐎓𐎕 ыяш ıyaş "wood" ağaç < GIŠ 𒄑 ⇔ 𒄷𒊌 hu-uk Hecke 𒄷𒄴𒋗?  
 
+𓋴 𓆭 ʿṣ ≈ 𓇋 𓈙 𓆭 #jš ≈ 𒄿𒅕𒄠 i-ṣa-am iṣam "tree"
+
 𓋴𓆭 ash 树 shù ой oj "forest"  
 
 𒉣 ṣil silva "forest" in [[𒌁]] [[tree]]s  

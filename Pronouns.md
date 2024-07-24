@@ -266,3 +266,6 @@ all two shall be burned
 𒌑𒌌 𒀀𒁉 𒀜𒋫 𒌑𒌌 𒌝𒈪 𒀜𒋾  
 “ul abī atta; ul ummī atti”  
 “you are not my father; you are not my mother,”  
+
+𒀉𒋗 Á-šu 𓃹 est
+𒀉𒋗 it is

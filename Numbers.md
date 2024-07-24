@@ -629,9 +629,16 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 𒁹  𒑖  𒑉  𒑗  𒍝  𒍞  𒇹 𒎕 PIR  
 
-𒀸 𒋰 𒐺 𒐻 𒐼 𒐽 𒇹  𒐾   𒐿  𒑀   𒑁   𒑂   𒑃   𒑄   𒑅   𒑆   𒑇  𒑧   𒑨  
+𒀸 𒋰 𒐺 𒐻 𒐼 𒐽 𒇹 𒎗 𒐾   𒐿  𒑀   𒑁   𒑂   𒑃   𒑄   𒑅   𒑆   𒑇  𒑧   𒑨  
 
-𒀸 𒋰 𒀼 𒀾 𒑓 𒆦 𒍩 𒋗 𒑏 𒑐 𒑑 𒑓 𒑒 𒑔  
+𒀸 𒋰 𒀼 𒀾 𒑓 𒆦 𒍩 𒋗 
+
+𒑏 𒑐 𒑑 𒑓 𒑒 𒑔 
+𒑏 1:BÁN "one seah" išteat sât 
+𒑐 2:BÁN "two seahs" šittā sât 
+𒑑 3:BÁN
+𒀼𒀸 4:ḲA "four sa" 4 sūt  
+𒑔 5:ḲA 𒋡 5 sūt "five measures"
 
 𒀸  𒐀   𒐁  𒐂   𒐃  𒐄  𒐅  𒐆   𒐇  
 

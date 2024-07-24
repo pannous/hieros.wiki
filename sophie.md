@@ -2,6 +2,11 @@
 
 𓋴 𓃀 𓇼 𓏤 | sophie, doctrine, teaching | ⲥⲁⲃⲟ ⲥⲃⲱ [[𒇴]] ešēbu uššubu ⇔ [[𒍪]] zu  
 
+𓋴 𓐟 𓄿 𓄿 | wisdom | sapĕre σοφία sophía სიბრძნე sibrʒne sabiduría sapiens
+𓋴 𓐟 𓄿 𓆭 | recognize | schalten ++ (sa)pahcānnā पहचानना (sub)(er)kennen<>𓆭
+𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 | recognize, perceive, know, be aware of |
+𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 | perception, knowledge | sapĕre < superception?
+
 𒅆𒁉𒅕 𒂵𒋾 ši-pí-ir qáⁿti "super hand" 𓆰 𓈖 𓏏 𓎨 𓏛 𓏥 Kenntnis √cane
 𒅆𒁉𒅕 𒂵𒋾 craft 𓎨 𓏏 𓏛 𓏥 
 

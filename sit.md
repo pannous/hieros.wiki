@@ -97,6 +97,10 @@ to sit	бадын (badyn)		bottom
 āšibūt 𒀀𒅆𒁍𒌓,𒀀𒈨𒌓  
 āšibūti 𒀀𒅆𒁍𒋾  
 
+𒅕𒀊𒌅 ṣa-ab-tu  <> se'pitää se'pegar segurar 𒁳 (DAB)
+𒅕𒀊𒌅 ṣabtu > sedeo possideo
+𒅕𒀊𒌅 hold (property) <> possess <> sit
+
 𒋢𒀜𒌅 su-at-tu •sat "joined"  
 
 𒆍 𒊑 kit-ri caiterin' ᶜaid  

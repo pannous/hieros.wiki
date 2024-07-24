@@ -214,3 +214,6 @@ iii 52 sold captured        in nulla menge as-loore (aus-lure) <<< ++
 iii 52 I carried off substantial booty, (which was) without number,  
 
 𒈨𒈾𒉡 me-na-nu mi-na-nu "entirely"  
+
+𒈠𒈾𒄩𒀜 ma-na-ḫa-at 
+𒈠𒈾𒄩𒀜 maintenance amounts

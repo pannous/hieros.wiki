@@ -43,4 +43,15 @@ or a commander of the army [will rule/ march] over Byblos
 ʷi-li-ik a-bi.šu ʷa-la-kam la ʷi-le-i
 cannot perform his father’s ilkum-service
 
+𒄿𒇷𒅅 𒄿𒀧𒆷𒀝 i-li-ik … i-il-la-ak
+𒄿𒇷𒅅 𒄿𒀧𒆷𒀝 ilik … illak  
+𒄿𒇷𒅅 𒄿𒀧𒆷𒀝 shall perform the duties (for field… ) "walk the walk"
+
+𒀧𒆠 il-ki
+𒀧𒆠 official property
+<>
+𒀧𒄣 il-kum
+𒀧𒄣 tenant
+
+
 𒉿𒍣 waṣí vas goes out

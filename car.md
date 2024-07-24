@@ -6,6 +6,8 @@ Excessive [[wanderwort]] for 1. [[circle]] 2. car in their widest senses
 
 [[𓌝]] = 𒄑𒇀 GIGIR car [[chariot]]  𒄑𒇥 gigir₂ 𒆸·𒌀 gigirₓ
 
+𒄑𒈥𒁍𒁕 giš.MAR.GÍD.DA •cart
+
 # carriage
 carruatge cotxe <> Kutsche
 kärryt <>  rattaat [[rad]] រទេះ rɔteh

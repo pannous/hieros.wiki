@@ -28,3 +28,7 @@
 𐌻𐌰𐌹𐌱𐌰	laιba	laιba	leave	remainder  
 
 𒈨𒈾𒉡 me-na-nu mi-na-nu "entirely"
+
+
+𒈠𒈾𒄩𒀜 ma-na-ḫa-at 
+𒈠𒈾𒄩𒀜 maintenance amounts

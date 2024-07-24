@@ -131,3 +131,7 @@ She's not my wife.
 𒄿𒄖(𒊩𒆳) ≈
 𒈨𒄖𒁴 me-gu-tim
 𒈨𒄖𒁴 negligence <> [[negative]]
+
+
+𒉡𒆪𒌫𒁴 nu-ku-úr-tim
+𒉡𒆪𒌫𒁴 foreign (country 𒈠𒀜)
