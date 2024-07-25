@@ -135,3 +135,11 @@ She's not my wife.
 
 𒉡𒆪𒌫𒁴 nu-ku-úr-tim
 𒉡𒆪𒌫𒁴 foreign (country 𒈠𒀜)
+
+
+𒉌𒁍 ni-pu… נִשְׁבַּע nishbá!
+𒉌𒁍 pledge
+𒉌𒁍𒍪 ni-pu-sú
+𒉌𒁍𒍪 pledge @ nepotism?
+𒉌𒁍𒁴 ni-pu-tim
+𒉌𒁍𒁴 pledge (Pfand) 𓂜 ;)

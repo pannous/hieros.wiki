@@ -88,6 +88,10 @@ This kind of identification is however rampant in the reconstruction of phonetic
 The extra '𓃀 𓏏' could also be a specific 'kind' of east wind, could belong to 𓋁 etc…  
 
 
+# Known silence determinants
+𒊩 in 𒊩𒆳 GEME₂ (Minna)kurva
+
+
 # supportive noun [[determinant]]
 𒉆 nam ≈ 𓈖  in  𒉆𒊑𒊑 nam.ri.ri 𓈖 𓂋 𓅱 𓅐 𓀝 :
 𒉆 •der •ter in  𒉆𒊑𒊑 terror ذُعْر ḏuʿr tmerr τρόμος trómos δεῖμα deîma אֵימָה eimá 𓅱 𓅐 𓀝

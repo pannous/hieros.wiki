@@ -1,7 +1,7 @@
 𒂊𒁍𒊒 	e-bu-ru •haburuˢᵗ 𓎛 𓃀 𓎱 ʰebūrim 𒂙 ≈ 𒂘 BURU₁₄ būrum
 𒂊𒁍𒊒 	harvest ⇔ 
 
-𒂙 ≈ 𒂘 = 𒂗·𒃷 ≈ 𒂗·𒃸 ≈ 𓎲 ≈ 𓎟·𒊮 in harvest
+𒂙 ≈ 𒂘 = 𒂗·𒃷 ≈ 𒂗·𒃸 ≈ 𓎲 ≈ 𓎟·𒊮 in harvest 𓊘
 
 𓎛 𓃀 𓋴 𓅱 𓐡 | bundle ? |
 

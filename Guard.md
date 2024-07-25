@@ -138,4 +138,7 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 
 𒃥	GA₂×ŠE #qarītu guard  storeroom	#usi	 GA·ŠE ᵍusi casa ᡥᠠᡧᠠ haša "storeroom" <> haus chânyi 储藏室 chǔcángshì 
 
+𒂵𒊑𒁴 qá-ri-tim guarding
+𒂵𒊑𒁴 storeroom
+
 𒂗 ᵇensi 𓆤 Bonze 𒉺𒋼𒋛𒃻 Patesi ≈ [[puzur]] 𓆥 Potentat  ⲡⲁⲅⲁⲣⲭⲟⲥ pagarkhos ⲉⲡⲁⲣⲭⲟⲥ eparkhos
