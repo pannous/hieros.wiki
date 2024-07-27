@@ -1,5 +1,9 @@
 # spear ⋍ ǧər [[𓄢]] [[Ger]] ⇔ [[spitz]]
 
+𒀉𒁍𒁕	Aʳgid₂da agida #ariktu spear 
+𒀉𒁍𒁕	Aᵐgid₂da agida ≈ hañida 𓎛 𓈖 𓇋 𓇋 𓏏 | spear |  
+𒀉𒁍𒁕	Áˢpur.da spear™	𓋴 𓂧 𓄢 	
+
 see [[sword]] : [[machete]] μάχαιρα mákhaira ma.ǧər μελία melía "spear" melee
 
 𓋴 𓂧 𓄢 sida šida  ≈ 𓋴 𓄝 𓏏 𓀜 | shoot, spear |
@@ -8,7 +12,8 @@ see [[sword]] : [[machete]] μάχαιρα mákhaira ma.ǧər μελία melía 
 
 𓋴 𓂧 𓄢 •sidjar •sucheiro šukur 𒍏𒆕 ≈ 𒄑𒆕 "spear"
 
-𓎛 𓈖 𓇋 𓇋 𓏏 | spear |  חֲנִית khanít κοντάριον kontárion tir ++
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ʰañida ≈ agida 𒀉𒁍𒁕	A-gid₂da !
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear | חֲנִית khanít κοντάριον kontárion tir ++
 𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ה חֲנִית ḫe khanít > 𐀁𐀐𐀯	ʰe-keⁿsi έγχενσι  
 
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 spear ⇔ [[𓂺]] sperma !  

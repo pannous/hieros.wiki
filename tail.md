@@ -51,3 +51,5 @@ de lape تعلب taʿlab תעלא taʿlā ([[fox]])[[tail]]
 𓄜 dindill 𐎏𐎐𐎁 ḏnb 𓃀 𓏏 𓄢 buntut reverse  
 
 𒂕 eĝir eĝil > cúl@Irish cūlus@Latin "back" behind, [[tail]]  
+
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear | חֲנִית khanít κοντάριον kontárion 𓋴 𓂧 𓄢 tir 𒋾 

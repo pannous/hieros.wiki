@@ -131,5 +131,13 @@ miotag mitten 𓐇 𓏽
 𓃀 boot ≈ foot 𓃀 əlcək əllik လက်အိတ် lak-it الدیون eldiven 𓂧  
 
 
+𒀉 Hand : Kante in
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ʰañida ≈ agida 𒀉𒁍𒁕  A-gid₂da !
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear | חֲנִית khanít κοντάριον kontárion tir ++
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ה חֲנִית ḫe khanít > 𐀁𐀐𐀯    ʰe-keⁿsi έγχενσι  
+
+𒀉𒁍𒁕 Aᵐgid₂da agida ≈ hañida 𓎛 𓈖 𓇋 𓇋 𓏏 | spear |  
+
 # right
+𒀉𒁍𒁕 Aʳgid₂da agida #ariktu "spear"
 𒈩𒇲 #ritta KIŠIB.LÁ UM.LA2  
