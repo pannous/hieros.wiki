@@ -1,5 +1,7 @@
 [𓃝](𓃝) [[𓄅]] [[𓁠]] [[𓉴]] مَصر 𓂋𓅓 ≠ Ra[[moses]]  
 
+𒇻 LU lamb/ram  
+
 𓊃 𓂋 𓃝 the ram[[bock]]
 𓊃 𓂋 𓃝 zar ≈ •qar ≈ خروف xarūf 𓃀𓃝 #bꜣ Schafbulle Schafbock [[sheep]] [[bull]]
 𓊃 𓂋 𓃝 zyr ≈ •çyr ≈ κριός kriós խոյ xoy
@@ -10,7 +12,6 @@
 
 ر م ح r-m-h ramme- “to thrust, to pierce” @ ram  
 
-𒇻 LU lamb/ram  
 
 
 

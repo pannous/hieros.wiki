@@ -26,6 +26,8 @@
 [[𒂔]] zir
 [[𒊕]]𒀸 SAĜʳ ᶻSieger 𓋴 𓇋 𓎛 𓃶 "noble" 𒉌𒍝𒀠 zal
 
+𒍣𒊒𒌝 ṣi-ru-um exalted
+
 [[𒃲]] GAL гла́вный glavar 𓅨 𓂋 𓀂 सरदार sardār "chief" शिरस् śíras [[sir]] 𓊃 𓇋 𓀀
 
 𒉣 NUN 𒉪 难男 nan: strong  2. zil, ṣil Teil share 3. 𒉪 šer 𒉣 NUNᵇᵃˡ noble

@@ -1,4 +1,8 @@
-di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹𐌽 दिन diná dienà 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag  
+di día dayⁿ दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹𐌽 दिन diná dъnъ dienà 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag 
+
+DAYNᵒˢ *deynos "day"
+
+天	 tiān 𐀪 don theon [[deus]] personified devine God of [[dawn]] etc
 
 𒌓 TAM [[time]]   
 𒌓 UTU a day 
@@ -12,7 +16,7 @@ di día day दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹
 
 𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day
 
-𒅎 𒈬  im-mu  PIE  ἦμαρ êmar “day” ἡμέρᾱ hēmérā *h₂eh₃mr̥ “heat”  
+𒅎𒈬  im-mu  PIE  ἦμαρ êmar “day” ἡμέρᾱ hēmérā *h₂eh₃mr̥ “heat”  
 𒅎𒈬  daytime, heat (of day)  
 
 天 Theon *deywós “god” 帝 dì 天主 天神 老天  
@@ -58,3 +62,15 @@ The n of døgn, din was (wrongfully) analyzed as plural and thus removed to day,
  ἡμέρᾱ hēmérā ⇔ schimmerndes Himmels[[Rad]]  
 
 𓏏 𓋁 𓏮 | sunrise | •turk सूर्योदय sūryoday
+
+
+# today
+Welsh heddyw heute hodie hoc-diem hindag vandage, vandaag i dag, idag 
+дьньсь dĭnĭsĭ днес dnes дне́ска dnéska
+tänään 
+тахан taxan
+ܐܕܝܘܡ ɛdjawm अद्य adya
+𓇳 ዛሬ zare آرو āru ⲡⲟⲟⲩ [[hour]] hari ini/iko 今日 jīnrì <> [[sun]]
+σάμερον sámeron < τήμερον tḗmeron tämpõ
+сёння sjónnja šiandien
+今天 

@@ -217,3 +217,6 @@ iii 52 I carried off substantial booty, (which was) without number,
 
 𒈠𒈾𒄩𒀜 ma-na-ḫa-at 
 𒈠𒈾𒄩𒀜 maintenance amounts
+
+𒈬𒈾𒄴𒄭𒅖 mu-na-aḫ-ḫi-iš
+𒈬𒈾𒄴𒄭𒅖 make prosper

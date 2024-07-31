@@ -22,6 +22,7 @@
 𐀳𐀃𐀂 te-o-i  θεοίς   god
 𐀳𐀃𐀍 te-o-jo θεοίο   god
 𐀳𐀃𐀍 te-o-jo θεός    god
+𒀭 DINGIR Deon / [Dyēus](deus)
 
 
 𓊹 banner in 𒁍 béʳ in #bārû 𒈧𒋗𒁍𒁍 

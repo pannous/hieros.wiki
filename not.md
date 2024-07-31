@@ -132,10 +132,8 @@ She's not my wife.
 𒈨𒄖𒁴 me-gu-tim
 𒈨𒄖𒁴 negligence <> [[negative]]
 
-
-𒉡𒆪𒌫𒁴 nu-ku-úr-tim
+𒉡𒆪𒌫𒁴 nu-ku-úr-tim <> 𓂜 nega/negro-
 𒉡𒆪𒌫𒁴 foreign (country 𒈠𒀜)
-
 
 𒉌𒁍 ni-pu… נִשְׁבַּע nishbá!
 𒉌𒁍 pledge

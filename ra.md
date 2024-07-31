@@ -1,5 +1,5 @@
-[[𓇳]] ray ,rad² 𔗑 ru 𒉆𒊑𒊑 radiance  
-[[𓇶]]  
+[[𓇳]] ray ,rad² 𔗑 ru 
+[[𓇶]] 𒉆𒊑𒊑 radiance  
 [[𓁿]] [[𓁹]] iri mira  
 [[𓂋]] 𓎫 𓏓 UR  
 𓇳 ☉ 󲂬 󲀆 󲂭 󲂮 𐙟 𔗆 𔘷 𔗇 𔗛  

@@ -85,3 +85,7 @@ bâtisseux builder
 𓊪 𓏏 𓎛 | “create” | آفریدن âfaridan בָּרָא bará  
 
 𐤐𐤋𐤔 Baunos plš architect @ palace  
+
+
+𒅁𒉌𒌑 ib-ni-u ebenen- erbauen
+𒅁𒉌𒌑 create

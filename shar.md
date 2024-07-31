@@ -4,11 +4,15 @@
 
 𓅭 𓇳 SaRe
 
+𒊬 ŠAR [[shar]] [[zar]] 𓇓 𓂋 ≈  𓇓 𓏏 𓈖 [[sultan]]
+
+𒊬 sakar 🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar #uskāru 🌙 ⲟⲟϩ "(new)moon"  crescent 
+
+𒊬 	šar Schar ≈ 𒌋𒌋 Menge 
+
 𒈗 ≈ 𒃲 𒇽 <> 𓅨 ҡарлуғас qarluğas Karl Lugal charles regal
 
 𒈗 ≈ 𒃲 𒇽 <> ≈ 𓅨 ≈ 𓋴 𓅨 𓂋 shar •schwer < [[guard]]
-
-𒊬 	šar Schar ≈ 𒌋𒌋 Menge 
 
 𒊹	 šar₂ Schar ≈ 𒌋𒌋 Menge ⩾ 60² 
 

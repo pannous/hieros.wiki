@@ -4,6 +4,8 @@
 𓉔 𓃀 𓂻 | send | harbinger / bring  
 𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ʰú-še-bil 𓉔 𓃀 𓂻 house [[bear]] ?  
 
+𒁀𒉈 baʳne bringe ≈
+
 [[𒉈]] bil ≈ 𒉋 BIR₉ in 𒌑𒉈𒌋𒉌 ú-bil-u-ni über-bringen  
 
 [[𒁺]] [[Take]] [[Duce]] : [[bring]]  

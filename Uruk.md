@@ -40,3 +40,5 @@ They have recently found even older settlements like Boncuklu Tarla that even ha
 https://www.aa.com.tr/en/culture/archaeologists-unearth-ancient-settlement-in-se-turkey/1638247  
 https://www.hurriyetdailynews.com/ancient-temple-found-in-mardin-148145  
 https://tr.wikipedia.org/wiki/Kahin_Tepe  
+
+𒌷𒋀𒀊𒆠 Urim

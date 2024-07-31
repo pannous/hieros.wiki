@@ -143,3 +143,9 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𓂝 𓈖 𓂧 𓅪 | few, scarcity, fewness, be diminished | minute / minimal @ manu  
 
 𓂝 𓈖 𓅂 𓈓 | myrrh | मुण्ड muṇḍ (𓂝:manu) पिण्ड piṇḍa  զմուռս zmuṙs مُرّ murr ...  
+
+
+# mit ≈ with
+𒀉𒋾 ʷit-ti with, vice-versa, at, from
+𒀉𒋫𒀠𒄰 ʷit-ta-al-kam come [[with]] mitkomm-
+𓅓 𓂧 mittens @ manu
