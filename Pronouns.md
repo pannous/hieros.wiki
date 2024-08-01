@@ -269,3 +269,5 @@ all two shall be burned
 
 𒀉𒋗 Á-šu 𓃹 est
 𒀉𒋗 it is
+
+𒀀𒈾𒆪𒈠 a-na-ku-ma ana-icku (me)

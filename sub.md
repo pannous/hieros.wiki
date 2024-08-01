@@ -2,6 +2,9 @@ sub = 1/super "under" sous-par
 
 𒉺𒅁 sab
 
+𒊭𒀊𒇷𒅖 ša-ap-li-iš šapliš √sub
+𒊭𒀊𒇷𒅖 under(neath)  ( vs 𒂊𒇷𒅖 eliš )
+
 𒉺𒅁𒁲𒇻 sab-di-lu sub-teil "broken off"
 
 𒉺𒅁𒌅 	šap-tu < spalt sparte separate > շուրթ šurtʿ

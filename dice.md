@@ -32,6 +32,8 @@
 𓆓 copra > Geb in 𓆓𓂧 "Gebot"  
 𒋡𒁍 	qa-pu "Gebot" quopt > quote  
 𒋡𒁍 	command, speak, to say 2. to fall down, collapse  
+𒆠𒁁𒀉 ki-be-it qibīt
+𒆠𒁁𒀉 Gebot, command
 𒀝𒁀𒀀 ag-ba-a Gebot "command"  
 𒀝𒁀𒀀 ag-ba-a gebat "commanded" ⇔ mighty?  
 𒅅𒋫𒁉 iq-ta-bi quoth

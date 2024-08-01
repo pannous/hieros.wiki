@@ -1,4 +1,4 @@
-[[𒌷]] URU ⇔ 𒌨 UR  
+𒌷 [[𒌷]] URU ⇔ 𒌨 UR  
 
 [[𒍏]] URUDˢ Erz
 

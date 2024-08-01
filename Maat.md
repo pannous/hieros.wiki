@@ -10,6 +10,9 @@ C10 𓁦 Maat 𓁧 "justice" 𓋬 𓐒 Ma`at [[𓁦]] merito morality µWahrheit
 𓁦 Ma'at 𓌴 𓐙 𓂝 𓏏 𓏯 𓏜     truth ⇔ 𓅓 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 truly …  
 𓁧 Ma'at Justice 𓋬 Truth [[Order]] Harmony opposed [[𓁣]] [[Chaos]], lies, [[evil]] and violence "[Isfet](bad)" **  
 
+# Maat @ Mose @ mizraim
+𒈪𒊭𒊑𒅎 mi-ša-ri-im mīšarim "proper"
+
 # Murats moral merits
 𓁧 Ma'at mꜣꜥt /ˈmuʀʕat/ Wahrheit, morals …  
 

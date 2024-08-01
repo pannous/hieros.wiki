@@ -4,6 +4,8 @@
 
 𓈋 saddle [[𒆳]] šat 𓈉  #ḫst #ḫasata ה.saddle 𒐼𒁕𒀀 sa-da-aˡ "mountains"  
 
+𒊭 ŠA sit seated vs 𒇷 LIᵍ liege lie  
+
 𓊃 𓏏 𓁐 | woman, wife | 
 
 𒋙 šú ≈ state 𓊨𓀻 #kissat "nation" some abbreviation?  "Šem"  𒀲 𒋙 "Damascus" 𓍘 𓄟 𓊃 𓏘 𓅱 𓈉  

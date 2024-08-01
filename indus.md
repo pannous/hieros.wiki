@@ -17,6 +17,8 @@ We may tentatively associate these words via
 🐃 𒁍 <> भारत  Bhārat بھارت Sanskrit Bhārata भरत "bearing" <> 𓉐 𓂋 𓏏 𓂻 port fire carrier <> Persian
 🐃 𒁍 <> Mumbai / Bombay / Porbandar ?
 🐃 𒁍 <> 𜦾 𜧟 ?
+🐃 𒄋 alim 𒂊𒈝 e-lum "bison"
+
 
 Mleccha म्लेच्छ mlecchá considered non-Vedic "barbarians" in Vedic Sanskrit.
 

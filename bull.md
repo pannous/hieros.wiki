@@ -19,6 +19,8 @@ see [[alpha]] [[cow]] [[taur]]
 
 [[𒀫]] Amar būru bull calf
 
+𒄋 ᵖalim 𒂊𒈝 e-lum "bison 🐃; heavy, important" #ditānu kabtu kusarikku
+𒄋 ᵖalim 𒂊𒈝 ᵖe•rum •parum < 𒄏 PIRIG  par bull 🐃
 
 𒀀𒇻 bu₄lu bull #alu mû'ru ru.ma "ram"  
 𒄠 ʳam #rīmu "wild bull"  

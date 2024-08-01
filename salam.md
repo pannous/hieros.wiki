@@ -85,3 +85,7 @@ https://en.wiktionary.org/wiki/aequus#Latin
 
 𒌑𒊭𒇴 ú-ša-lam salam
 𒌑𒊭𒇴 out-sell, repay (dowry) <> 𒁲 ☮ 𒊩 SAL
+
+𒈬𒊭𒀠𒇷𒈬𒌝 mu-ša-al-li-mu-um mušallimum
+𒈬𒊭𒀠𒇷𒈬𒌝 who brings peace <> Muslim Moslem 
+مُسْلِم (muslim, “one who submits”) ?

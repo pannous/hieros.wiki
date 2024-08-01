@@ -1,5 +1,8 @@
 # command
 
+𒆠𒁁𒀉 ki-be-it
+𒆠𒁁𒀉 Gebot, command
+
 [[𓎘]] [[𓎗]] 𒍣𒄫 zi-kir [[decree]]  
 
 𓎘 𓅱 𓏛 𓌃 𓂧 𓅱||command|  

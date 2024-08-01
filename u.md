@@ -6,6 +6,8 @@
 
 u did not exist as pure letter for a long time but instead developed from syllables / sounds w,v,hu,un,rn,wr,pho  
 
+𒌋 U 𒌑 U₂ 𒅇 U₃
+
 ù 𒌋 ≈ , comma 𒅇 < pro… with?  
 
 ũ 𒌋 𔓷 < hand 𓎛𓈖𓂝 con/and  
