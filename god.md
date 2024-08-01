@@ -159,3 +159,5 @@ A55	𓁀			mummy on bed
 ⲣⲉϥϣⲉⲙϣⲉⲛⲟⲩϯ 	 m. god-serving,pious person
 ⲣⲉϥϫⲫⲉⲛⲟⲩϯ 	 n. god-bearer
 ⲛⲟϣⲉⲣ 	 	m. vulture, falcon
+
+𓊹 𓈖 ≈ 𒉌𒉌 ì.lí ili ilī 𒀭 "gods" 𒉌𒉌 NIᵗʳ 𓇷 𓏏 𓊹 𓊹 𓊹 𓀭 𓏪 Ennead < 𓇸 

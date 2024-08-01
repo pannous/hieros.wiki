@@ -54,3 +54,6 @@ D10: '𓂀',
 kuck PIE *kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक्ष्म (cākṣmá, “seer”  
 
 𒉌𒌓𒅆𒅀𒎌 NA₄.IGI.II.MEŠ eyestones  
+
+𒄿𒄢 i-gul iqūl 𓁹 ыкылас ıkılas ئاگاداری agadarî Acht(ung) игътибар iğtibar
+𒄿𒄢 pay attention

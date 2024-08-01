@@ -16,6 +16,9 @@ Plural wren 𓅱 see atypical form child ⇨ child**ren**
 
 𒀀𒃼𒎌 a-gar-i Äcker acres  
 
+# doubling
+
+𒀀𒇉 𒀀𒇉 ÍD-ÍD (nârâti) rivers
 
 All plural / dual forms -r -n -ti are present in Egyptian and confused:  
 

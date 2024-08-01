@@ -1,6 +1,10 @@
 [𓂋](𓂋) 𓂋𓂋𓂋 𓇠 𓌽 𓌾 𓌿 𓍀 Gerste  
 [[󲅼]]
 
+𒃶 KÁM KAN •Korn [[grain]] 秆 gǎn 禾 hé 谷  
+
+𒃶 KÁM •Kimme & KAN •Korn in 𒀭𒁕𒃶 DA.GAN Dagan 𐤃𐤂𐤍 דָּגוֹן Dāgōn "The Grain"
+
 𒊺 ŠE'um šiprim grain corn
 𒊺 ŠE 𓎤 𓏤 𓌽 𓏥 #sšr 𓊘𓌽	শস্য śosśo!
 
@@ -23,7 +27,10 @@ grain
 
 𓈖 𓊪 [𓂋](𓂋) 𓇋 [𓇡](𓇡)||grain|𓈖𓊪?  
 
-Dagan 𒀭𒁕[[𒃶]] Deo Grain, GAN, KAN ḫé 𒃶  
+Dagan 𒀭𒁕𒃶 Deo GAN Grain KAN ḫé 𒃶  
+
+𒀭𒊺𒌁 ᵈAšnan ≈ Daganᵒⁿ
+𒀭𒊺𒌁 Grain
 
 𐀯-𐀵	si-to	σιτάρι sitári	•'grain' / wheat 𓋴 𓍱 𓂋 𓌽 𓏥 [[corn]] •sirtari  
 𐀯-𐀵-𐀡-𐀴-𐀛-𐀊	si-to-po-ti-ni-ja	Lady of the Grain Σιτώ Sito Potnia 'Mistress of grain' Bronze Age predecessor of Demeter  

@@ -77,7 +77,7 @@ Father with M : Hausa:mahaifi motua/tamai@Malay…
 мунара munara ⇔ бурана burana  Mauer/Bau (tower,menara,burg)  
 
 bein⇔jaMB  
-𓃀 𓎛 𓊃 𓄑 𓃔 | calf | ⲙⲁⲥⲉ mᴮase  𒀫 būru™  
+𓃀 𓎛 𓊃 𓄑 𓃔 | calf | ⲙⲁⲥⲉ mᴮase  𒀫 būru™ AMAR •jamburuˢ пӑру păru
 
 
 𓎛 𓏏 𓂋 𓃒 | yoke (of oxen) | boyinturuq boyunduruk  Bo𓏥 drag  
@@ -117,3 +117,9 @@ bein⇔jaMB
 Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian  
 
 𒈠 µbut µboat ambivalence
+
+
+# 𒉿 ᵐwa •maw me₈
+𒉿𒇷𒁲𒅎 •maw-li-di-im مَوْلِد mawlid مِيلَاد mīlād 𓄟 𓅱 𓏏 •mislad
+𒉿𒇷𒁲𒅎 wa-li-di-im walidim وِلَادَة wilādaᵐ <> 𒌉 DUMUⁿ 
+𒉿𒇷𒁲𒅎 birth

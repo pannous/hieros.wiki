@@ -1,23 +1,28 @@
 𓈋 𓅱 𓅪 evil 𒌨 ≠ 𒌷 ville 
 
-𓃀 𓈖 𓅨 Bane  
+𓃀 𓈖 𓅨 Bane πονηρός ponērós 
 
 Ancient: πονηρός (ponērós)  
 Italian: perverso  
 Hindi: बुरा (burā), पापी (pāpī)  
 Georgian: ბოროტი (boroṭi)  
 German: böse, übel  
+Mandarin: 棒 bàng
 Tuvan: бак (bak)  
 Persian: بدکار  (badkâr)  
 Esperanto: malbona (eo)  
-Estonian: paha  
-
-𓃀 𓅱 𓎛 𓂋 𓅨 𓅱 𓅪 | evil |  paha pahantahtoinen  pirullinen  
+Uralic: paha, pähee 
 
 [𓅫](𓅫) foul / 煞 shā 刹 shā [SAR](SAR) չար čʿar зъл  
 [𓅫](𓅫) [[ϩ]]ⲟⲟ[[ⲩ]] sour شرور šarur شرير šarīr (evil)  
 [𓅫](𓅫) sour > [[𒅆]][[𒉌]] ZAL,ṣal зъл zǎl [[ε]]vil [[evil]] < Schl[ech](ig)[t](de) ⇔ schwül?  
 [𓅫](𓅫) ϩⲟⲟⲩ raw [[reverse]]  
+
+𒊏𒂵𒄠 ra-ga-am raggam רע ʰrawᵍ rough Luo:rach ϩⲟⲟⲩ "evil" 
+𒊏𒂵𒄠 ra-ga-am raga.ma רָשָׁע rashá' מרושע merusha
+𓃀 𓅱 𓎛 𓂋 𓅨 𓅱 𓅪 | evil |		𓃀 𓈖 𓅨 X 𓎛 𓂋 𓅨 𓅱 𓅪 <> verrucht @ rug
+𓃀 𓅱 𓎛 𓂋 𓅨 𓅱 𓅪 | evil |  paha pahantahtoinen  pirullinen  
+
 
 𓊄 𓏏 𓅪 | bad | æвзæр ævzær  !  
 ⇔  
@@ -57,3 +62,4 @@ Estonian: paha
 𒀉𒄾𒅅  a2-hul-ĝal2 𒀉𒄷𒌌𒅅 a2-hu-ul-ĝal2  "mistreatment"  
 
 
+रोकना roknā "ban"

@@ -15,6 +15,8 @@
 𒌝𒈠𒁴 um-ma-tim mothers ( semitic [[plural]] )
 𒌝𒈪𒅎 um-mi-im a mum
 
+𒌑𒂼 ummum "mom" 	𒂼  GÁ × AN [[Gyne]]
+
 eme2 	𒌝𒈨 	|UM.ME| Amme "wet nurse" Akk. mušēniqtu
 emeda 	𒌝𒈨 	Amme, mother
 ummeda 	𒌝𒈨 	Amme, mother

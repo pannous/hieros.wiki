@@ -157,3 +157,5 @@ using full [[𓂋]] χοῖροn ⋍ corn
 𒈣𒁶𒁶 MA₂-GIM ≈ mai gina jirgi ≈ madugu na jirgi ≈ ameyza ughar ≈ mvuvi …
 𒈣𒁶𒁶 MA₂-GIM-GIM •MA₂RA-GIM > malāḫim malāḫum ملاح মাল্লা malla amellal galama
 𒈣𒁶𒁶 boat-builder, boatman
+
+𒀀𒇉 𒀀𒇉 ÍD-ÍD (nârâti) rivers

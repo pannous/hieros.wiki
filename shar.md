@@ -112,3 +112,6 @@ shergen?
 
 𒍝𒅈 sà-ar 𓎼 𓂋 𓍅 𓆭 | liar | 
 𒍝𒅈 liar
+
+𒊬𒊒𒁴 šar-ru-tim šarrūtim zarentum
+𒊬 𒊒𒁴 sovereignty

@@ -2,6 +2,12 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 
 [[VIR]] wir [[man]]  
 
+𒉌𒅆 ni-ši humans, "flock"
+𒉌𒅆 ni-ši  Menschen <> nieder
+𒉌𒅆 ni-igi Nigger necro: mortals
+𒉌𒅆 oil-te Leute
+𒉌𒅆 people
+
 𒉌 𒋗  ni-šu nišu 𓈖 𓆓 𓐩 𓋴 𓅪 𓀀 commoner "Nietsche" √nieder
 𒉌 𒋗  ni-šu nišu 𓈖𓏥 nous “humanity, people” ⇔ Pater Noster ⇔ [[π]]nt nation  H₂nerᵒˢ honoris @ PIE
 𒉌 𒅆  pa-ši pan-ši PAN “humanity, people” (binary [[π]]ni)  
@@ -195,3 +201,5 @@ Hopeless endevour. The only thing pretty certain is that these words have seemin
 𓄚 𓈖 𓏌 𓅱 𓅂 𓄛 𓌙 𓏥 𓀀 | skin-clad people |  
 
 𒉆𒇽𒍇   nam-lu₂lu₇  ˢʸnamlulu   humanity
+
+𓀔 𓈖 𓈖 𓄟 𓋴 <> 𒉌𒅆 ni-ši Menschen, children of men … [[human]]

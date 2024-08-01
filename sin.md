@@ -1,5 +1,7 @@
 # 𒀭𒌍 sin
 
+𒋛𒉆 si-nam ṣēnam
+𒋛𒉆 sin, wickedness
 
 𒌍 (ušu₃ /ušu/) thirty, 30  
 𒐈 (eš₅ /eš/, “three” + 𒌋 (u, “ten”, i.e. 3×10  

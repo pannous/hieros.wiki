@@ -33,6 +33,10 @@ dare = dark night [[𓇰]] @ Hausa ⇔ dusk dawn
 𓎡𓎡𓇰 ⇔ 𒂊𒆠𒇻 	e-ke-lu be(come) dark ⇔ Ekel ocult
 𓎡𓎡𓇰 ⇔ 𒈪 GIǦ /ging/ γνόφος gnóphos 𓂜 gloomy
 
+𒅅𒇷𒀉 𒆷 𒈾𒉿𒊑𒅎
+ik-li-it la na-wa-ri-im
+no light in the darkness
+
 𒈪 GIǦ /ging/ <> караңгы karaŋgı <> 𓎡𓎡𓇰 konegra @ Kongo 
 
 𒋯 gansis "darkness" @ Ganges

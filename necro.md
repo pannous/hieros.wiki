@@ -1,6 +1,10 @@
 # necro ⇔ [[negro]] [[night]] ?
 
-[[𓊻]] necropolis  
+[[𓊻]] necropolis
+
+𓊻   ≈  𓌨 𓊹 𓈎   Nether 𓊹 𓈖 𓏏 𓂋
+𒆳𒉡𒄀 	kur-nu-gi
+𒆳𒉡𒄀 	the Underworld
 
 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 | Nekhbet | •necro-ba'at
 
@@ -37,3 +41,14 @@ necō => necat@Latin "he kills, he murders"  <> [[cut]]
 
 𒇽𒃻𒋧𒆠 		lu₂niĝ₂sig₁₀-ge₅	
 𒇽 𒃻𒆠𒋧𒂵	lu₂niĝ₂ki-sig₁₀-ga luniĝkisiga	le necroseur "funerary carer"
+
+
+
+𒉌𒋗  ni-šu nišu 𓈖 𓆓 𓐩 𓋴 𓅪 𓀀 commoner "Nietsche" √nieder
+𒉌𒋗  ni-šu nišu 𓈖𓏥 nous “humanity, people” 
+𒉌𒅆 ni-ši  Menschen <> nieder
+𒉌𒅆 ni-igi Nigger necro: mortals
+𒉌𒅆 oil-te Leute
+𒉌𒅆 people
+
+Karnak

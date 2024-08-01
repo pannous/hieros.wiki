@@ -159,3 +159,8 @@ Jumper Jumbo < •TCMPAR
 𓋴 𓂋 𓃱 | giraffe | GIR.affe: Γroß  G+R=GIR! ? | giraffer / zarrafa @AR 
 𓋴 𓂋 𓀙 | nobleman, magistrate | Syrer™ सरदार sardar signore
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe
+
+
+𒊬 šar < super in
+𒊬𒊒𒁴 šar-ru-tim šarrūtim zarentum
+𒊬𒊒𒁴 sovereignty

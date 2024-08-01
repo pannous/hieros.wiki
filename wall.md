@@ -21,7 +21,10 @@
 𒋞 gar₈ ⇔ guard ⇔ ግድግዳ gədgəda კედელი ḳedeli "wall" 𒆍 KÁ  
 
 
-𒀀𒇲 𒇻 	ʷa-lal-lu 	wall  
+𒌷 #ʷala #ʷalu Weiler 𒍇 ᵛulu₃ ville ≈ 𒌨 ḪUL 𒌷 ᵛlu8  <> wall
+𒀀𒇲𒇻 	ʷa-la-ra <> Weiler 
+𒀀𒇲𒇻 	ʷa-lal-lu 	wall  
+𒀀𒇲𒇻 bu₄-la-ra Bollwerk
 
 𓇋 𓆛 𓈖 𓃀 𓊅 | wall (a place) | (Ein)Baut/Bauen 𓃀 𓊅 ⇔ 𓇋 𓆛 𓈖 Bunt(barsch)  
 𓇋 𓆛 𓈖 𓃀 𓊅 𓂡 | wall of  | 𓇋 𓆛 𓈖 𓊅 ⋍  Wand ⇔ 𓃀 bhand  

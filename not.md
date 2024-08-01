@@ -141,3 +141,12 @@ She's not my wife.
 𒉌𒁍𒍪 pledge @ nepotism?
 𒉌𒁍𒁴 ni-pu-tim
 𒉌𒁍𒁴 pledge (Pfand) 𓂜 ;)
+
+
+𒈾𒁉𒅖𒋾 na-bi-iš-ti  ≈
+𒈾𒁉𒅖𒋾 banish
+<>
+𒈾𒀸𒁍𒄴 na-aš-pu-uḫ ¬aus¬spuck?
+𒈾𒀸𒁍𒄴 na-aš-pu-uḫ >> naƒphyḫ > نَفْي nafy
+𒈾𒀸𒁍𒄴 naʳ•-pu-uḫ निर्वासन nirvāsan
+𒈾𒀸𒁍𒄴 exile

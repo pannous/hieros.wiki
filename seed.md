@@ -4,15 +4,21 @@
 
 𒃻 šá Saat seed in 𒃻𒆥 šáᵗkin 𐍃𐌰𐍄𐌾𐌰𐌽 setzen : (who)put
 
-Spreu sperma serum սերմ  sɛɾm [sārm](https://en.wiktionary.org/wiki/s%C4%81rm) [[𒆰]] SAMEN! sumero > numero! •NUMUN 𓈖𓈗𓈖 [[min]]  
-Sart זרע Saát [[𓇡]] Saat seed < śäktālye  zišša@Elamite  
-𒆰 ziri™ seed zireð zār	 
-𒆰 KUL ⇔ [[𓇡]] corn [[3]] 𓂋 [[shekel]] 𓎡  
+𒀭𒊺𒌁 ŠE.TIR ≈ Saturn (agricultural deity) σιτάρι sitári [[wheat]]
+𒀭𒊺𒌁 ŠE.TIR ≈ 𓊨 𓁹 ≈ Osiris ≈ Ceres ≈ Cronus ≈ Kronos ≈ 𒃶 KAN •Korn
+𒀭𒊺𒌁 The Grain <> 𒀭𒁕𒃶 DA.GAN Dagan 𐤃𐤂𐤍 דָּגוֹן Dāgōn
 
 𐀭	SA Samen 𐀭 Sesame …  
 
 𒊺𒆰	še-numun semen seed	
-𒋗𒆰 šu-numun semen seed
+𒋗𒆰 šu-numun semen seed  •NUMUN 𓈖𓈗𓈖 [[min]]  
+
+Spreu sperma serum սերմ  sɛɾm [sārm](https://en.wiktionary.org/wiki/s%C4%81rm) [[𒆰]] SAMEN! sumero > numero!
+
+Sart זרע Saát [[𓇡]] Saat seed < śäktālye zišša@Elamite  
+
+𒆰 ziri™ seed zireð zār	 
+𒆰 KUL ⇔ [[𓇡]] corn [[3]] 𓂋 [[shekel]] 𓎡  
 
 𓅖 𓇋 𓇋 𓅱 𓈗 | semen, seed of man | man-sea™  
 𓅓 𓅓 𓈒 𓈒 𓈒 | seed corn of emmer ? | [[emmer]]  

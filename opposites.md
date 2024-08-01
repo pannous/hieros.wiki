@@ -112,7 +112,11 @@ appealing vs appalling
 
 𓂸 𓏏 𓁐 | mother | parent pennt cunt  
 
+raw (soft egg) : raw (hard surface)
+ruhig : rage
 
+super : sub šapliš 𒊭𒀊𒇷𒅖 ša-ap-li-iš under(neath)
+sûr : 𒆳;𒅂	kur kir₅
 
 KUR Mountain ⇔  
 𓐍 𓂋 𓅱 𓀒 𓈇 𓏤 𓏪 | low-lying land | acro-core ⇔ 𓃭 mark  

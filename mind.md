@@ -31,3 +31,8 @@
 μανία mânie mania mad rage *mn̥yétor √mind 𒅺	murgu₃ murgu ma.rage	mageba in გაშმაგება gašmageba 	
 
 𓇋 𓅱 𓐍 𓅓 𓂜 | ignorant | 𓅱 𓐍 wren.k ≈ wrong 𓅓 𓂜 m.nt ≈ ment
+
+
+𒈬𒁲 mu-di mudi √mot 
+𒈬𒁲 muⁿdi √mend mind
+𒈬𒁲 know

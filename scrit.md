@@ -5,9 +5,17 @@
 𒊬𒌑 sarú™ inscribe
 𒅆𒋛𒀀 ši-ṭir •šcriṭir inscribed
 𒊭𒋫𒊒 	šaʳ-ṭa-ru scriter "write"
-
+𒀸𒌅𒊒 aš-tu-ru ašturu inscribe
 𒅖𒌅𒊒 iš-tu-ru scripture
 𒅖𒌅𒊒 write, written
+𒅖𒋫𒁯 iš-ta-dar <> начертать ᶥnačertatʹ
+𒅖𒋫𒁯 inscribe
+
+𒊭𒀜𒊏𒄠 ša-aṭ-ra-am
+𒊭𒀜𒊏𒄠 message, name (on stone)
+
+𒌑𒅗𒊏𒋾 u-zu-ra-ti √scrit
+𒌑𒅗𒊏𒋾 writings
 
 𒊮 šagʳ in 𒊮𒋧 ≈ 𓊃 𓐍 𓂋 𓅱 𓏛 [[scrit]] 𒋧 sig₁₀ secret 𒋧 šūmū scheme #şummuru σχῆμα schédio σχέδιο "plan, plot"
 

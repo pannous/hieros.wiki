@@ -73,3 +73,6 @@ Definative reanalysis between bud, पत्ता pattā पत्ती pattī
 𒇺 GeLade > Kelle "ladle" ?
 
 𓌕 ⋍ 𓊃 𓈙 𓂋 𓌕 Schiesser  𒄑𒆕𒋛𒁲 gagsisaʳ Geschoss (𒋛𒁲 sisa₂ •sar)
+
+𒄩𒆷𒀝 ḫa-la-aḳ lack
+𒄩𒆷𒀝 loss (of city)

@@ -1,6 +1,6 @@
 𓀔 󲀁 󲃡 󲀂 󲃠  
 
-𓀔𓈖𓈖 niño niña
+𓀔𓈖𓈖 niño niña 
 
 𓇋 𓈖 𓊪 𓅂 infant ≈ imp [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chil  
 
@@ -212,3 +212,5 @@ abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reve
 
 𒍢𒄴𒊏𒄠 ṣe-eḫ-ra-am ṣeḫram ṣeḫra 𒍑𒂵 #šerru छोरी chorī  𓄡 𓇋 𓇋 𓂋 𓀔   
 𒍢𒄴𒊏𒄠 baby, youngster <> 𒌉 TUR •țär צָעִיר tsa'ir ṣaɣir ṣeḫrum "small"
+
+𓀔 𓈖 𓈖 𓄟 𓋴 <> 𒉌𒅆 ni-ši Menschen, children of men … [[human]]

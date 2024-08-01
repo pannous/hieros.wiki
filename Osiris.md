@@ -14,6 +14,9 @@
 𓅃 𓈌 󳓒 | Mars | the star of Miysis (“the fierce lion”, God of War ) wearing Atef crown of Osiris  
 𓅃 𓈌 󳓒 | Mars | “Horus of the horizon”, also a relatively well attested god’s name outside of astronomy. 𓁳 Miysis  
 
+𓊨 𓁹 ≈ 𒀭𒊺𒌁 ŠE.TIR ≈ Saturn (agricultural deity) σιτάρι sitári
+Osiris ≈ Ceres ≈ Cronus ≈ Kronos ≈ 𒃶 KAN •Korn in 𒀭𒁕𒃶 DA.GAN "The Grain"
+see 𒃶 KÁM Kumarbi … agricultural / vegetation deities
 
 𒉺𒋼𒋛𒃻 Patesi ⇔ Puzur in  
 

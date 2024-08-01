@@ -7,6 +7,11 @@
 𓌃 מַלְמַד malmád 𓏠 "goad"
 𓌃 𒉺 "scepter"
 
+
+𒀀𒉿𒀀𒀜 a-wa-a-at a' word
+𒀀𒉿𒀀𒀜 mu-wa-a-at mot
+𒀀𒉿𒀀𒀜 command
+
 ? 𒈠𒆪𒌅 	ma-ku-tu 	pole , post, staff  
 
 mot < mond "say, tell!" ⇔ ment 𓄣 mind  
@@ -24,3 +29,5 @@ mot < mond "say, tell!" ⇔ ment 𓄣 mind
 
 𓌃 moji 文字 'character' in emoji  (絵+文字 'picture' + % ) 
 
+𒈬𒁲 mu-di mudi √mot √ment
+𒈬𒁲 know

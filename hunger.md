@@ -5,3 +5,7 @@
 𓎛 𓈎 𓂋 𓏏 𓅪 hungry™  
 
 𓎛 𓈎||Heqat (frog goddess)|Lurch / Herqat / Herscher / Harquack ⇔ Frogger  
+
+
+𒄷𒊭𒄴𒄭𒅎 ḫuⁿǧa-aḫ-ḫi-im
+𒄷𒊭𒄴𒄭𒅎 hungering (years)

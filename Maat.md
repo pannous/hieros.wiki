@@ -302,3 +302,12 @@ In recent years, a list of 42 Positive Ideals was compiled by a group of prieste
 abaraša  [TRULY]  𒀀𒁀𒊏𒁺  a-ba-ra-ša4  "truly" #abarša <<<<
 
 𒈨𒌨  me-teš₂ praise  praise  meteš maat merits   
+
+
+𒀀𒉿𒀀𒀜 𒈪𒊭𒊑𒅎 ᵐawât mīšarim
+𒀀𒉿𒀀𒀜 𒈪𒊭𒊑𒅎 righteous commands 
+
+𒄩𒄠𒈬𒊏𒁉 𒊬 𒈪𒊭𒊑𒅎 
+Ḫa-am-mu-ra-bi šar mi-ša-ri-im 
+Ḫammurabi šar mīšarim, 
+[I am] Hammurabi the king of righteousness, 

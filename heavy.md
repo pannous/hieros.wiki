@@ -36,6 +36,9 @@ gran@zazaki
 𒅗𒁀𒌅 	ka-ba-tu •barito  
 𒅗𒁀𒌅 	to be(come) heavy  
 
+𒆏𒋫𒀜 kab-ta-at √Gebot  כָּבוֹד kabod כבוד kavód <> כָּבֵד kavéd “heavy”
+𒆏𒋫𒀜 honour(ed)
+
 𓊅 bau?  
 
 𒂠𒈤	ʰebih₂	#ʰebīhu heavy rope	hebih > heavy  
