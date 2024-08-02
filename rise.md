@@ -10,6 +10,9 @@ U39 [[𓍞]]   rise    reiß    post of balance
 
 𒊑𒅆 ri-ši riši "rise, raise" !
 
+𒅈𒄭𒅖 ar-ḫi-iš
+𒅈𒄭𒅖 arise, immediately come
+
 ⲣⲁⲛⲥⲉ ranse - promote
 
 [[𓁼]]  

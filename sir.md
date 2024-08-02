@@ -17,6 +17,8 @@
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | सरदार sardar signore Syrer™ 
 
+𒀀𒊺𒅕 a-še-ir overseer 𓁹 𓊨 Osiris
+
 𒍢𒅕𒌈 ṣi-ir-tum ṣirtum "noble"
 
 𐚵 𐘞𐙕 SA·RI ≈ 𐘀𐙕 DA·RI sir 𐀪 𜗚 𜗖 vir hero guard ?

@@ -5,6 +5,8 @@
 [[syn]] [[con]] [[com]] [[gyne]]  οικογένεια oikogéneia  
 [[𒌉]] kin(der) <> Bund in 𒁮𒌉𒁕	damᵘban₃da	wife	
 
+𒆰 ≈ 𓌢 zêr zērᵗ #zēruᵗ Saat “seed” offspring, family, kin
+
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | 𓐍 𓈖 𓌰 KINᵈ…  𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]]  
 
 亲戚 qīnqi 親戚／ 亲戚 (can1 cik1) "kin"

@@ -18,6 +18,13 @@ The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ �
 𒀍 irigal irrigated earth erşetu  
 𒀕 urugal₂ 𒌷𒃲     -''-  
 
+𒅕𒍢𒁴 ir-ṣi-tim 
+𒅕𒍢𒁴 earth™
+≈
+𒅕𒋛𒌅 	er-se-tu earth
+𒅕𒋛𒌅 	ᵇer-s-t earth “first” בראשית <> proto 
+𒅕𒋛𒌅 	earth, land, underworld
+
 [[𒆠]]𒅁𒊏𒀜 𒅕𒁉𒂊 ki-ib-ra-at er-bé-e-em 𓎟 urbis & orbis > kur पृथिवी pṛthivī [whole](pan) earth  
 
 Mutter Erde : mud mother earth [[cosmos]]  

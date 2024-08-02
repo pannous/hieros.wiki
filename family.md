@@ -1,3 +1,5 @@
+𒆰 ≈ 𓌢 zêr zērᵗ #zēruᵗ Saat “seed” offspring, family, [[kin]]
+
 [[𓂟]] 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 [fa](bu)mily ⲙⲉⲧⲓⲱⲧ metiōt  ☑  
 [[𓂟]] 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱ מִשְׁפָּחָה mish[pakhá](slave) (𓂟 mêtre, [[meet]]) maşgala कुल  
 [[𓂟]] 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 maison [mansion](mensa) μένω ménō, “I remain” [[𓂟]] manu ⇔ mere  

@@ -2,13 +2,17 @@
 
 enemy ≈ un¬amigo ≈ inimīcus <> anemigu ≈ nemìg ≈ anmik 
 
-𓐍 𓋴 𓍙 𓆑 | opponent|
+𓐍 𓋴 𓍙 𓆑 | opponent |
 
 𒇽𒉽	lu₂kur₂	stranger
 
 𒉽 kur₂ 𒄥	 gur queer "strange" 𒉽 [[KURD]] stranger
 
 𒁽	gir₅ queer "strange" in 𒉆 𒁽	nam-gir₅	ˢʸnamgir	status as stranger
+
+𓈖 𓅘 𓎛 𓀏 | Nakiri | 𒈾𒆠𒊑 na-ki-ri "enemy"
+
+𐎌𐎗𐎗 šrr "enemy"
 
 𒉽𒎌 kur₂mes <> krumm 𓀡 ξένο /•creno/
 𒂵𒊑 ga-ri גֵּר ger stranger, foreigner 
@@ -46,3 +50,11 @@ opponent ⇔ partner ⇔ nemesis (retribution)
 𓊤 𓇋 𓇋 𓀜 𓀏 enemy ⇔ opponent [[contra]]hent:  
 
 (𒇽 𒉽𒎌 𒅀 my enemies)  
+
+
+𒀀𒀀𒁉 a-a-bi
+𒀀𒀀𒁉 aʸa-bi אוֹיֵב oyév ☑
+𒀀𒀀𒁉 aᵇaᵇbi Babarian
+𒀀𒀀𒁉 aʳa-bi Arab
+𒀀𒀀𒁉 aⁿaᵐbi
+𒀀𒀀𒁉 enemy  <>  אָיַב (“to hate, be hostile to”)

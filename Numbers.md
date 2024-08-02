@@ -535,9 +535,9 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 𐩿	number separator numb[𓏠](𓏠)min [moyn](moyn)  
 𐩽	word separator (ein… / al / a…!)  
 𐩽	1  
-𐩭	5	kheth(quinq --)  
-𐩲 10	(z)ayn  
-𐩾 50	Pemb𐩣  
+𐩭	5	kheth (quint)  
+𐩲 10	 (z)ayn  
+𐩾 50	 Pemb 𐩣  
 𐩣 	100   (š)mem(b)  
 𐩱	1000  alef vs 𐩪 	satsa  (al liliv?)  
 
@@ -684,7 +684,7 @@ Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that t
 
 𒌋 mono [[𒌋𒌋]] man min 𒌋𒌋𒌋 moons 𒌗 months [[𒈨𒌍]] meš [[𒎌]] mu.an.na Monat 𒈬𒀭𒈾 #sanat 🌕/🌞 [[year]]  
 
-𒌋  𒐴   𒐵   𒐶   𒐷   𒐸   𒐹   BURU  ?  
+𒌋  𒐴   𒐵   𒐶   𒐷   𒐸   𒐹   BURU  @ 𒌚 𒌗 ?  
 
 𒆪 𒌆 𒉇 𒑥 𒍵 𒋗 𒂠 𒅖  
 

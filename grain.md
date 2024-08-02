@@ -105,3 +105,10 @@ esaĝtur   𒃦   GA₂×ŠE+TUR "grain-store"
 # Getreide
 𓆱 𓐍 𓏏 𓅂 𓈇 𓏤 | threshing-floor | 𒈠𒀝𒊏𒈾𒋾 /MA.AG.RA.NA.TI/ magrattu
 𓆱 𓐍 𓏏 𓌫 𓂡 | carve, engrave | *grate grind grain ^^
+
+
+𒄦𒄦 karê 𒄦 guru₇ cairn
+𒄦𒄦 granaries
+
+𒈬𒂵𒅈𒊑𒅔 mu.ga-ar-ri-in make grain
+𒈬𒂵𒅈𒊑𒅔 fill up the granaries

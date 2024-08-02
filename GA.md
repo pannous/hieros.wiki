@@ -9,3 +9,6 @@ Letter [[G]] [[𒂷]] GÁ GA2
 GAB |   𒃮 |  "breast, chest; frontier"  
 
 𒃼	GAR3
+
+GAL2	𒅅
+

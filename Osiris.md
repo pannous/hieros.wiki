@@ -18,6 +18,8 @@
 Osiris ≈ Ceres ≈ Cronus ≈ Kronos ≈ 𒃶 KAN •Korn in 𒀭𒁕𒃶 DA.GAN "The Grain"
 see 𒃶 KÁM Kumarbi … agricultural / vegetation deities
 
+𒀀𒊺𒅕 a-še-ir overseer
+
 𒉺𒋼𒋛𒃻 Patesi ⇔ Puzur in  
 
 𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊 𒀴 𒈣𒋾 𒉏𒆠  

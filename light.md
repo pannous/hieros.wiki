@@ -26,6 +26,9 @@ Bengali: আলো (bn) (alo)
 # na.aura [[𓇑]]𓇳
 [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr : light 1/noir  
 
+𒈬𒈾𒉿𒅕 mu-na-wi-ir √light [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr
+𒈬𒈾𒉿𒅕 brighten
+
 ## bright ⇔ fire
 Gujarati: પ્રકાશ (gu) m (prakāś)  
 Amharic: ብርሃን (bərhan)  

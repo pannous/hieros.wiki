@@ -36,3 +36,6 @@ Baias Box "stall"
 
 𒉿𒀸𒁀𒀜 wa-aš-ba-at √habit @ beith
 𒉿𒀸𒁀𒀜 live, living in
+
+𒋗𒁀𒀜 šu-ba-at Stube™ √kur√beith
+𒋗𒁀𒀜 residence

@@ -2,6 +2,8 @@
 
 𒌋 GE₁₄  𒁹 𒀹 𒀸 𒍻 ge3 … gash [[graph]] copy <> 
 
+𒈪 GE6 
+
 𒄃 GE16 𒄀 GI 𒄃 GE "geometry" #qaštu  
 
 𒂊 ≈ 𐀁 ᵍE 

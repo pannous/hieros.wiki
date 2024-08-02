@@ -4,6 +4,8 @@
 
 𒈠 MA ≈ 目	 mù ≈ 𓁹 moy/mir in -𒈠 [[make]] [[𒈠]] suffix [[𓌵]]
 
+𒈬 MU- [[ma]] make prefix 𒈬𒍢𒅕 mu.ṣi-ir (make) exalt < 𒋛𒊒 si-ru exalted 
+
 𒋾 TI ⋍ 𒅆 SI see (after it)  
 𒋾 TI to do [[𓁹]] 𒁕𒀀𒌋𒄿𒅖 	/dāuīs/ "eye" video :  
 𒀀𒋾	  /ati/	aja- [[make]]@Luwian 𓁹 •eye [Hittite aia-]  

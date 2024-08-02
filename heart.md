@@ -45,4 +45,7 @@ ii 75 I seized that city (Memphis) (and then) made my troops enter (and) reside 
 𒌋𒁵	gakkul	eyeball	Kugel	#kakkultu <>
 𒌋𒁵;𒌋𒁴;𒌋𒁴𒊬	gakkul;gakkul₃;gakkul₃ sar	heart	(of a plant) 			
 
+# Love Lieb Leib
+𒇷𒅁𒁀 li-ib-ba LIBBU Leib! 
+𒇷𒅁𒁀 heart, midst
 

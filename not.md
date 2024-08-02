@@ -150,3 +150,11 @@ She's not my wife.
 𒈾𒀸𒁍𒄴 na-aš-pu-uḫ >> naƒphyḫ > نَفْي nafy
 𒈾𒀸𒁍𒄴 naʳ•-pu-uḫ निर्वासन nirvāsan
 𒈾𒀸𒁍𒄴 exile
+
+
+𒈾𒁉𒄭 na-bi-ḫi √no… √neben
+𒈾𒁉𒄭 objectors
+
+
+𒈬𒉈𒄴 mu-ne-iḫ √night მიჩუმება mičumeba
+𒈬𒉈𒄴 quieten

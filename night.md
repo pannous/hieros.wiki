@@ -88,3 +88,7 @@ Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)
     Assyrian Neo-Aramaic: ܠܲܝܠܹܐ m (layle)
     Classical Syriac: ܠܠܝܐ m (lilyā’)
     Hebrew: לליא m (lilyā’)
+
+
+𒈬𒉈𒄴 mu-ne-iḫ √night მიჩუმება mičumeba
+𒈬𒉈𒄴 quieten    

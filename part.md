@@ -15,7 +15,7 @@ IE *part- 'to divide' > separate <> [[break]]
 
 𒈦 MAŠ ≈ 𒈦 mišlu "half" 𒌍 ba3 𒈦 ba7 𒁇 bar part  
 
-[[𓉐]]  
+[[𓉐]]  𓉐 𓂋 𓂻
 [[𓐝]] [[𓐛]] mere mǣre (border, part) 𒈥  
 𓄇 𓄂 𔒔 •part pard ⇔ pharaoh 𔒔  
 [[𓄇]] Pard  

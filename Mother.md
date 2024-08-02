@@ -70,3 +70,5 @@ Braut, Birthe > ᵇIrthe :
 [[Schlamassel]]  
 
 ⲙⲟⲛⲓ  
+
+𒀭𒈠𒈠 "Mama" goddess vs 𒈠 µBA in 𒀭𒍝𒈠𒈠 Zababa !

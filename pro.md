@@ -141,3 +141,8 @@ PIE *per- “produce, procure, bring forward, bring forth” prepare provide fur
 
 𒉺𒃼𒊭 pa-gàr-ša <> paragon
 𒉺𒃼𒊭 protect (herself)
+
+
+𓊃 𓊪 𓂋 𓄭 𓂻 | arrive | *supervenire > pervenio 
+𓊃 𓊪 𓂋 𓄭 𓂻 | arrive |saabuma < dospeti prispeti ≠ ժամանել žamanel  
+𓊪 𓂋 𓄭 𓂻 | arrive, reach, come | bereiken पहुँचना pahũcnā pervenio pro-

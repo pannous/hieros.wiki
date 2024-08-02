@@ -19,6 +19,8 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 
 𒈾𒂷𒄴 na-ĝa₂ah Neger negro "barbarian" #nuᵍwā'u 𒉢𒉿? 𒉡𒉿?  
 
+𒈾𒆠𒊑 na-ki-ri "enemy"
+
 𓈖 𓅘 𓎛 𓀏 | •Negro | Nubian  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
 𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  

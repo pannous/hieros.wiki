@@ -1,4 +1,4 @@
-# sapiens  
+# sapiens
 
 [[𒍪]] zu ≈  
 [[𒇴]] ešēbu uššubu 𓋴 𓃀 𓇼 𓄿 𓀜  

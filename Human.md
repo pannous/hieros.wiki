@@ -1,5 +1,9 @@
 Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀  
 
+𒌝 ʰUM in human 𒌝𒈠𒀭 ʰum-ma-an "workmen"
+
+Humans < Romans 𓂋 𓅓 𓍿 𓀀 | humans
+
 [[VIR]] wir [[man]]  
 
 𒉌𒅆 ni-ši humans, "flock"

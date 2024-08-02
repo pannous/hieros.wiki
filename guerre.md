@@ -4,6 +4,8 @@
 
 𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre ≈ giraffe ≈ anGriff
 
+𐎌𐎗𐎗 šrr "enemy"  
+
 𒉬 akar	 a'gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu  
 
 𒃪 GA₂×U guerre Krieg "battle" #ula₂  
@@ -110,3 +112,8 @@ guerre < courir •𓐍𓂻 < [[circle]]
 
 𒌓𒄩𒊑𒅎 tamᵍḫa-ri-im 田√guerre
 𒌓𒄩𒊑𒅎 battlefield
+
+𓈖 𓅘 𓎛 𓀏 | Nakiri | 𒈾𒆠𒊑 na-ki-ri "enemy"
+
+𒂵𒁀𒀠 gaʳba-al qabal
+𒂵𒁀𒀠 Kabale, cabal, strife
