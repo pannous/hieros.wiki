@@ -108,3 +108,7 @@
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen Horus hier? •[[Sir]] (ⲟ=𐤏) ⇔ [[Zar]]  
 
 𓋴 𓅁 | head of family |
+
+
+𒌑𒊬𒁁𒌑 u-šar-be-u √sir
+𒌑𒊬𒁁𒌑 exalt

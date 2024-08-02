@@ -30,14 +30,27 @@ should govern all the peoples of the world.
 
 
 Prologue 2 / 22
-𒅔𒄿𒄀𒄀𒌑𒊬𒁁𒌑𒋗𒅗𒀭𒊏𒆠𒋳𒋗𒍢𒊏𒄠𒅁𒁉𒌑𒅔𒆠𒅁𒊏𒁴𒌑𒊭𒋼𒊒𒋗𒄿𒈾𒇷𒅁𒁉𒋗𒊬𒊒𒌓?𒌓𒊭𒆠𒈠𒊭𒈨𒂊𒌑𒅕𒍢𒁴𒅖𒁕𒊭𒋗𒌨𒋗𒁕𒌑𒆠𒅔𒉡𒋳
 
-in I-gi-gi u-šar-be-u-šu KA.DINGIR.RA.KI šum-šu ṣi-ra-am bib-bi-u in ki-ib-ra-tim u-ša-te-ru-šu i-na li-ib-bbi-šu šar-ru-tam dârî-tam ša ki-ma ša-me-e u ir-ṣi-tim iš-da-ša šu-ur-šu-da u-ki-in-bnu-šum
+𒅔 𒄿𒄀𒄀 𒌑𒊬𒁁𒌑𒋗 
+𒆍𒀭𒊏𒆠 𒋳𒋗 𒍣𒊏𒄠 ⫻ 𒅁𒁉𒌑 𒅔 𒆠𒅁𒊏𒁴 𒌑𒊭𒋼𒊒𒋗 𒄿𒈾 𒇷𒅁⫻𒁉𒋗 𒊬𒊒𒌓 ?𒌓 𒊭 𒆠𒈠 𒊭𒈨𒂊 𒌑 𒅕𒍣𒁴 𒅖𒁕𒊭 𒋗𒌨𒋗𒁕 𒌑𒆠𒅔⫻𒉡𒋳
+
+𒅔 𒄿𒄀𒄀 𒌑𒊬𒁁𒌑𒋗
+𒅗𒀭𒊏𒆠 𒋳𒋗 𒍢𒊏𒄠 𒅁𒁉𒌑 𒅔 𒆠𒅁𒊏𒁴 𒌑𒊭𒋼𒊒𒋗 𒄿𒈾 𒇷𒅁𒁉𒋗
+𒊬𒊒𒌓 ?𒌓 𒊭 𒆠𒈠 𒊭𒈨𒂊 𒌑 𒅕𒍢𒁴 𒅖𒁕𒊭 𒋗𒌨𒋗𒁕 𒌑𒆠𒅔𒉡𒋳
+
+in I-gi-gi u-šar-be-u-šu 
+KA.DINGIR.RA.KI šum-šu ṣi-ra-am ib-bi-u 
+in ki-ib-ra-tim u-ša-te-ru-šu 
+i-na li-ib-bi-šu šar-ru-tam dârî-tam 
+ša ki-ma ša-me-e u ir-ṣi-tim iš-da-ša šu-ur-šu-da u-ki-in-bnu-šum
+
+They exalted him among among [sic] the Igigi, 
+and gave Babylon its illustrious name, 
+and made it pre-eminent throughout the earth; 
+with its foundations as secure as heaven and earth, 
+they established for him an everlasting reign within it. 
 
 in Igigī ušarbiūšu, Bābilam šumšu ṣīram ibbiū, in kibrātim ušāterūšu, ina libbišu šarrūtam dārītam ša kima šamê u erṣetim išdāša šuršudā ukinnūšum
-
-They exalted him among the Igigi, and gave Babylon its illustrious name, and made it pre-eminent throughout the earth; with its foundations as secure as heaven and earth, they established for him an everlasting reign within it.
-
 
 Prologue 3 / 22
 𒄿𒉡𒈪𒋗𒄩𒄠𒈬𒊏𒁉𒊒𒁀𒄠𒈾𒁮𒉺𒇷𒄴𒉌𒉌𒐊𒋾𒈪𒊭𒊏𒄠𒄿𒈾𒈠𒁴𒀀𒈾𒋗𒁉𒄿𒅎𒊏𒂵𒄠𒌑𒍢𒉆𒀀𒈾𒄷𒌌𒇻𒆠𒅎𒆗𒉡𒌝𒂗𒊭𒄠𒀀𒈾𒆷𒄩𒁀𒇷𒅎𒆠𒈠𒀭𒌓𒀀𒈾𒊕𒍼𒉿𒅆𒂊𒅎𒈠?𒉡𒉿𒊑𒅎𒀭𒌑𒀭𒂗𒇸𒀀𒈾𒅆𒅕𒉌𒅆𒌅𒁾𒁉𒅎𒋗𒈪𒅁𒁍𒌑
@@ -409,30 +422,62 @@ mušēpī kīnātim, mušūšer ammi mutêr lamassišu damiqtim ana ālim Aššu
 
 
 Prologue 20 / 22
-𒊬𒊭𒄿𒈾𒉌𒉡𒀀𒆠𒄿𒈾𒂊??𒌑𒋗𒁉𒌑𒈨𒂊𒀭𒈹𒈾𒁺𒌝𒈬𒍑𒋼𒈪𒄣𒀀𒈾??
+𒊬 𒊭 𒄿𒈾 𒉌𒉡𒀀𒆠 𒄿𒈾 𒂊?? 𒌑𒋗𒁉𒌑 𒈨𒂊 𒀭𒈹 𒈾𒄴𒁺𒌝 𒈬𒍑𒋼𒈪𒄣 𒀀𒈾 𒀭 𒃲𒃲
 
-šarrum ša i-na bNi-nu-a.KI i-na E.MIŠ.MIŠ u-šu-bi-u me-e ilu.Nanâ na-'-du-um mu-uš-te-mi-ḳum a-na ilâni rabûti
+
+šarrum ša i-na Ni-nu-a.KI i-na E.MIŠ.MIŠ u-šu-bi-u me-e ilu.Nanâ na-'-du-um 
+mu-uš-te-mi-ḳum a-na AN gal-gal
+
+the king who in Nineveh and in E-mesmes made famous the rites of Ishtar ;
+the devout one who holds intercourse with the mighty gods.
 
 šarrum, ša ina Ninua ina Emesmes ušūpi'u mê Ištar na'dum, muštēmiqum ana ilī rabûtim *.
 
-the king who made famous the rites of Ishtar in Nineveh and E-mesmes; the devout one who holds intercourse with the mighty gods.
 
 
 Prologue 21 / 22
-𒇷𒅁𒇷𒅁𒁉𒊭𒋢𒈬𒆷𒀭𒌉?𒊭𒀭𒉆𒈬𒁀𒇷𒀉𒆰?𒌝𒊭𒊬𒊒𒁴𒊬𒆗𒉏𒀭𒌓𒅗𒀭𒊏𒆠𒈬𒊺𒍥𒉡𒊑𒅎𒀀𒈾𒈠𒀜𒋗𒈨𒅕𒅎𒌑𒀝𒅗𒁲𒅎𒊬𒈬𒍑𒋼𒌍𒈪𒆠𒅁𒊏𒀜𒅈𒁀𒅎𒈪𒄀𒅕𒀭𒈹𒁀𒈾𒆪
+𒇷𒅁𒇷𒅁𒁉 𒊭 𒋢𒈬𒆷𒀭 
+𒌉𒍑 𒁕𒈝 𒊭 𒀭𒉆𒈬𒁀𒇷𒀉
+𒆰?𒌝 𒊭 𒊬𒊒𒁴 𒊬 𒆗𒉏 𒀭𒌓 𒅗𒀭𒊏𒆠 𒈬𒊺𒍥 𒉡𒊑𒅎 𒀀𒈾 𒈠𒀜 𒋗𒈨𒅕𒅎 𒌑 𒀝𒅗𒁲𒅎 𒊬 𒈬𒍑𒋼𒌍𒈪 𒆠𒅁𒊏𒀜 𒅈𒁀𒅎 𒈪𒄀𒅕 𒀭𒈹 𒁀𒈾𒆪
 
-li-ib-li-ib-bi ša Su-mu-la-ilu mâr+dannim ša ilu.Sin-bmu-ba-li-iṭ zêr+dârû-um ša šar-ru-tim šarrum dan-num ilu.Šamaš KA.DINGIR.RA.KI mu-še-zi nu-ri-im a-na ma-at Šu-me-er-im u Ak-ka-di-im šarrum mu-uš-te-beš-mi ki-ib-ra-at ar-ba-im mi-gi-ir ilu.Nanâ ba-na-ku
+li-ib-li-ib-bi ša Su-mu-la-ilu 
+mâr+da-lum ša ilu.Sin-bmu-ba-li-iṭ 
+zêr+dârû-um ša šar-ru-tim 
+šarrum dan-num 
+ilu.Šamaš KA.DINGIR.RA.KI 
+mu-še-zi nu-ri-im a-na ma-at Šu-me-er-im u Ak-ka-di-im 
+šarrum mu-uš-te-beš-mi ki-ib-ra-at ar-ba-im 
+mi-gi-ir 
+ilu.Nanâ ba-na-ku
+
+I am the descendant of Sumu-la-il, 
+the mighty heir of Sin-muballit, 
+with royal ancestors for generations; 
+the mighty king, 
+the sun of Babylon 
+who shines all over the lands of Sumer and Akkad; 
+the king who has made the four parts of the world listen; 
+the one beloved of Ishtar.
 
 liplippim ša Sumula'il aplum dannum ša Sîn-muballiṭ zērum dārium ša šarrūtim šarrum dannum, šamšu Bābilim mušēṣi nūrim ana māt Šumerim u Akkadîm šarrum muštešmi kibrāt arba'im migir Ištar anāku.
 
-I am the descendant of Sumu-la-il, the mighty heir of Sin-muballit, with royal ancestors for generations; the mighty king, the sun of Babylon who shines all over the lands of Sumer and Akkad; the king who has made the four parts of the world listen; the one beloved of Ishtar.
 
 
 Prologue 22 / 22
-𒄿𒉡𒈠𒀭𒀫𒌓𒀀𒈾𒋗𒋼𒋗𒌨𒉌𒅆𒌦𒌑𒋛𒅎𒋗𒄷𒍥𒅎𒌑𒉿𒂊𒊏𒀭𒉌𒆠𒀉𒌓𒌑𒈪𒊭𒊏𒄠𒄿𒈾𒅗𒈠𒁴𒀸𒆪𒌦𒅆𒅕𒉌𒅆𒁍𒋾𒅁𒄿𒉡𒈪𒋗
+𒄿𒉡𒈠 𒀭𒀫𒌓 𒀀𒈾 𒋗𒋼𒋗𒌨 𒉌𒅆 𒌦 𒌑𒋛𒅎 𒋗𒄷𒍥𒅎 𒌑𒉿𒂊𒊏𒀭𒉌 𒆠𒀉𒌓 𒌑 𒈪𒊭𒊏𒄠 𒄿𒈾 𒅗 𒈠𒁴 𒀸𒆪𒌦 𒅆𒅕 𒉌𒅆 𒁍𒋾𒅁 𒄿𒉡𒈪 𒋗
 
-i-nu-ma ilu.Marduk a-na šu-te-šu-ur bni-ši mâtim u-si-im šu-ḫu-zi-im u-we-e-ra-an-ni ki-it-tam u mi-ša-ra-am i-na pî ma-tim aš-ku-un ši-ir ni-ši bu-ṭi-ib i-nu-mi-šu
+i-nu-ma ilu.Marduk a-na šu-te-šu-ur ni-ši mâtim u-si-im šu-ḫu-zi-im 
+u-we-e-ra-an-ni ki-it-tam u mi-ša-ra-am i-na pî ma-tim aš-ku-un 
+ši-ir ni-ši bu-ṭi-ib 
+i-nu-mi šu
 
-inūma Marduk ana šutēšur nišī mātim ūsim šūḫuzim uwaꜥeranni, kittam u mīšaram ina pī mātim aškun, šīr nišī uṭīb, inūmišu ...
+inūma Marduk ana šutēšur nišī mātim 
+ūsim šūḫuzim uwaꜥeranni, 
+kittam u mīšaram ina pī mātim aškun, šīr nišī uṭīb, inūmišu ...
 
-And so when Marduk urged me to direct the people of the land to adopt correct behaviour, I made the land speak with justice and truth, and improved the welfare of the people. Accordingly therefore:
+And so when Marduk urged me 
+to direct the people of the land 
+to adopt correct behaviour, 
+I made the land speak with justice and truth, 
+and improved the welfare of the people. 
+Accordingly therefore:
