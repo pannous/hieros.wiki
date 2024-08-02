@@ -164,3 +164,10 @@ Jumper Jumbo < •TCMPAR
 𒊬 šar < super in
 𒊬𒊒𒁴 šar-ru-tim šarrūtim zarentum
 𒊬𒊒𒁴 sovereignty
+
+𒋗𒉺𒀀𒀜 šu-pa-a-at
+𒋗𒉺𒀀𒀜 surpass, outshine
+
+𒋗𒌅𒊒 šuᵖtu-ru
+𒋗𒌅𒊒 superior
+𒋗𒌅𒊒 better <> # 𒌅 podest подобар podobar 𐌱𐌰𐍄𐌹𐌶𐌰 batiza बेहतर behtar بِهتَر behtar بختر bextar βέλτερος bélteros 

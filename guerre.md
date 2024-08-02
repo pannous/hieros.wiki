@@ -14,6 +14,8 @@
 
 [[𒆕]] KAK ≈ Krieg in 𒄑𒆕 Kriegsgerät [[weapon]] 𒅗𒀝𒆕 #kakku цирхъ cirq [[guerre]]  
 
+𒈓	gigam ≈ Krieg "conflict, war" #ippīru	inbir
+
 𒂆 𒂇 āšĝar 𒍏𒀉𒀸𒃻 axe  
 
 𒍽 ≈ 𓃗 घोड़ा ghoṛāˢ 𓎼 𓄿 𓍯 𓄿 𓄛  𓏪  Ghauras 𓃗  “horse“ ⇔ γοργός gorgós उग्र  [[𒀲]][[𒆳]][[𒊏]] kur+ra 
@@ -34,6 +36,7 @@
 
 𐛧 𐙇𐘾	KA [[guerre]] ⇔ [[vir]] force  
 
+𒃼𒊏𒁺𒌝 gar-ra-du-um qarrādum "warrior"
 
 𒃸 KAR₂ ≈ guerre in  
 𒂇𒃸;𒂆𒃸  aga-kar2 ;  aga3-kar2 aga kar #kalû ;  kaşāru    "conquer; surround; besiege; to defeat;"  
@@ -103,3 +106,7 @@ guerre < courir •𓐍𓂻 < [[circle]]
 𒀀𒈾𒃼 a-na-qar ana'guer "tear down" (cities to the ground)  
 
 𒍚𒆜	guana	[[guerre]]s battle  
+
+
+𒌓𒄩𒊑𒅎 tamᵍḫa-ri-im 田√guerre
+𒌓𒄩𒊑𒅎 battlefield

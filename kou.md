@@ -1,4 +1,4 @@
-# kou 口𓊪
+# kou 口 𓊪
 
 囗 kou kʲap@Luri Klappe "mouth"  
 

@@ -1,4 +1,4 @@
-𓊪 𓏏 𓇯 𓀭 Ptah sky father pater Petrus  
+𓊪 𓏏 𓇯 𓀭 Ptah sky father pater Petrus ⲡⲉ pe 
 𓊪 𓏏 𓇯 𓀭 Petrus > weather दिवि ftvi > [[ि]] divi [[deus]] taivas 𓇯 𓏏 𓊪 тӳпе “sky”  
 
 𓏏 𓊪 𓇯 𓀭  [[permuted]]/[[reverse]] 𒋫𒀊𒉺𒀸𒊭		ta-ab-pa-aš-ša /tappassa/ heaven, sky  
@@ -9,7 +9,10 @@
 𓈎 𓃀 𓎛 𓅱 𓏁 𓅭 𓏥 𓈉 | sky | Kuppe "sky camber"  
 
 
-𓈙 𓆄 𓅱 𓀭 | Shuᵇ | sky ziku  
+𓈙 𓆄 𓅱 𓀭 | Shuᵇ | sky ziku •zkamunˢ •šamunˢ > ᶴ𐌷𐌹𐌼𐌹𐌽𐍃
+
+𒊭𒈨𒂊 ša-me-e 🟦 ≈ 💧 𒈨𒂊 me-e
+𒊭𒈨𒂊 šamêˡ ᶴHimmel 𐌷𐌹𐌼𐌹𐌽𐍃 šamẽˢ
 
 𒇉  ziku "sky" zikum •spikum "the heavens" 𓋴 𓃀 𓇼 𓏤 'stars' #šamû  
 𒅎 zigara "skyʳ"  "the heavens" #šamû  

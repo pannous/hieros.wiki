@@ -1,7 +1,7 @@
 # Babylon
 
-𓃀𓃀𓂋𓏤𓈉 Babylon Babarion Barbar/Baba.land𓈉  
-𓂋
+𓃀 𓃀 𓂋 𓏤 𓈉 Babylon Babarion Barbar/Baba.land 𓈉  
+
 𒆍𒀭𒊏𒆠 Bāb.Iraⁿ 𓇼𓊹 Inri "Gate of God(s)" <> Theran 𓊹 𓏏 𓂋  𓊹 𓈖
 𒆍𒀭𒊏𒆠 Bab.Iluⁿ [[PSM]]
 𒂍𒀭𒊏𒆠 (sic?)
@@ -14,7 +14,7 @@
 𒁮𒀭𒊏 	dam an-ra "the wife of An"  
 
 # alternative readings:
-𒆍 𒀭𒊏 𒆠  káʳᵗ Anra.ki® vs 𓊖 Ankara [[kar]] Inri  𓐍 𓏏 𓅓 𓉐 gate  
+𒆍𒀭𒊏𒆠  káʳᵗ Anra.ki® vs 𓊖 Ankara [[kar]] Inri  𓐍 𓏏 𓅓 𓉐 gate  
 𒆍𒀭𒊏𒆠 Bāb.Iran "Gate to Iran/Elam"  
 𒆍𒀭𒊏𒆠 Bāb𒀭raⁿ  𒊏 ra /raḫ/ rap “to hit” ⇔ 𓅆 𒀀𒊑𒁍 a-ri-bu Rabe rabi rabû "big gate"  
 𒆍𒀭𒊏𒆠 Bāb𒀭raᶥⁿ ⇔ Bahrain ?  

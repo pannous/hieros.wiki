@@ -24,7 +24,7 @@
 [[𒊭]] ša •sher 🪑 [[chair]] [[𓀻]] ⇔ 𒄑𒄖𒍝 kussī  
 [[𒊭]] TA [[𒋫]] taur throne  
 
-[[𒄖]]  
+[[𒄖]] guʳⁿ  
 
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ 𐤊𐤎𐤀 ksʾ **[[chair]]**s kyrios [[𓋞]]  

@@ -23,11 +23,14 @@ RE- [[𒊑]] REᵏ [[rück]] prefix
 
 # main
 𓂠 𓂟 manu, la main 󲇨 󲃪 󲃫 󲀎 󲎙 󲀍 󲀛 𐀖 mi 𓂝  
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𒅎𒉌 ᵡIM-ni imni قَائِم qāʔim "right" common hand ?
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ Yemen (West of Mesopotamia, Susa, Elam … )  
 Yemen (right of Arabia when facing the sunrise)
 Benjamin <> Amun
+
+𒍠 ZAG Zeige Hand?
 
 𒍠 imittu ⇔ [[Maat]] ™  
 𒍠 al'imittu limit !  
@@ -73,3 +76,6 @@ Benjamin <> Amun
 𓆄 | right-doing, righteousness | Shui ⇔ Justice
 
 𒊑𒅅𒊓𒋾 ri-ik-sa-ti riksātī contract
+
+𒌓𒈠𒄠 û-ma-am
+𒌓𒈠𒄠 day

@@ -1,3 +1,4 @@
+𓇳 ☉ ☀ ☼ 🌞 
 [[𓇳]] *RA árì 𓇳 rad 🔴 < Xander > Sandra > SunRay > SaRah [𓇳]] Rai 日 rì rana@ Hausa 𓇳 riũa @ Bantu  
 𓇳 árì @ Sudanic  
 𓇳 šure 𓆄 𓅱 𓇳 | sun | šwnᵈra  
@@ -74,6 +75,9 @@
 
 # SUN ⇔ [[SHINE]] 𔗵 𓇶
 𒀯 šun₂ "shine"  
+
+𒊺𒊑𒅗 še-ri-zu šerizu sahra sun
+𒊺𒊑𒅗 brilliance
 
 𒀸𒈨;𒀸𒈨𒌓𒊕𒁇	aš-me ašme šamšatu "radiance, shine" сияние sijanie 闪耀 shǎnyào	𒁇 #barīru  
 

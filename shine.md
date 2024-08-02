@@ -26,7 +26,8 @@
 𓊪 𓊃 𓈙 𓏴 𓏛 𓏥 𓈖 𓎼 𓂋 𓎛 𓇰 | midnight | pasša-nighter  
 𓊪 𓊃 𓂧 𓇶 | shine | φάος pháos / φᾰέθω phaéthō ⇔ photo / phosphor  
 
-
+𒊺𒊑𒅗 še-ri-zu šerizu sarah = sun
+𒊺𒊑𒅗 brilliance
 
 # light
 luna Old Latin losna, Proto-Italic *louksnā, PIE *lówksneh₂  *lewk- light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  

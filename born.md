@@ -34,3 +34,9 @@ Vadda born-I
 𒆪𒁍 	ku-bu | fetus | עוּבָּר  ʱubar ⇔ भ्रूण bhrūṇ born  
 𒆪𒁍 	kumbu | fetus | κύημα kúēma ҳомила homila  
 𒆪𒁍 	ku-bu | fetus | គភ៌ kɔə  
+
+
+𒅁𒉌 ib-ni born
+𒅁𒉌 raise (family)
+𒅁𒉌𒌑 ib-ni-u ebenen- erbauen
+𒅁𒉌𒌑 create

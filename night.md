@@ -14,6 +14,8 @@
 
 𒈪 MI µnight µnegro [[𒍼]] GIG •ǦIG sick night  
 
+𒈬𒅆𒅎 mu-ši-im mušim "night" !?
+
 𒀭𒈹[[𒆳]]   KUR secret invisible Venus at night  
 
 𓆼 𓄿 𓅱 𓏮 𓇰 | night | gau @ basque ⇔ grau  
@@ -75,3 +77,14 @@ dare = dark night @ Hausa
 𓎸 ≈ 𓎛 𓈖 𓏌 in  
 𓎸 𓏏 | mistress |  
 𓎛 𓈖 𓏌 𓏏 𓁐 | mistress | •conute  
+
+
+# Lila late ¬light
+Akkadian: 𒆥𒋝 (liliātu)
+Amharic: ሌት (let), ሌሊት (lelit)
+Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)
+    Egyptian Arabic: ليل m (lēl), ليلة f (lēla)
+    Hijazi Arabic: ليلة f (lēla), ليل m (lēl)
+    Assyrian Neo-Aramaic: ܠܲܝܠܹܐ m (layle)
+    Classical Syriac: ܠܠܝܐ m (lilyā’)
+    Hebrew: לליא m (lilyā’)

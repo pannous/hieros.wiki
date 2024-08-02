@@ -4,8 +4,13 @@ DAYNᵒˢ *deynos "day"
 
 天	 tiān 𐀪 don theon [[deus]] personified devine God of [[dawn]] etc
 
+# sun
+𓇳 ☉ ☀ ☼ 🌞 
+☀ gün "sun" > کون kün кун kun "day"
+
 𒌓 TAM [[time]]   
 𒌓 UTU a day 
+𒌓 DAG₂ day Tag
 𒁺 DU day in 
 𒌓𒌓𒁺 sunrise 𒁺 DU day सूर्योदय sūryoday ಸೂರ್ಯೋದಯ sūryōdaya 
 𒌓𒌓𒁺 sunrise 𒁺 RE₆ ri₆ ra₂ 𓍟 rise 𓇳 𓇶 roj
@@ -15,6 +20,10 @@ DAYNᵒˢ *deynos "day"
 दिहाड़ा di[hāṛā](hour) houra < 𓋴𓅱𓇳𓏥 sahra օր ɔɾ 𓇳 ray ruz  
 
 𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day
+
+𒌓 û u₄ in 𒌓𒌝 û-um يوم yōm יוֹמָא yômā ܝܘܡܐ yawmā يَوْم yawmˢ амш amŝ "day"
+𒌓 û u₄ #immu 𒌓𒈨 u₄me >  ܝܵܘܡܵܐ yawma יוֹמָא yômā יוֹם yom jourm  "day" 
+𒌓 #immuʳ 𒅎𒈬  im-mu ἦμαρ êmar “day” > immer (wenn) 𒌓𒁮𒈠𒊑𒀀	ud-dam-ma-ri-a	uddammaria אֶתְמוֹל 'etmól	yesterday  
 
 𒅎𒈬  im-mu  PIE  ἦμαρ êmar “day” ἡμέρᾱ hēmérā *h₂eh₃mr̥ “heat”  
 𒅎𒈬  daytime, heat (of day)  

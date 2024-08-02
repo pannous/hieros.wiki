@@ -20,8 +20,11 @@
 𓆓 𓂧 𓊽||stable, enduring|steady stetig  
 𓋴𓈎𓌇 set up / strike …  
 
-𒄿𒍣𒍪 i-zi-zu stand up
-𒄿𒍪 	ˢi-zuz-zu  “to stand” seas@Irish seisuo seisoa seisma seistä @Uralic,Karelian  
+𒄿𒍣𒍪 i-zi-zu stand up seas@Irish seisuo seisoa seisma seistä @Uralic,Karelian
+𒄿𒍪 	ˢi-zuz-zu  “to stand” 
+
+𒇷𒅖𒍥𒄑 li'iš-zi-iz
+𒇷𒅖𒍥𒄑 stand (victorious over)
 
 𒁺 #izuzzu ^^
 𒁺 gub •keep 企 qìᵇ giᵇ kiéᵇ وقف wagafᵇ قام gāmᵇ ܩܘܡ qomᵇ ឈរ ᎦᏙᎦ ቆመ ḳomä დგომა dgoma stoma “[[stand]]”  

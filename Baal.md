@@ -20,7 +20,7 @@
 𒁁𒇷 beᵐli pemilik punya মালিক مالک mâlek 𓆤
 
 𒂖𒁁 ≈ 𒁮 DAM Dame "Lady"
-𒊩𒌆 Bêlit 𓏏 Belle-Lady
+𒎏 𒊩𒌆 Bêlit 𓏏 Belle-Lady bêltum Balat
 𒂖 𒊩⋅𒋛  mun⋅si ≈ sun & moon in 𒉿𒂖 "year" /piel/ /bel/ 𒁁𒌌 ⇔ Baal  
 
 𒁁𒇻 Baal < PIR in Napir [[nabu]] 𓎟 𓋞 ⇔ poly  

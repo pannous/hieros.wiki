@@ -13,9 +13,11 @@
 𓊃 𓇋 𓀀 •husband زوج zōj শওহর śoōhor গিৰি giri ϩⲁⲓ ϩⲉⲓ 
 𓊃 𓇋 𓀀 •husband σύζυγος sýzygos !
 
-𓋴 𓂋 𓃱    | giraffe  | 𒁍 SÍR √groß high
+𓋴 𓂋 𓃱    | giraffe  | 𒁍 SÍR √groß high Hohes Tier
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | सरदार sardar signore Syrer™ 
+
+𒍢𒅕𒌈 ṣi-ir-tum ṣirtum "noble"
 
 𐚵 𐘞𐙕 SA·RI ≈ 𐘀𐙕 DA·RI sir 𐀪 𜗚 𜗖 vir hero guard ?
 
