@@ -7,7 +7,7 @@ ẽ
 
 𐀁
 𒂊 Eⁿ Eᶥᵐ 𒂊 EF
-𒂍 É E₂ #bî
+𒂍 É E₂ #bî 
 
 end < Wende < •vnt < finito 
 Ende < [[ε]]nde < Schwinde  

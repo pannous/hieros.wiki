@@ -1,6 +1,8 @@
 Evidence about the Hurrian language is scarce and indirect, thus possibly leading to many false assumptions and conclusions.  
 
-𒄷𒌨𒊑 Ḫu-ur-ri Hurrian also called Hari, Khurrites, Hourri, Churri, Hurri or Hurriter ⇔ [Kassite](Goth)  
+𒄷𒌨𒊑 Ḫu-ur-ri Hurrian also called Hari, Khurrites, Hourri, Churri, Hurri or Hurriter ⇔ [Kassite](Goth)  ⇔ 
+
+𓆼 𓄿 𓃭 𓏤 𓌙 𓈉 𓀀 | Syrians | #Kharu Kurd
 
 The largest and most influential Hurrian nation was the kingdom of Mitanni, its ruling class perhaps being Indo-Iranian speakers.  
 

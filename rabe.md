@@ -1,5 +1,8 @@
 [[𒃲]] ᵍrab ᵍrabig ᵍrabit … gravit great 
 
+𒉀 UGAʳ 𒌑𒂵𒄷 хьаргӏа ḥʳarğa ագռավ agṙav a'Greif עורב Rabe "raven"
+𒉀 NAGA нухъа nuqxa "raven" @ NE Caucasian
+
 [[𓄿]] äЯ Häher [[𒄩]][[𒀀]][[𒊏]][[𒀸]] ḫāras h₃érō  
 [[𓅃]] Horus [[𒄷]]  
 [[𓅆]] Greif غَرْب ḡrb غُرَاب ḡurāb kolkrabe crow  

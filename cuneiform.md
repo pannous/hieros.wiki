@@ -2,6 +2,18 @@
 
 The original scheme of syllables might be replaced or enhanced with a rich repertoire of sounds, similar to Caucasian languages ց cʿ. Over several millenia there must have been enormous creolic pressure to simplify the system phonetically. On the other hand, conflicting languages and merging consonant clusters might result in exotic sounds.  
 
+≈ 2800 BC The sign inventory was reduced from some 1,500 signs to some 600 signs, and writing became increasingly phonological. [[Determinant]] signs were re-introduced to avoid ambiguity. Use of the linear style as late as circa 2000 BC
+
+rotated 90° counterclockwise, in effect putting them on their side slightly before the Akkadian period, at the time of the Uruk ruler Lugalzagesi ≈ 2270 BC
+when Sumerian stopped being a spoken language
+
+Elamite cuneiform ≈ 2200 BC
+Hittite cuneiform ≈ 1800 BC - 13th BC
+Hurrian 2300–1000 BC
+Urartian  9th–6th BC
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg/1323px-Cuneiform_pictographic_signs_%28vertical%29.jpg)
+
 There is deep logic embedded in cuneiform signs everywhere.
 It's almost like chinese mixing semantic and phonetic radicals :
 
