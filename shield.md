@@ -1,5 +1,7 @@
 [𓌲](𓌲)  
 [[𓂚]]  
+[[𓋌]] 	Neith
+[[𓋋]]	
 
 𒂵𒁀𒁍𒌝  ga-ba-bu-um  shield
 𒋢𒅗𒁀𒁍𒌝  kuš ka-ba-bu-um #kabābu  

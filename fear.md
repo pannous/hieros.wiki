@@ -4,15 +4,19 @@ Very fluent R⇔L peur⇔pale forms:
 
 𒁄 𒄩 pal-ḫa peur fear  
 𒉺𒌓 pa-liḫ •pale "fear"  
+𒉺𒌓 pa•rad fürcht
+𒉺𒇷𒄴 pa-li-iḫ pa-r-iḫ fürcht Furcht fear
 𒉺𒆷𒄷 	pa-LA-ḫu •pale  “revere, to fear”  
 𒉺𒊏𒁺 	pa-ra-du «peur'de»	terrified, to be scared  
 𒉺𒆷𒄷 	pa-ra-ḫu ⋍ fear ভয় bhôẏ  
-𒉺𒆷𒄷 	pa-dra-ḫu ⋍ ডর ḍôr ზარი zari  
+𒉺𒆷𒄷 	paᵈra-ḫu ⋍ ডর ḍôr ზარი zari  
 𒉺𒆷𒄷 	pa-ra-ḫu 𐍆𐌰𐌿𐍂𐌷𐍄𐌴𐌹 Furchtei Fürchten Furcht ⇔  
 𒉺… פָּחַד pákhad  
 𒉺… 怕 pà(hai)  
 𒉺… φόβος phóbos  
 𒉺… Bange™ (nasal pákhad)  
+
+
 
 𒅆 •PAK во́ка begi πAug աչք ačʿkʿ আঁখি ãkhi okulo <  во́ка vóka begi @Basque < бӏаьрг bʿärg !!! > ⲃⲁⲗ bal  
 

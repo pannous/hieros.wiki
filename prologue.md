@@ -17,7 +17,7 @@ Prologue 1 / 22
 be-el ša-me-e u ir-ṣi-tim 
 ša-i-im ši-ma-at mâtim 
 a-na ilu.Marduk mâr+ri-eš-ti-im ša ilu.EN.KI ilu.bêlu-ut 
-kiššat ni-ši(g) i-ši-mu-šum
+kiššat ni-ši(g) i-ši-mu šum
 
 
 There was a time when exalted Anu, the king of the Anunnaki, and Enlil, 
@@ -31,18 +31,19 @@ should govern all the peoples of the world.
 
 Prologue 2 / 22
 
-𒅔 𒄿𒄀𒄀 𒌑𒊬𒁁𒌑𒋗 
-𒆍𒀭𒊏𒆠 𒋳𒋗 𒍣𒊏𒄠 ⫻ 𒅁𒁉𒌑 𒅔 𒆠𒅁𒊏𒁴 𒌑𒊭𒋼𒊒𒋗 𒄿𒈾 𒇷𒅁⫻𒁉𒋗 𒊬𒊒𒌓 ?𒌓 𒊭 𒆠𒈠 𒊭𒈨𒂊 𒌑 𒅕𒍣𒁴 𒅖𒁕𒊭 𒋗𒌨𒋗𒁕 𒌑𒆠𒅔⫻𒉡𒋳
+𒅔 𒄿𒄀𒄀 𒌑𒊬𒁁𒌑 𒋗 
+𒆍𒀭𒊏𒆠 𒋳𒋗 𒍢𒊏𒄠 𒅁𒁉𒌑 
+𒅔 𒆠𒅁𒊏𒁴 𒌑𒊭𒋼𒊒 𒋗 
+𒄿𒈾 𒇷𒅁𒁉 𒋗 𒊬𒊒𒌓 𒁕𒌓 
+𒊭 𒆠𒈠 𒊭𒈨𒂊 𒌑 𒅕𒍣𒁴 𒅖𒁕𒊭 
+𒋗𒌨𒋗𒁕 𒌑𒆠𒅔𒉡𒋳
 
-𒅔 𒄿𒄀𒄀 𒌑𒊬𒁁𒌑𒋗
-𒅗𒀭𒊏𒆠 𒋳𒋗 𒍢𒊏𒄠 𒅁𒁉𒌑 𒅔 𒆠𒅁𒊏𒁴 𒌑𒊭𒋼𒊒𒋗 𒄿𒈾 𒇷𒅁𒁉𒋗
-𒊬𒊒𒌓 ?𒌓 𒊭 𒆠𒈠 𒊭𒈨𒂊 𒌑 𒅕𒍢𒁴 𒅖𒁕𒊭 𒋗𒌨𒋗𒁕 𒌑𒆠𒅔𒉡𒋳
-
-in I-gi-gi u-šar-be-u-šu 
-KA.DINGIR.RA.KI šum-šu ṣi-ra-am ib-bi-u 
-in ki-ib-ra-tim u-ša-te-ru-šu 
-i-na li-ib-bi-šu šar-ru-tam dârî-tam 
-ša ki-ma ša-me-e u ir-ṣi-tim iš-da-ša šu-ur-šu-da u-ki-in-bnu-šum
+in I-gi-gi u-šar-be-u šu 
+KA.DINGIR.RA.KI šum šu ṣi-ra-am ib-bi-u 
+in ki-ib-ra-tim u-ša-te-ru šu 
+i-na li-ib-bi šu šar-ru-tam dârî-tam 
+ša ki-ma ša-me-e u ir-ṣi-tim iš-da-ša 
+šu-ur-šu-da u-ki-in-nu šum
 
 They exalted him among among [sic] the Igigi, 
 and gave Babylon its illustrious name, 
@@ -53,19 +54,40 @@ they established for him an everlasting reign within it.
 in Igigī ušarbiūšu, Bābilam šumšu ṣīram ibbiū, in kibrātim ušāterūšu, ina libbišu šarrūtam dārītam ša kima šamê u erṣetim išdāša šuršudā ukinnūšum
 
 Prologue 3 / 22
-𒄿𒉡𒈪𒋗𒄩𒄠𒈬𒊏𒁉𒊒𒁀𒄠𒈾𒁮𒉺𒇷𒄴𒉌𒉌𒐊𒋾𒈪𒊭𒊏𒄠𒄿𒈾𒈠𒁴𒀀𒈾𒋗𒁉𒄿𒅎𒊏𒂵𒄠𒌑𒍢𒉆𒀀𒈾𒄷𒌌𒇻𒆠𒅎𒆗𒉡𒌝𒂗𒊭𒄠𒀀𒈾𒆷𒄩𒁀𒇷𒅎𒆠𒈠𒀭𒌓𒀀𒈾𒊕𒍼𒉿𒅆𒂊𒅎𒈠?𒉡𒉿𒊑𒅎𒀭𒌑𒀭𒂗𒇸𒀀𒈾𒅆𒅕𒉌𒅆𒌅𒁾𒁉𒅎𒋗𒈪𒅁𒁍𒌑
+𒄿𒉡𒈪 𒋗 𒄩𒄠𒈬𒊏𒁉 
+𒊒𒁀𒄠 𒈾𒄴𒁮 𒉺𒇷𒄴 𒉌𒉌 
+𒅀𒋾 𒈪𒊭𒊏𒄠 𒄿𒈾 𒈠𒁴 
+𒀀𒈾 𒋗𒁉𒄿𒅎 𒊏𒂵𒄠 𒌑 𒍣𒉆 𒀀𒈾 𒄷𒌌𒇻⫻𒆠𒅎 
+𒆗𒉡𒌝 𒂗𒊭𒄠 𒀀𒈾 𒆷 𒄩𒁀⫻𒇷𒅎 𒆠𒈠 𒀭𒌓 𒀀𒈾 𒊕𒍼 𒉿𒅆𒂊𒅎 𒈠 
+𒌦 𒉡𒉿𒊑𒅎 
+𒀭 𒌑 𒀭𒂗𒇸 𒀀𒈾 𒅆𒅕 𒉌𒅆 𒌅𒁾𒁉𒅎 𒋗𒈪 𒅁𒁍𒌑
 
-i-nu-mi-šu Ḫa-am-mu-ra-bi ru-ba-am na-'-dam pa-li-iḫ ili bia-ti mi-ša-ra-am i-na ma-tim a-na šu-bi-i-im ra-ga-am u ṣi-nam a-na ḫu-ul-lu-bḳi-im dan-nu-um en-ša-am a-na la ḫa-ba-bli-im ki-ma ilu.Šamâs a-na SAG.GIG wa-ši-e-im-ma matim nu-wu-ri-im AN u ilu.EN-LIL a-na ši-ir ni-ši tu-tub-bi-im šu-mi ib-bu-u
+ʷi-nu-mi šu Ḫa-am-mu-ra-bi 
+ru-ba-am na-Aʾ-dam pa-li-iḫ ili? 
+ia-ti mi-ša-ra-am i-na ma-tim 
+a-na šu-bi-i-im ra-ga-am u ṣi-nam 
+a-na ḫu-ul-lu-b.ḳi-im dan-nu-um en-ša-am a-na la ḫa-ba-b.li-im 
+ki-ma ilu.Šamâs a-na SAG.GIG ʳwa-ši-e-im.ma 
+matim nu-wu-ri-im 
+AN u ilu.EN-LIL 
+a-na ši-ir ni-ši tu-tub-bi-im šu-mi ib-bu-u 
+
+When they [Anu and Enlil ordained] Hammurabi, 
+a devout prince who fears the gods, 
+to demonstrate justice within the land, 
+to destroy evil and wickedness, 
+to stop the mighty exploiting the weak, 
+to rise like Shamash over the mass of humanity, 
+illuminating the land; 
+Anu and Enlil ordained me, 
+to improve the welfare of my people. 
 
 inūmišu Ḫammurabi, rubâm na'dam, pāliḫ ilī, iâti mīšaram ina mātim ana šūpîm, raggam u ṣēnam ana ḫulluqim, dannum enšam ana la ḫabālim, kīma Šamaš ana ṣalmāt qaqqadim wasêmma mātim nuwwurim, Anum u Ellil ana šīr nišī ṭubbim šumī ibbû
-
-It was then that Anu and Enlil ordained Hammurabi, a devout prince who fears the gods, to demonstrate justice within the land, to destroy evil and wickedness, to stop the mighty exploiting the weak, to rise like Shamash over the mass of humanity, illuminating the land; they ordained me, to improve the welfare of my people.
-
 
 Prologue 4 / 22
 𒄩𒄠𒈬𒊏𒁉𒊑𒄿𒀀𒌝𒉌𒁉𒀉𒀭𒂗𒇸𒁀𒈾𒆪𒈬𒃵𒈨𒅕𒉡𒄴𒅆𒅎𒌑𒌅𒄴𒁲𒅎𒈬𒊭𒀝𒇷𒀧𒈪𒅎𒈠𒋳𒋗𒀀𒈾𒂗𒇸𒆠𒄙𒀭𒆠𒍝𒉌𒉡𒌝𒈾𒁺𒌝𒊭𒂍𒆳
 
-Ḫa-am-mu-ra-bi ri-i-a-um ni-bi-it ilu.EN.LIL ba-na-ku mu-gam-me-ir nu-uḫ-ši-im u tu-uḫ-di-im mu-ša-ak-li-il mi-im-ma šum-šu ana EN.LIL.KI Dur-ilu-KI za-ni-nu-um na-'-du-um ša Ê.KUR
+Ḫa-am-mu-ra-bi ri-i-a-um ni-bi-it ilu.EN.LIL ba-na-ku mu-gam-me-ir nu-uḫ-ši-im u tu-uḫ-di-im mu-ša-ak-li-il mi-im-ma šum šu ana EN.LIL.KI Dur-ilu-KI za-ni-nu-um na-'-du-um ša Ê.KUR
 
 Ḫammurabi rē'ûm, nibīt Ellil, anāku mukammer nuḫšim u ṭuḫdim mušaklil mimma šumšu ana Nippur. markas šamê erṣetim. zāninum na'dum ša Ekur.
 
@@ -75,7 +97,7 @@ I am Hammurabi, Enlil's chosen shepherd who heaps up plenty and abundance supply
 Prologue 5 / 22
 𒊬𒇷𒄿𒀀𒌝𒈬𒋼𒅕𒌷𒉣𒆠𒀀𒈾𒀸𒊑𒋗𒈬𒌒𒁉𒅁?𒂍𒅗𒀊𒋾𒄿𒅁𒆠𒅁𒊏𒀜𒅕𒁉𒁴𒈬𒊬𒁁𒍥𒅅𒊒𒅗𒀭𒊏𒆠𒈬𒋾𒅁𒇷𒅁𒁉𒀭𒀫𒌓𒁁𒇷𒋗𒊭𒈪𒋗𒄑𒍝𒅗𒀀𒈾𒂍𒊕𒅍𒆷
 
-šarrum li-i-a-um mu-te-ir alu.NUN.KI a-na aš-ri-šu mu-ub-bi-ib šuluḫ Ê.ZU.AB ti-i-ib ki-ib-ra-at ir-bi-tim mu-šar-be zi-ik-ru KA.DINGIR.RA.KI mu-ti-ib li-ib-bi ilu.Marduk be-li-šu ša ûmi-šu iz-za-zu a-na Esagila
+šarrum li-i-a-um mu-te-ir alu.NUN.KI a-na aš-ri šu mu-ub-bi-ib šuluḫ Ê.ZU.AB ti-i-ib ki-ib-ra-at ir-bi-tim mu-šar-be zi-ik-ru KA.DINGIR.RA.KI mu-ti-ib li-ib-bi ilu.Marduk be-li šu ša ûmi šu iz-za-zu a-na Esagila
 
 šarrum lē'ûm, mutēr Eridu aba ašrišu, mubbib šuluḫ Eabzu, tīb kibrāt erbettim, mušarbi zikru Bābilim, mutīb libbi Marduk bēlišu, ša ūmīšu* izzazzu ana Esagil
 
@@ -85,7 +107,7 @@ I am the powerful king, who restored the site of Eridu, who purified worship in 
 Prologue 6 / 22
 𒆰𒊬𒊒𒁴𒊭𒀭𒂗𒅗𒅁𒉌𒌑𒋗𒈬𒈾𒄴𒄭𒅖𒌷𒋀𒀊𒆠𒉿𒀸𒊒𒌝𒈬𒍑𒋼𒈪𒄣𒁀𒉈?𒀀𒈾𒂍𒄊𒉡𒃲
 
-zêr šar-ru-tim ša ilu.EN.ZU ib-ni-u-šu mu-na-aḫ-ḫi-iš alu.ŠIŠ.AB.KI wa-aš-ru-um mu-uš-te-mi-ḳum ba-bil ḫegallim a-na Ê.NER.NU.GAL
+zêr šar-ru-tim ša ilu.EN.ZU ib-ni-u šu mu-na-aḫ-ḫi-iš alu.ŠIŠ.AB.KI wa-aš-ru-um mu-uš-te-mi-ḳum ba-bil ḫegallim a-na Ê.NER.NU.GAL
 
 zēr šarrūtim, ša Sîn ibniušu munaḫḫiš Urim, wašrum muštēmiqum, bābil ḫegallim ana Egišnugal.
 
@@ -131,9 +153,9 @@ Prologue 8 / 22
 ur-saĝ 
 ga-mi-il UD.UNU.KI 
 mu.ud-di-iš E-babbar-ra 
-a-na ilu.Šamaš ri-ṣi-šu be-lum 
+a-na ilu.Šamaš ri-ṣi šu be-lum 
 mu.ba-li-iṭ UNU.KI 
-ša-ki-in me-e nu-uḫ-ši-im a-na ni-ši-šu 
+ša-ki-in me-e nu-uḫ-ši-im a-na ni-ši šu 
 mu.ul-li ri-eš Eanna 
 mu.gam-me-ir ḫi-iz-bi-im a-na ilu.Anu u ilu.Nanâ 
 ṣalûl ma-tim 
@@ -193,10 +215,10 @@ Prologue 10 / 22
 𒈬𒊑𒅖 𒌷𒁇𒍥𒁀𒆠
 
 bît kisal na-ki-ri 
-ša nit-ra-ru-šu 
+ša nit-ra-ru šu 
 u-ša-ak-ši-du ni-is-ma-zu 
 mu.ša-te-ir alu.TIG.GAB.A.KI 
-mu.ra-ab-bi-iš mi-im-ma šum-šu 
+mu.ra-ab-bi-iš mi-im-ma šum šu 
  a-na ŠID.LAM ri-mu-um ka-at-ru-um 
 mu.na-ak-ki-ip za-i-ri 
  na-ra-am TU.TU 
@@ -241,7 +263,7 @@ Prologue 12 / 22
 𒈬𒁲𒌍𒅆 𒈠𒅗𒇷 𒂗𒇻𒁴 𒀀𒈾 𒀭𒎏𒌅
 
 be-lum zi-ma-at ḫa-aṭ-ṭi-im u a-gi-im 
-ša u-ša-ak-bli-lu-šu e-ri-iš-tum ilu.MA.MA 
+ša u-ša-ak-bli-lu šu e-ri-iš-tum ilu.MA.MA 
 mu.ki-in u-zu-ra-tim ša KIŠ.KI 
 mu-di-eš-ši ma-ka-li el-lu-tim a-na ilu.NIN.TU
 
@@ -288,7 +310,7 @@ Prologue 14 / 22
 𒈬𒍑𒋫𒀝𒆠𒅔 𒍥𒈠𒁴 𒄿𒈾 𒂊𒌓𒃲𒃲
 
 ru-bu-um el-lum 
-ša ni-iš ga-ti-šu ilu.Adad i-du-u 
+ša ni-iš ga-ti šu ilu.Adad i-du-u 
 mu-ne-iḫ li-ib-bi ilu.Adad  ku-ra-di-im i-na alu.IM.KI
 mu-uš-ta-ak-ki-in zi-ma-tim i-na E.UD.GAL.GAL
 
@@ -311,7 +333,7 @@ Prologue 15 / 22
 a-še-ir bît E.MAḪ 
 e-te-el LUGAL.URU 
 ga-ba-al la ma-ḫa-ri-im šu 
-i-ḳi-šu na-ab-ša-tam a-na alu.MAŠ.KAN.PA.AL.KI 
+i-ḳi šu na-ab-ša-tam a-na alu.MAŠ.KAN.PA.AL.KI 
 mu-še-eš-ki nu-uḫ-ši-im a-na µŠID.LAM
 
 I am the king who gives Adab its life, 
@@ -331,12 +353,12 @@ Prologue 16 / 22
 𒀀𒈾 𒀭𒂗𒆠 𒅇 𒀭𒁮𒃲𒉣𒈾 
 𒈬𒊬𒁍𒌑 𒊬𒊒𒋾𒋗 𒁕𒅖 𒄿𒅆𒈬 𒍥𒁉 𒂖𒇻𒁴
 
-im-ḳum mu-tab-bi-lum šu ik-šu-du
+im-ḳum mu-tab-bi-lum šu ik šu-du
 na-ga-ab ur-ši-im 
 mu-uš-pa-az-zi-ir ni-ši MAL.AL.bKA.A.KI in ka-ra-ši-im 
 mu-šar-ši-du šu-ba-ti-ši-in in nu-uḫ-ši-in(-im) 
 a-na ilu.EN.KI u ilu.DAM.GAL.NUN.NA 
-mu-šar-bu-u šar-ru-ti-šu da-iš i-ši-mu zi-bi el-lu-tim
+mu-šar-bu-u šar-ru-ti šu da-iš i-ši-mu zi-bi el-lu-tim
 
 He is the clever one who gets things done;
 who reaches the depths of wisdom, 
@@ -359,7 +381,7 @@ Prologue 17 / 22
 
 a-ša-ri-id LUGAL.URU 
 mu-ka-an-ni-iš da-ad-mi ÍD.PÁR.DARA₅.NUN.NA 
-ṣal-tum ilu.Da-gan ba-ni-šu šu 
+ṣal-tum ilu.Da-gan ba-ni šu šu 
 ig-mi-lu ni-ši ME.RA.KI u TU.TU.UL.KI 
 ru-bu-um na-'-du-um 
 mu-na-wi-ir pa-ni ilu.Nanâ 
@@ -384,11 +406,11 @@ Prologue 18 / 22
 𒈬𒆠𒅔𒉌 𒄑𒁯 𒄿𒈾 𒂍𒌌𒈦 
 𒅗𒁍𒌝 𒀀𒂵𒉈𒆠 𒊑𒁉𒁴
 
-ša-ti-ib ni-ši-šu in pu-uš-ki-im 
+ša-ti-ib ni-ši šu in pu-uš-ki-im 
 mu-ki-in-nu iš-ki-ši-im kir-bu-um KA.DINGIR.RA.KI 
 šu-ul-ma-ni-iš 
 sipad ni-ši(g) 
-ša ip-še-tu-šu e-li GIŠ.DAR ṭa-ba 
+ša ip-še-tu šu e-li GIŠ.DAR ṭa-ba 
 mu-ki-in-ni GIŠ.DAR i-na Ê.UL.MAŠ 
 kir-bu-um A.GA.NE.KI ri-bi-tim
 
@@ -409,7 +431,7 @@ Prologue 19 / 22
 
 mu-še-bi ki-na-tim 
 mu-su-še-ir bam-mi 
-mu-te-ir lamassi-šu da-mi-iḳ-tim a-na alu.A.USAR.KI 
+mu-te-ir lamassi šu da-mi-iḳ-tim a-na alu.A.USAR.KI 
 mu-še-ib-bi na-bi-ḫi
 
 the one who demonstrates justice, 
@@ -425,7 +447,7 @@ Prologue 20 / 22
 𒊬 𒊭 𒄿𒈾 𒉌𒉡𒀀𒆠 𒄿𒈾 𒂊?? 𒌑𒋗𒁉𒌑 𒈨𒂊 𒀭𒈹 𒈾𒄴𒁺𒌝 𒈬𒍑𒋼𒈪𒄣 𒀀𒈾 𒀭 𒃲𒃲
 
 
-šarrum ša i-na Ni-nu-a.KI i-na E.MIŠ.MIŠ u-šu-bi-u me-e ilu.Nanâ na-'-du-um 
+šarrum ša i-na Ni-nu-a.KI i-na E.MIŠ.MIŠ u šu-bi-u me-e ilu.Nanâ na-'-du-um 
 mu-uš-te-mi-ḳum a-na AN gal-gal
 
 the king who in Nineveh and in E-mesmes made famous the rites of Ishtar ;
@@ -466,7 +488,7 @@ liplippim ša Sumula'il aplum dannum ša Sîn-muballiṭ zērum dārium ša šar
 Prologue 22 / 22
 𒄿𒉡𒈠 𒀭𒀫𒌓 𒀀𒈾 𒋗𒋼𒋗𒌨 𒉌𒅆 𒌦 𒌑𒋛𒅎 𒋗𒄷𒍥𒅎 𒌑𒉿𒂊𒊏𒀭𒉌 𒆠𒀉𒌓 𒌑 𒈪𒊭𒊏𒄠 𒄿𒈾 𒅗 𒈠𒁴 𒀸𒆪𒌦 𒅆𒅕 𒉌𒅆 𒁍𒋾𒅁 𒄿𒉡𒈪 𒋗
 
-i-nu-ma ilu.Marduk a-na šu-te-šu-ur ni-ši mâtim u-si-im šu-ḫu-zi-im 
+i-nu-ma ilu.Marduk a-na šu-te šu-ur ni-ši mâtim u-si-im šu-ḫu-zi-im 
 u-we-e-ra-an-ni ki-it-tam u mi-ša-ra-am i-na pî ma-tim aš-ku-un 
 ši-ir ni-ši bu-ṭi-ib 
 i-nu-mi šu

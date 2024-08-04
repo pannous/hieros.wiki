@@ -13,3 +13,5 @@
 𒇽 𒉽𒎌 𒅀 LÚ.KÚRᵗMEŠ-ia  "my enemies"  
 
 𓅜 𓐍 𓅂 | a remote people | Achaeans √Kurd …
+
+𓆼 𓄿 𓃭 𓏤 𓌙 𓈉 𓀀 | Syrians | #Kharu™ Kurd <> chariot warrior

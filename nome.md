@@ -12,7 +12,7 @@ NL3	[[𓈢]]	third, 𓆄 𓅃 feather-horus, God Hathor <> 󳲆 󳲇 󳲈 󳲉 �
 NL4	[[𓈣]]	fourth, 󴝜 𓇔 Nit Resu "southern-net/shield", Isis @ south 𓇔 𓈣 󴞮 󴞯 󴞰 󴝕 󴝖 󴝗 󴝘 󴝙 󴝚 󴝛 Goddess Isis
 NL5	[[𓈤]]	fifth   󴝜 𓇇 󴝝 󴝞 󴝟  𓈤/𓈥, capital 𓊃𓅭𓄿𓅱𓊖 Sau/ Zau (Sais),  Goddess Neith 𓋌𓋋 @ north 𓇇 𓈤 𓎕 𓏏
 NL6	[[𓈥]]	sixth   ^^ variant, numbering shifted by 1 from here on
-NL7	[[𓈦]]	seventh, nome SIX, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱𓏏𓊖 #ḫꜣswwt (Xois) Ξόης Ξόις سخا Sakha •ksont Bouto 𓃒 
+NL7	[[𓈦]]	seventh, nome SIX, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱𓏏𓊖 #ḫꜣswwt (Xois) Ξόης Ξόις سخا Sakha •ksont Bouto 𓈋 𓃒 𓈦 ≈ dual.taur ≈ Delta
 NL8	[[𓈧]]	eighth, 𓈧 󴏑󴞁󴞂󴞃󴞄󴞅󴞆󴞀󴝿𓋀 capital 𓂧 𓏇𓇌𓊖𓏌𓅃𓏤 ᵈHermopolis Parva, Metelis
 NL8b[[𓈨]]  			  𓈨 󴏑𓋁   𓉐𓏤𓏏𓍃𓅓𓏏𓊖 Tell al-Maskhuta, God Atum @ ἀνατολή
 NL9	[[𓈩]]	ninth, 󳙢󳌟󳌠 ‘Andjeti [[andro]] 𓉐𓏤𓊨𓁹𓎟𓊽𓂧𓅱𓊖 Djed/ Djedu [Iti] Busiris, Abu Sir Bara, God Osiris

@@ -25,6 +25,103 @@ AEGEAN :
 
 Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ Ⅵ Ⅶ Ⅷ Ⅸ Ⅹ Ⅺ Ⅻ Ⅼ  
 
+
+𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>  
+𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  
+𒌋𒌋𒌋 many moons month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
+![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
+
+𓀀 man 𒌝 𒊩  
+𓀀 𓀀 men man@Pers me,my,mein,mine  
+𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
+
+
+☽ proTo  
+☽☽   two  
+☽☽☽  three  
+
+𒌋 ten  
+𒎙 twenty  
+𒌍 thirty  
+
+[[𒁹]] dash  𒀸 aš ⇔ [[dagger]]  
+
+𒀹 ASH ZIDA TENU  
+𒀺 ASH KABA TENU  
+𒍻 GE22  
+𒀼  
+𒍦   [[gunu]]  
+𒍧  
+𒍭  
+𒀽  
+
+𒁹 ≠ 𒑰 ≠ 𒐕  𒇺 𒎕 𒋙  
+
+𒑰   𒈫   𒐈  𒐉  𒐊   𒐋   𒐌   𒐍   𒐎  
+𒐕   𒐖  𒐗  𒐘  𒐙   𒐚   𒐛  𒐜   𒐝  
+
+𒁹  𒑖  𒑉  𒑗  𒍝  𒍞  𒇹 𒎕 PIR  
+
+𒀸 𒋰 𒐺 𒐻 𒐼 𒐽 𒇹 𒎗 𒐾   𒐿  𒑀   𒑁   𒑂   𒑃   𒑄   𒑅   𒑆   𒑇  𒑧   𒑨  
+
+𒀸 𒋰 𒀼 𒀾 𒑓 𒆦 𒍩 𒋗 
+
+𒑏 𒑐 𒑑 𒑓 𒑒 𒑔 
+𒑏 1:BÁN "one seah" išteat sât 
+𒑐 2:BÁN "two seahs" šittā sât 
+𒑑 3:BÁN
+𒀼𒀸 4:ḲA "four sa" 4 sūt  
+𒑔 5:ḲA 𒋡 5 sūt "five measures"
+
+𒀸  𒐀   𒐁  𒐂   𒐃  𒐄  𒐅  𒐆   𒐇  
+
+𒀹  𒑊  𒑋  𒑌  𒑍  𒑎  
+𒀹  𒑲  𒑳  ≠  𒑈 𒑴 𒑿  
+
+𒌋 𒎙 𒌍 𒐏   𒐐   𒐑   𒐒   𒐓   𒐔 𒉿  
+𒌋 𒑱  𒌍 𒑩   𒑪   𒑫   𒑬   𒑭   𒑮   𒑯  
+
+𒑏 𒑐 𒑑 𒑓 𒑕 𒑒 𒑔  
+
+𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒎗 𒃻 𒋩 𒉻 𒎕 𒀸𒃻 𒃻 𒊸 𒊺 𒉻 𒍩  
+
+𒊹 ŠAR₂ 3600 𓎟 “all”  
+
+𒄭  𒐣   𒐤   𒐥   𒐦   𒐧   𒐨   𒐩   𒐪   𒐫   ŠAR₂ 3600*x  
+
+𒐬   𒐭   𒐮   𒐯   𒐰   𒐱   (šaru  36,000)  
+
+𒀸 1 aš 𒍗 uš ≠ 𒁁 𒑘  𒑙  𒁇  
+
+𒀸 1 aš erst eins  
+
+𒀸 1 ina ≈ one (of)  
+
+𒈦 ½ meso "half"
+
+𒄬 ½ half 𒄭 hi 𒄮 𔓷 𓇷 𓇸  
+
+𒑠 ¼ 𒑢 ¼  𒑡 ⅙ 𒑟 ⅛ aš 𒀸? 𒑣 ¼ GUR  𒑤 ½ GUR 𒄧   GURUN  𒍴 DAG  
+
+𒑚 ⅓  šalšat 1/3 𒊭𒇻𒍑𒌓 ša-lu-uš-tam šaluštam
+𒑛  ⅔ 
+𒑜 ⅚  
+
+𒋙	⅙ 𒑝 ⅓  𒑞 ⅔  
+
+𒋙	šuš sixth ⅙  ⇔  
+
+𒐞 GESHU 600 𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10  
+
+𒐞  𒐟 𒐠 𒐡 𒐢 … 3000  
+
+𒌋 mono [[𒌋𒌋]] man min 𒌋𒌋𒌋 moons 𒌗 months [[𒈨𒌍]] meš [[𒎌]] mu.an.na Monat 𒈬𒀭𒈾 #sanat 🌕/🌞 [[year]]  
+
+𒌋  𒐴   𒐵   𒐶   𒐷   𒐸   𒐹   BURU  @ 𒌚 𒌗 ?  
+
+𒆪 𒌆 𒉇 𒑥 𒍵 𒋗 𒂠 𒅖  
+
+
 𒉌 𒄿 𒁀 ni-i-ba  nība <  
 𒉌 𒄿 𒁀 ni-iᵐ-ba number > număra  
 
@@ -593,100 +690,6 @@ The Sumerian abacus appeared between 2700–2300 BC. It held a table of successi
 Greek historian Herodotus mentioned the abacus in Ancient Egypt. He wrote that the Egyptians manipulated the pebbles from right to left, opposite in direction to the Greek left-to-right method. Archaeologists have found ancient disks of various sizes that are thought to have been used as counters. However, wall depictions of this instrument are yet to be discovered.[15]  
 
 
-𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>  
-𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  
-𒌋𒌋𒌋 many moons month 𒍨 𒌍 [[☾☾☾]] [[𒈨𒌍]] mes Mehrzahl [[menge]] [[men]] 𓏠 𓈖  
-![](https://user-images.githubusercontent.com/516118/153754824-00b877f6-205a-4605-b0de-5e29ae23fc02.png)  
-
-𓀀 man 𒌝 𒊩  
-𓀀 𓀀 men man@Pers me,my,mein,mine  
-𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
-
-
-☽ proTo  
-☽☽   two  
-☽☽☽  three  
-
-𒌋 ten  
-𒎙 twenty  
-𒌍 thirty  
-
-[[𒁹]] dash  𒀸 aš ⇔ [[dagger]]  
-
-𒀹 ASH ZIDA TENU  
-𒀺 ASH KABA TENU  
-𒍻 GE22  
-𒀼  
-𒍦   [[gunu]]  
-𒍧  
-𒍭  
-𒀽  
-
-𒁹 ≠ 𒑰 ≠ 𒐕  𒇺 𒎕 𒋙  
-
-𒑰   𒈫   𒐈  𒐉  𒐊   𒐋   𒐌   𒐍   𒐎  
-𒐕   𒐖  𒐗  𒐘  𒐙   𒐚   𒐛  𒐜   𒐝  
-
-𒁹  𒑖  𒑉  𒑗  𒍝  𒍞  𒇹 𒎕 PIR  
-
-𒀸 𒋰 𒐺 𒐻 𒐼 𒐽 𒇹 𒎗 𒐾   𒐿  𒑀   𒑁   𒑂   𒑃   𒑄   𒑅   𒑆   𒑇  𒑧   𒑨  
-
-𒀸 𒋰 𒀼 𒀾 𒑓 𒆦 𒍩 𒋗 
-
-𒑏 𒑐 𒑑 𒑓 𒑒 𒑔 
-𒑏 1:BÁN "one seah" išteat sât 
-𒑐 2:BÁN "two seahs" šittā sât 
-𒑑 3:BÁN
-𒀼𒀸 4:ḲA "four sa" 4 sūt  
-𒑔 5:ḲA 𒋡 5 sūt "five measures"
-
-𒀸  𒐀   𒐁  𒐂   𒐃  𒐄  𒐅  𒐆   𒐇  
-
-𒀹  𒑊  𒑋  𒑌  𒑍  𒑎  
-𒀹  𒑲  𒑳  ≠  𒑈 𒑴 𒑿  
-
-𒌋 𒎙 𒌍 𒐏   𒐐   𒐑   𒐒   𒐓   𒐔 𒉿  
-𒌋 𒑱  𒌍 𒑩   𒑪   𒑫   𒑬   𒑭   𒑮   𒑯  
-
-𒑏 𒑐 𒑑 𒑓 𒑕 𒑒 𒑔  
-
-𓇑 𓇓 𓇔 𒐼 𒀸𒐼 𒎗 𒃻 𒋩 𒉻 𒎕 𒀸𒃻 𒃻 𒊸 𒊺 𒉻 𒍩  
-
-𒊹 ŠAR₂ 3600 𓎟 “all”  
-
-𒄭  𒐣   𒐤   𒐥   𒐦   𒐧   𒐨   𒐩   𒐪   𒐫   ŠAR₂ 3600*x  
-
-𒐬   𒐭   𒐮   𒐯   𒐰   𒐱   (šaru  36,000)  
-
-𒀸 1 aš 𒍗 uš ≠ 𒁁 𒑘  𒑙  𒁇  
-
-𒀸 1 aš erst eins  
-
-𒀸 1 ina ≈ one (of)  
-
-𒈦 ½ meso "half"
-
-𒄬 ½ half 𒄭 hi 𒄮 𔓷 𓇷 𓇸  
-
-𒑠 ¼ 𒑢 ¼  𒑡 ⅙ 𒑟 ⅛ aš 𒀸? 𒑣 ¼ GUR  𒑤 ½ GUR 𒄧   GURUN  𒍴 DAG  
-
-𒑚 ⅓  šalšat 1/3 𒊭𒇻𒍑𒌓 ša-lu-uš-tam šaluštam
-𒑛  ⅔ 
-𒑜 ⅚  
-
-𒋙	⅙ 𒑝 ⅓  𒑞 ⅔  
-
-𒋙	šuš sixth ⅙  ⇔  
-
-𒐞 GESHU 600 𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10  
-
-𒐞  𒐟 𒐠 𒐡 𒐢 … 3000  
-
-𒌋 mono [[𒌋𒌋]] man min 𒌋𒌋𒌋 moons 𒌗 months [[𒈨𒌍]] meš [[𒎌]] mu.an.na Monat 𒈬𒀭𒈾 #sanat 🌕/🌞 [[year]]  
-
-𒌋  𒐴   𒐵   𒐶   𒐷   𒐸   𒐹   BURU  @ 𒌚 𒌗 ?  
-
-𒆪 𒌆 𒉇 𒑥 𒍵 𒋗 𒂠 𒅖  
 
 
 ⅟ ½ ⅓ ⅔ ¼ ¾ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅐ ⅛ ⅜ ⅝ ⅞ half bruch brüche fractions rationals 1/ 1/2 1/3 2/3 3/4  

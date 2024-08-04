@@ -1,6 +1,8 @@
 # right derecia [𓂞](𓂞) dar ذِرَاع ḏirāʿ dharm [[𒆕]] DU do!
 [[arm]]  
 
+[[Amen]]
+
 ⲣⲉϥϭⲓ- right-  
 ⲣⲉϥϭ- rider  
 ⲣⲉϥϫⲉ- Rede  
@@ -17,9 +19,12 @@
 𓐣 𓂝 𓏛 𓂋 𓇋 𓇋 𓏏 𓏛 | judge | ⇔ do-right, [[writ]]  
 
 # ambivalent [[right]] diRections!
+
+
 𓇔 𓂋𓇓 R·SU #rsw ⲣⲏⲥ [[raš]] 𓁶 𓏤 𓇔 | the South | [[𓁶]] vs [[rück]]  vs [[front]]  𓏅 𓈖 𓏏 𓈅 𓏤 "south" direction!  
 RE- [[𒊑]] REᵏ [[rück]] prefix  
 
+𓇋 𓏠 𓈖 Yemen (south = right looking east )
 
 # main
 𓂠 𓂟 manu, la main 󲇨 󲃪 󲃫 󲀎 󲎙 󲀍 󲀛 𐀖 mi 𓂝  

@@ -39,3 +39,10 @@ Baias Box "stall"
 
 𒋗𒁀𒀜 šu-ba-at Stube™ √kur√beith
 𒋗𒁀𒀜 residence
+
+
+𓋹 𓇾 𓇾 𓏭 "Sankterrae" Holy Earth of the Living @ [[Memphis]]
+
+𓋹 𓇾 𓇾 𓏭 Ꜥnḫ•biter doubling 
+
+𓇋 𓆛 𓈖 𓃀 𓊅 𓌉 𓏏 𓊖 ı͗nbwḥḏ ≈ Ꜥnḫ•biter new phonetic rendering + [[PSM]] 𒀭 Beith 

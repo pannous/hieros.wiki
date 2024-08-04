@@ -26,6 +26,12 @@ Bengali: আলো (bn) (alo)
 # na.aura [[𓇑]]𓇳
 [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr : light 1/noir  
 
+𒉡𒊒 	nu-ru
+𒉡𒊒 	light , shine
+
+𒉡𒉿𒊑𒅎 nu-wu-ri-im 
+𒉡𒉿𒊑𒅎 illuminating
+
 𒈬𒈾𒉿𒅕 mu-na-wi-ir √light [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr
 𒈬𒈾𒉿𒅕 brighten
 

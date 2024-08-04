@@ -117,3 +117,13 @@ guerre < courir •𓐍𓂻 < [[circle]]
 
 𒂵𒁀𒀠 gaʳba-al qabal
 𒂵𒁀𒀠 Kabale, cabal, strife
+
+𓆼 𓄿 𓃭 𓏤 𓌙 𓈉 𓀀 | Syrians | #Kharu Kurd <> chariot warrior
+
+𓀍 warrior
+
+
+𓎡 𓆑 | (locality) Crete ? | <> guerre :
+𓎡 𓆑 𓂝 𓅱 | ᵏwarrior | 𓆑 ϥvr / 𓂝 ar / 𓅱 wr !
+𓎡 𓆑 𓂝 𓅱 | warrior | Kapthar ⇔ Kämpfer ++
+𓎡 𓆑 𓂝 𓁹 | warrior | kephayn ⇔ captain ++ 𓆑 phyton ok

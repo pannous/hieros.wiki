@@ -6,6 +6,7 @@
 𒉆 •ha ה in 			𒉆𒊑𒊑 horror هَوْل hawl
 𒉆 NAM- … -ness -ing -ung ϫⲓⲛ  
 
+
 [[𒉏]] NIM	NEM @ Elam
 
 𒉆 nam ≈ 𓏠 Gamen in 𒉆𒊏𒍢 G'ra-zi ground
