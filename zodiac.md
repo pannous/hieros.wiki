@@ -12,7 +12,34 @@
 
 𓏏 𓂋 𓇋 𓆶 𓇳 tropoi / horoi (periods of three months) according to Manetho <> tropic zodiac
 
-Greco-Roman iconographic forms as their familiar counterparts (e.g. the Ram, Taurus, Scorpio, and Capricorn)  
+Only in Dendera
+Greco-Roman iconographic forms as their familiar counterparts 
+
+
+Egyptian |  Dendera | Western Astrological Signs 
+Osiris 	| Lamb & 2 shepards! | Aries 
+Amun-Ra | Bull |	Taurus
+Seth 	| Twins | Gemini (including gallus rooster)
+Bastet | Crab |	Cancer
+Anubis | Lion |	Leo (on snake/sledge)
+Thoth | Plow-man 	| Virgo (Lady with Mirror + Anubis?)
+Geb 	| Scales | Libra | (Lion 2)
+Mut 	| Scorpion | Scorpio
+Hapi | Archer!	| Sagittarius
+Horus |	Capricorn! | Capricorn
+Sekhmet |	Aquarius | Aquarius
+Isis 	| 2 Fish 𓊪 𒇥 | Pisces  -> 2 Fisher @ Aries
+
+Starting 1 o'clock, clockwise
+
+Many Egyptian Gods in inner ring
+Some Egyptian Gods in between, especially around Aquarius / Pisces and Leo 
+Many Egyptian Gods in outer ring
+
+Confusion between 2*Taurus and Lamb & Aries ?
+
+Plejaden im Sternbild Stier fehlen?
+
 Ursa Minor depicted as a [[jackal]]  
 Aquarius is represented as the flood god Hapy  
 𓐑 𓊪 𓇋 𓇋 𓀭 Hapy (one of the four sons of Horus)  
@@ -38,6 +65,7 @@ Aquarius 		♒ 	𒀯𒄖𒆷 mul.gu-la "Great One" 𒄖 ᴬGUʳᵃ Aquarius ᴬG
 Pisces 			♓ 	𒀯𒉆𒄷𒈤  mul.sim-mušen.MAḪᴬ "Great Swallowˢ" Dove Tails
 
 Noteable differentiations:
-♈ hired shepards ≈ 1/𓃙 •Zigeuner
+♈ hired shepards ≈ 1/𓃙 •Zigeuner <>  𒂠 𓃝 Khmun Amun
 ♍ Virgin ≈ 1/Furrow   chaste ≈ 1/𓌹 
 ♓ ≈ 𓆛𓆜 ≈ 1/𓅨𓅩
+
