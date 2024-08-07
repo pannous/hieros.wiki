@@ -50,3 +50,31 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 𐘥 #KE <> 𒄩𒀸𒋼𒅕𒍝 kusterza / ḫasterza > ἀστήρ astḗr > ⵉⵜⵔⵉ itri "star" 
 
 
+# Star List
+# planets
+𒀭 Mars
+𒀭𒈹 Ištar Venus  _𒁁 DELE.BAT <> γ Virginis
+𒀭𒀝 Nabu ܢܵܒ݂ܘܿ m nawo Mercury
+𒄞𒌓 GU₄.UD Mercury <> 𒀫𒌓 AMAR•KUR <> 
+𒄞𒌓 GU₄.UTU•RAD عُطَارِد ʕuṭārid Mercury
+𒋼𒌓 TE.BABBAR Jupiter
+𒌉𒁹 Saturn 𒌉 ≈ ZA²TUR #GENNA [[Gene]] 
+
+𒋼𒋼 TE.TEʳ η Tauri	𓃾 𓄀
+𒀳 ABSIN 𒆠𒀸𒀸 Virgo <> Virginis ⲑⲟⲩⲙⲉ thoume
+𒄖 ᴬGU Aquarius zodiac
+
+
+𒋼𒆳𒃻𒄙𒉡𒉡 	 	MUL₂-KUR-ša₂-DUR-nu-nu	η Piscium
+𒋛𒃻𒈧 				 	SI-ša₂-MAŠ₂ 						β Capricorni
+𒋩𒇀𒃻𒍇 				ŠUR-GIGIR-ša₂-ULU₃  		ζ Tauri
+𒋩𒇀𒃻𒋛 				ŠUR-GIGIR-ša₂-SI 				β Tauri
+_𒃻𒅆𒀳 				DELE-ša₂-IGI-ABSIN 			γ Virginis <> Venus
+𒄊𒄱𒃻𒌨𒀀 			GIR₃-ar₂-ša₂-UR.A 			β Virginis <> "Lion's Foot"
+𒊕𒌨𒀀  				SAG-UR.A 								ε Leonis "Lion's Head"
+𒋼𒆳𒃻𒅗𒋻𒈭𒉺		MUL₂-KUR-ša₂-KIR₄-šil-taḫ-PA  ϑ Ophiuchi
+𒈗 / 𒆳   α Leonis ?
+𒈦𒈦𒄱 β Geminorum
+𒂟𒃻𒍇 RIN₂-ša₂-ULU₃ α Librae
+
+𒋛𒀀𒀭𒍝 DIR AN ZA clouds were in the sky

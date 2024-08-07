@@ -97,7 +97,7 @@ AEGEAN :
 
 𒀸 1 ina ≈ one (of)  
 
-𒈦 ½ meso "half"
+𒈦 ½ meso "half" 1/2
 
 𒄬 ½ half 𒄭 hi 𒄮 𔓷 𓇷 𓇸  
 

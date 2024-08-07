@@ -1,5 +1,7 @@
 # 𒀭𒌍 sin
 
+𒉆 SÍN sin 𒌍 «Sîn» [[Moon]]
+
 𒋛𒉆 si-nam ṣēnam
 𒋛𒉆 sin, wickedness
 

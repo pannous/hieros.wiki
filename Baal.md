@@ -3,6 +3,8 @@
 𓉞 Hathor <> Bat <> 𓉔 Balat B‘LT 
 "The Semites writing these [[Alphabet]] texts (on a sphinx) appear to equate Hathor with their goddess, Ba‘alat."
 
+𒀭𒂗 𒌑 𒀭𒃽𒐊 Bēl and Bēltija
+
 𒁁𒈝 BE.LUM Baal 𓎟 ᵇALL bowl 𓎟 ᵏALL [[𒆰]]𒆳  
 
 [[𒂗]] ⋍ 𒉺𒋼𒋛𒃻 Patesi ≈ [[puzur]] > pa'ria > [[𒂗]] Baal  

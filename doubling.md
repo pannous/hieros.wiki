@@ -162,3 +162,7 @@ using full [[𓂋]] χοῖροn ⋍ corn
 
 𓋴 𓃀 𓍿 𓄑 𓀁 | laugh | ge-baku 𒀀𒅆 bu₄igi 𒁀𒆪𒌋 ba-ku-u bakū كَى bakā בָּכָה bɔḵɔ́ 
 𓋴 𓃀 𓍿 𓄑 𓀁 | laugh | 𒅆𒀀𒅆𒀀 ši.bu₄igi.a #šubakū (to cause to laugh)
+
+
+𒅁𒋼𒋼 ip-te-te
+𒅁𒋼𒋼 open (ed) <> 𒋼𒋼 Tauri ≈ Tür / Tor / door

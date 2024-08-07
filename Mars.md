@@ -1,3 +1,5 @@
+𒀭 Mars in https://build-oracc.museum.upenn.edu/adsd/adart1/X103321/html
+
 𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠 MUL.MAN.MA "strange star" ⇔ [[Man]]  
 ≠  
 𒀭☿ 𒀭𒀝 Mercury [[Nabu]]  

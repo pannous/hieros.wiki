@@ -41,8 +41,8 @@
 𒅁𒋼𒈠 	ip-te-ma  
 𒅁𒋼𒈠 	open(ed), release(d)  
 
-𒅁𒋼𒋼 ip-te-te  
-𒅁𒋼𒋼 open (ed)  
+𒅁𒋼𒋼 ip-te-te
+𒅁𒋼𒋼 open (ed) <> 𒋼𒋼 Tauri ≈ Tür / Tor / door 𒄩𒀠𒋼𒋼 doorpost
 
 𒅅𒋺 gal… খোলা khüla  खुल्ला khullā کھلا khulā ꠈꠥꠟꠣ kúla "open"  
 𒅅𒋺 gal… ачылгъан açılğan ≈ 开着 kāizhe  𒅅𒋺  gal.tak ⇔ ἀνοικτός an¬oiktós  

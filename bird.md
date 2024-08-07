@@ -5,7 +5,7 @@
 𒉆 𒉅 ≈ 𒄷𒎕 🦗 bir₅ bur₅ 𒎕 PIR₂ praying mantis ⇔ bird  
 𒊻 bazbazₓ bazbaz 	𒊺𒄷𒄷 ba-ba-za #paspasu bibad.mušen 𒊺𒄷𒌉𒄷  	"a bird"  
 
-π.eradi "bird" @ Hurrian <> 𓄿 h₃érō herald
+π.eradi "bird" @ Hurrian <> 𓄿 h₃érō herald Bote
 
 𒄷 bu₃  pag baḫ pájaro पखेरू pakherū पक्षी pakṣī bird papagei pagal > vogel [[𒃲]] [𓅨](𓅨)[𓅪](𓅪)  
 𒄷 bu3! pag baḫ पंछी pañchī  परन्दा parandā "bird"

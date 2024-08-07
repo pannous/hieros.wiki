@@ -4,12 +4,13 @@
 
 # Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]] 󲁢 󲁣 [[𐘄]] TO 𐀵 toʳ
 
+𒋼 ≈ 𓃾 𓄀 in 𒋼𒋼 η Tauri …
+
 Taur ⇔ 𓂧 𓂋 𓄛 𓄜 𓄝 Tier 𒋾 TIʳ 𐠯 ti ≈ 󲀕 󲀖 󲀗 tîr 𓌕  
 
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr < capri:cattle  
 
 [[𒋫]] [[𒀫]] ZUR < Taur 𓃒 𒆳𒀫𒊑  KUR.ṣur-ri Tyre ⇔ Stier  
-
 
 Taurᵘˢ ≈ Saurᵘˢ 𓂧 𓂋 𓄛 [[𓆈]] “Beast”  ⇔ bos 𓃾 [[Tier]] 
 
@@ -185,3 +186,5 @@ alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]
 𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 tail @ [[taur]]
 𜦾 𜧟 ≈ opposing 𜧢 𓃾 𓃒 in bull fight image but 𜛺 ≈ 𜛾 ≈ 𜦮 ≠ 𜗹  8 legs :(
 𜦾 ≈ α ≈ 𒁍 ≈ 𒀫 aˡbūru 𒀠𒁍 al-puʳ first [[proto]] character ᚠ Fehu ≈ Vieh
+
+𒋩𒇀𒃻𒍇 ŠUR-GIGIR-ša₂-ULU₃  𒋩 ŠUR ≈ ša₂uru17 ≈ ζ Tauri

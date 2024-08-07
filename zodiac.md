@@ -1,4 +1,7 @@
-# zodiac
+# 𒀯 zodiac
+
+𒀭𒀯 AN.MUL animal in zodiac 𒋼𒋼 Tauri ( 𒋼 TE ≈ 𓃾 𓄀 )
+
 [Dendera_zodiac](https://en.wikipedia.org/wiki/Dendera_zodiac)  
 [dendera ceiling](https://josemariabarrera.com/dendera/)
 ![](https://i.pinimg.com/originals/b9/24/53/b92453c6c7eb044dd2e57e435cbc977c.jpg)  

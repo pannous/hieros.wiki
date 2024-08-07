@@ -2,6 +2,8 @@ see [con](CON) [and](and) [add](add) creation genesis root and [PIE](PIE) for ge
 
 Gene > Sein 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺 gin "Sein"  
 
+𒌉 ≈ ZA²TUR in 𒌉𒁹 Saturn #GENNA Gene
+
 𒍢 ZE zoon ≈ [[gene]]  
 
 𒃶 KÁM GAN	gene 𓃹 [[sein]] sei! hé "he be; be he; be it"

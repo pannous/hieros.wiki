@@ -117,3 +117,7 @@ there is nothing to worry about, (everything) is well.
 
 𒀀𒈾 𒅀𒅆𒅎 𒋗𒌌𒈬𒌝 [ana yâšim šulmum] ― a-na ia-ši-im šu-ul-mu-um ― I am well.
 𒀀𒈾 𒅗𒅆𒅎 𒇻 𒋗𒌌𒈬𒌝 [ana kâšim lū šulmum] ― a-na ka-ši-im lu šu-ul-mu-um ― May you be well!
+
+
+𒇺𒅆 liš-lim l'salam
+𒇺𒅆 may it be well

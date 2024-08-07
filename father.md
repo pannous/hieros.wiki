@@ -49,7 +49,13 @@ distinguished aita from Väter.
 𒋫𒀀𒋾𒅖		/tātis/ dad, father	@ Luwian  
 
 
-# [[𓅷]] der Puter π [[𓅂]]  
+# Father Sun?
+# [[Jupiter]]
+𓃀 𓈖 𓅣 Phoenike 𜎯𜐪𜏌𜏵 Pinikir ≈ Νίκη Níkē "Jupiter"
+𓅃 𓇋 𓏏 𓏌 𓅱 𓏜  Φᾰέθων Phaéthōn White Star (Jupiter)  𒉿𒋢  wa-su weiss
+𒋼𒌓 MUL₂.BABBAR Jupiter 𒌓 BABBAR BIR₂ PER PAR pêre papa father
+
+# [[𓅷]] der Puter π [[𓅂]]
 
 𒀜 𒁕 𒀸 [v]ad-da-aš father ἄττα (átta), Gothic 𐌰𐍄𐍄𐌰  
 𒀜𒁕𒍪 [v]ad-da-zu father petrus 𐌰𐍄𐍄𐌰 Peterson  
@@ -69,10 +75,6 @@ I am your father.
 
 
 [[beat]]er= [[father]] պատերազմ  pɑtɛɾɑzm [[bat]]tle (of fathers/brothers)  
-
-enemy  
-
-fat  
 
 𒂍𒀜𒁕	e₂ad-da	patrimony	patrimony	e'addak	(ge)vatter(schaft) … <<	#bīt abīšu  
 

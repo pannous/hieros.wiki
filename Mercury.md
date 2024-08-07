@@ -11,13 +11,17 @@
 
 𒀭♀  
 ≠  
-𒀭☿ 𒀭𒀝 Mercury 𒂗𒆠 [[Nabu]]ry  
+𒀭☿ 𒀭𒀝 Mercury 𒂗𒆠 [[Nabu]]en.KIR 
 ≠  
 𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars  
 
-𒀭𒀝 Nabu (a god)  
+𒀭𒀝 Nabu (a god) ܢܵܒ݂ܘܿ m nawo "Mercury"
 𒈾𒀊𒅕 napir "god" in [[Elamite]]  
 𒈾𒉈𒅁  
+
+𒄞𒌓 GU₄.UD Mercury <> 𒀫𒌓 AMAR•KUR Mercury
+𒄞𒌓 GU₄.UTU•RAD عُطَارِد ʕuṭārid Mercury
+
 
 Mercury @ [[Mehrgarh]]  
 

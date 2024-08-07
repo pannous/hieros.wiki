@@ -1,6 +1,6 @@
 sub = 1/super "under" sous-par
 
-𒉺𒅁 sab
+𒉺𒅁 sab 𒋝	SIG "below" vs 
 
 𒊭𒀊𒇷𒅖 ša-ap-li-iš šapliš √sub
 𒊭𒀊𒇷𒅖 under(neath)  ( vs 𒂊𒇷𒅖 eliš )

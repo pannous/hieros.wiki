@@ -1,5 +1,7 @@
 [test](test)  
 
+https://build-oracc.museum.upenn.edu/projectlist.html
+
 The original scheme of syllables might be replaced or enhanced with a rich repertoire of sounds, similar to Caucasian languages ց cʿ. Over several millenia there must have been enormous creolic pressure to simplify the system phonetically. On the other hand, conflicting languages and merging consonant clusters might result in exotic sounds.  
 
 ≈ 2800 BC The sign inventory was reduced from some 1,500 signs to some 600 signs, and writing became increasingly phonological. [[Determinant]] signs were re-introduced to avoid ambiguity. Use of the linear style as late as circa 2000 BC

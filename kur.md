@@ -445,4 +445,4 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 
 Қиыр Шығыс Qiyr Şyğys Far East  
 
-𐎠𐎣𐎢𐎳𐎨𐎡𐎹𐎠 (a-k-uʳ-f-c-i-y-a /Ākuʳfačiyā/) Akaufačiya 𒀀𒆪𒉿𒄿𒅖 a-ku-pi-i-iš Akupīš "Mountaineers"
+𐎠𐎣 𐎢 𐎳𐎨𐎡𐎹𐎠 (a-k-uʳ-f-c-i-y-a /Ākuʳfačiyā/) Akaufačiya 𒀀𒆪𒉿𒄿𒅖 a-ku-pi-i-iš Akupīš "Mountaineers"

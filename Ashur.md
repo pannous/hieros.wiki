@@ -19,6 +19,8 @@ Subaria Assurinum
 
 𓋴 𓂋 𓀔 𓀀 𒍢𒄭𒅕𒈠 ṣe-ḫe-er-[m]a ṣeḫerma "•green" "young"
 
+𐎠𐎰𐎢𐎼𐎠 a-θ-u-r-a /aθurā/ Assyria
+
 𒀀𒄯𒊒     a-ᵍḪAR-RU ≈ Ašur
 𒀀𒄯𒊒     toponym for Syria and the West, younger child 
 
