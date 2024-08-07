@@ -5,6 +5,9 @@ TIMES: '𓊗' * × 1.stern 2.ter 3.rd 4th 5t
 𓏏 𓂋 𓇋 𓆵 𓇳 | tropoi | horoi 1/3 year according to Manetho
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | timer timen زمان zamān زمان ziman 𓊃 𓊗
 
+𓇋 𓏏 𓂋 𓇳 iteration 𒌗 𒂡 𒋛 𒀀 iti.ḫir.si.a time season
+
+
 ⵉⵜⵔⵉ itri "star" < ἀστήρ astḗr
 
 𓊗 [[𒌓]] [[𓇽]] ⇔ [[dura]][[tion]]  

@@ -4,7 +4,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 
 𓐍 𓋴 𓋞  χρῡσός khrūsós “gold” chryso christ:shine  
 
-𓈎 𓅱 𓂋 𓂡 "gold miner" 
+𓈎 𓅱 𓂋 𓂡 "gold miner" @ quarry [[𒆳]]
 
 𓋞 𓋟 𓋠 𓋡 𓋢 𓋣  
 
@@ -20,7 +20,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 
 𓐍 𓋴 𓋞  ḫurāṣum 𒄷𒊏𒍮 ḫu-ra-ṣu  𒄷𒊏𒍣𒅎 ḫu-ra-ṣi₂-im (genitive) 
 
-𓐍 𓋴 𓋞  kurasig 𒆬𒄀  #hurāşu χρῡσός khrūsós
+𓐍 𓋴 𓋞  kurasig 𒆬𒄀  #hurāşu χρῡσός khrūsós <> 𒄀 GEʳ 𓇔 Gerste Grass 
 
 𓐍 𓋴 𓋞  KU₃ʳGI 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" <> [[kreis]] 𓐍 𓋴 𓋞  חָרוּץ ḥɔruṣ <> 𓅉 Horus
 
@@ -29,7 +29,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 𒄷𒊏𒋢 	ḫu-ra-su gold  
 𒄷𒊑𒍪 	ḫu-ri-zu ⇔ Quartz crystal “a stone”  
 
-[[𓋞]] Kyros [[𒆬]] [[𒄀]] KU₃.GI  hurāṣu  
+[[𓋞]] Kyros 𒆬𒄀 [[𒆬]] [[𒄀]] KU₃.GI  hurāṣu  
 
 𓈎 𓅱 𓂋 𓏤 | gold miner | 𓐍 𓋴 𓋞  χρύσεος kyrd>gold χρυ ⇔ quarry  
 

@@ -2,6 +2,9 @@
 
 Widespread PIE word  
 
+𒌓𒈿𒀀   U₄.NÁ-A 𓇷
+𒌓𒈿𒀀   new-moon, day of the disappearance of the moon 
+
 𒉈 NE new 𒉋𒀸 nēwas ⱀⱁⰲⱏ novŭ new 𐌍𐌞 nú 𐌽𐌹𐌿𐌾𐌹𐍃 𑀡𑀯𑀺𑀅 नविय náviya …  
 
 𒉋 #gibil₄ цӏияб cijabᵃˡ цӏив cʼiv cusubᵃˡ  

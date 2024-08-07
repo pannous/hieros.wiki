@@ -51,27 +51,43 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 
 
 # Star List
-# planets
+# [[planets]]
 𒀭 Mars
-𒀭𒈹 Ištar Venus  _𒁁 DELE.BAT <> γ Virginis
+𒀭𒈹 Ištar Venus
+
+𒀸𒍗 INA.uš Venus 𒀸𒁁 DELE.BAT 𒌤𒇷𒁁  DE.LE.BAT <> γ Virginis
 𒀭𒀝 Nabu ܢܵܒ݂ܘܿ m nawo Mercury
 𒄞𒌓 GU₄.UD Mercury <> 𒀫𒌓 AMAR•KUR <> 
 𒄞𒌓 GU₄.UTU•RAD عُطَارِد ʕuṭārid Mercury
 𒋼𒌓 TE.BABBAR Jupiter
+𒀭𒌓𒀠𒋻 BABBAR.AL.TAR Jupiter
 𒌉𒁹 Saturn 𒌉 ≈ ZA²TUR #GENNA [[Gene]] 
 
-𒋼𒋼 TE.TEʳ η Tauri	𓃾 𓄀
-𒀳 ABSIN 𒆠𒀸𒀸 Virgo <> Virginis ⲑⲟⲩⲙⲉ thoume
+# [[zodiac]]s see [[watch]]es
+
+𒋼𒋼 TE.TEʳ η Tauri	𓃾 𓄀 Taurus
+
+𒀳 ᶠURU "The Seed-Furrow" <> Virginis Παρθένος Parthénos π.ⲑⲟⲩⲙⲉ thoume
+𒀳 ᶠereš4 ≈ vereǧ "Virgo"  𒋼𒐀  𒄮𒐀 
+𒀳 ABSIN3 𒆠𒀸𒀸  𒀯𒀳 absinnu "Virgo" #šer'u Cassiopeia
+
+𒀸𒂟 sig₅ Ζυγόν Zugón 𓍝 "Libra" 𒂟 ζυγαριά zygariá scales  #RIN₂ erin9
+
 𒄖 ᴬGU Aquarius zodiac
+
+𒀯𒀯 as  𒀖𒀖 MULₓMULₓ(ÁB.ÁB) Pleiades
 
 
 𒋼𒆳𒃻𒄙𒉡𒉡 	 	MUL₂-KUR-ša₂-DUR-nu-nu	η Piscium
+𒋼𒄱𒃻𒊕𒂠 			MUL₂-⸢ar₂⸣-[ša₂-SAG-ḪUN 	α Arietis
 𒋛𒃻𒈧 				 	SI-ša₂-MAŠ₂ 						β Capricorni
+𒋛𒈧 					 	SI-MAŠ₂ 								β Capricorni
 𒋩𒇀𒃻𒍇 				ŠUR-GIGIR-ša₂-ULU₃  		ζ Tauri
 𒋩𒇀𒃻𒋛 				ŠUR-GIGIR-ša₂-SI 				β Tauri
-_𒃻𒅆𒀳 				DELE-ša₂-IGI-ABSIN 			γ Virginis <> Venus
+𒀸𒃻𒅆𒀳 				DELE-ša₂-IGI-ABSIN 			γ Virginis <> Venus
 𒄊𒄱𒃻𒌨𒀀 			GIR₃-ar₂-ša₂-UR.A 			β Virginis <> "Lion's Foot"
 𒊕𒌨𒀀  				SAG-UR.A 								ε Leonis "Lion's Head"
+𒋼·𒃻𒊕𒄈𒋰 		MUL₂-x-ša₂-SAG-GIR₂.TAB β/δ Scorpii
 𒋼𒆳𒃻𒅗𒋻𒈭𒉺		MUL₂-KUR-ša₂-KIR₄-šil-taḫ-PA  ϑ Ophiuchi
 𒈗 / 𒆳   α Leonis ?
 𒈦𒈦𒄱 β Geminorum

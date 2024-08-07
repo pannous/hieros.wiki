@@ -7,6 +7,10 @@
 𒀭♃ 𒀭𒂗𒆤 ᵈen-lil₂
 𒀭♃ 𒀭𒀫𒌓 AMAR-UTU AMAR-DAG Marduk
 
+𒋼𒌓 TE.BABBAR Jupiter #Dapinu
+𒀭𒌓𒀠𒋻 BABBAR.AL.TAR Jupiter
+
+
 
 # 𜐧 𜐢 𜐟 φi φa phaín "shine"
 𓃀 𓈖 𓅣 Phoenike 𜎯𜐪𜏌𜏵 Pinikir ≈ Νίκη Níkē "Jupiter"

@@ -106,7 +106,7 @@ The week days were coupled to the faces / phases of the moon [[month]]
 🌑  
 
 https://en.wikipedia.org/wiki/Babylonian_calendar  
-1. 𒌚  𒁈 		Nisānu 		  “beginning” Nisan נִיסָן  
+1. 𒌚  𒁈 		Nisānu 		  “beginning” Nisan נִיסָן  <> [[new]]
 2. 𒌚 𒄞		Āru 		  “Blossoming” Ayyār أَيَّار  Iyar אִיָּיר  
 3. 𒌚 𒋞 	Simanu 		 	Sīn - 𒂗𒍪 	Maštaba (Gemini) - 𒀯𒈦𒋰𒁀 	Sivan סִיוָן Ḥazīrān حَزِيرَان 	May/Jun  
 4. 𒌚 𒋗 		Dumuzu 		 'Month of Tammuz'Tammuz - 𒀭𒌉𒍣 	Alluttu (Cancer) - 𒀯𒀠𒇻 	Tammuz תַּמּוּז Tammūz تَمُّوز 	Jun/Jul  

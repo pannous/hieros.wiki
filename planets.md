@@ -14,8 +14,8 @@ In the religious text Nanna-Suen Hymn, cows are an allusion to the stars in the 
 "The Seven" 
 𒀭♀ 𒀭𒈹 Venus  
 𒀭☿ 𒀭𒀝 Mercury  
-𒀭♂ 𒀭𒌋𒌋 𒀭𒉽 Mars  
-𒀭♃ 𒀭𒂗𒆤 Jupiter 𒀭𒀫𒌓  
+𒀭♂ 𒀭𒌋𒌋 𒀭𒉽 𒀭 Mars  
+𒀭♃ 𒀭𒂗𒆤 Jupiter 𒀭𒀫𒌓 𒋼𒌓 TE.PER baba  
 𒀭♄ 𒀭𒀭 Saturn Φαίνων Phainon  
 𒀭𓇳 𒀭𒌓 Sun  
 𒀭𓇹 𒀭𒌗 Moon  
@@ -23,7 +23,9 @@ In the religious text Nanna-Suen Hymn, cows are an allusion to the stars in the 
 𒀭 Aštar and Ištar venerated morning and evening star  𒀉𒌋𒆤 
 
 # ♀ [[Venus]] universal cult
+𒀸𒍗 INA.uš Venus 𒀸𒁁 DELE.BAT 𒌤𒇷𒁁  DE.LE.BAT <> γ Virginis
 𓃀 𓈖 𓅣 | Venus | 𜎯𜐪𜏌𜏵 Pinikir Phoenike "Venus" = ᵛInanna 𒀭𒈹  𒁉𒉈𒄀𒌷 pi2-ne-ki-ri2 Pinekiri 𒑙?  
+
 
 # ♄ [[Saturn]]
 𓊃 𓎡 𓂋 𓊞 | Saturn | *Śachurn •Saturᵒⁿ Ši-Κρόνος Kronos Seker Shab•tai Sabturn  

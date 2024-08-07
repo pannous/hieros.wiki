@@ -1,5 +1,7 @@
 # 3 seasons à 4 [[month]]s 𒌗 𒌚 ⇔ 𒌓 [[year]]
 
+𓇋 𓏏 𓂋 𓇳 iteration 𒌗 𒂡 𒋛 𒀀 iti.ḫir.si.a time season
+
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | trime three suns  
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | timer timen زمان zamān زمان ziman 
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  

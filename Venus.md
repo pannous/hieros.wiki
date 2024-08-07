@@ -12,6 +12,8 @@
 
 𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) | ⇔ 
 
+𒀸𒍗 INA.uš Venus 𒀸𒁁 DELE.BAT 𒌤𒇷𒁁  DE.LE.BAT <> γ Virginis
+
 𒀭𐏓𒐊 Phoenitian ≈ 𐏓𒐊 Phüniᶠten 5+10 Fünfzehn 𓎆𓏾 fifteen vijftien 𓋹 Panj.dah …
 
 𒐊𒅆 God

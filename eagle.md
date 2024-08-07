@@ -23,3 +23,5 @@
 
 
 𒀝 𒂵𒇻 ag-ga-lu agalu "stag" complement
+
+𒀯𒄖𒆷 mul-gu-la "Great One" 𒄖 ᴬGUʳᵃ Aquarius ♒ ᴬGUˡᵃ Eagle

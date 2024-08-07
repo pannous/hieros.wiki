@@ -2,4 +2,6 @@
 
 𒋼𒌓 MUL₂.BABBAR Jupiter
 
+𒀖𒀖 MULₓMULₓ(ÁB.ÁB) Pleiades
+
 󲃤 󲃥 󲄪 󲄫 󲀜 󲎆 󲀝 󲀞 󲈖 󲉋 | 𐂁 𐁑 𐁐	mul female ⇔ [[𒊩]] mun  

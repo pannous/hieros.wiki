@@ -60,7 +60,7 @@ AEGEAN :
 𒑰   𒈫   𒐈  𒐉  𒐊   𒐋   𒐌   𒐍   𒐎  
 𒐕   𒐖  𒐗  𒐘  𒐙   𒐚   𒐛  𒐜   𒐝  
 
-𒁹  𒑖  𒑉  𒑗  𒍝  𒍞  𒇹 𒎕 PIR  
+𒁹  𒑖  𒑉  𒑗  𒍝  𒍞  𒇹 𒎕 PIR 𒑗 pānum parsiktum <> BÁN BAN₂
 
 𒀸 𒋰 𒐺 𒐻 𒐼 𒐽 𒇹 𒎗 𒐾   𒐿  𒑀   𒑁   𒑂   𒑃   𒑄   𒑅   𒑆   𒑇  𒑧   𒑨  
 
@@ -76,7 +76,7 @@ AEGEAN :
 𒀸  𒐀   𒐁  𒐂   𒐃  𒐄  𒐅  𒐆   𒐇  
 
 𒀹  𒑊  𒑋  𒑌  𒑍  𒑎  
-𒀹  𒑲  𒑳  ≠  𒑈 𒑴 𒑿  
+𒀹  𒑲  𒑳  ≠  𒑈 𒑴 𒑿   𒑈 = 9 ! 
 
 𒌋 𒎙 𒌍 𒐏   𒐐   𒐑   𒐒   𒐓   𒐔 𒉿  
 𒌋 𒑱  𒌍 𒑩   𒑪   𒑫   𒑬   𒑭   𒑮   𒑯  
@@ -104,7 +104,7 @@ AEGEAN :
 𒑠 ¼ 𒑢 ¼  𒑡 ⅙ 𒑟 ⅛ aš 𒀸? 𒑣 ¼ GUR  𒑤 ½ GUR 𒄧   GURUN  𒍴 DAG  
 
 𒑚 ⅓  šalšat 1/3 𒊭𒇻𒍑𒌓 ša-lu-uš-tam šaluštam
-𒑛  ⅔ 
+𒑛  ⅔  2/3
 𒑜 ⅚  
 
 𒋙	⅙ 𒑝 ⅓  𒑞 ⅔  
@@ -328,6 +328,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
 60 sisin ⲥ[[ⲉ]] ⲝ #šūš ≈ 𒁹	geš₂ 𒍻𒂠𒌅 geštu ≈ šeštu ≈ sechzig 𒉆𒄑𒈫	nam-ĝeš₂ 𒈬𒍑 mu-uš !? ⇔ 𒄤 gaz cuts  
 70 sevhjn ϣϥⲉ [[sambet]] 80 8mene 90 psdjw ^  
+100 𓅱 ≈ 𒈨 me/we מֵאָה me'á מאא m’ā’  ≈ 𒎌 ≈ 𒈨𒌍 መቶ mäto מאתא ma’tā’
 100 𒋧 šum sem cem šimtas 𒋙*𒁹 𒌋¹⁰ 10*10 100 शंभर śambhar зуун zuun cent ϣⲉ šeᵐᵃ шъэᵐᵃ ŝɛ.meá מֵאָה 𐬯𐬀𐬙𐬆𐬨 satəm  
 100 ϢⲎⲦ cent #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
 100 ϢⲎⲦ ≈ 𓆑 𓈖 𓏏 ϥⲉⲛⲧ in hieratic ≈ 𓍢 in hieratic with more horns for 100, 200, 300 …  𓏲 Wende  
@@ -532,11 +533,12 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 20 decan DOM/DON/Dean = Judge  decan 20 𒁲 decans ⇔ 𒌗 𒌚  month  
 100 cent 𓍢 #št #šnt shund' 𓊃 centipede=cenpod𓊃𓊪𓅮!!   ϢⲎⲦ = ShmHt ShHnT = cent  
 100 hund-taut 𓅱𓍢 100 𓃡𓍢 chien 100 犬 quǎn czien 𓌕 ⇦ ḫunt cent ṣādē 𐤑 ?    whun𓍢dreht/wound𓍢thread  
-100 #šnt ≈ 𓍲 𓈖 𓏌 𓅱 𓍶 𓋪 𐙝 𐄙 :  
-100 #šnt ≈ 𓋪 𐙝 𐄙 𓇳 sun :  
+100 #šnt ≈ 𓍲 𓈖 𓏌 𓅱 𓍶 𓋪 𐙝 𐄙 > #št	съто sŭto ἑκατόν hekatón 
+100 #šnt ≈ 𓋪 𐙝 𐄙 𓇳 ϣⲉ še sun :  
 100 𓋪 𐙝 𐄙 (Ifrah p. 179; 1900-1200 BC) ⇔ 𓇳 ra ring  
-100 𓏲 ra < հարիւր 	hariwr 	hariwr  
+100 𓏲 ra ร้อย rɔ́ɔi ratus @ Malay <> հարիւր 	hariwr 
 100 𔖱 𔖲 r (Ifrah p. 179; 2000 BC)  
+100 𓅱 ≈ 𒈨 me/we מֵאָה me'á מאא m’ā’ mia ≈ 𒎌 ≈ 𒈨𒌍 መቶ mäto מאתא ma’tā’ ميت mīt
 1000 𓆼 xilia KILO 𓆼calla #kha 千 1.000 qiān 𓐍𓆼𓄿𓅱     kHazar@Armenian saHasra@Sanskrit   ! vs milia!  Ϣⲟ@Coptic  
 1000 (FRüh)Tow-Zehn 𓍢x𓎆=𓆼  (Tow-cien-tent-oan-nuacht 1111.0 vs 1001 nights)  
 1000 līmi @ Akkad  mille@Ro Lilie𓆼 ⇔ limes   (k?)alif@Arab,Beja xilili@GR lily=sosan. Susan Tausend viel wie Sand?  

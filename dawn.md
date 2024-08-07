@@ -37,6 +37,11 @@
 𓏏 𓋁 𓏮 | sunrise | •turk सूर्योदय sūryoday 𓇳 𓏏 𓋁 𓏮 ortus ++
 
 
+𒂟 ṢÂB 𓇽 ṣāb 𓋴 𓃀 𓇼  ≈ subuh شەبەقدان şebeqdan świtać 7am "dawn"
+𒂟 sig₅ ≈ żerniq sarastaa "dawn"
+𒂟 ZÁLAG  last part of the night, daybreak, dawn ERIN ≠ evening 
+
+
 dawn > [dayn](day)  
 dawn > δwn > sun ?  
 

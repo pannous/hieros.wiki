@@ -24,6 +24,8 @@
 🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar #uskāru 🌙 ⲟⲟϩ   "moon"  crescent ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)  
 
 
+𒌓𒈿𒀀   U₄.NÁ-A
+𒌓𒈿𒀀   new-moon, day of the disappearance of the moon 
 
 𒀯 MUL ≈ mun 🌕 in 𒆪𒀯 𒂵𒀯 kumul "cumin"  
 

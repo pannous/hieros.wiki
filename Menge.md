@@ -23,7 +23,6 @@ mostly M+N Mengen:
 
 𓏠 Gemenge Menge mnnaw many @ Berber  
 
-
 [𓏠](𓏠)𓈖 門 mén plural see [[min]] ene mene miste, ene mene mine mo
 [𓏠](𓏠)𓈖 門 mén plural see [Gypsies](Gypsies) or below  
 [𓏠](𓏠)  Menge manche many Maß Maat math Mathematik salaMander[𓆈](𓆈)  
@@ -196,11 +195,15 @@ Sanskrit: बहु bahu ⇔ [bird](bird)
 Romansch: bler  
 ∑summen remainder [𓏠](𓏠)𓈖𓏛  
 
+2. MIN 𒈫 𒐖 𒑖 𒋰 𒋰 𒐀 𒑊 𒑲
+
+𒃲 GAL 🐓 gallus in Gemini 	♊ 	𒀯𒈧𒋰𒁀𒃲𒃲 mul.maš₂-tab-ba.gal-gal ∈ Rooster
+
 [Gypsies](Gypsies) pronouns  
 
 | person | singular |	plural |  
 |--------|----|----|  
-1.ps 	|me kerav| 	a[men](men) keras  
+1.ps 	|me kerav| 	amen  keras  
 2.ps 	|tu keres| 	tumen keren  
 3.ps 	|jov kerel| 	jon keren  
 
@@ -208,9 +211,9 @@ Romansch: bler
 
 
 
-iii 52 𒊩𒆷𒌅 𒅗𒂍𒌅     𒀸 𒆷    𒈨𒉌   𒀾𒇻𒆷  
+iii 52 𒊩𒆷𒌅    𒅗𒂍𒌅   𒀸 𒆷    𒈨𒉌   𒀾𒇻𒆷  
 iii 52 šal-la-tu ka-bit-tu? ina la   mì-ni  áš-lu-la  
-iii 52 sold captured        in nulla menge as-loore (aus-lure) <<< ++  
+iii 52 sold captured        in nulla menge as-loore (aus-lure)  
 iii 52 I carried off substantial booty, (which was) without number,  
 
 𒈨𒈾𒉡 me-na-nu mi-na-nu "entirely"  

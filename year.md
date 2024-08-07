@@ -1,5 +1,8 @@
 𓆵 𓆶 𓆴 𓆳 󴌴 year 󳻸 󳻹 󳻺 󳻻 󳻼 󳻽 󳻾 󳻿 󳼀 󳼁 󳾈 󳾉 󳾊 󳾋 󳾌 󴁢 󴀼 󴌴  
 
+19 full years + 12-5 months = Great Year
+
+𓇋 𓏏 𓂋 𓇳 iteration 𒌗 𒂡 𒋛 𒀀 iti.ḫir.si.a time season
 
 # suns = years
 # [[Sun]] [[season]]

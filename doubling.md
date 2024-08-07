@@ -166,3 +166,8 @@ using full [[𓂋]] χοῖροn ⋍ corn
 
 𒅁𒋼𒋼 ip-te-te
 𒅁𒋼𒋼 open (ed) <> 𒋼𒋼 Tauri ≈ Tür / Tor / door
+
+𒃲𒃲 gal²(min) ≈ Gemini ♊ in 𒋰𒁀 tab-ba ≈ double in
+Gemini   ♊  𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.gal²(min) "Great Twins" 🐓
+
+मुर्ग़ा murġāˡ
