@@ -43,3 +43,5 @@
 𒋻 da₂ bu.da₂bu tube 𒆹𒋻 inᵇdaᵇ أُنْبُوب ʔunbūb 𓉐
 
 𐀣 qa 𐘌 QA *H₂ambhi ‘two / both / on both sides’ > amphoreús ‘two-handled jar with narrow neck’
+
+𓇋 𓂧 𓎛 𓅱 𓈇 | the Delta marshes |  •ᵛidhu ביצה bitza 𓈇 bitzwo both parts

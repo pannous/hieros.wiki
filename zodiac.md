@@ -24,7 +24,7 @@ similarities of unfamiliar iconology with the three surviving tablets of a Seleu
 "a complete copy of the Mesopotamian zodiac"  
 
 Greek ≈ Babylonian zodiac tradition 
-Aries 	♈ 	𒀯𒇽𒂠𒂷 mul.lu₂-hun-ga₂ "hired man" 𒂠𒂷 ŠE₃ga₂ Ziege 𒇻 LU Sheep
+Aries 	♈ 	𒀯𒇽 𒂠 𒂷 mul.lu₂-hun-ga₂ "hireling" 𒂠𒂷 ŠE₃ga₂ Ziege 𒇻 LU Sheep
 Taurus 	♉ 	𒀯𒄞𒀭𒈾 mul.gu4-an-na  "Bull of Heaven" 
 Gemini 	♊ 	𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.Gal²(minᶥ) "Great Twins"  🐓 gallus 
 Cancer 	♋ 	𒀯𒀀𒇻 mul.a-lu  "Crab" 𒀀𒇻 bu₄ra ≈ portán 𒀀𒇻 bu₄ra 𑜆𑜥 pū ปู הrapu 𓃵
@@ -38,6 +38,6 @@ Aquarius 		♒ 	𒀯𒄖𒆷 mul.gu-la "Great One" 𒄖 ᴬGUʳᵃ Aquarius ᴬG
 Pisces 			♓ 	𒀯𒉆𒄷𒈤  mul.sim-mušen.MAḪᴬ "Great Swallowˢ" Dove Tails
 
 Noteable differentiations:
-♈ hired shepards ≈ 1/𓃙
+♈ hired shepards ≈ 1/𓃙 •Zigeuner
 ♍ Virgin ≈ 1/Furrow   chaste ≈ 1/𓌹 
 ♓ ≈ 𓆛𓆜 ≈ 1/𓅨𓅩

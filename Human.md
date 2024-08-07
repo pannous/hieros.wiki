@@ -207,3 +207,5 @@ Hopeless endevour. The only thing pretty certain is that these words have seemin
 𒉆𒇽𒍇   nam-lu₂lu₇  ˢʸnamlulu   humanity
 
 𓀔 𓈖 𓈖 𓄟 𓋴 <> 𒉌𒅆 ni-ši Menschen, children of men … [[human]]
+
+𒂠 HUN ≈ 𒂠 SUMUNX •human ≈ Arian in 𒀯𒇽𒂠𒂷 Aries ♈ <> Romaⁿ Sinti •Zigeuner
