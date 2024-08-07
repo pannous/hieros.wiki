@@ -1,5 +1,5 @@
 𓆱 𓏏 𓏤||posterior| achter (low german / dutch): behind,beyond  
-𓈌 𓏏 𓏤 #ꜣḫt Achter  [[𓈌]]  𒉿𒅈𒅗 wa-ar-ka wārka
+𓈌 𓏏 𓏤 #ꜣḫt Achter  [[𓈌]]  𒉿𒅈𒅗 wa-ar-ka wārka  
 [[𒂕]] EĜER אָחוֹר acħer agter [[achter]] •aghter > "after"  
 [[𓇥]] 𓂋 𓀜 | end, hinder |  
 atrás behind @ Portu  ⇔ detrás  
@@ -19,5 +19,5 @@ vs
 πίσω από píso apó posterior  
 के पीछे ke pīche  
 
-𒄱 ar₂ achter "behind" 
-𒄱 ar₂ "over" 𒄵 BIR 𒂊𒄵 e-bir ≠ 𒋝	SIG aşağı 𒉺𒅁 sab sub "below"
+𒄱 ar₂ achter "behind"  
+𒄱 ar₂ "over" 𒄵 BIR 𒂊𒄵 e-bir ≠ 𒋝	SIG aşağı 𒉺𒅁 sab sub "below"  

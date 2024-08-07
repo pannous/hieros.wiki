@@ -1,4 +1,4 @@
-# Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar
+# Ashur Assur ⇔ [[Shar]] & 𒀭𒅖𒋻 iš-tar Ishtar  
 
 𒀭 ≈ 𒐀𒁹  
 𒀭𒊹 ≈ 𒐀𒁹𒎗 Aššur  
@@ -10,28 +10,28 @@
 
 𒀸𒋩𒆠 Aššūr “Assur” 𒋩 𒀸𒃻 𒀸𒐼  𒐀𒐼 𒐀𒃻  
 
-# 𓂀
+# 𓂀  
 𐘱𐘞   JA-SA Yasser Yasir 𐘇𐘞𐘞𐘴𐙱 A-SA-SA-RA Ashur 𓂀 Osiris 𓁹 𓊩 because of 𐘱 eye 'secret, bound'  
 
-# Syria Assyria
+# Syria Assyria  
 Subartu Azuḥinum  
 Subaria Assurinum  
 
-𓋴 𓂋 𓀔 𓀀 𒍢𒄭𒅕𒈠 ṣe-ḫe-er-[m]a ṣeḫerma "•green" "young"
+𓋴 𓂋 𓀔 𓀀 𒍢𒄭𒅕𒈠 ṣe-ḫe-er-[m]a ṣeḫerma "•green" "young"  
 
-𐎠𐎰𐎢𐎼𐎠 a-θ-u-r-a /aθurā/ Assyria
+𐎠𐎰𐎢𐎼𐎠 a-θ-u-r-a /aθurā/ Assyria  
 
-𒀀𒄯𒊒     a-ᵍḪAR-RU ≈ Ašur
-𒀀𒄯𒊒     toponym for Syria and the West, younger child 
+𒀀𒄯𒊒     a-ᵍḪAR-RU ≈ Ašur  
+𒀀𒄯𒊒     toponym for Syria and the West, younger child  
 
-𒀀𒄯𒊒     a(mu)-ur₅-ru Amurru
-𒀀𒄯𒊒     a-mur-ru Amurru
-𒀀𒄯𒊒     (a cultic performer), Amorite(s), Amurru, junior, ruffian, scoundrel, social inferior, toponym for Syria and the West, younger child 𓌸 𓂋
+𒀀𒄯𒊒     a(mu)-ur₅-ru Amurru  
+𒀀𒄯𒊒     a-mur-ru Amurru  
+𒀀𒄯𒊒     (a cultic performer), Amorite(s), Amurru, junior, ruffian, scoundrel, social inferior, toponym for Syria and the West, younger child 𓌸 𓂋  
 
-𒀀𒄯𒊓𒉡    a-mur-sa-nu
-𒀀𒄯𒊓𒉡    a-mur-… mirahpati ϭⲣⲟⲟⲙⲡⲉ ϭⲣⲟⲙⲡⲓ crompi
-𒀀𒄯𒊓𒉡    a-mur-…  𓏠 𓈖 𓏌 𓅱 𓅭 𓇡 
-𒀀𒄯𒊓𒉡    wild pigeon
+𒀀𒄯𒊓𒉡    a-mur-sa-nu  
+𒀀𒄯𒊓𒉡    a-mur-… mirahpati ϭⲣⲟⲟⲙⲡⲉ ϭⲣⲟⲙⲡⲓ crompi  
+𒀀𒄯𒊓𒉡    a-mur-…  𓏠 𓈖 𓏌 𓅱 𓅭 𓇡  
+𒀀𒄯𒊓𒉡    wild pigeon  
 
 
 𒀀𒋛𒊑 a-si-ri asiri əsir يسير yasīr Asyrer "prisoner of war" ⇔ 𓋴 𓐓 𓌇 𓋹 Syrian < 𓋴 𓈎 𓂋 𓐓 𓋹 𓀏 Sqiri գերի geri  

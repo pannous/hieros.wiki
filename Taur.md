@@ -2,9 +2,9 @@
 
 𔑼 𔒁 𔒃 𔑺 𔑾 𔒀 𔑻 Vieh 𔑿 Muh 𓏠 𓈖 𓃒  
 
-# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]] 󲁢 󲁣 [[𐘄]] TO 𐀵 toʳ
+# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]] 󲁢 󲁣 [[𐘄]] TO 𐀵 toʳ  
 
-𒋼 ≈ 𓃾 𓄀 in 𒋼𒋼 η Tauri …
+𒋼 ≈ 𓃾 𓄀 in 𒋼𒋼 η Tauri …  
 
 Taur ⇔ 𓂧 𓂋 𓄛 𓄜 𓄝 Tier 𒋾 TIʳ 𐠯 ti ≈ 󲀕 󲀖 󲀗 tîr 𓌕  
 
@@ -12,7 +12,7 @@ Taur ⇔ 𓂧 𓂋 𓄛 𓄜 𓄝 Tier 𒋾 TIʳ 𐠯 ti ≈ 󲀕 󲀖 󲀗 tîr
 
 [[𒋫]] [[𒀫]] ZUR < Taur 𓃒 𒆳𒀫𒊑  KUR.ṣur-ri Tyre ⇔ Stier  
 
-Taurᵘˢ ≈ Saurᵘˢ 𓂧 𓂋 𓄛 [[𓆈]] “Beast”  ⇔ bos 𓃾 [[Tier]] 
+Taurᵘˢ ≈ Saurᵘˢ 𓂧 𓂋 𓄛 [[𓆈]] “Beast”  ⇔ bos 𓃾 [[Tier]]  
 
 𓇋 𓂧 𓂋 𓎪 𓃒 𓏥 | herd (of animals) | עֵדֶר 'éder Getier [[Tier]] [[herd]]®  
 
@@ -38,17 +38,17 @@ Taurᵘˢ Pan-Eurasian wanderword and mega root (Stier Torrero Minotaur, ...)
 
 Interestingly but unsurprisingly, Egyptian has the longest roots:  
 
-𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr <> [[capre]] cattle  
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros > Taur > 𒋗𒌑𒊒 šūru cowr ⇔ [[capre]] cattle  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > ta phallus > al phallus > alpu bull बैल bail віл  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapair > team-pair  
 𓏏 𓊪 𓇋 𓂉 𓃒 | ox |  Tapaïn > boyinturuq boyunduruk  
-𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > deppert "Hornochse" (foolish) 
-𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρο <> •tsapu ≈ zebu 🐃 @ Indus ?
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > deppert "Hornochse" (foolish)  
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρο ⇔ •tsapu ≈ zebu 🐃 @ Indus ?  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > [par](bull)  
-𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ⵜⴰⴼⵓⵏⴰⵙⵜ tafunast "cow"
+𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ⵜⴰⴼⵓⵏⴰⵙⵜ tafunast "cow"  
 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Taper :  
 
-𒋰 TAB 𓄋 ⲧⲁⲡ > corn > horn(tip) 𓎛 𓆰 𓈖 𓄏 𓏤 horn ቀርን qarn 
+𒋰 TAB 𓄋 ⲧⲁⲡ > corn > horn(tip) 𓎛 𓆰 𓈖 𓄏 𓏤 horn ቀርን qarn  
 
 𒋫𒁉𒄷 	ta-bi-ḫu  butcher  
 
@@ -62,12 +62,12 @@ Hebrew: תורתא f (tōrtā, tōrto) Taur+ta
 Syriac: ܬܘܪܬܐ f (tōrtā, tōrto)  
 
 Secondary:  
-𐂤	 TURO2 cheese 𐀶𐁊 tu-ryo τυρός turós τυρί тыри́ tyrí тара tara @ Taur "cheese"
+𐂤	 TURO2 cheese 𐀶𐁊 tu-ryo τυρός turós τυρί тыри́ tyrí тара tara @ Taur "cheese"  
 
-𒋩 ŠAR/sur in 𒂵𒋩 саар saar сауу sauuʳ саах хир- ˢhir- খিৰোৱা khirüa ᵍахьара ᵍaxʲara GA.sur to milk   
-𒋩 ŠAR/sur in 𒂵𒋩 <> сꙑръ syrŭ сыр сыръ сиръ syr сыр sır sььra sūris siers caseus "cheese"
+𒋩 ŠAR/sur in 𒂵𒋩 саар saar сауу sauuʳ саах хир- ˢhir- খিৰোৱা khirüa ᵍахьара ᵍaxʲara GA.sur to milk  
+𒋩 ŠAR/sur in 𒂵𒋩 ⇔ сꙑръ syrŭ сыр сыръ сиръ syr сыр sır sььra sūris siers caseus "cheese"  
 
-𓋴 𓌳 𓃒 <> גְּבִינָה g'viná ଛେନା chena
+𓋴 𓌳 𓃒 ⇔ גְּבִינָה g'viná ଛେନା chena  
 
 𓋴 𓌳 𓃒 | wild bull | ሶር sor 𒋗𒌑𒊒 šūru < taur  
 𓋴 𓌳 𓃒 | wild bull | Stier [[𓂹]]  
@@ -124,7 +124,7 @@ Unusual consistent reading 𓌻 AmaTa ?
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑  
 
-# [[cheese]]
+# [[cheese]]  
 τυρί tyrí τυρός turós 𐀶-𐀫	tu-ro	Mycenaean: 𐀶𐁊 tu-ryo 𐂤 sīrs  
 
 Taur ⇔ Bauer > bull  
@@ -180,11 +180,11 @@ alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]
 𐘄 TO 𐀵 to [[Taur]] according to Miguel Valério https://www.academia.edu/69149241 ⇔ 𒋼 TE  
 𐘄 TO 𐀵 to top ⇔ 𓄋 𓏏 𓊪 ⲧⲁⲡ 𒋰 TAB "horn" 𓂧 𓃀 𓄏 ⲧⲁⲡ  
 
-𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ manager manadero "herder" man@[[taur]] ⲥⲱⲟⲩⲃⲉⲛ grass/know
-𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ man@ⲉⲥⲱⲟⲩ "sheep" => shepherd
+𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ manager manadero "herder" man@[[taur]] ⲥⲱⲟⲩⲃⲉⲛ grass/know  
+𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ man@ⲉⲥⲱⲟⲩ "sheep" => shepherd  
 
-𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 tail @ [[taur]]
-𜦾 𜧟 ≈ opposing 𜧢 𓃾 𓃒 in bull fight image but 𜛺 ≈ 𜛾 ≈ 𜦮 ≠ 𜗹  8 legs :(
-𜦾 ≈ α ≈ 𒁍 ≈ 𒀫 aˡbūru 𒀠𒁍 al-puʳ first [[proto]] character ᚠ Fehu ≈ Vieh
+𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 tail @ [[taur]]  
+𜦾 𜧟 ≈ opposing 𜧢 𓃾 𓃒 in bull fight image but 𜛺 ≈ 𜛾 ≈ 𜦮 ≠ 𜗹  8 legs :(  
+𜦾 ≈ α ≈ 𒁍 ≈ 𒀫 aˡbūru 𒀠𒁍 al-puʳ first [[proto]] character ᚠ Fehu ≈ Vieh  
 
-𒋩𒇀𒃻𒍇 ŠUR-GIGIR-ša₂-ULU₃  𒋩 ŠUR ≈ ša₂uru17 ≈ ζ Tauri
+𒋩𒇀𒃻𒍇 ŠUR-GIGIR-ša₂-ULU₃  𒋩 ŠUR ≈ ša₂uru17 ≈ ζ Tauri  

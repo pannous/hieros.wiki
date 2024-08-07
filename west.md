@@ -121,7 +121,7 @@ The modern connotations of 'Lybians' have little to do with the Egyptian [[ethno
 [[𒌓]][[𒋙]] erebu, “to set, occident, west” (Akkadian)  
 𐤏𐤓𐤁 ʿereb Abend vs Arab!  
 
-# West = Death
+# West = Death  
 [[𓊿]] ምዕራብ məʿrab מערבא ma‘rbā  
 мағриб (tg) (maġrib) => Magreb  
 மேற்கு (ta) (mēṟku) ⇔ [[Merkur]] [[Amerika]]  
@@ -143,4 +143,4 @@ ii 2 mal-ki GAL.MEŠ šá ṣi-taš u ši-la-an
 ii 2 maliki große   šá ☼𓊢east u. sol☼layn  
 ii 2 great rulers from east and west  
 
-𓇋 𓌳 𓄿 𓅓 | tent | jlam @ yemen?
+𓇋 𓌳 𓄿 𓅓 | tent | jlam @ yemen?  

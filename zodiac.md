@@ -1,44 +1,44 @@
-# 𒀯 zodiac
+# 𒀯 zodiac  
 
-𒀭𒀯 AN.MUL animal in zodiac 𒋼𒋼 Tauri ( 𒋼 TE ≈ 𓃾 𓄀 )
+𒀭𒀯 AN.MUL animal in zodiac 𒋼𒋼 Tauri ( 𒋼 TE ≈ 𓃾 𓄀 )  
 
 [Dendera_zodiac](https://en.wikipedia.org/wiki/Dendera_zodiac)  
-[dendera ceiling](https://josemariabarrera.com/dendera/)
+[dendera ceiling](https://josemariabarrera.com/dendera/)  
 ![](https://i.pinimg.com/originals/b9/24/53/b92453c6c7eb044dd2e57e435cbc977c.jpg)  
 
 36 figures representing the 36 asterisms used to track both the  
 36 forty-minute "hours" that divided the Egyptian night, as well as the  
 36 ten-day "weeks" (decans)  
 
-𓏏 𓂋 𓇋 𓆶 𓇳 tropoi / horoi (periods of three months) according to Manetho <> tropic zodiac
+𓏏 𓂋 𓇋 𓆶 𓇳 tropoi / horoi (periods of three months) according to Manetho ⇔ tropic zodiac  
 
-Only in Dendera
-Greco-Roman iconographic forms as their familiar counterparts 
+Only in Dendera  
+Greco-Roman iconographic forms as their familiar counterparts  
 
 
-Egyptian |  Dendera | Western Astrological Signs 
-Osiris 	| Lamb & 2 shepards! | Aries 
-Amun-Ra | Bull |	Taurus
-Seth 	| Twins | Gemini (including gallus rooster)
-Bastet | Crab |	Cancer
-Anubis | Lion |	Leo (on snake/sledge)
-Thoth | Plow-man 	| Virgo (Lady with Mirror + Anubis?)
-Geb 	| Scales | Libra | (Lion 2)
-Mut 	| Scorpion | Scorpio
-Hapi | Archer!	| Sagittarius
-Horus |	Capricorn! | Capricorn
-Sekhmet |	Aquarius | Aquarius
-Isis 	| 2 Fish 𓊪 𒇥 | Pisces  -> 2 Fisher @ Aries
+Egyptian |  Dendera | Western Astrological Signs  
+Osiris 	| Lamb & 2 shepards! | Aries  
+Amun-Ra | Bull |	Taurus  
+Seth 	| Twins | Gemini (including gallus rooster)  
+Bastet | Crab |	Cancer  
+Anubis | Lion |	Leo (on snake/sledge)  
+Thoth | Plow-man 	| Virgo (Lady with Mirror + Anubis?)  
+Geb 	| Scales | Libra | (Lion 2)  
+Mut 	| Scorpion | Scorpio  
+Hapi | Archer!	| Sagittarius  
+Horus |	Capricorn! | Capricorn  
+Sekhmet |	Aquarius | Aquarius  
+Isis 	| 2 Fish 𓊪 𒇥 | Pisces  ⇨ 2 Fisher @ Aries  
 
-Starting 1 o'clock, clockwise
+Starting 1 o'clock, clockwise  
 
-Many Egyptian Gods in inner ring
-Some Egyptian Gods in between, especially around Aquarius / Pisces and Leo 
-Many Egyptian Gods in outer ring
+Many Egyptian Gods in inner ring  
+Some Egyptian Gods in between, especially around Aquarius / Pisces and Leo  
+Many Egyptian Gods in outer ring  
 
-Confusion between 2*Taurus and Lamb & Aries ?
+Confusion between 2*Taurus and Lamb & Aries ?  
 
-Plejaden im Sternbild Stier fehlen?
+Plejaden im Sternbild Stier fehlen?  
 
 Ursa Minor depicted as a [[jackal]]  
 Aquarius is represented as the flood god Hapy  
@@ -50,22 +50,22 @@ Aquarius is represented as the flood god Hapy
 similarities of unfamiliar iconology with the three surviving tablets of a Seleucid zodiac and both relating to kudurru ('boundary stone')  
 "a complete copy of the Mesopotamian zodiac"  
 
-Greek ≈ Babylonian zodiac tradition 
-Aries 	♈ 	𒀯𒇽 𒂠 𒂷 mul.lu₂-hun-ga₂ "hireling" 𒂠𒂷 ŠE₃ga₂ Ziege 𒇻 LU Sheep
-Taurus 	♉ 	𒀯𒄞𒀭𒈾 mul.gu4-an-na  "Bull of Heaven" 
-Gemini 	♊ 	𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.Gal²(minᶥ) "Great Twins"  🐓 gallus 
-Cancer 	♋ 	𒀯𒀀𒇻 mul.a-lu  "Crab" 𒀀𒇻 bu₄ra ≈ portán 𒀀𒇻 bu₄ra 𑜆𑜥 pū ปู הrapu 𓃵
-Leo 	 	♌ 	𒀯𒌨𒄖𒆷 mul.ur-gu-la "Great Lion" 𓃬
-Virgo 	♍ 	𒀯𒀳 mul.absin 𒀳 ᶠURU "Furrow" @ Virgo ≈ vereǧo ≈ 𒀳 ᵛerešu₄ 𓍁𓌹𓌞
-Libra 	♎ 	𒀯𒍥𒁀𒀭𒈾 mul.zi-ba.an.na 𒂟 ṢÂB ṣāb 𒀸𒂟 sig₅ scales Ζυγόν Zugón 𓍝 
-Scorpius 	♏ 𒀯𒄈𒋰 ˢĝir₂bi #Zuqaqīpu •Zuqarpīu 𓋴 𓂋 𓈎 𓏏 𓆫   "empty" 
-Sagittarius ♐		𒀯𒉺𒉈𒂵 mul.pa.bil.ga "Anchestor" Pabilsag Anzu-bird 𓅃𓋹𓈖𓐍
-Capricorn 	♑ 	𒀯𒋦𒈧𒄩 mul.suhur-maš₂-ku₆ "mystical Goat-fish" 𓃶𓆛 
-Aquarius 		♒ 	𒀯𒄖𒆷 mul.gu-la "Great One" 𒄖 ᴬGUʳᵃ Aquarius ᴬGUˡᵃ Eagle
-Pisces 			♓ 	𒀯𒉆𒄷𒈤  mul.sim-mušen.MAḪᴬ "Great Swallowˢ" Dove Tails
+Greek ≈ Babylonian zodiac tradition  
+Aries 	♈ 	𒀯𒇽 𒂠 𒂷 mul.lu₂-hun-ga₂ "hireling" 𒂠𒂷 ŠE₃ga₂ Ziege 𒇻 LU Sheep  
+Taurus 	♉ 	𒀯𒄞𒀭𒈾 mul.gu4-an-na  "Bull of Heaven"  
+Gemini 	♊ 	𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.Gal²(minᶥ) "Great Twins"  🐓 gallus  
+Cancer 	♋ 	𒀯𒀀𒇻 mul.a-lu  "Crab" 𒀀𒇻 bu₄ra ≈ portán 𒀀𒇻 bu₄ra 𑜆𑜥 pū ปู הrapu 𓃵  
+Leo 	 	♌ 	𒀯𒌨𒄖𒆷 mul.ur-gu-la "Great Lion" 𓃬  
+Virgo 	♍ 	𒀯𒀳 mul.absin 𒀳 ᶠURU "Furrow" @ Virgo ≈ vereǧo ≈ 𒀳 ᵛerešu₄ 𓍁𓌹𓌞  
+Libra 	♎ 	𒀯𒍥𒁀𒀭𒈾 mul.zi-ba.an.na 𒂟 ṢÂB ṣāb 𒀸𒂟 sig₅ scales Ζυγόν Zugón 𓍝  
+Scorpius 	♏ 𒀯𒄈𒋰 ˢĝir₂bi #Zuqaqīpu •Zuqarpīu 𓋴 𓂋 𓈎 𓏏 𓆫   "empty"  
+Sagittarius ♐		𒀯𒉺𒉈𒂵 mul.pa.bil.ga "Anchestor" Pabilsag Anzu-bird 𓅃𓋹𓈖𓐍  
+Capricorn 	♑ 	𒀯𒋦𒈧𒄩 mul.suhur-maš₂-ku₆ "mystical Goat-fish" 𓃶𓆛  
+Aquarius 		♒ 	𒀯𒄖𒆷 mul.gu-la "Great One" 𒄖 ᴬGUʳᵃ Aquarius ᴬGUˡᵃ Eagle  
+Pisces 			♓ 	𒀯𒉆𒄷𒈤  mul.sim-mušen.MAḪᴬ "Great Swallowˢ" Dove Tails  
 
-Noteable differentiations:
-♈ hired shepards ≈ 1/𓃙 •Zigeuner <>  𒂠 𓃝 Khmun Amun
-♍ Virgin ≈ 1/Furrow   chaste ≈ 1/𓌹 
-♓ ≈ 𓆛𓆜 ≈ 1/𓅨𓅩
+Noteable differentiations:  
+♈ hired shepards ≈ 1/𓃙 •Zigeuner ⇔  𒂠 𓃝 Khmun Amun  
+♍ Virgin ≈ 1/Furrow   chaste ≈ 1/𓌹  
+♓ ≈ 𓆛𓆜 ≈ 1/𓅨𓅩  
 

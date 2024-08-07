@@ -1,34 +1,34 @@
-di día dayⁿ दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹𐌽 दिन diná dъnъ dienà 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag 
+di día dayⁿ दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹𐌽 दिन diná dъnъ dienà 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag  
 
-DAYNᵒˢ *deynos "day"
+DAYNᵒˢ *deynos "day"  
 
-天	 tiān 𐀪 don theon [[deus]] personified devine God of [[dawn]] etc
+天	 tiān 𐀪 don theon [[deus]] personified devine God of [[dawn]] etc  
 
-𒁕𒈾 da-na "watch" ≈ 12 * 2 [[hour]]s
-1 day = 12 watches of 30 géš 𒐕 = 360 𒄑 geš degrees <> 𒐞	1 GEŠU 
-1 watch = 30 géš of 12 hands = 360 manu minutes ⚠️ 12*360 = 4320 hands per day 
-1 hand = 30 grains 
-1 geš = 12 hands of 30 grains = 360 seconds = 60 finger = 3 foot = 2 cubit
+𒁕𒈾 da-na "watch" ≈ 12 * 2 [[hour]]s  
+1 day = 12 watches of 30 géš 𒐕 = 360 𒄑 geš degrees ⇔ 𒐞	1 GEŠU  
+1 watch = 30 géš of 12 hands = 360 manu minutes ⚠️ 12*360 = 4320 hands per day  
+1 hand = 30 grains  
+1 geš = 12 hands of 30 grains = 360 seconds = 60 finger = 3 foot = 2 cubit  
 
-# sun
-𓇳 ☉ ☀ ☼ 🌞 
-☀ gün "sun" > کون kün кун kun "day"
+# sun  
+𓇳 ☉ ☀ ☼ 🌞  
+☀ gün "sun" > کون kün кун kun "day"  
 
-𒌓 TAM [[time]]   
-𒌓 UTU a day 
-𒌓 DAG₂ day Tag
-𒁺 DU day in 
-𒌓𒌓𒁺 sunrise 𒁺 DU day सूर्योदय sūryoday ಸೂರ್ಯೋದಯ sūryōdaya 
-𒌓𒌓𒁺 sunrise 𒁺 RE₆ ri₆ ra₂ 𓍟 rise 𓇳 𓇶 roj
+𒌓 TAM [[time]]  
+𒌓 UTU a day  
+𒌓 DAG₂ day Tag  
+𒁺 DU day in  
+𒌓𒌓𒁺 sunrise 𒁺 DU day सूर्योदय sūryoday ಸೂರ್ಯೋದಯ sūryōdaya  
+𒌓𒌓𒁺 sunrise 𒁺 RE₆ ri₆ ra₂ 𓍟 rise 𓇳 𓇶 roj  
 
-𓏏 𓋁 𓏮 | sunrise | dawn day طوغمه doğma طوغ doğ- “to be born” + مه -ma 𒌉 DUMU ≈ doğmak Tag
+𓏏 𓋁 𓏮 | sunrise | dawn day طوغمه doğma طوغ doğ- “to be born” + مه -ma 𒌉 DUMU ≈ doğmak Tag  
 
 दिहाड़ा di[hāṛā](hour) houra < 𓋴𓅱𓇳𓏥 sahra օր ɔɾ 𓇳 ray ruz  
 
-𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day
+𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day  
 
-𒌓 û u₄ in 𒌓𒌝 û-um يوم yōm יוֹמָא yômā ܝܘܡܐ yawmā يَوْم yawmˢ амш amŝ "day"
-𒌓 û u₄ #immu 𒌓𒈨 u₄me >  ܝܵܘܡܵܐ yawma יוֹמָא yômā יוֹם yom jourm  "day" 
+𒌓 û u₄ in 𒌓𒌝 û-um يوم yōm יוֹמָא yômā ܝܘܡܐ yawmā يَوْم yawmˢ амш amŝ "day"  
+𒌓 û u₄ #immu 𒌓𒈨 u₄me >  ܝܵܘܡܵܐ yawma יוֹמָא yômā יוֹם yom jourm  "day"  
 𒌓 #immuʳ 𒅎𒈬  im-mu ἦμαρ êmar “day” > immer (wenn) 𒌓𒁮𒈠𒊑𒀀	ud-dam-ma-ri-a	uddammaria אֶתְמוֹל 'etmól	yesterday  
 
 𒅎𒈬  im-mu  PIE  ἦμαρ êmar “day” ἡμέρᾱ hēmérā *h₂eh₃mr̥ “heat”  
@@ -76,16 +76,16 @@ The n of døgn, din was (wrongfully) analyzed as plural and thus removed to day,
 
  ἡμέρᾱ hēmérā ⇔ schimmerndes Himmels[[Rad]]  
 
-𓏏 𓋁 𓏮 | sunrise | •turk सूर्योदय sūryoday
+𓏏 𓋁 𓏮 | sunrise | •turk सूर्योदय sūryoday  
 
 
-# today
-Welsh heddyw heute hodie hoc-diem hindag vandage, vandaag i dag, idag 
-дьньсь dĭnĭsĭ днес dnes дне́ска dnéska
-tänään 
-тахан taxan
-ܐܕܝܘܡ ɛdjawm अद्य adya
-𓇳 ዛሬ zare آرو āru ⲡⲟⲟⲩ [[hour]] hari ini/iko 今日 jīnrì <> [[sun]]
-σάμερον sámeron < τήμερον tḗmeron tämpõ
-сёння sjónnja šiandien
-今天 
+# today  
+Welsh heddyw heute hodie hoc-diem hindag vandage, vandaag i dag, idag  
+дьньсь dĭnĭsĭ днес dnes дне́ска dnéska  
+tänään  
+тахан taxan  
+ܐܕܝܘܡ ɛdjawm अद्य adya  
+𓇳 ዛሬ zare آرو āru ⲡⲟⲟⲩ [[hour]] hari ini/iko 今日 jīnrì ⇔ [[sun]]  
+σάμερον sámeron < τήμερον tḗmeron tämpõ  
+сёння sjónnja šiandien  
+今天  

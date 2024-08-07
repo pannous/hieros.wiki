@@ -2,8 +2,8 @@
 
 Widespread PIE word  
 
-𒌓𒈿𒀀   U₄.NÁ-A 𓇷
-𒌓𒈿𒀀   new-moon, day of the disappearance of the moon 
+𒌓𒈿𒀀   U₄.NÁ-A 𓇷  
+𒌓𒈿𒀀   new-moon, day of the disappearance of the moon  
 
 𒉈 NE new 𒉋𒀸 nēwas ⱀⱁⰲⱏ novŭ new 𐌍𐌞 nú 𐌽𐌹𐌿𐌾𐌹𐍃 𑀡𑀯𑀺𑀅 नविय náviya …  
 
@@ -11,7 +11,7 @@ Widespread PIE word
 𒉋 #gibil₄ [[ge]]bil [[ge]]bar :  
 𒉈 bar₇ baru baharu √ⲃⲉⲣⲓ [[pure]] ᵇfresh "new" @ Malay ⇔  
 
-𒈿𒀀 nu₂a new < negra in 𒌓𒈿𒀀 ud-nu₂a udnua "New Moon, Dark Moon" <> noir negro 𒈿 NAX Nyx Nacht 𒈿 NUD night 
+𒈿𒀀 nu₂a new < negra in 𒌓𒈿𒀀 ud-nu₂a udnua "New Moon, Dark Moon" ⇔ noir negro 𒈿 NAX Nyx Nacht 𒈿 NUD night  
 
 [[𓌴]] 𓏛 new  ⇔ nau™ 𓈖 nyone @ Bantu  
 𓌳 𓅱 | (adj. and v.) new | neuer  

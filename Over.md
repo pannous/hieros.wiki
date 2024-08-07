@@ -3,7 +3,7 @@ over < [[super]] > 𐤏𐤋𐤉
 𒂊𒄵 e-bir (cross) over  
 𒂊𒇷 eᵛli oᵛri over  
 
-𒄱 ar₂ "over" vs 𒋝	SIG aşağı 𒉺𒅁 sab sub "below"
+𒄱 ar₂ "over" vs 𒋝	SIG aşağı 𒉺𒅁 sab sub "below"  
 
 
 [[%]] cuneiform '%' denotes 'OVER', e.g. AN over AN = AN%AN = 𒀭%𒀭 := 𒀮  

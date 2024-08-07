@@ -85,7 +85,7 @@ See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 �
 
 𒈝𒋛𒊒 	ḫum'si-ru •kumā' 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 | shrew | ⇔ Hamster Tier ⇔ 鼠 tshr  щур ščur  
 
-# Luwian orthography
+# Luwian orthography  
 
 https://en.wikipedia.org/wiki/Luwian_language#Cuneiform_Luwian  
 
@@ -117,7 +117,7 @@ i-i-ti wāte waten "walk"
 𓉔 𓃀 𓉔 𓃀 𓍁 | knead | 𒋃 silaĝ < دَلَكَ dalaka @ duo-leg  
 
 
-# dual r
+# dual r  
 doubling has special orthographic provenance:  
 
 𓏏𓏏 Teti ≈ Tyréis  
@@ -146,28 +146,28 @@ using full [[𓂋]] χοῖροn ⋍ corn
 𐘥 KE ≈ ኮከብ kokäb 𓋴 𓃀 𓇼  كَوْكَب kawkab < 𐎋𐎁𐎋𐎁 kbkb kabkab 𒀮 𒀯 kakkabum  
 
 
-𒅗𒅆𒅆 ka-ši-ši Kassierer
-𒅗𒅆𒅆 debt-exactor
+𒅗𒅆𒅆 ka-ši-ši Kassierer  
+𒅗𒅆𒅆 debt-exactor  
 
 
-𒈪𒅎𒈨𒂊 mimmê property <> маёмасць majómascʹ majetek omaisuus менчик mencik
-𒈪𒅎𒈨𒂊 mimmê property <> مَال māl مُلْك mulk milk мүлік mülık emlak 
+𒈪𒅎𒈨𒂊 mimmê property ⇔ маёмасць majómascʹ majetek omaisuus менчик mencik  
+𒈪𒅎𒈨𒂊 mimmê property ⇔ مَال māl مُلْك mulk milk мүлік mülık emlak  
 
 
-𒈣𒁶𒁶 MA₂-GIM ≈ mai gina jirgi ≈ madugu na jirgi ≈ ameyza ughar ≈ mvuvi …
-𒈣𒁶𒁶 MA₂-GIM-GIM •MA₂RA-GIM > malāḫim malāḫum ملاح মাল্লা malla amellal galama
-𒈣𒁶𒁶 boat-builder, boatman
+𒈣𒁶𒁶 MA₂-GIM ≈ mai gina jirgi ≈ madugu na jirgi ≈ ameyza ughar ≈ mvuvi …  
+𒈣𒁶𒁶 MA₂-GIM-GIM •MA₂RA-GIM > malāḫim malāḫum ملاح মাল্লা malla amellal galama  
+𒈣𒁶𒁶 boat-builder, boatman  
 
-𒀀𒇉 𒀀𒇉 ÍD-ÍD (nârâti) rivers
+𒀀𒇉 𒀀𒇉 ÍD-ÍD (nârâti) rivers  
 
-𓋴 𓃀 𓍿 𓄑 𓀁 | laugh | ge-baku 𒀀𒅆 bu₄igi 𒁀𒆪𒌋 ba-ku-u bakū كَى bakā בָּכָה bɔḵɔ́ 
-𓋴 𓃀 𓍿 𓄑 𓀁 | laugh | 𒅆𒀀𒅆𒀀 ši.bu₄igi.a #šubakū (to cause to laugh)
+𓋴 𓃀 𓍿 𓄑 𓀁 | laugh | ge-baku 𒀀𒅆 bu₄igi 𒁀𒆪𒌋 ba-ku-u bakū كَى bakā בָּכָה bɔḵɔ́  
+𓋴 𓃀 𓍿 𓄑 𓀁 | laugh | 𒅆𒀀𒅆𒀀 ši.bu₄igi.a #šubakū (to cause to laugh)  
 
 
-𒅁𒋼𒋼 ip-te-te
-𒅁𒋼𒋼 open (ed) <> 𒋼𒋼 Tauri ≈ Tür / Tor / door
+𒅁𒋼𒋼 ip-te-te  
+𒅁𒋼𒋼 open (ed) ⇔ 𒋼𒋼 Tauri ≈ Tür / Tor / door  
 
-𒃲𒃲 gal²(min) ≈ Gemini ♊ in 𒋰𒁀 tab-ba ≈ double in
-Gemini   ♊  𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.gal²(min) "Great Twins" 🐓
+𒃲𒃲 gal²(min) ≈ Gemini ♊ in 𒋰𒁀 tab-ba ≈ double in  
+Gemini   ♊  𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.gal²(min) "Great Twins" 🐓  
 
-मुर्ग़ा murġāˡ
+मुर्ग़ा murġāˡ  

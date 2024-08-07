@@ -1,38 +1,38 @@
 Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀  
 
-𒌝 ʰUM in human 𒌝𒈠𒀭 ʰum-ma-an "workmen"
+𒌝 ʰUM in human 𒌝𒈠𒀭 ʰum-ma-an "workmen"  
 
-Humans < Romans 𓂋 𓅓 𓍿 𓀀 | humans
+Humans < Romans 𓂋 𓅓 𓍿 𓀀 | humans  
 
 [[VIR]] wir [[man]]  
 
-𒉌𒅆 ni-ši humans, "flock"
-𒉌𒅆 ni-ši  Menschen <> nieder
-𒉌𒅆 ni-igi Nigger necro: mortals
-𒉌𒅆 oil-te Leute
-𒉌𒅆 people
+𒉌𒅆 ni-ši humans, "flock"  
+𒉌𒅆 ni-ši  Menschen ⇔ nieder  
+𒉌𒅆 ni-igi Nigger necro: mortals  
+𒉌𒅆 oil-te Leute  
+𒉌𒅆 people  
 
-𒉌 𒋗  ni-šu nišu 𓈖 𓆓 𓐩 𓋴 𓅪 𓀀 commoner "Nietsche" √nieder
-𒉌 𒋗  ni-šu nišu 𓈖𓏥 nous “humanity, people” ⇔ Pater Noster ⇔ [[π]]nt nation  H₂nerᵒˢ honoris @ PIE
+𒉌 𒋗  ni-šu nišu 𓈖 𓆓 𓐩 𓋴 𓅪 𓀀 commoner "Nietsche" √nieder  
+𒉌 𒋗  ni-šu nišu 𓈖𓏥 nous “humanity, people” ⇔ Pater Noster ⇔ [[π]]nt nation  H₂nerᵒˢ honoris @ PIE  
 𒉌 𒅆  pa-ši pan-ši PAN “humanity, people” (binary [[π]]ni)  
 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | [[𓎟]] PAN!!  
 
 𒀀𒉿𒇻𒌅  a-wi-lu-tu  •a'viraty humanity (Lamm < ram)  •viramtion ⇔ virality  
 
 
-consistently hidden 𓅓 im
-𓂋 𓍿 𓀀 <≈ 𓂋 𓅓 𓍿 𓀀 | humans |  ( 𓂋 rim, mouth )
+consistently hidden 𓅓 im  
+𓂋 𓍿 𓀀 <≈ 𓂋 𓅓 𓍿 𓀀 | humans |  ( 𓂋 rim, mouth )  
 
-𓂋 𓅓 𓍿 𓀀 | humans | romancier 𓅓 𓍿 𓀀 Meute √motion meat 1000 possible connections --
+𓂋 𓅓 𓍿 𓀀 | humans | romancier 𓅓 𓍿 𓀀 Meute √motion meat 1000 possible connections --  
 
 𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits, Regiment / Rechter / Rackers / Rookies / rect-pers?  
-𓂋 𓐍 𓏏 𓏛 | knowledge, amount, number | <> 1. the knowing 2. the numbers <> “people”
+𓂋 𓐍 𓏏 𓏛 | knowledge, amount, number | ⇔ 1. the knowing 2. the numbers ⇔ “people”  
 𓂋 𓍿 𓀀 | man, men, mankind, Egyptians, humans | ⇔ 𓁷 / 𓂋 𓁻 reason race raš 𐀪 人 ris recruits  
 𓂋 𓍿 𓀀 | humans | Rotte ⇔ род rod : 𓅱 𓎛 𓇋 𓇋 𓏏 | tribe | from PIE *(H)rodʰ-éye-ti “to give birth”  
-𓂋 𓍿 𓀀 | humans | Rotte > Leute Ljudie Ⰾ Lyudi "people" λαός laós लोग log™ 𒇽 LÚ
-𓂋 𓍿 𓀀 | humans | Rotte ≈ 𒇽 ≈ 𒁹𒑊 𒅕 ir.utu 
+𓂋 𓍿 𓀀 | humans | Rotte > Leute Ljudie Ⰾ Lyudi "people" λαός laós लोग log™ 𒇽 LÚ  
+𓂋 𓍿 𓀀 | humans | Rotte ≈ 𒇽 ≈ 𒁹𒑊 𒅕 ir.utu  
 𓂋 𓍿 𓀀 | humans | @raj regent king ?  
-𓂋 𓍿 𓀀 | humans | Horde hurt @ Elamite <> Hero - herd
+𓂋 𓍿 𓀀 | humans | Horde hurt @ Elamite ⇔ Hero - herd  
 𓂋 𓍿 𓀀 | human | mũndũ moto @ Bantu 𓂋 𓐝 𓍿 𓀀  
 𓂋 𓍿 𓀀 | underlings | [[𒀴]] ARAD 𒀵 ÁRAD slaves "rats"  
 𓂋 𓍿 𓀀 | underlings | under… 𓀀 𓍿 𓂋 [[reverse]]  
@@ -41,9 +41,9 @@ consistently hidden 𓅓 im
 𓍿 𓂋 𓀀 𓁐 𓏥 | (collective n.) man, men, mankind, Egyptians | [[court]]ship "Hof"  
 𓌨 𓂋 𓅱 𓀀 𓏥 | men | Kurer Kuren [[Kurd]] Kurios Carriener @[[Kur]] @ground @quarry @Kerker @Acre ⇔ fallen?  
 𓌨 𓂋 𓀀 𓁐 𓏥 | men | underlings Κυλλύριοι кулут kulut ⇔ 𓀒 𓐍 𓂋 𓀒 | enemy |  
-𓌨 𓂋 𓅱 𓀀 𓏥 | men | > Horde hurd Elamite ^^
+𓌨 𓂋 𓅱 𓀀 𓏥 | men | > Horde hurd Elamite ^^  
 
-Change of 𓐍/𓅓 might hide [[𓆎]]
+Change of 𓐍/𓅓 might hide [[𓆎]]  
 
 𓂋 𓍿 | Retenu (Syria) |  𒋼𒉈𒊺𒌅  te-ne-še-tu “human kind”  
 𓊃 𓀀 | Man | Sir 𓀙 𓄊  
@@ -197,15 +197,15 @@ Hopeless endevour. The only thing pretty certain is that these words have seemin
 
 𒈦𒋰 maš-tab double twin توم tōm  
 𒈦𒈫 maš-min Mensch? 孖生 mā₁sāng₁  
-𒈦𒈫 gemini gemina gemello geminis 𒉌𒋗 nišu
+𒈦𒈫 gemini gemina gemello geminis 𒉌𒋗 nišu  
 
 𒉌𒋗  ni-šu nišu 𓈖𓏥 nous “humanity, people” ⇔ Pater Noster ⇔ [[π]]nt  
 𓊪 𓃹 𓈖 𓅂 𓌙 𓀭 𓀭 𓀭 Punter Panta Phoenicians  
 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | PAN!!  
 𓄚 𓈖 𓏌 𓅱 𓅂 𓄛 𓌙 𓏥 𓀀 | skin-clad people |  
 
-𒉆𒇽𒍇   nam-lu₂lu₇  ˢʸnamlulu   humanity
+𒉆𒇽𒍇   nam-lu₂lu₇  ˢʸnamlulu   humanity  
 
-𓀔 𓈖 𓈖 𓄟 𓋴 <> 𒉌𒅆 ni-ši Menschen, children of men … [[human]]
+𓀔 𓈖 𓈖 𓄟 𓋴 ⇔ 𒉌𒅆 ni-ši Menschen, children of men … [[human]]  
 
-𒂠 HUN ≈ 𒂠 SUMUNX •human ≈ Arian in 𒀯𒇽𒂠𒂷 Aries ♈ <> Romaⁿ Sinti •Zigeuner
+𒂠 HUN ≈ 𒂠 SUMUNX •human ≈ Arian in 𒀯𒇽𒂠𒂷 Aries ♈ ⇔ Romaⁿ Sinti •Zigeuner  

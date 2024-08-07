@@ -1,28 +1,28 @@
-𓅿 | duck, bird | 𓅭 𓏏 
+𓅿 | duck, bird | 𓅭 𓏏  
 
 𒄷 ≈  
 𒉅 buru5  	bird / locust  
 𒉆 𒉅 ≈ 𒄷𒎕 🦗 bir₅ bur₅ 𒎕 PIR₂ praying mantis ⇔ bird  
 𒊻 bazbazₓ bazbaz 	𒊺𒄷𒄷 ba-ba-za #paspasu bibad.mušen 𒊺𒄷𒌉𒄷  	"a bird"  
 
-π.eradi "bird" @ Hurrian <> 𓄿 h₃érō herald Bote
+π.eradi "bird" @ Hurrian ⇔ 𓄿 h₃érō herald Bote  
 
 𒄷 bu₃  pag baḫ pájaro पखेरू pakherū पक्षी pakṣī bird papagei pagal > vogel [[𒃲]] [𓅨](𓅨)[𓅪](𓅪)  
-𒄷 bu3! pag baḫ पंछी pañchī  परन्दा parandā "bird"
+𒄷 bu3! pag baḫ पंछी pañchī  परन्दा parandā "bird"  
 𒄷 πaḪUʳ [[π]]ḪUʳ [[bu]]ḪUʳ  
 
-𒉺 pa 𒁇 pa₉ бол bol vol… 𒉺𒃲 Flügel @ Vogel 
-𒉺 pa 𒁇 bar branch "wing" [[𓆃]] @ bird 
+𒉺 pa 𒁇 pa₉ бол bol vol… 𒉺𒃲 Flügel @ Vogel  
+𒉺 pa 𒁇 bar branch "wing" [[𓆃]] @ bird  
 𒉺 pa 𒁇 pa₉ “wing; feathers; top” ⇔ 𓇋 pha [[ob]] [[super]]  
 
-𒇡 buru₁₅ 𓅨 𓅩 very broad : bird 𒋧 swarm
+𒇡 buru₁₅ 𓅨 𓅩 very broad : bird 𒋧 swarm  
 
 𒉢𒁓 buru4 	  	bird of prey ( 𒁓 BUR )  
 𒉢𒅕 buru15 	 	bird of prey  
 𒉢𒁓𒄀𒄷 buru4-sig17 'burusig  < 𒀉𒉢𒁓𒄀𒄷 a2-buru4-sig17 mušen  "a bird"  
-𒉢𒁓𒂂	buru₄dugud	bird…flock	(of crows) 	burudugud		
+𒉢𒁓𒂂	buru₄dugud	bird…flock	(of crows) 	burudugud  
 
-𒉅𒄷	ˢburu₅ sparrow #işşᵇūru 𓅨 𓅩 𓅪 𓅫
+𒉅𒄷	ˢburu₅ sparrow #işşᵇūru 𓅨 𓅩 𓅪 𓅫  
 
 [[missing]] __ bibra ≈ 𒋙𒋗 ≈ 𒋙𒆦·𒐀 piper bird  
 
@@ -33,13 +33,13 @@
 𓅭𓏏 πετεινόν **piteri** ɸatar പറവ  పిట్ట (piṭṭa®) putnys Puten Puter [bird](bird) 𓊪[Tier](Tier)  
 
 
-𒆤𒄷𒄷 buru6 mušen •kite
+𒆤𒄷𒄷 buru6 mušen •kite  
 
-𒄖𒌫𒄷 gu-ur₂ crow
+𒄖𒌫𒄷 gu-ur₂ crow  
 
-𒁓𒄷 bird <> #bit 𓆤𓏏 in 𓏏𓆤 debora <> ĝešbur ᵍWespe wasp 𒄑𒈫𒌋𒄷 ĝeš₂bur₃ 𒄑𒁓𒄷 ĝešburₓ
+𒁓𒄷 bird ⇔ #bit 𓆤𓏏 in 𓏏𓆤 debora ⇔ ĝešbur ᵍWespe wasp 𒄑𒈫𒌋𒄷 ĝeš₂bur₃ 𒄑𒁓𒄷 ĝešburₓ  
 
-# Tier
+# Tier  
 𓅂 tyw طير (ṭīr) ܛܝܪܐ (ṭayrâ) طَائِر (ṭāʾir) тиртя (tirtya) 鳥 とり tori  [Tier](Tier) = bird >  
 tɕiau चिड़िया (ciṛiyā)  鳥類 ちょうるい, chōrui թռչուն tʿṙčʿun txori 鳥 鸟 tiâu > guirá madár  
 цъиу c’iw @ Ossetian < Skythian  
@@ -135,7 +135,7 @@ G47	|[𓅷](𓅷)	|TA	|phain.chick (man)
 G54	|[𓅾](𓅾)	|snD	|Ganter  
 H2	|[𓆀](𓆀)	|pq	|beak  
 
-# extended
+# extended  
 󳮮 󳮯 󳮰 󳮱 󳮲 󳮳 󳮴 󳮵 󳮶 󳮷 󳮸 󳮹 󳮺 󳮻 󳮼 󳮽 󳮾 󳮿 󳯀 󳯁 󳯂 󳯃 󳯄 󳯅 󳯆 󳯇 󳯈 󳯉 󳯊 󳯋 󳯌 󳯍 󳯎 󳯏 󳯐 󳯑 󳯒 󳯓 󳯔 󳯕 󳯖 󳯗 󳯘 󳯙 󳯚 󳯛 󳯜 󳯝 󳯞 󳯟 󳯠 󳯡 󳯢 󳯣 󳯤 󳯥 󳯦 󳯧 󳯨 󳯩 󳯪 󳯫 󳯬 󳯭 󳯮 󳯯 󳯰 󳯱 󳯲 󳯳 󳯴 󳯵 󳯶 󳯷 󳯸 󳯹 󳯺 󳯻 󳯼 󳯽 󳯾 󳯿 󳰀 󳰁 󳰂 󳰃 󳰄 󳰅 󳰆 󳰇 󳰈 󳰉 󳰊 󳰋 󳰌 󳰍 󳰎 󳰏 󳰐 󳰑 󳰒 󳰓 󳰔 󳰕 󳰖 󳰗 󳰘 󳰙 󳰚 󳰛 󳰜 󳰝 󳰞 󳰟 󳰠 󳰡 󳰢 󳰣 󳰤 󳰥 󳰦 󳰧 󳰨 󳰩 󳰪 󳰫 󳰬 󳰭 󳰮 󳰯 󳰰 󳰱 󳰲 󳰳 󳰴 󳰵 󳰶 󳰷 󳰸 󳰹 󳰺 󳰻 󳰼 󳰽 󳰾 󳰿 󳱀 󳱁 󳱂 󳱃 󳱄 󳱅 󳱆 󳱇 󳱈 󳱉 󳱊 󳱋 󳱌 󳱍 󳱎 󳱏 󳱐 󳱑 󳱒 󳱓 󳱔 󳱕 󳱖 󳱗 󳱘 󳱙 󳱚 󳱛 󳱜 󳱝 󳱞 󳱟 󳱠 󳱡 󳱢 󳱣 󳱤 󳱥 󳱦 󳱧 󳱨 󳱩 󳱪 󳱫 󳱬 󳱭 󳱮 󳱯 󳱰 󳱱 󳱲 󳱳 󳱴 󳱵 󳱶 󳱷 󳱸 󳱹 󳱺 󳱻 󳱼 󳱽 󳱾 󳱿 󳲀 󳲁 󳲂 󳲃 󳲄 󳲅 󳲆 󳲇 󳲈 󳲉 󳲊 󳲋 󳲌 󳲍 󳲎 󳲏 󳲐 󳲑 󳲒 󳲓 󳲔 󳲕 󳲖 󳲗 󳲘 󳲙 󳲚 󳲛 󳲜 󳲝 󳲞 󳲟 󳲠 󳲡 󳲢 󳲣 󳲤 󳲥 󳲦 󳲧 󳲨 󳲩 󳲪 󳲫 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 󳲸 󳲹 󳲺 󳲻 󳲼 󳲽 󳲾 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 󳳆 󳳇 󳳈 󳳉 󳳊 󳳋 󳳌 󳳍 󳳎 󳳏 󳳐 󳳑 󳳒 󳳓 󳳔 󳳕 󳳖 󳳗 󳳘 󳳙 󳳚 󳳛 󳳜 󳳝 󳳞 󳳟 󳳠 󳳡 󳳢 󳳣 󳳤 󳳥 󳳦 󳳧 󳳨 󳳩 󳳪 󳳫 󳳬 󳳭 󳳮 󳳯 󳳰 󳳱 󳳲 󳳳 󳳴 󳳵 󳳶 󳳷 󳳸 󳳹 󳳺 󳳻 󳳼 󳳽 󳳾 󳳿 󳴀 󳴁 󳴂 󳴃 󳴄 󳴅 󳴆 󳴇 󳴈 󳴉 󳴊 󳴋 󳴌 󳴍 󳴎 󳴏 󳴐 󳴑 󳴒 󳴓 󳴔 󳴕 󳴖 󳴗 󳴘 󳴙 󳴚 󳴛 󳴜 󳴝 󳴞 󳴟 󳴠 󳴡 󳴢 󳴣 󳴤 󳴥 󳴦 󳴧 󳴨 󳴩 󳴪 󳴫 󳴬 󳴭 󳴮 󳴯 󳴰 󳴱 󳴲 󳴳 󳴴 󳴵 󳴶 󳴷 󳴸 󳴹 󳴺 󳴻 󳴼 󳴽 󳴾 󳴿 󳵀 󳵁 󳵂 󳵃 󳵄 󳵅 󳵆 󳵇 󳵈 󳵉 󳵊 󳵋 󳵌 󳵍 󳵎 󳵏 󳵐 󳵑 󳵒 󳵓 󳵔 󳵕 󳵖 󳵗 󳵘 󳵙 󳵚 󳵛 󳵜 󳵝 󳵞 󳵟 󳵠 󳵡 󳵢 󳵣 󳵤 󳵥 󳵦 󳵧 󳵨 󳵩 󳵪 󳵫 󳵬 󳵭 󳵮 󳵯 󳵰 󳵱 󳵲 󳵳 󳵴 󳵵 󳵶 󳵷 󳵸 󳵹 󳵺 󳵻 󳵼 󳵽 󳵾 󳵿 󳶀 󳶁 󳶂 󳶃 󳶄 󳶅 󳶆 󳶇 󳶈 󳶉 󳶊 󳶋 󳶌 󳶍 󳶎 󳶏 󳶐 󳶑 󳶒 󳶓 󳶔 󳶕 󳶖 󳶗 󳶘 󳶙 󳶚 󳶛 󳶜 󳶝 󳶞 󳶟 󳶠 󳶡 󳶢 󳶣 󳶤 󳶥 󳶦 󳶧 󳶨 󳶩 󳶪 󳶫 󳶬 󳶭 󳶮 󳶯 󳶰 󳶱 󳶲 󳶳 󳶴 󳶵 󳶶 󳶷 󳶸 󳶹 󳶺 󳶻 󳶼 󳶽 󳶾 󳶿  
 
 𒇻𒁍𒌓𒉣𒄷 udu-bu-adab [[mušen]] “a bird”  

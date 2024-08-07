@@ -2,7 +2,7 @@ WATER roots (continuum)
 
 See [𓈗](𓈗) for egyptian variants  
 
-𓈗 sea ≈ 𜎒 su šiwe šiye "water" @ Hurrian
+𓈗 sea ≈ 𜎒 su šiwe šiye "water" @ Hurrian  
 
 𒀀 𒆗  a.kal aquaˡ #illu  
 
@@ -29,14 +29,14 @@ See [𓈗](𓈗) for egyptian variants
 𒀀𒌤  a-de2 "flood, flood season, flooding"  
 𒀀𒌤𒀀 a-de2-a  √[[water]]  
 
-𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | •ᵛidhu ביצה bitza
-𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | •ᵛidhru √water ++? ~Iter : river 𒀀𒇉 ÍD
-𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | եղտիւր ełtiwr
+𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | •ᵛidhu ביצה bitza  
+𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | •ᵛidhru √water ++? ⋍Iter : river 𒀀𒇉 ÍD  
+𓇋 𓂧 𓎛 𓅱 𓇇 𓆰 𓊖 | the Delta marshes | եղտիւր ełtiwr  
 
-𓇆 𓅩 𓈗 | Mediterranean Sea | wꜣḏ-wr ≈ water "big green"  [[PSM]]
+𓇆 𓅩 𓈗 | Mediterranean Sea | wꜣḏ-wr ≈ water "big green"  [[PSM]]  
 
-𓇋 𓂧 𓎩 | pouring rain | #jdr √water
-𓇋 𓂧 𓏏 𓇲 | pouring rain | √wet √water Wetter𓇲 Gewitter
+𓇋 𓂧 𓎩 | pouring rain | #jdr √water  
+𓇋 𓂧 𓏏 𓇲 | pouring rain | √wet √water Wetter𓇲 Gewitter  
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 | dew, pouring rain | water ⇔ wet-rain Wettern weather see 𓊪 𓏏 𓇯 Petrus [[air]]  
 𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑  
 𓇋 𓏏 𓂋 𓈘 | river | 𒀀𒇉 ÍD.Rhein  
@@ -59,7 +59,7 @@ See [𓈗](𓈗) for egyptian variants
 𓃀 𓄑 𓈞 𓇋 𓇋 𓏏 𓈉 | firmament | ⇔ [wasser](water)  
 𓄿 𓊃 𓂋 𓏏 𓇯 | heaven, sky | ⇔ [weiß](white) [wasser](water) ⇔ 𓄿 𓊃 𓐎 bald  أَصْلَع ʾaṣlaʿ ⇔ ash  
 
-eau < آبی âbi™ < Ob < ebb < h₂ep > 𒍱 AB×A ABAᵗ a bath / blue
+eau < آبی âbi™ < Ob < ebb < h₂ep > 𒍱 AB×A ABAᵗ a bath / blue  
 eau < ab < Ob < Ebbe < Elbe alba (white)  
 
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep- ⇔ ϩⲟⲣⲡ horp “wet”  
@@ -177,7 +177,7 @@ water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
 [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 [[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
-# Gewässer
+# Gewässer  
 כ־ב־ס =>  
 כְּבִיסָה a washing, A laundering  
 
@@ -219,8 +219,8 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 
 𒀀𒌑;𒀀𒅇;𒀀𒄷𒋛;𒅇;𒄷𒋛  a-u₂;a-u₃;a-u5;u₃;u5    water   high water  a'u over ≠ Ebbe  hyper ≈ hygh hoch(wasser)  
 
-𓆑 𓂧 𓂐 | sweat |
+𓆑 𓂧 𓂐 | sweat |  
 
 𒀀𒀀𒋗𒉀 waschen 𒀀𒅎 e4-tu15 to water : baden [[𒉀]]=nagér (swim)  
 
-𓇋 𓂧 𓎛 𓅱 𓈇 | the Delta marshes |  •ᵛidhu ביצה bitza 𓈇 bitzwo both parts
+𓇋 𓂧 𓎛 𓅱 𓈇 | the Delta marshes |  •ᵛidhu ביצה bitza 𓈇 bitzwo both parts  

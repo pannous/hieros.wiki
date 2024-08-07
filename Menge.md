@@ -12,18 +12,18 @@
 la mì-ni LÚ.ERIM.MEŠ GIŠ.PAN  
 countless archers  
 
-𒈠𒆷 ma-la mal "however much"
+𒈠𒆷 ma-la mal "however much"  
 
-𒆷 𒈨𒉌 | countless | անհամար anhamar  বেশুমার beśumar 不∑ számtalan
-𒆷 𒈨𒉌 | countless | αμέτρητος amétritos nenumărabil innumerable എണ്ണമറ്റ eṇṇamaṟṟa sin número
-𒆷 𒈨𒉌 | countless | lukematon
+𒆷 𒈨𒉌 | countless | անհամար anhamar  বেশুমার beśumar 不∑ számtalan  
+𒆷 𒈨𒉌 | countless | αμέτρητος amétritos nenumărabil innumerable എണ്ണമറ്റ eṇṇamaṟṟa sin número  
+𒆷 𒈨𒉌 | countless | lukematon  
 
 ⲙⲁⲗⲗⲟⲛ more… ⇔ ameliorate  
 mostly M+N Mengen:  
 
 𓏠 Gemenge Menge mnnaw many @ Berber  
 
-[𓏠](𓏠)𓈖 門 mén plural see [[min]] ene mene miste, ene mene mine mo
+[𓏠](𓏠)𓈖 門 mén plural see [[min]] ene mene miste, ene mene mine mo  
 [𓏠](𓏠)𓈖 門 mén plural see [Gypsies](Gypsies) or below  
 [𓏠](𓏠)  Menge manche many Maß Maat math Mathematik salaMander[𓆈](𓆈)  
 [𓏠](𓏠)  mânâ ܡܢܐ  manû = 𐎎𐎐𐎚 mnt AMOUNT septim=seven •mn count = [għadd](cut) ⋍ cut⇔cattle Q.E.D.  
@@ -43,8 +43,8 @@ few мæнги mængi мæнкъæй mænk’æj
 0 𓅓 ⲙⲙⲟⲛ 'mais-non' ⇔ 0. Memnon?  
 0 𓎫 mull/null  
 0 mono 𓅱𓂝 (with no-one vs solo)  
-1 mono 𓅱𓂝 (alone all-one) 
-1 um un one
+1 mono 𓅱𓂝 (alone all-one)  
+1 um un one  
 2 Snwi 𓈙𓈖𓅱𓇋 ! -- zwei 水 shuǐ šina@Akkat eth'nen@Arab  
 2 men 𒋰𒈫 MIN 门 門 mén zusammen 𓊃  
 3 𓏪 𓏤𓏤𓏤 𓏼 𓏨 S'men -ismn -isn some [[𒎌]] somne ☾☾☾ 三 sān  
@@ -195,9 +195,9 @@ Sanskrit: बहु bahu ⇔ [bird](bird)
 Romansch: bler  
 ∑summen remainder [𓏠](𓏠)𓈖𓏛  
 
-2. MIN 𒈫 𒐖 𒑖 𒋰 𒋰 𒐀 𒑊 𒑲
+2. MIN 𒈫 𒐖 𒑖 𒋰 𒋰 𒐀 𒑊 𒑲  
 
-𒃲 GAL 🐓 gallus in Gemini 	♊ 	𒀯𒈧𒋰𒁀𒃲𒃲 mul.maš₂-tab-ba.gal-gal ∈ Rooster
+𒃲 GAL 🐓 gallus in Gemini 	♊ 	𒀯𒈧𒋰𒁀𒃲𒃲 mul.maš₂-tab-ba.gal-gal ∈ Rooster  
 
 [Gypsies](Gypsies) pronouns  
 
@@ -218,8 +218,8 @@ iii 52 I carried off substantial booty, (which was) without number,
 
 𒈨𒈾𒉡 me-na-nu mi-na-nu "entirely"  
 
-𒈠𒈾𒄩𒀜 ma-na-ḫa-at 
-𒈠𒈾𒄩𒀜 maintenance amounts
+𒈠𒈾𒄩𒀜 ma-na-ḫa-at  
+𒈠𒈾𒄩𒀜 maintenance amounts  
 
-𒈬𒈾𒄴𒄭𒅖 mu-na-aḫ-ḫi-iš
-𒈬𒈾𒄴𒄭𒅖 make prosper
+𒈬𒈾𒄴𒄭𒅖 mu-na-aḫ-ḫi-iš  
+𒈬𒈾𒄴𒄭𒅖 make prosper  

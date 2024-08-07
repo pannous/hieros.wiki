@@ -1,30 +1,30 @@
 Metals are part of a syllable carousel, revolving around roots for 'shine':  
 
-𓅉 Gold Horus חָרוּץ ḥɔrúṣ “gold” 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/
+𓅉 Gold Horus חָרוּץ ḥɔrúṣ “gold” 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/  
 
 𓐍 𓋴 𓋞  χρῡσός khrūsós “gold” chryso christ:shine  
 
-𓈎 𓅱 𓂋 𓂡 "gold miner" @ quarry [[𒆳]]
+𓈎 𓅱 𓂋 𓂡 "gold miner" @ quarry [[𒆳]]  
 
 𓋞 𓋟 𓋠 𓋡 𓋢 𓋣  
 
-𓋞 ≈ 𒆬 ≈ 𒌋𒍝
+𓋞 ≈ 𒆬 ≈ 𒌋𒍝  
 
 𓋞 ≈ ⾦  
 
-𓋞 𓃀 𓅱 𓏥 | gold | إِبْرِيز ⁿʔibrīz ὄβρυζ- ὄβρυζα obryzum “pure gold”   
+𓋞 𓃀 𓅱 𓏥 | gold | إِبْرِيز ⁿʔibrīz ὄβρυζ- ὄβρυζα obryzum “pure gold”  
 
-𓋞 𓃀 𓅱 𓏥 | gold |  𒄷𒌒𒊒𒍑𒄷 ḫuprušḫu “precious metal” > ḫurāṣum 
+𓋞 𓃀 𓅱 𓏥 | gold |  𒄷𒌒𒊒𒍑𒄷 ḫuprušḫu “precious metal” > ḫurāṣum  
 
-𓐍 𓋴 𓋞 ≈ ☉ 🜚 𐂛
+𓐍 𓋴 𓋞 ≈ ☉ 🜚 𐂛  
 
-𓐍 𓋴 𓋞  ḫurāṣum 𒄷𒊏𒍮 ḫu-ra-ṣu  𒄷𒊏𒍣𒅎 ḫu-ra-ṣi₂-im (genitive) 
+𓐍 𓋴 𓋞  ḫurāṣum 𒄷𒊏𒍮 ḫu-ra-ṣu  𒄷𒊏𒍣𒅎 ḫu-ra-ṣi₂-im (genitive)  
 
-𓐍 𓋴 𓋞  kurasig 𒆬𒄀  #hurāşu χρῡσός khrūsós <> 𒄀 GEʳ 𓇔 Gerste Grass 
+𓐍 𓋴 𓋞  kurasig 𒆬𒄀  #hurāşu χρῡσός khrūsós ⇔ 𒄀 GEʳ 𓇔 Gerste Grass  
 
-𓐍 𓋴 𓋞  KU₃ʳGI 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" <> [[kreis]] 𓐍 𓋴 𓋞  חָרוּץ ḥɔruṣ <> 𓅉 Horus
+𓐍 𓋴 𓋞  KU₃ʳGI 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" ⇔ [[kreis]] 𓐍 𓋴 𓋞  חָרוּץ ḥɔruṣ ⇔ 𓅉 Horus  
 
-𓐍 𓋴 𓋞  #khs •KUʳǦI 𒆬𒄀 KU₃ʳGI 𒆬𒆠 KU₃.KI (Old Assyrian)
+𓐍 𓋴 𓋞  #khs •KUʳǦI 𒆬𒄀 KU₃ʳGI 𒆬𒆠 KU₃.KI (Old Assyrian)  
 
 𒄷𒊏𒋢 	ḫu-ra-su gold  
 𒄷𒊑𒍪 	ḫu-ri-zu ⇔ Quartz crystal “a stone”  
@@ -38,12 +38,12 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 𓌈𓋞𓈓 𐀀𐀓𐀫 a-ku-ro argentum अर्जुन árjuna արծաթ arcatʿ  ἀργός  
 𓌈 ἄργ Erz [[𒍏]] URUD  
 
-# pure precious metal
+# pure precious metal  
 𓌁 𓅓 𓋞 𓈒 𓏥 [[Amber]] (Gold)  
-𓋞 𓃀 𓅱 𓏥 | gold | إِبْرِيز ⁿʔibrīz obryzum (“pure gold”)  ὄβρυζος (óbruzos, “pure”)
-𓋞 𓃀 𓅱 𓏥 | gold | ὄβρυζα  𒄷𒌒𒊒𒍑𒄷 ḫuprušḫu “precious metal” > ḫurāṣum 𒄷𒊏𒍮 ḫu-ra-ṣu 𓐍 𓋴 𓋞
-𓋞 𓃀 𓅱 𓏥 | gold | ذَهَب ḏahab ذَهَب ðəhəb' ≠ silber 𓋠 silver
-𓋞 ≈ 𒆬 ≈ 𒌋𒍝
+𓋞 𓃀 𓅱 𓏥 | gold | إِبْرِيز ⁿʔibrīz obryzum (“pure gold”)  ὄβρυζος (óbruzos, “pure”)  
+𓋞 𓃀 𓅱 𓏥 | gold | ὄβρυζα  𒄷𒌒𒊒𒍑𒄷 ḫuprušḫu “precious metal” > ḫurāṣum 𒄷𒊏𒍮 ḫu-ra-ṣu 𓐍 𓋴 𓋞  
+𓋞 𓃀 𓅱 𓏥 | gold | ذَهَب ḏahab ذَهَب ðəhəb' ≠ silber 𓋠 silver  
+𓋞 ≈ 𒆬 ≈ 𒌋𒍝  
 𒆬 KU.BAR Kupfer 𒆬 ⇔ •[cure](kur) 4+4 curve corner [[𓊋]] ...  
 [[𒆬]]𒌓 KÙ.BABBAR Silber ብሩር bərur  
 𒆬[[𒌓]] KU₃.UTU •kvtu فِضَّة fiḍḍa silver  
@@ -61,11 +61,11 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 𒆪𒅆𒊒 	kur-ši-ru ⇔ croesus @ Goth  
 𒆪𒅆𒊒 	profit, success  
 
-𓋞 𓃀 𓅱 𓏥 | gold | ὄβρυζα < 𒂁𒄷𒌋𒌒𒊒𒍑𒄭  DUG.ḫu-u-ub-ru-uš-ḫi /ḫubrušḫi/ “crucible, smelter, melting-pot”
-𓋞 𓃀 𓅱 𓏥 | gold | ὄβρυζα  𒄷𒌒𒊒𒍑𒄷 ḫu-up-ru-uš-ḫu /ḫuprušḫu/ “earthen, metal, precious, container”)
-<> 𒄷𒌒𒊒𒍑𒄭 ḫu-up-ru-uš-ḫi /ḫuprušḫi/ אובריזין ʾaḇrōzōn  𐎃𐎁𐎗𐎘 (ḫbrṯ, “stew-pot”). 
+𓋞 𓃀 𓅱 𓏥 | gold | ὄβρυζα < 𒂁𒄷𒌋𒌒𒊒𒍑𒄭  DUG.ḫu-u-ub-ru-uš-ḫi /ḫubrušḫi/ “crucible, smelter, melting-pot”  
+𓋞 𓃀 𓅱 𓏥 | gold | ὄβρυζα  𒄷𒌒𒊒𒍑𒄷 ḫu-up-ru-uš-ḫu /ḫuprušḫu/ “earthen, metal, precious, container”)  
+⇔ 𒄷𒌒𒊒𒍑𒄭 ḫu-up-ru-uš-ḫi /ḫuprušḫi/ אובריזין ʾaḇrōzōn  𐎃𐎁𐎗𐎘 (ḫbrṯ, “stew-pot”).  
 
-𓋞 𓃀 𓅱 𓏥 | gold | #nbw [[nobel]] secondary reading
-𓋞 𓃀 𓅱 𓏥 | gold | (Kom Ombo) Ombi ternary reading
+𓋞 𓃀 𓅱 𓏥 | gold | #nbw [[nobel]] secondary reading  
+𓋞 𓃀 𓅱 𓏥 | gold | (Kom Ombo) Ombi ternary reading  
 
-𓐍 𓂝 𓅱 𓂧 𓊋 𓏛 | rich | => Krösos 𓈎 𓅱 𓂋 𓂡 "gold miner" 
+𓐍 𓂝 𓅱 𓂧 𓊋 𓏛 | rich | => Krösos 𓈎 𓅱 𓂋 𓂡 "gold miner"  

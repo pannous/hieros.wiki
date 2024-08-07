@@ -1,23 +1,23 @@
 𓆵 𓆶 𓆴 𓆳 󴌴 year 󳻸 󳻹 󳻺 󳻻 󳻼 󳻽 󳻾 󳻿 󳼀 󳼁 󳾈 󳾉 󳾊 󳾋 󳾌 󴁢 󴀼 󴌴  
 
-19 full years + 12-5 months = Great Year
+19 full years + 12-5 months = Great Year  
 
-𓇋 𓏏 𓂋 𓇳 iteration 𒌗 𒂡 𒋛 𒀀 iti.ḫir.si.a time season
+𓇋 𓏏 𓂋 𓇳 iteration 𒌗 𒂡 𒋛 𒀀 iti.ḫir.si.a time season  
 
-# suns = years
-# [[Sun]] [[season]]
-𒊭𒈾𒀜 šanat [[year]] 𒆳𒌅  šat-tu 	“Zeit” 
+# suns = years  
+# [[Sun]] [[season]]  
+𒊭𒈾𒀜 šanat [[year]] 𒆳𒌅  šat-tu 	“Zeit”  
 𒈬 šattum sannat ሰነት sänät 𐎌𐎐𐎚 šnt [šanatu](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C5%A1anat-) 𒌓 ˢUTU ᶻUTU Zeit time "year"  
-𒈬 šattim vs 𒈬𒀭𒈾  MU.AN.NA "Moon" 𒀭𒈾 ˢanno ᵐanno
+𒈬 šattim vs 𒈬𒀭𒈾  MU.AN.NA "Moon" 𒀭𒈾 ˢanno ᵐanno  
 
 𒈬𒀭𒈾 #sanat  𓇳☉☀☼🌞  vs  
 𒈬𒀭𒈾 •Monat mu.an.na 🌑🌒🌓🌔🌕🌖🌗🌘 [[𒈬]] 𒑱𒑱𒀸𒑱 [[𒌍]] [[month]] 𒀀𒉡 mû.nu moon "time" monsun  
 
-𒈬 𒐈 𒄰 3 years
+𒈬 𒐈 𒄰 3 years  
 
 𓇳 արեւ ɑˈɾɛv ⇔ Jahre [[year]]  
 
-𒌓 year in 𒌓	ʸah₃ يعجن ya'jin يجمع yajma' 𒄴 ʸuh يطحن yutḥin "to make paste"  לערבב le'arbev עירב irv 𓇳 orb 
+𒌓 year in 𒌓	ʸah₃ يعجن ya'jin يجمع yajma' 𒄴 ʸuh يطحن yutḥin "to make paste"  לערבב le'arbev עירב irv 𓇳 orb  
 
 [[𒌓]]𒎌 yearmer 𒌓𒎌 jourmer 𒅎𒈠 imma immi(mes) "days" ⇔ 𓇶 𓇳 ᵈrays dreh  
 [[𒌗]] ʸaraḥ [[year]] [[month]]  
@@ -47,7 +47,7 @@
 ⇔  
 𒆳𒋾 yearly #santi 3  
 
-𒈬𒁄𒀀	mu-bal-a	next year 	mubal	míng.paleo 明 𓆶  𒉿𒂖 piel
+𒈬𒁄𒀀	mu-bal-a	next year 	mubal	míng.paleo 明 𓆶  𒉿𒂖 piel  
 
 𓆳 ☼ ☉ ☀  
 
@@ -57,7 +57,7 @@ round 	𒅕𒉿	irpi; ir-pi
 
 𓆳 𓏏 𓏤 | year  
 
-𓏏 𓂋 𓇋 𓆶 𓇳  | tropoi | horoi 1/3 year according to Manetho
+𓏏 𓂋 𓇋 𓆶 𓇳  | tropoi | horoi 1/3 year according to Manetho  
 𓏏 𓂋 𓆵 𓇳 | time, season | √turn iteration ⇔ [[water]]  
 
 𓈖 𓂋 𓇋 𓆵 𓇳 𓂋 𓇋 𓆵 𓇳 | periodically | 年 nián nyearn  
@@ -104,4 +104,4 @@ round 	𒅕𒉿	irpi; ir-pi
 𓏏 𓂋 𓆵 𓇳 | time, season | turn ⇔ khuriega year  
 𓏏 𓂋 𓇋 𓆵 𓏮 𓅱 𓇳 𓇳 | (dual/3) seasons | tri-jahren trisuns / three-yearen sunsuns / three-suns = seasons (4 / Trier! / ⇔ san.dray day! dry dreh … 'Tag' removed! day is Anglic invention/import!  
 
-𒊭𒀜𒁴 ša-at-tim šattim zeiten suntime
+𒊭𒀜𒁴 ša-at-tim šattim zeiten suntime  

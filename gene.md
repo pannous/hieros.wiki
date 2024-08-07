@@ -2,14 +2,14 @@ see [con](CON) [and](and) [add](add) creation genesis root and [PIE](PIE) for ge
 
 Gene > Sein 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺 gin "Sein"  
 
-𒌉 ≈ ZA²TUR in 𒌉𒁹 Saturn #GENNA Gene
+𒌉 ≈ ZA²TUR in 𒌉𒁹 Saturn #GENNA Gene  
 
 𒍢 ZE zoon ≈ [[gene]]  
 
-𒃶 KÁM GAN	gene 𓃹 [[sein]] sei! hé "he be; be he; be it"
+𒃶 KÁM GAN	gene 𓃹 [[sein]] sei! hé "he be; be he; be it"  
 𒃶 	gan	[[gene]] [[gyne]]	bear young; child-bearing  
 
-𒁺 RE₆/GIN > 𒁼 origin [[gene]]
+𒁺 RE₆/GIN > 𒁼 origin [[gene]]  
 
 𒄘	gun₂ 𒄘𒌦 gu₂un √[[gene]]	yield; load;  √coin: rent, tax, tribute; a unit of weight		#biltu  
 𒄘 gùⁿ ganz 𒄘𒀭𒂠	gu₂an-še₃ 'total' 𒄘𒂗 gu.en 𒄘𒋛𒀀 gùⁿsi.a  
@@ -49,4 +49,4 @@ Genie 'Venus' Gvyn Queen Gyne:
 
 𒀾𒆲 as-kun sagen causeᵍ [[s]]gene  
 
-𓆑 𓎼 𓈖 | defecate, shit | 𓆑-gene <> √Fekalien
+𓆑 𓎼 𓈖 | defecate, shit | 𓆑-gene ⇔ √Fekalien  

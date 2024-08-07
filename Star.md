@@ -1,7 +1,7 @@
 𒀭 𓇼 𓇻 𓇽 󴁾 󴁿 󴂀 󴂁 󴂂 󴂃 󴂄 󴂅 󴂆 󴂇 󴃯 󴃰 󴃱 󴃲 󴃳 󴃴  
 [𓅆](𓅆)  
 [[𓅩]]  
-[[𓇼]] 𓎼 𓈖 𓄡 𓏏 𓇼 "star" genistar gemini Gestirn concert <> 𓍲 𓈖 𓏌 𓅱 𓍶 circle <<<
+[[𓇼]] 𓎼 𓈖 𓄡 𓏏 𓇼 "star" genistar gemini Gestirn concert ⇔ 𓍲 𓈖 𓏌 𓅱 𓍶 circle <<<  
 [[𓇼]] Sabturn 𓋴 𓃀 𓇼 spikes > Saturn, Sabath < [[Sambet]]  
 [[𓇽]] Du’ort dort dwAt **Tot**  
 [[𓇻]] δwA: star δuan : stern  
@@ -15,7 +15,7 @@
 [[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
 4 cardinal directions  
 4 [[side]]s sidere sīdus “star; constellation” ⇔ [[set]] [[sit]] [[steh]] Stunden  
-sidereal (of or relating to the stars) 
+sidereal (of or relating to the stars)  
 
 𒅄 𒋲·𒆳 𒇹²·𒍝²·𒆳 ĝeštae Gestirn 𒄑 cis "cyprus" ≈ 𒆜  
 
@@ -28,7 +28,7 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 
 стъалы st’aly  
 
-𓋴 𓃀 𓇼 𓏤 | star | •CCB 𐩫𐩥𐩫𐩨 kwkb ኮከብ kokäb old "cis" reading 
+𓋴 𓃀 𓇼 𓏤 | star | •CCB 𐩫𐩥𐩫𐩨 kwkb ኮከብ kokäb old "cis" reading  
 
 𓋴 𓃀 𓄿 𓇼 𓇳 sbtara star  
 
@@ -46,51 +46,51 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 𒀯𒀭	mul-an	mulan	heavenly star  
 
 
-𐘥 #KE цӏцӏа ccʼa ⲥⲓⲟⲩ 𒀯 kakkabu 𐎋𐎁𐎋𐎁 כוכבא kōḵəḇā ኮከብ kokäb ကြယ် krai khao 星 chheⁿ ふし husi
-𐘥 #KE <> 𒄩𒀸𒋼𒅕𒍝 kusterza / ḫasterza > ἀστήρ astḗr > ⵉⵜⵔⵉ itri "star" 
+𐘥 #KE цӏцӏа ccʼa ⲥⲓⲟⲩ 𒀯 kakkabu 𐎋𐎁𐎋𐎁 כוכבא kōḵəḇā ኮከብ kokäb ကြယ် krai khao 星 chheⁿ ふし husi  
+𐘥 #KE ⇔ 𒄩𒀸𒋼𒅕𒍝 kusterza / ḫasterza > ἀστήρ astḗr > ⵉⵜⵔⵉ itri "star"  
 
 
-# Star List
-# [[planets]]
-𒀭 Mars
-𒀭𒈹 Ištar Venus
+# Star List  
+# [[planets]]  
+𒀭 Mars  
+𒀭𒈹 Ištar Venus  
 
-𒀸𒍗 INA.uš Venus 𒀸𒁁 DELE.BAT 𒌤𒇷𒁁  DE.LE.BAT <> γ Virginis
-𒀭𒀝 Nabu ܢܵܒ݂ܘܿ m nawo Mercury
-𒄞𒌓 GU₄.UD Mercury <> 𒀫𒌓 AMAR•KUR <> 
-𒄞𒌓 GU₄.UTU•RAD عُطَارِد ʕuṭārid Mercury
-𒋼𒌓 TE.BABBAR Jupiter
-𒀭𒌓𒀠𒋻 BABBAR.AL.TAR Jupiter
-𒌉𒁹 Saturn 𒌉 ≈ ZA²TUR #GENNA [[Gene]] 
+𒀸𒍗 INA.uš Venus 𒀸𒁁 DELE.BAT 𒌤𒇷𒁁  DE.LE.BAT ⇔ γ Virginis  
+𒀭𒀝 Nabu ܢܵܒ݂ܘܿ m nawo Mercury  
+𒄞𒌓 GU₄.UD Mercury ⇔ 𒀫𒌓 AMAR•KUR ⇔  
+𒄞𒌓 GU₄.UTU•RAD عُطَارِد ʕuṭārid Mercury  
+𒋼𒌓 TE.BABBAR Jupiter  
+𒀭𒌓𒀠𒋻 BABBAR.AL.TAR Jupiter  
+𒌉𒁹 Saturn 𒌉 ≈ ZA²TUR #GENNA [[Gene]]  
 
-# [[zodiac]]s see [[watch]]es
+# [[zodiac]]s see [[watch]]es  
 
-𒋼𒋼 TE.TEʳ η Tauri	𓃾 𓄀 Taurus
+𒋼𒋼 TE.TEʳ η Tauri	𓃾 𓄀 Taurus  
 
-𒀳 ᶠURU "The Seed-Furrow" <> Virginis Παρθένος Parthénos π.ⲑⲟⲩⲙⲉ thoume
-𒀳 ᶠereš4 ≈ vereǧ "Virgo"  𒋼𒐀  𒄮𒐀 
-𒀳 ABSIN3 𒆠𒀸𒀸  𒀯𒀳 absinnu "Virgo" #šer'u Cassiopeia
+𒀳 ᶠURU "The Seed-Furrow" ⇔ Virginis Παρθένος Parthénos π.ⲑⲟⲩⲙⲉ thoume  
+𒀳 ᶠereš4 ≈ vereǧ "Virgo"  𒋼𒐀  𒄮𒐀  
+𒀳 ABSIN3 𒆠𒀸𒀸  𒀯𒀳 absinnu "Virgo" #šer'u Cassiopeia  
 
-𒀸𒂟 sig₅ Ζυγόν Zugón 𓍝 "Libra" 𒂟 ζυγαριά zygariá scales  #RIN₂ erin9
+𒀸𒂟 sig₅ Ζυγόν Zugón 𓍝 "Libra" 𒂟 ζυγαριά zygariá scales  #RIN₂ erin9  
 
-𒄖 ᴬGU Aquarius zodiac
+𒄖 ᴬGU Aquarius zodiac  
 
-𒀯𒀯 as  𒀖𒀖 MULₓMULₓ(ÁB.ÁB) Pleiades
+𒀯𒀯 as  𒀖𒀖 MULₓMULₓ(ÁB.ÁB) Pleiades  
 
 
-𒋼𒆳𒃻𒄙𒉡𒉡 	 	MUL₂-KUR-ša₂-DUR-nu-nu	η Piscium
-𒋼𒄱𒃻𒊕𒂠 			MUL₂-⸢ar₂⸣-[ša₂-SAG-ḪUN 	α Arietis
-𒋛𒃻𒈧 				 	SI-ša₂-MAŠ₂ 						β Capricorni
-𒋛𒈧 					 	SI-MAŠ₂ 								β Capricorni
-𒋩𒇀𒃻𒍇 				ŠUR-GIGIR-ša₂-ULU₃  		ζ Tauri
-𒋩𒇀𒃻𒋛 				ŠUR-GIGIR-ša₂-SI 				β Tauri
-𒀸𒃻𒅆𒀳 				DELE-ša₂-IGI-ABSIN 			γ Virginis <> Venus
-𒄊𒄱𒃻𒌨𒀀 			GIR₃-ar₂-ša₂-UR.A 			β Virginis <> "Lion's Foot"
-𒊕𒌨𒀀  				SAG-UR.A 								ε Leonis "Lion's Head"
-𒋼·𒃻𒊕𒄈𒋰 		MUL₂-x-ša₂-SAG-GIR₂.TAB β/δ Scorpii
-𒋼𒆳𒃻𒅗𒋻𒈭𒉺		MUL₂-KUR-ša₂-KIR₄-šil-taḫ-PA  ϑ Ophiuchi
-𒈗 / 𒆳   α Leonis ?
-𒈦𒈦𒄱 β Geminorum
-𒂟𒃻𒍇 RIN₂-ša₂-ULU₃ α Librae
+𒋼𒆳𒃻𒄙𒉡𒉡 	 	MUL₂-KUR-ša₂-DUR-nu-nu	η Piscium  
+𒋼𒄱𒃻𒊕𒂠 			MUL₂-⸢ar₂⸣-[ša₂-SAG-ḪUN 	α Arietis  
+𒋛𒃻𒈧 				 	SI-ša₂-MAŠ₂ 						β Capricorni  
+𒋛𒈧 					 	SI-MAŠ₂ 								β Capricorni  
+𒋩𒇀𒃻𒍇 				ŠUR-GIGIR-ša₂-ULU₃  		ζ Tauri  
+𒋩𒇀𒃻𒋛 				ŠUR-GIGIR-ša₂-SI 				β Tauri  
+𒀸𒃻𒅆𒀳 				DELE-ša₂-IGI-ABSIN 			γ Virginis ⇔ Venus  
+𒄊𒄱𒃻𒌨𒀀 			GIR₃-ar₂-ša₂-UR.A 			β Virginis ⇔ "Lion's Foot"  
+𒊕𒌨𒀀  				SAG-UR.A 								ε Leonis "Lion's Head"  
+𒋼·𒃻𒊕𒄈𒋰 		MUL₂-x-ša₂-SAG-GIR₂.TAB β/δ Scorpii  
+𒋼𒆳𒃻𒅗𒋻𒈭𒉺		MUL₂-KUR-ša₂-KIR₄-šil-taḫ-PA  ϑ Ophiuchi  
+𒈗 / 𒆳   α Leonis ?  
+𒈦𒈦𒄱 β Geminorum  
+𒂟𒃻𒍇 RIN₂-ša₂-ULU₃ α Librae  
 
-𒋛𒀀𒀭𒍝 DIR AN ZA clouds were in the sky
+𒋛𒀀𒀭𒍝 DIR AN ZA clouds were in the sky  

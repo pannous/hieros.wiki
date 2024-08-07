@@ -4,7 +4,7 @@
 
 [[𓊖]] [[KAR]]  
 [[𓐍]]𓇳𓇶 [KARAD](Kurd) Kreis car عربية circle  
-[[𒉽]] in 𒉽𒀀𒉌 ≈ 𒆳 cairn, mountain @ Hurrian
+[[𒉽]] in 𒉽𒀀𒉌 ≈ 𒆳 cairn, mountain @ Hurrian  
 [[𓏴]] cross [[𒉽]] KUR₂ [[χ]]  ⇔ γροθ ⇔ [[Kreis]] [[𓐍]] [[kur]] [[𓊖]] !  
 ⊕ XOR ;)  
 
@@ -12,7 +12,7 @@
 𐘾 𐀏 LINEAR-A/B SYLLABLE KA 𔕆 𔕇 𔕈 𐙝 𐙟  
 𐘿 𐀤 LINEAR-A/B SYLLABLE QE [[3]]/[[4]]  
 
-𓂂 qurt 𓈎 𓂋 𓏏 𓂂 
+𓂂 qurt 𓈎 𓂋 𓏏 𓂂  
 
 𐘾 Ka 𐤈 Ṭa < CA  
 
@@ -63,7 +63,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓂓](𓂓) Kar = kWerken ergon urge work ⇔ kardan कर्मन् kárman գործ ɡɔɾż Gorki …  
 [𓐍](𓐍)[𓇳](𓇳) KurRad 𐀏𐃏𐀤𓊕〇 Kreis 𒄥 kurru كُرَة kura@AR! кура کره kore Gyros şar chariot > 𐃏 ROTA/[Ratha](Ratha)  
 [𓐍](𓐍)[𓇳](𓇳) Circle Kugel 𒄥 GUR गोला golyó គោល kool ку́ля f kúlja 구 gu globus globula ⇔ ball  
-[[𓂂]] khorᵗ 𓈎 𓂋 𓏏 𓂂 խորշ xorš חור khor соҡор carved cavity 
+[[𓂂]] khorᵗ 𓈎 𓂋 𓏏 𓂂 խորշ xorš חור khor соҡор carved cavity  
 [[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 | testicles |  ყვერი q̇veri კვერცხი ḳvercxi კუერცხი ḳuercxi  *ḳwerc₁x- 𓎛 𓌳 𓄿 𓆇 ?  
 [[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 чуурга çuurga@Tuvan  carreg@Welsh  
 [[𓊖]] ⇔ 𓌨 𓂋 𓅱 𓀀 𓏥 men | Kurio, Kurd @ Kur …  
@@ -249,7 +249,7 @@ gross גרויס gûasu? μακρός makrós 𐌼𐌹𐌺𐌹𐌻𐍃 μεγά�
 [[𒊭]] KAR/ša 𓊖 𒌷𒄩𒀜𒌅𒊭 Ḫattuša = HattiKar Attica  
 [[𒃼]] Gar [Karum](https://en.wikipedia.org/wiki/Karum_(trade_post)) 𒈦𒄘𒃼 Tigris  
 [[𒃼]] Gar 𒀀𒃼 (a[gar](kur)) [A.GAR3] **Acker** = 𒅊 A Gar > gal 𒃲  
-[[𒆦]] court 𓊖 in 𒆠𒁲 𒀠 kiʳdiᵃˡ 𒂦𒆦  bad₃ #kisal Kursaal "courtyard"
+[[𒆦]] court 𓊖 in 𒆠𒁲 𒀠 kiʳdiᵃˡ 𒂦𒆦  bad₃ #kisal Kursaal "courtyard"  
 [[𒋼]] in 𒋼𒀀𒈨 gar.mi cairn, heaps [[𒋼𒀀]]  
 [[𒃸]] KAR 𒋼𒀀 KA₁₁ quay  
 [[𒆸]] *Berg / *Gebail : 𒆸 GaB 𒆸 uPQu block *PAQ 𒇇 bock (ewe) book?  
@@ -432,7 +432,7 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 𓊖 "shield" kurša@Hittite  
 𓊖 "Heer" kuršašša- (military) @ Luwian  
 
-# QUART
+# QUART  
 𒍝 4 Ч ч četyre четꙑре ЧⲦⲞⲞⲨ qvtour quatro  
 𒆸 KUR₄ [[KUR]]4 𓊖 [[KUR]]  
 𒄯 UR5 ≈ four < 𒄯 ḪAR kör karika gyűrű 고리 gori кру̑г •[[KAR]] "ring"  
@@ -445,4 +445,4 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 
 Қиыр Шығыс Qiyr Şyğys Far East  
 
-𐎠𐎣 𐎢 𐎳𐎨𐎡𐎹𐎠 (a-k-uʳ-f-c-i-y-a /Ākuʳfačiyā/) Akaufačiya 𒀀𒆪𒉿𒄿𒅖 a-ku-pi-i-iš Akupīš "Mountaineers"
+𐎠𐎣 𐎢 𐎳𐎨𐎡𐎹𐎠 (a-k-uʳ-f-c-i-y-a /Ākuʳfačiyā/) Akaufačiya 𒀀𒆪𒉿𒄿𒅖 a-ku-pi-i-iš Akupīš "Mountaineers"  

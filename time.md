@@ -1,28 +1,28 @@
 TIMES: '𓊗' * × 1.stern 2.ter 3.rd 4th 5t  
 
-𓏏 𓄿 𓄿 𓏏 𓏯 𓇳 ta'at 𒌓 tit Zeit "this time" ( Allen Ba p.300…)
+𓏏 𓄿 𓄿 𓏏 𓏯 𓇳 ta'at 𒌓 tit Zeit "this time" ( Allen Ba p.300…)  
 
-𓏏 𓂋 𓇋 𓆵 𓇳 | tropoi | horoi 1/3 year according to Manetho
-𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | timer timen زمان zamān زمان ziman 𓊃 𓊗
+𓏏 𓂋 𓇋 𓆵 𓇳 | tropoi | horoi 1/3 year according to Manetho  
+𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | timer timen زمان zamān زمان ziman 𓊃 𓊗  
 
-𓇋 𓏏 𓂋 𓇳 iteration 𒌗 𒂡 𒋛 𒀀 iti.ḫir.si.a time season
+𓇋 𓏏 𓂋 𓇳 iteration 𒌗 𒂡 𒋛 𒀀 iti.ḫir.si.a time season  
 
 
-ⵉⵜⵔⵉ itri "star" < ἀστήρ astḗr
+ⵉⵜⵔⵉ itri "star" < ἀστήρ astḗr  
 
 𓊗 [[𒌓]] [[𓇽]] ⇔ [[dura]][[tion]]  
 
-𒀭𒌓 AN.UTU / AN.TUM 
+𒀭𒌓 AN.UTU / AN.TUM  
 
-𒀀𒉡 a.nu anno "time" 
-𒀀𒉡 mû.nu moon "time" 𒈬𒀭𒈾
+𒀀𒉡 a.nu anno "time"  
+𒀀𒉡 mû.nu moon "time" 𒈬𒀭𒈾  
 
 time < tempora < zämpora [[𓊃]][[𓊪]][[𓊗]] > [[sambet]] zämän ዘመን semaine septimānus [[7]] [[month]]  
 
 [[𒌓]] tam time in 𒀸𒌓𒈬 	aš-tam-mu tavern  
 
-𒌁 time in 𒀸𒌁𒍣 "in the time of"
-𒌁 time ≈ Tanne (fir)
+𒌁 time in 𒀸𒌁𒍣 "in the time of"  
+𒌁 time ≈ Tanne (fir)  
 
 [[𓉔]] [[𓄿]] 𓏛 𓏥 | time | hour < ho'air  
 𓉔 𓄿 𓇳 𓏥 | life-time | era < houra < … [[gero]] < [[KUR]] … > chrono  
@@ -32,7 +32,7 @@ time < tempora < zämpora [[𓊃]][[𓊪]][[𓊗]] > [[sambet]] zämän ዘመ�
 𓉔 𓂋 𓅱 𓇳 𓏤 | day, daytime | jHournaray jirom jourm joum  
 𓉔 𓂋 𓅱 𓇳 𓏤 | day, daytime | hRay > [[ray]]  
 
-𓊃 𓊪 𓊗 <> 𓊗 𓊪 𓊃 *pażVd- Dravidian 𓆶 "time, sun, day, morning"
+𓊃 𓊪 𓊗 ⇔ 𓊗 𓊪 𓊃 *pażVd- Dravidian 𓆶 "time, sun, day, morning"  
 
 𓊃 𓊪 𓊗 | occasion, chance, venture, success, condition | ^^  
 𓊃 𓊪 𓊗 | (as in two TIMES a day) times, twice | zp>ps>fs fois في fi    -իցս -icʿs  
