@@ -89,3 +89,31 @@ https://en.wiktionary.org/wiki/aequus#Latin
 𒈬𒊭𒀠𒇷𒈬𒌝 mu-ša-al-li-mu-um mušallimum
 𒈬𒊭𒀠𒇷𒈬𒌝 who brings peace <> Muslim Moslem 
 مُسْلِم (muslim, “one who submits”) ?
+
+
+
+
+
+𒁲 (SILIM)
+
+𒋗𒌌𒈬𒌝 (šu-ul-mu-um)
+𒋗𒌌𒈬 (šu-ul-mu)
+𒂄𒈬 (šul-mu)
+𒁲𒈬 (SILIM-mu, šul₃-mu)
+𒋗𒇻𒌝 (šu-lu-um) (construct state)
+𒋗𒈝 (šu-lum) (construct state)
+
+𒊭𒀠𒈠𒆪   𒋗𒇻𒌝𒅗    𒋗𒌒𒊏𒄠    (𒋗𒈝𒆠 𒋗𒌒𒊑𒅎)
+ša-al-ma-ku šu-lu-um-ka šu-up-ra-am (šu-lum-ki šu-up-ri-im)
+[šalmāku šulumka šupram (f: šulumki šuprīm)]
+I'm well. Write me about your well-being.
+
+𒀭𒈾𒉡𒌝 𒋗𒌌𒈬𒌝 [annānum šulmum] ― an-na-nu-um šu-ul-mu-um ― here (everything) is fine
+
+𒈪𒅎𒈠 𒌑𒌌 𒊭 𒈾𒀀𒁴 𒋗𒌌𒈬𒌝
+mi-im-ma u₂-ul ša na-a-dim šu-ul-mu-um
+[mimma ul ša na'ādim, šulmum]
+there is nothing to worry about, (everything) is well.
+
+𒀀𒈾 𒅀𒅆𒅎 𒋗𒌌𒈬𒌝 [ana yâšim šulmum] ― a-na ia-ši-im šu-ul-mu-um ― I am well.
+𒀀𒈾 𒅗𒅆𒅎 𒇻 𒋗𒌌𒈬𒌝 [ana kâšim lū šulmum] ― a-na ka-ši-im lu šu-ul-mu-um ― May you be well!

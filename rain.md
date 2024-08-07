@@ -3,7 +3,11 @@
 𓇶 rāduⁿ ≈ 𓇲 rain  
 
 𓇶 𒀀𒀭𒎌 #zunni 𓇶 snow rayn rain  
+𓇶 ዝናብ zənab sanji @ Niger–Congo 
+𓇶 išena	@ Hurrian	
 𓇶 ҫумӑр śumăr  
+
+rain 	
 
 𒅐 AĜAR5 ақәоура akʷowra а-қәа́ a-kʷá ᠠᡤᠠ aga √[[aqua]] "rain"  
 𒅐 AĜAR5 > ہور hawar, hawr ہاور háwr "rain"  

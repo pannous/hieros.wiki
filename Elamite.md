@@ -6,7 +6,7 @@ The closest living relative of Elamite may be [[Brahui]]
 
 𒇽𒂊𒆷𒈬𒌑 [LÚ] e-la-mu-ú [Leute] Elamites  
 
-see [[Elam]] [[Susa]] 𜎒𜑰𜎂 Sušina @ Iran  
+see [[Elam]] [[Susa]] 𜎒 𜑰𜎂 Sušina @ Iran  
 see Medes  
 
 Elamite cuneiform ≈ 2200 BC replacing Proto-Elamite and Linear Elamite.
@@ -507,6 +507,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜐰 𜒑 si 𔖢 su super 𜒦? spear spitze 𓋴 𓊪 𓂧 𓏏 𓇮 “spitz” 𓏙 ⇔ zu 𜐈 𜒨 𜐮 𜐯 𜐰  
 𜐰𜎼𜑐 siah ich sah "I saw"  
 𜒚 sa ≈ 𔒂 sar = horn ⇔ 𓇮 𜐰  
+𜎒 su 水 shuǐ šiwe šiye "water" @ Hurrian
 𜎒 sea seat 𔕐 sit 𜎏 SS vs 𜎎 mar 𜎐 𓈗 𒈝 NUM 𔓳 𔓴 𔓵  
 𜎒 Susa 𜎒𜑰𜎂 Sušina shining Susanna 𓇶  
 𜎒 su old reading šu 𜎏 𜎐 𜎑 𜎒 ≠ 𜎎 , now 𜎐 𜎑 ma!  

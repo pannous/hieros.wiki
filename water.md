@@ -2,6 +2,8 @@ WATER roots (continuum)
 
 See [𓈗](𓈗) for egyptian variants  
 
+𓈗 sea ≈ 𜎒 su šiwe šiye "water" @ Hurrian
+
 𒀀 𒆗  a.kal aquaˡ #illu  
 
 [[𒀀]] mû [[𒈨]] ME maim marine “water” in  

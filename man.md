@@ -401,3 +401,6 @@ If a man has knocked out the tooth of a man of his own rank, his tooth will be k
 
 𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 a-wi-lim me-eḫ-ri šu  
 𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 man of his own rank  
+
+taɣe, tae "der Mann" @ Hurrian <> tiša:heart tiye:name 𓏏 𓇋 𓂇, 𓏏 𓅱 𓏏 𓀾 title 	 
+person ≈ π.taršuwa-ni @ Hurrian

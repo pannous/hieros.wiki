@@ -237,3 +237,6 @@ Unlikely: 't' modifier
 
 # gunu as word
 𒁯 gunuₓ (SI@g) <> 𒋜 su₄ 𒋠	sig₂ գյուղ gyuğⁿ 村 cūn #gunu "dwelling"
+
+# semitic marker
+𒉈 NEᵒ [[new]] 𒉋𒀸 nēwas [[𒉋]] #edēšum "new"

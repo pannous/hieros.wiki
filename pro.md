@@ -1,5 +1,8 @@
 # pro > par (equal [[pair]]) < 𐎁𐎋𐎗 bkr בכור bkhor ?
 
+𓃾 𓄀 par
+𓁶 𓊪  paɣi [[head]] @ Hurrian
+
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore for pre per für para 
 

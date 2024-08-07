@@ -38,3 +38,7 @@ tèːt-à	tête toːy-ˈa	dȅb Top huːpʼ-e Haupt @ Omotic
 𓂋𓎡[[𓄯]]  
 
 𒀀 •HA in 𒀀𒍝𒀜 ha.a.ad head < Haupt < cept 𒍝𒀀𒀜 capital  
+
+# pro
+𓃾 𓄀 par
+𓁶 𓊪  paɣi [[head]] @ Hurrian

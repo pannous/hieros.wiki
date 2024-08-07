@@ -4,6 +4,7 @@
 
 [[𓊖]] [[KAR]]  
 [[𓐍]]𓇳𓇶 [KARAD](Kurd) Kreis car عربية circle  
+[[𒉽]] in 𒉽𒀀𒉌 ≈ 𒆳 cairn, mountain @ Hurrian
 [[𓏴]] cross [[𒉽]] KUR₂ [[χ]]  ⇔ γροθ ⇔ [[Kreis]] [[𓐍]] [[kur]] [[𓊖]] !  
 ⊕ XOR ;)  
 
@@ -443,3 +444,5 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 𒇻 ಕುರಿ kuri கொறி koṟi గొఱ్ఱె goṛṛe خَرُوف ḵarūf > Schaf כֶּבֶשׂ Turkic *sarïk ոչխար očʿxar һарыҡ сурӑх surăh كَبْش kabš  
 
 Қиыр Шығыс Qiyr Şyğys Far East  
+
+𐎠𐎣𐎢𐎳𐎨𐎡𐎹𐎠 (a-k-uʳ-f-c-i-y-a /Ākuʳfačiyā/) Akaufačiya 𒀀𒆪𒉿𒄿𒅖 a-ku-pi-i-iš Akupīš "Mountaineers"

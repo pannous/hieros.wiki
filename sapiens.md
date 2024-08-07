@@ -2,6 +2,7 @@
 
 [[𒍪]] zu ≈  
 [[𒇴]] ešēbu uššubu 𓋴 𓃀 𓇼 𓄿 𓀜  
+𓃀 𓇼 pal- "know" @ Hurrian ( 𒀭 el ) => causative	
 𓋴 𓃀 𓇼 𓄿 𓀜 “teaching, learning” ⲥⲁⲃⲟ ⲥⲃⲱ ‘learn’ ⇔  𓋴 𓂋 𓐍 𓏜  
 𓋴[𓐟](𓐟)𓄿𓇋[[𓋷]]𓀁 sapiens sophie  
 𓋴 𓍑 𓀁 | adviser ? | sophist sophie ⇔ spect 𓍑 pyro inspire  
@@ -9,6 +10,8 @@
 𓋴 𓊪 𓂧 𓅱 𓇮 | "the perceptive" | sapiens "Spitze" (elite)  
 
 𓋴 𓃀 𓀁 𓈖 𓎡 | •causal form of  
+
+𒅆𒁍𒌓 ši-bu-ut šībūt "testimony"
 
 𓇼 ≈ 𒀭 in 𓋴 𓃀 𓇼 sapiENt [[sapiENs]] 𒀭 AN ≈ EN  
 

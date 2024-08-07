@@ -4,8 +4,11 @@
 囗 kou kʲap@Luri Klappe  
 𒅗 kùl @ Sudanic
 
+
 𒉿𒄿 PIᴿIˢ ƥresse "mouth" Fresse (lost plural) π 𓂋  
 𒉿𒄿𒋙𒉡 pi-i šú-nu Phressen "their mouths"  ( plural pronoun )  
+
+𓅮 𓂋 faši fresse @ Hurrian ( 𓂋 os)
 
 
 𓅓 𓄈 mel₃ meli₂ مِل mil مل mol Maul монгон #nemlû ⲛⲁϩⲃⲓ nahbi •nambilu nam.hals? *mońŋe моңон Manchu ᠮᠣᠩᡤᠣᠨ monggon  

@@ -151,7 +151,21 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𒆬𒌓 sol☼bar 🜛  ☽  
 [[𒆬]][[𒌓]] KÙ.BABBAR Silber ብሩር bərur  
 𒆜𒁍 	kas-pu kaspum ⇔  
-𓐍 𓋴 𓋟 kasbu כֶּסֶף késeph 𓋠 kasipur 𒆬silber  
+𓐍 𓋴 𓋟 kasbu כֶּסֶף késeph 𓋠 kasipur 𒆬 [[ge]]silber ܟܣܦܐ kespā 𐎋𐎒𐎔 ksp
+
+𒆬𒌓 𒅇 𒍣𒁀𒀜 ṣi-ba-at ṣibas "silver and interest" 
+
+𒆬 (KU₃, KUG) (Old Babylonian)
+𒆬𒌓 (KU₃.BABBAR, KUG.BABBAR)
+𒆬𒊕 (KU₃.SAG, KUG.SAG) (Standard Babylonian, rare)
+𒄤𒁍 (kas₃-pu)
+𒆜𒁍 (kas-pu)
+𒁉𒁍 (kas₂-pu)
+𒅗𒊍𒉺𒄠 (ka-as-pa-am) (accusative)
+𒅗𒀾𒉺𒄠 (ka-as₂-pa-am) (accusative)
+𒅗𒊍𒉿𒅎 (ka-as-pi-im) (genitive)
+𒅗𒉺𒅁 (ka-sap) (construct state)
+
 
 𓋠 silver, money  
 𓌈 𓋞 𓈓 | silver, money | bạc bai.jin 白銀 백은 (baegeun) ብሩር bərur  

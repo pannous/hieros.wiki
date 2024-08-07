@@ -1,4 +1,6 @@
-𓄿 𓆷 𓍯 𓃭   | Assyria | late orthography  
+𓄿 𓆷 𓍯 𓃭 𓈉 | Assyria | #ꜣšꜣwꜣrw late orthography  
+
+𐎠𐎰𐎢𐎼𐎠 a-θ-u-r-a /aθurā/ Assyria
 
 𒀀𒄯𒊒 	toponym for Syria and the West, younger child  
 

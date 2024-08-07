@@ -1,4 +1,5 @@
 𒍑𒈨𒁕  ᶠuš-me-da  "a type of meat" #ᶠušmedû 
+𒍜 UZU uʒi @ Hurrian
 
 [[𒈦]] MAŠ < •meta in [[meat]] 
 

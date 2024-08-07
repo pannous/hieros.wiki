@@ -1,6 +1,8 @@
 [[con]] mit misma [[𓏇]] comme wie, one & [[same]] as, ϩⲓⲧⲉⲛ, ⲟⲩⲱⲧ, like  	[[𓏕]] look like  
 
-GIN GIM 𒁶 KIM 𒆠𒈠 1. kin 2. kum- [[com]] comme ÄQUATIV  
+𒆠𒈠 kīma 𒆠𒄿𒈠 ki-i-ma كَمَا kamā, “like” כְּמוֹ kəmó, “like” 𒆠𒈨𒂊 (ki-me-e) 
+
+𒁶 KIM GIN GIM 𒆠𒈠 1. kin 2. kum- [[com]] comme ÄQUATIV  
 
 𒁶𒋾𒅀 kim-ti-ia my kin, family  
 

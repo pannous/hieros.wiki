@@ -14,6 +14,7 @@
 
 𒆳 𒂦	kur-bad₃ kurbad	κορυφή koruphḗᵗ copete 𓁶 "mountain top"
 
+𒉽 KÚR in 𒉽𒀀𒉌 ≈ 𒆳 cairn, mountain @ Hurrian
 
 𒄯𒊓𒉡 	ḫur-sa-nu KurShanᶻ 山 mountain  
 𒄯𒊓𒉡 	ḫur-sa-nu KurShanᶻ > къушъхьэ q°ŝḥă  

@@ -1,5 +1,6 @@
 [𓀦](𓀦)  
 
+https://en.wiktionary.org/wiki/%27-l-k
 
 𓂾 leg vs regal  
 𒁺𒁺 laḫ₅ vs 𒁺 RE₆  

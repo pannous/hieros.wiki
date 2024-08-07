@@ -1,3 +1,5 @@
+𓈉
+
 There are four words for 'land':  
 2. [𓈇](𓈇)  taui : two lands / towns  
 2. [𓈋](𓈋) [dval](Dual) valley Tal / tell 𓏏  

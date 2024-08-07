@@ -9,7 +9,7 @@
 [[𒅗]] zu₂ ⋍ Zahn in 𒅗𒄠𒋛 “ivory”  
 [[𒊓]] sa  
 [[𒍞]] Zahn  
-[[𒍝]] ZA  
+[[𒍝]] ZA 𒍝𒄢 Zahn 
 [[𒄑]] C abstract  
 [[𒃸]] GÁN Zahn  
 [[𐎘]] THANNA  

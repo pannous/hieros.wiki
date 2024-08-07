@@ -8,6 +8,9 @@
 𒍝𒂊𒈾 za-e-na ohne Sie "except you"  
 
 # Not @ [[naut]] 𓈖
+
+𒈾𒀜𒋫 natta not @ Hittite
+
 𓈖 𓆑 𓄿 𓂋 𓇾 𓈇 𓏤 | lost | never-terra?  
 𓈖 𓂋 𓂡 | fear (someone), overawe | √Not ⇔ emergency  
 

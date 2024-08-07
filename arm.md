@@ -1,6 +1,6 @@
 𓂝 𓂞 𓂡 𓂠 𓂦 𓂟 𓂤 𓂢  
 
-[[𓂝]] [[𒁕]]  
+[[𓂝]] [[𒁕]]  DA 𓂞
 [[𓂝]] [[𒀉]]  Letter Á AR Arm 𐌰𐍂𐌼𐍃 अस aṃs 𒀀[[𒄷]] ע aḫu, áhi meaning: arm [𓂝](𓂝) < μάρη márē brachiom  
 [[𓂡]] [[𒀉]] ϣⲱⲃϣ šōbš 𒀉 ≈ 𒁕 𒐑 š+abs šōbš < 𒆏 GÙB  
 [[𓂡]] [[𒆏]] GÙB GUB3 𓎼 𓃀 𓅡 GAB₂ (left) arm  𐀂-𐀠-𐀀 ᵍy-pi-a •gypia "arm" •Geberhand  

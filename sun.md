@@ -10,7 +10,7 @@
 𒄭 = 𒎗 Ši ⇔ 𒃻 šá 𒋩 ŠAR 𒐼 ⇔ Ashur 𒀭𒊹 Aššur 𒀸𒐼  
 𒄭 ḫiˡ •HEL ˢhelio < solar < šure  
 
-𒀭𒌓 Šamaš  
+𒀭𒌓 Šamaš ≈ šimigi @ Hurrian
 
 𒀯 šun₂ "shine" 🟡  
 

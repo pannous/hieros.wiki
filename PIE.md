@@ -32,20 +32,20 @@ C Kazakh Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R
 [D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) old Andaman&Japan! Ainu C1a1,C2,D & Jomon N9b 90% replaced by O ⋍300BC  
 [E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) Ethiopian Africa E1b1b Natufians! E3b Elba+Greek+Lybia E1b1b1b 2ⁿᵈ wave EU  
 [F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Father Fakirs Pakistan Oman & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) F>GHIJK>MNOPQRSLT  vs µF  
-[G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgia, Mesolithic & Megalithic Europe [[EEF]]!  
+[G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgian Gründer, Mesolithic & Megalithic Europe [[EEF]]!  
 [H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) historic Eurasia, Harappan (Dravidian) mtDNA  < N  HV Danube+Mesopotamia (Sicily,Jordan)  
 [I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK) & [[EEF]]!  
-J Jews J1 Semitic J2 Caucasian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Eurasian founders! Elba⇨Harappa J2b [Iran](https://public.tableau.com/profile/vagheesh)  
+J Jews [J1](https://en.wikipedia.org/wiki/Haplogroup_J-M267) Semitic [J2](https://en.wikipedia.org/wiki/Haplogroup_J-M172) ᴶGeorgian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) ᴶIonian ᴶEurasian ᴶGründer Elba⇨Harappa J2b [Iran](https://public.tableau.com/profile/vagheesh)  
 K Costal Kashmir ⇨ Oceania C  
-L Lost 25k BP Harappan Maykop! (with J2a) Balochistan 28% L mtDNA Eve @ Africa  
-M maternal mitochondrial mtDNA @ India  
-N Nordic Sibiria | mtDNA @ Eurasia  
-O Oceania & Ost-Asien (Han…)  
+[L](https://wikiwandv2-19431.kxcdn.com/_next/image?url=https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Distribution_Haplogroup_L_Y-DNA.svg/640px-Distribution_Haplogroup_L_Y-DNA.svg.png&w=640&q=50) Lost Elamites 25k BP Harappan Maykop (with J2a) Balochistan 28% L mtDNA Eve @ Africa "Lybia" 
+[M](https://en.wikipedia.org/wiki/Haplogroup_M-P256) Malay @ New Guinea only | maternal mitochondrial mtDNA @ India  
+[N](https://en.wikipedia.org/wiki/Haplogroup_N-M231) Nordic Sibiria | mtDNA @ Eurasia  
+[O](https://en.wikipedia.org/wiki/Haplogroup_O-M175) Oceania & Ost-Asien (Han…)  
 P Paleo Pakistan ⇨ Q,R!  
-Q Queer Turk, Inuit, Oceania, Americas  Aurignacian (with N, R + M, U) ⇨ Q1a Huns@EU  
+Q Queer Cuban Americas by Turk, Inuit, Oceania, Aurignacian (with N, R + M, U) ⇨ Q1a Huns@EU Khvalynsk 
 [R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-[Iran…](https://public.tableau.com/profile/vagheesh) µR > U  R0>HV  
 S mtDNA @Australia  
-[T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Titans in [Thebes](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png) and [Tigris](https://public.tableau.com/profile/vagheesh) & Troy  
+[T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Taš-Templar Titans in [Thebes](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png) [Tigris](https://public.tableau.com/profile/vagheesh) & Troy  
 [µT](https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml) mtDNA Danube Udmurts(Uralic) Lebanon Lisboa Egypt Auvergne-Rhône (less Anatolia!)  
 U mtDNA @ Gravettian ⇨ U5b Uyghur BMAC Paleolithic Europe U4 25% Corded Ware & Catacomb culture  
 V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia (Danube,Jordan) almost exclusively! > K < R  
@@ -61,14 +61,14 @@ V [HV](https://eupedia.com/europe/Haplogroup_HV_mtDNA.shtml) Sicily+Mesopotamia 
 
 Genetic homeland:  
 ![image](https://user-images.githubusercontent.com/516118/34798436-5a1743aa-f65c-11e7-94a8-0f7ecaf3addf.png)  
-In other countries the brotherhood of kings formed a superimposed international elite ruling the natives. A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a golden eye implant. 99% of modern [R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) descends from R1a1a (M417), a subclade that clearly expanded from the Bronze Age onwards. R1b Maykop, Mosopotamia, Levant, GB! J2 Tyre, Ray, Elam vs J1 Arab. Admixture of R1a,R1b,J2 moving SE.  
+In other countries the brotherhood of kings formed a superimposed international elite ruling the natives. A queen of [Jiroft](https://en.wikipedia.org/wiki/Jiroft_culture) in Iran ⋍3000BC was 1.80 tall with red hair and a golden eye implant. 99% of modern [R1a](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) descends from R1a1a (M417), a subclade that clearly expanded from the Bronze Age onwards. R1b Maykop, Mesopotamia, Levant, GB! J2 Tyre, Ray, Elam vs J1 Arab. Admixture of R1a,R1b,J2 moving SE.  
 
 <!-- First wave replaced Mesolithic Europe  G2a was the dominant lineages of Neolithic farmers and herders who migrated from Anatolia to Europe between 9,000 and 6,000 years ago.-->  
 
 These genetic traits were carried by the Copper Kings:  
 
-[G2a](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Gigalithic G-PF-3147 Germany-Georgia (Maykop)! First wave replaced [Mesolithic](C1a2) Europe 7k-4k BC.   Interesting seaborne(!) pottery in Caucasus 80% Neolithic Anatolia, Iran, Rome G2a-L497 Alps cereal farmers, together/trading with J2a herders:  
-[J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) seafaring Mediteran, Caucasian, Turk, Kura-Araxes, Minoan, Jewish, Harappan! civilisations! cattle, goats, wine,oil & metal [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
+[G2a](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Gigalithic Gründer G-PF-3147 Germany-Georgia (Maykop)! First wave replaced [Mesolithic](C1a2) Europe 7k-4k BC.   Interesting seaborne(!) pottery in Caucasus 80% Neolithic Anatolia, Iran, Rome G2a-L497 Alps cereal farmers, together/trading with J2a herders:  
+[J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) Jewish, Ionian, seafaring Mediteran, Caucasian, Turk, Kura-Araxes, Minoan, Harappan! civilisations! cattle, goats, wine,oil & metal [J-Z600](https://www.yfull.com/tree/J-Z600/) vs J2b1 Arabian  
 R1b1a1* 6400bp [L23](https://www.yfull.com/tree/R-L23/) Second wave cattle herders, [Ashkenazim](https://en.wikipedia.org/wiki/Genetic_studies_on_Jews#Y-DNA_of_Ashkenazi_Jews), Chad!  
 R1a1a1 8500bp-5500bp [M417](https://www.yfull.com/tree/R-M417/) Second wave: horse riders herding cattle  
 T2 titans rare in europe but very Egyptian & Caucasian (+Alps) T1a=semitic shepherds with Scythian G1 and Berber E-V13  

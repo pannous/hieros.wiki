@@ -4,6 +4,8 @@ Rhein Rhône ῥεῦμα rheûma > 𒈝 LUMᵃ “stream, flow”
 
 𓆛 ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα arrain @ basque  
 
+Rioni რიონი main river of Georgia Φᾶσις Phᾶsis
+
 Urin urine urina οὖρον oûron ⇔ Lithuanian jūra “sea” वार् vār “water” Avestan 𐬬𐬀𐬭 var, “rain” [[𓂻]]  
 
 𒀀𒇉 ÍD.r 𓇋 𓏏 𓂋 𓈘 water  

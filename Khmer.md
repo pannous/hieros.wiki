@@ -1,5 +1,7 @@
 Black = Khmer 𓆎𓅓𓏜  (vs Red Khmer)  
 
+𓆎 𓅓 𓏜 < time-ri,tima-ri black timbre @ Hurrian
+
 Khm𓏜, «Kaiman» name of [human](Human) 𓆎𓏏𓀀𓁐𓏥 / Egypt(ians) 𓆎𓏏𓊖𓏏  
 
 Black Chemie/Magie Kummer ⇔  char 𓌨 care 𓐍 khr 𓐍 Gray ⇔ Kala = black  

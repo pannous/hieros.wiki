@@ -159,3 +159,6 @@ using full [[𓂋]] χοῖροn ⋍ corn
 𒈣𒁶𒁶 boat-builder, boatman
 
 𒀀𒇉 𒀀𒇉 ÍD-ÍD (nârâti) rivers
+
+𓋴 𓃀 𓍿 𓄑 𓀁 | laugh | ge-baku 𒀀𒅆 bu₄igi 𒁀𒆪𒌋 ba-ku-u bakū كَى bakā בָּכָה bɔḵɔ́ 
+𓋴 𓃀 𓍿 𓄑 𓀁 | laugh | 𒅆𒀀𒅆𒀀 ši.bu₄igi.a #šubakū (to cause to laugh)

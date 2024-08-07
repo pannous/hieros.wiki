@@ -1,5 +1,7 @@
 [𓂻](𓂻) courir ⇔ [[circle]]  ח-ג-ג chag ⇔ [[go]]  
 [[𓁹]] OKU- [[ge]] 𐌲𐌰  
+[[𓊄]] zieh
+[[𓎁]] 𐎠𐎡𐎫𐎡𐎹 a-i-t-i-y 𐀂𐀍𐀳 i-jo-te  𒄿𒋾 i-ti iti एति éti 𒄿𒄿𒀀𒀜𒋫 i-ya-at-ta ити iti “goes”
 
 𒁺	ĝen gehn gehen "go" 가
 
