@@ -20,19 +20,19 @@ Greco-Roman iconographic forms as their familiar counterparts
 
 Egyptian |  Dendera | Western | Astrological Signs  
 ---------|---------|---------|-----
-Osiris 	| Ram & 2 shepherds! | Aries  
-Amun-Ra | Bull |	Taurus | + Orion
-Seth 	| Twins | Gemini | including gallus rooster
+Osiris 	| Ram & 2 shepherds! | Aries | 󳔏󳔞󳒁󳌨󳙶
+Amun-Ra | Bull |	Taurus | + Orion 󳉙 
+Seth 	| Twins | Gemini | including gallus rooster 󳙝
 Bastet | Crab |	Cancer  | crib 𓐍 𓊪 𓈙 𓄗
 Anubis | Lion |	Leo | on Hydra (water snake / sledge)
-Thoth | Plow-man 	| Virgo | Lady with Mirror + Anubis? + Raven 
-Geb 	| Scales | Libra | (Lion 2)  
+Thoth | Plow-man 󳄿·󳙑/󳙝 | Virgo | Lady with __ + Anubis? + Raven 
+Geb 	| Scales 󳊜𓍝 | Libra | (Lion 2) 󳢐 𒂟 ṢÂB ≈ Geb
 Mut 	| Scorpion | Scorpio  
 Hapi | Archer!	| Sagittarius  
 Horus |	Capricorn! | Capricorn  
 Sekhmet |	Aquarius | Aquarius  
 Isis 	| 2 Fish 𓊪 𒇥 | Pisces | 𓊪 Pegasus Pond / Field & Andromeda
-⇨ 2 Fisher @ Aries ( Eridanus / whale )  
+⇨ 2 Fisher 󳋶󳔏 @ Aries ( Eridanus / Whale )  
 
 Starting 1 o'clock, clockwise  
 
@@ -45,15 +45,18 @@ Confusion between 2*Taurus and Lamb & Aries ?
 Plejaden im Sternbild Stier fehlen?  
 
 Ursa Minor depicted as a [[jackal]] 𓃢 
-Ursa Major is 𓄗 crib 𓐍 𓊪 𓈙 𓄗 @ crab! 
+Ursa Major is 𓄗 crib 𓐍 𓊪 𓈙 𓄗 @ crab! 󳆬
 Crab / Cancer above lions head instead of right to it : confusion / shift
 Draco correct 𒊊 Urs confusion / shift ?
+Cassiopeia / Perseus / Andromeda 󳈍 / Camelopardalis / Cepheus ≈ 𓃻 Monkey ???
+Auriga 󳉾 󳔌 󳑧 󳒯 𓋛
+󳡸 
 
 Aquarius is represented as the flood god Hapy  
 𓐑 𓊪 𓇋 𓇋 𓀭 Hapy (one of the four sons of Horus)  
 𓎛 𓊪 𓐑 𓇋𓇋 Hapy Hrupi < Therapy  
-𓎛 𓂝 𓊪 𓏮 𓈘||Nile|  
-𓎛 𓂝 𓊪 𓏮 𓈘 𓈗 𓀭||(divinity) Hapy (Nile god)|hRapy Haor⇔! harpy! The.Rapy therapy Hrapy rapids Eu.ropa / 河 hé ⇔ Hao ⇔ heilig Helios … ← +++ / Sarapis=OsirAPIS! 𐤀𐤎𐤓𐤔𐤌𐤓 Achar.Shamar Osirxamar ⇔ Dionysios / 𐤀𐤎𐤓𐤔𐤌𐤓 OxarShemar ⇔ Sumer? 𐤀𐤎𐤓𐤔.𐤌𐤓 Osiris.Mar?  
+𓎛 𓂝 𓊪 𓏮 𓈘 | Nile |  
+𓎛 𓂝 𓊪 𓏮 𓈘 𓈗 𓀭 | (divinity) Hapy (Nile god)|
 
 similarities of unfamiliar iconology with the three surviving tablets of a Seleucid zodiac and both relating to kudurru ('boundary stone')  
 "a complete copy of the Mesopotamian zodiac"  

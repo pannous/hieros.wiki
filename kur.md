@@ -432,7 +432,7 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 𓊖 "shield" kurša@Hittite  
 𓊖 "Heer" kuršašša- (military) @ Luwian  
 
-# QUART  
+# QUART
 𒍝 4 Ч ч četyre четꙑре ЧⲦⲞⲞⲨ qvtour quatro  
 𒆸 KUR₄ [[KUR]]4 𓊖 [[KUR]]  
 𒄯 UR5 ≈ four < 𒄯 ḪAR kör karika gyűrű 고리 gori кру̑г •[[KAR]] "ring"  

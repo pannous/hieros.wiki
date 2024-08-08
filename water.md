@@ -1,10 +1,12 @@
 WATER roots (continuum)  
 
+𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water 𒀀𒇉 ÍD iter
+
 See [𓈗](𓈗) for egyptian variants  
 
 𓈗 sea ≈ 𜎒 su šiwe šiye "water" @ Hurrian  
 
-𒀀 𒆗  a.kal aquaˡ #illu  
+𒀀𒆗  a.kal aquaˡ #illu  
 
 [[𒀀]] mû [[𒈨]] ME maim marine “water” in  
 𒄯𒈝𒆳 𒈨   ḫur-ḫum-mat.me  water -foam [[𒄯]]  
@@ -177,7 +179,7 @@ water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
 [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 [[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
-# Gewässer  
+# Gewässer
 כ־ב־ס =>  
 כְּבִיסָה a washing, A laundering  
 

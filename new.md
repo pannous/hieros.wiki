@@ -74,3 +74,5 @@ new moon 𓊪 𓊃 𓂧 𓈖 𓇷 ⇔ 𓊪 𓋴 𓆓 “nine” •pičid > ви
 
 𒅕𒊑𒁍 ᵇer-re-bu  
 𒅕𒊑𒁍     intruder, new arrival  
+
+𓐍 𓈖 𓇓 𓅱 𓀭 | Khonsu Moon(god) | चन्द्र candra [[new]] [[moon]]  

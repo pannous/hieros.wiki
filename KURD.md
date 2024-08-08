@@ -1,4 +1,4 @@
-[[KAR]] court cult as ethnonym  
+[[KAR]] court cult as ethnonym  󳅉 󳅊 󳃶 󳃷
 [Kur](kur) / [Getae](Getae) [[Guti]] (Hill people)  
 [[kurdish]]  
 𒄩𒋾 Ḫatti = 𓐍𓏏𓍔𓄿𓌙 [[Goth]] [[Kurd]]i [[Crete]]s  
