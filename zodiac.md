@@ -1,4 +1,4 @@
-# 𒀯 zodiac  
+# 𒀯 zodiac
 
 𒀭𒀯 AN.MUL animal in zodiac 𒋼𒋼 Tauri ( 𒋼 TE ≈ 𓃾 𓄀 )  
 
@@ -18,7 +18,7 @@ Greco-Roman iconographic forms as their familiar counterparts
 
 Egyptian |  Dendera | Western Astrological Signs  
 Osiris 	| Lamb & 2 shepards! | Aries  
-Amun-Ra | Bull |	Taurus  
+Amun-Ra | Bull |	Taurus (und Fuhrmann)  
 Seth 	| Twins | Gemini (including gallus rooster)  
 Bastet | Crab |	Cancer  
 Anubis | Lion |	Leo (on snake/sledge)  
