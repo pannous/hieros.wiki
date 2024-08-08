@@ -8,7 +8,7 @@ leather worker
 builder  
 reed worker  
 wisdom:  
-shepard's hut  
+shepherd's hut  
 the sheepfold  
 knowledge to pile up glowing charcoals  
 

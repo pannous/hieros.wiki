@@ -4,7 +4,9 @@
 
 [Dendera_zodiac](https://en.wikipedia.org/wiki/Dendera_zodiac)  
 [dendera ceiling](https://josemariabarrera.com/dendera/)  
-![](https://i.pinimg.com/originals/b9/24/53/b92453c6c7eb044dd2e57e435cbc977c.jpg)  
+![Dendera_zodiac](https://i.etsystatic.com/21959470/r/il/2ec8a7/2174897836/il_1588xN.2174897836_5cfy.jpg)
+![Dendera_zodiac BW](https://i.pinimg.com/originals/b9/24/53/b92453c6c7eb044dd2e57e435cbc977c.jpg)  
+![Constellation Map](https://skymaps.com/store/posters/Constellation-Night-Sky-Star-Map-Wall-Decal-large.jpg)
 
 36 figures representing the 36 asterisms used to track both the  
 36 forty-minute "hours" that divided the Egyptian night, as well as the  
@@ -18,7 +20,7 @@ Greco-Roman iconographic forms as their familiar counterparts
 
 Egyptian |  Dendera | Western | Astrological Signs  
 ---------|---------|---------|-----
-Osiris 	| Lamb & 2 shepards! | Aries  
+Osiris 	| Ram & 2 shepherds! | Aries  
 Amun-Ra | Bull |	Taurus | + Orion
 Seth 	| Twins | Gemini | including gallus rooster
 Bastet | Crab |	Cancer  | crib 𓐍 𓊪 𓈙 𓄗
@@ -43,7 +45,7 @@ Confusion between 2*Taurus and Lamb & Aries ?
 Plejaden im Sternbild Stier fehlen?  
 
 Ursa Minor depicted as a [[jackal]] 𓃢 
-Ursa Major is 𓄗 crib 𓐍 𓊪 𓈙 𓄗 "Schenkel"
+Ursa Major is 𓄗 crib 𓐍 𓊪 𓈙 𓄗 @ crab! 
 Crab / Cancer above lions head instead of right to it : confusion / shift
 Draco correct 𒊊 Urs confusion / shift ?
 
@@ -71,7 +73,7 @@ Aquarius 		♒ 	𒀯𒄖𒆷 mul.gu-la "Great One" 𒄖 ᴬGUʳᵃ Aquarius ᴬG
 Pisces 			♓ 	𒀯𒉆𒄷𒈤  mul.sim-mušen.MAḪᴬ "Great Swallowˢ" Dove Tails  
 
 Noteable differentiations:  
-♈ hired shepards ≈ 1/𓃙 •Zigeuner ⇔  𒂠 𓃝 Khmun Amun  
+♈ hired shepherds ≈ 1/𓃙 •Zigeuner ⇔  𒂠 𓃝 Khmun Amun  
 ♍ Virgin ≈ 1/Furrow   chaste ≈ 1/𓌹  
 ♓ ≈ 𓆛𓆜 ≈ 1/𓅨𓅩  
 
