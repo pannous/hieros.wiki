@@ -25,7 +25,7 @@ In the hierarchy of inventions, axes play an important role with many very diffe
 [[𓌏]] 𔘝 #FALX “sickle” ≈ 𓄿 𓐍 𓌳 •falcon in •falsk 𓄿 𓋴 𓐍 𓌴 | sickle 
 [[𓌳]] 𓄿 𓋴 𓐍 𓌴  ≈ a'секꙑра sekyra szekerce siekiera scure секи́ра sekíra "axe" <>
 [[𔔼]] 𓐍 𓊪 𓈙 •kirpeš kirvis [[carve]] 𓈎 𓄿 𓂋 𓏤 𓆓 𓏮 𓈖 𓄿 𓈔 גַּרְזֶן גרזן garzen ☑  
-[[𓄘]] Haxen ≈ האַק hak Hacke in 𓐍 𓊪 𓈙 𓄗 𓀜 ≈ "battle-axe" "Ursa Mayor"
+[[𓄘]] Haxen ≈ האַק hak Hacke in 𓐍 𓊪 𓈙 𓄗 𓀜 ≈ "battle-axe" "Ursa Major"
 [[𓌹]] hoeᵇ 𓄣 𓃀 Hieb  “hatchet” [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]]  ʰaxe <> plough 𓃀 𓈔
 [[𓌪]] কুঠাৰ kuthar cutter "axe" [[cut]]
 

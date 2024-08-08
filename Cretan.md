@@ -194,7 +194,7 @@ Sorted:
 󲁢 󲁣 󲇔 󲃲 󲃳 󲀻 󲊳 󲍧 | [[Taur]] 𐘄 TO 𐀵 toʳ  
 󲋴 󲋵 󲋶 󲋷  󲋹  󲌀 󲌁 󲋥 󲌆 | 𓄚 Taurus zodiac constillation?  
 󲏞 󲏘 󲏙 󲏚 󲏜 󲌋 󲏳 󲏹 󲁠 󲁨 󲋣 : 󲏺 󲌉 󲌊 󲍫 󲋝 󲁭 󲋊 󲋌 󲏵 󲏷 󲍵 󲌖 󲌗 | ibex capre capricorn  
-󲁫 󲌧 󲋢 󲏱 󲏲 󲋗 | 𔙃 𔔁 pork pig ⇔ Bear Ursa Mayor / minor  
+󲁫 󲌧 󲋢 󲏱 󲏲 󲋗 | 𔙃 𔔁 pork pig ⇔ Bear Ursa Major / minor  
 󲃼 󲃽 󲊉 󲇌 󲃾 󲃿 󲊛 󲎫 󲎚 󲏔 󲁯 󲁰 󲁱 󲁬 󲈅 󲁮 | 𐙄 𐁂 𐂋 𐂊 hog / sau / wau / 𐁂 AU 𐙼 𐚲 𐜶 𐀢 ?  
 󲈉 󲃶 󲃷 󲁤 󲅻 | 𐘏 QI 𐀥 qi sheep 𐘑 𐂇 𐂆 𐘐 𐚽 ⋍ 𐘕 cattle  
 󲇀 󲃺 󲉼 󲁥 󲁦 󲁧 󲇃 󲃻 󲊽 󲎷 | 𐁒 𐘒 𐂉 𐘔 𐂈 𐘓 𐚾 𐘔𐙂 𔑷 capre 𓍕 gender  

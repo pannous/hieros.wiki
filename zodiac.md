@@ -16,19 +16,21 @@ Only in Dendera
 Greco-Roman iconographic forms as their familiar counterparts  
 
 
-Egyptian |  Dendera | Western Astrological Signs  
+Egyptian |  Dendera | Western | Astrological Signs  
+---------|---------|---------|-----
 Osiris 	| Lamb & 2 shepards! | Aries  
-Amun-Ra | Bull |	Taurus (und Fuhrmann)  
-Seth 	| Twins | Gemini (including gallus rooster)  
-Bastet | Crab |	Cancer  
-Anubis | Lion |	Leo (on snake/sledge)  
-Thoth | Plow-man 	| Virgo (Lady with Mirror + Anubis?)  
+Amun-Ra | Bull |	Taurus | + Orion
+Seth 	| Twins | Gemini | including gallus rooster
+Bastet | Crab |	Cancer  | crib 𓐍 𓊪 𓈙 𓄗
+Anubis | Lion |	Leo | on Hydra (water snake / sledge)
+Thoth | Plow-man 	| Virgo | Lady with Mirror + Anubis? + Raven 
 Geb 	| Scales | Libra | (Lion 2)  
 Mut 	| Scorpion | Scorpio  
 Hapi | Archer!	| Sagittarius  
 Horus |	Capricorn! | Capricorn  
 Sekhmet |	Aquarius | Aquarius  
-Isis 	| 2 Fish 𓊪 𒇥 | Pisces  ⇨ 2 Fisher @ Aries  
+Isis 	| 2 Fish 𓊪 𒇥 | Pisces | 𓊪 Pegasus Pond / Field & Andromeda
+⇨ 2 Fisher @ Aries ( Eridanus / whale )  
 
 Starting 1 o'clock, clockwise  
 
@@ -40,7 +42,11 @@ Confusion between 2*Taurus and Lamb & Aries ?
 
 Plejaden im Sternbild Stier fehlen?  
 
-Ursa Minor depicted as a [[jackal]]  
+Ursa Minor depicted as a [[jackal]] 𓃢 
+Ursa Major is 𓄗 crib 𓐍 𓊪 𓈙 𓄗 "Schenkel"
+Crab / Cancer above lions head instead of right to it : confusion / shift
+Draco correct 𒊊 Urs confusion / shift ?
+
 Aquarius is represented as the flood god Hapy  
 𓐑 𓊪 𓇋 𓇋 𓀭 Hapy (one of the four sons of Horus)  
 𓎛 𓊪 𓐑 𓇋𓇋 Hapy Hrupi < Therapy  
