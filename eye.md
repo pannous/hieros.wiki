@@ -57,3 +57,5 @@ kuck PIE *kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक�
 
 𒄿𒄢 i-gul iqūl 𓁹 ыкылас ıkılas ئاگاداری agadarî Acht(ung) игътибар iğtibar
 𒄿𒄢 pay attention
+
+Vega eye of Eagle(≈Swan) polar star 12000 BC!

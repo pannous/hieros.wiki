@@ -202,9 +202,11 @@ Little Twin as Star (Castor & Pollox)
 Little Twin as Zodiac 𒀯𒈦𒌋𒌋 𒀯𒈦𒋰?
 GeMini 2
 
+Rigel ≈ Regel "Right-Leg" of Orion
 
 Fish under Goat-Fish modern Dolphin above!
 
+Dog < Draco / Cepheus / Camelopardalis 𓄚
 The Dog ≈ canes venatici ≠ canis minor/major:
 The Dog (top left of Scales) 󳈌 󳈍 󳈎 + 𓄚 ! ≠ 
 Mad Dog (below Scorpio) ≠ 
@@ -240,3 +242,10 @@ Eagle = Aquila AND Swan !
 𒄑𒅆𒌉𒌉	ĝeš ligima 𒍨𒁍 ziqpu "culmination" @ fifth list first tablet 
  synchronize water clocks with constellations passing through the meridian.
 "hour stars" listed in Hipparchus' commentary
+
+# 12000 BC
+Vega, the brightest star in summer replaced Deneb in Swan (old Eagle) as polar star! This might have had quite an impact on the perception of the world! Eagle hovering in the center
+Vega wāqi' (Arabic: واقع) "falling" or "landing" via 
+an-nasr al-wāqi' (Arabic: النّسر الْواقع), "the falling eagle"
+
+Deneb ذنب الدجاجة Dhanab al-Dajājah "tail of the hen/swan"
