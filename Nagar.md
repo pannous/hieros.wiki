@@ -1,15 +1,19 @@
-[𓊖](𓊖) Nagar = Sahar [𓊖](𓊖) sacred holy court!  
+[𓊖](𓊖) Nagar = Sahar sacred holy court!  
 
 𜎂𓊖𜎂 ≈ Nagar ligature in [[Indus]]
 
-𓌴𓊖 Nagar 1. Neo-Gar <> Novgorod, New York ( new gorky, newcastle )
+𓌴𓊖 Nagar 1. Neo-Gar <> Novgorod, New York ( new gorky, newcastle, Neustadt )
 𓈖𓊖 Nagar 1. Nau[[Kar]] <> Naukratis
+𓏌𓊖 Nagar "cultivated place" @ Semitic
 
 𓊖 #nwt Novgorod 𒈾𒄖 na-guʳ [[NAGAR]] 𓊖 enclave see [[Uruk]]
 
 𓊖𓈖𓇋𓇋𓏲𓏏  Novgorod 'Niwt' (sic)  
 
 𓏌𓊖 Nagar <> 𒀭𒂗𒆠 ᵈEN-KI Enki Lord of the Earth, creator of mankind, 𒂊𒀀 Ea Ia Aos [[John]]
+
+⚠️ Nagar = Tell Brak ⚠️ 3rd BC Nawar 
+
 
 𓆄 𓆄 𓊕 [[𓈸]] Nekhen (Hierakonpolis [[nagar]]) El Kab "Shrine", Goddess Nekhbet •necro-Ba'at  𓇑 𓃀 𓏌 𓏏 <> 𓈖𓏏𓂋𓏯 𓅐 ⲛⲟϣⲉⲣ 
 
@@ -52,3 +56,4 @@ Nagar ⇔ Našar ⇔ Nys / Ašar !?!
 East of the mound lies a dried lake named "Khatuniah" which was recorded as "Lacus Beberaci" (the lake of Brak) Khatti Barbari yes!  
 
 𒈔 4*LU ⇔ [[Kur]]u? ([[𒇽]] Lu = Leute / •Roman?)  
+

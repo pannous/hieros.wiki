@@ -2,6 +2,9 @@
 𓈌 𓏏 𓏤 #ꜣḫt Achter  [[𓈌]]  𒉿𒅈𒅗 wa-ar-ka wārka  
 [[𒂕]] EĜER אָחוֹר acħer agter [[achter]] •aghter > "after"  
 [[𓇥]] 𓂋 𓀜 | end, hinder |  
+𒌌𒌅 ulᶠtu after
+𒌌𒌅 ulˣtu achter
+
 atrás behind @ Portu  ⇔ detrás  
 אָחוֹר acħer behind  
 אחורי acħeri behind  

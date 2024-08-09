@@ -86,3 +86,8 @@ Meroitic nob, meaning "slave"
 ج ن ب j-n-b “to go aside”, “to go far off in a direction”, ”to remove to a distance”, “to be remote”, “to change” or “to veer”, “to take off one's clothes” or “to lay them aside”
 
 https://en.wikipedia.org/wiki/Nobiin_language
+
+
+𒋤 su₃ /suř/ <> [[south]] distant, remote
+𒋤 SUD šud/šut/šuṭ <> [[south]] distant, remote
+𒋤 SUD šud/šut/šuṭ steady 𓆓 𓂧 𓊽  long-lasting, long-lived

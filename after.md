@@ -4,6 +4,8 @@
 
 𒂕 EGIR eĝir arku™ aghter after
 
+𒌌 ULᵠ in ULᵠTU after 𒌌𒌅 ulˣtu achter
+
 𓆱 agh as in achmet at the [[BACK]] of the throat!
 
 𓈌	Axt	Achter horizon  

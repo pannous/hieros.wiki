@@ -1,6 +1,8 @@
 # Menge
 𓏠 [[Menge]] ⋍ magnum  (e⋍en?) Orthographic variant or contraction  
 
+𒈲 MUŠ [[mega]] [[maha]] 𒈲 ṣir "great" 
+
 # megalo macro magroß
 
 megalo [me](ma)[[gal]]o 𒃲 ⇔ Menge  

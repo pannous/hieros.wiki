@@ -1,4 +1,4 @@
-# 3 seasons à 4 [[month]]s 𒌗 𒌚 ⇔ 𒌓 [[year]]  
+# 3 seasons à 4 [[month]]s 𒌗 𒌚 ⇔ 𒌓 [[year]]
 
 𓇋 𓏏 𓂋 𓇳 iteration 𒌗 𒂡 𒋛 𒀀 iti.ḫir.si.a time season  
 
@@ -48,7 +48,7 @@ Qīt Šatti   𒌀𒈬 "quit"  𓄿 𓆷 𓐍 𓏏 𓇳  ⋍  𓐍 𓏏 𓇳  Q�
 
 Mišil Šatti 𒁇 𒈬 : 𒁇 bar ⋍ part 𓉐 𓂋 𓏏 𓇳  
 
-# Winter  
+# Winter
 𒂗𒋼𒂗 en-te-en  
 𒂗𒋼𒈾 en-te-na  
 𒉉    enten  
@@ -57,10 +57,10 @@ Enden < Wendeⁿ > Winter
 Šatti Zeit  
 𒈻   sed "cold, cool, winter" शीत śīta cold শীত śit winter cít sad содо sodo NE-Caucasian  
 
-# spring  
+# spring
 𓉐 𓂋 𓏏 𓇳 par™ ⲉⲁⲣ ἔαρ éar ear™ vs gir 𓂻 𓈝 winter-spring  
 
-## Summer ⇔ Schwämmer  
+## Summer ⇔ Schwämmer
  the names of the three natural seasons were incorporated into the Civil calendar year, but as this calendar year is a wandering year, the seasons of this calendar slowly rotate through the natural solar year, meaning that Civil season Akhet/Inundation only occasionally coincided with the Nile inundation.  
 
 The Egyptians appear to have used a purely lunar calendar prior to the establishment of the solar civil calendar[14][15] in which each month began on the morning when the waning crescent moon could no longer be seen.  
@@ -74,5 +74,5 @@ The Egyptians appear to have used a purely lunar calendar prior to the establish
 
 𒂘;𒄦;𒆳 buru14;gur7;gur16 summer, harvest  buru vs  𓉐 𓂋 𓏏 𓇳 (Frühjahr, before harvest!) #ebûru  
 
-# week semaine  
+# week semaine
 𒂍𒌓 e₂ud 𒌓 ʷũdu Wende 𓁶 𓏤 𓇳 𓎆 "week"  

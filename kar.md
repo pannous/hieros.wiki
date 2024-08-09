@@ -122,3 +122,5 @@ lower town (Akkadian karum, where the Assyrian traders lived)
 𒋼𒀀 te-a Deich
 𒋼𒀀 te.mû dam 
 𒋼𒀀 embankment
+
+ܟܪܟܐ karḵa meaning "citadel" or "town"

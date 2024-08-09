@@ -26,6 +26,7 @@ Excessive prefix in myriad similar forms and meanings:
 
 α ≈ 𒁍 ≈ 𒀫 aˡbūru 𒀠𒁍 al-puʳ first proto character ᚠ Fehu ≈ Vieh
 
+𒁈 BÁRA [[pro]] first in 𒌚 𒁈 First Month new 𒌓 BIR₂ "Nisan"
 
 𒂍 por™ ≈ 𒂊 •bar 
 
