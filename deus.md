@@ -13,6 +13,12 @@ deon θεόν theon 𓈍 [[Dawn]] 𓆓𓇳𓈖 = 旦 dàn dawn Tan@Turk 𒀭 DIN
 deor Thor thunder & lighting 𒀭 DINGIR 
 deity
 
+𒀭 ᵈAn (Janus male Venus) [[Don]] : Deon Deus is voiced in
+
+𒀭𒀀𒉣𒈾 ᵈAnunnaki <> 𓇷 𓏏 𓊹 𓊹 𓊹 𓀭 𓏪 Ennead	 𓏥𓏥𓏤𓏤𓇋𓇋𓅱𓀭𓏪  
+𒀭𒀀𒉣𒈾 ᵈAnunnaki 𒁕𒉡𒁲𒉈 da-nuna-ke4-ne 𒁕𒉣𒈾 da-nun-na 𒁕𒉡 da-nuna Deon 
+𒀭𒀀𒉣𒈾 ≈ "offspring of An" 𓀔 𓈖 𓈖 "princely offspring" 
+
 # dayⁿ
 [[Day]]ⁿ personification of the day
 տիւ tiw "bright day"

@@ -1,4 +1,5 @@
-[[𓁒]]  
+[[𓁒]] 𓅭 bird ≈ birth 󳏴 󳈤 󳘓 󳏤 
+
 
 [[𓅡]] ⲯⲩⲭⲏ psyche ⇔ breath ⇔ birth 𓎻 𓅡 𓏱 (maybe bu-negation!)  
 

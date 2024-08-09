@@ -3,7 +3,7 @@
 [[𓃘]] mule male ♂  马驴 mǎlu 牡骡 mǔluó  
 [[𓃘]] [[𒀲]] ANŠE onager ass
 󳬹 󳬺 󳬻 󳬼 󳬽 󳬾 󳬿 󳭀 󳭁
-󳥺 󳢞 󳢟 󳢠 󳢡 󳢢 󳢣 
+󳥺 󳢞 󳢟 󳢠 󳢡 󳢢 󳢣 󳨙 󳨚 󳨛
 󳈏 󳈐 󳋳
 
 𐀂 -𐀡-𐀡-𐀦-𐀂-𐀤 ʰi-po-po hippo horse

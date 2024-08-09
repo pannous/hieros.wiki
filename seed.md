@@ -155,3 +155,4 @@ saama (“to receive”) → saak (“yield”) Uralic
 olive seeds:  
 𒄑 𒍢𒅕𒌈  ĝeš zi2-ir-dum zirdum > زَيْتُون zaytūn #serdu "olive" +++  
 
+𒅁 #uraš 󴃙 earth 𓊚 #erşetu 

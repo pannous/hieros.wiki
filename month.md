@@ -1,4 +1,4 @@
-See [[28]] for 28/30 lunar mansions 𓉔 𓉧 Manazilu ʾl-Qamar  
+See [[28]] for 28/30 lunar mansions 🝱 𓉔 𓉧 Manazilu ʾl-Qamar  
 
 28 ≈ Sidereal month  27 d  7 h 43 min  
 30 ≈ Synodic month   29 d 12 h 44 min  

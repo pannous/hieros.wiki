@@ -1,9 +1,11 @@
+🌍 🌎 🌏 🜃 ♁ 古 gǔ	geo 𒆠 KI® [[kish]]	土	 tǔ
+
 The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ 𓊚  
 𓇯 air  
-𓇯𓏏 air.de Erde 
+𓇯𓏏 air.de Erde =
 󴃙 earth 
 
-𒅁	#uraš #erşetu "earth"
+𒅁	#uraš #erşetu "earth" 𓊚  
 
 𒌷 URUˢ [[earth]] 𒌷𒃲 𒀕 𒀍 earth, land; underworld; grave
 

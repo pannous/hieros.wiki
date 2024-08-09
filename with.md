@@ -1,6 +1,8 @@
 [[𒌋]] ve[[et]] ו את [[𓍢]]  
 
-𓎛𓈖𓂝 #hna ḫna con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with 
+𓎆 ≈ Ո ≈ 𐏓 ten tóng 同 > [[con]] "with"
+
+𓎛 𓈖𓂝 #hna ḫna con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with 
 
 AD5 𒌑𒄉 add & v'et with  
 

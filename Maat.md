@@ -311,3 +311,75 @@ abaraša  [TRULY]  𒀀𒁀𒊏𒁺  a-ba-ra-ša4  "truly" #abarša <<<<
 Ḫa-am-mu-ra-bi šar mi-ša-ri-im 
 Ḫammurabi šar mīšarim, 
 [I am] Hammurabi the king of righteousness, 
+
+# 𒈨 ME ≈ Muse
+𒈨 ME [[Musen]] #paršu ≈ "art, order, essence" <> Maat 𓄣 [[MIND]]
+
+Although more than one hundred mes appear to be mentioned in the latter myth, and the entire list is given four times, the tablets upon which it is found are so fragmentary that we have only a little over sixty of them. In the order given, they are:[5]
+
+## List of mes
+    ENship
+    Godship
+    The exalted and enduring crown
+    The throne of kingship
+    The exalted sceptre
+    The royal insignia
+    The exalted shrine
+    Shepherdship
+    Kingship
+    Lasting ladyship
+    "Divine lady" (a priestly office)
+    Ishib (a priestly office)
+    Lumah (a priestly office)
+    Guda (a priestly office)
+    Truth
+    Descent into the nether world
+    Ascent from the nether world
+    Kurgarra (a eunuch, or, possibly, ancient equivalent to modern concepts of androgyne or transgender[6])
+    Girbadara (a eunuch)
+    Sagursag (a eunuch, entertainers related to the cult of Inanna[7])
+    The battle-standard
+    The flood
+    Weapons (?)
+    Sexual intercourse
+    Prostitution
+    Law (?)
+    Libel (?)
+    Art
+    The cult chamber
+    "hierodule of heaven"
+    Gusilim (a musical instrument)
+    Music
+    Eldership
+    Heroship
+    Power
+    Enmity
+    Straightforwardness
+    The destruction of cities
+    Lamentation
+    Rejoicing of the heart
+    Falsehood
+    Art of metalworking
+    Scribeship
+    Craft of the smith
+    Craft of the leatherworker
+    Craft of the builder
+    Craft of the basket weaver
+    Wisdom
+    Attention
+    Holy purification
+    Fear
+    Terror
+    Strife
+    Peace
+    Weariness
+    Victory
+    Counsel
+    The troubled heart
+    Judgment
+    Decision
+    Lilis (a musical instrument)
+    Ub (a musical instrument)
+    Mesi (a musical instrument)
+    Ala (a musical instrument)
+

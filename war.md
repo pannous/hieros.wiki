@@ -81,3 +81,5 @@ We (David Reich) provide evidence of killing on a massive scale that was not dir
 𒅕𒍑𒌅 	battle objective, triumph  
 
 𓏏 𓉔 𓅱 𓂋 𓀀 | a Syrian warrior | TecHoner / ⇔ Tocharians Teschner 𓅱 𓂋 𓀀 warrior
+
+Zababab 𒀭𒍝𒂷𒂷 za-ba4-ba4 tutelary of Kish, War <> Ninurta

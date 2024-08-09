@@ -2,6 +2,12 @@
 
 Deen see [[Deem]] "judge"
 
+𒀭 ᵈAn Don Janus male Venus : Deon [[Deus]] is voiced in
+
+𒀭𒀀𒉣𒈾 ᵈAnunnaki <> 𓇷 𓏏 𓊹 𓊹 𓊹 𓀭 𓏪 Ennead	 𓏥𓏥𓏤𓏤𓇋𓇋𓅱𓀭𓏪  
+𒀭𒀀𒉣𒈾 ᵈAnunnaki 𒁕𒉡𒁲𒉈 da-nuna-ke4-ne 𒁕𒉣𒈾 da-nun-na 𒁕𒉡 da-nuna Deon 
+𒀭𒀀𒉣𒈾 ≈ "offspring of An" 𓀔 𓈖 𓈖 "princely offspring" 
+
 󳲌 𓂧 𓈖 Den Don Daniel, founding father [[pharaoh]] of 1.st dynasty 'God is my Judge'
 
 𓂞 𐀇𐀈𐀯	di-do-si δίδονσι > δίδω dedicated donation dosis
@@ -13,6 +19,9 @@ Deen see [[Deem]] "judge"
 da-/ta- (to take) [IE *dó- (to give, to take, to exchange), CA *da- (to give)] 𓂧 𓅱 𓂡 / 𓂞 !!!  
 
 𒀭𒀀𒇉 ÍD Jordan / Don ?
+
+𒀭𒁀𒄴 [Don] BaˡAḪ 
+𒀭𒁀𒄴 Balikh River !!
 
 𒁺𒉌𒄴;𒁺𒉌𒄩;𒁺𒈾𒀸;𒁺𒈾𒋡;𒇷;𒇷𒄴;𒇷𒅅 duna-; duni-; du-ni-h; du-ni-ha; du-na-áš; du-na-qa don	"give"  
 𒁺𒈠;𒁺𒈠𒅖 take 	duma; du-ma; du-ma-iš	⇔ don @ Elamite  

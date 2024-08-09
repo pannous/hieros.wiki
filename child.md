@@ -2,9 +2,11 @@
 
 󳌃 󳈤 󳋿 󳌀 󳌁 󳌂 󳌄 󳌅 󳌆 󳌇 󳌩 
 
-𓀔𓈖𓈖 niño niña 
+󳍨 󳍩 󳍪 󳍫 󳍬 󳍭 󳍮 󳍯 󳍰 󳍱 󳍲
 
-𓇋 𓈖 𓊪 𓅂 infant ≈ imp [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chil  
+𓀔 𓈖 𓈖 niño niña 
+
+𒌉
 
 𓄟 𓋴 𐌼𐌴𐌲𐍃 mēgs mussa "son-in-law" 𒊩𒍑𒁲;𒊩𒍑𒊓;𒊩𒁲;𒊩𒍑𒁲𒌉  mussa;mi₂us₂sa;mi₂sa₂ mussa Mose нусо väimees  
 
@@ -21,6 +23,8 @@
 𓐍 𓇋 𓇋 𓀔 छोरी chorī 𒄷𒊒 ḫu.ru ḫuru 𒄯 huru  
 
 𓅭 πῶλος pôlos “foal; young girl” Pute poulet poule “hen” Latin pullus 
+
+𓇋 𓈖 𓊪 𓅂 infant ≈ imp [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chil  
 
 # Kerl ≈ girl
 𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  
@@ -216,3 +220,5 @@ abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reve
 𒍢𒄴𒊏𒄠 baby, youngster <> 𒌉 TUR •țär צָעִיר tsa'ir ṣaɣir ṣeḫrum "small"
 
 𓀔 𓈖 𓈖 𓄟 𓋴 <> 𒉌𒅆 ni-ši Menschen, children of men … [[human]]
+
+𒀭𒌉𒍣 Tamuz Dumuzu 󳍱 King Star under lion  

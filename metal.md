@@ -67,7 +67,7 @@ ORE 𓂂
 ORE1 𓈒  
 ORE2 𓃊  
 ORE3 𓃋  
-[[𒍏]] URUDˢ  𒔁  Erz arsene  
+[[𒍏]] URUDˢ  𒔁  Erz arsene arsenic 🜺 
 [[𒀜]][[𒄬]] #erûˢ Erz ad-hal "copper" Akk. erû  
 𓌈 𓋞 ἄργυρος argent silver  
 
@@ -80,7 +80,7 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 𒍐 URUDU red-copper-rod [[𓈘]] [[𓈐]] ⇔ pure bar 𒁇  
 
 # [[copper]] metal
-♀ copper see 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] see 𒀭𒈹 [[venus]]  
+♀ copper see 𒀭𒈾 ⲑⲣⲁⲛ 🜩 [[tin]] see 𒀭𒈹 [[venus]]  
 🜨 copper-acids "verdigris" 𓐍 green-gray  
 
 𐀏𐀒	ka-ko	χαλκός	chalkos	copper  
@@ -92,7 +92,7 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 
 𒀜𒄬 #erûˢ Erz ad-hal "copper" Akk. erû ⇔ [[𒍏]] URUDˢ  𒔁  Erz  
 
-𒆬𒌓 •KÙBAR silver  
+𒆬𒌓 •KÙBAR silver 🜛 
 
 կապար kapar “lead” @ Kaparten 𒊑𒆳 ri-kur  
 

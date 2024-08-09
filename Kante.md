@@ -1,4 +1,4 @@
-[[𓂝]] Kante > [[Hand]] quant count quaddel 𒂠 ḫun™  
+[[𓂝]] Kante > [[Hand]] quant count quint [[5]] quaddel 𒂠 ḫun™  
 
 𒆂	𒅗𒋃 𒅗𒁺 KA.DU "Kante"
 𒆂	KA×ŠID "side"	giguru "edge"
