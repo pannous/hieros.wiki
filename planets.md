@@ -28,7 +28,7 @@ In the religious text Nanna-Suen Hymn, cows are an allusion to the stars in the 
 
 
 # ♄ [[Saturn]]
-𓊃 𓎡 𓂋 𓊞 | Saturn | *Śachurn •Saturᵒⁿ Ši-Κρόνος Kronos Seker Shab•tai Sabturn  
+𓊃 𓎡 𓂋 𓊞 | Saturn | *Śaćurn •Saturᵒⁿ Κρόνος Kronos Seker Shab•tai Sabturn  
 𓋴 𓃀 𓇼 𓏤 | Star | Shabbathai •Šabtairn Saturn the 7ᵗʰ Star-Planet 天 vs 土星 [[reanalysis]]  
 𜐧 𜐢 𜐟 | •Saturn | 𒀭𒀭 Φαίνων Phainon •*𜎗𜎩𜐻𜎝𜎂 𜐧 𜐢 𜐟 φi φa phaínō φαίνω "shine" "Shani" @ Hindu  
 
@@ -44,19 +44,16 @@ In the religious text Nanna-Suen Hymn, cows are an allusion to the stars in the 
 # Mercury ≈ Spicary
 𒀯𓎼𓅱 MUL.GUR Mercury  ≈ SUB.GUR 𓇼𓎼𓅱 ≈ 𓋴 𓃀 𓎼 𓅱 "Mercury"  
 
-𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite!  
-𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾𒎕    napir "moon" / "god"  𒀭𒌗  𓇺  
-𓎟 ≈ 𓇳  @ 𜎂𜎯𜏳𜒋𜎊         Napirriša "Great God" 𒀭𒌓  
-𓋞 ≈ ☿  𒀭𒀝 Nabûᵏ "Mercury"  •Ñabuᵏ ≈ •Ǧabuᵍ : ?  
-𓇼 ≈ ☿  𓋴 𓃀 𓎼 𓅱 "Mercury" ≈ 𓋴 𓃀 𓇼 𓏤 "star"  
-𓋴 𓃀 𓎼 𓅱 | Mercury | #sbg.w •Sabguʳ ⇔ 𓋴 𓃀 𓇼 𓏤 star 𓎼 𓅱 gury ⇔ Mercury  
+𓋴 𓃀 𓎼 𓅱 | Mercury | SiberGuᵏ ☿ quicksilver
+𓋴 𓃀 𓎼 𓅱 | Mercury | ⇔ 𓃀 𓎼 𓅱 µbergury ⇔ Mercury  
+𓋴 𓃀 𓎼 𓅱 | Mercury | #sbg.w sobgu <> 𓋴 𓃀 𓇼 𓏤 [[Sophie]] 
+𓋴 𓅱 𓎼 𓄿 | Mercury | #swgȝ sovgu ≈ ⲥⲟⲩⲕⲏ soukē "Mercury"
 
-☿ GilGamesh :
-𒀭𒄑𒂆𒈦 GIĜ₄.MAS /Gingamas/ 𒄑𒂅𒈦 Gínmas > Gamas > חַמָּה khamáˢ > Hermes
-𒀭𒄑𒂆𒈦 AGA.MAS > חַמָּה 'khamáˢ > Hermes
-𒀭𒄑𒉋 AN.ÑEŠ.PIL ≈ Naspil 𒂵𒎌 Gameš :
+𓋞 ≈ ☿  𒀭𒀝 Nabû ܢܵܒ݂ܘܿ  nawo "Mercury"
+
+☿ GilGamesh @ 𒌚𒉈𒉈 NE.bar₇ ≈ 𒀭𒀝 Nabû
 𒀭𒄑𒉋𒂵𒎌  𒉈𒉋 NE.PIL ≈ 𒀭𒀝 Nabu 𒂵𒎌 Gameš חַמָּה khamáᶴ
-
+𒀭𒄑𒂆𒈦 AGA.MAS > חַמָּה 'khamáˢ > Hermes > ⲉⲣⲙⲏⲥ ermēs
 
 # COMPOENTS
 

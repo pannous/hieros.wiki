@@ -121,3 +121,5 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 𒀭𒄑𒈦 <> Arshi Tenger <> 天 Tengri 田
 𒀭𒄑𒈦 <> 𒌓 Adyghe ≈ Aed ≈ Eate ≈ Ut Caucasian, Irish, Basque, Siberian goddess of fire / the hearth
 𒀭𒄑𒈦 BAR-MAŠ 𒀭𒄑 Prometheus
+
+𒌚𒊺 		🜂 Erra	-	𒀭𒅕𒊏  Fire? "Plague"

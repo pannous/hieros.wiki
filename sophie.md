@@ -149,3 +149,9 @@ Eusebius see Manetho from Sebennytos [[Pharaoh]] list
 
 𒉿𒅆𒁍     wa-ši-pu
 𒉿𒅆𒁍     incantation
+
+𓋴 𓃀 𓎼 𓅱 | Mercury | <> Sophie @ Book Buchgelernte @ God-Spells :
+𓋴 𓃀 𓎼 𓅱 | Mercury | 𓃀 𓎼 𓅱 bughau ≈  बुध budha Buddha "wise sage"
+𓋴 𓃀 𓎼 𓅱 | Mercury | 𓃀 𓎼 𓅱 बुधग्रह budhagraha pod+g+r full reading
+𓋴 𓃀 𓎼 𓅱 | Mercury | <> NeBukadNezar 𒀭𒀝 Nabu [[PSM]]
+𓋴 𓃀 𓎼 𓅱 | Mercury | 𓋴 Saint ≈ 𒀭 ˢAN prefix ?

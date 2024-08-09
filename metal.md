@@ -2,8 +2,44 @@
 [[𒆬]] KU₃ 𒆬 𒈨 𒀀 meᵗaᵃˡ [[Erz]] 𒍏+𒆬=𒍐  
 [[𓈕]] metal ma.teiln ⇔ tin?  
 [[𓌈]]  
+[[𓎘]] 𓎘 𓎛 𓊮 cast (metal)
+𓉻 𓏏 𓊌 | metal | Ards ~ Erz
+𓉻 𓏏 𓊌 | metal | धातु dhātu 
+𓋴 𓐓 𓌇 | work (metal) | smith
+𓋴 𓈎 𓂋 𓇋 𓐓 | (se)cure (metal) | 𒆬
+𓋴 𓋴 𓏏 𓅱 𓈔 𓏥 | a metallic inlay ? |
+𓋞 𓃀 | melt (metal), cast (objects in metal), gild, model, fashion | 
+𓈖 𓎟 𓃀 𓀀 | melt (metal) | encalper? 𒆬 KU₃ 𓎟 Kall 
+𓈖 𓎟 𓃀 𓀀 | melt (metal) | encalqper 𐀏-𐀒	kaˡko χαλκός khalkós chalco
+𓈖 𓎟 𓃀 𓀀 | melt (metal) | encouper? 𒆬 KU₃
+𓈖 𓎟 𓃀 𓀀 | melt (metal) | (en)noble
+𓈖 𓎟 𓃀 𓀀 | melt (metal) | 녹다 nokda 
+𓈖 𓍇 𓏌 𓊃 𓏳 | sheet ? (of metal) |
+𓈖 𓍇 𓏌 𓅱 𓎛 𓍢 | rope, band (of metal) | 
+𓈖 𓃀 𓂧 𓁸 | band (doors with metal) | an-bind
+𓈖 𓃀 𓂧 𓂷 𓂡 | band (doors with metal) | an-bindigi
+𓈖 𓂧 𓃀 𓏲 𓂡 | band (door with metal) | nud-band
+𓊪 𓈙 𓈖 𓌫 𓆱 | split (heads, metal, wood)
+𓈙 𓆑 𓂧 𓅱 𓈔 | metal object (used in ritual) |
+𓄡 𓊪 𓅱 𓐎 𓏥 | figures (inlaid in metal) |
+𓈎 𓌳 𓌙 | hammer out (from metal) | qhmmer: / hammer!
+𓈎 𓌳 𓄿 𓌙 | throw (metal) | qmith > smith schmeiss
+𓈀 | aroura (of land), sheet (of metal) | ἄρουρα ároura field, cornfield 𓂋
+𓇋 𓎛 𓅱 | a measure of metal | 
+𓆀 𓅓 𓅱 𓏌 | jar of metal (as beer measure) | 
+𓅱 𓈙 𓄿 | jar of metal | wasch/mess[becher]
+𓂧 𓃀 𓏏 𓊌 | brick, ingot, slab (of metal) | chebar™ 𒄘𒁇	gu₂bar	
+𓅙 𓃀 𓏏 𓊌 | brick, ingot, slab (of metal) | briçsh 𓃀𓏏𓊌 <> brick 
+𓅙 𓃀 𓏏 𓊌 | brick, ingot | πλίνθος plínthos πλίνθωμα plínthoma
+𓅙 𓏏 | brick, ingot, slab (of metal) | 𒄖𒁀𒊒 	gu-ba-ru (copper) bar 
+𓃀 𓎸 𓄑 𓈒 𓏥 | a mineral (not metal) | binza ~ Bern-Stein
+𓃀 𓈞 𓏏 | a mineral (not metal) | <> PETRA bedrock
+𓃀 𓇋 𓈞 𓊌 | metal (bronze ?, iron ?) |
+𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) | bronze <> प्रातिहार्य prāṭihāri
+𓃀 𓇋 𓈅 𓄑 𓊌 𓈓 | metal (bronze ?, iron ?) |  البرونز ał brounz  𓍖 𓈔 𓈓
 
-𒀜𒄬 ma.adhal metal  
+
+𒀜𒄬 ma.ad.hal metal  
 
 Metals are part of a syllable carousel, revolving around roots for 'shine'  
 

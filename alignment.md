@@ -17,3 +17,7 @@ cucaracha cockroach Kakerlake
 ἅρπαξ hárpax habgierig  
 
 In polylingual societies after the big genetical mixing event of the Neolithic, such formations were probably quite frequent, especially in trade terms, additional to [[wanderwort]]s.  
+
+𓋴 𓃀 𓎼 𓅱 | Mercury | 𓋴 Saint ≈ 𒀭 ˢAN prefix ?
+𓋴 𓃀 𓎼 𓅱 | Mercury | 𓃀 𓎼 𓅱 बुधग्रह budhagraha pod+g+r full reading
+𓋴 𓃀 𓎼 𓅱 | Mercury | <> NeBukadNezar 𒀭𒀝 Nabu [[PSM]]

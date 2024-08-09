@@ -4,10 +4,10 @@
 
 𒌉𒁹 Tamuz <> 土星 Tǔxīng 토성 Toseong
 
-𓊃 𓎡 𓂋 | Saturn | •Saturᵒⁿ (old 𓎡 Tasse ) <> turn  
-𓊃 𓎡 𓂋 | Saturn | *Zachurᵒⁿ Zokarᵒⁿ <> churn :
-𓊃 𓎡 𓂋 | Saturn | *ZysKroⁿᵒˢ Zeus Krónos Κρόνος !
-𓊃 𓎡 𓂋 | Saturn | *Zuchar > زُحَل zuḥal ☑
+𓊃 𓎡 𓂋 𓊞 | Saturn | •Saturᵒⁿ (old 𓎡 Tasse ) <> turn  
+𓊃 𓎡 𓂋 𓊞 | Saturn | *Zachurᵒⁿ Zokarᵒⁿ <> churn :
+𓊃 𓎡 𓂋 𓊞 | Saturn | *ZysKroⁿᵒˢ Zeus Krónos Κρόνος !
+𓊃 𓎡 𓂋 𓊞 | Saturn | *Zuchar > زُحَل zuḥal ☑
 𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” 
 𓅃 𓃒 𓇯 𓀭 ? | Saturn | "Shamash is the planet Saturn"  
 [[𓃒]] Stiern Setauron Saturn Stern
