@@ -1,8 +1,8 @@
 𒀭 𓇼 𓇻 𓇽 󴁾 󴁿 󴂀 󴂁 󴂂 󴂃 󴂄 󴂅 󴂆 󴂇 󴃯 󴃰 󴃱 󴃲 󴃳 󴃴  
 [𓅆](𓅆)  
 [[𓅩]]  
-[[𓇼]] 𓎼 𓈖 𓄡 𓏏 𓇼 "star" genistar gemini Gestirn concert ⇔ 𓍲 𓈖 𓏌 𓅱 𓍶 circle <<<  
-[[𓇼]] Sabturn 𓋴 𓃀 𓇼 spikes > Saturn, Sabath < [[Sambet]]  
+[[𓇼]] Sabturn 𓋴 𓃀 𓇼 sphere spikes > Saturn, Sabath < [[Sambet]]  
+[[𓇼]] 𓎼 𓈖 𓄡 𓏏 𓇼 "star" genistar gemini Gestirn concert ⇔ 𓍲 𓈖 𓏌 𓅱 𓍶 circle 
 [[𓇽]] Du’ort dort dwAt **Tot**  
 [[𓇻]] δwA: star δuan : stern  
 [[𓇼]] tauraro stern ⇔ Stier taur  
@@ -63,20 +63,9 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 𒀭𒌓𒀠𒋻 BABBAR.AL.TAR Jupiter  
 𒌉𒁹 Saturn 𒌉 ≈ ZA²TUR #GENNA [[Gene]]  
 
-# [[zodiac]]s see [[watch]]es  
-
-𒋼𒋼 TE.TEʳ η Tauri	𓃾 𓄀 Taurus  
-
-𒀳 ᶠURU "The Seed-Furrow" ⇔ Virginis Παρθένος Parthénos π.ⲑⲟⲩⲙⲉ thoume  
-𒀳 ᶠereš4 ≈ vereǧ "Virgo"  𒋼𒐀  𒄮𒐀  
-𒀳 ABSIN3 𒆠𒀸𒀸  𒀯𒀳 absinnu "Virgo" #šer'u Cassiopeia  
-
-𒀸𒂟 sig₅ Ζυγόν Zugón 𓍝 "Libra" 𒂟 ζυγαριά zygariá scales  #RIN₂ erin9  
-
-𒄖 ᴬGU Aquarius zodiac  
-
 𒀯𒀯 as  𒀖𒀖 MULₓMULₓ(ÁB.ÁB) Pleiades  
 
+# [[zodiac]]s see [[watch]]es and [[month]]s
 
 𒋼𒆳𒃻𒄙𒉡𒉡 	 	MUL₂-KUR-ša₂-DUR-nu-nu	η Piscium  
 𒋼𒄱𒃻𒊕𒂠 			MUL₂-⸢ar₂⸣-[ša₂-SAG-ḪUN 	α Arietis  

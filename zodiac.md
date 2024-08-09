@@ -77,10 +77,40 @@ Pisces 			♓ 	𒀯𒉆𒄷𒈤  mul.sim-mušen.MAḪᴬ "Great Swallowˢ" Dove 
 
 Each zodiac constellation corresponded to one [[month]] 𒀯𒀳 ᶠURU being the first 𒌚𒁈 ( now 6th!)
 
-Constellations in Sumer were collections of 3 stars 𒀯
+Constellations in Sumer were collections of 3 stars 𒀯 in three bands
+See Dendera outer circle 
+
+
 
 Noteable differentiations:  
 ♈ hired shepherds ≈ 1/𓃙 •Zigeuner ⇔  𒂠 𓃝 Khmun Amun  
 ♍ Virgin ≈ 1/Furrow   chaste ≈ 1/𓌹  
 ♓ ≈ 𓆛𓆜 ≈ 1/𓅨𓅩  
 
+
+# Outside the big 12
+(extra cosmic equator)
+
+Wagon of heaven = kursa 𒀭 mAN minor himmin !(polar?)
+
+𒉺𒇻  𓋴 𓃀 𓇼 Shepherds:
+𒀯𒉺𒇻 𒍣 𒀭𒈾 	MUL.SIPA.ZI.AN.NA šitaddaru or šidallu 	"The Loyal Shepherd of Heaven" 	Orion - Super Sirion :
+
+𒀯𒋗𒄀 ŠU.GI - "The Old One" 	Perseus Pêre-Zeusi ≈ ŠU.ĞI
+𒌓𒋗𒈬     par-šu-muⁿ "old (person)" 
+𒁍 púʳ पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo paleos "old"
+
+Perseus & Crook:
+𒀯𒉽𒈿 GAM3 / ZUBI gamlu 𓌜 "The Scimitar" or "The Crook" ≈ Auriga charioteer
+
+
+
+𒋼𒋼 TE.TEʳ η Tauri	𓃾 𓄀 Taurus  
+
+𒀳 ᶠURU "The Seed-Furrow" ⇔ Virginis Παρθένος Parthénos π.ⲑⲟⲩⲙⲉ thoume  
+𒀳 ᶠereš4 ≈ vereǧ "Virgo"  𒋼𒐀  𒄮𒐀  
+𒀳 ABSIN3 𒆠𒀸𒀸  𒀯𒀳 absinnu "Virgo" #šer'u Cassiopeia  
+
+𒀸𒂟 sig₅ Ζυγόν Zugón 𓍝 "Libra" 𒂟 ζυγαριά zygariá scales  #RIN₂ erin9  
+
+𒄖 ᴬGU Aquarius zodiac  
