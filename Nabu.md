@@ -6,7 +6,7 @@
 
 𓎟 nb "Lord" in Egyptian  
 𒈾𒀊𒅕 napir "god" in [[Elamite]] 𒈾𒉈𒅁  
-𒀭 𒀝 Nabu (a god)  
+𒀭𒀝 Nabu (a god)  
 𒀭𒉺 AN.PA Nabu
 𒁹𒀝  
 

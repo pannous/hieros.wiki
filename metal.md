@@ -1,6 +1,7 @@
 # metal
 [[𒆬]] KU₃ 𒆬 𒈨 𒀀 meᵗaᵃˡ [[Erz]] 𒍏+𒆬=𒍐  
 [[𓈕]] metal ma.teiln ⇔ tin?  
+[[𓈔]]	 ingot of metal	𒄖𒁀𒊒 	gu-ba-ru (copper) bar <> [[chop]]®
 [[𓌈]]  
 [[𓎘]] 𓎘 𓎛 𓊮 cast (metal)
 𓉻 𓏏 𓊌 | metal | Ards ~ Erz

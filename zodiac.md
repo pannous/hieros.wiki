@@ -247,5 +247,6 @@ Eagle = Aquila AND Swan !
 Vega, the brightest star in summer replaced Deneb in Swan (old Eagle) as polar star! This might have had quite an impact on the perception of the world! Eagle hovering in the center
 Vega wāqi' (Arabic: واقع) "falling" or "landing" via 
 an-nasr al-wāqi' (Arabic: النّسر الْواقع), "the falling eagle"
+Vega wāqi' <> wackel winkel wing @ Eagle Wankelstern
 
 Deneb ذنب الدجاجة Dhanab al-Dajājah "tail of the hen/swan"
