@@ -91,7 +91,7 @@
 # 𓇶 Strahl
 astral :  
 
-# SUN ⇔ Stern 𓇼
+# SUN ⇔ star Stern 𓇼
 𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” "Shamash is the planet Saturn"  
 
 𒄭 ḪI •HEL 𒄭 ŠAR₂ 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60 [[𓐍]] CHR •circle  KUR [[𓊖]] …  
@@ -197,12 +197,45 @@ sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]
 амра    ɑmrɑ    Sum.Ra  
 амра    ɑmrɑ    [[ma]]Ra  
 
-# dry
+# sun dry
 dry = 𒌓 šarag 𒌓𒊬	šaragₓ 𒋗𒊒𒊌 šu-ru-ug šurug 𓋴 𓏲 𓈙 𓂋 𓇳 scorch "dry out" @ सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬  
 dry = 𒌓 ցամաք żʰɑmɑkʰ < 𒀭𒌓 summer Šamaš  
 dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴 𓏲 𓈙 𓂋 𓇳  ʃr < 𓇶 Sarah  
 dry ≈ ʃrɛ 𓈙 𓂋 𓇳  
 dry > day Tag •track trocken getrocknet  
+
+# sun glow
+arder  рдеть rdetʹ <> red & dry
+أَشَعَّ ʔašaʕʕa <> [[Ashur]]
+चमकना camaknā <> 𒌓 ցամաք żʰɑmɑkʰ
+glühen <> 𒌓 LAH
+
+# sun light
+𓇳 aura אוֹרָה orá אוֹר ór "light" <> ray 
+𓇳 𓇶 ⲟⲩⲱⲓⲛⲓ •ˢouᵞᶴwinī ≈ rawšanī  see [[ⲩ]] [[ⲱ]] !
+𓇳 𓇶 روشنی rawšanī रोशनी rośnī "light"
+𓇳 𓇶 ronî 𒂟 #nûru "light"
+𓇶 dritë "light" <> 𐌳𐍂𐌿𐌷𐍄𐌴𐌽 Drihten "God, lord" 
+𒂟 erem 𒂟 #nûru нур nur "light" 
+𒂟 surₓ saram сердал serdal 𒂟 sig₅ işıq შუქი šuki 𒂟 #nûru "light" 
+☼ sun shine სინათლე sinatle "light"
+☼ sol ≈ solas сәуле säule "light"
+☼ gün ≈ qhana 光 guāng аккон akkon kɛnɛ yeelen <> yellow
+
+𒌓 LAH llum լույս luys light (secondary, not "sun")
+𒌓 BIR₂ ብርሃን bǝrhān হৰ pühor प्रसार prasāra ! <> bright fire burn:
+
+# sun burn
+Sirius, Great Dog, Greek Σεῖριος Seirios "glowing, burning"
+𓇮 𓏏 𓇼 
+𓇮 𓊪 𓂧 𓏏 𓇼 𓁐 s'photo see [[star]]
+
+# Sun God (Lord)
+𓇳 رَبّ rabb reis 
+☼ Hera <> heer herra Herr < κύριος kúrios 𓐍
+☼ zonjë señor isäntä
+☼ साहिब sāhib साहब sāhab 𓋴 𓃀 𓇼
+𐌳𐍂𐌿𐌷𐍄𐌴𐌽 Drihten "God, lord" 
 
 # MORNING ашара ɑʂɑrɑ
 

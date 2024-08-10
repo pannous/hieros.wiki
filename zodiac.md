@@ -1,6 +1,6 @@
 # 𒀯 zodiac
 
-Constellations on Path of the Moon 𒀭𒀭 Anu !
+Constellations of [[Star]]s on Path of the Moon 𒀭𒀭 Anu !
 
 𒀭𒆗 an.kal #lammař Lama, Lamma, or Lamassu "Protective parent-stars, Zodiac"
 

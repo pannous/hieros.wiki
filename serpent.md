@@ -86,3 +86,5 @@ serpent spoil σήπομαι sḗpomai!  ხრწნა xrc̣na
 
 [serpopard](https://en.wikipedia.org/wiki/Serpopard) ≠ 󳩙
 𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre
+
+𓋴 𓃀 𓈖 𓏌 | fish | ≈ [[serpent]] <> سَمَك samak حِوُوت *ḥiwūt “sea-snake” [[cod]] 

@@ -82,4 +82,6 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 𒈦𒈦𒄱 β Geminorum  
 𒂟𒃻𒍇 RIN₂-ša₂-ULU₃ α Librae  
 
+𓋴 𓃀 𓇼 Spica @ Virgo latin spike “Ähre, ear” <> 𒊺
+
 𒋛𒀀𒀭𒍝 DIR AN ZA clouds were in the sky  

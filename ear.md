@@ -6,3 +6,5 @@
 𒌑𒅗𒌦 ʷú-zu-un ودن widn Leviten lesen ⇔ ունկն unkn ականջ akanǰ •vucunj  
 𒌑𒅗𒌦 úʳzu-un ear(s)en aurisᵒⁿ 𐌰𐌿𐍃𐍉  
 𒌑𒅗𒌦 ear(s) dual  
+
+𒊺 ≈ 𓋴 𓃀 𓇼 Spica "spike" @ Virgo latin “Ähre, ear” 

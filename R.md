@@ -1,11 +1,12 @@
-𒊑  
+𒊑 
+r ≈ l   ɽ ƪ ł ƚ ɿ 
+r ≈ ǧḫ  ˁ ⲩ ɤ ɾ Ր ɼ ŕ 
 𓂋 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 re/ri/ir in Elamite  
 𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾  
 𐩧 resh @ old arabic arabian vs 𐤓 [[raš]] 𜑽 𜑾 𜑿 𜑻 
 ⵔ R @ Berber  
 𓇳 RA REЯ  
 𔖱 𔖲 r  
-Ր/ł/ƚ  
 [[𓂋]] [[𓎫]] [[𔐙]] [[𒊒]] [[𒌋]] [[𒊕]]  
 [[𓂋]] ⲣⲱ⳼ round [[rad]] [[𓇳]]  
 [[𓇳]] Ra Re 日 rì रवि ravi ray rana  

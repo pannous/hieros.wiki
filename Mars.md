@@ -80,3 +80,5 @@ Maahes was considered the son of Ra with the feline goddess Bastet, or of anothe
 Considered to have powerful attributes, feline deities were associated with the pharaohs, and became patrons of Egypt. The male lion hieroglyphic was used in words such as "prince", "mashead", "strength", and "power".  
 
 𓄟 MES < [[Mars]] in 𓍘 𓄟 𓊃 𓏘 𓅱 𓈉  "Damascus" < 𒀲𒋙 ᵈImerišú > 𒁲𒈦𒋡  
+
+Antares,Skorpion,Griechisch “anti-Ares” (Gegen-Mars)
