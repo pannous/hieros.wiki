@@ -26,3 +26,5 @@ STAR STEADY ”WILD·SHEEP” (KAJJAMĀNU, Saturn)
 𓃀 𓈖 𓅣 Phoenike ≈ Φαίν phain- "shine" > 𒀭𒀭 Anu  ܐܵܢܘܿ ano "Jupiter"  
 ⲣⲏⲫⲁⲛ rēphan 𓇶 𓃀 𓈖 𓅣 see [[Venus]] [[Jupiter]] 
 ⲣⲏⲫⲁⲛ rēphan > Erevan ≈ Երևակ Erewak ? Yerevan @ Urartu
+
+𒌉𒁹 <> Tinnin 𐤕𐤍𐤍𐤉𐤍

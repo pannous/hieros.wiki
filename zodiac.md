@@ -181,10 +181,11 @@ Below Lion & Hydra invisible to us:
 NinMah  𒀭𒊩𒈤
 Numushda 𒀭𒉡𒈲𒁕 󳋑 ≠
 Zababab ≈ 󳋑 󳋙 Schlangenträger Ophiuchus 
+Raʾs al-Ḥawwāʾ Rasalhague “رأس الحواء” 
+
 Zababab 𒀭𒍝𒂷𒂷 za-ba4-ba4 tutelary of Kish, War <> Ninurta
 Zababab ≈ 󳈜 above Scorpio / Sagittarius 
-Zababab = Sabik Copa Cup "Crater"
-Cuervo "crow" in Spanish 
+Zababab = Sabik Copa Cup "Crater" & Cuervo "crow" in Spanish 
 
 Bootes and Hercules ≈ 󳈜 󳉸 ??
 
