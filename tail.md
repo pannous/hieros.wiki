@@ -3,11 +3,13 @@
 [𓄢](𓄢) Schwanz 𓋴 𓂧 𓄢 Sterz stél 𓂧 𓂋 𓄛 sʼˈer-a 
 [[𓄓]] únk tail ≈ tongue
 
+Adhil ξ “الذيل” (al-dhayl) “train” or “tail” @ Andromedae / Pegasus
 
 1. 𓄜 தோல் tōl	തൊലി t̪oli തോല് t̪oːlɨ̆  തോൽ t̪oːl (hide)  
 2. 𓋴 𓂧 𓄢 stert 
-3. 𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓏥 , 𓐍 𓃀 𓊃 𓏏 𓄢 •cibastu 𒍦 𒁀𒌅	#zibbatu 𒆲 
-4. 𓐍 𓃀 𓄢 kvn 𒆲 kun 𓃡 κύon 
+3. 𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓏥 , 𓐍 𓃀 𓊃 𓏏 𓄢 •cibasitu 𒍦𒁀𒌅	#zibbatu 𒆲 
+4. 𓐍 𓃀 𓄢 kvn 𒆲 kun 𓃡 κύon kalb chienab ዘነብ zänäb
+5. 𓃀 𓄢 … Bürzel buztan पूंछ pūñch buntut 
 
 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος krokódeilos
 
@@ -35,7 +37,7 @@
 𓐍 𓃀 𓄢 kabn > kavn kvn 𒆲 kun "canal outlet" "tail" !!
 
 
-𓋴 𓂧 𓄢 / 𓐍 𓃀 𓊃 𓏏 𓄢 ⇔ sporður 𓄛 ður  
+𓋴 𓂧 𓄢 / 𓐍 𓃀 𓊃 𓏏 𓄢 ⇔ sporður 𓄛 ður ошибь ošibĭ
 
 liʈʈik, buʈoːr	leather butt bu.ʈoːr @ Brahui  
 

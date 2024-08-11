@@ -95,3 +95,4 @@ all at Pegasus saddle though!
 Markab α Pegasi "المرقب" al-Mirqab "saddle" mare cab אֻכָּף אוכף ukaf cover ኮር kor
 
 Kochab (β UMi) al-Kawkab  "Star" (Teil von Ursa Minor)
+Yildun (δ UMi): türkisch "Yıldız" "Stern" Il Don = AN
