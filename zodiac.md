@@ -194,6 +194,14 @@ Baboon equals "sitting & standing gods of Ekur" 𒀯𒀭…𒂍𒆳 ?
 Camelopardalis / Lynx ≈ Panther / Fox 𓄚 ?
 
 Cassiopeia <> 󳗫 󳗬 󳗭 󳗮 󳗯 󳗰 󳗱 󳙫 󳙬 󳙽 
+Cassiopeia was a whole lady:
+“Κασσι” (Kassi): "?"
+“ὠπεια” (ōpeia): “ὄψ” (ops) “face” or “appearance.”
+Schedar (α Cassiopeiae): “şadr”  “breast” 
+Ruchbah (δ Cassiopeiae): “rukbah”  “knee” 
+Caph (β Cassiopeiae): From the Arabic “kaf”  “palm” 
+Segin (ε Cassiopeiae): "?"
+
 Cepheus wife Cassiopeia, son Andromeda
 
 The Great Twins (Maštabba) had 

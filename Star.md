@@ -85,3 +85,13 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 𓋴 𓃀 𓇼 Spica @ Virgo latin spike “Ähre, ear” <> 𒊺
 
 𒋛𒀀𒀭𒍝 DIR AN ZA clouds were in the sky  
+
+Star ≈ sidereal ≈ Sa‘d al- "Lucky Star of…"
+Homam ζ Pegasi  "سعد الهمايم" (Sa‘d al-Humām) "Lucky Star of the Hero" 
+Biham θ Pegasi "سعد البهائم" (Sa‘d al-Bihām) "Lucky Star of the Young Beasts."
+Sadalbari μ Pegasi "سعد البرع" (Sa‘d al-Birā‘) "Luck of the innocents."
+all at Pegasus saddle though!
+
+Markab α Pegasi "المرقب" al-Mirqab "saddle" mare cab אֻכָּף אוכף ukaf cover ኮር kor
+
+Kochab (β UMi) al-Kawkab  "Star" (Teil von Ursa Minor)

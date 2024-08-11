@@ -3,6 +3,8 @@
 Deen see [[Deem]] "judge"
 
 𒀭 ᵈAn Don Janus male Venus : Deon [[Deus]] is voiced in
+𒀭 Il:Don < Yildun (δ UMi): türk "Yıldız" "star" <> dunYil <
+
 
 𒀭𒀀𒉣𒈾 ᵈAnunnaki <> 𓇷 𓏏 𓊹 𓊹 𓊹 𓀭 𓏪 Ennead	 𓏥𓏥𓏤𓏤𓇋𓇋𓅱𓀭𓏪  
 𒀭𒀀𒉣𒈾 ᵈAnunnaki 𒁕𒉡𒁲𒉈 da-nuna-ke4-ne 𒁕𒉣𒈾 da-nun-na 𒁕𒉡 da-nuna Deon 

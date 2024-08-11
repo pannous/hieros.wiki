@@ -51,7 +51,11 @@ D27A 𓂒 big breast
 • şadr “breast”
 • ثدی sedy
 • soso
-• soso
+
+𓆷 𓄿 𓆷 | bosom | sȉsa sisë soso  
+𓆷 𓄿 𓆷 | bosom | •spaspa пазва ˢpazva ˢprsa ˢbusto ˢBüste ⇔ στήθος stíthos tits  
+
+# Excessive reading:
 • 𓍲 𓈖  хикэн hikən укун ukun кун kun тунгэн tuŋen
 
 
