@@ -260,65 +260,64 @@ Vega wāqi' <> wackel winkel wing @ Eagle Wankelstern
 
 Deneb ذنب الدجاجة Dhanab al-Dajājah "tail of the hen/swan"
 
-1.	Alpheratz (α Andromedae: “سُرَّةُ الْفَرَس” (surrat al-faras) “the navel of the horse.” This refers to the star’s historical association with the Pegasus constellation, as it once marked the navel of Pegasus before being reassigned to Andromeda.
-2.	Mirach (β Andromedae: Derived from the Arabic “المئزر” (al-mi’zar) “the girdle” or “belt.” This refers to the star’s position, traditionally seen as part of Andromeda’s waist.
-3.	Almach (γ Andromedae: “العِناق” (al-‘anāq) “the caracal” (a type of wild cat). is not directly related to the mythology of Andromeda but was applied to the star based on its appearance.
-4.	Adhil (ξ Andromedae: “الذيل” (al-dhayl) “the train” or “tail” 
-
-Cephei ≈ Schäfer 
+󳊚 󳈍 Cephei ≈ Schäfer @ Dendera ( ≠ 󳈎 󳈌 )
 	1.	Alderamin (α Cephei: “الذراع اليمين” (al-dhirā‘ al-yamīn) “the right arm.”  Cepheus depicted as a king with his arm outstretched.
-	2.	Alfirk (β Cephei: “الفَرْق” (al-firq) “the flock” or “the herd.” 
+	2.	Alfirk (β Cephei: “الفَرْق” (al-firq) “the flock” or “the herd.” see 𓄚
 	3.	Errai (γ Cephei: “Alrai” or “Er Rai” “الرأي” (al-ra‘ī) “the shepherd ”
 
-Aurigae once was she-goat: < Camelopardalis vs Aries on other side of Taurus
+𓄚 Aurigae once was she-goat: < Camelopardalis vs Aries on other side of Taurus
 	1.	Capella (α Aurigae: “Capella” is Latin for “little she-goat.” This star represents the goat Amalthea who nursed the infant Zeus in Greek mythology. Capella is one of the brightest stars in the night sky.
 	4.	Elnath (γ Aurigae, also known as β Tauri: “Elnath” “النطح” (al-natḥ) “the butting” "nudge" referring to a goat’s horn. Elnath is also part of the Taurus constellation, representing the tip of one of the bull’s horns. 
 	5.	Haedus I and II (η Aurigae and ζ Aurigae: The names “Haedus” (meaning “kids” in Latin) refer to the mythological kids or young goats. These stars are often depicted as being carried by the charioteer, reinforcing the theme of goats in the constellation.
 	
-	2.	Menkalinan (β Aurigae: “منكب ذي العنان” (mankib dhī al-‘inān) “the shoulder of the charioteer.” The term reflects its position in the constellation, associated with the charioteer’s shoulder.
-	3.	Mahasim (θ Aurigae: “Mahasim” “المعصم” (al-ma‘şim) “the wrist” or “the wrist of the rein-holder.” also relates to the star’s location in the charioteer’s figure.
-	
+	2.	Menkalinan (β Aurigae: “منكب ذي العنان” (mankib dhī al-‘inān) “the shoulder of the charioteer.” 
+	3.	Mahasim (θ Aurigae: “Mahasim” “المعصم” (al-ma‘şim) “the wrist” 
 
-Mirfak (α Persei "Mirfak" (الفرس) means "elbow,"  𓈎 𓂝 𓎛 𓂢   √arc 𓄿 𓎡 𓂝 | be bent (of elbow) |
+Mirfak (α Persei "Mirfak" (الفرس) "elbow"  𓈎 𓂝 𓎛 𓂢   √arc 𓄿 𓎡 𓂝 | be bent (of elbow) |
 
-Algol (β Persei "Algol" (رأس الغول) means "head of the ghoul" or "demon's head." Algol represents the head of Medusa, held by Perseus in mythology.
+Algol (β Persei "Algol" (رأس الغول) "head of the ghoul" or "demon's head" Algol represents the head of Medusa, held by Perseus in mythology.
 
-Atik (ζ Persei "Atik" (العتيق) means "shoulder" or "old one." It refers to the position on the body of Perseus.
+Atik (ζ Persei "Atik" (العتيق) "shoulder" or "old one" It refers to the position on the body of Perseus.
  Altik 
-Menkhib (κ Persei "Menkhib" (منكب) means "shoulder," marking the shoulder of Perseus.
+Menkhib (κ Persei "Menkhib" (منكب) "shoulder" marking the shoulder of Perseus.
 ?
-Miram (η Persei "Miram" (مجرم) means "wrist," indicating its position in the constellation.
+Miram (η Persei "Miram" (مجرم) "wrist" indicating its position in the constellation.
 
-Adid Australis (ο Persei "Adid Australis" (الدابرة) means "southern one," distinguishing it from nearby stars.
+Gorgonea Secunda (π Persei  "second Gorgon" 
 
-Gorgonea Tertia (ρ Persei "Gorgonea Tertia" is of Latin origin "third Gorgon," referring to the Gorgon Medusa in Greek mythology, whom Perseus defeated.
+Adid Australis (ο Persei "Adid Australis" (الدابرة) "southern one" 
 
-Gorgonea Secunda (π Persei Similar to "Gorgonea Tertia," means "second Gorgon" in Latin.
 
-Gorgonea Quarta (ω Persei This star’s name means "fourth Gorgon" in Latin, continuing the theme of Medusa’s defeated heads.
+
 
 The stars in Perseus are often named based on their positions within the constellation or their association with the mythological figure of Perseus and his defeat of the Gorgon Medusa. The mix of Arabic and Latin origins highlights the cross-cultural exchange in the history of astronomy.
 
 The constellation Pegasus is known for its prominent stars, many of which have names rooted in ancient languages, primarily Greek and Latin. Here are the main stars in Pegasus along with their etymologies:
 
-Markab (α Pegasi "Markab" "المرقب" (al-Mirqab), which means "saddle" or "something to ride on." mare cab אֻכָּף \ אוכף ukaf cover ኮር kor
+𓄚
+1.	Alpheratz (α Andromedae: “سُرَّةُ الْفَرَس” (surrat al-faras) “the navel of the horse.” @ Pegasus 
+2.	Mirach (β Andromedae: Derived from the Arabic “المئزر” (al-mi’zar) “the girdle” or “belt.” 
+3.	Almach (γ Andromedae: “العِناق” (al-‘anāq) “the caracal” (a type of wild cat). ??
+4.	Adhil (ξ Andromedae: “الذيل” (al-dhayl) “the train” or “tail” 
 
-Scheat (β Pegasi "Scheat" "الساق" (as-Sāq) "shin" •shank or "leg."
+Markab (α Pegasi "Markab" "المرقب" (al-Mirqab), which "saddle" or "something to ride on" mare cab אֻכָּף \ אוכף ukaf cover ኮር kor
 
-Algenib (γ Pegasi "Algenib" "الجنب" (al-Janb) "side."
+Scheat (β Pegasi "Scheat" "الساق" (as-Sāq) "shin" •shank or "leg"
+
+Algenib (γ Pegasi "Algenib" "الجنب" (al-Janb) "side"
 see wing!!! djgana !
 
-Enif (ε Pegasi "Enif" "الأنف" (al-Anf), which means "nose." This star marks the nose of the Pegasus.
+Enif (ε Pegasi "Enif" "الأنف" (al-Anf), which "nose" This star marks the nose of the Pegasus.
 
-Homam (ζ Pegasi "Homam" is a name with less certain origins but is believed to come from the Arabic "سعد الهمايم" (Sa‘d al-Humām), referring to the "Lucky Star of the Hero" or "lucky star of high honors."
+Homam (ζ Pegasi "سعد الهمايم" (Sa‘d al-Humām) "Lucky Star of the Hero" 
 
-Matar (η Pegasi "Matar" "المطر" (al-Maṭar) "rain," possibly referring to its association with weather in ancient star lore.
+Matar (η Pegasi "Matar" "المطر" (al-Maṭar) "rain" ?
 
-Biham (θ Pegasi "Biham" "سعد البهائم" (Sa‘d al-Bihām) "Lucky Star of the Young Beasts."
+Biham (θ Pegasi "Biham" "سعد البهائم" (Sa‘d al-Bihām) "Lucky Star of the Young Beasts"
 
-Sadalbari (μ Pegasi "Sadalbari" "سعد البرع" (Sa‘d al-Birā‘), which can be translated as "luck of the innocents."
+Sadalbari (μ Pegasi "Sadalbari" "سعد البرع" Sa‘d al-Birā‘ "luck of the innocents" <> صَدَّام Ṣaddām
 
-Alpherg (η Piscium, part of Pegasus Though technically belonging to the constellation Pisces, Alpherg is often associated with Pegasus due to its location. "الفرغ" (al-Fargh) "emptying (of the water jar)."
+Alpherg (η Piscium, part of Pegasus Though technically belonging to the constellation Pisces, Alpherg is often associated with Pegasus due to its location. "الفرغ" (al-Fargh) "emptying (of the water jar)"
 
 These star names reflect the rich history of star-naming traditions, particularly those influenced by Arabic astronomy and earlier Greek mythology, where the names often describe the positions of stars within the mythological figures represented by the constellations.
 
@@ -330,7 +329,7 @@ Merak β UMa: "المراق" (al-Maraq) "Lenden des Bären"
 Phecda γ UMa:   "فخذ الدب الأكبر" (Fakhidh ad-Dubb al-Akbar), "Oberschenkel des großen Bären" 
 
 Kleiner Wagen (Teil von Ursa Minor)
-Pherkad γ UMi: Der Name kommt  "فركاد" (Farqad) "die Kälber" Ferse see Phecda
+Pherkad γ UMi:  "فركاد" (Farqad) "die Kälber" Ferse see Phecda
 Polaris α UMi: "stella polaris" "Polarstern" 
 Kochab β UMi:  al-Kawkab "Star"
 Yildun δ UMi: Vom türkischen "Yıldız" "Stern" 

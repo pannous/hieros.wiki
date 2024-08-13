@@ -3,7 +3,43 @@
 https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
 
 Lower Paleolithic & pre human [[archaic-inventions]]:  
-∞, singing, nests, beds, twich roofs, shelter, stick angler hooks, decoration, scratchers , rock hammer clubs and anvils, sponges, cups, chisel, lever, spades… , medicine, [raft](boat) ?
+∞, singing, dancing, playing (toys: dead pray?), nests, beds, twich roofs, shelter, stick angler hooks, decoration, scratchers, rock hammer clubs and anvils, sponges, cups, chisel, lever, spades… , medicine, [raft](boat) ?
+
+Regular usage and cultural teansmission versus occasional opportunism
+
+**Hand axes** greatest invention of all time, unchanged for almost 2 My! :
+• relativly easy to make, from many rock types, little maintenance
+
+3.3 million years ago Lomekwi 'pebbles and anvils' ,	Australopithecus
+2.9 million years ago – 1.7 million years Oldowan assymetric (or Mode I)
+2.8 Mya: Genus Homo: later weaning !
+2.3 Mya: Extreme **opportunism**: occasional fire and cooking, by Homo habilis
+1.95 Mya **Acheulian** Mode II, Homo erectus, single touch until 0.13 Mya
+1.75 Mya – 150 kya: Proto language (signs and grunts) to full language
+
+Externalized claws & canine teeth: Sharp branches to prick pray, defend, …
+
+Increase in endocranial volume (ECV), a steady rise in cranial capacity is observed already in Autralopithecina, from about 460 cm3 (28 cu in) in A. garhi to 660 cm3 (40 cu in) in H. habilis and further to 760 cm3 (46 cu in) in H. erectus, 1,250 cm3 (76 cu in) in H. heidelbergensis and modern humans average closer to 1,350 cc. up to 1,760 cm3 (107 cu in) in H. neanderthalensis. 
+
+Use of Hand axes (evolution!) :
+1.5 mya shows clear microwear produced by plant phytoliths, suggesting that the hand axes were used to work wood
+
+1. Tree & branch stripping for root&tuber-diggers, spear production later(!)
+2. **Universal** cutting tool "axe" is a misnomer, knife would be better
+3. chopping, piercing, hammering, scraping, defleshing (carrion?)
+4. clubbing pray by blunt force or 1000 cuts
+4. expose bone marrow, cutting ligaments, perforating, wedges 
+5. symmetry favoured by sexual selection:
+6. considerable skill, design and symmetry beyond that needed for utility
+7. less signs of use or evidence of edge wear under electron microscopy !?
+8. flake cores
+9. retouches
+
+Acheulian flat axes and symmetry was useful for splicing wood!!
+
+The modern day villages along the Sepik river in New Guinea continue to use tools that are virtually identical to hand axes to clear forest.
+
+1.5 Mya: **Bone tools** in Africa by Homo erectus to **dig in termite mounds**!
 
 Distinctively human:
 900 kya - 40 kya: **Boats**
@@ -14,16 +50,36 @@ Distinctively human:
 
 Middle Paleolithic  
 
+![Biface](https://upload.wikimedia.org/wikipedia/commons/7/76/Biface_Extension.png)
+
+Refinements of the Extremely successful Acheulian industry:
+
+The earliest Acheulean sites in Europe appear only around 0.5 mya!
+The Acheulean tradition did not spread to Eastern Asia, they used Oldowan!
+
+Two layers of knapping (one made with stone knapping and one made with bone knapping). 
+
+160ka to 40ka Mousterian
+	• racloirs
+	• knives
+	• scrapers 
+	• punches
+	• fire making  pyrite sparks 50k BP
+
+Levallois technique
+
+A hand axe has a long blade with different curves and angles, some sharper and others more resistant, including points and notches. All of this is combined in one tool, hand axe as "Swiss Army Knife"
+
+700ka H. heidelbergensis may have been able to carry out coordinated hunting strategies, and consequently they seem to have had a higher dependence on meat. 
+
 The dawn of homo sapiens around 300 ka coincides with the start of the Middle Paleolithic period. Towards the middle of this 250,000-year period, humans begin to migrate out of Africa, and the later part of the period shows the beginning of long-distance trade, religious rites and other behavior associated with Behavioral modernity.  
 
 Three different innovation events relating to **fire**:  
 **Usage of fire**: early middle paleolithic? 1.8 Ma ago, but not a single heated lithic 1 mya  
 **Guarding of fire**: [Middle pleistocene?](https://www.pnas.org/content/118/31/e2101108118) with global cultural spread 400k-250k ago in different hominin subpopulations  
-**Making of fire**: Upper paleolithic?  
+**Making of fire**: Upper paleolithic, Neanderthals ?  
 
-* c. 700 ka:  Acheulean hand axes (or 300ka?)  
-
-* c. 320 ka: **trade** and **long-distance transportation** of resources (e.g. obsidian), use of pigments  
+* c. 320 ka: **trade** and **long-distance transportation** of resources (e.g. obsidian), use of pigments: Ocre as insecticide, later as paint  
 * c. 300 ka: Cultural spread of the Levallois technique across hominin subpopulations  
 * 279 ka: Early **stone-tipped projectile weapons** in Ethiopia  
 * 250 ka: small **[flake-tools](https://en.wikipedia.org/wiki/Levallois_technique)**  
@@ -41,6 +97,9 @@ Three different innovation events relating to **fire**:
 * 70-60 ka: Oldest **arrows** (evidence of blow-arrows, throw-arrows, spear-heads or bow-and-arrow technology)  
 * 70-60 ka: oldest **needle**, at Sibudu [Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)
 61 kya - 62 kya: Cave **painting** in Spain by Neanderthal?
+
+• Wooden Tool perfecion: fork, spoon, ladle, cup/bowl(!?), hoe, chop-sticks, …
+• Spear fishing, traps, …
 
 * ? ka Baskets and nets  
 * ? ka 𓐎 bucket  

@@ -1,4 +1,4 @@
-# sleep
+# sleep 󳌲
 
 𓁀 ⲉⲛⲕⲟⲧ “sleep” ⇔ [[night]] 𓈖 𓌰 nächtigen  
 

@@ -99,3 +99,5 @@ Venus is normally called either “the phoenix bird” or “the heron bird” a
 𒇽𒀀𒆥 LÚ AⁿKIN > angel  
 
 𒉺𒁽  maškim  
+
+𓋴 𓏠 𓈖  ϣⲙⲟⲩⲛ "eight" Eshmun ≈ Thoth ≈ Hermes ≈ Mercury  

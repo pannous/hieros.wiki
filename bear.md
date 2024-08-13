@@ -6,8 +6,10 @@
 󳧖 ≈ 𓃗 in
 𒊊 PIRIĜ 󳧖 ≈ 𓃟 pork pig 𓄗 phecda 
 𒊍 ᵖursa bearˢ ≈ 𓃗 ross 𒍽  
-𒊍 AZ #asu •ursu 𒍽 horse 𒀲𒆳𒊏𒍑 KUR.RA.US घोड़ा ghoṛāˢ ≈  󳧖 Karhuˢ "bear"
-𒊍 AZ •URS bearˢ #asu ursu 𒄯𒁖𒂵𒀸 ḫartakkaš خرس xers ⇔ Aas AS aṣ  
+𒊍 AZ #asu •ʰursu 𒍽 horse 𒀲𒆳𒊏𒍑 KUR.RA.US घोड़ा ghoṛāˢ ≈  󳧖 Karhuˢ "bear"
+𒊍 AZ •ᶠURS bearˢ #asu ursu 𒄯𒁖𒂵𒀸 ḫartakkaš خرس xers ⇔ Aas AS aṣ  
+
+AlPheratz (al-faras) horse @ Pegasus 
 
 𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | the Great Bear | Karhu Phecda :
 ≈ Phecda γ "فخذ الدب الأكبر" Fakhidh ad-Dubb al-Akbar “Thigh of the Great Bear”

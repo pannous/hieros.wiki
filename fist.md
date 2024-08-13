@@ -3,7 +3,7 @@
 
 𓂬 dòrn 𓂧
 
-𓂬 ≈ 白 ≈ 擘  *preːɡ ≈ pugna fist
+𓂬 ≈ 白 ≈ 擘  *preːɡ ≈ pugna poing fist
 
 𓂬 *preːɡ <> grab reverse ϧⲟⲣⲡⲥ xorps čorbma
 
