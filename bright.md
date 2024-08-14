@@ -70,3 +70,5 @@ namrūtu 𒉆𒊒𒋾
 
 𒌓𒊕𒁇 zabar  bronze [[permuted]] ⇔ [[bright]] [[pure]]  
 𒆉𒁇	 zabar₃ bronze [[permuted]]  
+
+𒉏𒄈 lightning #birqu בָּרַק بَرَقَ baraqa በረቀ bäräḳä ⲉⲃⲣⲏϭⲉ ebrēce [[bright]]

@@ -226,3 +226,7 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𒀀𒀀𒋗𒉀 waschen 𒀀𒅎 e4-tu15 to water : baden [[𒉀]]=nagér (swim)  
 
 𓇋 𓂧 𓎛 𓅱 𓈇 | the Delta marshes |  •ᵛidhu ביצה bitza 𓈇 bitzwo both parts  
+
+
+𒀭𒌋𒂵 AN ʷUTAḪ (sky water)
+𒀭𒌋𒂵 rain shower

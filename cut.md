@@ -295,3 +295,6 @@ slice”, kāt n. “round piece of sugar cane cut off”, kātlī f. “slice�
 
 
 𓆑 𓂧 𓈎 𓍢 | sever, divide, part | قَطَعَ qaṭaʕa kitkeä katkaista cut reverse  
+
+𒋦 ≈ [[𒋨]] SUMASH  
+𒋦 SUḪUR scratch scher! (cut hair)  

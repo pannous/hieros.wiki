@@ -1,3 +1,5 @@
+𓋴 𓄝 𓏏 𓌕 sagitta "arrow"
+
 𓂚 𓅱 𓌕 | arrow, weapons | #ꜥḥꜣw ≈ arrow ⇔ 𓂝 arms  
 [𓌕](𓌕)  
 [[𓉻]] [[arc]] @ bark 𐌱𐍉𐌺𐌰 𐌱𐌰𐌲𐌼𐍃  
@@ -42,3 +44,4 @@ buluĝ 	𒁑 	 ≈ bulun βελόνη belónē "needle" ⇔ βέλος (bélos, 
 󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI [[fly]] 󲄄 ⇔ 󲄴 Pfeil ⇔  
  [[pull]] [[tear]] [[drag]]  
 
+𒓕

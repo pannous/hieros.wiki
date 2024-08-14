@@ -4,7 +4,7 @@
 󳺞 󳺟 󳺠 󳺡 󳺢 󳺣 󳺤 󳺥 󳺦 󳺧 󳺨 󳺩 󳺪 󳺫 󳺬 󳺭 󳺮 󳺯 󳺰 󳺱 󳺲 󳺳 󳺴 󳺵 󳺶 󳺷 󳺸 󳺹 󳺺 󳺻 󳺼 󳺽 󳺾 󳺿  
 󲍸 󲁛 󲊐 󲊑 󲌜 𐇰  
 
-󳋶 fisherman
+󳋶 fisherman 𒓬
 
 𒊻 ᵖus < 𒄷 < [[𒄩]] < [[𒄫]] piš < [[𒆒]] peš₅ < 𒅋 [[fish]] PEŠ₆ 𒆓𒆓 ᶠesir₃ fisher  
 𒊻 ᵏus < 𒄷 حوت ḥūt < 𒄩 KU₆ kɔ̌s č̄uʿa < 𒆒 kad4 < 𒄫 «[[cod]]» [[fish]] 𓊠 𓂝 𓏏 𓆛  

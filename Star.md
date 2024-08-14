@@ -71,14 +71,17 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 𒋼𒄱𒃻𒊕𒂠 			MUL₂-⸢ar₂⸣-[ša₂-SAG-ḪUN 	α Arietis  
 𒋛𒃻𒈧 				 	SI-ša₂-MAŠ₂ 						β Capricorni  
 𒋛𒈧 					 	SI-MAŠ₂ 								β Capricorni  
-𒋩𒇀𒃻𒍇 				ŠUR-GIGIR-ša₂-ULU₃  		ζ Tauri ≈ Sauru 
+𒋼𒋼   					MUL₂-MUL₂   						η Tauri
 𒋩𒇀𒃻𒋛 				ŠUR-GIGIR-ša₂-SI 				β Tauri  
+𒋩𒇀𒃻𒍇 				ŠUR-GIGIR-ša₂-ULU₃  		ζ Tauri ≈ Sauru 
 𒀸𒃻𒅆𒀳 				DELE-ša₂-IGI-ABSIN 			γ Virginis ⇔ Venus  
 𒄊𒄱𒃻𒌨𒀀 			GIR₃-ar₂-ša₂-UR.A 			β Virginis ⇔ "Lion's Foot"  
-𒊕𒌨𒀀  				SAG-UR.A 								ε Leonis "Lion's Head"  
+𒈗            LUGAL  									α Leonis ?  
+𒊕𒌨𒀀  				SAG-UR.A 								ε Leonis "Lion's Head" 
+𒄑𒆲𒀀  					GIŠ.KUN-A 							ϑ Leonis <> Denebola
 𒋼·𒃻𒊕𒄈𒋰 		MUL₂-x-ša₂-SAG-GIR₂.TAB β/δ Scorpii  
 𒋼𒆳𒃻𒅗𒋻𒈭𒉺		MUL₂-KUR-ša₂-KIR₄-šil-taḫ-PA  ϑ Ophiuchi  
-𒈗 / 𒆳   α Leonis ?  
+𒋼𒅆𒃻𒊕𒂠  			MUL₂-IGI-ša₂-⸢SAG-ḪUN⸣ 		β Arietis “Auge der Ziegen”
 𒈦𒈦𒄱 β Geminorum  
 𒂟𒃻𒍇 RIN₂-ša₂-ULU₃ α Librae ≠ Tauri 
 

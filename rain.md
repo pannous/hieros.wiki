@@ -17,3 +17,7 @@ rain
 
 AĜAR5   𒅐   "rainshower, downpour" Akk. rādu  
 AĜAR6   𒅎𒂂   "rainshower, downpour" Akk. rādu  
+
+
+𒀭𒌋𒂵 AN UTAḪ
+𒀭𒌋𒂵 rain shower

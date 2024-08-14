@@ -1,6 +1,11 @@
 # wildcard fallacy
 
+Only five consonants in hard / weak form:
+
 ## one sign generating all words 'PTRM=VCLN'
+
+𒌓 Values:	a₁₂, ah₃, al₅, amna, ara₇, ayaₓ, bab₂, babar, babbar, bar₆, baraₓ, ber₂, beš₁₂, bir₂, da₇, dadagₓ, dag₂, dam₂, e₈, gal₈, ha₅, had₂, hada₂, haš₃, heš, his, hiš, hud₂, kum₄, la₇, lah, lih, luhₓ, par, para, per, peš₁₂, pir, pirig₂, piriŋ₂, ra₃, sa₁₆, salah, siki₂, šamaš, šara₉, šarag, ta₅, tam, tama, tu₂, ṭam₂, u₄, ud, ug₄, ul₆, um₂, un₅, ut, uta, utu, uṭ, waṣitₓ, zalaₓ, zalag, zalaga, zalah, zalaqaₓ
+
 
 TODO: rewrite  
 

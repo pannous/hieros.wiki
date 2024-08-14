@@ -296,18 +296,18 @@ The constellation Pegasus is known for its prominent stars, many of which have n
 
 𓄚
 1.	Alpheratz (α Andromedae: “سُرَّةُ الْفَرَس” (surrat al-faras) “the navel of the horse.” @ Pegasus 
-2.	Mirach (β Andromedae: Derived from the Arabic “المئزر” (al-mi’zar) “the girdle” or “belt.” 
+2.	Mirach (β Andromedae: “المئزر” (al-mi’zar) “the girdle” or “belt.” 
 3.	Almach (γ Andromedae: “العِناق” (al-‘anāq) “the caracal” (a type of wild cat). ??
 4.	Adhil (ξ Andromedae: “الذيل” (al-dhayl) “the train” or “tail” 
 
-Markab (α Pegasi "Markab" "المرقب" (al-Mirqab), which "saddle" or "something to ride on" mare cab אֻכָּף \ אוכף ukaf cover ኮር kor
+Markab (α Pegasi "Markab" "المرقب" (al-Mirqab) "saddle" or "something to ride on" mare cab אֻכָּף \ אוכף ukaf cover ኮር kor
 
 Scheat (β Pegasi "Scheat" "الساق" (as-Sāq) "shin" •shank or "leg"
 
 Algenib (γ Pegasi "Algenib" "الجنب" (al-Janb) "side"
 see wing!!! djgana !
 
-Enif (ε Pegasi "Enif" "الأنف" (al-Anf), which "nose" This star marks the nose of the Pegasus.
+Enif (ε Pegasi "Enif" "الأنف" (al-Anf) "nose" This star marks the nose of the Pegasus.
 
 Homam (ζ Pegasi "سعد الهمايم" (Sa‘d al-Humām) "Lucky Star of the Hero" 
 
@@ -339,3 +339,21 @@ Alioth ε UMa:  "ذيل الجدي" (Dhayl al-Jady) "Schwanz des Ziegenbocks"
 Mizar ζ UMa:  "المئزر" (al-Mīzar) "Gürtel" oder "Schurz" 
 Megrez δ UMa:  "المغرز" (al-Maghriz) "Wurzel" oder "Basis" (vom Schwanz) 
 Alkaid η UMa:  "قاعدة  " Al Qā‘idat Base
+
+Leo
+𒈗 α Leonis ≈ Regulus @ 𒌨𒄖𒆷 UR.GU.LA “little king”
+	1.	Regulus (α Leonis)
+	•	Etymology: Latin for “little king” or “prince.” The name reflects the star’s position as the brightest in the constellation, often considered the “heart of the lion.”
+	2.	Denebola (β Leonis)
+	•	Etymology: From the Arabic “Dhanab al-Asad”, meaning “the tail of the lion.” This reflects its position at the rear of the lion figure in the constellation.
+	3.	Algieba (γ Leonis)
+	•	Etymology: Derived from the Arabic “Al-Jabha”, meaning “the forehead.” However, in modern usage, it refers to the star marking the lion’s mane.
+	4.	Zosma (δ Leonis)
+	•	Etymology: Greek in origin, from “Zōsma” meaning “girdle” or “loincloth,” referring to the star’s position on the lion’s back.
+	5.	Chort (θ Leonis)
+	•	Etymology: Derived from the Arabic “Al-Kharāt”, meaning “the small rib.” It is sometimes associated with the lion’s haunches.
+	6.	Algenubi (ε Leonis)
+	•	Etymology: From the Arabic “Al-Janūbiyy”, meaning “the southern one,” denoting its position in the southern part of the constellation.
+𒊕𒌨𒀀  				SAG-UR.A 								ε Leonis "Lion's Head" 
+	7.	Subra (ο Leonis)
+	•	Etymology: Derived from the Arabic “As-Surrah”, meaning “the navel.” This name likely refers to its position within the lion’s body.

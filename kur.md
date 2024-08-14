@@ -1,4 +1,4 @@
-𓊖 𒆳 KUR international mega root cluster of urbanization cairns  
+𓊖 𒆳 𒓟 KUR international mega root cluster of urbanization cairns  
 
 √QVRbt⁴  < G-B-R كبير баир bayır 🏔 > G-R-B-ᵀ [𓅨](𓅨) > ᶜorbit 𖥕 [[𓇽]]  
 

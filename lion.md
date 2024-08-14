@@ -51,3 +51,5 @@ walwa- (a lion) [IE *lew- 'lion']
 LU5 	𒈜 LUB lupo welpe wolf  
 LU₅ 	𒈜 LIK λύκος lúkos light 
 
+# Lion King
+𒈗 α Leonis ≈ Regulus @ 𒌨𒄖𒆷 UR.GU.LA “little king” @ Leo [[zodiac]]
