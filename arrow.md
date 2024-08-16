@@ -45,3 +45,6 @@ buluĝ 	𒁑 	 ≈ bulun βελόνη belónē "needle" ⇔ βέλος (bélos, 
  [[pull]] [[tear]] [[drag]]  
 
 𒓕
+
+𓋴 𓄝 𓏏 𓌕 sagitta "arrow" => Sagittarius ♐		𒊕 Sag.Toxótēs Τοξότης :
+𒀯𒉺𒉈𒂵 mul.pa.bil.ga "Anchestor" ♐ Pabilsag Anzu-bird 𓅃𓋹𓈖𓐍

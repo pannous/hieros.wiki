@@ -15,7 +15,9 @@
 
 𓋴 𓂋 𓃱    | giraffe  | 𒁍 SÍR √groß high Hohes Tier
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe
-𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | सरदार sardar signore Syrer™ 
+𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | सरदार sardar signore [[Syrer]] ™ 
+𓋴 𓇋 𓎛 𓃶  | noble | šarīf شريف  <> [[sheep]]
+
 
 𒀀𒊺𒅕 a-še-ir overseer 𓁹 𓊨 Osiris
 

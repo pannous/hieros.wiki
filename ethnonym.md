@@ -1,5 +1,7 @@
 Possible ethnonyms of [PIE](PIE) pioneer kinship/nations (already devided at this time) :  
 
+[[Kurd]] 𓐍 𓏏 𓍔 𓄿 𓈉 > 𓃶 [[Goth]] Getae …
+
 󳃶 󳃷 󳃸
 
 See [[name]]s  
@@ -36,6 +38,9 @@ See [[name]]s
 𓂓𓌙 Kartan > Kurden 𓋫 𓍿 𓏏 𓈉 Kartae Kulter Kelten Celt [Getae](Getae) Gutian Kassite 
 Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite ⇔ 𓆼 𓃭 𓈉 ?  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn पुरुष puruṣa > vyriškas vyrų > vir
+𓃶 goat 𓋴 𓇋 𓎛 𓃶 good god[[tier]] ǧiḫ™ 贵族 guìzú “noble”
+𓃶 ≈ [[𒈧]] máš 𒈦 MAŠ ⇔ 𓄟 ⇔ ♂ ☿ ♀ Massagethae
+[[Ethnonym]] for Seima-Turbino was 鬼 guǐ™ @ 鬼方 guǐfang <> 𓃶 贵 guì
 [[Goth]] Gaul, Gal Bangladesh "land of BenGal" 𓊌 ≈ 𓈇 𓇾 𓈋 𓈉
 Shirkan Schurken Syrian  
 𓌙 Tan Don Danes -tian  
@@ -230,3 +235,4 @@ Darius I statue subject countries ( 𐎭𐎠𐎼𐎹𐎺𐎢𐏁 דָּרְיָ�
 𓅓 𓂝 𓎼 | Maka | 𐎶𐎣  
 
 alisteinen (fi) alamainen (fi), mañiye m (male), mañiya f (female); subordinates ;)
+

@@ -1,5 +1,7 @@
 Kante vs Carpe  
 
+𒂠 ḪUN ≈ 𒋗 šu 
+
 𓂧 𓂩 𓂪 𓃆 𓂬  
 𓂝 𓂞 𓂡 𓂠 𓂦 𓂡 𓂢 𓂟 see [[arm]] [[manu]]  
 
@@ -111,6 +113,12 @@ PIE *ǵʰós-to- “hand”
 𓉔 𓂧 𓂢 𓂡 | assault | ⇔ hostis (enemy, attacker)  
 𓉔 𓂧 𓂝 | attack | HIT / houdzoum الهجوم / AR++%  
 𓉔 𓂧 𓉔 𓂧 𓂻 | charge (of army) | هجوم hujūm (dual) הסתערות hist'arut shtuma  
+
+# right ≈ noble
+𒂠 SUMUNX 𒋗 ŠU[[manu]] 𓂠 𓂟  <> 𓇋 𓏠 𓈖 𓊿 
+𒂠 ḪUN •Hand ≈ 𒋗 šu ≈
+𒂠 ŠE₃ ŠE3 SHE₃ SHE3 EŠE₂ ESHE₂ EŠE2 ESHE2 /š/ [[𒂞]] ŠE22  
+
 
 # 🧤 glove ≈ hand…
 𒆏 carpe 𓂧 χειρίς kheirís χειρόκτιο кара kara, каранаш karanaš கையுறை kaiyuṟai  

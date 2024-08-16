@@ -1,4 +1,5 @@
-Han Man Ghat [[PIE]] [[etnonyms]]!  
+𒂠 ḪUN "noble"  𒂠 SUMUNX 𒋗 ŠU[[manu]] 𓂠 𓂟  
+Han Man Ghat [[PIE]] [[ethnonyms]]!  
 Hand Manu  
 [[𓂝]] [[𓂣]] ÷ [[𓂧]]  
 [𓅴](𓅴) [[𓅱]] Huhn Mwn  

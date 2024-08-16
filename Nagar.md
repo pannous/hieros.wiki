@@ -57,3 +57,6 @@ East of the mound lies a dried lake named "Khatuniah" which was recorded as "Lac
 
 𒈔 4*LU ⇔ [[Kur]]u? ([[𒇽]] Lu = Leute / •Roman?)  
 
+# NAGAR ≈ Burg (wooden city)
+𒉄 NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār "carpenter" 
+𒉄 bulug₄ •burug بورغو burgu պուրղու burğu бырау bıraw Bohrer "drill" !

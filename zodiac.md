@@ -137,6 +137,8 @@ Seth 	| Twins | Gemini | including gallus rooster 󳙝
 
 𒀯𒋗𒉺 ŠU-PA 󳡸 on Dendera above Scales
 
+𒈦𒈦𒃻𒉺𒇻  			MAŠ.MAŠ-ša₂-SIPA   					γ Geminorum
+
 𒀯 𒉺𒇻 𒍣 𒀭𒈾 ≈ 𒉺𒁳-𒀭	 rêu-AN ≈ Orion "Sky Shepherd"
 𒀯 𒉺𒇻 𒍣 𒀭𒈾 	SIPA.ZI.AN.NA "The Loyal Shepherd of Heaven"
 𒀯 𒉺𒇻 𒍣 𒀭𒈾 	SIPA.ZI.AN.NA šitaddaru or šidallu 	
@@ -151,9 +153,6 @@ Seth 	| Twins | Gemini | including gallus rooster 󳙝
 
 Perseus & Crook:
 𒀯𒉽𒈿 GAM3 / ZUBI gamlu 𓌜 "The Scimitar" or "The Crook" ≈ Auriga charioteer
-
-𒀯𒉺𒉋𒊕 pabilSaĝ Sagittarius "Overseer" <> 𒂗 Ninurta patesi 𒉺𒋼𒋛𒃻
-≠ 𒀭 𒉽 𒈛 Papsukkal - staff, walking bird
 
 𒀯𒀀𒉡𒉌𒌈 A.NU.NI.TUM Andromeda <<
 
@@ -181,6 +180,7 @@ Below Lion & Hydra invisible to us:
 NinMah  𒀭𒊩𒈤
 Numushda 𒀭𒉡𒈲𒁕 󳋑 ≠
 Zababab ≈ 󳋑 󳋙 Schlangenträger Ophiuchus 
+Zababab ≠ الزبن “Al-Zubān” “claws” 1.	Acubens (α Cancri) 
 Raʾs al-Ḥawwāʾ Rasalhague “رأس الحواء” 
 
 Zababab 𒀭𒍝𒂷𒂷 za-ba4-ba4 tutelary of Kish, War <> Ninurta
@@ -192,17 +192,6 @@ Bootes and Hercules ≈ 󳈜 󳉸 ??
 Baboon equals "sitting & standing gods of Ekur" 𒀯𒀭…𒂍𒆳 ? 
 
 Camelopardalis / Lynx ≈ Panther / Fox 𓄚 ?
-
-Cassiopeia <> 󳗫 󳗬 󳗭 󳗮 󳗯 󳗰 󳗱 󳙫 󳙬 󳙽 
-Cassiopeia was a whole lady:
-“Κασσι” (Kassi): "?"
-“ὠπεια” (ōpeia): “ὄψ” (ops) “face” or “appearance.”
-Schedar (α Cassiopeiae): “şadr”  “breast” 
-Ruchbah (δ Cassiopeiae): “rukbah”  “knee” 
-Caph (β Cassiopeiae): From the Arabic “kaf”  “palm” 
-Segin (ε Cassiopeiae): "?"
-
-Cepheus wife Cassiopeia, son Andromeda
 
 The Great Twins (Maštabba) had 
 Little Twin as Star (Castor & Pollox)
@@ -260,18 +249,200 @@ Vega wāqi' <> wackel winkel wing @ Eagle Wankelstern
 
 Deneb ذنب الدجاجة Dhanab al-Dajājah "tail of the hen/swan"
 
-󳊚 󳈍 Cephei ≈ Schäfer @ Dendera ( ≠ 󳈎 󳈌 )
-	1.	Alderamin (α Cephei: “الذراع اليمين” (al-dhirā‘ al-yamīn) “the right arm.”  Cepheus depicted as a king with his arm outstretched.
-	2.	Alfirk (β Cephei: “الفَرْق” (al-firq) “the flock” or “the herd.” see 𓄚
-	3.	Errai (γ Cephei: “Alrai” or “Er Rai” “الرأي” (al-ra‘ī) “the shepherd ”
 
+𓋴 𓄝 𓏏 𓌕 sagitta "arrow" => Sagittarius ♐		𒊕 Sag.Toxótēs Τοξότης :
+𒀯𒉺𒉈𒂵 mul.pa.bil.ga "Anchestor" ♐ Pabilsag Anzu-bird 𓅃𓋹𓈖𓐍
+𒀯𒉺𒉈𒂵 PA.NE Pemanah @ Malay "Sagittarius"
+𒀯𒉺𒉈𒂵 PA…GA Bogenschütze Boogskutter بُرْج اَلْقَوْس burj al-qaws	
+𒀯𒉺𒉋𒊕 pabilSaĝ Sagittarius "Overseer" <> 𒂗 Ninurta patesi 𒉺𒋼𒋛𒃻
+≠ 𒀭 𒉽 𒈛 Papsukkal - staff, walking bird
+
+Sagittarius
+1.	Kaus Australis (ε Sagittarii) قوس qaws “bow” + أسترالي austrālī “southern”
+2.	Kaus Media (δ Sagittarii) قوس qaws “bow” + Media “middle”
+3.	Kaus Borealis (λ Sagittarii) قوس qaws “bow” + Borealis “northern”
+4.	Nash (γ Sagittarii) نصل naṣl “arrowhead”
+5.	Alnasl (μ Sagittarii) نصل naṣl “arrowhead”
+6.	Ascella (ζ Sagittarii) ascella “armpit”
+7.	Nunki (σ Sagittarii) Ancient Babylonian origin, meaning unclear
+8.	Arkab Prior (β¹ Sagittarii) عقب ʿaqrab “heel/tendon” + Prior “earlier”
+9.	Arkab Posterior (β² Sagittarii) عقب ʿaqrab “heel/tendon” + Posterior “later”
+10.	Rukbat (α Sagittarii) ركبة rukbah “knee”
+
+
+Capricorn
+1.	Deneb Algedi (δ Capricorni) ذنب الجدي dhanab al-jady “tail of the goat”
+2.	Nashira (γ Capricorni) ناشرة nāshira “Bearer of good news”
+3.	Algedi (α Capricorni) الجدي al-jady “Goat”
+4.	Dabih (β Capricorni) الذابح al-dhābiḥ “Slaughterer”
+5.	Alshat (ν Capricorni) الشاة al-shāṭ “Sheep”
+6.	Baten Algiedi (ω Capricorni) بطن الجدي baṭn al-jady “belly of the goat”
+
+Aquarius
+1.	Sadalsuud (β Aquarii) سعد السعود saʿd al-suʿūd "lucky star of lucks”
+2.	Sadalmelik (α Aquarii) سعد الملك saʿd al-malik “lucky star of the king”
+3.	Sadachbia (γ Aquarii) سعد الأخبية saʿd al-akhbiyah “luck of the tents”
+4.	Albali (ε Aquarii) البالع al-bāliʿ “Swallower”
+5.	Ancha (θ Aquarii) أنشا anshāʾ “Hip”
+6.	Skat (δ Aquarii) الساق al-sāq “Leg” "shank"
+
+Pisces
+1.	Alrescha (α Piscium) الرشآء al-rišāʾ “Cord” (or “Rope”) <> raš
+2.	Fum al Samakah (β Piscium) فم السمكة fam al-samakah “Mouth of the fish”
+3.	Torcularis Septentrionalis (ο Piscium) Latin “northern press” 
+4.	Kullat Nunu (η Piscium) Sumerian “kullat nunu” “cord of the fish” !
+𒋼𒆳𒃻𒄙𒉡𒉡 	 	MUL₂-KUR-ša₂-DUR-nu-nu	η Piscium  𒆳𒄙 KUR-DUR Kordel
+
+Aries
+1.	Hamal (α Arietis) الحمل al-ḥamal “Lamb”
+2.	Sheratan (β Arietis) الشرطان al-sharaṭān “Two signs” (or “Pair”)
+3.	Mesarthim (γ Arietis) المثرتم al-muthurthim “Marked for cutting”/“Fattened”
+4.	Botein (δ Arietis) بطن al-baṭn “Belly”
+
+Taurus
+1.	Aldebaran (α Tauri) الدبران al-dabarān “Follower”
+2.	Elnath (β Tauri) النطح al-nāṭiḥ “Butting” (or “One who butts”)
+3.	Hyadum I (γ Tauri) الأول al-awwal “First” (referring to the Hyades cluster)
+4.	Hyadum II (δ Tauri) الثاني al-thānī “Second” (referring to the Hyades cluster)
+5.	Prima Hyadum (γ Tauri) Latin “first of the Hyades”
+6.	Secunda Hyadum (δ Tauri) Latin “second of the Hyades”
+7.  Alcyone (η Tauri 𒋼𒋼)  brightest star in the Pleiades 𒀯𒀯
+8.	Pleione (28 Tauri) Greek mythology “mother of the Pleiades”
+
+Gemini
+1.	Castor (α Geminorum) Greek mythology “one of the Dioscuri twins”
+2.	Pollux (β Geminorum) Greek mythology “one of the Dioscuri twins”
+3.	Alhena (γ Geminorum) الهنعة al-hanʿah “Brand” (or “Mark”)
+4.	Wasat (δ Geminorum) الوسط al-wasaṭ “Middle”
+5.	Mebsuta (ε Geminorum) المبسوطة al-mabsūṭah “Outstretched [paw]”
+6.	Tejat Posterior (μ Geminorum) Arabic: مؤخرة الساق muʾakhkhirat al-sāq “Back foot”
+7.	Tejat Prior (η Geminorum) Arabic: مقدمة الساق muqaddimat al-sāq “Front foot”
+8.	Propus (ι Geminorum) Greek πρόπους própous “forward foot”
+9.	Mekbuda (ζ Geminorum) المكبودة al-makbūda “Contracted [paw]”
+
+Cancer
+1.	Acubens (α Cancri) الزبن “Al-Zubān” “claws” cub~crab?
+2.	Altarf (β Cancri) الطرف “Al-Ṭarf” “end” or “edge”
+3.	Asellus Australis (δ Cancri) Latin “southern donkey colt” ƒ PSM
+4.	Asellus Borealis (γ Cancri) Latin “northern donkey colt”
+5.	Tegmine (ζ Cancri) Latin tegmen “shell”
+6.	Meleph (ε Cancri)  “ملح” (Malḥ) “salt”  debated.
+
+
+Leo
+𒈗 α Leonis ≈ Regulus ≈ Lugalus @ 𒌨𒄖𒆷 UR.GU.LA “little king”
+1.	Regulus (α Leonis) Latin “little king/prince”
+2.	Denebola (β Leonis) ذنب الأسد “Dhanab al-Asad” “tail of the lion”
+3.	Algieba (γ Leonis) الجبهة “Al-Jabha” “forehead” (now lion’s mane)
+4.	Zosma (δ Leonis) ζῶσμα “Zōsma” “girdle/loincloth”
+5.	Chort (θ Leonis) الخرط “Al-Kharāt” “small rib”
+6.	Algenubi (ε Leonis) الجنوبي “Al-Janūbiyy” “southern one”
+7.	Subra (ο Leonis) السرّة “As-Surrah” “navel”
+𒊕𒌨𒀀  SAG-UR.A ε Leonis "Lion's Head" 
+
+
+Virgo
+1.	Spica (α Virginis) Latin “ear of grain”
+2.	Vindemiatrix (ε Virginis) Latin “grape-gatherer”
+3.	Porrima (γ Virginis) Latin “goddess of prophecy”
+4.	Zavijava (β Virginis) زاوية العواء “Al-Zāwiyah” “Angle”
+5.	Auva (δ Virginis) العواء “Al-ʿAwwāʾ” “Howling [one]”
+6.	Heze (ζ Virginis) Unclear
+7.	Syrma (ι Virginis) Greek σύρμα “train of a garment”
+
+
+Libra @ Scorpio !
+1.	Zubenelgenubi (α Librae) الزبن الجنوبي “Al-Zuban al-Janūbiyy” “southern claw”
+2.	Zubeneschamali (β Librae) الزبن الشمالي “Al-Zuban ash-Shamāli” “northern claw”
+3.	Zubenelhakrabi (γ Librae) الزبن العقرب “Al-Zuban al-ʿAqrab” “scorpion’s claw”
+4.	Brachium (σ Librae) Latin “brachium” “arm” or “claw”
+
+
+Scorpio 𓆫 𒀯𒄈𒋰 Zuqaqīpu •Zuqarpīu Scorpio 𓋴 𓂋 𓈎 𓏏 𓆫 •sarıḳərbit
+1.	Antares (α Scorpii) Ἀντάρης “Anti-Ares” “rival of Mars” 1/Aries ♈
+2.	Shaula (λ Scorpii) الشولاء “Al-Shaulāʾ” “Raised [tail]”
+3.	Sargas (θ Scorpii) maybe 𓋴 𓂋 𓈎 𓏏 𓆫 or Sumerian form
+4.	Dschubba (δ Scorpii) الجبهة “Al-Jabha” “Forehead”
+5.	Acrab (β¹ Scorpii) العقرب “Al-ʿAqrab” “Scorpion”
+6.	Alniyat (σ Scorpii) النياط “Al-Niyāṭ” “Arteries”
+7.	Graffias (ξ Scorpii) Latin “Graffias” القرافس “Al-Qarfās” “Claws” Greif
+8.	Lesath (υ Scorpii) لسع “Lasʿah” “sting, lashing”
+
+
+
+
+### Other Zodiacs
+
+The stars in Perseus are often named based on their positions within the constellation or their association with the mythological figure of Perseus and his defeat of the Gorgon Medusa. The mix of Arabic and Latin origins highlights the cross-cultural exchange in the history of astronomy.
+
+The constellation Pegasus is known for its prominent stars, many of which have names rooted in ancient languages, primarily Greek and Latin. Here are the main stars in Pegasus along with their etymologies:
+
+𓄚 Andromeda
+1.	Alpheratz (α Andromedae: “سُرَّةُ الْفَرَس” (surrat al-faras) “Navel of the horse.” @ Pegasus 
+2.	Mirach (β Andromedae: “المئزر” (al-mi’zar) “Girdle” or “belt.” 
+3.	Almach (γ Andromedae: “العِناق” (al-‘anāq) “Caracal” (a type of wild cat). ??
+4.	Adhil (ξ Andromedae: “الذيل” (al-dhayl) “Train” or “tail” 
+
+Pegasus
+Markab (α Pegasi "Markab" "المرقب" (al-Mirqab) "saddle" or "something to ride on" mare cab אֻכָּף \ אוכף ukaf cover ኮር kor
+Scheat (β Pegasi "Scheat" "الساق" (as-Sāq) "shin" •shank or "leg"
+Algenib (γ Pegasi "Algenib" "الجنب" (al-Janb) "side" see wing!!! djgana !
+Enif (ε Pegasi "Enif" "الأنف" (al-Anf) "nose" of Pegasus
+Homam (ζ Pegasi "سعد الهمايم" (Sa‘d al-Humām) "Lucky Star of the Hero" 
+Matar (η Pegasi "Matar" "المطر" (al-Maṭar) "rain" ?
+Biham (θ Pegasi "Biham" "سعد البهائم" (Sa‘d al-Bihām) "Lucky Star of the Young Beasts"
+Sadalbari (μ Pegasi "Sadalbari" "سعد البرع" Sa‘d al-Birā‘ "luck of the innocents" <> صَدَّام Ṣaddām
+Alpherg (η Piscium, part of Pegasus Though technically belonging to the constellation Pisces, Alpherg is often associated with Pegasus due to its location. "الفرغ" (al-Fargh) "emptying (of the water jar)"
+𒋼𒆳𒃻𒄙𒉡𒉡 	 	MUL₂-KUR-ša₂-DUR-nu-nu	η Piscium
+
+## Swan
+1.	Deneb (α Cygni) ذنب dhanab “tail” (of the swan)
+2.	Albireo (β Cygni) Beak of the bird (corrupted from Arabic المنقار al-minqār “Beak”)
+3.	Sadr (γ Cygni) صدر ṣadr “chest” (of the swan)
+4.	Gienah (ε Cygni) الجناح al-janāḥ “Wing” (of the swan)
+5.	Fawaris (δ Cygni) الفوارس al-fawāris “Riders” (possibly referring to the stars as riders on the swan)
+
+## Eagle
+1.	Altair (α Aquilae) النسر الطائر al-naṣr al-ṭāʾir “Flying eagle”
+2.	Alshain (β Aquilae) الشاهين al-shāhīn “Falcon”
+3.	Tarazed (γ Aquilae) الشاهين tarāzi(d) “Balance” (or “Scales”)
+4.	Deneb el Okab (δ Aquilae) ذنب العقاب dhanab al-ʿuqāb “tail of the eagle”
+5.	Al Thalimain (ι Aquilae) الثالمين al-thālmain “Two ostriches”
+
+## Draco
+1.	Thuban (α Draconis) الثعبان al-thuʿbān “Serpent”
+2.	Rastaban (β Draconis) رأس الثعبان raʾs al-thuʿbān “head of the serpent”
+3.	Eltanin (γ Draconis) التنين al-tinnīn “Dragon”
+4.	Grumium (ξ Draconis) Latin “Snout” (or “jaw”)
+5.	Etamin (η Draconis) التنين al-tinnīn “Dragon” (alternative spelling of Eltanin)
+6.	Aldib (ι Draconis) الذنب al-dhībb “Wolf” (or “Hyena”)
+
+## Cassiopeia
+Cassiopeia <> 󳗫 󳗬 󳗭 󳗮 󳗯 󳗰 󳗱 󳙫 󳙬 󳙽 
+Cassiopeia was a whole lady:
+“Κασσι” (Kassi): "?"
+“ὠπεια” (ōpeia): “ὄψ” (ops) “face” or “appearance.”
+Schedar (α Cassiopeiae): “şadr”  “breast” 
+Ruchbah (δ Cassiopeiae): “rukbah”  “knee” 
+Segin (ε Cassiopeiae): "?"
+Caph (β Cassiopeiae): From the Arabic “kaf”  “palm”  <>
+
+## Cepheus
+Cepheus wife Cassiopeia, son Andromeda
+󳊚 󳈍 Cephei ≈ Schäfer @ Dendera ( ≠ 󳈎 󳈌 )
+1.	Alderamin (α Cephei: “الذراع اليمين” (al-dhirā‘ al-yamīn) “Right arm.”  Cepheus depicted as a king with his arm outstretched.
+2.	Alfirk (β Cephei: “الفَرْق” (al-firq) “Flock” or “Herd.” see 𓄚
+3.	Errai (γ Cephei: “Alrai” or “Er Rai” “الرأي” (al-ra‘ī) “Shepherd ”
+
+
+# Auriga "Fuhrmann"
 𓄚 Aurigae once was she-goat: < Camelopardalis vs Aries on other side of Taurus
-	1.	Capella (α Aurigae: “Capella” is Latin for “little she-goat.” This star represents the goat Amalthea who nursed the infant Zeus in Greek mythology. Capella is one of the brightest stars in the night sky.
-	4.	Elnath (γ Aurigae, also known as β Tauri: “Elnath” “النطح” (al-natḥ) “the butting” "nudge" referring to a goat’s horn. Elnath is also part of the Taurus constellation, representing the tip of one of the bull’s horns. 
-	5.	Haedus I and II (η Aurigae and ζ Aurigae: The names “Haedus” (meaning “kids” in Latin) refer to the mythological kids or young goats. These stars are often depicted as being carried by the charioteer, reinforcing the theme of goats in the constellation.
-	
-	2.	Menkalinan (β Aurigae: “منكب ذي العنان” (mankib dhī al-‘inān) “the shoulder of the charioteer.” 
-	3.	Mahasim (θ Aurigae: “Mahasim” “المعصم” (al-ma‘şim) “the wrist” 
+1.	Capella (α Aurigae: “Capella” is Latin for “little she-goat.” This star represents the goat Amalthea who nursed the infant Zeus in Greek mythology. Capella is one of the brightest stars in the night sky.
+4.	Elnath (γ Aurigae, also known as β Tauri: “Elnath” “النطح” (al-natḥ) “Butting” "nudge" referring to a goat’s horn. Elnath is also part of the Taurus constellation, representing the tip of one of the bull’s horns. 
+5.	Haedus I and II (η Aurigae and ζ Aurigae: The names “Haedus” (meaning “kids” in Latin) refer to the mythological kids or young goats. These stars are often depicted as being carried by the charioteer, reinforcing the theme of goats in the constellation.
+
+2.	Menkalinan (β Aurigae: “منكب ذي العنان” (mankib dhī al-‘inān) “Shoulder of the charioteer.” 
+3.	Mahasim (θ Aurigae: “Mahasim” “المعصم” (al-ma‘şim) “Wrist” 
 
 Mirfak (α Persei "Mirfak" (الفرس) "elbow"  𓈎 𓂝 𓎛 𓂢   √arc 𓄿 𓎡 𓂝 | be bent (of elbow) |
 
@@ -289,71 +460,19 @@ Adid Australis (ο Persei "Adid Australis" (الدابرة) "southern one"
 
 
 
-
-The stars in Perseus are often named based on their positions within the constellation or their association with the mythological figure of Perseus and his defeat of the Gorgon Medusa. The mix of Arabic and Latin origins highlights the cross-cultural exchange in the history of astronomy.
-
-The constellation Pegasus is known for its prominent stars, many of which have names rooted in ancient languages, primarily Greek and Latin. Here are the main stars in Pegasus along with their etymologies:
-
-𓄚
-1.	Alpheratz (α Andromedae: “سُرَّةُ الْفَرَس” (surrat al-faras) “the navel of the horse.” @ Pegasus 
-2.	Mirach (β Andromedae: “المئزر” (al-mi’zar) “the girdle” or “belt.” 
-3.	Almach (γ Andromedae: “العِناق” (al-‘anāq) “the caracal” (a type of wild cat). ??
-4.	Adhil (ξ Andromedae: “الذيل” (al-dhayl) “the train” or “tail” 
-
-Markab (α Pegasi "Markab" "المرقب" (al-Mirqab) "saddle" or "something to ride on" mare cab אֻכָּף \ אוכף ukaf cover ኮር kor
-
-Scheat (β Pegasi "Scheat" "الساق" (as-Sāq) "shin" •shank or "leg"
-
-Algenib (γ Pegasi "Algenib" "الجنب" (al-Janb) "side"
-see wing!!! djgana !
-
-Enif (ε Pegasi "Enif" "الأنف" (al-Anf) "nose" This star marks the nose of the Pegasus.
-
-Homam (ζ Pegasi "سعد الهمايم" (Sa‘d al-Humām) "Lucky Star of the Hero" 
-
-Matar (η Pegasi "Matar" "المطر" (al-Maṭar) "rain" ?
-
-Biham (θ Pegasi "Biham" "سعد البهائم" (Sa‘d al-Bihām) "Lucky Star of the Young Beasts"
-
-Sadalbari (μ Pegasi "Sadalbari" "سعد البرع" Sa‘d al-Birā‘ "luck of the innocents" <> صَدَّام Ṣaddām
-
-Alpherg (η Piscium, part of Pegasus Though technically belonging to the constellation Pisces, Alpherg is often associated with Pegasus due to its location. "الفرغ" (al-Fargh) "emptying (of the water jar)"
-
-These star names reflect the rich history of star-naming traditions, particularly those influenced by Arabic astronomy and earlier Greek mythology, where the names often describe the positions of stars within the mythological figures represented by the constellations.
-
-Die Sterne im Großen und Kleinen Wagen sind eigentlich Teile der Sternbilder Großer Bär (Ursa Major) und Kleiner Bär (Ursa Minor).
-
-Großer Wagen (Teil von Ursa Major)
-Dubhe α UMa:  "ظهر الدب الأكبر" (Ẓahr ad-Dubb al-Akbar) "Rücken des großen Bären" 
-Merak β UMa: "المراق" (al-Maraq) "Lenden des Bären" 
-Phecda γ UMa:   "فخذ الدب الأكبر" (Fakhidh ad-Dubb al-Akbar), "Oberschenkel des großen Bären" 
-
-Kleiner Wagen (Teil von Ursa Minor)
+## Ursa Minor / Kleiner Wagen
 Pherkad γ UMi:  "فركاد" (Farqad) "die Kälber" Ferse see Phecda
 Polaris α UMi: "stella polaris" "Polarstern" 
 Kochab β UMi:  al-Kawkab "Star"
 Yildun δ UMi: Vom türkischen "Yıldız" "Stern" 
 Il Don = AN
 
+## Ursa Major / Großer Wagen
+Dubhe α UMa:  "ظهر الدب الأكبر" (Ẓahr ad-Dubb al-Akbar) "Rücken des großen Bären" 
+Merak β UMa: "المراق" (al-Maraq) "Lenden des Bären" 
+Phecda γ UMa:   "فخذ الدب الأكبر" (Fakhidh ad-Dubb al-Akbar), "Oberschenkel des großen Bären" 
 Alioth ε UMa:  "ذيل الجدي" (Dhayl al-Jady) "Schwanz des Ziegenbocks" 
 Mizar ζ UMa:  "المئزر" (al-Mīzar) "Gürtel" oder "Schurz" 
 Megrez δ UMa:  "المغرز" (al-Maghriz) "Wurzel" oder "Basis" (vom Schwanz) 
 Alkaid η UMa:  "قاعدة  " Al Qā‘idat Base
 
-Leo
-𒈗 α Leonis ≈ Regulus @ 𒌨𒄖𒆷 UR.GU.LA “little king”
-	1.	Regulus (α Leonis)
-	•	Etymology: Latin for “little king” or “prince.” The name reflects the star’s position as the brightest in the constellation, often considered the “heart of the lion.”
-	2.	Denebola (β Leonis)
-	•	Etymology: From the Arabic “Dhanab al-Asad”, meaning “the tail of the lion.” This reflects its position at the rear of the lion figure in the constellation.
-	3.	Algieba (γ Leonis)
-	•	Etymology: Derived from the Arabic “Al-Jabha”, meaning “the forehead.” However, in modern usage, it refers to the star marking the lion’s mane.
-	4.	Zosma (δ Leonis)
-	•	Etymology: Greek in origin, from “Zōsma” meaning “girdle” or “loincloth,” referring to the star’s position on the lion’s back.
-	5.	Chort (θ Leonis)
-	•	Etymology: Derived from the Arabic “Al-Kharāt”, meaning “the small rib.” It is sometimes associated with the lion’s haunches.
-	6.	Algenubi (ε Leonis)
-	•	Etymology: From the Arabic “Al-Janūbiyy”, meaning “the southern one,” denoting its position in the southern part of the constellation.
-𒊕𒌨𒀀  				SAG-UR.A 								ε Leonis "Lion's Head" 
-	7.	Subra (ο Leonis)
-	•	Etymology: Derived from the Arabic “As-Surrah”, meaning “the navel.” This name likely refers to its position within the lion’s body.

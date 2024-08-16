@@ -12,3 +12,5 @@
 𒋾 Pfeil βέλος bélos “arrow” <> paleoˢ "old" 𒁁 "bad" ≈ 𒋾 
 𒁄 bala ≈ ফাল phal πλευρό plevró in 𒋾𒁄 TIʳbala turn sideways <> plow plough < фарс < persiat?
 𒍜𒋾 πλευρό plevró [[rib]] πλευρόν pleurónᵏ flank, side of a torso ^^
+
+Chort (θ Leonis) الخرط “Al-Kharāt” “small rib”
