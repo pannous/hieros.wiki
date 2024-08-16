@@ -19,6 +19,7 @@ See [[name]]s
 𓀀 argaz  > aryaz@Tarifit (man) amdan [[Adam]] afgan  
 𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian [[GER]][[MAN]]  
 𓄿 ᵖArier < 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 male, man | पुरुष puruṣa ἄρσην ᵖársēn
+Ordos culture 鄂尔多斯文化 
 𓀘 Aryan (blood) արյուն  aɾjun ⇔ jeun արիւն ariwn արեան- arean- @Arterien?  
 𓃭 אַרְיָא [[ma]]ʾaryā Arier ⴰⵢⵔⴰⴷ ayrad առիւծ aṙiwc арыҫлан arïθlan aristocracy  
 𓃭 Marians Marianna™ Mariner Marines  
@@ -31,6 +32,7 @@ See [[name]]s
 𓐮 Scythian 𓋴 𓄝 𓅂 𓌙 𓀀 Shootan vs Sudan 𓐮 Boateng  
 𓐮 Schotten 𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐  
 𓐮 სისხლი  sisxli Sax (blood ⇔ Soße)  
+Han Hun  獯鬻 hun-juk Xunyu 猃狁 獫狁 玁狁 Xianyun 匈奴 Xiōngnú
 𓃭 kHatti [Getae](Getae) Panter vs Parther Perser  
 [𓃗](𓃗) Perser Pferder BeRitten Prut Preußen bRossian  ⋍ Russian Brosche preschen  
 𓐍 𓏏 𓍔 𓄿 𓈉|(locality) Hatti|  
@@ -39,12 +41,14 @@ See [[name]]s
 Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite ⇔ 𓆼 𓃭 𓈉 ?  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn पुरुष puruṣa > vyriškas vyrų > vir
 𓃶 goat 𓋴 𓇋 𓎛 𓃶 good god[[tier]] ǧiḫ™ 贵族 guìzú “noble”
+𓃶 Saka Sakas Sargat Sagly Sakā 𐎿𐎣𐎠, Skuthēs Σκύθης, Skudra 𐎿𐎤𐎢𐎭𐎼, and Sugᵘda 𐎿𐎢𐎦𐎢𐎭 Scythian Σάκαι Sákai  शक Śaka 塞 Sək  𒅖𒆪𒍝𒀀𒀀 Iškuzaya and 𒊍𒆪𒍝𒀀𒀀 Askuzaya  𐎿𐎤𐎢𐎭𐎼 Skudra Σκύθης Skúthēs (plural Σκύθαι Skúthai) սկիւթ Skiwtʰ Skṓlotoi Σκώλοτοι Askuzai (Akkadian: 𒊍𒄖𒍝𒀀𒀀 Asguzaya, 𒆳𒊍𒆪𒍝𒀀𒀀 mat Askuzaya, 𒆳𒀾𒄖𒍝𒀀𒀀 mat Ášguzaya
 𓃶 ≈ [[𒈧]] máš 𒈦 MAŠ ⇔ 𓄟 ⇔ ♂ ☿ ♀ Massagethae
-[[Ethnonym]] for Seima-Turbino was 鬼 guǐ™ @ 鬼方 guǐfang <> 𓃶 贵 guì
+Seima-Turbino was 鬼戎 Gǔiróng @ 鬼方 guǐfang <> 𓃶 贵 guì
 [[Goth]] Gaul, Gal Bangladesh "land of BenGal" 𓊌 ≈ 𓈇 𓇾 𓈋 𓈉
 Shirkan Schurken Syrian  
 𓌙 Tan Don Danes -tian  
 𓀘 Deutscher 𓂧𓈙𓂋𓅱𓏯 (red/blood) Dutch þeudō توده tōda total toutes 𒌅𒍖𒍣𒅖? strong? [[tat]]=>[[do]]  
+[[Roman]] human 戎 Rong ≈ 西戎 Xirong 鬼方 guǐfang  獯鬻 hun-juk Xunyu
 𓌙𓌙 Teutones Titanes 𓏏 𓏏 𓈉 | the West| Teutania  𓋫 𓏏 𓏏 𓅂 𓌙 𓏪 'Asiatic' Titans?  
 𓐮 Tocharian 𓌖  Thracian Dacien  
 𓊩 Troyan @ Taur ⋍ AnaTol  
@@ -236,3 +240,7 @@ Darius I statue subject countries ( 𐎭𐎠𐎼𐎹𐎺𐎢𐏁 דָּרְיָ�
 
 alisteinen (fi) alamainen (fi), mañiye m (male), mañiya f (female); subordinates ;)
 
+北狄 Beidi Dí
+
+Gui officials even managed to achieve high statuses in the Shang court; for examples, a Gui official, Geng, was ordered to perform the gang sacrifice 剛 in the xiang 亯 sacrificial temple.[7]
+the Marquis of Gui (鬼侯) ranked among Di Xin's Three Ducal Ministers 

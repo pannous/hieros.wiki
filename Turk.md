@@ -146,3 +146,7 @@ The silence of ğ was captured perfectly by philosophical logicians:
 𓀋 𓏪 | profession | [[𓂓]] kär@Turk  
 
 𒌇 tuku
+
+The shamanic faces of Gobleki Tepe are well preserved in Skythian 
+[Deer_stones](https://en.wikipedia.org/wiki/Deer_stones_culture)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Anthopomorphic_deer_stone_%28portrait%29.jpg/286px-Anthopomorphic_deer_stone_%28portrait%29.jpg)

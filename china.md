@@ -162,3 +162,16 @@ On the other hand Afanasievo contributed 70-90% to neighboring [Dzungaria](https
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1f/Dzungaria.png)  
 
 Connecting Kyrgistan to Western China via Urumchi Turpan (Korla?) Hami Yumen Xining. That corridor was greener before the fragile environment was over exploited.  
+
+"Chinese bronze metallurgy initially derived from the cultures of the Eurasian steppes" :
+Seima-Turbino Culture and the Proto-Silk Road
+https://www.academia.edu/45055541
+
+[[Ethnonym]] for Seima-Turbino was 鬼戎 Gǔiróng @ 鬼方 guǐfang <> 𓃶 贵 guì
+
+𓃶 Han Hun 𒂠 ḪUN "noble"  獯鬻 hun-juk Xunyu 猃狁 獫狁 玁狁 Xianyun 匈奴 Xiōngnú
+
+北狄 Beidi Dí
+
+Gui officials even managed to achieve high statuses in the Shang court; for examples, a Gui official, Geng, was ordered to perform the gang sacrifice 剛 in the xiang 亯 sacrificial temple.[7]
+the Marquis of Gui (鬼侯) ranked among Di Xin's Three Ducal Ministers 

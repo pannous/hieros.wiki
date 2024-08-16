@@ -12,6 +12,9 @@
 [[𒌨]] ḪUL < hero 𒌨𒊕 UR-RIŠ "Heros"  
 
 
+[[Human]]
+Homam ζ Pegasi  "سعد الهمايم" (Sa‘d al-Humām) "Lucky Star of the Hero" 
+
 _ heir  
 󳑔 󳑕 󳑖 󳑗 󳑘 󳑙 󳑚 󳑛 󳑜 󳑝 󳓭 󳓮 󳔁 󳔂 󳔃 󳔄 󳔅 󳔆 󳔇 󳔈 󳉮  
 󳄔 󳄕 󳄖 heirat  
