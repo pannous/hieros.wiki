@@ -8,6 +8,8 @@
 [[𓅃]] [[𓅆]] 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 [[Horus]] ≈ Bundesadler  
 󲋯 󲋰 @ [[Crete]]  
 
+Peter баатар baatar “hero” < bogatyr
+
 [[𒄯]] ḪAR hero in 𒅗𒄯𒀝 ḪAR.AK heroic #gumurak 𒅗𒄯𒀝 gu₃-mur-ak
 [[𒌨]] ḪUL < hero 𒌨𒊕 UR-RIŠ "Heros"  
 

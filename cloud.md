@@ -4,7 +4,7 @@
 
 
 𓈎 𓂋 𓊡 storm, storm-cloud|  KUR@Akkad coort@LAT cort>cloud  𓊡 𒅮 KA®IM  
-𓈎 𓂋 𓊡 ქარი kʰɑri (wind) ქრის kʰris (blow) ქუხს kʰuxs (thunder) ქუხილი kʰuxili (thunder)  
+𓈎 𓂋 𓊡 ქარი kʰɑri (wind) ქრის kʰris (blow) ქუხს kʰuxs (thunder) ქუხილი kʰuxili (thunder)  クリ kuri
 𓈎 𓂋 𓊡 qvrot > coort որոտ  ʋɔɾɔt  
 
 𒍢𒆷  ze₂la zelaᵈ "cloud" 

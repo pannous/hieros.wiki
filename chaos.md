@@ -6,6 +6,7 @@
 
 𒆨 kiši "chaos" turmoil #dih₃ #sahmaštu 
 
+𓐍 𓀒 𓂋 "fall" cadere / cascare @ Latin =>
 
 Dual of [[Maat]]  
 

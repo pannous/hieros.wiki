@@ -155,3 +155,6 @@ Eusebius see Manetho from Sebennytos [[Pharaoh]] list
 𓋴 𓃀 𓎼 𓅱 | Mercury | 𓃀 𓎼 𓅱 बुधग्रह budhagraha pod+g+r full reading
 𓋴 𓃀 𓎼 𓅱 | Mercury | <> NeBukadNezar 𒀭𒀝 Nabu [[PSM]]
 𓋴 𓃀 𓎼 𓅱 | Mercury | 𓋴 Saint ≈ 𒀭 ˢAN prefix ?
+
+𓋴 𓆼 𓀁 | remember | sovenir <> savant sophie ≠≠≠
+𓋴 𓆼 𓀁 | remember | сактыр saktır זָכַר zakhár 𐎏𐎋𐎗 ḏkr اتذكَّر ܕܵܟ݂ܹܪ daḳer denken 

@@ -3,6 +3,11 @@
 𓀭 𓀮 𓀯 𓀰 𓀱 𓀲 𓀳 𓀴 𓀵 𓀶 𓀷 𓀸 𓀹 𓀺 𓀻 𓀼 𓀽 𓀾 𓀿 𓁀
 𓁚 𓁛 𓁜 𓁝 𓁞 𓁟 𓁠 𓁡 𓁢 𓁣 𓁤 𓁥 𓁦 𓁧 𓁨 𓁩 𓁪 𓁫 𓁬 𓁭 𓁮 𓁯 𓁰 𓁱 𓁲 𓁳 𓁴 𓁵
 
+𓅜 𓐍 𓏏 𓏥 | what is good | agade ⲁⲅⲁⲑⲟⲥ agathos अच्छा acchā
+𓅜 Agathodaemén 𓅜 𓐍 𓏏 𓏳 see [[Pharaoh]] king list 
+𓅜 𐌰𐌷𐌰 ≈ 𓄿 𓐍 | spirit | 𓂔 a'Ka | 𓂓 𓏤 | soul, spirit
+𓅜 𐌰𐌷𐌰 aḫa spirit, mind, reason  •Good [[God]]
+
 𒆠𒋾𒀧𒆷  ki-ti-il-la  kitila  godly Gottheit "deity"
 
 𓇳 reign 𒀭 ʳan 𓂋 𓈖 reign 𓍷 regnum name of raj / Godkings
@@ -161,3 +166,6 @@ A55	𓁀			mummy on bed
 ⲛⲟϣⲉⲣ 	 	m. vulture, falcon
 
 𓊹 𓈖 ≈ 𒉌𒉌 ì.lí ili ilī 𒀭 "gods" 𒉌𒉌 NIᵗʳ 𓇷 𓏏 𓊹 𓊹 𓊹 𓀭 𓏪 Ennead < 𓇸 
+
+𓊹 𓏏 𓂋 Peter баатар baatar “hero” < bogatyr <> Boga भगवान् bhagavān "God"
+2.) Богъ Bogŭ Бог Bůh 𐔱𐔼𐕀𐔰𐕃𐕒𐕡𐕘 bixaʒ́uġ бурхан burxan ᠪᠤᠷᠬᠠᠨ burqan

@@ -23,7 +23,7 @@ predating [[paleolithic-inventions]] of mankind:
 • herbal medicine
 • raft as [[boat]] ?
 • social norms, taboo and tasks 
-• secret stash 
+• secret stash, storage 
 • territorial borders, markers and mental maps 
 • playing games
 • simulation

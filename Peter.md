@@ -9,6 +9,8 @@ Petrus = St. Peter
 𜎂𜎯 Napi nabu Neptun association through double water  
 𜎂𜎯 ⇔ 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) | Nun ≈ Nahhunteᵒ ⇔ Nornen  
 
+𓊹 Panther Pater Peter > पवित्र pavitra "divine"
+
 
 𓊪 𓏏 𓂋 𓇋 𓁻   see, behold, look  1. √photor pozoro вот vidět pochopit podívat  
 
@@ -26,3 +28,5 @@ WÀN 卍 网 wǎng ⇔ 凤 Fèng Phoenix 𓅂 Fang 凡 fán 盘 pán = all ⇔ [
 Hospital = Haus Peter @Hun
 𒌷 𒁁𒇻𒋾 URU be-lu-ti Cur Belati ≈ Car Pitale > capital
 𒌷 𒁁𒇻𒋾 URU be-lu-ti car.phal ≈ cephal
+
+Peter баатар baatar “hero” < bogatyr

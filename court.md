@@ -10,9 +10,15 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 
 [[𒆦]] court 𓊖 in 𒆠𒁲𒀠 kiʳdiᵃˡ 𒂦𒆦  bad₃ kisal "courtyard"
 
+𐀐𐀫 𐀯 𐀊    ke-ro-si-ja γερονσία (>γερουσία)        council of elders (‘court, senate’)
+
+𓐍 𓂋 𓅱 𓀒 𓀐 | enemy | 𓐍 𓏏 𓆑 𓀀 critic κριτικός ≈ judged @ [[court]]
+𓐍 𓂋 𓅱 𓀒 𓀐 | enemy | criminal 𒉽𒎌 kur₂mes @ guerre
+𓐍 𓂋 𓅱 𓀒 𓀐 | enemy | 𐎌𐎗𐎗 šrr "enemy" شَرّ šarr “true evil”
+𓐍 𓂋 𓅱 𓀒 𓀐 | enemy | @ 𓐍 𓂋 𓅱 𓀒 𓈇 𓏤 𓏪 | low-lying land | 𓌨 <> foreigner
+
 𓐍 𓅜 𓏏 𓈅 | arable land | 𜐾𜏳𜎅 ḫurt "land" 
 
-𐀐𐀫 𐀯 𐀊    ke-ro-si-ja γερονσία (>γερουσία)        council of elders (‘court, senate’)
 
 𓈎 𓄿 𓇋 𓇋 𓏏 𓊩 | high throne |  
 

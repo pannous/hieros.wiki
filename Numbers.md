@@ -7,11 +7,17 @@ NUMBERS
 Orders (⁰) ¹ ² ³ ⁴ ⁵ ⁶ ⁷  
 𓏺 𓏻 𓏼 𓏽 𓐃 𓏾 𓏿 𓐀 𓐁 𓐂  1…9 𓐄 𓐅 𓐆 𓐇 𓐈 𓐉 𓐊 𓐋 𓐌  
 𓎆 𓎇 𓎈 𓎉 𓎊 𓎋 𓎌 𓎍 𓎎 10…90 𓎏 𓎐 𓎑 𓎒  
-𓏲  
-𓆼 ⚸  
-𓂭  
-𓆐  
-𓁨 highest  
+𓏺 	10⁰ order #1 
+𓎆 	10¹ order #2 
+𓏲 	10² order #3
+𓆼 	10³ order #4 kilo ⚸ 
+𓂭 	10⁴ order #5 𔑂 หมื่น muen 万 まん man 만 man "Mahn 𓂭"
+𓆐 10⁵ order #6 Lakh ලක්ෂය lakshaya 己 jǐ 巳 sì សែន saen < 十万 shí wàn
+𓁨 10⁶ order #7 million #ḥḥ "highest" hambad
+𓎛 𓇳 𓎛 | forever eternal | ∞ herherî 𓅘 𓎛 𓎛 𓇳 
+
+digits:
+󳛚 󳛛 󳛜 󳛝 󳛞 󳛟 󳛠 󳛡 󳛢 󳛣 󳛤 󳛥 
 
 𓂋𔖱 fractions 1/r 󳝧 ⅟ 𓂋𓏻 ½ 𓂋𓏼 ⅓ 𓂋𓏽 ¼ 𓂋𓎆 1/10 … 󳚤 ⅔ 󳚧 ¾  󳚣 … 󳚥 ? 󳚦 󳚩 󳚨 ½ᵏ!  
 

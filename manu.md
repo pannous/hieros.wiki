@@ -1,5 +1,7 @@
 𐀗 moⁿ PIE *mon-u- manu- 𔑿 mu 𔖻 mi [[4]] [[finger]]s  
 
+𓂭 	10⁴ order #5 𔑂 หมื่น muen 万 まん man 만 man "10000"
+
 󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand  
 
 𓇋 𓏠 𓈖 𓊿 | right (hand) | 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn 𒅎𒉌 im-ni 

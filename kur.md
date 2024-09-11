@@ -67,6 +67,8 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 | testicles |  ყვერი q̇veri კვერცხი ḳvercxi კუერცხი ḳuercxi  *ḳwerc₁x- 𓎛 𓌳 𓄿 𓆇 ?  
 [[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 чуурга çuurga@Tuvan  carreg@Welsh  
 [[𓊖]] ⇔ 𓌨 𓂋 𓅱 𓀀 𓏥 men | Kurio, Kurd @ Kur …  
+[[𓊘]] granary 𓍲 𓏌 𓏏 𓊘 šurt < court [[guard]]
+[[𓎤]] Korb @ Koptos 𓎤 𓃀 𓅂 𓇋 𓇋 𓊖
 [[𓊌]] Quartz քար kʿar, “stone”  खर khara “hard”  
 [[𓇥]] Korb secondary, but important link symbolically since Gobekli, see [[Elamite]]!  
 [𓌝](𓌝)	Karbot 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 chariot 𓅨𓂋𓂋𓇋𓇋𓏏𓌝 chwarriet > 𓎡 𓄿 𓃀 𓏲 karaban caravan :  

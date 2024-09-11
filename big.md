@@ -28,3 +28,8 @@
 
 # daria
 大 dar-a 
+
+
+𓊹 भगवान् bhagavān "God"
+𓊹 Богъ Bogŭ Бог Bůh 𐔱𐔼𐕀𐔰𐕃𐕒𐕡𐕘 bixaʒ́uġ бурхан burxan ᠪᠤᠷᠬᠠᠨ burqan
+𓊹 𓏏 𓂋 Peter баатар baatar “hero” < bogatyr 

@@ -129,7 +129,8 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 11 ka: gobekli 10,000 grinding stones and nearly 650 carved stone platters and vessels, up to 200 litres of liquid  
 * 10 ka: 90m²+80m²Terrazzo **concrete** lime mortar plaster at 850°C @ Taštepler & Kfar HaHoresh  
 * 9700 BC Khiam worship of the Woman and the Bull  
-* ? ka: Sultanian replaced Khiam microliths by **bifacial core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze).  
+* ? ka: Sultanian replaced Khiam microliths by **bifacial core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze). 
+* 9500 BC: ventilated raised **granary** 𓊘 Jordan Dhra' & Karahan Tepe (AB) 
 * 9000 BC: Polished **basalt axe** & [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing? [lentil](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Lentil) domestication  
 * 9000 BC: wooden poled huts / **tepee** and [[boat]]s in Europe before settlers! Howick, Star Carr  
 * 9000 BC: [White ware](https://en.wikipedia.org/wiki/White_Ware) burned lime **containers**  

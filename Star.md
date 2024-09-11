@@ -87,7 +87,7 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 …𒃻𒍇 -ša₂-ULU₃ 					
 …𒃻𒋛 -ša₂-SI  						
 
-𒋼𒄱𒃻𒊕𒂠 			MUL₂-ar₂-ša₂-SAG-ḪUN 		α Arietis  𓃶 Ziegen 𒂠 "noble"
+𒋼𒄱𒃻𒊕𒂠 			MUL₂-ar₂-ša₂-SAG-ḪUN 		α Arietis  𓃶 ♈ Ziegen 𒂠 "noble"
 𒋼𒅆𒃻𒊕𒂠 			MUL₂-IGI-ša₂-SAG-ḪUN 		β Arietis  
 𒋛𒈧 					 	SI-MAŠ₂ 								β Capricorni 𓃵	♑
 𒋛𒃻𒈧 				 	SI-ša₂-MAŠ₂ 						β Capricorni  

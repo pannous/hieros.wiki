@@ -167,3 +167,5 @@ With cluster simplication in Hurrian (*β < *bhr-)
 𒉡𒌫𒈠 nurmû նուռն nuṙn νάριν nárin նուռ nuṙ انار anâr ნარი nari нар nar "pomegranate" <>
 𒉡𒌫𒈠 nurmû ≈ 𒉡𒊏𒀭𒋾 nu-ra-an-ti nuranti <> naranja  
 𒉡𒌫𒈠 nurmûⁿ ≈ 𐎍𐎗𐎎𐎐 lrmn ⲗⲉϩⲙⲉⲛ lehmen <> lemon <> ሩማን ruman ሮማን roman
+
+𓅜 𓐍 𓏏 𓏥 | profitable | lucrative <>  fructuos [[fruit]]
