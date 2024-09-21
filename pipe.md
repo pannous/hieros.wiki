@@ -1,6 +1,6 @@
 [[𒉽]] pap 𒀀𒉽 a pipe! 
 
-[[𓉺]] pillar pipe  
+[[𓉺]] ≈ 𓎨 pillar pipe  
 
 𒊏𒌅 	ra-ṭu √rota toru труба́ trubá
 𒊏𒌅 	pipe

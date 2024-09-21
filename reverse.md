@@ -292,3 +292,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 
 𓌸 𓂋 𒐊𒊏𒄠𒈬 i-ra-am-mu irammu "(be)loved" reverse
+
+𓏲 𓈙 𓅓 𓀜 | mix | 1/mischen 

@@ -19,3 +19,9 @@ the trade route didn’t end at Muziris but would have continued across land and
 In the early first century A.D., before trade reached its peak, the Greek geographer Strabo described eastbound fleets of more than 100 merchant ships. the Roman tax revenues from Indian Ocean trade may have generated 10% to one-third of the empire’s total income. 
 
 Still it may have been the Indians, not the Romans, who instigated and drove Indian Ocean trade. Buddha and Sanscrit inscription in Berenike.
+
+𓊪 𓃹 𓈖 𓏏  [[Punt]] trade routes beyond the red sea
+𓊪 𓃹 𓈖 𓏏  •Paranat <> Berenice <> pronto <> भारत Bhārata 𓃹 𓈖 𓏏 Sind > India 
+𓊪 𓃹 𓈖 𓏏  •Parsinat <> Persian pheasant
+𓊪 𓃹 𓈖 𓏏  •Paraneptun [[𓋞]] ≈ Paradies  ( 𓃹 𓈖 𓃀 = ארנב Arneb אַרְנָב arnáv )
+𓊪 𓃹 𓏏 𓈖  Pakistan ?  𓃹 𓏏 𓊪  Ethiopia ?

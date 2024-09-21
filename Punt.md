@@ -1,8 +1,12 @@
+𓅣 𓅡 𓃰 ≈ 𓃹 ≈ 𓃻 @ Punt 𓄔 𓄕 𓂈 phone 𓃀 𓇼 
+
 [[𓊹]] @ Punt = 𓇾 𓊹
 
 𓊪 𓃹 𓈖 𓏏  Punt <> "frontier" 𓏃 𓏄 𓏅 𓏆 front 𒉺𒉌
 𓊪 𓃹 𓈖 𓏏  Punt >> Djibouti <> gabouti "plate" gabood plateau 𓇹 #pꜣḫt 
 𓊪 𓃹 𓈖 𓏏  Punt > [[Phoenix]] ^^ fantasy wonderland
+𓊪 𓃹 𓈖 𓏏  •Paranat <> Berenice <> pronto <> भारत Bhārata (Sind)
+𓊪 𓃹 𓈖 𓏏  •Parsinat <> Persian pheasant 𓊝 trade routes beyond the red sea
 𓊪 𓃹 𓈖 𓏏  •Paraneptun [[𓋞]] ≈ Paradies  ( 𓃹 𓈖 𓃀 = ארנב Arneb אַרְנָב arnáv )
 1) Pbunnyt Punt [𓊝](𓊝) shâphoina ال سفينة  
 2) Phasant [𓅡](𓅡) ?  
@@ -30,3 +34,6 @@ VS
 
 𜎼𜒇𜏦 ᵖanza > Anshan
 𜐇𜏩𜎅 𜎼𜒇𜏦𜏵 zemt anzari "King of Anshan"
+
+𓃀 𓈖 𓏏 𓏮 𓃻 | [[bu]]boons | pavians pwnt @ [[Venus]] @ [[Punt]] :
+𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) |  

@@ -230,3 +230,5 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 
 𒀭𒌋𒂵 AN ʷUTAḪ (sky water)
 𒀭𒌋𒂵 rain shower
+
+𓏲 𓈙 𓈙 𓂺 | urinate | wuššᵖ ~ wassern piss u'schütt

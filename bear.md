@@ -1,4 +1,4 @@
-# bear ⇔ [ⲃⲁⲣⲟⲥ](heavy)
+# bear ⇔ [ⲃⲁⲣⲟⲥ](heavy) 𓄗
 
 󳧖 ≈ 𓃟 in 𓂧𓃀𓃯 ≈ djambšau 𓃟 𒈚𒂄  dim₃šah₂ "hippo"  
 󳧖 ≈ 𓃯 in 𓂧𓃀𓃯  𒁕𒁍 da-buʳ דבא debā the Bear 𒈚𒋚 dim₃-šah ?  
