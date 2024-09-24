@@ -36,3 +36,5 @@ Mars, Martin, Matthew Ματθαῖος Matthaîos Hebrew מַתִּתְיָהו
 
 𓋆 𓏏 𓊖 | (locality) Thebes | 𒌷𒉌𒀪 URU.ni-iʾ UR.Theonibᵒˢ "Thebes" ⇔ Theo 𒀭𒀝 Nabu 𒈾𒀊𒅕 napir  
 𓋆 𓏏 𓊖 | (locality) Thebes | 𒌷𒉌𒀪 URU.ni-iʾ UR.[[Amun]]  
+
+Halaham ≈ 𓉔 𓄿 𓏲 𓏛 𓏥 𓉔 𓈖  Hairu'hamun ≈ [[Horus]] Hymn 𓀠 Hail Amun 

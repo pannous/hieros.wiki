@@ -5,6 +5,7 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 𓊪 𒇥 PÚ pool "source" ≈ 𒆸 in  
 𓊪 𒇥 bu4 botany phyto 𒄀𒆸 [canabis](cane) 𒌑𒀀𒇥𒋙 “plant”  
 𓊪 𑀩 b @ Brahmi vs π 𑀪 𓉐 bh  
+𓊪 П п phe 𐩰 FE 
 
 𓊪 ≈ պ ⰱ in hieratic! ⇔ 𐎜 𓇏 𓇐 bog  𓆷 ⇔ 𓋴𓃀𓏘 ше́па ⇔ 𐘫  
 
@@ -87,3 +88,5 @@ PU	| [[𒁍]] | pull
 PU2	| [[𒇥]] | [PUR] pool [[𓊪]]  
 
 𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  
+
+𐩰 FE ເພັດ phet वज्र padamar Brillant "diamont"

@@ -2,6 +2,10 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Ugaritic-alphabet-chart.svg/1104px-Ugaritic-alphabet-chart.svg.png)  
 
+Naturally ordered as [[Halaham]]
+h l ḥ m o w ṯ/š r b t ḏ š/s k n ḫ ș ś p/f ʾ ʿ ḍ g d ġ ṭ z ḏ y
+
+
 rearranged and slightly modified:  
 
 _|_|EG|__|NAME|modern|see|note s  
@@ -32,7 +36,7 @@ V|𐤅|𓆑𓅳𓇌 |[[𐎁]][[𐎊]]|*VYOD|u/v?||𐎁bd/v *DVY 多duō.viel
 W|𐤅|𓊪𓆷?|[[𐎜]] |Wu Pho|w ʾuu |𐎆|𐎜 pUr ↔ 𐎁 B 𐎄DELTA  𓅨vr  
 X|𐤎|[[𓎛]]𓏴|[[𐎃]][[𐎈]]|xHOTA|ḥ ħ ח|↔|cross-hair 🕂 !  vs 𐎉 TET TODT🕇  
 Y|𐤅|[[𓏭]]|[[𐎊]]|YOD|𓇋𓇋YJI |*dvY𐎆|zweiy devide Y !  6? ↔ 𐎛 fir  
-Z|𐤆|[[𓊃]]|[[𐎕]]|SADE|Zahn|[[𒍝]]|𐎇 CETA 𐏂SSA 𒍞 vs Tooth 𒊺 𒐼SAR  
+Z|𐤆|[[𓊃]]|[[𐎕]]|SADE|Zahn|[[𒍝]]|𐩸 ZAYN 𐎇 CETA 𐏂SSA 𒍞 vs Tooth 𒊺 𒐼SAR  
 ß||𓋴𓊃|[[𐎇]]|ZETA||z|  
 Dzj||𓆓|[[𐎑]]|ZU|||@  
 TZ||[[𓍿]]|𐎑|ZU|𐎕Zade|𐎇 ZETA|𐎘 THANNA 𓍿 Ceta  

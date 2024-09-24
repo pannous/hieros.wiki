@@ -10,6 +10,8 @@
 [[𓄏]] [[𓄋]] 𓈎 𓋴 𓌟  𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  
 [[𓍉]] 𓊪 𓏏 𓄹 𓏥 separate specialities  
 
+𓈙 𓂝 𓏏 𓈎 𓍜 spatula spatha σπάθη spáthē “any broad blade” espatlla espiñela skina shin espalda “back”
+
 𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated  
 
 [[𒆪]] •ÇVR™ [[sword]] sværd < spada sputa < spatha < σπάθη spáthē *sph₂dʰh₁éh₂ ⇔ [[separate]]  

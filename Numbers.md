@@ -865,3 +865,13 @@ Presiding Gods / [[Planets]] over a [[Zodiac]] and [[Month]]
 𒌚𒍩 		🜁 Adad	-	𒀭𒅎    11 أَحَد عَشَر ʔaḥad ʕašar 
 𒌚𒊺 		🜂 ˢErra	-	𒀭𒅕𒊏   12 ܬܪܸܥܣܲܪ triˁsar
 𒌚𒋛𒀀𒊺 	𓇼 Assur	-	𒀭𒀸𒋩 13 ^^ vs 10 … Adār ⚠️
+
+
+[[Halaham]]
+1 2 3 4 5 6  7   8 9  10  11  12  13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+h r ḥ m q w  š/ṯ r b  t   ḏ  š/s  k  n  ḫ ș ś p/f ʾ  ʿ  ḍ   g d   ġ ṭ  z  ø/ḏ y
+𐎅	𐎍	𐎃	𐎎	𐎖	𐎆 𐎘  𐎗 𐎁 𐎚 	𐎛 𐎌   𐎋 𐎐	𐎇	𐎒	𐎕	 𐎔 	𐎀 𐎓 	𐎑	𐎂	𐎄	𐎂	𐎉 𐎑     𐎊
+𐩠 𐩡 𐩢 𐩣 𐩤 𐩥  𐩻   𐩧  𐩨  𐩩  𐩹  𐩦    𐩫  𐩬  𐩭 𐩮 𐩮  𐩰  𐩱 𐩲   𐩳   𐩴 𐩵   𐩶 𐩷 𐩸 𐩹 𐩺 𐩼 ?
+hyi er ᶴḥan miⁿ qvin 𐩥 šeṯ ar™ 𓊪𓋴𓆓 ten 𐩩 أَحَد ʔaḥad 𐎛 𐎌 عَشَر ʕašar 𐎋𐎐kirteen 
+𓀠   𓏲  𓇓   𓈖   4 mi 𔖻 𔗘 ≈ 𐩣 
+

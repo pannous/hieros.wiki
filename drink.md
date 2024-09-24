@@ -6,10 +6,11 @@
 
 𓊃𓅨𓂋𓏊 ажəра  ɑ-ʐərɑ (ver)zehren  
 𓋴𓅨𓂋𓇋𓈗𓀁 | drink | شَرَاب šarāb… 𓋴𓂋𓅓  
-𓋴𓅨𓂋 | drink | säufer(n)  
+𓋴𓅨𓂋 | drink | säufer(n)   
 𓋴𓅨𓂋 absorb ش ر ب š-r-b !  
+𓋴 𓅨 𓂋 slurp <> 𓋴 𓊪 𓏏 𓂏 
 𓋴[[𓅨]]𓂋 slurp s-r-p [[sirup]] > soup > sip > suw > su @ Berber  
-𓋴[[𓅨]]𓂋 sha @ Hausa < Schar 𓅨  
+𓋴[[𓅨]]𓂋 sha @ Hausa < Schar 𓅨 spatzen®
 𓋴𓅨𓂋 სმა smaʳ soma?  
 𓋴𓅨𓂋 aqvr 𒅘 = 𒀀+𒅗 A+KA  
 𓋴𓂋𓅓𓏏𓈓 სვამს svɑms  [[drink]]  •swarmed 𓊃𓅨𓂋𓏊 swear ⇔ thermat?  

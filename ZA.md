@@ -1,6 +1,6 @@
 # ZA
 
-𒍝 ZA  
+𒍝 ZA 𐩸 
 𒍞   ZA tenû = AD (add+zu)  
 𒇹 4 LIMMU₂, LIM₂  
 

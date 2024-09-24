@@ -1,4 +1,4 @@
-𓂧 𓏏 D 𒆕 DU d δ ḏ ʣ ʒ ϫ ᶞ ᵟ ᵈ  
+𓂧 𓏏 D 𒆕 DU d δ ḏ ḍ ʣ ʒ ϫ ᶞ ᵟ ᵈ  
 [𓏏](𓏏) Dell/Tell [dual](Dual)  
 [Δ](δ) deltal  
 [𓏚](𓏚) dorn / thorn [𓇮](𓇮) dent 𓄑 <> 𜒣 z 𜐎 ze 𜐇 [[zahn]] 

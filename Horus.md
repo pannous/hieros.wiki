@@ -38,3 +38,5 @@ See horoscope <> hours <> decans
 𓉔 𓄿 𓇳 𓏥 | life-time | era < houra
 
 𓁣 pHoryth 𓉐𓂋𓇋𓇋𓏏𓁣 Hor[[Seth]]  
+
+[[Halaham]] ≈ 𓉔 𓄿 𓏲 𓏛 𓏥 𓉔 𓈖  Hairu'hamun ≈ Horus Hymn
