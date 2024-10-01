@@ -8,6 +8,8 @@
 [[𓇜]] bien.root   𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | φοῖνιξ phoînix ⲃⲉⲗϩⲱⲗ belhōl بلحة balaḥa dates  
 [[𓇛]] nuts/naschen  𓈖 𓆓 𓇛 𓅓 ⇔ [[bu]]niξ φοῖνιξ ?  
 [[𓇭]] fruit ⇔ vine [[wine]]  
+𓃛 𓂋 𓇋 𓇋 𓏏 𓈒 𓏥 | beans | fruit? frijol poroto! pònair™ bean® 
+
 [[𒍦]]𒁀 zib-ba	 the.berry ⇔ 𓂧 𓄿 𓃀 𓆳 Traube  
 [[𒄒]]     kib/kip, qib/qip ⇔ 𒍦𒁀 ziba  
 𒄒 kib 𐀏𐀡 ka-po 𐂓	 KAPO καρπός karpós 𐘾𐘂 KA-PA 𓂧 𓄿 𓃀 •cheirbe "grape"  
