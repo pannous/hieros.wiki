@@ -57,3 +57,10 @@ sanamoq
 𒍦  
 
 count <> korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 󳽦 󳽧 ?
+
+
+𓂋 𓅓 𓍿 𓀀 | humans | 𓂋 𓍿 𓅓 𓀀 [[Haraham]] knowledgeable herdsman !
+𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits Racker™ Richter 
+𓂋 𓐍 𓏏 𓏛 | knowledge, amount, number | ⇔ 1. the knowing 2. the numbers ⇔ “people”  [[count]]
+
+𓂋 𓐍 𓏜 rechnen count reckon "know"

@@ -23,7 +23,8 @@ Humans < Romans 𓂋 𓅓 𓍿 𓀀 | humans
 consistently hidden 𓅓 im  
 𓂋 𓍿 𓀀 <≈ 𓂋 𓅓 𓍿 𓀀 | humans |  ( 𓂋 rim, mouth )  
 
-𓂋 𓅓 𓍿 𓀀 | humans | romancier 𓅓 𓍿 𓀀 Meute √motion meat 1000 possible connections --  
+𓂋 𓅓 𓍿 𓀀 | humans | romancier 𓅓 𓍿 𓀀 Meute √motion meat 1000 connections :(
+𓂋 𓅓 𓍿 𓀀 | humans | 𓂋 𓍿 𓅓 𓀀 [[Haraham]] knowledgeable herdsman !
 
 𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits, Regiment / Rechter / Rackers / Rookies / rect-pers?  
 𓂋 𓐍 𓏏 𓏛 | knowledge, amount, number | ⇔ 1. the knowing 2. the numbers ⇔ “people”  

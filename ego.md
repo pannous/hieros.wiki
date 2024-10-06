@@ -8,6 +8,7 @@
 
 𓀁 ᶥⲕᶥ EGO ich [[pronouns]]  
 𓀁 क qui [[que]] ki  
+𓀁 𓏌𓎡𓍢
 
 -𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
 -𜎗 suffix -X like Asterix≈/Asterich/!  

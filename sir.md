@@ -114,3 +114,5 @@
 
 𒌑𒊬𒁁𒌑 u-šar-be-u √sir
 𒌑𒊬𒁁𒌑 exalt
+
+𓅂 tywʳ ≈ 𓅷 ṯꜣʸʷʳ in 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 #ṯꜣʸʷ (male/man!?) <> [[sir]]

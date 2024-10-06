@@ -22,6 +22,10 @@ Only in Dendera
 Greco-Roman iconographic forms as their familiar counterparts  
 
 
+There is no clear connection between early [[alphabet]]s such as [[Halaham]] and
+3 * 9 = 27 [[Zodiac]]s as in https://en.wikipedia.org/wiki/Nakshatra  
+
+
 Egyptian |  Dendera | Western | Astrological Signs  
 ---------|---------|---------|-----
 Osiris 	| Ram & 2 shepherds! | Aries | 󳔏󳔞󳒁󳌨󳙶 & Triangulum

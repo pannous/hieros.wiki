@@ -26,6 +26,8 @@ Micro ornament vi 𓇌 in hieratic ligatures
 * similar to 𐀞 «pa» in Linear B: 𐀡𐀰𐂓ka[𓊖](𓊖)po[𓊪](𓊪) male 𒉺/π/bi/pe[𓂸](𓂸)  
 * similar to 𐘠 ⋍ v «femme» in Linear B: 𐂆𐂈𐂊  soft m/v/u/o/w/f 𐁄 DWO  
 
+𐰼 r² "male" @ Old Turk 𐀪 ri:man 	| 𐂀 vir:man 
+
 neuter 		| male 				| female 			| collective / comment  
 ----------|-------------|--------------|--------------------  
 𐙫 𐘇 𐘇 		| 𐘂 𐀞       		| 𐘠 𐀴 					| 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 𐀯 sie  

@@ -404,5 +404,29 @@ If a man has knocked out the tooth of a man of his own rank, his tooth will be k
 𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 a-wi-lim me-eḫ-ri šu  
 𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 man of his own rank  
 
-taɣe, tae "der Mann" @ Hurrian <> tiša:heart tiye:name 𓏏 𓇋 𓂇, 𓏏 𓅱 𓏏 𓀾 title 	 
-person ≈ π.taršuwa-ni @ Hurrian
+𓏏 𓇋 𓂇, 𓏏 𓅱 𓏏 𓀾 title 	 
+
+# pêre person
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 #ṯay taɣe, tae "der Mann" @ Hurrian <> tiša:heart tiye:name 
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man”
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn <> person pêre pria @ Malay 
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | #ṯay πата ata ⇔ [[father]] π.taršuwa-ni @ Hurrian 
+
+# Herdsmen
+…  the knowledgeable of the herdsman reciting the boat song of water:
+
+Water Song in The Herdman's Tale:
+𓎛 𓂝 𓀠 𓂓 𓏤 𓏪 Heureka
+𓎛 𓂝 𓀠 𓂓 𓏤 𓏪 𓀀 𓀸 𓏲 𓀀 𓏪 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 ḥ Ꜥ kꜣʷʲ mn ʲ w ṯ  ≈ h l ḥ m q w ṯ
+
+Rest does not follow, maybe 𓂜 𓈖 𓃹 𓈖 𓊃 𓂋 𓅱 𓇋𓇋 𓂻 <> n ḫ ș ś p/f ʾ
+
+ʲ ≈ ø / q in either series see 𓏌𓎡𓍢 [[ego]] 𓀁 I
+
+𓂋 𓍿 𓀀 | man | vīrietis 'male' !
+
+𓂋 𓅓 𓍿 𓀀 | humans | romancier 𓅓 𓍿 𓀀 Meute √motion meat 1000 connections :(
+𓂋 𓅓 𓍿 𓀀 | humans | 𓂋 𓍿 𓅓 𓀀 [[Haraham]] knowledgeable herdsman !
+
+𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits Racker™ Richter 
+𓂋 𓐍 𓏏 𓏛 | knowledge, amount, number | ⇔ 1. the knowing 2. the numbers ⇔ “people”  [[count]]
