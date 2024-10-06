@@ -1,5 +1,6 @@
 # 𓐍 𓂤 𓏏 𓏛 𓏥 guard > ward
 𓀸 𓐍 𓏏 𓏛 𓏥 | overseer, administrator | guard kurator
+𓀸 𓄿 𓅱 𓂡 𓏏 𓏮 | guard, ward |
 [[𓂤]]  
 𓉗 hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
 [[𓉕]]  

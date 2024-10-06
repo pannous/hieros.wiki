@@ -161,7 +161,7 @@ Menes ⚭ 𓋋𓊵 Neithhotep
 Mênês according Manetho, Min in Herodotus deliverance of Ménas by a crocodile 𓆊
 Narmer	𓆢𓍋󴇚 𓆢󴡨󴇚 <> 𓇅𓆜𓀷 Wazner
 Narachô first king, Noah’s son as of Manetho (@ Cham )
-Hor-Aha	𓅃𓉻 ≈ 𓅃𓋹
+Hor-Aha	𓅃𓉻 ≈ 𓅃𓋹  𓁛
 𓆢𓍋 ~ Min wegen 𓍊 monk und 𓆢 ~ 𒀭𒊹 Min star / மீன் mīṉ fish in [[dravidian]]
 
 2. Ἄθωθις Athotís Athôthis @ Memphis	𓍷𓏏𓏏𓇋 ⥋ 𓏏𓇋𓅱𓀷 

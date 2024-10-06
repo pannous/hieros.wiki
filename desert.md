@@ -32,7 +32,14 @@
 
 𓋾 𓅱 𓏏 𓃙 𓏥 𓈉 𓏏 𓏤 | desert game | herds
 
-𓎛 𓄿 | the desert god | Thor > Her = Har = Horus Herr
+𓎛 𓄿 | the desert god | Thor > Her = Har = Horus Herr Yah YHWH
+𓀭 | the desert god | 𓀭 ≈ 𓀸 ⋍ 𓀮 ⋍ 𓀻  𓅄 𓅆 𓅃 𓅅 𓅊 𓅉 𓁛 𓁜 𓁝 𓁞 
 
-𓊃 𓏏 𓈉 | desert, necropolis | 𒃻𒁺𒌋 šá-du-u šádū "desert"
 𓊃 𓏏 𓈉 𓀀 𓏤 | necropolis worker | Sander ← Zander
+𓊃 𓏏 𓈉 | desert, necropolis | 𒃻𒁺𒌋 šá-du-u šádū "desert" !
+𓊃 𓏏 𓈉 | desert | bu.ste ≈ Wüste :
+
+𓅱 𓁸 | desert-plateau | Wüste :
+𓅱 𓈙 𓁸 | fall out, be destroyed, desolate (a place) | waste- <> Wüste <> ambush?
+𓅠 𓅓 𓅱 𓈙 𓁸 | found destroyed | 
+𓅠 𓁸 | found destroyed | found ___ troyed 𓁸<>Troy! predicted! see [[west]] 

@@ -1,4 +1,5 @@
 [𓅐](𓅐)  
+[[𓁦]] [[Maat]]
 
 [[Mother]] [[Nature]] 𓈖𓏏𓂋𓏯𓅐  ⲛⲟϣⲉⲣ = vulture ⇔ nurture vs male 'nTr' [𓊹](𓊹) andro(medar)  
 

@@ -45,3 +45,7 @@ Earth:
 地球 dì[qiú](kur)  
 世界 shìⁿjie®  'Lebens-Kugel' 𓐍 Жер Cer / Jer [𓋹](𓋹)𓈖𓐍 Generation:世  
 지구 Jigu  
+
+𓀸 𓄿 𓅱 𓏏 𓂡 𓏥 | Moon God | 🌑 Geo saint Georg Gerd Gert ?
+𓀸 𓄿 𓅱 𓏏 𓂡 𓏥 | guard, ward | ᵍw.ar.w.d <> Geo ?
+𓀸 𓂻 | await | wart- ^^ watch
