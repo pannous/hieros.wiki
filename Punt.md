@@ -42,3 +42,5 @@ VS
 𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) |  
 
 𓇋 𓃹 𓈖 𓁸 | •colourful | bunt ≈ Punt
+
+𓍕 𓏏 𓉐 | prison | բանտ bant punishment prison <> Bucht

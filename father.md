@@ -80,3 +80,8 @@ I am your father.
 𒂍𒀜𒁕	e₂ad-da	patrimony	patrimony	e'addak	(ge)vatter(schaft) … <<	#bīt abīšu  
 
 𓇋 𓏏 𓅆 | sovereign |
+
+𓂋 𓏏 𓏏 𓊪 𓂝 𓏏 | (fem.) noble, heir | ritdePater <> Patricians
+
+𓃀 𓏮 𓄿 𓏲 𓏮 𓀢 | magnate, notable | Boss Ba'al basileon ? <> patricians barath 
+
