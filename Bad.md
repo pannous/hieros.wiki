@@ -38,6 +38,8 @@ see [[Bad-Linguistics]]
 بد  bad  
 վատ vat (Old Armenian)  
 
+𓈖 𓃀 𓂧 𓁸 𓀭 | the Evil One | 1. BAD Beduine
+
 𓊄 𓃀 𓏏 𓅁 | wrong, evil | …bad ผิด pìt ⇔ spoiled 𓊄 𓏏 𓅪  
 𓊄 𓃀 𓏏 𓅁 | wrong | *blǫdъ błędny blöd blunder PIE  *bʰlendʰ- (“to wander; to see poorly; pale”)  
 𓊄 𓃀 𓏏 𓅁 | wrong | panta@Quechua  

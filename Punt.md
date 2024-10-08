@@ -37,3 +37,5 @@ VS
 
 𓃀 𓈖 𓏏 𓏮 𓃻 | [[bu]]boons | pavians pwnt @ [[Venus]] @ [[Punt]] :
 𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) |  
+
+𓇋 𓃹 𓈖 𓁸 | •colourful | bunt ≈ Punt

@@ -158,3 +158,7 @@ Eusebius see Manetho from Sebennytos [[Pharaoh]] list
 
 𓋴 𓆼 𓀁 | remember | sovenir <> savant sophie ≠≠≠
 𓋴 𓆼 𓀁 | remember | сактыр saktır זָכַר zakhár 𐎏𐎋𐎗 ḏkr اتذكَّر ܕܵܟ݂ܹܪ daḳer denken 
+
+
+𓋴 𓆎 𓅓 𓁸 𓏛 | be / become grey-haired | sgraymba > شابَ shāba
+𓋴 𓆎 𓅓 𓁸 | wise | ^^ scambi > شابَ shāba ≈ sophie 𓋴 𓃀 𓇼 𓏤   gnom skom gnost 
