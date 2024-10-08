@@ -146,3 +146,7 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 
 𓇋 𓂧 𓂋 𓎩 𓃒 𓏥 | herd of animals | עֵדֶר eder deer 𓂧 𓂋 𓄛 [[taur]] sürü@Turk
 𓎩 𓂋 𓃒 𓈓 | herd of animals | עֵדֶר eder gather @ Gatter guard
+
+
+𓄞 𓂧 𓂝 𓈖 ≈ guardian in 
+𓁹 𓄞 𓂧 𓂝 𓈖 𓈖 𓐍 𓀔 𓈖 | act as guardian to (a minor) |

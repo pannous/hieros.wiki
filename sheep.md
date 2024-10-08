@@ -22,7 +22,7 @@ sheep @ [[cattle]] :
 
 # ibex bock
 𓃵 > 𓃲 > 𓃶 > 𓃙  
-𓇋 𓁺 | Barbary sheep |  
+𓇋 𓁺 | Barbary sheep | 𓐍 𓁺 | bearded ones |
 𓇋 𓃀 𓏡 𓅱 𓃲  | Barbary sheep | ⇔ ewe  
 𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 | Barbary sheep | ⇔ 𓇋 𓃀 𓄫 ibex = 𓈖 𓇋 𓄫 𓅂  
 𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 | Barbary sheep | 𓇋 𓃀 ⇔ Barbary  баӏкӏ bạkʼ  

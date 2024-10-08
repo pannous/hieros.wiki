@@ -2,6 +2,9 @@
 
 𓃀 𓂧 𓏏 𓇣 | emmer | бурдук burduk (grain, crop) ⇔ flour bread ⇔ barley? pšeńca?  
 
+𓂋 𓏏 𓎛 𓍕 | blockhouse | rooti sameeye (lit. bread maker)
+𓂋 𓏏 𓎛 𓏏 𓏮 𓍕 𓀀 | baker | πrot / burot => Brot <= bu.rooti = bread @ Somali
+
 # dough
 [𓏏](𓏏)  
 [[𓏐]]  

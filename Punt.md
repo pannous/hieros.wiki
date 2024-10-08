@@ -12,8 +12,11 @@
 2) Phasant [𓅡](𓅡) ?  
 3) [[Phoenix]] [𓅣](𓅣) [𓋹](𓋹) [𓋁](𓋁) ?  
 
+𓊪 𓃹 𓈖 𓏏 𓈉 Posen™ Ποσὴν !
 𓊪 𓃹 𓈖 𓏏 𓈉 Pwene™ Opone, Ὀπώνη ἐμπόριον as later known by the ancient Greeks
 𓊪 𓃹 𓈖 𓏏 𓈉 Opone emporium : Modern District and Port Hafun حافون African tip 
+
+𓎼 𓈖 𓃀 𓏏 𓅱 𓁸 𓀭 𓏪 | Pwenet | ?
 
 Ill defined locative, sometimes over-localized as Ethyopia, Somalia, Djibouti, Horn of Africa, more correctly "frontier" or land of the [[Phoenix]]ians.
 

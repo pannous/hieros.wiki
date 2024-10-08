@@ -17,3 +17,5 @@ hut hide Haut house hose ⇔ ciel sky ⇔ cwd “scrotum” ⇔
 𓊶 𓊪 𓉐 | hut, hide (of fowler) | capanno cabane  
 
 𓏲 𓎛 𓏲 𓏏 𓌙 𓀀 𓁐 𓏥 | family, kindred |
+
+𓂋 𓏏 𓎛 𓍕 | blockhouse | > aḥaḍir (fortified hut) > hut

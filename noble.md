@@ -35,3 +35,4 @@
 𒍀	ušum	ušum	< unsum > unum  "first and foremost"
 𒍀	ušum	ušum	noble; snake			#ašaredu;bašmu;gitmālu 
 
+𓂋 𓏏 𓊪 𓂝 𓏏 | (fem.) noble, heir | •pharit > وريث warīth varis @ Turk vir
