@@ -44,3 +44,17 @@ VS
 𓇋 𓃹 𓈖 𓁸 | •colourful | bunt ≈ Punt
 
 𓍕 𓏏 𓉐 | prison | բանտ bant punishment prison <> Bucht
+
+
+
+
+𓀭 | the desert god | 𓇋 𓏏 𓂞 𓀭 Ethio-Patia 𓊪 𓏏 𓇯 𓀭 ? :
+𓊪 𓃹 𓈖 𓅂 𓌙 𓀭 𓀭 𓀭 | the people of Punt | Panther Parthian Parthener <> Persia (as mystical place)
+𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | foreigners | посторо́нний postorónnij +++ √posterior persons past outposts
+𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | foreigners | परदेशी pardeśī বিদেশি bideśi বিদেশী  buitenlander +++
+𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | foreigners | ^^ > peregrīnus barbarus 
+𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | foreigners | potter @ Phoini/Punt? pɨtaɣʷa@Guaraní bakˀo@Hausa
+𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | foreigners | stranger:paxoyat barbar forestiero! polit…balí pelḳsc
+𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | foreigners | >Fremde!  𓂧=manu Φɔŋ paruDu paradeeśi валхІелуй
+𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | foreigners |  <> nine bows
+𓊪 𓋴 𓆓 𓈒 𓏏 𓏥 𓏥 𓏥 | group of nine | Poseidonine ?

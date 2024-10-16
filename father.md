@@ -83,5 +83,18 @@ I am your father.
 
 𓂋 𓏏 𓏏 𓊪 𓂝 𓏏 | (fem.) noble, heir | ritdePater <> Patricians
 
+𓊪 𓂝 𓏏 𓀀 𓁐 𓏥 | patricians, mankind | 
+𓊪 𓂝 𓏏 𓄹 𓀀 𓏥 | patricians, mankind | 
+𓊪 𓂝 𓏏 𓆇 𓀀 𓁐 𓏥 | patricians, mankind |
+
 𓃀 𓏮 𓄿 𓏲 𓏮 𓀢 | magnate, notable | Boss Ba'al basileon ? <> patricians barath 
 
+𓉗 𓏏 𓉐 𓊪 𓂝 𓏏 𓉐 𓏥 𓀀 | Mansion of the Patricians (a shrine) | Haute Porte
+
+
+𓊪 𓏏 𓇯 𓀭  [[Peter]]
+𓇋 𓏏 𓂞 𓀭 | Atum | [[father]] Adam 
+
+
+𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ~poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS 
+𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Patriarch Vater Petrus

@@ -3,6 +3,8 @@
 [[𓅡]] Pfau ≈ 󳴟 plow 󳴠 plough 󳴡 Pflug <> flight fly
 [[𓆤]] bee
 
+𓊪 𓅮 𓄿 𓆃 | fly, fly up | phlai ++?
+
 󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI 󲄄 ⇔ 󲄴 Pfeil [[𓌕]] 
 
 [[𓆦]] ⋍ [[𒍮]] [[𒁍]]  

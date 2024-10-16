@@ -194,7 +194,7 @@ Meribiap  𓌻𓂋𓈞𓊪󴥾
 Miebîdós	𓍷𓌻𓂋𓈞𓊪 ⥋ 6. Niebaïs@Manetho Anedjib	𓍷󳁥
 
 5. Οὐσαφάϊς Usaphais Usaphaïs
-Enezib	𓎚𓄣 =
+Enezib	𓎚𓄣 = 𓎙󳪵
 Anedjib 𓍷𓎚󴞦 =
 Hor-Adjib 󳲌𓎚󴞦
 
