@@ -14,8 +14,8 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋  
 𓊪 ≈ 𓐦 pair  
 𓊪 ≈ 𓏡 bottle  
-𓊪 ≈ 𓏑 bake- ?  
-𓊪 ≈ 𓍏 𓍐 pounce beat ?  
+𓊪 ≈ 𓏐 ≈ 𓏑 bake- ?  
+𓊪 ≈ 𓍏 𓍐 𓌂 pounce beat power ?
 𓊪 ≈ ph ≈ [[𓇦]]	flax  
 
 𓊪 ≈ 𓊗 pie  
@@ -28,6 +28,7 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 
 [[𓉐]] ≈ π ⋍ Ⲡ ⲡ ⋍ 𓊪 𓅮 𓄿 ⋍ 𓃀 𓍢 𓇩  
 
+[[𓄊]] 𓄈 𓄉 𓄊 ≈ P in [[puzur]] 𓍏 𓍐 𓌂 [[power]]
 
 𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  
 

@@ -4,7 +4,7 @@
 [[𓅜]] 𓐍 𓏛 ἀρχή arkhḗ …archy (authority, power) Wache  
 [[𓅜]] 𓐍 𓏛 κρατία kratía “power, rule” [[𓄂]]  
 [[𓄈]] boss basileo ⇔ bos [[𓃾]][[𓃒]] bull  
-[[𓄊]]  𓌂 ≈ 𓌀 ⋍ 𓌁 ⋍ 𓋆 ≈ 𓄊 in 𓄊 𓋴 𓂋 puzur > vesir  "Powerful one" 𓅨 𓂋 𓌂 𓍍 
+[[𓄊]]  𓌂 ≈ 𓌀 ⋍ 𓌁 ⋍ 𓋆 ≈ 𓄊 in 𓄊 𓋴 𓂋 [[puzur]] > vesir  "Powerful one" 𓅨 𓂋 𓌂 𓍍 
 [[𓄇]] Powⁿᵗer potenza  
 
 [[𓂦]] [[𓌂]] ?

@@ -1,5 +1,7 @@
 # sheep < [[capre]]
 
+[[𓃝]] كَبْش kabš  כֶּבֶשׂ kɛ́ḇɛś 𐤊𐤁𐤔 kbš “sheep” > כָּבוֹד kavód > 𓈙 𓆑 𓏏 𓄆 σέβας "awe" > ewe  
+
 𓋴 𓇋 𓎛 𓃶  šarīf شريف "noble" 
 
 𓋴 𓃜 𓃛 | sheep, ram | ⲉⲥⲱⲟⲩ ˢcwoƒ Schaf 𓃙  
@@ -16,7 +18,7 @@ Alshat (ν Capricorni) الشاة al-shāṭ “the sheep”
 𓊃 𓂋 𓃜 | ram, sheep | [[Syrer]] ?  
 𓊃 𓂋 𓃜 | ram, sheep | sarp > Schaf خروف xarūf ☑  
 𓊃 𓂋 𓃜 | ram, sheep | crp ⇔ capri كَبْش kabš  
-𓊃 𓂋 𓃜 | ram, sheep | ⲉⲥⲱⲟⲩ eswor  
+𓊃 𓂋 𓃜 | ram, sheep | ⲉⲥⲱⲟⲩ esworᶠ  
 
 sheep @ [[cattle]] :
 

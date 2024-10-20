@@ -17,7 +17,13 @@ Subtleties can serve in representing two words with very similar meanings but di
 [[𓌳]] [[𓌴]] maw mew new  
 [[𓌻]] [[𓌼]] #mr #m  
 [[𓃹]] [[𓃺]] been waren sein  
-[[𓈗]] •𓈗 mar water  
+[[𓃝]] 𓃞 
+[[𓃡]] [[𓃥]] 
+[[𓃥]] 𓃦 
+[[𓃲]] 𓃵
+[[𓃷]] 𓃸
+[[𓃾]] 𓄀
+[[𓄈]] 𓄉 
 [[𓂝]] [[𓂣]] [[𓂢]] arm elle  
 [[𓄞]] [[𓎔]] [[𓎕]] [[𓄓]] nord flood shat?  
 [[𓌹]] [[𓌺]] [[𓌸]] amicare amore amur [[#]]mr •hammer  
