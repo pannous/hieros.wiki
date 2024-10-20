@@ -115,8 +115,8 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 𒈦𒈦𒅆 					MAŠ.MAŠ.IGI									α Geminorum  
 𒈦𒈦𒄱 					MAŠ.MAŠ.MUL₂								β Geminorum
 𒈦𒈦𒃻𒉺𒇻  			MAŠ.MAŠ-ša₂-SIPA   					γ Geminorum
-𒋼𒅆𒄱𒃻𒊺?𒈦𒈦  	MUL₂-igi-ša₂-ŠE-PIT-maš.maš η Geminorum  <> SIPAD 𒉺𒁳 𒂙(𒂘)?
-𒄱𒋼𒄱𒃻𒊺?𒈦𒈦   MUL₂-ar₂-ša₂-ŠE-PIT-maš.maš μ Geminorum
+𒋼𒅆𒄱𒃻𒊺𒂍𒈦𒈦  	MUL₂-igi-ša₂-ŠE-PIT₂maš.maš η Geminorum  <> SIPAD 𒉺𒁳 𒂙(𒂘)?
+𒄱𒋼𒄱𒃻𒊺𒂍?𒈦𒈦   MUL₂-ar₂-ša₂-ŠE-PIT-maš.maš μ Geminorum <> 𒀉 biṭ?
 𒋼𒄱𒃻𒉄𒃻𒋛 		MUL₂-IGI-ša₂-ALLA-ša₂-SI 	  γ Cancri
 𒋼𒄱𒃻𒉄𒃻𒍇  	MUL₂-ar₂-ša₂-ALLA-ša₂-ULU₃  δ Cancri ^^
 𒋼𒅆𒃻𒉄𒃻𒍇   MUL₂-IGI-ša₂-ALLA-ša₂-ULU₃  ϑ Cancri

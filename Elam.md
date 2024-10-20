@@ -7,11 +7,13 @@ see [[susa]] Todo: restore from git!?!?
 𒇽𒂊𒆷𒈬𒌑 LÚ.e-la-mu-ú  
 
 𒉏 NIM/NEM/NUM nàm, ni₇, nim, nù, num 
-𒉏 ≈ 𒆕𒁹 ≈ 𒋖 tu₈ tum₄
+𒉏 NIM "The East" ( in astronomy) илин ilin  
+𒉏 ≈ 𒆕𒁹 ≈ 𒋖 tu₈ tum₄ ta <> timur ḫatamti in early phase
+𒉏 NIM/NEM/NUM nàm, ni₇, nim, nù, num, é-nam 
+𒉏 •NAM/LAM in Elam(tum) רמא el'rāmā @ Iran 𒆳𒉏𒈠𒆠 Kurelamma𒆠 
+𒉏 elûm “upper” [[Elam]] "highland" 𒉏𒆠 NIM.KI "High Land"  
+⇔ 𒂊𒇻 ʱe-lu 𒂊𒇷 e-li 𒅍𒆷 𒅍𒇲	il₂la il₂la₂ 𒂊𒇷𒁍 	e-le-pu elevate  
 
-One woman was called E-la-mì-tum
-
-meni of Hatamti
 
 Capitals:  
 [[Anshan]] up to the proto-elamite state 4th to 3rd millennium and [[Susa]] afterwards.  
@@ -205,3 +207,8 @@ About the annual festival of Purim פּוּרִים "cleromancy גּוֹרָל l
 
 𒂖𒇻 	el-luᵐ •holy  
 𒂖𒇻 	(ritually) pure  
+
+
+One woman was called E-la-mì-tum
+
+meni of Hatamti

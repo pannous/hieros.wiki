@@ -43,7 +43,7 @@ In general, whenever one encounters a near eastern word with 'l' it should be ch
 𒄭 GAL > hole whole [cosmos](https://user-images.githubusercontent.com/516118/114303098-9e9c9580-9acc-11eb-82a0-6d6cea3c1c82.png) 𒆸 口 kou [[𓎟]] Kuhle vs 🌍 Kugel?  
 𒄭 •K-N 1. كَوْن kawn (cosmos) 2. knee  NL  
 
-# nuwaʿum ⋍ Luwian  
+# nuwaʿum ⋍ Luwian
 Neša gave rise to nešili aka Hittite.  
 The Assyrian colonists and traders who were present in Anatolia at this time refer to the local people as nuwaʿum without any differentiation.  
 
@@ -56,3 +56,5 @@ The Assyrian colonists and traders who were present in Anatolia at this time ref
 𐤋 L ≈ N in  
 𓎡 𓃀 𓈖 𓈉 Gabail 𐤂𐤁𐤋 Byblos  
 𐤏𐤋 von / ʿl  
+
+𓈖 𓅘 𓎛  Nubian ⇔  Libyan in Lotus bud  𓅘  𓎛  𓃀  𓏏  𓆹   ⇨ 𓆸  [[NL]]

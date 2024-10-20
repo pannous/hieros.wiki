@@ -7,6 +7,8 @@
 𓋴 𓃜 𓃛 | sheep, ram | ǧavre ⇔ [[capre]]  
 𓋴 𓃜 𓃛 | sheep | s'ba / s'pu / she-bull <> 𓃜 𓂸 phallo 
 
+𓈙 𓆑 𓄅 Schaf [[sheep]] σέβας sevas "awe, reverence, wonder" <> schau? 𓁿 𓂀
+
 Alshat (ν Capricorni) الشاة al-shāṭ “the sheep”
 
 𓃛 𓃙  ewe अवि avi 𒇻𒅖 ḫāwis *h₂ówis Schafies 

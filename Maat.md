@@ -1,3 +1,4 @@
+𓁦 𓁧 𓋬 𓐒
 C10 𓁦 Maat 𓁧 "justice" 𓋬 𓐒 Ma`at [[𓁦]] merito morality µWahrheit math [[measure]]  
 
 𓁦 𓋬 𓐒 󴠭 󴠮 󴠯 󴠰 

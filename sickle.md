@@ -8,6 +8,8 @@
 [[☭]]
 [[⚸]] Lilith
 
+𓍝 𒂟 scales 𒂟 sig₅ 𒄑𒂟 ĝeš rin₂ 
+
 [[𓄒]] 󳪕 󳪖  
 
 
