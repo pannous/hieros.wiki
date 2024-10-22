@@ -1,12 +1,16 @@
 # 𓅾 fear
 
+𓂋 PIE wer "call, be/make wary/aware " in wehr fear PIE per peril 
+𓁹 wer ὁράω see οὖρος watch ὤρα care [[guard]]
+𓂻 πεῖρα peîra por 𓉐 𓂻 𓂽 𓃀 𓃀 proceed, further, 𒁺 dare
+
 Very fluent R⇔L peur⇔pale forms:  
 
 𒁄 𒄩 pal-ḫa peur fear  
 𒉺𒌓 pa-liḫ •pale "fear"  
 𒉺𒌓 pa•rad fürcht
 𒉺𒇷𒄴 pa-li-iḫ pa-r-iḫ fürcht Furcht fear
-𒉺𒆷𒄷 	pa-LA-ḫu •pale  “revere, to fear”  
+𒉺𒆷𒄷 	pa-LA-ḫu •pale Flucht  “revere, to fear”   
 𒉺𒊏𒁺 	pa-ra-du «peur'de»	terrified, to be scared  
 𒉺𒆷𒄷 	pa-ra-ḫu ⋍ fear ভয় bhôẏ  
 𒉺𒆷𒄷 	paᵈra-ḫu ⋍ ডর ḍôr ზარი zari  

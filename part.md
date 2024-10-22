@@ -68,7 +68,7 @@ parta- (part of a body) @ Luwian
 [[2]] [[both]] BETA 𐎁 𐎔 π 八 part bar ba 𒁇 𒈦 𓂾 𓃀 pod  
 
 𒄸 ḪUB 𓄙 hoof < حافِر ḥāfir  < ha.Ferse פַּרְסָה parsa √[[part]]  
-𒄸 ḪUB 𓄙 hoof < حافِر ḥāfir  < خُفّ ḵuff < PIE *ḱoph₂ós Kufe 𓃘  
+𒄸 ḪUB 𓄙 hoof < حافِر ḥāfir  < خُفّ ḵuff < PIE √ḱoph₂ós Kufe 𓃘  
 
 𒁔 BÚR [[bright]], [[break]], [[part]], release  
 

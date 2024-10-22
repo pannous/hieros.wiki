@@ -112,7 +112,7 @@ Punic: 𐤔 s (sheep)
 ⇔  
 𒇻 ᵡimmeru χίμαιρα khímaira “female goat ” from χίμαρος khímaros goat  
 𒇻 ᵡimmeru “sheep”  
-𒇻 •morthu PIE *moysós “sheep, skin of sheep”  मेष meṣá میش miš “Mähs”  
+𒇻 •morthu PIE √moysós “sheep, skin of sheep”  मेष meṣá میش miš “Mähs”  
 
 𒅎𒈨𒊑 𒊭𒁲 	im-me-ri ša-di  ( 𓃵 𓈉 χίμαιρα šat #ḫst خطه xatte)  
 𒅎𒈨𒊑 𒊭𒁲 	mountain/wild [[sheep]]  

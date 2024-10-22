@@ -18,7 +18,7 @@ Ultu ≈ 𒀸𒐺𒐈 ≈ 𒐀𒋰𒐈 ≈ 𒋰𒋰𒐈 ≠  𒆤 𒋢 𒍇 𒌝
 
 
 foudn and lost again  
-𒉌𒄿𒊒 ni-i-ru 𒆟  •ñir 𒆟  gir₁₁ | yoke | ярмо́ jarmó ꙗрьмъ jarĭmŭ ⇔ 𒂡 ḫir PIE *h₂er- “to join”  
+𒉌𒄿𒊒 ni-i-ru 𒆟  •ñir 𒆟  gir₁₁ | yoke | ярмо́ jarmó ꙗрьмъ jarĭmŭ ⇔ 𒂡 ḫir PIE √h₂er- “to join”  
 𒉌𒄿𒊑 ni-i-ri niri “yoke”  
 
 𒂈 #niri yoke  

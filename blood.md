@@ -12,7 +12,7 @@
 [[𒍖]] => [[𒁁]] uš₂ āsharsa @ Luwian “blood” MUNSUB ματώνω matóno 𒄷𒄭 dāmu adam  
 
 𒁱 DARA4 | red | •DAŠRA 𓂧 𓈙 𓂋 𓅟  
-𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE *dʰerg- “darken” đỏ  
+𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE √dʰerg- “darken” đỏ  
 𒁱 DARA4 | blood | darah@Malay ꨕꨣꩍ  Austronesian *daʀaq *zuʀuq dugo  
 𒁱 DARA4 | blood | •derma > דְּמָא dəmā 𒄷𒄭 dāmu ደም däm ⵉⴷⴰⵎⵎⵏ m idammn 𐤃𐤌 [[adam]] ⇔ αἷμα [[𓄛]] deer > ἔαρ éar  
 𒁱 DARA4 | blood | •DAŠRA 𓂧 𓈙 𓂋 𓅟  

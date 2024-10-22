@@ -75,7 +75,7 @@ eau < ab < Ob < Ebbe < Elbe alba (white)
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile |  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩 𒉺𒀸 ḫa-pa-aš ḫapaaš “river”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒉿 ha-a-pi /hāpi-, hāpa-/ HAP (Luwian) : 
-𓎛 𓂝 𓊪 𓏮 𓈘 | •River | PIE *h₂ep:  āp “water” अप् áp “water”  
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | PIE √h₂ep:  āp “water” अप् áp “water”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒁉𒅖 ha-a-pi-iš /ḫāpis/ river  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒀊𒈾𒀸 (ḫa-a-ap-na-aš /hāpna-/) Palaic  
@@ -205,7 +205,7 @@ PISCES ψάρι Fishar	♓
 
 ⲱϫⲉϥ ⲱϫⲉⲃ “frost” ϫⲁϥ 𓈗𓈉 [[maim]]@[[kur]] : [[𒈻]]  amagi AMAGI2 𒀀𒈹𒁲 AMAGI3  𒍝𒈹𒁲 AMAGIX  𒀀𒈹𒀀𒁲 “frost”  
 
-𒉿𒀀𒋻   /watar/ PIE *wódr̥ “water” @ Hittite  
+𒉿𒀀𒋻   /watar/ PIE √wódr̥ “water” @ Hittite  
 𒉿𒀀𒅈𒊭        /wārsa/ water, Wasser @ Luwian  
 
 

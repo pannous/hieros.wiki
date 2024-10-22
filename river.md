@@ -24,7 +24,7 @@ rīpāria river
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile |  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩 𒉺𒀸 ḫa-pa-aš ḫapaaš “river”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒉿 ha-a-pi /hāpi-, hāpa-/ HAP (Luwian) : 
-𓎛 𓂝 𓊪 𓏮 𓈘 | •River | PIE *h₂ep:  āp “water” अप् áp “water”  
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | PIE √h₂ep:  āp “water” अप् áp “water”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒁉𒅖 ha-a-pi-iš /ḫāpis/ river  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒀊𒈾𒀸 (ḫa-a-ap-na-aš /hāpna-/) Palaic  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄷𒁓  Hubur "watercourse" vs Euphrates  

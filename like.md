@@ -2,7 +2,7 @@
 
 𒆠𒈠  𒅀𒀀𒋾𒈠  ki-ma ia-a-ti-ma "comme juste-moi" just like me
 
-𒇲 LAᵍ PIE *leyǵ ligāre lóg länk- локоми lokomi λικμάω likmáō ligevægt like 𒇳 lelki béke 
+𒇲 LAᵍ PIE √leyǵ ligāre lóg länk- локоми lokomi λικμάω likmáō ligevægt like 𒇳 lelki béke 
 
 -gleich  
 -like  

@@ -35,7 +35,7 @@
 𓂧 𓃀 𓄏 | horn | χειρό •cerba :
 
 𓆷 𓈎 𓃀 | rhinoceros | #šꜣqb •šꜣqꜣrb 𓄏𓃟 :
-𓆷 𓈎 𓃀 | rhinoceros | sarvi… sarv *śarwe сюро śuro szarv *ćr̥Hwa- 𐬯𐬭𐬏 srū سرو “horn” 𐬯𐬭𐬎𐬎𐬁 PIE *ḱerh₂ 𒀖 AP/AB₂
+𓆷 𓈎 𓃀 | rhinoceros | sarvi… sarv *śarwe сюро śuro szarv *ćr̥Hwa- 𐬯𐬭𐬏 srū سرو “horn” 𐬯𐬭𐬎𐬎𐬁 PIE √ḱerh₂ 𒀖 AP/AB₂
 𓆷 𓈎 𓃀 | rhinoceros | curved cerba 𓈎 গঁড় gõr اَلْقَرْن al-qarn קַרְנַף karnaf керик kerik kerk ܟܪܟܕܢܐ karkǝḏānā хирс xirs
 𓆷 𓈎 𓃀 | rhinoceros | <> мөгезборын mögezborın <> triceratops
 

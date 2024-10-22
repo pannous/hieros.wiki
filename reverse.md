@@ -80,7 +80,7 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 
 (re)turn ⇔ rotation  
 
-𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE *dʰerg- “darken” đỏ  
+𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE √dʰerg- “darken” đỏ  
 
 𓈙 𓊪 𓏏 𓁹 | blindness | слепота slepota@sleep < τυφλός thuphlós 𓈙 𓊪 𓏏 𓁹 [[reverse]]  
 

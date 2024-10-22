@@ -43,7 +43,7 @@
 
 𒄑𒋗𒁶 𒄑𒁶 timber ⇔ 𒁶 dim₂ τέμνω témnō “I cut” ⇔ 𒍝𒆳𒁶 𒍝𒁶 𒈯 stone cutter  
 
-𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ⋍ tree (PIE *dóru) < trewą Trieb struppe Gestrüpp strap strophe see [[book]]  
+𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | ⋍ tree (PIE √dóru) < trewą Trieb struppe Gestrüpp strap strophe see [[book]]  
 
 𓍿 𓂋 𓏏 𓆭 | willow | ⲑⲱⲣⲓ thori ≈ tšιrι™  
 𓍿 𓂋 𓏏 𓆭 | willow | ṯreet / treec / 𒋫𒀀𒊒 tāru™ víðir Trauer-Weide®  

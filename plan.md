@@ -1,5 +1,5 @@
 𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte,chart,card! ++++ ⇔ 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme scrit  
-𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta < heart [[𓄣]] +++ PIE *kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
+𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta < heart [[𓄣]] +++ PIE √kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
 𓎡 𓄿 𓏏 𓀁 | thought | cōgitātiō ( 𓄿 AWK )  [[bu]]cite ⇔ चित्त ⇔ fictio < fingō think  
 𓎡 𓄿 𓏏 𓀁 | thought | consider considero con- + sīder- ⇔ star sīdus ?  
 𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc  

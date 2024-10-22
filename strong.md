@@ -58,7 +58,7 @@
 
 𒆗 kal  calma calm "strong" @ Irish
 𒆗 kalᶥ •cailᶥ *séiˀlāˀ си́лен си́льный sílʹnyj Balto-Slavic
-𒆗 kalᶥ •cailᶥ PIE *seh₂i-l-eh₂ "strong" 
+𒆗 kalᶥ •cailᶥ PIE √seh₂i-l-eh₂ "strong" 
 𒆗 kal قَوِيّ qawiyyˡ strong
 𒆗 kal ուժեղ užeł ძლიერი strong
 

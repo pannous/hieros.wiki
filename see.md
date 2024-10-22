@@ -19,13 +19,13 @@ siya-; ziya-; si-ya-nu-un; si-ya-h; si-ya-áš-na; zí-ya @ Elamite
 
 [[𓁹]] [[see]]® Uralic сэй sei сима szem  
 
-𓂧 𓎼 𓁹 | see | PIE *derḱ  
-𓂧 𓎼 𓄿 𓇋 𓇋 𓁼 | see | PIE *derḱ ᵈikusi  
+𓂧 𓎼 𓁹 | see | PIE √derḱ  
+𓂧 𓎼 𓄿 𓇋 𓇋 𓁼 | see | PIE √derḱ ᵈikusi  
 𓂧 𓎼 𓄿 𓇋 𓇋 𓁼 | see | chigi ≈ 𒅆 𒅊 ≈ 𒈧𒈪 sight (Zicke?)  
 
 mir [[ma]]ra רָאָה ra'ah •reússō λεύσσω leússō ⇔ [[rise]]  
 
-𓁹 [[kuck]]® PIE *kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक्ष्म (cākṣmá, “seer”  
+𓁹 [[kuck]]® PIE √kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक्ष्म (cākṣmá, “seer”  
 𓁹 Glotz глазъ (glazŭ, “ball, eye” PIE  *gʰel [[circle]]  
 
 𒄩𒉡 	ḫa-zan-nu “Hassan” 𓄂 𓂝 𓀀 kḫatzhan ⇔ 𓄗 𓇼 𓀭  
@@ -42,13 +42,13 @@ mir [[ma]]ra רָאָה ra'ah •reússō λεύσσω leússō ⇔ [[rise]]
 
 𔖫 𓋴 staff s/ǧ ?  
 
-# photor  
+# photor
 𓊪 𓏏 𓂋 | see, behold | photor > videor  
 𓊪 𓏏 𓂋 𓇋 | see, behold | causative spot spect  
 
 𒅆𒂍𒁲 u₆-di video "admiration, (astonished) gaze"  
 
-# phoine phaine  
+# phoine phaine
 𓅱 𓍑 𓄿 𓏏 𓂀 | the uninjured eye of Horus | ה.ρύφαινα™  
 
 see ⇔ shine  

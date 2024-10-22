@@ -7,7 +7,7 @@ The name Nile (Νεῖλος) is surely related to readings of [[𓈖]] n…
 Other names:  
 𓎛 𓂋 𓊪 𓈙 𓀭 #Harpis [[nile]]  𒀀𒇉 𒄿𒀀𒊒𒀪𒌋 ya-ru-huᵖ-u Nile
 𓎛 𓐑 𓊪 𓅭 | Hapy, the Nile | #ḥp “Apis” Apion
-𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄩𒀀𒁉𒅖 /ḫāpis/ river (Luwian) PIE *h₂ep:  āp “water” अप् áp “water”  
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄩𒀀𒁉𒅖 /ḫāpis/ river (Luwian) PIE √h₂ep:  āp “water” अप् áp “water”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𔓳𔓷𔕷𔐞 hapat river  (Luwian)
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | 𒄷𒁓  Hubur "watercourse" vs Euphrates 

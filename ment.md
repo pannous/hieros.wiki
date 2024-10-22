@@ -26,7 +26,7 @@ ment > mes > 𒌆	umuš (fore)thought, plan(ning); understanding; instruction; c
 𓂟 𓈖 𓅘 𓎛 𓇱 = 𓏠 𓈖 𓎛 𓈒 𓏥 | wax | मोम momⁿ موم мом մոմ 蜜蜡  
 
 
-[[𓁹]] 𒈠𒈾𒀀𒋾	manāti "see"   𔖫𔐤𔓷	 •mana(ha) Proto-Anatolian *manā- PIE *mn-eh₂- ?  
+[[𓁹]] 𒈠𒈾𒀀𒋾	manāti "see"   𔖫𔐤𔓷	 •mana(ha) Proto-Anatolian *manā- PIE √mn-eh₂- ?  
 
 𓂋 el-man-da el-man-ti 	al'menta(l)	"think" 𒂖𒌋𒌋𒁕;𒂖𒌋𒌋𒋾;𒌌𒈠;𒂖𒈠; ul-ma lma-; el-ma;  
 𓂋 almond ⇔ 𓂋 𓐍 𓏜 reckon  

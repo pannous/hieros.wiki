@@ -16,7 +16,7 @@ scratch is clearly onomatopoetic, yet it clearly belongs to the strong PIE root 
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | kaivertaa  
 𓐍 𓏏 𓂷 𓂡 | carve, engrave | χαράσσω kharássō  
 
-𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | PIE *(s)ker “to cut” carucate Scharte [[scratch]]  
+𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | PIE √(s)ker “to cut” carucate Scharte [[scratch]]  
 
 𒋦 SUḪUR scratch
 𒋦 SUḪUR scher! (cut hair)  

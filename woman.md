@@ -38,7 +38,7 @@ B10: '𓁚',
 𓊃 𓏏 𓁐 | woman, wife | sētig@Irish soţie@Romanian +++	 зуда zuda زُوجَة zōja  
 𓊃 𓏏 𓁐 | woman, wife | choť@Czech zövcə қатын ceteri astrid?
 𓊃 𓏏 𓁐 | woman, wife | choť xotin *katun@Turk > qatın Gattin *zattin soţie 
-𓊃 𓏏 𓁐 | woman, wife | स्त्री strī PIE *stríH  Khotanese 𑀲𑁆𑀢𑀭𑀺𑀬𑀸 (striyā), 
+𓊃 𓏏 𓁐 | woman, wife | स्त्री strī PIE √stríH  Khotanese 𑀲𑁆𑀢𑀭𑀺𑀬𑀸 (striyā), 
 𓊃 𓏏 𓁐 | woman, wife | Sogdian stryc socius *sekʷ = follow 
 𓊃 𓏏 𓁐 𓈞 𓏏 𓁐 | wife | կին kin 𓌢 𒆠𒉌 qi-ni kin 𒆥 < ঘৈণী ghoini gyne
 𓊃 𓏏 𓁐 𓈞 𓏏 𓁐 | wife | < زینه zine жена́ žená < dona 𓊃 old reading tong>syn 

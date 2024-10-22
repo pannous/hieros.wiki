@@ -288,7 +288,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔗑 ru 𓇳 ra round  
 𔑵 ru₂/rú :  
 𔑳 ru₂/rú rog roh рог *rágas "antler" ramuro ⇔  鹿角 lùjiǎo  
-𔑴  ru₂/rú roe(deer) Reh(bock)  Hirsch ⇔ *raihą PIE *rey- “spotted, streaked”  ≠ *hrugną  
+𔑴  ru₂/rú roe(deer) Reh(bock)  Hirsch ⇔ *raihą PIE √rey- “spotted, streaked”  ≠ *hrugną  
 
 # S
 
@@ -1020,7 +1020,7 @@ _ 7 verflixt?
 𔑳𔑴𔑵 #CERVUS ru roe(deer) Reh(Tier) stag  
 𔑰𔑯𔑱𔑲 /da/ donkey #ASINUS ass  
 𔑰𔑯𔑱𔑲 /ta/ tête / Tier  
-𔑮 #EQUUS 𔑮𔐓𔗵𔗬 á-sù-wa 𒊍 𒍪𒉿𒀸 /azzuwas/ horse PIE *h₁éḱwos equipes!  
+𔑮 #EQUUS 𔑮𔐓𔗵𔗬 á-sù-wa 𒊍 𒍪𒉿𒀸 /azzuwas/ horse PIE √h₁éḱwos equipes!  
 
 
 𔑪 #LEO #BESTIA 𓄂 ≠ 𓄇 ≠ 𔒎  
@@ -1328,7 +1328,7 @@ Lycian alphabet, almost roman but some insights!
 
 https://lrc.la.utexas.edu/lex/languages/Luw  
 
-𔖪𔖱𔖪 za-r-za  𒍝𒀀𒅈𒍝   {UZU}zārza heart PIE *ḱḗr.  
+𔖪𔖱𔖪 za-r-za  𒍝𒀀𒅈𒍝   {UZU}zārza heart PIE √ḱḗr.  
 
 Luwian (cuneiform, Hieroglyphic and Latin):  
 

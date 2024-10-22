@@ -1,4 +1,4 @@
-# dense дэнс dēnsus PIE *dens- (“thick, dense, massive”).  
+# dense дэнс dēnsus PIE √dens- (“thick, dense, massive”).
 
 𓂧 𓈖 𓋴 𓍖 𓊌 þungur tungur tung dank "heavy"  
 𓂧 𓈖 𓋴 𓍖 𓊌 þyngd дэнс dense = weight(y) dank   ⇔ жин jin težina тегло́ tegló dagsen ?  

@@ -67,7 +67,7 @@ khero > [[hero]]
 Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus “curve”.  
 Excessive PIE root *(s)ker “to cut” carve scar scrap scrape  
 
-PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
+PIE √gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
 
 כ־ר־ך k-r-kh strudel, at sign (the symbol @) kraken क्रॅकन krĕkan кра́кен kráken  
 כָּרַךְ “to tie up, to warp, to bind” ⇔ kraken *krankaz (“crooked”)  
@@ -108,7 +108,7 @@ Estonian: ketas
 սկավառակ skavaṙak  
 قُرْص qurṣ  
 Kreisscheibe Kreisfläche  
-PIE *kʷékʷlos •kʷérkʷr  
+PIE √kʷékʷlos •kʷérkʷr  
 
 # "Kugel" filled sphere (bulb ball)
 🪩 🏐 ⚾ ⚽ 🎾 🥎 🏀 🏈 🏉 🏏 🎈 🏑 🏓 🔮 🖲 🍙 💬 💭 💡  
@@ -417,9 +417,9 @@ Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning w
 # grovel
 𒆸 kir₃ grovel 𓊌 stone (vs square !)  
 𒄯 ḪAR քար kʿar kʰɑɾ ढुंगा kerre ქვა kva ကျောက် kyau' quartz chert "stone"  
-PIE *gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
+PIE √gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
 
-[[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE *gʰel  
+[[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE √gʰel  
 [[𓁹]] *köŕ “eye” ⇔ circle  
 [[𓁹]] 𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye  
 𒌋𒁵 [[𒌋]] [[𒁵]]  

@@ -21,7 +21,7 @@
 𒄷𒇧𒇻 	debt  
 
 
- 2551  PIE *bʰértis bear, burden, Russian бремя (bremja) ("burden"), брать (bratʹ) ("to take"), Sanskrit भृति (bhṛti, “carrying”, derivative of *bʰer-, whence also Latin ferō “bring, carry”.  
+ 2551  PIE √bʰértis bear, burden, Russian бремя (bremja) ("burden"), брать (bratʹ) ("to take"), Sanskrit भृति (bhṛti, “carrying”, derivative of *bʰer-, whence also Latin ferō “bring, carry”.  
  2552  Geburt bord border[carry?] board Borte Brett Pritsche price !! +++  brunt=Last  
  2553: brought [bring] bronto βροντή brontḗ, “thunder” baryon bridger, broad [carrying?]  ⇨ bruit = verbreiten [carry]  
  2554  brute:force brute:Schwer:Brutto ↔ Berg?  

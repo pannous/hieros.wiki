@@ -1,4 +1,4 @@
-scrape > carve Kerbe PIE *gerbʰ- “[[scratch]]” [[scrit]] [[script]] sharp  
+scrape > carve Kerbe PIE √gerbʰ- “[[scratch]]” [[scrit]] [[script]] sharp  
 
 cave  
 
@@ -20,7 +20,7 @@ cave
 
 𒆪𒌑𒊒𒈾 /kūruna/ cut ⇔ •carving trenne !?  
 
-𓌪 PIE *(s)kep- or *(s)kap- “to hew, cut, shovel” Schippen  
+𓌪 PIE √(s)kep- or *(s)kap- “to hew, cut, shovel” Schippen  
 
 𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]]  
 

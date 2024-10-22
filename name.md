@@ -10,6 +10,7 @@
 𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  "name"  
 𓂋 𓈖 ⲣⲁⲛ ran (Sahidic, Bohairic Coptic) "name" ⇔ reign  
 𓂋 𓈖 reign regnum regency raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
+𓂋 𓈖 PIE wer "call, speak, be/make wary" in wehr, warn, word, vardas "name"
 𓂋 𓈖 [[𓍷]] Erinnerung  
 𓂋 𓈖 [[𓍷]] 'Reimen' Ruhm renommiert renominated name reknown ≠ renounce  
 𓂋 𓈖 sunð sūn-ā	 sum-ˈa sȕm	@ Omotic 

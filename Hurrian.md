@@ -29,19 +29,19 @@ A first set of phonemes is richly documented  : *H4, *bh, *dh, *ğh, *H1, *H2, *
 
 The reason that gw, *[[gh]], *ghw, *[[y]], *[[kw]] are rare is that they are identical with one of H1 H2 H3 / *ğ, *g, *gw.  the voiceless phonemes *ǩ, *k, *t do not seem to combine with laryngeals  
 
-PIE *H4ebh-, *H4ew- ‘some kind of oat or grass seed’  
+PIE √H4ebh-, *H4ew- ‘some kind of oat or grass seed’  
 IEW *awiğ- ‘Hafer’ *Haewis ‘oats’  Heu Latin avēna ‘oat’:  
 
-PIE *H4ed- ‘at, to(ward)’ (a well-established root)  
+PIE √H4ed- ‘at, to(ward)’ (a well-established root)  
 IEW 3 *ad- ‘zu, bei, an’, Mallory–Adams 484 *Haed- (WC) ‘at, to’ Hurrian -da- ‘Dative–Allative’ (Cf. Latin dominō-d)  
 
-PIE *H4el- ‘other’ (a well-established root) alternate alas else:  
+PIE √H4el- ‘other’ (a well-established root) alternate alas else:  
 IEW 24–26 *al-: *alyos ‘anderer’, Mallory–Adams 485 *Haélyos ‘other’ Hurrian alaše ‘(if) otherwise’ (BGH 16)  
 Hurrian and Urartian uli ‘other’ (BGH 484) (ul- < zero-grade)  
 Hurrian ullui ‘on the other hand’ (BGH 488)  
 According to Hurrian, the laryngeal is *H4.  
 
-PIE *bheH4-l- ‘to deceive, be false’ (a new root)  
+PIE √bheH4-l- ‘to deceive, be false’ (a new root)  
 Cf. Latin falsus ‘false’,  
 Greek ἀποφώλιος ‘worthless, futile’  **Abfall**  
 Hurrian βalˢ- ‘false, wrong’ (BGH 291–92)  

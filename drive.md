@@ -18,7 +18,7 @@
 tarmo @Fin/Karelian Ugric *tärmä  þarmr Swedish tarm ⇔ thermo 𓏏 𓍔 𓄿 𓊮  
 draivi  
 tahto  
-𒋼𒇷𒉡𒅁	te-li-nu-ip	ἐλαύνω ᶱelaúnō "ride" PIE *ᶱh₁elh₂- “to drive” (to)lunad @ Austronesian  to run? 타다 tada 
+𒋼𒇷𒉡𒅁	te-li-nu-ip	ἐλαύνω ᶱelaúnō "ride" PIE √ᶱh₁elh₂- “to drive” (to)lunad @ Austronesian  to run? 타다 tada 
 
 # drive (push)
 دَفَعَ dafaʿa =>  𓂧 𓃀 𓅡 𓄿 𓏲 | payment | دَفْع dafʿ  ⇔ eintreiben  
@@ -48,7 +48,7 @@ Treiben < 𓃒 [[Taur]][[ben]]
 # [[hold]] < kel “drive” < care < [[carpe]]
 
 𒆰𒇻 	kul-lu  
-𒆰𒇻 	to hold < herd < PIE *kel- drive कलयति kalayati κέλλω kéllō Tocharian B käl- ⇔ cattle  
+𒆰𒇻 	to hold < herd < PIE √kel- drive कलयति kalayati κέλλω kéllō Tocharian B käl- ⇔ cattle  
 ⇔  
 𒆰𒇷𒍪 	kul-li-zu  
 𒆰𒇷𒍪 	ox-driver  

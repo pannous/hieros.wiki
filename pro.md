@@ -67,7 +67,7 @@ RUᵇ 𒊒 𓂋 RUⁿ rund [[𓅱]] RU[[™]] rotaᵐ
 # PRO as verb !
 
 amīcōs parāre ― befriend ⇔  pariō “to produce” and properus “ready”  
-PIE *per- “produce, procure, bring forward, bring forth” prepare provide furnish comparo apparō purpose  
+PIE √per- “produce, procure, bring forward, bring forth” prepare provide furnish comparo apparō purpose  
 
 𒁍𒋗 	bu-šu •pros “property, goods”  
 𒁉𒋗 	bi-šu böse “bad”  

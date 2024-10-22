@@ -54,7 +54,7 @@
 
 # [[bad]] fish ⋍ butt
 
-𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | ɸowtus fuath fuathaich ⇔ fear PIE *pew ᵖodiar ōdī hate Pfuiteufel!  
+𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | ɸowtus fuath fuathaich ⇔ fear PIE √pew ᵖodiar ōdī hate Pfuiteufel!  
 
 𓃀 𓋴 𓆝 •fish ⇔ 𓎯 basket  
 𓃀 𓋴 𓆝 •fish ⇔ 𓆝 pisces ɸēskos ψάρι Fischerei ⇔ piťa “food” Sanskrit पितु pitu, “food”  
@@ -65,7 +65,7 @@
 
 # carp [[cod]]
 𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋 Karpfen 𒅈𒁍  ᶜar-sup-pu  carp > cod  
-cod < *kuddô PIE *gewt- (“pouch, sack”) ⇔ perch [[fish]]  
+cod < *kuddô PIE √gewt- (“pouch, sack”) ⇔ perch [[fish]]  
 
 # ⲣⲁⲙⲓ
 𓂋 𓅓 𓆛 𓂻     fish    ⲣⲁⲙⲓ rami yiram > arrain @ Rhein  

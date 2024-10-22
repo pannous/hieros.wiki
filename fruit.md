@@ -143,7 +143,7 @@ Coptic: ⲟⲩⲧⲁϩ (outah) (Sahidic, Boharic), ⲉⲧⲁϩ (etah) (Akhmimic)
 ხილი xili  
 
 plug Flug  
-PIE *bhrūğ- ‘to collect, pluck (especially fruit)’ (a scarcely attested root) IEW 173 *bhrūğ-12 ‘Frucht, genießen, gebrauchen’  
+PIE √bhrūğ- ‘to collect, pluck (especially fruit)’ (a scarcely attested root) IEW 173 *bhrūğ-12 ‘Frucht, genießen, gebrauchen’  
 Hurrian pugl- ‘(?) to gather, collect, pluck’ (< *bhrūğ-) 𓍁  breech beech birch brake  
 With cluster simplication in Hurrian (*β < *bhr-)  
 

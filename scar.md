@@ -16,11 +16,11 @@ Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus �
 𒍪𒋡𒆥𒁍 	zu-qaʳqiʳpu  scorpion σκορπιός skorpiós  
 𒀯 𒄈 𒋰  Zuqaqīpu Scorpio •S-GÍR-PU (sic!)  
 
-PIE *skrebʰ- “to engrave” < *(s)ker “to cut” [[scar]]  
+PIE √skrebʰ- “to engrave” < *(s)ker “to cut” [[scar]]  
 scrape > [[script]] scribō scribe > [[scrit]] scratch!  
-scrape > [[carve]] Kerbe PIE *gerbʰ- ⇔ [[craft]] engrave  
+scrape > [[carve]] Kerbe PIE √gerbʰ- ⇔ [[craft]] engrave  
 
-𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | PIE *(s)ker “to cut” Scharte scratch  
+𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | PIE √(s)ker “to cut” Scharte scratch  
 𓋴 𓂓 𓄿 𓍁 𓂝 | cultivate, plough | charrue +++ scar-plough  (𓍁=prui:fruit) ⇔ garden  
 
 𓋴 𓈎 𓂋 𓌇 | work (metal), set up (stairway) | ?? <<  

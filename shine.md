@@ -30,10 +30,10 @@
 𒊺𒊑𒅗 brilliance
 
 # light
-luna Old Latin losna, Proto-Italic *louksnā, PIE *lówksneh₂  *lewk- light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
+luna Old Latin losna, Proto-Italic *louksnā, PIE √lówksneh₂  *lewk- light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
 лѹна luna Old Church Slavonic  
 σελήνη selḗnē סַהַר sáhar.luna vs סַהַר sáhar.mḗnē μήνη ⇔ nin [[𒊩]] [[η]] EN.ZU 𒀭𒂗𒍪  
-σελήνη selḗnē  selas-nā σέλας sélas PIE *swelō “dazzling light, a glare” [[shine]]  
+σελήνη selḗnē  selas-nā σέλας sélas PIE √swelō “dazzling light, a glare” [[shine]]  
 
 𒀸𒈨;𒀸𒈨𒌓𒊕𒁇	aš-me ašme šamšatu "radiance, shine" сияние sijanie 闪耀 shǎnyào	𒁇 #barīru
 

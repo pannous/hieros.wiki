@@ -4,7 +4,7 @@
 𔖂 za 𓄣 ♡ COR heart L341 ⇔ 𔕙 ḫu •ḫor ⇔ heart 𔖃 •co ≠ L333  
 
 
-1. 𒊮 •kord cordial coeur cœur “heart” PIE *ḱḗr Kerze 心 ko̞ko̞ɺo̞ 	'heart'  
+1. 𒊮 •kord cordial coeur cœur “heart” PIE √ḱḗr Kerze 心 ko̞ko̞ɺo̞ 	'heart'  
 2. 𒊮 ≈ 𒑊𒐈 ≈ [[L]]libbu  “heart” 𒈜 𒁍 lib-bu 𓄂 ⲗⲁⲃⲟ ≈ 𓄂𓏏𓏮𓄣 ≈ 𒊮 libbu ⇔ Leib  
 3. 𒊮 šag4 “sack” ⇔ 𓋳?  
 

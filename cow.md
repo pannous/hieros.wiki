@@ -4,7 +4,7 @@
 
 [𓃒](𓃒) #ka in 𓈪 Ka-Ka'm Ka-khem nome
 
-𓎼 𓅱 𓃒 | class of bull | gaw PIE *gʷṓws “cow, bull, cattle” :  
+𓎼 𓅱 𓃒 | class of bull | gaw PIE √gʷṓws “cow, bull, cattle” :  
 𓂓 𓃒 kar gorūpa گاو guruv गोरूप gâv گا ga ցուլ cʿul bull  
 𓂓 𓃒 kar > שור šor 𒄞𒌉 ⇔ stier [[Taur]]  
 𓂓 𓃒 kar(bull) > គោបា koo baa  

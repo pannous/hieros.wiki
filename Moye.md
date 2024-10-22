@@ -3,8 +3,8 @@ todo: merge with [[mir]]
 𓁹 *mvoyer *mvoyen  
 𓁹 𒀀𒈠𒊒 amaru "see" [[mir]]  
 𓁹 μάντις mántis “seer” 𒈧 / 𒈦	 maš₂	"extispicy" <> omen
-𓁹 𒈠𒈾𒀀𒋾	manāti "see"  𔖫𔐤𔓷	 •mana(ha) Proto-Anatolian *manā- PIE *mn-eh₂- ?  
-𓁹 ⇔ PIE *men- [[mind]] μνάομαι μνήμων mnḗmōn …  
+𓁹 𒈠𒈾𒀀𒋾	manāti "see"  𔖫𔐤𔓷	 •mana(ha) Proto-Anatolian *manā- PIE √mn-eh₂- ?  
+𓁹 ⇔ PIE √men- [[mind]] μνάομαι μνήμων mnḗmōn …  
 
 𓁹 moy ≈ mǎ 馬 in bronze script
 
@@ -77,5 +77,5 @@ D7  𓁿 creye rain rayn rays
 
 𓅓 𓂟|mo!lo!|(non-enclitic) behold| mvoi! ja mai! 目 mù!  mvidio𓅓[𓂟](𓂟)  
 
-𓁹 ⇔ PIE *men- [[mind]] μνάομαι mnáomai “to be mindful (of), remember” μνήμων mnḗmōn, “mindful (one)” अम्नासिषु amnāsiṣu  
-𓁹 𒈠𒈾𒀀𒋾	ma-na-a-ti /manāti/ see, to look at, to experience   Proto-Anatolian *manā- PIE *mn-eh₂- ?  
+𓁹 ⇔ PIE √men- [[mind]] μνάομαι mnáomai “to be mindful (of), remember” μνήμων mnḗmōn, “mindful (one)” अम्नासिषु amnāsiṣu  
+𓁹 𒈠𒈾𒀀𒋾	ma-na-a-ti /manāti/ see, to look at, to experience   Proto-Anatolian *manā- PIE √mn-eh₂- ?  

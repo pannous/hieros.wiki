@@ -12,7 +12,7 @@
 
 𓌪 ⋍ [[𓌫]] 𓌨 katá ⇔ 󴜧 󴜨 󴜩 󴜪 󴜫 󴜬 󴜭 cut, knife, grind  
 
-𓌪 𓋴 @ 󴙮 󴙯 󴙰 󴙱 󴙲 󴙳 󴙴 󴙵 󴙩 󴙪 󴙫 󴙭 󴙬 Schnitt *snidiz PIE *sneyt- (“to cut”)  
+𓌪 𓋴 @ 󴙮 󴙯 󴙰 󴙱 󴙲 󴙳 󴙴 󴙵 󴙩 󴙪 󴙫 󴙭 󴙬 Schnitt *snidiz PIE √sneyt- (“to cut”)  
 
 𓌪 𓋴 ≈ 𓋴 𓎡 *(s)ker 󴙫 “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]] caedō “I cut, hew”  
 
@@ -165,7 +165,7 @@ Schneide [[Scheide]] sheat sheathe 𓄞
 
 # [[scrit]] script
 𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc  
-𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE *kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
+𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE √kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
 𓎡 𓄿 𓏏 𓀁 | plan | [[causative]] σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”  
 𓊃 𓐍 𓂋 𓅱 𓏛 | plan | σχῆμα secret scheme (𓂋/𓅱 m) scrit ⇔ overthrow (Sinuhe)  
 

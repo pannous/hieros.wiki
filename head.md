@@ -5,7 +5,7 @@
 󲇀 󲈉 󲈅 󲊉 󲇌 󲉤 󲉼 󲈠 󲈥 󲇃 󲊽 󲃀 󲋻 󲍡 󲁡 󲁤 󲁥 󲁦 󲁧 󲁮 󲁯 󲁰 󲁱 󲁬 󲁪  󲍅 󲎷  󲊛 󲎫 󲌍 󲎚 󲎲  
 󲈵 󲃴 󲃵 󲃶 󲃷 󲃸 󲃹 󲃺 󲃻 󲃼 󲃽 󲃾 󲃿 󲎧 󲏔 󲍛 󲎯  󲉅 󲉄 󲅻  
 
-PIE *ḱerh₂- 	sere	𐭫𐭥𐭩𐭱𐭤  سر sar	"head"  
+PIE √ḱerh₂- 	sere	𐭫𐭥𐭩𐭱𐭤  سر sar	"head"  
 
 kokë, krye, krenë	"kuck "Kugel" crown cranial "head" @ Albanian ⇔ Gurgel  
 

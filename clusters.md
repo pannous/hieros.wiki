@@ -1122,7 +1122,7 @@ OTHER: (anoint-)ed one, appointed to, (+) arrow, + afflicted, age, X common, X c
 flacker phlame flame  
 
 // <:> *ƥes 𓋭 𓊃 δεσμ desm 𓊃ζώνη FEST zu.sam ⇨ part  =>  
-// PIE *PRT part 𓐝	𓐞  𓐛  𓐜 𓉐  pard 𓄂  
+// PIE √PRT part 𓐝	𓐞  𓐛  𓐜 𓉐  pard 𓄂  
 // partners participant particules  
 
 // *BRN 𓈞 Burn brenn Brandung Brunnen  
@@ -1138,7 +1138,7 @@ agere ⇨ age, go gone ago ⇨ gon:family generations Vorgänger gang ⋍ gen
 
 
 ////////////////////////////////////////  
-// PIE *STE: steh starr ||  
+// PIE √STE: steh starr ||  
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/steh%E2%82%82-  
 // steh starr still streif stripe Storch to stork stalk stelz stolz.ieren(gehen!) strotzen Steil Stroh Stringenz Strich  
 // Stola stela stellen steck Stock stocher stech Stich Staben Stab stab sick sticks ⇨  starb?  
@@ -1330,7 +1330,7 @@ pī́nō, pépomai "I drink"
 
 *****************************************************************************  
 
-PIE *ǴENH₁	=> née,naevus,nabel  
+PIE √ǴENH₁	=> née,naevus,nabel  
     to produce, to beget, to give birth  good!  
 https://en.wiktionary.org/wiki/Category:Terms_derived_from_the_PIE_root_*%C7%B5enh%E2%82%81-  
 
@@ -2028,7 +2028,7 @@ cross ...
 
 
 KAM Cover, black/green? red?-Kamm  
-Hemd		Hemp dress, Yiddish העמד (hemd),  chemise, PIE *ḱam- “cover, clothes” ↔ Hahnenkamm! Hagenkamp kampf camp campagne  
+Hemd		Hemp dress, Yiddish העמד (hemd),  chemise, PIE √ḱam- “cover, clothes” ↔ Hahnenkamm! Hagenkamp kampf camp campagne  
 KEM	Komet comet cometh⋍come Kamm(!) campagne kem=black ⇨ chemie kamagie ↔ camouflage KAM campus? Latin campus ↔ kamp kämpfer ...  
 
 
@@ -2484,7 +2484,7 @@ DUK/DUCH/beTUCHT
 tēag, tie, take  
 aquae.duct duke(fist) Deich(graf) Doktor ⋍ Albanian nduk “to draw (out))  
 tech textile! Tuch tragen adorn conduct... betragen dock Dock  
-↔ PIE *dwōg-, *dwōk- “cloth” द्वज (dhvajá, “flag, banner”  
+↔ PIE √dwōg-, *dwōk- “cloth” द्वज (dhvajá, “flag, banner”  
 teach, educate ↔ duck? doctor tenure track! Matrikel? ↔ *deik- “to show, guide, tell” Dekan  
 instructor Traktor Decke[Tragen?]  
  ἐνδυκέως (endukéōs, “kindly, greedily”  
@@ -2558,7 +2558,7 @@ b vs v feather
 BRTh = carry !! +++  
 1) complex out of simple  
 2) simple out of complex (ƒalsch! at least here!!!)  
-PIE *bʰértis ƒƒ bear, burden, Russian бремя (bremja) ("burden"), брать (bratʹ) ("to take"), Sanskrit भृति (bhṛti, “carrying”, derivative of *bʰer-, whence also Latin ferō “bring, carry”.  
+PIE √bʰértis ƒƒ bear, burden, Russian бремя (bremja) ("burden"), брать (bratʹ) ("to take"), Sanskrit भृति (bhṛti, “carrying”, derivative of *bʰer-, whence also Latin ferō “bring, carry”.  
 Geburt bord border[carry?] board Borte Brett Pritsche price !! +++  brunt=Last  
 brought [bring] bronto[heavy] baryon bridger, broad [carrying?]  ⇨ bruit = verbreiten [carry]  
 brute:force brute:Schwer:Brutto ↔ Berg?  
@@ -2814,9 +2814,9 @@ Taler  beides Lügen!!!
 ▼ CONE,CUN,GWN    /ˈkun.nus/, [ˈkʊn.nʊs]  
 
 		cunnus m (genitive cunnī)  woman  [quotations ▼]  
-    PIE *gʷḗn “woman” 𐀓𐀙𐀊 (ku-na-ja), Old English cwene, Slavic *žena, जनि (jani!);  
+    PIE √gʷḗn “woman” 𐀓𐀙𐀊 (ku-na-ja), Old English cwene, Slavic *žena, जनि (jani!);  
     (vulgar) cunt, cunny (obscene word for the vulva ↔ Wolle Wolf  
-    cuneus “wedge” <ƒ> cut ↔ PIE *(s)ker- “to cut” "gash, slit."  
+    cuneus “wedge” <ƒ> cut ↔ PIE √(s)ker- “to cut” "gash, slit."  
     (vulgar) female pudendum, pubic hair  
     Proto-Indo-European *kutnos “cover”, cognate with cutis “skin”. The metaphor is identical to the one connecting Latin vulva and English hull, albeit from a different Indo-European root.  
     vǫlva or völva vala female shaman and seer in Norse religion : fjǫlkunnig viel-kundig  

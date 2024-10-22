@@ -22,7 +22,7 @@
 
 𓇋 𓋴 𓄯 𓏲 𓏏 𓏥 𓄹 | testicles | eista@Norse,Faroese! > Eier ⇔ ὄρχις órkhis որձիք orjikʿ  
 𓇋 𓈖 𓋴 𓅱 | testicles | өндгн öndgn < अंडकोष aṇḍkoṣ++ ⇔ endegvei  > antg انڈا ãṇḍā@Ente  > EGG s +++ 𒉭 #(en)swḥt  
-𓌨 𓂋 𓅱 | testicles |  •ker > #ẖrwj herdhe@Albanian (Hoden) PIE *h₃erǵʰi- > ὄρχις órkhis որձիք orjikʿ  
+𓌨 𓂋 𓅱 | testicles |  •ker > #ẖrwj herdhe@Albanian (Hoden) PIE √h₃erǵʰi- > ὄρχις órkhis որձիք orjikʿ  
 
 𓏏 𓏥 | (those who are in the ) egg |  
 

@@ -1,8 +1,8 @@
 PIE Superroot => Supertree 
 
-PIE *skrebʰ- “to engrave” < *(s)ker “to cut” [[scar]] scrap  
+PIE √skrebʰ- “to engrave” < *(s)ker “to cut” [[scar]] scrap  
 scrape > [[script]] scribō scribe > [[scrit]] scratch!  
-scrape > [[carve]] Kerbe PIE *gerbʰ- ⇔ [[craft]] engrave [[graph]]  
+scrape > [[carve]] Kerbe PIE √gerbʰ- ⇔ [[craft]] engrave [[graph]]  
 
 scrape ⇔ [[𓆣]] scarab [[shape]] [[create]]  
 

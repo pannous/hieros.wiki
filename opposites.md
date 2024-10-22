@@ -173,7 +173,7 @@ sur:super 𒀀𒋩𒊏 ʷa-sur-ra   ʷasura  Wasser "water from the depths"
 𓂜 𒉡 no ≠ 𒈾 na ≈ ναί naí אין ’ēn "yes" in 𒈾𒉆	na-nam	نَعَم naʕam  consent  
 
 
-𒁔 BÚR Berg PIE *bʰerǵʰ "haughty"  
+𒁔 BÚR Berg PIE √bʰerǵʰ "haughty"  
 𒁔 BÚR պարկեշտ parkešt apal pokorný blygsam 𐌷𐌰𐌿𐌽𐍃 hauns "humble" ≠ high ⚡︎  
 
 𒁍 SÍR vs 𒄮 sur "half"  

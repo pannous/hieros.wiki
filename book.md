@@ -81,10 +81,10 @@ kitab < kitarp ?
 
 # script ⇔ strip
 𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | Trieb struppe Gestrüpp  strophe see [[book]]  
-𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | Trieb > trewą ⋍ tree (PIE *dóru)  
+𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | Trieb > trewą ⋍ tree (PIE √dóru)  
 
 (papyrus, bark, bamboo, …) strip / strap  
-στροφή (strophḗ, “a turn, bend, twist”) PIE *strebʰ- ⇔ sterb  
+στροφή (strophḗ, “a turn, bend, twist”) PIE √strebʰ- ⇔ sterb  
 strophe στρόφος stróphos “twisted band” στρέφω stréphō “to twist”  
 
 ⲍⲣⲁⲫⲏ , ⲕⲣⲁⲫⲏ 	 🇬🇷 f. the holy 'scripture', book, writing  

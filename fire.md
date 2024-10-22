@@ -5,7 +5,6 @@
 [[𒎕]] PIR πῦρ pûr •pyro 𒉺𒀪𒄯 paḫḫur 불 ⇔ 𒌓 BABBAR [[bright]] 𐌅𐌄𐌓𐌔𐌄 verse  φωτιά fotiá  
 
 
-
 𒁉 BI ⇔ φαίνω phaínō 𒆬𒁉 "shine" ⇔ phosphor φωσφόρος phōsphóros “light-bearing”  
 
 𒀭𒄑𒁇 ᵈg̃iš BAR Tűz.BAR pyro "fire"  
@@ -13,7 +12,7 @@
 # char [[charm]]
 𒄫𒊒 	kir-ru fire
 𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i) ⲕⲣⲱⲙ m krōm  
-PIE *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म gharma  
+PIE √gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म gharma  
 
 𓍑 𓄿 𓂋 ḏꜣr 󴡳 tari "fire" @ Hurrian
 𐎠𐎫𐎼 a-t-r /ātar/ "fire" •fthar ⇔ 𓊪 𓏏 𓇯 𓀭 !?  

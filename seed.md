@@ -63,7 +63,7 @@ seed ⇔ [[wheat]]
 𓂋𓂋 fruit  𐌰𐌺𐍂𐌰𐌽 akran acorn corn 𓋴[[𓍱]][[𓂋]][[𓌽]]𓏥 grain  (S < 𓋴 ⇔ Γ < G ⇔ C)  
 𔐙 anatolian  
 
-се̄м sʹēm seemen@Uralic PIE *séh₁mn̥ semen < tohum toxum тұқым туораах бурдук  
+се̄м sʹēm seemen@Uralic PIE √séh₁mn̥ semen < tohum toxum тұқым туораах бурдук  
 
 𓂸 𓏏 𓏲 𓏏 𓂺 𓏥 ϫ ⲣⲟϫ seed sart < djarod زَرِّيعَة zarrīʿa™ ܙܪܥܐ zarʿā™  
 

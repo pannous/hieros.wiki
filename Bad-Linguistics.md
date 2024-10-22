@@ -57,7 +57,7 @@ At least they connect αἰδέομαι aishame with ashamed ( but probably not 
 
 The vulgar reading αίσχος aíschos is even identical to the German 'aisch'.  
 
-ajá, ožỹs, αἴξ, ayc ‘goat’ cannot be reconstructed as PIE *h2eiǵ- … or *aiǵ-, a form that violates PIE phonology in two different ways:  
+ajá, ožỹs, αἴξ, ayc ‘goat’ cannot be reconstructed as PIE √h2eiǵ- … or *aiǵ-, a form that violates PIE phonology in two different ways:  
 1) it starts with a vowel and 2) it contains **a.  
 
 The complete absurdity  of  proposing  a  language  with just  one  vowel ('a' not included) is thankfully recognized by   eminent  Polish  linguist  Witold  Manczak.  
@@ -207,7 +207,7 @@ https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/b%C5%ABan%C4%85 res
 
 flow “not cognate with Latin fluō despite similarity”  
 
-[[7]] seven PIE *septḿ̥ and PS *s¹abˁ- “there is no way those two are related unless we completely revise the sequence of sound changes in both families”  
+[[7]] seven PIE √septḿ̥ and PS *s¹abˁ- “there is no way those two are related unless we completely revise the sequence of sound changes in both families”  
 
 "The discrepancy of root vocalism between Slavic and Baltic is problematic and requires two different Proto-Balto-Slavic reconstructions, with short -*e- and long -*ē-. Thus, no common form can be reconstructed. Latvian and Old Prussian have syncopated the suffixal -e-"  
 
@@ -218,7 +218,7 @@ https://en.wiktionary.org/wiki/%CE%B1%E1%BC%B0%CE%B3%CF%85%CF%80%CE%B9%CF%8C%CF%
 …  
 …  
 
-"irregular pattern PIE *k > Proto-Germanic *k"
+"irregular pattern PIE √k > Proto-Germanic *k"
 
 # Corruption
 Often the reconstruction of words is too conservative:

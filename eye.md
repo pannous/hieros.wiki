@@ -23,7 +23,7 @@
 
 𒆠𒆥	ki kiĝ₂	•kuck to seek; to look (after)	#še'û  
 
-[[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE *gʰel  
+[[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE √gʰel  
 [[𓁹]] *köŕ “eye” ⇔ [[circle]]  
 
 
@@ -51,7 +51,7 @@ D10: '𓂀',
 𒀝𒇻 	inspector, overseer  
 
 
-kuck PIE *kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक्ष्म (cākṣmá, “seer”  
+kuck PIE √kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक्ष्म (cākṣmá, “seer”  
 
 𒉌𒌓𒅆𒅀𒎌 NA₄.IGI.II.MEŠ eyestones  
 

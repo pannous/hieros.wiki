@@ -25,7 +25,7 @@ ball ≈ bowl (½ ball)
 𓎛 𓅓 𓄿 | ball | ξιⲙⲁ ≈ cana : cannon
 𓎛 𓌳 𓄿 𓆇 | ball | h₃erǵʰi ≈ [[egg]] [[𓆇]] ( ^^ gamma reading) :
 
-𓌨 𓂋 𓅱 | testicles | PIE *h₃erǵʰi- > ὄρχις órkhis որձիք orjikʿ
+𓌨 𓂋 𓅱 | testicles | PIE √h₃erǵʰi- > ὄρχις órkhis որձիք orjikʿ
 𓌨 𓂋 𓅱 | testicles |  •ker > #ẖrwj[[tum]] herdhe@Albanian (خوټه xwëṭa caid Hoden) 
 𓌨 𓂋 𓅱 | testicles |  •ker > κολεός koleós > ϭⲗⲟⲓ cōleus caill kell  √[[kur]]=Kugel (ball)
 𓌨 𓂋 𓅱 | testicles |  күкәй kükäy koqe coglione@cock Klunker <> Kugel [[circle]]

@@ -70,7 +70,7 @@ Scrit as Vorschrift (prescription,precept) in its widest senses:
 
 𓎡 𓄿 𓏏 𓀁 | plan | σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf” ☑  
 𓎡 𓄿 𓏏 𓀁 | plan, thought, device, plot | Karte, chart, card! ☑ ⇔ s'crit [[Kraft]] ?  
-𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta PIE *kʷeyt- “to notice” gedachte  
+𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta PIE √kʷeyt- “to notice” gedachte  
 
 parallel influenced form prescript ⇔ precept პრინციპი ṗrinciṗi ⇔ [[carpe]] ⇔ [[carve]]  
 

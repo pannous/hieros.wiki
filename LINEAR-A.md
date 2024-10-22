@@ -137,7 +137,7 @@ Many animal [[gender]] series are identical to [[Linear-B]] :
 The [dictionary](https://github.com/pannous/hieros/blob/master/dicts/Linear-A.tsv) gives very little to work with https://lineara.xyz/ but the entries on top are:  
 𐘇𐘬 		AⁿDU	andu andro 𐀪  
 𐘾 𐘂 		KA-PA	𐀏𐀡 ka-po καρπός karpós	"fruit" ⇔ 𐚰𐘾𐘁𐘰 KA-RO-PA₃  
-𐘻𐘯𐘃 		MI-NU-TE minute ≈ manu 𐘻 established as hand 𐀗 moⁿ PIE *mon-u- manu-  
+𐘻𐘯𐘃 		MI-NU-TE minute ≈ manu 𐘻 established as hand 𐀗 moⁿ PIE √mon-u- manu-  
 𐘂𐘳𐘗 		PA-TA-NE	potane ⇔ 𐀡𐀴𐀛𐀊 πότνια potinia 'mistress'  
 𐘇𐘳𐘚𐙕𐘮𐘱 AⁿTA HI-𐙕-WA anta hierwa ( 𐘚 𐀂 ἱερεύς ἱερός ἅγιος ὑγιός hágio hugió 𓎛 𓂓 𓄿 𓀁 𓏪 𓋾 )  
 

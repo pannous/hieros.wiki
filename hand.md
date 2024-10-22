@@ -34,7 +34,7 @@ Kante vs Carpe
 𒋗 ϫⲓϫ čič >  
 
 # Geste
-𒋗 his 𒄿𒅖𒊭𒊑𒅖 īssaris "hand" < PIE *ǵʰós-to- “hand” *ǵʰes   ⇔ እጅ ʾəǧ Tungi: гар gar  
+𒋗 his 𒄿𒅖𒊭𒊑𒅖 īssaris "hand" < PIE √ǵʰós-to- “hand” *ǵʰes   ⇔ እጅ ʾəǧ Tungi: гар gar  
 Somali: gacan Goschen *käci, from Proto-Finno-Ugric *käte. >  
 
 # Quant Quaddel
@@ -95,7 +95,7 @@ PUNCH [[5]] ㄆㄡ攵攴 𐍆𐍂𐌰𐌿𐌾𐌰 vs
 
 
 # Geste ⇔ Gast ⇔ ghost ?
-PIE *ǵʰós-to- “hand”  
+PIE √ǵʰós-to- “hand”  
 हस्त hasta from Proto-Indo-Iranian *ȷ́ʰástas Doublet of हस्त (hast), a tatsama.  
 
 # ǵʰós-to ⇔ •to-gos dast ?

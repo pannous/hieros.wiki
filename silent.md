@@ -5,7 +5,7 @@
 𓎼 𓂋 𓀁 | silence | 𒈨𒃻	me ĝar : make calm #qūluᵐ 𒈨 column cool
 
 𓎼 𓂋 𓀁 | silent | αθόρυβος athóryvos αθόρυβα ⲁⲑⲣⲱϥ “mouthless”  
-𓎼 𓂋 𓀁 | silent | PIE *h₁rem- > آرام ârâm  
+𓎼 𓂋 𓀁 | silent | PIE √h₁rem- > آرام ârâm  
 𓎼 𓂋 𓀁 | silent | चुप cup 𓂋:pa  
 
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
@@ -18,7 +18,7 @@
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ kheresh کھڕ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻𓂋 care ⇔ kerr (ku), guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd  
-𓊃 𓄡 𓏮 𓄔 | be deaf | •sağurdos > surdos surdus PIE *swer schwer𓄔hörig  
+𓊃 𓄡 𓏮 𓄔 | be deaf | •sağurdos > surdos surdus PIE √swer schwer𓄔hörig  
 𓊃 𓐍 𓄔    | be deaf | •sagir > sağır 𓋴 𓎼 𓂋 𓀁 [[ğ]]  
 
 Some letters (of the Egyptian syllabary / proto-alphabet) were so much run down through the ages that they turned from assumed complex sounds into consonants into vowels in their derived alphabets/abjads.  

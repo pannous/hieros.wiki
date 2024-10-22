@@ -17,7 +17,7 @@
 
 # [[seed]] semen
 
-𒅆𒌋𒌋 ši-man šiman "wheat" се̄м sʹēm seemen@Uralic PIE *séh₁mn̥ semen < tohum toxum тұқым туораах бурдук  
+𒅆𒌋𒌋 ši-man šiman "wheat" се̄м sʹēm seemen@Uralic PIE √séh₁mn̥ semen < tohum toxum тұқым туораах бурдук  
 
 𒍥 ZID seed, sweet flour ⇔  
 

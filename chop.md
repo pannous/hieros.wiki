@@ -2,8 +2,8 @@
 
 Semitic *katab- "to prick, cut, scratch, scrape", secondary: kitab  
 
-[[𓌪]] PIE *(s)kep- or *(s)kap- “to hew, cut, shovel” +++  
-[𓈕](𓈕)  chop ϣⲱⲡ კეპავს  kˀɛpˀ Balto-Slavic *kop- PIE *(s)kep- [[Kerb]]  
+[[𓌪]] PIE √(s)kep- or *(s)kap- “to hew, cut, shovel” +++  
+[𓈕](𓈕)  chop ϣⲱⲡ კეპავს  kˀɛpˀ Balto-Slavic *kop- PIE √(s)kep- [[Kerb]]  
 [[𓈔]]	 ingot of metal	𒄖𒁀𒊒 	gu-ba-ru (copper) bar <> chopper
 [[𒆬]] KU₃ 𒆬 𒈨𒀀 meᵗaᵃˡ [[Erz]] 𒍏+𒆬 = 𒍐  
 
@@ -28,7 +28,7 @@ Semitic *katab- "to prick, cut, scratch, scrape", secondary: kitab
 
 
 𓋴 𓂓 𓍁 𓈒 𓏥 | crops | skarp[s] 𓍁=p wegen phrui'=fruit  
-𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | carucate +++ PIE *(s)ker “to cut” scratch Scharte +++  
+𓋴 𓂓 𓏏 𓍁 𓈇 𓏥 | ploughland | carucate +++ PIE √(s)ker “to cut” scratch Scharte +++  
 𓋴 𓂓 𓄿 𓍁 𓂝 | cultivate, plough | scar -plough charrue “plough” +++ (𓍁=prui:fruit)  
 
 

@@ -40,7 +40,7 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 𓍿 𓅓 𓋴 𓏞 ⋍ crimson ≈ 𒄭𒈨𒁕 	he-me-da hemeda purple 	
 
 # SIʳ < ᶜhorn ≈ chrome
-𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ saʳ sor “red” PIE *ser- *sar- “red, pink”
+𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ saʳ sor “red” PIE √ser- *sar- “red, pink”
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor 𒋢 червенина červenina
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor|su crimson red brown <> 𒍽 𒄊	ʳhuš 𒀤 	#ruššû "red" 
 𒋢𒅥	suʳgu₇ *sark- سرخ sorx “red”  sarks “red, pink”
@@ -58,7 +58,7 @@ Kinaḫḫu "red-purple" see [[phoenix]]
 𓂧 𓈙 𓂋 𓏏 𓈉 | the Red Land, desert| [[dash]]-[[red]] ⋍ desert ⇔ [[𓅟]] 𓏏 𓈉  
 𓂧 𓈙 𓂋 𓏏 𓈉 | DAŠRA > 𒁱 DARA4  
 
-𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE *dʰerg- “darken” đỏ  
+𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE √dʰerg- “darken” đỏ  
 𒁱 DARA4 | red | δary червен červen qırmızı [crimson](red)  
 𒁱 DARA4 | red | ερυθρό erythró  
 𒁱 DARA4 | red | red [[reverse]] රතු ratu  

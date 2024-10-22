@@ -103,7 +103,7 @@ guerre < courir •𓐍𓂻 < [[circle]]
 𒂡  ḫir ⇔ 𒆟 harness < Heer herr “army” ⇔ guerre ƒ  
 𒂡  šir₃ : 𒆟 Geschirr giscirri “trimmed” skeran “to shear” *(s)ker- “to cut” ƒ/2  
 𒆟  gir₁₁ girth ⇔ Gurt girder girdle cord  *gʰerdʰ- “to encircle“  
-𒆟  gir₁₁ | yoke | ярмо́ jarmó ꙗрьмъ jarĭmŭ ⇔ 𒂡 ḫir PIE *h₂er- “to join”  
+𒆟  gir₁₁ | yoke | ярмо́ jarmó ꙗрьмъ jarĭmŭ ⇔ 𒂡 ḫir PIE √h₂er- “to join”  
 
 𒀀𒈾𒃼 a-na-qar ana'guer "tear down" (cities to the ground)  
 

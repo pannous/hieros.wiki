@@ -2,7 +2,7 @@
 -[[𓏝]]  
 -[[𓌙]] tion -tang -𓏏𓅱𓍱  
 -[[𓍼]]  
--ition PIE *-tyon -ity -ety ty -tiō (“verbal abstract noun suffix”) PIE *-tis see [[ty]][[on]]  
+-ition PIE √-tyon -ity -ety ty -tiō (“verbal abstract noun suffix”) PIE √-tis see [[ty]][[on]]  
 -ութիւն -utʿiwn -ություն -utʰjun  
 -et[[ism]] -etion -ition  
 -ton -[[tum]] -[[dom]]  

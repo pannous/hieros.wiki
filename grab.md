@@ -38,7 +38,7 @@ grab ⇔ Kraft
 [[𒃮]] •Schafsgabe? <?> 𓃀 𓃀 𓏏 𓆰 𓏥 | herb (inula gravedens) |  
 
 # graph ⇔ [[scrape]]
-[[Kerb]] ⇔ [[scrape]] PIE *gerbʰ- “[[scratch]]” [[scrit]] [[script]] √*(s)ker “to [[cut]]”  
+[[Kerb]] ⇔ [[scrape]] PIE √gerbʰ- “[[scratch]]” [[scrit]] [[script]] √*(s)ker “to [[cut]]”  
 crab 🦀 ⇔ [[grab]]  
 
 Gerber = Scratcher ? tanner girder  garbiar curtidor kožar ⇔ בורסקאי bursekai Färber βυρσοδέψης bursodépsēs  

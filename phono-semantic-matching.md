@@ -106,7 +106,7 @@ https://i.imgur.com/myAP5W8.png
 
 
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | … 𓃀 𓏏 𓊗 √pod path Fahrt part time [[SAMBET]] !  
-𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •sanibus Latin sānābilis PIE *swā-n  
+𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | •sanibus Latin sānābilis PIE √swā-n  
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | synpathio ⇔ sympathy  
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | salvatio 𓈖 N⇨L  
 𓋴 𓈖 𓃀 𓏏 𓊗 𓏮 | farewell | ⇔ Sinbad! sanib…time sayn bad zoit? / sayn betzoit? ⇔ better? / sayn bye bye  

@@ -60,7 +60,7 @@ penis ?
 បណ្ដាញ bɑndaañ net  
 
 
-𒋆𒋢 	rik-su rigging PIE *reyg- “to bind”  
+𒋆𒋢 	rik-su rigging PIE √reyg- “to bind”  
 𒋆𒋢 	binding, bond, knot  
 
 𒋆𒌅 rik-tu √rect <<<<  
