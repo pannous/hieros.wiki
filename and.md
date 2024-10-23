@@ -23,7 +23,7 @@ END! used at the end of a list to indicate the last item
 𒅇 •ak •auch 𐌰𐌿𐌺 •Eck  
 𒅆 IGI  
 𒌋 •ECK [[𒌋]] ≈ [[𐎓]]	ʿ  	ʕ 	𐤏 	ܥ 	ע 	ع  
-
+च ca: que and
 
 Ⰻ   I   I   И   /i/, /j/    I/ižei  I/izhey     and     Possibly shape of a fish[35]  
 

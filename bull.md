@@ -91,3 +91,5 @@ Complete reduction in alphabets
 𒀫 būru µbar AMAR [[𓃚]] [[𓃔]] [[𓃘]] [[𓃗]] Χίμαιρα [[𓃶]] > heir  
 
 𐀄 amar 𐀕 ≈ 𓌹 𓂋 ≈ 𒀫 ≈ 𓌻 𓂋 𓂺 𓃓 Amar būru "fighting bull"
+
+वृषभैः (vṛṣabhaiḥ): with bulls (a metaphor for allies)

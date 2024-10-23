@@ -238,3 +238,4 @@ good vs mean
 𒃻𒋗	niĝ₂šu	šášu niĝšu (sic)	goods	šášu Sachen (cheiro)		#būšu 	goods  
 𒃻𒋗𒅅	niĝ₂šu-ĝal₂	šášuĝal niĝšuĝal (sic)	goods 	šášu Sachen (cheiro)			goods  
 
+धर्मः (dharmaḥ): virtue अधमः (adhamaḥ): vile/wretched

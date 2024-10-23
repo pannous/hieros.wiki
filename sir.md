@@ -6,6 +6,7 @@
 
 [[𓇓]] shar
 
+
 𓊃 𓇋 𓀀 Sir [[man]]  ⇔ senior зæронд zærond [[old]] [[gero]]nt  
 
 𓊃 𓇋 𓀀 #zikarum 𒀴 ÈR ᵛÌR [[vir]] #wardum "man" #NÍTA 
@@ -116,3 +117,7 @@
 𒌑𒊬𒁁𒌑 exalt
 
 𓅂 tywʳ ≈ 𓅷 ṯꜣʸʷʳ in 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 #ṯꜣʸʷ (male/man!?) <> [[sir]]
+
+𓊃 𓅨 𓂋 𓀁 | drink | #zwr ≈ sir 𓀁 je/yo :
+𓋴 𓅨 𓂋 𓇋 𓀁 | drink | #svrj
+

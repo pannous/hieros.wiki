@@ -1,7 +1,7 @@
 # QUE
 
 1. [[genitive]] / possessive / reflexive pronoun marker 𔕰 𒆤 kwi/kwa qui/qua 
-2. [[𐀤]] qe, καί kaí, [[und]] auch, aussie, [[and]]  
+2. [[𐀤]] qe, च ca que καί kaí, [[und]] auch, aussie, [[and]]  
 3. And [[I]] ak [[ego]] 
 4. Question qui que qua? 𒆠 𒂊
 

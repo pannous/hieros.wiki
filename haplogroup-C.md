@@ -12,7 +12,7 @@ What this image does not show is the connection between indigenous Americans and
 
 https://duckduckgo.com/?q=haplogroup+C&t=fpas&ia=images&iax=images  
 
-Anatolian and Early European Farmers [[EEF]]  
+Anatolian and Early European Farmers [[EEF]] see [[G2]] 
 
 Genome lives on, parental lineages died out:  
 The individual analyzed belongs to haplogroup C1a2 of the Y chromosome, which has been found in some of the early WHG's. It has also been observed that this individual belongs to the mitocondrial haplogroup K2b. Both paternal and maternal lineages are rare in the current Eurasian populations.  

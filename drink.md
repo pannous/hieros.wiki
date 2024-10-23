@@ -4,6 +4,10 @@
 
 𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb ⇔ λmb ) ☑ 𒆗𒆗𒌅 lap-tu [[doubling]]  
 
+𓀁 | drink | içmək 𓀁 𓀀 ich/mich <>
+𓀁 | drink | içmək 𓂝 𓅓 𓀁 ⲱⲙⲕ ōmk (swallow)  
+𓋴 𓅨 𓂋 𓇋 𓈗 𓀁 | swallow, drink | 𓅨 <> [[sir]]
+
 𓊃𓅨𓂋𓏊 ажəра  ɑ-ʐərɑ (ver)zehren  
 𓋴𓅨𓂋𓇋𓈗𓀁 | drink | شَرَاب šarāb… 𓋴𓂋𓅓  
 𓋴𓅨𓂋 | drink | säufer(n)   

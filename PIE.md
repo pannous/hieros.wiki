@@ -30,14 +30,14 @@ A Adam @ Africa (west)
 B Bimbo/Pygmy  
 C Kazakh Turk, Inuit, Oceania, Americas  (C4: Aborigines) Aurignacian (with N, R + M, U) ⇨ Q  
 [D](https://en.wikipedia.org/wiki/Haplogroup_D-M174) Tibet, Burma [µD](https://en.wikipedia.org/wiki/Haplogroup_D_(mtDNA)) old Andaman&Japan! Ainu C1a1,C2,D & Jomon N9b 90% replaced by O ⋍300BC  
-[E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) Ethiopian Africa E1b1b Natufians! E3b Elba+Greek+Lybia E1b1b1b 2ⁿᵈ wave EU  
+[E](https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml) Ethiopian Africa E1b1b Natufians! E3b Elba+Greek+Lybia E1b1b1b Eneolithic 2ⁿᵈ wave EU  
 [F](https://en.wikipedia.org/wiki/Haplogroup_F-M89) Father Fakirs Pakistan Oman & Isles Proto-Aurignacian (Gravettian BT, CT, F, C1a2) F>GHIJK>MNOPQRSLT  vs µF  
-[G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Georgian Gründer, Mesolithic & Megalithic Europe [[EEF]]!  
+[G](https://eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml) Gobekli & Georgian Gründer, Mesolithic & Megalithic Europe [[EEF]]! Goats?  
 [H](https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml) historic Eurasia, Harappan (Dravidian) mtDNA  < N  HV Danube+Mesopotamia (Sicily,Jordan)  
 [I](https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml) Indiginous EU e.g. Magdalenian 17-12k BC (IJK) & [[EEF]]!  
-J Jews [J1](https://en.wikipedia.org/wiki/Haplogroup_J-M267) Semitic [J2](https://en.wikipedia.org/wiki/Haplogroup_J-M172) ᴶGeorgian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) ᴶIonian ᴶEurasian ᴶGründer Elba⇨Harappa J2b [Iran](https://public.tableau.com/profile/vagheesh)  
+J Jews [J1](https://en.wikipedia.org/wiki/Haplogroup_J-M267) Semitic [J2](https://en.wikipedia.org/wiki/Haplogroup_J-M172) ᴶIran ᴶGeorgian [J2a](https://eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml) ᴶIonian ᴶEurasian ᴶGründer Elba⇨Harappa J2b [Iran](https://public.tableau.com/profile/vagheesh)  
 K Costal Kashmir ⇨ Oceania C  
-[L](https://wikiwandv2-19431.kxcdn.com/_next/image?url=https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Distribution_Haplogroup_L_Y-DNA.svg/640px-Distribution_Haplogroup_L_Y-DNA.svg.png&w=640&q=50) Lost Elamites 25k BP Harappan Maykop (with J2a) Balochistan 28% L mtDNA Eve @ Africa "Lybia" 
+[L](https://wikiwandv2-19431.kxcdn.com/_next/image?url=https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Distribution_Haplogroup_L_Y-DNA.svg/640px-Distribution_Haplogroup_L_Y-DNA.svg.png&w=640&q=50) Lost Elamite 25k BP Harappan Maykop (with J2a) Balochistan 28% L mtDNA Eve @ Africa "Libya" Elephantine  
 [M](https://en.wikipedia.org/wiki/Haplogroup_M-P256) Malay @ New Guinea only | maternal mitochondrial mtDNA @ India  
 [N](https://en.wikipedia.org/wiki/Haplogroup_N-M231) Nordic Sibiria | mtDNA @ Eurasia  
 [O](https://en.wikipedia.org/wiki/Haplogroup_O-M175) Oceania & Ost-Asien (Han…)  

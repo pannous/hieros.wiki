@@ -43,3 +43,7 @@ Seine Hoheit "you" sen @ Turk 𒍣𒄿𒅅 zi-i-ik, “you”
 ⇔  
 𒊺𒌅 	še-tu  •h₁s-tó ἐτός  
 𒊺𒌅 	to be, c'est, Ihr seid , Du seist, exist …  
+
+स्युः (syuḥ): would be/become
+स्यात् (syāt): may be
+विद्यते (vidyate): exists

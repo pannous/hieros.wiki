@@ -42,6 +42,8 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 𓊪𓅱/𓏏𓅱 wan, tan  
 𓅱 ayin [[one]]  
 
+𓏏𓈖 तानि tāni those <> ᵈjene
+
 -p plural Delokutiv [[who]] 𓊪𓍢 in Elamite  
 sunki-p (sie, die) Könige  
 

@@ -31,19 +31,21 @@ Hammurabi ("šumma awīlum awīlam", if a man another man…)
 
 𒌉𒀀𒉿𒅆 awīlim / awīlum class 𒌉 -dom kingdom  
 
-𒀀𒉿𒇻𒌅 	a-wi-lu-tu 	•viratuᵐ humanity (Lamm<ram)  •viramtion ⇔ virality  
+𒀀𒉿𒇻𒌅 	a-wi-lu-tu 	•viratuᵐ humanity (Lamm < ram)  •viramtion ⇔ virality  
 
 𒀀𒉿𒅋𒌓 a-wi-il-tam awīltam woman!  
 
 In Hammurabi members of the Awilum class see much lenience  
 
 [[men]] = [[vir]] ⇔ warrior  
-𓏠 𓈖 𓆑 𓂋 𓏏 𓇛 | band (for arm or ankle) |  
 𓏠 𓈖 𓆑 𓄿 𓏏 𓀀 𓏥 | trained soldiers, assult troops, infantry, soldiers |  
 𓏠 𓈖 𓆑 𓄿 𓏏 𓀎 𓏪 | trained soldiers, assult troops, infantry, soldiery |  
 𓏠 𓈖 𓆑 𓇋 𓇋 𓏏 𓀘 𓏪 | trained soldiers, assult troops, infantry, soldiers |  
 𓏠 𓈖 𓆑 𓇋 𓏏 𓇋 𓀎 𓏪 | trained soldiers, assult troops, infantry, soldiers |  
 𓏠 𓈖 𓆑 𓏏 𓀀 𓏪 | trained soldiers, assault troops, infantry, soldiery |  
 𓏠 𓈖 𓆑 𓏏 𓀙 𓏪 | minsnthier➙(m)infntrie t  
+𓏠 𓈖 𓆑 𓂋 𓏏 𓇛 | band (for arm or ankle) |  
 
 ¬lirum = delirium  dē- “out of” + līra “track, rut” 𒆜 ☑  
+
+𓇋 𓀁 | O!, say, utterance | ey! <> wer "call" vir

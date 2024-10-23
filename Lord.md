@@ -1,3 +1,5 @@
+𓎟 𓋞 𓋟 नृपते nṛpate O king
+
 # vizier
 𓁹
 𓌵𓁹

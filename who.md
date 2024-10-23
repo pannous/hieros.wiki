@@ -25,6 +25,7 @@ who <> 𓅮 𓅯 of what [[article]]
 tan*  
 the  
 
+𓇋 𓏲 यानि yāni: which who jene
 
 
 # who wie one
