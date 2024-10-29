@@ -5,6 +5,8 @@ The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ �
 𓇯𓏏 air.de Erde =
 󴃙 earth 
 
+󴃙 urbis & orbis < 𓊖 𓏏 󴃙 𓊪 𓏏 𓎛 Ort-pitah "Lower Sky"
+
 𒅁	#uraš #erşetu "earth" 𓊚  
 
 𒌷 URUˢ [[earth]] 𒌷𒃲 𒀕 𒀍 earth, land; underworld; grave

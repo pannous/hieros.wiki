@@ -2,6 +2,8 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 
 𓊌 ⇔ 𓊨 𓊍 stair дур dur “stone”  
 
+𓆓 𓏏 𓇾 𓇳 𓏭 steady dura
+
 𓊽 𓏏 [[dura]]tion
 
 𒋤 su₃ /suř/ < دور dur दूर dūr дур dur [[dura]] дард "distant, durable"

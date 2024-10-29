@@ -1,11 +1,26 @@
-# gate <> Kette 𓐍 𓏏	𓋩 𓋝 / 𓍘 𓏏 𓏤 𓎬 <> 𓋩 𓏤 𓃒 𓏥 cattle
-
-gate < guard < [[court]]
+[[𓊀]] [[𓉐]] [[口]] [[𓉪]] [[𓉫]] [[𓈋]]  
 
 𒆍 ká 𒅗 KA 口 kǒu "ᵏhole" кав kav "opening gate"
 
-𒆍 ká spelled 𒅗𒀀 ka-a кав kav каву kawu капи́я kapíja kapu қақпа qaqpa 門 かど kado
-𒆍 káᵗ 𒆠𒆭  ki-ku₄ gate [[口]] [[𓉪]] [[𓉫]] [[𓊀]] [[guard]]  
+𓂋 𓅱 𓏏 𓊀 | gate | "route" врата́ vratá vartai vārti πrwt <> [[port]] 
+
+𓋴 𓇼 𓃀 𓉐 𓇽 •seven gates of the duat 
+𓋴 𓇼 𓃀 𓉐 •sopon ≈ জপনা zopona <> brána
+𓋴 𓇼 𓃀 𓉐 閘／闸 zaap6 "gate"
+𓋴 𓇼 𓃀 𓉐 хапха ˢhapha
+𓋴 𓇼 𓃀 𓉐 gap™ капи́я капка kapka қақпа qaqpa gerbang кав kav™ "gate" <> Kluft კარიბჭე ḳaribč̣e
+𓋴 𓇼 𓃀 𓉐 sabar <> 扉 とびら tobira
+𓋴 𓇼 𓃀 𓉐 sabar > שַׁעַר shá'ar Scharnier <> дарбаза دَرْوازِه darvâze [[door]] 𓇽 Tor θύρα thýra
+𓋴 𓇼 𓃀 𓉐 sebar <> [[separate]]
+
+[[𓊀]] дарбаза darbaza դարպաս darpas door-pass "gate"
+
+… 𓃀 𓉐  port portal по́рта pórta бра́ма bráma варо́ты brána πύλη
+
+gate ဂိတ် গেট geṭ < guard < [[court]]
+
+𒆍 ká spelled 𒅗𒀀 ka-bu кав kav каву kawu капи́я kapíja kapu қақпа qaqpa 門 かど kado
+𒆍 káᵗ 𒆠𒆭  ki-ku₄ қақпа qaqpa gate [[口]] [[𓉪]] [[𓉫]] [[𓊀]] [[guard]]  
 𒆍 káᵗ Kate kot cot cottage хата xata > hut casa > house 𒂍 É hall 
 𒆍 kan4 𒅗𒀭𒉡 ka-an-nu kānu ≈ 𒁀𒀀𒁍 ba-a-bu bābu @ Babylon
 𒆍 ≈ 𒅗𒀭𒉡 ka-ding® gating grind
@@ -82,3 +97,15 @@ French: portail (fr) m, porte (fr) f
 문(門) (ko) (mun
 
  ჭიშკარი (č̣išḳari)
+
+
+# gate <> Kette 𓐍 𓏏	𓋩 𓋝 / 𓍘 𓏏 𓏤 𓎬 <> 𓋩 𓏤 𓃒 𓏥 cattle
+𓂋 𓅱 𓏏 𓊀 | gate | "route" врата́ vratá vartai vārti πrwt <> [[port]] 
+𓂋 𓅱 𓏏 𓊀 | gate | [[door]] [[reverse]]
+𓂋 𓅱 𓏏 𓊀 | gate | врата́ vratá vartai vārti πrwt <> [[port]] 
+𓂋 𓅱 𓏏 𓊀 | gate | θrwt <> darvoza [[door]]
+𓂋 𓅱 𓏏 𓊀 | gate | route <> [[court]] 𓐍 𓏏 𓅓 𓉐 | fort 
+𓂋 𓅱 𓏏 𓊀 | gate | rastéllu @ Gallurese Friulian: ristiel Sardinia/Corsican (Rhaeto-)Romance
+𓂋 𓅱 𓏏 𓊀 | gate | rooj@Hmong ⬦ Raute
+𓂋 𓏲 𓏏 𓏮 | (dual) two gates | routes
+𓂝 𓂋 𓂋 𓇋 𓇋 𓏏 𓉐 | gate | 𓂞 doorito (dual) •darvyts darvoza

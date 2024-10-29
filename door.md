@@ -1,10 +1,12 @@
-[[𓉿]] door < Tür < 𐎘𐎙𐎗 ṯġr > שַׁעַר shá'ar @ shack
+[[𓉿]] door < Tür < 𐎘𐎙𐎗 ṯġr > שַׁעַר shá'ar Scharnier @ shack
 [[𓉻]] dart, dort, door! dolmen 大門 대문 daemun だいもん daimon
 [[𓉐]] portor partier parterre [[𓇾]] Pforte воро́та voróta 
 [[𓊀]] door = [[gate]]  guarder Getür Tor 𐎘𐎙𐎗 ṯġr שַׁעַר shá'ar (Scharnier)
+[[𓊀]] дарбаза darbaza դարպաս darpas door-pass "gate"
 [[𓈋]] door = [[gate]] द्वार dvār در dar দরজা dorja  դարպաս darpas دَروازٕ derweze 
 [[𓈋]] door ≈ track ? dual Tal
 [[𓈋]] דירה dirá דיור diyúr "dwelling"
+[[𓇽]] •doort [[duat]] 𓋴 𓇼 𓃀 𓉐 𓇽 seven gates of the Duat 
 [[𓈎]] 𓄿 𓂋 𓏏 | door-bolt | √Tür!arret 𓈎 TAR ⋍ QAR 𓏘 guard 
 [[𒂍]] ᴴÉ ⋍ [[𒂊]] Eˡ hall hole < 口 Kuhle  
 [[𒂍]] ᴴÉᵏ 𒅅 ᴴIG arc [[𓉿]] 

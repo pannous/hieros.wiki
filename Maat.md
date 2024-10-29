@@ -99,7 +99,7 @@ mǎ ma 吗
 𓃀 𓅱 𓌴 𓐙 | truth | prowda@Silesian ⇔ proof!?  
 𓃀 𓅱 𓌴 𓐙 | truth | empreṃ@Tocharian !  
 
-
+𓄣 𓏤 𓌨 𓂋 𓁧 𓏏 “heart katar ma'at” … bearing truth ( rhyme )
 
 
 [W](mw)ahrheit 𓅓[[𓌷]]𓂝𓏏𓆄𓏛𓏥 truly truthfully true  

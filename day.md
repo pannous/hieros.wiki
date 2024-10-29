@@ -23,6 +23,8 @@ DAYNᵒˢ *deynos "day"
 
 𓏏 𓋁 𓏮 | sunrise | dawn day طوغمه doğma طوغ doğ- “to be born” + مه -ma 𒌉 DUMU ≈ doğmak Tag  
 
+𓆓 𓏏 𓇾 𓇳 𓏭 steady dura "quotidien, every day"
+
 दिहाड़ा di[hāṛā](hour) houra < 𓋴𓅱𓇳𓏥 sahra օր ɔɾ 𓇳 ray ruz  
 
 𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day  

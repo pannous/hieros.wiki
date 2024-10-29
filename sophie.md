@@ -162,3 +162,5 @@ Eusebius see Manetho from Sebennytos [[Pharaoh]] list
 
 𓋴 𓆎 𓅓 𓁸 𓏛 | be / become grey-haired | sgraymba > شابَ shāba
 𓋴 𓆎 𓅓 𓁸 | wise | ^^ scambi > شابَ shāba ≈ sophie 𓋴 𓃀 𓇼 𓏤   gnom skom gnost 
+
+𓇼 𓏏 𓀢 | praise | שֶׁבַח sabat 

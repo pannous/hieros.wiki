@@ -1,6 +1,6 @@
-[[se]][[part]] separate [[causative]] of [[part]] s'par > ⲉⲃⲟⲗ 	 separate, part  
+[[se]][[part]] separate [[causative]] of [[part]] s'par > ⲉⲃⲟⲗ Spalt   
 
-[[𓉐]] ⲉⲃⲟⲗ  
+[[𓉐]] ⲉⲃⲟⲗ  𓋴 𓇼 𓃀 𓉐 s'part [[port]] שַׁעַר shá'ar "gate"
 [[𓈈]] sparte 𓋴 𓊪 𓏏 𓈈 satrap vs 𓈈 𒉆 νομός nome name omen 𓊁  
 [[𓐛]] sparte > [[side]] ?  
 [[𓐣]]  sparte > 𓆓 𓂝 𓏏 𓐣 > 𓆓arte   𓐣 𓂝 𓏛 | be parted |  
@@ -8,11 +8,12 @@
 [[𓈔]] σκέπαρνον sképarnon [[𓍇]]  
 [[𓇮]] sep… 𓋴 𓊪 𓇮 սեպ sep သပ် sap spie “wedge, spike” < separate  
 [[𓄏]] [[𓄋]] 𓈎 𓋴 𓌟  𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  
-[[𓍉]] 𓊪 𓏏 𓄹 𓏥 separate specialities  
+[[𓍉]] 𓊪 𓏏 𓄹 𓏥 separate specialities 𓋴 𓍿 𓊪 𓏏 𓍉 𓄗 𓄯 𓏥  
 
 𓈙 𓂝 𓏏 𓈎 𓍜 spatula spatha σπάθη spáthē “any broad blade” espatlla espiñela skina shin espalda “back”
 
-𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated  
+𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated unison π… insimul unisamban 𐍃𐌰𐌼𐌰𐌽𐌰 uni-tuhuupe
+𓈖 𓊃 𓊪 𓊗 | together, at once | na•sypol <> супо́льна supólʹna <> сообща́ soobščá
 
 [[𒆪]] •ÇVR™ [[sword]] sværd < spada sputa < spatha < σπάθη spáthē *sph₂dʰh₁éh₂ ⇔ [[separate]]  
 [[𒁓]] bur [[𒁔]] bur₂ [[part]] #pašāru #šuparruru separate "spread"  

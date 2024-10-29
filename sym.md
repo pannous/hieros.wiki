@@ -27,3 +27,5 @@
 [[𒁴]] DIM 𒁴𒈬 tim-mu Turm = post, pillar, pole, deam ⇔ sym  
 
 𒋆𒁺 	sim-du 	(yoke-)team, bandage, belt, binding  
+
+Malay: bersama, sama-sama "together"

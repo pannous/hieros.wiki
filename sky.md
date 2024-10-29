@@ -3,6 +3,8 @@
 
 𓏏 𓊪 𓇯 𓀭  [[permuted]]/[[reverse]] 𒋫𒀊𒉺𒀸𒊭		ta-ab-pa-aš-ša /tappassa/ heaven, sky  
 
+󴃙 urbis & orbis < 𓊖 𓏏 󴃙 𓊪 𓏏 𓎛 Ort-pitah "Lower Sky"
+
 𓎡 𓎡 𓇰 ki-ik "sky" 𓇯 @ Elamite ⇔ 𒆪𒊌 ku-uk "roof circ ciel 𓁹 𓁺 𓁻 𓁼 𒅆  
 
 𓈎 𓃀 𓎛 𓅂 | sky | "Kuppe" [[cover]] ⇔ cephal [[Kopf]] 𓈎 𓃀 𓏁 qub… / Kipp…  

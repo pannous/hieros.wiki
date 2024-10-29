@@ -120,3 +120,5 @@ Balkan Black baltic white : northern ambivalence between endless white nights an
 𓌈 𓏏 𓋳 | white linen |  
 𓌉 𓏏 𓋑 | the White Crown | White Crown ®  
 𓌉 𓏏 𓋳 | white linen | white Tuch  
+
+𓇼 𓍯 𓄿 𓅱 𓇳 𓏮 | tomorrow, the morrow | צַפְרָא ṣap̄ərā ܨܲܦܪܵܐ ṣaprā أَصْفَر ʔaṣfar “yellow” white

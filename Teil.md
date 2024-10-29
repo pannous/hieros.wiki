@@ -63,9 +63,12 @@ Gothic
 𐌳𐌰𐌹𐌻𐌰	daιla	daιla	Teil…	participation,community,partnership  
 𐌳𐌰𐌹𐌻𐍃	daιls	daιls	Teils…	part,portion,share  
 
- [[𓄭]] Spare-Taille > אלעא < ضلع ḍelʕ 𓄭𓏏 'Teil'  
+[[separate]] [[𓄭]] Spare-Taille > אלעא < ضلع ḍelʕ 𓄭𓏏 'Teil'  
 
  𐎚𐎍𐎎 tlm תֶּלֶם télem Teilmer furrow ⇔ tell 𓏏  
 
 𒅅𒋾𒅋  iq-ti-il geteilt "destroyed (life)"  
 
+
+𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated unison π… insimul unisamban 𐍃𐌰𐌼𐌰𐌽𐌰 uni-tuhuupe
+𓈖 𓊃 𓊪 𓊗 | together, at once | na•sypol <> супо́льна supólʹna <> сообща́ soobščá
