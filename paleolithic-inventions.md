@@ -153,10 +153,13 @@ round houses have a diameter between three and six meters, and they contain a ce
 
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e7/%C5%9Eanl%C4%B1urfa_M%C3%BCzesi_bar%C4%B1nak.jpg)  
 
-40ka? old **aboriginal** techniques used before european settlers arrived:  
+40ka? old Australian **aboriginal** techniques used before european settlers arrived:  
 [aboriginal inventions](https://www.australiangeographic.com.au/topics/history-culture/2015/03/aboriginal-australian-inventions/) :  
+It is proven that the dingo was introduced around 4000 years ago so it's possible that other technologies are late arrivals:
+Round stone buildings 1-2 m high "Bora rings, Gunyahs"  
 The boomerang  
 Weirs and fish traps  
+fire Flint and fire drill
 "Firestick farming" controlled burning  
 Water bag 'fridge'  
 nets, clothing, baskets  
