@@ -3,7 +3,7 @@
 The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ 𓊚  
 𓇯 air  
 𓇯𓏏 air.de Erde =
-󴃙 earth 
+󴃙 earth vs 𓈋
 
 󴃙 urbis & orbis < 𓊖 𓏏 󴃙 𓊪 𓏏 𓎛 Ort-pitah "Lower Sky"
 

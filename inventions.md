@@ -131,7 +131,9 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 9700 BC Khiam worship of the Woman and the Bull  
 * ? ka: Sultanian replaced Khiam microliths by **bifacial core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze). 
 * 9500 BC: ventilated raised **granary** 𓊘 Jordan Dhra' & Karahan Tepe (AB) 
-* 9000 BC: Polished **basalt axe** & [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) proto writing? [lentil](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Lentil) domestication  
+* 9000 BC: Polished **basalt axe** 
+* 9000 BC: [proto writing](https://private-user-images.githubusercontent.com/516118/381961109-e4f5a6b2-4a96-42ac-850c-e8b16ffea9e2.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzAzODExMjksIm5iZiI6MTczMDM4MDgyOSwicGF0aCI6Ii81MTYxMTgvMzgxOTYxMTA5LWU0ZjVhNmIyLTRhOTYtNDJhYy04NTBjLWU4YjE2ZmZlYTllMi5qcGVnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTAzMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDEwMzFUMTMyMDI5WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MWEyMzEwMDAxZTk4ZTZmNzMyNzU5ZjBiYjM2YWE5N2EwZjU5NGQzNjE5MDY5ZDYyYzVhOTc0YzcwZjdkMjhiOSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.pCY4dT6Ka0on1xyA8aCOF3-4xG_np4SAf3i_C8_6gGo) 'Abr3 / [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) 
+* 9000 BC: [lentil](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Lentil) domestication  
 * 9000 BC: wooden poled huts / **tepee** and [[boat]]s in Europe before settlers! Howick, Star Carr  
 * 9000 BC: [White ware](https://en.wikipedia.org/wiki/White_Ware) burned lime **containers**  
 * 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
