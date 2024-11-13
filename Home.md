@@ -291,4 +291,3 @@ Suggested reading: [Grammar](Grammar), [Pronouns](Pronouns) and [Numbers](Number
 
 ![image](https://user-images.githubusercontent.com/516118/36503030-10d18802-174c-11e8-96db-219ebc69ab35.png)  
 
-𒂍𒉣  agrun  "cella; bedroom; a ritual building;" #agarunnu @ ground  #kummu ≈ Kammer ;  šutukku  
