@@ -8,3 +8,5 @@ Astrophysicist in New York and her mama.
 https://pannous.com/files/alien_intelligence_signal_pi_base_two.wav
 
 外星语中 的 “我爱你” 
+
+十	⻋	shíchē cars:ten
