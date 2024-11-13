@@ -9,4 +9,8 @@ https://pannous.com/files/alien_intelligence_signal_pi_base_two.wav
 
 外星语中 的 “我爱你” 
 
-十	⻋	shíchē cars:ten
+十⻋ shíchē cars:ten
+
+
+
+王家明 ? 王佳明 ? 王贾明 ? 王洁明 ? 王驾明 ?
