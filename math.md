@@ -1,4 +1,4 @@
-# math [[Maat]] Ma'at 𓁦 Wahrheit  
+# math [[Maat]] Ma'at 𓁦 Wahrheit
 
 𐙁 MA 𓐒 𓋬  
 

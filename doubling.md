@@ -85,7 +85,7 @@ See also combining double letters => ___?   𓄿 𓆑 a'F => Fa/Fä/Fe  𓄿 �
 
 𒈝𒋛𒊒 	ḫum'si-ru •kumā' 𓂝 𓅓 𓂝 𓅓 𓏲 𓄛 𓏤 | shrew | ⇔ Hamster Tier ⇔ 鼠 tshr  щур ščur  
 
-# Luwian orthography  
+# Luwian orthography
 
 https://en.wikipedia.org/wiki/Luwian_language#Cuneiform_Luwian  
 
@@ -117,7 +117,7 @@ i-i-ti wāte waten "walk"
 𓉔 𓃀 𓉔 𓃀 𓍁 | knead | 𒋃 silaĝ < دَلَكَ dalaka @ duo-leg  
 
 
-# dual r  
+# dual r
 doubling has special orthographic provenance:  
 
 𓏏𓏏 Teti ≈ Tyréis  
@@ -171,3 +171,6 @@ using full [[𓂋]] χοῖροn ⋍ corn
 Gemini   ♊  𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.gal²(min) "Great Twins" 🐓  
 
 मुर्ग़ा murġāˡ  
+
+𓈇 literally doubling:
+𓋴 𓇋 𓈖 𓐎 𓈇 | clay | صَلْصَال ṣalṣāl > seal, salt!

@@ -384,3 +384,4 @@ Although more than one hundred mes appear to be mentioned in the latter myth, an
     Mesi (a musical instrument)
     Ala (a musical instrument)
 
+μανθάνω manthánō 'learn'

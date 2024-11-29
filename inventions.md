@@ -117,6 +117,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 13 ka: dentistry in italy (bitumen fillings) ⇨ 7000 BC in Baluchistan drill  
 * 12 ka: Ein Gev tools for spinning **thread**  
+* 12 ka: **whorl** for flax spinning (perforated pebbles) => wheel 4000 BC
 * 12 ka: **chert** arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)? usage as **awls** **drills** knives  
 * 12-11 ka: **Agriculture** in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) [Karaca](https://en.wikipedia.org/wiki/Karaca_Da%C4%9F)  
 * 12–11 ka: **Domestication** of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
