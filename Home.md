@@ -57,9 +57,7 @@ Only recently has the Caucasian [Maykop culture](https://en.wikipedia.org/wiki/M
 
 # Inventions
 
-Central to the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) were a bag of [inventions](inventions), including metallurgy, brewing, proto-writing, kingship and the sail boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first carts pulled by bulls, donkeys or horses appeared about the same time.  
-Trade exploded in the so called [secondary products revolution](https://en.wikipedia.org/wiki/Secondary_products_revolution): Industrial milk, wool wheel and wine production, the first leather shoes in Europe and Armenia…  
-This earth transforming metamorphosis reached Egypt comparatively late, in the 4th millennium, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. History often progresses in rising tides, but sometimes it spills over the world like a tsunami. Still this new dramatic wave reached remote [China](china) a thousand years later, the real push there came with the [Seima-Turbino_phenomenon](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and chariots after 2000BC.  
+Central to the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) were a bag of [inventions](inventions), including metallurgy, brewing, proto-writing, kingship and the **sail** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls (only later by donkeys and horses) appeared about the same time. Trade exploded in the so called [secondary products revolution](https://en.wikipedia.org/wiki/Secondary_products_revolution): Industrial milk, wool wheel and wine production, the first leather shoes in Europe and Armenia… This earth transforming metamorphosis reached Egypt comparatively late, in the 4th millennium, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. Still this new dramatic wave reached remote [China](china) a thousand years later, the real push there came with the [Seima-Turbino_phenomenon](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and chariots after 2000BC.
 
 
 ![](http://www.irregularminiatures.co.uk/images6/OXcart.jpg)  
@@ -78,7 +76,7 @@ Near identical building plans of the early temples and very similar early Egypti
 
 Some context of this urbanization can be explored in the paper the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution)  
 
-If nothing else, the little introduction above demonstrates how well the world was connected even before the building of the pyramids. Proto-Indo-Europeans are sometimes treated as if they stopped at the gates of the superpowers of the time (Sumeria, Susa and Egypt) and had little or nothing to do with its elite. Nothing could be further from the truth.  
+If nothing else, the little introduction above demonstrates how well the world was connected even before the building of the pyramids. Proto-Indo-Europeans are sometimes treated as if they stopped at the gates of the superpowers of the time (Sumeria, [[Susa]], [[Harappa]] and Egypt) and had little or nothing to do with its elite. Nothing could be further from the truth.  
 
 [Haplogroups](PIE) of the Egyptian population:  
 ![image](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png)  
@@ -89,7 +87,7 @@ Here, we investigate how deeply the roots go and how the Egyptian system, its [c
 
 # Hieroglyphics and Alphabets
 
-The Egyptian Hieroglyphic writing system started as a syllabary[➾](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [determinants](Determinants) (like [𓈉](𓈉) for land).  
+The Egyptian Hieroglyphic writing system started as a [syllabary](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [determinants](Determinants) (like [𓈉](𓈉) for land).  
 
 One of the most recognizable letters is '𓃀' with phonetic value 'b' (in Roman times):  
 
