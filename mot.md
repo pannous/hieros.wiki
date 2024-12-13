@@ -31,3 +31,11 @@ mot < mond "say, tell!" ⇔ ment 𓄣 mind
 
 𒈬𒁲 mu-di mudi √mot √ment
 𒈬𒁲 know
+
+𓌃 < 𓏇 مثل maṯala in "proverb"
+→ Swahili: methali
+→ Azerbaijani: məsəl
+→ Turkish: مثل mesel
+→ Pashto: مَثَل
+→ Persian: مَثَل (masal)
+→ Uyghur: مەسەل (mesel)

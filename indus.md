@@ -1,7 +1,7 @@
 DO NOT COPY ANY SIGNS OUTSIDE THIS FILE! they will be just a bunch of 𜓥𜓥𜓥𜓥 !  
 
 This page is mostly about the undeciphered Indus Script.
-For other aspects of the Harappan Civilization see ... here?
+For other aspects of the [[Harappa]]n Civilization see ... here?
 
 
 Words and phrases here are written left to right (inverse LTR on stamp/seal images!)

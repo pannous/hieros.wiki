@@ -2,7 +2,7 @@
 
 ### Historical Context
 
-𐀂 𐀋𐀫 ʰi-je-ro ἱερό- hieró- holy, sacred, priestly
+𐀂𐀋𐀫 ʰi-je-ro ἱερό- hieró- holy, sacred, priestly
 
 To linguists in the 19th centuries, it came as a revelation when they discovered that the old Persian and Sanskrit words for family members were virtually identical to [European](PIE) variants:  
 
@@ -116,9 +116,8 @@ F|[𓇋](𓇋)|Feather 𓆑Viper|
 G|[𓎼](𓎼)|Ɠiebel  
 h|[𓉔](𓉔)|House  
 I|[𓇋](𓇋)|fIeder 𓏭|  
-J|[𓆳](𓆳)|Jahr  
-Dj|[𓆓](𓆓)|djungle  
-K|[𓎡](𓎡)|Kelle/cup|  
+J|[𓆓](𓆓)|djungle  
+Ky|[𓎡](𓎡)|Kelle/cup|  
 Kr|[𓐍](𓐍)|Kreis [𓊖](𓊖)court  
 L|[𓃭](𓃭)[𓏯](𓏯)|Leo  
 M|[𓅓](𓅓)|[Musen](Musen)  
@@ -126,11 +125,11 @@ N|[𓈖](𓈖)|Nil
 ϱO|[𓍯](𓍯)|rogue  
 Po|[𓊪](𓊪)|pool  
 Q|[𓏘](𓏘)|kurgan  
-R|[𓂋](𓂋)|round  
+R|[𓂋](𓂋)|rim  
 S|[𓋴](𓋴)|Sit  
 T|[𓏏](𓏏)|Tell 𓏏𓏏tit  
 U|[𓅱](𓅱)[𓍢](𓍢)𓏲|Woun/Huhn=100  
-V|[𓆑](𓆑)|Viper / phython  
+V|[𓆑](𓆑)|Viper worm / phython  
 W|[𓅳](𓅳)|uu  
 X|[𓎛](𓎛)|Ḫairlix  
 Y|[𓏭](𓏭)|𓇌ee  
@@ -154,7 +153,7 @@ One ubiquitous phenomenon of [[wanderwort]]s is that they exhibit reanalysis in 
 
 [[𓐍]] [[𓆑]] [[𓂝]] 𓂬 𓏤 | fist | χούφτα ⇔ γροθιά [[𓂞]] ⇔ אגרוף ⇔ g-r-p ⇔ [[grab]]  
 
-Since much [[sound-change]] can be assumed over the three millenia of hieroglyphic history, Egyptian words cannot be subjected to _precise_ comparative linguistic analysis, but rather [[cluster-analysis]] and the observation that the number of potential cognates is much higher than random cognates would yield, thus permitting an in “dubio pro relatio” approach which is otherwise forbidden.  
+Since much [[sound-change]] can be assumed over the three millenia of hieroglyphic history, Egyptian words cannot be subjected to _precise_ comparative linguistic analysis, but rather [[cluster-analysis]] and the observation that the number of potential cognates is much higher than random cognates would yield, thus permitting an “in dubio pro relatio” approach which is otherwise forbidden.  
 
 To quote the great egyptologist Frank Kammerzell:  
 
@@ -268,9 +267,9 @@ Here are the (deified) Egyptian variants:
 hieroglyphs|transcribed|suggested|english  
 --|--|--|--  
 [𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |𓊪=P 𓏏=T [𓇯](𓇯)=Air|Photair|Sky Father "Ptah"  
-[𓇋](𓇋)𓏏𓆑𓀀 |[𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 | ★feathav  | father / attav  
+[𓇋](𓇋)𓏏𓆑𓀀 |[𓇋](𓇋)=ᶠja 𓏏=t 𓆑=vʳ 𓀀 | ★fjathvaʳ | attav < father < pjotre  
 [𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |𓅓=M 𓅱=ⲱ 𓏏=t|  Muta (Geier)|Mother (Gaia:Nature)|  
-[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)|𓈖=𐊎𐊪 𓏏=T 𓂋=R 𓏯| Nνture| (Mother) vulture |  
+[𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)|𓈖=𐊪 𓏏=T 𓂋=R 𓏯| Nνture| (Mother) vulture |  
 [𓅭](𓅭)| sA' | [χήν](Genesis) x̌aŋ| son  
 [𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAta/[δ](demi)Ata ?|daughter 𓅭=duck𓏏=ta  
 

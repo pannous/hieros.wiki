@@ -166,6 +166,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 7th Millennium: **__copper hammering__** in Tell Sotto and Maghzaliyah  
 * 7000-5000 BC [Peiligang culture](https://en.wikipedia.org/wiki/Peiligang_culture) one of the oldest pottery in ancient China  
 * 6500 BC Proper **windows** and **doors** in Basta near Beidha  
+* 6500 BC Fulani lactase persistence 13910*T "NE-Africa 9686 BP"
 * 6500 BC Evidence of **lead smelting** in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
 * 6400 BC [tholoi](kurgan) burial buildings in Yarim Tepe  
 * 6200 BC Community vessels 85 liters, [Nea Nikomedeia](https://en.wikipedia.org/wiki/Nea+Nikomedeia), Greece  
