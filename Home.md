@@ -4,7 +4,7 @@
 
 𐀂𐀋𐀫 ʰi-je-ro ἱερό- hieró- holy, sacred, priestly
 
-To linguists in the 19th centuries, it came as a revelation when they discovered that the old Persian and Sanskrit words for family members were virtually identical to [European](PIE) variants:  
+To linguists in the 19th century, it came as a revelation when they discovered that the old Persian and Sanskrit words for family members were virtually identical to [European](PIE) variants:  
 
 cuneiform|transcribed|english|letters  
 --|--|--|--  
@@ -14,7 +14,7 @@ cuneiform|transcribed|english|letters
 𐎯𐎧𐎬𐎠		|Duxtua	|daughter  
 𐎱𐎢𐏂			|Pučun  | puer/son  
 
-Even now, 2500 years after Persians hammered those words into stone, the modern Farsi(Iranian) words are almost identical, surviving an Arabian conquest and millenia of separation, but reinforced by international relationships and intermarriages:  
+Even now, 2500 years after Persians hammered those words into stone, the modern Farsi(Iranian) words are almost identical, surviving an Arabian conquest and millennia of separation, but reinforced by international relationships and intermarriages:  
 
 Farsi|transcribed|english  
 -----|-----------|-------  
@@ -26,7 +26,7 @@ Farsi|transcribed|english
 دختر 	|doxtar |daughter  
 پسر 	|pesar 	|son  
 
-This (re)discovery lead to well established theories of [Proto-Indo-European](PIE) expansions. Here we investigate the relationship between these [pioneers](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) and the Pharaonic Egyptian language and culture.  
+This (re)discovery led to well-established theories of [Proto-Indo-European](PIE) expansions. Here we investigate the relationship between these [pioneers](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) and the Pharaonic Egyptian language and culture.  
 
 First, we take a step back to the region where the PIE journey began:  
 The countries surrounding the black sea:  
@@ -42,7 +42,7 @@ A brief summary of the two millenia leading to historic dynastic civilization.
 
 After some millenia of cold hammering metals, around 5000BC the Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture) pioneered advanced copper technology. The spread of this smelting technology spread so fast through the Black Sea trade corridor, that the origin might as well have been anywhere else on or near the axis from the Danube to [[Susa]]. In 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artifacts than all other sites of that time combined, turning a formerly egalitarian society into a more violent one lead by an elite. We have less evidence of the evolution of wooden construction, but a detailed chronology of the architectural development in the Near East of the [[Ubaid]] period. As noted in [Beyond The Ubaid](https://www.amazon.com/Beyond-Ubaid-Transformation-Integration-Civilizations/dp/188592366X/ref=sr_1_1?keywords=Beyond+The+Ubaid) the “Ubaid” phenomenon was a polycentral network of overlapping cultures and technologies, not at all restricted or centered around Southern Mesopotamia (where it was first discovered).  
 
-We cannot know much about the languages of these people but it is certain that they strongly influenced the arising Proto-Indo-European and Semitic languages. After all, [all humans are related after a couple millenia](paradoxon); the most important [[paradoxon]] of history to keep in mind. In this continuum of genetic flow, some clusters warrents special heedfulness: The Anatolians giving rise to Early European Farmers and [Caucasian](CHG) Hunter-Gatherers, the latter being a misnomer since by 4000BC they were no longer hunter-gatherers and not restricted to the Caucasus, but instead contributed the majority of the gene pool in the Yamnaya and Iranian bronze age. Before the invention of modern states, the correlation between genes and languages presumably was still even higher than it is today.  
+We cannot know much about the languages of these people but it is certain that they strongly influenced the arising Proto-Indo-European and Semitic languages. After all, [all humans are related after a couple millenia](paradoxon); the most important [[paradoxon]] of history to keep in mind. In this continuum of genetic flow, some clusters warrants special heedfulness: The Anatolians giving rise to Early European Farmers and [Caucasian](CHG) Hunter-Gatherers, the latter being a misnomer since by 4000BC they were no longer hunter-gatherers and not restricted to the Caucasus, but instead contributed the majority of the gene pool in the Yamnaya and Iranian bronze age. Before the invention of modern states, the correlation between genes and languages presumably was still even higher than it is today.  
 
 5000 years after the Neolithic revolution, this urbanized mobilized revolution of the Chalcolithic (Copper Age) would soon transform the planet in an ever growing wave. The first(?) big city of 50000 specialists in the [Cucuteni culture](https://en.wikipedia.org/wiki/Cucuteni%E2%80%93Trypillia_culture) would soon become the norm. The exact date for the invention of the wheel is still debated, but by the end of the 4th millenium there were already intercontinental trade routes from the Balkans to Afghanistan and to an emerging Egypt. This timing is cruical and the authors generally discard theories of 'independent' inventions when there are plausible pathways for (technological/cultural) transmission. The sail boat is of vital importance to the early spread of technology: In America the [Old Copper Culture](https://en.wikipedia.org/wiki/Old_Copper_Complex) began to produce metal tools about 4000BC but it dwindled afterwards. This **small world theory** states that sometime in the last 10000 years mobility increased to such levels that one has to be very careful to assume _local developments_ when there are conceivable routes of (one way) transfer.  
 
@@ -175,19 +175,20 @@ Glyphs|letters|cognate|meaning
 --|--|--|--|  
 [𓂧](𓂧)[𓈙](𓈙)[𓂋](𓂋)[𓏏](𓏏)[𓈉](𓈉)|d.š.r.t|desert|desert/dashred(red-stones)  
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋)|[𓌹](𓌹)+M+R|Amur marry|admire, love …  
-[𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨 |b+i/e+𓅱[𓆤](𓆤)|Biene|bee deBora  
+[𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨 |b+i/e+𓅱[𓆤](𓆤)|Biene, deBora|bee   
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) |b+𓇜+n| bien ⇔ bonbon|sweet/good  
 𓃀 𓇋 𓈖 𓅪|b+ei+n|bane|evil,pain?  
 [𓎛](𓎛)𓆰𓈖𓄏|Ḫ+𓆰+n |horn,κέρας,शृङ्ग (śṛṅga)|horn  
 [𓎛](𓎛)[𓆰](𓆰)[𓈖](𓈖)[𓏌](𓏌)[𓏲](𓏲)𓈗 𓈘 𓈇 𓏤|Ḫ+n+[𓏌𓏲](𓏌𓏲)|channel,قناة|canal  
 [𓆣](𓆣)[𓐍](𓐍)[𓊪](𓊪)[𓂋](𓂋)𓂋𓆣|K-p-r-r|Käfer,κάραβ|scarab,beetle  
-[𓈎](𓈎)[𓄿](𓄿)[𓇋](𓇋)𓇋𓈒𓏥 |   q+air+y+[𓈒](𓈒)+[𓏥](Plural)|grains / corn|grains  
 [𓈎](𓈎)[𓄿](𓄿)[𓅱](𓅱)[𓊎](𓊎)|𓈎q 𓄿air 𓅱wun|cairn|cairn  
+[𓈎](𓈎)[𓄿](𓄿)[𓇋](𓇋)𓇋𓈒𓏥 |   q+air+y+[𓈒](𓈒)+[𓏥](Plural)|grains / corn|grains  
 [𓈎](𓈎)𓄿𓅱𓏏[𓀠](𓀠)|q+air+wu+t|great(f.)|great,big …  
 𓈎 𓌳 𓄿 [𓌙](𓌙) 𓅯 𓏜|q+m+air+iang|qvmerang|boomerang 𓌚  
-𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γsh like giant |giraffe  
-𓈖𓄓𓋴𓂋𓀁|‘n+Γ+r|⋍anger|anger  
+𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γ≈ǧ≈š  |giraffe  
+𓈖𓄓𓋴𓂋𓀁|‘n+Γ+r|⋍anǧer|anger  
 [𓃀](𓃀)[𓃀](𓃀)|BT|ⲃϯ beide podes|both feet  
+𓈞 | 𒁓 𒅁 | bur, Brunn | well, inn
 [𓃀](𓃀)[𓈞](𓈞)[𓄑](𓄑) |b+in+zah|ⲃⲁⲣⲟⲧ|bronze, brass  
 𓃀 𓇋 𓄿 𓅱 [𓊌](𓊌) 𓏥|b+i+air+wn+s|ⲃⲁⲣⲟⲧ,bronze|brass  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓|b+i+𓈅+za+s|⋍bronze|bronze  
@@ -222,21 +223,23 @@ Glyphs|letters|cognate|meaning
 
 Is this all a German hoax from the 19th century? The alphabet and the standard reading of signs were developed by French, English and Semitic scholars, so it all seems genuine.  
 
-Are these just random picks from an otherwise unrelated dictionary corpus? Far from it: Most interesting are the Egyptian [Grammar](Grammar), [Numbers](Numbers) and in fact the whole [Dictionary](https://github.com/pannous/hieros/raw/master/dicts/my_egyptian_dictionary.csv).  
+Are these just random picks from an otherwise unrelated dictionary corpus? Far from it: The whole the whole [Dictionary](https://github.com/pannous/hieros/raw/master/dicts/my_egyptian_dictionary.csv) is full of [[preserved]] words. Most interesting are the Egyptian [Grammar](Grammar) and [Numbers](Numbers).  
 
-This Discovery is not entirely new, Dr. Christian De Vartavan, head of the Armenian Egyptology Center released several [papers](https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiA0MjT2dDYAhUEJlAKHa-8C0MQFggzMAA&url=http%3A%2F%2Fwww.academia.edu%2F357726%2FSeveral_Ancient_Egyptian_numerals_are_cognates_of_Indo_European_or_Proto_Indo_European_equivalents&usg=AOvVaw0RUWGKPhtGirffrH_29yU6) on the subject. In fact this observation was more widely spread before the second world war, after which it became taboo. Either because the Nazis abused the Indo-Europaen data for their ideology, or because of the undeniable strong connections between Egyptian and Semitic languages; the later however is not a contradiction:  
+This Discovery is not entirely new, Dr. Christian De Vartavan, head of the Armenian Egyptology Center released several [papers](https://www.academia.edu/357726/Several_Ancient_Egyptian_numerals_are_cognates_of_Indo_European_or_Proto_Indo_European_equivalents) on the subject. In fact this observation was more widely spread before the second world war, after which it became taboo. Either because the Nazis abused the Indo-Europaen data for their ideology, or because of the undeniable strong connections between Egyptian and Semitic languages; the later however is not a contradiction:  
 
-Egyptian could be related to Afro-Asiatic and Eurasian languages.  
+Egyptian could be related to Afro-Asiatic _and_ Eurasian languages.  
 
-In order to appreciate the deep relationship which goes beyond lexical interbreeding, one needs to study the [Grammar](Grammar). It seems surprisingly compatible with Indo European. No feature of the grammar forbids a common ancestry, many similarities corroborate one.  
+In the first half of the last century, the best Semitic scholars were convinced that the Semitic and Indo European superfamilies were related. This view is now out of vogue, but the evidence is still there: The genetic proximity of Gobekli Tepe, the Southern Arc and Semitic groups seems to have resulted in some kind of contact between these families. 
+
+In order to appreciate the deep relationship which goes beyond lexical interbreeding, one needs to study the Egyptian [Grammar](Grammar). It seems surprisingly compatible with Indo European. No feature of the grammar forbids a common ancestry, many similarities corroborate one.  
 
 Once it is accepted there is that there is a connection between Egyptian and European languages, we can postulate that '𓃀' b belongs to the ultra-preserved [Eurasian](Eurasian) 'pod'-cluster (all meaning 'leg'):  
 
 cognate|language  
 --|--  
 پَا pā| Persian  
-pāy, padistān | Persian  
 𒉽𒄬Pa… | Sumerian  
+pāy, padistān | Persian  
 pod | Greek  
 ⲫⲁⲧ | Coptic  
 la pierna | Spanish  
@@ -245,7 +248,7 @@ Bein | German
 b…𓃀 | Egyptian  
 
 Related English words:  
-𓃀 boot, lab⋍leg, and hundred other derived terms in this cluster.  
+[[𓃀]] boot, foot and hundred other derived terms in this cluster.  
 
 At this stage, it is too early to assess which of the European cognates matches best the Egyptian variant.  
 And when exactly was 𓃀 read as something similar to Bein, pierna, pā, pod, 𒉽𒄬, PapHalf, PaDemi, 𒁇bar 𒈦pár  … ?  
@@ -266,21 +269,26 @@ Here are the (deified) Egyptian variants:
 
 hieroglyphs|transcribed|suggested|english  
 --|--|--|--  
-[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |𓊪=P 𓏏=T [𓇯](𓇯)=Air|Photair|Sky Father "Ptah"  
+[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |𓊪=P 𓏏=T [𓇯](𓇯)=Air|★Photair|Sky Father "Ptah" Petrus Weather:
 [𓇋](𓇋)𓏏𓆑𓀀 |[𓇋](𓇋)=ᶠja 𓏏=t 𓆑=vʳ 𓀀 | ★fjathvaʳ | attav < father < pjotre  
 [𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |𓅓=M 𓅱=ⲱ 𓏏=t|  Muta (Geier)|Mother (Gaia:Nature)|  
 [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)|𓈖=𐊪 𓏏=T 𓂋=R 𓏯| Nνture| (Mother) vulture |  
 [𓅭](𓅭)| sA' | [χήν](Genesis) x̌aŋ| son  
-[𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAta/[δ](demi)Ata ?|daughter 𓅭=duck𓏏=ta  
+[𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAta/[δ](demi)Ata ?| daughter 𓅭=duck 𓏏=ta 
+
+The out of ordinary reading daughter 𓅭=duck 𓏏=ta is supported by 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭 •dagyta "bat"
+or [[𓅭]] बेटी bēṭī بت bett 𐎁𐎚 bιt "daughter"
+
+The english word daughter is just a representative of the [[cluster]] दुहितृ duhitṛ 𐌳𐌰𐌿𐌷𐍄𐌰𐍂 dauhtar тейтерь Tochter θυγάτηρ thugátēr tkācer duktė до́чка dóčka दुख़्तर دُخْتَر doxtar   …
 
 Because the exact original phonetics are impossible to reconstruct, the suggested readings must be consumed with a boat load of fine Sahara salt.  
 
-Crazy, but possible: The suspicious looking 𓅭=duck in the word 𓅭𓏏 daughter (𓅭=duck𓏏=ta) is part of the [Indo-European vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary), e.g. in Persian duck = ordak . If nothing else, a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact, given its relative simple [Grammar](Grammar) and it's central position in the language families, every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible.  
+<!-- Crazy, but possible: The suspicious looking 𓅭=duck in the word 𓅭𓏏 daughter (𓅭=duck𓏏=ta) is part of the [Indo-European vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary), e.g. in Persian duck = ordak . If nothing else, a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact, given its relative simple [Grammar](Grammar) and it's central position in the language families, every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible. See [[𓅭]]  -->
 
 … common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = son of the sun = ★sonray?  
 
-Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, e.g. [𓂣](𓂣)[𓉻](𓉻)[𓄿](𓄿) = a.a.a  (magnify)  
-We offer working hypothesis and phonetic readings for most signs outside the alphabet, including yet silent [Determinants](Determinants). Similarly, we reject that the four signs [𓇋](𓇋)=(f)e 𓏏=t 𓆑=v 𓀀 in 'father' should be reduced to a mere 'it' as in some modern dictionaries.  
+When it comes to conventionalized phonology, Egyptologists followed the path of the lowest common denominator, with the bizarre result that quite a few words are reduced to mere sequences of vowels, e.g. [𓂣](𓂣)[𓉻](𓉻)[𓄿](𓄿) = a.a.a  (magnify)  
+We offer working hypothesis and consonantic phonetic readings for most signs outside the alphabet, including so far silent [Determinants](Determinants). Similarly, we reject that the four signs [𓇋](𓇋)=ᵠj 𓏏=t 𓆑=vʳ 𓀀 in 'father' should be reduced to a mere 'it' as in some modern dictionaries.  
 
 This obviously needs further work, but the case should be reopened.  
 
