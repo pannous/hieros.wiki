@@ -1,15 +1,17 @@
-As the Sumerian and Egyptian early dynasties share common origins, the writing system initially looked rather similar:  
+As the Sumerian and Egyptian early dynasties share [common](https://en.wikipedia.org/wiki/Egypt%E2%80%93Mesopotamia_relations) origins, the writing system initially looked rather similar:  
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Tableta_con_trillo.png)  
 Kish tablet 3500 BC  
 
 The development of scripts is closely linked with the "secondary products" revolution: wool, clothing, metals, honey, bread, oil, beer, textiles, garments, rope, mats, carpets, furniture, jewelry, tools, perfume—all of these things and many more needed to be accounted for. The number of types of tokens in use ballooned to 250 by 3300 BCE and over a thousand after 3000 BCE, followed by a reform in which many complicated signs where abandoned.
 
-Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc) are derived from the Egyptian syllable-extended alphabet and/or the pure [[Ugaritic]] alphabet of 1400BC. The brilliance of the Egyptian alphabet is that they uses common Sumerian signs and applied them in a free standing, non [[determinant]] way.  
-
-[[Akkadian]] [[Greek]] [[Coptic]] [[Gothic]] alphabets show similar traces of [[silent]] components.  
-
 The earliest attested ordering of signs are [[Halaham]] and [[Abjad]]s.
 We follow Gardingers and Schneiders view that these likely have deep origins in at least the Middle Kingdom if not early Pharaonic times.
+
+Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc) are ultimately derived from the Egyptian syllable-extended alphabet and/or the pure [[Ugaritic]] alphabet of 1400BC. 
+<!-- The brilliance of the Egyptian alphabet is that they uses common Sumerian signs and applied them in a free standing, non [[determinant]] way.   -->
+
+[[Akkadian]] [[Greek]] [[Coptic]] [[Gothic]] alphabets show similar traces of [[silent]] components.
+[[alphabetic change]]
 
 We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.
 

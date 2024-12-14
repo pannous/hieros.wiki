@@ -87,7 +87,7 @@ Here, we investigate how deeply the roots go and how the Egyptian system, its [c
 
 # Hieroglyphics and Alphabets
 
-The Egyptian Hieroglyphic writing system started as a [syllabary](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [determinants](Determinants) (like [𓈉](𓈉) for land).  
+The Egyptian Hieroglyphic writing system started as an extended [syllabary](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [determinants](Determinants) (like [𓈉](𓈉) for land).  
 
 One of the most recognizable letters is '𓃀' with phonetic value 'b' (in Roman times):  
 
@@ -95,7 +95,7 @@ Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) 
 
 Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons with the derived Coptic and demotic languages, as well as comparisons to Greek and Semitic languages.  
 
-# The Egyptian 'Alphabet'
+# The Egyptian [[Alphabet]]
 
 Open collection of most frequent signs  
 
@@ -135,9 +135,9 @@ Z|[𓊃](𓊃)|Zusym
 
 With this alphabet, which linguist deciphered 200 years ago, and which received only minor modifications since then, we can start to decipher words:  
 
-[𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)=i/e [𓅱](𓅱)=[𓍢](𓍢) bee [𓆤](𓆤)  
+[𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨  [𓃀](𓃀)=b [𓇋](𓇋)≈j/i/e [𓅱](𓅱)≈[𓍢](𓍢) bee [𓆤](𓆤)  
 
-One cognate match might be coincidence, especially one with so few syllables, a whole cluster of words hints at connections which need refreshed investigations:  
+One similar word might be coincidence, especially one with so few syllables, whole clusters of words hints at connections which need refreshed investigations:  
 
 # [[preserved]] roots
 
