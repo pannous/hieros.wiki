@@ -15,7 +15,7 @@ h l ḥ m ø w  ṯ   r b   t  ḏ   š   k  n  ẖ č  ś  p   ỉ  ʿ ḍ  g  
 𐎅	𐎍	𐎃	𐎎	𐎖	𐎆 𐎘  𐎗 (𐎁)𐎚 	𐎛 𐎌   𐎋 𐎐	𐎇	𐎒	 𐎕	𐎔 	𐎀 𐎓 𐎑	𐎂	𐎄	𐎂	𐎉 𐎑   𐎊
 𐩠 𐩡 𐩢 𐩣 𐩤 𐩥  𐩻   𐩧   𐩨  𐩩  𐩹  𐩦    𐩫  𐩬  𐩭 𐩮 𐩮  𐩰  𐩱 𐩲   𐩳   𐩴 𐩵   𐩶 𐩷  𐩸 𐩹 𐩺 𐩼 ?
 [[Arabic]] [[Numbers]]
-[[Ugaritic]] @ Beth Shemesh
+[[Ugaritic]] @ Beth Shemesh :
 ![](https://www.biblicalarchaeology.org/wp-content/uploads/2024/05/handcopy-of-the-inscription.-Courtesy-Fosse-et-al.jpg)
 
 Notes
@@ -195,3 +195,11 @@ Hor-Ahaᵐ	𓅃𓉻 ≈ 𓅃𓋹 𓁛 𓅊 𓅉 𓅅 𓅃 𓅄 𓅆 [[𓁛]] �
  𓇓 𓈞 𓏏 𓅨 𓏏 , 𓈘 𓏏 𓆑 𓎟 𓏏 𓇿 𓇿 𓈅 𓈅 
  󴣎 𓏏 𓈖 𓇳 𓇋 𓄤 𓄤 𓄤 𓄤 𓄤 𓏏 𓏻 𓇍 𓍘 𓁗 󴣏 
  𓋹 𓏏 𓋴 𓈖 𓃀 𓍘 𓆶 𓍘 𓇋 𓆓 𓏏 𓇿 𓎛 𓇳 𓎛 
+
+
+𓂧 𓍯 𓏏 𓅱 𓅱 𓇼 𓀢 𓏛 𓏥 | (n.-pl.) praises | chotaudi <> स्तौति stauti 
+𓂧 𓍯 𓏏 𓅱 𓅱 𓇼 𓀢 𓏛 𓏥 | (n.-pl.) praises | Druid…  <> ehren 𓇋 𓄿 𓅱 𓀢
+𓂧 𓍯 𓏏 𓅱 𓅱 𓇼 𓀢 𓏛 𓏥 | (n.-pl.) praises | @ Troy
+𓂧 𓍯 𓄿 𓇋 𓇋 𓏏 𓇼 𓇳 𓏮 | morning | die Früh <> freuet 𓍯 𓄿 𓇋 𓇋 𓏏
+
+𓇼 ≈ 𒀭 AN in αἴνεσις aínesis αἶνος aînos "praise" <> ἔπαινος épainos

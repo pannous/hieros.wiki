@@ -1,4 +1,4 @@
-As the Sumerian and Egyptian early dynasties share [common](https://en.wikipedia.org/wiki/Egypt%E2%80%93Mesopotamia_relations) origins, the writing system initially looked rather similar:  
+As the Sumerian and Egyptian early dynasties share [common](https://en.wikipedia.org/wiki/Egypt%E2%80%93Mesopotamia_relations) [origins](susa-egypt.png)  , the writing system initially looked rather similar:  
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Tableta_con_trillo.png)  
 Kish tablet 3500 BC  
 

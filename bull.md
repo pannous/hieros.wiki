@@ -7,6 +7,9 @@ see [[alpha]] [[cow]] [[taur]]
 𓐑 𓊪 𓏲 𓃒 hapi hapuˡˡ  vs 𓃀𓏏𓃝 Baat
 𓎛 𓐑 𓊪 𓅭 #ḥp 𓐑 𓊪 𓏲 𓃒 “Apis” Apion Bison Bos @ [Pishon](nile) <> cloth
 
+𓂸 𓃒 | bull | alphaˡ phallus
+𓂸 𓃔 | bull calf | Kalf
+
 [[𓂸]] phallus => 𒉢	 pil₆	 “male”  
 [[𓂸]] phallus => 𓂸𓃒 bull 
 [𓃒](𓃒) #ka see cow  

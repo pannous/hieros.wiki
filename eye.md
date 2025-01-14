@@ -27,7 +27,7 @@
 [[𓁹]] *köŕ “eye” ⇔ [[circle]]  
 
 
-𒉭 pelû ≈ balls ≈ 𓁹𓁹 ⲃⲁⲗ  
+𒉭 pelû ≈ balls ≈ 𓁹𓁹 ⲃⲁⲗ 𓃀 𓂋 𓂂 𓂂 | eyes | Blicker bright voiérs?  
 𒅆𒁺	PALIL	ⲃⲁⲗ @ coptic  
 
 𒄿𒉡 	eye, job <<  

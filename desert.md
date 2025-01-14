@@ -1,5 +1,9 @@
 [𓈉](𓈉)  
 
+𓂧 𓏏 𓅟 𓈉 | the Red Land, desert | 
+
+𓏏 𓈙 𓅱 𓀀 | deserter | 
+
 # Sahara
 𒅖 saḫar صحرة ṣaḥara "desert" 𒃻𒁺𒌋 šá-du-u šádū •de'šárdū <> 𒑙𒈫
 𒅖 saḫar чөл сүл шӧл sül soil, earth, dust, dirt, desert  
@@ -10,6 +14,7 @@
 𓊃 𓏏 𓈉 | desert, necropolis | 𒃻𒁺𒌋 šá-du-u šádū "desert"
 𓊃 𓏏 𓈉 | desert, necropolis | Sand δath death sad place <> sun set ?
 𓊃 𓅓 𓏏 𓈉 𓏥 | owners of a desert tomb | Zombies@tombit? / saints?
+𓊃 𓅓 𓏏 𓈉 | desert, necropolis | √muert 𓏱
 𓊃 𓅓 𓏏 𓈉 | desert, necropolis | sand! ++ / spirit
 𓊃 𓅓 𓇋 𓇋 𓏏 𓈉 | desert, necropolis | Semit…?
 𓋴 𓏏 𓅓 𓐕 𓏏 𓈅 𓏤 𓈉 | desert, necropolis | Stätte Mortis 𓏱 "dead place"
@@ -17,6 +22,7 @@
 𓋴 𓏏 𓅓 𓐕 𓏏 𓈅 𓏤 𓈉 | desert, necropolis | Stätte Mauretan 𓌻 𓂋 𓅱 𓈉 
 𓋴 𓏏 𓅓 𓐕 𓏏 𓈅 𓏤 𓈉 | desert, necropolis | stamm…terr <<<  dodenstad ( Stätte der Toten)
 
+𓐍 𓆼 𓋴 𓏏 𓈉 | hill country, foreign land, desert | coast
 
 𓏏 𓈙 𓅱 𓀀 | deserter | <> desenter 
 

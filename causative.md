@@ -312,3 +312,6 @@ Haut ⇔ häuten
 λιτός litós => s'lit ≈ schlicht ⇔ stone ?  
 
 𓋴 𓃀 | lowing (of cattle) | se𓃀boh/bah Geblök Gebrüll …  
+
+𓃀 𓂓 𓇳 𓏭 | tomorrow, morning | •bvokare בֹּקֶר / בוקר bóker bwaker Wecker wake bewache <>
+𓃀 𓂓 𓇳 𓏭 | tomorrow, morning | صَبَاح ṣabāḥ 

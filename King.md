@@ -45,6 +45,7 @@ sunki-me  "Königtum"  < sunki-  "König" •cun'ki
 𒁈 porch ≈ pouch bag  
 𒁈 barack ⇔ baut [[𓉧]][[𓉨]][[𓊅]]  sanctuaries [[sanctuary]]  
 
+𓂾 𓏏 𓇋 𓇋 𓏏 | administratrix | potith / potisse <> ba'alat
 
 
 # 𓇓 𓏏 𓈖 sultan

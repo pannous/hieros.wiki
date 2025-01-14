@@ -17,6 +17,8 @@
 𓄣𓏤  | think   | ment > vermeinen, vermuten  
 𓄣𓏤  | think   | ment > miettiä ⇔ ду́мати dúmaty уду́мати udúmaty обду́мывать obdúmyvat обду́мать obdúmat ⇔ deem !!  
 
+𓂧 𓋬 | pronounce, proclaim (name), mention, be renowned | deem <> δym com
+
 𓄔 𓅓 𓀀 #sḏmw •s'deemer esteemer⇔ estimate  
 𓄔 𓅓 𓀀 #sḏmw •s'deemer < ⲥⲱⲧⲉⲙ  
 𓅓 𓄔 𓀀 𓏪 | judge, hearers | [[Dom]]™  

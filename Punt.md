@@ -58,3 +58,5 @@ VS
 𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | foreigners | >Fremde!  𓂧=manu Φɔŋ paruDu paradeeśi валхІелуй
 𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | foreigners |  <> nine bows
 𓊪 𓋴 𓆓 𓈒 𓏏 𓏥 𓏥 𓏥 | group of nine | Poseidonine ?
+
+𓂸 𓏏 𓃹 𓈖 𓃒 𓏤 | arena | 𓂸 𓏏 𓃹 palestra 𓂸 𓃹 𓈖 Bühne

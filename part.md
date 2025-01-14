@@ -171,3 +171,5 @@ see [[𒁍]]
 רְסִיס resís Riss fragment
 
 φάρσος phársos 𓊖 city quarters
+
+𓂾 | quarter (of necropolis) | part

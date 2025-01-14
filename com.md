@@ -12,7 +12,13 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓊃]] [[SYN]] 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
 [[𓍿]] [[𓎀]] tau[[ma] > šama sīma@OEN ገመድ gämäd   σχοινί shoini  綱 ちな china 綱 つな tsuna ⇔ Strang, Saum (rope)  
 [[𓂧]] 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
-[[𓂧]] 𓏇 𓇋 𓏜 | be joined (to) |  δymi > Sym, chymi > cym, com  ⇔ 𓎛𓈖𓂝 ᴴand  
+𓂧 𓋬 𓅓 𓆓 𓏛 | associate (with), join (someone), unite (lands) |  δym δyn ᵈjoin
+𓂧 𓋬 𓅓 𓆓 𓅱 𓏛 𓀭 𓏥 | crowd | domus commune កុំ kom زَحْمَة zaḥma जमाव jamāv समुह samuh turmë הָמוֹן hamón
+𓂧 𓋬 𓆓 𓏛 | reassemble (dismembered body), assemble, bring together (people) | 
+𓂧 𓋬 𓏜 | accumulate (grain), compile (spell), extend (hand) | 
+𓂧 𓏇 𓇋 𓏜 | be joined (to) |  δymi > Sym, chymi > cym, com  ⇔ 𓎛𓈖𓂝 ᴴand  
+𓂧 𓌳 𓄿 𓇦 𓂡 | bind together | δyma / δyna > δένω dénō tauen 2 ☑  द्यति dyati
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | dynasty
 [[𓆎]] 𓅓 𓏜 कमाल kamāl کمال kamâl كَامِل kāmil complete 完璧 kampeki
 [[𓆎]] 𓅓 •compute (total up, amount to) ⇔ 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count², quantity > ƙidaya @ Hausa
 [[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !
@@ -32,6 +38,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓇦]] [[𓇧]]  δέσμη désmi 𓂧 𓇦 𓌳 bundle of flax!
 [[𓏠]] 𓈖 •Gemein common in 𓏠 𓈖 𓎂 𓎿 container …
 [[𓋬]] accumulate ∑ compile 𓋬 𓂋 total 𓋬 𓂧 𓏏 𓇳 
+
 
 𓎛𓈖𓂝 #hna ḫna ξύν! con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
 
@@ -265,3 +272,10 @@ From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-Euro
 
 
 𓋴 𓅓 𓂧 𓏏 𓈅 𓀀 𓏥 | (collective n.) subjects, subordinates, compulsary labour | sämtlich <> smite Semite
+
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δym √com ກຸ່ມ kum کۆمەڵ komell kom @ Kurd
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | جَمَاعَة jamāʕa խումբ 群 qún қауым qauym  turma
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δym समूह samūh <> [[𓇗]] 𓇖 śamar
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δyn syn صِنْف ṣinf صَنْف ṣanf صنف senf sinif ຊະນິດ sa nit
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δyn 등급(等級) deunggeup 종류(種類) jongnyu
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | 种类 zhǒnglèi
