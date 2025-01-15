@@ -22,6 +22,8 @@
 𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shirîkhân™ Schirkan™ शेर śer sher ⇔ Schere שערער sherer  
 𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shachal رش shachats 𓌳 ⇔ cut  
 
+𓂧 𓊃 𓌪 | flint | კაჟი ḳaži cuts ≈ چخماق čaxmâq चक़मक़ caqmaq चकमक ચકમક cakmak kovakő
+
 𓄚 σκⁿ sek:cut 𓄚 schneid- => skin / hide  
 
 CNIT 𒃰 cut Schneider 𒃱	kinda	barber, hairdresser #gallābu 𒅅 GAL = 𓌳  

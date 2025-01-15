@@ -294,3 +294,7 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𓌸 𓂋 𒐊𒊏𒄠𒈬 i-ra-am-mu irammu "(be)loved" reverse
 
 𓏲 𓈙 𓅓 𓀜 | mix | 1/mischen 
+
+𓂧 𓇋 𓃀 𓃯 | hippopotomus | dhippo(d) di-pot*2 = hippopotamus reverse ++
+
+𓂧 𓅓 𓌪 | be sharp, sharpen, pierce (sky) | mātre @ Tocharian !! mài ++  vs akwatse √wetz 𐍈𐌰𐍃𐍃𐌴𐌹

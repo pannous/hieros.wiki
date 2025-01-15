@@ -19,6 +19,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 𓂧 𓏇 𓇋 𓏜 | be joined (to) |  δymi > Sym, chymi > cym, com  ⇔ 𓎛𓈖𓂝 ᴴand  
 𓂧 𓌳 𓄿 𓇦 𓂡 | bind together | δyma / δyna > δένω dénō tauen 2 ☑  द्यति dyati
 𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | dynasty
+𓂧 𓈖 𓏌 𓏏 𓅱 𓀀 𓈒 𓈒 𓈒 | families | √domaine domest… dynasty dynasties
 [[𓆎]] 𓅓 𓏜 कमाल kamāl کمال kamâl كَامِل kāmil complete 完璧 kampeki
 [[𓆎]] 𓅓 •compute (total up, amount to) ⇔ 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count², quantity > ƙidaya @ Hausa
 [[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !

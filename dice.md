@@ -16,7 +16,7 @@
 𓆓 𓂧 [[Ha]][dith](https://en.wikipedia.org/wiki/Hadith)  
 
 𓂧 𓌪 | pronounce, proclaim (name), mention, be renowned | decry decret? decut ? ← dire dice
-
+𓂧 𓋬 | pronounce, proclaim (name), mention, be renowned | deem
 
 𓆓 𓇓 𓅱 𓀁 "cry out" "recite"  
 𓆓 𓋴 𓂋 "schrei" "cry out"  

@@ -37,3 +37,6 @@
 𒋫 𒍑 𒋫 ta-us₂-ta Testament law
 
 𒌤𒂊𒈬𒊓 de-e-mu-sa the-news (of…) <> deem
+
+𓂧 𓅓 𓌪 𓀁 | pronounce, proclaim (name), mention (by name), be renowned (of office) | deem
+𓂧 𓅓 𓋬 𓏛 | pronounce, proclaim (name), mention (by name), be renowned (of office) | 

@@ -1,9 +1,12 @@
+𓂧 𓈙 𓂋 𓂐 | blood | δshr > *ésHr̥ 𒂊𒌍𒄯 ēšḫar PIE ☑ das Rot
+
 𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue ⲥⲛⲱϥ ⲥⲛⲟϥ  𒊕 SAĜ ⋍ [[𒅘]] [con](CON) 血 xuèn sangre ⇔ Soma [[𒁁]]𒈠 šum-ma  
 
 𓊃 𓈖 𓆑 𓅱 𓂐 •sanñŋƞɲɳ san sa-an @ Elamite senggi ʃə:kʃə 	@ Tungusic <> gan @ Turk  •𜒚𜒉 •𜒚𜒇 ?
 
 𒄭𒈨𒁕 (ḫe-me-da /ḫemeda/) pink, purple ⇔ adam  
 𒄭𒄭 ḪE.ḪE **blood**  
+𒄷𒄭 ḪU.ḪE #damu 血 huăi/xie
 
 𒀊𒌁  paršu < βρότος brótos ab-tir #abtir "gore" Brut > Blut blood
 
@@ -11,13 +14,13 @@
 
 [[𒍖]] => [[𒁁]] uš₂ āsharsa @ Luwian “blood” MUNSUB ματώνω matóno 𒄷𒄭 dāmu adam  
 
-𒁱 DARA4 | red | •DAŠRA 𓂧 𓈙 𓂋 𓅟  
+𒁱 DARA4 | red | •DAŠRA™ 𓂧 𓈙 𓂋 𓂐 / 𓂧 𓈙 𓂋 𓅟 das Rot રુધિર rudhir
 𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE √dʰerg- “darken” đỏ  
 𒁱 DARA4 | blood | darah@Malay ꨕꨣꩍ  Austronesian *daʀaq *zuʀuq dugo  
 𒁱 DARA4 | blood | •derma > דְּמָא dəmā 𒄷𒄭 dāmu ደም däm ⵉⴷⴰⵎⵎⵏ m idammn 𐤃𐤌 [[adam]] ⇔ αἷμα [[𓄛]] deer > ἔαρ éar  
 𒁱 DARA4 | blood | •DAŠRA 𓂧 𓈙 𓂋 𓅟  
 
-𒁕𒈬 	da-mu •doom  
+𒁕𒈬 	da-mu •doom  ደም däm دَم dam demm
 𒁕𒈬 	blood, dark  
 
 # iron

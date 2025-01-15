@@ -33,3 +33,6 @@ alone ⇔ solo ⇔ apart ⇔ getrennt entteilt entzwei twine ⇔ [[dual]]
 
 # who wie one
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳  𓊪 𓏲  𓋹 𓈖 𓐍 •paćrad who ˢank "Life is a circle"  
+
+𓂧 𓋬 𓅓 𓆓 𓏛 | join | syn = 2 >
+𓂧 𓋬 𓅓 𓆓 𓏛 | unite | ενώνω

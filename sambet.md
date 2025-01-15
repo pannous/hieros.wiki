@@ -111,3 +111,5 @@ vs ቀዳም (ti) (ḳädam) :
 𓈖 𓎟 𓃀 𓏏 𓍮 | basket | …𓃀𓏏𓍮 پتاړ patãṛ  سبد sabad ⇔ sambet ?  
 
 𒂍𒌓 e₂ud 𒌓 ʷũtu Wende 𓁶 𓏤 𓇳 𓎆 "week"
+
+𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δynbit! > себет sebet سېۋەت sëwet < sepet سبد sabad

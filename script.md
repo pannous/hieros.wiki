@@ -126,3 +126,7 @@ im-scrúve šcriṭir namu'ia
 an inscribed object bearing my name 𓇑
 
 𓋴 𓆼 𓀁 זְכַרְיָה zəḵaryā זכר "remebered" 𓋴 𓇋 𓎛 𓃶 saḫa sacret "good" <> scribe script
+
+𓂧 𓂋 𓆑 𓏯 𓏜 | script | draft √[[draw]]< [[drag]]
+𓂧 𓂋 𓆑 𓏯 𓏜 | script | chript ~ script <> скица skica Skizze sketch σχέδιος skhédios 
+𓆓 𓂋 𓏛 𓏯 𓆑 | writing, script, title deeds | qriƒt srit : script

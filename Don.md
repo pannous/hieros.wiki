@@ -1,6 +1,9 @@
-[[𓂡]] [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦   vs tend  
+[[𓂡]] [[𓂞]] 𓂩 𓂫 [[𓂧]] 𓂦   
 
 Deen see [[Deem]] "judge"
+
+don "give" <> tend, tenēō "hold, contain" <> tense (stretch) <> [extend](https://en.wiktionary.org/wiki/%CF%84%CE%B5%CE%AF%CE%BD%CF%89#Ancient_Greek)
+𓂧 𓋬 𓆓 𓏛 , 𓎛 𓏏 𓂝 extend, spread (hand) 𓍑 𓄿 𓏴 𓊠 , 𓄫 𓏲 𓏏 𓀁 𓀀 
 
 𒀭 ᵈAn Don Janus male Venus : Deon [[Deus]] is voiced in
 𒀭 Il:Don < Yildun (δ UMi): türk "Yıldız" "star" <> dunYil <
@@ -105,3 +108,14 @@ dim3 	𒈗  	don
 𒀉𒁲𒅔 iddin yeetin'
 𒀉𒁲𒅔 give
 
+𓂧 𓈖 𓇋 𓏏 𓐡 | basket | •dnjto 𐍄𐌰𐌹𐌽𐌾𐍉 tainjō (container) ≈ טני טנא ≈ Tonne / Tornister 
+𓂧 𓈖 𓇋 𓅱 𓐡 | share, portion | donations 
+
+
+extend ≈ PIE *ten- (“to stretch”). 
+Ancient Greek τείνω (teínō) extend, strain
+Sanskrit तनोति (tanóti) extend, continue
+Old English þennan dehnen … : thrust control
+Persian تنیدن (tanidan, “to weave”)
+<> tennon tendon ≈ tant (“string of a musical instrument”)
+≠ taunt < tempt <> cut

@@ -64,3 +64,6 @@ count <> korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 �
 𓂋 𓐍 𓏏 𓏛 | knowledge, amount, number | ⇔ 1. the knowing 2. the numbers ⇔ “people”  [[count]]
 
 𓂋 𓐍 𓏜 rechnen count reckon "know"
+
+𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δyn > cynt ≈ count കുട്ട kuṭṭa
+𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δynbit! > себет sebet سېۋەت sëwet < sepet سبد sabad [[sambet]]
