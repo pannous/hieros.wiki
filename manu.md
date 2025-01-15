@@ -10,6 +10,8 @@
 
 𐤉 mein ≈ I in 𐤔𐤋𐤉 syn-I / sillī "my"  
 
+𓂣 𓏤 | forearm | #mḥ •maḥi ⲙⲁϩⲓ mahi <> [[manu]]
+
 𓂠 ma… ≈ 𓂟 manu manual 𐀔 ma 𐙁 ⇔ [[main]]  
 
 𓂠 ⋍ 𓅓 M :  
