@@ -18,6 +18,10 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃 𓊪 𓊗
 
 𓊗 •śimpti 𓊃 𓊪 𓊗 šimᵖti 𒋆 𒋾 "fate"  <> [[sambet]]
 
+𓋴 𓅓 𓏜 | event | συμβάν συμβαν symvan ≈ sym-venture ≈ sym'ter 
+𓋴 𓅓 𓏜 | affair | •séma ≈ θέμα théma
+
+
 𒍠 ZA₃ "sign" 𒍦 zib #şibbu #šimtu "a mark; mark, token; colour, paint" [[sambet]] ?
 
 𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star |  צַפְרָא ṣap̄rā > صَبَاح ṣabāḥ (𓂧 𓍯 𓅱 diva / star )  

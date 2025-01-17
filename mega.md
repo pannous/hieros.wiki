@@ -34,3 +34,5 @@ magaling ma[[great]]
  𐎎𐎂𐎄𐎍 mgdl מִגְדָּל migdal ma.godol megatall maketall < გოდოლი godoli կոթող kotʿoł ⇔ 𓋴𓇬𓈖𓏌𓊅𓉐 tower  
 
 𒀉𒌇 a₂tuku  atuku powerful able-bodied tüchtig ≈ күчтүү küçtüü 𐌼𐌰𐌷𐍄𐌴𐌹𐌲𐍃 matuku mighty #igigallu;lē'û 力 
+
+𓅔 𓏮 𓄛 | giraffe | Berber: maɣɣar  <> mega <> ɣɣar is associated with height or greatness ☑

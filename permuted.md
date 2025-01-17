@@ -97,3 +97,5 @@ cloth 	𒅅𒁷	ik-tin	кездеме kezdeme ткані́на tkanína туҡы
 𒈾𒆏𒋾 na-kap-ti कनपट्टी kanᵊpaṭṭī 𓎼 𓌳 𓄿 𓄹 an@cepter "temple"  
 
 𓋴 𓐟 𓄿 𓅓 𓏏 𓁸 | lock of hair | saç tutamı ≈ xidhmo timo  𓏏 𓅓 𓁸 permuted
+
+𓂝 𓊪 𓆷 𓄿 𓇋 𓇋 𓆣 | beetle | permuted 𓆷 𓄿 𓇋 𓇋 𓊪 𓂝 𓆣 scarabeetle scarabée @ LAT+FR!

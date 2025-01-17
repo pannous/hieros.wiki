@@ -88,6 +88,7 @@ also see [[wanderwort]]
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
 𒐊𒈾𒀝𒆠𒋢 inakisuʳ اِنْكَسَرَ inkásar (cut off) ⇔ Kaiser Schnitt  
 𓎛 𓃀 𓋴 𓋳 hrbs > halbis yalbis להלביש lehalbish يلبس "clothe"  
+𓅓 𓂠 𓈗 | waters | מים maim 
 
 # Egyptian locations
 Many Egyptian locations have their names derived from ancient names:  

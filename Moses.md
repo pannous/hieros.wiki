@@ -105,3 +105,5 @@ my lords
 𒁕𒀀𒀀𒉏  𒊏𒁉𒅎 𒊭 𒊭𒈨𒂊 𒅇 𒅕𒍣𒁴 𒈪𒊭𒊑
 da-a-a-nim ra-bi-im ša šamê u3 irṣitim mi-ša-ri 
 the almighty judge in heaven and earth, 
+
+𓅓 𓂠 𓅱 𓈖 𓆑 𓀀 𓏥 | garrison, (palace) guard, protector (of poor) | Mäzen Gaius Maecenas Etruscan

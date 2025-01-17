@@ -2,6 +2,8 @@
 
 [[𓊃]] sys [[syn]] … [[𓋭]] [[𓋉]] [[𓋊]] [[com]]
 
+𓋴 𓇑 𓇑 𓈖 𓈖 𓏏 | likeness | synnat… similarity 𓏇
+
 [[con]]  
 
 [[send]] 𒈾𒋙𒉌 na'šuni™  bring (an/syn…)  

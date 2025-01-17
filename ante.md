@@ -121,3 +121,16 @@ Tocharian A [nātäk](ntr) “lord” (female counterpart nāśi “queen”; cf
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | need @ Uralic  呢啲 nīdī neīdī ēnei jene
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämät @ Uralic
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämliche nazur : na'ur : nar nieser vs dieser?
+
+𓅓𓂝𓅓𓂝 among [[ante]] 
+𓅓 𓂝 𓅓 𓂝 | (preposition) among, therein | mayan @ PERS! ⋍ among +++  
+𓅔 𓏮 𓄛 | giraffe | <> анаш anaş ⲁⲛⲑⲉⲣⲟⲥ antheros
+𓅔 𓏮 𓄛 | giraffe | indlulamthi 𓅔 𓏮 𓄛 du2lam.tier ??
+𓅔 𓏮 𓄛 | giraffe | Cameleopard (?)
+
+𓂝 𓈖 𓂝 𓈖 𓀁 | complain, complaint | 
+
+𓂝 𓈖 𓈖 𓂻 | turn back | un¬ ante
+𓂝 𓈖 𓈖 𓏏 | rump | anca @Portuguese +++ <> hinder hinter <> 𓄖 back
+
+𓂝 𓈖 𓂧 𓅪 | few, scarcity, fewness, be diminished |

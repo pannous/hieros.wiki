@@ -76,3 +76,6 @@ my elder brothers
 𒀝𒁀𒀀 ag-ba-a gebat "command" ⇔ Allahu akbar (mighty)?  
 
 abigal  [FUNCTIONARY]  𒀀𒁉𒃲;𒀀𒉈𒀀𒃲;𒀀𒁉𒅅;𒀉𒁉𒅅  a-bi-gal ;  a-bi2-a-gal ;  a-bi-ĝal2 ;  a2-bi-ĝal2  "person associated with funerals" #qabbiru  #abigallu •Abbe!  
+
+# [[mega]]
+𓅔 𓏮 𓄛 | giraffe | Berber: maɣɣar  <> mega <> ɣɣar is associated with height or greatness ☑

@@ -24,3 +24,5 @@ vs
 
 𒄱 ar₂ achter "behind"  
 𒄱 ar₂ "over" 𒄵 BIR 𒂊𒄵 e-bir ≠ 𒋝	SIG aşağı 𒉺𒅁 sab sub "below"  
+
+𓂝 𓍼 𓇋 𓇋 𓇳 | last day of the month | a-Ziera / ~ Orgia <> achter

@@ -298,3 +298,7 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𓂧 𓇋 𓃀 𓃯 | hippopotomus | dhippo(d) di-pot*2 = hippopotamus reverse ++
 
 𓂧 𓅓 𓌪 | be sharp, sharpen, pierce (sky) | mātre @ Tocharian !! mài ++  vs akwatse √wetz 𐍈𐌰𐍃𐍃𐌴𐌹
+
+𓈖 𓐍 𓆼 𓄿 𓐍 𓆼 𓄿 𓌅 | flail | nine-tails @ neger ?  دوگن döğen 𓌅 𓄿 𓐍 𓆼 𓈖 reverse
+
+𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | tykvoaᵘˢ τυρκουάζ tyrkouáz  reverse! 

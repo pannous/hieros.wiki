@@ -22,3 +22,12 @@
 𒈤 = 𓄂 in 𒈤𒊑 maḫ-ri 𓅓 𓄂 𓏏 𓏤 "before" im Vorsitz ⇔ mayor 𓅓 𓂋  
 
 𒌑𒈠𒄭𒅕 u2-ma-hi-ir a'mayor "command"  
+
+
+𓅔 𓏮 𓄛 | giraffe | Berber: maɣɣar  <> [[mega]] <> ɣɣar “high, [[great]]” ☑ ≈ geriyamey 
+𓅔 𓏮 𓄛 | giraffe | <> [[Amun]] Ammun Tier? <> mammal?  Nubian ma- roots for tall creatures.
+𓅔 𓏮 𓄛 | giraffe | <> анаш anaş ⲁⲛⲑⲉⲣⲟⲥ antheros <> mayor
+𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe
+
+𓅓 𓂋 𓋮 𓅱 𓀁 | caravan leader | [[mayor]] 𓋮 𓅱 𓀁 
+𓅓 𓂋 𓋮 𓅱 𓀁 | caravan leader | Mir-e-Karwan (میر کاروان) Persian

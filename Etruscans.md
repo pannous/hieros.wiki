@@ -172,3 +172,5 @@ Apulu (from Greek Apóllōn)
  ```  
 https://en.wikipedia.org/wiki/List_of_Etruscan_names_for_Greek_heroes See also  
 https://en.wikipedia.org/wiki/List_of_Etruscan_mythological_figures  
+
+𓅓 𓂠 𓅱 𓈖 𓆑 𓀀 𓏥 | garrison, (palace) guard, protector (of poor) | Mäzen Gaius Maecenas! +++

@@ -24,3 +24,7 @@ ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord o
 
 𒍝𒅈 sà-ar 𓎼 𓂋 𓍅 𓆭 | liar | 
 𒍝𒅈 liar
+
+𓋴 𓇋 𓎛 𓃶 | noble, dignitary | Sir < SaHerr,Syrer,Sahar zar <> sacret
+𓋴 𓇋 𓎛 𓃶 | noble | šarīf شريف "noble" <> [[sheep]]
+𓋴 𓇋 𓎛 𓃶 | noble | [[sir]] [[syrer]] [[super]] "noble" <> 𒋓 ŠIR 𒁍 SÍR  

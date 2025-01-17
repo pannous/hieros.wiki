@@ -80,3 +80,5 @@
 𒋰 dab₂ #tāpalu doppel [[double]] •di-pair
 
 𒐊𒈾 𒈠𒄯 ina maḫar 𓅓 𓄂 𓏏 𓏤 | in front of, before | 𒈤 𒌨 maḫu 𓌳 𓄿 𓇋 𓃬 maru
+
+1 / 𓄖 ≈ 𓂝 𓈖 𓈖 𓏏 | rump | anca @Portuguese +++
