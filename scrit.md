@@ -2,6 +2,9 @@
 
 𓏞 𓏟  
 
+𓋇 𓏏 𓁐 | (divinity) Seshat (goddess) | •Scrwty ≈ Safkhet 𓋴 𓆑 𓐍 𓏏 ? (Alternative form)
+𓋴 𓈙 𓄿 𓏏 | (divinity) Seshat (goddess) | •sšrt scrit see  𓊃 𓈙 𓏞 𓏝 [[scribe]]
+
 𒊬𒌑 sarú™ inscribe
 𒅆𒋛𒀀 ši-ṭir •šcriṭir inscribed
 𒊭𒋫𒊒 	šaʳ-ṭa-ru scriter "write"
@@ -113,3 +116,6 @@ mu-šá-re-e an-né-e šaṭ-ru
 em.screive année šaṭru
 recorded on this inscribed object
 
+
+𓋴 𓈙 𓄿 𓏏 | (divinity) Seshat (goddess) | •sšꜣrt see scrit
+Sascha Са́ша (Sáša, “Sasha”), a pet form of Алекса́ндра (Aleksándra, “Alexandra”/“Alexander”) 

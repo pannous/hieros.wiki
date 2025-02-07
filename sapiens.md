@@ -11,6 +11,8 @@
 
 𓋴 𓃀 𓀁 𓈖 𓎡 | •causal form of  
 
+הַסְבָּרָה ḥasabar : think, reckon ≈ ה savoir 𓋴𓃀𓄿𓇼𓇳
+
 𒅆𒁍𒌓 ši-bu-ut šībūt "testimony"
 
 𓇼 ≈ 𒀭 in 𓋴 𓃀 𓇼 sapiENt [[sapiENs]] 𒀭 AN ≈ EN  

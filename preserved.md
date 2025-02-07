@@ -86,9 +86,12 @@ also see [[wanderwort]]
 𒉏𒊒 nim-ru 𒊊𒌉 nemur  נִמְרָא nimrā 𓃮 “leopard”  𓌳 𓅱 𓃬 •nwmrw  
 𒈠𒁖𒆪 madakku مِدَقَّة midaqqa "pestle"  
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
-𒐊𒈾𒀝𒆠𒋢 inakisuʳ اِنْكَسَرَ inkásar (cut off) ⇔ Kaiser Schnitt  
+𒐊𒈾𒀝𒆠𒋢 inakisuʳ اِنْكَسَرَ inkásar (cut off) ⇔ Kaiser Schnitt 
+
+# Egyptian words in Hebrew
 𓎛 𓃀 𓋴 𓋳 hrbs > halbis yalbis להלביש lehalbish يلبس "clothe"  
 𓅓 𓂠 𓈗 | waters | מים maim 
+𓋴 𓐪 𓂧 𓀀 | sail | שייט shiyét שַׁיָּט shayat שיט shait' 
 
 # Egyptian locations
 Many Egyptian locations have their names derived from ancient names:  

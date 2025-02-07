@@ -3,6 +3,7 @@
 𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker- ‘cut’ 𒊬𒌑 •script
 𒅆𒋛𒀀 ši-ṭir šcriṭir inscribed
 
+𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt  
 
 𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ *(s)ker “to cut” scratch ⇔ Schere ⇔ Schnitt  
 
@@ -11,6 +12,8 @@
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape out (inscription) | graph γραφή γράφω gráphō “scratch, carve”  
 
 𓍼	𓈙 𓂝 𓏏 | scroll | [[scrit]] script (𓂝 crp) Schriftrolle 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) |  
+
+𓋇 ≈ 𓋴 𓈙 𓄿 𓏏 𓁐 | Seshat | •sšꜣrt scrit script 𓋇 <> 𓄋 𓊪 𓏲 𓏏  
 
 The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?  
 𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” 𐀇𐁇𐀨 di-pte-ra  διψάρα dipsára  

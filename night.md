@@ -102,3 +102,5 @@ Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)
 𓎛 𓆰 𓈖 𓎡 𓇋 𓇋 𓏏 𓂢 𓋳 | bed, bier | shank, Schenke! @ night Kajüte Koje
 
 𓈖 𓎡 𓏮 𓀁 | meditate on, think about | √gnost @ night
+
+𓈖 𓎡 𓂺 | copulate | niquer FR +++

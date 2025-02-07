@@ -19,3 +19,7 @@ SunDra [𓇳](𓇳) Su'Ray सूर्य Re 日
 𓎛𓎛𓇳 dura ∞ 𓅘𓎛𓇳𓎛 eternal  
 
 ξandr Ξ xan san 三  Alaksandu, a king of Wilusa mentioned in a Hittite treaty, is quite similar to Homer's Paris, whose birthname was Alexandros.  
+
+
+Sascha Са́ша (Sáša, “Sasha”), a pet form of Алекса́ндра (Aleksándra, “Alexandra”/“Alexander”) 
+𓋴 𓈙 𓄿 𓏏 | (divinity) Seshat (goddess) | •sšꜣrt see scrit

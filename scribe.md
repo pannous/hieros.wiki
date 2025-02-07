@@ -4,6 +4,11 @@
 
 graph > فرح harf "letter" < ح ر ف ḥ-r-f  חָרַף ḥarap “to scrape, sharpen"
 
+𓈙 𓊃 𓐠 𓏯 𓏛 | scribe | ≈ szcriter? #šsꜣ 
+
+𓋇 𓏏 𓁐 | (divinity) Seshat (goddess) | •Scrwty [[scrit]] script
+
+
 𒈬 𒊬𒊏	mu-sar-ra	im-scarra	inscription	musara #musarû 
 𒈬𒊬𒌑  mu.sar-ú   im-scrúve inscribed 𒅆𒋛𒀀 šcriṭir 
 

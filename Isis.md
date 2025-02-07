@@ -34,3 +34,5 @@ NL11 [[𓈫]]   eleventh 𓃒 𓐎 Ka-heseb, Goddess Isis
 𓎯 𓎰 Bastet basket?  
 
 [[Ashur]]  
+
+𓋇 <> 𓊃 𓈙 𓈙 𓈖 𓆸 <> Susanna™ ? <> Isis / Esther ?   
