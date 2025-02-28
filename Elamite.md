@@ -46,7 +46,7 @@ Currently ≈ 385 signs, up from 358
 DOCUMENT ≈ dozen*khamsa 12*5 ≈ 𓎆 𓋴 𓏠 𓈖 ?  
 
 # Linear-Elamite Syllabary
-in ancient IAOUEH ≈ YHWH form as shown on "Syllabary Fragment"  
+in ancient IAOUEH ≈ YHWH form as shown on "Syllabary Fragment"  (tab size 4)
 
 5*12|I	|A	|ʷO	|U	|EЯ |𜎇 ø ʿ  
 ----|---|---|---|---|---|-----  
@@ -117,6 +117,8 @@ z 	𜒣	|𜏥	za|𜐇	ze|𜐎𜐌	ci|𜎄 	zo|𜑇	zu|
 𜓚 with stroke ≈ 𜐛𜒷 variant missing in font 𒈮  
 𜓟 ≈ 𜏪 ≈ __ Lamda 𜏔 la'medina  
 𜎑 ≈ 𜎎 missig / unprecise?  
+🝱̂ ≈ 𜒳 ≈ 𜒦 𜒑 𜒒 𜒌 𜒐 𜒍 𜒎   continuum
+
 
 # Added
 (not part of unicode, only private in [[font]])  
@@ -191,7 +193,7 @@ z 	𜒣	|𜏥	za|𜐇	ze|𜐎𜐌	ci|𜎄 	zo|𜑇	zu|
 𜎮 ≠ 𜎜 𜎝 𜎞 𜎟 𜎠 𜎭 𜓎 seem to be similar:  
 𜎼 𜏏 𜓗 𜏕 𜏑 𜓘 𜏭  
 𜓎 𜑃 𜎗 𜎘 𜎙 𜔀 𜎫  
-𜎭 𜎡 𜒮 𜒯 𜒳  
+𜎭 𜎡 𜒮 𜒯 𜒳   missing: ≈ 🝱̂ ≈ 𜒦 
 𜏐 𜏰 𜏒 𜏓 𜏔 𜓛 𜓜  
 𜒥 𜎟 𜒘  
 𜓢 𜓤  
@@ -246,10 +248,13 @@ W? 𜓐 𜐝 𜐛 𜓚 𜑐 𜒇 woman female feminine
 P 𜎯 𜎰 𜎱 𜑣 ! vs 𜓕 𜏩 !?  𜑣 ≠ 𜑠 𜑡 𜑢  
 H 𜎴 𜎳 𜎲 𜎯 P  
 𜎾 𜏀 𜎿 𜏁 𜎽 ≠ 𜒤 ≠ 𜏸 𜏹 ≠ 𜑤 𜑦 ki 𜐺 ku 𜑆 𜑇 zu  
-𜏁 𜎽 𜏏 𜏑 𜏒 𜏓 𜏔  
+𜏁 𜎽 𜏏 𜏑 𜏒 𜏓 𜏔 𜏐 
+𜏗 𜏘 𜎡 𜒯 𜒰 𜒮 𜐺 𜎧 𜑅 𜑆 𜑇 𜑈 𜓌 𜓍 𜏫 𜒲 𜒱 
+𜒳 ≈ 🝱̂ 𜒦 𜒑 𜒒 𜒌 𜒐 𜒍 𜒎   
+𜒔 ≈ 𜒜 𜒳 𜑔 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𜑙 𜑚 𜑜  
 𜎺 𜐩 𜒵? ≠ 𜐫 ? 𜐪 = 𜐬 clearly distinguishable  
 𜎺  𜏝=𜏛 tu  
-𜐩 𜐫 ka 𜎺 𜎻 ≈ 𓂓 ka 𜎵 in Harappa  
+𜐩 𜐫 ka 𜎺 𜎻 ≈ 𓂓 ka 𜎵 in Harappa Ϫ ϫ 
 𜐩 ≈ 𜐫 in  
 𜓢  
 𜏳 𜏴 𜏵 𜏶 𜏷 𜏸 𜏻 𜏽 𜏹 𜏺 𜏃 𜏼 𜓓 𜐰 𜒑 𜒦 𜓔  

@@ -25,6 +25,7 @@ consistently hidden 𓅓 im
 
 𓂋 𓅓 𓍿 𓀀 | humans | romancier 𓅓 𓍿 𓀀 Meute √motion meat 1000 connections :(
 𓂋 𓅓 𓍿 𓀀 | humans | 𓂋 𓍿 𓅓 𓀀 [[Haraham]] knowledgeable herdsman !
+𓂋 𓅓 𓍿 𓀀 | humans | #rmc <> Reonģa (Kemetic) renmin 人民
 
 𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits, Regiment / Rechter / Rackers / Rookies / rect-pers?  
 𓂋 𓐍 𓏏 𓏛 | knowledge, amount, number | ⇔ 1. the knowing 2. the numbers ⇔ “people”  

@@ -315,3 +315,5 @@ Haut ⇔ häuten
 
 𓃀 𓂓 𓇳 𓏭 | tomorrow, morning | •bvokare בֹּקֶר / בוקר bóker bwaker Wecker wake bewache <>
 𓃀 𓂓 𓇳 𓏭 | tomorrow, morning | صَبَاح ṣabāḥ 
+
+yoke => s'jockel ≈ Zügel

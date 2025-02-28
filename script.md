@@ -15,6 +15,9 @@
 
 𓋇 ≈ 𓋴 𓈙 𓄿 𓏏 𓁐 | Seshat | •sšꜣrt scrit script 𓋇 <> 𓄋 𓊪 𓏲 𓏏  
 
+𓏞 𓏟  ≈ 𓋴 + 𓈙 + 𓐍 𓇳 + 𓏌 + 𓇅 𓌉 𓎘 𓆸 / 𓇊 𓇉 𓇇 
+
+
 The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?  
 𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” 𐀇𐁇𐀨 di-pte-ra  διψάρα dipsára  
 𓅷 𓅱 𓍼 | book | पुस्तक pustaka <  𐎱𐎺𐎿𐎫𐎠 pavastā पवस्त pavasta  

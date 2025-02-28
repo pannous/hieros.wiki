@@ -188,3 +188,4 @@ alpha 𐤀𐤋𐤐 ʾlp al'phallos [[𓂹]]
 𜦾 ≈ α ≈ 𒁍 ≈ 𒀫 aˡbūru 𒀠𒁍 al-puʳ first [[proto]] character ᚠ Fehu ≈ Vieh  
 
 𒋩𒇀𒃻𒍇 ŠUR-GIGIR-ša₂-ULU₃  𒋩 ŠUR ≈ ša₂uru17 ≈ ζ Tauri  
+

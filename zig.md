@@ -1,7 +1,7 @@
 # zig
 
 𒂟 sig₅ sag₁₀ "zig zag" Zug
-ZIG 𒍨  
+ZIG  𒍨  
 ZIG3    𒍣  
 
 SIG₅ 𒂟 sag₁₀ Zug ZÁLAG  𓇓  

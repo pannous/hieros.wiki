@@ -1,10 +1,15 @@
-[𓂋](𓂋)  [[ma]]rub₆  
+𓂋 𓂏 𓂎	 
+𓂋 ⲣⲱ⳼ ⲣⲟ² rōᵗ < ⲧⲁⲡⲣⲟ tapro! ⲑⲣⲱϥ?  [[pro]] [[proto]] [[ratio]] [[rad]]  
+𓂋 рот rot 👄 🫦 🔴 red
+[[𓂋]]  [[ma]]rub₆ ruby 
 [[𒌙]]   ma.r mur murub₆ mouth / middle  
 [[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])  
-囗 kou kʲap@Luri Klappe  
-𒅗 kùl @ Sudanic
+囗 kou kʲap@Luri Klappe Kehle 
+𒅗 kùl @ Sudanic 𒅲	KA×LI 
 
-
+𒅗 pû
+al'pu > a'phu > afu አፍ af open 
+le'pu lip
 𒉿𒄿 PIᴿIˢ ƥresse "mouth" Fresse (lost plural) π 𓂋  
 𒉿𒄿𒋙𒉡 pi-i šú-nu Phressen "their mouths"  ( plural pronoun )  
 

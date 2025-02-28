@@ -19,6 +19,8 @@
 
 𓄣 corement Kamin Kerzen Herz = Heiz-Organ  
 
+#jb < אגב ʾḡḇ 
+
 # affection [[care]]
 ἀγαπάω agapáō > אגב ʾḡḇ >  𐎀𐎅𐎁 ảhb > אָהַב ʾaháḇ  أَحَبَّ ʾaḥabba al'haba love  
 а-гәаҧха-ра (a-g°apxa-ra, “to like, wish, love”) гуапэ (g°āpă), Kabardian гуапэ (g°āpă, “nice, cordial, pleasurable”),  

@@ -92,7 +92,7 @@ Rest does not follow, maybe 𓂜 𓈖 𓃹 𓈖 𓊃 𓂋 𓅱 𓇋𓇋 𓂻 <> 
 𓉔 𓈖 𓇋 𓇋 𓀠 | praise (of god or king) | 𒀭 … hymn
 𓉔 𓇋 𓇋 𓉔 𓈖 𓏌 𓅱 𓀤 | jubilate | Havah Nagilah ♩ ♪ ♫ ♬ 🎵 🎶  h l ḥ  
 𓉔 𓈖 … 𓈗 𓈖 𓄿   ḥ m q venismecha
-𓂋 𓏤 𓏲 𓏭   r b/ø l š mn Uru achim, belev same'ach
+𓂋 𓏤 𓏲 𓏭   r b/ø l š mn Uru achim, belev same'ach <> 𓎛 𓂝 𓏻 𓐝 haᶥm
 𓀠 𓏲 𓇓 𓈖  ᵏh ʷr/l š mn <> kyrie eleison Salam alaykum:
 𓇋 𓐩 𓁷 𓏤 𓎡 | hail to you | Hailoᵇkym alaykum <> Halaham 
 
@@ -122,7 +122,7 @@ Rest does not follow, maybe 𓂜 𓈖 𓃹 𓈖 𓊃 𓂋 𓅱 𓇋𓇋 𓂻 <> 
 
 𓋴 𓎛 𓂝 𓇋 𓇋 𓀠 | acclaim | <> shout cry saint?
 
-𓊹 𓇼 𓄿 𓀢 | praise God | 
+𓊹 𓇼 𓄿 𓀢 | praise God | just 𓇼 𓀢 in Aten Hymn
 
 Al Ham dul Allah! "alhamdulillah" 
 
@@ -174,8 +174,8 @@ Baraš'belohim?  Bharabham?
 Hor-Ahaᵐ	𓅃𓉻 ≈ 𓅃𓋹 𓁛 𓅊 𓅉 𓅅 𓅃 𓅄 𓅆 [[𓁛]] 𓁜 𓁝 𓁞 [[Horus]] 𓇳 Ra Hora Hera
 
 # Aten Hymn
-𓇼 𓀢 
- 󴣎 𓏸𓅃 𓈌 𓈌 𓎛 𓂝 𓏻 𓐝 𓈌 󴣏  Horu-ꜣḫ²…ḫam-ꜣḫ™
+𓇼 𓀢  ≈  𓊹 𓇼 𓄿 𓀢 | praise God
+ 󴣎 𓏸𓅃 𓈌 𓈌 𓎛 𓂝 𓏻 𓐝 𓈌 󴣏  Horu-ꜣḫ²…ḫaᶥm-ꜣḫ™  ≈ Haraham
  󴣎 𓐝 𓂋 𓈖 𓆑 𓐝 𓆄 𓅱 𓈖 𓏏 𓏻 𓐝 𓇋 𓏏 𓈖 𓇳 󴣏
  𓋹 𓆓 𓏏 𓇿 𓎛 𓇳 𓎛 
  𓇋 𓏏 𓈖 𓇳 𓋹 𓅨 𓏶 𓉳 

@@ -12,3 +12,5 @@ rechnen mit knoten
 𒊏𒂵𒁍 ra-ga-bu Ratgeber  
 𒊏𒂵𒁍 ra-ga-bu Recke √rick : [[ride]]  
 𒊏𒂵𒁍 ra-ga-bu messenger  
+
+𒄿𒌑𒃷 ᶜi-ú-kan y-ú-kan yoke 𑜒𑜢𑜀𑜫 ʼik هِجّ hijj окь 𐬫𐬎𐬎𐬀 yuua լուծ luc < рукь rukkˡʼ rig vs 𒍠 ZAG 
