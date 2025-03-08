@@ -88,3 +88,5 @@ Jibher:jbḥ 𓄑 ivory tusk
 𒅅𒆠𒅁 ik-ki-ip <> 𓂧 𓃀 𓄏 | horn | 𓄋 𓊪 𓏲
 𒅅𒆠𒅁 ik-kiʳip kerb- carve ≠ кров krov krev crúor ☑
 𒅅𒆠𒅁 gore (with horns) cornear coger ≠ ἔαρ éar
+
+𓃀 𓇋 𓎡 𓅅 | falcon | •baic.ter bicht: Harbicht / beak ⇔ bird, pick … / beak ⇔ horn ! 

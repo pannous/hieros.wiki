@@ -49,3 +49,7 @@
 𓅉 | Falcon of Gold | 𓅅 noble  𓅉 ≈ 𓅃𓋞 <> 𓋟 #nbw
 
 𓅅 𓅃 𓎟 noble horus ≈ 𓅉 𓅃 𓋞 <> 𓋟 #nbw
+
+𓃀 𓈖 𓏌 𓅂 | heron | ᵖbennurh™ ≈ Phoenix
+
+𓃀 𓈖 𓏌 𓅱 𓅣 | heron | ben.hurun !! ++?

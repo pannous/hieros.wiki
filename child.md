@@ -222,3 +222,6 @@ abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reve
 𓀔 𓈖 𓈖 𓄟 𓋴 <> 𒉌𒅆 ni-ši Menschen, children of men … [[human]]
 
 𒀭𒌉𒍣 Tamuz Dumuzu 󳍱 King Star under lion  
+
+# suck
+𓄟 مَصَّ maṣṣa μυζάω muzáōᵍ "suck" <> suckling child

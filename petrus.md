@@ -10,3 +10,5 @@
 𓁷 𓂋 𓏏 𓇯 | sky, heaven | protheus ⋍ Petrus
 
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 [[water]] / rain 
+
+𓃀 𓈞 𓊌 | heaven, firmament | <> petrus

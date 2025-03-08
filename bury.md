@@ -1,5 +1,7 @@
 # buryᵞ
 
+𓁀 supine elite vs 𓀄 flexed burial see [[𓀄]]
+
 𓃀 𓋴 𓆝 | bury | @ Sinuhe pohřbít θάπτω tháptō  
 𓃀 𓋴 𓆝 | bury | bestatten beerdigen ⇔ abstellen  
 𓃀 𓋴 𓆝 | • fish  
@@ -19,7 +21,7 @@
 𒆠𒁺	ki'tum₂ "bury" [[ge]]-[[tomb]] kiʳtum₂ kiʳˢtum₂ :
 
 𓈎 𓂋 𓋴 𓌟 𓁀 | bury | curse™ 𒆠𒁺	 kiʳtum₂ kiʳˢtum₂ <> christ 
-𓈎 𓂋 𓋴 𓌟 𓁀 | bury | <> grave 𒆠𒇲 dig 𒆠𒄯 scratch(earth)
+𓈎 𓂋 𓋴 𓌟 𓁀 | bury | <> grave 𒆠𒇲 dig 𒆠𒄯 scratch(earth) Gebahre:
 𓈎 𓂋 𓋴 𓌟 𓁀 | bury | ܩܵܒ݂ܹܪ qawer קָבַר kavár 𓈎 𓂋 কবৰ kobor قَبَرَ qabara “to bury”  ( 𓈎 qab? မြှုပ် hmrup )  
 𓈎 𓂋 𓋴 𓌟 𓀄 | burial | ⇔ [[𓌨]] [[ground]] 𓈎 𓈖 𓊃 | bury  
 𓈎 𓂋 𓋴 𓌟 𓀄 | burial | curse™  

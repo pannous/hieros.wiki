@@ -10,6 +10,7 @@ see [[KUR]]
 [[𒆡]] KI x BAD  𒁁  
 [[𒆠]] KI®  
 [[𒋼𒀀]] ⋍ 𒋼𒀀 = 𒋼 𒀀  
+[[𓏌]] Urne < hurn < corban vs burn
 
 
 𓈎 𓂋 𓏏 𓂂 | depression, hollow place | Grotte  

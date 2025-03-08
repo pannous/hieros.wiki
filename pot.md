@@ -1,4 +1,4 @@
-𓃀 𓇋 𓏏 𓎸 •pot  ποτήρ potḗr ⲁⲫⲟⲧ aphot "vase" Topf deep [[reverse]] <> [[cup]] [[jar]]
+𓃀 𓇋 𓏏 𓎸 •pot ποτήρ potḗr ⲁⲫⲟⲧ aphot "vase" Topf deep [[reverse]] <> [[cup]] [[jar]]
 
 𜎯 pi pithos 𜎰 po pot  
 𔕷 pa pot beaker base vase  
@@ -23,6 +23,7 @@
 [𓊛](𓊛) boat  
 𓎯 𓏏 𓏏		(divinity) Bastet Ⲟⲩⲃⲁⲥⲧⲉ [[𓎯]]  
 
+𓃀 𓇋 𓏏 | vase (in oval form) | pot / bathe / vase
 
 𒋼𒀀 𒉺𒌅 	kar pa-tu  
 𒋼𒀀 𒉺𒌅 	(clay) pot  

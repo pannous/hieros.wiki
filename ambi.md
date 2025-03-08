@@ -123,3 +123,5 @@ Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian
 𒉿𒇷𒁲𒅎 •maw-li-di-im مَوْلِد mawlid مِيلَاد mīlād 𓄟 𓅱 𓏏 •mislad
 𒉿𒇷𒁲𒅎 wa-li-di-im walidim وِلَادَة wilādaᵐ <> 𒌉 DUMUⁿ 
 𒉿𒇷𒁲𒅎 birth
+
+𓃀 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | ⲙⲛⲟⲧ mnot ⲙⲛⲟϯ pl mnoti ambi jambe  
