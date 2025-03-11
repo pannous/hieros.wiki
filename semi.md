@@ -16,6 +16,8 @@ scrotum / corpus 𓈎 𓄿 𓃀 𓄲 𓈇 (interior)
 
 [𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t sAta/dAta:daughter  
 
+𓂧 𓏇 𓇋 𓈅 | vicinity | δamīpa > समीप samīpa (demi>semi)
+
 Aa13	𓐛	rump?		sharp half  
 Aa14	𓐜	ramp?		bent half  
 Aa15	𓐝	phrt	Part	blunt half  

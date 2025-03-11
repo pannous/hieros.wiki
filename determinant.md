@@ -66,6 +66,13 @@ Words are often spelled out with different readings to the determinant:
 Possible confusions of specifiers with word reading:  
 𓃀 𓎡 𓎡 𓁸 | hair | back/black-hair?  
 
+# Silent me.ter?
+𓈓 [[Determinant]] for •perls •goods •metals •luxory…  teile goods stuff zeug things …
+𓇿
+𓇾
+𓏥
+𓏛
+
 # [[Bad Linguistics]]
 In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :  
 

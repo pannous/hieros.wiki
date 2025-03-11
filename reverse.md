@@ -302,3 +302,6 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𓈖 𓐍 𓆼 𓄿 𓐍 𓆼 𓄿 𓌅 | flail | nine-tails @ neger ?  دوگن döğen 𓌅 𓄿 𓐍 𓆼 𓈖 reverse
 
 𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | tykvoaᵘˢ τυρκουάζ tyrkouáz  reverse! 
+
+𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | <> ^^ ante-boundary ante-bottom ana-depth 
+𓂧 𓈖 𓃀 𓅱 𓈅 𓏥 | territories | δyn-boundary 𓃀 𓅱 𓈅 𓏥 

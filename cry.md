@@ -57,3 +57,5 @@ tear dakru lacrima ↔ ⲣⲓⲙⲓ ⲉⲣⲙⲱⲟⲩⲓ 𓁿	⇔ mir
 
 𒁀𒆪  ba-ku •be•[[cry]]  
 𒁀𒆪  to weep  
+
+𓂧 𓇓 𓅱 𓀁 | call (to) | √dicer cry > say

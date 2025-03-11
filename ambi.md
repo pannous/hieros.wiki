@@ -125,3 +125,7 @@ Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian
 𒉿𒇷𒁲𒅎 birth
 
 𓃀 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | ⲙⲛⲟⲧ mnot ⲙⲛⲟϯ pl mnoti ambi jambe  
+
+
+# 𓊪 ma.pa map
+𓂧 𓊪 𓆊 | crocodile | χειρόᵐp(sai) 𒁮 𒋚	 dam-šah تِمْسَاح timsāḥ [[ⲉ]] ⲉⲙⲥⲁϩ 

@@ -1,8 +1,15 @@
 # lead  [[metal]]
 
-
+𒀭𒈾 | Dina | tin < tingir > dingir : tingga @ Malay
 𒀭𒈾 | anna | lead ⇔ aqua [[𒀀]] ?  
 
+
+𓂧 𓎛 𓏏 𓏮 𓈓 | lead (metal) | ≈ le'ḫãd ++ <> lead leather low ɬaki™ ᎦᏂ le'gani™
+𓂧 𓎛 𓏏 𓏮 𓈓 | lead (metal) | Docht ≈ даш daš™ / taucht / kocht ?
+𓂧 𓎛 𓏏 𓏮 𓈓 | lead (metal) | χiḫ™ সীহ xih.at <> тӏухьи tʼux̂i itaîyka reverse <>
+𓂧 𓎛 𓏏 𓏮 𓈓 | lead (metal) | •tauch™ тугалга (khar) tugalga 𒀭𒈾 tingga ტყვია t’qvia also  “bullet”
+𓂧 𓎛 𓏏 𓏮 𓈓 | lead (metal) | •δaχa™ सीसक sīsaka (lead/tin) سېسه sesá << δhedá > desha даш
+𓂧 𓎛 𓏏 𓏮 𓈓 | lead (metal) | •cohatin қорғасын qorğasyn
 
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | Blei@Hannig @ Docht 𓎛?  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | titi @ Quechua  

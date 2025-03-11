@@ -174,3 +174,5 @@ Gemini   ♊  𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.gal²(min) "Great Twi
 
 𓈇 literally doubling:
 𓋴 𓇋 𓈖 𓐎 𓈇 | clay | صَلْصَال ṣalṣāl > seal, salt!
+
+𓂧 𓄿 𓂧 𓄿 𓂺 | masturbate | دەست پەڕاندن dest perrandin (euphemism doubling)
