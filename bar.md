@@ -30,3 +30,5 @@
  βρέμω brémō  *bʰrem- fremō  bremen breme “famous; tempestuous”  roar (of waves) clash (of arms) shout, rage (of men)  
 
  ὑψιβρεμέτης hupsibremétēs the high-thundering one (epithet of Zeus)  
+
+ 𓃀 𓃀 𓏲 𓏮 𓄹 𓄹 | collar-bones | הבריח (עצם) ha-briach "bone of the bridge/bar"

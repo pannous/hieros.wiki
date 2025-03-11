@@ -26,3 +26,5 @@
 <?> ზურგი zurgi   𓐠 𓂋 𓏘   sꜣrꜣq “back” ⇔ neck  
 
 kokë, krye, krenë	kuck "Kugel" crown cranial "head" @ Albanian ⇔ Gurgel  
+
+𒅗 KIR₄ gu₃ Gurgel 𓂋 𓎫  גרון garon grt, gullet hunguriga 喉咙 ᵍhóulóng <> [[Kehle]]

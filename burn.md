@@ -3,6 +3,8 @@
 𒉈 bar₅ne burn בעירה be'irah 
 𒉋 bir₉ne brenne  
 
+𓃀 𓂋 𓃀 𓂋 𓊮 | boil | boil [[doubling]] <> burn/brenn
+
 𓉔 𓅱 𓏏 𓊮 | be burnt | ⇔ [[heat]]  
 𓉔 𓅱 𓏏 𓊮 | be burnt | להבות lehavot لهب  <> 𓂋 𓎡 𓎛 𓅱 𓊮 | flames | •rekhaw™ 
 𓉔 𓅱 𓏏 𓊮 | be burnt | ārdēre ≠ cremāre  
