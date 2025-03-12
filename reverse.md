@@ -305,3 +305,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | <> ^^ ante-boundary ante-bottom ana-depth 
 𓂧 𓈖 𓃀 𓅱 𓈅 𓏥 | territories | δyn-boundary 𓃀 𓅱 𓈅 𓏥 
+
+𓈙 𓈖 𓍶 | ring | ᶴunazë  ᶴআঙুঠি aṅuthi [[reverse]] ?

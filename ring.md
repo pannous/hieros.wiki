@@ -1,10 +1,13 @@
 see  
 [[𒄯]] ḪAR "ring"
 [[𓐍]] [[circle]] [[kur]] cringe  
+[[𓍰]] [[𓍲]]
 [𓋪](𓋪) Kreis
 [[𓍶]] 𓍲 𓈖 𓏌 𓍶 #semiri [[𒄯]] 
 [𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ sank™  
 [[𒉭]] RÍN ring/egg shape  
+𓈙 𓈖 𓍶 | ring | seng @ Malay singsing sising cincin  ចិញ្ចៀន cəñciən
+𓈙 𓈖 𓍶 | ring | Schnür/Senkel
 
 𒋗𒄥	šu-gur šugur #šugurru cygyr gyűrű кальцо́ kalcó κύκλος kúklos cearcall [[circle]]
 𒂠𒄥 ešgur sgyro "ring" ≈ cheiro

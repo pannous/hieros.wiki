@@ -11,6 +11,9 @@ ponder in 𔑂 penta 5 𔐨 𓂬
 
 𒌋𒋗  šuš-šu 
 
+𓍰 zone 𓊃 𓈖 𓏏 𓍰 ⇔ ზომავს zɔm zome ⇔ ∑ sum sym syn 𓋴 𓈖 𓍿 𓍰 count 𓍰𓏏 𓌓𓏏𓏤 MEASURE  
+𓍰 count² calculate [[NL]]
+
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | tanga @ Bantu  
 𓍿𓈖𓌙𓅯𓏌𓅱𓏜 count², quantity > ƙidaya @ Hausa  
 𓍿𓈖𓌙𓅯𓏌𓅱𓏜 taodin تعدين [[you]] count  

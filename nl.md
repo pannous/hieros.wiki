@@ -60,3 +60,5 @@ The Assyrian colonists and traders who were present in Anatolia at this time ref
 𓈖 𓅘 𓎛  Nubian ⇔  Libyan in Lotus bud  𓅘  𓎛  𓃀  𓏏  𓆹   ⇨ 𓆸  [[NL]]
 
 𓃀 𓈖 𓈖 𓏏 𓈒 𓏥 | pellet | pellet (𓈖:L) +++
+
+𓍰 count² calculate [[NL]]
