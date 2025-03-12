@@ -73,6 +73,9 @@ Possible confusions of specifiers with word reading:
 𓏥
 𓏛
 
+# ending?
+𓏲 vs [[𓍢]] -ant -ing -ung …
+
 # [[Bad Linguistics]]
 In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :  
 
