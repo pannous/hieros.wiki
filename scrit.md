@@ -26,6 +26,7 @@
 𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  ⇔ script  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt  
 𓍼	𓈙 𓂝 𓏏 | scroll | scrit script (𓂝 crp) Schriftrolle 
+𓈙 𓆑 𓂧 𓅱 𓍼 | papyrus roll, register | •šrfdtu scrit schrift
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant|χειρit™ > scrit Schrift script  ⇔ write [[𓏟]]  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant|cherīd™ drīt > reed [𓇅](𓇅) 𓏞  
 𓂧 𓇋 𓇋 𓏏 𓇇 | papyrus plant| ≠ deed (sic) dates dict [[dice]]  
@@ -36,6 +37,7 @@
 𓆱 𓐍 𓏏 𓌫 𓂡 | carve, engrave |  
 𓄿 𓄡 𓂝 𓂷 | scratch, scrape, carve, engrave | a'scra™…  
 𓋴 𓄡 𓎡 𓂋 𓐬 |	decorate, adorn, burnish | [[s]]'[[carve]] sticker  
+
 
 
 𒍣𒅅𒊒 zi-ik-ru zikru ज़िक्र zikr ذِكْر ḏikr "name, mention" <>
@@ -119,3 +121,6 @@ recorded on this inscribed object
 
 𓋴 𓈙 𓄿 𓏏 | (divinity) Seshat (goddess) | •sšꜣrt see scrit
 Sascha Са́ша (Sáša, “Sasha”), a pet form of Алекса́ндра (Aleksándra, “Alexandra”/“Alexander”) 
+
+# scarab
+𓋴 𓍑 𓏏 𓅱 𓋩 | seal | σφραγίδα sfragída σφραγίς sphragís (𓍑 phyro) sap

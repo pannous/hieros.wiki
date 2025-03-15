@@ -33,6 +33,8 @@ caper capra •gabros •kaɸrāxs •hafraz •kápros κάπρος •kápras 
 𓈋 gap ġeap ġeap [[ge]]opening ⇔ capri/corn > gavrⁿ > [[horn]] 𓈋 ⇔  
 𓇬 𓈋 𓏌 | goats | goayr gavr caprã chèvre Schaf 𓈉 ⇔ 𓈋 gorge > каир kajir քաղ kʿał  
 
+𓈙 𓆑 𓈙 𓆑 𓏏 𓄅 | ram's head | Schaf sheep™ <> cheps cephalos Sebastian 
+
 #kaparru herder chaperon Schäfer shepherd sheepherder  
 𒃮𒊏 KAB.RA gab2-ra #kaparru  
 𒃮𒁇 KAB.BAR gab2-bar #kaparru  

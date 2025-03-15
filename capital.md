@@ -1,4 +1,7 @@
-# 𓁶 𓊪 top ⇔ Haupt [[𓁷]] capital
+# 𓁶 𓊪 top ⇔ Haupt [[𓁷]] capital [[head]]
+
+𓃾 | cow | ≈ Kopf?
+𓈙 𓆑 𓄅 | ram's head | Schaf Schopf sheep ™ <> cheps cephalos Sebastian 
 
 capital > cephal [[Kopf]]  
 capital > Haupt > head  

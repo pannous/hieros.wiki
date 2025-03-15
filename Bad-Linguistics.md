@@ -265,3 +265,7 @@ dziewięć девѧть *devętь  ultimately from Proto-Indo-European *h₁néw
  تَرَامُح tarāmuḥ ⇔ trauma  τραῦμα (traûma, “wound, damage”) ≠ τιτρώσκω (titrṓskō, “to wound”)  
 
 اَلْمُشْتَرِي al-muštarī "Jupiter" … secondary etymology [[Bad-Linguistics]]
+
+
+𓈙 𓈖 𓆓 𓏏 | Nile acacia tree | ϣⲟⲛϯ šonti 𒊭𒄠𒂅 šamṭu samṭu #snḏt 
+𓈙 𓈖 𓆓 𓏏 | Nile acacia tree | <> santʃʼat 𓐡 𓏏 𓏥 respect 𓋴 𓐩 𓈖 𓆓 𓅾 respect? (Wiki) wtf

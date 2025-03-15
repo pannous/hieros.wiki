@@ -92,6 +92,8 @@ also see [[wanderwort]]
 𓎛 𓃀 𓋴 𓋳 hrbs > halbis yalbis להלביש lehalbish يلبس "clothe"  
 𓅓 𓂠 𓈗 | waters | מים maim 
 𓋴 𓐪 𓂧 𓀀 | sail | שייט shiyét שַׁיָּט shayat שיט shait' 
+𓈙 𓈖 𓆓 𓏏 | Nile acacia tree | šanṭu سَنْط sanṭ •shindta > שטא שִׁטָּה shittah acacia < tasent @ Berber
+𓋴 𓍑 𓏏 𓅱 𓋩 ≈ 𓂭 𓅱 𓏏 𓍶 | signet, seal | #ḏbꜥwt “signet” טַבַּעַת tabá'at 
 
 # Egyptian locations
 Many Egyptian locations have their names derived from ancient names:  

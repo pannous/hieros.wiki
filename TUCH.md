@@ -26,6 +26,8 @@
 𒀜 𒆤 | adkid | ткач tkač tkalec Schalk тоқушы toquşy @ Tuch tech  
 𒋺 ≈ 𓌦 TAK₄ ≈ Tuch in 𒋺 kid2 ≈ 𒆤 kid  
 
+𓆓 𓅱 𓏏 𓋯 | •textile | in 𓈙 𓈖 𓆓 𓅱 𓏏 𓋯 | kilt, apron | Sünder…Tuch סִינָר sinár.textile 
+
 tuch ≈ tier in 𒄑𒈦𒁰  ĝeš maš-dara₃   mašdara inscription 𒈦 MAŠ ⇔ [[mask]] [[skin]]s  
 
 𓄥 𓏏 𓉻 𓏏 | a textile fabric | Samt?  

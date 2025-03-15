@@ -17,6 +17,8 @@
 [[𐀊]] (i)ja(n) yǎn 𒐊 𒅔 i.in eyen ain ghazal عَايَنَʿāyana "see" gaze  
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮  
 
+𓇌 eye <>
+
 𒅆𒈫 #eni •eyni •yeni yǎn 眼  
 
 𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye  

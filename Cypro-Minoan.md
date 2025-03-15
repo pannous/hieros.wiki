@@ -350,7 +350,7 @@ w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo
 z- 𐀼 za 𐀽 ze 𐀿 zo  
 
 Slightly adjusted:  
-𐀀 Haᵐ 𐀁 Heᶴ 𐀂 Hyᵍ 𐀃 Hoⁿ 𐀄 Ḫuᵐ  
+𐀀 Haᵐ 𐀁 ᶴHeᶴ 𐀂 Hyᵍ 𐀃 Hoⁿ 𐀄 Ḫuᵐ  
 
 [[Anatolian]] Hieroglyphs ≠  
 

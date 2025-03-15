@@ -1,6 +1,6 @@
 see [[KUR]]
 [[𒆳]] KUR  
-[𓈍](𓈍)  
+[𓈍](𓈍) ⲕⲁϩⲓ ground 
 [𓂓](𓂓)  
 [[𓌨]] ϧⲁⲧⲁⲣ⳼ katar κατά katá hinter  
 [[𓇥]] Korb  

@@ -1,4 +1,5 @@
-[𓈗](𓈗) marine maim 𜎐 𜎑 𜎎 "sea" "water" ⇔ 海 ≈ 每 meǐ  
+[[𓆳]] #mḥ maim (flood water)
+[𓈗](𓈗) marine 𜎐 𜎑 𜎎 "sea" "water" ⇔ 海 ≈ 每 meǐ  
 [[𒈝]] NUM 𓈖 nem λιμήν limḗn ≈ marsa (harbor)  
 [[𒈝]] in 𒅗𒈝 tê-mar תָּמָר tamár Dattel
 [[𒈱]][[𒋞]] MUR7 	MURGU 𓌻 𓂋 𓈘 river, way  𒋟 𒅆	se₁₁ se₂₈ <> sea / see

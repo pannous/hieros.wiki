@@ -427,3 +427,6 @@ The founder of the First Dynasty of kings of Argos, Inachus is said to have died
 
 ** Much confusion between Gods, Demigods and later persona:
 Apiôn the grammarian, born in Upper Egypt, lived at Rome in the time of Tiberius, Gaius, and Claudius: Tiberius called him by the nickname of “cymbalum mundi”. As leader of the anti-Jewish movement, Apiôn was later attacked by Josephus in his Contra Apionem. The quotation from Apiôn appears to derive in part from the History of Ptolemy of Mendés: see Tatian, Or. adversus Graecos, § 38, in Migne, Patrologia Graeca, vi. 880-882, and in Miiller, F.H.G. iv. p. 485 (quoted in F.H.G. ii. p. 533). (Ptolemy of Mendés dated the Exodus to the reign of Amésis, who was contemporary with Inachus. Apiônin the fourth volume of his Aegyptiaca (in five volumes) stated that Auaris was destroyed by Amésis.) Much matter must have been common to the works of Ptolemy of Mendés and Apiôn: cf. Africanus in Eusebius, Praepar. Evang. x. 10, ‘‘ Apiôn says that in the time of Inachus Moses led out the Jews’’. Cf. Fr. 52, 1, 53,9: 4 The founder
+
+𓍷 𓈎 𓃭 𓇋 𓍯 𓊪 𓄿 𓂧 𓂋 𓄿 | Cleopatra | #qrwjwꜣpꜣdrꜣ Κλεοπάτρα “glory of the father” 
+𓍷 𓊪 𓏏 𓍯 𓃭 𓐝 𓇌 𓋴 | Ptolemaios | Πτολεμαῖος Ptolemy

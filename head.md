@@ -5,6 +5,9 @@
 󲇀 󲈉 󲈅 󲊉 󲇌 󲉤 󲉼 󲈠 󲈥 󲇃 󲊽 󲃀 󲋻 󲍡 󲁡 󲁤 󲁥 󲁦 󲁧 󲁮 󲁯 󲁰 󲁱 󲁬 󲁪  󲍅 󲎷  󲊛 󲎫 󲌍 󲎚 󲎲  
 󲈵 󲃴 󲃵 󲃶 󲃷 󲃸 󲃹 󲃺 󲃻 󲃼 󲃽 󲃾 󲃿 󲎧 󲏔 󲍛 󲎯  󲉅 󲉄 󲅻  
 
+𓃾 | cow | ≈ Kopf?
+𓈙 𓆑 𓄅 | ram's head | Schaf Schopf sheep ™ <> cheps cephalos Sebastian 
+
 PIE √ḱerh₂- 	sere	𐭫𐭥𐭩𐭱𐭤  سر sar	"head"  
 
 kokë, krye, krenë	"kuck "Kugel" crown cranial "head" @ Albanian ⇔ Gurgel  

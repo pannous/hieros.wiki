@@ -1,5 +1,6 @@
 [𓄋](𓄋) capital  𓄋  ⲧⲁⲡ tap ⇔ tip [[Top]] 𓁷 > dup super  
 𓃾 𓃿 α al.Phal < kai.bull < cow[[bull]] < karpar > cephal [[cop]] > ops  [[up]]  
+𓄅 Schopf 𓈙 𓆑 𓄅 <> 𓈙 𓆑𓄆 σεβασμός
 𓁷 [[super]] > cephalo  
 𓁶 kai = head @ Hausa  ⇔ xi? maximus  
 𓅿 goose ⇔ Kopf?  
@@ -15,6 +16,7 @@
 𓎛 𓂝 𓄻 𓏥 | body | khor[[bone]] •corpon [[corpus]] Körper Brust[[korb]]  
 𓎛 𓂝 𓄻 𓃒 | all people | [[herd]] ⇔ [[head]]s / bodies  
 
+𓈙 𓆑 𓈙 𓆑 𓏏 𓄅 | ram's head | Schaf sheep™ <> cheps cephalos Sebastian 
 
 𒅗 ≈ 𒉺𒅁 [[sab]] Schopf
 # cop < [[corpus]] 𓃾 𓃿 carpar 𓃒 ⇔ 𓃶 𓃙 [[capre]] carput capital Schädel

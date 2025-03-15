@@ -11,6 +11,8 @@
 
 𓈙 𓆑 𓄅 Schaf [[sheep]] σέβας sevas "awe, reverence, wonder" <> schau? 𓁿 𓂀
 
+𓈙 𓆑 𓈙 𓆑 𓏏 𓄅 | ram's head | sheep™ <> cheps cephalos Sebastian Kopf
+
 Alshat (ν Capricorni) الشاة al-shāṭ “the sheep”
 
 𓃛 𓃙  ewe अवि avi 𒇻𒅖 ḫāwis *h₂ówis Schafies 
