@@ -81,3 +81,5 @@ húsbóndi husbond poon Hausherr  𐍆𐍂𐌰𐌿𐌾𐌰 ⇔ сто́пан st
 𒉺𒋫𒄣 	pa-ta-qu pyutk Tocharian +++  
 𒉺𒋫𒄣 	pa-ta-qu pyutk > վիճակ vičak ⇔ עיצב itsév πλάσσω plássō  
 𒉺𒋫𒄣 	create, to shape  
+
+𓎆 𓎆 𓎆 𓃀 𓇋 𓇋 𓏏 𓉐 𓏪 | House of the Thirty | 

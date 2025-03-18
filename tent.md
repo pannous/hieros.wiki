@@ -1,5 +1,7 @@
 surprisingly diversive words : old roots, not [[wanderword]]  
 
+𓎓 𓏏 𓉐 | byre | ⇔ tent 𓎆
+
 𓄚 𓈖 𓋳 "tent"  
 
 𓄚 𓈖 𓋳 σκανά skaná σκηνή skēnḗ σκηνή skiní ⇔ [[skin]]s  

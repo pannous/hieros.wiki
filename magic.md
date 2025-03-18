@@ -35,6 +35,9 @@ emeĝarĝarₓ  (|KA×(ME.GAR.GAR.RA)|) Magierer
 𓋾 Herrscher Häscher  (ruler pursuer)  
 𓋾 Maga / Hexa Hexerei ⇔ mega, maha, exa  
 
+𓎛 𓂓 𓏛 𓏪 𓀭 | god of Magic | •Ḫirka ≈ Circe!
+𓎛 𓂓 𓇋 𓇋 𓏛 𓀭 | magician | Hexer 
+
 [𓎂](𓎂)  
 
 

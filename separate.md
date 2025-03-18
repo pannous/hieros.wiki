@@ -95,3 +95,5 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 ≈  
 𒐊𒊺𒅁𒁉𒊒 i-še-eb-bé-ruᵗ  
 𒐊𒊺𒅁𒁉𒊒 separate, break (bone)  
+
+𓎘 𓎛 𓀔 | wean, weaned child | sevrer < [[separate]]

@@ -1,6 +1,6 @@
 # math [[Maat]] Ma'at 𓁦 Wahrheit
 
-𐙁 MA 𓐒 𓋬  
+𐙁 MA 𓐒 𓋬 𓅑 Mut 𓂤
 
 ⇔ 𓍆 [[measure]] meter [𓌼](𓌼)   metric  
 

@@ -69,3 +69,5 @@ unagga (musen) = garibu, 'raven'
 # 𓅆 robber [[rob]]
 ر ب ح	r-b-h	rob:gain, profit, success, victory ⇔ rapture  
 ر ب ب	r-b-b	rebe:rise:grow rabbi:master  
+
+𓎛 𓂝 𓄿 𓀜 | грабі́ж hrabíž > Raub, rob @ Rabe

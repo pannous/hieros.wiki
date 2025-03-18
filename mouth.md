@@ -46,3 +46,5 @@ le PUᵏ > lip pu.al bu𓂋
 𓂋 𓊪 𓂝 | noble, heir | მეფური mepuri (𓂋:mouth) მეფის mepis სამეფო samepo  
 
 𓅓 𓂝 𓆓 𓂧 𓐦 𓂡 | hit, strike (the mouth in funerary ritual) |  
+
+Hungarian: mondta → he said, mond → he says

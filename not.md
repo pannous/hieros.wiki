@@ -161,3 +161,5 @@ She's not my wife.
 
 𒈬𒉈𒄴 mu-ne-iḫ √night მიჩუმება mičumeba
 𒈬𒉈𒄴 quieten
+
+-nutsuz = without @ Turk

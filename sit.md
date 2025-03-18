@@ -125,3 +125,7 @@ OE sik settled down, established: si-ik es faßte Fuß (?).
 
 𓀁 [[sit]] in
 𓈖 𓎛 𓀁 | pray for, prayer | 𒉆𒋖 namšita 𒋖 
+
+𓐍 𓂸 𓏏 𓏪 𓀁 | intend, plan | consider 𓀁 sit
+
+𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | (collective n.) foreigners | परदेशी pardeśī.tan

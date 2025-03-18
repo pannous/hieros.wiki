@@ -6,7 +6,10 @@ It seems to be intricately connected to hymns, songs and jubilations:
 
 𓁏 Halaham ≈ 𓉔 𓄿 𓏲 𓏛 𓏥 𓉔 𓈖  Hairu'hamun ≈ [[Horus]] Hymn 𓀠 𐩠 Hail [[Amun]] 
 
+𓎛 𓂝 𓀠 𓏜 | rejoice | 𓂓 χαρά khará hurrah hurray 
+
 𓉔 𓇋 𓇋 𓉔 𓈖 𓏌 𓅱 𓀤 | jubilate | •hailhamunur 
+
 
 1 2 3 4 5 6  7   8 9  10 11  12  13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
 0 1 2 3 4 5  6   7 8  9  10  11  12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 

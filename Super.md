@@ -171,3 +171,5 @@ Jumper Jumbo < •TCMPAR
 𒋗𒌅𒊒 šuᵖtu-ru
 𒋗𒌅𒊒 superior
 𒋗𒌅𒊒 better <> # 𒌅 podest подобар podobar 𐌱𐌰𐍄𐌹𐌶𐌰 batiza बेहतर behtar بِهتَر behtar بختر bextar βέλτερος bélteros 
+
+𓎗 𓃀 𓈅 𓏤 | river-bank, riparian-lands, sea-shore | Ufer < hyper < super ?

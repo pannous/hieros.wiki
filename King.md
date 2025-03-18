@@ -248,3 +248,5 @@ https://en.wikipedia.org/wiki/List_of_Elamite_kings
 𒄑𒄑𒌆 ĝeš taskarin  taškarin  king, tall, pure, luxuriant  !?  
 
 𓃀 𓋴 𓆛 | secret image (of god) | bóg бог bog ⰱⱁⰳⱏ bogŭ boss
+
+𓅭 𓇳 [SaRe](shar) / Günre Jünger <> Kinger
