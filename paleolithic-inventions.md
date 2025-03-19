@@ -41,12 +41,12 @@ The modern day villages along the Sepik river in New Guinea continue to use tool
 
 1.5 Mya: **Bone tools** in Africa by Homo erectus to **dig in termite mounds**!
 
-Distinctively human:
-900 kya - 40 kya: **Boats**
-500 kya: **Hafting** in South Africa by Homo heidelbergensis
-450 kya - 500 kya: Woodworking **construction** in Zambia by Homo heidelbergensis
-400 kya: **Pigments** in Zambia by Homo heidelbergensis
-400 kya - 300 kya: **Spears** in Germany likely by Homo heidelbergensis
+Distinctively human:  
+900 kya - 40 kya: **Boats**  
+500 kya: **Hafting** in South Africa by Homo heidelbergensis  
+450 kya - 500 kya: Woodworking **construction** in Zambia by Homo heidelbergensis  
+400 kya: **Pigments** in Zambia by Homo heidelbergensis  
+400 kya - 300 kya: **Spears** in Germany likely by Homo Heidelbergensis  
 
 Middle Paleolithic  
 
@@ -59,12 +59,12 @@ The Acheulean tradition did not spread to Eastern Asia, they used Oldowan!
 
 Two layers of knapping (one made with stone knapping and one made with bone knapping). 
 
-160ka to 40ka Mousterian
-	• racloirs
-	• knives
-	• scrapers 
-	• punches
-	• fire making  pyrite sparks 50k BP
+160ka to 40ka Mousterian  
+	• racloirs  
+	• knives  
+	• scrapers  
+	• punches  
+	• fire making  pyrite sparks 50k BP  
 
 Levallois technique
 
