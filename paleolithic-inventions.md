@@ -75,11 +75,12 @@ A hand axe has a long blade with different curves and angles, some sharper and o
 The dawn of homo sapiens around 300 ka coincides with the start of the Middle Paleolithic period. Towards the middle of this 250,000-year period, humans begin to migrate out of Africa, and the later part of the period shows the beginning of long-distance trade, religious rites and other behavior associated with Behavioral modernity.  
 
 Three different innovation events relating to **fire**:  
-**Usage of fire**: early middle paleolithic? 1.8 Ma ago, but not a single heated lithic 1 mya  
+**Opportunistic usage of fire**: early middle paleolithic? 1.8 Ma ago, but not a single heated lithic 1 mya  
 **Guarding of fire**: [Middle pleistocene?](https://www.pnas.org/content/118/31/e2101108118) with global cultural spread 400k-250k ago in different hominin subpopulations  
 **Making of fire**: Upper paleolithic, Neanderthals ?  
 
-* c. 320 ka: **trade** and **long-distance transportation** of resources (e.g. obsidian), use of pigments: Ocre as insecticide, later as paint  
+* c. 320 ka: **trade** and **long-distance transportation** of resources (e.g. obsidian),  
+* use of **pigments**: Ocre as insecticide, later as paint  
 * c. 300 ka: Cultural spread of the Levallois technique across hominin subpopulations  
 * 279 ka: Early **stone-tipped projectile weapons** in Ethiopia  
 * 250 ka: small **[flake-tools](https://en.wikipedia.org/wiki/Levallois_technique)**  
