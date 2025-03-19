@@ -10,12 +10,12 @@ Regular usage and cultural teansmission versus occasional opportunism
 **Hand axes** greatest invention of all time, unchanged for almost 2 My! :
 • relativly easy to make, from many rock types, little maintenance
 
-3.3 million years ago Lomekwi 'pebbles and anvils' ,	Australopithecus
-2.9 million years ago – 1.7 million years Oldowan assymetric (or Mode I)
-2.8 Mya: Genus Homo: later weaning !
-2.3 Mya: Extreme **opportunism**: occasional fire and cooking, by Homo habilis
-1.95 Mya **Acheulian** Mode II, Homo erectus, single touch until 0.13 Mya
-1.75 Mya – 150 kya: Proto language (signs and grunts) to full language
+3.3 million years ago Lomekwi 'pebbles and anvils' ,	Australopithecus  
+2.9 million years ago – 1.7 million years Oldowan assymetric (or Mode I)  
+2.8 Mya: Genus Homo: later weaning !  
+2.3 Mya: Extreme **opportunism**: occasional fire and cooking, by Homo habilis  
+1.95 Mya **Acheulian** Mode II, Homo erectus, single touch until 0.13 Mya  
+1.75 Mya – 150 kya: Proto language (signs and grunts) to full language  
 
 Externalized claws & canine teeth: Sharp branches to prick pray, defend, …
 
