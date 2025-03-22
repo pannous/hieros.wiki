@@ -1,13 +1,13 @@
 √[[stand]]  
 [𓆖](𓆖) steady  
-𓆓 𓏏 𓇾 𓇳 𓏭 steady [[dura]] "quotidien, every day"
-𓆓 𓏏 𓇾||eternity, for ever|  static [stasis](stand)  
-𓆓 𓂧 𓊽||stable, enduring|stetig  
-𓆓 𓏏 𓏤 𓆓 𓏏 𓇾||for ever|STEADY [[2]]  
+𓆓 𓏏 𓇾 𓇳 𓏭 | daily, every day | quotidien <> [[total]] [[dura]]
+𓆓 𓏏 𓇾 | eternity, for ever|  static [stasis](stand)  
+𓆓 𓂧 𓊽 | stable, enduring|stetig  
+𓆓 𓏏 𓏤 𓆓 𓏏 𓇾 | for ever|STEADY [[2]]  
 𓈖 𓆓 𓏏 𓏤 𓆓 𓏏 𓇿 in eternity, for ever  
 𓈖 𓆓 𓏏 𓏤 𓆓 𓏏 𓇿 ana [[dura]]ti 𒀀𒈾 𒁕𒀀𒊑 a-na da-a-ri  
 
-𓋴 𓆓 𓆑 𓅰||foundation, endowment|⇔stätte/start/stativ/steady:  
+𓋴 𓆓 𓆑 𓅰 | foundation, endowment|⇔stätte/start/stativ/steady:  
 𓋴 𓊽 [[𓊽]] to steady, make permanent  
 
 𓆓 𓏏 𓇾 ⇔ durati ⇔ ṣir-ti 𒈲𒋾 ?  

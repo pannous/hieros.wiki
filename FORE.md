@@ -1,6 +1,10 @@
 [𓏜](𓏜)  
 [[𓏃]] ⋍ [[𓏄]]  
 
+𓏃 𓏄 𓏅 𓏆 𓈖 𓏏 #π.ḫnt / front
+
+𓐍 𓂋 care : before
+
 It belongs to the Eurasian [[PROTO]] pro per for für … preposition cluster with slightly different connotations.  
 
 [[proto]] [[PRE]] fore ⇔ 𐍆𐍂𐌰𐌼𐌰𐌻𐌳𐍂𐍉𐌶𐌰 formaldrōza (𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 formals) > aldrōz 𐌰𐌻𐌸𐌴𐌹𐍃 “alt” !!  

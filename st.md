@@ -12,7 +12,8 @@
 [[𓀻]] 𓀼 𓁖 seat stuhl θᾶκος sthâkos 𓎛 𓊨 𓏏 𓆱 chair < cadira > [sit](sit) <> sultan
 [[𓍿]][[𓎀]] strings?  
 [[𓍿]][[𓎀]][[𐀲]] : 𐀲-𐀵-𐀗	ta-to-mo	σταθμός Stätte stable  
-𓏏𓅱𓏏[[𓀾]] statue [[totem]] [[title]]  
+[[𓊯]] 𓊰 𓊱 𓊲 𓊴 𓊳 [[stell]]
+[[𓀾]] statue 𓏏𓅱𓏏𓀾 [[totem]] [[title]]  
 𓈙𓏏𓍔 (ver)steckt (ver)staut ⇔ stored ⇔ stories mysterious מֻסְתָּר mustar ma.star 𓇼  
 ⇔ stock stick [[stab]] staff [[stamp]]  
 𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  

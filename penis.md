@@ -15,3 +15,12 @@
 𒄿𒊭𒊒 	ᵖi-ša-ru 	penis “Pisser”  
 𒄿𒊭𒊒 	ᶴi-ša-ru 	penis ⇔ “Schießer”  
 𒄿𒊭𒊒 	i-ša-ruˢ 	penis ⇔ išaru  𓉻 𓂸 𓃘 ass ასო aso ☑
+
+
+# Euphemism "true?"
+𓄤 𓂸 | penis |  زبر zubr 𓄤 𓆑 𓂋 •zynbr 
+𓄤 𓂸 | penis |  𓄤 𓆑 𓂋 #bꜣḥ ابره ibre 
+𓄤 𓂸 | penis |  𓄤 𓆑 𓂋 #bꜣḥ বাৰী bari parru@Ural <> paris pirula pirulo phallus palir pelér 
+𓄤 𓂸 | penis |  𓄤 𓆑 𓂋 #bꜣḥ boras burung @Malay
+𓄤 𓂸 | penis |  𓄤 𓆑 𓂋 •fairauˢ <> 𐬟𐬭𐬀𐬎𐬎𐬁𐬑𐬴 frauuāxṣ̌
+𓄤 𓂸 | penis |  𓄤 𓆑 𓂋 魔羅 mᵇara 

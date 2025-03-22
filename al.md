@@ -1,6 +1,6 @@
 [[𒀠]]  AL ال  "(compound verb nominal element)"  
 
-[[𓍋]] ≈ [[𓍌]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç  
+[[𓍋]] ≈ [[𓍌]] ≈ [[󴔫]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç  󴔫 altar
 
 [[𒆷]] LA ≈ 𒀸𒀼𒁹 al "from"  
 

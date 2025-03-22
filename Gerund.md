@@ -12,6 +12,13 @@ im/am < hym < sym > [[syn]] ϫⲓⲛ- ⋍ -ing
 
 𓅓 ≈ ⲙⲁⲛ- locative gerund "where" wo-man-… 𓉧  
 
+𓅓 𓂋 𓐍 𓏜 im'reckon "knowingly" <> εν γνώσει en gnósei <> medvetet, мэдсээр medseer
+𓅓 𓂋 𓐍 𓏜 im'reckon "knowingly" <> εν γνώσει  <> عن علم ‘an ‘ilm  “with knowledge”
+
+# beim
+𓅓 𓂋 𓐍 𓏜 بمعرفة bi-maʿrifa < būma righa "knowingly"
+
+
 [[GUNU]] Hypothesis: -on -ant -[[end]] [[gerund]]  
 𒄈 GÍR => 𒄉 "grind"  
 
