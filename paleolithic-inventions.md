@@ -1,14 +1,14 @@
 [inventions](inventions) [wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
 
-https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+https://en.wikipedia.org/wiki/Timeline_of_historic_inventions  
 
 Lower Paleolithic & pre human [[archaic-inventions]]:  
-∞, singing, dancing, playing (toys: dead pray?), nests, beds, twich roofs, shelter, stick angler hooks, decoration, scratchers, rock hammer clubs and anvils, sponges, cups, chisel, lever, spades… , medicine, [raft](boat) ?
+∞, singing, dancing, playing (toys: dead pray?), nests, beds, twich roofs, shelter, stick angler hooks, decoration, scratchers, rock hammer clubs and anvils, sponges, cups, chisel, lever, spades… , medicine, [raft](boat) ?  
 
-Regular usage and cultural teansmission versus occasional opportunism
+Regular usage and cultural teansmission versus occasional opportunism  
 
-**Hand axes** greatest invention of all time, unchanged for almost 2 My! :
-• relativly easy to make, from many rock types, little maintenance
+**Hand axes** greatest invention of all time, unchanged for almost 2 My! :  
+• relativly easy to make, from many rock types, little maintenance  
 
 3.3 million years ago Lomekwi 'pebbles and anvils' ,	Australopithecus  
 2.9 million years ago – 1.7 million years Oldowan assymetric (or Mode I)  
@@ -17,29 +17,29 @@ Regular usage and cultural teansmission versus occasional opportunism
 1.95 Mya **Acheulian** Mode II, Homo erectus, single touch until 0.13 Mya  
 1.75 Mya – 150 kya: Proto language (signs and grunts) to full language  
 
-Externalized claws & canine teeth: Sharp branches to prick pray, defend, …
+Externalized claws & canine teeth: Sharp branches to prick pray, defend, …  
 
-Increase in endocranial volume (ECV), a steady rise in cranial capacity is observed already in Autralopithecina, from about 460 cm3 (28 cu in) in A. garhi to 660 cm3 (40 cu in) in H. habilis and further to 760 cm3 (46 cu in) in H. erectus, 1,250 cm3 (76 cu in) in H. heidelbergensis and modern humans average closer to 1,350 cc. up to 1,760 cm3 (107 cu in) in H. neanderthalensis. 
+Increase in endocranial volume (ECV), a steady rise in cranial capacity is observed already in Autralopithecina, from about 460 cm3 (28 cu in) in A. garhi to 660 cm3 (40 cu in) in H. habilis and further to 760 cm3 (46 cu in) in H. erectus, 1,250 cm3 (76 cu in) in H. heidelbergensis and modern humans average closer to 1,350 cc. up to 1,760 cm3 (107 cu in) in H. neanderthalensis.  
 
-Use of Hand axes (evolution!) :
-1.5 mya shows clear microwear produced by plant phytoliths, suggesting that the hand axes were used to work wood
+Use of Hand axes (evolution!) :  
+1.5 mya shows clear microwear produced by plant phytoliths, suggesting that the hand axes were used to work wood  
 
-1. Tree & branch stripping for root&tuber-diggers, spear production later(!)
-2. **Universal** cutting tool "axe" is a misnomer, knife would be better
-3. chopping, piercing, hammering, scraping, defleshing (carrion?)
-4. clubbing pray by blunt force or 1000 cuts
-4. expose bone marrow, cutting ligaments, perforating, wedges 
-5. symmetry favoured by sexual selection:
-6. considerable skill, design and symmetry beyond that needed for utility
-7. less signs of use or evidence of edge wear under electron microscopy !?
-8. flake cores
-9. retouches
+1. Tree & branch stripping for root&tuber-diggers, spear production later(!)  
+2. **Universal** cutting tool "axe" is a misnomer, knife would be better  
+3. chopping, piercing, hammering, scraping, defleshing (carrion?)  
+4. clubbing pray by blunt force or 1000 cuts  
+4. expose bone marrow, cutting ligaments, perforating, wedges  
+5. symmetry favoured by sexual selection:  
+6. considerable skill, design and symmetry beyond that needed for utility  
+7. less signs of use or evidence of edge wear under electron microscopy !?  
+8. flake cores  
+9. retouches  
 
-Acheulian flat axes and symmetry was useful for splicing wood!!
+Acheulian flat axes and symmetry was useful for splicing wood!!  
 
-The modern day villages along the Sepik river in New Guinea continue to use tools that are virtually identical to hand axes to clear forest.
+The modern day villages along the Sepik river in New Guinea continue to use tools that are virtually identical to hand axes to clear forest.  
 
-1.5 Mya: **Bone tools** in Africa by Homo erectus to **dig in termite mounds**!
+1.5 Mya: **Bone tools** in Africa by Homo erectus to **dig in termite mounds**!  
 
 Distinctively human:  
 900 kya - 40 kya: **Boats**  
@@ -50,14 +50,14 @@ Distinctively human:
 
 Middle Paleolithic  
 
-![Biface](https://upload.wikimedia.org/wikipedia/commons/7/76/Biface_Extension.png)
+![Biface](https://upload.wikimedia.org/wikipedia/commons/7/76/Biface_Extension.png)  
 
-Refinements of the Extremely successful Acheulian industry:
+Refinements of the Extremely successful Acheulian industry:  
 
-The earliest Acheulean sites in Europe appear only around 0.5 mya!
-The Acheulean tradition did not spread to Eastern Asia, they used Oldowan!
+The earliest Acheulean sites in Europe appear only around 0.5 mya!  
+The Acheulean tradition did not spread to Eastern Asia, they used Oldowan!  
 
-Two layers of knapping (one made with stone knapping and one made with bone knapping). 
+Two layers of knapping (one made with stone knapping and one made with bone knapping).  
 
 160ka to 40ka Mousterian  
 	• racloirs  
@@ -66,11 +66,11 @@ Two layers of knapping (one made with stone knapping and one made with bone knap
 	• punches  
 	• fire making  pyrite sparks 50k BP  
 
-Levallois technique
+Levallois technique  
 
-A hand axe has a long blade with different curves and angles, some sharper and others more resistant, including points and notches. All of this is combined in one tool, hand axe as "Swiss Army Knife"
+A hand axe has a long blade with different curves and angles, some sharper and others more resistant, including points and notches. All of this is combined in one tool, hand axe as "Swiss Army Knife"  
 
-700ka H. heidelbergensis may have been able to carry out coordinated hunting strategies, and consequently they seem to have had a higher dependence on meat. 
+700ka H. heidelbergensis may have been able to carry out coordinated hunting strategies, and consequently they seem to have had a higher dependence on meat.  
 
 The dawn of homo sapiens around 300 ka coincides with the start of the Middle Paleolithic period. Towards the middle of this 250,000-year period, humans begin to migrate out of Africa, and the later part of the period shows the beginning of long-distance trade, religious rites and other behavior associated with Behavioral modernity.  
 
@@ -96,18 +96,18 @@ Three different innovation events relating to **fire**:
 * 90 ka: **Harpoons** in the Democratic Republic of the Congo.  
 * 77 ka: **Beds** in South Africa **Artistic markings** **counting**?  
 * 70-60 ka: Oldest **arrows** (evidence of blow-arrows, throw-arrows, spear-heads or bow-and-arrow technology?)  
-* 70-60 ka: oldest **needle**, at Sibudu [Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)
-61 kya - 62 kya: Cave **painting** in Spain by Neanderthal?
+* 70-60 ka: oldest **needle**, at Sibudu [Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)  
+61 kya - 62 kya: Cave **painting** in Spain by Neanderthal?  
 
-• Wooden Tool perfecion: fork, spoon, ladle, cup/bowl(!?), hoe, chop-sticks, …
-• Spear fishing, traps, …
+• Wooden Tool perfecion: fork, spoon, ladle, cup/bowl(!?), hoe, chop-sticks, …  
+• Spear fishing, traps, …  
 
 * ? ka Baskets and nets  
 * ? ka 𓐎 bucket  
 
-[[FIRE]] camps , fire clearing , torch , hardening
-[[FIRE]] => [[cook]] cooking, roasting, grilling
-𒆬 KUG ⇔ cook  𒆬𒆪  kuk-ku [[cake]] (kitchen/metal) 𒌑𒆪𒊌 u₂ku-uk	"to burn"
+[[FIRE]] camps , fire clearing , torch , hardening  
+[[FIRE]] => [[cook]] cooking, roasting, grilling  
+𒆬 KUG ⇔ cook  𒆬𒆪  kuk-ku [[cake]] (kitchen/metal) 𒌑𒆪𒊌 u₂ku-uk	"to burn"  
 
 Upper Paleolithic to Early Mesolithic  
 
@@ -118,7 +118,7 @@ Upper Paleolithic to Early Mesolithic
 * 47 ka: **mines** in Swaziland, and extracted hematite for red pigment ochre.  
 * 44 ka: **Long Flint Knives** (Ahmarian)  
 * 44–42 ka: **Tally sticks** (see Lebombo bone) in Swaziland  
-* 43.7 ka: Cave **painting** in Indonesia … 
+* 43.7 ka: Cave **painting** in Indonesia …  
 * 40-20 ka: Domestication of the Grey Wolf  
 * 40 ka: three-ply **cord** from a Neanderthal site  
 * 37 ka: **Mortar and pestle** in Southwest Asia.  
@@ -130,7 +130,7 @@ Upper Paleolithic to Early Mesolithic
 * 28 ka: Phallus in Germany  
 * 26 ka: **Ceramic Figurines** in Europe. (not pottery)  
 
-The following could be called proto-neolithic [[inventions]] since they constitute the beginning of farming, sedentarism, and domestication (dogs only):
+The following could be called proto-neolithic [[inventions]] since they constitute the beginning of farming, sedentarism, and domestication (dogs only):  
 
 * 25 ka: prehistoric **quern** 龙王产 Longwangchan !  
 * 23 ka: **gardening** : intensive usage of plants in the Levant, Ohalo II site  
@@ -160,7 +160,7 @@ It is proven that the dingo was introduced around 4000 years ago so it's possibl
 Round stone buildings 1-2 m high "Bora rings, Gunyahs"  
 The boomerang  
 Weirs and fish traps  
-fire Flint and fire drill
+fire Flint and fire drill  
 "Firestick farming" controlled burning  
 Water bag 'fridge'  
 nets, clothing, baskets  
@@ -170,21 +170,21 @@ didgeridoo < proto-flutes
 TOYS: attles, dolls, spinning tops, and balls, toy propellers out of strips of long leaves  
 game using spinning tops made from a rainforest gourd, beeswax, bark fibre and hardwood. ??  
 
-Before the arrival of modern farmers, both Aboriginal Australians and Papuans engaged in forms of plant management that were sophisticated yet distinctively different from conventional agriculture. 
+Before the arrival of modern farmers, both Aboriginal Australians and Papuans engaged in forms of plant management that were sophisticated yet distinctively different from conventional agriculture.  
 
-**Aboriginal Australians**:
-Aboriginal plant management was characterized by a blend of horticulture and wild harvesting rather than formal cultivation. They practiced fire-stick farming, which involved the deliberate setting of fires to manage landscapes and encourage the growth of beneficial plant species. This form of environmental management promoted the abundance of particular plants that were useful for food, medicinal purposes, and tool-making. Key species included various fruits, nuts, seeds, and tubers such as the yam daisy. These practices ensured sustainable food sources and supported the stability and health of ecosystems.
+**Aboriginal Australians**:  
+Aboriginal plant management was characterized by a blend of horticulture and wild harvesting rather than formal cultivation. They practiced fire-stick farming, which involved the deliberate setting of fires to manage landscapes and encourage the growth of beneficial plant species. This form of environmental management promoted the abundance of particular plants that were useful for food, medicinal purposes, and tool-making. Key species included various fruits, nuts, seeds, and tubers such as the yam daisy. These practices ensured sustainable food sources and supported the stability and health of ecosystems.  
 
-**Papuans**:
-In contrast, Papuans developed a more recognizable form of agriculture that included the deliberate cultivation of plants. They are known for early forms of agriculture in the highlands, dating back at least 10,000 years(introduced by sea farers?). Key crops included taro, yams, and bananas, among others. Papuans practiced shifting cultivation, where land was cleared, cultivated for several years, and then left fallow to regenerate. This type of cultivation is part of a broader swidden or slash-and-burn agriculture system. Papuans also engaged in the cultivation of sugarcane, various roots, and leafy vegetables, employing complex multi-cropping strategies to maximize yield and minimize risk.
+**Papuans**:  
+In contrast, Papuans developed a more recognizable form of agriculture that included the deliberate cultivation of plants. They are known for early forms of agriculture in the highlands, dating back at least 10,000 years(introduced by sea farers?). Key crops included taro, yams, and bananas, among others. Papuans practiced shifting cultivation, where land was cleared, cultivated for several years, and then left fallow to regenerate. This type of cultivation is part of a broader swidden or slash-and-burn agriculture system. Papuans also engaged in the cultivation of sugarcane, various roots, and leafy vegetables, employing complex multi-cropping strategies to maximize yield and minimize risk.  
 
 
 
-**Aboriginal Australians**:
-Aboriginal Australians utilized a variety of natural materials for constructing **shelters**, depending on the climate and region. In the arid and desert regions, shelters were often made from branches and brush, sometimes covered with earth or sand for insulation. In forested and coastal areas, materials such as bark (especially from trees like the paperbark) and leaves were more commonly used. While animal skins were used for various purposes such as cloaks, bags, and water containers, there is no widespread evidence of their use in making tents or large shelters. Their shelters were typically temporary and designed to suit the nomadic aspects of their lifestyle, which involved moving within their traditional lands according to seasonal availability of food and water resources.
+**Aboriginal Australians**:  
+Aboriginal Australians utilized a variety of natural materials for constructing **shelters**, depending on the climate and region. In the arid and desert regions, shelters were often made from branches and brush, sometimes covered with earth or sand for insulation. In forested and coastal areas, materials such as bark (especially from trees like the paperbark) and leaves were more commonly used. While animal skins were used for various purposes such as cloaks, bags, and water containers, there is no widespread evidence of their use in making tents or large shelters. Their shelters were typically temporary and designed to suit the nomadic aspects of their lifestyle, which involved moving within their traditional lands according to seasonal availability of food and water resources.  
 
-**Papuans**:
-In Papua New Guinea, traditional shelters and houses were mostly constructed from plant materials like wood, bamboo, and leaves, including the iconic stilt houses in coastal and swampy areas designed to protect against flooding and pests. In the highlands, materials like grass and tree ferns were used for thatching. Papuans utilized animal hides for various tools and ornaments, but not typically for shelter. Their communities often involved more permanent village setups compared to the more nomadic lifestyle of many Aboriginal Australian groups.
+**Papuans**:  
+In Papua New Guinea, traditional shelters and houses were mostly constructed from plant materials like wood, bamboo, and leaves, including the iconic stilt houses in coastal and swampy areas designed to protect against flooding and pests. In the highlands, materials like grass and tree ferns were used for thatching. Papuans utilized animal hides for various tools and ornaments, but not typically for shelter. Their communities often involved more permanent village setups compared to the more nomadic lifestyle of many Aboriginal Australian groups.  
 
 
 Tents? and Houses?  
