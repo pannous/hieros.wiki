@@ -10,12 +10,12 @@ Regular usage and cultural teansmission versus occasional opportunism
 **Hand axes** greatest invention of all time, unchanged for almost 2 My! :
 • relativly easy to make, from many rock types, little maintenance
 
-3.3 million years ago Lomekwi 'pebbles and anvils' ,	Australopithecus
-2.9 million years ago – 1.7 million years Oldowan assymetric (or Mode I)
-2.8 Mya: Genus Homo: later weaning !
-2.3 Mya: Extreme **opportunism**: occasional fire and cooking, by Homo habilis
-1.95 Mya **Acheulian** Mode II, Homo erectus, single touch until 0.13 Mya
-1.75 Mya – 150 kya: Proto language (signs and grunts) to full language
+3.3 million years ago Lomekwi 'pebbles and anvils' ,	Australopithecus  
+2.9 million years ago – 1.7 million years Oldowan assymetric (or Mode I)  
+2.8 Mya: Genus Homo: later weaning !  
+2.3 Mya: Extreme **opportunism**: occasional fire and cooking, by Homo habilis  
+1.95 Mya **Acheulian** Mode II, Homo erectus, single touch until 0.13 Mya  
+1.75 Mya – 150 kya: Proto language (signs and grunts) to full language  
 
 Externalized claws & canine teeth: Sharp branches to prick pray, defend, …
 
@@ -41,12 +41,12 @@ The modern day villages along the Sepik river in New Guinea continue to use tool
 
 1.5 Mya: **Bone tools** in Africa by Homo erectus to **dig in termite mounds**!
 
-Distinctively human:
-900 kya - 40 kya: **Boats**
-500 kya: **Hafting** in South Africa by Homo heidelbergensis
-450 kya - 500 kya: Woodworking **construction** in Zambia by Homo heidelbergensis
-400 kya: **Pigments** in Zambia by Homo heidelbergensis
-400 kya - 300 kya: **Spears** in Germany likely by Homo heidelbergensis
+Distinctively human:  
+900 kya - 40 kya: **Boats**  
+500 kya: **Hafting** in South Africa by Homo heidelbergensis  
+450 kya - 500 kya: Woodworking **construction** in Zambia by Homo heidelbergensis  
+400 kya: **Pigments** in Zambia by Homo heidelbergensis  
+400 kya - 300 kya: **Spears** in Germany likely by Homo Heidelbergensis  
 
 Middle Paleolithic  
 
@@ -59,12 +59,12 @@ The Acheulean tradition did not spread to Eastern Asia, they used Oldowan!
 
 Two layers of knapping (one made with stone knapping and one made with bone knapping). 
 
-160ka to 40ka Mousterian
-	• racloirs
-	• knives
-	• scrapers 
-	• punches
-	• fire making  pyrite sparks 50k BP
+160ka to 40ka Mousterian  
+	• racloirs  
+	• knives  
+	• scrapers  
+	• punches  
+	• fire making  pyrite sparks 50k BP  
 
 Levallois technique
 
@@ -75,11 +75,12 @@ A hand axe has a long blade with different curves and angles, some sharper and o
 The dawn of homo sapiens around 300 ka coincides with the start of the Middle Paleolithic period. Towards the middle of this 250,000-year period, humans begin to migrate out of Africa, and the later part of the period shows the beginning of long-distance trade, religious rites and other behavior associated with Behavioral modernity.  
 
 Three different innovation events relating to **fire**:  
-**Usage of fire**: early middle paleolithic? 1.8 Ma ago, but not a single heated lithic 1 mya  
+**Opportunistic usage of fire**: early middle paleolithic? 1.8 Ma ago, but not a single heated lithic 1 mya  
 **Guarding of fire**: [Middle pleistocene?](https://www.pnas.org/content/118/31/e2101108118) with global cultural spread 400k-250k ago in different hominin subpopulations  
 **Making of fire**: Upper paleolithic, Neanderthals ?  
 
-* c. 320 ka: **trade** and **long-distance transportation** of resources (e.g. obsidian), use of pigments: Ocre as insecticide, later as paint  
+* c. 320 ka: **trade** and **long-distance transportation** of resources (e.g. obsidian),  
+* use of **pigments**: Ocre as insecticide, later as paint  
 * c. 300 ka: Cultural spread of the Levallois technique across hominin subpopulations  
 * 279 ka: Early **stone-tipped projectile weapons** in Ethiopia  
 * 250 ka: small **[flake-tools](https://en.wikipedia.org/wiki/Levallois_technique)**  
@@ -88,13 +89,13 @@ Three different innovation events relating to **fire**:
 * 170-83 ka: Animal hides as **Clothing** (among anatomically modern humans in Africa). Some other evidence suggests that humans may have begun wearing clothing as far back as 100,000 to 500,000 years ago.  
 * 164-47 ka: **Heat treating** of stone blades in South Africa.  
 * 135-100 ka: **Beads** in Israel and Algeria  
-* 100 ka: Ostrich eggshells **bottles**, [crystal collection](https://www.sciencealert.com/someone-in-the-kalahari-collected-crystals-a-whopping-100-000-years-ago)  
+* 100 ka: Ostrich eggshells **bottles**, [crystal collection](https://www.sciencealert.com/someone-in-the-kalahari-collected-crystals-a-whopping-100-000-years-ago)  collect non-food seashells  
 * 100 ka: Compound **paints** made in South Africa  
 * 100 ka: structure: [series of sandstone blocks](https://ancientegyptonline.co.uk/paleolithic/) set in a semi-circle with a 180cm by 120cm oval foundation dug 30cm deep ƒ??  
 * 100 ka: **Funerals** (in the form of **burial**) in [Israel](https://en.wikipedia.org/wiki/Burial#History)/[Kenya](https://www.reuters.com/lifestyle/science/childs-burial-78000-years-ago-kenya-was-homo-sapiens-milestone-2021-05-05/)  
 * 90 ka: **Harpoons** in the Democratic Republic of the Congo.  
 * 77 ka: **Beds** in South Africa **Artistic markings** **counting**?  
-* 70-60 ka: Oldest **arrows** (evidence of blow-arrows, throw-arrows, spear-heads or bow-and-arrow technology)  
+* 70-60 ka: Oldest **arrows** (evidence of blow-arrows, throw-arrows, spear-heads or bow-and-arrow technology?)  
 * 70-60 ka: oldest **needle**, at Sibudu [Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)
 61 kya - 62 kya: Cave **painting** in Spain by Neanderthal?
 
@@ -121,7 +122,7 @@ Upper Paleolithic to Early Mesolithic
 * 40-20 ka: Domestication of the Grey Wolf  
 * 40 ka: three-ply **cord** from a Neanderthal site  
 * 37 ka: **Mortar and pestle** in Southwest Asia.  
-* 36 ka: Hemp **Weaving** – Indirect evidence from Czechia, Georgia and Moravia. The earliest actual piece of woven cloth was found in Çatalhöyük, Turkey  
+* 36 ka: Hemp **Weaving** – Indirect evidence from Czechia, Georgia and Moravia. The earliest actual piece of woven bark cloth was found in Çatalhöyük, Turkey  
 * 36 ka: Hemp **Weaving** for **bags** and **sacks**?  
 * 35 ka: **Flute** in Germany 70 ka South Africa?  
 * 33-10 ka: **Star chart** in France and Spain. **Symbolism**  
@@ -131,21 +132,21 @@ Upper Paleolithic to Early Mesolithic
 
 The following could be called proto-neolithic [[inventions]] since they constitute the beginning of farming, sedentarism, and domestication (dogs only):
 
-* 25 ka: prehistoric **quern** 龙王产 Longwangchan !
+* 25 ka: prehistoric **quern** 龙王产 Longwangchan !  
 * 23 ka: **gardening** : intensive usage of plants in the Levant, Ohalo II site  
 * 20 ka: **string** **cordage** found on **fired clay** in Europe, two-ply laid **rope** 7 mm diameter 15 ka  
 * 19 ka: Bullroarer in Ukraine  
 * 18 ka: First **settlements** [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)  
 * 18 ka: painted stones and plaquettes, Kebaran and Europe  
-* 18 ka: pestle and mortar grain grinders spread to egypt
-* 17 ka - 13 ka: [communal](https://ancientegyptonline.co.uk/paleolithic/) **storage**, communal graves, signs of [violence](war)
+* 18 ka: pestle and mortar grain grinders spread to Egypt  
+* 17 ka - 13 ka: [communal](https://ancientegyptonline.co.uk/paleolithic/) **storage**, communal graves, signs of [violence](war)  
 * 16 ka: _**Pottery**_ in China, Korea, Japan  
 * 14.5 ka: **Bread** in Jordan  
-* 14.2 ka: **dog** buried beside humans (Bonn-Oberkassel) !
+* 14.2 ka: **dog** buried beside humans (Bonn-Oberkassel) !  
 * 14 ka: Dentistry in northern Italy  
 * 14 ka: subterranean stone foundations for tents, No traces of mudbrick yet  
-* 11 ka: [[war ]]! Jebel Sahaba in Sudan  
-* 9.5 ka: child buried with a **cat** (Cyprus)
+* 11 ka: [[war]]! Jebel Sahaba in Sudan  
+* 9.5 ka: child buried with a **cat** (Cyprus)  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/2/2d/Engraved_Plaquette_with_bird_image_from_Ein_Qashish_South%2C_Jezreel_Valley%2C_Israel%2C_Kebaran_and_Geometric_Kebaran_deposits_%28ca._23ka_and_ca._16.5ka_BP%29.jpg)  
 
@@ -153,9 +154,9 @@ round houses have a diameter between three and six meters, and they contain a ce
 
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e7/%C5%9Eanl%C4%B1urfa_M%C3%BCzesi_bar%C4%B1nak.jpg)  
 
-40ka? old Australian **aboriginal** techniques used before european settlers arrived:  
+40ka? old Australian **aboriginal** techniques used before European settlers arrived:  
 [aboriginal inventions](https://www.australiangeographic.com.au/topics/history-culture/2015/03/aboriginal-australian-inventions/) :  
-It is proven that the dingo was introduced around 4000 years ago so it's possible that other technologies are late arrivals:
+It is proven that the dingo was introduced around 4000 years ago so it's possible that other technologies are late arrivals:  
 Round stone buildings 1-2 m high "Bora rings, Gunyahs"  
 The boomerang  
 Weirs and fish traps  
