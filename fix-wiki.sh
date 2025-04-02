@@ -2,9 +2,9 @@ git fetch --all
 git pull
 alias sed=gsed #on mac
 
-# ONLY NEW ONES
-# for f in `find . -maxdepth 1 -mtime -1`; do
-for f in `ls *.md`; do
+# ONLY NEW ONES last 3 days vs ALL!
+# for f in `ls *.md`; do
+for f in `find . -maxdepth 1 -mtime -3`; do
  sed -i 's/\s*$/  /g' $f
  sed -i 's/<>/⇔/g' $f
  sed -i 's/<-/⇦/g' $f

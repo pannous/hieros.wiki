@@ -1,8 +1,10 @@
-[[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam  𒅗𒆷𒈠 	ka-la-maⁿ allemann all  
+[[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam  𒅗𒆷𒈠 	ka-la-maⁿ כֹּל kol kéh₂ilos @ PIE allemann all  
 [[𓎟]] = [[𒆕]] kali "Keil" vs Kerbe káː-k  
 [[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ [[total]]  
 
-𐀓𐀱𐀞	ku-su-pa	ξύμπαν >σύμπαν		whole  
+all ողջ ołǰ [[whole]]
+
+𐀓𐀱𐀞	ku-su-pa	ξύμπαν >σύμπαν	whole  
 
 𓎟 pan | nap 𒆗 nap 𓎟 ≈ 𓋞 kal-du ☑  
 
@@ -20,3 +22,5 @@
 hail halelujah  
 kyrie eleison ἐλέησον eléēson  
 from ἐλεέω eleéō, “to have pity, to be merciful” PSM  
+
+https://en.wiktionary.org/wiki/all#Translations

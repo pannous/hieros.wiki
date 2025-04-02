@@ -1,9 +1,11 @@
 [[𓏏]] [[𓏏]] [[𓏝]] total  
 
-𓈋 [[toTal]]ity  
+𓈋 [[toTal]]ity dual tot[[all]]
 
 [[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ "total"  
-[[𓎟]] = [[𒆕]] kali  
+[[𓎟]] = [[𒆕]] kali *kéh₂ilos *h₂el- [[all]]
+[[𓎟]] ⲟⲩⲟϫ ↔ ⲟⲩϫⲁⲓ 	to be whole 
+𓏏𓎟 ⲧⲟⲩϫⲟ , ⲧⲟⲩϫⲉ	#toujo	 	make whole, save
 
 𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali  
 
