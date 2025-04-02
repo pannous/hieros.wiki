@@ -20,6 +20,9 @@
 
 𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"  
 
+𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan 
+
+
 𓇑 𓇓 𓇔 𒎗 𒐼 𒃻 𒀸𒐼 𒋩 𒉻 šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
 
 [[𒊭]] [[chair]] [𓇓](𓇓)  [[sultan]] < shartan > shar zar Sargon [[𒈗]]𒁺 [[hero]] [[Xerxes]]  

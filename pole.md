@@ -10,6 +10,7 @@ pole ⇔ [[post]] pillar 𓉶 𓉺 𓎨
 𒁍 gazinbu       𒂵𒍥𒅔𒁍 ga-zi-in-bu 杆子 gānzi κοντός kontós 𒁍 
 𒁍 gazamānu      κάμαξ kámax खंभा khambhā عَمُود ʕamūd <> garrocha cuaille খুট্ট khuṭṭa
 
+
 𒄑𒋀𒆪 	giš-šaš-ku  
 𒄑𒋀𒆪 	a pole  
 

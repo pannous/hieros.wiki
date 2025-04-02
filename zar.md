@@ -6,6 +6,8 @@
 
 King < •cunki < 𒋢𒌦𒆠𒅕 zunki®  > 𒈗	saĝ₄ 𒋛𒃻 SIGAR 𒋢𒄊 sugìr > •zuğir > zar > šarrum "king"  
 
+𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan 
+
 𒌋𒌋 Puzur in 𒌋𒌋𒀭𒈹𒂞 Puzur Šušinak  
 𒅤𒊭 Puzur in 𒅤𒊭 𒀭𒈹𒂞 Puzur Šušinak <> 𒉺𒋼𒋛𒃻 PA.TE.SI [[Ensi]] 
 𒅤𒊭 PÙ.šaʳ Basileo / Shar / Zar

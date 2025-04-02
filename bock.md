@@ -67,3 +67,5 @@ bock > αἴξ ?
 𒉺 paʳ ⇔ 𒁍 púʳ  
 𒉺𒅁𒉺𒊒 	šap-pa-ru Schafbulle 𒁍 púʳ par פר 𒀠𒁍  
 𒉺𒅁𒉺𒊒 	a wild animal, phps. wild ram  
+
+	بقر الوحش (baqar al-waḥsh) – wild ox

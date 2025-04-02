@@ -42,7 +42,7 @@ XA	𐎧	X CS KS	K? 𐎀𐎕za	𐎑
 YA	𐎹	Y	vs 𐎡 I	𐎇	
 ZA	𐏀	Z 𓊃	Δ δ vs 𐎭 D 	𐎄	
 SHA *ASH š	𐏁	as, os, us	σ vs ς vs ζ vs -ON -ING !!?!	𐎉 	
-SSA	𐏂	*d 𐎭 !	𐏂𐎶~dom = -tum 𐎕za	𐎟
+SSA	𐏂	*d 𐎭 !	𐏂𐎶~dom = -tum 𐎕za	𐎟 Ç
 
 Persis (Fars province?) attested in Assyrian sources since the third millennium B.C.E. under the form:
 𒈥𒄩𒅆𒆠 Parhasi 𒁀𒊏𒄴𒋧𒆠 = 𒁀𒊏𒄴𒋳𒆠 Parahšum 'polity east of Elam' 𐎱𐎠𐎼𐎿 Pârsa Fars@Persis/Persia   
@@ -77,3 +77,8 @@ mive malve
 hamkelāsi com-class mate  
 
 ≠ persistent: [[preserved]]  
+
+𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan [[shar]] [[sultan]]
+X Š A Y θ I Y
+
+𐎧𐏁𐏂 Xšāça 'The Empire' √[[Saka]] Achaemenid Empire  

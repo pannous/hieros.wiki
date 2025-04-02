@@ -33,3 +33,5 @@ PIE √H4eğ- ‘mener, guider’ (a well-established root)
 ![](https://raw.githubusercontent.com/pannous/images/main/susa_stamp_seals.jpg)  
 
 𒀀𒅆𒁍 	magician, sorcerer  
+
+𐏃𐎧𐎠𐎶𐎴𐎡𐏁 (Haxāmaniš) Achaemenes 'old men' <> Magi

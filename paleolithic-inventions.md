@@ -5,6 +5,7 @@ https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
 Lower Paleolithic & pre human [[archaic-inventions]]:  
 ∞, singing, dancing, playing (toys: dead pray?), nests, beds, twich roofs, shelter, stick angler hooks, decoration, scratchers, rock hammer clubs and anvils, sponges, cups, chisel, lever, spades… , medicine, [raft](boat) ?  
 
+
 Regular usage and cultural teansmission versus occasional opportunism  
 
 **Hand axes** greatest invention of all time, unchanged for almost 2 My! :  
@@ -16,6 +17,9 @@ Regular usage and cultural teansmission versus occasional opportunism
 2.3 Mya: Extreme **opportunism**: occasional fire and cooking, by Homo habilis  
 1.95 Mya **Acheulian** Mode II, Homo erectus, single touch until 0.13 Mya  
 1.75 Mya – 150 kya: Proto language (signs and grunts) to full language  
+
+Non-human primates have been shown to prefer cooked food. Roasting mimics natural processes (e.g., grass seeds in post-wildfire landscapes).  
+Charred seeds are among the earliest plant remains found in Palaeolithic contexts, e.g., Gesher Benot Ya’aqov (⋍780,000 BP).  
 
 Externalized claws & canine teeth: Sharp branches to prick pray, defend, …  
 
@@ -93,14 +97,15 @@ Three different innovation events relating to **fire**:
 * 100 ka: Compound **paints** made in South Africa  
 * 100 ka: structure: [series of sandstone blocks](https://ancientegyptonline.co.uk/paleolithic/) set in a semi-circle with a 180cm by 120cm oval foundation dug 30cm deep ƒ??  
 * 100 ka: **Funerals** (in the form of **burial**) in [Israel](https://en.wikipedia.org/wiki/Burial#History)/[Kenya](https://www.reuters.com/lifestyle/science/childs-burial-78000-years-ago-kenya-was-homo-sapiens-milestone-2021-05-05/)  
-* 90 ka: **Harpoons** in the Democratic Republic of the Congo.  
+* 90 ka: **Harpoons** in the Democratic Republic of the Congo/Zaire  
 * 77 ka: **Beds** in South Africa **Artistic markings** **counting**?  
-* 70-60 ka: Oldest **arrows** (evidence of blow-arrows, throw-arrows, spear-heads or bow-and-arrow technology?)  
+* 70-60 ka: Oldest **arrows** (evidence of blow-arrows, throw-arrows, spear-heads or bow-and-arrow technology? True bow-and-arrow ⋍ 12ka? )  
 * 70-60 ka: oldest **needle**, at Sibudu [Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)  
 61 kya - 62 kya: Cave **painting** in Spain by Neanderthal?  
 
 • Wooden Tool perfecion: fork, spoon, ladle, cup/bowl(!?), hoe, chop-sticks, …  
 • Spear fishing, traps, …  
+• Porridge?  
 
 * ? ka Baskets and nets  
 * ? ka 𓐎 bucket  

@@ -3,7 +3,7 @@ nests, beds, roofs, shelter, stick angler hooks, decoration, scratchers , rock h
 
 [Timeline_of_historic_inventions@wikipedia](https://en.wikipedia.org/wiki/Timeline_of_historic_inventions)  
 [paleolithic-inventions](paleolithic-inventions)  
-[neolithic-inventions](neolithic-inventions)  
+neolithic-inventions  
 [[chalcolithic]] inventions ∞  
 [[modern-inventions]] ∞²  
 Bronze Age on wikipedia is inprecise/outdated:  
@@ -89,11 +89,14 @@ Proto-Neolithic inventions:
 
 Also see late [[paleolithic-inventions]]  
 
+* 90 ka: harpoon points Zaire  
 * ? Ka: log [[path]]ways (Europe pathways of half-logs )  
+* ? Ka: [[sledge]]s  
 * ? Ka: [[basket]]s  
+* ? Ka: Porridge > bread / beer  
 * ? Ka: herbal [[medicine]] is pre-human, surgery neolithic?  
 * ? Ka: plant fiber strings and threads (bone needles?)  
-* ? Ka: care for the dead  
+* ? Ka: care for the dead … especially in Natufian!  
 * ? Ka: hunter-collectors built up stores for long-term food security  
 * ? Ka: clearing forests as hunting ground (deer love grass)  
 * ? ka: kites, ditches, traps and fences?  
@@ -108,16 +111,37 @@ Also see late [[paleolithic-inventions]]
 * 23 ka Ohalo II Bromus oat grass as **bait fodder**?  Rubus brambles preservation  
 * 23 ka Ohalo II **basalt bowls**  
 * 23 ka Ohalo II , Ein Gev, Azariq and Mal'ta **huts** ([brushwood](https://en.wiktionary.org/wiki/brushwood), tamarisk, ivory) half below ground: base camp?  
-* 22 ka stone **mortar and pestle** (Kerbaran culture levante) “intentional cultivation”  
+* 23 ka - 19 ka Ohalo II **Grinding stones and mortars**  
+* 22 ka stone **mortar and pestle** (Kerbaran culture levante) “intentional cultivation” gardens  
 * 22 ka Karaneh 1000 **pierced shells** from Mediterranean and Red Seas ( 130 km and 270 km distance)  
 either worn as necklaces, headdresses, sewn onto clothing or attached to other artifacts (put on burned hut)  
+* Kebaran 23,000-16,500 BP  
+* 22-16 ka: engraved limestone **plaquettes**  
+* 22-16 ka: geometric microliths (triangles, lunates), hafted into composite tools.  
+* 22-16 ka: Bow and arrow (probable) !?  
+* 22-16 ka: First flat grinding stones and mortars, indicating processing of wild cereals.  
+* 20-10 ka: Zarzian (⇔ Kebaran ) backed bladelets  
+* 20-10 ka: Zarzian / Natufian : Domed **oven/hearth** structures, **storage pits**  
+* 20-10 ka: Zarzian / Natufian *Broad-spectrum revolution* nuts, legumes, small game, fish, mollusks  
 * 16 ka **shaft straighteners**  (Çakmaktepe Khiamian culture)  
 * 16 ka Wadi Hammeh 27 **circular stone buildings** 14m radius, pole support  
 * 14 ka Shubayqa Jordan **baked bread**  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 13 ka: dentistry in italy (bitumen fillings) ⇨ 7000 BC in Baluchistan drill  
+* 13 ka: "Good life" & abundance  
+* 12.5 ka: Natufian culture and villages spread from Arabia to Euphrates ⇔ Zarzian  
+* 12.5 ka: **selective killing** of male gazelles  
+* 12.8-11.6 ka: Younger Dryas, cold and dry, exposing soil … **hunger**? **broad spectrum**  
+* •	Late Natufian (e.g., Mallaha, Hayonim, Jericho): clear overlap  
+	•	Abu Hureyra I: continuous occupation through YD  
+	•	Mureybet IA–IB (Middle Euphrates): pre-Göbekli, ca. 10,200–9600 BCE  
+* plant cultivation & gardening:  
+* weeding (tree felling!?), transplanting, watering, pest control now necessary  
+* 12-10.8 ka: PPNA  10,000–8800 BCE (domestic) secondary **burials** and cemeteries  
+* 12-10 ka: Tash Tepeler Culture, peak 9400–8200 BCE **remembering hunger** ?  
+* 12.5 ka: direct evidence for **bow & arrow** (Stellmoor, Germany)  
 * 12 ka: Ein Gev tools for spinning **thread**  
-* 12 ka: **whorl** for flax spinning (perforated pebbles) => wheel 4000 BC
+* 12 ka: **whorl** for flax spinning (perforated pebbles) => wheel 4000 BC  
 * 12 ka: **chert** arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)? usage as **awls** **drills** knives  
 * 12-11 ka: **Agriculture** in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) [Karaca](https://en.wikipedia.org/wiki/Karaca_Da%C4%9F)  
 * 12–11 ka: **Domestication** of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
@@ -130,10 +154,10 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 11 ka: gobekli 10,000 grinding stones and nearly 650 carved stone platters and vessels, up to 200 litres of liquid  
 * 10 ka: 90m²+80m²Terrazzo **concrete** lime mortar plaster at 850°C @ Taštepler & Kfar HaHoresh  
 * 9700 BC Khiam worship of the Woman and the Bull  
-* ? ka: Sultanian replaced Khiam microliths by **bifacial core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze). 
-* 9500 BC: ventilated raised **granary** 𓊘 Jordan Dhra' & Karahan Tepe (AB) 
-* 9000 BC: Polished **basalt axe** 
-* 9000 BC: [proto writing](https://private-user-images.githubusercontent.com/516118/381961109-e4f5a6b2-4a96-42ac-850c-e8b16ffea9e2.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzAzODExMjksIm5iZiI6MTczMDM4MDgyOSwicGF0aCI6Ii81MTYxMTgvMzgxOTYxMTA5LWU0ZjVhNmIyLTRhOTYtNDJhYy04NTBjLWU4YjE2ZmZlYTllMi5qcGVnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTAzMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDEwMzFUMTMyMDI5WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MWEyMzEwMDAxZTk4ZTZmNzMyNzU5ZjBiYjM2YWE5N2EwZjU5NGQzNjE5MDY5ZDYyYzVhOTc0YzcwZjdkMjhiOSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.pCY4dT6Ka0on1xyA8aCOF3-4xG_np4SAf3i_C8_6gGo) 'Abr3 / [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg) 
+* ? ka: Sultanian replaced Khiam microliths by **bifacial core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze).  
+* 9500 BC: ventilated raised **granary** 𓊘 Jordan Dhra' & Karahan Tepe (AB)  
+* 9000 BC: Polished **basalt axe**  
+* 9000 BC: [proto writing](https://private-user-images.githubusercontent.com/516118/381961109-e4f5a6b2-4a96-42ac-850c-e8b16ffea9e2.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzAzODExMjksIm5iZiI6MTczMDM4MDgyOSwicGF0aCI6Ii81MTYxMTgvMzgxOTYxMTA5LWU0ZjVhNmIyLTRhOTYtNDJhYy04NTBjLWU4YjE2ZmZlYTllMi5qcGVnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTAzMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDEwMzFUMTMyMDI5WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MWEyMzEwMDAxZTk4ZTZmNzMyNzU5ZjBiYjM2YWE5N2EwZjU5NGQzNjE5MDY5ZDYyYzVhOTc0YzcwZjdkMjhiOSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.pCY4dT6Ka0on1xyA8aCOF3-4xG_np4SAf3i_C8_6gGo) 'Abr3 / [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg)  
 * 9000 BC: [lentil](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Lentil) domestication  
 * 9000 BC: wooden poled huts / **tepee** and [[boat]]s in Europe before settlers! Howick, Star Carr  
 * 9000 BC: [White ware](https://en.wikipedia.org/wiki/White_Ware) burned lime **containers**  
@@ -166,7 +190,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 7th Millennium: **__copper hammering__** in Tell Sotto and Maghzaliyah  
 * 7000-5000 BC [Peiligang culture](https://en.wikipedia.org/wiki/Peiligang_culture) one of the oldest pottery in ancient China  
 * 6500 BC Proper **windows** and **doors** in Basta near Beidha  
-* 6500 BC Fulani lactase persistence 13910*T "NE-Africa 9686 BP"
+* 6500 BC Fulani lactase persistence 13910*T "NE-Africa 9686 BP"  
 * 6500 BC Evidence of **lead smelting** in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
 * 6400 BC [tholoi](kurgan) burial buildings in Yarim Tepe  
 * 6200 BC Community vessels 85 liters, [Nea Nikomedeia](https://en.wikipedia.org/wiki/Nea+Nikomedeia), Greece  
@@ -290,6 +314,7 @@ The bronze age came with a bag of refined [[Neolithic-inventions]] and new [[Cha
 * **[[secondary products revolution]]**: milk 𓌸𓂋𓏋, cheese, leather[𓄛](𓄛), 𓎛 ropes, 𓐛 lines, laces 𓎤, threads [[𓐩]], [𓋳](𓋳) textiles [[𓎙]] …  
 * textiles: carpets 𓂓 𓏤 𓅷 𓏤 𓍘 𓇋 𓍱 𓏪 … (todo) [[cover]]s 𓎛 𓃀 𓋴 𓋳 robes 𓌥 𓃀 sandals 𓊃 𓈖 𓂧 [san](syn)[[pod]]als [[𓍿]] [[𓃀]] 𓏏 𓋸 𓋸  
 * sail [𓊡](𓊡) [boat](boat), cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC.  
+* (dog) sledges [[𓍄]] [[𓍃]] [[𓌞]]  
 * papyrus[𓇅](𓇅)⇨papers / bark⇨books / tablets𒁾⇨kitabs / leather[𓄛](𓄛)⇨letters / textiles[𓋳](𓋳)⇨texts / reed[𓇅](𓇅)⇨written script γράφ  
 * advanced bindings: 𓌟 𓍼 cords⇨records 𓌟 𓏌 𓏏 𓍼 𓏥 placards & charts 𓎡 𓄿 𓏏 𓀁 [kn](syn)ots [[𓋭]] 𓏏 𓏤 𓍢  
 * second wave of [domestication](https://en.wikipedia.org/wiki/List_of_domesticated_animals) [[𓀪]] 𓀫 𓀬 :  

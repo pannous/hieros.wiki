@@ -59,6 +59,8 @@ sunki-me  "Königtum"  < sunki-  "König" •cun'ki
 𓈖 𓇓 𓏏 nesut confirmed:  
 𓈖 𓊃 𓅱 𓅆 | King | Enzu ⇔ Ensi [[𒂗]] !  
 
+𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan 
+
 
 # 𓇔 Roggen rye ⇔ Ray Raj Rex Regul regent 𓇓 𓏏 𓈖
 

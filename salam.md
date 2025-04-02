@@ -121,3 +121,5 @@ there is nothing to worry about, (everything) is well.
 
 𒇺𒅆 liš-lim l'salam  
 𒇺𒅆 may it be well  
+
+𓈙 𓌴 𓄿 𓏮 𓀐 | distress, disease | śoka ≈ sickle szorongás ṣēru sār ¬šulmu 1/salam
