@@ -1,7 +1,7 @@
 UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte plant pod biotic  
 
-𓆸 ⋍ 𓆹  ≠ 𓋯 𐚈
-𓇬 𓆻 󳾓 󳾔 󳾕 󳾖 󳾗 󳾘 󳾙 󳾚 󳾛 󳾜 󳾝 󳾞 󳾟 󳾠 󳾡 󳾢 󳾣 󳾤 󳾥 󳾦 󳾧 󳾨 󳾩 󳾪 󳾫 󳾬 󳾭 󳾮 󳾯 󳾰 󳾱 󳾲 󳾳 󳾴  󳿇 󳿈 󳿉 󳿊 󴀫 󴀬 󴀭 󴀮 <> leaf
+𓆸 ⋍ 𓆹  ≠ 𓋯 𐚈  
+𓇬 𓆻 󳾓 󳾔 󳾕 󳾖 󳾗 󳾘 󳾙 󳾚 󳾛 󳾜 󳾝 󳾞 󳾟 󳾠 󳾡 󳾢 󳾣 󳾤 󳾥 󳾦 󳾧 󳾨 󳾩 󳾪 󳾫 󳾬 󳾭 󳾮 󳾯 󳾰 󳾱 󳾲 󳾳 󳾴  󳿇 󳿈 󳿉 󳿊 󴀫 󴀬 󴀭 󴀮 ⇔ leaf  
 
 𓋈 𓋇 flower with horns R20 R21  
 
@@ -47,4 +47,4 @@ ghvl > ყვავილი q̇vavili ծաղիկ całik 画 が gáꜜ 画 hual
 Elamite-Kartvelian-Thai:  
 flower 	mi-ik-ki	მუღვა̈ჲ muɣväy 𓇬 ma.cük  цуьк  မွၵ်ႇ màuk མེ་ཏོག me tog མེན་ཏོག mentok  ma.huă 花  
 
-cone female date palm flower cluster to pollinate the male (still done today)
+cone female date palm flower cluster to pollinate the male (still done today)  

@@ -1,8 +1,8 @@
-# Tüttel
+# Tüttel  
 
 [[𒐀]]  
 
-𒉆𒌉𒌉𒇲 nam-di₄-di₄-la₂	namdidila	smallness 
+𒉆𒌉𒌉𒇲 nam-di₄-di₄-la₂	namdidila	smallness  
 
 𓏏 𓍖 [[𓈒]] [[𓏥]]  ?  
 

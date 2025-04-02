@@ -1,18 +1,18 @@
 𓂧 𓏏 D d δ ḏ ʣ ʒ ϫ ᶞ ᵟ ᵈ  
 [𓏏](𓏏) Dell/Tell [dual](Dual)  
 [Δ](δ) deltal  
-[𓏚](𓏚) dorn / thorn [𓇮](𓇮) dent 𓄑 <> 𜒣 z 𜐎 ze 𜐇 [[zahn]] 
+[𓏚](𓏚) dorn / thorn [𓇮](𓇮) dent 𓄑 ⇔ 𜒣 z 𜐎 ze 𜐇 [[zahn]]  
 [𓏙](𓏙) Diu / [Ding](Ding)ir / Don™ ⇔ [dual](Dual) [[𓂝]][[𓂢]]  
 [[𓎆]] ten  
 [[𓍑]] #ḏ dz ts zünd  
-[𓂞](𓂞) #ḏ dar dharm [[𒆕]] DU do! 𐀆𐀈𐀕𐀙 δεδομένα !
+[𓂞](𓂞) #ḏ dar dharm [[𒆕]] DU do! 𐀆𐀈𐀕𐀙 δεδομένα !  
 [𓂧](𓂧) δar dast[𓂞](𓂞) Daumen [dual](Dual)  𓂧 yad يَد  
 [𓆓](𓆓) Djungle 𓆔 Dschlange < Q > K  
-[𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏 double <> zwei [[2]]
+[𓈋](𓈋) [Dual](Dual) Tal 𓈌 𓏏 double ⇔ zwei [[2]]  
 [𓉴](𓉴) pyramidon  
 [[𓊽]] Djet  
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
-[[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir” 𜐅𜒇 ᵈI.N 
+[[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir” 𜐅𜒇 ᵈI.N  
 [[𐀴]] ti Linear B  
 [[𐘠]] TI Linear A (speculative)  
 [[𐁄]] DWO dad dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  
@@ -26,10 +26,10 @@ t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu
 D- 𐘀 DA 𐘦 DE 𐘆 DI _ DO  _ DU  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
 
-# DU
+# DU  
 𓏙  𓏚  
-𒌇 𒆕 [[DO]]  act
-𒁷    [[DON]] give 
+𒌇 𒆕 [[DO]]  act  
+𒁷    [[DON]] give  
 
 𒌇𒆕 DU 2 𓏙𓇮𓏚 DURA 3 [[dual]] 𓈋 [[𒁲]] DI [[𒉌]] DIG [[𒐀]] DIDLI  
 
@@ -218,88 +218,88 @@ Y3	𓏞	mnhd
 [[丁]] Ting Ding sting  
 
 
-d- 	
-da = 𒁕 𓂞
-dá (da₂) = 𒋫 [[Taur]]
-dà (da₃) = 𒆕 dagger
-da₄ = 𒁮 Dame
-da₅ = 𒍏 DAB ⇔ 𒁾 DUB
-da₆ = 𒋳 Tuch
-da₇ = 𒌓 day
-da₈ = 𒁖 Dach
-da₉ = 𒌣
-da₁₀ = 𒄭
-da₁₁ = 𒅅
-da₁₂ = 𒅗
-da₁₃ = 𒋺
-de = 𒁲
+d-  
+da = 𒁕 𓂞  
+dá (da₂) = 𒋫 [[Taur]]  
+dà (da₃) = 𒆕 dagger  
+da₄ = 𒁮 Dame  
+da₅ = 𒍏 DAB ⇔ 𒁾 DUB  
+da₆ = 𒋳 Tuch  
+da₇ = 𒌓 day  
+da₈ = 𒁖 Dach  
+da₉ = 𒌣  
+da₁₀ = 𒄭  
+da₁₁ = 𒅅  
+da₁₂ = 𒅗  
+da₁₃ = 𒋺  
+de = 𒁲  
 
-dé (de₂) = 𒌣
-dè (de₃) = 𒉈
-de₄ = 𒋼
-de₅ = 𒊑
-de₆ = 𒁺
-de₈ = 𒊹
-de₉ = 𒋾
-di = 𒁲
+dé (de₂) = 𒌣  
+dè (de₃) = 𒉈  
+de₄ = 𒋼  
+de₅ = 𒊑  
+de₆ = 𒁺  
+de₈ = 𒊹  
+de₉ = 𒋾  
+di = 𒁲  
 
-dí (di₂) = 𒊹
-dì (di₃) = 𒋾
-di₄ = 𒌉
-di₅ = 𒊑
-di₆ = 𒁺
-di₇ = 𒉈
-di₈ = 𒌣
-di₁₁ = 𒁴
-di₁₂ = 𒋼
-du = 𒁺
+dí (di₂) = 𒊹  
+dì (di₃) = 𒋾  
+di₄ = 𒌉  
+di₅ = 𒊑  
+di₆ = 𒁺  
+di₇ = 𒉈  
+di₈ = 𒌣  
+di₁₁ = 𒁴  
+di₁₂ = 𒋼  
+du = 𒁺  
 
-dú (du₂) = 𒌅
-dù (du₃) = 𒆕
-du₄ = 𒌈
-du₅ = 𒂅
-du₆ = 𒇯
-du₇ = 𒌌
-du₈ = 𒃮/𒂃
-du₉ = 𒁔
-du₁₀ = 𒄭
-du₁₁ = 𒅗
-du₁₂ = 𒌇
-du₁₃ = 𒌉
-du₁₄ = 𒇽𒉈, 𒈌
-du₁₅ = 𒄭𒁁, 𒄰
-du₁₆ = 𒌚
-du₁₇ = 𒉈
-du₁₉ = 𒌣
-du₂₀ = 𒁕
-du₂₄ = 𒂄
-du₂₅ = 𒀲𒀴
-du₂₆ = 𒋛𒀀
-ad = 𒀜
+dú (du₂) = 𒌅  
+dù (du₃) = 𒆕  
+du₄ = 𒌈  
+du₅ = 𒂅  
+du₆ = 𒇯  
+du₇ = 𒌌  
+du₈ = 𒃮/𒂃  
+du₉ = 𒁔  
+du₁₀ = 𒄭  
+du₁₁ = 𒅗  
+du₁₂ = 𒌇  
+du₁₃ = 𒌉  
+du₁₄ = 𒇽𒉈, 𒈌  
+du₁₅ = 𒄭𒁁, 𒄰  
+du₁₆ = 𒌚  
+du₁₇ = 𒉈  
+du₁₉ = 𒌣  
+du₂₀ = 𒁕  
+du₂₄ = 𒂄  
+du₂₅ = 𒀲𒀴  
+du₂₆ = 𒋛𒀀  
+ad = 𒀜  
 
-ád (ad₂) = 𒄉
-àd (ad₃) = 𒇼
-ad₄ = 𒍞
-ad₅ = 𒌑𒄉
-ad₆ = 𒇽𒁁, 𒇿, 𒈕
-ed = 𒀉
+ád (ad₂) = 𒄉  
+àd (ad₃) = 𒇼  
+ad₄ = 𒍞  
+ad₅ = 𒌑𒄉  
+ad₆ = 𒇽𒁁, 𒇿, 𒈕  
+ed = 𒀉  
 
-éd (ed₂) = 𒌓𒁺
-èd (ed₃) = 𒇯𒁺
-ed₄ = 𒇯𒁽
-id = 𒀉
+éd (ed₂) = 𒌓𒁺  
+èd (ed₃) = 𒇯𒁺  
+ed₄ = 𒇯𒁽  
+id = 𒀉  
 
-íd (id₂) = 𒀀𒇉
-ìd (id₃) = 𒇉
-id₄ = 𒌓𒀭𒋀𒆠
-id₅ = 𒀀
-id₆ = 𒀀𒇉𒃲
-id₇ = 𒀀𒇉𒁲
-id₈ = 𒌗
-id₉ = 𒌗𒀭𒋀𒆠
-ud = 𒌓
+íd (id₂) = 𒀀𒇉  
+ìd (id₃) = 𒇉  
+id₄ = 𒌓𒀭𒋀𒆠  
+id₅ = 𒀀  
+id₆ = 𒀀𒇉𒃲  
+id₇ = 𒀀𒇉𒁲  
+id₈ = 𒌗  
+id₉ = 𒌗𒀭𒋀𒆠  
+ud = 𒌓  
 
-úd (ud₂) = 𒀾
-ud₄ = 𒋸
-ud₅ = 𒍚
-ud₆ = 𒌋𒂵
+úd (ud₂) = 𒀾  
+ud₄ = 𒋸  
+ud₅ = 𒍚  
+ud₆ = 𒌋𒂵  

@@ -1,6 +1,6 @@
 𓊋 𒌷 𒁁  
 𓉕  
-𓈋 dívál দেৱাল dewal 𒆕 DÙ “wall” in 𒅎𒆕𒀀 Lehm dívál "mud wall"
+𓈋 dívál দেৱাল dewal 𒆕 DÙ “wall” in 𒅎𒆕𒀀 Lehm dívál "mud wall"  
 𓊆 𓏤  wall  
 𓉨  
 𓉧  
@@ -13,7 +13,7 @@
 𓉔 حيط ḥēṭ حيط ḥayṭ ḥīṭ “wall” ⇔ hedge ⇔ hecke  
 𓉔 حيط ḥēṭ ⇔ 𓅱 𓂸 𓏏 cazzo  
 
-𒂍𒋞 𓉨𓊊
+𒂍𒋞 𓉨𓊊  
 
 [[𒋞]] GAR₈ [[𓉕]] gàrradh קִיר kir кереге kerege 𒂍𒋞 veggur #ᵛigāru சுவர் cuvar "wall" > سور sūr ⇔  𓉧𓉔 ⇔ guard  
 𒋞 gar8 course karaa carretera sore  شَارِع šāriʿ सड़क saṛak ڕێگە [[s]]rêge ರಸ್ತೆ raste road  
@@ -21,10 +21,10 @@
 𒋞 gar₈ ⇔ guard ⇔ ግድግዳ gədgəda კედელი ḳedeli "wall" 𒆍 KÁ  
 
 
-𒌷 #ʷala #ʷalu Weiler 𒍇 ᵛulu₃ ville ≈ 𒌨 ḪUL 𒌷 ᵛlu8  <> wall
-𒀀𒇲𒇻 	ʷa-la-ra <> Weiler 
+𒌷 #ʷala #ʷalu Weiler 𒍇 ᵛulu₃ ville ≈ 𒌨 ḪUL 𒌷 ᵛlu8  ⇔ wall  
+𒀀𒇲𒇻 	ʷa-la-ra ⇔ Weiler  
 𒀀𒇲𒇻 	ʷa-lal-lu 	wall  
-𒀀𒇲𒇻 bu₄-la-ra Bollwerk
+𒀀𒇲𒇻 bu₄-la-ra Bollwerk  
 
 𓇋 𓆛 𓈖 𓃀 𓊅 | wall (a place) | (Ein)Baut/Bauen 𓃀 𓊅 ⇔ 𓇋 𓆛 𓈖 Bunt(barsch)  
 𓇋 𓆛 𓈖 𓃀 𓊅 𓂡 | wall of  | 𓇋 𓆛 𓈖 𓊅 ⋍  Wand ⇔ 𓃀 bhand  

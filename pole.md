@@ -6,15 +6,15 @@ pole ⇔ [[post]] pillar 𓉶 𓉺 𓎨
 
 [[𓌢]] [[𒋀]] šeš sister, geschwist  
 
-𒁍 púˡ "pole" баған bağan бағана 
-𒁍 gazinbu       𒂵𒍥𒅔𒁍 ga-zi-in-bu 杆子 gānzi κοντός kontós 𒁍 
-𒁍 gazamānu      κάμαξ kámax खंभा khambhā عَمُود ʕamūd <> garrocha cuaille খুট্ট khuṭṭa
+𒁍 púˡ "pole" баған bağan бағана  
+𒁍 gazinbu       𒂵𒍥𒅔𒁍 ga-zi-in-bu 杆子 gānzi κοντός kontós 𒁍  
+𒁍 gazamānu      κάμαξ kámax खंभा khambhā عَمُود ʕamūd ⇔ garrocha cuaille খুট্ট khuṭṭa  
 
 
 𒄑𒋀𒆪 	giš-šaš-ku  
 𒄑𒋀𒆪 	a pole  
 
-𒃻 šá  in шест šest 𒃻𒁺 šáʳdu жердь žerdʹ  "pole"
+𒃻 šá  in шест šest 𒃻𒁺 šáʳdu жердь žerdʹ  "pole"  
 
 𓋄 𓋁 east  
 

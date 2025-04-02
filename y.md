@@ -1,10 +1,10 @@
 [[alphabet-change]]  
 
-Y ≠ Υ ≠ Ⲩ ≠ 𐘞 see G[[ypsilon]]
+Y ≠ Υ ≠ Ⲩ ≠ 𐘞 see G[[ypsilon]]  
 
-𐀂 𒐊 𓎼 ˠY ʿY ᵍI Iᵍ
+𐀂 𒐊 𓎼 ˠY ʿY ᵍI Iᵍ  
 
-𒅀 ya yo I ego 𒅀 𒄿𒀀 ya ligature in 𒅀𒐊𒁕 ya-i-da wit "know" <> video "see"
+𒅀 ya yo I ego 𒅀 𒄿𒀀 ya ligature in 𒅀𒐊𒁕 ya-i-da wit "know" ⇔ video "see"  
 
 [𓇌](𓇌)  羽 yǔ feather [[dual]]  
 [[epsilon]] [[ypsilon]] yā 丫 丨丷 yibā  
@@ -26,15 +26,15 @@ AYA	𒀀𒀀
 AYA2	𒀀  
 AYA4	𒆹  
 
-𒐊 ia₂ ya fyaᵒⁿ fünf pyaⁿᵗ pent
-𒄿 ia₂ ya qyaⁿᵗ quint
+𒐊 ia₂ ya fyaᵒⁿ fünf pyaⁿᵗ pent  
+𒄿 ia₂ ya qyaⁿᵗ quint  
 
 
 Ⲯ 	ⲯ 	700 	Epsi 	Ψ, ψ psi vs Ypsilon  
 𐰱	IC *YPC Ypsilon psi  
 ь ybsilent  
 
-𒄿𒅆𒄷𒋛	iʸšiˡu₅	silence	ʸsilentio silent (french) 𒄷𒋛 Ente	išiuᵃˡᵐᵃ	#salam [[calm]] #šaqummatu 
+𒄿𒅆𒄷𒋛	iʸšiˡu₅	silence	ʸsilentio silent (french) 𒄷𒋛 Ente	išiuᵃˡᵐᵃ	#salam [[calm]] #šaqummatu  
 
 𓋴 𓎼 𓂋 𓏛 | silence | •siğronta > •siyyrentca > silence  
 
@@ -46,7 +46,7 @@ In turkic y can often be traced back to y < ğ < ǧ < ҫ ⋍ ś
 𓋴 𓇋 𓅓 𓇲 | •rain | samgari > یَامْغُورْ yāmğūr  
 𓋴 𓇋 𓅓 𓇲 | fog, mist | 𒅎𒁀𒊒 ᵡim-ba-ru  [[𒅎]] [[𓇲]] !  
 
-y < g < k in 
-enemy ≈ anemigu ≈ nemìg ≈ anmik @ Albanian
+y < g < k in  
+enemy ≈ anemigu ≈ nemìg ≈ anmik @ Albanian  
 
- "Ia(w)" 𐤀𐤋𐤔𐤉 ʾlšyᵖʳ ʾalašiya / al'šyᵖʳ "Cyprus" see [[y]]
+ "Ia(w)" 𐤀𐤋𐤔𐤉 ʾlšyᵖʳ ʾalašiya / al'šyᵖʳ "Cyprus" see [[y]]  

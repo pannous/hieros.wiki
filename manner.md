@@ -1,12 +1,12 @@
 see [[ment]]  
 
-manner = how something is handled ( [[manu]] )
+manner = how something is handled ( [[manu]] )  
 
-מנהג minhág מינהג mineg مِنْهَج minhaj "custom (traditional practice), manner"
+מנהג minhág מינהג mineg مِنْهَج minhaj "custom (traditional practice), manner"  
 
-𐀺𐀿		wo-zo	Fόρζων		working
-𐀺𐀿𐀕𐀙	wo-zo-me-na	Fορζομένα		being worked/well-made
-𐀺𐀿𐀕𐀜	wo-zo-me-no	Fορζομένα		being worked/well-made
+𐀺𐀿		wo-zo	Fόρζων		working  
+𐀺𐀿𐀕𐀙	wo-zo-me-na	Fορζομένα		being worked/well-made  
+𐀺𐀿𐀕𐀜	wo-zo-me-no	Fορζομένα		being worked/well-made  
 
 
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  

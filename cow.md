@@ -1,18 +1,18 @@
-𓎡 𓄿 𓅱 𓃾 #kꜣw cow 𒄞 GU4 ga@Kurd guruv گو geow güe cow โค koo Kuh 𓃾 אָקס ёгюз ögüz үгеҙ ügeð 𒄞 GUD 公牛 gōngniú "ox" 
+𓎡 𓄿 𓅱 𓃾 #kꜣw cow 𒄞 GU4 ga@Kurd guruv گو geow güe cow โค koo Kuh 𓃾 אָקס ёгюз ögüz үгеҙ ügeð 𒄞 GUD 公牛 gōngniú "ox"  
 
-[[𓃛]] 𓆩𓃛𓀷 Khayu 
+[[𓃛]] 𓆩𓃛𓀷 Khayu  
 
-[𓃒](𓃒) #ka in 𓈪 Ka-Ka'm Ka-khem nome
+[𓃒](𓃒) #ka in 𓈪 Ka-Ka'm Ka-khem nome  
 
 𓎼 𓅱 𓃒 | class of bull | gaw PIE √gʷṓws “cow, bull, cattle” :  
 𓂓 𓃒 kar gorūpa گاو guruv गोरूप gâv گا ga ցուլ cʿul bull  
 𓂓 𓃒 kar > שור šor 𒄞𒌉 ⇔ stier [[Taur]]  
 𓂓 𓃒 kar(bull) > គោបា koo baa  
 𓂓 𓃒 [[bu]]ka бұқа buqa بوغا boğa  býk  פר par ⇔ [[bock]]  
-𓂓 𓃒 ökör 𐰈𐰛𐰈𐰕 / 𐰈𐰛𐰈z /öküz/ اوكوز öküz Ochse ox եզն ezn 
+𓂓 𓃒 ökör 𐰈𐰛𐰈𐰕 / 𐰈𐰛𐰈z /öküz/ اوكوز öküz Ochse ox եզն ezn  
 
-𒂶 gara₂ᵐ cream Rahm √gähr ⇔ graph < 
-𒂵 GA galac @ [[cow]]
+𒂶 gara₂ᵐ cream Rahm √gähr ⇔ graph <  
+𒂵 GA galac @ [[cow]]  
 
 [[𓃾]][[𓄚]][[𓃽]][𓃖](𓃖)  
 
@@ -63,7 +63,7 @@
 𒆪𒊓𒋆𒆪 	ku-sa-rik-ku  
 𒆪𒊓𒋆𒆪 	bison  
 
-# Rind
+# Rind  
 𒆸𒌅  rim-tu  
 𒆸𒌅  wild cow  
 

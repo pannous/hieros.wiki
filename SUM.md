@@ -1,8 +1,8 @@
-# SUM
+# SUM  
 
 [[𒋧]] [[∑]] [[sym]]  
 [[𓇗]] [[Summer]]  
 
-∑ sum
+∑ sum  
 
-𒉚	sam₂ #šīmu 	purchase price			
+𒉚	sam₂ #šīmu 	purchase price  

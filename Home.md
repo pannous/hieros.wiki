@@ -1,8 +1,8 @@
-## Traces of Old Egyptian in Eurasian languages
+## Traces of Old Egyptian in Eurasian languages  
 
-### Historical Context
+### Historical Context  
 
-𐀂𐀋𐀫 ʰi-je-ro ἱερό- hieró- holy, sacred, priestly
+𐀂𐀋𐀫 ʰi-je-ro ἱερό- hieró- holy, sacred, priestly  
 
 To linguists in the 19th century, it came as a revelation when they discovered that the old Persian and Sanskrit words for family members were virtually identical to [European](PIE) variants:  
 
@@ -55,9 +55,9 @@ Varna King, Romania ⋍4000BC [R1b-V88](PIE)
 Only recently has the Caucasian [Maykop culture](https://en.wikipedia.org/wiki/Maykop_culture) been redated to begin about 4000BC. As it contains more gold and artifacts from Sumer than the rest of the whole Mesopotamia, its central position in the formation of urbanization becomes more and more evident. Their [kurgan](https://en.wikipedia.org/wiki/Kurgan) mounts, some still reaching over 50 meters height, can be seen as predecessors of Egyptian, [Iranian](https://en.wikipedia.org/wiki/Tepe_Sialk) and [Peruvian pyramids](https://de.wikipedia.org/wiki/Caral), which appeared some thousand years later. The Maykop culture united two genetically distinguishable clusters which may have given rise to a Sprachbund.  
 
 
-# Inventions
+# Inventions  
 
-Central to the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) were a bag of [inventions](inventions), including metallurgy, brewing, proto-writing, kingship and the **sail** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls (only later by donkeys and horses) appeared about the same time. Trade exploded in the so called [secondary products revolution](https://en.wikipedia.org/wiki/Secondary_products_revolution): Industrial milk, wool wheel and wine production, the first leather shoes in Europe and Armenia… This earth transforming metamorphosis reached Egypt comparatively late, in the 4th millennium, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. Still this new dramatic wave reached remote [China](china) a thousand years later, the real push there came with the [Seima-Turbino_phenomenon](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and chariots after 2000BC.
+Central to the [Kurgan Copper Revolution](https://www.academia.edu/14001057/Kurgan_Copper_Revolution) were a bag of [inventions](inventions), including metallurgy, brewing, proto-writing, kingship and the **sail** boat, which became a cult object in the [Ubaid period](https://en.wikipedia.org/wiki/Ubaid_period) - 3800BC. The first **carts** pulled by bulls (only later by donkeys and horses) appeared about the same time. Trade exploded in the so called [secondary products revolution](https://en.wikipedia.org/wiki/Secondary_products_revolution): Industrial milk, wool wheel and wine production, the first leather shoes in Europe and Armenia… This earth transforming metamorphosis reached Egypt comparatively late, in the 4th millennium, though one of its watermarks, [industrial brewing](https://www.researchgate.net/publication/298191529_City_of_the_hawk_-_From_ancient_breweries_to_the_earliest_mummies_excavations_at_Hierakonpolis_are_rewriting_the_origins_of_Egyptian_civilization), can be found as early as 3700BC. Still this new dramatic wave reached remote [China](china) a thousand years later, the real push there came with the [Seima-Turbino_phenomenon](https://en.wikipedia.org/wiki/Seima-Turbino_phenomenon) and chariots after 2000BC.  
 
 
 ![](http://www.irregularminiatures.co.uk/images6/OXcart.jpg)  
@@ -85,7 +85,7 @@ If nothing else, the little introduction above demonstrates how well the world w
 
 Here, we investigate how deeply the roots go and how the Egyptian system, its [cosmology](cosmos) and language are intertwined with our own:  
 
-# Hieroglyphics and Alphabets
+# Hieroglyphics and Alphabets  
 
 The Egyptian Hieroglyphic writing system started as an extended [syllabary](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs and sounds plus [determinants](Determinants) (like [𓈉](𓈉) for land).  
 
@@ -95,7 +95,7 @@ Babylon is written [𓃀](𓃀)[𓃀](𓃀)[𓂋](𓂋)[𓏤](𓏤)[𓈉](𓈉) 
 
 Using the conventional Egyptian [alphabet](Alphabet) in its late form, which is preserved to us by comparisons with the derived Coptic and demotic languages, as well as comparisons to Greek and Semitic languages.  
 
-# The Egyptian [[Alphabet]]
+# The Egyptian [[Alphabet]]  
 
 Open collection of most frequent signs  
 
@@ -139,7 +139,7 @@ With this alphabet, which linguist deciphered 200 years ago, and which received 
 
 One similar word might be coincidence, especially one with so few syllables, whole clusters of words hints at connections which need refreshed investigations:  
 
-# [[preserved]] roots
+# [[preserved]] roots  
 
 We subscribe to the [idea](Eurasian) that central words of frequent use and large semantic clusters have a much lower probability of mutating than other words, similar to ultra-conserved genes. Especially if they are codefied as those words that had a glyph of their own.  
 
@@ -163,7 +163,7 @@ Since the vocalization of Egyptian linguistic material from pre-Coptic times is 
 
 Even the pronunciation of some characters as vowels, which in the vast majority of cases lacks authenticity, was not sufficient to ensure that, for example, only those phonetic sequences would occur in the transcription that could have been used effortlessly by scholars of Romanesque, Slavic, Semitic or Germanic tongues.  
 
-# Order in chaos
+# Order in chaos  
 
 Sumerian / Akkadian cuneiform is notorious for having sometimes half a dozen reconstructed and assumed readings for a single sign. Fortunately, in Egypt, there are fewer signs with ambiguous readings, which makes interpretation much less arbitrary, and much less error-prone.  
 
@@ -173,7 +173,7 @@ Glyphs|letters|cognate|meaning
 --|--|--|--|  
 [𓂧](𓂧)[𓈙](𓈙)[𓂋](𓂋)[𓏏](𓏏)[𓈉](𓈉)|d.š.r.t|desert|desert/dashred(red-stones)  
 [𓌹](𓌹)[𓅓](𓅓)[𓂋](𓂋)|[𓌹](𓌹)+M+R|Amur marry|admire, love …  
-[𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨 |b+i/e+𓅱[𓆤](𓆤)|Biene, deBora|bee   
+[𓃀](𓃀)[𓇋](𓇋)[𓅱](𓅱)[𓆤](𓆤)𓏨 |b+i/e+𓅱[𓆤](𓆤)|Biene, deBora|bee  
 [𓃀](𓃀)[𓇜](𓇜)[𓈖](𓈖) |b+𓇜+n| bien ⇔ bonbon|sweet/good  
 𓃀 𓇋 𓈖 𓅪|b+ei+n|bane|evil,pain?  
 [𓎛](𓎛)𓆰𓈖𓄏|Ḫ+𓆰+n |horn,κέρας,शृङ्ग (śṛṅga)|horn  
@@ -186,7 +186,7 @@ Glyphs|letters|cognate|meaning
 𓋴𓂋𓃱 | Γ+R+𓃱|𓋴 soft Γ≈ǧ≈š  |giraffe  
 𓈖𓄓𓋴𓂋𓀁|‘n+Γ+r|⋍anǧer|anger  
 [𓃀](𓃀)[𓃀](𓃀)|BT|ⲃϯ beide podes|both feet  
-𓈞 | 𒁓 𒅁 | bur, Brunn | well, inn
+𓈞 | 𒁓 𒅁 | bur, Brunn | well, inn  
 [𓃀](𓃀)[𓈞](𓈞)[𓄑](𓄑) |b+in+zah|ⲃⲁⲣⲟⲧ|bronze, brass  
 𓃀 𓇋 𓄿 𓅱 [𓊌](𓊌) 𓏥|b+i+air+wn+s|ⲃⲁⲣⲟⲧ,bronze|brass  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓|b+i+𓈅+za+s|⋍bronze|bronze  
@@ -227,7 +227,7 @@ This Discovery is not entirely new, Dr. Christian De Vartavan, head of the Armen
 
 Egyptian could be related to Afro-Asiatic _and_ Eurasian languages.  
 
-In the first half of the last century, the best Semitic scholars were convinced that the Semitic and Indo European superfamilies were related. This view is now out of vogue, but the evidence is still there: The genetic proximity of Gobekli Tepe, the Southern Arc and Semitic groups seems to have resulted in some kind of contact between these families. 
+In the first half of the last century, the best Semitic scholars were convinced that the Semitic and Indo European superfamilies were related. This view is now out of vogue, but the evidence is still there: The genetic proximity of Gobekli Tepe, the Southern Arc and Semitic groups seems to have resulted in some kind of contact between these families.  
 
 In order to appreciate the deep relationship which goes beyond lexical interbreeding, one needs to study the Egyptian [Grammar](Grammar). It seems surprisingly compatible with Indo European. No feature of the grammar forbids a common ancestry, many similarities corroborate one.  
 
@@ -267,21 +267,21 @@ Here are the (deified) Egyptian variants:
 
 hieroglyphs|transcribed|suggested|english  
 --|--|--|--  
-[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |𓊪=P 𓏏=T [𓇯](𓇯)=Air|★Photair|Sky Father "Ptah" Petrus Weather:
+[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 |𓊪=P 𓏏=T [𓇯](𓇯)=Air|★Photair|Sky Father "Ptah" Petrus Weather:  
 [𓇋](𓇋)𓏏𓆑𓀀 |[𓇋](𓇋)=ᶠja 𓏏=t 𓆑=vʳ 𓀀 | ★fjathvaʳ | attav < father < pjotre  
 [𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) |𓅓=M 𓅱=ⲱ 𓏏=t|  Muta (Geier)|Mother (Gaia:Nature)|  
 [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)|𓈖=𐊪 𓏏=T 𓂋=R 𓏯| Nνture| (Mother) vulture |  
 [𓅭](𓅭)| sA' | [χήν](Genesis) x̌aŋ| son  
-[𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAta/[δ](demi)Ata ?| daughter 𓅭=duck 𓏏=ta 
+[𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t |sAta/[δ](demi)Ata ?| daughter 𓅭=duck 𓏏=ta  
 
-The out of ordinary reading daughter 𓅭=duck 𓏏=ta is supported by 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭 •dagyta "bat"
-or [[𓅭]] बेटी bēṭī بت bett 𐎁𐎚 bιt "daughter"
+The out of ordinary reading daughter 𓅭=duck 𓏏=ta is supported by 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭 •dagyta "bat"  
+or [[𓅭]] बेटी bēṭī بت bett 𐎁𐎚 bιt "daughter"  
 
-The english word daughter is just a representative of the [[cluster]] दुहितृ duhitṛ 𐌳𐌰𐌿𐌷𐍄𐌰𐍂 dauhtar тейтерь Tochter θυγάτηρ thugátēr tkācer duktė до́чка dóčka दुख़्तर دُخْتَر doxtar   …
+The english word daughter is just a representative of the [[cluster]] दुहितृ duhitṛ 𐌳𐌰𐌿𐌷𐍄𐌰𐍂 dauhtar тейтерь Tochter θυγάτηρ thugátēr tkācer duktė до́чка dóčka दुख़्तर دُخْتَر doxtar   …  
 
 Because the exact original phonetics are impossible to reconstruct, the suggested readings must be consumed with a boat load of fine Sahara salt.  
 
-<!-- Crazy, but possible: The suspicious looking 𓅭=duck in the word 𓅭𓏏 daughter (𓅭=duck𓏏=ta) is part of the [Indo-European vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary), e.g. in Persian duck = ordak . If nothing else, a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact, given its relative simple [Grammar](Grammar) and it's central position in the language families, every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible. See [[𓅭]]  -->
+<!-- Crazy, but possible: The suspicious looking 𓅭=duck in the word 𓅭𓏏 daughter (𓅭=duck𓏏=ta) is part of the [Indo-European vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary), e.g. in Persian duck = ordak . If nothing else, a fabulous mnemonic which makes Egyptian more accessible than most other languages. In fact, given its relative simple [Grammar](Grammar) and it's central position in the language families, every student of linguistics should learn it. Egyptian is riddled with [puns](puns), making formal analysis at times difficult, but not less accessible. See [[𓅭]]  -->  
 
 … common expression:  [𓅭](𓅭)[𓇳](𓇳) sA'Ra = son of the sun = ★sonray?  
 

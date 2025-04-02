@@ -1,4 +1,4 @@
-[[𓀻]] 𓀼 𓁖 𓀻𓊃𓊃 𓈙𓊪𓋴𓋴𓀻𓏥 
+[[𓀻]] 𓀼 𓁖 𓀻𓊃𓊃 𓈙𓊪𓋴𓋴𓀻𓏥  
 
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] related megaroots  
 
@@ -6,7 +6,7 @@
 
 𒊭 ŠA sit seated vs 𒇷 LIᵍ liege lie  
 
-𓊃 𓏏 𓁐 | woman, wife | 
+𓊃 𓏏 𓁐 | woman, wife |  
 
 𒋙 šú ≈ state 𓊨𓀻 #kissat "nation" some abbreviation?  "Šem"  𒀲 𒋙 "Damascus" 𓍘 𓄟 𓊃 𓏘 𓅱 𓈉  
 
@@ -20,8 +20,8 @@
 𓈞 𓋴 𓏏 𓁑  ብእሲት    bəʾəsit Braut /  
 
 𒀀𒅆𒁍𒋾 a-ši-bu-ti ass-bottom ( 𒌷𒆰𒇷𒅎𒈨)  
-𒀀𒅆𒁍𒋾 a-ši-bu-ti seaᵇt 𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 
-𒌑 𒊺𒅆𒁍 u-še-ši-bu seated (𒌋𒍣𒋛𒁍 u-se-si-bu sic ) <> mastaba
+𒀀𒅆𒁍𒋾 a-ši-bu-ti seaᵇt 𓈙 𓊪 𓋴 𓋴 𓀻 𓏥  
+𒌑 𒊺𒅆𒁍 u-še-ši-bu seated (𒌋𒍣𒋛𒁍 u-se-si-bu sic ) ⇔ mastaba  
 
 
 𒅁𒈩𒋩𒊏𒀀𒋾 ip-sit-sur-ra-a-ti   OR : 𒈩 ≈ 𒋰𒐈̲ ≈ 𒋃  
@@ -99,9 +99,9 @@ to sit	бадын (badyn)		bottom
 āšibūt 𒀀𒅆𒁍𒌓,𒀀𒈨𒌓  
 āšibūti 𒀀𒅆𒁍𒋾  
 
-𒅕𒀊𒌅 ṣa-ab-tu  <> se'pitää se'pegar segurar 𒁳 (DAB)
-𒅕𒀊𒌅 ṣabtu > sedeo possideo
-𒅕𒀊𒌅 hold (property) <> possess <> sit
+𒅕𒀊𒌅 ṣa-ab-tu  ⇔ se'pitää se'pegar segurar 𒁳 (DAB)  
+𒅕𒀊𒌅 ṣabtu > sedeo possideo  
+𒅕𒀊𒌅 hold (property) ⇔ possess ⇔ sit  
 
 𒋢𒀜𒌅 su-at-tu •sat "joined"  
 
@@ -117,15 +117,15 @@ sit ⇔ settle 𓎛 𓈞 𓋴 𓀉  "dwell" ⇔ 𓋴 𓐍 𓈖 𓅯, 𓈞 𓅓 �
 
 𒋗𒁺 ŠU.DU > 𒁼 išdu إِشَادَة ʔišāda 𐎊𐎒𐎄 ysd ייסוד yesud "foundation, base (of building)".  
 
-𒂍 𒆪	e₂šed₆	ešedak	lavatory	#bīt šitti 𒆪 šed₆ sit / shit
+𒂍 𒆪	e₂šed₆	ešedak	lavatory	#bīt šitti 𒆪 šed₆ sit / shit  
 
-El √si# 'settle down, establish' (E16, E5a, E18a):
-OE sik settled down, established: si-ik es faßte Fuß (?).
+El √si# 'settle down, establish' (E16, E5a, E18a):  
+OE sik settled down, established: si-ik es faßte Fuß (?).  
 
 
-𓀁 [[sit]] in
-𓈖 𓎛 𓀁 | pray for, prayer | 𒉆𒋖 namšita 𒋖 
+𓀁 [[sit]] in  
+𓈖 𓎛 𓀁 | pray for, prayer | 𒉆𒋖 namšita 𒋖  
 
-𓐍 𓂸 𓏏 𓏪 𓀁 | intend, plan | consider 𓀁 sit
+𓐍 𓂸 𓏏 𓏪 𓀁 | intend, plan | consider 𓀁 sit  
 
-𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | (collective n.) foreigners | परदेशी pardeśī.tan
+𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | (collective n.) foreigners | परदेशी pardeśī.tan  

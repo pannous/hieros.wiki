@@ -1,1 +1,1 @@
-[𓇱](𓇱)  𔓢 𒅎 TU/TER Thor #TONITRUS
+[𓇱](𓇱)  𔓢 𒅎 TU/TER Thor #TONITRUS  

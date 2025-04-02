@@ -2,22 +2,22 @@
 [𓀆](𓀆)  
 [𓃂](𓃂) [pour](pour)  
 [𓇅](𓇅) papyr  
-[[𒀫]] būru [[𒀬]] pour   𓃂
-[[𒀫]] būru [[𒀬]] prayer 𓀆
+[[𒀫]] būru [[𒀬]] pour   𓃂  
+[[𒀫]] būru [[𒀬]] prayer 𓀆  
 [[𒁍]] púʳ pull ⇔ [[pour]]  
 𒉺𒇻 	pa-lu pour (out) ⇔ pull, fill  
 [[𒁓]] BUR ⋍ bowl ⇔ [[pour]]  
 [[𓈞]] Brunn  
 [[𒁓]] ⋍ 𓈞  
-[[𒁈]]	bara₂	mix? 
+[[𒁈]]	bara₂	mix?  
 
-𒁓 ≈ 𒉌𒌇 ≈ 𒁉 BUR ≈ [[beer]]
+𒁓 ≈ 𒉌𒌇 ≈ 𒁉 BUR ≈ [[beer]]  
 
 𒁓𒉽𒉽 	BUR “bowl” bur/pur pūrum “shallow bowl, platter, vessel”  
 
 𓈞 = 𒁓 burᵒⁿ Brunn in 𒁓𒌅 	bur-tu “cistern, well”  𒁓𒋢 	pur-su “bowl”  
 
-𒁓𒌫 bur.ur bearer (libation-)priest 
+𒁓𒌫 bur.ur bearer (libation-)priest  
 
 
 [[𓇲]] باران bârân [[pour]]on [[bu]].rain [[bach]][[rhein]] Bahrain : Waters  
@@ -25,4 +25,4 @@
 
 vs [schütt](schütt)en  
 
-𒌤 #šapāku separate pour
+𒌤 #šapāku separate pour  

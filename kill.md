@@ -1,22 +1,22 @@
-[[𓌪]] see [[cup]] [[chop]] [[cut]] 
+[[𓌪]] see [[cup]] [[chop]] [[cut]]  
 
-𓆼 𓇋 𓇋 𓏏 𓀒 | slaughter, massacre | killed cut 
+𓆼 𓇋 𓇋 𓏏 𓀒 | slaughter, massacre | killed cut  
 
-𒆠𒈜 ki-lul kilul kill
-𒆠𒈜𒆷 ki-lul-la kilulla "murder"
+𒆠𒈜 ki-lul kilul kill  
+𒆠𒈜𒆷 ki-lul-la kilulla "murder"  
 
-√xal kill/[[keil]] @ Elamite / Brahui
+√xal kill/[[keil]] @ Elamite / Brahui  
 
 kill კვლა ḳvla  
 kill gyilkol@HUN  
 kill கொல் kol  
 kill कतल करना katal karnā  
-kill قتلول qatlawᶕl 𓄡 𓂧 𓃀 𓀜 ϧⲁⲧⲉⲃᵃˡ
+kill قتلول qatlawᶕl 𓄡 𓂧 𓃀 𓀜 ϧⲁⲧⲉⲃᵃˡ  
 kill قَتَلَ qatala ⇔ cattle  
-kill قَتَلَ qatala ⇔ [[cut]]
-kill 𒀪 kaz₈ کش kuš (e.g. in hindū-kuš 𒅖 )
-kill 𒄤 𒄣 𒀪	gaz gaz₂ kaz₈ کش kuš (abkratzen)
-kill 𒄄	gi₄	ki₂ kiˡˡ kill
+kill قَتَلَ qatala ⇔ [[cut]]  
+kill 𒀪 kaz₈ کش kuš (e.g. in hindū-kuš 𒅖 )  
+kill 𒄤 𒄣 𒀪	gaz gaz₂ kaz₈ کش kuš (abkratzen)  
+kill 𒄄	gi₄	ki₂ kiˡˡ kill  
 
 
 𓈎 𓌚 𓏜  				| throw |  =>  
@@ -35,9 +35,9 @@ kill 𒄄	gi₄	ki₂ kiˡˡ kill
 𓌪 𓏏 𓏤 | knife | cutto ⇔ قَتَلَ qatala  
 𓌪 𓂝 | kill, destroy |  ϧⲁⲧⲉⲃ  
 
-𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃ stab √sterb +++ 
-𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃᵃˡ قتلول qatlawᶕl 
-𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉl قَتَلَ qatala (𓃀 leg reading)
+𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃ stab √sterb +++  
+𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃᵃˡ قتلول qatlawᶕl  
+𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉl قَتَلَ qatala (𓃀 leg reading)  
 𓄡 𓂧 𓃀 𓀜 | kill | ch.δ.b  
 𓄡 𓂧 𓃀 𓀜 | kill | drepa dräpa drepe dræpæ < *drepaną “to hit, strike” ⇔ treffen  
 𓄡 𓂧 𓃀 𓀜 | kill | zabít@Czech  

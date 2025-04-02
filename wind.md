@@ -2,9 +2,9 @@
 
 𓊡 ⋍ [[𒆤]]  
 
-𒅎 𒅒 𒀱 wind ≈ [[𒆙]] vita ≠ 𒃯 
+𒅎 𒅒 𒀱 wind ≈ [[𒆙]] vita ≠ 𒃯  
 
-# wind 𓊡 𓊝
+# wind 𓊡 𓊝  
 𓅱 𓏏 𓊡 #wⁿt •wind!  
 𓋁 𓃀 𓏏 𓊡 the East Wind  Thai-Feng ⋍ 东风 大风 太风 tàifēng 𓊡 𓏲 #ṯꜣw typhoon  
 𓃀 𓏏 𓊡 Phoenit ⇔ [[Phoenix]]  
@@ -19,17 +19,17 @@
 𒇡 bul₅ [[blow]]  
 𒇌 bun Böen [[wind]] 𒅎 𒇌 𒇍 𒇎  
 
-𒅎𒇌 oven vent < wind 
+𒅎𒇌 oven vent < wind  
 
-# tornado
+# tornado  
 𓊡 𓏲 #ṯꜣw 𒅎 TU tahoː@Brahui #ṯꜣw •thawa? тӧв töv@Uralic tuul Karelian: tuuli √turn? tornado  
 𓊡 𓏲 #ṯꜣw 大风 太风 tàifēng 𓊡  
 𓊡 𓏲 #ṯꜣw ⇔ 𓅱 𓏏 𓊡, 𓊡 𓅱 wind reverse  
 
 𒍪 ZU Zug "wind"  
 
-# storm çorᵐ
-𒆳 kur 𒅂	kir5	east; easterner; east wind
+# storm çorᵐ  
+𒆳 kur 𒅂	kir5	east; easterner; east wind  
 𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  
 𓈙 𓆄 𓅱 𓀭 | Shuʳ | "Air" < "Sky" God ⇔ 𓆄 𓅱 𓇳 sun [[Salam]]  
 𒊭𒊒 	šaru wind  
@@ -43,22 +43,22 @@
 
 𒅒 Windrose  
 
-# cruise
+# cruise  
 𓐍 𓋴 𓍙 𓆑 𓏏 𓊛 	[[sail]] upstream 	cruise…  
 𓐍 𓋴 𓍚 𓇋 𓇋 𓏏 𓊛  
 
-# kamin?
+# kamin?  
 𒅒 wind rose ⇔  
 𒅎 ᵡINM ἄνεμος ánemos “wind, breeze”  
 𒅎 ᵡIMᶥ քամի kʿami  wind  
 𒅎 ᵡIMᶥⁿ 𒋛𒈨𒅔 si-me-in “air”	салгын salgın@Turk/Mongol  
 
-# levante
+# levante  
 𓋁 𓃀 𓏏 𓊡 | the east wind  
 𓋁 𓊡 𓏏 | the east wind | le Vente @ [[Levante]]  
 
 
-# wind#2
+# wind#2  
 Wind strong Romance / Germanic root  
 
 𓊡[[𓏲]] ventᵘˢ [[wind]] < પવન pavan पवन pavana [[PAN]](gale) @ [[PUNT]] bend  
@@ -212,7 +212,7 @@ KUR
 
 Phoenix 凤 feng < 烏 隹 𓄿 [[π]]nix < [[niao]] 鸟 𓈖𓇋𓅱𓅦  
 
-# sailors
+# sailors  
 𓂙 𓈖 𓏌 𓅱 𓀀  
 𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 	sailors, workmen 	Afrikan < Ap.Row ⇔ Hapiru  
 
@@ -242,12 +242,12 @@ rızgar @ Zazaki
 𒅎𒅆𒌨𒇻 	destructive wind  
 𒅎𒅆𒌨𒇻 	ᵡim-ḫul-lu χεῖμα kheîma winter / frost, cold / storm, tempest / calamity, distress, suffering  
 
-# cardinal winds
-𓇔 𓇓𓂋 Sirocco south wind 
-𓈙 𓆄 𓅱 𓀭 | Shuʳ | 𒊭𒊒 	šaru wind
-𒆳 kur 𒅂	kir5	east; easterner; east wind
-𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT "storm wind/cloud" 
-𒈬𒊒 	mu-ru 𒈨𒄷 	me-ḫu 𒅎 muru₃	𒅎 𒂂 muru9 mist <> cold mistral @ 𒂈 MIR "north" 𓎔 𓈗 #mḥʳ
+# cardinal winds  
+𓇔 𓇓𓂋 Sirocco south wind  
+𓈙 𓆄 𓅱 𓀭 | Shuʳ | 𒊭𒊒 	šaru wind  
+𒆳 kur 𒅂	kir5	east; easterner; east wind  
+𓈎 𓂋 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT "storm wind/cloud"  
+𒈬𒊒 	mu-ru 𒈨𒄷 	me-ḫu 𒅎 muru₃	𒅎 𒂂 muru9 mist ⇔ cold mistral @ 𒂈 MIR "north" 𓎔 𓈗 #mḥʳ  
 
-# winter <> storm
-𒁇 𒈻 𒈹 𒀀𒈹 𒀀𒈹𒁲 𒈜 𒊺𒉣𒉣 𒍝𒈹𒁲 𒆒	sed₄ sed sed6 še₁₂ še₁8 še₁₁ še₁5 še5 šed5	sed	(to be) cold; to cool; winter	शीत śīta cold শীত śit winter cít содо sodo NE-Caucasian sad;)	+++	#kāşû;kuşu;kuşşu 
+# winter ⇔ storm  
+𒁇 𒈻 𒈹 𒀀𒈹 𒀀𒈹𒁲 𒈜 𒊺𒉣𒉣 𒍝𒈹𒁲 𒆒	sed₄ sed sed6 še₁₂ še₁8 še₁₁ še₁5 še5 šed5	sed	(to be) cold; to cool; winter	शीत śīta cold শীত śit winter cít содо sodo NE-Caucasian sad;)	+++	#kāşû;kuşu;kuşşu  

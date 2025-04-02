@@ -1,9 +1,9 @@
-misery @ [[mizraim]] 
+misery @ [[mizraim]]  
 
 𓌳 𓄿 𓇋 𓂋 𓌗 𓅪  𓏥 | misery | masairyx* / misery  
 𓌳 𓄿 𓇋 𓂋 𓌗 𓅪  𓏥 | misery | lair ⇔ Leiden  
 
-𓄟 𓋴 𓆓 𓀁 | dislike, hate | mischief 𒅎𒋢 im-su "despise"
+𓄟 𓋴 𓆓 𓀁 | dislike, hate | mischief 𒅎𒋢 im-su "despise"  
 
 
 𓄿 𓉔 𓅪 | misery, trouble | Ache  

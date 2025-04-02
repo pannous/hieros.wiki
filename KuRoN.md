@@ -1,6 +1,6 @@
-see [[KUR]]
+see [[KUR]]  
 [[𒆳]] KUR  
-[𓈍](𓈍) ⲕⲁϩⲓ ground 
+[𓈍](𓈍) ⲕⲁϩⲓ ground  
 [𓂓](𓂓)  
 [[𓌨]] ϧⲁⲧⲁⲣ⳼ katar κατά katá hinter  
 [[𓇥]] Korb  
@@ -10,8 +10,8 @@ see [[KUR]]
 [[𒆡]] KI x BAD  𒁁  
 [[𒆠]] KI®  
 [[𒋼𒀀]] ⋍ 𒋼𒀀 = 𒋼 𒀀  
-[[𓏌]] Urne < hurn < corban vs burn
+[[𓏌]] Urne < hurn < corban vs burn  
 
 
 𓈎 𓂋 𓏏 𓂂 | depression, hollow place | Grotte  
-𓈎 𓂋 𓂋 𓏏 𓂂 | cavity | խորշ xorš חור khor соҡор carved > cavity < cor.dug 𒋛𒅗;𒇂;𒇄 soqor +++
+𓈎 𓂋 𓂋 𓏏 𓂂 | cavity | խորշ xorš חור khor соҡор carved > cavity < cor.dug 𒋛𒅗;𒇂;𒇄 soqor +++  

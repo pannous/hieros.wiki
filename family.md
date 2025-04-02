@@ -1,4 +1,4 @@
-𒆰 ≈ 𓌢 zêr zērᵗ #zēruᵗ Saat “seed” offspring, family, [[kin]]
+𒆰 ≈ 𓌢 zêr zērᵗ #zēruᵗ Saat “seed” offspring, family, [[kin]]  
 
 [[𓂟]] 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 [fa](bu)mily ⲙⲉⲧⲓⲱⲧ metiōt  ☑  
 [[𓂟]] 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱ מִשְׁפָּחָה mish[pakhá](slave) (𓂟 mêtre, [[meet]]) maşgala कुल  

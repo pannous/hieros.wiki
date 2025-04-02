@@ -5,12 +5,12 @@
 [[𒋄]] ≈ 𒋃 ≈ 𒂷 bisaĝ "basket" ᵇfiscus ⇔ fish 𒂷𒄩 bisaĝ  
 [[𒋄]] ≈ 𒋃 ≈ 𒂷 bisan panier pànye κόφινος kóphinos coffin  
 𒉺𒅁𒁍 basket ≈ sabbu sappu in  
-𒄀𒉺𒅁	gi-sab gisab খাচা khasaᵇ kosár case cask кош koš ко́шык m kóšyk ко́шница kóšnica корзи́на korzína [[Korb]]
+𒄀𒉺𒅁	gi-sab gisab খাচা khasaᵇ kosár case cask кош koš ко́шык m kóšyk ко́шница kóšnica корзи́на korzína [[Korb]]  
 𒄀𒉺𒅁	gi-sab 𒄀𒉺𒅁𒁍  gi-sap-pu gisappu gisab  basket  (𒄀 as determinant / bound !  
-𒄀𒉺𒅁	{gi} sab™ سبت sabat səbət < زنبيل zanbīl զամբյուղ zambyuł
-𒄀 GIʳ 𒄀𒆜 Korb [[basket]] 𒆜 KASᵗ κίστη kístē cista <> կողով koġov	@ [[path]]
+𒄀𒉺𒅁	{gi} sab™ سبت sabat səbət < زنبيل zanbīl զամբյուղ zambyuł  
+𒄀 GIʳ 𒄀𒆜 Korb [[basket]] 𒆜 KASᵗ κίστη kístē cista ⇔ կողով koġov	@ [[path]]  
 
-# mesh
+# mesh  
 𒈠𒉺𒅁𒁍  ma-sab-bu masabbu       (ma as preterminant / bound !  
 𜏔 ⇔ mašu 𒈦𒋗  maš-šu mesh   (a carrying basket or board)  
 𒈦𒉌𒌝 𒈦𒈝	maš-li₂um  maš-lum mesh-basket 𐎎𐎄𐎍 madlᵘᵐ mašlum ( 𒈦 MAŠ < MAD )  
@@ -32,15 +32,15 @@ Korb корпа korpa korg کارو khaaro ὑριχός hurikhós koori
 
 κάνιστρο kánistro kannestru canister kwàndō  
 
-# Korben > coffin
+# Korben > coffin  
 
-𐀒𐀠𐀙	ko-pi-na	κοφίνα > κόφινος ‘coffin?’ (>κόφινος= basket)
+𐀒𐀠𐀙	ko-pi-na	κοφίνα > κόφινος ‘coffin?’ (>κόφινος= basket)  
 
 
-# xeno root
+# xeno root  
 𐍄𐌰𐌹𐌽𐌾𐍉 टोकरी ṭokrī ټوکرۍ  ṭokrᶕy, 𐍃𐍀𐍅𐍂𐌴𐌹𐌳𐌰 شکرۍ  škrǝy, څکی ckay, سوغځۍ suǧjə́y ⇔ סַל sal  𐍃𐌽𐍉𐍂𐌾𐍉 snōrjō Schnur?  
 
-# pot
+# pot  
 پتاړ patãṛ, پتورۍ  paturáy, پچۍ pačǝ́y pùot’ę́ną బుట్ట buṭṭa  
 
 basket ≈ سبت sabat permutation  

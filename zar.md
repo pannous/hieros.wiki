@@ -1,18 +1,18 @@
-[[zar]] => [[shar]] <> [[sir]] 
+[[zar]] => [[shar]] ⇔ [[sir]]  
 
-[[𓂦]] Tosorthros 
+[[𓂦]] Tosorthros  
 
-𓃡󴊇 ≈ 𓃫󴊇 caliph in throne name of Peribsen
+𓃡󴊇 ≈ 𓃫󴊇 caliph in throne name of Peribsen  
 
 King < •cunki < 𒋢𒌦𒆠𒅕 zunki®  > 𒈗	saĝ₄ 𒋛𒃻 SIGAR 𒋢𒄊 sugìr > •zuğir > zar > šarrum "king"  
 
-𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan 
+𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan  
 
 𒌋𒌋 Puzur in 𒌋𒌋𒀭𒈹𒂞 Puzur Šušinak  
-𒅤𒊭 Puzur in 𒅤𒊭 𒀭𒈹𒂞 Puzur Šušinak <> 𒉺𒋼𒋛𒃻 PA.TE.SI [[Ensi]] 
-𒅤𒊭 PÙ.šaʳ Basileo / Shar / Zar
+𒅤𒊭 Puzur in 𒅤𒊭 𒀭𒈹𒂞 Puzur Šušinak ⇔ 𒉺𒋼𒋛𒃻 PA.TE.SI [[Ensi]]  
+𒅤𒊭 PÙ.šaʳ Basileo / Shar / Zar  
 
-ENSI /zunki®/
+ENSI /zunki®/  
 ENSI.KIR  𒋢𒌦𒆠𒅕 su-un-ki-ir /zunki®/ 𓊖  
 ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord of the plowland"  
 ᵐENSI   𒅇𒈬𒌦𒋛 u₃-mu-un-si  umunsik@Emesal Mensch, mentor!  
@@ -21,12 +21,12 @@ ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord o
 𒃻𒉺𒋼𒋛 GAR.PA.TE.SI guards  
 𒑐𒋼𒋛 pa.te.si patrons ⇔ 𓉐𓉻 pharaoh  
 
-𒂗 ≈ 𒀸𒋙𒋙 ≈ 𒀸𒋙𒋙𒐺𒋙𒋙 ≈ 𒁰 deer <> zar ? 
+𒂗 ≈ 𒀸𒋙𒋙 ≈ 𒀸𒋙𒋙𒐺𒋙𒋙 ≈ 𒁰 deer ⇔ zar ?  
 
 
-𒍝𒅈 sà-ar 𓎼 𓂋 𓍅 𓆭 | liar | 
-𒍝𒅈 liar
+𒍝𒅈 sà-ar 𓎼 𓂋 𓍅 𓆭 | liar |  
+𒍝𒅈 liar  
 
-𓋴 𓇋 𓎛 𓃶 | noble, dignitary | Sir < SaHerr,Syrer,Sahar zar <> sacret
-𓋴 𓇋 𓎛 𓃶 | noble | šarīf شريف "noble" <> [[sheep]]
-𓋴 𓇋 𓎛 𓃶 | noble | [[sir]] [[syrer]] [[super]] "noble" <> 𒋓 ŠIR 𒁍 SÍR  
+𓋴 𓇋 𓎛 𓃶 | noble, dignitary | Sir < SaHerr,Syrer,Sahar zar ⇔ sacret  
+𓋴 𓇋 𓎛 𓃶 | noble | šarīf شريف "noble" ⇔ [[sheep]]  
+𓋴 𓇋 𓎛 𓃶 | noble | [[sir]] [[syrer]] [[super]] "noble" ⇔ 𒋓 ŠIR 𒁍 SÍR  

@@ -1,8 +1,8 @@
-𓀝 hau 
+𓀝 hau  
 
-𓌹 𓌸 𓌻 𓍁  Haue > hoe
+𓌹 𓌸 𓌻 𓍁  Haue > hoe  
 
-HAUPT: '𓄋',
-HAUHET: '𓁨',
-HAUS: '𓉔',
-HAUER: '𓄑',
+HAUPT: '𓄋',  
+HAUHET: '𓁨',  
+HAUS: '𓉔',  
+HAUER: '𓄑',  

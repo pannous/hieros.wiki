@@ -1,4 +1,4 @@
-# Eneolithic : Copper Age
+# Eneolithic : Copper Age  
 
 The spread of urbanization became turbo-boosted by copper and resulted in a bag of [[inventions]] and the [spread of civilization](home).  
 
@@ -10,7 +10,7 @@ A copper axe was found at Prokuplje, Serbia, which indicates use of metal in Eur
 
 The copper age pioneers arrived in Egypt around 3900 BC (Naqada IB - IID), unfolding for 800 years before the rise of the first true dynasty, in [close contact and mostly synchronous to the developments in mesopotamia](https://en.wikipedia.org/wiki/Egypt%E2%80%93Mesopotamia_relations).  
 
-## Cold-hammering
+## Cold-hammering  
 
 For a couple of millennia Before the invention of smelting, cold-hammering permitted the production of a limited range of artifacts like awls, pins, or beads. In larger objects, the metal cracks when it is cold-hammered.  
 
@@ -24,7 +24,7 @@ Precise dating of The transition is difficult because the hammering of cold copp
 Given these dates the [Hureyra horizon](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) began in the Epi Paleolithic and ended in the early ENeolithic.  
 
 
-## The Lead age
+## The Lead age  
 
  The earliest use of lead is documented from the late Neolithic settlement of Yarim Tepe in Iraq,  
     "The earliest lead (Pb) finds in the ancient Near East are a 6th millennium BC bangle from Yarim Tepe in northern Iraq and a slightly later conical lead piece from Halaf period Arpachiyah, near Mosul.[7] As native lead is extremely rare, such artifacts raise the possibility that lead smelting may have begun even before copper smelting."  
@@ -65,8 +65,8 @@ Irak: Eridu, (5400–4700 BC)
  abrupt end in eastern Arabia and the Oman peninsula at 3800 BC (5.9 kiloyear event ?)  
 tripartite social division between intensive subsistence peasant farmers, with crops and animals coming from the north, tent-dwelling nomadic pastoralists dependent upon their herds, and hunter-fisher folk of the Arabian littoral, living in reed huts.  
 
-Too many [[inventions]] to count?
-3000 - 2200 BCE shadoof
+Too many [[inventions]] to count?  
+3000 - 2200 BCE shadoof  
 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/3/3e/Neolitico_ceramico%2C_calcolitico_e_bronzo_antico_nel_Vicino_Oriente.jpg)  

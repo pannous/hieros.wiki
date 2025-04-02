@@ -1,17 +1,17 @@
-🌍 🌎 🌏 🜃 ♁ 古 gǔ	geo 𒆠 KI® [[kish]]	土	 tǔ
+🌍 🌎 🌏 🜃 ♁ 古 gǔ	geo 𒆠 KI® [[kish]]	土	 tǔ  
 
 The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ 𓊚  
 𓇯 air  
-𓇯𓏏 air.de Erde =
-󴃙 earth vs 𓈋
+𓇯𓏏 air.de Erde =  
+󴃙 earth vs 𓈋  
 
-󴃙 urbis & orbis < 𓊖 𓏏 󴃙 𓊪 𓏏 𓎛 Ort-pitah "Lower Sky"
+󴃙 urbis & orbis < 𓊖 𓏏 󴃙 𓊪 𓏏 𓎛 Ort-pitah "Lower Sky"  
 
 𒅁	#uraš #erşetu "earth" 𓊚  
 
-𒌷 URUˢ [[earth]] 𒌷𒃲 𒀕 𒀍 earth, land; underworld; grave
+𒌷 URUˢ [[earth]] 𒌷𒃲 𒀕 𒀍 earth, land; underworld; grave  
 
-𒆜𒐋  zikura [[circle]] "earth" #erşetu 𒆳*2 [[6]] vs 𒆠 𓊖
+𒆜𒐋  zikura [[circle]] "earth" #erşetu 𒆳*2 [[6]] vs 𒆠 𓊖  
 
 𒆠𒁴 KI.tim Kurtum > Erden ‘earth’  
 
@@ -22,12 +22,12 @@ The mirrored version of air 𓇯 is earth [󴃙](Gardiner-signs) 0xF40D9 ⇔ �
 𒀍 irigal irrigated earth erşetu  
 𒀕 urugal₂ 𒌷𒃲     -''-  
 
-𒅕𒍢𒁴 ir-ṣi-tim 
-𒅕𒍢𒁴 earth™
-≈
-𒅕𒋛𒌅 	er-se-tu earth
-𒅕𒋛𒌅 	ᵇer-s-t earth “first” בראשית <> proto 
-𒅕𒋛𒌅 	earth, land, underworld
+𒅕𒍢𒁴 ir-ṣi-tim  
+𒅕𒍢𒁴 earth™  
+≈  
+𒅕𒋛𒌅 	er-se-tu earth  
+𒅕𒋛𒌅 	ᵇer-s-t earth “first” בראשית ⇔ proto  
+𒅕𒋛𒌅 	earth, land, underworld  
 
 [[𒆠]]𒅁𒊏𒀜 𒅕𒁉𒂊 ki-ib-ra-at er-bé-e-em 𓎟 urbis & orbis > kur पृथिवी pṛthivī [whole](pan) earth  
 
@@ -62,5 +62,5 @@ Permutations may represent different states, variants or branches of a root, e.g
 
 𒄑𒈿 eršu עַרְסָא ʿarsā  فرش farš ዐራት ʿärat 𓎛 𓏏 𓂝 𓆱 𓏤 “bed”  
 
-𒅕𒉘𒋳 er-re-šum errēšum
-𒅕𒉘𒋳 tenant farmer
+𒅕𒉘𒋳 er-re-šum errēšum  
+𒅕𒉘𒋳 tenant farmer  

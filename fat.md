@@ -2,7 +2,7 @@
 
 𓂋 𓏤 𓅭 𓄞 𓂧 𓐏 | fattened goose | fat⋍fed 𓄞 𓂧 𓐏  
 
-𓎙 𓂧 𓏌 𓏥 | fat | ዘይት zäyt ≈ [[𓎙]] [[𓈇]] [[side]]
+𓎙 𓂧 𓏌 𓏥 | fat | ዘይት zäyt ≈ [[𓎙]] [[𓈇]] [[side]]  
 𓎙 𓂧 𓏌 𓏥 | fat | زَيْت zayt  
 𓎙 𓂧 𓏌 𓏥 | fat | ზეთი zeti  
 𓎙 𓂧 𓏌 𓏥 | fat | ձեթ jetʿ  

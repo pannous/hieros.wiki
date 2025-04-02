@@ -1,6 +1,6 @@
 [[𒁇]] BAR [[𓃀]] ⇔ b  
 [[𒁁]] bad, badr /bař/  
-[[𒑙]] 𒆯 𒀊 in 𒀊𒁕 first
+[[𒑙]] 𒆯 𒀊 in 𒀊𒁕 first  
 
 [[bara]]  
 
@@ -31,4 +31,4 @@
 
  ὑψιβρεμέτης hupsibremétēs the high-thundering one (epithet of Zeus)  
 
- 𓃀 𓃀 𓏲 𓏮 𓄹 𓄹 | collar-bones | הבריח (עצם) ha-briach "bone of the bridge/bar"
+ 𓃀 𓃀 𓏲 𓏮 𓄹 𓄹 | collar-bones | הבריח (עצם) ha-briach "bone of the bridge/bar"  

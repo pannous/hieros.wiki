@@ -1,8 +1,8 @@
-# guerre
+# guerre  
 
 𒉽 KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 
-𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre ≈ giraffe ≈ anGriff
+𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre ≈ giraffe ≈ anGriff  
 
 𐎌𐎗𐎗 šrr "enemy"  
 
@@ -10,19 +10,19 @@
 
 𒃪 GA₂×U guerre Krieg "battle" #ula₂  
 
-𒄯 ᵍḪAR guerre in 𒄯𒊏𒀭 ᵍḫar-ra-an  "campaign"
+𒄯 ᵍḪAR guerre in 𒄯𒊏𒀭 ᵍḫar-ra-an  "campaign"  
 
 𒄑𒀉𒃸 ĝeš'a₂kar₂ = 𒉬 akar "gear"  
 
 [[𒆕]] KAK ≈ Krieg in 𒄑𒆕 Kriegsgerät [[weapon]] 𒅗𒀝𒆕 #kakku цирхъ cirq [[guerre]]  
 
-𒈓	gigam ≈ Krieg "conflict, war" #ippīru	inbir
+𒈓	gigam ≈ Krieg "conflict, war" #ippīru	inbir  
 
 𒂆 𒂇 āšĝar 𒍏𒀉𒀸𒃻 axe  
 
-𒍽 ≈ 𓃗 घोड़ा ghoṛāˢ 𓎼 𓄿 𓍯 𓄿 𓄛  𓏪  Ghauras 𓃗  “horse“ ⇔ γοργός gorgós उग्र  [[𒀲]][[𒆳]][[𒊏]] kur+ra 
+𒍽 ≈ 𓃗 घोड़ा ghoṛāˢ 𓎼 𓄿 𓍯 𓄿 𓄛  𓏪  Ghauras 𓃗  “horse“ ⇔ γοργός gorgós उग्र  [[𒀲]][[𒆳]][[𒊏]] kur+ra  
 
-𒂟𒍽 battle #ᵍerimhuš
+𒂟𒍽 battle #ᵍerimhuš  
 
 𒆠𒆘  garaš₂ garrison 𓊖 "military camp" Akk. karaš karāšu •Kreis 𓊖  
 𒉽𒃻 KÚR-šá enemy 𓐍 𓏏 𓆑 𓀀 𒉽𒎌 KÚR[dan]𓏥 𐎌𐎗𐎗 šrr™ "enemy"  
@@ -38,7 +38,7 @@
 
 𐛧 𐙇𐘾	KA [[guerre]] ⇔ [[vir]] force  
 
-𒃼𒊏𒁺𒌝 gar-ra-du-um qarrādum "warrior"
+𒃼𒊏𒁺𒌝 gar-ra-du-um qarrādum "warrior"  
 
 𒃸 KAR₂ ≈ guerre in  
 𒂇𒃸;𒂆𒃸  aga-kar2 ;  aga3-kar2 aga kar #kalû ;  kaşāru    "conquer; surround; besiege; to defeat;"  
@@ -52,7 +52,7 @@ akar	¿ 	gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu
 akar  ¿   gear "util"  
 
 
-# guerre & gram
+# guerre & gram  
 𓈍 𓂝 𓏲 𓆱 𓏥 | weapons, arms | 𓂝 𓏲 arms!  
 
 𓈍 𓂝 𓂋 𓂡 | rage | •curiva ≈ zuřivost  
@@ -110,20 +110,20 @@ guerre < courir •𓐍𓂻 < [[circle]]
 𒍚𒆜	guana	[[guerre]]s battle  
 
 
-𒌓𒄩𒊑𒅎 tamᵍḫa-ri-im 田√guerre
-𒌓𒄩𒊑𒅎 battlefield
+𒌓𒄩𒊑𒅎 tamᵍḫa-ri-im 田√guerre  
+𒌓𒄩𒊑𒅎 battlefield  
 
-𓈖 𓅘 𓎛 𓀏 | Nakiri | 𒈾𒆠𒊑 na-ki-ri "enemy"
+𓈖 𓅘 𓎛 𓀏 | Nakiri | 𒈾𒆠𒊑 na-ki-ri "enemy"  
 
-𒂵𒁀𒀠 gaʳba-al qabal
-𒂵𒁀𒀠 Kabale, cabal, strife
+𒂵𒁀𒀠 gaʳba-al qabal  
+𒂵𒁀𒀠 Kabale, cabal, strife  
 
-𓆼 𓄿 𓃭 𓏤 𓌙 𓈉 𓀀 | Syrians | #Kharu Kurd <> chariot warrior
+𓆼 𓄿 𓃭 𓏤 𓌙 𓈉 𓀀 | Syrians | #Kharu Kurd ⇔ chariot warrior  
 
-𓀍 warrior
+𓀍 warrior  
 
 
-𓎡 𓆑 | (locality) Crete ? | <> guerre :
-𓎡 𓆑 𓂝 𓅱 | ᵏwarrior | 𓆑 ϥvr / 𓂝 ar / 𓅱 wr !
-𓎡 𓆑 𓂝 𓅱 | warrior | Kapthar ⇔ Kämpfer ++
-𓎡 𓆑 𓂝 𓁹 | warrior | kephayn ⇔ captain ++ 𓆑 phyton ok
+𓎡 𓆑 | (locality) Crete ? | ⇔ guerre :  
+𓎡 𓆑 𓂝 𓅱 | ᵏwarrior | 𓆑 ϥvr / 𓂝 ar / 𓅱 wr !  
+𓎡 𓆑 𓂝 𓅱 | warrior | Kapthar ⇔ Kämpfer ++  
+𓎡 𓆑 𓂝 𓁹 | warrior | kephayn ⇔ captain ++ 𓆑 phyton ok  

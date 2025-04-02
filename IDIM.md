@@ -11,4 +11,4 @@
 𒆪𒅂		KU IDIM  
 𒄇	GIDIM  
 
-𒅃 kiši₁₁ chaos : "the Netherworld" Akk. kurnugi [[kar]] [[negro]] / [[necro]]
+𒅃 kiši₁₁ chaos : "the Netherworld" Akk. kurnugi [[kar]] [[negro]] / [[necro]]  

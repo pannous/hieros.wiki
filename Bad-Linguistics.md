@@ -1,4 +1,4 @@
-# Bad Linguistics
+# Bad Linguistics  
 
 Opposite of [Good Linguistics](Good-Linguistics)  
 
@@ -15,7 +15,7 @@ Linear B was universally 'proven' to be non-IE … until it was proven to be old
 
 Todo: remove polemics.  
 
-# Cautious is not bad
+# Cautious is not bad  
 
 *ʔuḏn- f  
 
@@ -63,14 +63,14 @@ ajá, ožỹs, αἴξ, ayc ‘goat’ cannot be reconstructed as PIE √h2eiǵ-
 The complete absurdity  of  proposing  a  language  with just  one  vowel ('a' not included) is thankfully recognized by   eminent  Polish  linguist  Witold  Manczak.  
 
 
-# directionality
+# directionality  
 The focus on directionality is often misguided, for example in the lack of contemporary old Proto-Germanic documents it's near impossible to say whether a term entered Germanic from Latin or the other way round.  
 
 Absurdly linguists declared 'sabbat' the root and explain dozens of variants with 'm' [[sambet]] as nazalized(?) derivations.  
 
-crypt κρυπτή (kruptḗ), female form of the adjective κρυπτός (kruptós)
+crypt κρυπτή (kruptḗ), female form of the adjective κρυπτός (kruptós)  
 
-[[Good-Linguistics]] treats both forms equivalently
+[[Good-Linguistics]] treats both forms equivalently  
 
 
 Sometimes wiktionary fails miserably,  
@@ -151,16 +151,16 @@ Claiming a name is "purely Akkadian" when there is infinite insecureity in the p
 
 𓇋 𓃀 𓃙 𓈗 𓀜 ⇔ Ibrahim Abraham אַב aḇ  הֲמוֹן hăˈmōn [[𓏠]] WOT  
 
-# Onomatopoeia everywhere
+# Onomatopoeia everywhere  
 Though there is no doubt that onomatopoeia forms a fundamental part of human speech, what linguists often overlook is that there are hundreds of plausibile sounds connected to entities. In the example of cow its "moo, boo, hoo, …, …".  
 So if neigboring languages use similar words for animals, onomatopoeia is no carte blanche to dismiss relatedness.  
 Point in case: [[bull]]  
 If the whole planet uses different sounds to describe an object and two neigboring languages use “pop” there is a high chance that these two “pop” are related, onomatopoetic or not.  
 The question of onomatopoeia is orthogonal to the question of relatedness!  
 
-# Bad Egyptology
+# Bad Egyptology  
 
-## Premature identification
+## Premature identification  
 
 In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :  
 
@@ -189,7 +189,7 @@ even though words can have very similar meanings, if they are written differentl
 
 Concluding 𓅱 = 𓄋 “w” would be very wrong  
 
-# Upward sound change
+# Upward sound change  
 In by far the most cases [[sound-change]] happens from high entropy to low entropy.  
 osteo < 𒄩𒀀𒀸𒊭   /ḫāssa/ bone  *h₃ésth₁ < Кость < 𓈎 𓋴 𓌟 qʳstwo  
 If an upstream word appears in the tree of related cognates, it has to be taken as a root form!  
@@ -198,7 +198,7 @@ Especially if it is explicitly attested in the historic record (as is the case w
 Bad Linguistics violate the nature of downward sound change too often, for the sake of their own cute frameworks and theories.  
 
 
-# Other examples
+# Other examples  
 Garaus machen "gar austrinken" carouse ⇔ carrousel vs √[[circle]]  
 
 [[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- “to wish, love”. WRONG  
@@ -218,54 +218,54 @@ https://en.wiktionary.org/wiki/%CE%B1%E1%BC%B0%CE%B3%CF%85%CF%80%CE%B9%CF%8C%CF%
 …  
 …  
 
-"irregular pattern PIE √k > Proto-Germanic *k"
+"irregular pattern PIE √k > Proto-Germanic *k"  
 
-# Corruption
-Often the reconstruction of words is too conservative:
-when the corroded reconstruction of a word results in a sequence of vowels, one should consider longer variants:
+# Corruption  
+Often the reconstruction of words is too conservative:  
+when the corroded reconstruction of a word results in a sequence of vowels, one should consider longer variants:  
 
-Despite 𒀀 a/mû/bu4 being within the realms of the [[wildcard-fallacy]], one should consider all forms based on it:
+Despite 𒀀 a/mû/bu4 being within the realms of the [[wildcard-fallacy]], one should consider all forms based on it:  
 
 𒀀𒅇𒀀;𒀀𒄷𒋛𒀀  a-u₃-a;a-u5-a a'u'a ferryman veerman (𒀀 mû mein ≈ man ) מַעְבּוֹרַאי ma'aborai  
-𒀀𒉺𒄐𒉻𒋛𒀀  au  towman  towman of a boat  a'u A-PA-GISAL-PAD-SI-A > apgi'l'osio  #āgilu   
+𒀀𒉺𒄐𒉻𒋛𒀀  au  towman  towman of a boat  a'u A-PA-GISAL-PAD-SI-A > apgi'l'osio  #āgilu  
 𒀀𒌑;𒀀𒅇;𒀀𒄷𒋛;𒅇;𒄷𒋛  a-u₂;a-u₃;a-u5;u₃;u5  high water  a'u over ≠ Ebbe  hyper ≈ hygh hoch(wasser)  
 
-[[father]]
-The reconstruction of 'father' 𓇋 𓏏 𓆑 𓀀 as #jt is absurd, given longer forms are known 
-𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita @ [[basque]] ⇔ Eidam Adam Alter, Eltern vs 𒇻 UTU≈aita
-𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita <> ᚺᚨᛁᛏᛖ haite 𐌷𐌰𐌹𐍄𐌰𐌽 haitan heissen father-names bin …
+[[father]]  
+The reconstruction of 'father' 𓇋 𓏏 𓆑 𓀀 as #jt is absurd, given longer forms are known  
+𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita @ [[basque]] ⇔ Eidam Adam Alter, Eltern vs 𒇻 UTU≈aita  
+𓇋 𓏏 𓆑 𓀀 | father | ⲓⲟϯ eiōt aita ⇔ ᚺᚨᛁᛏᛖ haite 𐌷𐌰𐌹𐍄𐌰𐌽 haitan heissen father-names bin …  
 𓇋 𓏏 𓆑 𓀀 | father | [[π]]ⲓⲟϯ ↔ ⲓⲱⲧ (p)eiōt (p)eiote < Pjotre  
 
-The Coptic form is corroded so that it hides the 𓆑 ƒ component of father, however ommiting it in reconstructions is a big faux-pas, even if very common:
-𜎼𜎅𜏧 ᵛAtta father (𜎼 VA < PA 𓊪 )
+The Coptic form is corroded so that it hides the 𓆑 ƒ component of father, however ommiting it in reconstructions is a big faux-pas, even if very common:  
+𜎼𜎅𜏧 ᵛAtta father (𜎼 VA < PA 𓊪 )  
 𐌰𐍄𐍄𐌰 Vatta ( not atta! see [[𐌰]] [[alpha]] and [[alphabetic-change]]  )  
 
-# Lost Consonants
-Bad Linguists failed to recognize the semi-vocalic character of the Coptic alphabet. Leading to very corrupt readings missing the nature of words:
-𓇳 𓇶 ⲟⲩⲱⲓⲛⲓ •ˢoᵞᶴwinī ≈ ᵒrawšanī  see [[ⲩ]] [[ⲱ]] אוֹרָה orá shine "light"
+# Lost Consonants  
+Bad Linguists failed to recognize the semi-vocalic character of the Coptic alphabet. Leading to very corrupt readings missing the nature of words:  
+𓇳 𓇶 ⲟⲩⲱⲓⲛⲓ •ˢoᵞᶴwinī ≈ ᵒrawšanī  see [[ⲩ]] [[ⲱ]] אוֹרָה orá shine "light"  
 
-# Names
-Calling bad linguists by name
-Robert W. Thomson considers the etymology of Haykʻ Հայք from Hayk Հայկ to be impossible, good scholars consider the connection between the two to be obvious. ( Armenia and its founding father)
-
-…  
-
+# Names  
+Calling bad linguists by name  
+Robert W. Thomson considers the etymology of Haykʻ Հայք from Hayk Հայկ to be impossible, good scholars consider the connection between the two to be obvious. ( Armenia and its founding father)  
 
 …  
 
 
 …  
-# misguided petty debates
-"an academic field—marked by petty fighting, misguided ideological debates"
-https://www.tabletmag.com/sections/arts-letters/articles/yiddishland
 
 
-# Unwarranted connections
+…  
+# misguided petty debates  
+"an academic field—marked by petty fighting, misguided ideological debates"  
+https://www.tabletmag.com/sections/arts-letters/articles/yiddishland  
+
+
+# Unwarranted connections  
 dziewięć девѧть *devętь  ultimately from Proto-Indo-European *h₁néwn̥.  
  تَرَامُح tarāmuḥ ⇔ trauma  τραῦμα (traûma, “wound, damage”) ≠ τιτρώσκω (titrṓskō, “to wound”)  
 
-اَلْمُشْتَرِي al-muštarī "Jupiter" … secondary etymology [[Bad-Linguistics]]
+اَلْمُشْتَرِي al-muštarī "Jupiter" … secondary etymology [[Bad-Linguistics]]  
 
 
-𓈙 𓈖 𓆓 𓏏 | Nile acacia tree | ϣⲟⲛϯ šonti 𒊭𒄠𒂅 šamṭu samṭu #snḏt 
-𓈙 𓈖 𓆓 𓏏 | Nile acacia tree | <> santʃʼat 𓐡 𓏏 𓏥 respect 𓋴 𓐩 𓈖 𓆓 𓅾 respect? (Wiki) wtf
+𓈙 𓈖 𓆓 𓏏 | Nile acacia tree | ϣⲟⲛϯ šonti 𒊭𒄠𒂅 šamṭu samṭu #snḏt  
+𓈙 𓈖 𓆓 𓏏 | Nile acacia tree | ⇔ santʃʼat 𓐡 𓏏 𓏥 respect 𓋴 𓐩 𓈖 𓆓 𓅾 respect? (Wiki) wtf  

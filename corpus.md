@@ -10,14 +10,14 @@
 
 𓍯 𓄿 𓃀 𓏏 𓏥 | body of the Red Crown | ro™ 𓍯 𓄿 - 𓃀 𓏏 𓏥 body ! +++ <<<  
 
-# [[cop]] < corp 𓃶 𓃙 ⇔ [[capre]]
+# [[cop]] < corp 𓃶 𓃙 ⇔ [[capre]]  
 scorp > skalp > Schopf skull > [[Kopf]] Schädel 𓏏 (parallel)  
 secondary: scope sapiens science [[sophie]] school  
 secondary: scrape scratch shave Schorf ?  scurvier scurvy  
 secondary: scrotum [[𓄡]] child  
 
 
-# corpse
+# corpse  
 
 𓁀 | corpse | ⇔ curse 𓊭 Kuros 𓈎𓂋𓋴𓅱 𓐍𓂋𓉐  𓊹𓌨𓏏 court ⇔ 𓍲𓈖𓏏𓍢𓀁 ?  𓈎𓂋𓋴𓌟𓀜 burial  
 

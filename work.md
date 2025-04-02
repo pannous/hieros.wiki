@@ -1,23 +1,23 @@
-# work 𓅡𓎡𓂡
+# work 𓅡𓎡𓂡  
 
 [[𓂓]] •dvrkar / kvrkar  
 
-𓅜 𓐍 𓅱 𓏛 𓏥 | work 
-≈
-𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ Bücker Buckler buttler 
-𓅡 𓎡 𓀀 | servant | Pflücker 𒌴 ur₄ 𒄯 ḪAR harvest "to pluck; to harvest" <> Plackerei
+𓅜 𓐍 𓅱 𓏛 𓏥 | work  
+≈  
+𓅡 𓎡 𓀀 | servant | ⲃⲱⲕ, ⲉⲃⲓⲁⲓⲕ, ⲃⲱⲕⲓ Bücker Buckler buttler  
+𓅡 𓎡 𓀀 | servant | Pflücker 𒌴 ur₄ 𒄯 ḪAR harvest "to pluck; to harvest" ⇔ Plackerei  
 𓅡 𓎡 𓂡 | WORK, work (for someone), pay taxes, work (horses), carry out (a task), enslave |  
-𓅡 𓎡 𓂡 -ficiar -fector -factor @ factory
+𓅡 𓎡 𓂡 -ficiar -fector -factor @ factory  
 
-𓅡 𓎡 𓀀 𒈦𒂗𒆕 MAŠ.EN.KAK "workman"
+𓅡 𓎡 𓀀 𒈦𒂗𒆕 MAŠ.EN.KAK "workman"  
 
-# work force @ factory
+# work force @ factory  
 𐀺𐀒 	woʳko Fοργός Werker worker "maker"  
-𐀸𐀭	weʳsa Fεσσα √faire werk [[work]] [[make]]
-𐀁𐀸  e-weʳ  έFει effort
-𐀁𐀸  e-weʳ  έFει effect
-𐀺𐀽𐀤	wo-ze(qe)	Fόρζει *Fόρκyω > όργω > έργω		to work
-𐀺𐀿	wo-zo	Fόρζων		working
+𐀸𐀭	weʳsa Fεσσα √faire werk [[work]] [[make]]  
+𐀁𐀸  e-weʳ  έFει effort  
+𐀁𐀸  e-weʳ  έFει effect  
+𐀺𐀽𐀤	wo-ze(qe)	Fόρζει *Fόρκyω > όργω > έργω		to work  
+𐀺𐀿	wo-zo	Fόρζων		working  
 
 
 𒁓𒊭𒉡 	bur-ša-nu Burschen  
@@ -36,7 +36,7 @@
 𓊪 𓏏 𓎛 | “create” |potah ဖန်တီး hpanti 𒁀𒉡 ba-nu banu •bauen बनाना banānā បង្ក bɑngkɑɑ ဖန် hpan  
 𓊪 𓏏 𓎛 | “create” | آفریدن âfaridan בָּרָא bará  
 
-𓅡 𓎡 𓂡 •paduk 𒋛𒄑𒉻𒂁 Sieges Paddug "wage earner" <> 𒇷𒇷𒁉𒋝𒄷 ?
+𓅡 𓎡 𓂡 •paduk 𒋛𒄑𒉻𒂁 Sieges Paddug "wage earner" ⇔ 𒇷𒇷𒁉𒋝𒄷 ?  
 
 Pack Esel [[𓃘]] 𓎤 𓊪 ⇔  
 
@@ -80,18 +80,18 @@ lipa-me   "Dienst"    < lipa-   "Diener" √labor
 𓃭 𓂝 𓉐 | labour establishment | 𒊊 lābu : labor  
 
 𓂝 𓊪 𓂋 𓅱 𓐢 𓀀 𓏥 | workmen | laborer  
-# leeward layers < labor lebanon lift levante
+# leeward layers < labor lebanon lift levante  
 𓊡 layar ⲗⲁⲩⲟ #lauo (sic)  
 
 𓁹 𒅆 work @ bench  
 
-𐀐𐀨𐀕𐀄	ke-ra-me-u	κεραμεύς ceramic	potter
-𐀐𐀨𐀁𐀸	ke-ra-e-we  κεραέFει κεραεύς Horn worker 
+𐀐𐀨𐀕𐀄	ke-ra-me-u	κεραμεύς ceramic	potter  
+𐀐𐀨𐀁𐀸	ke-ra-e-we  κεραέFει κεραεύς Horn worker  
 
-𐀁𐀸 e-we  έFει 
+𐀁𐀸 e-we  έFει  
 
 
-𐀀𐀢𐀒 𐀺𐀒	aᵐpu-ko wo-ko	αμπυκο Fοργός		maker of ‘ampykes’
-𐀁𐀵 𐀺𐀒 eⁿto-woʳko	εντοσ Fοργοί	‘inside workers’
+𐀀𐀢𐀒 𐀺𐀒	aᵐpu-ko wo-ko	αμπυκο Fοργός		maker of ‘ampykes’  
+𐀁𐀵 𐀺𐀒 eⁿto-woʳko	εντοσ Fοργοί	‘inside workers’  
 
-wrought > rot
+wrought > rot  

@@ -1,10 +1,10 @@
-[𓏍](𓏍)  🝮
+[𓏍](𓏍)  🝮  
 𓅱 [[𓇳]]  
 𓉔 𓂋 𓅱 𓇳 𓏤  
 𓉔 𓄿 𓏛 𓏥||time|hour  
 𓉔 𓄿 𓅱 𓏛 𓏥||life-time| era < houra  
 
-𒀉 AR ≈ hour "time"
+𒀉 AR ≈ hour "time"  
 
 𒌨 𒊏 ur-ra Uhr [hora](https://en.wikipedia.org/wiki/Horae) hour 🌣𓇳: day time  
 

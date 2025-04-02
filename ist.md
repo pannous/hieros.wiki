@@ -2,16 +2,16 @@
 
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/h%E2%82%81es-  
 
-ist c'est esse [[sein]] <> heissen ᚺᚨᛁᛏᛖ haite 𐌷𐌰𐌹𐍄𐌰𐌽 haitan,  hast and haben have
+ist c'est esse [[sein]] ⇔ heissen ᚺᚨᛁᛏᛖ haite 𐌷𐌰𐌹𐍄𐌰𐌽 haitan,  hast and haben have  
 
-ἔτῠμος étumos, “true, real” ἐτεός eteós, “true” etymology
+ἔτῠμος étumos, “true, real” ἐτεός eteós, “true” etymology  
 
-PIE  *set- (“stable, true”)
-PIE  *h₁sónts *h₁es- (“to be”)
+PIE  *set- (“stable, true”)  
+PIE  *h₁sónts *h₁es- (“to be”)  
 
-[[Alphabetic-Change]] of [[ε]] < s combines all forms, alternatively but disprefered ἐτ ~ est via [[τ]]
+[[Alphabetic-Change]] of [[ε]] < s combines all forms, alternatively but disprefered ἐτ ⋍ est via [[τ]]  
 
-# life
+# life  
 ዒጸ ‘īša, “to live” 𓅹  
 jetë Albanian  
 

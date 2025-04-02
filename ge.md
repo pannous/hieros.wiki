@@ -1,22 +1,22 @@
 [[Geo]] [[Geb]] [[𓅠]] ge- 𐌲𐌰- გა- 𐍅𐌰- ver ubiquitive [[causative]] prefix  
 
-𒌋 GE₁₄  𒁹 𒀹 𒀸 𒍻 ge3 … gash [[graph]] copy <> 
+𒌋 GE₁₄  𒁹 𒀹 𒀸 𒍻 ge3 … gash [[graph]] copy ⇔  
 
-𒈪 GE6 
+𒈪 GE6  
 
 𒄃 GE16 𒄀 GI 𒄃 GE "geometry" #qaštu  
 
-𒂊 ≈ 𐀁 ᵍE 
+𒂊 ≈ 𐀁 ᵍE  
 
 [[𒂊]] ᵍe ʱe ᵏe ᵞe' [[a']] > 𓋴 causative  
 
-[[𐀁]] ᵍE 
+[[𐀁]] ᵍE  
 
-𐀁𐀩𐀄𐀳𐀨	ᵍe-re-u-te-ra	ελευθέρα	gelivtere geleutere deliver @ Goth Liberty
+𐀁𐀩𐀄𐀳𐀨	ᵍe-re-u-te-ra	ελευθέρα	gelivtere geleutere deliver @ Goth Liberty  
 
-𐀁𐀄𐀐𐀵𐀤	e-u-ke-to-qe	εύχετοι	gewünschtes	(he/she) wishes
+𐀁𐀄𐀐𐀵𐀤	e-u-ke-to-qe	εύχετοι	gewünschtes	(he/she) wishes  
 
-[[𒄀]] GI 𒄃 GE "geometry" #qaštu
+[[𒄀]] GI 𒄃 GE "geometry" #qaštu  
 
 𒂊𒁲𒋗 	ᵏe-de-šu חָדָשׁ khadásh  
 𒂊𒁲𒋗 	to be(come) new  | [[ge]]tāzā ताज़ा керда kerdas  
@@ -32,7 +32,7 @@
 
 [[go]] 𐌲𐌰- 𐍅𐌰- გა- ga- 𓋴𓏲- oku- 𓌴- [[𓁹]]- 𓌴𓁹- verb prefix  
 
--𐌾𐌰 𐌾𐌰𐌽 𐌾𐌰𐌽𐌳𐍃 𐌾𐌿𐍃 𐌾𐌹𐍃 𐌲𐍃 𐌳𐍃 𐌺𐌴𐌹𐌽𐍃
+-𐌾𐌰 𐌾𐌰𐌽 𐌾𐌰𐌽𐌳𐍃 𐌾𐌿𐍃 𐌾𐌹𐍃 𐌲𐍃 𐌳𐍃 𐌺𐌴𐌹𐌽𐍃  
 
 𒄀 𒂵 different spellings :  
 
@@ -72,9 +72,9 @@ Definative reanalysis between bud, पत्ता pattā पत्ती pattī
 
 𓎼 𓄿 𓃀 𓏏 | leaf | [[Ge]]Blätt  
 
-𒇺 GeLade > Kelle "ladle" ?
+𒇺 GeLade > Kelle "ladle" ?  
 
-𓌕 ⋍ 𓊃 𓈙 𓂋 𓌕 Schiesser  𒄑𒆕𒋛𒁲 gagsisaʳ Geschoss (𒋛𒁲 sisa₂ •sar)
+𓌕 ⋍ 𓊃 𓈙 𓂋 𓌕 Schiesser  𒄑𒆕𒋛𒁲 gagsisaʳ Geschoss (𒋛𒁲 sisa₂ •sar)  
 
-𒄩𒆷𒀝 ḫa-la-aḳ lack
-𒄩𒆷𒀝 loss (of city)
+𒄩𒆷𒀝 ḫa-la-aḳ lack  
+𒄩𒆷𒀝 loss (of city)  

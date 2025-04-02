@@ -1,65 +1,65 @@
-# prefixes
+# prefixes  
 
 [[µ]]  
 [[ma]]  
 [[pro]] …  
 
 [[𒅎]] TUM > [[SYM]]- [[prefix]] ?  
-[[𒀾]] aš as prefix
-[[𒊍]]𒁁 aṣ-bat "beat"
+[[𒀾]] aš as prefix  
+[[𒊍]]𒁁 aṣ-bat "beat"  
 
 see suffixes  
 see [[article]]s  
 [[syn]] [[sym]] [[com]]  
 
-//////////////////////////
-𒈾 na-
-𒄿𒈾 ina- see 𒈾
-𒄿 ᶜI ≈ ġe ka- ku- 𒐊 ᵠIⁿ  [[5]] prefix επαν- epan- "again" (re- ex- back-)
-𒀉 ʷIT 𒀉𒋫 ʷit-ta with, wider- prefix <> 𒀉𒋾 ʷit-ti ʷitti with
-𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]]  ᵛúʳ verb παρά pará 𓃀	
+//////////////////////////  
+𒈾 na-  
+𒄿𒈾 ina- see 𒈾  
+𒄿 ᶜI ≈ ġe ka- ku- 𒐊 ᵠIⁿ  [[5]] prefix επαν- epan- "again" (re- ex- back-)  
+𒀉 ʷIT 𒀉𒋫 ʷit-ta with, wider- prefix ⇔ 𒀉𒋾 ʷit-ti ʷitti with  
+𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]]  ᵛúʳ verb παρά pará 𓃀  
 
-𒁇	bar	cvve	(compound verb verbal element) 	bar	
-𒀠	al	cvne	(compound verb nominal element) 	al	al	
-𒊳	bir9	cvve	(compound verb verbal element) 	bir		
-𒁕	da	cvve	(compound verb verbal element) 	da		
-𒇷	en₃	cvne	(compound verb nominal element) 	en		
-𒂊𒉈	e-ne	cvne	(compound verb nominal element) 	ene		
-𒆕𒌓	gag-dag₂	cvne	(compound verb nominal element) 	gagdag		
-𒍀𒍑;𒍀𒊒𒍑	guru5-uš;gur5-ru-uš	cvne	(compound verb nominal element) 	guruš	
+𒁇	bar	cvve	(compound verb verbal element) 	bar  
+𒀠	al	cvne	(compound verb nominal element) 	al	al  
+𒊳	bir9	cvve	(compound verb verbal element) 	bir  
+𒁕	da	cvve	(compound verb verbal element) 	da  
+𒇷	en₃	cvne	(compound verb nominal element) 	en  
+𒂊𒉈	e-ne	cvne	(compound verb nominal element) 	ene  
+𒆕𒌓	gag-dag₂	cvne	(compound verb nominal element) 	gagdag  
+𒍀𒍑;𒍀𒊒𒍑	guru5-uš;gur5-ru-uš	cvne	(compound verb nominal element) 	guruš  
 
-𒄭	HI	cvne	(compound verb nominal element) 	HI		
-𒄸;𒄸	hub₂;hub	cvve	(compound verb verbal element) 	hub		
-𒄷𒍖	hu-uz	cvve	(compound verb verbal element) 	huz		
-𒅕	ir	cvve	(compound verb verbal element) 	ir		
-𒅗	KA	cvve	(compound verb verbal element) 	KA		
-𒅗𒋻	ka-tar	cvne	(compound verb nominal element) 	katar		
-𒌋𒊊·(𒌑)	kušum x (U₂ )	cvne	(compound verb nominal element) 	kušum		
-𒌋𒊊	kušum4	cvne	(compound verb nominal element) 	kušum		
-𒈨𒅕𒈨𒅕;𒈥𒈥	me-er-me-er;mar-mar	cvve	(compound verb verbal element) 	mer		
-𒊩	mi₂	cvne	(compound verb nominal element) 	mi		
-𒄯	mur	cvve	(compound verb verbal element) 	mur		
-𒈾	na	cvne	(compound verb nominal element) 	na		
-𒉈	ne	cvne	(compound verb nominal element) 	ne		
-𒅅	ĝal₂	cvne	(compound verb nominal element) 	ĝal		
-𒅅𒆷;𒂷𒆷;𒂷·𒐈𒆷	ĝal₂la;ĝa₂la;ĝa₃-la	cvne	(compound verb nominal element) 	ĝala		
-𒁺	ra₂	cvve	(compound verb verbal element) 	ra		
-𒉠;𒊕;𒍠	saĝ5;saĝ;zag	cvve	(compound verb verbal element) 	saĝ		
-𒋛	si	cvne	(compound verb nominal element) 	si		
-𒋢	su	cvve	(compound verb verbal element) 	su		
-𒆹𒍠	sug-zag	cvne	(compound verb nominal element) 	sugzag		
-𒁺	ša4	cvve	(compound verb verbal element) 	ša		
-𒊭𒀭𒊭𒊭	ša-an-ša-ša	cvve	(compound verb verbal element) 	šanšaša		
-𒊺	še	cvne	(compound verb nominal element) 	še		
-𒊺𒆥	ŠE.KIN	cvne	(compound verb nominal element) 	ŠEKIN		
-𒋺;𒋺·(𒁆)	taka4;taka x (BALAG)	cvve	(compound verb verbal element) 	taka		
-𒋗𒉀;𒀀𒋗𒉀;𒅎	tu5;tu17;tu15	cvve	(compound verb verbal element) 	tu		
-𒌅𒁍𒌌	tu-bu-ul	cvve	(compound verb verbal element) 	tubul		
-𒌅𒌅	tu-tu	cvve	(compound verb verbal element) 	tutu		
-𒌑	u₂	cvne	(compound verb nominal element) 	u		
-𒌑𒄖	u₂gu	cvne	(compound verb nominal element) 	ugu		
-𒅇𒄢	u₃-gul	cvne	(compound verb nominal element) 	ugul		
-𒍝	za	cvve	(compound verb verbal element) 	za	
+𒄭	HI	cvne	(compound verb nominal element) 	HI  
+𒄸;𒄸	hub₂;hub	cvve	(compound verb verbal element) 	hub  
+𒄷𒍖	hu-uz	cvve	(compound verb verbal element) 	huz  
+𒅕	ir	cvve	(compound verb verbal element) 	ir  
+𒅗	KA	cvve	(compound verb verbal element) 	KA  
+𒅗𒋻	ka-tar	cvne	(compound verb nominal element) 	katar  
+𒌋𒊊·(𒌑)	kušum x (U₂ )	cvne	(compound verb nominal element) 	kušum  
+𒌋𒊊	kušum4	cvne	(compound verb nominal element) 	kušum  
+𒈨𒅕𒈨𒅕;𒈥𒈥	me-er-me-er;mar-mar	cvve	(compound verb verbal element) 	mer  
+𒊩	mi₂	cvne	(compound verb nominal element) 	mi  
+𒄯	mur	cvve	(compound verb verbal element) 	mur  
+𒈾	na	cvne	(compound verb nominal element) 	na  
+𒉈	ne	cvne	(compound verb nominal element) 	ne  
+𒅅	ĝal₂	cvne	(compound verb nominal element) 	ĝal  
+𒅅𒆷;𒂷𒆷;𒂷·𒐈𒆷	ĝal₂la;ĝa₂la;ĝa₃-la	cvne	(compound verb nominal element) 	ĝala  
+𒁺	ra₂	cvve	(compound verb verbal element) 	ra  
+𒉠;𒊕;𒍠	saĝ5;saĝ;zag	cvve	(compound verb verbal element) 	saĝ  
+𒋛	si	cvne	(compound verb nominal element) 	si  
+𒋢	su	cvve	(compound verb verbal element) 	su  
+𒆹𒍠	sug-zag	cvne	(compound verb nominal element) 	sugzag  
+𒁺	ša4	cvve	(compound verb verbal element) 	ša  
+𒊭𒀭𒊭𒊭	ša-an-ša-ša	cvve	(compound verb verbal element) 	šanšaša  
+𒊺	še	cvne	(compound verb nominal element) 	še  
+𒊺𒆥	ŠE.KIN	cvne	(compound verb nominal element) 	ŠEKIN  
+𒋺;𒋺·(𒁆)	taka4;taka x (BALAG)	cvve	(compound verb verbal element) 	taka  
+𒋗𒉀;𒀀𒋗𒉀;𒅎	tu5;tu17;tu15	cvve	(compound verb verbal element) 	tu  
+𒌅𒁍𒌌	tu-bu-ul	cvve	(compound verb verbal element) 	tubul  
+𒌅𒌅	tu-tu	cvve	(compound verb verbal element) 	tutu  
+𒌑	u₂	cvne	(compound verb nominal element) 	u  
+𒌑𒄖	u₂gu	cvne	(compound verb nominal element) 	ugu  
+𒅇𒄢	u₃-gul	cvne	(compound verb nominal element) 	ugul  
+𒍝	za	cvve	(compound verb verbal element) 	za  
 
 
 𓇋 𓆛 𓈖 Ein… ⇔ Unite  

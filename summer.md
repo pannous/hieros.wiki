@@ -1,20 +1,20 @@
-# summer
+# summer  
 
 𒀭𒌓 Šamaš  
 
 𓈙 𓈗 𓇳 | Summer (season) | #šmw “Harvest” ShaMarRa summer schumera ☑ [[𒌓]] Shamash  
 
-𒉊 ˢemeš2 	𒂍𒎌 ˢemeš 	SUMMER 𒂍𒈨𒌍 ˢe₂-me-eš;  Akk. 𒉊 ˢummuʳ
+𒉊 ˢemeš2 	𒂍𒎌 ˢemeš 	SUMMER 𒂍𒈨𒌍 ˢe₂-me-eš;  Akk. 𒉊 ˢummuʳ  
 
-𒅖 saḫar summer
+𒅖 saḫar summer  
 
 𒆥𒋢 	qe-suᵐᵃ qesu[[ma]]  
 𒆥𒋢 	qe-su קַיִץ qáyiṣ “summer; heat” +++  
 𒆥𒋢 	qe-taᵐ ܩܲܝܛܵܐ qayṭa קיטא  ⇔  *ḳayč̣- “hot; summer” قَيْظ qayẓ קֵיטָא qēṭā ⇔ 𓐍 𓏏 𓊮 | fire | ቃጥሎ ḳaṭlo +++  
 
-𒅖 kuš7 𒆥𒋢 #qēşu (ge)hitze "summer"
+𒅖 kuš7 𒆥𒋢 #qēşu (ge)hitze "summer"  
 
-𒅆𒉸 Šimut = [[Mars]]
+𒅆𒉸 Šimut = [[Mars]]  
 
 
 𔕿 knife : du-ši-um-ir-ra ⇔ 𔕺 summer 𓆳  
@@ -23,6 +23,6 @@
 see [[sun]]  
 
 
-𒉊 nyár ≈ NE.RA
+𒉊 nyár ≈ NE.RA  
 
-गर्मी garmī <> charm
+गर्मी garmī ⇔ charm  

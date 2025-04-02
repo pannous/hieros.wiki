@@ -1,6 +1,6 @@
 [[𒁍]]   BU  
 
-[[𒁀]] BA ≈ 𓃀 𓍢 𓇩  in  𒊺𒁀 𒉌𒁀 𒅇 𒆥𒁀  food, oil and clothing 
+[[𒁀]] BA ≈ 𓃀 𓍢 𓇩  in  𒊺𒁀 𒉌𒁀 𒅇 𒆥𒁀  food, oil and clothing  
 
 𓃀 𓍢 𓇩 [abstract](abstract) 𓃀 𓅱 [[𓇩]] Buch marker to turn adjectives into verbs or [nouns](Nouns)  
 
@@ -10,7 +10,7 @@
 
 𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness | beauty  
 
-𓃀 𓅱 | place |  𓌥 𓃀 𓅱 𓏛 𓏥  ḏbꜣwᵐ replacement 𒈭𒄷𒌝	dahᵇhu-um	tahhum
+𓃀 𓅱 | place |  𓌥 𓃀 𓅱 𓏛 𓏥  ḏbꜣwᵐ replacement 𒈭𒄷𒌝	dahᵇhu-um	tahhum  
 
 𓃀𓍢𓎟 all people ⇔ poly pan  
 
@@ -34,7 +34,7 @@ bu-…  бу бо пу [[turk]]ish prefix (the/this) 𓂧 𓂋 𓄛||bat (mammal
 2. [𓃀𓍢](𓃀𓍢)𓄤 bein'fair = beauty  
 3. नग्न naken => नग्नपनि nakedness -पनि ⋍ being 𓃀𓍢 -pean / -pion  
 
-# Related suffix -𓇋𓇋
+# Related suffix -𓇋𓇋  
 𓇓𓏏 sultan => 𓇓 𓏏 𓇋 𓇋 Sultanei (kingship)  
 𓇓 𓏏 𓇋 𓇋 𓏏 𓏛 kingship : sultanate  
 

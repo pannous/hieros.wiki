@@ -1,7 +1,7 @@
-# RE- [[𒊑]] REᵏ rück prefix !
+# RE- [[𒊑]] REᵏ rück prefix !  
 
-# ambivalent [[right]] diRections!
-𓇔 𓂋𓇓 R·SU #rsw ⲣⲏⲥ [[raš]] 𓁶 𓏤 𓇔 | the South | [[𓁶]] vs [[rück]]  vs [[front]]  𓏅 𓈖 𓏏 𓈅 𓏤 "south" direction!
+# ambivalent [[right]] diRections!  
+𓇔 𓂋𓇓 R·SU #rsw ⲣⲏⲥ [[raš]] 𓁶 𓏤 𓇔 | the South | [[𓁶]] vs [[rück]]  vs [[front]]  𓏅 𓈖 𓏏 𓈅 𓏤 "south" direction!  
 
 pack < prak? > rack  
 back < prak? > rück  

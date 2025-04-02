@@ -3484,6 +3484,6 @@ Definative reanalysis between
 𓄔 𓏤 | leaf | 'ear' ++ / Ähre, Ohr  
 𓄔 𓏤 | ear |  
 
- Marien Kaefer = Mauern Kaefer ( attracted to red brick walls)
+ Marien Kaefer = Mauern Kaefer ( attracted to red brick walls)  
 
- 
+

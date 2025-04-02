@@ -1,8 +1,8 @@
 [[𓅹]] [𓅸](𓅸)  
 
 𓊃 𓈙 𓏮 𓅹  |  nest | zhnízdo Genist  
-𓊃 𓈙 𓈙 𓅹 | nest| •cynesšos #qinnuˢ [[𒇦]] [[𒆼]] 𒀊𒋭 <> [[kin]]
-𓊃 𓈙  | nest| cynester Genist 𒂷𒁲 gnes.di knosso nest 
+𓊃 𓈙 𓈙 𓅹 | nest| •cynesšos #qinnuˢ [[𒇦]] [[𒆼]] 𒀊𒋭 ⇔ [[kin]]  
+𓊃 𓈙  | nest| cynester Genist 𒂷𒁲 gnes.di knosso nest  
 𓈙 𓈙 𓅸 | nest | 𓈙 = [[𒎎]] NA(Tᶥ) [[𒉌]][[𒌓]] NI+zT nît ⇔ nation  
 𓈙 𓈙 𓉐 | nest | petr(stone) :  
 𓅸𓉐 | nest|ბუდე Bude [[𓉐]] pesä আবাস abaś բույն buyn (nest)  
@@ -39,6 +39,6 @@ island = ida @ Turk 岛	dao3	⇔ dell tell tyr dyr:bird 洲	zhou1
 
 nestor ⇔ insel = Ei-Land / knostho ⇔  <?>  ! knossos / knosth ⇔ genesis gneiss  𓈙  
 
-𓏠 𓈖 𓏌 𓅂 | monuments | ~MONUmenTe (𓅂 t...) +++
-𓏠 𓈖 𓏌 𓅂 | fortress | מִבְצָר mivtsár 𓅂 طير ṭīr tvȑđa tvrdza hisar … <+++
-𓏠 𓈖 𓏌 𓅱 | fortress | mansion@star 𓅪 / 𓅂 / 𓅱 / 𓅭 / 𓅯 𓏠 𓈖 mušen nester :
+𓏠 𓈖 𓏌 𓅂 | monuments | ⋍MONUmenTe (𓅂 t...) +++  
+𓏠 𓈖 𓏌 𓅂 | fortress | מִבְצָר mivtsár 𓅂 طير ṭīr tvȑđa tvrdza hisar … <+++  
+𓏠 𓈖 𓏌 𓅱 | fortress | mansion@star 𓅪 / 𓅂 / 𓅱 / 𓅭 / 𓅯 𓏠 𓈖 mušen nester :  

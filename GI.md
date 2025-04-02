@@ -1,4 +1,4 @@
-𒄀 GI 𒄁 𒄂 ≈ 𒀸𒁹𒁹𒎗 𒄄 ge₄ 
+𒄀 GI 𒄁 𒄂 ≈ 𒀸𒁹𒁹𒎗 𒄄 ge₄  
 
 [[𒄀]]   GI  
 𒅆   IGI  
@@ -14,7 +14,7 @@ GI4 𒄄
 GI5 𒆠  
 GI6 𒈪  
 GI7 𒂠  
-GI16    𒄃  unu₁₀ 𒍑 unu₈ 𓂝 𓅓 𓂝 𓄿 𓌚 omoar bumerang #uˢdugu a stick
+GI16    𒄃  unu₁₀ 𒍑 unu₈ 𓂝 𓅓 𓂝 𓄿 𓌚 omoar bumerang #uˢdugu a stick  
 GI17    𒍼  
 GIB 𒄃  
 GIBIL   𒉋  

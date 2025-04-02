@@ -1,16 +1,16 @@
 𐀗 moⁿ PIE √mon-u- manu- 𔑿 mu 𔖻 mi [[4]] [[finger]]s  
 
-𓂭 	10⁴ order #5 𔑂 หมื่น muen 万 まん man 만 man "10000"
+𓂭 	10⁴ order #5 𔑂 หมื่น muen 万 まん man 만 man "10000"  
 
 󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand  
 
-𓇋 𓏠 𓈖 𓊿 | right (hand) | 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn 𒅎𒉌 im-ni 
-𓋴 𓏠 𓈖  ϣⲙⲟⲩⲛ | eight | 8 sni/sec-min 2*4 fingers : 𔑁 @ hands 𔔷 𔑑
+𓇋 𓏠 𓈖 𓊿 | right (hand) | 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn 𒅎𒉌 im-ni  
+𓋴 𓏠 𓈖  ϣⲙⲟⲩⲛ | eight | 8 sni/sec-min 2*4 fingers : 𔑁 @ hands 𔔷 𔑑  
 𔖻 miⁿ @manu 𔑁 4 fingers vs 𔑂 5 fingers 𐌌𐌀𐌗 @ Etruscan  
 
 𐤉 mein ≈ I in 𐤔𐤋𐤉 syn-I / sillī "my"  
 
-𓂣 𓏤 | forearm | #mḥ •maḥi ⲙⲁϩⲓ mahi <> [[manu]]
+𓂣 𓏤 | forearm | #mḥ •maḥi ⲙⲁϩⲓ mahi ⇔ [[manu]]  
 
 𓂠 ma… ≈ 𓂟 manu manual 𐀔 ma 𐙁 ⇔ [[main]]  
 
@@ -24,14 +24,14 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 #minû 	ennam "what"  
 
-mannum wer?
-mīnum was?
-ana mīnim warum?
-ammīni(m) warum?
-mamman jemand
-mimma etwas
-mimma šumšu alles
-mimmû- alles von
+mannum wer?  
+mīnum was?  
+ana mīnim warum?  
+ammīni(m) warum?  
+mamman jemand  
+mimma etwas  
+mimma šumšu alles  
+mimmû- alles von  
 
 𒈨 𒈨𒀀 𒈨 𒈠𒀀 𒈠𒀀𒀀 me me-a ma6 ma-a ma-a-a mea ¿mā? where?, whither?  𒀀𒇷 mali nali woliᶜ where?  
 𒈨𒈾𒀀𒀭 	me-na am₃ menam mwhen-um "when?" ⇔ 𓐍 𓆑 𓏏 | cvnd | 𓍿 𓈖 𓌙 𓅯  | quando 𐍈𐌰𐌸𐍂𐍉 @ [[Kante]]  𓂝  
@@ -68,7 +68,7 @@ mimmû- alles von
 
 𒊘  urum3  "male" #zikaru  
 
-# ramānu OWN, [[SELF]] 𓆓 𓋴
+# ramānu OWN, [[SELF]] 𓆓 𓋴  
 𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑  
 ramānī 𒊏𒈠𒉌  
 ramānikunu 𒊏𒈠𒉌𒆪𒉡  
@@ -153,7 +153,7 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𓂝 𓈖 𓅂 𓈓 | myrrh | मुण्ड muṇḍ (𓂝:manu) पिण्ड piṇḍa  զմուռս zmuṙs مُرّ murr ...  
 
 
-# mit ≈ with
-𒀉𒋾 ʷit-ti with, vice-versa, at, from
-𒀉𒋫𒀠𒄰 ʷit-ta-al-kam come [[with]] mitkomm-
-𓅓 𓂧 mittens @ manu
+# mit ≈ with  
+𒀉𒋾 ʷit-ti with, vice-versa, at, from  
+𒀉𒋫𒀠𒄰 ʷit-ta-al-kam come [[with]] mitkomm-  
+𓅓 𓂧 mittens @ manu  

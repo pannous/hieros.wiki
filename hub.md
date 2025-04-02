@@ -1,1 +1,1 @@
-𒄸 ḪUB₂ hoof 
+𒄸 ḪUB₂ hoof  

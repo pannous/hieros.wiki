@@ -1,4 +1,4 @@
-# howl
+# howl  
 
 [[cry]] > call > howl  
 
@@ -26,4 +26,4 @@ kū 哭 < 吅犬 口 koǔ 犬 quǎn 𓍿𓊃𓅓[[𓃡]] czyιm
 
 ≠ how ≠ who ϩⲟϥ 𓆑  
 
-𓎡 𓇋 𓇋 𓃷  ka'i Guaraní 猴 kâu > 猴 hóu [[howl]] [[call]] [[cry]]
+𓎡 𓇋 𓇋 𓃷  ka'i Guaraní 猴 kâu > 猴 hóu [[howl]] [[call]] [[cry]]  

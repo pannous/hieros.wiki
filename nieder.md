@@ -1,4 +1,4 @@
-# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] )
+# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] )  
 
 𓈖 𓆓 𓇋 𓇋 𓏏 𓅪||baseness|√nieder нис- nis- ⇔ neigen ⇔ nichtig? [[𓂜]]  
 𓈖 𓈋 𓇋 𓇋 𓏏 𓄃||baseness|√nieder (voll 𓈋 dwl < der )  
@@ -27,7 +27,7 @@
 
 𓂧 / 𒁀 as article for 𓈖 𓎼 𓄔 𓀀 nigher [[dwarf]] nichtig √nieder 𒀭𒍝 anca 𓂜 [[anti]]  
 
-𒈿 nud 𒄷𒈿 nuˣ √nieder "lay down; lie down; be ill"
+𒈿 nud 𒄷𒈿 nuˣ √nieder "lay down; lie down; be ill"  
 
 𒀜𒁲  ad-di  addi  
 𒀜𒁕𒀀 ad-da-a addâ "under"  
@@ -75,7 +75,7 @@ heavy   mai nauyi   ⇔ 𓂧 𓈖𓋴  ma.ce naugi ⇔ neige
 𓈖 𓇋 𓏲 𓂢 𓏌 | bowl | 󴃙 ⇔ Napf  *𐌷𐌽𐌰𐍀𐍀𐍃  ← √nieder Niesche?  
 𓈖 𓇑 𓇑 𓏏 𓇯  𓇯  󴃙 | lower heaven | nature ¬ not-air (gespiegelt++) 󴃙 not.terre √nieder?  
 
-𒉌𒅆 ni-ši  Menschen <> nieder
-𒉌𒅆 ni-igi Nigger
-𒉌𒅆 oil-te Leute
-𒉌𒅆 people
+𒉌𒅆 ni-ši  Menschen ⇔ nieder  
+𒉌𒅆 ni-igi Nigger  
+𒉌𒅆 oil-te Leute  
+𒉌𒅆 people  

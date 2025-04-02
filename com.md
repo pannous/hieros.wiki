@@ -1,30 +1,30 @@
 SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖𓂝 and :  
-𓎆 ≈ Ո ≈ 𐏓 decim ≈ cum com "with"
-𓎆 ≈ Ո ≈ 𐏓 ten tóng 同 > con "with"
+𓎆 ≈ Ո ≈ 𐏓 decim ≈ cum com "with"  
+𓎆 ≈ Ո ≈ 𐏓 ten tóng 同 > con "with"  
 
 [[𓌢]]𓈖𓏮 [[kin]] ⇔ 𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue (blood) 血 xuèn  
 [[𓌢]]𓈖𓏮 ⲥⲛⲁⲩ = two 2 ⇔ ⲥⲛⲁⲩϩ ↔ ⲥⲱⲛϩ bind 𓊃  
 [[𓄥]] scam 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 unite, join  
-[[𓌞]] Shem ≈ sym "follow"
+[[𓌞]] Shem ≈ sym "follow"  
 [𓊃](𓊃) zam cym sym سَوِيًّا sawiyyan [[𓊃]] zusammen (iconic sys-symmetry and duplication)  
 [[𓋭]] 𓊃 𓏲 𓂡  ج م ع j-m-ʿ join, unite   ج م ر	ʒ-m-r	sammel! collect  
 [[𓋉]] #xm cym Khmn Khem=Min 𓋊 [[com]] con  
 [[𓊃]] [[SYN]] 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
 [[𓍿]] [[𓎀]] tau[[ma] > šama sīma@OEN ገመድ gämäd   σχοινί shoini  綱 ちな china 綱 つな tsuna ⇔ Strang, Saum (rope)  
 [[𓂧]] 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
-𓂧 𓋬 𓅓 𓆓 𓏛 | associate (with), join (someone), unite (lands) |  δym δyn ᵈjoin
-𓂧 𓋬 𓅓 𓆓 𓅱 𓏛 𓀭 𓏥 | crowd | domus commune កុំ kom زَحْمَة zaḥma जमाव jamāv समुह samuh turmë הָמוֹן hamón
-𓂧 𓋬 𓆓 𓏛 | reassemble (dismembered body), assemble, bring together (people) | 
-𓂧 𓋬 𓏜 | accumulate (grain), compile (spell), extend (hand) | 
+𓂧 𓋬 𓅓 𓆓 𓏛 | associate (with), join (someone), unite (lands) |  δym δyn ᵈjoin  
+𓂧 𓋬 𓅓 𓆓 𓅱 𓏛 𓀭 𓏥 | crowd | domus commune កុំ kom زَحْمَة zaḥma जमाव jamāv समुह samuh turmë הָמוֹן hamón  
+𓂧 𓋬 𓆓 𓏛 | reassemble (dismembered body), assemble, bring together (people) |  
+𓂧 𓋬 𓏜 | accumulate (grain), compile (spell), extend (hand) |  
 𓂧 𓏇 𓇋 𓏜 | be joined (to) |  δymi > Sym, chymi > cym, com  ⇔ 𓎛𓈖𓂝 ᴴand  
-𓂧 𓌳 𓄿 𓇦 𓂡 | bind together | δyma / δyna > δένω dénō tauen 2 ☑  द्यति dyati
-𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | dynasty
-𓂧 𓈖 𓏌 𓏏 𓅱 𓀀 𓈒 𓈒 𓈒 | families | √domaine domest… dynasty dynasties
-[[𓆎]] 𓅓 𓏜 कमाल kamāl کمال kamâl كَامِل kāmil complete 完璧 kampeki
-[[𓆎]] 𓅓 •compute (total up, amount to) ⇔ 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count², quantity > ƙidaya @ Hausa
-[[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !
-[[𓏶]] comar [[𓇬]] schön/SAN ⇔ 𓋹 𓇬
-[[𓊌]] سنگ sang, “stone” ծանր żanɾ  > caminar
+𓂧 𓌳 𓄿 𓇦 𓂡 | bind together | δyma / δyna > δένω dénō tauen 2 ☑  द्यति dyati  
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | dynasty  
+𓂧 𓈖 𓏌 𓏏 𓅱 𓀀 𓈒 𓈒 𓈒 | families | √domaine domest… dynasty dynasties  
+[[𓆎]] 𓅓 𓏜 कमाल kamāl کمال kamâl كَامِل kāmil complete 完璧 kampeki  
+[[𓆎]] 𓅓 •compute (total up, amount to) ⇔ 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 count², quantity > ƙidaya @ Hausa  
+[[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !  
+[[𓏶]] comar [[𓇬]] schön/SAN ⇔ 𓋹 𓇬  
+[[𓊌]] سنگ sang, “stone” ծանր żanɾ  > caminar  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓈖 𓈎 𓂘 | unite / unique (𓈎 TAR ⋍ QAR 𓏘) !  
 [[𓊃]] 𓌳 𓄥 | join, unite |  ⇔ 𓇋 𓆛 𓈖 𓈎 𓂷 𓂡 | unite  
 [[𓆛]] ⲥⲱⲙ 𓋴 𓇋 𓆛 𓈖 𓏲 𓂡 rub together ⇔ [[sym]] zusammen ⇔ swim?  
@@ -34,16 +34,16 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓋴]] sys syn sym (chaisse chair cushion)  
 [[𓎨]] #hnt hinder/hinter 𓎛 𓆰 𓈖 𓏏 𓎨 > Ende 𓈋  
 [[𓎨]] #ḫnt < con… 𓎨 bnt/knt Kante •bant / •knot ⇔ [[contra]] !  
-[[𓄡]] šekjam kom @ Persia
-[[𓇦]] [[𓇧]]  •Saum సాయము sāyamu cúnamh "help" 𓂧 𓌳 𓇦 δµ ≈ sm "bind"
-[[𓇦]] [[𓇧]]  δέσμη désmi 𓂧 𓇦 𓌳 bundle of flax!
-[[𓏠]] 𓈖 •Gemein common in 𓏠 𓈖 𓎂 𓎿 container …
-[[𓋬]] accumulate ∑ compile 𓋬 𓂋 total 𓋬 𓂧 𓏏 𓇳 
+[[𓄡]] šekjam kom @ Persia  
+[[𓇦]] [[𓇧]]  •Saum సాయము sāyamu cúnamh "help" 𓂧 𓌳 𓇦 δµ ≈ sm "bind"  
+[[𓇦]] [[𓇧]]  δέσμη désmi 𓂧 𓇦 𓌳 bundle of flax!  
+[[𓏠]] 𓈖 •Gemein common in 𓏠 𓈖 𓎂 𓎿 container …  
+[[𓋬]] accumulate ∑ compile 𓋬 𓂋 total 𓋬 𓂧 𓏏 𓇳  
 
 
 𓎛𓈖𓂝 #hna ḫna ξύν! con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
 
-𐀐𐀐𐀕𐀙	ke-ke-me-na	κεκειμένα common
+𐀐𐀐𐀕𐀙	ke-ke-me-na	κεκειμένα common  
 
 ⚠️ Careful ⚠ [[com]] > con… here may just be a common prefix of a more complicated word.  
 
@@ -54,8 +54,8 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 
 [[𔐟]]  
 
-# companion
-𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana <> жаңа "new" "and"
+# companion  
+𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana ⇔ жаңа "new" "and"  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]] con-amigo… com-[[sophie]]r  
 
@@ -82,16 +82,16 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 
 [[𒄣]] KUM QUM GUM 𓊃 𓍿 𓎀 string, thread ⇔ cord [[com]] 𓋭  
 [[𒄯]]   KÍN [[con]] [[comme]] :  same, like  
-[[𒌺]] UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )
+[[𒌺]] UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )  
 [[𒁶]]  GIM KIM √com kin!  
-[[𒃶]] KÁM [[com]] GAN KAN 𒃶 ḪÉ  𓎛 𓈖 𓂝 
+[[𒃶]] KÁM [[com]] GAN KAN 𒃶 ḪÉ  𓎛 𓈖 𓂝  
 [[𒌍]] sin  
-[[𒈀]] kamû hanāqu  "to bind" 𒈀 𒂠𒇽𒇲 ᶠEŠ₂LU₂ Fessel ᶠešela
+[[𒈀]] kamû hanāqu  "to bind" 𒈀 𒂠𒇽𒇲 ᶠEŠ₂LU₂ Fessel ᶠešela  
 
 𒁶 𒋾𒁍𒌓  𒉅𒄭𒀀  
 GIM ti-bu-ut BURU₅.ḪI.A  
-kīma triboot praying (mantis)
-like a swarm of locusts
+kīma triboot praying (mantis)  
+like a swarm of locusts  
 
 
 [[comme]]  
@@ -149,13 +149,13 @@ zai4 再  Zai#2 second    again/once more/re-/second/another  RE: 冉 rǎn
 带   dai4    δon dzone < SYN/TONG    band/belt/girdle/ribbon/area/zone/region/wear/carry/lead/bring/consists of/show/and  
 => dao, to …  
 
-# TONG / TAM > con / com > jam join
-ضَمَّ ḍamma جَمَعَ jamaʕa
-[[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !
-𒍑𒌓𒍝 uš-tam-za "gather" ∑𓊃 
+# TONG / TAM > con / com > jam join  
+ضَمَّ ḍamma جَمَعَ jamaʕa  
+[[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !  
+𒍑𒌓𒍝 uš-tam-za "gather" ∑𓊃  
 
-# HAM
-համատեղել hamateġel combine > îmbina
+# HAM  
+համատեղել hamateġel combine > îmbina  
 
 
 [CONCHA](cowry) 🐚𓆩 The Linear Pottery Culture worked them into belt buckles (ζώνη,ζώννυ)  
@@ -241,42 +241,42 @@ kъ(n) to, towards √con [[com]]
 
 𒆪𒄯𒊒 	ku-mur-ru com+more addition  
 
-# con κινέω kinéō gather ?
+# con κινέω kinéō gather ?  
 From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-European *key- (“to move, to impel”). Cognate with Ancient Greek κινέω (kinéō, “to set in motion, to arouse”), Latin cieō (“to set in motion, to summon”), Sanskrit च्यवते (cyavate, “to come forth, to fall down”), Albanian qoj (“to wake up”). Perhaps the original notion was "to summon", i.e. "to order someone to come" (cf. the parallel usage of English cite (“to summon (someone)”), from the cognate Latin root).  
 
-𓈙 𓈖 𓆓 𓅱 𓏏 | loincloth | šnḏwt <> ζῶμα zôma
+𓈙 𓈖 𓆓 𓅱 𓏏 | loincloth | šnḏwt ⇔ ζῶμα zôma  
 
-𒄿 𒀀𒄩𒉡𒌋 ya ha-nu-u to me (bring…)
+𒄿 𒀀𒄩𒉡𒌋 ya ha-nu-u to me (bring…)  
 
-𒂔 ẓin zone "fields" > 田	 tián > 𒂔 	EDIN “Eden” 
+𒂔 ẓin zone "fields" > 田	 tián > 𒂔 	EDIN “Eden”  
 
-𒅎 𒄯 ⁿim-har nehmer nehmen "receive" √xym ?
+𒅎 𒄯 ⁿim-har nehmer nehmen "receive" √xym ?  
 
-𒋢𒈠𒆷 su-ma-la sym.alle "all together"
+𒋢𒈠𒆷 su-ma-la sym.alle "all together"  
 
-𒍮𒌝𒑙 zu3-um-bi3  zoomber;) "carriages" <> konflis калама́жка f (kalamážka) ?
+𒍮𒌝𒑙 zu3-um-bi3  zoomber;) "carriages" ⇔ konflis калама́жка f (kalamážka) ?  
 
-𒆪𒉡	ku-nu	kunu √con #sanāqu	•sneak "approach" <> [[come]]
+𒆪𒉡	ku-nu	kunu √con #sanāqu	•sneak "approach" ⇔ [[come]]  
 
-𒅔 = 𒊺𒉌 ŠE.NI ᶴIN
+𒅔 = 𒊺𒉌 ŠE.NI ᶴIN  
 
-#hanāqu;kalû;kamû "bound" 𒈀𒇲 ešela		¬Seil		
-
-
-圈 quān juān chain confine(ment)
+#hanāqu;kalû;kamû "bound" 𒈀𒇲 ešela		¬Seil  
 
 
-𓋴 𓅓 𓀁 | help, succour | <> sammeln? √zusamm √sym… 
-𓋴 𓅓 𓀁 | help, succour | √sym సాయం sāyaṁ <> सहाय sahāya.mu/mak
-𓋴 𓅓 𓀁 | help, succour | √sym √com көмө kömö кумек kumek کمک komak cúnamh +++
-𓋴 𓅓 𓀁 | help, succour | مُسَاعَدَة musāʕada
+圈 quān juān chain confine(ment)  
 
 
-𓋴 𓅓 𓂧 𓏏 𓈅 𓀀 𓏥 | (collective n.) subjects, subordinates, compulsary labour | sämtlich <> smite Semite
+𓋴 𓅓 𓀁 | help, succour | ⇔ sammeln? √zusamm √sym…  
+𓋴 𓅓 𓀁 | help, succour | √sym సాయం sāyaṁ ⇔ सहाय sahāya.mu/mak  
+𓋴 𓅓 𓀁 | help, succour | √sym √com көмө kömö кумек kumek کمک komak cúnamh +++  
+𓋴 𓅓 𓀁 | help, succour | مُسَاعَدَة musāʕada  
 
-𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δym √com ກຸ່ມ kum کۆمەڵ komell kom @ Kurd
-𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | جَمَاعَة jamāʕa խումբ 群 qún қауым qauym  turma
-𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δym समूह samūh <> [[𓇗]] 𓇖 śamar
-𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δyn syn صِنْف ṣinf صَنْف ṣanf صنف senf sinif ຊະນິດ sa nit
-𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δyn 등급(等級) deunggeup 종류(種類) jongnyu
-𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | 种类 zhǒnglèi
+
+𓋴 𓅓 𓂧 𓏏 𓈅 𓀀 𓏥 | (collective n.) subjects, subordinates, compulsary labour | sämtlich ⇔ smite Semite  
+
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δym √com ກຸ່ມ kum کۆمەڵ komell kom @ Kurd  
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | جَمَاعَة jamāʕa խումբ 群 qún қауым qauym  turma  
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δym समूह samūh ⇔ [[𓇗]] 𓇖 śamar  
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δyn syn صِنْف ṣinf صَنْف ṣanf صنف senf sinif ຊະນິດ sa nit  
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δyn 등급(等級) deunggeup 종류(種類) jongnyu  
+𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | 种类 zhǒnglèi  

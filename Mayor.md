@@ -1,9 +1,9 @@
-# vizier
+# vizier  
 𓁹  
 𓌵 𓁹  
 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | mirati  
 
-# Mayor Mark
+# Mayor Mark  
 ܡܪܝܐ  māryā "Lord" ≈ Mark ≈ [[malik]] [[king]]  
 
 𓅓 𓂋 | overseer | mayor major mayer მმართველი mmartveli ⇔ admire mire miracle 𓁹 𓌵  
@@ -24,10 +24,10 @@
 𒌑𒈠𒄭𒅕 u2-ma-hi-ir a'mayor "command"  
 
 
-𓅔 𓏮 𓄛 | giraffe | Berber: maɣɣar  <> [[mega]] <> ɣɣar “high, [[great]]” ☑ ≈ geriyamey 
-𓅔 𓏮 𓄛 | giraffe | <> [[Amun]] Ammun Tier? <> mammal?  Nubian ma- roots for tall creatures.
-𓅔 𓏮 𓄛 | giraffe | <> анаш anaş ⲁⲛⲑⲉⲣⲟⲥ antheros <> mayor
-𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe
+𓅔 𓏮 𓄛 | giraffe | Berber: maɣɣar  ⇔ [[mega]] ⇔ ɣɣar “high, [[great]]” ☑ ≈ geriyamey  
+𓅔 𓏮 𓄛 | giraffe | ⇔ [[Amun]] Ammun Tier? ⇔ mammal?  Nubian ma- roots for tall creatures.  
+𓅔 𓏮 𓄛 | giraffe | ⇔ анаш anaş ⲁⲛⲑⲉⲣⲟⲥ antheros ⇔ mayor  
+𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe  
 
-𓅓 𓂋 𓋮 𓅱 𓀁 | caravan leader | [[mayor]] 𓋮 𓅱 𓀁 
-𓅓 𓂋 𓋮 𓅱 𓀁 | caravan leader | Mir-e-Karwan (میر کاروان) Persian
+𓅓 𓂋 𓋮 𓅱 𓀁 | caravan leader | [[mayor]] 𓋮 𓅱 𓀁  
+𓅓 𓂋 𓋮 𓅱 𓀁 | caravan leader | Mir-e-Karwan (میر کاروان) Persian  

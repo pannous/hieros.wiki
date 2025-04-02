@@ -7,9 +7,9 @@
 𓋴 [𓄞](𓄞) 𓂧 𓁻 𓉐 window: shutter ⇔ shut [𓄞](𓄞) Scheide  
 𓋴 𓄜 𓏏 𓃒 schüttern,gescheckt,stained (dabbled)  
 
-𓊃 𓈙 𓂋 𓌕 Schießer 矢 shǐ [[𓄝]] arrow
+𓊃 𓈙 𓂋 𓌕 Schießer 矢 shǐ [[𓄝]] arrow  
 
-slingshot csúzli 
+slingshot csúzli  
 
 |glyph|_|meaning|note|  
 |-----|----|-------|----|  

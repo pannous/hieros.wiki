@@ -12,12 +12,12 @@
 
 
 
-# 𜐧 𜐢 𜐟 φi φa phaín "shine"
+# 𜐧 𜐢 𜐟 φi φa phaín "shine"  
 𓃀 𓈖 𓅣 Phoenike 𜎯𜐪𜏌𜏵 Pinikir ≈ Νίκη Níkē "Jupiter"  
 𓅃 𓇋 𓏏 𓏌 𓅱 𓏜  Φᾰέθων Phaéthōn White Star (Jupiter)  𒉿𒋢  wa-su weiss  
 𒋼𒌓 MUL₂.BABBAR Jupiter 𒌓 BABBAR bright  
 
-# kur 𒉽 𑀓 𓊖 𓐍 𐊨 𐘾 𐀏 𐘿 𐀤 𑁣 𓏴 𜐢 crown
+# kur 𒉽 𑀓 𓊖 𓐍 𐊨 𐘾 𐀏 𐘿 𐀤 𑁣 𓏴 𜐢 crown  
 𜎯𜐪𜏌𜏵 Pinikir "Venus" Phoenikeʳ = ᵛInanna  
 𒀭𒂗𒆤 "Jupiter" EnKer secondary reading 𒆤 KE₄ < [[Kur]]  
 ကြာသပတေး krasa.pa.te Jupiter  
@@ -25,7 +25,7 @@
 ગુરુ guru Jupiter  
 குரு kuru  
 
-# 𓋴 𓃀 𓇼 𓏤 Star component:
+# 𓋴 𓃀 𓇼 𓏤 Star component:  
 Sabguʳ [[Mercury]] 𓋴 𓃀 𓎼 𓅱 #sbg.w  
 Shabtáy •Šabturn [[Saturn]]  
 Ṣalbatānu [[Mars]]  

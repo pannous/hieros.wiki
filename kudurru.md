@@ -1,8 +1,8 @@
-# kudurru
+# kudurru  
 
-Foundation stones, boundary stones or land transaction documents
+Foundation stones, boundary stones or land transaction documents  
 
 
-Examples:
+Examples:  
 
-Blau Monuments of Tell Uqair ( 𒌱 𒌯 𒌬𒆠 URUM4 )
+Blau Monuments of Tell Uqair ( 𒌱 𒌯 𒌬𒆠 URUM4 )  

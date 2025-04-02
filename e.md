@@ -3,29 +3,29 @@ e < [[𓍢]] [𓏲](𓏲) •wound [[و]] wāw
 e ⇔ Ə Schwa :  
 ε < [[∑]]  
 E < [[∑]]  
-ẽ
+ẽ  
 
-𐀁
-𒂊 Eⁿ Eᶥᵐ 𒂊 EF
-𒂍 É E₂ #bî 
+𐀁  
+𒂊 Eⁿ Eᶥᵐ 𒂊 EF  
+𒂍 É E₂ #bî  
 
-end < Wende < •vnt < finito 
+end < Wende < •vnt < finito  
 Ende < [[ε]]nde < Schwinde  
 
-Alphabetic-Change
+Alphabetic-Change  
 
 [𓇋](𓇋) ether < feather [𓇋](𓇋)  
 
 E | sign | meaning  
 --|------|--------  
-E	|	[[𒂊]] | eg2 Oh Eh Hey Heil hail!
+E	|	[[𒂊]] | eg2 Oh Eh Hey Heil hail!  
 E2	|	[[𒂍]] |  
 E3	|	[[𒌓𒁺]] |  
 E4	|	[[𒀀]] |  
-e5  | [[𒎏]]|
-e6  | "?" | Akk. ya'u
-e7 	| [[𒅗]]
-e11 | 𒇯𒁺
+e5  | [[𒎏]]|  
+e6  | "?" | Akk. ya'u  
+e7 	| [[𒅗]]  
+e11 | 𒇯𒁺  
 EA	|	[[𒀀]] |  
 ED	|	[[𒀉]] |  
 ED2	|	[[𒌓𒁺]] |  

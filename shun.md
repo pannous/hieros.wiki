@@ -13,9 +13,9 @@ shun avoid
 𓋴 𓆄 𓅱 𓅪 | lose (by theft) | shun Schand Schind  
 𓋴 𓆄 𓅱 𓇳 | dry (something) | shun  
 
-𓈙 𓈖 𓂝 𓍁 | turn back, repulse, repel, police (district), detain| shun 
+𓈙 𓈖 𓂝 𓍁 | turn back, repulse, repel, police (district), detain| shun  
 
-𓋴 𓆑 𓄿 𓏏 𓅪 | hatred ? | ge𓆑hate? 
+𓋴 𓆑 𓄿 𓏏 𓅪 | hatred ? | ge𓆑hate?  
 𓊃 𓆑 𓄿 𓅪 | hatred ? | שָׂנֵא sané +++ hassen' shana? shun me.shun μισώ casáu שנאה siná > 恨 hèn ,  
 𓊃 𓆑 𓄿 𓅪 | hatred ? | sinnerful / ⋍ Sündenfall   𓆑 𓄿  שנאה siná <  घिन ghin घृणा ghŕṇā قین qín  
 
@@ -23,7 +23,7 @@ shun avoid
 
 [[𓂜]]𓈖 δεν sans ohne 1/[[syn]] ⇔ [[shun]]  
 
-# avoid
+# avoid  
 𓃀 𓍔 𓏏 𓅱 𓆙 | avoid | beat-it (mnemno)  
 𓃀 𓍔 𓏏 𓅱 𓆙 | avoid | vītō, ēvītō εἴκω  (Allen p.349 man's second litany)  
 𓃀 𓍔 𓏏 𓅱 𓆙 | avoid | vyhýbat vyhnout vältima hoiduma ⇔ hide  

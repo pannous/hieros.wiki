@@ -1,10 +1,10 @@
-# dorn ⇔ corner ⇔ [[horn]]
+# dorn ⇔ corner ⇔ [[horn]]  
 
 [[𓇮]] [[𓆰]] [[𓄏]] [[𓄋]] [[2]]  
 
-𓇼 𓄿 𓇳 djournéra ≈ Dorn ≈ dawn  𓆓 𓂝 𓈖  / 𓂝 𓈖 𓆓  𓇳 𓇯  𓈌
+𓇼 𓄿 𓇳 djournéra ≈ Dorn ≈ dawn  𓆓 𓂝 𓈖  / 𓂝 𓈖 𓆓  𓇳 𓇯  𓈌  
 
-# dorn ⇔ dent via zahn ≈ thorn [[𜒣]] z 𜐎 ze 𜐇 [[2]]
+# dorn ⇔ dent via zahn ≈ thorn [[𜒣]] z 𜐎 ze 𜐇 [[2]]  
 
 [[𓐪]] Dorn ⇔ corner  
 

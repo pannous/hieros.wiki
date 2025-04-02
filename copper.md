@@ -1,14 +1,14 @@
 see [[metal]]s  
 
-♀ copper see 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] see 𒀭𒈹 [[venus]] çupan
+♀ copper see 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] see 𒀭𒈹 [[venus]] çupan  
 🜨 copper-acids "verdigris" 𓐍 green-gray  
 
-𐀏𐀒	ka-ko	χαλκός	chalkos	copper
-𐀏𐀐𐀊𐀠	ka-ke-ja-piʳ	χαλ'κείαφιʳ 𒆬 KU₃'copper!	
+𐀏𐀒	ka-ko	χαλκός	chalkos	copper  
+𐀏𐀐𐀊𐀠	ka-ke-ja-piʳ	χαλ'κείαφιʳ 𒆬 KU₃'copper!  
 
-♀ copper <> çoban çupan چوبان çoban çolpan 𓋴 𓃀 𓄿 𓇼 𓇳 "Venus" 
+♀ copper ⇔ çoban çupan چوبان çoban çolpan 𓋴 𓃀 𓄿 𓇼 𓇳 "Venus"  
 
-𒄘𒁇	gu₂bar (copper) metal ingot 2. [[cup]] 3. a measure
+𒄘𒁇	gu₂bar (copper) metal ingot 2. [[cup]] 3. a measure  
 
 [[𒆬]] KU₃ Erz 𒍏 +𒆬=𒍐  (𒆬> 𒌋 )  
 [𓈕](𓈕) [𓈕](𓈕) copper chop [cone](cone) [tin](tin) [𓆩](𓆩)  
@@ -20,9 +20,9 @@ see [[metal]]s
 𒌓𒊕𒁇 zabar "(to be) bright, pure; arrowhead; weapon; metal mirror; (to be) shiny; measuring vessel made of bronze; a metal bowl; bronze" #ebbu ;  hutpu ;  kakku ;  mušālu ;  namru ;  qû ;  sappu ;  siparru  
 
 
-𐀲𐀨𐀯𐀊	ta-ra-si-ja	ταλανσία talents "copper"
+𐀲𐀨𐀯𐀊	ta-ra-si-ja	ταλανσία talents "copper"  
 
-𒀜𒄬 ad-hal dhalᵒⁿ ταλαν > taian > tin "copper"
+𒀜𒄬 ad-hal dhalᵒⁿ ταλαν > taian > tin "copper"  
 
 𒀜𒄬 #erûˢ [[𒀜]][[𒄬]] Erz ad-hal "copper" Akk. erû ⇔ [[𒍏]] URUDˢ  𒔁  Erz  
 𒀜𒄬 ad-hal "secret, copper" (??)  fatal? a'tin ??  
@@ -53,5 +53,5 @@ Qoph, Cobra, Käfer, Copper, Kopf, (ver)Käufter?, Schopf, Haupt, Koban, quib, g
 
 ⲁⲗⲕⲟⲡⲣⲟⲥ 	 🇬🇷 m. a brittle metal used in making red ink ⇔ copper  
 
-🜨 ≈ ♀ शुक्र śukra শুক্ৰ গ্ৰহ xukro groh သောကြာ sau:kra ዘሃራ zähara الزُّهَرَة az-zuhara Зөһрә Zöhrä 𒀭𒈹 Ištar "Venus"
+🜨 ≈ ♀ शुक्र śukra শুক্ৰ গ্ৰহ xukro groh သောကြာ sau:kra ዘሃራ zähara الزُّهَرَة az-zuhara Зөһрә Zöhrä 𒀭𒈹 Ištar "Venus"  
 

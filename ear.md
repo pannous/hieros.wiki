@@ -7,4 +7,4 @@
 𒌑𒅗𒌦 úʳzu-un ear(s)en aurisᵒⁿ 𐌰𐌿𐍃𐍉  
 𒌑𒅗𒌦 ear(s) dual  
 
-𒊺 ≈ 𓋴 𓃀 𓇼 Spica "spike" @ Virgo latin “Ähre, ear” 
+𒊺 ≈ 𓋴 𓃀 𓇼 Spica "spike" @ Virgo latin “Ähre, ear”  

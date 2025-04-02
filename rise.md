@@ -1,19 +1,19 @@
-U40 [[𓍟]]
+U40 [[𓍟]]  
 T13 [[𓌘]]   rise    rect    bow-string          richt errichten  
 U39 [[𓍞]]   rise    reiß    post of balance  
 
 [[𓇳]] rays [[𓇶]] ⇔ rise  
 [[𓇳]] 日出 rìchū sun-rise  
 
-[[𒌓]]
-[[𒁺]] RE₆ ri₆ ra₂ rise in 𒌓𒌓𒁺 sunrise (utu-e₃)
+[[𒌓]]  
+[[𒁺]] RE₆ ri₆ ra₂ rise in 𒌓𒌓𒁺 sunrise (utu-e₃)  
 
-𒊑𒅆 ri-ši riši "rise, raise" !
+𒊑𒅆 ri-ši riši "rise, raise" !  
 
-𒅈𒄭𒅖 ar-ḫi-iš
-𒅈𒄭𒅖 arise, immediately come
+𒅈𒄭𒅖 ar-ḫi-iš  
+𒅈𒄭𒅖 arise, immediately come  
 
-ⲣⲁⲛⲥⲉ ranse - promote
+ⲣⲁⲛⲥⲉ ranse - promote  
 
 [[𓁼]]  
 
@@ -53,7 +53,7 @@ causative form:
 
 𓂋 𓂧 𓇟 | grow | rithe rise [[reach]] growth  
 
-# lebanon levānte levitate
+# lebanon levānte levitate  
 𓅱 𓃀 𓈖 𓏌 𓅱 𓇳 | eastern, the east | levante לְבָנוֹן  ⇔ Lebanon 𓂋𓏠𓈖𓈖𓈉 ⇔ Venus 𓃀 𓈖 𓏌  
 𓅱 𓃀 𓈖 𓇳 | rise, shine, glitter, appear, overflow, be excessive | levānte “raising” (sun) ⇔ levante ^^ +++  
 𓅱 𓃀 𓈖 𓇶 | rise, shine, glitter, appear, overflow, be excessive | mwaban / mæ'an :لمعان le mæ'an ! /  
@@ -77,5 +77,5 @@ causative form:
 𒂊𒇻 	e-lu  
 𒂊𒇻 	arise, exalted, high, tall, to be high, to cross over, to go up  
 
-tall طَلَعَ ṭalaʕa يَطْلُعُ yaṭluʕu to go up, ascend, rise
-𓏏 𓋁 𓏮 | The East | طلوع tolu' (Ana)Tolia ανατολή anatolí ( sun rise )
+tall طَلَعَ ṭalaʕa يَطْلُعُ yaṭluʕu to go up, ascend, rise  
+𓏏 𓋁 𓏮 | The East | طلوع tolu' (Ana)Tolia ανατολή anatolí ( sun rise )  

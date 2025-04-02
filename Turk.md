@@ -1,4 +1,4 @@
-To distinguish the Turk language family, the region of Turkey is referenced as [[Anatolia]].
+To distinguish the Turk language family, the region of Turkey is referenced as [[Anatolia]].  
 
 The Turk language family is an oddity which can still be linked to the superfamily  
 
@@ -6,11 +6,11 @@ The Turk language family is an oddity which can still be linked to the superfami
 The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Europeans](PIE) like [Tocharian](Tocharian)s surely lead to some confusion, but also to genetic, cultural and linguistic interbreeding. See [abc](https://github.com/pannous/hieros/blob/master/abc/turkic.abc) and [oxus](Oxus)  
 
 Some scientist even connect the Turk language family to the [root of PIE](https://www.nature.com/news/a-turkish-origin-for-indo-european-languages-1.11270)  
-We suspect Turk is associated with the Seima-Turbino phenomenon and thus an extreme Creole of Uralic, PIE and Pre-Proto-Turk languages. The connections to Korean and Japanese need to be further investigated, since they were also brought into the Bronze age via the Seima-Turbino phenomenon. Strong influences on China are now well documented.
+We suspect Turk is associated with the Seima-Turbino phenomenon and thus an extreme Creole of Uralic, PIE and Pre-Proto-Turk languages. The connections to Korean and Japanese need to be further investigated, since they were also brought into the Bronze age via the Seima-Turbino phenomenon. Strong influences on China are now well documented.  
 
-[[Ethnonym]] for Seima-Turbino was 鬼 guǐ™ @ 鬼方 guǐfang <> 𓃶 贵 guì
+[[Ethnonym]] for Seima-Turbino was 鬼 guǐ™ @ 鬼方 guǐfang ⇔ 𓃶 贵 guì  
 
-The region of modern Turkey, [[Anatolia]], is lacking in data when it comes to the critical copper age 5000-3000 BC. Hopefully new excavations in Dülük, Gaziantep will shed more light on this epoch. Genetically it was mixed and part of the Southern Arc horizon which brought PIE to (or from) Iran and over the Caucasus. 
+The region of modern Turkey, [[Anatolia]], is lacking in data when it comes to the critical copper age 5000-3000 BC. Hopefully new excavations in Dülük, Gaziantep will shed more light on this epoch. Genetically it was mixed and part of the Southern Arc horizon which brought PIE to (or from) Iran and over the Caucasus.  
 
 Genetically turks are a rather diverse group; the Uzbeks and Kyrgyz are [closely related to Europeans](https://yhaplogroups.wordpress.com/2015/01/12/y-dna-haplogroups-in-turks/), Whereas other groups are dominated by foreign hablogroups. Their old skygod+spirit Tengri  
 Kut shows striking similarities to 𒀭 Dingir, Proto European Theon/Deus as well as Chinese, Korean and Japanese Tian. Of special interest are the Bashkir people(bash "head" and qort "wolf/hero/nation") and Bulgars. Bashkirs worshipped twelve gods: winter, summer, rain, wind, trees, people, horses, water, night, day, death, heaven and earth, the one above all being the sky god.  
@@ -20,8 +20,8 @@ The path from the Oxus tribe of the Oghuz via the Persian Seljuk empire to Anato
 
 Recent linguistic, genetic and archaeological evidence suggests that the earliest Turkic peoples descended from agricultural communities in Northeastern China and wider Northeast Asia, who moved westwards into Mongolia in the late 3rd millennium BC, where they adopted a pastoral lifestyle. [[https://en.wikipedia.org/wiki/Turkic_peoples]]  
 
-These signals might be highly misleading:
-We predict that refined paleogenetic analysis will reveal the "west migration" of Turks to be a mere backflow.
+These signals might be highly misleading:  
+We predict that refined paleogenetic analysis will reveal the "west migration" of Turks to be a mere backflow.  
 
  Many vastly differing ethnic groups have throughout history become part of the Turkic peoples through language shift, acculturation, conquest, intermixing, adoption and religious conversion.  
 
@@ -87,7 +87,7 @@ The silence of ğ was captured perfectly by philosophical logicians:
 
 
 
-# Some matches of Turk in Sumerian and Egyptian
+# Some matches of Turk in Sumerian and Egyptian  
 
 𒊒𒁳𒌅   ru-ṭib-tu rutubetli  
 𒊒𒁳𒌅   damp ground, dampness  
@@ -145,8 +145,8 @@ The silence of ğ was captured perfectly by philosophical logicians:
 
 𓀋 𓏪 | profession | [[𓂓]] kär@Turk  
 
-𒌇 tuku
+𒌇 tuku  
 
-The shamanic faces of Gobleki Tepe are well preserved in Skythian 
-[Deer_stones](https://en.wikipedia.org/wiki/Deer_stones_culture)
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Anthopomorphic_deer_stone_%28portrait%29.jpg/286px-Anthopomorphic_deer_stone_%28portrait%29.jpg)
+The shamanic faces of Gobleki Tepe are well preserved in Skythian  
+[Deer_stones](https://en.wikipedia.org/wiki/Deer_stones_culture)  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Anthopomorphic_deer_stone_%28portrait%29.jpg/286px-Anthopomorphic_deer_stone_%28portrait%29.jpg)  

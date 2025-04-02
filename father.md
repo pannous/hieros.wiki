@@ -38,8 +38,8 @@ distinguished aita from Väter.
 
 𐎱𐎡𐎫𐎠 p-i-t-a /pitā/  
 
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man”
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn <> person pêre pria @ Malay 
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man”  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn ⇔ person pêre pria @ Malay  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | #ṯay πата ata ⇔ [[father]]  
 𓆤 boss  
 𓆤 bit ⇔ patron  
@@ -56,7 +56,7 @@ distinguished aita from Väter.
 𓅃 𓇋 𓏏 𓏌 𓅱 𓏜  Φᾰέθων Phaéthōn White Star (Jupiter)  𒉿𒋢  wa-su weiss  
 𒋼𒌓 MUL₂.BABBAR Jupiter 𒌓 BABBAR BIR₂ PER PAR pêre papa father  
 
-# [[𓅷]] der Puter π [[𓅂]]
+# [[𓅷]] der Puter π [[𓅂]]  
 
 𒀜 𒁕 𒀸 [v]ad-da-aš father ἄττα (átta), Gothic 𐌰𐍄𐍄𐌰  
 𒀜𒁕𒍪 [v]ad-da-zu father petrus 𐌰𐍄𐍄𐌰 Peterson  
@@ -79,22 +79,22 @@ I am your father.
 
 𒂍𒀜𒁕	e₂ad-da	patrimony	patrimony	e'addak	(ge)vatter(schaft) … <<	#bīt abīšu  
 
-𓇋 𓏏 𓅆 | sovereign |
+𓇋 𓏏 𓅆 | sovereign |  
 
-𓂋 𓏏 𓏏 𓊪 𓂝 𓏏 | (fem.) noble, heir | ritdePater <> Patricians
+𓂋 𓏏 𓏏 𓊪 𓂝 𓏏 | (fem.) noble, heir | ritdePater ⇔ Patricians  
 
-𓊪 𓂝 𓏏 𓀀 𓁐 𓏥 | patricians, mankind | 
-𓊪 𓂝 𓏏 𓄹 𓀀 𓏥 | patricians, mankind | 
-𓊪 𓂝 𓏏 𓆇 𓀀 𓁐 𓏥 | patricians, mankind |
+𓊪 𓂝 𓏏 𓀀 𓁐 𓏥 | patricians, mankind |  
+𓊪 𓂝 𓏏 𓄹 𓀀 𓏥 | patricians, mankind |  
+𓊪 𓂝 𓏏 𓆇 𓀀 𓁐 𓏥 | patricians, mankind |  
 
-𓃀 𓏮 𓄿 𓏲 𓏮 𓀢 | magnate, notable | Boss Ba'al basileon ? <> patricians barath 
+𓃀 𓏮 𓄿 𓏲 𓏮 𓀢 | magnate, notable | Boss Ba'al basileon ? ⇔ patricians barath  
 
-𓉗 𓏏 𓉐 𓊪 𓂝 𓏏 𓉐 𓏥 𓀀 | Mansion of the Patricians (a shrine) | Haute Porte
-
-
-𓊪 𓏏 𓇯 𓀭  [[Peter]]
-𓇋 𓏏 𓂞 𓀭 | Atum | [[father]] Adam 
+𓉗 𓏏 𓉐 𓊪 𓂝 𓏏 𓉐 𓏥 𓀀 | Mansion of the Patricians (a shrine) | Haute Porte  
 
 
-𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ~poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS 
-𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Patriarch Vater Petrus
+𓊪 𓏏 𓇯 𓀭  [[Peter]]  
+𓇋 𓏏 𓂞 𓀭 | Atum | [[father]] Adam  
+
+
+𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ⋍poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS  
+𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Patriarch Vater Petrus  

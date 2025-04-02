@@ -1,46 +1,46 @@
-[[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > [[sultan]] <> [[sir]] [[syrer]] [[Ashur]] [[Sargon]]
+[[Xerxes]] zar shar < [𓇓](𓇓)𓏏 > [[sultan]] ⇔ [[sir]] [[syrer]] [[Ashur]] [[Sargon]]  
 
-[[𓂦]] Tosorthros 
+[[𓂦]] Tosorthros  
 
-𓅭 𓇳 SaRe
+𓅭 𓇳 SaRe  
 
-𒊬 ŠAR [[shar]] [[zar]] 𓇓 𓂋 ≈  𓇓 𓏏 𓈖 [[sultan]]
+𒊬 ŠAR [[shar]] [[zar]] 𓇓 𓂋 ≈  𓇓 𓏏 𓈖 [[sultan]]  
 
-𒊬 sakar 🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar #uskāru 🌙 ⲟⲟϩ "(new)moon"  crescent 
+𒊬 sakar 🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar #uskāru 🌙 ⲟⲟϩ "(new)moon"  crescent  
 
-𒊬 	šar Schar ≈ 𒌋𒌋 Menge 
+𒊬 	šar Schar ≈ 𒌋𒌋 Menge  
 
-𒈗 ≈ 𒃲 𒇽 <> 𓅨 ҡарлуғас qarluğas Karl Lugal charles regal
+𒈗 ≈ 𒃲 𒇽 ⇔ 𓅨 ҡарлуғас qarluğas Karl Lugal charles regal  
 
-𒈗 ≈ 𒃲 𒇽 <> ≈ 𓅨 ≈ 𓋴 𓅨 𓂋 shar •schwer < [[guard]]
+𒈗 ≈ 𒃲 𒇽 ⇔ ≈ 𓅨 ≈ 𓋴 𓅨 𓂋 shar •schwer < [[guard]]  
 
-𒊹	 šar₂ Schar ≈ 𒌋𒌋 Menge ⩾ 60² 
+𒊹	 šar₂ Schar ≈ 𒌋𒌋 Menge ⩾ 60²  
 
-𒊹	 šar₂ star 𓅪 𓅫
+𒊹	 šar₂ star 𓅪 𓅫  
 
 𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"  
 
-𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan 
+𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan  
 
 
 𓇑 𓇓 𓇔 𒎗 𒐼 𒃻 𒀸𒐼 𒋩 𒉻 šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] [[grass]] 𒊸 SHAR 𒊺 SHE 𒉻 ŠUK  
 
 [[𒊭]] [[chair]] [𓇓](𓇓)  [[sultan]] < shartan > shar zar Sargon [[𒈗]]𒁺 [[hero]] [[Xerxes]]  
 
-•car [[chair]] •caesar
-•car > caliph 𓃡󴊇 ≈ 𓃫󴊇 in throne name of Peribsen, Khasekhemwy
+•car [[chair]] •caesar  
+•car > caliph 𓃡󴊇 ≈ 𓃫󴊇 in throne name of Peribsen, Khasekhemwy  
 
 
-𒌋𒌋𒎌 ṣarani => shar 𒌋𒌋 [[moon]] shar ≈ 🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar <> monarch
+𒌋𒌋𒎌 ṣarani => shar 𒌋𒌋 [[moon]] shar ≈ 🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar ⇔ monarch  
 
-[[Vesir]] < [[Puzur]] [[π]][[zar]]
+[[Vesir]] < [[Puzur]] [[π]][[zar]]  
 
-𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"
+𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"  
 
-𒊭 𓇓 [[shar]]/[[zar]] in 𒅤𒊭 Puzur 
+𒊭 𓇓 [[shar]]/[[zar]] in 𒅤𒊭 Puzur  
 
 𓇓 𓏏 𓈖 sultan < šartan :  
-𓇓 𓏏 	ⲟⲩⲣⲟ  sharos    ♂  [[ⲟ]]
+𓇓 𓏏 	ⲟⲩⲣⲟ  sharos    ♂  [[ⲟ]]  
 𓇓 𓈞 𓏏 ⲟⲩⲣⲱ shariš(a) ♀  
 
 𒋢𒄊 su-gìr > shar 𓇓 𓂋  
@@ -48,19 +48,19 @@
 𓇓 𓏏 𓈖 ⋍ 𓇓 𓈖 𓂋 / 𓇓 𓈖 𓎡 sunki; zunki; su-kip; su-un-gìr; su-un-ki-ir; su-un-ki-ip; su-un-ki-kip king congir  
 𓇳 sun-king RA-Moses son of …  
 
-[[𓀻]] chair 🪑 •sher 𒊭 ša <> 𓊨 seat < seabt <> 𓋴 𓃀 𓇼 𓏤 specialist sophist sophia
+[[𓀻]] chair 🪑 •sher 𒊭 ša ⇔ 𓊨 seat < seabt ⇔ 𓋴 𓃀 𓇼 𓏤 specialist sophist sophia  
 
 𓋴 𓐍 𓂋 𓇋 𓇋 𓏛 𓀀 | captain (of ship) | skhrvein > سروان sarvân > סֶרֶן séren šarawanaš ?  
 
 
-𒂠 ĜIR₁₅ 𓄂 𓂝 𓀀 => 𒂠𒊩 ϣⲉⲣⲓⲛ̀ⲟⲩⲣⲱ šeriǹourō "princess" @ shar 
+𒂠 ĜIR₁₅ 𓄂 𓂝 𓀀 => 𒂠𒊩 ϣⲉⲣⲓⲛ̀ⲟⲩⲣⲱ šeriǹourō "princess" @ shar  
 𒂠 ĜIR₁₅ ≈ gi7 𒂠 ≈ egir2 𒂠 ≈ egir3 𒊩𒂠 ≈ 𒎏 egi2 𒊩𒂠 ≈ 𒎏 egi3 𒆠𒊕 "princess"  
 
-# ˢouro [[Horus]] Saurus
+# ˢouro [[Horus]] Saurus  
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen (ⲟ=𐤏) ⇔ Zar [[syrer]]  
 
-# 𓅭𓇳
-𒇽𒋗𒌓𒊕 | ˢEunuch | ⲥⲓⲟⲩⲣ siour סָרִיס sarís 𒌓 / ☼ / 𓅭𓇳 sir zar !? (  𒋗𒌓 cheiro/sū́ra/सूर ) 
+# 𓅭𓇳  
+𒇽𒋗𒌓𒊕 | ˢEunuch | ⲥⲓⲟⲩⲣ siour סָרִיס sarís 𒌓 / ☼ / 𓅭𓇳 sir zar !? (  𒋗𒌓 cheiro/sū́ra/सूर )  
 
 𒂗 𒂗𒂗 EN EN.EN lord of lords, king of kings  
 
@@ -105,16 +105,16 @@ SAR [[𒊬]]|[[shar]] 👑 [[𓈙]]𓏤𓈉 garden [[𓋓]]
 𒍢[[𒋥]] ṣi-rat < superaty exalted  
 𒊬𒋥 šarrat •Zaressa Zarin ⇔ [sartan](sultan)  
 
-𒄊𒀴	šakan₆	"governor" 	хаким xakim һаким ˢhakim حَاكِم ˢḥākim < shogun sharuking sargon ?
+𒄊𒀴	šakan₆	"governor" 	хаким xakim һаким ˢhakim حَاكِم ˢḥākim < shogun sharuking sargon ?  
 
-shergen?
-
-
-𒌦 ≈ 𒆗𒉣 KAL.MUN •Gauls 𒃲𒇽 Gallu 𒈗 [[lugal]] 𒌦𒃲 "ruler" #šarru
+shergen?  
 
 
-𒍝𒅈 sà-ar 𓎼 𓂋 𓍅 𓆭 | liar | 
-𒍝𒅈 liar
+𒌦 ≈ 𒆗𒉣 KAL.MUN •Gauls 𒃲𒇽 Gallu 𒈗 [[lugal]] 𒌦𒃲 "ruler" #šarru  
 
-𒊬𒊒𒁴 šar-ru-tim šarrūtim zarentum
-𒊬 𒊒𒁴 sovereignty
+
+𒍝𒅈 sà-ar 𓎼 𓂋 𓍅 𓆭 | liar |  
+𒍝𒅈 liar  
+
+𒊬𒊒𒁴 šar-ru-tim šarrūtim zarentum  
+𒊬 𒊒𒁴 sovereignty  

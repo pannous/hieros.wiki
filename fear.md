@@ -1,16 +1,16 @@
-# 𓅾 fear
+# 𓅾 fear  
 
-𓂋 PIE wer "call, be/make wary/aware " in wehr fear PIE per peril 
-𓁹 wer ὁράω see οὖρος watch ὤρα care [[guard]]
-𓂻 πεῖρα peîra por 𓉐 𓂻 𓂽 𓃀 𓃀 proceed, further, 𒁺 dare
+𓂋 PIE wer "call, be/make wary/aware " in wehr fear PIE per peril  
+𓁹 wer ὁράω see οὖρος watch ὤρα care [[guard]]  
+𓂻 πεῖρα peîra por 𓉐 𓂻 𓂽 𓃀 𓃀 proceed, further, 𒁺 dare  
 
 Very fluent R⇔L peur⇔pale forms:  
 
 𒁄 𒄩 pal-ḫa peur fear  
 𒉺𒌓 pa-liḫ •pale "fear"  
-𒉺𒌓 pa•rad fürcht
-𒉺𒇷𒄴 pa-li-iḫ pa-r-iḫ fürcht Furcht fear
-𒉺𒆷𒄷 	pa-LA-ḫu •pale Flucht  “revere, to fear”   
+𒉺𒌓 pa•rad fürcht  
+𒉺𒇷𒄴 pa-li-iḫ pa-r-iḫ fürcht Furcht fear  
+𒉺𒆷𒄷 	pa-LA-ḫu •pale Flucht  “revere, to fear”  
 𒉺𒊏𒁺 	pa-ra-du «peur'de»	terrified, to be scared  
 𒉺𒆷𒄷 	pa-ra-ḫu ⋍ fear ভয় bhôẏ  
 𒉺𒆷𒄷 	paᵈra-ḫu ⋍ ডর ḍôr ზარი zari  
@@ -34,7 +34,7 @@ Very fluent R⇔L peur⇔pale forms:
 𒁍𒈛𒌅 	pu-ruḫ-tu •Flucht < •Furcht  
 𒁍𒈛𒌅 	fear(someness) ⇔ beast 𒁍𒇻 	•puᵏ-ru  
 
-# •GVR
+# •GVR  
 𒅆  ҡурҡыу qurqïw “fear”  
 
 𓋴 𓂋 𓅾 Graus <  
@@ -46,7 +46,7 @@ Very fluent R⇔L peur⇔pale forms:
 
 𓋴 𓂋 𓅾 შიში šiši “Schiss” (vulgar)  (𓂋 𓅾 'os vulgar latin)  
 
-# horror
+# horror  
 
 𒄯 𒁀 𒋗 ḫur-ba-šu | [[horror]] fear  
 𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost  
@@ -54,7 +54,7 @@ Very fluent R⇔L peur⇔pale forms:
 𒄯 𒁀 𒋗 	ˢḫur-ba-šu  | 𓋴 𓂋 𓅾 | fear  
 𒄯 𒁀 𒋗 	ᵍḫur-ba-šu  | 𓋴 𓂋 𓅾 | Graus  
 
-# Terror
+# Terror  
 𓎛 𓁷 𓂋 ḫair-ob-arse | ha.fear / horror / terror / dread  
 
 𐎫𐎼𐎿𐎫𐎡𐎹 (t-r-s-t-i-y /tạrsatiy/)  

@@ -1,18 +1,18 @@
-# SIT / SET / STEH
+# SIT / SET / STEH  
 
 [[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
 [[𓆖]] stur < [s](causative)'[[dure]] धीर dhīra  
-[[𓊢]] Stamm [[stand]] then dann 󴐵 󴐶 󴐷 󴐸 󴐹 󴐺 stick 󴐺 stint 󴐷 mast @ [[𓊡]] ἱστίον histíon 
+[[𓊢]] Stamm [[stand]] then dann 󴐵 󴐶 󴐷 󴐸 󴐹 󴐺 stick 󴐺 stint 󴐷 mast @ [[𓊡]] ἱστίον histíon  
 [[𓊨]] [[stand]] гӏант ɣənt still stell stasis [[sit]] [[𓃩]][[𓃫]][[𓐣]]𓀭 [[seth]] [[set]] steh stuck gestaag  
-[[𓊨]] stāre = stand ⇔ stare star 𓇼 starr 󴒃 stair [[𓊨]] 󴑥 󴑦 󴑧 stätte
+[[𓊨]] stāre = stand ⇔ stare star 𓇼 starr 󴒃 stair [[𓊨]] 󴑥 󴑦 󴑧 stätte  
 [[𓊍]] [[stair]] (chair) [[step]] stapel stack stow store aside  
 [[𓊃]] ⋍ zu 之在住隹 [shut](stand) steingja stänga √Stange  *stegʰ sting stiff  
 [[𓅹]] 𐍃𐌹𐍄𐌻𐍃 sead@Irish settle Sitz sitas stilt  (with S [[𓈙]])  
 [[𓍞]] straighten? s'raise  
-[[𓀻]] 𓀼 𓁖 seat stuhl θᾶκος sthâkos 𓎛 𓊨 𓏏 𓆱 chair < cadira > [sit](sit) <> sultan
+[[𓀻]] 𓀼 𓁖 seat stuhl θᾶκος sthâkos 𓎛 𓊨 𓏏 𓆱 chair < cadira > [sit](sit) ⇔ sultan  
 [[𓍿]][[𓎀]] strings?  
 [[𓍿]][[𓎀]][[𐀲]] : 𐀲-𐀵-𐀗	ta-to-mo	σταθμός Stätte stable  
-[[𓊯]] 𓊰 𓊱 𓊲 𓊴 𓊳 [[stell]]
+[[𓊯]] 𓊰 𓊱 𓊲 𓊴 𓊳 [[stell]]  
 [[𓀾]] statue 𓏏𓅱𓏏𓀾 [[totem]] [[title]]  
 𓈙𓏏𓍔 (ver)steckt (ver)staut ⇔ stored ⇔ stories mysterious מֻסְתָּר mustar ma.star 𓇼  
 ⇔ stock stick [[stab]] staff [[stamp]]  
@@ -95,6 +95,6 @@ set => flat, simple ?    سَادَج (sādaj) *sādag ساده sāda
 𒊺𒌅 	še-tu  
 𒊺𒌅 	(hunting) net, leave remaining, to be  
 
-𒍑𒋼𒇷𒀀𒀸 uš-te-li-a-aš aufstelle-
-𒍑𒋼𒇷𒀀𒀸 bring up (refloat boat)
+𒍑𒋼𒇷𒀀𒀸 uš-te-li-a-aš aufstelle-  
+𒍑𒋼𒇷𒀀𒀸 bring up (refloat boat)  
 

@@ -2,7 +2,7 @@ Band Bund
 
 strong PIE [[Eurasian]] root for group affinity  
 
-𓊵 𓊪 𓏏 | bundle (of herbs) | botte @FR ~bundle <> Bund
+𓊵 𓊪 𓏏 | bundle (of herbs) | botte @FR ⋍bundle ⇔ Bund  
 
 [[𓊹]] Bander > banner بنديرة bandēra  
 [[𓇩]]   bundles ⇔ fascies  
@@ -36,4 +36,4 @@ strong PIE [[Eurasian]] root for group affinity
 ⲙⲟⲣⲥ     f. bundle, girdle used as purse mBörse  
 ⲙⲏⲓⲣⲓ, ⲙⲟⲩⲣ  f. bundle  
 
-𒌉 [[kin]]der <> Bund in 𒁮𒌉𒁕	damᵘban₃da	wife	
+𒌉 [[kin]]der ⇔ Bund in 𒁮𒌉𒁕	damᵘban₃da	wife  

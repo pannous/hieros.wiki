@@ -2,23 +2,23 @@
 
 𒅖𒈠𒀀 ʰiš 𐌷𐌰𐌿𐍃 hörs "hear" 𓄔  
 
-𒄑 ʰiš 𒄑 ≈ 𓂈 in 𒄑𒇲 listen 𒄑𒌇 hear
+𒄑 ʰiš 𒄑 ≈ 𓂈 in 𒄑𒇲 listen 𒄑𒌇 hear  
 
-𒄑𒌆𒉿𒊑	IS-tu₂…  'istamaʕa اِسْتَمَعَ [[make]] hear
-𒄑𒌆𒉿𒊑	IS-tu₂  l'isten listen 
-𒄑𒌆𒆕 to listen
-𒄑𒌆𒋧 to listen
-𒄑𒌆𒃻 IS-tu₂-ĝar ʔaṣḡā أَصْغَى "listen"
-𒄑𒌆𒉿𒂷𒂷  geštu₂ga₂ga₂ <> 𒄑𒌆𒁺 
+𒄑𒌆𒉿𒊑	IS-tu₂…  'istamaʕa اِسْتَمَعَ [[make]] hear  
+𒄑𒌆𒉿𒊑	IS-tu₂  l'isten listen  
+𒄑𒌆𒆕 to listen  
+𒄑𒌆𒋧 to listen  
+𒄑𒌆𒃻 IS-tu₂-ĝar ʔaṣḡā أَصْغَى "listen"  
+𒄑𒌆𒉿𒂷𒂷  geštu₂ga₂ga₂ ⇔ 𒄑𒌆𒁺  
 
-𓋴 𓆓 𓄔 𓅓 #sḏm istamaʕa اِسْتَمَعَ "listen" @ Stimme “voice” στόμα stóma “mouth”
+𓋴 𓆓 𓄔 𓅓 #sḏm istamaʕa اِسْتَمَعَ "listen" @ Stimme “voice” στόμα stóma “mouth”  
 
 sent ⇔ sondieren  
 <?> σημαίνω(sēmaínō) sema:sign/[mano](mano) <?> σχῆμα (skhêma, “form, shape”  
 
 
-to listen, to ponder 	
-𒄑𒌆𒆕	ĝeštug₂du₃	ĝeštug du	to listen	l'ʔaṣḡā أَصْغَى‎ 
+to listen, to ponder  
+𒄑𒌆𒆕	ĝeštug₂du₃	ĝeštug du	to listen	l'ʔaṣḡā أَصْغَى‎  
 
 𓃹 𐌷𐌰𐌿𐍃𐌴𐌹𐌽𐍃 Hasens hassu; ʰuznu; ʰuznu; "hear" 𓄔 ⇔ hare 𓃹  
 
@@ -28,7 +28,7 @@ to listen, to ponder
 
 𓋴 𓅓 𓄔 სმენა smena semaⁿᵗ [[sense]]  [𓄣](https://github.com/pannous/hieros/wiki/%F0%93%84%A3) 𓏤 [[mind]]  
 
-# [[sense]]
+# [[sense]]  
 𓋴 𓆓 𓄔 𓅓 #sḏm hear < 𓄔 Stimmen 𒌈𒈠𒀀𒀭 /tummān/ ear@Luwian [[causative]]  
 ⇔  
 𓋴 𓅓 𓄔 semaⁿᵗ 𒊺𒈬 še-mu 𐎌𐎎𐎓 šmʿ hear/sense ისმენს [is](causative)[mɛns](ment)  
@@ -41,7 +41,7 @@ to listen, to ponder
 
 ⇔ σῆμα sêma, “mark, sign, token”  
 
-# [[ism]]
+# [[ism]]  
 𒅖𒈠𒀀 iš-ma-a "hearing" < ţēmu  
 𒅖𒈠𒀀 ʰiš-ma-a ≈ aşnawen ≈ 𐌷𐌰𐌿𐍃𐌴𐌹𐌽𐍃  
 
@@ -50,7 +50,7 @@ to listen, to ponder
 𒉿 hear vari ouvir oír ἀΐω  
 𒉿 hear vs 𒅆 see ŠI  
 
-# Gehör gestier 𓃹 兔 tù
+# Gehör gestier 𓃹 兔 tù  
 𒄑𒌆𒉿 geštu2 	gis-tu2-pi cuneiform GIŠ.TUG₂.PI	ĝeštug2 geštug2 ĝeštu2 "hear"  
 𒄑𒌆𒉿 geštu ≈ •čucty чуць čucʹ чу́ти čúty κοέω caveō *(s)kewh₁- “to perceive”  
 𒄑𒌆𒉿 geštuᵐ ≈ GeStimme 𐎌𐎎𐎓 šmʿ 𓋴 𓅓 𓄔  
@@ -95,12 +95,12 @@ sent ⇔ sondieren
 <?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 stibna, “voice” στόμα stóma, “mouth” Stephane phone > stumm!  
 
 
-102	to hear	*klew-o-	Klang clever<claw? Kluft~votze		klevet	klywes	clywed	cluin, clois,cluinn	cluin, clasht	
+102	to hear	*klew-o-	Klang clever<claw? Kluft⋍votze		klevet	klywes	clywed	cluin, clois,cluinn	cluin, clasht  
 
 <?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 stibna Stephane phone > stumm!  
 
-𒄑𒌆𒉿𒊑	geštu₂ l'isten l'istamaʕa اِسْتَمَعَ @ Stimme
+𒄑𒌆𒉿𒊑	geštu₂ l'isten l'istamaʕa اِسْتَمَعَ @ Stimme  
 
 𓋴 𓅓 𓂸 𓏏 𓄔 > чу́вам čúvam ⇔ Schwanen? 𓂸  
 
-𒂠 ᵐᵃEŠ <> manus in 𒋼𒂠 teᵐeš ድምፅ dəmṣ́ Stimmeˢ <> [[hear]] [[𒎌]] [[ment]] rebus
+𒂠 ᵐᵃEŠ ⇔ manus in 𒋼𒂠 teᵐeš ድምፅ dəmṣ́ Stimmeˢ ⇔ [[hear]] [[𒎌]] [[ment]] rebus  

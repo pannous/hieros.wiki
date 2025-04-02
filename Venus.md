@@ -16,9 +16,9 @@
 
 𒀭𐏓𒐊 Phoenitian ≈ 𐏓𒐊 Phüniᶠten 5+10 Fünfzehn 𓎆𓏾 fifteen vijftien 𓋹 Panj.dah …  
 
-𓃀 𓈖 𓅣 / 𓄤 𓆑 𓂋 Phoeʳnice Berenice Fairness Veronica > Ve'nice :
+𓃀 𓈖 𓅣 / 𓄤 𓆑 𓂋 Phoeʳnice Berenice Fairness Veronica > Ve'nice :  
 
-April Aprīlis “month of Venus” Etruscan 𐌀𐌐𐌓𐌖 Ἀφροδίτη Aphrodítē “Venus”
+April Aprīlis “month of Venus” Etruscan 𐌀𐌐𐌓𐌖 Ἀφροδίτη Aphrodítē “Venus”  
 
 
 𒐊𒅆 God  
@@ -42,23 +42,23 @@ April Aprīlis “month of Venus” Etruscan 𐌀𐌐𐌓𐌖 Ἀφροδίτη 
 𓋴 𓋹 𓈖 𓐍 ⇔ 𔒒 [[sphinx]]  
 
 
-# zwein
+# zwein  
 Venus binary double star ( morning and evening star )  
 [[𓋹]] [𓋹](𓋹) ⲱⲛϧ ˢōnx ⲱⲛϩ ˢōnḫ [[sank]]™ < •zwank < •çphnk [[ⲱ]]  
 
 
 
-# 𒀭𒌋𒐊 Ishtar 𓇼 Isis ᵛInanna
+# 𒀭𒌋𒐊 Ishtar 𓇼 Isis ᵛInanna  
 𒀭𒌋𒐊 ᵈ15 fünfteenᵘˢ ≈ Venus ᵛInanna  
 𒀭𒌋𒐊 ᵈ15 Ishtar 𓇼 star ⇔ Astra [[Ashur]]  
 
-# Shining Star
+# Shining Star  
 󲊡 󲋦 󲅨 󲏄 󲌭 󲇅 󲂨 󲊮 󲎢 󲇊 󲂩 󲏬 󲏂 󲍶 󲍹 󲂪 󲂫 󲈢 󲄖 󲄗 | ☀ ☼ 🌞 𒀭 𓇼 ♀ "morning star"  
 ♀ ዘሃራ zähara الزُّهَرَة az-zuhara Зөһрә Zöhrä 𒀭𒈹 Ištar "Venus"  
 ♀ शुक्र śukra শুক্ৰ গ্ৰহ xukro groh သောကြာ sau:kra  
 ♀ •Sarah > Hera > Ἔρως Érōs Вене́ра Venéra "Venus"  
 
-# •Ispar < Ἕσπερος Hésperos "West Star"
+# •Ispar < Ἕσπερος Hésperos "West Star"  
 
 Hesperus & Phosphorus  
 𓋴 𓃀 𓄿 𓇼 𓇳  ה'sper π'spor  
@@ -75,7 +75,7 @@ Hesperus > Vesper "evening"
 Phoenite sitting or standing on two [[panther]]s.  
 𓃮 𓃬  
 
-# similar exchanged roots for planets
+# similar exchanged roots for planets  
 𓃀 𓈖 𓅣 Phoenike ≈ Νίκη Níkē "Jupiter"  
 𓃀 𓈖 𓅣 Phoenike ≈ Φαίνων Phainon "Saturn" ⇔  
 𓃀 𓈖 𓅣 Phoenike ≈ Φαίν phain- "shine" > 𒀭𒀭 Anu  ܐܵܢܘܿ ano "Jupiter"  
@@ -83,7 +83,7 @@ Phoenite sitting or standing on two [[panther]]s.
 
 𐩲𐩻𐩩𐩧 Aṯtar => Aštar and Ištar venerated morning and evening star  
 
-# East and West
+# East and West  
 Venus is normally called either “the phoenix bird” or “the heron bird” and linked with the god Osiris. All these beings are also attested in other contexts. Only in the Late Period is the name “the morning star” applied to her with certainty (but see “Possible Attestations of Specific Planets in Other Contexts”). She receives the epithet “the crossing star.” 𓅤 ϫⲓⲛⲥⲓⲛⲓ ⲙⲁⲛⲥⲓⲛⲓ "crossing" •ⲓⲛⲥⲓⲛⲓ ⋍ venucin ⇔ wankel schwank : Mercury ⇔ ⲥⲓⲛⲓ [[queen]]  
 
 𒉿𒉿𒈾𒀸 /wānas/ woman ‘Venus’ @ Luwian  
@@ -132,7 +132,7 @@ Cow/Bull of heaven connection speculative
 𒈹 MUŠ [[Mother]] (Maria Venus) Inanna < Susanna :  
 𒈹 MUŠ Ma'Ishtar Mistress  
 
-# Venus, mother of Proteus
+# Venus, mother of Proteus  
 
 The highest rank and oldest roots of the Venus cult are reflected  
 
@@ -140,15 +140,15 @@ In Greek mythology, Phoenice or Phoenike (Ancient Greek: Φοινίκη) may ref
 
     Phoenice, a Phoenician princess as the daughter of King Phoenix and Telephe. She was sister to Europa, Astypalea and Peirus.[2] Phoenice was said to be the mother of Proteus by the god of the sea, Poseidon.[3]  
 
-# earthly representative
+# earthly representative  
     Phoenike, an Attican princess as the daughter of the autochthonous King Actaion and sister to Aglauros, Erse and Pandrosos. After she died a virgin, her father named after her the Phoenician letters in her honour.[1]  
 
-# many secondary forms
+# many secondary forms  
 	Berenice (Ancient Greek: Βερενίκη, Bereníkē) is the Ancient Macedonian form of the Attic Greek name Φερενίκη Pherenikē, which means "bearer of victory" from Ancient Greek φέρω (pherō) 'to bear', and νίκη (nikē) 'victory'  
 
 Typical [[wanderwort]] [[reanalysis]]  
 
-# Dilbat
+# Dilbat  
 𓃀 𓈖 𓅣 Βελέβατος "belebt" (𓈖 [[NL]] )  
 Βελέβατος => Δελέφατ Delephat Dilbat 𒀭𒀭ᵈILU White ⇔ 𒀭𒀭 Phainon "White, shining" Saturn  
 After the Old Babylonian period, Dilbat replaced Ninsi’anna as a name for Venus, becoming the regular term for the planet in astronomical tablets throughout the first millennium B.C. However, Ninsi’anna survives as the name for Venus in Neo-Babylonian copies of the Venus Tablet of Ammiṣaduqa and is invoked as one of the “gods of the night” in a Neo-Assyrian purification ritual.  

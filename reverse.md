@@ -111,7 +111,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?
+# RE prefix indicating reading direction vs [[µ]] ?  
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
@@ -291,19 +291,19 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 կիսել kisel قَسَّمَ qassama  
 
 
-𓌸 𓂋 𒐊𒊏𒄠𒈬 i-ra-am-mu irammu "(be)loved" reverse
+𓌸 𓂋 𒐊𒊏𒄠𒈬 i-ra-am-mu irammu "(be)loved" reverse  
 
-𓏲 𓈙 𓅓 𓀜 | mix | 1/mischen 
+𓏲 𓈙 𓅓 𓀜 | mix | 1/mischen  
 
-𓂧 𓇋 𓃀 𓃯 | hippopotomus | dhippo(d) di-pot*2 = hippopotamus reverse ++
+𓂧 𓇋 𓃀 𓃯 | hippopotomus | dhippo(d) di-pot*2 = hippopotamus reverse ++  
 
-𓂧 𓅓 𓌪 | be sharp, sharpen, pierce (sky) | mātre @ Tocharian !! mài ++  vs akwatse √wetz 𐍈𐌰𐍃𐍃𐌴𐌹
+𓂧 𓅓 𓌪 | be sharp, sharpen, pierce (sky) | mātre @ Tocharian !! mài ++  vs akwatse √wetz 𐍈𐌰𐍃𐍃𐌴𐌹  
 
-𓈖 𓐍 𓆼 𓄿 𓐍 𓆼 𓄿 𓌅 | flail | nine-tails @ neger ?  دوگن döğen 𓌅 𓄿 𓐍 𓆼 𓈖 reverse
+𓈖 𓐍 𓆼 𓄿 𓐍 𓆼 𓄿 𓌅 | flail | nine-tails @ neger ?  دوگن döğen 𓌅 𓄿 𓐍 𓆼 𓈖 reverse  
 
-𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | tykvoaᵘˢ τυρκουάζ tyrkouáz  reverse! 
+𓂝 𓆑 𓎡 𓏏 𓈓 𓅓 𓄿 | turquoise | tykvoaᵘˢ τυρκουάζ tyrkouáz  reverse!  
 
-𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | <> ^^ ante-boundary ante-bottom ana-depth 
-𓂧 𓈖 𓃀 𓅱 𓈅 𓏥 | territories | δyn-boundary 𓃀 𓅱 𓈅 𓏥 
+𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | ⇔ ^^ ante-boundary ante-bottom ana-depth  
+𓂧 𓈖 𓃀 𓅱 𓈅 𓏥 | territories | δyn-boundary 𓃀 𓅱 𓈅 𓏥  
 
-𓈙 𓈖 𓍶 | ring | ᶴunazë  ᶴআঙুঠি aṅuthi [[reverse]] ?
+𓈙 𓈖 𓍶 | ring | ᶴunazë  ᶴআঙুঠি aṅuthi [[reverse]] ?  

@@ -2,8 +2,8 @@
 
 𒂖	EL elle (ligature)  
 
-EL ⇧ elevation hight @ Semitic 
-EL ⇧ elevation see [[Elam]]
+EL ⇧ elevation hight @ Semitic  
+EL ⇧ elevation see [[Elam]]  
 
 AL : EL/IL < HERR (Gott)  
 

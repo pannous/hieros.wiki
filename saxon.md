@@ -1,6 +1,6 @@
 [[Saka]]  
 
-𒅕𒄭 ṢA.ḤI Saka Saxon Scythian
+𒅕𒄭 ṢA.ḤI Saka Saxon Scythian  
 
 𓇬 сәскә säskä сяська sjasʹka Saskia @ Saxon  
 

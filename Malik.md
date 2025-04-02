@@ -1,19 +1,19 @@
 王 ≈	 A̲̅  𓌺̲ "mark" מָרָא mārā marquis Markus  
 
-መራ mära = lead <> 𒁈 BÁRA Führ…
-መርሐ märḥä
-መረሀ märähǝ
+መራ mära = lead ⇔ 𒁈 BÁRA Führ…  
+መርሐ märḥä  
+መረሀ märähǝ  
 
-𒂷𒆠 mal-ki malik "ruler"
+𒂷𒆠 mal-ki malik "ruler"  
 
-𒂷𒆠 GÁ~KI ≈ king
+𒂷𒆠 GÁ⋍KI ≈ king  
 
-malik “Lord” mālik मालिक <> Persian مالک mâlek <> Arabic مَالِك mālik “king”
+malik “Lord” mālik मालिक ⇔ Persian مالک mâlek ⇔ Arabic مَالِك mālik “king”  
 
-𒁲 ≈ 𒑱𒐺𒁹 sa-a  𒅖𒆪	mil-ku counsel 
+𒁲 ≈ 𒑱𒐺𒁹 sa-a  𒅖𒆪	mil-ku counsel  
 
 
-[[𒌋𒌋]] MAN menar = manage [[𓏠]] ⲙⲁⲗⲗⲟⲛ
+[[𒌋𒌋]] MAN menar = manage [[𓏠]] ⲙⲁⲗⲗⲟⲛ  
 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]]  
 
 Malku=šarru (king/[[shar]]) in Kassite  
@@ -27,11 +27,11 @@ Malku=šarru (king/[[shar]]) in Kassite
 𒈠𒇷𒆪 	ma-li-ku  
 𒈠𒇷𒆪 	adviser, counsellor  
 
-myakã
+myakã  
 
-導く みちびく michibiku
+導く みちびく michibiku  
 
-𒉆 ≈ 𒌋𒌋 Amun 𒉆𒉺𒋼𒋛 ˢʸnamensik mensik > malik ?
-𒉆 ≈ 𒌋𒌋 Amun king in 𒉆𒂗  nam-en  ˢʸnamen syn-amun shar-amen the office of en-priest; kingship
+𒉆 ≈ 𒌋𒌋 Amun 𒉆𒉺𒋼𒋛 ˢʸnamensik mensik > malik ?  
+𒉆 ≈ 𒌋𒌋 Amun king in 𒉆𒂗  nam-en  ˢʸnamen syn-amun shar-amen the office of en-priest; kingship  
 
-𒊮𒊨𒅇	šag₄kuš₂u₃	šag kušu	soothe, counsel "to soothe  to take counsel with"	#malāku @ malik	
+𒊮𒊨𒅇	šag₄kuš₂u₃	šag kušu	soothe, counsel "to soothe  to take counsel with"	#malāku @ malik  

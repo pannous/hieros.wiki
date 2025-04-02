@@ -1,6 +1,6 @@
 [join](join) [and](and) [hyper](hyper) [y](y)psilon  
 
-𓎛𓈖𓂝 # hnaᵈ hand > and (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with, add
+𓎛𓈖𓂝 # hnaᵈ hand > and (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with, add  
 
 4206	馀	yu2	Y+ 	remainder  
 3851	屹	yi4	Y+ hiyi	high and steep  

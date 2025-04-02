@@ -1,4 +1,4 @@
-# gunû
+# gunû  
 gunû is an ubiquitous ligature sign modification adding four vertical or horizontal strokes:  
 
 𒍦 ⋍ 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ 𒍩 ⋍ gunû ⇔ 𒋗 šu 𒑕 𒑑 𒀼 𒈛 𒉣 ⇔ [[šešig]] [[tenu]] [[nutillu]] 𒈠  
@@ -9,10 +9,10 @@ e.g. 𒅆 => 𒅊
 
 𒎙 'gunu' / 𒊺 ŠE-'gunu' => [[šešig]]  𒌨 =>	𒌪  
 
-gunu especially in its form of 𒎙 𒊺 𒐑 may be related to [[𒉆]] NAM, phonetically as ablaut marker?
-𒄊𒀴 šakan₆ حَاكِم ˢḥākim "governor" => 𒉆𒄊𒀴 NAM šakan₆ ≈ حُكْمِة ˢhukmah "governorship"
+gunu especially in its form of 𒎙 𒊺 𒐑 may be related to [[𒉆]] NAM, phonetically as ablaut marker?  
+𒄊𒀴 šakan₆ حَاكِم ˢḥākim "governor" => 𒉆𒄊𒀴 NAM šakan₆ ≈ حُكْمِة ˢhukmah "governorship"  
 
-# mesh gunu
+# mesh gunu  
 In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](https://www.unicode.org/L2/L2020/20193-proto-cuneiform.pdf) similar to  
 𒆜 kaskal  
 𜎤 𜎦 𜎧 in 𜓵 𜎯 𜎰  
@@ -29,8 +29,8 @@ In [[Proto-Cuneiform]] and in [[Elamite]] gunu was often [realized as a mesh](ht
 Identified variants of 𜏯 𜏱 𜏁 indicate that dots were (sometimes?) used as old gunu.  
 
 Not commonly counted as gunu forms:  
-[[𒅋]] ≈ 𒌈 ≈ 𒀧 
-[[𒀧]] IL ≈ 𒀠 AL ⋅ ŠE 𒊺 
+[[𒅋]] ≈ 𒌈 ≈ 𒀧  
+[[𒀧]] IL ≈ 𒀠 AL ⋅ ŠE 𒊺  
 [[𒊺]] ŠE 𒐑  
 [[𒉣]] NUN 𒀸𒁹𒁹𒁹𒁹 [[GUNU]] in 𒍪 ⋍ 𒄑·𒉣 𒀿 𒃷 𒅁 𒆱 𒈲  
 [[𒌧]] ≈ 𒌦·𒍦  
@@ -46,7 +46,7 @@ Not commonly counted as gunu forms:
 𒌗 	𒌘 	𒌙 	𒌚  
 
 
-# gunû ≈ •khumu /khm/ ?
+# gunû ≈ •khumu /khm/ ?  
 𓆎 ≈ 𜎦 in  
 𜎦𜑊𜐶 Menik [[malik]] “king” [[Menes]] [[NL]]  
 𜎦𜑊𜐶 ᵏMenik König “king”  
@@ -96,7 +96,7 @@ GUNU in Egyptian is periferal and mostly only recognizable in the extended [[Gar
 
 𒑏 𒑐 𒑑 𒑓  
 
-# Semantic significance ? [[causative]] ?
+# Semantic significance ? [[causative]] ?  
 Gunification = add gunu to sign to modify/intensify/derive meaning:  
 
 𒅆 IGI Auge eye  
@@ -133,7 +133,7 @@ Sign | Root | Base | meaning
 𒆖	|	KAK × IGI GUNU|𒆕|  
 𒆱	|	KUL GUNU |[[𒆰]]|  
 𒇋	|	LAGAB × IGI GUNU| [[𒆸]]𒅊𒅆  
-𒇯	|	LAGAR GUNU| [[𒇬]]|𒇰  𒆠𒇯 KI•LAGAN  खलिहान khalihan
+𒇯	|	LAGAR GUNU| [[𒇬]]|𒇰  𒆠𒇯 KI•LAGAN  खलिहान khalihan  
 [[𒈢]]	|	MA GUNU |[[𒈠]]| alma, mer, μῆλον mêlon, mazana : apple  
 𒈯	|	MUG GUNU | 𒈮| MUNSUB ⇔ [[monk]]  zadim; za-dim2 [128x] stone-cutter; bow-maker  
 𒈽	|	MUSH3 GUNU | [[𒄷]]|| 𓅓 [[Musen]] big bird  
@@ -172,13 +172,13 @@ Hypothesis: causative 𒋗 šu ?
 𒅊 IGI{GUNU} be bright, shine, see  
 𒅊 SIG₇ = IGI-[[gunû]] : green (eye) [[𒅆]][[𒆦]]  
 𒁺 RE₆ > 𒁼 root => se'root  𒁼 šuršu (source) !  
-𒄈 GÍR => 𒄉 "grind" 𒄉 ul₄ ἀλέω aléō աղալ ałal "grind" 
+𒄈 GÍR => 𒄉 "grind" 𒄉 ul₄ ἀλέω aléō աղալ ałal "grind"  
 
 Hypothesis: 'S' modifier 𒀾 AŠ₂ 𒐺 ᵛáš  
 𒁺 RE₆ > 𒁼 se'root 𒁼 šuršu (source) !  
 𒂆 AGA₃ ax > 𒂇 AGAˢ āšĝar axe  
-𒈠 MA ⇔ 𒈢 ma.ḫinzūru manzar manzana mazá maçã "apple" 
-𒋛 SI => 𒋜 saʳ sor  سرخ sorx “red” => 𓂧 cheir 𒋗 šu in 𓂧 𓈙 𓂋 𓅟 csar чер čer
+𒈠 MA ⇔ 𒈢 ma.ḫinzūru manzar manzana mazá maçã "apple"  
+𒋛 SI => 𒋜 saʳ sor  سرخ sorx “red” => 𓂧 cheir 𒋗 šu in 𓂧 𓈙 𓂋 𓅟 csar чер čer  
 
 Hypothesis: add round 'R' sound? gunûr grunû ergonû ?  
 𒂵 GAʳ > 𒂶 gara₂ [[gunu]]  
@@ -188,8 +188,8 @@ Hypothesis: add round 'R' sound? gunûr grunû ergonû ?
 𒅆 IGI => 𒅊 AGAR4 green (eye) [[𒅆]][[𒆦]]  (𒅊 IGI-gunû)  
 [[𒁺]]𒆦 => 𒁼  Saat => source  
 𒈠 MA ⇔ 𒈢 марь maŕ мар mar mer μῆλον mêlon mālum melon mollë alma "apple"  
-𒈠 MA ⇔ 𒈢 мурӯд murüd мыӏэрысэ məʼɛrəsɛ 𒄑𒈢𒈠𒁕	hašhurmada  جَّاص ʔijjāṣ madra mazá
-𒋛 SI => 𒋜 saʳ sor  سرخ sorx “red” 𓂧 𓈙 𓂋 𓅟 dsar csar чер čer
+𒈠 MA ⇔ 𒈢 мурӯд murüd мыӏэрысэ məʼɛrəsɛ 𒄑𒈢𒈠𒁕	hašhurmada  جَّاص ʔijjāṣ madra mazá  
+𒋛 SI => 𒋜 saʳ sor  سرخ sorx “red” 𓂧 𓈙 𓂋 𓅟 dsar csar чер čer  
 
 for R Hypothesis see -[[er]] -ier verb suffix  
 
@@ -197,24 +197,24 @@ Gunification may introduce an 's' or an 'r' in
 [[𒂆]] AGA₃ ax  
 [[𒂇]] AGAˢ axe āšĝar  
 
-Hypothesis: Ⲡ ⲡ form
-𓃀 𓍢 𓇩  ⋍ 𓊪 𓅮 𓄿 ⋍ Ⲡ ⲡ [[bu]] [[pi]] [[π]] form (rare!)
-𒈠 MA ⇔ 𒈢 pōma ፖም pom pomme <> palm ball
-𒅆 IGI 𒅊 πʳIGI bright
-𒁺 RE₆/GIN > 𒁼 origin 
-𒁺 RE₆ 𒁼 boarne πηγή pigí [[part]] աղբյուր ałbyur πroot
-𒂆 AGA₃ axe 𒂇 Beil
+Hypothesis: Ⲡ ⲡ form  
+𓃀 𓍢 𓇩  ⋍ 𓊪 𓅮 𓄿 ⋍ Ⲡ ⲡ [[bu]] [[pi]] [[π]] form (rare!)  
+𒈠 MA ⇔ 𒈢 pōma ፖም pom pomme ⇔ palm ball  
+𒅆 IGI 𒅊 πʳIGI bright  
+𒁺 RE₆/GIN > 𒁼 origin  
+𒁺 RE₆ 𒁼 boarne πηγή pigí [[part]] աղբյուր ałbyur πroot  
+𒂆 AGA₃ axe 𒂇 Beil  
 
-Hypothesis: [[article]] al- ⲡ- -on
+Hypothesis: [[article]] al- ⲡ- -on  
 𒈠 MA ⇔ 𒈢 alma / pōma "apple"  
 𒈠 MA ⇔ 𒈢 μῆλον mêlon "apple"  
 
-Hypothesis: -on -ant -[[end]] [[gerund]]
-𒄈 GÍR => 𒄉 "grind" 
+Hypothesis: -on -ant -[[end]] [[gerund]]  
+𒄈 GÍR => 𒄉 "grind"  
 
-Hypothesis: [[article]] 𓂧 [[de]] das 𒋗 šu
-𒋛 SI => 𒋜 saʳ sor  سرخ sorx “red” =>
-𓂧 𓈙 𓂋 𓅟 das Rot desarᵗ dsar csar чер čer
+Hypothesis: [[article]] 𓂧 [[de]] das 𒋗 šu  
+𒋛 SI => 𒋜 saʳ sor  سرخ sorx “red” =>  
+𓂧 𓈙 𓂋 𓅟 das Rot desarᵗ dsar csar чер čer  
 
 
 -ier ≈ ill in  
@@ -235,8 +235,8 @@ Unlikely: 't' modifier
 
 𒂈 ŠUDUN ≈ 𒋗𒁕 DAᵘᵐ ζυγόν zugón Zügeln  
 
-# gunu as word
-𒁯 gunuₓ (SI@g) <> 𒋜 su₄ 𒋠	sig₂ գյուղ gyuğⁿ 村 cūn #gunu "dwelling"
+# gunu as word  
+𒁯 gunuₓ (SI@g) ⇔ 𒋜 su₄ 𒋠	sig₂ գյուղ gyuğⁿ 村 cūn #gunu "dwelling"  
 
-# semitic marker
-𒉈 NEᵒ [[new]] 𒉋𒀸 nēwas [[𒉋]] #edēšum "new"
+# semitic marker  
+𒉈 NEᵒ [[new]] 𒉋𒀸 nēwas [[𒉋]] #edēšum "new"  

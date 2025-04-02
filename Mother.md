@@ -1,5 +1,5 @@
 [𓅐](𓅐)  
-[[𓁦]] [[Maat]]
+[[𓁦]] [[Maat]]  
 
 [[Mother]] [[Nature]] 𓈖𓏏𓂋𓏯𓅐  ⲛⲟϣⲉⲣ = vulture ⇔ nurture vs male 'nTr' [𓊹](𓊹) andro(medar)  
 
@@ -10,26 +10,26 @@
 𒈹 MUŠ [[Mother]] Maria [[Venus]] ᵛInanna < Susanna :  
 𒈹 MUŠ Ma'Ishtar Mistress  
 
-𐎶𐎠𐎫𐎠 (m-a-t-a /mātā/)
+𐎶𐎠𐎫𐎠 (m-a-t-a /mātā/)  
 
-𒌝𒈠𒋾 um-ma-tiʳ mother
-𒌝𒈠𒁴 um-ma-tim mothers ( semitic [[plural]] )
-𒌝𒈪𒅎 um-mi-im a mum
+𒌝𒈠𒋾 um-ma-tiʳ mother  
+𒌝𒈠𒁴 um-ma-tim mothers ( semitic [[plural]] )  
+𒌝𒈪𒅎 um-mi-im a mum  
 
-𒌑𒂼 ummum "mom" 	𒂼  GÁ × AN [[Gyne]]
+𒌑𒂼 ummum "mom" 	𒂼  GÁ × AN [[Gyne]]  
 
-eme2 	𒌝𒈨 	|UM.ME| Amme "wet nurse" Akk. mušēniqtu
-emeda 	𒌝𒈨 	Amme, mother
-ummeda 	𒌝𒈨 	Amme, mother
-emedada 	𒌝𒈨𒁕 	Amme, mother
-ummedada 	𒌝𒈨𒁕 	Amme, mother
-emeda3 		𒎘𒁕 	Amme, mother
-emeda   	𒌼𒈨𒁕 	Amme, mother
+eme2 	𒌝𒈨 	|UM.ME| Amme "wet nurse" Akk. mušēniqtu  
+emeda 	𒌝𒈨 	Amme, mother  
+ummeda 	𒌝𒈨 	Amme, mother  
+emedada 	𒌝𒈨𒁕 	Amme, mother  
+ummedada 	𒌝𒈨𒁕 	Amme, mother  
+emeda3 		𒎘𒁕 	Amme, mother  
+emeda   	𒌼𒈨𒁕 	Amme, mother  
 
-𒆳 mat < 𒈠𒁕	ma-da	mada 𓊖 medina 𓈉 •matria  	land, country; earth, land "[[mother]]" [[mud]]
+𒆳 mat < 𒈠𒁕	ma-da	mada 𓊖 medina 𓈉 •matria  	land, country; earth, land "[[mother]]" [[mud]]  
 
 𓂝 𓅓 𓂝 𓏏 𓈇 𓏥 | mud | Matsch < mulch < muldeins < 𐌼𐌿𐌻𐌳𐌴𐌹𐌽𐍃  
-𓂝 𓅓 𓂝 𓏏 𓈇 𓏥 | mud, muddy ground, mud-flat |  мода muta@Uralic mitu@Quechua 
+𓂝 𓅓 𓂝 𓏏 𓈇 𓏥 | mud, muddy ground, mud-flat |  мода muta@Uralic mitu@Quechua  
 𓂸 𓏏 𓁐   mother|Schamuts חָמוֹת < 𓈙 𓅓 𓏏 Schwiegermutter > ϣⲱⲙⲓ  
 𓂸 𓏏 𓁐   mother|parent > 𓂸 penith  
 𓂸 𓏏 𓁐   mother|⇔ Braut ?  
@@ -49,7 +49,7 @@ emeda   	𒌼𒈨𒁕 	Amme, mother
 𓈙 𓅓 𓏏 | mother-in-law | 𓈙 > सासू sāsū/𐍃𐍅𐌰𐌹𐌷𐍂𐍉/swaihrō/socrus/սկեսուր/skesur/uošvė/husbands-mother  
 𓈙 𓅓 𓏏 | mother-in-law | Shem ⇔ Semit ?  
 
-ma.uterus μήτρα "womb" mḗtra <>  ὑστέρα hustéra hysteria
+ma.uterus μήτρα "womb" mḗtra ⇔  ὑστέρα hustéra hysteria  
 
 [[𓌸]] < amicare < •m.d.r < mother  
 
@@ -72,4 +72,4 @@ Braut, Birthe > ᵇIrthe :
 
 ⲙⲟⲛⲓ  
 
-𒀭𒈠𒈠 "Mama" goddess vs 𒈠 µBA in 𒀭𒍝𒈠𒈠 Zababa !
+𒀭𒈠𒈠 "Mama" goddess vs 𒈠 µBA in 𒀭𒍝𒈠𒈠 Zababa !  

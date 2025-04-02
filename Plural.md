@@ -10,15 +10,15 @@ Plural wr 𓅱 see [[saxon]]ic plural marker **-er** : Haus ⇨ Häuser
 
 Plural wren 𓅱 see atypical form child ⇨ child**ren**  
 
-𒈨 as [[plural]] 𒈨𒌍 ME.EŠ MEŠ 𒎌 **masses** much Mehrzahl [[many]] manches 
+𒈨 as [[plural]] 𒈨𒌍 ME.EŠ MEŠ 𒎌 **masses** much Mehrzahl [[many]] manches  
 
 [[𒎌]] ≈ 𒄭𒀀 ḫia ≈ -i plural @Akkadian,Latin :  
 
 𒀀𒃼𒎌 a-gar-i Äcker acres  
 
-# doubling
+# doubling  
 
-𒀀𒇉 𒀀𒇉 ÍD-ÍD (nârâti) rivers
+𒀀𒇉 𒀀𒇉 ÍD-ÍD (nârâti) rivers  
 
 All plural / dual forms -r -n -ti are present in Egyptian and confused:  
 
@@ -26,9 +26,9 @@ All plural / dual forms -r -n -ti are present in Egyptian and confused:
 𓁹 𓏏 𓏮       eyes ⲓⲁⲧ⳼ eyeth  ido@Hausa  
 𓂝 𓈖 𓁹       eye     Auᵍen ein 1 eyen ዐይን ʿäyn yǎn 眼 𒅆 IGI / īnu 𒌋*𒈨 10*100=1000(𓆼)  
 
-Plural -η –ες -es not attested in Egypt (?), only via 𓋴𓈖𓏪 𓋴𓈖𓏥  their :
+Plural -η –ες -es not attested in Egypt (?), only via 𓋴𓈖𓏪 𓋴𓈖𓏥  their :  
 
-𒉿𒄿𒋙𒉡 pi-i-šú-nu Phressen "their mouths"  ( bound plural pronouns )
+𒉿𒄿𒋙𒉡 pi-i-šú-nu Phressen "their mouths"  ( bound plural pronouns )  
 
 -ne 𒉈 -me 𒈨 [[plural]]  
 
@@ -81,5 +81,5 @@ Suffix -k (plural suffix) -s, -es
         hajó (“ship”) → hajók (“ships”)  
 
 
-𒃻𒃻𒊏     gar-gar-ra  •garimura ( im plural )
-𒂵𒂵𒊏 ga-ga-ra •gaimura #kumurrû [[com]] total sum
+𒃻𒃻𒊏     gar-gar-ra  •garimura ( im plural )  
+𒂵𒂵𒊏 ga-ga-ra •gaimura #kumurrû [[com]] total sum  

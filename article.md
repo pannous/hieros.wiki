@@ -15,7 +15,7 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 𒀀 a 𒀀 bu 𒁀 ba [[π]] 𓃀 𓍢 𓇩 [[bu]]  
 
-𓇑 UNA UNO #na [[1]] 𐎠𐎡𐎺 aiva one 'a'
+𓇑 UNA UNO #na [[1]] 𐎠𐎡𐎺 aiva one 'a'  
 𓇑 [[nam]] 𒉆 nämlicher 那 nà nèi 𒉌 ni [[𒉈]] ne Nekheb 𓇑 𓃀 𓏌 𓊖  
 𓇑 𒉈;𒉈𒂗;𒉈𒂊 ne;ne-en;ne-e this 𓊮  
 𓇑 das/dieser/der > here > el  [[article]] El Kab   𓇑 [[𓊖]]𓃀  
@@ -42,7 +42,7 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 𓊪𓅱/𓏏𓅱 wan, tan  
 𓅱 ayin [[one]]  
 
-𓏏𓈖 तानि tāni those <> ᵈjene
+𓏏𓈖 तानि tāni those ⇔ ᵈjene  
 
 -p plural Delokutiv [[who]] 𓊪𓍢 in Elamite  
 sunki-p (sie, die) Könige  

@@ -1,8 +1,8 @@
 [[𓀠]] [[𓁨]] [[𓀢]] [[𓌐]]  
 
-𓋴 𓂋 𓃱 great 𒁍 SÍR 'long'
+𓋴 𓂋 𓃱 great 𒁍 SÍR 'long'  
 
-𒄿𒊑 ᶜi-ri •çiri [[high]] šar.qum	#šaqûm 
+𒄿𒊑 ᶜi-ri •çiri [[high]] šar.qum	#šaqûm  
 
 square  
 

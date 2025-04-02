@@ -4,7 +4,7 @@ see [[Semitic]]
 
 𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | aSiatan Semiten?  
 
-𐀁-𐀖-𐀵	ˢe-mi-to	Semit 'herder'	person paid for working rented animal or land
+𐀁-𐀖-𐀵	ˢe-mi-to	Semit 'herder'	person paid for working rented animal or land  
 
 Semit < Semint ?  
 1. miner  
@@ -16,7 +16,7 @@ Semit < Semint ?
 7. semantic semiotic? (study of signs and symbols)  
 8. shem שֵׁם shém שׁ־ו־ם š-w-m *šim- *sim- اسم‎ ism, "name" [[𓂋 𓈖]] mund > [[mot]]  
 
-𒄯 #semiri "rings" 𓍲 𓈖 𓏌 𓍶 ring 𓈙 𓈖 𓍶 šà-mi; si-mi-it-tum @Elamite @ Semite
+𒄯 #semiri "rings" 𓍲 𓈖 𓏌 𓍶 ring 𓈙 𓈖 𓍶 šà-mi; si-mi-it-tum @Elamite @ Semite  
 
 Semit @ [[swamp]] שׁ־ו־ם š-w-m 𓋴 𓇐 𓅓  
 
@@ -49,6 +49,6 @@ Semit @ [[swamp]] שׁ־ו־ם š-w-m 𓋴 𓇐 𓅓
 𒍝𒁴𒈬 	za-dim-mu <<<  
 𒍝𒁴𒈬 	lapidary (gem cutter, deemer, dealer …)  lapidārius “of stones” ⇔ lapis “stone”  
 
-𓆄 𓏏 𓅂 | (pl.) Westerners | Feathterⁿ ⇔ Western  ←
-𓆄 𓏏 𓏤 | right-doing, righteousness | ˢ[[ortho]] 𓆄 𓅱 𓏏 𓏤 justiᵒˢ 
-𓆄 𓏏 𓏤 𓀀 𓏥 | (collective n.) neighbours | siders™ ⇔ city
+𓆄 𓏏 𓅂 | (pl.) Westerners | Feathterⁿ ⇔ Western  ←  
+𓆄 𓏏 𓏤 | right-doing, righteousness | ˢ[[ortho]] 𓆄 𓅱 𓏏 𓏤 justiᵒˢ  
+𓆄 𓏏 𓏤 𓀀 𓏥 | (collective n.) neighbours | siders™ ⇔ city  

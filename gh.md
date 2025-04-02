@@ -1,9 +1,9 @@
-𓐍
+𓐍  
 
-gh > f in
+gh > f in  
 
-enough
-tough
-…
+enough  
+tough  
+…  
 
-𓅓 𓂋 𓐍 𓏜 بمعرفة bi-maʿrifa < būma righa "knowingly"
+𓅓 𓂋 𓐍 𓏜 بمعرفة bi-maʿrifa < būma righa "knowingly"  

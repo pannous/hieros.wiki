@@ -1,8 +1,8 @@
 𒌉 #zihruti ≈ chird ≈ Göre ⋍ 𓂧 χειρό ≈ 𓄡 krakki ≈ 𒋓𒊒 šer-ru  
 𒌉 cul.de ≈ child  
 
-𒍢𒄴𒊏𒄠 ṣe-eḫ-ra-am ṣeḫram ṣeḫra 𒍑𒂵 #šerru छोरी chorī  𓄡 𓇋 𓇋 𓂋 𓀔   
-𒍢𒄴𒊏𒄠 baby, youngster <> 𒌉 TUR •țär צָעִיר tsa'ir ṣaɣir ṣeḫrum "small"
+𒍢𒄴𒊏𒄠 ṣe-eḫ-ra-am ṣeḫram ṣeḫra 𒍑𒂵 #šerru छोरी chorī  𓄡 𓇋 𓇋 𓂋 𓀔  
+𒍢𒄴𒊏𒄠 baby, youngster ⇔ 𒌉 TUR •țär צָעִיר tsa'ir ṣaɣir ṣeḫrum "small"  
 
 𒌉	banda₃ puny ≈ 𒌉𒁕	banda₃da tiny  
 𒁀𒀭𒍝	ba-an-za	winzig Winzling "dwarf"  

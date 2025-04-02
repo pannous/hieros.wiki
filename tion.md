@@ -30,7 +30,7 @@ suffix see [[ty]] [[on]] [[ter]]
 
 tion rarely via 𓎡 (old Teller)  
 
-𒀀𒊏𒆪 	a-ra-ku երկարություն erkarutʿyun երկարութիւն (erkarutʿiwn). 
-𒀀𒊏𒆪 	a-ra-ku אורכא ūrkā ⇔ jɛɾkɑɾ  jɛɾɡɑɾu[[tion]] jɛɾɡɑɾuˈtʰʏn
+𒀀𒊏𒆪 	a-ra-ku երկարություն erkarutʿyun երկարութիւն (erkarutʿiwn).  
+𒀀𒊏𒆪 	a-ra-ku אורכא ūrkā ⇔ jɛɾkɑɾ  jɛɾɡɑɾu[[tion]] jɛɾɡɑɾuˈtʰʏn  
 
-𒉆 [[NAM]]- ʿyun in -ություն -utʿyun -[[tion]]
+𒉆 [[NAM]]- ʿyun in -ություն -utʿyun -[[tion]]  

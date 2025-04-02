@@ -1,17 +1,17 @@
-𒌅 TU to [[do]] [[doing]] -[[tum]] [[tion]]
+𒌅 TU to [[do]] [[doing]] -[[tum]] [[tion]]  
 
-# tu
+# tu  
 𓏏  
 𓊓  
 𓍒 Tűz  
-𓇿 ta 𓇾 terra
+𓇿 ta 𓇾 terra  
 
 𒁴𒈬 	tim-mu •TURM  
 𒁴𒌅 	dim-tu tower ☑  
 
 https://en.wikipedia.org/wiki/Tu_(cuneiform)  
 𒌅   TU  
-𒌓 uTU
+𒌓 uTU  
 𒑊 	TU2 ?  
 𒁺 DU  
 𒌈 tu4  

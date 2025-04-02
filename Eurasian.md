@@ -3,7 +3,7 @@ Eurasian is an observed and proposed language phenomenon "macrofamily" affecting
 
 There are two scenarios of its emergence:  
 1. As old remnants of the languages spoken during the paleolithic settlement of Europe and Asia 45000 BC (unlikely)  
-2. As trace of the Neolithic expansion which is now proven by paleogenetics
+2. As trace of the Neolithic expansion which is now proven by paleogenetics  
 3. As some kind of contact phenomenon / lingua franca during the Neolithic and after:  
 
 At the end of the last ice age, human populations where much more distinct, homogenous and clustered than today. West hunter gatherers were as distinct from Anatolian farmers as the chinese are today.  

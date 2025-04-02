@@ -57,46 +57,46 @@ All related to greek and german '**gar**', see also [Interrogatives](Question)
 
 𓎛𓈖𓂝 ḫeno ham@Persian   和 hé  河hé=𓈖 还 hái (Chilli con carne etc)  
 
-# Sumerian prepositions
-𒊭…𒅗 ša…ka zu…gegen genitiv  𒊭 𒈠𒈬𒁕 𒅗 šà mamuda ka "dreaming; im Traum"  𒋚 šà?
+# Sumerian prepositions  
+𒊭…𒅗 ša…ka zu…gegen genitiv  𒊭 𒈠𒈬𒁕 𒅗 šà mamuda ka "dreaming; im Traum"  𒋚 šà?  
 
-𒅆…𒅗 igi…ka gegen face(ing) + genitiv  𒅆 𒋢𒂵𒇴𒈠 𒅗 igi šúgalamma ka "vor dem Tor"  𒋙? 
-𒅆…𒋗 igi…šù  𒅆 𒍪 igi zu šù "vor Dich hin"      ( 𒋙 𒂠 other šù ? )
-𒅆… igi… gegen… facing…     𒅆 𒍪 igi zu "against you; in front of you"
+𒅆…𒅗 igi…ka gegen face(ing) + genitiv  𒅆 𒋢𒂵𒇴𒈠 𒅗 igi šúgalamma ka "vor dem Tor"  𒋙?  
+𒅆…𒋗 igi…šù  𒅆 𒍪 igi zu šù "vor Dich hin"      ( 𒋙 𒂠 other šù ? )  
+𒅆… igi… gegen… facing…     𒅆 𒍪 igi zu "against you; in front of you"  
 
-𒂇 AGA 𒂆 AGA₃ 𒀀𒂵 a-gaʳ achter "after, (be)hind…" ≈
+𒂇 AGA 𒂆 AGA₃ 𒀀𒂵 a-gaʳ achter "after, (be)hind…" ≈  
 𒂕 EĜER EĜIR ≈ 𓆱 𓐍 𓏏 aghter after 𓇥 𓂋 𓀜  אחרית ʼachărîyth rear, end #arkatu  
 
-𒌋 UGU 𒌋𒅗 augh auf over upon 𒌋𒈨𒂗 ugu me-en "auf uns" 
+𒌋 UGU 𒌋𒅗 augh auf over upon 𒌋𒈨𒂗 ugu me-en "auf uns"  
 
-𒊕 SAG 𒊕 𒊮𒂵𒉈𒆤 SAG ŠÀ-GA-NE-GÈ "on top of his heart" <> super
+𒊕 SAG 𒊕 𒊮𒂵𒉈𒆤 SAG ŠÀ-GA-NE-GÈ "on top of his heart" ⇔ super  
 
-𒋝 SIG aşağı ˢlow
-𒋝 SIG 𒋝…𒋙 sous 𒋝𒁀 sub… zu Füssen 𒋟 under(neath) …
+𒋝 SIG aşağı ˢlow  
+𒋝 SIG 𒋝…𒋙 sous 𒋝𒁀 sub… zu Füssen 𒋟 under(neath) …  
 
-𒆠 ki quo "where" quo vadis "where do you go" 𒆠 𒀠𒁺𒀀 ki ʷal-du-a "wo er waltet"
+𒆠 ki quo "where" quo vadis "where do you go" 𒆠 𒀠𒁺𒀀 ki ʷal-du-a "wo er waltet"  
 
-𒆠 kiᵐ com "with" 𒆠𒈬𒄖 ki-mu-gu ‘com ego’ "with me"
-𒆠…𒄰 ki…kam com 𒆠𒀭𒌓𒄰 ki' ᴰᵉᵒ Babar kam  "with the Sungod"
-𒆠…𒅗 ki…ka "and with" -[[que]] 
-𒆠 medina "mit"
-𒆠…𒋗 ki…šù ‘zu’ "to" (local and temporal)
-𒆠 ki kiᵐ zu-e-ne-ne "with yous"  (thine sen 𓍿𓈖𓏥)
+𒆠 kiᵐ com "with" 𒆠𒈬𒄖 ki-mu-gu ‘com ego’ "with me"  
+𒆠…𒄰 ki…kam com 𒆠𒀭𒌓𒄰 ki' ᴰᵉᵒ Babar kam  "with the Sungod"  
+𒆠…𒅗 ki…ka "and with" -[[que]]  
+𒆠 medina "mit"  
+𒆠…𒋗 ki…šù ‘zu’ "to" (local and temporal)  
+𒆠 ki kiᵐ zu-e-ne-ne "with yous"  (thine sen 𓍿𓈖𓏥)  
 
-𒁕 da 𓂞 side da-bi "with him" ⚠️ 𓎛𓈖𓂝 
+𒁕 da 𓂞 side da-bi "with him" ⚠️ 𓎛𓈖𓂝  
 
-𒈬 mu um … im Namen 𒈬𒁉𒀀 "um seinetwillen; in seinem Namen"
+𒈬 mu um … im Namen 𒈬𒁉𒀀 "um seinetwillen; in seinem Namen"  
 
-𒌓 ud at ante da … "when"
-𒌓 ude -''-
-𒂗…𒌓 en…uda "when that …" while
-𒂗…𒀸 ena…áš "in (der Zeit) als"
+𒌓 ud at ante da … "when"  
+𒌓 ude -''-  
+𒂗…𒌓 en…uda "when that …" while  
+𒂗…𒀸 ena…áš "in (der Zeit) als"  
 
 
-𒋗𒃻𒌉𒇲𒁉	ŠU.GAR DUMU ᶠLA₂ BI	«sogar dann falls wenn»	"if, when"
-𒋗𒃻𒌉𒇲𒁉	ŠU.GAR.TUR.LAL.BI #tukumbi #šumma "if, when"
+𒋗𒃻𒌉𒇲𒁉	ŠU.GAR DUMU ᶠLA₂ BI	«sogar dann falls wenn»	"if, when"  
+𒋗𒃻𒌉𒇲𒁉	ŠU.GAR.TUR.LAL.BI #tukumbi #šumma "if, when"  
 
-…𒈾 (e)na ¬not "ohne" za-e-na "except you" 
+…𒈾 (e)na ¬not "ohne" za-e-na "except you"  
 
-# Akkadian prepositions
+# Akkadian prepositions  
 𒁕 da de 的（to,at,et,of,with) attribute prefix or suffix  

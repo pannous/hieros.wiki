@@ -5,4 +5,4 @@
 
 underlings => human [[slave]]s  
 
-0x0332	818	COMBINING LOW LINE BELOW	̲ underline  << click before character, then one left to select right, UNDO!
+0x0332	818	COMBINING LOW LINE BELOW	̲ underline  << click before character, then one left to select right, UNDO!  

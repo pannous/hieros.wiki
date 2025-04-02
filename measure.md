@@ -1,8 +1,8 @@
-𒈲 ≈ 𒁍 MUŠ/ṢIR measured (in astronomy) 𒉘 𒊕𒅅
-𓐖 
-[[𓍅]] ≈ [[𓍆]] meter metric [[math]] 
+𒈲 ≈ 𒁍 MUŠ/ṢIR measured (in astronomy) 𒉘 𒊕𒅅  
+𓐖  
+[[𓍅]] ≈ [[𓍆]] meter metric [[math]]  
 𓅐 𓏏 𓊌 | weight | meter ⲙⲉⲧⲣⲏ measure Maß  
-𓁦 𓁧 𓋬 𓐒 [[Maat]] 
+𓁦 𓁧 𓋬 𓐒 [[Maat]]  
 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 | (dual) judgement | [[maat]] > measure  
 𓅓 𓐍 𓄿 | balance | Marker X/€! ⇔ measure meckern  
 [[𓂡]] | measure, examine (patient), patrol | ⇔ [[manu]]s 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu  
@@ -10,18 +10,18 @@
 𓏠 𓈖 𓇋 𓏋 | jar, measure of capacity | ⇔ mina  
 𓏠 𓈖 𓏴 𓏌 | jar, measure of capacity | many [[Menge]]®  
 𓈖 𓍇 𓏌 𓁹 | see, sea | nadzar ⇔ measure ?  
-𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance | #mjḫꜣt [[measure]] Mathat <> MAß ⲙⲁϣⲓ muwazana
-𓍝 𒂟 scales 𒂟 sig₅ 𒄑𒂟 ĝeš rin₂ <> sickle
+𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance | #mjḫꜣt [[measure]] Mathat ⇔ MAß ⲙⲁϣⲓ muwazana  
+𓍝 𒂟 scales 𒂟 sig₅ 𒄑𒂟 ĝeš rin₂ ⇔ sickle  
 
 
 𒈠𒁕𒁺   ma-da-du √meter 𒉘 #madādu "to meter, to measure"  
-𒈠𒁕𒁺   to measure (out)
+𒈠𒁕𒁺   to measure (out)  
 
-𒄿𒈠𒀜𒁕𒀜 i-ma-ad-da-ad 
-𒄿𒈠𒀜𒁕𒀜 measure out
+𒄿𒈠𒀜𒁕𒀜 i-ma-ad-da-ad  
+𒄿𒈠𒀜𒁕𒀜 measure out  
 
-𒂊𒈬𒊌 e-mu-uḳ √Maß measure
-𒂊𒈬𒊌 size
+𒂊𒈬𒊌 e-mu-uḳ √Maß measure  
+𒂊𒈬𒊌 size  
 
 موسوعة  mawsūʿa encyclopedia ⇔ **measure** / width / **wissen**  
 https://en.wiktionary.org/wiki/%D9%88_%D8%B3_%D8%B9#Arabic  
@@ -160,4 +160,4 @@ U18	𓍆	measure		pick in basin
 𒈬𒊓𒊒   mu-sa-ru ⇔ [[measure]] mark  
 𒈬𒊓𒊒   inscription  
 
-𒄘𒁇  gu₂bar (copper) ingot 2. [[cup]] 3. a measure
+𒄘𒁇  gu₂bar (copper) ingot 2. [[cup]] 3. a measure  

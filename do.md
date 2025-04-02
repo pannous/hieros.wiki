@@ -1,15 +1,15 @@
 [[𒆕]] DU **do**,create,build [[bau]]n  
 [[𓂞]] [[𒁕]] ⇔ [[𓏙]]𓂝 DA DON IDUM idû [[𓂧]] [[DO]] [[𓂡]] “it”  (𒂅+[[𒆦]]) gunu why?  
 [[𓂡]] [[𒀉]]⇔ [idû](do) 又 YAD yet 𓂝+𓋴 Ɣat <?> [[𒋗]] qātu Hand:Kante  <?> 𒂆 > Γ Gamma ?  
-[[𓀜]] zadan 𓀝 "hit, do"
+[[𓀜]] zadan 𓀝 "hit, do"  
 [[𒁲]] DI do?  
-[[𒋳]] TAG TUKU 𓋭 -[[do]] suffix
-[[𐀈]] do 𓂞 don / dose
+[[𒋳]] TAG TUKU 𓋭 -[[do]] suffix  
+[[𐀈]] do 𓂞 don / dose  
 
 d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 
 
-𒁺 DU -do 𒅇𒈠 vicory => 𒅇𒈠𒁺 achieve victory [[causative]] -[[re]] gub •grab •keep
+𒁺 DU -do 𒅇𒈠 vicory => 𒅇𒈠𒁺 achieve victory [[causative]] -[[re]] gub •grab •keep  
 
 𒆕 -DO as suffix “do” 𓂞 𓂡 𓀜  
 𒃮𒁀𒀠 ga-ba-al gabal Kabale "a fight" Akk. qablu?  
@@ -47,12 +47,12 @@ TO semitic prefix [[causative]]
 𒂊𒁲𒋗 	ᵏe-de-šu חָדָשׁ khadásh  
 𒂊𒁲𒋗 	to be(come) new  | [[ge]]tāzā ताज़ा ! керда kerdas getusche? תדשא  
 
-# dık taga ?
-𒁍	sir₂ 𒊺𒅕 še-er	šer => сырдык sırdık bright
-𒉆 SÍN "sin" 𒉆𒋳𒂵 SÍN-tag-ga Sündigen
-𒋗𒆥	šu-kin	šukin	prostration
+# dık taga ?  
+𒁍	sir₂ 𒊺𒅕 še-er	šer => сырдык sırdık bright  
+𒉆 SÍN "sin" 𒉆𒋳𒂵 SÍN-tag-ga Sündigen  
+𒋗𒆥	šu-kin	šukin	prostration  
 
-# 𒆪 dab₅ do
-𒋗𒆥𒆪	šu-kin dab₅	šukin dab	to prostrate oneself
+# 𒆪 dab₅ do  
+𒋗𒆥𒆪	šu-kin dab₅	šukin dab	to prostrate oneself  
 
-# 𒆪 KUR.dab₅ kartam
+# 𒆪 KUR.dab₅ kartam  

@@ -10,7 +10,7 @@ The Fe rune ᚠ (Old Norse fé; Old English feoh) represents the f-sound in the 
 
 [𓃾](𓃾) α  ἄλφα 𐤀 ʾ “aleph”  
 
-𒀠𒁍 	al-pu 	bull ox   𒁍 ≈ α
+𒀠𒁍 	al-pu 	bull ox   𒁍 ≈ α  
 
 𒀠𒁍 	al eph ef eƒ e ⋍ a/o  
 
@@ -28,7 +28,7 @@ The Fe rune ᚠ (Old Norse fé; Old English feoh) represents the f-sound in the 
 𒀀 [[alpha]] < al.pal  ⇔ [[Apis]] [[bull]] late reading:  
 𒀭𒊹𒆕𒀀 Assurbanipal ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Ashurbanipal_in_Akkadian.png/59px-Ashurbanipal_in_Akkadian.png) Aššur-bāni-apli or Aššur-bāni-habal  
 
-# al'pha constructs were common :
+# al'pha constructs were common :  
 𒆷𒁀𒊒 | old | la-ba-ru l'parajo 𐀞𐀨𐀍 pa-ra-jo παλαιός palaiós pałeo vieri ძველი ʒveli vieux vieille +++  
 𒆷𒁀𒉡 | old | la-baʳnu l'purānā पुराना purātana ಪುರಾತನ excessive  
 𒆷𒁀𒉡 | old | la-ba-nu lebanon “white” al'bana  
@@ -64,6 +64,6 @@ Likely it was just an orthographic convention: al'pha = [pha](alpha) at beginnin
 
 𓃒 𐤀𐤋𐤐 ʾlp ⇔ help  PIE √ḱelb-, *ḱelp- ⇔ [[kalb]]  
 
-# Alwa
-Wacht > Acht
-Wehr > Ehr
+# Alwa  
+Wacht > Acht  
+Wehr > Ehr  

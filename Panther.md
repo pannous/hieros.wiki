@@ -1,9 +1,9 @@
-πάνθηρ pánthēr panter [[pan]] [[tier]]
+πάνθηρ pánthēr panter [[pan]] [[tier]]  
 
 𓃭 𓃬 Leo  
 𓃮 LeoPard panter ≠ πnTr [[𓊹]] Bander  
 
-𓄂 ≈ 𒉺𒉌 pa-ni oversee(er) <> [[front]]
+𓄂 ≈ 𒉺𒉌 pa-ni oversee(er) ⇔ [[front]]  
 
 [𓍋](𓍋)[𓃀](𓃀)[𓏲](𓏲)[𓄛](𓄛)𓏪 L’Banther:  
 𓍋 𓃀 𓅱 𓃰 El’phanter  elefant  
@@ -48,15 +48,15 @@ L'EuPrath𓃮 & Tigris𓃬
 
 𓃭𓃬 #RW Räuber vs LW Läufer 𓃬 vs 𓃭 Lauer (lie,lying lion)  
 
-panther as compound 𓃀 𓃤 in [[jackal]] 
-𓊃 𓄿 𓃀 𓃤 | jackal| सियार siyār-panther <> λυκοπάνθηρ lukopánthēr “jackal“  
-𓋴 𓄜 𓃀 𓃤 | jackal | 
-𓋴 𓃀 𓃢   | jackal | 
+panther as compound 𓃀 𓃤 in [[jackal]]  
+𓊃 𓄿 𓃀 𓃤 | jackal| सियार siyār-panther ⇔ λυκοπάνθηρ lukopánthēr “jackal“  
+𓋴 𓄜 𓃀 𓃤 | jackal |  
+𓋴 𓃀 𓃢   | jackal |  
 
-serpopard
-𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre!! +++-
+serpopard  
+𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre!! +++-  
 
-𓄂 in 
-𒉺𒉌 𒀀𒊮 𒋗 𒌑𒅗𒊻𒍥𒅎
-pa-ni A.ŠÀ šu ú-zu-uz-zi-im 
-oversee his field 
+𓄂 in  
+𒉺𒉌 𒀀𒊮 𒋗 𒌑𒅗𒊻𒍥𒅎  
+pa-ni A.ŠÀ šu ú-zu-uz-zi-im  
+oversee his field  

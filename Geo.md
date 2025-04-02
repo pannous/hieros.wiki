@@ -1,23 +1,23 @@
-Georbis  Γη  Γῆ Gêᵒⁿ ᵍorbis ᵍurbis Kreis
+Georbis  Γη  Γῆ Gêᵒⁿ ᵍorbis ᵍurbis Kreis  
 
-𒆠 KIᵒ Geo "earth" 𓊖 𓈋 𓇾 𓈉 land …
+𒆠 KIᵒ Geo "earth" 𓊖 𓈋 𓇾 𓈉 land …  
 
-𒆠 KIᵒ Gaia in 𒆠𒁺	kiᵒreⁿ կայարան kayaran > gare "station" 
+𒆠 KIᵒ Gaia in 𒆠𒁺	kiᵒreⁿ կայարան kayaran > gare "station"  
 
-𒊹 ŠAR₂ ǦEOR Geo® kiššatum (“totality, world”) 
+𒊹 ŠAR₂ ǦEOR Geo® kiššatum (“totality, world”)  
 
 ♁ Gaia ⋍ geo ⋍ gu古gǔ ⋍ ge ⋍ ki ⋍ 'earthu ⏚ ⼟  
 
-𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE
+𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE  
 
-# Γῆ Gêᵒⁿ Geon < [[ground]]
-𒆠𒅔𒁺	ki-in-du kindu	earth	𓈋
-𒆠𒅔𒁯	kiʳin-dar	kindar [[ground]]	hole, crevice	
-𒃷 GAN₂ ground
-𒃷 GAN₂ ≈ Geon in 𒇽𒃷𒁍 geometer agrimensor  землеме́р zemlemér 𒇽𒃷𒁍 Geon.gid₂ geodéta геодези́ст geodesist
+# Γῆ Gêᵒⁿ Geon < [[ground]]  
+𒆠𒅔𒁺	ki-in-du kindu	earth	𓈋  
+𒆠𒅔𒁯	kiʳin-dar	kindar [[ground]]	hole, crevice  
+𒃷 GAN₂ ground  
+𒃷 GAN₂ ≈ Geon in 𒇽𒃷𒁍 geometer agrimensor  землеме́р zemlemér 𒇽𒃷𒁍 Geon.gid₂ geodéta геодези́ст geodesist  
 
 
-𒄀 GIᵒⁿ in 𒄀𒈾 gi.na QANÛ [[cane]] <> 𓇔 "South"
+𒄀 GIᵒⁿ in 𒄀𒈾 gi.na QANÛ [[cane]] ⇔ 𓇔 "South"  
 
 [[𓎤]] 𓃀 𓃀 𓈅 𓏥||earth|𓎤-b-br-𓈅 Corbis  Жер Cer [Kur](kur)beith q'habit  Sh-b-bn-𓈅  
 𓅬 𓃀 𓀭||(divinity) [Geb](geb) (the Earth god)| Ge.Buddha? Gupta 𓎤 𓃀 𓃀  
@@ -46,6 +46,6 @@ Earth:
 世界 shìⁿjie®  'Lebens-Kugel' 𓐍 Жер Cer / Jer [𓋹](𓋹)𓈖𓐍 Generation:世  
 지구 Jigu  
 
-𓀸 𓄿 𓅱 𓏏 𓂡 𓏥 | Moon God | 🌑 Geo saint Georg Gerd Gert ?
-𓀸 𓄿 𓅱 𓏏 𓂡 𓏥 | guard, ward | ᵍw.ar.w.d <> Geo ?
-𓀸 𓂻 | await | wart- ^^ watch
+𓀸 𓄿 𓅱 𓏏 𓂡 𓏥 | Moon God | 🌑 Geo saint Georg Gerd Gert ?  
+𓀸 𓄿 𓅱 𓏏 𓂡 𓏥 | guard, ward | ᵍw.ar.w.d ⇔ Geo ?  
+𓀸 𓂻 | await | wart- ^^ watch  

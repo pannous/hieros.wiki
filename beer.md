@@ -1,4 +1,4 @@
-# BEER
+# BEER  
 
 [𓏊](𓏊)  
 
@@ -7,12 +7,12 @@
 𒄷𒁍𒊒 	ḫu-bu-ru ha.beer  
 𒄷𒁍𒊒 	a beer jar  
 
-𒁉 BIʳ epir₂ ebir Bier **beer** [[𓎸]] ⇔ 𓃀 𓈞 𓏏 𓎸 ⇔ 𓈎 𓃀 𓇋 𓇋 𓏊  ⇔ 𓈙 𓃀 𓃀 𓏏 𓏴 𓏳 𓏥 …food?
+𒁉 BIʳ epir₂ ebir Bier **beer** [[𓎸]] ⇔ 𓃀 𓈞 𓏏 𓎸 ⇔ 𓈎 𓃀 𓇋 𓇋 𓏊  ⇔ 𓈙 𓃀 𓃀 𓏏 𓏴 𓏳 𓏥 …food?  
 𒁉 KAŠ/BIʳ 𓈎 𓃀 𓇋 𓇋 𓏊 Kistenbier ;)  
-𒁉𒀀𒋤 𒁽𒁉𒀀𒋤 𒁉𒀀𒋤	kašbir	күч küç-Bier	"diluted beer"
-𒁉 𒁽 𒆜	KAŠ kaš kaš₂ "beer; alcoholic drink"
-𒁉 𒁽 𒆜 <<< √cross? gyr? curl gärˢ cache cruise(journey) ?	
-𒁉 𒁽 𒆜 food@path ? ⇔ 𓃀 𓈞 𓏏 𓎸 ⇔ 𓈎 𓃀 𓇋 𓇋 𓏊  ⇔ 𓈙 𓃀 𓃀 𓏏 𓏴 𓏳 𓏥  "Wegzehrung" ?
+𒁉𒀀𒋤 𒁽𒁉𒀀𒋤 𒁉𒀀𒋤	kašbir	күч küç-Bier	"diluted beer"  
+𒁉 𒁽 𒆜	KAŠ kaš kaš₂ "beer; alcoholic drink"  
+𒁉 𒁽 𒆜 <<< √cross? gyr? curl gärˢ cache cruise(journey) ?  
+𒁉 𒁽 𒆜 food@path ? ⇔ 𓃀 𓈞 𓏏 𓎸 ⇔ 𓈎 𓃀 𓇋 𓇋 𓏊  ⇔ 𓈙 𓃀 𓃀 𓏏 𓏴 𓏳 𓏥  "Wegzehrung" ?  
 𒁉 𒁽 𒆜 #šikaru  𒅆𒅗𒊑 ši-ka-ri •sibieru  
 
 

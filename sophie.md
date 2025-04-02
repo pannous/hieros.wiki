@@ -1,21 +1,21 @@
-# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf
+# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf  
 
 𓋴 𓃀 𓇼 𓏤 | sophie, doctrine, teaching | ⲥⲁⲃⲟ ⲥⲃⲱ [[𒇴]] ešēbu uššubu ⇔ [[𒍪]] zu  
 
-𓋴 𓐟 𓄿 𓄿 | wisdom | sapĕre σοφία sophía სიბრძნე sibrʒne sabiduría sapiens
-𓋴 𓐟 𓄿 𓆭 | recognize | schalten ++ (sa)pahcānnā पहचानना (sub)(er)kennen<>𓆭
-𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 | recognize, perceive, know, be aware of |
-𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 | perception, knowledge | sapĕre < superception?
+𓋴 𓐟 𓄿 𓄿 | wisdom | sapĕre σοφία sophía სიბრძნე sibrʒne sabiduría sapiens  
+𓋴 𓐟 𓄿 𓆭 | recognize | schalten ++ (sa)pahcānnā पहचानना (sub)(er)kennen⇔𓆭  
+𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 | recognize, perceive, know, be aware of |  
+𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 | perception, knowledge | sapĕre < superception?  
 
-𒅆𒁉𒅕 𒂵𒋾 ši-pí-ir qáⁿti "super hand" 𓆰 𓈖 𓏏 𓎨 𓏛 𓏥 Kenntnis √cane
-𒅆𒁉𒅕 𒂵𒋾 craft 𓎨 𓏏 𓏛 𓏥 
+𒅆𒁉𒅕 𒂵𒋾 ši-pí-ir qáⁿti "super hand" 𓆰 𓈖 𓏏 𓎨 𓏛 𓏥 Kenntnis √cane  
+𒅆𒁉𒅕 𒂵𒋾 craft 𓎨 𓏏 𓏛 𓏥  
 
-𓈙 𓊪 𓀻 𓏥 
+𓈙 𓊪 𓀻 𓏥  
 
 sophie < scopia [[𓋴]] SC  
 
-𒅆𒁉𒅕 ši-pí-ir Schaffen 𓆣 𓎨 𓍍 <> Hand, Kenntnis
-𒅆𒁉𒅕 craft, work, profession
+𒅆𒁉𒅕 ši-pí-ir Schaffen 𓆣 𓎨 𓍍 ⇔ Hand, Kenntnis  
+𒅆𒁉𒅕 craft, work, profession  
 
 σοφῐ́η sophíē Ionic  
 σοφίᾱ sophíā “high knowledge”: “learning”, “wisdom”.  
@@ -24,9 +24,9 @@ sophie < scopia [[𓋴]] SC
 𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 [[sophie]] "intelligence"  
 𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 саве́т savjét soviet "advice, counsel; resolution"  
 
-𓊗 šiābum 𓊃 𓊪 𓊗 fate, destiny √ “to determine”  <> 𓋴 𓃀 𓇼 𓏤 spectate 
+𓊗 šiābum 𓊃 𓊪 𓊗 fate, destiny √ “to determine”  ⇔ 𓋴 𓃀 𓇼 𓏤 spectate  
 
-# spectate => speculate
+# spectate => speculate  
 
 𓋴 𓃀 𓇼 𓏤 | surveying instrument | spectroskope 𓁹 observe @ observatory  
 𓋴 𓃀 𓇼 𓏤 | scolars | סוֹפֵר sōp̄ēr 𐎒𐎔𐎗 spr /sāpiru/ [[scribe]] Schreiber סוֹפֵר sōp̄ēr philosopher sapiens  
@@ -51,10 +51,10 @@ sophie < scopia [[𓋴]] SC
 
 original reading or root may be similar to compute combine  
 
-# cipher
+# cipher  
 סָפַר safár "writing, book"  
 
-# spectate => speculate => count [[numbers]]
+# spectate => speculate => count [[numbers]]  
 
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| ܚ-ܫ-ܒ ḥ-š-b thinking => count [[numbers]]  
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < [[ha]] safár סָפַר < 𐎒𐎔𐎗 spr  
@@ -68,7 +68,7 @@ original reading or root may be similar to compute combine
 
 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος "wise" ⇔ white  
 
-# Ziffer
+# Ziffer  
 סָפַר sāp̄ar, “to count”  
 
 𓎛 𓋴 𓃀 𓐎 𓏛 ح س ب ḥ-s-b ϥⲓⲱⲡ guess, count, think, reckon, rechnen ⇔ spell Gospel?  
@@ -81,7 +81,7 @@ original reading or root may be similar to compute combine
     related to intelligence  
     related to solidification and compaction  
 
-# sharp ones
+# sharp ones  
 𓋴 𓊪 𓂧 𓏏 𓇮 Spitz ⇔ sharp spikes, sharp scholars 𓋴 𓃀 𓇼  
 𓋴 𓊪 𓂧 𓇮 | sharp | spitz, skilled, sly, spikes 𓇼  ⇔ Spieß 𓄏 𓄑  
 𓋴 𓊪 𓂧 𓅱 𓇮 | "the perceptive" | sapiens "Spitze" (elite)  
@@ -115,7 +115,7 @@ abgal  [SAGE]  𒉣𒈨𒅤;𒉣𒈨  abgal2 ;  abgal  "sage; priest" #apkallu �
 
 𒆠𒁔𒉘;𒆠𒁔𒊒 ki-bur₂re;ki-bur₂ru kibure  •kisbur הֶסבֵּר hesbér הִסְבִּיר hisbír explanation  شَرَحَ • (šaraḥa)?  
 
-# 💓 sophie
+# 💓 sophie  
 سودا sevda: passion, strong desire, ardor, enthusiasm  
 سودا sevda: ambition, eager and intense longing for power  
 https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%AF%D8%A7  
@@ -127,40 +127,40 @@ ambition ⇔ trade?
 Josephus "Antiquities of the Jews and Against Apion"  
 Eusebius see Manetho from Sebennytos [[Pharaoh]] list  
 
-𒀀𒅆𒁍  a-si-bu
-𒀀𒅆𒁍     magician, sorcerer 𓈙𓊪𓋴𓋴𓀻𓏥
-𒀀𒅆𒁍     (a (mythical?) bovid), battering ram, exorcist, incantation priest, magician, sorcerer
+𒀀𒅆𒁍  a-si-bu  
+𒀀𒅆𒁍     magician, sorcerer 𓈙𓊪𓋴𓋴𓀻𓏥  
+𒀀𒅆𒁍     (a (mythical?) bovid), battering ram, exorcist, incantation priest, magician, sorcerer  
 
-𒅆𒁍  ši-bu  <> 𒁍 paleo
-𒅆𒁍  elder, old (person)
-<<<<> 
-𒅆𒁍  ši-bu √spec 
-𒅆𒁍 witness
+𒅆𒁍  ši-bu  ⇔ 𒁍 paleo  
+𒅆𒁍  elder, old (person)  
+<<<⇔  
+𒅆𒁍  ši-bu √spec  
+𒅆𒁍 witness  
 
-𒅆𒁉 ši-bi 𓋴 𓃀 𓇼 𓏤  savant све́дка свиде́… شَاهِد šāhid <> সাখী śakhi Zeuge 
-𒅆𒁉 ši-bi ≈ ǧi-bi 𓋴 𓃀 𓇼 𓏤 गवाह gavāh
-𒅆𒁉 witness
+𒅆𒁉 ši-bi 𓋴 𓃀 𓇼 𓏤  savant све́дка свиде́… شَاهِد šāhid ⇔ সাখী śakhi Zeuge  
+𒅆𒁉 ši-bi ≈ ǧi-bi 𓋴 𓃀 𓇼 𓏤 गवाह gavāh  
+𒅆𒁉 witness  
 
-𒅆𒁍𒌅     ši-bu-tu <> Siechtum
-𒅆𒁍𒌅     old age
+𒅆𒁍𒌅     ši-bu-tu ⇔ Siechtum  
+𒅆𒁍𒌅     old age  
 
-𒅆𒄵𒊒     ši-bir-ru •shepherd’s
-𒅆𒄵𒊒     shepherd’s staff
+𒅆𒄵𒊒     ši-bir-ru •shepherd’s  
+𒅆𒄵𒊒     shepherd’s staff  
 
-𒉿𒅆𒁍     wa-ši-pu
-𒉿𒅆𒁍     incantation
+𒉿𒅆𒁍     wa-ši-pu  
+𒉿𒅆𒁍     incantation  
 
-𓋴 𓃀 𓎼 𓅱 | Mercury | <> Sophie @ Book Buchgelernte @ God-Spells :
-𓋴 𓃀 𓎼 𓅱 | Mercury | 𓃀 𓎼 𓅱 bughau ≈  बुध budha Buddha "wise sage"
-𓋴 𓃀 𓎼 𓅱 | Mercury | 𓃀 𓎼 𓅱 बुधग्रह budhagraha pod+g+r full reading
-𓋴 𓃀 𓎼 𓅱 | Mercury | <> NeBukadNezar 𒀭𒀝 Nabu [[PSM]]
-𓋴 𓃀 𓎼 𓅱 | Mercury | 𓋴 Saint ≈ 𒀭 ˢAN prefix ?
+𓋴 𓃀 𓎼 𓅱 | Mercury | ⇔ Sophie @ Book Buchgelernte @ God-Spells :  
+𓋴 𓃀 𓎼 𓅱 | Mercury | 𓃀 𓎼 𓅱 bughau ≈  बुध budha Buddha "wise sage"  
+𓋴 𓃀 𓎼 𓅱 | Mercury | 𓃀 𓎼 𓅱 बुधग्रह budhagraha pod+g+r full reading  
+𓋴 𓃀 𓎼 𓅱 | Mercury | ⇔ NeBukadNezar 𒀭𒀝 Nabu [[PSM]]  
+𓋴 𓃀 𓎼 𓅱 | Mercury | 𓋴 Saint ≈ 𒀭 ˢAN prefix ?  
 
-𓋴 𓆼 𓀁 | remember | sovenir <> savant sophie ≠≠≠
-𓋴 𓆼 𓀁 | remember | сактыр saktır זָכַר zakhár 𐎏𐎋𐎗 ḏkr اتذكَّر ܕܵܟ݂ܹܪ daḳer denken 
+𓋴 𓆼 𓀁 | remember | sovenir ⇔ savant sophie ≠≠≠  
+𓋴 𓆼 𓀁 | remember | сактыр saktır זָכַר zakhár 𐎏𐎋𐎗 ḏkr اتذكَّر ܕܵܟ݂ܹܪ daḳer denken  
 
 
-𓋴 𓆎 𓅓 𓁸 𓏛 | be / become grey-haired | sgraymba > شابَ shāba
-𓋴 𓆎 𓅓 𓁸 | wise | ^^ scambi > شابَ shāba ≈ sophie 𓋴 𓃀 𓇼 𓏤   gnom skom gnost 
+𓋴 𓆎 𓅓 𓁸 𓏛 | be / become grey-haired | sgraymba > شابَ shāba  
+𓋴 𓆎 𓅓 𓁸 | wise | ^^ scambi > شابَ shāba ≈ sophie 𓋴 𓃀 𓇼 𓏤   gnom skom gnost  
 
-𓇼 𓏏 𓀢 | praise | שֶׁבַח sabat 
+𓇼 𓏏 𓀢 | praise | שֶׁבַח sabat  

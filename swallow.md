@@ -4,9 +4,9 @@ four similar signs
 2. GWøR [𓅨](𓅨)[𓅩](𓅩) -faire very great vs  voll, full, viel vs gewaltig  
 
 𓋴 𓅨 𓂋 svr > swallow 𓅨 (a bird)  
-𓋴 𓅨 𓂋 SIM [[𒉆]] SÍN šen 𐎒𐎐𐎐𐎚 snnt סנונית snunit synnaut @ senegal ?
+𓋴 𓅨 𓂋 SIM [[𒉆]] SÍN šen 𐎒𐎐𐎐𐎚 snnt סנונית snunit synnaut @ senegal ?  
 
-# SWALLOW ([[eat]] , [[drink]])
+# SWALLOW ([[eat]] , [[drink]])  
 𓋴 𓅨 𓂋 | drink |  
 𓋴[[𓅨]]𓂋 √Gier √Geier गिरति girati  
 𓋴𓅨𓂋 गिरति girati [[ge]].ryti سَرَطَ saraṭa جَرَعَ jaraʿa  ⇔ [[sirup]] سرط sraṭ залгих zalgikh  
@@ -30,8 +30,8 @@ four similar signs
 𒄑𒋩𒊭𒁺𒅆 	swallow  
 
 
-𓋴 𓅨 𓂋 SIM 𒉆 in 𓅨 𓂋 𓋴  вараксим varaksim "swallow"
+𓋴 𓅨 𓂋 SIM 𒉆 in 𓅨 𓂋 𓋴  вараксим varaksim "swallow"  
 
-𓅨 𓅩 vs 𓅪 𓅫  𒉆𒌉𒌉𒇲	nam-di₄-di₄-la₂	ˢʸnamdidila	
+𓅨 𓅩 vs 𓅪 𓅫  𒉆𒌉𒌉𒇲	nam-di₄-di₄-la₂	ˢʸnamdidila  
 
-[𓄛](𓄛) terî@Kurd tail [[𓄜]] ذَيْل ḏayl ديل dīl شوال šwāl 
+[𓄛](𓄛) terî@Kurd tail [[𓄜]] ذَيْل ḏayl ديل dīl شوال šwāl  

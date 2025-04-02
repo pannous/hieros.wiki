@@ -1,4 +1,4 @@
-# House of the Stag
+# House of the Stag  
 
 𒄎 stag ≈ siᵗigi 𒅆  
 
@@ -8,13 +8,13 @@
 
 𒀀𒀀𒈝	aya-lum	stag  
 
-𒅀𒇷 ⲉⲓⲟⲩⲗ אַיָּל ayál
+𒅀𒇷 ⲉⲓⲟⲩⲗ אַיָּל ayál  
 
 𐀁-𐀨-𐀡 ˢe-ra-po cervo [[stag]]  
 
 𒀀𒀀𒈝	aya-lum	stag  
 
-𒅀𒇷 ⲉⲓⲟⲩⲗ אַיָּל ayál
+𒅀𒇷 ⲉⲓⲟⲩⲗ אַיָּל ayál  
 
 First early 'king' whose name appears first on numerous Sumerian King Lists.  
 Ruled for many millelia.  

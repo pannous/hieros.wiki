@@ -1,13 +1,13 @@
-# sweet
+# sweet  
 
 𓇜 𓏤 𓏛 | sweet, pleasant | ⇔ 𓇛  
 𓇜 𓏤 𓌽 𓏥 | dates |  
 
 𓆱 𓇛 | sweet | nec=flag/root  
 
-𐀱𐀼  su-za σύζα süß σύkyα> σύκα suggar "fig fruits"
+𐀱𐀼  su-za σύζα süß σύkyα> σύκα suggar "fig fruits"  
 
-𒈬𒌓𒄀 mu-ud-gi mudgi  मीठा میٹھا mīṭhā matam @ Malay "sweetness"   
+𒈬𒌓𒄀 mu-ud-gi mudgi  मीठा میٹھا mīṭhā matam @ Malay "sweetness"  
 
 𒍥 ZID seed, [[sweet]] flour 𓐩 𓏌 𓏥 | 𓂷 𓈓 flour  
 
@@ -20,7 +20,7 @@
 
 𓂨 𓏏 | sweet savour, fragrance | scent / light ← led  
 
-𒍠 ZAG 色 sáikᵗ ≈ [[sweet]] 甘 #dašpuᶥᵗ 
+𒍠 ZAG 色 sáikᵗ ≈ [[sweet]] 甘 #dašpuᶥᵗ  
 
 𓇛 | sweet (of flavour, odour) |  dolçament ⇔ smooth?  
 𓇛 | sweet (of flavour, odour) |  bomboană bombon ?  
@@ -32,8 +32,8 @@
 
 
 
-𒈹𒂞  šušum #šûšu ≈ süß in 
-𒈹𒂞  šušum Süssholz نَبَات اَلسُّوس nabāt as-sūs عِرْقْسوس  ʕirgsūs licorice 
+𒈹𒂞  šušum #šûšu ≈ süß in  
+𒈹𒂞  šušum Süssholz نَبَات اَلسُّوس nabāt as-sūs عِرْقْسوس  ʕirgsūs licorice  
 𒈹𒂞  šušum женско биле žensko  
 
 𓇛 𓅓 𓂝 | question | ἐρώτημα erṓtēma ερώτημα erótima téma ⇔ thema theme  tema demando  
@@ -41,10 +41,10 @@
 
 𓋴 𓃀 𓌟 𓆱 𓇛 𓇛 | Sweet flag ? |  
 
-# suggar cane
+# suggar cane  
 
-𓎡 𓈖 𓇋 𓀢    | sullenness |  <> ?
-𓎡 𓈖 𓈖 𓆱 | Sweet flag | ⇔ [[cane]] ⇔ Knesset?
+𓎡 𓈖 𓇋 𓀢    | sullenness |  ⇔ ?  
+𓎡 𓈖 𓈖 𓆱 | Sweet flag | ⇔ [[cane]] ⇔ Knesset?  
 
 𓐍 𓈖 𓌰 𓅓 𓂉 𓐎 | make sweet-smelling |  
 

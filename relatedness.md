@@ -1,5 +1,5 @@
-# Cousin Languages
-[[Cousin-language]]s constitue a new framework to capture insights of modern flow theories, regional grammatical and lexical features.
+# Cousin Languages  
+[[Cousin-language]]s constitue a new framework to capture insights of modern flow theories, regional grammatical and lexical features.  
 
 
 Different kinds of relatedness, all denoted by ' > ' in here:  

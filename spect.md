@@ -1,7 +1,7 @@
-todo << move [[speck]]
+todo << move [[speck]]  
 
-𓋴 𓃀 𓐍 𓏏 𓉨 | barrier | •√spect Sperre Schranke sorompó <> *sparrô “wooden beam, log”
-𓋴 𓃀 𓐍 𓏏 𓉨 | barrier | •sapokrut csapórúd 
+𓋴 𓃀 𓐍 𓏏 𓉨 | barrier | •√spect Sperre Schranke sorompó ⇔ *sparrô “wooden beam, log”  
+𓋴 𓃀 𓐍 𓏏 𓉨 | barrier | •sapokrut csapórúd  
 
 [𓆌](𓆌) Sobek  
 

@@ -12,18 +12,18 @@ END! used at the end of a list to indicate the last item
 ![](https://user-images.githubusercontent.com/516118/114433073-adb13f80-9bc1-11eb-9a64-9681a2fadf03.png)  
 𒌑 U ú vs [[aug]] [[𒅇]] u. & आणि āṇi and  
 
-[[𓂢]] [[𒌑]] Ú #ammatum "Elle" #KÙŠ
+[[𓂢]] [[𒌑]] Ú #ammatum "Elle" #KÙŠ  
 
-𒌑 further furthermore:
+𒌑 further furthermore:  
 
-𒈠 maˢ moreover "and"
+𒈠 maˢ moreover "and"  
 
-# auch 𐌰𐌿𐌺
+# auch 𐌰𐌿𐌺  
 𒀝 AK 𒀀𒀝;𐎹𒀝;𒄿𒀝;𒀀𒀀𒀝  ayak; a-ak; ya-ak 𐌰𐌿𐌺 auk auch ye'ek	 "and" @ Elamite  
 𒅇 •ak •auch 𐌰𐌿𐌺 •Eck  
 𒅆 IGI  
 𒌋 •ECK [[𒌋]] ≈ [[𐎓]]	ʿ  	ʕ 	𐤏 	ܥ 	ע 	ع  
-च ca: que and
+च ca: que and  
 
 Ⰻ   I   I   И   /i/, /j/    I/ižei  I/izhey     and     Possibly shape of a fish[35]  
 
@@ -39,22 +39,22 @@ It's possible that the familar d/t in and/et comes from a -[[de]] -[[te]] [[tion
 
 𒌋 •ECK : 𒀀𒀝;𐎹𒀝;𒄿𒀝;𒀀𒀀𒀝  ayak; a-ak; ya-ak	 𐌰𐌿𐌺 auk auch ye'ek	 "and"  
 
-𐤅 w/v<>y
+𐤅 w/v⇔y  
 
-yeta 也	yě や YA 她 ta 地 de/dì
+yeta 也	yě や YA 她 ta 地 de/dì  
 
 
 Words for 'and' are often semantically and (in lists) **phonetically close** to words for '[with](with)', match, all, also, as well as, equal, yet, end, finish, close, connection, next, together, twin, simmilar.  
 
 A E I O U J Y [و](و) אי وە  
-C auch och og hag [con](CON) жана cana ac also च ca  k,q
+C auch och og hag [con](CON) жана cana ac also च ca  k,q  
 D add އަދި adi + áádóó და da dan denn ⇨ et'too [2](2)  
 E e et 𒀀𒁲 vadi **with** add and 𓎛𓈖𓂝  
 H hen/het/hag/her -𐌿𐌷 -uh 和 hé/hām [𓁷](𓁷) ḥr [𓎛](𓎛)[𓈖](𓈖)[𓂝](𓂝) ḥnꜥ ⇔ और  
 G ⇨ C  
 I ir y իսկ isk ja yet 就 jiù 𐌾𐌰𐌷 jah және jäne  
-J ⇨ I,Y ja
-K ⇨ C ⲕⲉ ⲕⲁⲓ ⲕⲉⲧⲓⲍⲉ ⲕⲁⲓⲧⲟⲓ ⲕⲁⲓⲥⲓ ⲕⲱⲥ que ga gar 
+J ⇨ I,Y ja  
+K ⇨ C ⲕⲉ ⲕⲁⲓ ⲕⲉⲧⲓⲍⲉ ⲕⲁⲓⲧⲟⲓ ⲕⲁⲓⲥⲓ ⲕⲱⲥ que ga gar  
 N но نو no < noch < (h)und-doch/auch [ante](ante) and [an](an) នឹង nɨng  
 O [و](و) or اور (aur) ⲟⲩⲟϩ  
 P /  
@@ -69,12 +69,12 @@ Y y や ya 与 yǔ
 Z zu⇨C  
 
 
-# [[com]] companion
+# [[com]] companion  
 𓌢 𓈖 𓏮  
 𜏥 𜎂 zana žaná жана́ зан [[gyne]] ⇔ жаңа "new" жана "and"  
 𓊃 𓏏 𓁐 zant ξανθός xanthos: blond 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥  
 
-𒆠𒈠𒊓𒀀𒋢𒑑 ki-ma sa-aˡsu va like him ALSO
+𒆠𒈠𒊓𒀀𒋢𒑑 ki-ma sa-aˡsu va like him ALSO  
 
 ⲕⲉ ↔ ⲕⲁⲓ         and  
 ⲕⲉⲧⲓ ↔ ⲕⲁⲓⲧⲟⲓ    and indeed  

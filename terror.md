@@ -2,7 +2,7 @@
 𓎛 𓁷 𓂋 𓏏 𓐡 𓀜 𓏪 | terror, dread, respect |  
 𓎛 𓁷 𓂋 𓐡 | terror, dread | > [[horror]]  
 
-𐎫𐎼𐎿𐎫𐎡𐎹 t-r-s-t-i-y /tạrsatiy/ terse dread
+𐎫𐎼𐎿𐎫𐎡𐎹 t-r-s-t-i-y /tạrsatiy/ terse dread  
 
 𓁷 𓂋 𓇋 𓇋 𓏏 𓐡 | terror, dread, respect | Dhrhr 𓎛 𓁷 𓂋 𓏏 𓀜 𓏪 horrors++  
 𓁷 𓂋 𓇋 𓇋 𓏏 𓐡 𓂡 𓏥 | terror, dread, respect | սարսափ sarsapʿ  
@@ -12,19 +12,19 @@
 𓐡 𓇋 𓇋 𓏏 𓏥 | terror, dread, respect |  
 𓐡 𓏏 𓏥 | terror, dread, respect |  
 
-𒅖 saḫar sehorror [[terror]] [[horror]]
-𒅖 saḫar the hor-frost
-𒅖 saḫar soil, earth, dust, dirt •sahara clay
+𒅖 saḫar sehorror [[terror]] [[horror]]  
+𒅖 saḫar the hor-frost  
+𒅖 saḫar soil, earth, dust, dirt •sahara clay  
 
 
-𒋾 TIʳ 𓌕 til₃ tîr 𒉼 تیر tir তীর tīr bow & ᵗarrow 
+𒋾 TIʳ 𓌕 til₃ tîr 𒉼 تیر tir তীর tīr bow & ᵗarrow  
 
-𓈖 𓂋 𓅱 𓅐 𓀝 •ᵈnamrirw <> tmerr 𓏱 mort
+𓈖 𓂋 𓅱 𓅐 𓀝 •ᵈnamrirw ⇔ tmerr 𓏱 mort  
 
-# [[article]]
-𒉆 nam ≈ 𓈖  in  𒉆𒊑𒊑 nam.ri.ri 𓈖 𓂋 𓅱 𓅐 𓀝 :
-𒉆 •der •ter in  𒉆𒊑𒊑 terror ذُعْر ḏuʿr tmerr τρόμος trómos δεῖμα deîma אֵימָה eimá 𓅱 𓅐 𓀝
-𒉆 •ha ה in 			𒉆𒊑𒊑 horror هَوْل hawl ὀρρωδία orrhōdía
+# [[article]]  
+𒉆 nam ≈ 𓈖  in  𒉆𒊑𒊑 nam.ri.ri 𓈖 𓂋 𓅱 𓅐 𓀝 :  
+𒉆 •der •ter in  𒉆𒊑𒊑 terror ذُعْر ḏuʿr tmerr τρόμος trómos δεῖμα deîma אֵימָה eimá 𓅱 𓅐 𓀝  
+𒉆 •ha ה in 			𒉆𒊑𒊑 horror هَوْل hawl ὀρρωδία orrhōdía  
 
 
 𓄬 𓏏 𓏥 | slaughtering, terror |  

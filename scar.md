@@ -1,9 +1,9 @@
-# scar
+# scar  
 
 Excessive PIE root *(s)ker “to cut” carve scar scrap scrape  
 Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus “ curve ”.  
 
-𒍀 gur₅ •kerᵇ 𒋻 kud "cut"
+𒍀 gur₅ •kerᵇ 𒋻 kud "cut"  
 
 𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker- ‘cut’  
 
@@ -47,4 +47,4 @@ scrape > [[carve]] Kerbe PIE √gerbʰ- ⇔ [[craft]] engrave
 
 ⇔ [[curve]]  
 
-𒄑𒃡	ĝeš ur₃	ĝeš ur	to harrow	ʰur₃ harrow		#šakāku #maškakātu 
+𒄑𒃡	ĝeš ur₃	ĝeš ur	to harrow	ʰur₃ harrow		#šakāku #maškakātu  

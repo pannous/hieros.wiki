@@ -1,51 +1,51 @@
-# drive treiben ⇔ [[dreh]] ⇔
+# drive treiben ⇔ [[dreh]] ⇔  
 
 𓂧 𓂋 𓀜 | drive away | drive ++ ⇔ 𐎄𐎍 𐎍 dll •drr (oppress) ⇔ [[terror]]  
 𓄿 𓂋 𓌗 | drive away, oppress | < قَهَرَ qahara √courir < ჩაგვრა čagvra  
 𓇋 𓂋 𓌗 | drive away (from) |  
 𓂧 𓂋 𓀜 | destroy | ⋍ ⇔ [[Troy]]  
 
-𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | drome δρόμος drómos <+++
-𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | treiben 𐌳𐍂𐌴𐌹𐌱𐌰𐌽 𓂾 Bein
-𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | tocar (pt), tanger 
-𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | terel(mak) sürmek @ 
-𓏏 𓉐 𓃒 𓏥 | stalled cattle | [[Taur]] Tier 𓄛 ⋍ Tor ≠ Torben Thorbjørn
+𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | drome δρόμος drómos <+++  
+𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | treiben 𐌳𐍂𐌴𐌹𐌱𐌰𐌽 𓂾 Bein  
+𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | tocar (pt), tanger  
+𓏏 𓉔 𓅓 𓂾 𓂻 | drive (cattle) | terel(mak) sürmek @  
+𓏏 𓉐 𓃒 𓏥 | stalled cattle | [[Taur]] Tier 𓄛 ⋍ Tor ≠ Torben Thorbjørn  
 
-𒀜𒊒𒌓 	ad-ruᵛud drove @ road drive-back
-𒀜𒊒𒊻 ad-ruᵛus drove
+𒀜𒊒𒌓 	ad-ruᵛud drove @ road drive-back  
+𒀜𒊒𒊻 ad-ruᵛus drove  
 
-# drive (motivate)
+# drive (motivate)  
 tarmo @Fin/Karelian Ugric *tärmä  þarmr Swedish tarm ⇔ thermo 𓏏 𓍔 𓄿 𓊮  
 draivi  
 tahto  
-𒋼𒇷𒉡𒅁	te-li-nu-ip	ἐλαύνω ᶱelaúnō "ride" PIE √ᶱh₁elh₂- “to drive” (to)lunad @ Austronesian  to run? 타다 tada 
+𒋼𒇷𒉡𒅁	te-li-nu-ip	ἐλαύνω ᶱelaúnō "ride" PIE √ᶱh₁elh₂- “to drive” (to)lunad @ Austronesian  to run? 타다 tada  
 
-# drive (push)
+# drive (push)  
 دَفَعَ dafaʿa =>  𓂧 𓃀 𓅡 𓄿 𓏲 | payment | دَفْع dafʿ  ⇔ eintreiben  
 
-# drive ⋍ travel through-fare
+# drive ⋍ travel through-fare  
 𓂧 𓃀 𓈖 𓂂 𓂻 | go round (a place), travel round (a region) | 𐌳𐍂𐌴𐌹𐌱𐌰𐌽 “go” treiben > travel, drive +++  
 
-# drive (herd animals)
+# drive (herd animals)  
 Trieb, Treiben  
 terelés@Hungarian  
 Treiben < 𓃒 [[Taur]][[ben]]  
 
-# drive ⇔ drift
+# drive ⇔ drift  
 
-# drive ⇔ chase
+# drive ⇔ chase  
 𓐍 𓋴 𓆑 𓍙 𓀜 | drive away |  
 𓐍 𓋴 𓆑 𓍙 𓀜 | chastise |  
 𓐍 𓊃 𓂋 𓎝 𓀜 | dispel, drive away ( evil etc ), clear (a road), remove (dirt) |  
 𓐍 𓊃 𓂸 𓏏 𓃒 | cow | gras? [[cattle]] / Kaspien [[Taur]] 𓏏 𓃒  
 
-# drive ⇔ control (tribes!)
+# drive ⇔ control (tribes!)  
 𓂧 𓄿 𓇋 𓂋 𓌗 𓀜 | control (a tribe)|  
 
 chase ⇔ cattle  
 Treiben < 𓃒 [[Taur]][[ben]]  
 
-# [[hold]] < kel “drive” < care < [[carpe]]
+# [[hold]] < kel “drive” < care < [[carpe]]  
 
 𒆰𒇻 	kul-lu  
 𒆰𒇻 	to hold < herd < PIE √kel- drive कलयति kalayati κέλλω kéllō Tocharian B käl- ⇔ cattle  
@@ -67,9 +67,9 @@ Treiben < 𓃒 [[Taur]][[ben]]
 𓋴 𓐟 𓄿 𓐍 𓆱 | forcibly drive (into) | ⋍ spakr ? σπάω (spáō, “to draw out, pull out”)  
 𓋴 𓐟 𓄿 𓋴 | drive back, repel, force (ship over), apply (oil) | ⇔ spasm σπασμός ^^  
 
-𒋾𒁍𒌓 ti-bu-ut •triboot Trabanten "troops" ! => "swarm"
-	
+𒋾𒁍𒌓 ti-bu-ut •triboot Trabanten "troops" ! => "swarm"  
+
 𒁶 𒋾𒁍𒌓  𒉅𒄭𒀀  
 GIM ti-bu-ut BURU₅.ḪI.A  
-kīma treibut praying (mantis)
-like a swarm of locust
+kīma treibut praying (mantis)  
+like a swarm of locust  

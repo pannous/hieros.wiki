@@ -1,4 +1,4 @@
-𓈉
+𓈉  
 
 There are four words for 'land':  
 2. [𓈇](𓈇)  taui : two lands / towns  
@@ -9,14 +9,14 @@ There are four words for 'land':
 
 𔓤 #terra land 𓇾  
 
-𓐍 𓃭 𓈇 𓏥 | low-lying land | 
+𓐍 𓃭 𓈇 𓏥 | low-lying land |  
 
-𓐍 𓅜 𓏏 𓈅 | arable land | 
+𓐍 𓅜 𓏏 𓈅 | arable land |  
 
-𜐾𜏳𜎅 ḫurt "land" [[Elamite]] / Iranian ?
+𜐾𜏳𜎅 ḫurt "land" [[Elamite]] / Iranian ?  
 
 related: 𓇿 𓈄 𓈅 𓊔 𓊕  
 
-𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | l'ande-baut
-𓂧 𓈖 𓃀 𓅱 𓈅 𓏥 | territories | 
-𓂧 𓈖 𓇋 𓇋 𓏏 𓍼 𓏤 | land-register | 
+𓈖 𓂧 𓃀 𓅱 𓏏 𓈇 𓏥 𓏤 | area, extent | l'ande-baut  
+𓂧 𓈖 𓃀 𓅱 𓈅 𓏥 | territories |  
+𓂧 𓈖 𓇋 𓇋 𓏏 𓍼 𓏤 | land-register |  

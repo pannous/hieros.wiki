@@ -1,16 +1,16 @@
-# pro > par (equal [[pair]]) < 𐎁𐎋𐎗 bkr בכור bkhor ?
+# pro > par (equal [[pair]]) < 𐎁𐎋𐎗 bkr בכור bkhor ?  
 
-𓃾 𓄀 par
-𓁶 𓊪  paɣi [[head]] @ Hurrian
+𓃾 𓄀 par  
+𓁶 𓊪  paɣi [[head]] @ Hurrian  
 
 Excessive prefix in myriad similar forms and meanings:  
-[[proto]] protho first fore for pre per für para 
+[[proto]] protho first fore for pre per für para  
 
-𒁇	bar 𒊳 bir₉ 𒅕 ᵇIR (compound verb verbal elements)  [[𒁁]] bad badr /bař/ [[𒁀]] BA break part 
+𒁇	bar 𒊳 bir₉ 𒅕 ᵇIR (compound verb verbal elements)  [[𒁁]] bad badr /bař/ [[𒁀]] BA break part  
 
 [[𒉺]] •pro > per > PA  
 
-𐰋𐰃𐰼 bir bīr “one” بِرِنْجْ birinč “first” <> prince
+𐰋𐰃𐰼 bir bīr “one” بِرِنْجْ birinč “first” ⇔ prince  
 
 𒋗𒌓 su-par "over the top" [[super]]  
 
@@ -22,20 +22,20 @@ Excessive prefix in myriad similar forms and meanings:
 
 [[𒉿]] PIᴿ in 𒉿𒊕𒋾 piʳsak-ti pro-sagt vorhersage "oracle"  
 
-[[α]] 𜦾 𜧟 ≈ opposing 𓃾 𓃒 in bull fight image
+[[α]] 𜦾 𜧟 ≈ opposing 𓃾 𓃒 in bull fight image  
 
-α ≈ 𒁍 ≈ 𒀫 aˡbūru 𒀠𒁍 al-puʳ first proto character ᚠ Fehu ≈ Vieh
+α ≈ 𒁍 ≈ 𒀫 aˡbūru 𒀠𒁍 al-puʳ first proto character ᚠ Fehu ≈ Vieh  
 
-𒁈 BÁRA [[pro]] first in 𒌚 𒁈 First Month new 𒌓 BIR₂ "Nisan"
+𒁈 BÁRA [[pro]] first in 𒌚 𒁈 First Month new 𒌓 BIR₂ "Nisan"  
 
-𒂍 por™ ≈ 𒂊 •bar 
+𒂍 por™ ≈ 𒂊 •bar  
 
-𓄂 𓏏 𓏤 proto [[pard]] "beginning"
-𓄂 𓏏 𓏤 prow (of ship), forepart (of animal), forehead
+𓄂 𓏏 𓏤 proto [[pard]] "beginning"  
+𓄂 𓏏 𓏤 prow (of ship), forepart (of animal), forehead  
 
-𓁷 per in 𓋴 𓎛 𓁷 𓂋 𓈐 | separate, to distance | Sinuhe B272 p.142
+𓁷 per in 𓋴 𓎛 𓁷 𓂋 𓈐 | separate, to distance | Sinuhe B272 p.142  
 
-𓌐
+𓌐  
 
 ρρρ pϱσ pros ⋍ plus + [[ρ]]  
 
@@ -64,7 +64,7 @@ Excessive prefix in myriad similar forms and meanings:
 PU  𒊒 𓂋 pà  
 RUᵇ 𒊒 𓂋 RUⁿ rund [[𓅱]] RU[[™]] rotaᵐ  
 
-# PRO as verb !
+# PRO as verb !  
 
 amīcōs parāre ― befriend ⇔  pariō “to produce” and properus “ready”  
 PIE √per- “produce, procure, bring forward, bring forth” prepare provide furnish comparo apparō purpose  
@@ -112,7 +112,7 @@ PIE √per- “produce, procure, bring forward, bring forth” prepare provide f
 
 𓂝 𓊪 𓂋 𓐢 𓏜 | provide, equip (with), man (a vessel), aquire, incur (injury) | apropriate? offer aphuire aquire  
 
-# in [[Front]] < im Vor…
+# in [[Front]] < im Vor…  
 𓅓 𓄂 𓏤 mahir 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  ⇔ [[mayor]]  
 
 𒁍𒊑 bu-ri φορβή phorbḗ фура́ж furáž forage 𒁍𒊑 buᵗri fodder 𐍆𐍉𐌳𐍂 fōdrą food pābulum ⇔ Fahr Fuhre?  
@@ -138,15 +138,15 @@ PIE √per- “produce, procure, bring forward, bring forth” prepare provide f
 
 𒀀𒊏𒍪;𒁺𒍪;𒊏𒍪	a-ra-zu;ra₂zu;ra-zu	supplication	ᵖarazu	про́сьба prósʹba  
 
-𒉽𒋀;𒉽𒂊𒋀	pa₄-šeš;pa5-šeš	pašeš	foremost	prosis first 		#ᶠašarēdu ᶠersteres
+𒉽𒋀;𒉽𒂊𒋀	pa₄-šeš;pa5-šeš	pašeš	foremost	prosis first 		#ᶠašarēdu ᶠersteres  
 
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn पुरुष puruṣa > vyriškas vyrų > vir
-
-
-𒉺𒃼𒊭 pa-gàr-ša <> paragon
-𒉺𒃼𒊭 protect (herself)
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn पुरुष puruṣa > vyriškas vyrų > vir  
 
 
-𓊃 𓊪 𓂋 𓄭 𓂻 | arrive | *supervenire > pervenio 
+𒉺𒃼𒊭 pa-gàr-ša ⇔ paragon  
+𒉺𒃼𒊭 protect (herself)  
+
+
+𓊃 𓊪 𓂋 𓄭 𓂻 | arrive | *supervenire > pervenio  
 𓊃 𓊪 𓂋 𓄭 𓂻 | arrive |saabuma < dospeti prispeti ≠ ժամանել žamanel  
-𓊪 𓂋 𓄭 𓂻 | arrive, reach, come | bereiken पहुँचना pahũcnā pervenio pro-
+𓊪 𓂋 𓄭 𓂻 | arrive, reach, come | bereiken पहुँचना pahũcnā pervenio pro-  

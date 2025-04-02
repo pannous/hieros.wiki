@@ -10,7 +10,7 @@ D 	[[𓏏]]  Delle/Tell
 t       𓏏 Tell/Delle/citadel [[𓊘]]  
 ta  [[𓏝]] [[𓇿]] 𓋱 ⇔ ter 𓇾 [[3]]  
 two [𓈇](𓈇) tawi [𓏮](𓏮) [[2]]  
-ten [[𓎆]]
+ten [[𓎆]]  
 tz      𓏏 tits 𓏏𓏏[[𓂑]][[𓂒]] ••  
 th⇨s 	𓏏  
 tc⇨k   [[𓎡]] 𓎟  
@@ -44,7 +44,7 @@ tits 𓏏𓏏[[𓂑]][[𓂒]]  𒋼𒂊𒋫𒀭 te-e-ta-an teats [[2]] Zitzen �
 T | S|Translation  
 -|-|-  
 TA	|	[[𒋫]]|[[taur]] [[thy]]  
-TAB	|	[[𒋰]]|double  𒋰   𒁾
+TAB	|	[[𒋰]]|double  𒋰   𒁾  
 TAG	|	[[𒋳]]| touch,attack  
 TIBIR	|	[[𒋳]]  
 TAḪ	|	[[𒈭]]  
@@ -55,7 +55,7 @@ TAR	|	[[𒋻]]|[[Terminal]]
 TAR2	|	[[𒁯]]  
 TE	|	[[𒋼]] |[[tag]]  
 TE8	|	[[𒀉]]  
-TEM	|	[[𒁴]] DIM
+TEM	|	[[𒁴]] DIM  
 TER	|	[[𒌁]]|tree(s)  
 TIR	|	[[𒌁]]  
 TI	|	[[𒋾]]|[[𓋹]]Tink  
@@ -63,7 +63,7 @@ TI2	|	[[𒎗]]
 TIDNIM	|	[[𒊎]]  
 TIGI2	|	[[𒈜𒁆]]  
 TIL	|	[[𒌀]]  
-TIM	|	[[𒁴]] DIM
+TIM	|	[[𒁴]] DIM  
 TIRU	|	[[𒃲𒋼]]  
 TU	|	[[𒌅]]|Thou  
 TU5	|	[[𒋗𒉀]]  

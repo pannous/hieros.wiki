@@ -1,28 +1,28 @@
-[[𓏛]] 𓏥 -ment ments mens <> 𒎌 mes 
-[[𓏛]] 𓏥 in 𓌥 𓃀 𓅱 𓏛 𓏥  ḏbꜣwᵐ replacement (𓃀 𓅱 | place )  𒈭𒄷𒌝 dahᵇhu-um   tahhum
+[[𓏛]] 𓏥 -ment ments mens ⇔ 𒎌 mes  
+[[𓏛]] 𓏥 in 𓌥 𓃀 𓅱 𓏛 𓏥  ḏbꜣwᵐ replacement (𓃀 𓅱 | place )  𒈭𒄷𒌝 dahᵇhu-um   tahhum  
 [[𓏠]] garment [[𓋳]]  
 [[𓁷]] Mensch ⇔ منشان menšēn “because” ⇔ ment  
 [[𓄣]]𓏤 mind ⇔ heart  
-[[𓂞]] 𐀆𐀈𐀕𐀙 δεδομένα [[manu]] <> manner 
+[[𓂞]] 𐀆𐀈𐀕𐀙 δεδομένα [[manu]] ⇔ manner  
 [[𓅡]] | stork, soul | 𒀀𒊩𒄷 amun{bird}  amiamoko ( 𒄷 KU ʔak )  
-[[𒎌]] -ment in 𒉌𒎌 ointment
-[[𒉆]] nam -[[ment]] [[reverse]]
+[[𒎌]] -ment in 𒉌𒎌 ointment  
+[[𒉆]] nam -[[ment]] [[reverse]]  
 
 
 𓄣 𓏤 -ment adjective suffix  
 𓄣𓏤 -ment -𐌼𐌿𐌽𐌹 ⇔ •[umni](https://en.wiktionary.org/wiki/-%F0%90%8C%BC%F0%90%8C%BF%F0%90%8C%BD%F0%90%8C%B9#Gothic) -𐌿𐌱𐌽𐌹 -ubni lieben ♡ 𓄣 -ung  
 𒀀[[𒋾]]  
 
-𓄣 𓏤 lib-a-mat 𒈜𒀀𒆳 "will"
+𓄣 𓏤 lib-a-mat 𒈜𒀀𒆳 "will"  
 
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who”  
 𓅓 𓂟 , 𓅓 𓂝 ምን  min ምንት mənt “what”  
 
-ment > mes > 𒌆	umuš (fore)thought, plan(ning); understanding; instruction; consideration, sagacity #ţēmu 
+ment > mes > 𒌆	umuš (fore)thought, plan(ning); understanding; instruction; consideration, sagacity #ţēmu  
 
-𐀐𐀐𐀕𐀙	ke-ke-me-na	κεκειμένα	conco'manner koko'ment co'common "common"
+𐀐𐀐𐀕𐀙	ke-ke-me-na	κεκειμένα	conco'manner koko'ment co'common "common"  
 
-# memo memno mnemonic ment
+# memo memno mnemonic ment  
 𓂟 𓈖 𓅘 𓎛 𓇱 = 𓏠 𓈖 𓎛 𓈒 𓏥 | wax | मोम momⁿ موم мом մոմ 蜜蜡  
 
 
@@ -33,7 +33,7 @@ ment > mes > 𒌆	umuš (fore)thought, plan(ning); understanding; instruction; c
 
 𓅓 𓊃 𓏏 𓄹 𓈓 | [[liver]] | ⵜⴰⵙⴰ (ma)tasa(mu)   seat of the emotions  
 
-𒈨𒄿𒉡 mì-i-nu mīnu manner comment "how?" <> [[manu]] 
+𒈨𒄿𒉡 mì-i-nu mīnu manner comment "how?" ⇔ [[manu]]  
 
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan mendoj @ Albanian  
 𓄣𓏤  | suppose | 𐌼𐌿𐌽𐌰𐌽 munan > smaoinich [[causative]]  
@@ -53,7 +53,7 @@ ment > mes > 𒌆	umuš (fore)thought, plan(ning); understanding; instruction; c
 𓄣𓏤 mind > Mut mood  
 
 
-# [[manner]]
+# [[manner]]  
 Latin suffix -menta in collective nouns like armenta “herd, flock”. Latin -menta is from Proto-Indo-European *-mn̥teh₂ (*-mn̥ + *-teh₂).[1]  
 
 instrument, medium, or result of; e.g. monumentum  
@@ -67,7 +67,7 @@ instrument, medium, or result of; e.g. monumentum
 *-mō (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
 
 
-### 𓄣𓏤 heart.ek > -artig (adjective suffix)
+### 𓄣𓏤 heart.ek > -artig (adjective suffix)  
 𓃾𓄣𓏤 bosartig vs vache[[ment]]  
 
 𓏠 𓏌 𓏌 𓏌 monument  
@@ -112,8 +112,8 @@ ma (being) => mätön -ma-ton dont-be!  (kärsiä.mätön) un¬gedultig
 
 ⲙⲉⲧⲣⲉϥⲁⲙⲟⲛⲓ ⲛⲧⲉⲛ- 	 f. endurance   met'reqva.ment  
 
-𒆬 𒅅 kudus קדוש ka'dosh <> ቅዱስ ḳədus keramat "holy"
+𒆬 𒅅 kudus קדוש ka'dosh ⇔ ቅዱስ ḳədus keramat "holy"  
 
 
-𒈬𒁲 mu-di mudi √mot √ment
-𒈬𒁲 know
+𒈬𒁲 mu-di mudi √mot √ment  
+𒈬𒁲 know  

@@ -1,4 +1,4 @@
-𒊺 ∑ 𐤔 𐤑 ש
+𒊺 ∑ 𐤔 𐤑 ש  
 [[𓆄]] ß s sh ʃ ꭍ ᶴ (ESH alt+b)  
 [[𓆷]] 𐤑 𐤔 	ש #sA [𓇐](𓇐) #sm swamp [𓇏](𓇏) #sxt scot  
 [[𓈙]] SCH SH TS SP ⇔  
@@ -10,7 +10,7 @@
 [[𓈉]] Shan 山 川 州 彡 三 san cenith 岑  
 [[𓍱]][[𓍶]][[𓍲]] Schnur ≠ [[𓍵]] maschen ma.ocean 𓋳 𑀫 ma  
 [[𒊺]] ŠE [[𒊬]] ŠAR  
-[[𒃻]] šá
+[[𒃻]] šá  
 [[𒋁]] ŠEŠ2  
 [[𒋗]] ŠU su (she,his) 手 shǒu hand  
 [[𒋙]] ŠU2 𓋴 su zu ihm 𓆑 𒋝 ≈ 𒋙𒋙 SIG  

@@ -2,7 +2,7 @@ see [con](CON) [and](and) [add](add) creation genesis root and [PIE](PIE) for ge
 
 Gene > Sein 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺 gin "Sein"  
 
-𒌉 ≈ ZA²TUR in 𒌉𒁹 Saturn #GENNA Gene vs Gyne 
+𒌉 ≈ ZA²TUR in 𒌉𒁹 Saturn #GENNA Gene vs Gyne  
 
 𒍢 ZE zoon ≈ [[gene]]  
 
@@ -21,7 +21,7 @@ Gene > Sein 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺 gin "Sein"
 𒀾𒆲   as2-kun  accomplish  
 𒀊𒆪𒉡 is-ku-nu accomplish  
 
-𒌉𒁹 genna young small child jeunne [[Saturn]] 
+𒌉𒁹 genna young small child jeunne [[Saturn]]  
 
 
 51	干	3	gan	gān	guard:shield,dry,ganges(bank),root,stem,main  

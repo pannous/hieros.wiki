@@ -60,7 +60,7 @@ Many interpretations of the word existed. The Arabic lexicographer Fairuzabadi (
 
 Other interpretations took the word to be an active form of the root m-s-ḥ, meaning 'wiping', 'touching', etc. This interpretation was often connected to the idea of Jesus as healing the sick by 'touching' them, or because he purified believers by 'wiping' away their sins.[13] This latter interpretation, which among others was given by the Ismaili jurist al-Qāḍī al-Nu‘mān (died 974),[14] was often criticized because it violates the principle found throughout the Quran that every believer is responsible for their own virtues and sins, and that only God can forgive sin.[15]  
 
-# Moses Messiah Marschierer [[march]]iah
+# Moses Messiah Marschierer [[march]]iah  
 
 Finally, some interpreters of the Quran took the word masīḥ to be derived not from the root m-s-ḥ, but rather from the root s-y-ḥ, meaning 'to travel', believing Jesus to have received this title because of his itinerant lifestyle.  
 
@@ -81,13 +81,13 @@ Achmoses
 EN.MEŠ-ia  
 my lords  
 
-# Muskat? مَسْقَط masqaṭ Muscat capital of Oman "place of birth" 𓄟
+# Muskat? مَسْقَط masqaṭ Muscat capital of Oman "place of birth" 𓄟  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” κουνούπι kounoúpi +++ GRE  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | cunupi … 𓅓Mo𓋴S𓀙𓅯Qi𓏛𓏥Tor ⇔ Con-MuskeTier?  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | ⇔ акәыбры aḳ°əbrə  
 
-# anointed Christ v0.1?
+# anointed Christ v0.1?  
 𐎎𐎌𐎈 mšḥ annoint сма́зать smázatʹ 𒋁 šeš₂  šeš to anoint  schmieren 𐍃𐌰𐌻𐌱𐍉𐌽  salben   #pašāšu   anoint  
 
 [In the Westcar Papyrus] … Medjedu … the chief lector folds aside the water to allow the retrieval of the amulet, then folds the water back. … knows the number of secret rooms in the shrine of Thoth.  
@@ -99,11 +99,11 @@ my lords
 𒈬𒊺𒉌𒅅𒁴 wet-nurse 𓐍 𓈖 𓌰 𓅓 𓏏 𓁕  кърма́чка kǎrmáčka ծծմայր  
 
 
-# Maat @ Mose @ mizraim
-𒈪𒊭𒊑𒅎 mi-ša-ri-im mīšarim "proper"
+# Maat @ Mose @ mizraim  
+𒈪𒊭𒊑𒅎 mi-ša-ri-im mīšarim "proper"  
 
-𒁕𒀀𒀀𒉏  𒊏𒁉𒅎 𒊭 𒊭𒈨𒂊 𒅇 𒅕𒍣𒁴 𒈪𒊭𒊑
-da-a-a-nim ra-bi-im ša šamê u3 irṣitim mi-ša-ri 
-the almighty judge in heaven and earth, 
+𒁕𒀀𒀀𒉏  𒊏𒁉𒅎 𒊭 𒊭𒈨𒂊 𒅇 𒅕𒍣𒁴 𒈪𒊭𒊑  
+da-a-a-nim ra-bi-im ša šamê u3 irṣitim mi-ša-ri  
+the almighty judge in heaven and earth,  
 
-𓅓 𓂠 𓅱 𓈖 𓆑 𓀀 𓏥 | garrison, (palace) guard, protector (of poor) | Mäzen Gaius Maecenas Etruscan
+𓅓 𓂠 𓅱 𓈖 𓆑 𓀀 𓏥 | garrison, (palace) guard, protector (of poor) | Mäzen Gaius Maecenas Etruscan  

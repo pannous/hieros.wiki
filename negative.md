@@ -4,5 +4,5 @@
 [[𓂜]]  נגד nagád oppose next nächst  
 [[𓅓]] amongst នឹង nɨng  
 
-𒈨𒄖𒁴 me-gu-tim
-𒈨𒄖𒁴 negligence
+𒈨𒄖𒁴 me-gu-tim  
+𒈨𒄖𒁴 negligence  

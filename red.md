@@ -3,21 +3,21 @@ Red [colors](colors)
 𓂋 red = mouth @ Russian  
 𓂋 ratio 𒊑𒋗 	rešu [[head]]  
 
-𒀤 	#ruššû "red"
+𒀤 	#ruššû "red"  
 𒊑𒋗𒌅 	ri-šu-tu «rosette»	reddening, redness  
 
-𒍽 𒄊	ʳhuš ʳhuš₂ •Ross 𒀤 	#ruššû "red"
-𒍽 𒄊	ʳhuš ʳhuš₂ rose •rouge ≈ rage  "reddish	furious, angry; (to be) reddish, ruddy"
+𒍽 𒄊	ʳhuš ʳhuš₂ •Ross 𒀤 	#ruššû "red"  
+𒍽 𒄊	ʳhuš ʳhuš₂ rose •rouge ≈ rage  "reddish	furious, angry; (to be) reddish, ruddy"  
 
 
 𒆬𒄀  𒍽𒀀  
-KÙ.GI  ḪUŠ.A    rosen-gold
-𓐍 𓋴 𓋞 ḪROSA  ( 𒍽 Ross/horse)
+KÙ.GI  ḪUŠ.A    rosen-gold  
+𓐍 𓋴 𓋞 ḪROSA  ( 𒍽 Ross/horse)  
 
 𓂧 𓈙 𓂋 𓅟 | red | «rosette» reverse  
 𓂧 𓈙 𓂋 𓏏 𓈉  | das Rot : desert [[rebus]] [dash](stone)red  
-𓂧 𓈙 𓂋 𓅟 | red | •cšorri cherry ( 𓂧 χειρό ) gorri @ Basque ᶜšēʔ-à @ Omotic
-𓂧 𓈙 𓂋 𓅟 | red | <> 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ˢερυθρό 🔴 [[red]] 𓅂 ≈ 𓅟 tara tyr
+𓂧 𓈙 𓂋 𓅟 | red | •cšorri cherry ( 𓂧 χειρό ) gorri @ Basque ᶜšēʔ-à @ Omotic  
+𓂧 𓈙 𓂋 𓅟 | red | ⇔ 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ˢερυθρό 🔴 [[red]] 𓅂 ≈ 𓅟 tara tyr  
 
 
 ⲙⲟⲣϣ mars ♂ [[marsh]] ⇔ tomate thomas 𓏏 𓄟 𓋴 𓏞 𓏜, 𓍘 𓅓 𓋴 𓏞, 𓍿 𓅓 𓋴 𓏞 𓂧 𓇋 𓏇 𓋳  
@@ -30,29 +30,29 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 
 𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint དམརཔོ dmrpo > ແດງ dǣng “red”  
 𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis qırmızı قرمز ghermez *kŕ̥miš “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל karmīl “red”  
-𓍿𓅓𓋴𓏞 ⋍ crimson *kŕ̥miš “worm” 𒁍	sir₂ 𒊺𒅕 še-er	šer	reddening ☑
+𓍿𓅓𓋴𓏞 ⋍ crimson *kŕ̥miš “worm” 𒁍	sir₂ 𒊺𒅕 še-er	šer	reddening ☑  
 𓍿𓅓𓋴𓏞 ⋍ crimson 𓍘 𓅓 𓋴 𓏞 kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴 “red”  ក្រហម krɑhɑɑm  
 𓍿𓅓𓋴𓏞 ⋍ [[charm]]s 𓐍 𓅓 𓊮 ⲭⲣⲱⲙ fire! [[𓊮]] ⇔ घर्म gharma warmth ក្រហម grəhorm  
 𓍿𓅓𓋴𓏞 ⋍ χρῶμα khrôma “(chrome) color” ⇔ chromatics  
-𓂧 𓇋 𓏇 𓋳 | red linen | •χειρόιμιˢ  crimson
+𓂧 𓇋 𓏇 𓋳 | red linen | •χειρόιμιˢ  crimson  
 𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤 Carthamos Ketsch-Emmer √kirsch cherry vs karun=[green](green) 𓎡𓄿⋍chroma/chlora  
 
-𓍿 𓅓 𓋴 𓏞 ⋍ crimson ≈ 𒄭𒈨𒁕 	he-me-da hemeda purple 	
+𓍿 𓅓 𓋴 𓏞 ⋍ crimson ≈ 𒄭𒈨𒁕 	he-me-da hemeda purple  
 
-# SIʳ < ᶜhorn ≈ chrome
-𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ saʳ sor “red” PIE √ser- *sar- “red, pink”
-𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor 𒋢 червенина červenina
-𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor|su crimson red brown <> 𒍽 𒄊	ʳhuš 𒀤 	#ruššû "red" 
-𒋢𒅥	suʳgu₇ *sark- سرخ sorx “red”  sarks “red, pink”
-𒋢𒅥	suʳgu₇ sugu სიწითლე sic̣itle	redness, reddening	#rišûtu 𒊑𒋗𒌅 	ri-šu-tu «rosette» redness
+# SIʳ < ᶜhorn ≈ chrome  
+𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ saʳ sor “red” PIE √ser- *sar- “red, pink”  
+𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor 𒋢 червенина červenina  
+𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor|su crimson red brown ⇔ 𒍽 𒄊	ʳhuš 𒀤 	#ruššû "red"  
+𒋢𒅥	suʳgu₇ *sark- سرخ sorx “red”  sarks “red, pink”  
+𒋢𒅥	suʳgu₇ sugu სიწითლე sic̣itle	redness, reddening	#rišûtu 𒊑𒋗𒌅 	ri-šu-tu «rosette» redness  
 
-𒀤	hibiz	"red"	hibiscus  ἰβίσκος ibískos  “marsh mallow”	#ruššû 
+𒀤	hibiz	"red"	hibiscus  ἰβίσκος ibískos  “marsh mallow”	#ruššû  
 
-Kinaḫḫu "red-purple" see [[phoenix]]
+Kinaḫḫu "red-purple" see [[phoenix]]  
 
 ⇔  
 
-# fired
+# fired  
 𒉿𒇻 	pi-ram «fire, purple» to be red, resting place  
 
 𓂧 𓈙 𓂋 𓏏 𓈉 | the Red Land, desert| [[dash]]-[[red]] ⋍ desert ⇔ [[𓅟]] 𓏏 𓈉  
@@ -112,13 +112,13 @@ lolo le'lun লাল lal red vs lemon
 𓂋 orange? ≠ mandel 🔸 ⇨ red  
 
 蟹肉 xièròu Krebs ⇔ Schere, Satan, סרטן cancer𓉲𓂓 𓂓𓂓 καρκίνος karkínos Karzinom  
-# adam 𒁱 •derma
+# adam 𒁱 •derma  
 
-𓇋 𓂧 𓏇 𓇋 𓋳 | red linen | •admi 𓃀 𓋴 𓋳 פשתן אדום pishtan adom
+𓇋 𓂧 𓏇 𓇋 𓋳 | red linen | •admi 𓃀 𓋴 𓋳 פשתן אדום pishtan adom  
 
 𓏏 𓅓 𓋴 𓏞 𓏜 red ⋍ #tmsa तांबडा tāmbḍā ⇔ אָדוֹם adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint > ແດງ dǣng  
 𓏏 𓅓 𓋴 𓏞 𓏜 red *tyrmis > qırmızı, kirmiz > kirsch,cherries ⇔ 𓌙 tan 𓍘 tyr Troy?  
-𓏏 𓅓 𓎛 𓌆 [Libyans](Libyans) ⇔ .T.M.Hr aDaMaH? TiMoor? @ Mali<Moor < 𓅓𓎛 < Miger > Niger Damascus ? 
+𓏏 𓅓 𓎛 𓌆 [Libyans](Libyans) ⇔ .T.M.Hr aDaMaH? TiMoor? @ Mali<Moor < 𓅓𓎛 < Miger > Niger Damascus ?  
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| ⇔ Timber, Timbuktu ⵜⵏⴱⴾⵜⵓ, ⵜⵉⵏⴱⵓⴽⵜⵓ bâkhtàr باختر = Sun-Set vs 旦 dan4 = dawn  
 𓍿𓅓𓋴𓏞 ⋍ crimson kırmızı クリムゾン 🔴⚫  
 
@@ -139,17 +139,17 @@ Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσι�
 
 
 
-# Etruscans "Red Ones"
-To understand the [[Etruscan]]s (𐌓𐌀𐌔𐌍𐌀 Rasna 𐌓𐌀𐌔𐌄𐌍𐌍𐌀 Rasenna ) one needs to investigate their connections with [[red]]
-ⲧⲱⲣϣ Τυρσηνοί Tyrsenoi Τυῤῥηνοί Tyrrhenian 𐌓𐌀𐌔𐌍𐌀 Rasna rose [[red]]
-𐌊𐌓𐌏𐌖𐌄 krove "blood" 𓍘 𓅓 𓋴 𓏞 kırmızı 𓍿 𓅓 𓋴 𓏞 crimson [[red]] 𓏏 𓅓 𓋴 𓏞 𓏜 *tyrmis 𓏏 𓄟 𓋴 𓏞 𓏜 
-𓂧 𓈙 𓂋 𓅟 | red | <> 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ˢερυθρό 🔴 [[red]] 𓅂 ≈ 𓅟 tara tyr
+# Etruscans "Red Ones"  
+To understand the [[Etruscan]]s (𐌓𐌀𐌔𐌍𐌀 Rasna 𐌓𐌀𐌔𐌄𐌍𐌍𐌀 Rasenna ) one needs to investigate their connections with [[red]]  
+ⲧⲱⲣϣ Τυρσηνοί Tyrsenoi Τυῤῥηνοί Tyrrhenian 𐌓𐌀𐌔𐌍𐌀 Rasna rose [[red]]  
+𐌊𐌓𐌏𐌖𐌄 krove "blood" 𓍘 𓅓 𓋴 𓏞 kırmızı 𓍿 𓅓 𓋴 𓏞 crimson [[red]] 𓏏 𓅓 𓋴 𓏞 𓏜 *tyrmis 𓏏 𓄟 𓋴 𓏞 𓏜  
+𓂧 𓈙 𓂋 𓅟 | red | ⇔ 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ˢερυθρό 🔴 [[red]] 𓅂 ≈ 𓅟 tara tyr  
 
 
 
-𓃴 𔑳𔑴  da'roe da'reh ru@Anatolian
-DARA3	𒁰 𐀁𐀬𐀲𐀨	e-ru-ta-ra ἐρυθρός eruthrós “red” "deer"
-DARA4	𒁱  𐀁𐀬𐀲𐀨	e-ru-ta-ra ἐρυθρός eruthrós “red” "deer"
+𓃴 𔑳𔑴  da'roe da'reh ru@Anatolian  
+DARA3	𒁰 𐀁𐀬𐀲𐀨	e-ru-ta-ra ἐρυθρός eruthrós “red” "deer"  
+DARA4	𒁱  𐀁𐀬𐀲𐀨	e-ru-ta-ra ἐρυθρός eruthrós “red” "deer"  
 
-𐀁𐀫𐀞𐀐𐀊	e-ro-pa-ke-ja	ελλοφάγεια		game (hunting) φάγεια Fänger ≈ Packer
-𐀁𐀫𐀞𐀐𐀲	e-ro-pa-ke-ta	ελλοφαγέτας		(deer) hunter (ελλός= young deer)
+𐀁𐀫𐀞𐀐𐀊	e-ro-pa-ke-ja	ελλοφάγεια		game (hunting) φάγεια Fänger ≈ Packer  
+𐀁𐀫𐀞𐀐𐀲	e-ro-pa-ke-ta	ελλοφαγέτας		(deer) hunter (ελλός= young deer)  

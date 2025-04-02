@@ -1,4 +1,4 @@
-[[𓊃]] sys [[syn]] … [[𓋭]] [[𓋉]] [[𓋊]] [[com]]
+[[𓊃]] sys [[syn]] … [[𓋭]] [[𓋉]] [[𓋊]] [[com]]  
 
 [[𓌢]] Schwester siblings  
 

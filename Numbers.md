@@ -7,17 +7,17 @@ NUMBERS
 Orders (⁰) ¹ ² ³ ⁴ ⁵ ⁶ ⁷  
 𓏺 𓏻 𓏼 𓏽 𓐃 𓏾 𓏿 𓐀 𓐁 𓐂  1…9 𓐄 𓐅 𓐆 𓐇 𓐈 𓐉 𓐊 𓐋 𓐌  
 𓎆 𓎇 𓎈 𓎉 𓎊 𓎋 𓎌 𓎍 𓎎 10…90 𓎏 𓎐 𓎑 𓎒  
-𓏺 	10⁰ order #1 
-𓎆 	10¹ order #2 
-𓏲 	10² order #3
-𓆼 	10³ order #4 kilo ⚸ 
-𓂭 	10⁴ order #5 𔑂 หมื่น muen 万 まん man 만 man "Mahn 𓂭"
-𓆐 10⁵ order #6 Lakh ලක්ෂය lakshaya 己 jǐ 巳 sì សែន saen < 十万 shí wàn
-𓁨 10⁶ order #7 million #ḥḥ "highest" hambad
-𓎛 𓇳 𓎛 | forever eternal | ∞ herherî 𓅘 𓎛 𓎛 𓇳 
+𓏺 	10⁰ order #1  
+𓎆 	10¹ order #2  
+𓏲 	10² order #3  
+𓆼 	10³ order #4 kilo ⚸  
+𓂭 	10⁴ order #5 𔑂 หมื่น muen 万 まん man 만 man "Mahn 𓂭"  
+𓆐 10⁵ order #6 Lakh ලක්ෂය lakshaya 己 jǐ 巳 sì សែន saen < 十万 shí wàn  
+𓁨 10⁶ order #7 million #ḥḥ "highest" hambad  
+𓎛 𓇳 𓎛 | forever eternal | ∞ herherî 𓅘 𓎛 𓎛 𓇳  
 
-digits:
-󳛚 󳛛 󳛜 󳛝 󳛞 󳛟 󳛠 󳛡 󳛢 󳛣 󳛤 󳛥 
+digits:  
+󳛚 󳛛 󳛜 󳛝 󳛞 󳛟 󳛠 󳛡 󳛢 󳛣 󳛤 󳛥  
 
 𓂋𔖱 fractions 1/r 󳝧 ⅟ 𓂋𓏻 ½ 𓂋𓏼 ⅓ 𓂋𓏽 ¼ 𓂋𓎆 1/10 … 󳚤 ⅔ 󳚧 ¾  󳚣 … 󳚥 ? 󳚦 󳚩 󳚨 ½ᵏ!  
 
@@ -220,7 +220,7 @@ Coudée-turin Lineal (ruler)
 [𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [[𓅱]] [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
 [𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count, [com](CON)pute[𓅯](𓅯)  
 
-# count
+# count  
 
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | tanga @ Bantu  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | count > গোনা gōna[[tu]]  
@@ -231,7 +231,7 @@ Coudée-turin Lineal (ruler)
 𒋃 •CND count 𒋃 Kante 𒋃 knead  
 𒋃 •CND count recount 𓂋 𓐍 𓏜 [[reckon]] 𒍪 rēķināt rechnen  
 
-# Ziffern
+# Ziffern  
 صِفر sefrᵒ zero 0 Ziffer 0  
 
 סָפַר safár cipher "writing, book"  
@@ -244,7 +244,7 @@ Coudée-turin Lineal (ruler)
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl թիւ Teil tʿiw tell tellan telja თვლა tvla [[count]] ( L reading )  
 
 
-# counting numbers
+# counting numbers  
 sumero ⇔ numero  
 sumber ⇔ number  
 
@@ -257,13 +257,13 @@ sumber ⇔ number
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero شنبه šambe [[sambet]] december  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero < sumber > 𐎒𐎔𐎗 spr ה safár סָפַר < 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛  
 
-# con
+# con  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[com]] [[sym]] [[syn]] 𓎛 𓈖 𓂝 hand ʰ[[and]] add et &  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[sym]] [[sys]] számol "count" [[𓊃]] [[∑]]  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[syn]] [[sys]] sy- sanamak saymak санарга sanarga "count"  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[gain]] गणयति gaṇayati  
 
-# add
+# add  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count > •gant > għadd ⇔ गणयति gaṇayati  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count > •gant > għadd > عَدَّ ʕadda عدّ ʕadd 𒋃	#uttu₂ add ⇔ arith ἀριθμέω  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[ha]]tanga hitung •huttuᵑ 𒋃	 #uttu₂  
@@ -273,15 +273,15 @@ sumber ⇔ number
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 •ʕttun    𒋃	#uttu₂	عَدَّ ʕadda	add, count, number (sic)  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count     𒋃 •CND    count, quantum "number"  
 
-# reckon
+# reckon  
 რიცხვი ricxvi = number رقِم ragim regime ριθμό rhythm arithmeo ἀριθμέω  
 𓂋 𓐍 𓏜 [[reckon]] recount rechnen räkna рахава́ць raxavácʹ  
 𓂋 𓐍 𓏜 [[reckon]] recount recognize "know"  
 
-# name
+# name  
 𓂋 𓈖 reign rīm ⇔ [[name]]  
 
-# 𓋴 𓃀 𓇼 [[sophie]]
+# 𓋴 𓃀 𓇼 [[sophie]]  
 
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < [[ha]] safár סָפַר < 𐎒𐎔𐎗 spr  
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | ح س ب ḥ-s-b حَسَبَ ḥasaba հաշիւ hašiw ܚܫܒ kheshab חָשַׁב khasháv "calculate, compute"  
@@ -675,20 +675,20 @@ Enigma :
 
 소리다 1 2 3 Seum ᵇni da®  
 
-# 3 [[season]]s three-suns
+# 3 [[season]]s three-suns  
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 seasons of the month
+# 3 seasons of the month  
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 
-# year = 12 months à 30 days
+# year = 12 months à 30 days  
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
 ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  
@@ -763,9 +763,9 @@ AEGEAN :
 
 𐄽 ≠ left liquid liter  
 
-# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡
+# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡  
 
-# WEIGHT
+# WEIGHT  
 
 𐀸 we weight 𐄸 𐀸𐀸 mina 𐁚 SWA zwein second  
 
@@ -802,7 +802,7 @@ thirty-four talents (and) twenty minas of reddish gold …
 𒶣  
 𒷆  
 
-# Dents and notches
+# Dents and notches  
 Possibly all signs were connected to numbers, but some decidedly and more frequently:  
 [[𓏏]] tell ≈ zähl  
 [[𓎆]] dent ≈ ten ≠ dot  
@@ -810,7 +810,7 @@ Possibly all signs were connected to numbers, but some decidedly and more freque
 [[𒊹]] šar  
 for all other notches see [[dent]]  
 
-# rigs and knots
+# rigs and knots  
 [[𓌗]] rig rechnen mit knoten  
 [[𓂋]] Reuse creel  
 [[𓏲]] weir  
@@ -840,7 +840,7 @@ a'number δecree šú
 nominate him!  
 
 
-# ordinals
+# ordinals  
 3ʳᵈ եռորդ   yerord  
 4ʳᵈ չոռորդ  chorord  
 5ʳᵈ հինգերորդ ᶠhinkyerord  
@@ -851,27 +851,27 @@ nominate him!
 𒁀𒀭𒂵𒀾;𒁀𒂵𒃻	ba-an-ga-aš₂;ba-ga-ša₂	thirty-SIX	thirty-six 	bangaš	10*36 = 360 Wende < pan (all)  
 
 
-Presiding Gods / [[Planets]] over a [[Zodiac]] and [[Month]]
-𒌚𒁈			♃	Bel	-	𒀭𒂗 	Bereshid AN.EN 1
-𒌚𒄞		🜄 Ea	-	𒂗𒆠  Taur 𒄞 Tab 2
-𒌚𒋞 	☽ Sīn	-	𒂗𒍪  סהרא sahrā ≈ cir 3 
-𒌚𒋗			♄ Tamuz	      𒋗 quad? 4
-𒌚𒉈 		☿ Gilgamesh	-	𒄑𒂅𒈦 gín ≈ quin™ 5 
+Presiding Gods / [[Planets]] over a [[Zodiac]] and [[Month]]  
+𒌚𒁈			♃	Bel	-	𒀭𒂗 	Bereshid AN.EN 1  
+𒌚𒄞		🜄 Ea	-	𒂗𒆠  Taur 𒄞 Tab 2  
+𒌚𒋞 	☽ Sīn	-	𒂗𒍪  סהרא sahrā ≈ cir 3  
+𒌚𒋗			♄ Tamuz	      𒋗 quad? 4  
+𒌚𒉈 		☿ Gilgamesh	-	𒄑𒂅𒈦 gín ≈ quin™ 5  
 𒌚𒆥 		♀ Ishtar	-	𒀭𒈹 		Isis 6  
-𒌚𒇯			☼ Shamash	-	𒀭𒌓  		Saµbat 7
-𒌚𒀳		𓃾 Marduk	-	𒀭𒀫𒌓  UTU otto ox 8
-𒌚𒃶 	♂ Nergal	-	𒀭𒄊𒀕𒃲  Neᵒⁿ 9
-𒌚𒀊		🜃 __	𒀭𒉽𒈛 / 𒀭𒊩𒆠𒋚 ŠAḪ ʕašar ≈ 10 
-𒌚𒍩 		🜁 Adad	-	𒀭𒅎    11 أَحَد عَشَر ʔaḥad ʕašar 
-𒌚𒊺 		🜂 ˢErra	-	𒀭𒅕𒊏   12 ܬܪܸܥܣܲܪ triˁsar
-𒌚𒋛𒀀𒊺 	𓇼 Assur	-	𒀭𒀸𒋩 13 ^^ vs 10 … Adār ⚠️
+𒌚𒇯			☼ Shamash	-	𒀭𒌓  		Saµbat 7  
+𒌚𒀳		𓃾 Marduk	-	𒀭𒀫𒌓  UTU otto ox 8  
+𒌚𒃶 	♂ Nergal	-	𒀭𒄊𒀕𒃲  Neᵒⁿ 9  
+𒌚𒀊		🜃 __	𒀭𒉽𒈛 / 𒀭𒊩𒆠𒋚 ŠAḪ ʕašar ≈ 10  
+𒌚𒍩 		🜁 Adad	-	𒀭𒅎    11 أَحَد عَشَر ʔaḥad ʕašar  
+𒌚𒊺 		🜂 ˢErra	-	𒀭𒅕𒊏   12 ܬܪܸܥܣܲܪ triˁsar  
+𒌚𒋛𒀀𒊺 	𓇼 Assur	-	𒀭𒀸𒋩 13 ^^ vs 10 … Adār ⚠️  
 
 
-[[Halaham]]
-1 2 3 4 5 6  7   8 9  10  11  12  13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
-h r ḥ m q w  š/ṯ r b  t   ḏ  š/s  k  n  ḫ ș ś p/f ʾ  ʿ  ḍ   g d   ġ ṭ  z  ø/ḏ y
-𐎅	𐎍	𐎃	𐎎	𐎖	𐎆 𐎘  𐎗 𐎁 𐎚 	𐎛 𐎌   𐎋 𐎐	𐎇	𐎒	𐎕	 𐎔 	𐎀 𐎓 	𐎑	𐎂	𐎄	𐎂	𐎉 𐎑     𐎊
-𐩠 𐩡 𐩢 𐩣 𐩤 𐩥  𐩻   𐩧  𐩨  𐩩  𐩹  𐩦    𐩫  𐩬  𐩭 𐩮 𐩮  𐩰  𐩱 𐩲   𐩳   𐩴 𐩵   𐩶 𐩷 𐩸 𐩹 𐩺 𐩼 ?
-hyi er ᶴḥan miⁿ qvin 𐩥 šeṯ ar™ 𓊪𓋴𓆓 ten 𐩩 أَحَد ʔaḥad 𐎛 𐎌 عَشَر ʕašar 𐎋𐎐kirteen 
-𓀠   𓏲  𓇓   𓈖   4 mi 𔖻 𔗘 ≈ 𐩣 
+[[Halaham]]  
+1 2 3 4 5 6  7   8 9  10  11  12  13 14 15 16 17 18 19 20 21 22 23 24 25 26 27  
+h r ḥ m q w  š/ṯ r b  t   ḏ  š/s  k  n  ḫ ș ś p/f ʾ  ʿ  ḍ   g d   ġ ṭ  z  ø/ḏ y  
+𐎅	𐎍	𐎃	𐎎	𐎖	𐎆 𐎘  𐎗 𐎁 𐎚 	𐎛 𐎌   𐎋 𐎐	𐎇	𐎒	𐎕	 𐎔 	𐎀 𐎓 	𐎑	𐎂	𐎄	𐎂	𐎉 𐎑     𐎊  
+𐩠 𐩡 𐩢 𐩣 𐩤 𐩥  𐩻   𐩧  𐩨  𐩩  𐩹  𐩦    𐩫  𐩬  𐩭 𐩮 𐩮  𐩰  𐩱 𐩲   𐩳   𐩴 𐩵   𐩶 𐩷 𐩸 𐩹 𐩺 𐩼 ?  
+hyi er ᶴḥan miⁿ qvin 𐩥 šeṯ ar™ 𓊪𓋴𓆓 ten 𐩩 أَحَد ʔaḥad 𐎛 𐎌 عَشَر ʕašar 𐎋𐎐kirteen  
+𓀠   𓏲  𓇓   𓈖   4 mi 𔖻 𔗘 ≈ 𐩣  
 

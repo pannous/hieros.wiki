@@ -1,2 +1,2 @@
-DARA3	𒁰
-DARA4	𒁱
+DARA3	𒁰  
+DARA4	𒁱  

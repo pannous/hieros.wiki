@@ -2,29 +2,29 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 
 𓊌 ⇔ 𓊨 𓊍 stair дур dur “stone”  
 
-𓆓 𓏏 𓇾 𓇳 𓏭 steady dura
+𓆓 𓏏 𓇾 𓇳 𓏭 steady dura  
 
-𓊽 𓏏 [[dura]]tion
+𓊽 𓏏 [[dura]]tion  
 
-𒋤 su₃ /suř/ < دور dur दूर dūr дур dur [[dura]] дард "distant, durable"
+𒋤 su₃ /suř/ < دور dur दूर dūr дур dur [[dura]] дард "distant, durable"  
 
 𒁺𒊒 	du-ru dura 	eternity, permanence  
-𒁺𒊑 du-ri eternal
-𒁕𒊑 da-ri eternal
+𒁺𒊑 du-ri eternal  
+𒁕𒊑 da-ri eternal  
 𒁕𒊒 	da-ru [[dura]] eternal, lasting  
-𒁕 𒌷 da-ri₂ Daur
+𒁕 𒌷 da-ri₂ Daur  
 𒁕𒊏𒀀𒋾 da-ra-a-ti darāti duraty eternal duration  
 
 
-𒁍 GID₂ great : to be long #ᵈarkum #ᵈarākum (“long”) 
-𒁍𒁕 SIR.DA #ᵈaraku  𒀀𒋆𒌅 a-rik-tu arc length
+𒁍 GID₂ great : to be long #ᵈarkum #ᵈarākum (“long”)  
+𒁍𒁕 SIR.DA #ᵈaraku  𒀀𒋆𒌅 a-rik-tu arc length  
 
 
 𓎛 𓇳 𓎛 | eternity | dura > hurrah > #ḫrḫ ⇔ hora [[hour]]  
 
 𓎛 𓁷 𓂋 𓈐 | distant | दूर dūr дур dur دور dūr  
 
-# derived :
+# derived :  
 Dauer दूर dūrá, “distant, far, long” δηρός dērós, “long” *dweh₂- “far, long”  
 duration dūrātiō  enduring dūrō dūrus (“hard”) stur dörr *deru-, *drew- (“hard, fast” Lithuanian drū́tas “firm, strong” trum “trim, strong, firm” Sanskrit ध्रुव dhruva, “firm, fixed”  
 der < ter : aeternus “eternal”  aeviternus  *h₂eyu- ewig-[[turn]]ing  
@@ -53,8 +53,8 @@ der < ter : aeternus “eternal”  aeviternus  *h₂eyu- ewig-[[turn]]ing
 
 𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit bādūř [[dura]] !  
 
-𒁺𒌒 ˢdu-ub.al stable, sound <> dura top
+𒁺𒌒 ˢdu-ub.al stable, sound ⇔ dura top  
 
-𒌑𒂉𒂉𒈾	u₂dur₂durun-na	udurduruna	durᵒⁿ durᵘˢ دَرِيس darīs √dura gora орокто orokto άχυρο חציר "hay" !
+𒌑𒂉𒂉𒈾	u₂dur₂durun-na	udurduruna	durᵒⁿ durᵘˢ دَرِيس darīs √dura gora орокто orokto άχυρο חציר "hay" !  
 
-𒇯𒁺 du₆re √[[dura]] s'duraⁿ "strengthen"
+𒇯𒁺 du₆re √[[dura]] s'duraⁿ "strengthen"  

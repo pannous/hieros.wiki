@@ -15,11 +15,11 @@
 
 𓎛 𓂝 𓉐 house < hut < [[hide]] ⇔ [[skin]] [[𓄛]] [[tent]] ⇔ heissen  
 
-𓄚 𓈖 𓏏 𓄛 •Hunte > Häute > [[hide]]s
-𓄚 𓈖 𓄛    skin <> 𓄚 𓈖 𓋳 σκηνή skēnḗ "tent"
+𓄚 𓈖 𓏏 𓄛 •Hunte > Häute > [[hide]]s  
+𓄚 𓈖 𓄛    skin ⇔ 𓄚 𓈖 𓋳 σκηνή skēnḗ "tent"  
 
-# hide @ hand
-𓇋 𓏠 𓈖 | secret, conceal, hidden, hide | 𐌲𐌰𐌿𐌼𐌾𐌰𐌽 gaumjan gaumijaną Turkish gömmek  העלים he'elím
+# hide @ hand  
+𓇋 𓏠 𓈖 | secret, conceal, hidden, hide | 𐌲𐌰𐌿𐌼𐌾𐌰𐌽 gaumjan gaumijaną Turkish gömmek  העלים he'elím  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ  

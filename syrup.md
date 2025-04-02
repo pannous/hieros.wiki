@@ -1,4 +1,4 @@
-# syrup
+# syrup  
 
 š-r-b < √gär ≠ gerb?  
 
@@ -19,7 +19,7 @@
 𒊷 ŠAᵗ sweet  
 
 
-𐀁𐀨𐀺 ˢe-ra-wo ᵞerapho έλαιον  ˢolive / oil 
+𐀁𐀨𐀺 ˢe-ra-wo ᵞerapho έλαιον  ˢolive / oil  
 
 𒋭 syrup  
 
@@ -98,7 +98,7 @@ carafe: bottle [[𓂝]]𓃀𓈙 | wine jar | •crp > srp  ≠ 𓎡
 
 
 
-𒆗 KALL  = [[𓎟]] ≈ [[𓎡]] 𒂁𒆗 zurzub₂ 𒂁𒆗 #şurşuppum Suppen-Kelle soup-cauldron Suppen-Napf :
+𒆗 KALL  = [[𓎟]] ≈ [[𓎡]] 𒂁𒆗 zurzub₂ 𒂁𒆗 #şurşuppum Suppen-Kelle soup-cauldron Suppen-Napf :  
 
-𒆗 nap 𓎟 ≈ 𓋞 kal-du ☑
+𒆗 nap 𓎟 ≈ 𓋞 kal-du ☑  
 

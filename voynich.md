@@ -1,6 +1,6 @@
 Folio 49b (page 98) of the Voynich Manuscript contains Indo-Arabic numerals presumably annotating numbers:  
 
-https://www.kreativekorp.com/software/fonts/voynich/
+https://www.kreativekorp.com/software/fonts/voynich/  
 
 
 
@@ -12,21 +12,21 @@ Whether these annotations were contemporary and informed or later guesses, the r
 
 Interestingly numerals in the various derivatives of Brahmi scripts (in 5½ out of 7 cases) show a remarkable resemblance to Voynich numbers :  
 
-1 ≈ 󿐔 EVA 'o' 
-2 ≈ 󿐃 EVA 'r' 
-3 ≈ 󿐗 EVA 'y' 
-4 ≈ 󿐌 EVA 'c' 󿐆 'e' 󿐏 'h' ?
-5 ≈ 𓎆 EVA 'v' 󿐛 ?
-6 ≈ 󿐢 EVA 'k'
-7 ≈ 󿐊 EVA 's'
-8 ≈ 󿐡 EVA 'p'
+1 ≈ 󿐔 EVA 'o'  
+2 ≈ 󿐃 EVA 'r'  
+3 ≈ 󿐗 EVA 'y'  
+4 ≈ 󿐌 EVA 'c' 󿐆 'e' 󿐏 'h' ?  
+5 ≈ 𓎆 EVA 'v' 󿐛 ?  
+6 ≈ 󿐢 EVA 'k'  
+7 ≈ 󿐊 EVA 's'  
+8 ≈ 󿐡 EVA 'p'  
 
-1 ≈ 𑇑 ౧ ၁ ᧑ 
-2 ≈ २      
+1 ≈ 𑇑 ౧ ၁ ᧑  
+2 ≈ २  
 3 ≈ 󿐗 ≈ 𑽒 ≈ ৩ ≈ ၃  
 4 ≈ 󿐆 ≈ ၄ ≈ ༤  
-5 ≈ 𓎆 ≈ 𑁖 ≈ ༥  II. 'ᵓ' ٥ @ arabic  𑁖 5 "pancha" ≈ 𐨤 "p" @ Kharosthi 
-6 ≈ 󿐢 ≈ 'ꠉ' ≈ ೬ ≈ 𑽖 ?   
+5 ≈ 𓎆 ≈ 𑁖 ≈ ༥  II. 'ᵓ' ٥ @ arabic  𑁖 5 "pancha" ≈ 𐨤 "p" @ Kharosthi  
+6 ≈ 󿐢 ≈ 'ꠉ' ≈ ೬ ≈ 𑽖 ?  
 7 ≈ ౭  
 8 ≈ 0 ≈ P ?  
 
@@ -34,24 +34,24 @@ While no extant Brahmi derived script matches the numerals perfectly, Myanmar wi
 
 Brahmi 		|Telugu | Myanmar| Other  
 ------------|-------|--------|---------------  
-𑁒 ONE 		| ౧		| ၁  	 | 𑇑 Sharada, Kawi, ൧ ୧ ᧑ Tai Lue
+𑁒 ONE 		| ౧		| ၁  	 | 𑇑 Sharada, Kawi, ൧ ୧ ᧑ Tai Lue  
 𑁓 TWO 		| ౨ 	| ၂ 	 | २ Devanagari  
-𑁔 THREE 	| ౩ 		| ၃ 	 | ৩ Bengali 𑽒 Kawi 
-𑁕 FOUR 		| ౪ 		| ၄ 	 | ༤ Tibetan S Bengali Burmese
-𑁖 FIVE 		| ౫ 	| ၅ 	 | 𑁖 Brahmi Bengali ৫ ≈ c Sindhi ५ Nepali-Marathi-Gurkhali 
-𑁗 SIX 		| ౬ 		| ၆ 	 | ೬ Kannada early form! 300BC-700CE Andraha … Nepali 12th CE 
+𑁔 THREE 	| ౩ 		| ၃ 	 | ৩ Bengali 𑽒 Kawi  
+𑁕 FOUR 		| ౪ 		| ၄ 	 | ༤ Tibetan S Bengali Burmese  
+𑁖 FIVE 		| ౫ 	| ၅ 	 | 𑁖 Brahmi Bengali ৫ ≈ c Sindhi ५ Nepali-Marathi-Gurkhali  
+𑁗 SIX 		| ౬ 		| ၆ 	 | ೬ Kannada early form! 300BC-700CE Andraha … Nepali 12th CE  
 𑁘 SEVEN 		| ౭ 		| ၇ 	 |  
 𑁙 EIGHT 	| ౮ 		| ၈ 	 |  
 𑁚 NINE 		| ౯  
 𑁛 TEN  
 
 
-The Myanmar variant is especially interesting as it is close to Brahmi derived Tai Le script in Yunan, China.
-Phags-pa, a very different Brahmi alphabet, was historically used during the Yuan dynasty for various languages, including Chinese. Similarly Marchen script is unlike Voynich script.
+The Myanmar variant is especially interesting as it is close to Brahmi derived Tai Le script in Yunan, China.  
+Phags-pa, a very different Brahmi alphabet, was historically used during the Yuan dynasty for various languages, including Chinese. Similarly Marchen script is unlike Voynich script.  
 
-For more matches see Georges Ifrah "The Universal History of Numbers" p.368… 
+For more matches see Georges Ifrah "The Universal History of Numbers" p.368…  
 
-Even though ೬ is the best extant match for Voynich '6', φ forms were widespread in the first millennium AD.
+Even though ೬ is the best extant match for Voynich '6', φ forms were widespread in the first millennium AD.  
 
 Note that the series does [not repeat predictably after 5](https://github.com/pannous/hieros/assets/516118/18b5530b-5648-4fd5-a2f6-478bb1f06031)  
 
@@ -129,18 +129,18 @@ The authors …
     did not give much tought to layout (bent and tilted lines, uneven line spacing, crooked template-drawn circles, overlapping ad overflowing diagrams, etc. etc.)  
     worked at the VMS for many months, perhaps several years.  
 
-<!-- The botanical images are about as scientific as medival third hand depictions of elephants and giraffes:
+<!-- The botanical images are about as scientific as medival third hand depictions of elephants and giraffes:  
 
-![](https://flashbak.com/wp-content/uploads/2020/04/elephant-medieval.jpg)
-![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fflashbak.com%2Fwp-content%2Fuploads%2F2020%2F04%2Fmiddle-ages-elephants10-1200x1198.jpg&f=1&nofb=1&ipt=d8d9b7c6adab25c465273fc3ab3f1e5eca6f80f2ad04ffd56c0a4db318d379c2&ipo=images)
-![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fflashbak.com%2Fwp-content%2Fuploads%2F2020%2F04%2Fmiddle-ages-elephants1-1200x646.jpg&f=1&nofb=1&ipt=2bcbd232a3d1ad5aa339f7fc90ae4a19f658bbc195c778a49c55cb62075a1d61&ipo=images)
-![](https://blogs.bl.uk/.a/6a00d8341c464853ef0240a516355a200b-500wi)
-![](https://www.top10hq.com/wp-content/uploads/2018/03/Camelopards.jpg)
+![](https://flashbak.com/wp-content/uploads/2020/04/elephant-medieval.jpg)  
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fflashbak.com%2Fwp-content%2Fuploads%2F2020%2F04%2Fmiddle-ages-elephants10-1200x1198.jpg&f=1&nofb=1&ipt=d8d9b7c6adab25c465273fc3ab3f1e5eca6f80f2ad04ffd56c0a4db318d379c2&ipo=images)  
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fflashbak.com%2Fwp-content%2Fuploads%2F2020%2F04%2Fmiddle-ages-elephants1-1200x646.jpg&f=1&nofb=1&ipt=2bcbd232a3d1ad5aa339f7fc90ae4a19f658bbc195c778a49c55cb62075a1d61&ipo=images)  
+![](https://blogs.bl.uk/.a/6a00d8341c464853ef0240a516355a200b-500wi)  
+![](https://www.top10hq.com/wp-content/uploads/2018/03/Camelopards.jpg)  
 
-We now know that the archetypes of the depicted animals are in fact real. Similar 'precision' seems to dominate the images of the botanical section.
- -->
+We now know that the archetypes of the depicted animals are in fact real. Similar 'precision' seems to dominate the images of the botanical section.  
+ -->  
 
-# Topics and hands
+# Topics and hands  
 
 Two languages/dialects 4-5 hands  
 ![](https://user-images.githubusercontent.com/516118/255875240-d3099c41-b671-4ee0-aa86-700def761d25.png)  
@@ -182,35 +182,35 @@ Speculative phonology of some numbers is consistent with above mapping:
 2 ≈ २ 'r'  
 3 ≈ '9' ≈ ၃  ?  
 4 ≈ 'ˢ' 'ᶜ' ⇔ ၄ ༤  'ci' / 'si'  vs  𑁕 𑁪 ૪ ੪ ৪ 𑀫 MU 𔖻 𔑿 mi mu 𔗘 𒐼 le'mu 𒇹  
-5 ≈ '𓎆' ≈ 𑁖 ≈ ༥ II. ᵓ ٥ @ arabic ⇔ ه/و hu/wu ? 
+5 ≈ '𓎆' ≈ 𑁖 ≈ ༥ II. ᵓ ٥ @ arabic ⇔ ه/و hu/wu ?  
 6 ≈ ꠉ บ ೬ ⇔ ៦ ๖ ໖ ၆ LO ល LY ឭ liao LLLA  ഴ LA  ல LA  ల PLA  ป LA ལ   BUT ౫ = 5 !  
 7 ≈ ౭ = ౭  si? qi?  
 8 ⇔ 0 ? P? pa 𐋨 ba ?  
 
-Comparing the EVA readings to modern Chinese:
+Comparing the EVA readings to modern Chinese:  
 
-1 ≈ 󿐔 EVA 'o' yi
-2 ≈ 󿐃 EVA 'r' er 
-3 ≈ 󿐗 EVA 'y' san ⚠️ σ 'ng' in -dy
-4 ≈ 󿐌 EVA 'c' si 󿐆 'e' 󿐏 'h' 
-5 ≈ 󿐛 EVA 'v' wu
-6 ≈ 󿐢 EVA 'k' liao ⚠️
-7 ≈ 󿐊 EVA 's' qi
-8 ≈ 󿐡 EVA 'p' ba
+1 ≈ 󿐔 EVA 'o' yi  
+2 ≈ 󿐃 EVA 'r' er  
+3 ≈ 󿐗 EVA 'y' san ⚠️ σ 'ng' in -dy  
+4 ≈ 󿐌 EVA 'c' si 󿐆 'e' 󿐏 'h'  
+5 ≈ 󿐛 EVA 'v' wu  
+6 ≈ 󿐢 EVA 'k' liao ⚠️  
+7 ≈ 󿐊 EVA 's' qi  
+8 ≈ 󿐡 EVA 'p' ba  
 
-5 out of 8 EVA mappings match the expected phonology reasonably well!
-Note that we don't know which Sino-Tibetan dialect exactly is represented, nor do we know with 100% certainty the phonology of reconstructed Chinese dialects, thus 'reasonably well' in this context is the best we can hope for.
+5 out of 8 EVA mappings match the expected phonology reasonably well!  
+Note that we don't know which Sino-Tibetan dialect exactly is represented, nor do we know with 100% certainty the phonology of reconstructed Chinese dialects, thus 'reasonably well' in this context is the best we can hope for.  
 
-If there is any reason in thes mapping it frees the EVA l 󿐚
+If there is any reason in thes mapping it frees the EVA l 󿐚  
 
-Note that a reading of '󿐔' as í / yi was already dictated by the phone frequencies of Chinese!
-Note that a reading of '󿐌' as 'c' is cheating since it only occurs in compound signs!
+Note that a reading of '󿐔' as í / yi was already dictated by the phone frequencies of Chinese!  
+Note that a reading of '󿐌' as 'c' is cheating since it only occurs in compound signs!  
 
-The following reading is especially problematic
-3 ≈ 󿐗 EVA 'y' san ⚠️ because it almost certainly has to map to word final 'g' ( 'ng' in -dy )
-Maybe it is a tone marker? 
+The following reading is especially problematic  
+3 ≈ 󿐗 EVA 'y' san ⚠️ because it almost certainly has to map to word final 'g' ( 'ng' in -dy )  
+Maybe it is a tone marker?  
 
-https://www.voynichese.com/#/f9v/exa:dy/0
+https://www.voynichese.com/#/f9v/exa:dy/0  
 
 A similar very tentative mapping yields these most frequent words:  
  'qíkiŋ': 132, 'ítuiŋ': 133, 'chng': 137, 'íkain': 137, 'µbu': 140, 'chøíïⁿ': 144, 'qíkar': 144, 'ain': 145, 'íten': 152, 'chuiŋ': 152, 'ítøng': 153, 'mí': 162, 'íkuiŋ': 173, 'qíkaïⁿ': 184, 'ḫaïⁿ': 187, 'ng': 188, 'ḫain': 195, 'chír': 196, 'muiŋ': 196, 'iŋ': 204, 'íken': 211, 'míïⁿ': 218, 'aïⁿ': 226, 'miŋ': 253, 'qíken': 264, 'qíkøng': 270, 'ḫar': 276, 'qíkain': 276, 'chøiŋ': 298, 'qíkung': 301, 'qíkuiŋ': 302, 'ír': 320, 'chíïⁿ': 335, 'ar': 347, 'møiŋ': 427, 'íïⁿ': 433, 'chøng': 451, 'en': 472, 'møng': 652, 'ḫen': 786, '不': 4301}  
@@ -219,9 +219,9 @@ d⇨ń poses a problem for the most frequent word, which would be ḫen under d�
 
 The long tail is especially interesting since long words show combinations similar to qíngkøiŋ, miŋ'ckhíï …  
 
-Since ch has ligatures with P, t, k and f and is predominantly found at words starts, it's likely that ch denotes aspiration pʰ tʰ kʰ fʰ (bʰ?).
+Since ch has ligatures with P, t, k and f and is predominantly found at words starts, it's likely that ch denotes aspiration pʰ tʰ kʰ fʰ (bʰ?).  
 
-As noted by Bowern [1], chedy and shedy (cheng/sheng) should be variants of the same word in order to match the zipf distribution, which seems very plausible and may hint at a lack of expertise on side of the original scribe when writing down what he heard.
+As noted by Bowern [1], chedy and shedy (cheng/sheng) should be variants of the same word in order to match the zipf distribution, which seems very plausible and may hint at a lack of expertise on side of the original scribe when writing down what he heard.  
 
 This is certainly not the final word but should encourage further research. In fact, in order to not introduce bias into further research, a full mapping is intentionally not provided here.  
 
@@ -243,5 +243,5 @@ Theory: Some member(s) of the Marco Polo delegation tried to teach some Chinese 
 Further reading and updated information at https://github.com/pannous/hieros/wiki/voynich  
 
 
-Noteworthy 
-okeo in same position on moon chart https://www.voynichese.com/#/f68r2/exa:okeo/751
+Noteworthy  
+okeo in same position on moon chart https://www.voynichese.com/#/f68r2/exa:okeo/751  

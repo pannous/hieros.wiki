@@ -1,10 +1,10 @@
-𒊑 𓂋 
-𐎠 ā® in 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan [[sultan]]
-r ≈ l   ɽ ƪ ł ƚ ɿ 
-r ≈ ǧḫ  ˁ ⲩ ɤ ɾ Ր ɼ ŕ 
+𒊑 𓂋  
+𐎠 ā® in 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan [[sultan]]  
+r ≈ l   ɽ ƪ ł ƚ ɿ  
+r ≈ ǧḫ  ˁ ⲩ ɤ ɾ Ր ɼ ŕ  
 𓂋 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 re/ri/ir in Elamite  
 𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾  
-𐩧 resh @ old arabic arabian vs 𐤓 [[raš]] 𜑽 𜑾 𜑿 𜑻 
+𐩧 resh @ old arabic arabian vs 𐤓 [[raš]] 𜑽 𜑾 𜑿 𜑻  
 ⵔ R @ Berber  
 𓇳 RA REЯ  
 𔖱 𔖲 r  
@@ -22,14 +22,14 @@ r ≈ ǧḫ  ˁ ⲩ ɤ ɾ Ր ɼ ŕ
 
 r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru  
 
-[[𒌑]] ᵛúʳ [[pro]]
+[[𒌑]] ᵛúʳ [[pro]]  
 
 [[𒆷]] LA ⇔ RA [[𒂆]] [[𒊏]] [[𒋃]]  
 𒋒  
 𒊒 ≈ 𒑊𒐈̲ RU ≈ 𒊑 ≈ 𒀸𐎍 RI 𐎍 R/L 𐎠 āʳ IR 𒅕 𒀼 𐎼 	Ra 𒋤 𒋃 ≈ 𒋰𐎍̲ 𒄛  ≠ 𒅁 ≈ 𒁹𒀸𒁹𒁹 IB… hyper?  
 𒌴 ≈ 𒐈𒆕 ≈ 𒈫𒌇 ≈ 𒐈̲𒀸 UR₄  
 
-[[𐎠]] āʳ in 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan [[shar]] [[sultan]]
+[[𐎠]] āʳ in 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan [[shar]] [[sultan]]  
 
 
 

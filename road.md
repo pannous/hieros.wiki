@@ -7,7 +7,7 @@
 
 𒌫 ÚR ≈ yard 𓇋𓄿𓉐𓂋𓏏𓊖 riverbank  
 
-𒌫 ˣÚR xariˢ 𒆜 @ Hurrian
+𒌫 ˣÚR xariˢ 𒆜 @ Hurrian  
 
 𒆜 course 𓊖  
 

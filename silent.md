@@ -2,7 +2,7 @@
 𓎼 𓂋 𓀁 | silence | خَرِسَ ḵarisa خرس ḵiris ⇔ خَرَسَ ḵarasa 𓎼 𓂋 𓍅 𓀁 lie  
 𓎼 𓂋 𓀁 | silence | chalāre խաղաղ xałał kluss χαλάω khaláō [[calm]] silent  
 𓎼 𓂋 𓀁 | silence | خاموشی khâmuši xâmuši ख़ामोशी xāmośī  
-𓎼 𓂋 𓀁 | silence | 𒈨𒃻	me ĝar : make calm #qūluᵐ 𒈨 column cool
+𓎼 𓂋 𓀁 | silence | 𒈨𒃻	me ĝar : make calm #qūluᵐ 𒈨 column cool  
 
 𓎼 𓂋 𓀁 | silent | αθόρυβος athóryvos αθόρυβα ⲁⲑⲣⲱϥ “mouthless”  
 𓎼 𓂋 𓀁 | silent | PIE √h₁rem- > آرام ârâm  

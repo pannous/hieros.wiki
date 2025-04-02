@@ -9,7 +9,7 @@ New York City
 
 Even though they are not always spoken we postulate that they had always one or more phonetic values.  
 
-# [[complement]]s
+# [[complement]]s  
 It is not always evident whether the determinants repeat the foregoing letters or complement them:  
 
 𓍲 𓈖 𓏌 𓏲 [𓁸](𓁸)  
@@ -46,10 +46,10 @@ Most ubiquitous abstract terminal symbols are:
 
 also see [dual](Dual) [plural](Plural)  [[grammar]] suffixes  
 
-# Duplication / spelled out
+# Duplication / spelled out  
 𓐩 𓏌 𓀁 greet ⇔ 𓐩 𓏌 𓀁 𓐍 𓂋 𓏏 𓏛 𓏥 | greeting ! |   𓐍 𓂋 𓏏 𓏛 𓏥 spelled out +++  
 
-# Complement rule
+# Complement rule  
 Words are often spelled out with different readings to the determinant:  
 
 𓇥 𓂋 𓇋 𓇋 𓏏 𓅭  kite    (krait √[[cry]])  
@@ -66,17 +66,17 @@ Words are often spelled out with different readings to the determinant:
 Possible confusions of specifiers with word reading:  
 𓃀 𓎡 𓎡 𓁸 | hair | back/black-hair?  
 
-# Silent me.ter?
-𓈓 [[Determinant]] for •perls •goods •metals •luxory…  teile goods stuff zeug things …
-𓇿
-𓇾
-𓏥
-𓏛
+# Silent me.ter?  
+𓈓 [[Determinant]] for •perls •goods •metals •luxory…  teile goods stuff zeug things …  
+𓇿  
+𓇾  
+𓏥  
+𓏛  
 
-# ending?
-𓏲 vs [[𓍢]] -ant -ing -ung …
+# ending?  
+𓏲 vs [[𓍢]] -ant -ing -ung …  
 
-# [[Bad Linguistics]]
+# [[Bad Linguistics]]  
 In the past some mistakes were made by premature identification of alternate signs in words with the same (or similar) meanings, e.g. :  
 
 Two words for sky  
@@ -98,16 +98,16 @@ This kind of identification is however rampant in the reconstruction of phonetic
 The extra '𓃀 𓏏' could also be a specific 'kind' of east wind, could belong to 𓋁 etc…  
 
 
-# Known silence determinants
-𒊩 in 𒊩𒆳 GEME₂ (Minna)kurva
+# Known silence determinants  
+𒊩 in 𒊩𒆳 GEME₂ (Minna)kurva  
 
 
-# supportive noun [[determinant]]
-𒉆 nam ≈ 𓈖  in  𒉆𒊑𒊑 nam.ri.ri 𓈖 𓂋 𓅱 𓅐 𓀝 :
-𒉆 •der •ter in  𒉆𒊑𒊑 terror ذُعْر ḏuʿr tmerr τρόμος trómos δεῖμα deîma אֵימָה eimá 𓅱 𓅐 𓀝
-𒉆 •ha ה in      𒉆𒊑𒊑 horror هَوْل hawl ὀρρωδία orrhōdía
+# supportive noun [[determinant]]  
+𒉆 nam ≈ 𓈖  in  𒉆𒊑𒊑 nam.ri.ri 𓈖 𓂋 𓅱 𓅐 𓀝 :  
+𒉆 •der •ter in  𒉆𒊑𒊑 terror ذُعْر ḏuʿr tmerr τρόμος trómos δεῖμα deîma אֵימָה eimá 𓅱 𓅐 𓀝  
+𒉆 •ha ה in      𒉆𒊑𒊑 horror هَوْل hawl ὀρρωδία orrhōdía  
 
-# complicated bound [[article]]
+# complicated bound [[article]]  
 𓈖 𓄓 𓋴 𓄻 [[la]]onge =  langue :  
 𓈖 𓄓 𓋴 𓄻 [[the]]onge = tongue :  
 𓊃 𓈖 𓎡 𓄓 Zunge (tongue) 𐍄𐌿𐌲𐌲𐍉  

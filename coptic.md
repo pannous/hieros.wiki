@@ -21,7 +21,7 @@ h Ϩ ϩ _ Hōri  h [h, ħ] ϩⲟⲟⲩ : hour/heuer/dhaoy/day | PHO:ϩⲓⲟⲙ�
 ;	Ⲑ	ⲑ	9	ᶱjeta Thēta	Θ, θ	th / t' [tʰ]   9 九 jiǔᵗ ܬܫܥܐ tešʿā ⵜⵥⴰ tẓa җю ži͡u ዘጠኝ zäṭäñ  
 i	Ⲓ	ⲓ	10	zaIn Yotan 	Ιj, ι	i [iː⋍j]  
 k	Ⲕ	ⲕ	20	Kabba	Κ, κ	k [k] ↔ ϦⳈ  ϧⳉ ↔ ϙ koppa	q !  
-l	Ⲗ	ⲗ	30	Lola	Λ, λ	l [l] Nil Null  ↔ Ⲣ ⲣ R  "Laula" ⲗⲉⲟⲩⲗⲁ reoula "rule"
+l	Ⲗ	ⲗ	30	Lola	Λ, λ	l [l] Nil Null  ↔ Ⲣ ⲣ R  "Laula" ⲗⲉⲟⲩⲗⲁ reoula "rule"  
 m	Ⲙ	ⲙ	40	Me	Μ, μ	m [m]  ↔ Ϣ SHm mSH  M component see 𐤌 = M  
 n	Ⲛ	ⲛ	50	Neil	Ν, ν	n [n] nil null  
 !	Ⲝ	ⲝ	60	Gsix	Ξ, ξ	ks Xi / 'icks'  Eksi  ↔ Ϙ, ϙ koppa	q / tsh [kʲ, tʃ]  
@@ -64,7 +64,7 @@ q	Ϧ	ϧ	khai chei C x ↔ dh
 𐍅 Strange epsilon letter between Y,V,W,R,G! 𐌰𐌹𐍅=ever (𐍅:VR/WG:ⲩ) 𐌰𐌹𐍅=ewig in gothic  
 
 
-### Coptic prefixes
+### Coptic prefixes  
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
@@ -100,7 +100,7 @@ upon-  ⲉⲃⲟⲗ-
 ϣⲧⲉⲙ-          𓏏𓍃𓅓𓂜 negative prefix of the infinitive, conjuctive, causative, conditional, temporal  
 
 Coptic prefixes are often related to  
-### Coptic prepositions and conjunctions
+### Coptic prepositions and conjunctions  
 ⲁⲗⲗⲁ      🇬🇷 but, alas  
 ⲁⲣⲁ   🇬🇷 since, thence: aber doch 'a'  
 ⲁⲛⲧⲓ      🇬🇷 opposite, against, in placeof, for the sake of  

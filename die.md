@@ -9,4 +9,4 @@
 𓏏 𓏐 𓀭 Toth sweet tooth ?  
 𓎟 𓏏 𓆗 Alice Alles : die Welt  
 
-𓏏 Berber article ifr/frhu ≈ froh  => tifrat die Freude
+𓏏 Berber article ifr/frhu ≈ froh  => tifrat die Freude  

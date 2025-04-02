@@ -1,15 +1,15 @@
-𓅓𓅱𓅭 mušen Musen 🎜 Meisen < mutin 𒈬𒁷 𓅓𓅂 [[tier]]ᵘⁿ ᵐᵃ#işşūru 
-𓅓𓅱𓅭 Μοῦσα ⩻ mōs morals modus mode "nature"
-𓅓𓅱𓅭 Μοῦσα ⩻ Μονθια Monthia [[mind]] manner ? Μοντια Montia [[mount]] 
+𓅓𓅱𓅭 mušen Musen 🎜 Meisen < mutin 𒈬𒁷 𓅓𓅂 [[tier]]ᵘⁿ ᵐᵃ#işşūru  
+𓅓𓅱𓅭 Μοῦσα ⩻ mōs morals modus mode "nature"  
+𓅓𓅱𓅭 Μοῦσα ⩻ Μονθια Monthia [[mind]] manner ? Μοντια Montia [[mount]]  
 
-𒄷 𒉅 𒉆
-𒄷 𒊑 𒈽 𒈹 𒈺 MUŠ
+𒄷 𒉅 𒉆  
+𒄷 𒊑 𒈽 𒈹 𒈺 MUŠ  
 
 𓅓 𒄷𒄭 mut   (𒀉𒌀𒄿𒄷𒄭 	it-til i-mut “an owl”)  
 
-𓇗 Music 𒊩𒍠 mi₂za₃ 𓇘 shaman 𓇖 śamar 𒍝𒈠𒊒 zamár זַמָּר 
+𓇗 Music 𒊩𒍠 mi₂za₃ 𓇘 shaman 𓇖 śamar 𒍝𒈠𒊒 zamár זַמָּר  
 
-𒄷 𒈬𒁷 𒈬𒋾𒅔	mušen mu-ti-in mu-tin	mutin "bird"
+𒄷 𒈬𒁷 𒈬𒋾𒅔	mušen mu-ti-in mu-tin	mutin "bird"  
 
 [[𒄷]] mušen Mus/Hen Huhn = Bird  
 [𓄿](𓄿) [Har](Har)[bingers](Ba) Häher Heron  
@@ -24,21 +24,21 @@
 [𓅡](𓅡) Pfauchen (hiss)  
 [𓅰](𓅰) Mast?  
 
-𒄷 mıriçık @ [[Zazaki]] µbiriç "bird"
+𒄷 mıriçık @ [[Zazaki]] µbiriç "bird"  
 
-𒄷𒉅	mušen-buru₅ᵈ	"swarm of bird " σμήνος smínos stormo "flock" หมู่ mùuˢ 무리 muri
+𒄷𒉅	mušen-buru₅ᵈ	"swarm of bird " σμήνος smínos stormo "flock" หมู่ mùuˢ 무리 muri  
 
-𒈺  MUŠ₃ ≈ 𒄷 MUŠEN in 𒈽 ≈ 𒈹  (𒍝𒈽 šuba 𒍝𒈹 	šuba₂	sauber, serpent [[𒈽]] misch-farbig mix )
-𒈻 	sed शीत śīta "cold" <?> 𓅭𓏏
-𒈺  sed₃ šed₉ শীত
-𒈹 	sed₆ 𒀀𒈹 	še₁₂
+𒈺  MUŠ₃ ≈ 𒄷 MUŠEN in 𒈽 ≈ 𒈹  (𒍝𒈽 šuba 𒍝𒈹 	šuba₂	sauber, serpent [[𒈽]] misch-farbig mix )  
+𒈻 	sed शीत śīta "cold" <?> 𓅭𓏏  
+𒈺  sed₃ šed₉ শীত  
+𒈹 	sed₆ 𒀀𒈹 	še₁₂  
 
 
-𓎻 𓅡 𓏱 | soul, BA | ⲯⲩⲭⲏ psycho-moral מוסרי musarí 𒄷 mušen [[musen]]
+𓎻 𓅡 𓏱 | soul, BA | ⲯⲩⲭⲏ psycho-moral מוסרי musarí 𒄷 mušen [[musen]]  
 
-𒈬𒅆 MU.ŠI midnight µnight µäuge 𓅓𓁹
+𒈬𒅆 MU.ŠI midnight µnight µäuge 𓅓𓁹  
 
-𓄟 
+𓄟  
 Meise = titmouse ⇔ MäuseBussard = buzzard 🐁𓅓 🎜  
 Musizieren = SuMa 𓈙𓅓 MuSa 𓇗 music ⇔ Mythen  
 𒈪 mūšu = night ⇔ 𓅓𓐍 🎜 [bards](Ba) 𓅽 birds  

@@ -49,4 +49,4 @@
 
 𓄡 𓎡 𓂋 𓅱 𓐬 𓏛 𓏥  
 
-𒁍𒁺 buʳdu brüte "devise" preveure <> [[plan]]
+𒁍𒁺 buʳdu brüte "devise" preveure ⇔ [[plan]]  

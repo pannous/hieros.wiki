@@ -1,13 +1,13 @@
-# TECH 𓌦
+# TECH 𓌦  
 
-𓎟 𓀀 𓎛 𓆰 𓈖 𓏏 𓎨 𓏛 𓏥 | craftsman | τεχνίτης tekhnítēs 
+𓎟 𓀀 𓎛 𓆰 𓈖 𓏏 𓎨 𓏛 𓏥 | craftsman | τεχνίτης tekhnítēs  
 
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
 
 𒀜 𒆤 | atkid | ткач tkač tkalec тоқушы toquşy @ Tuch tech "weaver"  
 𒀜 𒆤 | adkid | audėja "weaver"  
 
-𒋺 TAK₄ TAG₄ Tech 𒋺𒀩  TAK₄ALAN takalanᶥ τεχνίτης tekhnítēs technician "craftsman" 𓎨 𓏏 𓏛 𓏥 
+𒋺 TAK₄ TAG₄ Tech 𒋺𒀩  TAK₄ALAN takalanᶥ τεχνίτης tekhnítēs technician "craftsman" 𓎨 𓏏 𓏛 𓏥  
 
 𒋺 ≈ 𓌦 TAK₄ ≈ Tuch in 𒋺 kid2 ≈ 𒆤 kid  
 

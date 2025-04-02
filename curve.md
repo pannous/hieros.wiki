@@ -1,4 +1,4 @@
-# curve ⇔ [[circle]] [[kur]][[beith]]
+# curve ⇔ [[circle]] [[kur]][[beith]]  
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
@@ -6,11 +6,11 @@
 
 [[𓏘]] Kerbe ⇔ curve  
 
-𓈎 𓋴 𓌟 •qurbs Gerippe 𒍜𒋾 ucuˢti costa 
+𓈎 𓋴 𓌟 •qurbs Gerippe 𒍜𒋾 ucuˢti costa  
 
-[[𒄥]] gur "curve"
-[[𒃵]] gur2  "curve"
-[[𒋽]] gur8 "curve" ≈ [[circle]]
+[[𒄥]] gur "curve"  
+[[𒃵]] gur2  "curve"  
+[[𒋽]] gur8 "curve" ≈ [[circle]]  
 
 
 𓈎 𓄿 𓃀 𓄷 | windings (of waterway) | Kurven curves ⇔ Kur[[bend]]  
@@ -32,6 +32,6 @@
 𒄣𒊒 quᵖru  curve  
 𒄣𒊒 qu-ruᵇ curve  чӏакъв č'aq'w  
 
-𒌋 ⋍ C in curve
+𒌋 ⋍ C in curve  
 
-𒌋 ⋍ C in 𒄑𒌋 Korb
+𒌋 ⋍ C in 𒄑𒌋 Korb  

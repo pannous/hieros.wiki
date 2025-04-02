@@ -4,5 +4,5 @@ Alternatively [[𓎛]] 𓈖 𓂝 chand>[[con]]/[[hand]]> [[and]] >et &
 
 [[𒌋]] [[ET]] > ESS [[𒌋𒌋]]  
 
-[[𒅇]]
+[[𒅇]]  
 

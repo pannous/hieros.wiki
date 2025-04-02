@@ -20,6 +20,6 @@
 
 𓋉 𓐍 𓏏 𓃒||cow|minoktaur / cownt 𓏠 𓈖 𓂝 𓏏 milktaur  
 
-# "The middle / core"
-𒆠𒆗 qé-reb [[core]]ba "in(side) / in(to) the core" inside, (in)midst 𒉠 ᶜURUB₄ •qarbal 𓁷 𓄣 [[reverse]]
-𒆠𒆗 KI.rib •Çerbes 𓋆 𓏏 𓊖 Thebes 𓌀 𓏏 𓈈 <> 𓃭 𓃬 𒌷𒉌𒀪 URU.ni-iʾ UR.Theonibᵒˢ 𓃮 <> Theo Nabu 𒀭𒀝 ☑
+# "The middle / core"  
+𒆠𒆗 qé-reb [[core]]ba "in(side) / in(to) the core" inside, (in)midst 𒉠 ᶜURUB₄ •qarbal 𓁷 𓄣 [[reverse]]  
+𒆠𒆗 KI.rib •Çerbes 𓋆 𓏏 𓊖 Thebes 𓌀 𓏏 𓈈 ⇔ 𓃭 𓃬 𒌷𒉌𒀪 URU.ni-iʾ UR.Theonibᵒˢ 𓃮 ⇔ Theo Nabu 𒀭𒀝 ☑  

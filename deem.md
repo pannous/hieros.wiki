@@ -1,23 +1,23 @@
-# deem obdúmat [[DOM]] doom <> [[don]]
+# deem obdúmat [[DOM]] doom ⇔ [[don]]  
 
-𒁮 dam deem "believe" ≈ 𒌓 TAM τῑμάω tīmáō “honour” "to trust; to believe"
+𒁮 dam deem "believe" ≈ 𒌓 TAM τῑμάω tīmáō “honour” "to trust; to believe"  
 
-𒁶𒈠 𒁆𒈠 dimma #ţēmu dämmer denk deem
+𒁶𒈠 𒁆𒈠 dimma #ţēmu dämmer denk deem  
 
 
-𒁲𒉏 di-nim
-𒁲𒉏 deeming, legal case
+𒁲𒉏 di-nim  
+𒁲𒉏 deeming, legal case  
 
-𒁲𒉆 di-nam
-𒁲𒉆 deeming, legal decision
+𒁲𒉆 di-nam  
+𒁲𒉆 deeming, legal decision  
 
-𒁕𒀀𒀀𒉡𒌝 daʸa-a-nu-um dayyānum
-𒁕𒀀𒀀𒉡𒌝 deen, judge
+𒁕𒀀𒀀𒉡𒌝 daʸa-a-nu-um dayyānum  
+𒁕𒀀𒀀𒉡𒌝 deen, judge  
 
 𓄣𓏤  | think   | ment > vermeinen, vermuten  
 𓄣𓏤  | think   | ment > miettiä ⇔ ду́мати dúmaty уду́мати udúmaty обду́мывать obdúmyvat обду́мать obdúmat ⇔ deem !!  
 
-𓂧 𓋬 | pronounce, proclaim (name), mention, be renowned | deem <> δym com
+𓂧 𓋬 | pronounce, proclaim (name), mention, be renowned | deem ⇔ δym com  
 
 𓄔 𓅓 𓀀 #sḏmw •s'deemer esteemer⇔ estimate  
 𓄔 𓅓 𓀀 #sḏmw •s'deemer < ⲥⲱⲧⲉⲙ  
@@ -34,9 +34,9 @@
 
 [[𒁴]] DIM 𒁴𒈬 tim-mu Turm = post, pillar, pole; (legal) binding, bond, knot ⇔ deam sym  
 
-𒋫 𒍑 𒋫 ta-us₂-ta Testament law
+𒋫 𒍑 𒋫 ta-us₂-ta Testament law  
 
-𒌤𒂊𒈬𒊓 de-e-mu-sa the-news (of…) <> deem
+𒌤𒂊𒈬𒊓 de-e-mu-sa the-news (of…) ⇔ deem  
 
-𓂧 𓅓 𓌪 𓀁 | pronounce, proclaim (name), mention (by name), be renowned (of office) | deem
-𓂧 𓅓 𓋬 𓏛 | pronounce, proclaim (name), mention (by name), be renowned (of office) | 
+𓂧 𓅓 𓌪 𓀁 | pronounce, proclaim (name), mention (by name), be renowned (of office) | deem  
+𓂧 𓅓 𓋬 𓏛 | pronounce, proclaim (name), mention (by name), be renowned (of office) |  

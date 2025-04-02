@@ -1,25 +1,25 @@
-𒉆 ≈ 𒉅𒊺 ≈ 𒄷𒀹𒑋
-𒉆 nam nämliche(s) : this ⇔ [[name]] nomen any [[number]]
-𒉆 nam nämlich 𓈖 𓈟 𓅓 𓂝 𓈖 | (non enclitic part.) surely, assuredly 
-𒉆 nam ≈ 𓈖  in  𒉆𒊑𒊑 nam.ri.ri 𓈖 𓂋 𓅱 𓅐 𓀝 :
-𒉆 •der •ter in  𒉆𒊑𒊑 terror ذُعْر ḏuʿr tmerr 
-𒉆 •ha ה in 			𒉆𒊑𒊑 horror هَوْل hawl
+𒉆 ≈ 𒉅𒊺 ≈ 𒄷𒀹𒑋  
+𒉆 nam nämliche(s) : this ⇔ [[name]] nomen any [[number]]  
+𒉆 nam nämlich 𓈖 𓈟 𓅓 𓂝 𓈖 | (non enclitic part.) surely, assuredly  
+𒉆 nam ≈ 𓈖  in  𒉆𒊑𒊑 nam.ri.ri 𓈖 𓂋 𓅱 𓅐 𓀝 :  
+𒉆 •der •ter in  𒉆𒊑𒊑 terror ذُعْر ḏuʿr tmerr  
+𒉆 •ha ה in 			𒉆𒊑𒊑 horror هَوْل hawl  
 𒉆 NAM- … -ness -ing -ung ϫⲓⲛ  
 
 
-[[𒉏]] NIM	NEM @ Elam
+[[𒉏]] NIM	NEM @ Elam  
 
-𒉆 nam ≈ 𓏠 Gamen in 𒉆𒊏𒍢 G'ra-zi ground
+𒉆 nam ≈ 𓏠 Gamen in 𒉆𒊏𒍢 G'ra-zi ground  
 
 𒉆 > 𒉅  
 
-𒉆𒈠 nam-ma nämlich "one another"
+𒉆𒈠 nam-ma nämlich "one another"  
 
 𒉆 𒁉𒂠 nam bi.še₃ = nämlich = because of this  
 
 [[𓏛]] [[MAN]] < nomen > [[NAM]] 𒉆 omen name  
 
-𓂋 𓈖 [[name]]
+𓂋 𓈖 [[name]]  
 
 𓈖𓆑𓄿 	那 nà  นั่น nán = 𓆑  ☑  
 𓈖𓍇𓏌𓅱  nämlich-diese √nehmen = 𒉆 nam  

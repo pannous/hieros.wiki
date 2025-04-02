@@ -6,5 +6,5 @@ see [gir](gir) [gene](gene) [con](CON) [goto](goto)
 
 𓏱 ⇔ [[march]] past, parted 𒁁 𒍗 [gone](gehen)  
 
-𒌺 UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )
+𒌺 UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )  
 

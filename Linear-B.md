@@ -6,7 +6,7 @@ Mycenaean:
 
 see https://raw.githubusercontent.com/pannous/hieros/master/abc/Linear_B.tsv  
 
-Signs look markedly different with font Aegean, see abc/Aegean.html
+Signs look markedly different with font Aegean, see abc/Aegean.html  
 
 Todo refactor as AEGEAN Linear script containing  
 
@@ -23,7 +23,7 @@ R- 𐘴 RA 𐘙 RE 𐙕 •RI 𐝁𐘁RO  𐘘 RU 𐚵
 S- 𐘞 SA 𐘈 SE 𐙛•SI 𐙰•SO 𐘲 SU  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
 W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU vir  
-Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  / ZU    
+Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO  / ZU  
 
 𐄇 𐄈 𐄌 𐝆 1/2 𐝕 1/4 [[numbers]]  
 
@@ -55,7 +55,7 @@ Cypriotic 9th BC - 300 BC < Cypro-Minoan 1500 BC ⇔ Linear-A !
 A-	𐠀 A		𐠁 E		𐠂 I		𐠃 O		𐠄 Uʷ  
 d- 	𐠭 da 	𐠮 de	𐠯 di	𐠰 do 	𐠱 du  
 j- 	𐠅 ja 	𐠆 		𐠈 ju  
-k- 	𐠊 ka	𐠋 ke	𐠌 ki 	𐠍 ko	𐠎 ku  ( g / kh )
+k- 	𐠊 ka	𐠋 ke	𐠌 ki 	𐠍 ko	𐠎 ku  ( g / kh )  
 m- 	𐠔 ma	𐠕 me 	𐠖 mi 	𐠗 mo 	𐠘 mu  
 n- 	𐠙 na	𐠚 ne	𐠛 ni 	𐠜 no 	𐠝 nu  
 p- 	𐠞 pa	𐠟 pe 	𐠠 pi 	𐠡 po 	𐠢 pu  
@@ -63,20 +63,20 @@ ks- 𐠷 qa	𐠸 qe
 r- 	𐠣 ra	𐠤 re	𐠥 ri	𐠦 ro	𐠧 ru  
 l- 	𐠏 la	𐠐 le 	𐠑 li	𐠒 	lo 	𐠓 lu  
 s- 	𐠨 sa	𐠩 se	𐠪 si	𐠫 so	𐠬 su  
-t- 	𐠭 ta 	𐠮 te	𐠯 ti	𐠰 to 	𐠱 tu  ( d / th )
+t- 	𐠭 ta 	𐠮 te	𐠯 ti	𐠰 to 	𐠱 tu  ( d / th )  
 w- 	𐠲 ᵐwa	𐠳 we	𐠴 ᵐwi	𐠵 wo  
 z- 	𐠼 za			𐠿 zo  
 
-# vocalic ablauts
-𐠰 to  𐠱 tu 
+# vocalic ablauts  
+𐠰 to  𐠱 tu  
 
-𒿝 ≈ 𐠖 mi
+𒿝 ≈ 𐠖 mi  
 𒿫 ≈ 𐠔 ma  
 𒿬 ≈ 𐠔 ma  
-𒿮 ≈ 𐠕 me
-𒾯 ≈ 𐠘 mu
-𒿩 ≈ 𐠴 ᵐwi
-𒿭 ≈ 𐠲 ᵐwa
+𒿮 ≈ 𐠕 me  
+𒾯 ≈ 𐠘 mu  
+𒿩 ≈ 𐠴 ᵐwi  
+𒿭 ≈ 𐠲 ᵐwa  
 
 
 [[Linear-A]] :  
@@ -104,16 +104,16 @@ Linear B sorted:
 𐂱 𐂲  𐂶  
 𐁕 𐁗 𐁘  𐁛 𐃚 𐁜 𐁝  𐂘 𐂙 𐂥  𐃕 𐃖 𐂿 ??  
 
-Cypro-Minoan ≈ 1550–1050 BC undeCyphered (UTF since 2021)
-U+12F9x   𒾐   𒾑   𒾒   𒾓   𒾔   𒾕   𒾖   𒾗   𒾘   𒾙   𒾚   𒾛   𒾜   𒾝   𒾞   𒾟
-U+12FAx   𒾠   𒾡   𒾢   𒾣   𒾤   𒾥   𒾦   𒾧   𒾨   𒾩   𒾪   𒾫   𒾬   𒾭   𒾮   𒾯
-U+12FBx   𒾰   𒾱   𒾲   𒾳   𒾴   𒾵   𒾶   𒾷   𒾸   𒾹   𒾺   𒾻   𒾼   𒾽   𒾾   𒾿
-U+12FCx   𒿀   𒿁   𒿂   𒿃   𒿄   𒿅   𒿆   𒿇   𒿈   𒿉   𒿊   𒿋   𒿌   𒿍   𒿎   𒿏
-U+12FDx   𒿐   𒿑   𒿒   𒿓   𒿔   𒿕   𒿖   𒿗   𒿘   𒿙   𒿚   𒿛   𒿜   𒿝   𒿞   𒿟
-U+12FEx   𒿠   𒿡   𒿢   𒿣   𒿤   𒿥   𒿦   𒿧   𒿨   𒿩   𒿪   𒿫   𒿬   𒿭   𒿮   𒿯
-U+12FFx   𒿰   𒿱   𒿲                           
+Cypro-Minoan ≈ 1550–1050 BC undeCyphered (UTF since 2021)  
+U+12F9x   𒾐   𒾑   𒾒   𒾓   𒾔   𒾕   𒾖   𒾗   𒾘   𒾙   𒾚   𒾛   𒾜   𒾝   𒾞   𒾟  
+U+12FAx   𒾠   𒾡   𒾢   𒾣   𒾤   𒾥   𒾦   𒾧   𒾨   𒾩   𒾪   𒾫   𒾬   𒾭   𒾮   𒾯  
+U+12FBx   𒾰   𒾱   𒾲   𒾳   𒾴   𒾵   𒾶   𒾷   𒾸   𒾹   𒾺   𒾻   𒾼   𒾽   𒾾   𒾿  
+U+12FCx   𒿀   𒿁   𒿂   𒿃   𒿄   𒿅   𒿆   𒿇   𒿈   𒿉   𒿊   𒿋   𒿌   𒿍   𒿎   𒿏  
+U+12FDx   𒿐   𒿑   𒿒   𒿓   𒿔   𒿕   𒿖   𒿗   𒿘   𒿙   𒿚   𒿛   𒿜   𒿝   𒿞   𒿟  
+U+12FEx   𒿠   𒿡   𒿢   𒿣   𒿤   𒿥   𒿦   𒿧   𒿨   𒿩   𒿪   𒿫   𒿬   𒿭   𒿮   𒿯  
+U+12FFx   𒿰   𒿱   𒿲  
 
-Linear C: Cypriotic Syllabary ≈ 11th - 4th BCE see above
+Linear C: Cypriotic Syllabary ≈ 11th - 4th BCE see above  
 𐠀 𐠁 𐠂 𐠃 𐠄 a e i o u w 𐠲 𐠳 𐠴 𐠵 z 𐠼  𐠿 j 𐠅  𐠈 k, g, kh 𐠊 𐠋 𐠌 𐠍 𐠎 l 𐠏 𐠐 𐠑 𐠒 𐠓 m 𐠔 𐠕 𐠖 𐠗 𐠘 n 𐠙 𐠚 𐠛 𐠜 𐠝 ks 𐠷 𐠸 p, b, ph 𐠞 𐠟 𐠠 𐠡 𐠢 r 𐠣 𐠤 𐠥 𐠦 𐠧 s 𐠨 𐠩 𐠪 𐠫 𐠬 t, d, th 𐠭 𐠮 𐠯 𐠰 𐠱  
 
 Linear C: see [[Cretan]]  
@@ -156,11 +156,11 @@ AEGEAN :
 
 U+1008x   𐂀   𐂁   𐂂   𐂃   𐂄   𐂅   𐂆   𐂇   𐂈   𐂉   𐂊   𐂋   𐂌   𐂍   𐂎   𐂏  
 U+1009x   𐂐   𐂑   𐂒   𐂓   𐂔   𐂕   𐂖   𐂗   𐂘   𐂙   𐂚   𐂛   𐂜   𐂝   𐂞   𐂟  
-U+100Ax  𐂠   𐂡   𐂢   𐂣   𐂤   𐂥   𐂦   𐂧   𐂨   𐂩   𐂪   𐂫   𐂬   𐂭   𐂮   𐂯
-U+100Bx 𐂰   𐂱   𐂲   𐂳   𐂴   𐂵   𐂶   𐂷   𐂸   𐂹   𐂺   𐂻   𐂼   𐂽   𐂾   𐂿
-U+100Cx 𐃀   𐃁   𐃂   𐃃   𐃄   𐃅   𐃆   𐃇   𐃈   𐃉   𐃊   𐃋   𐃌   𐃍    𐃏 
-U+100Dx   𐃐   𐃑   𐃒   𐃓   𐃔   𐃕   𐃖   𐃗   𐃘   𐃙   𐃚   𐃛   𐃜   𐃝 𐃞 𐃟
-U+100Ex   𐃠   𐃡   𐃢   𐃣   𐃤   𐃥   𐃦   𐃧   𐃨   𐃩   𐃪   𐃫   𐃬   𐃭   𐃮   𐃯 
+U+100Ax  𐂠   𐂡   𐂢   𐂣   𐂤   𐂥   𐂦   𐂧   𐂨   𐂩   𐂪   𐂫   𐂬   𐂭   𐂮   𐂯  
+U+100Bx 𐂰   𐂱   𐂲   𐂳   𐂴   𐂵   𐂶   𐂷   𐂸   𐂹   𐂺   𐂻   𐂼   𐂽   𐂾   𐂿  
+U+100Cx 𐃀   𐃁   𐃂   𐃃   𐃄   𐃅   𐃆   𐃇   𐃈   𐃉   𐃊   𐃋   𐃌   𐃍    𐃏  
+U+100Dx   𐃐   𐃑   𐃒   𐃓   𐃔   𐃕   𐃖   𐃗   𐃘   𐃙   𐃚   𐃛   𐃜   𐃝 𐃞 𐃟  
+U+100Ex   𐃠   𐃡   𐃢   𐃣   𐃤   𐃥   𐃦   𐃧   𐃨   𐃩   𐃪   𐃫   𐃬   𐃭   𐃮   𐃯  
 U+100Fx   𐃰   𐃱   𐃲   𐃳   𐃴   𐃵   𐃶   𐃷   𐃸   𐃹   𐃺  
 
 L=R  
@@ -336,7 +336,7 @@ M
 𐀔	MA! 𐠔	MA 𐀔𐀲 = mash 𓄟 𓄠 𓋤 𐀔𐀏 MArsch/Mark  
 𐀖	MI µ Nvy! νvy 𓐛 𔗷 a 𓂝 अस aṃs 𔗷 𔗸 arm ⋍ 𓂟  
 𐀗	MO mono:single Manu 𐀗👈  
-𐀕 ME miel 𓆤 󲂄 󲂃 宓 mì 必 bì bee
+𐀕 ME miel 𓆤 󲂄 󲂃 宓 mì 必 bì bee  
 𐀕	MEʳ 𓍁 𐀄 𓌹 𓌸 𓌻  𐀄-𐀕 U-ME ≈ amore 𒀫 amar •calf vs Mäh   𐀕𐀙 -manner -ment! (being/habend)  
 𐀘	MU Muh:Kuh/Bos  
 𐀪	RI ER vir *renmin 亻人 rén 𐀪 rin  
@@ -391,7 +391,7 @@ R
 𐀨	REGal=LEGal 𐀨 𐚆  
 𐀨 re ⊾ rect(angle) !  
 𐀨	Rad𓇳 / Lad 𐀨   𐀥𐀨 child < puert:birth  
-𐀬 ru RUNGO rhúgkhos pig’s snout? 
+𐀬 ru RUNGO rhúgkhos pig’s snout?  
 𐀬	ru RY RW  𐀁𐀬𐀲=eryt  
 𐀬	lu	≠ ¬LA 𐀬wROng  
 𐀩	Le (re) lance ⇔ 𐀪	ri/vir 𐂀  
@@ -449,7 +449,7 @@ Zo
 𐀿	co/ka 𐀺𐀿=worko cross  
 𐀽	ze thir3? PAIR!! 𐀨R  zähne?  
 𐁙	ZU Zoon/Tier? 𐙀 cFR⋍zFR 𐁉 saffron krokus knokus  
-𐁙 ZU 𐙀 see 󲈟 󲀅 𒅆 
+𐁙 ZU 𐙀 see 󲈟 󲀅 𒅆  
 
 Special:  
 𐁌	twe tBo tibi TWO 2 tits  
@@ -757,7 +757,7 @@ cyperus	*124
 𐂮 	LB166  
 𐂯	LB167  
 𐂰	LB168  𔕬 tú • Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
-𐂰 LB168  <> 𔗧 ka 𔓊 la
+𐂰 LB168  ⇔ 𔗧 ka 𔓊 la  
 
 𐂱	LB169  
 𐂲	LB170  
@@ -1078,10 +1078,10 @@ A proposal to include oracle bone script in Unicode is being prepared.[21] Codep
 𐄾	65854	𐄾	1013E	AEGEAN MEASURE SECOND SUBUNIT  
 𐄿	65855	𐄿	1013F	AEGEAN MEASURE THIRD SUBUNIT  
 
-# Gender 𓄿 𓅱 𓅮 𓅭 𓅬
+# Gender 𓄿 𓅱 𓅮 𓅭 𓅬  
 See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship  
 
-### Gender in Linear A/B 𐀠 𐀁 𐀴
+### Gender in Linear A/B 𐀠 𐀁 𐀴  
 
 𐙫 I 𐘇 A 𐘇 a neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
@@ -1093,7 +1093,7 @@ Linear-B
 𐂊	SAU  die Sau sod! sog gilt  
 𐂋	ESAU der Eber boar pig pork  
 
-# VIR 𓆑
+# VIR 𓆑  
 𐀞 pa' fēil 非 𐀸 vn 𐀺 > vir "male" person  
 𐘂 PA male පුරුෂ puruṣa පිරිමි pirimi (IE Sinhalese) ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
 
@@ -1124,7 +1124,7 @@ Collective / Kid forms might correspond to neuter
 
 𐁒 ⋍ 𐘏 same series in Linear B/A orthography  
 
-# Mixed orthography
+# Mixed orthography  
 The linear A form 𐘠 TI (⋍ 𐀴 ti) occurs in Linear B  
 𐀥 => 𐂆 ≠ 𐂇  
 𐁒 => 𐂈 ≠ 𐂉  
@@ -1161,82 +1161,82 @@ Interestingly some ligature series extend to non-animals:
 𐋂  CARIAN LETTER ST Cζ  
 𐋃  CARIAN LETTER ST₂ Cζ ⇔ K@Hindu  
 
- 
-𐀀 LINEAR B SYLLABLE LB008 A *8
-𐀁 LINEAR B SYLLABLE LB038 E *38
-𐀂 LINEAR B SYLLABLE LB028 I *28
-𐀃 LINEAR B SYLLABLE LB061 O *61
-𐀄 LINEAR B SYLLABLE LB010 U *10
-𐀅 LINEAR B SYLLABLE LB001 DA *1
-𐀆 LINEAR B SYLLABLE LB045 DE *45
-𐀇 LINEAR B SYLLABLE LB007 DI *7
-𐀈 LINEAR B SYLLABLE LB014 DO *14
-𐀉 LINEAR B SYLLABLE LB051 DU *51
-𐀊 LINEAR B SYLLABLE LB057 JA *57
-𐀋 LINEAR B SYLLABLE LB046 JE *46
-𐀍 LINEAR B SYLLABLE LB036 JO *36
-𐀎 LINEAR B SYLLABLE LB065 JU *65
-𐀏 LINEAR B SYLLABLE LB077 KA *77
-𐀐 LINEAR B SYLLABLE LB044 KE *44
-𐀑 LINEAR B SYLLABLE LB067 KI *67
-𐀒 LINEAR B SYLLABLE LB070 KO *70
-𐀓 LINEAR B SYLLABLE LB081 KU *81
-𐀔 LINEAR B SYLLABLE LB080 MA *80
-𐀕 LINEAR B SYLLABLE LB013 ME *13
-𐀖 LINEAR B SYLLABLE LB073 MI *73
-𐀗 LINEAR B SYLLABLE LB015 MO *15
-𐀘 LINEAR B SYLLABLE LB023 MU *23
-𐀙 LINEAR B SYLLABLE LB006 NA *6
-𐀚 LINEAR B SYLLABLE LB024 NE *24
-𐀛 LINEAR B SYLLABLE LB030 NI *30
-𐀜 LINEAR B SYLLABLE LB052 NO *52
-𐀝 LINEAR B SYLLABLE LB055 NU *55
-𐀞 LINEAR B SYLLABLE LB003 PA *3
-𐀟 LINEAR B SYLLABLE LB072 PE *72
-𐀠 LINEAR B SYLLABLE LB039 PI *39
-𐀡 LINEAR B SYLLABLE LB011 PO *11
-𐀢 LINEAR B SYLLABLE LB050 PU *50
-𐀣 LINEAR B SYLLABLE LB016 QA *16
-𐀤 LINEAR B SYLLABLE LB078 QE *78
-𐀥 LINEAR B SYLLABLE LB021 QI *21
-𐀦 LINEAR B SYLLABLE LB032 QO *32
-𐀨 LINEAR B SYLLABLE LB060 RA *60
-𐀩 LINEAR B SYLLABLE LB027 RE *27
-𐀪 LINEAR B SYLLABLE LB053 RI *53
-𐀫 LINEAR B SYLLABLE LB002 RO *2
-𐀬 LINEAR B SYLLABLE LB026 RU *26
-𐀭 LINEAR B SYLLABLE LB031 SA *31
-𐀮 LINEAR B SYLLABLE LB009 SE *9
-𐀯 LINEAR B SYLLABLE LB041 SI *41
-𐀰 LINEAR B SYLLABLE LB012 SO *12
-𐀱 LINEAR B SYLLABLE LB058 SU *58
-𐀲 LINEAR B SYLLABLE LB059 TA *59
-𐀳 LINEAR B SYLLABLE LB004 TE *4
-𐀴 LINEAR B SYLLABLE LB037 TI *37
-𐀵 LINEAR B SYLLABLE LB005 TO *5
-𐀶 LINEAR B SYLLABLE LB069 TU *69
-𐀷 LINEAR B SYLLABLE LB054 WA *54
-𐀸 LINEAR B SYLLABLE LB075 WE *75
-𐀹 LINEAR B SYLLABLE LB040 WI *40
-𐀺 LINEAR B SYLLABLE LB042 WO *42
-𐀼 LINEAR B SYLLABLE LB017 ZA *17
-𐀽 LINEAR B SYLLABLE LB074 ZE *74
-𐀿 LINEAR B SYLLABLE LB020 ZO *20
-𐁀 LINEAR B SYLLABLE LB025 A2 *25
-𐁁 LINEAR B SYLLABLE LB043 A3 *43
-𐁂 LINEAR B SYLLABLE LB085 AU *85
-𐁃 LINEAR B SYLLABLE LB071 DWE *71
-𐁄 LINEAR B SYLLABLE LB090 DWO *90
-𐁅 LINEAR B SYLLABLE LB048 NWA *48
-𐁆 LINEAR B SYLLABLE LB029 PU2 *29
-𐁇 LINEAR B SYLLABLE LB062 PTE *62
-𐁈 LINEAR B SYLLABLE LB076 RA2 *76
-𐁉 LINEAR B SYLLABLE LB033 RA3 *33
-𐁊 LINEAR B SYLLABLE LB068 RO2 *68
-𐁋 LINEAR B SYLLABLE LB066 TA2 *66
-𐁌 LINEAR B SYLLABLE LB087 TWE *87
-𐁍 LINEAR B SYLLABLE LB091 TWO *91
- 
+
+𐀀 LINEAR B SYLLABLE LB008 A *8  
+𐀁 LINEAR B SYLLABLE LB038 E *38  
+𐀂 LINEAR B SYLLABLE LB028 I *28  
+𐀃 LINEAR B SYLLABLE LB061 O *61  
+𐀄 LINEAR B SYLLABLE LB010 U *10  
+𐀅 LINEAR B SYLLABLE LB001 DA *1  
+𐀆 LINEAR B SYLLABLE LB045 DE *45  
+𐀇 LINEAR B SYLLABLE LB007 DI *7  
+𐀈 LINEAR B SYLLABLE LB014 DO *14  
+𐀉 LINEAR B SYLLABLE LB051 DU *51  
+𐀊 LINEAR B SYLLABLE LB057 JA *57  
+𐀋 LINEAR B SYLLABLE LB046 JE *46  
+𐀍 LINEAR B SYLLABLE LB036 JO *36  
+𐀎 LINEAR B SYLLABLE LB065 JU *65  
+𐀏 LINEAR B SYLLABLE LB077 KA *77  
+𐀐 LINEAR B SYLLABLE LB044 KE *44  
+𐀑 LINEAR B SYLLABLE LB067 KI *67  
+𐀒 LINEAR B SYLLABLE LB070 KO *70  
+𐀓 LINEAR B SYLLABLE LB081 KU *81  
+𐀔 LINEAR B SYLLABLE LB080 MA *80  
+𐀕 LINEAR B SYLLABLE LB013 ME *13  
+𐀖 LINEAR B SYLLABLE LB073 MI *73  
+𐀗 LINEAR B SYLLABLE LB015 MO *15  
+𐀘 LINEAR B SYLLABLE LB023 MU *23  
+𐀙 LINEAR B SYLLABLE LB006 NA *6  
+𐀚 LINEAR B SYLLABLE LB024 NE *24  
+𐀛 LINEAR B SYLLABLE LB030 NI *30  
+𐀜 LINEAR B SYLLABLE LB052 NO *52  
+𐀝 LINEAR B SYLLABLE LB055 NU *55  
+𐀞 LINEAR B SYLLABLE LB003 PA *3  
+𐀟 LINEAR B SYLLABLE LB072 PE *72  
+𐀠 LINEAR B SYLLABLE LB039 PI *39  
+𐀡 LINEAR B SYLLABLE LB011 PO *11  
+𐀢 LINEAR B SYLLABLE LB050 PU *50  
+𐀣 LINEAR B SYLLABLE LB016 QA *16  
+𐀤 LINEAR B SYLLABLE LB078 QE *78  
+𐀥 LINEAR B SYLLABLE LB021 QI *21  
+𐀦 LINEAR B SYLLABLE LB032 QO *32  
+𐀨 LINEAR B SYLLABLE LB060 RA *60  
+𐀩 LINEAR B SYLLABLE LB027 RE *27  
+𐀪 LINEAR B SYLLABLE LB053 RI *53  
+𐀫 LINEAR B SYLLABLE LB002 RO *2  
+𐀬 LINEAR B SYLLABLE LB026 RU *26  
+𐀭 LINEAR B SYLLABLE LB031 SA *31  
+𐀮 LINEAR B SYLLABLE LB009 SE *9  
+𐀯 LINEAR B SYLLABLE LB041 SI *41  
+𐀰 LINEAR B SYLLABLE LB012 SO *12  
+𐀱 LINEAR B SYLLABLE LB058 SU *58  
+𐀲 LINEAR B SYLLABLE LB059 TA *59  
+𐀳 LINEAR B SYLLABLE LB004 TE *4  
+𐀴 LINEAR B SYLLABLE LB037 TI *37  
+𐀵 LINEAR B SYLLABLE LB005 TO *5  
+𐀶 LINEAR B SYLLABLE LB069 TU *69  
+𐀷 LINEAR B SYLLABLE LB054 WA *54  
+𐀸 LINEAR B SYLLABLE LB075 WE *75  
+𐀹 LINEAR B SYLLABLE LB040 WI *40  
+𐀺 LINEAR B SYLLABLE LB042 WO *42  
+𐀼 LINEAR B SYLLABLE LB017 ZA *17  
+𐀽 LINEAR B SYLLABLE LB074 ZE *74  
+𐀿 LINEAR B SYLLABLE LB020 ZO *20  
+𐁀 LINEAR B SYLLABLE LB025 A2 *25  
+𐁁 LINEAR B SYLLABLE LB043 A3 *43  
+𐁂 LINEAR B SYLLABLE LB085 AU *85  
+𐁃 LINEAR B SYLLABLE LB071 DWE *71  
+𐁄 LINEAR B SYLLABLE LB090 DWO *90  
+𐁅 LINEAR B SYLLABLE LB048 NWA *48  
+𐁆 LINEAR B SYLLABLE LB029 PU2 *29  
+𐁇 LINEAR B SYLLABLE LB062 PTE *62  
+𐁈 LINEAR B SYLLABLE LB076 RA2 *76  
+𐁉 LINEAR B SYLLABLE LB033 RA3 *33  
+𐁊 LINEAR B SYLLABLE LB068 RO2 *68  
+𐁋 LINEAR B SYLLABLE LB066 TA2 *66  
+𐁌 LINEAR B SYLLABLE LB087 TWE *87  
+𐁍 LINEAR B SYLLABLE LB091 TWO *91  
+
 
 Slightly adjusted:  
 𐘇 HA  𐘡 HE  𐘚 HI  𐘵 HO   𐘉 HU  

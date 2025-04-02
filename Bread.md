@@ -2,10 +2,10 @@
 
 𓃀 𓂧 𓏏 𓇣 | emmer | бурдук burduk (grain, crop) ⇔ flour bread ⇔ barley? pšeńca?  
 
-𓂋 𓏏 𓎛 𓍕 | blockhouse | rooti sameeye (lit. bread maker)
-𓂋 𓏏 𓎛 𓏏 𓏮 𓍕 𓀀 | baker | πrot / burot => Brot <= bu.rooti = bread @ Somali
+𓂋 𓏏 𓎛 𓍕 | blockhouse | rooti sameeye (lit. bread maker)  
+𓂋 𓏏 𓎛 𓏏 𓏮 𓍕 𓀀 | baker | πrot / burot => Brot <= bu.rooti = bread @ Somali  
 
-# dough
+# dough  
 [𓏏](𓏏)  
 [[𓏐]]  
 [[𓏑]]  
@@ -14,9 +14,9 @@
 
 𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] product > fret > food  
 𒌑 ≈ 𒋰𒐈𒋰 prado "pasture" 𓇐 𓇏 ☑  
-𒌑 ≈ 𒋰𒐈𒋰 bread 
+𒌑 ≈ 𒋰𒐈𒋰 bread  
 
-# wildcard "bread"
+# wildcard "bread"  
 𒀸 aš 𓏏 عيش ʿēš "bread" < հաց hacʿ ⴰⵖⵔⵓⵎ aɣrum  
 𒀸 TA 𓏏 Teig  тамак tamak dough flour bread  
 𒀸 INA ≈ нан نان nan "bread" π.INA pan 𒀸𒀸 aš.INA 𒊺 ; 𒊺𒌁	ašnan; ašnan₂	grain	cereals  

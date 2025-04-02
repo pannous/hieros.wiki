@@ -1,4 +1,4 @@
-[[𒈦]] SA₉ semi 1/2 MAŠ meso "half; middle, center"
+[[𒈦]] SA₉ semi 1/2 MAŠ meso "half; middle, center"  
 [𓏶](𓏶) [[center]] 中忠心脏  
 [[core]] [[𓐍]][[𓂋]]𓏏𓏛𓏥𓄣 court heart [[𓄣]]  
 𓌨 [[𓂋]] core Kern ядро́ jadró центр centre [[Center]] середи́на seredína  
@@ -9,4 +9,4 @@
 centipede = cenpod[𓊃](𓊃)𓊪𓅮!  
 [𓊃](𓊃) [con](CON)  
 
-𓁷 𓄣 | in the middle, midst | 𒆠𒆗 qé-reb "in(side) / in(to) the core" inside, (in)midst 𒉠 ᶜURUB₄ •qarbal 
+𓁷 𓄣 | in the middle, midst | 𒆠𒆗 qé-reb "in(side) / in(to) the core" inside, (in)midst 𒉠 ᶜURUB₄ •qarbal  

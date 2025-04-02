@@ -1,22 +1,22 @@
 tag < [[track]]  
 
-𐘾	KA > 𐤈 > 𐀤 Θ Ѳ ѳ Ⱚ 𐤕 ተ Thita theta THA TA T
+𐘾	KA > 𐤈 > 𐀤 Θ Ѳ ѳ Ⱚ 𐤕 ተ Thita theta THA TA T  
 
 [[𓏴]] tau:[[token]]:tag:tick טייג  
 
-𓌥 𐀆 𐘦 𐀆𐀓𐀶 δεκτυ 𒊓𒆕𒀀 "net"  (toga, hair-net, fishing-net) √[[tag]]
+𓌥 𐀆 𐘦 𐀆𐀓𐀶 δεκτυ 𒊓𒆕𒀀 "net"  (toga, hair-net, fishing-net) √[[tag]]  
 
-𒋳 TAG
-𒁖 TAG2
-𒋺 TAG₄ ≈ 𒍠 ZAG 
+𒋳 TAG  
+𒁖 TAG2  
+𒋺 TAG₄ ≈ 𒍠 ZAG  
 
 [[𒌓]] Tag  
 
 [[𒋰]] double tag together  
 
-𒋾 TIᵍʳ taxon τάξις táxis "order" <> 𓐮 τόξον tóxon “bow” vs arrow
+𒋾 TIᵍʳ taxon τάξις táxis "order" ⇔ 𓐮 τόξον tóxon “bow” vs arrow  
 
-𒋳	TAG thigh ≈ 𒌇𒈾 tuk-na [[Tuch]]
+𒋳	TAG thigh ≈ 𒌇𒈾 tuk-na [[Tuch]]  
 
 [[𒋳]] 𓏏𓉔𓂾	touch,attack  
 
@@ -34,6 +34,6 @@ tag < [[track]]
 𒋼  TEĜ3 •attach (Akk. ţehû)  
 [[𒋼]]  TEĜ [[tag]] : ornament !  
 
-0x0338	824	COMBINING LONG SOLIDUS OVERLAY	̸  << click before
+0x0338	824	COMBINING LONG SOLIDUS OVERLAY	̸  << click before  
 
-o => o̸ ≠ ø
+o => o̸ ≠ ø  

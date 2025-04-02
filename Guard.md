@@ -1,6 +1,6 @@
-# 𓐍 𓂤 𓏏 𓏛 𓏥 guard > ward
-𓀸 𓐍 𓏏 𓏛 𓏥 | overseer, administrator | guard kurator
-𓀸 𓄿 𓅱 𓂡 𓏏 𓏮 | guard, ward |
+# 𓐍 𓂤 𓏏 𓏛 𓏥 guard > ward  
+𓀸 𓐍 𓏏 𓏛 𓏥 | overseer, administrator | guard kurator  
+𓀸 𓄿 𓅱 𓂡 𓏏 𓏮 | guard, ward |  
 [[𓂤]]  
 𓉗 hut 𓊀 gate [[guard]] 𓉔 gard “house”@Gothic > garden, yard  
 [[𓉕]]  
@@ -11,24 +11,24 @@
 [[𓄣]] [[care]] ™  
 [[󳈓]] guard ⇔ 𓎼 𓅱 𓃒 gaw "cow" 󳈒 󳈓 󳈔 󳈕 󳈖 [[herd]] < 𓃒  
 [[𓊏]] 𓈙 𓊃 𓊪 𓊏 [[separate]] ⲥⲃⲑⲁⲓⲟⲩ ↔ ⲥⲟⲃⲧ fences ⇔ 𓊏 𓊪 𓇹 seventh  
-𒊺 še < dix 10 in 𒆠𒊺𒅕 ki.δe.er גידר gidér Gatter çitle cercar clôture "fence" <> [[close]]ure 
-[[𓂋]] PIE wer "be/make wary/aware " in wehr 𓁹 ὁράω οὖρος watch ὤρα care [[guard]]
-[[𓊮]] fire 'boil' PIE wer <> ^^ fire guard
+𒊺 še < dix 10 in 𒆠𒊺𒅕 ki.δe.er גידר gidér Gatter çitle cercar clôture "fence" ⇔ [[close]]ure  
+[[𓂋]] PIE wer "be/make wary/aware " in wehr 𓁹 ὁράω οὖρος watch ὤρα care [[guard]]  
+[[𓊮]] fire 'boil' PIE wer ⇔ ^^ fire guard  
 
 [[𒆤]] GEᵈ [[𓊀]] gate < guard < [[court]] > [[𒆤]] KIT [[𒆍]] káᵗ 口 kǒu  
-[[𒄄]] GI₄ [[guard]] in 𒅖𒄄	sahar-gi₄	dust-guard
+[[𒄄]] GI₄ [[guard]] in 𒅖𒄄	sahar-gi₄	dust-guard  
 [[𒃼]] 𒃼𒁺	gar₃-du	gardu guard, soldier	#qardu [[guerre]]  
-[[𒆸]] GUR₄ guard 𒆸 LAGAB "block" •gab "rail, fence, side-wall"
+[[𒆸]] GUR₄ guard 𒆸 LAGAB "block" •gab "rail, fence, side-wall"  
 
 
-[[𒃡]] ʷur₃ Wehr [[ward]]
+[[𒃡]] ʷur₃ Wehr [[ward]]  
 
-[[𒌶]] ʷURIN wehren "guard"
+[[𒌶]] ʷURIN wehren "guard"  
 
 
 [[𒂕]] ⋍ 𒌈 egir₄ [[guard]] ≈ cored : Wehr ≈ weir ☑  
 
-𒊥 gud₂ 𒄞𒌓 gu₄ʳud guard "hero, warrior" "jump, escape"
+𒊥 gud₂ 𒄞𒌓 gu₄ʳud guard "hero, warrior" "jump, escape"  
 
 [[𒋼]] GALLAx GALLAₓ 𒋼𒇲 GALLA "guard" “policeman”  
 
@@ -37,7 +37,7 @@
 [[𒀴]] ʷARAD ward < guard  
 
 
-in 𐀃-𐀄-𐀬-𐀵 oᵍu-ru-to a [[guard]] ( 𐀃 𐀄 ≈ 𒀀𒀀 aqua οὐ a¬ )
+in 𐀃-𐀄-𐀬-𐀵 oᵍu-ru-to a [[guard]] ( 𐀃 𐀄 ≈ 𒀀𒀀 aqua οὐ a¬ )  
 
 
 𒃮 TUḪ as suffix “do'er” 𓀜 -ter -do'er -does -dus -tus in  
@@ -139,16 +139,16 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 
 𒀀𒌅	a-tu	doorkeeper?	a priest or cultic functionary 	ward a'guard  
 
-𒃥	GA₂×ŠE #qarītu guard  storeroom	#usi	 GA·ŠE ᵍusi casa ᡥᠠᡧᠠ haša "storeroom" <> haus chânyi 储藏室 chǔcángshì 
+𒃥	GA₂×ŠE #qarītu guard  storeroom	#usi	 GA·ŠE ᵍusi casa ᡥᠠᡧᠠ haša "storeroom" ⇔ haus chânyi 储藏室 chǔcángshì  
 
-𒂵𒊑𒁴 qá-ri-tim guarding
-𒂵𒊑𒁴 storeroom
+𒂵𒊑𒁴 qá-ri-tim guarding  
+𒂵𒊑𒁴 storeroom  
 
-𒂗 ᵇensi 𓆤 Bonze 𒉺𒋼𒋛𒃻 Patesi ≈ [[puzur]] 𓆥 Potentat  ⲡⲁⲅⲁⲣⲭⲟⲥ pagarkhos ⲉⲡⲁⲣⲭⲟⲥ eparkhos
+𒂗 ᵇensi 𓆤 Bonze 𒉺𒋼𒋛𒃻 Patesi ≈ [[puzur]] 𓆥 Potentat  ⲡⲁⲅⲁⲣⲭⲟⲥ pagarkhos ⲉⲡⲁⲣⲭⲟⲥ eparkhos  
 
-𓇋 𓂧 𓂋 𓎩 𓃒 𓏥 | herd of animals | עֵדֶר eder deer 𓂧 𓂋 𓄛 [[taur]] sürü@Turk
-𓎩 𓂋 𓃒 𓈓 | herd of animals | עֵדֶר eder gather @ Gatter guard
+𓇋 𓂧 𓂋 𓎩 𓃒 𓏥 | herd of animals | עֵדֶר eder deer 𓂧 𓂋 𓄛 [[taur]] sürü@Turk  
+𓎩 𓂋 𓃒 𓈓 | herd of animals | עֵדֶר eder gather @ Gatter guard  
 
 
-𓄞 𓂧 𓂝 𓈖 ≈ guardian in 
-𓁹 𓄞 𓂧 𓂝 𓈖 𓈖 𓐍 𓀔 𓈖 | act as guardian to (a minor) |
+𓄞 𓂧 𓂝 𓈖 ≈ guardian in  
+𓁹 𓄞 𓂧 𓂝 𓈖 𓈖 𓐍 𓀔 𓈖 | act as guardian to (a minor) |  

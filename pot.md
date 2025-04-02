@@ -1,5 +1,5 @@
-𓃀 𓇋 𓏏 𓎸 •pot ποτήρ potḗr ⲁⲫⲟⲧ aphot "vase" Topf deep [[reverse]] <> [[cup]] [[jar]]
-𓃀 𓈞 𓏏 𓎸
+𓃀 𓇋 𓏏 𓎸 •pot ποτήρ potḗr ⲁⲫⲟⲧ aphot "vase" Topf deep [[reverse]] ⇔ [[cup]] [[jar]]  
+𓃀 𓈞 𓏏 𓎸  
 
 𜎯 pi pithos 𜎰 po pot  
 𔕷 pa pot beaker base vase  
@@ -24,7 +24,7 @@
 [𓊛](𓊛) boat  
 𓎯 𓏏 𓏏		(divinity) Bastet Ⲟⲩⲃⲁⲥⲧⲉ [[𓎯]]  
 
-𓃀 𓇋 𓏏 | vase (in oval form) | pot / bathe / vase
+𓃀 𓇋 𓏏 | vase (in oval form) | pot / bathe / vase  
 
 𒋼𒀀 𒉺𒌅 	kar pa-tu  
 𒋼𒀀 𒉺𒌅 	(clay) pot  
@@ -90,8 +90,8 @@ garnek ⇔ garen
 
 
 [[pot]]  
-𓊃 𓈖 𓃀 𓏏 𓎿 | jar | Zinn-Pot צִנְצֶנֶת tzintzénet
+𓊃 𓈖 𓃀 𓏏 𓎿 | jar | Zinn-Pot צִנְצֶנֶת tzintzénet  
 
-ποτήρ Bottich π𓎡 ? 
+ποτήρ Bottich π𓎡 ?  
 
-𓃀 𓈞 𓏏 𓎸 | beer vessel | 𓃀𓈞beer… bründ ⇔ brand-wein pot
+𓃀 𓈞 𓏏 𓎸 | beer vessel | 𓃀𓈞beer… bründ ⇔ brand-wein pot  

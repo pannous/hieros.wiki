@@ -5,7 +5,7 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 𓊪 𒇥 PÚ pool "source" ≈ 𒆸 in  
 𓊪 𒇥 bu4 botany phyto 𒄀𒆸 [canabis](cane) 𒌑𒀀𒇥𒋙 “plant”  
 𓊪 𑀩 b @ Brahmi vs π 𑀪 𓉐 bh  
-𓊪 П п phe 𐩰 FE 
+𓊪 П п phe 𐩰 FE  
 
 𓊪 ≈ պ ⰱ in hieratic! ⇔ 𐎜 𓇏 𓇐 bog  𓆷 ⇔ 𓋴𓃀𓏘 ше́па ⇔ 𐘫  
 
@@ -15,7 +15,7 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 𓊪 ≈ 𓐦 pair  
 𓊪 ≈ 𓏡 bottle  
 𓊪 ≈ 𓏐 ≈ 𓏑 bake- ?  
-𓊪 ≈ 𓍏 𓍐 𓌂 pounce beat power ?
+𓊪 ≈ 𓍏 𓍐 𓌂 pounce beat power ?  
 𓊪 ≈ ph ≈ [[𓇦]]	flax  
 
 𓊪 ≈ 𓊗 pie  
@@ -28,7 +28,7 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 
 [[𓉐]] ≈ π ⋍ Ⲡ ⲡ ⋍ 𓊪 𓅮 𓄿 ⋍ 𓃀 𓍢 𓇩  
 
-[[𓄊]] 𓄈 𓄉 𓄊 ≈ P in [[puzur]] 𓍏 𓍐 𓌂 [[power]]
+[[𓄊]] 𓄈 𓄉 𓄊 ≈ P in [[puzur]] 𓍏 𓍐 𓌂 [[power]]  
 
 𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  
 
@@ -90,4 +90,4 @@ PU2	| [[𒇥]] | [PUR] pool [[𓊪]]
 
 𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  
 
-𐩰 FE ເພັດ phet वज्र padamar Brillant "diamont"
+𐩰 FE ເພັດ phet वज्र padamar Brillant "diamont"  

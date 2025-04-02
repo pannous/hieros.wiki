@@ -9,8 +9,8 @@ bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ⋍  وَتِد watid “stake, peg, r
 
 𓋴 𓃀 𓇼 𓏤 | •bright | •white "wise" sophists 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος  
 
-𒌓 bar [[bright]]
-𒌓 #peṣûm weiß
+𒌓 bar [[bright]]  
+𒌓 #peṣûm weiß  
 
 𓌉 𓃀 𐤋𐤁𐤍 lbn /laban/ white  
 
@@ -121,4 +121,4 @@ Balkan Black baltic white : northern ambivalence between endless white nights an
 𓌉 𓏏 𓋑 | the White Crown | White Crown ®  
 𓌉 𓏏 𓋳 | white linen | white Tuch  
 
-𓇼 𓍯 𓄿 𓅱 𓇳 𓏮 | tomorrow, the morrow | צַפְרָא ṣap̄ərā ܨܲܦܪܵܐ ṣaprā أَصْفَر ʔaṣfar “yellow” white
+𓇼 𓍯 𓄿 𓅱 𓇳 𓏮 | tomorrow, the morrow | צַפְרָא ṣap̄ərā ܨܲܦܪܵܐ ṣaprā أَصْفَر ʔaṣfar “yellow” white  

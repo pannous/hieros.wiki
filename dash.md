@@ -1,34 +1,34 @@
 𒁹 𒀹 𒀸 𒍻 𒑠 𒌀 𒇺 𒋙 𒑟 [[𓏤]] [[𓏯]] [[𓏰]] [[𓏺]] [[𒀸]] [[aš]] ⇔ [[𒁹]][[𒁹]] dash  
 𒁹 [[𒁹]] dash diš dis 𒀸 aš ⇔ [[dagger]] 𓄑 𓏤  
 
-[[Numbers]]
-𒁹 : 𒐕 10 : 60
-󲆭 : 󲇡  1 : 100
+[[Numbers]]  
+𒁹 : 𒐕 10 : 60  
+󲆭 : 󲇡  1 : 100  
 
-𒁹 ≈ 𓏏 in early text of Fara & Abu Salabikh
+𒁹 ≈ 𓏏 in early text of Fara & Abu Salabikh  
 
 𓊌 таш taš dutse@Hausa 𒎎 𒁕𒄤 dagaz tas@Turk le'dash λίθος líthos stone ⋍ taš.on  
 𓏏 𓈙 𓃀 𓏴 smash  
 
-𒁹 ana 1 ein 𓈖 an 𒀸 aš  ( article and directive )
+𒁹 ana 1 ein 𓈖 an 𒀸 aš  ( article and directive )  
 
 𒁹 should have a numeric value of 5 (1,a,b,c,d?) because  
 𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem 2*5 )  
 𒁹𒁹 ≈ 𐎕 ≈ 𒈫 ≈ 𜎄 Zain 10 ≈ 𒁹+𒀸 ≈ 十 shí ( shu+yi 丨一 )  
 𒍝 ća wie 𐎇 CETA [𒈫](𒅆) second 𐎕 Sade Zain 𐎑ZU 𐏂SSA  
 
-𒁹 dash belongs to a series of number (lacking from unicode)
-𒁹 dent :
-𒁹 ≈ 𓎆 ≈ 𒌋 10  graphically also other nicks, notches and scores
-𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10 𒄑𒈫 30*2 ĝeš₂
-𒐕 g̃eš ≈ soiš ≈ soix in soixante :
-𒐕 𒌋𒐊 soixante-dix-cinq 75 french counting 
+𒁹 dash belongs to a series of number (lacking from unicode)  
+𒁹 dent :  
+𒁹 ≈ 𓎆 ≈ 𒌋 10  graphically also other nicks, notches and scores  
+𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10 𒄑𒈫 30*2 ĝeš₂  
+𒐕 g̃eš ≈ soiš ≈ soix in soixante :  
+𒐕 𒌋𒐊 soixante-dix-cinq 75 french counting  
 
-𒐞  GESHU 600 
+𒐞  GESHU 600  
 
-𒑰 dis/daš dies/das word divider <> [[article]]
+𒑰 dis/daš dies/das word divider ⇔ [[article]]  
 
-𒑰 dis -[[ty]] in 𒊩 𒑰 saldis 
+𒑰 dis -[[ty]] in 𒊩 𒑰 saldis  
 
 𒀹 ASH ZIDA TENU  
 𒀺 ASH KABA TENU  

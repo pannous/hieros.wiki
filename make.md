@@ -2,15 +2,15 @@
 𓁹 ⇔ 𒄿𒉡 	eyeⁿ, job  
 𓁹 ⲓⲣⲓ [[faire]]  
 
-𒈠 MA ≈ 目	 mù ≈ 𓁹 moy/mir in -𒈠 [[make]] [[𒈠]] suffix [[𓌵]]
+𒈠 MA ≈ 目	 mù ≈ 𓁹 moy/mir in -𒈠 [[make]] [[𒈠]] suffix [[𓌵]]  
 
-𒈬 MU- [[ma]] make prefix 𒈬𒍢𒅕 mu.ṣi-ir (make) exalt < 𒋛𒊒 si-ru exalted 
+𒈬 MU- [[ma]] make prefix 𒈬𒍢𒅕 mu.ṣi-ir (make) exalt < 𒋛𒊒 si-ru exalted  
 
 𒋾 TI ⋍ 𒅆 SI see (after it)  
 𒋾 TI to do [[𓁹]] 𒁕𒀀𒌋𒄿𒅖 	/dāuīs/ "eye" video :  
 𒀀𒋾	  /ati/	aja- [[make]]@Luwian 𓁹 •eye [Hittite aia-]  
 
-𒄠𒄷𒌨 am-hu-ur macher "invoke"
+𒄠𒄷𒌨 am-hu-ur macher "invoke"  
 
 𓅓 **im** Tanze —> danc**ing**  
 𓅓 **am** Tanzen —> danc**ing**  
@@ -40,7 +40,7 @@ mai- Hausa adjective prefix:  mai dauɗa = dirty
 marr frymë  ⋍ make breath ⇔ πνεῦμα  [[RN]]  
 
 
-# bound suffix -𓅓
+# bound suffix -𓅓  
 -mak -mek -ma as bound verb form:  
 𓈝 𓅓 𓂻  S-ar.ma 𔑙 /SARMA/ 𔑚 /SARMA₂/ ⇔ [[march]]  𓐛 𓊃 𓂻 march  
 𓋴 𓆓 𓄔 𓅓 #sḏmᵃ hear < 𓄔 /tummān/ 𒌈𒈠𒀀𒀭 ear@Luwian [[causative]]  
@@ -60,7 +60,7 @@ https://en.wiktionary.org/wiki/marr_frym%C3%AB
 
 مَهَارَة mahāra skill  
 
-süpürmək sauber-mach sweep
+süpürmək sauber-mach sweep  
 
-A rare reflection of the common -mak (make) suffix may be found in 
-𒋾𒆪𒋾𒆪𒈠𒂊	ti-ku-ti-ku-ma-e	tikutikumae	bird-cry 				
+A rare reflection of the common -mak (make) suffix may be found in  
+𒋾𒆪𒋾𒆪𒈠𒂊	ti-ku-ti-ku-ma-e	tikutikumae	bird-cry  

@@ -10,7 +10,7 @@
 𒋡𒇻 	qa-lu qualm ⇔ kokeln  
 𒋡𒇻 	burn,  to roast  
 
-[[𒁲]] (šul-mu) 𓇺 calm [[salam]]
+[[𒁲]] (šul-mu) 𓇺 calm [[salam]]  
 𒁲 (šul-mu) سَلَام salām silence  
 𓐍𓂋[[𓊤]] cry vs [[𓎼]]𓂋𓀁 calm  
 

@@ -1,10 +1,10 @@
 [[𓂝]] Kante > [[Hand]] quant count quint [[5]] quaddel 𒂠 ḫun™  
 
-𒆂	𒅗𒋃 𒅗𒁺 KA.DU "Kante"
-𒆂	KA×ŠID "side"	giguru "edge"
-𒆂	KA×ŠID Kuss-HAND	kúš-ū	kuč-ˈa	kȕč	kuq-e@ Omotic
+𒆂	𒅗𒋃 𒅗𒁺 KA.DU "Kante"  
+𒆂	KA×ŠID "side"	giguru "edge"  
+𒆂	KA×ŠID Kuss-HAND	kúš-ū	kuč-ˈa	kȕč	kuq-e@ Omotic  
 
-𒋗𒁹 ≈ 𒋗𒈫 qati qātu ᵏHand Kante SUḪUB3 𒄾 •qāthu ≈ kúš-ū
+𒋗𒁹 ≈ 𒋗𒈫 qati qātu ᵏHand Kante SUḪUB3 𒄾 •qāthu ≈ kúš-ū  
 
 𔐰 child Göre ⋍ 𓂧 χειρό  
 𔐱 child Kind ⋍ 𓂝 Kante  
@@ -22,7 +22,7 @@ HAND 汉汗 < KANTE > 𒂵𒋾 qá-ti Quaddeln
 HAND 汉汗 < KANTE > kàn 看 gani ku.kan gucken  
 HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त hásta < *ȷ́ʰásta *ǵʰés-to- Geste  
 
-𓂝 𓊪 𓆷 𓄿 𓇋 𓇋 𓆣 | beetle | ḫanphusae الخنفسة < خنافس خَنَافِس ḵanāfis
+𓂝 𓊪 𓆷 𓄿 𓇋 𓇋 𓆣 | beetle | ḫanphusae الخنفسة < خنافس خَنَافِس ḵanāfis  
 
 𒋡𒌅 	qa-tu 	hand, end, to come to an end, finish  
 
@@ -35,11 +35,11 @@ HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त h
 𒂠 ḫun ⋍ [[𓃹]] [[sein]]  
 
 
-# Hand Kante
-𓆓 𓈖 𓎛 𓆃 ⲧⲉⲛϩ тамэ tāmă janāḥ дамэ dāmă ডানা ḍana djanat جَنَاح 
+# Hand Kante  
+𓆓 𓈖 𓎛 𓆃 ⲧⲉⲛϩ тамэ tāmă janāḥ дамэ dāmă ডানা ḍana djanat جَنَاح  
 𓂧 𓈖 𓎛 𓆃  kənf ክንፍ  (wing) ganat كَنَف kanaf қанат kanat כָּנָף kanáf 𐎋𐎐𐎔 ⇔  
 
-𒀉 Hand : Kante in
-𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ʰañida ≈ agida 𒀉𒁍𒁕  A-gid₂da !
-𓎛 𓈖 𓇋 𓇋 𓏏 | spear | חֲנִית khanít κοντάριον kontárion tir 𒋾 ++
+𒀉 Hand : Kante in  
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ʰañida ≈ agida 𒀉𒁍𒁕  A-gid₂da !  
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear | חֲנִית khanít κοντάριον kontárion tir 𒋾 ++  
 𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ה חֲנִית ḫe khanít > 𐀁𐀐𐀯    ʰe-keⁿsi έγχενσι  

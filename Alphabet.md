@@ -2,20 +2,20 @@ As the Sumerian and Egyptian early dynasties share [common](https://en.wikipedia
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Tableta_con_trillo.png)  
 Kish tablet 3500 BC  
 
-The development of scripts is closely linked with the "secondary products" revolution: wool, clothing, metals, honey, bread, oil, beer, textiles, garments, rope, mats, carpets, furniture, jewelry, tools, perfume—all of these things and many more needed to be accounted for. The number of types of tokens in use ballooned to 250 by 3300 BCE and over a thousand after 3000 BCE, followed by a reform in which many complicated signs where abandoned.
+The development of scripts is closely linked with the "secondary products" revolution: wool, clothing, metals, honey, bread, oil, beer, textiles, garments, rope, mats, carpets, furniture, jewelry, tools, perfume—all of these things and many more needed to be accounted for. The number of types of tokens in use ballooned to 250 by 3300 BCE and over a thousand after 3000 BCE, followed by a reform in which many complicated signs where abandoned.  
 
-The earliest attested ordering of signs are [[Halaham]] and [[Abjad]]s.
-We follow Gardingers and Schneiders view that these likely have deep origins in at least the Middle Kingdom if not early Pharaonic times.
+The earliest attested ordering of signs are [[Halaham]] and [[Abjad]]s.  
+We follow Gardingers and Schneiders view that these likely have deep origins in at least the Middle Kingdom if not early Pharaonic times.  
 
-Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc) are ultimately derived from the Egyptian syllable-extended alphabet and/or the pure [[Ugaritic]] alphabet of 1400BC. 
-<!-- The brilliance of the Egyptian alphabet is that they uses common Sumerian signs and applied them in a free standing, non [[determinant]] way.   -->
+Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc) are ultimately derived from the Egyptian syllable-extended alphabet and/or the pure [[Ugaritic]] alphabet of 1400BC.  
+<!-- The brilliance of the Egyptian alphabet is that they uses common Sumerian signs and applied them in a free standing, non [[determinant]] way.   -->  
 
-[[Akkadian]] [[Greek]] [[Coptic]] [[Gothic]] alphabets show similar traces of [[silent]] components.
-[[alphabetic change]]
+[[Akkadian]] [[Greek]] [[Coptic]] [[Gothic]] alphabets show similar traces of [[silent]] components.  
+[[alphabetic change]]  
 
-We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.
+We mostly follow the [conventional reading](https://en.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#Table_of_transliteration_schemes) of the signs, with the exception of letter 'f' pth [𓆑](𓆑) vs [𓇋](𓇋)e.  
 
-𓂝 𓃀 𓍿 𓏏 𓂧 𓇋 𓇋 𓎼 𓉔 𓇋 𓆳 𓎡 𓐍 𓏯 𓅓 𓈖 𓏲 𓊪 𓏘 𓂋 𓍯 𓋴 𓏏 𓅱 𓅳 𓏴 𓏭 𓊃 + 𓄿 𓎛 𓈙
+𓂝 𓃀 𓍿 𓏏 𓂧 𓇋 𓇋 𓎼 𓉔 𓇋 𓆳 𓎡 𓐍 𓏯 𓅓 𓈖 𓏲 𓊪 𓏘 𓂋 𓍯 𓋴 𓏏 𓅱 𓅳 𓏴 𓏭 𓊃 + 𓄿 𓎛 𓈙  
 
 The following are the most frequent signs of the hieroglyphics ordered by the modern roman alphabet. For the complete sign list see [Gardinger signs](Gardiner-signs). You can search and enter those signs with the online [Dictionary/Keyboard](http://hieros.pannous.com/)  
 
@@ -31,7 +31,7 @@ E|[𓇋](𓇋)|fEather 𓏭|fEδer leicht (V)ι,e,i,a,ey ו ee↔i
 F|[𓇋](𓇋)|Fieder[𓆑](𓆑)|𓇏fen 𓇌Viper phython=PhSn=:ϝn φϑظ  
 G|[𓎼](𓎼)|Ɠiebel[𓏘](𓏘)|Kübel piK γ,κ,Γ,g,χ [𓌨](𓌨)[𓊖](𓊖)𒆸Gur  𒂷ĝa Korb  
 H|[𓉔](𓉔)|HOuse| Hair[𓎛](𓎛)𓍢𓏲 Hundreh[𓅱](𓅱)𓏲=100 hE𒂍  
-Ḫ|[[𓎛]]|Ḫelix|
+Ḫ|[[𓎛]]|Ḫelix|  
 I|[𓇋](𓇋)|fIeder|[𓏤](𓏤) (V)ι,e,a,ey,𓇌,ee=i,y  
 J|[𓆳](𓆳)|𓇋𓇋|Jahr[𓇺](𓇺)year [𓆓](𓆓)dj Ja?𓆶𓆴 [Jana](Inanna)  
 K|[𓎡](𓎡)|Kelle| [𓆼](𓆼) kilo k-l-l=[𓎟](𓎟) 𓎡𓎡𓇰  
@@ -52,48 +52,48 @@ W|[𓅳](𓅳)|uu[𓏲](𓏲)𓍢|ων waw 𓍢rwound 𐀸 𓎛wHr wΩm -mos µh
 X|[𓏴](𓏴)|𓏵|𐄂χX 𐠷=CS 𓎡𓋴 𓍲𓏴 ticks✓ [𓂧](𓂧)[end] Ξξ  
 Y|[𓏭](𓏭)|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 义羽Yǔstice 𐀂Y [𓎡](𓎡)yek/juɠ  
 Z|[𓊃](𓊃)|Zone| zusam syn [𓍿](𓍿),ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑  
-Sh|[[𓈙]]|sea sluice 𓈙𓈇 شط Shatt
+Sh|[[𓈙]]|sea sluice 𓈙𓈇 شط Shatt  
 Sh|[𓈉](𓈉)|Schanze|山ШшЩщ [𓆷](𓆷)swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[𓈋](𓈋)[𓈙](𓈙)  
 
-This list is obviously a modern arrangement, what constitues a letter in the Egyptian Alphabet was not as clear cut: 
-Many signs for prefixes, infixes, and suffixes had phonetic values. Determinants could appear in different places with often unknown influence on the phonetics of the word.
+This list is obviously a modern arrangement, what constitues a letter in the Egyptian Alphabet was not as clear cut:  
+Many signs for prefixes, infixes, and suffixes had phonetic values. Determinants could appear in different places with often unknown influence on the phonetics of the word.  
 
-Signs which appear in different positions, or are used clearly phonetically:
-[[𓌴]] [[𓌳]] [[𓍱]] [[𓇥]] [[𓌨]] [[𓅮]] [[𓅯]] [[𓐠]] [[𓆼]] [[𓏌]] [[𓁶]] [[𓁷]] [[𓂾]] [[𓆄]] 
-[[𓐝]] [[𓐛]] [[𓐙]] [[𓈅]] [[𓇉]] [[𓍑]] [[𓐟]] [[𓄡]] [[𓅠]]!
-[[𓏶]] [[𓁹]] [[𓌕]] [[𓏇]] [[𓐪]] [[𓂞]] [[𓌗]] [[𓇿]] [[𓄫]] [[𓇑]] 
-[[𓍇]] [[𓌰]] [[𓈟]] [[𓆷]] [[𓍔]] [[𓍘]] [[𓍃]] [[𓉻]] [[𓂸]] [[𓆰]] [[𓌈]] [[𓄖]] [[𓂓]] [[𓌘]] [[𓌟]]
-[[𓇐]]
+Signs which appear in different positions, or are used clearly phonetically:  
+[[𓌴]] [[𓌳]] [[𓍱]] [[𓇥]] [[𓌨]] [[𓅮]] [[𓅯]] [[𓐠]] [[𓆼]] [[𓏌]] [[𓁶]] [[𓁷]] [[𓂾]] [[𓆄]]  
+[[𓐝]] [[𓐛]] [[𓐙]] [[𓈅]] [[𓇉]] [[𓍑]] [[𓐟]] [[𓄡]] [[𓅠]]!  
+[[𓏶]] [[𓁹]] [[𓌕]] [[𓏇]] [[𓐪]] [[𓂞]] [[𓌗]] [[𓇿]] [[𓄫]] [[𓇑]]  
+[[𓍇]] [[𓌰]] [[𓈟]] [[𓆷]] [[𓍔]] [[𓍘]] [[𓍃]] [[𓉻]] [[𓂸]] [[𓆰]] [[𓌈]] [[𓄖]] [[𓂓]] [[𓌘]] [[𓌟]]  
+[[𓇐]]  
 
-Few of these would be counted towards an alphabet proper.
-Arguably only 𓌳 𓐝 … ?
+Few of these would be counted towards an alphabet proper.  
+Arguably only 𓌳 𓐝 … ?  
 
-Special: 𓈇 𓏤 𓏮 𓏥 𓏛 …
+Special: 𓈇 𓏤 𓏮 𓏥 𓏛 …  
 
-Many signs appear only or mostly in clusters (reminiscent of x ≈ ks, german "pf" "sch" … ) :
-[[𓃀]] 𓅡
-𓈖 [[𓅘]]
-𓈖 [[𓌰]] 𓅓
-[[𓌢]] 𓈖
-[[𓃹]] 𓈖
-[[𓄚]] 𓈖
-[[𓏠]] 𓈖
-𓇋 [[𓆛]] 𓈖
-𓊃 [[𓆛]] 𓈖 
-𓎛 [[𓆰]] 𓈖 
-[[𓏅]] 𓈖 𓏏
-[[𓅨]] 𓂋
-[[𓇥]] 𓂋
-𓈖 [[𓄓]] 𓎡 
-𓊃 [[𓅭]] ( but many other contexts!)
-[[𓆎]] 𓅓  ( but abbreviated as 𓆎 𓏛, 𓆎 𓏏 𓏌 𓏤, 𓆎 𓏏 𓊖)
+Many signs appear only or mostly in clusters (reminiscent of x ≈ ks, german "pf" "sch" … ) :  
+[[𓃀]] 𓅡  
+𓈖 [[𓅘]]  
+𓈖 [[𓌰]] 𓅓  
+[[𓌢]] 𓈖  
+[[𓃹]] 𓈖  
+[[𓄚]] 𓈖  
+[[𓏠]] 𓈖  
+𓇋 [[𓆛]] 𓈖  
+𓊃 [[𓆛]] 𓈖  
+𓎛 [[𓆰]] 𓈖  
+[[𓏅]] 𓈖 𓏏  
+[[𓅨]] 𓂋  
+[[𓇥]] 𓂋  
+𓈖 [[𓄓]] 𓎡  
+𓊃 [[𓅭]] ( but many other contexts!)  
+[[𓆎]] 𓅓  ( but abbreviated as 𓆎 𓏛, 𓆎 𓏏 𓏌 𓏤, 𓆎 𓏏 𓊖)  
 
-Only prefix / suffix ( but with vastly different semantics ) :
-[[𓐎]] [[𓐡]]
+Only prefix / suffix ( but with vastly different semantics ) :  
+[[𓐎]] [[𓐡]]  
 
-# Rare infixes [[𓆱]] :
+# Rare infixes [[𓆱]] :  
 Rare infixes can hint at etymological word boundaries:  
-𓈖 𓆱 𓐍 𓏏 𓂡 | victory| nike.toir @ greek 
+𓈖 𓆱 𓐍 𓏏 𓂡 | victory| nike.toir @ greek  
 
 see [[π]] forms  
 
@@ -139,4 +139,4 @@ See [[Subtleties]] for **series** of ever so slightly different signs.
 
 ![IMG_2060](https://user-images.githubusercontent.com/516118/93327368-7d1b4a00-f81a-11ea-8d78-b0a74ec4bb51.jpeg)  
 
-Wadi el-Hol / Sinatic Alphabet and [[Byblos]] Syllabary
+Wadi el-Hol / Sinatic Alphabet and [[Byblos]] Syllabary  

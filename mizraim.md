@@ -1,4 +1,4 @@
-𓇇 𓇾 𓊖 #mḥw-tꜣᶥᵐ Mizraim •Miḥuterim
+𓇇 𓇾 𓊖 #mḥw-tꜣᶥᵐ Mizraim •Miḥuterim  
 
 𓆎 𓅓 𓏏 𓊖 Khmet ⲕⲏⲙⲉ kēme™  
 𓆎 𓅓 𓏏 𓊖 •Kurmutzur 𒆳𒈬𒀫 Kur.muṣur  
@@ -22,7 +22,7 @@ Mit Rahina ميت رهينة mjt-rhnt 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 "Memphis" mea
 𓄟 𓋴𓋴 𓇳 𓏥 Mizraim ⋍ Ramses  
 
 
-# [[Mose]]s Land
+# [[Mose]]s Land  
 𒆳𒈬𒀫 māt muṣur  
 𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"  
 𒆳𒈣𒃶 KUR.má-kan > Mákan > [[Mose]]ian  
@@ -76,5 +76,5 @@ Mizraim => Mestraim "Mestraïmus" in Manetho
 𓎸 𓅓 𓏏 𓈙 •krimitse > קרעניצע krenitse *krinica крини́ця krynýcja “spring”  [[𓈟]] [[𓈞]]  
 
 
-# Maat @ Mose @ mizraim
-𒈪𒊭𒊑𒅎 mi-ša-ri-im mīšarim "proper"
+# Maat @ Mose @ mizraim  
+𒈪𒊭𒊑𒅎 mi-ša-ri-im mīšarim "proper"  

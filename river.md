@@ -2,9 +2,9 @@
 [[𒌫]] ᵛur₂ weir ⲉⲓⲟⲟⲣ ⲓⲟⲣ ᵛior "river" ⇔ fjord  
 [[𒀀𒇉]] ÍD #nar  
 
-𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water 
+𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water  
 
-𓎛 𓂝 𓊪 𓏭 𓈙 𓈗 𓈘 𓈇| Nile | Hapi™
+𓎛 𓂝 𓊪 𓏭 𓈙 𓈗 𓈘 𓈇| Nile | Hapi™  
 
 rīpāria river  
 𒀀𒎌 a/mu.mes amnis  
@@ -19,11 +19,11 @@ rīpāria river
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
 𓎛 𓃀 𓃀 𓏏 𓈗 | water| Hwabbter  
 ⇔  
-𓎛 𓂝 𓊪 𓈗 | inundation | Heben high (Tiden)Hub 
+𓎛 𓂝 𓊪 𓈗 | inundation | Heben high (Tiden)Hub  
 ⇔  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile |  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩 𒉺𒀸 ḫa-pa-aš ḫapaaš “river”  
-𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒉿 ha-a-pi /hāpi-, hāpa-/ HAP (Luwian) : 
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒉿 ha-a-pi /hāpi-, hāpa-/ HAP (Luwian) :  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | PIE √h₂ep:  āp “water” अप् áp “water”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒁉𒅖 ha-a-pi-iš /ḫāpis/ river  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒀊𒈾𒀸 (ḫa-a-ap-na-aš /hāpna-/) Palaic  

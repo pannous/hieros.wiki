@@ -1,4 +1,4 @@
-[[KAR]] court cult as ethnonym  󳅉 󳅊 󳃶 󳃷
+[[KAR]] court cult as ethnonym  󳅉 󳅊 󳃶 󳃷  
 [Kur](kur) / [Getae](Getae) [[Guti]] (Hill people)  
 [[kurdish]]  
 𒄩𒋾 Ḫatti = 𓐍𓏏𓍔𓄿𓌙 [[Goth]] [[Kurd]]i [[Crete]]s  
@@ -12,6 +12,6 @@
 
 𒇽 𒉽𒎌 𒅀 LÚ.KÚRᵗMEŠ-ia  "my enemies"  
 
-𓅜 𓐍 𓅂 | a remote people | Achaeans √Kurd …
+𓅜 𓐍 𓅂 | a remote people | Achaeans √Kurd …  
 
-𓆼 𓄿 𓃭 𓏤 𓌙 𓈉 𓀀 | Syrians | #Kharu™ Kurd <> chariot warrior
+𓆼 𓄿 𓃭 𓏤 𓌙 𓈉 𓀀 | Syrians | #Kharu™ Kurd ⇔ chariot warrior  

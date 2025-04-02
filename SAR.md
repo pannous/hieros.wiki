@@ -1,7 +1,7 @@
 Schar sehr 	 多少 duōshao ⇔ 大dà [DAR](dar)  
 
 𓇑 𓇓 𓇔  
-𒐼 𒀸𒐼 𒎗 𒃻 𒋩 𒉻 ŠAʳ šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]] 
+𒐼 𒀸𒐼 𒎗 𒃻 𒋩 𒉻 ŠAʳ šar Ašur Assur Ashur Assyr 𒀸𒃻 aš.šá® 𒃻 GAR  [[𓆰]]  
 𒋩 ŠUR SUR 𒀸𒐼 šá 𒀸𒃻 [[𒃻]] GAR  
 𒊸 ŠAR₂ SHAR2 𒊺 SHE 𒉻 ŠUK  
 𒊬 ŠAR SAR shar [[scribe]]  

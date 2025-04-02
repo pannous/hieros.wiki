@@ -8,7 +8,7 @@
 𒍑 gá 𒂷 geš 𒍑 g.uš Gatte/Gott  
 𒁕 GODA 𒂷𒁕 Guss 𒍑𒁕 գետ ɡɛt "river" Gotha good water  
 
-𒃶 gan ≈ 𓎼 #ganum
+𒃶 gan ≈ 𓎼 #ganum  
 
 𒄀 gi=ge=GIⁿ 𒄀 cane  
 𒆤 gí=gé=KID 𒆤 ghost 𒄇 gidim 𒆤 lil  
@@ -189,98 +189,98 @@ GURUŠ3	|	𒍀|
 ĜURUŠ	|	𒆗|  
 
 
-g- 	
+g-  
 
-ga = 𒂵
-gá (ga₂) = 𒂷
-gà (ga₃) = 𒃷
-ga₄ = 𒃻
-ga₅ = 𒋡
-ga₆ = 𒅍
-ga₇ = 𒅅
-ga₈ = 𒄄
-ga₁₁ = 𒄯
-ga₁₂ = 𒈪
-ga₁₄ = 𒅗
-ga₁₅ = 𒃮
-ge = 𒄀
+ga = 𒂵  
+gá (ga₂) = 𒂷  
+gà (ga₃) = 𒃷  
+ga₄ = 𒃻  
+ga₅ = 𒋡  
+ga₆ = 𒅍  
+ga₇ = 𒅅  
+ga₈ = 𒄄  
+ga₁₁ = 𒄯  
+ga₁₂ = 𒈪  
+ga₁₄ = 𒅗  
+ga₁₅ = 𒃮  
+ge = 𒄀  
 
-gé (ge₂) = 𒆤
-gè (ge₃) = 𒁹
-ge₄ = 𒄄
-ge₅ = 𒆠
-ge₆ = 𒈪
-ge₇ = 𒂠
-ge₉ = 𒉈
-ge₁₀ = 𒉋
-ge₁₁ = 𒂅
-ge₁₂ = 𒊩𒆳
-ge₁₃ = 𒁺
-ge₁₄ = 𒌋
-ge₁₅ = 𒀸
-ge₁₆ = 𒄃
-ge₁₇ = 𒈪𒉭
-ge₁₈ = 𒁶
-ge₁₉ = 𒋝𒋙𒁷, 𒉾
-ge₂₀ = 𒂵
-ge₂₁ = 𒆳
-ge₂₂ = 𒍻
-ge₂₃ = 𒀹
-ge₂₄ = 𒀵
-ge₂₆ = 𒂷
-ge₂₈ = 𒁨
-gi = 𒄀
+gé (ge₂) = 𒆤  
+gè (ge₃) = 𒁹  
+ge₄ = 𒄄  
+ge₅ = 𒆠  
+ge₆ = 𒈪  
+ge₇ = 𒂠  
+ge₉ = 𒉈  
+ge₁₀ = 𒉋  
+ge₁₁ = 𒂅  
+ge₁₂ = 𒊩𒆳  
+ge₁₃ = 𒁺  
+ge₁₄ = 𒌋  
+ge₁₅ = 𒀸  
+ge₁₆ = 𒄃  
+ge₁₇ = 𒈪𒉭  
+ge₁₈ = 𒁶  
+ge₁₉ = 𒋝𒋙𒁷, 𒉾  
+ge₂₀ = 𒂵  
+ge₂₁ = 𒆳  
+ge₂₂ = 𒍻  
+ge₂₃ = 𒀹  
+ge₂₄ = 𒀵  
+ge₂₆ = 𒂷  
+ge₂₈ = 𒁨  
+gi = 𒄀  
 
-gí (gi₂) = 𒆤
-gì (gi₃) = 𒁹
-gi₄ = 𒄄
-gi₅ = 𒆠
-gi₆ = 𒈪
-gi₇ = 𒂠
-gi₈ = 𒅆
-gi₉ = 𒉈
-gi₁₀ = 𒉋
-gi₁₁ = 𒂅
-gi₁₂ = 𒊩𒆳
-gi₁₆ = 𒄃
-gi₁₇ = 𒈪𒉭
-gi₁₈ = 𒁶
-gi₂₅ = 𒂂
-gi₂₇ = 𒁍
-gu = 𒄖
+gí (gi₂) = 𒆤  
+gì (gi₃) = 𒁹  
+gi₄ = 𒄄  
+gi₅ = 𒆠  
+gi₆ = 𒈪  
+gi₇ = 𒂠  
+gi₈ = 𒅆  
+gi₉ = 𒉈  
+gi₁₀ = 𒉋  
+gi₁₁ = 𒂅  
+gi₁₂ = 𒊩𒆳  
+gi₁₆ = 𒄃  
+gi₁₇ = 𒈪𒉭  
+gi₁₈ = 𒁶  
+gi₂₅ = 𒂂  
+gi₂₇ = 𒁍  
+gu = 𒄖  
 
-gú (gu₂) = 𒄘
-gù (gu₃) = 𒅗
-gu₄ = 𒄞
-gu₅ = 𒆪
-gu₆ = 𒅘
-gu₇ = 𒅥
-gu₈ = 𒄣
-gu₉ = 𒆰
-gu₁₀ = 𒈬
-gu₁₁ = 𒂵
-gu₁₃ = 𒄯
-gu₁₄ = 𒆠
-gu₁₅ = 𒈝
-gu₁₆ = 𒆍
-ag = 𒀝
+gú (gu₂) = 𒄘  
+gù (gu₃) = 𒅗  
+gu₄ = 𒄞  
+gu₅ = 𒆪  
+gu₆ = 𒅘  
+gu₇ = 𒅥  
+gu₈ = 𒄣  
+gu₉ = 𒆰  
+gu₁₀ = 𒈬  
+gu₁₁ = 𒂵  
+gu₁₃ = 𒄯  
+gu₁₄ = 𒆠  
+gu₁₅ = 𒈝  
+gu₁₆ = 𒆍  
+ag = 𒀝  
 
-ág (ag₂) = 𒉘
-àg (ag₃) = 𒋃
-eg = 𒅅
+ág (ag₂) = 𒉘  
+àg (ag₃) = 𒋃  
+eg = 𒅅  
 
-ég (eg₂) = 𒂊
-èb (eg₃) = 𒉘
-ig = 𒅅
+ég (eg₂) = 𒂊  
+èb (eg₃) = 𒉘  
+ig = 𒅅  
 
-íg (ig₂) = 𒂊
-ìg (ig₃) = 𒉘
-ug = 𒊌
+íg (ig₂) = 𒂊  
+ìg (ig₃) = 𒉘  
+ug = 𒊌  
 
-úg (ug₂) = 𒄊, 𒊊
-ùg (ug₃) = 𒌦
-ug₄ = 𒌓
-ug₅ = 𒂦
-ug₇ = 𒁁
-ug₈ = 𒈕
+úg (ug₂) = 𒄊, 𒊊  
+ùg (ug₃) = 𒌦  
+ug₄ = 𒌓  
+ug₅ = 𒂦  
+ug₇ = 𒁁  
+ug₈ = 𒈕  
 

@@ -3,22 +3,22 @@
 𓇓 𓏏 	ⲟⲩⲣⲟ  shouros    ♂  
 𓇓 𓈞 𓏏 ⲟⲩⲣⲱ shouriš(a) ♀  
 
-𓇓 𓏏 سُلْطَة sulṭa "authority"
+𓇓 𓏏 سُلْطَة sulṭa "authority"  
 
-𓇓 𓏏 #nwt nüfuz "authority" secondary reading
+𓇓 𓏏 #nwt nüfuz "authority" secondary reading  
 
-𓇓 ≈ 𒋥 šita₃ <> σιτάρι <> 𓊾 [[standard]] ?
+𓇓 ≈ 𒋥 šita₃ ⇔ σιτάρι ⇔ 𓊾 [[standard]] ?  
 
-𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"
+𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"  
 
-𓀻 𓀼 𓁖 [[seat]]  <> sultan 𓇓 𓏏 𓀻
-󳂘 󳂙 󳂚 󳂛 󳂜 󳂝 󳂞 󳂟 󳂠 󳂡 󳂢 󳂣 󳂤 󳂥 󳂦 󳂧 󳂨 󳂩 󳂪 󳂫 󳂬 󳂭 󳂮 󳂯 󳂰 󳂱 󳂲 󳂳 󳂴 󳂵 󳂶 󳂷 󳂸 󳂹 󳂺 󳂻 󳂼 󳂽 󳂾 󳂿 󳃀 󳃁 󳃂 󳃃 󳃄 󳃅 󳃆 󳃇  √[[sit]]
+𓀻 𓀼 𓁖 [[seat]]  ⇔ sultan 𓇓 𓏏 𓀻  
+󳂘 󳂙 󳂚 󳂛 󳂜 󳂝 󳂞 󳂟 󳂠 󳂡 󳂢 󳂣 󳂤 󳂥 󳂦 󳂧 󳂨 󳂩 󳂪 󳂫 󳂬 󳂭 󳂮 󳂯 󳂰 󳂱 󳂲 󳂳 󳂴 󳂵 󳂶 󳂷 󳂸 󳂹 󳂺 󳂻 󳂼 󳂽 󳂾 󳂿 󳃀 󳃁 󳃂 󳃃 󳃄 󳃅 󳃆 󳃇  √[[sit]]  
 
-𓇓 𓏏 𓈖 “nesut“ honorary reading might be supported by [[EN]]-[[seat]] 𓊨 ~ [[𒂗] ~ 𓆤 
+𓇓 𓏏 𓈖 “nesut“ honorary reading might be supported by [[EN]]-[[seat]] 𓊨 ⋍ [[𒂗] ⋍ 𓆤  
 
-𓇓𓆤 
-𓆥 “shubit” king's title <> 𓅭𓅭𓆤𓆤𓏏𓀭 the royal twins  
-<> 𓅒 nebty 
+𓇓𓆤  
+𓆥 “shubit” king's title ⇔ 𓅭𓅭𓆤𓆤𓏏𓀭 the royal twins  
+⇔ 𓅒 nebty  
 
 
 
@@ -44,4 +44,4 @@ sultan ⋍ ša-la-lu in 𒊭𒆷𒇻  :
 
 While the distinction between king and queen in coptic (as in english) was merely an ablaut, originally it was voiced 𓈞 𓏏 ḥmt hemet ⇔ himness ⇔ 𓐍 𓈖 𓌰 𓅓 𓋴  [[friend]]  
 
-𓇓 𓏏 𓀻 𓋴 𓏛 𓏏 𓁐 | king's lady | Sutan zat 𓊨 𓏏 𓁐
+𓇓 𓏏 𓀻 𓋴 𓏛 𓏏 𓁐 | king's lady | Sutan zat 𓊨 𓏏 𓁐  

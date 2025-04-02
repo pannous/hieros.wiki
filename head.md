@@ -1,12 +1,12 @@
-# [[𓁶]] 𓊪 top ⇔ Haupt [[𓁷]] [[capital]]
+# [[𓁶]] 𓊪 top ⇔ Haupt [[𓁷]] [[capital]]  
 
-𓃾 𓄀 𔒃 𔑺 𔑾 𔒀 𔑻 Vieh 𔑿 MI Muh 𔒅 ma ~ 𔒄 ma = 𔒃 MA  𐙁 MA 
+𓃾 𓄀 𔒃 𔑺 𔑾 𔒀 𔑻 Vieh 𔑿 MI Muh 𔒅 ma ⋍ 𔒄 ma = 𔒃 MA  𐙁 MA  
 
 󲇀 󲈉 󲈅 󲊉 󲇌 󲉤 󲉼 󲈠 󲈥 󲇃 󲊽 󲃀 󲋻 󲍡 󲁡 󲁤 󲁥 󲁦 󲁧 󲁮 󲁯 󲁰 󲁱 󲁬 󲁪  󲍅 󲎷  󲊛 󲎫 󲌍 󲎚 󲎲  
 󲈵 󲃴 󲃵 󲃶 󲃷 󲃸 󲃹 󲃺 󲃻 󲃼 󲃽 󲃾 󲃿 󲎧 󲏔 󲍛 󲎯  󲉅 󲉄 󲅻  
 
-𓃾 | cow | ≈ Kopf?
-𓈙 𓆑 𓄅 | ram's head | Schaf Schopf sheep ™ <> cheps cephalos Sebastian 
+𓃾 | cow | ≈ Kopf?  
+𓈙 𓆑 𓄅 | ram's head | Schaf Schopf sheep ™ ⇔ cheps cephalos Sebastian  
 
 PIE √ḱerh₂- 	sere	𐭫𐭥𐭩𐭱𐭤  سر sar	"head"  
 
@@ -31,17 +31,17 @@ capital > cephal > Kopf™ > Haupt > head
 
 𓂋 𓊪 𓏏 | presiding goddess (of city) | > capital [[head]]  
 
-tèːt-à	tête toːy-ˈa	dȅb Top huːpʼ-e Haupt @ Omotic
+tèːt-à	tête toːy-ˈa	dȅb Top huːpʼ-e Haupt @ Omotic  
 
 ϫⲱϫ , ⲁⲛϫⲱϫ , ϫⲁϫ- 	 	head, capital 𐌷𐌰𐌿𐌱𐌹𐌸 Schopfs ⇔ djvd dutt djead > head  
 
-# ratio
+# ratio  
 𒊑𒋗 	re-šu rēšu 𒊕 RIŠ راس rās 𐤓𐤀𐤔 𒊕 Rassel 𓁶 Rüssel 𓂉 𓂊  
 
 𓂋𓎡[[𓄯]]  
 
 𒀀 •HA in 𒀀𒍝𒀜 ha.a.ad head < Haupt < cept 𒍝𒀀𒀜 capital  
 
-# pro
-𓃾 𓄀 par
-𓁶 𓊪  paɣi [[head]] @ Hurrian
+# pro  
+𓃾 𓄀 par  
+𓁶 𓊪  paɣi [[head]] @ Hurrian  

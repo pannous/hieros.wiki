@@ -9,13 +9,13 @@
 [[𒅗]] zu₂ ⋍ Zahn in 𒅗𒄠𒋛 “ivory”  
 [[𒊓]] sa  
 [[𒍞]] Zahn  
-[[𒍝]] ZA 𒍝𒄢 Zahn 
+[[𒍝]] ZA 𒍝𒄢 Zahn  
 [[𒄑]] C abstract  
 [[𒃸]] GÁN Zahn  
 [[𐎘]] THANNA  
 [[牙]] ngà ⇔ 𒃸 GÁN  
 
-# ivory 𓄑 𓃰
+# ivory 𓄑 𓃰  
 象牙	siōng-ngà  
 𓋁 𓃀 𓅱 𓈓 𓌟 ivory  
 

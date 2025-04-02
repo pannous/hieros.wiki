@@ -1,4 +1,4 @@
-# spy
+# spy  
 
 𓋴 𓃀 𓇋 𓀏 | rebel | spy သူပုန် supun ⇔  ἀποστάτης apostátēs Aufständige  
 𓋴 𓃀 𓇋 𓀏 | rebel | spy! / bassa : spy ⇔ spy  

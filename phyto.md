@@ -1,8 +1,8 @@
-# 𒇥 phyto botany biota 𒋾 bionta? 本 běn{ter} plant
+# 𒇥 phyto botany biota 𒋾 bionta? 本 běn{ter} plant  
 
 PAD 𒉻 paṭ phyto plant  
 
-𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota पौधा paudhā plants
+𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota पौधा paudhā plants  
 
 𒌑 úᵈ 2. wood 𓆱 𓏏 𓏤  
 𒌑 úᵈ 3. weed 𓃀 𓏏 𓆰 / 𓆰 𓏏 𓏥 < phyto 𒇥  
@@ -10,7 +10,7 @@ PAD 𒉻 paṭ phyto plant
 
 𒌑𒀀𒀀𒋙  u₂ a-bu4-šu2 abušu "plant, bush" #amuššu  ambi  
 
-𓇇 bushel Büschel bush @ [Pishon](nile)
+𓇇 bushel Büschel bush @ [Pishon](nile)  
 
 𒋾 /bih/ vita < biota > [[bu]] TI 𒋾   (𒂗𒋾𒅋     Ebih-Il e-bih-il EN-TI-IL)  
 
@@ -47,15 +47,15 @@ Definative reanalysis between
 
 𓅘 𓎛 𓃀 𓏏 𓆰 herbs / phyto [𓆰](𓆰)  
 
-# Band 本 [[plant]]
+# Band 本 [[plant]]  
 𓊹 𓏜 | god's book | Banter ⇔ der Band [[bind]] 𓃀 𓏏 𓎱  
 𓎛 𓃀 𓏏 𓎱 𓍼 | ritual book | HGebet! ≠ 𓃀𓃀 bible  
 𓎲 𓏏 𓏛 | ritual book | ← 𓃀 𓏏 𓎱 => fest passat…  
 
-# bud > wood
+# bud > wood  
 𒇥 bu4 “wood”  
 
-# berry ⋍ [[fruit]] ⋍ flower™
+# berry ⋍ [[fruit]] ⋍ flower™  
 𒁍 púʳ פְּרִי pri in 𒅔𒁍 in-buʳ berry, fruit, flower 𓇬 𓈖 𓃀 | flower ( 𒅔 ⋍  
 
 𓊃 𓈙 𓈖 𓆸   | flower | Susan™ 𓆸 > schön  
@@ -64,7 +64,7 @@ Definative reanalysis between
 
 [[𓆸]] flower phylo [[phyto]] bio … component not silent!  
 
-# 𒇥 phyto ≈ vita
+# 𒇥 phyto ≈ vita  
 𓋹 𓈖 𓐍 •naqphit > 𒍣 𒋾 napis-ti na𓇑[[phyto]] ⇔ quick  
 
 
@@ -86,20 +86,20 @@ pelce “puddle” Lithuanian
 𓈙 𓊃 𓊏 𓊪 𓏏 𓆰 𓏥 | cucumber | cucambota ≈ šuzambota  
 
 
-# Blatt (leaf)
-𓎼 𓄿 𓃀 𓏏 𓆰 qap™
+# Blatt (leaf)  
+𓎼 𓄿 𓃀 𓏏 𓆰 qap™  
 𓎼 𓄿 𓃀 𓏏 𓆰 кор kor phyto … @ [[Uralic]]  
-𓎼 𓄿 𓃀 𓏏 𓆰 GeBlätt ფოთოლი potoli πέταλον pétalon petals पत्ता pattā पत्ती pattī 
-𓎼 𓄿 𓃀 𓏏 𓆰 GePrat یپراق yaprak पत्र patra पर्ण parṇa گِڵا gilla pelg پاڼه pâṇa <>
+𓎼 𓄿 𓃀 𓏏 𓆰 GeBlätt ფოთოლი potoli πέταλον pétalon petals पत्ता pattā पत्ती pattī  
+𓎼 𓄿 𓃀 𓏏 𓆰 GePrat یپراق yaprak पत्र patra पर्ण parṇa گِڵا gilla pelg پاڼه pâṇa ⇔  
 
-𓃀 𓆰 φύλλον phúllon phylo- falevél folliage bulung leaf Laub 
+𓃀 𓆰 φύλλον phúllon phylo- falevél folliage bulung leaf Laub  
 
-סרפד sirpád "nettle"
+סרפד sirpád "nettle"  
 
-𒆸 LAGAB "block" 𓊪 pahýl pařez "stump" <> пун pun, pen, talpón
+𒆸 LAGAB "block" 𓊪 pahýl pařez "stump" ⇔ пун pun, pen, talpón  
 
-Baum birch बिरूवा birūwā "plant"
+Baum birch बिरूवा birūwā "plant"  
 
-𓂝 𓈙 𓇫 | cedar | ash plane QED☑
+𓂝 𓈙 𓇫 | cedar | ash plane ☑☑  
 
-𓂝 𓈖 𓃀 𓇋 𓇋 𓏏 𓆰 | measure for reed-stalks | cane-pot/phyt
+𓂝 𓈖 𓃀 𓇋 𓇋 𓏏 𓆰 | measure for reed-stalks | cane-pot/phyt  

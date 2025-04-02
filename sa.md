@@ -2,14 +2,14 @@
 
 𐘞 𐀭 sa 𓇑 𓇓  
 
-SA	𒊓 ≈ 𒅕
+SA	𒊓 ≈ 𒅕  
 SA2	𒁲 second  
-ŠA  𒐼 𒎗 𒄭 ŠAR₂ ˢḫe qua que
-sad 𒆳 sadle mountain
+ŠA  𒐼 𒎗 𒄭 ŠAR₂ ˢḫe qua que  
+sad 𒆳 sadle mountain  
 SA6	𒊷  
-SA10 𒉚 ≈ 𒋰𒌋𒎗·𒋰 ≈ 𒋰𒌋𒋰·𒎗
-SA11	𒋜 ≈ 𒋰𒁹𒎗𒁹 ≈ 𒋰𒈫 ≈ 𒋛 ≈
-SA  ?  ≈ 𒁁·𒐺𒈫 
+SA10 𒉚 ≈ 𒋰𒌋𒎗·𒋰 ≈ 𒋰𒌋𒋰·𒎗  
+SA11	𒋜 ≈ 𒋰𒁹𒎗𒁹 ≈ 𒋰𒈫 ≈ 𒋛 ≈  
+SA  ?  ≈ 𒁁·𒐺𒈫  
 SA12	𒊕  
 SAG	𒊕  
 SAĜ	𒊕  

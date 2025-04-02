@@ -1,4 +1,4 @@
-[[𓇇]] #mḥw
+[[𓇇]] #mḥw  
 
 [[𒀂]] = 𒀀𒍗 A×MUERT marsh  
 [[𒀂]] = 𒀀𒁁 A×BAD AGAM agammum “Äcker,marsh”  

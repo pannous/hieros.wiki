@@ -1,4 +1,4 @@
-𒁷𒌁 gamun 𒂵𒁵 ga-mun 𒌑𒁷𒌁𒊬  cumin 𒂵𒈬𒉡 kamūnu "cumin"
+𒁷𒌁 gamun 𒂵𒁵 ga-mun 𒌑𒁷𒌁𒊬  cumin 𒂵𒈬𒉡 kamūnu "cumin"  
 
 
 𐀓-𐀖-𐀜	ku-mi-no	cumin  κύμινον; also abbreviated as ideogram KU  

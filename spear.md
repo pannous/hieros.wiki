@@ -1,57 +1,57 @@
-# spear ⋍ ǧər [[𓄢]] [[Ger]] ⇔ [[spitz]]
+# spear ⋍ ǧər [[𓄢]] [[Ger]] ⇔ [[spitz]]  
 
-𒀉𒁍𒁕	Aʳgid₂da agida #ariktu spear 
+𒀉𒁍𒁕	Aʳgid₂da agida #ariktu spear  
 𒀉𒁍𒁕	Aᵐgid₂da agida ≈ hañida 𓎛 𓈖 𓇋 𓇋 𓏏 | spear |  
-𒀉𒁍𒁕	Áˢpur.da spear™	𓋴 𓂧 𓄢 	
+𒀉𒁍𒁕	Áˢpur.da spear™	𓋴 𓂧 𓄢  
 
-see [[sword]] : [[machete]] μάχαιρα mákhaira ma.ǧər μελία melía "spear" melee
+see [[sword]] : [[machete]] μάχαιρα mákhaira ma.ǧər μελία melía "spear" melee  
 
-𓋴 𓂧 𓄢 sida šida  ≈ 𓋴 𓄝 𓏏 𓀜 | shoot, spear |
+𓋴 𓂧 𓄢 sida šida  ≈ 𓋴 𓄝 𓏏 𓀜 | shoot, spear |  
 
-𓋴 𓂧 𓄢 •ǧida гида gida gidda 𒀉𒁍𒁕 a₂-gid₂da {arma}gidda
+𓋴 𓂧 𓄢 •ǧida гида gida gidda 𒀉𒁍𒁕 a₂-gid₂da {arma}gidda  
 
-𓋴 𓂧 𓄢 •sidjar •sucheiro šukur 𒍏𒆕 ≈ 𒄑𒆕 "spear"
+𓋴 𓂧 𓄢 •sidjar •sucheiro šukur 𒍏𒆕 ≈ 𒄑𒆕 "spear"  
 
-𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ʰañida ≈ agida 𒀉𒁍𒁕	A-gid₂da !
-𓎛 𓈖 𓇋 𓇋 𓏏 | spear | חֲנִית khanít κοντάριον kontárion tir ++
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ʰañida ≈ agida 𒀉𒁍𒁕	A-gid₂da !  
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear | חֲנִית khanít κοντάριον kontárion tir ++  
 𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ה חֲנִית ḫe khanít > 𐀁𐀐𐀯	ʰe-keⁿsi έγχενσι  
 
 𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 spear ⇔ [[𓂺]] sperma !  
-𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 <> κοντάριον kontárion ἐγχείη enkheíē  ἔγχος énkhos
+𓎛 𓆰 𓈖 𓇋 𓇋 𓈖 𓈖 𓂺 𓄻 ⇔ κοντάριον kontárion ἐγχείη enkheíē  ἔγχος énkhos  
 
-𓇋 𓋴 𓊪 𓂋 𓏤 | whip | сыбыртҡы 'sıbırtqı sferza <> spear
+𓇋 𓋴 𓊪 𓂋 𓏤 | whip | сыбыртҡы 'sıbırtqı sferza ⇔ spear  
 
-𒅆𒁴 ši:ubri₂ 𒅆𒆕 ši:ubri •siubir ≈ spear	 [[peculiar]] #šukurru "spear, lance"
+𒅆𒁴 ši:ubri₂ 𒅆𒆕 ši:ubri •siubir ≈ spear	 [[peculiar]] #šukurru "spear, lance"  
 
-𓌡 ⋍ 𐤂𓐟 spear > bir 1
+𓌡 ⋍ 𐤂𓐟 spear > bir 1  
 
-𒋻 •spear 𓅪 𓅫 sparrow 𒌑𒁐𒁕 #şibāru !
+𒋻 •spear 𓅪 𓅫 sparrow 𒌑𒁐𒁕 #şibāru !  
 
-[[𓄏]] 𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  < [[separate]] 
+[[𓄏]] 𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  < [[separate]]  
 
-[[𓇮]] [[spear]] 𓋴 𓊪 𓂧 𓏏 Spitze spyd "spear"
+[[𓇮]] [[spear]] 𓋴 𓊪 𓂧 𓏏 Spitze spyd "spear"  
 
-[[𓇮]] Speerspitze <> 𓋴 𓃀 𓇼 sphere 𓇮 spikes შუბი šubi σιβύνη sibúnē "spear"
+[[𓇮]] Speerspitze ⇔ 𓋴 𓃀 𓇼 sphere 𓇮 spikes შუბი šubi σιβύνη sibúnē "spear"  
 
-𒍏𒆕 ≈ 𒄑𒆕 šukur "spear" შუბი šubiʳ λόγχη lónkhē lança "lance"  𒉺𒆕 𒄑𒆕
+𒍏𒆕 ≈ 𒄑𒆕 šukur "spear" შუბი šubiʳ λόγχη lónkhē lança "lance"  𒉺𒆕 𒄑𒆕  
 
-[[𒆕]] KAK خشت ḵištᵒⁿ ξυστόν xustón  𒀉𒁍𒁕 A₂-GID₂DA {arma}gidda гида gida кóпиe копиѥ kópie guw < gugh ≈ gag
+[[𒆕]] KAK خشت ḵištᵒⁿ ξυστόν xustón  𒀉𒁍𒁕 A₂-GID₂DA {arma}gidda гида gida кóпиe копиѥ kópie guw < gugh ≈ gag  
 
-[[𒆕]] χαλκός khalkós "spear" <> 
+[[𒆕]] χαλκός khalkós "spear" ⇔  
 
-𒌓𒊕𒁇 zabar 𒆉𒁇	zabar₃ •copper …pure bright bronze permuted		
-𒌓𒊕𒁇 zabar 𒆉𒁇 zabar₃	#sappu #siparru "arrowhead, weapon" ≈ spear		
+𒌓𒊕𒁇 zabar 𒆉𒁇	zabar₃ •copper …pure bright bronze permuted  
+𒌓𒊕𒁇 zabar 𒆉𒁇 zabar₃	#sappu #siparru "arrowhead, weapon" ≈ spear  
 
 
 𒀉𒁍𒁕  a2-gid2-da #ariktu "spear"  
 
-𒀉𒁍𒁕  a2-gid2-da {arma}gidda гида gida "spear" <> خشت ḵišt
+𒀉𒁍𒁕  a2-gid2-da {arma}gidda гида gida "spear" ⇔ خشت ḵišt  
 
-[[𓇼]] sphere ⇔ 𓇮 Dorn [[dagger]] 
+[[𓇼]] sphere ⇔ 𓇮 Dorn [[dagger]]  
 
-[[𓉻]] dart δόρυ dóry δόρυ dóru "spear" ≈ [[𒋾]] tîr 𓊃 𓈙 𓂋 𓌕 zšir •tsiǧr 𒋾 teĝ₄ τόξο 𓂚
+[[𓉻]] dart δόρυ dóry δόρυ dóru "spear" ≈ [[𒋾]] tîr 𓊃 𓈙 𓂋 𓌕 zšir •tsiǧr 𒋾 teĝ₄ τόξο 𓂚  
 
-[[𓉻]] arc ἀρίγων arígōn αἰχμή aikhmḗ "spear
+[[𓉻]] arc ἀρίγων arígōn αἰχμή aikhmḗ "spear  
 
 
 
@@ -91,10 +91,10 @@ see [[sword]] : [[machete]] μάχαιρα mákhaira ma.ǧər μελία melía 
 𓃀 𓎛 𓋴 𓂻 | hunt | Indonesian: buru berburu បរបាញ់ bɑɑ bañ  
 𓃀 𓎛 𓋴 𓂻 | hunt | be.hetz ⇔   𓎛 𓍿 𓏏 𓃤  hyena  , 𓄿 𓊃 𓍬 𓂻  
 
-𓌕 ≈ 𒋾 taxus (yew, javelin)
+𓌕 ≈ 𒋾 taxus (yew, javelin)  
 
-𓍋 sting, pain
-𓍋 𓃀 𓀁 hope sperâ espérer <> smera [[ambi]]
-𓍋 𓅓 𓂋 𓅪 mer in Schmerz "pain"
-𓍋 𓅓 𓂋 𓅪 mer in δῆγμα dêgmaʳ stigmaʳ "sting"
-𓍋 𓅓 𓂋 𓅪 mer in mourning "pain"
+𓍋 sting, pain  
+𓍋 𓃀 𓀁 hope sperâ espérer ⇔ smera [[ambi]]  
+𓍋 𓅓 𓂋 𓅪 mer in Schmerz "pain"  
+𓍋 𓅓 𓂋 𓅪 mer in δῆγμα dêgmaʳ stigmaʳ "sting"  
+𓍋 𓅓 𓂋 𓅪 mer in mourning "pain"  

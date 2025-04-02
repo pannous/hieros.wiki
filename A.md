@@ -6,9 +6,9 @@
 [[𓂝]] Arm & Elle 𓂢  
 [[𓄿]] Aar, air, Arn  
 [[𓀁]] am(I)  
-[[𐀀]] A
-[[𐀄]] U humor 
-[[𓌹]] 𓌸 𓌻 amore
+[[𐀀]] A  
+[[𐀄]] U humor  
+[[𓌹]] 𓌸 𓌻 amore  
 
 
 a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u  

@@ -1,10 +1,10 @@
-𓅿 | (used in offering formula) duck, bird (in general) | 
+𓅿 | (used in offering formula) duck, bird (in general) |  
 [𓅭](𓅭) 󳳐  
-𓅭 # sa  󳈤 󳘓 󳏤 󳏴
+𓅭 # sa  󳈤 󳘓 󳏤 󳏴  
 𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ⋍ duck™ ዳክየ dakyä ⋍ اردک ordak 𓇳𓅭 itik “a duck”  
-𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula™ ⋍ drake  ( L via ll 𓇋 𓇋 𓏏 carian 𓏏 𐊣 Λ deLata cul≈let )
+𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula™ ⋍ drake  ( L via ll 𓇋 𓇋 𓏏 carian 𓏏 𐊣 Λ deLata cul≈let )  
 
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | ذَكَرِيّ ḏakariyy duck #ṯay.sen teuto 
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | ذَكَرِيّ ḏakariyy duck #ṯay.sen teuto  
 
 [[𓄜]] ≈ 𒌉 TUR Tochter in 𒍖𒌉 [[duck]] [[tier]]  
 
@@ -16,24 +16,24 @@
 𓅭𓏏 part duck, bird piteri ɸatar فتاة fatat in 𒊩𒀾𒃼 [[π]]ṭīr 𓅂 πετεινόν  
 𓅬𓏏 patë బాతు bātu "goose"  
 𓅭𓏏 _𒉺𒋢 	pas'pa-su "duck"  
-𓅭𓏏 pato bātu bat เป็ด bpèt pet ⚲ "drake" ♂ / "duck" ♀ 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭 
+𓅭𓏏 pato bātu bat เป็ด bpèt pet ⚲ "drake" ♂ / "duck" ♀ 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭  
 𓅭𓏏 bat ⇔ 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭 "bat"  
-𓅭𓏏 pato 𓄿 𓊪 𓂧 𓅬 ꜣpad
-𓅭𓏏 pato ⇔ 𒌓 photor 𓄿 𓊪 𓂧 𓅬 <> 𓊪 𓏏 𓂋 𓇋 𓁻 photor <> [[father]]
+𓅭𓏏 pato 𓄿 𓊪 𓂧 𓅬 ꜣpad  
+𓅭𓏏 pato ⇔ 𒌓 photor 𓄿 𓊪 𓂧 𓅬 ⇔ 𓊪 𓏏 𓂋 𓇋 𓁻 photor ⇔ [[father]]  
 
-𒌓 ᵠUTU ≈ iti in 𓇳𓅭 itik "a duck" @ Malay <> տղա tġa "son"
-
-
-𓄿 𓊪 𓂧 𓅬 | duck, bird | [[avis]]
+𒌓 ᵠUTU ≈ iti in 𓇳𓅭 itik "a duck" @ Malay ⇔ տղա tġa "son"  
 
 
-# 🦇 bat vs بت bat 𓅭 🦆
+𓄿 𓊪 𓂧 𓅬 | duck, bird | [[avis]]  
+
+
+# 🦇 bat vs بت bat 𓅭 🦆  
 
 duck ⇔ drake  
 ордек ordek үрҙәк ürðäk өйрәк öyräk  
 
 
-# “goose”
+# “goose”  
 𓅭 gácsér "male duck"  
 
 𒍖 UZ, US, UŠ, UŠ_X fish? duck!  
@@ -57,9 +57,9 @@ _𒉺𒋢 	pas'pa-su | duck | बत्तख़ battax
 _𒉺𒋢 	pas'pa-su | duck | псычэт psəčăt псыкьэт psək’ăt !  
 _𒉺𒋢 	duck √bas (put-low) ⇔ patë “goose” 𒊻 uz  
 
-# duck vs [[fish]] “Taucher”
+# duck vs [[fish]] “Taucher”  
 Hebrew: דָּג dag "fish"  
 
-# father's …
+# father's …  
 𓅭 papero πάπια pápia bibi vs 𒍝𒈠𒈠 zamama; za-ma-ma "fowl" ⇔ fool  
 

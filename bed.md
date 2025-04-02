@@ -1,18 +1,18 @@
 [[𓉐]] Port > [[𓉧]] Beith [[𓁀]] Bett 𓃀 𓏏 𓈇 [[𓊅]] Baut > Hut [[𓉗]] [[𓉔]] 𓎛 𓏏 𓂝 𓆱 𓏤 = bed  
 
-𐎎𐎉𐎚 mṭt Matte mat
+𐎎𐎉𐎚 mṭt Matte mat  
 
 [[𐎎]][[𐎉]][[𐎚]] mbeṭt Bett/[[Mat]]te מיטה מִטָּה  
 
-𒄑𒈿 eršu עַרְסָא ʿarsā < •artha < ዐራት ʿärat < •hartha 𓎛 𓂝 𓍘 𓇋 𓆱 𓏤 #ḥꜥtj "bed"
-𒄑𒈿 eršu עַרְסָא ʿarsā ma.arsā 𒈥𒋗 mar-šu maršu 𒄑𒈥𒋳   ĝeš mar-šum maršum "bed"
+𒄑𒈿 eršu עַרְסָא ʿarsā < •artha < ዐራት ʿärat < •hartha 𓎛 𓂝 𓍘 𓇋 𓆱 𓏤 #ḥꜥtj "bed"  
+𒄑𒈿 eršu עַרְסָא ʿarsā ma.arsā 𒈥𒋗 mar-šu maršu 𒄑𒈥𒋳   ĝeš mar-šum maršum "bed"  
 
-𒄑𒈠𒀠𒌈;𒄑𒈠𒀀𒀠𒌈  ĝeš ma-al-tum;ĝeš ma-a-al-tum mayaltum “bed” maˡt > mat
+𒄑𒈠𒀠𒌈;𒄑𒈠𒀀𒀠𒌈  ĝeš ma-al-tum;ĝeš ma-a-al-tum mayaltum “bed” maˡt > mat  
 
 
 𓊏 𓊪 𓏏 𓉐 | chapel, summer-house, bedroom | … bed  
 
-# κράββατος Krippe™ κρά.bed
+# κράββατος Krippe™ κρά.bed  
 κράββατος > кереует кырабаат kırabaat بستر bistar "bed"  
 
 
@@ -22,7 +22,7 @@
 𓎛 𓂝 𓍘 𓇋 𓆱 𓏤 “bed” #ḥꜥtj ዐራት ʿärat  
 𓎛 𓏏 𓂝 𓆱 𓏤 “bed” ⇔ heard ⇔ Hut  
 
-# night
+# night  
 [[𓁀]]  
 𓈖 𓌰 𓅓 𓂝 𓁀 #ⲉⲛⲕⲟⲧ.[[ma]]  
 𓎛 𓈖 𓎡 𓏏 𓋳 | bed | #ⲉⲛⲕⲟⲧ 𓎛night ཉལ་ཁྲི nyal khri ᎦᏂᏟ ganitli Nacht…Tuch? NA2 [[𒈿]] [[nest]]?  

@@ -1,15 +1,15 @@
 [𓏜](𓏜)  
 [[𓏃]] ⋍ [[𓏄]]  
 
-𓏃 𓏄 𓏅 𓏆 𓈖 𓏏 #π.ḫnt / front
+𓏃 𓏄 𓏅 𓏆 𓈖 𓏏 #π.ḫnt / front  
 
-𓐍 𓂋 care : before
+𓐍 𓂋 care : before  
 
 It belongs to the Eurasian [[PROTO]] pro per for für … preposition cluster with slightly different connotations.  
 
 [[proto]] [[PRE]] fore ⇔ 𐍆𐍂𐌰𐌼𐌰𐌻𐌳𐍂𐍉𐌶𐌰 formaldrōza (𐍆𐌰𐌹𐍂𐌽𐌴𐌹𐍃 formals) > aldrōz 𐌰𐌻𐌸𐌴𐌹𐍃 “alt” !!  
 
-[[𒉺]] PA •pro pre- fore overseer, foreman, instructor
+[[𒉺]] PA •pro pre- fore overseer, foreman, instructor  
 
 𒁍 púʳ [[pre]] पुराण purāṇa ⇔ 𐀞𐀨𐀍 pa-ra-jo  paleo  in 𒅆𒁍 	ši-bu senior •sophist  
 
@@ -85,14 +85,14 @@ F23 𓄗   leg hax foreleg of ox
 𓇯 𓈘 𓀀 𓁐 𓏥 | foreman of weavers |  
 
 
-𓃮 pard ≈ [[pro]]to 𓄂 𓃬 𓃭 𒈤 "before" 
-𒈤𒊑 maḫ-ri™ 𓅓 𓄂 𓏏 𓏤 marchée "before" im Vorsitz <> [[mayor]] 𓅓 𓂋 <> im [[ante]] in [[front]]
-𒈠𒄯 ma-har marchée "before, front" mua 面儿 miàr 面 miàn أَمَام ʔamām 前 まえ mae 前側 まえがわ, maegawa
+𓃮 pard ≈ [[pro]]to 𓄂 𓃬 𓃭 𒈤 "before"  
+𒈤𒊑 maḫ-ri™ 𓅓 𓄂 𓏏 𓏤 marchée "before" im Vorsitz ⇔ [[mayor]] 𓅓 𓂋 ⇔ im [[ante]] in [[front]]  
+𒈠𒄯 ma-har marchée "before, front" mua 面儿 miàr 面 miàn أَمَام ʔamām 前 まえ mae 前側 まえがわ, maegawa  
 
 𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners | semites?  
-𓈙 𓈉 | foreigners | xeno ⋍ san  <> [[saxon]]
+𓈙 𓈉 | foreigners | xeno ⋍ san  ⇔ [[saxon]]  
 
-𒍠 ZAG ceght cept 𓁷 “forehead, front”
+𒍠 ZAG ceght cept 𓁷 “forehead, front”  
 
 
 𓇋 𓐍 𓏛 | then, therefore, what ? | echt? ← •ƒcra 𓇋'car  

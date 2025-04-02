@@ -1,16 +1,16 @@
-# [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph
+# [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph  
 
 𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz IE *sker- ‘cut’  
 
-graph > فرح harf "letter" < ح ر ف ḥ-r-f  חָרַף ḥarap “to scrape, sharpen"
+graph > فرح harf "letter" < ح ر ف ḥ-r-f  חָרַף ḥarap “to scrape, sharpen"  
 
-𓈙 𓊃 𓐠 𓏯 𓏛 | scribe | ≈ szcriter? #šsꜣ 
+𓈙 𓊃 𓐠 𓏯 𓏛 | scribe | ≈ szcriter? #šsꜣ  
 
-𓋇 𓏏 𓁐 | (divinity) Seshat (goddess) | •Scrwty [[scrit]] script
+𓋇 𓏏 𓁐 | (divinity) Seshat (goddess) | •Scrwty [[scrit]] script  
 
 
-𒈬 𒊬𒊏	mu-sar-ra	im-scarra	inscription	musara #musarû 
-𒈬𒊬𒌑  mu.sar-ú   im-scrúve inscribed 𒅆𒋛𒀀 šcriṭir 
+𒈬 𒊬𒊏	mu-sar-ra	im-scarra	inscription	musara #musarû  
+𒈬𒊬𒌑  mu.sar-ú   im-scrúve inscribed 𒅆𒋛𒀀 šcriṭir  
 
 
 ز ب ر	z-b-r	زَبَّرَ zabbara “to write” < scribe, case, cut stone  
@@ -23,31 +23,31 @@ graph > فرح harf "letter" < ح ر ف ḥ-r-f  חָרַף ḥarap “to scrape
 𒁾𒊬𒊒 	tup-šar-ru טפסר tafsar 𐎒𐎔𐎗 spr +++  
 𒁾𒊬𒊒 	scribe ⇔ סופֿר soyfer  
 
-𓋴 𓆼 𓀁 זְכַרְיָה zəḵaryā זכר "remebered" 𓋴 𓇋 𓎛 𓃶 saḫa sacred "good" 
+𓋴 𓆼 𓀁 זְכַרְיָה zəḵaryā זכר "remebered" 𓋴 𓇋 𓎛 𓃶 saḫa sacred "good"  
 
 𒄭𒀀𒌅 	ḫi-a-ṭu √critique ⇔ right 𒄭  
 𒄭𒀀𒌅 	check, to supervise, weigh (out)  
 
-Signs which were connected to scribal notches see [[dent]]s
+Signs which were connected to scribal notches see [[dent]]s  
 
 
 𒈬𒊬𒌑   𒅆𒋛𒀀   𒈬𒅀  
 MU.SAR-ú  ši-ṭir  MU-ia  
-im-scrúve šcriṭir namu'ia 
-an inscribed object bearing my name 𓇑
+im-scrúve šcriṭir namu'ia  
+an inscribed object bearing my name 𓇑  
 
-𒈬𒊬𒂊  𒅆𒋛𒀀   𒈬𒋙   
-MU.SAR-e ši-ṭir  MU-šú 
-em-scarve scritir nomu-šú. 
-an inscribed object bearing his name
+𒈬𒊬𒂊  𒅆𒋛𒀀   𒈬𒋙  
+MU.SAR-e ši-ṭir  MU-šú  
+em-scarve scritir nomu-šú.  
+an inscribed object bearing his name  
 
-𒈬𒃻𒊑𒂊   𒀭𒉌𒂊 𒆳𒊒 
-mu-šá-re-e an-né-e šaṭ-ru 
-em.screive année šaṭru
-recorded on this inscribed object
+𒈬𒃻𒊑𒂊   𒀭𒉌𒂊 𒆳𒊒  
+mu-šá-re-e an-né-e šaṭ-ru  
+em.screive année šaṭru  
+recorded on this inscribed object  
 
 
-𒂟 ZÁLAG ≈ zirati "forces" zabi •zʳabi™ •serbi serfs conscripts ERIN.mes armies ≈ 𒁕 ≈ 𒀸𒐺𒈫 
+𒂟 ZÁLAG ≈ zirati "forces" zabi •zʳabi™ •serbi serfs conscripts ERIN.mes armies ≈ 𒁕 ≈ 𒀸𒐺𒈫  
 
-𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scrape]] <> [[bring]]
-𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]
+𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scrape]] ⇔ [[bring]]  
+𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]  

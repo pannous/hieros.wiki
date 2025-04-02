@@ -1,25 +1,25 @@
 Possible ethnonyms of [PIE](PIE) pioneer kinship/nations (already devided at this time) :  
 
-[[Kurd]] 𓐍 𓏏 𓍔 𓄿 𓈉 > 𓃶 [[Goth]] Getae …
+[[Kurd]] 𓐍 𓏏 𓍔 𓄿 𓈉 > 𓃶 [[Goth]] Getae …  
 
-󳃶 󳃷 󳃸
+󳃶 󳃷 󳃸  
 
 See [[name]]s  
 
 𒂞	EREN Aryan > Iran / [[Elam]]  
 
-𒌦 ≈ 𒆗𒉣 DAN.NUN •Dänen [[don]] “strongmen” 
-𒌦 ≈ 𒆗𒉣 KAL.NUN #kalammu ᴷAllemannen "all man"
-𒌦 ≈ 𒆗𒉣 KAL.MUN •Gauls
+𒌦 ≈ 𒆗𒉣 DAN.NUN •Dänen [[don]] “strongmen”  
+𒌦 ≈ 𒆗𒉣 KAL.NUN #kalammu ᴷAllemannen "all man"  
+𒌦 ≈ 𒆗𒉣 KAL.MUN •Gauls  
 
 
-𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | ethnonym Harabian > ال عربية Arabian ع-ب-ر ʿ-B-R "moving around" nomadic ʾaʿrāb Beduin  ʿarav "desert" "steppe"
+𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | ethnonym Harabian > ال عربية Arabian ع-ب-ر ʿ-B-R "moving around" nomadic ʾaʿrāb Beduin  ʿarav "desert" "steppe"  
 
 𓀘 Heros Hieros < [[Gero]]… :  
 𓀀 argaz  > aryaz@Tarifit (man) amdan [[Adam]] afgan  
 𓄿 Arier Aryan Aar vs 𓅀	Geier German Karian 𓀘 Quarrian [[GER]][[MAN]]  
-𓄿 ᵖArier < 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 male, man | पुरुष puruṣa ἄρσην ᵖársēn
-Ordos culture 鄂尔多斯文化 
+𓄿 ᵖArier < 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 male, man | पुरुष puruṣa ἄρσην ᵖársēn  
+Ordos culture 鄂尔多斯文化  
 𓀘 Aryan (blood) արյուն  aɾjun ⇔ jeun արիւն ariwn արեան- arean- @Arterien?  
 𓃭 אַרְיָא [[ma]]ʾaryā Arier ⴰⵢⵔⴰⴷ ayrad առիւծ aṙiwc арыҫлан arïθlan aristocracy  
 𓃭 Marians Marianna™ Mariner Marines  
@@ -32,23 +32,23 @@ Ordos culture 鄂尔多斯文化
 𓐮 Scythian 𓋴 𓄝 𓅂 𓌙 𓀀 Shootan vs Sudan 𓐮 Boateng  
 𓐮 Schotten 𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐  
 𓐮 სისხლი  sisxli Sax (blood ⇔ Soße)  
-Han Hun  獯鬻 hun-juk Xunyu 猃狁 獫狁 玁狁 Xianyun 匈奴 Xiōngnú
+Han Hun  獯鬻 hun-juk Xunyu 猃狁 獫狁 玁狁 Xianyun 匈奴 Xiōngnú  
 𓃭 kHatti [Getae](Getae) Panter vs Parther Perser  
 [𓃗](𓃗) Perser Pferder BeRitten Prut Preußen bRossian  ⋍ Russian Brosche preschen  
 𓐍 𓏏 𓍔 𓄿 𓈉|(locality) Hatti|  
 𓂓𓂜 Karman > German [Human](Human) Khemen 𓐍𓊖  
-𓂓𓌙 Kartan > Kurden 𓋫 𓍿 𓏏 𓈉 Kartae Kulter Kelten Celt [Getae](Getae) Gutian Kassite 
+𓂓𓌙 Kartan > Kurden 𓋫 𓍿 𓏏 𓈉 Kartae Kulter Kelten Celt [Getae](Getae) Gutian Kassite  
 Kurden 𓐍 𓏏 𓍔 𓄿 𓈉 > Hattian Hittite ⇔ 𓆼 𓃭 𓈉 ?  
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn पुरुष puruṣa > vyriškas vyrų > vir
-𓃶 goat 𓋴 𓇋 𓎛 𓃶 good god[[tier]] ǧiḫ™ 贵族 guìzú “noble”
-𓃶 Saka Sakas Sargat Sagly Sakā 𐎿𐎣𐎠, Skuthēs Σκύθης, Skudra 𐎿𐎤𐎢𐎭𐎼, and Sugᵘda 𐎿𐎢𐎦𐎢𐎭 Scythian Σάκαι Sákai  शक Śaka 塞 Sək  𒅖𒆪𒍝𒀀𒀀 Iškuzaya and 𒊍𒆪𒍝𒀀𒀀 Askuzaya  𐎿𐎤𐎢𐎭𐎼 Skudra Σκύθης Skúthēs (plural Σκύθαι Skúthai) սկիւթ Skiwtʰ Skṓlotoi Σκώλοτοι Askuzai (Akkadian: 𒊍𒄖𒍝𒀀𒀀 Asguzaya, 𒆳𒊍𒆪𒍝𒀀𒀀 mat Askuzaya, 𒆳𒀾𒄖𒍝𒀀𒀀 mat Ášguzaya
-𓃶 ≈ [[𒈧]] máš 𒈦 MAŠ ⇔ 𓄟 ⇔ ♂ ☿ ♀ Massagethae
-Seima-Turbino was 鬼戎 Gǔiróng @ 鬼方 guǐfang <> 𓃶 贵 guì
-[[Goth]] Gaul, Gal Bangladesh "land of BenGal" 𓊌 ≈ 𓈇 𓇾 𓈋 𓈉
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn पुरुष puruṣa > vyriškas vyrų > vir  
+𓃶 goat 𓋴 𓇋 𓎛 𓃶 good god[[tier]] ǧiḫ™ 贵族 guìzú “noble”  
+𓃶 Saka Sakas Sargat Sagly Sakā 𐎿𐎣𐎠, Skuthēs Σκύθης, Skudra 𐎿𐎤𐎢𐎭𐎼, and Sugᵘda 𐎿𐎢𐎦𐎢𐎭 Scythian Σάκαι Sákai  शक Śaka 塞 Sək  𒅖𒆪𒍝𒀀𒀀 Iškuzaya and 𒊍𒆪𒍝𒀀𒀀 Askuzaya  𐎿𐎤𐎢𐎭𐎼 Skudra Σκύθης Skúthēs (plural Σκύθαι Skúthai) սկիւթ Skiwtʰ Skṓlotoi Σκώλοτοι Askuzai (Akkadian: 𒊍𒄖𒍝𒀀𒀀 Asguzaya, 𒆳𒊍𒆪𒍝𒀀𒀀 mat Askuzaya, 𒆳𒀾𒄖𒍝𒀀𒀀 mat Ášguzaya  
+𓃶 ≈ [[𒈧]] máš 𒈦 MAŠ ⇔ 𓄟 ⇔ ♂ ☿ ♀ Massagethae  
+Seima-Turbino was 鬼戎 Gǔiróng @ 鬼方 guǐfang ⇔ 𓃶 贵 guì  
+[[Goth]] Gaul, Gal Bangladesh "land of BenGal" 𓊌 ≈ 𓈇 𓇾 𓈋 𓈉  
 Shirkan Schurken Syrian  
 𓌙 Tan Don Danes -tian  
 𓀘 Deutscher 𓂧𓈙𓂋𓅱𓏯 (red/blood) Dutch þeudō توده tōda total toutes 𒌅𒍖𒍣𒅖? strong? [[tat]]=>[[do]]  
-[[Roman]] human 戎 Rong ≈ 西戎 Xirong 鬼方 guǐfang  獯鬻 hun-juk Xunyu
+[[Roman]] human 戎 Rong ≈ 西戎 Xirong 鬼方 guǐfang  獯鬻 hun-juk Xunyu  
 𓌙𓌙 Teutones Titanes 𓏏 𓏏 𓈉 | the West| Teutania  𓋫 𓏏 𓏏 𓅂 𓌙 𓏪 'Asiatic' Titans?  
 𓐮 Tocharian 𓌖  Thracian Dacien  
 𓊩 Troyan @ Taur ⋍ AnaTol  
@@ -57,7 +57,7 @@ Shirkan Schurken Syrian
 
 [[𓃧]] 𒁇𒁀𒊒 	bar-ba-ru wolf Barbarians not purely onomatopoeic!  
 
-[[Kurd]]
+[[Kurd]]  
 𒇽𒆗𒁺 Lu kal-du : Les [Chaldean](https://en.wikipedia.org/wiki/Chaldea) < Haltamti [[Elam]] ethnonym < [[Kurd]]  
 
 
@@ -178,7 +178,7 @@ glyph|meaning|note
 𓂋 𓏏 𓈖 𓏌 𓈉||Retenu (Syria)|RitenPa-Retune = Palestine  
 𓆎 𓅓 𓅨 𓂋 𓈉|region|Khem??  
 𓅱 𓂧 𓂋 𓏏 𓈉|region|> Ort  
-𓋴 𓅓 𓂧 𓏏 𓈅 𓀀 𓏥 | subjects, subordinates | sämtliche Semiten √sym √total Deutsch
+𓋴 𓅓 𓂧 𓏏 𓈅 𓀀 𓏥 | subjects, subordinates | sämtliche Semiten √sym √total Deutsch  
 𓅱 𓎛 𓏏 𓈉|village|> Ort  
 𓅱 𓎛 𓏏 𓊖|village|> Ort < Maht?  
 𓅱 𓎛 𓇋 𓇋 𓏏 𓊖|village| hurriet  
@@ -238,9 +238,9 @@ Darius I statue subject countries ( 𐎭𐎠𐎼𐎹𐎺𐎢𐏁 דָּרְיָ�
 𓇿 𓈅 𓊪 𓅘 𓎛 𓋴 | Nubia | Satrap Nubhes?  
 𓅓 𓂝 𓎼 | Maka | 𐎶𐎣  
 
-alisteinen (fi) alamainen (fi), mañiye m (male), mañiya f (female); subordinates ;)
+alisteinen (fi) alamainen (fi), mañiye m (male), mañiya f (female); subordinates ;)  
 
-北狄 Beidi Dí
+北狄 Beidi Dí  
 
-Gui officials even managed to achieve high statuses in the Shang court; for examples, a Gui official, Geng, was ordered to perform the gang sacrifice 剛 in the xiang 亯 sacrificial temple.[7]
-the Marquis of Gui (鬼侯) ranked among Di Xin's Three Ducal Ministers 
+Gui officials even managed to achieve high statuses in the Shang court; for examples, a Gui official, Geng, was ordered to perform the gang sacrifice 剛 in the xiang 亯 sacrificial temple.[7]  
+the Marquis of Gui (鬼侯) ranked among Di Xin's Three Ducal Ministers  

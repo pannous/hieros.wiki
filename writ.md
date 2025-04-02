@@ -7,5 +7,5 @@
 𓇋 I < VI < VL < fur < [[writ]] < [[reed]]  
 
 𒈩 ʷRID read  
-𒈩 •writ 𒈩𒋾 ʷrit-ti wrist
+𒈩 •writ 𒈩𒋾 ʷrit-ti wrist  
 𒈩𒌅 rit-tu •right hand  

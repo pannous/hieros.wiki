@@ -1,4 +1,4 @@
-🏹 𐇚 󲄲 󲋼 󲋾 𒉼 𓌔 𓌓 𓌒 𓂚 𓐮 𓌕 𓀎  󳒌 󳒍 󳒎
+🏹 𐇚 󲄲 󲋼 󲋾 𒉼 𓌔 𓌓 𓌒 𓂚 𓐮 𓌕 𓀎  󳒌 󳒍 󳒎  
 
 𓋋 two bows tied horizontally  
 𓋌 two bows tied vertically  
@@ -17,7 +17,7 @@
 [𓌔](𓌔)𓏏 𓏤 𓆱  τόξον Tocharian  
 [𓌔](𓌔)𓏏 𓏤 𓎡𓎡𓏏 𐎋𐎛𐎏  curved  [[𓄏]]+ [[𓌕]]  
 [[𓉺]] 𓏏 𓌔 bolt vs bow & Pfeil  
-[[𓌓]] + [[𓌖]] crossbow?  “قوس” qaws “bow” 
+[[𓌓]] + [[𓌖]] crossbow?  “قوس” qaws “bow”  
 [[𓌒]] 𓊪𓆓𓌒 P*D/BlT bolt? 𓂋 𓏤 𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 Rasputin?:Foreign  𓊪 𓂧 𓌒 𓌪 butcher ⇔  
 [[𓐮]]  𓇾 𓐮 𓇿||(locality) Nubia|Ta-Bowten  
 𓀎 𓀀 𓏥|Bowtan,Boten|soldiers, army, infantry, gang (of workmen)|  

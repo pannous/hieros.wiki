@@ -2,7 +2,7 @@ Semitic dialects Akkadian, Babylonian and Assyrian versus [[Sumerian]]
 
 [Syllabary](https://en.wikipedia.org/wiki/Cuneiform#Syllabary)  
 
-𒌵 Akkad akkadian.txt dictionary
+𒌵 Akkad akkadian.txt dictionary  
 
 https://en.wiktionary.org/wiki/Category:Cuneiform_block  
 https://en.m.wiktionary.org/wiki/Category:Sumerian_lemmas  
@@ -299,80 +299,80 @@ KIŠ|𓅐|𒆧|Geos,Gaia,Geier,Geb|earth 𓎼[𓃀](𓃀)𓃀𓀭 (mother/papa) 
 different readings for the same sign 𓉔 House 𒋛 Si:Fill/Horn [[𒂍]] hEi(m)  
 
 
-# German/Latin grammar with very late tangling final verbs!
+# German/Latin grammar with very late tangling final verbs!  
 
 ii 11 𒂊𒇷 𒈗𒎌 𒇽𒆥𒉺𒀀𒉌  
 ii 11 e-li LUGAL.MEŠ LÚ.qe-pa-a-ni  
-ii 11 al   regali'is Leutequipean™ 𓃮
-ii 11 (He marched against) the kings (and) officials, 
+ii 11 al   regali'is Leutequipean™ 𓃮  
+ii 11 (He marched against) the kings (and) officials,  
 
 ii 12 𒊭 𒆠𒆗 𒆳𒈬𒀫 𒌑𒉺𒆠𒁺 𒀜 𒁀𒉡𒌋𒀀  
 ii 12 ša qé-reb KUR.mu-ṣur ú-pa-qí-du AD ba-nu-u-a  
-ii 12 ša coreba KUR 𓄟Mizraim up𓐪acquit Vadda born-I
-ii 12 whom the father who had installed me had appointed inside Egypt, 
+ii 12 ša coreba KUR 𓄟Mizraim up𓐪acquit Vadda born-I  
+ii 12 whom the father who had installed me had appointed inside Egypt,  
 
 ii 13 𒀀𒈾 𒁕𒀀𒆠 𒄩𒁀𒀀𒋼      𒌋   𒂊 𒁶 𒆳𒈬𒀫  
 ii 13 a-na da-a-ki ḫa-ba-a-te u  e-kem KUR.mu-ṣur  
-ii 13 en takill    räubertum  et'takem Kuramessia
-ii 13 to kill (and) rob (them) and to take away Egypt (from them). 
+ii 13 en takill    räubertum  et'takem Kuramessia  
+ii 13 to kill (and) rob (them) and to take away Egypt (from them).  
 
 ii 14 𒅋𒇷𒅗 𒂔𒍑𒋙𒌦  
 ii 14 il-li-ka EDIN-uš-šú-un  
-ii 14 (walk against => ii 11 )   
+ii 14 (walk against => ii 11 )  
 
 
-# Akkadian [[Pronouns]]
-Selbständiges Personalpronomen
-Singular Nom. Gen./Akk. Dat. Plural Nom. Gen./Akk. Dat
-1. P. c. anāku jâti jâšim nīnu niāti niāšim
-2. P. m. attā kâti (kâta) kâšim attunu kunūti kunūšim
-2. P. f. attī kâti kâšim attina kināti kināšim
-3. P. m. šū šuāti šuāšim šunu šunūti šunūšim
-3. P. f. šī šuāti (šiāti) šuāšim (šiāšim) šina šināti šināšim
+# Akkadian [[Pronouns]]  
+Selbständiges Personalpronomen  
+Singular Nom. Gen./Akk. Dat. Plural Nom. Gen./Akk. Dat  
+1. P. c. anāku jâti jâšim nīnu niāti niāšim  
+2. P. m. attā kâti (kâta) kâšim attunu kunūti kunūšim  
+2. P. f. attī kâti kâšim attina kināti kināšim  
+3. P. m. šū šuāti šuāšim šunu šunūti šunūšim  
+3. P. f. šī šuāti (šiāti) šuāšim (šiāšim) šina šināti šināšim  
 
-Suffigiertes Personalpronomen (Possessivpronomen, Dat.- und Akkusativpronomen)
-Gen. = Poss. Akk. Dat. Gen.= Poss. Akk. Dat. Singular Plural
-1. c. -ī, -ja -ni -am, -m, -nim 1. c. -ni -niāti -niāšim
-2. m. -ka -ka -kum 2. m. -kunu -kunūti -kunūšim
-2. f. -ki -ki -kim 2. f. -kina -kināti -kināšim
-3. m. -šu -šu -šum 3. m. -šunu -šunūti -šunūšim
-3. f. -ša -ši -šim 3. f. -šina -šināti -šināšim
+Suffigiertes Personalpronomen (Possessivpronomen, Dat.- und Akkusativpronomen)  
+Gen. = Poss. Akk. Dat. Gen.= Poss. Akk. Dat. Singular Plural  
+1. c. -ī, -ja -ni -am, -m, -nim 1. c. -ni -niāti -niāšim  
+2. m. -ka -ka -kum 2. m. -kunu -kunūti -kunūšim  
+2. f. -ki -ki -kim 2. f. -kina -kināti -kināšim  
+3. m. -šu -šu -šum 3. m. -šunu -šunūti -šunūšim  
+3. f. -ša -ši -šim 3. f. -šina -šināti -šināšim  
 
-Personalpronomen in Keilschrift
-Sg. Nom. Gen./Akk. Dat. Pl. Nom. Gen./Akk. Dat.
-1. P. c. 𒀀𒈾 𒆪 𒅀𒋾 𒅀𒅆 𒅎 𒉌𒉡 𒉌𒀀𒋾 𒉌𒀀𒅆𒅎
-2. P. m. 𒀜𒋫 𒅗𒋾, 𒅗𒀀 𒋾 𒅗 𒅆𒅎 𒀜𒌅𒉡 𒆪𒉡𒋾 𒆪𒉡𒅆𒅎
-2. P. f. 𒀜𒋾 𒅗𒋾, 𒅗𒀀 𒋾 𒅗𒅆𒅎 𒀜𒋾𒈾 𒆠𒈾𒋾 𒆠𒈾𒅆𒅎
-3. P. m. 𒋗𒌑 𒋗𒀀 𒋾 𒋗𒀀𒅆𒅎 𒋗𒉡 𒋗𒉡𒋾 𒋗𒉡𒅆𒅎
-3. P. f. 𒅆𒄿 𒋗𒀀 𒋾 𒋗𒀀𒅆𒅎, 𒅆 𒀀𒅆𒅎 𒅆𒈾 𒅆𒈾𒋾 𒅆𒈾𒅆𒅎
+Personalpronomen in Keilschrift  
+Sg. Nom. Gen./Akk. Dat. Pl. Nom. Gen./Akk. Dat.  
+1. P. c. 𒀀𒈾 𒆪 𒅀𒋾 𒅀𒅆 𒅎 𒉌𒉡 𒉌𒀀𒋾 𒉌𒀀𒅆𒅎  
+2. P. m. 𒀜𒋫 𒅗𒋾, 𒅗𒀀 𒋾 𒅗 𒅆𒅎 𒀜𒌅𒉡 𒆪𒉡𒋾 𒆪𒉡𒅆𒅎  
+2. P. f. 𒀜𒋾 𒅗𒋾, 𒅗𒀀 𒋾 𒅗𒅆𒅎 𒀜𒋾𒈾 𒆠𒈾𒋾 𒆠𒈾𒅆𒅎  
+3. P. m. 𒋗𒌑 𒋗𒀀 𒋾 𒋗𒀀𒅆𒅎 𒋗𒉡 𒋗𒉡𒋾 𒋗𒉡𒅆𒅎  
+3. P. f. 𒅆𒄿 𒋗𒀀 𒋾 𒋗𒀀𒅆𒅎, 𒅆 𒀀𒅆𒅎 𒅆𒈾 𒅆𒈾𒋾 𒅆𒈾𒅆𒅎  
 
-Gen.= Poss. Akk. Dat. Gen. = Poss. Akk. Dat. Sg. Pl.
-1. c. 𒄿, 𒅀 𒉌 𒄠, 𒉏 1. c. 𒉌 𒉌𒀀𒋾 𒉌𒀀𒅆𒅎
-2. m. 𒅗 𒅗 𒄣, 𒆪𒌝 2. m. 𒆪𒉡 𒆪𒉡𒋾 𒆪𒉡𒅆𒅎
-2. f. 𒆠 𒆠 𒆠𒅎 2. f. 𒆠𒈾 𒆠𒈾𒋾 𒆠𒈾𒅆𒅎
-3. m. 𒋗 𒋗 𒋳 , 𒋗𒌝 3. m. 𒋗𒉡 𒋗𒉡𒋾 𒋗𒉡𒅆𒅎
-3. f. 𒊭 𒅆 𒅆𒅎 3. f. 𒅆𒈾 𒅆𒈾𒋾 𒅆𒈾𒅆𒅎
+Gen.= Poss. Akk. Dat. Gen. = Poss. Akk. Dat. Sg. Pl.  
+1. c. 𒄿, 𒅀 𒉌 𒄠, 𒉏 1. c. 𒉌 𒉌𒀀𒋾 𒉌𒀀𒅆𒅎  
+2. m. 𒅗 𒅗 𒄣, 𒆪𒌝 2. m. 𒆪𒉡 𒆪𒉡𒋾 𒆪𒉡𒅆𒅎  
+2. f. 𒆠 𒆠 𒆠𒅎 2. f. 𒆠𒈾 𒆠𒈾𒋾 𒆠𒈾𒅆𒅎  
+3. m. 𒋗 𒋗 𒋳 , 𒋗𒌝 3. m. 𒋗𒉡 𒋗𒉡𒋾 𒋗𒉡𒅆𒅎  
+3. f. 𒊭 𒅆 𒅆𒅎 3. f. 𒅆𒈾 𒅆𒈾𒋾 𒅆𒈾𒅆𒅎  
 
-Deklination im Status rectus
-Subst. m. Subst. f. Subst. f. e-Klasse Adj. m. Adj. f.
-Sg. Nom. šarrum šarratum bēltum dannum dannatum
-Gen. šarrim šarratim bēltim dannim dannatim
-Akk. šarram šarratam bēltam dannam dannatam
-Dual Nom. šarrān šarratān bēltān
-Gen./Akk. šarrīn šarratīn bēltīn
-Pl. Nom. šarrū šarrātum bēlētum dannūtum dannātum
-Gen./Akk. šarrī šarrātim bēlētim dannūtim dannātim
+Deklination im Status rectus  
+Subst. m. Subst. f. Subst. f. e-Klasse Adj. m. Adj. f.  
+Sg. Nom. šarrum šarratum bēltum dannum dannatum  
+Gen. šarrim šarratim bēltim dannim dannatim  
+Akk. šarram šarratam bēltam dannam dannatam  
+Dual Nom. šarrān šarratān bēltān  
+Gen./Akk. šarrīn šarratīn bēltīn  
+Pl. Nom. šarrū šarrātum bēlētum dannūtum dannātum  
+Gen./Akk. šarrī šarrātim bēlētim dannūtim dannātim  
 
-Deklination in Keilschrift und Transliteration
-𒊬𒊒𒌝 𒊬𒊏𒌈 𒁁𒂖𒌈 𒁕𒀭𒉡𒌝 𒁕𒀭𒈾𒌈
-𒊬𒊑𒅎 𒊬𒊏𒁴 𒁁𒂖𒁴 𒁕䐀𒉌𒅎 𒁕𒀭𒈾𒋾𒅎
-𒊬𒊏𒄠 𒊬𒊏𒌓 𒁁𒂖𒌓 𒁕 𒀭𒈾𒄠 𒁕𒀭𒈾𒋫𒄠
-𒊬𒊒 𒊬𒊏𒌈 𒁁𒇷𒌈 𒁕𒀭𒉡𒌈 𒁕𒀭𒈾𒌈
-𒊬𒊑 𒊬𒊏𒁴 𒁁𒇷𒁴 𒁕𒀭𒉡𒁴 𒁕𒀭𒈾𒋾𒅎
-šar-ru-um šar-ra-tum be-el-tum da-an-nu-um da-an-na-tum
-šar-ri-im šar-ra-tim be-el-tim da-an-ni-im da-an-na-ti-im
-šar-ra-am šar-ra-tam be-el-tam da-an-na-am da-an-na-ta-am
-šar-ru šar-ra-tum be-le-tum da-an-nu-tum da-an-na-tum
-šar-ri šar-ra-tim be-le-tim da-an-nu-tim da-an-na-ti-im
+Deklination in Keilschrift und Transliteration  
+𒊬𒊒𒌝 𒊬𒊏𒌈 𒁁𒂖𒌈 𒁕𒀭𒉡𒌝 𒁕𒀭𒈾𒌈  
+𒊬𒊑𒅎 𒊬𒊏𒁴 𒁁𒂖𒁴 𒁕䐀𒉌𒅎 𒁕𒀭𒈾𒋾𒅎  
+𒊬𒊏𒄠 𒊬𒊏𒌓 𒁁𒂖𒌓 𒁕 𒀭𒈾𒄠 𒁕𒀭𒈾𒋫𒄠  
+𒊬𒊒 𒊬𒊏𒌈 𒁁𒇷𒌈 𒁕𒀭𒉡𒌈 𒁕𒀭𒈾𒌈  
+𒊬𒊑 𒊬𒊏𒁴 𒁁𒇷𒁴 𒁕𒀭𒉡𒁴 𒁕𒀭𒈾𒋾𒅎  
+šar-ru-um šar-ra-tum be-el-tum da-an-nu-um da-an-na-tum  
+šar-ri-im šar-ra-tim be-el-tim da-an-ni-im da-an-na-ti-im  
+šar-ra-am šar-ra-tam be-el-tam da-an-na-am da-an-na-ta-am  
+šar-ru šar-ra-tum be-le-tum da-an-nu-tum da-an-na-tum  
+šar-ri šar-ra-tim be-le-tim da-an-nu-tim da-an-na-ti-im  
 
-𒌝 -um -on superfluous Akkadian suffix <> 𒍑 -uš -us
+𒌝 -um -on superfluous Akkadian suffix ⇔ 𒍑 -uš -us  

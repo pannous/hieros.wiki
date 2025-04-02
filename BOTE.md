@@ -1,6 +1,6 @@
-# BOTE
+# BOTE  
 
-𓅽 
+𓅽  
 
 ⲃⲟϯ⳼ ↔ ⲟⲩⲱϯ      to send : bide so. do sth.  
 ⲃⲱⲣⲡ ↔ ⲟⲩⲱⲣⲡ     to send ↔ bote bear [[𓂾]] [[𓃀]]  
@@ -20,4 +20,4 @@
 
 agent < agere (“to drive, lead, conduct, manage, perform, do”).  
 
-π.eradi "bird" @ Hurrian <> 𓄿 h₃érō herald Bote
+π.eradi "bird" @ Hurrian ⇔ 𓄿 h₃érō herald Bote  

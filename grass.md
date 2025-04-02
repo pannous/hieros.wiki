@@ -1,16 +1,16 @@
-# grass
+# grass  
 
 𒃻 [[𓆰]] GAR [[grass]] ⇔ gerste 𓌽 ঘাস ghaś gesh حَشِيش ḥašīš hashish  
 
-𒍤 grass in 𒍤𒆸 gug4
+𒍤 grass in 𒍤𒆸 gug4  
 
-𒂵𒊕𒊬 	ga-raš sar
-𒆠𒆘𒊬 		garaš₂ sar
-𒆜𒂵𒊬 	garaš₄ sar
-𒆠𒆗𒊬 		garaš₅ sar
-𒆠𒆘𒊬 		garaš sar
-𒂵	 			ga	garaš	grass "leek" #karašu kurāt كرات  Kraut ≈ sors ≈ garlic  πράσο práso 		
-𒂵𒊕𒊕𒊬	ga-raš-saĝ sar	garašsaĝ	"leek"
+𒂵𒊕𒊬 	ga-raš sar  
+𒆠𒆘𒊬 		garaš₂ sar  
+𒆜𒂵𒊬 	garaš₄ sar  
+𒆠𒆗𒊬 		garaš₅ sar  
+𒆠𒆘𒊬 		garaš sar  
+𒂵	 			ga	garaš	grass "leek" #karašu kurāt كرات  Kraut ≈ sors ≈ garlic  πράσο práso  
+𒂵𒊕𒊕𒊬	ga-raš-saĝ sar	garašsaĝ	"leek"  
 
 
 𓁸 𓏥 ሣዕር śāʿər 𐎘𐎍𐎘 Scheer [[s]][[hair]] ⲥⲓⲙ •ćerma ⇔  
@@ -23,7 +23,7 @@
 [[𓍲]]𓈖𓏌𓏲𓁸		grass	tṛ́ṇa χλόη ⇔ turn𓍲 grains!? 𓍱corn𓍱𓏤𓌽𓏥 greens  
 𓍲 𓈖 𓏌 𓏲 𓁸		grass	tṛ́ṇa! трева́ trevá трава́ travá (wegen 𓈖𓏌 river)  
 𓍲 𓈖 𓏌 𓏲 𓁸		grass	турун! тикше thresh  𒌑𒇷𒀀𒊬 dīšu ⇔ dresch  
-𓍲 𓈖 𓏌 𓏲 𓁸		grass	[[𒅔]] •shin [[𒊺]][[𒉌]] ŠE⋅NI Schnitt @ Scheune
+𓍲 𓈖 𓏌 𓏲 𓁸		grass	[[𒅔]] •shin [[𒊺]][[𒉌]] ŠE⋅NI Schnitt @ Scheune  
 𓍲 𓈖 𓏌 𓏲 𓁸		hair  τρίχα trí[[χ]]a 𐍄𐌰𐌲𐌻 tagl> tolle ⇔ tragen  
 𓍲 𓈖 𓏌 𓏲 𓁸		hair, grass	Schnüren  
 𓍲 𓈖 𓏮 𓁸 𓏥		hair, grass	σχοινίον=cord,robe Schnitt shairen char / chaors / 𓍲grass  
@@ -36,10 +36,10 @@
 Akkadian:  
 
 𒌑𒇷𒀀𒊬 dīšu ⇔ dresch турун thresh tṛ́ṇa 𓍲 𓈖𓏌𓏲𓁸 тикше  
-𒌑𒇷𒀀𒊬 dīšu ܬܕܐܐ דֶּשֶׁא déshe “grass”  𓂦 תדשא bring forth < תַּדְשֵׁא דָּשָׁא dashá to sprout (grass) 
-דֶּשֶׁא déshe > 𓆰 ש עֵשֶׂב 'ésev  herb , vegetation, lawn
-חָצֵר khatsér [[cut]]
-יָרָק yarak [[green]]
+𒌑𒇷𒀀𒊬 dīšu ܬܕܐܐ דֶּשֶׁא déshe “grass”  𓂦 תדשא bring forth < תַּדְשֵׁא דָּשָׁא dashá to sprout (grass)  
+דֶּשֶׁא déshe > 𓆰 ש עֵשֶׂב 'ésev  herb , vegetation, lawn  
+חָצֵר khatsér [[cut]]  
+יָרָק yarak [[green]]  
 
 𒉺𒁺 	pa-du padure pasture  
 𒉺𒁺 	a grass, imprison, to confine  

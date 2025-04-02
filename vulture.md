@@ -1,4 +1,4 @@
-# 𓅐 𓄿 𓅀 𓅒 𓅂 tyw® 𓏏 𓂋 𓏯 طير ṭīr Tier tuer
+# 𓅐 𓄿 𓅀 𓅒 𓅂 tyw® 𓏏 𓂋 𓏯 طير ṭīr Tier tuer  
 
 𓅐 𓄿 𓅀 𓅒 󳵒 󳵓 󳵔 󳵕 󳳑 󳳒 󳳓 󳳔 󳳕 󳳖 󳳗 󳳘 󳳙 󳳚 󳳛 󳳜 󳳝 󳳞 󳳟 󳳠 󳳡 󳳢 󳳣 󳳤 󳳥 󳳦 󳳧 󳳨 󳙏  
 
@@ -9,14 +9,14 @@ Aelian describes the aegypius as "halfway between a vulture (gyps) and an eagle"
 
 𒄷 ḪU ಹಕ್ಕಿ hakki hawk 𒀝 *ʔak 𓄿 𓋴 𓅯 aǧ… •αἰγυπιός Egyptian Vulture  
 
-# vulture ⇔ nature 𓈖 𓇑 𓇑 𓏏 𓇳 / 𓈖 𓏏 𓊖
+# vulture ⇔ nature 𓈖 𓇑 𓇑 𓏏 𓇳 / 𓈖 𓏏 𓊖  
 
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | nvulture@SEM ++  ⇔ Mutter [[nature]]  
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar نَظَر naẓar nazar (Semit, Turk, Malay!)  נשר nesher  
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar nattoraliusaq ⇔ nattoralik (“eagle”) @ Greenlandic  
 
-𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉡𒌝𒈠𒄷 nu-um-ma numma 𓅂 [[tier]] 
-𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉢𒉢𒁓𒁓𒄷𒄷	numma mušen 
+𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉡𒌝𒈠𒄷 nu-um-ma numma 𓅂 [[tier]]  
+𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | 𒉢𒉢𒁓𒁓𒄷𒄷	numma mušen  
 
 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 | Nekhbet | •necro-ba'at  
 
@@ -43,5 +43,5 @@ nattoraq “eagle’s beak”  => “crookedly whittled bone, part of towlines f
 
 𓁹 𓄿  رَخَم raḵam, “Egyptian vulture”  
 
-# Zoroastarianism
-Vultures play an important role in Zoroastarianism by eating the dead.
+# Zoroastarianism  
+Vultures play an important role in Zoroastarianism by eating the dead.  

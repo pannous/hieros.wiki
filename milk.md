@@ -8,9 +8,9 @@
 [[𓏇]] 𒋀 𒁍 	šiz-buʳ  “milk” @ [[tit]]/breast  
 
 𒋀𒁍 šiᶻbur > 𓊃 𓄡 𓂋 𓂒 schir ϩⲱⲣ 𒁍 SÍR  
-𒋀𒁍 	šiz-bu = 
+𒋀𒁍 	šiz-bu =  
 
-𒂵 GA ga-a 𒂷𒀀 galac "milk"
+𒂵 GA ga-a 𒂷𒀀 galac "milk"  
 
 𓏠 𓈖 𓂧 𓂒 | breast | Mammal Mmntit ⇔ Ammen  
 𓏠 𓈖 𓂧 𓂒 | breast | ňadra@CES [nurture](nature)  
@@ -47,9 +47,9 @@ Assamese: গাখীৰ gakhir
 
 ⲉⲣⲱϯ шура [shirba](sirup) ⇔ chilb 𐎈𐎍𐎁 ḥlb  ⇔ child 𓐍𓏤[[𓀔]]  
 
-𓋆 𓏏 𓏏 𓂦 𓂋 𓏏 𓎸 | milky wine ? | 
+𓋆 𓏏 𓏏 𓂦 𓂋 𓏏 𓎸 | milky wine ? |  
 𓋆 𓏏 𓏏 𓏌 | milk, cream | latte@tit [[𓂑]]𓂑 liquor leche@Luxor=𓋆  
-𓋆 𓏏 𓏏 𓏌 | milk, cream | दूध dūdh 𑀤𑀼𑀤𑁆𑀥 duddha दुग्ध dugdhá دۄد dọd دود dud
+𓋆 𓏏 𓏏 𓏌 | milk, cream | दूध dūdh 𑀤𑀼𑀤𑁆𑀥 duddha दुग्ध dugdhá دۄد dọd دود dud  
 𓏏 𓏏 𓏋 | milk, cream | tej@HUN < toya=tit 𓏏𓏏 (breast) ☑  
 𓏏 𓏏 𓏌 | milk, cream | दूध dūdh  
 

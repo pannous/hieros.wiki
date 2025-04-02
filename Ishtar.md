@@ -1,11 +1,11 @@
-𒅖 iš
+𒅖 iš  
 
-𒀭𒅖𒋻 iš-tar Ishtar
+𒀭𒅖𒋻 iš-tar Ishtar  
 Ishtar: Femal companion of [[Ashur]] ⇔ [[Isis]]  
 
-𒄑𒁯 ÍS.DAR Ishtar
+𒄑𒁯 ÍS.DAR Ishtar  
 
-𒋀 𓌢 ŠEŠ aš-ša-ti ašati "wife" 𒁮 aššatu 𓎛 𓃀 𓋴 𓇋 𓇋 𓏏 𓋳 | wife | išaṭṭar
-𒋀 𓌢 ŠEŠ শিশু śiśu “sister” Geschwist √zwei [[2]]
+𒋀 𓌢 ŠEŠ aš-ša-ti ašati "wife" 𒁮 aššatu 𓎛 𓃀 𓋴 𓇋 𓇋 𓏏 𓋳 | wife | išaṭṭar  
+𒋀 𓌢 ŠEŠ শিশু śiśu “sister” Geschwist √zwei [[2]]  
 
 Four [[side]]s or aspects of [[Venus]] = [[Inanna]]  

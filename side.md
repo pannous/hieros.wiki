@@ -70,4 +70,4 @@ Four 2+2 [[side]]s [[𒂡]] festivals or aspects of [[Venus]] [[Ishtar]] [[𒀭]
 𓆄 | side | Shui' ⇔ [[right]] side  
 𓆄 | right-doing, righteousness | Shui ⇔ Justice  
 
-𒄩𒆷 ḪA.LA half zītta side "share"
+𒄩𒆷 ḪA.LA half zītta side "share"  

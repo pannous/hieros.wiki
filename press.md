@@ -1,8 +1,8 @@
-# PRESS [[𓆻]] [[𓄶]] [[𓄲]]
+# PRESS [[𓆻]] [[𓄶]] [[𓄲]]  
 
 𓃀 𓄲 | press | (thread wine with feed)  
 
-迫 praːɡ "press" > 木白	 cypress 柏 bǎi bò	 BAUM BOREAL birch 
+迫 praːɡ "press" > 木白	 cypress 柏 bǎi bò	 BAUM BOREAL birch  
 
 𓊪 𓄵 𓂋 | turn, turn over | pöör̃ama@Estonian perevernut@Russ  
 𓊪 𓈙 𓄲 | turn, turn about | 𓊜 wässern? phoosch over / push over  
@@ -26,7 +26,7 @@
 𓊪 𓄡 𓄲 𓏏 𓀎 𓏥 | (frontier) patrol | περιοδεύω periodeúō!  period!  
 𓊪 𓄡 𓂋 𓏏 𓀀 𓏥 | frontier (patrol) | pohraničí pierobeža √Pier𓂾𓂽POD partiointi!  
 
-# curve Kurven ⇔ [[kur]] [[bend]]/[[wind]]
+# curve Kurven ⇔ [[kur]] [[bend]]/[[wind]]  
 
 ⲟϥ⳼ ↔ ⲱϥⲓ    to press •pre.šu [[𒋗]] ⇔ squeeze  
 ⲱϥⲓ , ⲉϥ- , ⲟϥ⳼     press, gather, mop up  

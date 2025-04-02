@@ -1,14 +1,14 @@
-[𓏐](𓏐) ⋍ [[𓏏]]  <> 𓍔 𓍘 Tigel
+[𓏐](𓏐) ⋍ [[𓏏]]  ⇔ 𓍔 𓍘 Tigel  
 
-𒀸 TA 𓏏 Teig dough flour bread
+𒀸 TA 𓏏 Teig dough flour bread  
 
-𓂧 𓈎 𓌽 | flour | dough  دَقِيق daqīq ዱቄት duḳet бурдук burduk textli 
-𓂧 𓈎 𓌽 | flour, powder | 
+𓂧 𓈎 𓌽 | flour | dough  دَقِيق daqīq ዱቄት duḳet бурдук burduk textli  
+𓂧 𓈎 𓌽 | flour, powder |  
 𓂧 𓈎 𓂷 𓈓 | flour, powder |  
 
-𐀀𐀵𐀡𐀦 	a-to-po-qo	αρτοπόπος (>αρτοποιός) baker
+𐀀𐀵𐀡𐀦 	a-to-po-qo	αρτοπόπος (>αρτοποιός) baker  
 
-𒂃 duh 𓏏𓏏 dough 𓏏𓏏 bran™ 𒈭𒄷 dah-hu
+𒂃 duh 𓏏𓏏 dough 𓏏𓏏 bran™ 𒈭𒄷 dah-hu  
 
 𒉌𒌅 	dik-tu dough  
 

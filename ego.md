@@ -1,6 +1,6 @@
 𒂷𒂊 ĝá-e Ego [[𒂷]] Gwo 我 ngo5 [[eigen]]  < [[hegen]] @ [[𓀂]] hacke  
 
-𒌑𒊌 ú-uk /ūk/ @ Hittite
+𒌑𒊌 ú-uk /ūk/ @ Hittite  
 
 𒅇 ù u₃ uk ick ich [[ego]] 𜎌 𜎆 wo we @ Elamite  
 
@@ -8,12 +8,12 @@
 
 𓀁 ᶥⲕᶥ EGO ich [[pronouns]]  
 𓀁 क qui [[que]] ki  
-𓀁 𓏌𓎡𓍢
+𓀁 𓏌𓎡𓍢  
 
 -𜑐 suffix -ich 𔕙 -ḫ [[ego]] I! :  
 -𜎗 suffix -X like Asterix≈/Asterich/!  
 
-# ego < enkwo
+# ego < enkwo  
 𒀀𒈾𒆪 a-na-ku  
 
 [[𓁹]] me=ego/eye/I  
@@ -58,7 +58,7 @@ Hungarian ego:
 
 https://en.wiktionary.org/wiki/Appendix:Hungarian_possessive_suffixes  
 
-# wo we wir   connected to ich ego via
+# wo we wir   connected to ich ego via  
 𜏼𜑐𜑞𜏳 suhter "cabinet" save<ша́фа šáfa< שאַפֿע shafe שאַפֿקע shafke<szafa  
 
 

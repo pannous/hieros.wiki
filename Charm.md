@@ -1,12 +1,12 @@
-# CHARM хъарм qarm ج ح م	 ʒ-h-m
+# CHARM хъарм qarm ج ح م	 ʒ-h-m  
 
-[𓎃](𓎃) charm ϧⲏⲙ "heat" ϧⲙⲟⲙ <> sign 𓋩 𓎃 𓎄
+[𓎃](𓎃) charm ϧⲏⲙ "heat" ϧⲙⲟⲙ ⇔ sign 𓋩 𓎃 𓎄  
 [[𓊮]] | be warm, hot, have fever, become feverish |  
 [[𒉘]] EM3 •charm  
 𒌓 kum4 •charm "(be) hot"  
-𒌓 kum₄ חום khóm καῦμα kaûma "heat" <> θέρμη thérmē :
+𒌓 kum₄ חום khóm καῦμα kaûma "heat" ⇔ θέρμη thérmē :  
 
-thermo ⲧⲙⲟ , ⲧⲙϩⲉ- , ⲧⲉⲙⲙⲟ⳼ 	set on fire, kindle; blaze, burn m. burning, heat
+thermo ⲧⲙⲟ , ⲧⲙϩⲉ- , ⲧⲉⲙⲙⲟ⳼ 	set on fire, kindle; blaze, burn m. burning, heat  
 
 𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i)  
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  
@@ -14,7 +14,7 @@ thermo ⲧⲙⲟ , ⲧⲙϩⲉ- , ⲧⲉⲙⲙⲟ⳼ 	set on fire, kindle; blaze
 Proto-Indo-European *gʷʰer- “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma).  
 Proto-Indo-European *gʷʰer- *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti) garen  
 
-𒆳	 kur	to burn, light up	kur	charm		 	
+𒆳	 kur	to burn, light up	kur	charm  
 
 𒅆𒂟 gurum₂ charm "burn"  
 
@@ -46,7 +46,7 @@ charm > κάμινος káminos Kamin => 𓆎
 𒄩𒈠𒌅 	ḫa-ma-ṭu ה meat  
 𒄩𒈠𒌅 	to burn (up), roast meat  
 
-# garen
+# garen  
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 𓈎 𓂋 𓂋 𓊮 | •roast, fry | kura-; ku-ra-at; ku-ra-ak @ Elamite  
 
@@ -169,7 +169,7 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 𓆓 𓂝 𓌠 𓃀 | coal-black |  
 𓆓 𓂝 𓏏 𓐎 𓏥 | vein (of ore) | žílat , žilka / slot > soot  
 
-ⲥⲁϩϯ 	 	kindle fire, heat ~ ⲥⲁϩϯ ↔ charmt
+ⲥⲁϩϯ 	 	kindle fire, heat ⋍ ⲥⲁϩϯ ↔ charmt  
 
 charcoal was a main trade item in wood deplored centers, as it carries a much higer energy per weight ratio and can thus be brought much more easily from the periferal.  
 
@@ -180,7 +180,7 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 𒋼𒌅 	burning, heartburn?  
 
 
-# Grimm : red anger
-𒄊 GIR₃ @ Grimm anger 
-𒍽 𒄊	ʳhuš ʳhuš₂ •rouge ≈ rage  "furious, angry; (to be) reddish, ruddy"
+# Grimm : red anger  
+𒄊 GIR₃ @ Grimm anger  
+𒍽 𒄊	ʳhuš ʳhuš₂ •rouge ≈ rage  "furious, angry; (to be) reddish, ruddy"  
 𒍽 ʳḪUŠ 𓃗 Ross 𒍽𒀀 ʳḪUŠ.A 𒀤 #ruššû rosa red !  

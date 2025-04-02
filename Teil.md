@@ -4,24 +4,24 @@ Teil [[2]] [[dual]] entzwei
 
 𒍮 thigh tuǐ 腿 Taille Teil 𒍮  
 
-𒊑 dal Teil 𒊑 Reihe row
+𒊑 dal Teil 𒊑 Reihe row  
 
 𒁕 𒇻𒌑 dalû דָּלָה dālā draw water  
 
-𒀉𒉿 a2tal2 a'tal [SPREAD]  "'to spread the arms'" 
+𒀉𒉿 a2tal2 a'tal [SPREAD]  "'to spread the arms'"  
 
 𒆸 dil in dilim₃ 𒇌 ≈ 𒆸𒅎  
 𒇥 dul₂/ḫab₂ dull deep(en) ⇔ Teil  
 
-𒌝 dih₂ دَاء dāʔ tehi teki@Toch. < die ≈ 𒌅  tur₅ "disease" <>  հիվանդություն doenza dolentia doleō ādl √*delh₁- Teil
+𒌝 dih₂ دَاء dāʔ tehi teki@Toch. < die ≈ 𒌅  tur₅ "disease" ⇔  հիվանդություն doenza dolentia doleō ādl √*delh₁- Teil  
 
-𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl ציילן tseyln [[Teil]] թիւ tʿiw  tell თვლა tvla тоолох toolox [[count]] [[numbers]] ( L reading )
+𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl ציילן tseyln [[Teil]] թիւ tʿiw  tell თვლა tvla тоолох toolox [[count]] [[numbers]] ( L reading )  
 
 𒉺𒅁𒁲𒇻 sab-di-lu sub-teil "broken off"  
 
 𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  
 
-𓏥 𓏮 𓏏 𓅱 𓂻 | five parts | 5-tome vs atom
+𓏥 𓏮 𓏏 𓅱 𓂻 | five parts | 5-tome vs atom  
 
 𓏏 tumulus թումբ tʿumb τύμβος tomb temple dome tepe 𓊵  
 𓏏 [[Teil]][[ma]] τάμνω támnō tome  
@@ -70,5 +70,5 @@ Gothic
 𒅅𒋾𒅋  iq-ti-il geteilt "destroyed (life)"  
 
 
-𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated unison π… insimul unisamban 𐍃𐌰𐌼𐌰𐌽𐌰 uni-tuhuupe
-𓈖 𓊃 𓊪 𓊗 | together, at once | na•sypol <> супо́льна supólʹna <> сообща́ soobščá
+𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated unison π… insimul unisamban 𐍃𐌰𐌼𐌰𐌽𐌰 uni-tuhuupe  
+𓈖 𓊃 𓊪 𓊗 | together, at once | na•sypol ⇔ супо́льна supólʹna ⇔ сообща́ soobščá  

@@ -1,23 +1,23 @@
 [[𓌢]] son ⋍ [[Zahn]] [in sumerian](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
 son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son  
 
-𓌢𓏏 sister Geschwist
+𓌢𓏏 sister Geschwist  
 
-𜑰𜑰𜐳 šiši.k "son of" [[Elamite]] / 
+𜑰𜑰𜐳 šiši.k "son of" [[Elamite]] /  
 
 [[𒌉]] DUMUˢ δohm 𓌢 twidomu tideimi- (a son) @ Luwian  
 
-[[sys]] symmetry!
+[[sys]] symmetry!  
 
 
-𐀂-𐀋-𐀫 ʰi-je-ro ἱερός hieró-  holy, sacred
-𐀂-𐀋- 𐀸	ʰi-je-we	heir "son" <> Erbe Erpel 𓅭
+𐀂-𐀋-𐀫 ʰi-je-ro ἱερός hieró-  holy, sacred  
+𐀂-𐀋- 𐀸	ʰi-je-we	heir "son" ⇔ Erbe Erpel 𓅭  
 
-󳈤
+󳈤  
 
 𓅭𓇳 sœur 𒈬𒊒 seḫ-ru swésōr Geschwist  
 𓅭𓇳 son ⋍ sun  
-𓅭𓇳 sA 𒐼𒀝 šak [[Elamite]] successor ˢEnkel
+𓅭𓇳 sA 𒐼𒀝 šak [[Elamite]] successor ˢEnkel  
 𓅬 𓅭 γιος gios ≈ goose υἱός huiós 𐀂-𐀍	i-jo hiljiu  
 𓅬 𓅭 Ganter *GentiRa 𓅭𓇳  
 𓅬 𓅭 gentil “high-born, noble” genese genesis  
@@ -39,6 +39,6 @@ Latin gentilis “of the same family or clan”, from gens “[Roman] clan”
 𒂊𒈬_𒊒 	son-in-law  Heim sœur ( swésōr Geschwist)  
 
 
-𓅭𓇳 sun tici <> child = dziecię τέκνον téknon
+𓅭𓇳 sun tici ⇔ child = dziecię τέκνον téknon  
 
-𒍑𒂵 #šerru छोरी chorī 𒀤 hibira "son" Hebrew ha.born #māru 𓄟
+𒍑𒂵 #šerru छोरी chorī 𒀤 hibira "son" Hebrew ha.born #māru 𓄟  

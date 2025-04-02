@@ -3,4 +3,4 @@
 [[𓅆]] Greif غَرْب ḡrb غُرَاب ḡurāb kolkrabe crow  
 [[𓅂]] [[Greif]][[Tier]]  
 
-𓆫 Graffias (ξ Scorpii) Latin “Graffias” القرافس “Al-Qarfās” “the claws”
+𓆫 Graffias (ξ Scorpii) Latin “Graffias” القرافس “Al-Qarfās” “the claws”  

@@ -1,18 +1,18 @@
-# bear ⇔ [ⲃⲁⲣⲟⲥ](heavy) 𓄗
+# bear ⇔ [ⲃⲁⲣⲟⲥ](heavy) 𓄗  
 
 󳧖 ≈ 𓃟 in 𓂧𓃀𓃯 ≈ djambšau 𓃟 𒈚𒂄  dim₃šah₂ "hippo"  
 󳧖 ≈ 𓃯 in 𓂧𓃀𓃯  𒁕𒁍 da-buʳ דבא debā the Bear 𒈚𒋚 dim₃-šah ?  
 
-󳧖 ≈ 𓃗 in
-𒊊 PIRIĜ 󳧖 ≈ 𓃟 pork pig 𓄗 phecda 
+󳧖 ≈ 𓃗 in  
+𒊊 PIRIĜ 󳧖 ≈ 𓃟 pork pig 𓄗 phecda  
 𒊍 ᵖursa bearˢ ≈ 𓃗 ross 𒍽  
-𒊍 AZ #asu •ʰursu 𒍽 horse 𒀲𒆳𒊏𒍑 KUR.RA.US घोड़ा ghoṛāˢ ≈  󳧖 Karhuˢ "bear"
+𒊍 AZ #asu •ʰursu 𒍽 horse 𒀲𒆳𒊏𒍑 KUR.RA.US घोड़ा ghoṛāˢ ≈  󳧖 Karhuˢ "bear"  
 𒊍 AZ •ᶠURS bearˢ #asu ursu 𒄯𒁖𒂵𒀸 ḫartakkaš خرس xers ⇔ Aas AS aṣ  
 
-AlPheratz (al-faras) horse @ Pegasus 
+AlPheratz (al-faras) horse @ Pegasus  
 
-𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | the Great Bear | Karhu Phecda :
-≈ Phecda γ "فخذ الدب الأكبر" Fakhidh ad-Dubb al-Akbar “Thigh of the Great Bear”
+𓐍 𓊪 𓈙 𓄗 𓇼 𓀭 | the Great Bear | Karhu Phecda :  
+≈ Phecda γ "فخذ الدب الأكبر" Fakhidh ad-Dubb al-Akbar “Thigh of the Great Bear”  
 
 1. [[heavy]] burden  
 
@@ -76,7 +76,7 @@ Akkadian: 𒊍 (asu)
 Armenian: արջ (hy) (arǰ) ⋍ Arian=Lion ƒ <  
 Ladin: lors  ⇔ URS / LUX (>>>)  
 
-# Bär ⇔
+# Bär ⇔  
 бёрю (börü) пӱӱр (püür) = wolf  
 भेड़िया (hi) bheṛiyā = wolf  
 борз borz = wolf  
@@ -85,7 +85,7 @@ valgh
 wolgh  
 wolf  
 
-# µbär => mar…
+# µbär => mar…  
 𒈥𒄖 	mar-gu •marka ме́чка méčka мышъэ məŝă мафа мядзве́дзь амшә умӄа umqa  
 𒈥𒄖 	mar-gu µ.ἄρκος µ.árkos 𒄯𒁖𒂵𒀸 µḫartakkaš µ.ἄρκτος  
 𒈥𒄖 	mar-gu ຫມີ mī gấu  

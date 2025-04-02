@@ -3,7 +3,7 @@ CH… Cretan hieroglyphs are a hieroglyphic writing system used in early Bronze 
 
 Languages	Unknown; possibly "Minoan"  
 
-Signs look markedly different with font Aegean, see abc/Cretan.html
+Signs look markedly different with font Aegean, see abc/Cretan.html  
 
 [[Anatolian]] Hieroglyphs ≠  
 
@@ -68,11 +68,11 @@ Phaistos
 𐇸 󲁆 ja  
 𐇹  󲎣 ze 𓆎 kh?  
 𐇥   vs 𐇢 𐘞 SA  
-𐇳  	󲋎 󲃨 󲂜 󲏛 󲆍 n/dj ? 
+𐇳  	󲋎 󲃨 󲂜 󲏛 󲆍 n/dj ?  
 𐇷  
 𐇤 bau / 𓏠 mau  
 𐇫  
-𐇰 󲊐 󲊑 󲌜 𓆛 𓆟 𓆜 𓆝 𓆞
+𐇰 󲊐 󲊑 󲌜 𓆛 𓆟 𓆜 𓆝 𓆞  
 𐇧  
 
 
@@ -97,7 +97,7 @@ The K series is most intermittent
 
 󲂜 󲅈 󲆢 󲆞 123  
 󲅜 󲄮 󲅼 󲊪  󲉑  󲁈  
-󲊫
+󲊫  
 
 󲌱 󲅄 𐇗  
 󲎍 𐇨 󲀽 󲄾 󲏛 󲆍 󲊬 󲁂 󲌡  
@@ -145,11 +145,11 @@ Sorted:
 󲊒 󲂮 󲂬 󲀆 󲂭 󲊊 󲏝 󲌺 󲋂 󲀈 󲅞 󲅟 󲌵 󲋸 󲉘 󲉆 󲉽 󲇻 󲇸 󲆑 󲉢 | 𓊖 𐙝 𓇳 ☉ 𐙟 𔗆 𔘷 𔗇 𔗛 𓇵 𔕳 𔓎 𔓏  
 󲅠 󲅡 󲇿 󲈀 󲁒 󲂑 󲈩 󲁓  | 𓐍 𔓐 𐘿 QE 𐀤 qe ʘ q  
 󲁔 󲁕 󲇪 󲄰 󲄱 󲊶 󲍋 󲃚 󲌹 󲍁 | 𜑤 𓐍 𐂜 𐂴 𓏌 𐙞 𐙬 𓍶 𐙮 𐙔 𐛘 𐛙 𐛚 𐛛 𐛜 ?  
-󲊡 󲋦 󲅨 󲏄 󲌭 󲇅 󲂨 󲊮 󲎢 󲇊 󲂩 󲏬 󲏂 󲍶 󲍹 󲂪 󲂫 󲈢 󲄖 󲄗 | ☀ ☼ 🌞 𒀭 𓇼 ♀ 𖧂 "morning star"
+󲊡 󲋦 󲅨 󲏄 󲌭 󲇅 󲂨 󲊮 󲎢 󲇊 󲂩 󲏬 󲏂 󲍶 󲍹 󲂪 󲂫 󲈢 󲄖 󲄗 | ☀ ☼ 🌞 𒀭 𓇼 ♀ 𖧂 "morning star"  
 󲊠 󲊱 󲊲 󲋚 󲊺 󲌸 󲋖 󲋁 󲊵 󲊦 󲎉 󲊪 󲍏 󲂊 󲌩 󲌬 󲌣 󲌥 󲋿 󲍭 󲎵 󲌰 󲌾 󲏉 󲋪 󲍃 󲏋 󲍎 󲂋 󲏡 󲍜 󲋩 󲏁 󲌮 󲌯 󲌴 󲌶 󲌷  󲋄 󲍉  
 󲊫 󲋙 󲂱 󲅛 󲋽 󲂲 󲉡 󲅚 󲋑 󲂳 󲎂 󲆦 󲊂 󲆧 󲆰 󲆱 󲎐 󲍩 󲉩 󲅱 󲆤 | 𐘾 𐀏 𐊨 kar 󲂳 ro 𐝁 𐘁 RO 𐀫 ro ka/ro 𒆜 𒉽  
 󲈙 󲈘 󲆪 󲈚 󲂯 󲂰 󲊕 󲊖 󲊴 | mono 󴃰 one 1 moon 𐂵 ☾ ☽ [[𓇹]] [[𓇺]] ⇔ [[𓇷]] [[𓇸]] 𔓾 𔓿 𔔀 𜢄 𜢅 𜢆 𜢇 𜢈 𜢉 𜢊 𜢋  
-󲆭 󲆪 󲆬 󲆮 󲆯 󲆫 󲇡| 1 10 100 1000 10000 [[𓏤]] [[𓏯]] [[𓏰]] [[𓏺]] 󴃰  𐄐 𓎆  𐄙 𓋪 𐙝 𓏲 𐄢 𔖱 𔖲 100 
+󲆭 󲆪 󲆬 󲆮 󲆯 󲆫 󲇡| 1 10 100 1000 10000 [[𓏤]] [[𓏯]] [[𓏰]] [[𓏺]] 󴃰  𐄐 𓎆  𐄙 𓋪 𐙝 𓏲 𐄢 𔖱 𔖲 100  
 󲌚 󲊈 󲊤 󲍠 󲍊 󲎻 󲏎 󲏑 󲇐 󲇷 󲅯 󲃆 󲊎 | 𐂠 𓄏 •hook / •horn 𒋛 SI® 𜒚 sa ≈ 𔒂 sar 𔒂 sú® 𓄋  
 󲏖 󲎨 󲎄 󲃓 󲆩 󲃔 󲋓 󲃖 󲊩 󲎋 󲃕  | 𔗨 𐀸 we 𓄶 •Wirbel 𐘽 •WR •RW RA₂ •river  
 󲃗 󲃘 󲃙 󲃛 󲊭 󲊥 󲊟 󲍟 󲍯 󲎱 󲌕 󲎳 󲊾 󲊇 󲎶 󲎊 󲁚 󲋲 󲋳 󲍦 󲋺 | 𔐬 tàʳ √tor/turb/turn  𐂲 𓏲 wr 𐀸 we  
@@ -170,13 +170,13 @@ Sorted:
 󲊋 󲍐 󲉗 󲍾 󲁄 󲁅 󲁆 󲁇 󲁈 󲈏 󲄞 󲄟 󲇄 󲉐 󲎃 | 󲁄 󲁆 𐘱 JA 𐀊 ja 󲁄 󲁆 janah جناح 󲁅 󲁇 鬥 door-wing 𓉿 vs 𐀊 𜏵	𜏳 𜏴 𜏶 𜏷 eye 𓁹  
 󲎜 󲄠 󲄡 󲁉 󲁊 󲇠 | 𜑅 𜑆 𜑇 @ Elamite  
 󲁖 󲁗 | ≈ 𐂮𐘺 𐂮𓄜 𐂯𓄜 𐂢 𐂡 𐙒  𐝤  𐜃  𐜄   𐜅   𐜆  | 𐂻  
-󲎍 󲉀 󲄢 󲄣 󲁘 󲁙 󲊅 󲂾 󲂿 󲋫 󲋬 | 𐙅 𐛥 𐛦 𓊠 𓊝  𐙓𐙅 ≈ 𓏘·𓊟 @ 𒌷
+󲎍 󲉀 󲄢 󲄣 󲁘 󲁙 󲊅 󲂾 󲂿 󲋫 󲋬 | 𐙅 𐛥 𐛦 𓊠 𓊝  𐙓𐙅 ≈ 𓏘·𓊟 @ 𒌷  
 󲀽 󲀾 󲇝 󲄹 󲄺 󲄻 󲎝 󲄼 󲁋 󲁌 󲊣 󲋅 󲊌  | 𐘗 NE ≈ 󲄹 ne oínē 󲀽 󲀾 𐘌 QA 𐀣 qa "kettle / can"  
 󲄾 󲄽 󲇹 󲁐 󲎇 󲆇 󲆈 󲈨 󲆉 󲄿 󲉒 󲉫 󲁍 󲁎 󲁏 󲈞 󲈁 󲅭 󲇟 󲅪 󲉃 󲅩 󲅫| 󲄾 𐀣 qa carafe Kübel 𐘴 𐝢 ⚡︎  
 󲎖 󲀫 󲅂 󲅃 󲏈 󲀬 󲌓 󲉧 󲉹 | 𐚏 𐚳 𐘞 SA 𐀭 sa 𓏣 󴩱 󴩲 sistrum  𓏢 harp 𐚎 𐘄 𐘅  
 󲌱 󲍂 󲋘 󲏠 󲋠 󲀭 󲀮 󲇾 󲅄 󲅅 󲍨 |𐇗 𔓑 𔓒 𜐘 𜐙 𜐕 𜐔 𜐖 𜐚 𜓬 𜓫 𜐗 𐀶 𐁊 tu-ro cheese  
 
-󲌛 󲋔 󲀩 󲀪  | 𐘉 𓌹 󴟡 󴟤 𓌻 "plow"
+󲌛 󲋔 󲀩 󲀪  | 𐘉 𓌹 󴟡 󴟤 𓌻 "plow"  
 󲏐 | 𔘿 𔕂 𔕔 ≬ 𓋌 𜎾 𜏀 𜏢 𜏠 𜎿 𜎽 𜏡 𜏣 𓋋  
 
 
@@ -188,7 +188,7 @@ Sorted:
 󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI fly 󲄄 ⇔ 󲄴  
 󲂂 󲏊 󲋜 󲋞 󲏶 | 🕷	🕸	 spider ἀράχνη arákhnē 𓎛 𓏠 𓈖  
 󲏯 󲏰 󲌿 󲍀  󲌻 󲌼 󲎦 󲉝 | 𓆫 scorpion  
-󲏸 󲎠 󲎡  󲄲 󲋼 󲋾 | moth 𒇸 ? 
+󲏸 󲎠 󲎡  󲄲 󲋼 󲋾 | moth 𒇸 ?  
 󲎘 󲋀 󲁲 󲍲 󲌘 󲊨 󲁳 󲏃 󲌪 󲌫 | 𐙁 MA 󲍲 mao 猫 maō 𓏇𓇋𓅱𓃠 miuw  
 󲋛 󲁩 󲎟 󲍥 󲏮 | Widder 󴋮 󴋯 󳡷  ʷHathor 𓋏 Ba’at Bat 𓄋 𓄏  
 󲁢 󲁣 󲇔 󲃲 󲃳 󲀻 󲊳 󲍧 | [[Taur]] 𐘄 TO 𐀵 toʳ  
@@ -214,16 +214,16 @@ OTHER:    󲂧 󲃇  󲌽 󲏏 󲋕  󲉂   󲊍 󲊙 󲋈  󲇯 󲇰 󲇱 󲇲 
 Unmatched | 𐙻  𐚑  𐚟 𐜤 𐙶  𐚐 𐙱 𐚖 𐚹 𐚺 𐚻 𐚼 𐘫 𐀢 ?  
 
 
-# Numbers
-Ifrah p. 179; 2000-1500 BC | 1900-1200 BC
-󲆭 󲆫 | 𐄇 [[𓏤]] [[𓏯]] [[𓏰]] [[𓏺]] 1 vs 󲇡 𔖱 𔖲 100 
-󲈙 󲈘 󲆪 | mono 1 one see 󴃰 [[moon]] 󲈚 󲂯 󲂰 󲊕 󲊖 󲊴 
-󲆬 󲈆 | 𐄐 𓎆 10
-󲆮 | 𐄙 𓋪 𐙝 100 
-󲆯 | 𐄢 1000 <> 
-? | 𐄫 10000	⃝  	Тьма (Myriad) 	
-? | 100,000 	 		҈ 	  Легион (Legion) 	
-󲇡 | 𔖱 𔖲 100 
+# Numbers  
+Ifrah p. 179; 2000-1500 BC | 1900-1200 BC  
+󲆭 󲆫 | 𐄇 [[𓏤]] [[𓏯]] [[𓏰]] [[𓏺]] 1 vs 󲇡 𔖱 𔖲 100  
+󲈙 󲈘 󲆪 | mono 1 one see 󴃰 [[moon]] 󲈚 󲂯 󲂰 󲊕 󲊖 󲊴  
+󲆬 󲈆 | 𐄐 𓎆 10  
+󲆮 | 𐄙 𓋪 𐙝 100  
+󲆯 | 𐄢 1000 ⇔  
+? | 𐄫 10000	⃝  	Тьма (Myriad)  
+? | 100,000 	 		҈ 	  Легион (Legion)  
+󲇡 | 𔖱 𔖲 100  
 
 
 Phaistos  
@@ -688,7 +688,7 @@ XXXXXXXXXXXXXXXXXXXXX
 0xF21be 󲆾  
 0xF21bf 󲆿  
 
-# other signs; mainly from seals
+# other signs; mainly from seals  
 0xF21c0 󲇀  
 0xF21c1 󲇁  
 0xF21c2 󲇂  

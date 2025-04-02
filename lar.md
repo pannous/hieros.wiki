@@ -8,4 +8,4 @@
 Elamite dot L/R 𜎇:𜎢	𜏿:	𜏳 𜎆 𜎅  
 𜑯 hi 𜑫 he Helio halo < Solar 𜑭 ☼ 𜒪 𜒥 𜓆 𜓇  
 
-𓂝 𓍯 𓄿 𓇋 𓇋 𓀜 𓀀 | robber | a'Raubler
+𓂝 𓍯 𓄿 𓇋 𓇋 𓀜 𓀀 | robber | a'Raubler  

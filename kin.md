@@ -1,22 +1,22 @@
 [𓌢](𓌢)  
-𒆠𒉌 qi-ni kin
+𒆠𒉌 qi-ni kin  
 [[𒁶]]𒋾 kimtu  𒁶𒌅 	kim-tu common kin'dom “family”  
-[[𒆥]] KIN	𒇐
+[[𒆥]] KIN	𒇐  
 [[syn]] [[con]] [[com]] [[gyne]]  οικογένεια oikogéneia  
-[[𒌉]] kin(der) <> Bund in 𒁮𒌉𒁕	damᵘban₃da	wife	
+[[𒌉]] kin(der) ⇔ Bund in 𒁮𒌉𒁕	damᵘban₃da	wife  
 
-𒆰 ≈ 𓌢 zêr zērᵗ #zēruᵗ Saat “seed” offspring, family, kin
+𒆰 ≈ 𓌢 zêr zērᵗ #zēruᵗ Saat “seed” offspring, family, kin  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | 𓐍 𓈖 𓌰 KINᵈ…  𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]]  
 
-亲戚 qīnqi 親戚／ 亲戚 (can1 cik1) "kin"
+亲戚 qīnqi 親戚／ 亲戚 (can1 cik1) "kin"  
 
-goni "blood" @ Zazaki
+goni "blood" @ Zazaki  
 
-𒌺 UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )
+𒌺 UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )  
 
 𒊩𒆳 GEME₂ γᾰμος gamos ⲍⲁⲙⲟⲥ جنجۍ ǰanǰə́y bride@groom  
-𒊩𒆳;𒄄𒅔	geme₂;gi₄in	geme gymne gini "female worker"	⇔ 𒌉𒁹 genna young
+𒊩𒆳;𒄄𒅔	geme₂;gi₄in	geme gymne gini "female worker"	⇔ 𒌉𒁹 genna young  
 
 
 𓀊 𓀀 𓁐 𓏥		associates, family  

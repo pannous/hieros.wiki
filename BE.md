@@ -1,8 +1,8 @@
-# BE <> [[bau]] <> [[pro]]
+# BE ⇔ [[bau]] ⇔ [[pro]]  
 
-𒅁𒁍𒌑 ib-bu-ú be
-𒅁𒁀𒋛  ib-ba-si be/sei
-𒁀𒀾𒋢𒌑 ba-as-su-u2 was/sei / were 
+𒅁𒁍𒌑 ib-bu-ú be  
+𒅁𒁀𒋛  ib-ba-si be/sei  
+𒁀𒀾𒋢𒌑 ba-as-su-u2 was/sei / were  
 
 
 From Proto-Indo-European *bʰuH-  
@@ -31,9 +31,9 @@ Ukrainian: бу́ти (uk) (búty)
 
 
 𓊅 *būwaną «bewohnen» “to dwell, reside”  from Proto-Indo-European *bʰúHt, from *bʰuH- “to become, grow, appear” [[bear]]  
-𒅁𒁍𒌑 𒍣𒄫𒋙
-ib-bu-ú zi-kir-šú
-being decreed for (for his name)
+𒅁𒁍𒌑 𒍣𒄫𒋙  
+ib-bu-ú zi-kir-šú  
+being decreed for (for his name)  
 
 𒁉 BI = [[BE]] ⋍ [[𒁁]]𒁁 BÀD in Akkadian font  
 

@@ -1,1 +1,1 @@
-[𓃛](𓃛) 𓃙  ewe अवि avi 𓋴 𓃜  𓃛 | sheep |
+[𓃛](𓃛) 𓃙  ewe अवि avi 𓋴 𓃜  𓃛 | sheep |  

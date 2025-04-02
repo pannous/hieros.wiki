@@ -1,8 +1,8 @@
 𒌷 [[𒌷]] URU ⇔ 𒌨 UR  
 
-[[𒍏]] URUDˢ Erz
+[[𒍏]] URUDˢ Erz  
 
-𓊖
+𓊖  
 
 𓏌𓅱  
 𓏌𓏲  

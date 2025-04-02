@@ -1,6 +1,6 @@
-bend <> [[bind]] [[band]] [[wend]]  
+bend ⇔ [[bind]] [[band]] [[wend]]  
 
-𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  beug bieg bung @ Norse
+𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  beug bieg bung @ Norse  
 
 𓊊 bauᵒⁿ пен pen “wall” [[bend]]  
 

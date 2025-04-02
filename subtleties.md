@@ -7,7 +7,7 @@ Some of the subtleties are purely the result of our ignorance, others are intend
 
 Subtleties can serve in representing two words with very similar meanings but different (sometimes similar) phonetics.  
 
-# Pairs
+# Pairs  
 
 [[𓀀]] ⋍ [[𓀂]]  
 [[𓅨]] 𓅩  Ɣwal/Ɣver swallow  
@@ -17,13 +17,13 @@ Subtleties can serve in representing two words with very similar meanings but di
 [[𓌳]] [[𓌴]] maw mew new  
 [[𓌻]] [[𓌼]] #mr #m  
 [[𓃹]] [[𓃺]] been waren sein  
-[[𓃝]] 𓃞 
-[[𓃡]] [[𓃥]] 
-[[𓃥]] 𓃦 
-[[𓃲]] 𓃵
-[[𓃷]] 𓃸
-[[𓃾]] 𓄀
-[[𓄈]] 𓄉 
+[[𓃝]] 𓃞  
+[[𓃡]] [[𓃥]]  
+[[𓃥]] 𓃦  
+[[𓃲]] 𓃵  
+[[𓃷]] 𓃸  
+[[𓃾]] 𓄀  
+[[𓄈]] 𓄉  
 [[𓂝]] [[𓂣]] [[𓂢]] arm elle  
 [[𓄞]] [[𓎔]] [[𓎕]] [[𓄓]] nord flood shat?  
 [[𓌹]] [[𓌺]] [[𓌸]] amicare amore amur [[#]]mr •hammer  
@@ -36,7 +36,7 @@ Subtleties can serve in representing two words with very similar meanings but di
 [[𓃀]] [[𓂾]] pod bein pair …  
 [[𓂽]] [[𓂻]] 𓂼  
 [[𓎛]] [[𓎝]]  
-[[𓋊]] [[𓋉]] 
+[[𓋊]] [[𓋉]]  
 [[𓄫]] [[𓄪]] [[𓄩]] [[𓄦]]  
 [[𓄛]] [[𓄜]] Tier tail deer der  
 [[𓄿]] [[𓅂]] ᵀh₃érō tɕiau [[Tier]]  
@@ -57,29 +57,29 @@ Subtleties can serve in representing two words with very similar meanings but di
 𓋭 𓊃  
 𓈇 𓊔 𓊕 𓊖 𓊗  
 
-# potentially lost subtleties:
-[[𓆑]] ≠ 󳷝 󳷞 󳷟 󳷠 
-[[𓅱]] ≠ 󳰎 󳰏 󳰐 󳰑 󳰒 󳰓 󳰔 
-similar to 𓃹≠𓃺 ?
+# potentially lost subtleties:  
+[[𓆑]] ≠ 󳷝 󳷞 󳷟 󳷠  
+[[𓅱]] ≠ 󳰎 󳰏 󳰐 󳰑 󳰒 󳰓 󳰔  
+similar to 𓃹≠𓃺 ?  
 
-# Series
-𓏏 𓇤 𓇮 𓏚 𓏙 𓍑 𓏐
+# Series  
+𓏏 𓇤 𓇮 𓏚 𓏙 𓍑 𓏐  
 [[𓂂]] [[𓏸]] [[𓋪]] 〇 líng  ring  
 𓎥 [[𓇷]] [[𓇸]] lune moon  
 [[𓂂]] [[𓏸]] iris [[𓆇]] Eier [[eye]]® 𓂋 𓇳  
-[[𓏖]]𓏖 [[𓏗]]𓏗 𓊘𓊘 𓊙𓊙 𓐎 𓐏 
-𓎤 𓎦 𓏐 𓏑 𓆇 𓈑 𓌆 𓄹 𓄽 
+[[𓏖]]𓏖 [[𓏗]]𓏗 𓊘𓊘 𓊙𓊙 𓐎 𓐏  
+𓎤 𓎦 𓏐 𓏑 𓆇 𓈑 𓌆 𓄹 𓄽  
 𓁹 𓁺 𓁻 𓁼 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅  
 [[𓍒]] [[𓍑]] [[𓍖]] [[𓍘]] [[𓌃]] pyro [[fire]] / zünder tinder kindle צ…  
 [[𓍒]] [[𓍑]] [[𓍖]] [[𓍘]] [[𓌃]] Tűz dz tz ts צ #ḏ [[ma]]t mot  
-[[𓏁]] [[𓎿]] [[𓍛]]
-[[𓇅]] [[󴔫]] [[𓌉]] [[𓍋]]
+[[𓏁]] [[𓎿]] [[𓍛]]  
+[[𓇅]] [[󴔫]] [[𓌉]] [[𓍋]]  
 [[𓍊]] [[𓍋]] [[𓍌]] [[𓌐]] [[𓍛]] [[𓉼]] [[𓌃]]  
 [[𓍎]] [[𓍍]] [[𓍏]] [[𓍐]] [[𓋺]]  
 [[𓋏]] [[𓋃]] [[𓋽]] [[𓌂]] [[𓇅]] [[𓍙]] [[𓌉]] [[𓎗]] [[𓎘]] [[𓏞]]  
-[[𓌂]] [[𓌀]] [[𓌁]] [[𓋆]] [[𓄊]] [[𓄉]] [[𓄈]] 
-𓋁 𓋂 𓋃 𓋄 𓋈 𓋇
-[[𓌈]] [[𓌉]] 𓌌   
+[[𓌂]] [[𓌀]] [[𓌁]] [[𓋆]] [[𓄊]] [[𓄉]] [[𓄈]]  
+𓋁 𓋂 𓋃 𓋄 𓋈 𓋇  
+[[𓌈]] [[𓌉]] 𓌌  
 [[𓌇]] [[𓉻]] [[𓉼]] [[𓇕]] [[𓄥]] [[𓌣]] [[𓍋]] [[𓌢]]  
 [[𓉶]] [[𓉺]] [[𓎨]] pillar palace flute polis pole post  
 [[𓐓]] [[𓐔]]  
@@ -94,9 +94,9 @@ similar to 𓃹≠𓃺 ?
 [[𓈘]] [[𓈐]] rod road रोड roḍ river  
 [[𓈙]] [[𓊌]] 𓊬 [[𓈚]] [[𓋱]] [[𓋷]] [[𓐚]] [[𓏝]] shadᵒⁿ stone  
 [[𓊔]] [[𓏕]] [[𓋰]] [[𓏳]] [[𓈀]] [[𓆷]]  ⚠️  
-[[𓋊]] [[𓋉]] [[𓋭]] 𓌓 𓌔 𓌒 𓉿
-𓎚 𓎙 𓎷 𓎣
-𓋩 𓎃 𓎄
+[[𓋊]] [[𓋉]] [[𓋭]] 𓌓 𓌔 𓌒 𓉿  
+𓎚 𓎙 𓎷 𓎣  
+𓋩 𓎃 𓎄  
 𓇪 𓐪 𓊧 𓌱 𓌰  
 𓊧 𓌱 𓌪 𓌫 𓌭 𓌮 𓌯  
 𓋾 𓋿 𓌀 𓌁  
@@ -128,7 +128,7 @@ similar to 𓃹≠𓃺 ?
 𓆗 𓆘  
 𓆛 𓆟 𓆜 𓆝 𓆞  
 𓆹	 𓆺  
-𓇛 𓇜 𓇟 𓍵 𓍳 𓍲 𓍱 𓍲 𓎃 𓎄 𓍴 𓋹 󴤬 
+𓇛 𓇜 𓇟 𓍵 𓍳 𓍲 𓍱 𓍲 𓎃 𓎄 𓍴 𓋹 󴤬  
 𓐪 𓇪 𓐫 𓇩 𓏜  
 [[𓊵]] [[𓏛]] [[𓏝]] [[𓐚]] 𓇿 𓈀 𓏕 𓇾 𓊔 𓏒  
 𓈅 𓈄 𓈆  
@@ -142,7 +142,7 @@ similar to 𓃹≠𓃺 ?
 [𓊝](𓊝) [[𓊞]] [𓊛](𓊛) [𓊜](𓊜) [𓊠](𓊠)  
 𓎅	 𓐡 𓎆  
 𓎙 𓎚  
-𓎤 𓎦 
+𓎤 𓎦  
 𓎯 𓎰  
 𓎱 𓎲  
 𓎸 𓎹  
@@ -156,7 +156,7 @@ similar to 𓃹≠𓃺 ?
 
 Note:  Often there is a resolved extra form with 𓋴  
 
-# Postulated dialectic forms:
+# Postulated dialectic forms:  
 
 𓆙 ⋍ 𓆑 ≠ [[𓆑]] snake schnecke  
 [[𓇋𓇋]] [[𓇌]] [[𓇋]] 𓇋 𓆄𓆄  
@@ -264,7 +264,7 @@ E.g. 𓐠 vs 𓈙 in Darius inscriptions.
 Often these carry similar sounds / meanings, despite their temporal distance.  
 
 
-# Ablauts, Umlauts
+# Ablauts, Umlauts  
 It is possible that some of the ligatures represented Ablauts: change of vowels to change cases or semantics:  
 
 [[𓈘]] [[𓈐]] rod road रोड roḍ river ὁδός hodós (corruption when?)  
@@ -280,6 +280,6 @@ zarʿ zart subtle,tender,green
 Linear A, B, C  
 𓄱 ⋍ 𐁒 ⋍ 𐂉 ⋍ 羊 (⺶,⺷)  
 
-Extended confusion
-󴟴 󴟵 󴟶 󴟷 󴟸 󴟹 󴟺 󴟻 󴟼 󴟽 󴟾 󴟿 󴠀 󴠁 󴠂 󴠃 󴠄 󴠅 󴠆 󴠇 󴠈 󴠉 󴠊 󴠋 󴠌 󴠍 󴠎 󴠏 󴠐 󴠑 󴠒 󴠓 󴠔 󴠕 󴠖 󴠗
-󴠜 󴠝 󴠞 󴠟 󴠠 󴠡 󴠢 󴠣 󴠤 󴠥 󴠦 󴠧 󴠨 󴠩 󴠪
+Extended confusion  
+󴟴 󴟵 󴟶 󴟷 󴟸 󴟹 󴟺 󴟻 󴟼 󴟽 󴟾 󴟿 󴠀 󴠁 󴠂 󴠃 󴠄 󴠅 󴠆 󴠇 󴠈 󴠉 󴠊 󴠋 󴠌 󴠍 󴠎 󴠏 󴠐 󴠑 󴠒 󴠓 󴠔 󴠕 󴠖 󴠗  
+󴠜 󴠝 󴠞 󴠟 󴠠 󴠡 󴠢 󴠣 󴠤 󴠥 󴠦 󴠧 󴠨 󴠩 󴠪  

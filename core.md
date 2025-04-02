@@ -14,6 +14,6 @@
 
 𒉠 ᶜURUB₄ 𒆭 ᵏerēbu •qarbal corebaˡ 𒆠𒆗 ki-rib 𒆠𒆗 qé-reb corba [[core]] into  
 
-𒄫 KER 𒄫𒁍 near 𓐍 𓂋 <> 𓍚 𓅱 𓂻 <> 𓈎 𓂋 𓇋 𓂾 𓂻 | draw near <> 𓂋 𓉔 𓅱 
+𒄫 KER 𒄫𒁍 near 𓐍 𓂋 ⇔ 𓍚 𓅱 𓂻 ⇔ 𓈎 𓂋 𓇋 𓂾 𓂻 | draw near ⇔ 𓂋 𓉔 𓅱  
 
 

@@ -3,8 +3,8 @@
 𒌑𒄑𒈪	dimuš "shelter"  
 𒌑𒄑𒈪	dimuš "den, nest" dunkel 𒈪 [[dim]] dark  
 
-𐏌 66508 𐏌 103CC DAHYAAUSH dahyāuš house/country
-𐏍 66509 𐏍 103CD DAHYAAUSH-2 house/country
+𐏌 66508 𐏌 103CC DAHYAAUSH dahyāuš house/country  
+𐏍 66509 𐏍 103CD DAHYAAUSH-2 house/country  
 
 domus : house  𒀉𒁮 a.dam "habitation" domestic domos  
 dom : [[DON]] (river)lord  

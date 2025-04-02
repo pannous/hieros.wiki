@@ -1,4 +1,4 @@
-# opposites
+# opposites  
 
 Egyptians love subtleties  
 [[𓀀]] ⋍ [[𓀂]]  
@@ -32,7 +32,7 @@ vostok : west  ([[𓋀]]𓏏𓏏𓈉 “side” < •thide 𓏏𓏏𓈉 ⇔ tide
 drag : trag : tura (push) tear  
 slave σκλάβος sklábos : salva (solve,save)  
 day [[𒌓]] : iḍ (night)  
-auf/up & ab
+auf/up & ab  
 
 zzifi f day vs zzifi m night vs  
 [[ante]] :[[anti]]  
@@ -76,12 +76,12 @@ lie ստել		əstɛl		a¬stell a'stell
 sit նստել	nəstɛl	ne¬stell hin'stell : set sit [[steh]]  
 
 
-# auto-antonyms autantonyms
+# auto-antonyms autantonyms  
 Words that mean one thing and the opposite  
 
 a ∧ ¬a => ø  
 
-# contronyms
+# contronyms  
 https://en.wikipedia.org/wiki/Auto-antonym  
 Words that are their own #antonyms  
 screen: both to conceal and to display (as with films)  
@@ -104,7 +104,7 @@ sanction: "approve" or "penalize".
 table: "to discuss a topic at a meeting" (British English) or "to postpone discussion of a topic" (American English)  
 eve: The period of time when something is just about to happen or to be introduced Antonyms: evening, winter  
 
-# near contronyms
+# near contronyms  
 appealing vs appalling  
 
 附 fù add  : 负 fù subtract (fehl, Fuhre)  
@@ -112,11 +112,11 @@ appealing vs appalling
 
 𓂸 𓏏 𓁐 | mother | parent pennt cunt  
 
-raw (soft egg) : raw (hard surface)
-ruhig : rage
+raw (soft egg) : raw (hard surface)  
+ruhig : rage  
 
-super : sub šapliš 𒊭𒀊𒇷𒅖 ša-ap-li-iš under(neath)
-sûr : 𒆳;𒅂	kur kir₅
+super : sub šapliš 𒊭𒀊𒇷𒅖 ša-ap-li-iš under(neath)  
+sûr : 𒆳;𒅂	kur kir₅  
 
 KUR Mountain ⇔  
 𓐍 𓂋 𓅱 𓀒 𓈇 𓏤 𓏪 | low-lying land | acro-core ⇔ 𓃭 mark  
@@ -151,7 +151,7 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 𓋴 𓏏 𓅱 𓏏 𓂻 stray vs [[steady]]  
 
 
-# opposite religion?
+# opposite religion?  
 𒄾 ḫul  ≠ holy  
 𒄾 KUŠ₈ ≠ kosher  
 
@@ -159,7 +159,7 @@ krank ≠ 𓋹 կյանք kjankʰ 𓋴𓋹𓈖𓐍 sank™ 生 shēng 身体 sh�
 𒆗 kalag (to be) strong, powerful, mighty; to reinforce; to provide for  
 𒆗;𒆗𒆷;𒆗𒂵 kräftig ⇔ 𒄥 GUR 𒃲 [[GAL]] 𒆗;𒆗𒂵;𒆗𒆷;kalag;kal-ga;kal-la  
 
-# dark wheat ⚠️
+# dark wheat ⚠️  
 𒍼 krank sick (semantic sic:)  
 𒍼 𒄃 •grain grano grûnë grurë قَمْح qamḥ 𑄉𑄧𑄟𑄴 gam gheg গম gom •gomg ≈ 𒍼 GING  חִיטָּה khitá "(black)wheat"  
 
@@ -187,23 +187,23 @@ sur:super 𒀀𒋩𒊏 ʷa-sur-ra   ʷasura  Wasser "water from the depths"
 𒋙 šú superᵈ "surface" spread > [[cover]]ᵈ => cloud سَحَابَة saḥāba 𒅎𒋛𒀀 ˢerpetu  
 𒋙 šú superᵈ ˢoverwhelm ≠ 𒋙 šuš ⚠️ [[opposites]]  
 
-# venus
+# venus  
 [[venus]] is the epitome of [[dual]]ity by being the morning / evening star.  
 
-# east vostok west
+# east vostok west  
 𓏏 •setting sun /  
 𓏏 •rising sun in  
 𓏏 𓋁 𓏮 | East, sunrise | •turk شُرُوق šurūq זְרִיחָה ⇔ Anatolia  
 𓆄 𓏏 𓅂 | West, sunset | সূর্যাস্ত śurjasto  
 
-# man vs woman
+# man vs woman  
 [[𒉣]] NUN •MAN male vs [[𒊩]] MUN [[nun]]  
 
 𒂡 šir₃ ⇔ •short صغير ṣağīr small ≠ 𒁍 SÍR 𓋴 𓂋 𓏮 𓃱 "great"  
 
 𓋴 𓇋 𓎛 𓃶  noble šľachtic "noble" vs schlecht  
 
-# 𒃲 GAL vs CUL
+# 𒃲 GAL vs CUL  
 𒊊 UG₂ •URSA 𒊍 AZ "bear" 󳧖 vs  
 𒊊 UGᵃˡ ⇔ 𓅪 𓅫 [[cul]] klein "tiny, very small" [[opposites]]  
 
@@ -215,6 +215,6 @@ stumm stimmhaft
 
 𐀐𐀫𐀯	ke-ro-si	γεροσ geros ⇔ 𐀒 𐀺	koʳwo	κόρFος > κούρος	kouros	young man  
 
-𒀅	 isiš₃ laugh/wail 
+𒀅	 isiš₃ laugh/wail  
 
-𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 macciT	manche™ "few" ≈ much many
+𓀀 𓀀 𓀀 𓀀 𔖭𔖭𔖭𔖭 miⁿ 𓏠 macciT	manche™ "few" ≈ much many  

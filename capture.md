@@ -1,4 +1,4 @@
-# capture
+# capture  
 
 capture ⇔ Kiebitz (sign of captured)  
 

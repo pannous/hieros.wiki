@@ -4,16 +4,16 @@
 
 𓌨 𓂋 𒆠𒁴 KIʳtim "netherworld"  
 
-𒃷 (MAŠ.GAN2 /maškanu/)
-𐎂𐎗𐎐 grn גֹּרֶן góren (threshing) floor <> grain
-𐎂𐎗𐎐 grn ጕርን gʷərn ጎርን gorn ጉርን gurn ^^
+𒃷 (MAŠ.GAN2 /maškanu/)  
+𐎂𐎗𐎐 grn גֹּרֶן góren (threshing) floor ⇔ grain  
+𐎂𐎗𐎐 grn ጕርን gʷərn ጎርን gorn ጉርን gurn ^^  
 
 𒆕𒋡𒊒 kak-qa-ruᵒⁿ ground  
 𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE  
 
 𒂍𒉣  agrun  "cella; bedroom; a ritual building;" #agarunnu @ ground  #kummu ≈ Kammer ;  šutukku  
 
-# Grenze
+# Grenze  
 
 𓇥 𓂋 𓂝 𓅱 𓏮 | limit |  Grenze граница granica  ⲁⲩⲣⲏϫ⳼ > ⲩⲣⲏϫ⳼ γrnzι  
 
@@ -111,8 +111,8 @@ Ton Thome אֲדָמָה adamá אֶרֶץ érets [[earth]] <  gweryd [[ground]]
 
 𒃮 GABA < kilp < •Karba thorax 𓇥𓂋 Grenze krūškurvis կրծքավանդակ krckʿavandak կուրծք kurckʿ Gurgel  
 
-# throw @ ground
+# throw @ ground  
 𓀒 ⇔ [[𓀢]] ≈ [[𒉩]] in  
 𓋴 𓐍 𓀒 | throw | •sqrt ≈ 𒈈 = 𒉩𒆠 ˢgurud @ [[ground]]  
 
-𒇉;𒅎𒄖𒊏	engur;im-gu-ra imgura im Grund	"underground" waters #engurru en'ground #apsû abyss
+𒇉;𒅎𒄖𒊏	engur;im-gu-ra imgura im Grund	"underground" waters #engurru en'ground #apsû abyss  

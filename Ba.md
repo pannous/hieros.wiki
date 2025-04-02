@@ -4,17 +4,17 @@
 [[𓄇]] panther  
 [[𓅽]] Ba Bauch-Gefühl  bird bard breath Bote 魄 po4 псэ psă  
 [[𓅡]] 𓊸 Ba 𓎻𓅡 Bauch-Gefühl  ⲯⲩⲭⲏ psyche ⇔ breath ⇔ birth 𓎻 𓅡 𓏱  
-[[𓃝]]𓊸 Ba bock 𓄆 / 𓄅 in 𓈙 𓆑 𓄆 σέβας awe, respect 
-[[𓄊]] 𓄉 𓄈 in boss puzur
-[[𓎻]] [[𓐐]] [[𓊸]] <> [[𓈞]] [[𓈟]] Brunn 
+[[𓃝]]𓊸 Ba bock 𓄆 / 𓄅 in 𓈙 𓆑 𓄆 σέβας awe, respect  
+[[𓄊]] 𓄉 𓄈 in boss puzur  
+[[𓎻]] [[𓐐]] [[𓊸]] ⇔ [[𓈞]] [[𓈟]] Brunn  
 
-𓊸𓅡 <> 𓊸𓃝 <> 𓊸𓅡 <> 𓅽 <> 𓎻𓅡 Ba
+𓊸𓅡 ⇔ 𓊸𓃝 ⇔ 𓊸𓅡 ⇔ 𓅽 ⇔ 𓎻𓅡 Ba  
 
 [[𒁇]] BAR [[𓃀]] ⇔ b  
 [[𒁁]] bad, badr /bař/  
 [[𒑙]] 𒆯  
 
-󴋯 󳡷 Baat 󲍥 󲎟 󲏮 󲋛 󲁩  | Widder 
+󴋯 󳡷 Baat 󲍥 󲎟 󲏮 󲋛 󲁩  | Widder  
 
 
 𓃀 _? 𓅣  Venus /Ba'ah/ later form [[Ba]] ???  

@@ -1,17 +1,17 @@
 a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[𒍪]] na-zu nahe zu nach next-to  
 
-𒀸 ãš ≈ ans < 𓈖 𓏏 ante
+𒀸 ãš ≈ ans < 𓈖 𓏏 ante  
 
 [[𓏅]]𓈖𓏏 front [[Kante]] > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí, ⲁⲑ 𓂜 𒀭𒋫 AN.TA (upper)  
 
-𒀭 AN ante in 𒀭𒉌 an.niᵏ ante'I [[ego]] me man moon 𒀭
-𒀭 AN ante in 𒀭𒌫 ant.UR₂ einder "horizon"
+𒀭 AN ante in 𒀭𒉌 an.niᵏ ante'I [[ego]] me man moon 𒀭  
+𒀭 AN ante in 𒀭𒌫 ant.UR₂ einder "horizon"  
 
-𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those" [[article]]
+𓇑 𒀭𒉡𒋾 an-nu-ti 𓈖 𓏏 ante "those" [[article]]  
 
-𒇷	en₃ 𒂗𒈾 #enna [[ante]] until #adi 
+𒇷	en₃ 𒂗𒈾 #enna [[ante]] until #adi  
 
-𒀀𒁲 aⁿdi 𒁕 idi 𒀉 IT idû yad 𓂞 > 𐩺𐩵 yd 𐎊𐎄 yd in-di ante at ad to "before" ≈ Hante "hand"
+𒀀𒁲 aⁿdi 𒁕 idi 𒀉 IT idû yad 𓂞 > 𐩺𐩵 yd 𐎊𐎄 yd in-di ante at ad to "before" ≈ Hante "hand"  
 
 𓈖 𓏏 | to | ante ⋍ anto ⋍ onto meta ?  
 𓈖 𓏏 ante, a [Pronouns](Pronouns) building particle  
@@ -28,7 +28,7 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 𓈖 𓏏 ante 'hand' 🖑 Hilfsverb: имѣти iměti 𓈖 𓏏  
 𓈖 𓏏 ante ⋍ iměti ⋍ nmte ⋍ имт ⋍ 𓈖𓏏  
 
-𓈖 𓏏 энд end ante "here"
+𓈖 𓏏 энд end ante "here"  
 
 𓈖 𓏏 enci இங்கே iṅkē (here)  
 𓈖 𓏏 enci அங்கே aṅkē (there)  
@@ -39,9 +39,9 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 𓈖 𓏏 𓆑 	ntof m, nətta m @ Tarifiyt Berber  
 𓈖 𓏏 𓋴 	 	ntos f, nəttaŧ f @ Tarifiyt Berber  
 
-𒀀 𒁲 a-di at/to
-𒀀𒁲 aⁿdi ante onto
-𒀀𒁲 ʷa-di to-wards
+𒀀 𒁲 a-di at/to  
+𒀀𒁲 aⁿdi ante onto  
+𒀀𒁲 ʷa-di to-wards  
 
 𓈖 𓏏  ANTE reanalysis:  
 
@@ -51,8 +51,8 @@ Herr Opi an der Pforte
 Al Abi aind al bab 𓉐  
 الأب عند الباب  
 
-𐀁𐀃 ˢe.oⁿ	[[sein]] εών ειμί  I am 
-𐀁𐀚𐀁𐀯	ˢe-ne-e-si	ενέενσι ειμί		they/there are
+𐀁𐀃 ˢe.oⁿ	[[sein]] εών ειμί  I am  
+𐀁𐀚𐀁𐀯	ˢe-ne-e-si	ενέενσι ειμί		they/there are  
 
 
 The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akkadian:  
@@ -101,7 +101,7 @@ Tocharian A [nātäk](ntr) “lord” (female counterpart nāśi “queen”; cf
 앉다 [anda](ante) “to [[sit]]”  
 
 
-# di [[2]] [[anti]] [[ander]]=2 < contra
+# di [[2]] [[anti]] [[ander]]=2 < contra  
 𒀀𒁕 a-da "fight, dispute? word riddle?" ⇔ 𓂝 𓎛 𓄿 / 𓇋 𓎛 𓄿 𓂡  
 𒀀𒁕𒈫   a-da-min3 #teşētu [[2]] dash [[𒁹]] ≈  
 𒀀𒁕𒌋𒌋  a-da-min "dispute, debate" ≈  
@@ -112,25 +112,25 @@ Tocharian A [nātäk](ntr) “lord” (female counterpart nāśi “queen”; cf
 𒀭𒈾 an-na™ "upper"  
 𒀭𒋫  an-ta "upper" ≠ yonder ≠ under  
 
-𒇽𒀭𒋫	lu₂ an-ta	anta	companion, comrade	ante ander = 2nd
+𒇽𒀭𒋫	lu₂ an-ta	anta	companion, comrade	ante ander = 2nd  
 
-𒀭𒋫	an-ta	anta	ἀνώτερος anṓteros "upper" ≠ under
+𒀭𒋫	an-ta	anta	ἀνώτερος anṓteros "upper" ≠ under  
 
-𓏅 fore- four [[4]] 𓏅 𓈖 𓏏 pre[[ante]] front
+𓏅 fore- four [[4]] 𓏅 𓈖 𓏏 pre[[ante]] front  
 
-𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | need @ Uralic  呢啲 nīdī neīdī ēnei jene
-𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämät @ Uralic
-𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämliche nazur : na'ur : nar nieser vs dieser?
+𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | need @ Uralic  呢啲 nīdī neīdī ēnei jene  
+𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämät @ Uralic  
+𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämliche nazur : na'ur : nar nieser vs dieser?  
 
-𓅓𓂝𓅓𓂝 among [[ante]] 
+𓅓𓂝𓅓𓂝 among [[ante]]  
 𓅓 𓂝 𓅓 𓂝 | (preposition) among, therein | mayan @ PERS! ⋍ among +++  
-𓅔 𓏮 𓄛 | giraffe | <> анаш anaş ⲁⲛⲑⲉⲣⲟⲥ antheros
-𓅔 𓏮 𓄛 | giraffe | indlulamthi 𓅔 𓏮 𓄛 du2lam.tier ??
-𓅔 𓏮 𓄛 | giraffe | Cameleopard (?)
+𓅔 𓏮 𓄛 | giraffe | ⇔ анаш anaş ⲁⲛⲑⲉⲣⲟⲥ antheros  
+𓅔 𓏮 𓄛 | giraffe | indlulamthi 𓅔 𓏮 𓄛 du2lam.tier ??  
+𓅔 𓏮 𓄛 | giraffe | Cameleopard (?)  
 
-𓂝 𓈖 𓂝 𓈖 𓀁 | complain, complaint | 
+𓂝 𓈖 𓂝 𓈖 𓀁 | complain, complaint |  
 
-𓂝 𓈖 𓈖 𓂻 | turn back | un¬ ante
-𓂝 𓈖 𓈖 𓏏 | rump | anca @Portuguese +++ <> hinder hinter <> 𓄖 back
+𓂝 𓈖 𓈖 𓂻 | turn back | un¬ ante  
+𓂝 𓈖 𓈖 𓏏 | rump | anca @Portuguese +++ ⇔ hinder hinter ⇔ 𓄖 back  
 
-𓂝 𓈖 𓂧 𓅪 | few, scarcity, fewness, be diminished |
+𓂝 𓈖 𓂧 𓅪 | few, scarcity, fewness, be diminished |  

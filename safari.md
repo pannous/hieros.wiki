@@ -1,4 +1,4 @@
-# safari
+# safari  
 
 𓊄 𓃀 𓂻 𓏭 | travel | safari  
 
@@ -7,7 +7,7 @@
 far => safari  𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 journey  ⇔ 𓍯 𓄿 𓈐 far  
 fahr => safari 𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 (travel) < caporeía 𓐍 𓊪 𓂻 = travel ⇔ [[curve]]  
 
-𓆷 𓄿 𓂻 | travel | spa'ir / spalier / spazier Safari <> swine
+𓆷 𓄿 𓂻 | travel | spa'ir / spalier / spazier Safari ⇔ swine  
 
 sa'fahren = travel ⇔ separate depart bear(bore,born)  
 
@@ -38,5 +38,5 @@ sa'fahren = travel ⇔ separate depart bear(bore,born)
 ⲙⲉⲧϣⲫⲏⲣ mit-safari / met'shaphar  “friendship” Mitschaffen…  
 ⲛϣⲫⲏⲣ hmn-shaphar  “friend” ϣⲫⲏⲣ ⇔ Špor ⇔ Sportler ≠ [[Separate]]  
 
-𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | apo over quer עֲבָר avár +++ I18N off-ir fahr ++<<
-𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | safari [[𒋗]] shu hyper < super 
+𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | apo over quer עֲבָר avár +++ I18N off-ir fahr ++<<  
+𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | safari [[𒋗]] shu hyper < super  

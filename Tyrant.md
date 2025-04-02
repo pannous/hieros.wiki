@@ -1,20 +1,20 @@
 𒂗 EN < [[DON]] < dornen [[thorn]] [[throne]] [[tyrant]] 𒀭𒂗  
 
-Symbols of the dynasties of tyrants may have been eagles/hawks and arrows:
+Symbols of the dynasties of tyrants may have been eagles/hawks and arrows:  
 
-𓅂 طير ṭīr 
-[[𓅂]] [[𓄜]] [[𓄛]] [[Tier]] 𓂧 𓂋 𓄛 
-[[𒋾]] TIʳ tîr [[𒉼]] تیر tir তীর tīr [[𓌕]] til₃ <> 𓉻 dart
+𓅂 طير ṭīr  
+[[𓅂]] [[𓄜]] [[𓄛]] [[Tier]] 𓂧 𓂋 𓄛  
+[[𒋾]] TIʳ tîr [[𒉼]] تیر tir তীর tīr [[𓌕]] til₃ ⇔ 𓉻 dart  
 
-Giving the early imagary of [[Horus]] shooting an arrow / holding a rotated [[𓋹]],
-and the double association of 𓅂𒋾 with /tir/ a reconstruction of 𓅃 as THorus seems possible.
+Giving the early imagary of [[Horus]] shooting an arrow / holding a rotated [[𓋹]],  
+and the double association of 𓅂𒋾 with /tir/ a reconstruction of 𓅃 as THorus seems possible.  
 
-𓄿 h₃érō [[hero]] 𓅃 Horus <> horror < terror
+𓄿 h₃érō [[hero]] 𓅃 Horus ⇔ horror < terror  
 
-𓁷 𓂋 𓇋 𓇋 𓏏 𓐡 𓂡 𓏥 | dread, terror, respect |  <> saurus [[shar]] [[𓇓]]
-𓎛 𓁷 𓂋 𓐡 | terror, dread | > horror
+𓁷 𓂋 𓇋 𓇋 𓏏 𓐡 𓂡 𓏥 | dread, terror, respect |  ⇔ saurus [[shar]] [[𓇓]]  
+𓎛 𓁷 𓂋 𓐡 | terror, dread | > horror  
 
-𒋫𒊒𒄴𒍣 ta-ru-ḫu-zi taruḫuzi terrorize? "to overpower"
+𒋫𒊒𒄴𒍣 ta-ru-ḫu-zi taruḫuzi terrorize? "to overpower"  
 
 𓋴 𓐍 𓂋 𓇋 𓇋 𓏛 𓀀 | captain (of ship) | skhrvein > سروان sarvân > סֶרֶן séren +++ << šarawanaš ?  
 

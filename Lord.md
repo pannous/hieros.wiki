@@ -1,9 +1,9 @@
-𓎟 𓋞 𓋟 नृपते nṛpate O king
+𓎟 𓋞 𓋟 नृपते nṛpate O king  
 
-# vizier
-𓁹
-𓌵𓁹
+# vizier  
+𓁹  
+𓌵𓁹  
 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | mirati  
 
-# Mayor Mark
-ܡܪܝܐ  māryā ≈ Mark ≈ [[malik]] [[king]]
+# Mayor Mark  
+ܡܪܝܐ  māryā ≈ Mark ≈ [[malik]] [[king]]  

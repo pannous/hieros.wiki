@@ -1,4 +1,4 @@
-𒀀𒆷𒁺   a-la-du وَلَد walad יַלְדָּה yaldá ওলদ olôd child, lad
+𒀀𒆷𒁺   a-la-du وَلَد walad יַלְדָּה yaldá ওলদ olôd child, lad  
 
 lad 𐎊𐎍𐎄 [[y]]ld > הlad יֶלֶד  [[child]]  
 

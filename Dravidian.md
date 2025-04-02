@@ -1,6 +1,6 @@
 Dravidian shares strong areal features with the Indo-Aryan languages, which have been attributed to a substratum influence from Dravidian.[38]  
 
-[Dravidian.tsv](https://github.com/pannous/swadesh/blob/master/Dravidian.tsv)
+[Dravidian.tsv](https://github.com/pannous/swadesh/blob/master/Dravidian.tsv)  
 
 Dravidian languages display typological similarities with the Uralic language group, suggesting to some a prolonged period of contact in the past.[39]  
 
@@ -59,5 +59,5 @@ Fish is reconstructed as "min", compare Nem=🌢 𓈖 Mean [Menes](Menes)⋍Narm
 𓎔 𓎛 𓇋 𓇋 𓏏 𓆛 𓏥 Nauhrith ⇔ [Narmer](Narmer)  or Filhith ⇔ fillet fi'ish filth 𓊠  
 
 
-𒉆 𒇽 𒍇 nam-lu2-ulu3 mankind
-𒉆𒇽𒍇 namruulu ≈ నరులు narulu @ Dravidian
+𒉆 𒇽 𒍇 nam-lu2-ulu3 mankind  
+𒉆𒇽𒍇 namruulu ≈ నరులు narulu @ Dravidian  

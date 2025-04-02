@@ -1,10 +1,10 @@
-𒅎 ˢtumu "storm, tumult, tornado"
+𒅎 ˢtumu "storm, tumult, tornado"  
 
 𒊓 𒀀𒊑 sa-a-ri sāriᵐ "storm wind" = 𒆤 LIL =  
 𒍢𒆠𒆪 zi-qi-qu® 𓈎 𓂋 𓊡 ქარი kʰɑri കാറ്റ് kāṟṟŭ காற்று kāṟṟu kari ჰაერი कोहरा kohrād coort@LAT  
 
-𒋛 ≈ 𒋝 in storm
-𒋛𒋛𒂵;𒅎𒋛𒋛𒅅;𒋝𒋝;𒉺𒉺 si-si-ga;tumu si-si-ig;sig-sig;sig₃-sig₃ sea-sick;) "storm"
+𒋛 ≈ 𒋝 in storm  
+𒋛𒋛𒂵;𒅎𒋛𒋛𒅅;𒋝𒋝;𒉺𒉺 si-si-ga;tumu si-si-ig;sig-sig;sig₃-sig₃ sea-sick;) "storm"  
 
 
 𒋖𒅎 šitaʳim storm = 𒊑𒄩𒁵 dal-ha-mun 𒅑 dalhamun  
@@ -23,7 +23,7 @@
 
 𓍲 𓏏 𓇋 𓇲 | storm |  STORM < χειμάζ :  
 𓍲 𓈖 𓇋 𓏏 𓈒 𓈒 𓈒 | storm | Schneitorm? Schneetürm?  
-𓍲 𓈖 𓇋 𓏏 𓈒 𓈒 𓈒 | storm | ἄνεμος ánemos ⇔ animate ⇔ dynamic force? 
+𓍲 𓈖 𓇋 𓏏 𓈒 𓈒 𓈒 | storm | ἄνεμος ánemos ⇔ animate ⇔ dynamic force?  
 𓍲 𓈖 𓇋 𓏏 𓈒 𓈒 𓈒 | storm | χειμάζ < σεισμός > ὁρμή  θύελλα swell  
 𓍲 𓈖 𓇋 𓇋 𓏏 𓇲 | storm | χειμάζ +++ σεισμός ⇔ Schmetter? Thunder  
 𓎔 𓎛 𓇋 𓇋 𓏏 𓊡 𓈗 | storm from the north |  
@@ -35,4 +35,4 @@
 
 𓋴 𓌳 𓄿 𓅓 𓃒  |  wild bull  |  𒄞𒌉 šulum  ⇔ Sturm/storm  
 
-𓅂 tir > [[turn]] 𒊑𒄩𒁵;𒅎𒋖;𒅐;𒉃;𒀰 tornado in storm < 𓅂 ˢtir.ma
+𓅂 tir > [[turn]] 𒊑𒄩𒁵;𒅎𒋖;𒅐;𒉃;𒀰 tornado in storm < 𓅂 ˢtir.ma  

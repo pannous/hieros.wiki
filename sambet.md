@@ -1,9 +1,9 @@
-Sambet ≈ [[𒌓]] [[𒂍]] [Shamas](sun) [[Beith]]  ( 𒌓 TAM > ŠAM )
+Sambet ≈ [[𒌓]] [[𒂍]] [Shamas](sun) [[Beith]]  ( 𒌓 TAM > ŠAM )  
 
-𓃼 water clock #šbt 'Shebet' <> sabat sambet
+𓃼 water clock #šbt 'Shebet' ⇔ sabat sambet  
 
-𒂍𒌓	 e₂ud  House of the Sun  week(days)
-𒂍𒌓 e₂ud	ʷeũd	Wende week 𒌚	
+𒂍𒌓	 e₂ud  House of the Sun  week(days)  
+𒂍𒌓 e₂ud	ʷeũd	Wende week 𒌚  
 
 SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃 𓊪 𓊗  
 [7](7) stars (5 planets 𓇻 + 𓇳 𓇹 )  
@@ -12,17 +12,17 @@ SAMBET   𓋴𓃀𓄿[𓇼](𓇼)𓇳   𓊃 𓊪 𓊗
 7-day-week: 7-moon / semi-moon / half-moon  
 7 𐍃𐌰𐌼𐌰𐌸 gesammt samst(tag) SAMBET(Tag) semaine(week) vs 𓁶 𓏤 𓇳 𓎆 ten day week  
 8 'samānā@Akkad 8 ach.many [𓎛](𓎛)[𓏠](𓏠)[𓈖](𓈖)[𓅱](𓅱) < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة  ṯamāniya ṯ⋍f!  
-10 𒌑 𒁲 𒇷 šam.bi.li sampulo "ten" <> лу lu  
+10 𒌑 𒁲 𒇷 šam.bi.li sampulo "ten" ⇔ лу lu  
 
-𒉆 SIM/NAM •number numero = sumero شماره šomâre in 𒉆𒐊 "group of 5" [[sambet]]
+𒉆 SIM/NAM •number numero = sumero شماره šomâre in 𒉆𒐊 "group of 5" [[sambet]]  
 
-𓊗 •śimpti 𓊃 𓊪 𓊗 šimᵖti 𒋆 𒋾 "fate"  <> [[sambet]]
+𓊗 •śimpti 𓊃 𓊪 𓊗 šimᵖti 𒋆 𒋾 "fate"  ⇔ [[sambet]]  
 
-𓋴 𓅓 𓏜 | event | συμβάν συμβαν symvan ≈ sym-venture ≈ sym'ter 
-𓋴 𓅓 𓏜 | affair | •séma ≈ θέμα théma
+𓋴 𓅓 𓏜 | event | συμβάν συμβαν symvan ≈ sym-venture ≈ sym'ter  
+𓋴 𓅓 𓏜 | affair | •séma ≈ θέμα théma  
 
 
-𒍠 ZA₃ "sign" 𒍦 zib #şibbu #šimtu "a mark; mark, token; colour, paint" [[sambet]] ?
+𒍠 ZA₃ "sign" 𒍦 zib #şibbu #šimtu "a mark; mark, token; colour, paint" [[sambet]] ?  
 
 𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star |  צַפְרָא ṣap̄rā > صَبَاح ṣabāḥ (𓂧 𓍯 𓅱 diva / star )  
 
@@ -114,6 +114,6 @@ vs ቀዳም (ti) (ḳädam) :
 
 𓈖 𓎟 𓃀 𓏏 𓍮 | basket | …𓃀𓏏𓍮 پتاړ patãṛ  سبد sabad ⇔ sambet ?  
 
-𒂍𒌓 e₂ud 𒌓 ʷũtu Wende 𓁶 𓏤 𓇳 𓎆 "week"
+𒂍𒌓 e₂ud 𒌓 ʷũtu Wende 𓁶 𓏤 𓇳 𓎆 "week"  
 
-𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δynbit! > себет sebet سېۋەت sëwet < sepet سبد sabad
+𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δynbit! > себет sebet سېۋەت sëwet < sepet سبد sabad  

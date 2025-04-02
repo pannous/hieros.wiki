@@ -3,18 +3,18 @@
 [[𓌳]]  MASTERN: '𓌳',  
 [[𓊢]]  MAST: '𓊢',  
 [[𓅰]]  MASTENTE: '𓅰',  
-[[𒈮]] MUQ ≈ 𒈣 MA₂ in 𒈣𒈮 𒈣𒆕 MAˢDU mast #ᵐakû 𓉻 #dilur?
+[[𒈮]] MUQ ≈ 𒈣 MA₂ in 𒈣𒈮 𒈣𒆕 MAˢDU mast #ᵐakû 𓉻 #dilur?  
 
-𓌃 mot מוֹט mast muttu 𒄷𒄭𒌅 κάμαξ "pole" 
-𓌃 𒈮 MUQ мокъ moqxʼ 𒅆 ᵐᵃIGI "pole" 
+𓌃 mot מוֹט mast muttu 𒄷𒄭𒌅 κάμαξ "pole"  
+𓌃 𒈮 MUQ мокъ moqxʼ 𒅆 ᵐᵃIGI "pole"  
 
-𓌃 𒄷𒄭𒌅   mut-tu Mast мокъ moqxʼ عَمُود ʕamūd κάμαξ [[Ge]]Mast
+𓌃 𒄷𒄭𒌅   mut-tu Mast мокъ moqxʼ عَمُود ʕamūd κάμαξ [[Ge]]Mast  
 𓌃 𒄷𒄭𒌅   mut-tu “a pole” Marterpfahl?  
 𓌃 𒈬𒁺𒇻   mu-du-lu “a pole” ⇔ ma.tall?  
 
 
-# Mast (breed-)
-𒈧𒍚𒁕 	maš₂uzud	•maš₂zud mastgoat breed- goat 
+# Mast (breed-)  
+𒈧𒍚𒁕 	maš₂uzud	•maš₂zud mastgoat breed- goat  
 
 [[𓅰]]  MASTENTE: '𓅰',  
 
@@ -27,6 +27,6 @@
 
 𓍅 maß,mass,mesh[ur]𓊵  Mast𓍅𓆱 -μός -mos 𐀔 𓍆  
 
-𒈠𒁲𒌈	ma-sa₂tum masatum	mast "lance?"
+𒈠𒁲𒌈	ma-sa₂tum masatum	mast "lance?"  
 
-𒄑𒈠𒁍 mast pole 𒁍 púˡ 
+𒄑𒈠𒁍 mast pole 𒁍 púˡ  

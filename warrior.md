@@ -1,1 +1,1 @@
-[𓀍](𓀍) @ war [[guerre]]
+[𓀍](𓀍) @ war [[guerre]]  

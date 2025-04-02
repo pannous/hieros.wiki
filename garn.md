@@ -1,4 +1,4 @@
-# 𓌗 [[cord]] ⇔ Garn > yarn [[𓎛]] hernia
+# 𓌗 [[cord]] ⇔ Garn > yarn [[𓎛]] hernia  
 
 [[𓍱]] | GN/GrN | garn 𓍱 ⋍ corn 𓌽  
 [[𓍲]] | XrN=Rin(d) | 𓍲 CHrN churn ⋍ Corn / Grain 𓍱 γ  
@@ -11,5 +11,5 @@
 
 𓎛 𓅓 𓎼 𓎸 | carnelian ➙ garnet! |  
 
-𓈖 𓍇 𓏌 𓏲 𓏏 𓍢 𓏥 | yarn (for weaving) | ნართი narti +++ <> nähen, Naht, Netz νήμα níma snáth
-𓈖 𓍇 𓏌 𓏲 𓐍 𓊮 | heat | nxehtësi 熱 ねつ netsu <> घृण ghṛṇa "warmth" Garn 
+𓈖 𓍇 𓏌 𓏲 𓏏 𓍢 𓏥 | yarn (for weaving) | ნართი narti +++ ⇔ nähen, Naht, Netz νήμα níma snáth  
+𓈖 𓍇 𓏌 𓏲 𓐍 𓊮 | heat | nxehtësi 熱 ねつ netsu ⇔ घृण ghṛṇa "warmth" Garn  

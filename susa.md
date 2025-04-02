@@ -1,10 +1,10 @@
 Susa 𐏂𐏁 Çūšā Kush KurSa Shushan in Bible  
 
-Sasanian empire / Sassanid Empire / Eran Shahr "Land of Kings / Empire of the Iranians"
+Sasanian empire / Sassanid Empire / Eran Shahr "Land of Kings / Empire of the Iranians"  
 
-The Shahanshah was the sole regent, head of state and head of government of the empire.
+The Shahanshah was the sole regent, head of state and head of government of the empire.  
 
-𒌷𒋗𒃻𒀭 URU.šu-šá-an Susaⁿ
+𒌷𒋗𒃻𒀭 URU.šu-šá-an Susaⁿ  
 
 𒈹𒂞𒆠 Susa  
 𒀭𒈹𒂞 Susanna (Goddess) ⇔ Isis ?  
@@ -15,8 +15,8 @@ The Shahanshah was the sole regent, head of state and head of government of the 
 𓊃 𓈙 𓈖 𓆸  ši-iš-ni 𒅆 𒅖 𒉌  schön beautiful  𓆹  
 𓊃 𓈙 𓈖 𓆸  symšon?  
 
-Susa <> cedar 𒄑𒂞
-Iran <> EREN  𒄑𒂞 [[Elam]]
+Susa ⇔ cedar 𒄑𒂞  
+Iran ⇔ EREN  𒄑𒂞 [[Elam]]  
 
 𜰫 ≈ 𜰽 Karun river ?  
 
@@ -43,9 +43,9 @@ Puzur-Šušina(k) Ensi of Susa,  šagin of Elam"
  šu-ši-na  
  šu-š-na  
 
-𒀀𒅆𒂞	er₂šeš₄	Heul Suse "weep(er)"
+𒀀𒅆𒂞	er₂šeš₄	Heul Suse "weep(er)"  
 
-# Susa known as Royal City
+# Susa known as Royal City  
 Famous emblem : 𐇵 Lotus flower / Royal Rosette  
 
 Susa inhabited from as far back as the 8th millenium BC, became important after the 6th.  

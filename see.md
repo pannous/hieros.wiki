@@ -42,13 +42,13 @@ mir [[ma]]ra רָאָה ra'ah •reússō λεύσσω leússō ⇔ [[rise]]
 
 𔖫 𓋴 staff s/ǧ ?  
 
-# photor
+# photor  
 𓊪 𓏏 𓂋 | see, behold | photor > videor  
 𓊪 𓏏 𓂋 𓇋 | see, behold | causative spot spect  
 
 𒅆𒂍𒁲 u₆-di video "admiration, (astonished) gaze"  
 
-# phoine phaine
+# phoine phaine  
 𓅱 𓍑 𓄿 𓏏 𓂀 | the uninjured eye of Horus | ה.ρύφαινα™  
 
 see ⇔ shine  

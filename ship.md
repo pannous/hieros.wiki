@@ -1,30 +1,30 @@
 [𓊝](𓊝) [[𓊞]] [𓊛](𓊛) [𓊜](𓊜) [𓊠](𓊠) [[𓏝]]? [[𓊡]][𓅱](𓅱)  
 SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at  
 
-󴎏 󴎐 󴎑 󴎒 󴎓 󴎔 󴎕 󴎖 󴎗 󴎘 󴎙 󴎚 󴎛 󴎜 󴎝 󴎞 󴎟 󴎠 󴎡 󴎢 󴎣 󴎤 󴎥 󴎦 󴎧 
-󴎨 󴎩 󴎪 󴎫 󴎬 󴎭 󴎮 󴎯 󴎰 󴎱 󴎲 󴎳 󴎴 󴎵 󴎶 󴎷 󴎸 󴎹 󴎺 󴎻 󴎼 󴎽 󴐰 
-󴎾 󴎿 󴏀 󴏁 󴏂 󴏃 󴐱 󴐲 󴐳 󴐴 󴐵 󴐶 󴐷 󴐸 󴐹 󴐺 󴑠 󴑡 󴑢  󴐼 󴐽 󴐾 󴐿 󴑀 󴑁 󴑂 󴑃 󴑄 󴑅 
-󴏄 󴏅 󴏆 󴏇 󴏈 󴏉 󴏊 󴏋 󴏌 󴏍 󴏎 󴐻
-󴏏 󴏐 󴏑 󴏒 󴏓 󴏔 󴏕 󴏖 󴏗 󴏘 󴏙 󴏚 󴏛 󴏜 󴏟 
-󴏝 󴏞 󴏠 󴏡 󴏢 󴏣 󴏤 󴏥 󴏦 󴏧 󴏨 󴏩 󴏪 󴏫 󴏬 󴏭 󴏮 󴏯 󴏰 󴏱 󴏲 󴏳 
-󴏴 󴏵 󴏶 󴏷 󴏸 󴏹 󴏺 󴏻 󴏼 󴏽 󴏾 󴏿 󴐀 󴐁 󴐂 󴐃 󴐄 󴐅 󴐆 󴐇 󴐈 󴐉 󴐊 󴐋 󴐌 󴐍 󴐎 󴐏 󴐐 󴐑 󴐒 󴐓 󴐔 󴐕 󴐖 󴐗 󴐘 󴐙 󴐚 󴐛 󴐜 󴐝 󴐞 󴐟 󴐠 󴐡 󴐢 󴐣 󴐤 󴐥 󴐦 󴐧 󴐨 󴐩 󴐪 󴐫 󴐬 󴐭 󴐮 󴐯 
-󴑆 󴑇 󴑈 󴑉 󴑊 󴑋 󴑌 󴑍 󴑎 󴑏 󴑐 󴑑 󴑒 󴑓 󴑔 󴑕 󴑖 󴑗 󴑘 󴑙 󴑚 󴑛 󴑜 󴑝 󴑞 󴑟 󴑣 󴑤
+󴎏 󴎐 󴎑 󴎒 󴎓 󴎔 󴎕 󴎖 󴎗 󴎘 󴎙 󴎚 󴎛 󴎜 󴎝 󴎞 󴎟 󴎠 󴎡 󴎢 󴎣 󴎤 󴎥 󴎦 󴎧  
+󴎨 󴎩 󴎪 󴎫 󴎬 󴎭 󴎮 󴎯 󴎰 󴎱 󴎲 󴎳 󴎴 󴎵 󴎶 󴎷 󴎸 󴎹 󴎺 󴎻 󴎼 󴎽 󴐰  
+󴎾 󴎿 󴏀 󴏁 󴏂 󴏃 󴐱 󴐲 󴐳 󴐴 󴐵 󴐶 󴐷 󴐸 󴐹 󴐺 󴑠 󴑡 󴑢  󴐼 󴐽 󴐾 󴐿 󴑀 󴑁 󴑂 󴑃 󴑄 󴑅  
+󴏄 󴏅 󴏆 󴏇 󴏈 󴏉 󴏊 󴏋 󴏌 󴏍 󴏎 󴐻  
+󴏏 󴏐 󴏑 󴏒 󴏓 󴏔 󴏕 󴏖 󴏗 󴏘 󴏙 󴏚 󴏛 󴏜 󴏟  
+󴏝 󴏞 󴏠 󴏡 󴏢 󴏣 󴏤 󴏥 󴏦 󴏧 󴏨 󴏩 󴏪 󴏫 󴏬 󴏭 󴏮 󴏯 󴏰 󴏱 󴏲 󴏳  
+󴏴 󴏵 󴏶 󴏷 󴏸 󴏹 󴏺 󴏻 󴏼 󴏽 󴏾 󴏿 󴐀 󴐁 󴐂 󴐃 󴐄 󴐅 󴐆 󴐇 󴐈 󴐉 󴐊 󴐋 󴐌 󴐍 󴐎 󴐏 󴐐 󴐑 󴐒 󴐓 󴐔 󴐕 󴐖 󴐗 󴐘 󴐙 󴐚 󴐛 󴐜 󴐝 󴐞 󴐟 󴐠 󴐡 󴐢 󴐣 󴐤 󴐥 󴐦 󴐧 󴐨 󴐩 󴐪 󴐫 󴐬 󴐭 󴐮 󴐯  
+󴑆 󴑇 󴑈 󴑉 󴑊 󴑋 󴑌 󴑍 󴑎 󴑏 󴑐 󴑑 󴑒 󴑓 󴑔 󴑕 󴑖 󴑗 󴑘 󴑙 󴑚 󴑛 󴑜 󴑝 󴑞 󴑟 󴑣 󴑤  
 
-𓂧 𓊪 𓏏 𓊛 chipot > ship, pott, boat <> depot @ 𓎡 𓆑 𓏏 > Crete
+𓂧 𓊪 𓏏 𓊛 chipot > ship, pott, boat ⇔ depot @ 𓎡 𓆑 𓏏 > Crete  
 
-𓎛 𓂝 𓅱 𓊛 Kahn canoe
+𓎛 𓂝 𓅱 𓊛 Kahn canoe  
 
-𒄑𒆤𒎌 KID.mes <> 𓊡 sail cloth
-𒄑𒆤𒎌 cutter Kutter < chvoter < chipot® ?
-𒄑𒆤𒎌 catamaran (Tamil கட்டு kaṭṭu tie” மரம் maram “tree, wood” 木 mù®)
-𒄑𒆤 ˢelap :
-𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper 'the lupi' sea-wolf <> 𓊡 sail cloth
+𒄑𒆤𒎌 KID.mes ⇔ 𓊡 sail cloth  
+𒄑𒆤𒎌 cutter Kutter < chvoter < chipot® ?  
+𒄑𒆤𒎌 catamaran (Tamil கட்டு kaṭṭu tie” மரம் maram “tree, wood” 木 mù®)  
+𒄑𒆤 ˢelap :  
+𒂊𒈜𒁍 	ᵞe-lep-pu Schlepper 'the lupi' sea-wolf ⇔ 𓊡 sail cloth  
 𒂊𒈜𒁍 	boat, ship @Aleppo?  
 
-𒆠𒇷 ki-li "Kiel" “boat” <> [[Keil]]
+𒆠𒇷 ki-li "Kiel" “boat” ⇔ [[Keil]]  
 
-𒆠𒅆𒁍 	ki-lim-bu clump 🕊 
-𒆠𒅆𒁍 	reed bundle 
+𒆠𒅆𒁍 	ki-lim-bu clump 🕊  
+𒆠𒅆𒁍 	reed bundle  
 
 𓊠 ≈ 𓈙 𜒀 sh + p ≈ ship  
 
@@ -41,13 +41,13 @@ SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at
 
 𓊪 𓈖 𓏏 | (seagoing) ship | phønit / ⇔ سفينة sphynea ⇔ shipphoineat ! [[phoenix]] > bound [[boat]]  
 
-𒐊𒆠𒅋𒉺𒀀 i-ˢki-il-pa-a I sailed ship
+𒐊𒆠𒅋𒉺𒀀 i-ˢki-il-pa-a I sailed ship  
 
-# marine
-[[𒈣]] má® ship 𒄑𒆤𒎌 => 𒆤 ≈ 𒋰𒐈 ≈ 𐎶 Ma @ Persian
-[[𒈠]] MA® [[𓈗]] 
+# marine  
+[[𒈣]] má® ship 𒄑𒆤𒎌 => 𒆤 ≈ 𒋰𒐈 ≈ 𐎶 Ma @ Persian  
+[[𒈠]] MA® [[𓈗]]  
 [[𒋛]] SI ≈ 𒄑𒈠 ship 𓏮 𓏮 𓏮 𓏮 𓌵 𓊠 𓊝  
-𒈥 mare 𒈥𒊏𒋾 mar-ra-ti marati "the sea" 𓈗
+𒈥 mare 𒈥𒊏𒋾 mar-ra-ti marati "the sea" 𓈗  
 
 
 
@@ -65,18 +65,18 @@ SHIP/[[BOAT]]  shâphoina ال سفينة phønit > bo'at
 
 𒊸 SHAB6 ≈ [[𓎟]] basket 𒉺𒅁𒁍 sabu gisappu masabbu ⇔ ship ?  
 
-connecting two forms:
-𒄑𒆤𒎌 elappi® 𒆤 ≈ 𒋰𒐈 ≈ 𒐺𒁹𒋰 ≈ 𒈜 in 𒂊𒈜𒁍 Schlepper "ship"
+connecting two forms:  
+𒄑𒆤𒎌 elappi® 𒆤 ≈ 𒋰𒐈 ≈ 𒐺𒁹𒋰 ≈ 𒈜 in 𒂊𒈜𒁍 Schlepper "ship"  
 
-𓈐 road [𓍯](𓍯)𓏏[𓈐](𓈐)  رَافِد rāfid 𓈐 #ardi "tributaries" 3-[[path]]s rapids > raft
+𓈐 road [𓍯](𓍯)𓏏[𓈐](𓈐)  رَافِد rāfid 𓈐 #ardi "tributaries" 3-[[path]]s rapids > raft  
 
 
-𒋳 sub₆ σκεπάζω skepázo "coat" @ [[ship]] ?
-𒋳 sub₆ cobrir cover "coat"
-𒋳 sub₆ [[super]] complete, perfect
+𒋳 sub₆ σκεπάζω skepázo "coat" @ [[ship]] ?  
+𒋳 sub₆ cobrir cover "coat"  
+𒋳 sub₆ [[super]] complete, perfect  
 
-𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]
-𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scrape]] <> [[bring]]
+𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]  
+𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scrape]] ⇔ [[bring]]  
 
-𓏮 𓏮 𓏮 𓏮 𓈖 𓏏 𓅂 𓊛 | a ship | 8-naut
-𓏮 𓏮 𓏮 𓏮 𓌵 | a ship | 8 Master
+𓏮 𓏮 𓏮 𓏮 𓈖 𓏏 𓅂 𓊛 | a ship | 8-naut  
+𓏮 𓏮 𓏮 𓏮 𓌵 | a ship | 8 Master  

@@ -1,4 +1,4 @@
-𐛧 𐙇𐘾  [[guerre]] <> [[force]] [[vir]]
+𐛧 𐙇𐘾  [[guerre]] ⇔ [[force]] [[vir]]  
 
 𓐍𓊪𓈙𓄗 KRAFT zabr   رپزه  
 𓐍𓊪𓈙𓄗 chops! 𓄗𓄘 BiCeps  
@@ -9,8 +9,8 @@
 
 F24 𓄗 chops! 𓄘 BiCeps: 𓐍𓊪𓈙𓄗  𓄗 CPS|KFTh 𓄘 = Kraft chazaq@HEB Haxe <𓄙> KFTh=Crete <𓄘> Taur!?!  
 
-𓋴 𓋹 𓈖 𓐍 strong strength
-𓋴 𓋹 𓈖 𓐍 spring / Spreng [[Kraft]]
+𓋴 𓋹 𓈖 𓐍 strong strength  
+𓋴 𓋹 𓈖 𓐍 spring / Spreng [[Kraft]]  
 
 [𓂝](𓂝)  [𓍊](𓍊) crete kraft?  
  ⇔ Bios βίαζο force boast βιαστής beast  

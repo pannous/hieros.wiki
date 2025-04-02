@@ -8,4 +8,4 @@
 𓐪 𓂧 𓏌 | use the potter's wheel |  
 𓐪 𓂧 𓏌 | pot |  
 
-𓂾 𓏏 𓇋 𓇋 𓏏 | administratrix | potith / potisse <> ba'alat
+𓂾 𓏏 𓇋 𓇋 𓏏 | administratrix | potith / potisse ⇔ ba'alat  

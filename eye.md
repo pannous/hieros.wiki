@@ -17,7 +17,7 @@
 [[𐀊]] (i)ja(n) yǎn 𒐊 𒅔 i.in eyen ain ghazal عَايَنَʿāyana "see" gaze  
 [[目]] mù mir 目眼 mùyǎn mùygēn 艮  
 
-𓇌 eye <>
+𓇌 eye ⇔  
 
 𒅆𒈫 #eni •eyni •yeni yǎn 眼  
 
@@ -57,7 +57,7 @@ kuck PIE √kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक
 
 𒉌𒌓𒅆𒅀𒎌 NA₄.IGI.II.MEŠ eyestones  
 
-𒄿𒄢 i-gul iqūl 𓁹 ыкылас ıkılas ئاگاداری agadarî Acht(ung) игътибар iğtibar
-𒄿𒄢 pay attention
+𒄿𒄢 i-gul iqūl 𓁹 ыкылас ıkılas ئاگاداری agadarî Acht(ung) игътибар iğtibar  
+𒄿𒄢 pay attention  
 
-Vega eye of Eagle(≈Swan) polar star 12000 BC!
+Vega eye of Eagle(≈Swan) polar star 12000 BC!  

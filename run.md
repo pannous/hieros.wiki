@@ -1,28 +1,28 @@
-[𓀟](𓀟) run revîn 
+[𓀟](𓀟) run revîn  
 
-𓂾 ⲣⲁⲧ	 reez "knee" <> רָץ rats ratz ruith@Gaelic rasen wetzen race "run" rest?
+𓂾 ⲣⲁⲧ	 reez "knee" ⇔ רָץ rats ratz ruith@Gaelic rasen wetzen race "run" rest?  
 
-𓋴 𓐍 𓏏 𓏮 𓂻 | run | skriet@LAT Lauf-Schritt  scourt/escort courant scout correr 
-
-
-𒁺 DU/GIN 𒁽 dagan "run" @ Malay 
-𒁺 DU/RE₆ 𒁽𒁽 দৌৰা doura "run" @ [[track]] [[2]] [[3]]
-𒁺 GUB /kub/kup/ чуп čup "run" çapmaq cuvurmaq 
-
-ϭⲟϫⲓ spurt sprint @ 𓋴 𓃀 𓏘 ϣⲟⲡ šop  "in die Hufen treten"
-𒄸 ḪUB “hoof” < शफ śaphá  𐬯𐬀𐬟𐬀 safa @ Schaf sheep ≈ 𒄊 “hoof, claw” 	𓉻 𓂝 𓄿 | hoof, claw, foot | 𓆆
-𒄸 hub₂ < 𒊺𒁍 šepu 𒊺𒉺 šepa 𒊺𒁉𒄿 šepí sepi 𒉺𒅁 šap ᠰᠠᠪᡠ sabu šēpum 𓋴𓃀𓏘 ϣⲟⲡ šop "foot" 
-𒄸 hub₂ •Schub чуп čup "run" : 
-𒄸𒁺	hub₂gub	"run"	•Schub geben
-𒄸𒊬	hub₂sar	"run" sar 𓈝 ≈ 𓈙 𓂻 sh.ir ≈ [[gir]]
-𒄸𒊬	hub₂sar	"run" sar 𓈝 ≈ 𓈙 𓂻 sh.ir სირბილი sirbili "spurt" springa sprint <> serben?
-𒄸𒋙	 	hub₂šu₂	"run"	hub šuš	(sic?)
-𒄸… 	hub₂ heap hüpf hyperun?	
-𒄸… 	hub₂ •Schub чуп čup 走跑 chéupǎo "run"
+𓋴 𓐍 𓏏 𓏮 𓂻 | run | skriet@LAT Lauf-Schritt  scourt/escort courant scout correr  
 
 
-𒋼𒀀 kar CURRERE "flee"
-𒋼𒀀 kar karport > harbor
+𒁺 DU/GIN 𒁽 dagan "run" @ Malay  
+𒁺 DU/RE₆ 𒁽𒁽 দৌৰা doura "run" @ [[track]] [[2]] [[3]]  
+𒁺 GUB /kub/kup/ чуп čup "run" çapmaq cuvurmaq  
+
+ϭⲟϫⲓ spurt sprint @ 𓋴 𓃀 𓏘 ϣⲟⲡ šop  "in die Hufen treten"  
+𒄸 ḪUB “hoof” < शफ śaphá  𐬯𐬀𐬟𐬀 safa @ Schaf sheep ≈ 𒄊 “hoof, claw” 	𓉻 𓂝 𓄿 | hoof, claw, foot | 𓆆  
+𒄸 hub₂ < 𒊺𒁍 šepu 𒊺𒉺 šepa 𒊺𒁉𒄿 šepí sepi 𒉺𒅁 šap ᠰᠠᠪᡠ sabu šēpum 𓋴𓃀𓏘 ϣⲟⲡ šop "foot"  
+𒄸 hub₂ •Schub чуп čup "run" :  
+𒄸𒁺	hub₂gub	"run"	•Schub geben  
+𒄸𒊬	hub₂sar	"run" sar 𓈝 ≈ 𓈙 𓂻 sh.ir ≈ [[gir]]  
+𒄸𒊬	hub₂sar	"run" sar 𓈝 ≈ 𓈙 𓂻 sh.ir სირბილი sirbili "spurt" springa sprint ⇔ serben?  
+𒄸𒋙	 	hub₂šu₂	"run"	hub šuš	(sic?)  
+𒄸… 	hub₂ heap hüpf hyperun?  
+𒄸… 	hub₂ •Schub чуп čup 走跑 chéupǎo "run"  
+
+
+𒋼𒀀 kar CURRERE "flee"  
+𒋼𒀀 kar karport > harbor  
 
 
 𒆷𒊓𒈬 	ra-sa-mu rasen ⇔ reisen  
@@ -41,7 +41,7 @@
 𒊏𒅗𒁍 	mount, to ride ⋍ reçe  
 
 𓋴 𓐍 𓏏 𓏮 𓂻 | run | skriet@LAT Lauf-Schritt  scourt/escort courant scout correr  
-𓋴 𓐍 𓋴 𓐍 𓂻 | run | zack-zack ;)
+𓋴 𓐍 𓋴 𓐍 𓂻 | run | zack-zack ;)  
 𓋴 𓐍 𓋴 𓐍 𓂻 | run | scour… << ?? skirmish?  
 𓋴 𓐍 𓋴 𓐍 𓂻 | run | ⇔ CURRERE doubling  
 𓋴 𓐍 𓋴 𓏲 𓂻 𓏥 | runners | cursor𓏥 +++ scrswʳ ⇔  coureuse skirmisher?  
@@ -64,7 +64,7 @@
 𓊪 𓎛 𓂋 𓂋 𓂻 | run | preschen pacer piatto® ⇔ flott  
 𓊪 𓎛 𓂋 𓂋 𓂻 | run | s'print  
 
-ϭⲟϫⲓ 	 	run 
-ϫⲓⲛϭⲟϫⲓ 	running ( [[gerund]] ) 
-ⲙⲁⲛϭⲟϫⲓ 	 m. place of running ( [[gerund]] )
-ⲣⲉϥϭⲟϫⲓ 	 m. runner, pursuer, dispeller
+ϭⲟϫⲓ 	 	run  
+ϫⲓⲛϭⲟϫⲓ 	running ( [[gerund]] )  
+ⲙⲁⲛϭⲟϫⲓ 	 m. place of running ( [[gerund]] )  
+ⲣⲉϥϭⲟϫⲓ 	 m. runner, pursuer, dispeller  

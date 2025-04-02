@@ -1,7 +1,7 @@
 [δ](δ) **[demi](demi)**/semi (middle-phone)  𓂧 𓏇  
 
 [𓏇](𓏇) 𓏏 𓏮 𓏜 **mitte** ⲙⲏϯ! [𓄟](𓄟) similar [𓏇](𓏇)  
-𓏇  𒈪𒅖𒆷𒉌 mi-iš-la-ni mišlāni meso "half"
+𓏇  𒈪𒅖𒆷𒉌 mi-iš-la-ni mišlāni meso "half"  
 𓄡 mațe matsã 𓅓 𓄡 𓏏  𓅱 𓄼 (guts@Aromanian) vs  
 𓄡 מעיים meáim 𓅓 𓄡 𓏏 𓅱 𓄼 אומץ ómetz(guts:courage)  
 𓄡 tommy vs 𓄡 𓏏 𓏤 body [com](com)e 𓄡 𓅓 𓂝 𓂻  
@@ -16,7 +16,7 @@ scrotum / corpus 𓈎 𓄿 𓃀 𓄲 𓈇 (interior)
 
 [𓅭](𓅭)[𓏏](𓏏)| 𓅭 𓏏=t sAta/dAta:daughter  
 
-𓂧 𓏇 𓇋 𓈅 | vicinity | δamīpa > समीप samīpa (demi>semi)
+𓂧 𓏇 𓇋 𓈅 | vicinity | δamīpa > समीप samīpa (demi>semi)  
 
 Aa13	𓐛	rump?		sharp half  
 Aa14	𓐜	ramp?		bent half  

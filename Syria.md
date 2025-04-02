@@ -1,6 +1,6 @@
 𓄿 𓆷 𓍯 𓃭 𓈉 | Assyria | #ꜣšꜣwꜣrw late orthography  
 
-𐎠𐎰𐎢𐎼𐎠 a-θ-u-r-a /aθurā/ Assyria
+𐎠𐎰𐎢𐎼𐎠 a-θ-u-r-a /aθurā/ Assyria  
 
 𒀀𒄯𒊒 	toponym for Syria and the West, younger child  
 
@@ -48,6 +48,6 @@ Qdš Kadesh (in Syria)
 𓅖 𓂋 𓏤 𓇋𓇋 𓈖 𓄿 | Mariannu | Mariannar (charioteers) 'syrische' Krieger-Kaste +++  
 
 
-The shamanic faces of Gobleki Tepe are well preserved in Skythian 
-[Deer_stones](https://en.wikipedia.org/wiki/Deer_stones_culture)
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Anthopomorphic_deer_stone_%28portrait%29.jpg/286px-Anthopomorphic_deer_stone_%28portrait%29.jpg)
+The shamanic faces of Gobleki Tepe are well preserved in Skythian  
+[Deer_stones](https://en.wikipedia.org/wiki/Deer_stones_culture)  
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Anthopomorphic_deer_stone_%28portrait%29.jpg/286px-Anthopomorphic_deer_stone_%28portrait%29.jpg)  

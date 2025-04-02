@@ -1,16 +1,16 @@
-𓈍 crown CROWN ⲭⲗⲟⲙ ⇔ circle 𓌤 Kranz 𓎝 ⇔ throne 𓈏
+𓈍 crown CROWN ⲭⲗⲟⲙ ⇔ circle 𓌤 Kranz 𓎝 ⇔ throne 𓈏  
 
 𓋑 𓋒 𓋓 𓋔 𓋖 𓋘 𓋙 𓋚 𓋛  
 󴘂 󴘃 󴘄 󴘅 󴘆 󴘇 󴘈 󴘉 󴘊 󴘋 󴘌 󴘍 󴘎 󴘏 󴘐 󴘑 󴘒 󴘓 󴘔 󴘕 󴘖 󴘗 󴘘 󴘙 󴘚 󴘛 󴘜 󴘝 󴘞 󴘟 󴘠  
 󴘡 󴘢 󴘣 󴘤 󴘥 󴘦 󴘧 󴘨 󴘩 󴘪 󴘫 󴘬 󴘭 󴘮 󴘯 󴘰 󴘱 󴘲 󴘳 󴘴 󴘵 󴘶 󴘷 󴘸 󴘹 󴘺 󴘻 󴘼 󴘽 󴘾 󴘿 󴙀 󴙁 󴙂 󴙃 󴙄 󴙅 󴙆 󴙇 󴙈 󴙉 󴙊 󴙋 󴙌 󴙍  
 
-𐀒𐀫𐀜𐀸𐀭 ko-ro-no-we-sa  κορωνόFεσσα (κορωνός  •curve •crook •crown   (pot decoration)‘ko-ro-nο-’ like: (κορωνός= curved,crooked/κορώνη= sea-crow
+𐀒𐀫𐀜𐀸𐀭 ko-ro-no-we-sa  κορωνόFεσσα (κορωνός  •curve •crook •crown   (pot decoration)‘ko-ro-nο-’ like: (κορωνός= curved,crooked/κορώνη= sea-crow  
 
 
 https://en.wikipedia.org/wiki/Crowns_of_Egypt  
 
 
-𓈖𓅓𓋴 Nemes - striped head-dress of pharaohs @ [[nome]]s
+𓈖𓅓𓋴 Nemes - striped head-dress of pharaohs @ [[nome]]s  
 Uraeus – Rearing Cobra  
 𓋑 Hedjet (white crown) 	vulture 	pharaohs of Upper Egypt; the deities Horus and Nekhbet  
 𓋔 Deshret (red crown) 	uraeus pharaohs of Lower Egypt and the desert Red Land; the deities Horus, Wadjet and Neith  
@@ -19,37 +19,37 @@ Uraeus – Rearing Cobra
 𓋙 Khepresh (blue crown or war crown) uraeus see [[Mars]] New Kingdom pharaohs in battle and ceremonies  
 
 𒋦 suhurᵒⁿ ≈ crown, canopy; tuft, plume; crown (of a tree)  
-𒄗 suhʳᵒⁿ ≈ crown
-𒈹 suh₁₀ crown
+𒄗 suhʳᵒⁿ ≈ crown  
+𒈹 suh₁₀ crown  
 
-# double crown
-𒄗 𒄖𒄖 confuse 
-𒄗 sah₄ στέφανος stéphanos ( binary )
-𒄗 διάδημα diádēma титэм titem കിരീടം kirīṭaṁ tiara
+# double crown  
+𒄗 𒄖𒄖 confuse  
+𒄗 sah₄ στέφανος stéphanos ( binary )  
+𒄗 διάδημα diádēma титэм titem കിരീടം kirīṭaṁ tiara  
 
-𒃞 GA₂×ME+EN 𒇘𒂗 men₄ 𓋳 garment #agû “men” tiara, type of crown
+𒃞 GA₂×ME+EN 𒇘𒂗 men₄ 𓋳 garment #agû “men” tiara, type of crown  
 
-𒃲 crown in 𒈗 lugal  𒃲 𒇽  <> 𒊺𒈗 [[grain]] 
+𒃲 crown in 𒈗 lugal  𒃲 𒇽  ⇔ 𒊺𒈗 [[grain]]  
 
-𒃲𒌺;𒆥𒃲 crown grandee; crown authority over land
+𒃲𒌺;𒆥𒃲 crown grandee; crown authority over land  
 
-𒋦 suhurᵒⁿ crown (of a tree); tuft, plume
+𒋦 suhurᵒⁿ crown (of a tree); tuft, plume  
 
-𓄿 𓏏 𓆑 𓅂 | Atef-crown | ዘውድ a'zäwd cepter
+𓄿 𓏏 𓆑 𓅂 | Atef-crown | ዘውድ a'zäwd cepter  
 𓄿 𓏏 𓆑 𓋚 | Atef crown | Athen?  
 𓄿 𓏏 𓆑 𓅱 𓁕 | Atef crown | 𓋚  
 
-𒆪 KUR ≠ [[𒂉]] DUR ⚠️ [[crown]] ⇔ [[throne]] כֶּתֶר kéter किरीट kirīṭa 
+𒆪 KUR ≠ [[𒂉]] DUR ⚠️ [[crown]] ⇔ [[throne]] כֶּתֶר kéter किरीट kirīṭa  
 
 𒂇 𒂆  aga aga₃ᵒⁿ  "tiara, crown" #agûʳ.ᵒⁿ a crown  
 
 𒀀𒄖   a-guʳᵒⁿ  crown, flood, tiara, wall, wave !?  
 
-𒈦𒄘𒃼 ring crown dalla dallagù ≈ թագ tʿag tac таж taj تَاج tāj тид tid  ዘውድ zäwd cepter  #kamkammatu 
+𒈦𒄘𒃼 ring crown dalla dallagù ≈ թագ tʿag tac таж taj تَاج tāj тид tid  ዘውድ zäwd cepter  #kamkammatu  
 
-# crown ≈ throne
+# crown ≈ throne  
 
-𒄘𒂗  gu₂en guʳen throne room, assembly room <> 𒈦𒄘𒃼
+𒄘𒂗  gu₂en guʳen throne room, assembly room ⇔ 𒈦𒄘𒃼  
 
 
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”  
@@ -167,11 +167,11 @@ Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž
 𓐍 𓈖 𓂧 𓅂 | throne | crownd  गडी gaḍī գահ سریر sarir cathaoir ríoga 玉座 ぎょくざ gyokuza  
 𓐍 𓈖 𓂧 𓊍 | throne | Kanda… chandelier ← ㅈcrowned  
 
-𒃉 G̃A₂×EN ≈ djaen ≈ DAN2 crown, tiara (a kind of crown or turban)
-𒃉 DAN₂ ≈ 𒃩 DAN3	 ≈ 𒃋 DAN4	
-𒃉 G̃A₂×EN •njen MENₓ 𒃞 men 𒇙 men₄ crown, tiara (a kind of crown or turban)
+𒃉 G̃A₂×EN ≈ djaen ≈ DAN2 crown, tiara (a kind of crown or turban)  
+𒃉 DAN₂ ≈ 𒃩 DAN3	 ≈ 𒃋 DAN4  
+𒃉 G̃A₂×EN •njen MENₓ 𒃞 men 𒇙 men₄ crown, tiara (a kind of crown or turban)  
 
-𒀭 AN 𒀉𒀭 a₂an date spadix (σπᾱ́δῑξ spā́dīx, “palm branch”) <> koçan Kolben tandan Tanne crown ?
+𒀭 AN 𒀉𒀭 a₂an date spadix (σπᾱ́δῑξ spā́dīx, “palm branch”) ⇔ koçan Kolben tandan Tanne crown ?  
 
 
 

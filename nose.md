@@ -50,7 +50,7 @@ kiss my feet
 𒅯 KIR₁₄sim خَشَم ḵašam "nose"  
 
 
-# nupsi nuppel nubbel
+# nupsi nuppel nubbel  
 𒀮𒉺𒋗 	nap-pa-šu > nupsi > nose  
 𒀮𒉺𒋗 	air hole, venthole of an oven  
 

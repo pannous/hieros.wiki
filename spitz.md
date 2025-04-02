@@ -8,6 +8,6 @@
 
 𒀉 𒁺 	ᵐed-du | •edgy 𒌇𒆕  
 
-𒆳 𒂦	kur-bad₃	kurbad	Kurˢbad Kur-Spitze "mountain top"
+𒆳 𒂦	kur-bad₃	kurbad	Kurˢbad Kur-Spitze "mountain top"  
 
-𓈙 𓊪 𓏏 𓆡 | a Nile fish (Tetrodon fahaka) | spike?
+𓈙 𓊪 𓏏 𓆡 | a Nile fish (Tetrodon fahaka) | spike?  

@@ -1,7 +1,7 @@
 names for cheese:  
 
-𒆨 kiši in 𒁞 [[ant]] 𒆜𒄴
-𒆨 kiši in 𒁛 cheese 𒁬 kisim 	𒁦 kisim3 …
+𒆨 kiši in 𒁞 [[ant]] 𒆜𒄴  
+𒆨 kiši in 𒁛 cheese 𒁬 kisim 	𒁦 kisim3 …  
 
 1. cheese 芝士 zhīshì 起司 qǐsī 起士 qǐshì 吉士 (zjíshì quezo ޗީޒު cīzu jisi juusto チーズ chīzu 치즈 chijeu caseus  
 2. [[taur]]  τυρί (el) n (tyrí) Ancient: τυρός m (turós) 𐀶-𐀫	tu-ro		Mycenaean: 𐀶𐁊 (tu-ryo), 𐂤 (𐂤) sīrs  

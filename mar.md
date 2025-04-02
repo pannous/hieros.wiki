@@ -1,8 +1,8 @@
-[[𓆳]] #mḥ maim (flood water)
+[[𓆳]] #mḥ maim (flood water)  
 [𓈗](𓈗) marine 𜎐 𜎑 𜎎 "sea" "water" ⇔ 海 ≈ 每 meǐ  
 [[𒈝]] NUM 𓈖 nem λιμήν limḗn ≈ marsa (harbor)  
-[[𒈝]] in 𒅗𒈝 tê-mar תָּמָר tamár Dattel
-[[𒈱]][[𒋞]] MUR7 	MURGU 𓌻 𓂋 𓈘 river, way  𒋟 𒅆	se₁₁ se₂₈ <> sea / see
+[[𒈝]] in 𒅗𒈝 tê-mar תָּמָר tamár Dattel  
+[[𒈱]][[𒋞]] MUR7 	MURGU 𓌻 𓂋 𓈘 river, way  𒋟 𒅆	se₁₁ se₂₈ ⇔ sea / see  
 [[𒈠]] MA®  
 [[𒈣]][[𒊏]] MAra = ship SI [[𒋛]]  
 [[𓌻]]  
@@ -17,11 +17,11 @@
 [[𒉠]] 𒌓𒁴 MURUB₄ tam-tim "middle of the sea"  
 [[𒈨]]  
 
-𓅓 𓂝 𓃭 𓏤 𓎡 … 𓏲 𓍘 𓇋 𓆱 𓌝  𒈥𒁍𒁕 mar-gid₂-da margida cart, wagon 
+𓅓 𓂝 𓃭 𓏤 𓎡 … 𓏲 𓍘 𓇋 𓆱 𓌝  𒈥𒁍𒁕 mar-gid₂-da margida cart, wagon  
 
-𓈗 مَرْسًى marsan "port" <> 𒈥𒊓;𒈥𒐼	mar-sa;mar-sa₃	marsa	military depot 	
+𓈗 مَرْسًى marsan "port" ⇔ 𒈥𒊓;𒈥𒐼	mar-sa;mar-sa₃	marsa	military depot  
 
-𓈗 amaru [FLOOD] 𒀀𒈠𒊒;𒀀𒈠𒂗;𒂊𒈠𒊒 a-ma-ru; a-ma-ru12; e-ma-ru "flood; emergency"
+𓈗 amaru [FLOOD] 𒀀𒈠𒊒;𒀀𒈠𒂗;𒂊𒈠𒊒 a-ma-ru; a-ma-ru12; e-ma-ru "flood; emergency"  
 
 𓈗 MAR wanderword  
 𒈨𒊏𒉡 me-ra-nu "bitter" @ marine մռու mṙuⁿ መራራ märara  مُرّ murr mürr amargu amur amuor marcus mõru  
@@ -67,18 +67,18 @@ nie überquerte das Meer
 
 𓊃 𓊪 𓏏 𓂏 𓈅 𓏤 | bank (of waterway), shore, gunwale ?, edge (of horizon) | Spitze  
 
-𒈥𒆠𒋾 mar-ki-ti market "refuge" مَرْفَأ marfaʔ "haven" <> مرسی mersa marsa "harbour"
-𒈥𒆠𒋾 mar-ki-ti малко пристанище malko pristanište "haven, harbour"
-𒈥𒆠𒋾 mar-ki-ti ≈ מִקְלָט miklát "refuge, shelter, asylum" מקלט
-𒈥𒆠𒋾 mar-𒆠-ti مَلَاذ malāḏ @ Malta مَلْجَأ maljaʔ <> مَوْئِل mawʔil  
-𒈥𒆠𒋾 mar-𒆠-ti •marbeith mabet "sanctuary" @ Turk <> مَرْفَأ marfaʔ
-𒈥𒆠𒋾 mar-ki-ti mar-ti-ki menedék menhely 망명 亡命) mangmyeong <> 門 门 ⻔
+𒈥𒆠𒋾 mar-ki-ti market "refuge" مَرْفَأ marfaʔ "haven" ⇔ مرسی mersa marsa "harbour"  
+𒈥𒆠𒋾 mar-ki-ti малко пристанище malko pristanište "haven, harbour"  
+𒈥𒆠𒋾 mar-ki-ti ≈ מִקְלָט miklát "refuge, shelter, asylum" מקלט  
+𒈥𒆠𒋾 mar-𒆠-ti مَلَاذ malāḏ @ Malta مَلْجَأ maljaʔ ⇔ مَوْئِل mawʔil  
+𒈥𒆠𒋾 mar-𒆠-ti •marbeith mabet "sanctuary" @ Turk ⇔ مَرْفَأ marfaʔ  
+𒈥𒆠𒋾 mar-ki-ti mar-ti-ki menedék menhely 망명 亡命) mangmyeong ⇔ 門 门 ⻔  
 
-𒄑𒈥𒋳	ĝeš mar-šum	maršum	bed	ma.eršuᵐᵃ 𒄑 𒈿  עַרְסָא maʿarsā
+𒄑𒈥𒋳	ĝeš mar-šum	maršum	bed	ma.eršuᵐᵃ 𒄑 𒈿  עַרְסָא maʿarsā  
 
 
-𒈣𒁺𒁺 MÁ.LAḪ5 malāḫum مَلَّاح mallāḥ < мара́к marák marinarius marinellus 
-𒈣𒁺𒁺 marine, sailor
-≈
-𒈣𒁶𒁶 MA₂-GIM-GIM •MA₂RA-GIM > malāḫim ملاح mallāḥ মাল্লা malla amellal galama
-𒈣𒁶𒁶 boat-builder, boatman
+𒈣𒁺𒁺 MÁ.LAḪ5 malāḫum مَلَّاح mallāḥ < мара́к marák marinarius marinellus  
+𒈣𒁺𒁺 marine, sailor  
+≈  
+𒈣𒁶𒁶 MA₂-GIM-GIM •MA₂RA-GIM > malāḫim ملاح mallāḥ মাল্লা malla amellal galama  
+𒈣𒁶𒁶 boat-builder, boatman  

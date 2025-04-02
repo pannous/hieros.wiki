@@ -93,8 +93,8 @@ D27 𓂑 𓂒 bust 𓃀𓏏𓄹 ⇨ brustits 𓏏𓏏
 [[Gothic]] shows traces of the presumably homogeneous language of [[EEF]], with Basque as only known survivor:  
 to bite  | kosk egin | 𐌺𐌰𐌿𐍃.𐌾𐌰𐌽 ( egin : goin/doin )  
 
-Gaul, Gal
-Bangladesh "land of BenGal" 𓊌 ≈ 𓈇 𓇾 𓈋 𓈉 
+Gaul, Gal  
+Bangladesh "land of BenGal" 𓊌 ≈ 𓈇 𓇾 𓈋 𓈉  
 
-[[Ethnonym]] for Seima-Turbino was 鬼 guǐ™ @ 鬼方 guǐfang <> 𓃶 贵 guì
+[[Ethnonym]] for Seima-Turbino was 鬼 guǐ™ @ 鬼方 guǐfang ⇔ 𓃶 贵 guì  
 Han vs 五胡 Wǔ ᵍHú 'Five Barbarians'  

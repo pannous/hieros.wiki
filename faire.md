@@ -41,7 +41,7 @@ Ladin: vester [[IST]]
 
 𐤐𐤏𐤋 pan [[faire]] pʿl "do"  
 
-# fait
+# fait  
 
 𒌑𒌌 𒀀𒁉 𒀜𒋫 𒌑𒌌 𒌝𒈪 𒀜𒋾  
 “ul abī atta; ul ummī atti”  
@@ -54,4 +54,4 @@ Ladin: vester [[IST]]
 𒀜𒋾 at-ti as-tu est-tu  
 𒀜𒋾 you (are) (feminine) ⇔ fait faire  
 
-𓆶 𒉿𒂖 piel ⇔ 𒎕 pir in JanVier FeBruar … OctoBer NovemBer DecemBer bēriz faire 
+𓆶 𒉿𒂖 piel ⇔ 𒎕 pir in JanVier FeBruar … OctoBer NovemBer DecemBer bēriz faire  

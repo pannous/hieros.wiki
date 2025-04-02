@@ -1,22 +1,22 @@
-# kiln
+# kiln  
 
-𒆠𒊒  ki-ruⁿ kīru 𒄥𒄥 gur-gur /qurqurru/ гъукӏэ ğʷukʼe [[cook]]
-𒌋𒀜  girⁿ   kīru  גִּיר gir կիր kir …
+𒆠𒊒  ki-ruⁿ kīru 𒄥𒄥 gur-gur /qurqurru/ гъукӏэ ğʷukʼe [[cook]]  
+𒌋𒀜  girⁿ   kīru  גִּיר gir կիր kir …  
 
-𒅎𒇌 oven ≈ vent [[wind]]
+𒅎𒇌 oven ≈ vent [[wind]]  
 
-# tin worker "smith" 𒌣 simugᵗ
- 
-𒈊 dinigʳ ≈ DINGIR 𒀭𒈾 ⲑⲣⲁⲛ [[tin]] 
-𒈊 dinigʳ 𐎚𐎐𐎐𐎗 tannūrᵍ tannour <> 𒁾𒉄 tabira 𒋼𒁉𒊒 te-bi-ru /tebīruⁿ/ Töpfer դարբին darbin smith 
-𒈊 dinigʳ ≈ 𒅎𒇌 duruna₂ 𒅎𒋾𒉡𒌨 ti-nu-ur #tinûru tannour ∋ [[tin]]
+# tin worker "smith" 𒌣 simugᵗ  
 
-# kiln furnace oven
-𓏏 𓍔 𓄿 𓉐 | kiln | तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor
-𒈊 dinigʳ₃ 𒁲𒉌𒅅  ti-ni-ʒar •dinʒar तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor
-𒈊 dinigʳ₃ 𒁲𒉌𒅅  ti-ni-ig 𐎚𐎐𐎐𐎗 tnnr  تَنُّور tannūrᵍ "furnace, oven" תַּנּוּר tannūr تنور tanur танӯр tanür <
-𒈊 dinig₃ 𒁲𒉌𒅅  ti-ni-ig tahunga@Austronesian "kiln" ܐܲܬܘܼܢܵܐ āttuna ᏗᎦᏘᏗᎢ digatidii-
-𒈊 dinig₃ 𒁲𒉌𒅅  di-ni-ig dinig  kiln, furnace; air vent; smith, metalworker; 
+𒈊 dinigʳ ≈ DINGIR 𒀭𒈾 ⲑⲣⲁⲛ [[tin]]  
+𒈊 dinigʳ 𐎚𐎐𐎐𐎗 tannūrᵍ tannour ⇔ 𒁾𒉄 tabira 𒋼𒁉𒊒 te-bi-ru /tebīruⁿ/ Töpfer դարբին darbin smith  
+𒈊 dinigʳ ≈ 𒅎𒇌 duruna₂ 𒅎𒋾𒉡𒌨 ti-nu-ur #tinûru tannour ∋ [[tin]]  
+
+# kiln furnace oven  
+𓏏 𓍔 𓄿 𓉐 | kiln | तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor  
+𒈊 dinigʳ₃ 𒁲𒉌𒅅  ti-ni-ʒar •dinʒar तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor  
+𒈊 dinigʳ₃ 𒁲𒉌𒅅  ti-ni-ig 𐎚𐎐𐎐𐎗 tnnr  تَنُّور tannūrᵍ "furnace, oven" תַּנּוּר tannūr تنور tanur танӯр tanür <  
+𒈊 dinig₃ 𒁲𒉌𒅅  ti-ni-ig tahunga@Austronesian "kiln" ܐܲܬܘܼܢܵܐ āttuna ᏗᎦᏘᏗᎢ digatidii-  
+𒈊 dinig₃ 𒁲𒉌𒅅  di-ni-ig dinig  kiln, furnace; air vent; smith, metalworker;  
 
 
 𒆠𒊒  ki-ru #kūru کوره kure քուրա kʿura քուրայ kʿuray горн gorn kohó horno caldera “kiln” ⇔ cairn ⇔ cook  
@@ -73,6 +73,6 @@ kiln (for lime or bitumen)
 𒊑𒁺𒊭𒆧𒃰𒋼  re-du ša kiš-kat-te  
 𒊑𒁺𒊭𒆧𒃰𒋼  remove from the kiln???  
 
-𒈊 dinig₃ kiln, smith nappašu;nappāhu  𒈾𒉺𒄷 na-pa-ḫu /nappāḫu/  𒈾𒍣𒆪 na-si2-ku /nāsiku/ smith
+𒈊 dinig₃ kiln, smith nappašu;nappāhu  𒈾𒉺𒄷 na-pa-ḫu /nappāḫu/  𒈾𒍣𒆪 na-si2-ku /nāsiku/ smith  
 
-𒈊 dinigᵒ ≈ 锻工 duàngōng "smith" < s'mitin' in 𒅎𒋾𒉡𒌨 ˢmi-ti-nu-ur #tinûru
+𒈊 dinigᵒ ≈ 锻工 duàngōng "smith" < s'mitin' in 𒅎𒋾𒉡𒌨 ˢmi-ti-nu-ur #tinûru  

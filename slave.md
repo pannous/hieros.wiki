@@ -1,13 +1,13 @@
 𒊩 SAL slave ⇔ schilf Schlifka שִׁפְחָה shifkhá “female slave”  
 𒊩 SAL Slavic slaves Σκλάβος Sklábos Serbs serves  
 
-[[𒋚]]  SUBUR servant [[slave]]
+[[𒋚]]  SUBUR servant [[slave]]  
 
-# free saved slaves
+# free saved slaves  
 
-𒊩 SAL 𒊩𒎌 šal-meš salves save 𓋴 𓈖 𓃀 𓏜 salambus seelig (wegen leg) saalık sağlıq [[salam]]
+𒊩 SAL 𒊩𒎌 šal-meš salves save 𓋴 𓈖 𓃀 𓏜 salambus seelig (wegen leg) saalık sağlıq [[salam]]  
 
-𒐼𒇴𒋫 sa3-lam-ta [[salam]] salvat slavat "slave" follower attendant
+𒐼𒇴𒋫 sa3-lam-ta [[salam]] salvat slavat "slave" follower attendant  
 
 
 Although there is some phonetic and semantic overlap, the words slave and servant need to be treated separately, because officials are often attributed as [[servant]]s to gods/society.  
@@ -17,7 +17,7 @@ Since everyone is affected, one should not dismiss such connections due to polit
 
 Often these words are also related to sex workers, man and women, boys and girls  
 
-Armenians 𒄯 ur₅ ḪAR 𒌨 ʰur Hure whore чура čura kurwa "maid, female slave" 
+Armenians 𒄯 ur₅ ḪAR 𒌨 ʰur Hure whore чура čura kurwa "maid, female slave"  
 Arier orja  “slave” probably from *áryas “Aryan” ori уре ure вар var ⇔ whore अरि ari enemy  
 Andro ἀνδράποδον andrápodon "human [feet](servant)" 𓃀 𓎛 𓏮 𓂡  нево́ля nevólja  
 Andere ἀνδράποδον andrápodon [Unter](nieder)tan 𓈖𓆓 𓀀 𓁐 𓏏 serf, serfs, underling  √[[nieder]]𓏏 ⇔  
@@ -40,7 +40,7 @@ Dutch दास dā́sa dáasa 2nd = andere
 Dutch ethnonym Dahae found as Δάοι, Δάαι, Δαι or Δάσαι दस्यु dasyu, “[[bandit]], [[robber]]"  
 Dutch dogs 𒁕𒀝𒂵𒇻 daggālu dōʾēlu  דַּיָּילָא dayyālā δοῦλος doûlos δούλη doúlē [[dual]] society  
 dull doll δούλη þræll tràill travail 奴隷 どれい dorei  
-Hurrian 𒄯 ḪAR Hure whore чура čura kurwa "maid, female slave" 
+Hurrian 𒄯 ḪAR Hure whore чура čura kurwa "maid, female slave"  
 Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult quarters (mountain people, foreign foes)  
 Kurd 𓌨 𓂋 чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
 Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤  
@@ -128,8 +128,8 @@ Secured @ Kerker = [[Kur]]
 
 Unfortunately there were strong (linguistic) connections between [[child]] and serf / [[slave]]  
 
-# slave "hand"
-𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?
+# slave "hand"  
+𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  
 
 𒅈𒁺 	ʸar-du  
 𒅈𒁺 	servant, slave  “yard guard”  
@@ -188,4 +188,4 @@ Greek coine:
 𒆠𒆳𒌅 	ki-nat-tu  
 𒆠𒆳𒌅 	employee, menial  
 
-𒆳 mat in 𒊩𒆳 ᵍamāt / geme₂ [[slave]] 𒊩𒆳𒄭𒀀 amātim slaves
+𒆳 mat in 𒊩𒆳 ᵍamāt / geme₂ [[slave]] 𒊩𒆳𒄭𒀀 amātim slaves  

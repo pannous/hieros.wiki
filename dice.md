@@ -8,15 +8,15 @@
 𓆓 𓂧 chat / ⲥⲁϫⲓ / said / cite / zitier / [[𒆠]] 𒉈 𒈠 qí-bí-ma :  
 𓆓 𓂧 discuss / qais/ quoth / quest / quatschen / cwæd / [[𐌵]]𐌹𐍃𐍃 / quiz / ϩⲓⲱⲓϣ /qiz / 𐌵𐌹𐍃𐍃 / 𐌵𐌹𐌸𐌰𐌽  ⇔  Hadith  
 𓆓 𓂧 quote quiz chat 𒅗𒌤	gu₃de₂ say sais #šasû 𒅗𒁆	gu₃dub₂	shout  
-𓆓 𓂧 𒅅𒋫𒁉 iq-ta-bi quoth
+𓆓 𓂧 𒅅𒋫𒁉 iq-ta-bi quoth  
 
 𓆓 𓂧 θātiy (old persian)  
 𓆓 𓂧 diδe 𓆗𓆗 **dice** decir dictate justice  𓂧𓇓𓅱𓀁 call (to) : √dicer tratschen [𓆄](𓆄)𓆄𓆗𓆗  
 𓆓 𓂧 дийца    dɪɪ̆t͡sə  
 𓆓 𓂧 [[Ha]][dith](https://en.wikipedia.org/wiki/Hadith)  
 
-𓂧 𓌪 | pronounce, proclaim (name), mention, be renowned | decry decret? decut ? ← dire dice
-𓂧 𓋬 | pronounce, proclaim (name), mention, be renowned | deem
+𓂧 𓌪 | pronounce, proclaim (name), mention, be renowned | decry decret? decut ? ← dire dice  
+𓂧 𓋬 | pronounce, proclaim (name), mention, be renowned | deem  
 
 𓆓 𓇓 𓅱 𓀁 "cry out" "recite"  
 𓆓 𓋴 𓂋 "schrei" "cry out"  
@@ -35,14 +35,14 @@
 𓆓 copra > Geb in 𓆓𓂧 "Gebot"  
 𒋡𒁍 	qa-pu "Gebot" quopt > quote  
 𒋡𒁍 	command, speak, to say 2. to fall down, collapse  
-𒆠𒁁𒀉 ki-be-it qibīt
-𒆠𒁁𒀉 Gebot, command
+𒆠𒁁𒀉 ki-be-it qibīt  
+𒆠𒁁𒀉 Gebot, command  
 𒀝𒁀𒀀 ag-ba-a Gebot "command"  
 𒀝𒁀𒀀 ag-ba-a gebat "commanded" ⇔ mighty?  
-𒅅𒋫𒁉 iq-ta-bi quoth
+𒅅𒋫𒁉 iq-ta-bi quoth  
 𒅅𒁍𒉌 ig-bu(ni)  
-𒅅𒁉𒋳 iqbīšum 𓆓 𓂧 / 𓆓 𓂧 𓆑 / 𓆓 𓂧 𓇓  quoth : he said (𒋳 to him)
-𒋳𒁉𒄿 taq-bi-i talk-babbel
+𒅅𒁉𒋳 iqbīšum 𓆓 𓂧 / 𓆓 𓂧 𓆑 / 𓆓 𓂧 𓇓  quoth : he said (𒋳 to him)  
+𒋳𒁉𒄿 taq-bi-i talk-babbel  
 
 dhikr 'remembrance'  
 
@@ -52,7 +52,7 @@ QUOTH < [[𒅗]][[𒆤]] kiti <
 [𒆠𒁉𒋾](kur) qí-bi-ti **Gebot** 𐌲𐌰𐌱𐌰𐌹𐌳 !!!  
 𒆠𒉈𒈠 qí-bí-ma [quoth](chat)  
 
-# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :
+# Dictum 𓂧 𓏏 𓏜 ditum [[ma]]dita :  
 𓌃 𓂧 𓏏 𓏜  MATTER  
 𓌃 𓂧 𓏏 𓏜 | matter, affair |  
 𓌃 𓂧 𓏏 𓈓 | 𐌼𐌰𐌸𐌻𐌴𐌹𐌽 “speech,discourse” | [[mouth]]eln mauscheln  masln ⇔ [quasseln](chat)  

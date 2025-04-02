@@ -1,5 +1,5 @@
-[[𓌗]]
-[[𓆏]] 𓂋 𓅱 𓂧 𓆏 𓏜 | succeed 
+[[𓌗]]  
+[[𓆏]] 𓂋 𓅱 𓂧 𓆏 𓏜 | succeed  
 [𓇅](𓇅)  
 [[𓀔]]  
 [[𓐣]] rich ⇔ rising  
@@ -11,7 +11,7 @@
 𒊏𒋗 	ra-šu rich, reach, rejoice  
 𒊏𒋗 	celebration, get, rejoicing, rich, to acquire  
 
-𒊏 raᵏ right (hand) in 𒀀𒁇𒊏  a-bar-raᵏ abaraᵏ عرق ʕaraʾ عرق 'araq •rich "sweat" #zūtu sweat
+𒊏 raᵏ right (hand) in 𒀀𒁇𒊏  a-bar-raᵏ abaraᵏ عرق ʕaraʾ عرق 'araq •rich "sweat" #zūtu sweat  
 
 
 𓐍 𓆓 𓇋 𓇋 𓏛 𓏥 | riches | ⇔ Güter goods  

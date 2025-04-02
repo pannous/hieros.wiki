@@ -1,11 +1,11 @@
-# char
+# char  
 
 charcoal was a main trade item in wood deplored centers, as it carries a much higer energy per weight ratio and can thus be brought much more easily from the periferal.  
 
 𓐍 •kr  
 𒊹 šar  
 
-𒄖𒄴𒇻 gu-uḫ-lu kohl
+𒄖𒄴𒇻 gu-uḫ-lu kohl  
 
 
 Even though opposite colors, charcoal is related to char and chalk as [[scribe]] material, known even in [[ink]]  

@@ -1,53 +1,53 @@
-𓇯 𓇰 ≠ 𓇱 𓇲 ⇔ 𓋣
+𓇯 𓇰 ≠ 𓇱 𓇲 ⇔ 𓋣  
 
-󴁣 󴁤 󴁥 󴁦 󴁧 󴁨 󴁩 󴁪 󴁫 󴁬 󴁭 󴁮 󴁯 󴁰 󴁱 󴃒 󴃓 󴃔 󴃕 󴃖 󴃗 󴃘 󴃙
-󴁣 󳅞 󳅟 󳅠 󳅡 󳅝 carry 
+󴁣 󴁤 󴁥 󴁦 󴁧 󴁨 󴁩 󴁪 󴁫 󴁬 󴁭 󴁮 󴁯 󴁰 󴁱 󴃒 󴃓 󴃔 󴃕 󴃖 󴃗 󴃘 󴃙  
+󴁣 󳅞 󳅟 󳅠 󳅡 󳅝 carry  
 
-[[𓇯]] air ⲁⲏⲣ 🇬🇷  / area ⇔ Urea [[sky]] 
-[[𓇯]] Ea 𒀭𒂗𒆠 ᵈEN-KI
-[[𓇯]] [[𓇼]] heaven
-[[𓁨]] 
+[[𓇯]] air ⲁⲏⲣ 🇬🇷  / area ⇔ Urea [[sky]]  
+[[𓇯]] Ea 𒀭𒂗𒆠 ᵈEN-KI  
+[[𓇯]] [[𓇼]] heaven  
+[[𓁨]]  
 [[𓄿]] Aar = air ⇔ ether 𓅂  
-[[𓇋]] feather > ether > e'er > air ( British > Bri'ish )
-[[𓇋]] ≈ 
-[[𓆄]] in  𓈙 𓆄 𓅱 𓀭 Sky / air
-[𓊪](𓊪)[𓏏](𓏏) 𓇯 𓀭 Sky Father Petrus St. Peter proto Ptah
+[[𓇋]] feather > ether > e'er > air ( British > Bri'ish )  
+[[𓇋]] ≈  
+[[𓆄]] in  𓈙 𓆄 𓅱 𓀭 Sky / air  
+[𓊪](𓊪)[𓏏](𓏏) 𓇯 𓀭 Sky Father Petrus St. Peter proto Ptah  
 
-αἴρω aírō ἀείρω aeírō erect "raise"
+αἴρω aírō ἀείρω aeírō erect "raise"  
 
-𓊡 𓅱 𓈒 𓏥 | air
+𓊡 𓅱 𓈒 𓏥 | air  
 
-ALL COMBINED in
+ALL COMBINED in  
 
-𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 [[water]] / rain 
+𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 [[water]] / rain  
 
-𓇯 > 𓇲 weather 
+𓇯 > 𓇲 weather  
 𓇯 > 𓇲 ⇔ 𓋣  
-𓇯 > 𓇰 ≠ 𓇱 night sky 𓏌 𓏌 𓏏 𓏌 𓇯 𓁐 NUT 𓋌 ether "Urte" ≈ air
+𓇯 > 𓇰 ≠ 𓇱 night sky 𓏌 𓏌 𓏏 𓏌 𓇯 𓁐 NUT 𓋌 ether "Urte" ≈ air  
 
-𓊪 𓏏 𓇯 𓀭 | Petrus
+𓊪 𓏏 𓇯 𓀭 | Petrus  
 𓊪 𓅮 𓊃 𓏋 | water pot|POᵗZa > Wasser Fass phoze / vase ⇔ poti² flask  
 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 | primaeval god| PROTHEUS phoδeru.teye ⋍ Petrus weather water.theï  
-𓁷 𓂋 𓏏 𓇯 | sky, heaven | protheus ⋍ Petrus
+𓁷 𓂋 𓏏 𓇯 | sky, heaven | protheus ⋍ Petrus  
 
-# sky
+# sky  
 
-𓈙 𓆄 𓅱 𓀭 | Shuᵇ | "Sky" / "Air" God <> 𓆄 𓅱 𓇳 sun [[Salam]] 
+𓈙 𓆄 𓅱 𓀭 | Shuᵇ | "Sky" / "Air" God ⇔ 𓆄 𓅱 𓇳 sun [[Salam]]  
 
-𓈎 𓃀 𓎛 𓅂 | sky | "Kuppe" [[cover]] <> cephal [[Kopf]]
+𓈎 𓃀 𓎛 𓅂 | sky | "Kuppe" [[cover]] ⇔ cephal [[Kopf]]  
 
-𓏌 𓏌 𓏌 𓇯 𓀭 ≈ ουρανός ouranós урано́с uranós урано́ uranó "roof" firmament, heaven, sky <> air + rain
+𓏌 𓏌 𓏌 𓇯 𓀭 ≈ ουρανός ouranós урано́с uranós урано́ uranó "roof" firmament, heaven, sky ⇔ air + rain  
 
-# noon & night sky
-𓏌 𓏌 𓏌 𓇯 𓀭 Nun [[9]] 𓈖 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god" ≈
-𓏌 𓏌 𓏏 𓏌 𓇯 𓁐 NUT <> 𒀭𒂗𒆠 ᵈEN-KI
+# noon & night sky  
+𓏌 𓏌 𓏌 𓇯 𓀭 Nun [[9]] 𓈖 Neptune 𓋞 ≙ Poseidon 𓊪 𓋴 𓆓 𓏲 "water god" ≈  
+𓏌 𓏌 𓏏 𓏌 𓇯 𓁐 NUT ⇔ 𒀭𒂗𒆠 ᵈEN-KI  
 
-# 𓄿 Adler ≈ Atlas :
-The Greeks associated Shu with Atlas, the primordial Titan who held up the celestial sphere(s), as they are both depicted holding up the sky.
+# 𓄿 Adler ≈ Atlas :  
+The Greeks associated Shu with Atlas, the primordial Titan who held up the celestial sphere(s), as they are both depicted holding up the sky.  
 
 𓅃 𓄿 air < арв arv < europe 𓅆 ⇔ ether 𓅂  
 
-𐌰𐌹𐍂𐌿𐍃 airus herald "messanger"
+𐌰𐌹𐍂𐌿𐍃 airus herald "messanger"  
 
 𓊪 𓏏 𓇯 𓀭  
 
@@ -72,8 +72,8 @@ Written as [𓄿](𓄿)[Aar](Aar)/Air
 
 𒅕𒉿𒌅 	ᵇer-pe-tu  perpetu  cloud @ 𓊪 𓏏 𓇯 𓀭  
 
-# Himmelsauge
-𒅇 ⋍ 𓊪 𓏏 𓂋 | see, behold | photor
+# Himmelsauge  
+𒅇 ⋍ 𓊪 𓏏 𓂋 | see, behold | photor  
 
 𓄿 𓊪 𓂧 𓅬 bird ⇔ avis++ opther 'airpod' bird  
 

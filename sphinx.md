@@ -1,6 +1,6 @@
-𔒒 #SPHINX 󳦢 󳦣 󳦤 󳦥 󳦦 󳦧 󳦨 󳦩 󳦪 󳦫 󳦬 󳦭 󳦮 󳦯 󳦰 󳦱 󳦲 󳦳 󳦴
+𔒒 #SPHINX 󳦢 󳦣 󳦤 󳦥 󳦦 󳦧 󳦨 󳦩 󳦪 󳦫 󳦬 󳦭 󳦮 󳦯 󳦰 󳦱 󳦲 󳦳 󳦴  
 
-𓅃 𓐝 𓈌 | sphinx
+𓅃 𓐝 𓈌 | sphinx  
 
 𓊏 𓊪 𓏲 𓏯 šzp.p.vn.𓏯  sphinx  
 𓊏 𓊪 𓏲 𓏯 sp.p.vn.𓏯  Σφίγξ σφίγγω (sphíngō, “to squeeze, to strangle” (whence also sphincter)  
@@ -19,7 +19,7 @@
 𓊏 𓊪 𓇹 | palm (of hand) | 手 shǒu-palm? stapa-myo@Amazon  
 𓊏 𓊪 𓂧 | palm (of hand) | span / Pfote / cheiro  
 
-𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) | ⇔ 
+𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) | ⇔  
 
 𓋭 | model (face of sphinx) | face  
 
@@ -36,5 +36,5 @@
 𒆠𒈤𒄷 	ki-maḫ-ḫu ⇔ 𒈤 𓄂 sphinx !  
 𒆠𒈤𒄷 	grave, tomb  
 
-𒆠𒈤	ki-mah kimah #kimahhu Kammer chamber •comba tombe სამარე samare գերեզման gerezman!
-𒆠𒈤 grave; a cultic place; <> 𐎖𐎁𐎗 qbr Kuhle (𒈤 leo) qambra≈grabma
+𒆠𒈤	ki-mah kimah #kimahhu Kammer chamber •comba tombe სამარე samare գերեզման gerezman!  
+𒆠𒈤 grave; a cultic place; ⇔ 𐎖𐎁𐎗 qbr Kuhle (𒈤 leo) qambra≈grabma  

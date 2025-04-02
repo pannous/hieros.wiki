@@ -1,4 +1,4 @@
-# grab
+# grab  
 
 𓂓 KAr 𔑑 𔔷 𔑊 𔑋  
 
@@ -16,11 +16,11 @@ grab ⇔ carve ⇔ scrit 𓆱 𓐍 𓏏 𓌫 𓂡 𓍅
 grab ⇔ grave (dig, [[chop]] )  𓐍 𓏏 𓂷  
 grab ⇔ Kraft  
 
-𓐍 𓃀 𓋴 𓍅 | hack up (earth) | chops grabe… carve…
+𓐍 𓃀 𓋴 𓍅 | hack up (earth) | chops grabe… carve…  
 
-# Grab
-𓐍 𓂋 𓉐 | tomb | κρυπτή crypt Gruft Grab grave 𐌷𐌻𐌰𐌹𐍅 Ugric *čikere > sír
-𓈎 𓂋 𓊭 | tomb | قبر qbar ܩܲܒ݂ܪܵܐ qaḇrāʾ ҡәбер qäber Gebahre гробни́ца grobníca 
+# Grab  
+𓐍 𓂋 𓉐 | tomb | κρυπτή crypt Gruft Grab grave 𐌷𐌻𐌰𐌹𐍅 Ugric *čikere > sír  
+𓈎 𓂋 𓊭 | tomb | قبر qbar ܩܲܒ݂ܪܵܐ qaḇrāʾ ҡәбер qäber Gebahre гробни́ца grobníca  
 
 𓐍 𓂋 𓊪 𓂥 𓄣 𓏤 | having authority |  
 
@@ -29,7 +29,7 @@ grab ⇔ Kraft
 
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δapht ⇔ perception √*keh₂p- “grab”  κάπτω káptō  
 
-# Gabeln
+# Gabeln  
 [[𓂝]] ⋆Carp ⲕⲁϩ ⇔ 𓂝 χέρι chéri  
 
 [[𒃮]] •Gabeln Celtic *gablā *gʰeh₁bʰ- √[[grab]]  
@@ -37,14 +37,14 @@ grab ⇔ Kraft
 𓂝 𓃀 𓏏 𓉽 | abt | forked staff |  
 [[𒃮]] •Schafsgabe? <?> 𓃀 𓃀 𓏏 𓆰 𓏥 | herb (inula gravedens) |  
 
-# graph ⇔ [[scrape]]
+# graph ⇔ [[scrape]]  
 [[Kerb]] ⇔ [[scrape]] PIE √gerbʰ- “[[scratch]]” [[scrit]] [[script]] √*(s)ker “to [[cut]]”  
 crab 🦀 ⇔ [[grab]]  
 
 Gerber = Scratcher ? tanner girder  garbiar curtidor kožar ⇔ בורסקאי bursekai Färber βυρσοδέψης bursodépsēs  
 
 
-# geFetch
+# geFetch  
 “cage, trap” فخ faḵḵ qefez қафас қапас kafes قەفەز Käfig Gefäß √fass +++  
 
 
@@ -60,4 +60,4 @@ Gerber = Scratcher ? tanner girder  garbiar curtidor kožar ⇔ בורסקאי b
 
 https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/gabulu  
 
-𓐍 𓃀 𓅡 𓄿 𓌻 𓅪 | destroy | √carve grab?
+𓐍 𓃀 𓅡 𓄿 𓌻 𓅪 | destroy | √carve grab?  

@@ -1,7 +1,7 @@
 # Kiefer állkapocs kæbe ყბა q̇ba ⇔ 𓎼 𓅱 जबड़ा jabṛā > jaw  
 # Kiefer Kjeew jaw  
 
-[[𓄒]] 󳪕 󳪖 
+[[𓄒]] 󳪕 󳪖  
 [[𓄒]] Käuer  ⇔  [[Bone]] ⇔ ivory 𓍋 𓃀 𓅱 𓄑  
 𓂝 𓃀 𓄏 𓏤  ivory < Kiefer > k'horn > horn  
 𓇋 𓃀 𓎛 𓄑 𓏤        tooth, tusk  | ivory  
@@ -39,7 +39,7 @@ agyt ⋍ acrt Semitic pharyngal sound (xenotic foreign?)
 
 𓅱 𓎼 𓄿 𓇋 𓆭 | jaw | o'Keifer 𓆭 Kiefer ⇔ keifen  
 
-# 𓆭 Kiefer
+# 𓆭 Kiefer  
 𒁉𒉡 	bi-nu •pine  
 𒁉𒉡 	tamarisk  ⇔ کِفر Kiefer 𐎓𐎗𐎓𐎗   ʿrʿr  
 

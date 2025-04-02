@@ -65,7 +65,7 @@ than a functional use.
 
 In Racha-region **Antimony** was won for the first time.  
 
-Steppe ancestry paralleled the Kura-Araxes culture's decline and the Trialeti culture's emergence.
-Armenian steppe ancestry appeared during the Middle Bronze Age and was genetically similar to Greek populations, supporting the Graeco-Armenian linguistic hypothesis. 
+Steppe ancestry paralleled the Kura-Araxes culture's decline and the Trialeti culture's emergence.  
+Armenian steppe ancestry appeared during the Middle Bronze Age and was genetically similar to Greek populations, supporting the Graeco-Armenian linguistic hypothesis.  
 
-Steppe ancestry coincided with the political rise of Mycenaean culture.
+Steppe ancestry coincided with the political rise of Mycenaean culture.  

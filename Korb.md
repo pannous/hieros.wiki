@@ -1,9 +1,9 @@
 [𓇥](𓇥) ϫⲱⲃⲉ 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣  
-[[𓎦]] ⇔ [[bag]]
-[[𓎤]]
+[[𓎦]] ⇔ [[bag]]  
+[[𓎤]]  
 [[𓐍]] Korb 🗑 🧺 (from side / above)  
 [[𐀏]] in 𐀏-𐀨-𐀵 ka-ra-to Korb "basket"  
-[[𒄃]] •głb •grb <> [[Korb]]
+[[𒄃]] •głb •grb ⇔ [[Korb]]  
 [[𓎡]]  
 [[𓎟]] e.g. in 𓉠 Nephthys, with bread 𓏏 and basket 𓎟  
 [[𒌋]] ⋍ C in 𒄑𒌋 Korb  

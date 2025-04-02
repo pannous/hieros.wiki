@@ -1,2 +1,2 @@
 [𓋹](𓋹)  
-[[𒆗]] dan : strong
+[[𒆗]] dan : strong  

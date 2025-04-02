@@ -1,6 +1,6 @@
 The main gods and founding father of Egypt conspicuously have M-N in their names:  
 
-𓏠 𓈖 𓇋 Meni first pharaoh according to Abydos (by Seti I / Ramesses II )
+𓏠 𓈖 𓇋 Meni first pharaoh according to Abydos (by Seti I / Ramesses II )  
 𓏠 Menes first pharaoh according to Manetho  
 𓏠 Menes 𓏠 "Men" name of Hor-Aha, heir of Narmer, Athotís Uenéphes = In-nebw ≈ Anubis  
 𓏠 Main god [[Min]] according to Manetho ⇔  
@@ -13,7 +13,7 @@ Children of Man see [[human]] Herman
 
 Narmer see Noah [[𓊕]]𓈖𓊖  
 
-# Manasseh, one of the Twelve Tribes
+# Manasseh, one of the Twelve Tribes  
 Manasseh or Menashe מְנַשֶּׁה  was, according to the Book of Genesis, the first son of Joseph and Asenath.  
 
 Manasseh was born in Egypt before the arrival of the children of Israel from Canaan (Genesis 48:5).  

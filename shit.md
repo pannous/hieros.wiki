@@ -2,7 +2,7 @@
 
 [[scheide]]n [[schütt]] shed shit scheiss schiess schied schuss shot 𓄝 [[sit]] [[steh]]  
 
-𒆪 šed₆ shit (vulgar) to defecate; excrement 𒆪 •CRU ☑
+𒆪 šed₆ shit (vulgar) to defecate; excrement 𒆪 •CRU ☑  
 
 𓅱 𓋴 𓈙 𓏏 | urine | us-shit aus-schütten שֶׁתֶן aus-schied  
 
@@ -32,4 +32,4 @@
 
 𒉩 AGARGARA	‘Acker Kacke’ "sheep droppings; fish-spawn"  #agargarû #piqannu  
 
-Scheiss сысыу sısıw
+Scheiss сысыу sısıw  

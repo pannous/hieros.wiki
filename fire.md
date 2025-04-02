@@ -9,32 +9,32 @@
 
 𒀭𒄑𒁇 ᵈg̃iš BAR Tűz.BAR pyro "fire"  
 
-# char [[charm]]
-𒄫𒊒 	kir-ru fire
+# char [[charm]]  
+𒄫𒊒 	kir-ru fire  
 𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i) ⲕⲣⲱⲙ m krōm  
 PIE √gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म gharma  
 
-𓍑 𓄿 𓂋 ḏꜣr 󴡳 tari "fire" @ Hurrian
+𓍑 𓄿 𓂋 ḏꜣr 󴡳 tari "fire" @ Hurrian  
 𐎠𐎫𐎼 a-t-r /ātar/ "fire" •fthar ⇔ 𓊪 𓏏 𓇯 𓀭 !?  
 
-𐎠𐎰𐎢𐎼𐎠 a-θ-u-r-a /aθurā/ Assyria
+𐎠𐎰𐎢𐎼𐎠 a-θ-u-r-a /aθurā/ Assyria  
 
-# seethe soot (charcoal)
+# seethe soot (charcoal)  
 𓋴 𓆓 𓏏 𓊮 | fire, flame | √siedet #sḏt ⲥⲁϯ sati ⲥⲁⲧⲉ sate እሳት ʾəsat  
 
 𓋴 𓈙 𓊪 𓇶 | light | sapêd > ἅπτω ˢháptō  
 𓋴 𓈙 𓊪 𓇶 | light | saphir > הבעיר ˢhevʾír  √fire/pyro  
 
-# Tűz Pyro
+# Tűz Pyro  
 
 𒀭𒄑 𒁇 ᵈg̃iš.BAR Tűz.BAR pyro "fire"  ᵈg̃iš ⇔ Djingis 天 Tengri  
 
-𒉈 <> 𒎗𒐼 TI₂Šar Tűz [[fire]]
+𒉈 ⇔ 𒎗𒐼 TI₂Šar Tűz [[fire]]  
 𒉈 izi “fire” 🔥 Hitze heat ⇔ ash  እሳት ʾəsat 𒉈 išātum “fire” ⇔ igni  
 𒉈 izi [[𓍑]] #ḏ dz ts zünd  
 𒉈 zah زُجَاج zujāj შუშა šuša शीशा śīśā شیشه šiše շիշ šiš шише "glasses"  
 
-Thyr ≈ adır @ Zazaki
+Thyr ≈ adır @ Zazaki  
 
 𒁲𒉺𒊒 	di-pa-ru  
 𒁲𒉺𒊒 	torch  
@@ -55,7 +55,7 @@ Caucasian Hungarian Manchu Dravidian
 Tűz > தீ thee   തീ t̪iː => tee chai? ⇔ ot hot 火 (p)huǒt thài-iông = SUN  
 
 
-# charm (part 2)
+# charm (part 2)  
 𓈎 𓂋 𓂋 𓊮 | fire |  ⲭⲣⲱⲙ khrōm(i) “fire”  
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  [[doubling]]  
 
@@ -79,7 +79,7 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 
 𒃲𒃲𒇻 	qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
 
-# charred heat
+# charred heat  
 𓐍 𓏏 𓊮 | fire | kheat / charred / hhattab : firewood  
 𓐍 𓏏 𓊮 | fire | կրակ krak հուր hur™ 火 huo ?  
 𓐍 𓏏 𓊮 | fire | gart > гал gal √garen  
@@ -108,17 +108,17 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 𓇋 𓂝 𓎛 | moon | pjꜥḥ buran bulan bu.lune  
 
 
-𒀭𒄑𒈦 #'isati ≈ Ishat, Phoenician fire goddess
-𒀭𒄑𒈦 #ʰisati ≈ Hestia <> hot heat hearth
-𒀭𒄑𒈦 #ᵛisati ≈ Vesta
-𒀭𒄑𒈦 an-gis-bar "Fire (god)" Ogun < Shango <> Aggayu > ᵠỌya
-𒀭𒄑𒈦 an-gis-bar "Fire (god)" 𓇳 π'RA pyro fire 
-𒀭𒄑𒈦 an-gis-bar 女火  Nay-Angki - goddess of fire
-𒀭𒄑𒈦 an-gis-bar 女火  𒊩𓊮 Nëna e Vatrës 
-𒀭𒄑𒈦 an-gis-bar ≈ Alaz, god of fire
-𒀭𒄑𒈦 an-gis-bar ≈ En/ Enji, god of fire
-𒀭𒄑𒈦 <> Arshi Tenger <> 天 Tengri 田
-𒀭𒄑𒈦 <> 𒌓 Adyghe ≈ Aed ≈ Eate ≈ Ut Caucasian, Irish, Basque, Siberian goddess of fire / the hearth
-𒀭𒄑𒈦 BAR-MAŠ 𒀭𒄑 Prometheus
+𒀭𒄑𒈦 #'isati ≈ Ishat, Phoenician fire goddess  
+𒀭𒄑𒈦 #ʰisati ≈ Hestia ⇔ hot heat hearth  
+𒀭𒄑𒈦 #ᵛisati ≈ Vesta  
+𒀭𒄑𒈦 an-gis-bar "Fire (god)" Ogun < Shango ⇔ Aggayu > ᵠỌya  
+𒀭𒄑𒈦 an-gis-bar "Fire (god)" 𓇳 π'RA pyro fire  
+𒀭𒄑𒈦 an-gis-bar 女火  Nay-Angki - goddess of fire  
+𒀭𒄑𒈦 an-gis-bar 女火  𒊩𓊮 Nëna e Vatrës  
+𒀭𒄑𒈦 an-gis-bar ≈ Alaz, god of fire  
+𒀭𒄑𒈦 an-gis-bar ≈ En/ Enji, god of fire  
+𒀭𒄑𒈦 ⇔ Arshi Tenger ⇔ 天 Tengri 田  
+𒀭𒄑𒈦 ⇔ 𒌓 Adyghe ≈ Aed ≈ Eate ≈ Ut Caucasian, Irish, Basque, Siberian goddess of fire / the hearth  
+𒀭𒄑𒈦 BAR-MAŠ 𒀭𒄑 Prometheus  
 
-𒌚𒊺 		🜂 Erra	-	𒀭𒅕𒊏  Fire? "Plague"
+𒌚𒊺 		🜂 Erra	-	𒀭𒅕𒊏  Fire? "Plague"  

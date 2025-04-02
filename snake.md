@@ -1,9 +1,9 @@
 [[𓆓]] [𓆑](𓆑) [[𓆙]] [[𓆚]] [[𓆘]] [[𓋵]]  ϩⲟϥ snoq snake  
 
-𓆑 ϥⲉ® ƒ ph ow áwí @ Sudanic
+𓆑 ϥⲉ® ƒ ph ow áwí @ Sudanic  
 
-𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm <> phyt ≈ wíː-t @ Sudanic
-𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake serpent 𒋤 SÍR Tier.[[bent]] تعبان tiʿbān
+𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm ⇔ phyt ≈ wíː-t @ Sudanic  
+𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake serpent 𒋤 SÍR Tier.[[bent]] تعبان tiʿbān  
 
 𓋴 𓄜 𓃀 𓆓 𓏏 | particoloured snake| [[serpent]] +++ (ser=tier++:)  
 𓋴 𓍋 𓃀 𓏏 𓆙 | particoloured snake|gypt ⇔ Egypt !?! ←  
@@ -11,43 +11,43 @@
 𓋴 𓃀 𓈖 𓆛 𓂻 | glide away (of snakes), steer off course, diverge|spin  
 𓊃 𓃀 𓈖 | glide away (of snakes), steer off course, diverge|spin schweben  
 
-𓎛 𓆑 𓄿 𓅂 𓆙 | snake| Hafa أَفْعَى ʾafʿā חויא ḥewyā օձ ōj < [[curve]]
+𓎛 𓆑 𓄿 𓅂 𓆙 | snake| Hafa أَفْعَى ʾafʿā חויא ḥewyā օձ ōj < [[curve]]  
 𓎛 𓆑 𓄫 𓅱 𓆙 | snake|  fiɣer Fiecher  
-𓎛 𓆑 𓄿 𓅂 | snake|hsnatter حَنَش ḥanaš 
+𓎛 𓆑 𓄿 𓅂 | snake|hsnatter حَنَش ḥanaš  
 𓎛 𓆑 𓄿 𓅂 | snake|curve [[KUR]] ⇔ python!  
 
 𓈎 𓄿 𓃀 𓅱 𓄲 𓏥 | coils (of snake)| Kurven ⋍ coils калм kalm @ Ossetian < Skythian  
 𓈎 𓄿 𓃀 𓅱 𓆙 𓆙 𓆙 | coils (of snake)|quair.bent3 > serpent  
 𓍿 𓊪 𓎛 𓏏 𓉐 | cavern, hole (of snake)|covert : cavern ++  
 
-𓎡 𓄿 𓂓 𓏤 𓆙 | worm | *kŕ̥miš kermi @ [[Kerker]]
+𓎡 𓄿 𓂓 𓏤 𓆙 | worm | *kŕ̥miš kermi @ [[Kerker]]  
 
-𒈲 muš могой mogoj
-𒈲𒄈 mušⁿĝiri₂ [[ma]]snakeʳ  [[𓆓]] [[𓆑]] [[𓆙]] [[𓆚]] [[𓆘]] 
-𒈲𒄈 ĝiri₂muš *kŕ̥miš kermi 𓎡 𓄿 𓂓 𓏤 𓆙 dangerous worm [[KUR]]
+𒈲 muš могой mogoj  
+𒈲𒄈 mušⁿĝiri₂ [[ma]]snakeʳ  [[𓆓]] [[𓆑]] [[𓆙]] [[𓆚]] [[𓆘]]  
+𒈲𒄈 ĝiri₂muš *kŕ̥miš kermi 𓎡 𓄿 𓂓 𓏤 𓆙 dangerous worm [[KUR]]  
 
-𓆑 󳷝 󳷞 󳷟 󳷠 󳷡 󳷢 󳷣 󳷤 󳷥 󳷦 󳷧 󳷨 󳷩 󳷪 󳷫 󳷬 󳷭 󳷮 󳷯 󳷰 󳷱 󳷲 󳷳 󳷴 󳷵 󳷶 󳷷 󳷸 󳷹 󳷺 󳷻 󳷼 󳷽 󳷾 󳷿 󳸀 󳸁 󳸂 󳸃 󳸄 󳸅 󳸆 󳸇 󳸈 󳸉 󳸊 󳸋 󳸌 󳸍 󳸎 󳸏 󳸐 󳸑 󳸒 󳸓 󳸔 󳸕 󳸖 󳸗 󳸘 󳸙 󳸚 󳸛 󳸜 󳸝 󳸞 󳸟 󳸠 󳸡 󳸢 󳸣 󳸤 󳸥 󳸦 󳸧 󳸨 󳸩 󳸪 󳸫 󳸬 󳸭 󳸮 󳸯 󳸰 󳸱 󳸲 󳸳 󳸴 󳸵 󳸶 󳸷 󳸸 󳸹 󳸺 󳸻 󳸼 󳸽 󳸾 󳸿 󳹀 󳹁 󳹂 󳹃 󳹄 󳹅 󳹆 󳹇 󳹈 󳹉 󳹊 󳹋 󳹌 󳹍 󳹎 󳹏 󳹐 󳹑 󳹒 󳹓 󳹔 󳹕 󳹖 󳹗 󳹘 󳹙 󳹚 󳹛 󳹜 󳹝 󳹞 󳹟 󳹠 󳹡 󳹢 󳹣 󳹤 󳹥 󳹦 󳹧 󳹨 󳹩 󳹪 󳹫 󳹬 󳹭 󳹮 󳹯 󳹰 󳹱 󳹲 󳹳 󳹴 󳹵 󳹶 󳹷 󳹸 󳹹 󳹺 󳹻 󳹼 󳹽 󳹾 󳹿 󳺀 󳺁 󳺂 󳺃 󳺄 󳺅 󳺆 󳺇 󳺈 󳺉 󳺊 󳺋 󳺌 󳺍 󳺎 󳺏 󳺐 󳺑 󳺒 󳺓 󳺔 󳺕 󳺖 󳺗 󳺘 󳺛 󳺝
+𓆑 󳷝 󳷞 󳷟 󳷠 󳷡 󳷢 󳷣 󳷤 󳷥 󳷦 󳷧 󳷨 󳷩 󳷪 󳷫 󳷬 󳷭 󳷮 󳷯 󳷰 󳷱 󳷲 󳷳 󳷴 󳷵 󳷶 󳷷 󳷸 󳷹 󳷺 󳷻 󳷼 󳷽 󳷾 󳷿 󳸀 󳸁 󳸂 󳸃 󳸄 󳸅 󳸆 󳸇 󳸈 󳸉 󳸊 󳸋 󳸌 󳸍 󳸎 󳸏 󳸐 󳸑 󳸒 󳸓 󳸔 󳸕 󳸖 󳸗 󳸘 󳸙 󳸚 󳸛 󳸜 󳸝 󳸞 󳸟 󳸠 󳸡 󳸢 󳸣 󳸤 󳸥 󳸦 󳸧 󳸨 󳸩 󳸪 󳸫 󳸬 󳸭 󳸮 󳸯 󳸰 󳸱 󳸲 󳸳 󳸴 󳸵 󳸶 󳸷 󳸸 󳸹 󳸺 󳸻 󳸼 󳸽 󳸾 󳸿 󳹀 󳹁 󳹂 󳹃 󳹄 󳹅 󳹆 󳹇 󳹈 󳹉 󳹊 󳹋 󳹌 󳹍 󳹎 󳹏 󳹐 󳹑 󳹒 󳹓 󳹔 󳹕 󳹖 󳹗 󳹘 󳹙 󳹚 󳹛 󳹜 󳹝 󳹞 󳹟 󳹠 󳹡 󳹢 󳹣 󳹤 󳹥 󳹦 󳹧 󳹨 󳹩 󳹪 󳹫 󳹬 󳹭 󳹮 󳹯 󳹰 󳹱 󳹲 󳹳 󳹴 󳹵 󳹶 󳹷 󳹸 󳹹 󳹺 󳹻 󳹼 󳹽 󳹾 󳹿 󳺀 󳺁 󳺂 󳺃 󳺄 󳺅 󳺆 󳺇 󳺈 󳺉 󳺊 󳺋 󳺌 󳺍 󳺎 󳺏 󳺐 󳺑 󳺒 󳺓 󳺔 󳺕 󳺖 󳺗 󳺘 󳺛 󳺝  
 
 ši-in @ Elamite  
 
 duːša @ Brahui	𓆓 𓂧 𓆑 𓆙!! dužan 'sting' or Sanskrit dūṣa- 'poison'  duː(iː) 'tongue' <<<<  
 
-# S'LONG
-𒁍 worm 𓅩
+# S'LONG  
+𒁍 worm 𓅩  
 𒋤 serpent SÍR 𓋴𓂋𓏮𓃱 "great" "long" 𒋓 ŠIR  
 
-# [[much]] mega long
-𒈲 MUŠ •mḥš mirša 𒂇𒁺	mir-ša₄	snake	☑
-𒈲 MUŠ •mḥš mirša مار mârˢ "serpent"
-𒈲 MUŠ •mḥš ≈ 𐎐𐎈𐎌 nḥš נָחָשׁ nāḥāš حَنَش ḥanaš ≈ h.maš
-𒈲 MUŠ MUSH 𒈲𒆷 much more 𒈶 mar @ [[Iran]] 𒀯
-𒈲 muš ≈ 𒈦 MAŠ mas more مار mâr "serpent"
+# [[much]] mega long  
+𒈲 MUŠ •mḥš mirša 𒂇𒁺	mir-ša₄	snake	☑  
+𒈲 MUŠ •mḥš mirša مار mârˢ "serpent"  
+𒈲 MUŠ •mḥš ≈ 𐎐𐎈𐎌 nḥš נָחָשׁ nāḥāš حَنَش ḥanaš ≈ h.maš  
+𒈲 MUŠ MUSH 𒈲𒆷 much more 𒈶 mar @ [[Iran]] 𒀯  
+𒈲 muš ≈ 𒈦 MAŠ mas more مار mâr "serpent"  
 𒈲 MUŠ < могой mogoi муйки maciji @ Hausa ⇔ [ḥa](ה)naš naḥš nāg njoka 𑜂𑜥 nguu naka neke nākahi noha natter  
 𒈲 MUŠ •[[MARSH]] 𓆙  مار mâr مر mor@PERSIA 𓆙𓆑𓆓 𓆗  ⇔ [[MES]] 𓄟 tree  
-𒈲 muš < mudlu < амаҭ amat mato maahiin змия́ zmijá змьи zmĭi 𓏱 murtlu 
-𒈲 muš <> мон mon man-og ተመን tämän 𓈖 meander
+𒈲 muš < mudlu < амаҭ amat mato maahiin змия́ zmijá змьи zmĭi 𓏱 murtlu  
+𒈲 muš ⇔ мон mon man-og ተመን tämän 𓈖 meander  
 
-𒈦 MAŠ ≈ 𒈲 muš in 𒈦𒆕𒎌 "serpent" ≈ حَنَش ḥanaš <> змия zmija
+𒈦 MAŠ ≈ 𒈲 muš in 𒈦𒆕𒎌 "serpent" ≈ حَنَش ḥanaš ⇔ змия zmija  
 
 𓊃 𓈖 𓆑 𓅱 𓂐 sangue (blood)  
 
@@ -70,8 +70,8 @@ duːša @ Brahui	𓆓 𓂧 𓆑 𓆙!! dužan 'sting' or Sanskrit dūṣa- 'pois
 
 𓋆 𓏏 𓊖 | (locality) Theben|Thuban polar star 2kBC ⇔ α Draconis ثُعْبَان ṯuʿbān 'snake'  
 
-# python
-𐎁𐎘𐎐 bṯn
+# python  
+𐎁𐎘𐎐 bṯn  
 𓆑 v < phyt/phowm <  𐍅𐌰𐌿𐍂𐌼𐍃 wur[mus](mes) > ver  
 
 

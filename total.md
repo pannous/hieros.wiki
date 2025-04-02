@@ -1,30 +1,30 @@
 [[𓏏]] [[𓏏]] [[𓏝]] total  
 
-𓈋 [[toTal]]ity 
+𓈋 [[toTal]]ity  
 
-[[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ "total"
-[[𓎟]] = [[𒆕]] kali 
+[[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ "total"  
+[[𓎟]] = [[𒆕]] kali  
 
-𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali
+𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali  
 
-[[𓋬]] accumulate ∑ compile 𓋬 𓂋 total 𓋬 𓂧 𓏏 𓇳 
+[[𓋬]] accumulate ∑ compile 𓋬 𓂋 total 𓋬 𓂧 𓏏 𓇳  
 
-ⲑⲱⲟⲩⲧⲥ ↔ ⲑⲱⲟⲩϯ 	ŧoutˢ assembly
+ⲑⲱⲟⲩⲧⲥ ↔ ⲑⲱⲟⲩϯ 	ŧoutˢ assembly  
 
-𒁕 ta₂da in 𒁕𒃶 totality 
+𒁕 ta₂da in 𒁕𒃶 totality  
 
-𒃶 GAN ganz [[con]] 𒃶 KÁM [[com]]
+𒃶 GAN ganz [[con]] 𒃶 KÁM [[com]]  
 
-𒄘 gùⁿ ganz 𒄘𒀭𒂠	gu₂an-še₃ 'total' 𒄘𒂗 gu.en 𒄘𒋛𒀀 gùⁿsi.a <> Grenze?
+𒄘 gùⁿ ganz 𒄘𒀭𒂠	gu₂an-še₃ 'total' 𒄘𒂗 gu.en 𒄘𒋛𒀀 gùⁿsi.a ⇔ Grenze?  
 
-𒆧 Kish cosmos [[Geo]]s Geons #ganzer 𒅆𒆳𒍝 	#kanisurru "earth"
+𒆧 Kish cosmos [[Geo]]s Geons #ganzer 𒅆𒆳𒍝 	#kanisurru "earth"  
 
-𒌋 GE₁₄ [[Geo]]s 𒄷𒋛 u₅ 𒌋	uᵃˡ [[all]] [[world]] 
+𒌋 GE₁₄ [[Geo]]s 𒄷𒋛 u₅ 𒌋	uᵃˡ [[all]] [[world]]  
 
-𒄷𒋛 ᵏhu.si #kiššatu cosmos, totality
+𒄷𒋛 ᵏhu.si #kiššatu cosmos, totality  
 
 
-𒂉 dur ≈ 𓈋 toTal < todar 𓎛 𓇳 𓎛 tarata duratio todos
+𒂉 dur ≈ 𓈋 toTal < todar 𓎛 𓇳 𓎛 tarata duratio todos  
 
 𔖞 TALA/TAL total  
 𔖞 kall ka-ru @ LINEAR-A ⇔  
@@ -42,13 +42,13 @@
 
 𓎟 churu "full" @Etruscan cheo@Portugese colmo@Italian толору toloru dolu@Turk тыр tyr 채우다 chae'uda ⇔ total  
 
-𒃻𒃻𒊏 	gar-gar-ra  •garimura ( im plural )
-𒂵𒂵𒊏 ga-ga-ra •gaimura #kumurrû [[com]] total sum
+𒃻𒃻𒊏 	gar-gar-ra  •garimura ( im plural )  
+𒂵𒂵𒊏 ga-ga-ra •gaimura #kumurrû [[com]] total sum  
 
 𒆰𒆷𒌅 	kul-la-tu [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam [[𒆰]]  
 𒆰𒆷𒌅 	all of..., totality  
 
-𐄸 •[[Menge]] ≠ [[total]]
+𐄸 •[[Menge]] ≠ [[total]]  
 
 
 𒃻𒊒𒌨 [[𒆗]] 𒁕𒄉𒈨  
@@ -72,8 +72,8 @@ from tōtus “all, whole, entire”, of unknown origin. Perhaps related to Osca
 ⇔ moribund mortals = man  
 ⇔ totem clan titles  
 
-𒂉 ضَرَطَ ḍaraṭa = toot ≈ tout 
+𒂉 ضَرَطَ ḍaraṭa = toot ≈ tout  
 
-𓋴 𓅓 𓂧 𓏏 𓈅 𓀀 𓏥 | subjects, subordinates | sämtliche Semiten √sym√tota Deutsch
+𓋴 𓅓 𓂧 𓏏 𓈅 𓀀 𓏥 | subjects, subordinates | sämtliche Semiten √sym√tota Deutsch  
 
-𓏲 𓎛 𓏲 𓏏 𓌙 𓀀 𓁐 𓏥 | family, kindred | 𓎛 old tr
+𓏲 𓎛 𓏲 𓏏 𓌙 𓀀 𓁐 𓏥 | family, kindred | 𓎛 old tr  

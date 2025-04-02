@@ -22,4 +22,4 @@
 
 חידקל \ חִדֶּקֶל (khidékel)  
 
-𜞶  𜰄𜞳 white and blue Nile?  [[Euphrat]] and [[Tigris]]
+𜞶  𜰄𜞳 white and blue Nile?  [[Euphrat]] and [[Tigris]]  

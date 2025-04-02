@@ -1,7 +1,7 @@
-# command
+# command  
 
-𒆠𒁁𒀉 ki-be-it
-𒆠𒁁𒀉 Gebot, command
+𒆠𒁁𒀉 ki-be-it  
+𒆠𒁁𒀉 Gebot, command  
 
 [[𓎘]] [[𓎗]] 𒍣𒄫 zi-kir [[decree]]  
 
@@ -30,8 +30,8 @@
 
 𓋴 𓎛 𓌼 𓈖||© command|  
 
-𒅅𒁍𒉌 ig-bu(ni) ≈
-𒀝𒁀𒀀 ag-ba-a gebat "commanded" <> mighty?
-𒀝𒁀𒀀 ag-ba-a Gebot "command" 
-𒋡𒁍 	qa-pu "Gebot" quopt 
-𒋡𒁍 	command, speak, to say 2. to fall down, collapse
+𒅅𒁍𒉌 ig-bu(ni) ≈  
+𒀝𒁀𒀀 ag-ba-a gebat "commanded" ⇔ mighty?  
+𒀝𒁀𒀀 ag-ba-a Gebot "command"  
+𒋡𒁍 	qa-pu "Gebot" quopt  
+𒋡𒁍 	command, speak, to say 2. to fall down, collapse  

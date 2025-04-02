@@ -1,12 +1,12 @@
-𓅱 𓏲 [[𐀸]] 𒌋 𒑱 𒉼 ω 𒉿 •wm Ω 𓍶 
+𓅱 𓏲 [[𐀸]] 𒌋 𒑱 𒉼 ω 𒉿 •wm Ω 𓍶  
 
 [[𓅱]] [[𓍢]] [𓏲](𓏲) •wound 'و' **wa** in arabic is 'und' in German.  
 
 [[𒌑]] [[𒌋]] wa=und : wound [𓏲](𓏲) (plural)  
 
-[[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]] 
+[[𒑱]] [[𒉿]] WA,WE,WI < [[𒉼]]  
 
-w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo   Ϝ ϝ wau 
+w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo   Ϝ ϝ wau  
 W- 𐘮 WA 𐘽•WR 𐘣 WI _ WO / WU  
 
 [[𓌉]] white > letter [waw](https://en.wikipedia.org/wiki/W) 𓎘 𓎗 Y 𐤅 ו 𐡅 V vs Y 𐩺	YODH vs P ᚹ ƿ vs 𓏲 ﻭ ܘ 𐩥 vs qoph 𓎗 𐩤  
@@ -24,7 +24,7 @@ All being the essence of
 [𓏲](𓏲)  ⻙ wéi Faden web 🕸 pu 蹼  
 [𓏲](𓏲)  围 wei wheel < wehr 危 ⻙ 卫 囗  
 [𓏲](𓏲)  尾 wei wedel weTail 包 wuschel < Büschel 把 bǎ  
-[𓏲](𓏲)  wéi < 百	bǎi 100	hundred 百 ≈ 一 [[白]] yī baí	 Wende: 60-120 days?
+[𓏲](𓏲)  wéi < 百	bǎi 100	hundred 百 ≈ 一 [[白]] yī baí	 Wende: 60-120 days?  
 巴 bā 包 bao vs 巳[㔾](㔾)sì/seal/jie 阝  
 把 bǎ bar/bunch/bind/bush/büschel  
 

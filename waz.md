@@ -1,2 +1,2 @@
-[[𓇅]] waz ≈ whites
+[[𓇅]] waz ≈ whites  
 [𓌌](𓌌)  

@@ -1,23 +1,23 @@
 [𓊖](𓊖) Nagar = Sahar sacred holy court!  
 
-𜎂𓊖𜎂 ≈ Nagar ligature in [[Indus]]
+𜎂𓊖𜎂 ≈ Nagar ligature in [[Indus]]  
 
-𓌴𓊖 Nagar 1. Neo-Gar <> Novgorod, New York ( new gorky, newcastle, Neustadt )
-𓈖𓊖 Nagar 1. Nau[[Kar]] <> Naukratis
-𓏌𓊖 Nagar "cultivated place" @ Semitic
+𓌴𓊖 Nagar 1. Neo-Gar ⇔ Novgorod, New York ( new gorky, newcastle, Neustadt )  
+𓈖𓊖 Nagar 1. Nau[[Kar]] ⇔ Naukratis  
+𓏌𓊖 Nagar "cultivated place" @ Semitic  
 
-𓊖 #nwt Novgorod 𒈾𒄖 na-guʳ [[NAGAR]] 𓊖 enclave see [[Uruk]]
+𓊖 #nwt Novgorod 𒈾𒄖 na-guʳ [[NAGAR]] 𓊖 enclave see [[Uruk]]  
 
 𓊖𓈖𓇋𓇋𓏲𓏏  Novgorod 'Niwt' (sic)  
 
-𓏌𓊖 Nagar <> 𒀭𒂗𒆠 ᵈEN-KI Enki Lord of the Earth, creator of mankind, 𒂊𒀀 Ea Ia Aos [[John]]
+𓏌𓊖 Nagar ⇔ 𒀭𒂗𒆠 ᵈEN-KI Enki Lord of the Earth, creator of mankind, 𒂊𒀀 Ea Ia Aos [[John]]  
 
-⚠️ Nagar = Tell Brak ⚠️ 3rd BC Nawar 
+⚠️ Nagar = Tell Brak ⚠️ 3rd BC Nawar  
 
 
-𓆄 𓆄 𓊕 [[𓈸]] Nekhen (Hierakonpolis [[nagar]]) El Kab "Shrine", Goddess Nekhbet •necro-Ba'at  𓇑 𓃀 𓏌 𓏏 <> 𓈖𓏏𓂋𓏯 𓅐 ⲛⲟϣⲉⲣ 
+𓆄 𓆄 𓊕 [[𓈸]] Nekhen (Hierakonpolis [[nagar]]) El Kab "Shrine", Goddess Nekhbet •necro-Ba'at  𓇑 𓃀 𓏌 𓏏 ⇔ 𓈖𓏏𓂋𓏯 𓅐 ⲛⲟϣⲉⲣ  
 
-𓂧𓏇𓇌𓊖𓏌𓅃𓏤 Damanhur! #Dmỉ-n-Ḥr.w ⲡϯⲙⲓⲛ̀ϩⲱⲣ [π]]Tīminhōr
+𓂧𓏇𓇌𓊖𓏌𓅃𓏤 Damanhur! #Dmỉ-n-Ḥr.w ⲡϯⲙⲓⲛ̀ϩⲱⲣ [π]]Tīminhōr  
 
 𓊖 𒉄 ⋍ 𒈾𒄖 na-guʳ [[NAGAR]] Novgorod [[𓊖]]  
 
@@ -57,6 +57,6 @@ East of the mound lies a dried lake named "Khatuniah" which was recorded as "Lac
 
 𒈔 4*LU ⇔ [[Kur]]u? ([[𒇽]] Lu = Leute / •Roman?)  
 
-# NAGAR ≈ Burg (wooden city)
-𒉄 NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār "carpenter" 
-𒉄 bulug₄ •burug بورغو burgu պուրղու burğu бырау bıraw Bohrer "drill" !
+# NAGAR ≈ Burg (wooden city)  
+𒉄 NAGAR נגר ܢܰܓܳܪܳܐ naggārā נַגָּרָא nagārā nagoro نجار naggār "carpenter"  
+𒉄 bulug₄ •burug بورغو burgu պուրղու burğu бырау bıraw Bohrer "drill" !  

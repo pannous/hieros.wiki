@@ -1,10 +1,10 @@
-# Akkad 𒌵
+# Akkad 𒌵  
 
 𒀀𒂵𒉈𒆠  a-ga-de3{ki} Akkad  
 
-𒀝𒅗𒁲𒅎  Ak-ka-di-im ( 𒌦 mât nation / land )
+𒀝𒅗𒁲𒅎  Ak-ka-di-im ( 𒌦 mât nation / land )  
 
-[[Akkadian]]
+[[Akkadian]]  
 
-[[akkadian.txt]] dictionary
+[[akkadian.txt]] dictionary  
 

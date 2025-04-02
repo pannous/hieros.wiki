@@ -32,5 +32,5 @@ There is a continuum of regional ethnonyms in EHG territory:
 Sai 塞 Old [Chinese](china): *sˤək  
 Iskuzai, or Askuzai  
 
-𓏏 𓅜 𓐍 𓏳 𓏳 𓀭 | horizon-dweller | Tocharier Tekher Tech… ? @ Bronze age collapse?
+𓏏 𓅜 𓐍 𓏳 𓏳 𓀭 | horizon-dweller | Tocharier Tekher Tech… ? @ Bronze age collapse?  
 

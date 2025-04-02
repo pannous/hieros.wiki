@@ -1,8 +1,8 @@
 [𓐙](𓐙)  
 [[𒆤]]  
-[[𒆳]] KUR MAT medina
+[[𒆳]] KUR MAT medina  
 
-𐎎𐎉𐎚 mṭt Matte mat mbeṭt [[bed]]  [[ambi]]
+𐎎𐎉𐎚 mṭt Matte mat mbeṭt [[bed]]  [[ambi]]  
 
 𓐕 𓈖 𓐡 | mat | ⇔ mortis 𓅓 𓐕 𓏏 ⇔ 𓏱  
 
@@ -32,6 +32,6 @@
 
 [[𐎎]][[𐎉]][[𐎚]] mbeṭt Bett/[[Mat]]te מיטה מִטָּה  
 
-𒄑𒈠𒀠𒌈;𒄑𒈠𒀀𒀠𒌈  ĝeš ma-al-tum;ĝeš ma-a-al-tum mayaltum “bed” maˡt > mat
+𒄑𒈠𒀠𒌈;𒄑𒈠𒀀𒀠𒌈  ĝeš ma-al-tum;ĝeš ma-a-al-tum mayaltum “bed” maˡt > mat  
 
-mats made from tamarisk twigs
+mats made from tamarisk twigs  

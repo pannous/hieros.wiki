@@ -44,25 +44,25 @@ word | meaning | preserved variants
 𓎼 𓂋 𓀁 | silence | خَرِسَ ḵarisa خرس ḵiris kluss χαλάω khaláō խաղաղ xałał chalāre [[calm]]  ⇔  
 𓎼 𓂋 𓍅 𓀁 | lie |  خَرَسَ ḵarasa греша́ grešá ცრუ cruˣ ⇔  غَلَط ḡalaṭ гӏалат ग़लत galat għelt ღალატი ɣalaṭi ղալաթ  
 𓋴 𓅱 𓎛 𓏏 𓆱 | coffin | صُنْدُوق ṣundūq  
-𓊶 𓊪 𓊋 𓀀 | cover | kâphâ חפף 𓊶 
+𓊶 𓊪 𓊋 𓀀 | cover | kâphâ חפף 𓊶  
 𓊶 𓊪 𓏏 𓊮 | Kyphi incense | कपि kapi incense ⇔ καπνός smoke ⇔  Kaffee  
 𓐍 𓆑 𓂝 [[𓂬]] 𓏤 | fist | χούφτα > γροθιά אגרוף g-r-p ⇔ grab carpe capture  
 𓎡 𓆑 𓄿 𓄖 | back, (be)hind | خَلْفَ ḵalfa ⇔ خ ل ف ḵ-l-f •ḫalap halb 𓄂…𓄖  
 𓃀 𓂓 𓇳 𓏭 | tomorrow, morning | •bvokara בֹּקֶר / בוקר bóker bwaker Wecker wake  
-𓃹 𓈖 𓃀 𓆰 | flower, plant | نَبَات [na](article)bāt ⇔ 𓅘 𓎛 𓃀 𓏏 𓆸 bud 𓆹 phyt 
-𓈖 𓊪 𓂋 𓇋 𓇡 | grain | نَفَقَ nafaqa!  => 𐭭𐭠𐭯𐭪 nāfag = Nabel 𓂋 
+𓃹 𓈖 𓃀 𓆰 | flower, plant | نَبَات [na](article)bāt ⇔ 𓅘 𓎛 𓃀 𓏏 𓆸 bud 𓆹 phyt  
+𓈖 𓊪 𓂋 𓇋 𓇡 | grain | نَفَقَ nafaqa!  => 𐭭𐭠𐭯𐭪 nāfag = Nabel 𓂋  
 𓈖 𓊪 𓅮 𓄿 𓅱 𓏥 𓏲 | umbilical cord | 𐭭𐭠𐭯𐭪 nāfag नाभि nā́bhi Nabel𓏲 PIE: h₃nobh-ilos  
 𓃀 𓅮 𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋 | lake | bairkati Arabic 'Birket' !! بركة vs البحيرة  
-𓐍 𓋴 𓍙 𓆑 | opponent | خَصْم ḵaṣm <> chasm +++
+𓐍 𓋴 𓍙 𓆑 | opponent | خَصْم ḵaṣm ⇔ chasm +++  
 
-Akkadian being a Semitic language, the correspondences are countless:
+Akkadian being a Semitic language, the correspondences are countless:  
 𒁕𒁍 | da-buʳ | the [[Bear]] | דבא debā  
 𒂊𒋛𒇻 |	ᵍe-se-lu | أَشَلَّ ʾašalla | paralyze  
 𒅕𒁍 	ir-bu | locust | אַרְבֶּה arbé  
 𒅕𒁀 	er-ba | [[𓊖]] 40 | ኣርባዓ ʾarbaʿa ארבעין arb‘īn  אַרְבָּעִים arba'ím  
-…
+…  
 
-Egyptian being an Afroasiatic language, the correspondences are many:
+Egyptian being an Afroasiatic language, the correspondences are many:  
 𓂋 𓂧 𓂾 | steps | د ر ج	d-r-ʒ	step ⇔ Trab, direction  
 𓂋 𓐍 𓏏 𓂝 | wash (clothes) | רָחַץ rakháts رَحَضَ raḥaḍa ⇔ rect… reinige rags ر ح ض r-ḥ-ḍ رَجِسَ rajisa dreck  
 𓎛 𓆑 𓄿 𓅂 𓆙 | snake| Hafa أَفْعَى ʾafʿā חויא ḥewyā  
@@ -71,11 +71,11 @@ Egyptian being an Afroasiatic language, the correspondences are many:
 
 preserved proper nouns:  
 𓃀 𓅮 𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋  lake ‘bairkati Arabic ‘Birket‘ !! بركة vs البحيرة  
-𓃀 𓅮 𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋 Birket example of very shallow reading! 
+𓃀 𓅮 𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋 Birket example of very shallow reading!  
 
 also see [[wanderwort]]  
 
-# Many Sumerian and Akkadian words found their way into Semitic branches almost unchanged:
+# Many Sumerian and Akkadian words found their way into Semitic branches almost unchanged:  
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
 𒌑𒌋𒌋𒁺	šam-man-du šamandar شَمَنْدَر  𒌑𒄢𒁯 u₂ sumun-dar 𒌑𒇰𒊬𒊬 sumundar "beetroot"  
 𒆠𒋢𒇻𒂠𒃻	KI.SU.LU.EŠ₂.GAR	kisu'luešgar جيش gēš لشکر laśkar ლაშქარი laškari leşker "army"  
@@ -86,16 +86,16 @@ also see [[wanderwort]]
 𒉏𒊒 nim-ru 𒊊𒌉 nemur  נִמְרָא nimrā 𓃮 “leopard”  𓌳 𓅱 𓃬 •nwmrw  
 𒈠𒁖𒆪 madakku مِدَقَّة midaqqa "pestle"  
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
-𒐊𒈾𒀝𒆠𒋢 inakisuʳ اِنْكَسَرَ inkásar (cut off) ⇔ Kaiser Schnitt 
+𒐊𒈾𒀝𒆠𒋢 inakisuʳ اِنْكَسَرَ inkásar (cut off) ⇔ Kaiser Schnitt  
 
-# Egyptian words in Hebrew
+# Egyptian words in Hebrew  
 𓎛 𓃀 𓋴 𓋳 hrbs > halbis yalbis להלביש lehalbish يلبس "clothe"  
-𓅓 𓂠 𓈗 | waters | מים maim 
-𓋴 𓐪 𓂧 𓀀 | sail | שייט shiyét שַׁיָּט shayat שיט shait' 
-𓈙 𓈖 𓆓 𓏏 | Nile acacia tree | šanṭu سَنْط sanṭ •shindta > שטא שִׁטָּה shittah acacia < tasent @ Berber
-𓋴 𓍑 𓏏 𓅱 𓋩 ≈ 𓂭 𓅱 𓏏 𓍶 | signet, seal | #ḏbꜥwt “signet” טַבַּעַת tabá'at 
+𓅓 𓂠 𓈗 | waters | מים maim  
+𓋴 𓐪 𓂧 𓀀 | sail | שייט shiyét שַׁיָּט shayat שיט shait'  
+𓈙 𓈖 𓆓 𓏏 | Nile acacia tree | šanṭu سَنْط sanṭ •shindta > שטא שִׁטָּה shittah acacia < tasent @ Berber  
+𓋴 𓍑 𓏏 𓅱 𓋩 ≈ 𓂭 𓅱 𓏏 𓍶 | signet, seal | #ḏbꜥwt “signet” טַבַּעַת tabá'at  
 
-# Egyptian locations
+# Egyptian locations  
 Many Egyptian locations have their names derived from ancient names:  
 دمنهور Damanhour  𓂧 𓏇 𓇋 𓇋 𓊖 𓏌 𓅄 domain horu "House/City/Settlement of Horus" ⲡϯⲙⲓⲛ̀ϩⲱⲣ תמנחור Temenkhūr  
 ابو صير Abu Sir 𓉐 𓏤 𓊨 𓁹 𓀭 Abode Osiris'  

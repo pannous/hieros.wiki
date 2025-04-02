@@ -1,4 +1,4 @@
-# šešig SHESHIG sešu ligature modifier ≈ [[gunu]]
+# šešig SHESHIG sešu ligature modifier ≈ [[gunu]]  
 
 four dash 𒁹 in two pairs 𒑊 𒈫 𒐖  𒀹𒀹 𒍻𒍻  
 or four u 𒌋 in two pairs 𒎙 𒎙  ≈ 𒌐  
@@ -7,7 +7,7 @@ or four u 𒌋 in two pairs 𒎙 𒎙  ≈ 𒌐
 
 𒀾 ⋍ 𒑓 ⋍ [[𒆦]] ⋍ [[gunû]] ⇔ 𒋗 šu 𒀼  ⇔ [[tenu]] [[nutillu]]  
 𒁺 		𒁽  	DU šešig GIR 𓂻 RIM run  
-𒇽   𒈕    LU šešig => RIN₅
+𒇽   𒈕    LU šešig => RIN₅  
 𒈗 	𒈚  	LUGAL šešig [[shar]] 𓇑 => 𓇓 sultan  
 𒉈 		𒉋  	NE šešig bí/BIL => GIBIL 𓍒 => 𓍑 𓊮 ?  
 𒌨 		𒌪  	UR šešig DUL => 𓂧𓂋𓄛 •Tier  𓄜 => 𓄛  
@@ -16,13 +16,13 @@ or four u 𒌋 in two pairs 𒎙 𒎙  ≈ 𒌐
 𒉈 		𒉋 		NE šešig  
 𒀠 		𒀧   AL×ŠE  
 
-# own name
+# own name  
 𒈱  𒋞  	SIG4  
 𒂍  	𒆍 		káᵗ  
 𒌋     𒐴     BURU  
 𒉅  	𒉆   BIR5 ⇔ 𒄷  
 
-# other
+# other  
 𒍜 ≈ 𒊮𒀖𒌋 · 𒅕 [[šešig]] [[𒎙]]  
 
 

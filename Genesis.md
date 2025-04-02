@@ -73,4 +73,4 @@ Gneiss [𓈙](𓈙) gnost 𓈙𓈙𓉐 nest / know
 
 𒁺 Gon gin Gehen  
 
-𒀾𒆲 as-kun sagen causeᵍ [[s]]gene
+𒀾𒆲 as-kun sagen causeᵍ [[s]]gene  

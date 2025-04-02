@@ -13,12 +13,12 @@
 𒄯 𒁀 𒋗 ḫur -baʳ -šu | hoar frost  
 𓎛  𓁷 𓂋 ḫair-ob-arse | horror / fear  
 
-𒅖 ≈ 𒁀·𒋗
+𒅖 ≈ 𒁀·𒋗  
 
-𒅖 saḫar sehorror [[terror]] [[horror]]
-𒅖 saḫar the hor-frost
-𒅖 saḫar soil, earth, dust, dirt •sahara clay
+𒅖 saḫar sehorror [[terror]] [[horror]]  
+𒅖 saḫar the hor-frost  
+𒅖 saḫar soil, earth, dust, dirt •sahara clay  
 
-𒄉 ul₄ 𒉡 ul₂ 𒄒 ulul 𒃷	ulul₂ in yallah < [[horror]] "terror"
+𒄉 ul₄ 𒉡 ul₂ 𒄒 ulul 𒃷	ulul₂ in yallah < [[horror]] "terror"  
 
-𓈖 𓂋 𓅱 𓅐 𓀜 𓏪 | fear, dread, disturbance | ⲉⲛϩⲟⲩⲣ <> en-[[horror]] 𓈖 𓂋 𓆂 𓂡  ⲛϩⲟⲩⲣ 
+𓈖 𓂋 𓅱 𓅐 𓀜 𓏪 | fear, dread, disturbance | ⲉⲛϩⲟⲩⲣ ⇔ en-[[horror]] 𓈖 𓂋 𓆂 𓂡  ⲛϩⲟⲩⲣ  

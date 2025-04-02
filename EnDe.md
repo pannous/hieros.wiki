@@ -172,7 +172,7 @@ into
 nobody	xx  
 again|auch ein?  
 
-### unresolved
+### unresolved  
 there must be a better partner?:  
 die	tot  
 soon	Sonne?  
@@ -487,8 +487,8 @@ guilty	schuldig!!
 race	rase  
 chicken	Kücken  
 
-# Winter
-𒂗𒋼𒂗 en-te-en
-𒂗𒋼𒈾 en-te-na
-𒉉    enten
-Ende < Wende > Winter
+# Winter  
+𒂗𒋼𒂗 en-te-en  
+𒂗𒋼𒈾 en-te-na  
+𒉉    enten  
+Ende < Wende > Winter  

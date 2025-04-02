@@ -1,4 +1,4 @@
-## CUT ⇔ [[CHOP]] ϣⲱⲡ
+## CUT ⇔ [[CHOP]] ϣⲱⲡ  
 
 [[𒃰]] GAD [[cut]] coat Kleid 𓋮 𓋳 garment  
 
@@ -22,7 +22,7 @@
 𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shirîkhân™ Schirkan™ शेर śer sher ⇔ Schere שערער sherer  
 𓌳 SIC 𓌳 𓄿 𓇋 𓃬 shachal رش shachats 𓌳 ⇔ cut  
 
-𓂧 𓊃 𓌪 | flint | კაჟი ḳaži cuts ≈ چخماق čaxmâq चक़मक़ caqmaq चकमक ચકમક cakmak kovakő
+𓂧 𓊃 𓌪 | flint | კაჟი ḳaži cuts ≈ چخماق čaxmâq चक़मक़ caqmaq चकमक ચકમક cakmak kovakő  
 
 𓄚 σκⁿ sek:cut 𓄚 schneid- => skin / hide  
 
@@ -46,7 +46,7 @@ CNIT 𒃰 cut Schneider 𒃱	kinda	barber, hairdresser #gallābu 𒅅 GAL = 𓌳
 
 cut => quit 𒆠𒌓𒁺	ki-e₃	ki'e quitte "exit"  
 
-# 𓍶 𓋪 𓃉
+# 𓍶 𓋪 𓃉  
 𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त "hole" < कृत् kṛt "cut"  
 𓃉 𓋪 Kreis *krītaną “to scratch ; carve” κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos  
 
@@ -73,7 +73,7 @@ over a thousand words with √CUT root, with sub-clusters in all [[Eurasian]] la
 
 𔕿 #culter knife  𔕺𔕻𔕼𔕽𔕾𔖀𔖁  
 
-# (under)cut ⇔ reduce (lower) :
+# (under)cut ⇔ reduce (lower) :  
 𓌨𓂋 ϧⲁⲧⲁⲣ⳼ katar κατά katá κάτω káto cata- (ϧ Khai) ʱunder, downwards  
 𓌨𓂋 ϧⲁⲧⲁⲣ⳼ ϧⲁ- ϧⲁⲣⲟ⳼ hinter ᵏunder [[𓌨]] care ⇔ [[ante]]  
 
@@ -165,7 +165,7 @@ Schneide [[Scheide]] sheat sheathe 𓄞
 𓋴 𓇮 𓂧 𓌪 | sharp | sắc@Vietnam  
 
 
-# [[scrit]] script
+# [[scrit]] script  
 𓎡 𓄿 𓏏 𓀁 | plan | خِطَّة ḵiṭṭa, خُطَّة ḵuṭṭa خطة ḵeṭa +++ root خ ط ط •ḵ-ṭ-ṭ carving etc  
 𓎡 𓄿 𓏏 𓀁 | thought | चित्त citta +++ PIE √kʷeyt- “to notice” ⇔ विचार vicār  пікір pikir  
 𓎡 𓄿 𓏏 𓀁 | plan | [[causative]] σχέδιο schédio schedule schedula σχέδη skhédē “papyrus strip / leaf”  
@@ -221,7 +221,7 @@ Ktt 𓐍 𓏏 𓏏 pluck, cut
 Sectio secundo second 2 vs  
 Sectio sex sechs six 6 六 VS Lösen [[LYS]] 六 reissen?  
 
-𓋳 segment 𒋠 ŠÍG ≈ 𒆥 šig Zeug [[𓋳]] wool ≈ "garments" √sec [[cut]]
+𓋳 segment 𒋠 ŠÍG ≈ 𒆥 šig Zeug [[𓋳]] wool ≈ "garments" √sec [[cut]]  
 
 cut 切 qie ⇔ kou 口 carve 刻 ke 口 kuhle hole  
 
@@ -237,7 +237,7 @@ ut < hit < weṭ < wwəŧ < gʷt 𓎡 𓏏 𓎡 𓏏 𓏴 𓂡 hit < [[cut]] ⇔
 𓎛 𓆰 𓈖 𓏏 𓈙       swampy lake, watercourse    chemp ⋍ swamp / ⇔ / Kanal! :  
 𓎛 𓆰 𓈖 𓏏 𓏯 𓈘 𓈇       swampy lake, watercourse  
 
-# ⋍ slaughter
+# ⋍ slaughter  
 𓋴 𓆑 𓏏 𓌪 𓀜 | slaughter | 𓆑 > lui lach  
 𓊃 𓆑 𓏏 𓌪 𓀜 | slaughter | Schnitt ⇔ [[cut]]  
 𓈙 𓂝 𓏏 𓌪 𓏥 | slaughter | 𓂝 > L (Elle)  
@@ -287,13 +287,13 @@ slice”, kāt n. “round piece of sugar cane cut off”, kātlī f. “slice�
 
 குத்து kuttu "pierce"  
 
-𒄿𒈾 𒀝𒆠𒋢 i-na ak-ki-su ent¬cuts EinSchnitt
-𒄿𒈾𒀝𒆠𒋢 inakisuʳ اِنْكَسَرَ inkásar <> Kaiser Schnitt
-𒄿𒈾𒀝𒆠𒋢 cut-off
-<>
-𒀉𒋫 𒆠𒅖 it-ta ki-is through-cuts
-𒀉𒋫𒆠𒅖 ittakis
-𒀉𒋫𒆠𒅖 cut (through?)
+𒄿𒈾 𒀝𒆠𒋢 i-na ak-ki-su ent¬cuts EinSchnitt  
+𒄿𒈾𒀝𒆠𒋢 inakisuʳ اِنْكَسَرَ inkásar ⇔ Kaiser Schnitt  
+𒄿𒈾𒀝𒆠𒋢 cut-off  
+⇔  
+𒀉𒋫 𒆠𒅖 it-ta ki-is through-cuts  
+𒀉𒋫𒆠𒅖 ittakis  
+𒀉𒋫𒆠𒅖 cut (through?)  
 
 
 𓆑 𓂧 𓈎 𓍢 | sever, divide, part | قَطَعَ qaṭaʕa kitkeä katkaista cut reverse  

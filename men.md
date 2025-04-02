@@ -2,7 +2,7 @@
 
 𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ  
 
-[[𓄣]] -men noun-forming suffix ⇔ manner [[ment]] [[𒈨𒌍]] mes e.g. bitumen 
+[[𓄣]] -men noun-forming suffix ⇔ manner [[ment]] [[𒈨𒌍]] mes e.g. bitumen  
 
 𒉌 •nait < •mat •mãt < #mindê in 𒂍𒉌𒂶 por.mat.gara > formatgeria √ferment ☑  
 
@@ -29,6 +29,6 @@
 𒈨𒁲𒇻 	me-de-lu  
 𒈨𒁲𒇻 	bar, bolt  
 
-# [[manner]]
+# [[manner]]  
 
 𒁍𒉡 	bu-nu | appearance, face | φαινό in phenomena φαινόμενον phenomenon  

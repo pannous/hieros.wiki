@@ -1,8 +1,8 @@
-# as 𒀸
+# as 𒀸  
 
-COMBINING LOW LINE BELOW	̲ underline
+COMBINING LOW LINE BELOW	̲ underline  
 
-𒀸 aš ≈ 𒀀𒈾 ana "… as …"
+𒀸 aš ≈ 𒀀𒈾 ana "… as …"  
 𒍗 uš  
 𒀾 aš ASH2 eš ⇔ 𒁹 𒋗  
 𒐋 aš [[6]] numbers  

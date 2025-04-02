@@ -1,6 +1,6 @@
-𒈾 𒎎
+𒈾 𒎎  
 
-# na 𒈾 𓇑 ≠ 𓇓
+# na 𒈾 𓇑 ≠ 𓇓  
 
 N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐙊•NO 𐘯 NU  
 n- 𐀙 na 𐀚 ne 𐀛 ni 𐀜 no 𐀝 nu  

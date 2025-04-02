@@ -1,8 +1,8 @@
-𓅓 [[𒄷]] mušen Musen 󲎘 ma
-[[𓅓]] [[𓆲]] 𓅱 ?
-[[𓐝]] #M ≈ ⵎ M @ Berber
+𓅓 [[𒄷]] mušen Musen 󲎘 ma  
+[[𓅓]] [[𓆲]] 𓅱 ?  
+[[𓐝]] #M ≈ ⵎ M @ Berber  
 [[𓐝]] #M imper… mǣre mere (border, part)  
-[[𓐛]] #im 𓐛 ≈ م m 𐀖 mi mǣre mere (border, part) 
+[[𓐛]] #im 𓐛 ≈ م m 𐀖 mi mǣre mere (border, part)  
 [[𓐙]]	#mAa  
 [[𓆎]]	 #km  
 [[𓄱]] [[𓄰]] 𓍕  󴬱 󴭌 gamma @ mammal [[mast]] vs 𓌢 𓄥 [[com]] sym syn  
@@ -10,15 +10,15 @@
 [[𓁹]]  
 [[𒈱]] 𒋞 MURGU ⇔ मार्ग mārga (road) [march] δρόμος drómos ⇔ Meer?  
 [[𓈗]] ⲙⲱⲟⲩ ⲙⲱⲩ 𓈖  
-[[𓏠]] [[main]]
-[[𒈹]] M mim₂
-[[𓏶]] mark
+[[𓏠]] [[main]]  
+[[𒈹]] M mim₂  
+[[𓏶]] mark  
 
 m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
 
 𐤌 	Mem 	mēm 	water 	m [m] 	𓈖 	מם 	ܡ 	ﻡ 	𐩣 	መ 	Μμ 	Mm 	Мм 𐎎𐎍 meri@Ugarit  
 𒈨  
-𐎶
+𐎶  
 
 MA  |   S    | Meaning  
 -   |   - |    -  
@@ -43,7 +43,7 @@ MI2 |   [[𒊩]]   |  Minne
 MIN |   [[𒈫]]   |  [[men]]  
 MIN3    |   [[𒌋𒌋]] |   moons  
 MITUM2  |   [[𒆪𒅂]]  
-MÛ  |   [[𒀀]] | 𒀀𒁍𒄷 owl! [[𓅓]] 
+MÛ  |   [[𒀀]] | 𒀀𒁍𒄷 owl! [[𓅓]]  
 MU  |   [[𒈬]]    | my  
 MU2 |   [[𒊬]]   |  home  
 MUD |   [[𒄷𒄭]]  |  [[musen]] [[𓅓]]  

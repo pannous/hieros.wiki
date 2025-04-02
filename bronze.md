@@ -5,17 +5,17 @@
 𓃀 𓈞 𓄑		consisting of bronze	brunnze = bronze ☑*2 ++  
 𓃀 𓈞 𓄑		bronze brazzen brunnze	⇔  
 
-𒌓 𒊕 𒁇 zabar  bronze [[permuted]] ⇔ [[bright]] [[pure]]
-𒆉𒁇	 zabar₃ bronze [[permuted]]
+𒌓 𒊕 𒁇 zabar  bronze [[permuted]] ⇔ [[bright]] [[pure]]  
+𒆉𒁇	 zabar₃ bronze [[permuted]]  
 
 𒍏 urud : **Erz** 𓋹 (copperz)  
 𒍐 urud : red-copper-**[[rod]]** [[𓈘]] [[𓈐]]  
 
-𒍏 ᵇURUD •burũds bronze ≈ brand in 
-𒍏 𒋛𒅎𒁕 SI-IM-DAˡ brand symbol 
-𒍏 𒋛𒅎𒁕 QA-IM-DA  chamizo   "brand, branding mark"  (𒋛 qarnu ᶜHorn)
+𒍏 ᵇURUD •burũds bronze ≈ brand in  
+𒍏 𒋛𒅎𒁕 SI-IM-DAˡ brand symbol  
+𒍏 𒋛𒅎𒁕 QA-IM-DA  chamizo   "brand, branding mark"  (𒋛 qarnu ᶜHorn)  
 
-𒀜𒄬 ᵖadḫał пӑхӑр păh̬ăr "copper" 
+𒀜𒄬 ᵖadḫał пӑхӑр păh̬ăr "copper"  
 
 𓋹 𓏤 𓈔 | mirror  
 

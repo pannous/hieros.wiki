@@ -1,9 +1,9 @@
-𒃲 [[𒃲]] [𓅨](𓅨)[𓅪](𓅪) vor fore- former 
-𒅅 GAL ĝal2
+𒃲 [[𒃲]] [𓅨](𓅨)[𓅪](𓅪) vor fore- former  
+𒅅 GAL ĝal2  
 𒉣𒈨 ABGAL sage  
 
-𓅱 pollo pollino pollito 🐥 🐣 
-🐔 gallo 🐤 gallina
+𓅱 pollo pollino pollito 🐥 🐣  
+🐔 gallo 🐤 gallina  
 
 GU  [[𒄖]]  
 GAL2    [[𒅅]]  ĝal2  gál  
@@ -14,11 +14,11 @@ GALAM   𒃴  [[𒃲]] gal.um height
 GALGA   𒃌  
 ĜIŠGAL  𒍇  
 
-𒃲 gal
-𒄖𒆷 gu-la
-𒄖𒌌 gu-ul
-𒃲𒃲 gal-gal
-𒆪𒌌	 ku-ul	big	(to be) big, great
+𒃲 gal  
+𒄖𒆷 gu-la  
+𒄖𒌌 gu-ul  
+𒃲𒃲 gal-gal  
+𒆪𒌌	 ku-ul	big	(to be) big, great  
 
 𒄫𒄀𒇻 	gir-gi-lu  
 𒄫𒄀𒇻 	a bird  

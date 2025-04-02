@@ -4,7 +4,7 @@ Rhein Rhône ῥεῦμα rheûma > 𒈝 LUMᵃ “stream, flow”
 
 𓆛 ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα arrain @ basque  
 
-Rioni რიონი main river of Georgia Φᾶσις Phᾶsis
+Rioni რიონი main river of Georgia Φᾶσις Phᾶsis  
 
 Urin urine urina οὖρον oûron ⇔ Lithuanian jūra “sea” वार् vār “water” Avestan 𐬬𐬀𐬭 var, “rain” [[𓂻]]  
 
@@ -14,6 +14,6 @@ Urin urine urina οὖρον oûron ⇔ Lithuanian jūra “sea” वार् 
 𓂋 𓈖 [[𓍷]] in Erinnerung bleiben heisst im Fluss bleiben  
 
 𒀀𒇉 A.ENGUR νv.r /nāru/ [[𓈖]] نهر nahr  𐎐𐎅𐎗 nhr ܢܲܗܪܵܐ nahrā ⇔ Mare/[[Rhein]]  ( river watercourse canal)  le חידקל  
-𒀀𒀭𒎌 #zunni 𓇶 snow rayn rain 𓇲 Schauer shower 𓇶  <> Rhein
+𒀀𒀭𒎌 #zunni 𓇶 snow rayn rain 𓇲 Schauer shower 𓇶  ⇔ Rhein  
 
-𒊏 rah₂ 𒊏𒄴 ra-ah ῥυθμός rhythm "beat" ῥέω rhéō “flow” <> [[ride]]
+𒊏 rah₂ 𒊏𒄴 ra-ah ῥυθμός rhythm "beat" ῥέω rhéō “flow” ⇔ [[ride]]  

@@ -1,6 +1,6 @@
 see [[phyto]]  
 
-𒈦 MAŠ ≈ 木树 mùshù ≈ bush in 𒄑𒈦 "plant"
+𒈦 MAŠ ≈ 木树 mùshù ≈ bush in 𒄑𒈦 "plant"  
 
 𒇡 bul5 “plant” ⇔ 𒆸 ≈ 𓊪 in 𒇥 PÚ "pool"  
 
@@ -8,8 +8,8 @@ see [[phyto]]
 
 𒌑𒀀𒀀𒋙	u₂ a-bu4-šu₂ abušu bush, plant		#amᵇuššu  
 
-𒃷 𒊺 gana₂še ganše	 genesis  "plant"
-𒃷𒊺𒊬 gana₂še sar
-𒃷𒊺𒊬	  gan₂še sar	
+𒃷 𒊺 gana₂še ganše	 genesis  "plant"  
+𒃷𒊺𒊬 gana₂še sar  
+𒃷𒊺𒊬	  gan₂še sar  
 
 

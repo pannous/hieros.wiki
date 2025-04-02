@@ -1,4 +1,4 @@
-[[𒄴]] ≈ [[𓐍]] in 𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl <> kala [[black]] color <> chroma
+[[𒄴]] ≈ [[𓐍]] in 𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl ⇔ kala [[black]] color ⇔ chroma  
 
 https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian  
 
@@ -44,9 +44,9 @@ well attested color words:
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | ≈ granit 🟨!  
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | ⋍ ξανθός xanthós Ξανθός ⇔ citron κίτρινος ˈcitrinos ≈ •quintron Quittengelb +++  
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | kholid > gold / kholbid > gelb  
-🟦 𓈖 नील nīl “blue” 🐃 𓈖 [[negro]] <> black
-🔵 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥 | blue, blue-black (of hair) | 𓃀 𓂧, 𓃀 𓆓 > black, blue
-⚫ 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 | blue, blue-black, lapis lazuli |
+🟦 𓈖 नील nīl “blue” 🐃 𓈖 [[negro]] ⇔ black  
+🔵 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥 | blue, blue-black (of hair) | 𓃀 𓂧, 𓃀 𓆓 > black, blue  
+⚫ 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 | blue, blue-black, lapis lazuli |  
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
 𓐍 graun Green color chlora [𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍](𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
 [𓐍](𓐍) [[gray]] grau char kara  > color kala كحال хура chrome  
@@ -70,7 +70,7 @@ well attested color words:
 𓆄 shu yellow+green schur/jaun ^^  
 𓇌 𓇋 [green 𓆅] vs 𓏭 baby blue flieder fiedern  
 
-# 𒍨 ZIB₂ The seven colors:
+# 𒍨 ZIB₂ The seven colors:  
 [[𒌓]] (babbar) bright white  
 [[𒈪]] (giggi) gray black  
 [[𒋜]] (su₄ /su/) shining red / hand brown  
@@ -260,15 +260,15 @@ Conclusion: Colors are strongly linked with metals, fruites, ores and celestial 
 𒁇𒈬 	bar-mu bunt  
 𒁇𒈬 	multicolored, variegated  
 
-# Universal colors
+# Universal colors  
 Some colors are intrinsically universally connected to colors.  
 These connections are often found in words:  
 
-# SUN  red-orange-gold-yellow-white-bright
-𓇳 RAᵈ ≈ red 日 rì radiant ἀργός ṛjrá shining 
+# SUN  red-orange-gold-yellow-white-bright  
+𓇳 RAᵈ ≈ red 日 rì radiant ἀργός ṛjrá shining  
 ☼ Sára™ सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 "sun" sary sarı™ "yellow" ⇔ sárga vs sar=green  
 ☼ Sára ≈ шара улаан šara ulaan "orange" цӏеран бос c̣eran bos  
-☼ Sára™ ≈ 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 sśafra 𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 zafrā ዘፍራ "yellow, white, bright" swift 
+☼ Sára™ ≈ 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 sśafra 𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 zafrā ዘፍራ "yellow, white, bright" swift  
 𒌓 Šamaš 𒀭𒌓 ≈ shimmer ≈ sun  
 𒌓 Šamaš ⇔ 𒅆𒅎𒌈 ši-im-tum šimtu simṭu šindu 𒅆𒅎𒌈 𒅊 /šindu arqu/ “yellow paint”  
 🌞 sun ≈ σανδαράχη sandarákhē σανδαράκινος sandarákinos "orange"  
@@ -284,19 +284,19 @@ These connections are often found in words:
 𒌓 PAR PER PIR ≈ purpur purple ?  
 𒌓 PAR PER PIR ≈ بردقاني burdʾāni "orange" ܦܘܼܪܬܩܵܠܵܐ purtqala @ portugal ƒ  
 
-# SKY shine-white-gray-blue-black
+# SKY shine-white-gray-blue-black  
 
-# CLOUD white-gray-blue-black
+# CLOUD white-gray-blue-black  
 𓈎 𓂋 𓊡 ≈ gray  
 
-# WATER white-blue-green … trüb-black
+# WATER white-blue-green … trüb-black  
 water ≈ white  
 water ≈ verd (green) ?  
 
-# grass green-yellow
+# grass green-yellow  
 grass ≈ green  
 
-# tree green-yellow-white red-brown-black …
+# tree green-yellow-white red-brown-black …  
 
 
 nur ⇔ narange orange ?  
@@ -304,19 +304,19 @@ nur ⇔ narange orange ?
 
 
 
-𒍠 ZAG 色 sáik ZA₃ 色 sè szín ; color, colour, paint
+𒍠 ZAG 色 sáik ZA₃ 色 sè szín ; color, colour, paint  
 
-𒍠 ZAG Zeugnis "sign" "token" 
+𒍠 ZAG Zeugnis "sign" "token"  
 
-𒍠 ZA₃ 𒍦 zib #şibbu צֶבַע zéva (color) Ziffer tēafor (paint) *taubrą (“magic”)
+𒍠 ZA₃ 𒍦 zib #şibbu צֶבַע zéva (color) Ziffer tēafor (paint) *taubrą (“magic”)  
 
-𒍠 #šimtu סִימָן simán semn semantic [[sign]] (mark) 𓊗 •śimpti 𓊃 𓊪 𓊗 šimᵖti 𒋆𒋾 sami "color"
+𒍠 #šimtu סִימָן simán semn semantic [[sign]] (mark) 𓊗 •śimpti 𓊃 𓊪 𓊗 šimᵖti 𒋆𒋾 sami "color"  
 
 
-𒍠 ZA₃ 𒍦 zib #şibbu צֶבַע zéva (color) √dye < √dip > ṣip
-Akkadian 𒍝𒁍𒌑 (/ṣabû/, “to soak, to bathe”) <> soup soap
-Arabic صَبَغَ ṣabaḡa, “to dye”
-Aramaic צְבַע ṣəbaʿ, “to dip, to dye”
-Ge'ez ጸብኀ ṣäbḫä, “to dip” 
+𒍠 ZA₃ 𒍦 zib #şibbu צֶבַע zéva (color) √dye < √dip > ṣip  
+Akkadian 𒍝𒁍𒌑 (/ṣabû/, “to soak, to bathe”) ⇔ soup soap  
+Arabic صَبَغَ ṣabaḡa, “to dye”  
+Aramaic צְבַע ṣəbaʿ, “to dip, to dye”  
+Ge'ez ጸብኀ ṣäbḫä, “to dip”  
 
-𓋴 𓂧 𓅓 𓏝 | paint (the eyes, body) | scheirma <> ρώμα chróma !
+𓋴 𓂧 𓅓 𓏝 | paint (the eyes, body) | scheirma ⇔ ρώμα chróma !  

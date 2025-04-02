@@ -1,14 +1,14 @@
 𐱃𐰢𐰍𐰀 s[tamga](https://en.wikipedia.org/wiki/Tamga)  
 
-𒍠 #šimtu stamp סִימָן simán semn semantic [[sign]] (mark) 𓊗 •śimpti 𓊃 𓊪 𓊗 šimᵖti 𒋆𒋾 sami "color"
+𒍠 #šimtu stamp סִימָן simán semn semantic [[sign]] (mark) 𓊗 •śimpti 𓊃 𓊪 𓊗 šimᵖti 𒋆𒋾 sami "color"  
 
-𒍠 ZA₃ 𒍦 zib #şibbu צֶבַע ᵗzéva (color) Ziffer paint 𒍠 pāţu ≈ 𓎛 𓊪 𓏏 𓂘 𓂝 
+𒍠 ZA₃ 𒍦 zib #şibbu צֶבַע ᵗzéva (color) Ziffer paint 𒍠 pāţu ≈ 𓎛 𓊪 𓏏 𓂘 𓂝  
 
 
 
-Preceded by Bulla [[seal]] 8th millennium BC onwards
+Preceded by Bulla [[seal]] 8th millennium BC onwards  
 
-The Halaf culture saw the earliest known appearance of stamp seals in the Near East, first made in the 4th millennium BC, and probably earlier. 
+The Halaf culture saw the earliest known appearance of stamp seals in the Near East, first made in the 4th millennium BC, and probably earlier.  
 
 https://en.wikipedia.org/wiki/Ancient_Near_Eastern_seals_and_sealing_practices  
 

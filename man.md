@@ -1,4 +1,4 @@
-𓀀 𓀁 𓀂 𓀃 𓀄 𓀅 𓀆 𓀇 𓀈 𓀉 𓀊 𓀋 𓀌 𓀍 𓀎 𓀏 𓀐 𓀑 𓀒 𓀓 𓀔 𓀕 𓀖 𓀗 𓀘 𓀙 𓀚 𓀛 𓀜 𓀝 𓀞 𓀟 𓀠 𓀡 𓀢 𓀣 𓀤 𓀥 𓀦 𓀧 𓀨 𓀩 𓀪 𓀫 𓀬 
+𓀀 𓀁 𓀂 𓀃 𓀄 𓀅 𓀆 𓀇 𓀈 𓀉 𓀊 𓀋 𓀌 𓀍 𓀎 𓀏 𓀐 𓀑 𓀒 𓀓 𓀔 𓀕 𓀖 𓀗 𓀘 𓀙 𓀚 𓀛 𓀜 𓀝 𓀞 𓀟 𓀠 𓀡 𓀢 𓀣 𓀤 𓀥 𓀦 𓀧 𓀨 𓀩 𓀪 𓀫 𓀬  
 
 𒌋𒌋 MAN 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠  
 
@@ -40,13 +40,13 @@ arē (pl. arisk) 'male individual' @ Brahui ⇔ Elamite 𒊒𒄴 ruh
 [[𓂜]] manu ≠ 𓇋 𓏠 もの𓈖 𓊿  
 
 
-# man ⇔ manner
+# man ⇔ manner  
 instrumental [[ma]]-  
 
 𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman | maⁿ Kanute  
 
 
-# man ⇔ many ⇔ Menge
+# man ⇔ many ⇔ Menge  
 
 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ , ⲙⲁⲛⲉⲥⲱⲟⲩ manager man'of'sheep ⲉⲥⲱⲟⲩ sheep => shepherd  
 
@@ -404,29 +404,29 @@ If a man has knocked out the tooth of a man of his own rank, his tooth will be k
 𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 a-wi-lim me-eḫ-ri šu  
 𒀀𒉿𒅆 𒈨𒄴𒊑 𒋗 man of his own rank  
 
-𓏏 𓇋 𓂇, 𓏏 𓅱 𓏏 𓀾 title 	 
+𓏏 𓇋 𓂇, 𓏏 𓅱 𓏏 𓀾 title  
 
-# pêre person
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 #ṯay taɣe, tae "der Mann" @ Hurrian <> tiša:heart tiye:name 
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man”
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn <> person pêre pria @ Malay 
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | #ṯay πата ata ⇔ [[father]] π.taršuwa-ni @ Hurrian 
+# pêre person  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 #ṯay taɣe, tae "der Mann" @ Hurrian ⇔ tiša:heart tiye:name  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man”  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn ⇔ person pêre pria @ Malay  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | #ṯay πата ata ⇔ [[father]] π.taršuwa-ni @ Hurrian  
 
-# Herdsmen
-…  the knowledgeable of the herdsman reciting the boat song of water:
+# Herdsmen  
+…  the knowledgeable of the herdsman reciting the boat song of water:  
 
-Water Song in The Herdman's Tale:
-𓎛 𓂝 𓀠 𓂓 𓏤 𓏪 Heureka
-𓎛 𓂝 𓀠 𓂓 𓏤 𓏪 𓀀 𓀸 𓏲 𓀀 𓏪 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 ḥ Ꜥ kꜣʷʲ mn ʲ w ṯ  ≈ h l ḥ m q w ṯ
+Water Song in The Herdman's Tale:  
+𓎛 𓂝 𓀠 𓂓 𓏤 𓏪 Heureka  
+𓎛 𓂝 𓀠 𓂓 𓏤 𓏪 𓀀 𓀸 𓏲 𓀀 𓏪 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 ḥ Ꜥ kꜣʷʲ mn ʲ w ṯ  ≈ h l ḥ m q w ṯ  
 
-Rest does not follow, maybe 𓂜 𓈖 𓃹 𓈖 𓊃 𓂋 𓅱 𓇋𓇋 𓂻 <> n ḫ ș ś p/f ʾ
+Rest does not follow, maybe 𓂜 𓈖 𓃹 𓈖 𓊃 𓂋 𓅱 𓇋𓇋 𓂻 ⇔ n ḫ ș ś p/f ʾ  
 
-ʲ ≈ ø / q in either series see 𓏌𓎡𓍢 [[ego]] 𓀁 I
+ʲ ≈ ø / q in either series see 𓏌𓎡𓍢 [[ego]] 𓀁 I  
 
-𓂋 𓍿 𓀀 | man | vīrietis 'male' !
+𓂋 𓍿 𓀀 | man | vīrietis 'male' !  
 
-𓂋 𓅓 𓍿 𓀀 | humans | romancier 𓅓 𓍿 𓀀 Meute √motion meat 1000 connections :(
-𓂋 𓅓 𓍿 𓀀 | humans | 𓂋 𓍿 𓅓 𓀀 [[Haraham]] knowledgeable herdsman !
+𓂋 𓅓 𓍿 𓀀 | humans | romancier 𓅓 𓍿 𓀀 Meute √motion meat 1000 connections :(  
+𓂋 𓅓 𓍿 𓀀 | humans | 𓂋 𓍿 𓅓 𓀀 [[Haraham]] knowledgeable herdsman !  
 
-𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits Racker™ Richter 
-𓂋 𓐍 𓏏 𓏛 | knowledge, amount, number | ⇔ 1. the knowing 2. the numbers ⇔ “people”  [[count]]
+𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits Racker™ Richter  
+𓂋 𓐍 𓏏 𓏛 | knowledge, amount, number | ⇔ 1. the knowing 2. the numbers ⇔ “people”  [[count]]  

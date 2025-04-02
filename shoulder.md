@@ -1,7 +1,7 @@
 [[𓍜]]  (shoulder) blade [[𒁍]]𒁺 	pu-du •[[blade]]  
 [[𓍜]]  shoulder (blade) 𒁍𒁺 	pu-du плечо plečo плешка pleška épaule spatule s[[part]]  
 
-𒈱 	murgu₂ •murdj ⲙⲟⲩⲧ mout ⲙⲟϯ moti "shoulder"
+𒈱 	murgu₂ •murdj ⲙⲟⲩⲧ mout ⲙⲟϯ moti "shoulder"  
 
 [[𓋫]] | 	shoulder-knot | #shoudt #scat ⇔ shoot  
 𓄝 𓏏 𓅂 𓌙 𓀀 𓅱 𓉐 | Asiatics |  

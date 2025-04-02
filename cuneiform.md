@@ -1,8 +1,8 @@
 [test](test)  
 
-https://oracc.museum.upenn.edu/
+https://oracc.museum.upenn.edu/  
 https://build-oracc.museum.upenn.edu/projectlist.html  
-https://cdli.mpiwg-berlin.mpg.de (broken links)
+https://cdli.mpiwg-berlin.mpg.de (broken links)  
 
 The original scheme of syllables might be replaced or enhanced with a rich repertoire of sounds, similar to Caucasian languages ց cʿ. Over several millenia there must have been enormous creolic pressure to simplify the system phonetically. On the other hand, conflicting languages and merging consonant clusters might result in exotic sounds.  
 

@@ -19,4 +19,4 @@
 𒀸𒂵𒄖 	aš-ga-gu •ƒi-ga-gu  
 𒀸𒂵𒄖 	fight ⇔ √Gegner  
 
-𒀀𒁕  ᶠa-da ᶠada "fight, contest?; riddle?;" 
+𒀀𒁕  ᶠa-da ᶠada "fight, contest?; riddle?;"  

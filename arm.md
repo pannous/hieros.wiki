@@ -1,6 +1,6 @@
 𓂝 𓂞 𓂡 𓂠 𓂦 𓂟 𓂤 𓂢  
 
-[[𓂝]] [[𒁕]]  DA 𓂞
+[[𓂝]] [[𒁕]]  DA 𓂞  
 [[𓂝]] [[𒀉]]  Letter Á AR Arm 𐌰𐍂𐌼𐍃 अस aṃs 𒀀[[𒄷]] ע aḫu, áhi meaning: arm [𓂝](𓂝) < μάρη márē brachiom  
 [[𓂡]] [[𒀉]] ϣⲱⲃϣ šōbš 𒀉 ≈ 𒁕 𒐑 š+abs šōbš < 𒆏 GÙB  
 [[𓂡]] [[𒆏]] GÙB GUB3 𓎼 𓃀 𓅡 GAB₂ (left) arm  𐀂-𐀠-𐀀 ᵍy-pi-a •gypia "arm" •Geberhand  
@@ -20,8 +20,8 @@
 [[𓂢]] [[𒆷]] LA Elle left  𓃀 𓂝 𓃀 𓂝 𓏏 𓉐 flow, flood, Fluss ⇔ Bad  
 [[𓂢]] [[𒆏]] 1. LA Elle left  
 [[𓂢]] [[𒆏]] 2. GÚB ע grab 𓎼𓄿𓃀𓂢 [[𒆏]]𒁍 kappu carpe 𓎼𓄿𓃀𓂢 [[grab]] right arm [[TU]]  <?> 𓎼𓂋𓍅𓏛  
-[[𓂢]] [[𒆏]] kappu ⇔ 𔐾 ka₂/ká 𓌨 katá 𔐾𔐞 ká.tá #INFRA #SUB "under" [[care]][[𓂢]] [[𒌑]] Ú #ammatum "Elle" #KÙŠ 
-[[𓂢]] [[𒌑]] Ú [[and]] 𓎛𓈖𓂝
+[[𓂢]] [[𒆏]] kappu ⇔ 𔐾 ka₂/ká 𓌨 katá 𔐾𔐞 ká.tá #INFRA #SUB "under" [[care]][[𓂢]] [[𒌑]] Ú #ammatum "Elle" #KÙŠ  
+[[𓂢]] [[𒌑]] Ú [[and]] 𓎛𓈖𓂝  
 
 [[𓂟]] [[manu]] 𓏠𓈖𓇋𓄿𓂢 a part of the arm [𓂜](𓂜) μάρη márē = arm  
 [[𓂝]] [[𒊏]] ? R < •GR 𒌷 UR ⋍ [[𒊏]] ע  
@@ -36,7 +36,7 @@
 
 
 
-# M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :
+# M forms 𓂟 ≈ 𓂠 ⋍ 𓅓 :  
 
 𓂝 arm 𐌰𐍂𐌼𐍃 aṃs अस  
 
@@ -47,7 +47,7 @@
 
 𓂠 𓏏 𓁐   [[mother]]  
 
-# B forms
+# B forms  
 
 𔐡 #BRACHIO arm  
 
@@ -66,7 +66,7 @@
 
 [[𓂢]] [[𒌋]] and 𓎛 𓈖 𓂝 hand & 𒄿𒁺 	i-du ⇔ 𒌋𒌅  ᵍu-tu span  
 
-# C/G/K forms
+# C/G/K forms  
 
 𓎼 𓃀 𓅡 | arm | ϫⲫⲟⲓ arm, leg (of beast)  
 𓎼 𓃀 𓅡 | arm | 𒆏 GÚB GAB₂ gobᵒˢ > ϣⲱⲃϣ šōbš  

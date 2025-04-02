@@ -7,8 +7,8 @@
 
 𓏏 𓂋 𓆵 𓏜 | respect | •Treue  
 𓏏 𓂋 𓆵 𓄥 𓏜 | true ally | Treue  
-𓏏 𓂋 𓆵 𓀁 | (enclitic part.) forsooth, pray | truly! treu! triar ⇔ trial?
-𓏏 𓂋 𓆵 𓀢 𓏜 | respect (someone), greet respectfully, worship (god), show respect | treue, trauen
+𓏏 𓂋 𓆵 𓀁 | (enclitic part.) forsooth, pray | truly! treu! triar ⇔ trial?  
+𓏏 𓂋 𓆵 𓀢 𓏜 | respect (someone), greet respectfully, worship (god), show respect | treue, trauen  
 
 "𐀵-𐀫-𐀊","to-ro-ja","trojan woman"  
 "𐀵-𐀫","to-ro","•anthroponym ⇔ Τρώς (Iliad V.265+) •genitive of to-ro "  

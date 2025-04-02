@@ -1,4 +1,4 @@
-[𓏘](𓏘) qur cairn ḳ 
+[𓏘](𓏘) qur cairn ḳ  
 [𓊖](𓊖) [kur](kur) [gorod](gorod)  
 [𓐍](𓐍) kreis circle  
 [[𐍈]] ƕO •QUO  
@@ -10,7 +10,7 @@
 Q- ᑫ-  𐘌 QA 𐘿 QE 𐘏 QI 𐙴 •QO / QU    	q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo  
 
 𐀒 ko 𐘺 •KO 𐀒 Q qooph 𓎼 𓇋 𓆑 / 𓎼 𓄿 𓆑  
-𔕰 kwi/kwa qui qua [[que]] 
+𔕰 kwi/kwa qui qua [[que]]  
 
 Q was a complex sound now simplified to C/K:  
 ტკივილი tˀkˀivili  Qual (pain)  

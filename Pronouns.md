@@ -1,4 +1,4 @@
-# Pronouns
+# Pronouns  
 
 Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- languages and European languages:  
 
@@ -16,21 +16,21 @@ Egyptian pronouns seem to hint at a linguistic Bridge between Semitic/Berber- la
 
 𓋴𓈖𓏥 šunūti 𒋗𒉡𒋾 𒋙𒉡𒋾 they  
 
-# plural 𓈖𓏥 -n
+# plural 𓈖𓏥 -n  
 Note the International [plural](Plural) marker -n 𓈖𓏥  
 Straßen… children… -𒉈𒉈 seine…  
 𓏤 on 𒂊𒉈 e-ne; 𒀀𒉈  a-ne "he, she" 3ʳᵈ case ⇔ 𒂊𒉈𒉈 e-ne-ne 𒀀𒉈𒉈 a-ne-ne "they"  
 
-# bound plural:
+# bound plural:  
 𒉿𒄿𒋙𒉡 pi-i-šú-nu Phressen "their mouths"  ( bound plural pronouns )  
 
-# that
+# that  
 3rd neutrum 𓋴 𓏏 cet [[that]]  
 
-# who
+# who  
 𓏲 𓏥 | (suffix prn.) they, them, their | ⇔ [[who]] wem wen  
 
-# ante 𓈖 𓏏 …
+# ante 𓈖 𓏏 …  
 Independent pronouns are prefixed by [𓈖](𓈖)[𓏏](𓏏) which is similar to latin **[[ante]]-** or 𓈖𓈖  'anna' as directional [An](Prepositions)rede (address), comparable with ancient greek ἦστ (n)este forms, Albanian un-ë and Hebrew an-i.  
 
 𓈖 𓏏  [[ANTE]] in Pronouns  
@@ -46,7 +46,7 @@ Berber Pronouns
 𓋴 𓈖 𓏪   sizissane - منهم them  
 
 
-# sein
+# sein  
 𓋴 𓈖 𓏪  ενέενσι  
 𐀁𐀃 ˢe.oⁿ  [[sein]] εών ειμί  I am , to be  
 𐀁𐀚𐀁𐀯  ˢe-ne-e-si  ενέενσι ειμί    they/there are  
@@ -61,10 +61,10 @@ EG| |EN|note
 𓏏 𓄿 𓇋 𓇋 𓎡||(pos. adj.) your|TO kyou (Dich,Dir,Dein)  
 𓏏 𓄿 der, die, das, that [𓏏](𓏏)[𓏏](𓏏) see [Reflexives](Reflexives)  [𓊪](𓊪)[𓅱](𓅱) who(n) ⋍ pwy (Celtic)  
 
-# ich ick ego 𐌿𐌲𐌺𐌰𐍂
+# ich ick ego 𐌿𐌲𐌺𐌰𐍂  
 ⚠️ 𒆪𒈠 ku.ma 𒁹𒆪 iku “anaku”  vs 𒆪𒉡 kunu 𓎡𓈖 thine 二²  
 
-# ego < enkwo < 𓏌𓎡𓍢 urnkwo/nurkwo
+# ego < enkwo < 𓏌𓎡𓍢 urnkwo/nurkwo  
 𒀀𒈾𒆪 a-na-ku < [[ante]]-Icku  
 
 The complicated form for "I" 𓏌𓎡[[𓍢]] urkwoʳ is echoed in  
@@ -83,20 +83,20 @@ Ente 𓅱 ĝuĝa 𒈬𒂷 𓅱 𐊚𐊎𐊒 ẽmu 𓆂 niǎo 鸟 𓈖𓇋𓅱�
 
 It belongs to the Eurasian superfamilies which use m,w,n,g for first person consonants, but not say b,l,r,t (at least not in a leading position). Like "[mama](https://en.m.wikipedia.org/wiki/Mama_and_papa)" it might be anatomically prewired though.  
 
-# dyuk / kyut
+# dyuk / kyut  
 Astonishingly the second person is perfectly attested in [[Gothic]]: 𓎡𓏏𓍢 𐌾𐌿𐍄 ᵏyou-two  [[𓎡]] [[𐌾]]  
 
 The compound form 𓏏 𓅱 𓎡 Dich ⋍ դուք  dukʰ ⋍ تك tak combines t&k [𓏏](𓏏)&[𓎡](𓎡),  
 as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 ( Du Dein / Dir Dein / die Deinigen... )  
 
-# old forms
+# old forms  
 The hypothesized ancient forms of the ‘letters’  𓆑 𓎡 𓇋 𓅱 (see [Alphabet](Alphabet) and [Axioms](Axioms)) with slight shifts and dangling connotations play well into the above table:  
 [𓆑](𓆑) φ pthn⋍s*n:  φίδιn python snake [usually simply transcribed as ‘f’]  
 [𓎡](𓎡) *tcu: Kelle/cup/tasse [alt] vs jug, jar  
 [𓇋](𓇋) *fe feather/vieh ⇨ ve / we  
 [𓅱](𓅱) µω:= u, uu, w, ‘un, ‘en, mwn  
 
-# possessives
+# possessives  
 Compare "possessive adjectives"  
 -[𓏌](𓏌)[𓅱](𓅱) -URN! nord⇨ northern 𓎔𓎛𓅱𓇇  
  Late reading of «𓏌» as «o» meaning 'of'  
@@ -204,20 +204,20 @@ Köner "He, king"
 
 𒈬 ŊU/ĜU G̃U₁₀ ngô 我 I ≈ nous  “i14” “ia5”  my mine (1.st person [[pronouns]]) ⇔ ÑU ≈ nous 𓈖 𓏥  
 
-# mein(e)
+# mein(e)  
 𓈖𓏥 𒈨𒂗𒉈𒂗  me-en-de₃-en menden "we"  
 𓈖𓏥 𒈨𒂗𒉈𒂗  #nīnu "wir" 𐌌𐌉𐌓 mir 𓈗  
 
 من man من min "mine" Persian / Kurdish 𓅱  
 
-# ante
+# ante  
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | need @ Uralic  呢啲 nīdī neīdī ēnei jene  
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämät @ Uralic  
 𓈖 𓍇 𓏌 𓅱 | (demon. prn.) these! | nämliche nazur : na'ur : nar nieser vs dieser?  
 
 𒋗𒉡 šunu seine / their 𓋴 𓈖 𓏥 both [[two]] [[2]]  
 
-# [[Akkadian]]
+# [[Akkadian]]  
 Selbständiges Personalpronomen  
 Singular Nom. Gen./Akk. Dat. Plural Nom. Gen./Akk. Dat  
 1. P. c. anāku jâti jâšim nīnu niāti niāšim  
@@ -256,8 +256,8 @@ Gen.= Poss. Akk. Dat. Gen. = Poss. Akk. Dat. Sg. Pl.
 𒅆𒅎 sie-ihm  
 𒅆𒅎 him to she, he to her (suffix or free)  
 
-𒊺𒂊𒅎 še-e-em zu-ihm 𓃹 šêm <> she'lui <> geziehm
-𒊺𒂊𒅎 (be) his, (belongs to) him
+𒊺𒂊𒅎 še-e-em zu-ihm 𓃹 šêm ⇔ she'lui ⇔ geziehm  
+𒊺𒂊𒅎 (be) his, (belongs to) him  
 
 𒆠𒆷𒇷 𒋗𒉡 𒐊𒃲𒇻𒌑 𒋗𒉡𒋾  
 kalali  sunu i'ḳallū sunt  
@@ -267,7 +267,7 @@ all two shall be burned
 “ul abī atta; ul ummī atti”  
 “you are not my father; you are not my mother,”  
 
-𒀉𒋗 Á-šu 𓃹 est
-𒀉𒋗 it is
+𒀉𒋗 Á-šu 𓃹 est  
+𒀉𒋗 it is  
 
-𒀀𒈾𒆪𒈠 a-na-ku-ma ana-icku (me)
+𒀀𒈾𒆪𒈠 a-na-ku-ma ana-icku (me)  

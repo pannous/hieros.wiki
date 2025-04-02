@@ -1,6 +1,6 @@
 𒌈 ᴴIB > hyper in 𒌈𒊏𒀸 [[fly]]  
 
-𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | apo over quer עֲבָר avár +++ I18N off-ir fahr ++<<
+𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | apo over quer עֲבָר avár +++ I18N off-ir fahr ++<<  
 
 Hyper 𓇋 𓃀 𓀤  < [Super](Super) < چاپ cáp  
 
@@ -16,8 +16,8 @@ Hyper 𓇋 𓃀 𓀤  < [Super](Super) < چاپ cáp
 
 𒅁 ˢIB in 𒉺𒅁 sab šap (ligature)  super > hyper  
 
-𓋞 𓃀 𓅱 𓏥 | gold | ὄβρυζα  𒄷𒌒𒊒𒍑𒄷 ḫu-up-ru-uš-ḫu /ḫuprušḫu/ “precious, metal, earthen, container”)
-𓋞 𓃀 𓅱 𓏥 | gold | ὄβρυζα < 𒂁𒄷𒌋𒌒𒊒𒍑𒄭  DUG.ḫu-u-ub-ru-uš-ḫi /ḫubrušḫi/ “crucible, smelter, melting-pot”
-<> 𒄷𒌒𒊒𒍑𒄭 ḫu-up-ru-uš-ḫi /ḫuprušḫi/ אובריזין ʾaḇrōzōn  𐎃𐎁𐎗𐎘 (ḫbrṯ, “stew-pot”). 
+𓋞 𓃀 𓅱 𓏥 | gold | ὄβρυζα  𒄷𒌒𒊒𒍑𒄷 ḫu-up-ru-uš-ḫu /ḫuprušḫu/ “precious, metal, earthen, container”)  
+𓋞 𓃀 𓅱 𓏥 | gold | ὄβρυζα < 𒂁𒄷𒌋𒌒𒊒𒍑𒄭  DUG.ḫu-u-ub-ru-uš-ḫi /ḫubrušḫi/ “crucible, smelter, melting-pot”  
+⇔ 𒄷𒌒𒊒𒍑𒄭 ḫu-up-ru-uš-ḫi /ḫuprušḫi/ אובריזין ʾaḇrōzōn  𐎃𐎁𐎗𐎘 (ḫbrṯ, “stew-pot”).  
 
-𓎗 𓃀 𓈅 𓏤 | river-bank, riparian-lands, sea-shore | Ufer < hyper < super ?
+𓎗 𓃀 𓈅 𓏤 | river-bank, riparian-lands, sea-shore | Ufer < hyper < super ?  

@@ -14,7 +14,7 @@ it, that అది /adi/ ott@turk 'da[s]
 
 π pi ⇔ p[[the]] [[ת]] ⇔ bder  [[pi]]noqio [[𓂊]] [[bu]]  
 
-[[article]]
+[[article]]  
 𓇑 UNA UNO #na [[1]]  
 𓇑 [[nam]] 𒉆 nämlicher 那 nà nèi 𒉌 ni [[𒉈]] ne Nekheb 𓇑 𓃀 𓏌 𓊖  
 𓇑 𒉈;𒉈𒂗;𒉈𒂊 ne;ne-en;ne-e this 𓊮  

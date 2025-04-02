@@ -3,9 +3,9 @@ MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos �
 
 𓅖 𓈙 𓂝 𓂻 | march | maschieren  
 
-𒄯𒊏 mur.ra [[march]]
-𒈠𒋃 ma-lak march <> 𒀀 𒋃 ᵐa-lak 𒀀𒋃 ʷa-lak walk "advance"   
-𒌑 𒈦 𒋓 ú-maš-šir út-marchir "abandon"
+𒄯𒊏 mur.ra [[march]]  
+𒈠𒋃 ma-lak march ⇔ 𒀀 𒋃 ᵐa-lak 𒀀𒋃 ʷa-lak walk "advance"  
+𒌑 𒈦 𒋓 ú-maš-šir út-marchir "abandon"  
 
 𓐝 󴬯 󴬰 󴬱 march  
 
@@ -35,30 +35,30 @@ marsh ⇔ march :
 
 𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة AR++% !  
 
-𓅓 𓍿 𓈖 𓈐 | way | [[march]]in' 
+𓅓 𓍿 𓈖 𓈐 | way | [[march]]in'  
 
 
-𓃗𓌝 Marschiert
-𒄑𒈥𒁍𒁕 (giš) MAR.SÍR.DA 𓃗𓌝 •cart <> [[march]]
+𓃗𓌝 Marschiert  
+𒄑𒈥𒁍𒁕 (giš) MAR.SÍR.DA 𓃗𓌝 •cart ⇔ [[march]]  
 
-# [[Moses]] Messiah Marschierer
+# [[Moses]] Messiah Marschierer  
 
 Some interpreters of the Quran took the word masīḥ to be derived not from the root m-s-ḥ, but rather from the root s-y-ḥ, meaning 'to travel', believing Jesus to have received this title because of his itinerant lifestyle.  
 
-皋 (bái)gaō	bank/marsh 皈 guī go with so.
+皋 (bái)gaō	bank/marsh 皈 guī go with so.  
 
 
 
-# 𐤏𐤋𐤉 ʿly
-𐤅𐤕𐤌𐤀 𐤟 𐤌𐤇𐤍𐤕 𐤟 𐤏𐤋𐤉 𐤟 𐤂𐤁𐤋 
-w'tmʾ 𐤟 mḥnt 𐤟 ʿly 𐤟 gbl
-or a commander of the army [will rule/march] over Byblos 
+# 𐤏𐤋𐤉 ʿly  
+𐤅𐤕𐤌𐤀 𐤟 𐤌𐤇𐤍𐤕 𐤟 𐤏𐤋𐤉 𐤟 𐤂𐤁𐤋  
+w'tmʾ 𐤟 mḥnt 𐤟 ʿly 𐤟 gbl  
+or a commander of the army [will rule/march] over Byblos  
 
-𒈾 na <> ma 𒈾𒊑 ≈ 𒈾𒁺𒁺	na-degₓ nadeg	 نَصِيحَة naṣīḥa مَشُورَة mašūra			"advice"
+𒈾 na ⇔ ma 𒈾𒊑 ≈ 𒈾𒁺𒁺	na-degₓ nadeg	 نَصِيحَة naṣīḥa مَشُورَة mašūra			"advice"  
 
 
-𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة AR++% !
-𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword | /*mashaut/ μάχαιρα Machete 
-𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword | ma.saif@AR "sword" Per seyf ← ał mndzł المنجل
+𓅓 𓈙 𓂝 𓀎 𓏥 | soldiers, army, infantry, gang (of workmen) | Al masha ال مشاة AR++% !  
+𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword | /*mashaut/ μάχαιρα Machete  
+𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword | ma.saif@AR "sword" Per seyf ← ał mndzł المنجل  
 
-𓈖 𓉕 𓅓 𓊛 | travel, traverse | נסע nasá™ ! ن ز ع n-z-ʕ <> march
+𓈖 𓉕 𓅓 𓊛 | travel, traverse | נסע nasá™ ! ن ز ع n-z-ʕ ⇔ march  

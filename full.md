@@ -6,4 +6,4 @@
 2. 𓎔 𓏛 𓅓  
 
 
-full forms see [[doubling]]
+full forms see [[doubling]]  

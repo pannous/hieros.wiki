@@ -2,13 +2,13 @@
 
 𒇻 LU lamb/ram  
 
-𓊃 𓂋 𓃝 the ram[[bock]]
-𓊃 𓂋 𓃝 zar ≈ •qar ≈ خروف xarūf 𓃀𓃝 #bꜣ Schafbulle Schafbock [[sheep]] [[bull]]
-𓊃 𓂋 𓃝 zyr ≈ •çyr ≈ κριός kriós խոյ xoy
-𓊃 𓂋 𓃝 zyr ≈ •çyr ≈  qoçqar қошқар qoşqar кочкор қой qoi   
-𓊃 𓂋 𓃝 zyr ≈ •çyr ≈ راک râk reverse
-𓊃 𓂋 𓃝 zyr ≈ π•ðyr ≈ veður Widder викьер viqʼer vierca
-𓊃 𓂋 𓃝 zyr ≈ ერჯი erǯi reverse    
+𓊃 𓂋 𓃝 the ram[[bock]]  
+𓊃 𓂋 𓃝 zar ≈ •qar ≈ خروف xarūf 𓃀𓃝 #bꜣ Schafbulle Schafbock [[sheep]] [[bull]]  
+𓊃 𓂋 𓃝 zyr ≈ •çyr ≈ κριός kriós խոյ xoy  
+𓊃 𓂋 𓃝 zyr ≈ •çyr ≈  qoçqar қошқар qoşqar кочкор қой qoi  
+𓊃 𓂋 𓃝 zyr ≈ •çyr ≈ راک râk reverse  
+𓊃 𓂋 𓃝 zyr ≈ π•ðyr ≈ veður Widder викьер viqʼer vierca  
+𓊃 𓂋 𓃝 zyr ≈ ერჯი erǯi reverse  
 
 ر م ح r-m-h ramme- “to thrust, to pierce” @ ram  
 
@@ -19,7 +19,7 @@
 𒀀𒇻 bu₄lu bull #alu mû'ru ru.ma "ram"  
 
 𒄠 ʳam #rīmu "wild bull"  
-𒄠 ʳam #rīmi 𒄞𒄠 GU₄AM "wild ox"
+𒄠 ʳam #rīmi 𒄞𒄠 GU₄AM "wild ox"  
 
 𒊑𒈬  ri-mu ram  
 𒊑𒈬  wild bull  

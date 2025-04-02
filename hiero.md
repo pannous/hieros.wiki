@@ -1,4 +1,4 @@
-𓀗 𓀘 𓀙 𓀚 𓀛 𓀜 𓀝
+𓀗 𓀘 𓀙 𓀚 𓀛 𓀜 𓀝  
 
 Hiero = alt-heilig  
 
@@ -18,5 +18,5 @@ Whatever 𒂠 G̃IR15, 𒆪 KU® (guerre) … might have meant originally,
 𓂦[𓂋](𓂋) Dsr ⋍ D-cr ⋍ Sacre  
 
 
-𒀊 Opa ≈ Hiero in 
-𒀍 𒀊·𒃲 AB·GAL irigal 	irrigated earth erşetu
+𒀊 Opa ≈ Hiero in  
+𒀍 𒀊·𒃲 AB·GAL irigal 	irrigated earth erşetu  

@@ -1,6 +1,6 @@
-# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”
+# [[PRO]] proto πρωτο protho πρῶτος first bereshid בראשית [[1]] by-ratio [[𒊕]]𒆗 “first one”  
 
-Since [[Proto-Elamite]] and [[Proto-Sumerian]] are very similar, they shall just be labeled "proto"
+Since [[Proto-Elamite]] and [[Proto-Sumerian]] are very similar, they shall just be labeled "proto"  
 
 Excessive prefix in myriad similar forms and meanings:  
 [[proto]] protho first fore vor for [[pro]] [[𓉐]] 𓂋  
@@ -12,30 +12,30 @@ Excessive prefix in myriad similar forms and meanings:
 
 𓃀 [[bu]]rat ⲣⲁⲧ ⲫⲁⲧ [[ⲣ]] p/ro  
 
-# pronto
-𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed
+# pronto  
+𓁶 𓊪 𓏏 proto pronto front ᵖhead | 𓁶 𓏏 𓊪 | tip, top| reversed  
 
-𓊃 𓊪 𓏏 𓊗 𓌐 first
-𓊃 𓊪 𓏏 𓊗 𓏮 second …
+𓊃 𓊪 𓏏 𓊗 𓌐 first  
+𓊃 𓊪 𓏏 𓊗 𓏮 second …  
 
-𓌐 first
+𓌐 first  
 
-𒂍 BIT better 𒂍𒊒𒋾 bit-ru-ti [[proto]] "prime" (quality)
+𒂍 BIT better 𒂍𒊒𒋾 bit-ru-ti [[proto]] "prime" (quality)  
 
 𒁍𒌅 	pu-tu “front”  
 𒁍𒌅 	forehead, brow ⇔ [[proto]]  
 
-𒉺𒉡 	pa-nu first •pran •pron •prān
+𒉺𒉡 	pa-nu first •pran •pron •prān  
 
-𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > fret > food
-𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]] verb!
+𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > fret > food  
+𒌑 ≈ 𒋰𒐈𒋰 •[[proto]] > [[pro]] verb!  
 
-# πroot
-𒌑 ʳúᵈ root / reed 𒊑𒐊𒌅 ri-i-tú rītu "pasture" etc <> π[[raš]]
-𒌑 ʳúᵈ արոտ arot "pasture" < prat prado [[proto]] prairie <>  βοτάνη botánē νομός nomós "pasture" !!
+# πroot  
+𒌑 ʳúᵈ root / reed 𒊑𒐊𒌅 ri-i-tú rītu "pasture" etc ⇔ π[[raš]]  
+𒌑 ʳúᵈ արոտ arot "pasture" < prat prado [[proto]] prairie ⇔  βοτάνη botánē νομός nomós "pasture" !!  
 
-𒊕𒌅 ᵉris-tu erst < first (born)
-𒀀𒊓𒊑𒁺 ᶠa-sa-ri-du first [[1]] proto 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 Protheus 𓏌 𓏌 𓏌 𓅱 𓇯 𓈗   𒀀 ≈ 𓏌
+𒊕𒌅 ᵉris-tu erst < first (born)  
+𒀀𒊓𒊑𒁺 ᶠa-sa-ri-du first [[1]] proto 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 Protheus 𓏌 𓏌 𓏌 𓅱 𓇯 𓈗   𒀀 ≈ 𓏌  
 
 
 [[𒁇]][[𒈬]]  ⋍ 𓉐 𓂋 𓏏 𓇳 ( Mišil Šatti, [first](proto) [[season]] ⇔ [[proto]] )  
@@ -76,17 +76,17 @@ While 𓅱 as infix or suffix the important component is ᵂR in prefix its Wʳ 
 
 1. 𓇼 •vostra : east   first αριστερό aristeró erst [[side]]  
 
-𓅭𓇳 prince <> [[proto]] first-[[born]]
+𓅭𓇳 prince ⇔ [[proto]] first-[[born]]  
 
 
-𒑙𒋃 bi-rit be[[side]] [[proto]] [[right]] 𒑙𒋃 bi-ŠID beside 
+𒑙𒋃 bi-rit be[[side]] [[proto]] [[right]] 𒑙𒋃 bi-ŠID beside  
 
-# peri pre
-𓊪 𓄡 𓂋 𓏏 𓄲 𓏛 𓏥 | prescription, remedy | 
+# peri pre  
+𓊪 𓄡 𓂋 𓏏 𓄲 𓏛 𓏥 | prescription, remedy |  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳 pasharad [[π]]"circle" ⇔ [[9]] new  
-𓊪 𓄡 𓂋 𓏏 𓄲 𓇳 | transitory state (description of life) | peri… proto… apo… 
+𓊪 𓄡 𓂋 𓏏 𓄲 𓇳 | transitory state (description of life) | peri… proto… apo…  
 
-𓊪 𓄡 𓄲 𓏏 𓀎 𓏥 | (frontier) patrol | περιοδεύω periodeúō!  period! 
-𓊪 𓄡 𓂋 𓏏 𓀀 𓏥 | frontier (patrol) | pohraničí pierobeža √Pier𓂾𓂽POD partiointi! 
-𓊪 𓄡 𓂋 𓏏 𓀀 𓏥 | frontier patrol | frontier<Pxront  𓊪𓄡𓂋𓏏 ++<< pro.guard? posten?  ←
+𓊪 𓄡 𓄲 𓏏 𓀎 𓏥 | (frontier) patrol | περιοδεύω periodeúō!  period!  
+𓊪 𓄡 𓂋 𓏏 𓀀 𓏥 | frontier (patrol) | pohraničí pierobeža √Pier𓂾𓂽POD partiointi!  
+𓊪 𓄡 𓂋 𓏏 𓀀 𓏥 | frontier patrol | frontier<Pxront  𓊪𓄡𓂋𓏏 ++<< pro.guard? posten?  ←  
 

@@ -1,14 +1,14 @@
-𒋙
+𒋙  
 [[S]]  
 [𓇓](𓇓)  
 [[𒋗]]  
 [[𒋙]]  
 
-𓇓 𓅱 / 𓇓 𓏲 [[su]] [[se]] [[sein]] 𒋳𒑑 suv-va "him"
+𓇓 𓅱 / 𓇓 𓏲 [[su]] [[se]] [[sein]] 𒋳𒑑 suv-va "him"  
 
 SU | sign | meaning  
 --|------|---------  
-SU	|	[[𒋢]]  | she/sein/skin ṢU ṣú ZU ≈ ŚA ṣā 𒈫 za 𒍝 
+SU	|	[[𒋢]]  | she/sein/skin ṢU ṣú ZU ≈ ŚA ṣā 𒈫 za 𒍝  
 SU3	|	[[𒋤]] | snake/serpent  
 SU4	|	[[𒋜]]  |  she/sein  
 SU6	|	[[𒅾]] | KA×SA  

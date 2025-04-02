@@ -10,19 +10,19 @@
 𓐍 𓏏 𓆑||(adv.) accordingly|καθό according съответно sǎotvetno соотве́тственно sootvétstvenno  
 
 
-𐁀𐀳𐀫	a₂te-ro	other
-𐁀𐀳𐀫	aˢte-ro	other
-𐁀𐀳𐀫	aˡte-ro	 hάτερος alter <> ander
-𐁀𐀳𐀫	ʰa-te-ro hάτερος ʰέτερος hetero
-𐁀𐀳𐀫	ᶜa-te-ro khάτερος 𓐍 𓏏 𓆑
-𐁀𐀳𐀫	ᶜa-te-ro έτερος cetera ϩⲓⲑⲟⲩⲱ⳼ [[next]]
+𐁀𐀳𐀫	a₂te-ro	other  
+𐁀𐀳𐀫	aˢte-ro	other  
+𐁀𐀳𐀫	aˡte-ro	 hάτερος alter ⇔ ander  
+𐁀𐀳𐀫	ʰa-te-ro hάτερος ʰέτερος hetero  
+𐁀𐀳𐀫	ᶜa-te-ro khάτερος 𓐍 𓏏 𓆑  
+𐁀𐀳𐀫	ᶜa-te-ro έτερος cetera ϩⲓⲑⲟⲩⲱ⳼ [[next]]  
 
 𓎡 𓏏 𓆑  ?  
 𓎡 𓆑 𓏏  
 
-𓎡 𓇋 𓇋 <> cetera
+𓎡 𓇋 𓇋 ⇔ cetera  
 
-𓎡 𓇋 𓇋 𓆓 𓂧 ceteri citation "other reading" varia lectio Glosse Textvariante
+𓎡 𓇋 𓇋 𓆓 𓂧 ceteri citation "other reading" varia lectio Glosse Textvariante  
 
 [𓍉](𓍉)  
 

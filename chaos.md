@@ -1,12 +1,12 @@
-# chaos
+# chaos  
 
-𒅖 kuš₇ chaos “devastation”
+𒅖 kuš₇ chaos “devastation”  
 
 𒅃 kiši₁₁ chaos : "the Netherworld" Akk. kurnugi 𒅃	IDIM&IDIM.BUR  𒅂 ʷIDIM "wild" 𒁁 ᵇIDIM ⇔ [[bad]]  
 
-𒆨 kiši "chaos" turmoil #dih₃ #sahmaštu 
+𒆨 kiši "chaos" turmoil #dih₃ #sahmaštu  
 
-𓐍 𓀒 𓂋 "fall" cadere / cascare @ Latin =>
+𓐍 𓀒 𓂋 "fall" cadere / cascare @ Latin =>  
 
 Dual of [[Maat]]  
 

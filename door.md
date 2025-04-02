@@ -1,51 +1,51 @@
-[[𓉿]] door < Tür < 𐎘𐎙𐎗 ṯġr > שַׁעַר shá'ar Scharnier @ shack
-[[𓉻]] dart, dort, door! dolmen 大門 대문 daemun だいもん daimon
-[[𓉐]] portor partier parterre [[𓇾]] Pforte воро́та voróta 
-[[𓊀]] door = [[gate]]  guarder Getür Tor 𐎘𐎙𐎗 ṯġr שַׁעַר shá'ar (Scharnier)
-[[𓊀]] дарбаза darbaza դարպաս darpas door-pass "gate"
-[[𓈋]] door = [[gate]] द्वार dvār در dar দরজা dorja  դարպաս darpas دَروازٕ derweze 
-[[𓈋]] door ≈ track ? dual Tal
-[[𓈋]] דירה dirá דיור diyúr "dwelling"
-[[𓇽]] •doort [[duat]] 𓋴 𓇼 𓃀 𓉐 𓇽 seven gates of the Duat 
-[[𓈎]] 𓄿 𓂋 𓏏 | door-bolt | √Tür!arret 𓈎 TAR ⋍ QAR 𓏘 guard 
+[[𓉿]] door < Tür < 𐎘𐎙𐎗 ṯġr > שַׁעַר shá'ar Scharnier @ shack  
+[[𓉻]] dart, dort, door! dolmen 大門 대문 daemun だいもん daimon  
+[[𓉐]] portor partier parterre [[𓇾]] Pforte воро́та voróta  
+[[𓊀]] door = [[gate]]  guarder Getür Tor 𐎘𐎙𐎗 ṯġr שַׁעַר shá'ar (Scharnier)  
+[[𓊀]] дарбаза darbaza դարպաս darpas door-pass "gate"  
+[[𓈋]] door = [[gate]] द्वार dvār در dar দরজা dorja  դարպաս darpas دَروازٕ derweze  
+[[𓈋]] door ≈ track ? dual Tal  
+[[𓈋]] דירה dirá דיור diyúr "dwelling"  
+[[𓇽]] •doort [[duat]] 𓋴 𓇼 𓃀 𓉐 𓇽 seven gates of the Duat  
+[[𓈎]] 𓄿 𓂋 𓏏 | door-bolt | √Tür!arret 𓈎 TAR ⋍ QAR 𓏘 guard  
 [[𒂍]] ᴴÉ ⋍ [[𒂊]] Eˡ hall hole < 口 Kuhle  
-[[𒂍]] ᴴÉᵏ 𒅅 ᴴIG arc [[𓉿]] 
+[[𒂍]] ᴴÉᵏ 𒅅 ᴴIG arc [[𓉿]]  
 [[𓉔]] hu-el; hi-el; el; e-el; e-ul; ú-el “door, gate”  
-[[𒋛]] in
+[[𒋛]] in  
 [[𒂖]] por™ 𓉐 men 门門 hall 𒂖 𒂊𒂖 𒂍𒂖 𒌑𒂖  
-[[𒌨]] in 𒌨𒂖 ḪUL hall
-[[𒄭]] in 𒄭𒂖 
-[[𒂊]] in 𒂊𒂖 
-[[𒂍]] in 𒂍𒂖 
+[[𒌨]] in 𒌨𒂖 ḪUL hall  
+[[𒄭]] in 𒄭𒂖  
+[[𒂊]] in 𒂊𒂖  
+[[𒂍]] in 𒂍𒂖  
 [[𒌑]] in 𒌑𒂖  
 
-𓂋 𓅱 𓂧 𓌗 𓉐 | tomb-shaft |
+𓂋 𓅱 𓂧 𓌗 𓉐 | tomb-shaft |  
 
-[[𓌨]] :
-𒅅 IG arc [[𓉿]] 
-𒅅 GÁL •ʒal #daltum [[𓉻]] dart™ door™(Flügel) <> 𒂍 
-𒅅 ≈ 鬥 ≈ 門 [[dual]]
-𒅅 ≈ 戶 *ɡʷaːʔ [[gate]] ɦuo
-𒅅 GÁL gorrker [[𓌨]] [[𓌩]] 𓌨𓂋 Kyr <> Tür [[door]]
+[[𓌨]] :  
+𒅅 IG arc [[𓉿]]  
+𒅅 GÁL •ʒal #daltum [[𓉻]] dart™ door™(Flügel) ⇔ 𒂍  
+𒅅 ≈ 鬥 ≈ 門 [[dual]]  
+𒅅 ≈ 戶 *ɡʷaːʔ [[gate]] ɦuo  
+𒅅 GÁL gorrker [[𓌨]] [[𓌩]] 𓌨𓂋 Kyr ⇔ Tür [[door]]  
 
 
 𒄬𒋾; 𒄩𒀠𒋼𒋼 doorpost, jamb 	hal-ti; ha-al-te-te	"halt"  
 
-𓉻 𓂝 𓉿 | door | 鬥門 dòumen [[dual]]
-𓉻 𓂝 𓈐 | dort | here, there, yonder | 𓉻 dart
-𓉿 ~ 𓈐 track *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
+𓉻 𓂝 𓉿 | door | 鬥門 dòumen [[dual]]  
+𓉻 𓂝 𓈐 | dort | here, there, yonder | 𓉻 dart  
+𓉿 ⋍ 𓈐 track *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
 
-𓉻 𓊪 𓅱 #kꜣpw keep ≈ gate 𒆍 ká
-𓉻 𓊪 𓅱 #kꜣpw keep "roof" :
-𓉻 𓊪 𓅱 #kꜣpw •korphe > ὀροφή orophḗ > roof
+𓉻 𓊪 𓅱 #kꜣpw keep ≈ gate 𒆍 ká  
+𓉻 𓊪 𓅱 #kꜣpw keep "roof" :  
+𓉻 𓊪 𓅱 #kꜣpw •korphe > ὀροφή orophḗ > roof  
 
-ὀροφή f (orophḗ), ), )
+ὀροφή f (orophḗ), ), )  
 
-# door ≈ Dach
-ጣራ ṭara ≈ Dach [[roof]]
-𒋫𒊏𒀭 ta-ra-an ≈ Dach
-ጣራ ṭara > teulada <> [[Teil]] 
-ጣራ ṭara <> կտուր ktur <> кры́ша krýša
+# door ≈ Dach  
+ጣራ ṭara ≈ Dach [[roof]]  
+𒋫𒊏𒀭 ta-ra-an ≈ Dach  
+ጣራ ṭara > teulada ⇔ [[Teil]]  
+ጣራ ṭara ⇔ կտուր ktur ⇔ кры́ша krýša  
 
 
 

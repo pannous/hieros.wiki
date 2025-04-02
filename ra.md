@@ -1,4 +1,4 @@
-[[𓇳]] ray ,rad² 𔗑 ru 𓁜 Hora
+[[𓇳]] ray ,rad² 𔗑 ru 𓁜 Hora  
 [[𓇶]] 𒉆𒊑𒊑 radiance  
 [[𓁿]] [[𓁹]] iri mira  
 [[𓂋]] 𓎫 𓏓 UR  

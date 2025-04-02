@@ -28,4 +28,4 @@ https://en.wiktionary.org/wiki/hoe#Translations
 𓌻 | hoebel = love |  
 𓇋 𓀁 𓎡 𓈖 𓏌 𓅱 𓆱 | hoe | √ackern  
 
-𒄑𒃡 ĝušur2 "harrow" #maškakātu
+𒄑𒃡 ĝušur2 "harrow" #maškakātu  

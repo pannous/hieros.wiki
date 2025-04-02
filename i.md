@@ -1,7 +1,7 @@
 𓇋  
-[[𓇋]][𓀁](𓀁) ĩ ι ı͗ j 
-𒄿 I 𒐊 I₂, I2, Í, IÁ, IA2 ia₂
-𐀂 𐘚 Y yad 𐤉 
+[[𓇋]][𓀁](𓀁) ĩ ι ı͗ j  
+𒄿 I 𒐊 I₂, I2, Í, IÁ, IA2 ia₂  
+𐀂 𐘚 Y yad 𐤉  
 𔐀 ego I  
 
 ER R > Я > [[ί]] > YA	> yo I  
@@ -10,8 +10,8 @@ r > [[ι]] > l
 phone | sign | meaning  
 --|------|--------  
 I	|	[[𒄿]] |  
-I3	|	[[𒉌]] | 𒄑𒉌 oil, fat
-I₅ | [[𒅗]] | KIR / KU
+I3	|	[[𒉌]] | 𒄑𒉌 oil, fat  
+I₅ | [[𒅗]] | KIR / KU  
 IA	|	[[𒅀]] |  
 IA3	|	[[𒉌]] |  
 IB	|	[[𒅁]] |  

@@ -1,16 +1,16 @@
-# track  طُرُق ṭuruq طْريق ṭrīq the.rêge ڕێگە
+# track  طُرُق ṭuruq طْريق ṭrīq the.rêge ڕێگە  
 
 Central root of a many-branched linguistic tree:  
 
-𒋻 TAR track > tillaˣ > callaˣ ≈ galaxis
-𒋻 TAR track ≈ ˢtrack Strecke شَارِع šāriʕ सड़क saṛak 𒀭𒀹𒀭 #sūqu سكّة sekka 
+𒋻 TAR track > tillaˣ > callaˣ ≈ galaxis  
+𒋻 TAR track ≈ ˢtrack Strecke شَارِع šāriʕ सड़क saṛak 𒀭𒀹𒀭 #sūqu سكّة sekka  
 
 [[drag]] [[trag]]  
 dice [[duce]] dào 道 doceō teach docket **docu**ment [[token]] < [[take]] < **trag** **[[track]]** 道 > [[𓈍]] [[tag]] 𓏴 > ✓ tick ticket ⇔ [[title]] [[tablet]] tread treat tret tram trample 𓇼 𓏏 𓇳 Tag [[𒌓]]?  
 
-𒁺𒍑 du-us₂ 𒄭𒍑 du₁₀us₂ ≈ τρίβος tríbos track? <> friend
+𒁺𒍑 du-us₂ 𒄭𒍑 du₁₀us₂ ≈ τρίβος tríbos track? ⇔ friend  
 
-𒁺 DU/RE₆ 𒁽𒁽 দৌৰা doura "run" @ [[track]]
+𒁺 DU/RE₆ 𒁽𒁽 দৌৰা doura "run" @ [[track]]  
 
 
 track *dorga  доро́га doróha 도로 doro [[road]] reversed  
@@ -57,4 +57,4 @@ draw < drag trag ⇔ [[track]] ⇔ treib
 𒁕𒇻 	da-ru  
 𒁕𒇻 	draw (a needle or pin), water drawer, roam around, to move  
 
-𓍿 𓈖 tkan in 𓅓 𓍿 𓈖 𓈐 matkaⁿ [[track]]
+𓍿 𓈖 tkan in 𓅓 𓍿 𓈖 𓈐 matkaⁿ [[track]]  

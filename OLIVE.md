@@ -1,6 +1,6 @@
-# OLIVE
+# OLIVE  
 
-[[𒉌]] OIL 🝆
+[[𒉌]] OIL 🝆  
 
 𓆓 𓏏 𓏤 | oil | djait ≈ dsait ≈  
 
@@ -24,7 +24,7 @@ zirdum ⇔ [Sard](seed)
 𓎯 𓏏 𓏏 𓁐 | (divinity) Bastet |  
 𓎯 𓏪 | oil, grease |  
 
-# 7 sacred oils
+# 7 sacred oils  
 
 𓏏 𓍯 𓅱 𓏏 | one of the seven sacred oils | ™ ⋍⋍ tvrvt  
 𓏏 𓍯 𓏏 𓎸 | one of the seven sacred oils | ™  
@@ -40,7 +40,7 @@ zirdum ⇔ [Sard](seed)
 𓈎 𓃀 𓆭 | tree (moringa arabica) |  
 𓈎 𓃀 𓇋 𓇋 | jar (for beer) | Kübel  
 
-### 
+###  
 
 𓋴 𓆑 𓏏 𓏊 | oil, conifer resin ? | Saft +++  (aus)Schied… / (ab)Scheid…  
 𓋴 𓆑 𓍿 𓎯 | oil? | ^^ Saft +++ ⇔ s-r-p 𓆑 serpent[juice] !! ⇔ resin:𓋴𓆑  

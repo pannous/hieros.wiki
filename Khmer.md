@@ -1,6 +1,6 @@
 Black = Khmer 𓆎𓅓𓏜  (vs Red Khmer)  
 
-𓆎 𓅓 𓏜 < time-ri,tima-ri black timbre @ Hurrian
+𓆎 𓅓 𓏜 < time-ri,tima-ri black timbre @ Hurrian  
 
 Khm𓏜, «Kaiman» name of [human](Human) 𓆎𓏏𓀀𓁐𓏥 / Egypt(ians) 𓆎𓏏𓊖𓏏  
 

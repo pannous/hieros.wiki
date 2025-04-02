@@ -1,4 +1,4 @@
-𒈮 𓍊 𓍛 𓍐 𓌂 𓌃 𓏱 ματσόλα matsóla mace mallet hammare [[hammer]] µbeat 𒉺 
+𒈮 𓍊 𓍛 𓍐 𓌂 𓌃 𓏱 ματσόλα matsóla mace mallet hammare [[hammer]] µbeat 𒉺  
 
 𒈮 ≈ 𓍊 astonishing wanderword with deep links  
 
@@ -6,7 +6,7 @@
 [[𓍛]] 'Hermes' Meißel [[Mace]] мөчир möčir  
 [[𓍛]]  Ἑρμῆς 𒊩𒇬	emeš emezi (SAL+LAGAR)	priest ⇔ en  
 [[𓍛]] Majesty (Machtsymbol)  
-[[𓌂]]𓅓𓏏 𓏥 Macht ⇔ [[Machete]] mattock (Maurerhammer, Breithacke, Haueisen) 
+[[𓌂]]𓅓𓏏 𓏥 Macht ⇔ [[Machete]] mattock (Maurerhammer, Breithacke, Haueisen)  
 [[𓌃]] mot / bat  
 [[𓆢]] [[𓍋]] 𓆢 [[𓍊]] Narmer  
 [[𓌹]] hamour Hammer  𓄿𓄟𓋴[[𓌄]]  
@@ -22,9 +22,9 @@ similar semantics with different phonetics
 
 𒅴 𒍠𒂵𒁇𒁇	eme-zag-ga-bar-bar	emezagabarbar	driveling  
 
-𒈦 MAŠ masonry in 𒎎𒈦𒁕	na₄ maš-da mašda	"stone" <> Marmor marble <> mace
+𒈦 MAŠ masonry in 𒎎𒈦𒁕	na₄ maš-da mašda	"stone" ⇔ Marmor marble ⇔ mace  
 
-# machete
+# machete  
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  
 [𓌜](𓌜) scimitar sword ?  
 [[𓌳]] sickle  
@@ -53,22 +53,22 @@ _𒂵𒊏𒁍 [[scrape]]
 𒈠𒊭𒁺 	ma-ša-du  𐎎𐎃𐎕 mḫṣ ⇔ mace 𒈠𒄩𒍮 maḫāṣum מָחַץ māḥaṣ  
 𒈠𒊭𒁺 	to beat, strike (with disease)  
 
-𒈠𒄩𒍣𒅎 ma-ḫa-ṣí-im
-𒈠𒄩𒍣𒅎 beating
+𒈠𒄩𒍣𒅎 ma-ḫa-ṣí-im  
+𒈠𒄩𒍣𒅎 beating  
 
 𓇥 𓂋 gemære 𓇋 𓐝 𓅓 𓇥 𓂋 𓊅 Gemäuer •Gemäuçer @ [[mace]]  
 
-𒁹 #ikkillu Keilerei "lamentation; clamor, uproar" 𒀸 makkaš₂ [[mace]]
+𒁹 #ikkillu Keilerei "lamentation; clamor, uproar" 𒀸 makkaš₂ [[mace]]  
 
 
-𒅎𒋫𒄩𒊍 im-ta-ḫa-aṣ imtaḫaṣ 𓅓 𓂝 𓆓 𓂧 𓐦 𓂡 •madδaḫaṣu ? 𓌃 𓏱 
-𒅎𒋫𒄩𒊍 strike, struck <> em.touch? 𓆼 𓄿 𓂝 𓂡 
-<>
-𒅎𒄩𒍪 im-ḫa-sú imḫassū √ mace
-𒅎𒄩𒍪 strike
-≈
-𒈠𒄩𒍣 ma-ḫa-ṣí maḫaṣī 𒉺 maḫāṣu 𐎎𐎃𐎕 mḫṣ 󳲌 𓐦 𓅱 Medjedu ☑ mëshoj 𓐓 𓌇 ?
-𒈠𒄩𒍣 strike
-≈
-𒈠𒄩𒍣𒅎 ma-ḫa-ṣí-im maḫāṣim √ mace 𒈮 𓍊 𓍛 𓍐 𓌂 𓌃 𓏱
-𒈠𒄩𒍣𒅎 hit
+𒅎𒋫𒄩𒊍 im-ta-ḫa-aṣ imtaḫaṣ 𓅓 𓂝 𓆓 𓂧 𓐦 𓂡 •madδaḫaṣu ? 𓌃 𓏱  
+𒅎𒋫𒄩𒊍 strike, struck ⇔ em.touch? 𓆼 𓄿 𓂝 𓂡  
+⇔  
+𒅎𒄩𒍪 im-ḫa-sú imḫassū √ mace  
+𒅎𒄩𒍪 strike  
+≈  
+𒈠𒄩𒍣 ma-ḫa-ṣí maḫaṣī 𒉺 maḫāṣu 𐎎𐎃𐎕 mḫṣ 󳲌 𓐦 𓅱 Medjedu ☑ mëshoj 𓐓 𓌇 ?  
+𒈠𒄩𒍣 strike  
+≈  
+𒈠𒄩𒍣𒅎 ma-ḫa-ṣí-im maḫāṣim √ mace 𒈮 𓍊 𓍛 𓍐 𓌂 𓌃 𓏱  
+𒈠𒄩𒍣𒅎 hit  

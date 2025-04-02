@@ -77,9 +77,9 @@ Often derived from Proto-Indo-European *dʰer- (“to hold”),[1][2] but this r
 
 𓈍 | crown | [[𓎝]] Krone vs throne tânj tâj taç تاج tag tiara ϯⲭⲗⲟⲙ ZAR! ϭⲓⲭⲗⲟⲙ abesar caron نجcتهختو  ⲭⲗⲟⲙⲗⲉⲙ Kremlin  
 
-# throne names
-[[cartouche]] names
-󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 [[horus]] [[name]] honory title  󴊇·… "serekh" 𓋴 𓂋 𓐍  <>
+# throne names  
+[[cartouche]] names  
+󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 [[horus]] [[name]] honory title  󴊇·… "serekh" 𓋴 𓂋 𓐍  ⇔  
 
-𓃡 כֶּלֶב kélev ≈ 𓃡󴊇 ≈ 𓃫󴊇 caliph in throne name of Peribsen
+𓃡 כֶּלֶב kélev ≈ 𓃡󴊇 ≈ 𓃫󴊇 caliph in throne name of Peribsen  
 

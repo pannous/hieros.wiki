@@ -1,1 +1,1 @@
-𓆓 𓂧 𒅅𒋫𒁉 iq-ta-bi quoth
+𓆓 𓂧 𒅅𒋫𒁉 iq-ta-bi quoth  

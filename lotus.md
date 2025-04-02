@@ -1,6 +1,6 @@
-# 🪷 lotus
+# 🪷 lotus  
 
-𑁍 LOTUS [[Brahmi]] sign 𐩕 🧘 
+𑁍 LOTUS [[Brahmi]] sign 𐩕 🧘  
 
 𓆼 lotus plant  
 
@@ -11,23 +11,23 @@
 𓊃 𓈙 𓈙 𓈖 𓆸 | lotus |  Silily Laila Lilie / ciCylon / Sicily  
 
 
-𓈖 𓅘 𓃀 𓏏 | lotus-bud sceptre | نیلوفر آبی nilufar-e âbi™
-𓈖 𓎛 𓃀 𓏏 | lotus bud sceptre | نَيْلُوفَر naylūfar genus Nelumbo Nymphaea — see water lily
-𓈖 𓎛 𓃀 𓏏 | lotus bud sceptre | <> 𓅘𓎛 𓃀𓏏[[𓆹]] bud
+𓈖 𓅘 𓃀 𓏏 | lotus-bud sceptre | نیلوفر آبی nilufar-e âbi™  
+𓈖 𓎛 𓃀 𓏏 | lotus bud sceptre | نَيْلُوفَر naylūfar genus Nelumbo Nymphaea — see water lily  
+𓈖 𓎛 𓃀 𓏏 | lotus bud sceptre | ⇔ 𓅘𓎛 𓃀𓏏[[𓆹]] bud  
 
 𓆹 bud 𓆺 Blüte 𓆸 phyto [[𓆰]] Blatt plant  
 
-𓃀 𓏏 𓆹 पद्म padma "lotus"
+𓃀 𓏏 𓆹 पद्म padma "lotus"  
 
 
-𓂝 𓃀 𓏏 𓉽 | staff of office |
+𓂝 𓃀 𓏏 𓉽 | staff of office |  
 
-𓇕 𓇚 𓇊 𓇈
+𓇕 𓇚 𓇊 𓇈  
 
-M8 𓆷 pool with lotus flowers
-M9 𓆸 lotus flower
-M10 𓆹 lotus bud with straight stem
-M12 𓆼 lotus plant
+M8 𓆷 pool with lotus flowers  
+M9 𓆸 lotus flower  
+M10 𓆹 lotus bud with straight stem  
+M12 𓆼 lotus plant  
 
 𓎛𓃀𓏏𓆰 [[herb]]s [[reanalysis]] :  
 

@@ -70,7 +70,7 @@
 
 [[𓅡]] Pow…  
 
-𒈾𒉺𒀾 na-pa-áš napāš πᾶς abundance
+𒈾𒉺𒀾 na-pa-áš napāš πᾶς abundance  
 𒈾𒉺𒀾 na-pa-áš napāš = breathe 𓂊𓄤  𒀭𒊺𒉀   d'nisaba  
 
-𓃀 𓈖 𓂋 𓇋 𓇋 𓏏 𓏮 𓇜 𓀜 𓀀 𓏥 | confectioners | panchrestārius +++ 
+𓃀 𓈖 𓂋 𓇋 𓇋 𓏏 𓏮 𓇜 𓀜 𓀀 𓏥 | confectioners | panchrestārius +++  

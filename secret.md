@@ -7,7 +7,7 @@
 𓊃 𓈙 𓏏 𓍔 𓄿 𓅱 𓏜 | secretly | tajně  
 [[cover]] crypton κρυφῇ חפא châphâ' חבא châbâ kabale اّرس  
 
-𒆕 šukur secret 𒄀𒆕 enclosure
+𒆕 šukur secret 𒄀𒆕 enclosure  
 
 secret = conceal:  
 skrýt  
@@ -18,7 +18,7 @@ skrývat
 
  *(s)teg- “to cover”  
  https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/(s)teg-  
-𓂧 𓎼 𓀃 | hide | 𒀜𒄬 adḫal < adgal < dagal:
+𓂧 𓎼 𓀃 | hide | 𒀜𒄬 adḫal < adgal < dagal:  
 𓂧 𓎼 𓀃 | hide | ducken decken / ➙ verstecken s+D46…  
 𓂧 𓎼 𓀃 | hide | ducken < درق darraq  
 𓂧 𓎼 𓄿 𓇋 | hide | ducken! +++ DE / ⇔duq=look duck=walk  
@@ -35,9 +35,9 @@ skrývat
 𓂧 𓎼 𓀃 gizlemek reverse?  
 
 
-𒀜𒄬 ᵖad-hał пӑхӑр păh̬ăr "copper" ≈ petra
-𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ "copper"    ≈  lith 
-𒀜𒄬 ʳad-hal ރަތުލޯ ratulō ≈ 𒍏 URUDUˡ ≈ Erz
+𒀜𒄬 ᵖad-hał пӑхӑр păh̬ăr "copper" ≈ petra  
+𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ "copper"    ≈  lith  
+𒀜𒄬 ʳad-hal ރަތުލޯ ratulō ≈ 𒍏 URUDUˡ ≈ Erz  
 
 
 

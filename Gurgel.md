@@ -1,4 +1,4 @@
-# Gurgel 𓐍 𓐍 𓄈
+# Gurgel 𓐍 𓐍 𓄈  
 
 𓄈 gù/KA 𒄘 Gurgel кърга  𓐍 𓐍 𓄈 (throat/neck)  
 𓄈 gù/KA 𒄘 Kehle  
@@ -12,7 +12,7 @@
 
 囗 ≈ ㅂ ≈ 𓎟 kuhle/kehle/hole 𓎡 ⇔ gurgel  
 
-𒆂 giguru₃ @ Gurgel "swallow"
+𒆂 giguru₃ @ Gurgel "swallow"  
 
 𒃮 GABA < kilp < •Karba thorax 𓇥𓂋 Grenze krūškurvis կրծքավանդակ krckʿavandak կուրծք kurckʿ Gurgel  
 𒃮 GABA thorax, chest, breast, front  
@@ -27,4 +27,4 @@
 
 kokë, krye, krenë	kuck "Kugel" crown cranial "head" @ Albanian ⇔ Gurgel  
 
-𒅗 KIR₄ gu₃ Gurgel 𓂋 𓎫  גרון garon grt, gullet hunguriga 喉咙 ᵍhóulóng <> [[Kehle]]
+𒅗 KIR₄ gu₃ Gurgel 𓂋 𓎫  גרון garon grt, gullet hunguriga 喉咙 ᵍhóulóng ⇔ [[Kehle]]  

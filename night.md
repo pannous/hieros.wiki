@@ -1,13 +1,13 @@
-![](https://private-user-images.githubusercontent.com/516118/354886919-6584e3ab-5574-4018-a4cf-6c21ef338f36.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjI3NTk4NjUsIm5iZiI6MTcyMjc1OTU2NSwicGF0aCI6Ii81MTYxMTgvMzU0ODg2OTE5LTY1ODRlM2FiLTU1NzQtNDAxOC1hNGNmLTZjMjFlZjMzOGYzNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwODA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDgwNFQwODE5MjVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wZDRiYzZjNmE2MTZjY2MxOGEzYjY0MzYxOThlZmM3NzExZGVmYzdmOTgzMGExOGNlMDgwMGYwMjRmNzE2NTM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.ogoQxZ1HdOZd463MPb_V7wnOqHW4tBmTuFLEHxA_ypQ) 🝯
+![](https://private-user-images.githubusercontent.com/516118/354886919-6584e3ab-5574-4018-a4cf-6c21ef338f36.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjI3NTk4NjUsIm5iZiI6MTcyMjc1OTU2NSwicGF0aCI6Ii81MTYxMTgvMzU0ODg2OTE5LTY1ODRlM2FiLTU1NzQtNDAxOC1hNGNmLTZjMjFlZjMzOGYzNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwODA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDgwNFQwODE5MjVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wZDRiYzZjNmE2MTZjY2MxOGEzYjY0MzYxOThlZmM3NzExZGVmYzdmOTgzMGExOGNlMDgwMGYwMjRmNzE2NTM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.ogoQxZ1HdOZd463MPb_V7wnOqHW4tBmTuFLEHxA_ypQ) 🝯  
 
-𒈪 ≈ 𓇯·𒐍 ≈ 𓇯·𓐁 ≈ 𓇲 ≈ 𓇰 N.8 ≈ Nacht / night
-![](https://private-user-images.githubusercontent.com/516118/354886919-6584e3ab-5574-4018-a4cf-6c21ef338f36.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjI3NTk4NjUsIm5iZiI6MTcyMjc1OTU2NSwicGF0aCI6Ii81MTYxMTgvMzU0ODg2OTE5LTY1ODRlM2FiLTU1NzQtNDAxOC1hNGNmLTZjMjFlZjMzOGYzNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwODA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDgwNFQwODE5MjVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wZDRiYzZjNmE2MTZjY2MxOGEzYjY0MzYxOThlZmM3NzExZGVmYzdmOTgzMGExOGNlMDgwMGYwMjRmNzE2NTM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.ogoQxZ1HdOZd463MPb_V7wnOqHW4tBmTuFLEHxA_ypQ)
+𒈪 ≈ 𓇯·𒐍 ≈ 𓇯·𓐁 ≈ 𓇲 ≈ 𓇰 N.8 ≈ Nacht / night  
+![](https://private-user-images.githubusercontent.com/516118/354886919-6584e3ab-5574-4018-a4cf-6c21ef338f36.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjI3NTk4NjUsIm5iZiI6MTcyMjc1OTU2NSwicGF0aCI6Ii81MTYxMTgvMzU0ODg2OTE5LTY1ODRlM2FiLTU1NzQtNDAxOC1hNGNmLTZjMjFlZjMzOGYzNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwODA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDgwNFQwODE5MjVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wZDRiYzZjNmE2MTZjY2MxOGEzYjY0MzYxOThlZmM3NzExZGVmYzdmOTgzMGExOGNlMDgwMGYwMjRmNzE2NTM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.ogoQxZ1HdOZd463MPb_V7wnOqHW4tBmTuFLEHxA_ypQ)  
 
 𒈿 NA2, NU2 √nieder lie (down) 𒀩 ALAN  
 
 𒈿𒁕 nud-da ˈunt-a night => 𒂍𒈿 bed-chamber 𒆠𒈿 sleeping quarter, bed •corner  
 
-[[𓇰]]
+[[𓇰]]  
 𓎡𓎡𓇰 = [[𒈪]] GIG gece@Turk kēče գիշեր ɡiʃɛɾ @ Armenian  
 𓎡𓎡𓇰 = 𒈪 GIG գիշեր ɡiʃɛɾ  (night) !  
 𓎡𓎡𓇰 = 𒈪 GIG ≈ 𒈬𒅆 G̃U₁₀-IGI "night" ( 𒈬𒅆 mu-ši sic! )  
@@ -20,7 +20,7 @@
 
 𒈪 MI µnight µnegro [[𒍼]] GIG •ǦIG sick night  
 
-𒈬𒅆𒅎 mu-ši-im mušim "night" !?
+𒈬𒅆𒅎 mu-ši-im mušim "night" !?  
 
 𒀭𒈹[[𒆳]]   KUR secret invisible Venus at night  
 
@@ -85,22 +85,22 @@ dare = dark night @ Hausa
 𓎛 𓈖 𓏌 𓏏 𓁐 | mistress | •conute  
 
 
-# Lila late ¬light
-Akkadian: 𒆥𒋝 (liliātu)
-Amharic: ሌት (let), ሌሊት (lelit)
-Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)
-    Egyptian Arabic: ليل m (lēl), ليلة f (lēla)
-    Hijazi Arabic: ليلة f (lēla), ليل m (lēl)
-    Assyrian Neo-Aramaic: ܠܲܝܠܹܐ m (layle)
-    Classical Syriac: ܠܠܝܐ m (lilyā’)
-    Hebrew: לליא m (lilyā’)
+# Lila late ¬light  
+Akkadian: 𒆥𒋝 (liliātu)  
+Amharic: ሌት (let), ሌሊት (lelit)  
+Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)  
+    Egyptian Arabic: ليل m (lēl), ليلة f (lēla)  
+    Hijazi Arabic: ليلة f (lēla), ليل m (lēl)  
+    Assyrian Neo-Aramaic: ܠܲܝܠܹܐ m (layle)  
+    Classical Syriac: ܠܠܝܐ m (lilyā’)  
+    Hebrew: לליא m (lilyā’)  
 
 
-𒈬𒉈𒄴 mu-ne-iḫ √night მიჩუმება mičumeba
-𒈬𒉈𒄴 quieten    
+𒈬𒉈𒄴 mu-ne-iḫ √night მიჩუმება mičumeba  
+𒈬𒉈𒄴 quieten  
 
-𓎛 𓆰 𓈖 𓎡 𓇋 𓇋 𓏏 𓂢 𓋳 | bed, bier | shank, Schenke! @ night Kajüte Koje
+𓎛 𓆰 𓈖 𓎡 𓇋 𓇋 𓏏 𓂢 𓋳 | bed, bier | shank, Schenke! @ night Kajüte Koje  
 
-𓈖 𓎡 𓏮 𓀁 | meditate on, think about | √gnost @ night
+𓈖 𓎡 𓏮 𓀁 | meditate on, think about | √gnost @ night  
 
-𓈖 𓎡 𓂺 | copulate | niquer FR +++
+𓈖 𓎡 𓂺 | copulate | niquer FR +++  

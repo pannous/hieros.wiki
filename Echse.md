@@ -1,6 +1,6 @@
 [𓆈](𓆈)  
 
-𒈲𒁕𒆸 dragóⁿ "gecko"
+𒈲𒁕𒆸 dragóⁿ "gecko"  
 
 𒉿𒉌𒇻𒊒 	pi-zal-lu-ru  gecko  
 

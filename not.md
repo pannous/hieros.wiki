@@ -7,14 +7,14 @@
 
 𒍝𒂊𒈾 za-e-na ohne Sie "except you"  
 
-# Not @ [[naut]] 𓈖
+# Not @ [[naut]] 𓈖  
 
-𒈾𒀜𒋫 natta not @ Hittite
+𒈾𒀜𒋫 natta not @ Hittite  
 
 𓈖 𓆑 𓄿 𓂋 𓇾 𓈇 𓏤 | lost | never-terra?  
 𓈖 𓂋 𓂡 | fear (someone), overawe | √Not ⇔ emergency  
 
-# Not-Rettung
+# Not-Rettung  
 𒈾𒊏𒊒𒋾 na-ra-ru-ti Not-Rettung "aid, help"  ⲛⲉⲙ-ϯⲧⲟⲧ⳼ 	 give hand, help, aid to  
 
 𓈖 𓂋 𓆂 𓂡 | protect? | 𐎐𐎙𐎗 nġr enguard (𓂋 𓆂 grain)  
@@ -27,22 +27,22 @@
 𓈖 𓉔 𓅪    | escape (death) | √naut ⇔ Not not today ⇔  
 𓅱 𓉔 𓂢    | escape | (𓅱 wn)  
 
-𒌑𒌌 not, … without …
+𒌑𒌌 not, … without …  
 
 
-انتقاد intiqād discredit defame
+انتقاد intiqād discredit defame  
 
 
-𒅔𒈾𒁉𒌅 in-na-bi-tu
-𒅔𒈾𒁉𒌅 ent¬habit ent-fled
-𒅔𒈾𒁉𒌅 flee, fled
-≈
-𒀉𒋫𒁉𒀉 it-ta-bi-it  𓇋 𓆑 𓂧 𓏮 𓂢 𓁺 𓃀 𓍿 𓂡 
-𒀉𒋫𒁉𒀉 ent-flieht   𓅱 𓏏 𓐍 𓂻 𓃀 𓉔 𓂻 
-𒀉𒋫𒁉𒀉 flee, fled
+𒅔𒈾𒁉𒌅 in-na-bi-tu  
+𒅔𒈾𒁉𒌅 ent¬habit ent-fled  
+𒅔𒈾𒁉𒌅 flee, fled  
+≈  
+𒀉𒋫𒁉𒀉 it-ta-bi-it  𓇋 𓆑 𓂧 𓏮 𓂢 𓁺 𓃀 𓍿 𓂡  
+𒀉𒋫𒁉𒀉 ent-flieht   𓅱 𓏏 𓐍 𓂻 𓃀 𓉔 𓂻  
+𒀉𒋫𒁉𒀉 flee, fled  
 
-𒈾𒊍𒊏𒀜 na-aṣ-ra-at naṣrat ≈ na oprezu
-𒈾𒊍𒊏𒀜 vigilant
+𒈾𒊍𒊏𒀜 na-aṣ-ra-at naṣrat ≈ na oprezu  
+𒈾𒊍𒊏𒀜 vigilant  
 
 
 𒉌𒍻𒂗 i₃-ge-en	igen 𓇋 𓅱 𓐍 𓅓 𓂜 | ignorant  
@@ -112,54 +112,54 @@ She's not my wife.
 
 𒀭𒉣𒇻 	an-zil-lu 	abomination, taboo  
 
-𒅔𒈾𒊍𒍝𒄴 in-na-az-za-aḫ entzieh ≠ einzieh
-𒅔𒈾𒊍𒍝𒄴 disinherit(ed)
+𒅔𒈾𒊍𒍝𒄴 in-na-az-za-aḫ entzieh ≠ einzieh  
+𒅔𒈾𒊍𒍝𒄴 disinherit(ed)  
 
-𒀀𒈾𒍝𒄴 a-na-sà-aḫ 𓂜 enterbe, enteigne
-𒀀𒈾𒍝𒄴 𐌹𐌽𐍅𐌹𐌳𐌰𐌽 inwidan infitior
-𒀀𒈾𒍝𒄴 disinherit, disown
+𒀀𒈾𒍝𒄴 a-na-sà-aḫ 𓂜 enterbe, enteigne  
+𒀀𒈾𒍝𒄴 𐌹𐌽𐍅𐌹𐌳𐌰𐌽 inwidan infitior  
+𒀀𒈾𒍝𒄴 disinherit, disown  
 
-𒈾𒊓𒄭𒅎 na-sa-ḫi-im 𓂜 enterbe
-𒈾𒊓𒄭𒅎 насле́дства lišítʹ naslédstva
-𒈾𒊓𒄭𒅎 disinherit, disown
-
-
-𒀭𒁺𒊏𒅈 an-du-ra-ar 𓂜 andurār 
-𒀭𒁺𒊏𒅈 @andro @Andorra! አርነት ʾärnät
-𒀭𒁺𒊏𒅈 freedom
-
-𒈾𒊓𒄭𒅎 na-sa-ḫi-im 𓂜 𓏎 𓋴 𓎛 𓁷 𓂋 𓐡 𓈐 
-𒈾𒊓𒄭𒅎 remove (child) 𓂜 𓋴 𓍿 𓊃 𓍞 
-
-𒄿𒄖(𒊩𒆳) ≈
-𒈨𒄖𒁴 me-gu-tim
-𒈨𒄖𒁴 negligence <> [[negative]]
-
-𒉡𒆪𒌫𒁴 nu-ku-úr-tim <> 𓂜 nega/negro-
-𒉡𒆪𒌫𒁴 foreign (country 𒈠𒀜)
-
-𒉌𒁍 ni-pu… נִשְׁבַּע nishbá!
-𒉌𒁍 pledge
-𒉌𒁍𒍪 ni-pu-sú
-𒉌𒁍𒍪 pledge @ nepotism?
-𒉌𒁍𒁴 ni-pu-tim
-𒉌𒁍𒁴 pledge (Pfand) 𓂜 ;)
+𒈾𒊓𒄭𒅎 na-sa-ḫi-im 𓂜 enterbe  
+𒈾𒊓𒄭𒅎 насле́дства lišítʹ naslédstva  
+𒈾𒊓𒄭𒅎 disinherit, disown  
 
 
-𒈾𒁉𒅖𒋾 na-bi-iš-ti  ≈
-𒈾𒁉𒅖𒋾 banish
-<>
-𒈾𒀸𒁍𒄴 na-aš-pu-uḫ ¬aus¬spuck?
-𒈾𒀸𒁍𒄴 na-aš-pu-uḫ >> naƒphyḫ > نَفْي nafy
-𒈾𒀸𒁍𒄴 naʳ•-pu-uḫ निर्वासन nirvāsan
-𒈾𒀸𒁍𒄴 exile
+𒀭𒁺𒊏𒅈 an-du-ra-ar 𓂜 andurār  
+𒀭𒁺𒊏𒅈 @andro @Andorra! አርነት ʾärnät  
+𒀭𒁺𒊏𒅈 freedom  
+
+𒈾𒊓𒄭𒅎 na-sa-ḫi-im 𓂜 𓏎 𓋴 𓎛 𓁷 𓂋 𓐡 𓈐  
+𒈾𒊓𒄭𒅎 remove (child) 𓂜 𓋴 𓍿 𓊃 𓍞  
+
+𒄿𒄖(𒊩𒆳) ≈  
+𒈨𒄖𒁴 me-gu-tim  
+𒈨𒄖𒁴 negligence ⇔ [[negative]]  
+
+𒉡𒆪𒌫𒁴 nu-ku-úr-tim ⇔ 𓂜 nega/negro-  
+𒉡𒆪𒌫𒁴 foreign (country 𒈠𒀜)  
+
+𒉌𒁍 ni-pu… נִשְׁבַּע nishbá!  
+𒉌𒁍 pledge  
+𒉌𒁍𒍪 ni-pu-sú  
+𒉌𒁍𒍪 pledge @ nepotism?  
+𒉌𒁍𒁴 ni-pu-tim  
+𒉌𒁍𒁴 pledge (Pfand) 𓂜 ;)  
 
 
-𒈾𒁉𒄭 na-bi-ḫi √no… √neben
-𒈾𒁉𒄭 objectors
+𒈾𒁉𒅖𒋾 na-bi-iš-ti  ≈  
+𒈾𒁉𒅖𒋾 banish  
+⇔  
+𒈾𒀸𒁍𒄴 na-aš-pu-uḫ ¬aus¬spuck?  
+𒈾𒀸𒁍𒄴 na-aš-pu-uḫ >> naƒphyḫ > نَفْي nafy  
+𒈾𒀸𒁍𒄴 naʳ•-pu-uḫ निर्वासन nirvāsan  
+𒈾𒀸𒁍𒄴 exile  
 
 
-𒈬𒉈𒄴 mu-ne-iḫ √night მიჩუმება mičumeba
-𒈬𒉈𒄴 quieten
+𒈾𒁉𒄭 na-bi-ḫi √no… √neben  
+𒈾𒁉𒄭 objectors  
 
--nutsuz = without @ Turk
+
+𒈬𒉈𒄴 mu-ne-iḫ √night მიჩუმება mičumeba  
+𒈬𒉈𒄴 quieten  
+
+-nutsuz = without @ Turk  

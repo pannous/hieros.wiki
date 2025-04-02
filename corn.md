@@ -1,6 +1,6 @@
-# corn ⇔ grown
+# corn ⇔ grown  
 
-𓂋 അരി aɾi = seed @ Malayalam < കുരു kuɾuⁿ [[corn]] Dravidian
+𓂋 അരി aɾi = seed @ Malayalam < കുരു kuɾuⁿ [[corn]] Dravidian  
 
 ☽ տարի tari 𒋫 [[taur]]ᵒⁿ > 𒋡 cowr corn > [[horn]]  
 
@@ -8,7 +8,7 @@
 
 𓂋 cereal > غَلَّة ḡalla) =>  غَلَّ ḡalla, “to yield”  
 
-𓎤 corn ŠE 𓎤𓏤𓌽𓏥 #sšr 𓋴 𓍱 𓂋 𓌽 𓏥 𓊘𓌽 শস্য śosśo 𒊺 ŠE'um šiprim grain 
+𓎤 corn ŠE 𓎤𓏤𓌽𓏥 #sšr 𓋴 𓍱 𓂋 𓌽 𓏥 𓊘𓌽 শস্য śosśo 𒊺 ŠE'um šiprim grain  
 
 <?> Greek  
 κεχρί kechrí  

@@ -1,6 +1,6 @@
-# Kush
+# Kush  
 
-𒆳𒆪𒌋𒋛  KUR.ku-u-si kūsi kūši Kush
+𒆳𒆪𒌋𒋛  KUR.ku-u-si kūsi kūši Kush  
 
 [[𒆜]] KASKAL  
 

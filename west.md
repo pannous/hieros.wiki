@@ -23,8 +23,8 @@
 
 [[𓊿]] Amun #IMNT immense “west”  
 
-"Left-Hand" facing north
-𓂢 ⋆Carp! ⲕⲁϩ ⇔ 𓎼 𓄿 Gar @ Mongolian Dzungar Zűn 左 zuǒⁿ 'left' + Gar 'hand' 
+"Left-Hand" facing north  
+𓂢 ⋆Carp! ⲕⲁϩ ⇔ 𓎼 𓄿 Gar @ Mongolian Dzungar Zűn 左 zuǒⁿ 'left' + Gar 'hand'  
 [[𓅆]] Greif غَرْب ḡrb غُرَاب ḡurāb Rabe [[big]]  
 [[𓅆]] غَرْب gharb “west” qərb ... ⇔  ערובה ʿrōbā Europe  
 [[𓅆]] غَرْب gharb ⇔ 𒆏 GÚB 𓎼𓃀𓅡 GAB₂ "left arm"  
@@ -124,7 +124,7 @@ The modern connotations of 'Lybians' have little to do with the Egyptian [[ethno
 [[𒌓]][[𒋙]] erebu, “to set, occident, west” (Akkadian)  
 𐤏𐤓𐤁 ʿereb Abend vs Arab!  
 
-# West = Death
+# West = Death  
 [[𓊿]] ምዕራብ məʿrab מערבא ma‘rbā  
 мағриб (tg) (maġrib) => Magreb  
 மேற்கு (ta) (mēṟku) ⇔ [[Merkur]] [[Amerika]]  

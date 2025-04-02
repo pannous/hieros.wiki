@@ -1,16 +1,16 @@
-𒁺𒍑𒊓  	du-us₂sa dost "2ⁿᵈ" friend
-𒌅𒍑𒊓 	du₂us₂sa dost "2ⁿᵈ" friend
-𒄭𒊓     	du10-sa  dost "2ⁿᵈ" friend
-𒄭𒍑𒊓  	du10-us₂sa dost "2ⁿᵈ" friend @ 𒄭𒍑 Dusche / τρίβος tríbos track/path/bath
+𒁺𒍑𒊓  	du-us₂sa dost "2ⁿᵈ" friend  
+𒌅𒍑𒊓 	du₂us₂sa dost "2ⁿᵈ" friend  
+𒄭𒊓     	du10-sa  dost "2ⁿᵈ" friend  
+𒄭𒍑𒊓  	du10-us₂sa dost "2ⁿᵈ" friend @ 𒄭𒍑 Dusche / τρίβος tríbos track/path/bath  
 
-𒀲𒅆𒂠;𒀲𒅆𒂠·(𒀲𒅆𒁳)	dusu₂;dusu x (|ANŠE.IGI.DIB|)	equid	donkey	
+𒀲𒅆𒂠;𒀲𒅆𒂠·(𒀲𒅆𒁳)	dusu₂;dusu x (|ANŠE.IGI.DIB|)	equid	donkey  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” 𓅓 𓋴 𓀙 κουνούπι kounoúpi 𓐍 𓈖 𓌰 euphemism :  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | con[[opus]] ⋍ comrade  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con AMIGO 𓌰 𓅓 𓋴 𓁒 𓀀 ⇔ a'Mücke ⇔ amicare [[𓌸]] 𓂋  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ 𒀉𒁀𒊒 ᵐit-ba-ru 𓅓 𓋴 𓁒 𓀀  ⲙⲉⲧϣⲫⲏⲣ 𓁒 birth  
-𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ मित्रं mitraṁ friend
-𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | 𒆪𒇷;𒄖𒇷;𒅥𒇷  ku-li/gu5-li;gu-li;gu7-li guli  "friend, comrade" <> 𓌰 Keil 
+𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | con-ⲙⲉⲧϣⲫⲏⲣ मित्रं mitraṁ friend  
+𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 | friend | 𒆪𒇷;𒄖𒇷;𒅥𒇷  ku-li/gu5-li;gu-li;gu7-li guli  "friend, comrade" ⇔ 𓌰 Keil  
 𓐍 𓈖 𓌰 𓂻 𓀀 | •friend | 𒆍𒅕𒊏 kán-ir-ra comrade  
 
 
@@ -28,8 +28,8 @@
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative |  [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]]  
 
-# born brother
-[[𒁛]] Ubara in 𒁛𒁺𒁺 Ubara-Tutu Ubartutu "Friend of Tutu" 𓏏𓏏𓍷
+# born brother  
+[[𒁛]] Ubara in 𒁛𒁺𒁺 Ubara-Tutu Ubartutu "Friend of Tutu" 𓏏𓏏𓍷  
 
 friend •borned ⇔ 𓁒 born/birth ⇔ [[bear]]  
 
@@ -71,10 +71,10 @@ xenotic:
 𒅁𒊒 	ip-ruⁿᵈ a'friend ϣⲫⲏⲣ  
 𒅁𒊒 	colleague, friend, ration, subsistence allowance  
 
-𒅁𒊒 𒍪
-zu
+𒅁𒊒 𒍪  
+zu  
 
-# friend •borned > bond !
+# friend •borned > bond !  
 বন্ধু m bondhu বান্ধৱী bandhowi  
 朋   peng2   BAND friend  péng:朋:⿰月月 yuè yuè  2 both 班 ban1 bande ⇔ bone 月  
 

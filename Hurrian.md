@@ -1,21 +1,21 @@
 Evidence about the Hurrian language is scarce and indirect, thus possibly leading to many false assumptions and conclusions.  
 
-𓅱 𓃡 𓏥
+𓅱 𓃡 𓏥  
 
-𒄷𒌨𒊑 Ḫu-ur-ri Hurrian also called Hari, Khurrites, Hourri, Churri, Hurri or Hurriter ⇔ [Kassite](Goth)  ⇔ 
-≈
-𓆼 𓄿 𓃭 𓏤 𓌙 𓈉 𓀀 | Syrians | #Kharu Kurd
+𒄷𒌨𒊑 Ḫu-ur-ri Hurrian also called Hari, Khurrites, Hourri, Churri, Hurri or Hurriter ⇔ [Kassite](Goth)  ⇔  
+≈  
+𓆼 𓄿 𓃭 𓏤 𓌙 𓈉 𓀀 | Syrians | #Kharu Kurd  
 
-It is often assumed that the Hurro-Urartian languages, or a pre-split Proto-Hurro-Urartian language, were originally spoken by people who engaged in the [[Kura-Araxes]] culture in Armenia, Azerbaijan, Syria and far beyond.
+It is often assumed that the Hurro-Urartian languages, or a pre-split Proto-Hurro-Urartian language, were originally spoken by people who engaged in the [[Kura-Araxes]] culture in Armenia, Azerbaijan, Syria and far beyond.  
 
 The largest and most influential Hurrian nation was the kingdom of Mitanni, its ruling class perhaps being Indo-Iranian speakers.  
 
 Urartian is closely related to Hurrian  
 
-Hurrian 2300–1000 BC
-Urartian  9th–6th BC
+Hurrian 2300–1000 BC  
+Urartian  9th–6th BC  
 
-Early proposals for an external genetic relationship of Hurro-Urartian variously grouped them with the Kartvelian languages, Elamite, NE Caucasian
+Early proposals for an external genetic relationship of Hurro-Urartian variously grouped them with the Kartvelian languages, Elamite, NE Caucasian  
 
 [Some argue](https://academia.edu/resource/work/40055347) for it have connections to the [[PIE]] language family.  
 
@@ -51,6 +51,6 @@ might be hurrian
 
 https://en.wikipedia.org/wiki/Marhasi ⇔ [[mergar]]  
 
-𒀀𒊏𒀭 a-ra•hel uriḫullu "penalty" @ Hurrian  𒀭 •HEL > eli 
+𒀀𒊏𒀭 a-ra•hel uriḫullu "penalty" @ Hurrian  𒀭 •HEL > eli  
 
-Cyrus = Kura river
+Cyrus = Kura river  

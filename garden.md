@@ -19,5 +19,5 @@
 
 
 
-𒄑𒊬𒃾𒈾	ĝeš kiri6-ĝeštin-na	kiriĝeštinak	kiri…tin > garden > yardin	"vineyard"
-𒄑𒊬𒈤	 ĝeš kiri6-mah	pleasure garden, park 	kirimah	kiri… > garden > yardin		
+𒄑𒊬𒃾𒈾	ĝeš kiri6-ĝeštin-na	kiriĝeštinak	kiri…tin > garden > yardin	"vineyard"  
+𒄑𒊬𒈤	 ĝeš kiri6-mah	pleasure garden, park 	kirimah	kiri… > garden > yardin  

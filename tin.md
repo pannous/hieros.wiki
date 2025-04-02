@@ -1,22 +1,22 @@
 Bronzen alloys developed slowly and gradually by first selecting harder [[copper]], then by (sub)conciously adding arsene and finnaly by adding **tin**. We suggest that this development is responsible for linguistic connections between old words for copper and tin.  
 
-[[𒍐]] tu₃ tin
+[[𒍐]] tu₃ tin  
 
 𒀭 ⲑⲣⲁ •DRAᵒⁿ  𓇳 sundra ⇔ 𒀭 starn [[𓇼]]  
-𒀭𒈾 ⲑⲣⲁⲛ [[tin]] ⇔ stern tran? 
+𒀭𒈾 ⲑⲣⲁⲛ [[tin]] ⇔ stern tran?  
 𒀭𒈾 ᴰna tina “tin” < ⲑⲣⲁⲛ! ⇔ DINGIR dinar :  
 
-𒈊 dinigʳ ≈ DINGIR 𒀭𒈾 ⲑⲣⲁⲛ tin [[kiln]] furnace
-𒈊 dinigʳ 𐎚𐎐𐎐𐎗 tannūrᵍ tannour <> 𒁾𒉄 tabira 𒋼𒁉𒊒 te-bi-ru /tebīruⁿ/ Töpfer դարբին darbin smith 
-𒈊 dinigʳ ≈ 𒅎𒇌 duruna₂ 𒅎𒋾𒉡𒌨 ti-nu-ur #tinûru tannour ∋ [[tin]]
+𒈊 dinigʳ ≈ DINGIR 𒀭𒈾 ⲑⲣⲁⲛ tin [[kiln]] furnace  
+𒈊 dinigʳ 𐎚𐎐𐎐𐎗 tannūrᵍ tannour ⇔ 𒁾𒉄 tabira 𒋼𒁉𒊒 te-bi-ru /tebīruⁿ/ Töpfer դարբին darbin smith  
+𒈊 dinigʳ ≈ 𒅎𒇌 duruna₂ 𒅎𒋾𒉡𒌨 ti-nu-ur #tinûru tannour ∋ [[tin]]  
 
 
 𒀭𒈾𒆪 	an-na-ku ≠ Nickel  
 𒀭𒈾𒆪 	lead, tin  
 
-# kiln furnace oven
-𓏏 𓍔 𓄿 𓉐 | kiln | तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor
-𓏏 𓍔 𓄿 𓉐 | kiln | #tinūru ܐܲܬܘܼܢܵܐ āttuna	imtuna 𒅎𒌅𒈾 im-tu-na 𒇌;𒇅;	immindu;immindu₂ (sic?)
+# kiln furnace oven  
+𓏏 𓍔 𓄿 𓉐 | kiln | तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor  
+𓏏 𓍔 𓄿 𓉐 | kiln | #tinūru ܐܲܬܘܼܢܵܐ āttuna	imtuna 𒅎𒌅𒈾 im-tu-na 𒇌;𒇅;	immindu;immindu₂ (sic?)  
 
 Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [[𒋾]] since ancient times.  
 
@@ -24,10 +24,10 @@ Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [
 
 𒁷 TIN [𓍿](𓍿) [CON](CON) cin Cimbery/Timberley timah Zinn 𒀭 DinGir スズ suzu @ [Scythian](Scythian)  
 
-𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | ᡨᠠᡵᠴᠠᠨ tarcan darma tingga ⲑⲣⲁⲛ [[tin]]
-𓂧 𓎛 𓏏 𓏮 𓈓 | lead (metal) |
-𓂧 𓎛 𓏲 𓏭 𓈒 | lead (metal) | 
-𓂧 𓎛 𓏲 𓏭 𓈒 | tin (metal) | ⲑⲣⲁⲛ <> 𓂧 𓈖 𓋴 𓍖 𓊌 [[dense]] þungur tungur tung "heavy" 
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | ᡨᠠᡵᠴᠠᠨ tarcan darma tingga ⲑⲣⲁⲛ [[tin]]  
+𓂧 𓎛 𓏏 𓏮 𓈓 | lead (metal) |  
+𓂧 𓎛 𓏲 𓏭 𓈒 | lead (metal) |  
+𓂧 𓎛 𓏲 𓏭 𓈒 | tin (metal) | ⲑⲣⲁⲛ ⇔ 𓂧 𓈖 𓋴 𓍖 𓊌 [[dense]] þungur tungur tung "heavy"  
 
 
 ![](https://user-images.githubusercontent.com/516118/72071637-2735f000-32e4-11ea-88b7-cfbb2635d15a.png)  
@@ -88,5 +88,5 @@ versus
 🜩 [[jupiter]] vs salpeter  
 
 
-𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ tilt "copper" 𒀜𒄬 thał ≈ tiń ?
-𒀜𒄬 ad! ≈ yeð еҙ "copper" erz aes жез jez jezin jeltzin Zinn
+𒀜𒄬 adhal't 𐎘𐎍𐎘 ṯlṯ tilt "copper" 𒀜𒄬 thał ≈ tiń ?  
+𒀜𒄬 ad! ≈ yeð еҙ "copper" erz aes жез jez jezin jeltzin Zinn  

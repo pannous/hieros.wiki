@@ -1,14 +1,14 @@
-pico  *peh₂w- “few, little” (whence also puer) puella, puellula fille fils
+pico  *peh₂w- “few, little” (whence also puer) puella, puellula fille fils  
 
 pūpa puppa  Puppe puppet béboda ببك bebek poupée בובה בֻּבָּה buba baby bábika  ባምቡላ bambula బొమ్మ bomma பொம்மை pommai  
 
-# Firstborn 𐍆𐍂𐌰𐍃𐍄𐍃 frasts ⇔ [[pro]] [[proto]]
+# Firstborn 𐍆𐍂𐌰𐍃𐍄𐍃 frasts ⇔ [[pro]] [[proto]]  
 
 παῖς paîs fils < παιδί  
 
-# [[pico]]
+# [[pico]]  
 
-# [[Born]] > בֵּן ben
+# [[Born]] > בֵּן ben  
 ٻارُ ḇāru 𐌱𐌰𐍂𐌽 barn børn бер ber бала bala ٻال ḇāl Balg bocah putra 𓅭𓇳  
 
 𒍑𒂵 bunga "Bengel"  Akk. lagu; lakû; लड़का laṛkā बालक bālak Balg  
@@ -17,7 +17,7 @@ pūpa puppa  Puppe puppet béboda ببك bebek poupée בובה בֻּבָּה b
 
 𓇋 𓂧 𓇋 𓇋 𓏏 𓀔 girl : petite [[𐎄]] बेटा beṭā बेटी beṭī παιδί paidí παίδιον paídion בַּת bat [[born]] bambino pikin  
 
-# 𓀔 Bube 𓅭 𓏏 bat बेटा beṭā in
+# 𓀔 Bube 𓅭 𓏏 bat बेटा beṭā in  
 𓈞 𓋴 𓀔 | sit | a-šib; a-ši-ib; a-ši-bat; a-ši-bu; a-ši-bu-ti; a-ši-bu-ut; a-šib-ut  
 𓈞 𓋴 𓀔 | sit | 𒀀𒈨; 𒀀𒅆𒅁; 𒀀𒅆𒁁; 𒀀𒅆𒁍; 𒀀𒅆𒁍𒋾; 𒀀𒅆𒁍𒌓; 𒀀𒈨𒌓  
 𒀀𒅆𒁍 wāšibu "one who sits" "inhabitant" Ansässiger  

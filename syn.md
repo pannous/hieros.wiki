@@ -1,10 +1,10 @@
 𓌢 𓈖 𓏮  
 
-[[𓊃]] sys [[syn]] … [[𓋭]] [[𓋉]] [[𓋊]] [[com]]
+[[𓊃]] sys [[syn]] … [[𓋭]] [[𓋉]] [[𓋊]] [[com]]  
 
-𓋴 𓇑 𓇑 𓈖 𓈖 𓏏 | likeness | synnat… similarity 𓏇
+𓋴 𓇑 𓇑 𓈖 𓈖 𓏏 | likeness | synnat… similarity 𓏇  
 
-[[𓍲]] 𓈖
+[[𓍲]] 𓈖  
 
 [[con]]  
 
@@ -12,7 +12,7 @@
 
 𒂗𒉆 #sanut senator 𒊺 ≈ 𒐑 in 𒉆 SIM SÍN šīm [[sym]] [[syn]]  
 
-𒅔 = 𒊺𒉌 ŠE.NI ᶴIN
+𒅔 = 𒊺𒉌 ŠE.NI ᶴIN  
 
 ϫⲓⲛ- ⋍ -ing  
 

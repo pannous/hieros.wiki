@@ -1,4 +1,4 @@
-# wirk force ≈ vir ⇔ [[fire]]
+# wirk force ≈ vir ⇔ [[fire]]  
 
 warring warrior class  
 
@@ -18,12 +18,12 @@ wir ⋍ [[man]] ⇔ wǒ:[mén](min)  我门
 
 𒇽 LÚ = awīlum "man"  
 
-# Hapiru Hebrew
+# Hapiru Hebrew  
 𒄩𒉿𒊑 ḫāwirī ϩⲁⲓ ϩⲉⲓ (first) husband, man  ⇔ sir  
-𒀀𒉿𒇻 a-wi-raᵐ vir "man" ( 𒇻 ram > Lamm 𓃝 	> 𓃙  p-r )
-𒀀𒉿𒈝 a-wi-rum  𒈝 •RUM > LUM 
-vir ≈ πⲣⲱⲙⲓ ≈ πRoman pyromane 𒎌 ⲣⲱⲙⲓˢ roh-mensch ;)
-𓂋 𓅓 𓍿 𓀀 ⲣⲱⲙⲓˢ vir:[[human]]s 
+𒀀𒉿𒇻 a-wi-raᵐ vir "man" ( 𒇻 ram > Lamm 𓃝 	> 𓃙  p-r )  
+𒀀𒉿𒈝 a-wi-rum  𒈝 •RUM > LUM  
+vir ≈ πⲣⲱⲙⲓ ≈ πRoman pyromane 𒎌 ⲣⲱⲙⲓˢ roh-mensch ;)  
+𓂋 𓅓 𓍿 𓀀 ⲣⲱⲙⲓˢ vir:[[human]]s  
 
 Hammurabi ("šumma awīlum awīlam", if a man another man…)  
 𒀀𒉿𒈝 a-wi-lum awīlum (subject)  
@@ -48,4 +48,4 @@ In Hammurabi members of the Awilum class see much lenience
 
 ¬lirum = delirium  dē- “out of” + līra “track, rut” 𒆜 ☑  
 
-𓇋 𓀁 | O!, say, utterance | ey! <> wer "call" vir
+𓇋 𓀁 | O!, say, utterance | ey! ⇔ wer "call" vir  

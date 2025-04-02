@@ -1,29 +1,29 @@
 see [[alpha]] [[cow]] [[taur]]  
 
-[[𒉺]] PA 𐠞 pa 𐘂 PA 𐀞 pa π 𐎲 𐎔 par פר "bull" in [[gender]] ligatures	<> 𒁍 púʳ 
+[[𒉺]] PA 𐠞 pa 𐘂 PA 𐀞 pa π 𐎲 𐎔 par פר "bull" in [[gender]] ligatures	⇔ 𒁍 púʳ  
 
-𐎔 par pair paraitre = partner [[2]] ?
+𐎔 par pair paraitre = partner [[2]] ?  
 
-𓐑 𓊪 𓏲 𓃒 hapi hapuˡˡ  vs 𓃀𓏏𓃝 Baat
-𓎛 𓐑 𓊪 𓅭 #ḥp 𓐑 𓊪 𓏲 𓃒 “Apis” Apion Bison Bos @ [Pishon](nile) <> cloth
+𓐑 𓊪 𓏲 𓃒 hapi hapuˡˡ  vs 𓃀𓏏𓃝 Baat  
+𓎛 𓐑 𓊪 𓅭 #ḥp 𓐑 𓊪 𓏲 𓃒 “Apis” Apion Bison Bos @ [Pishon](nile) ⇔ cloth  
 
-𓂸 𓃒 | bull | alphaˡ phallus
-𓂸 𓃔 | bull calf | Kalf
+𓂸 𓃒 | bull | alphaˡ phallus  
+𓂸 𓃔 | bull calf | Kalf  
 
 [[𓂸]] phallus => 𒉢	 pil₆	 “male”  
-[[𓂸]] phallus => 𓂸𓃒 bull 
+[[𓂸]] phallus => 𓂸𓃒 bull  
 [𓃒](𓃒) #ka see cow  
 [[𓃝]] #bꜣ see [[Khnum]] bock  
 𓎡 𓄿 𓅱 𓃾 | cow |  
 𓎼 𓅱 𓃒 | class of bull | gaw PIE √gʷṓws “cow, bull, cattle” :  
 𓂓 𓃒 | Ka-bull | kar gorūpa گاو guruv गोरूप gâv گا ga ցուլ cʿul bull  
 𒁍 bu  bull in  𒀠𒁍 	al-pu 	[[bull]] ox [[𓃓]] abur  𒀖𒌫 ab2-ur2  "rear cow"  
-𒊊 PIRIĜ bull ( male beast )
+𒊊 PIRIĜ bull ( male beast )  
 
-[[𒀫]] Amar būru bull calf
+[[𒀫]] Amar būru bull calf  
 
-𒄋 ᵖalim 𒂊𒈝 e-lum "bison 🐃; heavy, important" #ditānu kabtu kusarikku
-𒄋 ᵖalim 𒂊𒈝 ᵖe•rum •parum < 𒄏 PIRIG  par bull 🐃
+𒄋 ᵖalim 𒂊𒈝 e-lum "bison 🐃; heavy, important" #ditānu kabtu kusarikku  
+𒄋 ᵖalim 𒂊𒈝 ᵖe•rum •parum < 𒄏 PIRIG  par bull 🐃  
 
 𒀀𒇻 bu₄lu bull #alu mû'ru ru.ma "ram"  
 𒄠 ʳam #rīmu "wild bull"  
@@ -35,7 +35,7 @@ see [[alpha]] [[cow]] [[taur]]
 𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]  
 𒁍 bu  bull in 𒀠𒁍  
 
-𒆵 #būlu livestock, animals
+𒆵 #būlu livestock, animals  
 
 
 𒀠𒁍 	al-pu 	bull, ox [[𓃓]] [[𓃾]] α ( 𒀠 al ☑ ) alpha  
@@ -47,7 +47,7 @@ see [[alpha]] [[cow]] [[taur]]
 
 
 𒁍 púʳˡ => parler = blöken @ barack  
-𒁍 púʳ [[causative]] spur sprech 
+𒁍 púʳ [[causative]] spur sprech  
 
 Complete reduction in alphabets  
 
@@ -86,13 +86,13 @@ Complete reduction in alphabets
 
 𒄞 bahar "potter"!  BAḪAR₂ 	𒁃	 ≈ 𒂔 BAḪAR₂ potter 𒁇𒂔 baḫar₃ 𒌋𒂔 baḫar₄ "potter" po'er (British)  
 
-𒀫 ⇔ 𒑱𒑙 ≈ 𒁁 BÀD /bař/ 𒁇 𓃀
-𒀫 būru 𒀬 pour   𓃂
-𒀫 būru 𒀬 prayer 𓀆 
-𒀫 būru [[𓃒]] [[𓃓]] par [[bull]] 
+𒀫 ⇔ 𒑱𒑙 ≈ 𒁁 BÀD /bař/ 𒁇 𓃀  
+𒀫 būru 𒀬 pour   𓃂  
+𒀫 būru 𒀬 prayer 𓀆  
+𒀫 būru [[𓃒]] [[𓃓]] par [[bull]]  
 𒀫 būru [[𓃔]] borjú 𓃀 𓎛 𓊃 𓄑 𓃔 "calf" 𐎓𐎂𐎍 ʿglᵇ ) born = son, “descendant”  
 𒀫 būru µbar AMAR [[𓃚]] [[𓃔]] [[𓃘]] [[𓃗]] Χίμαιρα [[𓃶]] > heir  
 
-𐀄 amar 𐀕 ≈ 𓌹 𓂋 ≈ 𒀫 ≈ 𓌻 𓂋 𓂺 𓃓 Amar būru "fighting bull"
+𐀄 amar 𐀕 ≈ 𓌹 𓂋 ≈ 𒀫 ≈ 𓌻 𓂋 𓂺 𓃓 Amar būru "fighting bull"  
 
-वृषभैः (vṛṣabhaiḥ): with bulls (a metaphor for allies)
+वृषभैः (vṛṣabhaiḥ): with bulls (a metaphor for allies)  

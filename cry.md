@@ -4,7 +4,7 @@
 
 𒅗 KIR₄ gu₃ kiri₃ [[CRY]] 𒅗𒄯 “cry, sound, noise, voice”  
 
-𒅗𒊑𒀀	gu₃-ri-a "cry" 𒍀  𒉆𒅗𒊏	nam-gu₃-rah₂	ˢʸnamgurah "crying, shouting"
+𒅗𒊑𒀀	gu₃-ri-a "cry" 𒍀  𒉆𒅗𒊏	nam-gu₃-rah₂	ˢʸnamgurah "crying, shouting"  
 
 𒅗𒊏𒄴;𒅗𒊏	gu₃e₃ra	cry	"to shout"  
 
@@ -49,7 +49,7 @@ tear dakru lacrima ↔ ⲣⲓⲙⲓ ⲉⲣⲙⲱⲟⲩⲓ 𓁿	⇔ mir
 
 吼   hou3    HOWL    roar (of a lion)    hǒu:吼:⿰口孔 koǔ kǒng  
 
-𓎡 𓇋 𓇋 𓃷  ka'i Guaraní 猴 kâu > 猴 hóu [[howl]] [[call]] [[cry]]
+𓎡 𓇋 𓇋 𓃷  ka'i Guaraní 猴 kâu > 猴 hóu [[howl]] [[call]] [[cry]]  
 
 [[𓁿]] raye / rain ⇔ [[cry]]  
 
@@ -58,4 +58,4 @@ tear dakru lacrima ↔ ⲣⲓⲙⲓ ⲉⲣⲙⲱⲟⲩⲓ 𓁿	⇔ mir
 𒁀𒆪  ba-ku •be•[[cry]]  
 𒁀𒆪  to weep  
 
-𓂧 𓇓 𓅱 𓀁 | call (to) | √dicer cry > say
+𓂧 𓇓 𓅱 𓀁 | call (to) | √dicer cry > say  

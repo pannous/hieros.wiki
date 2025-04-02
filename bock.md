@@ -1,8 +1,8 @@
-# bock 𓃜 𓃝 𓃵 𓃶 𓃒 𓃘 buck https://en.wiktionary.org/wiki/buck#Translations
+# bock 𓃜 𓃝 𓃵 𓃶 𓃒 𓃘 buck https://en.wiktionary.org/wiki/buck#Translations  
 
-𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bucket 𓃜 bock   ( Champollion )
+𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bucket 𓃜 bock   ( Champollion )  
 
-𓃝 #bꜣ [[𓃝]]𓊸 Ba bock 𓄆 / 𓄅 in 𓈙 𓆑 𓄆 σέβας awe, respect 
+𓃝 #bꜣ [[𓃝]]𓊸 Ba bock 𓄆 / 𓄅 in 𓈙 𓆑 𓄆 σέβας awe, respect  
 
 𓃶 Old Irish boc, poc, pocc “he-goat” goat  
 𓃵 ibex bok Bock באָק ⇔ 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi [[goat]]  
@@ -19,11 +19,11 @@ Archi баӏкӏ (baˤk')
 Aromanian: birbec  
 
 [[𓃝]] كَبْش kabš [[sheep]] [[capre]] bock reverse  
-[[𓃝]] كَبْش kabš כָּבוֹד kavód > 𓈙 𓆑 𓏏 𓄆  σέβας awe, respect
+[[𓃝]] كَبْش kabš כָּבוֹד kavód > 𓈙 𓆑 𓏏 𓄆  σέβας awe, respect  
 
 
-𓊃 𓂋 𓃝 the ram[[bock]]
-𓊃 𓂋 𓃝 zar ≈ •qar ≈ خروف xarūf 𓃀𓃝 #bꜣ Schafbulle Schafbock [[sheep]] [[bull]]
+𓊃 𓂋 𓃝 the ram[[bock]]  
+𓊃 𓂋 𓃝 zar ≈ •qar ≈ خروف xarūf 𓃀𓃝 #bꜣ Schafbulle Schafbock [[sheep]] [[bull]]  
 
 
 bock > αἴξ ?  
@@ -36,7 +36,7 @@ bock > αἴξ ?
 
 
 
-# 𒁍 [[bock]]
+# 𒁍 [[bock]]  
 
 𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]] 𓃒  
 
@@ -68,4 +68,4 @@ bock > αἴξ ?
 𒉺𒅁𒉺𒊒 	šap-pa-ru Schafbulle 𒁍 púʳ par פר 𒀠𒁍  
 𒉺𒅁𒉺𒊒 	a wild animal, phps. wild ram  
 
-	بقر الوحش (baqar al-waḥsh) – wild ox
+	بقر الوحش (baqar al-waḥsh) – wild ox  

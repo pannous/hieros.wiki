@@ -5,4 +5,4 @@ GodPeace Gottfried Geoffrey  *gudą 'god' and *friþuz 'peace'
 Fried ⇔ Preach?  
 Frieder ⇔ Preacher?  
 
-󳆔 󳆕 󳆖 󳆗 󳆘 󳆚 󳆙 potter
+󳆔 󳆕 󳆖 󳆗 󳆘 󳆚 󳆙 potter  

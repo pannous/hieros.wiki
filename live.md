@@ -2,7 +2,7 @@
 [[𓃹]] [[sein]] जीना jīnā genesis askun => تسكنين  
 [[𒋾]] Thian 𒋾 TI [[♀]] ⋍ Tin / Zink  
 [[𒍢]] ZE [[zoo]]n  
-[[𒅊]] [[𒊺]] 𒍢  se₁₂ še ze₂ sei [[sein]] hausen "live, dwell"
+[[𒅊]] [[𒊺]] 𒍢  se₁₂ še ze₂ sei [[sein]] hausen "live, dwell"  
 
 
 عَاشَ ʿāša [[𓃹]]] حَيِيَ (ḥayiya)  
@@ -29,5 +29,5 @@ seid 살다 salda
 
 ii 75 𒌷  𒋗𒀀𒌓   𒊍𒁁  𒂟𒄭𒀀𒅀      𒌑𒊺𒆗   𒌑𒊺𒈨     𒀸 𒊮𒁉  
 ii 75 URU šu-a-tú aṣ-bat ERIM.ḪI.A-ia ú-še-rib ú-še-šib ina lìb-bi  
-ii 75 Ort that aṣ-battle, Heeren yo   en-šerib & sesibt𓊨 inne Leibe > lebe !
+ii 75 Ort that aṣ-battle, Heeren yo   en-šerib & sesibt𓊨 inne Leibe > lebe !  
 ii 75 I seized that city (Memphis) (and then) made my troops enter (and) reside there.  

@@ -1,6 +1,6 @@
 WATER roots (continuum)  
 
-𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water 𒀀𒇉 ÍD iter
+𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water 𒀀𒇉 ÍD iter  
 
 See [𓈗](𓈗) for egyptian variants  
 
@@ -70,11 +70,11 @@ eau < ab < Ob < Ebbe < Elbe alba (white)
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
 𓎛 𓃀 𓃀 𓏏 𓈗 | water| Hwabbter  
 ⇔  
-𓎛 𓂝 𓊪 𓈗 | inundation | Heben high (Tiden)Hub 
+𓎛 𓂝 𓊪 𓈗 | inundation | Heben high (Tiden)Hub  
 ⇔  
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile |  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩 𒉺𒀸 ḫa-pa-aš ḫapaaš “river”  
-𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒉿 ha-a-pi /hāpi-, hāpa-/ HAP (Luwian) : 
+𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒉿 ha-a-pi /hāpi-, hāpa-/ HAP (Luwian) :  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | PIE √h₂ep:  āp “water” अप् áp “water”  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𒄩𒀀𒁉𒅖 ha-a-pi-iš /ḫāpis/ river  
 𓎛 𓂝 𓊪 𓏮 𓈘 | •River | 𐎠𐎱𐎡𐎹𐎠 apiyā  𒄩𒉺𒀀 ḫa-pa-a, “towards the water/river”  
@@ -182,7 +182,7 @@ water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
 [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 [[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
-# Gewässer
+# Gewässer  
 כ־ב־ס =>  
 כְּבִיסָה a washing, A laundering  
 
@@ -231,7 +231,7 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𓇋 𓂧 𓎛 𓅱 𓈇 | the Delta marshes |  •ᵛidhu ביצה bitza 𓈇 bitzwo both parts  
 
 
-𒀭𒌋𒂵 AN ʷUTAḪ (sky water)
-𒀭𒌋𒂵 rain shower
+𒀭𒌋𒂵 AN ʷUTAḪ (sky water)  
+𒀭𒌋𒂵 rain shower  
 
-𓏲 𓈙 𓈙 𓂺 | urinate | wuššᵖ ~ wassern piss u'schütt
+𓏲 𓈙 𓈙 𓂺 | urinate | wuššᵖ ⋍ wassern piss u'schütt  

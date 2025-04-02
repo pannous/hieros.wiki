@@ -1,4 +1,4 @@
-# negro
+# negro  
 
 𒉌 •nail •Nagel ⇔  
 
@@ -19,7 +19,7 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 
 𒈾𒂷𒄴 na-ĝa₂ah Neger negro "barbarian" #nuᵍwā'u 𒉢𒉿? 𒉡𒉿?  
 
-𒈾𒆠𒊑 na-ki-ri "enemy"
+𒈾𒆠𒊑 na-ki-ri "enemy"  
 
 𓈖 𓅘 𓎛 𓀏 | •Negro | Nubian  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
@@ -27,7 +27,7 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 𓈖 𓅘 𓎛 𓃀 𓄹  | neck | neck-bone™  
 𓈖 𓅘 𓎛   | Nubia | •Nughbiast  ⇔ Negro.Beith ?  
 𓈖 𓎛 𓊃 𓏏    | Nubia | #Nḥst  strange corruption, explainable as two components:  
-𒈾𒀝𒊒𒌝 na-ak-ru-um nakrum "enemy"
+𒈾𒀝𒊒𒌝 na-ak-ru-um nakrum "enemy"  
 
 
 
@@ -37,7 +37,7 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dnergh > dwergh [[dwarf]] dwindle?  
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dunkel √negro ⇔ dengue dinga(hot)   ⇔ гном gnom  
 
-# negro ⇔ [[necro]]
+# negro ⇔ [[necro]]  
 [𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury  
 [𓊹](𓊹)𓌨𓂋𓈉 Negro  netherworld > nTr nighter  
 [𓊹](𓊹)𓌨𓂋𓈉 Grab negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  
@@ -80,7 +80,7 @@ T34 𓌰⚫NG@AR/EN! INK messING n-k=sleep𓇰@AR/EN!
 
 𓌻 𓂋 𓅱 𓈉 | desert | Mauretan > Moor ἀμαυρόω amauróō [[dark]]en  
 
-𒉡𒄑𒊬 NU.giš.KIRI6
-𒉡𒄑𒊬 nukaribbum …
-𒉡𒄑𒊬 nóng 农 
-𒉡𒄑𒊬 gardener
+𒉡𒄑𒊬 NU.giš.KIRI6  
+𒉡𒄑𒊬 nukaribbum …  
+𒉡𒄑𒊬 nóng 农  
+𒉡𒄑𒊬 gardener  

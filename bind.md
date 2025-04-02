@@ -1,4 +1,4 @@
-# bind  => [[band]]  wend
+# bind  => [[band]]  wend  
 
 𔐠 bind bi'hand #LIGARE  
 
@@ -6,13 +6,13 @@
 
 [[𓃀]] bind 󳠊 ⇔ to tie  баттын battyn  
 
-bi-ri-tu
-𒁉𒊑𒌅
+bi-ri-tu  
+𒁉𒊑𒌅  
 
-𒁉 𒊑𒋾 biⁿ-ri-ti bonds
-𒑙𒊑 biⁿri bonds
+𒁉 𒊑𒋾 biⁿ-ri-ti bonds  
+𒑙𒊑 biⁿri bonds  
 
-ⲙⲟⲩⲣ , ⲙⲉⲣ, ⲙⲏⲣ, ⲙⲟⲣ- moore
+ⲙⲟⲩⲣ , ⲙⲉⲣ, ⲙⲏⲣ, ⲙⲟⲣ- moore  
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷  
 
@@ -71,15 +71,15 @@ bind ⇔ [[cord]]
 𒋆𒌅 rik-tu ⋍ right ⇔ writ?  
 𒋆𒌅 	will  
 
-# other notable roots
+# other notable roots  
 
-## rig [[𓌗]]
+## rig [[𓌗]]  
 𒋆𒋢 	rik-su rigging PIE √reyg- “to bind”  
 𒋆𒋢 	binding, bond, knot  
 
 
 𒊏𒅗𒋢 	ra-ka-su #rakāsu rik𐍃 Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”  
-𒊏𒅗𒋢 	to bind  <> 𒆟	re-keš₂	kešed ᵏʔasara أَسَرَ 	
+𒊏𒅗𒋢 	to bind  ⇔ 𒆟	re-keš₂	kešed ᵏʔasara أَسَرَ  
 ⇔  
 𒊏𒅗𒁍 	ra-ka-bu rück-up riggaᵇ (“to rig a horse”)  
 𒊏𒅗𒁍 	ra-ka-bu √ר־כ־ב r-c-b  
@@ -91,14 +91,14 @@ bind ⇔ [[cord]]
 
 => [[𓌝]] 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/  
 
-𒇲;𒆷;𒇳 la₂;la;lal₂ la  to bind, binding  lotu lidh lier ligi lligar ligāre PIE √leyǵ “to bind” رَبَطَ rabaṭa <> lasso  lligar ≈ nugar <> yoke! <++   
+𒇲;𒆷;𒇳 la₂;la;lal₂ la  to bind, binding  lotu lidh lier ligi lligar ligāre PIE √leyǵ “to bind” رَبَطَ rabaṭa ⇔ lasso  lligar ≈ nugar ⇔ yoke! <++  
 
 
-## zurren
+## zurren  
 zurgi ზურგი = [[back]] zurück #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
 zurig ⇔ √ר־כ־ב r-c-b rück-up  
 𓌗 rig rigga ⇔ ligare (bind) ⇔ [[ride]]  
 
 𓉧 ⲙⲁⲛⲥⲱⲛϩ 	 m. place of binding, prison ϫⲓⲛⲥⲱⲛϩ 	 m. binding, ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ to bind [[syn]] [[[con]] !  
 
-𒈀𒇲 ešela		¬Seil		#hanāqu;kalû;kamû "bound"
+𒈀𒇲 ešela		¬Seil		#hanāqu;kalû;kamû "bound"  

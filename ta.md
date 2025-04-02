@@ -7,8 +7,8 @@
 
 [[𒋫]]   TA  
 [[𒋖]] TA  
-[[𒋬]]   TA* ≈ 𒋰𒋰𒐈 [[missing]] 𓇾 
-[[𒋬]]   TA* <>  𒋰𒐺𒁹 ≈ 𒀜 AT ≈ 𒀸𒐺𒐺𒁹 ≈ 𒌅 TU
+[[𒋬]]   TA* ≈ 𒋰𒋰𒐈 [[missing]] 𓇾  
+[[𒋬]]   TA* ⇔  𒋰𒐺𒁹 ≈ 𒀜 AT ≈ 𒀸𒐺𒐺𒁹 ≈ 𒌅 TU  
 [[𒋰]]   TAB  
 [[𒋳]]   TAG  
 [[𒀜]] AT  
@@ -25,7 +25,7 @@ TA as feminine component in 𒊩𒌆 ⋍ 𒎏 NIN(TÚG) 𒎐 NIN9 𒊩𒆪 MUN.D
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
 t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
 t- 𐠭 da 	𐠮 de	𐠯 di	𐠰 do 	𐠱 du  
-t- 𜏂 ta 𜏧 	ti 𜏏	to 𜏝	tu
+t- 𜏂 ta 𜏧 	ti 𜏏	to 𜏝	tu  
 
 
 𔐞 tá/ti / di 𓂞 "bone" with 𔖢 ⋍ 𔘩𔙂  

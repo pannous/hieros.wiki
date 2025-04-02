@@ -1,4 +1,4 @@
-# sig
+# sig  
 
 SIG	𒋝 σ sigma  
 SIG2	𒋠  
@@ -15,8 +15,8 @@ ZIG3  𒍣
 𓌢 𓌢 𓌢 𓇱 | ⇔  
 𓊃 𓎡 𓇱 | embroil (in quarrels) | zick zack 𓌢 zynk Zank  
 
-𒋝 SIG aşağı ˢlow
-𒋝 SIG 𒋝…𒋙 sous 𒋝𒁀 sub… 𒋟 under(neath) …
+𒋝 SIG aşağı ˢlow  
+𒋝 SIG 𒋝…𒋙 sous 𒋝𒁀 sub… 𒋟 under(neath) …  
 
 𒋝 SIG σ sigma [[𒋛]] si  
 𒋝 SIG •ضَيِّق ḍayyiq •dank thin narrow, 𒀭𒈹𒋝  Setting [[Venus]]  

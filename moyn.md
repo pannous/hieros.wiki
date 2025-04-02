@@ -13,7 +13,7 @@ D10 𓂀  #wDAt WIT wissee weise Horphaine haarfein vane⋍seing  unversehrt(�
 𒄯𒊓𒉡 	ḫur-sa-nu KurShanᶻ  “mountain”  
 𒄯𒊓𒉡 	murⁿsa-nu “mountain”  
 
-𒄯 ≈ 𓁹 in [[mir]] [[moyn]]™
-𓌵 āmurma 𒀀 𒄯 𒈠
-𓌵 ēmurma 𒂊 𒄯 𒈠
-𓌵 īmurma 𒄿 𒄯 𒈠
+𒄯 ≈ 𓁹 in [[mir]] [[moyn]]™  
+𓌵 āmurma 𒀀 𒄯 𒈠  
+𓌵 ēmurma 𒂊 𒄯 𒈠  
+𓌵 īmurma 𒄿 𒄯 𒈠  

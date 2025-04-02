@@ -1,11 +1,11 @@
 𓃤 𓃧 𓃢 WOLF < varg < börü ⇔ perro 𓃡 𒁇𒁀𒊒 	bar-ba-ru wolf  
 
-nome: 󳣁 󳣂 󳣉 󳣁 󳣂 󳦂 󳦃 󳦇 
+nome: 󳣁 󳣂 󳣉 󳣁 󳣂 󳦂 󳦃 󳦇  
 
-𓃀 𓃥 wolf … [[pack]] in 𓃀 𓃥 ἀλώπηξ alṓpēx “fox” 𓊃 𓄿 𓃀 𓃥 •zäbek < θεπέκ thepék "jackal"
-𓃥 [[jackal]] [[fox]] [[dog]] 𓃡
+𓃀 𓃥 wolf … [[pack]] in 𓃀 𓃥 ἀλώπηξ alṓpēx “fox” 𓊃 𓄿 𓃀 𓃥 •zäbek < θεπέκ thepék "jackal"  
+𓃥 [[jackal]] [[fox]] [[dog]] 𓃡  
 
-𓃧 #wpj wolf Welpe 
+𓃧 #wpj wolf Welpe  
 𓃨 #wpj-wꜣwt 𓌈𓃧 white wolf ⇔ *wĺ̥kʷos lykos  
 
 ديب  dīb Dieb ⇔ Räuber = [[fox]]  
@@ -60,26 +60,26 @@ Central Kurdish: گورگ (gurg) / gur gura : mountain?  δεῖρος (deîros)
 Turkmen: gurt, böri (tk), möjek  
 Turkish: kurt (tr), böri (tr) Bär?  
 
-# fox ⋍ [[dog]]
+# fox ⋍ [[dog]]  
 Itelmen: хывнэ (hyvne) Hyena Hühne Hündin (dog)  
 Kannada: ತೋಳ (kn) (tōḷa) Töle ⇔ Fox  
 Komi-Zyrian: кӧин (köin) Chien [[dog]]  
 Koyraboro Senni: ganjihanŝi  
 
-# wolf ≈ [[dog]]
-𒌨 ʷUR in wolf 𒌨𒁇𒊏	ur-bar-ra	ʷurbara	
-𒌨 ᵇUR in 𒌨𒁇𒊏	#barbaru 
-𒌨 ᵠUR 𒌷 ᵠURU perro "dog" 𒌨𒌉 puppy 
+# wolf ≈ [[dog]]  
+𒌨 ʷUR in wolf 𒌨𒁇𒊏	ur-bar-ra	ʷurbara  
+𒌨 ᵇUR in 𒌨𒁇𒊏	#barbaru  
+𒌨 ᵠUR 𒌷 ᵠURU perro "dog" 𒌨𒌉 puppy  
 
-# wolf ≈ worgh Würger
-𒌨𒆠	ʷur-ki	urki ka5 kuon "dog"
-𒌨𒂠	ʷur-gir15	urgir	(domestic) dog "Würger"
+# wolf ≈ worgh Würger  
+𒌨𒆠	ʷur-ki	urki ka5 kuon "dog"  
+𒌨𒂠	ʷur-gir15	urgir	(domestic) dog "Würger"  
 
-# wolf ⋍ tiger
-𒌨𒄊 ᵛUR.GÌR Würger վագր vagr "tiger"
-𒌨𒄖𒆷	 ᵛur-gu-la ᵛurgula Würger "lion"
+# wolf ⋍ tiger  
+𒌨𒄊 ᵛUR.GÌR Würger վագր vagr "tiger"  
+𒌨𒄖𒆷	 ᵛur-gu-la ᵛurgula Würger "lion"  
 
-# wolf ⋍ Bär ?
+# wolf ⋍ Bär ?  
 wolf wolgh valgh varg борз borz  
 भेड़िया (hi) bheṛiyā бёрю (börü) пӱӱр (püür)  
 Ingush: борз (borz)  
@@ -105,20 +105,20 @@ Aromanian: ursâ f < ἄρκτος f (árktos) !
 
 𓃢 𒁇𒁀𒊒 	bar-ba-ru ⇔ humbaba 𒄷𒉿𒉿 𒄷𒌝𒁀𒁀 Huwawa  ⇔ Bes 𓁲  
 
-# white, silver, gray
+# white, silver, gray  
 *wĺ̥kʷos lykos "wolf" ⇔ welk, light  
 
-# greed, lunch & hunger
+# greed, lunch & hunger  
 𒅗𒌅𒊭𒁇𒁀𒊒 	ka-rur-tu ša bar-ba-ru  
 𒅗𒌅𒊭𒁇𒁀𒊒 	hunger pangs  
 
 𓋴 𓄜 𓃀 𓃤 Serbe Sterbe stirpa … ?  
 
-# 𓋴 𓄜 𓃀 𓃤 stupid ( vs fox !)
+# 𓋴 𓄜 𓃀 𓃤 stupid ( vs fox !)  
 wolf 	𒁺𒈠	duma; du-ma	tëme dumm ⇔ 𒌨𒁇𒊏 barbaru бирӕгъ biræǧ brege "wolf"  
 wolf 	𒁺𒈠	duma dumb ذِئْب ḏiʾb דֵּיבָא dêḇā Depp du-ip (ass)   dìga  
 wolf 	𒁺𒈠	duma δumb скуммьп skummʹp scum (Abschaum)   तोडेल्ली tōḍēl‍lī Dödel Töle Tollpatsch  
 
-𒌨𒌨 ʷUR.UR jackal <> [[wolf]] 𒌨 [[dog]]
+𒌨𒌨 ʷUR.UR jackal ⇔ [[wolf]] 𒌨 [[dog]]  
 
-𓎂 𓅱 𓏏 𓊖 Lycopolis (ᴸAsyut) Λυκόπολις 𓃤 𓃧 𓃢 "wolf city"
+𓎂 𓅱 𓏏 𓊖 Lycopolis (ᴸAsyut) Λυκόπολις 𓃤 𓃧 𓃢 "wolf city"  

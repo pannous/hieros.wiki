@@ -1,8 +1,8 @@
 PIE ethnonym, maybe as illdefined as Tartar  
 
-𒅕𒄭 ṢA.ḤI Saka Saxon Scythian
+𒅕𒄭 ṢA.ḤI Saka Saxon Scythian  
 
-𓃶 Saka Sakas Sargat Sagly Sakā 𐎿𐎣𐎠, Skuthēs Σκύθης, Skudra 𐎿𐎤𐎢𐎭𐎼, and Sugᵘda 𐎿𐎢𐎦𐎢𐎭 Scythian Σάκαι Sákai  शक Śaka 塞 Sək  𒅖𒆪𒍝𒀀𒀀 Iškuzaya and 𒊍𒆪𒍝𒀀𒀀 Askuzaya  𐎿𐎤𐎢𐎭𐎼 Skudra Σκύθης Skúthēs (plural Σκύθαι Skúthai) սկիւթ Skiwtʰ Skṓlotoi Σκώλοτοι Askuzai (Akkadian: 𒊍𒄖𒍝𒀀𒀀 Asguzaya, 𒆳𒊍𒆪𒍝𒀀𒀀 mat Askuzaya, 𒆳𒀾𒄖𒍝𒀀𒀀 mat Ášguzaya
+𓃶 Saka Sakas Sargat Sagly Sakā 𐎿𐎣𐎠, Skuthēs Σκύθης, Skudra 𐎿𐎤𐎢𐎭𐎼, and Sugᵘda 𐎿𐎢𐎦𐎢𐎭 Scythian Σάκαι Sákai  शक Śaka 塞 Sək  𒅖𒆪𒍝𒀀𒀀 Iškuzaya and 𒊍𒆪𒍝𒀀𒀀 Askuzaya  𐎿𐎤𐎢𐎭𐎼 Skudra Σκύθης Skúthēs (plural Σκύθαι Skúthai) սկիւթ Skiwtʰ Skṓlotoi Σκώλοτοι Askuzai (Akkadian: 𒊍𒄖𒍝𒀀𒀀 Asguzaya, 𒆳𒊍𒆪𒍝𒀀𒀀 mat Askuzaya, 𒆳𒀾𒄖𒍝𒀀𒀀 mat Ášguzaya  
 
 
 Saka < Massa[[getae]] < Ma.sanktae [𓋹](𓋹)  

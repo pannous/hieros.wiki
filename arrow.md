@@ -1,4 +1,4 @@
-𓋴 𓄝 𓏏 𓌕 sagitta "arrow"
+𓋴 𓄝 𓏏 𓌕 sagitta "arrow"  
 
 𓂚 𓅱 𓌕 | arrow, weapons | #ꜥḥꜣw ≈ arrow ⇔ 𓂝 arms  
 [𓌕](𓌕)  
@@ -11,7 +11,7 @@
 [[𓂚]] Teti Hor-[[Aha]]  
 [[𓂚]] 𓐮 𓌕 𓌔 𓌓 𓌒 bow ≈ arrow 𒌁 tir 𒄑𒌁  
 [[𓄝]] 𒋾𒊏	ti'rah₂	ti'rah 𓂧 𓂋 𓄛 𓄜 𓄝 "to shoot an arrow"  
-[[𓀎]] 󳇓 󳇔 archer
+[[𓀎]] 󳇓 󳇔 archer  
 
 𐘄 TO 𐀵 to 󲀕 tóxon toxeûma "arrow" 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 (Sean Whalen / stlatos )  
 𐠯 ti 𐘠 TIʳ 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 𔖪	 za 𔖩 	zi  𓌕 𒌀 𒋾  
@@ -44,7 +44,7 @@ buluĝ 	𒁑 	 ≈ bulun βελόνη belónē "needle" ⇔ βέλος (bélos, 
 󲊢 󲄅 󲄄 󲈔 󲄆 󲉁 | 𓆦 𐇱 𐀠 pi 𐘢 PI [[fly]] 󲄄 ⇔ 󲄴 Pfeil ⇔  
  [[pull]] [[tear]] [[drag]]  
 
-𒓕
+𒓕  
 
-𓋴 𓄝 𓏏 𓌕 sagitta "arrow" => Sagittarius ♐		𒊕 Sag.Toxótēs Τοξότης :
-𒀯𒉺𒉈𒂵 mul.pa.bil.ga "Anchestor" ♐ Pabilsag Anzu-bird 𓅃𓋹𓈖𓐍
+𓋴 𓄝 𓏏 𓌕 sagitta "arrow" => Sagittarius ♐		𒊕 Sag.Toxótēs Τοξότης :  
+𒀯𒉺𒉈𒂵 mul.pa.bil.ga "Anchestor" ♐ Pabilsag Anzu-bird 𓅃𓋹𓈖𓐍  

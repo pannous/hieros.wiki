@@ -12,7 +12,7 @@ Proto-Indo-European *bʰúHt, from *bʰuH-.
 
 𓋴 𓃀 𓏏 𓏮 𓊅 | rampart | GeBaute Wälle ⇔ parapeito de terra, baluarte, bastion  
 
-𒐊𒁍𒍑 i-pu-uš erbaut (he)built ⇔ opus 𓊅
+𒐊𒁍𒍑 i-pu-uš erbaut (he)built ⇔ opus 𓊅  
 𒂊𒁍𒊻𒍑 e-bu-us erbaut (he)built ⇔ opus  
 
 𒀜   𒁀𒉌𒅀  
@@ -87,5 +87,5 @@ bâtisseux builder
 𐤐𐤋𐤔 Baunos plš architect @ palace  
 
 
-𒅁𒉌𒌑 ib-ni-u ebenen- erbauen
-𒅁𒉌𒌑 create
+𒅁𒉌𒌑 ib-ni-u ebenen- erbauen  
+𒅁𒉌𒌑 create  

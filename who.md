@@ -1,11 +1,11 @@
-who <> 𓅮 𓅯 of what [[article]]
+who ⇔ 𓅮 𓅯 of what [[article]]  
 
-𓊪𓍢 who <> 𓃀 𓍢 𓇩 bu [[article]]
+𓊪𓍢 who ⇔ 𓃀 𓍢 𓇩 bu [[article]]  
 
-𐀠 -pi -φι who wer wie was wem wen [[von]] [[of]] instrumental/ablative case
+𐀠 -pi -φι who wer wie was wem wen [[von]] [[of]] instrumental/ablative case  
 
-𐀃 ᴴOᵐ / ʷOⁿ 
-𐀃 ≈ 𓊪𓍢 "who" introductory/prothetic world ‘who, in this manner’  (see also ‘jo-’)
+𐀃 ᴴOᵐ / ʷOⁿ  
+𐀃 ≈ 𓊪𓍢 "who" introductory/prothetic world ‘who, in this manner’  (see also ‘jo-’)  
 
 
 𓊪𓍢 who wannan@[[Hausa]]  
@@ -13,10 +13,10 @@ who <> 𓅮 𓅯 of what [[article]]
 𓊪𓅱 who, [[the]] [[one]]  
 𓊪𓅱 who > [[ha]]  
 
-𓏲 𓏥 | (suffix prn.) they, them, their | 
+𓏲 𓏥 | (suffix prn.) they, them, their |  
 
-𒀀𒁀 a'ba ≈ a'pu 𓇋 𓊪 𓅱 a'who 𒀀𒁀𒀀 a-ba-a abâ [[ergative]]
-𒀀𒁀 of father 𓆑 
+𒀀𒁀 a'ba ≈ a'pu 𓇋 𓊪 𓅱 a'who 𒀀𒁀𒀀 a-ba-a abâ [[ergative]]  
+𒀀𒁀 of father 𓆑  
 
 𓇋 𓊪 𓅱 ⋍= 𓇋 𓊪 𓆑 who  
 𓇋 𓊪 𓅱 ⋍= 𓇋 𓊪 𓈖 wen,wem,welche(r/s) these one  
@@ -25,20 +25,20 @@ who <> 𓅮 𓅯 of what [[article]]
 tan*  
 the  
 
-𓇋 𓏲 यानि yāni: which who jene
+𓇋 𓏲 यानि yāni: which who jene  
 
 
-# who wie one
+# who wie one  
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳  𓊪 𓏲  𓋹 𓈖 𓐍 •pukraḍ ᵠwho ˢank "Life is a circle"  
 
-# by ב
+# by ב  
 𓊪 𓏲 ⇔ ubiquitous semitic ב  
 
 -p plural Delokutiv [[who]] 𓊪𓍢 in Elamite ⇔ article  
 sunki-p (sie, die) Könige  
 
 
-𓆑 ϥvr wer 𒄯 ur₅ er, her, one that same [[who]] "he"
+𓆑 ϥvr wer 𒄯 ur₅ er, her, one that same [[who]] "he"  
 
 𓆑 ϩⲟϥ [[who]] ⇔ ϥⲉⲛⲧ 𓈖 𓏏 [[ante]] ⇔ 𐌼𐌰𐌸𐌰 Made  
 𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm  

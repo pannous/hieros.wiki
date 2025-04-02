@@ -5,12 +5,12 @@
 
 [[𓆄]]	сис (sis)  
 
-𓆄 𓅱 𓏏 𓏮 𓋛 | plumes (as diadem) | βvti [[feather]]s
+𓆄 𓅱 𓏏 𓏮 𓋛 | plumes (as diadem) | βvti [[feather]]s  
 
 putmaš; pu-ut-ma-áš @ Elamite 𓇋[[𒈨𒌍]] 𓇋𓏥 feathers  
 
 
-𓊪 𓅮 𓄿 𓆃  | fly | PIE peth₂- “to spread (wings)”
+𓊪 𓅮 𓄿 𓆃  | fly | PIE peth₂- “to spread (wings)”  
 𓊪 𓅮 𓄿 𓆃  | fly | πτερό < [[π]]ṭāra  طار (ṭār) < [[𓅂]] ty[[w]]® طير (ṭīr)  
 𓊪 𓅮 𓄿 𓆃  | fly | πετῶ petô #pꜣj phlai ⇔ πτερό opter  
 𓄿 𓊪 𓂧 𓅬 | bird | avis avi… (aviation):  
@@ -25,4 +25,4 @@ feather = gashin tsuntsu goose 𓅂𓅂 隹隹
 
 𔕞 𔘕 𔘔 𔘖 𔘗 feather ?  
 
-𓋴 𓂝 𓂋 𓇋 𓇋 𓏏 𓈐 𓆘 | uraerus | Serpent ( 𓇋𓇋 bi [[feather]] )
+𓋴 𓂝 𓂋 𓇋 𓇋 𓏏 𓈐 𓆘 | uraerus | Serpent ( 𓇋𓇋 bi [[feather]] )  

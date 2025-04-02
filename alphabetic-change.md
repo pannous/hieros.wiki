@@ -1,4 +1,4 @@
-# alphabetic-change
+# alphabetic-change  
 
 wholesale shift of phonetic sign interpretation  
 
@@ -21,29 +21,29 @@ This precondition is exuberated in reconstructed liturgal languages. In isolated
 
 Fortunately grammarians give hints when and when not such changes occured. If grammarians clearly and unmistakenly lable a character as vowel, its possible consonatic ancestry is lost at that stage. Such sources would lose all meaning if there is any chance that they were altered in the process of scribal copying: If Aristoteles original grammar was copied by monks 1000 years later they would surely imprint their own bias onto the original work. Only literally original sources can be consulted.  
 
-# Dangers of projecting modern pronounciation onto old words.
+# Dangers of projecting modern pronounciation onto old words.  
 Alphabetic Change can often be traced back through ancestral alphabets and historic contexts. On the other hand, alphabetic changes can reflect back on ancestral alphabets so that the 'errors' of modern scholars extend to previous alphabets, perpetuating modern readings to false reconstructions of older readings. The comparative method can reveal relative connections better than absolute positions of millenium old linguistic constellations.  
 
-One of the most corrupted yet recognizable words is 
-[[Mars]] < Azura Mazda > Hermes
+One of the most corrupted yet recognizable words is  
+[[Mars]] < Azura Mazda > Hermes  
 
-How on earth does one derive Hermes from [Azura Mazda](https://en.wikipedia.org/wiki/Ahura_Mazda)? Through millenia of repeated prayers with lazy tongues. This is just a cautious example of what migth go wrong when projecting modern pronounciation onto old words.
+How on earth does one derive Hermes from [Azura Mazda](https://en.wikipedia.org/wiki/Ahura_Mazda)? Through millenia of repeated prayers with lazy tongues. This is just a cautious example of what migth go wrong when projecting modern pronounciation onto old words.  
 
-# Known cases of alphabetic change
+# Known cases of alphabetic change  
 [[𓎡]] ⋍t > k (probably)  
 
 
-Orthographic reinterpretation over sound change
+Orthographic reinterpretation over sound change  
 
-If you take the g of γ to be read as in 'genie' and the φ ph as a soft p/b suddenly the word
-γραφή sounds very similar to schreibe (<> scribe Schrift script )!
-A hard reading of g as in graph may be a back formation.
-On the other hand an even harder reading of γραφή grave ≈ carve is conceivable.
+If you take the g of γ to be read as in 'genie' and the φ ph as a soft p/b suddenly the word  
+γραφή sounds very similar to schreibe (⇔ scribe Schrift script )!  
+A hard reading of g as in graph may be a back formation.  
+On the other hand an even harder reading of γραφή grave ≈ carve is conceivable.  
 
-The point is: alphabetic entries often diverge into clusters of similar sounds and in retrospect it's impossible to say at which stage which branch was how advanced and which reading exactly was used.
-Thus it's accademically approriate to determine an approximant 'center' of a sound cluster but unscientific to insist that such center represents the actual reconstructed pronunciation.
+The point is: alphabetic entries often diverge into clusters of similar sounds and in retrospect it's impossible to say at which stage which branch was how advanced and which reading exactly was used.  
+Thus it's accademically approriate to determine an approximant 'center' of a sound cluster but unscientific to insist that such center represents the actual reconstructed pronunciation.  
 
-This is well understood by most [[Good-Linguistics]] but one can still read some presumed /pronunciations/ of ancient names, which is nonsensical; even more so for Sumerian where even the center of a cluster is often highly tentative.
+This is well understood by most [[Good-Linguistics]] but one can still read some presumed /pronunciations/ of ancient names, which is nonsensical; even more so for Sumerian where even the center of a cluster is often highly tentative.  
 
 
 
@@ -68,7 +68,7 @@ Lateral tap/flap 				ɺ̥ 	ɺ 			ɭ̥̆ 	ɭ̆ 		ʎ̆ 		ʟ̆
 The following sometimes only hints to affinity of sounds without representing the true english pendant.  
 
 Candidates for such fundamental shifts in mapping characters to sounds are:  
-[[г]] H < G  ( Ukraine )
+[[г]] H < G  ( Ukraine )  
 [[𓎛]] H < Ḫ ḫ ḥ < HR < TR  
 [[ϩ]] R > Ḫ > H  
 [[հ]] ᵖh>h  
@@ -97,13 +97,13 @@ Candidates for such fundamental shifts in mapping characters to sounds are:
 [[𒄩]] H < HA < Ḫa < KHA KU₆ KUD COD GU > yú 鱼  
 [[𐎅]] H > E ⋍ 𐎅 ⋍ 𒂍 É ⋍ 𒂊 E  
 [[𐎅]] HE < ḪE < Heim / Chamber / 𒊓 Saal < 𒂍 Kallu  
-p ~ r [[proto]]
-p ~ q [[peculiar]]
-𓈎 TAR ⋍ QAR 𓏘  ( quatro / tetra )
+p ⋍ r [[proto]]  
+p ⋍ q [[peculiar]]  
+𓈎 TAR ⋍ QAR 𓏘  ( quatro / tetra )  
 
 Most modern letters that look familiar don't just do it superficially, they mostly have a common history and thus common pending sounds.  
 
-# Egyptian signs
+# Egyptian signs  
 Egyptian signs were not purely [[alphabetical]] and thus most likly exhibited even more severe shift in their phonetics.  
 All readings are highly tentative, after several millenia of disuse any claim of exact pronunciation is unscientific.  
 
@@ -111,7 +111,7 @@ Since every single sign underwent [[sound-change]], there is no point listing th
 
 [[𓇋]] pj>fj>j>i/e/a …  
 
-# Complex forms
+# Complex forms  
 One reason why non-alphabetic sign systems with some history show surprisingly complex forms is that the original form was subject to [[sound-change]] and to prefer the original sound, a more periferal form is used:  
 
 E.g. [[𓐠]] vs 𓈙 for the sound "S" in Darius inscriptions, presumably because other signs such as 𓋴 had become too ambivalent:  
@@ -127,7 +127,7 @@ On the other hand simplified forms often have more entropic sounds:
 𒂍 É ⋍ 𒂊 E  
 𒀸 aš > 𐎀 a  
 
-# Roman [[alphabet]]
+# Roman [[alphabet]]  
 The Roman alphabet took the Phoenician and Greek approach one step further by being fully abstract and not being reminiscent of the words which once gave rise to the letters.  
 [[E]] < FE < Beith < [[Port]] (historic values not present upon symbol creation)  
 [[e]] < wo < qv   ( all < ealle = whole < 𓎟 kʷəll keh₂i-lom )  
@@ -163,7 +163,7 @@ Problem:
 Wide spread homophonic readings. If the whole continent reads one word similarily, how can it have had a different pronunciation 2000 years ago?  
 
 Problem:  
-# Redundancy
+# Redundancy  
 why would one postulate  
 ⲏ⋍N when we already have ⲛ  
 ⲉ⋍∑ when we already have Ϣ	ϣ Ϭϭ Ⲥⲥ Ⲅⲅ Ⲋⲋ  
@@ -190,12 +190,12 @@ May be different grammatical forms completely lost.
 Expected ⲏ ↔ _ ⋍ ung  
 
 Solution:  
-# Imperfect orthography.
+# Imperfect orthography.  
 As today, there was surely not a one to one mapping between characters and sounds.  
 There may have been orthographic rules when clustering signs, or some readings may just have been out of band for no (good) reason. Just browse through the modern english dictionary if you are not a bored or nodding linguist.  
 
 Solution:  
-# Redundancy
+# Redundancy  
 μήνη mḗnē m.mn.vn.hn  
 ⲍⲉⲛⲏⲥ zonos is really z.s.n.hn.s  
 ⲍⲉⲛⲏⲥ genus is really g.s.n.hn.s  
@@ -229,7 +229,7 @@ However there is much precedence:
 
 On the other hands it would not surprise, in fact should be expected, that other subunits of ⲁⲍⲁⲑⲟⲥ 'good' read slightly differently would yield other words for 'good' in the Eurasian language tree. While this is quickly reminiscent of the [[wildcard-fallacy]], logically it makes sense to derive many short words from one long root.  
 
-# Reconstructed readings
+# Reconstructed readings  
 If for some reasons ancient 'holy' scripts are to be read back in attemtps to revive a forgotten language, based on the reconstructed alphabet, so much can be lost or shifted that two completely different, yet mysteriously 'correct' readings can appear:  
 
 𓋴 𓊪 𓂧 𓏏 𓇮 “spitz”  sharp at one end, pointed 𓊪 𓂧 𓏏 𓇮  
@@ -242,9 +242,9 @@ This is the case with so many Egyptian words that a true suspicion arises that i
 𒆷𒊓𒈬 	ra-sa-mu rasen  
 𒆷𒊓𒈬 	to run ⇔ δρομ drom < drasam!  
 
-# atomization
-Early in the history of rhebus syllabic writing started the process of atomization, extraction of phonetic and semantic components out of and into ligatures!
-<!-- todo -->
+# atomization  
+Early in the history of rhebus syllabic writing started the process of atomization, extraction of phonetic and semantic components out of and into ligatures!  
+<!-- todo -->  
 
-# Corruption or orthography?
-[[Pharaoh]] Οὐενέφης Vavenephis Uenephés : Ue ~ Va.ve 
+# Corruption or orthography?  
+[[Pharaoh]] Οὐενέφης Vavenephis Uenephés : Ue ⋍ Va.ve  

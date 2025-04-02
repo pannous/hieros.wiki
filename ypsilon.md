@@ -8,9 +8,9 @@ Y < ĞY < ǦY < G 𒅆
 
 𐀂 ≈ Y ≠ Υ ≠ Ⲩ ≠ 𐘞 !  
 
- 
-𐘞 ˢypsilon syllable 'SA' 𓋴 Γ 
-𐊄	ᵍypsilon lycian letter G γ [[𓍱]]
+
+𐘞 ˢypsilon syllable 'SA' 𓋴 Γ  
+𐊄	ᵍypsilon lycian letter G γ [[𓍱]]  
 
 Even though the same sign, all have different phonetic values, in a series of corruption and adoption:  
 
@@ -54,4 +54,4 @@ eve-silon
 
 Y Gabelung  
 
-via < by < •bvyg > wegen
+via < by < •bvyg > wegen  

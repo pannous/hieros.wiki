@@ -1,6 +1,6 @@
 war < guerre vs [[part]] separation 𒋛𒄭  
 
-𓅱 𓂝 𓅱 𓂡 | warriors, soldiers | 𓀎 𓀀 𓏥 
+𓅱 𓂝 𓅱 𓂡 | warriors, soldiers | 𓀎 𓀀 𓏥  
 
 𒃼𒊏𒁺 	qar-ra-du guerre Garde  
 𒃼𒊏𒁺 	hero, warlike, warrior  
@@ -23,11 +23,11 @@ war < guerre vs [[part]] separation 𒋛𒄭
 
 𒀞 taḥas  𓐮𓌕 τόξε [[𒋾]] [[𓂚]] 𓄝 𓀎 𓌓 𓌔 𒉼  
 
-# fight
-𒁍 buʳ боротися borotisja "fight" <> [[war]] battle
-𒁍 púˡ παλεύω palévo πολεμάω polemáo "fight" (with pole?)
+# fight  
+𒁍 buʳ боротися borotisja "fight" ⇔ [[war]] battle  
+𒁍 púˡ παλεύω palévo πολεμάω polemáo "fight" (with pole?)  
 
-# Thor < Thunder 𓇱
+# Thor < Thunder 𓇱  
 
 𔓢 Thor in 𔖖𔓢𔕙𔖪𔗔 {Thor}hu.za(sa₁) Tarḫunz Tarhuntᵒˢ "hunter" (stem: Tarḫunt) ⇔ Naḫunte  
 𔓢 𒅎 TU/TER #TONITRUS thunder ⇔ tinitus ⇔ 𔓣 𔘣 lightning ⇔ 𔖺 𔑰 te 𔕏 𔗪 𔔴 ≠ 𔒱𔒹 => 𔖖𔓢  
@@ -80,6 +80,6 @@ We (David Reich) provide evidence of killing on a massive scale that was not dir
 𒅕𒍑𒌅 	ᵇer-nit-tu war-nvictor  
 𒅕𒍑𒌅 	battle objective, triumph  
 
-𓏏 𓉔 𓅱 𓂋 𓀀 | a Syrian warrior | TecHoner / ⇔ Tocharians Teschner 𓅱 𓂋 𓀀 warrior
+𓏏 𓉔 𓅱 𓂋 𓀀 | a Syrian warrior | TecHoner / ⇔ Tocharians Teschner 𓅱 𓂋 𓀀 warrior  
 
-Zababab 𒀭𒍝𒂷𒂷 za-ba4-ba4 tutelary of Kish, War <> Ninurta
+Zababab 𒀭𒍝𒂷𒂷 za-ba4-ba4 tutelary of Kish, War ⇔ Ninurta  

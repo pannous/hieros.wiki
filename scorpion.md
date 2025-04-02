@@ -1,4 +1,4 @@
-# scorpion
+# scorpion  
 
-[[𓆫]] 𒀯𒄈𒋰 Zuqaqīpu •Zuqarpīu Scorpio
+[[𓆫]] 𒀯𒄈𒋰 Zuqaqīpu •Zuqarpīu Scorpio  
 

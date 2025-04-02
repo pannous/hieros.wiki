@@ -1,12 +1,12 @@
-# black
+# black  
 
 𓐍 𓐍 kara/kala > char/coal 𓆓 𓂝  
 
 𓐍 𓐍 blue-black color  
 
-𓐍 kàr-á	 kɐrt- kareð @ Omotic
+𓐍 kàr-á	 kɐrt- kareð @ Omotic  
 
-𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl ( kala = [[black]] [[colors]] 𒄴 ≈ [[𓐍]] ) <> Kolk-[[Rabe]]
+𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl ( kala = [[black]] [[colors]] 𒄴 ≈ [[𓐍]] ) ⇔ Kolk-[[Rabe]]  
 
 𓆓 𓂝 𓃀 𓏏 𓈒 𓏥 | charcoal, soot | ϫⲉⲃⲥ coal  
 𓆓 𓂝 𓌠 𓃀 | coal-black |  
@@ -24,7 +24,7 @@
 𓈖 𓇋 𓎡 𓂢 𓀀 | evil doer | √Nicht? Neger :(  
 𓈖 𓆑 𓅪 | wrong | נכון nakhon = true ƒ  
 𓈖 𓈗 | dwarf | √nieder / Neger  
-𓈖 negro <> 𓈖 नील nīl “blue” 🐃 <> black
+𓈖 negro ⇔ 𓈖 नील nīl “blue” 🐃 ⇔ black  
 
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, [[dwarf]] | dunkel √negro  
 𓏏 𓍃 𓅓 𓂜 negative  

@@ -1,15 +1,15 @@
-# gray
+# gray  
 
 Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)  
 
 [[𓐍]] gray ⋍ char-coal-black @ Turk (хура,кiр,kirli), Slavic(černý), Mongolian (хар), Japanese (黒 くろ kuro), Hindi काला kālā, Bantu (**[umu](µ)**kara)  
 
-𓐍 green-grey 🜨 "verdigris" copper-acids 𓄿 𓐍 | grow green
+𓐍 green-grey 🜨 "verdigris" copper-acids 𓄿 𓐍 | grow green  
 
 𓐍 𓐍 | blue-black | kar қара ⇔  𓎡𓎡𓇰 [[𒈪]] [[𒍼]] gig / [[negro]] kako  
 
-𐀐𐀨𐀜	 ke-ra-no	kara gray "dark, black" <> grün?
-𐀐𐀨𐀜	 ke-la-no	κελαινός काला kālā klamm calm cool	"dark, black"
+𐀐𐀨𐀜	 ke-ra-no	kara gray "dark, black" ⇔ grün?  
+𐀐𐀨𐀜	 ke-la-no	κελαινός काला kālā klamm calm cool	"dark, black"  
 
 
 

@@ -1,10 +1,10 @@
-# heat 𓐍 [[𓍔]] [[𓊮]]
+# heat 𓐍 [[𓍔]] [[𓊮]]  
 
 𓐍 𓏏 [[𓊮]] | fire | ቃጥሎ ḳaṭlo > kHeat > heat  
 
-𒀭𒄑𒈦 #ʰisati ≈ Hestia <> hot hearth
+𒀭𒄑𒈦 #ʰisati ≈ Hestia ⇔ hot hearth  
 
-𒉘 ag₂™ heat  <> agni 𒀭𒄑𒈦 an-gis-bar 
+𒉘 ag₂™ heat  ⇔ agni 𒀭𒄑𒈦 an-gis-bar  
 
 𒆥𒋢 	qe-ṭa קֵיטָא qēṭā קיטא ܩܲܝܛܵܐ qayṭa summer/heat  
 𒆥𒋢 	qe-suᵐ קַיִץ qáyiṣ gehitze ḫheiß *ḳayč̣- “hot; summer” قَيْظ qayẓ  
@@ -12,11 +12,11 @@
 𓉔 𓅱 𓏏 𓊮 | be burnt | ⇔ [[heat]]  
 𓉔 𓅱 𓏏 𓊮 | be burnt | ārdēre ≠ cremāre  
 
-𓂋 𓎡 𓎛 𓏏 𓊮 | heat | à'kHeat  @ kettle 𓎡
+𓂋 𓎡 𓎛 𓏏 𓊮 | heat | à'kHeat  @ kettle 𓎡  
 𓂋 𓎡 𓎛 𓏏 𓊮 | heat | räuchert Herd ⇔ heat hurt אֲרוּחָה arukhá :  
 𓎡 𓎛 𓄿 𓏐  | a meal | √cook carne  
 
-# 𓍔 heizen
+# 𓍔 heizen  
 
 𓃀 𓍔 𓏏 𓅱 𓆙 | avoid | پرهیزیدن parhizidan! 피하다 pihada ⇔ hide  
 
@@ -51,4 +51,4 @@
 𒋗𒄷𒍪 	šu-ḫu-zu  
 𒋗𒄷𒍪 	to burn ???  
 
-# heat ⇔ heart hearth hut
+# heat ⇔ heart hearth hut  

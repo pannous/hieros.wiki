@@ -1,7 +1,7 @@
-# script ⇔ [[scrit]] [[writ]] scratch scrape
+# script ⇔ [[scrit]] [[writ]] scratch scrape  
 
-𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker- ‘cut’ 𒊬𒌑 •script
-𒅆𒋛𒀀 ši-ṭir šcriṭir inscribed
+𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker- ‘cut’ 𒊬𒌑 •script  
+𒅆𒋛𒀀 ši-ṭir šcriṭir inscribed  
 
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt  
 
@@ -13,16 +13,16 @@
 
 𓍼	𓈙 𓂝 𓏏 | scroll | [[scrit]] script (𓂝 crp) Schriftrolle 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) |  
 
-𓋇 ≈ 𓋴 𓈙 𓄿 𓏏 𓁐 | Seshat | •sšꜣrt scrit script 𓋇 <> 𓄋 𓊪 𓏲 𓏏  
+𓋇 ≈ 𓋴 𓈙 𓄿 𓏏 𓁐 | Seshat | •sšꜣrt scrit script 𓋇 ⇔ 𓄋 𓊪 𓏲 𓏏  
 
-𓏞 𓏟  ≈ 𓋴 + 𓈙 + 𓐍 𓇳 + 𓏌 + 𓇅 𓌉 𓎘 𓆸 / 𓇊 𓇉 𓇇 
+𓏞 𓏟  ≈ 𓋴 + 𓈙 + 𓐍 𓇳 + 𓏌 + 𓇅 𓌉 𓎘 𓆸 / 𓇊 𓇉 𓇇  
 
 
 The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?  
 𓏛 𓏏 𓏤𓏤 | book | [[𒋰]][[𒁾]] διφθέρᾱ diphthérā “prepared hide, leather, tablet” 𐀇𐁇𐀨 di-pte-ra  διψάρα dipsára  
 𓅷 𓅱 𓍼 | book | पुस्तक pustaka <  𐎱𐎺𐎿𐎫𐎠 pavastā पवस्त pavasta  
 
-𓆓 𓎛 𓅱 𓏏 𓏮 𓀭 | Thoth | •Scrwty God of script, wisdom …
+𓆓 𓎛 𓅱 𓏏 𓏮 𓀭 | Thoth | •Scrwty God of script, wisdom …  
 
 𓋴 𓄲 𓂋 | Abschrift | scrit [[super]]  
 𓋴 𓃀 𓇼 | scolars | script? speculators sophists specialist √spectate [[sophie]] speaking speech ⇔ savoir savant  
@@ -125,14 +125,14 @@ The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?
 𓊵 𓏏 𓊪 𓅱 𓏛 𓏥 | | pashahu pshakha to be at rest, *PEACE! / nihtu = peace/rest / nixtu / "Hotep" is a commonly used greeting in Afrocentric circles. / A term with negative connotation used to describe individuals who infuse Afrocentric teachings with pseudoscience, sexism, and homophobia. lolwut?  
 
 
-# 𒊬𒌑 •script
+# 𒊬𒌑 •script  
 𒈬𒊬𒌑   𒅆𒋛𒀀   𒈬𒅀  
 MU.SAR-ú  ši-ṭir  MU-ia  
-im-scrúve šcriṭir namu'ia 
-an inscribed object bearing my name 𓇑
+im-scrúve šcriṭir namu'ia  
+an inscribed object bearing my name 𓇑  
 
-𓋴 𓆼 𓀁 זְכַרְיָה zəḵaryā זכר "remebered" 𓋴 𓇋 𓎛 𓃶 saḫa sacret "good" <> scribe script
+𓋴 𓆼 𓀁 זְכַרְיָה zəḵaryā זכר "remebered" 𓋴 𓇋 𓎛 𓃶 saḫa sacret "good" ⇔ scribe script  
 
-𓂧 𓂋 𓆑 𓏯 𓏜 | script | draft √[[draw]]< [[drag]]
-𓂧 𓂋 𓆑 𓏯 𓏜 | script | chript ~ script <> скица skica Skizze sketch σχέδιος skhédios 
-𓆓 𓂋 𓏛 𓏯 𓆑 | writing, script, title deeds | qriƒt srit : script
+𓂧 𓂋 𓆑 𓏯 𓏜 | script | draft √[[draw]]< [[drag]]  
+𓂧 𓂋 𓆑 𓏯 𓏜 | script | chript ⋍ script ⇔ скица skica Skizze sketch σχέδιος skhédios  
+𓆓 𓂋 𓏛 𓏯 𓆑 | writing, script, title deeds | qriƒt srit : script  

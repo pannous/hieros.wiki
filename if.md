@@ -2,14 +2,14 @@
 
 [𓇋](𓇋)[𓂋](𓂋) [[conditional]] if ⲓⲥϫⲉ , ⲓⲥϫⲉⲕ, ⲉϣⲱⲡ, ⲉⲓϫⲉ either  
 
-𓇋 𓂋 if … ever
-𓇋 𓂋 wäre … gar …
-𓇋 𓂋 ار ar @Persian! < eğer < अगर agar اگر agar > •ajar > #jr
+𓇋 𓂋 if … ever  
+𓇋 𓂋 wäre … gar …  
+𓇋 𓂋 ار ar @Persian! < eğer < अगर agar اگر agar > •ajar > #jr  
 
-𓇋 𓂋 whether 𒌓 UT.BAR
+𓇋 𓂋 whether 𒌓 UT.BAR  
 
 Turkish: eğer [[WANDERWORT]]  
-Tungusic: aika
+Tungusic: aika  
 Persian: اگر (fa) (agar)  
 Hindi: अगर (hi) (agar)  
 Russian: егер eger > ко́ли kóli kalau  
@@ -46,14 +46,14 @@ Balkan: а́ко (bg)
 
 𓇋𓏲 𓇋𓈖 𓇋𓂋 even if [[when]] [[one]] ever  
 
-𓇋𓂋 eger <> ruguo ruo 若 < ROCK/Agade  
+𓇋𓂋 eger ⇔ ruguo ruo 若 < ROCK/Agade  
 
-𒋗𒃻𒌉𒇲𒁉	ŠU.GAR DUMU ᶠLA₂ BI	«sogar dann falls wenn»	"if, when"
-𒋗𒃻𒌉𒇲𒁉	ŠU.GAR.TUR.LAL-BI #tukumbi #šumma "if, when"
+𒋗𒃻𒌉𒇲𒁉	ŠU.GAR DUMU ᶠLA₂ BI	«sogar dann falls wenn»	"if, when"  
+𒋗𒃻𒌉𒇲𒁉	ŠU.GAR.TUR.LAL-BI #tukumbi #šumma "if, when"  
 
-𒋗𒃻𒌉𒇲𒁉		tukumbi	if	⚠️		#šumma 	if
+𒋗𒃻𒌉𒇲𒁉		tukumbi	if	⚠️		#šumma 	if  
 
-𒈜𒁆𒋗𒃻𒌉𒇲		tukum	soon, perhaps; if	… ⚠️		#surri;šumma 	if
+𒈜𒁆𒋗𒃻𒌉𒇲		tukum	soon, perhaps; if	… ⚠️		#surri;šumma 	if  
 
-𓇋 𓂋 ≈ 𓆄 𓂋 𒋳𒈠 	šum-ma sei… if in case (legal case) 𓂋 mouth
-𓇋 𓂋 ≈ 𒀀𒋳𒈠 a-šum-ma assume as… (𓂋 os latin roman reading)
+𓇋 𓂋 ≈ 𓆄 𓂋 𒋳𒈠 	šum-ma sei… if in case (legal case) 𓂋 mouth  
+𓇋 𓂋 ≈ 𒀀𒋳𒈠 a-šum-ma assume as… (𓂋 os latin roman reading)  

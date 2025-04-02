@@ -57,7 +57,7 @@ What did the Maykop poses that the (Eridu)Sumerians wanted so badly? Metals (cop
 
  Tin bronzes where first exploited in the taurus mountains though, making Syria and Turkey a constant hotspot throughout history. The Kura-Araxas cultures come back into lime light. They attacked northern euphrates cities around 3100BC leading to the collapse of the late Uruk trade network and the demise of Maykop.  
 
-### Burial
+### Burial  
 >>10m high, 100m diameter kurgans  
 Head oriented towards **south west**: the rising sun  
 

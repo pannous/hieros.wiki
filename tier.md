@@ -18,17 +18,17 @@
 
 𒁰 ⇔ 𒄊 ⇔ 𒊊 󳧖 𓃬 𓃮  
 
-𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 tail @ [[taur]]
+𜧖 𜧗 𜧘 𜧙 𜧚 𜧛 𜧜 𜧝 𜧞 𜧞 tail @ [[taur]]  
 
 𒁲 DI ≈ drome in dromedar 🐫 𒁲𒁉𒀉	ti-bi-id тибе tibe > deve "camel"(toe)  
 𒁲 DI < 𓎁 𓊄 zieh #zj "go"  
 
 𒋖 TA ⇔ 𒋫 TAUR 𒆵 Tier creature 𓆈 Saurus 𒈲 sír 𒈲𒁕𒆸 dragóⁿ "gecko"  
 
-𒋾 𒆷	 ti-la tila	теля́ teljá теле teľa teļš "calf" vitulus m, vitula f, vitellus m, vitella f < taur
+𒋾 𒆷	 ti-la tila	теля́ teljá теле teľa teļš "calf" vitulus m, vitula f, vitellus m, vitella f < taur  
 
-𓏏 𓅨 𓂋 𓀜 | be clean | tīrs tersus 
-𓏏 𓅨 𓂋 𓀜 | cleanse | טיהר tihér 
+𓏏 𓅨 𓂋 𓀜 | be clean | tīrs tersus  
+𓏏 𓅨 𓂋 𓀜 | cleanse | טיהר tihér  
 
 𓎁 ≠ 𓈝 𓅓 caminar  
 𓎁 ≈ 𓊄 zieh  
@@ -101,7 +101,7 @@ tɕiau चिड़िया ciṛiyā 鳥類 ちょうるい, chōrui թռչո�
 𓂝 𓆑 𓄿 𓂡 | devour, tear off | devour ⋍ tear  
 
 Große (Rabi) Raubtiere distinguishable through ablaut:  
-# Raub => leap Laub lauf
+# Raub => leap Laub lauf  
 Fox lape  
 Wolf lupus  
 Lion Labi Raub__  
@@ -111,7 +111,7 @@ Rabe
 Tier = цæрæгой cærægoj сирд sird @ Ossetian < Skythian  
 
 
-# BAD
+# BAD  
 𓈋 𓏴 𓅪 txar ⋍ star(ling) 𓅂 @ Bas  
 
 𒋢𒇻𒇻 	su-lu-lu Saal, shelter +++  
@@ -145,11 +145,11 @@ animals of the steppe (Sahara)
 𒌨𒌨 ᶱURᵇᶥ 𓊃 𓄿 𓃀 𓃤 siyārᵇ सियार "jackal" [[Tier]]  
 
 
-𓆈 σαῦρ saur 𓈙 𓄿 𓆈 ⇔ SÍR [[𒋤]] <> [[𒈲]] 𓋴 𓄜 𓆑,  𓋴 𓌬 𓏏 𓆗, 𓋴 𓍋 𓃀 𓏏 𓆙 serpent 𓋴 𓂋 𓏮 𓃱 "great"
-𓆈 ⇔ 𓋴 𓅨 𓂋 sehr viel [[8]] order 
+𓆈 σαῦρ saur 𓈙 𓄿 𓆈 ⇔ SÍR [[𒋤]] ⇔ [[𒈲]] 𓋴 𓄜 𓆑,  𓋴 𓌬 𓏏 𓆗, 𓋴 𓍋 𓃀 𓏏 𓆙 serpent 𓋴 𓂋 𓏮 𓃱 "great"  
+𓆈 ⇔ 𓋴 𓅨 𓂋 sehr viel [[8]] order  
 
 
 
-𒈦𒆕  maš-da₃
-𒈧𒆕	maš₂da₃	mašda	𓄟 𓋴 𓁒 𓃴	 gazelle calf <>
-𒈧𒁰	maš₂tarah	mašdara	young wild goat? 
+𒈦𒆕  maš-da₃  
+𒈧𒆕	maš₂da₃	mašda	𓄟 𓋴 𓁒 𓃴	 gazelle calf ⇔  
+𒈧𒁰	maš₂tarah	mašdara	young wild goat?  

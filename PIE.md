@@ -42,7 +42,7 @@ K Costal Kashmir ⇨ Oceania C
 [N](https://en.wikipedia.org/wiki/Haplogroup_N-M231) Nordic Sibiria | mtDNA @ Eurasia  
 [O](https://en.wikipedia.org/wiki/Haplogroup_O-M175) Oceania & Ost-Asien (Han…)  
 P Paleo Pakistan ⇨ Q,R!  
-Q Queer Cuban Americas by Turk, Inuit, Oceania, Aurignacian (with N, R + M, U) ⇨ Q1a Huns@EU Khvalynsk 
+Q Queer Cuban Americas by Turk, Inuit, Oceania, Aurignacian (with N, R + M, U) ⇨ Q1a Huns@EU Khvalynsk  
 [R](https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml) Raka Euro-[Iran…](https://public.tableau.com/profile/vagheesh) µR > U  R0>HV  
 S mtDNA @Australia  
 [T1](https://www.eupedia.com/europe/Haplogroup_T_Y-DNA.shtml) Taš-Templar Titans in [Thebes](https://user-images.githubusercontent.com/516118/44716239-480ff380-aaa9-11e8-893a-2a926c6719af.png) [Tigris](https://public.tableau.com/profile/vagheesh) & Troy  

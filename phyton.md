@@ -17,7 +17,7 @@ python
 𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | •corsbat > 懲罰 ちょうばつ chōbatsu 処罰 しょばつ shobatsu 刑罰 けいばつ keibatsu > 처벌 cheobeol  
 
 
-worm wíː-t @ Sudanic <> 𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm 
+worm wíː-t @ Sudanic ⇔ 𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm  
 
 indirect spelling of python via  
 𓆑 𓏏 𓏏 𓄪 | lint |  

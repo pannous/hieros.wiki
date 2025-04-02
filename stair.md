@@ -1,25 +1,25 @@
 [[ST]]  
 [[𓊌]] step stone Ziegel Stiegel 𓈙 Stufe  
 [[𓊨]] sit [[steh]] stätte  
-[[𓊍]] шат šat ўсхо́ды ŭsxódy саты saty шаты şatıʳ stair		
-[[𓊍]] Stiege Steg Steiger stǣger stair stgala 𒄑𒌉𒂠 ĝešᵗkuĝ₅ •Gestiege
-[[𓊍]] scarã σκάλα skála scale scālae escalera escalièr •gescalum 𒄑𒃴	ĝeš'galam	! 
-[[𓊍]] skip 𒄑𒌉𒂠 #askuppu step
-[[𓊎]] step stop ŝtuparo stolper стълбище stǎlbište (Stufe) sTreppe trappsteg trap strepīd strophe 
-[[𓊎]] step ступе́ньки stupénʹki прысту́пка prystúpka საფეხური sapexuri тепкич s'tepkiç 
-[[𓊎]] [[step]] see mastaba step pyramid [[𓉵]] [[𓉷]] [𓉴](𓉴) [[𓉶]]
-[[𓊎]] #simmiltu 𒋆𒅖𒌅 	sim-mil-ˢtuʳ Schemel Stieg stair(case) staircase	   
+[[𓊍]] шат šat ўсхо́ды ŭsxódy саты saty шаты şatıʳ stair  
+[[𓊍]] Stiege Steg Steiger stǣger stair stgala 𒄑𒌉𒂠 ĝešᵗkuĝ₅ •Gestiege  
+[[𓊍]] scarã σκάλα skála scale scālae escalera escalièr •gescalum 𒄑𒃴	ĝeš'galam	!  
+[[𓊍]] skip 𒄑𒌉𒂠 #askuppu step  
+[[𓊎]] step stop ŝtuparo stolper стълбище stǎlbište (Stufe) sTreppe trappsteg trap strepīd strophe  
+[[𓊎]] step ступе́ньки stupénʹki прысту́пка prystúpka საფეხური sapexuri тепкич s'tepkiç  
+[[𓊎]] [[step]] see mastaba step pyramid [[𓉵]] [[𓉷]] [𓉴](𓉴) [[𓉶]]  
+[[𓊎]] #simmiltu 𒋆𒅖𒌅 	sim-mil-ˢtuʳ Schemel Stieg stair(case) staircase  
 
-[[𓊍]] מדרגה  [[ma]]dregá ⇔ [[drag]] [[trag]] track strecke κλίμακα klímaka climb 
+[[𓊍]] מדרגה  [[ma]]dregá ⇔ [[drag]] [[trag]] track strecke κλίμακα klímaka climb  
 
-𒄑𒅇𒀸𒆪	ĝeš u₃-AŠ.KUˡ	uAŠKUˡ escalièr escalera scale σκάλα skála <> scandō ascend descend
-𒄑𒅇𒀸𒆪	ĝeš-u₃-AŠ.KUʳ case-askur staircase सीढ़ी sīṛhī as-daraj دَرَج
+𒄑𒅇𒀸𒆪	ĝeš u₃-AŠ.KUˡ	uAŠKUˡ escalièr escalera scale σκάλα skála ⇔ scandō ascend descend  
+𒄑𒅇𒀸𒆪	ĝeš-u₃-AŠ.KUʳ case-askur staircase सीढ़ी sīṛhī as-daraj دَرَج  
 
-𒄑𒃴	ĝeš'galam	•gescalum escalièr scale, staircase, ladder
+𒄑𒃴	ĝeš'galam	•gescalum escalièr scale, staircase, ladder  
 
-𒄑𒌉𒂠 ĝešᵗkuĝ₅ •Gestiege stǣger stair(case); ladder; threshold
+𒄑𒌉𒂠 ĝešᵗkuĝ₅ •Gestiege stǣger stair(case); ladder; threshold  
 
-𒄑𒌉𒂠;𒄿𒇻;𒄑𒄿𒇻;𒌉𒂠;𒈝	ĝešᵗkuĝ₅ kun₄;ĝeš kuĝ₄;kun₅;ĝeš kuĝₓ 𒄿𒇻 cinqlu ≈ kung = kuĝ ☑	
+𒄑𒌉𒂠;𒄿𒇻;𒄑𒄿𒇻;𒌉𒂠;𒈝	ĝešᵗkuĝ₅ kun₄;ĝeš kuĝ₄;kun₅;ĝeš kuĝₓ 𒄿𒇻 cinqlu ≈ kung = kuĝ ☑  
 
 
 

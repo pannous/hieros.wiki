@@ -1,6 +1,6 @@
 [𓅩](𓅩)  
 
-𒃡	ᵛur₃ "abundant"
+𒃡	ᵛur₃ "abundant"  
 
 𒁇	bar ⇔ [[ver]] (compound verb verbal element)  
 

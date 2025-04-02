@@ -1,4 +1,4 @@
-PIE Superroot => Supertree 
+PIE Superroot => Supertree  
 
 PIE √skrebʰ- “to engrave” < *(s)ker “to cut” [[scar]] scrap  
 scrape > [[script]] scribō scribe > [[scrit]] scratch!  
@@ -15,9 +15,9 @@ scrape ⇔ [[𓆣]] scarab [[shape]] [[create]]
 
 𒊬 ŠAR šakar šahar •SCAR : [[scribe]]s! < graph γράφ < [[carve]] [[scrape]] सब्ज़ sabz IE *sker- ‘cut’  
 
-𒋦 SUḪURᵖ scrape > scher schab 𒈰 sub₅ shave (sheep Schafe) 𒋗𒄿	 šuᵖi סַפָּר sapár	 barber	
-𒋦 SUḪURᵖ carp <> [[carve]]
-𒋦 SUḪURᵖ <> serpent [[𒋤]] <> [[𒈲]] serpent  
+𒋦 SUḪURᵖ scrape > scher schab 𒈰 sub₅ shave (sheep Schafe) 𒋗𒄿	 šuᵖi סַפָּר sapár	 barber  
+𒋦 SUḪURᵖ carp ⇔ [[carve]]  
+𒋦 SUḪURᵖ ⇔ serpent [[𒋤]] ⇔ [[𒈲]] serpent  
 
 𒂵𒊏𒁍 	ga-ra-bu gerb@Irish “scab”  
 𒂵𒊏𒁍 	scab, mange (Wundschorf) > graph  κρούστα Kruste hrúður גלד grut grate > geled  
@@ -47,5 +47,5 @@ scrape away
 𒆪𒊓𒁍 	ku-sa-pu  
 𒆪𒊓𒁍 	crumb, scrap  
 
-𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scribe]] <> [[bring]]
-𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]
+𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scribe]] ⇔ [[bring]]  
+𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]  

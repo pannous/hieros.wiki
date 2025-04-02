@@ -1,6 +1,6 @@
 [𓋳](𓋳)  
 
-𓋯 in Pharaoh 󴛄
+𓋯 in Pharaoh 󴛄  
 
 𐂧  
 

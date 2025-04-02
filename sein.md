@@ -1,4 +1,4 @@
-Sein < gene 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺
+Sein < gene 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺  
 
 [[𓃹]][[𓃺]] Sein 𒋗𒉡 šunu 𒅆𒈾 šina [[𓆑]] 𒋗 šu 𒊭 ša sei  
 [[𓃹]][[𓃺]] اسكن escun  
@@ -7,17 +7,17 @@ Sein < gene 𒄀;𒄀𒈾;𒄀𒅔;𒍻𒂗;𒁺
 [[𓃹]][[𓃺]] Being < 𒂗 [[𓆤]] 𓆥  
 [[𓆑]] [[𒁉]] Be Being, Es Bist  
 
-𒅊 se₁₂ 𒊺 še 𒍢 ze₂ sei zooⁿ sein hausen "live , dwell"  ‘plural stem’
+𒅊 se₁₂ 𒊺 še 𒍢 ze₂ sei zooⁿ sein hausen "live , dwell"  ‘plural stem’  
 
-𐀁𐀃 ˢe.oⁿ	[[sein]] εών ειμί  I am 
-𐀁𐀚𐀁𐀯	ˢe-ne-e-si	ενέενσι ειμί		they/there are
-𐀁𐀒𐀳	e-ko-te	έχοντες		having  (see also ‘ehei’)
+𐀁𐀃 ˢe.oⁿ	[[sein]] εών ειμί  I am  
+𐀁𐀚𐀁𐀯	ˢe-ne-e-si	ενέενσι ειμί		they/there are  
+𐀁𐀒𐀳	e-ko-te	έχοντες		having  (see also ‘ehei’)  
 
-Seine Hoheit "you" sen @ Turk 𒍣𒄿𒅅 zi-i-ik, “you”
+Seine Hoheit "you" sen @ Turk 𒍣𒄿𒅅 zi-i-ik, “you”  
 
 
-𒅁𒁀𒋛  ib-ba-si be/sei
-𒁀𒀾𒋢𒌑 ba-as-su-u2 was/sei / were 
+𒅁𒁀𒋛  ib-ba-si be/sei  
+𒁀𒀾𒋢𒌑 ba-as-su-u2 was/sei / were  
 
 𒋙𒉡𒋾𒈠 šunūtima ‘sent … that were with him‘  
 
@@ -44,6 +44,6 @@ Seine Hoheit "you" sen @ Turk 𒍣𒄿𒅅 zi-i-ik, “you”
 𒊺𒌅 	še-tu  •h₁s-tó ἐτός  
 𒊺𒌅 	to be, c'est, Ihr seid , Du seist, exist …  
 
-स्युः (syuḥ): would be/become
-स्यात् (syāt): may be
-विद्यते (vidyate): exists
+स्युः (syuḥ): would be/become  
+स्यात् (syāt): may be  
+विद्यते (vidyate): exists  

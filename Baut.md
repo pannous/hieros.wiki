@@ -2,19 +2,19 @@
 [[𓉧]]  
 [[𓊅]] > Hut 𓉗 𓉔  
 [[𒌷]]𒁁 URU.BÀD = fortified city •[[kur]][[beith]]   fort < port > beith > [[baut]]  
-[[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]] < protect 𒀉𒂦𒅅 ?   
+[[𒂦]] bàd beith baut 𓉐 [[𒂡]] + [[𒁁]] < protect 𒀉𒂦𒅅 ?  
 [[𒂍]] BIT [[Baut]] beith 𓉐 port > place plate in 𒅔𒈾𒂍 in-na-bit entflieht  
 [[𓀨]] 𒀊𒋾𒅅𒈠 bautiq.me 𓀨 √patāqu build [[𓊅]]  
-[[𓀨]] baun < born
-[[𒂡]] ⇔ 𒂦 BAD3 Baut  ( 𜒩 𒂡 Ezen )
-[[𒆸]] LAGAB "block" 𓊪 pahýl pařez barrier बाधा bādhā 
-𜒩 ⇔ 𜒫 BAD @Proto-Cuneiform  𜒩+𒀸 BAD3a 𜒫≈𜒩+𒀭 BAD3b
-𒄵𒌅 	bir-tu > “fort” ⇔ baut
+[[𓀨]] baun < born  
+[[𒂡]] ⇔ 𒂦 BAD3 Baut  ( 𜒩 𒂡 Ezen )  
+[[𒆸]] LAGAB "block" 𓊪 pahýl pařez barrier बाधा bādhā  
+𜒩 ⇔ 𜒫 BAD @Proto-Cuneiform  𜒩+𒀸 BAD3a 𜒫≈𜒩+𒀭 BAD3b  
+𒄵𒌅 	bir-tu > “fort” ⇔ baut  
 
 
-𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 | chapel| 📣 Baut
-𓏠 𓈖 𓈎 𓃀 𓉐 | chapel | monqapa(al) monk-chapel 𓂓𓉘  𓂓𓂋𓉬  Mönchs Kappelle < Qarbal 𓈎𓃀𓉐 
-𓏠 𓈖 𓈎 𓃀 𓉐 | chapel | <> mensa مصله masala
+𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 | chapel| 📣 Baut  
+𓏠 𓈖 𓈎 𓃀 𓉐 | chapel | monqapa(al) monk-chapel 𓂓𓉘  𓂓𓂋𓉬  Mönchs Kappelle < Qarbal 𓈎𓃀𓉐  
+𓏠 𓈖 𓈎 𓃀 𓉐 | chapel | ⇔ mensa مصله masala  
 
 Butze ⇔ putz bʊdʒar "dirty"  
 
@@ -77,9 +77,9 @@ húsbóndi husbond poon Hausherr  𐍆𐍂𐌰𐌿𐌾𐌰 ⇔ сто́пан st
 
 
 
-# 𓆣 beetle ⇔ baut
+# 𓆣 beetle ⇔ baut  
 𒉺𒋫𒄣 	pa-ta-qu pyutk Tocharian +++  
 𒉺𒋫𒄣 	pa-ta-qu pyutk > վիճակ vičak ⇔ עיצב itsév πλάσσω plássō  
 𒉺𒋫𒄣 	create, to shape  
 
-𓎆 𓎆 𓎆 𓃀 𓇋 𓇋 𓏏 𓉐 𓏪 | House of the Thirty | 
+𓎆 𓎆 𓎆 𓃀 𓇋 𓇋 𓏏 𓉐 𓏪 | House of the Thirty |  

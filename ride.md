@@ -11,8 +11,8 @@ ride ⇔ Reck reçeᵇ ⇔ ridge rigga rig (“to rig a horse”) rüsten@Ross h
 𒊏𒆠𒁍 	ra-ki-bu Recke[Bur]  
 𒊏𒆠𒁍 	rider  
 ⇔  
-𒁺𒃮 ra₂gaba rider, messenger
-𒊏𒃮 ra-gaba rider, messenger
+𒁺𒃮 ra₂gaba rider, messenger  
+𒊏𒃮 ra-gaba rider, messenger  
 ⇔  
 𒊏𒅗𒁍 	ra-ka-bu reçe ⇔ ride  
 𒊏𒅗𒁍 	mount, to ride  
@@ -59,4 +59,4 @@ ii 12 they dispatched their mounted messenger(s)
 𒋢𒀀𒂷𒇲 kuš'aĝala  •GeSäckel [SACK]  
 𒋢𒀉𒂷𒇲  kuš a-ĝa2-la2 ;  kuš a2-ĝa2-la2  "leather sack" #naruqqu  
 
-𒍚𒊕	ud₅-saĝ	udsaĝ	#markasu;riksu 	band
+𒍚𒊕	ud₅-saĝ	udsaĝ	#markasu;riksu 	band  

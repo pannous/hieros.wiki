@@ -6,7 +6,7 @@
 𓂋 𓍒 𓏏 𓏴 | in return for |  r𓍒t𓏴 ⋍ 𓂋 𓁻  ⋍ 𓂋 𓍑 𓄿 𓅱 𓏏 𓏴 𓏛  
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ ⇔ [[faire]] > [[re]]-… [[ⲉⲣ]]- er-… ver… ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
 𓁹 ⲓⲉⲣ ⋍ ⲓⲣⲓ > [[re]]-… [[ver]]- [[ⲉⲣ]]- er-…  ⲓⲣⲓ ⲛⲃⲉⲣⲓ = renew, erneuern, make new  
-𐝁𐘁 RO 𐀫 ro 
+𐝁𐘁 RO 𐀫 ro  
 𐘙 RE 𐀩 re 𐩢 ḥe	ሐ ħ  
 𐘘 RU 𐀬 ru  
 

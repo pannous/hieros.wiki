@@ -4,7 +4,7 @@ Semitic *katab- "to prick, cut, scratch, scrape", secondary: kitab
 
 [[𓌪]] PIE √(s)kep- or *(s)kap- “to hew, cut, shovel” +++  
 [𓈕](𓈕)  chop ϣⲱⲡ კეპავს  kˀɛpˀ Balto-Slavic *kop- PIE √(s)kep- [[Kerb]]  
-[[𓈔]]	 ingot of metal	𒄖𒁀𒊒 	gu-ba-ru (copper) bar <> chopper
+[[𓈔]]	 ingot of metal	𒄖𒁀𒊒 	gu-ba-ru (copper) bar ⇔ chopper  
 [[𒆬]] KU₃ 𒆬 𒈨𒀀 meᵗaᵃˡ [[Erz]] 𒍏+𒆬 = 𒍐  
 
 [[𓌎]] σκέπαρνον sképarnon 𓍇 adze  

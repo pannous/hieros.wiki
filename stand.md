@@ -1,9 +1,9 @@
-[[𓊨]]
+[[𓊨]]  
 [𓊾](𓊾) standard  𓇋𓄿𓏏𓊾 stand-yard 准zhǔn 则zéⁿ  
 [𓊾](𓊾) standard 𓋴 𓂋 𓇋 𓇋 𓏏 [𓊾](𓊾) √skrt [[Sanskrit]]  
 [[𓍒]] zandan städ  
 [[𓊢]] stand 𓋴𓊣 SET up 𓋴𓊢𓀙 𓋴𓊢𓂝𓂻  𓋴𓉼 [[SUPER]]  
-[[𓊢]] <> 𓊡 sail  <> 𓎛 𓏏 𓍔 𓄿 𓏤 𓊡 <>  𓊡 𓏲 #ṯꜣw  𓊡 туг [[TUCH]] 
+[[𓊢]] ⇔ 𓊡 sail  ⇔ 𓎛 𓏏 𓍔 𓄿 𓏤 𓊡 ⇔  𓊡 𓏲 #ṯꜣw  𓊡 туг [[TUCH]]  
 𓊣 𓅱 𓊝 𓏥 ships  
 𓊣 𓅱 𓀭||stand-by  
 𓊢 𓏤 𓊌 stela  
@@ -20,13 +20,13 @@
 𓆓 𓂧 𓊽||stable, enduring|steady stetig  
 𓋴𓈎𓌇 set up / strike …  
 
-𒄿𒍣𒍪 i-zi-zu stand up seas@Irish seisuo seisoa seisma seistä @Uralic,Karelian
-𒄿𒍪 	ˢi-zuz-zu  “to stand” 
+𒄿𒍣𒍪 i-zi-zu stand up seas@Irish seisuo seisoa seisma seistä @Uralic,Karelian  
+𒄿𒍪 	ˢi-zuz-zu  “to stand”  
 
-𒇷𒅖𒍥𒄑 li'iš-zi-iz
-𒇷𒅖𒍥𒄑 stand (victorious over)
+𒇷𒅖𒍥𒄑 li'iš-zi-iz  
+𒇷𒅖𒍥𒄑 stand (victorious over)  
 
-𒁺 #izuzzu ^^
+𒁺 #izuzzu ^^  
 𒁺 gub •keep 企 qìᵇ giᵇ kiéᵇ وقف wagafᵇ قام gāmᵇ ܩܘܡ qomᵇ ឈរ ᎦᏙᎦ ቆመ ḳomä დგომა dgoma stoma “[[stand]]”  
 
 
@@ -66,7 +66,7 @@ sitz [[sit]] [[set]] [[stand]] [[cess]] [[cede]] a-[[stanza]]
 
 note the [[𒁁]] ziz ⋍ 𒊺𒁉𒄿 šepí šap [[𒁁]] ⋍ [[𒍗]] bad/pod [[𓃀]] determinant  
 
-# stand
+# stand  
 astonishing [[PIE]] [[superroot]] with many familiar branches  
 [STEH](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/steh%E2%82%82-)  
 Stau **stay** στοᾱ́ stoā́ stand  

@@ -1,23 +1,23 @@
-𓂸 𓏏 𓏲 𓏏 𓂺 𓏥 | seed | < deed
+𓂸 𓏏 𓏲 𓏏 𓂺 𓏥 | seed | < deed  
 
 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥 | seed | < [[shoot]]  
 
-𒃻 šá Saat seed in 𒃻𒆥 šáᵗkin 𐍃𐌰𐍄𐌾𐌰𐌽 setzen : (who)put
+𒃻 šá Saat seed in 𒃻𒆥 šáᵗkin 𐍃𐌰𐍄𐌾𐌰𐌽 setzen : (who)put  
 
-𒀭𒊺𒌁 ŠE.TIR ≈ Saturn (agricultural deity) σιτάρι sitári [[wheat]]
-𒀭𒊺𒌁 ŠE.TIR ≈ 𓊨 𓁹 ≈ Osiris ≈ Ceres ≈ Cronus ≈ Kronos ≈ 𒃶 KAN •Korn
-𒀭𒊺𒌁 The Grain <> 𒀭𒁕𒃶 DA.GAN Dagan 𐤃𐤂𐤍 דָּגוֹן Dāgōn
+𒀭𒊺𒌁 ŠE.TIR ≈ Saturn (agricultural deity) σιτάρι sitári [[wheat]]  
+𒀭𒊺𒌁 ŠE.TIR ≈ 𓊨 𓁹 ≈ Osiris ≈ Ceres ≈ Cronus ≈ Kronos ≈ 𒃶 KAN •Korn  
+𒀭𒊺𒌁 The Grain ⇔ 𒀭𒁕𒃶 DA.GAN Dagan 𐤃𐤂𐤍 דָּגוֹן Dāgōn  
 
 𐀭	SA Samen 𐀭 Sesame …  
 
-𒊺𒆰	še-numun semen seed	
+𒊺𒆰	še-numun semen seed  
 𒋗𒆰 šu-numun semen seed  •NUMUN 𓈖𓈗𓈖 [[min]]  
 
-Spreu sperma serum սերմ  sɛɾm [sārm](https://en.wiktionary.org/wiki/s%C4%81rm) [[𒆰]] SAMEN! sumero > numero!
+Spreu sperma serum սերմ  sɛɾm [sārm](https://en.wiktionary.org/wiki/s%C4%81rm) [[𒆰]] SAMEN! sumero > numero!  
 
 Sart זרע Saát [[𓇡]] Saat seed < śäktālye zišša@Elamite  
 
-𒆰 ziri™ seed zireð zār	 
+𒆰 ziri™ seed zireð zār  
 𒆰 KUL ⇔ [[𓇡]] corn [[3]] 𓂋 [[shekel]] 𓎡  
 
 𓅖 𓇋 𓇋 𓅱 𓈗 | semen, seed of man | man-sea™  
@@ -27,11 +27,11 @@ semen ⇔ wheat 𒅆𒌋𒌋 ši-man šiman "wheat"
 seed ⇔ [[wheat]]  
 
 
-𒋢𒌓	 su-ud	sud	seed "plant"
+𒋢𒌓	 su-ud	sud	seed "plant"  
 
-𒊺 ŠE² सस्य sasya! 𓎤 𓏤 𓌽 𓏥 #sšr 𓋴 𓍱 𓂋 𓌽 𓏥 ŠE'um šiprim σῖτος grain [[seed]]
+𒊺 ŠE² सस्य sasya! 𓎤 𓏤 𓌽 𓏥 #sšr 𓋴 𓍱 𓂋 𓌽 𓏥 ŠE'um šiprim σῖτος grain [[seed]]  
 
-𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári <> жито žito grain
+𓋴 𓅱 𓏏 𓇠 | wheat | σιτάρι sitári ⇔ жито žito grain  
 𓋴 𓅱 𓎛 𓏏 𓆇 𓐎 | egg | ⇔ seed 𓋴 𓇟 𓂋 𓂧 𓌗  
 
 𓉻 𓂝 𓄿 𓂝 𓂺 | divine seed (sperm) |  
@@ -155,4 +155,4 @@ saama (“to receive”) → saak (“yield”) Uralic
 olive seeds:  
 𒄑 𒍢𒅕𒌈  ĝeš zi2-ir-dum zirdum > زَيْتُون zaytūn #serdu "olive" +++  
 
-𒅁 #uraš 󴃙 earth 𓊚 #erşetu 
+𒅁 #uraš 󴃙 earth 𓊚 #erşetu  

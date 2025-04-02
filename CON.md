@@ -2,17 +2,17 @@
 
 [[com]]  𓃹 𓈖  
 
-𓎆 ≈ Ո ≈ 𐏓 ten tóng 同 > con "with"
+𓎆 ≈ Ո ≈ 𐏓 ten tóng 同 > con "with"  
 
 𓎛𓈖𓂝 #hna ḫna ξύν hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
 
-𓍲 𓈖 …
+𓍲 𓈖 …  
 
-con < given in  𒂵𒁕 ga-da gada #qadum √gift "with" 
+con < given in  𒂵𒁕 ga-da gada #qadum √gift "with"  
 
 𒂠 ḪUĜ	 /hung/ ≈ con @ Hindi  
 
-𒄿 ᶜI cinq [[5]] ≈ prefix con vs 𒐊 ᵠI "re" !?
+𒄿 ᶜI cinq [[5]] ≈ prefix con vs 𒐊 ᵠI "re" !?  
 
 ⲥⲟⲛϩ⳼ ↔ ⲥⲱⲛϩ 	 to bind  
 ϫⲓⲛⲥⲱⲛϩ 	 m. binding  
@@ -22,7 +22,7 @@ con < given in  𒂵𒁕 ga-da gada #qadum √gift "with"
 con 𓎛 𓈖 𓂝 and, with  
 𓎛 𓈖 𓂝 hannu@Hausa => [[Hand]]  
 
-𒃶 ḪÉ / GAN / KAM
+𒃶 ḪÉ / GAN / KAM  
 
 𒌺 UKKIN con… "assembly" (of kin, brothers 𒌺 ≈ 𒌷𒁇 uru.bar )  
 

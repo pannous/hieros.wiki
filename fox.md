@@ -1,6 +1,6 @@
 𓃢 𓃧 𓃤  
 
-𓃤 𓃥 𓃢 𓃦 <> [[wolf]] lupus 𓃀 𓃥 ἀλώπηξ alṓpēx [[fox]] 𓃧 
+𓃤 𓃥 𓃢 𓃦 ⇔ [[wolf]] lupus 𓃀 𓃥 ἀλώπηξ alṓpēx [[fox]] 𓃧  
 
 FOX ⇔ voŭk [[wolf]] [[jackal]] Luchs lynx [[lion]] Löwe Räuber rw ...  
 
@@ -10,7 +10,7 @@ FOX ⇔ voŭk [[wolf]] [[jackal]] Luchs lynx [[lion]] Löwe Räuber rw ...
 
 𐍆𐌰𐌿𐌷𐍉 fauhōˢ fox  
 𐍆𐌰𐌿𐌷𐍉 fauhōʳ Faucher  
-𐍆𐌰𐌿𐌷𐍉 FauKa₅ 𒈜𒀀 ( 𓅮 𓅯 article )
+𐍆𐌰𐌿𐌷𐍉 FauKa₅ 𒈜𒀀 ( 𓅮 𓅯 article )  
 
 狐狸 fù-lì wolf  աղվես [w]ałves  
 狐狸 fù-lì foxl  
@@ -35,13 +35,13 @@ Cherokee: ᏧᎳ (tsula)
 Assamese: শিয়াল (xial)  
 Bengali: শিয়াল (śiyal)  
 
-# [[cat]] Köter cotal cocal coḳal:
-Sumerian: 𒈜 Ka₅ 𒈜𒀀 𐍆𐌰𐌿𐌷𐍉 FauKa₅
+# [[cat]] Köter cotal cocal coḳal:  
+Sumerian: 𒈜 Ka₅ 𒈜𒀀 𐍆𐌰𐌿𐌷𐍉 FauKa₅  
 Bats: ცოკალ coḳal jackal  
 cocal: 狐 ちちに, chichini  
-Choctaw: chula guineu  guilla
+Choctaw: chula guineu  guilla  
 
-Avar: цер cer
+Avar: цер cer  
 Basque: azeri  
 
 Ancient Greek δεῖρος (deîros)) ⇔ TIER ⇔ گرگ (fa) (gorg) =WOLF/KUR:Mountain  
@@ -142,5 +142,5 @@ Arapaho: wox = Bär ⋍ Fox
 
 
 
-# 𓃥 θώπεκας thópekas
-𓊃 𓄿 𓃀 𓃥 •zäbek < թեպեկ tʿepekᵒˢ > •çevekᵃˡ •çevkal > çakall > ܫܓܠ šəḡal jackal τσακάλι
+# 𓃥 θώπεκας thópekas  
+𓊃 𓄿 𓃀 𓃥 •zäbek < թեպեկ tʿepekᵒˢ > •çevekᵃˡ •çevkal > çakall > ܫܓܠ šəḡal jackal τσακάλι  

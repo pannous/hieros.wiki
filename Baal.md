@@ -38,4 +38,4 @@ Balat < [[Braut]]
 
 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 | Nekhbet | •[[necro]] Balat / Banat  
 
-𓂾 𓏏 𓇋 𓇋 𓏏 | administratrix | potith / potisse <> ba'alat [[baal]]
+𓂾 𓏏 𓇋 𓇋 𓏏 | administratrix | potith / potisse ⇔ ba'alat [[baal]]  

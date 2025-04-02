@@ -2,9 +2,9 @@
 
 [[𓏠]] main remain 𓏠 𓈖 𓏛  per**man**ent permanência permanent  
 
-[[𒂗]] EN
+[[𒂗]] EN  
 
-𒈪𒉡𒌋 me-nu-u remain, keep
+𒈪𒉡𒌋 me-nu-u remain, keep  
 
 𓏠 𓈖 𓏛||remain|'main  gemein?  
 𓏠 𓈖 𓏛||be firm, established, enduring (of king)|ment,mend:fix  
@@ -19,7 +19,7 @@
 𓏠 𓈖 𓄤 𓆑 𓂋 𓉴 𓊖||(locality) Memphis|Memn-fairs (white walls) < Gemäuern-bairo  
 
 
-𒌣	umun₂ [[main]] body, bulk, life-giving force 𓋹 𓈖 𓐍 ⲱⲛϧ umunḫ
+𒌣	umun₂ [[main]] body, bulk, life-giving force 𓋹 𓈖 𓐍 ⲱⲛϧ umunḫ  
 
 [[ϫⲓⲛ]]ⲁⲙⲟⲛⲓ 	 m. arrest, restrain  
 
@@ -27,8 +27,8 @@
 𐌰𐍆𐌻𐌹𐍆𐌽𐌰𐌽	ablιfnen	off-lιfne	ab√leave	remain,abide  
 𐌻𐌰𐌹𐌱𐌰	laιba	laιba	leave	remainder  
 
-𒈨𒈾𒉡 me-na-nu mi-na-nu "entirely"
+𒈨𒈾𒉡 me-na-nu mi-na-nu "entirely"  
 
 
-𒈠𒈾𒄩𒀜 ma-na-ḫa-at 
-𒈠𒈾𒄩𒀜 maintenance amounts
+𒈠𒈾𒄩𒀜 ma-na-ḫa-at  
+𒈠𒈾𒄩𒀜 maintenance amounts  
