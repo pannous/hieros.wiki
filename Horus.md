@@ -23,7 +23,7 @@
 󴄔 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 horizon [[horus]]-zone  
 
 
-# 𓅉 𓅃𓋞 Horus-of-Gold, Golden Horus, Gold Horus titulary name  
+# 𓅉 𓅃𓋞 Horus-of-Gold, Golden Horus, Gold Horus titulary name
 𓐍 𓋴 𓋞  KU₃ʳGI 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" ⇔ [[kreis]] 𓐍 חָרוּץ ḥɔruṣ ⇔ Horus  
 
 
@@ -44,3 +44,5 @@ See horoscope ⇔ hours ⇔ decans
 𓁣 pHoryth 𓉐𓂋𓇋𓇋𓏏𓁣 Hor[[Seth]]  
 
 [[Halaham]] ≈ 𓉔 𓄿 𓏲 𓏛 𓏥 𓉔 𓈖  Hairu'hamun ≈ Horus Hymn  
+
+Herodotus (ii. 42) tells the same story of the Egyptian Heracles ≈ (H)Orus (𓅄 horucules!)

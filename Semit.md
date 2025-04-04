@@ -4,6 +4,8 @@
 
 𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | aSiatan Semiten?  
 
+Solymites [or dwellers in Jerusalem (Manetho)] > Semites ?
+
 𐀁-𐀖-𐀵	ˢe-mi-to	Semit 'herder'	person paid for working rented animal or land  
 
 Semit < Semint ?  

@@ -625,19 +625,24 @@ Amessis/Amensis; reign 21.9 (J) or 22 (A), "sister" Hatshepsut Maatkare <> 𓇳�
 Mephramuthosis/Misphragnuthosis/Misphamuthosis; reign 25 or 10 years (J) or 26 years (A and E), Thuthmosis III  (Menkheperre 𓇳𓏠𓆣 𓅝𓄟𓄤𓆣) and / or Amenhotep II Menkheperure 𓇳𓏠𓆣𓅱?)
 Thmosis/Tuthmosis/Tuthmosis; reign 9.8 years (J) or 9 (A and E), Tuthmosis IV 𓅝𓄟𓋴 ☑
 Amenophis/Amenophis/Amenopthis; reign 30.10 (J) or 31 years (A and E), Amenhotep III 𓇋𓏠𓈖𓊵𓏏𓊪 
-Orus; reign 36.5 (J) 37 (A) or 28 (E) years, Akhenaten ≈
-Acencheres/Acherres/Achencheres; reign 12.1 years (J) 32 years (A) or 16 years (E), Smenkhare
-Rathotis/Rathos; reign 9 years (J) or 6 years (A) Tutankhamun ??
-Acencheres/Chebris/Acherres; Reigned 12.3 years (J) 12 years (A) or 8 years (E), Ay ??
-Acencheres II/Acherres/Cherres; reign 12.3 (J) 12 or 15 
-Harmais/Amesis/Amais;  reign 4.1 ; 5; or 5 months "Danaus, expelled to Argos" brother of
+Orus (𓅄?) ; reign 36.5 (J) 37 (A) or 28 (E) years, 𓇳𓌡𓈖 Waenre ≈ ʷōrus ☑ ! 𓇳𓄤𓆣𓅱 Akhenaten ≈
+Acencheres/Acherres/Achencheres; reign 12.1 years (J) 32 years (A) or 16 years (E),
+(Ankhkheperure 𓇳𓋹𓆣𓅱) Smenkhare? 
+Athoris/Rathotis/Rathos (𓇳𓅝!?) ; reign 9 years (J) or 6 years (A) Tutankhamun ?? 𓇋𓏠𓈖𓅝𓋹 !
+Acencheres/Chebris/Acherres (~𓇳𓋹𓆣/𓇳𓆣/𓇳𓉻𓆣); Reigned 12.3 years (J) 12 years (A) 8 years (E), Ay
+Acencheres II/Cencherés/Acherres/Cherres; reign 12.3 (J) 12 or 15 (𓇳𓆣𓆣 Kheperkheperure Ay II) 
+Harmais/Amesis/Amais;  reign 4.1 ; 5; or 5 months (Horemheb)
+…
 Ramesses; reign 1.4 year ; "Sethos Aegyptus" Moses was the leader of the Jews expelled from Egypt 
-Harmesses Miamen/Ramesses; reign 66 years ; 68  𓌸 𓂋 𓇋 𓏠 𓈖
-Amenopthis/Amenophath/Amenophis; reign 19 months; 19 ; or 40 months 𓇋𓏠𓈖𓊵𓏏𓊪 
+Harmesses Miamen/Ramesses; reign 66 years ; 68  𓌸 𓂋 𓇋 𓏠 𓈖 "called Aegyptus"
+Amenopthis/Amenophath/Amenophis; reign 19 months; 19 ; or 40 months 𓇋𓏠𓈖𓊵𓏏𓊪 "fictitious person" ;)
+Harmais Hermaeus Armesis (Armais) (~Horemheb Haremhab? ) "Danaus, expelled to Argos" brother of 
+Ramessés, vizier (brother) of Haremhab ^^ ==
 
-• Armesis (Armais) Haremhab? Ramessés, vizier of Haremhab 
-Sethos; reign 59 months ;51 ;or 55 "= Ramessés" (same dynasty OK)
-Rampses/Rapsaces/Rampses; reign 66 months; 61 ; 66 "whose power lay in his cavalry and his fleet."
+# confused with beginning 19th dynasty!
+Sethos; reign 59 years ;51 ;or 55 "= Ramessés" (Sesostris, same long dynasty OK)
+Rampses/Rapsaces/Rampses; reign 66 years; 61 ; "son of Sethos" ☑
+"whose power lay in his cavalry and his fleet."
 
 He (Ramesses) then set out on an expedition against Cyprus and Phoenicia and later against the Assyrians ☑ Ramesses … "the land was named Aegyptus after him." 
 
@@ -646,6 +651,24 @@ Sethosis is the Sesostris of Herodotus, ii. 102, where his naval expedition in t
 A frequent title from the Old Kingdom onwards is ‘overseer of the priests of Upper and Lower Egypt,” tease applied to the high priest of Amin. The emendation ἱερῶν (for ἱερέων) is supported by a reference in a papyrus of about the time of Manetho.
 
 The month Phamenoth (February-March) is named from the “feast of Amenothés”.
+
+Herodotus (ii. 42) tells the same story of the Egyptian Heracles ≈ (H)Orus (𓅄 horucules!)
+
+Djeserkheperure Setpenre 
+
+These (80000 leprose) he cast into the stone-quarries ! to the east of the Nile, there to work segregated from the rest of the Egyptians. Among them, Manetho adds, there were some of the learned priests, who had been attacked by leprosy. Then this wise seer Amenophis (𓇋𓏠𓈖𓊵𓏏𓊪≈𓇋𓐝𓊵𓏏𓊪 son of Paapis 𓊪𓊪𓇋) was filled with dread of divine wrath against himself and the king if the outrage done to these persons should be discovered. When the men in the stone-quarries had suffered bardships for a considerable time, they begged the king to assign to them as a dwelling-place and a refuge the deserted city of the Shepherds, Auaris, and he consented. According to religious tradition this city was from earliest times dedicated to Typhon. Occupying this city and using the region as a base for revolt, they appointed as their leader one of the priests of Héliopolis called Osarséph (after Osiris ≠ 𓌀𓋴𓆑≈𓇳𓌀𓋴𓂓󴥾) (Joseph) (6th dynasty story/legend about Imhotep and they Pyramids <> Herodotus! confused with 18th Dynasty expulsion of Jews@Joseph)
+
+First of all, he made it a law that they should neither worship the gods nor refrain from any of the animals prescribed as especially sacred in Egypt, but should sacrifice and consume all alike, and that they should have intercourse with none save those of their own confederacy. (the Jews under Moses sacrificed the ram as if to insult Ammon, and the bull, because the Egyptians worship Apis.)
+
+After framing a great number of laws like these, completely opposed to Egyptian custom, he ordered them with their multitude of hands, to repair the walls of the city and make ready for war against King Amenophis (his namesake / confusion).
+Then, acting in concert with certain other priests and polluted persons like himself, he sent an embassy to the Shepherds who had been expelled by Tethmosis, in the city called Jerusalem ; and, setting forth the circumstances of himself and his companions in distress, he begged them to unite wholeheartedly in an attack upon Egypt. 
+
+He offered to conduct them first to their ancestral home at Auaris, to provide their hosts with lavish supplies, to fight on their behalf whenever need arose, and to bring Egypt without difficulty under their sway. Overjoyed at the proposal, all the Shepherds, to the number of 200,000, eagerly set out.
+
+he summoned to his presence the sacred animals which were held in greatest rever- ence in the temples, and gave instructions to each group of priests to conceal the images of the gods as
+securely as possible. 
+
+native of Héliopolis, named Osarséph after the god Osiris, worshipped at Héliopolis ; but when he joined this people, he changed his name and was called Moses.” 
 
 Sources: 
 Wikipedia
