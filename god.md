@@ -52,7 +52,7 @@ GOD ⇔ good guide ghost guʒ Guss gush ⇔ gosh
 good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬🇷 good (f)  
 ⲉⲩⲁⲍⲍⲉⲗⲓⲁ        🇬🇷 f. good tidings, the gospel < godspell  
 
-# Lord  
+# Lord
 
 𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite!  
 𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾𒎕    napir "moon" / "god"  𒀭𒌗  𓇺  
@@ -63,7 +63,7 @@ good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬�
 𒌓 ≈ 𒑊𒁹 UTᵒⁿ 天 tiān ti[[tan]] 帝 Dì 𐀪 [[don]] deon theon [[god]]  
 
 
-# [[Mars]] as main god and title  
+# [[Mars]] as main god and title
 
 [[King]]s as humans and gods:  
 A40 …	𓀭 𓀮 𓀯 𓀰 𓀱 𓀲 𓀳 𓀴 𓀵 𓀶 𓀷 𓀸 𓀹 𓀺 𓀻 𓀼 𓀽 𓁚  
@@ -173,3 +173,16 @@ A55	𓁀			mummy on bed
 
 𓊹 𓏏 𓂋 Peter баатар baatar “hero” < bogatyr ⇔ Boga भगवान् bhagavān "God"  
 2.) Богъ Bogŭ Бог Bůh 𐔱𐔼𐕀𐔰𐕃𐕒𐕡𐕘 bixaʒ́uġ бурхан burxan ᠪᠤᠷᠬᠠᠨ burqan  
+
+# Zar
+𓊃 𓂝 𓎛 𓋩 𓏛 | noble |
+𓊃 𓂝 𓎛 𓀭 | noble |
+𓊃 𓂝 𓎛 𓃶 𓀽 | noble |
+𓊃 𓂝 𓎛 𓀾 | mummy | τάριχος tárikhos •tsárighᵒˢ •tsárighᵒⁿ shirgane @ Manx @ [[zar]]
+ταρχύω (tarkhúō, “to bury like a god or hero”) used for the Lycian last rites, Hesychian 
+ταρχάνιον (tarkhánion, “funeral feast”), 
+τέρχανον (térkhanon), τάρχανον (tárkhanon, “grief”) and connected to 
+Lycian trqqas /*tarḫants/, “god”), 
+Milyan trqqiz /*tarḫints/, “god”), 
+Luwian tarḫu(nt), “the storm-god”) 
+Tarḫunz (weather) [[god]]

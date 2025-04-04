@@ -1,4 +1,4 @@
-𓄂 𓃭 𓃬 𒈤 ≠ 𓃮 𓄇  
+𓄂 𓃭 𓃬 𒈤 ≠ 𓃮 𓄇 𔑪 𔒔  
 
 󳥏 󳥐 󳥑 󳥒 󳥓 󳥔 󳥕 󳥖 󳥗 󳥘 󳥙 󳥚 󳥛 󳥜 󳥝 󳥞 󳥟 󳥠 󳥡 󳥢 󳥣 󳥤 󳥥 󳥦 󳥧 󳥨 󳥩 󳥪 󳩔 󳩕 󳩖 󳩗 󳩘 󳩦 󳩙  
 
@@ -26,14 +26,14 @@
 𓌳 SIC  𓌳 𓄿 𓇋 𓃬 shirîkhân™ 𒊊 ŠAKKAN₂ Schirkan™ शेर śer sher shachal رش shachats 𓌳 ⇔ [[cut]]  
 
 
-# lābu leaper leopard  
+# lābu leaper leopard
 𒊊 lābu 𒆷𒁍 la-bu Löweⁿ lion  
 𓌳 𓅱 𓃬 лъв ⲗⲁⲃⲟ ( 𓌳 ל Lamed )  
 𒇻 LU leo lion 𓃭 < 𐀩-𐀺	 re-woⁿ 𓂋 𓏲 𓃭 #rw Räuber >  
 𓃭 𐀩-𐀺	re-wo		lion  
 𓌳 𓅱 𓃬 •lwn lion  
 
-# Panter parthian pard ⇔ [[bear]]  
+# Panter parthian pard ⇔ [[bear]]
 𓍋 𓃀 𓃮 Leo Panter > lābuⁿ le'on𓄛 Untier  
 𓍋 𓃀 𓃰 El'Phanter  
 

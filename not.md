@@ -7,14 +7,14 @@
 
 𒍝𒂊𒈾 za-e-na ohne Sie "except you"  
 
-# Not @ [[naut]] 𓈖  
+# Not @ [[naut]] 𓈖
 
 𒈾𒀜𒋫 natta not @ Hittite  
 
 𓈖 𓆑 𓄿 𓂋 𓇾 𓈇 𓏤 | lost | never-terra?  
 𓈖 𓂋 𓂡 | fear (someone), overawe | √Not ⇔ emergency  
 
-# Not-Rettung  
+# Not-Rettung
 𒈾𒊏𒊒𒋾 na-ra-ru-ti Not-Rettung "aid, help"  ⲛⲉⲙ-ϯⲧⲟⲧ⳼ 	 give hand, help, aid to  
 
 𓈖 𓂋 𓆂 𓂡 | protect? | 𐎐𐎙𐎗 nġr enguard (𓂋 𓆂 grain)  
@@ -163,3 +163,6 @@ She's not my wife.
 𒈬𒉈𒄴 quieten  
 
 -nutsuz = without @ Turk  
+
+𓅘 𓎛 𓎛 𓇳 ≈
+𓈖 𓎛 𓎛 𓇳 𓈇 | eternity | ⲉⲛⲉⲣⲍⲓⲁ [[𓈇]] two ≈ zwi 𓅘 𓎛 𓎛 𓇳  <> inertia <> inactive indolence vs endure

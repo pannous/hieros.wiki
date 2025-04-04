@@ -1,6 +1,13 @@
 [[𓎟]] Neb noble  'lord'  
 [[𓋟]] #nbw noble "gold"  
 [[𓋞]] ἄριστος aristocrate 𒃲𒍪 erištiₓ	𒂊𒊑𒅖𒋾 e-ri-iš-ti 𒂊𒊑𒅖𒌈 #eršu "wise"  
+[[𓅉]] bik-nbw Horus name  
+[[𓃶]] šarīf 𓋴 𓇋 𓎛 𓃶 noble 𓋴 𓍊 𓐍 ennoble
+[[𓋩]] in 𓊃 𓂝 𓎛 𓋩 𓏛 = 
+[[𓀭]] in 𓊃 𓂝 𓎛 𓀭 = 
+[[𓀽]] in 𓊃 𓂝 𓎛 𓃶 𓀽
+[[𓀾]] in 𓊃 𓂝 𓎛 𓀾
+[[𓀙]] [[Sir]] 𓋴 𓂋 𓀙 Graf 𓋴 𓂋 𓃱
 
 𒈾 NAᵇᵃˡ “noble”	mahra	mahra	maha		#mahrû "foremost"  
 𒉌 NIᵇᵃˡ in 𒉌 zal² 𒉌𒍝𒀠 zal 𓋴 𓇋 𓎛 𓃶  šľachtic  "noble"  
@@ -29,7 +36,7 @@
 𒋼𒄱𒃻𒊕𒂠 			MUL₂-ar₂-ša₂-SAG-ḪUN 		α Arietis  
 𒋼𒅆𒃻𒊕𒂠 			MUL₂-IGI-ša₂-SAG-ḪUN 		β Arietis  𓃶 Aries 	♈  
 
-# Aries ante Taurus  
+# Aries ante Taurus
 𒀭𒋫𒅅	an-ta-ĝal₂ antaĝal	נאצל ᵃnéétsal notable noble (𒀭𒋫 ἀνώτερος anṓteros)  
 
 𒍀	ušum	ušum	< unsum > unum  "first and foremost"  

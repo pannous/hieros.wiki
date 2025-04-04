@@ -30,3 +30,15 @@ ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord o
 𓋴 𓇋 𓎛 𓃶 | noble, dignitary | Sir < SaHerr,Syrer,Sahar zar ⇔ sacret  
 𓋴 𓇋 𓎛 𓃶 | noble | šarīf شريف "noble" ⇔ [[sheep]]  
 𓋴 𓇋 𓎛 𓃶 | noble | [[sir]] [[syrer]] [[super]] "noble" ⇔ 𒋓 ŠIR 𒁍 SÍR  
+
+𓊃 𓂝 𓎛 𓋩 𓏛 | noble |
+𓊃 𓂝 𓎛 𓀭 | noble |
+𓊃 𓂝 𓎛 𓃶 𓀽 | noble |
+𓊃 𓂝 𓎛 𓀾 | mummy | τάριχος tárikhos •tsárighᵒˢ •tsárighᵒⁿ shirgane @ Manx @ [[zar]]
+ταρχύω (tarkhúō, “to bury like a god or hero”) used for the Lycian last rites, Hesychian 
+ταρχάνιον (tarkhánion, “funeral feast”), 
+τέρχανον (térkhanon), τάρχανον (tárkhanon, “grief”) and connected to 
+Lycian trqqas /*tarḫants/, “god”), 
+Milyan trqqiz /*tarḫints/, “god”), 
+Luwian tarḫu(nt), “the storm-god”) 
+Tarḫunz (weather) [[god]]

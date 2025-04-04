@@ -10,7 +10,7 @@ Georbis  Γη  Γῆ Gêᵒⁿ ᵍorbis ᵍurbis Kreis
 
 𒆕𒋡𒊑 qaqari ᵈGeor 𒋡𒊑𒆕 •ᴳERDE  
 
-# Γῆ Gêᵒⁿ Geon < [[ground]]  
+# Γῆ Gêᵒⁿ Geon < [[ground]]
 𒆠𒅔𒁺	ki-in-du kindu	earth	𓈋  
 𒆠𒅔𒁯	kiʳin-dar	kindar [[ground]]	hole, crevice  
 𒃷 GAN₂ ground  
