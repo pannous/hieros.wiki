@@ -1,4 +1,4 @@
-# negro  
+# negro
 
 𒉌 •nail •Nagel ⇔  
 
@@ -21,6 +21,13 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 
 𒈾𒆠𒊑 na-ki-ri "enemy"  
 
+𐎐𐎋𐎗 nkr "foreigner"
+
+𓌔 𓏏 𓌙 𓀀 𓁐 𓏥 | (collective n.) foreigners |
+𓌒 𓏏 𓏮 𓌙 𓀀 | foreigner | 
+𓈙 𓌳 𓀂 | foreigners | xeno ξένος xénos ξένη xénē strangers?
+𓈙 𓌳 𓀂 | foreigners | šn ğn əcnəbi ecnebî أجنبي ʔagnabi আজনবি ajnobi  外國人 ngoi… @Nubia
+
 𓈖 𓅘 𓎛 𓀏 | •Negro | Nubian  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
 𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
@@ -37,7 +44,7 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dnergh > dwergh [[dwarf]] dwindle?  
 𓂧 𓈖 𓎼 𓄔 𓀀 | pygmy, dwarf | dunkel √negro ⇔ dengue dinga(hot)   ⇔ гном gnom  
 
-# negro ⇔ [[necro]]  
+# negro ⇔ [[necro]]
 [𓊻](𓊻) KurNugia netherworld necropolis 𒀭𒆠𒁴 anecearth 𓃶𓋹 curse=bury  
 [𓊹](𓊹)𓌨𓂋𓈉 Negro  netherworld > nTr nighter  
 [𓊹](𓊹)𓌨𓂋𓈉 Grab negro necropolis नगर nagar vs शहर śahar Naukratis? netherworld khell⇔kill? քաղաք 𓈖𓌰𓅓𓂝𓁀 nächten  

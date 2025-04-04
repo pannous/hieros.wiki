@@ -1,6 +1,8 @@
 [[𓌢]] son ⋍ [[Zahn]] [in sumerian](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
 son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son  
 
+
+
 𓌢𓏏 sister Geschwist  
 
 𜑰𜑰𜐳 šiši.k "son of" [[Elamite]] /  
@@ -20,6 +22,7 @@ son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son
 𓅭𓇳 sA 𒐼𒀝 šak [[Elamite]] successor ˢEnkel  
 𓅬 𓅭 γιος gios ≈ goose υἱός huiós 𐀂-𐀍	i-jo hiljiu  
 𓅬 𓅭 Ganter *GentiRa 𓅭𓇳  
+𓅬 𓅭 ≈ 𓌢𓌢𓌢𓅂 χήν khḗn.tar “goose” Ganter ≈ Kinder
 𓅬 𓅭 gentil “high-born, noble” genese genesis  
 Latin gentilis “of the same family or clan”, from gens “[Roman] clan”  
 𓅭𓇳 gens ⋍ güne [[𓇳]]  

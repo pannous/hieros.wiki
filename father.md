@@ -1,3 +1,4 @@
+𓇋 𓏏 𓆑 ⲓⲱⲧ  ⲓⲟϯ ᶠiota < Piotre [[π]]ⲓⲱⲧ
 𓇋 𓏏 𓆑 father (like 𓇋 feather/ 𓆑 python) > attav UTU [[𒌓]] (sic)  
 𓊪 𓏏 𓇯 Ptah pater Petrus = Saint Peter , sky father > weather  
 
@@ -56,7 +57,7 @@ distinguished aita from Väter.
 𓅃 𓇋 𓏏 𓏌 𓅱 𓏜  Φᾰέθων Phaéthōn White Star (Jupiter)  𒉿𒋢  wa-su weiss  
 𒋼𒌓 MUL₂.BABBAR Jupiter 𒌓 BABBAR BIR₂ PER PAR pêre papa father  
 
-# [[𓅷]] der Puter π [[𓅂]]  
+# [[𓅷]] der Puter π [[𓅂]]
 
 𒀜 𒁕 𒀸 [v]ad-da-aš father ἄττα (átta), Gothic 𐌰𐍄𐍄𐌰  
 𒀜𒁕𒍪 [v]ad-da-zu father petrus 𐌰𐍄𐍄𐌰 Peterson  

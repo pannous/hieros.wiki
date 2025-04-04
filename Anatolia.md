@@ -8,10 +8,10 @@ written in (Akkadian) cuneiform and [[Anatolian]] hieroglyphs.
 
 The late [[Turk]] intrusion into Anatolia will be a case study of the correlation between genes and languages.  
 
-# Göbekli Tepe  
+# Göbekli Tepe
 https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe  
 
-# Çatalhöyük  
+# Çatalhöyük
 The Anatolian neolithic is dominated by [Catal Hoyuk](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk) (cutlery Hügel)  
 
 It was a very early metal-working centre, maybe a kind of gulag, with horrible hygiene and stench of smoke, fecals and dead under the floors. The system was staple however as the site was occupied for 2000 years.  
@@ -20,17 +20,17 @@ The settlement was one of the earliest places in the world to mine and smelt met
 
  Pottery and obsidian tools appear to have been major industries  
 
-### Geteilter Hügel  
+### Geteilter Hügel
 people were "divided into two groups who lived on opposite sides of the town, separated by a gully."  
 
 𓊕 𓈇 𓏏  
 
-# EEF  
+# EEF
 It is now proven that the first wave(s) of Neolithic settlers from Anatolia replaced most (95-99%) of the ancient western hunter gatherers (WHG).  
 
 Since a second wave, of Yamnaya [[PIE]] origine replaced on average 50% of the first neolithic settlers, the question arises of whether layers from the first EEF wave are remnant in our languages.  
 
-# EEF language  
+# EEF language
 𓃀 𓈙 𓂐 | spit | pështyj @ Albanian  
 𓊪 𓋴 𓎼 𓂐 | spit | بصق báṣaqa@Semit  
 𓊪 𓊃 𓎼 𓄑 𓀁 | spit | beżaq@Semit  

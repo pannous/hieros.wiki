@@ -1,7 +1,7 @@
 Wandering loanword = Wanderwort ⋍  
 Cultural trade word = Kulturwort  
 
-# Wanderwort  
+# Wanderwort
 
 «A word that was spread among numerous languages and cultures, usually  
 in connection with trade, so that it becomes **impossible to establish its**  
@@ -13,7 +13,7 @@ Wonderwards ;) [[PSM]]
 Due to it's 3000 year prevalence, Egyptian was central in the distribution of Wanderwords.  
 In fact most known ancient Wanderwords have a representative in the Egyptian language, and many words in the Egyptian language are themselves super-regional words, connected to wide-spread and well known word-clusters.  
 
-# Wandersigns  
+# Wandersigns
 Wandersigns are wanderworts with near identical phonetic value that are connected to near identical stable signs.  
 
 Theses astonishing clusters can probably be explained by the advent and spread of syllabic writing, where some signs were adopted and learned as axioms even when they were foreign to local languages, one academic example being 𔒴 nu ≈ 𜎜 nu ≈ 𐊵 N ≈ 𐀛 ni 𐘝 NI νικύλεον "fig" of unknown origin.  
@@ -84,13 +84,13 @@ b…𓃀 | Egyptian
 
 some prominent examples are:  
 
-# nurma “pomegranate” wanderword  
+# nurma “pomegranate” wanderword
 𒉡𒌫𒈠 NU-UR2-MA /nurmû/ nurma "pomegranate" Sumerian  
-𒉡𒊑𒅎𒁺 (nu-ri-im-du /nurimdu, nurimtu/, “pomegranate” Akkadian  
-𒉡𒊏𒀭𒋾 (nu-ra-an-ti /nuranti/, “pomegranate” Hurrian => Armenian նուռն (nuṙn) նուռ (hy) (nuṙ)  
+𒉡𒊑𒅎𒁺 (nu-ri-im-du /nurimdu, nurimtu/ “pomegranate” Akkadian  
+𒉡𒊏𒀭𒋾 (nu-ra-an-ti /nuranti/ “pomegranate” Hurrian => Armenian նուռն (nuṙn) նուռ (hy) (nuṙ)  
 𒉡𒊏𒋾 (/nurati-/) “pomegranate”  Hittite  Persian نار nâr انار anâr анар ھەنار henar अनार anār 榴 *m·ru OC  
 𒉡𒌫𒈠  nurma ⇔ Akkadian 𒄑𒈢𒆳𒊏 /armannu/  ሩማን (ruman), ሮማን (roman) رُمَّان m (rummān) רימון \ רִמּוֹן (rimmṓn), Punic *𐤓𐤌𐤍 (*rmn /rimmūn/) and Aramaic רִימֹּונָא / רִמֹּונָא (rimmōnā) / רוּמָּנָא / ܪܘܡܢܐ (rummānā)  
-𒉡 𒌫𒈠  nurma ⇔ Akkadian 𒇻𒆸𒌅 (/lurmû, lurimtu, lurinnu/, “pomegranate”  Ugaritic 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate”  
+𒉡 𒌫𒈠  nurma ⇔ Akkadian 𒇻𒆸𒌅 (/lurmû, lurimtu, lurinnu/ “pomegranate”  Ugaritic 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate”  
 𓈖 𓉔 𓏮 𓌴 𓁹 𓄿 𓄿 𓈒 𓏥 | pomegranate  | ⋍ nHmair > 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate” ⲗⲉϩⲙⲉⲛ (lehmen) ⇔ lemon, ᴺorange  
 𓇋 𓈖 𓉔 𓏠 𓆭 | pomegranate (tree and fruit) | #jnhmn > ϩⲉⲣⲙⲁⲛ (herman, Sahidic) ⲉⲣⲙⲁⲛ (erman, Bohairic) Demotic hrnt  
 𓇋 𓆛 𓈖 𓉔 𓅓 𓂝 𓈖 𓏮 𓆭 | pomegranate (tree and fruit) | (jnhmn /alhammān/)  
@@ -114,10 +114,10 @@ some prominent examples are:
 
 𓇋 𓈖 𓂝 | chin | ចង្កា jonggaa ⋍ chin çənə чана čana סַנְטֵר santér 𒅾 sum چەناگە çenage ჩენგე čenge zenî Kinn ຄາງ khāng ⇔ 𒂅  
 
-# [[fruit]]  
+# [[fruit]]
 𓉐 𓂋 𓏏 𓏯 𓌾 𓏥 fruit פירות peyrót פְּרִי pri 𐎔𐎗 pr pear pr.ma plum फल phal [[𓍁]]𓂋𓏏 ផ្លែឈើ phlae 𓈖𓊪𓂋𓇋𓀭 grain [god](EN)  
 
-# [[Earth]]  
+# [[Earth]]
 𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ אֶרֶץ 'érets jord [[Geo]]rd [[Kur]]t court [[ground]]  
 𒅕𒁉𒂊 er-bé-e uribis urbis orbis > earth < [[yard]] jørðin [[garden]] [[guard]]  
 
@@ -127,7 +127,7 @@ some prominent examples are:
 
 [[corn]] / grain 𐌰𐌺𐍂𐌰𐌽 akran 𓍱𓏤𓌽𓏥  
 
-# [[Kerker]]  
+# [[Kerker]]
 Kerker (prison)court “work center” …  
 Kerker কারাগার karagar ከርቼሌ kärčele cárcel karabus ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia  
 [[𒆳]] KUR  
@@ -160,7 +160,7 @@ Turkish kodak “home”
 𓊹 𓌢 𓈖 𓏏 𓂋 𓊸 incense ⋍ inSenther 薫香 くんこう kunkō խունկ xunk 香 xiāng ⇔ Ginger 姜 jiāng  
 𓇔 𓌽 [sugar](https://en.wiktionary.org/wiki/sugar#Translations) (su'ger: Süd-Gerste = southern barley/grains)  
 𓇓 𓇗 sesame 𐀭-𐀭-𐀔 sa-sa-ma σησάμη שושמא šūššmā שומשומא šumššumā  
-𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ 👍  “oil plant” compound of 𒉌 (/šaman/, “oil” and 𒌑 (/šammu/, “plant”. ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  🌣 ☼ Samas=Sun  
+𒃻𒈦𒌑𒈬 /šamaššammū/ 𒊭𒈦𒌑𒈨 /šamaššammi/ 👍  “oil plant” compound of 𒉌 (/šaman/ “oil” and 𒌑 (/šammu/ “plant”. ⇔ 𓅘 𓎛 𓇳 𓎛 𓏊 𓏥 (sesame) oil  🌣 ☼ Samas=Sun  
 [𓐍](𓐍)𓐍 [kara](𓐍) char-coal-gray/black ⇔  
 𓐍 [karon](𓐍) 𓎡𓄿𓅱 gray-green  
 𓎛 𓊨 𓏏 𓆱 Kurseat [[chair]]  
@@ -197,7 +197,7 @@ Excessive continuum:
 𓍑 𓏏 𓊌 𓅭 | crane | trane турна turna درنا dornâ  두루미 durumi წერო c̣eroⁿ gerweⁿ γέρανος géranos grús corr עָגוּר agúr  
 𓍑 𓏏 𓊌 𓅭 | crane | dzērve … 鶴 つる, tsuru … žeriav ⇔ ज़रूरत zarūrat צורך צֹרֶךְ tsórekh (rock⇔need) सारस sāras  
 
-# Xeno  
+# Xeno
 Wanderwords not directly familiar to the English ear:  
 
 𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt سوداگر sowdâgar სოვდაგარი sovdagari соодагер sövdəgər সওদাগর śôwdagôr ⇔ shop  
@@ -282,7 +282,7 @@ want უნდა	undɑ
 
 See also persistently [[preserved]] words  
 
-# Moth  
+# Moth
 Moth has a wanderwort with trajectory leading to •k't with duplication on either side  
 
 𒊓𒋢  sa-su | moth | σής sḗs סָס sas цӏецӏ c̣ec̣ ցեց cʿecʿ עָשׁ ˠash ˠvešča couza ಚಿಟ್ಟೆ ciṭṭe kode عُثَّة ʿuṯṯa  
@@ -304,11 +304,11 @@ Some wanderworts might hint at genetic relationship in flow models of [[Good-Lin
 …  
 
 
-# nail  
+# nail
 Nagel ongla ungla ungula ных (nyx) ନଖ (or) (nôkhô)  ناخن nâhun درنق dyrnak طرناق tırnaq نوک (ps) m (núk) ناخن (fa) (nâxon) paznokieć (pl) m nȍkat (sh) m  ꠘꠃꠈ (noukó) ні́готь m (níhotʹ) Iranun: kinuku  
 𓂝 𓈖 𓏏 𓂷 | finger/toe nail, claw | νύχι 'nýchi uña.toe  
 
-# Perser Pfirsich peach fruit apricot / ᵍArmenian  
+# Perser Pfirsich peach fruit apricot / ᵍArmenian
 𒅈𒌋𒌋𒉡  ar-man-nu 𓄿𓃭𓆲𓇋𓇋𓈖𓄿 ꜣrmꜥynꜣ ἀρμενιακόν armeniakón +++  
 𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ  
 𒅈𒌋𒌋𒉡  apricot tree  

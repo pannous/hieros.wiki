@@ -7,6 +7,8 @@
 
 𒆰 ≈ 𓌢 zêr zērᵗ #zēruᵗ Saat “seed” offspring, family, kin  
 
+𓅬 𓅭 ≈ 𓌢𓌢𓌢𓅂 χήν khḗn.tar “goose” Ganter ≈ Kinder
+
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | 𓐍 𓈖 𓌰 KINᵈ…  𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]]  
 
 亲戚 qīnqi 親戚／ 亲戚 (can1 cik1) "kin"  

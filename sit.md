@@ -1,4 +1,4 @@
-[[𓀻]] 𓀼 𓁖 𓀻𓊃𓊃 𓈙𓊪𓋴𓋴𓀻𓏥  
+[[𓀻]] 𓀼 𓁖 𓀻𓊃𓊃 𓈙𓊪𓋴𓋴𓀻𓏥  𔒔
 
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] related megaroots  
 

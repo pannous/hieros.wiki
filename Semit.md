@@ -1,6 +1,6 @@
 [[sym]] [[con]] @ canaan  
 
-see [[Semitic]]  
+𓀦 see [[Semitic]]  
 
 𓋴 𓄝 𓅂 𓌙 𓀀 | Asiatics | aSiatan Semiten?  
 
@@ -15,6 +15,9 @@ Semit < Semint ?
 6. south? 𓋴 𓏃 𓈖 𓏏 𓊛  (exonym from anatolian, caucasian perspective)  
 7. semantic semiotic? (study of signs and symbols)  
 8. shem שֵׁם shém שׁ־ו־ם š-w-m *šim- *sim- اسم‎ ism, "name" [[𓂋 𓈖]] mund > [[mot]]  
+9. 𓀦 Semnite 𓋴 𓏠 𓈖 𓅂 𓀦 | emissaries | @ seminar
+10. 𓀦 Šemamu / Šemnamu 𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners 
+
 
 𒄯 #semiri "rings" 𓍲 𓈖 𓏌 𓍶 ring 𓈙 𓈖 𓍶 šà-mi; si-mi-it-tum @Elamite @ Semite  
 
@@ -52,3 +55,12 @@ Semit @ [[swamp]] שׁ־ו־ם š-w-m 𓋴 𓇐 𓅓
 𓆄 𓏏 𓅂 | (pl.) Westerners | Feathterⁿ ⇔ Western  ←  
 𓆄 𓏏 𓏤 | right-doing, righteousness | ˢ[[ortho]] 𓆄 𓅱 𓏏 𓏤 justiᵒˢ  
 𓆄 𓏏 𓏤 𓀀 𓏥 | (collective n.) neighbours | siders™ ⇔ city  
+
+𓈙 𓌳 𓀂 | foreigners | xeno ξένος xénos ξένη xénē strangers?
+𓈙 𓌳 𓀂 | foreigners | šn ğn xenoᵇ əcnəbi أجنبي ʔagnabi আজনবি ajnobi  外國人 ngoi…
+𓈙 𓌳 𓀂 | foreigners | უცხოელი ucxoeli  NL
+𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners | … men? 𓅓 𓅱 𓀦 𓏥 𓀀
+
+𓋴 𓏠 𓈖 𓅂 𓀦 | emissaries | @ seminar
+
+

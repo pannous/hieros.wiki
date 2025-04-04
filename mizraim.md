@@ -12,17 +12,18 @@ Mizraim מצרין miṣrēn ܡܨܪܝܢ miṣrēn "reign" lost end form
 
 Mit Rahina ميت رهينة mjt-rhnt 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 "Memphis" meaning "Road of the Ram-Headed Sphinxes"  
 
+[[𓄟]] [[𓇓]] [[𓇳]] [[𓏥]] Mes-su-ra-(im)  
+𓄟 𓇓 𓇳 𓏥 Mizraim ⋍ Ramses  
+𓄟 𓋴𓋴 𓇳 𓏥 Mizraim ⋍ Ramses  
+
+Ramesses … "the land was named Aegyptus after him." (Manetho) ☑ 
+
 
 𓇥𓂋 𒈪𒈲 miṣir "border" ma.ṣir ⇔ [[march]] [[marsh]]  
 
 “Genesis 47:11: This was the time when Joseph, through the command of Pharaoh, brought his father and siblings to the land of Egypt that was called the ‘land of Rameses”  
 
-[[𓄟]] [[𓇓]] [[𓇳]] [[𓏥]] Mes-su-ra-(im)  
-𓄟 𓇓 𓇳 𓏥 Mizraim ⋍ Ramses  
-𓄟 𓋴𓋴 𓇳 𓏥 Mizraim ⋍ Ramses  
-
-
-# [[Mose]]s Land  
+# [[Mose]]s Land
 𒆳𒈬𒀫 māt muṣur  
 𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"  
 𒆳𒈣𒃶 KUR.má-kan > Mákan > [[Mose]]ian  
@@ -76,5 +77,5 @@ Mizraim => Mestraim "Mestraïmus" in Manetho
 𓎸 𓅓 𓏏 𓈙 •krimitse > קרעניצע krenitse *krinica крини́ця krynýcja “spring”  [[𓈟]] [[𓈞]]  
 
 
-# Maat @ Mose @ mizraim  
+# Maat @ Mose @ mizraim
 𒈪𒊭𒊑𒅎 mi-ša-ri-im mīšarim "proper"  

@@ -1,4 +1,6 @@
-# Pharaoh  
+# Pharaoh
+
+https://en.wikipedia.org/wiki/List_of_pharaohs
 
 [[𓉐]][[𓉻]] mighty house  
 
@@ -32,38 +34,37 @@ Hard to reconcile contemporary 󳲌 Horus names with later 𓍷 serekh / cartouc
 Royal Annals 1st to 5th dynasties => Palermo & "Cairo Annals Stone"  
 𓉗 as cartouche in Shubit Nebty names 𓆥 𓅒 𓉗 ≈ 𓇓𓆤𓍷  𓇓𓆤𓉐 !  
 𓅒 Nebty name first for Semerkhet / Iry  
-𓃫󴊇  
-1. Eusebius / Africanus via Manetho  
+𓃫󴊇 °Manetho via Eusebius / Africanus https://ancientegyptonline.co.uk/manetho/
 
-# Manetho Gods and Semigods  
-1 Hephaestus 𓎛 𓐑 𓊪 𓅭, discoverer of fire 𓍒 𓍑 𓊮 Ptah God of craftsmen and creation  
-2 Helios (the Sun) 𓇳 ≈ Hera  
-3 Sosis (Air) 𓈙 𓆄 𓅱 𓀭  
-3b Agathodaemén 𓅜 𓐍 𓏏 𓏳 (good spirit)  
-4 Cronos (Time) 𓆵 ≈ 𓏏 𓂋 𓇋 𓆵 𓇳 Tartarus ⇔ Saturn "shining"  
-5 Osiris 𓊨 𓁹 𓀭 / 𓁹 𓊩 / 𓂀 & Isis 𓊨 𓏏 𓆇 𓁐  
-6 Typhon, brother of Osiris, son of Hera and Cronus / Gaia and Tartarus  
-7 Horus / Orus, 𓅆 𓅃 son of Osiris and Isis.  
+# Manetho Gods and Semigods
+1 °Hephaestus 𓎛 𓐑 𓊪 𓅭, discoverer of fire 𓍒 𓍑 𓊮 Ptah God of craftsmen and creation  
+2 °Helios (the Sun) 𓇳 ≈ Hera  
+3 °Sosis (Air) 𓈙 𓆄 𓅱 𓀭  
+3b°Agathodaemén 𓅜 𓐍 𓏏 𓏳 (good spirit)  
+4 °Cronos (Time) 𓆵 ≈ 𓏏 𓂋 𓇋 𓆵 𓇳 Tartarus ⇔ Saturn "shining"  
+5 °Osiris 𓊨 𓁹 𓀭 / 𓁹 𓊩 / 𓂀 & Isis 𓊨 𓏏 𓆇 𓁐  
+6 °Typhon, brother of Osiris, son of Hera and Cronus / Gaia and Tartarus  
+7 °Horus / Orus, 𓅆 𓅃 son of Osiris and Isis.  
 
-# Demigods  
-7 Horus / Orus 𓅆 𓅃  
-8 Ares 𓄿 ⇔ Mars  
-9 Anubis 𓇋 𓈖 𓊪 𓁣 @ 𓉈 𓅂  
-9b Amusis 𓄟  
-10 Héraclés vs Hermés Mercury "glittering"  
-11 Apollô 𓎛 𓐑 𓊪 𓅭 !?  
-11b Apion 𓎛 𓐑 𓊪 𓅭 "the grammarian" ☑ **  
-12 Ammôn 𓇋 𓏠 𓈖 𓅆 Amun 𓀮  
-13 Tithoês 𓅞 𓏏 𓏮 𓁟 / 𓏏 𓇋 𓅱 𓀷  
-14 Sôsus 𓈙 𓆄 𓅱 𓀭 ?  
-15 Zeus Jupiter:  𓊪 𓏏 𓎛 𓀭 Ptah Phaethon "radiant"  
+# Demigods
+7 °Horus / Orus 𓅆 𓅃  
+8 °Ares 𓄿 ⇔ Mars  
+9 °Anubis 𓇋 𓈖 𓊪 𓁣 @ 𓉈 𓅂  
+9b °Amusis 𓄟  
+10 °Héraclés vs Hermés Mercury "glittering"  
+11 °Apollô 𓎛 𓐑 𓊪 𓅭 !?  
+11b°Apion 𓎛 𓐑 𓊪 𓅭 "the grammarian" ☑ **  
+12 °Ammôn 𓇋 𓏠 𓈖 𓅆 Amun 𓀮  
+13 °Tithoês 𓅞 𓏏 𓏮 𓁟 / 𓏏 𓇋 𓅱 𓀷  
+14 °Sôsus 𓈙 𓆄 𓅱 𓀭 ?  
+15 °Zeus Jupiter:  𓊪 𓏏 𓎛 𓀭 Ptah Phaethon "radiant"  
 
 𓄤𓆑𓂋 Aphrodité "The fairest" Venus  
 
 
 After the Gods, Demigods reigned for 1255 years, and again another line of kings held sway for 1817 years: then came thirty more kings of Memphis,’ reigning for 1790 years ; and then again ten kings of This, reigning for 350 years. There followed the rule of Spirits of the Dead (νεκυες ἡμίθεοι) and Demigods, for 5813 years.  
 
-# Heroes  
+# Heroes
 I Spirits of the Dead Demigods  
 II Mineus 𓏠 𓈖 𓇋 𓋉 𓋊  
 III Bochus and eight other kings 𓐑 𓊪 𓏲 𓃒  
@@ -89,7 +90,7 @@ Mestraim lived not long after the Flood. For after the Flood, Cham (or Ham), son
 
 Compare with 𒁹𒀭𒂗𒉺𒇻𒋙𒉡 Berossos Babylonian King list, invention of the semi-circular sundial hollowed out of a cubical block.  
 
-# two dynasties of nine Demigods  
+# two dynasties of nine Demigods
 214 years out of 858 horoi (periods of three months) or tropoi 𓏏 𓂋 𓇋 𓆶 𓇳  
 
 Here ends the First Book of Manetho, which contains a period of 2100 years.  
@@ -111,7 +112,7 @@ These are the Egyptian dynasties:
 Africanus and Eusebius differ starkly in dates and names:  
 “The astonishing variations between their figures are an eloquent testimony to what may happen to numbers in a few centuries through textual corruption.”  
 
-# 0th Dynasty (Turin 𓇓𓆤𓍷! ) see 1st !  
+# 0th Dynasty (Turin 𓇓𓆤𓍷! ) see 1st !
 Row Sign	Name 	Notes 	Transliteration  
 1 	𓉔𓄿𓃀𓏯 	Hab 	"Ibis" 	hAb 		𓅞  
 2 	𓅭    	Aped 	"Bird" 	Apd 		𓄿𓊪𓂧𓅬  
@@ -134,13 +135,13 @@ Row Sign	Name 	Notes 	Transliteration
 3 	𓅜 Spirits 	group of kings 	Axw  
 6 	𓌞𓅃 Followers of Horus 	group of kings 	Smsw Hr  
 
-# 0th Dynasty (Archeology)  
+# 0th Dynasty (Archeology)
 Scorpion I  
 Iry-Hor	𓅃𓂋𓂋 / 𓅅𓂋 / 𓅅𓎟 ⇔ 𓅃𓋹 ≈ 𓅃𓉻 ⇔ 𓅉  
 Ka	󳲌𓂓 ≈ 𓅃󴫇·Ш𓂓 щ𓂓 ᚈ𓂓 ⫫𓂓 𐎜𓂓 𓇐𓂓 ϣ𓂓 Sekhen  
 Scorpion II  
 
-# 0th Dynasty  
+# 0th Dynasty
 …𓊪𓅱𓀷 …pu  
 𓋴𓂓𓀷 Seka Hsekiu  
 𓆩𓃛𓀷 Khayu [[cow]]  
@@ -153,7 +154,7 @@ Scorpion II
 This/Theny, near Girga, seat of the First and Second Dynasties.  
 The cemetery of the First Dynasty kings was near Abydos  
 
-# 1st Dynasty 3100 - 2890 BC  
+# 1st Dynasty 3100 - 2890 BC
 Several variants for each king according to sources:  
 
 1. Menes	󴥾𓏠𓈖𓇋 Μήν Μήνης Ménés Μιν [[Min]] 𓋊 𓋉 Khmin 𓃝 Khmun  
@@ -234,7 +235,7 @@ Batyires 𓃀𓏏𓃝𓍘𓂋𓋴𓏏 Queen Batires Betrest
 Ba	𓃀𓃝 see 2nd Dynasty  
 Bird 󳲌𓅭  
 
-# 2nd Dynasty 2890 - 2686 BC  
+# 2nd Dynasty 2890 - 2686 BC
 Hotepsekhemwy 𓊵󴠔󴠔 	Sehotep  
 
 1. Βοηθός Boéthos @ Manetho  "𓃝 Mendesian goat god"  
@@ -302,7 +303,7 @@ Hudjefa _𓆓𓆑𓄿 'missing/erased'
 
 9. Chenerês 𓃫󴊇𓈍𓌂 see 7/8b  
 
-# 3rd Dynasty 2686 - 2613 BC 'Old Kingdom'  
+# 3rd Dynasty 2686 - 2613 BC 'Old Kingdom'
 1. Νεχερώφης Necheróphês 𓇳𓄤𓂓 Necherôchis ⇔ 𓈖 𓅘 𓎛 ?  
 Nebka	𓍷𓎟𓂓𓏤  
 
@@ -350,7 +351,7 @@ Qahedjet	󳲌𓏘𓋑  ⇔ Hudjefa 'missing/erased'
 
 
 
-# 4th Dynasty 2613 - … BC  
+# 4th Dynasty 2613 - … BC
 1. Sôris  
 Sneferu	𓋴𓄤𓅱  
 Nebmaat	󳲌𓎟𓁦  
@@ -378,7 +379,7 @@ Shepseskaf	𓀻𓊃𓊃𓂓𓆑
 Userib	󳲌𓌀𓄣  
 
 
-# 5th Dynasty 2496 to 2345 BC  
+# 5th Dynasty 2496 to 2345 BC
 1. Usercherés  
 Userkaf 𓌀𓋴𓂓𓆑 vs 𓌂  
 Irimaat  
@@ -407,7 +408,7 @@ Djedkare 𓇳𓊽𓂓󴥾  𓅉𓍷𓇳𓊽𓂓 Isesi
 9. Unas Unis Onnus Oenas Onnos Wenis 𓃹𓈖𓇋𓋴 ⇔ "Ini" 𓇋𓈖𓈖𓇋𓍷  
 
 
-# 6th Sixth Dynasty  
+# 6th Sixth Dynasty
 34 	Teti 	𓏏𓏏𓇋󴥾 Othoés  
 35 	Userkare 	𓇳𓌀𓋴𓂓󴥾 "Phius" "Methusuphis"  
 36 	Meryre 	𓇳𓌻𓂋𓇋𓇋󴥾 Pepi I 𓊪𓊪𓇋𓇋𓍷 "Phiéps" Maria 𓇳𓌻𓇋𓇋𓍷  
@@ -422,7 +423,7 @@ First Intermediate Period
 Joseph was governor of Egypt, and in whose reign thereafter  
 Moses, —he who saw God,— led the Hebrews in their exodus from Egypt,  
 
-# Inachus  
+# Inachus
 The founder of the First Dynasty of kings of Argos, Inachus is said to have died twenty generations before the Fall of Troy, 1.6. circa 1850 B.c. Aegyptus and Danaus were fifth in descent from Inachus:  
 
 ** Much confusion between Gods, Demigods and later persona:  
@@ -430,3 +431,227 @@ Apiôn the grammarian, born in Upper Egypt, lived at Rome in the time of Tiberiu
 
 𓍷 𓈎 𓃭 𓇋 𓍯 𓊪 𓄿 𓂧 𓂋 𓄿 | Cleopatra | #qrwjwꜣpꜣdrꜣ Κλεοπάτρα “glory of the father”  
 𓍷 𓊪 𓏏 𓍯 𓃭 𓐝 𓇌 𓋴 | Ptolemaios | Πτολεμαῖος Ptolemy  
+
+After the enormous social upheavals generated by Akhenaten's religious reform, Horemheb, Ramesses I and Seti I's main priority was to re-establish order in the kingdom and to reaffirm Egypt's sovereignty over Canaan and Syria
+
+# 19th Dynasty
+𓁛 𓁞 𓁧 𓁭 𓁮 : 󳂝 󳂦 󳂻 󳃖 󳑡 󳑣 󳑰 󳑱 󳑸 󳇼 󳇽 󳇾 󳇿 󳈀 󳔧 󳔨 󳔩 󳔰 󳔱 󳔳 󳔸
+1. 𓇳 𓄟 𓋴 𓇓 𓅱 "Ra-mes-su" Ra begot him  "Ramses I" Paramessu
+1. 𓇳 𓏠 𓈖 𓄇 𓏏 𓏏 Menpehtire Menpehtyre Menophres "Remaining Potent(ate)" 
+1b. 𓇳 𓅭 𓏏 Sitre Re-Sait Tia God’s Mother, Great King’s Mother, Hereditary Princess iryt-p`t𓂋𓊪𓂝  
+2. 𓁣 Seti I / Sethi  founder of the 19th Dynasty as of Manetho <> 𓇳 𓍇 𓁞 𓇳 𓏠
+2. "sty mry-n-ptḥ" 𓌸 𓇋 𓇋 𓈖 𓁣 𓎛 𓏏 𓊪 or Sety Merenptah, meaning "Man of Set, beloved of Ptah"
+2. 𓊪 𓏏 𓎛 𓁣 𓇋 𓇋 𓈘 𓈖 Ptah Sety Meren @ 𓁣 Sutekh Seth Mother : 𓇳 𓅭 𓏏 Sitre Re-Sait "Tia"
+2. 𓇋 𓏠 𓈖 𓌻 𓇋 𓇋 𓁣 𓈖 Amun Mery Satan 𓇳 𓌀𓁧𓋾 𓏠 Raymon
+3. 𓇳 𓏠 𓈖 Menmaatre Ozymandias Usermaatre Setepenre ma'at < mand in Ozymandias •Mantra =
+3. Ramesses II
+4. Merneptah 𓀮 Merneptah 𓌹 𓌀𓁛 𓈘 𓈖 𓊵 𓁷 𓏤 Merenhotep 𓌹 𓌀𓁛 𓈘 𓈖 𓃝 Merenba 󳑯󳑱 ~ 2.!    
+4. Banenre Mery-netjeru, which means "Soul of Ra, Beloved of the Gods".  
+5. Seti II/Amenmesse
+5a. Userkheperure Setepenre "Seti II" Sethos 𓍉 𓈖 𓇳 "chosen one of Re."
+5b. Amenmesse Menmire Setpenre 
+
+# Setepenre name
+𓍉 𓈖 𓇳 Setepenre "Elect of Re" 𒃻𒋼𒅁𒈾𒊑𒀀 šá-te-ep-na-re-a Šátep-na-rīꜥa !
+Usermaatre Setepenre (Ramesses II) [[Moses]] 𓇳 𓄟 𓋴 𓋴
+Userkheperure Setepenre (Seti II)
+Akhenre Setepenre (Siptah)
+Usermaatre Setepenre (Ramesses VII)
+Neferkare Setepenre Khaemwaset (Ramesses IX)
+Khepermaatre Setepenre (Ramesses X)
+Hedjkheperre Setepenre (Smendes I)
+Aakheperre Setepenre (Osorkon the Elder)
+Netjerkheperre Setepenre (Siamun)
+Titkheperure Setepenre (Psusennes II)
+Hedjkheperre Setepenre (Shoshenq I) 𓇏𓇏𓈖𓏘
+Sekhemkheperre Setepenre (Osorkon I)
+Heqakheperre Setepenre (Shoshenq II)
+Hedjkheperre Setepenre (Takelot I)
+Usermaatre Setepenre (Shoshenq III)
+Hedjkheperre Setepenre (Takelot II)
+Hedjkheperre Setepenre (Shoshenq IV) 778–740 BC 
+Usermaatre Setepenre (Pami)
+Uasnetjerre Setepenre (Shoshenq VII, existence doubtful)
+
+Shoshenq A, sometimes also called Shoshenq the Elder, was a Great Chief of the Ma during the 21st Dynasty of ancient Egypt. He is mainly known for being an ancestor of the 22nd Dynasty pharaohs. 
+Successor	Nimlot/Nimrod A
+
+Loprieno, Antonio (1995), Ancient Egyptian - A linguistic introduction, Oxford University Press, p. 29
+
+
+
+--------------------------------------------------
+Manetho “Aegyptiaca” via
+Josephus Flavius (first century A.D.), 
+Sextus Julius Africanus (third century A.D.), 
+Eusebius of Cesarea (third/fourth century A.D), 
+George Syncellos (a Byzantine historian from the eighth century A.D).
+
+# 1. Dynasty One
+Menes; reign 62 (A) or 30 (E) years. He was probably Hor-aha, but some argue that he was Narmer, or a hybrid of several pre-dynastic kings.
+Athothis; reign 57 (A) or 27 (E) years. == Hor-aha
+Kenkenes; reign 31 (A) or 39 (E) years probably Djer
+Wenefes/Ouenphes; reign 23 (A) or 42 (E) years. == Djet
+Usaphaidos/Ousaphaidos; reign 20 (A and E) years. == Den
+Miebis/Miebidos; reign 26 (A and E) years. == Anedjib
+Semempses; reign 18 (A and E) years. == Semerkhet
+Bieneches; reign 26 (A and E) years. == Qa’a
+
+# 2. Dynasty Two
+Boethos; reign 38 (A) years. == Hotepsekhemwy
+Kaiechos; reign 39 (A) years. == Raneb
+Binothris; reign 47 (A) years. == Nynetjer
+Thias; reign 17 (A) years. == Sekhemib (also known as Seth-peribsen)
+Sethenes; reign 41 (A) years. == Sendji
+Chaires; reign 17 (A) years. =? Nubnefer
+Neferkheres; reign 25 (A) years. == Neferkare
+Sesochris; reign 48 (A and E) years. == Neferkasokar
+Kheneres (or Cheneris); reign 30 (A and E) years. == Khasekhemwy
+
+# 3. Dynasty Three
+Necherophes; reign 28 (A) years. == Sanakhte
+Tosorthios; reign 29 (A) years. == Djoser
+Tyreis; reign 7 (A) years. == Sekhemkhet
+Mesochris; reign 17 (A) years. Unclear, but may be Khaba
+Suphis; reign 16 (A) years. Unclear
+Toserfasis; reign 19 (A) years. Unclear
+Aches; reign 42 (A) years. May be Huni
+Sephouris; reign 30 (A) or 48 (E) years . Unclear
+Kerferes; reign 26 (A) years . Unclear
+
+# 4. Dynasty Four
+Soris; reign 28 years (A). == Sneferu.
+Suphis I; reign 63 years (A). == Khufu.
+Suphis II; reign 66 years (A). == Khafre.
+Mencheres; reign 63 years (A). == Menkaure.
+Ratoises; reign 25 years (A), Djedefre
+Bicheris; reign 22 years (A), possibly Baka
+Mencheres; reign 63 years (A), Menkaure
+Sebercheres; reign 7 years (A), Shepseskaf
+Tamphtis; reign 9 (A) or 48 (E) years possibly Djedefptah/Thamphthis
+
+# 5. Dynasty Five
+Usercheres; reign 28 years (A). Probably Userkaf
+Sephres; reign 13 years (A). Probably Sahure
+Nepherchres; reign 20 years (A). Possibly Neferirkare
+Sisires; reign 7 years (A). == Shepseskare
+Cheres; reign 20 years (A). == Neferefre
+Rathures; reign 44 years (A). == Niuserre
+Mencheres; reign 9 years (A). == Menkauhor
+Tencheres; reign 44 years (A). == Djedkare
+Onnos; reign 33 years (A). == Unas
+
+# 6. Dynasty Six
+Othoes; reign 30 years (A). == Teti
+Phios; reign 53 years (A). == Pepi I
+Methusuphis; reign 7 years (A). == Merenre I
+Phiops; reign an unlikely 94 years (A). == Pepi II
+Menthesupis; reign almost a year. == Merenre II
+Nitocris; reign 12 years (A). S== Nitocris
+
+# 7. Dynasty Seven
+Africanus refers to 70 kings reigning 70 days. Eusebius records five rulers reigning for 75 days. 
+# 8. Dynasty Eight, Africanus records 27 rulers over 146 years while Eusebius records five rulers over 100 years. No names are confirmed.
+# 10. Dynasty Ten, 19 rulers based in Heracleopolis are recorded in all three sources. No names are confirmed.
+# 11. Dynasty Eleven, 16 rulers in Thebes ruling over 43 years are recorded in all three sources.
+
+# 12. Dynasty Twelve
+Amemenes; reign 16 years (A and E), Amenemhat I.
+Sesonchosis; reign 46 years(A and E), Senusret I.
+Ammanemes; reign 38 years (A and E), Amenemhat II.
+Sesostris; reign 48 years (A and E), Senusret II.
+Lachares/Lamares; reign 8 years(A and E), Senusret III.
+Ameres; reign 8 years (A and E), Amenemhat III.
+Ammenemes; reign 8 years (A), Amenemhat IV.
+Skemiophris; reign 4 years (A) Sobekneferu
+
+# 13. Dynasty Thirteen
+60 rulers ruling over 453 years mentioned in all three sources, but no names confirmed.
+
+# 14. Dynasty Fourteen
+Africanus records 76 rulers ruling over 184 years, Eusebius mentions 76 rulers over 184 years in one version and over 484 years in another version. No names are confirmed.
+
+# 15. Dynasty Fifteen
+Saites/Silites; reign 19 years (A, E and J), Salatis
+Bnon/Baion; reign 44 years (A, E and J), Sheshi
+Pacnan/Apachnas; reign 36 (E) or 37 years (A and J), Yakhob-Har
+Staan/SethosIannas; reign 50 years (A, E and J), Khyan
+Aphophis/Aiofis/Apofis; reign 61 years (A, E and J), Apopi
+Archles/Assis; reign 30 (E) or 49 years (A and J), Khamoudy
+
+# # 16. Dynasty Sixteen
+Africanus refers to 32 kings reigning 518 years. Eusebius refers to dynasty Fifteen and Sixteen ruling out of Thebes for 190 years. No names are confirmed.
+
+# 17th Dynasty Seventeen
+Africanus records 43 “Shepherd Kings” (referring to the Hyksos) reigning over 151 years but this is considered by some to be a mistake actually referring to the 43 kings of the Fifteenth and Sixteenth dynasties and then five kings ruling from Thebes.
+
+The rulers mentioned in this period are Antef I, Rahotep, Sobekemsaf, Djehuty, Montuhotep VII, Nebiryaou I (or II) Sobekemsaf I, Intef VI and VII, Senakhtenre Tao I "The Brave", Seqenenre Tao II, and Kamose (brother and predecessor of Ahmose I).
+
+Foreign kings from Phoenicia, who seized Memphis.
+
+1. Saïtês/Saités 19 years <> 𓁣 Seti I / Sethi 𓇳 𓅭 𓏏 Sitre @ Sait nome
+2. Bnôn, for 40 years.  𓃀𓈖𓂝𓈖 / 𓃀𓍢𓇩𓂜𓈖 "unnamed" ?
+3. Aphôphis, for 14 years. 𓊪𓊵𓊪 ?
+
+Synodic month  29 d 12 h 44 min ( up from 28 )
+Saités added 12 hours to the month, to make its length 30 days; 
+and he added 6 days to the year, which thus comprised 365/366 days.
+
+After him Archlés(!) reign 30 years. Total, 103 years.
+
+It was in their time that Joseph was appointed king of Egypt!
+
+# 18th Dynasty 1550 - 1295 BC
+The names given to the eighteenth dynasty kings vary depending on the source. 
+The names below are from Josephus, then Africanus, and then Eusebius (Syncellus).
+
+(J) After the departure of the tribe of Shepherds from Egypt to Jerusalem, 
+Tethmésis (Thuthmosis) the king who drove them out of Egypt, reigned for 25 years (<> Amos!)
+Chebrôn, who ruled for 13 years. (unexplained)
+Amenophis reigned for 20 
+Amessis for 21.9 (Hatshepsut)
+Méphrés for 12.9 years  (Menkheperré* or Meshperé‘)
+Méphramuthésis for 25 years (Menkheperré‘ Thutmose) "son" 
+
+(S) The first of these was Amos in whose reign Moses went forth from Egypt, then Chebron
+
+(E)
+Iahmes/Amos/Amoses; reign 24-25 years and agreed to be Ahmose I  󴃯 𓄟 𓊃 (Nebpehtire)
+Amenhotep/Amenophthis/Amophis; reign 20.7 (J), 24 (A) or 21 (E) years, Amenhotep I. 𓇋𓏠𓈖𓊵𓏏𓊪 
+Mephres/Misaphris/Misaphris; reign 12.9 (J), 13 (A) or 12 (E) years, 𓃒𓂡𓌹𓁦 ≈ Mey'Apirˢ =
+• Thuthmosis I. 𓅝𓄟 / 𓅞 𓏏 𓏮 𓁟 𓄟 = Aakheperkare ( 𓇳𓉻𓆣𓂓 ) ≈
+Chebron/Chebros/Chebros (𓇳𓆣𓈖); reign 13 years (J, A and E) Thuthmosis II (Aakheperenre 𓇳𓉻𓆣𓈖)
+Amessis/Amensis; reign 21.9 (J) or 22 (A), "sister" Hatshepsut Maatkare <> 𓇳𓁦𓂓 <> 𓌹𓁦𓃒
+Mephramuthosis/Misphragnuthosis/Misphamuthosis; reign 25 or 10 years (J) or 26 years (A and E), Thuthmosis III  (Menkheperre 𓇳𓏠𓆣 𓅝𓄟𓄤𓆣) and / or Amenhotep II Menkheperure 𓇳𓏠𓆣𓅱?)
+Thmosis/Tuthmosis/Tuthmosis; reign 9.8 years (J) or 9 (A and E), Tuthmosis IV 𓅝𓄟𓋴 ☑
+Amenophis/Amenophis/Amenopthis; reign 30.10 (J) or 31 years (A and E), Amenhotep III 𓇋𓏠𓈖𓊵𓏏𓊪 
+Orus; reign 36.5 (J) 37 (A) or 28 (E) years, Akhenaten ≈
+Acencheres/Acherres/Achencheres; reign 12.1 years (J) 32 years (A) or 16 years (E), Smenkhare
+Rathotis/Rathos; reign 9 years (J) or 6 years (A) Tutankhamun ??
+Acencheres/Chebris/Acherres; Reigned 12.3 years (J) 12 years (A) or 8 years (E), Ay ??
+Acencheres II/Acherres/Cherres; reign 12.3 (J) 12 or 15 
+Harmais/Amesis/Amais;  reign 4.1 ; 5; or 5 months "Danaus, expelled to Argos" brother of
+Ramesses; reign 1.4 year ; "Sethos Aegyptus" Moses was the leader of the Jews expelled from Egypt 
+Harmesses Miamen/Ramesses; reign 66 years ; 68  𓌸 𓂋 𓇋 𓏠 𓈖
+Amenopthis/Amenophath/Amenophis; reign 19 months; 19 ; or 40 months 𓇋𓏠𓈖𓊵𓏏𓊪 
+
+• Armesis (Armais) Haremhab? Ramessés, vizier of Haremhab 
+Sethos; reign 59 months ;51 ;or 55 "= Ramessés" (same dynasty OK)
+Rampses/Rapsaces/Rampses; reign 66 months; 61 ; 66 "whose power lay in his cavalry and his fleet."
+
+He (Ramesses) then set out on an expedition against Cyprus and Phoenicia and later against the Assyrians ☑ Ramesses … "the land was named Aegyptus after him." 
+
+Sethosis is the Sesostris of Herodotus, ii. 102, where his naval expedition in the Red Sea is described. Triumphant Asiatic campaigns were told by Hecataeus of Abdera (Osymandyas in Diodorus Siculus).
+
+A frequent title from the Old Kingdom onwards is ‘overseer of the priests of Upper and Lower Egypt,” tease applied to the high priest of Amin. The emendation ἱερῶν (for ἱερέων) is supported by a reference in a papyrus of about the time of Manetho.
+
+The month Phamenoth (February-March) is named from the “feast of Amenothés”.
+
+Sources: 
+Wikipedia
+Hill 2008:
+Bard, Kathryn (2008) An introduction to the Archaeology of Ancient Egypt
+Clayton, Peter A (1994) Chronicle of the Pharaohs
+Kemp, Barry J (1991) Ancient Egypt: Anatomy of a Civilisation
+Van De Mieroop, Marc (1999) A History of Ancient Egypt
+Various chapters in The Oxford History of Ancient Egypt (2000) Ed I. Shaw

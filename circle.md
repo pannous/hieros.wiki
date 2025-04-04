@@ -215,7 +215,7 @@ dāyrá دايره | rudè, rudi Rad [[reverse]]
 د و ر d-ov-r  √tour circling  دَائِرَة dāʾira “circle” track … … …  
 د و ل d-ov-ł 𓈋 dual:alternate دَالَ dāla:rotate  
 𒆪𒆪 durunaₓ  drehen turn √circle (𒆪𒆪 ku.ku)  
-[[𒋢]]𒂡𒂡 /šeršer/, “chains“ @ [[Kerker]]  
+[[𒋢]]𒂡𒂡 /šeršer/ “chains“ @ [[Kerker]]  
 [[𒉠]]𒂡𒂡 /šeršerratu/ “chains”  
 [[𒂡]] šir₃ | bind, tighten | serra zerren 𒇲 sur 𒂟 surₓ zurren  syr… 𓍿𓊃 <  gir₁₁  
 [[𒆟]] gurt girdle harness [[kur]]  

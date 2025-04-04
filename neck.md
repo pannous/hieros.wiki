@@ -49,7 +49,7 @@
 𒆠𒊭𒁺 	bank, neck  
 
 
-# Gurgel  
+# Gurgel
 𓐍 𓐍 𓄈 | neck, throat | gurgel ⇔  
 𓐍 𓂝 𓅓 𓏲 𓄈 𓄹 | גָּרוֹן *geromino garon gorge гъ̀рло gueille गला galā Kehle  
 
@@ -68,7 +68,7 @@ gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծ
 𒄘𒆪 	•tir'ku thorax “neck”  
 𒄘𒆪 	tik-ku “neck” (sic) ⇔ think?  
 
-# other  
+# other
 
 𓎝 𓎛 | necklace | wickel  
 𓎝 𓎛 𓏲 𓆰 | wreath, garland, necklace |  

@@ -17,7 +17,7 @@
 𓋴 𓂝 𓈎 𓂻 | send | ղրկել s'łrkel > 𐎍𐎛𐎋 lỉk  
 
 
-# harbinger  
+# harbinger
 𓉔 𓄿 𓃀 𓂻 | send so./sth. | ⲉⲃⲟⲗ ⲥⲁⲃⲟⲗ ⲃⲟϯ⳼ BOTE!! ἀφίη ἀποστέλλ abbestell>Apostel  
 𓉔 𓄿 𓃀 𓂻 | send so./sth. | ⲟⲩⲱⲣⲉⲡ ⲟⲩⲉⲣⲡ #ouerp werfen  
 
@@ -38,3 +38,5 @@
 ki-a-am áš-pur šu-ma  
 comme'espora šuma  
 send as message  
+
+𓋴 𓏠 𓈖 𓅂 𓀦 | emissaries | @ seminar [[send]]

@@ -5,16 +5,16 @@ C10 𓁦 Maat 𓁧 "justice" 𓋬 𓐒 Ma`at [[𓁦]] merito morality µWahrheit
 
 𓆄, 𓁦, 𓆄𓆄 𓏏 𓏤   ⲧⲏϩ true ⇔ mature 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 ?  
 
-# mat "good" @Celtic !  
+# mat "good" @Celtic !
 
 𓁧 Ma'at 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 judgement  
 𓁦 Ma'at 𓌴 𓐙 𓂝 𓏏 𓏯 𓏜     truth ⇔ 𓅓 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 truly …  
 𓁧 Ma'at Justice 𓋬 Truth [[Order]] Harmony opposed [[𓁣]] [[Chaos]], lies, [[evil]] and violence "[Isfet](bad)" **  
 
-# Maat @ Mose @ mizraim  
+# Maat @ Mose @ mizraim
 𒈪𒊭𒊑𒅎 mi-ša-ri-im mīšarim "proper"  
 
-# Murats moral merits  
+# Murats moral merits
 𓁧 Ma'at mꜣꜥt /ˈmuʀʕat/ Wahrheit, morals …  
 
 𓌴 𓐙 𓂝 𓏛 | good | mirë@Albanian ⇔ moral merits maat  
@@ -25,31 +25,34 @@ C10 𓁦 Maat 𓁧 "justice" 𓋬 𓐒 Ma`at [[𓁦]] merito morality µWahrheit
 
 Cuneiform texts indicate that the word m3ˤt was pronounced /múʔʕa/ during the New Kingdom of Egypt, having lost the feminine ending t.  
 
-# ja měi! 美  
+# Mantra
+ma'at < mand in Ozymandias Usermaatre Setepenre 
+
+# ja měi! 美
 ⲙⲏⲓ ⲙⲉⲓ    to love ⇔ 𒈥 𓌻 [[amore]]  
 ⲙⲏⲓ ⲙⲉⲓ    f. truth, justice; trueperson  
 ⲙⲏⲓ    adj. truthful, righteous; real,genuine  
 
-# ma.right  
+# ma.right
 [[𒍠]]  imittu ܝܡܝܢܐ yammīnâ የመን yaman Yemen 𓇋 𓏠 𓈖𓏏𓈉 ( right side west )  
 
-# ma.true mature  
+# ma.true mature
 𓆄, 𓁦, 𓆄𓆄 𓏏 𓏤   ⲧⲏϩ true ⇔ mature 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 ?  
 
-# mne?  
+# mne?
 Ma as question particle  
 ⲙⲏ      🇬🇷 interrog. do?, did?; whether < “really?” “verily?” :  
 ⲙⲏⲓ      adj. truthful, righteous; real, genuine < [[maat]]  
 mǎ ma 吗  
 
-# mathe mater ma.tru  
+# mathe mater ma.tru
 𓋬 ⲧⲏϩ true 󴠮 Ⱅ Tvrьdo  Tvrido Tverdo τ solid/hard/surely ⇔ 𓂧 𓈖 𓋴 𓍖 𓊌 þungur дэнс dense  
 
 
-# MAL MORTAL 1/𓋬  
+# MAL MORTAL 1/𓋬
 𒀀𒆳 𒅆𒌨𒁴 amat limutti «mortal motives» "evil plans" ¬maat  
 
-# MATH  
+# MATH
 
 [[𒈦]]𒈦 mašmaššu (magician) ⇔ [[math]] 𓋬 mathematics [[magic]] [[charm]]  
 
@@ -64,14 +67,14 @@ mǎ ma 吗
 
 𓅠 𓅓 מְצִיאָה metsi'á, “find”  
 
-# Math Maß measure mark  
+# Math Maß measure mark
 𓅓 𓂝 𓆼 | balance | ⲙⲁϣⲓ MAß muwazana +++ ⋍ weight  mantol Aze muvazinet, Per mowazane, Tur muvazene  
 𓅓 𓂝 𓆼 | balance | Sem w-z-n Mal wizen, Heb moznaim, BAram m’znym, Amh wezzene (weigh), mizen (balance), Uga mznm  
 𓅓 𓂝 𓆼 𓄿 𓏏 𓌙 𓌙 𓍝 | balance |  
 
 𒈠𒁁 ma-mit "oath"  
 
-# la'math  
+# la'math
 𒆷𒈠𒁺   la-ma-du למד lamád learmed la'math  
 𒆷𒈠𒁺   to learn  
 
@@ -151,7 +154,7 @@ Maat ⇔ [[machete]] ⇔ Macht
 
 𓆷 𓄿 𓏲 𓄹 𓏥 | weight, worth, value |  
 
-# mortal movements? moments of truth?  
+# mortal movements? moments of truth?
 
  Maat was the goddess who personified these concepts and regulated the stars, seasons, and the actions of mortals and the deities who had brought order from chaos at the moment of creation.  
 
@@ -165,29 +168,29 @@ Amore 𓌹[𓌸](𓌸)[𓌻](𓌻)𓂋 ?
 
 Wahrheit ⇔ worthy(ness)  
 
-# Opposites  
+# Opposites
 Dual opposites of Ma'at was  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | [[Chaos]] [[Bad]] [[Evil]]  
 [[Thoth]] versus [[Seth]] 𓁣 Monthu Monster  
 Later, when most goddesses were paired with a male aspect, her masculine counterpart was Thoth, as their attributes are similar. In other accounts, Thoth was paired off with Seshat, goddess of writing and measure, who is a lesser-known deity.  
 
-# Maria and Joseph ?  
+# Maria and Joseph ?
 mꜣꜥt > /ˈmuʀʕa/ ⲙⲉⲓ  
 𓇋 𓊃 𓆑 𓏏 𓅪 |Isfet | [[Chaos]] [[Bad]] [[Evil]]  
 
-# Mose ?  
+# Mose ?
 mꜣꜥt > ⲙⲉⲓ [[Mose]] ?  
 ⲙⲉⲉ  "truth, justice"  
 
-# good  
+# good
 𒁕𒈠𒄣   da-ma-qu > dimka > дика dika  [[и]]  
 𒁕𒈠𒄣   to be(come) good ⇔ dick? danken? mega?  mꜣꜥ maatu  
 
 
-# Murat  
+# Murat
 Murat مُرَادْ murād    A male given name from Arabic which means "the goal, the aim".  
 
-# ≠ morast  
+# ≠ morast
 Murat մօրատ (mōrat), մուրատ (murat, “mud, marsh”, alternative forms of մօր (mōr).  
 
 Causative forms:  
@@ -313,12 +316,12 @@ abaraša  [TRULY]  𒀀𒁀𒊏𒁺  a-ba-ra-ša4  "truly" #abarša <<<<
 Ḫammurabi šar mīšarim,  
 [I am] Hammurabi the king of righteousness,  
 
-# 𒈨 ME ≈ Muse  
+# 𒈨 ME ≈ Muse
 𒈨 ME [[Musen]] #paršu ≈ "art, order, essence" ⇔ Maat 𓄣 [[MIND]]  
 
 Although more than one hundred mes appear to be mentioned in the latter myth, and the entire list is given four times, the tablets upon which it is found are so fragmentary that we have only a little over sixty of them. In the order given, they are:[5]  
 
-## List of mes  
+## List of mes
     ENship  
     Godship  
     The exalted and enduring crown  

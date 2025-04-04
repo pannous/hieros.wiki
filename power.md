@@ -1,4 +1,4 @@
-### Power  
+### Power
 
 [𓅢](𓅢) [[𓅡]] Pfau 𒆑 ≈ 𒉾  
 [[𓅜]] 𓐍 𓏛 ἀρχή arkhḗ …archy (authority, power) Wache  

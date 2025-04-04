@@ -310,7 +310,7 @@ qé-reb URU.ḫa-re-e-ḫa-as-ta
 inside Mount Ḫarēḫasta (lit. “the city Ḫarēḫasta” ƒ)  
 
 
-𐎣𐎠𐎼 Kurgan ⇨ Kurg Krieg Guerre (k-a-r /kāra/, “army” Heer Caravan … [ker](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ker-)  κοίρανος 𓐍𓂋𓊤𓇋𓇋𓏏𓀜 (k)war … chariot  
+𐎣𐎠𐎼 Kurgan ⇨ Kurg Krieg Guerre (k-a-r /kāra/ “army” Heer Caravan … [ker](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/ker-)  κοίρανος 𓐍𓂋𓊤𓇋𓇋𓏏𓀜 (k)war … chariot  
 
 grotto cavern > Kuhlen > Höhlen गुहा gúhā laGer > layer,lair cave ᶜvault hollow hole  
 
@@ -434,7 +434,7 @@ And the 4 quarters of the world  [[𒄒]]𒊏𒀀𒋾 kib-ra-a-ti qvatri
 𓊖 "shield" kurša@Hittite  
 𓊖 "Heer" kuršašša- (military) @ Luwian  
 
-# QUART  
+# QUART
 𒍝 4 Ч ч četyre четꙑре ЧⲦⲞⲞⲨ qvtour quatro  
 𒆸 KUR₄ [[KUR]]4 𓊖 [[KUR]]  
 𒄯 UR5 ≈ four < 𒄯 ḪAR kör karika gyűrű 고리 gori кру̑г •[[KAR]] "ring"  

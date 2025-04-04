@@ -7,7 +7,7 @@
 [[𒈨𒌍]] MES masses mehrzahl Massen  ⇔ [[𒅔]]  
 [[𒈩]] mesa ≈ table 𒁾  
 
-# plural confused in  
+# plural confused in
 𓄟 𓋴 ≈ 𒌉𒎌 #mariˢ ≈ Marias Marien [[𓆣]]  
 
 𓄟 𓋤 𓄠 Moses ⇔ Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN "sun"s reverse  

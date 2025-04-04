@@ -6,6 +6,7 @@
 [[𓂝]] Arm & Elle 𓂢  
 [[𓄿]] Aar, air, Arn  
 [[𓀁]] am(I)  
+[[𓉻]] Aa Aha
 [[𐀀]] A  
 [[𐀄]] U humor  
 [[𓌹]] 𓌸 𓌻 amore  

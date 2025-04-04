@@ -22,7 +22,7 @@ Uraeus – Rearing Cobra
 𒄗 suhʳᵒⁿ ≈ crown  
 𒈹 suh₁₀ crown  
 
-# double crown  
+# double crown
 𒄗 𒄖𒄖 confuse  
 𒄗 sah₄ στέφανος stéphanos ( binary )  
 𒄗 διάδημα diádēma титэм titem കിരീടം kirīṭaṁ tiara  
@@ -47,7 +47,7 @@ Uraeus – Rearing Cobra
 
 𒈦𒄘𒃼 ring crown dalla dallagù ≈ թագ tʿag tac таж taj تَاج tāj тид tid  ዘውድ zäwd cepter  #kamkammatu  
 
-# crown ≈ throne  
+# crown ≈ throne
 
 𒄘𒂗  gu₂en guʳen throne room, assembly room ⇔ 𒈦𒄘𒃼  
 

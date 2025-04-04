@@ -6,6 +6,7 @@
 
 𓁐 goddess  
 
+FULL see [[King]]
 
 𓅜 𓐍 𓏏 𓏥 | what is good | agade ⲁⲅⲁⲑⲟⲥ agathos अच्छा acchā  
 𓅜 Agathodaemén 𓅜 𓐍 𓏏 𓏳 see [[Pharaoh]] king list  
@@ -182,7 +183,9 @@ A55	𓁀			mummy on bed
 ταρχύω (tarkhúō, “to bury like a god or hero”) used for the Lycian last rites, Hesychian 
 ταρχάνιον (tarkhánion, “funeral feast”), 
 τέρχανον (térkhanon), τάρχανον (tárkhanon, “grief”) and connected to 
-Lycian trqqas /*tarḫants/, “god”), 
-Milyan trqqiz /*tarḫints/, “god”), 
+Lycian trqqas /*tarḫants/ “god”, 
+Milyan trqqiz /*tarḫints/ “god”), 
 Luwian tarḫu(nt), “the storm-god”) 
-Tarḫunz (weather) [[god]]
+Tarḫunz Tarḫunt- Tarḫunna (weather) [[god]] @ [[Anatolian]]
+
+𔓙 "SUN" ⇔ 𔗆 sa₄ Zaratustra Zaraθuštra 𔓙 Zoroaster Ζωροάστρης zōṛ "old" aster "star" … 𔖖 θuštra 

@@ -3,8 +3,9 @@
 𓈖 𓋞 𓃀 𓈉 •Nubia ⇔ Libya/Lybia Λιβύη Libúē  ሊቢያ 𐤋𐤁𐤉  
 𓈖 𓋞 𓃀 𓈗 | swim |  ⇔ νέω κολυμβάω لامبل lambə́l néō nadal nadar nani nāsk- •bath  
 
+[[𓅘]]
 𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
-𓈖 [[𓅘]] 𓎛 𓀏 | [[Negro]] | Nubian  
+𓈖 𓅘 𓎛 𓀏 | [[Negro]] | Nubian  
 𓈖 𓅘 𓎛 𓃀 𓄹  | neck | neck-bone™  
 𓈖 𓅘 𓎛 𓃀 𓈉 | •Nubia | •Nughbiast  ⇔ Negro.Beith ?  
 𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros @  𓅘 𓎛 𓃀 𓏴 𓂡 𒉌𒄿𒊑 ni-i-ri niri “yoke” harness  
@@ -16,6 +17,12 @@
 𓇿 𓈅 𓊪 𓅘 𓎛 𓋴 | Nubia | strange mix of above  
 
 𓏃 𓈖 𓏏 #ḫnt •ḫnubt cənub جنوب gunūb™ "south" ⇔ ה[[nubia]]™  
+
+𓌔 𓏏 𓌙 𓀀 𓁐 𓏥 | (collective n.) foreigners |
+𓌒 𓏏 𓏮 𓌙 𓀀 | foreigner | 
+𓈙 𓌳 𓀂 | foreigners | xeno ξένος xénos ξένη xénē strangers?
+𓈙 𓌳 𓀂 | foreigners | šn ğn əcnəbi ecnebî أجنبي ʔagnabi আজনবি ajnobi  外國人 ngoi… @Nubia
+
 
 
 𓋞 𓋟 "golden south" Nubia النوبيون Noba Nobī  جَنُوب janūb جنوب jonub "south"  

@@ -38,7 +38,7 @@ ENSIK!    𒅖𒊕𒆪 	   iš-šak-ku® “ensi” ☑ Sumerian: ensik, "lord o
 ταρχύω (tarkhúō, “to bury like a god or hero”) used for the Lycian last rites, Hesychian 
 ταρχάνιον (tarkhánion, “funeral feast”), 
 τέρχανον (térkhanon), τάρχανον (tárkhanon, “grief”) and connected to 
-Lycian trqqas /*tarḫants/, “god”), 
-Milyan trqqiz /*tarḫints/, “god”), 
+Lycian trqqas /*tarḫants/ “god”), 
+Milyan trqqiz /*tarḫints/ “god”), 
 Luwian tarḫu(nt), “the storm-god”) 
 Tarḫunz (weather) [[god]]

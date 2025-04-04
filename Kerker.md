@@ -1,18 +1,18 @@
-# Kerker ⇔ [[kur]] court [[wanderwort]]  
+# Kerker ⇔ [[kur]] court [[wanderwort]]
 
-# prison  
+# prison
 Kerker carcer कारागार kārāgār ከርቼሌ kärčele כֶּלֶא kéle geôle cárcel karabus ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia εἱρκτή ᶜheirktḗ סֹהַר sóhar  
 cárcere carcere কারাগার karagar کاراگار kārāgār  சிறை ciṟai சிறைச்சாலை ciṟaiccālai chirona  
 ⲕⲉⲣⲟⲩⲥⲓⲁ kerousia кара-бажың kara-bajıñ εἱρκτή heirktḗ 𒆳 KUR 𒄯 ḪAR  
 
-# prison ≈ cell  
+# prison ≈ cell
 כֶּלֶא kéle جېل ǰel جېلخانه ǰelxāná  
 ⇔ cellar Keller Kuhle  
 
-# prison ≈ tower  
+# prison ≈ tower
 төрмә törmä тӱрме türme tàmnica Turm "prison"  
 
-# prison : bind  
+# prison : bind
 բանտ bant बन्दीघर bandīghar "Bucht"  
 
 𒈪𒈪	kukku₂ 	Kerker	"dark places" ⇔ cellar  
@@ -23,7 +23,7 @@ cárcere carcere কারাগার karagar کاراگار kārāgār  சி
 [[𒆠]] Kurbeit ᴷArbeit [[𓉐]] בֵּית כֶּלֶא beit kéle בֵּית סֹהַר beit sóhar בֵּית הָאֲסוּרִים beit haasurím  
 [[𒀵]] 𒀴⋅𒆳 ARAD×KUR > ḪAR [[𒄯]]  
 [[𒂡]] šir₃ | bind | zerren syr… 𓍿𓊃 <  gir₁₁ 𒆟 [[kur]]  
-[[𒋢]]𒂡𒂡 /šeršer/, “chains“ @ Kerker  
+[[𒋢]]𒂡𒂡 /šeršer/ “chains“ @ Kerker  
 [[𒉠]]𒂡𒂡 /šeršerratu/ “chains”  
 [[𓆙]] 𓎡 𓄿 𓂓 𓏤 𓆙 𒄈𒈲 •ĝiri₂muš *kŕ̥miš worm kermi @ [[Kerker]] Kar > 𒈴 girₓ > 𒈲𒉿 ṣer serpent  
 
@@ -33,13 +33,13 @@ cárcere carcere কারাগার karagar کاراگار kārāgār  சி
 
 𒂍𒄯𒊏 e₂ʰur₅ra / ᵏe₂ur₅ra  
 
-# slave  
+# slave
 Hurrian 𒄯 ḪAR Hure whore чура čura kurwa "maid, female slave"  
 Kurd 𓌨 𓂋 чура čura [[𓂓]] 𓊖 kur Worker vergs ⇔ zwerge  
 Kurd 𓈎 𓄿 𓏏 𓌙 𓀏 кулут kulut cult quarters (mountain people, foreign foes)  
 Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤  
 
-# ground court  
+# ground court
 [[𓌨]] [[Kur]] vs Turm טורמע turme тюрма tjurma төрмә törmä турма́ turmá türmə тьмьница tĭmĭnica цямні́ца cjamníca 𓏠 𓈖  
 𓈖𓇥𓂋𓏏𓀜 Nieder:court "prison"  
 𓈖𓇥𓂋𓏏𓀜 incarceration  
@@ -69,7 +69,7 @@ Kurd 𓆱 𓐍 𓏏 𓏏 𓉐 𓏤  Knecht 𓆱 𓏏 𓉐 𓏤
 ⇔ criminal  
 𓐍 𓈖 𓂋 𓇋 𓍕 𓅪 |  criminal , prisoner | Gauner գողանալ	ɡɔʁɑnɑl ganove  
 
-# prison √prehension •parazen :  
+# prison √prehension •parazen :
 𓄚 𓈖 𓏏 𓉐 "center" زندان zendân зандана zandana سِجِن sijin zindan Sündenturm  
 𓄚 𓈖 𓏏 𓉐 Knast "prison"  
 𓄚 𓈖 𓏏 𓉐 زندان zendân "prison" ⇔ سِجِن  síjen  

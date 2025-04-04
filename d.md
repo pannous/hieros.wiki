@@ -26,7 +26,7 @@ t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu
 D- 𐘀 DA 𐘦 DE 𐘆 DI _ DO  _ DU  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
 
-# DU  
+# DU
 𓏙  𓏚  
 𒌇 𒆕 [[DO]]  act  
 𒁷    [[DON]] give  

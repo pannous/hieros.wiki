@@ -4,6 +4,7 @@
 𓊍 טיפס tipés 𓊨𓃀𓂾 @ tip, top (climb)  
 𓊍 Steiger stǣger Stiege  
 [[𓊎]]  
+[[𓍇]] 𓈖 𓇳 Step in Setepenre "Elect of Re"
 
 see step pyramid [[𓉵]] [[𓉷]] [𓉴](𓉴) [[𓉶]]  
 
