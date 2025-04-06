@@ -2,7 +2,7 @@
 
 𔑼 𔒁 𔒃 𔑺 𔑾 𔒀 𔑻 Vieh 𔑿 Muh 𓏠 𓈖 𓃒  
 
-# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]] 󲁢 󲁣 [[𐘄]] TO 𐀵 toʳ  
+# Taurᵘˢ  [[𒋫]] [[☽]] [[𓄋]] 󲁢 󲁣 [[𐘄]] TO 𐀵 toʳ
 
 𒋼 ≈ 𓃾 𓄀 in 𒋼𒋼 η Tauri …  
 
@@ -124,7 +124,7 @@ Unusual consistent reading 𓌻 AmaTa ?
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok)  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑  
 
-# [[cheese]]  
+# [[cheese]]
 τυρί tyrí τυρός turós 𐀶-𐀫	tu-ro	Mycenaean: 𐀶𐁊 tu-ryo 𐂤 sīrs  
 
 Taur ⇔ Bauer > bull  

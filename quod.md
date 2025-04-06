@@ -1,4 +1,4 @@
-# quod  
+# quod
 
 𓐪 #qd ≠ 𓊧  
 

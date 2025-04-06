@@ -1,3 +1,5 @@
+evil ⇔ #Isfet [[false]] ⋍ wrong ⋍ [[bad]] ⇔ lies  
+
 𓈋 𓅱 𓅪 evil 𒌨 ≠ 𒌷 ville  
 
 𓃀 𓈖 𓅨 Bane πονηρός ponērós  
@@ -19,6 +21,15 @@ Uralic: paha, pähee
 [𓅫](𓅫) [[ϩ]]ⲟⲟ[[ⲩ]] sour شرور šarur شرير šarīr (evil)  
 [𓅫](𓅫) sour > [[𒅆]][[𒉌]] ZAL,ṣal зъл zǎl [[ε]]vil [[evil]] < Schl[ech](ig)[t](de) ⇔ schwül?  
 [𓅫](𓅫) ϩⲟⲟⲩ raw [[reverse]]  
+
+# Fates
+𓇋 𓇩 𓋴 𓆑 𓏏 𓅪  | wrong, wrong-doing, falsehood | 
+𓇋 𓇩 𓋴 𓆑 𓏏 𓅪  | falsehood | 𓆑 𓏏 𓅪 fate fāta ᶜfātus (“spoken”) 𓆓 𓂧 Quatsch
+𓇋 𓇩 𓋴 [[false]] <> 𓍑 𓄿 𓇋 𓇋 𓏏 𓅪  𓏥 fault faut faux 
+𓇋 𓇩 𓋴 übels-   @ 𓇩 𓏏 𓉥 | palace |  
+𓇋 𓇩 𓋴 evils
+𓇋 𓇩 𓋴 bös-
+
 
 𒊏𒂵𒄠 ra-ga-am raggam רע ʰrawᵍ rough Luo:rach ϩⲟⲟⲩ "evil"  
 𒊏𒂵𒄠 ra-ga-am raga.ma רָשָׁע rashá' מרושע merusha  
@@ -42,7 +53,7 @@ Uralic: paha, pähee
 
 𒌨 ≈ 𓈋   𒅆 ≈ 𓅪  
 
-# evil evḪUL foul faulty  
+# evil evḪUL foul faulty
 𒅆𒌨𒁴 ᵛḪUL-tim evil™  𓈋 𓅱 𓅪 evil  
 𒅆𒌨𒋾 ḪUL-ti limut-ti limutti  
  𒅆𒌨𒌅 limut-tu  
@@ -50,7 +61,7 @@ Uralic: paha, pähee
 𒊩𒅆𒌨𒌓 limᵇutu “bad” damn evil  
 𒊩𒅆𒎕 #damqati damn good  
 
-# mean  
+# mean
 𒊩𒅆𒌨 MUNUS.ḪUL meanness mean-ways  
 𒈝𒉌 lumni l'mean  
 𒈝𒉌 lumni evil  ⇔ 𒅆𒉡  (sic)  

@@ -41,6 +41,9 @@ AEGEAN :
 𓀀 𓀀 men man@Pers me,my,mein,mine  
 𓀀 𓀀 𓀀 man,men,human,many [[Menge]] 𓏠  
 
+𓀀 sir
+𓀀𓀀 Syrer
+𓀀𓀀𓀀 Schar 𓅩 swarm 𓆈 Sauro- 𓃒 Šir 𓏠
 
 ☽ proTo  
 ☽☽   two  
@@ -220,7 +223,7 @@ Coudée-turin Lineal (ruler)
 [𓍿](𓍿) [𓈖](𓈖) [𓌙](𓌙) [𓅯](𓅯) [𓏌](𓏌) [[𓅱]] [𓏜](𓏜) **count²**, [quantity](Interrogatives)  
 [𓍿](𓍿)=c[𓈖](𓈖)=n[𓌙](𓌙)=tan : count, [com](CON)pute[𓅯](𓅯)  
 
-# count  
+# count
 
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | tanga @ Bantu  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 𓏜 | count | count > গোনা gōna[[tu]]  
@@ -231,7 +234,7 @@ Coudée-turin Lineal (ruler)
 𒋃 •CND count 𒋃 Kante 𒋃 knead  
 𒋃 •CND count recount 𓂋 𓐍 𓏜 [[reckon]] 𒍪 rēķināt rechnen  
 
-# Ziffern  
+# Ziffern
 صِفر sefrᵒ zero 0 Ziffer 0  
 
 סָפַר safár cipher "writing, book"  
@@ -244,7 +247,7 @@ Coudée-turin Lineal (ruler)
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl թիւ Teil tʿiw tell tellan telja თვლა tvla [[count]] ( L reading )  
 
 
-# counting numbers  
+# counting numbers
 sumero ⇔ numero  
 sumber ⇔ number  
 
@@ -257,13 +260,13 @@ sumber ⇔ number
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero شنبه šambe [[sambet]] december  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Sumero < sumber > 𐎒𐎔𐎗 spr ה safár סָפַר < 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛  
 
-# con  
+# con
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[com]] [[sym]] [[syn]] 𓎛 𓈖 𓂝 hand ʰ[[and]] add et &  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[sym]] [[sys]] számol "count" [[𓊃]] [[∑]]  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[syn]] [[sys]] sy- sanamak saymak санарга sanarga "count"  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[tan]] > [[con]] [[gain]] गणयति gaṇayati  
 
-# add  
+# add
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count > •gant > għadd ⇔ गणयति gaṇayati  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count > •gant > għadd > عَدَّ ʕadda عدّ ʕadd 𒋃	#uttu₂ add ⇔ arith ἀριθμέω  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 tanga [[ha]]tanga hitung •huttuᵑ 𒋃	 #uttu₂  
@@ -273,15 +276,15 @@ sumber ⇔ number
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 •ʕttun    𒋃	#uttu₂	عَدَّ ʕadda	add, count, number (sic)  
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 count     𒋃 •CND    count, quantum "number"  
 
-# reckon  
+# reckon
 რიცხვი ricxvi = number رقِم ragim regime ριθμό rhythm arithmeo ἀριθμέω  
 𓂋 𓐍 𓏜 [[reckon]] recount rechnen räkna рахава́ць raxavácʹ  
 𓂋 𓐍 𓏜 [[reckon]] recount recognize "know"  
 
-# name  
+# name
 𓂋 𓈖 reign rīm ⇔ [[name]]  
 
-# 𓋴 𓃀 𓇼 [[sophie]]  
+# 𓋴 𓃀 𓇼 [[sophie]]
 
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < [[ha]] safár סָפַר < 𐎒𐎔𐎗 spr  
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | ح س ب ḥ-s-b حَسَبَ ḥasaba հաշիւ hašiw ܚܫܒ kheshab חָשַׁב khasháv "calculate, compute"  
@@ -675,20 +678,20 @@ Enigma :
 
 소리다 1 2 3 Seum ᵇni da®  
 
-# 3 [[season]]s three-suns  
+# 3 [[season]]s three-suns
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 seasons of the month  
+# 3 seasons of the month
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 
-# year = 12 months à 30 days  
+# year = 12 months à 30 days
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans
 The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups of stars (small constellations) used in the ancient Egyptian astronomy to conveniently divide the 360 degree ecliptic into 36 parts of 10 degrees each, both for theurgical and helialical horological purposes. The decans each appeared, geocentrically, to rise consecutively on the horizon throughout each daily earth rotation. The rising of each decan marked the beginning of a new decanal "hour" (Greek hōra) of the night for the ancient Egyptians, and they were used as a sidereal star clock beginning by at least the 9th or 10th Dynasty (c. 2100 BCE). A new decan also appears heliacally every ten days. (Germanic week 3*10=30)  
 
-# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base  
+# abacus A.B.C. ἄβακoς ἄβαξ abax a¬base
 𓅡 𓎡 𓏏 𓏲 ab.cd.de.ev  
 "a square tablet strewn with dust"  
 ʾābāq (אבק) “dust” (in the post-Biblical sense "sand used as a writing surface").[8]  
@@ -763,9 +766,9 @@ AEGEAN :
 
 𐄽 ≠ left liquid liter  
 
-# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡  
+# 𐄻 Pound 𐑠 SHAVIAN LETTER MEASURE ∡
 
-# WEIGHT  
+# WEIGHT
 
 𐀸 we weight 𐄸 𐀸𐀸 mina 𐁚 SWA zwein second  
 
@@ -802,7 +805,7 @@ thirty-four talents (and) twenty minas of reddish gold …
 𒶣  
 𒷆  
 
-# Dents and notches  
+# Dents and notches
 Possibly all signs were connected to numbers, but some decidedly and more frequently:  
 [[𓏏]] tell ≈ zähl  
 [[𓎆]] dent ≈ ten ≠ dot  
@@ -810,7 +813,7 @@ Possibly all signs were connected to numbers, but some decidedly and more freque
 [[𒊹]] šar  
 for all other notches see [[dent]]  
 
-# rigs and knots  
+# rigs and knots
 [[𓌗]] rig rechnen mit knoten  
 [[𓂋]] Reuse creel  
 [[𓏲]] weir  
@@ -840,7 +843,7 @@ a'number δecree šú
 nominate him!  
 
 
-# ordinals  
+# ordinals
 3ʳᵈ եռորդ   yerord  
 4ʳᵈ չոռորդ  chorord  
 5ʳᵈ հինգերորդ ᶠhinkyerord  

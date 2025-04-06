@@ -7,24 +7,25 @@
 
 𒂖 ≈ 𒋙𒋰𒐈 EL  
 
-Other L's  
+Other L's (contextual) (component)
 
-[[𓌳]] ל lamed=goad(TR?)  
+[[𓂢]] Elle  
+[[𓌳]] ל lamed(goad) ML NL
 [[𓍋]] ≈ [[𓍌]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç  
-[[𓈖]] niL  ¬ ł/ƚ/Ր/r 0 nulla NO=LA EU/SEM  
+[[𓈖]] niL  ¬ ł/ƚ/Ր/r 0 nulla NO=LA EU/SEM in xenotic orthography   
 [[𓈖]] NiLa 0,ø [[𓂜]][[𓈖]] Null=La 𓌳𐤋לlL [[lys]]  
 [[𓂋]] Reis/Leis [[𓎫]]  
 [[𓂋]] Reuse/weir/creel [[𓎫]]  
+[[𓂋]] lip L/R common  
+[[𓄿]] Lär   لا  ل as in ءمل armen : work عَمَل ʿamal  
+[[𓇌]] λ⇦y  
+[[𓇩]] 𓇋 𓇩 𓋴 false <> 𓍑 𓄿 𓇋 𓇋 𓏏 𓅪  𓏥 fault faut faux
 [[𓏸]] líng [[𓋪]] 〇 ring  
 [[𓇷]] lune [[𓇸]] moon  
 [[𓃭]] leo (as in cleopathra)  
 [[𓂅]] Locke  
 [[𓍢]] [[𓏲]] lunte land vs  
-[[𓂋]] lip L/R common  
 [[𓄓]] 𓋴 langue  
-[[𓇌]] λ⇦y  
-[[𓂢]] Elle  
-[[𓄿]] Lär   لا  ل as in ءمل armen : work عَمَل ʿamal  
 
 𒾗 𐠑 li •Elle L 𒇲 𒇳  LAL  
 

@@ -1,4 +1,4 @@
-# bock 𓃜 𓃝 𓃵 𓃶 𓃒 𓃘 buck https://en.wiktionary.org/wiki/buck#Translations  
+# bock 𓃜 𓃝 𓃵 𓃶 𓃒 𓃘 buck https://en.wiktionary.org/wiki/buck#Translations
 
 𓊪 ≈ 𓎺 𓎻 𓐐 𓊸 "b" bucket 𓃜 bock   ( Champollion )  
 
@@ -36,7 +36,7 @@ bock > αἴξ ?
 
 
 
-# 𒁍 [[bock]]  
+# 𒁍 [[bock]]
 
 𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]] 𓃒  
 

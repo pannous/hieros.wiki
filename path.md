@@ -1,4 +1,5 @@
 [𓈐](𓈐) path путь putʹ путь putĭ пѫть pǫtĭ ⱂⱘⱅⱐ pǫtĭ pod 𓃀 𓂾  
+[[𓈘]] 
 
 𐀞 pa path pons  
 

@@ -2,12 +2,15 @@ see [[alpha]] [[cow]] [[taur]]
 
 [[𒉺]] PA 𐠞 pa 𐘂 PA 𐀞 pa π 𐎲 𐎔 par פר "bull" in [[gender]] ligatures	⇔ 𒁍 púʳ  
 
-𐎔 par pair paraitre = partner [[2]] ?  
+𐎔 par pair paraitre = paar partner [[2]]  
+𐎔 double twin team see [[taur]] [[2]]
 
 𓐑 𓊪 𓏲 𓃒 hapi hapuˡˡ  vs 𓃀𓏏𓃝 Baat  
 𓎛 𓐑 𓊪 𓅭 #ḥp 𓐑 𓊪 𓏲 𓃒 “Apis” Apion Bison Bos @ [Pishon](nile) ⇔ cloth  
 
 𓃒𓂡𓌹𓁦 •Mey'Apriˢ ≈ Mephres/Misaphris/Misaphris
+
+𓄚 𓈖 𓏏	<> सांड sāṇḍ "bull"
 
 𓂸 𓃒 | bull | alphaˡ phallus  
 𓂸 𓃔 | bull calf | Kalf  

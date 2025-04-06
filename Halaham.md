@@ -8,8 +8,7 @@ It seems to be intricately connected to hymns, songs and jubilations:
 
 𓎛 𓂝 𓀠 𓏜 | rejoice | 𓂓 χαρά khará hurrah hurray  
 
-𓉔 𓇋 𓇋 𓉔 𓈖 𓏌 𓅱 𓀤 | jubilate | •hailhamunur  
-
+𓉔 𓇋 𓇋 𓉔 𓈖 𓏌 𓅱 𓀤 | jubilate | •hailhamunur    
 
 1 2 3 4 5 6  7   8 9  10 11  12  13 14 15 16 17 18 19 20 21 22 23 24 25 26 27  
 0 1 2 3 4 5  6   7 8  9  10  11  12 13 14 15 16 17 18 19 20 21 22 23 24 25 26  
@@ -61,11 +60,11 @@ q? … 𓏟 𓅯 𓄿  qoph?
 𓌥?  𓏏 𓄿 𓇋 𓏏 𓏭 Tor/Tech?  
 𓏋/𓏌 		𓍑 𓄿 𓂋 𓏤 ᶻjar  
 
-# Horu-ꜣḫ'ḫa𓏻m  
+# Horu-ꜣḫ'ḫa𓏻m
 𓇼 𓀢 󴣎 𓏸𓅃 𓈌 𓈌 𓎛 𓂝 𓏻 𓐝 𓈌 󴣏  Horu-ꜣḫ²…ḫam-ꜣḫ™  
 See Aten Hymn below  
 
-# Heurekamun  
+# Heurekamun
 …  the knowledgeable of the herdsman reciting the boat song of water:  
 𓎛 𓎿 𓊃 𓅱 𓊛 𓈗 chanson 𓏀 ha'mar 𓊛 𓈗 ⇔ Haraham ⇔ 𓍛 ḥm 𓍛 kómer כֹּמֶר 'priest'  
 𓎛 𓎿 𓊃 𓀁 | praise | 𐌷𐌰𐌶𐌴𐌹𐌽𐍃 hazeins  
@@ -140,7 +139,7 @@ qáb-li-te 3 ir-bu-te ⇔ qbw rdj ⇔ 𓇋 𓂧 𓂋 𓎩 𓃒 𓏥   𓃒 #qbw�
 
 Kammerzell  Entstehung der Alphabetreihe.  
 
-# 28 cubit  
+# 28 cubit
 The [[28]] cubit on old Egyptian measuring rods were previously assumed to represent or connect to some form of ancient Alphabet.  
 
 It is weakly compatible with the Harashamun form 𓀠 𓏲 𓇓 𓈖 of the Halaham:  
@@ -169,14 +168,18 @@ Seth 	| Twins | Gemini | including gallus rooster 󳙝
 Bastet | Crab |	Cancer  | crib 𓐍 𓊪 𓈙 𓄗  
 Anubis | Lion |	Leo | on Hydra (water snake / sledge)  
 
-# π forms  
+# π forms
 [[pro]] 𓇳 𓆄 πhara-šum first be'reshid 𓇳 𓆄 𓏘 𓅭  
 Baraš'belohim?  Bharabham?  
 𓉔 𓇋 𓇋 𓉔 𓈖 𓏌 𓅱 𓀤 => 𓉔 b in Semitic scripts ☑ ?  
 
 Hor-Ahaᵐ	𓅃𓉻 ≈ 𓅃𓋹 𓁛 𓅊 𓅉 𓅅 𓅃 𓅄 𓅆 [[𓁛]] 𓁜 𓁝 𓁞 [[Horus]] 𓇳 Ra Hora Hera  
 
-# Aten Hymn  
+# 19th dynasty
+𓎟 ⲛⲏⲃ ≈ MHB in Horemheb 𓅃𓋔𓐝𓎟 ≈ 𓅃𓋔𓐝𓎲 [[Pharaoh]] Horemhab ḥr-m-ḥb
+𓎟 ⲛⲏⲃ ≈ 𓎲 ḤB 𓉔 𓇋 𓇋 𓉔 𓈖 𓏌 𓅱 𓀥 | ⁿjubilation | new noble 
+
+# Aten Hymn
 𓇼 𓀢  ≈  𓊹 𓇼 𓄿 𓀢 | praise God  
  󴣎 𓏸𓅃 𓈌 𓈌 𓎛 𓂝 𓏻 𓐝 𓈌 󴣏  Horu-ꜣḫ²…ḫaᶥm-ꜣḫ™  ≈ Haraham  
  󴣎 𓐝 𓂋 𓈖 𓆑 𓐝 𓆄 𓅱 𓈖 𓏏 𓏻 𓐝 𓇋 𓏏 𓈖 𓇳 󴣏  

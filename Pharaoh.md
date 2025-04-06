@@ -459,7 +459,7 @@ Akhenre Setepenre (Siptah)
 Usermaatre Setepenre (Ramesses VII)
 Neferkare Setepenre Khaemwaset (Ramesses IX)
 Khepermaatre Setepenre (Ramesses X)
-Hedjkheperre Setepenre (Smendes I)
+Hedjkheperre Setepenre (Smendes I) 𓋴𓍊…?
 Aakheperre Setepenre (Osorkon the Elder)
 Netjerkheperre Setepenre (Siamun)
 Titkheperure Setepenre (Psusennes II)
@@ -567,6 +567,7 @@ Skemiophris; reign 4 years (A) Sobekneferu
 
 # 13. Dynasty Thirteen
 60 rulers ruling over 453 years mentioned in all three sources, but no names confirmed.
+𓇳𓌻𓄤 / 𓇳𓌻𓂋𓄤 Merneferre Ay I  <> 󴣎?𓇋 𓇋𓇋󴣏 "Eye" <> Ay II 󴣎? 𓇋𓇋 X 𓇋𓇋 𓊹𓋾𓋆󴣏 
 
 # 14. Dynasty Fourteen
 Africanus records 76 rulers ruling over 184 years, Eusebius mentions 76 rulers over 184 years in one version and over 484 years in another version. No names are confirmed.
@@ -625,14 +626,18 @@ Amessis/Amensis; reign 21.9 (J) or 22 (A), "sister" Hatshepsut Maatkare <> 𓇳�
 Mephramuthosis/Misphragnuthosis/Misphamuthosis; reign 25 or 10 years (J) or 26 years (A and E), Thuthmosis III  (Menkheperre 𓇳𓏠𓆣 𓅝𓄟𓄤𓆣) and / or Amenhotep II Menkheperure 𓇳𓏠𓆣𓅱?)
 Thmosis/Tuthmosis/Tuthmosis; reign 9.8 years (J) or 9 (A and E), Tuthmosis IV 𓅝𓄟𓋴 ☑
 Amenophis/Amenophis/Amenopthis; reign 30.10 (J) or 31 years (A and E), Amenhotep III 𓇋𓏠𓈖𓊵𓏏𓊪 
-Orus (𓅄?) ; reign 36.5 (J) 37 (A) or 28 (E) years, 𓇳𓌡𓈖 Waenre ≈ ʷōrus ☑ ! 𓇳𓄤𓆣𓅱 Akhenaten ≈
+Orus (𓅄?) ; reign 36.5 (J) 37 (A) or 28 (E) years, 𓇳𓌡𓈖 Waenre ! 𓇳𓄤𓆣𓅱 =
+•Akhenaten  𓅜𓐍𓈖𓇋𓏏𓈖𓇳 ≈ 󴣎𓇋𓏏𓈖𓇳𓅜𓐍𓈖󴣏  Neferneferuaten 󴣎𓇋𓏏𓈖𓇳𓄤𓄤𓄤𓄤𓄤𓇳𓌡𓈖󴣏 󴣎𓇳𓆣𓋹𓌡𓈖󴣏
+• <> 󴣎𓇋𓏏𓈖𓇳𓈘𓏏󴣏 Meritaten as chief queen <> 󴣎𓇳𓆣𓏥𓄤𓇳𓌡𓈖󴣏 Neferkheperure-Waenre  
 Acencheres/Acherres/Achencheres; reign 12.1 years (J) 32 years (A) or 16 years (E),
-(Ankhkheperure 𓇳𓋹𓆣𓅱) Smenkhare? 
-Athoris/Rathotis/Rathos (𓇳𓅝!?) ; reign 9 years (J) or 6 years (A) Tutankhamun ?? 𓇋𓏠𓈖𓅝𓋹 !
+• 󴣎𓇳𓆣𓏥𓋹…󴣏  Ankhkheperure (𓇳𓋹𓆣𓅱) 𓇳𓋴𓍊𓂓 Smenkare Smenkhare 󴣎𓇳𓋴𓍊𓂓𓂦𓆣𓏪󴣏 𓇳𓆣𓏥𓎟 Nebkheperura family:
+• Tutankhamun 𓇋𓏠𓈖𓏏𓅱𓏏𓋹 𓋾𓉺𓇓 (Heka Heliopolisu) <> 𓇋𓏠𓈖𓅆 𓅝 ≈ 𓏏𓅱𓏏 ~ 𓅂
+Athoris/Rathos/Rathotis (𓇳𓅝 𓇳𓏏𓅱𓏏 Raj Tut) ; reign 9 years (J) or 6 years (A) Tutankhamun (𓇳𓆣𓏥𓎟)!
 Acencheres/Chebris/Acherres (~𓇳𓋹𓆣/𓇳𓆣/𓇳𓉻𓆣); Reigned 12.3 years (J) 12 years (A) 8 years (E), Ay
-Acencheres II/Cencherés/Acherres/Cherres; reign 12.3 (J) 12 or 15 (𓇳𓆣𓆣 Kheperkheperure Ay II) 
-Harmais/Amesis/Amais;  reign 4.1 ; 5; or 5 months (Horemheb)
-…
+Acencheres II/Cencherés/Acherres/Cherres; reign 12.3 (J) 12 or 15 (𓇳𓆣𓆣𓆣 Kheperkheperure Ay II) 
+• Ay II 󴣎?𓇋𓇋 X𓇋𓇋 𓊹𓋾𓋆󴣏 (𓇳𓆣𓏥𓎟) <> 12th dynasty Ay I  <> 󴣎?𓇋 𓇋𓇋󴣏 "Eye"   
+Harmais/Amesis/Amais;  reign 4.1 ; 5; or 5 months (Horemheb) 𓇋𓏠𓈖𓌻 𓅃𓋔𓐝𓎲 ≈ 𓅃𓋔𓐝𓎟 <> 𓅅󴘊
+…  
 Ramesses; reign 1.4 year ; "Sethos Aegyptus" Moses was the leader of the Jews expelled from Egypt 
 Harmesses Miamen/Ramesses; reign 66 years ; 68  𓌸 𓂋 𓇋 𓏠 𓈖 "called Aegyptus"
 Amenopthis/Amenophath/Amenophis; reign 19 months; 19 ; or 40 months 𓇋𓏠𓈖𓊵𓏏𓊪 "fictitious person" ;)

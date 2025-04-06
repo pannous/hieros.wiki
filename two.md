@@ -12,6 +12,8 @@
 [[𓇮]] DU  
 [[𓏚]] DU 2 vs DURA 3  
 [[𓄋]] 𓏏 𓊪 ⲧⲁⲡ [[𒋰]] TAB 𓂧 𓃀 𓄏 "horn" :  
+[[𓂇]] [[𓂅]] 𓏏 𓇋 𓂇 | 𓏏 𓇋 𓏏 𓂅| 𓏏 𓅱 𓏏 𓀾 likeness, statue, mirror image 𓏏𓅱𓏏𓋹 <> 𓇋𓏠𓈖𓅆 𓅝 ≈ 𓏏𓅱𓏏 ~ 𓅂
+[[𓀾]] Toter Totem Twin (𓏏 𓅱 𓏏 identical 𓍿 𓇋 𓏏 𓂇 Zwitter) 𓏏 𓅱 𓏏 ταὐτός tautós "the same"
 [[𒋫]] TA.pir 𓏏 𓊪 𓇋 𓅱 𓃒 two-horn  
 [[𒋰]] tabʳ toveri tovarăș towarzysz ἑταίρα hetaíra ἑταῖρος hetaîros társ  
 [[𒋰]] DAB₂ double  

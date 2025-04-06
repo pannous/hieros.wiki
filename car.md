@@ -1,4 +1,4 @@
-# car  
+# car
 
 Excessive [[wanderwort]] for 1. [[circle]] 2. car in their widest senses  
 
@@ -8,7 +8,9 @@ Excessive [[wanderwort]] for 1. [[circle]] 2. car in their widest senses
 
 𒄑𒈥𒁍𒁕 giš.MAR.GÍD.DA •cart  
 
-# carriage  
+󴣎󴣏 [[𓍷]] [[𓍸]]
+
+# carriage
 carruatge cotxe ⇔ Kutsche  
 kärryt ⇔  rattaat [[rad]] រទេះ rɔteh  
 karret  

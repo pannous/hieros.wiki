@@ -299,7 +299,7 @@ KIŠ|𓅐|𒆧|Geos,Gaia,Geier,Geb|earth 𓎼[𓃀](𓃀)𓃀𓀭 (mother/papa) 
 different readings for the same sign 𓉔 House 𒋛 Si:Fill/Horn [[𒂍]] hEi(m)  
 
 
-# German/Latin grammar with very late tangling final verbs!  
+# German/Latin grammar with very late tangling final verbs!
 
 ii 11 𒂊𒇷 𒈗𒎌 𒇽𒆥𒉺𒀀𒉌  
 ii 11 e-li LUGAL.MEŠ LÚ.qe-pa-a-ni  
@@ -321,7 +321,7 @@ ii 14 il-li-ka EDIN-uš-šú-un
 ii 14 (walk against => ii 11 )  
 
 
-# Akkadian [[Pronouns]]  
+# Akkadian [[Pronouns]]
 Selbständiges Personalpronomen  
 Singular Nom. Gen./Akk. Dat. Plural Nom. Gen./Akk. Dat  
 1. P. c. anāku jâti jâšim nīnu niāti niāšim  

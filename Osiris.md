@@ -1,24 +1,28 @@
 𓂀 Horus eye = Osiris  
+𓊩 𓁹 Os.Iris 𓊩 ≈ 𓋴𓇿 in some signs ≈ 𓊨 
 [[𓊩]] 𓁹 Horseyer HorseIris = Osiris  
 𓁹 𓊩 (divinity) Osiris as[[Tyrant]]  
 𓊨 𓁹 | Osiris | Astair 𓇼𓇽 > 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29)  
-𓊨 𓁹 𓀭 | Osiris |  a'stair Stier Stigma  
-[[𓄺]] 𓂋 𓀭 | (divinity) Osiris |  ⇔ [Osteo](bone)r Australis  
+𓊨 𓁹 𓀭 | Osiris | Asterix * ≈ 𓇼 
+𓊨 𓁹 𓀭 | Osiris | a'stair Stier > שור 𓃾 Stigma  
+𓄺 𓂋 𓀭 | (divinity) Osiris |  ⇔ [Osteo](bone)r Australis <> Boner Bonifazius 𓄤
 𓄺 𓂋 𓀭 | (divinity) Osiris |  Quasiris Кость Kostkar  
 [[𓄺]] 𓂋 𓀭 | (divinity) Osiris |   Qursai ⋍ K[[horn]]ed  
 𓁹 𓊨 | Osiris | Astair / Moystair / may-star / master vs Mayesty, Hermaiesti  
 𓁹 𓊨 | Osiris | < Augurus Augustus 𒅆 𒅊 IGI > SI  
+
+𓊨 𓁹 ≈ 𒀭𒊺𒌁 ŠE.TIR ≈ Saturn (agricultural deity) σιτάρι sitári  
+Osiris ≈ Ceres ≈ Cronus ≈ Kronos ≈ 𒃶 KAN •Korn in 𒀭𒁕𒃶 DA.GAN "The Grain"  
+see 𒃶 KÁM Kumarbi … agricultural / vegetation deities  
+
+𒀀𒊺𒅕 a-še-ir overseer [[sir]] 𓁹 𓊨 <> wesir vizier visor Wisser 𓁹 <> 𓌀 ?
+
 
 𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | God of War ⇔ Mars 𓅃 𓈌 󳓒  
 𓌳 𓁹 𓎛 𓊃 𓅭 𓃬 | Maahes | •Mars (also Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες Mihos, Miysis, Mios, Maihes, Mahes)  
 𓅃 𓈌 󳓒 | Mars | the star of Miysis (“the fierce lion”, God of War ) wearing Atef crown of Osiris  
 𓅃 𓈌 󳓒 | Mars | “Horus of the horizon”, also a relatively well attested god’s name outside of astronomy. 𓁳 Miysis  
 
-𓊨 𓁹 ≈ 𒀭𒊺𒌁 ŠE.TIR ≈ Saturn (agricultural deity) σιτάρι sitári  
-Osiris ≈ Ceres ≈ Cronus ≈ Kronos ≈ 𒃶 KAN •Korn in 𒀭𒁕𒃶 DA.GAN "The Grain"  
-see 𒃶 KÁM Kumarbi … agricultural / vegetation deities  
-
-𒀀𒊺𒅕 a-še-ir overseer [[sir]] 𓁹 𓊨  
 
 𒉺𒋼𒋛𒃻 Patesi ⇔ Puzur in  
 
