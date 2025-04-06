@@ -38,7 +38,7 @@ rodh raster रास्ता rāstā
 
 
 
-# cobble plaza  
+# cobble plaza
 
 𒌒 ˢUB in 𒌒𒇷𒀀 ˢUB.LI.A 𒋢𒇻 #sulû 𒋻 SILA [[street]]  
 

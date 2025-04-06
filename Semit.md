@@ -66,3 +66,7 @@ Semit @ [[swamp]] שׁ־ו־ם š-w-m 𓋴 𓇐 𓅓
 𓋴 𓏠 𓈖 𓅂 𓀦 | emissaries | @ seminar
 
 
+# 15. Dynasty Fifteen
+•Hyksos Semqen 𓋾 𓏘 𓆷  𓋴 𓅓 𓏘 𓈖 •Semitan Saᵐites (archeology) ≈ 
+Saites/Silites; reign 19 years (A, E and J), Salatis Salitis Σάλιτις first Hyksos king (Manetho)
+• Seker-Har

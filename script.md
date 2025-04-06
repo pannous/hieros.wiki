@@ -1,4 +1,4 @@
-# script ⇔ [[scrit]] [[writ]] scratch scrape  
+# script ⇔ [[scrit]] [[writ]] scratch scrape
 
 𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker- ‘cut’ 𒊬𒌑 •script  
 𒅆𒋛𒀀 ši-ṭir šcriṭir inscribed  
@@ -125,7 +125,7 @@ The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?
 𓊵 𓏏 𓊪 𓅱 𓏛 𓏥 | | pashahu pshakha to be at rest, *PEACE! / nihtu = peace/rest / nixtu / "Hotep" is a commonly used greeting in Afrocentric circles. / A term with negative connotation used to describe individuals who infuse Afrocentric teachings with pseudoscience, sexism, and homophobia. lolwut?  
 
 
-# 𒊬𒌑 •script  
+# 𒊬𒌑 •script
 𒈬𒊬𒌑   𒅆𒋛𒀀   𒈬𒅀  
 MU.SAR-ú  ši-ṭir  MU-ia  
 im-scrúve šcriṭir namu'ia  
@@ -136,3 +136,7 @@ an inscribed object bearing my name 𓇑
 𓂧 𓂋 𓆑 𓏯 𓏜 | script | draft √[[draw]]< [[drag]]  
 𓂧 𓂋 𓆑 𓏯 𓏜 | script | chript ⋍ script ⇔ скица skica Skizze sketch σχέδιος skhédios  
 𓆓 𓂋 𓏛 𓏯 𓆑 | writing, script, title deeds | qriƒt srit : script  
+
+
+𓌨 𓂋 𓏏 𓂝 𓏛 𓏥 | writing materials | kreiden ! ++  <> white
+𓌨 𓂋 𓏏 𓂝 𓏛 𓏥 | writing materials | scrit < [[script]] graphit  

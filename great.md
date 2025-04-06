@@ -35,21 +35,21 @@ great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™
 
 [[𒃲]] gal 𒆗𒂵 kal-ga great  
 
-# gero ⇔ [[great]]  
+# gero ⇔ [[great]]
 хераб χerab "old", great of age  
 γηραιός gero кәрі kärı ծեր cer garry карт qart qa-ra@Elamite ⇔  كَبير kabīr  
 Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn  
 𓈖𓐍𓐍 | old | ngũru √kũrũ kulukulu @ Bantu  
 旧 giū gau6  jiou4 ⇔ [[year]]ed  
 
-# great ≈ Kröte ≈ Krösos  
+# great ≈ Kröte ≈ Krösos
 𓆏 Kröte 𓂋 𓅱 𓂧 𓆏  
 𓆏 ≈ 𓆐 Heqat frog goddess 100.000  
 𓂋 𓅱 𓂧 𓆏 𓏜 | successful, succeed | reich rich ⇔ great grate gerate követ seguir réussir  
 καταφέρνω kataférno κατορθώνω katorthóno  
 
 
-# galore ⇔ [[gero]]  
+# galore ⇔ [[gero]]
 𒋀𒎌𒅀   𒃲𒎌  
 ŠEŠ.MEŠ-ia GAL.MEŠ  
 my elder brothers  
@@ -65,11 +65,11 @@ my elder brothers
 
 𒀀𒇉𒌓𒄒 𒉣  
 
-# grand •ğrabit  
+# grand •ğrabit
 𒊐 rap راد râd "generous"  
 
 
-# turm vs tiny  
+# turm vs tiny
 𒌉 TUR तरुण taruṇ / tinir tiny, young  
 𒌉 TUR צָעִיר tsa'ir *ṣaɣir- "small, young”  
 𒌉 TUR > 𒌉 ṣeḫrum “small, young” صَغِير ṣaḡīr vs 𓋴𓂋𓃱 SIR [[𒁍]] ṣir [[𒈲]] [[great]]  
@@ -79,5 +79,5 @@ my elder brothers
 
 abigal  [FUNCTIONARY]  𒀀𒁉𒃲;𒀀𒉈𒀀𒃲;𒀀𒁉𒅅;𒀉𒁉𒅅  a-bi-gal ;  a-bi2-a-gal ;  a-bi-ĝal2 ;  a2-bi-ĝal2  "person associated with funerals" #qabbiru  #abigallu •Abbe!  
 
-# [[mega]]  
+# [[mega]]
 𓅔 𓏮 𓄛 | giraffe | Berber: maɣɣar  ⇔ mega ⇔ ɣɣar is associated with height or greatness ☑  

@@ -1,6 +1,9 @@
 𓅿 | (used in offering formula) duck, bird (in general) |  
 [𓅭](𓅭) 󳳐  
 𓅭 # sa  󳈤 󳘓 󳏤 󳏴  
+𓅭𓇳 son ⋍ sun [[𓇳]] 𓅭 шенже šenže  ≈ 𓅬 gen/sen/sin@Persian χήν *źansís *ǵʰh₂éns gün=sun
+𓅭𓇳𓏏 sorzu "duck" ≈ soeur "sister, daughter"
+
 𓂧 𓎼 𓇋 𓇋 𓏏 𓀃 𓅭 | a type of bird | dugyt ⋍ duck™ ዳክየ dakyä ⋍ اردک ordak 𓇳𓅭 itik “a duck”  
 𓂧 𓎼 𓇋 𓇋 𓏏 𓅭    | bat (mammal) | 🦇 dracula™ ⋍ drake  ( L via ll 𓇋 𓇋 𓏏 carian 𓏏 𐊣 Λ deLata cul≈let )  
 

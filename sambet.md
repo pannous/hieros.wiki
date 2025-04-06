@@ -1,5 +1,7 @@
 Sambet ≈ [[𒌓]] [[𒂍]] [Shamas](sun) [[Beith]]  ( 𒌓 TAM > ŠAM )  
 
+𓊗
+
 𓃼 water clock #šbt 'Shebet' ⇔ sabat sambet  
 
 𒂍𒌓	 e₂ud  House of the Sun  week(days)  

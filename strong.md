@@ -1,4 +1,4 @@
-# strong  
+# strong
 
 𓍊 [[mighty]] νεκτά in 𓍊𓎟𓆑 Νεκτάνεβις Nectanebis  
 
@@ -65,3 +65,4 @@
 𒆗 KALAG kuchli güclü көслө köslö strong  
 𒆗 KALAG köslö חָזָק khazák शक्तिशाली śaktiśālī sakkortuvoq  
 
+𓇳 𓄊 𓋴 𓂋 𓂡 Seuserenre "strong by re" souserain ϫⲱⲣⲓ [[Pharaoh]] •Khyan 

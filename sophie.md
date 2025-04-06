@@ -1,4 +1,4 @@
-# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf  
+# sophie 𓐟 𓐠 𓋷 < 𓁷 𓁶 𓄂 schopf
 
 𓋴 𓃀 𓇼 𓏤 | sophie, doctrine, teaching | ⲥⲁⲃⲟ ⲥⲃⲱ [[𒇴]] ešēbu uššubu ⇔ [[𒍪]] zu  
 
@@ -24,9 +24,12 @@ sophie < scopia [[𓋴]] SC
 𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 [[sophie]] "intelligence"  
 𓇽 ≈ 𒁲 sa₂ sapience 𓋴 𓃀 𓇼 саве́т savjét soviet "advice, counsel; resolution"  
 
-𓊗 šiābum 𓊃 𓊪 𓊗 fate, destiny √ “to determine”  ⇔ 𓋴 𓃀 𓇼 𓏤 spectate  
+𓊃 𓊪 𓊗 fate, destiny √ “to determine”  ⇔ 𓋴 𓃀 𓇼 𓏤 spectate  
 
-# spectate => speculate  
+𓊗 šiābum 𓊃 𓊪 𓊗 #Izfet 𓇋 𓇩 𓋴 𓆑 𓏏 𓅪  | [[false]] Fates
+
+
+# spectate => speculate
 
 𓋴 𓃀 𓇼 𓏤 | surveying instrument | spectroskope 𓁹 observe @ observatory  
 𓋴 𓃀 𓇼 𓏤 | scolars | סוֹפֵר sōp̄ēr 𐎒𐎔𐎗 spr /sāpiru/ [[scribe]] Schreiber סוֹפֵר sōp̄ēr philosopher sapiens  
@@ -51,10 +54,10 @@ sophie < scopia [[𓋴]] SC
 
 original reading or root may be similar to compute combine  
 
-# cipher  
+# cipher
 סָפַר safár "writing, book"  
 
-# spectate => speculate => count [[numbers]]  
+# spectate => speculate => count [[numbers]]
 
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| ܚ-ܫ-ܒ ḥ-š-b thinking => count [[numbers]]  
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count, account, reckoning| հաշվել hašvel < [[ha]] safár סָפַר < 𐎒𐎔𐎗 spr  
@@ -68,7 +71,7 @@ original reading or root may be similar to compute combine
 
 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος "wise" ⇔ white  
 
-# Ziffer  
+# Ziffer
 סָפַר sāp̄ar, “to count”  
 
 𓎛 𓋴 𓃀 𓐎 𓏛 ح س ب ḥ-s-b ϥⲓⲱⲡ guess, count, think, reckon, rechnen ⇔ spell Gospel?  
@@ -81,7 +84,7 @@ original reading or root may be similar to compute combine
     related to intelligence  
     related to solidification and compaction  
 
-# sharp ones  
+# sharp ones
 𓋴 𓊪 𓂧 𓏏 𓇮 Spitz ⇔ sharp spikes, sharp scholars 𓋴 𓃀 𓇼  
 𓋴 𓊪 𓂧 𓇮 | sharp | spitz, skilled, sly, spikes 𓇼  ⇔ Spieß 𓄏 𓄑  
 𓋴 𓊪 𓂧 𓅱 𓇮 | "the perceptive" | sapiens "Spitze" (elite)  
@@ -115,7 +118,7 @@ abgal  [SAGE]  𒉣𒈨𒅤;𒉣𒈨  abgal2 ;  abgal  "sage; priest" #apkallu �
 
 𒆠𒁔𒉘;𒆠𒁔𒊒 ki-bur₂re;ki-bur₂ru kibure  •kisbur הֶסבֵּר hesbér הִסְבִּיר hisbír explanation  شَرَحَ • (šaraḥa)?  
 
-# 💓 sophie  
+# 💓 sophie
 سودا sevda: passion, strong desire, ardor, enthusiasm  
 سودا sevda: ambition, eager and intense longing for power  
 https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%AF%D8%A7  

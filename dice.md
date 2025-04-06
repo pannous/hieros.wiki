@@ -128,3 +128,5 @@ VOICE   ձայն    δɑjn    "sayin ⇔ տոն     tɔn   Ton"
 
 𒌋𒁵𒉈𒂁𒆪 	u-mun-ne-duk-ku  
 𒌋𒁵𒉈𒂁𒆪 	letter     √duct  𓏠 / common / 𓃒 leather ?  
+
+𓆓 𓂧 Quatsch @ 𓇋 𓇩 𓋴 𓆑 𓏏 𓅪  | falsehood | 𓆑 𓏏 𓅪 fate fāta ᶜfātus (“spoken”) 

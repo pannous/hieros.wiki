@@ -556,14 +556,15 @@ Africanus refers to 70 kings reigning 70 days. Eusebius records five rulers reig
 # 11. Dynasty Eleven, 16 rulers in Thebes ruling over 43 years are recorded in all three sources.
 
 # 12. Dynasty Twelve
-Amemenes; reign 16 years (A and E), Amenemhat I.
-Sesonchosis; reign 46 years(A and E), Senusret I.
-Ammanemes; reign 38 years (A and E), Amenemhat II.
-Sesostris; reign 48 years (A and E), Senusret II.
-Lachares/Lamares; reign 8 years(A and E), Senusret III.
+Amemenes; reign 16 years (A and E), Amenemhat I. ☑ 𓇋 𓏠 𓈖 𓅓 𓄂 𓏏 "Amun im Herz"
+Sesonchosis; reign 46 years(A and E), Senusret I. ≈☑ SysonChorith 𓄊 𓂋 𓏏 𓊃 𓈖 
+Ammanemes; reign 38 years (A and E), Amenemhat II. ☑ murdered by his own eunuchs.
+Sesostris; reign 48 years (A and E), Senusret II. ≈☑ subdued the whole of Asia + Europe upto Thrace
+Lachares/Lamares; reign 8 years(A and E), (?) Senusret III. <> 𓇳 𓄊 𓋴 𓂋 𓂡 𓈖 Seuserenre 15th
+• 𓇳𓂓𓂓𓂓 Khakaure ≈ LesKares Lachares 𓇳󳚴
 Ameres; reign 8 years (A and E), Amenemhat III.
 Ammenemes; reign 8 years (A), Amenemhat IV.
-Skemiophris; reign 4 years (A) Sobekneferu
+Skemiophris; reign 4 years (A) Sobekneferu ≈≈±
 
 # 13. Dynasty Thirteen
 60 rulers ruling over 453 years mentioned in all three sources, but no names confirmed.
@@ -571,14 +572,18 @@ Skemiophris; reign 4 years (A) Sobekneferu
 
 # 14. Dynasty Fourteen
 Africanus records 76 rulers ruling over 184 years, Eusebius mentions 76 rulers over 184 years in one version and over 484 years in another version. No names are confirmed.
+(Timaios or Tutimaios ≈ Tuthmosis confusion: an army of foreigners suddenly came from the Near East)
 
 # 15. Dynasty Fifteen
-Saites/Silites; reign 19 years (A, E and J), Salatis
-Bnon/Baion; reign 44 years (A, E and J), Sheshi
-Pacnan/Apachnas; reign 36 (E) or 37 years (A and J), Yakhob-Har
-Staan/SethosIannas; reign 50 years (A, E and J), Khyan
-Aphophis/Aiofis/Apofis; reign 61 years (A, E and J), Apopi
-Archles/Assis; reign 30 (E) or 49 years (A and J), Khamoudy
+Saites/Silites; reign 19 years (A, E and J), Salatis Salitis Σάλιτις  first Hyksos king
+•Hyksos Semqen 𓋾 𓏘 𓆷  𓋴 𓅓 𓏘 𓈖 •Semitan
+Bnon/Baion; reign 44 years (A, E and J), (Aper-Anat?) Sheshi 
+Pacnan/Apachnas; reign 36 (E) or 37 years (A and J), Yakhob-Har (ƒ!?)
+•Yaqub-Har Jakob-Horus! 𓅭 𓇳 𓇋 𓇋 𓎡 𓊪  𓉔 𓂋 𓏙 𓋹  "Protected by Horus" Semitic! 
+Staan/SethosIannas; reign 50 years (A, E and J), Khyan 
+•Khyan 𓇳 𓄊 𓋴 𓂋 𓂡 𓈖 Seuserenre "strong by re" souserain ϫⲱⲣⲓ <> Sheshi <> Senusret
+Aphophis/Aiofis/Apofis; reign 61 years (A, E and J), Apopi ☑
+Archles/Assis; reign 30 (E) or 49 years (A and J), Khamoudy Khamudi (confused with Kamose)
 
 # # 16. Dynasty Sixteen
 Africanus refers to 32 kings reigning 518 years. Eusebius refers to dynasty Fifteen and Sixteen ruling out of Thebes for 190 years. No names are confirmed.
