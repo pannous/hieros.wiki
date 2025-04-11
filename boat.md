@@ -27,7 +27,7 @@ hull boat
 [[mast]] boat 𓌳 𓊢  
 [[sail]] boat [[𓊝]] [[𓊡]] ϣϭⲏⲣ Schoner  
 
-# Boat 배 bae (boat / belly) < πορθμεῖον porthmeîon ?  
+# Boat 배 bae (boat / belly) < πορθμεῖον porthmeîon ?
 
 𒀜 ᵇad boat 𒄑𒀜  ĝeš.ad  "log; plank; raft"  
 
@@ -66,6 +66,8 @@ Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[E
 𓌻 𓂋 𓏏 𓊠 | a type of boat | ⇔ מעבורת \ מַעְבֹּרֶת ma'bóret  
 𓅓 𓂙 𓈖 𓏏 𓊠 | ferry boat | [[ma]]bonaut ⇔ מעבורת \ מַעְבֹּרֶת ma'bóret  
 𓅓 𓂙 𓈖 𓏏 𓊠 | ferry boat | ⇔  나룻배 narutbae (𓈖  نهرnahr nāru) !  
+
+𓅇 𓅈 | Nemty | "Antaeus" god of ferrymen G7A G7B (≠𓅅) 󳮺 󳮻 @ 󳲝 Antaeopolis since 2nd dynasty 
 
 𒈠𒊩𒇻 	ma-šal-lu mar.sail  “a boat” =>  
 𒈠𒄃𒇻 	ma-gil-lu	barge, type of boat  

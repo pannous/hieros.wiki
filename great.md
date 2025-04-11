@@ -68,6 +68,10 @@ my elder brothers
 # grand •ğrabit
 𒊐 rap راد râd "generous"  
 
+g-r-b g-b-r s-b-r s-r
+
+# giant gigant
+𓃅 Orion 𓈖 𓊹𓊹 𓂋 giant huntsman / shepherd [[󳉙]] 𓌀 ≈ 𓄊 𓋴 𓂋 ≈ جَبَّار jabbār גיבור "Almighty"  
 
 # turm vs tiny
 𒌉 TUR तरुण taruṇ / tinir tiny, young  
@@ -81,3 +85,4 @@ abigal  [FUNCTIONARY]  𒀀𒁉𒃲;𒀀𒉈𒀀𒃲;𒀀𒁉𒅅;𒀉𒁉𒅅  
 
 # [[mega]]
 𓅔 𓏮 𓄛 | giraffe | Berber: maɣɣar  ⇔ mega ⇔ ɣɣar is associated with height or greatness ☑  
+

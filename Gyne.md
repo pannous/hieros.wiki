@@ -1,4 +1,4 @@
-# gyne PIE gʷḗn queen  
+# gyne PIE gʷḗn queen
 
 𐀓𐀙𐀊		ku-na-ja	γυναία "woman"  
 𐀓𐀙𐀑𐀯	ku-na-ki-si	γυναιξί  
@@ -36,7 +36,7 @@ Female syllable ⇔ [[con]]sort [[kin]]
 𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana ⇔ жаңа "new" "and"  
 
 
-# Geisha  
+# Geisha
 𒎏 GAŠAN 𒂵𒊭𒀭 𒂵𒃻𒀭 𒅗𒊭𒀭	ga-ša-an ga-ša₂an ka-ša-an lady, mistress	 (also male!)  
 𒃽 GAŠAN 芸者 geisha(san) 芸子 geiko 芸妓 geigi  
 𒃽 GAŠAN Geisha [[gyne]]s lady  
@@ -58,3 +58,6 @@ gymne •gymene sym-[[man]]
 𒎎 [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone” 𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne  
 
 𓋴 𓄟 𓋴 𓏯 | deliver (woman) |  
+
+𓎼 𓈖 𓄡 𓇼 | serve (someone) |
+𓎼 𓈖 𓄡 𓏏 𓇼 | star | •günϧẖatra नक्षत्र nakṣatra [[night]] child/servant/ruler

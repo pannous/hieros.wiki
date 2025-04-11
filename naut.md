@@ -20,3 +20,5 @@ VON / IN
 𓈖𓌸 𓂋 𓏏|||in merit = in order  
 
 𓄲 𓈖 𓏏 𓂻 | circuit (of ocean) | naut  
+
+𓅇 𓅈 | Nemty | "Antaeus" god of ferrymen G7A G7B (≠𓅅) 󳮺 󳮻 @ 󳲝 Antaeopolis since 2nd dynasty 

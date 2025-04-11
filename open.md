@@ -13,8 +13,11 @@
 𓎛 𓊪 𓂧 𓂐 apertus 𓉐 (Apparat zum Mund öffnen)  
 𓃹 𓉿 | open up| hoppen obun(ny) ++  
 𓃹 𓈖 𓉿 𓂡 | open, open up, rip open| 'oppen  
-𓈌 𓅡 | open ⋍| !  
+𓃹 𓈖 𓉿 𓂡 | open | •ouvrien ≈ öffnen ≈ open(ed) @ punt 𓄋 𓊪 𓏴 #wpjⁿ •wopjen
 𓋴 𓃹 𓈖 𓉿 𓂡 | © open| sesame? shoppen?  separante?  
+𓈌 𓅡 | open ⋍| !  
+
+
 
 𓍏 𓃀 𓏏 𓏛 | opening|   𒉿𒌅 	pe-tu petu פָּתוּחַ patúakh apiart aberto √[[part]] “to open” odprt  
 𓄋 𓊪 𓏴 | open, open up, part| #wpᵉⁿ open 𓊪 𓏴 ⋍ part ?  

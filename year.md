@@ -105,3 +105,5 @@ round 	𒅕𒉿	irpi; ir-pi
 𓏏 𓂋 𓇋 𓆵 𓏮 𓅱 𓇳 𓇳 | (dual/3) seasons | tri-jahren trisuns / three-yearen sunsuns / three-suns = seasons (4 / Trier! / ⇔ san.dray day! dry dreh … 'Tag' removed! day is Anglic invention/import!  
 
 𒊭𒀜𒁴 ša-at-tim šattim zeiten suntime  
+
+𓃅𓇼󳹖 [[Orion]] one whose rising and setting with the sun is used to reckon the year.

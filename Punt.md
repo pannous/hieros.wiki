@@ -18,6 +18,8 @@
 
 𓎼 𓈖 𓃀 𓏏 𓅱 𓁸 𓀭 𓏪 | Pwenet | ?  
 
+𓃹 𓈖 𓐍 𓏯 | roll of cloth | kifuniko DEEP! @ Bantu
+
 Ill defined locative, sometimes over-localized as Ethyopia, Somalia, Djibouti, Horn of Africa, more correctly "frontier" or land of the [[Phoenix]]ians.  
 
 According to Homer [[Phoenician]]s came from the Red Sea, thus linking them with Punt.  
@@ -60,3 +62,7 @@ VS
 𓊪 𓋴 𓆓 𓈒 𓏏 𓏥 𓏥 𓏥 | group of nine | Poseidonine ?  
 
 𓂸 𓏏 𓃹 𓈖 𓃒 𓏤 | arena | 𓂸 𓏏 𓃹 palestra 𓂸 𓃹 𓈖 Bühne  
+
+𓊪 𓃹 𓈖 𓏏  opened @ Punt
+
+𓃹 𓈖 𓏌 𓏲 𓀔 | foetus | ພັນ phan… @ Lao

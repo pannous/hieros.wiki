@@ -92,7 +92,7 @@ It was probably based upon astronomical observations of Sirius[13] whose reappea
 
 Likely borrowed from or to the Fertile Crescent in the Jemdet Nasr Period  
 
-𓇮 𓏏 𓇼 Sirius, Betelgeuse d , and Procyon form the Winter Triangle.  
+𓇮 𓏏 𓇼 Sirius, Betelgeuse, and Procyon form the Winter Triangle.  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Hubble_heic0206j.jpg/400px-Hubble_heic0206j.jpg)  
 
 Jawzā, ‘the central one’  

@@ -111,7 +111,7 @@ kern : nukleus 𓂋 semi-permutation because n.𓂋 𓂋.n is atomic
 
 𒊍𒁺𒁉𒌅  as'qub-bi-tu | gibb™ ⇔ कूबड़ kūbaṛ гъ́рбица gǎ́rbica бүкір bükir Buckel  reverse  
 
-# RE prefix indicating reading direction vs [[µ]] ?  
+# RE prefix indicating reading direction vs [[µ]] ?
 𒊏𒈠𒆪   ra-ma-ku kumbah “wash”  
 
 𒆧𒊒  kis-ru | ריכוז rikuz "concentration"  
@@ -295,7 +295,7 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 
 𓏲 𓈙 𓅓 𓀜 | mix | 1/mischen  
 
-𓂧 𓇋 𓃀 𓃯 | hippopotomus | dhippo(d) di-pot*2 = hippopotamus reverse ++  
+𓂧 𓇋 𓃀 𓃯 | hippopotomus | dhippo(d) di-pot·2 = hippopotamus reverse ++  
 
 𓂧 𓅓 𓌪 | be sharp, sharpen, pierce (sky) | mātre @ Tocharian !! mài ++  vs akwatse √wetz 𐍈𐌰𐍃𐍃𐌴𐌹  
 
@@ -307,3 +307,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𓂧 𓈖 𓃀 𓅱 𓈅 𓏥 | territories | δyn-boundary 𓃀 𓅱 𓈅 𓏥  
 
 𓈙 𓈖 𓍶 | ring | ᶴunazë  ᶴআঙুঠি aṅuthi [[reverse]] ?  
+
+𓋴 𓃹 𓈖 𓉿 𓂡 | open | <> ἀνοικτός anoiktós reverse

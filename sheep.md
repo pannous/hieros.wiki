@@ -142,3 +142,6 @@ Degen ⇔ dacun "sharp" šulihun, šolonggo, sliceing
 
 𒇻 sheep ⇔ sleep 𒅇  
 𒅇𒁲;𒅇𒊑;𒅇𒊓𒂵  u₃sa₂ᶠ ;  u₃di5 ;  u₃sa-ga  "sleep" #šittu  
+
+𓃅𓇼󳹖 Orion ≈ 𓋴 𓐟 𓄿 𓎛 𓃃 𓏜 ≈ 𓋴 𓃀 𓇼 •al-Šabar الجَبَار al-jabār Shephard/Giant 
+𓃅𓇼󳹖 Orion •an-Sobhor ensifer ēnsi “sword” -fer “-carrying” ξιφήρης xiphḗrēs

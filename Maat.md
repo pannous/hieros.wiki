@@ -388,3 +388,5 @@ Although more than one hundred mes appear to be mentioned in the latter myth, an
     Ala (a musical instrument)  
 
 μανθάνω manthánō 'learn'  
+
+𓃹 𓈖 𓌷 𓂝 𓏜 | true being, reality | san-maot sein-maat syn-maat𓂝𓏜 מְצִיאוּת metzi'út

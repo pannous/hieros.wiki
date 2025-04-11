@@ -17,7 +17,7 @@
 𒄿𒊭𒊒 	i-ša-ruˢ 	penis ⇔ išaru  𓉻 𓂸 𓃘 ass ასო aso ☑  
 
 
-# Euphemism "true?"  
+# Euphemism "true?"
 𓄤 𓂸 | penis |  زبر zubr 𓄤 𓆑 𓂋 •zynbr  
 𓄤 𓂸 | penis |  𓄤 𓆑 𓂋 #bꜣḥ ابره ibre  
 𓄤 𓂸 | penis |  𓄤 𓆑 𓂋 #bꜣḥ বাৰী bari parru@Ural ⇔ paris pirula pirulo phallus palir pelér  

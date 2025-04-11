@@ -1,6 +1,6 @@
 [[𓊹]] 𓄤  the good God (gut & fair)  
 
-𓀭 𓀮 𓀯 𓀰 𓀱 𓀲 𓀳 𓀴 𓀵 𓀶 𓀷 𓀸 𓀹 𓀺 𓀻 𓀼 𓀽 𓀾 𓀿 𓁀 𓁚 𓁵  
+𓀭 𓀮 𓀯 𓀰 𓀱 𓀲 𓀳 𓀴 𓀵 𓀶 𓀷 𓀸 𓀹 𓀺 𓀻 𓀼 𓀽 𓀾 𓀿 𓁀 𓁚 𓁵 [[󳉙]] 
 
 𓁛 𓁜 𓁝 𓁞 𓁟 𓁠 𓁡 𓁢 𓁣 𓁤 𓁥 𓁦 𓁧 𓁨 𓁩 𓁪 𓁫 𓁬 𓁭 𓁮 𓁯 𓁰 𓁱 𓁲 𓁳 𓁴 Horus …  
 
@@ -189,3 +189,12 @@ Luwian tarḫu(nt), “the storm-god”)
 Tarḫunz Tarḫunt- Tarḫunna (weather) [[god]] @ [[Anatolian]]
 
 𔓙 "SUN" ⇔ 𔗆 sa₄ Zaratustra Zaraθuštra 𔓙 Zoroaster Ζωροάστρης zōṛ "old" aster "star" … 𔖖 θuštra 
+
+[[󳉙]]
+
+𓃅𓇼󳹖 Orion •an-Sobhor ensifer ēnsi “sword” -fer “-carrying” ξιφήρης xiphḗrēs 
+𓃅𓇼󳹖 Orion ≈ 𓋴 𓐟 𓄿 𓎛 𓃃 𓏜 ≈ 𓋴 𓃀 𓇼 •al-Šabar الجَبَار al-jabār Shephard/Giant 
+𓌀 ≈ 𓄊 𓋴 𓂋 ≈ جَبَّار jabbār גיבור גִּבּוֹר gibbōr
+    almighty, omnipotent, superhuman
+    mighty, powerful
+    colossal, giant, gigantic, titanic, tremendous, huge

@@ -283,7 +283,7 @@ Bebti	𓃫󴊇𓉐𓄣?
 Sekhemib 𓇓𓆤 𓋴𓌂𓄣 𓉐 ⇔ Sekhemkhet	𓋴𓌂𓄡  
 Sekhemib-Perenmaat  
 
-6. Chairês ⋍ 𓇳𓂓󴥾 ?  
+6. Chairês ⋍ 𓇳𓂓󴥾 !  
 Kakau	𓍷𓂓𓂸𓂸𓂸 Kakaw Kaíechós  
 
 7. Nephercherês  
@@ -367,7 +367,7 @@ Medjedu	󳲌𓐦𓅱
 
 4. Ratoisés  
 Radjedef	𓇳𓊽𓆑 Ῥατοίσης  
-Djedefre	𓇳𓊽𓆑 Ῥατοίσης  
+Djedefre	𓇳𓊽𓆑
 
 5. Bikheris Bicheris π/𓆑!  
 Bakaʳ	𓃝𓂓  
@@ -485,10 +485,10 @@ Manetho “Aegyptiaca” via
 Josephus Flavius (first century A.D.), 
 Sextus Julius Africanus (third century A.D.), 
 Eusebius of Cesarea (third/fourth century A.D), 
-George Syncellos (a Byzantine historian from the eighth century A.D).
+George Syncellos (a Byzantine historian from the eighth century A.D)
 
 # 1. Dynasty One
-Menes; reign 62 (A) or 30 (E) years. He was probably Hor-aha, but some argue that he was Narmer, or a hybrid of several pre-dynastic kings.
+Menes; reign 62 (A) or 30 (E) years. He was probably Hor-aha, but some argue that he was Narmer, or a hybrid of several pre-dynastic kings
 Athothis; reign 57 (A) or 27 (E) years. == Hor-aha
 Kenkenes; reign 31 (A) or 39 (E) years probably Djer
 Wenefes/Ouenphes; reign 23 (A) or 42 (E) years. == Djet
@@ -498,80 +498,80 @@ Semempses; reign 18 (A and E) years. == Semerkhet
 Bieneches; reign 26 (A and E) years. == Qa’a
 
 # 2. Dynasty Two
-Boethos; reign 38 (A) years. == Hotepsekhemwy
+Boethos; reign 38 (A) years. == Bedjau 𓍷𓃀𓍑𓅱󴪿 ☑ Hotepsekhemwy 
 Kaiechos; reign 39 (A) years. == Raneb
 Binothris; reign 47 (A) years. == Nynetjer
 Thias; reign 17 (A) years. == Sekhemib (also known as Seth-peribsen)
-Sethenes; reign 41 (A) years. == Sendji
-Chaires; reign 17 (A) years. =? Nubnefer
-Neferkheres; reign 25 (A) years. == Neferkare
+Sethenes; reign 41 (A) years. ==  𓋴 𓈖 𓂧 𓇋 Sendji / Senedj / Sened
+Chaires; reign 17 (A) years. =? Nubnefer 𓋞 𓄤 𓇳𓂓!
+Neferkheres; reign 25 (A) years. == Neferkare 𓇳𓄤𓂓 ☑☑☑!
 Sesochris; reign 48 (A and E) years. == Neferkasokar
 Kheneres (or Cheneris); reign 30 (A and E) years. == Khasekhemwy
 
 # 3. Dynasty Three
-Necherophes; reign 28 (A) years. == Sanakhte
-Tosorthios; reign 29 (A) years. == Djoser
-Tyreis; reign 7 (A) years. == Sekhemkhet
-Mesochris; reign 17 (A) years. Unclear, but may be Khaba
-Suphis; reign 16 (A) years. Unclear
-Toserfasis; reign 19 (A) years. Unclear
-Aches; reign 42 (A) years. May be Huni
-Sephouris; reign 30 (A) or 48 (E) years . Unclear
-Kerferes; reign 26 (A) years . Unclear
+Necherophes; reign 28 (A) years. == Sanakhte  Libyans revolted, surrendered
+Tosorthros; reign 29 (A) years. == Zoser / Djoser 𓂦 + Imuthés ≈ Imhotep  
+Tyreis/Tyris; reign 7 (A) years. == Sekhemkhet
+Mesochris; reign 17 (A) years. Unclear, 𓄟𓂓𓇳? but may be Khaba:
+Soyphis/Suphis; reign 16 (A) years. Unclear <> <> 𓐍𓆑𓅱 Khaba ≈ Suphis I 𓋴𓄤𓅱 
+Tosertasis; reign 19 (A) years. Unclear 𓂦…
+Aches; reign 42 (A) years. May be Huni ≠ Aha 𓅃𓉻
+Sephuris/Sephouris; reign 30 (A) or 48 (E) years . Unclear <> 𓋴𓄤𓅱
+Kerferes; reign 26 (A) years . Unclear 𓂓/𓆣/𓄤𓅱 <> Neferkare  
 
 # 4. Dynasty Four
-Soris; reign 28 years (A). == Sneferu.
-Suphis I; reign 63 years (A). == Khufu.
-Suphis II; reign 66 years (A). == Khafre.
-Mencheres; reign 63 years (A). == Menkaure.
-Ratoises; reign 25 years (A), Djedefre
-Bicheris; reign 22 years (A), possibly Baka
-Mencheres; reign 63 years (A), Menkaure
-Sebercheres; reign 7 years (A), Shepseskaf
+Soris; reign 28 years (A). ≈≈ Sneferu •Sofairu 𓋴𓄤𓅱 𓋴𓄤𓆑𓂋 ☑
+Suphis I; reign 63 years (A). == 𓐍𓆑𓅱 Khufu Khéops Χέοψ Cheops ⋍ Chabryês ☑
+Suphis II; reign 66 years (A). == 𓇳𓈍𓂝𓆑 Khafre Khefren Χεφρῆν Chephren Kha'afre 𓐍 𓂝 𓈍 | rise 
+Mencheres; reign 63 years (A). == Menkaure ☑
+Ratoises; reign 25 years (A), Djedefre 𓇳𓊽𓆑 ☑!
+Bicheris; reign 22 years (A), Bikheris ≈ Baka Bakare 𓅡𓂓𓇳 ☑
+Mencheres; reign 63 years (A), Menkaure ☑
+Sebercheres; reign 7 years (A), Shepseskaf ≈☑
 Tamphtis; reign 9 (A) or 48 (E) years possibly Djedefptah/Thamphthis
 
 # 5. Dynasty Five
-Usercheres; reign 28 years (A). Probably Userkaf
-Sephres; reign 13 years (A). Probably Sahure
-Nepherchres; reign 20 years (A). Possibly Neferirkare
-Sisires; reign 7 years (A). == Shepseskare
-Cheres; reign 20 years (A). == Neferefre
+Usercheres; reign 28 years (A). ≈ Userkaf ☑
+Sephres; reign 13 years (A). ≈ Sahure ΣϵΦρής 𓇳𓇐𓅱 ≈ 𓇳𓃅𓅱 @ Sahure "Near Re" @swamP 
+Nepherchres; reign 20 years (A). ≈ Neferirkare ☑
+Sisires; reign 7 years (A). == Shepseskare ≈
+Cheres; reign 20 years (A). ≠≈ Neferefre
 Rathures; reign 44 years (A). == Niuserre
-Mencheres; reign 9 years (A). == Menkauhor
-Tencheres; reign 44 years (A). == Djedkare
-Onnos; reign 33 years (A). == Unas
+Mencheres; reign 9 years (A). == Menkauhor ☑!
+Tencheres; reign 44 years (A). == Djedkare ~☑
+Onnos; reign 33 years (A). == Unas ☑
 
 # 6. Dynasty Six
-Othoes; reign 30 years (A). == Teti
-Phios; reign 53 years (A). == Pepi I
-Methusuphis; reign 7 years (A). == Merenre I
-Phiops; reign an unlikely 94 years (A). == Pepi II
+Othoes; reign 30 years (A). ≈= Teti
+Phios; reign 53 years (A). ≈= Pepi I
+Methusuphis; reign 7 years (A). ≈= Merenre I
+Phiops; reign an unlikely 94 years (A). == Pepi II ☑
 Menthesupis; reign almost a year. == Merenre II
-Nitocris; reign 12 years (A). S== Nitocris
+Nitocris; reign 12 years (A). S == Queen Nitocris 
 
 # 7. Dynasty Seven
 Africanus refers to 70 kings reigning 70 days. Eusebius records five rulers reigning for 75 days. 
-# 8. Dynasty Eight, Africanus records 27 rulers over 146 years while Eusebius records five rulers over 100 years. No names are confirmed.
-# 10. Dynasty Ten, 19 rulers based in Heracleopolis are recorded in all three sources. No names are confirmed.
-# 11. Dynasty Eleven, 16 rulers in Thebes ruling over 43 years are recorded in all three sources.
+# 8. Dynasty Eight, Africanus records 27 rulers over 146 years while Eusebius records five rulers over 100 years. No names are confirmed
+# 10. Dynasty Ten, 19 rulers based in Heracleopolis are recorded in all three sources. No names are confirmed
+# 11. Dynasty Eleven, 16 rulers in Thebes ruling over 43 years are recorded in all three sources
 
-# 12. Dynasty Twelve
+# 12. Dynasty Twelve!
 Amemenes; reign 16 years (A and E), Amenemhat I. ☑ 𓇋 𓏠 𓈖 𓅓 𓄂 𓏏 "Amun im Herz"
 Sesonchosis; reign 46 years(A and E), Senusret I. ≈☑ SysonChorith 𓄊 𓂋 𓏏 𓊃 𓈖 
-Ammanemes; reign 38 years (A and E), Amenemhat II. ☑ murdered by his own eunuchs.
-Sesostris; reign 48 years (A and E), Senusret II. ≈☑ subdued the whole of Asia + Europe upto Thrace
+Ammanemes; reign 38 years (A and E), Amenemhat II. ☑ murdered by his own eunuchs
+Sesostris; reign 48 years (A and E), Senusret II. ≈☑ subdued the whole of Asia + Europe upto Thrace!
 Lachares/Lamares; reign 8 years(A and E), (?) Senusret III. <> 𓇳 𓄊 𓋴 𓂋 𓂡 𓈖 Seuserenre 15th
-• 𓇳𓂓𓂓𓂓 Khakaure ≈ LesKares Lachares 𓇳󳚴
-Ameres; reign 8 years (A and E), Amenemhat III.
-Ammenemes; reign 8 years (A), Amenemhat IV.
+• 𓇳𓂓𓂓𓂓 Khakaure ≈ LesKares Lachares 𓇳󳚴 @ Kahun 𓊖 / El-Lahun 𓊖 Senusrethotep new capital 2 dynast
+Ameres; reign 8 years (A and E), Amenemhat III
+Ammenemes; reign 8 years (A), Amenemhat IV
 Skemiophris; reign 4 years (A) Sobekneferu ≈≈±
 
 # 13. Dynasty Thirteen
-60 rulers ruling over 453 years mentioned in all three sources, but no names confirmed.
+60 rulers ruling over 453 years mentioned in all three sources, but no names confirmed
 𓇳𓌻𓄤 / 𓇳𓌻𓂋𓄤 Merneferre Ay I  <> 󴣎?𓇋 𓇋𓇋󴣏 "Eye" <> Ay II 󴣎? 𓇋𓇋 X 𓇋𓇋 𓊹𓋾𓋆󴣏 
 
 # 14. Dynasty Fourteen
-Africanus records 76 rulers ruling over 184 years, Eusebius mentions 76 rulers over 184 years in one version and over 484 years in another version. No names are confirmed.
+Africanus records 76 rulers ruling over 184 years, Eusebius mentions 76 rulers over 184 years in one version and over 484 years in another version. No names are confirmed
 (Timaios or Tutimaios ≈ Tuthmosis confusion: an army of foreigners suddenly came from the Near East)
 
 # 15. Dynasty Fifteen
@@ -586,14 +586,14 @@ Aphophis/Aiofis/Apofis; reign 61 years (A, E and J), Apopi ☑
 Archles/Assis; reign 30 (E) or 49 years (A and J), Khamoudy Khamudi (confused with Kamose)
 
 # # 16. Dynasty Sixteen
-Africanus refers to 32 kings reigning 518 years. Eusebius refers to dynasty Fifteen and Sixteen ruling out of Thebes for 190 years. No names are confirmed.
+Africanus refers to 32 kings reigning 518 years. Eusebius refers to dynasty Fifteen and Sixteen ruling out of Thebes for 190 years. No names are confirmed
 
 # 17th Dynasty Seventeen
-Africanus records 43 “Shepherd Kings” (referring to the Hyksos) reigning over 151 years but this is considered by some to be a mistake actually referring to the 43 kings of the Fifteenth and Sixteenth dynasties and then five kings ruling from Thebes.
+Africanus records 43 “Shepherd Kings” (referring to the Hyksos) reigning over 151 years but this is considered by some to be a mistake actually referring to the 43 kings of the Fifteenth and Sixteenth dynasties and then five kings ruling from Thebes
 
-The rulers mentioned in this period are Antef I, Rahotep, Sobekemsaf, Djehuty, Montuhotep VII, Nebiryaou I (or II) Sobekemsaf I, Intef VI and VII, Senakhtenre Tao I "The Brave", Seqenenre Tao II, and Kamose (brother and predecessor of Ahmose I).
+The rulers mentioned in this period are Antef I, Rahotep, Sobekemsaf, Djehuty, Montuhotep VII, Nebiryaou I (or II) Sobekemsaf I, Intef VI and VII, Senakhtenre Tao I "The Brave", Seqenenre Tao II, and Kamose (brother and predecessor of Ahmose I)
 
-Foreign kings from Phoenicia, who seized Memphis.
+Foreign kings from Phoenicia, who seized Memphis
 
 1. Saïtês/Saités 19 years <> 𓁣 Seti I / Sethi 𓇳 𓅭 𓏏 Sitre @ Sait nome
 2. Bnôn, for 40 years.  𓃀𓈖𓂝𓈖 / 𓃀𓍢𓇩𓂜𓈖 "unnamed" ?
@@ -601,15 +601,15 @@ Foreign kings from Phoenicia, who seized Memphis.
 
 Synodic month  29 d 12 h 44 min ( up from 28 )
 Saités added 12 hours to the month, to make its length 30 days; 
-and he added 6 days to the year, which thus comprised 365/366 days.
+and he added 6 days to the year, which thus comprised 365/366 days
 
-After him Archlés(!) reign 30 years. Total, 103 years.
+After him Archlés(!) reign 30 years. Total, 103 years
 
 It was in their time that Joseph was appointed king of Egypt!
 
-# 18th Dynasty 1550 - 1295 BC
+# 18th Dynasty 1550 BC - 1295 BC
 The names given to the eighteenth dynasty kings vary depending on the source. 
-The names below are from Josephus, then Africanus, and then Eusebius (Syncellus).
+The names below are from Josephus, then Africanus, and then Eusebius (Syncellus)
 
 (J) After the departure of the tribe of Shepherds from Egypt to Jerusalem, 
 Tethmésis (Thuthmosis) the king who drove them out of Egypt, reigned for 25 years (<> Amos!)
@@ -649,18 +649,18 @@ Amenopthis/Amenophath/Amenophis; reign 19 months; 19 ; or 40 months 𓇋𓏠𓈖
 Harmais Hermaeus Armesis (Armais) (~Horemheb Haremhab? ) "Danaus, expelled to Argos" brother of 
 Ramessés, vizier (brother) of Haremhab ^^ ==
 
-# confused with beginning 19th dynasty!
+# confused with beginning 19th dynasty! 1295 BC - 1186 BC
 Sethos; reign 59 years ;51 ;or 55 "= Ramessés" (Sesostris, same long dynasty OK)
 Rampses/Rapsaces/Rampses; reign 66 years; 61 ; "son of Sethos" ☑
 "whose power lay in his cavalry and his fleet."
 
 He (Ramesses) then set out on an expedition against Cyprus and Phoenicia and later against the Assyrians ☑ Ramesses … "the land was named Aegyptus after him." 
 
-Sethosis is the Sesostris of Herodotus, ii. 102, where his naval expedition in the Red Sea is described. Triumphant Asiatic campaigns were told by Hecataeus of Abdera (Osymandyas in Diodorus Siculus).
+Sethosis is the Sesostris of Herodotus, ii. 102, where his naval expedition in the Red Sea is described. Triumphant Asiatic campaigns were told by Hecataeus of Abdera (Osymandyas in Diodorus Siculus)
 
-A frequent title from the Old Kingdom onwards is ‘overseer of the priests of Upper and Lower Egypt,” tease applied to the high priest of Amin. The emendation ἱερῶν (for ἱερέων) is supported by a reference in a papyrus of about the time of Manetho.
+A frequent title from the Old Kingdom onwards is ‘overseer of the priests of Upper and Lower Egypt,” tease applied to the high priest of Amin. The emendation ἱερῶν (for ἱερέων) is supported by a reference in a papyrus of about the time of Manetho
 
-The month Phamenoth (February-March) is named from the “feast of Amenothés”.
+The month Phamenoth (February-March) is named from the “feast of Amenothés”
 
 Herodotus (ii. 42) tells the same story of the Egyptian Heracles ≈ (H)Orus (𓅄 horucules!)
 
@@ -670,10 +670,10 @@ These (80000 leprose) he cast into the stone-quarries ! to the east of the Nile,
 
 First of all, he made it a law that they should neither worship the gods nor refrain from any of the animals prescribed as especially sacred in Egypt, but should sacrifice and consume all alike, and that they should have intercourse with none save those of their own confederacy. (the Jews under Moses sacrificed the ram as if to insult Ammon, and the bull, because the Egyptians worship Apis.)
 
-After framing a great number of laws like these, completely opposed to Egyptian custom, he ordered them with their multitude of hands, to repair the walls of the city and make ready for war against King Amenophis (his namesake / confusion).
+After framing a great number of laws like these, completely opposed to Egyptian custom, he ordered them with their multitude of hands, to repair the walls of the city and make ready for war against King Amenophis (his namesake / confusion)
 Then, acting in concert with certain other priests and polluted persons like himself, he sent an embassy to the Shepherds who had been expelled by Tethmosis, in the city called Jerusalem ; and, setting forth the circumstances of himself and his companions in distress, he begged them to unite wholeheartedly in an attack upon Egypt. 
 
-He offered to conduct them first to their ancestral home at Auaris, to provide their hosts with lavish supplies, to fight on their behalf whenever need arose, and to bring Egypt without difficulty under their sway. Overjoyed at the proposal, all the Shepherds, to the number of 200,000, eagerly set out.
+He offered to conduct them first to their ancestral home at Auaris, to provide their hosts with lavish supplies, to fight on their behalf whenever need arose, and to bring Egypt without difficulty under their sway. Overjoyed at the proposal, all the Shepherds, to the number of 200,000, eagerly set out
 
 he summoned to his presence the sacred animals which were held in greatest rever- ence in the temples, and gave instructions to each group of priests to conceal the images of the gods as
 securely as possible. 

@@ -1,7 +1,7 @@
 [[𓃴]] dorks, dorkás doe-eyed  
 [[𓄛]] deer [[𒁰]] DARA3 ⇔ [[𒁯]] DAR3 ⇔ 𒁱 DARA4 #durah ⇔ 𓂧 𓈙 𓂋 Rotwild  
 [𓄜](𓄜)  
-𓃴 𔑳𔑴  da'roe da'reh ru@Anatolian  
+𓃴 𔑳𔑴  da'roe da'reh ru@Anatolian reh roe deer Rehe @ Orion "Hunted @ Hunter" 
 DARA3	𒁰 𐀁𐀬𐀲𐀨	e-ru-ta-ra ἐρυθρός eruthrós “red” "deer"  
 DARA4	𒁱  𐀁𐀬𐀲𐀨	e-ru-ta-ra ἐρυθρός eruthrós “red” "deer"  
 

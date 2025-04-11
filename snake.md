@@ -1,6 +1,6 @@
 [[𓆓]] [𓆑](𓆑) [[𓆙]] [[𓆚]] [[𓆘]] [[𓋵]]  ϩⲟϥ snoq snake  
 
-𓆑 ϥⲉ® ƒ ph ow áwí @ Sudanic  
+𓆑 ϥⲉ® ƒ ph ow áwí @ Sudanic ὄφις óphis Apophis
 
 𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm ⇔ phyt ≈ wíː-t @ Sudanic  
 𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake serpent 𒋤 SÍR Tier.[[bent]] تعبان tiʿbān  
@@ -32,11 +32,11 @@
 
 duːša @ Brahui	𓆓 𓂧 𓆑 𓆙!! dužan 'sting' or Sanskrit dūṣa- 'poison'  duː(iː) 'tongue' <<<<  
 
-# S'LONG  
+# S'LONG
 𒁍 worm 𓅩  
 𒋤 serpent SÍR 𓋴𓂋𓏮𓃱 "great" "long" 𒋓 ŠIR  
 
-# [[much]] mega long  
+# [[much]] mega long
 𒈲 MUŠ •mḥš mirša 𒂇𒁺	mir-ša₄	snake	☑  
 𒈲 MUŠ •mḥš mirša مار mârˢ "serpent"  
 𒈲 MUŠ •mḥš ≈ 𐎐𐎈𐎌 nḥš נָחָשׁ nāḥāš حَنَش ḥanaš ≈ h.maš  
@@ -70,7 +70,7 @@ duːša @ Brahui	𓆓 𓂧 𓆑 𓆙!! dužan 'sting' or Sanskrit dūṣa- 'pois
 
 𓋆 𓏏 𓊖 | (locality) Theben|Thuban polar star 2kBC ⇔ α Draconis ثُعْبَان ṯuʿbān 'snake'  
 
-# python  
+# python
 𐎁𐎘𐎐 bṯn  
 𓆑 v < phyt/phowm <  𐍅𐌰𐌿𐍂𐌼𐍃 wur[mus](mes) > ver  
 

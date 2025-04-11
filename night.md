@@ -18,6 +18,8 @@
 𓎡𓎡𓇰 ⇔ čʰəɑz חשך חושך khóshekh  חֹשֶׁךְ “dark”  
 𓎡𓎡𓇰 kʼamm-a  
 
+𓎼 𓈖 𓄡 𓏏 𓇼 | star | •günϧẖatra नक्षत्र nakṣatra [[night]] child/servant/ruler
+
 𒈪 MI µnight µnegro [[𒍼]] GIG •ǦIG sick night  
 
 𒈬𒅆𒅎 mu-ši-im mušim "night" !?  
@@ -85,7 +87,7 @@ dare = dark night @ Hausa
 𓎛 𓈖 𓏌 𓏏 𓁐 | mistress | •conute  
 
 
-# Lila late ¬light  
+# Lila late ¬light
 Akkadian: 𒆥𒋝 (liliātu)  
 Amharic: ሌት (let), ሌሊት (lelit)  
 Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)  

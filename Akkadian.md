@@ -75,7 +75,7 @@ S|[𓋴](𓋴)|[[𒋙]] [[𒋗]]| šú 手 shǒu| 𒂊 say 'E' 𒀾 ES curse --
 T|[𓏏](𓏏) |[[𒁹]]| tish/dash|𐎚 𒋙 𒀹 𒁹+𒌋 þ THu:šù=ŠÈ 𒌓ut/tam  𒀸as 𒈦𒄘𒃼=Tigris  
 U|[𓅱](𓅱)[𓍢](𓍢)|[[𒌋]]| und vs 𓂝 𒄷 Huhn  
 V|[𓆑](𓆑) | [[𒌋]] | 𒎙  
-W|[𓅳](𓅳) |[[𒑱]] [[𒉿]]|a'wear𓄕vtz wissen  𒉼 *VAN |𒉼 PAN  
+W|[𓅳](𓅳) |[[𒑱]] [[𒉿]]|a'wear𓄕vtz wissen  𒉼 °VAN |𒉼 PAN  
 X|[𓎛](𓎛) |[[𐎃]][[𒋧]]| USHX  | kill  1000? aus-- /die--  
 Y|[𓏭](𓏭)|[[𒐊]]| Y  
 Z|𓊃|[[𒍝]]|zain:Zahn 𓄑𓍿𓊃𓏏|thy:dein 𒁹𒁹 𒄑  
@@ -91,7 +91,7 @@ MUNU||𒊩|woman name|
 SHAR|𓐍|𒊹|schwarz kara gray color|black a’swat  
 SHE||𒊺|Seggen 𓇓| grain / barley  
 še'um||𒊺|December/Februar 10/2=12th month |Schwämmer  
-SUM||𒋧|schwarm 10*10=100 swim|garlic *θūm Don:give  
+SUM||𒋧|schwarm 10*10=100 swim|garlic °θūm Don:give  
 IMIN|[𓏠](𓏠)| 𒅓 |Gemenge|семн[7](7)[8](8)восемн 𒈫  
 GU,GUD|𓄱𓃒|𒄞𒌌|cow/cattle/goat/aged|𒄞 alpu ⇔ 𒁉BIr  
 AB|𓃓|𒀖|cow|apis al'pha bull!?  
@@ -102,10 +102,10 @@ TA|𓃒𓃓|𒋫|Taur|Stier bull
 Ultu||𒋫|Ultima from/since|ištu  
 AK/AQ|𓀜𓀙|𒀝|act|do/ak duck? Decim? 10+8+m  
 KU(R)|𓎡?𓏘|𒌆|Letter K/Tug|  
-BI|𓏊|𒁉|beer|𓎛𓈎𓏏𓏊 heqat 𒄞𓄱! ⇔ 𒉺 + 𒄞 Cow : GU = *Bull  ⋍ BI  𒄞 alpu!!  
+BI|𓏊|𒁉|beer|𓎛𓈎𓏏𓏊 heqat 𒄞𓄱! ⇔ 𒉺 + 𒄞 Cow : GU = °Bull  ⋍ BI  𒄞 alpu!!  
 BI|𓏮|𒁉|beide 𓃀𓃀|[2](2) bi-[dual](Dual)  
 IB…EP|𓉔𐤁ב?|𒅁|oval? corner?|𓉐?  
-IG|𓉻|𒅅| Arc/daltur|door! 𓉿 *acha  
+IG|𓉻|𒅅| Arc/daltur|door! 𓉿 °acha  
 U|𒌋|𒅇|Und/Oder|Aber! 𒁳⋍𓂝:grasp  
 BAG…PAK|[𓅓](𓅓)|𒄷|bird|पखेरू pakherū papagei Bog.al>Vogel  
 HU|[𓅱](𓅱)|𒄷|Huhn  
@@ -119,7 +119,7 @@ pû/KA||𒅗|𐎔𓊪 pho 口 kǒu mouth!| פֶּה (pe) fam(outh)!
 GU||𒅥|GU⋍Kau! 𒅗|eat graze 𒃻aklu?  
 (pû)UŠ11|𓂸𓏏𓏲!|𒅜|poison|++  
 UŠ(pû/KA)|𓂐𓎼|𒅜|'spit/spell|Spucke+++  
-awātu|𓂋𓌃|𒅗| *mWoTo|mouth/word!!|++  
+awātu|𓂋𓌃|𒅗| °mWoTo|mouth/word!!|++  
 lišānu|[𓄓](𓄓)|𒅴|glossa:tongue++| 𐎍𐎌𐎐 [lšn](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/li%C5%A1%C4%81n-) ⇔ lesen … !! SEM/EU  
 KA2|𓊀|𒆍 |gate 𓉻|𒆍 bābu(lon)! <<  
 KIr|[𓊖](𓊖)|𒆠|[KUR](kur)as | qaqqaru KI® 𒆪⋍𒌆⋍𒌷URU 𒌸 Pura?  
@@ -131,7 +131,7 @@ LAM|𓍟𓌘?|𒇴|rise| ?? ⇔ 𒈝  𒌑U2(r/l/n)/SAM
 LUM||𒈝| ELAM full-volume| MAR/Male?   ⇔ 𓈗 ⇔ lemon (harbor)  
 limmu2||𒇹|4 𒍝⋍𒐼 SAR GAR |QVAR(ter on top) ++ vs arba ?  
 LI|𓏂|𒇷|liquid⋍bath / leaf⋍branch?| kar⋍bark ???  
-uPQu|𓊪𒇥?|𒆸|BIG/[GUR](gur)!| block 𒆸GaB  | *PAQ 𒇇 bock *Berg/*Gebail 𒆸  
+uPQu|𓊪𒇥?|𒆸|BIG/[GUR](gur)!| block 𒆸GaB  | °PAQ 𒇇 bock °Berg/*Gebail 𒆸  
 MAS|𓃶𓍝|𒈦𒇻|☿ > ♂ | Maath Mars MerKur  
 (Bw)UDU|𓃶|𒇻|☿ = Буд < Bhudda | UDU Water 水星  
 (G)UDU|𓃶|𒇻|☿ Goat God бог Biga | UDU Water 水星  
@@ -146,7 +146,7 @@ lābu|[𓌳](𓌳)[𓅱](𓅱)𓃬|𒊊|Löwe,lion|*labiʾ PIRIG⇔ (leo)[parthe
 ME|𓃹𓏶|𒈨|AM/BE𓃀 +++  
 mūšu|𓅓𓐍|𒈪|*maš- mid-night  
 šinā|𓌢|𒈫| ꜩwin|2 [MIN](MIN)| twin zwein kin ++   𐤔𐤍𐤌 𐎘𐎐 תְּרֵין  
-šemu|𓊗|𒈬|time|year šumu🌣 *šim- “name” samk:live [𓋹](𓋹) 𓊃𓊪𓊗  
+šemu|𓊗|𒈬|time|year šumu🌣 °šim- “name” samk:live [𓋹](𓋹) 𓊃𓊪𓊗  
 šattu|𓍷|𒈬|chatulle|name|⇔ at saat time  
 Nam|𓊁|𒉆|order/testament|name?|vs rta writa++  
 MUSH3|[𓏶](𓏶)[𓅓](𓅓)|𒈹|[𓋹](𓋹)  
@@ -180,7 +180,7 @@ DÙ/ANŠE||𒀲| donkey|ḥimār马 𐎈𐎎𐎗 (ḥmr) Kramer!  a⋍sian
 (w)ardu||𒀴| ARAD|𒀵kardan slave ☑  
 AN||𒀭|Ahn| anter𓊹 ankh𓋹 anstar DINGIR Dinger  
 ìl||𒀭|Hel All|El Allah Herr⇔Stern  
-MUL||𒀯|multi ***| kakkabu kabkab ??  
+MUL||𒀯|multi °**| kakkabu kabkab ??  
 del|𓏏|𒀸|𓏏 DILI|☑  
 rù/rum|𓂋|𒀸|𒆠𒀸 māt!  rumouth?  
 AŠ|1𓏏|𒀸|𒀭𒀸 aššur| 𒆠𒀸Assyria māt 𓇿 𐎚T 𓋴  
@@ -194,7 +194,7 @@ ištēn||𒁹| 1st|ersten ++| 𒀸AŠ 1𓏏
 GIM||𒁶|gim:comme=wie  
 DIŠ||𒁹|dash  
 pu||𒁍| pull|sír zieher| ++ full⇔long?  
-(q)up|[𓏘](𓏘)|𒋡 𒌒 𒆪| qvart corner cover | *qpvl 𒆠 [KUR](kur) qaqqaru 𒇥 quell/pool <<  
+(q)up|[𓏘](𓏘)|𒋡 𒌒 𒆪| qvart corner cover | °qpvl 𒆠 [KUR](kur) qaqqaru 𒇥 quell/pool <<  
 DA/ṭa|𓏏𓇿|𒁕|𓇿Tau:line 𓇾tear 𓏛termi𓏥  | e.g. in (v)ad-da = father, dad ++  
 DAM/DOM||𒁮| dame/dom|spouse| 2.mutu  aššatu 𐎎𐎚  
 DARA4||𒁱| dashRed! |red++/wild+/sheep-?|  
@@ -257,10 +257,10 @@ UR||𒌨|Phur⇨𒌨𒈤 Puma(𒈤=MAḪ) Bear purr?
 UM|𓇅?|𒌝|stem of reed|⇔urud𒍏 𒈩 gil.ga.mes  
 urud|𓇅|𒍏| root,reed,tree 𓏏𓂋𓇋𓆴𓆰  
 urud|𓈔𓏤𓈓𓏸|𒍏| pures Erz++ ♀🜠🜢🜣 ⇔ bara 𖧂POON ♀Ven  
-URI|𓊖| 𒌵𒆠|Urkidu akkadû| Akkadian   (+jar 𓏌urn?) ⇔ *Urdu  
+URI|𓊖| 𒌵𒆠|Urkidu akkadû| Akkadian   (+jar 𓏌urn?) ⇔ °Urdu  
 UN|𓈋|𒌦|Kar>kalam:country|country (of Sumer) 𓇾𓈉  
 ĝeš|[𓂸](𓂸)|𒍑|Geschlecht (male)|GÌŠ  NITA…  
-išaru|[𓂺](𓂺)|𒍑| ψišaru/zikaru *ðikar(sem)| 𐎏𐎋𐎗 (ḏkr) Decker دكر זָכָר  
+išaru|[𓂺](𓂺)|𒍑| ψišaru/zikaru °ðikar(sem)| 𐎏𐎋𐎗 (ḏkr) Decker دكر זָכָר  
 ZI|𓂺|𒍣|erection 𓂺 | 𒉺+𒊺SHE⋍pišar(napištu ☑)  
 ZI|𓂺|𒍣|*Essenz𓂺𓃶𓋹 ʿsanti.al| ⇔ 𓋴𓈖𓃀𓏜  
 ZI|𓃶𓋹|𒍣|𐎕𒊺⋍Ziege?  𓋹 szankti 𒋾 TI 𒁲 LIFE|𒍣healthy hals  

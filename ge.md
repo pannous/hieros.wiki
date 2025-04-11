@@ -78,3 +78,5 @@ Definative reanalysis between bud, पत्ता pattā पत्ती pattī
 
 𒄩𒆷𒀝 ḫa-la-aḳ lack  
 𒄩𒆷𒀝 loss (of city)  
+
+𓋴 𓃀 𓐍 𓏏 𓉵 | pectoral |s'pectoral <> 𓍑 𓅱 𓆦 ?

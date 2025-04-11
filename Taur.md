@@ -1,4 +1,4 @@
-𒋫 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 𒋫 [[Taur]]/[[cattle]] [[𒄞]] gudeal [[cow]]® үгеҙ ügeð  𓃖 𓃕  
+𓃒 𒋫 𓈋 ⇔ 𓃾 𓄀 𓃒 𓃓 𓃽 𒋫 [[Taur]]/[[cattle]] [[𒄞]] gudeal [[cow]]® үгеҙ ügeð  𓃖 𓃕  
 
 𔑼 𔒁 𔒃 𔑺 𔑾 𔒀 𔑻 Vieh 𔑿 Muh 𓏠 𓈖 𓃒  
 

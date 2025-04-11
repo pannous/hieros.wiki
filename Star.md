@@ -1,6 +1,7 @@
 𒀭 𓇼 𓇻 𓇽 󴁾 󴁿 󴂀 󴂁 󴂂 󴂃 󴂄 󴂅 󴂆 󴂇 󴃯 󴃰 󴃱 󴃲 󴃳 󴃴  
 [𓅆](𓅆)  
 [[𓅩]]  
+[[𓇼]] ⲥⲓⲟⲩ siouʳ < svor < 𓋴 𓃀 𓇼 
 [[𓇼]] Sabturn 𓋴 𓃀 𓇼 sphere spikes > Saturn, Sabath < [[Sambet]]  
 [[𓇼]] 𓎼 𓈖 𓄡 𓏏 𓇼 "star" genistar gemini Gestirn concert ⇔ 𓍲 𓈖 𓏌 𓅱 𓍶 circle  
 [[𓇽]] Du’ort dort dwAt **Tot**  
@@ -17,11 +18,21 @@
 4 [[side]]s sidere sīdus “star; constellation” ⇔ [[set]] [[sit]] [[steh]] Stunden  
 sidereal (of or relating to the stars)  
 
+𓎼 𓈖 𓄡 𓇼 | serve (someone) |
+𓎼 𓈖 𓄡 𓏏 𓇼 | star | •günϧẖatra नक्षत्र nakṣatra [[night]] child/servant/ruler
+𓎼 𓈖 𓄡 𓏏 𓇼 | star | •gündzy ≈ кӧдзыв ködźyv <> ኮኾብ koxob 𓋴 𓃀 𓇼 
+𓎼 𓈖 𓄡 𓏏 𓇼 | star | genistar gemini Gestirn?
+𓎼 𓈖 𓄡 𓏏 𓇼 | star | günesct? 星宿 星子 xingzi "Shining child"?
+𓎼 𓈖 𓄡 𓏏 𓇼 | star | #gnẖt Giant in Orion
+𓎼 𓈖 𓄡 𓏏 𓇼 | star | <> نجمة negma ᏃᏈᏏ noquisi 
+
 𒅄 𒋲·𒆳 𒇹²·𒍝²·𒆳 ĝeštae Gestirn 𒄑 cis "cyprus" ≈ 𒆜  
 
 𓌕 aster 𓊃𓈙𓂋𓌕 ˢtîr [[𒋾]] [[𓄝]] Strahl australis 𓇾 𓐮 𓏏 𓇿 𓈉 ⇔ Ta-Seti [[shoot]]ing stars  
 
 𒀭𒊹 ≈ 𒐀𒁹𒎗 Aššur 𒀸𒋩 [[Ashur]]  
+
+[[Zodiac]] constellations
 
 Stars and [[planets]] = cows and sheep  
 In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), cows are an allusion to the stars in the night sky.  
@@ -66,7 +77,7 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 𒀯𒀯 as  𒀖𒀖 MULₓMULₓ(ÁB.ÁB) Pleiades  
 𒋼𒋼 Alcyone (η Tauri)  brightest star in the Pleiades 𒀯𒀯  
 
-# [[zodiac]]s see [[watch]]es and [[month]]s  
+# [[zodiac]]s see [[watch]]es and [[month]]s
 α Geminorum  
 β Arietis  
 γ Geminorum  
@@ -135,3 +146,19 @@ Markab α Pegasi "المرقب" al-Mirqab "saddle" mare cab אֻכָּף אוכ�
 
 Kochab (β UMi) al-Kawkab  "Star" (Teil von Ursa Minor)  
 Yildun (δ UMi): türkisch "Yıldız" "Stern" Il Don = AN  
+
+𓇮 𓊪 𓂧 𓏏 𓇼 𓁐 | Sirius (female? star), SoThis(goddess!)    ← BITCH! | 𓇮δ 𓊪o 𓂧th 𓏏s 𓇼 𓁐 Sothis 
+𓇮 𓏏 𓁐 | Sirius (female? star), Sothis(goddess) | ThornTheis  𓇮 da<>dog star! ++
+𓇮 𓏏 𓇼 | Sirius (female? star), Sothis (goddess) | TiTan! / Der Rote <>
+𓉐 𓂋 𓏏 𓂻 𓇮 𓏏 𓇼 | (heliacal) rising of Sothis-Sirius | 
+
+Orion
+Betelgeuse "right shoulder" يد الجوزاء Yad al-Jawzā’ "Hand of Orion" (yā’ يـ as bā’ بـ error)
+Betelgeuse red supergiant, large convection cells "bubbles"
+Rigel, also known as Beta Orionis "Leg"
+Bellatrix  "female warrior" Gamma Orionis
+Mintaka  "belt"
+Alnilam "string of pearls"
+Alnitak "the girdle"
+Saiph  Orion's right foot. "sword of the giant"
+Meissa Orion's head Al-Maisan 'The Shining One'

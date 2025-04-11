@@ -10,6 +10,8 @@
 
 āra/i- 'time' era Ära @ Luwian ⇔ far (long)  
 
+𓃹 𓈖 𓏌 𓏏 𓇼 𓇳 | hour | Wende Sunde < Stunde
+
 
 [[𓇼]] 𓏏 𓏤 hour: Stunde ⇔ start  
 𓇼 𓇋 𓇋||hour watcher, astronomer|Späher 𓋴 𓃀 𓄿 𓇼 𓇳  ⇔ 𓋴𓃀𓇼 student ?  

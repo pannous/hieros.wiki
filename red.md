@@ -39,7 +39,7 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 
 𓍿 𓅓 𓋴 𓏞 ⋍ crimson ≈ 𒄭𒈨𒁕 	he-me-da hemeda purple  
 
-# SIʳ < ᶜhorn ≈ chrome  
+# SIʳ < ᶜhorn ≈ chrome
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ saʳ sor “red” PIE √ser- *sar- “red, pink”  
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor 𒋢 червенина červenina  
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor|su crimson red brown ⇔ 𒍽 𒄊	ʳhuš 𒀤 	#ruššû "red"  
@@ -52,7 +52,7 @@ Kinaḫḫu "red-purple" see [[phoenix]]
 
 ⇔  
 
-# fired  
+# fired
 𒉿𒇻 	pi-ram «fire, purple» to be red, resting place  
 
 𓂧 𓈙 𓂋 𓏏 𓈉 | the Red Land, desert| [[dash]]-[[red]] ⋍ desert ⇔ [[𓅟]] 𓏏 𓈉  
@@ -112,7 +112,7 @@ lolo le'lun লাল lal red vs lemon
 𓂋 orange? ≠ mandel 🔸 ⇨ red  
 
 蟹肉 xièròu Krebs ⇔ Schere, Satan, סרטן cancer𓉲𓂓 𓂓𓂓 καρκίνος karkínos Karzinom  
-# adam 𒁱 •derma  
+# adam 𒁱 •derma
 
 𓇋 𓂧 𓏇 𓇋 𓋳 | red linen | •admi 𓃀 𓋴 𓋳 פשתן אדום pishtan adom  
 
@@ -139,7 +139,7 @@ Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσι�
 
 
 
-# Etruscans "Red Ones"  
+# Etruscans "Red Ones"
 To understand the [[Etruscan]]s (𐌓𐌀𐌔𐌍𐌀 Rasna 𐌓𐌀𐌔𐌄𐌍𐌍𐌀 Rasenna ) one needs to investigate their connections with [[red]]  
 ⲧⲱⲣϣ Τυρσηνοί Tyrsenoi Τυῤῥηνοί Tyrrhenian 𐌓𐌀𐌔𐌍𐌀 Rasna rose [[red]]  
 𐌊𐌓𐌏𐌖𐌄 krove "blood" 𓍘 𓅓 𓋴 𓏞 kırmızı 𓍿 𓅓 𓋴 𓏞 crimson [[red]] 𓏏 𓅓 𓋴 𓏞 𓏜 *tyrmis 𓏏 𓄟 𓋴 𓏞 𓏜  
@@ -153,3 +153,5 @@ DARA4	𒁱  𐀁𐀬𐀲𐀨	e-ru-ta-ra ἐρυθρός eruthrós “red” "dee
 
 𐀁𐀫𐀞𐀐𐀊	e-ro-pa-ke-ja	ελλοφάγεια		game (hunting) φάγεια Fänger ≈ Packer  
 𐀁𐀫𐀞𐀐𐀲	e-ro-pa-ke-ta	ελλοφαγέτας		(deer) hunter (ελλός= young deer)  
+
+hypókirrhos (ὑπόκιρρος, 'more or less orange-tawny'

@@ -12,7 +12,7 @@
 
 𓈙 𓊪 𓀻 𓏥  
 
-sophie < scopia [[𓋴]] SC  
+sophie < scopia [[𓋴]] SC <> 𓎼 𓈖 𓄡 𓏏 𓇼 gnostic γνῶσις ⲅⲛⲱⲥⲓⲥ
 
 𒅆𒁉𒅕 ši-pí-ir Schaffen 𓆣 𓎨 𓍍 ⇔ Hand, Kenntnis  
 𒅆𒁉𒅕 craft, work, profession  
@@ -167,3 +167,7 @@ Eusebius see Manetho from Sebennytos [[Pharaoh]] list
 𓋴 𓆎 𓅓 𓁸 | wise | ^^ scambi > شابَ shāba ≈ sophie 𓋴 𓃀 𓇼 𓏤   gnom skom gnost  
 
 𓇼 𓏏 𓀢 | praise | שֶׁבַח sabat  
+
+
+𓎼 𓈖 𓄡 𓇼 | serve (someone) |
+𓎼 𓈖 𓄡 𓏏 𓇼 | star | 

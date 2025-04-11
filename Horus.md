@@ -8,6 +8,8 @@
 [[𓁛]] 𓁜 𓁝 𓁞  
 [[𓁜]] Hora Hera 𓇳 Ra  
 
+𓅇 𓅈 | Nemty | "Antaeus" G7A G7B 󳮺 󳮻 @ 󳲝 Antaeopolis ≠ 𓅅 
+
 𓅌 𓅎 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 #Sep in 𓈵 Sep-d (Sopdu)  
 󳲸 󳲹 󳲺 󳲻 󳲼 󳲽 󳲾  
 󳶓 󳶔 󳶕 󳶖 󳶗 󳶘 󳶙 󳶚 󳶛 󴨠 #bik beak ?  
@@ -21,7 +23,7 @@
 󳲤 󳲥 󳲦 󳲧 󳲨 󳲩 󳲪 󳲫  
 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 Heraldy  
 󴄔 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 horizon [[horus]]-zone  
-
+󳵞 󳵟 󳵠 󳵥 󳵦 󳵧 󳵨 󳵩 󳵪 󳵫 󳵬 󳵭 󳵮 󳵯 󳵰
 
 # 𓅉 𓅃𓋞 Horus-of-Gold, Golden Horus, Gold Horus titulary name
 𓐍 𓋴 𓋞  KU₃ʳGI 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" ⇔ [[kreis]] 𓐍 חָרוּץ ḥɔruṣ ⇔ Horus  

@@ -15,7 +15,8 @@ genetive/possessive marker de [[的]] [[𐀆]] "of" (e.g. cul-de-sac)
 
 [[𒋫]] ta [[de]] out of, thanks to, from, since, by means of  
 
-[[Adjective]] -[[ty]]  
+[[Adjective]] -[[ty]] 𓆥 •nswt-bjtj "of the Sedge and Bee"  
+ 
 
 𓃀 𓂓 𓁑 𓏜 | be pregnant | bir.ka.nun[[𓁑]].t[[𓏜]]  
 

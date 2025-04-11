@@ -1,7 +1,11 @@
-# court  
+# court
 
 𓐍 𓂋 𓏏 𓏛 𓏥 		| court | state, condition, affairs, concerns, requirements, products (of a place) | [[core]]  
 𓐍 𓂋 𓏏 𓏛 𓏥 𓄣 𓏤 | court | wish, desire, favour | √ᶜheart [[𓄣]] cared cravet greed greatings …  
+
+𓐍 𓉸 | office, bureau | court
+
+𓊻 ≈ 𓊹 𓌨 𓏏 𓈉 | necropolis | <> [[Kur]]™
 
 गृह gṛha™ 𓉔 home  
 
@@ -36,7 +40,7 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 
 𒆠𒁲𒀠  
 
-# Kursaal  
+# Kursaal
 𒆠𒁲𒀠 kisal;ki-sa₂al 𒆦  
 
 𒆠𒊩𒇻 	ki-sal-lu Kursaal > Vorsaal  
@@ -68,3 +72,5 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 𒆠𒍪    animal-tamer   ⇔ dompteur domō trainer  
 
 𒆠𒍪    kiṣú coach vs 𒅅𒆠𒍪 [[cut]]s  
+
+𓊹 𓌨 𓏏 𓈉 | necropolis | … court (𓊻 spelled out)

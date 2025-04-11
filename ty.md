@@ -1,4 +1,6 @@
-𓏏[𓍔](𓍔) [𓍘](𓍘)𓏤 Tiegel (kiln/pestle) ≠ [𓍑](𓍑) 𓍒 𓏙 𓐬 𓐭 𓐢 𓐡  𓍓  
+[[𓏏]] [𓍔](𓍔) [𓍘](𓍘)𓏤 Tiegel (kiln/pestle) ≠ [𓍑](𓍑) 𓍒 𓏙 𓐬 𓐭 𓐢 𓐡  𓍓  
+
+[[𓏏]] -t -tj -[[de]] grammatical possesive/genitive marker 𓆥 •nswt-bjtj "of the Sedge and Bee"  
 
 [Adjectives](Adjectives) via suffix **-dy** gaudy 𒃲𒁲 galdi [[great]](ly) #tizqāru •qāru.tiz  
 [Adjectives](Adjectives) via suffix **-tive** тү[[ү]] -[𓍘](𓍘)𓏤 -[𓏏](𓏏)[𓏮](𓏮) -𓏏[𓍔](𓍔) prime => primi*tive*  
@@ -18,7 +20,7 @@
 
 
 -ութիւն -utʿiwn -ություն -utʰjun  
--ition *-tyon -ity -ety ty  
+-ition •-tyon -ity -ety ty  
 -𓌙 tion -tang -𓏏𓅱𓍱 -[[𓏛]]  
 
 𒀊𒁍𒌅       ab-bu-tu  fatherhood  

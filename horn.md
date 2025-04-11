@@ -12,20 +12,20 @@
 
 [[𓄙]] carn खुर khur ក្រចក krɑcɑɑk K(Hufe) 𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость ჩლიქი  
 
-# horn parts  
+# horn parts
 𓄋 𓊪 𓏲 𓏏 part "open"  
 𓄋 𓊪 𓏲 ≈ 𒁁 bař 𒑙 būru [[𓃒]] [[𓃓]] bri ро̑г "horn"  
 𒑙 ≈ 𒁁 BÀD ≈ BÍᵈ BÉᵈ PÍᵈ PÉᵈ 𒑙 PÍ PI₂  
 𒑙 in 𒀫 Amar (būru) [[𓃒]] [[𓃓]] bull  
 
-# alpha ivory  
+# alpha ivory
 𒀫 aˡbūru ≈  
 𒀖 AP AB₂ •alp alpha ≈ 𒀖 ≈ 𒌋𒋰 ≈ 𒌋𒑙 ≈ 𒀫 aˡbūru  
 𒀖 AB ≈ 𓂝 𓃀 𓄏 ivory, horn  
 𒀖 ≠ 𒁷 ≠ 𒆕 [[taur]] 𒋫 𒄞 Apis 𒀖 ≠ 𒆨 piš [[fish]]  
 𒀖 ≈ 𒌋𒋰 ≠ 𒌋𒑙 ≈ 𒀫 ⇔ 𒋰𒌋𒋰𒁹 ≈ 𒋰𒋰𒁹 ≈ 𒀊 AB  ⇔ 𒍨  
 
-# curved horn tips  
+# curved horn tips
 𓄋 𓏏 𓊪 ⲧⲁⲡ 𒋰 TAB "horn"  
 𒋰 TAB 𓂧 𓃀 𓄏 ⲧⲁⲡ @ 𓏏 𓊪 𓇋 𓅱 𓃒 Tapir > tawr 𒋰𒑱 > [[Taur]] 𒋰𒈫 ≈ 𒋛  
 

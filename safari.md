@@ -1,4 +1,4 @@
-# safari  
+# safari
 
 𓊄 𓃀 𓂻 𓏭 | travel | safari  
 
@@ -40,3 +40,7 @@ sa'fahren = travel ⇔ separate depart bear(bore,born)
 
 𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | apo over quer עֲבָר avár +++ I18N off-ir fahr ++<<  
 𓂝 𓊪 𓂻 | traverse (a waterway), pass (by) | safari [[𒋗]] shu hyper < super  
+
+
+𓋴 𓐟 𓄿 𓎛 𓃃 𓄹 | toe | صباع رجل ṣobaʕ regl <> "Saiph" Orion's right foot. "sword of the giant"
+𓋴 𓐟 𓄿 𓎛 𓃃 𓂻 set foot on, arrive [[safari]]

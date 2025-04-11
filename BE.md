@@ -1,4 +1,6 @@
-# BE ⇔ [[bau]] ⇔ [[pro]]  
+# BE ⇔ [[bau]] ⇔ [[pro]]
+
+𓃹𓃺 𒁀𒋙𒌋  ba-šú-u [[be]] / [[sein]] bist (ge)wesen  
 
 𒅁𒁍𒌑 ib-bu-ú be  
 𒅁𒁀𒋛  ib-ba-si be/sei  
