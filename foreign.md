@@ -4,7 +4,7 @@ foreign
 [[𓏅]] foreigners @ front  
 𓏅 𓏏 𓅂 𓇾 𓈅 𓏤 | Southerners |  
 
-𓇥 𓂋 𓇥 𓂋 𓅱 𓀢 𓏥 𓀀 | stranger | 𒁽 gir5 Kurden criminals  
+𓇥 𓂋 𓇥 𓂋 𓅱 𓀢 𓏥 𓀀 | stranger | 𒁽 gir5 خَارِجِيّ ḵārijiyy Kurden criminals 
 𓂋 𓏲 𓏏 | outsider, stranger | ᶝrut ⇔ recruit rut > raus, "out" ⇔ draft?  
 
 

@@ -112,7 +112,7 @@ dim3 	𒈗  	don
 𓂧 𓈖 𓇋 𓅱 𓐡 | share, portion | donations  
 
 
-extend ≈ PIE *ten- (“to stretch”).  
+extend ≈ PIE °ten- (“to stretch”).  
 Ancient Greek τείνω (teínō) extend, strain  
 Sanskrit तनोति (tanóti) extend, continue  
 Old English þennan dehnen … : thrust control  

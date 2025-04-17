@@ -8,6 +8,14 @@ Lower Paleolithic & pre human [[archaic-inventions]]:
 
 Regular usage and cultural teansmission versus occasional opportunism  
 
+• Lomekwian : 
+Large stone tool with obvious traces of human processing. 
+It looks like a cutting board, but its exact purpose is not clear yet.
+unique production method, independent production style. 
+tools not highly processed 
+cut-marks on animal bones (debated)?
+completely distinguish Australopithecus from other primates
+
 **Hand axes** greatest invention of all time, unchanged for almost 2 My! :  
 • relativly easy to make, from many rock types, little maintenance  
 
@@ -39,7 +47,31 @@ Use of Hand axes (evolution!) :
 8. flake cores  
 9. retouches  
 
+Lower Paleolithic (c. 3.3 Ma – 300 ka)
+Middle Paleolithic (c. 300–50 ka)
+Upper Paleolithic (c. 50–12 ka)
+
+•	Mode 0: Lomekwi 3.3 Ma passive hammer/anvil (Kenya)
+•	Mode 1: Oldowan — 2.9-1.7 Mya - simple core-and-flake tools (Afro-Eurasia) to ~100–50 ka in China!
+•	Mode 2: Acheulean — 1.95–0.13 Mya - bifacially shaped tools (handaxes, cleavers) (Afro-Eurasia)
+•	Mode 3: Mousterian — 160-40 kya - prepared core techniques in NW Eurasia (e.g. Levallois spread)
+•	Mode 4: Aurignacian - 43-28 kya - and related — elongated flakes= blade-based industries (Europe)
+•	Mode 5: Microlithic - 35kya (Epipaleolithic) Gravettian (33-22 kya) …replaced Mode 1 in Australia!
+
 Acheulian flat axes and symmetry was useful for splicing wood!!  
+
+Specialized cultures of Acheulean (Homo erectus & Homo heidelbergensis)
+• Madrasian (1.5 Ma) (India)
+• Soanian (770–120 ka) (Pakistan)
+• Clactonian (424–400 ka) (England)
+• Mugharan (400–220 ka) (Levant!)
+• Micoquien (130-60 ka) Europe (Neanderthals)
+• Aterian (150-20 ka) North Africa
+• Ahmarian (46-20 ka) Levant
+• Sangoan analogous to the Mousterian (bone and antler picks )
+• Acheulo-Yabrudian complex
+• Fauresmith industry
+
 
 The modern day villages along the Sepik river in New Guinea continue to use tools that are virtually identical to hand axes to clear forest.  
 
@@ -92,7 +124,7 @@ Three different innovation events relating to **fire**:
 * c. 200 ka: **Glue** in Central Italy by neanderthals. More complicated compound adhesives developed by homo sapiens have been found from c. 70 ka Sibudu, South Africa and have been regarded as a sign of cognitive advancement.  
 * 170-83 ka: Animal hides as **Clothing** (among anatomically modern humans in Africa). Some other evidence suggests that humans may have begun wearing clothing as far back as 100,000 to 500,000 years ago.  
 * 164-47 ka: **Heat treating** of stone blades in South Africa.  
-* 135-100 ka: **Beads** in Israel and Algeria  
+* 135-100 ka: **Beads** in Israel, Morocco and Algeria  (much later South Africa)
 * 100 ka: Ostrich eggshells **bottles**, [crystal collection](https://www.sciencealert.com/someone-in-the-kalahari-collected-crystals-a-whopping-100-000-years-ago)  collect non-food seashells  
 * 100 ka: Compound **paints** made in South Africa  
 * 100 ka: structure: [series of sandstone blocks](https://ancientegyptonline.co.uk/paleolithic/) set in a semi-circle with a 180cm by 120cm oval foundation dug 30cm deep ƒ??  
@@ -135,6 +167,8 @@ Upper Paleolithic to Early Mesolithic
 * 28 ka: Phallus in Germany  
 * 26 ka: **Ceramic Figurines** in Europe. (not pottery)  
 
+Microlithic invention probably around Iran/Pakistan spread globally but only reached north america around 10 ka. *after* the Clovis already expanded south. 
+
 The following could be called proto-neolithic [[inventions]] since they constitute the beginning of farming, sedentarism, and domestication (dogs only):  
 
 * 25 ka: prehistoric **quern** 龙王产 Longwangchan !  
@@ -163,17 +197,33 @@ round houses have a diameter between three and six meters, and they contain a ce
 [aboriginal inventions](https://www.australiangeographic.com.au/topics/history-culture/2015/03/aboriginal-australian-inventions/) :  
 It is proven that the dingo was introduced around 4000 years ago so it's possible that other technologies are late arrivals:  
 Round stone buildings 1-2 m high "Bora rings, Gunyahs"  
-The boomerang  
+The boomerang throw stick (160m NOT coming back!) 
 Weirs and fish traps  
+spear & harpoon
+slept on bare earth (in warm season) 
+stone headed axes to cut bunbus (bent bark shelter) in monsun
+lundang stilt racks to sleep above fire:
+smoke as insect repellant
+leister (trident)
 fire Flint and fire drill  
 "Firestick farming" controlled burning  
 Water bag 'fridge'  
+honey chopping
+nut dough, wrapped and baked (≈bread)
 nets, clothing, baskets  
 grind seeds  
+initiation scars
+body of dead infant wrapped in paper left on platform to decompose
+spirit pole painted with initiation Moran (symbolic map)
+tortoise egg management (take 50%)
 ground edges on natural stone / glass tools  
 didgeridoo < proto-flutes  
+white ocre body paint & hair dye
 TOYS: attles, dolls, spinning tops, and balls, toy propellers out of strips of long leaves  
 game using spinning tops made from a rainforest gourd, beeswax, bark fibre and hardwood. ??  
+microliths and dingo arrived ≈ 5000 BP, 10% of DNA, vast genetic diversity
+
+Today 517,000, or 2.4 percent of Australians.
 
 Before the arrival of modern farmers, both Aboriginal Australians and Papuans engaged in forms of plant management that were sophisticated yet distinctively different from conventional agriculture.  
 
@@ -210,3 +260,21 @@ Around 6000 BC, Neolithic settlements appear all over Egypt. Studies based on mo
 
 
 [[Neolithic inventions]]  
+
+# Music
+• voice
+• laughter
+• immitation
+• clapping!
+• drum stick
+• wood drum
+• wooden flute
+• bone flute
+• horn flute
+• hide drum (late)
+• didgeridoo (made by ants)
+• harp
+…
+each tribe has own rhythm in Australia (≈anthem)
+
+dance

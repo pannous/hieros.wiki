@@ -309,3 +309,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𓈙 𓈖 𓍶 | ring | ᶴunazë  ᶴআঙুঠি aṅuthi [[reverse]] ?  
 
 𓋴 𓃹 𓈖 𓉿 𓂡 | open | <> ἀνοικτός anoiktós reverse
+
+𒅕𒁍  ir-bu | locust | אַרְבֶּה arbé  (straight forward!) <> 𒉅 BURU₅ [[reverse]]
