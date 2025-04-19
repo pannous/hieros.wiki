@@ -18,7 +18,7 @@
 [[𐁄]] DWO dad dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  
 𔔂𔔃𔔆𔔇𔔈𔔄𔔅 Anatolian Hieroglyphs  
 
-[Δ](δ) deltal 𒈦𒄘𒃼 dalla2 dala2 ‘thorn, pin, needle’ PIE  *dholg-o- ‘thorn, pin, needle’ 𒊑  
+[Δ](δ) deltal 𒈦𒄘𒃼 dalla2 dala2 ‘thorn, pin, needle’ PIE  *dholg-o-* ‘thorn, pin, needle’ 𒊑  
 
 d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
