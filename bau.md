@@ -73,7 +73,7 @@ bâtisseux builder
 ⇔ ben, bin … son, offspring  
 
 [[𓊅]] wohnen as verb: 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną.  (dwell) ☑ ⇔ ναίω [[bu]]naíō  
-[[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- “to wish, love”. [KF:doubtful/WTF] ⇔ dwell  
+[[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁-* “to wish, love”. [KF:doubtful/WTF] ⇔ dwell  
 
 
 𒀀𒂵  a-ga •ago "rear" #arkatu ≈  
@@ -90,4 +90,4 @@ bâtisseux builder
 𒅁𒉌𒌑 ib-ni-u ebenen- erbauen  
 𒅁𒉌𒌑 create  
 
-壁 bì 辟 bau wall 𡰪辛  bitter
+壁 bì 辟 bau wall 𡰪辛 辛 bitter (xīn) <> 𠂤 阝 *peɡ Proto-Tocharian *pəkənte* “hindering, obstacle”

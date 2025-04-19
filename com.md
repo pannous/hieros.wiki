@@ -9,7 +9,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [𓊃](𓊃) zam cym sym سَوِيًّا sawiyyan [[𓊃]] zusammen (iconic sys-symmetry and duplication)  
 [[𓋭]] 𓊃 𓏲 𓂡  ج م ع j-m-ʿ join, unite   ج م ر	ʒ-m-r	sammel! collect  
 [[𓋉]] #xm cym Khmn Khem=Min 𓋊 [[com]] con  
-[[𓊃]] [[SYN]] 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk sang sãndzi sangre ち chi ឈាម chiəm ...  
+[[𓊃]] [[SYN]] 𓊃𓈖[𓆑](𓆑)[𓂐](𓂐)𓏥 *snk* sang sãndzi sangre ち chi ឈាម chiəm ...  
 [[𓍿]] [[𓎀]] tau[[ma] > šama sīma@OEN ገመድ gämäd   σχοινί shoini  綱 ちな china 綱 つな tsuna ⇔ Strang, Saum (rope)  
 [[𓂧]] 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
 𓂧 𓋬 𓅓 𓆓 𓏛 | associate (with), join (someone), unite (lands) |  δym δyn ᵈjoin  
@@ -39,7 +39,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 [[𓇦]] [[𓇧]]  δέσμη désmi 𓂧 𓇦 𓌳 bundle of flax!  
 [[𓏠]] 𓈖 •Gemein common in 𓏠 𓈖 𓎂 𓎿 container …  
 [[𓋬]] accumulate ∑ compile 𓋬 𓂋 total 𓋬 𓂧 𓏏 𓇳  
-
+[[𓎟]] cwm "valley"
 
 𓎛𓈖𓂝 #hna ḫna ξύν! con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
 
@@ -54,7 +54,7 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 
 [[𔐟]]  
 
-# companion  
+# companion
 𜏥𜎂 zana žaná жана́ зан@Tajik gyne san 𓊃 𓏏 𓁐 zant жанчы́на žančýna Jeanne Jana ⇔ жаңа "new" "and"  
 
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | [[KIN]] … 𓅓 𓋴 𓁒 𓀀 Moses [[𓄟]] con-amigo… com-[[sophie]]r  
@@ -149,12 +149,12 @@ zai4 再  Zai#2 second    again/once more/re-/second/another  RE: 冉 rǎn
 带   dai4    δon dzone < SYN/TONG    band/belt/girdle/ribbon/area/zone/region/wear/carry/lead/bring/consists of/show/and  
 => dao, to …  
 
-# TONG / TAM > con / com > jam join  
+# TONG / TAM > con / com > jam join
 ضَمَّ ḍamma جَمَعَ jamaʕa  
 [[𓆎]] cιm < tim in 𓆎 𓅓 𓊃 𓎛 𓆊 timsah !  
 𒍑𒌓𒍝 uš-tam-za "gather" ∑𓊃  
 
-# HAM  
+# HAM
 համատեղել hamateġel combine > îmbina  
 
 
@@ -188,8 +188,8 @@ sinīeþe ― very gentle
 and / or … with **you**  
 [[KUM]] 𒆪𒌝 salam alai**kum** khém יכֶם < with [you](pronouns) !  
 
-syn vs sonder (ohne) *sundraz “isolated, particular, alone” सनितुर् sanitúr 𐬵𐬀𐬥𐬀𐬭𐬆 hanarə  
-syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundraz “isolated  
+syn vs sonder (ohne) *sundraz* “isolated, particular, alone” सनितुर् sanitúr 𐬵𐬀𐬥𐬀𐬭𐬆 hanarə  
+syn vs sine, sans absentia 不 ab “from, away from” + sum “I am” *sundraz* “isolated  
 
 𓋴 Strick   𓎛 𓆰 𓈖 𓋴 𓅪 constricted  
 
@@ -241,8 +241,8 @@ kъ(n) to, towards √con [[com]]
 
 𒆪𒄯𒊒 	ku-mur-ru com+more addition  
 
-# con κινέω kinéō gather ?  
-From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-European *key- (“to move, to impel”). Cognate with Ancient Greek κινέω (kinéō, “to set in motion, to arouse”), Latin cieō (“to set in motion, to summon”), Sanskrit च्यवते (cyavate, “to come forth, to fall down”), Albanian qoj (“to wake up”). Perhaps the original notion was "to summon", i.e. "to order someone to come" (cf. the parallel usage of English cite (“to summon (someone)”), from the cognate Latin root).  
+# con κινέω kinéō gather ?
+From Proto-Indo-European *key-d-*, a dental extension of the root Proto-Indo-European *key-* (“to move, to impel”). Cognate with Ancient Greek κινέω (kinéō, “to set in motion, to arouse”), Latin cieō (“to set in motion, to summon”), Sanskrit च्यवते (cyavate, “to come forth, to fall down”), Albanian qoj (“to wake up”). Perhaps the original notion was "to summon", i.e. "to order someone to come" (cf. the parallel usage of English cite (“to summon (someone)”), from the cognate Latin root).  
 
 𓈙 𓈖 𓆓 𓅱 𓏏 | loincloth | šnḏwt ⇔ ζῶμα zôma  
 

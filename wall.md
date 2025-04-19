@@ -13,6 +13,10 @@
 𓉔 حيط ḥēṭ حيط ḥayṭ ḥīṭ “wall” ⇔ hedge ⇔ hecke  
 𓉔 حيط ḥēṭ ⇔ 𓅱 𓂸 𓏏 cazzo  
 
+坞 wùˡ wall
+壁 bì 辟 bau wall 𡰪辛 baut bitter (xīn) <> 𠂤 阝 *peɡ Proto-Tocharian *pəkənte* “hindering, obstacle”
+垣 yuánᵗᵘ Wand
+
 𒂍𒋞 𓉨𓊊  
 
 [[𒋞]] GAR₈ [[𓉕]] gàrradh קִיר kir кереге kerege 𒂍𒋞 veggur #ᵛigāru சுவர் cuvar "wall" > سور sūr ⇔  𓉧𓉔 ⇔ guard  
