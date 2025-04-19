@@ -6,5 +6,5 @@
 [[𒀸]] ina  
 
 ⲛ ϧⲏⲧ⳼          prep. in, at, on; (of time) in, at, on; by, with  
-ϧⲉⲛ       prep. *DRIN in, at, on; (of time) in, at, on; by, with  
+ϧⲉⲛ       prep. *DRIN* in, at, on; (of time) in, at, on; by, with  
 [[𒅔]] ᶝin ⇔ ni 𒉌  

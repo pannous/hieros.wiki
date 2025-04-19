@@ -25,7 +25,7 @@
 
 𓐍 kār "round" @ Omotic / zūːrà-kībbí  
 
-vs [[scar]]  *krītaną “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
+vs [[scar]]  *krītaną* “to scratch; carve” kratos ⲕⲁⲧⲟⲥ 🇬🇷 water-wheel  
 
 𓍲 𓈖 𓏌 𓍶  Schnörkel ≈ [[circle]] 𒉿𒌀𒌅 	string, cord(el)  
 
@@ -73,7 +73,7 @@ Excessive PIE root *(s)ker “to cut” carve scar scrap scrape
 PIE √gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
 
 כ־ר־ך k-r-kh strudel, at sign (the symbol @) kraken क्रॅकन krĕkan кра́кен kráken  
-כָּרַךְ “to tie up, to warp, to bind” ⇔ kraken *krankaz (“crooked”)  
+כָּרַךְ “to tie up, to warp, to bind” ⇔ kraken *krankaz* (“crooked”)  
 
 # sphere
 𒊹 σφαῖρα sphaîra სფერო spero сфе́ра sféra  sfære  
@@ -104,7 +104,7 @@ Resulting in Unicode abcesses like
 
 δισκάριο diskário ≈ 2-circle !?  
 चक्र cakra चक्का cakkā  
-Proto-Indo-Iranian *čakrám  
+Proto-Indo-Iranian *čakrám*  
 Indonesian: cakram  
 Finnish: kiekko  
 Estonian: ketas  
@@ -146,8 +146,8 @@ PIE √kʷékʷlos •kʷérkʷr
 𓐍 𓂝 𓈍 ⲭⲗⲟⲙ, ϯⲭⲗⲟⲙ  
 
 𓍲 𓈖 𓏌 𓍶 | circle | עיגול ᵍigúl (𓈖 L !)  
-𓍲 𓈖 𓏌 𓍶 | *Kranz |  
-𓍲 𓈖 𓏌 𓍶 | *Schnur | σχοινίον = cord 𓍿 𓍶 𓊃  
+𓍲 𓈖 𓏌 𓍶 | *Kranz* |  
+𓍲 𓈖 𓏌 𓍶 | *Schnur* | σχοινίον = cord 𓍿 𓍶 𓊃  
 
 𓈙 𓈖 𓍶 | ring | Saum 𒄯 #semiri @Akkadian šà-mi; si-mi-it-tum @Elamite  
 𓈙 𓈖 𓍶 | ring | Strang στρογγύλος strongúlos ([[round]])  
@@ -415,7 +415,7 @@ kräftig ⇔ "rund" ?
 𓐍 𓊪 𓂋 𓂋 [[𓆣]]  
 Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning with /kaɾ/ mentioned at Persian  
 خرچنگ xarčang, “crab”  
-カニ kani 蟹 かに kani cancer < granchio < *kankros *karkros [[circle]] ⇔ таңқышаян (tañqışayan)  
+カニ kani 蟹 かに kani cancer < granchio < *kankros* *karkros* [[circle]] ⇔ таңқышаян (tañqışayan)  
 
 # grovel
 𒆸 kir₃ grovel 𓊌 stone (vs square !)  
@@ -423,11 +423,11 @@ Large family of words for shrimps, crayfish, [[scorpion]]s and crabs beginning w
 PIE √gʰel “round, spherical, stone” Kugel gɛɛlíí@Vai/Wolof  
 
 [[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE √gʰel  
-[[𓁹]] *köŕ “eye” ⇔ circle  
+[[𓁹]] *köŕ* “eye” ⇔ circle  
 [[𓁹]] 𒌋𒁵 gakkul "eyeball" Akk. kakkultu √guck √ocul √Kugel Auge eye  
 𒌋𒁵 [[𒌋]] [[𒁵]]  
 
- *gʰel “round, spherical, stone”  
+ *gʰel* “round, spherical, stone”  
 
 # Korb
 𓐍 𓎡 𓇥 𓎦  

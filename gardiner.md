@@ -526,7 +526,7 @@ N31|𓈐|Pass|path|road with shrubs||||‘rd pth rth |
 N32|𓈑|rish||lump of clay||R*TH,R*S||rsh rs |  
 N33|𓈒|sora|ore|grain, zero, ||||sr sra|  
 N33A|𓈓|three|3|trei.drai||DRA drei tre three tur||thra|  
-N34|𓈔|scale|tsa|ingot of metal|||Beil?|tsa *tza *ts tsc sc|  
+N34|𓈔|scale|tsa|ingot of metal|||Beil?|tsa *tza* *ts* tsc sc|  
 N34A|𓈕|Skalpa|chop|⇨ scab K6||||sch ch chop|  
 N35|𓈖|Noon|n |ripple of water|||now, nun, nous, ……||  
 N35A|𓈗|Meer|mar|Ozean||mar, mer, meer, mier?|antschmeer : einschmieren ☑||  
@@ -894,7 +894,7 @@ W19|𓏇|milk|mi|milk jug in net
 W20|𓏈|juice|jar|milk jug with leaf||jar|||  
 W21|𓏉|irvine|Wein|twin wine jars||jr ir.vine|||  
 W22|𓏊|Ho.beer|beer|beer jug: hol Bier!||eer beer|||  
-W23|𓏋|Her.ber|Herd|jar with handles|F34 𓄣 heart|herb herd herth bar ber pfer bur?< burn?|Ober *herbs Ampfer Herd hearth||  
+W23|𓏋|Her.ber|Herd|jar with handles|F34 𓄣 heart|herb herd herth bar ber pfer bur?< burn?|Ober *herbs* Ampfer Herd hearth||  
 W24|𓏌|Urne|urn|bowl||urn|||  
 W24A|𓏍|hour||three bowls||hourn hour|||  
 W25|𓏎|honour|ohne|combination of  W24 and  D54||honour|||  

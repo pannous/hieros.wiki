@@ -19,7 +19,7 @@ There is a continuum of regional ethnonyms in EHG territory:
 [Turk](Turk)  
 ★Thogha  
 [Sogdiana](https://en.wikipedia.org/wiki/Sogdia) [𓋹](𓋹)  
-*skuda  "archer" > [shoot](shoot) Scots 𓐮  
+*skuda*  "archer" > [shoot](shoot) Scots 𓐮  
 [Saka](Saka)  
 [Sachen](Sachen)  
 [Saxen](Saxen)  
@@ -29,7 +29,7 @@ There is a continuum of regional ethnonyms in EHG territory:
 ساکا  
 शक Śaka [𓋹](𓋹)  
 Σάκαι  
-Sai 塞 Old [Chinese](china): *sˤək  
+Sai 塞 Old [Chinese](china): *sˤək*  
 Iskuzai, or Askuzai  
 
 𓏏 𓅜 𓐍 𓏳 𓏳 𓀭 | horizon-dweller | Tocharier Tekher Tech… ? @ Bronze age collapse?  

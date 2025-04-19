@@ -7,7 +7,7 @@
 𓍲 𓈖 𓏏 √[[contra]]?  
 𓍲 𓈖 𓏏 𓀜 contradict ⇔ 𓈖 𓏏 anti  
 
-𓐍 𓈖  √[[contra]]?  *komteros [cum](com) + tra ⇔ intra extra  
+𓐍 𓈖  √[[contra]]?  *komteros* [cum](com) + tra ⇔ intra extra  
 𓐍 𓈖 𓆑 contra… combatant enemy  
 𓐍 𓈖 𓂧 𓂾 tread down @ ground counter  
 
@@ -69,7 +69,7 @@ EG||meaning|note
 𓆱 𓐍 𓏏 𓂻||retire, retreat, (re)turn, reverse  |cretire @ Krete? < contra(ire) ?  
 
 𓐍 𓏏 𓆑 𓁷 𓏤||in front of, in the presence of|κᾰτᾰ́ 𓆑 [[of]]/[[von]]  
-𓐍 𓏏 𓆑||enemy|χθρός cetervi *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet!  
+𓐍 𓏏 𓆑||enemy|χθρός cetervi *ḱétrus* शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet!  
 𓐍 𓏏 𓆑||enemy|opponent, contrahent, [[con]]+trahō “drag”  
 𓎡 𓏏 𓐍 𓏏 𓏛 𓀀 𓏥 others > 𓎡 𓏏 cetera etc ceteri 𓎡 𓇋 𓇋 > hetero > [[other]] …  
 𓎡 𓈖 𓏏 𓅪  𓏥 | dislike (of someone) |  contra …  

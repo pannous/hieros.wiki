@@ -13,7 +13,7 @@ Orion:Hunter (+constallation) Boeotia ↔ dog day death
 Orion:South (Finnural)  
 Arian:slave (Finnural)  
 Arion of Corinth:poet  kidnapping by pirates and miraculous rescue by dolphins  
-Arion poet invented drama [i.e. action] of tragedy, as Solon indicated in his poem entitled Elegies élegos ⋍ *words ++ erlesen  
+Arion poet invented drama [i.e. action] of tragedy, as Solon indicated in his poem entitled Elegies élegos ⋍ *words* ++ erlesen  
 Arion invented The dithyRamboc (Ancient Greek: διθύραμβος) was an ancient Greek hymn sung and danced in honor of Dionysus, the god of wine and fertility; the term was also used as an epithet of the god!  
 poetry in which the poet is the only speaker  
 they are like diviners or soothsayers* who also say many fine things, but do not understand the meaning of them.  
@@ -346,7 +346,7 @@ Kaffer كافر kāfir [cover] Disbeliever OK ↔ Kufru Chefre 𓆣 Cypern Coppe
 𒃲 (LÚ)GAL "superior, chief, highest ranking"  FlüGAL;) 𒈗  Lugal ↔ Gallu? ↔ šàr:sax?  
 Celtæ Getae Getæ Galli Gael Gaer German *gwer=man Gerrhus (Γέρρος German Mennonite culture) ... Germanii @ Sumer!  
 Ghatti Khattin  حسن (ḥ-s-n) gut/God, Ghut.sein !?!  ↔  GAL.UŠUM = gallu = "dragon"  
-Gathic Avestan the GATHAS!! by Zaratustra: four prayers gāθā ("hymn", "metre") Sansk gatha ↔ PII root *gā "to sing"  
+Gathic Avestan the GATHAS!! by Zaratustra: four prayers gāθā ("hymn", "metre") Sansk gatha ↔ PII root *gā* "to sing"  
 together++ gather begatten gæd “society, fellowship, union”! GOOD GOD!   gatter gate?  
 годенъ (godenŭ, “fitting, suitable”, Sanskrit गद्य (gádhya, “fitting, suitable”. gott '≠' hot  
 GOTT, GOD, GUD Yiddish: גאָט (got)… all the same, but Gothic: 𐌲𐌿𐌸 (guþ) :  
@@ -355,7 +355,7 @@ GIST jūst (gerecht) guþ gut gésir or gîte “lodging” gesir “to lie down
 OstroGoth ⋍ Greuthungi ⋍ Thervingi @ Phrygia ! Grätchen ƒ   Geats Gauts @  Götaland, Sweden ↔ Jütland?  
 Qatna Suteans Tadmar=Palmyra  
 Beowulf (8th–11th century) partially takes place among the Géatas. Goutai (Γούται in Greek) Götland Göthalandom  
-gaudi? Causa? Gutar *geutaną "to pour" Geto-Daco-Thracian Gutians@Godin Tepe 5200-2200 BC!! Gath Gaza Kas Kish? Kirs--  
+gaudi? Causa? Gutar *geutaną* "to pour" Geto-Daco-Thracian Gutians@Godin Tepe 5200-2200 BC!! Gath Gaza Kas Kish? Kirs--  
 Goat/Geiß ↔ Pan! jestuz ↔ Jesus Gethus Gott?  
 GER 𒈦𒄘𒃼Tiger ↔ Jaguar ↔ 虎门 Hǔmén Humen 2YellowLionManes 黄河 Huáng Hé  
 1631 garzen gar-zen' ⇦ 1629; an axe: ax.  
@@ -370,7 +370,7 @@ Gersten, Gern, Korn corn
 1419 gadowl gaw-dole'  or gadol {gaw-dole'}; ⇦ 1431; great			G'WL  
 1427 Gaddiy'el gad-dee-ale' ⇦ 1409 & 410; fortune of God; Gaddiel, an Israelite: Gaddiel.  
 1438 GADA` gaw-dah'  cut +++++++++ <<< !! √CUT! hew down, fell a tree; generally, to destroy anything:  
-1443 gadar gaw-dar'	↔ cut : guard +++ ⇨ garden, *gʰerdʰ I18N *gardas @SLAW  
+1443 gadar gaw-dar'	↔ cut : guard +++ ⇨ garden, *gʰerdʰ* I18N *gardas* @SLAW  
 
 
 The Sutean language[1] (Sutû) is mentioned by a clay tablet from the Middle Assyrian Empire, Emar  
@@ -398,7 +398,7 @@ Hatti:Hanna/Katharina Hittite Cat large/long-nosed Gott: Taru=Taur⋍Thor⋍Stor
 Անահիտ Анаити́да Anaītis Ἀναῗτις ܐܢܗܝܕ أَنَاهِيذ  𒇷  
 
 
-690 'ara' ar-aw'   lion;  a'raw vs a leon!  E22 𓃬 leou  ma*rw vs pa*rtw  
+690 'ara' ar-aw'   lion;  a'raw vs a leon!  E22 𓃬 leou  ma*rw* vs pa*rtw*  
 738 'ariy ar-ee' or () earyeh {ar-yay'}; a lion: (young) lion, + pierce (⇦ the margin).    ⇦ 717 (violence);  
 ARIER = PARTHER  
 IRANER = PERSER  
@@ -413,9 +413,9 @@ Sarasvati, the great Vedic Goddess, the Mother of Sanskrit and Wisdom (Vati)
 Tyrangítae=Tyragetae@Tyras sub-tribe of the Getae Thracians!! Thyssagetae, Massagetaen Μασσαγέται !!  
 Tyrangítae ↔ 'Ndrangheta = andragathía 'good men':) ἀνδρóς, andrós = man ἀγαθός agathós = good Agade stone  
 AgaThyrsi Thor Thyr Artur Tyran ...  
-theodisce = Deutsch *þeudōn “people” ↔ God.spells  
+theodisce = Deutsch *þeudōn* “people” ↔ God.spells  
 þurisaz Thor ⋍ Titan 𐌸 	þiu	THIUTHAN?" ᚦᛟᚾᚨᚱ Thunder Týr ≠ Tiw CANT BE Thingsus=Thing.Zeus↔Sphinx!?  
-Tīwaz  *deywós “god”. 𐍄𐌴𐌹𐍅𐍃 Tii, Old High German Zīon Gothic 𐍄𐌴𐌹𐍅𐍃 Theiss Thyssen vs Thor  
+Tīwaz  *deywós* “god”. 𐍄𐌴𐌹𐍅𐍃 Tii, Old High German Zīon Gothic 𐍄𐌴𐌹𐍅𐍃 Theiss Thyssen vs Thor  
 Thor= thunder&lightning Blitz und Donnerstag↔Tyr Mars↔Dienstag  !?  
 Wiederspruch  ᚦᛟᚾᚨᚱ↔Donner.tag↔Thor↔Þórr↔Zorn ≠? Wut:Wütend=Wotan=Odin ⋍?⋍ Tyr↔Mars↔Dienstag Thingsus  
 
@@ -486,7 +486,7 @@ WTF
 ᚦᛟᚾᚨᚱ ⋍ D .O  .N. A.R    Donner		dialectic again!!!  
 ᚦᛟᚾᚨᚱ ⋍ þ.shn .t.fa.r 		thunder  
 ᚦᛟᚾᚨᚱ ⋍ Po.sea.t. o.n		Poseidoᚱ		trialectic  
-Donar (runic þonar ᚦᛟᚾᚨᚱ), stemming from a Common Germanic *Þunraz (meaning "thunder"  
+Donar (runic þonar ᚦᛟᚾᚨᚱ), stemming from a Common Germanic *Þunraz* (meaning "thunder"  
 
 Lösung :  
 0) forget Tiw=Justice=Zeus=Jupiter ≠ Mars=Ares=Tyr  => Tiw≠Tyr  => Tiw=Thor	wiki wrong?  
@@ -495,13 +495,13 @@ Tyr : one Handed ↔ PAN one foot ↔ Άρης=Aryan=Aries
 Dienstag=Things.Tag=Mardi=Mars=Άρης=Aryan=Aries⋍PAN⋍'Tyr' Agni,Ingo =?= Tiw =?= ≠ Zeus⋍Juve=Jupiter=Petrus  
 Dienstag=zîes tag ?? ERROR  
 
-ultimately cognate to that of *Dyeus (cf. Dyaus), the reconstructed chief deity in Indo-European religion. It is assumed that Tîwaz was overtaken in popularity and in authority by both Odin and Thor at some point during the Migration Age, as Odin shares his role as God of war.[citation needed]  
+ultimately cognate to that of *Dyeus* (cf. Dyaus), the reconstructed chief deity in Indo-European religion. It is assumed that Tîwaz was overtaken in popularity and in authority by both Odin and Thor at some point during the Migration Age, as Odin shares his role as God of war.[citation needed]  
 
-Proto-Indo-European cognate with Ancient Greek Ζεύς (Zeús), Latin Iovis, Hittite 𒅆𒍑 (sius), Proto-Slavic *divъ (Old Church Slavonic дивъ (divŭ)), Sanskrit द्यु (dyú).  
+Proto-Indo-European cognate with Ancient Greek Ζεύς (Zeús), Latin Iovis, Hittite 𒅆𒍑 (sius), Proto-Slavic *divъ* (Old Church Slavonic дивъ (divŭ)), Sanskrit द्यु (dyú).  
 
 
 Teutonen! ↔ Titanen ↔ Kimbern! € Langobards  
-𐌸𐌹𐌿𐌳𐌰𐌽𐍃 (þiudans, “king” *þeudanaz ruler чужо́й (čužój, “stranger” OK  deutsch.  
+𐌸𐌹𐌿𐌳𐌰𐌽𐍃 (þiudans, “king” *þeudanaz* ruler чужо́й (čužój, “stranger” OK  deutsch.  
 Teutōnes, Teutōnī “the Teutons” PIE  *tewtéh₂ “people”,  
 ThyrRheni⋍Etruska Erythreian  
 Thracia Drachen Dragon Dacha Dahae@Bactria Cappadocia/Καππαδοκία 𐎣𐎫𐎱𐎬𐎢𐎣 Katpatuka ܩܦܕܘܩܝܐ  Կապադովկիա  
@@ -561,7 +561,7 @@ AXA, GERM, ... see Stems
 -apt -able, -ible, -abula -bula -bulum -bolism @ Latin / Persia   vs -haft -have -schaft  
 -al  
 -lich -lig -ly -like -alike -ig  
--heit -hi -haft -schaft *hab *have  
+-heit -hi -haft -schaft *hab* *have*  
 
 fröhlich frawalīkaz  
 Germanic/līką : body Lithuanian lygus  
@@ -717,7 +717,7 @@ Kermanshah Province : Godin Tepe,
 // Erz = Kupfer, Arsen arziz argon(silver) Earthen Ur.Tin Athen;)  
 // TIN العلبة al alabda abrelatas hojalata lata lead kalay vs blik plech blech plate !!! plumbum album  
 // tin : fig [Mal tina, Akk tittu, tinatu (fig-tree), Heb teena (fig), Syr thetha, Uga tnt (fig-tree), Phoen tyn (fig)] Per tin, Swa tini Arsenic al zirnykh الزّرنيخ ↔ taint ton dan  
-// *poura bahara : shine [Sem b-h-r, Akk bararu (flicker), barru (metal), JNA bhr, Amh berra (be bright), berr (silver), Uga brr (tin)] ↔ bar bright brilliant sil.ber Barren ↔ brennen !  
+// *poura* bahara : shine [Sem b-h-r, Akk bararu (flicker), barru (metal), JNA bhr, Amh berra (be bright), berr (silver), Uga brr (tin)] ↔ bar bright brilliant sil.ber Barren ↔ brennen !  
 // saphir 𓄤𓆑𓂋  fair! √glisten ssafihha : tin plate [ssafahha] ↔ shine  
 // funkeln?  
 // gold geld yellowd  
@@ -738,7 +738,7 @@ Alleman
 
 AXA ACHA AGA AKKA Orga Aѥa  
 		Erz=copper!! (↔Herodot?)  
-		N34		*TS = CHOP    𓈔	 𓈕  
+		N34		*TS* = CHOP    𓈔	 𓈕  
 		Arx-men 𓈔 Erz  
 		Arx-men 𓐮 Archer   𓂚    𓂛     𓈌  𓉼   𓉻  ↔ speer/Shboer-men: Bow-men  Sho-men  𓄝  
 		Arx-men  𓄑 Ärzte ↔  Ce'men Zeh, Zähn, Zählen, F34 𓄣 Hearth  ♡  
@@ -874,8 +874,8 @@ başur 		Süden
 
 Leute	↔geLeitete lauter laute Glocken-geläuterte Leder Leuchter ( 革 gé-mans) Leos lēode lēodans! ⇦> Llu-tans? Ju(piter)tans? ⇨ jews ↔ Lokus ?  
 ↔ Aleuadae Laudatio redhaired(phyrros) Kings @ Thessaly ↔ (cl)applaud:laut  
-From Old High German liutī, also liudī, from Proto-Germanic *liudīz “people”, from Proto-Indo-European *h₁lewdʰ- “man, people”. Compare Dutch lieden/luden/luiden "people", Old Norse lýðir “people” (whence Icelandic lýður), Old Saxon liudi, Old English lēode “people”, Gothic 𐌻𐌹𐌿𐌸𐍃 (liuþs), Russian люди (ljudi), Bulgarian люде (ljude). More at leod.  
-From Middle English leed, from Old English lēad “lead”, from Proto-Germanic *laudą “lead”, from Proto-Indo-European *lewdʰ- “lead”. Cognate with Scots leid, lede “lead”, North Frisian lud, luad “lead”, West Frisian lead “lead”, Dutch lood “lead”, German Lot “solder, plummet, sounding line”, Swedish lod “lead”, Icelandic lóð “a plumb, weight”, Irish luaidhe “lead”. Alternative etymology suggests the possibility that Proto-Germanic *laudą may derive from Proto-Celtic *loudom, from Proto-Indo-European *plow(d)- “to flow”. If so, then cognate with Latin plumbum “lead”. More at flow.  
+From Old High German liutī, also liudī, from Proto-Germanic *liudīz* “people”, from Proto-Indo-European *h₁lewdʰ- “man, people”. Compare Dutch lieden/luden/luiden "people", Old Norse lýðir “people” (whence Icelandic lýður), Old Saxon liudi, Old English lēode “people”, Gothic 𐌻𐌹𐌿𐌸𐍃 (liuþs), Russian люди (ljudi), Bulgarian люде (ljude). More at leod.  
+From Middle English leed, from Old English lēad “lead”, from Proto-Germanic *laudą* “lead”, from Proto-Indo-European *lewdʰ- “lead”. Cognate with Scots leid, lede “lead”, North Frisian lud, luad “lead”, West Frisian lead “lead”, Dutch lood “lead”, German Lot “solder, plummet, sounding line”, Swedish lod “lead”, Icelandic lóð “a plumb, weight”, Irish luaidhe “lead”. Alternative etymology suggests the possibility that Proto-Germanic *laudą* may derive from Proto-Celtic *loudom, from Proto-Indo-European *plow(d)- “to flow”. If so, then cognate with Latin plumbum “lead”. More at flow.  
 		↔ lui.to.iern   luthern⋍laterne lu=licht tern=dreh? torn⋍zug↔taun,draw↔dux,duco↔duck :(    ⋍therm  
 
 People	peepin' Brits   ⇨ pleō  BEAKER Kulture  
@@ -955,7 +955,7 @@ Alb,Elb,Alp:	albino weiss
 				Albanien (Wied!)  
 				WETTINER!! Belgien/Bulgarien/Großbritannien und Nordirland  ⇨  
 				Albert, Jessica Alba ☑  
-				Alba (Alban,Albian,Albion) ⇨ 1000*Albany != Albanien  
+				Alba (Alban,Albian,Albion) ⇨ 1000*Albany* != Albanien  
 				Saint Alban, the first British martyr / German martyr  
 				Alban hills of Rome, Italy ... On the summit was the sanctuary of Jupiter Latiaris  
 				Kingdom of Alba @ Scotia  
@@ -1016,7 +1016,7 @@ GAD↔CUT
 1419 gadowl gaw-dole'  or gadol {gaw-dole'}; ⇦ 1431; great			G'WL  
 1427 Gaddiy'el gad-dee-ale' ⇦ 1409 & 410; fortune of God; Gaddiel, an Israelite: Gaddiel.  
 1438 GADA` gaw-dah'  cut +++++++++ <<< !! √CUT! hew down, fell a tree; generally, to destroy anything:  
-1443 gadar gaw-dar'	↔ cut : guard +++ ⇨ garden, *gʰerdʰ I18N *gardas @SLAW  
+1443 gadar gaw-dar'	↔ cut : guard +++ ⇨ garden, *gʰerdʰ* I18N *gardas* @SLAW  
 √wall in or around: close up, fence up, hedge, inclose, make up (a wall), mason, repairer.  
 chadal chad cēdō@LAT! (leave) cease:chacer ⋍ chata' ↔ še.chasear = se.chase = chacer = lack ++  
 Cat...Fish Catsup guts  
@@ -1041,14 +1041,14 @@ groß-stare=größster!
 // PIE zend/sent   𓊄  
 // sole (of foot)   V13 𓍿  D58 𓃀  G43 𓅱  S33  𓋸  
 // sand sandal  
-// swastika 卐 sva.stöcker in 1870s replacing gammadion γαμμάδιον  Γ*4  
+// swastika 卐 sva.stöcker in 1870s replacing gammadion γαμμάδιον  Γ*4*  
 // The swastika was adopted as a standard character in Sanskrit. "卍" (pinyin: wàn)  
 // and as such entered various other East Asian languages, including Chinese script.  
 // In Japanese the symbol is called "卍" (Hepburn: manji) or "卍字" (manji).  
 
 ////////////////////////////////////////////////////////////  
 // PIE ƥoeđ 𓃀 b	 ⇨ ƥleɠ	Photo/Black/Fleck ⇨ shades  
-// PIE ƥes	𓋭 => ves,fes *ƥes 𓋭 ↔ 𓊃 δεσμ ?  
+// PIE ƥes	𓋭 => ves,fes *ƥes* 𓋭 ↔ 𓊃 δεσμ ?  
 // PIE bǔ bund 卜 𓇩 𓏜 𓇪 fix fasci 卐  
 // ⇨ PORT 𓂟 𓀋 𓉐 P O  ⇨ part 𓐝	𓐞  𓐛  𓐜 𓄂  
 // Fuß Ferse Fessel feed Füße fit feet feather 𓇋 Fieder Fetisch fahrt Pferd ⇨fare ⇨patr  
@@ -1121,11 +1121,11 @@ OTHER: (anoint-)ed one, appointed to, (+) arrow, + afflicted, age, X common, X c
 // φλόξ, φλογός a flame phlox phlux ⇨ leucht  
 flacker phlame flame  
 
-// <:> *ƥes 𓋭 𓊃 δεσμ desm 𓊃ζώνη FEST zu.sam ⇨ part  =>  
+// <:> *ƥes* 𓋭 𓊃 δεσμ desm 𓊃ζώνη FEST zu.sam ⇨ part  =>  
 // PIE √PRT part 𓐝	𓐞  𓐛  𓐜 𓉐  pard 𓄂  
 // partners participant particules  
 
-// *BRN 𓈞 Burn brenn Brandung Brunnen  
+// *BRN* 𓈞 Burn brenn Brandung Brunnen  
 //  ƥyrn:fire,pyre,burn,brenn,binth   𓊮  
 
 // PK,PNT,PNKT . ⇦     BAT  
@@ -1196,7 +1196,7 @@ g "𓊌" my_egyptian_dictionary.txt
 g "𓈙" my_egyptian_dictionary.txt  
 
 
-Farbe *farvō “colour”, *furhnō “a fish”	Yiddish: פֿאַרב (farb)		Estonian: värvus  
+Farbe *farvō* “colour”, *furhnō* “a fish”	Yiddish: פֿאַרב (farb)		Estonian: värvus  
     Ancient Greek: πέρκος (pérkos)	fleckig ↔ Flachs !		hawk!?!  ↔ pickel? pérk > pélk pelt Pelz ? Latin pellis Haut  
     Ancient Greek: πορκνός (porknós, “dark”	↔ pork schwarz schwein  porknós dorknós=darknes !!!  
     Ancient Greek: προκάς (prokás)	↔ roe deer, Cervus capreolus WTF  
@@ -1233,7 +1233,7 @@ pile		⇨viel,poly,fill... 匹 pǐ M35 𓇤 pile 疋 (⺪) pǐ piece of cloth / 
 
 Hase hasten asen=essen eaten iss it chase ham haben? sen sein  
 
-Bull>Baal,ball,ballist=throw,bola,bowl,boule,boccia,bullet,sball,spiel *spilą “dance” שפּיל (shpil) s'pile sich-volken=häufen flocken  
+Bull>Baal,ball,ballist=throw,bola,bowl,boule,boccia,bullet,sball,spiel *spilą* “dance” שפּיל (shpil) s'pile sich-volken=häufen flocken  
 spilian “to revel, play”. See speel ↔ spill drink  Old Scots spelare “acrobat, tumbler”  Old Scots speill “to climb” speel (dialect, Australia) To run. ↔ spring sprung sprint Sport @ Sparta?  
 
 Auster,N'auster=Norther,Easter,Oster,Wester,Austral,Astral,Osiris  
@@ -1255,7 +1255,7 @@ homonym chai-cattle/tea-kettle: TeeKessel ;) Teapot The Book of a Hundred Games 
 // ARX = BOGEN ↔ PRACT  
 
 ///////////////////////////////////////////////////////////////  
-// PRACT BRAC ⇦> ARXER! ⇨ RECHT,REX!	↔ brod !?! ↔ Patscher D32	Ph*TcH    𓂘   D34    𓂚    𓂛 => N27	Akher     𓈌  
+// PRACT BRAC ⇦> ARXER! ⇨ RECHT,REX!	↔ brod !?! ↔ Patscher D32	Ph*TcH*    𓂘   D34    𓂚    𓂛 => N27	Akher     𓈌  
 // 43 ἀγκάλη arm ἀgal REGAL ἀγκal archale <!> ARCHA ⋍ brach pract bragt ⋍ arm!  
 // PRACTELLE 𓂢   ⋍ branch 𓆱  ⋍ braquer ⋍ 𓀙 ☑ => fork  
 // ⇨ PR port parry parade parieren  
@@ -1284,7 +1284,7 @@ iiepar
 liver hepar  jepar lepar lepra?  
 
 cow vs bull WTF  
-*gʷōus "cattle" 	cow (< OE cū) 	Old Saxon kō, OHG chuo "cow" 	bōs (bovis) "cattle" boũs, Dor bõs (bo(w)ós) "cattle, cow  
+*gʷōus* "cattle" 	cow (< OE cū) 	Old Saxon kō, OHG chuo "cow" 	bōs (bovis) "cattle" boũs, Dor bõs (bo(w)ós) "cattle, cow  
 
 ewe	sheepe sheve ávi- "sheep" ↔ shave ... !  
 
@@ -1306,13 +1306,13 @@ aróō "I plow" < *H₂erH₃-oH₂, árotron "plow"	↔ ergo !
 amélgō "I milk"  
 múllō "I grind"	meal Mehl  
 méli (mélit-) "honey"	↔ melissa !	mildew honeydew  
-méthu "wine"		*médʰu "honey", "mead"" methyl  
+méthu "wine"		*médʰu* "honey", "mead"" methyl  
 háls (halós) "salt"  
 *seH₁- "to sow (seed)", *séH₁mn̥ "seed"  
-zugón "yoke"	↔ ZUG  vs *yugóm "yoke" Joch <<  
+zugón "yoke"	↔ ZUG  vs *yugóm* "yoke" Joch <<  
 
  *H₂enH₁- "to breathe"	ōþian opium?  
- *anþōjanã	an-feuern ;)  
+ *anþōjanã* an-feuern ;)  
  ánemos "wind" => LAT: anima "breath" ƒ !!! <<<<<<<<  animal OK!  
  ↔ FAN VEN !!!  
 
@@ -1397,7 +1397,7 @@ Hittite:llama: SPANISH ⋍⋍ Hittite IBERIA YA!!!! <<<<<<<<<<<<<<
 *dyēus, déiwos "sky, day, god" 	Tues-day (< OE Tīwes-dæġ lit. "day of Tīw") 	ON tīvar "gods", Týr "Tīw" (the war god) 	Iuppiter (Iovis), Old Latin Diū-piter (Diovis) "Jupiter"; diēs "day", deus, dīvus "god" 	Zdeús (Di(w)ós) "Zeus"  
 
 CON-FUSED:  
-*seH₂wol-, *sH₂un- "sun" 	sun (< OE sunne) 	sauil, sunnō "sun" 	sōl "sun" 	Homeric hēélios "sun" < *sāwélios  
+*seH₂wol-, *sH₂un- "sun" 	sun (< OE sunne) 	sauil, sunnō "sun" 	sōl "sun" 	Homeric hēélios "sun" < *sāwélios*  
 
 
 *meH₁ns- "moon, month" 	moon (< OE mōna), month (< OE mōnaþ) 	mēna "moon", mēnoþs "month" 	mēnsis "month" 	Att mḗn, Ion meis, Dor mḗs "month", mḗnē "moon"  
@@ -1405,7 +1405,7 @@ CON-FUSED:
 WTF  
 *dheǵhom- "earth" 			humus "earth" 	khthṓn (khthonós) "earth", khamaí "on the earth"  
 
-*wódr̥ (udéns) pl. *wédōr (udnés) "water" 	water (< OE wæter) 	watō (watins) "water" 	Umbrian utur "water", Latin unda "wave" 	húdōr (húdatos) "water"  
+*wódr̥ (udéns) pl. *wédōr* (udnés) "water" 	water (< OE wæter) 	watō (watins) "water" 	Umbrian utur "water", Latin unda "wave" 	húdōr (húdatos) "water"  
 wātar (wetenas) "water"  
 
 HITTITE: taru "tree" !!  
@@ -1417,18 +1417,18 @@ WTF VENT:
 *(s)neigʷh- "to snow" 	snow (< OE snāw < *snoigʷhos, snīwan "to snow" < *sneigʷhonom) 	snáiws "snow" 	nix (nivis) "snow", ninguō (ninguere) "to snow" 	nípha (acc.) "snow", neíphei "it snows"  
 
 PYR FIRE	bonfire WTF  
-*péH₂wr̥, pH₂unés "bonfire" 	fire (< OE fȳr < *fuïr) 	fōn (funins) "fire"; OHG fuïr (two syllables) < *puwéri 	Umbrian pir "fire" < *pūr, acc. purom-e "into the fire" < *pur- 	pũr (purós) "fire" 	pāru (pēru) "sun, fire" 		Czech pýř "glowing ash" 	OPrus pannu "fire" 		hur (hroy) "fire" < *pū̆r-, hn-oc̣ "furnace" < *pū̆n- 		A por, B puwar, puwār, pwār "fire" 	paḫḫur "fire"  
+*péH₂wr̥, pH₂unés "bonfire" 	fire (< OE fȳr < *fuïr) 	fōn (funins) "fire"; OHG fuïr (two syllables) < *puwéri* 	Umbrian pir "fire" < *pūr, acc. purom-e "into the fire" < *pur- 	pũr (purós) "fire" 	pāru (pēru) "sun, fire" 		Czech pýř "glowing ash" 	OPrus pannu "fire" 		hur (hroy) "fire" < *pū̆r-, hn-oc̣ "furnace" < *pū̆n- 		A por, B puwar, puwār, pwār "fire" 	paḫḫur "fire"  
 
 *leuk- "light, brightness" +++++++++++++  
 
 *per- "through, across, beyond"	far (< OE feorr)  
 *upér(i) "over, above"  
 *H₂ents WTF :  
-*antá  ()  
-*en "in"  
-*apó "away"  
+*antá*  ()  
+*en* "in"  
+*apó* "away"  
 
-*medos meso(s)  
+*medos* meso(s)  
 *medhyo- "mid, middle"  
 
 *maǵ- "big" !!! much !  
@@ -1437,11 +1437,11 @@ PYR FIRE	bonfire WTF
 
 lungar levis "light" elaphrós ↔ ?  
 
-*rot *ryt *rut *rat  
+*rot* *ryt* *rut* *rat*  
 ruber "red"  BAD LATIN!  
 
 alle ...  
-*alyos, *anyos "other"; ander *anteros "second"  
+*alyos, *anyos* "other"; ander *anteros* "second"  
 else (< OE elles); other (< OE ōþer) 	aljis, anþar "other" 	alius "other" 	állos "other"  
 ELSE!  
 
@@ -1539,7 +1539,7 @@ HEN LOLOLOL
 ??  
 *wet- "year", *per-ut- "last year" 	wether "castrated male sheep" (< OE weþer), 	OHG widar "male sheep", MHG vert "last year" ⇦ *per-ut-, ON fjorð "last year" ⇦ *per-ut- 	vetus (veteris) "old" 	(w)étos "year", pérusi "last year" 	vatsá-, vatsará- "year", par-út "last year" 	Sogdian wtšnyy (read wat(u)šanē) "old" 	OCS vetŭchŭ "old" 	OLith vẽtušas "old" 	MIr feis, Cornish guis "sow" < *wet-si- 	heru "last year" 	vit (pl. vjet) "year" 		witt- "year"  
 
-*wés-r̥, wes-n-és "spring" 		ON vár "spring" 	vēr "spring" 	(w)éar "spring" 	vasan-tá- "spring" 	Av vaŋri "in spring";; OPers ϑūra-vāhara- 	OCS vesna "spring" 	OPrus wassara "spring", Lith vasara "summer", pavasaris "spring", vėsu "cool" 	OIr errach "spring"< *ferrach < *wesr-āko-; OW guiannuin "in spring" < *wes-n̥t-eino- 	garun (garnan) "spring"< *wesr-  
+*wés-r̥, wes-n-és "spring" 		ON vár "spring" 	vēr "spring" 	(w)éar "spring" 	vasan-tá- "spring" 	Av vaŋri "in spring";; OPers ϑūra-vāhara- 	OCS vesna "spring" 	OPrus wassara "spring", Lith vasara "summer", pavasaris "spring", vėsu "cool" 	OIr errach "spring"< *ferrach* < *wesr-āko-; OW guiannuin "in spring" < *wes-n̥t-eino- 	garun (garnan) "spring"< *wesr-  
 
 gHIM: SNOW... ! +++  
 *ǵhyem-, ǵheim- "winter" 		ON gói "winter month" 	hiems "winter" 	kheĩma "winter" 	híma "winter" 	Av zyā̊ (acc. zyąm, gen. zimō) "winter" 	OCS zima "winter" 	OPrus zeima "winter", Lith žiema "winter" 	OIr gam "winter", gem-adaig "winter night"; OW gaem "winter" 	jiun "snow" 	Gheg dimën, Tosk dimër(ë) "winter" 		gimmanza "winter"  
@@ -1548,7 +1548,7 @@ gHIM: SNOW... ! +++
 *H₂eusōs "dawn/gold!?!", *H₂eus-tero- "east", *H₂euso- "gold" 	eastern (< OE ēasterne) 	ON austr "east" 	aurōra "dawn", aurum "gold" 	Doric āṓs "dawn" 	uṣā́ḥ (uṣásaḥ), acc. uṣā́sam "dawn" 	Av ušā̊ (ušaŋhō), acc. ušā̊ŋhǝm "dawn" 	OCS (j)utro "morning", vŭstokŭ "east" 	OPrus austra "dawn", auss "gold", Lith aušra "dawn", auksas "gold" 	OIr fāir "sunrise", W gwawr "dawn" < *wōsri- 	 ?os-ki "gold" 		 ?A wäs "gold"  
 
 
-*nokʷts (nekʷts) "night" 	night (< OE neaht, niht < *nokʷtis) 	nahts (nahts) "night" < *nokʷts 	nox (noctis) "night" 	núks (núktos) "night" 	nák (instr. pl. náktīḥ) "night" 		OCS noštĭ "night" 	OPrus nakts "night", Lith naktis "night" 	OIr i-nnocht, OW henoid "on this night" 		natë "night" 	A nktim "nightly", B nekciye "in the evening" 	nekuz (gen. sg.) "of evening"  
+*nokʷts* (nekʷts) "night" 	night (< OE neaht, niht < *nokʷtis) 	nahts (nahts) "night" < *nokʷts* 	nox (noctis) "night" 	núks (núktos) "night" 	nák (instr. pl. náktīḥ) "night" 		OCS noštĭ "night" 	OPrus nakts "night", Lith naktis "night" 	OIr i-nnocht, OW henoid "on this night" 		natë "night" 	A nktim "nightly", B nekciye "in the evening" 	nekuz (gen. sg.) "of evening"  
 
 
 Gjoibʰ  Kjifer jaiv jaw job зоб ↔ Käuen  
@@ -1566,7 +1566,7 @@ Phlumon' ⇨ lung 	↔ pneu ! ↔ Latin pulmō !
 Ancient Greek pleumōn, Sanskrit क्लोमन् (kloman), Lithuanian plaučiai, Latvian plaušas, Old East Slavic плюче (pljuče), Russian лёгкое (ljóxkoje), Old Prussian plauti, Latin pulmō, Serbo-Croatian pluća, Slovak pľúca, Czech plíce  
 
 Hart Kard Cor craidd Zor Zir zærd Ser sirt сердце  
-*ḱḗr 	heart 	Sanskrit hṛdaya, Avestan zərədā, Hittite karts, Lycian kride, Palaic kart-, Latin cor, Ancient Greek καρδία (kardia) English heorte/heart, Russian сердце (sérdce), Lithuanian širdis, Latvian sirds, Old Prussian seyr, Old Armenian սիրտ (sirt), Welsh craidd, Kamviri zâra, Irish cride/croidhe, Polish serce, Slovak srdce, German herza/Herz, Gothic hairto, Old Norse hjarta, Old Church Slavonic srĭdĭce, Macedonian срце (srce), Ossetian zærdæ, Pashto zrrë, Ormuri zli  
+*ḱḗr* 	heart 	Sanskrit hṛdaya, Avestan zərədā, Hittite karts, Lycian kride, Palaic kart-, Latin cor, Ancient Greek καρδία (kardia) English heorte/heart, Russian сердце (sérdce), Lithuanian širdis, Latvian sirds, Old Prussian seyr, Old Armenian սիրտ (sirt), Welsh craidd, Kamviri zâra, Irish cride/croidhe, Polish serce, Slovak srdce, German herza/Herz, Gothic hairto, Old Norse hjarta, Old Church Slavonic srĭdĭce, Macedonian срце (srce), Ossetian zærdæ, Pashto zrrë, Ormuri zli  
 
 garn/cord/Kordel  
 Latin hernia, Sanskrit hira, Ancient Greek khordē, Old Norse gǫrn, German garn/Garn, English gearn/yarn, Old Armenian ձառ (jaṙ), Macedonian црева (creva), Slovak črevo, Lithuanian žarna, Latvian zarna, Albanian zorrë, Hittite karat  
@@ -1675,7 +1675,7 @@ meiden mithe mystic? 沒 méi 昧mèi=hide  寐mèi=sleep 魔mó/魅mèi=Dämon 
 幂  mì		 	das Abdecktuch  
 谜  mí	 	 	das Mysterium / Geheimnis  
 <末 MO MEHL 米 mǐ Korn> 漠] mò 	 	 	die Wüste 末] mò 	 	 	der Staub  
-米  mǐ  *MAIS geschälte Körner (un-covered)	糜 mí mix,brei 末 mò mehl meal Mahl Müller Molke 磨] mò 	 	 	die Mühle  
+米  mǐ  *MAIS* geschälte Körner (un-covered)	糜 mí mix,brei 末 mò mehl meal Mahl Müller Molke 磨] mò 	 	 	die Mühle  
 Muschel mussels ↔ shell moustache  
 mulch mule mull mute murk murmur to mure muring = mauern  
 mūnitiō “a defence, fortification”  
@@ -1696,18 +1696,18 @@ munda=monde=erde (MUNU/MUT++) => wall? mure ⇨ mural Mauer 木 mù holz+lehm?
 Mound 𓇹 Mond Mental :  
 ► Terms derived from the PIE root *men- (think)  
 mind remind memory memnon  
-*mn̥-yé-tor (deponent yé-present) Celtic: *manyetor (see there for further descendants)  
+*mn̥-yé-tor (deponent yé-present) Celtic: *manyetor* (see there for further descendants)  
 Hellenic: *məňňómai? Ancient Greek: μαίνομαι (maínomai), μνάομαι (mnáomai)  
 Indo-Iranian: Indo-Aryan:  
 Sanskrit: मन्यते (mányate) Iranian:  
 Avestan: 𐬨𐬀𐬌𐬥𐬌𐬌𐬈𐬙𐬈 (mainiiete) Old Persian: 𐎶𐎡𐎴𐎹𐎠𐏃𐎹 (mainyāhay)  
 *me-món-e ⋍ *me-mn-ḗr (stative) *mon-éye-ti (causative)  
-Italic: *moneō Latin: moneō  
+Italic: *moneō* Latin: moneō  
 *mn-eh₂-sḱé-ti Ancient Greek: μιμνήσκω (mimnḗskō)  
-*mén-mn̥ ⋍ *mn̥-mén-s “understanding” Celtic: *menman (see there for further descendants)  
+*mén-mn̥ ⋍ *mn̥-mén-s “understanding” Celtic: *menman* (see there for further descendants)  
 Indo-Iranian: Indo-Aryan:  
 Sanskrit: मन्मन् (mánman) *mén-os ⋍ *mén-es- “mind”  
-*me-mn-os ⋍ *me-mn-es- Italic: *memnos  
+*me-mn-os ⋍ *me-mn-es- Italic: *memnos*  
 Latin: memor *mén-ti-s ⋍ *mn̥-téy-s “thought”  
 *mén-tro-m Indo-Iranian:  
 Indo-Aryan: Sanskrit: मन्त्र (mántra)  
@@ -1716,7 +1716,7 @@ Latin: mōnstrum *mn̥(s)-dʰh₁-
 Hellenic: Ancient Greek: μανθάνω (manthánō)  
 Indo-Iranian: Iranian:  
 Avestan: 𐬨𐬀𐬰𐬛𐬂 (mazdå) → English: Mazda  
-Slavic: *myslь Slavic: *mysliti Slavic: *myslěti Polish: myśleć “to think”  
+Slavic: *myslь* Slavic: *mysliti* Slavic: *myslěti* Polish: myśleć “to think”  
 Russian: мышление (myšlenije, “thinking”  
 Ancient Greek: ?Μοῦσα (Moûsa)  
 Latin: comminīscor, reminīscor, -monium Root[edit]  
@@ -1740,20 +1740,20 @@ Persian: مان (mân-), ماندن (mândan) Zazaki: menden
 
 Root[edit] *men- to stand out, to tower  
 Derived terms[edit] Category Terms derived from the PIE root *men- (stand out) not found  
-*mn̥-éh₁-ye-ti Italic: *menēō  
+*mn̥-éh₁-ye-ti Italic: *menēō*  
 Latin: (ē)mineō, (im)mineō, (prō)mineō *men-eh₂  
-Italic: *menā Latin: minae *men-to- Italic: *mentom  
+Italic: *menā* Latin: minae *men-to- Italic: *mentom*  
 Latin: mentum *món-tis ⋍ *mn̥-téy-  
 Indo-Iranian: Iranian: Avestan: 𐬨𐬀𐬌𐬙𐬌 (maiti-)  
-Italic: *monts  
+Italic: *monts*  
 Latin: mōns *mon-i-yo-  
-Celtic: *moniyos “mountain” Brythonic:  
+Celtic: *moniyos* “mountain” Brythonic:  
 Old Breton: monid “mountain” Breton: menez  
 Old Cornish: menit “mountain” Welsh: mynydd “mountain”  
 → Middle Irish: moned, monad (found only in Scottish toponyms) Scottish Gaelic: monadh  
-*mōn-i-yo- Germanic: *mōnijaz  
+*mōn-i-yo- Germanic: *mōnijaz*  
 Old Norse: mœnir “ridge of a roof” *mōn-éye-ti  
-Germanic: *mōnijaną Old Norse: mœna “to tower”  
+Germanic: *mōnijaną* Old Norse: mœna “to tower”  
 
 //////////////////////////////  
 𓈗 Məər MUCH MOOR(WET!)  
@@ -1795,7 +1795,7 @@ mutual ↔ me.dual
 <vs> MONO 1 NOM name  
 <vs> Moo 牧 mù weiden  
 mu ↔ stock analog: ... verstecken steck  
-昧mèi=hide ↔ *hut analog  
+昧mèi=hide ↔ *hut* analog  
 
 
 ///////////////////////////////  
@@ -1952,12 +1952,12 @@ ober = ob-vers ↔ auf-werts ↔ au-vertikal
 немецкий	vs герма́нский germansk  
 nemetzkic  
 deutsch  
-From немец (nemec), from немой (nemoj, “mute” нѣ́мецъ (ně́mec) (Pre-reform orthography)  Proto-Slavic *němьcь “foreigner, German”  
+From немец (nemec), from немой (nemoj, “mute” нѣ́мецъ (ně́mec) (Pre-reform orthography)  Proto-Slavic *němьcь* “foreigner, German”  
 
 
 //////////////////////////////////////////////////////  
 **************************************  
-*COP KOPF CEPhal  
+*COP* KOPF CEPhal  
 biceps caputh cephal (haupt,head ^^) Gipfel Gebail 𓎼 Giebel (bi)ceps 𓐍𓊪𓈙𓄗  
 princip! primceps capital Kapitel chapter concept kapieren cheops chop chef! kaputt 𓐍𓊪𓈙𓄗  
 copper Kopeken capitaler$ kaufen pokupát purchase  
@@ -1974,7 +1974,7 @@ Berg Burg
 pick⇨pig via picgbrēad “mast, pig-fodder” >< bigge “pigling” bog??  
 russian MORE: по- (po-) + често (često, “often” → почесто (počesto, “more often”  
 **************************************  
-VS *POKO PICO LITTLE russian по- (po-):  
+VS *POKO* PICO LITTLE russian по- (po-):  
 по- (po-) + спие (spie, “to sleep” → поспие (pospie, “to have some sleep, sleep a little”  
 pecu Pygmäe Pigment  
 
@@ -1988,7 +1988,7 @@ VS buggard, boggart (bug!! + ard) or boggard [bug:horrible/annoying]
 drunkard ↔ Trunkenbold !!  
 
 ////////////////////////////////////////////////////////////////////////////////  
-*CLAD *CLOS  
+*CLAD* *CLOS*  
 // κολά klaß close [lock up]  
 // clad clés κλεῖς claustrophobia Kloster close cloth  
 // Kloster: chastise, punish, glue, shorten, money-changer  
@@ -2065,7 +2065,7 @@ written characters, script   R8 𓊹𓌃𓂧𓏛𓏥
  chart <!!>script (cha)ritzen kratzen  
  ↔ Katze, Scharte, Scheide, chatte ↔  
 जर्त (jarta), जर्तु (jártu, “vulva” ↔ herd,cunt  
-*kelþaz “womb; fetus” ↔ Kelten? ---------  
+*kelþaz* “womb; fetus” ↔ Kelten? ---------  
 Danish kuld “brood, litter”  
 Icelandic kelta, kjalta “lap”,  
 *kindą, *kinþą, from Proto-Indo-European *ǵenh₁- “to give birth”, cognate with Dutch kind, Latin gēns and genus.  
@@ -2101,7 +2101,7 @@ schande, schinden, schaffen
 ŠÚ	U+122D9 𒋙	SHU2	 Schutz surface, Schuh!  Schur:schere?  
 SHU ŠU SU	𒋗	𒋗	𒋗	𒋗	CHEUr  th?	𒋗 Shu = 手 shǒu shou cheiro! HAND!  	su = sein 𓆑    𓋴 causative!!  
 
-gal	𒃲	GAL *GVER	*SE'R		*SEHR: šàr jar:𓎸 šer:Scherben ↔ share! 𒈗 'lugal'=SIR  
+gal	𒃲	GAL *GVER* *SE'R		*SEHR: šàr jar:𓎸 šer:Scherben ↔ share! 𒈗 'lugal'=SIR  
 
 
 Aa1   da.𓐍	KYR,GYR,Ӄo,Gu,Kh,qua,chr,ӄo,kr,g,δy,dg,ght,ck	dark=ker 𓐍 kerker...  歹 δǎi.mon δyγ/circle/gyro/kür/Kreis/dei=GOTT  
@@ -2219,7 +2219,7 @@ tradition dating the first games at 776 BC.
 
  S MOBILE  
 +++++++++++++  
-1) stem *(s)táwros, perhaps 'bison', gives Latin taurus and Old English steor (Modern English steer), both meaning 'bull'. Both variants existed side by side in PIE, with Germanic preserving both forms as *steuraz and *þeuraz respectively, but Italic, Celtic, Slavic and others all have words for 'bull' which reflect the root without the s. Compare also: Gothic stiur, German Stier, Avestan staora (cattle); but Old Norse þjórr, Greek tauros, Latin taurus, Old Church Slavonic turъ, Lithuanian tauras, Welsh tarw, Old Irish tarb, Oscan turuf and Albanian taroç.  
+1) stem *(s)táwros, perhaps 'bison', gives Latin taurus and Old English steor (Modern English steer), both meaning 'bull'. Both variants existed side by side in PIE, with Germanic preserving both forms as *steuraz* and *þeuraz* respectively, but Italic, Celtic, Slavic and others all have words for 'bull' which reflect the root without the s. Compare also: Gothic stiur, German Stier, Avestan staora (cattle); but Old Norse þjórr, Greek tauros, Latin taurus, Old Church Slavonic turъ, Lithuanian tauras, Welsh tarw, Old Irish tarb, Oscan turuf and Albanian taroç.  
 2)  The root *(s)teg-, 'to cover', has descendants English thatch (Old English þeccan), German decken 'cover', Latin tegō 'cover', but Greek stégō and Russian stog.  
 
 !! THE FACT THAT THERE IS NO CONSISTENCY ABOUT WHICH LANGUAGE GROUPS RETAIN THE S-MOBILE IN INDIVIDUAL CASES PROVES THAT IT IS AN ORIGINAL INDO-EUROPEAN PHENOMENON, AND NOT AN ELEMENT ADDED OR LOST IN THE LATER HISTORY OF PARTICULAR LANGUAGES!!  
@@ -2274,7 +2274,7 @@ Hittite: 𒉿𒀀𒋻 (wa-a-tar)
 Luwian: 𒉿𒀀𒅈𒊭 (wārsa)  
 Ancient Greek: ὕδωρ (húdōr) whyδor wasser  
 English: hydro- Greek: ύδωρ (ýdor)  
-aqua : Germanic *ahwō “water” Proto-Italic akʷā : akʷāsser? ↔ equator? æquator ⇨ equal or ⇦ ?  
+aqua : Germanic *ahwō* “water” Proto-Italic akʷā : akʷāsser? ↔ equator? æquator ⇨ equal or ⇦ ?  
 ↔ ēa@EN (stream, river) !! æ,EA @ AKAD  
 h₂ékʷeh₂ ;) The roots *h₂ep- “(body of) water” and *h₁egʷʰ- “drink” are probably unrelated.  
 1 OK 2 NO:Related!  
@@ -2284,14 +2284,14 @@ h₂ékʷeh₂ ;) The roots *h₂ep- “(body of) water” and *h₁egʷʰ- “d
     Lydian: 𐤨𐤬𐤱𐤰 (kofu, “water”  
     Palaic: [script needed] (aḫu-)  
 Tocharian: *yok- 'to drink'  
-*awjō “island”, *Skaþinawjō “Scania, Scandinavia”  
+*awjō* “island”, *Skaþinawjō* “Scania, Scandinavia”  
 
-white: From Middle English whit, hwit, from Old English hwīt, from Proto-Germanic *hwītaz (whence also West Frisian wyt, Dutch wit, German weiß, Norwegian hvit), from Proto-Indo-European *ḱweytos “bright; shine”. Compare Lithuanian šviẽsti “to gleam”, šviesa “light”, Old Church Slavonic свѣтъ (světŭ, “light”, свѣтьлъ (světĭlŭ, “clear, bright”, Persian سفید (sefid), Avestan 𐬯𐬞𐬀𐬉𐬙𐬀 (spaēta, “white”, Sanskrit श्वेत (śvetá, “white, bright”.  
+white: From Middle English whit, hwit, from Old English hwīt, from Proto-Germanic *hwītaz* (whence also West Frisian wyt, Dutch wit, German weiß, Norwegian hvit), from Proto-Indo-European *ḱweytos* “bright; shine”. Compare Lithuanian šviẽsti “to gleam”, šviesa “light”, Old Church Slavonic свѣтъ (světŭ, “light”, свѣтьлъ (světĭlŭ, “clear, bright”, Persian سفید (sefid), Avestan 𐬯𐬞𐬀𐬉𐬙𐬀 (spaēta, “white”, Sanskrit श्वेत (śvetá, “white, bright”.  
 se'vid: sichtbar  
 ↔ savoir?  
-From Middle English seen, from Old English sēon “to see, look, behold, perceive, observe, discern, understand, know”, from Proto-Germanic *sehwaną “to see”, from Proto-Indo-European *sekʷ- “to see, notice”. Cognate with West Frisian sjen “to see”, Dutch zien “to see”, Low German sehn, German sehen “to see”, Danish and Swedish se “to see”, and more distantly with Latin sīgnum “sign, token”, Albanian shih “look at, see” imp. of shoh “to see”.  
+From Middle English seen, from Old English sēon “to see, look, behold, perceive, observe, discern, understand, know”, from Proto-Germanic *sehwaną* “to see”, from Proto-Indo-European *sekʷ- “to see, notice”. Cognate with West Frisian sjen “to see”, Dutch zien “to see”, Low German sehn, German sehen “to see”, Danish and Swedish se “to see”, and more distantly with Latin sīgnum “sign, token”, Albanian shih “look at, see” imp. of shoh “to see”.  
 ↔  salvō “I save” ? --- mnop no  
-*sihwtiz  
+*sihwtiz*  
 From Proto-Indo-European *sekʷ- “to see, notice”. seek  
 sequo : follow <????>  
 Old Persian: 𐏃𐎧𐎠𐎶𐎴𐎡𐏁 (haxamaniš, “friendly mannered” <<  
@@ -2301,14 +2301,14 @@ Old Persian: 𐏃𐎧𐎠𐎶𐎴𐎡𐏁 (haxamaniš, “friendly mannered” <
 
 s'guilt Schuld  schelten? (be)scholten <schuld!  
 yield, (ver)gelten:Geld,Gild:Gold!! ǵʰelh₃- yellow;  
-No relation to *geldaną “to pay” WTF LOL  
+No relation to *geldaną* “to pay” WTF LOL  
 !=  
 ↔ shivering, zitter, jitter ↔ jolt  
 ↔ schaudern ,  shudder, schüdden, schütteln, judder↔jolt?,  
 shake ⇨ schaukeln ++ , shocken?, surge, shog (archaic) jolt, shake  
 shake ⇨ shock  
 -ƒ> choke ċēoce, ċēace “jaw, cheek”, see cheek.  Icelandic kok “throat”, koka “to gulp”. See also achoke.  
-<ƒ> cock ⇦ cuichun/chickhen  *kukkaz ONO?  
+<ƒ> cock ⇦ cuichun/chickhen  *kukkaz* ONO?  
 
 
 H898 גד  bâgad baw-gad'  
@@ -2367,7 +2367,7 @@ meðal = means medicine ↔ médaille Medallion  medalia “half a denarius” M
 
 mis⋍Mist⋍misery  
 ↔ mit+ ↔ summit↔sym<<  
-submit ↔ mitto “to send” Mission 𓂧 *mītō  
+submit ↔ mitto “to send” Mission 𓂧 *mītō*  
 mittō = mitteilen, dismiss, send: export ... EMIT  
 metre = put mettere meet  
 Mot = Word  
@@ -2496,23 +2496,23 @@ TEN(D) tziehn ↔ Proto-Indo-European *TEN- “to stretch, draw, hold”.
 tender, distend, intend (vorhalten), extend, pretend, contempt  
 atend, attend, attention, tend:tendieren(be drawn to/w) tendency catenative tent!^  
 alban:denda(compress) ↔ dense  
-Sihler traces the /d/ back to the ordinary present suffix -ye in position after *n (cf. offendō, dēfendō from *gʷʰen-ye-). Cognates include Ancient Greek τείνω (teínō), Sanskrit तनोति (tanóti) and Old English þennan.  
+Sihler traces the /d/ back to the ordinary present suffix -ye in position after *n* (cf. offendō, dēfendō from *gʷʰen-ye-). Cognates include Ancient Greek τείνω (teínō), Sanskrit तनोति (tanóti) and Old English þennan.  
 
 10 <?> From Middle English ten, tene, from Old English tīen, from Proto-Germanic *tehun, from Proto-Indo-European *déḱm̥t. Cognate with Scots ten, tene “ten”, West Frisian tsien “ten”, Saterland Frisian tjoon “ten”, North Frisian tiin “ten”, Dutch tien “ten”, German zehn “ten”, Swedish tio “ten”; and with Sanskrit दश (daśa), Persian ده (dah), Ancient Greek δέκα (déka), Albanian dhjetë, Latin decem, Irish deich, Serbo-Croatian deset. See also teen.  
 Dezimal duzend dick(celtic)  
 The use of ten to represent a perfect specimen derives from the practice of ranking items or people on a scale from 1 to 10.  
 
-ƒƒƒ From Middle English tenden, from Old English tendan “to kindle, set on fire” (usually in compounds ātendan, fortendan, ontendan), from Proto-Germanic *tandijaną “to kindle”, of unknown origin. Cognate with Danish tænde “to kindle”, Swedish tända “to kindle”, Gothic 𐍄𐌰𐌽𐌳𐌾𐌰𐌽 (tandjan, “to kindle”, Icelandic tendra “to ignite”, German zünden “to light, ignite, fire”. Related to tinder.  
+ƒƒƒ From Middle English tenden, from Old English tendan “to kindle, set on fire” (usually in compounds ātendan, fortendan, ontendan), from Proto-Germanic *tandijaną* “to kindle”, of unknown origin. Cognate with Danish tænde “to kindle”, Swedish tända “to kindle”, Gothic 𐍄𐌰𐌽𐌳𐌾𐌰𐌽 (tandjan, “to kindle”, Icelandic tendra “to ignite”, German zünden “to light, ignite, fire”. Related to tinder.  
 
 DUCK:  
-From Middle English *dukken, from Old English *ducan, *duccan “to duck”, related to Scots dulk “to duck”, Middle Dutch ducken “to duck”, Low German ducken “to duck”, German ducken “to duck”, Danish dukke, dykke “to dive”; a secondary verb akin to Middle English duken, douken “to duck, plunge under water, submerge”, from Old English *dūcan “to dip, dive, duck”, from Proto-Germanic *dūkaną “to dip, dive, bend down, stoop, duck”, probably from Proto-Indo-European *dʰewb- “deep, hollow” (whence Proto-Germanic *dūbaną “to dive”. Related also to Scots dook, douk “to bathe, drench, soak, baptise”, West Frisian dûke “to plunge, dive”, Dutch duiken “to dive, plunge, duck”, Low German duken “to duck, dive, stoop”, German tauchen “to dive, plunge, immerse, duck”, Swedish dyka “to dive, submerge”.  
+From Middle English *dukken, from Old English *ducan, *duccan* “to duck”, related to Scots dulk “to duck”, Middle Dutch ducken “to duck”, Low German ducken “to duck”, German ducken “to duck”, Danish dukke, dykke “to dive”; a secondary verb akin to Middle English duken, douken “to duck, plunge under water, submerge”, from Old English *dūcan* “to dip, dive, duck”, from Proto-Germanic *dūkaną* “to dip, dive, bend down, stoop, duck”, probably from Proto-Indo-European *dʰewb- “deep, hollow” (whence Proto-Germanic *dūbaną* “to dive”. Related also to Scots dook, douk “to bathe, drench, soak, baptise”, West Frisian dûke “to plunge, dive”, Dutch duiken “to dive, plunge, duck”, Low German duken “to duck, dive, stoop”, German tauchen “to dive, plunge, immerse, duck”, Swedish dyka “to dive, submerge”.  
 <!?!> duck duken ? dick! [mast Gans] Docht ↔ duck [fat/dive:tauchen] lead↔licht-- dux il duce  
 
 ↔ Albanian thuk “I press, thicken, make dense”, Old Irish tiug “thick” and Welsh tew “thick”.  
 
 DICK[de]  *þekuz. Compare Low German dick, Dutch dik, English thick, Danish tyk.  
 (zu)decken? duck ↔ Dackeln !  
-From Middle English thicke, from Old English þicce “thick, dense”, from Proto-Germanic *þekuz “thick”, from Proto-Indo-European *tegus “thick”. Cognate with Danish tik “thick”, Dutch dik “thick”, Faroese tjúkkur “thick”, German dick “thick”, Icelandic þykkur “thick”, Norwegian tykk “thick”, Saterland Frisian tjuk “thick”, Swedish tjock “thick”. Related to Albanian thuk “I press, thicken, make dense”, Old Irish tiug “thick” and Welsh tew “thick”.  
+From Middle English thicke, from Old English þicce “thick, dense”, from Proto-Germanic *þekuz* “thick”, from Proto-Indo-European *tegus* “thick”. Cognate with Danish tik “thick”, Dutch dik “thick”, Faroese tjúkkur “thick”, German dick “thick”, Icelandic þykkur “thick”, Norwegian tykk “thick”, Saterland Frisian tjuk “thick”, Swedish tjock “thick”. Related to Albanian thuk “I press, thicken, make dense”, Old Irish tiug “thick” and Welsh tew “thick”.  
 
 tough < thick  
 tough ⇔ taugen? ⇔ tragen?  
@@ -2818,7 +2818,7 @@ Taler  beides Lügen!!!
     (vulgar) cunt, cunny (obscene word for the vulva ↔ Wolle Wolf  
     cuneus “wedge” <ƒ> cut ↔ PIE √(s)ker- “to cut” "gash, slit."  
     (vulgar) female pudendum, pubic hair  
-    Proto-Indo-European *kutnos “cover”, cognate with cutis “skin”. The metaphor is identical to the one connecting Latin vulva and English hull, albeit from a different Indo-European root.  
+    Proto-Indo-European *kutnos* “cover”, cognate with cutis “skin”. The metaphor is identical to the one connecting Latin vulva and English hull, albeit from a different Indo-European root.  
     vǫlva or völva vala female shaman and seer in Norse religion : fjǫlkunnig viel-kundig  
     Ma.Thematik kundig  
 
@@ -2826,7 +2826,7 @@ wing fang feing 飞 fēi Feind? fly faux falx falsch 非 fēi	 Fehler   肺 fèi
 
 jagen		chassen 𓃹 ↔ cherche 𓎛𓎛𓏮𓂻  𓆓𓂝𓂋𓐣𓏜  search 𓆱 charge arch  𓋴𓂚𓂡 vie=wett'eifern  
 
-𐎱𐎢𐏂			P*ses	'puça'𐏂!?! bursa Bursche ⋍ 'skin/sack'? son!   sisterƒ     𐎱PA.𐏁SHA.𐏂SSA vs pasha : head! vs  
+𐎱𐎢𐏂			P*ses* 'puça'𐏂!?! bursa Bursche ⋍ 'skin/sack'? son!   sisterƒ     𐎱PA.𐏁SHA.𐏂SSA vs pasha : head! vs  
 βύρσα purse:skin 'Bär*'? ↔ purchase burse purse Börse portemonai !! ++ ↔ bolsa polster @ Sami!  
 βύρσα	pension ↔ hide Häute : hut Häuser !!  
 Burschenschaft = Burse = Butze (Heim!) gemeinsame Börse? putzen! verputzen Besen↔ base burse  
@@ -2834,7 +2834,7 @@ Burschenschaft = Burse = Butze (Heim!) gemeinsame Börse? putzen! verputzen Bese
 vs Busch Büschel Buschel Bürzel 𓅭 !! Brezel?  >>> pension Bund band? <<< <pun> wohn?  
 búrsa <=> Sack skin schien ___? ↔ schön shine? Saxen @ HyperBoreal ? ↔ Buren? Bursche 'Bäuerchen'???  
 
-arz    worth, *vErz ++  ↔ kaspi  
+arz    worth, *vErz* ++  ↔ kaspi  
 
 
 
@@ -2877,7 +2877,7 @@ E31 𓃶 𐁁𐀼='aigan hagia gαίγαn 𓃶 𓃙𓃚 ghœth/goat/Geißan �
 
 
 ALL LANGUAGES NEED CORRECTING!   𐏃 H⇨SH!   אֲ HEL⇨PHAL PHAIN Shine !  
-*𐏃𐎶𐎠𐎼𐎣𐎼 (*hammārakara-) ↔ MERKUR Merker ↔ Maroko?  
+*𐏃𐎶𐎠𐎼𐎣𐎼* (*hammārakara-) ↔ MERKUR Merker ↔ Maroko?  
     bookkeeper, accountant  
     Middle Persian: 𐭧𐭬𐭠𐭫𐭪𐭫𐭩 (ḥmʾlkly [hammārgar]), 𐭠𐭬𐭠𐭫𐭪𐭫𐭩 (ʾmʾlkly [āmārgar], “chief fiscal officer”  
         Persian: آمارگر (âmârgar)  
@@ -2889,8 +2889,8 @@ ALL LANGUAGES NEED CORRECTING!   𐏃 H⇨SH!   אֲ HEL⇨PHAL PHAIN Shine !
     → Parthian: 𐭀𐭇𐭌𐭓𐭊𐭓 (ʾḥmrkr)  
         → Classical Syriac: ܐܗܡܪܐܓܪ (ʾhmrʾgr)  
 
-*U DeUs Zeus Urta+Arthur Taru=Taur=Thor=Storm!  
-*M MARSa ♂  
+*U* DeUs Zeus Urta+Arthur Taru=Taur=Thor=Storm!  
+*M* MARSa ♂  
 Gaian Gian Gen Jana Diana TheaNacht  
 Diana Dianight TheaNyx vs DioNys 𓐍 mnoon! Tanis@Tunis⋍Phønix vs Dennis Don Dama dämmer 𓐍  
 Anahid Dianna't TheaNatta 𒈲𒈶 Otter autre? Ninanna Hannah@Hatti Theanaid Tanis@Tunis⋍Phønix  
@@ -2943,9 +2943,9 @@ U'U𒌋 CRUH u.= und!  𒌋= 𒅇↔𒌑=šam/u.⋍xwamn=sleep=𒅇= EYE+SHEEP!!
 UT UnD con  𒌋 hole ↔ 𐎫TA,TUM:ten 10 𒌋𒇻↔ 𒊹𒊮⋍𒄮⋍𒐼   CruMa:𓐍𓅓𓎡 Uhu Lahm!  lu2-u3 = other  
 ↔  
 ham [hm I = M, N ] also; same; v. l).  
-*hamn	*schamon? 𒄯!! SHAM/HRAM: Schaf/Ram Sahne/Rahm vs Siramis  
+*hamn* *schamon? 𒄯!! SHAM/HRAM: Schaf/Ram Sahne/Rahm vs Siramis  
 ❤️ḫaMUR𓏇 KÍN:con,ḫam𓏇 +++ → ḥalīb𓏇 مثل  
-♡AR.MUR𓏇 ++ KÍN	𒄯	𒄯	𒄯	𒄯	❤️ḫaMUR𓏇 KÍN:con,ḫam𓏇 +++ → ḥalīb𓏇 مثل	1) same simil𓏇 mwie'like مثل mipthl maid magt Magd 𓏇 2) ḫar:heart?  *ḫur:whore	 ḥalīb𓏇 hoeb ♡  lieb → Kalb Lab!    𒆠KI Kin𒄯UR:Amur♡𒈹 Gaia  *hamn *schamon? SHAM/HRAM Sahne/Rahm@PERSIA!!  
+♡AR.MUR𓏇 ++ KÍN	𒄯	𒄯	𒄯	𒄯	❤️ḫaMUR𓏇 KÍN:con,ḫam𓏇 +++ → ḥalīb𓏇 مثل	1) same simil𓏇 mwie'like مثل mipthl maid magt Magd 𓏇 2) ḫar:heart?  *ḫur:whore	 ḥalīb𓏇 hoeb ♡  lieb → Kalb Lab!    𒆠KI Kin𒄯UR:Amur♡𒈹 Gaia  *hamn* *schamon? SHAM/HRAM Sahne/Rahm@PERSIA!!  
 hamih: harmony....  
 
 
@@ -2968,7 +2968,7 @@ value (n) arzanigih, arz, arzisn, arzomandih, wahāg.    : ERZ™ ↔ wert worth
 nature Cihr(ag) 𓇑𓇑𓇓 gohr(ag); ciyunih; xem, xog. Geo Gaia ↔ Geon Gene!  
 essence cihr(ag), gohr(ag),  core +++ !! ↔ Ore: Erz! ↔ kura cure quartz kyria <<<<<<<<<<<  
 good-natured nek-gohr ?  
-jewel gohr. << *Ohr 𓄔 ≠ core ↔ Ore: Erz!  
+jewel gohr. << *Ohr* 𓄔 ≠ core ↔ Ore: Erz!  
 lineage gohr(ag). ↔ gon@GR ↔ gborn  Göre Geratology  
 => physicist gohrag-danag. physics cihr-snasih.  
 stem wan, (bun); v. stalk. <<< WAN VAN ... !!! <<<<<<<<<< Stämme !! +++  
@@ -3011,7 +3011,7 @@ ti-de-ma i-du-ú  ⋍ know
 idee, edû, edu ↔ education! ↔ ēdūcō 	I lead (pull)  
 
 
-lion   E22 𓃬 leou *rw  
+lion   E22 𓃬 leou *rw*  
 690 'ara' ar-aw'   lion;  a'raw vs a leon!  
 738 'ariy ar-ee' or () earyeh {ar-yay'}; a lion: (young) lion, + pierce (⇦ the margin).    ⇦ 717 (violence);  
 ARIER = PARTHER  
@@ -3038,7 +3038,7 @@ GAD : GOOD GOD !!!!! +++
 1419 gadowl gaw-dole'  or gadol {gaw-dole'}; ⇦ 1431; great			G'WL  
 1427 Gaddiy'el gad-dee-ale' ⇦ 1409 & 410; fortune of God; Gaddiel, an Israelite: Gaddiel.  
 1438 GADA` gaw-dah'  cut +++++++++ <<< !! √CUT! hew down, fell a tree; generally, to destroy anything:  
-1443 gadar gaw-dar'	↔ cut : guard +++ ⇨ garden, *gʰerdʰ I18N *gardas @SLAW  
+1443 gadar gaw-dar'	↔ cut : guard +++ ⇨ garden, *gʰerdʰ* I18N *gardas* @SLAW  
 √wall in or around: close up, fence up, hedge, inclose, make up (a wall), mason, repairer.  
 chadal chad cēdō@LAT! (leave) cease:chacer ⋍ chata' ↔ še.chasear = se.chase = chacer = lack ++  
 
@@ -3052,19 +3052,19 @@ Derived terms
 ► Terms derived from the PIE root *gʰerdʰ-  
 
     *gʰerdʰ- (root present)  
-        Germanic: *gerdaną “to gird” (see there for further descendants)  
+        Germanic: *gerdaną* “to gird” (see there for further descendants)  
     *gʰr̥dʰ-yé-ti (ye-present)  
-        Germanic: *gurdijaną “to gird” (see there for further descendants)  
+        Germanic: *gurdijaną* “to gird” (see there for further descendants)  
     *gʰórdʰ-os[1][2][3][4]  
-        Albanian: *garda  
+        Albanian: *garda*  
             Albanian: gardh “fence”  
-        Balto-Slavic: *gardas “enclosure”  
+        Balto-Slavic: *gardas* “enclosure”  
             Latvian: gãrds  
             Lithuanian: gar̃das “pen, enclosure”  
-            Slavic: *gȏrdъ “town, city” (see there for further descendants)  
+            Slavic: *gȏrdъ* “town, city” (see there for further descendants)  
             → Mordvinic:  
                 Erzya: кардас (kardas, “yard”  
-        Germanic: *gardaz (see there for further descendants)  
+        Germanic: *gardaz* (see there for further descendants)  
         Tocharian:  
             Tocharian B: kerccī “palace” (< *gʰórdʰijo)  
     *gʰr̥dʰ-ós  
@@ -3085,9 +3085,9 @@ Derived terms
                     → Elamite: [script needed] (kurtaš)  
                 Persian: کرت (kart, “plot, field, patch”  
     *gʰerdʰ-eh₂  
-        Germanic: *gerdō “girdle” (see there for further descendants)  
+        Germanic: *gerdō* “girdle” (see there for further descendants)  
     *gʰr̥dʰ-el-os  
-        Germanic: *gurdilaz “girdle” (see there for further descendants)  
+        Germanic: *gurdilaz* “girdle” (see there for further descendants)  
     *ǵʰer-  
 
 1444 geder,gader ... gheh'-der  Gatter, Gitter, cote  
@@ -3107,11 +3107,11 @@ con syn sym han ham ... hUnd hAnd hemp
 by contraction ⇦ √gather;?? <<<  
  assemblage; used only adverbially also, even, yea, though; often repeated as correl. both...and: again, alike, also, (so much) as (soon), both (so)...and , but, either...or, even, for all, (in) likewise (manner), moreover, nay...neither, one, then(-refore), though, what, with, yea.  
 
-CHEIR <𓂧?> CHEIND *shyond ?  
+CHEIR <𓂧?> CHEIND *shyond* ?  
 chain 𓂧 CHEIN 𓂧SYN SAM SEIEN SHAM HAM HA'EN HAVE HABEN  
 scharm harm arm	𓂣	↔ schere scar ↔ harm?  
 
-			1) *shyond hand h& 🖖 ⇨ 汉 HÀN han ham con syn sym sein … 𐤉 yod 又 yòu 手 shǒu schutz schande schame schinden schund  
+			1) *shyond* hand h& 🖖 ⇨ 汉 HÀN han ham con syn sym sein … 𐤉 yod 又 yòu 手 shǒu schutz schande schame schinden schund  
 𓂧  δer ⇨  𓂨  δen incense scent send sharen scharren scharm harm arm	𓂣 ≠ 𓂢  
 V16 𓎂⋍𓎃 sy/zuShaman/sammeln/∑™ 𓎂⋍𓎃⋍𓊃 Asyut 𓎂𓅱𓏏𓊖  shu Charmn 𓎃𓎂𓎅𓐡  
 yacht yard arms  𓋴𓎼𓂋𓍅𓆱𓏥  
@@ -3275,7 +3275,7 @@ Kaffer كافر kāfir [cover] Disbeliever OK ↔ Kufru Chefre 𓆣 Cypern Coppe
 𒃲 (LÚ)GAL "superior, chief, highest ranking"  FlüGAL;) 𒈗  Lugal ↔ Gallu? ↔ šàr:sax?  
 Celtæ Getae Getæ Galli Gael Gaer German *gwer=man Gerrhus (Γέρρος German Mennonite culture) ... Germanii @ Sumer!  
 Ghatti Khattin  حسن (ḥ-s-n) gut/God, Ghut.sein !?!  ↔  GAL.UŠUM = gallu = "dragon"  
-Gathic Avestan the GATHAS!! by Zaratustra: four prayers gāθā ("hymn", "metre") Sansk gatha ↔ PII root *gā "to sing"  
+Gathic Avestan the GATHAS!! by Zaratustra: four prayers gāθā ("hymn", "metre") Sansk gatha ↔ PII root *gā* "to sing"  
 together++ gather begatten gæd “society, fellowship, union”! GOOD GOD!   gatter gate?  
 годенъ (godenŭ, “fitting, suitable”, Sanskrit गद्य (gádhya, “fitting, suitable”. gott '≠' hot  
 GOTT, GOD, GUD Yiddish: גאָט (got)… all the same, but Gothic: 𐌲𐌿𐌸 (guþ) :  
@@ -3284,7 +3284,7 @@ GIST jūst (gerecht) guþ gut gésir or gîte “lodging” gesir “to lie down
 OstroGoth ⋍ Greuthungi ⋍ Thervingi @ Phrygia ! Grätchen ƒ   Geats Gauts @  Götaland, Sweden ↔ Jütland?  
 Qatna Suteans Tadmar=Palmyra  
 Beowulf (8th–11th century) partially takes place among the Géatas. Goutai (Γούται in Greek) Götland Göthalandom  
-gaudi? Causa? Gutar *geutaną "to pour" Geto-Daco-Thracian Gutians@Godin Tepe 5200-2200 BC!! Gath Gaza Kas Kish? Kirs--  
+gaudi? Causa? Gutar *geutaną* "to pour" Geto-Daco-Thracian Gutians@Godin Tepe 5200-2200 BC!! Gath Gaza Kas Kish? Kirs--  
 Goat/Geiß ↔ Pan! jestuz ↔ Jesus Gethus Gott?  
 GER 𒈦𒄘𒃼Tiger ↔ Jaguar ↔ 虎门 Hǔmén Humen 2YellowLionManes 黄河 Huáng Hé  
 1631 garzen gar-zen' ⇦ 1629; an axe: ax.  
@@ -3299,10 +3299,10 @@ Gersten, Gern, Korn corn
 1419 gadowl gaw-dole'  or gadol {gaw-dole'}; ⇦ 1431; great			G'WL  
 1427 Gaddiy'el gad-dee-ale' ⇦ 1409 & 410; fortune of God; Gaddiel, an Israelite: Gaddiel.  
 1438 GADA` gaw-dah'  cut +++++++++ <<< !! √CUT! hew down, fell a tree; generally, to destroy anything:  
-1443 gadar gaw-dar'	↔ cut : guard +++ ⇨ garden, *gʰerdʰ I18N *gardas @SLAW  
+1443 gadar gaw-dar'	↔ cut : guard +++ ⇨ garden, *gʰerdʰ* I18N *gardas* @SLAW  
 
 
-Eis 		*galeiδ galacio [лед led] jalida = ice gelatine gleit glatt glitsch gloss  
+Eis 		*galeiδ* galacio [лед led] jalida = ice gelatine gleit glatt glitsch gloss  
 
 
 Persian -vīl	-ville, villa, village German viel Volk  
@@ -3415,7 +3415,7 @@ Flug	-	Fluch	wegen Auguren?
 
 runes - Raunen (whisper)  
  In Old Irish Gaelic, the word rún means "mystery", "secret", "intention" or "affectionate love." Similarly in Welsh and Old English, the word rhin and rūn respectively means "mystery", "secret", "secret writing", or sometimes in the extreme sense of the word, "miracle" (gwyrth)  
-  The root run- can also be found in the Baltic languages, meaning "speech". In Lithuanian, runoti means both "to cut (with a knife)" and "to speak".[3] According to another theory, the Germanic root comes from the Indoeuropean root *reuə- "dig".[4] The Finnish term for rune, riimukirjain, means "scratched letter".[5] The Finnish word runo means "poem" and comes from the same source as the English word "rune"; it is a very old loan of the Proto-Germanic *rūnō ("letter, literature, secret")  
+  The root run- can also be found in the Baltic languages, meaning "speech". In Lithuanian, runoti means both "to cut (with a knife)" and "to speak".[3] According to another theory, the Germanic root comes from the Indoeuropean root *reuə- "dig".[4] The Finnish term for rune, riimukirjain, means "scratched letter".[5] The Finnish word runo means "poem" and comes from the same source as the English word "rune"; it is a very old loan of the Proto-Germanic *rūnō* ("letter, literature, secret")  
 
 beer barley  
 
@@ -3469,7 +3469,7 @@ Kapitel ⇔ Kopf
 𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | ҫулҫӑ śulś̬ă- 𓊪𓏏𓆰  
 
 Definative reanalysis between  
-* bud bouton botão *bottōnem (button,pimple) бөрө börö  
+* bud bouton botão *bottōnem* (button,pimple) бөрө börö  
 * botany, plant, phyth, βοτάνη (botánē, “herb, pasture”  
 * Blatt पत्ता pattā पत्ती pattī (Blatt,phyth) πέταλον pétalon φύλλον phúllon foliage (bio?)  
 * 𓃀𓏏𓆸, 𓃀𓏏𓆹, 𓊪𓏏𓆰 पद्म padma পদুম podum бадма badma (lotus) !  

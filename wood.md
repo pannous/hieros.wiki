@@ -97,7 +97,7 @@ https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps
 𓇋 𓋴 𓂋 𓆭 𓆱||tamarisk|Esche@Israel?  
 𓇋 𓈖 𓉔 𓏠 𓆭||pomegranate (tree and fruit)|  
 𓇋 𓆛 𓈖 𓉔 𓅓 𓂝 𓈖 𓏮 𓆭||pomegranate (tree and fruit)|  
-𓆭 𓅓 𓅱 𓇶 𓏥||brilliance, splendour|jew*pray / jew*mu / ← / plan.d'ore / tain?  
+𓆭 𓅓 𓅱 𓇶 𓏥||brilliance, splendour|jew*pray* / jew*mu* / ← / plan.d'ore / tain?  
 𓆭 𓅓 𓅱 𓉐||tent, hut|  
 𓆭 𓅓 𓅱 𓐝 𓇶||brilliance, splendour|  
 𓆭 𓅓 𓆭||a tree|abr / tanne?  

@@ -41,7 +41,7 @@ Rasputin: debauchee Wüstling (de) m, Verführer (de) m,  Lüstling (de) m
 
 𓎡 𓊃 𓀓  bow ⇔ Greis?  [[𓀓]]  
 𓎡 𓋴 𓅱 𓀓 bowings Gesten 𒆠𒍝	 "bow down" corbar-se  
-𓎡 𓋴 𓅱 𓀘 bowings|Xun ξον ksun ⇔ *kzenit τόξον = bow ⇔ ξsan  
+𓎡 𓋴 𓅱 𓀘 bowings|Xun ξον ksun ⇔ *kzenit* τόξον = bow ⇔ ξsan  
 𓈎 𓈖 𓃀 𓏲 𓂡 bend, bow : Knie-Beuge ;)  
 
 

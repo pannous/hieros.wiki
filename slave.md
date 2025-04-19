@@ -18,7 +18,7 @@ Since everyone is affected, one should not dismiss such connections due to polit
 Often these words are also related to sex workers, man and women, boys and girls  
 
 Armenians 𒄯 ur₅ ḪAR 𒌨 ʰur Hure whore чура čura kurwa "maid, female slave"  
-Arier orja  “slave” probably from *áryas “Aryan” ori уре ure вар var ⇔ whore अरि ari enemy  
+Arier orja  “slave” probably from *áryas* “Aryan” ori уре ure вар var ⇔ whore अरि ari enemy  
 Andro ἀνδράποδον andrápodon "human [feet](servant)" 𓃀 𓎛 𓏮 𓂡  нево́ля nevólja  
 Andere ἀνδράποδον andrápodon [Unter](nieder)tan 𓈖𓆓 𓀀 𓁐 𓏏 serf, serfs, underling  √[[nieder]]𓏏 ⇔  
 Asians 𓃘 asiamar [[𒀲]]𒋙 Imerišú asin 𓃘 ass 𓋫𓍿𓏏𓈉 Asiatics 𓉻𓂝𓅓𓌙𓀏  
@@ -79,7 +79,7 @@ arbeit robot rob раб rab рабы́ня rabýnja [Rab](rabe)iner (big lie) ro
 𓌨[[𓂋]] [[Kurios]] Underlings circus escort shkarth escravo Sklaven [[slave]]s שִׁפְחָה shifḥá schiava Σκλάβος 𐍃𐌺𐌰𐌻𐌺𐍃  ստրուկ struk Strutz  
 𓌨[[𓂋]] чура čura Κυλλύριοι Kullúrioi  кулут qul قۇل qul құл ग़ुलाम ġulām @ gulag 갈보 galbo ຂ້າ khā  
 𓌨[[𓂋]] чура čura Kuli ancilla ancula “maid” ⇔ [[kill]]  
-𓌨[[𓂋]] чура čura κόρη kórē Göre girl *ǵʰer “short” gair χρεώ khreṓ need, lack, lurki  
+𓌨[[𓂋]] чура čura κόρη kórē Göre girl *ǵʰer* “short” gair χρεώ khreṓ need, lack, lurki  
 𓌨[[𓂋]] чура čura κυρία kyría 𓂓𓄿𓇋𓁸 ᵏwhore  גבירה gvirá +++ Frau | rouva  
 𓌨[[𓂋]] kurva *kéh₂ros “loved” whore úr[nő](nu) rouva жалап Hure عَاهِرَة ʿāhira orja کاسيره kāsíra 𓈉  
 𓌨[[𓂋]] kassier ⇔ porno úrnő pani penis بانو bānu ben bint  
@@ -109,8 +109,8 @@ nô lệ 奴隶 núlì 노예 noye 노례 norye נַעֲרָה na'ará (girl)
 
 Capture  
 𓐍 𓊪 𓊪 𓀏||"stranger"|⇔ xeno чужой chughoj / kapoo? / Kopp-ab? / Qooph / capturedƒ :  
-𓐍 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪||(pl.) strange| queer-𐌱𐌰 qəribə غَرِيب ḡarīb +++ EN 70% AR 90%  queer-be/bi*2  
-𓐍 𓏏 𓆑 𓀀||enemy|Ketzner خَصْم ḵaṣm عدو ʿadu *qadvn Kretev  KUR𓆑!  
+𓐍 𓊪 𓊪 𓇋 𓇋 𓀁 𓏪||(pl.) strange| queer-𐌱𐌰 qəribə غَرِيب ḡarīb +++ EN 70% AR 90%  queer-be/bi*2*  
+𓐍 𓏏 𓆑 𓀀||enemy|Ketzner خَصْم ḵaṣm عدو ʿadu *qadvn* Kretev  KUR𓆑!  
 𓐍 𓏏 𓆑 𓀏||enemy| 𓊤𓅱𓀐 жоо kaaway gelyn  
 𓐍 𓏏 𓆑 𓀏||enemy| դուշման dušman > tʿšnami zenemy 𓆑 敌人 dírén 2nd  
 𓊤 𓇋 𓇋 𓀜 𓀏||enemy|Other  

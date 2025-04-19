@@ -10,7 +10,7 @@
 
 玨 ≈ 羊羊 ≈ 玉玉 kak kˠʌk̚ gok giác jades!? "corner, horn" ⇔ 斑 琵 琶 ban bone …  
 
-[[𓄙]] carn खुर khur ក្រចក krɑcɑɑk K(Hufe) 𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость ჩლიქი  
+[[𓄙]] carn खुर khur ក្រចក krɑcɑɑk K(Hufe) 𓈎 𓋴 𓌟 qrs™ **ⲕⲁⲥ**  **Кость* ჩლიქი  
 
 # horn parts
 𓄋 𓊪 𓏲 𓏏 part "open"  
@@ -35,7 +35,7 @@
 𓂧 𓃀 𓄏 | horn | χειρό •cerba :  
 
 𓆷 𓈎 𓃀 | rhinoceros | #šꜣqb •šꜣqꜣrb 𓄏𓃟 :  
-𓆷 𓈎 𓃀 | rhinoceros | sarvi… sarv *śarwe сюро śuro szarv *ćr̥Hwa- 𐬯𐬭𐬏 srū سرو “horn” 𐬯𐬭𐬎𐬎𐬁 PIE √ḱerh₂ 𒀖 AP/AB₂  
+𓆷 𓈎 𓃀 | rhinoceros | sarvi… sarv *śarwe* сюро śuro szarv *ćr̥Hwa- 𐬯𐬭𐬏 srū سرو “horn” 𐬯𐬭𐬎𐬎𐬁 PIE √ḱerh₂ 𒀖 AP/AB₂  
 𓆷 𓈎 𓃀 | rhinoceros | curved cerba 𓈎 গঁড় gõr اَلْقَرْن al-qarn קַרְנַף karnaf керик kerik kerk ܟܪܟܕܢܐ karkǝḏānā хирс xirs  
 𓆷 𓈎 𓃀 | rhinoceros | ⇔ мөгезборын mögezborın ⇔ triceratops  
 

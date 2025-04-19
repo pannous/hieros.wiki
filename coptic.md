@@ -16,7 +16,7 @@ d	Ⲇ	ⲇ	4	DelTa	Δ, δetra=4	d [d]
 e	Ⲉ	ⲉ	5	fEinf	PΕin WEn ε	e [i, e][note 1] ə! dangling I+N ! zB 𓍢 ϢⲈ⋍cent    ↔ Ⲏ	ⲏ	8	ahĒta    𓎆 ⲘⲦⲈ⋍Tenµ  
 ƒ	Ⲋ	ⲋ	6	So(Ч)	Si(x) Ϛ, ϛ (stigma)	– ƒTH vs QV: ЧϤϥϭ	Fai/Fays 𓆑	phyton VAUW!  σ ƒTH!  Ⲫ	ⲫ	500	Fi  
 g	Ⲍ	ⲍ	7	ϬZēbta	Ζ, ζ	z [z]  'Gji'	↔ Ⲅ	ⲅ	3	Gamma	Γ, γ	g [ɡ]  ⲌⲌ⋍NΓ⋍ng!  
-H	Ⲏ	ⲏ	8	hĒta	Η, η	ē / e [eː] *huηn	 Ϩϩ		Hōri:djhour!  ϢⲎⲦ = cent  N component ? Häuser: Ⲏⲟⲩ  
+H	Ⲏ	ⲏ	8	hĒta	Η, η	ē / e [eː] *huηn*  Ϩϩ		Hōri:djhour!  ϢⲎⲦ = cent  N component ? Häuser: Ⲏⲟⲩ  
 h Ϩ ϩ _ Hōri  h [h, ħ] ϩⲟⲟⲩ : hour/heuer/dhaoy/day | PHO:ϩⲓⲟⲙⲉ=παλάμη(palm)  
 ;	Ⲑ	ⲑ	9	ᶱjeta Thēta	Θ, θ	th / t' [tʰ]   9 九 jiǔᵗ ܬܫܥܐ tešʿā ⵜⵥⴰ tẓa җю ži͡u ዘጠኝ zäṭäñ  
 i	Ⲓ	ⲓ	10	zaIn Yotan 	Ιj, ι	i [iː⋍j]  
@@ -26,8 +26,8 @@ m	Ⲙ	ⲙ	40	Me	Μ, μ	m [m]  ↔ Ϣ SHm mSH  M component see 𐤌 = M
 n	Ⲛ	ⲛ	50	Neil	Ν, ν	n [n] nil null  
 !	Ⲝ	ⲝ	60	Gsix	Ξ, ξ	ks Xi / 'icks'  Eksi  ↔ Ϙ, ϙ koppa	q / tsh [kʲ, tʃ]  
 o	Ⲟ	ⲟ	70	O	Ο, ο	o [o] Ai/Oi!  Ⲱ ⲱ   800 wŌuen  
-p	Ⲡ	ⲡ	80	Pi	Π, π	p [p]	*Pthe !  Ⲡ-ⲣⲣⲟ Pharao = The-King Phte ROY!  
-q𐌵	Ч	Ϥ	90 *phth Ϥ⋍𐌵=QV ☑ ϥϭ	'Fays' fHIS	Ϙ, ϙ (koppa)	Ч QF GV SFai ⋍Ϥ𓇋φ𓆑  * FHes ↔ Ϥ↔Y-PSI-lon!  QAIRTHRA 𐀏𐃏𐀤𓊖  
+p	Ⲡ	ⲡ	80	Pi	Π, π	p [p]	*Pthe* !  Ⲡ-ⲣⲣⲟ Pharao = The-King Phte ROY!  
+q𐌵	Ч	Ϥ	90 *phth* Ϥ⋍𐌵=QV ☑ ϥϭ	'Fays' fHIS	Ϙ, ϙ (koppa)	Ч QF GV SFai ⋍Ϥ𓇋φ𓆑  * FHes ↔ Ϥ↔Y-PSI-lon!  QAIRTHRA 𐀏𐃏𐀤𓊖  
 r	Ⲣ	ⲣ	100	Rhoundert	Ρ, ρ	r [r] PRO! [[𓍢]] rwhoundret dreh wind round +++  
 S	Ⲥ	ⲥ	200	Si'ma	Σ, σ, ς	s [s] ↔ Ⲋ	ⲋ	6	So	Ϛ, ϛ (sigma stigma)	–  σ  TH <<  σι⋍tai' = take  
 T	Ⲧ	ⲧ	300	Taw	Τ, τ	t [t]	tau stier/tcer=>tauri*3/saur N-component? ⲀⲦ=anti ϢⲎⲦ = cent  
@@ -148,7 +148,7 @@ Coptic prefixes are often related to
 ⲛⲥⲁ- , ⲛⲥⲱ⳼   against (nach, ante)  
 ⲛⲧⲉⲛ- , ⲛⲧⲉ-      in, by hand of, by,with, beside, from; with for; through,because of, from, away from; to  
 ⲛ ϧⲏⲧ⳼          in , at, on; (of time) in, at, on; by, with  
-ϧⲉⲛ    *DRIN in, at, on; (of time) in, at, on; by, with  
+ϧⲉⲛ    *DRIN* in, at, on; (of time) in, at, on; by, with  
 ⲛⲟⲩⲉϣⲉⲛ without 𓂜𓈖 ⇔ 𓂜𓈖 ⲁⲧϭⲛⲉ without 𓂜𓏏 ⲁⲧ-  
 ⲉⲧⲉⲛ- , ⲉⲧⲟⲧ⳼ , ⲉⲧⲉⲛⲑⲏⲛⲟⲩ         to hand of, to  
 ⲉⲃⲟⲗ ⲛⲧⲉⲛ-      from  

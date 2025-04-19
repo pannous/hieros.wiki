@@ -29,7 +29,7 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑ mitas@Hittite  
 
 𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint དམརཔོ dmrpo > ແດງ dǣng “red”  
-𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis qırmızı قرمز ghermez *kŕ̥miš “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל karmīl “red”  
+𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis* qırmızı قرمز ghermez *kŕ̥miš “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל karmīl “red”  
 𓍿𓅓𓋴𓏞 ⋍ crimson *kŕ̥miš “worm” 𒁍	sir₂ 𒊺𒅕 še-er	šer	reddening ☑  
 𓍿𓅓𓋴𓏞 ⋍ crimson 𓍘 𓅓 𓋴 𓏞 kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴 “red”  ក្រហម krɑhɑɑm  
 𓍿𓅓𓋴𓏞 ⋍ [[charm]]s 𓐍 𓅓 𓊮 ⲭⲣⲱⲙ fire! [[𓊮]] ⇔ घर्म gharma warmth ក្រហម grəhorm  
@@ -58,13 +58,13 @@ Kinaḫḫu "red-purple" see [[phoenix]]
 𓂧 𓈙 𓂋 𓏏 𓈉 | the Red Land, desert| [[dash]]-[[red]] ⋍ desert ⇔ [[𓅟]] 𓏏 𓈉  
 𓂧 𓈙 𓂋 𓏏 𓈉 | DAŠRA > 𒁱 DARA4  
 
-𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE √dʰerg- “darken” đỏ  
+𒁱 DARA4 | red | dearg Celtic *dergos* “red, crimson” PIE √dʰerg- “darken” đỏ  
 𒁱 DARA4 | red | δary червен červen qırmızı [crimson](red)  
 𒁱 DARA4 | red | ερυθρό erythró  
 𒁱 DARA4 | red | red [[reverse]] රතු ratu  
 𒁱 DARA4 | red | •derma དམར་པོ dmar po “red”  
 𒁱 DARA4 | red | •DAŠRA 𓂧 𓈙 𓂋 𓅟  
-𒁱 DARA4 | blood | darah@Malay ꨕꨣꩍ  Austronesian *daʀaq *zuʀuq dugo  
+𒁱 DARA4 | blood | darah@Malay ꨕꨣꩍ  Austronesian *daʀaq* *zuʀuq* dugo  
 𒁱 DARA4 | blood | •derma > דְּמָא dəmā 𒄷𒄭 dāmu ደም däm ⵉⴷⴰⵎⵎⵏ m idammn 𐤃𐤌 [[adam]] ⇔ αἷμα [[𓄛]] deer  
 𒁱 DARA4 | blood | dhar > ἔαρ éar  
 𒁱 DARA4 | blood | δary ⇔ ⰽⱃⱏⰺ kry  
@@ -117,7 +117,7 @@ lolo le'lun লাল lal red vs lemon
 𓇋 𓂧 𓏇 𓇋 𓋳 | red linen | •admi 𓃀 𓋴 𓋳 פשתן אדום pishtan adom  
 
 𓏏 𓅓 𓋴 𓏞 𓏜 red ⋍ #tmsa तांबडा tāmbḍā ⇔ אָדוֹם adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint > ແດງ dǣng  
-𓏏 𓅓 𓋴 𓏞 𓏜 red *tyrmis > qırmızı, kirmiz > kirsch,cherries ⇔ 𓌙 tan 𓍘 tyr Troy?  
+𓏏 𓅓 𓋴 𓏞 𓏜 red *tyrmis* > qırmızı, kirmiz > kirsch,cherries ⇔ 𓌙 tan 𓍘 tyr Troy?  
 𓏏 𓅓 𓎛 𓌆 [Libyans](Libyans) ⇔ .T.M.Hr aDaMaH? TiMoor? @ Mali<Moor < 𓅓𓎛 < Miger > Niger Damascus ?  
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| ⇔ Timber, Timbuktu ⵜⵏⴱⴾⵜⵓ, ⵜⵉⵏⴱⵓⴽⵜⵓ bâkhtàr باختر = Sun-Set vs 旦 dan4 = dawn  
 𓍿𓅓𓋴𓏞 ⋍ crimson kırmızı クリムゾン 🔴⚫  
@@ -142,7 +142,7 @@ Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσι�
 # Etruscans "Red Ones"
 To understand the [[Etruscan]]s (𐌓𐌀𐌔𐌍𐌀 Rasna 𐌓𐌀𐌔𐌄𐌍𐌍𐌀 Rasenna ) one needs to investigate their connections with [[red]]  
 ⲧⲱⲣϣ Τυρσηνοί Tyrsenoi Τυῤῥηνοί Tyrrhenian 𐌓𐌀𐌔𐌍𐌀 Rasna rose [[red]]  
-𐌊𐌓𐌏𐌖𐌄 krove "blood" 𓍘 𓅓 𓋴 𓏞 kırmızı 𓍿 𓅓 𓋴 𓏞 crimson [[red]] 𓏏 𓅓 𓋴 𓏞 𓏜 *tyrmis 𓏏 𓄟 𓋴 𓏞 𓏜  
+𐌊𐌓𐌏𐌖𐌄 krove "blood" 𓍘 𓅓 𓋴 𓏞 kırmızı 𓍿 𓅓 𓋴 𓏞 crimson [[red]] 𓏏 𓅓 𓋴 𓏞 𓏜 *tyrmis* 𓏏 𓄟 𓋴 𓏞 𓏜  
 𓂧 𓈙 𓂋 𓅟 | red | ⇔ 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ˢερυθρό 🔴 [[red]] 𓅂 ≈ 𓅟 tara tyr  
 
 

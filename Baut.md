@@ -84,4 +84,4 @@ húsbóndi husbond poon Hausherr  𐍆𐍂𐌰𐌿𐌾𐌰 ⇔ сто́пан st
 
 𓎆 𓎆 𓎆 𓃀 𓇋 𓇋 𓏏 𓉐 𓏪 | House of the Thirty |  
 
-壁 bì 辟 bau wall 𡰪辛 baut bitter (xīn) <> 𠂤 阝 *peɡ Proto-Tocharian *pəkənte* “hindering, obstacle”
+壁 bì 辟 bau wall 𡰪辛 baut bitter (xīn) <> 𠂤 阝 *peɡ* Proto-Tocharian *pəkənte* “hindering, obstacle”

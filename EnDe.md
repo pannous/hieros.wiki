@@ -425,7 +425,7 @@ pal	> fellow <<<
 guard	Wart! ⇔ Gurt?  
 teacher  
 raise	reissen (heben)  
-queen	Königin*2  
+queen	Königin*2*  
 waste	Wüste!  
 further	fahrt?  
 sold	Sold ⋍ Schuld!  
@@ -444,7 +444,7 @@ chair	Karre? - Kur…™
 breathe	presse?  
 enemy  
 memory  
-beauty	<<  bellus *berith < fair  
+beauty	<<  bellus *berith* < fair  
 choose	kiesen! kiezen <<<  
 stage	stadje! stand  
 sky	deckey d:s ?!  

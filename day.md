@@ -1,12 +1,12 @@
 di día dayⁿ दिन din DAYN™ døgn 大白 天日 тян ti͡an 𐍄𐌴𐌹𐌽 दिन diná dъnъ dienà 𐌳𐌰𐌲𐍃 દિ[[વ]]સ diᶢvas დღე dɣe Tag  
 
-DAYNᵒˢ *deynos "day"  
+DAYNᵒˢ *deynos* "day"  
 
 天	 tiān 𐀪 don theon [[deus]] personified devine God of [[dawn]] etc  
 
 𒁕𒈾 da-na "watch" ≈ 12 * 2 [[hour]]s  
 1 day = 12 watches of 30 géš 𒐕 = 360 𒄑 geš degrees ⇔ 𒐞	1 GEŠU  
-1 watch = 30 géš of 12 hands = 360 manu minutes ⚠️ 12*360 = 4320 hands per day  
+1 watch = 30 géš of 12 hands = 360 manu minutes ⚠️ 12*360* = 4320 hands per day  
 1 hand = 30 grains  
 1 geš = 12 hands of 30 grains = 360 seconds = 60 finger = 3 foot = 2 cubit  
 
@@ -36,7 +36,7 @@ DAYNᵒˢ *deynos "day"
 𒅎𒈬  im-mu  PIE  ἦμαρ êmar “day” ἡμέρᾱ hēmérā *h₂eh₃mr̥ “heat”  
 𒅎𒈬  daytime, heat (of day)  
 
-天 Theon *deywós “god” 帝 dì 天主 天神 老天  
+天 Theon *deywós* “god” 帝 dì 天主 天神 老天  
 
 𓋴 𓋴 𓋴 𓅱 𓇳 𐍃𐌹𐌽𐍄𐌴𐌹𐌽𐍃 daily ⇔ [[syn]] sun turn  
 

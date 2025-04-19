@@ -16,7 +16,7 @@
 𐀸𐀭	weʳsa Fεσσα √faire werk [[work]] [[make]]  
 𐀁𐀸  e-weʳ  έFει effort  
 𐀁𐀸  e-weʳ  έFει effect  
-𐀺𐀽𐀤	wo-ze(qe)	Fόρζει *Fόρκyω > όργω > έργω		to work  
+𐀺𐀽𐀤	wo-ze(qe)	Fόρζει *Fόρκyω* > όργω > έργω		to work  
 𐀺𐀿	wo-zo	Fόρζων		working  
 
 

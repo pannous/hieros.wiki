@@ -44,7 +44,7 @@ It's possible that the familar d/t in and/et comes from a -[[de]] -[[te]] [[tion
 yeta 也	yě や YA 她 ta 地 de/dì  
 
 
-Words for 'and' are often semantically and (in lists) **phonetically close** to words for '[with](with)', match, all, also, as well as, equal, yet, end, finish, close, connection, next, together, twin, simmilar.  
+Words for 'and' are often semantically and (in lists) **phonetically* close** to words for '[with](with)', match, all, also, as well as, equal, yet, end, finish, close, connection, next, together, twin, simmilar.  
 
 A E I O U J Y [و](و) אי وە  
 C auch och og hag [con](CON) жана cana ac also च ca  k,q  
@@ -62,7 +62,7 @@ Q ⇨ C
 R ir اور era और aur ꠀꠞ ar ᎠᎴ ale 然后 ránhòu រួចហើយ ruech haey  
 T て te して shite és et too [2](2) तो to と to ut  
 U [𓍢](𓍢) û un -𐌿𐌷 -uh  
-V [𓍢](𓍢) و væ וְ־ ᡳ fi *FIN  
+V [𓍢](𓍢) و væ וְ־ ᡳ fi *FIN*  
 W [𓍢](𓍢) 𐤅 wu wie (auch) 와 wa with 및 mit 𒀀𒁲 vadi **with** add and 𓎛𓈖𓂝  
 X және jäne  
 Y y や ya 与 yǔ  

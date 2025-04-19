@@ -4,7 +4,7 @@
 𜎯 pi pithos 𜎰 po pot  
 𔕷 pa pot beaker base vase  
 𔕹	 pa pot  
-𐃢	 PITHOS pot vase LB*203  
+𐃢	 PITHOS pot vase LB*203*  
 
 𔕷 pa pot ≈ 𔕾 PITHOS πίθος "stone"  
 

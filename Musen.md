@@ -15,7 +15,7 @@
 [𓄿](𓄿) [Har](Har)[bingers](Ba) Häher Heron  
 [𓅃](𓅃) Herolds [Messenger](Ba) Sänger 🎜  
 [𓅓](𓅓) letter M  (amBi-valent: B.r) mute 🔇 brut ≠ hoot  
-[𓅱](𓅱) letter [W](w):UN *mwn *huhn *hen quail chicken 🎜 moan maulen  
+[𓅱](𓅱) letter [W](w):UN *mwn* *huhn* *hen* quail chicken 🎜 moan maulen  
 [𓅐](𓅐) Mut = Mutter (mother earth) 🔇 mute 🎜 mourn death [𓅞](𓅞)  
 [𓅃](𓅃) chorus 🎜 chrysus [𓋞](𓋞) screetch  
 [𓅂](𓅂) Tweet 🎜 #ty[w](w) thoot [𓅞](𓅞) vs  
@@ -65,7 +65,7 @@ G4	𓅂 1. #tyw tian taner⇨𓋀𓅂 Westerner
 G4	𓅂 2. AhnFANg VAN Fin[gk] END CoreVANgen UrAhnen 'Añ-fange  𓅂 vs 𓅐  𓄿  
 G5	𓅃 Horus Har.bicht    𓅃    𓅅    𓅊    𓅌  G12 𓅎 Har.ty?  
 G7  𓅆 Greif [god]Ray right 𓅆𓏏𓏮    غَرْب (ḡrb, “west” ⇔ West 𓋀 𓊿  
-G14	𓅐 𓂋𓅱𓅐 *MRT   𓅓𓏱𓏏murdar@PERS aL'Mut+++ Vultier (vol/woll/fall(k)) 𓅐vulva⋍mumu Mutti 𓅐  𓅑 GAIA  
+G14	𓅐 𓂋𓅱𓅐 *MRT*   𓅓𓏱𓏏murdar@PERS aL'Mut+++ Vultier (vol/woll/fall(k)) 𓅐vulva⋍mumu Mutti 𓅐  𓅑 GAIA  
 G16 𓅒 'nebty' 𓋞2   𓅒  Nepthun vs shubit  
 G17 𓅓 BR(D) בְּ־ bei 𓅓 FR MNWoo עם מ- מן וְ־ im wie mit coMN manner   Wu 𓅖="who?" !!  
 G21	𓅘 neck #nH  𓅘 != G29	BV/Pfau/wow Put(her)  
@@ -75,7 +75,7 @@ G25	𓅜 𐌰𐌷𐌼𐌰Acha/Macht/axa/akra/ace/8 𓅜 ⋍ KYR AGT: GUT! Acker,
 G26 𓅞 Thoth/Toth/The.pth  7'Ibis  𓅝   𓅞  = 𓅠 xen.FAI?  "𓅝 𓅓𓂝𓎡𓅱𓀀 froguer 𓆏"!  𓅷|𓅠 Chyn/Féin vs ASEN!  
 G27	𓅟 dash'ryt = flamin'go    𓅟  
 G28	𓅠 FAI: faint, fang, find, fire VS zünd zyn xeno   vs 𓅡𓅚梵fàn ? tyr/tach??<<  
-G29	𓅡 BA Βούβαστις = Bubastis = 𓃀𓅡𓊨𓏏𓊖 !!! ☑**10 BauBastion! βαστ⋍Faust!?  βα=va =>  𓃝bal@Kurd! 𓅽brain  
+G29	𓅡 BA Βούβαστις = Bubastis = 𓃀𓅡𓊨𓏏𓊖 !!! ☑**10* BauBastion! βαστ⋍Faust!?  βα=va =>  𓃝bal@Kurd! 𓅽brain  
 G29	𓅡 Pfau.Xa OK ⋍ 'Bahu' BV/PF.au.hEN=>bwork     Wer⋍man 𓅡 ⋍≠⋍ G21  G29A  
 G30 𓅢 Power frawahr@PERSIA po'work 𓅡𓎡𓅂 𓅢 Ba Wow 𓅨 pāo 🏐  
 G30 𓅡 po'mwer mharpoon  𓅓𓂝𓅡𓎆𓎆𓎆𓌡 30  powder pomerans 'moringa  

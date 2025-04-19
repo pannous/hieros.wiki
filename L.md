@@ -162,7 +162,7 @@ Lì 刂 ⋍ 儿 ⋍ ér 二 èr 2 𓈖𓈖
 丽 lì likeable  
 倆 liǎ =  
 俩 liǎ liaison:pair/alliance  
-林 lin LinDe*2 森林 junglen  
+林 lin LinDe*2* 森林 junglen  
 两 liǎng =  
 兩 liǎng liaison:pair TWO Lì 刂 ⋍ 儿 ⋍ ér 二 èr  
 恋 liàn liaison:love  

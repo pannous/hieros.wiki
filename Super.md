@@ -65,7 +65,7 @@ Super Duper [[Top]] xob > [Guber](govern) > Cyber [KVR](kur) > Hyper > Über > �
 𒋢𒌓 saki  
 su-ut-saki  
 
-𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit  
+𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ* fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit  
 
 𒂊 •bar > über over 𒂊𒇷 [[super]]  
 

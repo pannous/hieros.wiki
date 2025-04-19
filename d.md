@@ -42,7 +42,7 @@ T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU
 ☽ tal tell 𓇹 𓇺 [dual](Dual) 𓈋  
 多 MunDuo 🌗 a[Mount](Menge) [𓇹](𓇹) 𓇺  🌑🌒🌓🌔🌕🌖🌗🌘🌙🌚🌛 🌜[𓇸](𓇸)[𓇷](𓇷)  
 歹 dai = die  
-+D a'Dagger Dolch  🗡 ᛞ Δ Ⲇ	*dagaz Day  
++D a'Dagger Dolch  🗡 ᛞ Δ Ⲇ	*dagaz* Day  
 𐀅 DA TA ト TO ㅅ tho = but ⺊卜 DI/BI:DIVINE DE¬BÙ 不  
 斗 dou:duell 刀dao刂  
 
@@ -141,7 +141,7 @@ F21	𓄔	msDr
 F21	𓄔	sDm	 ↔ 𓆠 nSmt  
 F22	𓄖	pH	back panther pard  
 F26	𓄚	Xn	hind, R-ind  
-F30	𓄞	Sd	Scheide sheath	SH*DH  
+F30	𓄞	Sd	Scheide sheath	SH*DH*  
 F33	𓄢	sd	stail, tail, steil 𓃩 𓃫 ↔ Seth	ST*  
 F39	𓄪	imAx	s(pinal)cord?	?  
 F4	𓄂	HAt	cat head vs panther part	HAT, HEAD, CAT  

@@ -25,7 +25,7 @@
 𒅅 IG arc [[𓉿]]  
 𒅅 GÁL •ʒal #daltum [[𓉻]] dart™ door™(Flügel) ⇔ 𒂍  
 𒅅 ≈ 鬥 ≈ 門 [[dual]]  
-𒅅 ≈ 戶 *ɡʷaːʔ [[gate]] ɦuo  
+𒅅 ≈ 戶 *ɡʷaːʔ* [[gate]] ɦuo  
 𒅅 GÁL gorrker [[𓌨]] [[𓌩]] 𓌨𓂋 Kyr ⇔ Tür [[door]]  
 
 
@@ -33,7 +33,7 @@
 
 𓉻 𓂝 𓉿 | door | 鬥門 dòumen [[dual]]  
 𓉻 𓂝 𓈐 | dort | here, there, yonder | 𓉻 dart  
-𓉿 ⋍ 𓈐 track *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
+𓉿 ⋍ 𓈐 track *dorga* доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
 
 𓉻 𓊪 𓅱 #kꜣpw keep ≈ gate 𒆍 ká  
 𓉻 𓊪 𓅱 #kꜣpw keep "roof" :  
@@ -104,7 +104,7 @@ T < D < DJ > G < K
 Gothic: 𐌳𐌰𐌿𐍂 n (daur), 𐌷𐌰𐌿𐍂𐌳𐍃 f (haurds) < врата f (vrata) rotate √[[Rad]]  
 Faroese: dyr (fo) f pl,  
 Faroese: hurð (fo) f  
-Even: уркэ (urkə) Proto-Tungusic *ura уйкэ  
+Even: уркэ (urkə) Proto-Tungusic *ura* уйкэ  
 Macedonian: врата f (vrata) ⇔ Malagasy: varavarambe  
 
 Oromo: baibala  

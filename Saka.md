@@ -8,7 +8,7 @@ PIE ethnonym, maybe as illdefined as Tartar
 Saka < Massa[[getae]] < Ma.sanktae [𓋹](𓋹)  
 [Saka](Saka) = Sakae [[𓐠]]𓎼𓋴𓎡𓈙 sꜣgskš / ghasaks !!!  
 𐎧𐏁𐏂 Xšāça 'The Empire' Achaemenid/[[Persian]] Empire  
-[Saka](Saka) = शक Śaka ساکا Σάκαι Sákai Sacae 塞 *Sək Sāi  
+[Saka](Saka) = शक Śaka ساکا Σάκαι Sákai Sacae 塞 *Sək* Sāi  
 [Saxon](Saxen)s  
 [Sachsen](Sachsen) from [Scythia](https://en.wikipedia.org/wiki/Scythia) to [Sogdiana](https://en.wikipedia.org/wiki/Sogdia) [𓋹](𓋹)  
 Saka: Cossack Kosak @ Kasachstan [[𒌨]]𒊕 KaSag = [[Hero]]  

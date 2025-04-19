@@ -312,7 +312,7 @@ On the other hand:
 𐚸 𐘆𐘿 DI+QE  
 
 𐛣  𐙁𐙁 MA.MA  
-𐛢  𐙁𐘘 MA.RU •mêre *580  
+𐛢  𐙁𐘘 MA.RU •mêre *580*  
 𐛡  𐙁𐘇 MA.A 𐙁𐘆 MA.DI •mother  
 
 𐚶  𐝁𐘁 RO·RO₂  
@@ -494,7 +494,7 @@ Suffix signs
 𐙁 MA also combined and standalone countable  
 𐘽 RA2 •WR  ≈ 𐀸 WE (also a suffix!)  
 𐘱 JA (feminine in Linear-B)  
-𐙦 *314  
+𐙦 *314*  
 𐙓  
 
 Prefix  
@@ -519,14 +519,14 @@ Prefix
 𐘜 𐘪 𐁕 ⇔ 𐁆	PU2 phish ⋍ Ψ ψ psi  
 
 𐚄 𔔓 	kī₄ court of cobra 𐚄 𓆑 𔔓 𓆓𓆕𓆔𓆘𓇴  
-𐂒 CYP	*126  
+𐂒 CYP	*126*  
 
 𐘹 TU 𐠮 te 𐂎 ? 𐚙 𐙯 𐘢 𐙊 𐙉 𐘤 𐙭 𐙹 𐚅 𐚇 ?  
 
 # Signs explained  
 𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]  
 𐛣  𐙁𐙁 MA.MA  
-𐛢  𐙁𐘘  MA.RU *580  
+𐛢  𐙁𐘘  MA.RU *580*  
 𐛡  𐙁𐘇 MA.A •mother  
 
 𐘸 KI 𐀑 ki 𐘍·𐚠 ⇔ 𓋹 𓈖 𓐍  𐘹 TU  

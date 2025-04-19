@@ -38,7 +38,7 @@ Hittites = 𒉈𒅆𒇷 nešili @ Nesa Cilici Nysa (Dionysos) [[nagar]] Nathal?
 
 [Hittite King list](https://web.archive.org/web/20130729215948/http://www.hittites.info/history.aspx?text=history%2FMiddle+Empire.htm)  
 
-𓄂𓃠𓃬𓃒𓃾𓄀 The earliest evidence of **cattle herding** in south Asia comes from the Indus River Valley site of [Mehrgarh](Mehrgarh) and is dated to 7,000 YBP.  
+𓄂𓃠𓃬𓃒𓃾𓄀 The earliest evidence of **cattle* herding** in south Asia comes from the Indus River Valley site of [Mehrgarh](Mehrgarh) and is dated to 7,000 YBP.  
 
 "Die **Thraker** sind nach den Indern das größte Volk"  
       Herodotes Terpsichore (5. book 3. paragraph page 410)  
@@ -74,7 +74,7 @@ Krieg und Raub größte Ehre
 Einzige Götter Ares ([Mars](Mars)), [Dionysos](Dionysos) und [Artemis](Artemis)  
 Verehrung von [Hermes](Hermes), "von ihm abstammend".  
 
-Ausstellung von Verstorbenen bis **drei Tage nach Tod**  
+Ausstellung von Verstorbenen bis **drei* Tage nach Tod**  
 Dann Leichenschmaus an **Grabhügel** mit **Kampfspielen**  
 Preise für Zweikämpfer  
 

@@ -9,7 +9,7 @@
 𓊪𓂋[[𓄭]] prayer pregunta frag 𓄋𓊪𓀁 petition 𓃀: [[𓂾]] 𓂻 bedō beten bitte  
 
 ब्रूयते brūyate ⇔ preach prae[dicō](dice) powiadać pregunta frag  
-ब्रूयते brūyate ⇔ preach s'prechk ⇔ speak *sprekaną  
+ब्रूयते brūyate ⇔ preach s'prechk ⇔ speak *sprekaną*  
 बूर्यते būryate ⇔ 𐎄𐎁𐎗 de.būr'  
 बूर्यते būryate > bedō petition gebet > gʷʰedʰ > [[quest]]  
 

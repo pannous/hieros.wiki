@@ -23,8 +23,8 @@ caper capra •gabros •kaɸrāxs •hafraz •kápros κάπρος •kápras 
 
 𒇻 [[KAR]][[PRO]]  
 
-[[𒇻]] cáera caora (Irish: sheep) *kaɸerūxs capter keyrrey ikerri ჩხური čxuri შხური šxuri  
-[[𒇻]] ಕುರಿ kuri கொறி koṟi గొఱ్ఱె goṛṛe خَرُوف ḵarūf > Schaf כֶּבֶשׂ Turkic *sarïk ոչխար očʿxar һарыҡ сурӑх surăh كَبْش kabš  
+[[𒇻]] cáera caora (Irish: sheep) *kaɸerūxs* capter keyrrey ikerri ჩხური čxuri შხური šxuri  
+[[𒇻]] ಕುರಿ kuri கொறி koṟi గొఱ్ఱె goṛṛe خَرُوف ḵarūf > Schaf כֶּבֶשׂ Turkic *sarïk* ոչխար očʿxar һарыҡ сурӑх surăh كَبْش kabš  
 [[𒇻]] 𒋡𒊑;𒋡𒊑𒊑	kari; qa-ri; qa-ri-ri	"lamb" < [[capre]]  
 
 𒄩 ku-ú carp 𒄩 ḪA®  

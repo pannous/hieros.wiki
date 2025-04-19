@@ -88,7 +88,7 @@ According to Herodotus early Phoenician settlers “came via the red sea”, whi
 
 
 heron ⇔ [frank](frank) ± 𓃀𓈖𓏌𓅂  
-Proto-Germanic *frankô “javelin”.  
+Proto-Germanic *frankô* “javelin”.  
 
 [𓆄](𓆄) Shu ⇔ FeaShur 𓆅𓆄 βeta 𓇋Feather ⲃⲏⲛⲓ , ⲃⲉⲛⲓ phoenix  
 
@@ -139,7 +139,7 @@ Proto-Germanic *frankô “javelin”.
 𓐍 𓋴 𓆑 𓏏 𓍚 | punishment | 𓆑 𓏏 ⇔ [[beat]] ⇔ punt punit phoenix ?  
 
 Phoenix 凤 feng < 烏 隹 𓄿 [[π]]nix < [[niao]] 鸟 𓈖𓇋𓅱𓅦  
-Phoenix 凤 feng ⇔ 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan  
+Phoenix 凤 feng ⇔ 风 fēng 凡 *buŋ* “wind” Proto-Sino-Tibetan  
 
 𓊡 @ 𓊝  
 𓊪 𓈖 𓏏 | (seagoing) ship | phønit ⇔ causative سفينة sphynea ⇔ shipphoineat  

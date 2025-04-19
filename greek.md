@@ -15,7 +15,7 @@ http://poinikastas.csad.ox.ac.uk/browseGlyphs.shtml
 
 F ϝ digamma: enough => enaϝ ϑβ  𐀣 γκϝέ.si.le.u = basileus !  
 ζ zoo deer tier  
-ψ=phthi => psi , fzai : Ph*oenix = Kranich  δiψ⋍thiphth = thirst ++  
+ψ=phthi => psi , fzai : Ph*oenix* = Kranich  δiψ⋍thiphth = thirst ++  
 ϑΘθ=pth: what/that!  
 θ ⋍ th sh κάθαρ ⇔ σ so⋍go⋍jo:sonne⋍jaune=gelb=yellow=galbinus vs albin,alpin,alba,elba=white jeun⋍schön grün young!  
 𓆑=φ=phthn => vn, sn  

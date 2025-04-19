@@ -1,5 +1,5 @@
 [𓌨](𓌨) vs [center](Center) 𓅮 𓄹 cone  
-[𓄣](𓄣) coeur [[𒊮]] core  Finnic *kara [[𓊖]]  
+[𓄣](𓄣) coeur [[𒊮]] core  Finnic *kara* [[𓊖]]  
 [[𒊮]] = 𒆠𒅕 शहर śahr саар saar сахар saxar шагьар šahar şəhər шаар şaar শহর śôhôr શહેર śaher शहर śahar شهر шаҳр šahr  
 [[𒆠]] KIᴿ  
 [[𓊖]] ⋍ 𒊮 => 𒆠  

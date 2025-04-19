@@ -22,7 +22,7 @@
 𒆥𒁁𒊒 	to bury  !!  
 
 
-ⲙⲟϩ 	 	m. nest, brood of young, *MNəst ⇔ Mose  
+ⲙⲟϩ 	 	m. nest, brood of young, *MNəst* ⇔ Mose  
 ⲙⲁϩⲟⲩⲁⲗ , ⲙⲁϩⲃⲁⲗ 	 m. nest, dove-cot, *MNest-o-Gal  
 
 

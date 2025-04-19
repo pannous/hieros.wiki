@@ -13,7 +13,7 @@
 
 𓅠 𓅓 𓎛 𓁹 | catch sight of, espy, look (at) |  
 
-𓊃 𓂸 𓏏 𓂸 𓏏 𓄔 | eavesdrop | Spitz-Ohr / ++*2 DE / spy  
+𓊃 𓂸 𓏏 𓂸 𓏏 𓄔 | eavesdrop | Spitz-Ohr / ++*2* DE / spy  
 
 𓃀 𓈙 𓏏 𓍔 𓂡 | rebellion | ἀποστασία apostasía > Aufstand  
 𓃀 𓈙 𓏏 𓂉 | rebel (against) | ἀποστάτης apostátēs ապստամբ apstamb  

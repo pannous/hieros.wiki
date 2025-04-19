@@ -11,7 +11,7 @@
 𓋴𓐟𓄿 𓊪𓏏𓆰 | lotus-leaf | ҫулҫӑ śulś̬ă- 𓊪𓏏𓆰  
 
 Definative reanalysis between  
-* bud bouton botão *bottōnem (button,pimple) бөрө börö  
+* bud bouton botão *bottōnem* (button,pimple) бөрө börö  
 * botany, plant, phyth, βοτάνη (botánē, “herb, pasture”  
 * Blatt पत्ता pattā पत्ती pattī (Blatt,phyth) πέταλον pétalon φύλλον phúllon foliage (bio?)  
 * Flower  

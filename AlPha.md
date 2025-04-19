@@ -22,7 +22,7 @@ The Fe rune ᚠ (Old Norse fé; Old English feoh) represents the f-sound in the 
 [𓃾](𓃾) α  al'phal : the bull  
 [𓃾](𓃾) α  al'par פר : the bull  
 [𓃾](𓃾) α  al'phais : bos (buffallo)  𓐑𓊪[𓃒](𓃒) '[Apis](Apis)' Bull  < bos < boc < byk:  
-[𓃾](𓃾) α  al'byk : der Bock “bull” Proto-Slavic *bykъ. Proto-Turkic *buka “bull” bika буга  
+[𓃾](𓃾) α  al'byk : der Bock “bull” Proto-Slavic *bykъ. Proto-Turkic *buka* “bull” bika буга  
 ⇔ bucêt “to sound, to buzz” Latvian bukti “to moo” bukas “bittern” Welsh bugad “lowing, bellowing”  
 
 𒀀 [[alpha]] < al.pal  ⇔ [[Apis]] [[bull]] late reading:  
@@ -39,7 +39,7 @@ The Fe rune ᚠ (Old Norse fé; Old English feoh) represents the f-sound in the 
 
 compare  
 Letter 'A' [𓄿](𓄿) Aar = eagle / [air](Air)  
-Letter ‘A’ [𓂝](𓂝) Ar *Arm *Hand vs *Dharma 𓂧 Orm  
+Letter ‘A’ [𓂝](𓂝) Ar *Arm* *Hand* vs *Dharma* 𓂧 Orm  
 Letter 'R' [𓂋](𓂋) OHR eaRl à  
 𐦃	meroitic O	Ox  
 𐍉	gothic O OTHAL  [[𓍲]] ox/[[taur]]  

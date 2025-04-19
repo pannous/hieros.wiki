@@ -3,9 +3,9 @@
 
 𓂬 dòrn 𓂧  
 
-𓂬 ≈ 白 ≈ 擘  *preːɡ ≈ pugna poing fist  
+𓂬 ≈ 白 ≈ 擘  *preːɡ* ≈ pugna poing fist  
 
-𓂬 *preːɡ ⇔ grab reverse ϧⲟⲣⲡⲥ xorps čorbma  
+𓂬 *preːɡ* ⇔ grab reverse ϧⲟⲣⲡⲥ xorps čorbma  
 
 𒉽𒉽 PAₓ PAx "boxer" 𒋗𒉽𒉽𒁀 gešbaₓ 𒉽𒉽 bulug3 "fist"  
 

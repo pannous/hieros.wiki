@@ -93,7 +93,7 @@ as does [[Kartvelian]]  თქვენ (tkven) < 𓏏 [[𓅱]] 𓍿 𓈖 𓏥 (
 The hypothesized ancient forms of the ‘letters’  𓆑 𓎡 𓇋 𓅱 (see [Alphabet](Alphabet) and [Axioms](Axioms)) with slight shifts and dangling connotations play well into the above table:  
 [𓆑](𓆑) φ pthn⋍s*n:  φίδιn python snake [usually simply transcribed as ‘f’]  
 [𓎡](𓎡) *tcu: Kelle/cup/tasse [alt] vs jug, jar  
-[𓇋](𓇋) *fe feather/vieh ⇨ ve / we  
+[𓇋](𓇋) *fe* feather/vieh ⇨ ve / we  
 [𓅱](𓅱) µω:= u, uu, w, ‘un, ‘en, mwn  
 
 # possessives  

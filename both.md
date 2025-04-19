@@ -30,7 +30,7 @@
 𓃀 𓈖 𓏏 𓏮 | two baboons (which greet the morning sun) | Viannas +++ ⇔ Venus! bonobos (dual)  
 𓃀 𓈖 𓏏 𓏮 𓃻 | two baboons (which greet the morning sun) |  
 
-𓃀 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | bin*2 tittis  
+𓃀 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | bin*2* tittis  
 𓃀 𓈖 𓏏 𓏏 𓂒 𓄹 𓏥 | deep-bosomed (of women) | bend-tittis bosom < pothomn 𓃀 𓈖  
 
 [[𓏏]] 𓏮 | (enclitic part.) forsooth, pray | beide beten both bitte but 𓏏 𓏮 danken  

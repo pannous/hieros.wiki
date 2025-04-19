@@ -73,7 +73,7 @@ The following list gives estimates of carbon dating, the true inventions might h
 * Kayak is a traditional boat made by stretching seal skins over a framework of light driftwood or whalebone and then coating it with whale fat.  
 * 6,500 BCE, Northern Nigeria 8 meter [Dafuna canoe](https://en.wikipedia.org/wiki/Dufuna_canoe)  
 * Skin boats using leather or bark over a wood frame  
-* **wood planks** allowed the construction of large ships for war and commerce around 3,000 BCE.  
+* **wood* planks** allowed the construction of large ships for war and commerce around 3,000 BCE.  
 * 5000 BC Oldest proven [Mediteranian vessels](https://www.smithsonianmag.com/smart-news/five-canoes-discovered-northwest-of-rome-are-oldest-boats-ever-found-in-the-mediterranean-180984014/)  
 
 
@@ -81,7 +81,7 @@ In the hierarchy of inventions, axes play an important role with many very diffe
 𓈔 𓌎 𓍈 𓍇 𓍉 𓌏 𒂆 𒂇 𒀉  
 
 * ? Ka: tranchet axes ( Acheulean & Mesolithic )  
-* ? Ka: **blunt polished axes** ( Neolithic )  
+* ? Ka: **blunt* polished axes** ( Neolithic )  
 * ? ka: hoe ⇨ hand-ards ⇨ ard (scratch plough) ? ⇨ ox-plough 3800BC  
 
 Proto-Neolithic inventions:  
@@ -107,13 +107,13 @@ Also see late [[paleolithic-inventions]]
 ? bead shells perforated  
 
 * 25 ka: prehistoric **quern** 龙王产 Longwangchan !  
-* 23 ka Ohalo II handled **flint sickles**, grain and fruit planting (13/100 species = half of 90,000 seeds)  
-* 23 ka Ohalo II Bromus oat grass as **bait fodder**?  Rubus brambles preservation  
-* 23 ka Ohalo II **basalt bowls**  
+* 23 ka Ohalo II handled **flint* sickles**, grain and fruit planting (13/100 species = half of 90,000 seeds)  
+* 23 ka Ohalo II Bromus oat grass as **bait* fodder**?  Rubus brambles preservation  
+* 23 ka Ohalo II **basalt* bowls**  
 * 23 ka Ohalo II , Ein Gev, Azariq and Mal'ta **huts** ([brushwood](https://en.wiktionary.org/wiki/brushwood), tamarisk, ivory) half below ground: base camp?  
-* 23 ka - 19 ka Ohalo II **Grinding stones and mortars**  
-* 22 ka stone **mortar and pestle** (Kerbaran culture levante) “intentional cultivation” gardens  
-* 22 ka Karaneh 1000 **pierced shells** from Mediterranean and Red Seas ( 130 km and 270 km distance)  
+* 23 ka - 19 ka Ohalo II **Grinding* stones and mortars**  
+* 22 ka stone **mortar* and pestle** (Kerbaran culture levante) “intentional cultivation” gardens  
+* 22 ka Karaneh 1000 **pierced* shells** from Mediterranean and Red Seas ( 130 km and 270 km distance)  
 either worn as necklaces, headdresses, sewn onto clothing or attached to other artifacts (put on burned hut)  
 * Kebaran 23,000-16,500 BP  
 * 22-16 ka: engraved limestone **plaquettes**  
@@ -121,32 +121,32 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 22-16 ka: Bow and arrow (probable) !?  
 * 22-16 ka: First flat grinding stones and mortars, indicating processing of wild cereals.  
 * 20-10 ka: Zarzian (⇔ Kebaran ) backed bladelets  
-* 20-10 ka: Zarzian / Natufian : Domed **oven/hearth** structures, **storage pits**  
+* 20-10 ka: Zarzian / Natufian : Domed **oven/hearth** structures, **storage* pits**  
 * 20-10 ka: Zarzian / Natufian *Broad-spectrum revolution* nuts, legumes, small game, fish, mollusks  
-* 16 ka **shaft straighteners**  (Çakmaktepe Khiamian culture)  
-* 16 ka Wadi Hammeh 27 **circular stone buildings** 14m radius, pole support  
-* 14 ka Shubayqa Jordan **baked bread**  
+* 16 ka **shaft* straighteners**  (Çakmaktepe Khiamian culture)  
+* 16 ka Wadi Hammeh 27 **circular* stone buildings** 14m radius, pole support  
+* 14 ka Shubayqa Jordan **baked* bread**  
 * 13 ka:  **beer** in Haifa, [Natufian](https://en.wikipedia.org/wiki/Natufian_culture)  
 * 13 ka: dentistry in italy (bitumen fillings) ⇨ 7000 BC in Baluchistan drill  
 * 13 ka: "Good life" & abundance  
 * 12.5 ka: Natufian culture and villages spread from Arabia to Euphrates ⇔ Zarzian  
-* 12.5 ka: **selective killing** of male gazelles  
-* 12.8-11.6 ka: Younger Dryas, cold and dry, exposing soil … **hunger**? **broad spectrum**  
+* 12.5 ka: **selective* killing** of male gazelles  
+* 12.8-11.6 ka: Younger Dryas, cold and dry, exposing soil … **hunger**? **broad* spectrum**  
 * •	Late Natufian (e.g., Mallaha, Hayonim, Jericho): clear overlap  
 	•	Abu Hureyra I: continuous occupation through YD  
 	•	Mureybet IA–IB (Middle Euphrates): pre-Göbekli, ca. 10,200–9600 BCE  
 * plant cultivation & gardening:  
 * weeding (tree felling!?), transplanting, watering, pest control now necessary  
 * 12-10.8 ka: PPNA  10,000–8800 BCE (domestic) secondary **burials** and cemeteries  
-* 12-10 ka: Tash Tepeler Culture, peak 9400–8200 BCE **remembering hunger** ?  
-* 12.5 ka: direct evidence for **bow & arrow** (Stellmoor, Germany)  
+* 12-10 ka: Tash Tepeler Culture, peak 9400–8200 BCE **remembering* hunger** ?  
+* 12.5 ka: direct evidence for **bow* & arrow** (Stellmoor, Germany)  
 * 12 ka: Ein Gev tools for spinning **thread**  
 * 12 ka: **whorl** for flax spinning (perforated pebbles) => wheel 4000 BC  
 * 12 ka: **chert** arrows heads, with lateral notches, [Khiamian](https://en.wikipedia.org/wiki/Khiamian)? usage as **awls** **drills** knives  
 * 12-11 ka: **Agriculture** in the Fertile Crescent, [Hureyra](https://en.wikipedia.org/wiki/Tell_Abu_Hureyra) [Karaca](https://en.wikipedia.org/wiki/Karaca_Da%C4%9F)  
 * 12–11 ka: **Domestication** of sheep in Southwest Asia (followed shortly by pigs, goats and cattle)  
 * 11.5 ka houses were built on the ground level (before: half below ground)  
-* 11.5-10.5 ka  small female statuettes, **symbolic burying** of aurochs skulls (Khiamian)  
+* 11.5-10.5 ka  small female statuettes, **symbolic* burying** of aurochs skulls (Khiamian)  
 * 11.5 ka **Totems** (Shigir Idol), later in Americas  
 * 11-8 ka: Domestication of rice in China  
 * 11 ka: Constructed stone monument, **megaliths** – Göbekli Tepe, in Turkey  
@@ -154,17 +154,17 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 11 ka: gobekli 10,000 grinding stones and nearly 650 carved stone platters and vessels, up to 200 litres of liquid  
 * 10 ka: 90m²+80m²Terrazzo **concrete** lime mortar plaster at 850°C @ Taštepler & Kfar HaHoresh  
 * 9700 BC Khiam worship of the Woman and the Bull  
-* ? ka: Sultanian replaced Khiam microliths by **bifacial core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze).  
+* ? ka: Sultanian replaced Khiam microliths by **bifacial* core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze).  
 * 9500 BC: ventilated raised **granary** 𓊘 Jordan Dhra' & Karahan Tepe (AB)  
-* 9000 BC: Polished **basalt axe**  
+* 9000 BC: Polished **basalt* axe**  
 * 9000 BC: [proto writing](https://private-user-images.githubusercontent.com/516118/381961109-e4f5a6b2-4a96-42ac-850c-e8b16ffea9e2.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzAzODExMjksIm5iZiI6MTczMDM4MDgyOSwicGF0aCI6Ii81MTYxMTgvMzgxOTYxMTA5LWU0ZjVhNmIyLTRhOTYtNDJhYy04NTBjLWU4YjE2ZmZlYTllMi5qcGVnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTAzMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDEwMzFUMTMyMDI5WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MWEyMzEwMDAxZTk4ZTZmNzMyNzU5ZjBiYjM2YWE5N2EwZjU5NGQzNjE5MDY5ZDYyYzVhOTc0YzcwZjdkMjhiOSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.pCY4dT6Ka0on1xyA8aCOF3-4xG_np4SAf3i_C8_6gGo) 'Abr3 / [Jerf al Ahmar plaques](https://i.pinimg.com/originals/42/3d/e9/423de9088632866754283676ecf3da89.jpg)  
 * 9000 BC: [lentil](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Lentil) domestication  
 * 9000 BC: wooden poled huts / **tepee** and [[boat]]s in Europe before settlers! Howick, Star Carr  
 * 9000 BC: [White ware](https://en.wikipedia.org/wiki/White_Ware) burned lime **containers**  
-* 9000 BC: small **clay tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
-* 9000 BC: **Square Houses**, explosive rapid growth of the use of cereals in near East  
-* 9000 BC: house type with **underfloor channels** in Taş Tepeler  
-* 9000 BC: **Mudbricks**, and **clay mortar** in Jericho.  
+* 9000 BC: small **clay* tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
+* 9000 BC: **Square* Houses**, explosive rapid growth of the use of cereals in near East  
+* 9000 BC: house type with **underfloor* channels** in Taş Tepeler  
+* 9000 BC: **Mudbricks**, and **clay* mortar** in Jericho.  
 * 9000 BC: **rammed** earth **walls** in Fertile Crescent, later stabilized with lime or blood!  
 * 8500 BC: **millet** cultivation 南庄头 Nánzhuāngtóu (& pottery)  
 * 8000 BC: polished granite and [alabaster jars](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_B) (in Near East before pottery)  
@@ -174,37 +174,37 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 8000 BC: Patriarchic society [Aşıklı Höyük](https://en.wikipedia.org/wiki/Aşıklı+Höyük)??  
 * 8000 BC: **Oversea** settlement of Mediteranian islands  
 * 8th millennium bark cloth Çatalhöyük bast fibers from oak => **barkcloth** Guangxi ⋍5900 BC => [[Austronesia]] 3000 BC  
-* 7900 BC: **deep sea fishing** (tuna), [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... see Whaling  
+* 7900 BC: **deep* sea fishing** (tuna), [Franchthi](https://en.wikipedia.org/wiki/Franchthi) Greece... see Whaling  
 * 7500 BC: stone walled water **well** Atlit Yam (-12 m < NN)  
-* 7500 BC: **planned** hunt & work camp : **trading outpost**(Umm Dabaghiya)  
+* 7500 BC: **planned** hunt & work camp : **trading* outpost**(Umm Dabaghiya)  
 * 7500 BC: [[Nabta Playa]] ceramics, megaliths, herding  
 * 7500 BC: Neoliths reached Europe in [Sesklo](https://en.wikipedia.org/wiki/Sesklo)  
 * 7500 BC: child buried with a **cat** (Cyprus)  
-* 7000 BC: **Tanned leather** in the Indus Valley site of [[Mehrgarh]], Pakistan.  
-* 7000 BC: **Dental drill** in Mehrgarh, Pakistan.  
-* 7000 BC: **Alcohol fermentation** – specifically **mead**, in China  
-* 7000 BC: **Sled dog** and **Dog sled**, in Siberia.  
+* 7000 BC: **Tanned* leather** in the Indus Valley site of [[Mehrgarh]], Pakistan.  
+* 7000 BC: **Dental* drill** in Mehrgarh, Pakistan.  
+* 7000 BC: **Alcohol* fermentation** – specifically **mead**, in China  
+* 7000 BC: **Sled* dog** and **Dog* sled**, in Siberia.  
 * 7000-6700 BC pottery reaching Hassuna, stone vessels and White Ware were still being used  
-* 7000 BC **two level houses** in [Çayönü](https://en.wikipedia.org/wiki/Çayönü) Mureybet [Beidha ](https://en.wikipedia.org/wiki/Beidha_(archaeological_site))  
+* 7000 BC **two* level houses** in [Çayönü](https://en.wikipedia.org/wiki/Çayönü) Mureybet [Beidha ](https://en.wikipedia.org/wiki/Beidha_(archaeological_site))  
 * 7000 BC kitchen & living **rooms** separated,  upper levels used as **granaries**/**workshops**  
-* 7th Millennium: **__copper hammering__** in Tell Sotto and Maghzaliyah  
+* 7th Millennium: **__copper* hammering__** in Tell Sotto and Maghzaliyah  
 * 7000-5000 BC [Peiligang culture](https://en.wikipedia.org/wiki/Peiligang_culture) one of the oldest pottery in ancient China  
 * 6500 BC Proper **windows** and **doors** in Basta near Beidha  
-* 6500 BC Fulani lactase persistence 13910*T "NE-Africa 9686 BP"  
-* 6500 BC Evidence of **lead smelting** in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
+* 6500 BC Fulani lactase persistence 13910*T* "NE-Africa 9686 BP"  
+* 6500 BC Evidence of **lead* smelting** in [Çatalhöyük](https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk), Turkey  
 * 6400 BC [tholoi](kurgan) burial buildings in Yarim Tepe  
 * 6200 BC Community vessels 85 liters, [Nea Nikomedeia](https://en.wikipedia.org/wiki/Nea+Nikomedeia), Greece  
-* 6200 BC **Hip roof**, clay mixed with hay over thatch  (todo: older!)  
+* 6200 BC **Hip* roof**, clay mixed with hay over thatch  (todo: older!)  
 * 6200 BC spindle **whorls** for spinning **wool**, Nea Nikomedeia, Greece & Iran! =>  
 * 6200 BC woolen threads, ropes, lines, **leashes**! (woolen cloth and laces only 2000 years later!)  
 * 6000 BC: **Whaling** in Korea, Mediteranian, Basques and a bit later France (⇔ Megaliths!)  
 * 6000 BC: Pottery [**Kiln**](https://en.m.wikipedia.org/wiki/Kiln) in Mesopotamia [Yarim Tepe](https://en.wikipedia.org/wiki/Yarim_Tepe)(Iraq) after oven, metal furnace later  
-* 6th Millennium: **lead smelting** and hot copper hammering in Anatolia and [Yarim Tepe](https://en.wikipedia.org/wiki/Yarim_Tepe)(Iraq)  
+* 6th Millennium: **lead* smelting** and hot copper hammering in Anatolia and [Yarim Tepe](https://en.wikipedia.org/wiki/Yarim_Tepe)(Iraq)  
 * 6000–4800 BC [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) irrigation: Choga Mami 4700 BC 🗲 [[channel]]s, [[flax]]?  
 * 6,400 to 5,000 BC '[Ain Ghazal](https://en.wikipedia.org/wiki/Ain+Ghazal) & [Sha'ar HaGolan](https://en.wikipedia.org/wiki/Sha'ar+HaGolan):  
 * 6th millennium BC Yarmukian : 700 km trade network obsidian, pottery  
 * 6th polished stone vessels made of **alabaster** (or **marble**) in Yarmukian  
-* 6th **Pebble streets** in Yarmukian  
+* 6th **Pebble* streets** in Yarmukian  
 * 6th **courtyard** houses, ranging between 250 and 700 m² in Yarmukian  
 * 6th [Yarmukian ](https://en.wikipedia.org/wiki/Yarmukian) : 4.15 m well  
 * 6th Hassuna: jar burials with Venus & food => belief in the afterlife  
@@ -214,9 +214,9 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 5500 BC: Barbie **doll**   , Hamangia?  
 * 5300 BC: [[War]] massacres genocide (again?)  
 * 5300 BC: [Hacilar](https://en.wikipedia.org/wiki/Hacilar) heavy **fortifications** and small temple… newcomers!  
-* 5000 BC: **stamp seal** with tally marks Tel Tsaf, Halaf culture  
+* 5000 BC: **stamp* seal** with tally marks Tel Tsaf, Halaf culture  
 * 5000 BC: **silos** with 200sq.m for 30 tons (20 families 1 year storage)  
-* 5000 BC: **Copper smelting** in Serbia, after millennia of cold metal working  
+* 5000 BC: **Copper* smelting** in Serbia, after millennia of cold metal working  
 * 5000 BC: **Cotton** thread, in Mehrgarh, Pakistan, connecting the copper beads of a bracelet.  
 * 5000 BC: Seawall in Israel  
 * 5th millennium BC: Lacquer in China  
@@ -225,13 +225,13 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 5000-4000 BC: two tier settlement **hierarchy** in [Ubaid culture](https://en.wikipedia.org/wiki/Ubaid_period)  
 * 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites  
 * 4800 BC: **Sailing**! Kuwait, Ubaid 3  
-* 4800-4400 BC: **City Walls** to protect valuable oyster shell production in Dimini & Sesklo (founded 7500 BC!)  
+* 4800-4400 BC: **City* Walls** to protect valuable oyster shell production in Dimini & Sesklo (founded 7500 BC!)  
 * 4700 BC **Irrigation** at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf  
 * 4500–3500 BC: **Lost-wax casting** in Israel or the Indus Valley  
 * 4400 BC: Fired **bricks** in China.  
 * 5-4th BC: **[[secondary products revolution]]**  
 * 4th BC: milk 𓌸𓂋𓏋, cheese, leather[𓄛](𓄛), 𓎛 ropes, 𓐛 lines, laces 𓎤, threads [[𓐩]], [𓋳](𓋳) textiles [[𓎙]] …  
-* 4th BC: **beasts of burden** :  
+* 4th BC: **beasts* of burden** :  
 * 4th BC: animal-ard 𓍁 𓂋 𓏏 plowing with long irrigation furrows  
 * 4th BC: 4th millennium specialized regional production centers:  
 * 4th BC: woolworking => institutional sheep farming ( convertible husbandry )  
@@ -240,7 +240,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 4000 BC?: [silver](https://en.wikipedia.org/wiki/Silver#History) Carpatho-Balkan zone, 3600BC [Tepe Sialk](https://en.wikipedia.org/wiki/Tepe_Sialk)  
 * 4000 BC artificial **harbor**, [Limantepe](https://en.wikipedia.org/wiki/Limantepe) Izmir, Anatolia  
 * 4000 BC: Probable time period of the first diamond-mines in the world, in Southern India.  
-* 4000 BC: **Paved roads**, in and around the Mesopotamian city of Ur, Iraq (pebble roads see above)  
+* 4000 BC: **Paved* roads**, in and around the Mesopotamian city of Ur, Iraq (pebble roads see above)  
 * 4000 BC: **Plumbing**. The earliest pipes were made of clay, and are found at the Temple of Bel at Nippur in Babylonia. Earthen pipes were later used in the Indus Valley c. 2700 BC for a city-scale urban drainage system, and more durable copper drainage pipes appeared in Egypt, by the time of the construction of the Pyramid of Sahure at Abusir, c.2400 BCE.  
 * 4000–3500 BC: **Wheel**: potter's wheels in Mesopotamia and wheeled vehicles in Mesopotamia (Sumerian civilization), the Northern Caucasus (Maykop culture) and Central Europe (Cucuteni–Trypillia culture), reaching Harappa 3500 BC and China. Slow wheel tournette replaced by fast wheels after 3100 BC)  
 * 4000-3500 BC: specialized ropes from fibers of reed, palms, flax, grass, papyrus, leather, or hair (China 2800BC)  
@@ -254,7 +254,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 3630 BC: **Silk** garments (sericulture) in China  
 * 3500 BC: **Ploughing** on a site in Bubeneč, Czech Republic  
 * 3500 BC: Very early Indus script signs in Pakistan http://news.bbc.co.uk/1/hi/sci/tech/334517.stm ⇔ King Scorpion  
-* 3500 BC: **Cylinder Seal** **emblem** in Uruk and Susa after stamp seals in the Halaf culture  
+* 3500 BC: **Cylinder* Seal** **emblem** in Uruk and Susa after stamp seals in the Halaf culture  
 * 3500 BC: three tier settlement **hierarchy** in [[Uruk]] culture vs two in [[Ubaid]] 4500 BC  
 * 3400-3100 BC: **tattoos** in southern Europe, after [[Ubaid]] and likely Upper Paleolithic  
 * 3300 BC: Rise of Cycladic culture and Minoan civilization (Featuring 5500 BC Barbie doll , Hamangia)  
@@ -264,7 +264,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 2800 BC: copper [**mirror**](https://en.wikipedia.org/wiki/Keros-Syros_culture#/media/File:Frying_pan_080714.jpg) or earlier  
 * 2600 BC: Cotton was woven and dyed for clothing in Harappa (see 5000BC Cotton threads)  
 * 2600 BC: "fowl for fighting" Harappa  
-* 2200 BC: War [[chariot]] and **horse riding** (2ⁿᵈ domestication, big one, previously food)  
+* 2200 BC: War [[chariot]] and **horse* riding** (2ⁿᵈ domestication, big one, previously food)  
 …  
 [[modern-inventions]] ∞²  
 

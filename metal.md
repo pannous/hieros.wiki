@@ -78,8 +78,8 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𓃀 𓇋 𓄿 𓈅 𓈞 | metal (bronze ?, iron ?) |  
 
 𒌓𒉣𒇻 	par-zil-lu | iron | 𐤁𐤓𐤆𐤋 brzl /barzel/ “iron” פַּרְזְלָא ܦܪܙܠܐ parzəlā 𐎁𐎗 𐎏 𐎍 brḏl ⇔ bronzeˡ  
-𒌓𒉣𒇻 	par-zil-lu | iron | {fer} ferro < *ferzoᵐ > firon ƒ 𐤁𐤓𐤆𐤋 barzel ⇔ brutzel burn 𒌓𒌓 bretzel ;)  
-𒌓𒉣𒇻 	par-zil-lu | iron | {fer}želězo желе́зен ⋍ χαλκός > khalkós Proto-Sino-Tibetan *qhleks “(cast) iron”  +++  
+𒌓𒉣𒇻 	par-zil-lu | iron | {fer} ferro < *ferzoᵐ* > firon ƒ 𐤁𐤓𐤆𐤋 barzel ⇔ brutzel burn 𒌓𒌓 bretzel ;)  
+𒌓𒉣𒇻 	par-zil-lu | iron | {fer}želězo желе́зен ⋍ χαλκός > khalkós Proto-Sino-Tibetan *qhleks* “(cast) iron”  +++  
 𒌓𒉣𒇻  	par-zil-lu | iron |   {𓇳}dzèlzs geležìs σιδήρεος sιdḗreos (ι⋍l!) ⇔ solder 𓇳 shields ⇔ ḫapalki, “iron”  
 𒌓𒉣𒇻 	par-zil-lu | iron | ⇔ •prīsarną > īsarną eisern iron *h₁ésh₂r̥ 𒄭𒄭 𓇳 sarną ⇔ shields Schalk χαλκό  
 𒌓𒉣𒇻 	par-zil-lu | iron | ⇔  parzelle “a small piece or part” unlikely  
@@ -238,16 +238,16 @@ arkammana- (tribute) [Hittite arkamma-, argama(n) Ugaritic 'argmn] <<< argent
 
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | Blei@Hannig @ Docht 𓎛?  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | тодя  /todjia/ toža titi @ Quechua  
-𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | даш daš ⇔ dash taş “stone” सीसा sīsā ສີສະ sī sa *śwīnas  
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | даш daš ⇔ dash taş “stone” सीसा sīsā ສີສະ sī sa *śwīnas*  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | duktar [[duce]] 𒅗𒂵 DU.GA command  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | قَادَ qāda < ق و د q-w-d ⇔ guide  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | jhead > לead > lead VS  
-𓆓 𓎛 𓏏 𓏮 𓈓 | lead | johda johdattaa@Uralic *johtadak !  
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | johda johdattaa@Uralic *johtadak* !  
 𓂧 𓎛 𓏏 𓏮 𓈓 | lead | dvéret ⇔  עוֹפֶרֶת oféret  ⇔ 𒀀 𒁈 abaru(tum)  
 𓂧 𓎛 𓏲 𓏭 𓈒 | lead (metal) |  
 𓂧 𓎛 𓏲 𓏭 𓈒 | tin (metal) | ⲑⲣⲁⲛ 𓂧 𓈖 𓋴 𓍖 𓊌 [[dense]] þungur tungur tung "heavy" dank  
 
-𒀀 𒁈     | a-bar2    | lead | #abāru > *blīwī Blei ⇔ blue-[[black]] :  
+𒀀 𒁈     | a-bar2    | lead | #abāru > *blīwī* Blei ⇔ blue-[[black]] :  
 𒀀 𒁀 𒀸   |	a-ba-rum | lead | #abārum #abāru™ עוֹפֶרֶת oféret  
 𒀀 𒁀 𒀸   |	a-ba-rum | lead | ⇔ barium √bary heavy  
 𒀀 𒁀 𒀸   |	a-ba-rum | lead | •(ab)führen büuran  
@@ -282,7 +282,7 @@ arsenic bronze before tin bronze, all three likely related
 tin < ⲑⲣⲁⲛ ≈ tu₃.urudᵒⁿ  
 𒀭𒈾𒆪 an-na-ku  	lead, tin  ⇔ aqua [[𒀀]] ?  
 𒀭𒈾  an-na "tin or lead" #annaku ⇔ copper  
-𒀭𒈾 ᴰna *dinom *tiną tina tin ☑  
+𒀭𒈾 ᴰna *dinom* *tiną* tina tin ☑  
 𒀭𒈾 ⲑⲣⲁⲛ ⇔ stern star  
 
 𐀏-𐀼	ka-za 'of bronze'?  
@@ -295,7 +295,7 @@ tin < ⲑⲣⲁⲛ ≈ tu₃.urudᵒⁿ
 𒀭𒈾 ⇔ dēnārius dinar dēnī (“ten each”) ?  
 
 [[𓈕]] [cone](cone) [tin](tin) [𓆩](𓆩)  
-[[𓈕]] #tsa *tza *ts tsc sc  
+[[𓈕]] #tsa *tza* *ts* tsc sc  
 
 Thankfully these metals are also linked to the symbols [[𓏣]]⋍[[𓋹]] and [[𒋾]] since ancient times.  
 

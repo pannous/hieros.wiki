@@ -26,7 +26,7 @@
 𒆪 KUR кард kard цирхъ cirq 𐌷𐌰𐌹𐍂𐌿𐍃 ḫairus חֶרֶב ẖérev "sword" ⇔ [[𒆬]] KU₃  
 𒆪 KUR ⇔ 𒅊 agar₄ ugur "sword"  
 𒆪 KUR > •kul kill ҡылыс qılıs кӏалден ḳalden ⇔ 𒆬 KUˡ χαλκός khalkós ⇔ gladius gladiator:  
-𒆪 KUR > •kul Gaulish *kladyos Celtic *kladiwos “sword” ⇔ *kelh₂- [[keil]] “to beat, break”  
+𒆪 KUR > •kul Gaulish *kladyos* Celtic *kladiwos* “sword” ⇔ *kelh₂- [[keil]] “to beat, break”  
 𒆪 •ÇUR ছুরি churi ⇔ 𒄑𒆕𒀀 ҡорал qoral "weapon" герз gerz  
 𒂉 TU® թուր tʿur توره túra তরোয়াল tôroal তলোয়ার tôloar  
 𒂉 TUKUL ≈  

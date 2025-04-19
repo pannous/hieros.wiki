@@ -43,7 +43,7 @@ Currently ≈ 385 signs, up from 358
 
 [Cuneiform Syllabary](#Cuneiform-Syllabary) representation and [correspondences](#cuneiform-correspondences) see [bottom](#Cuneiform-Syllabary)  
 
-DOCUMENT ≈ dozen*khamsa 12*5 ≈ 𓎆 𓋴 𓏠 𓈖 ?  
+DOCUMENT ≈ dozen*khamsa* 12*5* ≈ 𓎆 𓋴 𓏠 𓈖 ?  
 
 # Linear-Elamite Syllabary  
 in ancient IAOUEH ≈ YHWH form as shown on "Syllabary Fragment"  (tab size 4)  
@@ -365,7 +365,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜑐 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𓇯 𓇲 𓋣 𓇰 𓇱 󴁣 󴁤 󴁥 󴁦 󴁧 󴁨 󴁩 󴁪 󴁫 󴁬 󴁭 󴁮 󴁯 󴁰 󴁱 󴃒 󴃓 󴃔 󴃕 󴃖 󴃗 󴃘 󴃙  
 𜑐 𔕙 chert stone (vs heart)  
 𜑐 H 𜑑 𜑒 𜑓 𜑔 𜑕 𜑖 𜑗 𜑘 𔗥 zu  
-𜎴 𜎳 𜎲 H Hundred 100? X 10*10 ⚠️ H! 𓏴 halt? whole?  
+𜎴 𜎳 𜎲 H Hundred 100? X 10*10* ⚠️ H! 𓏴 halt? whole?  
 
 # K Q 	𜏌	𜐩	𜑳	𜐺	𜑤	𜐳  
 # city special  
@@ -722,7 +722,7 @@ Beispiele von Verben mit Stammesmodifikation
 𒀴 𒀵 𒄯  
 
 
-𐘨 𐚅 𐁔	Kyr Chyr=Gold OK? *47	A_28 PurOrQuarErx  
+𐘨 𐚅 𐁔	Kyr Chyr=Gold OK? *47* A_28 PurOrQuarErx  
 𜐊 ≠ 𐙔  
 
 
@@ -756,7 +756,7 @@ See [[anatolian]] for open versus closed forms.
 
 𒆳 KUR 𜎺 ḫe huʳ as in 𜏙 𜏚 𜏛 𜏜  
 
-𒊑 re ⋍ ri 𜎣 ro ⋍ ru rotated 2*3 complement representation 𜎢 note 𒌋 in 𒊑 corresponding to dots 𜎆 •  
+𒊑 re ⋍ ri 𜎣 ro ⋍ ru rotated 2*3* complement representation 𜎢 note 𒌋 in 𒊑 corresponding to dots 𜎆 •  
 
 I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 𜒣 𜓥 𒐊 𒍝 Y:Z 𒅀 𒄿 𒍝 Y:I:Z  
 
@@ -1284,7 +1284,7 @@ Counting sheep UDU. IDIM .MES 𒇻𒅂𒈨𒌍  Widder = "planets" ( Akkadian bi
 12  zodiacs 𒀯 star groups (3*4) not attested until 1000BC **  
 12  year orbit of Jupiter along the ecliptic, used to define Babylonian zodiacs  
 13  cursed number (mixing 12 consonants with holy vocal row)  
-36  Egyptian decans form a year ( 6*6 / 3*12 / 3*10+6 )  
+36  Egyptian decans form a year ( 6*6* / 3*12* / 3*10+6 )  
 60  A bi-monthly period of 60 days (six decans) constitutes a half-[[season]] ( minutes in hour )  
 100  𓅱 𓏲 10 decans, significance? counting 𓅱 Animals and Slaves.  
 360 Six half-seasons + 5 gods constitute a year ( seconds in hour )  

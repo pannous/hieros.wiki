@@ -271,7 +271,7 @@ A
 𐀀	a µ Homa !!!  
 𐀄	u a'mur?  
 
-Bi ⇨ Pi / Wo 𐀞  𐀁𐀠 *Hyper Epi upon 𐀁𐀠 *PONT 𐀠𐀴  
+Bi ⇨ Pi / Wo 𐀞  𐀁𐀠 *Hyper* Epi upon 𐀁𐀠 *PONT* 𐀠𐀴  
 𐀁	her- beI 𓇤 pile heap hyper epi upon! 𐀁  
 𐀁	Lbes¬ des¬ 𐀴𓏏  
 𐀺	LBöe Boy Phøn Van 𐀺𐀏  -BO -WO : -BOn -Fon -Von -BOs -Fos -Vos  
@@ -279,7 +279,7 @@ Bi ⇨ Pi / Wo 𐀞  𐀁𐀠 *Hyper Epi upon 𐀁𐀠 *PONT 𐀠𐀴
 𐀺 bi ⇔ 𐁄 dwo 2  
 
 C 𐀲 #ta 𓎀 𐎣 KA 𓂓 C 𒄑 𓍿 𐀴 T 𓏏 𐀏 𐀰 cheir/cut  < SA 𐎿  𒀼  𐀑C:D𐀺  
-𐂒 𓋴 CYpr-Eschen cypres 𓍲𓈖𓆭 𓋴𓋴𓇛𓆭	*126  
+𐂒 𓋴 CYpr-Eschen cypres 𓍲𓈖𓆭 𓋴𓋴𓇛𓆭	*126*  
 
 
 D  
@@ -294,7 +294,7 @@ D
 E  
 𐀊	ia eye  
 𐀁	e Ä pae pile/heap  
-𐁁 ai Eisen 𐁁𐀏𐀭 Erz Erd … *pures  
+𐁁 ai Eisen 𐁁𐀏𐀭 Erz Erd … *pures*  
 
 F  
 𐀞 pa' fēil 非 𐀸 vn 𐀺 > vir "male"  
@@ -314,7 +314,7 @@ H/I/J
 𐀋	je 𐀂𐀋 vj Hexe/Witch 𐀂𐀋𐀩𐀊 HJ HXe Shie Chie Xie ! ⋍⋍  
 𐀊	ia eyen eyes ocu:=auge iSee  cardamon𐀊  
 𐀋	je X : hexe! witch⋍wij ++  
-𐀍	jo *tscho as 𓍇	ax 𐀍 aj atze  
+𐀍	jo *tscho* as 𓍇	ax 𐀍 aj atze  
 
 K  
 𐀏	KAʳ 𐀤 qe 𓐍 kars 𐀏𐀅𐀖𐀊 cardamon 𐀏𐀨𐀩𐀸 carafe 𐀏𐀔 karma ackerz 𐀏-𐀐 kaˡke chalco- χάλκεα  
@@ -322,7 +322,7 @@ K
 𐀐	KE cat 𐠌	KI workar? erGO  cc/sc/sg/ng "Mango" --  ⇔ 𐘥 A_25  
 𐀑	KId cut 4Δ CVΔ 𐀑 Kittel  
 𐀒	KO 𐠊 KA Kopf qooph 'cock' ;)  
-𐀓	KU ky ≠ 𐁓 *KO curve !?  
+𐀓	KU ky ≠ 𐁓 *KO* curve !?  
 𐁔 < ARX ERZ X 𐀋 heXe!   𐁔 ⇨ cyros GOLD ☑!! 𐠎	KUros gold < 𐀏𐀭 𐀋  
 
 L⇨R  
@@ -339,20 +339,20 @@ M
 𐀕 ME miel 𓆤 󲂄 󲂃 宓 mì 必 bì bee  
 𐀕	MEʳ 𓍁 𐀄 𓌹 𓌸 𓌻  𐀄-𐀕 U-ME ≈ amore 𒀫 amar •calf vs Mäh   𐀕𐀙 -manner -ment! (being/habend)  
 𐀘	MU Muh:Kuh/Bos  
-𐀪	RI ER vir *renmin 亻人 rén 𐀪 rin  
+𐀪	RI ER vir *renmin* 亻人 rén 𐀪 rin  
 𐀪	MEn vs 𐂀 man/viri  
-𐀀	A *MAr/AM/ARM !!!  ᛖäres 	e *ehwaz/*hewas horse/heqphos/hiqpos/hippos ᛖeqvors Merkur  
+𐀀	A *MAr/AM/ARM !!!  ᛖäres 	e *ehwaz/*hewas* horse/heqphos/hiqpos/hippos ᛖeqvors Merkur  
 𐀄	U a'mur [[𓌹]]  
 𐀊 [[目]] mù mir moyn ⇨ eye 目眼 mùyǎn mùygēn 艮  
 𐀸𐀸 2 * mina minute 2ⁿᵈ weight order man  -men / -wen (plural)! -ren -ler 𐘽•WR #RJA  ⇔ 𐁚 second  
 
 N  
 𐀙	na  
-𐀚	ne nau ♆ Neptune  ≠ 𐘘 LA 𐀬 LU ≠ NA 𐁀 ha *NHAUL ♆=𐀚…𐀡𐀮𐀆𐀺𐀚 Poseidon ⋍  ++ R2L: N.P.T.H.𐀡 Neptune! ♆=𐀚  
+𐀚	ne nau ♆ Neptune  ≠ 𐘘 LA 𐀬 LU ≠ NA 𐁀 ha *NHAUL* ♆=𐀚…𐀡𐀮𐀆𐀺𐀚 Poseidon ⋍  ++ R2L: N.P.T.H.𐀡 Neptune! ♆=𐀚  
 𐀛	ni	ᚾ  
 𐀛	nix / fix : figs!  
 𐀛	nü  
-𐀝	nu 𐚚 new 𐠚	 NEpo ny 𐀝	*55  
+𐀝	nu 𐚚 new 𐠚	 NEpo ny 𐀝	*55*  
 𐀖	mi NV!  
 𐀜	no HNd ⇔ 𓇲 Train  
 𐀐 NG/SC 'ke' --  
@@ -362,7 +362,7 @@ OP
 𐀃	o epi- upon ab- apo- bu- bes 𓊪 OHNE:DEFICIT  𓉗 hut/hei(m)/port 𐀷	PO 𓉐  
 𐀞	PAn 𓎟	 𐀞	Lbull 𐀞	πy  𐀯sw  𐀞vir𐀪  
 𐀟	pe⋍BULK/BUNCH!  
-𐀠	pi pile Epi 𐀁𐀠 upon ⇨ *PONT 𐀠𐀴𓏏 Brot𓏏  
+𐀠	pi pile Epi 𐀁𐀠 upon ⇨ *PONT* 𐀠𐀴𓏏 Brot𓏏  
 𐀡	po pho who pfote 𐀡 SP! : ‘so‘ 𐀰 cheiro  
 𐀢	pu Pute/Pudel/aPu:Bull 勿!wù 𓅡?  
 𐁇	PTe 𓉐  
@@ -375,13 +375,13 @@ OP
 
 Q/K/P 𐀏𐀤𐃏𓊖𓐍Θ  
 𐀤𐀣𐀒𓁷 Kopf/CePhal/Shyper ⇨ γκϝέ !!!  𐀣 γκϝέ.si.le.u = basileus! Chef Schäfer Spas γκBoss 𓄊pow's 𓄋  
-𐀤	qe 𓐍 [[que]] 'and' 𓎛𓂝 γκϝέ! qvasi 𓎛𓉻𓂝𓄿𓀔𓀀𓏥 cvase 𓏀 𐀏 *qphtr 4  kafe/karaffe ⇔ sharaph !  
+𐀤	qe 𓐍 [[que]] 'and' 𓎛𓂝 γκϝέ! qvasi 𓎛𓉻𓂝𓄿𓀔𓀀𓏥 cvase 𓏀 𐀏 *qphtr* 4  kafe/karaffe ⇔ sharaph !  
 𐀤 pros/plus + ⇔ ka  
 𐀦	qo 革 Gé gen san 𐀼 zan  𐀦	po?  
 𐀥	qi cVieh/cow 𐀥𐀨 chirad=baby 𓐍𓏤𓀔  𓎛𓇬𓈖 children / 𐀥𐀨 puert:birth/bos !  
 𐀣	qa/pa2 *Q/P 𐩤 	qoph 𐤒	ቀ  
 𐀒	Kopf 𐀣 CePhal 𐀏𐀒 kArc=Copper χαλκόν  
-𐁁 *pu:aisen 𐀮	se  *pures Eisen Erd Erz 𐁁𐀏𐀭 …  
+𐁁 *pu:aisen 𐀮	se  *pures* Eisen Erd Erz 𐁁𐀏𐀭 …  
 𐁆	PU2 phish ⋍ psi 𐁕 Poseidon / Neptune ♆  
 
 
@@ -396,7 +396,7 @@ R
 𐀬	lu	≠ ¬LA 𐀬wROng  
 𐀩	Le (re) lance ⇔ 𐀪	ri/vir 𐂀  
 𐀂 i -ir -er -ler -ter 𓏛 𓏥  plural! ⇔ 𐘙 RE 𐀩 re  
-𐀫	roT *PROTO ro2𐁊: Heart𐁊/Anchor 𒁇𒈦+ 𒇻 ram/Lamm  
+𐀫	roT *PROTO* ro2𐁊: Heart𐁊/Anchor 𒁇𒈦+ 𒇻 ram/Lamm  
 𐀫	lo 𒇻 Lu Lamm ram goat  
 𐁉	rai cfRAn:  SAFFRON  
 𐁊𐀶 *♡RT 𐁊hR:T𐀶  𐀏𐀶𐀫 charter/cargo  
@@ -412,7 +412,7 @@ S
 
 T  
 𐀲		ta 𓍿 ⇔ Tier!  𐎣 KA 𓂓 C 𒄑  
-𐀫		*RT! <Heart<KReutz Z𐀿 𐁊	RO2 𐀶tu < σταυρός *star coeuross ξύλον κράζ:shriek 𓅆  
+𐀫		*RT! <Heart<KReutz Z𐀿 𐁊	RO2 𐀶tu < σταυρός *star* coeuross ξύλον κράζ:shriek 𓅆  
 𐀵		to2 TT th Terminal T 𐀯𐀵 sWheat 𓆱𓇛𓇜!  𓃀𓈖𓇋𓏏𓇜𓏛 benith⇨VENUS  
 𐀯		𓇓 Swheat seed Θ sth PS	Crete 𓎡𓆑𓍘 𓅱𓈉   𐃏𐃌𐃍 QaPuTi* KFTi ⋍ CRETE!! ⇨ coaST  
 𐀳		te3 mutTer/docTor -Tian -Cian Zoon ⲥⲏⲓⲛⲓ 𓆣𓄜𓄛𓄝𓊑  𐀳𐀃𐀂 Theon: Devine Gods  
@@ -427,7 +427,7 @@ U
 V / W / F / Ph  
 𐀷	wa wool pa3 Φάνης palace  
 𐀸	we weight ⇔ 𐄸 𐀸𐀸 2 * mina minute 2ⁿᵈ 𐀸 weight order ⇔ 𐁚 second  
-𐀸	we ⋍⋍ Welle / Wend VanDo = Water   𐘽 𐁈 RW row/River  *Shui schwan?  
+𐀸	we ⋍⋍ Welle / Wend VanDo = Water   𐘽 𐁈 RW row/River  *Shui* schwan?  
 𐀸	wer -plural 𓏲𓍢𓍬وفق	 𐘽 •WR #RJA vir = man 𐁚 ⋍ 𐀸𐀸  
 𐀸	wns -plural 𓏲𓍢𓍬وفق	 ! 𐁚⋍𐀸𐀸⋍minas! (weight) -men (plural)!  
 𐀺	LBöe Boy Phøn Van 𐀺𐀏  -BO -WO : -BOn -Fon -Von -BOs -Fos -Vos  
@@ -474,155 +474,155 @@ Special:
 νικύλεον· τὸ σῦκον ἐν ταῖς Κρητικαῖς γλώσσαις (attributed to Hermonax in Athenaeus Deipnosophistae 76e).  
 
 Unknown / doubtful:  
-𐁒	*22 eve/Ram/Gamse/Goat  
-𐁓	*34 ⋍  Linear A   𐚓 Taur:Cattle?   10693  𐠓	LUn 𓇺 !!!! 𐘼 𐙧 𐘭 Lux Leucht Licht ?  
-𐁓'	*35 reverse 𐁓 ≈ 𐀓	ky ≠ 𐁓 *KO !?  
-𐁔	*47	 Cyro? 𐀋+O  
-𐁕	*49 ! << 𐀐⋍𐁕⋍𐘪⋍𐘜⋍𐁆 PU phish ⋍ psi  Bote/Puck/Pool << swamp ? 𐦈  
-𐁖	*56  
+𐁒	*22* eve/Ram/Gamse/Goat  
+𐁓	*34* ⋍  Linear A   𐚓 Taur:Cattle?   10693  𐠓	LUn 𓇺 !!!! 𐘼 𐙧 𐘭 Lux Leucht Licht ?  
+𐁓'	*35* reverse 𐁓 ≈ 𐀓	ky ≠ 𐁓 *KO* !?  
+𐁔	*47*  Cyro? 𐀋+O  
+𐁕	*49* ! << 𐀐⋍𐁕⋍𐘪⋍𐘜⋍𐁆 PU phish ⋍ psi  Bote/Puck/Pool << swamp ? 𐦈  
+𐁖	*56*  
 𐁖	PA3 ≠ Eye Voye?  L'pen?  
-𐁗	*63 MT? <<  𓇏 ?  
+𐁗	*63* MT? <<  𓇏 ?  
 𐁘	SWI  
-𐁘	*64  
+𐁘	*64*  
 𐀎	JU? yodh? Jud? black  
-𐀎	*65  
-𐁙	ZU? Zoon! 𐙀 *TIER KFR? geZiefer  
-𐁙	*79  
+𐀎	*65*  
+𐁙	ZU? Zoon! 𐙀 *TIER* KFR? geZiefer  
+𐁙	*79*  
 𐁚	SWA SW! ≠ two Swain 22? ⇔ Mina!  
-𐁚	*82  
-𐁛	*83  
-𐁜	*86 Kiefer(?) @Vinka/Sumer!  
-𐁝	*89  
+𐁚	*82*  
+𐁛	*83*  
+𐁜	*86* Kiefer(?) @Vinka/Sumer!  
+𐁝	*89*  
 
 
-𐂀	*100  
+𐂀	*100*  
 𐂀	MAN vs 𐀪 RI : ER Herr RenMin  
 𐂀	VIR ⇔ 𐘠AVAN? 𐘡  
-𐁑	*19 Woman?  
-𐂁	*102  
+𐁑	*19* Woman?  
+𐂁	*102*  
 𐂁	MUL  
 𐂁	WO'MAN 𐂀  
-𐁐	*18  
+𐁐	*18*  
 
-𐂂	*104  
+𐂂	*104*  
 𐂂	DEER  
 𐂃	EQUID  
 𐂃	HORSE  
-𐂃	*105  
-𐂄	 	*105f  
+𐂃	*105*  
+𐂄	 	*105f*  
 𐂄	 	MARE  
-𐂅	*105m  
+𐂅	*105m*  
 𐂅	STALLION (Hengst)  
 
 𐁒	RAm  
-𐁒	*22  
-𐂈	*107  
+𐁒	*22*  
+𐂈	*107*  
 𐂈	SHE-GOAT  
 𐂈		CAP:Schaf  
 𐂈		CAPRICORN  
 𐂉		CAPR𐀪 (m)  
 
 𐀥	QI : SHEEP  ⋍ 𐀕 me Mäh vs 𐀘 Muh  
-𐀥	*21  
+𐀥	*21*  
 𐀥	WE  
 𐀥	WEKATA  
 𐀥	OVIS  
 𐀥	SHEEP  
-𐂆	*75  
+𐂆	*75*  
 𐂆	EVE  
 𐂇	GOAT  
 𐂇	RAM  
 
-𐀘	*23  
+𐀘	*23*  
 𐀘		MU  
 𐂌		LBO:Bos Alp vs Muh/Kuh  
 𐂍		LBA:Bull  
 
 𐁂	AU  
-𐁂	*85  
+𐁂	*85*  
 𐂊	SAU  
-𐂋	*108  
+𐂋	*108*  
 𐂋	LBOAR  
 
 𐁀	ha 	?  
-𐁀	*25  
+𐁀	*25*  
 𐁁	ai 爱? amur?  
-𐁁	*43  
+𐁁	*43*  
 𐁂	au Sau  
-𐁂	*85  
+𐁂	*85*  
 𐁃	dwe two2 vs 𐁚	SWA SW! zwei  𐁃 vs  qoph  
-𐁃	*71  
+𐁃	*71*  
 𐁄	dwo djudge dad tlt 1.)TILT 2.)TALENT!!  
-𐁄 *90  
+𐁄 *90*  
 𐁅	nwa NEVER/NO 𓂜 niX Händwe? hämndi empty: a¬met'ig: ¬measury  
-𐁅	*48  
+𐁅	*48*  
 𐁇	pte ⋍ •port! 𓉐 𓊪𓏏𓇯/󴃙  
 𐁇	pte ⋍ •part spalt ⇔ pelt 𓄜 !  
-𐁇	*62  
+𐁇	*62*  
 𐁆	phu ⋍ psi !  
-𐁆	*29  
+𐁆	*29*  
 𐁈	rya  row<ruder?  
-𐁈	*76  
+𐁈	*76*  
 𐁉	rai 𓇳𓆣 scarai!?  
-𐁉	*33  
+𐁉	*33*  
 𐁊	ryo  core/heart? ⇔ 𐀶  
-𐁊	*68  
+𐁊	*68*  
 𐁋	tya Tier! 𓄜 5?  
-𐁋	*66  
+𐁋	*66*  
 𐁌	twe  tbi? 2 tits?  
-𐁌	*87  
+𐁌	*87*  
 𐁍	two  
 𐁍	dough: bread  
-𐁍	*91  
+𐁍	*91*  
 
 Units	of	Measurement  
-𐂎	*120  
+𐂎	*120*  
 𐂎	GRA  
 𐂎	GRAIN ⇔ 𓌨 KERN  
-𐂏	*121  
+𐂏	*121*  
 𐂏	HORDE ≠ 𓊹 Horus  
 𐂏	LBARLEY ≠ 𓊹 Pãter  
-𐂐	*122  
+𐂐	*122*  
 𐂐	OLIVEN  
-𐀛	*30  
+𐀛	*30*  
 𐀛 NIX nichts vs 𐁅	NWA never ¬ NO 𓂜 niX 𐁅  
 𐀛	FIGS Fixx ;)  
 𐀛	FICUS  
-𐀎	*65  
+𐀎	*65*  
 𐀎	FARINA  
 𐀎	FLOUR / Mill'd  
-𐂑	*123  
+𐂑	*123*  
 𐂑	AROM  
 𐂑	AROMA  
-Coriander	*70  
+Coriander	*70*  
 𐀭	SA samen  
-𐀭	*31  
+𐀭	*31*  
 𐀭	Sesame  
-Cumin	*81  
-Celery	*9  
-Fennel	*80  
-cyperus	*124  
-𐂒PYC	*125  
-𐂒cyperus	*125  
-𐂒CYP	*126  
-𐂒KU	*126  
+Cumin	*81*  
+Celery	*9*  
+Fennel	*80*  
+cyperus	*124*  
+𐂒PYC	*125*  
+𐂒cyperus	*125*  
+𐂒CYP	*126*  
+𐂒KU	*126*  
 𐂓	KAPO 𐀏𐀡 ka-po 𒄒 kib καρπός karpós 𓂧 𓄿 𓃀 •cheirbe "grape"  
 𐂓	FRUIT = F + rad !!  vs  𐀛	Figs/ficus  
-𐂓	*127  
+𐂓	*127*  
 𐂔	KANAKO (crokus)  
 𐂔	safflower  
-𐂔	*128  
+𐂔	*128*  
 
 𐂕	OLE  
-𐂕	*130  
+𐂕	*130*  
 𐂕	OIL  
 𐂖	VIN  
-𐂖	*131  
+𐂖	*131*  
 𐂖	wine  
 𐂘	unguent: Salbe  
-𐂘	*133  
+𐂘	*133*  
 𐂙	honey  
-𐂙	*135  
+𐂙	*135*  
 
 𐃣	Tasse  
 𐃤	CAN  
@@ -633,77 +633,77 @@ cyperus	*124
 𐃠	TRIPOD  
 𐃟	 200  
 𐃟 	PAN  
-𐃠	*201	TRI  
+𐃠	*201* TRI  
 𐃠		TRIPOD  
 𐃠		CAULDRON  
-𐃡	*202 JAR  
+𐃡	*202* JAR  
 𐃡	pōculum  
 𐃡	GOBLET  
-𐃢	*203 PITHOS pot vase  
+𐃢	*203* PITHOS pot vase  
 𐃢	urceus  
 𐃢	WINE JAR  
-𐃣	*204 JUG  
+𐃣	*204* JUG  
 𐃣	hirnea  
 𐃣	EWER  
-𐃤	*205  
+𐃤	*205*  
 𐃤	hirnula  
 𐃤	JUG, JUGLET  
-𐃥	*206 HYDRIA  
-𐃦	*207  
+𐃥	*206* HYDRIA  
+𐃦	*207*  
 𐃦	TRIPOD  
-𐃧	*208  
+𐃧	*208*  
 𐃧	LBOWL  
 𐃧	PAT:POT  
 𐃧	petra  
-𐃨	*209  
+𐃨	*209*  
 𐃨	AMPH  
 𐃨	AMPHORA  
-𐃩	*210  
+𐃩	*210*  
 𐃩	STIRRIP ⇔ Sirup,Saraph  
-𐃪	*211  
+𐃪	*211*  
 𐃪	WATER	LBOWL  
-𐃫	*212 URN  
+𐃫	*212* URN  
 𐃫	SIT  
 𐃫	situla  
-𐃬	*213 DISH ⋍ *110 : Weight  
+𐃬	*213* DISH ⋍ *110* : Weight  
 𐃬	KILO 𒆠𒇲 KI.LÁ : Weight  
 𐃬	LANX  
 𐃬	ALL  
 𐃬	COOKING	LBOWL ↔jug cup ...  
-𐃄	*220  
+𐃄	*220*  
 𐃄	scamnum  
 𐃄	FOOTSTOOL   𐃟	PAN  𐃧	PAT POT 𐃄 Podest  
-𐃅	*225  
+𐃅	*225*  
 𐃅	ALV  
 𐃅	alveus  
 𐃅	Weapons ⋍ 𐃟	PAN! Arma  
-𐃆	*230  
+𐃆	*230*  
 𐃆	HAS  
 𐃆	hasta  
 𐃆	SPEAR  
-𐃇	*231  
+𐃇	*231*  
 𐃇	SAG  
 𐃇	SAX  
 𐃇	SACH  
 𐃇	sagitta  
 𐃇		ARROW  
-𐃈	*232  
+𐃈	*232*  
 𐃈	AXE  
-𐃉	*233  
+𐃉	*233*  
 𐃉	DAGGER 	vs 𐃊	!  
-𐃊	*234  
+𐃊	*234*  
 𐃊	SWORD  
 𐃊	GLA  
 𐃊	gladius  
 
-𐃏	 WHEEL *243  
+𐃏	 WHEEL *243*  
 𐃏	 cROTA  
 𐃏 ΣΡΟΧ:kreis⋍wheel  
 𐃍	CUR CAR GRT: BIG  
 𐃌	CHARIOT GRT: BIG  
-𐃌	WHEELED	CHARIOT 	*240 ≠  
-𐃍	WHEELLESS	CHARIOT *241  
-𐃎	*242  qvar : car/CHARIOT  
+𐃌	WHEELED	CHARIOT 	*240* ≠  
+𐃍	WHEELLESS	CHARIOT *241*  
+𐃎	*242*  qvar : car/CHARIOT  
 𐃎	CAPS	capsus  
 𐃎	CHARIOT	FRAME  
 
@@ -977,7 +977,7 @@ Tartaria Tablets
 𐘃 ☽☽☽ o  𓌏  𓂐𓎡?  
 𐘵 𐃡 𐘥 𓃾	 𐚣  𐚣 ?  
 
-𒀭 𐘥 𐠀 🔯	✡ 6! vs ۞ vs 4+8=12 (seasons⇨months)!!! ☩ + 4*2  
+𒀭 𐘥 𐠀 🔯	✡ 6! vs ۞ vs 4+8=12 (seasons⇨months)!!! ☩ + 4*2*  
 
 𐁖 𐃊   | 𐀳 𐃊 𐃊 o c  
 ------+--𐘦--𓇺-----  
@@ -1085,7 +1085,7 @@ See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship
 
 𐙫 I 𐘇 A 𐘇 a neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
-𐘠 TI 𐀴 ti 𓏏 ta female! 𐀺 WOman 𐘠⋍VM/AVA/EVE OVIs EVEs *dAi 𐀴 *tai tell   𐙚 𐘡  大 dà  upont  
+𐘠 TI 𐀴 ti 𓏏 ta female! 𐀺 WOman 𐘠⋍VM/AVA/EVE OVIs EVEs *dAi* 𐀴 *tai* tell   𐙚 𐘡  大 dà  upont  
 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 mixed neuter ? 𐀴 ti ⋍ 𐙛 •SI 𐀯 si 𐘤•SI she? as in 𐘏 : 𐘑 : 𐚽/𐘐 she-goat sheep capre  
 
 Linear-B  
@@ -1162,80 +1162,80 @@ Interestingly some ligature series extend to non-animals:
 𐋃  CARIAN LETTER ST₂ Cζ ⇔ K@Hindu  
 
 
-𐀀 LINEAR B SYLLABLE LB008 A *8  
-𐀁 LINEAR B SYLLABLE LB038 E *38  
-𐀂 LINEAR B SYLLABLE LB028 I *28  
-𐀃 LINEAR B SYLLABLE LB061 O *61  
-𐀄 LINEAR B SYLLABLE LB010 U *10  
-𐀅 LINEAR B SYLLABLE LB001 DA *1  
-𐀆 LINEAR B SYLLABLE LB045 DE *45  
-𐀇 LINEAR B SYLLABLE LB007 DI *7  
-𐀈 LINEAR B SYLLABLE LB014 DO *14  
-𐀉 LINEAR B SYLLABLE LB051 DU *51  
-𐀊 LINEAR B SYLLABLE LB057 JA *57  
-𐀋 LINEAR B SYLLABLE LB046 JE *46  
-𐀍 LINEAR B SYLLABLE LB036 JO *36  
-𐀎 LINEAR B SYLLABLE LB065 JU *65  
-𐀏 LINEAR B SYLLABLE LB077 KA *77  
-𐀐 LINEAR B SYLLABLE LB044 KE *44  
-𐀑 LINEAR B SYLLABLE LB067 KI *67  
-𐀒 LINEAR B SYLLABLE LB070 KO *70  
-𐀓 LINEAR B SYLLABLE LB081 KU *81  
-𐀔 LINEAR B SYLLABLE LB080 MA *80  
-𐀕 LINEAR B SYLLABLE LB013 ME *13  
-𐀖 LINEAR B SYLLABLE LB073 MI *73  
-𐀗 LINEAR B SYLLABLE LB015 MO *15  
-𐀘 LINEAR B SYLLABLE LB023 MU *23  
-𐀙 LINEAR B SYLLABLE LB006 NA *6  
-𐀚 LINEAR B SYLLABLE LB024 NE *24  
-𐀛 LINEAR B SYLLABLE LB030 NI *30  
-𐀜 LINEAR B SYLLABLE LB052 NO *52  
-𐀝 LINEAR B SYLLABLE LB055 NU *55  
-𐀞 LINEAR B SYLLABLE LB003 PA *3  
-𐀟 LINEAR B SYLLABLE LB072 PE *72  
-𐀠 LINEAR B SYLLABLE LB039 PI *39  
-𐀡 LINEAR B SYLLABLE LB011 PO *11  
-𐀢 LINEAR B SYLLABLE LB050 PU *50  
-𐀣 LINEAR B SYLLABLE LB016 QA *16  
-𐀤 LINEAR B SYLLABLE LB078 QE *78  
-𐀥 LINEAR B SYLLABLE LB021 QI *21  
-𐀦 LINEAR B SYLLABLE LB032 QO *32  
-𐀨 LINEAR B SYLLABLE LB060 RA *60  
-𐀩 LINEAR B SYLLABLE LB027 RE *27  
-𐀪 LINEAR B SYLLABLE LB053 RI *53  
-𐀫 LINEAR B SYLLABLE LB002 RO *2  
-𐀬 LINEAR B SYLLABLE LB026 RU *26  
-𐀭 LINEAR B SYLLABLE LB031 SA *31  
-𐀮 LINEAR B SYLLABLE LB009 SE *9  
-𐀯 LINEAR B SYLLABLE LB041 SI *41  
-𐀰 LINEAR B SYLLABLE LB012 SO *12  
-𐀱 LINEAR B SYLLABLE LB058 SU *58  
-𐀲 LINEAR B SYLLABLE LB059 TA *59  
-𐀳 LINEAR B SYLLABLE LB004 TE *4  
-𐀴 LINEAR B SYLLABLE LB037 TI *37  
-𐀵 LINEAR B SYLLABLE LB005 TO *5  
-𐀶 LINEAR B SYLLABLE LB069 TU *69  
-𐀷 LINEAR B SYLLABLE LB054 WA *54  
-𐀸 LINEAR B SYLLABLE LB075 WE *75  
-𐀹 LINEAR B SYLLABLE LB040 WI *40  
-𐀺 LINEAR B SYLLABLE LB042 WO *42  
-𐀼 LINEAR B SYLLABLE LB017 ZA *17  
-𐀽 LINEAR B SYLLABLE LB074 ZE *74  
-𐀿 LINEAR B SYLLABLE LB020 ZO *20  
-𐁀 LINEAR B SYLLABLE LB025 A2 *25  
-𐁁 LINEAR B SYLLABLE LB043 A3 *43  
-𐁂 LINEAR B SYLLABLE LB085 AU *85  
-𐁃 LINEAR B SYLLABLE LB071 DWE *71  
-𐁄 LINEAR B SYLLABLE LB090 DWO *90  
-𐁅 LINEAR B SYLLABLE LB048 NWA *48  
-𐁆 LINEAR B SYLLABLE LB029 PU2 *29  
-𐁇 LINEAR B SYLLABLE LB062 PTE *62  
-𐁈 LINEAR B SYLLABLE LB076 RA2 *76  
-𐁉 LINEAR B SYLLABLE LB033 RA3 *33  
-𐁊 LINEAR B SYLLABLE LB068 RO2 *68  
-𐁋 LINEAR B SYLLABLE LB066 TA2 *66  
-𐁌 LINEAR B SYLLABLE LB087 TWE *87  
-𐁍 LINEAR B SYLLABLE LB091 TWO *91  
+𐀀 LINEAR B SYLLABLE LB008 A *8*  
+𐀁 LINEAR B SYLLABLE LB038 E *38*  
+𐀂 LINEAR B SYLLABLE LB028 I *28*  
+𐀃 LINEAR B SYLLABLE LB061 O *61*  
+𐀄 LINEAR B SYLLABLE LB010 U *10*  
+𐀅 LINEAR B SYLLABLE LB001 DA *1*  
+𐀆 LINEAR B SYLLABLE LB045 DE *45*  
+𐀇 LINEAR B SYLLABLE LB007 DI *7*  
+𐀈 LINEAR B SYLLABLE LB014 DO *14*  
+𐀉 LINEAR B SYLLABLE LB051 DU *51*  
+𐀊 LINEAR B SYLLABLE LB057 JA *57*  
+𐀋 LINEAR B SYLLABLE LB046 JE *46*  
+𐀍 LINEAR B SYLLABLE LB036 JO *36*  
+𐀎 LINEAR B SYLLABLE LB065 JU *65*  
+𐀏 LINEAR B SYLLABLE LB077 KA *77*  
+𐀐 LINEAR B SYLLABLE LB044 KE *44*  
+𐀑 LINEAR B SYLLABLE LB067 KI *67*  
+𐀒 LINEAR B SYLLABLE LB070 KO *70*  
+𐀓 LINEAR B SYLLABLE LB081 KU *81*  
+𐀔 LINEAR B SYLLABLE LB080 MA *80*  
+𐀕 LINEAR B SYLLABLE LB013 ME *13*  
+𐀖 LINEAR B SYLLABLE LB073 MI *73*  
+𐀗 LINEAR B SYLLABLE LB015 MO *15*  
+𐀘 LINEAR B SYLLABLE LB023 MU *23*  
+𐀙 LINEAR B SYLLABLE LB006 NA *6*  
+𐀚 LINEAR B SYLLABLE LB024 NE *24*  
+𐀛 LINEAR B SYLLABLE LB030 NI *30*  
+𐀜 LINEAR B SYLLABLE LB052 NO *52*  
+𐀝 LINEAR B SYLLABLE LB055 NU *55*  
+𐀞 LINEAR B SYLLABLE LB003 PA *3*  
+𐀟 LINEAR B SYLLABLE LB072 PE *72*  
+𐀠 LINEAR B SYLLABLE LB039 PI *39*  
+𐀡 LINEAR B SYLLABLE LB011 PO *11*  
+𐀢 LINEAR B SYLLABLE LB050 PU *50*  
+𐀣 LINEAR B SYLLABLE LB016 QA *16*  
+𐀤 LINEAR B SYLLABLE LB078 QE *78*  
+𐀥 LINEAR B SYLLABLE LB021 QI *21*  
+𐀦 LINEAR B SYLLABLE LB032 QO *32*  
+𐀨 LINEAR B SYLLABLE LB060 RA *60*  
+𐀩 LINEAR B SYLLABLE LB027 RE *27*  
+𐀪 LINEAR B SYLLABLE LB053 RI *53*  
+𐀫 LINEAR B SYLLABLE LB002 RO *2*  
+𐀬 LINEAR B SYLLABLE LB026 RU *26*  
+𐀭 LINEAR B SYLLABLE LB031 SA *31*  
+𐀮 LINEAR B SYLLABLE LB009 SE *9*  
+𐀯 LINEAR B SYLLABLE LB041 SI *41*  
+𐀰 LINEAR B SYLLABLE LB012 SO *12*  
+𐀱 LINEAR B SYLLABLE LB058 SU *58*  
+𐀲 LINEAR B SYLLABLE LB059 TA *59*  
+𐀳 LINEAR B SYLLABLE LB004 TE *4*  
+𐀴 LINEAR B SYLLABLE LB037 TI *37*  
+𐀵 LINEAR B SYLLABLE LB005 TO *5*  
+𐀶 LINEAR B SYLLABLE LB069 TU *69*  
+𐀷 LINEAR B SYLLABLE LB054 WA *54*  
+𐀸 LINEAR B SYLLABLE LB075 WE *75*  
+𐀹 LINEAR B SYLLABLE LB040 WI *40*  
+𐀺 LINEAR B SYLLABLE LB042 WO *42*  
+𐀼 LINEAR B SYLLABLE LB017 ZA *17*  
+𐀽 LINEAR B SYLLABLE LB074 ZE *74*  
+𐀿 LINEAR B SYLLABLE LB020 ZO *20*  
+𐁀 LINEAR B SYLLABLE LB025 A2 *25*  
+𐁁 LINEAR B SYLLABLE LB043 A3 *43*  
+𐁂 LINEAR B SYLLABLE LB085 AU *85*  
+𐁃 LINEAR B SYLLABLE LB071 DWE *71*  
+𐁄 LINEAR B SYLLABLE LB090 DWO *90*  
+𐁅 LINEAR B SYLLABLE LB048 NWA *48*  
+𐁆 LINEAR B SYLLABLE LB029 PU2 *29*  
+𐁇 LINEAR B SYLLABLE LB062 PTE *62*  
+𐁈 LINEAR B SYLLABLE LB076 RA2 *76*  
+𐁉 LINEAR B SYLLABLE LB033 RA3 *33*  
+𐁊 LINEAR B SYLLABLE LB068 RO2 *68*  
+𐁋 LINEAR B SYLLABLE LB066 TA2 *66*  
+𐁌 LINEAR B SYLLABLE LB087 TWE *87*  
+𐁍 LINEAR B SYLLABLE LB091 TWO *91*  
 
 
 Slightly adjusted:  

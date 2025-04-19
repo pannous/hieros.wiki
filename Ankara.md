@@ -1,5 +1,5 @@
 
-𓋹⚓ [Ankara](https://en.wikipedia.org/wiki/Ankara#Etymology_and_names) was identified with the Hittite **cult center** Anku[w](wr)aš. In antiquity called Ἄγκυρα ("anchor") in Greek and Ancyra in Latin; the Celtic name was probably similar. Following the Turk Sultanate of Rûm in 1073, the city became known as Angora as preserved in the names of **breeds** of many different kinds of animals, and in the names of several locations in the US (see Angora).  
+𓋹⚓ [Ankara](https://en.wikipedia.org/wiki/Ankara#Etymology_and_names) was identified with the Hittite **cult* center** Anku[w](wr)aš. In antiquity called Ἄγκυρα ("anchor") in Greek and Ancyra in Latin; the Celtic name was probably similar. Following the Turk Sultanate of Rûm in 1073, the city became known as Angora as preserved in the names of **breeds** of many different kinds of animals, and in the names of several locations in the US (see Angora).  
 
 Palaic, the second Anatolian language, also borrowed vocabulary from Hattic. Palaic was spoken in a city called Pala(s) probably located in north-central Anatolia north of Ankara. Given the geography of Hattic place-names and Hattic Palaic/ Hittite loans, Hattic seems to have been spoken across all of central Anatolia before ...  
 

@@ -36,7 +36,7 @@
 𓏏 𓎡 𓈖 𓂻 | come near| tĕka teka @ Austronesian ⇔ take-on towards  
 𓏏 𓎡 𓈖 𓂻 | come near| datang @ Malay (𓎡 old T)  
 𓏏 𓎡 𓈖 𓂻 | come near| доаѓа doaǵa @ Macedonian! vs dodge (escape)  
-𓏏 𓎡 𓈖 𓂻 | come near| дојде dojde @ Macedonian! (𓎡 old T) Slavic *doxoďati дохо́ждам dohóždam доа́гям doágjam  
+𓏏 𓎡 𓈖 𓂻 | come near| дојде dojde @ Macedonian! (𓎡 old T) Slavic *doxoďati* дохо́ждам dohóždam доа́гям doágjam  
 𓏏 𓎡 𓈖 𓂻 | come near| أَتَى جا ʾatā gā (combined roots)  
 𓏏 𓎡 𓈖 𓂻 | come near| ἱκάνω ᵗhikánō ἥκω ᵗhḗkō ἱκνέομαι ᵗhiknéomai  ἵκω ᵗhíkō !!  
 𓏏 𓎡 𓈖 𓂻 | come near| at-kommen ⇔ आना ānā-come ankommen  

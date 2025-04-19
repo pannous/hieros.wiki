@@ -76,13 +76,13 @@ C1 …  𓁛 𓁜 𓁝 𓁞 𓁟 𓁠 𓁡 𓁢 𓁣 𓁤 𓁥 𓁦 𓁧 𓁨 �
 
 [[𒀭]] DINGIR diŋir Diener Deon Theon Deus Theus Zeus  
 
-𓊹𓊹𓊹 Dryhten "Lord" From Proto-Germanic *druhtinaz. Cognate with Old Frisian drochten, Old Saxon drohtin, Old High German truhtin, Old Norse dróttinn. *druhtiz band of troop, "director" drag duce ≠ *dʰrewgʰ Trug  
+𓊹𓊹𓊹 Dryhten "Lord" From Proto-Germanic *druhtinaz. Cognate with Old Frisian drochten, Old Saxon drohtin, Old High German truhtin, Old Norse dróttinn. *druhtiz* band of troop, "director" drag duce ≠ *dʰrewgʰ* Trug  
 
 𓅝 𓏏 𓏮 𓀭 | Thoth | ḏḥwt Drihten = "God" @ Anglo-Saxon 995  
 
 𓁣 Seth  
 
-𓋞 Nebo = sky **нєбо heaven** 𓇯 Nabᵒ = sun ꯅꯨꯃꯤꯠ numit@Burma ngit  
+𓋞 Nebo = sky **нєбо* heaven** 𓇯 Nabᵒ = sun ꯅꯨꯃꯤꯠ numit@Burma ngit  
 𓋞 Nabu “God” 𒈾𒀊;𒈾𒀊𒁀;𒈾𒀊𒉿;𒈾𒉈𒅁  nap; nab; na-ap; na-ab-ba; na-ap-pi; na-bí-ip  
 𓋞 Nabu ⇔ 𓇺 𒈾𒀊𒅕;𒈾𒎕; na-ap-ir; na-pir;  "moon" 𒀭𒌗 AN.buran@Malay vs 𒀭𒌓 AN.UTU Nahunte 𒈾𒄷𒋼  
 

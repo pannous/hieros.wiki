@@ -19,7 +19,7 @@ There is no reason to doubt Herodots assessment that [ora](𓁹)[cle](cul)-dom a
 
 The speculative extension of the system needs further investigation:  
 [𓅓](𓅓) *Oma? [𓅯](𓅯)Opa?  
-[𓅓](𓅓) *Bruta Britta Maris Baratheon Bharat birth [𓅭](𓅭)pata?  
+[𓅓](𓅓) *Bruta* Britta Maris Baratheon Bharat birth [𓅭](𓅭)pata?  
 Genesis 𓊃𓈙𓏮𓅹 zhnízdo=nest [𓆂](𓆂) gynishdu kin + kinners𓅸 (children)  
 
 G38 𓅬 goosen Gänsen gEnten ganter goo.ßen 𓅬  𐦖 letter 'KA'  

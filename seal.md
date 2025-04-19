@@ -46,6 +46,6 @@ SI/GUL [[𒄢]] gyl seal
 ⇔ [[stamp]]  
 ⇔ [[title]]  
 
-𒋛𒅅𒋾  	si-ik-ti  sikti  осикта osikta "nail" Tungusic *xosïkta  ⇔ [[seal]] Wandernde Gesellen  
+𒋛𒅅𒋾  	si-ik-ti  sikti  осикта osikta "nail" Tungusic *xosïkta*  ⇔ [[seal]] Wandernde Gesellen  
 𒍨𒋾𒅁  zik-ti-ip	zikti ⇔ ܛܦܪܐ ṭep̄rā  ظُفْر tip [[top]]  
 

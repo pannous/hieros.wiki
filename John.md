@@ -29,7 +29,7 @@ Yah - See Iah [[moon]]
 
 AŠ-IKU 𒀸𒂊𒃷? "the Field" Pegasus square ⇔ 田 tián  
 
-𒂊𒃷 (e/īku-kán/IKU, “ICE”/Ackern/*ACKA 𒃸 GÁN Zahn Zenti?)  
+𒂊𒃷 (e/īku-kán/IKU, “ICE”/Ackern/*ACKA* 𒃸 GÁN Zahn Zenti?)  
 
 
 Jupiter ⇔ Venus ?  

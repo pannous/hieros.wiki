@@ -52,7 +52,7 @@ The languages of the [[Neolithic]] homeland are of outmost interest: It seems ve
 
 Over the course of three millennia, most universal sound changes did occur in the Egyptian dialects.  
 
-There are some specific regional Egyptian sound changes (those which linguists adore) but most often it is best to think of **sound distributions**, in fact probability distributions, if one encounters an Egyptian sign. So instead of strictly reading 𓏏 as T, it is best to keep in mind that it also carried at least its natural partner distribution D T TH δ, if not phonetic values DZ DJ DS in certain dialects / epochs. D and T are the most stable.  
+There are some specific regional Egyptian sound changes (those which linguists adore) but most often it is best to think of **sound* distributions**, in fact probability distributions, if one encounters an Egyptian sign. So instead of strictly reading 𓏏 as T, it is best to keep in mind that it also carried at least its natural partner distribution D T TH δ, if not phonetic values DZ DJ DS in certain dialects / epochs. D and T are the most stable.  
 
 In fact the Egyptian alphabet fell apart in very similar ways as the roman alphabet: Today the letter 'C' can be read as  
 K : curriculum as in kitty  

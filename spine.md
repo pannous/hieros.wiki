@@ -7,7 +7,7 @@
 𓊪 𓊃 𓂧||back, spine| post:posture páteř@Czech +++  
 𓊪 𓊃 𓂧 [[𓄩]]||back, spine|posture ® / posture=spine ® / ⇔ Puste  
 𓊪 𓊃 𓂧 [[𓄦]] 𓄹||upper back|Pfosten, posture  
-𓊪 𓊃 𓂧 𓄻||back, spine|pacch⋍back 背骨 bèigǔ ῥάχις  ⋍ *𓊃𓊪𓄻 spine 背骨 せぼね sebone backwards ++++  
+𓊪 𓊃 𓂧 𓄻||back, spine|pacch⋍back 背骨 bèigǔ ῥάχις  ⋍ *𓊃𓊪𓄻* spine 背骨 せぼね sebone backwards ++++  
 
 
 [[𓋭]] 𓏤	vertebra, spine|  

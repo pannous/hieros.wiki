@@ -29,7 +29,7 @@ If biblical Pishon is identical to the Nile and there exists a phonetic connecti
   𓈙 ⋍ 𓏯 𓈘 𓈇 ☑ !?  
 
 Pishon ⇔ one of these forms for [[fish]] :  
-𓃀 𓋴 𓆝 | bury | •fish ⇔ Fuß basket pisces *ɸēskos ψάρι Fischerei ⇔ *piťa (“food”), Sanskrit पितु (pitu, “food”)  
+𓃀 𓋴 𓆝 | bury | •fish ⇔ Fuß basket pisces *ɸēskos* ψάρι Fischerei ⇔ *piťa* (“food”), Sanskrit पितु (pitu, “food”)  
 𓃀 𓋴 𓆝 fish ⇔ Fuß food ὀψάριον opsárion diminutive of ὄψον ópson, “delicacy”  
 𓃀 𓅱 𓏏 𓆜 𓏥  Butt  ⇔ 𓎛 𓃀 𓅭 𓆛 𓏥  catch (of fish and fowl)  
 𓃀 𓆛 𓅱 Barsch?  

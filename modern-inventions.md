@@ -12,29 +12,29 @@ Bronze Age
     3300 BC: **swords** arsenical bronze 60 cm inlaid with silver, Arslantepe  
     3300 BC: Megalopolis in Uruk, Sumer, Mesopotamia (modern-day Iraq)  
     3250 BC: One of the earliest known confirmed **hats** (**Ötzi**) : a bearskin cap with a chin strap, made of several hides stitched together, essentially resembling a Russian fur hat without the flaps  
-    3200 BC: **Dry Latrines** in the city of Uruk, Iraq, with later dry squat Toilets, that added raised fired brick foot platforms, and pedestal toilets, all over clay pipe constructed drains  
+    3200 BC: **Dry* Latrines** in the city of Uruk, Iraq, with later dry squat Toilets, that added raised fired brick foot platforms, and pedestal toilets, all over clay pipe constructed drains  
     3000 BC: Devices functionally equivalent to **dice**, in the form of flat two-sided throwsticks, are seen in the Egyptian game of Senet. Perhaps the oldest known dice, resembling modern ones, were excavated as part of a backgammon-like game set at the Burnt City, an archeological site in south-eastern Iran, estimated to be from between 2800 and 2500 BC. Later, terracotta dice were used at the Indus Valley site of Mohenjo-daro (modern-day Pakistan)  
-    3000 BC: **Tin extraction** in Central Asia  
+    3000 BC: **Tin* extraction** in Central Asia  
     3000 BC - 2560 BC: **Papyrus** in Egypt  
     3000 BC: **Reservoir** in Girnar, Indus Valley (older?)  
     3000 BC: **Receipt** in Ancient Mesopotamia (Iraq) (older?)  
     3000 BC - 2800 BC: **Prosthesis** first documented in the Ancient Near East, in ancient Egypt and Iran, specifically for an eye prosthetics, the eye found in Iran was likely made of bitumen paste that was covered with a thin layer of gold  
     3000 BC - 2500 BC: Rhinoplasty in Egypt  
     2650 BC: The Ruler, or Measuring rod, in the subdivided Nippur, copper rod, of the Sumerian Civilisation (modern-day Iraq). [c]  
-    2600 BC: **Planned city** in Indus Valley  
+    2600 BC: **Planned* city** in Indus Valley  
     2600 BC: Public **sewage** and **sanitation** systems in Indus Valley sites such as Mohenjo-daro and Rakhigarhi (modern-day: India, Pakistan)  
-    2600 BC: **Public bath** in Mohenjo-daro, Indus Valley (modern-day Pakistan)  
-    2600 BC: **Levee dike** in Indus Valley  
-    2600 BC: **Balance weights** and **scales**, from the Fourth Dynasty of Egypt; examples of Deben (unit) balance weights, from reign of Sneferu (c. 2600 BC) have been attributed  
+    2600 BC: **Public* bath** in Mohenjo-daro, Indus Valley (modern-day Pakistan)  
+    2600 BC: **Levee* dike** in Indus Valley  
+    2600 BC: **Balance* weights** and **scales**, from the Fourth Dynasty of Egypt; examples of Deben (unit) balance weights, from reign of Sneferu (c. 2600 BC) have been attributed  
     2556 BC: **Docks** structure in Wadi al-Jarf, Egypt, which was developed by the reign of the Pharaoh Khufu.[d]  
     2500 BC: **Puppetry** in the Indus Valley  
     2400 BC: **Fork** in Bronze Age Qijia culture in China !?!  
-    2400 BC: Copper **drainage pipes** at the Pyramid of Sahure in an adjoining temple complex at Abusir  
+    2400 BC: Copper **drainage* pipes** at the Pyramid of Sahure in an adjoining temple complex at Abusir  
     2400 BC: **Touchstone** in the Indus Valley site of Banawali (modern-day India). a stone used to identify precious metals  
     2300 BC: **Dictionary** in Mesopotamia. ( Wordlists earlier)  
-    2200 BC - 2000 BC: **Iron smelting** in Kaman-Kalehöyük  
+    2200 BC - 2000 BC: **Iron* smelting** in Kaman-Kalehöyük  
     2200 BC: **Protractor** Phase IV, Lothal, Indus Valley (modern-day India), a Xancus shell cylinder with sawn grooves, at right angles, in its top and bottom surfaces, has been proposed as an angle marking tool  
-    2000 BC: **Water clock** by at least the old Babylonian period (c. 2000 – c. 1600 BC), but possibly earlier from Mohenjo-Daro in the Indus Valley  
+    2000 BC: **Water* clock** by at least the old Babylonian period (c. 2000 – c. 1600 BC), but possibly earlier from Mohenjo-Daro in the Indus Valley  
     2000 BC: [[Chariot]] in Russia and Kazakhstan  
     2000 BC: **Fountain** in Lagash, Sumer ??  
     2000 BC: True **Scissors** in Mesopotamia ?  
@@ -42,11 +42,11 @@ Bronze Age
     1600 BC: Surgical treatise appeared in Egypt  
     1500 BC: **Sundial** in Ancient Egypt or Babylonia (modern-day Iraq)  
     1500 BC: **Glass** manufacture in either Mesopotamia or Ancient Egypt  
-    1500 BC: **Seed drill** in Babylonia  
+    1500 BC: **Seed* drill** in Babylonia  
     1400 BC: **Rubber**, Mesoamerican ballgame  
     1400 BC - 1200 BC: **Concrete** in Tiryns (Mycenaean Greece). Waterproof concrete was later developed by the Assyrians in 688 BC, and the Romans developed concretes that could set underwater. The Romans later used concrete extensively for construction from 300 BC to 476 AD  
     1300 BC: **Lathe** in Ancient Egypt (Drehbank)  
-    1200 BC: **Perfume Distillation** is described on Akkadian tablets documenting perfumery operations.  
+    1200 BC: **Perfume* Distillation** is described on Akkadian tablets documenting perfumery operations.  
 
 Iron Age  
 

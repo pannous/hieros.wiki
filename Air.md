@@ -84,9 +84,9 @@ Written as [𓄿](𓄿)[Aar](Aar)/Air
 𓇥 𓂋 𓏏 𓅃 Hort Horkrit Hawk  
 
 
-Kite 𓂧 𓂋 𓏏  *xhrt  
-Kite 𓆓 𓂋 𓏏   *shrt  
-Kite 𓇥 𓂋 𓇋 𓇋 𓏏  *ohroit *khorit  
+Kite 𓂧 𓂋 𓏏  *xhrt*  
+Kite 𓆓 𓂋 𓏏   *shrt*  
+Kite 𓇥 𓂋 𓇋 𓇋 𓏏  *ohroit* *khorit*  
 
 
 [𓅭](𓅭) [𓅨](𓅨)  

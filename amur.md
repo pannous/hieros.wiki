@@ -32,7 +32,7 @@
 Originally 𓌸 might have been used as "Heimer", see the [city Palette](https://camo.githubusercontent.com/316fe59307f5c2ff98338e8d2170276bc02385583f86001b9371b2cf761edc68/687474703a2f2f7777772e656779707470726976617465746f757267756964652e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30352f416e6369656e742d456779707469616e2d6172742d7468652d4c696279616e2d70616c65747465322e706e67)  
 
 1. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 ה phil plow plough плуг plug phallus < פרי > fruit [𓂸](𓂸)[𓂺](𓂺)[𓂹](𓂹) vs  
-2. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 Hebel hobel أَحَبَّ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love < Turkic *seb > l'ib [[𓄣]]  
+2. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 Hebel hobel أَحَبَّ ʾaḥabba حب ḥabb  אָהַב [l](le)'aháv love < Turkic *seb* > l'ib [[𓄣]]  
 3. 𓌹[𓌸](𓌸)[𓌻](𓌻) 🤍 𓍁 ['mir](amur) مِحْرَاث miḥrāṯ = plow  
 dj  
 𓌸 מעדר má'ger মগৰ mogor 𓆊 möge® ⲙ.ⲉ. amigo <  amicare ♡  
@@ -99,7 +99,7 @@ vs 𓍁 eke, Egge אַקער m (aker) Acker ?
 𒀀𒈠𒊍𒍝 a-ma-as-sà aimée[d](grammar) loved, respected  
 [[𒈨]][[𒇷]][[𒍢]][[𒅎]] me-li-ṣi-im emoʳción emotion/excitement  
 
-𓌸𓂋 amore : **roma**nce 𓂋𓌹 [[reverse]] forms:  
+𓌸𓂋 amore : **roma**nce* 𓂋𓌹 [[reverse]] forms:  
 𒊏𒅎 ra-im  beloved  𓂋𓌹  
 𒊏𒈬𒌑 ra-mu-ú loveliness 𓂋𓌹  
 𒄿𒊑𒈬 i-ri-mu resplendent 𓂋𓌸  

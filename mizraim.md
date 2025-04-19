@@ -74,7 +74,7 @@ Meluhha = [[Mehrgarh]]
 
 Mizraim => Mestraim "Mestraïmus" in Manetho  
 
-𓎸 𓅓 𓏏 𓈙 •krimitse > קרעניצע krenitse *krinica крини́ця krynýcja “spring”  [[𓈟]] [[𓈞]]  
+𓎸 𓅓 𓏏 𓈙 •krimitse > קרעניצע krenitse *krinica* крини́ця krynýcja “spring”  [[𓈟]] [[𓈞]]  
 
 
 # Maat @ Mose @ mizraim

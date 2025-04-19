@@ -128,7 +128,7 @@ Elam, Amurru, Subartu, and Akkad each 3 [[month]]s
 
 Unrelatable:  
 
-Originally the Egyptian months were just a number 1-4 and one of the 3 [[season]]s, a 3*4 system 𒌗  
+Originally the Egyptian months were just a number 1-4 and one of the 3 [[season]]s, a 3*4* system 𒌗  
 
 Middle Kingdom 	New Kingdom English[64] 	Egyptian 	Greek[93] 	Coptic  
 1. 𓅝  	Tḫy 	Ḏḥwtyt 	Θωθ 	Thōth 	Ⲑⲱⲟⲩⲧ 	Tôut II  

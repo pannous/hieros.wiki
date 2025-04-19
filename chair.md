@@ -18,7 +18,7 @@
 [[𓈍]] crown [[𓎝]] ≠ throne 𒄑𒆪  tânj tâj taç تاج tag tiara  
 
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”  
-𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s  
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s*  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kursəyā כורסיא  कुर्सी kursī كُرْسِيّ καρέκλα karékla  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑𒄖𒍝 kussī  
 𒀀𒄖 KURᵒⁿ “crown” [[𓈍]]  

@@ -6,7 +6,7 @@ The phase between the Neolithic and the Eneolithic ([Chalcolithic](https://en.wi
 
 Also there seems to be conflicting evidence: Copper smelting in Belovode Serbia 5000 BC vs Tell Halaf  
 
-A copper axe was found at Prokuplje, Serbia, which indicates use of metal in Europe by **5500 BC**, it might have been cold hammered as the Catal Höyük axe though.  
+A copper axe was found at Prokuplje, Serbia, which indicates use of metal in Europe by **5500* BC**, it might have been cold hammered as the Catal Höyük axe though.  
 
 The copper age pioneers arrived in Egypt around 3900 BC (Naqada IB - IID), unfolding for 800 years before the rise of the first true dynasty, in [close contact and mostly synchronous to the developments in mesopotamia](https://en.wikipedia.org/wiki/Egypt%E2%80%93Mesopotamia_relations).  
 
@@ -56,7 +56,7 @@ Maybe the introduction of proper smelting corresponds to the
 https://en.wikipedia.org/wiki/Halaf-Ubaid_Transitional_period  
 
 Irak: Ubaid period (c. 6500–3800 BC) Eneolithic from when?  
-Tools such as sickles were often made of hard fired clay in the south. But **in the north**, stone and sometimes **metal** were used.  
+Tools such as sickles were often made of hard fired clay in the south. But **in* the north**, stone and sometimes **metal** were used.  
 intensive irrigated hydraulic agriculture, and the use of the [plough](https://github.com/pannous/hieros/wiki/neolithic-inventions), both introduced from the north, possibly through the earlier Choga Mami, Hadji Muhammed and Samarra cultures.  
 During the Ubaid 2 and 3 periods (5500–5000 BC) spreading past Bahrain to Dosariyah (obsidian from **Armenia**) and the copper deposits at Oman.  
 In North Mesopotamia the period runs only between about 5300 and 4300 BC, replaced by Uruk  
@@ -76,7 +76,7 @@ Some other Chalcolithic Sites: Be'er Sheva, Israel; Chirand (India); Los Millare
 [[ Mehrgarh ]] and  neighboring regions, or just missing artifacts:  
 Ceramic similarities between the Indus Civilization, southern Turkmenistan, and northern Iran during 4300–3300 BC of the Chalcolithic period suggest considerable mobility and trade.  
 
-While there is a strong continuity between the neolithic and chalcolithic (Copper Age) cultures of Mehrgarh, dental evidence shows that **the chalcolithic population did not descend from the neolithic** population of Mehrgarh.  
+While there is a strong continuity between the neolithic and chalcolithic (Copper Age) cultures of Mehrgarh, dental evidence shows that **the* chalcolithic population did not descend from the neolithic** population of Mehrgarh.  
 
 [[https://en.wikipedia.org/wiki/List_of_inventions_and_discoveries_of_the_Indus_Valley_Civilisation]]  
 [[https://en.wikipedia.org/wiki/List_of_Egyptian_inventions_and_discoveries]]  

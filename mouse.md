@@ -23,7 +23,7 @@
 𓈖 𓐍 𓅪 Nager 𒃻𒉾 niĝ₂gilim 𒃻𒄃 nigilim Nager "rodent"  
 𓈖 𓐍 𓅪 Nager mouse 𒀭𒎏𒄷𒈦𒈦 ninka maš² "rodent" 󳥫 󳩉 󳩊  
 
-𓈖 𓐍 [[𓅪]] নিগনি nigoni “mouse” *𑀦𑀺𑀓𑁆𑀔𑀦𑀻 *nikkhanī  *নিঃখনিকা niḥkhanikā, “rat” নেকনাই neknai …  
+𓈖 𓐍 [[𓅪]] নিগনি nigoni “mouse” *𑀦𑀺𑀓𑁆𑀔𑀦𑀻 *nikkhanī*  *নিঃখনিকা niḥkhanikā, “rat” নেকনাই neknai …  
 𓈖 𓐍 [[𓅪]] mnikra minuscule ми́шка míška موشک múšk μῦς mûs (tit)mouse Maise  
 
 𒀭𒎏𒄷𒈦𒈦 ᵈnin-ka6-maš-maš ninka maš² Nager mouse  "rodent"  
@@ -43,7 +43,7 @@
 𒈝𒋛𒊒 	(large) mouse  
 
 𒈝 𒋛𒊒 	ḫum'si-ru чеерь čejerʹ@Uralic > sōrex sōricis > souris sori  
-𒈝 𒋛𒊒 	ḫum'si-ru ⇔ *šiŋere @ Uralic > чеерь čejerʹ > hiiri@Finnish  
+𒈝 𒋛𒊒 	ḫum'si-ru ⇔ *šiŋere* @ Uralic > чеерь čejerʹ > hiiri@Finnish  
 
 𒈝 𒋛𒊒 	ḫum'siru < чеерь čejerʹ < गिरि giri "mouse" गिरिका > 𒄃 GILIM  
 

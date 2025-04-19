@@ -5,7 +5,7 @@
 # ma.egg = brain  
 𓂝 𓅓 𓅓 𓆇 | brain | миме+++ mnemo memno menta ⇔ מוח! moyekh 뇌 noe мээ ми mï mejî mind  
 𓂝 𓅓 𓅓 𓆇 | brain | مُخّ muḵḵ moħħ мехӀе meḥe ܡܘܚܐ mūḥā +++ I18N  
-𓂝 𓅓 𓅓 𓆇 | brain | मस्तिष्क mastiṣka *mozgъ < *bejŋi “brain”  
+𓂝 𓅓 𓅓 𓆇 | brain | मस्तिष्क mastiṣka *mozgъ* < *bejŋi* “brain”  
 𓂝 𓅓 𓅓 𓆇 | brain | •ⲁⲙⲙⲕⲉⲫⲁⲗⲟⲥ ≈ ⲁⲛⲕⲉⲫⲁⲗⲟⲥ [[ball]]  
 
 

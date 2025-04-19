@@ -8,7 +8,7 @@ Belarusian: чарапа́шка f (**čarapá**ška), па́нцыр m (**pánc
 Bulgarian: черупка (bg) f (čerupka)  
 Catalan: closca (ca) f, conquilla (ca) f, conxa f  
 Mandarin: 貝殼 (zh), 贝壳 (zh) (**bèiké**)  
-Cornish: **kro**gen f  
+Cornish: **kro**gen* f  
 Czech: krunýř (cs) m (of crustaceans)  
 Danish: skal (da) c, muslingeskal  
 Esperanto: konko  
@@ -20,7 +20,7 @@ Hawaiian: pūpū, **pū**
 Hindi: खोल (hi) f (**khol**)  
 Hungarian: kagyló (hu)  
 Icelandic: skel (is) f  
-Indonesian: **ker**ang (id)  
+Indonesian: **ker**ang* (id)  
 Italian: conchiglia (it) f  
 Japanese: 殻 (ja) (から, **kara**), 貝殻 (ja) (かいがら, kaigara)  
 Kabuverdianu: kónxa  
@@ -51,24 +51,24 @@ Spanish: concha (es) f
 Swedish: skal (sv) n  
 Tajik: садаф (sadaf)  
 Thai: กระดอง (th) (**grà**-dɔɔng) ^^  
-Turkish: **kabu**k (tr)  
+Turkish: **kabu**k* (tr)  
 Turkmen: gabyk  
 Ukrainian: черепа́шка f (čerepáška), па́нцер m (páncer), па́нцир m (**páncyr**)  
-Welsh: **cra**gen (cy) f  
+Welsh: **cra**gen* (cy) f  
 
 
 Used to make beads for at least 9,000 years, initially used as ornamentation, rather than as money.  
 
 Shells were the first (known) money used by the [PIE](PIE)oneers; they were durable, difficult to forge and had a limited supply.  
 
-Archaeological evidence indicates that people in Neolithic Europe were trading the shells of *Spondylus* gaederopus to make spindles, bangles and other ornaments throughout much of the Neolithic period. The Linear Pottery Culture worked them into bracelets and belt buckles. The main use period appears to have been from around 5350 to **4200 BC**, especially in [Varna](Varna). Afterwards the use of Spondylus in grave goods appears to have been limited to women and children: Presumably metal based money took its place, maybe button **seals** and lapis lazuli and glazed faience **beads**<<. The shells were harvested from the Aegean Sea, but were transported far into the center of the continent. Coins where invented late in Lydia about 600BC in the form of electrum (green/white gold) turtle 甲 or [quadriga](quadriga) coins with [swastika](swastika) hammer pattern. The idea reached India around 500BC.  
+Archaeological evidence indicates that people in Neolithic Europe were trading the shells of *Spondylus* gaederopus to make spindles, bangles and other ornaments throughout much of the Neolithic period. The Linear Pottery Culture worked them into bracelets and belt buckles. The main use period appears to have been from around 5350 to **4200* BC**, especially in [Varna](Varna). Afterwards the use of Spondylus in grave goods appears to have been limited to women and children: Presumably metal based money took its place, maybe button **seals** and lapis lazuli and glazed faience **beads**<<. The shells were harvested from the Aegean Sea, but were transported far into the center of the continent. Coins where invented late in Lydia about 600BC in the form of electrum (green/white gold) turtle 甲 or [quadriga](quadriga) coins with [swastika](swastika) hammer pattern. The idea reached India around 500BC.  
 
 The [Harappa](Mergar) (Indus) Civilization turned the Maledives into a cowry 'mint' which lasted until last century. See Mercury below.  
 
  Starting over three thousand years ago, cowry shells, or copies of the shells, were used as Chinese currency. The Classical Chinese character for "money/currency" [貝](https://en.wiktionary.org/wiki/%E8%B2%9D) originated as a pictograph of a cowrie shell. See [oracle script](oracle script)  
 
 Cowries were formerly used as means of exchange in India. In Bengal, where it required 3840 to make a rupee, the annual importation was valued at about 30,000 rupees.  
-In Southeast Asia, when the value of the Siamese tical (baht) was about half a troy ounce of silver, the value of the cowrie (Thai: เบี้ย bia) was fixed at ​1⁄6400 Baht (80*80 ventrisimal [numbers](Numbers)) Kaudi ⇔ Geld?  
+In Southeast Asia, when the value of the Siamese tical (baht) was about half a troy ounce of silver, the value of the cowrie (Thai: เบี้ย bia) was fixed at ​1⁄6400 Baht (80*80* ventrisimal [numbers](Numbers)) Kaudi ⇔ Geld?  
 
 Ecuadorian peoples traded them with peoples as far north as present-day Mexico and as far south as the central Andes.[9] The Moche people of ancient Peru regarded the sea and animals as sacred; they used Spondylus shells in their art and depicted Spondylus in effigy pots.[10] Spondylus were also harvested from the Gulf of California and traded to tribes through Mexico and the American Southwest.  
 
@@ -80,7 +80,7 @@ In Papua New Guinea, cowry shells are still legal **currency** as Keena.
 
 In the Zhou period, their use became more stylised with replica shells made of porcelain, jade or metal coming into use. Some sources suggest that early round coins were a highly stylised representation of the cowrie shells.  
 
-🐚 贝貝 bèi **buy** & **sell** shells 售 mušle [mai](https://en.wiktionary.org/wiki/shell#Translations) 卖 *màishell ნაჭუჭი nač̣uč̣i muzimbu@Kongo  
+🐚 贝貝 bèi **buy** & **sell** shells 售 mušle [mai](https://en.wiktionary.org/wiki/shell#Translations) 卖 *màishell* ნაჭუჭი nač̣uč̣i muzimbu@Kongo  
 🐚 coral cochall खोल khol concha **coins** 𓊗💰 ខ្យង kyɑɑŋ  
 🐚 scallop Schale shell ŝelo:seal<sigil  
 🐚 貝殻 かいがら, kaigara kagyló kuori cowry-shell 𓊗🌕💰 munankuori ⇔ **money** **mercure** ☿  
@@ -90,7 +90,7 @@ In the Zhou period, their use became more stylised with replica shells made of p
 🐚 贝壳 bèiké kabuk 껍질 Keopjil 𓆇 Kavidi കവിടി ⇔ kaubuy kaufen  
 🐚 殻 から kara << [care](care) [guard](guard) ⇔ Kork kuori coco🌰  
 🐢 𓆉 ⿔⻲⻳甲羅 こうら kōra 甲!  
-🐚 𓈗🐚 **mercure** ☿ mercare merchand marché ... > 卖 *màishell Muschel mollusk.al < Cypraeidae  
+🐚 𓈗🐚 **mercure** ☿ mercare merchand marché ... > 卖 *màishell* Muschel mollusk.al < Cypraeidae  
 🐚 Monetaria moneta / Cypraea moneta @ Prashnam/Pachamama divination of Indies and Andes!  
 
 𝚿♁ Pachamama is the mother of Inti[𓊹](𓊹) the sun god and Mama Killa[𓆼](𓆼) the moon goddess.  
@@ -101,7 +101,7 @@ otherwise used as ornaments or charms. golden cowry or bulikula as a badge of ra
 
 symbol of Goddess Lakshmi and wealth, divination at Kerala  
 
-**[count](count)**ing **coins**: [numbers](Numbers)  
+**[count](count)**ing* **coins**: [numbers](Numbers)  
 
 SELL:  
 باع (bāʿ) sell  

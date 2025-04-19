@@ -223,7 +223,7 @@ Yet others are harder to explain
 [[𒂊]] E ⇔ [[𒂍]] E ⇔ 𐎍 ≠ 𒐈 eš₅ ?  
 [[𒄨]] ≠ KAL [[𒆗]]𒂵 kräftig ⇔ [[GAL]] 𒃲 Kurio [[𒅈]] ĝuruš 𓂓  
 [[𒀊]] ≠ [[𒆯]] KUD good 𓇜 ⇔ [[cod]] carp  
-[[𒄭]] ŠAR2 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60 [[𓐍]] CHR •circle  KUR [[𓊖]] …  
+[[𒄭]] ŠAR2 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60* [[𓐍]] CHR •circle  KUR [[𓊖]] …  
 [[𒃻]] [[𒐼]] [[𒍝]] šá ṣa za  
 [[𒍗]] [[𒁁]]  uš₂ ᵟésHr̥ 𒍗 𒁁 BÀD "blood"  
 [[𒇲]] LAL [[𒇳]] ≠ [[𒊓]]  

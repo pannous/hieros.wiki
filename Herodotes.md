@@ -1,7 +1,7 @@
 
 99.  
 
-Hitherto my own observation and judgment and inquiry are the vouchers for that which I have said; but from this point onwards I am about to tell the **history of Egypt** according to that which I heard, to which will be added also something of that which I have myself seen.  
+Hitherto my own observation and judgment and inquiry are the vouchers for that which I have said; but from this point onwards I am about to tell the **history* of Egypt** according to that which I heard, to which will be added also something of that which I have myself seen.  
 Of Min, who first became king of Egypt, the priests said that on the  
 one hand he banked off the site of Memphis from the river: for the  
 whole stream of the river used to flow along by the sandy mountain- range on the side of Libya, but Min formed by embankments that bend of the river which lies to the South about a hundred furlongs above Memphis, and thus he dried up the old stream and conducted the river  
@@ -13,7 +13,7 @@ through and overflow in this direction, Memphis would be in danger of being over
 he dug round it on the North and West a lake communicating with the  
 river, for the side towards the East is barred by the Nile itself.  
 
-Then secondly he established in the city the temple of _Hephaistos_ a great work and most worthy of mention. 100. After this man the priests enumerated to me from a papyrus roll the names of** other kings, three hundred and thirty** in number; and in all these generations of men eighteen were Ethiopians, one was a woman, **a native Egyptian**, and the rest were men and of Egyptian race: and the name of the woman who reigned was the same as that of the Babylonian queen, namely **Nitocris**.  
+Then secondly he established in the city the temple of _Hephaistos_ a great work and most worthy of mention. 100. After this man the priests enumerated to me from a papyrus roll the names of** other kings, three hundred and thirty** in number; and in all these generations of men eighteen were Ethiopians, one was a woman, **a* native Egyptian**, and the rest were men and of Egyptian race: and the name of the woman who reigned was the same as that of the Babylonian queen, namely **Nitocris**.  
 
 …  
 
@@ -30,7 +30,7 @@ land beyond this they are no longer found.
 
 …  
 
-For the **people of [Colchis](https://en.wikipedia.org/wiki/Colchis) are evidently Egyptian**, and this I perceived  
+For the **people* of [Colchis](https://en.wikipedia.org/wiki/Colchis) are evidently Egyptian**, and this I perceived  
 for myself before I heard it from others. So when I had come to  
 consider the matter I asked them both; and the Colchians had remembrance of the Egyptians more than the Egyptians of the Colchians;  
 

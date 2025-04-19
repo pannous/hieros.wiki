@@ -8,7 +8,7 @@
 𓅱 𓏏 𓊡 #wⁿt •wind!  
 𓋁 𓃀 𓏏 𓊡 the East Wind  Thai-Feng ⋍ 东风 大风 太风 tàifēng 𓊡 𓏲 #ṯꜣw typhoon  
 𓃀 𓏏 𓊡 Phoenit ⇔ [[Phoenix]]  
-凤 feng Phoenix ⇔ 风 fēng 凡 *buŋ “wind” Proto-Sino-Tibetan  
+凤 feng Phoenix ⇔ 风 fēng 凡 *buŋ* “wind” Proto-Sino-Tibetan  
 𓊡 𓅱 vent (silent t)  
 𓊡 𓏲 •wind < [[bent]] in 𓃀 𓏏 𓊡  
 𓏃 𓈖 𓏏 𓊝 sail upstream, travel southward ⇔ 𓋴 𓊪 𓈖 𓂝 𓊛  spinᵈ  

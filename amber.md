@@ -16,7 +16,7 @@ why is amber (burning stone) so consistently mixed up with electrum (shining sto
 
 κεχριμπάρι kechrimpári !> 𐭪𐭤𐭫𐭯𐭠𐭣 khłpʾd kah-rubāy™ کهربا kahrobâ ⇔ nectar  
 
-𓋞 [[amber]] ⚠️ [[𒅎]]𒁀𒊒  im-ba-ru •µbaruⁿ nubrina nebula *nébʰos *néba *nábʰas νεφέλη nephélē “cloud, mist”  
+𓋞 [[amber]] ⚠️ [[𒅎]]𒁀𒊒  im-ba-ru •µbaruⁿ nubrina nebula *nébʰos* *néba* *nábʰas* νεφέλη nephélē “cloud, mist”  
 
 𓌀 𓅓 al.ecḏꜥm = electrum 𓌁 𓅓 𓋞 𓈒 𓏥 !  
 𓌀 𓏏 𓈈 ἑκατόμ  ( Θῆβαι ἑκατόμπυλοι Thēbai hekatómpyloi 100-gates )  

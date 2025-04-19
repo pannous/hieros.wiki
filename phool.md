@@ -6,6 +6,6 @@
 
 pelce “puddle” Lithuanian pelkė “marsh”  
 
-padule (Italian)  Romanian pădure palūs, palūdem *pëýll, *pëdyll “forest” wood ⇔ phyto  
+padule (Italian)  Romanian pădure palūs, palūdem *pëýll, *pëdyll* “forest” wood ⇔ phyto  
 
 palūs palūdis  swamp, marsh, morass, bog, fen, pool  

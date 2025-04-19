@@ -20,7 +20,7 @@ weave webend < υφαντής yfantís < 𓎛 𓃀 𓋴 𓋳 ὕφασμα **hú
 𓋴 𓐍 𓏏 𓍢 | weave | 𒉺𒃶	sag₃ сотка́ть sotkátʹ strike ⇔ 𒉺 beat sag₂ "weave"  
 
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
-𒋃 tu₁₄ #ţurru *taka "fight" "weave" 𒋳 TUKU  
+𒋃 tu₁₄ #ţurru *taka* "fight" "weave" 𒋳 TUKU  
 
 𓋴 𓐍 𓏏 𓍢 | weave, mould (bricks) | 𒆤 KIT ≈ kutoa “weave” < cord γέρδιος gérdios  
 𓋴 𓍿 𓍬 | weave, spin (yarn) | sző@Hungarian Sack… δec texō  

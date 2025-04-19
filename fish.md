@@ -65,7 +65,7 @@
 
 # carp [[cod]]  
 𒄷 < 𒄩 < 𒄫 < 𒆒 < 𒅋 Karpfen 𒅈𒁍  ᶜar-sup-pu  carp > cod  
-cod < *kuddô PIE √gewt- (“pouch, sack”) ⇔ perch [[fish]]  
+cod < *kuddô* PIE √gewt- (“pouch, sack”) ⇔ perch [[fish]]  
 
 # ⲣⲁⲙⲓ  
 𓂋 𓅓 𓆛 𓂻     fish    ⲣⲁⲙⲓ rami yiram > arrain @ Rhein  
@@ -93,7 +93,7 @@ cod < *kuddô PIE √gewt- (“pouch, sack”) ⇔ perch [[fish]]
 [[𒀏]] NINA [[𒈾]] NANŠE  [[𓆛]] 𒀀𒈾𒈾 ܢܘܢܐ nūnā (fish)  
 🐟🐠🐡 minu nuun [[𒄩]] nūnu 𓆛 NA 𒈾 魚 na (Old Japanese)  
 
-[[𒈾]] namak سمك samak মচ্ছ maccha mackerel Makrele maɕɕiː Sanskrit মৎস্য (mátsya) *mátsyas Matjes  ꠝꠣꠍ (masó), Assamese মাছ (mas), Oriya ମାଛ (machô), Hindi मच्छ (macch), Punjabi ਮੱਛ (maccha), Sindhi مَڇُ / मछु (machu), Marathi मासा (māsā). মৎস্য (motšo).  𐬨𐬀𐬯𐬫𐬀 (masya) ماہی (máhí), ماہیگ (máhíg) masik  
+[[𒈾]] namak سمك samak মচ্ছ maccha mackerel Makrele maɕɕiː Sanskrit মৎস্য (mátsya) *mátsyas* Matjes  ꠝꠣꠍ (masó), Assamese মাছ (mas), Oriya ମାଛ (machô), Hindi मच्छ (macch), Punjabi ਮੱਛ (maccha), Sindhi مَڇُ / मछु (machu), Marathi मासा (māsā). মৎস্য (motšo).  𐬨𐬀𐬯𐬫𐬀 (masya) ماہی (máhí), ماہیگ (máhíg) masik  
 
 
 𓋴 𓃀 𓈖 𓏌 | fish | salmon ⇔ ⴰⵙⵍⵎ aslem (𓃀 as leg/reg…) ⇔ سمك samak  

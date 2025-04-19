@@ -19,7 +19,7 @@ One of the biggest [[inventions]] of urbanization!
 舶 bó boat 白舟 baí.zhoū white sail "vessel" 𓊡𓇅 	𓊠 𓎵  
 
 # plane [[phoenix]] fur? 𓇋𓆃  
-𓊡 风帆 fēngfān ⇔ Phoenix 凤 feng ⇔ 凡 *buŋ “wind” Proto-Sino-Tibetan  
+𓊡 风帆 fēngfān ⇔ Phoenix 凤 feng ⇔ 凡 *buŋ* “wind” Proto-Sino-Tibetan  
 𓊡 plachta  
 𓊡 بادبان bâdbân  
 
@@ -34,7 +34,7 @@ One of the biggest [[inventions]] of urbanization!
 𓊡 layar ⲗⲁⲩⲟ #lauo (sic)  
 
 # hides [[skin]]  
-𓎛 𓏏 𓍔 | sail, awning (Markise) | τέντα ténta ტენტი ṭenṭi *tenda •tendita tent  
+𓎛 𓏏 𓍔 | sail, awning (Markise) | τέντα ténta ტენტი ṭenṭi *tenda* •tendita tent  
 𓎛 𓏏 𓍔 𓄿 𓏤 | sail, awning (Markise)| τέντα ténta  
 𓎛 𓏏 𓍔 𓄿 𓏤 | sail | ἱστίον histíon 𓊢 𓊡 ⇔ hides [[skin]]s  
 𓎛 𓏏 𓍔 𓄿 𓏲 󴤬 | set sail | ⇔ [[st]] [[𓊢]] stand …  

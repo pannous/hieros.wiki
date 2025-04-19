@@ -1,6 +1,6 @@
 todo: merge with [[mir]]  
 
-𓁹 *mvoyer *mvoyen  
+𓁹 *mvoyer* *mvoyen*  
 𓁹 𒀀𒈠𒊒 amaru "see" [[mir]]  
 𓁹 μάντις mántis “seer” 𒈧 / 𒈦	 maš₂	"extispicy" ⇔ omen  
 𓁹 𒈠𒈾𒀀𒋾	manāti "see"  𔖫𔐤𔓷	 •mana(ha) Proto-Anatolian *manā- PIE √mn-eh₂- ?  

@@ -15,13 +15,13 @@ Episode 2	Beginning
 I said to him:  
 
 22 𓈖 𓎡 𓏇 𓇋 𓏏 𓏏 𓏛 𓇋 𓂋 𓏮 𓆣 𓂋 𓅓 𓂝 𓀀  
-22  𓈖 an  𓎡 Ϛou  𓏇𓇋𓏏𓏏𓏛𓇋𓂋𓏮 *mithilery  𓆣 happer  𓂋 à  𓅓𓂝 ƥrto  𓀀 µI  
-something *similar happened to me.  
+22  𓈖 an  𓎡 Ϛou  𓏇𓇋𓏏𓏏𓏛𓇋𓂋𓏮 *mithilery*  𓆣 happer  𓂋 à  𓅓𓂝 ƥrto  𓀀 µI  
+something *similar* happened to me.  
 
 
 23 𓆓 𓊃 𓀀   𓈝 𓅓 𓂻 𓎡 𓅱 𓀀 𓂋 𓃀 𓇋 𓈞 𓄑 𓈉  
-23  𓆓𓊃𓀀 selz   𓈝𓅓𓂻 *shamir  𓎡𓅱𓀀 ickə  𓂋 à  𓃀𓇋𓈞𓄑𓈉 Bynzan  
-I self *marched towards Bronze-Land  
+23  𓆓𓊃𓀀 selz   𓈝𓅓𓂻 *shamir*  𓎡𓅱𓀀 ickə  𓂋 à  𓃀𓇋𓈞𓄑𓈉 Bynzan  
+I self *marched* towards Bronze-Land  
 
 24 𓈖 𓆊 𓆊 𓅆  
 24  𓈖 an  𓆊𓆊𓅆𓆎messHėrr  

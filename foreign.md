@@ -8,7 +8,7 @@ foreign
 𓂋 𓏲 𓏏 | outsider, stranger | ᶝrut ⇔ recruit rut > raus, "out" ⇔ draft?  
 
 
-𓐍 𓆼 𓋴 𓏏 𓈉 | hill country, foreign land, desert | coast killsat kur-*sat  
+𓐍 𓆼 𓋴 𓏏 𓈉 | hill country, foreign land, desert | coast killsat kur-*sat*  
 𓐍 𓊪 𓊪 𓀏 | "stranger" | “captured”  
 
 𓌔 𓏏 𓌙 𓀀 𓁐 𓏥 | (collective n.) foreigners | bowtan ⇔ Boten Boaten, Ten-Bows  

@@ -39,7 +39,7 @@ How the exotic items reached this inland Neolithic city is anybody's guess. We d
 
 In Catalhöyük, Turkey, archaeologists are confident that the residents of another 9,000-year-old town entered and exited their extremely crowded houses through the roof, with the help of ladders, because the houses are so dense that there's no other option. Here that cannot be said.  
 
-Streets going back 9,000 years were cut between the houses, which were made of mud-brick that has long since disintegrated, but the construction foundations made of large stone bricks can still be seen. The structure of the town smacks of order, which in turn suggests **city planning**  
+Streets going back 9,000 years were cut between the houses, which were made of mud-brick that has long since disintegrated, but the construction foundations made of large stone bricks can still be seen. The structure of the town smacks of order, which in turn suggests **city* planning**  
 
 They were growing wheat, barley, legumes such as lentils, broad beans (ful) and chick peas, using stone sickles for the harvest. The town also featured domestic cows and pigs(domesticated in China and/or Levante) and goats (domesticated in central Persia and or Judea).  
 
@@ -55,7 +55,7 @@ Peoples elsewhere in Turkey and Asia had developed fired pottery thousands of ye
 Making plaster was a protracted, expensive and onerous process. The archaeologists even found strange stone circles with pink plaster inside, that would turn reddish in wet weather, Vardi adds. Again that may argue for ritual purposes.  
 ![](https://www.haaretz.com/polopoly_fs/1.7531571.1563286550!/image/2155955861.jpg_gen/derivatives/fullscreen_1104xAuto/2155955861.jpg)  
 
- some of the flint arrowheads found at the site were too flimsy to have killed anything bigger than a rat. Or a fur-less neighbor. But use-wear analysis indicates that the locals would apply **poison to the arrow tip**, and didn’t need to do more than scratch the hide of their prey.  
+ some of the flint arrowheads found at the site were too flimsy to have killed anything bigger than a rat. Or a fur-less neighbor. But use-wear analysis indicates that the locals would apply **poison* to the arrow tip**, and didn’t need to do more than scratch the hide of their prey.  
 
 City subsided after just 300 or 400 years . Maybe they couldn’t sustain their large settlement any more: pulses in particular require frequent crop rotation. “Trash was everywhere,” Khalaily says, “on the floors of the homes and in the streets.” That’s just begging for flies and bacteria, fungal infection etc. people of prehistoric Catalhöyük were ridden with parasites (=> rise of Medicine).  
 

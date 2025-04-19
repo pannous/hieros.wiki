@@ -5,7 +5,7 @@ wḥyt
 
 𒁕𒈾 da-na [[day]] "watch" ≈ 12 * 2 [[hour]]s  
 1 day = 12 watches of 30 géš 𒐕 = 360 𒄑 geš degrees ⇔ 𒐞	1 GEŠU  
-1 watch = 30 géš of 12 hands = 360 manu minutes ⚠️ 12*360 = 4320 hands per day  
+1 watch = 30 géš of 12 hands = 360 manu minutes ⚠️ 12*360* = 4320 hands per day  
 1 geš = 12 hands of 30 grains = 360 seconds = 60 finger = 3 foot = 2 cubit  
 1 hand = 30 grains  
 

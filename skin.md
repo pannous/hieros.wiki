@@ -15,7 +15,7 @@
 ma.skin ⇔ kaskin kašiⁿ կաշ [[𒋢]] KUŚ  
 ma.aksum  ⴰⴽⵙⵓⵎ "skin"  
 mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  
-masken մաշկ  mɑʃka 𓄟𓂓𓄛  𒋢 masak maškum “skin, leather” Proto-Afroasiatic *masak "skins"  
+masken մաշկ  mɑʃka 𓄟𓂓𓄛  𒋢 masak maškum “skin, leather” Proto-Afroasiatic *masak* "skins"  
 
 𐎎𐎒𐎋 msk "mix; process (skin)"  
 

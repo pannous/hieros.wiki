@@ -6,7 +6,7 @@
 
 󲈘 󲆪 󲈚 󲂯 󲂰 󲊕 󲊖 󲊴 | 󴃰 mono [[1]] one see [[Numbers]] 𜢄 𜢅 𜢆 𜢇 𜢈 𜢉 𜢊 𜢋  
 
-𒈬 MUⁿ ≈ moon in  𒀸𒐑 ≈ 𒀸 𒌋𒌋𒌋 [[𒌍]] 𒈬𒀭𒈾 sanat "year" vs Monat 2*30 𒐑 60 days / 6 double moons  
+𒈬 MUⁿ ≈ moon in  𒀸𒐑 ≈ 𒀸 𒌋𒌋𒌋 [[𒌍]] 𒈬𒀭𒈾 sanat "year" vs Monat 2*30* 𒐑 60 days / 6 double moons  
 
 𐀕-𐀜 me-no meno moon month 𐂵  
 
@@ -73,7 +73,7 @@ Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early c
 𒇴×𒆳 LAM×mont ⋍ almond [[𒇵]] šiqdum ⋍ šat 𒆳  
 
 
-☾ 𒌋 YHWH 𓇋 𓂝 𓎛 jꜥḥ ⲓⲟϩ IOH ⲟⲟϩ ый ıy ай ay 𒀭𒂗𒍪 *āńk  
+☾ 𒌋 YHWH 𓇋 𓂝 𓎛 jꜥḥ ⲓⲟϩ IOH ⲟⲟϩ ый ıy ай ay 𒀭𒂗𒍪 *āńk*  
 
 
 [[𓂋]] mund  
@@ -129,7 +129,7 @@ Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early c
 𓇋 𓎛 𓅆 | moon god | aher-mon  
 
 Montu monad "nomad" ≠ Khonsu  
-𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | Khenzu 𒁹𒀭𒂗𒍪 Enzu 𓐍 ⋍𒀭Enzu *Kranzler consul  
+𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | Khenzu 𒁹𒀭𒂗𒍪 Enzu 𓐍 ⋍𒀭Enzu *Kranzler* consul  
 𓐍 𓈖 𓇓 𓅱 𓀭 Khonsu Moon(god) | चन्द्र candra  🌑<🌕 סהרא sahrā!  
 𓐍 𓈖 𓇓 𓅱 𓅆 | Moon-god Khonsu, tenth month of the year |  
 𓏅 𓈖 𓏏 𓏮 𓆊 𓅆 | Khenti (a crocodile god) | ⋍ champsai ⇔ चाँद camd  
@@ -137,7 +137,7 @@ Montu monad "nomad" ≠ Khonsu
 
 𒀭 𒂗 𒍪   ჼʰen.ṣú Moon(god) | Sîn 𓇓 𓈖  [[reverse]]  
 
-𒀭𒂗𒍪 EN.ZU ⇔ Turk *āńkᵘ  
+𒀭𒂗𒍪 EN.ZU ⇔ Turk *āńkᵘ*  
 𒀭𒂗𒍪 EN.ZU ⇔ SU.EN Sîn [[reverse]]  
 𒀭𒂗𒍪 ZU.EN Sîn জোন zün စန်း can चांद cānd चन्द्र candra  
 𒀭𒂗𒍪 SU.EN Sîn စန်း can 月光 ngie̍t-kông (night shine) 月 yuen < suen / gun  
@@ -196,7 +196,7 @@ le moon 🍋lemon (yellow [color](color))
 luna Old Latin losna, Proto-Italic *louksnā, PIE √lówksneh₂  *lewk- light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
 лѹна luna Old Church Slavonic  
 σελήνη selḗnē סַהַר sáhar.mḗnē μήνη ⇔ nin [[𒊩]]  
-σελήνη selḗnē  selas-nā σέλας sélas  *swelō (“dazzling light, a glare”) [[shine]]  
+σελήνη selḗnē  selas-nā σέλας sélas  *swelō* (“dazzling light, a glare”) [[shine]]  
 
 moon measurement: Menge [𓏠](𓏠) 𓈖 𓏴 𓏌 ⇔ [Numbers](Numbers)  
 

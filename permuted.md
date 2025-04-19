@@ -39,7 +39,7 @@ An extended class is permutation
 [[𓌷]] meter ⇔ merit  
 
 𓄿 𓈙 𓂋 𓏏 𓄹 | roast | 𓂋 𓄿 𓈙 𓏏 𓄹 permuted  
-𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | [[scrape]] 𓂋 𓎡 𓊪 𓂷 𓂡 raspar raspeln *hrespaną ⇔ reissen ⇔ 𓐍 𓏏 𓏏 | pluck ?  
+𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | [[scrape]] 𓂋 𓎡 𓊪 𓂷 𓂡 raspar raspeln *hrespaną* ⇔ reissen ⇔ 𓐍 𓏏 𓏏 | pluck ?  
 𓏏 𓎡 𓈖 𓂻 | be near | •diknaˢ dicht نزدیک nazdik नज़दीक nazdīk permuted 𓈖 𓏏 𓎡 𓂻 մոտիկ motik  
 𓋴 𓏠 𓈖 𓅂 𓀦 | emissaries | send ⇔ 𓏠𓋴𓈖 mission permutation ++? <<  
 𓋴 𓈖 𓎡 𓈖 𓂾 | injure, damage | ⇔ नुक़सान nuqsān نُقْصَان nuqṣān < senken!!! +++ [[reverse]]/[[permutation]]  

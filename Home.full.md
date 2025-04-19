@@ -9,7 +9,7 @@ cuneiform|transcribed|english|letters
 𐎶𐎠𐎫𐎠			|MaTa 	|mother  |𐎶=M 𐎠=A 𐎫=T 𐎠=A  
 𐎱𐎡𐎫𐎠			|PiTa	|father  |𐎱=P 𐎡=I 𐎫=T 𐎠=A  
 𐎲𐎼𐎠𐎫𐎠		|BraTa	|brother |𐎲=B 𐎼=R 𐎠=A 𐎫=T 𐎠=A  
-*𐎯𐎧𐎬𐎠		|Duxtua	|daughter  
+*𐎯𐎧𐎬𐎠* 	|Duxtua	|daughter  
 𐎱𐎢𐏂			|Pučun  | puer/son  
 
 Even now, 2500 years after Persians hammered those words into stone, the modern Farsi(Iranian) words are almost identical, surviving an Arabian conquest and millenia of separation, but reinforced by international relationships and intermarriages:  
@@ -30,7 +30,7 @@ First, we take a step back to the region where the PIE journey began:
 The countries surrounding the black sea.  
 
 ![https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png](https://user-images.githubusercontent.com/516118/34747856-4410ad5c-f59a-11e7-9487-09e0edb096f6.png)  
-In 5000BC the **Danube [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture)** pioneered advanced copper technology, in 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artifacts than all other sites of that time combined, turning a formerly egalitarian society into a more violent one lead by an **elite**.  
+In 5000BC the **Danube* [Vinča civilization](https://en.wikipedia.org/wiki/Vin%C4%8Da_culture)** pioneered advanced copper technology, in 4200BC Romanian [Varna](https://en.wikipedia.org/wiki/Varna_culture) hordes contain more gold artifacts than all other sites of that time combined, turning a formerly egalitarian society into a more violent one lead by an **elite**.  
 
 
 Varna King, Romania ⋍4000BC [R1b-V88](PIE)  
@@ -49,7 +49,7 @@ Central to the chalcolithic revolution were a bag of inventions, including **met
 ![](http://www.irregularminiatures.co.uk/images6/OXcart.jpg)  
 Cheese transport  
 
-In Jiroft, south Iran, a 5000 year old woman with a golden eye implant was [discovered](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). With an outstanding 1.82 m (6 feet) she was much taller than ordinary women of her time (⋍3000BC). We anticipate that genetic tests will show that she was indeed part of the proto-indo-european founding stock. In the mean time we have new finds of [blue eyed immigrants](https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html) bringing bronze to Galilee, red haired mummies in Egypt (Ramses and Gebelein), and a landmark study of [mummy DNA](https://www.nature.com/articles/ncomms15694), revealing that Egyptians where **closest related to Copper Age European**, Anatolian and Levant cultures:  
+In Jiroft, south Iran, a 5000 year old woman with a golden eye implant was [discovered](http://www.iranreview.org/content/Documents/Iran_s_Burnt_City.htm). With an outstanding 1.82 m (6 feet) she was much taller than ordinary women of her time (⋍3000BC). We anticipate that genetic tests will show that she was indeed part of the proto-indo-european founding stock. In the mean time we have new finds of [blue eyed immigrants](https://www.livescience.com/63396-ancient-israel-immigration-turkey-iran.html) bringing bronze to Galilee, red haired mummies in Egypt (Ramses and Gebelein), and a landmark study of [mummy DNA](https://www.nature.com/articles/ncomms15694), revealing that Egyptians where **closest* related to Copper Age European**, Anatolian and Levant cultures:  
 ![](https://user-images.githubusercontent.com/516118/44733984-5295b180-aad8-11e8-84a4-e49911efcbdd.png)  
 Genetic affinities of el-Meleq mummies from New Kingdom {[Nature Communications May 2017](https://www.nature.com/articles/ncomms15694)}  
 

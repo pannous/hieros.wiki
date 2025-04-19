@@ -1,11 +1,11 @@
-*Traces of Old Egyptian in Eurasian languages*  
+*Traces* of Old Egyptian in Eurasian languages*  
 
 To linguists in the 19th centuries it came as a revelation when they discovered that the old Persian and Sanscrit words for family members were virtually identical to [European](PIE) variants:  
 
 𐎶𐎠𐎫𐎠			MaTa 	mother  [𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐)  
 𐎱𐎡𐎫𐎠			PiTa	father  [𓇋](𓇋)𓏏𓆑𓀀  
 𐎲𐎼𐎠𐎫𐎠		BraTa	brother  [𓌢](𓌢)𓈖𓀀  twin,kin[𓅸](Genesis)  
-*𐎯𐎧𐎬𐎠		Duxtar	daughter [𓅭](𓅭)[𓏏](𓏏)  
+*𐎯𐎧𐎬𐎠* 	Duxtar	daughter [𓅭](𓅭)[𓏏](𓏏)  
 𐎱𐎢𐏂			Pučun   puer/son [𓅭](𓅭)⇔[𓇳](𓇳)  
 ( 𐎶 = M, 𐎠 = A, 𐎫 = T, 𐎠 = A,   𐎲 = B … e.t.c. )  
 
@@ -38,7 +38,7 @@ Remember the persian words for mother and father?
 Here are the Egyptian variants:  
 
 [𓅓](𓅓)[𓅱](𓅱)[𓏏](𓏏)[𓅐](𓅐) Muta Gaia / Mother Nature [𓈖](𓈖)[𓏏](𓏏)[𓂋](𓂋)[𓏯](𓏯)[𓅐](𓅐)  
-[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 Pethair Sky Father [𓇋](𓇋)𓏏𓆑𓀀 *feathav  
+[𓊪](𓊪)[𓏏](𓏏)[𓇯](𓇯)𓀭 Pethair Sky Father [𓇋](𓇋)𓏏𓆑𓀀 *feathav*  
 
 The Egyptian Hieroglyphic writing system  started as a syllabary[➾](https://en.wikipedia.org/wiki/Syllabary) but soon converged to a rather small set of frequent signs&sounds plus «determinants» (like [𓈉](𓈉) for land).  
 

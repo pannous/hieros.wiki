@@ -39,7 +39,7 @@ Kost to-eat zu-eat שָׁתָה shatá
 
 𒃲𒃲𒇻 	qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
 
-𒌋𒆰𒇻 	u-kul-lu אָכַל occul => Essen fodder [[food]] [[eat]] 𓎟@𓎡 Proto-Semitic *ʔakal  
+𒌋𒆰𒇻 	u-kul-lu אָכַל occul => Essen fodder [[food]] [[eat]] 𓎟@𓎡 Proto-Semitic *ʔakal*  
 
 口 кхалла  qəlːə Kehle: كل kal אָכַל occul 𓁹 গেলা gela : 𓅨 [[swallow]] gulp голта 𓋴𓅨𓂋  
 口-लेना kǒu-lenā खाना khānā kaon [[carne]] 𓊔 ખાવું khāvũ kauen 𓃖 𓏳  

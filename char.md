@@ -18,7 +18,7 @@ Even though opposite colors, charcoal is related to char and chalk as [[scribe]]
 𓆓 𓂝 𓌠 𓃀 | coal-black |  
 𓆓 𓂝 𓏏 𓐎 𓏥 | vein (of ore) | žílat , žilka / slot > soot  
 
-𒄫 KIR⁴ kiln culīna “kitchen”  *kokʷlīna kokeln  
+𒄫 KIR⁴ kiln culīna “kitchen”  *kokʷlīna* kokeln  
 
 𒄫𒈤𒄷 	kir-maḫ-ḫu  
 𒄫𒈤𒄷 	kiln, large oven  

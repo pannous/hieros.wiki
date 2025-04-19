@@ -4,8 +4,8 @@ Cultural trade word = Kulturwort
 # Wanderwort
 
 «A word that was spread among numerous languages and cultures, usually  
-in connection with trade, so that it becomes **impossible to establish its**  
-**original etymology**, or even its original language.»  
+in connection with trade, so that it becomes **impossible* to establish its**  
+**original* etymology**, or even its original language.»  
   -- [Wikipedia](http://en.wikipedia.org/wiki/Wanderwort) 18 Febr. 2007  
 
 Wonderwards ;) [[PSM]]  
@@ -89,7 +89,7 @@ some prominent examples are:
 𒉡𒊑𒅎𒁺 (nu-ri-im-du /nurimdu, nurimtu/ “pomegranate” Akkadian  
 𒉡𒊏𒀭𒋾 (nu-ra-an-ti /nuranti/ “pomegranate” Hurrian => Armenian նուռն (nuṙn) նուռ (hy) (nuṙ)  
 𒉡𒊏𒋾 (/nurati-/) “pomegranate”  Hittite  Persian نار nâr انار anâr анар ھەنار henar अनार anār 榴 *m·ru OC  
-𒉡𒌫𒈠  nurma ⇔ Akkadian 𒄑𒈢𒆳𒊏 /armannu/  ሩማን (ruman), ሮማን (roman) رُمَّان m (rummān) רימון \ רִמּוֹן (rimmṓn), Punic *𐤓𐤌𐤍 (*rmn /rimmūn/) and Aramaic רִימֹּונָא / רִמֹּונָא (rimmōnā) / רוּמָּנָא / ܪܘܡܢܐ (rummānā)  
+𒉡𒌫𒈠  nurma ⇔ Akkadian 𒄑𒈢𒆳𒊏 /armannu/  ሩማን (ruman), ሮማን (roman) رُمَّان m (rummān) רימון \ רִמּוֹן (rimmṓn), Punic *𐤓𐤌𐤍* (*rmn* /rimmūn/) and Aramaic רִימֹּונָא / רִמֹּונָא (rimmōnā) / רוּמָּנָא / ܪܘܡܢܐ (rummānā)  
 𒉡 𒌫𒈠  nurma ⇔ Akkadian 𒇻𒆸𒌅 (/lurmû, lurimtu, lurinnu/ “pomegranate”  Ugaritic 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate”  
 𓈖 𓉔 𓏮 𓌴 𓁹 𓄿 𓄿 𓈒 𓏥 | pomegranate  | ⋍ nHmair > 𐎍𐎗𐎎𐎐 (lrmn, “pomegranate” ⲗⲉϩⲙⲉⲛ (lehmen) ⇔ lemon, ᴺorange  
 𓇋 𓈖 𓉔 𓏠 𓆭 | pomegranate (tree and fruit) | #jnhmn > ϩⲉⲣⲙⲁⲛ (herman, Sahidic) ⲉⲣⲙⲁⲛ (erman, Bohairic) Demotic hrnt  
@@ -121,7 +121,7 @@ some prominent examples are:
 𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ אֶרֶץ 'érets jord [[Geo]]rd [[Kur]]t court [[ground]]  
 𒅕𒁉𒂊 er-bé-e uribis urbis orbis > earth < [[yard]] jørðin [[garden]] [[guard]]  
 
-# Acker ≈ [[acre]] अज्र ájra agrar ἀγρός agrós  Italic *agros *h₂éǵros Hecke  
+# Acker ≈ [[acre]] अज्र ájra agrar ἀγρός agrós  Italic *agros* *h₂éǵros Hecke  
 𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ [[KUR]]  
 𒀀𒃼 a-gar3 𒅊 agar4  𒇋  agar2  𒆻  agar3   #ugāru Acker “meadow”  
 
@@ -189,7 +189,7 @@ Turkish kodak “home”
 
 [[𓌦]] 𓏏 𓐍 𓏴 𓀜 | weave | √[[Tuch]] textile √[[TECH]] ткать TUKU5 𒋳 TAG  
 
-𒋻 TAR track ط ر ق ṭ-r-q דֶּרֶךְ dérekh सड़क  *dorga доро́га doróha 道路 どうろ dōro 도로 doro [[road]] reversed  
+𒋻 TAR track ط ر ق ṭ-r-q דֶּרֶךְ dérekh सड़क  *dorga* доро́га doróha 道路 どうろ dōro 도로 doro [[road]] reversed  
 𓂧 𓃀 𓏏 𓆱 | casket | depot ⲧⲁⲓⲃⲉ taibe demotic #tbyt #dbt #tbt  
 𓂧 𓃀 𓏏 𓆱 | casket | ܝܒܘܬܐ tēḇūṯā Ge'ez ታቦት tabot תיבה تَابُوه թափուտ тобут ताबूत tābūt  
 
@@ -220,7 +220,7 @@ Wanderwords not directly familiar to the English ear:
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ kheresh کھڕ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻 care ⇔ kerr, guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd  
-𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  
+𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة কটি koti күт küt *köt* [[ma]]kat [[ma]]qʿada  
 
 ϫⲱⲓⲧ זיתא záyit زیتون zeytun зәйтүн zäytün ज़ैतून zaitūn ზეითუნი zeituni ზეთისხილი zetisxili "olive"  
 
@@ -264,13 +264,13 @@ Suggested measurements:
 
 Wanderworthyness shall be a weighted sum of these sub-heuristics:  
 
-Percentage of main word usage **near identical** (inter)regionally to one [superroot](superroot)  
+Percentage of main word usage **near* identical** (inter)regionally to one [superroot](superroot)  
 Percentage of main word usage **simmilar** (inter)regionally to one [superroot](superroot)  
 Percentage of main word usage **traceable** (inter)regionally to one [superroot](superroot)  
-Percentage of secondary word usage **near identical** (inter)regionally to one [superroot](superroot)  
+Percentage of secondary word usage **near* identical** (inter)regionally to one [superroot](superroot)  
 Percentage of secondary word usage **simmilar** (inter)regionally to one [superroot](superroot)  
 Percentage of secondary word usage **traceable** (inter)regionally to one [superroot](superroot)  
-Percentage of related words **near identical** (inter)regionally to one [superroot](superroot)  
+Percentage of related words **near* identical** (inter)regionally to one [superroot](superroot)  
 Percentage of related words usage **simmilar** (inter)regionally to one [superroot](superroot)  
 Percentage of related words usage **traceable** (inter)regionally to one [superroot](superroot)  
 

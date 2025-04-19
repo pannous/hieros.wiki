@@ -41,7 +41,7 @@ Earth:
 𓇽 ?  
 
 
-祗 *GE earth god  
+祗 *GE* earth god  
 地球 dì[qiú](kur)  
 世界 shìⁿjie®  'Lebens-Kugel' 𓐍 Жер Cer / Jer [𓋹](𓋹)𓈖𓐍 Generation:世  
 지구 Jigu  

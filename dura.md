@@ -51,7 +51,7 @@ der < ter : aeternus “eternal”  aeviternus  *h₂eyu- ewig-[[turn]]ing
 
 дард dard •durat far  
 
-𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit bādūř [[dura]] !  
+𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ* fern ⇔ 𓈞 𓏏 بَعِيد baʿīd weit bādūř [[dura]] !  
 
 𒁺𒌒 ˢdu-ub.al stable, sound ⇔ dura top  
 

@@ -34,7 +34,7 @@ The ft/pt ending is matched in διφθ ⋍ script [[ι]] ?
 𓏏 𓂋 𓇋 𓆴 𓆰 | reed | ðreed ➙ thread, draft, script, read  
 
 
-𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| δecoratre* > decorate decoratus decorare ⇔ dignity ⇔ derechia (right) *déḱos deḱ take  
+𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| δecoratre* > decorate decoratus decorare ⇔ dignity ⇔ derechia (right) *déḱos* deḱ take  
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| ⋍ զարդարել zardarel 𓊃𓎡⋍zc⋍ch⋍𓊃⋍z  
 𓊃 𓎡 𓂋 𓆭 𓂸||decorate, adorn| 'zcier' : zieren  
 𓈙 𓎡 𓂋 𓆭 𓏪  ||panoply| decorate, Schicker ++ DE > sieren@Dutch  

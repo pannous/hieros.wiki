@@ -9,7 +9,7 @@ Everything in linguistics outside the realm of epistemological corpora is conjec
 
 In general Linguists often have very strong opinions on very weak evidence which leads to lots of unnecessary toxidity and confident rejections of facts:  
 
-Laryngeal Theory was **savagely attacked** by many leading linguists of the time, including some seniorfaculty members of the Leipzig University, which was the acknowledged leader in Indo-European linguistics studies in 19th century.  Because of this rejection,the theory was more or less forgotten for the next fifty years.  
+Laryngeal Theory was **savagely* attacked** by many leading linguists of the time, including some seniorfaculty members of the Leipzig University, which was the acknowledged leader in Indo-European linguistics studies in 19th century.  Because of this rejection,the theory was more or less forgotten for the next fifty years.  
 
 Linear B was universally 'proven' to be non-IE … until it was proven to be old greek.  
 
@@ -47,7 +47,7 @@ shame sharm Scar.mak Schaden scar.done scar.do hurt
 
 Same with κάπρος caper gabor gafr hæfer (⋍goat)  
 
-"there is no way to unite *k with *g or *p with *b."  
+"there is no way to unite *k* with *g* or *p* with *b."  
 
 Insanity! The basic sound shifts 101-Linguistics are forgotten?  
 
@@ -117,13 +117,13 @@ What does "no independent Germano-Celtic proto-language" even mean? No subbranch
 
 root of wind = *h₂uh₁-ent- even though all languages have a 'w'!     𒄷𒌋𒉿𒀭𒍝	(ḫu-u-wa-an-za /hūwanza/)  
 
-king of kings/ xerxes / kan'kan https://en.wikipedia.org/wiki/Khagan 天可汗 Kěhán anyone? *karcan 汗<干 gan(ges) kong  
+king of kings/ xerxes / kan'kan https://en.wikipedia.org/wiki/Khagan 天可汗 Kěhán anyone? *karcan* 汗<干 gan(ges) kong  
 
 They connect path and Boot/bottle bottom to pontos instead of pod  
 https://en.m.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/pónteh₁s  
 Which is interesting and might contain some truth as pod is Bein in German  
 
-Also, the hypothesis that PIE schwa *ə was a consonant, not a vowel, … [makes no sense]  
+Also, the hypothesis that PIE schwa *ə* was a consonant, not a vowel, … [makes no sense]  
 
 father help us:  
 "Slavic languages use words derived from another word: átta  
@@ -131,7 +131,7 @@ https://www.reddit.com/r/etymologymaps/comments/kextkw/the_word_father_and_its_m
 
 get⇔prehendō ? "get … Cognate with {{cog|la|prehendō}}." just NO!  
 
-Proto-Germanic *bragną “brain”, from Proto-Indo-European *mregʰnom “skull, brain”, from Proto-Indo-European *mregʰ- “marrow) WTH  
+Proto-Germanic *bragną* “brain”, from Proto-Indo-European *mregʰnom* “skull, brain”, from Proto-Indo-European *mregʰ- “marrow) WTH  
 
 ts=c/q BAD orthography in [[Tocharian]] : unnecessarily alienates sister languages!  
 
@@ -261,7 +261,7 @@ https://www.tabletmag.com/sections/arts-letters/articles/yiddishland
 
 
 # Unwarranted connections  
-dziewięć девѧть *devętь  ultimately from Proto-Indo-European *h₁néwn̥.  
+dziewięć девѧть *devętь*  ultimately from Proto-Indo-European *h₁néwn̥.  
  تَرَامُح tarāmuḥ ⇔ trauma  τραῦμα (traûma, “wound, damage”) ≠ τιτρώσκω (titrṓskō, “to wound”)  
 
 اَلْمُشْتَرِي al-muštarī "Jupiter" … secondary etymology [[Bad-Linguistics]]  

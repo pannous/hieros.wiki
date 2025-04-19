@@ -31,7 +31,7 @@ AYA4	𒆹
 
 
 Ⲯ 	ⲯ 	700 	Epsi 	Ψ, ψ psi vs Ypsilon  
-𐰱	IC *YPC Ypsilon psi  
+𐰱	IC *YPC* Ypsilon psi  
 ь ybsilent  
 
 𒄿𒅆𒄷𒋛	iʸšiˡu₅	silence	ʸsilentio silent (french) 𒄷𒋛 Ente	išiuᵃˡᵐᵃ	#salam [[calm]] #šaqummatu  

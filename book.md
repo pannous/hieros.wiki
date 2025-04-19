@@ -32,7 +32,7 @@
 
 
 # tree
-𓏛 𓏏 𓏤  | book | tira diri ⇔ bark 𐌱𐍉𐌺𐌰 *bōkō “beech” beechbark-writing, unlike birchbark-writing! 𐌱𐌰𐌹𐍂𐌰𐌱𐌰𐌲𐌼𐍃  
+𓏛 𓏏 𓏤  | book | tira diri ⇔ bark 𐌱𐍉𐌺𐌰 *bōkō* “beech” beechbark-writing, unlike birchbark-writing! 𐌱𐌰𐌹𐍂𐌰𐌱𐌰𐌲𐌼𐍃  
 𓏏 𓂋 𓇋 𓆴 𓆰 |  reed | [[reversed]] [[turn]]ed  
 
 # reed
@@ -117,7 +117,7 @@ From Proto-Indo-Aryan *pōstaka, *pustaka. Compare Sogdian 𐼔𐼇𐼑𐼚𐼀�
 
 𓅷 𓅱 𓍼 | book | text : 𓅷 𓄿 𓅱 𓏏 𓀜  #tꜢwt theft  
 𓅷 𓅱 𓍼 | book | χάρτης > [[card]] 𓎡 𓄿 𓅷 𓏤 𓆰 𓏤𓏤𓏤  |  Carthamos | 𓂓 𓏤 𓅷 𓏤 𓍘 𓇋 𓍱 𓏪 | carpet  
-𓅷 𓅱 𓍼 | book | Binder ⇔ *Bibu ⇔ Bibel ⇔ Fibel, Fabel  
+𓅷 𓅱 𓍼 | book | Binder ⇔ *Bibu* ⇔ Bibel ⇔ Fibel, Fabel  
 
 # paper Byblos Bible
 M13	𓇅	(g)rein	reed	papyrus  
@@ -182,7 +182,7 @@ From Proto-West Semitic *katab- "to prick, cut, scratch, scrape", secondary:
 könyv (“book”)   @Hungarian  
 конёв (konjov, “paper”) @Erzya  
 
-卷 kɣiuᴇnX, kɣiuᴇnH < Old Chinese *krorʔ (“to roll up”), *kror-s (“scroll”),  
+卷 kɣiuᴇnX, kɣiuᴇnH < Old Chinese *krorʔ* (“to roll up”), *kror-s (“scroll”),  
 (as true paper was invented in China around the 1st century AD)  
 
 # other roots

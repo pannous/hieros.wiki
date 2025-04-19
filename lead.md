@@ -14,7 +14,7 @@
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | Blei@Hannig @ Docht 𓎛?  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | titi @ Quechua  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | тодя  /todjia/ toža  
-𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | даш daš ⇔ dash taş “stone” सीसा sīsā ສີສະ sī sa *śwīnas  
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | даш daš ⇔ dash taş “stone” सीसा sīsā ສີສະ sī sa *śwīnas*  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | ᡨᠠᡵᠴᠠᠨ tarcan darma tingga ⲑⲣⲁⲛ [[tin]]  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | ตะกั่ว dtà-gùua Tamil தக்கோலம் takkōlam  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead (metal) | արճիճ (arčič) ??  
@@ -24,12 +24,12 @@
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | duktar [[duce]] 𒅗 𒂵 DU.GA command  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | قَادَ qāda < ق و د q-w-d ⇔ guide  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | jhead > לead > lead VS  
-𓆓 𓎛 𓏏 𓏮 𓈓 | lead | johda johdattaa@Uralic *johtadak !  
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | johda johdattaa@Uralic *johtadak* !  
 𓂧 𓎛 𓏏 𓏮 𓈓 | lead | dvéret ⇔  עוֹפֶרֶת oféret  ⇔ 𒀀 𒁈 abaru(tum)  
 
 𒀀 ab in 𒀀𒈖;𒀀𒁈;𒀀𒃼  aᵇgar5 ;  a-bar2 ;  a-gar3  "lead" #abārum vs agar  e2-gar ;  e2-gar8 𒂍𒃻;𒂍𒋞;  
 
-𒀀 𒁈     | a-bar2    | lead | #abāru > *blīwī Blei ⇔ blue-[[black]] :  
+𒀀 𒁈     | a-bar2    | lead | #abāru > *blīwī* Blei ⇔ blue-[[black]] :  
 𒀀 𒁀 𒀸   | a-ba-rum | lead | #abārum #abāru™ עוֹפֶרֶת oféret  
 𒀀 𒁀 𒀸   | a-ba-rum | lead | •(ab)führen büuran  
 𒀀 𒁀 𒆪     | a-ba-ku  | to lead away !  

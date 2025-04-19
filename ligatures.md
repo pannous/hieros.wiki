@@ -8,7 +8,7 @@ A similar ligature turnes [𓆄](𓆄)Shu into 𓆅Fea together 𓆅𓆄FeaShur 
 [𓇋](𓇋) 𒉺pad:first,phr 	foot=𒉺𒋫 𒀜(𒉺)ad'a=father  
 
 
-𒁉 Cuneiform sign BI ⇔ *Bull 𒉺 + 𒄞 Cow : GU(D)  
+𒁉 Cuneiform sign BI ⇔ *Bull* 𒉺 + 𒄞 Cow : GU(D)  
 
 na 𒉈 𒉋 neu,neo,new  
 

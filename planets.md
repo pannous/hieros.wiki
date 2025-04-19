@@ -28,7 +28,7 @@ In the religious text Nanna-Suen Hymn, cows are an allusion to the stars in the 
 
 
 # ♄ [[Saturn]]  
-𓊃 𓎡 𓂋 𓊞 | Saturn | *Śaćurn •Saturᵒⁿ Κρόνος Kronos Seker Shab•tai Sabturn  
+𓊃 𓎡 𓂋 𓊞 | Saturn | *Śaćurn* •Saturᵒⁿ Κρόνος Kronos Seker Shab•tai Sabturn  
 𓋴 𓃀 𓇼 𓏤 | Star | Shabbathai •Šabtairn Saturn the 7ᵗʰ Star-Planet 天 vs 土星 [[reanalysis]]  
 𜐧 𜐢 𜐟 | •Saturn | 𒀭𒀭 Φαίνων Phainon •*𜎗𜎩𜐻𜎝𜎂 𜐧 𜐢 𜐟 φi φa phaínō φαίνω "shine" "Shani" @ Hindu  
 
@@ -74,7 +74,7 @@ Shabtáy •Šabturn [[Saturn]]
 
 # kur 𒉽 𑀓 𓊖 𓐍 𐊨 𐘾 𐀏 𐘿 𐀤 𑁣 𓏴 𜐢 crown  
 𓋴 𓃀 𓎼 𓅱 •Sabgury Mercury  
-𓊃 𓎡 𓂋 | Saturn | *Zachurn Κρόνος Krónos Kiyyún "Saturn"  
+𓊃 𓎡 𓂋 | Saturn | *Zachurn* Κρόνος Krónos Kiyyún "Saturn"  
 𜎯𜐪𜏌𜏵 Pinikir "Venus" Phoenikeʳ = ᵛInanna  
 𒀭𒂗𒆤 "Jupiter" EnKer secondary reading 𒆤 KE₄ < [[Kur]]  
 ကြာသပတေး krasa.pa.te Jupiter  
@@ -103,7 +103,7 @@ The two inner Planets are distinguished from the three outer Planets which are c
 𓅃 𓈌 󳓒 | Mars | the star of Miysis (“the fierce lion” God of War ) 󳖮 󳖯 󳖰 󳖱 󳖲 󳖴 󳖵 󳖶 󳖷 󳖸 󳖹 󳖺 󳖻 󳖼 󳖽 󳖾 ?  
 𓋴 𓃀 𓎼 𓅱 | Mercury | #sbg.w Sabguʳ ⇔ 𓋴 𓃀 𓇼 𓏤 star 𓎼 𓅱 gury ⇔ Mercury  
 𓋴 𓅱 𓎼 𓄿 | Mercury | #swgȝ "Schwanker" because of unsteady movement ⇔ quicksilver  
-𓊃 𓎡 𓂋 | Saturn | *Śachurn •Saturᵒⁿ (old 𓎡 Tasse )  
+𓊃 𓎡 𓂋 | Saturn | *Śachurn* •Saturᵒⁿ (old 𓎡 Tasse )  
 𓅃 𓃒 𓇯 𓀭 ? | Saturn | “Horus bull of the sky ” 󳙑 󳓷 󳓸 󳓹 ? "Shamash is the planet Saturn"  
 𓅃 _𓇦? 𓈇 𓈃 ? | Jupiter | Her-wepes-tawy “Horus who bounds the two lands” consistent in Seti / Senenmut times  
 𓅃 𓎛 𓏏 𓂋 𓍢 𓈇 𓈃 ? | Jupiter | “Horus who bounds the two lands”  
@@ -122,7 +122,7 @@ The two inner Planets are distinguished from the three outer Planets which are c
 
 
 # ♄ [[Saturn]]  
-𓊃 𓎡 𓂋 | Saturn | *Śachurn •Saturᵒⁿ (old 𓎡 Tasse )  
+𓊃 𓎡 𓂋 | Saturn | *Śachurn* •Saturᵒⁿ (old 𓎡 Tasse )  
 𓊃 𓎡 𓂋 | Saturn | Ši-Κρόνος Kronos (see Šimut)  
 𓊃 𓎡 𓂋 𓊞 |  Seker | (/ˈsɛkər/; also spelled Sokar, and in Greek, Sokaris or Socharis)  
 

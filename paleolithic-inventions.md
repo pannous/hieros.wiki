@@ -16,7 +16,7 @@ tools not highly processed
 cut-marks on animal bones (debated)?
 completely distinguish Australopithecus from other primates
 
-**Hand axes** greatest invention of all time, unchanged for almost 2 My! :  
+**Hand* axes** greatest invention of all time, unchanged for almost 2 My! :  
 • relativly easy to make, from many rock types, little maintenance  
 
 3.3 million years ago Lomekwi 'pebbles and anvils' ,	Australopithecus  
@@ -75,7 +75,7 @@ Specialized cultures of Acheulean (Homo erectus & Homo heidelbergensis)
 
 The modern day villages along the Sepik river in New Guinea continue to use tools that are virtually identical to hand axes to clear forest.  
 
-1.5 Mya: **Bone tools** in Africa by Homo erectus to **dig in termite mounds**!  
+1.5 Mya: **Bone* tools** in Africa by Homo erectus to **dig* in termite mounds**!  
 
 Distinctively human:  
 900 kya - 40 kya: **Boats**  
@@ -111,26 +111,26 @@ A hand axe has a long blade with different curves and angles, some sharper and o
 The dawn of homo sapiens around 300 ka coincides with the start of the Middle Paleolithic period. Towards the middle of this 250,000-year period, humans begin to migrate out of Africa, and the later part of the period shows the beginning of long-distance trade, religious rites and other behavior associated with Behavioral modernity.  
 
 Three different innovation events relating to **fire**:  
-**Opportunistic usage of fire**: early middle paleolithic? 1.8 Ma ago, but not a single heated lithic 1 mya  
-**Guarding of fire**: [Middle pleistocene?](https://www.pnas.org/content/118/31/e2101108118) with global cultural spread 400k-250k ago in different hominin subpopulations  
-**Making of fire**: Upper paleolithic, Neanderthals ?  
+**Opportunistic* usage of fire**: early middle paleolithic? 1.8 Ma ago, but not a single heated lithic 1 mya  
+**Guarding* of fire**: [Middle pleistocene?](https://www.pnas.org/content/118/31/e2101108118) with global cultural spread 400k-250k ago in different hominin subpopulations  
+**Making* of fire**: Upper paleolithic, Neanderthals ?  
 
 * c. 320 ka: **trade** and **long-distance transportation** of resources (e.g. obsidian),  
 * use of **pigments**: Ocre as insecticide, later as paint  
 * c. 300 ka: Cultural spread of the Levallois technique across hominin subpopulations  
 * 279 ka: Early **stone-tipped projectile weapons** in Ethiopia  
 * 250 ka: small **[flake-tools](https://en.wikipedia.org/wiki/Levallois_technique)**  
-* c. 200 ka: **grass sleeping mats**, their ash as **insecticide**, Border Cave workshop near fire  
+* c. 200 ka: **grass* sleeping mats**, their ash as **insecticide**, Border Cave workshop near fire  
 * c. 200 ka: **Glue** in Central Italy by neanderthals. More complicated compound adhesives developed by homo sapiens have been found from c. 70 ka Sibudu, South Africa and have been regarded as a sign of cognitive advancement.  
 * 170-83 ka: Animal hides as **Clothing** (among anatomically modern humans in Africa). Some other evidence suggests that humans may have begun wearing clothing as far back as 100,000 to 500,000 years ago.  
-* 164-47 ka: **Heat treating** of stone blades in South Africa.  
+* 164-47 ka: **Heat* treating** of stone blades in South Africa.  
 * 135-100 ka: **Beads** in Israel, Morocco and Algeria  (much later South Africa)
 * 100 ka: Ostrich eggshells **bottles**, [crystal collection](https://www.sciencealert.com/someone-in-the-kalahari-collected-crystals-a-whopping-100-000-years-ago)  collect non-food seashells  
 * 100 ka: Compound **paints** made in South Africa  
 * 100 ka: structure: [series of sandstone blocks](https://ancientegyptonline.co.uk/paleolithic/) set in a semi-circle with a 180cm by 120cm oval foundation dug 30cm deep ƒ??  
 * 100 ka: **Funerals** (in the form of **burial**) in [Israel](https://en.wikipedia.org/wiki/Burial#History)/[Kenya](https://www.reuters.com/lifestyle/science/childs-burial-78000-years-ago-kenya-was-homo-sapiens-milestone-2021-05-05/)  
 * 90 ka: **Harpoons** in the Democratic Republic of the Congo/Zaire  
-* 77 ka: **Beds** in South Africa **Artistic markings** **counting**?  
+* 77 ka: **Beds** in South Africa **Artistic* markings** **counting**?  
 * 70-60 ka: Oldest **arrows** (evidence of blow-arrows, throw-arrows, spear-heads or bow-and-arrow technology? True bow-and-arrow ⋍ 12ka? )  
 * 70-60 ka: oldest **needle**, at Sibudu [Sibudu, South Africa](https://en.wikipedia.org/wiki/Sibudu_Cave)  
 61 kya - 62 kya: Cave **painting** in Spain by Neanderthal?  
@@ -150,22 +150,22 @@ Upper Paleolithic to Early Mesolithic
 
 50 ka has been regarded by some as the beginning of Behavioral modernity, defining the Upper Paleolithic period, which lasted nearly 40,000 years (though some research dates the beginning of behavioral modernity earlier to the Middle Paleolithic). This is characterized by the widespread observation of religious rites, artistic expression and the appearance of tools made for purely intellectual or artistic pursuits.  
 
-* 47ka IUP Initial Upper Paleolithic toolkit replacing Neanderthals, with **beads and necklaces**  
-* 49-30 ka: **Ground stone tools** – fragments of an axe in Australia date to 49-45 ka, more appear in Japan closer to 30 ka, and elsewhere closer to the Neolithic.  
+* 47ka IUP Initial Upper Paleolithic toolkit replacing Neanderthals, with **beads* and necklaces**  
+* 49-30 ka: **Ground* stone tools** – fragments of an axe in Australia date to 49-45 ka, more appear in Japan closer to 30 ka, and elsewhere closer to the Neolithic.  
 * 47 ka: **mines** in Swaziland, and extracted hematite for red pigment ochre.  
-* 44 ka: **Long Flint Knives** (Ahmarian)  
-* 44–42 ka: **Tally sticks** (see Lebombo bone) in Swaziland  
+* 44 ka: **Long* Flint Knives** (Ahmarian)  
+* 44–42 ka: **Tally* sticks** (see Lebombo bone) in Swaziland  
 * 43.7 ka: Cave **painting** in Indonesia …  
 * 40-20 ka: Domestication of the Grey Wolf  
 * 40 ka: three-ply **cord** from a Neanderthal site  
-* 37 ka: **Mortar and pestle** in Southwest Asia.  
+* 37 ka: **Mortar* and pestle** in Southwest Asia.  
 * 36 ka: Hemp **Weaving** – Indirect evidence from Czechia, Georgia and Moravia. The earliest actual piece of woven bark cloth was found in Çatalhöyük, Turkey  
 * 36 ka: Hemp **Weaving** for **bags** and **sacks**?  
 * 35 ka: **Flute** in Germany 70 ka South Africa?  
-* 33-10 ka: **Star chart** in France and Spain. **Symbolism**  
+* 33-10 ka: **Star* chart** in France and Spain. **Symbolism**  
 * 28 ka: **Rope**  
 * 28 ka: Phallus in Germany  
-* 26 ka: **Ceramic Figurines** in Europe. (not pottery)  
+* 26 ka: **Ceramic* Figurines** in Europe. (not pottery)  
 
 Microlithic invention probably around Iran/Pakistan spread globally but only reached north america around 10 ka. *after* the Clovis already expanded south. 
 
@@ -173,13 +173,13 @@ The following could be called proto-neolithic [[inventions]] since they constitu
 
 * 25 ka: prehistoric **quern** 龙王产 Longwangchan !  
 * 23 ka: **gardening** : intensive usage of plants in the Levant, Ohalo II site  
-* 20 ka: **string** **cordage** found on **fired clay** in Europe, two-ply laid **rope** 7 mm diameter 15 ka  
+* 20 ka: **string** **cordage** found on **fired* clay** in Europe, two-ply laid **rope** 7 mm diameter 15 ka  
 * 19 ka: Bullroarer in Ukraine  
 * 18 ka: First **settlements** [Kebaran culture](https://en.wikipedia.org/wiki/Kebaran)  
 * 18 ka: painted stones and plaquettes, Kebaran and Europe  
 * 18 ka: pestle and mortar grain grinders spread to Egypt  
 * 17 ka - 13 ka: [communal](https://ancientegyptonline.co.uk/paleolithic/) **storage**, communal graves, signs of [violence](war)  
-* 16 ka: _**Pottery**_ in China, Korea, Japan  
+* 16 ka: _**Pottery**_* in China, Korea, Japan  
 * 14.5 ka: **Bread** in Jordan  
 * 14.2 ka: **dog** buried beside humans (Bonn-Oberkassel) !  
 * 14 ka: Dentistry in northern Italy  
@@ -227,7 +227,7 @@ Today 517,000, or 2.4 percent of Australians.
 
 Before the arrival of modern farmers, both Aboriginal Australians and Papuans engaged in forms of plant management that were sophisticated yet distinctively different from conventional agriculture.  
 
-**Aboriginal Australians**:  
+**Aboriginal* Australians**:  
 Aboriginal plant management was characterized by a blend of horticulture and wild harvesting rather than formal cultivation. They practiced fire-stick farming, which involved the deliberate setting of fires to manage landscapes and encourage the growth of beneficial plant species. This form of environmental management promoted the abundance of particular plants that were useful for food, medicinal purposes, and tool-making. Key species included various fruits, nuts, seeds, and tubers such as the yam daisy. These practices ensured sustainable food sources and supported the stability and health of ecosystems.  
 
 **Papuans**:  
@@ -235,7 +235,7 @@ In contrast, Papuans developed a more recognizable form of agriculture that incl
 
 
 
-**Aboriginal Australians**:  
+**Aboriginal* Australians**:  
 Aboriginal Australians utilized a variety of natural materials for constructing **shelters**, depending on the climate and region. In the arid and desert regions, shelters were often made from branches and brush, sometimes covered with earth or sand for insulation. In forested and coastal areas, materials such as bark (especially from trees like the paperbark) and leaves were more commonly used. While animal skins were used for various purposes such as cloaks, bags, and water containers, there is no widespread evidence of their use in making tents or large shelters. Their shelters were typically temporary and designed to suit the nomadic aspects of their lifestyle, which involved moving within their traditional lands according to seasonal availability of food and water resources.  
 
 **Papuans**:  

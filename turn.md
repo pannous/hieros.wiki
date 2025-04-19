@@ -48,6 +48,6 @@ see 𓊛 vs 𓊜 [[back]] barkasse
 
 turned ≠ [[gunu]]  
 
-𒁲𒉺𒊒   torch  •*torca [torque](turn) (ƒ)  
+𒁲𒉺𒊒   torch  •*torca* [torque](turn) (ƒ)  
 
 𓅂 tir > [[turn]] 𒊑𒄩𒁵;𒅎𒋖;𒅐;𒉃;𒀰 tornado in storm < 𓅂 ˢtir.ma  

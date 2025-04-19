@@ -90,4 +90,4 @@ bâtisseux builder
 𒅁𒉌𒌑 ib-ni-u ebenen- erbauen  
 𒅁𒉌𒌑 create  
 
-壁 bì 辟 bau wall 𡰪辛 辛 bitter (xīn) <> 𠂤 阝 *peɡ Proto-Tocharian *pəkənte* “hindering, obstacle”
+壁 bì 辟 bau wall 𡰪辛 辛 bitter (xīn) <> 𠂤 阝 *peɡ* Proto-Tocharian *pəkənte* “hindering, obstacle”

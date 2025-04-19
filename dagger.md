@@ -54,7 +54,7 @@ Also related to articles and word separator [[𒁹]] [[dash]]
 
 Also according to ancient traditions, knife was an ethnonym for Saxons Massagetes Germans:  
 
-刂戈  dao.gē dagger Dolch 大个 da.gèr Ger : [[spear]] halberd             成,式,弐,戦,個, 固 OC *kaːs  kˤa[r]-s  
+刂戈  dao.gē dagger Dolch 大个 da.gèr Ger : [[spear]] halberd             成,式,弐,戦,個, 固 OC *kaːs*  kˤa[r]-s  
 
 long = dogo @[[Hausa]] 大 dàge 犬 [[𓃡]]  
 
@@ -101,7 +101,7 @@ T35 𓌱   knif    mess    'butcher''s knife'
 𓈙 𓂝 𓏏 𓄬 𓏛 𓌪 | knife | cut ⇔ off?  
 
 # Geschenkt gift  
-𒄀𒄈 /gir/  𓎼 𓂋  𓍆  𓏏 •Girft > “gift” ⇔ grate(ful) ⇔ 𓎼 𓇋 𓏏 𓎣 gebend *gebaną 𓄫 𓅱 𓏏 𓂝  ϭⲣⲏϫⲓ  
+𒄀𒄈 /gir/  𓎼 𓂋  𓍆  𓏏 •Girft > “gift” ⇔ grate(ful) ⇔ 𓎼 𓇋 𓏏 𓎣 gebend *gebaną* 𓄫 𓅱 𓏏 𓂝  ϭⲣⲏϫⲓ  
 
 
 dagger ⇔ 𓈔 Keil?  
@@ -112,41 +112,41 @@ dagger ⇔ 𓈔 Keil?
 sarit > שית shayit  
 sarit > strî @ Kurd ⇔ dirrî™ دِڕوو dirrû  دِڕِگ dirrig  دِڕک dirrk dirk = [[dagger]]  
 sarit ⇔ šastrī  
-𓋴 𓆑 𓏏 𓌪 | knife | *Svitcian > Schweiz Swizz savik@Norse wetzen  
+𓋴 𓆑 𓏏 𓌪 | knife | *Svitcian* > Schweiz Swizz savik@Norse wetzen  
 𓋴 𓆑 𓏏 𓌪 | knife | SNT,CVT,SVK,CVK SAX сэ     seax šastrī! savik סַכִּין scian@Irish skin sowu@Paraguay  
 𓋴 𓆑 𓏏 𓌪 | knife | Schnitt,knaiv…++ Sachsen سِكِّين sikkīn⇔sickle^^ चाक़ू CVT>couteau cãtsut 𓋴𓆑 Sensen  
 
 # stechen stick (s)Tick  
     *(s)tig-yé-ti (ye-present)[2]  
-        Proto-Hellenic: *stiďďō  
+        Proto-Hellenic: *stiďďō*  
             Ancient Greek: στίζω (stízō)  
     *(s)téyg-e-ti  
-        Proto-Indo-Iranian: *táyǰati  
+        Proto-Indo-Iranian: *táyǰati*  
             Proto-Indo-Aryan: *táyȷ́ati  
                 Sanskrit: तेजते (téjate)  
         Proto-Italic: *steigō[5]  
             Latin: (īn-)stīgō  
     *(s)tig-e-ti[6]  
-        Proto-Germanic: *stikaną  
+        Proto-Germanic: *stikaną*  
     *(s)téyg-os ⋍ *(s)téyg-es-os  
-        Proto-Indo-Iranian: *táyǰas  
+        Proto-Indo-Iranian: *táyǰas*  
             Proto-Indo-Aryan: *táyȷ́as  
                 Sanskrit: तेजस् (téjas)  
     *(s)tig-tó-s  
-        Proto-Indo-Iranian: *tiktás  
-            Proto-Indo-Aryan: *tiktás  
+        Proto-Indo-Iranian: *tiktás*  
+            Proto-Indo-Aryan: *tiktás*  
                 Sanskrit: तिक्त (tiktá)  
     *(s)tig-mó-s  
-        Proto-Indo-Iranian: *tigmás  
-            Proto-Indo-Aryan: *tigmás  
+        Proto-Indo-Iranian: *tigmás*  
+            Proto-Indo-Aryan: *tigmás*  
                 Sanskrit: तिग्म (tigmá)  
     *(s)tig-ró-s  
-        Proto-Indo-Iranian: *tigrás  
-            Proto-Iranian: *tigráh  
+        Proto-Indo-Iranian: *tigrás*  
+            Proto-Iranian: *tigráh*  
                 Avestan: 𐬙𐬌𐬖𐬭𐬀 (tiγra)  
                 Old Persian: 𐎫𐎡𐎥𐎼 (t-i-g-r /tigra/)  
     *(s)téyg-yōs ⋍ *(s)tig-is-és  
-        Proto-Indo-Iranian: *táyǰyas  
+        Proto-Indo-Iranian: *táyǰyas*  
             Proto-Indo-Aryan: *táyȷ́yas  
                 Sanskrit: तेजीयस् (téjīyas)  
             Proto-Iranian: *táyǰyah[7]  
@@ -163,9 +163,9 @@ sarit ⇔ šastrī
 
 Unsorted formations  
 
-    Proto-Germanic: *þistilaz  
-    Proto-Indo-Iranian: *tikšnás  
-        Proto-Indo-Aryan: *tikṣṇás  
+    Proto-Germanic: *þistilaz*  
+    Proto-Indo-Iranian: *tikšnás*  
+        Proto-Indo-Aryan: *tikṣṇás*  
             Sanskrit: तीक्ष्ण (tīkṣṇá)  
 
 Irish: dochar = harm  

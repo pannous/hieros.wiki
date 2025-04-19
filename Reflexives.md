@@ -55,7 +55,7 @@ Assuming as axiom a similarity between [𓅮](𓅮) opthe and opter(fly) and bet
 Question particle  ‘𓆵’==‘?’  
 Whether 𓊪𓏏𓂋𓆵 	Whether Petrus* brings watery weather?  
 
- *Pater Petairus 𓊪𓏏𓇯 DioPiter 𓏙𓏚 Jupiter ♃ - Skygod - Vater of Gods (now solely a planet)  
+ *Pater* Petairus 𓊪𓏏𓇯 DioPiter 𓏙𓏚 Jupiter ♃ - Skygod - Vater of Gods (now solely a planet)  
 
 
 Crazy afterthought: grammatical semantic and phonetic continuum between articles and deities (dei don el ...)  

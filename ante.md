@@ -65,7 +65,7 @@ The exact function (and marine involuntary rebus pun 𓈖⋍𒈾) is used in Akk
 ⲉⲃⲟⲗ ⲛⲧⲉⲛ-       prep. from  
 ⲛ ϧⲏⲧ⳼      prep. in, at, on; (of time) in, at, on; by, with  
 
-[[𓈖]] ϧⲉⲛ       prep. *DRIN in, at, on; (of time) in, at, on; by, with  (𓈖 = DON)  
+[[𓈖]] ϧⲉⲛ       prep. *DRIN* in, at, on; (of time) in, at, on; by, with  (𓈖 = DON)  
 
 𓈖 𓏏 | (genitival adj. fem.) of, belonging to | an-to / ante / ⇔ nach'  
 

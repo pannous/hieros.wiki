@@ -85,7 +85,7 @@ countless archers
 4 𔖻 mi 𓊏 󴇶 󴇷 󴇸 󴇹 󴇺 󴇻 󴇼 󴇽 󴇾 󴇿 󴈀 󴈁 󴈂 󴈃 󴈄 󴈅  
 5 𓏾 𐄋 𐄔 ḫamiš  
 7 𒅓 IMIN 𓏠 •емн  
-8       𓋴 𓏠  восемн 𒈫*𓏽  
+8       𓋴 𓏠  восемн 𒈫*𓏽*  
 
 𒅎 IMᵒⁿ Amun 𓂝 4/8 cardinal directions?  
 

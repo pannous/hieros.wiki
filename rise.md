@@ -25,7 +25,7 @@ U39 [[𓍞]]   rise    reiß    post of balance
 
 𓂋 𓊃 𓌘 𓁼 | wake | rise / resurrect ⇔  
 𓂋 𓊃 𓌘 𓏲 𓏏 𓁹 𓏥 | awakening, dream | recent rising risen arise երազ eraz +++  
-𓂋 𓋴 𓏲 𓏏 𓁹 𓏥 | dream | resver™ > rêve “rise” ☑  *reexvadō *reexvagus ƒ  
+𓂋 𓋴 𓏲 𓏏 𓁹 𓏥 | dream | resver™ > rêve “rise” ☑  *reexvadō* *reexvagus* ƒ  
 𓂋 𓋴 𓏲 𓏏 𓁹 𓏥 | dream | •rugyat رُؤْيَا ruʾyā  > رویا rowyâ röya Reue?  
 
 𓇋 𓂝 𓂋 𓈐 | mount up, ascend | > arise  
@@ -61,7 +61,7 @@ causative form:
 
 𓅱 𓃀 𓈖 𓇶 ⇔ 𓅱 𓎼 𓃀 𓇶 •exponder ⇔ expand ?  
 
-𓅱 𓎼 𓃀 𓇶 | rise (of sun) | огрев ogrev +++ *grěvъ “shining, warmth” => изгрев izgrev “sunrise” ⇔ огрева  
+𓅱 𓎼 𓃀 𓇶 | rise (of sun) | огрев ogrev +++ *grěvъ* “shining, warmth” => изгрев izgrev “sunrise” ⇔ огрева  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | mugvayn ➙ Morgen PIE  *merkʷ- “to blink, twinkle”  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | amanecer … 𓃀 𓇶  Latin mane “morning”  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | •µ.g.b.® macheo@Swahili Antonym: machweo مَغْرِب maḡrib [[west]] vs [[east]]  

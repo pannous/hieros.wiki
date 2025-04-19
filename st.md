@@ -6,7 +6,7 @@
 [[𓊨]] [[stand]] гӏант ɣənt still stell stasis [[sit]] [[𓃩]][[𓃫]][[𓐣]]𓀭 [[seth]] [[set]] steh stuck gestaag  
 [[𓊨]] stāre = stand ⇔ stare star 𓇼 starr 󴒃 stair [[𓊨]] 󴑥 󴑦 󴑧 stätte  
 [[𓊍]] [[stair]] (chair) [[step]] stapel stack stow store aside  
-[[𓊃]] ⋍ zu 之在住隹 [shut](stand) steingja stänga √Stange  *stegʰ sting stiff  
+[[𓊃]] ⋍ zu 之在住隹 [shut](stand) steingja stänga √Stange  *stegʰ* sting stiff  
 [[𓅹]] 𐍃𐌹𐍄𐌻𐍃 sead@Irish settle Sitz sitas stilt  (with S [[𓈙]])  
 [[𓍞]] straighten? s'raise  
 [[𓀻]] 𓀼 𓁖 seat stuhl θᾶκος sthâkos 𓎛 𓊨 𓏏 𓆱 chair < cadira > [sit](sit) ⇔ sultan  
@@ -63,7 +63,7 @@ hinstell նստել n[stel](stell) 𐎐[[𐎌]]𐎀 nšᵗả ასწევს
 𓋴 𓍊 𓏛 set in order, settle (endowment), confirm  
 
 
-set => flat, simple ?    سَادَج (sādaj) *sādag ساده sāda  
+set => flat, simple ?    سَادَج (sādaj) *sādag* ساده sāda  
 
 𓄿 𓐍 𓄿 | stars | acra ⋍ astra ⋍ ⵉⵜⵔⵉ itri [[ⵉ]] •[[st]]  
 

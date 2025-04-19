@@ -45,7 +45,7 @@ Our suspicion is that these words are related, albeit representing different sta
 
 𓎛 𓏏 𓍔 𓄿 𓏤 | sail | ἱστίον histíon 𓊢 𓊡  
 𓎛 𓏏 𓍔 𓄿 𓏲 󴤬 | set sail | ⇔ [[st]] [[𓊢]] stand …  
-𓎛 𓏏 𓍔 𓄿 𓏤 | sail, awning (Markise)| τέντα ténta  ტენტი ṭenṭi *tenda •tendita ⇔ tent +++  
+𓎛 𓏏 𓍔 𓄿 𓏤 | sail, awning (Markise)| τέντα ténta  ტენტი ṭenṭi *tenda* •tendita ⇔ tent +++  
 
 The 𓉐 ঘৰা ghora კარავი ḳaravi : چادر çadir reading is crystal clear  
 

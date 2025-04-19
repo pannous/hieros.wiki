@@ -69,7 +69,7 @@ tumnun [[mend]] menenun tenun nähen Naht Neith (goddess of weaving II) 𓋌 �
 
 𓋴 𓅱 𓎛 𓏏 𓍱 | shroud | Schurz = Leichentuch ( 𓏏 𓍱 = Tuch 𓋳 ) loincloth  
 
-𓅷 𓅱 𓍼 | book | पुस्तक pustaka book <  *pōstaka 𐼔𐼇𐼑𐼚𐼀𐼋 𐫛𐫇𐫘𐫤𐫃 pwstg /pōstag/ “book, pergament”  
+𓅷 𓅱 𓍼 | book | पुस्तक pustaka book <  *pōstaka* 𐼔𐼇𐼑𐼚𐼀𐼋 𐫛𐫇𐫘𐫤𐫃 pwstg /pōstag/ “book, pergament”  
 
 𓏛 𓏏 𓏤  | book | ⇔ Tuch [[tex]] text maybe?  
 
@@ -86,7 +86,7 @@ Classical Mongolian ᠲᠤᠭ (tug), ultimately from Old Chinese 纛 (OC *duːɡ
     bunch, tuft  
     yak-tail banner  
 
-𓏏 𓎡 𓈖 𓂻 | be near, border | touching attaching ⇔ √touch TUCH 𓏏 𓎡 ⇔ *þinhtaz PIE √tenkt- “dense, thick" “contract”  
+𓏏 𓎡 𓈖 𓂻 | be near, border | touching attaching ⇔ √touch TUCH 𓏏 𓎡 ⇔ *þinhtaz* PIE √tenkt- “dense, thick" “contract”  
 
 𓈘 | weaver | 𓈖 നെയ്ത്തുകാരന്‍ ney'ttukāran‍ näh'[[tuch]]  
 𓈘 | weaver | نَسَّاج nassāj 𓈖  

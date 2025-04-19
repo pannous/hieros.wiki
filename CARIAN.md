@@ -6,7 +6,7 @@ B	𐊡 	𐊷 	« ? 	𐋉[12] 			𐋌 𐋍 	𐋌?[13] 	𐋌[13] 	β 	/ᵐb/ 	𐊡
 Ç	𐊸 ʘ 	𐊸 	𐊸 	𐊸 	𐊸 	𐊸 	Θ 	𐊸 	𐊸 Θ 	ś 	/ç/? 	solar semi sun  
 δ	𐊢 (<) 	𐊢 (Ϲ) 	𐊢 (<) 	𐊢 (Ϲ) 	𐊢 (Ϲ) 	𐊢 (Ϲ) 	𐊢 (Ϲ) 		𐊢 (< Ϲ) 	d 	/ð/? 	Δ D δ Deus Zeus ≈ Ceus  
 E	𐊤 	𐊤 	𐋐 	𐊤 	𐋈 	𐋈 	𐊤 	𐊤 𐋐? 	𐊤 Ε 	y 	/y/ 	ee 𐊤𐊤 ≈ y  𓇋𓇋 Perhaps a modified Ϝ.  
-ʷF	Ш𐋍						𐋌 𐋍 	𐋌 	𐊿 Ш 	w 	/w/ 	W Ϝ /w/  β phyton 𐋌 𐋍 Ч Ϥ 90 *phth 'Fays' < Bays see B  
+ʷF	Ш𐋍						𐋌 𐋍 	𐋌 	𐊿 Ш 	w 	/w/ 	W Ϝ /w/  β phyton 𐋌 𐋍 Ч Ϥ 90 *phth* 'Fays' < Bays see B  
 Gɣ	𐋁 				𐋄 	𐋄 	𐋄  / 𐋁	𐋁 	𐋀 	γ  ŋ 	/ᵑk/ 	𐚌 𐙪 𐋁 𓍲 Ɡ @ Berber ⇔ 𐙿 𓍱 ⴴ ɣ γ gʳ G₂ ⇔ 𐋄  dj ≈ γ ☑  
 H	𐋏 	𐋏 	𐋏 	𐊺 	𐊺 	𐊺 	𐊺 	𐊺 	𐊺 	e 	/e/ 	Η, 𐌇  Hetha 𐊺  Hel  
 ll!	𐋎 𐊣 	𐊣 	𐊣 	𐊦 	𐊦 	𐊦 	𐋏 	𐊦 	𐊦 	λ 	/lː⋍ld/? 	LD > YD > ID > I    𐋎 from Λ deLata  

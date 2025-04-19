@@ -53,7 +53,7 @@ Uraeus – Rearing Cobra
 
 
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”  
-𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s  
+𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī chaisseˡ **[[chair]]**s*  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī kursəyā כורסיא  कुर्सी kursī كُرْسِيّ καρέκλα karékla  
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA kussī كُرْسِيّ kursiyy kyrios [[𓋞]] kakkīya 𒄑𒄖𒍝 kussī  
 𒀀𒄖 a-gu KURᵒⁿ “crown” [[𓈍]]  

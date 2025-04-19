@@ -230,7 +230,7 @@ Hand:Cover  𓂧 vs 𓃆 𓊏 𓊪 𓇹
 
 𒆠𒉈;𒅲·(𒅥𒊮𒀀);𒅲;𒅲·(𒆈)  mel₃;meli x (|KA×GAR+ŠA₃ +A|);meli₂;meli x (|KA×U₂ |) neck  neck  meli    #nemlû  
 
-𒄖𒁺  gu-du gudu күт küt  "buttocks" Turkic *köt ⇔ Kot hýždě zadek [[reverse]] < ചന്തി canti "hind"  
+𒄖𒁺  gu-du gudu күт küt  "buttocks" Turkic *köt* ⇔ Kot hýždě zadek [[reverse]] < ചന്തി canti "hind"  
 
 𒌈 ᴴIB hip hype Hëft ≈ Hälfte halb IL [[𒅋]]  
 𒌈 ≈ 𒂕 egir₄ ⲕⲉⲣ ker "hip" 허리 heori  יָרֵךְ yarekh  

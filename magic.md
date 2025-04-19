@@ -78,4 +78,4 @@ opus 𒂊𒁍𒍑 e-pu-uš
 
 taika  
 Zauber  
-*taubrą (“magic”) tover taufr tiver töfrar tēafor (“red, red lead, vermilion, purple;)  
+*taubrą* (“magic”) tover taufr tiver töfrar tēafor (“red, red lead, vermilion, purple;)  

@@ -43,7 +43,7 @@ see [[Bad-Linguistics]]
 𓈖 𓃀 𓂧 𓁸 𓀭 | the Evil One | 1. BAD Beduine  
 
 𓊄 𓃀 𓏏 𓅁 | wrong, evil | …bad ผิด pìt ⇔ spoiled 𓊄 𓏏 𓅪  
-𓊄 𓃀 𓏏 𓅁 | wrong | *blǫdъ błędny blöd blunder PIE  *bʰlendʰ- (“to wander; to see poorly; pale”)  
+𓊄 𓃀 𓏏 𓅁 | wrong | *blǫdъ* błędny blöd blunder PIE  *bʰlendʰ- (“to wander; to see poorly; pale”)  
 𓊄 𓃀 𓏏 𓅁 | wrong | panta@Quechua  
 𓊄 𓃀 𓏏 𓅁 | wrong | λάθος láthos < l'pathos!  
 𓃀 𓏏 𓍔 𓏴 𓅪 | wrong, crime | BAD…  
@@ -100,7 +100,7 @@ original full reading of 𓃀 𓇋 𓈖 𓅪 "bane" might connect to bad, böse 
 𓃀 𓇜 𓈖 sweet, pleasant | bien / bom / bon / bene ≠ bane [[opposites]]  
 
 𓃀 𓅱 𓆛 𓏥 | detest | ⋍pity ⇔ peek causative: spite dēspiciō “to look down, despise”  
-𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | *ɸowtus fuath fuathaich ⇔ fear PIE √pew ᵖodiar ōdī hate  
+𓃀 𓅱 𓏏 𓆜 𓀁 | abomination | *ɸowtus* fuath fuathaich ⇔ fear PIE √pew ᵖodiar ōdī hate  
 [[𓆜]] [[𓆝]] [[𓆞]] Butt ƥüeđh fish perfide?  
 
 𒌨 ḪUL evil ghoul LEMNU  
@@ -111,7 +111,7 @@ original full reading of 𓃀 𓇋 𓈖 𓅪 "bane" might connect to bad, böse 
 𓃀 𓂧 𓈙 | become faint, weak, exhausted | bad@bed ⇔  dèbil reverse daufur bayılma baygınlık  
 
 
-𓇋 𓆛 𓈖 𓂧 ⇔ ⲉⲃⲓⲏⲛda > бяда́ bjadá *běda bad  
+𓇋 𓆛 𓈖 𓂧 ⇔ ⲉⲃⲓⲏⲛda > бяда́ bjadá *běda* bad  
 𓇋 𓆛 𓈖 𓂧 ⇔ ⲉⲃⲓⲏⲛ [[bane]] [[evil]] ⲙⲉⲧⲉⲃⲓⲏⲛ “misery, miserable”  
 
 𓃀 𓍿 𓏏 𓏲 𓆙 | incurable (disease or person) |  

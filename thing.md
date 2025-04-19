@@ -18,7 +18,7 @@
 
 𓐍 𓏏 𓏛 𓏥||things, offerings, possessions, property, matter, affair, something, anything|  
 𓐍 𓏏 𓏛 𓏥||thing(s), offerings, possessions, property, matter, affair, something, anything|Gut / Güter  
-𓐍 𓏏 𓏛 𓏥 𓎟 𓏏||everything, anything|ceteri…  *choses kalles : / kuhles alles @ HEB +++ ← / ѥter alleth  
+𓐍 𓏏 𓏛 𓏥 𓎟 𓏏||everything, anything|ceteri…  *choses* kalles : / kuhles alles @ HEB +++ ← / ѥter alleth  
 𓐍 𓏏 𓏠 𓈖 𓏛 𓏏||something|ceteri… ѥti manch…  
 
 𓁹 𓐍 𓏏 𓏛 𓏥||do things| maketh [[reanalysis]]  

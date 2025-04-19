@@ -1,10 +1,10 @@
-# *Dyēus  
+# *Dyēus*  
 [Dyēus](https://en.wikipedia.org/wiki/*Dy%C4%93us) Important [[God]] of [[PIE]] cultures  
 
 "daylight-sky-god"  
 «most securely reconstructed deity of the Indo-European pantheon»  
 
-*di or dei- "to shine, be bright"  
+*di* or dei- "to shine, be bright"  
 
 Endings:  
 day 𒌓 dag₂	𒌓𒌓 dadag	 "bright" 𐀳𐀃 te-o [[god]]  
@@ -36,11 +36,11 @@ Dies, goddess of the day ⇔ Greek Hemera
 𓏏 𓋁 𓏮 | sunrise | dawn day طوغمه doğma طوغ doğ- “to be born” + مه -ma 𒌉 DUMU ≈ doğmak Tag ⇔ [[do]] beget  
 
 # dais  
-𓍿 𓈖 𓏏 𓏏 𓊍 | dais | *deywṓs 𓊨 [[seat]] of the Gods  
+𓍿 𓈖 𓏏 𓏏 𓊍 | dais | *deywṓs* 𓊨 [[seat]] of the Gods  
 
 # devine  
 𒀭 DINGIR  
-*diwyós ("divine")  
+*diwyós* ("divine")  
 
 # πTah Ptah Pater  
 𓊪 𓏏 𓇯 𓀭 Petrus > weather दिवि ftvi > [[ि]] divi [[deus]] taivas 𓇯 𓏏 𓊪 тӳпе “sky” father  
@@ -52,7 +52,7 @@ Tīyat- ("Sun, day")
 𓁹 𓁺 𓁻 𓁼 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅  
 
 # shine  
-*di or dei- "to shine, be bright"  
+*di* or dei- "to shine, be bright"  
 𒌓 dag₂	𒌓𒌓 dadag	 "bright" ⇔ day  
 dyumán- 'heavenly, shining, radiant'  
 𒀸𒁁 	dili-bad  
@@ -71,7 +71,7 @@ sumunar!
 
 # Sky  
 # Heaven  
-दिव्य divya divino δῖος dîos *deywós ("celestial")  
+दिव्य divya divino δῖος dîos *deywós* ("celestial")  
 𒀭𒌓 Šamaš  
 Skimmel shimmer Himmel سَمَاوِيّ samāwiyy  
 𐌷𐌹𐌼𐌹𐌽𐍃 himins, “heaven” => 𐌷𐌹𐌼𐌹𐌽𐌰𐌺𐌿𐌽𐌳𐍃 himinakunds  
@@ -90,4 +90,4 @@ Deus' [[Rain]] fertilizes consort [[Mother]] [[Earth]]
 𓈋 dual 𓏏𓏏 ?  
 
 <?>  
-طومان duman Proto-Turkic *tuman دومان • (duman) smoke, haze *dymъ “smoke”  
+طومان duman Proto-Turkic *tuman* دومان • (duman) smoke, haze *dymъ* “smoke”  

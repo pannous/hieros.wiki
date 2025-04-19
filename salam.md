@@ -60,7 +60,7 @@
 
 
 𓐍 𓂝 𓅓 𓄈 𓄹 | throat |  garon גָּרוֹן gurgel gueille cram? ⇔ cry! gram  
-𓐍 𓂝 𓅓 𓏲 𓄈 𓄹 | throat | gurgel גָּרוֹן garon *geromino гъ̀рло गला galā gueille gorge coug* cougher coug-vern  +++  
+𓐍 𓂝 𓅓 𓏲 𓄈 𓄹 | throat | gurgel גָּרוֹן garon *geromino* гъ̀рло गला galā gueille gorge coug* cougher coug-vern  +++  
 𓐍 𓅓 𓀨 𓂡 | harm (someone) |  
 
 𓎼 𓂋 𓀁 qarar güài' quiet ++  

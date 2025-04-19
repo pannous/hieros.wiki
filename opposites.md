@@ -16,7 +16,7 @@ Examples:
 𓂜𓈖 ein إِنْ ʾin  vs إِنْ 𓃹 ∃  
 [[guest]] : host  
 balt : black  
-𒅆𒌨 ḪUL evil (eye)  𒄷𒉿𒀊𒉺𒀸 huwappa-, “evil, badness”  *upo  
+𒅆𒌨 ḪUL evil (eye)  𒄷𒉿𒀊𒉺𒀸 huwappa-, “evil, badness”  *upo*  
 
 🆚 vs versus obverse 𓁷 𓁶 opposite  
 

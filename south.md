@@ -9,7 +9,7 @@ south ≈ šūti šūtu in
 
 𓇔 𓇓𓂋 SU·R  Spanish: sur [[π]]şûr başûr "base, south"  
 
-𓇔 𓇓𓂋 SU·R  suður > [[bu]]şûr başûr sûr *silatan "Süden" sul *salatan @Malay "south"  
+𓇔 𓇓𓂋 SU·R  suður > [[bu]]şûr başûr sûr *silatan* "Süden" sul *salatan* @Malay "south"  
 
 𓇔 𓇓𓂋 SU·R  suður > ðurᵘᵐ דרום dorem דָּרוֹם darόm ⇔ drome  
 
@@ -31,7 +31,7 @@ south ≈ šūti šūtu in
 𓏃 𓈖 𓏏 #khn™ দক্ষিণ dokkhin "south"  दक्षिण dakṣiṇa  
 𓏃 𓈖 𓏏 #ḫnt תימנא taymnā "south"  
 𓏃 𓈖 ™ #xn™ दक्षिण dakṣiṇ दक्खिन dakkhin दक्खण dakkhaṇ दखन dakhan ⇔ xeno  
-𓏃 𓏏 𓈖 selatan "south" salatan *silatan Volapük: sulüd "Süden"  
+𓏃 𓏏 𓈖 selatan "south" salatan *silatan* Volapük: sulüd "Süden"  
 
 
 𓇔 𓏮 𓈅 | southern, south of, South |  

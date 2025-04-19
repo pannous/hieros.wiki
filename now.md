@@ -5,7 +5,7 @@
 
 𒉡 nu “now” @Hittite  
 𒈾𒀀𒉡𒌦 na-a-nu-un /nānun/ now, nun @ Luwian  
-PIE √nu “now” νῦν nûn Slavic *nyně  нꙑнѣ nyně Lithuanian nūnaĩ “now, today”  नूनम् nūnám, “now”  
+PIE √nu “now” νῦν nûn Slavic *nyně*  нꙑнѣ nyně Lithuanian nūnaĩ “now, today”  नूनम् nūnám, “now”  
 
 𒄿𒋀𒈾 	i-nan-na  
 𒄿𒋀𒈾 	now (genau nun)  

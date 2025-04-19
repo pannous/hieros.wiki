@@ -2,7 +2,7 @@
 𓃀 𓇋 𓄿 𓈅 𓈞		metal (bronze ?, iron ?)	bronze ⇔ प्रातिहार्य prāṭihāri  
 𓃀 𓇋 𓈅 𓄑 𓊌 𓈓		metal (bronze ?, iron ?)	bronze < birtza  
 𓃀 𓇋 𓈞 𓊌		metal (bronze ?, iron ?)	B'enza ⇔ Bronze R ok wegen Brünn  
-𓃀 𓈞 𓄑		consisting of bronze	brunnze = bronze ☑*2 ++  
+𓃀 𓈞 𓄑		consisting of bronze	brunnze = bronze ☑*2* ++  
 𓃀 𓈞 𓄑		bronze brazzen brunnze	⇔  
 
 𒌓 𒊕 𒁇 zabar  bronze [[permuted]] ⇔ [[bright]] [[pure]]  

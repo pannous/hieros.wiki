@@ -91,7 +91,7 @@ E3b1 Greek, Egyptian, Kush E-V13 European 'founders' diaspora, elite PIE/Jews, q
 ![](https://user-images.githubusercontent.com/516118/36258177-0cf816e8-125a-11e8-89e9-83f7241fc67c.png)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_R1b_World.png)  
 
-**Noticably the Caucasus was a hotspot for G2, J2, T1 and R1, making the [Maykop](Maykop) and Kura-Araxes cultures even more central in the history of urbanization!**  On the other hand genetic hotspots might indicate that these regions were secluded from 'modern' genes.  
+**Noticably* the Caucasus was a hotspot for G2, J2, T1 and R1, making the [Maykop](Maykop) and Kura-Araxes cultures even more central in the history of urbanization!**  On the other hand genetic hotspots might indicate that these regions were secluded from 'modern' genes.  
 
 ![](https://cache.eupedia.com/images/content/Haplogroup_G2a.gif)  
 ![](https://cache.eupedia.com/images/content/Haplogroup_J2.gif)  

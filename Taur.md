@@ -19,8 +19,8 @@ Taurᵘˢ ≈ Saurᵘˢ 𓂧 𓂋 𓄛 [[𓆈]] “Beast”  ⇔ bos 𓃾 [[Tier
 [[☽]] տարի tari 𒋫 [[taur]]ᵒⁿ [[𓄋]] ⲧⲁⲡ > corn > horn  
 
 Taur:  
-Proto-Indo-European *táwros “bull, ox”  
-Proto-Semitic       *ṯawr >  
+Proto-Indo-European *táwros* “bull, ox”  
+Proto-Semitic       *ṯawr* >  
 
 Taur 𐎘𐎗 ṯr 𐩻𐩥𐩧 ṯwr תורא tawrā ثَوْر ṯawr ሶር sor  שׁוֹר šor 𒋗𒌑𒊒 šūrum  
 𒄞[[𒌉]] GU4.TUR Getier šu-lum تاول tāvel ثور ṯōr שׁוֹר šor ⇔ Stier  

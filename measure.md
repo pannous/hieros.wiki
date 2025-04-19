@@ -100,7 +100,7 @@ https://en.wiktionary.org/wiki/%D9%88_%D8%B3_%D8%B9#Arabic
 𓐍 𓆼 𓄿 𓌽 | measure, examine (patient) | !!?! ←  examilla examin/ myohmy  
 𓐝 𓐍 𓏏 | balance | mecuret ➙ measure ?  
 U17	𓍅 maß,mass,mesh[ur]𓊵  Mast𓍅𓆱 -μός -mos 𐀔 𓍆 ⋍ U6? => matz⋍measure: #GRG:𓍅 LIE=grim.ace  
-U19 𓍇	*tz (m)adzen  U20𓍈  measure/nadz@r=see/sea ☑ 	𐤌	𐤍𓈗NAUR ⇔ MOYR𓁹 !?!  Ṣade: 𐤑 hunt/'send'  
+U19 𓍇	*tz* (m)adzen  U20𓍈  measure/nadz@r=see/sea ☑ 	𐤌	𐤍𓈗NAUR ⇔ MOYR𓁹 !?!  Ṣade: 𐤑 hunt/'send'  
 V5	𓍰 measure ⋍ مؤسسة muassa 𓍰𓏏𓏏𓈇!  <<?>>  [me]Schanze ganze Grenze 𓋴𓈖𓍿𓍰  
 V8	𓍵 mashn Maschen measuren 𓍵 ma.ocean 𓋳 𑀫	MA  𓈗𓍲𓈖𓅨   𓈙𓈇𓏤   𓇆𓅨𓈘  
 U9	𓌽	Gerste		grain-measure with grain  

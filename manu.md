@@ -5,7 +5,7 @@
 󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand  
 
 𓇋 𓏠 𓈖 𓊿 | right (hand) | 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn 𒅎𒉌 im-ni  
-𓋴 𓏠 𓈖  ϣⲙⲟⲩⲛ | eight | 8 sni/sec-min 2*4 fingers : 𔑁 @ hands 𔔷 𔑑  
+𓋴 𓏠 𓈖  ϣⲙⲟⲩⲛ | eight | 8 sni/sec-min 2*4* fingers : 𔑁 @ hands 𔔷 𔑑  
 𔖻 miⁿ @manu 𔑁 4 fingers vs 𔑂 5 fingers 𐌌𐌀𐌗 @ Etruscan  
 
 𐤉 mein ≈ I in 𐤔𐤋𐤉 syn-I / sillī "my"  
@@ -93,7 +93,7 @@ imnû u     𒅎𒉡𒌋  ,𒅎𒉡𒌑
 imnû(u) ma 𒅎𒉡𒈠 ,𒅎𒉡𒌋𒈠  
 imnû(u) šu 𒅎𒉡𒌑𒋙 ,𒅎𒉡𒋙  
 tamnu šuma 𒌓𒉡 𒋗𒈠, 𒌓𒉡 𒋗𒌋𒈠 !?  
-𓎛𓈖𓂝 ⇔ هنتر hantar händigen هادائن hâdâen > [[DON]] andma@Estonian vs nehmen گەیاندن geyandin vs *antadak ¬take  
+𓎛𓈖𓂝 ⇔ هنتر hantar händigen هادائن hâdâen > [[DON]] andma@Estonian vs nehmen گەیاندن geyandin vs *antadak* ¬take  
 
 
 𒄠𒈠𒌅 	am-ma-tu  arm, forearm ⇔ armature 𒄠 manu  

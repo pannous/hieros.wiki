@@ -1,7 +1,7 @@
 [𓊮](𓊮)  
 [[𓍑]] ƑAi! fire 🔥  𓍑    U29  [[𓍒]]  => U32  faience [[𓍘]]𓎛𓈖𓏏𓈒𓏥  
 [[𓅟]] purpur (red) ⇔ 𓂧 𓈙 𓂋 𓅱 𓏯 blood  
-[[𓅟]] furious ⇔ 𓂧 𓈙 𓂋 𓏏 𓏯 …wrath ⇔ *wer  
+[[𓅟]] furious ⇔ 𓂧 𓈙 𓂋 𓏏 𓏯 …wrath ⇔ *wer*  
 [[𒎕]] PIR πῦρ pûr •pyro 𒉺𒀪𒄯 paḫḫur 불 ⇔ 𒌓 BABBAR [[bright]] 𐌅𐌄𐌓𐌔𐌄 verse  φωτιά fotiá  
 
 
@@ -75,7 +75,7 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 𓎡 𓎛 𓄿 𓏐 	| a meal | אֹכֶל ᶜókhel √cook carne comida ჭამა č̣ama 餐 cān  
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 
-𒄫 KIR⁴ kiln culīna “kitchen”  *kokʷlīna kokeln  
+𒄫 KIR⁴ kiln culīna “kitchen”  *kokʷlīna* kokeln  
 
 𒃲𒃲𒇻 	qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
 

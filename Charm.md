@@ -53,7 +53,7 @@ charm > κάμινος káminos Kamin => 𓆎
 
 𒃲𒃲𒇻     qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
 
-𒄫 KIR⁴ kiln culīna “kitchen”  *kokʷlīna kokeln  
+𒄫 KIR⁴ kiln culīna “kitchen”  *kokʷlīna* kokeln  
 
 𒄫𒊒  kir-ru  
 𒄫𒊒  a big jar, fire?  
@@ -131,7 +131,7 @@ heka Hexer 𓎛 𓂓 𓄿 𓀁 𓏪  (magician) < trick 𓎛 𓂓
 compare:  
 thermo  
 cherno  
-*ghwarm  
+*ghwarm*  
 
 
 [[𒌆]] TÚG² => Tuch տաք tɑkʰ warm wool  

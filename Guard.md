@@ -72,7 +72,7 @@ Kudurru "guard-stone" https://en.wikipedia.org/wiki/Kudurru ⇔ Gatter
 𓐍 𓂤 𓏏 𓏛 𓏥 | protection | guard +++  
 𓐍 𓂤 𓅱 𓏛 𓏥 | protection | guarding  
 𓐍 𓂤 𓏏 𓉐 | sanctuary | garden guarder csanctor  
-𓈖 𓐍 𓂡 | succour, protect, protection | 𓂡𓐍𓈖  הֵגֵן hegén hegen reverse … करना karnā chronić *xorniti  
+𓈖 𓐍 𓂡 | succour, protect, protection | 𓂡𓐍𓈖  הֵגֵן hegén hegen reverse … करना karnā chronić *xorniti*  
 𓈖 𓐍 𓈇 | succour, protect, protection | an.guardi  𓎃 𓎂  
 𓈖 𓉔 𓏏 𓏛 𓏥 | (magical) protection | ^^ Nöter  
 𓅓 𓂝 𓎡 𓏏 𓏛 | protection | magicat ma.guard?  

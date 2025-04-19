@@ -16,7 +16,7 @@ le'pu lip
 𓅮 𓂋 faši fresse @ Hurrian ( 𓂋 os)  
 
 
-𓅓 𓄈 mel₃ meli₂ مِل mil مل mol Maul монгон #nemlû ⲛⲁϩⲃⲓ nahbi •nambilu nam.hals? *mońŋe моңон Manchu ᠮᠣᠩᡤᠣᠨ monggon  
+𓅓 𓄈 mel₃ meli₂ مِل mil مل mol Maul монгон #nemlû ⲛⲁϩⲃⲓ nahbi •nambilu nam.hals? *mońŋe* моңон Manchu ᠮᠣᠩᡤᠣᠨ monggon  
 
 𓅓 𓄈 муйын muyın [[mouth]] Mangel mangle (gug, gulp) ⇔ моңон ᠮᠣᠩᡤᠣᠨ monggon ⇔ manque manger ⇔ λαιμός laimós "neck"  
 

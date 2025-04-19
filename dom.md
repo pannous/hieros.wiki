@@ -32,7 +32,7 @@ DON => deen / DEEM / DOOM
 𒁕𒄿𒉡 da.i.nu  
 𒁲𒂗 di.en  deen  
 
-𐎏𐎐 /d-n/ "judgment, case, sentence" [[DOOM]],[[deem]],[[deen]],[[don]] **𐌳𐍉𐌼**𐌾𐌰𐌽  
+𐎏𐎐 /d-n/ "judgment, case, sentence" [[DOOM]],[[deem]],[[deen]],[[don]] **𐌳𐍉𐌼**𐌾𐌰𐌽*  
 
 "Judge"  
 Akkadian: 𒁕𒀀𒀀𒉡𒌝 m (dayyānum)  

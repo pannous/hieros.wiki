@@ -5,7 +5,7 @@ See [[Pronouns]] [[genitive]] [[articles]] and [[kin]]ship
 
 𐙫 I 𐘇 A 𐘇 a 𐘯 NU neuter 𐀙 : das 𒁹 dash as 𒀸 aš 1. ein,one,ek «on» ⇔ plural -i -a -en ?  
 𐘂 PA 𐀞 pa male පුරුෂ puruṣa පිරිමි pirimi ผู้ pûu pria > vir > hero > *uros@Ural > úr > е р er արու aru ἄρσην ársēn  
-𐘠 TI 𐀴 ti 𓏏 ta female! 𐀺 WOman 𐘠⋍VM/AVA/EVE OVIs EVEs *dAi 𐀴 *tai tell   𐙚 𐘡  大 dà  upont  
+𐘠 TI 𐀴 ti 𓏏 ta female! 𐀺 WOman 𐘠⋍VM/AVA/EVE OVIs EVEs *dAi* 𐀴 *tai* tell   𐙚 𐘡  大 dà  upont  
 𐙛 •SI 𐀯 si 𔐑𔐒 𔐏𔐐 SHE 𔓞 Ω womega 𓋹 vs 𐠣 ra	𐀪 ri •[[raš]] 𓍶 wr  
 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂 mixed neuter ? 𐀴 ti ⋍ 𐙛 •SI 𐀯 si 𐘤•SI she? as in 𐘏 : 𐘑 : 𐚽/𐘐 she-goat sheep capre  
 
@@ -179,7 +179,7 @@ It is possible, but unprovable, that the phonetic reading only developed under s
 # mothers vs virgins?  
 𐙁 MA 𔓬 #MONS mountain ⇔ munus 𒊩 𐀴 𐘠 mon.ta feminine [[gender]]  
 𐛣  𐙁𐙁 MA.MA  
-𐛢  𐙁𐘘  MA.RU *580  
+𐛢  𐙁𐘘  MA.RU *580*  
 𐛡  𐙁𐘇 MA.A •mother  
 
 

@@ -6,7 +6,7 @@ https://en.wikipedia.org/wiki/Etruscan_civilization
 # Red Ones
 To understand the Etruscan (𐌓𐌀𐌔𐌍𐌀 Rasna 𐌓𐌀𐌔𐌄𐌍𐌍𐌀 Rasenna ) one needs to investigate their connections with [[red]]  
 ⲧⲱⲣϣ Τυρσηνοί Tyrsenoi Τυῤῥηνοί Tyrrhenian 𐌓𐌀𐌔𐌍𐌀 Rasna rose [[red]]  
-𐌊𐌓𐌏𐌖𐌄 krove "blood" 𓍘 𓅓 𓋴 𓏞 kırmızı 𓍿 𓅓 𓋴 𓏞 crimson [[red]] 𓏏 𓅓 𓋴 𓏞 𓏜 *tyrmis 𓏏 𓄟 𓋴 𓏞 𓏜  
+𐌊𐌓𐌏𐌖𐌄 krove "blood" 𓍘 𓅓 𓋴 𓏞 kırmızı 𓍿 𓅓 𓋴 𓏞 crimson [[red]] 𓏏 𓅓 𓋴 𓏞 𓏜 *tyrmis* 𓏏 𓄟 𓋴 𓏞 𓏜  
 𓂧 𓈙 𓂋 𓅟 | red | ⇔ 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ˢερυθρό 🔴 [[red]] 𓅂 ≈ 𓅟 tara tyr  
 
 
@@ -70,7 +70,7 @@ Allumni alumnathe illuminate srsly?
 
 mixed inhumation and cremation rites (the proportion depending on the period), cremated ashes and bones might be put into an urn in the shapes of a house or a representation of the deceased. world beyond the grave, patterned after the Greek Hades[citation needed]. It was ruled by Aita, and the deceased was guided there by Charun, the equivalent of Death, who was blue and wielded a hammer. The Etruscan Hades was populated by Greek mythological figures and a few such as Tuchulcha, of composite appearance.  
 
-Heiden ⋍ **Hades** h**Aita**r Osir 𓊨𓁹𓀭 Seer Vaides!!!  
+Heiden ⋍ **Hades** h**Aita**r* Osir 𓊨𓁹𓀭 Seer Vaides!!!  
 Aitas wife is **Persipnei**, the Etruscan equivalent to the Greek **Persephone**, Hades wife  
 
 On one ash urn appears humanized Aita, bearded and fur-capped, about to lead away into the Underworld the man whose ashes were inside the box, and whose spirit is seen on the outside passing through the portal to the world beyond. He wears the pointed metal cap of a haruspex (Horusphex), a **seer**.[4]  

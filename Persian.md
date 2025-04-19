@@ -10,13 +10,13 @@ I	𐎡	I Y EE 𓇌 	𐎹I Y 𐎡 IN!!!
 B	𐎲	B V	ba.ga' = 𐎲𐎥 = big / mega! 𐎁π  
 C	𐎨	C/K	𐎣	⇔ Cur 𐎢  
 DA	𐎭	D Δ δ z	𐎭δ 𐏁sh 𐏀z DopPel 𐎭 ndh δade 𐎕𐎏	sade  
-DI	𐎮	*aD	*ot rot drei/di 3/2  
+DI	𐎮	*aD* *ot* rot drei/di 3/2  
 DU	𐎯	DU *?*	sδu cδu  
-EI	𐎡	EE I	Fei 𓇌 ⇔ 𐎱 𐎛 𐎡bi*2  
+EI	𐎡	EE I	Fei 𓇌 ⇔ 𐎱 𐎛 𐎡bi*2*  
 FA	𐎳	F / PH	𓇌 voy 𐎓𐎓 veye  
 GA	𐎥	G	𐎓 auG  
 GU	𐎦	Ghu š X	𐎓 voyG?  
-HA	𐏃	He / sHun	*Huhn *Sun ↔ Hel! *shun	‘week’, hapta = sapta @ Sanskrit  
+HA	𐏃	He / sHun	*Huhn* *Sun* ↔ Hel! *shun* ‘week’, hapta = sapta @ Sanskrit  
 I	𐎡	I	Fi 𓇌 𐎁 Bi  
 JI	𐎪	YI	yit/yir?  
 JA	𐎩	J	Jan 𐎩♀! 𐎺𐎩 Vian	TJ	LLian  
@@ -41,8 +41,8 @@ VI	𐎻	Phi/Ve	Π Pit 𐎈 Pihr?	𐎝
 XA	𐎧	X CS KS	K? 𐎀𐎕za	𐎑  
 YA	𐎹	Y	vs 𐎡 I	𐎇  
 ZA	𐏀	Z 𓊃	Δ δ vs 𐎭 D 	𐎄  
-SHA *ASH š	𐏁	as, os, us	σ vs ς vs ζ vs -ON -ING !!?!	𐎉  
-SSA	𐏂	*d 𐎭 !	𐏂𐎶⋍dom = -tum 𐎕za	𐎟 Ç  
+SHA *ASH* š	𐏁	as, os, us	σ vs ς vs ζ vs -ON -ING !!?!	𐎉  
+SSA	𐏂	*d* 𐎭 !	𐏂𐎶⋍dom = -tum 𐎕za	𐎟 Ç  
 
 Persis (Fars province?) attested in Assyrian sources since the third millennium B.C.E. under the form:  
 𒈥𒄩𒅆𒆠 Parhasi 𒁀𒊏𒄴𒋧𒆠 = 𒁀𒊏𒄴𒋳𒆠 Parahšum 'polity east of Elam' 𐎱𐎠𐎼𐎿 Pârsa Fars@Persis/Persia  

@@ -48,7 +48,7 @@ Excessive prefix in myriad similar forms and meanings:
 𓇭 3rd/10 vs  
 𓏃 4th [[PRO]] > FORe/FRo/FROm/FROnt/fourth/4th/front  vs  
 𓏅 5th #xnt quint count cans  
-𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ fern ⇔ 𓈞 𓏏 بَعِيد baʿīd  
+𓈞 bar(un) > far 𓈞 𓈞 𓈞 *perᵒⁿ* fern ⇔ 𓈞 𓏏 بَعِيد baʿīd  
 
 [[𓁶]] 𓊪 [[𓁷]] buru “head” @ Basque  
 
@@ -147,6 +147,6 @@ PIE √per- “produce, procure, bring forward, bring forth” prepare provide f
 𒉺𒃼𒊭 protect (herself)  
 
 
-𓊃 𓊪 𓂋 𓄭 𓂻 | arrive | *supervenire > pervenio  
+𓊃 𓊪 𓂋 𓄭 𓂻 | arrive | *supervenire* > pervenio  
 𓊃 𓊪 𓂋 𓄭 𓂻 | arrive |saabuma < dospeti prispeti ≠ ժամանել žamanel  
 𓊪 𓂋 𓄭 𓂻 | arrive, reach, come | bereiken पहुँचना pahũcnā pervenio pro-  

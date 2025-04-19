@@ -8,7 +8,7 @@
 
 𒉽𒎌 Kurd ≈ [[enemy]] of Egypt and Akkad!  
 𓐍 𓏏 𓆑 ceteri : [[other]] "4th" outside of biblical trinity?  
-𓐍 𓏏 𓆑 𓀀 | enemy | χθρός *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet 𓐍𓏏𓆑 !  
+𓐍 𓏏 𓆑 𓀀 | enemy | χθρός *ḱétrus* शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet 𓐍𓏏𓆑 !  
 
 𒇽 𒉽𒎌 𒅀 LÚ.KÚRᵗMEŠ-ia  "my enemies"  
 

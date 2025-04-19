@@ -15,7 +15,7 @@
 𒀜𒊒𒊻 ad-ruᵛus drove  
 
 # drive (motivate)  
-tarmo @Fin/Karelian Ugric *tärmä  þarmr Swedish tarm ⇔ thermo 𓏏 𓍔 𓄿 𓊮  
+tarmo @Fin/Karelian Ugric *tärmä*  þarmr Swedish tarm ⇔ thermo 𓏏 𓍔 𓄿 𓊮  
 draivi  
 tahto  
 𒋼𒇷𒉡𒅁	te-li-nu-ip	ἐλαύνω ᶱelaúnō "ride" PIE √ᶱh₁elh₂- “to drive” (to)lunad @ Austronesian  to run? 타다 tada  

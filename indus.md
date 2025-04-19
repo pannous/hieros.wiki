@@ -48,7 +48,7 @@ Just so that one can work with the data, but not for communication!
 NOTES  
 
 We don't know how abstract the script was and how much was rebus reading, but given the limited number of signs it could have been very or completely abstract, that is a syllabary detatched from it's origins.  
-Like how Vikings would rarely think of "day" when seeing the letter ᛞ *dagaz ("day").  
+Like how Vikings would rarely think of "day" when seeing the letter ᛞ *dagaz* ("day").  
 Multi-association might help further in abstraction, like when one would remember ᛞ also as daggers.  
 
 Many continuum connections, where does one sign group start, where does it end?  
@@ -365,8 +365,8 @@ We don't have number tablets yet, so higher numbers could be any base
 𜠶 ≈ 𓐁 𜠷 𜠸  
 𜡋 8  
 𜡊 9  
-𜡇 𜡈 𜡉 3*4 dozens!  
-𜡕 𜡖 𜡗 4*4 = 16 𜡙 special (religios) purport?  
+𜡇 𜡈 𜡉 3*4* dozens!  
+𜡕 𜡖 𜡗 4*4* = 16 𜡙 special (religios) purport?  
 𜡘 7+3 wtf ;)  
 𜡼 𜡽 𜡾  
 

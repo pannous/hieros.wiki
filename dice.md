@@ -59,7 +59,7 @@ QUOTH < [[𒅗]][[𒆤]] kiti <
 𓌃 𓂧 𓏏 𓏥 | speak, address (someone), speech, word, plea |  
 
 Vast spectrum of derived words:  
-dice [[duce]] doceō teach docket **docu**ment [[token]] < [[take]] < **[[track]]** trag > [[𓈍]] [[tag]] 𓏴 > ✓ tick ticket ⇔ [[title]] [[tablet]] 𓇼 𓏏 𓇳 Tag [[𒌓]]?  
+dice [[duce]] doceō teach docket **docu**ment* [[token]] < [[take]] < **[[track]]** trag > [[𓈍]] [[tag]] 𓏴 > ✓ tick ticket ⇔ [[title]] [[tablet]] 𓇼 𓏏 𓇳 Tag [[𒌓]]?  
 
 𓎡 𓄿 𓀁 𓆑 quoth : he will say, 𐍃𐌰𐌺𐌰𐌽 sagen:  
 

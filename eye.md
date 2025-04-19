@@ -26,7 +26,7 @@
 𒆠𒆥	ki kiĝ₂	•kuck to seek; to look (after)	#še'û  
 
 [[𓁹]] Glotz глазъ glazŭ, “ball, eye” PIE √gʰel  
-[[𓁹]] *köŕ “eye” ⇔ [[circle]]  
+[[𓁹]] *köŕ* “eye” ⇔ [[circle]]  
 
 
 𒉭 pelû ≈ balls ≈ 𓁹𓁹 ⲃⲁⲗ 𓃀 𓂋 𓂂 𓂂 | eyes | Blicker bright voiérs?  

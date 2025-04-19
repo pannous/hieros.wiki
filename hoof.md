@@ -2,7 +2,7 @@
 
 𒄸 ḪUB 𓄙 hoof < حافِر ḥāfir  < ha.Ferse פַּרְסָה parsa √[[part]]  
 𒄸 ḪUB 𓄙 hoof < حافِر ḥāfir  < خُفّ ḵuff < PIE √ḱoph₂ós Kufe 𓃘 carn  
-𒄸 ḪUB < Finnic: *kapja Iranian: *ćapʰás ὁπλή hoplḗ  
+𒄸 ḪUB < Finnic: *kapja* Iranian: *ćapʰás* ὁπλή hoplḗ  
 
 𒄸 ≈ 𒄽 hoof ⇔ pod in  
 

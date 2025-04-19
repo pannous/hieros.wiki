@@ -1,6 +1,6 @@
 𒌋𒌋𒌆𒇻 	main herdsman [[𒌋𒌋]] 𓏠  
 
-[[𓏠]] main remain 𓏠 𓈖 𓏛  per**man**ent permanência permanent  
+[[𓏠]] main remain 𓏠 𓈖 𓏛  per**man**ent* permanência permanent  
 
 [[𒂗]] EN  
 

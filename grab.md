@@ -19,7 +19,7 @@ grab ⇔ Kraft
 𓐍 𓃀 𓋴 𓍅 | hack up (earth) | chops grabe… carve…  
 
 # Grab  
-𓐍 𓂋 𓉐 | tomb | κρυπτή crypt Gruft Grab grave 𐌷𐌻𐌰𐌹𐍅 Ugric *čikere > sír  
+𓐍 𓂋 𓉐 | tomb | κρυπτή crypt Gruft Grab grave 𐌷𐌻𐌰𐌹𐍅 Ugric *čikere* > sír  
 𓈎 𓂋 𓊭 | tomb | قبر qbar ܩܲܒ݂ܪܵܐ qaḇrāʾ ҡәбер qäber Gebahre гробни́ца grobníca  
 
 𓐍 𓂋 𓊪 𓂥 𓄣 𓏤 | having authority |  
@@ -32,7 +32,7 @@ grab ⇔ Kraft
 # Gabeln  
 [[𓂝]] ⋆Carp ⲕⲁϩ ⇔ 𓂝 χέρι chéri  
 
-[[𒃮]] •Gabeln Celtic *gablā *gʰeh₁bʰ- √[[grab]]  
+[[𒃮]] •Gabeln Celtic *gablā* *gʰeh₁bʰ- √[[grab]]  
 𓂝 𓃀 𓃀 𓄏 𓂣 gabeln "use the pitchfork"  
 𓂝 𓃀 𓏏 𓉽 | abt | forked staff |  
 [[𒃮]] •Schafsgabe? <?> 𓃀 𓃀 𓏏 𓆰 𓏥 | herb (inula gravedens) |  

@@ -23,10 +23,10 @@ enemy ≈ un¬amigo ≈ inimīcus ⇔ anemigu ≈ nemìg ≈ anmik
 
 𓐍 𓏏 𓆑 ceteri : [[other]] "4th" outside of biblical trinity?  
 
-𓐍 𓏏 𓆑 𓀀 | enemy| χθρός cetervi *ḱétrus शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet! ++  
+𓐍 𓏏 𓆑 𓀀 | enemy| χθρός cetervi *ḱétrus* शत्रु śátru ಶತ್ರು śatru sattrəw សត្រូវ kẻ thù@Viet! ++  
 𓐍 𓏏 𓆑 𓀀 | enemy| Kreutzer 𒉽 𒎌 KÚR[dan]𓏥 "enemy" 𓂋 𓏤 𓌒 𓌙 𓀀 𓏥  
 𓐍 𓏏 𓆑 𓀀 | enemy| 𒉽𒎌 𒂵𒊑𒅀 ga-re-ia gareia™  גֵּר ger stranger, foreigner 𓇥 𓂋 𓇥 𓂋 𓅱 𓀢 𓏥 𓀀  
-𓐍 𓏏 𓆑 𓀀 | enemy| Ketzner خَصْم ḵaṣm عدو ʿadu *qadvn Kretev  [[KURD]]𓆑!  foreigner 𓈉 𓅂 𓏏 𓀏 𓏪  
+𓐍 𓏏 𓆑 𓀀 | enemy| Ketzner خَصْم ḵaṣm عدو ʿadu *qadvn* Kretev  [[KURD]]𓆑!  foreigner 𓈉 𓅂 𓏏 𓀏 𓏪  
 𓐍 𓏏 𓆑 𓀏 | enemy| 𓊤𓅱𓀐 жоо kaaway gelyn  
 𓐍 𓏏 𓆑 𓀏 | enemy| դուշման dušman > tʿšnami zenemy 𓆑 敌人 dírén 2nd  
 

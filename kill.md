@@ -39,7 +39,7 @@ kill 𒄄	gi₄	ki₂ kiˡˡ kill
 𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃᵃˡ قتلول qatlawᶕl  
 𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉl قَتَلَ qatala (𓃀 leg reading)  
 𓄡 𓂧 𓃀 𓀜 | kill | ch.δ.b  
-𓄡 𓂧 𓃀 𓀜 | kill | drepa dräpa drepe dræpæ < *drepaną “to hit, strike” ⇔ treffen  
+𓄡 𓂧 𓃀 𓀜 | kill | drepa dräpa drepe dræpæ < *drepaną* “to hit, strike” ⇔ treffen  
 𓄡 𓂧 𓃀 𓀜 | kill | zabít@Czech  
 𓄡 𓂧 𓃀 𓀜 | kill | copâ copar > 𒄮 SÙR 𒄤 GAZ  
 𓄡 𓂧 𓃀 𓀜 | kill | ϧⲁⲧⲉⲃ tappaa тапамс tapams  

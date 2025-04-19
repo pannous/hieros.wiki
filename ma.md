@@ -58,7 +58,7 @@ mǎ ma 吗 ?
 
 
 <!-- todo: better example L:) -->  
-𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة কটি koti күт küt *köt [[ma]]kat [[ma]]qʿada  
+𓐍 𓊪 𓂧 𓅱 𓄹 𓏥 | buttocks | •qphadvr >  चूतड़ cūtaṛ कटि kaṭi مَقْعَدَة কটি koti күт küt *köt* [[ma]]kat [[ma]]qʿada  
 
 
 ma  acted as a [[reverse]] reading direction marker in a world confused by left to right / right to left readings:  
@@ -70,7 +70,7 @@ ubiquitous noun-prefix and suffix µ ⇔ ma  ⇔ [[mes]] ⇔ [[ism]]
 [[ma]]kros [με](ma)γάλος groß [[me]]gál[[os]] [[𒃲]] [[µ]]GAL  
 [mi](ma)zhelet מִזְחֶלֶת > sledge [[𓍃]]𓅓𓏏𓆱  
 [[µ]]HAND > [[𓂜]] MANU [[main]]  
-[[µ]] **umu**kara = 𓐍 (black@Bantu)  
+[[µ]] **umu**kara* = 𓐍 (black@Bantu)  
 Sanskrit संस्कृत sáṃskṛta- sáṃ:[[sym]] zusammen kṛta 𓂓 (sic) nominally संस्कृतम्, saṃskṛtam  
 
 ⲥⲧⲏⲑⲟⲥ stēthos => ⲙⲉⲥⲧⲉⲛϩⲏⲧ mestenhēt (chest, thorax)  

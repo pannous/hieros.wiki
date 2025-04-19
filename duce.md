@@ -8,7 +8,7 @@ duce = dictate, talk, lead, command (seduce)
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | duktar [[duce]]  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | قَادَ qāda < ق و د q-w-d ⇔ guide  
 𓆓 𓎛 𓏏 𓏮 𓈓 | lead | jhead > לead > lead VS  
-𓆓 𓎛 𓏏 𓏮 𓈓 | lead | johda johdattaa@Uralic *johtadak !  
+𓆓 𓎛 𓏏 𓏮 𓈓 | lead | johda johdattaa@Uralic *johtadak* !  
 𓂧 𓎛 𓏏 𓏮 𓈓 | lead | •dvhret ⇔  עוֹפֶרֶת oféret  ⇔ 𒀀 𒁈 abaru(tum)  
 
 ⲇⲟⲩⲭ 	 🇬🇷 m. duke, prince, king, leader  
@@ -17,7 +17,7 @@ duce = dictate, talk, lead, command (seduce)
 
 𐍄𐌹𐌿𐌷𐌰𐌽 ziehen “lead” take  
 
-𓊹𓊹𓊹 Dryhten "Lord" From Proto-Germanic *druhtinaz. Cognate with Old Frisian drochten, Old Saxon drohtin, Old High German truhtin, Old Norse dróttinn. *druhtiz band of troop, "director" drag duce ≠ *dʰrewgʰ Trug  
+𓊹𓊹𓊹 Dryhten "Lord" From Proto-Germanic *druhtinaz. Cognate with Old Frisian drochten, Old Saxon drohtin, Old High German truhtin, Old Norse dróttinn. *druhtiz* band of troop, "director" drag duce ≠ *dʰrewgʰ* Trug  
 
 𓅝 𓏏 𓏮 𓀭 | Thoth | ḏḥwt Drihten = "God" @ Anglo-Saxon 995  
 

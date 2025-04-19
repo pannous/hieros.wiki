@@ -24,7 +24,7 @@
 𓐍 𓄈 Kehle 𓋭 𓅿 collar കഴുത്ത് kaḻuttŭ   ⇔ Kinn Kieme … 𒆠𒉈;𒅲;𒅲;𒅲·(𒆈) (𒅥𒊮𒀀) "neck"  
 𓐍 𓄈 گردن gardan  
 
-𓅓 𓄈 mel₃ meli₂ مِل mil مل mol Maul монгон #nemlû ⲛⲁϩⲃⲓ nahbi •nambilu nam.hals? *mońŋe моңон Manchu ᠮᠣᠩᡤᠣᠨ monggon  
+𓅓 𓄈 mel₃ meli₂ مِل mil مل mol Maul монгон #nemlû ⲛⲁϩⲃⲓ nahbi •nambilu nam.hals? *mońŋe* моңон Manchu ᠮᠣᠩᡤᠣᠨ monggon  
 
 𓅓 𓄈 муйын muyın [[mouth]] Mangel mangle (gug, gulp) ⇔ моңон ᠮᠣᠩᡤᠣᠨ monggon ⇔ manque manger ⇔ λαιμός laimós  
 
@@ -51,7 +51,7 @@
 
 # Gurgel
 𓐍 𓐍 𓄈 | neck, throat | gurgel ⇔  
-𓐍 𓂝 𓅓 𓏲 𓄈 𓄹 | גָּרוֹן *geromino garon gorge гъ̀рло gueille गला galā Kehle  
+𓐍 𓂝 𓅓 𓏲 𓄈 𓄹 | גָּרוֹן *geromino* garon gorge гъ̀рло gueille गला galā Kehle  
 
 𒄘𒆪 	•gù-ku Gurkul Gurgel “neck”  
 𒆠𒊭 kiʳ-ša  
@@ -72,7 +72,7 @@ gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծ
 
 𓎝 𓎛 | necklace | wickel  
 𓎝 𓎛 𓏲 𓆰 | wreath, garland, necklace |  
-𓏠 𓈖 𓇋 𓏏 𓋧 | necklace (sacred to Hathor) | GEMit / *menit ⋍ amend  
+𓏠 𓈖 𓇋 𓏏 𓋧 | necklace (sacred to Hathor) | GEMit / *menit* ⋍ amend  
 
 𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | ר֣וּחַ ruakh > ruace > lace +++  
 𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | rugh(d) > عُقْد ʿugd  
@@ -92,7 +92,7 @@ gù/KA 𒄘 къамкъарг кӏесаркӏаг kʼēsərkʼəɡ? ⇔ ծոծ
 𓋭 𓅿 | neck | 𓋭 sama 𓊃 ⋍ 𓅿 swan !!  
 𓄊 𓏏 𓏤 | neck | posterior?  
 𓄊 𓏏 𓏤 𓄻 | neck | oose ®  
-𓐍 𓐍 𓄈 | neck, throat | gurgel +++  𓐍𓂝𓅓𓏲𓄈𓄹 גָּרוֹן garon *geromino гъ̀рло गला galā gueille gorge  
+𓐍 𓐍 𓄈 | neck, throat | gurgel +++  𓐍𓂝𓅓𓏲𓄈𓄹 גָּרוֹן garon *geromino* гъ̀рло गला galā gueille gorge  
 
 
 𓈖 𓅘 𓎛 𓈉 | Nubians | [[Negro]]s  

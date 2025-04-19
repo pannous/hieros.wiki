@@ -1,6 +1,6 @@
 Most important culture linking [Vinca](Vinca), [Varna](Varna), [Uruk](Uruk), [Susa](Susa) and even the [Oxus](Oxus) civilization.  
 In between the caucasian hunter gatherers CHG - EHG cline and the CHG - AF (Anatolian farmer) cline. Much mixing after 6500 BC early Volga **ceramic** (northern EHG beyond the steppe/forest border stay pure).  
-CHG or rather [[Hassuna]] / [[Halaf]] / [[Iran]]ian **Farmers and Breeders** crossed the Caucasus around 6000 BC, forming the [Shulaveri-Shomu_culture](https://en.wikipedia.org/wiki/Shulaveri-Shomu_culture#Background).  
+CHG or rather [[Hassuna]] / [[Halaf]] / [[Iran]]ian **Farmers* and Breeders** crossed the Caucasus around 6000 BC, forming the [Shulaveri-Shomu_culture](https://en.wikipedia.org/wiki/Shulaveri-Shomu_culture#Background).  
 
 “Sioni” has become synonymous for the Chalcolithic period in the Transcaucasus and has come to represent a chronological indicator within the region. The caucasus was a mosaic of very different traditions: Godedzor represented pastoralist transhumance herding sheep and cattle, while neighboring lake Urmia and Lailatepe had [[Ubaid]] architecture and tools. Only the technique of chaff tempered pottery is shared.  
 
@@ -59,9 +59,9 @@ What did the Maykop poses that the (Eridu)Sumerians wanted so badly? Metals (cop
 
 ### Burial  
 >>10m high, 100m diameter kurgans  
-Head oriented towards **south west**: the rising sun  
+Head oriented towards **south* west**: the rising sun  
 
-Burial chamber divided in 3 quarters: two northern chambers for women, one southern chamber for the king (inverted T shape, see [[cosmos]] model of the world). All deeply stained with red ocre, king with hollow silver tubes 1m long (staffs/poles), axes, adzes, many pots and two chisels. Golden and silver bulls attached to poles. 86 golden lions 19 golden bulls on tunic, Mesopotamian symbols of power. 60 breads of turquoise 1272 beads of carnelian 122 golden beads. Diadem of 5 [[rosette]]s with 5 petals each. Turquoise from Kurasan near Afghanistan, Lapis from close to the Indus valley! Back 4000 BC! Late Maykop contains much bronzer and oldest sword, cast **axes of all kinds**. One human molar sheathed in gold.  
+Burial chamber divided in 3 quarters: two northern chambers for women, one southern chamber for the king (inverted T shape, see [[cosmos]] model of the world). All deeply stained with red ocre, king with hollow silver tubes 1m long (staffs/poles), axes, adzes, many pots and two chisels. Golden and silver bulls attached to poles. 86 golden lions 19 golden bulls on tunic, Mesopotamian symbols of power. 60 breads of turquoise 1272 beads of carnelian 122 golden beads. Diadem of 5 [[rosette]]s with 5 petals each. Turquoise from Kurasan near Afghanistan, Lapis from close to the Indus valley! Back 4000 BC! Late Maykop contains much bronzer and oldest sword, cast **axes* of all kinds**. One human molar sheathed in gold.  
 
 New genetic data limits the speed of spread of the Yamnaya deep into Asia:  
 The  observation  that the IE steppe ancestry arrived in the Late Bronze Age (⋍2300–1200 BCE) is more consistent with archaeological and linguistic chronology (44, 45, 48, 49). Thus, it seems that the Yamnaya- and Afanasievo-related migrations did not have a direct genetic impact in South Asia.  

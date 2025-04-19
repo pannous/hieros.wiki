@@ -50,6 +50,6 @@ scratch ⇔ scrape > schab 𒈰 sub₅ shave (sheep Schafe) 𒋗𒄿	 šuᵖi š
 
 # 𓍶 𓋪 𓃉 𓋪  
 𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त "hole" < कृत् kṛt "cut"  
-𓃉 𓋪 Kreis *krītaną “to scratch; carve ” κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos  
+𓃉 𓋪 Kreis *krītaną* “to scratch; carve ” κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos  
 
 𒇯𒁺;𒌗𒁺	 du₆re дра́пать drápatʹ 𒌗𒁺 ʸaraḥ.du ξύω גֵּרֵד geréd ˢgërrith scratch  

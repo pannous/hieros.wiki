@@ -1,6 +1,6 @@
 todo << move [[speck]]  
 
-𓋴 𓃀 𓐍 𓏏 𓉨 | barrier | •√spect Sperre Schranke sorompó ⇔ *sparrô “wooden beam, log”  
+𓋴 𓃀 𓐍 𓏏 𓉨 | barrier | •√spect Sperre Schranke sorompó ⇔ *sparrô* “wooden beam, log”  
 𓋴 𓃀 𓐍 𓏏 𓉨 | barrier | •sapokrut csapórúd  
 
 [𓆌](𓆌) Sobek  
@@ -8,7 +8,7 @@ todo << move [[speck]]
 peek ⇨ spick causative ⇨  
 𓌵 spectate ⇔ spy, späh, spick  
 
-*spéḱyeti  
+*spéḱyeti*  
 
 Cognates include Ancient Greek σκέπτομαι (sképtomai), Avestan 𐬯𐬞𐬀𐬯𐬫𐬈𐬌𐬙𐬌‎ (spasyeiti), and Sanskrit पश्यति páśyati  
 

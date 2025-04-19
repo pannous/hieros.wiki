@@ -83,7 +83,7 @@ eau < ab < Ob < Ebbe < Elbe alba (white)
 
 Lycian: 𐊜𐊂𐊀 (χba), 𐊜𐊂𐊀𐊆 (χbai, “to irrigate”)  
 
-Proto-Celtic: *abū (“river”)  𐌀𐌀𐌐𐌀 (aapa)  
+Proto-Celtic: *abū* (“river”)  𐌀𐌀𐌐𐌀 (aapa)  
 
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ יבדל abteil (separate)  
 𓎛 𓃀 𓃀 𓏏 𓈗 ⇔ rapids, raptures, drippings  
@@ -106,7 +106,7 @@ See also
 
 Descendants  
 
-    Tocharian: *āp “water, river”  
+    Tocharian: *āp* “water, river”  
         Tocharian A: āp  
         Tocharian B: āp  
 
@@ -121,13 +121,13 @@ Terms derived from the PIE root *h₂ep-
             Luwian: 𒄩𒀀𒉿 (ha-a-pi /hāpi-, hāpa-/), 𒄩𒀀𒉿𒅔𒉌 (ha-a-pi-in-ni /hāpinna, hāpinni, habinni/)  
             Lycian: 𐊜𐊂𐊀 (χba), 𐊜𐊂𐊀𐊆 (χbai, “to irrigate”  
             Palaic: 𒄩𒀀𒀊𒈾𒀸 (ḫa-a-ap-na-aš /hāpna-/)  
-        Celtic: *abū “river” (see there for further descendants)  
-        Germanic: *apô “water sprite” → “ape, monkey” (possibly) (see there for further descendants)  
+        Celtic: *abū* “river” (see there for further descendants)  
+        Germanic: *apô* “water sprite” → “ape, monkey” (possibly) (see there for further descendants)  
         ⇒ *h₂ph₃n-éh₂  
-            Albanian: *abnā  
+            Albanian: *abnā*  
                 Albanian: amë “spring, source of spring”  
         ⇒ *h₂ph₃n-í-s  
-            Italic: *abnis  
+            Italic: *abnis*  
                 Latin: amnis  
                 Lusitanian: abnis  
                 Oscan: 𐌀𐌀𐌐𐌀 (aapa)  
@@ -165,7 +165,7 @@ ayua
 yu™ 雨 [雨] yǔ 鱼 [魚] yú  
 y  Guaraní  
 he 河 hé  
-hai 海 hǎi 亥 hài *shai SEE  
+hai 海 hǎi 亥 hài *shai* SEE  
 shui 水 shuǐ SEE  
 sha  
 mvsha  

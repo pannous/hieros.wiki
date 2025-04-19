@@ -32,7 +32,7 @@ chimera  monstrous creature with parts from multiple animals pun of [[χ]] + μ�
 𓃙 χίμαιρα khímaira “female goat ” from  
 𓃶 χίμαρος khímaros goat ” PIE √ǵʰey-.  
 𓃙 ᵡimmeru 𒅎 𒈨𒊒 ᵡim-me-ru sheep  
-𓃘 χmārā ᶜimēra 𓄙 𓅓 𓃘 [[𒀲]] imērum < *ḥimār “donkey” 𐎈𐎎𐎗 ḥmr ܚܡܪܐ ḥmārā < 𒄿𒈨𒊒 ᶜi-me-ru gomar  
+𓃘 χmārā ᶜimēra 𓄙 𓅓 𓃘 [[𒀲]] imērum < *ḥimār* “donkey” 𐎈𐎎𐎗 ḥmr ܚܡܪܐ ḥmārā < 𒄿𒈨𒊒 ᶜi-me-ru gomar  
 
 # goat
 [[𒄞]] GUD goat / [[cattle]]  
@@ -66,7 +66,7 @@ chimera  monstrous creature with parts from multiple animals pun of [[χ]] + μ�
 # 𒁍 buᵏ buck
 𓃵 ibex bok Bock buck באָק 𓃶 بکری bakrī બકરી bakrī بز bique bouc boz ແບ້ bǣ бож bož бжэн زِن bizin bžăn mbuzi imbuzi  
 
-𒁍 buᵏ byk  *bykъ “[[bull]]” [[bock]]  
+𒁍 buᵏ byk  *bykъ* “[[bull]]” [[bock]]  
 
 𒁍𒄩𒁺 	pu-ḫa-du  
 𒁍𒄩𒁺 	lamb  ⇔ [[π]]he-goat  
@@ -138,7 +138,7 @@ Historically, goat hide has been used for water and wine bottles in both traveli
 
 
 羊 yáng [[𓃶]] αἶγες 𓃶𓋩𓋹 ankh  
-羊着 yáng-zhao1/zhao2/zhe/zhu4/zhuo2  enzu 𒍚 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز ʿnz <?> *h2eǵ hēcen  
+羊着 yáng-zhao1/zhao2/zhe/zhu4/zhuo2  enzu 𒍚 𐎓𐎇 ain+ze “she-goat” Arabic عَنْز ʿnz <?> *h2eǵ* hēcen  
 手 shǒu : Schaf(t) 𓃙  ⇔ Schäfer ⇔ √capr+√[[horn]] ? κάπρος caper gabor gafr hæfer  
 [生](生) shankh 𓋹𓃶𓋩 > zinga > ziga Ziege δίζα OE ticcen  
 𐂇 ram/bock|𐂆eve|𐀥 we⋍ovis|sheep  

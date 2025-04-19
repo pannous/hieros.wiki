@@ -84,7 +84,7 @@ Primitive signs which were possibly connected to named scribal notches etc:
 [[𓏭]]  
 [[𓊃]] column zone … ?  
 
-? lovi lowering cleft klove Germanic *klubô  
+? lovi lowering cleft klove Germanic *klubô*  
 ? Substantive ⇔  
 𐘞 SA 𐘈 SE 𐙛•SI 𐘤•SIo 𐘲 SU  
 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  

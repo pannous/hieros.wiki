@@ -87,7 +87,7 @@ Also note the red Hair of some Egyptian [[mummies]].
 The modern connotations of 'Lybians' have little to do with the Egyptian [[ethno]]nym(s) :  
 
 𓏏 𓅓 𓋴 𓏞 𓏜 [[red]] ⋍ तांबडा tāmbḍā ⇔ אָדוֹם adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint > ແດງ dǣng  
-𓏏 𓅓 𓋴 𓏞 𓏜 [[red]] *tyrmis > qırmızı, kirmiz > kirsch,cherries ⇔ [[𓌙]] tan 𓍘 tyr Troy?  
+𓏏 𓅓 𓋴 𓏞 𓏜 [[red]] *tyrmis* > qırmızı, kirmiz > kirsch,cherries ⇔ [[𓌙]] tan 𓍘 tyr Troy?  
 𓏏 𓅓 𓎛 𓌆 Libyans ⇔  .T.M.Hr  aDaMaH? Ti[[Moor]]?  @ Mali<Moor < 𓅓[[𓎛]] < Miger > Niger  
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| ⇔ Timber, Timbuktu ⵜⵏⴱⴾⵜⵓ, ⵜⵉⵏⴱⵓⴽⵜⵓ bâkhtàr باختر = Sun-Set vs 旦 dan4 = dawn  
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Red Khmer, Zimmermann?  
@@ -97,7 +97,7 @@ The modern connotations of 'Lybians' have little to do with the Egyptian [[ethno
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Cembri > 𐤏𐤓𐤁 ʿereb > **Serbian**?  
 𓍿 𓅓 𓎛 𓌙 𓀀||Libyan| Cambretan vs Saxons? ⇔ [[tin]] !  
 𓍿 𓌙 𓎛 𓏌 𓏌 𓈀 𓏌||(locality) Libya|⋍Sahara!  
-𓍘 𓅓 𓎛 𓇋 𓌙 𓀀 𓏥 𓁐||Libyans| *Admahians ? Tamericans? ⲙⲉϩⲓ=feather  
+𓍘 𓅓 𓎛 𓇋 𓌙 𓀀 𓏥 𓁐||Libyans| *Admahians* ? Tamericans? ⲙⲉϩⲓ=feather  
 𓍘 𓎛 𓈖 𓏌 𓏲 𓌙 𓈉 𓏥||(locality) Libya| ⇔ Tunesia Denizen  
 𓍘 𓋴 𓆮||tree? ⇔ 𓏏 𓅓 Troyam  
 𓇾 𓍿 𓅓 𓎛 𓌙||(locality) southern Libya| Terra 𓇾 Troya < Dhromar  

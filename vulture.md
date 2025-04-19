@@ -7,7 +7,7 @@ Aelian describes the aegypius as "halfway between a vulture (gyps) and an eagle"
 𓄿 Egyptian “vulture” Aegypius Accipitridae αἰγυπιός aigupiós “vulture” bearded vulture Gypaetus barbatus ?  
 𓄿 Egyptian “vulture” Neophron percnopterus  
 
-𒄷 ḪU ಹಕ್ಕಿ hakki hawk 𒀝 *ʔak 𓄿 𓋴 𓅯 aǧ… •αἰγυπιός Egyptian Vulture  
+𒄷 ḪU ಹಕ್ಕಿ hakki hawk 𒀝 *ʔak* 𓄿 𓋴 𓅯 aǧ… •αἰγυπιός Egyptian Vulture  
 
 # vulture ⇔ nature 𓈖 𓇑 𓇑 𓏏 𓇳 / 𓈖 𓏏 𓊖  
 
@@ -22,7 +22,7 @@ Aelian describes the aegypius as "halfway between a vulture (gyps) and an eagle"
 
 𓇑 𓃀 𓏌 𓏏  
 
-𒍣𒁍 	zi-bu > сип sip sȕp sup “vulture” Slavic *sǫpъ ⇔  
+𒍣𒁍 	zi-bu > сип sip sȕp sup “vulture” Slavic *sǫpъ* ⇔  
 𒍣𒁍 	zi-bu γύψ gúps αἰγυπιός aigupiós “vulture” @ Egypt +++ !!!  
 𒍣𒁍 	zi-but gypt > गिद्ध giddh “vulture”  
 𒍣𒁍 	zbi-bu სვავი svavi “vulture” +++  

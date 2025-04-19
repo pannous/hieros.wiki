@@ -12,7 +12,7 @@
 𓅱 𓃀 𓈖 𓇶 | glitter, shine | ⇔  photon ALBAN lvhn! λευκαίν / a'λευan! λευκαίν ⇔ levkain leukon luka leucht  
 𓅱 𓃀 𓈖 𓇳 | rise| levānte ⇔ La Venus 𓃀 𓈖 𓇳 ⇔ vaunt, [[phoenix]]  
 
-𓊃 𓎡 𓂋 𓏮 𓅆 *Zakhur : Saturn  
+𓊃 𓎡 𓂋 𓏮 𓅆 *Zakhur* : Saturn  
 𓊃 𓎡 𓂋 𓏮 𓅆 | (divinity) Sokar (god) | Seker, a falcon god in Egyptian mythology  
 𓊃 𓎡 𓂋 𓏮 𓅆 | (divinity) Sokar (god) | ⇔ Zuhara : Venus Aze Zohre, Hin Zohra, Ind Zuhara, Per Zohre, Tur Zuhre, Uzb Zuhra / Zuhhal : Saturn Ful Juhal, Ind Zuhal, Per Zohhal, Tur Zuhal  
 𓊃 𓎡 𓂋 𓏮 𓅆 | Sokar | false Egyptian etymology: 'Sy-k-ri' ('hurry to me') or skr "cleaning the mouth".  

@@ -24,7 +24,7 @@ door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃
 𓂋 𓅱 𓏏 𓊀 | door | • 𓊀 𓏏 𓅱 𓂋 [[door]]  
 𓂋 𓅱 𓏏 [[𓊀]] door : врата vrata 𐌷𐌰𐌿𐍂𐌳𐍃 haurds ⲣⲟ™ [[𓉐]] [[ⲣ]]ⲟ •ports  
 
-[[𓌸]]𓂋 [amore](amur) : **roma**nce 𓂋𓌹 reverse forms:  
+[[𓌸]]𓂋 [amore](amur) : **roma**nce* 𓂋𓌹 reverse forms:  
 𒊏𒅎 ra-im beloved 𓂋𓌹  
 𒊏𒈬𒌑 ra-mu-ú loveliness 𓂋𓌹  
 𒄿𒊑𒈬 i-ri-mu resplendent 𓂋𓌸  
@@ -80,7 +80,7 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 
 (re)turn ⇔ rotation  
 
-𒁱 DARA4 | red | dearg Celtic *dergos “red, crimson” PIE √dʰerg- “darken” đỏ  
+𒁱 DARA4 | red | dearg Celtic *dergos* “red, crimson” PIE √dʰerg- “darken” đỏ  
 
 𓈙 𓊪 𓏏 𓁹 | blindness | слепота slepota@sleep < τυφλός thuphlós 𓈙 𓊪 𓏏 𓁹 [[reverse]]  
 
@@ -88,7 +88,7 @@ https://en.m.wiktionary.org/wiki/κάνναβις#Ancient_Greek
 
 كيس kīs 𓎡 Taschen | šanṭa شَنْطَة  çantë  
 
-[[track]] *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro [[road]] [[reverse]]d  
+[[track]] *dorga* доро́га doróha drome 道路 どうろ dōro 도로 doro [[road]] [[reverse]]d  
 
 Greek curse tablets 300BC use retrograde writing (Spiegelschrift), per phrase or per word.  
 

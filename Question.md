@@ -41,7 +41,7 @@ There is an astonishing consistency in the dialectic of signs, almost as if the 
 Assuming as axiom a similarity between [𓅮](𓅮) opthe and opter(fly) and between [𓆑](𓆑)ƒn/sn and phython.  
 
 Whether Petrus* brings watery weather?  
-*Pater Petairus 𓊪𓏏𓇯 DioPiter 𓏙𓏚 Jupiter ♃ - Skygod - Vater of Gods (now solely a planet)  
+*Pater* Petairus 𓊪𓏏𓇯 DioPiter 𓏙𓏚 Jupiter ♃ - Skygod - Vater of Gods (now solely a planet)  
 
 𒀀𒊏𒍪 ᵛa-rá-zu Frage ⇔ [[savoir]] survey [[search]]  
 

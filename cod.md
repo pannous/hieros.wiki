@@ -14,7 +14,7 @@
 
 حُوت ḥūt (plural حِيتَان ḥītān or أَحْوَات ʔaḥwāt) "fish"  سَمَك samak  
 
-حِوُوت *ḥiwūt “sea-snake”  
+حِوُوت *ḥiwūt* “sea-snake”  
 
 𓎔 𓎛 𓇋 𓇋 𓏏 𓆛 𓏥 | (collective n.) fish | ≈ حِيتَان ḥītān plural of حُوت ḥūt  
 
@@ -34,7 +34,7 @@
 
 𓍋 𓃀 𓈋 𓅱 𓆛 𓏤 | a fish |  
 
-𓋴 𓃀 𓈖 𓏌 | fish | ≈ [[serpent]] ⇔ سَمَك samak [[cod]] حِوُوت *ḥiwūt “sea-snake”  
+𓋴 𓃀 𓈖 𓏌 | fish | ≈ [[serpent]] ⇔ سَمَك samak [[cod]] حِوُوت *ḥiwūt* “sea-snake”  
 
 [[𒄩]] KU kɔ̌s cod 魚 GU YU ⻥  
 
@@ -46,4 +46,4 @@ IL  𒅋> > 𒅍 IL2 > 𒀧 IL > 𒀠 AL Aal > 𒀦 KAD3 cod
 
 𒀦 KAD3 cod < 𒀠 AL Aal  
 
-cod < *kuddô PIE √gewt- (“pouch, sack”) ⇔ perch [[fish]]  
+cod < *kuddô* PIE √gewt- (“pouch, sack”) ⇔ perch [[fish]]  

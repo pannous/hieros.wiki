@@ -45,7 +45,7 @@ A lost dual form is related to the old plural suffix
 
 𒉣𒉪 nun => nir  
 𒁴𒁴 dim² Türme tower  
-𒍘𒍘 du₉ دریغ dariğ Trauer #2*dun bědování دژوان dožvân  
+𒍘𒍘 du₉ دریغ dariğ Trauer #2*dun* bědování دژوان dožvân  
 𓁹𓁹 ⲓⲣⲓ,ⲓⲉⲣ eyer 2 Eier eye(s)  
 𓃀𓃀 पैर [[pair]] پیر perna Latin 󳠖  punro pa по পা pierna ⇔ 발 bal parsa [[𓄙]] Ferse √[[part]] πόρ pór  
 
@@ -58,7 +58,7 @@ All plural / dual forms -r -n -ti are present in Egyptian and confused:
 
 𓁹 eye   ⲓⲣⲓ,ⲓⲉⲣ 1. eyer erst / 2 Eier  
 𓁹 𓏏 𓏮       eyes ⲓⲁⲧ⳼ eyeth  ido@Hausa  
-𓂝 𓈖 𓁹       eye     Auᵍen ein 1 eyen ዐይን ʿäyn yǎn 眼 𒅆 IGI / īnu 𒌋*𒈨 10*100=1000(𓆼)  
+𓂝 𓈖 𓁹       eye     Auᵍen ein 1 eyen ዐይን ʿäyn yǎn 眼 𒅆 IGI / īnu 𒌋*𒈨* 10*100=1000(𓆼)  
 
 All plural forms have singular variants:  
 bir iri (1 eye)  
@@ -106,10 +106,10 @@ In Arabic, bahrayn is the dual form of bahr ("sea")
 
 
 2 [[both]] [[pair]] binary :  
-[[𓃀]] 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | bin*2 tittis = 𓏏𓏏𓏮𓂒 ☑  
+[[𓃀]] 𓈖 𓏏 𓏮 𓂒 𓂒 | pair of breasts, nipples | bin*2* tittis = 𓏏𓏏𓏮𓂒 ☑  
 𓃀 𓈖 𓏏 𓏮 | two baboons (which greet the morning sun) | Viannas ⇔ Venus! [[  
 
-𓉿 ⋍ 𓈐 track *dorga доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
+𓉿 ⋍ 𓈐 track *dorga* доро́га doróha drome 道路 どうろ dōro 도로 doro road [[reverse]]d  
 𓉻 𓂝 𓈐 | dort | here, there, yonder | 𓉻 dart  
 𓉻 𓂝 𓉿 | door | 鬥門 dòumen [[dual]]  
 

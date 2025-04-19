@@ -26,7 +26,7 @@ Very fluent R⇔L peur⇔pale forms:
 
 𒅆𒌅 	•pak-ḫit-tu פָּחַד pákhad “fear”  
 𒅆𒌅 	•bärg-ḫit-tu ፍርሃት fərhat 𐍆𐌰𐌿𐍂𐌷𐍄𐌴𐌹 faurḫtei feared Furcht™ frygt paüra peur  
-𒅆𒌅 	fear ⇔ φόβος phóbia ⇔ во́ка ⇔ verbergen! *bʰergʰ бере́чь beréčʹ *berťi ⇔ wart ⇔ guard  
+𒅆𒌅 	fear ⇔ φόβος phóbia ⇔ во́ка ⇔ verbergen! *bʰergʰ* бере́чь beréčʹ *berťi* ⇔ wart ⇔ guard  
 
 𒄯𒁀𒋗 ᵠḫur-ba φόβος phóboς < •phurbia™ phobie  
 

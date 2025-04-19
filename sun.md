@@ -1,5 +1,5 @@
 𓇳 ☉ ☀ ☼ 🌞  
-[[𓇳]] *RA árì 𓇳 rad 🔴 < Xander > Sandra > SunRay > SaRah  
+[[𓇳]] *RA* árì 𓇳 rad 🔴 < Xander > Sandra > SunRay > SaRah  
 𓇳 ray Rai 日 rì rana@ Hausa 𓇳 riũa @ Bantu  
 𓇳 रवि ravi rawi ra @ Malay …  
 𓇳 árì @ Sudanic  
@@ -66,7 +66,7 @@
 𒀭𒌓 AN.UTU ⇔ na-hu-te 𒈾𒄴𒄷𒌦𒋼  	na-ˢh-hu-un-te 𒄷𒌦;𒄷𒉌𒅔	hun; hu-un; hu-ni-in	shine > SUN  
 => Kutir-Nahhunte Shutruk-Nakhunte …  
 
-𔓚 #SOL sun ⇔ 𔓚 𓊅 Saal 𒊓 𐌅𐌔𐌉𐌋, 𐌅𐌑𐌉𐌋 	usil, uśil*SOL 𐍃𐌰𐌿𐌹𐌻 sauil 𐌖𐌑𐌉𐌋 uśil < ašur 𔗆 sa.al ✓ ⇔	istanus "sun" 𒀭 𓇼  
+𔓚 #SOL sun ⇔ 𔓚 𓊅 Saal 𒊓 𐌅𐌔𐌉𐌋, 𐌅𐌑𐌉𐌋 	usil, uśil*SOL* 𐍃𐌰𐌿𐌹𐌻 sauil 𐌖𐌑𐌉𐌋 uśil < ašur 𔗆 sa.al ✓ ⇔	istanus "sun" 𒀭 𓇼  
 𔓚 #SOL > HELio 𒄭 ḪI •HEL 해 hae, “the Sun” ⇔ 𔓷 ha ⋍ 𔖖 ≠ 𔓏 half 𐠗 mo  
 
 𒀭𒌓𒇷𒄿𒀀 D.UTU-li-ya ⇔ Helio @ Hittite < solia < Tulia?  
@@ -98,7 +98,7 @@ astral :
 # SUN ⇔ star Stern 𓇼  
 𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” "Shamash is the planet Saturn"  
 
-𒄭 ḪI •HEL 𒄭 ŠAR₂ 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60 [[𓐍]] CHR •circle  KUR [[𓊖]] …  
+𒄭 ḪI •HEL 𒄭 ŠAR₂ 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60* [[𓐍]] CHR •circle  KUR [[𓊖]] …  
 
 ˢhun 𒄷𒉌𒅔 ˢhu-ni-in shine  
 ˢhun 𒄷𒌦  ˢhu-un shine >  
@@ -245,7 +245,7 @@ Sirius, Great Dog, Greek Σεῖριος Seirios "glowing, burning"
 
 [[𒌓]]  
 旦	dan4	DAWN dayn 天 days  
-暾      *tʰuːn  “rising sun”  
+暾      *tʰuːn*  “rising sun”  
 曙	shu[n]  dawn  xù[n] 旭  
 岁	sui4	sana@Sudanic suns	years/age  
 世  shì  zooⁿ life/age/generation/era/world/lifetime  
@@ -357,7 +357,7 @@ solopgang zonsopgang crăparea zilei
 𓐍 𓂝 𓈍 | rise (of sun), sunrise | सूर्योदय sūryoday सूर्योदय sūryodaya заря́ zarjá  
 𓐍 𓂝 𓈍 | rise (of sun), sunrise | πkura ≈ بُكُور bukūr  
 𓐍 𓂝 𓈍 | rise (of sun), sunrise | გარიჟრაჟი (garižraži) ცისკარი (cisḳari)  
-𓅱 𓎼 𓃀 𓇶 | rise (of sun) | огрев ogrev +++ *grěvъ “shining, warmth” => изгрев izgrev “sunrise” ⇔ огрева  
+𓅱 𓎼 𓃀 𓇶 | rise (of sun) | огрев ogrev +++ *grěvъ* “shining, warmth” => изгрев izgrev “sunrise” ⇔ огрева  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | mugvayn ➙ Morgen PIE  *merkʷ- “to blink, twinkle”  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | 𓅱 𓎼 wake بُكُور bukūr reverse  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | sólarupprás  

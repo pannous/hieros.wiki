@@ -51,7 +51,7 @@ Many Egyptian Gods in inner ring
 Some Egyptian Gods in between, especially around Aquarius / Pisces and Leo  
 Many Egyptian Gods in outer ring  
 
-Confusion between 2*Taurus and Lamb & Aries ?  
+Confusion between 2*Taurus* and Lamb & Aries ?  
 
 Plejaden im Sternbild Stier fehlen?  
 

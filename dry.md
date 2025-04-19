@@ -7,7 +7,7 @@
 𓋴 𓆄 𓅱 𓇳 | dry (something) | shun : sonnen ⇔ gyn,dan ++ सूखा (sūkhā) მშრალი (mšrali)  
 𓋴 𓈙 𓂋 𓇶 | dry, dry up | •suçhor > शुष्क śuṣka® > 𑀲𑀼𑀓𑁆𑀔 sukkha® सूखा sūkhā® сухой suxoj ⇔ shield  +++  
 𓋴 𓈙 𓂋 𓇳 | dry, dry up | secco®  չոր čor ξηρός xērós (YAY, 'R' attestet!) þurr < dürr! tørr  𐌸𐌰𐌿𐍂𐍃𐌿𐍃 þaursus +++  
-𓅱 𓈙 𓂋 𓇳 | dry up, be barren, be despoiled | ¬wasser ⇔ Mosel? meddő® F***n mösle  
+𓅱 𓈙 𓂋 𓇳 | dry up, be barren, be despoiled | ¬wasser ⇔ Mosel? meddő® F***n* mösle  
 
 𒀊𒄭𒅕 ab-hi-ir abhir "dry, seasoned " #nahru  
 𒀊𒄭𒅕 [ob]•shir ⇔ •suçhor  

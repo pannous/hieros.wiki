@@ -24,7 +24,7 @@ to look at
 
 ### ubiquitous variants (todo: own article)  
 
-𐀟-𐀩-𐁚	pe-re-*82	 •theonym 'old man' ⇔ πρέσβυς  ⇔ 𐀞-𐀨-𐀍	pa-ra-joold (𐀞-𐀨 pa-ra fore…) ⇔ gero ⇔  
+𐀟-𐀩-𐁚	pe-re-*82*  •theonym 'old man' ⇔ πρέσβυς  ⇔ 𐀞-𐀨-𐀍	pa-ra-joold (𐀞-𐀨 pa-ra fore…) ⇔ gero ⇔  
 𐀟-𐀬-𐀯-𐀝-𐀺	pe-ru-si-nu-wo	last years “Vor-Sonnen”  
 
 

@@ -34,7 +34,7 @@ Basque astun 𓊌 ⋍ 𓅱𓂧𓈖𓍖𓈒𓏥, 𓂧𓈖𓋴𓍖 𓊌, 𓆓𓈖�
 𓊄 𓃀 𓏏 𓏛 | burden | товар to'bear  
 𓍖 𓊌 ⲃⲁⲣⲟⲥ [[heavy]] ⇔ 𓍖 πῠρός 𓊌 πέτρα pétra [[bear]] πῦρ 𒌨𒁉𒌅 ur-bi-tu 𓊌  
 𓃀 𓅡 𓄿 𓎼 𓈗		thick παχύς pakhús packed  π ⋍ ת  
-𓃀 𓅡 𓄿 𓎼 𓈗		thick (of fluids) þaig *þek Estonian: paks bthick تخين taḵīn  
+𓃀 𓅡 𓄿 𓎼 𓈗		thick (of fluids) þaig *þek* Estonian: paks bthick تخين taḵīn  
 𓃀 𓅡 𓄿 𓎼 𓈗  బరువైన baruvaina  
 
 𒄖𒁀𒊒 	gu-ba-ru (copper) bar, (metal) bar, ingot  

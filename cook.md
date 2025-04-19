@@ -22,7 +22,7 @@
 𒆠𒊒 	kiln, oven  
 
 _𒆪𒊒 	mak?-ku-ru  
-_𒆪𒊒 	kiln, furnace ⇔ kar.min κάμινος káminos kemence Kamin chimney ⇔ *kamy stone(s)  
+_𒆪𒊒 	kiln, furnace ⇔ kar.min κάμινος káminos kemence Kamin chimney ⇔ *kamy* stone(s)  
 
 ⲥⲁϩϯ kindle fire, heat ⇔ cast, curse, provide ⲥⲁϩ  
 ⲥⲁϩϯ kitchen in ⲙⲁ ⲛⲥⲁϩϯ 	 m. cooking place, kitchen ⲣⲉϥⲥⲁϩϯ 	 m. fire lighter, cook  

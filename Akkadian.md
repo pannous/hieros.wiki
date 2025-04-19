@@ -131,7 +131,7 @@ LAM|𓍟𓌘?|𒇴|rise| ?? ⇔ 𒈝  𒌑U2(r/l/n)/SAM
 LUM||𒈝| ELAM full-volume| MAR/Male?   ⇔ 𓈗 ⇔ lemon (harbor)  
 limmu2||𒇹|4 𒍝⋍𒐼 SAR GAR |QVAR(ter on top) ++ vs arba ?  
 LI|𓏂|𒇷|liquid⋍bath / leaf⋍branch?| kar⋍bark ???  
-uPQu|𓊪𒇥?|𒆸|BIG/[GUR](gur)!| block 𒆸GaB  | °PAQ 𒇇 bock °Berg/*Gebail 𒆸  
+uPQu|𓊪𒇥?|𒆸|BIG/[GUR](gur)!| block 𒆸GaB  | °PAQ 𒇇 bock °Berg/*Gebail* 𒆸  
 MAS|𓃶𓍝|𒈦𒇻|☿ > ♂ | Maath Mars MerKur  
 (Bw)UDU|𓃶|𒇻|☿ = Буд < Bhudda | UDU Water 水星  
 (G)UDU|𓃶|𒇻|☿ Goat God бог Biga | UDU Water 水星  
@@ -142,7 +142,7 @@ LU/UDU*2||𒇻𒇻𒁉|Lullubi|LU<Luwian/Hatti<UDU ?
 ZA,sà,ṣa|[4](4)|𒍝𒐼|Zhar char cār (चार) qvart|four (Zahl?) SAR  
 MA|𓈗𓂣|𒈠|manu/ham⋍hand : and| 𒈦Mas⋍[Mus](MUS)-peach? PÈŠ tittu 𓏳 mash mish 𓎸𓅓𓏛 𓎛𓈖𓂝hma  
 MAḪ|[𓌳](𓌳)[𓅱](𓅱)𓃬|𒈤|𒌨𒈤 Puma  
-lābu|[𓌳](𓌳)[𓅱](𓅱)𓃬|𒊊|Löwe,lion|*labiʾ PIRIG⇔ (leo)[parther](parther)  
+lābu|[𓌳](𓌳)[𓅱](𓅱)𓃬|𒊊|Löwe,lion|*labiʾ* PIRIG⇔ (leo)[parther](parther)  
 ME|𓃹𓏶|𒈨|AM/BE𓃀 +++  
 mūšu|𓅓𓐍|𒈪|*maš- mid-night  
 šinā|𓌢|𒈫| ꜩwin|2 [MIN](MIN)| twin zwein kin ++   𐤔𐤍𐤌 𐎘𐎐 תְּרֵין  
@@ -163,7 +163,7 @@ NI|𓈖𓏮|𒉌|nous:uns/our
 ƒE|𓇋𓅮?|𒉎|fear/bird:puluhtu  
 ni2|𓅮?|𒉎|self (Akk. ramānu)| ???  
 nim||𒉏|fly/high/early|??  
-NÍNDA||𒉒|kinda|*GEN 𒉓 ŠAM ∑ šan  
+NÍNDA||𒉒|kinda|*GEN* 𒉓 ŠAM ∑ šan  
 asu||𒊍||os,ursus: bear| ⇔ ug, uq, uk  
 dabû(R)||𒊍||der Bär: bear|  
 pi/we|𓄔	|𒉿|wear| we=wir|  
@@ -262,15 +262,15 @@ UN|𓈋|𒌦|Kar>kalam:country|country (of Sumer) 𓇾𓈉
 ĝeš|[𓂸](𓂸)|𒍑|Geschlecht (male)|GÌŠ  NITA…  
 išaru|[𓂺](𓂺)|𒍑| ψišaru/zikaru °ðikar(sem)| 𐎏𐎋𐎗 (ḏkr) Decker دكر זָכָר  
 ZI|𓂺|𒍣|erection 𓂺 | 𒉺+𒊺SHE⋍pišar(napištu ☑)  
-ZI|𓂺|𒍣|*Essenz𓂺𓃶𓋹 ʿsanti.al| ⇔ 𓋴𓈖𓃀𓏜  
+ZI|𓂺|𒍣|*Essenz𓂺𓃶𓋹* ʿsanti.al| ⇔ 𓋴𓈖𓃀𓏜  
 ZI|𓃶𓋹|𒍣|𐎕𒊺⋍Ziege?  𓋹 szankti 𒋾 TI 𒁲 LIFE|𒍣healthy hals  
 enzu|[𓃶](𓃶)|𒍚|αἶγες 𐎓𐎇 ain+ze “she-goat” عَنْز ʿnz|ancient 𒌌 aged goats  (U+GUD)  
 ZA||𒍝|4 Zahn| 𒇹⋍𒐼 SAR GAR QVAR(ter) 𒇹limmu2  
-Sankara?|𓋹|𒍟|Za*Kur square?|++  
+Sankara?|𓋹|𒍟|Za*Kur* square?|++  
 ZÍZ||𒍩|emmer/wheat?|6?| work team?  
 ĝa|𓎡𓅱|𒂷|ego icke|me,mine|man,men[𒂷](𒂷)!  
 ZA|𓏏𓎡𓍿|𒍝|thy zain|your  
-RAŠ|[𓈐](𓈐)|𒆜|road [𓍯](𓍯)[𓏏](𓏏)[𓈐](𓈐)[𓈘](𓈘)|path 𒉽𒉽*pati  
+RAŠ|[𓈐](𓈐)|𒆜|road [𓍯](𓍯)[𓏏](𓏏)[𓈐](𓈐)[𓈘](𓈘)|path 𒉽𒉽*pati*  
 PAP|𓇋|𒉽|papa/pater/abba𒀋/𒀊ab'|father𒉽 path𒉽𒉽 pod 𒉽𒄬  
 AB'|𓁷|𒀊|Opa/OBer/ObMann/official| Abdul?:  
 AB'|𓍏|𒀊|open(ing):window aptu|2. 𒀊=𒀋 abba : father  

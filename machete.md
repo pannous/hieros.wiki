@@ -36,7 +36,7 @@
 Bohairic: ⲥⲏϥⲓ f (sēfi) סַיִף sáyif  sword < sputa spatha σπάθη spáthē σπαθί spathí ⇔ Spalt @ Sparta  
 Sahidic: ⲥⲏϥⲉ f (sēfe) sword < סיפא / ܣܝܦܐ (saypā), Arabic سَيْف (sayf),  
 Safaitic 𐪊𐪐 (s¹f /sayp/), Amharic ሰይፍ (säyf), Ancient Greek ξίφος (xíphos) saber  
-French sabre, from German Säbel, from Polish szabla, from Hungarian szablya. Cognate with Danish sabel, Russian са́бля (sáblja), Serbo-Croatian сабља.   *sele “iron”.[2] Compare Mongolian сэлэм (selem)  
+French sabre, from German Säbel, from Polish szabla, from Hungarian szablya. Cognate with Danish sabel, Russian са́бля (sáblja), Serbo-Croatian сабља.   *sele* “iron”.[2] Compare Mongolian сэлэм (selem)  
 ша́бля f (šáblja) са́бя (bg) f (sábja)  
 सेबर m (sebar)  
 sveðja  

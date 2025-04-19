@@ -46,7 +46,7 @@ nagara [𓊖](𓊖) **Kur** 𓐍𓂋𓉐
 necro 𓊻𓂋𓈉 vs life [𓋹]  
 [nature](Nature) [𓊹](𓊹)𓊹𓊹𓊹  
 
-**Eastern asia**  
+**Eastern* asia**  
 
 Aryans reached China relatively late:  
 

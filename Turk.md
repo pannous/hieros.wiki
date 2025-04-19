@@ -117,7 +117,7 @@ The silence of ğ was captured perfectly by philosophical logicians:
 
 𓊪 𓊃 𓊮 | cook | poz@Turk pessō@Greek poaz@Breton poxte@Persian пеш поз pac@Sansk pakku@Tocharian  
 
-𓊃 𓏏 𓁐 | woman, wife | choť xotin *katun@Turk > qatın Gattin *zattin soţie ceteri astrid?  
+𓊃 𓏏 𓁐 | woman, wife | choť xotin *katun@Turk > qatın Gattin *zattin* soţie ceteri astrid?  
 
 𓊃 𓊪 𓊗 | condition | spart > شَرْط šarṭ शर्त śart śôrt (sort!?) şert (Kurdish) шарт şart@Turk  
 

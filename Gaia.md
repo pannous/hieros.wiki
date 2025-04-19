@@ -9,7 +9,7 @@ vs
    Koptos  (locality)   𓎼  𓃀  𓅂  𓏏  𓊖  𓏤  
    Earth   [𓎤](𓎤)  𓃀  𓃀  𓈅  𓏥   Kurbaina vs Nirvana  
 ⇔  
-[𓎤](𓎤) *core acre *cearth  
+[𓎤](𓎤) *core* acre *cearth*  
 [𓊖](𓊖) Kur Acker acre [𓐍](𓐍) [𓊎](𓊎)  
 [𓈎](𓈎)𓂋𓋴𓅱𓊭 curse : grave [𓌨](𓌨)𓊹𓏏  
 [𓂋](𓂋)[𓇥](𓇥)𓂋 à core, rear  

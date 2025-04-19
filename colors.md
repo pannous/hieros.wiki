@@ -55,7 +55,7 @@ well attested color words:
 𓎡 carun Green  
 𓎟 calla 𓎡 chlor color (green)  
 𓍿 carun Green ⇔ cyan  
-🍏 gouron 果 grün ⇔ grass *range  
+🍏 gouron 果 grün ⇔ grass *range*  
 𓇥 Korn Korb green 𓇧𓇦 leaf/fresh:flax? 𓏜𓇩𓇪  
 𓎛 𓆰 𓈖  green Hrn  
 𓆰 Hrn green  
@@ -148,9 +148,9 @@ lolo le'lun লাল lal red vs lemon
 𓎿 base/vase black+red :(  
 𓏌 urn/noir black (+red :())  
 
-𓈍 crown chroma ⋍ x*range rain-bow  
+𓈍 crown chroma ⋍ x*range* rain-bow  
 𓊽 djed JEDE Farbe (BPBGYR) rain reign  
-𓋛 bunte plume blume? 𓋛 Shuti ⇔ 2*𓆄 Schutz  
+𓋛 bunte plume blume? 𓋛 Shuti ⇔ 2*𓆄* Schutz  
 𓅭 bunte bint (Tochter)  
 𓈐 rod RGB! :(  
 
@@ -308,7 +308,7 @@ nur ⇔ narange orange ?
 
 𒍠 ZAG Zeugnis "sign" "token"  
 
-𒍠 ZA₃ 𒍦 zib #şibbu צֶבַע zéva (color) Ziffer tēafor (paint) *taubrą (“magic”)  
+𒍠 ZA₃ 𒍦 zib #şibbu צֶבַע zéva (color) Ziffer tēafor (paint) *taubrą* (“magic”)  
 
 𒍠 #šimtu סִימָן simán semn semantic [[sign]] (mark) 𓊗 •śimpti 𓊃 𓊪 𓊗 šimᵖti 𒋆𒋾 sami "color"  
 

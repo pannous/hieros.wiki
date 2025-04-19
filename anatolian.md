@@ -230,11 +230,11 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔖻 mi 𔗘 mi "four" 4 maha mpat @ Austronesian  
 𔖻 mi 𓏠 menge 𔓄 𔔥 目 mù mvier => mu 𔑿 = 𔖻 𔑻 mi+u 𐀊 ja 𓏠 𓈖 𓃒  
 𔖻 => 𔔥 目 "ma." "scale" ligature ?  
-𔗘 mi 𔗙𔗚𓁹𔐙 moye 𐠗 mo mid 𔓷 mira 𔐙 ma.iris ma.ra 𓂋 𔗘 𔖻 mi 2*2  
+𔗘 mi 𔗙𔗚𓁹𔐙 moye 𐠗 mo mid 𔓷 mira 𔐙 ma.iris ma.ra 𓂋 𔗘 𔖻 mi 2*2*  
 𔗘 mi mat 𒆳 medina = kur 𓊖 𔕆 kara ⋍ 𔓷𔖱 hara  
 𔗘 ᵛ/URHI/ four 𓊖 𓇸 ¼ quarter-moon  
 𔖷 •vier 4 𔖶 #vir man  
-𔖷 mi mille 1000 4th order! 10*100 𓆼  
+𔖷 mi mille 1000 4th order! 10*100* 𓆼  
 𔖷 mi 𔖶 #man male  
 𔖰 𔖮 𔖭 1. mono 2. -man(s) suffix 3. MINUS -- ⇔ 𔖰 𔖮 𔖭 -er -os -on  
 
@@ -287,8 +287,8 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 𔗳⋍ri vs ci  
 𔗑 ru 𓇳 ra round  
 𔑵 ru₂/rú :  
-𔑳 ru₂/rú rog roh рог *rágas "antler" ramuro ⇔  鹿角 lùjiǎo  
-𔑴  ru₂/rú roe(deer) Reh(bock)  Hirsch ⇔ *raihą PIE √rey- “spotted, streaked”  ≠ *hrugną  
+𔑳 ru₂/rú rog roh рог *rágas* "antler" ramuro ⇔  鹿角 lùjiǎo  
+𔑴  ru₂/rú roe(deer) Reh(bock)  Hirsch ⇔ *raihą* PIE √rey- “spotted, streaked”  ≠ *hrugną*  
 
 # S
 
@@ -579,7 +579,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔖆 #URCEUS ewer (for holding water for washing)  
 𔖇 #POCULUM drinking-cup ⇔ pokal √pot *péh₃tlom पात्र pātra < *peh₃- (“to drink” < bibō  
 
-𔑊 𔑋 #MANDARE MANUS:DARE² 𔑈*𔑈 mandate, send  
+𔑊 𔑋 #MANDARE MANUS:DARE² 𔑈*𔑈* mandate, send  
 𔔷 #FRATER  
 𔑗 ALA axis/wing 𓆃 !?  
 
@@ -1237,7 +1237,7 @@ _ 7 verflixt?
 𔔿𔕁𔔾 /TUZZI/ •adze ☑  
 𔔿𔕁𔔾 hoe /w/ 𓌹𓌸𓌻  
 
-𔕂 𔕔 CENTUM 100 10*10 = X*X 𔕜 pliers? <<  
+𔕂 𔕔 CENTUM 100 10*10* = X*X* 𔕜 pliers? <<  
 
 𔔱 𔕄 •Mariannu charioteer  
 𔔱 𔕄 𔕀 𔕨 zu(wa) •Zange 𔕔 𔕂  
@@ -1305,18 +1305,18 @@ Lycian alphabet, almost roman but some insights!
 𐊏 N  
 𐊒 U ⋍ O  
 𐊓 P ! vs 𐊕=R 𐊀=A  
-𐊔 KK *Q ⋍ 𐊒 'U'  vs 𐊌 'Q'  
+𐊔 KK *Q* ⋍ 𐊒 'U'  vs 𐊌 'Q'  
 𐊕 R ! vs P=𐊓  
 𐊖 S  
 𐊗 T 𐊛 H TH  
 𐊒 U ⋍ O  
 𐊇 W  
-𐊃 BH  *BW *W ↔ V  
+𐊃 BH  *BW* *W* ↔ V  
 𐊌 Qs  vs 𐊜 'X' vs SCH!  vs 𐊐 *NixMix! ↔ 𐤎 sāMEK  
 𐊊𐊊  J ⋍ II ⋍ Y  
 𐊈 Z  
 
-𐊜 X *CH *SH!  X falSCH!  
+𐊜 X *CH* *SH!  X falSCH!  
 𐊛 H vs 𐊉 TH 𐊛 !  
 𐊐 MM  NM #  Nix Mix! 𓈖𓈖 Nein!  ↔ 𐤎 sāMEKx  
 𐊑 NN  MN #  𓈗  
@@ -1441,7 +1441,7 @@ kumanu "when" ⇔ comme "as"
 
 The characters that are transliterated as -h- and -hh- have often been interpreted as pharyngeal fricatives [ħ] and [ʕ]. However, they may have instead been uvular [χ] and [ʁ] or velar fricatives [x] and [ɣ]. In loans to Ugaritic, these sounds are transcribed with <ḫ> and <ġ>, while in Egyptian they are transcribed with 𓐍 ḫ and 𓎼 g.[28] As both of these languages had pharyngeal consonants, the Luwian sounds are unlikely to have been pharyngeal.  
 
-A noteworthy phonological development in Luwian is rhotacism; in some cases, d, l, and n becomes r. For example, *īdi ('he gets') becomes īri and wala- '(die') becomes wara-.  
+A noteworthy phonological development in Luwian is rhotacism; in some cases, d, l, and n becomes r. For example, *īdi* ('he gets') becomes īri and wala- '(die') becomes wara-.  
 
 # GPT (todo:check!)  
 𔖣 (U+145A3): This sign represents a quote marker in the Anatolian Hieroglyphs script. It is often used to indicate quoted speech or text.  

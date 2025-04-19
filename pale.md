@@ -4,7 +4,7 @@ pale ⇔ paleo bald be-[[old]]
 
 The weekening of bright into pale happens accross all branches  
 
-Proto-Sino-Tibetan *bar (“white”)  皤 (OC *baːl, “white, pale”) vâr Proto-Karen *ʔ(b)wa (“white”)  
+Proto-Sino-Tibetan *bar* (“white”)  皤 (OC *baːl, “white, pale”) vâr Proto-Karen *ʔ(b)wa (“white”)  
 
 
 peculiar ϩⲉⲗ ↔ ϩⲉⲗⲓ fear ϣⲉⲗϥ  

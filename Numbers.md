@@ -96,7 +96,7 @@ AEGEAN :
 
 𒊹 ŠAR₂ 3600 𓎟 “all”  
 
-𒄭  𒐣   𒐤   𒐥   𒐦   𒐧   𒐨   𒐩   𒐪   𒐫   ŠAR₂ 3600*x  
+𒄭  𒐣   𒐤   𒐥   𒐦   𒐧   𒐨   𒐩   𒐪   𒐫   ŠAR₂ 3600*x*  
 
 𒐬   𒐭   𒐮   𒐯   𒐰   𒐱   (šaru  36,000)  
 
@@ -331,14 +331,14 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 8 ach.many [[𓎛]][𓏠](𓏠)[𓈖](𓈖)[[𓅱]] < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة ṯamāniya ṯ⋍f! 'samānā@Akkad  
 9 Poseidonon? [𓊪](𓊪)[[𓋴]][𓆓](𓆓) #psD(w) ⲯⲓⲧⲉ psite pseudo-9 ⲯⲓⲥ psis 𓇸𓌳𓈖𓈗 noon/new/nau/neun phasis  
 10 µTen [[ⲓ]] 𓎆 #mDν ⲘⲦⲈ@copt umpteen=1x10 ⲙⲏⲧ 𐍄𐌰𐌹𐌷𐌿𐌽 tent 𓎆 ი dent 𓏏 ten [[𒌋]] "DON" dah@persi ma.dan მეათე 1/10  
-10 𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem 2*5 )  
+10 𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem* 2*5* )  
 10 𒁹𒁹 ≈ 𐎕 ≈ 𒈫 ≈ 𜎄 Zain 10 ≈ 𒁹+𒀸 ≈ 十 shí ( shu+yi 丨一 ) dutzend vs zwanzig 20  
 10 𒍝 ća 10,20,40? wie 𐎇 CETA [𒈫](𒅆) second 𐎕 Sade Zain 𐎑ZU 𐏂SSA  
-20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
+20 µTwenty! 𓎆𓎆 ϫⲱⲧ < ϫⲟⲩ[[ⲱ]]ⲧ m#d[w](wn)tj  ! 10*[[2]] 2*10* 30maabe? 40qvame? 50djjw ⲧⲁⲉⲓⲟⲩ ??  
 60 sisin ⲥ[[ⲉ]] ⲝ #šūš ≈ 𒁹	geš₂ 𒍻𒂠𒌅 geštu ≈ šeštu ≈ sechzig 𒉆𒄑𒈫	nam-ĝeš₂ 𒈬𒍑 mu-uš !? ⇔ 𒄤 gaz cuts  
 70 sevhjn ϣϥⲉ [[sambet]] 80 8mene 90 psdjw ^  
 100 𓅱 ≈ 𒈨 me/we מֵאָה me'á מאא m’ā’  ≈ 𒎌 ≈ 𒈨𒌍 መቶ mäto מאתא ma’tā’  
-100 𒋧 šum sem cem šimtas 𒋙*𒁹 𒌋¹⁰ 10*10 100 शंभर śambhar зуун zuun cent ϣⲉ šeᵐᵃ шъэᵐᵃ ŝɛ.meá מֵאָה 𐬯𐬀𐬙𐬆𐬨 satəm  
+100 𒋧 šum sem cem šimtas 𒋙*𒁹* 𒌋¹⁰ 10*10* 100 शंभर śambhar зуун zuun cent ϣⲉ šeᵐᵃ шъэᵐᵃ ŝɛ.meá מֵאָה 𐬯𐬀𐬙𐬆𐬨 satəm  
 100 ϢⲎⲦ cent #šẽt #šnt Ḫundag 𓅱𓍢𓃡 chien 犬 quǎn czien centipede=cenpod[𓊃](𓊃)𓊪𓅮!!  
 100 ϢⲎⲦ ≈ 𓆑 𓈖 𓏏 ϥⲉⲛⲧ in hieratic ≈ 𓍢 in hieratic with more horns for 100, 200, 300 …  𓏲 Wende  
 1000 𓐍𓆼𓄿𓅱 kh𓆼au KILO 𓆼calla ⚸ 千 1.000 qiān 𓐍𓆼𓄿𓅱 Ϣⲟ@Coptic ⇔ sun?  
@@ -538,7 +538,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 14 𓅃𓎳 10+4 semaine  
 17 𓁶𓎆 see cept ≈ sept 7  
 19 𓌳 𓎆 neon see nine 9  
-20 µTwenty! 𓎆𓎆 #mdwtj ! 10*2 / 2*10 30maabe 40qvame? 50djjw 60sisin 70sevhjn 80 8mene 90 poseidón psdjw  
+20 µTwenty! 𓎆𓎆 #mdwtj ! 10*2* / 2*10* 30maabe 40qvame? 50djjw 60sisin 70sevhjn 80 8mene 90 poseidón psdjw  
 20 decan DOM/DON/Dean = Judge  decan 20 𒁲 decans ⇔ 𒌗 𒌚  month  
 100 cent 𓍢 #št #šnt shund' 𓊃 centipede=cenpod𓊃𓊪𓅮!!   ϢⲎⲦ = ShmHt ShHnT = cent  
 100 hund-taut 𓅱𓍢 100 𓃡𓍢 chien 100 犬 quǎn czien 𓌕 ⇦ ḫunt cent ṣādē 𐤑 ?    whun𓍢dreht/wound𓍢thread  
@@ -649,7 +649,7 @@ cent cien ⇨千 1.000 qiān 𓐍𓆼𓄿𓅱 khan ⇨ giant ⇨ (q)WAN 万 ⇨ 
 𐩣 	100   (š)mem(b)  
 𐩱	1000  alef vs 𐩪 	satsa  (al liliv?)  
 
-10 1*10 IO vs 𐩲𐩽 1+10 a 11  
+10 1*10* IO vs 𐩲𐩽 1+10 a 11  
 
 森 	もり 	mori  multi 𒀯  
 
@@ -851,7 +851,7 @@ nominate him!
 
 𒌉	banda₃	quotient	quotient	banda	pondil > podíl  πηλίκο pension ≈ tension quo.tient  bölüm بهر‎ bahr	#bandû  
 𒌉𒁕;𒋞𒅂;𒅂  ban₃-da;banda5;banda4   stanchion, support  𓃀 подпора podpora 𓃀 banda  
-𒁀𒀭𒂵𒀾;𒁀𒂵𒃻	ba-an-ga-aš₂;ba-ga-ša₂	thirty-SIX	thirty-six 	bangaš	10*36 = 360 Wende < pan (all)  
+𒁀𒀭𒂵𒀾;𒁀𒂵𒃻	ba-an-ga-aš₂;ba-ga-ša₂	thirty-SIX	thirty-six 	bangaš	10*36* = 360 Wende < pan (all)  
 
 
 Presiding Gods / [[Planets]] over a [[Zodiac]] and [[Month]]  

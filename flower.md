@@ -42,7 +42,7 @@ UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte
 
 ყვავილი qˀvɑvili ফুল qphul qflower гүл gül گلٍ gilaa цвят cvjat گوڵ gull ϩⲣⲏⲣⲓ hrēri  
 
-ghvl > ყვავილი q̇vavili ծաղիկ całik 画 が gáꜜ 画 hual 🌹 花 葩 pʰˤra *baːr “bloom, flower” *bʰleh₃-  
+ghvl > ყვავილი q̇vavili ծաղիկ całik 画 が gáꜜ 画 hual 🌹 花 葩 pʰˤra *baːr* “bloom, flower” *bʰleh₃-  
 
 Elamite-Kartvelian-Thai:  
 flower 	mi-ik-ki	მუღვა̈ჲ muɣväy 𓇬 ma.cük  цуьк  မွၵ်ႇ màuk མེ་ཏོག me tog མེན་ཏོག mentok  ma.huă 花  

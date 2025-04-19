@@ -6,7 +6,7 @@
 𓊏 𓊪 𓏲 𓏯 sp.p.vn.𓏯  Σφίγξ σφίγγω (sphíngō, “to squeeze, to strangle” (whence also sphincter)  
 
 𓊏 𓊪 𓅱 𓏯 | sphinx | sphinkel ⇔ zwinker  
-𓊏 𓊪 𓅱 | sphinx | sphounx ⇔ phounix, statue, δφαίν devine shine 2 zwein(boss/lion):basileon  *cephaleonus  
+𓊏 𓊪 𓅱 | sphinx | sphounx ⇔ phounix, statue, δφαίν devine shine 2 zwein(boss/lion):basileon  *cephaleonus*  
 𓊏 𓊪 𓋹 | sphinx | sphank šzp-ꜥnḫ living image ⇔ 𓋭 s'face  
 𓊃 𓊏 𓊪 𓋹 | sphinx | zphank ⇔ statue  
 𓋴 𓊪 𓋹 | sphinx | sphank ⇔ statue ⇔ thanx 𓋹 sankh  

@@ -13,14 +13,14 @@
 𒁹 ana 1 ein 𓈖 an 𒀸 aš  ( article and directive )  
 
 𒁹 should have a numeric value of 5 (1,a,b,c,d?) because  
-𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem 2*5 )  
+𒁹  could have a numeric value of 10 because 𒁹•≈10 ≈ daš ≈ deca ≈ 10 (decimal di*chem* 2*5* )  
 𒁹𒁹 ≈ 𐎕 ≈ 𒈫 ≈ 𜎄 Zain 10 ≈ 𒁹+𒀸 ≈ 十 shí ( shu+yi 丨一 )  
 𒍝 ća wie 𐎇 CETA [𒈫](𒅆) second 𐎕 Sade Zain 𐎑ZU 𐏂SSA  
 
 𒁹 dash belongs to a series of number (lacking from unicode)  
 𒁹 dent :  
 𒁹 ≈ 𓎆 ≈ 𒌋 10  graphically also other nicks, notches and scores  
-𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10 𒄑𒈫 30*2 ĝeš₂  
+𒐕 g̃eš₂  “sixty” 𒌋 u “ten” i.e. 60×10 𒄑𒈫 30*2* ĝeš₂  
 𒐕 g̃eš ≈ soiš ≈ soix in soixante :  
 𒐕 𒌋𒐊 soixante-dix-cinq 75 french counting  
 
@@ -69,7 +69,7 @@
 
 𒊹 ŠAR₂ 3600 𓎟 “all”  
 
-𒄭  𒐣   𒐤   𒐥   𒐦   𒐧   𒐨   𒐩   𒐪   𒐫   ŠAR₂ 3600*x  
+𒄭  𒐣   𒐤   𒐥   𒐦   𒐧   𒐨   𒐩   𒐪   𒐫   ŠAR₂ 3600*x*  
 
 𒐬   𒐭   𒐮   𒐯   𒐰   𒐱   (šaru  36,000)  
 
