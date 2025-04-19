@@ -89,3 +89,5 @@ bâtisseux builder
 
 𒅁𒉌𒌑 ib-ni-u ebenen- erbauen  
 𒅁𒉌𒌑 create  
+
+壁 bì 辟 bau wall 𡰪辛  bitter
