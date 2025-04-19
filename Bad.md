@@ -4,7 +4,7 @@ bad ≈ [[evil]] ≈ [[false]] ⋍ #Isfet <> lies
 
 [[𒁁]] bad, badr /bař/ ⋍ 𒍗 ÚŠ ⋍ 𐎖 ‘Q’ 𒌀 ⋍ 𒅂 (Alternative forms) ≠ 𒑘 EŠE3 𒑙 EŠEMIN₅ 𒁇  
 
-[[𒁁]] /bař/ brachio brought  
+[[𒁁]] /bař/ brachio brought branch butoq בַּד bad 
 
 𒁍𒌓𒁇	BU-UD-bar	impure (male)	bu'udbar	but-pure bad¬pure #amēlu haršu  
 

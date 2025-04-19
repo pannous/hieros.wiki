@@ -1,5 +1,7 @@
 ## CUT ⇔ [[CHOP]] ϣⲱⲡ
 
+𓆱 𓐍 𓏏 | wood | #kht хъӕд qæd чӏугъ č̣uɣ coxhe агаш koad @Breton [[cut]] [[tree]] trunk / branch   
+
 [[𒃰]] GAD [[cut]] coat Kleid 𓋮 𓋳 garment  
 
 [[𒋃]] ŠID Schnitt < 𒋃 kid₄ 𒋺 kid₂ 	‘cut’  
@@ -12,9 +14,9 @@
 
 𓌪 ⋍ [[𓌫]] 𓌨 katá ⇔ 󴜧 󴜨 󴜩 󴜪 󴜫 󴜬 󴜭 cut, knife, grind  
 
-𓌪 𓋴 @ 󴙮 󴙯 󴙰 󴙱 󴙲 󴙳 󴙴 󴙵 󴙩 󴙪 󴙫 󴙭 󴙬 Schnitt *snidiz PIE √sneyt- (“to cut”)  
+𓌪 𓋴 @ 󴙮 󴙯 󴙰 󴙱 󴙲 󴙳 󴙴 󴙵 󴙩 󴙪 󴙫 󴙭 󴙬 Schnitt *snidiz* PIE √sneyt- (“to cut”)  
 
-𓌪 𓋴 ≈ 𓋴 𓎡 *(s)ker 󴙫 “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]] caedō “I cut, hew”  
+𓌪 𓋴 ≈ 𓋴 𓎡 *(s)ker* 󴙫 “to cut” жара cara жаракат carakat 𓍬𓏏 [[cut]] caedō “I cut, hew”  
 
 𒍢 zi₂ 𒍣 zi 𒅊 ziₓIGI √sec =>  
 
@@ -48,13 +50,13 @@ cut => quit 𒆠𒌓𒁺	ki-e₃	ki'e quitte "exit"
 
 # 𓍶 𓋪 𓃉
 𓏘 𓂋 𓂋 𓏏 𓋪 karta कर्त "hole" < कृत् kṛt "cut"  
-𓃉 𓋪 Kreis *krītaną “to scratch ; carve” κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos  
+𓃉 𓋪 Kreis *krītaną* “to scratch ; carve” κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos  
 
 𒅅𒋢𒋢𒆪𒊒𒊻 ikᵘtsu-suᵖku-ru-uzᵉ 'cut'separate "devide"  
 
 𒀝𒆠𒋢 ak-ki-su caesur ≈ scissor  
 
-[[𓍬]] ⇔ 󴙭 ⇔ 𓋴 𓍿 𓍬 *(s)ker 󴙫 “to cut” 󴙬  
+[[𓍬]] ⇔ 󴙭 ⇔ 𓋴 𓍿 𓍬 *(s)ker* 󴙫 “to cut” 󴙬  
 
 [[weave]]  𓋴 𓐍 𓏏 𓌦 | weave | сучи́ть sučítʹ < сотка́ть sotkátʹ 𓋴 𓍿 𓍬 сотка́ть sotkát  
 

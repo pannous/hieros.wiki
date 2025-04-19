@@ -1,4 +1,4 @@
-# Keil < Kerb ⇔ [[scrape]] ⇔ [[mace]]  
+# Keil < Kerb ⇔ [[scrape]] ⇔ [[mace]]
 
 𒈮 𓍊 𓍛 𓍐 𓌂 𓌉 𓌑 𓌃  
 
@@ -82,3 +82,5 @@ krǫmpn “cramp” kopáč “digger”  dagger
 𒄬𒄬𒆷 	hal-hal-la halhala	¬heil killᵈ "completely destroyed"  
 
 𒋾𒆠𒀧	ti-ki-il	tikil	de'keil pointed  
+
+𓐍 𓆱 𓏏 | branch | κλάδος kládos κλαδί clade gałąź galho™ կողր kołr хел கிளை ճյուղ čyuł [[Keil]]
