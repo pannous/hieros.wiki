@@ -12,10 +12,10 @@
 [𓉴](𓉴) pyramidon  
 [[𓊽]] Djet  
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
-[[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir” 𜐅𜒇 ᵈI.N  
+[[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir” 𜐅𜒇 ᵈI.N [[don]]  
+[[𐁄]] DWO dad dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  
 [[𐀴]] ti Linear B  
 [[𐘠]] TI Linear A (speculative)  
-[[𐁄]] DWO dad dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  
 𔔂𔔃𔔆𔔇𔔈𔔄𔔅 Anatolian Hieroglyphs  
 
 [Δ](δ) deltal 𒈦𒄘𒃼 dalla2 dala2 ‘thorn, pin, needle’ PIE  *dholg-o-* ‘thorn, pin, needle’ 𒊑  
