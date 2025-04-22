@@ -48,7 +48,7 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 sunki-p (sie, die) Könige  
 
 𓅮 𓅯 may represent Elamite appa/akka [[who]]/[[que]] pair  
-𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho- (that), Hittite, Palaic apa-] ⇔ epi?  
+𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho-* (that), Hittite, Palaic apa-] ⇔ epi?  
 
 𓉻 𓂝 𓄿 𓇋𓇋 𓈐 apiya > •aᵖha > aha > ah @ Elamite "over ᵗhere" ⇔ appa פֹּה pó wo where  
 
@@ -59,7 +59,7 @@ sunki-p (sie, die) Könige
 
 [[𓅮]] of [[who]] which  
 𓃀𓍢𓇩 [[bu]] what wer 𓃀𓍢 being- -पनि / भाव bhāva  
-𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho- (that), Hittite, Palaic apa-] ⇔ epi?  
+𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho-* (that), Hittite, Palaic apa-] ⇔ epi?  
 𓊪 𓅮 𓄿 | (demon. and def. art.) this, the | whoδer : wessen welcher / what was der the  
 𓊪 𓅮 𓄿 | (demon. and def. art.) this, the | whoaer : whoa, wer, where, qua, que? /  
 𓊪 𓅮 𓄿 |  'past tense' marker | whoair ➙ WERE! EN++ /  

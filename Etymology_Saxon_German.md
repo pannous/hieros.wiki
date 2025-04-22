@@ -378,8 +378,8 @@ among a list of languages spoken in the region:
 Sutean, Akkadian, Amorite, Gutian, "Subarean" (Hurrian), and Elamite!  
 
 GOD GOTT  
-Gruß *ǵʰewH- “to call, to invoke”  grüß Gott Geheiß cast out-casts ↔ 𐌲𐌰𐍃𐍄𐍃 ghosts?  
-GUß *ǵʰew- “to pour” ↔ Petrus! χέω (khéō) Schauer, shed, schütt vs G gießen 𐌲𐌹𐌿𐍄𐌰𐌽 geysir gush geyser Jed?  
+Gruß *ǵʰewH-* “to call, to invoke”  grüß Gott Geheiß cast out-casts ↔ 𐌲𐌰𐍃𐍄𐍃 ghosts?  
+GUß *ǵʰew-* “to pour” ↔ Petrus! χέω (khéō) Schauer, shed, schütt vs G gießen 𐌲𐌹𐌿𐍄𐌰𐌽 geysir gush geyser Jed?  
 Ancient Greek: χυτός (chytós, “poured” Schütt! ≠ Gott!!   )  
 Sanskrit: हुत (hutá, “1) heat: offered in fire, 2)Schütt! poured out” ↔ होतृ (hótṛ) hot Schotter Scott Schütter ... --  
 जुहोति • (juhoti) sprinkle/worship χέω (khéō) Schauer shed ≠≠≠ ձեւjew=shape WTF!  
@@ -502,7 +502,7 @@ Proto-Indo-European cognate with Ancient Greek Ζεύς (Zeús), Latin Iovis, Hi
 
 Teutonen! ↔ Titanen ↔ Kimbern! € Langobards  
 𐌸𐌹𐌿𐌳𐌰𐌽𐍃 (þiudans, “king” *þeudanaz* ruler чужо́й (čužój, “stranger” OK  deutsch.  
-Teutōnes, Teutōnī “the Teutons” PIE  *tewtéh₂ “people”,  
+Teutōnes, Teutōnī “the Teutons” PIE  *tewtéh₂* “people”,  
 ThyrRheni⋍Etruska Erythreian  
 Thracia Drachen Dragon Dacha Dahae@Bactria Cappadocia/Καππαδοκία 𐎣𐎫𐎱𐎬𐎢𐎣 Katpatuka ܩܦܕܘܩܝܐ  Կապադովկիա  
 ↔ Thacha : Saxa ?  
@@ -874,8 +874,8 @@ başur 		Süden
 
 Leute	↔geLeitete lauter laute Glocken-geläuterte Leder Leuchter ( 革 gé-mans) Leos lēode lēodans! ⇦> Llu-tans? Ju(piter)tans? ⇨ jews ↔ Lokus ?  
 ↔ Aleuadae Laudatio redhaired(phyrros) Kings @ Thessaly ↔ (cl)applaud:laut  
-From Old High German liutī, also liudī, from Proto-Germanic *liudīz* “people”, from Proto-Indo-European *h₁lewdʰ- “man, people”. Compare Dutch lieden/luden/luiden "people", Old Norse lýðir “people” (whence Icelandic lýður), Old Saxon liudi, Old English lēode “people”, Gothic 𐌻𐌹𐌿𐌸𐍃 (liuþs), Russian люди (ljudi), Bulgarian люде (ljude). More at leod.  
-From Middle English leed, from Old English lēad “lead”, from Proto-Germanic *laudą* “lead”, from Proto-Indo-European *lewdʰ- “lead”. Cognate with Scots leid, lede “lead”, North Frisian lud, luad “lead”, West Frisian lead “lead”, Dutch lood “lead”, German Lot “solder, plummet, sounding line”, Swedish lod “lead”, Icelandic lóð “a plumb, weight”, Irish luaidhe “lead”. Alternative etymology suggests the possibility that Proto-Germanic *laudą* may derive from Proto-Celtic *loudom, from Proto-Indo-European *plow(d)- “to flow”. If so, then cognate with Latin plumbum “lead”. More at flow.  
+From Old High German liutī, also liudī, from Proto-Germanic *liudīz* “people”, from Proto-Indo-European *h₁lewdʰ-* “man, people”. Compare Dutch lieden/luden/luiden "people", Old Norse lýðir “people” (whence Icelandic lýður), Old Saxon liudi, Old English lēode “people”, Gothic 𐌻𐌹𐌿𐌸𐍃 (liuþs), Russian люди (ljudi), Bulgarian люде (ljude). More at leod.  
+From Middle English leed, from Old English lēad “lead”, from Proto-Germanic *laudą* “lead”, from Proto-Indo-European *lewdʰ-* “lead”. Cognate with Scots leid, lede “lead”, North Frisian lud, luad “lead”, West Frisian lead “lead”, Dutch lood “lead”, German Lot “solder, plummet, sounding line”, Swedish lod “lead”, Icelandic lóð “a plumb, weight”, Irish luaidhe “lead”. Alternative etymology suggests the possibility that Proto-Germanic *laudą* may derive from Proto-Celtic *loudom, from Proto-Indo-European *plow(d)- “to flow”. If so, then cognate with Latin plumbum “lead”. More at flow.  
 		↔ lui.to.iern   luthern⋍laterne lu=licht tern=dreh? torn⋍zug↔taun,draw↔dux,duco↔duck :(    ⋍therm  
 
 People	peepin' Brits   ⇨ pleō  BEAKER Kulture  
@@ -1205,7 +1205,7 @@ Farbe *farvō* “colour”, *furhnō* “a fish”	Yiddish: פֿאַרב (farb)
     Indo-Aryan:    Sanskrit: पृश्नि (pṛśni)  
     Iranian:        Middle Persian: plš (parš, “spotted, speckled”  
         Mazanderani: برجی (barji)  
-	Italic:    Latin: pulcher (< *polcro- < *pelcro- < *perk-ro-)  
+	Italic:    Latin: pulcher (< *polcro-* < *pelcro-* < *perk-ro-)  
 Farbe		verve,verbum  ⇦>worth,word, ver-ben "fair-bäh" ;) "very boom" "swer ben" (schwer gut) ⇦> werben "wer-bin-ich" Fieber fiver fiber fibre Färber Faser ↔ Gerber Färber Phurbur purple?  
 Middle English: farden; fard ↔ Faden Fathen Faser Färber  ☑  
 Middle Dutch: varwe, vaerwe, verwe ↔ verve viver  ☑  
@@ -1226,7 +1226,7 @@ voile vogel vokal  ↔ fackel? : phy.cul lil'fire flattern flatter flatten⋍foi
     Ancient Greek: -παλτος (-paltos) (e.g. τρίπαλτος (trípaltos))  
 Falten		Falz, Pelz, Fell	⇨ 皱 zhòu 折 zhé  
 Pelle		pelle,piel, to peal off, 皮 pí , 表 皮 biǎopí , 	贝 壳 bèiké	pile 匹 pǐ M35 𓇤 pile 疋 (⺪) pǐ piece of cloth / peal  
-Pelz		pellis pelle Haut *pel- cover πέλμα pélma “sole” palm Fell! pelt ↔ fold falt Falz ↔ pale? piece 片 piàn 疋 ⺪pǐ  
+Pelz		pellis pelle Haut *pel-* cover πέλμα pélma “sole” palm Fell! pelt ↔ fold falt Falz ↔ pale? piece 片 piàn 疋 ⺪pǐ  
 pile		⇨viel,poly,fill... 匹 pǐ M35 𓇤 pile 疋 (⺪) pǐ piece of cloth / peal  
 
 κωμῳδία (kōmōidía), from κῶμος (kômos, “revel, carousing” ↔ common Kommune OK) + either ᾠδή (ōidḗ, “song” or ἀοιδός (aoidós, “singer, bard”, both from ἀείδω (aeídō, “I sing” VS Aristoteles: κώμη κomė (Kommune/koy↔hair) + dians : ziehen  
@@ -1244,7 +1244,7 @@ génus (génuos) "chin, jaw"; gnáthos, gnathmós "jaw"
 τρέφομαι  
 troph trophage 	φαγάς  
 
-gónu (Hom gen. gounós < *gonwós) "knee", pró-khnu "with outstretched knee" < *pró-gnu  
+gónu (Hom gen. gounós < *gonwós) "knee", pró-khnu "with outstretched knee" < *pró-gnu*  
 
 A21 q-hiery GER-MAN!!! A21A (auf) qua-hier qu-ARIER !!       𓀙 ↔ act pract brace 𓂢  
 A19	hier=old  𓀗  
@@ -1290,14 +1290,14 @@ ewe	sheepe sheve ávi- "sheep" ↔ shave ... !
 
 ursus "bear" 	orgos árktos "bear"  
 
-*ḱwon- "hound, dog" 	hound (< OE hund "dog") 	hunds "dog" kyn⇨	canis "dog" 	kúōn (kunós) "dog" 	śvan(śunaḥ) "dog"  
+*ḱwon-* "hound, dog" 	hound (< OE hund "dog") 	hunds "dog" kyn⇨	canis "dog" 	kúōn (kunós) "dog" 	śvan(śunaḥ) "dog"  
 OK  
 
 mũs "mouse"  
 hũs, sũs "pig"  
 vlúkos "wolf"  ƒ?  
 
-*ǵhans- "goose" khḗn "goose" vs chien, china ;)  
+*ǵhans-* "goose" khḗn "goose" vs chien, china ;)  
 ganter g'ente  
 (g)enetha :	↔ gn:gnawl/krumm?  
 (g)enetha Scot ennet "duck" (< OE ened) enessa, netta "duck"  
@@ -1308,10 +1308,10 @@ múllō "I grind"	meal Mehl
 méli (mélit-) "honey"	↔ melissa !	mildew honeydew  
 méthu "wine"		*médʰu* "honey", "mead"" methyl  
 háls (halós) "salt"  
-*seH₁- "to sow (seed)", *séH₁mn̥ "seed"  
+*seH₁-* "to sow (seed)", *séH₁mn̥* "seed"  
 zugón "yoke"	↔ ZUG  vs *yugóm* "yoke" Joch <<  
 
- *H₂enH₁- "to breathe"	ōþian opium?  
+ *H₂enH₁-* "to breathe"	ōþian opium?  
  *anþōjanã* an-feuern ;)  
  ánemos "wind" => LAT: anima "breath" ƒ !!! <<<<<<<<  animal OK!  
  ↔ FAN VEN !!!  
@@ -1320,11 +1320,11 @@ zugón "yoke"	↔ ZUG  vs *yugóm* "yoke" Joch <<
 archaic sweven "dream, vision" (< OE swefn);  schweben	sweep  
 sweb "to swoon" (< OE swebban "to put to sleep, lull")  
 
-*sweid- "sweat" 	sūdor "sweat (n.)" 	(e)ĩdos "sweat (n.)"  
+*sweid-* "sweat" 	sūdor "sweat (n.)" 	(e)ĩdos "sweat (n.)"  
 
-*H₁ed- "to eat"		edō (ēsse) "to eat", ēst "(he) eats" !!!  
+*H₁ed-* "to eat"		edō (ēsse) "to eat", ēst "(he) eats" !!!  
 
-*peH₃- "to drink" - EN/DE !!  
+*peH₃-* "to drink" - EN/DE !!  
 bibō (bibere) "to drink", pōtus "drink (n.)"  
 pī́nō, pépomai "I drink"  
 
@@ -1336,7 +1336,7 @@ https://en.wiktionary.org/wiki/Category:Terms_derived_from_the_PIE_root_*%C7%B5e
 
 KIN⋍GON = FAMILY  
 KIN, KIND, GWEN, QWEEN, GENEsis CON, SOHN, SON,  
-*ǵenH₁-, *gi-ǵnéH₁(-sḱ)-, *ǵn̥-néH₁- "to give birth" 	kind (< OE (ġe)cynd); OE cennan "produce" 	-kunds "born"; OHG kind "child" 	gignō (gignere) "to produce" (OLat. genō); nā-scor (nāscī) "to be born" < *ǵn̥H₁-skṓ-r 	gígnomai "I become" 	jánati "(he) gives birth", jajanti "they give birth" 	Av zīzǝnti, zīzanǝnti "they give birth" 		OPrus gamintun "to give birth", gimdyti "to give birth" 	OIr -gainethar "who is born" < *ǵn̥-ye-tro; W genni "to be born" 	cnanim "is born, bears" < *ǵnH̥₁-n-, cnay (aor.) "was born, bore" 	dhëndër, dhândër "son-in-law, bridegroom" < *ǵenH̥₁-tr- 	AB kän- "to come to pass (of a wish), be realized"  
+*ǵenH₁-, *gi-ǵnéH₁(-sḱ)-, *ǵn̥-néH₁-* "to give birth" 	kind (< OE (ġe)cynd); OE cennan "produce" 	-kunds "born"; OHG kind "child" 	gignō (gignere) "to produce" (OLat. genō); nā-scor (nāscī) "to be born" < *ǵn̥H₁-skṓ-r* 	gígnomai "I become" 	jánati "(he) gives birth", jajanti "they give birth" 	Av zīzǝnti, zīzanǝnti "they give birth" 		OPrus gamintun "to give birth", gimdyti "to give birth" 	OIr -gainethar "who is born" < *ǵn̥-ye-tro; W genni "to be born" 	cnanim "is born, bears" < *ǵnH̥₁-n-, cnay (aor.) "was born, bore" 	dhëndër, dhândër "son-in-law, bridegroom" < *ǵenH̥₁-tr-* 	AB kän- "to come to pass (of a wish), be realized"  
 קינד  קיניג kinig König  
 γενέτωρ (genétōr)  
 जनितृ (janitṛ́)  
@@ -1344,16 +1344,16 @@ jajñe @ Sanskrit
 nāma@ Sanskrit = name  
 
 kin "woman, wife"  
-*gʷén-eH₂- "woman, wife" 	queen (< OE cwēn "queen, woman, wife") 	qēns (qēnáis), qinō "woman, wife" 		gunḗ (gunaikos) "woman, wife" < *gʷun-eH₂ 	gnā (gnā́s-) "wife of a god", jániḥ, jánī "woman, wife" 	Av gǝnā, γnā, ǰaini-, NPers zan "woman, wife" 	OCS žena "woman, wife" 	Lith žmoná "wife", OPrus gena "woman, wife" 	OIr ben (mná) "woman, wife" < *gʷén-eH₂ (*gʷn-eH₂-s), bé (neut.) "wife < *gʷén; W benyw "woman" 	kin "woman, wife" 	zonjë "lady, wife, woman" < *gʷen-yeH₂; Gheg grue, Tosk grua "wife" < *gʷn-ōn 	A śäṁ (pl. śnu), B śana "woman, wife" 	Luwian wanatti "woman, wife"  
+*gʷén-eH₂-* "woman, wife" 	queen (< OE cwēn "queen, woman, wife") 	qēns (qēnáis), qinō "woman, wife" 		gunḗ (gunaikos) "woman, wife" < *gʷun-eH₂* 	gnā (gnā́s-) "wife of a god", jániḥ, jánī "woman, wife" 	Av gǝnā, γnā, ǰaini-, NPers zan "woman, wife" 	OCS žena "woman, wife" 	Lith žmoná "wife", OPrus gena "woman, wife" 	OIr ben (mná) "woman, wife" < *gʷén-eH₂* (*gʷn-eH₂-s), bé (neut.) "wife < *gʷén; W benyw "woman" 	kin "woman, wife" 	zonjë "lady, wife, woman" < *gʷen-yeH₂; Gheg grue, Tosk grua "wife" < *gʷn-ōn* 	A śäṁ (pl. śnu), B śana "woman, wife" 	Luwian wanatti "woman, wife"  
 WTF "root: γίγνομαι (gígnomai, “I come into being”."  
 
 *H₂eug-, H₂weg- "to grow, increase" <<< !! huge 'augeō (augēre)		wachsen  
 a(w)éksō "I increase (intr.)", aúksō, auksánō "I increase (tr.)"  
 
 WTF:  
-*gʷiH₃wo- "alive", *gʷiH₃wo-teH₂ "life" 	quick (< OE cwicu "alive") 	qius "alive" 	vīvus "alive"; vīta "life" 	bíos, bíotos "life", zoo "animal"  
+*gʷiH₃wo-* "alive", *gʷiH₃wo-teH₂* "life" 	quick (< OE cwicu "alive") 	qius "alive" 	vīvus "alive"; vīta "life" 	bíos, bíotos "life", zoo "animal"  
 
-*mer- "to die"  
+*mer-* "to die"  
 murder (< OE morþor < *mr̥-tro-m)  
 morior (morī) "to die" < *mr̥-yōr, mortalis "mortal"  
 brotós (< *mrotós) "mortal"  MB !!  
@@ -1361,79 +1361,79 @@ Hittite: mert "died"
 
 *ḱleu-(s)- "to hear" 	listen (< OE hlystan), loud (< OE hlūd) 	hliuma "hearing, ears (in pl.)" 	clueō (cluēre) "to be named" 	ékluon "I heard"	↔ echo  
 
-*weid- "to see, to find" 			videō (vidēre) "to see" 	é(w)ide "he saw" ... <<<  
-*weid- "to know" 	wit (< OE wit "intelligence", witan "to know" < PIE perfect tense) 	witan "to know" 		perf. oĩda "I know" <<< ++  
+*weid-* "to see, to find" 			videō (vidēre) "to see" 	é(w)ide "he saw" ... <<<  
+*weid-* "to know" 	wit (< OE wit "intelligence", witan "to know" < PIE perfect tense) 	witan "to know" 		perf. oĩda "I know" <<< ++  
 
 KN GN : know ! vs GON/KNEE !?!	<<< ANGEL  
 Tocharian: A ā-knats, B a-knātsa "ignorant"  
 HITTITE  ALL MISSING!?!  
 
-*men- "to think" !!!  
+*men-* "to think" !!!  
 mind (< OE (ġe)mynd "memory" < *mn̥t-ís); OE munan "to think"  
-meminī "I remember"; mēns (mentis) "mind" < *mn̥t-is  
+meminī "I remember"; mēns (mentis) "mind" < *mn̥t-is*  
 mémona "I think of"; maínomai "I go mad"  
 Tocharian: A mnu "thought"; B mañu "demand (n.)" 	memmāi "says"  
 de.mand !!! vs mans hand !!!	↔ Leu.munt Vormund  
 
-*sekʷ- "to see, to say" << ??  
+*sekʷ-* "to see, to say" << ??  
 Tocharian/ HITTITE : sheh "(he) sees" 	A ṣotre, B ṣotri "sign" 	sakuwāi- "to see"  
 
 VC: voice/say  
-vocō (vocāre) "to call", vōx (vōcis) "voice" 	eĩpon (aor.) "spoke" < *e-we-ikʷ-om < *e-we-ukʷ-om, (w)épos "word"  
+vocō (vocāre) "to call", vōx (vōcis) "voice" 	eĩpon (aor.) "spoke" < *e-we-ikʷ-om* < *e-we-ukʷ-om, (w)épos "word"  
 Tocharian/ HITTITE : A wak, B wek "voice" 	ḫuek-, ḫuk- to swear to"  
 
-*preḱ-, *pr̥-sḱ- < *pr̥ḱ-sḱ- "to ask"  
+*preḱ-, *pr̥-sḱ-* < *pr̥ḱ-sḱ-* "to ask"  
 Scot frain "to ask" (< OE freġnan)  
 A prak-, B prek- "to ask"  
 ↔ refrain fragen  
 
-*H₁neH₃mn̥ or *H₁nomn̥- "name"  
+*H₁neH₃mn̥* or *H₁nomn̥-* "name"  
 T/H: A ñem, B ñom "name" 	lāman- "name"  
 Hittite:llama: SPANISH ⋍⋍ Hittite IBERIA YA!!!! <<<<<<<<<<<<<<  
 
-*H₂ster- "star" 	star (< OE steorra) 	staírnō "star" 	stēlla "star" 	astḗr "star"  
+*H₂ster-* "star" 	star (< OE steorra) 	staírnō "star" 	stēlla "star" 	astḗr "star"  
 ḫasterza "star"  
 
 *dyēus, déiwos "sky, day, god" 	Tues-day (< OE Tīwes-dæġ lit. "day of Tīw") 	ON tīvar "gods", Týr "Tīw" (the war god) 	Iuppiter (Iovis), Old Latin Diū-piter (Diovis) "Jupiter"; diēs "day", deus, dīvus "god" 	Zdeús (Di(w)ós) "Zeus"  
 
 CON-FUSED:  
-*seH₂wol-, *sH₂un- "sun" 	sun (< OE sunne) 	sauil, sunnō "sun" 	sōl "sun" 	Homeric hēélios "sun" < *sāwélios*  
+*seH₂wol-, *sH₂un-* "sun" 	sun (< OE sunne) 	sauil, sunnō "sun" 	sōl "sun" 	Homeric hēélios "sun" < *sāwélios*  
 
 
-*meH₁ns- "moon, month" 	moon (< OE mōna), month (< OE mōnaþ) 	mēna "moon", mēnoþs "month" 	mēnsis "month" 	Att mḗn, Ion meis, Dor mḗs "month", mḗnē "moon"  
+*meH₁ns-* "moon, month" 	moon (< OE mōna), month (< OE mōnaþ) 	mēna "moon", mēnoþs "month" 	mēnsis "month" 	Att mḗn, Ion meis, Dor mḗs "month", mḗnē "moon"  
 
 WTF  
-*dheǵhom- "earth" 			humus "earth" 	khthṓn (khthonós) "earth", khamaí "on the earth"  
+*dheǵhom-* "earth" 			humus "earth" 	khthṓn (khthonós) "earth", khamaí "on the earth"  
 
-*wódr̥ (udéns) pl. *wédōr* (udnés) "water" 	water (< OE wæter) 	watō (watins) "water" 	Umbrian utur "water", Latin unda "wave" 	húdōr (húdatos) "water"  
+*wódr̥* (udéns) pl. *wédōr* (udnés) "water" 	water (< OE wæter) 	watō (watins) "water" 	Umbrian utur "water", Latin unda "wave" 	húdōr (húdatos) "water"  
 wātar (wetenas) "water"  
 
 HITTITE: taru "tree" !!  
 HITTITE: wātar (wetenas) "water"  
 
 WTF VENT:  
-*H₂weH₁n̥to- "wind", *H₂weH₁- "to blow" 	wind (< OE wind); OE wāwan "to blow" 	winds "wind"; waian "to blow" 	ventus "wind" 	áenta (acc.) "wind", áēsi "(he) blows" 	vā́taḥ (vānt-) "wind", vāti "(he) blows" 	Av vātō "wind", vāiti "(he) blows" 	OCS vějǫ (vějetŭ) "to blow" 	OPrus witra "wind", Lith vėjas "wind", vėtra "heavy wind" 	W gwynt "wind" 	Armenian hov wind 		A want, B yente "wind" 	ḫūwanz "wind"  
+*H₂weH₁n̥to-* "wind", *H₂weH₁-* "to blow" 	wind (< OE wind); OE wāwan "to blow" 	winds "wind"; waian "to blow" 	ventus "wind" 	áenta (acc.) "wind", áēsi "(he) blows" 	vā́taḥ (vānt-) "wind", vāti "(he) blows" 	Av vātō "wind", vāiti "(he) blows" 	OCS vějǫ (vějetŭ) "to blow" 	OPrus witra "wind", Lith vėjas "wind", vėtra "heavy wind" 	W gwynt "wind" 	Armenian hov wind 		A want, B yente "wind" 	ḫūwanz "wind"  
 
 *(s)neigʷh- "to snow" 	snow (< OE snāw < *snoigʷhos, snīwan "to snow" < *sneigʷhonom) 	snáiws "snow" 	nix (nivis) "snow", ninguō (ninguere) "to snow" 	nípha (acc.) "snow", neíphei "it snows"  
 
 PYR FIRE	bonfire WTF  
-*péH₂wr̥, pH₂unés "bonfire" 	fire (< OE fȳr < *fuïr) 	fōn (funins) "fire"; OHG fuïr (two syllables) < *puwéri* 	Umbrian pir "fire" < *pūr, acc. purom-e "into the fire" < *pur- 	pũr (purós) "fire" 	pāru (pēru) "sun, fire" 		Czech pýř "glowing ash" 	OPrus pannu "fire" 		hur (hroy) "fire" < *pū̆r-, hn-oc̣ "furnace" < *pū̆n- 		A por, B puwar, puwār, pwār "fire" 	paḫḫur "fire"  
+*péH₂wr̥, pH₂unés "bonfire" 	fire (< OE fȳr < *fuïr) 	fōn (funins) "fire"; OHG fuïr (two syllables) < *puwéri* 	Umbrian pir "fire" < *pūr, acc. purom-e "into the fire" < *pur-* 	pũr (purós) "fire" 	pāru (pēru) "sun, fire" 		Czech pýř "glowing ash" 	OPrus pannu "fire" 		hur (hroy) "fire" < *pū̆r-, hn-oc̣ "furnace" < *pū̆n-* 		A por, B puwar, puwār, pwār "fire" 	paḫḫur "fire"  
 
-*leuk- "light, brightness" +++++++++++++  
+*leuk-* "light, brightness" +++++++++++++  
 
-*per- "through, across, beyond"	far (< OE feorr)  
+*per-* "through, across, beyond"	far (< OE feorr)  
 *upér(i) "over, above"  
-*H₂ents WTF :  
+*H₂ents* WTF :  
 *antá*  ()  
 *en* "in"  
 *apó* "away"  
 
 *medos* meso(s)  
-*medhyo- "mid, middle"  
+*medhyo-* "mid, middle"  
 
-*maǵ- "big" !!! much !  
+*maǵ-* "big" !!! much !  
 
-*gʷerH₂- "heavy" WTF ↔?↔  
+*gʷerH₂-* "heavy" WTF ↔?↔  
 
 lungar levis "light" elaphrós ↔ ?  
 
@@ -1445,24 +1445,24 @@ alle ...
 else (< OE elles); other (< OE ōþer) 	aljis, anþar "other" 	alius "other" 	állos "other"  
 ELSE!  
 
-*H₂yuHn̥- "young" +-+  ↔ GEN  
+*H₂yuHn̥-* "young" +-+  ↔ GEN  
 juvenis "young"  
 
-*seno- "old"	senex "old" 	enos "old" ↔ anos?  
+*seno-* "old"	senex "old" 	enos "old" ↔ anos?  
 
-*nogw- "naked" 	naked (< OE nacod "naked") 	naqaþs "naked" 	nudus "naked" 	gymnós "naked"  
+*nogw-* "naked" 	naked (< OE nacod "naked") 	naqaþs "naked" 	nudus "naked" 	gymnós "naked"  
 gymnasium !!  
 
-*dhwer- "door, doorway, gate" ++++++++++  
+*dhwer-* "door, doorway, gate" ++++++++++  
 Hittite,EG an-durza "within"  
 
 *domo-, HAUS++ 	timber !?! dome!  
 
 *s(y)uH- "to sew" <<  
 
-*kʷekʷlo- "wheel"	 	kúklos "circle" WTF  
+*kʷekʷlo-* "wheel"	 	kúklos "circle" WTF  
 
-*teks- "to fashion, construct"  
+*teks-* "to fashion, construct"  
 textile tuch+tek ?  
 téktōn "carpenter", tíktō "I give birth" !!  
 texō (texere) "to weave"  
@@ -1476,17 +1476,17 @@ tug take + zi !!
 
 
 
-*webh- "to weave" 	weave (< OE wefan), web (<P.Gmc. *wabjan) 	OHG weban "to weave" 		huphaínō "I weave"  
+*webh-* "to weave" 	weave (< OE wefan), web (<P.Gmc. *wabjan) 	OHG weban "to weave" 		huphaínō "I weave"  
 B wāp- "to weave"  
 
-*werǵo- "to work"  
+*werǵo-* "to work"  
 urgeō (urgēre) "to push, drive"  
 A wärk-, B wārk- "to shear"  
 gorç "work "  
 
 Av varəza- "work, activity",  
 
-*west- "to clothe, wear clothes" vest<<<<	↔ web != wear , port  
+*west-* "to clothe, wear clothes" vest<<<<	↔ web != wear , port  
 héstai "gets dressed"  
 Av vaste, vaŋhaiti "(he) gets dressed"  
 wassezzi "(he) clothes"  
@@ -1496,63 +1496,63 @@ veshch "thing, cloth", veshchi "cloth items" Serbian veš "underwear"
 ↔ WAS vs ..... Zufall  
 váste "(he) gets dressed"  
 
-*sed-, *si-zd- "to sit" 	sit (< OE sittan < *sed-yo-nom) 	sitan "to sit" 	sedeō (sedēre) "to sit", sīdō "I sit down" < *si-zd-oH₂ 	hézdomai "I sit" < *sed-yo-, hizdō "I set" < *si-zd-oH₂ 	sátsi "(he) sits", aor. ásadat "sat"; sī́dati "(he) sits" < *si-zd-eti  
+*sed-, *si-zd-* "to sit" 	sit (< OE sittan < *sed-yo-nom) 	sitan "to sit" 	sedeō (sedēre) "to sit", sīdō "I sit down" < *si-zd-oH₂* 	hézdomai "I sit" < *sed-yo-, hizdō "I set" < *si-zd-oH₂* 	sátsi "(he) sits", aor. ásadat "sat"; sī́dati "(he) sits" < *si-zd-eti*  
 
-*legh- "to lie down" +++  
+*legh-* "to lie down" +++  
 lie (< OE lic̣gan) 	ligan "to lie down" 	lectus "bed" 	lékhomai "I lie down" 	leṭyati "(he) lies down" 	NPers ley "lie down" 	OCS ležǫ (ležati) "to lie down" 	OPrus laztwei "to lie down" 	OIr laigid "lies down" 		lagje "city quarter" 	A läk- "to lie", B lyśalyñe "(act of) lying down" 	lagari "(he) lies down"  
 
-*ḱei- "to lie (down); bed, cozy, dear, familiar" 	home (< OE hām "village, home" < *ḱoi-mos) 	háims (háimáis) "village, town" < *ḱoi-mis 	cīvis "city dweller, citizen" < *ḱei-wis 	keĩtai "lies" 	śētē (older śáyē) "(he) lies", śērē "they lie" 	Av saēte "(he) lies", sōire "they lie" 	OCS sěmija "family" 	OPrus seimi "family", kaims "village", Lith šeima "family", kaimas "village" 	OIr cōim, cōem, OW cum "dear" 	sirem "I love" < *ḱeiro- 			kitta, kittari "lies"; Luwian ziyari "lies"  
+*ḱei-* "to lie (down); bed, cozy, dear, familiar" 	home (< OE hām "village, home" < *ḱoi-mos) 	háims (háimáis) "village, town" < *ḱoi-mis* 	cīvis "city dweller, citizen" < *ḱei-wis* 	keĩtai "lies" 	śētē (older śáyē) "(he) lies", śērē "they lie" 	Av saēte "(he) lies", sōire "they lie" 	OCS sěmija "family" 	OPrus seimi "family", kaims "village", Lith šeima "family", kaimas "village" 	OIr cōim, cōem, OW cum "dear" 	sirem "I love" < *ḱeiro-* 			kitta, kittari "lies"; Luwian ziyari "lies"  
 
-*steH₂- "to stand (i.e. be standing)" 	stand (< OE standan) 	standan "to stand"; OHG stān, stēn "to stand" 	stō (stāre) "to stand", sistō (sistere) "to cause to stand" 	Doric hístāmi "I stand" 	tíṣṭhati "(he) stands" 	Av hištaiti "(he) stands"; OPers impf. a-ištata "(he) stood" 	OCS stajǫ (stati) "to stand up" 	OPrus stalitwei "to stand", Lith stovėti "to stand" 	OIr tair-(ṡ)issiur "I stand" 		mbështet, pshtet "I support" 	B stäm- "to stand", ste "is", "stare" "(they) are" 	istanta- "to stay, delay"  
+*steH₂-* "to stand (i.e. be standing)" 	stand (< OE standan) 	standan "to stand"; OHG stān, stēn "to stand" 	stō (stāre) "to stand", sistō (sistere) "to cause to stand" 	Doric hístāmi "I stand" 	tíṣṭhati "(he) stands" 	Av hištaiti "(he) stands"; OPers impf. a-ištata "(he) stood" 	OCS stajǫ (stati) "to stand up" 	OPrus stalitwei "to stand", Lith stovėti "to stand" 	OIr tair-(ṡ)issiur "I stand" 		mbështet, pshtet "I support" 	B stäm- "to stand", ste "is", "stare" "(they) are" 	istanta- "to stay, delay"  
 
-*H₁ei- "to go"	WTF  
-*gʷem- "to come" ++		baínō "I go" NOOOO ;)  
+*H₁ei-* "to go"	WTF  
+*gʷem-* "to come" ++		baínō "I go" NOOOO ;)  
 sek: cut, 2nd, :  
-*sekʷ- "to follow" 2nd	sequor (sequī) "to follow" 	hépomai "I follow"	Lith sekti "to follow" ON seggr "hero"  
+*sekʷ-* "to follow" 2nd	sequor (sequī) "to follow" 	hépomai "I follow"	Lith sekti "to follow" ON seggr "hero"  
 
 fare, bear, ... :  
-*bher- "to carry" 	bear (< OE beran) 	baíran "to carry" 	ferō (ferre) "to carry" 	pherō "I carry" 	bharati "(he) carries" 	Av baraiti "(he) carries"; OPers barantiy "they carry" 	OCS berǫ (bĭrati) "to carry" 	Lith berti "to pour non liquid" 	OIr biru "I carry" 	berem "I carry" 	bie "I carry"  
+*bher-* "to carry" 	bear (< OE beran) 	baíran "to carry" 	ferō (ferre) "to carry" 	pherō "I carry" 	bharati "(he) carries" 	Av baraiti "(he) carries"; OPers barantiy "they carry" 	OCS berǫ (bĭrati) "to carry" 	Lith berti "to pour non liquid" 	OIr biru "I carry" 	berem "I carry" 	bie "I carry"  
  MORE!!  
 
-*H₁ei- "to go"	WTF  
+*H₁ei-* "to go"	WTF  
  WEG :	way, weigh convey !?!  
- *weǵh- "to convey" 	weigh (< OE wegan "carry"); way (< OE weġ); wain "wagon" (< OE wæġn) 	ga-wigan "to move, shake" 	vehō (vehere) "to convey" 	Pamphylian wekhétō "he should bring"; Cypriot éwekse "brought there" 	váhati "(he) drives" 	Av vazaiti "(he) leads, carries" 	OCS vezǫ (vesti) "to drive" 	OPrus weztun "to ride", Lith vežti "to drive" 	OIr fēn, W gwain (type of wagon) < *weǵh-no-; W ar-wain "to lead" 		vjedh "I steal" 		Hier Luw wa-zi/a- "drive"  
+ *weǵh-* "to convey" 	weigh (< OE wegan "carry"); way (< OE weġ); wain "wagon" (< OE wæġn) 	ga-wigan "to move, shake" 	vehō (vehere) "to convey" 	Pamphylian wekhétō "he should bring"; Cypriot éwekse "brought there" 	váhati "(he) drives" 	Av vazaiti "(he) leads, carries" 	OCS vezǫ (vesti) "to drive" 	OPrus weztun "to ride", Lith vežti "to drive" 	OIr fēn, W gwain (type of wagon) < *weǵh-no-; W ar-wain "to lead" 		vjedh "I steal" 		Hier Luw wa-zi/a- "drive"  
 
- *H₂eǵ- "to lead, drive"  FFF  acho!  
+ *H₂eǵ-* "to lead, drive"  FFF  acho!  
   	ON aka "to drive" 	agō (agere) "to drive, do" 	ágō "I lead" 	ájati "(he) drives" 	Av azaiti "(he) drives" 	ehati "to drive" 		OIr ad-aig "compels"; OW agit, hegit "goes" 	acem "I lead" 		A ak-, B āk- "go, lead"  
 
-*dheH₁- DO DEED DOWN DONNER !!!  
-*dheH₁-, dhH̥₁- "to place, put" 	do (< OE dōn) 	deds "deed" 	faciō (facere) "to do" < *dhH̥₁-k-yoH₂; con-ditus "built" (orig. "put together"), ab-ditus "removed" (orig. "put away") < Proto-Italic *-θatos < *dhH̥₁-tos 	títhēmi "I put" < *dhí-dheH₁-mi 	dádhāti "(he) puts" < *dhé-dheH₁-ti 	Av daδāiti "(he) puts"; OPers impf. adadā "(he) established" 	OCS děti "to lay" 	OPrus ditun "to put", Lith dėti "to put" 	Gaulish dede "he put (pt.)"; OIr -tarti "he gives" < Proto-Celtic *to-ro-ad-dīt < *-dheH₁-t 	ed "he put (past)" 	dhatë "place, location" < *dhH̥₁-teH₂ 	A tā-, täs-, tas-, B tes- "to lay" < *dheH₁-s- 	dāi "puts"  
-*deH₃-, dhH̥₃- "to give" 			dō (dare) "to give" 	dídōmi "I give" 	dádāti "(he) gives" 	Av dadāiti "(he) gives"; OPers impv. dadātuv "let him give" 	OCS damĭ "I will give" 	OPrus datun "to give", Lith duoti "to give" 	OIr dān, W dawn "gift" 	ta-m "I give" 	dhashë "I gave" < *dH̥₃-sm̥ 		dāi "takes"  
+*dheH₁-* DO DEED DOWN DONNER !!!  
+*dheH₁-, dhH̥₁- "to place, put" 	do (< OE dōn) 	deds "deed" 	faciō (facere) "to do" < *dhH̥₁-k-yoH₂; con-ditus "built" (orig. "put together"), ab-ditus "removed" (orig. "put away") < Proto-Italic *-θatos* < *dhH̥₁-tos* 	títhēmi "I put" < *dhí-dheH₁-mi* 	dádhāti "(he) puts" < *dhé-dheH₁-ti* 	Av daδāiti "(he) puts"; OPers impf. adadā "(he) established" 	OCS děti "to lay" 	OPrus ditun "to put", Lith dėti "to put" 	Gaulish dede "he put (pt.)"; OIr -tarti "he gives" < Proto-Celtic *to-ro-ad-dīt* < *-dheH₁-t* 	ed "he put (past)" 	dhatë "place, location" < *dhH̥₁-teH₂* 	A tā-, täs-, tas-, B tes- "to lay" < *dheH₁-s-* 	dāi "puts"  
+*deH₃-, dhH̥₃- "to give" 			dō (dare) "to give" 	dídōmi "I give" 	dádāti "(he) gives" 	Av dadāiti "(he) gives"; OPers impv. dadātuv "let him give" 	OCS damĭ "I will give" 	OPrus datun "to give", Lith duoti "to give" 	OIr dān, W dawn "gift" 	ta-m "I give" 	dhashë "I gave" < *dH̥₃-sm̥* 		dāi "takes"  
 
 
 GEB/HAB/GIV:  
-*kap- "to grab" 	have (< OE habban), heave (< OE hebban) 	haban "to have", hafjan "to lift" 	capiō (capere) "to take" 	káptō "I snatch, swallow" 	kapaṭī "two handfuls" 	NPers časpīdan, čapsīdan, cafsīdan "to grasp, seize" 		OPrus kaps "grave", Lith kapas "grave", kapt "expression to indicate grabbing. 	OIr cacht "female slave", W caeth "slave" < *kap-tos "taken" 		kap "I grasp, grab", kam "I have"  
-*ghabh- "to seize, take" 	give (< OE ġiefan) 	giban "to give" 	habeō (habēre) "to have" 		gábhastiḥ "forearm, hand" 		Polish gabać "seize" 	OPrus gabtun "to catch", Lith gauti " to get" 	OIr gaibid "takes"  
+*kap-* "to grab" 	have (< OE habban), heave (< OE hebban) 	haban "to have", hafjan "to lift" 	capiō (capere) "to take" 	káptō "I snatch, swallow" 	kapaṭī "two handfuls" 	NPers časpīdan, čapsīdan, cafsīdan "to grasp, seize" 		OPrus kaps "grave", Lith kapas "grave", kapt "expression to indicate grabbing. 	OIr cacht "female slave", W caeth "slave" < *kap-tos* "taken" 		kap "I grasp, grab", kam "I have"  
+*ghabh-* "to seize, take" 	give (< OE ġiefan) 	giban "to give" 	habeō (habēre) "to have" 		gábhastiḥ "forearm, hand" 		Polish gabać "seize" 	OPrus gabtun "to catch", Lith gauti " to get" 	OIr gaibid "takes"  
 
 *lei, leave, let, lend, leih, ... +++++ <<<<<<<  
-*leikʷ-, *li-ne-kʷ- "to leave behind" 	OE lēon "to lend" 	leiƕan "to lend" 	linquō (linquere) "to leave behind" 	leípō, limpánō "I leave behind"  
+*leikʷ-, *li-ne-kʷ-* "to leave behind" 	OE lēon "to lend" 	leiƕan "to lend" 	linquō (linquere) "to leave behind" 	leípō, limpánō "I leave behind"  
 
-*yeH₁r- "year" 	year (< OE ġēar) 	jēr "year" 	hōrnus "this year's" < *hōyōr- 	hōra "time, year" < *yoH₁r- 	 ?paryāríṇĪ "only calving after a year" 	Av yārə "year" 	Russ CH jara "spring" 	OLith Jórė "spring festival" 	W iar "hen", MIr eir-īn "fowl" 	tari "year"  
+*yeH₁r-* "year" 	year (< OE ġēar) 	jēr "year" 	hōrnus "this year's" < *hōyōr-* 	hōra "time, year" < *yoH₁r-* 	 ?paryāríṇĪ "only calving after a year" 	Av yārə "year" 	Russ CH jara "spring" 	OLith Jórė "spring festival" 	W iar "hen", MIr eir-īn "fowl" 	tari "year"  
 HEN LOLOLOL  
 
 ??  
-*wet- "year", *per-ut- "last year" 	wether "castrated male sheep" (< OE weþer), 	OHG widar "male sheep", MHG vert "last year" ⇦ *per-ut-, ON fjorð "last year" ⇦ *per-ut- 	vetus (veteris) "old" 	(w)étos "year", pérusi "last year" 	vatsá-, vatsará- "year", par-út "last year" 	Sogdian wtšnyy (read wat(u)šanē) "old" 	OCS vetŭchŭ "old" 	OLith vẽtušas "old" 	MIr feis, Cornish guis "sow" < *wet-si- 	heru "last year" 	vit (pl. vjet) "year" 		witt- "year"  
+*wet-* "year", *per-ut-* "last year" 	wether "castrated male sheep" (< OE weþer), 	OHG widar "male sheep", MHG vert "last year" ⇦ *per-ut-, ON fjorð "last year" ⇦ *per-ut-* 	vetus (veteris) "old" 	(w)étos "year", pérusi "last year" 	vatsá-, vatsará- "year", par-út "last year" 	Sogdian wtšnyy (read wat(u)šanē) "old" 	OCS vetŭchŭ "old" 	OLith vẽtušas "old" 	MIr feis, Cornish guis "sow" < *wet-si-* 	heru "last year" 	vit (pl. vjet) "year" 		witt- "year"  
 
-*wés-r̥, wes-n-és "spring" 		ON vár "spring" 	vēr "spring" 	(w)éar "spring" 	vasan-tá- "spring" 	Av vaŋri "in spring";; OPers ϑūra-vāhara- 	OCS vesna "spring" 	OPrus wassara "spring", Lith vasara "summer", pavasaris "spring", vėsu "cool" 	OIr errach "spring"< *ferrach* < *wesr-āko-; OW guiannuin "in spring" < *wes-n̥t-eino- 	garun (garnan) "spring"< *wesr-  
+*wés-r̥, wes-n-és "spring" 		ON vár "spring" 	vēr "spring" 	(w)éar "spring" 	vasan-tá- "spring" 	Av vaŋri "in spring";; OPers ϑūra-vāhara- 	OCS vesna "spring" 	OPrus wassara "spring", Lith vasara "summer", pavasaris "spring", vėsu "cool" 	OIr errach "spring"< *ferrach* < *wesr-āko-; OW guiannuin "in spring" < *wes-n̥t-eino-* 	garun (garnan) "spring"< *wesr-*  
 
 gHIM: SNOW... ! +++  
 *ǵhyem-, ǵheim- "winter" 		ON gói "winter month" 	hiems "winter" 	kheĩma "winter" 	híma "winter" 	Av zyā̊ (acc. zyąm, gen. zimō) "winter" 	OCS zima "winter" 	OPrus zeima "winter", Lith žiema "winter" 	OIr gam "winter", gem-adaig "winter night"; OW gaem "winter" 	jiun "snow" 	Gheg dimën, Tosk dimër(ë) "winter" 		gimmanza "winter"  
 
 ?????  
-*H₂eusōs "dawn/gold!?!", *H₂eus-tero- "east", *H₂euso- "gold" 	eastern (< OE ēasterne) 	ON austr "east" 	aurōra "dawn", aurum "gold" 	Doric āṓs "dawn" 	uṣā́ḥ (uṣásaḥ), acc. uṣā́sam "dawn" 	Av ušā̊ (ušaŋhō), acc. ušā̊ŋhǝm "dawn" 	OCS (j)utro "morning", vŭstokŭ "east" 	OPrus austra "dawn", auss "gold", Lith aušra "dawn", auksas "gold" 	OIr fāir "sunrise", W gwawr "dawn" < *wōsri- 	 ?os-ki "gold" 		 ?A wäs "gold"  
+*H₂eusōs* "dawn/gold!?!", *H₂eus-tero-* "east", *H₂euso-* "gold" 	eastern (< OE ēasterne) 	ON austr "east" 	aurōra "dawn", aurum "gold" 	Doric āṓs "dawn" 	uṣā́ḥ (uṣásaḥ), acc. uṣā́sam "dawn" 	Av ušā̊ (ušaŋhō), acc. ušā̊ŋhǝm "dawn" 	OCS (j)utro "morning", vŭstokŭ "east" 	OPrus austra "dawn", auss "gold", Lith aušra "dawn", auksas "gold" 	OIr fāir "sunrise", W gwawr "dawn" < *wōsri-* 	 ?os-ki "gold" 		 ?A wäs "gold"  
 
 
 *nokʷts* (nekʷts) "night" 	night (< OE neaht, niht < *nokʷtis) 	nahts (nahts) "night" < *nokʷts* 	nox (noctis) "night" 	núks (núktos) "night" 	nák (instr. pl. náktīḥ) "night" 		OCS noštĭ "night" 	OPrus nakts "night", Lith naktis "night" 	OIr i-nnocht, OW henoid "on this night" 		natë "night" 	A nktim "nightly", B nekciye "in the evening" 	nekuz (gen. sg.) "of evening"  
 
 
 Gjoibʰ  Kjifer jaiv jaw job зоб ↔ Käuen  
-*ǵebʰ- 	jaw 	Russian зоб (zob), Slovak zub (meaning 'tooth'), Serb. gubica, Irish gopchóel/gob, German /Kiefer, English ceafl/jowl, Old Norse keptr, Avestan zafana  
+*ǵebʰ-* 	jaw 	Russian зоб (zob), Slovak zub (meaning 'tooth'), Serb. gubica, Irish gopchóel/gob, German /Kiefer, English ceafl/jowl, Old Norse keptr, Avestan zafana  
 
 
 German ūtir/Euter, Old Norse jūgr, Ancient Greek outhar  
@@ -1571,7 +1571,7 @@ Hart Kard Cor craidd Zor Zir zærd Ser sirt сердце
 garn/cord/Kordel  
 Latin hernia, Sanskrit hira, Ancient Greek khordē, Old Norse gǫrn, German garn/Garn, English gearn/yarn, Old Armenian ձառ (jaṙ), Macedonian црева (creva), Slovak črevo, Lithuanian žarna, Latvian zarna, Albanian zorrë, Hittite karat  
 
-*ters- 	dry  
+*ters-* 	dry  
 τέρσομαι tersomai	"to be" !?!  ↔ torso terra earth!!  
 Sanskrit tṛṣyati, Avestan taršu, Old Armenian թառամիմ (tʿaṙamim), Ancient Greek tersomai/, Albanian ter, Latin terra;torrēre;torreō, English þurst/thirst,terse German durri/dürr,Durst, Gothic þaursus, Old Norse þurr, Eastern Baltic trōkšti, Lithuanian trokšti, Irish tírim/tirim, Kashmiri treśiho.t  
 tear 	Ancient Greek dakru, Latin lacrĭma, German zahar/Zähre, English tēar/tear, Sanskrit aśru, Lithuanian ašara, Latvian asara, Welsh deigryn, Irish dér/déar, Tocharian ākär/akrūna, Gothic tagr, Old Norse tár, Old Armenian արտաւսր (artawsr), Avestan asrūazan  
@@ -1690,26 +1690,26 @@ monk Mönch Mond(covered!?)
 
 𓇹 mound mount Mund mons  
 mentum (plural menta)    (anatomy) The chin. (malacology) A chin-like projection below the mouth of mollusks.  
-mentum => beard mentoplasty submentum mentalis *men- “to project” ↔ mind  
+mentum => beard mentoplasty submentum mentalis *men-* “to project” ↔ mind  
 munda=monde=erde (MUNU/MUT++) => wall? mure ⇨ mural Mauer 木 mù holz+lehm?  
 
 Mound 𓇹 Mond Mental :  
-► Terms derived from the PIE root *men- (think)  
+► Terms derived from the PIE root *men-* (think)  
 mind remind memory memnon  
-*mn̥-yé-tor (deponent yé-present) Celtic: *manyetor* (see there for further descendants)  
+*mn̥-yé-tor* (deponent yé-present) Celtic: *manyetor* (see there for further descendants)  
 Hellenic: *məňňómai? Ancient Greek: μαίνομαι (maínomai), μνάομαι (mnáomai)  
 Indo-Iranian: Indo-Aryan:  
 Sanskrit: मन्यते (mányate) Iranian:  
 Avestan: 𐬨𐬀𐬌𐬥𐬌𐬌𐬈𐬙𐬈 (mainiiete) Old Persian: 𐎶𐎡𐎴𐎹𐎠𐏃𐎹 (mainyāhay)  
-*me-món-e ⋍ *me-mn-ḗr (stative) *mon-éye-ti (causative)  
+*me-món-e* ⋍ *me-mn-ḗr* (stative) *mon-éye-ti* (causative)  
 Italic: *moneō* Latin: moneō  
-*mn-eh₂-sḱé-ti Ancient Greek: μιμνήσκω (mimnḗskō)  
-*mén-mn̥ ⋍ *mn̥-mén-s “understanding” Celtic: *menman* (see there for further descendants)  
+*mn-eh₂-sḱé-ti* Ancient Greek: μιμνήσκω (mimnḗskō)  
+*mén-mn̥* ⋍ *mn̥-mén-s* “understanding” Celtic: *menman* (see there for further descendants)  
 Indo-Iranian: Indo-Aryan:  
-Sanskrit: मन्मन् (mánman) *mén-os ⋍ *mén-es- “mind”  
-*me-mn-os ⋍ *me-mn-es- Italic: *memnos*  
-Latin: memor *mén-ti-s ⋍ *mn̥-téy-s “thought”  
-*mén-tro-m Indo-Iranian:  
+Sanskrit: मन्मन् (mánman) *mén-os* ⋍ *mén-es-* “mind”  
+*me-mn-os* ⋍ *me-mn-es-* Italic: *memnos*  
+Latin: memor *mén-ti-s* ⋍ *mn̥-téy-s* “thought”  
+*mén-tro-m* Indo-Iranian:  
 Indo-Aryan: Sanskrit: मन्त्र (mántra)  
 *mon-(e)stro- Italic:  
 Latin: mōnstrum *mn̥(s)-dʰh₁-  
@@ -1725,34 +1725,34 @@ re.MAIN *men-[1] to stay, stand still Derived terms[edit]
 remain Y5 𓏠  N35 𓈖  Y1 𓏛  
 Y5 𓏠  N35 𓈖  main𓂧2 : press/gamen/remain/maim𓂪/war/mamor/maim/-- ?  
    until (remain) 𓂋 Y5 𓏠  N35 𓈖  Y1 𓏛  
-Category Terms derived from the PIE root *men- (stay)  
-not found *men- (root present)  
+Category Terms derived from the PIE root *men-* (stay)  
+not found *men-* (root present)  
 Hellenic: Ancient Greek: μένω (ménō, “to stay, remain”  
-*mi-mén- ⋍ *mi-mn- (reduplicated present) Hellenic:  
+*mi-mén-* ⋍ *mi-mn-* (reduplicated present) Hellenic:  
 Ancient greek: μίμνω (mímnō, “to stay, remain” *mn-éh₁-(ye)- (stative)  
 Italic: Latin: maneō  
-*mon-eh₂ Ancient Greek: μονή (monḗ, “staying, detention”  
+*mon-eh₂* Ancient Greek: μονή (monḗ, “staying, detention”  
 Unsorted formations: Armenian:  
 Old Armenian: մնամ (mnam) Armenian: մնալ (mnal)  
 Indo-Iranian: *(d)mān Iranian:  
 Kurdish: man Middle Persian: KTLWN (mān-), KTLWNtn' (māndan)  
 Persian: مان (mân-), ماندن (mândan) Zazaki: menden  
 
-Root[edit] *men- to stand out, to tower  
-Derived terms[edit] Category Terms derived from the PIE root *men- (stand out) not found  
-*mn̥-éh₁-ye-ti Italic: *menēō*  
-Latin: (ē)mineō, (im)mineō, (prō)mineō *men-eh₂  
-Italic: *menā* Latin: minae *men-to- Italic: *mentom*  
-Latin: mentum *món-tis ⋍ *mn̥-téy-  
+Root[edit] *men-* to stand out, to tower  
+Derived terms[edit] Category Terms derived from the PIE root *men-* (stand out) not found  
+*mn̥-éh₁-ye-ti* Italic: *menēō*  
+Latin: (ē)mineō, (im)mineō, (prō)mineō *men-eh₂*  
+Italic: *menā* Latin: minae *men-to-* Italic: *mentom*  
+Latin: mentum *món-tis* ⋍ *mn̥-téy-*  
 Indo-Iranian: Iranian: Avestan: 𐬨𐬀𐬌𐬙𐬌 (maiti-)  
 Italic: *monts*  
-Latin: mōns *mon-i-yo-  
+Latin: mōns *mon-i-yo-*  
 Celtic: *moniyos* “mountain” Brythonic:  
 Old Breton: monid “mountain” Breton: menez  
 Old Cornish: menit “mountain” Welsh: mynydd “mountain”  
 → Middle Irish: moned, monad (found only in Scottish toponyms) Scottish Gaelic: monadh  
-*mōn-i-yo- Germanic: *mōnijaz*  
-Old Norse: mœnir “ridge of a roof” *mōn-éye-ti  
+*mōn-i-yo-* Germanic: *mōnijaz*  
+Old Norse: mœnir “ridge of a roof” *mōn-éye-ti*  
 Germanic: *mōnijaną* Old Norse: mœna “to tower”  
 
 //////////////////////////////  
@@ -1840,7 +1840,7 @@ together, with	zu-sammen / eins ⋍ yīqí 一齐	 及 jí 既 jì 且 qiě  与
 ↔ δi/δai Zeit 纪  jì Zeitalter 季  jì Jahreszeit day 季 jì Saison(!!!) δaison! 机 jī Gelegenheit 鸡 jī Hahn zodiac! 不​及 [不​及] bù jí 		 	zu spät kommen  
 ↔ δi sieh-UP: 吉  jí Giga! 	级 jí	Rang,Grad 机  Chance 绩 jì Errungenschaft  技 jì Geschick Schick!  
 	脊 der First 及 [及] jí	 	 	erreichen 		稽 [稽] jī	 	 	prüfen  
-		纪 jì	Disziplin zi-plin!! disciplina “instruction” and discipulus “pupil”, from discere<<< “to learn”, from Proto-Indo-European *dek- (cause to) accept TAKE! 吉 [吉] jí	 	 	glücklich joy jeu ...  
+		纪 jì	Disziplin zi-plin!! disciplina “instruction” and discipulus “pupil”, from discere<<< “to learn”, from Proto-Indo-European *dek-* (cause to) accept TAKE! 吉 [吉] jí	 	 	glücklich joy jeu ...  
 ↔ δi beat-UP: 击  jī beat zu-schlagen  
 ↔ δi *--->UP: 级  jì	际 Grenze	髻] jì Haarknoten  
 	 	die Stufe 极  jí		 	äußerster Punkt,Extrem, Spitze 戟  jǐ	 	 	die Hellebarde Sichel?  
@@ -1978,7 +1978,7 @@ VS *POKO* PICO LITTLE russian по- (po-):
 по- (po-) + спие (spie, “to sleep” → поспие (pospie, “to have some sleep, sleep a little”  
 pecu Pygmäe Pigment  
 
-bogus Hausa boko, to fake / 'inflated?' bogy or bogey (see bogeyman⋍bandit) << bugge << *bugja- “swollen up, thick” ↔ bigge “powerful, strong” ↔ hobgoblin(ghost, devil)  
+bogus Hausa boko, to fake / 'inflated?' bogy or bogey (see bogeyman⋍bandit) << bugge << *bugja-* “swollen up, thick” ↔ bigge “powerful, strong” ↔ hobgoblin(ghost, devil)  
 VS buggard, boggart (bug!! + ard) or boggard [bug:horrible/annoying]  
 
 ↔ PRO: protrude, russian PO- ... pogrom по+громи́ть (gromítʹ, “to smash, to sack”.  
@@ -2068,7 +2068,7 @@ written characters, script   R8 𓊹𓌃𓂧𓏛𓏥
 *kelþaz* “womb; fetus” ↔ Kelten? ---------  
 Danish kuld “brood, litter”  
 Icelandic kelta, kjalta “lap”,  
-*kindą, *kinþą, from Proto-Indo-European *ǵenh₁- “to give birth”, cognate with Dutch kind, Latin gēns and genus.  
+*kindą, *kinþą, from Proto-Indo-European *ǵenh₁-* “to give birth”, cognate with Dutch kind, Latin gēns and genus.  
 ↔ hharam : prohibited/holy hharim:of_women Harem care!  
 HHRR ↔ HHS 𓃹 HASH! HUSH ↔ Rasch  
 ↔ hhasa 𓃹 be, feel, think [hhasaba:savoir?]  
@@ -2183,7 +2183,7 @@ G:	W11	𓎼	Ɠiebel γ,κ,Γ,g (Kübel) EIg!  ↔ 𓏏 BRδeiig
 Bursche Brosche Brüste Brüsten proud Büste Bust bast ↔ BRA! BA! Power bright Phah! Pfau  
 𓏏 berg / berChei / btChEi / Chan,Shan,Shein / pThai ⇨ psi / Taii / tall tell dell 𓏏 Brodel  
 Brotzeit Teig  
-btChEin ↔ vagina (mons) vs gina vs vāgīna “sheath” *wag-ina “fit, cover” ↔ Wagen ↔ Weg!! ↔ Way  
+btChEin ↔ vagina (mons) vs gina vs vāgīna “sheath” *wag-ina* “fit, cover” ↔ Wagen ↔ Weg!! ↔ Way  
 𓊪 uāgīna!! Phoo 𓊪Phuagina Phuag fuck for-kinners fork ;) ↔ waschen !!! wash-inner! watch (guard/Onomat) ... 100 ways  
 Bratislava  
 T:	X1	𓏏	Tee broth breaD ϑ: bThi greek:ψ! 𓍿(p?)tChEi(n) 山 (b)Thai  => -ess S ↔ 𓏏 te(ll) + (t)ell 𓎠 Tal / all 𓎟 vs Tasse 𓎡TC𓍿𓄑C  
@@ -2247,7 +2247,7 @@ st 	*(s)teh₂- 	stand 	Latin stare, Dutch staan 	Irish tá 'be' WTF ---
 sw 	*(s)wagʰ- 	resound 	English sough 	Ancient Greek ἠχή / ēkhḗ 'sound'  
 	*(s)wendʰ- 	dwindle, wither 	German schwinden 'dwindle' 	Russian вя́нуть / vjánut′, увядáть / uvjadát′ 'wither'  
 
-A number of roots beginning in *sl-, *sm-, *sn- look as if they had an s-mobile but the evidence is inconclusive, since several languages (Latin, Greek, Albanian) lost initial s- before sonorants (l, m, n) by regular sound change. Examples include:  
+A number of roots beginning in *sl-, *sm-, *sn-* look as if they had an s-mobile but the evidence is inconclusive, since several languages (Latin, Greek, Albanian) lost initial s- before sonorants (l, m, n) by regular sound change. Examples include:  
 	Root[2] 	Meaning 	Reflexes with s- 	Reflexes without s-  
 sl 	*(s)leg- 	slack 	English slack 	Old Irish lacc, Ancient Greek λαγαρός / lagarós lack of wind / brach-lagen  
 	*(s)lei- 	slimy/Leim 	English slime, Irish sleamhuin 'smooth'	Latin limus 'muck', Ancient Greek λείμαξ / leímax 'snail'  
@@ -2269,30 +2269,30 @@ SCHRIFT SCRIPT SWRIT WORT VERSE
 <WAHR|VERIDAD>  
 
 WASSER  
-PIE: *wódr̥ “water”;)  
+PIE: *wódr̥* “water”;)  
 Hittite: 𒉿𒀀𒋻 (wa-a-tar)  
 Luwian: 𒉿𒀀𒅈𒊭 (wārsa)  
 Ancient Greek: ὕδωρ (húdōr) whyδor wasser  
 English: hydro- Greek: ύδωρ (ýdor)  
 aqua : Germanic *ahwō* “water” Proto-Italic akʷā : akʷāsser? ↔ equator? æquator ⇨ equal or ⇦ ?  
 ↔ ēa@EN (stream, river) !! æ,EA @ AKAD  
-h₂ékʷeh₂ ;) The roots *h₂ep- “(body of) water” and *h₁egʷʰ- “drink” are probably unrelated.  
+h₂ékʷeh₂ ;) The roots *h₂ep-* “(body of) water” and *h₁egʷʰ-* “drink” are probably unrelated.  
 1 OK 2 NO:Related!  
-*h₁egʷʰ- “drink”  
+*h₁egʷʰ-* “drink”  
     Hittite: 𒀀𒆪 (a-ku-), 𒂊𒆪( (e-ku-)  
     Luwian: 𒌋 (u-) !!! WATER  
     Lydian: 𐤨𐤬𐤱𐤰 (kofu, “water”  
     Palaic: [script needed] (aḫu-)  
-Tocharian: *yok- 'to drink'  
+Tocharian: *yok-* 'to drink'  
 *awjō* “island”, *Skaþinawjō* “Scania, Scandinavia”  
 
 white: From Middle English whit, hwit, from Old English hwīt, from Proto-Germanic *hwītaz* (whence also West Frisian wyt, Dutch wit, German weiß, Norwegian hvit), from Proto-Indo-European *ḱweytos* “bright; shine”. Compare Lithuanian šviẽsti “to gleam”, šviesa “light”, Old Church Slavonic свѣтъ (světŭ, “light”, свѣтьлъ (světĭlŭ, “clear, bright”, Persian سفید (sefid), Avestan 𐬯𐬞𐬀𐬉𐬙𐬀 (spaēta, “white”, Sanskrit श्वेत (śvetá, “white, bright”.  
 se'vid: sichtbar  
 ↔ savoir?  
-From Middle English seen, from Old English sēon “to see, look, behold, perceive, observe, discern, understand, know”, from Proto-Germanic *sehwaną* “to see”, from Proto-Indo-European *sekʷ- “to see, notice”. Cognate with West Frisian sjen “to see”, Dutch zien “to see”, Low German sehn, German sehen “to see”, Danish and Swedish se “to see”, and more distantly with Latin sīgnum “sign, token”, Albanian shih “look at, see” imp. of shoh “to see”.  
+From Middle English seen, from Old English sēon “to see, look, behold, perceive, observe, discern, understand, know”, from Proto-Germanic *sehwaną* “to see”, from Proto-Indo-European *sekʷ-* “to see, notice”. Cognate with West Frisian sjen “to see”, Dutch zien “to see”, Low German sehn, German sehen “to see”, Danish and Swedish se “to see”, and more distantly with Latin sīgnum “sign, token”, Albanian shih “look at, see” imp. of shoh “to see”.  
 ↔  salvō “I save” ? --- mnop no  
 *sihwtiz*  
-From Proto-Indo-European *sekʷ- “to see, notice”. seek  
+From Proto-Indo-European *sekʷ-* “to see, notice”. seek  
 sequo : follow <????>  
 Old Persian: 𐏃𐎧𐎠𐎶𐎴𐎡𐏁 (haxamaniš, “friendly mannered” <<  
     Persian: هخامنش Hachaminesh  
@@ -2330,7 +2330,7 @@ lainax : lain = lie all night, liegen, lodge
 1408 δρόμ.ος       a running, course, career  
 δromic    dromos  
 srum : serum ↔ cir.cum  
-*ser- “to flow, run”  ☑-  
+*ser-* “to flow, run”  ☑-  
 wasser  
 waδer  
 water  
@@ -2356,7 +2356,7 @@ Maß Math Maat MarterPfahl? Mut Hermes Messiah Mesut Mutter madre
 Massname: measure means Masse Meter ↔ Mitte middle midi MEDI Mada Mardoi Medina Medikri midst  
 
 Hermes ShaMash Medicine Medizin  
-From Proto-Italic *medēōr, from Proto-Indo-European *med- “to measure, give advice, heal”. Compare Avestan [script needed] (vī-mad), Old Persian [script needed] (azdā), Old Armenian միտ (mit), Old Irish midiur, Gothic 𐌼𐌹𐍄𐌰𐌸𐍃 (mitaþs), Ancient Greek μέδομαι (médomai), German Maut, Maß  
+From Proto-Italic *medēōr, from Proto-Indo-European *med-* “to measure, give advice, heal”. Compare Avestan [script needed] (vī-mad), Old Persian [script needed] (azdā), Old Armenian միտ (mit), Old Irish midiur, Gothic 𐌼𐌹𐍄𐌰𐌸𐍃 (mitaþs), Ancient Greek μέδομαι (médomai), German Maut, Maß  
 meðal = means medicine ↔ médaille Medallion  medalia “half a denarius” Metal!?!  
 μέταλλον (métallon, “mine, quarry, metal” 3111 μάκελλον   a meat-market  
 μέταλλαν (métallan, “to seek after” meta.long ↔ longing! ↔  μᾶλλον   more  
@@ -2371,7 +2371,7 @@ submit ↔ mitto “to send” Mission 𓂧 *mītō*
 mittō = mitteilen, dismiss, send: export ... EMIT  
 metre = put mettere meet  
 Mot = Word  
-s'mit ↔ schmeissen ! smite! smith *smēy-, *smī- “to cut, hew”  Schmied , meat  
+s'mit ↔ schmeissen ! smite! smith *smēy-, *smī-* “to cut, hew”  Schmied , meat  
 मेथेते (methete = hostile, quarrel) ↔ Mars  
 
 μετακαλέ =    send for /   meta.call  
@@ -2395,7 +2395,7 @@ naschen  nesh “to soften; act timidly” <ƒ> necken nacken naseln Latin nasus
 nazer:nwazer=water ↔ nager:swim ⇨ nestor(isle) poly-nes nes=bucht ⋍ nös “nose” nass  
 snaken all coincidents?  
 knochen ↔ cien? ↔  
-WTF: From Proto-Indo-European *knes- “to scrape, scratch, rub”, from Proto-Indo-European *ken- “to scrape, scratch, rub”. Cognate with Sanskrit किक्नस (kiknasa, “crushed grain, meal, grits”, Lithuanian knìsti “to dig up, tear apart”.  
+WTF: From Proto-Indo-European *knes-* “to scrape, scratch, rub”, from Proto-Indo-European *ken-* “to scrape, scratch, rub”. Cognate with Sanskrit किक्नस (kiknasa, “crushed grain, meal, grits”, Lithuanian knìsti “to dig up, tear apart”.  
 
 
 Abigail Hebrew אֲבִיגַיִל (avigáyil, “Abigail”, literally “her Father's joy” or “fountain of joy”.  
@@ -2479,19 +2479,19 @@ mal:Zippern Milbe Ziffern Ohmann Ohmen mulmig melan♥♡cholie ¬mild
 melan♥♡cholie melan↔kala kalla Irkalla, the Queen of Darkness kilaila=night cholera color colour  
 
 DUC: pull/lead  (<fist: 10?)  
-*dewk- δrwn ↔ tow,take,draw,drag,trag,Tau,teuen,teen,ziehn,zerren,Zug,train,tram, track!...  
+*dewk-* δrwn ↔ tow,take,draw,drag,trag,Tau,teuen,teen,ziehn,zerren,Zug,train,tram, track!...  
 DUK/DUCH/beTUCHT  
 tēag, tie, take  
 aquae.duct duke(fist) Deich(graf) Doktor ⋍ Albanian nduk “to draw (out))  
 tech textile! Tuch tragen adorn conduct... betragen dock Dock  
-↔ PIE √dwōg-, *dwōk- “cloth” द्वज (dhvajá, “flag, banner”  
-teach, educate ↔ duck? doctor tenure track! Matrikel? ↔ *deik- “to show, guide, tell” Dekan  
+↔ PIE √dwōg-, *dwōk-* “cloth” द्वज (dhvajá, “flag, banner”  
+teach, educate ↔ duck? doctor tenure track! Matrikel? ↔ *deik-* “to show, guide, tell” Dekan  
 instructor Traktor Decke[Tragen?]  
  ἐνδυκέως (endukéōs, “kindly, greedily”  
 dīcere “to say” zeigen draw attention zeichnen  
 
 δrwn ↔ tramp drawn δ.r.w.n:carawan?  
-TEN(D) tziehn ↔ Proto-Indo-European *TEN- “to stretch, draw, hold”.  
+TEN(D) tziehn ↔ Proto-Indo-European *TEN-* “to stretch, draw, hold”.  
 ↔ /teːon/ team tension tentative tempt temper ...  
 tender, distend, intend (vorhalten), extend, pretend, contempt  
 atend, attend, attention, tend:tendieren(be drawn to/w) tendency catenative tent!^  
@@ -2505,7 +2505,7 @@ The use of ten to represent a perfect specimen derives from the practice of rank
 ƒƒƒ From Middle English tenden, from Old English tendan “to kindle, set on fire” (usually in compounds ātendan, fortendan, ontendan), from Proto-Germanic *tandijaną* “to kindle”, of unknown origin. Cognate with Danish tænde “to kindle”, Swedish tända “to kindle”, Gothic 𐍄𐌰𐌽𐌳𐌾𐌰𐌽 (tandjan, “to kindle”, Icelandic tendra “to ignite”, German zünden “to light, ignite, fire”. Related to tinder.  
 
 DUCK:  
-From Middle English *dukken, from Old English *ducan, *duccan* “to duck”, related to Scots dulk “to duck”, Middle Dutch ducken “to duck”, Low German ducken “to duck”, German ducken “to duck”, Danish dukke, dykke “to dive”; a secondary verb akin to Middle English duken, douken “to duck, plunge under water, submerge”, from Old English *dūcan* “to dip, dive, duck”, from Proto-Germanic *dūkaną* “to dip, dive, bend down, stoop, duck”, probably from Proto-Indo-European *dʰewb- “deep, hollow” (whence Proto-Germanic *dūbaną* “to dive”. Related also to Scots dook, douk “to bathe, drench, soak, baptise”, West Frisian dûke “to plunge, dive”, Dutch duiken “to dive, plunge, duck”, Low German duken “to duck, dive, stoop”, German tauchen “to dive, plunge, immerse, duck”, Swedish dyka “to dive, submerge”.  
+From Middle English *dukken, from Old English *ducan, *duccan* “to duck”, related to Scots dulk “to duck”, Middle Dutch ducken “to duck”, Low German ducken “to duck”, German ducken “to duck”, Danish dukke, dykke “to dive”; a secondary verb akin to Middle English duken, douken “to duck, plunge under water, submerge”, from Old English *dūcan* “to dip, dive, duck”, from Proto-Germanic *dūkaną* “to dip, dive, bend down, stoop, duck”, probably from Proto-Indo-European *dʰewb-* “deep, hollow” (whence Proto-Germanic *dūbaną* “to dive”. Related also to Scots dook, douk “to bathe, drench, soak, baptise”, West Frisian dûke “to plunge, dive”, Dutch duiken “to dive, plunge, duck”, Low German duken “to duck, dive, stoop”, German tauchen “to dive, plunge, immerse, duck”, Swedish dyka “to dive, submerge”.  
 <!?!> duck duken ? dick! [mast Gans] Docht ↔ duck [fat/dive:tauchen] lead↔licht-- dux il duce  
 
 ↔ Albanian thuk “I press, thicken, make dense”, Old Irish tiug “thick” and Welsh tew “thick”.  
@@ -3043,17 +3043,17 @@ GAD : GOOD GOD !!!!! +++
 chadal chad cēdō@LAT! (leave) cease:chacer ⋍ chata' ↔ še.chasear = se.chase = chacer = lack ++  
 
 
-*gʰerdʰ-  
+*gʰerdʰ-*  
 
     to enclose, to encircle  
     enclosure, fence, belt  
 
 Derived terms  
-► Terms derived from the PIE root *gʰerdʰ-  
+► Terms derived from the PIE root *gʰerdʰ-*  
 
-    *gʰerdʰ- (root present)  
+    *gʰerdʰ-* (root present)  
         Germanic: *gerdaną* “to gird” (see there for further descendants)  
-    *gʰr̥dʰ-yé-ti (ye-present)  
+    *gʰr̥dʰ-yé-ti* (ye-present)  
         Germanic: *gurdijaną* “to gird” (see there for further descendants)  
     *gʰórdʰ-os[1][2][3][4]  
         Albanian: *garda*  
@@ -3067,7 +3067,7 @@ Derived terms
         Germanic: *gardaz* (see there for further descendants)  
         Tocharian:  
             Tocharian B: kerccī “palace” (< *gʰórdʰijo)  
-    *gʰr̥dʰ-ós  
+    *gʰr̥dʰ-ós*  
         (perhaps) Anatolian:  
             Hittite: [script needed] (gurtas, “citadel”  
             Luwian: [script needed] (gurta)  
@@ -3079,16 +3079,16 @@ Derived terms
                 Avestan: 𐬔𐬆𐬭𐬆𐬜𐬀 (gərəδa, “daeva cave”  
                 Middle Persian: gʾl (gāl, “the gang, the villeins labouring on the estates of the kings, the satraps, the magnates, etc.; in war their military crew”  
                 → Old Armenian: գերդաստան (gerdastan, “body of servants and captives” (direct inheritance is also possible)  
-                Old Persian: *gardu- “household slaves”  
+                Old Persian: *gardu-* “household slaves”  
                     → Akkadian: [script needed] (gardu)  
                     → Aramaic: [script needed] (grdʾ)  
                     → Elamite: [script needed] (kurtaš)  
                 Persian: کرت (kart, “plot, field, patch”  
-    *gʰerdʰ-eh₂  
+    *gʰerdʰ-eh₂*  
         Germanic: *gerdō* “girdle” (see there for further descendants)  
-    *gʰr̥dʰ-el-os  
+    *gʰr̥dʰ-el-os*  
         Germanic: *gurdilaz* “girdle” (see there for further descendants)  
-    *ǵʰer-  
+    *ǵʰer-*  
 
 1444 geder,gader ... gheh'-der  Gatter, Gitter, cote  
 1448 gderah ghed-ay-raw' ⇦ 1443; a circumvallation: wall.  
@@ -3415,7 +3415,7 @@ Flug	-	Fluch	wegen Auguren?
 
 runes - Raunen (whisper)  
  In Old Irish Gaelic, the word rún means "mystery", "secret", "intention" or "affectionate love." Similarly in Welsh and Old English, the word rhin and rūn respectively means "mystery", "secret", "secret writing", or sometimes in the extreme sense of the word, "miracle" (gwyrth)  
-  The root run- can also be found in the Baltic languages, meaning "speech". In Lithuanian, runoti means both "to cut (with a knife)" and "to speak".[3] According to another theory, the Germanic root comes from the Indoeuropean root *reuə- "dig".[4] The Finnish term for rune, riimukirjain, means "scratched letter".[5] The Finnish word runo means "poem" and comes from the same source as the English word "rune"; it is a very old loan of the Proto-Germanic *rūnō* ("letter, literature, secret")  
+  The root run- can also be found in the Baltic languages, meaning "speech". In Lithuanian, runoti means both "to cut (with a knife)" and "to speak".[3] According to another theory, the Germanic root comes from the Indoeuropean root *reuə-* "dig".[4] The Finnish term for rune, riimukirjain, means "scratched letter".[5] The Finnish word runo means "poem" and comes from the same source as the English word "rune"; it is a very old loan of the Proto-Germanic *rūnō* ("letter, literature, secret")  
 
 beer barley  
 

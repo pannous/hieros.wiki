@@ -31,7 +31,7 @@ but not shell scallop skull σκληρός "hard" σκελετός σκέλλω 
 gar(ready) gären" Garum, Vinegar ⇔ a'gjar sour sauer @ jar < Arabic جَرَّة (jarra) < jaraf,ḡurf,√saraf "drink/liquid…" super-root > karaffe carafe  
 غُرْفَة (ḡurfa, “cup or dipper”, from غَرَفَ (ḡarafa, “to ladle”  
 slurp Schlürfen ⇔ aQua.phore  
-S-*-r-f :  
+S-*-r-f* :  
 𓋴 𓅨 𓂋 𓇋 𓈗 𓀁||drink  
 𓋴 𓏴 𓂋 𓇋 𓈗 𓏲 𓂧 𓆑 𓂻||drink  
 
@@ -40,7 +40,7 @@ sounds reasonable. If not related, the term was likely **enforced** by semitic/h
 
 # Downward sound change  
 In by far the most cases [[sound-change]] happens from high entropy to low entropy.  
-osteo < 𒄩𒀀𒀸𒊭   /ḫāssa/ bone  *h₃ésth₁ < Кость < 𓈎 𓋴 𓌟 qʳstwo  
+osteo < 𒄩𒀀𒀸𒊭   /ḫāssa/ bone  *h₃ésth₁* < Кость < 𓈎 𓋴 𓌟 qʳstwo  
 If an upstream word appears in the tree of related cognates, it has to be taken as a root form!  
 Especially if it is explicitly attested in the historic record (as is the case with Кость < 𓈎 𓋴 𓌟 qʳstwo )  
 

@@ -117,7 +117,7 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 [[𓌻]] möger > মগৰ mogor :  
 𓌻 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 | (collective n.) crocodiles | màrà < মগৰ mogor > ঘঁৰিয়াল ghõrial™  কুমীর kumir  
 
-𓃹 𓈖 𓆑 𓋳 | be joyful | sevinc sevmək sevinən +++  Turkic *seb- “to love, like” > la'heb (love)  𓄣[[𓍁]]𓌹𓌸𓌻  
+𓃹 𓈖 𓆑 𓋳 | be joyful | sevinc sevmək sevinən +++  Turkic *seb-* “to love, like” > la'heb (love)  𓄣[[𓍁]]𓌹𓌸𓌻  
 
 𒂼𒀀𒅆𒊏  ama-er2-ra "mourner" #amairrû  
 

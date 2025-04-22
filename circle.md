@@ -17,7 +17,7 @@
 𓂂 qurt 𓈎 𓂋 𓏏 𓂂 carved cavity 𒋛 𒇂 𒇄 see [[fruit]]  
 
 𓃉 𓋪 ⲕⲣⲓⲕⲟⲥ κίρκος kírkos, “circle, ring” cyclos 𓍶 κρίκος kríkos, “ring” (ri/ri swap)  
-𓃉 𓋪 Kreis *(s)ker- “to bend, turn” *ᵏwreyt- “to turn” ⇔ [[wend]] [[bend]]  
+𓃉 𓋪 Kreis *(s)ker- “to bend, turn” *ᵏwreyt-* “to turn” ⇔ [[wend]] [[bend]]  
 𓃉 𓋪 قُرْص qurṣ circle “disk” Kugel “pill” (plural أَقْرَاص ʾaqrāṣ) @ Arabic!  
 "no evidence that it might be borrowed." https://en.wiktionary.org/wiki/%D9%82_%D8%B1_%D8%B5#Arabic  
 
@@ -239,7 +239,7 @@ circolo (it) m, cerchio
 # curl cwrl : quirl
 𓌗 [[cord]] ⇔ Garn > yarn  
 [[𓎛]] hernia  
-𓎛 *kert- “to weave, twist together”  
+𓎛 *kert-* “to weave, twist together”  
 𓎛 crātis “wickerwork”.  
 
 completly eroded letter:  

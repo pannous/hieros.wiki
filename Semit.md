@@ -16,7 +16,7 @@ Semit < Semint ?
 5. shaman 𓋴 𓅓 𓀀  
 6. south? 𓋴 𓏃 𓈖 𓏏 𓊛  (exonym from anatolian, caucasian perspective)  
 7. semantic semiotic? (study of signs and symbols)  
-8. shem שֵׁם shém שׁ־ו־ם š-w-m *šim- *sim- اسم‎ ism, "name" [[𓂋 𓈖]] mund > [[mot]]  
+8. shem שֵׁם shém שׁ־ו־ם š-w-m *šim-* *sim-* اسم‎ ism, "name" [[𓂋 𓈖]] mund > [[mot]]  
 9. 𓀦 Semnite 𓋴 𓏠 𓈖 𓅂 𓀦 | emissaries | @ seminar
 10. 𓀦 Šemamu / Šemnamu 𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners 
 

@@ -7,4 +7,4 @@ The t of kata® is hidden in
 
 
 ᚺᚨᛁᛏᛖ haite 𐌷𐌰𐌹𐍄𐌰𐌽 haitan heissen  
-From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-European *key- (“to move, to impel”). Cognate with Ancient Greek κινέω (kinéō, “to set in motion, to arouse”), Latin cieō (“to set in motion, to summon”), Sanskrit च्यवते (cyavate, “to come forth, to fall down”), Albanian qoj (“to wake up”). Perhaps the original notion was "to summon", i.e. "to order someone to come" (cf. the parallel usage of English cite (“to summon (someone)”), from the cognate Latin root).  
+From Proto-Indo-European *key-d-, a dental extension of the root Proto-Indo-European *key-* (“to move, to impel”). Cognate with Ancient Greek κινέω (kinéō, “to set in motion, to arouse”), Latin cieō (“to set in motion, to summon”), Sanskrit च्यवते (cyavate, “to come forth, to fall down”), Albanian qoj (“to wake up”). Perhaps the original notion was "to summon", i.e. "to order someone to come" (cf. the parallel usage of English cite (“to summon (someone)”), from the cognate Latin root).  

@@ -2,7 +2,7 @@ scrape > carve Kerbe PIE √gerbʰ- “[[scratch]]” [[scrit]] [[script]] sharp
 
 cave  
 
-ŠAR 𒊬 šakar šahar •SCAR : [[scribe]]s! < [[graph]] γράφ < [[carve]] [[scrape]]  सब्ज़ sabz IE *sker- ‘cut’  
+ŠAR 𒊬 šakar šahar •SCAR : [[scribe]]s! < [[graph]] γράφ < [[carve]] [[scrape]]  सब्ज़ sabz IE *sker-* ‘cut’  
 
 فرح harf "letter" < ح ر ف ḥ-r-f  חָרַף ḥarap “to scrape, sharpen"  
 

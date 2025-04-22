@@ -32,7 +32,7 @@ time < tempora < zämpora [[𓊃]][[𓊪]][[𓊗]] > [[sambet]] zämän ዘመ�
 𓉔 𓂋 𓅱 𓇳 𓏤 | day, daytime | jHournaray jirom jourm joum  
 𓉔 𓂋 𓅱 𓇳 𓏤 | day, daytime | hRay > [[ray]]  
 
-𓊃 𓊪 𓊗 ⇔ 𓊗 𓊪 𓊃 *pażVd- Dravidian 𓆶 "time, sun, day, morning"  
+𓊃 𓊪 𓊗 ⇔ 𓊗 𓊪 𓊃 *pażVd-* Dravidian 𓆶 "time, sun, day, morning"  
 
 𓊃 𓊪 𓊗 | occasion, chance, venture, success, condition | ^^  
 𓊃 𓊪 𓊗 | (as in two TIMES a day) times, twice | zp>ps>fs fois في fi    -իցս -icʿs  

@@ -23,7 +23,7 @@ balt : black
 x 🆚 y  
 macro : micro  
 wahr : wrong ( via n micro negation)  
-hypo *h₃ewp “down”  : hyper *h₃ewp  “up, over”  
+hypo *h₃ewp* “down”  : hyper *h₃ewp*  “up, over”  
 caldus(warm) : cold  
 𓎛 𓎿 𓋴 𓊡 | cold | hotz @ Basque ( caldo:heat )  
 [[top]] : taboo  

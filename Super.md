@@ -33,7 +33,7 @@
 
 surplus  
 
-[[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-  
+[[𓌥]] ظُفْر ẓufr Zopferl > *θ̣upr-*  
 
 𐀁𐀠	ˢe-pi	επί	epi < super [[𐀁]]  
 
@@ -77,7 +77,7 @@ su-ut-saki
 𓌨 •car زیر zir 𒃻𒊏	šára ≠ sûr < super  
 sub | super | 𒉺𒅁𒇻 	šap-lu sub-low low(er)  
 hypo | hyper  
-hypo *h₃ewp “down”  | hyper *h₃ewp  “up, over” =>  𒄷𒉿𒀊𒉺𒀸 huwappa- Übel 1. over date 2. down ⇔ hop  
+hypo *h₃ewp* “down”  | hyper *h₃ewp*  “up, over” =>  𒄷𒉿𒀊𒉺𒀸 huwappa- Übel 1. over date 2. down ⇔ hop  
 
 𓌨 under:care ⇔ 𓌨 𓂋 𓊨 𓏏 𓉐 𓁷 𓏤 supervision ˢüberstellt  
 
@@ -128,7 +128,7 @@ Jumper Jumbo < •TCMPAR
 𒆷𒇻 	la-lu  
 𒆷𒇻 	exuberance, plenty  
 
-βαρύς barús, “heavy” => s'bar > *swer- “heavy, grave, serious” schwer ⇔ super ?  
+βαρύς barús, “heavy” => s'bar > *swer-* “heavy, grave, serious” schwer ⇔ super ?  
 
 [[great]] < gravitu < 𒆏𒌅 kab-tu [[capital]] ⇔ [[super]]™  
 

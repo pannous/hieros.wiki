@@ -44,7 +44,7 @@ HAND 汉汗 < KANTE > [[𒋗]] qātu 𒋡𒌅  qa-tu > get > ᵍyòud ㄡ又 > y
 HAND 汉汗 < KANTE < 𒋡𒌅  qaⁿtu QVANT > quant, count 𓋴[[ante]]?  ⇔ (ge)wend wink  
 HAND 汉汗 < KANTE > 𒂵𒋾 qá-ti Quaddeln  
 HAND 汉汗 < KANTE > kàn 看 gani ku.kan gucken  
-HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त hásta < *ȷ́ʰásta *ǵʰés-to- Geste  
+HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त hásta < *ȷ́ʰásta* *ǵʰés-to-* Geste  
 
 𔐰 child Göre ⋍ 𓂧 χειρό  
 𔐱 child Kind ⋍ 𓂝 Kante  
@@ -96,7 +96,7 @@ PUNCH [[5]] ㄆㄡ攵攴 𐍆𐍂𐌰𐌿𐌾𐌰 vs
 
 # Geste ⇔ Gast ⇔ ghost ?  
 PIE √ǵʰós-to- “hand”  
-हस्त hasta from Proto-Indo-Iranian *ȷ́ʰástas Doublet of हस्त (hast), a tatsama.  
+हस्त hasta from Proto-Indo-Iranian *ȷ́ʰástas* Doublet of हस्त (hast), a tatsama.  
 
 # ǵʰós-to ⇔ •to-gos dast ?  
 
@@ -105,7 +105,7 @@ PIE √ǵʰós-to- “hand”
 
 # hide @ hand  
 𓇋 𓏠 𓈖 | secret, conceal, hidden, hide | 𐌲𐌰𐌿𐌼𐌾𐌰𐌽 gaumjan gaumijaną Turkish gömmek  העלים he'elím  
-𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-*  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ  
 𓇋 𓏠 𓈖 𓅆 | Amun |  

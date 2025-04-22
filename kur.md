@@ -64,7 +64,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓐍](𓐍)[𓇳](𓇳) KurRad 𐀏𐃏𐀤𓊕〇 Kreis 𒄥 kurru كُرَة kura@AR! кура کره kore Gyros şar chariot > 𐃏 ROTA/[Ratha](Ratha)  
 [𓐍](𓐍)[𓇳](𓇳) Circle Kugel 𒄥 GUR गोला golyó គោល kool ку́ля f kúlja 구 gu globus globula ⇔ ball  
 [[𓂂]] khorᵗ 𓈎 𓂋 𓏏 𓂂 խորշ xorš חור khor соҡор carved cavity  
-[[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 | testicles |  ყვერი q̇veri კვერცხი ḳvercxi კუერცხი ḳuercxi  *ḳwerc₁x- 𓎛 𓌳 𓄿 𓆇 ?  
+[[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 | testicles |  ყვერი q̇veri კვერცხი ḳvercxi კუერცხი ḳuercxi  *ḳwerc₁x-* 𓎛 𓌳 𓄿 𓆇 ?  
 [[𓆇]] ⋍ [[𓌨]] 𓂋 𓅱 чуурга çuurga@Tuvan  carreg@Welsh  
 [[𓊖]] ⇔ 𓌨 𓂋 𓅱 𓀀 𓏥 men | Kurio, Kurd @ Kur …  
 [[𓊘]] granary 𓍲 𓏌 𓏏 𓊘 šurt < court [[guard]]  
@@ -91,7 +91,7 @@ growth,height ⇨ mountain,hill,city,land⇨culture,court,work𓂓⇨...
 [𓊋](𓊋) court curved corner ⇔ 𓀄 [cover](cover)  
 [𓉬](𓉬) court/Kadi  
 [𓆣](𓆣) occur < 𓂻 gir, קָרָה kará @Hindu < 𓐍𓊪𓂋𓂋𓆣 scarab 𓆫 scorpion, 𓆣 𓐍𓊪𓂋𓂋 scarab'en > happen  
-[𓆣](𓆣) krabbeln, graben, carve, grave գերեզման  ɡɛɾɛzman > *h₂éryeti > arable  
+[𓆣](𓆣) krabbeln, graben, carve, grave գերեզման  ɡɛɾɛzman > *h₂éryeti* > arable  
 [[𓍅]] Gruft 𓐍𓏏𓂷 ⇔  
 [𓊔](𓊔) carne 𓉓 খানা ⋍ food caro “flesh” 𓈎𓋴𓌟 (bones) red 𓂋 ⇔ 𓂋 corn kern grain 𓇤 𓈒 𓇠 [[3]] 𓌽 gerste  
 [𓇤](𓇤) cairn [𓊎](𓊎) to [[secure]] grain in [[𓊘]] grainery  

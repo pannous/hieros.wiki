@@ -6,7 +6,7 @@ nome: 󳣁 󳣂 󳣉 󳣁 󳣂 󳦂 󳦃 󳦇
 𓃥 [[jackal]] [[fox]] [[dog]] 𓃡  
 
 𓃧 #wpj wolf Welpe  
-𓃨 #wpj-wꜣwt 𓌈𓃧 white wolf ⇔ *wĺ̥kʷos lykos  
+𓃨 #wpj-wꜣwt 𓌈𓃧 white wolf ⇔ *wĺ̥kʷos* lykos  
 
 ديب  dīb Dieb ⇔ Räuber = [[fox]]  
 דאבא de’vā’ devil?  < זְאֵב  (z'év) ⇔ Schäfer?  
@@ -42,7 +42,7 @@ Gilaki: ورگ (varg) FOX
 Hungarian: farkas (hu) FOX  
 Latgalian: vylks FOX  
 Greek: λύκος lúkos "Licht"  
-PIE: *wĺ̥kʷos peculiar wĺ̥kʷ => wĺ̥p Welpe wolf  
+PIE: *wĺ̥kʷos* peculiar wĺ̥kʷ => wĺ̥p Welpe wolf  
 Luwian: 𒌑𒇷𒅁𒉌𒅖	/úlipnis/  
 Latin: lupus (la) ^^ / Läufer  
 Esperanto: lupo  
@@ -100,13 +100,13 @@ Räuber = lion/fox ⋍ Bär
 Armenian: արջ (hy) (arǰ) ⋍ Arian=Lion ƒ <  
 Aromanian: ursâ f < ἄρκτος f (árktos) !  
 
-*wĺ̥kʷos ⇔ Ulk ⇔ lustige List [[fox]]  
+*wĺ̥kʷos* ⇔ Ulk ⇔ lustige List [[fox]]  
 
 
 𓃢 𒁇𒁀𒊒 	bar-ba-ru ⇔ humbaba 𒄷𒉿𒉿 𒄷𒌝𒁀𒁀 Huwawa  ⇔ Bes 𓁲  
 
 # white, silver, gray  
-*wĺ̥kʷos lykos "wolf" ⇔ welk, light  
+*wĺ̥kʷos* lykos "wolf" ⇔ welk, light  
 
 # greed, lunch & hunger  
 𒅗𒌅𒊭𒁇𒁀𒊒 	ka-rur-tu ša bar-ba-ru  

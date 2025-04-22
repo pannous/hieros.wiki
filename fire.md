@@ -60,12 +60,12 @@ Tűz > தீ thee   തീ t̪iː => tee chai? ⇔ ot hot 火 (p)huǒt thài-i�
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  [[doubling]]  
 
 Proto-Indo-European *gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma) < péh₂wr̥  
-Proto-Indo-European *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti) ⇔ fire  
+Proto-Indo-European *wer-* “to burn”, Hittite  (warnuzi) Slavonic варити (variti) ⇔ fire  
 
 𓈎 𓂋 𓂋 𓊮 | fire (pottery), broil (food) | grill / garen / kocher ⇔ kuchen ⇔ cook ⇔ ceramik !!  
 𓈎 𓂋 𓂋 𓍔 | fire (pottery), broil (food) | qur@Thai  qvire > fire  
 
-*[[Ge]]feuer > gʷʰer >  *wer- “to burn” warnuzi варити variti  
+*[[Ge]]feuer > gʷʰer >  *wer-* “to burn” warnuzi варити variti  
 *gʷʰer.ma charm = PIE for warm  
 charm = Semitic for warm  
 

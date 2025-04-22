@@ -18,7 +18,7 @@
 --  
 𓍋 𓅓 𓂋 𓅁||sick man, displeasing|√mur 𓏱  mortal > mal  
 𓍋 𓅓 𓂋 𓅪||(adj.) sick, ill, diseased, painful| √mur 𓏱  mortal > mal misere! +++  
-𓍋 𓅓 𓂋 𓅪||pain, ailment|*mer*-vål / Schmerz / wimmer… ? / mere /  
+𓍋 𓅓 𓂋 𓅪||pain, ailment|*mer*-vål* / Schmerz / wimmer… ? / mere /  
 𓍋 𓅓 𓂋 𓅪  𓄣 𓏤 𓈖||sorry for|mercyful +++  
 𓍋 𓅓 𓂋 𓅪  𓈖||painful to|√mourn Schmerz smertefull 𓏱 √MAL  مُؤْلِمٌ muʾlimun  
 𓍋 𓅓 𓂋 𓏏 𓅪  𓏥||pains←|√mourn Schmerz smertefull 𓏱 √MAL maulen maō:猫矛  

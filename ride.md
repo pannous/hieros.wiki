@@ -17,7 +17,7 @@ ride ⇔ Reck reçeᵇ ⇔ ridge rigga rig (“to rig a horse”) rüsten@Ross h
 𒊏𒅗𒁍 	ra-ka-bu reçe ⇔ ride  
 𒊏𒅗𒁍 	mount, to ride  
 ⇔  
-𒊏𒅗𒋢 	ra-ka-su  Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”  
+𒊏𒅗𒋢 	ra-ka-su  Germanic *rik-* “to bind” PIE  *rign-, *reyg-* “to bind”  
 𒊏𒅗𒋢 	to bind  ☑  
 
 

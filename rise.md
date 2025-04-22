@@ -62,7 +62,7 @@ causative form:
 𓅱 𓃀 𓈖 𓇶 ⇔ 𓅱 𓎼 𓃀 𓇶 •exponder ⇔ expand ?  
 
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | огрев ogrev +++ *grěvъ* “shining, warmth” => изгрев izgrev “sunrise” ⇔ огрева  
-𓅱 𓎼 𓃀 𓇶 | rise (of sun) | mugvayn ➙ Morgen PIE  *merkʷ- “to blink, twinkle”  
+𓅱 𓎼 𓃀 𓇶 | rise (of sun) | mugvayn ➙ Morgen PIE  *merkʷ-* “to blink, twinkle”  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | amanecer … 𓃀 𓇶  Latin mane “morning”  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | •µ.g.b.® macheo@Swahili Antonym: machweo مَغْرِب maḡrib [[west]] vs [[east]]  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | •µ.g.b.® ⇔ kauṃ-parki @Tocharian ᎧᎸᎬ kalvgv  

@@ -17,8 +17,8 @@
 𒍝𒈽 šuba 𒍝𒈹 	šuba₂	sauber pure; clear; bathed  
 
 
-𒈲 sír < 𒈴 girₓ ≈ Kar (snake) 𒈲·𒆳 *kŕ̥miš  𓎡 𓄿 𓂓 𓏤 𓆙 worm  
-𒈴 gir/muš *kŕ̥miš  𓎡 𓄿 𓂓 𓏤 𓆙  
+𒈲 sír < 𒈴 girₓ ≈ Kar (snake) 𒈲·𒆳 *kŕ̥miš*  𓎡 𓄿 𓂓 𓏤 𓆙 worm  
+𒈴 gir/muš *kŕ̥miš*  𓎡 𓄿 𓂓 𓏤 𓆙  
 𒈲 muš ≈ 𒈦 MAŠ mas more مار mâr "serpent"  
 𒈦 MAŠ ≈ 𒈲 muš in 𒈦𒆕𒎌 "serpent" ≈ حَنَش ḥanaš ⇔ змия zmija  
 
@@ -31,7 +31,7 @@ SÍR 𒁍 serpent 𒋤 [[𒈲]] 𒉽𒀸𒑓 AŠ.PAB.BAN2 𒉽𒍗𒑓 PAB.BAD�
 UŠUM 𒍘 serpent / natter  𒀸𒌇𒍗  (𒀸 aš/una 𒌇 du 𒍗 uš/bad )  
 
 𒋛𒊒 	si-ru serpent #šerah  
-𒋛𒊒 	snake ⇔ nerah ⋍ nirah < *neh1-tr-ah2 natter  
+𒋛𒊒 	snake ⇔ nerah ⋍ nirah < *neh1-tr-ah2* natter  
 
 # bent  
 Serpent ⇔ [[bend]] etymology obvious  

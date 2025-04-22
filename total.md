@@ -3,7 +3,7 @@
 𓈋 [[toTal]]ity dual tot[[all]]
 
 [[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ "total"  
-[[𓎟]] = [[𒆕]] kali *kéh₂ilos *h₂el- [[all]]
+[[𓎟]] = [[𒆕]] kali *kéh₂ilos* *h₂el-* [[all]]
 [[𓎟]] ⲟⲩⲟϫ ↔ ⲟⲩϫⲁⲓ 	to be whole 
 𓏏𓎟 ⲧⲟⲩϫⲟ , ⲧⲟⲩϫⲉ	#toujo	 	make whole, save
 
@@ -69,7 +69,7 @@ total end result finish =>
 https://en.m.wiktionary.org/wiki/Reconstruction:Proto-Germanic/dawjaną death töten  
 https://en.m.wiktionary.org/wiki/Reconstruction:Latin/tuto extinguish  
 
-from tōtus “all, whole, entire”, of unknown origin. Perhaps related to Oscan 𐌕𐌏𐌖𐌕𐌏 (touto, “community, city-state”, Umbrian 𐌕𐌏𐌕𐌀𐌌 (totam, “tribe”, acc.), Old English þēod “a nation, people, tribe”, from Proto-Indo-European *tewtéh₂ “people”. More at English Dutch, English thede.  
+from tōtus “all, whole, entire”, of unknown origin. Perhaps related to Oscan 𐌕𐌏𐌖𐌕𐌏 (touto, “community, city-state”, Umbrian 𐌕𐌏𐌕𐌀𐌌 (totam, “tribe”, acc.), Old English þēod “a nation, people, tribe”, from Proto-Indo-European *tewtéh₂* “people”. More at English Dutch, English thede.  
 
 ⇔ moribund mortals = man  
 ⇔ totem clan titles  

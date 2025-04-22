@@ -13,7 +13,7 @@ scrape ⇔ [[𓆣]] scarab [[shape]] [[create]]
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | ξύω !  
 𓎡 𓂋 𓊪 𓂷 𓂡 | scrape | raspar raspeln [[permuted]]  
 
-𒊬 ŠAR šakar šahar •SCAR : [[scribe]]s! < graph γράφ < [[carve]] [[scrape]] सब्ज़ sabz IE *sker- ‘cut’  
+𒊬 ŠAR šakar šahar •SCAR : [[scribe]]s! < graph γράφ < [[carve]] [[scrape]] सब्ज़ sabz IE *sker-* ‘cut’  
 
 𒋦 SUḪURᵖ scrape > scher schab 𒈰 sub₅ shave (sheep Schafe) 𒋗𒄿	 šuᵖi סַפָּר sapár	 barber  
 𒋦 SUḪURᵖ carp ⇔ [[carve]]  
@@ -34,7 +34,7 @@ scrape ⇔ [[𓆣]] scarab [[shape]] [[create]]
 [[𓄡]] scrotum ⇔ corpus (body scraped from clay) 𓎡 𓂋 𓊪 𓂷 𓂡  
 
 karab ⇔ katab [[cut]]ab  
-Semitic *katab- "to prick, cut, scratch, scrape", secondary: kitab  
+Semitic *katab-* "to prick, cut, scratch, scrape", secondary: kitab  
 
 scrape away  
 𓎡 𓆑 𓂡 | strip away (of sail), clear (of sky), gather (flowers) |  Finnish: kirkas  

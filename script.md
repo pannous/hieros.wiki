@@ -1,6 +1,6 @@
 # script ⇔ [[scrit]] [[writ]] scratch scrape
 
-𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker- ‘cut’ 𒊬𒌑 •script  
+𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker-* ‘cut’ 𒊬𒌑 •script  
 𒅆𒋛𒀀 ši-ṭir šcriṭir inscribed  
 
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt  

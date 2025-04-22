@@ -78,7 +78,7 @@
 տորգ torg, “wooden framework“ => [[door]]? [[dura]] (holz ist geduldig）  
 dar̂va “tar” slavic  
 dȇrvo tree (as plant) wood, twig, trunk Synonyms: *xvojь, *xujь* Alternative  *drъvo*  
-truncate tree-cut *twerḱ- “to cut” σάρξ sárx  
+truncate tree-cut *twerḱ-* “to cut” σάρξ sárx  
 [[Turk]]? torque tear  
 
 Tree 𓂧 𓄿 𓃀 𓆳 [Traube](fruit) tropf trophe 𒋫𒊒𒌒𒍣 ta-ru-up-zi /tarupzi/ “collect“ [[tragen]] trap tarp ⇔ trip troop  

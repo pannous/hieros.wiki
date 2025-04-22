@@ -22,7 +22,7 @@ Akk. 𒂊𒁁𒌅 	e'be-ṭu ebēţu ‘bind’   (𒁁 Bein [[𓃀]] )
 ⇔   𒂊𒁉𒄷 	e-bi-ḫu a rope or girdle  
 
 
-𓅡𓎡𓀀 Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ- peg pick => spike  
+𓅡𓎡𓀀 Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ-* peg pick => spike  
 baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτρον (báktron, “staff, walking stick”). Related to beak.  
 
 पाशयति pāśáyati  
@@ -78,7 +78,7 @@ bind ⇔ [[cord]]
 𒋆𒋢 	binding, bond, knot  
 
 
-𒊏𒅗𒋢 	ra-ka-su #rakāsu rik𐍃 Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”  
+𒊏𒅗𒋢 	ra-ka-su #rakāsu rik𐍃 Germanic *rik-* “to bind” PIE  *rign-, *reyg-* “to bind”  
 𒊏𒅗𒋢 	to bind  ⇔ 𒆟	re-keš₂	kešed ᵏʔasara أَسَرَ  
 ⇔  
 𒊏𒅗𒁍 	ra-ka-bu rück-up riggaᵇ (“to rig a horse”)  

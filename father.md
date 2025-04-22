@@ -39,7 +39,7 @@ distinguished aita from Väter.
 
 𐎱𐎡𐎫𐎠 p-i-t-a /pitā/  
 
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man”  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas* “man”  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn ⇔ person pêre pria @ Malay  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | #ṯay πата ata ⇔ [[father]]  
 𓆤 boss  

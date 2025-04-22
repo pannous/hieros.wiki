@@ -26,7 +26,7 @@
 
 𓋴 𓄝 𓏏 𓀜 | shoot, throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) | ⇔ [[𓄝]] [[𓌕]]  
 𓋴 𓄝 𓏏 𓌕 𓂡 | shoot, throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) |  
-𓋴 𓄝 𓏏 𓀜 | throw | chetañ *kat-yo- @ Celtic  
+𓋴 𓄝 𓏏 𓀜 | throw | chetañ *kat-yo-* @ Celtic  
 
 𒍣 𒁍 se-sir s'throw  
 

@@ -16,5 +16,5 @@ Vest is a strong root for clothing:
 
 𓇋 𓆑 𓂧 𓊌 𓋳 | cloth | bast > ပိတ် pit > ƒtha Faser vest Westen Flusen ⋍ cloth  
 
-waš- (to dress up) [IE *wes- (to dress), Hittite weš-, waš-] fashion √vest  
-owašša- (to dress) [IE *wes- (to dress), Hittite wašanzi- (they dress)] √ vest  
+waš- (to dress up) [IE *wes-* (to dress), Hittite weš-, waš-] fashion √vest  
+owašša- (to dress) [IE *wes-* (to dress), Hittite wašanzi- (they dress)] √ vest  

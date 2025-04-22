@@ -122,7 +122,7 @@ sarit ⇔ šastrī
             Ancient Greek: στίζω (stízō)  
     *(s)téyg-e-ti  
         Proto-Indo-Iranian: *táyǰati*  
-            Proto-Indo-Aryan: *táyȷ́ati  
+            Proto-Indo-Aryan: *táyȷ́ati*  
                 Sanskrit: तेजते (téjate)  
         Proto-Italic: *steigō[5]  
             Latin: (īn-)stīgō  
@@ -130,7 +130,7 @@ sarit ⇔ šastrī
         Proto-Germanic: *stikaną*  
     *(s)téyg-os ⋍ *(s)téyg-es-os  
         Proto-Indo-Iranian: *táyǰas*  
-            Proto-Indo-Aryan: *táyȷ́as  
+            Proto-Indo-Aryan: *táyȷ́as*  
                 Sanskrit: तेजस् (téjas)  
     *(s)tig-tó-s  
         Proto-Indo-Iranian: *tiktás*  
@@ -147,7 +147,7 @@ sarit ⇔ šastrī
                 Old Persian: 𐎫𐎡𐎥𐎼 (t-i-g-r /tigra/)  
     *(s)téyg-yōs ⋍ *(s)tig-is-és  
         Proto-Indo-Iranian: *táyǰyas*  
-            Proto-Indo-Aryan: *táyȷ́yas  
+            Proto-Indo-Aryan: *táyȷ́yas*  
                 Sanskrit: तेजीयस् (téjīyas)  
             Proto-Iranian: *táyǰyah[7]  
                 Middle Persian: [script needed] (tyc /tēz/)  

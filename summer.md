@@ -10,7 +10,7 @@
 
 𒆥𒋢 	qe-suᵐᵃ qesu[[ma]]  
 𒆥𒋢 	qe-su קַיִץ qáyiṣ “summer; heat” +++  
-𒆥𒋢 	qe-taᵐ ܩܲܝܛܵܐ qayṭa קיטא  ⇔  *ḳayč̣- “hot; summer” قَيْظ qayẓ קֵיטָא qēṭā ⇔ 𓐍 𓏏 𓊮 | fire | ቃጥሎ ḳaṭlo +++  
+𒆥𒋢 	qe-taᵐ ܩܲܝܛܵܐ qayṭa קיטא  ⇔  *ḳayč̣-* “hot; summer” قَيْظ qayẓ קֵיטָא qēṭā ⇔ 𓐍 𓏏 𓊮 | fire | ቃጥሎ ḳaṭlo +++  
 
 𒅖 kuš7 𒆥𒋢 #qēşu (ge)hitze "summer"  
 

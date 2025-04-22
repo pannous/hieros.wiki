@@ -13,4 +13,4 @@ Crossed fingers / negating hand in
 𔐤	 na| 𔗐 	ni|𔓵 	ni₂|𔐽 	ni₃|𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
 
 𓈖 𓉔 𓅪 𓈒 𓏥 | some, a little, a few | nonulli !  
-𓈖 𓉔 𓅱 𓅪 | loss | नष्ट naṣṭa  𐬥𐬀𐬱𐬙𐬀 našta നഷ്ടം naṣṭaṁ √*neḱ- ( naṣṭ ≈ lost 𓈖 NL)  
+𓈖 𓉔 𓅱 𓅪 | loss | नष्ट naṣṭa  𐬥𐬀𐬱𐬙𐬀 našta നഷ്ടം naṣṭaṁ √*neḱ-* ( naṣṭ ≈ lost 𓈖 NL)  

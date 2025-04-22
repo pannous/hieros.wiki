@@ -26,7 +26,7 @@ ment > mes > 𒌆	umuš (fore)thought, plan(ning); understanding; instruction; c
 𓂟 𓈖 𓅘 𓎛 𓇱 = 𓏠 𓈖 𓎛 𓈒 𓏥 | wax | मोम momⁿ موم мом մոմ 蜜蜡  
 
 
-[[𓁹]] 𒈠𒈾𒀀𒋾	manāti "see"   𔖫𔐤𔓷	 •mana(ha) Proto-Anatolian *manā- PIE √mn-eh₂- ?  
+[[𓁹]] 𒈠𒈾𒀀𒋾	manāti "see"   𔖫𔐤𔓷	 •mana(ha) Proto-Anatolian *manā-* PIE √mn-eh₂- ?  
 
 𓂋 el-man-da el-man-ti 	al'menta(l)	"think" 𒂖𒌋𒌋𒁕;𒂖𒌋𒌋𒋾;𒌌𒈠;𒂖𒈠; ul-ma lma-; el-ma;  
 𓂋 almond ⇔ 𓂋 𓐍 𓏜 reckon  
@@ -54,7 +54,7 @@ ment > mes > 𒌆	umuš (fore)thought, plan(ning); understanding; instruction; c
 
 
 # [[manner]]  
-Latin suffix -menta in collective nouns like armenta “herd, flock”. Latin -menta is from Proto-Indo-European *-mn̥teh₂ (*-mn̥ + *-teh₂).[1]  
+Latin suffix -menta in collective nouns like armenta “herd, flock”. Latin -menta is from Proto-Indo-European *-mn̥teh₂* (*-mn̥* + *-teh₂).[1]  
 
 instrument, medium, or result of; e.g. monumentum  
 
@@ -63,8 +63,8 @@ instrument, medium, or result of; e.g. monumentum
 -მენდს -mɛnds rare verb suffix -(in-the-)manner  
 
 [[𓀀]] man https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/-mn%CC%A5 ⇔ -μᾰ [[ma]]  
-*-mḗn (< **-mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).  
-*-mō (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
+*-mḗn* (< **-mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).  
+*-mō* (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
 
 
 ### 𓄣𓏤 heart.ek > -artig (adjective suffix)  

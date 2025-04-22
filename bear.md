@@ -23,14 +23,14 @@ AlPheratz (al-faras) horse @ Pegasus
 𓍖 𓊌 ⲃⲁⲣⲟⲥ ⇔ πῠρός πέτρα pétra πῦρ 𒌨𒁉𒌅 ur-bi-tu ⇔ [[dense]]  
 
 ⲃⲁⲣⲟⲥ 	 🇬🇷 weight, burden, load, heaviness  
-βαρύς barús baryo “heavy” => s'bar schwer *swer- “heavy, grave, serious”  ⇔ super ?  
+βαρύς barús baryo “heavy” => s'bar schwer *swer-* “heavy, grave, serious”  ⇔ super ?  
 
 𒁀 ⲃⲁⲣⲟⲥ ⇔ Barren bar 𒁇  
 
 𒄖𒁀𒊒 	gu-ba-ru (copper) bar  
 𒄖𒁀𒊒 	(metal) bar, ingot  
 
-𓄿 𓍿 𓊪 𓀋 | load | a'товар à top'ar <<++? > بار bar bare *bʰer- [[bear]] ппар p̄ar բեռ beṙ φόρημα phórē  
+𓄿 𓍿 𓊪 𓀋 | load | a'товар à top'ar <<++? > بار bar bare *bʰer-* [[bear]] ппар p̄ar բեռ beṙ φόρημα phórē  
 
 𒁀𒁀𒇻 	ba-ba-lu | bring, leader, to carry | √ bear  
 𒌑𒁉𒇻 ú-bi-lu ü-bearu bring over  
@@ -120,7 +120,7 @@ pipišša- (to give) [Hittite pai-]  ^^
 𓅷 𓈍 𓂝 𓆱 𓏥 | weapon bearer |  
 
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn ⇔ person pêre pria @ Malay  
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man”  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas* “man”  
 < pariō “to spawn, to beget”  
 
 

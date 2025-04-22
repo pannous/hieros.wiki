@@ -2,7 +2,7 @@ a¬ À- AT < [[𒀜]] ANTE < 𓂜  հանդի hɑntʰi < [[CONTRA]] [[𒈾]][[�
 
 𒀸 ãš ≈ ans < 𓈖 𓏏 ante  
 
-[[𓏅]]𓈖𓏏 front [[Kante]] > *h₂ent > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí, ⲁⲑ 𓂜 𒀭𒋫 AN.TA (upper)  
+[[𓏅]]𓈖𓏏 front [[Kante]] > *h₂ent* > ḫant > Sanskrit ánti, Latin [[ante]], Greek antí, ⲁⲑ 𓂜 𒀭𒋫 AN.TA (upper)  
 
 𒀭 AN ante in 𒀭𒉌 an.niᵏ ante'I [[ego]] me man moon 𒀭  
 𒀭 AN ante in 𒀭𒌫 ant.UR₂ einder "horizon"  

@@ -19,7 +19,7 @@
 𓂋 𓈖  名 	meŋ míng (wegen 𓂋 Mund)  
 𓂋 𓈖  rememnon ⇔ remember  
 
-𓂋 𓈖  ism (latin os + mn ) *šim- Proto-Afroasiatic *sim- "name" [[semit]]  
+𓂋 𓈖  ism (latin os + mn ) *šim-* Proto-Afroasiatic *sim-* "name" [[semit]]  
 
 # The honorary conventions to add 𓇳 behind the name was not recorded by Greeks:  
 𓊽 ˢtojdh in 𓇳𓊽𓆑 Ῥατοίσης Rá-toises Rhatoisēs Radjedef 𓇳𓊽𓆑 Djed-f-re Djedefre (modern)  

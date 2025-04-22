@@ -6,8 +6,8 @@ ist c'est esse [[sein]] ⇔ heissen ᚺᚨᛁᛏᛖ haite 𐌷𐌰𐌹𐍄𐌰�
 
 ἔτῠμος étumos, “true, real” ἐτεός eteós, “true” etymology  
 
-PIE  *set- (“stable, true”)  
-PIE  *h₁sónts *h₁es- (“to be”)  
+PIE  *set-* (“stable, true”)  
+PIE  *h₁sónts* *h₁es-* (“to be”)  
 
 [[Alphabetic-Change]] of [[ε]] < s combines all forms, alternatively but disprefered ἐτ ⋍ est via [[τ]]  
 

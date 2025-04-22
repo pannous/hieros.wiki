@@ -60,7 +60,7 @@ Treiben < 𓃒 [[Taur]][[ben]]
 𓐍 𓂋 𓊪 𓂥 | drive (cattle), lead | carry < [[carpe]]  
 
 𓎛 𓅱 𓀜 | drive off (cattle) | hw! hu! hau! hüh! chase off hw!  
-𓎛 𓀝 𓀜 | drive in, gather (crops) | ⇔ Heu holen haul *kelh₁- (“to call, cry, summon”)  
+𓎛 𓀝 𓀜 | drive in, gather (crops) | ⇔ Heu holen haul *kelh₁-* (“to call, cry, summon”)  
 
 𓍚 𓀜 | drive (cattle), drive away, ward off, oppose, repel |  
 

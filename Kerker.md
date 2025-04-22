@@ -25,7 +25,7 @@ cárcere carcere কারাগার karagar کاراگار kārāgār  சி
 [[𒂡]] šir₃ | bind | zerren syr… 𓍿𓊃 <  gir₁₁ 𒆟 [[kur]]  
 [[𒋢]]𒂡𒂡 /šeršer/ “chains“ @ Kerker  
 [[𒉠]]𒂡𒂡 /šeršerratu/ “chains”  
-[[𓆙]] 𓎡 𓄿 𓂓 𓏤 𓆙 𒄈𒈲 •ĝiri₂muš *kŕ̥miš worm kermi @ [[Kerker]] Kar > 𒈴 girₓ > 𒈲𒉿 ṣer serpent  
+[[𓆙]] 𓎡 𓄿 𓂓 𓏤 𓆙 𒄈𒈲 •ĝiri₂muš *kŕ̥miš* worm kermi @ [[Kerker]] Kar > 𒈴 girₓ > 𒈲𒉿 ṣer serpent  
 
 𒄯 ḪAR 𒄑𒄯𒄯 [[circle]] 𒄯𒎌 ḪAR.MEŠ harness 𒂡 ḪIR šir₃ 𒆟 gir₁₁ girth  "rings" "bracelets"  
 𒄯 ḪAR ʰur₅ Hure whore чура čura kurwa "maid, female slave" ⇔ enslave, imprison 𒄯 KÍN confine 𓀏 ⇔  

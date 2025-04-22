@@ -23,7 +23,7 @@
 
 
 ⲙⲟϩ 	 	m. nest, brood of young, *MNəst* ⇔ Mose  
-ⲙⲁϩⲟⲩⲁⲗ , ⲙⲁϩⲃⲁⲗ 	 m. nest, dove-cot, *MNest-o-Gal  
+ⲙⲁϩⲟⲩⲁⲗ , ⲙⲁϩⲃⲁⲗ 	 m. nest, dove-cot, *MNest-o-Gal*  
 
 
 

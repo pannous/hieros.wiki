@@ -94,7 +94,7 @@ A similar related sign 𓊖 to city 𓊕 is less ubiquitous and less stable but 
 [[𓊕]] town [[𓈇]] tawi ظوحي tawahi (suburb)  
 [[𓊕]] town / Dorf as lesser settlement:  
 田儿	tiár field  
-*trab-, *treb- (“room, dwelling, settlement”). Cognate with Latin trabs (“beam, rafter, roof, vessel”), Lithuanian trōbà (“farmhouse”), Welsh tref (“town, home”), Albanian trevë (“country, region, village”).  
+*trab-, *treb-* (“room, dwelling, settlement”). Cognate with Latin trabs (“beam, rafter, roof, vessel”), Lithuanian trōbà (“farmhouse”), Welsh tref (“town, home”), Albanian trevë (“country, region, village”).  
 
 龟 turtle guiʳ 黾 ≈ frog in bronze script ⇔ dian 田	tián 田儿	tiár 𓄛 Tier ⇔ 𜏏	tar [[kar]] 𐘾  
 甲 jiǎʳ  

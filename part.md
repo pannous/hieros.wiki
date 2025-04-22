@@ -1,4 +1,4 @@
-IE *part- 'to divide' > separate ⇔ [[break]]  
+IE *part-* 'to divide' > separate ⇔ [[break]]  
 
 [[𒁁]] bař / BÀD ⋍ [[𓄋]] part 𓄋𓊪𓏲𓏏𓏴𓀁 open  
 [[𒄬]] bur₈ buru₈ buruˢ pars buru™ part  

@@ -325,7 +325,7 @@ During the amost four millenia in which egyptian hieroglyphics where in use, sur
 3 cird [𓐍](𓐍)[𓏏](𓏏) ⲅϯ thirdh 𐎘𐎍𐎘 shams ϣⲟⲙⲛ̄ⲧ 山𓈉 some/amount  
 4 ƒeaThDur  [[𓇋]][[𓆑]][𓂧](𓂧) ЧⲦⲞⲞⲨ 𓆑𓂧𓅱 четꙑре četyre < quartēr/qvrth [𓊖](𓊖)𓏴  
 5 phntiu? [𓏆](𓏆)[𓈖](𓈖)[𓏏](𓏏) qvind 𓇼𓂭point 5th χoit 𓂧𓇋𓏏 [sic] khamsa@Arab [[ϯ]]ⲟⲩ  𓎼𓈖𓄡𓏏𓇼  
-5 (pen)ⲧⲓⲟⲩ 𓏏𓅱𓂻 tʊŋŋa 𒌅𒆪 *tu-ku punj ⋍ tunj  
+5 (pen)ⲧⲓⲟⲩ 𓏏𓅱𓂻 tʊŋŋa 𒌅𒆪 *tu-ku* punj ⋍ tunj  
 6 sis	[[𓋴]][[𓇋]][[𓋴]] ⲥⲟ[[ⲉ]]	ⲥⲟⲟ[[ⲩ]] cooyg@[coptic](coptic)		greek:shexa	 𒐋 šeššet@Akkad  seta@Arab  
 7 sevHwn [[𓋴]][[𓆑]][[𓎛]][[𓅱]]	 ϣⲁϣϥⲉ svᵗšve 	greek:sebta? 七 qība seba@Arab ßevḪvn 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 sephthen: sebt/cept 𓁶  
 8 ach.many [[𓎛]][𓏠](𓏠)[𓈖](𓈖)[[𓅱]] < восьмой ⋍ bosmony ϣⲙⲟⲩⲛ 八丷♉𓃾𐂍 ثَمَانِيَة ṯamāniya ṯ⋍f! 'samānā@Akkad  
@@ -484,7 +484,7 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 5 chanith 𓂧𓇋𓏏 ḫamiš@Akkad hamsu hamsho khamsa@Arab five vs 8 djw dqujen 5 ?  'HandKante'  
 5 #dwj (sic) 𓂧𓇋𓏏  
 5 ⲧⲓⲟⲩ 'djw' ψyn?	fünf/pent  which 'd'? ƭ <<< Ⲧoɣ Ϯo  ⇔ pstuan𓇼  
-5 tʊŋŋa   𓏏𓅱𓂻 𒌅𒆪 *tu-ku punjt ⋍ tunj  
+5 tʊŋŋa   𓏏𓅱𓂻 𒌅𒆪 *tu-ku* punjt ⋍ tunj  
 6 sis	𓋴𓇋𓋴 			greek:shexa		ce/cooyg@copt   šeššet@Akkad  seta@Arab  
 7 sevhen 𓋴𓆑𓎛𓅱	 	sephthen: sebt 𓁶 cept=stool=𓋴𓃀𓏏 greek:sebta?	七 qība seba@Arab  
 7 ßevHen 𓊃𓆑𓐍𓅱𓏮𓏮𓏥 seven "sankt 7"?		 sebe@Akkad   ⇔ 𓋴𓆑𓐍sevHe:Kurzform  

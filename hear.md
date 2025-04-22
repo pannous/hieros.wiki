@@ -95,7 +95,7 @@ sent ⇔ sondieren
 <?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 stibna, “voice” στόμα stóma, “mouth” Stephane phone > stumm!  
 
 
-102	to hear	*klew-o-	Klang clever<claw? Kluft⋍votze		klevet	klywes	clywed	cluin, clois,cluinn	cluin, clasht  
+102	to hear	*klew-o-* Klang clever<claw? Kluft⋍votze		klevet	klywes	clywed	cluin, clois,cluinn	cluin, clasht  
 
 <?> Stimme < 𐍃𐍄𐌹𐌱𐌽𐌰 stibna Stephane phone > stumm!  
 

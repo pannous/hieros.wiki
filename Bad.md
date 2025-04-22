@@ -43,7 +43,7 @@ see [[Bad-Linguistics]]
 𓈖 𓃀 𓂧 𓁸 𓀭 | the Evil One | 1. BAD Beduine  
 
 𓊄 𓃀 𓏏 𓅁 | wrong, evil | …bad ผิด pìt ⇔ spoiled 𓊄 𓏏 𓅪  
-𓊄 𓃀 𓏏 𓅁 | wrong | *blǫdъ* błędny blöd blunder PIE  *bʰlendʰ- (“to wander; to see poorly; pale”)  
+𓊄 𓃀 𓏏 𓅁 | wrong | *blǫdъ* błędny blöd blunder PIE  *bʰlendʰ-* (“to wander; to see poorly; pale”)  
 𓊄 𓃀 𓏏 𓅁 | wrong | panta@Quechua  
 𓊄 𓃀 𓏏 𓅁 | wrong | λάθος láthos < l'pathos!  
 𓃀 𓏏 𓍔 𓏴 𓅪 | wrong, crime | BAD…  
@@ -149,7 +149,7 @@ bad ⇔ ominous abominiation
 # 𓏱 mar > mal
 𓍋 𓅓 𓂋 𓅁 | sick man, displeasing | √mur 𓏱  mortal > mal malade ⇔ misery  
 𓍋 𓅓 𓂋 𓅪 | (adj.) sick, ill, diseased, painful | √mur 𓏱  mortal > mal misere! +++  
-𓍋 𓅓 𓂋 𓅪 | pain, ailment | Schmerz / wimmer… ? / *mer*-vål / mere / +++  
+𓍋 𓅓 𓂋 𓅪 | pain, ailment | Schmerz / wimmer… ? / *mer*-vål* / mere / +++  
 
 # sick
 

@@ -1,6 +1,6 @@
 # [[𓏞]] 𓏟 scribe [[scrape]] [[script]] ⲍⲣⲁⲫⲏ ⲕⲣⲁⲫⲏ graph
 
-𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz IE *sker- ‘cut’  
+𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz IE *sker-* ‘cut’  
 
 graph > فرح harf "letter" < ح ر ف ḥ-r-f  חָרַף ḥarap “to scrape, sharpen"  
 

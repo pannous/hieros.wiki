@@ -39,7 +39,7 @@
 𒄀𒅖𒇻 	gi-mil-lu  
 𒄀𒅖𒇻 	favor, requital  
 ⋍  
-𒂵𒈠𒇻 	ga-ma-lu ge.molba ++ PIE  *moldʰ- “to ask, pray, speak”  
+𒂵𒈠𒇻 	ga-ma-lu ge.molba ++ PIE  *moldʰ-* “to ask, pray, speak”  
 𒂵𒈠𒇻 	to do a favor ⇔ •Gemelde  𒈠𒀀𒀠𒁲 (ma-a-al-di /māldi/ melden մաղթեմ małtʿem  
 
 

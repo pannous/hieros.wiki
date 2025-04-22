@@ -31,7 +31,7 @@ tumnun [[mend]] menenun tenun nähen Naht Neith (goddess of weaving II) 𓋌 �
 
 weave < weben < •vephain ὑφαίνω > huphaínō < 𓎛 𓃀 𓋳 > बुनना bunnā  
 
-austi < *h₂éwes- < 𓎛 𓃀 𓋴 𓋳 ὕφασμα > húphasma   ⇔ 𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 [ewes](sheep)!  
+austi < *h₂éwes-* < 𓎛 𓃀 𓋴 𓋳 ὕφασμα > húphasma   ⇔ 𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 [ewes](sheep)!  
 
 
 # Conflicting double connection:  

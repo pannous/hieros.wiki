@@ -125,7 +125,7 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 fruit ⇔ [[tree]]  
 𓂧 𓄿 𓃀 𓆳 Traube 𒍦𒁀	zib-ba the-berry  
 𓂧 𓄿 𓃀 𓆳 Traube 'derb' Tropfen drop Tropen τροπή (tropḗ, “turning; solstice”  
-𓂧 𓄿 𓃀 𓆳 Traube ⇔ trope  “a manner, style, turn, way” *dʰrew- “grind” ? ⇔  
+𓂧 𓄿 𓃀 𓆳 Traube ⇔ trope  “a manner, style, turn, way” *dʰrew-* “grind” ? ⇔  
 𓂧 𓄿 𓃀 𓆳 cherryb ⇔ [[sarap]]   [[sirup]] irp | פרי p'ri fruit ph-r-t t-r-b ++ [[reverse]]  
 𓂧 𓄿 𓃀 𓆳 καρπός karpós 𐀏𐀡 ka-po  𒄑[[𒄒]] kib  
 3 tree three terek@[[track]] (Tatar!) дирахт درخت daraxt > रूख rūkh, Rute  
@@ -143,7 +143,7 @@ Coptic: ⲟⲩⲧⲁϩ (outah) (Sahidic, Boharic), ⲉⲧⲁϩ (etah) (Akhmimic)
 ხილი xili  
 
 plug Flug  
-PIE √bhrūğ- ‘to collect, pluck (especially fruit)’ (a scarcely attested root) IEW 173 *bhrūğ-12 ‘Frucht, genießen, gebrauchen’  
+PIE √bhrūğ- ‘to collect, pluck (especially fruit)’ (a scarcely attested root) IEW 173 *bhrūğ-12* ‘Frucht, genießen, gebrauchen’  
 Hurrian pugl- ‘(?) to gather, collect, pluck’ (< *bhrūğ-) 𓍁  breech beech birch brake  
 With cluster simplication in Hurrian (*β* < *bhr-)  
 

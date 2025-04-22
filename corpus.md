@@ -36,7 +36,7 @@ secondary: scrotum [[𓄡]] child
 𓈎 𓈖 𓇋 𓇋 𓏏 𓏥 | the Braves (a military corps d'elite) | Kühnith Queens-guard  
 𓈎 𓈖 𓊃 | bury |[[ground]]az  ⇔ corpse ⇔ choral  
 𓈖 𓊪 𓆓 𓌒 𓌪 | slaughter | nex<nephj (Latin) नश्यति naśyati νέκυς nékus corpse náʼáʼah 𐎻𐎴𐎰𐎹𐎫𐎹 necro  
-𓈖 𓎡 𓈖 𓂿 | harm | necken *neḱ- “perish, disappear”; Welsh angheu “death”, ankou, Old Irish éc, Latin , nocere “to hurt, harm”, necāre “to kill”, nex “murder, violent death” (as opposed to mors), Old Persian 𐎻𐎴𐎰𐎹𐎫𐎹 (vi-n-θ-y-t-y /vi-nathayatiy/ “he injures”, Avestan 𐬥𐬀𐬯𐬌𐬌𐬈𐬌𐬙𐬌 (nasiieiti, “disappears”, 𐬥𐬀𐬯𐬎- (nasu-, “corpse”, Sanskrit नश्यति (naśyati, “disappear, perish”.  
+𓈖 𓎡 𓈖 𓂿 | harm | necken *neḱ-* “perish, disappear”; Welsh angheu “death”, ankou, Old Irish éc, Latin , nocere “to hurt, harm”, necāre “to kill”, nex “murder, violent death” (as opposed to mors), Old Persian 𐎻𐎴𐎰𐎹𐎫𐎹 (vi-n-θ-y-t-y /vi-nathayatiy/ “he injures”, Avestan 𐬥𐬀𐬯𐬌𐬌𐬈𐬌𐬙𐬌 (nasiieiti, “disappears”, 𐬥𐬀𐬯𐬎- (nasu-, “corpse”, Sanskrit नश्यति (naśyati, “disappear, perish”.  
 𓋴 𓂋 𓊃 𓍟 𓁺 | awaken, take command of (corps) | grz /  
 𓋴 𓂋 𓌘 𓋴 𓁺 | awaken, take command of (corps) |  
 𓋴 𓂋 𓌘 𓋴 𓄛 | awaken, take command of (corps) | ⇔ rise / srises???  

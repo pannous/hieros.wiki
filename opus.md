@@ -25,7 +25,7 @@
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓅯 𓏛 𓏥 | mosquito | κώνωψ kṓnōps “mosquito” κουνούπι kounoúpi [[𓌰]]  
 𓐍 𓈖 𓌰 𓅓 𓋴 𓀙 𓀀 | friend, relative | con[[opus]] ⋍ comrade  
 
-𓅡𓎡𓀀 das Pack, der Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ- peg  *bak- (“stick”)  
+𓅡𓎡𓀀 das Pack, der Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ-* peg  *bak-* (“stick”)  
 baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτρον (báktron, “staff, walking stick”). Related to beak. βάκτρον (báktron), βακτηρία (baktēría) •ƒpακτ ⇔ “stick” ⇔ pack  
 
 

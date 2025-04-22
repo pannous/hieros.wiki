@@ -10,7 +10,7 @@ domus : house  𒀉𒁮 a.dam "habitation" domestic domos
 dom : [[DON]] (river)lord  
 dom : [[DON]] 𓂞 give  
 dom : [[DON]] 𓂞 doing  
-dom : [[DON]] *dʰóh₁mos put  
+dom : [[DON]] *dʰóh₁mos* put  
 [[doing]] see [[tum]]  
 
 DOM ⋍ DON : Lord  

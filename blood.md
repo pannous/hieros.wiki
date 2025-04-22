@@ -1,4 +1,4 @@
-𓂧 𓈙 𓂋 𓂐 | blood | δshr > *ésHr̥ 𒂊𒌍𒄯 ēšḫar PIE ☑ das Rot  
+𓂧 𓈙 𓂋 𓂐 | blood | δshr > *ésHr̥* 𒂊𒌍𒄯 ēšḫar PIE ☑ das Rot  
 
 𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue ⲥⲛⲱϥ ⲥⲛⲟϥ  𒊕 SAĜ ⋍ [[𒅘]] [con](CON) 血 xuèn sangre ⇔ Soma [[𒁁]]𒈠 šum-ma  
 
@@ -10,7 +10,7 @@
 
 𒀊𒌁  paršu < βρότος brótos ab-tir #abtir "gore" Brut > Blut blood  
 
-𓂧 𓈙 𓂋 𓂐 “blood” *ᵟésHr̥ @PIE dúšr *h₁ésh₂r̥ असृज् asṛj ēshar 𒂊𒌍𒄯 e-eš-ḫar 𒅖 𒄯 𒅘 úš 𒁁 uš₂ √red 𒁱  
+𓂧 𓈙 𓂋 𓂐 “blood” *ᵟésHr̥* @PIE dúšr *h₁ésh₂r̥* असृज् asṛj ēshar 𒂊𒌍𒄯 e-eš-ḫar 𒅖 𒄯 𒅘 úš 𒁁 uš₂ √red 𒁱  
 
 [[𒍖]] => [[𒁁]] uš₂ āsharsa @ Luwian “blood” MUNSUB ματώνω matóno 𒄷𒄭 dāmu adam  
 
@@ -33,7 +33,7 @@ h₁ésh₂r̥ > īsarną > eisern > iron
 𒌓𒉣𒇻 	par-zil-lu | iron | {fer} ferro < *ferzoᵐ* > firon ƒ 𐤁𐤓𐤆𐤋 barzel ⇔ brutzel burn 𒌓𒌓 bretzel ;)  
 𒌓𒉣𒇻 	par-zil-lu | iron | {fer}želězo желе́зен ⋍ χαλκός > khalkós Proto-Sino-Tibetan *qhleks* “(cast) iron”  +++  
 𒌓𒉣𒇻  	par-zil-lu | iron |   {𓇳}dzèlzs geležìs σιδήρεος sιdḗreos (ι⋍l!) ⇔ solder 𓇳 shields ⇔ ḫapalki, “iron”  
-𒌓𒉣𒇻 	par-zil-lu | iron | ⇔ •prīsarną > īsarną eisern iron *h₁ésh₂r̥ 𒄭𒄭 𓇳 sarną ⇔ shields Schalk χαλκό  
+𒌓𒉣𒇻 	par-zil-lu | iron | ⇔ •prīsarną > īsarną eisern iron *h₁ésh₂r̥* 𒄭𒄭 𓇳 sarną ⇔ shields Schalk χαλκό  
 𒌓𒉣𒇻 	par-zil-lu | iron | ⇔  parzelle “a small piece or part” unlikely  
 
 adama  [DISCHARGE]  𒁁𒈪  adama  "a dark-colored bodily discharge" #adamatu  

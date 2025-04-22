@@ -193,7 +193,7 @@ Graf ⇔ կռիվ kṙiv [[guerre]] קְרָב krav Krieg @ Kring > king (Krist)
 # ŠAKKAN₂ šagin king
 𒄊𒀴 [Shakkanakku](https://en.wikipedia.org/wiki/Shakkanakku) or šagina, Mari dynasty “kings” <  
 𒄊𒀴  GIR.NITA 𒇽𒃻𒃶𒅘𒆪 (LU) šá.KÁM.úš.ku #Shakkanakku a title designating a military governor  
-𒄊𒀴 ŠAKKAN₂.NITA ≠ Schikane chicane schicken send *skeg- *skek- move …  
+𒄊𒀴 ŠAKKAN₂.NITA ≠ Schikane chicane schicken send *skeg-* *skek-* move …  
 
 𒅤𒊭𒀭𒈹𒂞 𒑐𒋼𒋛 𒈹𒂞𒆠 𒄊𒀴 𒈣𒋾 𒉏𒆠  
 Puzur-Šušina(k) Ensi of Susaⁿ, šagin of Elam"  

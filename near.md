@@ -17,12 +17,12 @@
 𓏏 𓎡 𓈖 𓂻 | come near| 𒁾	tehi 𒌝 tehi₂ ⇔  
 𓏏 𓎡 𓈖 𓂻 | be near | 𒋼𒄷 	ṭe-ḫuⁿ #ţehû 𒋼 teĝ₃ 𒋾 teĝ₄  
 𓏏 𓎡 𓈖 𓂻 | be near | •takan/dakan dakat@Malay ជិត cɨt •ankit reverse next onkos@Celt  
-𓏏 𓎡 𓈖 𓂻 | be near | ᵈyakın @Turk < *daka- “follow” track'ing ☑  
+𓏏 𓎡 𓈖 𓂻 | be near | ᵈyakın @Turk < *daka-* “follow” track'ing ☑  
 𓏏 𓎡 𓈖 𓂻 | be near | ᵈᵉvicino +++ at/the.vicinity vīcīnitās  vīcīnus “near” ⇔ vīcus Weg  
 𓏏 𓎡 𓈖 𓂻 | be near | نزدیک nazdik नज़दीक nazdīk մոտիկ motik permuted 𓈖 𓏏 𓎡 𓂻  
-𓏏 𓎡 𓈖 𓂻 | be near | ⇔ 가깝다 gakkapda ⇔ Turkic *kap- “close”  
+𓏏 𓎡 𓈖 𓂻 | be near | ⇔ 가깝다 gakkapda ⇔ Turkic *kap-* “close”  
 𓏏 𓎡 𓈖 𓂻 | be near | tight⋍near (close) dicht⋍nah 𐌽𐌴𐍈 nēƕ near … 𓈖 𓂻  dichtbij +++  
-𓏏 𓎡 𓈖 𓂻 | be near | touching attaching ⇔ √touch TUCH 𓏏 𓎡 ⇔ *þinhtaz* PIE √tenkt- “dense, thick"  *tenk- “contract”  
+𓏏 𓎡 𓈖 𓂻 | be near | touching attaching ⇔ √touch TUCH 𓏏 𓎡 ⇔ *þinhtaz* PIE √tenkt- “dense, thick"  *tenk-* “contract”  
 𓏏 𓎡 𓈖 𓂻 | be near | ⇔ dagegen gehen  
 𓏏 𓎡 𓈖 𓂻 | be near | at.con de.con [[com]]  
 𓏏 𓎡 𓈖 𓂻 | attack | take-on attackin'  

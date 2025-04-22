@@ -81,7 +81,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine'
 𒌓𒉣𒇻 	par-zil-lu | iron | {fer} ferro < *ferzoᵐ* > firon ƒ 𐤁𐤓𐤆𐤋 barzel ⇔ brutzel burn 𒌓𒌓 bretzel ;)  
 𒌓𒉣𒇻 	par-zil-lu | iron | {fer}želězo желе́зен ⋍ χαλκός > khalkós Proto-Sino-Tibetan *qhleks* “(cast) iron”  +++  
 𒌓𒉣𒇻  	par-zil-lu | iron |   {𓇳}dzèlzs geležìs σιδήρεος sιdḗreos (ι⋍l!) ⇔ solder 𓇳 shields ⇔ ḫapalki, “iron”  
-𒌓𒉣𒇻 	par-zil-lu | iron | ⇔ •prīsarną > īsarną eisern iron *h₁ésh₂r̥ 𒄭𒄭 𓇳 sarną ⇔ shields Schalk χαλκό  
+𒌓𒉣𒇻 	par-zil-lu | iron | ⇔ •prīsarną > īsarną eisern iron *h₁ésh₂r̥* 𒄭𒄭 𓇳 sarną ⇔ shields Schalk χαλκό  
 𒌓𒉣𒇻 	par-zil-lu | iron | ⇔  parzelle “a small piece or part” unlikely  
 
 𓃀 𓇋 𓈞 𓈉 | mining region, a mine | Bergwerk Pütt  
@@ -327,7 +327,7 @@ W6  𓎵   vessel      metal vessel
 𓎘 𓎛 𓉿 | door of cast metal |  
 𓎘 𓎛 𓊮 | cast (metal) | ?  
 
-𓍬 𓏏 𓏏 𓊌 | sheet (of metal) | թերթ tʿertʿ <  *pter- “wing; feather”  
+𓍬 𓏏 𓏏 𓊌 | sheet (of metal) | թերթ tʿertʿ <  *pter-* “wing; feather”  
 𓍬 𓏏 𓏏 𓊌 | sheet (of metal) | pelti plech Blech про́тивень prótivenʹ ⇔  
 𓍬 𓏏 𓏏 𓊌 | sheet (of metal) | тава tava تابه tâbe  
 

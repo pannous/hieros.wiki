@@ -17,7 +17,7 @@ Todo: remove polemics.
 
 # Cautious is not bad  
 
-*ʔuḏn- f  
+*ʔuḏn-* f  
 
 2. 𓃾[[𓄕]] ἀφτίον > ὠτίον ⇔ 𐎜𐎄𐎐  
 𓇋 𓂧 𓄔 #jdn ʔuḏn  𐎜𐎄𐎐 ủ.d.n אוזן ózen 'Oschen' [[𓃾]]  
@@ -29,7 +29,7 @@ There is a gradient between words which [possibly should be connected](missing-c
 
 Therefore if two similar words in related languages have different but similar reconstructed roots, as is the case with flow and fluō (Latin), instead of writing "not cognate" the correct formulation should be 'not a proven cognate', or specified thus:  
 
-'flow' is not cognate with Latin fluō despite similarity, UNLESS the PIE roots *plew- “to fly, flow”, *bʰlewH- “to overflow” and or *bʰleh₁- “to swell, blow” are themselves related.  
+'flow' is not cognate with Latin fluō despite similarity, UNLESS the PIE roots *plew-* “to fly, flow”, *bʰlewH-* “to overflow” and or *bʰleh₁-* “to swell, blow” are themselves related.  
 
 For example the words for [[shame]]:  
 
@@ -81,9 +81,9 @@ https://en.wiktionary.org/wiki/shell#English and shelter
 another thread reads that  
 Deus, Theus and Zeus are not related  
 
-Scheibe *skey- ⇔ dískeis missing  
+Scheibe *skey-* ⇔ dískeis missing  
 
-https://en.wiktionary.org/wiki/look not connecting with Celtic *lukato- 	lagad 	lagas 	llygad (eye)  
+https://en.wiktionary.org/wiki/look not connecting with Celtic *lukato-* 	lagad 	lagas 	llygad (eye)  
 
 Park PIE vocab https://en.wiktionary.org/wiki/parc "French"  
 
@@ -115,7 +115,7 @@ Celtic and Germanic isoglosses are a priori suspect, because there was no indepe
 ```  
 What does "no independent Germano-Celtic proto-language" even mean? No subbranch of PIE which influenced Germanic and Celtic languages? No people in Europe before the Romans? He should get his mental model about the colonization of Europe and the constant hybridization of languages right.  
 
-root of wind = *h₂uh₁-ent- even though all languages have a 'w'!     𒄷𒌋𒉿𒀭𒍝	(ḫu-u-wa-an-za /hūwanza/)  
+root of wind = *h₂uh₁-ent-* even though all languages have a 'w'!     𒄷𒌋𒉿𒀭𒍝	(ḫu-u-wa-an-za /hūwanza/)  
 
 king of kings/ xerxes / kan'kan https://en.wikipedia.org/wiki/Khagan 天可汗 Kěhán anyone? *karcan* 汗<干 gan(ges) kong  
 
@@ -131,13 +131,13 @@ https://www.reddit.com/r/etymologymaps/comments/kextkw/the_word_father_and_its_m
 
 get⇔prehendō ? "get … Cognate with {{cog|la|prehendō}}." just NO!  
 
-Proto-Germanic *bragną* “brain”, from Proto-Indo-European *mregʰnom* “skull, brain”, from Proto-Indo-European *mregʰ- “marrow) WTH  
+Proto-Germanic *bragną* “brain”, from Proto-Indo-European *mregʰnom* “skull, brain”, from Proto-Indo-European *mregʰ-* “marrow) WTH  
 
 ts=c/q BAD orthography in [[Tocharian]] : unnecessarily alienates sister languages!  
 
 https://www.reddit.com/r/etymology/comments/nz5avj/today_i_learned_that_jubilee_and/?utm_source=share&utm_medium=ios_app&utm_name=iossmf  
 
-बूर्यते būryate ब्रूयते brūyate  ब्रू brū < *mlewH- “[[say]]” ܐܡܪ 'émar ambira WTH  
+बूर्यते būryate ब्रूयते brūyate  ब्रू brū < *mlewH-* “[[say]]” ܐܡܪ 'émar ambira WTH  
 
 
 Hieroglyphic [[name]]s are **not** suitable for language familiy identification!  
@@ -191,7 +191,7 @@ Concluding 𓅱 = 𓄋 “w” would be very wrong
 
 # Upward sound change  
 In by far the most cases [[sound-change]] happens from high entropy to low entropy.  
-osteo < 𒄩𒀀𒀸𒊭   /ḫāssa/ bone  *h₃ésth₁ < Кость < 𓈎 𓋴 𓌟 qʳstwo  
+osteo < 𒄩𒀀𒀸𒊭   /ḫāssa/ bone  *h₃ésth₁* < Кость < 𓈎 𓋴 𓌟 qʳstwo  
 If an upstream word appears in the tree of related cognates, it has to be taken as a root form!  
 Especially if it is explicitly attested in the historic record (as is the case with Кость < 𓈎 𓋴 𓌟 qʳstwo )  
 
@@ -201,7 +201,7 @@ Bad Linguistics violate the nature of downward sound change too often, for the s
 # Other examples  
 Garaus machen "gar austrinken" carouse ⇔ carrousel vs √[[circle]]  
 
-[[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁- “to wish, love”. WRONG  
+[[𓊅]] wohnen as verb: *wunāną, from Proto-Indo-European *wenh₁-* “to wish, love”. WRONG  
 [[𓊅]] wohnen as verb: < 𐌱𐌰𐌿𐌰𐌽 bauan, búa, bo *būaną. boun > wohn ⇔ [[being]]  
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/b%C5%ABan%C4%85 reside  
 
@@ -209,7 +209,7 @@ flow “not cognate with Latin fluō despite similarity”
 
 [[7]] seven PIE √septḿ̥ and PS *s¹abˁ- “there is no way those two are related unless we completely revise the sequence of sound changes in both families”  
 
-"The discrepancy of root vocalism between Slavic and Baltic is problematic and requires two different Proto-Balto-Slavic reconstructions, with short -*e- and long -*ē-. Thus, no common form can be reconstructed. Latvian and Old Prussian have syncopated the suffixal -e-"  
+"The discrepancy of root vocalism between Slavic and Baltic is problematic and requires two different Proto-Balto-Slavic reconstructions, with short -*e-* and long -*ē-. Thus, no common form can be reconstructed. Latvian and Old Prussian have syncopated the suffixal -e-"  
 
 https://en.wiktionary.org/wiki/%CE%B1%E1%BC%B0%CE%B3%CF%85%CF%80%CE%B9%CF%8C%CF%82#Ancient_Greek  
 

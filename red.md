@@ -29,8 +29,8 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑ mitas@Hittite  
 
 𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint དམརཔོ dmrpo > ແດງ dǣng “red”  
-𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis* qırmızı قرمز ghermez *kŕ̥miš “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל karmīl “red”  
-𓍿𓅓𓋴𓏞 ⋍ crimson *kŕ̥miš “worm” 𒁍	sir₂ 𒊺𒅕 še-er	šer	reddening ☑  
+𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis* qırmızı قرمز ghermez *kŕ̥miš* “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל karmīl “red”  
+𓍿𓅓𓋴𓏞 ⋍ crimson *kŕ̥miš* “worm” 𒁍	sir₂ 𒊺𒅕 še-er	šer	reddening ☑  
 𓍿𓅓𓋴𓏞 ⋍ crimson 𓍘 𓅓 𓋴 𓏞 kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴 “red”  ក្រហម krɑhɑɑm  
 𓍿𓅓𓋴𓏞 ⋍ [[charm]]s 𓐍 𓅓 𓊮 ⲭⲣⲱⲙ fire! [[𓊮]] ⇔ घर्म gharma warmth ក្រហម grəhorm  
 𓍿𓅓𓋴𓏞 ⋍ χρῶμα khrôma “(chrome) color” ⇔ chromatics  
@@ -40,10 +40,10 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 𓍿 𓅓 𓋴 𓏞 ⋍ crimson ≈ 𒄭𒈨𒁕 	he-me-da hemeda purple  
 
 # SIʳ < ᶜhorn ≈ chrome
-𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ saʳ sor “red” PIE √ser- *sar- “red, pink”  
+𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ saʳ sor “red” PIE √ser- *sar-* “red, pink”  
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor 𒋢 червенина červenina  
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor|su crimson red brown ⇔ 𒍽 𒄊	ʳhuš 𒀤 	#ruššû "red"  
-𒋢𒅥	suʳgu₇ *sark- سرخ sorx “red”  sarks “red, pink”  
+𒋢𒅥	suʳgu₇ *sark-* سرخ sorx “red”  sarks “red, pink”  
 𒋢𒅥	suʳgu₇ sugu სიწითლე sic̣itle	redness, reddening	#rišûtu 𒊑𒋗𒌅 	ri-šu-tu «rosette» redness  
 
 𒀤	hibiz	"red"	hibiscus  ἰβίσκος ibískos  “marsh mallow”	#ruššû  

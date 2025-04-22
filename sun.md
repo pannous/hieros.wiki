@@ -358,7 +358,7 @@ solopgang zonsopgang crăparea zilei
 𓐍 𓂝 𓈍 | rise (of sun), sunrise | πkura ≈ بُكُور bukūr  
 𓐍 𓂝 𓈍 | rise (of sun), sunrise | გარიჟრაჟი (garižraži) ცისკარი (cisḳari)  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | огрев ogrev +++ *grěvъ* “shining, warmth” => изгрев izgrev “sunrise” ⇔ огрева  
-𓅱 𓎼 𓃀 𓇶 | rise (of sun) | mugvayn ➙ Morgen PIE  *merkʷ- “to blink, twinkle”  
+𓅱 𓎼 𓃀 𓇶 | rise (of sun) | mugvayn ➙ Morgen PIE  *merkʷ-* “to blink, twinkle”  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | 𓅱 𓎼 wake بُكُور bukūr reverse  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | sólarupprás  
 𓅱 𓎼 𓃀 𓇶 | rise (of sun) | 𓃀 𓇶 برآمدن bar-âmadan  

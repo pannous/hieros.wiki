@@ -37,7 +37,7 @@ Assamese: গাখীৰ gakhir
 𓎛 𓊃 𓅭 𓄿 𓈗 | milk, mucus, dough | Šīr (شیر) ^^ dough :(  
 
 𓊃 𓄡 𓂋 𓂒 milk	شیر šir шура šura შურ šur саар saar < сағарға (sağarğa খিৰোৱা (khirüa)  
-𓊃 𓄡 𓂋 𓂒 sağarğa খিৰোৱা khirüa > curdle ⇔ yoghurt *jog-urt  <=> یوغمق yuğmak, “to thicken, curdle, clot”  
+𓊃 𓄡 𓂋 𓂒 sağarğa খিৰোৱা khirüa > curdle ⇔ yoghurt *jog-urt*  <=> یوغمق yuğmak, “to thicken, curdle, clot”  
 𓊃 𓄡 𓂋 𓂒  > semilk sēmḑa ṣ̌oma Sahm⇔Sahne esumyiŋk ksamˀesk kSiiram Rahm  
 𓊃 𓄡 𓂋 𓂒   sēmḑa < symdud 𓂒𓂒 [[tit]]  
 

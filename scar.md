@@ -5,7 +5,7 @@ Excessive PIE root *(s)ker- “turn” ⇔  circus “[[circle]]” and curvus �
 
 𒍀 gur₅ •kerᵇ 𒋻 kud "cut"  
 
-𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker- ‘cut’  
+𒊬 ŠAR šakar šahar •[[SCAR]] scribe!  सब्ज़ sabz IE *sker-* ‘cut’  
 
 𓆭 ⋍ 𓐬 script ⇔ (s)kreybʰ scratch ⇔ Schere ⇔ schnitt  
 

@@ -51,7 +51,7 @@ abode  𐌱𐌰𐌿𐌰𐌹𐌽𐍃 bauains boning Wohnung Bleibe bolig
 abode  𐌱𐌰𐌿𐌰𐌹𐌽𐍃 Behausung  
 abode  оби́тель obítelʹ обита́лище obitálišče  
 abode : home  ቤት bet בַּיִת báyit بَيْت bayt ផ្ទះ phtĕəh > വീട് vīṭŭ ⇔ وَطَن waṭan vita [[be]]ing  
-abode : home  banesë บ้าน bâan ບ້ານ bān ⇔ 𐌱𐌰𐌿𐌰𐌹𐌽𐍃 √*bhō̆u “to [[be]]” ⇔ barn / [[born]]  
+abode : home  banesë บ้าน bâan ບ້ານ bān ⇔ 𐌱𐌰𐌿𐌰𐌹𐌽𐍃 √*bhō̆u* “to [[be]]” ⇔ barn / [[born]]  
 abode : home  বাড়ি baṛi  baile bailtí, bailtíocha ⇔ weile  
 
 abode : parents home: πατρικό patrikó בַּיִת báyit penates บ้าน bâan ⇔ barndomshjem [[born]]  

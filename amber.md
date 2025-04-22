@@ -42,7 +42,7 @@ electrum al.[lectrum](light) [[amber]] ( al.leucht supported by alloy alluminium
 
 𓆊 𓆌 𓆋 𓆎 alligator  el lagarto “the lizard” lacertus “lizard” influenced by unrelated alligator “one who binds”  
 
-κεχριμπάρι = nectar νέκταρ néktar, “nourishment of the gods”  *neḱ- “perish, disappear” + *-tr̥h₂ “overcoming” through  
+κεχριμπάρι = nectar νέκταρ néktar, “nourishment of the gods”  *neḱ-* “perish, disappear” + *-tr̥h₂* “overcoming” through  
 nectar янта́р jantár Lithuanian jentaras, gẽntaras, literary giñtaras, gintãras Latvian dzintars > ента́рь entárʹ “amber”  
 
 𓋴 𓆑 𓏏 𓏊 | resin | ⲥⲟⲛϯ tar-sand?  

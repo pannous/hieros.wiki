@@ -577,7 +577,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 
 𔖍𔖏𔖎 ⋍ 𔖆 #URCEUS ewer ?  
 𔖆 #URCEUS ewer (for holding water for washing)  
-𔖇 #POCULUM drinking-cup ⇔ pokal √pot *péh₃tlom पात्र pātra < *peh₃- (“to drink” < bibō  
+𔖇 #POCULUM drinking-cup ⇔ pokal √pot *péh₃tlom* पात्र pātra < *peh₃-* (“to drink” < bibō  
 
 𔑊 𔑋 #MANDARE MANUS:DARE² 𔑈*𔑈* mandate, send  
 𔔷 #FRATER  
@@ -1213,7 +1213,7 @@ _ 7 verflixt?
 𓏇 𓏈 𓏉 𓏊 𓏋 𓎵 𓎶 𓎷 𓎸 𓎹 𓎺 𓎻  
 𔖍𔖏𔖎 ⋍ 𔖆 #URCEUS ewer ?  
 𔖆 #URCEUS ewer (for holding water for washing)  
-𔖇 #POCULUM drinking-cup ⇔ pokal √pot *péh₃tlom पात्र pātra < *peh₃- (“to drink” < bibō  
+𔖇 #POCULUM drinking-cup ⇔ pokal √pot *péh₃tlom* पात्र pātra < *peh₃-* (“to drink” < bibō  
 
 𔕘 𓏃 𓏅 ≠ 𓎂  
 
@@ -1338,12 +1338,12 @@ Luwian (cuneiform, Hieroglyphic and Latin):
 The whole Vowel series is doubtful and likely had consonant values or connotations  
 
 In Luwian / Anatolian :  
-𒄿__   ᵍi- (to go) [IE *ei- (to go)] ir,jir,gir 𒄿  
+𒄿__   ᵍi- (to go) [IE *ei-* (to go)] ir,jir,gir 𒄿  
 𒄿__   ᵍimmari- (a field, steppe) [Hittite gimmara-] 𒄿𒆳 mar,mat 𒂔 <<?  
 𒄿__   ᵍipala- (left) [Hittite *gippala-] 𒄿 𒆎 KAB, GAB2, GUB3, ḪUB2 = left 𒄸 𒆏  
 𒄿__   ᵍišarwili (right) [cf. iššari-] 𒄿  
-𒄿__   ᵍiššari- (a hand) [IE *g'hesro- (a hand), CA *khesro- (a hand)] 𒄿  
-𒄿__   ᵍišta- (to stand) [IE *stá- (to stand), CA *sta- (to stand)] Gesteh! 𒄿  
+𒄿__   ᵍiššari- (a hand) [IE *g'hesro- (a hand), CA *khesro-* (a hand)] 𒄿  
+𒄿__   ᵍišta- (to stand) [IE *stá-* (to stand), CA *sta-* (to stand)] Gesteh! 𒄿  
 
 # Grammar  
 
@@ -1379,7 +1379,7 @@ Suffixes
 𔕷𔗬 ⋍ 𔔣𓊪𓍢𓊪 > 𓊪𓍢 "who" (subject indicator "(it is) he, the one (who,which)"…)  
 𔕷𔗬 #pawa ⋍ 𓊪 𓅮 𓄿 | this, that | •pava  
 𔕷𔗬 #pawa ⇔ 𓃀 𓍢 𓇩 bawa bw bu (prefix)  
-𔗷𔕷 #apa [IE *ebho- (that), Hittite, Palaic apa-] ⇔ epi?  
+𔗷𔕷 #apa [IE *ebho-* (that), Hittite, Palaic apa-] ⇔ epi?  
 𔖪𔕷𔗬 ce… cette… this… that… (one/who)  
 𔖪𔕷𔗬 zapawa  
 

@@ -144,7 +144,7 @@ MA|𓈗𓂣|𒈠|manu/ham⋍hand : and| 𒈦Mas⋍[Mus](MUS)-peach? PÈŠ tittu 
 MAḪ|[𓌳](𓌳)[𓅱](𓅱)𓃬|𒈤|𒌨𒈤 Puma  
 lābu|[𓌳](𓌳)[𓅱](𓅱)𓃬|𒊊|Löwe,lion|*labiʾ* PIRIG⇔ (leo)[parther](parther)  
 ME|𓃹𓏶|𒈨|AM/BE𓃀 +++  
-mūšu|𓅓𓐍|𒈪|*maš- mid-night  
+mūšu|𓅓𓐍|𒈪|*maš-* mid-night  
 šinā|𓌢|𒈫| ꜩwin|2 [MIN](MIN)| twin zwein kin ++   𐤔𐤍𐤌 𐎘𐎐 תְּרֵין  
 šemu|𓊗|𒈬|time|year šumu🌣 °šim- “name” samk:live [𓋹](𓋹) 𓊃𓊪𓊗  
 šattu|𓍷|𒈬|chatulle|name|⇔ at saat time  

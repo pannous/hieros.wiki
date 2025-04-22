@@ -47,8 +47,8 @@ Stone of Heaven
 
 Lapis is the Latin word for "stone" and lazulī is the genitive form of the Medieval Latin lazulum, which is taken from the Arabic لازورد lāzaward, itself from the Persian لاجورد lājevard. It means "sky" or "heaven";  
 
- لاجورد lājevard lāj:verde *ǵʰelh₃- “green” ⇔ glass  
- لاجورد lājevard  *varta- “stone” ⇔ petra  
+ لاجورد lājevard lāj:verde *ǵʰelh₃-* “green” ⇔ glass  
+ لاجورد lājevard  *varta-* “stone” ⇔ petra  
 
  cognate with Wakhi wurt (“stone”), Northern Kurdish ber (“stone”), Central Kurdish بەرد berd, “stone”, Northern Luri بٱرد bard, “stone” Khotanese  ūḍāra-, “crystal”  
 

@@ -14,7 +14,7 @@ adam ⇔ red crown
 𒌋𒌋 •[[Amun]] [[shar]]²  
 
 𓇋 𓏠 𓈖 𓅆 | Amun | ⇔ [[amen]] (right!) Oh Jemine / Herr Jemine < o Jesu Domine  
-𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-  
+𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn يمين yimīn  Proto-Afroasiatic *yamin-*  
 𓇋 𓏠 𓈖 𓊿 | right(hand)| 𐎊𐎎𐎐 ymn 𒍠 imnum יַמִּינָא yammīnā ܝܡܝܢܐ yammīnā  יָמִין yāmîn  
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ Yemen (West of Mesopotamia, Susa, Elam … )  
 𓊿 West 𓋀𓏏𓏏𓈉 ⇔ mount?  

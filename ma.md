@@ -53,8 +53,8 @@ Ma as question particle ⇔ [[maat]]
 mǎ ma 吗 ?  
 
 𓀀 man https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/-mn%CC%A5 ⇔ -μᾰ [[ma]]  
-*-mḗn (< **-mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).  
-*-mō (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
+*-mḗn* (< **-mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).  
+*-mō* (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
 
 
 <!-- todo: better example L:) -->  

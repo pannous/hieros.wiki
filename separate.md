@@ -15,7 +15,7 @@
 𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated unison π… insimul unisamban 𐍃𐌰𐌼𐌰𐌽𐌰 uni-tuhuupe  
 𓈖 𓊃 𓊪 𓊗 | together, at once | na•sypol ⇔ супо́льна supólʹna ⇔ сообща́ soobščá  
 
-[[𒆪]] •ÇVR™ [[sword]] sværd < spada sputa < spatha < σπάθη spáthē *sph₂dʰh₁éh₂ ⇔ [[separate]]  
+[[𒆪]] •ÇVR™ [[sword]] sværd < spada sputa < spatha < σπάθη spáthē *sph₂dʰh₁éh₂* ⇔ [[separate]]  
 [[𒁓]] bur [[𒁔]] bur₂ [[part]] #pašāru #šuparruru separate "spread"  
 
 𓋴 𓎛 𓁷 𓂋 𓈐 | separate, to distance |  

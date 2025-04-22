@@ -67,7 +67,7 @@ Change of 𓐍/𓅓 might hide [[𓆎]]
 𓌨 𓂋 𓅱 | testicles | чуурга çuurga@Tuvan  
 𓌨 𓂋 𓅱 | testicles | carreg@Welsh खर khara “hard” քար kʿar, “stone”  
 𓌨 𓂋 𓅱 | testicles |  •ker < зирх zirχ@Chechen > here@HUN  hêlik@Kurd  
-𓌨 𓂋 𓅱 | testicles |  *h₃erǵʰi- > ὄρχις órkhis որձիք orjikʿ  
+𓌨 𓂋 𓅱 | testicles |  *h₃erǵʰi-* > ὄρχις órkhis որձիք orjikʿ  
 𓌨 𓂋 𓅱 | testicles |  •ker > κολεός koleós > cōleus caill kell  √[[kur]]=Kugel (ball)  
 𓌨 𓂋 𓅱 | testicles |  •ker > #ẖrwj[[tum]] herdhe@Albanian  خوټه xwëṭa caid Hoden  
 

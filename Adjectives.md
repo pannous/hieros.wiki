@@ -47,7 +47,7 @@ Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏 küčlüg  كۈچل
 Alternative reading  
 Adjectives via suffix -𓅪 -bar [[𓇋]]𓇋 -fait [𓏏](𓏏)[𓏮](𓏮)  
 
-great from Proto-Indo-European gʰer- “to rub, grind, remove” *gʰrewd-  
+great from Proto-Indo-European gʰer- “to rub, grind, remove” *gʰrewd-*  
 short from Proto-Indo-European ǵʰer “short” ^^  [Bad Linguistics](Bad Linguistics)  
 
 big ⇦ [bu](bu)gver(t)  

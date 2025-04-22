@@ -1,4 +1,4 @@
-Semitic *katab- "to prick, cut, scratch, scrape", secondary: kitab CUT-AB / C'TAB  
+Semitic *katab-* "to prick, cut, scratch, scrape", secondary: kitab CUT-AB / C'TAB  
 
 [[𒋰]] TAB double  
 [[𒁾]] TUB DUB tab tablet  

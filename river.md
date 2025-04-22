@@ -13,7 +13,7 @@ rīpāria river
 
 
 
-𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep- ⇔ ϩⲟⲣⲡ horp “wet”  
+𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep-* ⇔ ϩⲟⲣⲡ horp “wet”  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| 𒄷𒁓 Hubur "watercourse" or "netherworld"  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| < 𓈎 𓃀 𓃀 𓈗 quib aqua cool pool 𒆸 𒇥 𒇧  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  

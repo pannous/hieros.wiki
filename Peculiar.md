@@ -64,7 +64,7 @@ Peculiar B/D change:
 # Great Examples  
 ## wolf  
 Greek: λύκος lúkos "Licht" wolf  
-PIE: *wĺ̥kʷos peculiar wĺ̥kʷ => wĺ̥p Welpe wolf  
+PIE: *wĺ̥kʷos* peculiar wĺ̥kʷ => wĺ̥p Welpe wolf  
 Luwian: 𒌑𒇷𒅁𒉌𒅖	/úlipnis/ wolf  
 Latin: lupus wolf  
 Sumerian: 𒈜 LUB lupo wolf  

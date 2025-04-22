@@ -81,7 +81,7 @@ arbeit robot rob раб rab рабы́ня rabýnja [Rab](rabe)iner (big lie) ro
 𓌨[[𓂋]] чура čura Kuli ancilla ancula “maid” ⇔ [[kill]]  
 𓌨[[𓂋]] чура čura κόρη kórē Göre girl *ǵʰer* “short” gair χρεώ khreṓ need, lack, lurki  
 𓌨[[𓂋]] чура čura κυρία kyría 𓂓𓄿𓇋𓁸 ᵏwhore  גבירה gvirá +++ Frau | rouva  
-𓌨[[𓂋]] kurva *kéh₂ros “loved” whore úr[nő](nu) rouva жалап Hure عَاهِرَة ʿāhira orja کاسيره kāsíra 𓈉  
+𓌨[[𓂋]] kurva *kéh₂ros* “loved” whore úr[nő](nu) rouva жалап Hure عَاهِرَة ʿāhira orja کاسيره kāsíra 𓈉  
 𓌨[[𓂋]] kassier ⇔ porno úrnő pani penis بانو bānu ben bint  
 𓌨𓏏𓇋 Grotte  ⇔ Kuhle 𓎟 = 𒆗  
 
@@ -96,7 +96,7 @@ sužen sous saxen
 
 
 Dutch दास dā́sa dáasa  
-Related to Proto-Indo-Iranian *dásyuš- “enemy, foreigner, foreign people, foreign land”, from Proto-Indo-European *des- “enemy, foreigner”.  
+Related to Proto-Indo-Iranian *dásyuš-* “enemy, foreigner, foreign people, foreign land”, from Proto-Indo-European *des-* “enemy, foreigner”.  
 
 See also Persian ده, Old Avestan 𐬛𐬀𐬒𐬌𐬌𐬎 (dax́iiu, “country”, Younger Avestan 𐬛𐬀𐬣𐬵𐬎 (daŋ́hu). Ancient Greek δοῦλος (doûlos, “slave” perhaps belongs in this group as well.[1] Related to दस्यु (dasyu, “barbarian  
 

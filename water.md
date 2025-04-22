@@ -64,7 +64,7 @@ See [𓈗](𓈗) for egyptian variants
 eau < آبی âbi™ < Ob < ebb < h₂ep > 𒍱 AB×A ABAᵗ a bath / blue  
 eau < ab < Ob < Ebbe < Elbe alba (white)  
 
-𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep- ⇔ ϩⲟⲣⲡ horp “wet”  
+𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep-* ⇔ ϩⲟⲣⲡ horp “wet”  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| 𒄷𒁓 Hubur "watercourse" or "netherworld"  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| < 𓈎 𓃀 𓃀 𓈗 quib aqua cool pool 𒆸 𒇥 𒇧  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
@@ -101,8 +101,8 @@ Proto-Celtic: *abū* (“river”)  𐌀𐌀𐌐𐌀 (aapa)
 
 See also  
 
-    *h₂ékʷeh₂  
-    *wódr̥  
+    *h₂ékʷeh₂*  
+    *wódr̥*  
 
 Descendants  
 
@@ -111,11 +111,11 @@ Descendants
         Tocharian B: āp  
 
 Derived terms  
-Terms derived from the PIE root *h₂ep-  
+Terms derived from the PIE root *h₂ep-*  
 
-    *h₂ṓp-s ⋍ *h₂óp-s  
-        Indo-Iranian: *Hā́ps (see there for further descendants)  
-    *h₂ép-h₃ō ⋍ *h₂p-h₃nés  
+    *h₂ṓp-s* ⋍ *h₂óp-s*  
+        Indo-Iranian: *Hā́ps* (see there for further descendants)  
+    *h₂ép-h₃ō* ⋍ *h₂p-h₃nés*  
         Anatolian: [Term?] “river”  
             Hittite: 𒄩𒉺𒀸 (ḫa-pa-aš, “river”, nom.sg.)  
             Luwian: 𒄩𒀀𒉿 (ha-a-pi /hāpi-, hāpa-/), 𒄩𒀀𒉿𒅔𒉌 (ha-a-pi-in-ni /hāpinna, hāpinni, habinni/)  
@@ -123,15 +123,15 @@ Terms derived from the PIE root *h₂ep-
             Palaic: 𒄩𒀀𒀊𒈾𒀸 (ḫa-a-ap-na-aš /hāpna-/)  
         Celtic: *abū* “river” (see there for further descendants)  
         Germanic: *apô* “water sprite” → “ape, monkey” (possibly) (see there for further descendants)  
-        ⇒ *h₂ph₃n-éh₂  
+        ⇒ *h₂ph₃n-éh₂*  
             Albanian: *abnā*  
                 Albanian: amë “spring, source of spring”  
-        ⇒ *h₂ph₃n-í-s  
+        ⇒ *h₂ph₃n-í-s*  
             Italic: *abnis*  
                 Latin: amnis  
                 Lusitanian: abnis  
                 Oscan: 𐌀𐌀𐌐𐌀 (aapa)  
-    *h₂ep-sru-  
+    *h₂ep-sru-*  
         Armenian:  
             Old Armenian: հաւառի (hawaṙi)  
 

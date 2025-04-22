@@ -27,7 +27,7 @@
 𓋬 𓂧 𓏛 | matter |  
 
 𒀉𒄣 	ᵐit-qu > მა̈ტყ mäṭq̇ mat “fleece”  
-𒀉𒄣 	fleece Kartvelian *maṭq̇l- მონტკორი monṭḳori !  
+𒀉𒄣 	fleece Kartvelian *maṭq̇l-* მონტკორი monṭḳori !  
 
 
 [[𐎎]][[𐎉]][[𐎚]] mbeṭt Bett/[[Mat]]te מיטה מִטָּה  

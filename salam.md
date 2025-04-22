@@ -38,7 +38,7 @@
 𒃻 𒆷𒀀𒈬  šá-la-a-mu   𓋴 𓈖 𓃀 𓏜 sanity, well being  
 
 𒂄𒇻𒈬 	šul-lu-mu •salam  
-𒂄𒇻𒈬 	to pay off in full ⇔ Schuld shild (“debt, fault, guilt”) sċyld kaltė PIE √skel- ⇔ sell sold *selh₁-  
+𒂄𒇻𒈬 	to pay off in full ⇔ Schuld shild (“debt, fault, guilt”) sċyld kaltė PIE √skel- ⇔ sell sold *selh₁-*  
 
 
 𓋴 𓌬 𓅓 𓏜 | statue | 𐎕𐎍𐎎 ṣlm ᵖsalm تمثال temsāl 𓌬 𓌫 𔔹 la/li₁  

@@ -31,7 +31,7 @@ In Coptic interestingly a harder form [[ϯ]] ƒt fait… is used
  ϯⲭⲃⲟⲃ   make cool  
 
 Ubiquitous prefixes in IE languages.  
-Contrast the repetitive component of re- versus the causative component of german er ir- *uʀ- ver… ⇔ over [[faire]]  
+Contrast the repetitive component of re- versus the causative component of german er ir- *uʀ-* ver… ⇔ over [[faire]]  
 
 [𓂦](𓂦) secret  𓏴 ⇨  
 𓋴 𓂦 𓂋 𓏜  consecrate, sanctify  
@@ -85,7 +85,7 @@ part ⇨ separate  𓉐 ⇨ 𓏙 𓉐 𓂋 𓂻 depart
 part ⇨ separate Sparte Spalt 𓋴 𓊪 𓏏 𓂏 | lip (of mouth, vulva)  | shphat الشفة AR ⇔ Scheide [[𓄞]]𓂧𓊌  
 part ⇨ depart 𓍼 𓂻  
 part ⇨ fruit 𓍁𓈓𓏯𓌾𓏥  
-βαρύς barús, “heavy” => s'bar schwer *swer- “heavy, grave, serious”  ⇔ super ?  
+βαρύς barús, “heavy” => s'bar schwer *swer-* “heavy, grave, serious”  ⇔ super ?  
 pierce ⇨ spear  
 mud => Schmutz 𒈬𒁍 mu-dur7 mudra6 Modder "dirt(y)"  
 blade ⇨ split, spalt 𓋴 𓆑 𓏏 𓌪 sword Sebel™  

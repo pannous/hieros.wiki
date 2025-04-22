@@ -193,7 +193,7 @@ neu     𓇸	9 neun	ichneumon
 # LUNA
 la lune  
 le moon 🍋lemon (yellow [color](color))  
-luna Old Latin losna, Proto-Italic *louksnā, PIE √lówksneh₂  *lewk- light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
+luna Old Latin losna, Proto-Italic *louksnā, PIE √lówksneh₂  *lewk-* light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
 лѹна luna Old Church Slavonic  
 σελήνη selḗnē סַהַר sáhar.mḗnē μήνη ⇔ nin [[𒊩]]  
 σελήνη selḗnē  selas-nā σέλας sélas  *swelō* (“dazzling light, a glare”) [[shine]]  

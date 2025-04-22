@@ -66,7 +66,7 @@ Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 •𒅆𒎕 ŠI.PIR super good  
 
 
-𓉔 Haus & Hof εὖ ἐΰς eǘs *ehu- *h₁su sau-gut 家  
+𓉔 Haus & Hof εὖ ἐΰς eǘs *ehu-* *h₁su* sau-gut 家  
 𒇻 UDU / UTU < ʰaita@Latvian < hidu 𒄭𒁺	hi-du@Elam < •ǧudu 𒇇 𒄞 GUD [[goat]] [[cattle]] kaṭh "sheep"  
 𐎈 HOTA  H+Y+T  animal(hides) Häute hides  
 
@@ -110,7 +110,7 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 𒌵𒆤 uri-ke = uri.kid Agade / Akkat ⇔ heureka heureux 𓎛 𓊵 𓏏 𓊪  
 
 # top  
-𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb- טבא …  
+𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb-* טבא …  
 טבא ṭābā  
 טוב טוֹב tov   (to be good)  
 ܛܵܒ݂ܵܐ ṭābā  

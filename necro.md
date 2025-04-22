@@ -35,7 +35,7 @@ necō => necat@Latin "he kills, he murders"  ⇔ [[cut]]
 𓎼 𓏏 𓎛 𓀉 | be tired | nekatuta ⇔ nicker necro ငြီးငွေ့ ngri:ngwe.  
 
 𓈖 𓆓 𓇛 𓅓 ⲛⲟⲩⲧⲉⲙ ⇔ nectar νε- or νη- "not" plus κτα- or κτεν- "kill", meaning "unkillable", thus "immortal"  
-𓈖 𓆓 𓇛 𓅓 ⲛⲟⲩⲧⲉⲙ ⇔ 𓂜𓏱 •nec.muer™ nectar  "immortal"  *neḱ- (“perish, disappear”) + *-tr̥h₂ (“overcoming”) ⇔ necro  
+𓈖 𓆓 𓇛 𓅓 ⲛⲟⲩⲧⲉⲙ ⇔ 𓂜𓏱 •nec.muer™ nectar  "immortal"  *neḱ-* (“perish, disappear”) + *-tr̥h₂* (“overcoming”) ⇔ necro  
 
 𒅃 kiši₁₁ chaos : "the Netherworld" Akk. kurnugi [[kar]] [[negro]] / [[necro]]  
 

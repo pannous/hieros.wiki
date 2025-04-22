@@ -24,7 +24,7 @@ see
 𒅆𒌨𒇻 	neck ring, torc  
 
 
-𒊏𒅗𒋢 	ra-ka-su  Germanic *rik- “to bind” PIE  *rign-, *reyg- “to bind”  
+𒊏𒅗𒋢 	ra-ka-su  Germanic *rik-* “to bind” PIE  *rign-, *reyg-* “to bind”  
 𒊏𒅗𒋢 	to bind  ☑  
 
 𒉿𒌀𒌅 	cord, string  

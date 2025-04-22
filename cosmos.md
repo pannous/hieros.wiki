@@ -118,7 +118,7 @@ The core hieroglyphs and concepts formed huge clusters, which makes any etymolog
 Pater father  
 Photo  
 Potter (legends)  
-péth₂r̥ JA *peth₂- “to fly”.  
+péth₂r̥ JA *peth₂-* “to fly”.  
 Phater Water  
 [𓅢](𓅢)  
 

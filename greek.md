@@ -33,4 +33,4 @@ F ϝ digamma: enough => enaϝ ϑβ  𐀣 γκϝέ.si.le.u = basileus !
 υ vuy << feuil x 'why' zet wind 𓈖𓆑𓏏𓊡𓏲  nauvis nauwind  
 νφnt = vent: wind = ων[d] ++ vs ἄνεμ 'anem'ﬀ  
 νφ=v νβ=b νπ=b μπλε=blue  μπεγ=beige ...  
--thlon = -θλον -θλη !  Slavic: *-dlo < *-dʰlom or *-tlom  ⇔ -bulum -bula (by anaptyxis)  
+-thlon = -θλον -θλη !  Slavic: *-dlo* < *-dʰlom* or *-tlom*  ⇔ -bulum -bula (by anaptyxis)  

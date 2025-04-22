@@ -122,7 +122,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 22-16 ka: First flat grinding stones and mortars, indicating processing of wild cereals.  
 * 20-10 ka: Zarzian (⇔ Kebaran ) backed bladelets  
 * 20-10 ka: Zarzian / Natufian : Domed **oven/hearth** structures, **storage* pits**  
-* 20-10 ka: Zarzian / Natufian *Broad-spectrum revolution* nuts, legumes, small game, fish, mollusks  
+* 20-10 ka: Zarzian / Natufian *Broad-spectrum* revolution* nuts, legumes, small game, fish, mollusks  
 * 16 ka **shaft* straighteners**  (Çakmaktepe Khiamian culture)  
 * 16 ka Wadi Hammeh 27 **circular* stone buildings** 14m radius, pole support  
 * 14 ka Shubayqa Jordan **baked* bread**  
@@ -227,7 +227,7 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 4800 BC: **Sailing**! Kuwait, Ubaid 3  
 * 4800-4400 BC: **City* Walls** to protect valuable oyster shell production in Dimini & Sesklo (founded 7500 BC!)  
 * 4700 BC **Irrigation** at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf  
-* 4500–3500 BC: **Lost-wax casting** in Israel or the Indus Valley  
+* 4500–3500 BC: **Lost-wax* casting** in Israel or the Indus Valley  
 * 4400 BC: Fired **bricks** in China.  
 * 5-4th BC: **[[secondary products revolution]]**  
 * 4th BC: milk 𓌸𓂋𓏋, cheese, leather[𓄛](𓄛), 𓎛 ropes, 𓐛 lines, laces 𓎤, threads [[𓐩]], [𓋳](𓋳) textiles [[𓎙]] …  

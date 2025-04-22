@@ -155,7 +155,7 @@ V18	𓎄	Schelter	shal	shelter of papyrus			Schale
 𓏛 𓏏 𓏤  | book | 𓏛 que 𓏏 𓏤 [[top]] [[𒁾]]  
 𓏛 𓏏 𓏤  | book | Kitav > 𐎈 HOTA Häute ?  
 
-From Proto-West Semitic *katab- "to prick, cut, scratch, scrape", secondary:  
+From Proto-West Semitic *katab-* "to prick, cut, scratch, scrape", secondary:  
 כ־ת־ב • (k-t-b)  ك ت ب (k-t-b). (strong root) forming words pertaining to writing  
 кьтап (k̍tap)  
 
@@ -182,7 +182,7 @@ From Proto-West Semitic *katab- "to prick, cut, scratch, scrape", secondary:
 könyv (“book”)   @Hungarian  
 конёв (konjov, “paper”) @Erzya  
 
-卷 kɣiuᴇnX, kɣiuᴇnH < Old Chinese *krorʔ* (“to roll up”), *kror-s (“scroll”),  
+卷 kɣiuᴇnX, kɣiuᴇnH < Old Chinese *krorʔ* (“to roll up”), *kror-s* (“scroll”),  
 (as true paper was invented in China around the 1st century AD)  
 
 # other roots

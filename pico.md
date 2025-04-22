@@ -1,4 +1,4 @@
-pico  *peh₂w- “few, little” (whence also puer) puella, puellula fille fils  
+pico  *peh₂w-* “few, little” (whence also puer) puella, puellula fille fils  
 
 pūpa puppa  Puppe puppet béboda ببك bebek poupée בובה בֻּבָּה buba baby bábika  ባምቡላ bambula బొమ్మ bomma பொம்மை pommai  
 

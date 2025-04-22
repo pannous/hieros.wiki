@@ -1,6 +1,6 @@
 𓋴 𓈖 𓃀 𓏜 | SANE… | health(y)  
-𓋴 𓈖 𓃀 𓏜 sane geSund sanft! sound PIE  *swā-n- < *tewh₂- strong ⇔ sensible  
-𓋴 𓈖 𓃀 𓏜 sane.bar ⇔ wunderbar *-bēriz -bearing faire ⇔ -able, -ible  
+𓋴 𓈖 𓃀 𓏜 sane geSund sanft! sound PIE  *swā-n-* < *tewh₂-* strong ⇔ sensible  
+𓋴 𓈖 𓃀 𓏜 sane.bar ⇔ wunderbar *-bēriz* -bearing faire ⇔ -able, -ible  
 𓋴 𓈖 𓃀 𓏜 šumbra шумбра somber ([[Erzya]] language)  
 𓋴 𓈖 𓃀 𓏜 šumbrači шумбрачи [[sans]]Bruch sym.bri’út בְּרִיאוּת  
 𓋴 𓈖 𓃀 𓏜 health	sanfte sanimbty sanity 身体 shēntǐ sanità salute:  

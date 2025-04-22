@@ -75,7 +75,7 @@ sumunar!
 𒀭𒌓 Šamaš  
 Skimmel shimmer Himmel سَمَاوِيّ samāwiyy  
 𐌷𐌹𐌼𐌹𐌽𐍃 himins, “heaven” => 𐌷𐌹𐌼𐌹𐌽𐌰𐌺𐌿𐌽𐌳𐍃 himinakunds  
-𒅎𒈬  im-mu  PIE  ἦμαρ êmar “day” ἡμέρᾱ hēmérā *h₂eh₃mr̥ “heat”  
+𒅎𒈬  im-mu  PIE  ἦμαρ êmar “day” ἡμέρᾱ hēmérā *h₂eh₃mr̥* “heat”  
 𒅎𒈬  daytime, heat (of day)  
 
 天	 tiān 𐀪 don  

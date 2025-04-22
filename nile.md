@@ -35,7 +35,7 @@ Pishon ⇔ one of these forms for [[fish]] :
 𓃀 𓆛 𓅱 Barsch?  
 
 
-Pish ⇔ Fluss *plew- “to fly, flow”  ⇔ fluō *bʰlewH- “to overflow” possibly *bʰleh₁- “to swell, blow”  
+Pish ⇔ Fluss *plew-* “to fly, flow”  ⇔ fluō *bʰlewH-* “to overflow” possibly *bʰleh₁-* “to swell, blow”  
 Cognate with Ancient Greek φλέω phléō, “to abound” φλύω phlúō “to boil over”  
 
 # possible secondary connections with  

@@ -4,9 +4,9 @@
 
 [[bara]]  
 
-[[bear]] √baryo weight < •barght ⇔ embark [[port]] *weǵʰ- “to move; pull; draw; drive”  
+[[bear]] √baryo weight < •barght ⇔ embark [[port]] *weǵʰ-* “to move; pull; draw; drive”  
 
-βαρύς barús “heavy” => s'bar schwer *swer- “heavy, grave, serious”  ⇔ super ?  
+βαρύς barús “heavy” => s'bar schwer *swer-* “heavy, grave, serious”  ⇔ super ?  
 
 𒁁𒉌 bar.ni > prince > be.eli baal bel  
 
@@ -27,7 +27,7 @@
  2554  brute:force brute:Schwer:Brutto ↔ Berg?  
  2555  Preis $ ↔ Rand $  
 
- βρέμω brémō  *bʰrem- fremō  bremen breme “famous; tempestuous”  roar (of waves) clash (of arms) shout, rage (of men)  
+ βρέμω brémō  *bʰrem-* fremō  bremen breme “famous; tempestuous”  roar (of waves) clash (of arms) shout, rage (of men)  
 
  ὑψιβρεμέτης hupsibremétēs the high-thundering one (epithet of Zeus)  
 

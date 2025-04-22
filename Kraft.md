@@ -4,7 +4,7 @@
 
 𓇥 𓂋 𓇋 𓂡 kräftig "strong"  
 
-𓐍 𓊪 𓈙 𓄗 •krapus : Krafts > *kret- “strong, powerful”  κρατύς kratús क्रतु krátu 𐬑𐬭𐬀𐬙𐬎 xratu [[α]]=ƒa  
+𓐍 𓊪 𓈙 𓄗 •krapus : Krafts > *kret-* “strong, powerful”  κρατύς kratús क्रतु krátu 𐬑𐬭𐬀𐬙𐬎 xratu [[α]]=ƒa  
 
 𓐍 𓊪 𓈙 𓄗 Kraft ( strength, power, strong arm, foreleg, thigh, arm ) ⋆Carpus  [[𓂡]] [[𓂝]]  ⇔ [[grab]]  
 
@@ -40,7 +40,7 @@
 Adjectives -[[ty]] күшті küşti -tüü күчтүү kräftig күштүг küştüg -tig -ig -y  
 Adjectives -[[like]] -lich -lig -ly 𐰛𐰈𐰲𐰠𐰈𐰏 küčlüg  كۈچلۈك küchlük -ig -y  
 
-# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- “strong, powerful”  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)  
+# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús* *kret-* “strong, powerful”  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)  
 
 𓂋 𓅱 𓂧 𓌗 | hard | [[ה]]rigid < [kräftig](Kraft) (𓂋 corn)  
 

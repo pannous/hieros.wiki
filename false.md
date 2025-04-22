@@ -28,7 +28,7 @@
 
 𓊄 𓏏 𓅪 | wrong, evil | 
 𓊄 𓃀 𓏏 𓅁 | wrong, evil | …bad ผิด pìt ⇔ spoiled 𓊄 𓏏 𓅪  
-𓊄 𓃀 𓏏 𓅁 | wrong | *blǫdъ* błędny blöd blunder PIE  *bʰlendʰ- (“to wander; to see poorly; pale”)  
+𓊄 𓃀 𓏏 𓅁 | wrong | *blǫdъ* błędny blöd blunder PIE  *bʰlendʰ-* (“to wander; to see poorly; pale”)  
 𓊄 𓃀 𓏏 𓅁 | wrong | panta@Quechua  
 𓊄 𓃀 𓏏 𓅁 | wrong | λάθος láthos < l'pathos!  
 𓃀 𓏏 𓍔 𓏴 𓅪 | wrong, crime | BAD…  

@@ -112,8 +112,8 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 -man in Elamite : 𒆧𒆠𒅁𒌋𒌋𒈾  kiš-ki-ip-man-na ⋍ kirvis-man carpenter  
 
 𓀀 man https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/-mn%CC%A5 ⇔ -μᾰ [[ma]]  
-*-mḗn (< **-mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).  
-*-mō (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
+*-mḗn* (< **-mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).  
+*-mō* (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
 
 𓅖 𓇋𓇋 𓅱 𓈗  semen, [[seed]] of [man](min)  ⇔ [[emmer]] 𓅓 𓅓 𓈒 𓈒 𓈒  
 
@@ -408,7 +408,7 @@ If a man has knocked out the tooth of a man of his own rank, his tooth will be k
 
 # pêre person
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 #ṯay taɣe, tae "der Mann" @ Hurrian ⇔ tiša:heart tiye:name  
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas “man”  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas* “man”  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn ⇔ person pêre pria @ Malay  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | #ṯay πата ata ⇔ [[father]] π.taršuwa-ni @ Hurrian  
 

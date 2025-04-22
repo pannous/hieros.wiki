@@ -15,7 +15,7 @@
 
 Alshat (ν Capricorni) الشاة al-shāṭ “the sheep”  
 
-𓃛 𓃙  ewe अवि avi 𒇻𒅖 ḫāwis *h₂ówis Schafies  
+𓃛 𓃙  ewe अवि avi 𒇻𒅖 ḫāwis *h₂ówis* Schafies  
 
 𓊃 𓂋 𓃜 | ram, sheep | [[Syrer]] ?  
 𓊃 𓂋 𓃜 | ram, sheep | sarp > Schaf خروف xarūf ☑  

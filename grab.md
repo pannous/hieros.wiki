@@ -27,12 +27,12 @@ grab ⇔ Kraft
 𓐍 𓃀 𓊃 𓌻 𓂡 | hack up (earth)| grabenz! 𐌲𐍂𐌰𐌱𐌰𐌽 > [[chop]]  
 𓐍 𓃀 𓋴 𓇋 𓇋 𓏏 𓌸 | hoe | גראָבאײַזן grobayzn GrabEisen PSM  
 
-𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δapht ⇔ perception √*keh₂p- “grab”  κάπτω káptō  
+𓂧 𓊪 𓏏 𓄓 𓀁 | taste | δapht ⇔ perception √*keh₂p-* “grab”  κάπτω káptō  
 
 # Gabeln  
 [[𓂝]] ⋆Carp ⲕⲁϩ ⇔ 𓂝 χέρι chéri  
 
-[[𒃮]] •Gabeln Celtic *gablā* *gʰeh₁bʰ- √[[grab]]  
+[[𒃮]] •Gabeln Celtic *gablā* *gʰeh₁bʰ-* √[[grab]]  
 𓂝 𓃀 𓃀 𓄏 𓂣 gabeln "use the pitchfork"  
 𓂝 𓃀 𓏏 𓉽 | abt | forked staff |  
 [[𒃮]] •Schafsgabe? <?> 𓃀 𓃀 𓏏 𓆰 𓏥 | herb (inula gravedens) |  

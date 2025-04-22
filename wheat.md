@@ -8,7 +8,7 @@
 
 𓎤 𓏤 𓌽 𓏥 #sšrᵒⁿ зърно zǎrno™ zrno [[corn]]  
 
-# sweet wheat 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 •žwyt… *gʷeyh₃tom  
+# sweet wheat 𐍈𐌰𐌹𐍄𐌴𐌹𐍃 •žwyt… *gʷeyh₃tom*  
 
 𓎤 𓏤 𓌽 𓏥 #sšr süßer ⇔ zizer  
 

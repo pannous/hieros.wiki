@@ -7,7 +7,7 @@
 𒉘 ag₂™ heat  ⇔ agni 𒀭𒄑𒈦 an-gis-bar  
 
 𒆥𒋢 	qe-ṭa קֵיטָא qēṭā קיטא ܩܲܝܛܵܐ qayṭa summer/heat  
-𒆥𒋢 	qe-suᵐ קַיִץ qáyiṣ gehitze ḫheiß *ḳayč̣- “hot; summer” قَيْظ qayẓ  
+𒆥𒋢 	qe-suᵐ קַיִץ qáyiṣ gehitze ḫheiß *ḳayč̣-* “hot; summer” قَيْظ qayẓ  
 
 𓉔 𓅱 𓏏 𓊮 | be burnt | ⇔ [[heat]]  
 𓉔 𓅱 𓏏 𓊮 | be burnt | ārdēre ≠ cremāre  
@@ -36,7 +36,7 @@
 𒉡𒄩𒁴𒈬 nu-ḫa tim-mu | cook | … thermo 𓏏 𓍔 𓄿 𓊮 | heat  
 
 
-𒅎𒈬 	ᵡim-mu  PIE  ἦμαρ êmar “day” *h₂eh₃mr̥ “heat” charm  
+𒅎𒈬 	ᵡim-mu  PIE  ἦμαρ êmar “day” *h₂eh₃mr̥* “heat” charm  
 𒅎𒈬 	daytime, heat (of day)  
 
 𒌝𒈬 	ᵡum-mu [[charm]]  

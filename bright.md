@@ -56,7 +56,7 @@ BARGI   𒌐
 # 𓃢 𓃧 𓃨 𒁇𒁀𒊒 	bar-ba-ru > vargh > wolf ⇔ [[bright]]  
 
 𓃧 #wpj [[wolf]]  
-𓃨 #wpj-wꜣwt 𓌈𓃧 white wolf ⇔ *wĺ̥kʷos lykos  
+𓃨 #wpj-wꜣwt 𓌈𓃧 white wolf ⇔ *wĺ̥kʷos* lykos  
 
 𒉆𒊑 nam-ri ار nawru "bright" like ray 𓇳 !  
 namri 𒉆𒊑  

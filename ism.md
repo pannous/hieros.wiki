@@ -9,7 +9,7 @@ abstract suffix
 
 Latin superlative in  
 -issimus is matched by a Celtic formation in  
--isamo-, both going back to a protoform *-ism̥ho  
+-isamo-, both going back to a protoform *-ism̥ho*  
 
 
 𒅖𒈠𒀀 iš-ma-a "hearing" 𓋴 𓅓 𓄔  

@@ -144,13 +144,13 @@ The Elamite language is still not fully deciphered, but [some words](https://git
 [[fruit]] bu-ur  פיר  𓉐 𓂋 𓏏 𓏯 𓌾 𓏥  ⇔ Brut  
 [[mother]] am-ma   mama  
 [[father]] at-ta, ad-da    vatta,dad  
-worm    *krmi-  кирм! krumm wurm कीड़ा kīṛā 𐍅𐌰𐌿𐍂𐌼𐍃 Gewürms хорхой  
+worm    *krmi-*  кирм! krumm wurm कीड़ा kīṛā 𐍅𐌰𐌿𐍂𐌼𐍃 Gewürms хорхой  
 snake   ši-in   šinak [[𓆑]]𓈖𓍿[[𓆙]] ⇔ 𓋴𓃀𓈖𓂻 [[serpent]]  
 blood   sa-an   sangue 𓊃𓈖𓆑𓂐 𓏥 snám ख़ून xūn 血 xuèn goni    gene  
 horn    qa-as-su    κέραs qurs 𓄋 قرن=carn ⇔ ossu,osteo  
 rope	šama [𓍿](𓍿) [[𓎀]] sīma@OEN ገመድ gämäd  σχοινί shoini  綱 ちな china 綱 つな tsuna ⇔ Strang, Saum  
 [[hair]]	še shair  
-nose    *šim- 𓋴𓈖𓂉𓀁 smell, sense  
+nose    *šim-* 𓋴𓈖𓂉𓀁 smell, sense  
 [[woman]] zana зан san gyne [[dame]] 𓊃𓏏𓁐 zante  
 [[man]] ([[human]] being)	ruh, RUH.MEŠ  𐀪 ri LU.lg racker, lugal,  rag raġel رجل rájul  
 [[man]] ([[human]] being)   ⇔ Human race 𐀪 ri 人 ren 𓂋𓍿𓏏𓀀𓏥 Adam Ris  
@@ -170,7 +170,7 @@ to kill     halba-  kill.ba
 to fight    bet ⋍ beat ⋍ fight, battle  
 to cut  massi   [[messer]]  
 to come     ši-in-nu    [[syn]]…  
-to give     *tun-   [[don]]  
+to give     *tun-*   [[don]]  
 to tie  rabba  wrap rope ⇔ räuber = bandit  
 to count    tiri      ᨕᨛᨄ терахь tælle tell ⇔ dèr iter term  
 to say  tu-ru tell  

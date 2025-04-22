@@ -33,7 +33,7 @@ DAYNᵒˢ *deynos* "day"
 𒌓 û u₄ #immu 𒌓𒈨 u₄me >  ܝܵܘܡܵܐ yawma יוֹמָא yômā יוֹם yom jourm  "day"  
 𒌓 #immuʳ 𒅎𒈬  im-mu ἦμαρ êmar “day” > immer (wenn) 𒌓𒁮𒈠𒊑𒀀	ud-dam-ma-ri-a	uddammaria אֶתְמוֹל 'etmól	yesterday  
 
-𒅎𒈬  im-mu  PIE  ἦμαρ êmar “day” ἡμέρᾱ hēmérā *h₂eh₃mr̥ “heat”  
+𒅎𒈬  im-mu  PIE  ἦμαρ êmar “day” ἡμέρᾱ hēmérā *h₂eh₃mr̥* “heat”  
 𒅎𒈬  daytime, heat (of day)  
 
 天 Theon *deywós* “god” 帝 dì 天主 天神 老天  

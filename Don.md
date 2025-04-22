@@ -21,7 +21,7 @@ don "give" ⇔ tend, tenēō "hold, contain" ⇔ tense (stretch) ⇔ [extend](ht
 
 天 𐀪 tiān theon deon don 𐀪 大 𐂀 人  𒀭 Dingir ≈ Tingir 天 tiān  
 
-da-/ta- (to take) [IE *dó- (to give, to take, to exchange), CA *da- (to give)] 𓂧 𓅱 𓂡 / 𓂞 !!!  
+da-/ta- (to take) [IE *dó-* (to give, to take, to exchange), CA *da-* (to give)] 𓂧 𓅱 𓂡 / 𓂞 !!!  
 
 𒀭𒀀𒇉 ÍD Jordan / Don ?  
 

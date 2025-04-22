@@ -96,7 +96,7 @@ PIE √per- “produce, procure, bring forward, bring forth” prepare provide f
 𓉐 𓂋 𓂻 𓉔 𓄿 𓂻 𓆑 | a popular resort, thronging crowds | party?  
 𓉐 𓂋 𓏏 𓂻 𓂋 𓊤 𓅱 𓏳 𓏥 | invocation offerings | presents à [[cry]]…  
 𓉐 𓂋 𓏏 𓂺 𓈓 | fruit  
-𓉐 𓂋 𓏏 𓂻 𓅓 𓂋 | from ...to | prej protho *promo- παρά pará -অৰ পৰা -or pora ἀπό apó ពី pii? frae 𓅓 𓂋 marh > nach?  
+𓉐 𓂋 𓏏 𓂻 𓅓 𓂋 | from ...to | prej protho *promo-* παρά pará -অৰ পৰা -or pora ἀπό apó ពី pii? frae 𓅓 𓂋 marh > nach?  
 
 𓄡 [[PRO]]creation  
 

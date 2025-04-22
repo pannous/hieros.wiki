@@ -11,8 +11,8 @@ thermo ⲧⲙⲟ , ⲧⲙϩⲉ- , ⲧⲉⲙⲙⲟ⳼ 	set on fire, kindle; blaze
 𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i)  
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  
 
-Proto-Indo-European *gʷʰer- “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma).  
-Proto-Indo-European *gʷʰer- *wer- “to burn”, Hittite  (warnuzi) Slavonic варити (variti) garen  
+Proto-Indo-European *gʷʰer-* “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म (gharma).  
+Proto-Indo-European *gʷʰer-* *wer-* “to burn”, Hittite  (warnuzi) Slavonic варити (variti) garen  
 
 𒆳	 kur	to burn, light up	kur	charm  
 
@@ -31,7 +31,7 @@ charm > κάμινος káminos Kamin => 𓆎
 
 𒌑 𒍝𒄠𒈠𒀀 u-zaʳam-ma-a a'charm "burn"  
 
-𒅎𒈬 	ᵡim-mu  PIE  ἦμαρ êmar “day” *h₂eh₃mr̥ “heat” charm  
+𒅎𒈬 	ᵡim-mu  PIE  ἦμαρ êmar “day” *h₂eh₃mr̥* “heat” charm  
 𒅎𒈬 	daytime, heat (of day)  
 
 𒌝𒈬 	ᵡum-mu [[charm]]  
@@ -69,7 +69,7 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 
 𓐍 𓏏 𓏏 𓊮 | (fem.) fiery | hot  
 
-*[[Ge]]feuer > gʷʰer >  *wer- “to burn” warnuzi варити variti  
+*[[Ge]]feuer > gʷʰer >  *wer-* “to burn” warnuzi варити variti  
 *gʷʰer.ma charm = PIE for warm  
 [[Getic]]: garma [[𓐍]] 𓅓 [[𓊮]] warm  
 charm = Semitic for warm  
@@ -85,7 +85,7 @@ charm = Semitic for warm
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 𒃲𒃲𒇻     qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
 
-*[[Ge]]feuer > gʷʰer >  *wer- “to burn” warnuzi варити variti  
+*[[Ge]]feuer > gʷʰer >  *wer-* “to burn” warnuzi варити variti  
 *gʷʰer.ma charm = PIE for warm  
 charm = Semitic for warm  
 
@@ -153,7 +153,7 @@ cherno
 𓈎 𓂋 𓂋 𓊮 | fire (pottery), broil (food) | grill / garen / kocher ⇔ kuchen ⇔ cook ⇔ ceramik !! +++  
 𓈎 𓂋 𓂋 𓍔 | fire (pottery), broil (food) | qur@Thai  qvire > fire  
 
-*[[Ge]]feuer > gʷʰer >  *wer- “to burn” warnuzi варити variti  
+*[[Ge]]feuer > gʷʰer >  *wer-* “to burn” warnuzi варити variti  
 *gʷʰer.ma charm = PIE for warm  
 charm = Semitic for warm  
 

@@ -56,7 +56,7 @@
 𓈷  𓌥 𓃀 𓊖 | 2 ! (Wetjes-Hor) Djeba (Apollonopolis Magna) Edfu Throne of Horus |  
 
 
-Often derived from Proto-Indo-European *dʰer- (“to hold”),[1][2] but this root presents a number of problems, such as the lack of the suffix *-onos in Proto-Indo-European, the lack of any words meaning "chair" from this root in any other Indo-European languages, and the lack of any definite Greek descendants from the root itself,[3] therefore rendering comparisons to θρᾶνος (thrânos, “bench”) and θρῆνυς (thrênus, “footstool”) improbable. Due to the suffix -όνος usually being a indicative of a Pre-Greek word (as in χρόνος (khrónos), Κρόνος (Krónos)), Beekes suggests that this could be the case for θρόνος (thrónos) as well.[4]  
+Often derived from Proto-Indo-European *dʰer-* (“to hold”),[1][2] but this root presents a number of problems, such as the lack of the suffix *-onos* in Proto-Indo-European, the lack of any words meaning "chair" from this root in any other Indo-European languages, and the lack of any definite Greek descendants from the root itself,[3] therefore rendering comparisons to θρᾶνος (thrânos, “bench”) and θρῆνυς (thrênus, “footstool”) improbable. Due to the suffix -όνος usually being a indicative of a Pre-Greek word (as in χρόνος (khrónos), Κρόνος (Krónos)), Beekes suggests that this could be the case for θρόνος (thrónos) as well.[4]  
 
 𓎛 𓊵 𓏏 𓊪 | satisfy, make content, pacify, occupy (throne), rest in (tomb), assume (titulary) | Hortepa ←  
 

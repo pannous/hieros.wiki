@@ -30,7 +30,7 @@ Strong PIE root
 
 𓊪 𓂧 𓊃||box, casket| packets > box +++  
 
-𓅡𓎡𓀀 das Pack, der Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ- peg  *bak- (“stick”)  
+𓅡𓎡𓀀 das Pack, der Puck, pfuck, pacht, pächter pactum “pact” fixed pāx [[peace]] pangō [[bind]]  *peh₂ḱ-* peg  *bak-* (“stick”)  
 baculum (“staff”), Latvian bakstît (“to poke”), Ancient Greek βάκτρον (báktron, “staff, walking stick”). Related to beak. βάκτρον (báktron), βακτηρία (baktēría) •ƒpακτ ⇔ “stick” ⇔ pack  
 
 

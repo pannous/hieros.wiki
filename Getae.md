@@ -89,7 +89,7 @@ Verstreutes Heer des Sesostris Kreuzzuges:
 Egyptische **Kolcher** am Phasis. Sind offenbar Egypter "wovon ich längst überzeugt war, ehe ich es von anderen gehört hatte". Schwarze Haut und wolliges Haar, beschneiden sich. Phoiniker und Syrier in Palästina råumen ein, dass sie es von Egyptern/Ethiopiern gelernt haben. Sardonische Leinwände wie ägyptische.  
 https://de.wikipedia.org/wiki/Kolchis  
 
-Once a continental identity, the Goths later became the name of a very specific ethnic, just like the Dutch are specific even though in the big picture they belong to the much bigger *tewtéh₂ Teutonic branch (legendary Titans?):  
+Once a continental identity, the Goths later became the name of a very specific ethnic, just like the Dutch are specific even though in the big picture they belong to the much bigger *tewtéh₂* Teutonic branch (legendary Titans?):  
 
 The Geats (/ˈɡiːts/, /ˈɡeɪəts/ or /ˈjæts/)[1][2] (Old English: gēatas [ˈjæɑtɑs]; Old Norse: gautar [ˈɡɑu̯tɑr]; Swedish: götar [ˈjøːtar]), sometimes called Goths,[3] were a North Germanic tribe who inhabited Götaland ("land of the Geats")  
 

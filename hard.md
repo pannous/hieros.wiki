@@ -1,4 +1,4 @@
-# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús *kret- “strong, powerful” 𓏘 𓋴 𓌟  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)  
+# Kraft kräftig ⇔ [[HARD]] 𐌷𐌰𐍂𐌳𐌿𐍃 *kort-ús* *kret-* “strong, powerful” 𓏘 𓋴 𓌟  κρατύς (kratús) क्रतु (krátu) 𐬑𐬭𐬀𐬙𐬎 (xratu)  
 
 # kräftig цврст ᴷharður [[dura]] duro tvrdý sturdy  
 
@@ -34,7 +34,7 @@ This distinction is lost and reintroduced in the following adjusted forms for �
 𓂋 𓅱 𓂧 𓏏 𓊌 | hard stone, sandstone | Rundt-Stein? + ←  
 𓂋 𓎗 𓆓 𓌗 | hard, firm, strong, enduring, permanent, effective, persistent | rigid  
 
-𓈎 𓋴 𓌟 krass crass gross starkly crassus *kr̥t-sú-s h  
+𓈎 𓋴 𓌟 krass crass gross starkly crassus *kr̥t-sú-s* h  
 𓈎 𓋴 𓌟 krasser contrast = hard contrast  
 
 [[contra]][[st]] vs [[con]]trast 𓈎 𓋴 𓌟   (reanalysis)  

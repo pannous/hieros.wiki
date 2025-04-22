@@ -1,5 +1,4 @@
-𓅭𓇳 son ⋍ sun [[𓇳]] 𓅭 шенже šenže  ≈ 𓅬 gen/sen/sin@Persian χήν *źansís* *ǵʰh₂éns
-[[𓌢]] son ⋍ [[Zahn]] [in sumerian](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
+𓅭𓇳 son ⋍ sun [[𓇳]] 𓅭 шенже šenže  ≈ 𓅬 gen/sen/sin@Persian χήν *źansís* *ǵʰh₂éns* [[𓌢]] son ⋍ [[Zahn]] [in sumerian](https://upload.wikimedia.org/wikipedia/commons/2/2b/Cuneiform_pictographic_signs_%28vertical%29.jpg)  
 son ⋍ zwein ⋍ teen [[2]] ≠ [[twin]]  dumu > son  
 
 

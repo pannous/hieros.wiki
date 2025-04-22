@@ -115,10 +115,10 @@ Three different innovation events relating to **fire**:
 **Guarding* of fire**: [Middle pleistocene?](https://www.pnas.org/content/118/31/e2101108118) with global cultural spread 400k-250k ago in different hominin subpopulations  
 **Making* of fire**: Upper paleolithic, Neanderthals ?  
 
-* c. 320 ka: **trade** and **long-distance transportation** of resources (e.g. obsidian),  
+* c. 320 ka: **trade** and **long-distance* transportation** of resources (e.g. obsidian),  
 * use of **pigments**: Ocre as insecticide, later as paint  
 * c. 300 ka: Cultural spread of the Levallois technique across hominin subpopulations  
-* 279 ka: Early **stone-tipped projectile weapons** in Ethiopia  
+* 279 ka: Early **stone-tipped* projectile weapons** in Ethiopia  
 * 250 ka: small **[flake-tools](https://en.wikipedia.org/wiki/Levallois_technique)**  
 * c. 200 ka: **grass* sleeping mats**, their ash as **insecticide**, Border Cave workshop near fire  
 * c. 200 ka: **Glue** in Central Italy by neanderthals. More complicated compound adhesives developed by homo sapiens have been found from c. 70 ka Sibudu, South Africa and have been regarded as a sign of cognitive advancement.  
@@ -195,6 +195,24 @@ round houses have a diameter between three and six meters, and they contain a ce
 
 40ka? old Australian **aboriginal** techniques used before European settlers arrived:  
 [aboriginal inventions](https://www.australiangeographic.com.au/topics/history-culture/2015/03/aboriginal-australian-inventions/) :  
+
+Palaeolithic inheritance
+Bone points, awls, needles (Warratyi needles)
+Grinding slabs & handstones!
+Basic shelter craft (windbreaks, bark lean-tos)
+Cordage, simple nets, bags (Madjedbebe)
+
+Early continental inventions (45–15 ka)
+Returning boomerangs, large grindstone complexes, bone needles in specialised forms, and region‑specific winter huts appear only after climatic differentiation inside Australia; they need no outside catalyst, yet are unlikely to pre‑date arrival because they demand detailed knowledge of local woods, seeds, and meteorology.
+
+Holocene internal elaborations OR global fishermen (≤ 10 ka)
+Spear‑thrower, stone eel‑traps, large communal nets, mosaic burning patterns, stone villages, and elaborate ceremonial grounds all have first secure dates well into the Holocene 
+
+3000 BC Lowâ€‘fired pottery manufacture
+
+
+https://chatgpt.com/share/6807574e-e874-8005-b4e3-727d7bfb7be8
+
 It is proven that the dingo was introduced around 4000 years ago so it's possible that other technologies are late arrivals:  
 Round stone buildings 1-2 m high "Bora rings, Gunyahs"  
 The boomerang throw stick (160m NOT coming back!) 
@@ -222,6 +240,7 @@ white ocre body paint & hair dye
 TOYS: attles, dolls, spinning tops, and balls, toy propellers out of strips of long leaves  
 game using spinning tops made from a rainforest gourd, beeswax, bark fibre and hardwood. ??  
 microliths and dingo arrived ≈ 5000 BP, 10% of DNA, vast genetic diversity
+
 
 Today 517,000, or 2.4 percent of Australians.
 

@@ -63,7 +63,7 @@ Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)
 
 
 
-[[𓉿]] DOOR > уйкэ Proto-Tungusic *ura- уркэ urkə [[𓉻]] arc  
+[[𓉿]] DOOR > уйкэ Proto-Tungusic *ura-* уркэ urkə [[𓉻]] arc  
 
 [[𓉐]] DOOR  θύρα f (thúra)  
 Aramaic  תרעא tar‘ā’, tar‘o’  ܬܪܥܐ  

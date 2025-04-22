@@ -121,7 +121,7 @@ some prominent examples are:
 𓎛 𓄿 𓏏 𓈅 𓏥 earth erd (Zazaki) ⇔ אֶרֶץ 'érets jord [[Geo]]rd [[Kur]]t court [[ground]]  
 𒅕𒁉𒂊 er-bé-e uribis urbis orbis > earth < [[yard]] jørðin [[garden]] [[guard]]  
 
-# Acker ≈ [[acre]] अज्र ájra agrar ἀγρός agrós  Italic *agros* *h₂éǵros Hecke  
+# Acker ≈ [[acre]] अज्र ájra agrar ἀγρός agrós  Italic *agros* *h₂éǵros* Hecke  
 𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ [[KUR]]  
 𒀀𒃼 a-gar3 𒅊 agar4  𒇋  agar2  𒆻  agar3   #ugāru Acker “meadow”  
 

@@ -13,7 +13,7 @@
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻𓂋 care ⇔ kerr (ku), guhgiran Latvian: kurls kurčias kurt xordu > sord (ab)surd  
 
 𓋴 𓎼 𓂋 𓀁 | silence | þegir@Rune *σϝίγ! schweiger σιγή (causative v. and n.) *þagjaną* þǫgull “taciturn” 𐌸𐌰𐌷𐌰𐌽  
-𓋴 𓎼 𓂋 𓀁 | silence | σιγή sigḗ®  σιγή sigí® ησυχία isychía *σϝίγ- *swíg-  
+𓋴 𓎼 𓂋 𓀁 | silence | σιγή sigḗ®  σιγή sigí® ησυχία isychía *σϝίγ-* *swíg-*  
 𓋴 𓎼 𓂋 𓀁 | silence, •deaf | 𒆹𒆪𒆪 	suk-ku-ku® sağır  
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ ! کر kar kurt xordu ყრუ q̇ru kuuro глух gluh глухі́ hluxí kuulovammainen  
 𓇋 𓌻 𓂋 𓄔 | be deaf | 𓌻𓂋 care ⇔ ⲕⲁⲩⲣⲓ ⲕⲟⲩⲣ кар  חֵירֵשׁ kheresh کھڕ khirr @Kurd gehörlos (PSM) κωφός  ⲣ⋍ωφ phr ?  

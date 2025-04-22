@@ -1,7 +1,7 @@
 [𓋹](𓋹) ankh  
 ⚓ Anker anchor ancora cognate with or borrowed from ἄγκυρα ánkura  
 
- *h₂enk- “corner, hirn” Henkel  
+ *h₂enk-* “corner, hirn” Henkel  
 
 لنگر langa / nanga / *anker* / senker  
 

@@ -24,7 +24,7 @@
 𓋴 𓐍 𓏏 𓍢 | weave, mould (bricks) |  
 ⇔ secured  
 𓋴 𓐍 𓏏 𓌦 𓂡 | trap | թակարդ tʿakard < ткать сотка́ть sotkátʹ +++  ⇔  թակ(ն) (tʿak(n), “stick, club, cudgel, mallet”  
-𓋴 𓐍 𓏏 𓌦 𓂡 | trap | թակարդ tʿakard < *teh₂g- “to touch, to take hold of” τεταγών tetagṓn and Latin tangō ⇔ tension  
+𓋴 𓐍 𓏏 𓌦 𓂡 | trap | թակարդ tʿakard < *teh₂g-* “to touch, to take hold of” τεταγών tetagṓn and Latin tangō ⇔ tension  
 𓇋 𓋴 𓈎 | hinder | ⇔ secure ⇔ cordon sth  
 
 𓋴 𓎝 𓎛 𓏜 | schon? | © make to endure, to last, make stay (in house), lengthen (life), last long |  ⋍secure ⇔ dura ?  

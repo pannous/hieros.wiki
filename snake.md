@@ -20,11 +20,11 @@
 𓈎 𓄿 𓃀 𓅱 𓆙 𓆙 𓆙 | coils (of snake)|quair.bent3 > serpent  
 𓍿 𓊪 𓎛 𓏏 𓉐 | cavern, hole (of snake)|covert : cavern ++  
 
-𓎡 𓄿 𓂓 𓏤 𓆙 | worm | *kŕ̥miš kermi @ [[Kerker]]  
+𓎡 𓄿 𓂓 𓏤 𓆙 | worm | *kŕ̥miš* kermi @ [[Kerker]]  
 
 𒈲 muš могой mogoj  
 𒈲𒄈 mušⁿĝiri₂ [[ma]]snakeʳ  [[𓆓]] [[𓆑]] [[𓆙]] [[𓆚]] [[𓆘]]  
-𒈲𒄈 ĝiri₂muš *kŕ̥miš kermi 𓎡 𓄿 𓂓 𓏤 𓆙 dangerous worm [[KUR]]  
+𒈲𒄈 ĝiri₂muš *kŕ̥miš* kermi 𓎡 𓄿 𓂓 𓏤 𓆙 dangerous worm [[KUR]]  
 
 𓆑 󳷝 󳷞 󳷟 󳷠 󳷡 󳷢 󳷣 󳷤 󳷥 󳷦 󳷧 󳷨 󳷩 󳷪 󳷫 󳷬 󳷭 󳷮 󳷯 󳷰 󳷱 󳷲 󳷳 󳷴 󳷵 󳷶 󳷷 󳷸 󳷹 󳷺 󳷻 󳷼 󳷽 󳷾 󳷿 󳸀 󳸁 󳸂 󳸃 󳸄 󳸅 󳸆 󳸇 󳸈 󳸉 󳸊 󳸋 󳸌 󳸍 󳸎 󳸏 󳸐 󳸑 󳸒 󳸓 󳸔 󳸕 󳸖 󳸗 󳸘 󳸙 󳸚 󳸛 󳸜 󳸝 󳸞 󳸟 󳸠 󳸡 󳸢 󳸣 󳸤 󳸥 󳸦 󳸧 󳸨 󳸩 󳸪 󳸫 󳸬 󳸭 󳸮 󳸯 󳸰 󳸱 󳸲 󳸳 󳸴 󳸵 󳸶 󳸷 󳸸 󳸹 󳸺 󳸻 󳸼 󳸽 󳸾 󳸿 󳹀 󳹁 󳹂 󳹃 󳹄 󳹅 󳹆 󳹇 󳹈 󳹉 󳹊 󳹋 󳹌 󳹍 󳹎 󳹏 󳹐 󳹑 󳹒 󳹓 󳹔 󳹕 󳹖 󳹗 󳹘 󳹙 󳹚 󳹛 󳹜 󳹝 󳹞 󳹟 󳹠 󳹡 󳹢 󳹣 󳹤 󳹥 󳹦 󳹧 󳹨 󳹩 󳹪 󳹫 󳹬 󳹭 󳹮 󳹯 󳹰 󳹱 󳹲 󳹳 󳹴 󳹵 󳹶 󳹷 󳹸 󳹹 󳹺 󳹻 󳹼 󳹽 󳹾 󳹿 󳺀 󳺁 󳺂 󳺃 󳺄 󳺅 󳺆 󳺇 󳺈 󳺉 󳺊 󳺋 󳺌 󳺍 󳺎 󳺏 󳺐 󳺑 󳺒 󳺓 󳺔 󳺕 󳺖 󳺗 󳺘 󳺛 󳺝  
 
@@ -52,7 +52,7 @@ duːša @ Brahui	𓆓 𓂧 𓆑 𓆙!! dužan 'sting' or Sanskrit dūṣa- 'pois
 𓊃 𓈖 𓆑 𓅱 𓂐 sangue (blood)  
 
 𒋛𒊒 	si-ru serpent #šerah  
-𒋛𒊒 	snake ⇔ #nerah ⋍ #nirah < *neh1-tr-ah2 natter  
+𒋛𒊒 	snake ⇔ #nerah ⋍ #nirah < *neh1-tr-ah2* natter  
 
 𓈖 𓊃 𓂋 𓏏 𓆘 | royal serpent|Nacar𓏏 > natter, nagar=snake@I18N +++  
 𓈖 𓋴 𓂋 | royal serpent|snákur Nager=snake@PIE नाग nāgá נָחָשׁ nakhásh nyoka@Bantu anguis  
