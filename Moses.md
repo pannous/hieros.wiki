@@ -109,3 +109,7 @@ the almighty judge in heaven and earth,
 𓅓 𓂠 𓅱 𓈖 𓆑 𓀀 𓏥 | garrison, (palace) guard, protector (of poor) | Mäzen Gaius Maecenas Etruscan  
 
 𓇳 𓄟 𓋴 𓋴 Ramses II 𓍉 𓈖 𓇳 Setepenre "Elect of Re" 𒃻𒋼𒅁𒈾𒊑𒂊𒀀 šá-te-ep-na-re-a Šátep'na'réa !
+
+𓅓 𓎔 𓇋 𓇋 𓀭 | guardian | √mayer <> mose messiah
+
+𓅓 𓉔 𓇋 𓄟 𓋴 𓂻 𓏥 | humble | māhaki Moses

@@ -41,3 +41,5 @@ steps
 𓍋 𓅓 𓂋 𓉴 | Step pyramid |  
 
 𓍉   TZ⇨#STP! stab/step(t)  𓍉  step™:stief=other  
+
+στέφανος (stéphanos, “crown, wreath”), from στέφω (stéphō, “to put round, to surround”). 

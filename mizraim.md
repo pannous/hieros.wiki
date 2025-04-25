@@ -18,6 +18,7 @@ Mit Rahina ميت رهينة mjt-rhnt 𓏠𓈖𓄤𓆑𓂋𓉴𓊖 "Memphis" mea
 
 Ramesses … "the land was named Aegyptus after him." (Manetho) ☑ 
 
+𓅓 𓋴 𓎛 𓆊 | crocodile |
 
 𓇥𓂋 𒈪𒈲 miṣir "border" ma.ṣir ⇔ [[march]] [[marsh]]  
 

@@ -1,4 +1,4 @@
-# good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏  
+# good < gaudi < grand / great < akkurat  𓅜 𓐍 𓏏
 
 𐀁-𐀄	ᵍe-u good gaudi კეთილება ketileba  
 𐀁-𐀄	ᵍe-u good  
@@ -96,7 +96,7 @@ Sachen = goods 𒐼𒂵 ŠA-GAⁿ Sachen "goods"
 𒂊𒋼𒊒 	ᵍe-ṭe-ru ge[[tear]] ⇔ Güter  
 𒂊𒋼𒊒 	save, to take away  
 
-# [[pro]] +  
+# [[pro]] +
 𒁍𒋗 	bu-šu •pros “property, goods”  
 𒁉𒋗 	bi-šu böse “bad”  
 𒁁𒋗 	BÀD-šu be-ʾəd be-šu böse “bad”  
@@ -109,7 +109,7 @@ great > ortho ⲁⲣⲉⲧⲏ    🇬🇷 f. goodness, virtue, valor,excellence,
 good > ğⲉⲩ > εὐ > eu ⇔ yay, joy  
 𒌵𒆤 uri-ke = uri.kid Agade / Akkat ⇔ heureka heureux 𓎛 𓊵 𓏏 𓊪  
 
-# top  
+# top
 𓏏 𓀜 | what is good, profitable, useful | top  *ṭāb-* טבא …  
 טבא ṭābā  
 טוב טוֹב tov   (to be good)  
@@ -131,7 +131,7 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 
 𓁹 𓃀 𓇋 𓈞 𓄑 𓏛 𓏥 | set a good example | > besser best = good@Persian  
 
-# bene bien bon  
+# bene bien bon
 𒁀𒉡   ba-nu  
 𒁀𒉡 	beautiful, begetter, brick mold, build, creator, engender, good, to be(come) good, to create  
 
@@ -239,3 +239,8 @@ good vs mean
 𒃻𒋗𒅅	niĝ₂šu-ĝal₂	šášuĝal niĝšuĝal (sic)	goods 	šášu Sachen (cheiro)			goods  
 
 धर्मः (dharmaḥ): virtue अधमः (adhamaḥ): vile/wretched  
+
+
+𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | im ה'top ᶴøn'fair gvreat > greet
+
+იყავი კარგად (iqavi kargad) — “be well”

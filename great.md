@@ -86,3 +86,10 @@ abigal  [FUNCTIONARY]  𒀀𒁉𒃲;𒀀𒉈𒀀𒃲;𒀀𒁉𒅅;𒀉𒁉𒅅  
 # [[mega]]
 𓅔 𓏮 𓄛 | giraffe | Berber: maɣɣar  ⇔ mega ⇔ ɣɣar is associated with height or greatness ☑  
 
+𓅓 𓍿 𓇬 𓇱 | arena | mqqar (great assembly, high place) 
+
+𓅨 𓂋 𓂋 𓏏 𓋘 | crown | കിരീടം kirīṭaṁ
+𓅨 𓂋 𓂋 𓏏 𓋒 | crown | great bright white
+
+𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | m hotep nfr wrt
+𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | im ה'top ᶴøn'fair gvreat > greet [[top]]

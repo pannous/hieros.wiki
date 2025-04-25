@@ -1,4 +1,4 @@
-𓈍 crown CROWN ⲭⲗⲟⲙ ⇔ circle 𓌤 Kranz 𓎝 ⇔ throne 𓈏  
+𓈍 crown CROWN ⲕⲗⲟⲙ ⲭⲗⲟⲙ > clom ⇔ circle 𓌤 Kranz 𓎝 ⇔ throne 𓈏  
 
 𓋑 𓋒 𓋓 𓋔 𓋖 𓋘 𓋙 𓋚 𓋛  
 󴘂 󴘃 󴘄 󴘅 󴘆 󴘇 󴘈 󴘉 󴘊 󴘋 󴘌 󴘍 󴘎 󴘏 󴘐 󴘑 󴘒 󴘓 󴘔 󴘕 󴘖 󴘗 󴘘 󴘙 󴘚 󴘛 󴘜 󴘝 󴘞 󴘟 󴘠  
@@ -173,5 +173,9 @@ Wanderwort : Taj тәж تاج تاج tāg թագ tʿag таж taž
 
 𒀭 AN 𒀉𒀭 a₂an date spadix (σπᾱ́δῑξ spā́dīx, “palm branch”) ⇔ koçan Kolben tandan Tanne crown ?  
 
+𓌂 𓐍 𓏏 𓏮 𓋘 | the Double-Crown | মুকুট mukuṭ  မကိုဋ် ma.kuit
 
+𓅨 𓂋 𓂋 𓏏 𓋘 | crown | കിരീടം kirīṭaṁ
+𓅨 𓂋 𓂋 𓏏 𓋒 | crown | great bright white
 
+𓎡 𓄿 𓋒 | (locality) Kush | <> 𓈍 crown CROWN ⲕⲗⲟⲙ ⲭⲗⲟⲙ

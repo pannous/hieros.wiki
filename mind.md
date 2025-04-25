@@ -1,4 +1,4 @@
-# mind  
+# mind
 
 [[𓄣]] [[ment]]  
 
@@ -36,3 +36,5 @@
 𒈬𒁲 mu-di mudi √mot  
 𒈬𒁲 muⁿdi √mend mind  
 𒈬𒁲 know  
+
+𓅓 𓎛 𓎛 𓏮 𓂻 𓈖 𓄣 𓏤 | with ingenious mind | im cherching mind 

@@ -14,6 +14,8 @@ See [𓈗](𓈗) for egyptian variants
 𓈞 ≈ 𒅁 •BR ( old reading ) > 𒅁 ʰIB ⇔ 𓎛 𓃀 𓃀 𓈅 𓈗 hybro hydro hygro  
 𓈞 = 𒁓 burᵒⁿ in 𒁓𒌅   bur-tu “cistern, well”  𒁓𒋢  pur-su “bowl” ⇔  
 
+𓏊 #wd •water pot in 𓏊 𓅱 𓀜 𓀀 𓏥 waiter وَصِيف waṣīf
+
 [[pot]] 𜎯 𔕷 𔕹 𐃢 𓎺 𓎻 𓐐 𓊸 𓈞 𓈟 Braut  
 
 𒀀 bu₄dur₅ ≈ [[water]] 💧 💦 𒀀𒋻 bu₄tar water channel #butuqtu #ahaš ☑  
@@ -182,7 +184,7 @@ water wasser waᵗer wa'er वार् vār 𐬬𐬀𐬭 var
 [[𓆛]] ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα @ [[Rhein]] arrain @ basque  
 [[𓆘]] Fortuna urania! [Uraeus] οὐραῖος jꜥrt rearing cobra[[𓏌]] urn ⇔ [[nur]] 𓈖 𓂝 𓂋 𓆛  
 
-# Gewässer  
+# Gewässer
 כ־ב־ס =>  
 כְּבִיסָה a washing, A laundering  
 

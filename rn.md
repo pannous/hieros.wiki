@@ -1,4 +1,4 @@
-# rn  
+# rn
 
 Germanic r⇔n shift [[rn]]  
 
@@ -19,3 +19,10 @@ give a gift
 
 𒍢𒁕𒉡 ṣi-da-nu Schwindeln vertigo paladin?  
 𒍢𒁕𒉡 ṣi-da-nu سَدَارَة sadāra [[RN]]  
+
+
+𓎛 𓏘 𓏏 𓏊 •herqurd ⇔ Celtic [kurmi](khem)   
+𓎛 𓏘 𓏏 𓏊 #ḥnqt Honig-Trunk:Med> ϩⲛⲕⲉ™ (hnke), ϩⲉⲙⲕⲓ (hemki) 
+
+Where does the unexplained n come from? [[𓎛]] 𓎛:Harn<Garn? ḥn<con<syn?>
+"Sometimes transliterated as ḥqt; the n hieroglyph, which is attested in alternative forms, Demotic, and Coptic, was probably left out for aesthetic purposes. " [[RN]]

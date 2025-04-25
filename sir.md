@@ -61,10 +61,10 @@
 𓊃 𓏤  sir: man (𓊃 [common](common)er > human )  
 
 
-# 𓅭𓇳  
+# 𓅭𓇳
 𒇽𒋗𒌓𒊕 | ˢEunuch | ⲥⲓⲟⲩⲣ siour סָרִיס sarís 𒌓 / ☼ / 𓅭𓇳 sir zar !? (  𒋗𒌓 cheiro/sū́ra/सूर )  
 
-# sir syrer  
+# sir syrer
 𓋴 𓇋 𓎛 𓃶 < 𒃻𒄣𒋾 šá-qu-ti šáquti "high"  
 𓋴 𓇋 𓎛 𓃶 | exalted | 𒍢𒊏𒀀𒋾 ṣi-ra-a-ti  
 
@@ -121,3 +121,4 @@
 𓊃 𓅨 𓂋 𓀁 | drink | #zwr ≈ sir 𓀁 je/yo :  
 𓋴 𓅨 𓂋 𓇋 𓀁 | drink | #svrj  
 
+𓋴 𓂝 𓎛 𓋘 | rank, dignity (of Royalty) | saha [[sir]] [[noble]]

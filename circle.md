@@ -499,3 +499,4 @@ chícharo "pea"
 zirnis  
 … ⇔ ዐተር ʿätär  
 
+𓅘 𓎛 𓊪 𓊌 | potter's wheel | dhoobada in Somali: giraangirta dhoobada (wheel of clay)

@@ -106,3 +106,7 @@ Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)
 𓈖 𓎡 𓏮 𓀁 | meditate on, think about | √gnost @ night  
 
 𓈖 𓎡 𓂺 | copulate | niquer FR +++  
+
+
+𓅓 𓏠 𓈖 𓇳 𓏏 | daily | 毎日の : まいにちの mainichi no … 𓈖 𓇳 𓏏 নিতে nite ≠ 每 night
+𓅓 𓏠 𓈖 𓇳 𓏏 | daily | рӯзмарра rüzmarra ≈ 𓇳 𓏏 ruts-maniana <> 𓅓 𓏠 𓈖 𓇳 morning

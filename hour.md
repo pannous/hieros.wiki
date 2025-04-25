@@ -3,6 +3,7 @@
 𓉔 𓂋 𓅱 𓇳 𓏤  
 𓉔 𓄿 𓏛 𓏥||time|hour  
 𓉔 𓄿 𓅱 𓏛 𓏥||life-time| era < houra  
+𓄿 𓏏 𓇳 𓏤 | moment, instant, time | •heurate > heute
 
 𒀉 AR ≈ hour "time"  
 

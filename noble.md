@@ -43,3 +43,5 @@
 𒍀	ušum	ušum	noble; snake			#ašaredu;bašmu;gitmālu  
 
 𓂋 𓏏 𓊪 𓂝 𓏏 | (fem.) noble, heir | •pharit > وريث warīth varis @ Turk vir  
+
+𓋴 𓂝 𓎛 𓋘 | rank, dignity (of Royalty) | saha [[sir]] [[noble]]

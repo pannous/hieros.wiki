@@ -53,7 +53,7 @@ BAR7    𒉈
 BARA2   𒁈  
 BARGI   𒌐  
 
-# 𓃢 𓃧 𓃨 𒁇𒁀𒊒 	bar-ba-ru > vargh > wolf ⇔ [[bright]]  
+# 𓃢 𓃧 𓃨 𒁇𒁀𒊒 	bar-ba-ru > vargh > wolf ⇔ [[bright]]
 
 𓃧 #wpj [[wolf]]  
 𓃨 #wpj-wꜣwt 𓌈𓃧 white wolf ⇔ *wĺ̥kʷos* lykos  
@@ -72,3 +72,6 @@ namrūtu 𒉆𒊒𒋾
 𒆉𒁇	 zabar₃ bronze [[permuted]]  
 
 𒉏𒄈 lightning #birqu בָּרַק بَرَقَ baraqa በረቀ bäräḳä ⲉⲃⲣⲏϭⲉ ebrēce [[bright]]  
+
+𓅨 𓂋 𓂋 𓏏 𓋘 | crown | കിരീടം kirīṭaṁ
+𓅨 𓂋 𓂋 𓏏 𓋒 | crown | great bright white
