@@ -1,4 +1,6 @@
-# QUE  
+# QUE
+
+𒂵 GAʳ gar 𓐍 𓂋 𓀒 kar que ⲕⲉ ⲕⲁⲓ ⲕⲉⲧⲓⲍⲉ ⲕⲁⲓⲧⲟⲓ ⲕⲁⲓⲥⲓ ⲕⲱⲥ que "and"
 
 1. [[genitive]] / possessive / reflexive pronoun marker 𔕰 𒆤 kwi/kwa qui/qua  
 2. [[𐀤]] qe, च ca que καί kaí, [[und]] auch, aussie, [[and]]  
@@ -14,7 +16,7 @@
 
 QUA ≈ ŠA  𒐼 𒎗 𒄭 [[4]]  
 
-# Adjectives  
+# Adjectives
 
 Adjectives via suffix **-que** -𒋡 -qa -𒂵 -GA 𒆗𒂵 [[kraft]]ig  
 Adjectives via suffix **-ig** -ique -y -𒋡 -qa -ak -ակ -ɑk -açʰ -աչ -ig  
@@ -26,16 +28,16 @@ Adjectives via suffix **-lich** -[[like]] ly-  [[al]]ig ?
 սպիտակ  əspitɑk  
 
 
-# pronoun que  
+# pronoun que
 𔕰 kwi/kwa qui/qua/que REL relative pronoun  
 𒆤 KE4 -[[que]] 𒆤 GE₂ 𒆤 GI₂ < [[quod]]  
 𒆤 kid > [[𒆧]]𒆠𒆤 Kiš-ke4 of Kish  
 
-# qui qua que > wie [[who]]  quad > what …  
+# qui qua que > wie [[who]]  quad > what …
 
-# con > que/von  
+# con > que/von
 
-# ad'que ak auch  
+# ad'que ak auch
 𐀤 qe  
 Bohairic: ⲕⲁⲓ (kai), ⲕⲉ (ke), ⲛⲉⲙ (nem), ⲟⲩⲟϩ (ouoh)  
 Sahidic: ⲕⲁⲓ (kai), ⲕⲉ (ke), ⲙⲛ (mn), ⲁⲩⲱ (auō)  
@@ -44,7 +46,7 @@ Sahidic: ⲕⲁⲓ (kai), ⲕⲉ (ke), ⲙⲛ (mn), ⲁⲩⲱ (auō)
 "JA"  
 https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/g%CA%B0e  
 
-# Question  
+# Question
 𒆠 ki que? quoi? "how?"  
 𒂊𒉡𒈠     ᵏe-nu-ma 𓍿 𓈖 𓌙 𓅯 | whence | quand  
 𒂊𒉡𒈠     when  

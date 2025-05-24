@@ -1,3 +1,5 @@
+𓄿 L in 𓇋𓄿 ≈ 𒌌,𒅆𒂠 ul, œil "old" / hiero
+
 𒌌 UL:DU old  
 𒌌𒉌 ul-li₂ 𒌌𒇷 ul-li #ulli ole' ol' [[old]] 𒌓 day: distant time  
 
