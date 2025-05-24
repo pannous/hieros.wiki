@@ -1,3 +1,5 @@
+[[Sumerian]]’s grammatical profile is agglutinative and ergative, a structure it shares with the Hurrian and Urartian languages, as well as [[Uralic]].
+
 Uralic languages are clearly distantly related with [Eurasian](Eurasian):  
 
 Minun nimeni on Adam  

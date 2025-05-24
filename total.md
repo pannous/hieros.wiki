@@ -9,6 +9,8 @@
 
 𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali  
 
+𒌅 #tud tout 𒌅 du₂	dù todos  "all" @ Sumerian 𒄷𒋛 u₅ huʳsi "all" huʳs 𓂋 𓋴 𓋴 her összes 
+
 [[𓋬]] accumulate ∑ compile 𓋬 𓂋 total 𓋬 𓂧 𓏏 𓇳  
 
 ⲑⲱⲟⲩⲧⲥ ↔ ⲑⲱⲟⲩϯ 	ŧoutˢ assembly  

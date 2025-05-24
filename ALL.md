@@ -12,6 +12,10 @@ all ողջ ołǰ [[whole]]
 
 𐌷𐌰𐌹𐌻𐍃  heilig / healed / healthy wealthy whole well < *kóh₂ilus*  
 
+𒄷𒋛 u₅, u5 "all" @ Sumerian
+𒄷𒋛 huʳsi "all" huʳs 𓂋 𓋴 𓋴  her összes
+𒌅 du₂	dù all~u, todos 
+
 𒀭𒊬 [[𒂵]]𒉌 𒈗𒌷, *Shar-kali-Sharri*   king of [[all]] kings  
 
 𓎟  

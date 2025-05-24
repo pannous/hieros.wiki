@@ -1,5 +1,7 @@
 ride ⇔ Reck reçeᵇ ⇔ ridge rigga rig (“to rig a horse”) rüsten@Ross hoss horse  ⇔ [[right]]  
 
+𒍮 rig reiss "pull"
+
 √ר־כ־ב r-c-b  
 
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 𓏲 𓍘 𓇋 𓆱 [[𓌝]] 𐎎𐎗𐎋𐎁𐎚 mrkbt /markabtu/  

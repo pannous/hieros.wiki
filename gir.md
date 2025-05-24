@@ -1,5 +1,5 @@
 [[𓃱]]  
-[𓂻](𓂻)  
+[𓂻](𓂻) 𒄊 
 [[𓈝]]  𓈙 𓂻 sh.ir ≈ [[gir]]  
 [[𒄊]] gir₃ 𓂻 جري gerī courier "run"  
 [[𒁽]] gir5 courier carrier @ 𓂻 𓏮  

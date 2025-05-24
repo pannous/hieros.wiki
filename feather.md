@@ -3,6 +3,8 @@
 [[𓇋]] feather 𒁁𒋻 pattar [[𓆄]] pter  
 [[𓇋]] πτερόν pterón [[𓆃]] базыр bazyr  
 
+𒉺 ptar 𓇋 f feather
+
 [[𓆄]]	сис (sis)  
 
 𓆄 𓅱 𓏏 𓏮 𓋛 | plumes (as diadem) | βvti [[feather]]s  
