@@ -2,7 +2,7 @@ Kante vs Carpe
 
 𒂠 ḪUN ≈ 𒋗 šu  
 
-𓂧 𓂩 𓂪 𓃆 𓂬  
+𓂧 𓂩 𓂪 𓃆 𓂬 <> 𓏠 ⲙⲏϣ Menge  
 𓂝 𓂞 𓂡 𓂠 𓂦 𓂡 𓂢 𓂟 see [[arm]] [[manu]]  
 
 𔑁𔑂𔑃𔑄𔐺  

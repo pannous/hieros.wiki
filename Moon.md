@@ -20,7 +20,7 @@
 𓇸 si-in month @ Elamite  
 
 𒌓 [[Sun]] "Uta" Šamaš 𒀭𒌓  
-𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô  
+𒌗  «Sîn»  "Iti" Moon  𒀭𒌍  𒀭𒂗𒍪  জোন zün  जुन jun ଜହ୍ନ jôhnô 𓀭 John Jaune?
 
 🌞 𒌓 सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬 (Brahmi script)  "sun"  
 🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar #uskāru 🌙 ⲟⲟϩ   "moon"  crescent ( [[ⲟ]] ⲟ=𐤏=ס=σ s!)  
@@ -34,8 +34,10 @@
 
 𒌋𒌋 [[sir]] 𒌋𒌋𒎌 ṣarani "kings"  
 
+𓇋 𓂝 𓎛 | moon | warxu @Akkadian 𓇋 𓎛 𓅆 waxing ☽ wake	✓! 
 𓇋 𓂝 𓎛 | moon | jꜥḥ יָרֵחַ yaréakh  
 𓇳 արեւ ɑˈɾɛv ⇔ Jahre [[year]]  
+
 
 Jericho < Yaraḥ 'moon' or lunar deity Yarikh, for whom the city was an early centre of worship.  
 

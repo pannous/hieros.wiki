@@ -6,6 +6,8 @@
 𒅁𒁀𒋛  ib-ba-si be/sei  
 𒁀𒀾𒋢𒌑 ba-as-su-u2 was/sei / were  
 
+𒁉𒅎 bi-im bīm "it is / I am?"
+
 
 From Proto-Indo-European *bʰuH-*  
 

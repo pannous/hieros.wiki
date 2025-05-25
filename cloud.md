@@ -1,3 +1,5 @@
+𓂋 𓊪 𓏏 𓇯 𓀭  𒅕𒉿𒌅 erpetuᵘᵐ "cloud" 𒌋𒁍 	u-pu
+
 σ̌ύνεφο šýnefo ⇔ 𓄤 ?  
 νεφέλη nephélē Nebel nubo  
 𐌼𐌹𐌻𐌷𐌼𐌰 milhma Milchig  

@@ -277,3 +277,6 @@ https://en.wikipedia.org/wiki/List_of_Elamite_kings
 (e.g. 𓇳 𓅭 𓏏 Sitre Re-Sait "Tia" God’s Mother, Great King’s Mother of Seti I / Ramses I)
 
 The title is already attested in the First Dynasty: one of the first holders was Merka,[2] official under king Qa'a. 
+
+sultan 𓇓 𓏏 𓈖 𒈗𒀀𒉌𒅕 lugal-anir HIS king
+he 	𒅔 𒉌	in, ni	hin, on, neutral,  𓆑 natter

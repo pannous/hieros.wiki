@@ -33,6 +33,15 @@ mimma etwas
 mimma šumšu alles  
 mimmû- alles von  
 
+
+𒀀 mû as question particle in
+𒀀, 𒈨, 𒈠, 𒈨𒑰𒀀	µa, me, ma , me'a "where"
+𒀀, 𒈨𒉆, 𒌓, 	µa, menam, µud? "when"
+𒀀𒁀	µa-ba "who"
+𒀀𒈾	µa-na "what" <> manner 
+𒀀𒉈𒁶	µa-na-gim manner "how"
+
+
 𒈨 𒈨𒀀 𒈨 𒈠𒀀 𒈠𒀀𒀀 me me-a ma6 ma-a ma-a-a mea ¿mā? where?, whither?  𒀀𒇷 mali nali woliᶜ where?  
 𒈨𒈾𒀀𒀭 	me-na am₃ menam mwhen-um "when?" ⇔ 𓐍 𓆑 𓏏 | cvnd | 𓍿 𓈖 𓌙 𓅯  | quando 𐍈𐌰𐌸𐍂𐍉 @ [[Kante]]  𓂝  
 𒈨𒈾𒋫 	me-na ta	menata since when?	since when? (𒋫 [[de]] )  
@@ -68,7 +77,7 @@ mimmû- alles von
 
 𒊘  urum3  "male" #zikaru  
 
-# ramānu OWN, [[SELF]] 𓆓 𓋴  
+# ramānu OWN, [[SELF]] 𓆓 𓋴
 𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑  
 ramānī 𒊏𒈠𒉌  
 ramānikunu 𒊏𒈠𒉌𒆪𒉡  
@@ -153,7 +162,7 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𓂝 𓈖 𓅂 𓈓 | myrrh | मुण्ड muṇḍ (𓂝:manu) पिण्ड piṇḍa  զմուռս zmuṙs مُرّ murr ...  
 
 
-# mit ≈ with  
+# mit ≈ with
 𒀉𒋾 ʷit-ti with, vice-versa, at, from  
 𒀉𒋫𒀠𒄰 ʷit-ta-al-kam come [[with]] mitkomm-  
 𓅓 𓂧 mittens @ manu  

@@ -3,6 +3,8 @@
 
 𓏏 𓊪 𓇯 𓀭  [[permuted]]/[[reverse]] 𒋫𒀊𒉺𒀸𒊭		ta-ab-pa-aš-ša /tappassa/ heaven, sky  
 
+𓂋 𓊪 𓏏 𓇯 𓀭  erpetuᵘᵐ 𒅕𒉿𒌅  "cloud"
+
 󴃙 urbis & orbis < 𓊖 𓏏 󴃙 𓊪 𓏏 𓎛 Ort-pitah "Lower Sky"  
 
 𓎡 𓎡 𓇰 ki-ik "sky" 𓇯 @ Elamite ⇔ 𒆪𒊌 ku-uk "roof circ ciel 𓁹 𓁺 𓁻 𓁼 𒅆  
@@ -29,7 +31,7 @@
 
 𒀭 𒆠  an-ki "the universe, heaven and earth" •sunky > sky  
 
-# [[air]] ⋍ sky  
+# [[air]] ⋍ sky
 𓅃 𓄿 air < арв arv < europe 𓅆 !  
 
 𒌋𒈦𒆏	gira sky, heaven, concealment  

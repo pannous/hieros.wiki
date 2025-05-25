@@ -1,5 +1,7 @@
 𓎛𓈖𓂝 #hna ḫna ξύν! con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
 
+𒃰 GADA co-add "with" 𓎛 𓂞 <> 𓎛 𓈖 𓂝
+
 [AND](https://en.wiktionary.org/wiki/and#Translations)  
 END! used at the end of a list to indicate the last item  
 
@@ -18,7 +20,7 @@ END! used at the end of a list to indicate the last item
 
 𒈠 maˢ moreover "and"  
 
-# auch 𐌰𐌿𐌺  
+# auch 𐌰𐌿𐌺
 𒀝 AK 𒀀𒀝;𐎹𒀝;𒄿𒀝;𒀀𒀀𒀝  ayak; a-ak; ya-ak 𐌰𐌿𐌺 auk auch ye'ek	 "and" @ Elamite  
 𒅇 •ak •auch 𐌰𐌿𐌺 •Eck  
 𒅆 IGI  
@@ -54,7 +56,7 @@ H hen/het/hag/her -𐌿𐌷 -uh 和 hé/hām [𓁷](𓁷) ḥr [𓎛](𓎛)[𓈖
 G ⇨ C  
 I ir y իսկ isk ja yet 就 jiù 𐌾𐌰𐌷 jah және jäne  
 J ⇨ I,Y ja  
-K ⇨ C ⲕⲉ ⲕⲁⲓ ⲕⲉⲧⲓⲍⲉ ⲕⲁⲓⲧⲟⲓ ⲕⲁⲓⲥⲓ ⲕⲱⲥ que ga gar  
+K ⇨ C ⲕⲉ ⲕⲁⲓ ⲕⲉⲧⲓⲍⲉ ⲕⲁⲓⲧⲟⲓ ⲕⲁⲓⲥⲓ ⲕⲱⲥ que ga gar 𒂵 GAʳ que kar "and"
 N но نو no < noch < (h)und-doch/auch [ante](ante) and [an](an) នឹង nɨng  
 O [و](و) or اور (aur) ⲟⲩⲟϩ  
 P /  
@@ -69,7 +71,7 @@ Y y や ya 与 yǔ
 Z zu⇨C  
 
 
-# [[com]] companion  
+# [[com]] companion
 𓌢 𓈖 𓏮  
 𜏥 𜎂 zana žaná жана́ зан [[gyne]] ⇔ жаңа "new" жана "and"  
 𓊃 𓏏 𓁐 zant ξανθός xanthos: blond 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥  

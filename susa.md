@@ -6,8 +6,10 @@ The Shahanshah was the sole regent, head of state and head of government of the 
 
 𒌷𒋗𒃻𒀭 URU.šu-šá-an Susaⁿ  
 
-𒈹𒂞𒆠 Susa  
-𒀭𒈹𒂞 Susanna (Goddess) ⇔ Isis ?  
+𒈹𒂞𒆠 Susa   MÙŠ.EREN.KI (? muSusa-Iran medina metropolis 𓄟 𓋴 𓋴 ?)
+𒀭𒈹𒂞 Susanna (Goddess) ⇔  Isis-Inanna ? (mystic? Muse?)
+𒀭𒎏𒈹𒂞 ⁿInšušinak
+
 
 𜎒𜎗𜎂 Su-š-na Susa [[Elamite]]  
 𜎒𜑰𜎂 Sušina Susa  
@@ -45,7 +47,7 @@ Puzur-Šušina(k) Ensi of Susa,  šagin of Elam"
 
 𒀀𒅆𒂞	er₂šeš₄	Heul Suse "weep(er)"  
 
-# Susa known as Royal City  
+# Susa known as Royal City
 Famous emblem : 𐇵 Lotus flower / Royal Rosette  
 
 Susa inhabited from as far back as the 8th millenium BC, became important after the 6th.  

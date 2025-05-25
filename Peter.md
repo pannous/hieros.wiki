@@ -5,6 +5,8 @@ Petrus = St. Peter
 𜑾𜑟𜐲 𜎂𜎳𜐾𜒇𜑟 Patek Nahhunte •Napᶥrunte?  𒀭𒀝 ≈ [[𓋞]] ≈ 𓇯  
 𜎼𜎅𜏧 𜐇𜏩𜏧𜐲 ᵛAtta Zemtikᵉ "my Lord Father" 𓊪 pa > 𜎼 va  𓇯 ≈ 𜐇  
 
+𓂋 𓊪 𓏏 𓇯 𓀭  erpetuᵘᵐ "cloud"
+
 
 𜎂𜎯 Napi nabu Neptun association through double water  
 𜎂𜎯 ⇔ 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) | Nun ≈ Nahhunteᵒ ⇔ Nornen  
@@ -17,7 +19,7 @@ Petrus = St. Peter
 
 𓊪 𓏤 𓅱 𓊖 | (pl.) gods of Pe | ?  
 
-# [[𓅷]] der Puter π[[𓅂]]  
+# [[𓅷]] der Puter π[[𓅂]]
 
 pótis “master” պետ pet بد  
    lord, master  

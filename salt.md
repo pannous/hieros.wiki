@@ -13,7 +13,7 @@
 ⲁⲙⲙⲟⲛⲓ ⲁⲕⲟⲛ ammonia(k) नमक namak  
 umunyu	𒁵 ammonia  
 munyu 𒁵  
-MUN [[𒁵]] ⇔ 皿 mǐn 𓏠 :  𓎛 𓋴𓏠 𓍖𓈒𓏥 加盐 gaa jim 鹽  
+MUN [[𒁵]] ⇔ 皿 mǐn 𓏠 :  𓎛 𓋴 𓏠 𓍖 𓈒 𓏥 加盐 gaa jim 鹽  
 ᵐyán 盐  < 皿 mǐn > mun muối iâm  নুন/লবন nun  
 diêm 盐 sīⁿ --  
 

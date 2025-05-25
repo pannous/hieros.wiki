@@ -10,16 +10,18 @@
 [[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜  σιγή sigḗ®.[am](ma) Schweigerim ⇔ Sieger?  
 [[𒍪]] ṣúˡ in 𒍪𒌒 ṣú.ub save < salve ⇔ salbe salam 𓋴 𓈖 𓃀 𓏜  
 
+𓆎 𓅓 𓁸 calm ṣalmuᵐ ṣalim™ "black"
+
 𓋴 𓎼 𓂋 𓎛 𓏜  secret שקט shéket سُكُوت sukūt سکوت sokut sükut@Turk ησυχία ἡσυχία [hē](h)sukhía 静けさ shizukesa 静寂 seijaku  
 
-# free saved slaves  
+# free saved slaves
 
 𒊩 SAL 𒊩𒎌 šal-meš salves save 𓋴 𓈖 𓃀 𓏜 salambus seelig (wegen leg) saalık sağlıq [[salam]]  
 
 𒐼𒇴𒋫 sa3-lam-ta [[salam]] salvat slavat "slave" follower attendant  
 
 
-# causative of Lahm:  
+# causative of Lahm:
 𐩡𐩲𐩣 "L(M"  make a peace settlement  
 
 

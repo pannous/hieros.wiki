@@ -2,6 +2,9 @@
 𓏠 [Numbers](Numbers) have a strong [𓏶](𓏶) M/N/BR component  
 𓏠 𓈖 𓃒  
 
+manûm	/maˈnuːm/ "count" 𓂧 𓂩 𓂪 𓃆 𓂬 
+
+
 𒌣 umun₂ [[main]] body, bulk, life-giving force 𓋹 𓈖 𓐍 ⲱⲛϧ umunḫ  
 
 𐄸 •[[Menge]] ≠ [[total]]  

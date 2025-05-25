@@ -125,7 +125,7 @@ Originally 𓌸 might have been used as "Heimer", see the [city Palette](https:/
 𒀀𒄯𒊓𒉡 	wild pigeon ⇔ peace + love!  
 
 
-# philie ⇔  
+# philie ⇔
 𒂊𒀳𒉡 	e-pin-nu  
 𒂊𒀳𒉡 	(seed) plough  
 
@@ -136,6 +136,11 @@ favourite of the great gods
 
 𒁈 BÁRA barag "Barack" بَارَك bārak “blessed” 𒁈 BÁRA Führer "Barak" 𓏏 𓆤 debora  
 
-# α ⇔ agápē  
+# α ⇔ agápē
 ἀγάπη agápē > ага́п aháp > la'heb love  
 It also connects with an Egyptian word for "plow/hoe" similar to german Hebel 𓉔 𓄿 𓃀 𓍁 𓂻  
+
+
+7 ÌR KI.ÁG
+𒀴 𒆠𒉘
+beloved servant <> [[heart]]

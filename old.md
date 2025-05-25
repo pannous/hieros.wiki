@@ -31,6 +31,8 @@ Hoch an Jahren : كَبِير اَلسِّنّ kabīr as-sinn
 [[𒁀]] baʳ baˡ in 𒁀𒁀𒀀 paleo "old man" babaya  
 𒁀 baʳ [[part]] [[break]] (𓎛𓋴)𓃀[[𓏴]]𓌪𓂡 kes-part @Ural  
 
+𒅆𒂠 LIBIR "old"  
+
 
 𓇩 𓏏 𓉥 | palace |  
 𓇋 𓇩 𓋴 𓆰 𓏛 | old, ancient | paleos παλαιός palaiós
