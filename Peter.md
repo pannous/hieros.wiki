@@ -5,7 +5,7 @@ Petrus = St. Peter
 𜑾𜑟𜐲 𜎂𜎳𜐾𜒇𜑟 Patek Nahhunte •Napᶥrunte?  𒀭𒀝 ≈ [[𓋞]] ≈ 𓇯  
 𜎼𜎅𜏧 𜐇𜏩𜏧𜐲 ᵛAtta Zemtikᵉ "my Lord Father" 𓊪 pa > 𜎼 va  𓇯 ≈ 𜐇  
 
-𓂋 𓊪 𓏏 𓇯 𓀭  erpetuᵘᵐ "cloud"
+𓂋 𓊪 𓏏 𓇯 𓀭  erpetuᵘᵐ 𒅕𒉿𒌅  "cloud"
 
 
 𜎂𜎯 Napi nabu Neptun association through double water  

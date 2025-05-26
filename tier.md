@@ -4,6 +4,7 @@
 [[𓄛]] Tier 𓂧𓂋𓄛  θήρ 𐌳𐌹𐌿𐍃 tsir@Bantu  
 [[𓄜]] tail  [𓄛](𓄛) 𒌋𒌋𒌆𒇻   man-tul-lu vs  
 [[𓅂]] tyw® طير ṭīr 𒋻𒊒 tar-ru < πTier ptero [[𓆃]] [🐦 bird](bird) madár  
+𒄷 iṣṣūru 
 [[𓃒]] Taur ⇔ 𓌻 𓂋 𓂺 𓃓 | fighting bull | 𒀫 amar  
 [[𓌻]] TAUR ⇔ tear [[tie]] 𓌻 𓂋 𓍢 𓂡  amarrar "bind"  
 [[𓆞]] #xa® чӏара	çʼərə  
