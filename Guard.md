@@ -1,4 +1,4 @@
-# 𓐍 𓂤 𓏏 𓏛 𓏥 guard > ward  
+# 𓐍 𓂤 𓏏 𓏛 𓏥 guard > ward
 𓀸 𓐍 𓏏 𓏛 𓏥 | overseer, administrator | guard kurator  
 𓀸 𓄿 𓅱 𓂡 𓏏 𓏮 | guard, ward |  
 [[𓂤]]  
@@ -20,6 +20,7 @@
 [[𒃼]] 𒃼𒁺	gar₃-du	gardu guard, soldier	#qardu [[guerre]]  
 [[𒆸]] GUR₄ guard 𒆸 LAGAB "block" •gab "rail, fence, side-wall"  
 
+𐎐𐎙𐎗 en.guar™ nġr Neger
 
 [[𒃡]] ʷur₃ Wehr [[ward]]  
 

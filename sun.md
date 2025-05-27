@@ -30,7 +30,7 @@
 𓆄 𓏏 𓅂 | West, sunset | সূর্যাস্ত śurjasto  
 
 
-# SOL > HEL  
+# SOL > HEL
 𒉌	sul in sulim 𒋢𒅆; 𒋢𒉌𒅎	su-lim; su-li₂im #šalummatu;	“radiance”		 #rašubbatu 𓇳 𓋴 𓃀 𓄿 𓇼 𓇳  
 
 
@@ -55,7 +55,7 @@
 𒀀𒀭 ŠEĜ3	 /seng/ (ver)sängen  
 𒀀𒀭 ŠEĜ3 še7 šèg? šemₓ ≈ Šamaš  
 
-# Sun [[season]]  
+# Sun [[season]]
 𒈬 šattum sannat ሰነት sänät 𐎌𐎐𐎚 šnt [šanatu](https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/%C5%A1anat-)  
 
 ṣ́ 	ፀ solar θ thalath  
@@ -77,7 +77,7 @@
 
 𓈙 𓆄 𓅱 𓀭 | Shu | "Air" < "Sky" God ⇔ Salam (peaceful)  
 
-# SUN ⇔ [[SHINE]] 𔗵 𓇶  
+# SUN ⇔ [[SHINE]] 𔗵 𓇶
 𒀯 šun₂ "shine"  
 
 𒊺𒊑𒅗 še-ri-zu šerizu sahra sun  
@@ -92,10 +92,10 @@
 𓇳 sheer "pure, clear" durchscheinend  
 
 
-# 𓇶 Strahl  
+# 𓇶 Strahl
 astral :  
 
-# SUN ⇔ star Stern 𓇼  
+# SUN ⇔ star Stern 𓇼
 𓅃 𓃒 𓇯 𓀭 ? | Saturn | 𓃒 Stiern “Horus bull of the sky ” "Shamash is the planet Saturn"  
 
 𒄭 ḪI •HEL 𒄭 ŠAR₂ 𒐬 ŠARU 𒄮 SUR 𒊹 ŠÁR 60*60* [[𓐍]] CHR •circle  KUR [[𓊖]] …  
@@ -109,29 +109,29 @@ astral :
 𓇳 gün ≈ 𒉺 kun2 	(shine)bright  
 
 
-# Sarah 𓊃𓅱𓇳  
+# Sarah 𓊃𓅱𓇳
 𓊃𓅱𓇳 #śwʳᵃ #śwⁿ 𔗆 sa₄ sun ⵙⵉⵏ sin [[ⵙ]]  
 𓊃𓅱𓇳 Sumera Šamra < Schwämmer > ϣⲱⲙ summer ամառ amaɾ  
 𓊃𓅱𓇳 Sumera > ღამე ɣamer Hamar ἡμέρᾱ hēmérā … day  
 𓈙 𓈗 𓇳 | Summer (season) | #šmw “Harvest” ShaMarRa summer schumera ☑ [[𒌓]] Shamash  
 𓆄 𓅱 𓇳 | sun, sunlight | shuin / [[sun]] ray + / [[shine]] ⇔ [[swine]] (rhyme)  
 
-# sun shade  
+# sun shade
 𓆄 𓅱 𓇋 𓇋 𓏏 𓇳 | shadow, shade | shuid / 𓋺 shade ☑  
 𒆳𒁕𒆪	šad-da-ku shade, shadow  
 𒄑𒀭𒊨	ĝeš-an-dul₃	ĝešandul	"tree shade"  
 
-# 𓇳 rad 🔴 red  
+# 𓇳 rad 🔴 red
 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra ερυθρό erythró [[red]] ⇔ Eritrea erotic  
 𐀁-𐀬-𐀲-𐀨 ˢe-ru-ta-ra 𓂧 𓈙 𓂋 𓅟  
 
-# jaune  
+# jaune
 ʃɪŋarɪn shiñarᵒⁿ! suwayan	sary sarı™ "yellow" ⇔ sárga Sára™ 🌞 Sem,Turk   keldaine⋍geld,gold sar=green 🗸  
 zafrā   ዘፍራ     𓊏 𓊪 𓇳, 𓊏 𓊪 𓇶 3. 𓋴 𓈙 𓊪 𓇳, 𓋴 𓈙 𓊪 𓇶 yellow, white, bright  
 
-# young  
+# young
 
-# gyne / gent  
+# gyne / gent
 ‘gün’ die Sonne  
 
 𒌓 gün in ᵏargentum 𒆬𒌓 •KÙBAR silver metal  
@@ -201,20 +201,20 @@ sunguard ☉𓀺 solgard 𓇳𓂤 shengri [[reanalysis]
 амра    ɑmrɑ    Sum.Ra  
 амра    ɑmrɑ    [[ma]]Ra  
 
-# sun dry  
+# sun dry
 dry = 𒌓 šarag 𒌓𒊬	šaragₓ 𒋗𒊒𒊌 šu-ru-ug šurug 𓋴 𓏲 𓈙 𓂋 𓇳 scorch "dry out" @ सूर sū́ra સૂર્ય sū́rya 𑀲𑀽𑀭𑁆𑀬  
 dry = 𒌓 ցամաք żʰɑmɑkʰ < 𒀭𒌓 summer Šamaš  
 dry = გაშრება ɡɑ.ʃr.ɛbɑ 𓋴 𓏲 𓈙 𓂋 𓇳  ʃr < 𓇶 Sarah  
 dry ≈ ʃrɛ 𓈙 𓂋 𓇳  
 dry > day Tag •track trocken getrocknet  
 
-# sun glow  
+# sun glow
 arder  рдеть rdetʹ ⇔ red & dry  
 أَشَعَّ ʔašaʕʕa ⇔ [[Ashur]]  
 चमकना camaknā ⇔ 𒌓 ցամաք żʰɑmɑkʰ  
 glühen ⇔ 𒌓 LAH  
 
-# sun light  
+# sun light
 𓇳 aura אוֹרָה orá אוֹר ór "light" ⇔ ray  
 𓇳 𓇶 ⲟⲩⲱⲓⲛⲓ •ˢouᵞᶴwinī ≈ rawšanī  see [[ⲩ]] [[ⲱ]] !  
 𓇳 𓇶 روشنی rawšanī रोशनी rośnī "light"  
@@ -229,19 +229,19 @@ glühen ⇔ 𒌓 LAH
 𒌓 LAH llum լույս luys light (secondary, not "sun")  
 𒌓 BIR₂ ብርሃን bǝrhān হৰ pühor प्रसार prasāra ! ⇔ bright fire burn:  
 
-# sun burn  
+# sun burn
 Sirius, Great Dog, Greek Σεῖριος Seirios "glowing, burning"  
 𓇮 𓏏 𓇼  
 𓇮 𓊪 𓂧 𓏏 𓇼 𓁐 s'photo see [[star]]  
 
-# Sun God (Lord)  
+# Sun God (Lord)
 𓇳 رَبّ rabb reis  
 ☼ Hera ⇔ heer herra Herr < κύριος kúrios 𓐍  
 ☼ zonjë señor isäntä  
 ☼ साहिब sāhib साहब sāhab 𓋴 𓃀 𓇼  
 𐌳𐍂𐌿𐌷𐍄𐌴𐌽 Drihten "God, lord"  
 
-# MORNING ашара ɑʂɑrɑ  
+# MORNING ашара ɑʂɑrɑ
 
 [[𒌓]]  
 旦	dan4	DAWN dayn 天 days  
@@ -295,7 +295,7 @@ dawn > δwn > sun ?
 𒂊𒆗𒌑𒅆 	e-reb šam-ši 𓅆  
 𒂊𒆗𒌑𒅆 	sunset  
 
-# suns = years  
+# suns = years
 𒊭𒈾𒀜 šanat [[year]] 𒆳𒌅  šat-tu 	“Zeit”  
 𒈬 šattim vs 𒈬𒀭𒈾  MU.AN.NA "Moon" 𒀭𒈾 ˢanno ᵐanno  
 
@@ -306,25 +306,25 @@ sun 		𒋾𒉿𒊍 (tiwaz)	Theus Tian 𓁹!
 
 𓋴 𓅓 𓋴 𓅱 𓀀 | elder, eldest| Samsonior > [[senior]]  
 
-# dry  
+# dry
 𓇶 | dry, dried | dray drei [[3]] 𓇶 > ray 𓇳 ra  
 [[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
 🌞 gün ⇔ 干 gān  
 
-# sun ⇔ fire  
+# sun ⇔ fire
 𒌓 PIᴿ PIR₂  
 
-# burn ⇔ bright  
+# burn ⇔ bright
 𒌓 PIᴿ PIR₂  
 
-# sun ≈ stone ?  
+# sun ≈ stone ?
 𒎎 [[𒌓]][[𒉌]] سینگ sing 𐫀𐫘𐫗𐫃 "stone"  
 𒎎 [[𒌓]][[𒉌]] ☼ solana ≈ शिला śilā "stone" ⇔ silicone silex “flint, silica” 𒊩 SAL  
 𒎎 [[𒌓]][[𒉌]] bir.nit "burned" •bini™ 𐤀𐤁𐤍 ʾbn > אֶבֶן éven® 𓇋 𓈖 𓂋 𓊌 vνnir "stone"  
 𒎎 [[𒌓]][[𒉌]] 𓇶 rocaᵒⁿ rock "stone" ⇔ trocken 𓇶 | dry  
 𒎎 [[𒌓]][[𒉌]] ☼ gün ≈ khẽnẽ "stone" جندل cendel ⇔ candle  
 
-# old sun : paleo šamaš  
+# old sun : paleo šamaš
 𒌓 ≈ 𒁓 in 𒌓𒋗𒈬 𒁓𒋗𒈬 par-šu-muⁿ pur-šu-mu [[old]] [[person]] पुराण purāṇa  
 
 suk  
@@ -332,18 +332,18 @@ suk
 𒀭 < Zeus in 𒀭𒋫 ზედა zeda  
 𒀭 Šamaš < Zem in 𒀭𒋫 ზემოთა zemota "upper"  
 
-# sun ⇔ signs  
+# sun ⇔ signs
 𒀭𒉣 an-zil #anzillu Anzeichen نشان niśān	 abomination  
 इशारा iśārā اشاره ešâre إِشَارَة ʔišāra "sign"  
 
-# sun ⇔ stars  
+# sun ⇔ stars
 𓇽 ࡔࡅࡁࡀ šuba ⵙⴰ sa "seven" 𓋴 𓃀 𓇼 𓏤 'The Seven' in Sabianism (Mandaeism)  
 
 𒊭𒀭𒊭𒊭	ša-an-ša-ša	šanšaša	(compound verb verbal element) 				cvve  
 
 𓇶 ≈ 𓄠 𓋤 𓄟 mes in  𓅓 𓈙 𓃭 𓇶 mešrad ምሴት məset ማታ mata "evening"  
 
-# sun rise  
+# sun rise
 зара́ zará зара́нак zarának זריחה זְרִיחָה zrikhá ცისკარი cisḳari  
 зора́ zorá شُرُوق šurūq  
 solopgang zonsopgang crăparea zilei  
@@ -365,11 +365,13 @@ solopgang zonsopgang crăparea zilei
 
 𓏏 𓃹 𓈖 | rise, raise | steigen ⇔  salire sorgere  
 
-# sun set  
+# sun set
 𒌓𒋙 sunset #šamši 𒋙 šuš [[set]] in 𒌓𒋙𒍑 utu-šu₂uš 𒌓𒋙 utu-šuš₂  utušuš  sunset; the West  
 [[west]]  
 
-# 𒅆 ≈ 𒌓  𓁹 ≈ 𓇳  
+# 𒅆 ≈ 𒌓  𓁹 ≈ 𓇳
 𒄿𒅆	i-ši	iši	radiance #šalummatum  
 
 𒃟	itima (GA₂×MI)	itima	shrine, chapel	a'tomb timo deem Denkmal Turm türbe? GA₂×MI chamber		#kişşu chaisse  
+
+1. 𒌚 𒁈      Nisānu        “beginning” Nisan נִיסָן  ⇔ [[new]] [[sun]]  

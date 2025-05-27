@@ -38,7 +38,7 @@ Pishon ⇔ one of these forms for [[fish]] :
 Pish ⇔ Fluss *plew-* “to fly, flow”  ⇔ fluō *bʰlewH-* “to overflow” possibly *bʰleh₁-* “to swell, blow”  
 Cognate with Ancient Greek φλέω phléō, “to abound” φλύω phlúō “to boil over”  
 
-# possible secondary connections with  
+# possible secondary connections with
 𓎛 𓂝 𓊪 𓏮 𓈘 | the Nile | •Harpy  
 Hephaestus, discoverer of fire 𓍒 𓍑 𓊮 Ptah God of craftsmen and creation  
 𓏢 harp 󴩯 󴩰 󴩱 󴩲 󴩻 󴩼 󴩽 󴩾 󴩿 󴪀 󴪁 󴪇  
@@ -56,3 +56,8 @@ Hephaestus, discoverer of fire 𓍒 𓍑 𓊮 Ptah God of craftsmen and creation
 harvest  
 
 π Ahramat Branch = "pyramid branch" of the nile, now dried up  
+
+
+𓈖 𓅘 𓃀 𓏏 | lotus-bud sceptre | nilotus-bud
+𓈖 𓅘 𓃀 𓏏 | lotus-bud sceptre | نیلوفر آبی nilufar-e âbi™  
+𓈖 𓎛 𓃀 𓏏 | lotus bud sceptre | نَيْلُوفَر naylūfar genus Nelumbo Nymphaea — see water lily  

@@ -29,6 +29,7 @@
 
 𓈞 𓋴 𓀔 | sit |  
 𓈞 𓋴 𓏏 𓀔 | site | orthography in Allen  
+𓈖 𓄓 𓏏 𓎼 | seat, throne | <> सिंहासन sinhāsan nider/hin.setzen <>  ບັນລັງ ban lang
 𓎛 [[𓈞]] 𓋴 [[𓀉]] hinsetzen זיצן هنیشتن hëništen نشستن nešastan  նստել n[stel](stell)  
 𓎛 𓆑 𓂧 𓀉 hinsetzen ⇔ هنیشتن hëništen حنش ħanaš(ter) [[𓆙]]  
 𓎛 𓆑 𓂧 𓀉 قعد gaʿad seat sofaᵗ יָשַׁב  

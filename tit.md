@@ -42,3 +42,5 @@ see [[title]]
 𓋆 𓏏 𓏏 𓏌 | milk, cream | दूध dūdh 𑀤𑀼𑀤𑁆𑀥 duddha दुग्ध dugdhá دۄد dọd دود dud  
 𓋆 𓏏 𓏏 𓏌 | milk, cream | latte@tit liquor@Luxor 𓋆  
 𓋆 𓏏 𓏏 𓂦 𓂋 𓏏 𓎸 | milky wine ? |  
+
+𓈖 𓄓 𓃀 | lap up, lick | nip @nipple !!

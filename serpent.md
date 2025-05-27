@@ -22,7 +22,7 @@
 𒈲 muš ≈ 𒈦 MAŠ mas more مار mâr "serpent"  
 𒈦 MAŠ ≈ 𒈲 muš in 𒈦𒆕𒎌 "serpent" ≈ حَنَش ḥanaš ⇔ змия zmija  
 
-# 𓋴 𓄜  
+# 𓋴 𓄜
 𒈨𒁍 	šib-bu serpent "a fierce mythical snake"  
 𒋛𒊒 	si-ru serpent #šerah 𒀀𒊭𒊑𒁺 	a-ša-re-du (mythical poisonous) snake, horned viper  
 ṣēru “snake” [[𒈲]][[𒈶]] ⇔ θήρ [[𓄛]]  
@@ -33,12 +33,12 @@ UŠUM 𒍘 serpent / natter  𒀸𒌇𒍗  (𒀸 aš/una 𒌇 du 𒍗 uš/bad )
 𒋛𒊒 	si-ru serpent #šerah  
 𒋛𒊒 	snake ⇔ nerah ⋍ nirah < *neh1-tr-ah2* natter  
 
-# bent  
+# bent
 Serpent ⇔ [[bend]] etymology obvious  
 𓆑 𓈖 𓍿 [[𓆙]] ϥⲉⲛⲧ snake (verb and noun)  
 𓆑 𓈖 𓏏 [[𓆑]] ϥⲉⲛⲧ worm (verb and noun)  
 
-# bunt  
+# bunt
 bunt 𓃀 𓆄 𓏏, 𓃀 𓏏 𓆙, 𓃀 𓆓 𓏏 (colorful) confirmed by other usage:  
 𓋴 𓍋 𓃀 𓆄 𓏏 𓏤 𓆃 𓏥 | many coloured of plummage (of Solar Horus) | 色  sè.bunt  
 
@@ -48,6 +48,7 @@ bunt ⇔ panta 𓎟 poly particoloured?
 
 𓈖 𓇋 𓎡 𓆙  | a serpent demon | > नाग nāgá  
 𓈖 𓋴 𓂋 royal serpent : Nager=[[snake]]@PIE नाग nāgá נָחָשׁ nakhásh nyoka@Bantu anguis snákur  
+𓈖 𓄓 𓊃 𓂋 𓏏 𓆗 | royal serpent | naga serᵖẽt / nažar ≈ nagar +++ DE/I18N
 𓈖 𓊃 𓂋 𓏏 𓆘 |  royal serpent  | Nazareth?  ⇔ azur (royal blue/red)  
 𓈖 [[𓄓]] 𓊃 𓂋 𓏏 𓆗 | royal serpent|  
 

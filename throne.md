@@ -24,6 +24,10 @@
 [[𒊭]] ša •sher 🪑 [[chair]] [[𓀻]] ⇔ 𒄑𒄖𒍝 kussī  
 [[𒊭]] TA [[𒋫]] taur throne  
 
+𓈖 𓄓 𓏏 𓎼 | seat, throne | enzi.gu <> 𒄘𒂗	gu₂en	!
+𓈖 𓄓 𓏏 𓎼 | seat, throne | <> सिंहासन sinhāsan nider/hin.setzen 
+𓈖 𓄓 𓏏 𓎼 | seat, throne | <> זיצן هنیشتن hëništen نشستن nešastan  նստել nstel
+
 [[𒄖]] guʳⁿ  
 
 𒄑𒄖𒍝  ᴳᴵˢ GU.ZA “throne”  
@@ -77,7 +81,7 @@ Often derived from Proto-Indo-European *dʰer-* (“to hold”),[1][2] but this 
 
 𓈍 | crown | [[𓎝]] Krone vs throne tânj tâj taç تاج tag tiara ϯⲭⲗⲟⲙ ZAR! ϭⲓⲭⲗⲟⲙ abesar caron نجcتهختو  ⲭⲗⲟⲙⲗⲉⲙ Kremlin  
 
-# throne names  
+# throne names
 [[cartouche]] names  
 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 [[horus]] [[name]] honory title  󴊇·… "serekh" 𓋴 𓂋 𓐍  ⇔  
 

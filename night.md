@@ -110,3 +110,7 @@ Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)
 
 𓅓 𓏠 𓈖 𓇳 𓏏 | daily | 毎日の : まいにちの mainichi no … 𓈖 𓇳 𓏏 নিতে nite ≠ 每 night
 𓅓 𓏠 𓈖 𓇳 𓏏 | daily | рӯзмарра rüzmarra ≈ 𓇳 𓏏 ruts-maniana <> 𓅓 𓏠 𓈖 𓇳 morning
+
+𒉎𒋼 ni₂teĝ₃ "fear" @ night
+𒉎𒊑 ni₂RI 𓈖 𓂋 𓅱 𓆂 𓂡 𓏥  нгэлэ- ŋele- @ Manchuria 
+𒉆𒋼 nam-te 

@@ -24,6 +24,8 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 #minû 	ennam "what"  
 
+𓈖 𓅓 𓂝 | (int.) who ?, what ? | 𒀀𒈾 ana…ma? nam.who? nämlich? mnwo?  vs	 nwer? nur@Basque	
+
 mannum wer?  
 mīnum was?  
 ana mīnim warum?  

@@ -77,4 +77,7 @@ new moon 𓊪 𓊃 𓂧 𓈖 𓇷 ⇔ 𓊪 𓋴 𓆓 “nine” •pičid > ви
 
 𓐍 𓈖 𓇓 𓅱 𓀭 | Khonsu Moon(god) | चन्द्र candra [[new]] [[moon]]  
 
-1. 𒌚 𒁈      Nisānu        “beginning” Nisan נִיסָן  ⇔ [[new]]  
+1. 𒌚 𒁈      Nisānu        “beginning” Nisan נִיסָן  ⇔ [[new]] [[sun]]  
+
+𓈖 𓃀 𓇋 𓏏 𓌟 𓆰 | reed | نی ney.phyto @nile neo? <> cañavera
+𓈖 𓅘 𓃀 𓏏 | lotus-bud sceptre | nilotus-bud

@@ -166,3 +166,4 @@ She's not my wife.
 
 𓅘 𓎛 𓎛 𓇳 ≈
 𓈖 𓎛 𓎛 𓇳 𓈇 | eternity | ⲉⲛⲉⲣⲍⲓⲁ [[𓈇]] two ≈ zwi 𓅘 𓎛 𓎛 𓇳  <> inertia <> inactive indolence vs endure
+𓈖 𓅘 𓎛 | eternity, for ever | Nirvana

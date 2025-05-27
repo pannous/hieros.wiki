@@ -1,4 +1,4 @@
-# 🪷 lotus  
+# 🪷 lotus
 
 𑁍 LOTUS [[Brahmi]] sign 𐩕 🧘  
 
@@ -10,10 +10,14 @@
 𓊃 𓈙 𓈖 𓆸 | lotus | Susan™ Seshen Zesch'n ⇔ Tuschen! zeichnen!? /  
 𓊃 𓈙 𓈙 𓈖 𓆸 | lotus |  Silily Laila Lilie / ciCylon / Sicily  
 
+𓈖 𓅘 𓃀 𓏏 | lotus-bud sceptre | nilotus-bud
 
 𓈖 𓅘 𓃀 𓏏 | lotus-bud sceptre | نیلوفر آبی nilufar-e âbi™  
 𓈖 𓎛 𓃀 𓏏 | lotus bud sceptre | نَيْلُوفَر naylūfar genus Nelumbo Nymphaea — see water lily  
 𓈖 𓎛 𓃀 𓏏 | lotus bud sceptre | ⇔ 𓅘𓎛 𓃀𓏏[[𓆹]] bud  
+
+𓈖 𓅘 𓎛 | eternity, for ever | мәңге mäñge 萬古 mʉɐnguo منڭو m-n-ŋ-u, “eternal”  bengi@Turk
+𓈖 𓅘 𓎛 𓇳 𓎛 | eternity, for ever | Nachher / Nachher vs helwick=ewig (helix) nirvana
 
 𓆹 bud 𓆺 Blüte 𓆸 phyto [[𓆰]] Blatt plant  
 

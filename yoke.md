@@ -1,10 +1,13 @@
 𒄿𒌑𒃷 ᶜi-ú-kan yoke *yugóm* explicit  
 
-𐎓𐎍 ʿl #yokel full reading [[𓏥]]  
+𐎓𐎍 ʿl #yokel full reading 𐎓 yek [[𓏥]]  
 
 𓎆 ≈ Ո (Hathor yoke)  
 
-𒄿𒌑𒃷 • (y-ú-kan) ᶻyoke  
+𒄿𒌑𒃷 •y-ú-kan ᶻyoke  
+
+厄 è'ag áik 轭 衡 頸木 やく yaku *qreːɡ* “yoke”
+
 
 𒍨 ZIQ 𒍠 ZAG Zügel жүгөн Zaumzeug "donkey-bridle" #zib₂ ⇔ صُرْع ṣurʕ srian սանձ sanj узда  
 𒍠 ZAG 𓎀 Zügel ziqq ζυγόν zugón ᶻyewgóm ᶻyoke զույգ zuyg זוּג zug זוֹגָא zōḡā  𒍨𒁍 ZIQ… 𒍝𒀊𒉼  
@@ -16,6 +19,9 @@
 
 𒍝𒀊𒉼 za-ap-pan Zwang ζυγόν zugón "yoke" Zügel ⇔ Gespann  
 
+𓈖 𓅘 𓎛 𓃀 𓄹 𓏏 | neck | neck-pode neck-bone / Nacken-bein <> yoke!! <!!!>
+𓈖 𓅱 𓎛 𓃀 𓅱 𓃒 | ⁿyoke-oxen | ñeck 𒉌𒄿𒊒 nīru-bull נִירָא nīrā  牛軛 牛轭 niú'è  <!!!>
+𓎛 𓃀 𓅱 𓃒 | to tie up, to bind | y'herbut يربط AR++ <> [[bind]]
 
 
 [[missing]]  
@@ -51,3 +57,4 @@ _  𒌋𒐀·𒋰𒈫 ≈ 𒌋𒐺𒈫 𒌋𒐺𒁹𒁹 #niri yoke
 
 
 𓋴 𓐪 𓂧 𓏌 𓅱 𓏏 𓂻 | sailing | < شِرَاع širāʿ < syrer vs Segel ⇔ Seil Zügel  
+
