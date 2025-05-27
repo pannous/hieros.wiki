@@ -32,3 +32,5 @@
 # [[manner]]
 
 𒁍𒉡 	bu-nu | appearance, face | φαινό in phenomena φαινόμενον phenomenon  
+
+𒌝𒈬𒄣 um-mu-qu deep-thinking

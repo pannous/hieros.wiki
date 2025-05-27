@@ -1,5 +1,6 @@
-𓈙 𓂋 𓂋 𓅪 shor[[de]] short < 𓎡 𓅪 കുറു kuru kurz  
-𓎡 𓏏 𓏏 𓅪 cute < [[cut]]  small/short  
+𒆪𒊒 ku-ru kuru™ kurz #kurītum court 𓅪 short >
+𓈙 𓂋 𓂋 𓅪 shor[[de]] short < 𓎡 𓅪 കുറു kuru kurz  > 𓎛 𓂝 𓅪, 𓎛𓅱𓂝𓅪
+𓎡 𓏏 𓏏 𓅪 cute < [[cut]]  small/short  #kurītum 
 𓎡 𓏏 𓏏 𓅪 cute छोटा choṭā short குட்டை kuttai കൊച്ചു kot͡ʃt͡ʃu kurz (z=ts) 𓎡 𓅪 കുറു kuru ಚಿಕ್ಕ chikka  
 [𓎡](𓎡)𓏏𓏏[𓅪](𓅪) cute, छोटा choṭā, short, کوچک kuchak, culittle gwanɖ quant  
 [𓎡](𓎡)𓏏𓏏[𓅪](𓅪) kurz, குறு kuru[de] [𓎡](𓎡)𓏏𓏏[𓅪](𓅪), 𒆸 gud8 ⇔ [cut](cut)  
@@ -14,6 +15,7 @@
 
 short ⇔ shrew : [[mouse]] micra 𓈖𓐍𓅪 minuscule [[small]]  
 
+𓋴 𓎛 𓅱 𓂝 [[𓅪]]  𒄷𒋚𒄷 	ḫu-šaḫ-ḫu shortage
 𓋴 𓎛 𓅱 𓂝 [[𓅪]]  se'ḫor(don) shorten causative of :  
 𓎛 𓂝 [[𓅪]] ḫor kurz կարճ karč karg short court ϣⲁⲣⲁ [[𓈙]] 𓂋 𓂋 [[𓀔]] [[chard]] ⇔ [[cut]] [[𓌪]][[𓊌]]  
 𓎛 𓂝 [[𓅪]] ḫar gearr	goirid	giare @ Celtic  
@@ -36,3 +38,9 @@ short ⇔ shrew : [[mouse]] micra 𓈖𓐍𓅪 minuscule [[small]]
 "trenne nie ST denn es tut ihm weh"  
 
 𓋴 [G](G) [S](𓋴)  
+
+𓎡 𓏏 𓏏 𓅪 > 𒄭𒋾𒌅 	ḫi-ṭi-tu hiatus loss, shortfall
+
+?𒆪𒊒 	mak-ku-ru Micker √micro +++
+?𒆪𒊒 	dwarf, short (person) 
+𒆪𒆪;𒆪𒆪𒆪	eh₃; ehehhe	cripple, dwarf	kur*pol*  korrigan  ка́рлік kárlik کوتوله kutule kurcaci

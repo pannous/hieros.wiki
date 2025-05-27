@@ -1,6 +1,9 @@
 𓄔 𓄕 𓂈  
 [𓄔](𓄔)  
 
+𓇥 𓂋 𓆓 𓄔 | leaf | ear™ #artum @ Akkadian!  وَرَقَة waraqaᵐ 
+
+
 𒌇 TUK take-up acquire => 𒄑𒌇 hear, ear
 
 𒌑𒅗𒌦 ᵛú-zu-un ву́ха vúxaⁿ 𐌰𐌿𐍃𐍉 ᵛausō οὖς ᵛoûs < گوش guš Goschen ☑ PIE!  
