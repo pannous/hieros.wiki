@@ -1,4 +1,4 @@
-# Archaic inventions  
+# Archaic inventions
 
 Archaic inventions are those that can already be observed in other animals and are  
 predating [[paleolithic-inventions]] of mankind:  
@@ -34,7 +34,7 @@ predating [[paleolithic-inventions]] of mankind:
 • pretending  
 • depots  
 • adornments  
-
+• knot tying  (orangutan! immitating human)
 
 • Tool Use: Primates, birds (such as crows and some raptors), and even octopuses use objects in their environment as tools for obtaining food, self-defense, and solving problems.  
 • Medicinal Use: Certain animals, like chimpanzees and elephants, have been observed consuming specific plants with medicinal properties to treat illness or aid in digestion.  

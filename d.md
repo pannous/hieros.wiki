@@ -12,6 +12,7 @@
 [𓉴](𓉴) pyramidon  
 [[𓊽]] Djet  
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
+[[𒆕]] DU do!
 [[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir” 𜐅𜒇 ᵈI.N [[don]]  
 [[𐁄]] DWO dad dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  
 [[𐀴]] ti Linear B  

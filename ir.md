@@ -1,4 +1,4 @@
-𓂻 𓂽 RE > L > Ⲗ [[λ]]  right & left see regal vs legal  
+𒅕 𓂻 𓂽 RE > L > Ⲗ [[λ]]  right & left see regal vs legal  
 
 IR  [[𒅕]] rob, bring 𓂻  
 ÌR 𒀴 #warad warden, slave  

@@ -105,7 +105,7 @@ Lebanon 𓂋𓏠𓈖𓈖𓈉 old form Ruben? Rugammon El'Gammon > Canaan? ⇔ Rw
 𓋁 𓊡 𓏏 | the east wind |  
 𓋁 𓏏 | the East |  
 𓋁 𓏏 𓃀 𓊖 𓏏 𓏤 | the East |  
-𓋁 𓏏 𓏏 | the East | Lebant / Lebanon / Levante / Steppeƒ / vs sharq ssaban : east wind Hin saba, Per ssaba  
+𓋁 𓏏 𓏏 | the East | Lebant / Lebanon / Levante / Steppeƒ  vs sharq ssaban : east wind Hin saba, Per ssaba  
 
 󴕝 󴖗 [[west]] & vostok = east  
 
@@ -115,7 +115,7 @@ ii 2 mal-ki GAL.MEŠ šá ṣi-taš u ši-la-an
 ii 2 maliki große   šá ☼𓊢east u. sol☼layn  
 ii 2 great rulers from east and west  
 
-# south east  
+# south east
 𒊓𒋾𒌝 		sa-ti-um satium	 east wind; easterner; east  
 𒅎𒊕𒋾𒌝 	tumu sa₁₂ti-um  
 𒅎𒊕𒌅𒌝 tumu sa₁₂tu-um  
