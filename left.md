@@ -21,8 +21,11 @@ Turk: çep чап čap
 left < rück ?  
 𐀩-𐀦-𐀕-𐀜	re-qo-me-no	•'left behind or over' ⇔ o-pi-ro-qo [[pe-ri-ro-qo]] οί δ᾽οῖοι λείπονται  
 
-𒋗𒈨𒇻 | the left | 	šu-me-lu شُمال šumāl 𒆏 ϣⲙⲟⲩⲗ šmoul 𐎌𐎎𐎀𐎍 šmảl סְמָלָא‎ səmālā ܣܡܠܐ  
-
+# small hand
+𒋗𒈨𒇻 | the left | 	šu-me-lu شُمال šumāl 𒆏 ϣⲙⲟⲩⲗ šmoul 𐎌𐎎𐎀𐎍 šmảl סְמָלָא səmālā ܣܡܠܐ  
+𒆏𒁍 šumēlu שְׂמֹאל smol small(hand) schummel?? 
+左 zuǒ maldekstra		
+𓍋 𓃀 𓏮 jambal jumbul?
 
 zuo 𓀝 	do		man striking, with left arm hanging behind back  
 

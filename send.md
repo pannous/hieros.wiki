@@ -1,13 +1,24 @@
 𒈾𒋙𒉌 na'šuni™ send / bring (an… / [[syn]] )  
 
+𓊄 𓃀 𓂻 | safari | 
+𒊭𒉺𒀸 šapārum 𓋴 𓉐 𓂻 “to send to”
 𒀾𒁍𒊒 ašpúruᵗ 𓋴 𓉐 𓂻 transport "send"  
 𒀾𒁍𒊏 ášpura 𓋴𓉐𓂻 spur™ aus-port  
-𒀾𒁓 ášpur  
+𒀾𒁓 ášpur 𓈙 𓃀 𓏴 | send (message, words, answer) | 
+𓅱 𓈙 𓃀 𓀁 | answer |
+
+
+ἐπῐστέλλειν epĭstéllein abbestellen, überstellen, aposteln, … "send"
+
+𒌉𒅆𒅁𒊑𒅎 mār šiprim "messenger" <> 
+šiprum m (construct state šipir, plural šiprū) work, task, activity, mission, message, report, commission
+
 
 𒌑𒊏𒀀 ᶠu2-ra-a fuhre "send"  
 
 [𓊄](𓊄)  
 
+𓋴 𓃹 𓈖 𓌕 spun < sporn ašpúruⁿ "send"
 𓋴[𓃹](𓃹)𓈖[[𓌕]] 'send' გაგზავნის ɡɑ'ɡzɑvn  ge.gsen.do gesendet  
 
 𓋴 𓏃 𓈖 𓏏 𓂉 𓏛 | advance, promote | SEND  

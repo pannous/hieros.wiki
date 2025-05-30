@@ -70,3 +70,5 @@ Semit @ [[swamp]] שׁ־ו־ם š-w-m 𓋴 𓇐 𓅓
 •Hyksos Semqen 𓋾 𓏘 𓆷  𓋴 𓅓 𓏘 𓈖 •Semitan Saᵐites (archeology) ≈ 
 Saites/Silites; reign 19 years (A, E and J), Salatis Salitis Σάλιτις first Hyksos king (Manetho)
 • Seker-Har
+
+𒍠 imittu 𓇋 𓏠 𓈖𓊿,  𓋀 𓂢  2. 𓊿  3.  𓋀 𓂢,  𓅆 𓏏𓏮

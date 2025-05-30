@@ -3,7 +3,7 @@ Red [colors](colors)
 𓂋 red = mouth @ Russian  
 𓂋 ratio 𒊑𒋗 	rešu [[head]]  
 
-𒀤 	#ruššû "red"  
+𒀤 	#ruššû rosso "red"  
 𒊑𒋗𒌅 	ri-šu-tu «rosette»	reddening, redness  
 
 𒍽 𒄊	ʳhuš ʳhuš₂ •Ross 𒀤 	#ruššû "red"  
@@ -28,8 +28,10 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 ⲧⲱⲣϣ tuschreϣ 𓂧 𓈙 𓂋 𓅟 red  (ⲱ soft ∑ ok) #dšr  
 ⲧⲱⲣϣ tomars   𓏏 𓄟 𓋴 𓏞 𓏜 de.mars ⲙⲟⲣϣ red ☑ mitas@Hittite  
 
-𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם adom 𓋴𓏞 > 丹 dan1 tan tin Ton taint དམརཔོ dmrpo > ແດງ dǣng “red”  
-𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis* qırmızı قرمز ghermez *kŕ̥miš* “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל karmīl “red”  
+𓍘 𓅓 𓋴 𓏞 | red, ruddy, violet | #ṯms damsè𓏞 dānsè 丹色 vs crimson! [[𓍖]]  <> blood
+
+𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם adomˢ 𓋴𓏞 > 丹 dan1 tan tin Ton taint དམརཔོ dmrpo > ແດງ dǣng “red”  
+𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis* qırmızı قرمز ghermez *kŕ̥miš* “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל karmīl:
 𓍿𓅓𓋴𓏞 ⋍ crimson *kŕ̥miš* “worm” 𒁍	sir₂ 𒊺𒅕 še-er	šer	reddening ☑  
 𓍿𓅓𓋴𓏞 ⋍ crimson 𓍘 𓅓 𓋴 𓏞 kırmızı クリムゾン 🔴⚫ կարմիր kaɾmiɾ Kamin🔴 “red”  ក្រហម krɑhɑɑm  
 𓍿𓅓𓋴𓏞 ⋍ [[charm]]s 𓐍 𓅓 𓊮 ⲭⲣⲱⲙ fire! [[𓊮]] ⇔ घर्म gharma warmth ក្រហម grəhorm  
@@ -63,6 +65,7 @@ Kinaḫḫu "red-purple" see [[phoenix]]
 𒁱 DARA4 | red | ερυθρό erythró  
 𒁱 DARA4 | red | red [[reverse]] රතු ratu  
 𒁱 DARA4 | red | •derma དམར་པོ dmar po “red”  
+𒁱 DARA4 | red | •derma 𓍘 𓅓 𓋴 𓏞 ṱamas tomato red 
 𒁱 DARA4 | red | •DAŠRA 𓂧 𓈙 𓂋 𓅟  
 𒁱 DARA4 | blood | darah@Malay ꨕꨣꩍ  Austronesian *daʀaq* *zuʀuq* dugo  
 𒁱 DARA4 | blood | •derma > דְּמָא dəmā 𒄷𒄭 dāmu ደም däm ⵉⴷⴰⵎⵎⵏ m idammn 𐤃𐤌 [[adam]] ⇔ αἷμα [[𓄛]] deer  

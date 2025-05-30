@@ -2,9 +2,12 @@
 [[𓎟]] = [[𒆕]] kali "Keil" vs Kerbe káː-k  
 [[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ [[total]]  
 
+
 all ողջ ołǰ [[whole]]
 
 𐀓𐀱𐀞	ku-su-pa	ξύμπαν >σύμπαν	whole  
+
+全 quan ≈ 𓎟
 
 𓎟 pan | nap 𒆗 nap 𓎟 ≈ 𓋞 kal-du ☑  
 

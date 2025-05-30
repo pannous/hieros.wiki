@@ -10,6 +10,8 @@ rn
 
 𓈐 | far (from) | weit weg : wòːk-à  
 
+𒊑𒄣 	ri-qu riqum	reach(ing) 𓍯 𓄿 𓀜, 𓍯 𓄿 𓈐		nešû 
+<>
 𒊑𒁶 ri-kim requiem "passage" ⇔ far reach  
 𒁶𒊑 gim-ri gimri 𓇥𓂋 gemære "extend"  
 

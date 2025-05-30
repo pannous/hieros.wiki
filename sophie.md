@@ -171,3 +171,29 @@ Eusebius see Manetho from Sebennytos [[Pharaoh]] list
 
 𓎼 𓈖 𓄡 𓇼 | serve (someone) |
 𓎼 𓈖 𓄡 𓏏 𓇼 | star | 
+
+
+
+Verbal noun of 𒊭𒉺𒀸 (šapārum, “to send to”). The sense development is akin to Classical Greek ἐπιστολή (epistolḗ, “message, letter”) from ἐπῐστέλλειν (epĭstéllein, “to send to”).
+    (Old Babylonian) IPA(key): /ˈʃip.rum/
+𒉣𒈨𒋳 šiprum m (construct state šipir, plural šiprū) (from Old Akkadian on)
+    message, report, commission
+    (Old Akkadian, Old Assyrian) messenger 
+        Synonym: 𒌉𒅆𒅁𒊑𒅎 (mār šiprim)
+    work, task, activity, mission
+
+Alternative forms
+    šipru (non-mimated)
+    𒆥 (KIN)
+    𒅆𒅁𒀸 (ši-ip-rum)
+    𒈨𒀸 (šip-rum)
+    𒅆𒅁𒊒 (ši-ip-ru)
+    𒋛𒅁𒊒 (ši₂-ip-ru)
+    𒈨𒊒 (šip-ru)
+
+Descendants
+→ Aramaic: סִפְרָא (sip̄rā), ܣܶܦܪܳܐ (sep̄rā, “book, scroll”)
+    → Arabic: سِفْر (sifr, “book”)
+→ Biblical Hebrew: סֵפֶר (sép̄ɛr, “letter; document, book, scroll”)
+    → Israeli Hebrew: ספר (séfer, “book”)
+→ Ugaritic: 𐎒𐎔𐎗 (spr, “tablet; writing; letter”)
