@@ -311,3 +311,6 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𓋴 𓃹 𓈖 𓉿 𓂡 | open | <> ἀνοικτός anoiktós reverse
 
 𒅕𒁍  ir-bu | locust | אַרְבֶּה arbé  (straight forward!) <> 𒉅 BURU₅ [[reverse]]
+
+
+𓇆 𓎡 𓄿 𓅱 qaruⁿ <> warqu  𓅱 𓄿 𓎡 𓇆  "green

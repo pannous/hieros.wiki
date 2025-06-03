@@ -23,4 +23,3 @@ RE7 [[𒁻]] rex : king,
 RE- as reflexive prefix attested in  
 𒌷𒁀 eri.ba erība replace  
 
-𓇳 ≈ 𒄭𒄊𒋗 	ruš-šu ruššu rosso red  

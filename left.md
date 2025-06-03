@@ -23,7 +23,7 @@ left < rück ?
 
 # small hand
 𒋗𒈨𒇻 | the left | 	šu-me-lu شُمال šumāl 𒆏 ϣⲙⲟⲩⲗ šmoul 𐎌𐎎𐎀𐎍 šmảl סְמָלָא səmālā ܣܡܠܐ  
-𒆏𒁍 šumēlu שְׂמֹאל smol small(hand) schummel?? 
+𒆏𒁍 šumēlu שְׂמֹאל smol small(hand) schummel?? <>  شِمَالًا šimālan
 左 zuǒ maldekstra		
 𓍋 𓃀 𓏮 jambal jumbul?
 

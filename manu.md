@@ -168,3 +168,7 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𒀉𒋾 ʷit-ti with, vice-versa, at, from  
 𒀉𒋫𒀠𒄰 ʷit-ta-al-kam come [[with]] mitkomm-  
 𓅓 𓂧 mittens @ manu  
+
+# gerMan
+𓋴 𓂋 𓀙 | nobleman, magistrate | GeR(man) Ger-arier √groß
+𓏠 𓈖 𓆑 𓏏 𓀙 𓏪 | infantry | √man [[manu]]
