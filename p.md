@@ -91,3 +91,8 @@ PU2	| [[𒇥]] | [PUR] pool [[𓊪]]
 𓊪 𓅮  ϩⲁⲗⲏⲧ p-halēt flutter, flat  
 
 𐩰 FE ເພັດ phet वज्र padamar Brillant "diamont"  
+
+
+B <> P
+𓊪 𓈙 𓈖 𓌫 𓆱 բաժանել 	bažanel bɑʒɑˈnɛl <> փսխել pʿsxel
+𓃀 𓈙 𓅱 𓂐 𓏥 փսխել pʿsxel 𓊪 𓋴 𓎼 𓂐 spuck "vomit, spit"

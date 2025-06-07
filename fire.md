@@ -9,7 +9,7 @@
 
 𒀭𒄑𒁇 ᵈg̃iš BAR Tűz.BAR pyro "fire"  
 
-# char [[charm]]  
+# char [[charm]]
 𒄫𒊒 	kir-ru fire  
 𓈎 𓂋 𓂋 𓊮 | fire | ⲭⲣⲱⲙ khrōm(i) ⲕⲣⲱⲙ m krōm  
 PIE √gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, Sanskrit घर्म gharma  
@@ -19,13 +19,13 @@ PIE √gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, San
 
 𐎠𐎰𐎢𐎼𐎠 a-θ-u-r-a /aθurā/ Assyria  
 
-# seethe soot (charcoal)  
+# seethe soot (charcoal)
 𓋴 𓆓 𓏏 𓊮 | fire, flame | √siedet #sḏt ⲥⲁϯ sati ⲥⲁⲧⲉ sate እሳት ʾəsat  
 
 𓋴 𓈙 𓊪 𓇶 | light | sapêd > ἅπτω ˢháptō  
 𓋴 𓈙 𓊪 𓇶 | light | saphir > הבעיר ˢhevʾír  √fire/pyro  
 
-# Tűz Pyro  
+# Tűz Pyro
 
 𒀭𒄑 𒁇 ᵈg̃iš.BAR Tűz.BAR pyro "fire"  ᵈg̃iš ⇔ Djingis 天 Tengri  
 
@@ -55,7 +55,7 @@ Caucasian Hungarian Manchu Dravidian
 Tűz > தீ thee   തീ t̪iː => tee chai? ⇔ ot hot 火 (p)huǒt thài-iông = SUN  
 
 
-# charm (part 2)  
+# charm (part 2)
 𓈎 𓂋 𓂋 𓊮 | fire |  ⲭⲣⲱⲙ khrōm(i) “fire”  
 𓈎 𓂋 𓂋 𓊮 | fire | qur@Thai qvire  [[doubling]]  
 
@@ -79,7 +79,7 @@ charm 𓋴𓂋𓆑𓊮 warm ⇔ worm < Gewürm GVR.ma ⇔ therma
 
 𒃲𒃲𒇻 	qal-qal-lu •kokeln köchern cook “burn, to roast” ⇔ char  
 
-# charred heat  
+# charred heat
 𓐍 𓏏 𓊮 | fire | kheat / charred / hhattab : firewood  
 𓐍 𓏏 𓊮 | fire | կրակ krak հուր hur™ 火 huo ?  
 𓐍 𓏏 𓊮 | fire | gart > гал gal √garen  
@@ -122,3 +122,5 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 𒀭𒄑𒈦 BAR-MAŠ 𒀭𒄑 Prometheus  
 
 𒌚𒊺 		🜂 Erra	-	𒀭𒅕𒊏  Fire? "Plague"  
+
+𓈎 𓂋 𓂋 𓊮 հուր, կրակ 	hur, krak 	huɾ, kəˈɾɑk	π.huyro 火 huǒ "fire"

@@ -95,3 +95,5 @@ duːša @ Brahui	𓆓 𓂧 𓆑 𓆙!! dužan 'sting' or Sanskrit dūṣa- 'pois
 𓃹 𓈖 𓈙 [[𓍄]] | sledge|sanish < snake (in Altai) szán  
 
 𓂋 𓂋 𓎡 𓎡 𓆙 | snake|(sic) [[ortho]] 𓂋=os 𓂋𓂋=osn (plural) ⋍ syn  
+
+𓎡 𓄿 𓅱 𓇆   կանաչ 	kanačʿ kɑˈnɑt͡ʃʰ greens™ 	𓇅 𓆓 𓏛 <> [[snake]] 

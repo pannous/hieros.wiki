@@ -7,6 +7,8 @@
 𓂧 𓌳 𓏏 𓆃  | wing | дамэ dāmă тамэ tāmă •djanat (𓌳 new) :  
 𓆓 𓈖 𓎛 𓆃  | wing | جَنَاح janāḥ qanat канат ganat كَنَف kanaf қанат kanat  
 
+𓅂 tyw թեւ tʿew "wing"
+
 𓄿 𓊪 𓂧 𓅬 | duck, bird | arbid > bird avis #apd  optero [[π]][[tier]] !  
 𓎼 𓃀 𓅬 | goose | goophe gooƒse (𓃀 Fuß ptero πτερόν ) •goptero ?  
 𓎼 𓃀 𓅬 | goose | 𒀀𒃮𒁍 	a-gap-pu 	wing  

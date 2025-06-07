@@ -2,6 +2,9 @@
 
 𒃰 GADA co-add "with" 𓎛 𓂞 <> 𓎛 𓈖 𓂝
 
+𒃰 GADAƒ 𓐍 𓏏 𓆑 ḫet 	հետ het hɛt	"with" @ Armenian
+
+
 [AND](https://en.wiktionary.org/wiki/and#Translations)  
 END! used at the end of a list to indicate the last item  
 
@@ -13,6 +16,8 @@ END! used at the end of a list to indicate the last item
 𒌑 U ú ओ o < [[و ]] व [[𓍢]] va (with) < एवं evã ⲁⲩⲱ < [[𓍢]][[ϱ]] اور aur और я OR ⲟⲩⲟϩ (and) < অপৰ apara (apart) :  
 ![](https://user-images.githubusercontent.com/516118/114433073-adb13f80-9bc1-11eb-9a64-9681a2fadf03.png)  
 𒌑 U ú vs [[aug]] [[𒅇]] u. & आणि āṇi and  
+
+𒌑 U եւ, ու  jɛv, u "and" @ Armenian y yě 也 yet 而	ʸér 又 you yad 他
 
 [[𓂢]] [[𒌑]] Ú #ammatum "Elle" #KÙŠ  
 

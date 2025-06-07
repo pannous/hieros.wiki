@@ -53,13 +53,14 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 
 fig  
 
-𓋴 𓌉 𓆓 𓇶 S-P-T sapêd… [ash](causative)-white shining strahlend  
-𓋴 𓈙 𓊪 𓇳 S-P-R saphir… 𓋴 𓃀 𓄿 [[𓇼]] 𓇳 [s](causative)-pyro  
-𓋴 𓈙 𓊪 𓇶 | be white, be bright| سپید sapêd spyt સફેદ saphed श्वेत śveta swhite سفید safid सफ़ेद safed сафед sıpe® silver  
-𓋴 𓈙 𓊪 𓇳 | be white, be bright| • sysphyra  
+𓊏 𓊪 𓇶 S-P-Tʳ sapêd… [ash](causative)-white shining strahlend  
+𓋴 𓌉 𓆓 𓇶 S-P-T սպիտակ 	spitak 	əspiˈtɑk espen "white" : 
+𓋴 𓈙 𓊪 𓇳 S-P-R saphir… 𓋴 𓃀 𓄿 [[𓇼]] 𓇳 [s](causative)-pyro  @ Spital
+𓋴 𓈙 𓊪 𓇶 | be white, be bright| سپید sapêd spyt સફેદ saphed श्वेत śveta swhite سفید safid सफ़ेद safed 
+𓋴 𓈙 𓊪 𓇳 | be white, be bright| •sysphyra сафед sıpe® "silver"  salpeter?
 𓋴 𓈙 𓊪 𓇶 | be white, be bright| ⇔ aspen espen™  
 𓋴 𓈙 𓊪 𓇳 | be white, be bright| ⇔ sheep Schaf Schwan swan savant = weise  
-𓋴 𓈙 𓊪 𓇳 | be white, be bright| ⇔ sheep saphir safran    𓋴𓃀𓄿𓇼 serb? zuri[bu] ဖြူ ˢhpru шурӑ šură ☼  
+𓋴 𓈙 𓊪 𓇳 | be white, be bright| ⇔ sheep saphir safran    𓋴𓃀𓄿𓇼 serb? zuri[bu] ဖြူ ˢhpru шурӑ šură☼  
 𓋴 𓈙 𓊪 𓇶 | be white, be bright| 𓇼 սպիտակ spitak +++  
 𓋴 𓈙 𓊪 𓇳 | be white, be bright| scheph ⇔ 𑜁𑜧 khaw ?  
 𓋴 𓈙 𓊪 𓇳 | be white, be bright| άσπρος ˢáspro +++  

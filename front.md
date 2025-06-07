@@ -1,4 +1,4 @@
-# front ⇔ south  
+# front ⇔ south
 
 𓏅 fore- four [[4]] 𓏅 𓈖 𓏏 pre[[ante]] front  
 
@@ -6,7 +6,9 @@
 
 𓁷 𓁶 𓂉 𓂊 𔐚 #FRONS forehead 𔐛  
 
-# pronto > [[proto]] fore  
+# pronto > [[proto]] fore
+
+𓅮 𓂋 բերան beran "mouth" <> [[front]] 
 
 𒉺𒉌 pa-ni upon prono promo premi- front  
 𒉺𒉡 	pa-nu first  
@@ -36,7 +38,7 @@
 𔑏 #SUPER above 𔑐  
 𔐣 #POST /appa/ʳ after appaᶜ back 𔐣 ⋍ 𔐤 na 𔐥 na𔖫 𔐣 /nach/  𒂕-an a-ap-pa-an behind  
 
-# in Front < im Vor…  
+# in Front < im Vor…
 𓃮 pard ≈ [[pro]]to 𓄂 𓃬 𓃭 𒈤 "before"  
 
 𓅓 𓄂 𓏤 mahir™ 𓁹 𒈤𒊑𒅀 maḫ-ri-ia  ⇔ [[mayor]]  
@@ -45,13 +47,13 @@
 
 𓈙 𓌳 𓄿 𓅓 𓅱 𓀦 𓏥 𓀀 | foreigners | semites?  
 
-# grund gvront gefront  
+# grund gvront gefront
 𓐍 𓈖 𓏏 | (preposition) in front of, among, from, out of | kan-i@Urartu [[care]]-ante  
 𓐍 𓆑 𓏏 | (prep.) in front of, in accordance with, as well as, corresponding to | grvnt / gr.ƒnt  
 
 жантӏ žānṭ front/zahn position ⇔ 𓊃 𓏏 𓁐 ?  
 
-# [[π]]𓂋 [[π]]rund ⇔ front pu[[ma]] [[bu]][mund](mouth) ⇔  
+# [[π]]𓂋 [[π]]rund ⇔ front pu[[ma]] [[bu]][mund](mouth) ⇔
 
 𒁍𒉡 	bu-nu | face | φαινό in phenomena φαινόμενον  
 𒁍𒉡 	bu-nu | face | ponem @Dutch from  Yiddish פּנים ponem, “face”  
@@ -65,7 +67,7 @@
 𒍠 ZAG ceght cept 𓁷 “forehead, front”  
 
 
-# pair < [[part]]  
+# pair < [[part]]
 𓃀 ⲫⲁⲧ ⋍ ⲣⲁⲧ [p](ⲣ)rat  
 𓃀 پیر pair | Urdu  
 𓃀 पैर [[pair]] | Hindi  

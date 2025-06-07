@@ -10,6 +10,10 @@ E10 𓃝 G53 𓅽 and possibly F9 𓄇 with the same meaning.
 
 𓊸 𓅡 ⇔ 𓊸𓃝 ⇔ 𓊸𓅡 ⇔ 𓅽 Ba  
 
+B <> P
+𓊪 𓈙 𓈖 𓌫 𓆱 բաժանել 	bažanel bɑʒɑˈnɛl <> փսխել pʿsxel
+𓃀 𓈙 𓅱 𓂐 𓏥 փսխել pʿsxel 𓊪 𓋴 𓎼 𓂐 spuck "vomit, spit"
+
 
 [[𐇚]]  ba≈bow @ Proto-Cuneiform  
 
@@ -47,7 +51,7 @@ yi syllabary:  1974 by the local Chinese government --
 ꁕ pyr  
 ꀷ byr  
 
-# P ⋍ B  
+# P ⋍ B
 𓃀 𓈙 𓂐 | spit | pështyj @ Albanian  
 𓊪 𓋴 𓎼 𓂐 | spit | بصق báṣaqa@Semit  
 𓊪 𓊃 𓎼 𓄑 𓀁 | spit | beżaq@Semit  

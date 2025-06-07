@@ -7,6 +7,8 @@
 3. And [[I]] ak [[ego]]  
 4. Question qui que qua? 𒆠 𒂊  
 
+𒃰 GAD gada 𓐍 𓏏 𓆑 ḫetƒ հետ het hɛt "with" que.et w.et yet  
+
 𔕰 kwi/kwa qui qua [[que]] 𐀒 ko 𐘺 •KO 𐀒 Q  
 
 𒆪𒉿 -ku-wa- -que Luwian [particle](https://harjournal.com/wp-content/uploads/harassets/hara202001-00003.pdf)  

@@ -6,6 +6,10 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 
 𓈎 𓅱 𓂋 𓂡 "gold miner" @ quarry [[𒆳]]  
 
+𓈎 𓂋 𓊭  ضَرِيح ḍarīḥ "to bury"  
+
+𓈎 𓈖 𓇋 𓇋 𓐏 դեղին dɛˈʁin "gold"
+
 𓋞 𓋟 𓋠 𓋡 𓋢 𓋣  
 
 𓋞 ≈ 𒆬 ≈ 𒌋𒍝  
@@ -38,7 +42,7 @@ Metals are part of a syllable carousel, revolving around roots for 'shine':
 𓌈𓋞𓈓 𐀀𐀓𐀫 a-ku-ro argentum अर्जुन árjuna արծաթ arcatʿ  ἀργός  
 𓌈 ἄργ Erz [[𒍏]] URUD  
 
-# pure precious metal  
+# pure precious metal
 𓌁 𓅓 𓋞 𓈒 𓏥 [[Amber]] (Gold)  
 𓋞 𓃀 𓅱 𓏥 | gold | إِبْرِيز ⁿʔibrīz obryzum (“pure gold”)  ὄβρυζος (óbruzos, “pure”)  
 𓋞 𓃀 𓅱 𓏥 | gold | ὄβρυζα  𒄷𒌒𒊒𒍑𒄷 ḫuprušḫu “precious metal” > ḫurāṣum 𒄷𒊏𒍮 ḫu-ra-ṣu 𓐍 𓋴 𓋞  

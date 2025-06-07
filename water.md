@@ -1,6 +1,8 @@
 WATER roots (continuum)  
 
-𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water 𒀀𒇉 ÍD iter  
+𓇋 𓏏 𓂋 𓏲 𓈘 𓈇 𓏤 | river | water 𒀀𒇉 ÍD iter ≈
+
+𓍇 𓏌 𓇋 𓇋 𓈘 d͡ʒuɾ ջուր ǰur aquaʳ 𒀀𒎌 water     
 
 See [𓈗](𓈗) for egyptian variants  
 
@@ -237,3 +239,6 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𒀭𒌋𒂵 rain shower  
 
 𓏲 𓈙 𓈙 𓂺 | urinate | wuššᵖ ⋍ wassern piss u'schütt  
+
+
+𓍇 dz in 𓍇 𓏌 𓇋 𓇋 𓈘 d͡ʒuɾ ջուր ǰur aquaʳ 𒀀𒎌 water <> 𒀀𒇉 ÍD iter [[water]]

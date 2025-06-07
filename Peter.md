@@ -7,6 +7,7 @@ Petrus = St. Peter
 
 𓂋 𓊪 𓏏 𓇯 𓀭  erpetuᵘᵐ 𒅕𒉿𒌅  "cloud"
 
+𓋴 𓃀 𓄿 𓇼 𓇳 aspᵗer > astr-  աստղ ˈɑstəʁ  ˈɑstəʁ astł @ peter
 
 𜎂𜎯 Napi nabu Neptun association through double water  
 𜎂𜎯 ⇔ 𓏌 𓏌 𓏌 𓇯 𓀭 | primaeval waters, Nun (god) | Nun ≈ Nahhunteᵒ ⇔ Nornen  
@@ -15,7 +16,6 @@ Petrus = St. Peter
 
 
 𓊪 𓏏 𓂋 𓇋 𓁻   see, behold, look  1. √photor pozoro вот vidět pochopit podívat  
-
 
 𓊪 𓏤 𓅱 𓊖 | (pl.) gods of Pe | ?  
 

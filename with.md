@@ -4,6 +4,8 @@
 
 𓎛 𓈖 𓂝 #hna ḫna con hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  
 
+𓐍 𓏏 𓆑 ḫetƒ հետ het hɛt "with" w.et 
+
 𒃰 GADA co-add "with" 𓎛 𓂞 <> 𓎛 𓈖 𓂝
 
 AD5 𒌑𒄉 add & v'et with  

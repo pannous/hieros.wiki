@@ -5,6 +5,8 @@ Deen see [[Deem]] "judge"
 don "give" ⇔ tend, tenēō "hold, contain" ⇔ tense (stretch) ⇔ [extend](https://en.wiktionary.org/wiki/%CF%84%CE%B5%CE%AF%CE%BD%CF%89#Ancient_Greek)  
 𓂧 𓋬 𓆓 𓏛 , 𓎛 𓏏 𓂝 extend, spread (hand) 𓍑 𓄿 𓏴 𓊠 , 𓄫 𓏲 𓏏 𓀁 𓀀  
 
+𓂧 𓅱 𓂡, 𓏙 𓂝 𓂋 𓂞 dar(reiche) teil- տալ tal tɑl "to give"
+
 𒀭 ᵈAn Don Janus male Venus : Deon [[Deus]] is voiced in  
 𒀭 Il:Don < Yildun (δ UMi): türk "Yıldız" "star" ⇔ dunYil <  
 
@@ -31,12 +33,12 @@ da-/ta- (to take) [IE *dó-* (to give, to take, to exchange), CA *da-* (to give)
 𒁺𒉌𒄴;𒁺𒉌𒄩;𒁺𒈾𒀸;𒁺𒈾𒋡;𒇷;𒇷𒄴;𒇷𒅅 duna-; duni-; du-ni-h; du-ni-ha; du-na-áš; du-na-qa don	"give"  
 𒁺𒈠;𒁺𒈠𒅖 take 	duma; du-ma; du-ma-iš	⇔ don @ Elamite  
 
-# donations  
+# donations
 𒁺𒌦 𒄣 DU-UN-KU Dank "favour"  
 
 [[𓂜]] [[𓈖]]  
 
-# Don [[𓈖]]  
+# Don [[𓈖]]
 𒆗 ≈ 𒄑𒀀 Gishamu ≈ Kishon :  
 𒆗 DAN DON 𐦊 strong •strohm drome  
 
