@@ -1,6 +1,6 @@
-# permuted  
+# permuted
 
-# forms of permutation  
+# forms of permutation
 permutation appears in  
 * letters  
 * signs  
@@ -10,11 +10,11 @@ permutation appears in
 * semantics  
 
 
-# Semantic permutation  
+# Semantic permutation
 
 Semantic permutation means two compounds of a word get 'flipped', that is the first compound is suddenly interpreted with the meaning of the second and vice versa. This is especially prevalent in symbolic systems and liturgic languages, and related to [[phono-semantic-matching]] in [[wanderwort]]s.  
 
-## examples  
+## examples
 
 Medieval Latin foresta probably represents the fusion of two earlier words: one taken as an adaptation of the Late Latin phrase forestis silva (“the outside woods”), mistaking forestis for woods  
 
@@ -30,7 +30,7 @@ Todo! possible examples:
 Very common is the permutation of prefix and suffix stems  
 See [[ma]] [[ge]] [[se]] [[to]] -𐍃  
 
-# Letter and sign permutation  
+# Letter and sign permutation
 
 Many words of Egyptian have matches in Semitic and PIE languages if one allows for reverse right-to-left reading of the signs. These are not necessary to assert broad matches in the dictionary and might be due to [[chance]], but since permutation is a proven mechanism of language evolution, and some forms migth factually (but unprovably) be related through permutation, we leave them here. In any case they can serve as mnemonics.  
 
@@ -99,3 +99,5 @@ cloth 	𒅅𒁷	ik-tin	кездеме kezdeme ткані́на tkanína туҡы
 𓋴 𓐟 𓄿 𓅓 𓏏 𓁸 | lock of hair | saç tutamı ≈ xidhmo timo  𓏏 𓅓 𓁸 permuted  
 
 𓂝 𓊪 𓆷 𓄿 𓇋 𓇋 𓆣 | beetle | permuted 𓆷 𓄿 𓇋 𓇋 𓊪 𓂝 𓆣 scarabeetle scarabée @ LAT+FR!  
+
+𓉐 𓂋 𓏏 𓏯 𓌾 𓏥 fruit <> պտուղ 	pəˈtuʁ  [[permuted]]
