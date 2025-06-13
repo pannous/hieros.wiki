@@ -12,22 +12,25 @@ Armenia ≈ AMAR in
 Togarmah (Hebrew: תֹּגַרְמָה, romanized: Toḡarmā, Armenian: Թորգոմ, romanized: Torgom, Georgian: თარგამოსი, romanized: Targamosi) is a figure in the Generations of Noah in the Book of Genesis.
 Most scholars identify Togarmah with the capital city called Tegarama (𒋼𒂵𒊏𒈠?) by the Hittites and Til-Garimmu (𒋾𒃻𒁽𒈬 𒌀𒇑𒈬 𒌀𒁘𒈬 ?)  by the Assyrians. Somewhere in Anatolia to Armenia.
 
-Many words are very IE
+Many words are naturally very [[PIE]]
 
-stone 	քար 	kʿar 	kʰɑɾ	𒄴 𒄯 ḪAR quartz chert  
+stone  քար 	kʿar 	kʰɑɾ	𒄴 𒄯 ḪAR quartz chert  
 
-Some Egyptian words are very Armenian :  
+Many Egyptian words are very Armenian :  
 
 𓇳 արեւ ɑˈɾɛv ⇔ era year Jahre  
 𓈙 "sea" ծով 	cov t͡sɔv	ზღვა zɣva  
-𓎡 𓎡 𓇰  | [[𒈪]] GIG գիշեր ɡiʃɛɾ @ Armenian  "night, darkness"
-𓆓 𓈖 𓋴 𓍘 𓏜, 𓂧 𓈖 𓋴 𓍖 ծանր ˈt͡sɑnəɾ dense , heavy
+𓎡 𓎡 𓇰  | [[𒈪]] GIǦ գիշեր ɡiʃɛɾ @ Armenian  "night, darkness"
+𓆓 𓈖 𓋴 𓍘 𓏜, 𓂧 𓈖 𓋴 𓍖 ծանր ˈt͡sɑnəɾ dense, heavy
 𓆁 𓈎 𓏗 բարակ bɑˈɾɑk "thin" <> 𓊪 𓈎 𓏗
-𓎡 𓏏 𓏏 𓅪 "small" կարճ 	karč kɑɾt͡ʃ	kurz "short"
-𓄟 𓋴 𓁒 մայր majɾ mother
-𓄟 𓋴 𓂓 𓄛 մաշկ կաշի mašk mask ma.skin !
+𓎡 𓏏 𓏏 𓅪 ծիտ cit չիտ ჩიტი čiṭi "sparrow" @ Armenian, Georgian 
+𓎡 𓏏 𓏏 𓅪 "small" կարճ 	karč kɑɾt͡ʃ kurz 𓈙 𓂋 𓅪 "short" <> छोटा choṭā குட்டை kuttai
+𓄟 𓋴 𓁒 մայր majɾ mother /moser/
+𓄟 𓋴 𓂓 𓄛 մաշկ կաշի mašk mask ma"skin" !
 𓌢 𓈖 𓁐 կին kin gyne queen "wife"
 𓅂 թռչել tʿṙč track trag "bird, fly"  𓅂 tyw թեւ tʿew wing 	
+𓎡 𓄿 𓂓 𓏤 𓆙 kaika ճիճու čiču "worm"
+
 𓏱 մեռնել 	meṙnel mɛrˈnɛl	die ⇔ mourn  
 𓈞 𓊃 𓀉 նստել 	nstel 	nəsˈtɛl 	hinstell hinsettle  
 𓂧 𓈎 𓂋 𓂷 𓈒 𓏥 #dqar  ծառ 	caṙ t͡sɑr "tree" <> անտառ 𓏠 𓏌 𓏌 𓏌 𓆭 𓆭 𓆭, 𓏠 𓏌 𓏌 𓏌 𓆮 [[3]]
@@ -37,11 +40,11 @@ Some Egyptian words are very Armenian :
 𓄋 𓊪 𓏲 𓏏 պոզ pɔz potz "Horn"
 𓐍 𓃀 𓋴 𓇋 𓇋 𓄢  [[Ge]]Puschel պոչ 	počʿ pɔt͡ʃʰ <> Buschel / Büschel "tail"
 𓆄 𓅱 𓏏 𓁸 փետուր pʿetur see [[feather]] 𓆅 𓏏 𓏤 𓁸 !
-𓅮 𓂋 բերան beran "mouth" <> [[front]] 
+𓅮 𓂋 / 𓃀 𓍢 𓇩 𓂋 բերան beran "the mouth" <> [[front]] 𒅗 pû 𒉿𒄿 PIᴿIˢ "Fresse"  
 𓃀, 𓂾, 𓂾 𓏏 𓄹 boot ոտք vɔtkʰ foot, leg
 𓂧 / 𓇥 𓂋 𓂧 ձեռք 	jerkʿ d͡zɛrkʰ "hand"
-𓃀 𓂝 𓏏 𓄻 𓅿 •bhitz? վիզ viz "neck" @ 𓅭 𓏏 pato bātu bat "duck"  
-𓄂 𓏏 𓏮 𓄣 cardio "heart" սիրտ sirt  𔖂 za 𓄣 ♡ COR™
+𓃀 𓂝 𓏏 𓄻 𓅿 •bhátz? վիզ viz "neck" @ 𓅭 𓏏 pato bātu bat "duck"  
+𓄂 𓏏 𓏮 𓄣  սիրտ sirt "heart" زرد zird зүрхэн zürxen 𒊮𒅕 ŠÀER शहर śahr 𒀚 şurru 𔖪𔖱𔖪 zarza 𔖂 za ♡ 
 𓊪 𓈙 𓈖 𓌫 𓆱 բաժանել 	bažanel bɑʒɑˈnɛl <> փսխել pʿsxel
 𓃀 𓈙 𓅱 𓂐 𓏥 փսխել pʿsxel 𓊪 𓋴 𓎼 𓂐 spuck "vomit, spit"
 𓏏 𓈙 𓂐 •tečel թքել 	tʿkʿel 	tʰəˈkʰɛl

@@ -1,4 +1,4 @@
-# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] )  
+# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] )
 
 𓈖 𓆓 𓇋 𓇋 𓏏 𓅪||baseness|√nieder нис- nis- ⇔ neigen ⇔ nichtig? [[𓂜]]  
 𓈖 𓈋 𓇋 𓇋 𓏏 𓄃||baseness|√nieder (voll 𓈋 dwl < der )  
@@ -79,3 +79,5 @@ heavy   mai nauyi   ⇔ 𓂧 𓈖𓋴  ma.ce naugi ⇔ neige
 𒉌𒅆 ni-igi Nigger  
 𒉌𒅆 oil-te Leute  
 𒉌𒅆 people  
+
+𓈙 𓂋 𓂋 𓅪 šrr < דְּרוֹר dror "sparrow" <> դրախտապան draxtapan trznadel [[nieder]] 𓈖 𓐍 𓅪

@@ -15,7 +15,7 @@
 𓂠 ma… ≈ 𓂟 manu manual 𐀔 ma 𐙁 ⇔ [[main]]  
 
 𓂠 ⋍ 𓅓 M :  
-𓂠 𓏏 𓁐  [[mother]]  
+𓂠 𓏏 𓁐  [[mother]] 𓅐 𓏏 𓁐, 𓄟 𓋴 𓏏 𓁒 
 
 𓂞 𐀆𐀈𐀕𐀙 δεδομένα ⇔ manner [[ment]]  
 

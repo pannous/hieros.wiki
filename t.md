@@ -2,6 +2,7 @@
 
 𓍿 tc 𐘳 TA 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
 
+𒋼 te 𐤈 𐤕
 
 [[𓏏]] tarıg "bread" > Teig, dough  
 c 	[[𓍿]]  

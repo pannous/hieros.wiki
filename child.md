@@ -227,3 +227,7 @@ abaĝara  [FETUS]  𒀀𒁀𒃻𒊏  a-ba-ĝar-ra  "fetus" #kūbu gaba abag reve
 
 # suck
 𓄟 مَصَّ maṣṣa μυζάω muzáōᵍ "suck" ⇔ suckling child  
+
+𓈙 𓂋 𓂋 𓅪 𓀀 | small, lowly man| 
+𓈙 𓂋 𓅪 𓀀 | lad, younger son| chird ⇔ shord child! +++ shir 𓈙𓂋𓅪𓀀 small (𓂋 as 'Maul')  
+
