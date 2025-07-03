@@ -35,7 +35,7 @@ Numbers partly ok with leading k⇨c⇨s sound shift
 9|oktem'es|8+1  
 10|das/tiz|diz=10  
 
-*source:  Vladimir Skalitcka  
+source:  Vladimir Skalitcka  
 
 all but two numbers align nicely with European languages.  
 '5' is more closely related to Slavic languages where penta is reduced to n-less peta⋍phiti.  
@@ -55,6 +55,8 @@ rotten mäda: 	Madig ^^
 ```  
 
 [[Erzya]] notable for some clean cognates:  
+𓂜 𓈖 nem @ [[Turk]] нимес @ [[Uralic]]
+
 𓋴 𓈖 𓃀 𓏜 šumbra шумбра somber [[sane]] healthy  
 
 𓎼 𓄿 𓃀 𓏏 𓆰 кор kor phyto …  

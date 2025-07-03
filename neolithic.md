@@ -1,4 +1,4 @@
-The neolithic is often defined in Russia as the age of pottery, in other parts as the phase of sedentary agricultural societies.  
+The neolithic is often defined in Russia as the age of pottery, in other parts as the phase of sedentary agricultural societies. See [[inventions]]
 
 Many millenia after **pottery** was [invented](neolithic-inventions) in East Asia, it made it's way to the Neolithic Revolution of the Middle East (probably via the Volga - Sibera corridor). [𓃟](𓃟)  
 

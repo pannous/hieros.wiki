@@ -1,4 +1,4 @@
-# gray  
+# gray
 
 Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)  
 
@@ -12,8 +12,10 @@ Aa1 𓐍 Gray [[Circle]] [PIE](PIE):kwrkwr [𓊖](𓊖)
 𐀐𐀨𐀜	 ke-la-no	κελαινός काला kālā klamm calm cool	"dark, black"  
 
 
+𓎼 𓂋 𓎛 𓇰 | night | gray 𓇱 ≈ [[𓊤]] cry 𓀌
+𓎼 𓂋 𓎛 𓇰 | night | gray gloomy ⇔ dark khem ⇔ quiet  𓇱 
 
-𓎼 𓂋 𓎛 𓇰 | night | gray gloomy ⇔ dark khem ⇔ quiet  
+𓇯 > 𓇲 ⇔ 𓋣 ⇔ 𒈪 ≈ 𓇯·𒐍 ≈ 𓇯·𓐁 ≈ 𓇰 ≈ 𓇱
 
 𒄴 ≈ 𓐍 in 𒄖𒄴𒇻 gu-uḫ-lu guḫlu kohl ( kala = [[black]] [[colors]] )  
 

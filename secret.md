@@ -9,6 +9,8 @@
 
 𒆕 šukur secret 𒄀𒆕 enclosure  
 
+𒍋	šeg₅ si-ig 𒋛𒅅	sig "(deathly) hush; silent" <> sick 
+
 secret = conceal:  
 skrýt  
 skrývat  

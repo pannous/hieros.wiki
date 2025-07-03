@@ -27,6 +27,10 @@
 𓋴 𓇋 𓎛 𓃶  SAG-ḪUN ˢḪUN schön [[𓄤]] fair ⇔ 𒈧 maš₂  
 𓋴 𓇋 𓎛 𓃶  noble, [[good]] ≈ [[goat]] 贵族 guìzú “noble”  
 
+𒆗;𒊷;𒅆;𒆂;𒅊	sag₈;sag₉;sag₁₀;šeg₁₀;sag₁₂	sag	good, sweet, beautiful; goodness, good (thing)	
+
+𓊃 𓈙 𓆸 sweet swag sehr-gut sehr-schön 𓁹 𓁺 𓁻 𓁼 𓂀 Zeuge
+
 𓃶 велмо́жа velmóža [[𒈧]] máš 𒈦 MAŠ ⇔ 𓄟 ⇔ ♂ ☿ ♀  
 
 [[𒂠]] ḪUN @ Han Hand  

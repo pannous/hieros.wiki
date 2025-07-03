@@ -319,3 +319,7 @@ Haut ⇔ häuten
 yoke => s'jockel ≈ Zügel  
 
 𓅓 𓌳 𓏏 𓅱 𓏜 | newly, anew | מחדש me'khadash / megint 𓌳 sic  ismét 
+
+𓄋 𓊪 𓏲 𓏏 պոզ pɔz potz "Horn" <> 𓐨 Spitze 𓋴 𓊪 𓂧 𓏏 𓇮 /  𓋴 𓃀 𓍿 𓄑 𓀁
+
+Bone spoons @ Armenian

@@ -7,13 +7,15 @@ UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte
 
 𒁍 púʳ פְּרִי pri puri in 𒅔𒁍 in-buʳ berry, fruit, flower  
 
+𓁷 𓂋 𓂋 𓏏 𓆰 | flower | ⇔ [[fruit]]  
+
 𒅔𒁍  ᶴin-buʳ| flower  
 𓇬 𓈖 𓃀 ᶴ'n-bʳ | flower  
 
 𓊃 𓈙 𓈖 𓆸 Susan™ > schön ⇔ деден deden деденæг dedenæg @ Ossetian < Skythian  
-
-𓁷 𓂋 𓂋 𓏏 𓆰 | flower | ⇔ [[fruit]]  
-
+𓊃 𓈙 𓈖 𓆸 șisinᵏ çiçək kukka ḫuaḫua 花花 
+<>
+𓎛 𓈖 𓆰 ḫuaḫuaⁿ 花花 
 𓎛 𓈖 𓆰 „cannabis“ [🌹](flower) hong 红 huang 黄 麻 （ephedra)  
 𓇬 𓈖 𓃀 𓆰 „cannabis“ flower 𓃀 𓆰 Blume Blüte  
 𓃹 𓈖 𓃀 𓆰 „cannabis“ flower ⇔ Hassassin legend  

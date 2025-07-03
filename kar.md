@@ -24,7 +24,7 @@ The phonetic R 𔖱 of 𔕆 KAR is often omitted in syllabic practice, reduced t
 Phonetics inside and outside the syllabaries were far from stable though:  
 Especially words for [[city]] (or related signs) corroded from kar > car > šar sar > ḫar > har via common [[sound-change]] chains. On the other hand it might have been reattached conciously to similar concepts and variants.  
 
-[1]:  
+[[1]]:  
 𓊖 had probably many phonetic readings over time, but symbollically it fits the above description of Kar perfectly!!  
 𓊖 does have indirect evidence for repesenting the KAR/court cluster though: 𓐍 𓋓 𓂋 𓏏 𓏏 𓀐 even if via [[complement]].  
 𓐍 fits phonetically but has no city connotation, unlike similar 𓊖.  
@@ -37,8 +37,8 @@ see [[KUR]]
 [[𓂓]]  
 [[𒆳]] KUR  
 [[𒆠]] KI®  
-[[𒄯]] ḪAR chert քար kʿar kʰɑɾ	ढुंगा kerre  ქვა kva ကျောက် kyau' quartz حجر ħája  Ħaġra kura@Peru "stone"  
-[[𒄯]] ḪAR •[[KAR]] "ring" kör karika gyűrű 고리 gori кру̑г кільце́ kilʹcé κύκλος kúklos ҳалқа halqa რგოლი rgoli  
+[[𒄯]] ḪAR 𒄴 chert quartz  քար kʿar kʰɑɾ	ढुंगा kerre  ქვა kva ကျောက် kyau' quartz حجر ħája  Ħaġra kura@Peru "stone"  
+[[𒄯]] ḪAR "ring" kör karika gyűrű 고리 gori кру̑г кільце́ kilʹcé κύκλος kúklos ҳалқа halqa რგოლი rgoli  
 [[𒄯]] ḫur.shan 𒄯𒊓𒉡 [[kur]]山 mountain  
 
 [[𒋼𒀀]] KAR ⋍ 𒋼𒀀 = 𒋼⋅𒀀  
@@ -46,7 +46,7 @@ see [[KUR]]
 𐊼	66236	𐊼	102BC	CARIAN LETTER K  
 𐊔	66196	𐊔	10294	LYCIAN LETTER KK  
 
-# derived :  
+# derived :
 𔔓 kī₄ 𜑳 KŪ [[court]]  
 
 𐂓 KAPO 𐀏𐀡 ka-po καρπός karpós 𒄒 kib ⇔ 𓂧 𓄿 𓃀 •cheirbe "grape" < darb Traube "fruit"  
@@ -54,10 +54,10 @@ see [[KUR]]
 
 𜎂𓊖𜎂 ≈ [[Nagar]] 𒈾 ≈ [[𒆠]] @ Indus  
 
-# Uruk, garden, acre  
+# Uruk, garden, acre
 𒆳 [[Uruk]] : "one third city, one third garden, one third field" vs quarters  
 
-# most corrupted forms  
+# most corrupted forms
 Chagar  
 Chogha  
 Gawra  
@@ -70,14 +70,14 @@ ech
 Eck?  
 …  
 
-# [[𓈉]] ZARD  
+# [[𓈉]] ZARD
 The mountain root of the kar cluster, before it became to mean tell≈city/court can be reconstructed as  
 KAR<CAR<ZARD>TSAR>TAR  
 
-# kurve  
+# kurve
 [[circle]] forms with 'b' often lost their initial k as in ᶜorbit ⴲ ᵍyabh  
 
-# TUR  
+# TUR
 
 TUR ⇔ KUR may be branches of the same tree since both are attested and connectable roots for mountain:  
 𓈉:𓈋 3:2 ⲧⲟⲟⲩ! طُور ṭūr ተራራ tärara טוּרָא ṭūrā ⲧⲟⲟⲩ тағ tağ тау tau тав taw too սար sar ደብር däbr thaba  
@@ -99,7 +99,7 @@ A similar related sign 𓊖 to city 𓊕 is less ubiquitous and less stable but 
 龟 turtle guiʳ 黾 ≈ frog in bronze script ⇔ dian 田	tián 田儿	tiár 𓄛 Tier ⇔ 𜏏	tar [[kar]] 𐘾  
 甲 jiǎʳ  
 
-# 𒄯 ḪUR < [[ge]]ŠḪUR < terv  
+# 𒄯 ḪUR < [[ge]]ŠḪUR < terv
 𒄑𒄯𒎌 GIŠ.ḪUR 𓋴 𓂋 𓐍 𓂇 "designs" 设计 shèjì 설 جنسار {Jin}saar-a طرح tarh طراحی tarrâhi terv ≠ გეგმა geg[[ma]]  
 
 𜏂 𜏏 𜏨 𜏧 Teil tell town vs 𜏇 ho half 𔓷 ha  

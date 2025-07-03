@@ -127,3 +127,10 @@ Balkan Black baltic white : northern ambivalence between endless white nights an
 
 𓅨 𓂋 𓂋 𓏏 𓋘 | crown | കിരീടം kirīṭaṁ
 𓅨 𓂋 𓂋 𓏏 𓋒 | crown | great bright white
+
+𓅷 𓄿 𓅱 𓋒 | sail | phain ⇔ wind 篷 phâng 风帆 fēngfān Fahne buồm pânză @ Romanian
+𓅷 𓄿 𓅱 𓋒 | sail | पाल pāl > voile vela volare  plachta 
+𓅷 𓄿 𓅱 𓋒 | sail | па́рус párus порьяс ≈ paris >  puri purje bura  burė  @ Uralic
+𓅷 𓄿 𓅱 𓋒 | sail | بادبان (badban)
+𓅷 𓃀 | a vessel | ^^ vessel® / band/boat?
+

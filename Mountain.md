@@ -20,3 +20,14 @@
 𒄯𒊓𒉡 	ḫur-sa-nu KurShanᶻ > къушъхьэ q°ŝḥă  
 
 𒄯𒊕  ḪUR.SAG [[kur]] mountain 𒊓𒌅 (SA.TU) 𒊭𒁺𒌝 (ša-du-um) 𒃻𒁺𒌋 (ša₂-du-u)  
+
+𒊕 SAG < DAG ?
+𒊕 SAĜ •SAKA < •DUKA 𒅗 DUG/KA 𒊕𒁺 δοκός dokós "beam" @ Dach [[mountain]] @ Dagestan 
+
+𒁖 DAG/DAK *dax* Dach ≈ "Head" ≈
+𒁖 طاغ ṭağ “a mountain, a hill” Dağı dağlar tāɣ <> top Tepe enough [[gh]]
+
+Gora Dykh-Tau
+Gora Chugush
+T'ebulos Mta
+Ganj Dareh  "treasure valley"  earliest evidence for goat domestication

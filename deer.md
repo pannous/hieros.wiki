@@ -5,5 +5,8 @@
 DARA3	𒁰 𐀁𐀬𐀲𐀨	e-ru-ta-ra ἐρυθρός eruthrós “red” "deer"  
 DARA4	𒁱  𐀁𐀬𐀲𐀨	e-ru-ta-ra ἐρυθρός eruthrós “red” "deer"  
 
+𒁱 durahₓ 𒌅𒊏𒄷 	tu-ra-ḫu "mountain goat" [[deer]]
+
+
 𐀁𐀫𐀞𐀐𐀊	e-ro-pa-ke-ja	ελλοφάγεια		game (hunting) φάγεια Fänger ≈ Packer  
 𐀁𐀫𐀞𐀐𐀲	e-ro-pa-ke-ta	ελλοφαγέτας		(deer) hunter (ελλός= young deer)  

@@ -98,3 +98,5 @@ F23 𓄗   leg hax foreleg of ox
 𓇋 𓐍 𓏛 | then, therefore, what ? | echt? ← •ƒcra 𓇋'car  
 
 𓁷 𓏤, 𓂋 𓁻 որովհետեւ vɔɾɔfhɛˈtɛv	for whether 𓂋 𓇋  (as)for … "because"
+
+𓅷 𓄿 𓅓 𓂸 | foreskin | 

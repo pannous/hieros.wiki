@@ -1,4 +1,4 @@
-# medina "[[city]]" "[[strong]]hold" jurisdiction [[don]]  
+# medina "[[city]]" "[[strong]]hold" jurisdiction [[don]]
 
 𐎎𐎄𐎐𐎚 mdnt מְדִינְתָּא məḏīntā  ܡܕ݂ܝܼܢ݇ܬܿܵܐ məḏīttā מדינה məḏînâ “state” مَدِينَة madīna™ madinat ⇔ magnate  
 
@@ -17,7 +17,9 @@
 
 𒈠𒁖𒌅 ma-dak-tu fortress, stronghold  
 
-# Capital of the Median, Achaemenid and Parthian empires!  
+𓅱 𓎛 𓏏 𓈉 | village | µhd
+
+# Capital of the Median, Achaemenid and Parthian empires!
 𒀝𒈠𒆪𒈾 Agmadana @ Elamite  𐡀𐡇𐡌𐡕𐡀 Aḥməṯā or Ἐκβάτανα  
 𒆳𒀀𒃵𒋫𒉡 ᴷᵁᴿAgamtanu current-day Hamadan  
 Ecbatana Ἀγβάτανα < Old Persian: 𐏃𐎥𐎶𐎫𐎠𐎴 Hagmatāna or Haŋmatāna  

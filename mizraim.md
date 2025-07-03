@@ -80,3 +80,5 @@ Mizraim => Mestraim "Mestraïmus" in Manetho
 
 # Maat @ Mose @ mizraim
 𒈪𒊭𒊑𒅎 mi-ša-ri-im mīšarim "proper"  
+
+𓋴 𓆄 𓅱 𓇳 | dry (something) | <> მშრალი mšrali

@@ -81,13 +81,15 @@ mögen < mörgen [[𓌸]]
 
 Turk seem to have been central in the formation of Egyptian words:  
 
+𓂜𓈖 nem @ [[Turk]] нимес @ [[Uralic]]
+
 The silence of ğ was captured perfectly by philosophical logicians:  
 𓊃 𓐍 𓄔    | be deaf | •sagir > sağır 𓋴 𓎼 𓂋 𓀁 [[silence]], see there for more!  
 𓊃 𓄡 𓏮 𓄔 | be deaf | •sağurdos > surdus  
 
 
 
-# Some matches of Turk in Sumerian and Egyptian  
+# Some matches of Turk in Sumerian and Egyptian
 
 𒊒𒁳𒌅   ru-ṭib-tu rutubetli  
 𒊒𒁳𒌅   damp ground, dampness  

@@ -62,3 +62,5 @@ Kartvelian has very remote [Eurasian](Eurasian) connections to [Tamil](Dravidian
 9 + 10 pair :  
 девять dyev-yat  
 десять dyes-yat  
+
+ber (son rare/archaic) < puer, bichi (lad, young man)  may be borrowed

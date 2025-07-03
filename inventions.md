@@ -208,8 +208,9 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 6th **courtyard** houses, ranging between 250 and 700 m² in Yarmukian  
 * 6th [Yarmukian ](https://en.wikipedia.org/wiki/Yarmukian) : 4.15 m well  
 * 6th Hassuna: jar burials with Venus & food => belief in the afterlife  
-* 6th millennium BC: **Irrigation** in Khuzistan, Iran  
+* 6th millennium BC: **Irrigation** in Khuzistan, Iran and Armenia  
 
+* 6000 BC domesticated **grapes** [[Armenian]] highlands, very high capacity pottery jars: **wine**
 * 6000-3200 BC: **Proto-writing** found in present day Serbia and China; later in Iraq, Iran, Egypt and Pakistan.  
 * 5500 BC: Barbie **doll**   , Hamangia?  
 * 5300 BC: [[War]] massacres genocide (again?)  

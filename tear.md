@@ -1,4 +1,4 @@
-# tear ⇔ [[drag]] traction  
+# tear ⇔ [[drag]] traction
 
 󲂚 tear ≈ 𐀳 te 𐘃 TE tree  
 
@@ -14,3 +14,6 @@
 
 
 [[𓇦]] bind ⇔ 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 korb zerr tear  
+
+𓅷 <> 𓅂 "Greif"
+𓅷 𓄿 𓂋 𓂘 𓂡 | make fast, fasten | ṯꜣr धृ (dhṛ – hold, fix)  𓂧𓐍 dḫʳ — fix, secure ɗaure 

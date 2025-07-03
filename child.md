@@ -24,6 +24,8 @@
 
 𓅭 πῶλος pôlos “foal; young girl” Pute poulet poule “hen” Latin pullus  
 
+𓅷 𓏤 | fledgling (figurative for Child) |
+
 𓇋 𓈖 𓊪 𓅂 infant ≈ imp [𓇋](𓇋)[𓈖](𓈖)[𓊪](𓊪)[𓅂](𓅂) i.n.ph.an' :   royal chil  
 
 # Kerl ≈ girl

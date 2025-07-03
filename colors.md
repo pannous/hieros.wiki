@@ -2,20 +2,33 @@
 
 https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian  
 
-Herodotus on Ecbatana(currently overbuilt by modern Hamadân)  
-the first circle the battlements are ****white****,  
-of the second **black**,  
-of the third **crimson**,  
-of the fourth **blue**,  
-of the fifth **red** ... two last have their battlements  
-one of them overlaid with **silver**  
-and the other with **gold**  
+Herodotus on Ecbatana 7 circles (currently overbuilt by modern Hamadân)  
+⚪ the first circle the battlements are **white**,  
+⚫ of the second **black**,  
+🟣 of the third **crimson**,  
+🔵 of the fourth **blue**,  
+🔴 of the fifth **red** ... two last have their battlements  
+🥈 one of them overlaid with **silver**  
+🥇 and the other with **gold**  
+
+𓊖 1. Zoroastrian Cosmology (Avestan/Iranian Influence)
+	•	The idea of seven concentric zones (karshvars) of the world 
+𓊖 2. Ancient Indian (Vedic + Puranic) Cosmography
+	•	Jambudvīpa is ringed by successive oceans and continents, forming concentric circles.
+	•	materials of oceans: saltwater, sugarcane juice, wine, ghee, curd, milk, sweet water
+𓊖 3. Babylonian Ziggurats
+	•	Susa’s ziggurat described with five colored levels: ⚪white, ⚫black, 🔴red, 🔵blue, and 🥇gold 
+	•	These likely corresponded to planets or elements.
+𓊖 4. Plato’s Atlantis (Critias)
+	•	Described as having concentric rings of land and water, with precious metals (including gold) used decoratively in the central parts.
+
+
 
 Rang/range = color  
 see rank/[race](race)  
 
 rəng reňk renk rengarenk 𐭫𐭭𐭢 (Rang) রং (rông) رنگ (Rang)  
-... orange naranga tauranga ኣረንጓዴ (ʾarängʷade) = har'ranga=green ⇔ hari<sari<sahari<gari<kari>kaji...  
+... orange naranga tauranga ኣረንጓዴ (ʾarängʷade) = har'ranga=green ⇔ hari< sari< sahari< gari< kari>kaji...  
 
 වර්ණ (varṇa) << barba, barva, Farbe!!  
 𓇋 𓁹 𓏏 𓅂 𓈒 𓏥||blue, colour, blue mineral ?|färbt  
@@ -45,11 +58,13 @@ well attested color words:
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | ⋍ ξανθός xanthós Ξανθός ⇔ citron κίτρινος ˈcitrinos ≈ •quintron Quittengelb +++  
 🟨 𓈎 𓈖 𓇋 𓏏 𓈒 𓏥 | kholid > gold / kholbid > gelb  
 🟦 𓈖 नील nīl “blue” 🐃 𓈖 [[negro]] ⇔ black  
+🔵 𓐍 Goy | •blue | in 
 🔵 𓐍 𓋴 𓃀 𓂧 𓈒 𓏥 | blue, blue-black (of hair) | 𓃀 𓂧, 𓃀 𓆓 > black, blue  
-⚫ 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 | blue, blue-black, lapis lazuli |  
+⚫ 𓐍 𓋴 𓃀 𓆓 𓈒 𓏥 | blue, blue-black, lapis lazuli |  🔵 𓐍 Goy - / ⚫ 𓐍 Kar - [[Schwarz]]
+⚫⚫ 𓋴 𓃀 𓂧 𓈒 𓏥 | swarthy | سَوْدَاء sawdāʾ svartur შავი šavi[[de]] שחורה \ שְׁחֹרָה sh'khorá 
 ⚫ kara kala : black color 𓐍 黒 kuro काली কালো kalo  
-𓐍 graun Green color chlora [𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍](𓐍|https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
-[𓐍](𓐍) [[gray]] grau char kara  > color kala كحال хура chrome  
+𓐍 graun Green color chlora [𓐍 Transliteration](https://en.m.wikipedia.org/wiki/Transliteration_of_Ancient_Egyptian#𓐍)  
+[𓐍](𓐍) [[gray]] grey grau char kara  > color kala كحال хура chrome  
 [𓆎](𓆎) kharma chrome chemie 𓆏 nigra qerner שְׁחֹרָה sh'khorá vs أَسْوَد ʾaswad schwarz ash-[white](white)  
 𓐍 grau ≠ chrome chroma carne(skin/meat) 黒 kuro 灰色 haiiro hēi  
 𓎡 carun Green  
@@ -181,7 +196,7 @@ Ra 𓇳 aura 𓇳 ora or.range orange-gold
 Ra 𓇳red roj rot rouge <?>  
 gul.de 𓃾 calf  
 Sonne 𓇳 Jaune (yellow)  
-kala = black color </> chlor  
+kala = black color ≠ chlor  
 彩料cǎi.liào 彩色 sè  
 kúkku  black, dark  
 kaka 𓎡𓎡 khim khem kem com chemie dark  

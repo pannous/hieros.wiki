@@ -1,5 +1,7 @@
 𓃶 vs 𓃙 𓃚 𓃵 𓃘 𓃲 𓃴 󲁠 𓃳  
 
+Ganj Dareh  "treasure valley"  earliest evidence for goat domestication [[𒁱]]
+
 𓋴 𓇋 𓎛 𓃶  goat ǧiḫt [[tier]]  
 𓋴 𓇋 𓎛 𓃶  noble, good ≈ [[goat]] 贵族 guìzú “noble”  
 𓋴 𓇋 𓎛 𓃶  noble 𒊕𒀸	saĝ-dil "single; noble"  
@@ -19,11 +21,11 @@
 𓃶 bock boc/boz > oc/oz ⇔ bos ox 𓃒  
 𓃙 goats gat/gaz 𓃴 gazelle kaz/kat kid cattle 𓃒 𓃙 ⋍ 𓃔 cow ⇔ gavr 𓃙 caprico  
 
-neuter |male|female|comment  
------|----|----|--------------  
-𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴| 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂  
-𐀥 we⋍ovis|𐂇 ram/bock|𐂆eve| sheep  
-𐁒 qi⋍goat |𐂉 bock  | 𐂈 sheep-goat| capre   gamma⋍ram  
+neuter|male|female|collective comment  
+------|----|------|-------------------  
+𐙫 𐘇 𐘇 | 𐘂 𐀞 | 𐘠 𐀴 | 𐘡 E 𐙛 •ES 𐙛 𐘠𐘂  
+𐀥 we⋍ovis |𐂇 ram/bock|𐂆eve| sheep  
+𐁒 qi⋍goat |𐂉 bock  | 𐂈 sheep-goat| capre cattle gamma⋍ram  
 𐘏 qi⋍goat |𐘑 bock  | 𐚽/𐘐 she-goat|  𐛖 𐚽 𐘏+𐘤 capre 𐘏 qi ⋍ 𐘕 cattle  
 
 # chimera
@@ -87,7 +89,7 @@ the connection between bock and bos or goat and cattle becomes apparent:
 𓉻 𓂝 𓄿 𓏜 | greatness |  ἄριστος áristos, “best” ⇔ aristocracy  
 
 羔着 gāo-zhao koza Geiß-zoon [𓋹](𓋹) 翔  gāo-zhao2/zhe/zhu4/zhuo2  
-羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]] Semitic *gadi̯! ጃዲ ⇔ [[cattle]]  haedus <?> hēcen hoekijn  
+羔羊 gāoyáng goat Geiß OCS koza Alb. kedh [[kid]] Semitic *gadi̯*! ጃዲ ⇔ [[cattle]]  haedus <?> hēcen hoekijn  
 
 коза koza geiz 𐌲𐌰𐌹𐍄𐍃 (gaits), γίδα (el) f (gída), γίδι (el) n (gídi) Geiss geiz ziga reverse : Ziege, Geiß kecske geit  
 koza kozel казёл m (kazjól) каза́ f (kazá) kòza გაზაჼ (gazã) газа gaza ဆိတ် hcit Estonian: kits  
@@ -101,7 +103,7 @@ names of domesticated animals are often connected to capturing and head-count.
 Following this observation, can we find goat < caput, sheep < Schopf?  
 
 𓇬 𓈋 𓏌 | goats | goayr gavr caprã chèvre Schaf 𓈉 ⇔ 𓈋 gorge > каир kajir քաղ kʿał  
-𓇬 𓈋 𓏌 | goats | GoaTaler 𓈋 •dvl 着 ɖɨʌ ʈɨʌH дегӏен Geteilt çatal cuttlery [[cut]]  
+𓇬 𓈋 𓏌 | goats | GoaTaler 𓈋 •dvl 着 ɖɨʌ ʈɨʌH дегӏен Geteilt çatal cuttlery [[cut]] good + 
 
 𓋴 [[𓃜]] [[𓃛]] [[sheep]]  
 

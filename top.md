@@ -115,3 +115,7 @@ top vs mean
 
 𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | m hotep nfr wrt
 𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | im ה'top ᶴøn'fair gvreat > fare…greet 
+
+
+𒁖 DAG/DAK *dax* Dach ≈
+𒁖 طاغ ṭağ “a mountain, a hill” Dağı dağlar tāɣ <> top
