@@ -14,6 +14,10 @@
 
 𒅔 = 𒊺𒉌 ŠE.NI ᶴIN  
 
+亲 qīn/qìng 	XIN 心 KIN ♡ 𓌢
+总 zǒng sum
+前 qián [[fore]] [[front]]
+
 ϫⲓⲛ- ⋍ -ing  
 
 ϫⲓⲛ- Common SYN- CON- !!! ϥⲟϫ TAN.ZEN [tha[in]+ä(n)+syn]  

@@ -3,7 +3,11 @@
 [[𓇋]] feather 𒁁𒋻 pattar [[𓆄]] pter  
 [[𓇋]] πτερόν pterón [[𓆃]] базыр bazyr  
 
-𒉺 ptar 𓇋 f feather
+𒉺 ptar 𓇋 f feather π.t:
+
+[[𓆃]] ≈ 𓅂 tyw թեւ tʿew "wing" <> tüy түү тĕк 	"feather" <>
+
+𓆓 𓈖 𓎛 𓆃 ḏnḥ ⲧⲉⲛϩ tᵊnh ডানা ḍana дамэ dāmă тамэ tāmă جَنَاح janāḥ
 
 [[𓆄]]	сис (sis)  
 

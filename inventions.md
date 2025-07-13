@@ -100,6 +100,7 @@ Also see late [[paleolithic-inventions]]
 * ? Ka: hunter-collectors built up stores for long-term food security  
 * ? Ka: clearing forests as hunting ground (deer love grass)  
 * ? ka: kites, ditches, traps and fences?  
+* ? ka: forestry: girdling …
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
 * ? food preservation and conservation Drying, smoking, fermenting, salting, pickling, etc. , adding honey (for sugar)  
 * ? fire => hearth => oven brewery kiln furnace  
@@ -224,12 +225,13 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 5000–4500 BC: first preservation of old rowing **oars** in China!  
 * [[Ubaid]]  
 * 5000-4000 BC: two tier settlement **hierarchy** in [Ubaid culture](https://en.wikipedia.org/wiki/Ubaid_period)  
-* 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites  
+* 5000-4000 BC: centralized large sites of more than 10 hectares surrounded by smaller village sites
 * 4800 BC: **Sailing**! Kuwait, Ubaid 3  
 * 4800-4400 BC: **City* Walls** to protect valuable oyster shell production in Dimini & Sesklo (founded 7500 BC!)  
 * 4700 BC **Irrigation** at Choga Mami vs [Samarra](https://en.wikipedia.org/wiki/Samarra_culture) 🗲 [[channel]]s quickly spreading to Halaf  
 * 4500–3500 BC: **Lost-wax* casting** in Israel or the Indus Valley  
 * 4400 BC: Fired **bricks** in China.  
+* 4300 BC: Slash-and-burn **swidden** agriculture Funnelbeaker (late!)    
 * 5-4th BC: **[[secondary products revolution]]**  
 * 4th BC: milk 𓌸𓂋𓏋, cheese, leather[𓄛](𓄛), 𓎛 ropes, 𓐛 lines, laces 𓎤, threads [[𓐩]], [𓋳](𓋳) textiles [[𓎙]] …  
 * 4th BC: **beasts* of burden** :  
