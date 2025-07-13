@@ -1,23 +1,24 @@
-Gypsies have they name from the fact that they claim to come from Egypt.  
+Gypsies have they name from the old claim of coming from Egypt.  
 Their ancestry goes back to India: Sinthi and [Roma](https://en.wikipedia.org/wiki/Romani_people)  
 Thus ethnically they are grouped as indo-aryan.  
-The Dom (also called "Doma" and "Domi"; Arabic: دومي Dūmī , دومري / Dūmrī ; Egyptian Arabic: هناجره Hanagra )  
-they speak the [Romani](https://en.wikipedia.org/wiki/Romani_language) language  
+The Dom (also called "Doma" and "Domi"; Arabic: دومي Dūmī, دومري / Dūmrī ; Egyptian Arabic: هناجره Hanagra) speak the [Romani](https://en.wikipedia.org/wiki/Romani_language) language  
 Interestingly Roman(ⲣⲱⲙⲓ) in coptic means human.  
 
-as they belong to the indo-european stuff we can recognise parts of that language:  
+As they belong to [indo-european](pie) we can recognise parts of that language:  
 
 present imperative - ker! ⇔ [𓂓](𓂓) kar = work  
 
 te ker.el -to do ⇔ [𓂓](𓂓) ⇔ kardan karman …  "takecare"  suffix -l 3rd person  
 te [ha](Hase).l - to eat  
 
+The .el verb marker is also common in the [[Caucasus]]
+
 Being an Indo-Aryan language, their [pronouns](Pronouns) are quite European:  
 
 | person | singular |	plural |  
-|--------|----|----|  
-1.ps 	|me kerav| 	a[men](men) keras  
-2.ps 	|tu keres| 	tumen keren  
+|-------|---------|----------------------|  
+1.ps 	|me kerav | 	ʷa[men](men) keras  
+2.ps 	|tu keres | 	tumen keren  
 3.ps 	|jov kerel| 	jon keren  
 
 past tense with +d just like English or some Egyptian:  

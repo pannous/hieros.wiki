@@ -89,3 +89,5 @@ serpent spoil σήπομαι sḗpomai!  ხრწნა xrc̣na
 𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre  
 
 𓋴 𓃀 𓈖 𓏌 | fish | ≈ [[serpent]] ⇔ سَمَك samak حِوُوت *ḥiwūt* “sea-snake” [[cod]]  
+
+𓋴 𓃀 𓏏 𓆇 𓆱  <> 𓃀 𓈖 𓆑 𓆇  [[serpent]] egg?

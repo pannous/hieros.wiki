@@ -1,3 +1,5 @@
+𓆓 𓅾 𓀁 "to fear" daral dread тарсидан [[terror]] ≠ dare     
+
 𓎛 𓁷 𓂋 𓏏 𓀜 𓏪 | terror, dread, respect | dread > terror™ +++  
 𓎛 𓁷 𓂋 𓏏 𓐡 𓀜 𓏪 | terror, dread, respect |  
 𓎛 𓁷 𓂋 𓐡 | terror, dread | > [[horror]]  
@@ -21,7 +23,7 @@
 
 𓈖 𓂋 𓅱 𓅐 𓀝 •ᵈnamrirw ⇔ tmerr 𓏱 mort  
 
-# [[article]]  
+# [[article]]
 𒉆 nam ≈ 𓈖  in  𒉆𒊑𒊑 nam.ri.ri 𓈖 𓂋 𓅱 𓅐 𓀝 :  
 𒉆 •der •ter in  𒉆𒊑𒊑 terror ذُعْر ḏuʿr tmerr τρόμος trómos δεῖμα deîma אֵימָה eimá 𓅱 𓅐 𓀝  
 𒉆 •ha ה in 			𒉆𒊑𒊑 horror هَوْل hawl ὀρρωδία orrhōdía  

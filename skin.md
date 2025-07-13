@@ -1,4 +1,4 @@
-# skin  
+# skin
 
 𓄚 𓈖 𓄛 skin  
 
@@ -8,33 +8,35 @@
 
 [𓄛](𓄛)  
 
-# masken  
+# masken
 
-𓄟𓂓𓄛 մաշկ, կաշ mašk kaši [[𒋢]] KUŚ:skins цəа კანი askɑni skin masker > 𓂓𓄛 կեղեւ kɛʁɛv < dçer 𓆓𓎛𓂋𓄜  
-
-ma.skin ⇔ kaskin kašiⁿ կաշ [[𒋢]] KUŚ  
-ma.aksum  ⴰⴽⵙⵓⵎ "skin"  
-mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  
-masken մաշկ  mɑʃka 𓄟𓂓𓄛  𒋢 masak maškum “skin, leather” Proto-Afroasiatic *masak* "skins"  
+𓄟𓂓𓄛 մաշկ, կաշ mašk kaši [[𒋢]] KUŚ:skins цəа კანი askɑni skin masker > 𓂓𓄛 կեղեւ kɛʁɛv < dçer 𓆓𓎛𓂋𓄜
 
 𐎎𐎒𐎋 msk "mix; process (skin)"  
 
-# tents  
+masken մաշկ  mɑʃka 𓄟𓂓𓄛  𒋢 masak maškum “skin, leather” Proto-Afroasiatic *masak* "skins"  
+ma.skin ⇔ morchi morthǐ	⇔ mortal? @ Romani
+ma.skin ⇔ kaskin kašiⁿ կաշ [[𒋢]] KUŚ  
+ma.aksum  ⴰⴽⵙⵓⵎ "skin"  
+mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  
+
+
+# tents
 𓇋 𓌳 𓂝 𓅓 𓉐 | tent | •scaim [[reverse]] mieść miotać tent ⇔  
 𓄚 𓈖 𓋳 | tent | σκηνή skiní σκηνή skēnḗ σκανά skaná "skins"  
 
-# hide ⇔ hut 𓉗 ⇔ guard  
+# hide ⇔ hut 𓉗 ⇔ guard
 
-# 𓊡 𓏲 ⇔ hides & skins & tents & [[tuch]]  
+# 𓊡 𓏲 ⇔ hides & skins & tents & [[tuch]]
 𓎛 𓏏 𓍔 𓄿 𓏤 | sail | ἱστίον histíon ⇔ hides  
 
-# derma therma [[charm]]  
+# derma therma [[charm]]
 𓂧𓂋𓄛 царм (carm)	дзар (ʒar)  "skin, hide"  
 
-# lether  
+# lether
 le'der 𓂧𓂋𓄛  
 
-# extra  
+# extra
 𒅆𒅆𒌅 	ši-ši-tu •system ⇔  
 𒅆𒅆𒌅 	•myg-ši-tu ma.skin ⇔ kaskin kašiⁿ կաշ [[𒋢]] KUŚ   mas.kɑni კანი skin[ᵐᵉˢ](𒈨𒌍) 𓄟𓂓[[𓄛]]  masken մաշկ  mɑʃka  
 𒅆𒅆𒌅 	skin, film, layer  
@@ -44,5 +46,5 @@ le'der 𓂧𓂋𓄛
 
 ⇔ shine kyr  
 
-# peltment > 𓅷 𓄿 𓅓 𓋳 > vēlāmen > veil  
+# peltment > 𓅷 𓄿 𓅓 𓋳 > vēlāmen > veil
 
