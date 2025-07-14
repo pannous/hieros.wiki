@@ -6,6 +6,8 @@
 
 𓀔 𓈖 𓈖 niño niña  
 
+𓄡
+
 𒌉  
 
 𓄟 𓋴 𐌼𐌴𐌲𐍃 mēgs mussa "son-in-law" 𒊩𒍑𒁲;𒊩𒍑𒊓;𒊩𒁲;𒊩𒍑𒁲𒌉  mussa;mi₂us₂sa;mi₂sa₂ mussa Mose нусо väimees  
@@ -23,6 +25,7 @@
 𓐍 𓇋 𓇋 𓀔 छोरी chorī 𒄷𒊒 ḫu.ru ḫuru 𒄯 huru  
 
 𓅭 πῶλος pôlos “foal; young girl” Pute poulet poule “hen” Latin pullus  
+𓅭𓇳 puer ≈ 𐩨' brˢ Bursche @ [[Halaham]] "son" 
 
 𓅷 𓏤 | fledgling (figurative for Child) |
 

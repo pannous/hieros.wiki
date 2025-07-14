@@ -113,3 +113,5 @@ the almighty judge in heaven and earth,
 𓅓 𓎔 𓇋 𓇋 𓀭 | guardian | √mayer <> mose messiah
 
 𓅓 𓉔 𓇋 𓄟 𓋴 𓂻 𓏥 | humble | māhaki Moses
+
+⋔ 𝈤 𝈟 ≈ ⋔ 𝈤 𓏏 +  ḥmd ḥmdt "great praise" often to 𝈤⋔የ #mḥy muḥyī Amose

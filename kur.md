@@ -19,6 +19,7 @@
 𒉽 Akkadian KUR₂ (Kreuz/cross/ guerre ) ⚔ 𒄈 [GÍR](GER)  
 𑀓 BRAHMI LETTER KA = 4 (quarte)  
 𑁣 BRAHMI LETTER 90 керла kerla / kardas  חָדָשׁ = new/nine 9 nagar [𓊖](𓊖)  
+ꖴ /ku/ Vai syllable 
 [[𒄯]] Ḫar Ḫur UR [[𓊖]] 𒄯𒊒  ḫur-ru hole < Kuhle < KUR  
 [[𒆠]] KI® [[Kish]] [[cosmos]] ⋍ [[𒄭]] gú 𒃼 GAR  
 [[𔗜]] ku® 𓏓  

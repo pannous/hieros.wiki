@@ -93,8 +93,9 @@ Also see late [[paleolithic-inventions]]
 * ? Ka: log [[path]]ways (Europe pathways of half-logs )  
 * ? Ka: [[sledge]]s  
 * ? Ka: [[basket]]s  
-* ? Ka: Porridge > bread / beer  
+* ? Ka: bridge: continuum from stone/log to …
 * ? Ka: herbal [[medicine]] is pre-human, surgery neolithic?  
+* ? Ka: Porridge > bread / beer  
 * ? Ka: plant fiber strings and threads (bone needles?)  
 * ? Ka: care for the dead … especially in Natufian!  
 * ? Ka: hunter-collectors built up stores for long-term food security  

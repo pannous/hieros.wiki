@@ -198,3 +198,5 @@ Tarḫunz Tarḫunt- Tarḫunna (weather) [[god]] @ [[Anatolian]]
     almighty, omnipotent, superhuman
     mighty, powerful
     colossal, giant, gigantic, titanic, tremendous, huge
+
+[[day]]     dives   dyes    devo!   🗸🗸  рӯз     দিন din 

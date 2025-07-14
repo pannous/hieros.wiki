@@ -186,3 +186,6 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 𒄊 GIR₃ @ Grimm anger  
 𒍽 𒄊	ʳhuš ʳhuš₂ •rouge ≈ rage  "furious, angry; (to be) reddish, ruddy"  
 𒍽 ʳḪUŠ 𓃗 Ross 𒍽𒀀 ʳḪUŠ.A 𒀤 #ruššû rosa red !  
+
+
+kham "sun" @ Romani 	

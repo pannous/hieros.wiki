@@ -1,6 +1,6 @@
-Born > ben bin : son daughter siblings  
+Born > ben bin : son daughter siblings   Torben < Thorbjørn  
 
-Torben < Thorbjørn  
+𓅭𓇳 puer ≈ 𐩨' brˢ Bursche ሰ'| brⁿ [[born]] @ [[Halaham]]  "son" parrulo papero Erpel drake
 
 𓀔 [[𐎄]] बेटा beṭā बेटी beṭī [[born]] bambino  
 
@@ -9,7 +9,6 @@ Torben < Thorbjørn
 𒀫 būru πουρο puer בְּרָא bərā پوره pure born "son, descendant" ⇔ calf; young, youngster, chick [[𓅱]] > pollo  
 
 𒀫 būru Bursche পুত্ৰ putro 𓅱 chick, son پسر pesa person  
-
 
 𒁀𒉌𒂊 ba-né-e bien "noble-born" (𒌉𒎌)  
 

@@ -1,10 +1,10 @@
-𒊑 𓂋  
+𒊑 𓂋   
 𐎠 ā® in 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan [[sultan]]  
 r ≈ l   ɽ ƪ ł ƚ ɿ  
 r ≈ ǧḫ  ˁ ⲩ ɤ ɾ Ր ɼ ŕ  
 𓂋 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𓇳 re/ri/ir in Elamite  
 𓎫  ⋍ 𜏿 lu lund lentil Länder 𓇾  
-𐩧 resh @ old arabic arabian vs 𐤓 [[raš]] 𜑽 𜑾 𜑿 𜑻  
+𐩧 resh @ old arabic vs 𐤓 [[raš]] 𜑽 𜑾 𜑿 𜑻 PU
 ⵔ R @ Berber  
 𓇳 RA REЯ  
 𔖱 𔖲 r  

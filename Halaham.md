@@ -2,6 +2,8 @@
 
 Harakam > Halaham was the earliest [[Alphabet]]ic ordering of signs, attested since 1500BC, together with the Abjad. The Abjad belonging to North-Eastern Semitic traditions and the Halaham to Southern Arabic / Semitic traditions, but also reaching as far north as Syria.  
 
+Broadly similar scripts of ancient Yemen, Dhofar/Ẓufār(Oman) and ancient North Arabia, whose alphabets begin with the sequence h-l-ḥ-m are therefore called halḥam.
+
 It seems to be intricately connected to hymns, songs and jubilations:  
 
 𓁏 Halaham ≈ 𓉔 𓄿 𓏲 𓏛 𓏥 𓉔 𓈖  Hairu'hamun ≈ [[Horus]] Hymn 𓀠 𐩠 Hail [[Amun]]  
@@ -10,13 +12,20 @@ It seems to be intricately connected to hymns, songs and jubilations:
 
 𓉔 𓇋 𓇋 𓉔 𓈖 𓏌 𓅱 𓀤 | jubilate | •hailhamunur    
 
-1 2 3 4 5 6  7   8 9  10 11  12  13 14 15 16 17 18 19 20 21 22 23 24 25 26 27  
-0 1 2 3 4 5  6   7 8  9  10  11  12 13 14 15 16 17 18 19 20 21 22 23 24 25 26  
-h l ḥ m q w  ṯ/š r b/ø t ḏ/ø š/s  k  n  ḫ ș  ś  p/f ʾ  ʿ ḍ  g  d  ġ  ṭ  z ø/ḏ y  
+1 2 3 4 5 6  7   8 9  10 11  12  13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 (30)
+0 1 2 3 4 5  6   7 8  9  10  11  12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 (29) 
+h l ḥ m q w  ṯ/š r b/ø t ḏ/ø š/s  k  n  ḫ ș  ś  p/f ʾ  ʿ ḍ  g  d  ġ  ṭ  z ø/ḏ y  ṯ  ẓ 
+h l ḥ m q w  š   r b   t  ø   s   k  n  ḫ ș  ś  f   ʾ  ʿ ḍ  g  d  ġ  ṭ  z   ḏ y  ṯ  ẓ 
 h l ḥ m ø w  ṯ   r b   t  ḏ   š   k  n  ẖ č  ś  p   ỉ  ʿ ḍ  g  d  ġ  ṭ  z     y  
-𐎅	𐎍	𐎃	𐎎	𐎖	𐎆 𐎘  𐎗 (𐎁)𐎚 	𐎛 𐎌   𐎋 𐎐	𐎇	𐎒	 𐎕	𐎔 	𐎀 𐎓 𐎑	𐎂	𐎄	𐎂	𐎉 𐎑   𐎊  
-𐩠 𐩡 𐩢 𐩣 𐩤 𐩥  𐩻   𐩧   𐩨  𐩩  𐩹  𐩦    𐩫  𐩬  𐩭 𐩮 𐩮  𐩰  𐩱 𐩲   𐩳   𐩴 𐩵   𐩶 𐩷  𐩸 𐩹 𐩺 𐩼 ?  
-[[Arabic]] [[Numbers]]  
+𐎅	𐎍	𐎃	𐎎	𐎖	𐎆 𐎘  𐎗 (𐎁)𐎚 	𐎛 𐎌   𐎋 𐎐	𐎇	𐎒	 𐎕	𐎔 	𐎀 𐎓 𐎑	𐎂	𐎄	𐎂	 𐎉 𐎑   𐎊  
+𐩠 𐩡 𐩢 𐩣 𐩤 𐩥  (𐩻)𐩦 𐩧 𐩨   𐩩  (𐩹)𐩪    𐩫  𐩬  𐩭 𐩮  𐩯  𐩰  𐩱  𐩲  𐩳  𐩴  𐩵  𐩶  𐩷  𐩸  𐩹 𐩺 (𐩻) 𐩼 
+
+h l ḥ m q   w  š r b t    s k n   f ḫ ʾ     ʿ ḍ g    d ġ ṭ  z y ṯ ẓ
+𝈩 󲅇 ⋔ 𝈤 𝈟   𐪅 ሠ ' በ +    ի 𐩫 |   አ 𐩠 X     𐩲 ⴲ 𓏭   ዐ ᚄ 𝈙  ዘ የ 𐩻 𝈐
+
+⋔ 𝈤 𝈟 ≈ ⋔ 𝈤 𓏏 +  ḥmd ḥmdt "great praise" often to 𝈤⋔የ #mḥy muḥyī Amose
+
+[[Arabic]] [[Numbers]] [[28]] 
 [[Ugaritic]] @ Beth Shemesh :  
 ![](https://www.biblicalarchaeology.org/wp-content/uploads/2024/05/handcopy-of-the-inscription.-Courtesy-Fosse-et-al.jpg)  
 
@@ -100,7 +109,7 @@ Rest does not follow, maybe 𓂜 𓈖 𓃹 𓈖 𓊃 𓂋 𓅱 𓇋𓇋 𓂻 ⇔
 
 
 𓆓 𓍯 𓇼 | praise, worship | schroan / schrein←  
-𓇼 𓀃 | praise, worship | ahnen? / anhen  
+𓇼 𓀃 | praise, worship | ahnen? / anhen  |⋔𝈤𓏏  nḥmd anhimmelt "we praise"
 𓇼 𓀢 𓏛 | praise, worship |  
 𓇼 𓄿 | praise, worship | anair: / honour / honor  
 𓇼 𓄿 𓀜 | teach, teaching | h  
@@ -126,9 +135,11 @@ Rest does not follow, maybe 𓂜 𓈖 𓃹 𓈖 𓊃 𓂋 𓅱 𓇋𓇋 𓂻 ⇔
 
 𓊹 𓇼 𓄿 𓀢 | praise God | just 𓇼 𓀢 in Aten Hymn  
 
+⋔ 𝈤 𝈟 ≈ ⋔ 𝈤 𓏏 +  ḥmd ḥmdt "great praise" often to 𝈤⋔የ #mḥy muḥyī Amose
+
 Al Ham dul Allah! "alhamdulillah"  
 
-“Harag diĝir en-líl-lá-ke”, which can be translated as “The Hymn to Enlil.”  
+“Harag diĝir en-líl-lá.ke”, which can be translated as “The Hymn to Enlil.”  
 
 
 “Hurrian Hymn No. 6 'to Nikkal'”  
@@ -150,7 +161,7 @@ h r ḥ m q w  š/ṯ r  b/ø t ḏ/ø š/s
 𓇳 hara  
 𓆄  šum  
 𓏘  qwʳ  
-𓅭 baṯ / šaṯ / šaⁿ  
+𓅭 baṯ / šaṯ / šaⁿ / šœr 𓏌  
 𓏌𓏏𓇯 ⁿṯ'air / 𓏌𓏏 orbit r-b-t  
 𓊨𓁹 ᵇvoir  
 𓊨𓏏  t/ḏ  
@@ -209,3 +220,165 @@ Hor-Ahaᵐ	𓅃𓉻 ≈ 𓅃𓋹 𓁛 𓅊 𓅉 𓅅 𓅃 𓅄 𓅆 [[𓁛]] �
 𓂧 𓍯 𓄿 𓇋 𓇋 𓏏 𓇼 𓇳 𓏮 | morning | die Früh ⇔ freuet 𓍯 𓄿 𓇋 𓇋 𓏏  
 
 𓇼 ≈ 𒀭 AN in αἴνεσις aínesis αἶνος aînos "praise" ⇔ ἔπαινος épainos  
+
+
+### Rosetta Graffiti – three halḥam abecedaries
+
+Dadanitic ≈ Thamudic ≈ Duqm ≈ Hismaic ≈ Dhofar (KMG 120-126 KMD 28-31) script:
+
+𝈸 ' : "ben" son of
+
+ 𓇳   𓆄   𓏘  𓅭 𓏌𓏏𓇯 𓊨𓁹 𓊨𓏏 𓃫 𓉠 
+
+ The letter sequences are separated by word dividers in groups of 5, 5, 3, 3, 3, 3, 4 
+ like ʾabjad-hawwaz mnemonic (pseudo-words only)?
+
+h l ḥ m q   w  š r b t    s k n   f ḫ ʾ     ʿ ḍ g    d ġ ṭ  z y ṯ ẓ
+𝈩 󲅇 ⋔ 𝈤 𝈟   𐪅 ሠ ' በ +    ի 𐩫 𐩽   አ 𐩠 X     𐩲 ⴲ 𓏭   ዐ ᚄ 𝈙  ዘ የ 𐩻 𝈐
+
+
+𐪀 𐪁 𐪂 𐪃 𐪄 𐪅 𐪆 𐪇 𐪈 𐪉 𐪊 𐪋 𐪌 𐪍 𐪎 𐪏 𐪐 𐪑 𐪒 𐪓 𐪔 𐪕 𐪖 𐪗 𐪘 𐪙 𐪚 𐪛 𐪜
+h l ḥ m q w š r b t s k n ḫ ș ś  f ʾ ʿ ḍ g d ġ ṭ z ḏ y ṯ ẓ 
+𐩠 𐩡 𐩢 𐩣 𐩤 𐩥 𐩦 𐩧 𐩨 𐩩 𐩪  𐩫 𐩬 𐩭 𐩮 𐩯  𐩰 𐩱 𐩲 𐩳 𐩴 𐩵 𐩶 𐩷 𐩸 𐩹 𐩺 𐩻 𐩼
+𐩠 𐩡 𐩢 𐩣     𐩦 𐩧 𐩪 𐩤   𐩨 𐩩 𐩭 𐩬 𐩱 𐩫 𐩥 𐩲  𐩹 𐩺  𐩵 𐩴 𐩷  𐩮 𐩳 ƒ 𐩩
+ሀ ለ ሐ መ … ሠ ረ ሰ ቀ በ ተ ኀ ነ አ ከ ወ ዐ ዘ የ ደ ገ ጠ ጸ ፀ ፈ ፐ  
+
+
+H 𝈟 𝈐 𓋿    introduction / not part … + ≈ ╃ (sic)
+
+h l ḥ m q  ᵠw š r  b t   s k n  (ḫ ș ś f ʾ) ʿ ḍ g  d ġ ṭ  z ḏ y ṯ ẓ   29
+𐩠 𐩡 𐩢 𐩣 𐩤   𐩥 𐩦 𐩧  𐩨 𐩩   𐩪 𐩫 𐩬   𐩭 𐩮 𐩯 𐩰 𐩱   𐩲 𐩳 𐩴  𐩵 𐩶 𐩷  𐩸 𐩹 𐩺 𐩻 𐩼            𐩽 𐩾 𐩿 1:50 # 
+h l ḥ m q   w š  r b t  s k n   ḫ ș ś f ʾ?   d ġ ṭ   ḫșśf  ʿ ḍ g   ṭz y ṯ ẓ
+𝈜 󲅇 𝈘 𝈤 𓏘   ⵀ 𓌓 ' በ +  ʌ ԕ 𐩽 𓏻 ᚄ 𝈙 T ᚄ (•+) ⵙ ᚄ 𝈙  ⋌𐪀𓏤   ⵙ ⴲ 𐩽𐩽   ዘ 𐕒 𐩻 𝈐  KMD 28-31 (new) ≈ 32±2
+╃ 𓋿 ⋔ 𝈤 𝈟   𐩥 ᨓ ' ሰ +  ʌ 𓎆 𐩽𓏻   ᚄ 𝈙 Ф ᚄ      ዐ ᚄ 𝈙  ⋌𐪀𓏤   ⵙ ⴲ 𓏭   𝈤 𐕒 𐩻 𝈐  KMD 28-31 (old) 30
+h l ḥ m q   w š  r b t  s k n   z y ṯ ẓ    ʿ ḍ g    d ġ ṭ  fḫșśfʾ? KMG
+𝈜 󲅇 𝈘 𝈤 𓏘   ⵀ 𓌓 ' በ +  ʌ ԕ 𐩽   𐪑 𐕒 𐩺 𝈐   ⵙ ⴲ 𐩽𐩽   ዐ 𐪗 𝈙  አ u 𐪀   KMG 120-126 5 5 3 4 3 3 3 = 26  
+𝈩 󲅇 ⋔ 𝈤 𓎡  𐪅 ሠ • በ ተ  ի 𐩫 ነ   አ 𐩠 X     𐩲 ⴲ 𐩽𐩽    ዐ 𐪗 𝈙   X የ 𐩻 𝈐  duqm 5 5 3 3 3 3 4 = 26  
+h l ḥ m q   _ s₂ r b t  s₁ k n  f ḫ ʾ     ʿ ḍ g     d ġ ṭ   z y ṯ ẓ  duqm
+h l ḥ m q   w š r b t   s k n   ḫ ș ś fʾ  ʿ ḍ g     d ġ ṭ  z/ḏ y ṯ ẓ 
+
+         𐪌 𐪍 𐪎 𐪏 𐪐 𐪑 𐪒 𐪓 𐪔 𐪕 𐪖 𐪗 𐪘 𐪙 𐪚 𐪛 𐪜
+hʳ  𝈜 ≈ ⊥ ⟂ ⟘ ┴ ≈ 𝈩 ╃ sic?  ≈ 𐪀 ሀ 𐩠 ≈ 𓀠 !?
+lˢ  𐪁 ≈ 󲅇 ≈ 𓋴 ≈ 𓋿 ≈ 𐩡  ≈ ለ 
+ᶴḥᵐ ⋔ ≈ 𝈘 ≈ 𐪂 ≈ 𝈐 ≈ ጠ ≈ ሐ! ≈ 𐩢   󲅇⋔𝈤  𓇓𓄟/𓄠  𓀠𓏲𓇓𓈖
+ʰm 𝈤 ≈ 𓉔 home 𐩣? mesa mansion 𐪃 ≠ Բ ᗩ 𓇯 
+q  𝈟 ≈ 𐩤 𐪄 Ω ≈ 𓏘 <>  𓎡 🝦 𝅒 !
+
+ᵠw  𐩥 ≈ ω ≈ 𐪅 ≈ ⵀ ≈ ↀ 𓆰! 1000 ≈ 𐪅 Ф Ⴔ wa: ወ yah: ⵀ θ 𝈚 ≈ φ Φ <> 𓆼 ⚸ Ϧ  ?
+∑   𐩦 ≈ 𐪆 ≈ ᨓ 𓌓 va ሠ 𝈌 𓂎 š ≈ ξ ε in Thamudic ≠ ᚄ s2 
+R   𐩧 ≈ ' ≈ • ≈ 𐪇 <> 𓇳 𓂋 ≠ 𐩽 1 n
+b   𐩨 ≈ በ ≈ ሰ 𐩪 𓉐 𐪈 𓊪
+t   𐩩 ≈ ተ + 𐪉 𓏴 𓏏 𓂧 
+
+s   𐩪 ⋌ ʌ ʎ ի ! ⅄ 𐪊 s¹ "sat"
+k   𐩫 𝈙 ϗ ԕ 𐪋 ≈ 𓎆! 𓎡 𝈯 𓆑 ؎
+n  	𐪌 𐩬 𐩽 𐩽𓏻 | !
+
+ḫ 𐩽𓏻 ≈ አ ?
+ș 𐩮 ≈ 𝈐 ≈ 𐪗 ≈ ᚄ
+
+ḫ ș  ś  f  ʾ
+ẖ č  ś  p  ỉ
+𐎇	𐎒	 𐎕	𐎔 𐎀
+𐩭 𐩮  𐩯  𐩰  𐩱 
+ᚄ 𓇶  Ф ᚄ
+𐪗 𝈙  T 𐪗
+𐪍 𐩠  X  ø   አ 𐪘 ???
+
+ʿ 𐩲 𐓫 oin 𐓃 ☉ 𓂂 𓁹 aeyen ⵙ yas ע ʘ vs 𐩵 
+ḍ 𐩳 ⴲ θ Θ   theta ≠ 𐩷 ṭ tag 𝈙 <> ⴲ ḍora core
+g 𐩴 𓏭  (𓏭 ≈ 𐩴𐩴 ≈ 𐩶 g/ġ 𐩽𐩽 •ng )
+
+d 𐩵 ዐ 𓏏 ☉ •dora djour 𓂧  sometimes ዐ ≈ 𓏏 ☑
+ġ 𐩶 𐪗 ϡ Ϡ  ġampi ≈ sampi ≈ ḫampi አ 𐩭 ע
+ṭ 𝈙 𓏴 tag ≈ ḍ
+
+☉ ᚄ 𝈙
+ዐ 𐪗 𝈙
+𐩵 𐩶 𐩷
+d ġ ṭ
+
+ḏ 𐩹 ዘ H X z 𐩸 𓎛?
+y 𐩺 የ ؎ Ꮕ 𓎘 𓇅 𓌉 𓎗  𓂢 yad?
+ṯ 𐩻 𐩻 𓍿 <> s3 𐪛
+ẓ 𐩼 𐪜 𝈐 <>  ṣ 𝈌 𓂎 ϡ <> 𓎆𓎆 ጠ 𐩷 ṭ
+
+f ≈ u 𝈈 𝈍 𝈱 not in abecedaries?
+𝈜𐪗𝈈𝈜 hġf-h "help him"
+
+
+𝈐 vs 𝈧 vs 4-line 𝀣 ≈ ᚄ
+
+Greek vocal notation: 29 bingo!
+𝈀 𝈁 𝈂 𝈃 𝈄 𝈅 𝈆 𝈇 𝈈 𝈉 𝈊 𝈋 𝈌 𝈍 𝈎 𝈏 𝈐 𝈑 𝈒 𝈓 𝈔 𝈕 𝈖 𝈗 𝈘 𝈙 𝈚 𝈛 𝈜
+
+ Greek instrumental notation:
+𝈝 𝈞 𝈟 𝈠 𝈡 𝈢 𝈣 𝈤 𝈥 𝈦 𝈧 𝈨 𝈩 𝈪 𝈫 𝈬 𝈭 𝈮 𝈯 𝈰 𝈱 𝈲 𝈳 𝈴 𝈵 𝈶 𝈷 𝈸 𝈹 𝈺 𝈻 𝈼 𝈽 𝈾 𝈿 𝉀 𝉁  37
+
+Geez ≈ Old Arabian
+h [h] 	ሀ 	𐩠
+l [l] 	ለ 	𐩡
+ḥ [ħ] 	ሐ 	𐩢
+m [m] 	መ 	𐩣
+ś [ɬ] 	ሠ 	𐩦
+r [r] 	ረ 	𐩧
+s [s] 	ሰ 	𐩪
+q [k'] 	ቀ 	𐩤
+b [b] 	በ 	𐩨
+t [t] 	ተ 	𐩩
+h̬ [χ] 	ኀ 	𐩭
+n [n] 	ነ  	𐩬
+' [ʔ] 	አ 	𐩱
+k [k] 	ከ 	𐩫
+w [w] 	ወ 	𐩥
+ʿ [ʕ] 	ዐ 	𐩲
+z [z] 	ዘ 	𐩹
+y [j] 	የ  	𐩺
+d [d] 	ደ 	𐩵
+g [ɡ] 	ገ  	𐩴
+ṭ [t'] 	ጠ 	𐩷
+ṣ [t͡s'] 	ጸ 	𐩮
+ḍ [tɬʼ] 	ፀ 	𐩳
+f [f] 	ፈ 	
+p [p] 	ፐ 	𐩩
+
+a 	አ
+b 	በ
+c 	ሰ
+d 	ደ
+ey 	የ
+F   ፍ
+g 	ገ
+h 	ሃ
+iy 	የ
+jy 	የ
+k 	ከ
+l 	ለ
+m 	ማ
+n 	ነ
+o   ዐ
+p 	ፐ !
+q 	ቀ
+r 	ረ !
+s   ሰ
+ś 	ሠ
+ṣ 	ጸ
+ṣ́ 	ፀ th!
+t 	ተ
+ṭ 	ጠ 𓎆𓎆
+hu  ሁ
+hv  ሀ
+w 	ወ !
+x 	ኸ ?
+y 	የ
+z 	ዘ
+ḥ 	ሐ !
+
+𐩨؎+ /byt/ baut encamp(ment)
+
+ሐ𐩽𐩽 name ḥg hagia ‘pilgrimage’ or ‘feast’ ⚠️ :
+𐩽𐩽 •ng in ⋔𐩽𐩽 ḥg hunger/need ⋔𐩥𐩽𐩽+ ḥwgt/ħwngt 𓎛 𓆰 𓈖 𓏏 𓍔 𓄿 𓅪 hunger™/need 
+𐪗𐩨𐩽 Geben  𐪗𐩨𐩽+ Gebint female name <> son / daughter
+
+𓊃 𓊪 𓊗 𓏜 ˢypq •supqua "remain over" 𐩺𐩨𝈟 ˢypq  @ Halaham yabqa @ Arabic
+ሐየ ᶻḥy "live" ሐየ alive

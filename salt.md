@@ -10,7 +10,7 @@
 
 𓎛 𓌴  𓈒 𓏥 xorom @ Wolof  
 
-ⲁⲙⲙⲟⲛⲓ ⲁⲕⲟⲛ ammonia(k) नमक namak  
+ⲁⲙⲙⲟⲛⲓ ⲁⲕⲟⲛ ammonia(k) नमक namak নুন/লবন nun/lôbon  
 umunyu	𒁵 ammonia  
 munyu 𒁵  
 MUN [[𒁵]] ⇔ 皿 mǐn 𓏠 :  𓎛 𓋴 𓏠 𓍖 𓈒 𓏥 加盐 gaa jim 鹽  

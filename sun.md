@@ -8,7 +8,7 @@
 𓇳 sun ≈ 𓋴 𓅱 𓇳 𓏥 | day, dates (in time) | suns sandra shoura sura #swre ≈ joure  
 𓇳 sundra ⇔ 𒀭 starn astra хур xur ašura  
 𓇳 Sahure 𓇳𓇐𓅱  𓇳𓃃𓅱 𓇳𓃄𓅱 𓇳𓃅𓅱 "close to Re"  
-𓇶 𐩮 ጸ ṣ 𐚩 ṣri 𓅓 𓂝 𓈙 𓂋 𓃭 𓇶 three 3  
+𓇶 𐩮 ș ጸ ṣ 𐚩 ṣri @ [[Haraham]]  𓅓 𓂝 𓈙 𓂋 𓃭 𓇶 three 3  
 ⵙ S ⵚ Sa Sarah @ Tifinagh (Berber)  
 𔗆 sa ☉ sun @ Luwian 𔘷 𔗇 𔗛 𓇶 𐍃𐌿𐌽𐌽𐍉 sunnō  
 𒄭 = 𒎗 Ši ⇔ 𒃻 šá 𒋩 ŠAR 𒐼 ⇔ Ashur 𒀭𒊹 Aššur 𒀸𒐼  
@@ -227,7 +227,7 @@ glühen ⇔ 𒌓 LAH
 ☼ gün ≈ qhana 光 guāng аккон akkon kɛnɛ yeelen ⇔ yellow  
 
 𒌓 LAH llum լույս luys light (secondary, not "sun")  
-𒌓 BIR₂ ብርሃን bǝrhān হৰ pühor प्रसार prasāra ! ⇔ bright fire burn:  
+𒌓 BIR₂ ብርሃን bǝrhān parno হৰ pühor प्रसार prasāra ! ⇔ bright fire burn:  
 
 # sun burn
 Sirius, Great Dog, Greek Σεῖριος Seirios "glowing, burning"  

@@ -16,6 +16,8 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 
 𓐍 чёрный chernuigh  
 
+ nʿrt נַעֲרָ ה Norah ‘girl’ @ Haraham
+
 
 𒈾𒂷𒄴 na-ĝa₂ah Neger negro "barbarian" #nuᵍwā'u 𒉢𒉿? 𒉡𒉿?  
 

@@ -10,7 +10,7 @@ DAYNᵒˢ *deynos* "day"
 1 hand = 30 grains  
 1 geš = 12 hands of 30 grains = 360 seconds = 60 finger = 3 foot = 2 cubit  
 
-# sun  
+# sun
 𓇳 ☉ ☀ ☼ 🌞  
 ☀ gün "sun" > کون kün кун kun "day"  
 
@@ -81,7 +81,7 @@ The n of døgn, din was (wrongfully) analyzed as plural and thus removed to day,
 𓏏 𓋁 𓏮 | sunrise | •turk सूर्योदय sūryoday  
 
 
-# today  
+# today
 Welsh heddyw heute hodie hoc-diem hindag vandage, vandaag i dag, idag  
 дьньсь dĭnĭsĭ днес dnes дне́ска dnéska  
 tänään  
@@ -91,3 +91,5 @@ tänään
 σάμερον sámeron < τήμερον tḗmeron tämpõ  
 сёння sjónnja šiandien  
 今天  
+
+day 	dives	dyes	devo!	🗸🗸	рӯз 	দিন din 

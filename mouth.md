@@ -7,7 +7,7 @@
 囗 kou kʲap@Luri Klappe Kehle  
 𒅗 kùl @ Sudanic 𒅲	KA×LI  
 
-𒅗 pû  
+𒅗 pû pheme fum
 al'pu > a'phu > afu አፍ af open  
 le'pu lip  
 𒉿𒄿 PIᴿIˢ ƥresse "mouth" Fresse (lost plural) π 𓂋  
@@ -16,18 +16,20 @@ le'pu lip
 𓅮 𓂋 faši fresse @ Hurrian ( 𓂋 os)  
 
 
+
+
 𓅓 𓄈 mel₃ meli₂ مِل mil مل mol Maul монгон #nemlû ⲛⲁϩⲃⲓ nahbi •nambilu nam.hals? *mońŋe* моңон Manchu ᠮᠣᠩᡤᠣᠨ monggon  
 
 𓅓 𓄈 муйын muyın [[mouth]] Mangel mangle (gug, gulp) ⇔ моңон ᠮᠣᠩᡤᠣᠨ monggon ⇔ manque manger ⇔ λαιμός laimós "neck"  
 
 
-# [[π]]rund ⇔ front  
+# [[π]]rund ⇔ front
 
 π𓂋 [[π]]rund  φάρυγξ phárunx, “throat” բերան beran burnà “mouth” frūmen “larynx, throat” > فَمّ famm  
 
 bu[[raš]] [[𓁷]]𓂋 phreš Fresse (vulgar) ⇔ [[eat]]  
 
-[[π]]mouth / pu[[ma]] pheme فَمّ famm famous  
+[[π]]mouth / pu[[ma]] pheme fūm فَمّ famm famous  
 
 le PUᵏ > lip pu.al bu𓂋  
 𒅗 pû “mouth” بق boʿ  béal @ celtic!  
