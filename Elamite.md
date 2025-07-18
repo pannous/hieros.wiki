@@ -48,7 +48,7 @@ DOCUMENT ≈ dozen*khamsa* 12*5* ≈ 𓎆 𓋴 𓏠 𓈖 ?
 # Linear-Elamite Syllabary
 in ancient IAOUEH ≈ YHWH form as shown on "Syllabary Fragment"  (tab size 4)  
 
-5*12|I	|A	|ʷO	|U	|EЯ |𜎇 ø ʿ  
+5·12|I	|A	|ʷO	|U	|EЯ |𜎇 ø ʿ  
 ----|---|---|---|---|---|-----  
 Vʷ 	|𜐂𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎁•  
 Wᵠ	|𜐧	|𜐟	|𜒓?	|𜒙•	|𜏡	|𜎆  

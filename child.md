@@ -25,7 +25,7 @@
 𓐍 𓇋 𓇋 𓀔 छोरी chorī 𒄷𒊒 ḫu.ru ḫuru 𒄯 huru  
 
 𓅭 πῶλος pôlos “foal; young girl” Pute poulet poule “hen” Latin pullus  
-𓅭𓇳 puer ≈ 𐩨' brˢ Bursche @ [[Halaham]] "son" 
+𓅭 𓇳 puer ≈ 𐩨' brˢ Bursche @ [[Halaham]] "son" 
 
 𓅷 𓏤 | fledgling (figurative for Child) |
 

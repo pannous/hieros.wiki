@@ -8,7 +8,9 @@
 𓇷 halb half-moon  𓊪 𓊃 𓂧 𓈖 𓇷 | the new moon and its festival | Fasten Fest passover  
 𓇸 ¼ quarter-moon?  
 
-𒈦 #mišlu mišil meso ⇔ [[middle]]  
+𒈦 #mišlu mišil meso ⇔ [[middle]] 𒈨 𝈩 me
+
+𝈜 ⊥ ⟂ ⟘ ┴ ≈ 𝈩 ╃ sic ≈ ሀ 𐩠 ≈ 𓀠 !? visually [[half]] 0ᵗʰ/1ˢᵗ letter in [[Halaham]]
 
 𒄮 sur₃ 𒋩 surᵐᵃ	semi #šinnû  
 

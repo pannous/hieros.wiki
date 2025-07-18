@@ -12,6 +12,7 @@
 𒄵𒌅 	bir-tu > “fort” ⇔ baut  
 
 𐩨؎+ /byt/ baut encamp(ment) @ Halaham
+𐩨؎+ ⋔𝈤 /byt ḥm/ «baut heim» protected home? @ Halaham al ham d'illah   
 
 
 𓆓 𓂧 𓊽 𓃀 𓏏 𓉬 | chapel| 📣 Baut  

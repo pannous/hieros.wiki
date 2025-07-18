@@ -116,7 +116,10 @@ Four [[side]]s or aspects of Venus:
 𒀭𒈹𒌓  HÚD shining/rising Venus: Morning Star  
 𒀭𒈹𒋝  SIG setting Venus: Evening Star  
 
-𓊹 𓂧 𓍯 𓅱 𓇼 | morning star | [[dawn]]  
+𓊹 𓂧 𓍯 𓅱 𓇼 | morning star | [[dawn]]ˢ > janus > venus  
+𓊹 𓂧 𓍯 𓅱 𓇼 | morning star | •…dvrr ≈ ܥܸܫܬܵܪ ʿištar 𒀭𒈹 Ištar
+𓊹 𓂧 𓍯 𓅱 𓇼 | morning star | •…dvrrə Зөһрә Zöhrə ዘሃራ zähara [[Haraham]]
+𓊹 𓂧 𓍯 𓅱 𓇼 | morning star | •χειρό <> শুক্র śukra
 𓊹 𓏤 𓇼 𓄿 𓇋 𓇋 𓇼 | morning star |  
 𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star | صَبَاح ṣabāḥ = morning  
 𓋴 𓃀 𓇼 𓏤 𓂧 𓍯 𓅱 𓇼 | morning star | spika [[dawn]] dorn droüan [[3]] 𒀭𒀭𒀭 “Triple Inanna” ?  
