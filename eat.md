@@ -37,3 +37,7 @@ ergreifen? акрыфара kʼrɨf greif? fetch фара ⇔ φαγέω phagé�
 
 𓏶𓀁 essen ⇔ Esel 𓉻𓂸𓃘 أَكَلَ ʾakala  
 𓏶 com ჭამა č̣ama comer ⇔ 𓄙𓅓𓃘 kHu.Mar الحمار al hhemar ⇔ szamár χmārā mare! ⇔ 毛驴 máol  
+
+EAT/FATTEN Root (𓃹𓈖𓅓):
+- Kartvelian: Georgian ჭამა ch'ama "eating" ← *ʧam-
+- Yeniseian: Ket qəm "eat" ← *qVm

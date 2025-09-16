@@ -39,7 +39,7 @@ ponder in 𔑂 penta 5 𔐨 𓂬
 
 sanamoq  
 
-# tell zähl  
+# tell zähl
 𓍿 𓈖 𓌙 𓅯 𓏌 𓅱 Zahl ציילן tseyln [[Teil]] թիւ tʿiw  tell თვლა tvla тоолох toolox [[count]] ( L reading )  
 
 𒌋𒌆𒌅 	tul-tu √tilt ትል təl دُودَة dūda “worm”          ⇔ tell  
@@ -70,3 +70,5 @@ count ⇔ korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 
 
 𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δyn > cynt ≈ count കുട്ട kuṭṭa  
 𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δynbit! > себет sebet سېۋەت sëwet < sepet سبد sabad [[sambet]]  
+
+𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "compt, lord" 𓊃 𓇋 𓀀 •zemate

@@ -38,3 +38,10 @@ Letter 𒄀 GIᵒⁿ like
 
 𓈎 𓈖 | mat | κάνης kánēs √cane ⇔  קָנֶה kaneh:  
 𓂝 𓈖 𓃀 𓆰 | reed-stalk (for matting) | קָנֶה kaneh ⇔ 𓎛𓆑𓂋 ḥfr  
+
+
+𓇗 𓌽 [[Elamite]] Khuz ≈ sugar cane ≈ Southern Gerste ⲱⲁⲭⲣⲓ  🇬🇷 sugar sachari- 
+𑀔𑀁𑀟𑀸 khaṃḍā खण्डु khaṇḍu кант ਖੰਡ qand gant > ખાંડ khā̃ḍ kaʾít <> Khuz <> Xus <> чахар čaxar ⲍⲁⲭⲣⲓ sugar  
+<> Kunst Kante Cantar 
+Khūzī @ Khuzestan خوزستان > Susiana Susa chuzian≈chuzistan? [[Elam]]
+𓇗 𓋴 𓀁 𓀀 | Crown of Upper Egypt | <> Sumer [[king]] ?

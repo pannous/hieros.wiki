@@ -8,6 +8,8 @@ Gerund prefix / present participle ⇔ [[particles]]
 
 im/am < hym < sym > [[syn]] ϫⲓⲛ- ⋍ -ing  
 
+𜏠 -ma -𒈠 verb gerund suffix 𒇷𒅎 flame 𒇷𒅎𒈠 flaming/burn
+
 ϫⲓⲛ- ⇔ [[syn]], don [[𓂡]] [[𓂞]] 𓂦  
 
 𓅓 ≈ ⲙⲁⲛ- locative gerund "where" wo-man-… 𓉧  
@@ -15,7 +17,7 @@ im/am < hym < sym > [[syn]] ϫⲓⲛ- ⋍ -ing
 𓅓 𓂋 𓐍 𓏜 im'reckon "knowingly" ⇔ εν γνώσει en gnósei ⇔ medvetet, мэдсээр medseer  
 𓅓 𓂋 𓐍 𓏜 im'reckon "knowingly" ⇔ εν γνώσει  ⇔ عن علم ‘an ‘ilm  “with knowledge”  
 
-# beim  
+# beim
 𓅓 𓂋 𓐍 𓏜 بمعرفة bi-maʿrifa < būma righa "knowingly"  
 
 
@@ -50,7 +52,7 @@ im/am < hym < sym > [[syn]] ϫⲓⲛ- ⋍ -ing
 ⲙⲁⲛϭⲟϫⲓ 	 m. place of running  
 ⲙⲁⲛϭⲱⲣⲉⲙ 	 m. training stable  
 
-# out of line, some explanable  
+# out of line, some explanable
 ⲙⲁⲕⲗⲁⲃⲓ ↔ ⲙⲁⲛⲕⲗⲁⲃⲓ 	 meaning unknown (place of lion/labor/big?)  
 ⲁⲧⲁⲙⲁⲛⲧⲓⲛⲟⲛ 	 🇬🇷 unknown  
 
@@ -68,7 +70,7 @@ im/am < hym < sym > [[syn]] ϫⲓⲛ- ⋍ -ing
 ⲙⲁⲛⲍⲁⲛⲟⲥ ⳼ ⲙⲁⲍⲍⲁⲛⲟⲛ 	 catapult cannon ++  
 ⲙⲁⲛⲕⲗⲁⲃⲓ , ⲙⲁⲕⲗⲁⲃⲓ 	 m. meaning un-known ++  
 
-# 𓏠 𓈖 𓃒 𓀸 place-of herding root consumed:  
+# 𓏠 𓈖 𓃒 𓀸 place-of herding root consumed:
 ⲙⲁⲛⲓ ⲛ- 	 herd of  
 ⲙⲁⲛⲉⲥⲱⲟⲩ	 m. shepherd  MAN'o'Schaf ⋍ ⲉ'ⲥⲱⲟⲩ ?  
 ⲙⲁⲛⲉⲣϩⲉⲙⲓ 	 m. guidance  

@@ -15,3 +15,5 @@
 𓅜 𓐍 𓅂 | a remote people | Achaeans √Kurd …  
 
 𓆼 𓄿 𓃭 𓏤 𓌙 𓈉 𓀀 | Syrians | #Kharu™ Kurd ⇔ chariot warrior  
+
+Kart- "Georgian" @ [[Kartvelian]] in SaKartvelo საქართველო

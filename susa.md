@@ -8,7 +8,8 @@ The Shahanshah was the sole regent, head of state and head of government of the 
 
 𒈹𒂞𒆠 Susa   MÙŠ.EREN.KI (? muSusa-Iran medina metropolis 𓄟 𓋴 𓋴 ?)
 𒀭𒈹𒂞 Susanna (Goddess) ⇔  Isis-Inanna ? (mystic? Muse?)
-𒀭𒎏𒈹𒂞 ⁿInšušinak
+𒀭𒈹𒌓  KUD₂ Venus <> 𒀭𒈹𒂞 ᵈin Šušinak @ Susa 
+𒀭𒎏𒈹𒂞 ⁿInšušinak 𒌋𒌋𒀭𒈹𒂞 puzur₃ din šušinak
 
 
 𜎒𜎗𜎂 Su-š-na Susa [[Elamite]]  
@@ -17,7 +18,7 @@ The Shahanshah was the sole regent, head of state and head of government of the 
 𓊃 𓈙 𓈖 𓆸  ši-iš-ni 𒅆 𒅖 𒉌  schön beautiful  𓆹  
 𓊃 𓈙 𓈖 𓆸  symšon?  
 
-Susa ⇔ cedar 𒄑𒂞  
+Susa ⇔ cedar 𒄑𒂞  ⇔ sugar
 Iran ⇔ EREN  𒄑𒂞 [[Elam]]  
 
 𜰫 ≈ 𜰽 Karun river ?  
@@ -149,3 +150,7 @@ The role played by Susa, in southwestern Iran, is an intriguing one in the histo
 
 𒀭𒈹 Isis <?> 𒀭𒈹𒂞 Susanna (Goddess) @ 𒈹𒂞𒆠 Susa  ⇔  
 𒀭𒈹𒂞 Susanna ⇔ ᵛInanna ♀ •Svianka 𓋴 𓋹 𓈖 𓐍  •Sbianka 𓋴 𓃀 𓇼 𓏤  star sΦαίνων  
+
+
+In some instances, sugar and sugar cane have been given as the meaning of Khuz.
+Khūzī @ Khuzestan خوزستان > Susiana Susa chuzian≈chuzistan? [[Elam]]

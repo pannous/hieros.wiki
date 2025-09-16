@@ -1,7 +1,7 @@
 [[𓃀]] [[b]]  
 [[𒁁]] be=BAD [[𓉐]] port, part, פֶּתַח [[open]] [[𓍏]][[𓃀]]  
 [[𒁀]] BA  break [[who]] ⇔ bàd 𒂦  
-[[𓄇]] panther  
+[[𓄇]] panther b’a  b’áalam / b’ahläm ‘jaguar’ 
 [[𓅽]] Ba Bauch-Gefühl  bird bard breath Bote 魄 po4 псэ psă  
 [[𓅡]] 𓊸 Ba 𓎻𓅡 Bauch-Gefühl  ⲯⲩⲭⲏ psyche ⇔ breath ⇔ birth 𓎻 𓅡 𓏱  
 [[𓃝]]𓊸 Ba bock 𓄆 / 𓄅 in 𓈙 𓆑 𓄆 σέβας awe, respect  

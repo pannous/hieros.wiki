@@ -1,4 +1,4 @@
-󴣎󴣏 [[𓍷]] [[𓍸]] 𒀭 󴣋 󴣌 󴣎󴣏 󴣍󴣐 󴥾 𓈆 (ma)ment  
+󴣎󴣏 [[𓍷]] [[𓍸]] 𒀭 AN 𒂗 EN [[𒍙]] 󴣋 󴣌 󴣎󴣏 󴣍󴣐 󴥾 𓈆 (ma)ment  
 
 vs [[house]] of [[horus]] [[name]] 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴉑 󴉒 󴉓 𓊁 𓊂  
 
@@ -12,6 +12,9 @@ Royal Annals 1st to 5th dynasties => Palermo & "Cairo Annals Stone"
 𓉗 as cartouche in Shubit Nebty names 𓆥 𓅒 𓉗 ≈ 𓇓𓆤𓍷  𓇓𓆤𓉐 !  
 𓅒 Nebty name first for Semerkhet / Iry  
 𓃫󴊇  
+
+𒀭 AN ≈ 𓋹 ankh in 𒊓𒀭	sa-an	sangue 𓊃𓈖𓆑𓂐 𓏥 snám goni
+
 
 𒆳𒂍𒁹 Bit  
 𒆳𒂍𒁹𒅀𒆠𒉌 𒆳𒂍𒁹𒀀𒈮𒅗𒀀𒉌 𒆳𒂍𒁹𒀀𒋻𒀀𒉌 𒆳𒂍𒁹𒊓𒀪𒀠𒇷 𒆳𒂍𒁹𒁖𒆪𒊑  

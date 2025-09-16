@@ -16,6 +16,8 @@
 [[𐀔]] ma  
 [[𔕖]] mà  
 
+[𜎅](Elamite) me (old value) as noun terminal symbol ma/tion ma/ter 𓈓 𓏛 𓏥
+
 
 𓉧 ⲙⲁⲛ- ⇔ 𒉆 NAM  
 𓅓 gerund locative, mason maison 𓉔 ⋍ mansion manzil@AR 𓉧 ⲙⲟⲛⲏ < ⲙⲁ ⲛⲟⲩⲱϩ > מָעוֹן ma'ón  

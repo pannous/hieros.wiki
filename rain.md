@@ -1,6 +1,10 @@
 [𓇲](𓇲)  
 
+𓇶 𒋩 sur 𒇡	sur₈
+
 𓇶 rāduⁿ ≈ 𓇲 rain  
+
+𓇶 para [[Quechua]] parain plörre plluvia@Peru 'river' π.ra 𓇶 @ 𓊪 𓏏 𓇯 𓀭  Pere
 
 𓇶 𒀀𒀭𒎌 #zunni 𓇶 snow rayn rain  
 𓇶 ዝናብ zənab sanji @ Niger–Congo  

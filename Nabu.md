@@ -57,3 +57,5 @@ nephew? novo new?
 𓄤 ≠ Nabelschnur ≈ Milkyway?  
 
 𒁹𒀝𒅕𒅆 •Nap.ir.ŠI.ibiᵒⁿ Nebosapan  𒅆 ibiᵒⁿ #pan  𓋴 𓃀 𓄿 𓇼  
+
+Nabonidus  𒀭𒀝𒈾𒀪𒀉, romanized: Nabû-naʾid,[2][3] meaning "May Nabu be exalted"[3] or "Nabu is praised")[4] was the last king of the Neo-Babylonian Empire, ruling from 556 BC to the fall of Babylon to the Achaemenian Empire under Cyrus the Great in 539 BC

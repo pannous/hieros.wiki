@@ -13,6 +13,8 @@
 𒆗 dan 𐀪 don djin تىن tin тын tïn theon 天 tiān "spirit"  
 𒆗 dan 𐀪 don djin tï̄n 𒋾 tınç tînc 𓋹 𓈖 𓐍 dinc dȳnç Ding "spirit, breath, life"  
 
+𒆗 dan <> 𒍘 dun₅ dino- 🦕 🦖 🐲 <> 𓆊 𓆌 תַּנִּין tanin תִּמְסָח timsakh 𓆋 #mâşu "monster" MUŠ 𒈲
+
 𒆗 šeduⁿ ≈ ˢdan  
 
 𒀉 = 𒐑 𒁕 sh.da in 𒀉𒉣𒅅 •šta₂nun-ĝal₂ strong 𒀉𒉣𒄄𒀀 •šta₂nun-gi-a strength  

@@ -74,3 +74,5 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 𒆠𒍪    kiṣú coach vs 𒅅𒆠𒍪 [[cut]]s  
 
 𓊹 𓌨 𓏏 𓈉 | necropolis | … court (𓊻 spelled out)
+
+quras grass @ court?

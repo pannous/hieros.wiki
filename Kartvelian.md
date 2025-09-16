@@ -4,6 +4,9 @@ Kartvelian languages belong to the [[Caucasian]] loanword sphere
 
 Kartvelian belong to [[CHG]] which contributed 50% to [[Yamnaya]] ancestry and is today linked to [[PIE]] languages.  
 
+[[Kurd]] ≈ Kart- "Georgian" in SaKartvelo = Қырҭтәыла Kərttʷʼəla < Kartlos, grandson of Japheth 
+Kartvelebi ქართველები 'Kartvelians' in the Umm Leisun inscription of Jerusalem ~5th century. 
+
 [Georgian](https://github.com/pannous/hieros/blob/master/dicts/swadesh/georgian.tsv) Pronouns  
 
 |	Person	|Suffix  	| Kartvelian	| Dependent 	| Cognates  

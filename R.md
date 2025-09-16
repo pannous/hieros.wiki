@@ -1,4 +1,4 @@
-𒊑 𓂋   
+𒊑 𓂋 ꝛ 
 𐎠 ā® in 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan [[sultan]]  
 r ≈ l   ɽ ƪ ł ƚ ɿ  
 r ≈ ǧḫ  ˁ ⲩ ɤ ɾ Ր ɼ ŕ  

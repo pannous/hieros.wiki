@@ -1,9 +1,11 @@
-# Semantic [[sense]]  
+# Semantic [[sense]]
 
 𒉆 NAM- SIM- -[[ism]] !  
 
 abstract suffix  
 𓏛 -[[us]]-[[ma]] -**ism** -[[sum]] -[[sym]] -[[most]] -[[mes]] -[[ness]]  
+
+[𜎅](Elamite) t/me [[ma]] as noun terminal symbol ma/tion ma/ter 𓈓 𓏛 𓏥  -[[tum]] 't.m > [[ism]] ?
 
 𓂋 𓈖 osmun (sumero/numero reim/name/remember/reden)  
 

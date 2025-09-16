@@ -1,5 +1,6 @@
 [[𓏛]] term > -ātum tum [[ty]][[ma]]  
 𓏛 𓏏 𓏤  | book | •tčōm ϫⲱⲙ čōm [[tum]] tu[[ma]]  
+[𜎅](Elamite) t/me tu[[ma]] 𓈓 as noun terminal symbol ma/tion ma/ter  𓏛 𓏥  -[[tum]] 't.m > [[ism]] ?
 
 [[𓍃]] tum don't मत mat 𓅓𓍃 mnot [[𓂜]]  
 

@@ -14,7 +14,7 @@
 𓏏 𓋁 𓏮 | The East |  datã @ Aromanian  
 𓏏 𓋁 𓏮 | The East |  Turk > Шарқ Šarq شُرُوق šurūq ಸೂರ್ಯೋದಯ sūryōdaya شرق šarq схід sxid  
 𓏏 𓋁 𓏮 | The East |  Thai 東方／东方 Dōngfāng, 東洋／东洋 Dōngyáng  
-𓏏 𓋁 𓏮 | The East | (Ana)Tolia ανατολή anatolí  
+𓏏 𓋁 𓏮 | The East | (Ana)Tolia ανατολή anatolí  Antisuyu (east; the Amazon jungle) @ Quechua  
 𓏏 𓋁 𓏮 | east, eastern, left-hand, the East | 1. the East 2. [[Thai]] side  
 𓏏 𓋁 𓏮 | east, sunrise | •turk شُرُوق šurūq ⇔ Anatolia  
 𓏏 𓋁 𓏮 | east, sunrise | •turk זריחה זְרִיחָה zrikhá sunrise и́згрев ízgrev  

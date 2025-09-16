@@ -25,7 +25,7 @@ Banesh near [[Anshan]] occupied from the sixth millennium BC
 West of Persia and Indus ( Parahshum and Meluhha )  
 𒈥𒄩𒅆𒆠 Mar-ḫa-ši Marhasi Waraḫše Parhasi Barhasi Parhasi 𒁀𒊏𒄴𒋧𒆠 pa2-ra-ah-shum2-ki Parahshum  
 
-# ʰElam 𒉏𒈠𒆠  
+# ʰElam 𒉏𒈠𒆠
 𒉏𒆠 NIM.KI "High Land" רמא el'rāmā @ Iran  
 Elamite 𒄬𒆷𒁶𒋾 ḫalla-tam₆-ti /haltamti/  
 Linear 𜎾𜎅𜏂𜏔𜎅𜏧 •Halʿtamʿti  
@@ -40,26 +40,40 @@ Much corruption of the name over the ages, but reconstructable via syllabaries:
 𜎾𜎅𜏂𜏔𜎅𜏧 Halᵐtamti  
 𜎾𜎅𜏂𜏔𜎅𜏧 Hatamtti  
 𜎽𜏂𜓝𜏧  Hatamti  La Medina 𜓟 [[𓋬]]  
-
 𜎽𜏂𜓝𜏧  Hatamti ≈ 𒉏𒈠𒆠 •Hut.MA 🛖  
+𜎽𜏂𜓝𜏧  Khuz.am.[[terra]]
+
 
 "Middle Earth"  
 The Medes  𐎶𐎠𐎭 Māda- Μηδοι Mēdoi Latin: Medi 𒆳𒈠𒁕𒀀𒀀 {mat}Madaya 𒈠𒋬𒀀𒀀 Mātāya  
-𒆳 𒋬𒀀𒀀 𐎢 𐎺𐎩 ᵗhūja  
+𒆳 𒋬𒀀𒀀 𐎢𐎺𐎩 ᵗhūja  
 
-# ḫat < ḫurt  
+# ḫat < ḫurt ≈ Khuz
 𜐾𜏳𜎅 ḫurt "land"  
 𓐍 𓅜 𓏏 𓈅 | arable land |  
 𓐍 𓃭 𓈇 𓏥 | low-lying land |  
 ⇔ Ela'mat [[𒆳]] KUR/MAT  
+𒄭𒋫𒀀 hi-ta-a Khita, a ruler of Elam
 
-# Awan & Anshan  
+# Guti
+Guti people from Gutium somewhat related 𒄖𒌅𒌝𒆠 Gutūm.KI or 𒄖𒋾𒌝𒆠
+'slightly north of Khuzestan' (ƒ) Wider term => Susa, Elam, Awan province ?
+inscriptions locate them between Subartu in the north, and Marhashi and Elam in the south
+"all foreigners from northwestern Iran, between the Zagros Mountains and the Tigris River"
+Various tribes and places to the east and northeast, regardless of ethnicity, were often referred to as Gutians or Gutium. (Including Medes or Mannaeans)
+"the fanged snake of the mountain ranges"
+Gudea of Lagash.
+𒆷𒂍𒊏𒀊 𒁕𒈝 𒈗 𒄖𒋾𒅎 la-e-ra-ab da-num lugal Gutiim
+Gobryas, "Governor of Gutium"
+According to the Cyropedia of Xenophon, Gobryas (Ancient Greek: Γοβρύας; Old Persian: 𐎥𐎢𐎲𐎽𐎢𐎺 g-u-b-ru-u-v, reads as Gaub(a)ruva?;[1] Elamite: Kambarma) was a Persian general who helped Cyrus II in the conquering of Babylon in 539 BCE. 
+
+# Awan & Anshan
 "The mighty kingdom of Awan defeated Ur and Sumer and held hegemony for 356 years"  
 
-# El'Lamm El'ram  
+# El'Lamm El'ram
 𒇻 <?> 𒉏𒆠 רמא el'rāmā @ Iran  
 
-# El'Limes  
+# El'Limes
 𒌋𒀸𒋰𒆸𒈨𒄑 eli-mi-is limis boundary  
 𒇷𒈪𒋾 li-mi-ti limit surrounding (cities round it)  
 
@@ -194,7 +208,7 @@ Given that Egypt had [very strong ties](https://en.wikipedia.org/wiki/Egypt%E2%8
 𒆍𒀭𒊏𒆠 Bāb𒀭raⁿ "Gate to Iran/Elam" [[Babylon]]  
 
 
-# Ishtar Esther Eastern  
+# Ishtar Esther Eastern
 Ishtar may be associated with the Eastern Venus. ⇔ Queen Vashti  
 The Book of Esther "the Megillah" "the Scroll" takes place in Elam 5th BCE  
 Mordecai ≈  Marduk  
@@ -212,3 +226,40 @@ About the annual festival of Purim פּוּרִים "cleromancy גּוֹרָל l
 One woman was called E-la-mì-tum  
 
 meni of Hatamti  
+
+
+# Khuz
+Arabic sources as late as the 10th century AD reference an 
+"incomprehensible" language in Elam dubbed Khūzī @ Khuzestan خوزستان > Susiana chuzian≈chuzistan?
+
+Every author of the early Islamic period, whether Arabic, Persian, or African, referred to the entire region as Ahvaz. 
+
+Some scholars believe Ahvaz and Khuzestan are related to the name Ooksin, a city established during the era of the Elamite civilization, and are the altered forms of the words Ooks, Ookz, Hookz, Huz and Khuz.
+
+Iraj Afshar in his Nigāhī bih Khūzistān : majmū`ah´ī az awzā`-i tārīkhī, jughrāfiyā'ī, ijtimā`i, iqtisādī-i mintaqah[3] states that Uxi was the Greek counterpart of the Elamite word Hobuj > ʰŪvja ≈ Middle Persian Hūzīg, Arabic al-Xūzīya
+Hūjiya "Elam"  ᦀᦾᧉ ˙ʼoay² modern capital [Ahvaz](https://en.wikipedia.org/wiki/Ahvaz) 'Khvz the nobles of the city lived in one part while merchants inhabited the other. In 1890 there were 700 inhabitants according to Curzon 
+
+Hoveyzeh Shush Shushtar provinces
+
+Ibn Nadeem, in his book al-Fihrist (الفهرست), mentions that all the Median and Persian lands of antiquity spoke one language.[citation needed] In his book he quotes the Abdullah Ibn al-Muqaffa:
+"The Iranian languages are Persian(Fars), Fahlavi(Pahlavi), Dari, Khuzi, and Suryani(Syrian)."
+
+The entire province was still known as "the Khudhi" or "the Khuji" until the reign of the Safavid king Tahmasp I 
+
+Khuz = sugar 
+𑀔𑀁𑀟𑀸 khaṃḍā खण्डु khaṇḍu кант ਖੰਡ qand gant > ખાંડ khā̃ḍ kaʾít <> Khuz <> Xus <> чахар čaxar ⲍⲁⲭⲣⲓ sugar  
+<> Kunst Kante Cantar 𓇗 𓌽 
+
+𒀭𒈹𒌓  KUD₂ Venus <> 𒀭𒈹𒂞 din Šušinak @ Susa
+
+Khita, sometimes Hita in Elamite (𒄭𒋫𒀀 hi-ta-a; c. 2250 BC), governor of Elam and the 11th king of the Awan Dynasty of Elam, around 2250 BC.
+
+Khuz > Beth Huzaye <> Shushtari
+
+Khuz <> Oghuz language of Qashqai and Kurds <> Kazakh qazaq "free", "independent", or "wanderer" 
+
+Awan King List starts ≈ 2500 BC 
+Hishep-ratep Earliest historically verified Elamite king c.2350 BC
+Elam was in his reign invaded by Sargon of Akkad (r.2334–2279 BC)
+Puzur-Inshushinak c. 2100 BC 
+"creator of the first Iranian empire", Puzur-Inshushinak reunified Khuzestan and Elam and conquered large parts of southern Mesopotamia before being defeated by Ur-Nammu and Gudea. 

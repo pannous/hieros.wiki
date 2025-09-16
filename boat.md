@@ -4,6 +4,8 @@
 
 𓂧 𓊪 𓏏 𓊛  chipot ship/boat   ++  
 
+𓅓 𓍑 𓄿 𓃀 𓏏 𓎟 | bailer (of boat) | mḏꜢbt √marin/boat
+
 𐀡-𐀴-𐀫	po-ti-ro	boaters, sailors  
 
 𒄑𒈣 giš.MÁ  
@@ -116,3 +118,4 @@ Kahn 𓎛𓂝𓅱[[𓊞]]𓏥  кема kemə Kahn გემი ɡɛmi @𓆎([[E
 𒈣𒁶𒁶 MA₂-GIM ≈ mai gina jirgi ≈ madugu na jirgi ≈ ameyza ughar ≈ mvuvi …  
 𒈣𒁶𒁶 MA₂-GIM-GIM •MA₂RA-GIM > malāḫim ملاح mallāḥ মাল্লা malla amellal galama  
 𒈣𒁶𒁶 boat-builder, boatman  
+

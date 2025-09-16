@@ -41,15 +41,17 @@ marsh ⇔ march :
 𓃗𓌝 Marschiert  
 𒄑𒈥𒁍𒁕 (giš) MAR.SÍR.DA 𓃗𓌝 •cart ⇔ [[march]]  
 
-# [[Moses]] Messiah Marschierer  
+# [[Moses]] Messiah Marschierer
 
 Some interpreters of the Quran took the word masīḥ to be derived not from the root m-s-ḥ, but rather from the root s-y-ḥ, meaning 'to travel', believing Jesus to have received this title because of his itinerant lifestyle.  
 
 皋 (bái)gaō	bank/marsh 皈 guī go with so.  
 
 
+𒍘 #mâşu march <> 𒍘 monster MUŠ 𒈲 *MARSH* in:
+𒍘 dun₅ ≈ 𒁲 DI 𒁺 du in "to roam around; churn" [[turn]]  
 
-# 𐤏𐤋𐤉 ʿly  
+# 𐤏𐤋𐤉 ʿly
 𐤅𐤕𐤌𐤀 𐤟 𐤌𐤇𐤍𐤕 𐤟 𐤏𐤋𐤉 𐤟 𐤂𐤁𐤋  
 w'tmʾ 𐤟 mḥnt 𐤟 ʿly 𐤟 gbl  
 or a commander of the army [will rule/march] over Byblos  

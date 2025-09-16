@@ -130,6 +130,7 @@ hand ⇨ send
 equal ⇨ sequel ?  
 quest ⇨ sequester  
 rub ⇨ scrub  
+weich ⇨ schwach (s'weak) <= swing sway <> winkel wing *weyk- “to bend, wind” wickel
 nose ⇨ nâšam 👃 (breath) 𓂊  
 nose نَفَا nafā ⇨ 𒉆 SÍN sniff schnief schnupf 👃 ⇔ smell  
 eat ⇨ seat,sit  

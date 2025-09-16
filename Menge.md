@@ -4,6 +4,7 @@
 
 manûm	/maˈnuːm/ "count" 𓂧 𓂩 𓂪 𓃆 𓂬 
 
+曼 màn 皿 mǐn ming 又 [[manu]] [[moon]] 𓎔 𓎛 𓈗  µban 𓅱 𓃀 𓈖 𓇶 pan 𓃀 𓈖 𓈖 𓂺 
 
 𒌣 umun₂ [[main]] body, bulk, life-giving force 𓋹 𓈖 𓐍 ⲱⲛϧ umunḫ  
 

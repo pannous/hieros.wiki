@@ -1,6 +1,7 @@
 To distinguish the Turk language family, the region of Turkey is referenced as [[Anatolia]].  
 
-The Turk language family is an oddity which can still be linked to the superfamily  
+[The Turk language family](https://en.wikipedia.org/wiki/Turkic_languages) is an oddity which can still be linked to the superfamily  
+![Khazakh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Turkic_Languages_distribution_map.png/960px-Turkic_Languages_distribution_map.png)
 
 "Turk" was often more of a loconym than an ethnonym, as was "Tartar".  
 The coexistence of Turkish speakers between Turkey and the Tarim with Indo-[Europeans](PIE) like [Tocharian](Tocharian)s surely lead to some confusion, but also to genetic, cultural and linguistic interbreeding. See [abc](https://github.com/pannous/hieros/blob/master/abc/turkic.abc) and [oxus](Oxus)  

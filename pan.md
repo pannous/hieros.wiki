@@ -2,9 +2,11 @@
 
 [[𒉼]] PAN 𒌀 𒉺𒉡   til𓌕pa-nu “bow”  
 
-[[𓎟]] Pan (Pfanne) as in 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | •Pankal ☑  
+[[𓎟]] Pan (Pfanne) as in 𓃀 𓅱 𓎟 𓀀 𓏥 𓁐 | everyone, everybody | 凡 fán •Pankal ☑  
 
 [[𓃀𓍢]]𓎟 all people, every[[one]] ⇔ pan poly populus …  
+
+[[𓂺]] [[penis]] 𓃀 𓈖 𓈖 𓂺  ⲫⲱⲛᶥˢ ⲫⲉⲛ- ⲫⲟⲛ⳼ ⲫⲏⲛ [[pan]] over-flowing 𓂸𓎛𓈞𓋴
 
 𐀞-𐀳 pa-te     2. √pan all ⇔ πατήρ nominative plural masculine of pa ⇔ πᾶς pa-te1 + de  
 𐀞-𐀳-𐀒-𐀵 pa-te-ko-to all-building  

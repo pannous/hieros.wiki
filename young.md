@@ -6,6 +6,8 @@
 𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | young, fresh|  rein.pota पोत  
 𓂋 𓈖 𓊪 𓅱 𓆶 𓏝 | fresh water |  [[Rhein]] ᵖwater 𓊪 𓅱 𓆶 𓏝 fresh  
 
+𓂋 𓈖 𓇋 𓇋 𓃔 | calf |[[ren]]il / re[[new]] 𓂋 𓈖 𓊪 𓆶 𓆰 <> [[young]]
+
 𓊪 𓅱 𓆶 𓏝  pure … https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/peh%E2%82%82w-  
 
 young (pure) ⇔ old (peres)  

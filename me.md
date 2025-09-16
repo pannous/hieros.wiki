@@ -1,4 +1,5 @@
 𒈨  
+[𜎅](Elamite) me (old value) as noun terminal symbol ma/tion ma/ter 𓈓 𓏛 𓏥
 [𓍸](𓍸)  
 [[𒈨]] me ⋍ [[𒉿]] we @ Elamite  
 [[𒈪]] me2 mi  

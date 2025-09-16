@@ -18,6 +18,12 @@
 
 𒊹	 šar₂ star 𓅪 𓅫  
 
+[[𒎙]] ≈ 𜑹𜎄𜏳 Puzur ≈ [[𓄂]] Parter Perser bassileo [[𓆤]]  (orthography 2100 BC)  
+[[𒎙]] [[puzur]]₃ [[man]]/[[shar]] king ⇔ 𒌋𒌋 Ba'al "god" (𐏎), "king" (𐏋)  (late orthography)  
+[[𒂗]] ⋍ 𒉺𒋼𒋛𒃻 Patesi  
+[[𒂗]] in 𒅤𒊭  Puzur PÙ.ENZI.ša® (orthography 2100 BC) 
+
+
 𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"  
 
 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 xšāyaθiya •xsaratyan  

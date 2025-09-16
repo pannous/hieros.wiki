@@ -1,3 +1,11 @@
+# Tyrant
+τύραννος (túrannos, “usurper, monarch, despot”) uncertain origin
+
+## "Master of Animals"
+“Lord of Animals” "Master of beasts" "Tamer of two beasts" (often two eagles / griffons )
+𓀪 𓀫 𓀬 [[Tyrant]]  [[𒌨]][[𒊕]] hur-saĝ Lion-Sager [[saxa]] “mountain man” or “hero”  
+see [[hero]]
+
 𒂗 EN < [[DON]] < dornen [[thorn]] [[throne]] [[tyrant]] 𒀭𒂗  
 
 Symbols of the dynasties of tyrants may have been eagles/hawks and arrows:  

@@ -9,6 +9,8 @@
 
 𔐬 tàʳ  󲃗 󲃘 󲃙 󲃛 󲊭 󲊥 󲊟 󲍟 󲍯 󲎱 󲌕 󲎳 󲊾 󲊇 󲎶 󲎊 󲁚 | 𐂲 𓏲 wr 𐀸 we  
 
+𒍘 	dun₅ "Döner" turn	
+
 𒆪𒆪 durunaₓ	drehen turn √circle (𒆪𒆪 ku.ku)  
 
 

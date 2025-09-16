@@ -35,3 +35,5 @@ myakã
 𒉆 ≈ 𒌋𒌋 Amun king in 𒉆𒂗  nam-en  ˢʸnamen syn-amun shar-amen the office of en-priest; kingship  
 
 𒊮𒊨𒅇	šag₄kuš₂u₃	šag kušu	soothe, counsel "to soothe  to take counsel with"	#malāku @ malik  
+
+𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "lord" 𓊃 𓇋 𓀀 •zemate 主 •zhǔmator <> मालिक [[malik]]

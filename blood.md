@@ -10,6 +10,8 @@
 
 𒀊𒌁  paršu < βρότος brótos ab-tir #abtir "gore" Brut > Blut blood  
 
+𓇋 𓆑 𓄻 𓏥, 𓇋 𓅱 𓆑 𓄹 𓄹 𓄹, 𓇋 𓃀 𓃔 𓎛 jabar yawar blood @ [[Quechua]] 		
+
 𓂧 𓈙 𓂋 𓂐 “blood” *ᵟésHr̥* @PIE dúšr *h₁ésh₂r̥* असृज् asṛj ēshar 𒂊𒌍𒄯 e-eš-ḫar 𒅖 𒄯 𒅘 úš 𒁁 uš₂ √red 𒁱  
 
 [[𒍖]] => [[𒁁]] uš₂ āsharsa @ Luwian “blood” MUNSUB ματώνω matóno 𒄷𒄭 dāmu adam  

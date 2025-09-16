@@ -1,5 +1,5 @@
 Terminal symbols  
-𜎅 •term' 𓏛 𓏥 terminal  
+[𜎅](Elamite) t/me [[ma]] 𓈓 as noun terminal symbol ma/tion ma/ter 𓏛 𓏥  -[[tum]] 't.m > [[ism]] ?
 𓏛 𓏥  
 [𓏛](𓏛) general terminal symbol for [[nouns]], verbs, etc  
 [𓏛](𓏛) -𒀀𒀀𒋻 -aatar  

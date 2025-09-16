@@ -2,11 +2,13 @@
 
 [Download Linear-Elamite Font](http://files.pannous.com/Linear-Elamite.ttf)  
 
+[[Elamite-Corpus]] based on  [Corpus](https://hatamti-elam.uliege.be/docs) 
+
 The closest living relative of Elamite may be [[Brahui]]  
 
 𒇽𒂊𒆷𒈬𒌑 [LÚ] e-la-mu-ú [Leute] Elamites  
 
-see [[Elam]] [[Susa]] 𜎒 𜑰𜎂 Sušina @ Iran  
+see [[Elam]] [[Susa]] 𜎒𜑰𜎂 Sušina @ Iran  
 see Medes  
 
 Elamite cuneiform ≈ 2200 BC replacing Proto-Elamite and Linear Elamite.  
@@ -67,9 +69,9 @@ Z 	|𜑅?	|𜏥	|𜎄	|𜑇	|𜐇𜐎|𜒣
 This table is still partially tentative and forced into our limited knowledge and cultural phonetic prejudice, that is: some reconstructed sounds are best approximations to our own system, while possibly fundamentally different. Fortunately chinese like tɕʰ… clusters seem to be absent.  
 
 Elamite (alpha-)syllabary in modern form  
-•		|A	  |E I₂	  |I	  	|O Ů U₁ |U U₂   | ?  
-----|-----|-------|-------|-------|-------|------  
-ø 	𜎀 	|𜎼	 a|𜑁	 e|𜐅𜐂	 i|𜎌	 o|𜎆 	 u|  
+•	ø   |A	  |E I₂	  |I	  |O Ů U₁ |U U₂   | ?  
+--------|-----|-------|-------|-------|-------|------  
+ø 	𜎀 	|𜎼	 a|𜑁	 e|𜐅𜐂𜐆	 i|𜎌	 o|𜎆 	 u|  
 b 	𜐻𜎮	|𜑾	ba|𜎩	be|𜎯	bi|𜑹	bo|𜒔	bu|𜐣 by/wy  
 c 	𜒣	|𜏥	ca|𜐇	ce|𜐎	ci|𜎄 	c2|𜑇	cu|  
 d 	𜎅	|𜏂	da|𜑠	de|𜏧𜏨	di|𜏏	do|𜏝	du|  
@@ -93,8 +95,12 @@ z 	𜒣	|𜏥	za|𜐇	ze|𜐎𜐌	ci|𜎄 	zo|𜑇	zu|
 # Old values:
 𜎆 is 𒍝 ZA in Early Dynastic I Period  
 𜎅 me man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES (vs 𜎅 t3!)  
+𜎅 me [[ma]] as inanimate noun terminal symbol ma/tion ma/ter 𓈓 𓏛 𓏥 't.m > [[ism]] ?
 𜎅 me … what happened to it, didn't Desset himself use and promote it recently?  
 𜎅 halmenik-Shushenri 𜎾𜎅𜑽𜐳 𜎏𜑷𜑊𜏴  
+𜏂𜐲𜐩𜎅 ta-k-ka-me ta-k-ki-me "life"
+𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "lord" 𓊃 𓇋 𓀀 •zemate 主 •zhǔmator <> मालिक [[malik]]  ម្ចាស់ mchah
+
 
 𜑽 𜒀 𜑾 ni like anatolian 𔗐 niᶜ like Indus nau part  
 𜑿 B ≈ 𜑽 𐤐 P 𜑾 PA “bow” @ Indus !  
@@ -182,10 +188,17 @@ z 	𜒣	|𜏥	za|𜐇	ze|𜐎𜐌	ci|𜎄 	zo|𜑇	zu|
 𜒥 𜑫 𜑯  7  
 𜏰:𜏯	 𔖿 nú 9 in 𜏰:𜏯  
 𜏰:𜒃  
-𜑶 𜑷 𜑰  
+𜑶 𜑷 𜑰 𜑵  
 
-# s⇨š gunu forms ?
-𜏃 su 𜓗	šu  
+• ≈ 𒌋  in 𜎅 ≈ 𒎌 ≈ 𒈨𒌍  𜎅 ≈ 𓈓 ≈ 𓏛 𓏥 ?
+
+# 一 i
+𜑶 s 𓊌 𓈙
+𜑷 she/shv ?
+𜑰 𜑵 shi/šir/šin?  within [same document](https://hatamti-elam.uliege.be/elamiteli/doc_detail/11)  𒀸 iⁿ / iʳ ?  shī 尸 ㄕ 户 戸 戶 尺 chǐ
+
+# s ⇨ š gunu forms ?
+𜏃 su 𜓗	šu šü ?
 𜑶	se 𜑷	še 𜑰	šir  
 
 # cross
@@ -197,6 +210,8 @@ z 	𜒣	|𜏥	za|𜐇	ze|𜐎𜐌	ci|𜎄 	zo|𜑇	zu|
 𜏐 𜏰 𜏒 𜏓 𜏔 𜓛 𜓜  
 𜒥 𜎟 𜒘  
 𜓢 𜓤  
+
+
 
 sometimes donts mark connection with the border 𜎡 vs 𜒯 but sometimes not 𜏏 𜓗 𜏕.  
 
@@ -240,14 +255,16 @@ Simplification of the gunu variants 𜐕 𜐔, 𜑤 𜑥 may suggest a 𒉺 P co
 
 … confusion see reflections above  
 
-# indentified cluste confusio continuum
-I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 𜒣  𒐊 𒍝 Y:Z 𒄿 𒍝 Y:Z  𐎡:𐏀 I:Z  
+# indentified cluster confusion continuum
+𜐂 [allographs](https://hatamti-elam.uliege.be/sign/10)
+I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 
+𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 𜒣  𒐊 𒍝 Y:Z 𒄿 𒍝 Y:Z  𐎡:𐏀 I:Z  
 𜏹 𜏺  
 W:B:P 𜐛 𜐜 𜐝 𜐞 𜐟 𜐠 𜐡 𜐢 𜐣 𜐤 𜐥 𜐦 𜐧 𜐨  
 W? 𜓐 𜐝 𜐛 𜓚 𜑐 𜒇 woman female feminine  
 P 𜎯 𜎰 𜎱 𜑣 ! vs 𜓕 𜏩 !?  𜑣 ≠ 𜑠 𜑡 𜑢  
 H 𜎴 𜎳 𜎲 𜎯 P  
-𜎾 𜏀 𜎿 𜏁 𜎽 ≠ 𜒤 ≠ 𜏸 𜏹 ≠ 𜑤 𜑦 ki 𜐺 ku 𜑆 𜑇 zu  
+𜎾 𜏀 𜎿 𜏁 𜎽 ≠ 𜒤 ≠ 𜏸 𜏹 ≠ 𜑤 𜑦 ki 𜐺 ku 𜑆 𜑇 cu zu  
 𜏁 𜎽 𜏏 𜏑 𜏒 𜏓 𜏔 𜏐  
 𜏗 𜏘 𜎡 𜒯 𜒰 𜒮 𜐺 𜎧 𜑅 𜑆 𜑇 𜑈 𜓌 𜓍 𜏫 𜒲 𜒱  
 𜒳 ≈ 🝱̂ 𜒦 𜒑 𜒒 𜒌 𜒐 𜒍 𜒎  
@@ -340,7 +357,7 @@ L 𜎇 ⇔ 𜎢 R 𜎇 la 𜎢 ro 𒊑 RI ⇔ 𔖱 𔖲 𔖭
 𜐅  I 𜐂 𜐃 𜐅 Il 𓎟 all 𒀭 AN Inri Herr Lord 𒀭 𓎟 Al < 𓎡 𜐄 Keil?  
 𜎼  O ᵛA 𐩰 fe 𜎼 < 𓊪 p 𜎼 •φa 𜏠𜏡 φe in [[father]]  
 𜎼  O ᵛA •HA ech Har ḪI |[[𒄭]] ḪAR [[𒄯]] < [[Kur]] 𐀃 o  𜎼 < 𓊪 in Vater < Pater 𜎼 ≈ α  
-𜎌  Oᵇ eau 𜎔 𜎕 𜎖 𜎋 𜎍 𐘽 𐀸 we 𓈘 𓈐 via way water(3) weg 𐘵 O ob vs hebb  
+𜎌  Oᵇ eau 𜎔 𜎕 𜎖 𜎋 𜎍 𐘽 𐀸 we wo 𜏡 "I" 𓈘 𓈐 via way water(3) weg 𐘵 O ob vs hebb  
 𜎆 	I Ü vow via Я R rue bi(2)  
 𜑁	E  𐠁 E	𐠂 I	𐠀 A	 𜑁 •he 𜐾 hu₂ half  
 𜑁 𜑂 𜑀 one cluster according to Desset ⇔ 𜑀 •HE ⇔ 𜐾 HU  
@@ -386,6 +403,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜒇 Nagar? 𜒇 𜓠 𜒄 𜒊 𜒆 𜒅 𜒉 𜒂 𜒃 𜒁 𜒈 ⇔ 𜐪  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜒅 N continuum with many forms  
 𜏠 medin marina 𓈗  
+𜏠 -ma - 𒈠 verb gerund suffix 𒇷𒅎 flame 𒇷𒅎𒈠 flaming/burn
 𜓟 La'medaⁿ λ Λ 𜓟 Lahore Luhāwar Lūhār Lore 𜓡 (Bangalore) val-ūru URU Rahwar Ravāwar "river" लव Lava  
 𜎫 Le'medaⁿ 𒇻 LU'MAS 𒈦 ly lu lund land 𜏿 limit?  
 𜏏 𜏑 𜏒 𜏓 𜏕 𜏝 𜏐 𜓝 ?  
@@ -458,6 +476,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎎 mo ⧚ 󴃁 maym  @ Sinaitic see [[Byblos]]  
 𜏔 mesh mašu 𒈦𒋗 [[basket]] 𓄟 𓋴 𓋴 𓋳 𓄛  
 𜎅 me OLD READING man 𒌋𒌋𒌋 many moons 𒈨𒌍 MES (vs 𜎅 t³ 𓏛 𓏥  )  
+𜎌  Oᵇ eau 𜎔 𜎕 𜎖 𜎋 𜎍 𐘽 𐀸 we wo 𜏡 "I" "me" 𓀀 ⲙⲙⲓⲛ ⲙⲙⲓⲛⲉ
 
 # N 	𜑊𜑎	𜎂	𜎝	𜎜	𜐪	𜒉𜒇
 𜎂 𜎃 𜔄 na ( neu new : zahn 𜎄 ! )  
@@ -863,7 +882,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𒌦 un unmatched  
 
 # T
-𒋾 ti 𜎅 t  
+𒋾 ti 𜎅 t vs [[ma]] 
 𒆪 da 𜏃 da 𜏂 tae :  
 𒋼 te 𜏂 ta 𜏧 𜏨 ti 𜏏 𜏝 tu  
 𒌓 ut ≈ 𜏧 ≈ 𓇳 ra  
@@ -879,6 +898,7 @@ z series is often realized with cuneiforms !
 𒌇 𒆕 𜒣 𜐌 zi ze zahn:  
 𜎄 𐎕 𐎇 𒍝 ZA  
 𒍝 ZA 𜓥 𜐇 𜐎 𜒣  
+𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "compt, lord" 𓊃 𓇋 𓀀 •zemate
 
 #Z  
 𒋢 ṣú 𜑇 zu Zug (wind) 𒆤 saḫ storm  
@@ -924,6 +944,10 @@ l 	𒆷 la 	𒇷 le ⋍ li 	𒇻 lu 			𒌌 ul
 m 	𒈠 ma 	𒈨 me 	𒈪 mi 	𒈬 mu 		𒄠 am 		𒌝 um  
 n 	𒈾 na 	𒉌 ne ⋍ ni 	𒉡 nu 		𒀭 an 	𒂗 en 	𒅔 in 	𒌦 un  
 r 	𒊏 ra 	𒊑 re ⋍ ri 	𒊒 ru 			𒅕 ir 	𒌨 ur  
+
+# ambi
+𜏐 m/p in 𜐌𜏐𜎅 zemt "compt, lord" 𓊃 𓇋 𓀀 •zemᵖate 𜐌𜏐𜎅 מָרָא sym'mārā™
+Gobryas Γοβρύας 𐎥𐎢𐎲𐎽𐎢𐎺 g-u-b-ru-u-v Elamite: Kambarma! Governor of Gutia ≈ Khoz
 
 For [#cuneiform-correspondences] see above  
 
@@ -1063,7 +1087,7 @@ Vʷ 	|𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎆
 S	|𜐰	|𜒚	|𜎏	|𜏼	|𜐐	|𜑭  
 T 	|𜏧𜏨	|𜏂	|𜏏	|𜏝	|𜑠	|𜎅  tetra!  
 Š 	|𜑰	|𜎊	|𜓘	|𜓗	|𜑷	|𜎗  𜑐!  
-Hˢ	|𜑯	|𜎽	|𜏇	|𜐾	|𜎺	|𜑐  𜎽 ha 𜎾 hal!  
+Hˢ	|𜑯	|𜎽	|𜏇	|𜐾	|𜎺	|𜑐  𜎽 haˡ 𜎾 hal!  
 K 	|𜏌	|𜐩	|𜑳	|𜐺	|𜑤	|𜐳 𜐲 𜐵 𜐶 Kappa :  
 P	|𜎯	|𜑾 𜑿	|𜑹	|𜒔	|𜎩	|𜐻 (𜎮 hapax ) 𜐣 pi₁  
 M	|𜓚	|𜏠	|𜎎	|𜎷	|𜎥	|𜏩 𜏔  
@@ -1108,7 +1132,7 @@ Akkadian - Elamite script ( https://www.academia.edu/99256495/ Iranian?)
 ![](https://upload.wikimedia.org/wikipedia/commons/c/c7/Bilingual_Linear_Elamite_Akkadian_inscription_of_king_Kutik-Inshushinak_Table_of_the_Lion_Louvre_Museum_Sb_17.jpg)  
 
 𜏃𜑐𜑞𜏳 𜐂𜒇𜎏𜑰𜎂𜐳𜏌𜏳  		suhter in-sušinak.kir  
-𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 𜐌𜏐𜎅  			puzur sušina.k zemt  
+𜑹𜎄𜏳 𜎏𜑰𜎂𜐳 𜐌𜏐𜎅 𜐂 			puzur sušina.k zemt i 
 𜎽𜎅𜑿𜐳 𜎏𜑷𜑊𜏳  					ḫatpak sušeni.r  
 𜑶𜐻𜐳 𜐾𜏳𜎅 𜎽𜏂𜏚𜏧𜏳  		šepk ḫurt hatamti.r  
 𜑰𜑰𜐳 𜑰𜒉𜐣𜑩𜑐𜎼𜐳 		šiši.k šinpishhuk  
@@ -1450,7 +1474,14 @@ manis ≈ 𓏠 𓈖 𓏌 𓅂 | monuments ?
 manis ≈ 𓏠 𓈖 𓐍 𓏏 𓋳 armament ?  ⇔ 𓏠 𓈖 𓏛 | be firm  
 9.660 	copper, bronze 	𒂊𒊑𒉌;𒊓𒄴;𒊓𒄭𒄿;𒋛𒄭𒆕	e-ri-ni; sa-h; sa-hi-i; si-hi-kak  
 
+kapniškir "treasurer" => still used as Kamnaskires in Elymais Kingdom 147 BC – 222 AD !!!
 
+# Khuz
+Arabic sources as late as the 10th century AD reference an 
+"incomprehensible" language in Elam dubbed Khūzī @ Khuzestan خوزستان > Susiana chuzian≈chuzistan?
+
+𜑹𜎄 ≈ 𒎙 in 𜑹𜎄𜏳 puzur₃
+[[𒎙]] [[puzur]]₃ [[man]]/[[shar]] king ⇔ 𒌋𒌋 Ba'al "god" (𐏎), "king" (𐏋) (late orthography)  
 
 
 0x1c380 𜎀   LE1  

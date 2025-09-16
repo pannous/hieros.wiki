@@ -1,6 +1,6 @@
 𓉔 ḫ ה ƕ ḥ ẖ h₁ h₂ h₃ Ḫ =: KH  
 [[𓉔]] hut house heim hall  
-[𓎛](𓎛) Ḫ ḫ ḥ  
+[𓎛](𓎛) 𓎝 Ḫ ḫ ḥ  
 [[𒄩]] ᴿḪa >  
 [[𒄷]] ḫū  HU [[𓅱]] Huhn  
 [[𒄭]] Hel < Sol < 𒄭 ŠAR₂  
