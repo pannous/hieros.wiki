@@ -1,1 +1,0 @@
-𒌉 TUR tochter [[tier]]  

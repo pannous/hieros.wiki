@@ -1,1 +1,0 @@
-RTL right-to-left [[reverse]] reading  

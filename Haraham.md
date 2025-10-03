@@ -1,1 +1,0 @@
-[[Halaham]] see Heurekamun [[alphabet]]  

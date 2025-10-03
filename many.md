@@ -1,2 +1,0 @@
-[Menge](Menge)  
-[[man]]

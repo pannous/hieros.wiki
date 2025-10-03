@@ -1,1 +1,0 @@
-see [[permuted]] letters, signs, syllables, words and semitics  

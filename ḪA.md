@@ -1,1 +1,0 @@
-𒄩 ḪA [[𒄩]] COY Karpfen  

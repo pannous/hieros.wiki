@@ -1,1 +1,0 @@
-𒇻 UDU widder  

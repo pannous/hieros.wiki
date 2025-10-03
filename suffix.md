@@ -1,3 +1,0 @@
-𒋗 	-šu [[suffix]] < de < ty …  
-
-𒂊 -heit suffix ? 𒅥𒂊	KA×GAR-E… Krankheit?  
