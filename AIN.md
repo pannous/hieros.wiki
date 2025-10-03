@@ -1,7 +1,0 @@
-First letter of the Abjad vs alpha < almvieh  
-
-1. first face fauge IGI [[𒅆]]  
-1. ein un um [[𒅆]] vs IGI ek [[𒅆]]  
-1. eye[n] [[𒅆]] [[𓁹]] IGI  
-1. 1000 aleph = mille / lim [[𓆼]]  𒅆 ⋍ 𒌋𒈨 ⋍ Li + Me  
-

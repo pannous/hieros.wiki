@@ -1,3 +1,0 @@
-# tenû  
-
-[[tenu]] [[turn]]ed  

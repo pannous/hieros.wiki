@@ -1,1 +1,0 @@
-Egyptian [[Determinant]]s are similar to Sumerian and [[Anatolia]]n [[determinatives]]  

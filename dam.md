@@ -1,2 +1,0 @@
-𒁮 DAM dame  
-
