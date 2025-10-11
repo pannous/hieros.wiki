@@ -1,0 +1,1 @@
+𓅞 𓏏 𓏭 𓁟 Thoth see [[𓅝]] Thot, Toth alternate spellings  
