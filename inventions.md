@@ -89,6 +89,7 @@ Proto-Neolithic inventions:
 
 Also see late [[paleolithic-inventions]]  
 
+100,000-year-old [bone needles](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Bone_needle) used for [sewing](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Sewing) and [bodkins](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Bodkin_needle) used to untie [knots](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Knot)
 * 90 ka: harpoon points Zaire  
 * ? Ka: log [[path]]ways (Europe pathways of half-logs )  
 * ? Ka: [[sledge]]s  
