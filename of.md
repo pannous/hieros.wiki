@@ -1,0 +1,1 @@
+𓅮 𓅯 𓆑 𒀀𒁀 [[who]] of father  
