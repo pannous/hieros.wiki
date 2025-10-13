@@ -5,6 +5,8 @@ Coptic [Keyboard](https://www.branah.com/coptic)
 The Coptic language is most important for the study of ancient Egyptian.  
 [Černý's Coptic Etymological Dictionary](https://archive.org/details/CopticEtymologicalDictionary.pdf)  
 
+Dictionary within this project: ../dicts/coptic.txt
+
 [[Ⲁ]] [[Ⲃ]] [[Ⲥ]] [[Ⲇ]] [[Ⲉ]] [[Ⲋ]] [[Ⲅ]] [[Ϩ]] [[Ϫ]] [[Ⲓ]] [[Ϧ]] [[Ⲗ]] [[Ⲙ]] [[Ⲛ]] [[Ⲟ]] [[Ⲡ]] [[Ϥ]] [[ⳁ]] [[Ϭ]] [[Ϯ]] [[Ⲩ]] [[Ⲫ]] [[Ⲱ]] [[Ⲝ]] [[Ⲯ]] [[Ⳉ]] [[Ⲑ]] [[Ϣ]] [[Ⲋ]] [[Ⲝ]]  
 ⲁ ⲃ ⲥ ⲇ ⲉ ⲋ ⲅ ϩ ϫ ⲓ ϧ ⲗ ⲙ ⲛ ⲟ ⲡ ϥ ⳁ ϭ ϯ ⲩ ⲫ ⲱ ⲝ ⲯ ⳉ ⲑ ϣ ⲋ ⲝ  
 
@@ -64,7 +66,7 @@ q	Ϧ	ϧ	khai chei C x ↔ dh
 𐍅 Strange epsilon letter between Y,V,W,R,G! 𐌰𐌹𐍅=ever (𐍅:VR/WG:ⲩ) 𐌰𐌹𐍅=ewig in gothic  
 
 
-### Coptic prefixes  
+### Coptic prefixes
 zu- ⲉ-  to  
 à- ⲉ-  to  
 er- ⲉ-  to  
@@ -100,7 +102,7 @@ upon-  ⲉⲃⲟⲗ-
 ϣⲧⲉⲙ-          𓏏𓍃𓅓𓂜 negative prefix of the infinitive, conjuctive, causative, conditional, temporal  
 
 Coptic prefixes are often related to  
-### Coptic prepositions and conjunctions  
+### Coptic prepositions and conjunctions
 ⲁⲗⲗⲁ      🇬🇷 but, alas  
 ⲁⲣⲁ   🇬🇷 since, thence: aber doch 'a'  
 ⲁⲛⲧⲓ      🇬🇷 opposite, against, in placeof, for the sake of  

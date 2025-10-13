@@ -82,3 +82,6 @@ Mizraim => Mestraim "Mestraïmus" in Manetho
 𒈪𒊭𒊑𒅎 mi-ša-ri-im mīšarim "proper"  
 
 𓋴 𓆄 𓅱 𓇳 | dry (something) | <> მშრალი mšrali
+
+# Beloved
+ⲁⲍⲁⲡⲏⲧⲟⲥ ↔ ⲁⲍⲁⲡⲏ 	 beloved  Egyptos 𓌸 𓂋 Mizraim !

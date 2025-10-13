@@ -20,7 +20,7 @@ Likely but unattested are [[PSM]] associations of
 
 𓃷 𒌋𒅗𒆪𒁉 ukubi #uqūpu u-gu₅-bi ugubi @ Egypt 𓎡 𓇋 𓇋 𓃷 ky •kubi gibbon 𓎼 𓇋 𓆑 gif 𓎼 𓄿 𓆑 Gaffe Qooph  
 
-# [[Mose]]s Land  
+# [[Mose]]s Land
 𒆳𒈣𒃶 KUR.má-kan > Mosean ( 𓄟 secondary Masani "Gods" 𒀭𒈨𒌍 AN.MES MES.AN )  
 𒆳𒈬𒀫 KUR.mu-ṣur muṣur [[Mizraim]] "Egypt"  
 𒆳𒈬𒀫 KUR.mu-ṣur Kuramessiah :  
@@ -48,6 +48,9 @@ E as abbrevation for Hut(house) compare
 [É](https://en.wikipedia.org/wiki/%C3%89_(temple)) (Cuneiform: 𒂍) the Sumerian word or symbol for house  
 
 Other names:  
+
+# Beloved
+ⲁⲍⲁⲡⲏⲧⲟⲥ "beloved" Egyptos <> 𓌸 𓂋 [[Mizraim]]
 
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 CarMis® ⲭⲏⲙⲓ khēmi (Bahairic) ⲕⲏⲙⲉ kēmes (Sahidic)  
 𓇾 𓌻 𓂋 𓇋 𓈙 𓊖 māt muṣur 𒆳𒈬𒀫   𒆳=[𓇾](𓇾)  

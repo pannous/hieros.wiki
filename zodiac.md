@@ -122,7 +122,7 @@ Noteable differentiations:
 𒀸 𒂟 sig₅ Ζυγόν Zugón 𓍝 "Libra" 𒂟 ζυγαριά zygariá scales  #RIN₂ erin9  
 
 𒀯𒆲𒎌 KUN.MEŠ "The Tails" (of Swallow / Pisces )  
-𒀯𒍦𒈨 ZIB.ME zibbātu or zibbāt sinūnūtu -''-  
+𒀯𒍦𒈨 ZIB.ME zibbātu or zibbāt sinūnūtu -''-  "Zwitter" 2
 
 # Outside the big 12
 (extra cosmic equator)  
