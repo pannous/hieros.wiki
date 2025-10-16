@@ -1,11 +1,13 @@
 # horizon
 [[𓈌]]	Axt	Achter  
 
-𓈌 horizon ⇔ red desert ⇔ mars ⇔ [[𓐝]] [[𓐛]] mere mǣre (border, part) 󳠡  
+𓈌 󴄔 horizon ⇔ red desert ⇔ mars ⇔ [[𓐝]] [[𓐛]] mere mǣre (border, part) 󳠡  
 
 𓈌 ᵈhorizon 𓈋 durazone  
 
-󴄔 󳲲 󳲳 󳲴 󳲵 [[horus]]-zone  
+󴂤 󴂥 󴅉 󴅒 󴅜 󴄓 󴄕 󴄖 󴄗 󴄘
+
+󴄔 󳲵 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 󳲲 󳲳 󳲴 󳲶 󳲷  [[horus]]-zone  
 
 󴄘 horizank 𓈌𓋹  
 

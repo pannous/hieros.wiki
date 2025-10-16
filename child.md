@@ -6,10 +6,10 @@
 
 𓀔 𓈖 𓈖 niño niña  
 
-𓄡
-
 𒌉  
 
+𓄡 
+󳮈
 𓄟 𓋴 𐌼𐌴𐌲𐍃 mēgs mussa "son-in-law" 𒊩𒍑𒁲;𒊩𒍑𒊓;𒊩𒁲;𒊩𒍑𒁲𒌉  mussa;mi₂us₂sa;mi₂sa₂ mussa Mose нусо väimees  
 
 𓄟 𓋴 mustākos [child](https://github.com/pannous/hieros/wiki/child) @ celtic  

@@ -1,7 +1,4 @@
-𓋴 𓄝 𓏏 𓌕 sagitta "arrow"  
-
-𓂚 𓅱 𓌕 | arrow, weapons | #ꜥḥꜣw ≈ arrow ⇔ 𓂝 arms  
-[𓌕](𓌕)  
+[[𓌕]] #ꜥḥꜣw ≈ arrow(s)
 [[𓉻]] [[arc]] @ bark 𐌱𐍉𐌺𐌰 𐌱𐌰𐌲𐌼𐍃  
 [[𓌇]] Arr (t)ARX  
 [[𓉻]] dart dAXA,ARC,ACH*,ASH,ØRX,ARZ,Arc(h),AHO: Pharaoh 𓉐𓉻 =  
@@ -12,6 +9,14 @@
 [[𓂚]] 𓐮 𓌕 𓌔 𓌓 𓌒 bow ≈ arrow 𒌁 tir 𒄑𒌁  
 [[𓄝]] 𒋾𒊏	ti'rah₂	ti'rah 𓂧 𓂋 𓄛 𓄜 𓄝 "to shoot an arrow"  
 [[𓀎]] 󳇓 󳇔 archer  
+
+󴛬 󴛭 󴛮 󴛯 󴃤 󴜄 󴜅 󴜆 󴜇 󴜈 󴜉 󴜊  󴝵 󴝶 󴝷 󴝸 󴝹 󴝺 󴝻 󴝼 
+󴛰 󴛱 󴛲 󴛳 󴝕 󴝖 󴝗 󴝘 󴝙 󴝚 󴝛 󴝑 󴝒 󴝓 󴝔 󴝠
+
+𓂚 𓅱 𓌕 | arrow, weapons | #ꜥḥꜣw ≈ arrow ⇔ 𓂝 arms  
+𓋴 𓄝 𓏏 𓌕 sagitta "arrow"  
+
+
 
 𐘄 TO 𐀵 to 󲀕 tóxon toxeûma "arrow" 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 (Sean Whalen / stlatos )  
 𐠯 ti 𐘠 TIʳ 󲀕 󲀖 󲆗 󲉦 󲈂 󲈃 󲄵 𔖪	 za 𔖩 	zi  𓌕 𒌀 𒋾  

@@ -9,6 +9,8 @@
 
 [[𓀻]] 𓀻 𓀼 𓁖 seat stuhl 󳃈 󳃉 󳃊 󳃋 󳃌 󳃍 󳃎 󳃏 󳃐 󳃑 󳃒 󳃓 󳃔 󳃕 󳃖 cinnamon  
 
+󴒐 󴒑 󴒒 󴒓 󴒩 󴒪 󴒫 󴒬 󴒭
+
 𓊪 𓌈 𓆓 𓅱 | chair | ⋍podest  
 
 

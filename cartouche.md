@@ -2,7 +2,8 @@
 
 vs [[house]] of [[horus]] [[name]] 󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴉑 󴉒 󴉓 𓊁 𓊂  
 
-󳲌 Archeology  𓊁 Serekh  
+
+󳲌 Archeology 󴄔 󴈼 󴈽 󴈾 󴅾 󴍻 󴍪 󴍫 …  𓊁 Serekh 󴇙 󴇚 󴇛 󴇜 󴇝 󴇞 => 󴊃 󴊇 𓉗
 𓍷 Saqqara / 󴣎󴣏 Sakkara Tablet  
 󴣍󴣐 Karnak King List (3rd Dynasty …)  
 󴣎󴣏𓅆 Royal Canon of Turin  𓇓𓆤𓍷 Shubit titles 𓆥  
@@ -12,6 +13,7 @@ Royal Annals 1st to 5th dynasties => Palermo & "Cairo Annals Stone"
 𓉗 as cartouche in Shubit Nebty names 𓆥 𓅒 𓉗 ≈ 𓇓𓆤𓍷  𓇓𓆤𓉐 !  
 𓅒 Nebty name first for Semerkhet / Iry  
 𓃫󴊇  
+… 󴉐 󴉑 󴉒 󴉓 󴉏 
 
 𒀭 AN ≈ 𓋹 ankh in 𒊓𒀭	sa-an	sangue 𓊃𓈖𓆑𓂐 𓏥 snám goni
 

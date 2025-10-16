@@ -18,7 +18,7 @@
 [[𐀴]] ti Linear B  
 [[𐘠]] TI Linear A (speculative)  
 [[𓎓]] deep 𓐡·𓆓 
-[[𓐡]] 𓏏 𓏥 | dread, terror |
+[[𓐡]] 𓏏 𓏥 | dread, terror | 󴒊
 [[𓎅]] Tenne (byre)
 [[𓍑]] [[𓍒]] [[𓍘]] #ḏ #dj
 𔔂𔔃𔔆𔔇𔔈𔔄𔔅 Anatolian Hieroglyphs  

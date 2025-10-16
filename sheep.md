@@ -1,4 +1,4 @@
-# sheep < [[capre]]
+# sheep < [[capre]] 󳧔 󳧓 󳨬 󳢯 󳩎
 
 [[𓃝]] كَبْش kabš  כֶּבֶשׂ kɛ́ḇɛś 𐤊𐤁𐤔 kbš “sheep” > כָּבוֹד kavód > 𓈙 𓆑 𓏏 𓄆 σέβας "awe" > ewe  
 

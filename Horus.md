@@ -13,6 +13,8 @@
 [[𓇮]] Sirius preceded by 𓃅 [[Orion]] 𓂝𓂋𓏏𓇼 | 𓁹𓅃  𓁷𓂋𓂢𓃅𓇼 | 𓄟𓅃
 [[󴑗]] Sirius followed by 𓊁 𓄊 𓋴 𓏏 𓂓𓂓𓂓  #wst kauy Seth <> Sothis
 
+
+
 𓅇 𓅈 | Nemty | God since 2nd dynasty 𒀭 "Antaeus" in Greek G7A G7B 󳮺 󳮻 @ 󳲝 Antaeopolis ≠ 𓅅 
 
 𓅌 𓅎 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 #Sep in 𓈵 Sep-d (Sopdu)  
@@ -22,13 +24,14 @@
 󳱳 󳱴 󳱵 󳱶 󳱷 󳱸 󳱹 󳱺 󳱻 󳱼 󳱽 󳱾 󳱿  
 󳲀 󳲁 󳲂 󳲃 󳲄 󳲅 󳲑 󳲒 󳲓 󳲔 Sakara?  
 󳲆 󳲇 󳲈 󳲉 󳲊 󳲋 nome  
-󴉑 󴉒 󴉓  󴌡 󴌢 Hathor  
-󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 󴊃 horus name , honory title 𓊁 "serek"  
+󴉑 󴉒 󴉓 󴉐 󴍻 󴍪 󴍫 󴌡 󴌢 Hathor  
+󳲌 󳲍 󳲎 󳲏 󳲐 󴈼 󴈽 󴈾 󴊁 󴅾 󴇚 󴇛 󴇜 󴇙 󴇝 󴇞 󴊆 󴊇 󴊈 󴊉 󴫇 󴊊 󴊃 horus name , honory title 𓊁 "serek"  
 󳲕 󳲖 󳲗 󳲘 󳲙 󳲚 󳲛 󳲜 󳲝 󳲞 󳲟 󳲠 󳲡 󳲢 󳲣  
 󳲤 󳲥 󳲦 󳲧 󳲨 󳲩 󳲪 󳲫  
 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 Heraldy  
 󴄔 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 horizon [[horus]]-zone  
 󳵞 󳵟 󳵠 󳵥 󳵦 󳵧 󳵨 󳵩 󳵪 󳵫 󳵬 󳵭 󳵮 󳵯 󳵰
+󴒪
 
 # 𓅉 𓅃𓋞 Horus-of-Gold, Golden Horus, Gold Horus titulary name
 𓐍 𓋴 𓋞  KU₃ʳGI 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" ⇔ [[kreis]] 𓐍 חָרוּץ ḥɔruṣ ⇔ Horus  

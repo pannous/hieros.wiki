@@ -1,4 +1,4 @@
-[[𓆧]] [[𒉅]] 🦗  
+[[𓆧]] [[𒉅]] 🦗 󳻣 󳻕 
 𒄷𒊺𒂟 ḪŪ.ŠE.sig₅/sag₁₀ Heuschrecke "bird-army of grain"
 𒉅𒄭𒀀 BURU₅.ḪI.A 𓐪 ⲃⲣⲟⲩ in 𓐪 𓂧 𓏌 𓏏 𓅓 praying mantis (plague)  
 𒅕𒁍 	ir-bu | locust | 𐎛𐎗𐎁𐎊 ỉrby אַרְבֶּה arbé (straight forward!) <> 𒉅 BURU₅ [[reverse]]

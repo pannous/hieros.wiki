@@ -3,7 +3,6 @@
 sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop <> [[separate]] butaca বসা bośa יָשַׁב << 𐎊𐎘𐎁 yṯb
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] 𓈞 𓋴 𓏏 𓁑 preside related megaroots  
 
-
 𓈋 saddle [[𒆳]] šat 𓈉  #ḫst #ḫasata ה.saddle 𒐼𒁕𒀀 sa-da-aˡ "mountains"  
 
 𒊭 ŠA sit seated vs 𒇷 LIᵍ liege lie  
@@ -132,3 +131,6 @@ OE sik settled down, established: si-ik es faßte Fuß (?).
 𓐍 𓂸 𓏏 𓏪 𓀁 | intend, plan | consider 𓀁 sit  
 
 𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | (collective n.) foreigners | परदेशी pardeśī.tan  
+
+# seed
+𒃻 šá Saat seed in 𒃻𒆥 šáᵗkin 𐍃𐌰𐍄𐌾𐌰𐌽 setzen : (who)put <> Šabaṭu [[sit]] 

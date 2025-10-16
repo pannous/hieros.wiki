@@ -100,8 +100,8 @@ Decans gave way to a lunar division of 27 or 28 lunar stations, also known as ma
 15 𓁷𓄣𓅱𓇋𓂝𓊠 Ḥry-ib Wia (Hery-ib Wia) “Middle of the Boat” (central star in "the boat" 󴏣 )
 16 𓊃𓈙𓅓𓅱 Sešmu 󳌥 (Seshmu, a god) Guides “Wine/Oil Press” deity 
 17 𓎡𓈖𓅓𓍢 Kenmu “The Hidden Ones” or “Secret Stars” (obscure group of stars; kenmu means hidden)
-18 𓁶𓊪𓋴𓅓𓂧𓏯 Tepy-a Semed “Preceder of Semed (the Horn)” (coming before Semed)
-19 𓋴𓅓𓂧𓏯 Semed 𓄏 “Horn” 𓋴𓅓𓂧𓏯 •Gämse und Caprid 𓊃𓂋𓏏𓃝 κριός kriós خروف xarūf @ ♑ 
+18 𓁶𓊪𓋴𓅓𓂧󳭜 Tepy-a Semed “Preceder of Semed (the Horn)” (coming before Semed)
+19 𓋴𓅓𓂧󳭜 Semed 𓄏 “Horn” 𓋴𓅓𓂧𓏯 •Gämse und Caprid 𓊃𓂋𓏏𓃝 κριός kriós خروف xarūf @ ♑ 
 20 𓊃𓇋𓏏𓃝 Zait/Seret “The Sheep” (or Ewe – a sheep constellation) <> 𓋴 𓂋 𓏏 𓇮 | thorn, spine |
 21 𓅭𓅭𓊃𓏏𓃝 Sawy Seret “Children of the Sheep” (stars following Seret)
 22 𓌨𓂋󳺹𓊃𓏏𓃝 Khery-ḥep Seret “Under the hind part of the Sheep” 𓌨𓂋 𓐍𓊪𓂧󳺹 𓊃𓂋𓏏𓇼 Zrt
@@ -111,7 +111,7 @@ Decans gave way to a lunar division of 27 or 28 lunar stations, also known as ma
 26 𓏃 𓁷 Khentu Ḥeru (Khentu Heru) “Upper Khentu” “those of the horizons” 
 27 𓏃𓌨 Khentu Kheru (Khentu Kheru) “Lower Khentu” (lower part of the Khentu figure)
 28 𓐪𓂧𓏌 #Qed “The Potter” 𓐪𓐍𓂧 𐌺𐌰𐍃𐌾𐌰 / خَزَّاف ḵazzāf "potter"
-29 󳰟𓐪 Sawy Qed (קַדָּר sons kádar) “Children of the Potter” Sharing quatro Quader 𓆓𓆓𓆓𓆓🧊!  𓅭𓅭
+29 󳰟𓐪 Sawy Qed (קַדָּר sons kádar) “Children of the Potter” Sharing quatro Quader 𓆓𓆓𓆓𓆓🧊󴆑󳛷!  𓅭𓅭
 30 𓆼𓆼𓆼 Khau “The Multitude” or “Thousands” (possibly indicating many stars or a cluster)
 31 𓂋𓏏𓂝 Aryt “The Papyrus Roll” 𓂋 𓂋 𓅱 𓏏 𓃟 ! right @ Sah! after 𓂢𓌨𓃅 in Senenmut! 𒌚𒄞		Āru?
 32 𓂢𓁷𓃅 Remen ḥery Sah (Remen Heruy Sah) “Upper Arm of Sah” 
@@ -127,8 +127,8 @@ Decans gave way to a lunar division of 27 or 28 lunar stations, also known as ma
 💡 𓍒𓄿𓏏 ≈ 𓍒𓂝𓏏 ☑ Ḏȝt (or simply back-trans-literation error?)
 
 Triangle Decans:
-A 𓋴𓅓𓂧𓏯 𓇔   Southern Semed (Horn) <> 12 𓋴𓅓𓂧𓏯 𓊃𓂋𓏏𓃝 <> 𓄋 𓏏 𓏤 <> 𓄏 𓏤 ??
-B 𓋴𓅓𓂧𓏯 𓎔𓏏 northern “Horn” 
+A 𓋴𓅓𓂧󳭜 𓇔   Southern Semed (Horn) <> 12 𓋴𓅓𓂧𓏯 𓊃𓂋𓏏𓃝 <> 𓄋 𓏏 𓏤 <> 𓄏 𓏤 ??
+B 𓋴𓅓𓂧󳭜 𓎔𓏏 northern “Horn” 
 
 
 # Ceiling of Seti I
@@ -161,7 +161,7 @@ B 𓋴𓅓𓂧𓏯 𓎔𓏏 northern “Horn”
 17 𓎡𓈖𓅓𓅱𓇼  Kenmu “Hidden” <> masked	𒀯𒋦𒈧𒄩 mul.suhur-maš₂-ku₆ "mystical Goat-fish" ♑
 	 𓐝𓊃𓍘𓇋 maśtj <> maš₂-ku₆ 𒈧𒄩 "Goat-fish" ≈ ♑ Capricorn
 
-18+ 𓏏𓁶 𓋴𓅓𓂧𓏯 Tepy-a Semed 𓋴𓅓𓂧 ≈ سَمَكَة samaka "fishes" Pisces ♓ "subjects? horn?" ☑
+18+ 𓏏𓁶 𓋴𓅓𓂧󳭜 Tepy-a Semed 𓋴𓅓𓂧 ≈ سَمَكَة samaka "fishes" Pisces ♓ "subjects? horn?" ☑
 19 𓋴𓅓𓂧 Semedʰ ≈ sim-mušen 𒀯𒉆𒄷𒈤 "Great Swallowˢ" Dove Tails 𓅨  ♓ vs ♊  ☑
 
 20 𓊃𓂋𓏏𓇼𓇼𓇼𓇼𓃝 Zrt #Seret ˢAries 	♈ “Ram” Sheep 
@@ -229,8 +229,8 @@ Additional 7 Decans after 𓆉𓆉 Shetwy
 15→10  𓁷𓄣𓅱𓇋𓂝𓊠𓇼 Ḥry-ib Wia (Hery-ib Wia) “Middle of the Boat” (central star in "boat") 󴏣
 16→11 𓊃𓈙𓅓𓅱𓇼 Sešmu 󳌥
 17→12 𓎡𓈖𓌱𓅓𓅱𓇼 Kenmu <> 𓐍 𓈖 𓌰 𓅓 𓋴 𓁒 𓀀 Companions / Friends
-18→13 𓁶𓊪𓂝 𓋴𓅓𓂧𓏯𓇼 (𓄏 flipped)
-19→14 𓋴𓅓𓂧𓏯𓇼 (𓄏 flipped)
+18→13 𓁶𓊪𓂝 𓋴𓅓𓂧󳭜𓇼 (𓄏 flipped)
+19→14 𓋴𓅓𓂧󳭜𓇼 (𓄏 flipped)
 20→15 𓊃𓇋𓏏𓇼  #Zit ≈ 𓊃𓇋𓏏𓃝 Seret "Sheep" •caprid
 21→16 𓅭𓅭𓊃𓇋𓏏𓇼 looks more like 𓅥𓅥  but distinct without extra feather  𓅥𓅥 ≠ 𓅣𓅣 𓅡𓅡 
 22→17 𓌨𓂋 𓐍𓊪𓂧󳺹 𓊃𓂋𓏏𓇼 Zrt Seret "Under Hindpart of Sheep" (line after 𓃝)
@@ -311,19 +311,19 @@ Modern	Decan 	Name	Group Depiction	Association	Official	Notes
 ♋♌	𓎡𓈖𓅓𓏏	#knmt	𓃡/𓅐?	Cancer?	animal/bird 	𓆉𓆉𓃬𓅐 𓅂/𓄛  Regulus 𓈖𓋴𓂋𓃭𓅱  𒌚𒁈 Nisānu
 ø♍	𓍒𓂝𓏏	ḏꜣt  	𓅣≈𓅞	Crane/Thoth󳙝	Crane	𓍑𓏏𓊌𓅭 | crane 𓅣≈𓅞 ḏꜣt≈Thoth 󳙝≈󳄿 Plow-man
 ♍♎	𓍿𓌳𓏏	ṯmꜣt 	𓆃/𓋬	Maat 𓍝 	Wing	𓂧𓌳𓏏𓆃 | wing≈Virgin≈Wagen 󳊜𓍝𓋬  ☑ ♍ Dame 
-♎♏	𓅰𓈙𓃀𓂓𓏏	wšt bkꜣt	𓆫?	“Pregnant Twins”? 	𓈙𓂓𓃀𓆫≈Scorpion 𒄈 <> provide water fowl 
-♏♐	𓏃𓈖𓏏𓏏	ḫnt/khntt	󳌥	Hunter/Kanut?	Boat Crew?	󳌥 crew, guides, wranglers, decanter #khntt
-♐♑	𓐪𓐪𓏏  	ḳdty,spty	 𓐪≈𓃙	Kid/Cod?	Reed/Fish?   vs 𓐪𓂧𓏌 Potter?! <> 𓃵 גְּדִי gdi Capricorn:"
-♑♒	𓋴𓅓𓂧𓏯 & 𓊃𓂋𓏏𓃝	#smd&srt	𓃝≈𓃵	Caprid	Horn&Sheep	𓊃𓂋𓃝 κριός خروف xarūf Capricorn
-♒♓	𓅜𓅜𓅡𓅡	ꜣḫwy bꜣwy 	𓅜&𓅡	Fisher	Spirits&Souls	 ache&psyche ♒♓ nous&psyche ≈ Pisces
-♓♈	𓏃𓈖 	#ḫn	 𓎸𓃝	Khnum	Canter@horizon	𓎸can≈𓏃𓈖≈𓎸𓃝 Khnum "Divine Potter"
-♈♉	𓐪𓂧𓏌	#ḳd	 𓆼𓆼𓆼 	cenTaurus	קַדָּר Kádar Potter"	 #Qed  kádar / 𓐪𓐍𓂧 𐌺𐌰𐍃𐌾𐌰 خَزَّاف “Potter” 
+♎♏	𓅰𓈙𓃀𓂓𓏏	wšt bkꜣt	𓆫?	“Pregnant Twins”? 	𓈙𓂓𓃀𓆫≈Scorpion 𒄈 <> provide water fowl wš≈Virgin?
+♏♐	𓏃𓈖𓏏𓏏	ḫnt/khntt	󳌥	Hunter/Kanut?	𓐥 Press?	󳌥 crew, guides, wranglers, decanter #khntt
+♐♑	𓐪𓐪𓏏  	ḳdty,spty	𓐪≈𓃙	Kid/Cod?	Reed/Fish?   vs 𓐪𓂧𓏌 Potter?! <> 𓃵 גְּדִי gdi Capricorn:"
+♑♒	𓋴𓅓𓂧󳭜 & 𓊃𓂋𓏏𓃝	#smd&srt	𓃝≈𓃵	Caprid	Horn&Sheep	𓊃𓂋𓃝 κριός خروف xarūf Capricorn
+♒♓	𓅜𓅜𓅡𓅡	ꜣḫwy bꜣwy 	𓅜&𓅡	Fisher	Spirits&Souls	 HuiBu;) ache&psyche ♒♓ nous&psyche ≈ Pisces
+♓♈	𓏃𓈖 	#ḫnᵐ	 𓎸𓃝	Khnum	Canter@horizon	𓎸can≈𓏃𓈖≈𓎸𓃝 Khnum "Divine Potter"
+♈♉	𓐪𓂧𓏌	#ḳd	 𓃶/𓆼𓆼𓆼 	kid/cenTaurus	קַדָּר Kádar "Potter"	 #Qed  kádar 𓐪𓐍𓂧 𐌺𐌰𐍃𐌾𐌰 خَزَّاف “Potter” 
 ♉♊	𓃅𓇼󳹖	#sꜣḥʳ 	𓃅 	ˢOrion 	Shar <> špička = 𓌟≈󳛿 󴔿 ♊ ☑ 
 ♊	𓋴𓊪𓂧𓏏𓇮	#spdt 	𓇮	Špička	Sopdet	Sothis  “Goddess Flood/Inundation” (heliacal rise) Canopis
 ♋♌	𓆉𓆉  	Shetwy	𓄛𓅱	•Tiere	Turtles	𓈖𓋴𓂋𓃭𓅱 Nēšu® <> 𓈙𓏏𓅂≈𓄛 see 1
 						
 
-
-𓋴𓅓𓂧𓏯 & 𓊃𓂋𓏏𓃝 "Szameit und Skierat"
+𓊃𓂋𓃝 ceramic ⲕⲉⲣⲁⲙⲉⲱⲥ "gerammt" ram ⥋ potter 
+𓋴𓅓𓂧󳭜 & 𓊃𓂋𓏏𓃝 "Szameit und Skierat"
 𓃀𓂓𓏏 µbkat <> makhat 𓅓𓂝𓆼𓄿𓏏𓌙𓌙𓍝 ?
-𓋴𓊪𓏏𓂎 spty 𒌚𒀾 Šabaṭu 6/7ᵗʰ decan group after 𓐪𓐪𓏏 before or overlapping 𓋴𓅓𓂧𓏯 sambet
+𓋴𓊪𓏏𓂎 spty 𒌚 𒀾 Šabaṭu 6/7ᵗʰ decan group after 𓐪𓐪𓏏 before or overlapping 𓋴𓅓𓂧󳭜 sambet

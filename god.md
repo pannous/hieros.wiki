@@ -8,6 +8,8 @@
 
 FULL see [[King]]
 
+For connections of deities with days see [[year]]
+
 𓅜 𓐍 𓏏 𓏥 | what is good | agade ⲁⲅⲁⲑⲟⲥ agathos अच्छा acchā  
 𓅜 Agathodaemén 𓅜 𓐍 𓏏 𓏳 see [[Pharaoh]] king list  
 𓅜 𐌰𐌷𐌰 ≈ 𓄿 𓐍 | spirit | 𓂔 a'Ka | 𓂓 𓏤 | soul, spirit  

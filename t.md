@@ -37,6 +37,8 @@ st      [[𓂑]] ⋍ Büste bust 𓃀𓏏𓄹 brust breast
 [[𓐡]]
 [[𓌲]] ⲑⲩⲣⲱⲛ thurōn 𓎅 𓄛 𓂚 𓋎 盾 tùn dùn ϣⲉⲃϣⲓ šebši "shield"
 [[𓍠]] Taucher
+󴊸 󴊷 󴫹  󴊹 󴊺 󴊻 󴊼 󴊽 󴊾 󴊿 󴋀 󴋁 󴌛 󴌝 󴌞 󴋂 󴋃 󴋄 󴋅 󴎅 󴎆 󴎇 󴎈 󴌠 󴌡 󴌢 󴌳 󴍃 󴍈 󴌶 󴌽 󴎊 
+󴇇 󴒦 󴌸 󴌹 󴌺 󴕿 󴬴 󴬵 󴞝 󴞞 󴞟
 
 taur  𓃒  
 Tor/Port/Baut/Beith/Bett 𓉐𓉔  
