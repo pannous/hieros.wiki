@@ -4,6 +4,6 @@
 
 𒀖𒀖 MULₓMULₓ(ÁB.ÁB) Pleiades  
 
-𓆼𓆼𓆼𓄟 Khaumes <> 𒀯𒎌 "Myriads" Pleiades [[decan]]
+𓆼𓆼𓆼𓄟 Khaumes ⇔ 𒀯𒎌 "Myriads" Pleiades [[decan]]  
 
 󲃤 󲃥 󲄪 󲄫 󲀜 󲎆 󲀝 󲀞 󲈖 󲉋 | 𐂁 𐁑 𐁐	mul female ⇔ [[𒊩]] mun  

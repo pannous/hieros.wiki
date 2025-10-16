@@ -38,5 +38,5 @@ n- 𐠙 na	𐠚 ne	𐠛 ni 	𐠜 no 	𐠝 nu
 
 𐊾  CARIAN LETTER ND ⇔ 𐘯 NU 𐀝 nu 𐠚 ne  
 
-𓈖𓏏 Nautik in Kanut(en)
-𓏃𓈖𓏏𓏏 ƒnt / khntt | "Kanut(en)"? <> parts of ship: 󳌥 crew, guide, wranglers(press?)
+𓈖𓏏 Nautik in Kanut(en)  
+𓏃𓈖𓏏𓏏 ƒnt / khntt | "Kanut(en)"? ⇔ parts of ship: 󳌥 crew, guide, wranglers(press?)  

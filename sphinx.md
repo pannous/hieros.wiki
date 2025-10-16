@@ -1,10 +1,10 @@
-𔒒 #SPHINX 󳦢 󳦣 󳦤 󳦥 󳦦 󳦧 󳦨 󳦩 󳦪 󳦫 󳦬 󳦭 󳦮 󳦯 󳦰 󳦱 󳦲 󳦳 󳦴 󳥩 󳥪
+𔒒 #SPHINX 󳦢 󳦣 󳦤 󳦥 󳦦 󳦧 󳦨 󳦩 󳦪 󳦫 󳦬 󳦭 󳦮 󳦯 󳦰 󳦱 󳦲 󳦳 󳦴 󳥩 󳥪  
 
-󳥪 ruti <> nimrod 𓈖 𓋴 𓂋 𓃭 𓅱  nsrw Regulus! <>  1. 𒌚𒁈 Nisānu “beginning” Nisan נִיסָן  
+󳥪 ruti ⇔ nimrod 𓈖 𓋴 𓂋 𓃭 𓅱  nsrw Regulus! ⇔  1. 𒌚𒁈 Nisānu “beginning” Nisan נִיסָן  
 
-𓅃 𓐝 𓈌 | sphinx  | 󳩪 ≈ 󳦨 ≈ 󳳀 broken beak/nose !
+𓅃 𓐝 𓈌 | sphinx  | 󳩪 ≈ 󳦨 ≈ 󳳀 broken beak/nose !  
 
-[[𓇮]] Sopet ≈ 𓅌 𓅎 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 #Sep in 𓈵 Sep-d (Sopdu) 
+[[𓇮]] Sopet ≈ 𓅌 𓅎 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 #Sep in 𓈵 Sep-d (Sopdu)  
 
 𓊏 𓊪 𓏲 𓏯 šzp.p.vn.𓏯  sphinx  
 𓊏 𓊪 𓏲 𓏯 sp.p.vn.𓏯  Σφίγξ σφίγγω (sphíngō, “to squeeze, to strangle” (whence also sphincter)  

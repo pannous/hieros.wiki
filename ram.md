@@ -2,7 +2,7 @@
 
 𒇻 LU lamb/ram  
 
-𓊃 𓂋 𓃝 the ram[[bock]] ≠ 𓃒 [[bull]] 
+𓊃 𓂋 𓃝 the ram[[bock]] ≠ 𓃒 [[bull]]  
 𓊃 𓂋 𓃝 zar ≈ •qar ≈ خروف xarūf 𓃀𓃝 #bꜣ Schafbulle Schafbock [[sheep]] [[bull]]  
 𓊃 𓂋 𓃝 zyr ≈ •çyr ≈ κριός kriós խոյ xoy  
 𓊃 𓂋 𓃝 zyr ≈ •çyr ≈  qoçqar қошқар qoşqar кочкор қой qoi  

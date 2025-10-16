@@ -7,15 +7,15 @@
 [[𓅆]] Greif غَرْب ḡrb غُرَاب ḡurāb kolkrabe crow  
 [[𓁛]] 𓁜 𓁝 𓁞  
 [[𓁜]] Hora Hera 𓇳 Ra  
-[[󴑗]] Horus < Sirius main [[decan]] [[zodiac]] 𓊨 𓏏 𓏙 𓏏 | 󴑘 Sothis + Ishtar Thea <> Osiris
-[[𓅇]] Horus Nemty Auriga "Ferryman" near Canis constellations 𓅇 𓅈 marking new [[year]]
-[[𓇮]] Sopet ≈ 𓅌 𓅎 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 #Sep in 𓈵 Sep-d (Sopdu) 󳳀 ≈ 󳦨 ≈ 𓊏 𓊪 𓏲 𓏯 Sphinx
-[[𓇮]] Sirius preceded by 𓃅 [[Orion]] 𓂝𓂋𓏏𓇼 | 𓁹𓅃  𓁷𓂋𓂢𓃅𓇼 | 𓄟𓅃
-[[󴑗]] Sirius followed by 𓊁 𓄊 𓋴 𓏏 𓂓𓂓𓂓  #wst kauy Seth <> Sothis
+[[󴑗]] Horus < Sirius main [[decan]] [[zodiac]] 𓊨 𓏏 𓏙 𓏏 | 󴑘 Sothis + Ishtar Thea ⇔ Osiris  
+[[𓅇]] Horus Nemty Auriga "Ferryman" near Canis constellations 𓅇 𓅈 marking new [[year]]  
+[[𓇮]] Sopet ≈ 𓅌 𓅎 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 #Sep in 𓈵 Sep-d (Sopdu) 󳳀 ≈ 󳦨 ≈ 𓊏 𓊪 𓏲 𓏯 Sphinx  
+[[𓇮]] Sirius preceded by 𓃅 [[Orion]] 𓂝𓂋𓏏𓇼 | 𓁹𓅃  𓁷𓂋𓂢𓃅𓇼 | 𓄟𓅃  
+[[󴑗]] Sirius followed by 𓊁 𓄊 𓋴 𓏏 𓂓𓂓𓂓  #wst kauy Seth ⇔ Sothis  
 
 
 
-𓅇 𓅈 | Nemty | God since 2nd dynasty 𒀭 "Antaeus" in Greek G7A G7B 󳮺 󳮻 @ 󳲝 Antaeopolis ≠ 𓅅 
+𓅇 𓅈 | Nemty | God since 2nd dynasty 𒀭 "Antaeus" in Greek G7A G7B 󳮺 󳮻 @ 󳲝 Antaeopolis ≠ 𓅅  
 
 𓅌 𓅎 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 #Sep in 𓈵 Sep-d (Sopdu)  
 󳲸 󳲹 󳲺 󳲻 󳲼 󳲽 󳲾  
@@ -30,10 +30,10 @@
 󳲤 󳲥 󳲦 󳲧 󳲨 󳲩 󳲪 󳲫  
 󳲬 󳲭 󳲮 󳲯 󳲰 󳲱 Heraldy  
 󴄔 󳲲 󳲳 󳲴 󳲵 󳲶 󳲷 horizon [[horus]]-zone  
-󳵞 󳵟 󳵠 󳵥 󳵦 󳵧 󳵨 󳵩 󳵪 󳵫 󳵬 󳵭 󳵮 󳵯 󳵰
-󴒪
+󳵞 󳵟 󳵠 󳵥 󳵦 󳵧 󳵨 󳵩 󳵪 󳵫 󳵬 󳵭 󳵮 󳵯 󳵰  
+󴒪  
 
-# 𓅉 𓅃𓋞 Horus-of-Gold, Golden Horus, Gold Horus titulary name
+# 𓅉 𓅃𓋞 Horus-of-Gold, Golden Horus, Gold Horus titulary name  
 𓐍 𓋴 𓋞  KU₃ʳGI 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" ⇔ [[kreis]] 𓐍 חָרוּץ ḥɔruṣ ⇔ Horus  
 
 
@@ -55,4 +55,4 @@ See horoscope ⇔ hours ⇔ decans
 
 [[Halaham]] ≈ 𓉔 𓄿 𓏲 𓏛 𓏥 𓉔 𓈖  Hairu'hamun ≈ Horus Hymn  
 
-Herodotus (ii. 42) tells the same story of the Egyptian Heracles ≈ (H)Orus (𓅄 horucules!)
+Herodotus (ii. 42) tells the same story of the Egyptian Heracles ≈ (H)Orus (𓅄 horucules!)  

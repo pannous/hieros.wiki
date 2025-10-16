@@ -1,4 +1,4 @@
-# SIT / SET / STEH
+# SIT / SET / STEH  
 
 [[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
 [[𓆖]] stur < [s](causative)'[[dure]] धीर dhīra  
@@ -14,7 +14,7 @@
 [[𓍿]][[𓎀]][[𐀲]] : 𐀲-𐀵-𐀗	ta-to-mo	σταθμός Stätte stable  
 [[𓊯]] 𓊰 𓊱 𓊲 𓊴 𓊳 [[stell]]  
 [[𓀾]] statue 𓏏𓅱𓏏𓀾 [[totem]] [[title]]  
-[[𓍠]] στάθμη státhmē <> steh
+[[𓍠]] στάθμη státhmē ⇔ steh  
 𓈙𓏏𓍔 (ver)steckt (ver)staut ⇔ stored ⇔ stories mysterious מֻסְתָּר mustar ma.star 𓇼  
 ⇔ stock stick [[stab]] staff [[stamp]]  
 𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  

@@ -1,15 +1,15 @@
 See [[28]] for 28/30 lunar mansions 🝱 𓉔 𓉧 Manazilu ʾl-Qamar  
-![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) 36 decans à 10 days see [[decan]]
-![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) 15 months à 24 days? or
-![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) 12 month à 24 long days / 24 days + 3/4/5/6/7 celebrations?
+![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) 36 decans à 10 days see [[decan]]  
+![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) 15 months à 24 days? or  
+![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) 12 month à 24 long days / 24 days + 3/4/5/6/7 celebrations?  
 
-𓎆 ≈ 𓇹 ≈ ☾ in [[☾☾☾]] 3 · 10 day [[decans]] = month / 36 decans = 1 [[year]] = 12 months
+𓎆 ≈ 𓇹 ≈ ☾ in [[☾☾☾]] 3 · 10 day [[decans]] = month / 36 decans = 1 [[year]] = 12 months  
 
-28 ≈ Sidereal month  27 d  7 h 43 min ≈ 3 * 9 Ennead 𒀯𒀯𒀯
+28 ≈ Sidereal month  27 d  7 h 43 min ≈ 3 * 9 Ennead 𒀯𒀯𒀯  
 30 ≈ Synodic month   29 d 12 h 44 min  
 
-Saités added 12 hours to the month, to make its length 30 days; 
-and he added 6 days to the year, which thus comprised 365/366 days.
+Saités added 12 hours to the month, to make its length 30 days;  
+and he added 6 days to the year, which thus comprised 365/366 days.  
 
 [lunar mansions](https://en.wikipedia.org/wiki/Lunar_station#Stations_in_different_cultures)  
 
@@ -34,10 +34,10 @@ and he added 6 days to the year, which thus comprised 365/366 days.
 
 𒌓 UT ≈ 𒌙 MURₓ ≈ 𒄯 MUR ≈ 𒈬 MU ≈ 𒆦𒌓 murx ≈ 𒆦𒃰 ≈ 𒉠 MURUB₄  
 
-# 3 [[season]]s à 4 [[month]]s 𒌗 𒌚
+# 3 [[season]]s à 4 [[month]]s 𒌗 𒌚  
 𓉐 𓂋 𓏏 𓇳||the month of Peret (Winter)|Peret Partir Wintir  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw week, decan
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw week, decan  
 Three weeks of ten days [[𒌋𒌋𒌋]] = month	(as in China)  
 
 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
@@ -56,21 +56,21 @@ The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups o
 𒍨 ZIG sick scrotum [[𓄡]] lower body  
 
 
-# year = 12 months à 30 days
+# year = 12 months à 30 days  
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
 
-# 3 [[season]]s three-suns
+# 3 [[season]]s three-suns  
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 decans per month
+# 3 decans per month  
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 
 During the Nineteenth Dynasty and the Twentieth Dynasty the last two days of each decan were usually treated as a kind of weekend for the royal craftsmen, with royal artisans free from work.  
 
-# 28/30 lunar mansions 𓉔 𓉧 Manazilu ʾl-Qamar
+# 28/30 lunar mansions 𓉔 𓉧 Manazilu ʾl-Qamar  
 
 28 ≈ Sidereal month  27 d  7 h 43 min  
 30 ≈ Synodic month   29 d 12 h 44 min  
@@ -80,7 +80,7 @@ During the Nineteenth Dynasty and the Twentieth Dynasty the last two days of eac
 28 [[Zodiac]]s  
 28 ≈ 二十八宿  Èrshíbā Xiù  
 
-# Conflicting systems within Egypt
+# Conflicting systems within Egypt  
 
 https://en.wikipedia.org/wiki/Egyptian_calendar  
 
@@ -90,7 +90,7 @@ The Coptic calendar is arguably the oldest calendar system that is still in wide
 
 Until the closing of Egypt's polytheist temples under the Byzantines, the lunar calendar continued to be used as the liturgical year of various cults.[15] The lunar calendar divided the month into four weeks, reflecting each quarter of the lunar phases. (versus decans!!)  
 
-# civil calendar
+# civil calendar  
 The civil calendar was established at some early date in or before the Old Kingdom, with probable evidence of its use early in the reign of Shepseskaf (c. 2510 BC, Dynasty IV) and certain attestation during the reign of Neferirkare (mid-25th century BC, Dynasty V)  
 
 It was probably based upon astronomical observations of Sirius[13] whose reappearance in the sky closely corresponded to the average onset of the Nile flood through the 5th and 4th millennium BC.  
@@ -147,28 +147,28 @@ Middle Kingdom 	New Kingdom English[64] 	Egyptian 	Greek[93] 	Coptic
 9. 𓅮 𓐍 𓈖 𓇓 𓅱 𓅆 Pachons 	 	Ḫnsw 	PꜢ n-ḫns.w 	Παχών 	Pakhṓn 	Ⲡⲁϣⲟⲛⲥ 	Bashons Khonsu  
 10. 𓅮 𓈖 ? 𓈖 𓏏 𓎱  Payni 	 	Hnt-htj 	PꜢ n-in.t 	Παϋνί[ae] 	Paüní 	Ⲡⲁⲱⲛⲓ 	Baôni  
 11. Epiphi 	 	Ipt-hmt 	Ipip 	Ἐπιφί[af] 	Epiphí 	Ⲉⲡⲓⲡ 	Apip  
-12. Mesore 	 	Opening of the Year Wp Rnpt 	Birth of the Sun Mswt Rꜥ 	Μεσορή 	Mesorḗ 	Ⲙⲉⲥⲱⲣⲓ 	Masôri
+12. Mesore 	 	Opening of the Year Wp Rnpt 	Birth of the Sun Mswt Rꜥ 	Μεσορή 	Mesorḗ 	Ⲙⲉⲥⲱⲣⲓ 	Masôri  
 
 𓏏 𓐍 𓏮 𓎱 | the second month | 𓏏𓐍𓏮 ⋍ second  ??  
 
-# Months in Senenmut
-![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg)   
+# Months in Senenmut  
+![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg)  
 
 
 𓂓𓂓 Ⲕⲟⲓⲁⲕᵃ  4. 𓂓𓁷𓂓 Choiak  	KꜢ-ḥr-KꜢ 	KꜢ-ḥr-KꜢ 	Χοιάκ[aa] 	Khoiák 	Ⲕⲟⲓⲁⲕ Ⲕⲓⲁϩⲕ 	Koiak Kiahk  
 
-𓈙 𓆑 𓃀 𓏏 𓇣
-𓂋 𓈖 𓅱 𓏏 𓏏 𓆘 	Rnwtt "Ernte" <> 8.  𓅮 𓂋 𓈖 𓏏 𓏌 𓏏 𓆘 	PꜢ n-rnn.t !
-𓂋 𓎡 𓎛 𓊮  "burning"
-𓂋 𓎡 𓎛 𓊮  "flame" @ december ?
+𓈙 𓆑 𓃀 𓏏 𓇣  
+𓂋 𓈖 𓅱 𓏏 𓏏 𓆘 	Rnwtt "Ernte" ⇔ 8.  𓅮 𓂋 𓈖 𓏏 𓏌 𓏏 𓆘 	PꜢ n-rnn.t !  
+𓂋 𓎡 𓎛 𓊮  "burning"  
+𓂋 𓎡 𓎛 𓊮  "flame" @ december ?  
 
 
 
-also see [[decan]]s
+also see [[decan]]s  
 
 
 
-# Months in the Coptic Calendar
+# Months in the Coptic Calendar  
 Months (Coptic / Arabic) à 30 days  
 1st month	ⲑⲱⲟⲩⲧ		Tout / Tūt  
 2nd month	ⲡⲁⲱⲡⲓ		Paopi / Bābah > february  
@@ -186,7 +186,7 @@ Pi Kogi Enavot / Nasī’	5 or 6 days
 
 ⲑⲱⲟⲩⲧ Tout / Tūt ⇔ moon god Thoth in the Middle Kingdom or Khonsu in the Ptolemaic era  
 
-# Fixed months (doubtable!)
+# Fixed months (doubtable!)  
 1st Month 	Thoth	beginning August 29  
 2nd Month 	Paophus	beginning September 28  
 3rd Month 	Athyr	beginning 28 October  
@@ -232,10 +232,10 @@ Month 12 = Jupiter? 𓇋 𓊪 𓏏 𓄛 𓁐||Twelfth month (name and festival)|
 ⲥⲓⲃⲓⲣ			2nd month of the arabic calender	 ⲡⲥⲓⲃⲓⲣ ↔ ⲡⲁⲱⲡⲓ[r]	february! FEBER phaophEr sibir?  
 
 
-# Decans <>
-The sky was divided into 36 star groups (sbꜣw), each rising at 10-day intervals, used to mark night hours. This forms a numbering system of 36 repeating units.
+# Decans ⇔  
+The sky was divided into 36 star groups (sbꜣw), each rising at 10-day intervals, used to mark night hours. This forms a numbering system of 36 repeating units.  
 
-# Days in the 30 day lunar month
+# Days in the 30 day lunar month  
 Days of the lunar month Day  Name  Egyptian  Meaning (if known)  
 1 𓇸 𓅂 𓎲 	Psḏtyw		"First festival" meaning unknown but possibly related to the Ennead; the day of the New Moon.  
 2 𓁶 𓇹 𓇼 	Tp Ꜣbd, Ꜣbd  	"Beginning the Month" or "The Month"; the beginning of the Crescent Moon.  
@@ -268,30 +268,30 @@ Days of the lunar month Day  Name  Egyptian  Meaning (if known)
 29 𓊢 𓀸 𓎲 Ꜥḥꜥ  	Unknown  
 30 𓉐 𓂋  𓏏 𓂻  𓊃 𓊾 𓏏 𓏭  𓎲 	Prt Mn  	"The Going Forth of Min" [𓋉](𓋉) sic??  
 
-# 24 hours vs 24 days in month?
-365 = 15 "months" à 24 days + 5 extra days
-In ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) [Astronomical_ceiling](https://en.wikipedia.org/wiki/Astronomical_ceiling_of_Senenmut's_Tomb)
-The four circles on the top right refer to the 
-• four months of Akhet (inundation) between July and October
-The four circles at the top left and below them refer to the 
-• season of Peret (planting season) between November and February
-The four circles on the right refer to the 
-• season of Shomu (harvesting season) between March and June
+# 24 hours vs 24 days in month?  
+365 = 15 "months" à 24 days + 5 extra days  
+In ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) [Astronomical_ceiling](https://en.wikipedia.org/wiki/Astronomical_ceiling_of_Senenmut's_Tomb)  
+The four circles on the top right refer to the  
+• four months of Akhet (inundation) between July and October  
+The four circles at the top left and below them refer to the  
+• season of Peret (planting season) between November and February  
+The four circles on the right refer to the  
+• season of Shomu (harvesting season) between March and June  
 
 
 
-# Sumerian Civil calendar 	month	meaning	Chinese	Zodiac	Akkadian Araḫ	Short	Presiding God	𓇼 	Note only Presiding God matches month, not other gods	Mandaean[6] 	Equivalents Hebrew 	Levantine and Iraqi 	Gregorian shifted	Notes	𓇼 	Bashkir	Olympians	Etruscan/Roman	Aesirs	Hittite
-1	𒌚𒁈𒍠(𒃻)	BARA2.ZAG(.GAR)	placed besides the throne 		Agru (Aries) - 𒀯𒇽𒂠𒂷 	Nisānu	𒌚𒁈	Bel - 𒀭𒂗 	♃	Bereshid "first, beginning" 𒌓 BIR₂ New Sun Šanuary 𒄞	נִיסָן Nisan	Nisan	ࡍࡉࡎࡀࡍ Naysān نَيْسَان 	Mar/April	'presiding gods don''t map to other cultures:'	♃	Sky	Zeus	Jupiter	Odin	Tarhun
-2	𒌚[𒂡]𒄞𒋛𒋢	[EZEM.]GU4.SI.SU	oxen march		Gu (Taurus) - 𒀯𒄞 	Āru	𒌚𒄞	Ea - 𒂗𒆠 	♁	Febris vs Blossoming Febaruary 𓃒 -> March	אִיָּיר Ayar	Iyar 	ࡀࡉࡀࡓ Ayyār أَيَّار 	Apr/May	 vernal equinox	♁	earth	Gaia	Tellus/Terra 𒄞	Jörð (Jord)	Telipinu
-3	𒌚𒋞𒄷𒋛𒊒𒁀𒂷𒃻	SIG4.U5.ŠUB.BA.GÁ.GAR	brick is placed in the mold 		Maštaba (Gemini) - 𒀯𒈦𒋰𒁀 	Simanu	𒌚𒋞 	Sīn - 𒂗𒍪 	☽	ŠUB.BAⁿ > סִיוָן Siwan ≈ Sīn	סִיוָן Siwan	Sivan	ࡎࡉࡅࡀࡍ Ḥazīrān حَزِيرَان 	May/Jun		☽	night	Selene/Luna	Luna	Mani	Aru
-4	𒌚𒋗𒆰	ŠU.NUMUN	preparing for seed, festival 		Alluttu (Cancer) - 𒀯𒀠𒇻 	Dumuzu	𒌚𒋗	Tamuz - 𒀭𒌉𒍣 	♄	itᶥδu.NUMUN(ŠU) ≈ Dumuzu Month	תַּמּוּז Tamuz/Tammuz	Tammuz	ࡕࡀࡌࡅࡆ Tammūz تَمُّوز 	Jun/Jul	Saturn festivals: Shani Jayanti  (May or June) Kronia (late July)	♄	trees	Dionysus	Bacchus/Fufluns	Freyr	Telepinu
-5	𒌚𒉈𒉈𒃻	NE.IZI.GAR	braziers are lit 		Nēšu (Leo) - 𒀯𒌨 	Abu	𒌚𒉈 	Gilgamesh - 𒄑𒂅𒈦 	☿	'Abuʳ≈bar₇ April / May ?  bar₇IZI ≈ braziers  Kanon 𒆠𒉈𒉈 ≈ 𒆠𒉡𒉡 	ki-nu-nu 𓂝 𓐍 𓊮  '	אָב Ab	Ab	ࡀࡁ Āb آب 	Jul/Aug	 summer solstice	☿	people	Hermes	Mercury	Loki	Istanu?
-6	𒌚𒆥𒀭𒈹	KIN.dINANNA	rectification of Inanna 		Sisinnu (Virgo) - 𒀯𒀳 	Ulūlu	𒌚𒆥 	Ishtar - 𒀭𒈹 	♀	June ≈ dINANNA -> Elul Jule	אֱלוּל Aylul	Elul	ࡀࡉࡋࡅࡋ Aylūl أَيْلُول 	Aug/Sep		♀	heaven	Aphrodite	Venus	Frigg	Shaushka (Ishtar)
-7	𒌚𒇯𒆬	DU6.KÙ	Sacred Mound 		Zibānītu (Libra) - 𒀯𒄑𒂟 	Tišritum	𒌚𒇯	Shamash - 𒀭𒌓 	☼	Beginning (#2) (i.e. the start of the second half-year)  dais.rein ≈	תִּשְׁרֵי Tišrin	Tishrei	ࡕࡉࡔࡓࡉࡍ Tishrīn al-Awwal تِشْرِين الْأَوَّل 	Sep/Oct		☼	summer	Apollo	Apollo	Balder	Arinna
-8	𒌚(𒄑)𒀳𒂃𒀀	(GIŠ)APIN.DU8.A	plow is let go 		Zuqaqpu (Scorpio) - 𒀯𒄈𒋰 	Samnu	𒌚𒀳	Marduk - 𒀭𒀫𒌓 	𓃾	Eighth	מַרְחֶשְׁוָן/חֶשְׁוָן Mašrwan	Cheshvan	ࡌࡀࡔࡓࡅࡀࡍ Tishrīn ath-Thānī تِشْرِين الثَّانِي 	Oct/Nov	autumn equinox	𓃾	day	Zeus	Tinia	Thor	Tarhun
-9	𒌚𒃶𒃶(𒈬)𒌓𒁺	GAN.GAN.(MU.)E3	clouds(?) come out 		PabilSag (Sagittarius) - 𒀯𒉺𒉋𒊕 	Kislimu	𒌚𒃶 	Nergal - 𒀭𒄊𒀕𒃲	♂	'KAM₂ GAN ≈ Kanun vs Kanon 𒆠𒉈𒉈 ≈ 𒆠𒉡𒉡 	ki-nu-nu 𓂝 𓐍 𓊮  '	כִּסְלֵו Kanun	Kislev	ࡊࡀࡍࡅࡍ Kānūn al-Awwal كَانُون الْأَوَّل 	Nov/Dec		♂	death	Hades	Pluto	Hel	Nergal (Death)
-10	𒌚𒀊𒌓𒁺	AB.E3	father ≈ ab.ut.re		Suururmāšu (Capricorn) - 𒀯𒋦𒈧𒄩 	Ṭebētum	𒌚𒀊	Papsukkal - 𒀭𒊩𒆠𒋚 Pegasus?	🜃	iTi.ab.ut.du ≈ Ṭabit   Muddy 	טֵבֵת Ṭabit	Tebeth	ࡈࡀࡁࡉࡕ Kānūn ath-Thānī كَانُون الثَّانِي 	Dec/Jan	winter solstice	🜃	horses	Poseidon	Neptune	'Sleipnir (Odin''s horse)'	-
-11	𒌚𒍩𒀀	ZIZ2.A	emmer 		Gula (Aquarius) - 𒀯𒄖𒆷 	Šabaṭu	𒌚𒍩 	Adad - 𒀭𒅎	🜁	ziz.bu.iti ≈ še.buiti ≈	שְׁבָט Šabaṭ	Shebat	ࡔࡀࡁࡀࡈ Shubāṭ شُبَاط 	Jan/Feb		🜁	wind	Aeolus	Venti	Njord	-
-12	𒌚𒊺𒆥𒋻	ŠE.KIN.KU5	cutting of corn		Zibbātu (Piscis) - 𒀯𒆲𒎌 	Addaru / Adār	𒌚𒊺 	Erra - 𒀭𒅕𒊏	🜂	harvest month √sec  if there is an  intercalary month	אֲדָר (אֲדָר א׳/אֲדָר רִאשׁו) Adar	Adar	ࡀࡃࡀࡓ Ādhār آذَار 	Feb/Mar		🜂	winter	Boreas	Febris	Skadi	-
-13	𒌚𒋛𒀀𒊺𒆥𒋻	DIRI.ŠE.KIN.KU5	Additional harvest 			Makaruša Addar	𒌚𒋛𒀀𒊺 	Assur - 𒀭𒀸𒋩 	🜄	Diri ≈ Adar II ≈ Ašar ≈ Ashur "adder"	אֲדָר ב׳/אֲדָר שֵׁנִי Mart (Âzâr)	Araḫ Addaru Arku 		Mart		🜄	rain	Zeus	Jupiter	Thor	Tarhun (Storm God)
+# Sumerian Civil calendar 	month	meaning	Chinese	Zodiac	Akkadian Araḫ	Short	Presiding God	𓇼 	Note only Presiding God matches month, not other gods	Mandaean[6] 	Equivalents Hebrew 	Levantine and Iraqi 	Gregorian shifted	Notes	𓇼 	Bashkir	Olympians	Etruscan/Roman	Aesirs	Hittite  
+1	𒌚𒁈𒍠(𒃻)	BARA2.ZAG(.GAR)	placed besides the throne 		Agru (Aries) - 𒀯𒇽𒂠𒂷 	Nisānu	𒌚𒁈	Bel - 𒀭𒂗 	♃	Bereshid "first, beginning" 𒌓 BIR₂ New Sun Šanuary 𒄞	נִיסָן Nisan	Nisan	ࡍࡉࡎࡀࡍ Naysān نَيْسَان 	Mar/April	'presiding gods don''t map to other cultures:'	♃	Sky	Zeus	Jupiter	Odin	Tarhun  
+2	𒌚[𒂡]𒄞𒋛𒋢	[EZEM.]GU4.SI.SU	oxen march		Gu (Taurus) - 𒀯𒄞 	Āru	𒌚𒄞	Ea - 𒂗𒆠 	♁	Febris vs Blossoming Febaruary 𓃒 ⇨ March	אִיָּיר Ayar	Iyar 	ࡀࡉࡀࡓ Ayyār أَيَّار 	Apr/May	 vernal equinox	♁	earth	Gaia	Tellus/Terra 𒄞	Jörð (Jord)	Telipinu  
+3	𒌚𒋞𒄷𒋛𒊒𒁀𒂷𒃻	SIG4.U5.ŠUB.BA.GÁ.GAR	brick is placed in the mold 		Maštaba (Gemini) - 𒀯𒈦𒋰𒁀 	Simanu	𒌚𒋞 	Sīn - 𒂗𒍪 	☽	ŠUB.BAⁿ > סִיוָן Siwan ≈ Sīn	סִיוָן Siwan	Sivan	ࡎࡉࡅࡀࡍ Ḥazīrān حَزِيرَان 	May/Jun		☽	night	Selene/Luna	Luna	Mani	Aru  
+4	𒌚𒋗𒆰	ŠU.NUMUN	preparing for seed, festival 		Alluttu (Cancer) - 𒀯𒀠𒇻 	Dumuzu	𒌚𒋗	Tamuz - 𒀭𒌉𒍣 	♄	itᶥδu.NUMUN(ŠU) ≈ Dumuzu Month	תַּמּוּז Tamuz/Tammuz	Tammuz	ࡕࡀࡌࡅࡆ Tammūz تَمُّوز 	Jun/Jul	Saturn festivals: Shani Jayanti  (May or June) Kronia (late July)	♄	trees	Dionysus	Bacchus/Fufluns	Freyr	Telepinu  
+5	𒌚𒉈𒉈𒃻	NE.IZI.GAR	braziers are lit 		Nēšu (Leo) - 𒀯𒌨 	Abu	𒌚𒉈 	Gilgamesh - 𒄑𒂅𒈦 	☿	'Abuʳ≈bar₇ April / May ?  bar₇IZI ≈ braziers  Kanon 𒆠𒉈𒉈 ≈ 𒆠𒉡𒉡 	ki-nu-nu 𓂝 𓐍 𓊮  '	אָב Ab	Ab	ࡀࡁ Āb آب 	Jul/Aug	 summer solstice	☿	people	Hermes	Mercury	Loki	Istanu?  
+6	𒌚𒆥𒀭𒈹	KIN.dINANNA	rectification of Inanna 		Sisinnu (Virgo) - 𒀯𒀳 	Ulūlu	𒌚𒆥 	Ishtar - 𒀭𒈹 	♀	June ≈ dINANNA ⇨ Elul Jule	אֱלוּל Aylul	Elul	ࡀࡉࡋࡅࡋ Aylūl أَيْلُول 	Aug/Sep		♀	heaven	Aphrodite	Venus	Frigg	Shaushka (Ishtar)  
+7	𒌚𒇯𒆬	DU6.KÙ	Sacred Mound 		Zibānītu (Libra) - 𒀯𒄑𒂟 	Tišritum	𒌚𒇯	Shamash - 𒀭𒌓 	☼	Beginning (#2) (i.e. the start of the second half-year)  dais.rein ≈	תִּשְׁרֵי Tišrin	Tishrei	ࡕࡉࡔࡓࡉࡍ Tishrīn al-Awwal تِشْرِين الْأَوَّل 	Sep/Oct		☼	summer	Apollo	Apollo	Balder	Arinna  
+8	𒌚(𒄑)𒀳𒂃𒀀	(GIŠ)APIN.DU8.A	plow is let go 		Zuqaqpu (Scorpio) - 𒀯𒄈𒋰 	Samnu	𒌚𒀳	Marduk - 𒀭𒀫𒌓 	𓃾	Eighth	מַרְחֶשְׁוָן/חֶשְׁוָן Mašrwan	Cheshvan	ࡌࡀࡔࡓࡅࡀࡍ Tishrīn ath-Thānī تِشْرِين الثَّانِي 	Oct/Nov	autumn equinox	𓃾	day	Zeus	Tinia	Thor	Tarhun  
+9	𒌚𒃶𒃶(𒈬)𒌓𒁺	GAN.GAN.(MU.)E3	clouds(?) come out 		PabilSag (Sagittarius) - 𒀯𒉺𒉋𒊕 	Kislimu	𒌚𒃶 	Nergal - 𒀭𒄊𒀕𒃲	♂	'KAM₂ GAN ≈ Kanun vs Kanon 𒆠𒉈𒉈 ≈ 𒆠𒉡𒉡 	ki-nu-nu 𓂝 𓐍 𓊮  '	כִּסְלֵו Kanun	Kislev	ࡊࡀࡍࡅࡍ Kānūn al-Awwal كَانُون الْأَوَّل 	Nov/Dec		♂	death	Hades	Pluto	Hel	Nergal (Death)  
+10	𒌚𒀊𒌓𒁺	AB.E3	father ≈ ab.ut.re		Suururmāšu (Capricorn) - 𒀯𒋦𒈧𒄩 	Ṭebētum	𒌚𒀊	Papsukkal - 𒀭𒊩𒆠𒋚 Pegasus?	🜃	iTi.ab.ut.du ≈ Ṭabit   Muddy 	טֵבֵת Ṭabit	Tebeth	ࡈࡀࡁࡉࡕ Kānūn ath-Thānī كَانُون الثَّانِي 	Dec/Jan	winter solstice	🜃	horses	Poseidon	Neptune	'Sleipnir (Odin''s horse)'	-  
+11	𒌚𒍩𒀀	ZIZ2.A	emmer 		Gula (Aquarius) - 𒀯𒄖𒆷 	Šabaṭu	𒌚𒍩 	Adad - 𒀭𒅎	🜁	ziz.bu.iti ≈ še.buiti ≈	שְׁבָט Šabaṭ	Shebat	ࡔࡀࡁࡀࡈ Shubāṭ شُبَاط 	Jan/Feb		🜁	wind	Aeolus	Venti	Njord	-  
+12	𒌚𒊺𒆥𒋻	ŠE.KIN.KU5	cutting of corn		Zibbātu (Piscis) - 𒀯𒆲𒎌 	Addaru / Adār	𒌚𒊺 	Erra - 𒀭𒅕𒊏	🜂	harvest month √sec  if there is an  intercalary month	אֲדָר (אֲדָר א׳/אֲדָר רִאשׁו) Adar	Adar	ࡀࡃࡀࡓ Ādhār آذَار 	Feb/Mar		🜂	winter	Boreas	Febris	Skadi	-  
+13	𒌚𒋛𒀀𒊺𒆥𒋻	DIRI.ŠE.KIN.KU5	Additional harvest 			Makaruša Addar	𒌚𒋛𒀀𒊺 	Assur - 𒀭𒀸𒋩 	🜄	Diri ≈ Adar II ≈ Ašar ≈ Ashur "adder"	אֲדָר ב׳/אֲדָר שֵׁנִי Mart (Âzâr)	Araḫ Addaru Arku 		Mart		🜄	rain	Zeus	Jupiter	Thor	Tarhun (Storm God)  
 

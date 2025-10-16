@@ -4,7 +4,7 @@
 
 [[𓍒]] [[𓍑]] [[𓍖]] [[𓍘]] [[𓍗]] [[𓌃]]  
 
-𒋼 te 𐤈 𐤕
+𒋼 te 𐤈 𐤕  
 
 [[𓏏]] tarıg "bread" > Teig, dough  
 c 	[[𓍿]]  
@@ -34,11 +34,11 @@ st      [[𓂑]] ⋍ Büste bust 𓃀𓏏𓄹 brust breast
 1000   qt 𓆼 千  
 10000 pt? 𓂭  
 
-[[𓐡]]
-[[𓌲]] ⲑⲩⲣⲱⲛ thurōn 𓎅 𓄛 𓂚 𓋎 盾 tùn dùn ϣⲉⲃϣⲓ šebši "shield"
-[[𓍠]] Taucher
-󴊸 󴊷 󴫹  󴊹 󴊺 󴊻 󴊼 󴊽 󴊾 󴊿 󴋀 󴋁 󴌛 󴌝 󴌞 󴋂 󴋃 󴋄 󴋅 󴎅 󴎆 󴎇 󴎈 󴌠 󴌡 󴌢 󴌳 󴍃 󴍈 󴌶 󴌽 󴎊 
-󴇇 󴒦 󴌸 󴌹 󴌺 󴕿 󴬴 󴬵 󴞝 󴞞 󴞟
+[[𓐡]]  
+[[𓌲]] ⲑⲩⲣⲱⲛ thurōn 𓎅 𓄛 𓂚 𓋎 盾 tùn dùn ϣⲉⲃϣⲓ šebši "shield"  
+[[𓍠]] Taucher  
+󴊸 󴊷 󴫹  󴊹 󴊺 󴊻 󴊼 󴊽 󴊾 󴊿 󴋀 󴋁 󴌛 󴌝 󴌞 󴋂 󴋃 󴋄 󴋅 󴎅 󴎆 󴎇 󴎈 󴌠 󴌡 󴌢 󴌳 󴍃 󴍈 󴌶 󴌽 󴎊  
+󴇇 󴒦 󴌸 󴌹 󴌺 󴕿 󴬴 󴬵 󴞝 󴞞 󴞟  
 
 taur  𓃒  
 Tor/Port/Baut/Beith/Bett 𓉐𓉔  

@@ -14,7 +14,7 @@
 
 𒈗 ≈ 𒃲 𒇽 ⇔ ≈ 𓅨 ≈ 𓋴 𓅨 𓂋 shar •schwer < [[guard]]  
 
-𓇼𓇔 "Kings Star" Sirius ≈ Shar-i-Sharu [[Shar]]
+𓇼𓇔 "Kings Star" Sirius ≈ Shar-i-Sharu [[Shar]]  
 
 𒊹	 šar₂ Schar ≈ 𒌋𒌋 Menge ⩾ 60²  
 
@@ -23,7 +23,7 @@
 [[𒎙]] ≈ 𜑹𜎄𜏳 Puzur ≈ [[𓄂]] Parter Perser bassileo [[𓆤]]  (orthography 2100 BC)  
 [[𒎙]] [[puzur]]₃ [[man]]/[[shar]] king ⇔ 𒌋𒌋 Ba'al "god" (𐏎), "king" (𐏋)  (late orthography)  
 [[𒂗]] ⋍ 𒉺𒋼𒋛𒃻 Patesi  
-[[𒂗]] in 𒅤𒊭  Puzur PÙ.ENZI.ša® (orthography 2100 BC) 
+[[𒂗]] in 𒅤𒊭  Puzur PÙ.ENZI.ša® (orthography 2100 BC)  
 
 
 𒈲𒌅 ṣir-tu 𓋴 𓇋 𓎛 𓃶 𓃱 "exalted"  
@@ -64,10 +64,10 @@
 𒂠 ĜIR₁₅ 𓄂 𓂝 𓀀 => 𒂠𒊩 ϣⲉⲣⲓⲛ̀ⲟⲩⲣⲱ šeriǹourō "princess" @ shar  
 𒂠 ĜIR₁₅ ≈ gi7 𒂠 ≈ egir2 𒂠 ≈ egir3 𒊩𒂠 ≈ 𒎏 egi2 𒊩𒂠 ≈ 𒎏 egi3 𒆠𒊕 "princess"  
 
-# ˢouro [[Horus]] Saurus
+# ˢouro [[Horus]] Saurus  
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen (ⲟ=𐤏) ⇔ Zar [[syrer]]  
 
-# 𓅭𓇳
+# 𓅭𓇳  
 𒇽𒋗𒌓𒊕 | ˢEunuch | ⲥⲓⲟⲩⲣ siour סָרִיס sarís 𒌓 / ☼ / 𓅭𓇳 sir zar !? (  𒋗𒌓 cheiro/sū́ra/सूर )  
 
 𒂗 𒂗𒂗 EN EN.EN lord of lords, king of kings  
@@ -127,5 +127,5 @@ shergen?
 𒊬𒊒𒁴 šar-ru-tim šarrūtim zarentum  
 𒊬 𒊒𒁴 sovereignty  
 
-Xerxes <>
-Acencheres II/Cencherés/Acherres/Cherres; reign 12.3 (J) 12 or 15 (𓇳𓆣𓆣𓆣 Kheperkheperure Ay II) 
+Xerxes ⇔  
+Acencheres II/Cencherés/Acherres/Cherres; reign 12.3 (J) 12 or 15 (𓇳𓆣𓆣𓆣 Kheperkheperure Ay II)  

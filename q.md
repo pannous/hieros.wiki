@@ -5,7 +5,7 @@
 [𓎡](𓎡) cup  
 [𓎼](𓎼) giebel  
 [𓆓](𓆓) dqju ?  
-[[𓐪]] quader [[decan]] 𓐪 𓂧 𓏌 | potter (as epitaph of Khnum) |
+[[𓐪]] quader [[decan]] 𓐪 𓂧 𓏌 | potter (as epitaph of Khnum) |  
 [[क]]  
 
 Q- ᑫ-  𐘌 QA 𐘿 QE 𐘏 QI 𐙴 •QO / QU    	q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo  

@@ -2,7 +2,7 @@
 
 𒈮 ≈ 𓍊 astonishing wanderword with deep links  
 
-[[𓍊]]𓅓𓆓𓏏 Metz Meißel 𓍐  木槌 mùchuí ⲙⲁϧⲟⲩⲗ Meißel! m. chisel, pick, anvil 
+[[𓍊]]𓅓𓆓𓏏 Metz Meißel 𓍐  木槌 mùchuí ⲙⲁϧⲟⲩⲗ Meißel! m. chisel, pick, anvil  
 [[𓍛]] 'Hermes' Meißel [[Mace]] мөчир möčir  
 [[𓍛]]  Ἑρμῆς 𒊩𒇬	emeš emezi (SAL+LAGAR)	priest ⇔ en  
 [[𓍛]] Majesty (Machtsymbol)  
@@ -12,7 +12,7 @@
 [[𓌹]] hamour Hammer  𓄿𓄟𓋴[[𓌄]]  
 [[𒈮]] MUG [[mace]] [[𓍛]][[𓌉]][[𓌈]][[𓌇]][[𓍊]][[𓌆]]𓏤  
 [[𒈮]] MUG < 𒈠𒀭𒂵𒊏;𒁑	ma-an-ga-ra "chisel"	mangara	> mace	#maggaru  
-[[𓌄]] a'mace 𓄿 𓄟 𓋴 𓌄 | club, mace
+[[𓌄]] a'mace 𓄿 𓄟 𓋴 𓌄 | club, mace  
 
 similar semantics with different phonetics  
 [[𓍊]] [[𓍋]] [[𓍌]] [[𓍛]] [[𓉼]] [[𓌃]]  
@@ -25,7 +25,7 @@ similar semantics with different phonetics
 
 𒈦 MAŠ masonry in 𒎎𒈦𒁕	na₄ maš-da mašda	"stone" ⇔ Marmor marble ⇔ mace  
 
-# machete
+# machete  
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  
 [𓌜](𓌜) scimitar sword ?  
 [[𓌳]] sickle  

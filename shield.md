@@ -1,4 +1,4 @@
-[[𓌲]] ⲑⲩⲣⲱⲛ thurōn 𓎅 𓄛 𓂚 𓋎 盾 tùn dùn ϣⲉⲃϣⲓ šebši "shield"
+[[𓌲]] ⲑⲩⲣⲱⲛ thurōn 𓎅 𓄛 𓂚 𓋎 盾 tùn dùn ϣⲉⲃϣⲓ šebši "shield"  
 [[𓂚]]  
 [[𓋌]] 	Neith  
 [[𓋋]]  

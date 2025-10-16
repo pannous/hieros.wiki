@@ -1,37 +1,37 @@
 𓆵 𓆶 𓆴 𓆳 󴌴 year 󳻸 󳻹 󳻺 󳻻 󳻼 󳻽 󳻾 󳻿 󳼀 󳼁 󳾈 󳾉 󳾊 󳾋 󳾌 󴁢 󴀼 󴌴  
 
-[[𓆵]] ⲣⲟⲙⲡⲓ 𓂋 𓈖 𓊪 𓆳 "renew" “year” 
+[[𓆵]] ⲣⲟⲙⲡⲓ 𓂋 𓈖 𓊪 𓆳 "renew" “year”  
 
-720 days = 6! = 1 * 2 * 3 * 4 * 5 * 6 double year = 72 * 10 + 10 …
-1 * 360 days (+5) = 2 * 3 * 3 * 4 * 5 = 360° degrees division of time:
-2 * 180 𓇷 Halbjahr
+720 days = 6! = 1 * 2 * 3 * 4 * 5 * 6 double year = 72 * 10 + 10 …  
+1 * 360 days (+5) = 2 * 3 * 3 * 4 * 5 = 360° degrees division of time:  
+2 * 180 𓇷 Halbjahr  
 3 * 120 [[season]]s 𒀯 𒆳𒋾 yearly #santi 3  
-4 * 90  [[season]]s 𒀭
-5 * 72 = 5 * 2 * 36 = 5 * 4 * 18 [[voynich]] ?
-6 * 60  Babylonian! double [[hour]]s minutes seconds [[elamite]]
-7 * 52  weeks +1 / 7 * 50 + 15
-8 * 45  Ogdoad 𒀭 8 * 15 * 3 = 8 * 9 * 5 𓄤𓄣𓏠 
-9 * 40  Ennead 𓇷 𓏏 𓊹 𓊹 𓊹 𓀭 𓏪  10·4·9 20·9·2 ⚥
-10 * 36 long months (december=10!) vs [[decan]]s 
-11 * 33 (unused +2)
-12 * 30 Synodic lunar [[month]] Egyptian …
-13 * 27 sidereal [[month]] 3 * 9 Ennead 𒀯𒀯𒀯 ≈ 
-13 * 28 Sidereal [[month]] +1 day ! [[28]] nakṣatras lunar mansions
-14 * 26 double weeks 
-15 * 24 [[hour]]s
-19 * 19 + 4 <> Great Year  
-20 * 18 scores <> Great Year 20 vertical 𓇼 in ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg)
-24 * 15 Ogdoad 3 * 8 <> 24 [[hour]] "month" in ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg)
-27|28|29|30|31 see [[month]]
-30 * 12 [[hour]]s [[day]]s [[month]]s [[zodiac]]s
-36 * 10 [[decan]]s long weeks of 10 [daities](god) ⅓ months 𒀯 in ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg)
-48 * X  classical [[zodiac]] constellations listed by Ptolemy 2 * 24 = 4 * 12
-52 * 7  weeks
-72 * 5  [[voynich]] 𓇼 𓇻 𓇽
-90 * 4  [[season]]s
-120 * 3 [[season]] 𒀯 [[anatolian]] big syllabaries see [[alphabet]] 
-360 [[day]]s
-365/366  365 days 5 hours, 48 minutes, 45 seconds (tropical) or 20 minutes more (sidereal)
+4 * 90  [[season]]s 𒀭  
+5 * 72 = 5 * 2 * 36 = 5 * 4 * 18 [[voynich]] ?  
+6 * 60  Babylonian! double [[hour]]s minutes seconds [[elamite]]  
+7 * 52  weeks +1 / 7 * 50 + 15  
+8 * 45  Ogdoad 𒀭 8 * 15 * 3 = 8 * 9 * 5 𓄤𓄣𓏠  
+9 * 40  Ennead 𓇷 𓏏 𓊹 𓊹 𓊹 𓀭 𓏪  10·4·9 20·9·2 ⚥  
+10 * 36 long months (december=10!) vs [[decan]]s  
+11 * 33 (unused +2)  
+12 * 30 Synodic lunar [[month]] Egyptian …  
+13 * 27 sidereal [[month]] 3 * 9 Ennead 𒀯𒀯𒀯 ≈  
+13 * 28 Sidereal [[month]] +1 day ! [[28]] nakṣatras lunar mansions  
+14 * 26 double weeks  
+15 * 24 [[hour]]s  
+19 * 19 + 4 ⇔ Great Year  
+20 * 18 scores ⇔ Great Year 20 vertical 𓇼 in ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg)  
+24 * 15 Ogdoad 3 * 8 ⇔ 24 [[hour]] "month" in ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg)  
+27|28|29|30|31 see [[month]]  
+30 * 12 [[hour]]s [[day]]s [[month]]s [[zodiac]]s  
+36 * 10 [[decan]]s long weeks of 10 [daities](god) ⅓ months 𒀯 in ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg)  
+48 * X  classical [[zodiac]] constellations listed by Ptolemy 2 * 24 = 4 * 12  
+52 * 7  weeks  
+72 * 5  [[voynich]] 𓇼 𓇻 𓇽  
+90 * 4  [[season]]s  
+120 * 3 [[season]] 𒀯 [[anatolian]] big syllabaries see [[alphabet]]  
+360 [[day]]s  
+365/366  365 days 5 hours, 48 minutes, 45 seconds (tropical) or 20 minutes more (sidereal)  
 
 19 full years + 12-5 months = Great Year  
 
@@ -137,4 +137,4 @@ round 	𒅕𒉿	irpi; ir-pi
 
 𒊭𒀜𒁴 ša-at-tim šattim zeiten suntime  
 
-𓃅𓇼󳹖 [[Orion]] one whose rising and setting with the sun is used to reckon the year.
+𓃅𓇼󳹖 [[Orion]] one whose rising and setting with the sun is used to reckon the year.  

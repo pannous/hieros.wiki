@@ -1,4 +1,4 @@
-# 𒀭𒌍 sin
+# 𒀭𒌍 sin  
 
 𒉆 SÍN sin 𒌍 «Sîn» [[Moon]]  
 
@@ -16,7 +16,7 @@
 
 𒉆 SÍN "sin" 𒉆𒋳𒂵 SÍN-tag-ga Sündigen  
 
-☽ Sivan May/June 
+☽ Sivan May/June  
 
 
 Sumerograms     BA₃, EŠ, UŠU₃  

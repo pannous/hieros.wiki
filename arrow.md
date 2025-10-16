@@ -1,4 +1,4 @@
-[[𓌕]] #ꜥḥꜣw ≈ arrow(s)
+[[𓌕]] #ꜥḥꜣw ≈ arrow(s)  
 [[𓉻]] [[arc]] @ bark 𐌱𐍉𐌺𐌰 𐌱𐌰𐌲𐌼𐍃  
 [[𓌇]] Arr (t)ARX  
 [[𓉻]] dart dAXA,ARC,ACH*,ASH,ØRX,ARZ,Arc(h),AHO: Pharaoh 𓉐𓉻 =  
@@ -10,8 +10,8 @@
 [[𓄝]] 𒋾𒊏	ti'rah₂	ti'rah 𓂧 𓂋 𓄛 𓄜 𓄝 "to shoot an arrow"  
 [[𓀎]] 󳇓 󳇔 archer  
 
-󴛬 󴛭 󴛮 󴛯 󴃤 󴜄 󴜅 󴜆 󴜇 󴜈 󴜉 󴜊  󴝵 󴝶 󴝷 󴝸 󴝹 󴝺 󴝻 󴝼 
-󴛰 󴛱 󴛲 󴛳 󴝕 󴝖 󴝗 󴝘 󴝙 󴝚 󴝛 󴝑 󴝒 󴝓 󴝔 󴝠
+󴛬 󴛭 󴛮 󴛯 󴃤 󴜄 󴜅 󴜆 󴜇 󴜈 󴜉 󴜊  󴝵 󴝶 󴝷 󴝸 󴝹 󴝺 󴝻 󴝼  
+󴛰 󴛱 󴛲 󴛳 󴝕 󴝖 󴝗 󴝘 󴝙 󴝚 󴝛 󴝑 󴝒 󴝓 󴝔 󴝠  
 
 𓂚 𓅱 𓌕 | arrow, weapons | #ꜥḥꜣw ≈ arrow ⇔ 𓂝 arms  
 𓋴 𓄝 𓏏 𓌕 sagitta "arrow"  

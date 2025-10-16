@@ -1,8 +1,8 @@
-# weave
+# weave  
 
 weave webend < υφαντής yfantís < 𓎛 𓃀 𓋴 𓋳 ὕφασμα **húphasma** [[ὕ]]φασ[[μα]]  
 
-󴇟 󴞥 󴢎 󴢏 󴛊 󴒘 󴢐 󴢑 󴢒  󴞉 󴞊 󴞋 󴞌 󴞍 󴞎 󴞏 󴞐 󴞑 󴞒 󴞧 󴞨 󴞩 󴞪 󴞫 󴞬 󴙽 󴜒 󴜓 󴜔 󴜕 󴜖 󴜗 󴜘 󴜙 󴜚 󴜛 󴜜 󴜝 󴜞 󴜟 󴜠 󴜡 󴜢 󴜣 󴜤 󴜥 󴜦 󴗡 󴗢 󴙹 󴙺 󳝏 󴙸
+󴇟 󴞥 󴢎 󴢏 󴛊 󴒘 󴢐 󴢑 󴢒  󴞉 󴞊 󴞋 󴞌 󴞍 󴞎 󴞏 󴞐 󴞑 󴞒 󴞧 󴞨 󴞩 󴞪 󴞫 󴞬 󴙽 󴜒 󴜓 󴜔 󴜕 󴜖 󴜗 󴜘 󴜙 󴜚 󴜛 󴜜 󴜝 󴜞 󴜟 󴜠 󴜡 󴜢 󴜣 󴜤 󴜥 󴜦 󴗡 󴗢 󴙹 󴙺 󳝏 󴙸  
 
 [[𓌦]]  
 𒆤 KIT ≈ kutoa “weave” > 𓋴 𓐍 𓏏 𓍢 skut "weave"  
@@ -19,7 +19,7 @@ weave webend < υφαντής yfantís < 𓎛 𓃀 𓋴 𓋳 ὕφασμα **hú
 𓋴 𓐍 𓏏 𓍢 | weave | ˢcord γέρδιος gérdios > 𒆤 KIT Kittel kutoa “weave”  
 𓋴 𓐍 𓏏 𓍢 | weave | 𐀂-𐀳-𐀸	iᵍ-te-we  
 𓋴 𓐍 𓏏 𓍢 | weave | 𒉺𒃶	sag₃ сотка́ть sotkátʹ strike ⇔ 𒉺 beat sag₂ "weave"  
-𓋴 𓐍 𓌦 | weave | ⲥⲁϧ⳼ ↔ ⲥⲱϧⲓ  to weave [[do]] :
+𓋴 𓐍 𓌦 | weave | ⲥⲁϧ⳼ ↔ ⲥⲱϧⲓ  to weave [[do]] :  
 
 𒋳 TUKU [[Tuch]] textile [[tech]] (to weave) 𓌦 𓏏 𓐍 𓏴 𓀜  
 𒋃 tu₁₄ #ţurru *taka* "fight" "weave" 𒋳 TUKU  
@@ -36,7 +36,7 @@ weave < weben < •vephain ὑφαίνω > huphaínō < 𓎛 𓃀 𓋳 > बु�
 austi < *h₂éwes-* < 𓎛 𓃀 𓋴 𓋳 ὕφασμα > húphasma   ⇔ 𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 [ewes](sheep)!  
 
 
-# Conflicting double connection:
+# Conflicting double connection:  
 𒆳𒍝𒅖;𒆳𒍝𒋡	kurza-; kur-za-iš; kur-za-qa "weave"	kürzen;) > kutoa kuduma kude ihquiti < тъкати tŭkati "weave" > [[cut]]  
 𒆳𒍝𒋡 kurzaq ⇔ ngërthej!  
 𒆳𒍝𒋡 kurzaq ⇔ •khörüsmək > hörümək  

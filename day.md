@@ -10,13 +10,13 @@ DAYNᵒˢ *deynos* "day"
 1 hand = 30 grains  
 1 geš = 12 hands of 30 grains = 360 seconds = 60 finger = 3 foot = 2 cubit  
 
-# 36 [[decan]]s = 3·12 [[zodiac]] [[𒀯]]
-36 decans à 10 tens 天 [[day]]s OR
-10 [[month]] à 36 days / [[decan]]s
-24 hours in a day = 2·12 = 4·6 = 6·4 = 8·3 hours 𒀯 see ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg)
-24 hours in a day = 2·12 [[zodiac]]s
+# 36 [[decan]]s = 3·12 [[zodiac]] [[𒀯]]  
+36 decans à 10 tens 天 [[day]]s OR  
+10 [[month]] à 36 days / [[decan]]s  
+24 hours in a day = 2·12 = 4·6 = 6·4 = 8·3 hours 𒀯 see ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg)  
+24 hours in a day = 2·12 [[zodiac]]s  
 
-# sun
+# sun  
 𓇳 ☉ ☀ ☼ 🌞  
 ☀ gün "sun" > کون kün кун kun "day"  
 
@@ -87,7 +87,7 @@ The n of døgn, din was (wrongfully) analyzed as plural and thus removed to day,
 𓏏 𓋁 𓏮 | sunrise | •turk सूर्योदय sūryoday  
 
 
-# today
+# today  
 Welsh heddyw heute hodie hoc-diem hindag vandage, vandaag i dag, idag  
 дьньсь dĭnĭsĭ днес dnes дне́ска dnéska  
 tänään  
@@ -98,4 +98,4 @@ tänään
 сёння sjónnja šiandien  
 今天  
 
-day 	dives	dyes	devo!	🗸🗸	рӯз 	দিন din 
+day 	dives	dyes	devo!	🗸🗸	рӯз 	দিন din  

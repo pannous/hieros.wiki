@@ -1,2 +1,2 @@
-[[𓄚]]𓈖 [[zodiac]]
-󳺹𓈖 see [[decan]]
+[[𓄚]]𓈖 [[zodiac]]  
+󳺹𓈖 see [[decan]]  

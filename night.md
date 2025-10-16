@@ -1,9 +1,9 @@
 ![](https://private-user-images.githubusercontent.com/516118/354886919-6584e3ab-5574-4018-a4cf-6c21ef338f36.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjI3NTk4NjUsIm5iZiI6MTcyMjc1OTU2NSwicGF0aCI6Ii81MTYxMTgvMzU0ODg2OTE5LTY1ODRlM2FiLTU1NzQtNDAxOC1hNGNmLTZjMjFlZjMzOGYzNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwODA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDgwNFQwODE5MjVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wZDRiYzZjNmE2MTZjY2MxOGEzYjY0MzYxOThlZmM3NzExZGVmYzdmOTgzMGExOGNlMDgwMGYwMjRmNzE2NTM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.ogoQxZ1HdOZd463MPb_V7wnOqHW4tBmTuFLEHxA_ypQ) 🝯  
 
-𒈪 ≈ 𓇯·𒐍 ≈ 𓇯·𓐁 ≈ 𓇲 ≈ 𓇰 ≈ N.8 ≈ Nacht / night vs 𓋣 𓋤 𓋥 radiance
+𒈪 ≈ 𓇯·𒐍 ≈ 𓇯·𓐁 ≈ 𓇲 ≈ 𓇰 ≈ N.8 ≈ Nacht / night vs 𓋣 𓋤 𓋥 radiance  
 ![](https://private-user-images.githubusercontent.com/516118/354886919-6584e3ab-5574-4018-a4cf-6c21ef338f36.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjI3NTk4NjUsIm5iZiI6MTcyMjc1OTU2NSwicGF0aCI6Ii81MTYxMTgvMzU0ODg2OTE5LTY1ODRlM2FiLTU1NzQtNDAxOC1hNGNmLTZjMjFlZjMzOGYzNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwODA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDgwNFQwODE5MjVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wZDRiYzZjNmE2MTZjY2MxOGEzYjY0MzYxOThlZmM3NzExZGVmYzdmOTgzMGExOGNlMDgwMGYwMjRmNzE2NTM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.ogoQxZ1HdOZd463MPb_V7wnOqHW4tBmTuFLEHxA_ypQ)  
 
-𓋦𓋥𓋮𓋯𓋲
+𓋦𓋥𓋮𓋯𓋲  
 
 𒈿 NA2, NU2 √nieder lie (down) 𒀩 ALAN  
 
@@ -20,7 +20,7 @@
 𓎡𓎡𓇰 ⇔ čʰəɑz חשך חושך khóshekh  חֹשֶׁךְ “dark”  
 𓎡𓎡𓇰 kʼamm-a  
 
-𓎼 𓈖 𓄡 𓏏 𓇼 | star | •günϧẖatra नक्षत्र nakṣatra [[night]] child/servant/ruler
+𓎼 𓈖 𓄡 𓏏 𓇼 | star | •günϧẖatra नक्षत्र nakṣatra [[night]] child/servant/ruler  
 
 𒈪 MI µnight µnegro [[𒍼]] GIG •ǦIG sick night  
 
@@ -89,7 +89,7 @@ dare = dark night @ Hausa
 𓎛 𓈖 𓏌 𓏏 𓁐 | mistress | •conute  
 
 
-# Lila late ¬light
+# Lila late ¬light  
 Akkadian: 𒆥𒋝 (liliātu)  
 Amharic: ሌት (let), ሌሊት (lelit)  
 Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)  
@@ -110,12 +110,12 @@ Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)
 𓈖 𓎡 𓂺 | copulate | niquer FR +++  
 
 
-𓅓 𓏠 𓈖 𓇳 𓏏 | daily | 毎日の : まいにちの mainichi no … 𓈖 𓇳 𓏏 নিতে nite ≠ 每 night
-𓅓 𓏠 𓈖 𓇳 𓏏 | daily | рӯзмарра rüzmarra ≈ 𓇳 𓏏 ruts-maniana <> 𓅓 𓏠 𓈖 𓇳 morning
+𓅓 𓏠 𓈖 𓇳 𓏏 | daily | 毎日の : まいにちの mainichi no … 𓈖 𓇳 𓏏 নিতে nite ≠ 每 night  
+𓅓 𓏠 𓈖 𓇳 𓏏 | daily | рӯзмарра rüzmarra ≈ 𓇳 𓏏 ruts-maniana ⇔ 𓅓 𓏠 𓈖 𓇳 morning  
 
-𒉎𒋼 ni₂teĝ₃ "fear" @ night
-𒉎𒊑 ni₂RI 𓈖 𓂋 𓅱 𓆂 𓂡 𓏥  нгэлэ- ŋele- @ Manchuria 
-𒉆𒋼 nam-te 
+𒉎𒋼 ni₂teĝ₃ "fear" @ night  
+𒉎𒊑 ni₂RI 𓈖 𓂋 𓅱 𓆂 𓂡 𓏥  нгэлэ- ŋele- @ Manchuria  
+𒉆𒋼 nam-te  
 
-ⲛⲕⲟⲧ , ⲉⲛⲕⲟⲧ        sleep,lie down,lie
-ⲛⲉϩⲥⲓ       vi.to awake, arise; vt waken, raise up
+ⲛⲕⲟⲧ , ⲉⲛⲕⲟⲧ        sleep,lie down,lie  
+ⲛⲉϩⲥⲓ       vi.to awake, arise; vt waken, raise up  

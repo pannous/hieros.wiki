@@ -1,4 +1,4 @@
-[𓄝](𓄝)  shot shoot #stA  𓄛
+[𓄝](𓄝)  shot shoot #stA  𓄛  
 
 𓋴 𓄝 𓏏 𓏏 𓁐 Satis (goddess)  
 𓋴 𓄝 𓏏 𓌕 𓂡 shoot  

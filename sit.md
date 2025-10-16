@@ -1,6 +1,6 @@
-[[𓀻]] 𓀼 𓁖 𓀻𓊃𓊃 𓈙𓊪𓋴𓋴𓀻𓏥  𔒔
+[[𓀻]] 𓀼 𓁖 𓀻𓊃𓊃 𓈙𓊪𓋴𓋴𓀻𓏥  𔒔  
 
-sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop <> [[separate]] butaca বসা bośa יָשַׁב << 𐎊𐎘𐎁 yṯb
+sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop ⇔ [[separate]] butaca বসা bośa יָשַׁב << 𐎊𐎘𐎁 yṯb  
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] 𓈞 𓋴 𓏏 𓁑 preside related megaroots  
 
 𓈋 saddle [[𒆳]] šat 𓈉  #ḫst #ḫasata ה.saddle 𒐼𒁕𒀀 sa-da-aˡ "mountains"  
@@ -17,7 +17,7 @@ sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop <> [[separate]] buta
 
 ⲥⲏⲟⲩⲧ make to sit, seat  
 
-𓃀 𓂓 𓏏 𓁑 ብእሲት    bəʾəsit Braut / Begattin 
+𓃀 𓂓 𓏏 𓁑 ብእሲት    bəʾəsit Braut / Begattin  
 𓈞 𓋴 𓏏 𓁑  ብእሲት    bəʾəsit Braut /  
 
 𒀀𒅆𒁍𒋾 a-ši-bu-ti ass-bottom ( 𒌷𒆰𒇷𒅎𒈨)  
@@ -30,7 +30,7 @@ sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop <> [[separate]] buta
 
 𓈞 𓋴 𓀔 | sit |  
 𓈞 𓋴 𓏏 𓀔 | site | orthography in Allen  
-𓈖 𓄓 𓏏 𓎼 | seat, throne | <> सिंहासन sinhāsan nider/hin.setzen <>  ບັນລັງ ban lang
+𓈖 𓄓 𓏏 𓎼 | seat, throne | ⇔ सिंहासन sinhāsan nider/hin.setzen ⇔  ບັນລັງ ban lang  
 𓎛 [[𓈞]] 𓋴 [[𓀉]] hinsetzen זיצן هنیشتن hëništen نشستن nešastan  նստել n[stel](stell)  
 𓎛 𓆑 𓂧 𓀉 hinsetzen ⇔ هنیشتن hëništen حنش ħanaš(ter) [[𓆙]]  
 𓎛 𓆑 𓂧 𓀉 قعد gaʿad seat sofaᵗ יָשַׁב  
@@ -132,5 +132,5 @@ OE sik settled down, established: si-ik es faßte Fuß (?).
 
 𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | (collective n.) foreigners | परदेशी pardeśī.tan  
 
-# seed
-𒃻 šá Saat seed in 𒃻𒆥 šáᵗkin 𐍃𐌰𐍄𐌾𐌰𐌽 setzen : (who)put <> Šabaṭu [[sit]] 
+# seed  
+𒃻 šá Saat seed in 𒃻𒆥 šáᵗkin 𐍃𐌰𐍄𐌾𐌰𐌽 setzen : (who)put ⇔ Šabaṭu [[sit]]  

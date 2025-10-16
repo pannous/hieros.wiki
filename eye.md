@@ -1,7 +1,7 @@
-𓁹 𓁺 𓁻 𓁼 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅 vs 󴑂 
+𓁹 𓁺 𓁻 𓁼 𓂀 𓂁 𓂂 𓂃 𓂄 𓂆 𓂇 𓂅 vs 󴑂  
 󲀅 󲏓 󲃧 󲍘 󲊚 󲈟 󲀇 󲈓 󲃦 𐙀 𐁙 !  
 
-𓂝 𓈖 𓁹 | eyeⁿ | عيون ayn עין ʿáyin עינא 眼 yǎn 
+𓂝 𓈖 𓁹 | eyeⁿ | عيون ayn עין ʿáyin עינא 眼 yǎn  
 
 [[𓁹]] aja- (to make) [Hittite aia-]  
 [[𓁹]] ⲙⲟⲛⲕ ⲙⲁⲛⲕ- [[make]]  
@@ -60,6 +60,6 @@ kuck PIE √kʷeḱ- “to see, look” چشم čáćšma eye / sight  चाक
 𒄿𒄢 i-gul iqūl 𓁹 ыкылас ıkılas ئاگاداری agadarî Acht(ung) игътибар iğtibar  
 𒄿𒄢 pay attention  
 
-仰 yǎng EYENg	look up	
+仰 yǎng EYENg	look up  
 
 Vega eye of Eagle(≈Swan) polar star 12000 BC!  

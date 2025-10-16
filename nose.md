@@ -11,8 +11,8 @@
 𓋴 𓈖 𓂉 𓀁 | smell | sense  
 𓋴 𓈖 𓂉 𓀁 | kiss | [[Ge]]nasel [[causative]]  
 
-𓂉 𓈖 𓏏 ≈ 𓋴 𓈖 𓏏 snout ≈ 𓏘 𓈖 𓏏 ≈ 𓏃 𓈖 𓏏 #khentu [[decan]]
-𓂉 𓈖 𓏏 ≈ 𓂉 #fnḏ [[front]] ≈ 𓏃 𓈖 𓏏 in [[decan]]s
+𓂉 𓈖 𓏏 ≈ 𓋴 𓈖 𓏏 snout ≈ 𓏘 𓈖 𓏏 ≈ 𓏃 𓈖 𓏏 #khentu [[decan]]  
+𓂉 𓈖 𓏏 ≈ 𓂉 #fnḏ [[front]] ≈ 𓏃 𓈖 𓏏 in [[decan]]s  
 
 𒉆 SÍN @ snout noƒe @ 𓃟 ? :  
 𒉆 SIM 𒋛𒅎 si-im  "smell, sniff"  
@@ -53,7 +53,7 @@ kiss my feet
 𒅯 KIR₁₄sim خَشَم ḵašam "nose"  
 
 
-# nupsi nuppel nubbel
+# nupsi nuppel nubbel  
 𒀮𒉺𒋗 	nap-pa-šu > nupsi > nose  
 𒀮𒉺𒋗 	air hole, venthole of an oven  
 

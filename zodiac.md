@@ -1,4 +1,4 @@
-# 𒀯 zodiac 12 à 3 = 36 [[decan]]s
+# 𒀯 zodiac 12 à 3 = 36 [[decan]]s  
 
 Constellations of [[Star]]s on Path of the Moon 𒀭𒀭 Anu !  
 
@@ -8,22 +8,22 @@ Constellations of [[Star]]s on Path of the Moon 𒀭𒀭 Anu !
 
 [Dendera_zodiac](https://en.wikipedia.org/wiki/Dendera_zodiac)  
 [dendera ceiling](https://josemariabarrera.com/dendera/)  
-![Dendera_zodiac](https://i.etsystatic.com/21959470/r/il/2ec8a7/2174897836/il_1588xN.2174897836_5cfy.jpg) 8 / 12 hours 4 ♀ + 4(·2) ♂ 𓅃
+![Dendera_zodiac](https://i.etsystatic.com/21959470/r/il/2ec8a7/2174897836/il_1588xN.2174897836_5cfy.jpg) 8 / 12 hours 4 ♀ + 4(·2) ♂ 𓅃  
 ![Dendera_zodiac BW](https://i.pinimg.com/originals/b9/24/53/b92453c6c7eb044dd2e57e435cbc977c.jpg)  
 ![Constellation Map](https://skymaps.com/store/posters/Constellation-Night-Sky-Star-Map-Wall-Decal-large.jpg)  
 
-𓅡 𓎡 𓏏 𓏲 𓏥  | decans | #bꜣktw > weeks à 10 days ( 10 * 36 = 360 ) decades "workers"
+𓅡 𓎡 𓏏 𓏲 𓏥  | decans | #bꜣktw > weeks à 10 days ( 10 * 36 = 360 ) decades "workers"  
 
-36 ten-day "weeks" [[decan]]s !
+36 ten-day "weeks" [[decan]]s !  
 36 figures representing the 36 asterisms used to track both the  
 36 forty-minute "hours" that divided the Egyptian night, as well as the  
 
-The Dendera [[Zodiac]] (late 1st century BCE), an famous carved celestial diagram, includes the 12 zodiac signs but also depicts the 36 decan figures arranged around the outer ring 
+The Dendera [[Zodiac]] (late 1st century BCE), an famous carved celestial diagram, includes the 12 zodiac signs but also depicts the 36 decan figures arranged around the outer ring  
 
 
-48 constellations listed by the 2nd-century astronomer Ptolemy. 
+48 constellations listed by the 2nd-century astronomer Ptolemy.  
 
-72 (double) decans in Esna temple texts see [[Voynich]] for northern souther [[zodiac]]s
+72 (double) decans in Esna temple texts see [[Voynich]] for northern souther [[zodiac]]s  
 
 
 
@@ -35,16 +35,16 @@ Greco-Roman iconographic forms as their familiar counterparts
 
 There is no clear connection between early [[alphabet]]s such as [[Halaham]] and  
 3 * 9 = 27 Zodiacs as in https://en.wikipedia.org/wiki/Nakshatra  
-4 * 7 = 2 * 14 = [[28]] Sidereal month days(?)
-[[28]] ___  in [[Voynich]] https://www.voynichese.com/#/f69v/672 
+4 * 7 = 2 * 14 = [[28]] Sidereal month days(?)  
+[[28]] ___  in [[Voynich]] https://www.voynichese.com/#/f69v/672  
 
 Egyptian |  Dendera | Western | Astrological Signs  
 ---------|---------|---------|-----  
 ♈ Osiris 	| Ram & 2 shepherds! | Aries | 󳔏󳔞󳒁󳌨󳙶 & Triangulum  
-♉ Amun-Ra | Bull |	Taurus | + Orion 󳉙 Ferryman Auriga   
-♊ Seth 	| Twins | Gemini | including gallus rooster 󳙝  Seth < 𓄊 𓋴 𓏏 > #wst /  #wsrt
+♉ Amun-Ra | Bull |	Taurus | + Orion 󳉙 Ferryman Auriga  
+♊ Seth 	| Twins | Gemini | including gallus rooster 󳙝  Seth < 𓄊 𓋴 𓏏 > #wst /  #wsrt  
 ♋ Bastet | Crab |	Cancer  | crib 𓐍 𓊪 𓈙 𓄗  
-♌ Anubis | Lion |	Leo | on Hydra (water snake / sledge) 𓈖 𓋴 𓂋 𓃭 𓅱  nsrw Regulus!
+♌ Anubis | Lion |	Leo | on Hydra (water snake / sledge) 𓈖 𓋴 𓂋 𓃭 𓅱  nsrw Regulus!  
 ♍ Thoth | Plow-man 󳄿·󳙑/󳙝 | Virgo | Lady with __ + Anubis? + Raven  
 ♎ Geb 	| Scales 󳊜𓍝 | Libra | (Lion 2) 󳢐 𒂟 ṢÂB ≈ Geb  
 ♏ Mut 	| Scorpion | Scorpio  
@@ -84,9 +84,9 @@ similarities of unfamiliar iconology with the three surviving tablets of a Seleu
 "a complete copy of the Mesopotamian zodiac"  
 
 Greek ≈ Babylonian zodiac tradition  
-ˢAries 	♈ 	𒀯𒇽𒂠𒂷 mul.lu₂-hun-ga₂ "hireling" 𒂠𒂷 ŠE₃ga₂ Ziege 𒇻 LU Sheep(hard) 𓏠𓈖𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ
+ˢAries 	♈ 	𒀯𒇽𒂠𒂷 mul.lu₂-hun-ga₂ "hireling" 𒂠𒂷 ŠE₃ga₂ Ziege 𒇻 LU Sheep(hard) 𓏠𓈖𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ  
 Taurus 	♉ 	𒀯𒄞𒀭𒈾 mul.gu4-an-na  "Bull of Heaven"  
-Gemini 	♊ 	𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.Gal²(minᶥ) "Great Twins"  🐓 gallus 𓅪 𓅫 𓅨 𓅩 🕊 𓅳 𓅷?
+Gemini 	♊ 	𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.Gal²(minᶥ) "Great Twins"  🐓 gallus 𓅪 𓅫 𓅨 𓅩 🕊 𓅳 𓅷?  
 Cancer 	♋ 	𒀯𒀀𒇻 mul.a-lu  "Crab" 𒀀𒇻 bu₄ra ≈ portán 𒀀𒇻 bu₄ra 𑜆𑜥 pū ปู הrapu 𓃵  
 Leo 	 	♌ 	𒀯𒌨𒄖𒆷 mul.ur-gu-la "Great Lion" 𓂋 𓏲 𓃭 Regulus! 𓃬 𐀩- 𐀺 re-wo  
 Virgo 	♍ 	𒀯𒀳 mul.absin 𒀳 ᶠURU "Furrow" @ Virgo ≈ vereǧo ≈ 𒀳 ᵛerešu₄ 𓍁𓌹𓌞  
@@ -95,11 +95,11 @@ Scorpius 	♏ 𒀯𒄈𒋰 ˢĝir₂bi #Zuqaqīpu •Zuqarpīu 𓋴 𓂋 𓈎 �
 Sagittarius ♐		𒀯𒉺𒉈𒂵 mul.pa.bil.ga "Anchestor" Pabilsag Anzu-bird 𓅃𓋹𓈖𓐍 •SankhiTirᵘˢ 𒋾  
 Capricorn 	♑ 	𒀯𒋦𒈧𒄩 mul.suhur-maš₂-ku₆ "mystical Goat-fish" 𓆛𓃶 Algedi  
 Aquarius 		♒ 	𒀯𒄖𒆷 mul.gu-la "Great One" 𒄖 ᴬGUʳᵃ Aquarius ᴬgu-la Eagle  
-Pisces 			♓ 	𒀯𒉆𒄷𒈤  mul.sim-mušen.MAḪᴬ "Great Swallowˢ" Dove Tails 𓅨  ♓ vs ♊
+Pisces 			♓ 	𒀯𒉆𒄷𒈤  mul.sim-mušen.MAḪᴬ "Great Swallowˢ" Dove Tails 𓅨  ♓ vs ♊  
 
 Each zodiac constellation corresponded to one [[month]] 𒀯𒀳 ᶠURU being the first 𒌚𒁈 ( now 6th!)  
 
-# Three Paths
+# Three Paths  
 Constellations in Sumer were collections of 3 stars 𒀯 in three bands  
 See Dendera inner & outer circle  
 Three paths of the gods  
@@ -113,7 +113,7 @@ Noteable differentiations:
 ♍ Virgin ≈ 1/Furrow   chaste ≈ 1/𓌹  
 ♓ ≈ 𓆛𓆜 ≈ 1/𓅨𓅩  
 
-# Variants
+# Variants  
 𒀯𒈦𒈫 maš₂min ≈ ᵐᵃĝemin GeMini  
 𒀯𒈦𒌋𒌋 attested as 𒀭𒈫𒀀𒁉 "Twin Gods"  
 𒀯𒈦𒋰 Gemini Tab≈Doubles Tabin≈Twinˢ  
@@ -132,9 +132,9 @@ Noteable differentiations:
 𒀸 𒂟 sig₅ Ζυγόν Zugón 𓍝 "Libra" 𒂟 ζυγαριά zygariá scales  #RIN₂ erin9  
 
 𒀯𒆲𒎌 KUN.MEŠ "The Tails" (of Swallow / Pisces )  
-𒀯𒍦𒈨 ZIB.ME zibbātu or zibbāt sinūnūtu -''-  "Zwitter" 2
+𒀯𒍦𒈨 ZIB.ME zibbātu or zibbāt sinūnūtu -''-  "Zwitter" 2  
 
-# Outside the big 12
+# Outside the big 12  
 (extra cosmic equator)  
 
 ![Babylonian Celestial Globe](https://upload.wikimedia.org/wikipedia/commons/d/d1/Babylonian_Celestial_Map.png)  
@@ -156,7 +156,7 @@ Seth 	| Twins | Gemini | including gallus rooster 󳙝
 
 𒈦𒈦𒃻𒉺𒇻  			MAŠ.MAŠ-ša₂-SIPA   					γ Geminorum  
 
-𒀯 𒉺𒇻 𒍣 𒀭𒈾 ≈ 𒉺𒁳-𒀭	 rêu-AN ≈ Orion "Sky Shepherd" 󳉙@Dendera 
+𒀯 𒉺𒇻 𒍣 𒀭𒈾 ≈ 𒉺𒁳-𒀭	 rêu-AN ≈ Orion "Sky Shepherd" 󳉙@Dendera  
 𒀯 𒉺𒇻 𒍣 𒀭𒈾 	SIPA.ZI.AN.NA "The Loyal Shepherd of Heaven"  
 𒀯 𒉺𒇻 𒍣 𒀭𒈾 	SIPA.ZI.AN.NA šitaddaru or šidallu  
 
@@ -183,7 +183,7 @@ Sirius at bow and arrow:
 𒀯𒋾 TIʳ & 𒀯𒉼 tir₅ ≈ 𓅂 tywʳ ≈ Sirius ≈ 𓅃𓇅 ᵗHorus  
 
 
-# Notes
+# Notes  
 Lamma "zodiac" vs  
 Lamma "She-Goat" 𒇻 LUᵐ Lamm Λ  
 
@@ -194,8 +194,8 @@ Canis (Major/Minor) as Cow on Boat 󳧀 shifted left vs Taurus!
 
 Hydra = WasserSchlange = "The Snake" ≠ Serpeus (shifted far left)  
 Below Lion & Hydra invisible to us:  
-Hydra ≈ 𓋴 𓃀 𓄜 𓇼 <> 𓋴 𓄜 𓃀 𓆓 𓏏 serpent @ [[decan]] below lion ☑
-NinMah  𒀭𒊩𒈤  <> 𓈖 𓋴 𓂋 𓃭 𓅱 
+Hydra ≈ 𓋴 𓃀 𓄜 𓇼 ⇔ 𓋴 𓄜 𓃀 𓆓 𓏏 serpent @ [[decan]] below lion ☑  
+NinMah  𒀭𒊩𒈤  ⇔ 𓈖 𓋴 𓂋 𓃭 𓅱  
 Numushda 𒀭𒉡𒈲𒁕 󳋑 ≠  
 Zababab ≈ 󳋑 󳋙 Schlangenträger Ophiuchus  
 Zababab ≠ الزبن “Al-Zubān” “claws” 1.	Acubens (α Cancri)  
@@ -259,7 +259,7 @@ Eagle = Aquila AND Swan !
  synchronize water clocks with constellations passing through the meridian.  
 "hour stars" listed in Hipparchus' commentary  
 
-# 12000 BC
+# 12000 BC  
 Vega, the brightest star in summer replaced Deneb in Swan (old Eagle) as polar star! This might have had quite an impact on the perception of the world! Eagle hovering in the center  
 Vega wāqi' (Arabic: واقع) "falling" or "landing" via  
 an-nasr al-wāqi' (Arabic: النّسر الْواقع), "the falling eagle"  
@@ -389,7 +389,7 @@ Scorpio 𓆫 𒀯𒄈𒋰 Zuqaqīpu •Zuqarpīu Scorpio 𓋴 𓂋 𓈎 𓏏 �
 
 
 
-### Other Zodiacs
+### Other Zodiacs  
 
 The stars in Perseus are often named based on their positions within the constellation or their association with the mythological figure of Perseus and his defeat of the Gorgon Medusa. The mix of Arabic and Latin origins highlights the cross-cultural exchange in the history of astronomy.  
 
@@ -413,21 +413,21 @@ Sadalbari (μ Pegasi "Sadalbari" "سعد البرع" Sa‘d al-Birā‘ "luck of
 Alpherg (η Piscium, part of Pegasus Though technically belonging to the constellation Pisces, Alpherg is often associated with Pegasus due to its location. "الفرغ" (al-Fargh) "emptying (of the water jar)"  
 𒋼𒆳𒃻𒄙𒉡𒉡 	 	MUL₂-KUR-ša₂-DUR-nu-nu	η Piscium  
 
-## Swan
+## Swan  
 1.	Deneb (α Cygni) ذنب dhanab “tail” (of the swan)  
 2.	Albireo (β Cygni) Beak of the bird (corrupted from Arabic المنقار al-minqār “Beak”)  
 3.	Sadr (γ Cygni) صدر ṣadr “chest” (of the swan)  
 4.	Gienah (ε Cygni) الجناح al-janāḥ “Wing” (of the swan)  
 5.	Fawaris (δ Cygni) الفوارس al-fawāris “Riders” (possibly referring to the stars as riders on the swan)  
 
-## Eagle
+## Eagle  
 1.	Altair (α Aquilae) النسر الطائر al-naṣr al-ṭāʾir “Flying eagle”  
 2.	Alshain (β Aquilae) الشاهين al-shāhīn “Falcon”  
 3.	Tarazed (γ Aquilae) الشاهين tarāzi(d) “Balance” (or “Scales”)  
 4.	Deneb el Okab (δ Aquilae) ذنب العقاب dhanab al-ʿuqāb “tail of the eagle”  
 5.	Al Thalimain (ι Aquilae) الثالمين al-thālmain “Two ostriches”  
 
-## Draco
+## Draco  
 1.	Thuban (α Draconis) الثعبان al-thuʿbān “Serpent”  
 2.	Rastaban (β Draconis) رأس الثعبان raʾs al-thuʿbān “head of the serpent”  
 3.	Eltanin (γ Draconis) التنين al-tinnīn “Dragon”  
@@ -435,7 +435,7 @@ Alpherg (η Piscium, part of Pegasus Though technically belonging to the constel
 5.	Etamin (η Draconis) التنين al-tinnīn “Dragon” (alternative spelling of Eltanin)  
 6.	Aldib (ι Draconis) الذنب al-dhībb “Wolf” (or “Hyena”)  
 
-## Cassiopeia
+## Cassiopeia  
 Cassiopeia ⇔ 󳗫 󳗬 󳗭 󳗮 󳗯 󳗰 󳗱 󳙫 󳙬 󳙽  
 Cassiopeia was a whole lady:  
 “Κασσι” (Kassi): "?"  
@@ -445,7 +445,7 @@ Ruchbah (δ Cassiopeiae): “rukbah”  “knee”
 Segin (ε Cassiopeiae): "?"  
 Caph (β Cassiopeiae): From the Arabic “kaf”  “palm”  ⇔  
 
-## Cepheus
+## Cepheus  
 Cepheus wife Cassiopeia, son Andromeda  
 󳊚 󳈍 Cephei ≈ Schäfer @ Dendera ( ≠ 󳈎 󳈌 )  
 1.	Alderamin (α Cephei: “الذراع اليمين” (al-dhirā‘ al-yamīn) “Right arm.”  Cepheus depicted as a king with his arm outstretched.  
@@ -453,8 +453,8 @@ Cepheus wife Cassiopeia, son Andromeda
 3.	Errai (γ Cephei: “Alrai” or “Er Rai” “الرأي” (al-ra‘ī) “Shepherd ”  
 
 
-# Auriga "Fuhrmann"
-figure is depicted holding a goat (Capella) and its kids (the Haedi, stars ζ and η Aurigae).
+# Auriga "Fuhrmann"  
+figure is depicted holding a goat (Capella) and its kids (the Haedi, stars ζ and η Aurigae).  
 𓄚 Aurigae once was she-goat: < Camelopardalis vs Aries on other side of Taurus  
 1.	Capella (α Aurigae: “Capella” is Latin for “little she-goat.” This star represents the goat Amalthea who nursed the infant Zeus in Greek mythology. Capella is one of the brightest stars in the night sky.  
 4.	Elnath (γ Aurigae, also known as β Tauri: “Elnath” “النطح” (al-natḥ) “Butting” "nudge" referring to a goat’s horn. Elnath is also part of the Taurus constellation, representing the tip of one of the bull’s horns.  
@@ -479,14 +479,14 @@ Adid Australis (ο Persei "Adid Australis" (الدابرة) "southern one"
 
 
 
-## Ursa Minor / Kleiner Wagen
+## Ursa Minor / Kleiner Wagen  
 Pherkad γ UMi:  "فركاد" (Farqad) "die Kälber" Ferse see Phecda  
 Polaris α UMi: "stella polaris" "Polarstern"  
 Kochab β UMi:  al-Kawkab "Star"  
 Yildun δ UMi: Vom türkischen "Yıldız" "Stern"  
 Il Don = AN  
 
-## Ursa Major / Großer Wagen
+## Ursa Major / Großer Wagen  
 Dubhe α UMa:  "ظهر الدب الأكبر" (Ẓahr ad-Dubb al-Akbar) "Rücken des großen Bären"  
 Merak β UMa: "المراق" (al-Maraq) "Lenden des Bären"  
 Phecda γ UMa:   "فخذ الدب الأكبر" (Fakhidh ad-Dubb al-Akbar), "Oberschenkel des großen Bären"  
@@ -496,42 +496,42 @@ Megrez δ UMa:  "المغرز" (al-Maghriz) "Wurzel" oder "Basis" (vom Schwanz)
 Alkaid η UMa:  "قاعدة  " Al Qā‘idat Base  
 
 
-𒀀𒃷 A.GÀN "acre" "The Field"
-	•	In Babylonian astronomy, the term LU.HUN.GA or the field (Akkadian: šēru) sometimes designates the region of the sky associated with Pisces, particularly as part of the broader Anunitum constellation, which included Pisces and adjacent stars.
-	•	The Sumerian term A.GÀN (literally “field”) may also have applied to this region.
+𒀀𒃷 A.GÀN "acre" "The Field"  
+	•	In Babylonian astronomy, the term LU.HUN.GA or the field (Akkadian: šēru) sometimes designates the region of the sky associated with Pisces, particularly as part of the broader Anunitum constellation, which included Pisces and adjacent stars.  
+	•	The Sumerian term A.GÀN (literally “field”) may also have applied to this region.  
 
-# Pleiades 𒀯𒀯
-𒀯𒀯 MULₓMULₓ "Multitude”
-𒀖𒀖 ÁB.ÁB "Plenty" Pleiades
-𒀖 Phal in [[𓃾]] α al’phal : the bull < 𒁍 púʳ פר "bull" 
-𒀖 •Pol in 𒀖𒀖 ÁB.ÁB "Poly/Plenty" Pleiades @ 𓃒 Taurus
-𓆼𓆼𓆼𓄟 Mille.mes ≈ 𒀯𒀯 MULₓMULₓ <> Millions 1000×1000
-𓆼𓆼𓆼𓄟 Khau.mes כִּימָה kîmâ <> 𒀯𒎌 "Myriads" 𒀯𒀯 Pleiades 昴宿 Mǎoxiù @ 𓃒 cow / tauʳcent 10×1000 
-󳼝𓄟 कृतिका kṛtikāᵐ Kartika Crapetas … 七姊妹星团 cat1 zi2 mui5  Tiyānquiztli
-𓆼 कृत् kṛt cut in 1000 pieces <> 7 seven ≈ severe / sept separate
-
-
-12 + 1 aligned [Egyptian constellations](https://aea.physics.mcmaster.ca/index.php/en/database/constellations?view=article&id=246) in groups of [[decan]]s
-
-♋♌	⭤	𓎡𓈖𓅓𓏏	#knmt	 animal/bird  𓆉𓆉𓃬𓃵𓅐 𓂋𓏲𓃭 Regulus 𓈖𓋴𓂋𓃭𓅱  𒌚𒁈 Nisānu  "Beginning" ☑
-ø♍	⭤	𓍒𓂝𓏏	ḏꜣt	  <>  𓍑 𓏏 𓊌 𓅭 | crane 𓅣 ≈ 𓅞 ḏꜣt ≈ Thoth 󳙝≈󳄿·󳙑 Plow-man ☑
-♍♎	⭤	𓍿𓌳𓏏	ṯmꜣt	 <> 𓂧 𓌳 𓏏 𓆃 | wing ≈ Virgin ≈ Wagen 󳊜𓍝𓋬 [[maat]]  ☑
-♎♏	⭤	𓅰𓈙 𓃀𓂓𓏏	wšt bkꜣt	 <> “Pregnant Twins” ? <> provide water fowl 𓈙𓂓𓃀𓆫 ≈ Scorpion 𒄈
-♏♐	⭤	𓏃𓈖𓏏𓏏	ḫnt / khntt	 | "Hunter/Kanut"? <> 󳌥 crew, guides, wranglers(press?)
-♐♑	⭤	𓐪𓐪𓏏	ḳdty, spty	  ^^"ḫnwy" (fish or reeds) vs 𓐪𓂧𓏌 Potter?! <> Capricorn:
-♑♒	⭤	𓋴𓅓𓂧𓏯&𓊃𓂋𓏏𓃝	#smd & srt	 horn?caprid 𓊃 𓂋 𓃝 خروف xarūf κριός kriós Capricorn
-♒♓	⭤	𓅜𓅜 & 𓅡𓅡	ꜣḫwy bꜣwy	 "ache & psyche" (spirits & souls) nous & psyche ≈ pisces <> Fisher:
-♓♈	⭤	𓏃𓈖 	ḫn	 <>𓎸𓃝 Khnum Khnemu "Divine Potter" :
-♈♉	⭤	𓐪𓂧𓏌	#ḳd	 #Qed קַדָּר kádar / 𓐪𓐍𓂧 𐌺𐌰𐍃𐌾𐌰 خَزَّاف “Potter”  <> 𓆼𓆼𓆼 cenTaurus!
-♉♊	⭤	𓃅𓇼󳹖	Orion #sꜣḥʳ	 Svahrᶥ  <> 𓋴 𓐟 𓄿 𓎛 𓃃 𓏜 špička = 𓌟 ≈ 󳛿 󴔿 ☑ <> Sirius
-♊♋	⭤	𓋴𓊪𓂧𓏏𓇮	Sopdet	Sothis, Sirius Spitze – “Goddess of Flood/Inundation” (heliacal rise)
-13: ♋♌	𓄛𓅱	•Tiere 	<> 𓆉𓆉 turtles & 𓈖𓋴𓂋𓃭𓅱
-∑ 12 "outer" diagonal zodiacs
-
-https://aea.physics.mcmaster.ca/index.php/en/database/constellations?view=article&id=246
-
-Sirius Ferryman <> Aurora NE / Argo Navis SW
+# Pleiades 𒀯𒀯  
+𒀯𒀯 MULₓMULₓ "Multitude”  
+𒀖𒀖 ÁB.ÁB "Plenty" Pleiades  
+𒀖 Phal in [[𓃾]] α al’phal : the bull < 𒁍 púʳ פר "bull"  
+𒀖 •Pol in 𒀖𒀖 ÁB.ÁB "Poly/Plenty" Pleiades @ 𓃒 Taurus  
+𓆼𓆼𓆼𓄟 Mille.mes ≈ 𒀯𒀯 MULₓMULₓ ⇔ Millions 1000×1000  
+𓆼𓆼𓆼𓄟 Khau.mes כִּימָה kîmâ ⇔ 𒀯𒎌 "Myriads" 𒀯𒀯 Pleiades 昴宿 Mǎoxiù @ 𓃒 cow / tauʳcent 10×1000  
+󳼝𓄟 कृतिका kṛtikāᵐ Kartika Crapetas … 七姊妹星团 cat1 zi2 mui5  Tiyānquiztli  
+𓆼 कृत् kṛt cut in 1000 pieces ⇔ 7 seven ≈ severe / sept separate  
 
 
-⚠️ Zodiacs and [[Month]] names diverge quickly ⚠️
-⚠️ Anchored at sun / moon / stars ?
+12 + 1 aligned [Egyptian constellations](https://aea.physics.mcmaster.ca/index.php/en/database/constellations?view=article&id=246) in groups of [[decan]]s  
+
+♋♌	⭤	𓎡𓈖𓅓𓏏	#knmt	 animal/bird  𓆉𓆉𓃬𓃵𓅐 𓂋𓏲𓃭 Regulus 𓈖𓋴𓂋𓃭𓅱  𒌚𒁈 Nisānu  "Beginning" ☑  
+ø♍	⭤	𓍒𓂝𓏏	ḏꜣt	  ⇔  𓍑 𓏏 𓊌 𓅭 | crane 𓅣 ≈ 𓅞 ḏꜣt ≈ Thoth 󳙝≈󳄿·󳙑 Plow-man ☑  
+♍♎	⭤	𓍿𓌳𓏏	ṯmꜣt	 ⇔ 𓂧 𓌳 𓏏 𓆃 | wing ≈ Virgin ≈ Wagen 󳊜𓍝𓋬 [[maat]]  ☑  
+♎♏	⭤	𓅰𓈙 𓃀𓂓𓏏	wšt bkꜣt	 ⇔ “Pregnant Twins” ? ⇔ provide water fowl 𓈙𓂓𓃀𓆫 ≈ Scorpion 𒄈  
+♏♐	⭤	𓏃𓈖𓏏𓏏	ḫnt / khntt	 | "Hunter/Kanut"? ⇔ 󳌥 crew, guides, wranglers(press?)  
+♐♑	⭤	𓐪𓐪𓏏	ḳdty, spty	  ^^"ḫnwy" (fish or reeds) vs 𓐪𓂧𓏌 Potter?! ⇔ Capricorn:  
+♑♒	⭤	𓋴𓅓𓂧𓏯&𓊃𓂋𓏏𓃝	#smd & srt	 horn?caprid 𓊃 𓂋 𓃝 خروف xarūf κριός kriós Capricorn  
+♒♓	⭤	𓅜𓅜 & 𓅡𓅡	ꜣḫwy bꜣwy	 "ache & psyche" (spirits & souls) nous & psyche ≈ pisces ⇔ Fisher:  
+♓♈	⭤	𓏃𓈖 	ḫn	 ⇔𓎸𓃝 Khnum Khnemu "Divine Potter" :  
+♈♉	⭤	𓐪𓂧𓏌	#ḳd	 #Qed קַדָּר kádar / 𓐪𓐍𓂧 𐌺𐌰𐍃𐌾𐌰 خَزَّاف “Potter”  ⇔ 𓆼𓆼𓆼 cenTaurus!  
+♉♊	⭤	𓃅𓇼󳹖	Orion #sꜣḥʳ	 Svahrᶥ  ⇔ 𓋴 𓐟 𓄿 𓎛 𓃃 𓏜 špička = 𓌟 ≈ 󳛿 󴔿 ☑ ⇔ Sirius  
+♊♋	⭤	𓋴𓊪𓂧𓏏𓇮	Sopdet	Sothis, Sirius Spitze – “Goddess of Flood/Inundation” (heliacal rise)  
+13: ♋♌	𓄛𓅱	•Tiere 	⇔ 𓆉𓆉 turtles & 𓈖𓋴𓂋𓃭𓅱  
+∑ 12 "outer" diagonal zodiacs  
+
+https://aea.physics.mcmaster.ca/index.php/en/database/constellations?view=article&id=246  
+
+Sirius Ferryman ⇔ Aurora NE / Argo Navis SW  
+
+
+⚠️ Zodiacs and [[Month]] names diverge quickly ⚠️  
+⚠️ Anchored at sun / moon / stars ?  

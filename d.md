@@ -12,15 +12,15 @@
 [𓉴](𓉴) pyramidon  
 [[𓊽]] Djet  
 [[ϫ]] dj ɗ ɠ dg ϛ δ ds ð dh đ dt  
-[[𒆕]] DU do!
+[[𒆕]] DU do!  
 [[𒀭]] ᴰ ᵈ deus- [[god]] prefix “Dingir” 𜐅𜒇 ᵈI.N [[don]]  
 [[𐁄]] DWO dad dean deam [[dom]] [[don]] “judge” 𐎘𐎔𐎉 ṯpṭ  
 [[𐀴]] ti Linear B  
 [[𐘠]] TI Linear A (speculative)  
-[[𓎓]] deep 𓐡·𓆓 
-[[𓐡]] 𓏏 𓏥 | dread, terror | 󴒊
-[[𓎅]] Tenne (byre)
-[[𓍑]] [[𓍒]] [[𓍘]] #ḏ #dj
+[[𓎓]] deep 𓐡·𓆓  
+[[𓐡]] 𓏏 𓏥 | dread, terror | 󴒊  
+[[𓎅]] Tenne (byre)  
+[[𓍑]] [[𓍒]] [[𓍘]] #ḏ #dj  
 𔔂𔔃𔔆𔔇𔔈𔔄𔔅 Anatolian Hieroglyphs  
 
 [Δ](δ) deltal 𒈦𒄘𒃼 dalla2 dala2 ‘thorn, pin, needle’ PIE  *dholg-o-* ‘thorn, pin, needle’ 𒊑  
@@ -31,7 +31,7 @@ t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu
 D- 𐘀 DA 𐘦 DE 𐘆 DI _ DO  _ DU  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU  
 
-# DU
+# DU  
 𓏙  𓏚  
 𒌇 𒆕 [[DO]]  act  
 𒁷    [[DON]] give  

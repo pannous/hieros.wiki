@@ -5,7 +5,7 @@
 𒊺𒄠 še-am še'um #âm emmer  
 𒊺𒄠 šeʾam šiprim ječam ячме́нь jačmén мух muχ barley / grain  
 
-𒀾 ZIZ₂ [[seed]]s “emmer” [[zodiac]]
+𒀾 ZIZ₂ [[seed]]s “emmer” [[zodiac]]  
 
 𒂗𒉌𒉡 	en-ni-nu  
 𒂗𒉌𒉡 	a kind of cereal | emmer ?  

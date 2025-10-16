@@ -2,11 +2,11 @@
 
 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥 | seed | < [[shoot]]  
 
-𒃻 šá Saat < Sart זרע serum
+𒃻 šá Saat < Sart זרע serum  
 
 𒃻 šá Saat seed in 𒃻𒆥 šáᵗkin 𐍃𐌰𐍄𐌾𐌰𐌽 setzen : (who)put  
 
-𒀾 ZIZ₂ seeds “emmer” kiššātum Gesaatᵘᵐ kunāšum gynesᵘᵐ
+𒀾 ZIZ₂ seeds “emmer” kiššātum Gesaatᵘᵐ kunāšum gynesᵘᵐ  
 
 𒀭𒊺𒌁 ŠE.TIR ≈ Saturn (agricultural deity) σιτάρι sitári [[wheat]]  
 𒀭𒊺𒌁 ŠE.TIR ≈ 𓊨 𓁹 ≈ Osiris ≈ Ceres ≈ Cronus ≈ Kronos ≈ 𒃶 KAN •Korn  

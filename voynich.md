@@ -1,8 +1,8 @@
-Voynich Manuscript
+Voynich Manuscript  
 
-https://www.voynichese.com/  WRONG EVA!! e.g. 󿐊󿐏󿐔󿐠󿐌󿐏󿐗 "shopchy" vs "shofchy"
+https://www.voynichese.com/  WRONG EVA!! e.g. 󿐊󿐏󿐔󿐠󿐌󿐏󿐗 "shopchy" vs "shofchy"  
 
-../texts/voynich/voynich.unicode.pure.txt
+../texts/voynich/voynich.unicode.pure.txt  
 
 Folio 49b (page 98) of the Voynich Manuscript contains Indo-Arabic numerals presumably annotating numbers:  
 
@@ -13,18 +13,18 @@ https://www.kreativekorp.com/software/fonts/voynich/
 
 Whether these annotations were contemporary and informed or later guesses, the repeating character sequences do hint at a true connection with numerals:  
 
-󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡 
+󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡  
 
 ![Voynich numbers repeated](https://user-images.githubusercontent.com/516118/255862071-a642ed29-1a3b-4965-a1ba-f56cbbf19daf.png)  
 
-The numbers on the 'Astrolabe' [f57v](https://www.voynichese.com/#/f57v/431) are similar
-![voynich_astrolabe_4x17](https://pannous.com/files/voynich_astrolabe_4x17.png)
-![voynich_astrolabe_highres](https://pannous.com/files/f57v-annotated.jpg)
+The numbers on the 'Astrolabe' [f57v](https://www.voynichese.com/#/f57v/431) are similar  
+![voynich_astrolabe_4x17](https://pannous.com/files/voynich_astrolabe_4x17.png)  
+![voynich_astrolabe_highres](https://pannous.com/files/f57v-annotated.jpg)  
 
-Interestingly numerals in the various derivatives of Brahmi scripts (in 5½ out of 7 cases) show a remarkable resemblance:
+Interestingly numerals in the various derivatives of Brahmi scripts (in 5½ out of 7 cases) show a remarkable resemblance:  
 
 Voynich numbers :  
-1 ≈ 󿐔 EVA 'o'  a / ein / [[π]] proto- prefix [[article]] 󿐔- 󿐔󿐡- 󿐔󿐠- 
+1 ≈ 󿐔 EVA 'o'  a / ein / [[π]] proto- prefix [[article]] 󿐔- 󿐔󿐡- 󿐔󿐠-  
 2 ≈ 󿐃 EVA 'r'  
 3 ≈ 󿐗 EVA 'y'  
 4 ≈ 󿐌 EVA 'c' 󿐆 'e' 󿐏 'h' ?  
@@ -33,7 +33,7 @@ Voynich numbers :
 7 ≈ 󿐊 EVA 's'  
 8 ≈ 󿐡 EVA 'p'  
 
-Brahmi:
+Brahmi:  
 1 ≈ 𑇑 ౧ ၁ ᧑  
 2 ≈ २  
 3 ≈ 󿐗 ≈ 𑽒 ≈ ৩ ≈ ၃  
@@ -46,15 +46,15 @@ Brahmi:
 While no extant Brahmi derived script matches the numerals perfectly, Myanmar with 4 out of 7 good matches comes closest:  
 
 Brahmi 		|Telugu | Myanmar| Other  
-------------|-------|--------|--------------- 
+------------|-------|--------|---------------  
 𑁒 ONE 		| ౧		| ၁  	 | 𑇑 Sharada, Kawi, ൧ ୧ ᧑ Tai Lue  
 𑁓 TWO 		| ౨ 	| ၂ 	 | २ Devanagari  
 𑁔 THREE 	| ౩ 		| ၃ 	 | ৩ Bengali 𑽒 Kawi  
 𑁕 FOUR 		| ౪ 		| ၄ 	 | ༤ Tibetan S Bengali Burmese  
 𑁖 FIVE 		| ౫ 	| ၅ 	 | 𑁖 Brahmi Bengali ৫ ≈ c Sindhi ५ Nepali-Marathi-Gurkhali  
 𑁗 SIX 		| ౬ 		| ၆ 	 | ೬ Kannada early form! 300BC-700CE Andraha … Nepali 12th CE  
-𑁘 SEVEN 		| ౭ 		| ၇ 	 | ౭ 
-𑁙 EIGHT     	| ౮ 		| ၈ 	 | 󿐟 @ Astrolabe
+𑁘 SEVEN 		| ౭ 		| ၇ 	 | ౭  
+𑁙 EIGHT     	| ౮ 		| ၈ 	 | 󿐟 @ Astrolabe  
 𑁚 NINE 		| ౯  
 𑁛 TEN  
 
@@ -123,40 +123,40 @@ The Voynich script originated in the 15th century CE, about a century after the 
 
 
 Summary of Evidence:  
-EVERYTHING SEEMS OFF + OUT OF ORDER! (ok, reassembled wrongly, see numbers)  [[ZODIAC]]
-zodiacs with "third hand" latin annotations 
-Capricon the Goat and Aquarius the Water Bearer are missing from the VM set, and both Aries and Taurus appear twice, suggesting either that the series was left unfinished or that the other zodiac symbols were not directly relevant to the information surrounding the center symbols. 10 Month calendar??
+EVERYTHING SEEMS OFF + OUT OF ORDER! (ok, reassembled wrongly, see numbers)  [[ZODIAC]]  
+zodiacs with "third hand" latin annotations  
+Capricon the Goat and Aquarius the Water Bearer are missing from the VM set, and both Aries and Taurus appear twice, suggesting either that the series was left unfinished or that the other zodiac symbols were not directly relevant to the information surrounding the center symbols. 10 Month calendar??  
 
-The deeper question is whether the Voynich compiler was following computistical practice, an almanac tradition, or some regional month–sign association. That’s still debated.
+The deeper question is whether the Voynich compiler was following computistical practice, an almanac tradition, or some regional month–sign association. That’s still debated.  
 
-Voynich list starts with "march" for reasons: the ecclesiastical year or Paschal tables begin with March. Easter computus is keyed to the March full moon after the equinox.
-A useful continuation is to compare with non-Latin calendars (Hebrew, Syriac, Coptic) that start the year in March
+Voynich list starts with "march" for reasons: the ecclesiastical year or Paschal tables begin with March. Easter computus is keyed to the March full moon after the equinox.  
+A useful continuation is to compare with non-Latin calendars (Hebrew, Syriac, Coptic) that start the year in March  
 
-Pisces  ♓  mars March
-Aries   ♈  aberil April ≈ Codex Schürstab (Nürnberg) * 2
-Taurus  ♉  maŷ, May * 2
-Gemini  ♊   Yuny/Yony Juni, June
-Cancer  ♋   Iollio July  (♋crayfish/lobsters ♋ not uncommon) ≈ Codex Schürstab
-Leo         ♌    Augst August
-Virgo   ♍   septembre (Greek miniscules vowels) + Spica
-Libra   ♎   Libre, Libra, October, Octobris, Octembre
-Scorpius    ♏  Scorpronis, Scorpio, November, Novembris, Novembre 🐻🐉 lizards wth;) not uncommon
-Sagittarius ♐  northern Europe style with legs and crossbow (never saw scorpions;) Schürstab/Israel
-Capricorn   ♑   ≈♈? ⚠️ see Aries but noted as aberil twice!
-Aquarius        ♒  ≈♉  牛 niú!  wrongly noted as may/maŷ twice by "third author"
-Pisces          ♓  Piscium, Pisces, Mars, March ≈ du Berry Book of Hours VERY similar! ≈ Codex Schürstab (Nürnberg) 
-Explanations for the strange scorpion, "double" Aries and Taurus:
-• Capricorn looks very much like Aries
-• Scorpio can be explained as escalating bad copy of ![this](https://voynichportal.com/wp-content/uploads/2013/07/FalstofScorpio.jpg)
-• "Scorpio" green lizard can be explained as cyan Azure Dragon 青龍 Qīnglóng <> 心宿 Xīn Xiù
-• Second "Taurus" 牛 (niú „Ochse/Kuh“) can be explained by author as mismatch between Capricornus und Aquarius!  vs Turtle 玄武 Xuánwǔ
-
-
+Pisces  ♓  mars March  
+Aries   ♈  aberil April ≈ Codex Schürstab (Nürnberg) * 2  
+Taurus  ♉  maŷ, May * 2  
+Gemini  ♊   Yuny/Yony Juni, June  
+Cancer  ♋   Iollio July  (♋crayfish/lobsters ♋ not uncommon) ≈ Codex Schürstab  
+Leo         ♌    Augst August  
+Virgo   ♍   septembre (Greek miniscules vowels) + Spica  
+Libra   ♎   Libre, Libra, October, Octobris, Octembre  
+Scorpius    ♏  Scorpronis, Scorpio, November, Novembris, Novembre 🐻🐉 lizards wth;) not uncommon  
+Sagittarius ♐  northern Europe style with legs and crossbow (never saw scorpions;) Schürstab/Israel  
+Capricorn   ♑   ≈♈? ⚠️ see Aries but noted as aberil twice!  
+Aquarius        ♒  ≈♉  牛 niú!  wrongly noted as may/maŷ twice by "third author"  
+Pisces          ♓  Piscium, Pisces, Mars, March ≈ du Berry Book of Hours VERY similar! ≈ Codex Schürstab (Nürnberg)  
+Explanations for the strange scorpion, "double" Aries and Taurus:  
+• Capricorn looks very much like Aries  
+• Scorpio can be explained as escalating bad copy of ![this](https://voynichportal.com/wp-content/uploads/2013/07/FalstofScorpio.jpg)  
+• "Scorpio" green lizard can be explained as cyan Azure Dragon 青龍 Qīnglóng ⇔ 心宿 Xīn Xiù  
+• Second "Taurus" 牛 (niú „Ochse/Kuh“) can be explained by author as mismatch between Capricornus und Aquarius!  vs Turtle 玄武 Xuánwǔ  
 
 
-curved garland linking their mouths => 13,14 ?
-https://voynichportal.com/2013/07/27/the-voynich-zodiacs/
-ZODIACS: ♈goat ♓pisces ♈goat ♉oxus ♉oxus ♊gemini ♋cancer(lobsters) ♎libra virgo ♌leo ♏ursa+pole ♐archer 
+
+
+curved garland linking their mouths => 13,14 ?  
+https://voynichportal.com/2013/07/27/the-voynich-zodiacs/  
+ZODIACS: ♈goat ♓pisces ♈goat ♉oxus ♉oxus ♊gemini ♋cancer(lobsters) ♎libra virgo ♌leo ♏ursa+pole ♐archer  
 European'ish zodiacs in https://www.voynichese.com/#/f70v1 …  
 European'ish symbolism with some middle eastern elements  
 Voynich vocabulary follows Zipfs law  
@@ -188,7 +188,7 @@ The authors …
 We now know that the archetypes of the depicted animals are in fact real. Similar 'precision' seems to dominate the images of the botanical section.  
  -->  
 
-# Topics and hands
+# Topics and hands  
 
 Two languages/dialects 4-5 hands  
 ![](https://user-images.githubusercontent.com/516118/255875240-d3099c41-b671-4ee0-aa86-700def761d25.png)  
@@ -241,7 +241,7 @@ Comparing the EVA readings to modern Chinese:
 2 ≈ 󿐃 EVA 'r' er  
 3 ≈ 󿐗 EVA 'y' san ⚠️ σ 'ng' in -dy  
 4 ≈ 󿐌 EVA 'c' si 󿐆 'e' 󿐏 'h'  
-5 ≈ 󿐛 EVA 'v' wu    
+5 ≈ 󿐛 EVA 'v' wu  
 6 ≈ 󿐢 EVA 'k' liao ⚠️  
 7 ≈ 󿐊 EVA 's' qi  
 8 ≈ 󿐡 EVA 'p' ba  
@@ -294,409 +294,409 @@ Further reading and updated information at https://github.com/pannous/hieros/wik
 Noteworthy  
 okeo in same position on moon chart https://www.voynichese.com/#/f68r2/exa:okeo/751  
 
-# private font
-https://www.kreativekorp.com/software/fonts/voynich/
-Unicode Private Use Area (PUA) codepoint, never to be standardized:
-50 800 U+0FF400  󿐀
-50 800 U+0FF401  󿐁
-50 800 U+0FF402  󿐂
-50 800 U+0FF403  󿐃
-50 800 U+0FF404  󿐄
-50 800 U+0FF405  󿐅
-50 800 U+0FF406  󿐆
-50 800 U+0FF407  󿐇
-50 800 U+0FF408  󿐈
-50 800 U+0FF409  󿐉
-50 800 U+0FF40A  󿐊
-50 800 U+0FF40B  󿐋
-50 800 U+0FF40C  󿐌
-50 800 U+0FF40D  󿐍
-50 800 U+0FF40E  󿐎
-50 800 U+0FF40F  󿐏
-50 800 U+0FF410  󿐐
-50 800 U+0FF411  󿐑
-50 800 U+0FF412  󿐒
-50 800 U+0FF413  󿐓
-50 800 U+0FF414  󿐔
-50 800 U+0FF415  󿐕
-50 800 U+0FF416  󿐖
-50 800 U+0FF417  󿐗
-50 800 U+0FF418  󿐘
-50 800 U+0FF419  󿐙
-50 800 U+0FF41A  󿐚
-50 800 U+0FF41B  󿐛
-50 800 U+0FF41C  󿐜
-50 800 U+0FF41D  󿐝
-50 800 U+0FF41E  󿐞
-50 800 U+0FF41F  󿐟
-50 800 U+0FF420  󿐠
-50 800 U+0FF421  󿐡
-50 800 U+0FF422  󿐢
-50 800 U+0FF423  󿐣
-50 800 U+0FF424  󿐤
-50 800 U+0FF425  󿐥
-50 800 U+0FF426  󿐦
-50 800 U+0FF427  󿐧
-50 800 U+0FF428  󿐨
-50 800 U+0FF429  󿐩
-50 800 U+0FF42A  󿐪
-50 800 U+0FF42B  󿐫
-50 800 U+0FF42C  󿐬
-50 800 U+0FF42D  󿐭
-50 800 U+0FF42E  󿐮
-50 800 U+0FF42F  󿐯
-50 800 U+0FF430  󿐰
-50 800 U+0FF431  󿐱
-50 800 U+0FF432  󿐲
-50 800 U+0FF433  󿐳
-50 800 U+0FF434  󿐴
-50 800 U+0FF435  󿐵
-50 800 U+0FF436  󿐶
-50 800 U+0FF437  󿐷
-50 800 U+0FF438  󿐸
-50 800 U+0FF439  󿐹
-50 800 U+0FF43A  󿐺
-50 800 U+0FF43B  󿐻
-50 800 U+0FF43C  󿐼
-50 800 U+0FF43D  󿐽
-50 800 U+0FF43E  󿐾
-50 800 U+0FF43F  󿐿
-50 800 U+0FF440  󿑀
-50 800 U+0FF441  󿑁
-50 800 U+0FF442  󿑂
-50 800 U+0FF443  󿑃
-50 800 U+0FF444  󿑄
-50 800 U+0FF445  󿑅
-50 800 U+0FF446  󿑆
-50 800 U+0FF447  󿑇
-50 800 U+0FF448  󿑈
-50 800 U+0FF449  󿑉
-50 800 U+0FF44A  󿑊
-50 800 U+0FF44B  󿑋
-50 800 U+0FF44C  󿑌
-50 800 U+0FF44D  󿑍
-50 800 U+0FF44E  󿑎
-50 800 U+0FF44F  󿑏
-50 800 U+0FF450  󿑐
-50 800 U+0FF451  󿑑
-50 800 U+0FF452  󿑒
-50 800 U+0FF453  󿑓
-50 800 U+0FF454  󿑔
-50 800 U+0FF455  󿑕
-50 800 U+0FF456  󿑖
-50 800 U+0FF457  󿑗
-50 800 U+0FF458  󿑘
-50 800 U+0FF459  󿑙
-50 800 U+0FF45A  󿑚
-50 800 U+0FF45B  󿑛
-50 800 U+0FF45C  󿑜
-50 800 U+0FF45D  󿑝
-50 800 U+0FF45E  󿑞
-50 800 U+0FF45F  󿑟
-50 800 U+0FF460  󿑠
-50 800 U+0FF461  󿑡
-50 800 U+0FF462  󿑢
-50 800 U+0FF463  󿑣
-50 800 U+0FF464  󿑤
-50 800 U+0FF465  󿑥
-50 800 U+0FF466  󿑦
-50 800 U+0FF467  󿑧
-50 800 U+0FF468  󿑨
-50 800 U+0FF469  󿑩
-50 800 U+0FF46A  󿑪
-50 800 U+0FF46B  󿑫
-50 800 U+0FF46C  󿑬
-50 800 U+0FF46D  󿑭
-50 800 U+0FF46E  󿑮
-50 800 U+0FF46F  󿑯
-50 800 U+0FF470  󿑰
-50 800 U+0FF471  󿑱
-50 800 U+0FF472  󿑲
-50 800 U+0FF473  󿑳
-50 800 U+0FF474  󿑴
-50 800 U+0FF475  󿑵
-50 800 U+0FF476  󿑶
-50 800 U+0FF477  󿑷
-50 800 U+0FF478  󿑸
-50 800 U+0FF479  󿑹
-50 800 U+0FF47A  󿑺
-50 800 U+0FF47B  󿑻
-50 800 U+0FF47C  󿑼
-50 800 U+0FF47D  󿑽
-50 800 U+0FF47E  󿑾
-50 800 U+0FF47F  󿑿
-50 800 U+0FF480  󿒀
-50 800 U+0FF481  󿒁
-50 800 U+0FF482  󿒂
-50 800 U+0FF483  󿒃
-50 800 U+0FF484  󿒄
-50 800 U+0FF485  󿒅
-50 800 U+0FF486  󿒆
-50 800 U+0FF487  󿒇
-50 800 U+0FF488  󿒈
-50 800 U+0FF489  󿒉
-50 800 U+0FF48A  󿒊
-50 800 U+0FF48B  󿒋
-50 800 U+0FF48C  󿒌
-50 800 U+0FF48D  󿒍
-50 800 U+0FF48E  󿒎
-50 800 U+0FF48F  󿒏
-50 800 U+0FF490  󿒐
-50 800 U+0FF491  󿒑
-50 800 U+0FF492  󿒒
-50 800 U+0FF493  󿒓
-50 800 U+0FF494  󿒔
-50 800 U+0FF495  󿒕
-50 800 U+0FF496  󿒖
-50 800 U+0FF497  󿒗
-50 800 U+0FF498  󿒘
-50 800 U+0FF499  󿒙
-50 800 U+0FF49A  󿒚
-50 800 U+0FF49B  󿒛
-50 800 U+0FF49C  󿒜
-50 800 U+0FF49D  󿒝
-50 800 U+0FF49E  󿒞
-50 800 U+0FF49F  󿒟
-50 800 U+0FF4A0  󿒠
-50 800 U+0FF4A1  󿒡
-50 800 U+0FF4A2  󿒢
-50 800 U+0FF4A3  󿒣
-50 800 U+0FF4A4  󿒤
-50 800 U+0FF4A5  󿒥
-50 800 U+0FF4A6  󿒦
-50 800 U+0FF4A7  󿒧
-50 800 U+0FF4A8  󿒨
-50 800 U+0FF4A9  󿒩
-50 800 U+0FF4AA  󿒪
-50 800 U+0FF4AB  󿒫
-50 800 U+0FF4AC  󿒬
-50 800 U+0FF4AD  󿒭
-50 800 U+0FF4AE  󿒮
-50 800 U+0FF4AF  󿒯
-50 800 U+0FF4B0  󿒰
-50 800 U+0FF4B1  󿒱
-50 800 U+0FF4B2  󿒲
-50 800 U+0FF4B3  󿒳
-50 800 U+0FF4B4  󿒴
-50 800 U+0FF4B5  󿒵
-50 800 U+0FF4B6  󿒶
-50 800 U+0FF4B7  󿒷
-50 800 U+0FF4B8  󿒸
-50 800 U+0FF4B9  󿒹
-50 800 U+0FF4BA  󿒺
-50 800 U+0FF4BB  󿒻
-50 800 U+0FF4BC  󿒼
-50 800 U+0FF4BD  󿒽
-50 800 U+0FF4BE  󿒾
-50 800 U+0FF4BF  󿒿
-50 800 U+0FF4C0  󿓀
-50 800 U+0FF4C1  󿓁
-50 800 U+0FF4C2  󿓂
-50 800 U+0FF4C3  󿓃
-50 800 U+0FF4C4  󿓄
-50 800 U+0FF4C5  󿓅
-50 800 U+0FF4C6  󿓆
-50 800 U+0FF4C7  󿓇
-50 800 U+0FF4C8  󿓈
-50 800 U+0FF4C9  󿓉
-50 800 U+0FF4CA  󿓊
-50 800 U+0FF4CB  󿓋
-50 800 U+0FF4CC  󿓌
-50 800 U+0FF4CD  󿓍
-50 800 U+0FF4CE  󿓎
-50 800 U+0FF4CF  󿓏
-50 800 U+0FF4D0  󿓐
-50 800 U+0FF4D1  󿓑
-50 800 U+0FF4D2  󿓒
-50 800 U+0FF4D3  󿓓
-50 800 U+0FF4D4  󿓔
-50 800 U+0FF4D5  󿓕
-50 800 U+0FF4D6  󿓖
-50 800 U+0FF4D7  󿓗
-50 800 U+0FF4D8  󿓘
-50 800 U+0FF4D9  󿓙
-50 800 U+0FF4DA  󿓚
-50 800 U+0FF4DB  󿓛
-50 800 U+0FF4DC  󿓜
-50 800 U+0FF4DD  󿓝
-50 800 U+0FF4DE  󿓞
-50 800 U+0FF4DF  󿓟
-50 800 U+0FF4E0  󿓠
-50 800 U+0FF4E1  󿓡
-50 800 U+0FF4E2  󿓢
-50 800 U+0FF4E3  󿓣
-50 800 U+0FF4E4  󿓤
-50 800 U+0FF4E5  󿓥
-50 800 U+0FF4E6  󿓦
-50 800 U+0FF4E7  󿓧
-50 800 U+0FF4E8  󿓨
-50 800 U+0FF4E9  󿓩
-50 800 U+0FF4EA  󿓪
-50 800 U+0FF4EB  󿓫
-50 800 U+0FF4EC  󿓬
-50 800 U+0FF4ED  󿓭
-50 800 U+0FF4EE  󿓮
-50 800 U+0FF4EF  󿓯
-50 800 U+0FF4F0  󿓰
-50 800 U+0FF4F1  󿓱
-50 800 U+0FF4F2  󿓲
-50 800 U+0FF4F3  󿓳
-50 800 U+0FF4F4  󿓴
-50 800 U+0FF4F5  󿓵
-50 800 U+0FF4F6  󿓶
-50 800 U+0FF4F7  󿓷
-50 800 U+0FF4F8  󿓸
-50 800 U+0FF4F9  󿓹
-50 800 U+0FF4FA  󿓺
-50 800 U+0FF4FB  󿓻
-50 800 U+0FF4FC  󿓼
-50 800 U+0FF4FD  󿓽
-50 800 U+0FF4FE  󿓾
-50 800 U+0FF4FF  󿓿
-50 800 U+0FF500  󿔀
-50 800 U+0FF501  󿔁
-50 800 U+0FF502  󿔂
-50 800 U+0FF503  󿔃
-50 800 U+0FF504  󿔄
-50 800 U+0FF505  󿔅
-50 800 U+0FF506  󿔆
-50 800 U+0FF507  󿔇
-50 800 U+0FF508  󿔈
-50 800 U+0FF509  󿔉
-50 800 U+0FF50A  󿔊
-50 800 U+0FF50B  󿔋
-50 800 U+0FF50C  󿔌
-50 800 U+0FF50D  󿔍
-50 800 U+0FF50E  󿔎
-50 800 U+0FF50F  󿔏
-50 800 U+0FF510  󿔐
-50 800 U+0FF511  󿔑
-50 800 U+0FF512  󿔒
-50 800 U+0FF513  󿔓
-50 800 U+0FF514  󿔔
-50 800 U+0FF515  󿔕
-50 800 U+0FF516  󿔖
-50 800 U+0FF517  󿔗
-50 800 U+0FF518  󿔘
-50 800 U+0FF519  󿔙
-50 800 U+0FF51A  󿔚
-50 800 U+0FF51B  󿔛
-50 800 U+0FF51C  󿔜
-50 800 U+0FF51D  󿔝
-50 800 U+0FF51E  󿔞
-50 800 U+0FF51F  󿔟
+# private font  
+https://www.kreativekorp.com/software/fonts/voynich/  
+Unicode Private Use Area (PUA) codepoint, never to be standardized:  
+50 800 U+0FF400  󿐀  
+50 800 U+0FF401  󿐁  
+50 800 U+0FF402  󿐂  
+50 800 U+0FF403  󿐃  
+50 800 U+0FF404  󿐄  
+50 800 U+0FF405  󿐅  
+50 800 U+0FF406  󿐆  
+50 800 U+0FF407  󿐇  
+50 800 U+0FF408  󿐈  
+50 800 U+0FF409  󿐉  
+50 800 U+0FF40A  󿐊  
+50 800 U+0FF40B  󿐋  
+50 800 U+0FF40C  󿐌  
+50 800 U+0FF40D  󿐍  
+50 800 U+0FF40E  󿐎  
+50 800 U+0FF40F  󿐏  
+50 800 U+0FF410  󿐐  
+50 800 U+0FF411  󿐑  
+50 800 U+0FF412  󿐒  
+50 800 U+0FF413  󿐓  
+50 800 U+0FF414  󿐔  
+50 800 U+0FF415  󿐕  
+50 800 U+0FF416  󿐖  
+50 800 U+0FF417  󿐗  
+50 800 U+0FF418  󿐘  
+50 800 U+0FF419  󿐙  
+50 800 U+0FF41A  󿐚  
+50 800 U+0FF41B  󿐛  
+50 800 U+0FF41C  󿐜  
+50 800 U+0FF41D  󿐝  
+50 800 U+0FF41E  󿐞  
+50 800 U+0FF41F  󿐟  
+50 800 U+0FF420  󿐠  
+50 800 U+0FF421  󿐡  
+50 800 U+0FF422  󿐢  
+50 800 U+0FF423  󿐣  
+50 800 U+0FF424  󿐤  
+50 800 U+0FF425  󿐥  
+50 800 U+0FF426  󿐦  
+50 800 U+0FF427  󿐧  
+50 800 U+0FF428  󿐨  
+50 800 U+0FF429  󿐩  
+50 800 U+0FF42A  󿐪  
+50 800 U+0FF42B  󿐫  
+50 800 U+0FF42C  󿐬  
+50 800 U+0FF42D  󿐭  
+50 800 U+0FF42E  󿐮  
+50 800 U+0FF42F  󿐯  
+50 800 U+0FF430  󿐰  
+50 800 U+0FF431  󿐱  
+50 800 U+0FF432  󿐲  
+50 800 U+0FF433  󿐳  
+50 800 U+0FF434  󿐴  
+50 800 U+0FF435  󿐵  
+50 800 U+0FF436  󿐶  
+50 800 U+0FF437  󿐷  
+50 800 U+0FF438  󿐸  
+50 800 U+0FF439  󿐹  
+50 800 U+0FF43A  󿐺  
+50 800 U+0FF43B  󿐻  
+50 800 U+0FF43C  󿐼  
+50 800 U+0FF43D  󿐽  
+50 800 U+0FF43E  󿐾  
+50 800 U+0FF43F  󿐿  
+50 800 U+0FF440  󿑀  
+50 800 U+0FF441  󿑁  
+50 800 U+0FF442  󿑂  
+50 800 U+0FF443  󿑃  
+50 800 U+0FF444  󿑄  
+50 800 U+0FF445  󿑅  
+50 800 U+0FF446  󿑆  
+50 800 U+0FF447  󿑇  
+50 800 U+0FF448  󿑈  
+50 800 U+0FF449  󿑉  
+50 800 U+0FF44A  󿑊  
+50 800 U+0FF44B  󿑋  
+50 800 U+0FF44C  󿑌  
+50 800 U+0FF44D  󿑍  
+50 800 U+0FF44E  󿑎  
+50 800 U+0FF44F  󿑏  
+50 800 U+0FF450  󿑐  
+50 800 U+0FF451  󿑑  
+50 800 U+0FF452  󿑒  
+50 800 U+0FF453  󿑓  
+50 800 U+0FF454  󿑔  
+50 800 U+0FF455  󿑕  
+50 800 U+0FF456  󿑖  
+50 800 U+0FF457  󿑗  
+50 800 U+0FF458  󿑘  
+50 800 U+0FF459  󿑙  
+50 800 U+0FF45A  󿑚  
+50 800 U+0FF45B  󿑛  
+50 800 U+0FF45C  󿑜  
+50 800 U+0FF45D  󿑝  
+50 800 U+0FF45E  󿑞  
+50 800 U+0FF45F  󿑟  
+50 800 U+0FF460  󿑠  
+50 800 U+0FF461  󿑡  
+50 800 U+0FF462  󿑢  
+50 800 U+0FF463  󿑣  
+50 800 U+0FF464  󿑤  
+50 800 U+0FF465  󿑥  
+50 800 U+0FF466  󿑦  
+50 800 U+0FF467  󿑧  
+50 800 U+0FF468  󿑨  
+50 800 U+0FF469  󿑩  
+50 800 U+0FF46A  󿑪  
+50 800 U+0FF46B  󿑫  
+50 800 U+0FF46C  󿑬  
+50 800 U+0FF46D  󿑭  
+50 800 U+0FF46E  󿑮  
+50 800 U+0FF46F  󿑯  
+50 800 U+0FF470  󿑰  
+50 800 U+0FF471  󿑱  
+50 800 U+0FF472  󿑲  
+50 800 U+0FF473  󿑳  
+50 800 U+0FF474  󿑴  
+50 800 U+0FF475  󿑵  
+50 800 U+0FF476  󿑶  
+50 800 U+0FF477  󿑷  
+50 800 U+0FF478  󿑸  
+50 800 U+0FF479  󿑹  
+50 800 U+0FF47A  󿑺  
+50 800 U+0FF47B  󿑻  
+50 800 U+0FF47C  󿑼  
+50 800 U+0FF47D  󿑽  
+50 800 U+0FF47E  󿑾  
+50 800 U+0FF47F  󿑿  
+50 800 U+0FF480  󿒀  
+50 800 U+0FF481  󿒁  
+50 800 U+0FF482  󿒂  
+50 800 U+0FF483  󿒃  
+50 800 U+0FF484  󿒄  
+50 800 U+0FF485  󿒅  
+50 800 U+0FF486  󿒆  
+50 800 U+0FF487  󿒇  
+50 800 U+0FF488  󿒈  
+50 800 U+0FF489  󿒉  
+50 800 U+0FF48A  󿒊  
+50 800 U+0FF48B  󿒋  
+50 800 U+0FF48C  󿒌  
+50 800 U+0FF48D  󿒍  
+50 800 U+0FF48E  󿒎  
+50 800 U+0FF48F  󿒏  
+50 800 U+0FF490  󿒐  
+50 800 U+0FF491  󿒑  
+50 800 U+0FF492  󿒒  
+50 800 U+0FF493  󿒓  
+50 800 U+0FF494  󿒔  
+50 800 U+0FF495  󿒕  
+50 800 U+0FF496  󿒖  
+50 800 U+0FF497  󿒗  
+50 800 U+0FF498  󿒘  
+50 800 U+0FF499  󿒙  
+50 800 U+0FF49A  󿒚  
+50 800 U+0FF49B  󿒛  
+50 800 U+0FF49C  󿒜  
+50 800 U+0FF49D  󿒝  
+50 800 U+0FF49E  󿒞  
+50 800 U+0FF49F  󿒟  
+50 800 U+0FF4A0  󿒠  
+50 800 U+0FF4A1  󿒡  
+50 800 U+0FF4A2  󿒢  
+50 800 U+0FF4A3  󿒣  
+50 800 U+0FF4A4  󿒤  
+50 800 U+0FF4A5  󿒥  
+50 800 U+0FF4A6  󿒦  
+50 800 U+0FF4A7  󿒧  
+50 800 U+0FF4A8  󿒨  
+50 800 U+0FF4A9  󿒩  
+50 800 U+0FF4AA  󿒪  
+50 800 U+0FF4AB  󿒫  
+50 800 U+0FF4AC  󿒬  
+50 800 U+0FF4AD  󿒭  
+50 800 U+0FF4AE  󿒮  
+50 800 U+0FF4AF  󿒯  
+50 800 U+0FF4B0  󿒰  
+50 800 U+0FF4B1  󿒱  
+50 800 U+0FF4B2  󿒲  
+50 800 U+0FF4B3  󿒳  
+50 800 U+0FF4B4  󿒴  
+50 800 U+0FF4B5  󿒵  
+50 800 U+0FF4B6  󿒶  
+50 800 U+0FF4B7  󿒷  
+50 800 U+0FF4B8  󿒸  
+50 800 U+0FF4B9  󿒹  
+50 800 U+0FF4BA  󿒺  
+50 800 U+0FF4BB  󿒻  
+50 800 U+0FF4BC  󿒼  
+50 800 U+0FF4BD  󿒽  
+50 800 U+0FF4BE  󿒾  
+50 800 U+0FF4BF  󿒿  
+50 800 U+0FF4C0  󿓀  
+50 800 U+0FF4C1  󿓁  
+50 800 U+0FF4C2  󿓂  
+50 800 U+0FF4C3  󿓃  
+50 800 U+0FF4C4  󿓄  
+50 800 U+0FF4C5  󿓅  
+50 800 U+0FF4C6  󿓆  
+50 800 U+0FF4C7  󿓇  
+50 800 U+0FF4C8  󿓈  
+50 800 U+0FF4C9  󿓉  
+50 800 U+0FF4CA  󿓊  
+50 800 U+0FF4CB  󿓋  
+50 800 U+0FF4CC  󿓌  
+50 800 U+0FF4CD  󿓍  
+50 800 U+0FF4CE  󿓎  
+50 800 U+0FF4CF  󿓏  
+50 800 U+0FF4D0  󿓐  
+50 800 U+0FF4D1  󿓑  
+50 800 U+0FF4D2  󿓒  
+50 800 U+0FF4D3  󿓓  
+50 800 U+0FF4D4  󿓔  
+50 800 U+0FF4D5  󿓕  
+50 800 U+0FF4D6  󿓖  
+50 800 U+0FF4D7  󿓗  
+50 800 U+0FF4D8  󿓘  
+50 800 U+0FF4D9  󿓙  
+50 800 U+0FF4DA  󿓚  
+50 800 U+0FF4DB  󿓛  
+50 800 U+0FF4DC  󿓜  
+50 800 U+0FF4DD  󿓝  
+50 800 U+0FF4DE  󿓞  
+50 800 U+0FF4DF  󿓟  
+50 800 U+0FF4E0  󿓠  
+50 800 U+0FF4E1  󿓡  
+50 800 U+0FF4E2  󿓢  
+50 800 U+0FF4E3  󿓣  
+50 800 U+0FF4E4  󿓤  
+50 800 U+0FF4E5  󿓥  
+50 800 U+0FF4E6  󿓦  
+50 800 U+0FF4E7  󿓧  
+50 800 U+0FF4E8  󿓨  
+50 800 U+0FF4E9  󿓩  
+50 800 U+0FF4EA  󿓪  
+50 800 U+0FF4EB  󿓫  
+50 800 U+0FF4EC  󿓬  
+50 800 U+0FF4ED  󿓭  
+50 800 U+0FF4EE  󿓮  
+50 800 U+0FF4EF  󿓯  
+50 800 U+0FF4F0  󿓰  
+50 800 U+0FF4F1  󿓱  
+50 800 U+0FF4F2  󿓲  
+50 800 U+0FF4F3  󿓳  
+50 800 U+0FF4F4  󿓴  
+50 800 U+0FF4F5  󿓵  
+50 800 U+0FF4F6  󿓶  
+50 800 U+0FF4F7  󿓷  
+50 800 U+0FF4F8  󿓸  
+50 800 U+0FF4F9  󿓹  
+50 800 U+0FF4FA  󿓺  
+50 800 U+0FF4FB  󿓻  
+50 800 U+0FF4FC  󿓼  
+50 800 U+0FF4FD  󿓽  
+50 800 U+0FF4FE  󿓾  
+50 800 U+0FF4FF  󿓿  
+50 800 U+0FF500  󿔀  
+50 800 U+0FF501  󿔁  
+50 800 U+0FF502  󿔂  
+50 800 U+0FF503  󿔃  
+50 800 U+0FF504  󿔄  
+50 800 U+0FF505  󿔅  
+50 800 U+0FF506  󿔆  
+50 800 U+0FF507  󿔇  
+50 800 U+0FF508  󿔈  
+50 800 U+0FF509  󿔉  
+50 800 U+0FF50A  󿔊  
+50 800 U+0FF50B  󿔋  
+50 800 U+0FF50C  󿔌  
+50 800 U+0FF50D  󿔍  
+50 800 U+0FF50E  󿔎  
+50 800 U+0FF50F  󿔏  
+50 800 U+0FF510  󿔐  
+50 800 U+0FF511  󿔑  
+50 800 U+0FF512  󿔒  
+50 800 U+0FF513  󿔓  
+50 800 U+0FF514  󿔔  
+50 800 U+0FF515  󿔕  
+50 800 U+0FF516  󿔖  
+50 800 U+0FF517  󿔗  
+50 800 U+0FF518  󿔘  
+50 800 U+0FF519  󿔙  
+50 800 U+0FF51A  󿔚  
+50 800 U+0FF51B  󿔛  
+50 800 U+0FF51C  󿔜  
+50 800 U+0FF51D  󿔝  
+50 800 U+0FF51E  󿔞  
+50 800 U+0FF51F  󿔟  
 
-󿐀 󿐁 󿐂 󿐃 󿐄 󿐅 󿐆 󿐇 󿐈 󿐉 󿐊 󿐋 󿐌 󿐍 󿐎 󿐏 󿐐 󿐑 󿐒 󿐓 󿐔 󿐕 󿐖 󿐗 󿐘 󿐙 󿐚 󿐛 󿐜 󿐝 󿐞 󿐟 󿐠 󿐡 󿐢 󿐣 󿐤 󿐥 󿐦 󿐧 󿐨 󿐩 󿐪 󿐫 󿐬 󿐭 󿐮 󿐯 󿐰 󿐱 󿐲 󿐳 󿐴 󿐵 󿐶 󿐷 󿐸 󿐹 󿐺 󿐻 󿐼 󿐽 󿐾 󿐿 󿑀 󿑁 󿑂 󿑃 󿑄 󿑅 󿑆 󿑇 󿑈 󿑉 󿑊 󿑋 󿑌 󿑍 󿑎 󿑏 󿑐 󿑑 󿑒 󿑓 󿑔 󿑕 󿑖 󿑗 󿑘 󿑙 󿑚 󿑛 󿑜  󿑝 󿑞 󿑟 󿑠 󿑡 󿑢 󿑣 󿑤 󿑥 󿑦 󿑧 󿑨 󿑩 󿑪 󿑫 󿑬 󿑭 󿑮 󿑯 󿑰 󿑱 󿑲 󿑳 󿑴 󿑵 󿑶 󿑷 󿑸 󿑹 󿑺 󿑻 󿑼 󿑽 󿑾 󿑿 󿒀 󿒁 󿒂 󿒃 󿒄 󿒅 󿒆 󿒇 󿒈 󿒉 󿒊 󿒋 󿒌 󿒍 󿒎 󿒏 󿒐 󿒑 󿒒 󿒓 󿒔 󿒕 󿒖 󿒗 󿒘 󿒙 󿒚 󿒛 󿒜 󿒝 󿒞 󿒟 󿒠 󿒡 󿒢 󿒣 󿒤 󿒥 󿒦 󿒧 󿒨 󿒩 󿒪 󿒫 󿒬 󿒭 󿒮 󿒯 󿒰 󿒱 󿒲 󿒳 󿒴 󿒵 󿒶 󿒷 󿒸 󿒹 󿒺 󿒻 󿒼 󿒽 󿒾 󿒿 󿓀 󿓁 󿓂 󿓃 󿓄 󿓅 󿓆 󿓇 󿓈 󿓉 󿓊 󿓋 󿓌 󿓍 󿓎 󿓏 󿓐 󿓑 󿓒 󿓓 󿓔 󿓕 󿓖 󿓗 󿓘 󿓙 󿓚 󿓛 󿓜 󿓝 󿓞 󿓟 󿓠 󿓡 󿓢 󿓣 󿓤 󿓥 󿓦 󿓧 󿓨 󿓩 󿓪 󿓫 󿓬 󿓭 󿓮 󿓯 󿓰 󿓱 󿓲 󿓳 󿓴 󿓵 󿓶 󿓷 󿓸 󿓹 󿓺 󿓻 󿓼 󿓽 󿓾 󿓿 󿔀 󿔁 󿔂 󿔃 󿔄 󿔅 󿔆 󿔇 󿔈 󿔉 󿔊 󿔋 󿔌 󿔍 󿔎 󿔏 󿔐 󿔑 󿔒 󿔓 󿔔 󿔕 󿔖 󿔗 󿔘 󿔙 󿔚 󿔛 󿔜 󿔝 󿔞 󿔟
+󿐀 󿐁 󿐂 󿐃 󿐄 󿐅 󿐆 󿐇 󿐈 󿐉 󿐊 󿐋 󿐌 󿐍 󿐎 󿐏 󿐐 󿐑 󿐒 󿐓 󿐔 󿐕 󿐖 󿐗 󿐘 󿐙 󿐚 󿐛 󿐜 󿐝 󿐞 󿐟 󿐠 󿐡 󿐢 󿐣 󿐤 󿐥 󿐦 󿐧 󿐨 󿐩 󿐪 󿐫 󿐬 󿐭 󿐮 󿐯 󿐰 󿐱 󿐲 󿐳 󿐴 󿐵 󿐶 󿐷 󿐸 󿐹 󿐺 󿐻 󿐼 󿐽 󿐾 󿐿 󿑀 󿑁 󿑂 󿑃 󿑄 󿑅 󿑆 󿑇 󿑈 󿑉 󿑊 󿑋 󿑌 󿑍 󿑎 󿑏 󿑐 󿑑 󿑒 󿑓 󿑔 󿑕 󿑖 󿑗 󿑘 󿑙 󿑚 󿑛 󿑜  󿑝 󿑞 󿑟 󿑠 󿑡 󿑢 󿑣 󿑤 󿑥 󿑦 󿑧 󿑨 󿑩 󿑪 󿑫 󿑬 󿑭 󿑮 󿑯 󿑰 󿑱 󿑲 󿑳 󿑴 󿑵 󿑶 󿑷 󿑸 󿑹 󿑺 󿑻 󿑼 󿑽 󿑾 󿑿 󿒀 󿒁 󿒂 󿒃 󿒄 󿒅 󿒆 󿒇 󿒈 󿒉 󿒊 󿒋 󿒌 󿒍 󿒎 󿒏 󿒐 󿒑 󿒒 󿒓 󿒔 󿒕 󿒖 󿒗 󿒘 󿒙 󿒚 󿒛 󿒜 󿒝 󿒞 󿒟 󿒠 󿒡 󿒢 󿒣 󿒤 󿒥 󿒦 󿒧 󿒨 󿒩 󿒪 󿒫 󿒬 󿒭 󿒮 󿒯 󿒰 󿒱 󿒲 󿒳 󿒴 󿒵 󿒶 󿒷 󿒸 󿒹 󿒺 󿒻 󿒼 󿒽 󿒾 󿒿 󿓀 󿓁 󿓂 󿓃 󿓄 󿓅 󿓆 󿓇 󿓈 󿓉 󿓊 󿓋 󿓌 󿓍 󿓎 󿓏 󿓐 󿓑 󿓒 󿓓 󿓔 󿓕 󿓖 󿓗 󿓘 󿓙 󿓚 󿓛 󿓜 󿓝 󿓞 󿓟 󿓠 󿓡 󿓢 󿓣 󿓤 󿓥 󿓦 󿓧 󿓨 󿓩 󿓪 󿓫 󿓬 󿓭 󿓮 󿓯 󿓰 󿓱 󿓲 󿓳 󿓴 󿓵 󿓶 󿓷 󿓸 󿓹 󿓺 󿓻 󿓼 󿓽 󿓾 󿓿 󿔀 󿔁 󿔂 󿔃 󿔄 󿔅 󿔆 󿔇 󿔈 󿔉 󿔊 󿔋 󿔌 󿔍 󿔎 󿔏 󿔐 󿔑 󿔒 󿔓 󿔔 󿔕 󿔖 󿔗 󿔘 󿔙 󿔚 󿔛 󿔜 󿔝 󿔞 󿔟  
 
-Strike-through ligature forms:
-󿑧 : 󿑄 󿐝
-󿑨 : 󿑅 
-󿐠 : 󿐤 󿐨 󿐬 󿐭 󿓸 󿓺
-󿐡 : 󿐥 󿐩 󿓹 󿓻
-󿐢 : 󿐦 󿐪 󿐮 󿓾
-󿐣 : 󿐧 󿐫 󿐯 󿓼 󿓽 
-󿑒 : 󿑆 
+Strike-through ligature forms:  
+󿑧 : 󿑄 󿐝  
+󿑨 : 󿑅  
+󿐠 : 󿐤 󿐨 󿐬 󿐭 󿓸 󿓺  
+󿐡 : 󿐥 󿐩 󿓹 󿓻  
+󿐢 : 󿐦 󿐪 󿐮 󿓾  
+󿐣 : 󿐧 󿐫 󿐯 󿓼 󿓽  
+󿑒 : 󿑆  
 
-󿐀 󿐁 󿔀 󿔁 󿔂 󿔃 󿔄 󿔅 󿔆 󿔇 󿔈 󿑫
+󿐀 󿐁 󿔀 󿔁 󿔂 󿔃 󿔄 󿔅 󿔆 󿔇 󿔈 󿑫  
 
 󿐚 looks more like 𐋁 𐙪 Ⴟ ≈ 𓍳 𓍲 𐠦 ɡ @ Berber šʳ < tṛ́ 𐙞 𓍶 #šn < [[turn]]  
 
-28
+28  
 
-# Astrolabe numerals numbers [f57v](https://www.voynichese.com/#/f57v/431) ![4x17](https://pannous.com/files/voynich_astrolabe_4x17.png)
-0 / 1  󿐔  EVA o(82) 󿐐 󿐒 󿐓 󿒁 󿐕 󿐖 vs 󿐗 
-1 / 2  󿐚  EVA l(58) 󿒧 𐠦 𐋁 vs 󿐗 vs 4 in contemporary latin 
-2 / 3  󿐉  EVA d(51) 󿒨 󿐋 󿐂 
-3 / 4  󿐃  EVA r(98) ≈ 12 󿒠 󿑏 󿑤 󿑠 󿒀 󿐱 󿐊 
-4 / 5  󿐛  EVA v(7) 󿒲  vs 7 in contemporary latin 
+# Astrolabe numerals numbers [f57v](https://www.voynichese.com/#/f57v/431) ![4x17](https://pannous.com/files/voynich_astrolabe_4x17.png)  
+0 / 1  󿐔  EVA o(82) 󿐐 󿐒 󿐓 󿒁 󿐕 󿐖 vs 󿐗  
+1 / 2  󿐚  EVA l(58) 󿒧 𐠦 𐋁 vs 󿐗 vs 4 in contemporary latin  
+2 / 3  󿐉  EVA d(51) 󿒨 󿐋 󿐂  
+3 / 4  󿐃  EVA r(98) ≈ 12 󿒠 󿑏 󿑤 󿑠 󿒀 󿐱 󿐊  
+4 / 5  󿐛  EVA v(7) 󿒲  vs 7 in contemporary latin  
 5 / 6  󿐜  EVA x(9) 󿐼 󿐽 󿐾 󿑹 ≠ 𐀺 ᵍwoʳ  
 6 / 7  󿐢  EVA k(13)  
-7 / 8  󿐄/󿐟 EVA m(11)  ⚠️ ≠ k 󿐞 󿑰 󿑮 󿑘 󿐷 ≈
+7 / 8  󿐄/󿐟 EVA m(11)  ⚠️ ≠ k 󿐞 󿑰 󿑮 󿑘 󿐷 ≈  
 8 / 9  󿐠/󿐡/󿑒  p(5)/f(8)/?  󿓘 󿓙 󿓚 󿑟 󿑡 󿑺  𓊪𓋴𓆓  
-9 /10  󿑩  EVA @169;v  (2×5 L󿐚×󿐛) !  󿐣 󿐃 @169; is just the 'L' part
-10/11  󿐣  EVA t(8) (11 󿐚󿐚)
-11/12  󿑏  EVA ? ⚠️ ≆ 󿐃 4 r(98) ≆ 7 󿐞 󿐟 󿑠 ≠ 󿑤 󿐊  ⚠️
-12/13  󿑪  EVA @170
-13/14  󿑫  EVA @171  󿐀 + 󿑮 + 󿐁 ligature?  <> 󿐷 ♑ 󿑸 󿑜  
-14/15  󿐗  EVA y(151) 󿐘 󿐙 󿑭 vs 󿐈 󿐕 󿐖 
-15/16  󿐅/󿐌 EVA c(7) 󿐴 ≈ 󿐆 󿐇 󿐎 󿐏 h 
-16/17  󿑬/󿑀 EVA @172 󿑁 󿒃 <> 󿐝 󿑧 ? 󿒸 󿒺  vs 󿐅 ≠ 󿐃 'r'
-absent :  󿐀 󿐁 via ligature  󿑫 ≈ 󿐀 + 󿑮 + 󿐁
-absent : 17 󿑀 ≈ 󿐝 EVA q? 12 󿑏 ≈ 󿐊 EVA s?   󿒘 󿒙 󿐝 󿑧 󿑨  󿐊 󿐑   
+9 /10  󿑩  EVA @169;v  (2×5 L󿐚×󿐛) !  󿐣 󿐃 @169; is just the 'L' part  
+10/11  󿐣  EVA t(8) (11 󿐚󿐚)  
+11/12  󿑏  EVA ? ⚠️ ≆ 󿐃 4 r(98) ≆ 7 󿐞 󿐟 󿑠 ≠ 󿑤 󿐊  ⚠️  
+12/13  󿑪  EVA @170  
+13/14  󿑫  EVA @171  󿐀 + 󿑮 + 󿐁 ligature?  ⇔ 󿐷 ♑ 󿑸 󿑜  
+14/15  󿐗  EVA y(151) 󿐘 󿐙 󿑭 vs 󿐈 󿐕 󿐖  
+15/16  󿐅/󿐌 EVA c(7) 󿐴 ≈ 󿐆 󿐇 󿐎 󿐏 h  
+16/17  󿑬/󿑀 EVA @172 󿑁 󿒃 ⇔ 󿐝 󿑧 ? 󿒸 󿒺  vs 󿐅 ≠ 󿐃 'r'  
+absent :  󿐀 󿐁 via ligature  󿑫 ≈ 󿐀 + 󿑮 + 󿐁  
+absent : 17 󿑀 ≈ 󿐝 EVA q? 12 󿑏 ≈ 󿐊 EVA s?   󿒘 󿒙 󿐝 󿑧 󿑨  󿐊 󿐑  
 
-17 may show up in schemes such as in In ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) [Astronomical_ceiling](https://en.wikipedia.org/wiki/Astronomical_ceiling_of_Senenmut's_Tomb)
-365 = 12 "months" à 24 days + 5 extra days BETWEEN MONTHS + 17 see half-[[decan]]s
+17 may show up in schemes such as in In ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) [Astronomical_ceiling](https://en.wikipedia.org/wiki/Astronomical_ceiling_of_Senenmut's_Tomb)  
+365 = 12 "months" à 24 days + 5 extra days BETWEEN MONTHS + 17 see half-[[decan]]s  
 
-# mariner’s astrolabe or a nocturnal.
-https://ciphermysteries.com/2010/07/01/astrolabes-nocturnals-and-voynich-manuscript-page-f57v
+# mariner’s astrolabe or a nocturnal.  
+https://ciphermysteries.com/2010/07/01/astrolabes-nocturnals-and-voynich-manuscript-page-f57v  
 
-𓇳 Ra Sun in center "only came into use around 1480" => "Polaris" ƒ?
+𓇳 Ra Sun in center "only came into use around 1480" => "Polaris" ƒ?  
 
-󿑫 was in fact 󿐀 + 󿐷 ≈ 󿐀 + 󿐁 joined by 󿑮 (later added) so the absent characters are now ALL explained!
-why the strange 'ligature'? 'cipher' or other 'reason' 󿑯 󿑐 󿒧 󿐂
+󿑫 was in fact 󿐀 + 󿐷 ≈ 󿐀 + 󿐁 joined by 󿑮 (later added) so the absent characters are now ALL explained!  
+why the strange 'ligature'? 'cipher' or other 'reason' 󿑯 󿑐 󿒧 󿐂  
 
-AGAINST the 17->18 un-merger theory is this wheel with 17 entries:
-https://www.voynichese.com/#/f67v1/exa:sotey/720.5999755859375
+AGAINST the 17⇨18 un-merger theory is this wheel with 17 entries:  
+https://www.voynichese.com/#/f67v1/exa:sotey/720.5999755859375  
 
 4 × 18 = 72 now makes sense as 72 x 5° = 360° 𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day  
 
-72 is very remeniscent of syllabaries with (1+5)×12 = 60 + (12 consonants × 5 vowels + ø) see [[Elamite]] and [[Linear-B]] 
+72 is very remeniscent of syllabaries with (1+5)×12 = 60 + (12 consonants × 5 vowels + ø) see [[Elamite]] and [[Linear-B]]  
 
-72 “names” or “spirits” rooted in Jewish and Hermetic numerology: 72 angels, 72 demons (Ars Goetia compiled in the mid-17th century from materials several centuries older), 72 divine names (Kabbalah, 72 three-letter [combinations](https://chatgpt.com/share/68e53841-1974-8005-82c6-50f6b1921b90) 󿐜 󿐊 󿐚), each associated with a 5° arc. 
+72 “names” or “spirits” rooted in Jewish and Hermetic numerology: 72 angels, 72 demons (Ars Goetia compiled in the mid-17th century from materials several centuries older), 72 divine names (Kabbalah, 72 three-letter [combinations](https://chatgpt.com/share/68e53841-1974-8005-82c6-50f6b1921b90) 󿐜 󿐊 󿐚), each associated with a 5° arc.  
 
-Christian-Hermetic dimension: the 72 disciples sent out by Christ (Luke 10:1)
+Christian-Hermetic dimension: the 72 disciples sent out by Christ (Luke 10:1)  
 
-36 × 10° decans => 18 × 20 (4×5) double/semi decans "scores"
+36 × 10° decans => 18 × 20 (4×5) double/semi decans "scores"  
 
-To overcome the problems posed by the doctrine of God's transcendence, the early Jewish mystics developed an emanation theory in which the alphabet played an important part. They taught that the universe was divided into ten angelic spheres, each one governed by an intermediary or emanation of the divine. 
+To overcome the problems posed by the doctrine of God's transcendence, the early Jewish mystics developed an emanation theory in which the alphabet played an important part. They taught that the universe was divided into ten angelic spheres, each one governed by an intermediary or emanation of the divine.  
 
-The 72-fold name is highly important to Sefer Raziel HaMalakh. It is derived from Exodus 14:19–21, read boustrophedonically to produce 72 names of three letters. This method was explained by Rashi, as well as in Sefer HaBahir (c. 1150~1200). Kabbalist legends state that the 72-fold name was used by Moses to cross the Red Sea, and that it could grant later holy men the power to cast out demons, heal the sick, prevent natural disasters, and even kill enemies.
+The 72-fold name is highly important to Sefer Raziel HaMalakh. It is derived from Exodus 14:19–21, read boustrophedonically to produce 72 names of three letters. This method was explained by Rashi, as well as in Sefer HaBahir (c. 1150⋍1200). Kabbalist legends state that the 72-fold name was used by Moses to cross the Red Sea, and that it could grant later holy men the power to cast out demons, heal the sick, prevent natural disasters, and even kill enemies.  
 
 
-72 hou (候), seasonal subdivisions of the year, but these are temporal (days) rather than angular.
-72 hou = 3 × 24 节气 jiéqì not 4 × 18 :(  七十二候 shichijūni kō [phenological](https://chatgpt.com/share/68e54473-8ac4-8005-9c02-e1abf9447faf) 
+72 hou (候), seasonal subdivisions of the year, but these are temporal (days) rather than angular.  
+72 hou = 3 × 24 节气 jiéqì not 4 × 18 :(  七十二候 shichijūni kō [phenological](https://chatgpt.com/share/68e54473-8ac4-8005-9c02-e1abf9447faf)  
 
-•In Greek astronomical texts, 72 is linked to the precession of the equinoxes (≈ 1° every 72 years, known from Hipparchus onward). This was treated numerically, not as a partition of the zodiac.
+•In Greek astronomical texts, 72 is linked to the precession of the equinoxes (≈ 1° every 72 years, known from Hipparchus onward). This was treated numerically, not as a partition of the zodiac.  
 
-Medieval scholars (e.g. Ramon Llull, d. 1316) used rotating wheels with alphabets to generate combinatorial sequences of divine attributes. Those wheels often had 16, 18, or 20 divisions. f57v has the exact “Llullian look”. ![b…r](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F5f%2F54%2Fd1%2F5f54d1a98fd8137cabec37d4a80a770d.jpg&f=1&nofb=1&ipt=4132130a20b48dfb4611a03369f0cee8886686c01957adc8e24f06c158d5da40) ![b…k](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fe5hougg55fx.exactdn.com%2Fwp-content%2Fuploads%2F2023%2F06%2FRamon-Llull-Memory-Wheel.jpg&f=1&nofb=1&ipt=dc7807ad232af3f7284c64382f1b50fd60701caffe2f78ee056ba42bc00cbb91) Starting with "B" though:
-A = 𓇳 (center) / T Theos terminal?
-9 x 2 / 
-B bonum
-C magnum
-D durans
-E potens
-F sapiens
-G volens
-H virtus
-I verum
+Medieval scholars (e.g. Ramon Llull, d. 1316) used rotating wheels with alphabets to generate combinatorial sequences of divine attributes. Those wheels often had 16, 18, or 20 divisions. f57v has the exact “Llullian look”. ![b…r](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F5f%2F54%2Fd1%2F5f54d1a98fd8137cabec37d4a80a770d.jpg&f=1&nofb=1&ipt=4132130a20b48dfb4611a03369f0cee8886686c01957adc8e24f06c158d5da40) ![b…k](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fe5hougg55fx.exactdn.com%2Fwp-content%2Fuploads%2F2023%2F06%2FRamon-Llull-Memory-Wheel.jpg&f=1&nofb=1&ipt=dc7807ad232af3f7284c64382f1b50fd60701caffe2f78ee056ba42bc00cbb91) Starting with "B" though:  
+A = 𓇳 (center) / T Theos terminal?  
+9 x 2 /  
+B bonum  
+C magnum  
+D durans  
+E potens  
+F sapiens  
+G volens  
+H virtus  
+I verum  
 K gloria /  
-L perfect
-M just
-N larg-
-O miser
-P humil-
-Q domino-
-R patient
+L perfect  
+M just  
+N larg-  
+O miser  
+P humil-  
+Q domino-  
+R patient  
 
 
-2 × 18
-The sky was divided into 36 star groups (sbꜣw), each rising at 10-day intervals, used to mark night hours. This forms a numbering system of 36 repeating units.
+2 × 18  
+The sky was divided into 36 star groups (sbꜣw), each rising at 10-day intervals, used to mark night hours. This forms a numbering system of 36 repeating units.  
 
 
-Latin numbers: 󿐚 ≈ 𐠦 = 4 vs 2  󿐛 ≈ 7 vs 5
+Latin numbers: 󿐚 ≈ 𐠦 = 4 vs 2  󿐛 ≈ 7 vs 5  
 
-Overlap with other numbers:
-1 󿐔 ≈ 󿐔 EVA 'o' 𓇳 ✅
-2 󿐚 ≈ 󿐃 EVA 'r' 𓆄 ≈ 12
-3 󿐉 ≠ 󿐗 EVA 'y' 𓏘
-4 󿐃 ≠ 󿐌 EVA 'c' 󿐆 'e' 󿐏 'h' ?
-5 󿐛 ≈ 𓎆 EVA 'v' 𓏏 𓇯 ✅ 
-6 󿐜 ≠ 󿐢 EVA 'k' 𓊨𓁹
-7 󿐢 ≠ 󿐊 EVA 's' 𓊨𓏏 
-8 󿐟 ≈ 󿐡 EVA 'p' ✅
-9 󿐠/󿐡/󿑒  𓊪 𓋴 𓆓  𓉠 'new'
+Overlap with other numbers:  
+1 󿐔 ≈ 󿐔 EVA 'o' 𓇳 ✅  
+2 󿐚 ≈ 󿐃 EVA 'r' 𓆄 ≈ 12  
+3 󿐉 ≠ 󿐗 EVA 'y' 𓏘  
+4 󿐃 ≠ 󿐌 EVA 'c' 󿐆 'e' 󿐏 'h' ?  
+5 󿐛 ≈ 𓎆 EVA 'v' 𓏏 𓇯 ✅  
+6 󿐜 ≠ 󿐢 EVA 'k' 𓊨𓁹  
+7 󿐢 ≠ 󿐊 EVA 's' 𓊨𓏏  
+8 󿐟 ≈ 󿐡 EVA 'p' ✅  
+9 󿐠/󿐡/󿑒  𓊪 𓋴 𓆓  𓉠 'new'  
 
-󿐔 ain as first letter of alphabet!
+󿐔 ain as first letter of alphabet!  
 
 1 α 𓇳 ᵖraᵗ  protoˢ proˢ ᵠerst ⲟⲩⲁ! first בראשית be'reshid πraš  
 2 β 𓆄  shuᵇ  shubat ≈ zweit / zwein > •shuni 𒁹𒁹 šina שניים …  
@@ -708,76 +708,76 @@ Overlap with other numbers:
 8 Η 𓃫 'chaot  
 9 Θ 𓉠 Nephthys ≈ Nun-phthys 𐦊 𓊪 𓋴 𓆓 ?  
 
-Inner circle ABC?:
+Inner circle ABC?:  
 󿐜 󿐊 󿐚 (preamble) :  
 
-a b c d e ef!  g h  i   j k l  m n  o p q r es  t u v  w x y z + [Ψ](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fe5hougg55fx.exactdn.com%2Fwp-content%2Fuploads%2F2023%2F06%2FBruno-Memory-Wheel-for-Composing-Mnemonic-Imagery.jpg%3Fstrip%3Dall%26lossy%3D1%26quality%3D60%26ssl%3D1&f=1&nofb=1&ipt=a580c60ee193662796edfa11e16302a023f8d131f25f72d81f83791896062eaf)
-󿐔 󿐛 󿐚  󿐃 󿐟 󿐐󿔅  󿐉 󿑪  󿐎   󿐠 󿐊  󿐗  󿐚 󿐢  󿐜 󿐚 󿐃 󿒇  󿔆 󿐔  󿐃 𓎆  󿐣 󿐚 󿐊 󿐉 󿐗 
+a b c d e ef!  g h  i   j k l  m n  o p q r es  t u v  w x y z + [Ψ](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fe5hougg55fx.exactdn.com%2Fwp-content%2Fuploads%2F2023%2F06%2FBruno-Memory-Wheel-for-Composing-Mnemonic-Imagery.jpg%3Fstrip%3Dall%26lossy%3D1%26quality%3D60%26ssl%3D1&f=1&nofb=1&ipt=a580c60ee193662796edfa11e16302a023f8d131f25f72d81f83791896062eaf)  
+󿐔 󿐛 󿐚  󿐃 󿐟 󿐐󿔅  󿐉 󿑪  󿐎   󿐠 󿐊  󿐗  󿐚 󿐢  󿐜 󿐚 󿐃 󿒇  󿔆 󿐔  󿐃 𓎆  󿐣 󿐚 󿐊 󿐉 󿐗  
 1 5 2 4 8 aiin 3 13 16? 9 s 15 2  
-0 1 2 4 8 16
+0 1 2 4 8 16  
 
-18 letter alphabet? 
-Irish Ogham 
-Icelandic Futhark 16 runes, variants later expanded to 18–19 
-Hawaiian alphabet (1800ƒƒƒ) Polynesian languages often hover around 17–18 symbols
-Maltese medieval scripts!
+18 letter alphabet?  
+Irish Ogham  
+Icelandic Futhark 16 runes, variants later expanded to 18–19  
+Hawaiian alphabet (1800ƒƒƒ) Polynesian languages often hover around 17–18 symbols  
+Maltese medieval scripts!  
 
-8 / 12 / 30
-𒀭 on https://www.voynichese.com/#f67r2 (the “star map” with Pleiades-like clusters), stars are arranged in sevens, nines, and twelves. If f57v’s 72 is linked to those, the whole manuscript could be a compendium of “cosmic cycles” rather than one technical tradition. That is: f57v shows the abstract cycle; the zodiac folios show the applied version.
+8 / 12 / 30  
+𒀭 on https://www.voynichese.com/#f67r2 (the “star map” with Pleiades-like clusters), stars are arranged in sevens, nines, and twelves. If f57v’s 72 is linked to those, the whole manuscript could be a compendium of “cosmic cycles” rather than one technical tradition. That is: f57v shows the abstract cycle; the zodiac folios show the applied version.  
 
-folio 57 back, line 1 󿐉󿐐󿐀󿐃󿐐󿐚
-folio 57 back, line 2 󿐛 󿐊󿐐󿐚󿐗 󿐊󿐔󿐆󿐔󿐊 󿐛󿐊 󿐐󿐃 󿐔󿐢󿐆󿐆󿐊 󿐔 󿐉 󿐊󿐔󿐌󿐠󿐌󿐏󿐆󿐆󿐊 󿐚 󿐋 󿐊󿐔󿐊 󿐔󿐢󿐆󿐗 󿐉󿐆󿐠󿐔 󿐠 󿐔 󿐃󿐢󿐆󿐉󿐐󿐄 󿐊󿐏 󿐔󿐠󿐔󿐚 󿐊󿐐󿐃 󿐉󿐉󿐐󿐚 󿐗󿐣󿐗 󿐊 󿐗 󿐉󿐐󿐀󿐀󿐊 󿐔󿐣󿐆[?:󿐆] 󿐉󿐊󿐏󿐉󿐗 󿐉󿐢󿐐󿐚[󿐃:󿐊] 󿐔󿐣󿐗 󿐡󿐌󿐏󿐆󿐆󿐗,󿐐,󿐃 󿐔󿐡,󿐐,󿐀󿐀󿐁,󿐉󿐐󿐚 󿐢󿐐󿐃,󿐔󿐉󿐗,󿐛󿐃,󿐔 󿐢,󿐆,󿐆󿐗,󿐉󿐐󿐃,󿐐󿐄,󿐝󿐔󿐢,󿐐󿐃,󿐔󿐢󿐐,󿐚 󿐔󿐢󿐐,󿐚 󿐉,󿐔 󿐚 󿐊,󿐏,󿐢,󿐆󿐐󿐚 󿐉󿐗󿐉,󿐌󿐏[?:󿐋] 󿐔 󿐢 󿐊󿐏󿐆󿐃,󿐊󿐐󿐀󿐀󿐁
-folio 57 back, line 3 
+folio 57 back, line 1 󿐉󿐐󿐀󿐃󿐐󿐚  
+folio 57 back, line 2 󿐛 󿐊󿐐󿐚󿐗 󿐊󿐔󿐆󿐔󿐊 󿐛󿐊 󿐐󿐃 󿐔󿐢󿐆󿐆󿐊 󿐔 󿐉 󿐊󿐔󿐌󿐠󿐌󿐏󿐆󿐆󿐊 󿐚 󿐋 󿐊󿐔󿐊 󿐔󿐢󿐆󿐗 󿐉󿐆󿐠󿐔 󿐠 󿐔 󿐃󿐢󿐆󿐉󿐐󿐄 󿐊󿐏 󿐔󿐠󿐔󿐚 󿐊󿐐󿐃 󿐉󿐉󿐐󿐚 󿐗󿐣󿐗 󿐊 󿐗 󿐉󿐐󿐀󿐀󿐊 󿐔󿐣󿐆[?:󿐆] 󿐉󿐊󿐏󿐉󿐗 󿐉󿐢󿐐󿐚[󿐃:󿐊] 󿐔󿐣󿐗 󿐡󿐌󿐏󿐆󿐆󿐗,󿐐,󿐃 󿐔󿐡,󿐐,󿐀󿐀󿐁,󿐉󿐐󿐚 󿐢󿐐󿐃,󿐔󿐉󿐗,󿐛󿐃,󿐔 󿐢,󿐆,󿐆󿐗,󿐉󿐐󿐃,󿐐󿐄,󿐝󿐔󿐢,󿐐󿐃,󿐔󿐢󿐐,󿐚 󿐔󿐢󿐐,󿐚 󿐉,󿐔 󿐚 󿐊,󿐏,󿐢,󿐆󿐐󿐚 󿐉󿐗󿐉,󿐌󿐏[?:󿐋] 󿐔 󿐢 󿐊󿐏󿐆󿐃,󿐊󿐐󿐀󿐀󿐁  
+folio 57 back, line 3  
 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐅 󿑀  
 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐌 󿑀  
 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐌 󿑀  
-󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐌 󿑀
-folio 57 back, line 4 󿐉󿐐󿐀󿐀󿐁 󿐔󿐣󿐆󿐗 󿐔󿐠[󿐆󿐆:󿐌󿐏]󿐆󿐗 󿐊󿐏󿐆󿐊 󿐔 󿐉 󿐔󿐢󿐆󿐆󿐔󿐉 󿐚 󿐔 󿐚󿐢󿐆󿐆󿐔󿐚 󿐉󿐢󿐆󿐉󿐐󿐃 󿐗󿐠 󿐐󿐃󿐔󿐊 󿐊 󿐗 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁 󿐢 󿐆󿐆󿐆󿐣󿐗 󿐜 󿐉󿐆󿐆󿐔󿐉󿐐󿐚 󿐛󿐔 󿐣󿐌󿐏󿐔󿐃 {󿐌󿐏󿐰} 󿐢󿐆󿐉󿐐󿐃 󿐉󿐐󿐚 󿑀 󿐉󿐐󿐀󿐀󿐁 󿐐󿐀󿐀󿐁 󿐔󿐣󿐐󿐚 󿐉󿐐󿐃󿐔 󿐛
-folio 57 back, line 5 󿐔 [󿐛:󿐐] 󿐚 󿐃 󿐄 󿐐󿐀󿐀󿐁 󿐉 󿑪 󿐌 󿐠 [󿐊:󿐃] 󿐗 󿐚 󿐢 󿐜 󿐚 󿐃 󿑫,󿐐󿐃 󿐔 󿐃 [󿐐:?] 󿐣 󿐚 [󿐊:󿐃] 󿐉 󿐗 󿐉󿐐󿐃 󿐣󿐆󿐔󿐉󿐐󿐃 󿐔󿐣󿐔󿐉󿐐󿐚 󿐊󿐏󿐆󿐢󿐗 󿐔󿐣󿐆󿐆󿐔󿐉󿐗 󿐜 [󿐊:󿐃] 󿐚
-folio 57 back, line 6 󿐔󿐣󿐔󿐉󿐐󿐃󿐐[󿐋:󿐄]
-folio 57 back, line 7 󿐔󿐡󿐐󿐃󿐐󿐀󿐃󿐉󿐚󿐗
-folio 57 back, line 8 󿐔󿐚󿐢󿐆󿐆󿐉󿐐󿐚
-folio 57 back, line 9 󿐔󿐣󿐐󿐃󿐉󿐐󿐚󿐗
-folio 57 back, line 10 󿐐󿐃󿐢[󿐐:󿐔]󿐚󿐉󿐗
-folio 57 back, line 11 󿐐󿐃󿐐?󿐐󿐃󿐐󿐃
-folio 57 back, line 12 󿐔󿐢󿐆󿐆󿐚󿐗
-folio 57 back, line 13 󿐔󿐌󿐠󿐏󿐔󿐃,󿐔󿐢󿐆󿐐󿐃
+󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐌 󿑀  
+folio 57 back, line 4 󿐉󿐐󿐀󿐀󿐁 󿐔󿐣󿐆󿐗 󿐔󿐠[󿐆󿐆:󿐌󿐏]󿐆󿐗 󿐊󿐏󿐆󿐊 󿐔 󿐉 󿐔󿐢󿐆󿐆󿐔󿐉 󿐚 󿐔 󿐚󿐢󿐆󿐆󿐔󿐚 󿐉󿐢󿐆󿐉󿐐󿐃 󿐗󿐠 󿐐󿐃󿐔󿐊 󿐊 󿐗 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁 󿐢 󿐆󿐆󿐆󿐣󿐗 󿐜 󿐉󿐆󿐆󿐔󿐉󿐐󿐚 󿐛󿐔 󿐣󿐌󿐏󿐔󿐃 {󿐌󿐏󿐰} 󿐢󿐆󿐉󿐐󿐃 󿐉󿐐󿐚 󿑀 󿐉󿐐󿐀󿐀󿐁 󿐐󿐀󿐀󿐁 󿐔󿐣󿐐󿐚 󿐉󿐐󿐃󿐔 󿐛  
+folio 57 back, line 5 󿐔 [󿐛:󿐐] 󿐚 󿐃 󿐄 󿐐󿐀󿐀󿐁 󿐉 󿑪 󿐌 󿐠 [󿐊:󿐃] 󿐗 󿐚 󿐢 󿐜 󿐚 󿐃 󿑫,󿐐󿐃 󿐔 󿐃 [󿐐:?] 󿐣 󿐚 [󿐊:󿐃] 󿐉 󿐗 󿐉󿐐󿐃 󿐣󿐆󿐔󿐉󿐐󿐃 󿐔󿐣󿐔󿐉󿐐󿐚 󿐊󿐏󿐆󿐢󿐗 󿐔󿐣󿐆󿐆󿐔󿐉󿐗 󿐜 [󿐊:󿐃] 󿐚  
+folio 57 back, line 6 󿐔󿐣󿐔󿐉󿐐󿐃󿐐[󿐋:󿐄]  
+folio 57 back, line 7 󿐔󿐡󿐐󿐃󿐐󿐀󿐃󿐉󿐚󿐗  
+folio 57 back, line 8 󿐔󿐚󿐢󿐆󿐆󿐉󿐐󿐚  
+folio 57 back, line 9 󿐔󿐣󿐐󿐃󿐉󿐐󿐚󿐗  
+folio 57 back, line 10 󿐐󿐃󿐢[󿐐:󿐔]󿐚󿐉󿐗  
+folio 57 back, line 11 󿐐󿐃󿐐?󿐐󿐃󿐐󿐃  
+folio 57 back, line 12 󿐔󿐢󿐆󿐆󿐚󿐗  
+folio 57 back, line 13 󿐔󿐌󿐠󿐏󿐔󿐃,󿐔󿐢󿐆󿐐󿐃  
 
-Character explained(?) 󿐡󿐌󿐏󿐆󿐉󿐐󿐃 protoˢ … 󿐊 : 󿐊󿐔󿐃 󿐊󿐏󿐆󿐢󿐗     󿐚 : 󿐉󿐚 󿐊󿐏󿐌󿐢󿐏󿐗   󿐝 : 󿐝󿐔󿐢󿐌󿐏󿐉󿐗 
-folio 75 back, line 1 󿐡󿐌󿐏󿐆󿐉󿐐󿐃 󿐔󿐡󿐌󿐏󿐆󿐉󿐗 󿐝󿐔󿐢󿐆󿐉󿐗 󿐔󿐡󿐌󿐏󿐆󿐉󿐗 󿐝󿐔󿐡󿐉󿐗 󿐉󿐐󿐀󿐁 󿐌󿐏󿐆󿐣󿐐󿐊 󿐌󿐏{󿐌󿐡󿐏󿐏}󿐗 󿐝󿐔󿐣󿐐󿐄
-folio 75 back, line 2 󿐊
-folio 75 back, line 3 󿐊󿐔󿐃 󿐊󿐏󿐆󿐢󿐗 󿐝󿐔󿐢󿐐󿐀󿐁 󿐔󿐢󿐐󿐚 󿐉󿐐󿐚 󿐔󿐚󿐌󿐏󿐆󿐉󿐗 󿐉󿐐󿐀󿐀󿐁 󿐌󿐏󿐌󿐢󿐏󿐗 󿐚󿐢󿐐󿐃 󿐌󿐏󿐌󿐢󿐏󿐗,󿐃󿐔󿐄
-folio 75 back, line 4 󿐚
-folio 75 back, line 5 󿐉󿐚 󿐊󿐏󿐌󿐢󿐏󿐗 󿐢󿐐󿐀󿐁 󿐔󿐚󿐌󿐏󿐆󿐗 󿐝󿐔󿐢󿐐󿐀󿐁 󿐉󿐐󿐚󿐗󿐃󿐉 󿐉󿐚 󿐊󿐏󿐆󿐉󿐗 󿐝󿐔󿐣󿐆󿐆󿐉󿐗 󿐌󿐣󿐏󿐆󿐉󿐗 󿐚󿐔󿐚󿐗
-folio 75 back, line 6 󿐚
-folio 75 back, line 7 󿐝󿐔󿐢󿐌󿐏󿐉󿐗 󿐝󿐔󿐢󿐐󿐚 󿐉󿐐󿐚 󿐔󿐚 󿐌󿐏󿐆󿐣󿐗 󿐚󿐌󿐏󿐉󿐗 󿐊󿐏󿐆󿐉󿐗 󿐌󿐏󿐆󿐉 󿐔󿐣󿐆󿐉󿐗 󿐝󿐔󿐣󿐆󿐉󿐗 󿐔󿐣󿐐󿐃
-folio 75 back, line 8 󿐔
-folio 75 back, line 9 󿐃
-folio 75 back, line 10 󿐝󿐔󿐢󿐆󿐆󿐉 󿐌󿐏󿐆󿐉󿐗,󿐢󿐗 󿐔󿐢󿐆󿐉󿐗 󿐚󿐌󿐏󿐆󿐉󿐗 󿐉󿐐󿐃,󿐔󿐉󿐗 󿐉󿐌󿐏󿐆󿐉󿐗 󿐉󿐐󿐃 󿐔󿐚󿐌󿐏󿐆󿐉󿐗 󿐔󿐣󿐆󿐉󿐗 󿐝󿐔󿐢󿐗
-folio 75 back, line 11 󿐊
-folio 75 back, line 12 󿐝󿐔󿐢󿐆󿐉󿐗 󿐃󿐊󿐏󿐆󿐗 󿐝󿐔󿐚 󿐌󿐏󿐆󿐗 󿐔󿐚 󿐌󿐏󿐆󿐗 󿐢󿐆󿐆󿐉 󿐊󿐔󿐚 󿐢󿐆󿐗 󿐉󿐗,󿐢󿐆󿐉󿐗 󿐝󿐔󿐢󿐐󿐚 󿐉󿐐󿐃 󿐔󿐚󿐗
+Character explained(?) 󿐡󿐌󿐏󿐆󿐉󿐐󿐃 protoˢ … 󿐊 : 󿐊󿐔󿐃 󿐊󿐏󿐆󿐢󿐗     󿐚 : 󿐉󿐚 󿐊󿐏󿐌󿐢󿐏󿐗   󿐝 : 󿐝󿐔󿐢󿐌󿐏󿐉󿐗  
+folio 75 back, line 1 󿐡󿐌󿐏󿐆󿐉󿐐󿐃 󿐔󿐡󿐌󿐏󿐆󿐉󿐗 󿐝󿐔󿐢󿐆󿐉󿐗 󿐔󿐡󿐌󿐏󿐆󿐉󿐗 󿐝󿐔󿐡󿐉󿐗 󿐉󿐐󿐀󿐁 󿐌󿐏󿐆󿐣󿐐󿐊 󿐌󿐏{󿐌󿐡󿐏󿐏}󿐗 󿐝󿐔󿐣󿐐󿐄  
+folio 75 back, line 2 󿐊  
+folio 75 back, line 3 󿐊󿐔󿐃 󿐊󿐏󿐆󿐢󿐗 󿐝󿐔󿐢󿐐󿐀󿐁 󿐔󿐢󿐐󿐚 󿐉󿐐󿐚 󿐔󿐚󿐌󿐏󿐆󿐉󿐗 󿐉󿐐󿐀󿐀󿐁 󿐌󿐏󿐌󿐢󿐏󿐗 󿐚󿐢󿐐󿐃 󿐌󿐏󿐌󿐢󿐏󿐗,󿐃󿐔󿐄  
+folio 75 back, line 4 󿐚  
+folio 75 back, line 5 󿐉󿐚 󿐊󿐏󿐌󿐢󿐏󿐗 󿐢󿐐󿐀󿐁 󿐔󿐚󿐌󿐏󿐆󿐗 󿐝󿐔󿐢󿐐󿐀󿐁 󿐉󿐐󿐚󿐗󿐃󿐉 󿐉󿐚 󿐊󿐏󿐆󿐉󿐗 󿐝󿐔󿐣󿐆󿐆󿐉󿐗 󿐌󿐣󿐏󿐆󿐉󿐗 󿐚󿐔󿐚󿐗  
+folio 75 back, line 6 󿐚  
+folio 75 back, line 7 󿐝󿐔󿐢󿐌󿐏󿐉󿐗 󿐝󿐔󿐢󿐐󿐚 󿐉󿐐󿐚 󿐔󿐚 󿐌󿐏󿐆󿐣󿐗 󿐚󿐌󿐏󿐉󿐗 󿐊󿐏󿐆󿐉󿐗 󿐌󿐏󿐆󿐉 󿐔󿐣󿐆󿐉󿐗 󿐝󿐔󿐣󿐆󿐉󿐗 󿐔󿐣󿐐󿐃  
+folio 75 back, line 8 󿐔  
+folio 75 back, line 9 󿐃  
+folio 75 back, line 10 󿐝󿐔󿐢󿐆󿐆󿐉 󿐌󿐏󿐆󿐉󿐗,󿐢󿐗 󿐔󿐢󿐆󿐉󿐗 󿐚󿐌󿐏󿐆󿐉󿐗 󿐉󿐐󿐃,󿐔󿐉󿐗 󿐉󿐌󿐏󿐆󿐉󿐗 󿐉󿐐󿐃 󿐔󿐚󿐌󿐏󿐆󿐉󿐗 󿐔󿐣󿐆󿐉󿐗 󿐝󿐔󿐢󿐗  
+folio 75 back, line 11 󿐊  
+folio 75 back, line 12 󿐝󿐔󿐢󿐆󿐉󿐗 󿐃󿐊󿐏󿐆󿐗 󿐝󿐔󿐚 󿐌󿐏󿐆󿐗 󿐔󿐚 󿐌󿐏󿐆󿐗 󿐢󿐆󿐆󿐉 󿐊󿐔󿐚 󿐢󿐆󿐗 󿐉󿐗,󿐢󿐆󿐉󿐗 󿐝󿐔󿐢󿐐󿐚 󿐉󿐐󿐃 󿐔󿐚󿐗  
 
-Numbers 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐌 󿑀 reoccuring in
-[6 Segment circle](https://www.voynichese.com/#/f69r/)
-󿐔 󿐚 󿐊 󿐂 󿐗 󿐉  (󿐊->󿐃 󿐂? )
+Numbers 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐌 󿑀 reoccuring in  
+[6 Segment circle](https://www.voynichese.com/#/f69r/)  
+󿐔 󿐚 󿐊 󿐂 󿐗 󿐉  (󿐊⇨󿐃 󿐂? )  
 
-[8 Segment circle](https://www.voynichese.com/#/f68v2)
+[8 Segment circle](https://www.voynichese.com/#/f68v2)  
 
-[6/9 Segment circle](https://www.voynichese.com/#/f70r1/)  󿐌󿐏󿐔󿐉󿐐󿐚 󿐔󿐢󿐔󿐊󿐉 󿐗󿐢󿐆󿐐󿐚 󿐔󿐢󿐆󿐔󿐉󿐄 󿐔󿐣󿐔󿐉󿐗 󿐗󿐡󿐔󿐚󿐔󿐚 (hypo: 𓀡)    9 o'clock = 󿐗󿐢󿐆󿐐󿐚 level
+[6/9 Segment circle](https://www.voynichese.com/#/f70r1/)  󿐌󿐏󿐔󿐉󿐐󿐚 󿐔󿐢󿐔󿐊󿐉 󿐗󿐢󿐆󿐐󿐚 󿐔󿐢󿐆󿐔󿐉󿐄 󿐔󿐣󿐔󿐉󿐗 󿐗󿐡󿐔󿐚󿐔󿐚 (hypo: 𓀡)    9 o'clock = 󿐗󿐢󿐆󿐐󿐚 level  
 
-[28 Segment circle](https://www.voynichese.com/#/f69v/)
+[28 Segment circle](https://www.voynichese.com/#/f69v/)  
 
-[Milky way](https://www.voynichese.com/#/f68v3/)
+[Milky way](https://www.voynichese.com/#/f68v3/)  
 
-Numbers 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐌 󿑀 reoccuring as 'line numbers' / Musical Keys? 
-󿐗 󿐔 󿐊 󿐊󿐏 󿐗 󿐉 󿐔 󿐠 󿐔 󿐜 󿐐󿐀󿐃 󿐉 󿐊󿐏 󿐗 󿐠 󿐠 󿐗 󿐔 󿐉 󿐊 󿐠 󿐜 󿐣 󿐔 󿒃 󿐚 󿐃 󿐣 󿐔 󿐜 󿐡 󿐉
-https://www.voynichese.com/#/f66r/315   folio 66 front, line 16 …
-⚠️ out-of-sequence! scholastic Bibles and civil-law codices provide exactly that:
-concordance markers to parallel passages
-marginal numerals or “locator numbers” might skip or cluster
+Numbers 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐌 󿑀 reoccuring as 'line numbers' / Musical Keys?  
+󿐗 󿐔 󿐊 󿐊󿐏 󿐗 󿐉 󿐔 󿐠 󿐔 󿐜 󿐐󿐀󿐃 󿐉 󿐊󿐏 󿐗 󿐠 󿐠 󿐗 󿐔 󿐉 󿐊 󿐠 󿐜 󿐣 󿐔 󿒃 󿐚 󿐃 󿐣 󿐔 󿐜 󿐡 󿐉  
+https://www.voynichese.com/#/f66r/315   folio 66 front, line 16 …  
+⚠️ out-of-sequence! scholastic Bibles and civil-law codices provide exactly that:  
+concordance markers to parallel passages  
+marginal numerals or “locator numbers” might skip or cluster  
 
-![Initial letter separated](https://i.pinimg.com/originals/d5/50/a9/d550a99b2a4f542320cf3fcc70fd5c85.jpg)
-![Alfonsine Tables: random numbers](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Alfonsine_Table_in_Bnf_7432.jpg/500px-Alfonsine_Table_in_Bnf_7432.jpg)
-data for computing the position of the Sun, Moon and planets relative to the fixed stars. 
-󿑘 󿐋 󿒨 󿐂 󿑯
-󿐀 󿐁 󿐂 󿐃 󿐄 󿐅 󿐆 󿐇 󿐈 󿐉 󿐊 󿐋 󿐌 󿐍 󿐎 󿐏 󿐐 󿐑 󿐒 󿐓 󿐔 󿐕 󿐖 󿐗 󿐘 󿐙 󿐚 󿐛 󿐜 󿐝 󿐞 󿐟 󿐠 󿐡 󿐢 󿐣 󿐤 󿐥 󿐦 󿐧 󿐨 󿐩 󿐪 󿐫 󿐬 󿐭 󿐮 󿐯 󿐰 󿐱 󿐲 󿐳 󿐴 󿐵 󿐶 󿐷 󿐸 󿐹 󿐺 󿐻 󿐼 󿐽 󿐾 󿐿 󿑀 󿑁 󿑂 󿑃 󿑄 󿑅 󿑆 󿑇 󿑈 󿑉 󿑊 󿑋 󿑌 󿑍 󿑎 󿑏 󿑐 󿑑 󿑒 󿑓 󿑔 󿑕 󿑖 󿑗 󿑘 󿑙 󿑚 󿑛 󿑜  󿑝 󿑞 󿑟 󿑠 󿑡 󿑢 󿑣 󿑤 󿑥 󿑦 󿑧 󿑨 󿑩 󿑪 󿑫 󿑬 󿑭 󿑮 󿑯 󿑰 󿑱 󿑲 󿑳 󿑴 󿑵 󿑶 󿑷 󿑸 󿑹 󿑺 󿑻 󿑼 󿑽 󿑾 󿑿 󿒀 󿒁 󿒂 󿒃 󿒄 󿒅 󿒆 󿒇 󿒈 󿒉 󿒊 󿒋 󿒌 󿒍 󿒎 󿒏 󿒐 󿒑 󿒒 󿒓 󿒔 󿒕 󿒖 󿒗 󿒘 󿒙 󿒚 󿒛 󿒜 󿒝 󿒞 󿒟 󿒠 󿒡 󿒢 󿒣 󿒤 󿒥 󿒦 󿒧 󿒨 󿒩 󿒪 󿒫 󿒬 󿒭 󿒮 󿒯 󿒰 󿒱 󿒲 󿒳 󿒴 󿒵 󿒶 󿒷 󿒸 󿒹 󿒺 󿒻 󿒼 󿒽 󿒾 󿒿 󿓀 󿓁 󿓂 󿓃 󿓄 󿓅 󿓆 󿓇 󿓈 󿓉 󿓊 󿓋 󿓌 󿓍 󿓎 󿓏 󿓐 󿓑 󿓒 󿓓 󿓔 󿓕 󿓖 󿓗 󿓘 󿓙 󿓚 󿓛 󿓜 󿓝 󿓞 󿓟 󿓠 󿓡 󿓢 󿓣 󿓤 󿓥 󿓦 󿓧 󿓨 󿓩 󿓪 󿓫 󿓬 󿓭 󿓮 󿓯 󿓰 󿓱 󿓲 󿓳 󿓴 󿓵 󿓶 󿓷 󿓸 󿓹 󿓺 󿓻 󿓼 󿓽 󿓾 󿓿 󿔀 󿔁 󿔂 󿔃 󿔄 󿔅 󿔆 󿔇 󿔈 󿔉 󿔊 󿔋 󿔌 󿔍 󿔎 󿔏 󿔐 󿔑 󿔒 󿔓 󿔔 󿔕 󿔖 󿔗 󿔘 󿔙 󿔚 󿔛 󿔜 󿔝 󿔞 󿔟
+![Initial letter separated](https://i.pinimg.com/originals/d5/50/a9/d550a99b2a4f542320cf3fcc70fd5c85.jpg)  
+![Alfonsine Tables: random numbers](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Alfonsine_Table_in_Bnf_7432.jpg/500px-Alfonsine_Table_in_Bnf_7432.jpg)  
+data for computing the position of the Sun, Moon and planets relative to the fixed stars.  
+󿑘 󿐋 󿒨 󿐂 󿑯  
+󿐀 󿐁 󿐂 󿐃 󿐄 󿐅 󿐆 󿐇 󿐈 󿐉 󿐊 󿐋 󿐌 󿐍 󿐎 󿐏 󿐐 󿐑 󿐒 󿐓 󿐔 󿐕 󿐖 󿐗 󿐘 󿐙 󿐚 󿐛 󿐜 󿐝 󿐞 󿐟 󿐠 󿐡 󿐢 󿐣 󿐤 󿐥 󿐦 󿐧 󿐨 󿐩 󿐪 󿐫 󿐬 󿐭 󿐮 󿐯 󿐰 󿐱 󿐲 󿐳 󿐴 󿐵 󿐶 󿐷 󿐸 󿐹 󿐺 󿐻 󿐼 󿐽 󿐾 󿐿 󿑀 󿑁 󿑂 󿑃 󿑄 󿑅 󿑆 󿑇 󿑈 󿑉 󿑊 󿑋 󿑌 󿑍 󿑎 󿑏 󿑐 󿑑 󿑒 󿑓 󿑔 󿑕 󿑖 󿑗 󿑘 󿑙 󿑚 󿑛 󿑜  󿑝 󿑞 󿑟 󿑠 󿑡 󿑢 󿑣 󿑤 󿑥 󿑦 󿑧 󿑨 󿑩 󿑪 󿑫 󿑬 󿑭 󿑮 󿑯 󿑰 󿑱 󿑲 󿑳 󿑴 󿑵 󿑶 󿑷 󿑸 󿑹 󿑺 󿑻 󿑼 󿑽 󿑾 󿑿 󿒀 󿒁 󿒂 󿒃 󿒄 󿒅 󿒆 󿒇 󿒈 󿒉 󿒊 󿒋 󿒌 󿒍 󿒎 󿒏 󿒐 󿒑 󿒒 󿒓 󿒔 󿒕 󿒖 󿒗 󿒘 󿒙 󿒚 󿒛 󿒜 󿒝 󿒞 󿒟 󿒠 󿒡 󿒢 󿒣 󿒤 󿒥 󿒦 󿒧 󿒨 󿒩 󿒪 󿒫 󿒬 󿒭 󿒮 󿒯 󿒰 󿒱 󿒲 󿒳 󿒴 󿒵 󿒶 󿒷 󿒸 󿒹 󿒺 󿒻 󿒼 󿒽 󿒾 󿒿 󿓀 󿓁 󿓂 󿓃 󿓄 󿓅 󿓆 󿓇 󿓈 󿓉 󿓊 󿓋 󿓌 󿓍 󿓎 󿓏 󿓐 󿓑 󿓒 󿓓 󿓔 󿓕 󿓖 󿓗 󿓘 󿓙 󿓚 󿓛 󿓜 󿓝 󿓞 󿓟 󿓠 󿓡 󿓢 󿓣 󿓤 󿓥 󿓦 󿓧 󿓨 󿓩 󿓪 󿓫 󿓬 󿓭 󿓮 󿓯 󿓰 󿓱 󿓲 󿓳 󿓴 󿓵 󿓶 󿓷 󿓸 󿓹 󿓺 󿓻 󿓼 󿓽 󿓾 󿓿 󿔀 󿔁 󿔂 󿔃 󿔄 󿔅 󿔆 󿔇 󿔈 󿔉 󿔊 󿔋 󿔌 󿔍 󿔎 󿔏 󿔐 󿔑 󿔒 󿔓 󿔔 󿔕 󿔖 󿔗 󿔘 󿔙 󿔚 󿔛 󿔜 󿔝 󿔞 󿔟  
