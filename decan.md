@@ -4,7 +4,7 @@
 
 Decans on [diagonal star tables](https://aea.physics.mcmaster.ca/index.php/en/database/diagonal-star-tables)  
 
-# 36 [[decan]]s = 3 · 12 [[zodiac]] [[𒀯]]  
+# 36 [[decan]]s = 3 · 12 [[zodiac]] [[𒀯]]
 36 decans à 10 tens 天 ≈ [[day]]s or  
 10 months à 36 days  
 
@@ -66,7 +66,7 @@ Decans gave way to a lunar division of 27 or 28 lunar stations, also known as ma
 
 
 
-# Canopus vs Sirius confusion  
+# Canopus vs Sirius confusion
 ⚠️ confusion because Sirius is visible earlier while Canopus is closer to Orion!  
 💡 𓇮𓏏𓇼 | 𓊨𓏏𓆇  Sopdet & Ishtar ≈ 𓊨 𓏏 𓏙 𓏏 near 𓃅 Orion & Twins  ⚠️  
 💡 𓇼𓇔 "King Star" Sirius ≈ Shar-i-Sharu [[Shar]] 𒊹 šar₂ Šukūdu Procyon ⇔ 𓊁 𓄊 𓋴 𓏏 | 󳙝  
@@ -131,7 +131,7 @@ A 𓋴𓅓𓂧󳭜 𓇔   Southern Semed (Horn) ⇔ 12 𓋴𓅓𓂧𓏯 𓊃𓂋
 B 𓋴𓅓𓂧󳭜 𓎔𓏏 northern “Horn”  
 
 
-# Ceiling of Seti I  
+# Ceiling of Seti I
 ![Ceiling of Seti I](https://i0.wp.com/egypt-museum.com/wp-content/uploads/2022/08/The-Burial-Chamber-of-King-Seti-I.jpg)  
 
 1 𓁶𓊪𓂝 𓎡𓈖𓅓𓏏 Tepy-à Kenmet “Preceder of Kenmet” the one before:  
@@ -209,7 +209,7 @@ X ≟ 𓃀 𓎛 󳯼
 
 
 
-# Tomb of Senenmut  
+# Tomb of Senenmut
 XVIII Dynasty of ancient Egypt (circa 1479–1458 BCE)  
 
 First 11 Decans in Tomb of Senenmut are grouped until Khentet Ḫeret:  
@@ -287,7 +287,7 @@ Notes:
 
 crane ⇔ crow/raven Anzu rooster dove ? 󳯼 󳴜𓇼 𓅭𓅭 𓅜𓅜 𓅡𓅡 ?  
 
-# 24 hours vs 24 days in month ?  
+# 24 hours vs 24 days in month ?
 In ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) [Astronomical_ceiling](https://en.wikipedia.org/wiki/Astronomical_ceiling_of_Senenmut's_Tomb)  
 365 = 15 "months" à 24 days + 5 extra days  
 365 = 12 "months" à 24 days + 6 extra days BETWEEN MONTHS + 5  
@@ -306,24 +306,51 @@ Jupiter, Saturn, Mercury and Venus are relatively easily recognizable
 Other notables:  
 [[𓆫]] Scorpio ≈ 𓋴 𓐠 𓏘 𓆌 •sbq #SꜢḥ #srqt zodiac ≈  𒀯𒄈𒋰 Zuqaqīpu •Zuqarpīu ≈ 󳧄 !?  
 
-# Decans grouped as zodiacs  
+# Decans grouped as zodiacs
 Modern	Decan 	Name	Group Depiction	Association	Official	Notes  
-♋♌	𓎡𓈖𓅓𓏏	#knmt	𓃡/𓅐?	Cancer?	animal/bird 	𓆉𓆉𓃬𓅐 𓅂/𓄛  Regulus 𓈖𓋴𓂋𓃭𓅱  𒌚𒁈 Nisānu  
-ø♍	𓍒𓂝𓏏	ḏꜣt  	𓅣≈𓅞	Crane/Thoth󳙝	Crane	𓍑𓏏𓊌𓅭 | crane 𓅣≈𓅞 ḏꜣt≈Thoth 󳙝≈󳄿 Plow-man  
+♋♌	𓎡𓈖𓅓𓏏	#knmt	𓃡/𓅐?	Cancer?	󴐉animal/bird 	𓆉𓆉𓃬𓅐 𓅂/𓄛  Regulus 𓈖𓋴𓂋𓃭𓅱  𒌚𒁈 Nisānu  
+ø♍	𓍒𓂝𓏏	ḏꜣt  	𓅣≈𓅞	Crane/Thoth󳏇󳙝	Crane	𓍑𓏏𓊌𓅭 | crane 𓅣≈𓅞 ḏꜣt≈Thoth 󳙝≈󳄿 Plow-man  
 ♍♎	𓍿𓌳𓏏	ṯmꜣt 	𓆃/𓋬	Maat 𓍝 	Wing	𓂧𓌳𓏏𓆃 | wing≈Virgin≈Wagen 󳊜𓍝𓋬  ☑ ♍ Dame  
-♎♏	𓅰𓈙𓃀𓂓𓏏	wšt bkꜣt	𓆫?	“Pregnant Twins”? 	𓈙𓂓𓃀𓆫≈Scorpion 𒄈 ⇔ provide water fowl wš≈Virgin?  
-♏♐	𓏃𓈖𓏏𓏏	ḫnt/khntt	󳌥	Hunter/Kanut?	𓐥 Press?	󳌥 crew, guides, wranglers, decanter #khntt  
+♎♏	𓅰𓈙𓃀𓂓𓏏	wšt bkꜣt	𓆫? 	Abundance 	𓅰 𓏳𓃀𓂤𓀁! sič̣arbe ≈ 𓈙𓂓𓃀𓆫 ≈ Scorpio 𒄈   
+♏♐	𓏃𓈖𓏏𓏏	ḫnt/khntt	󳌥	Hunter/Kanut?	𓐥 Press?	󳌥 crew, guides, wranglers, decanter  
 ♐♑	𓐪𓐪𓏏  	ḳdty,spty	𓐪≈𓃙	Kid/Cod?	Reed/Fish?   vs 𓐪𓂧𓏌 Potter?! ⇔ 𓃵 גְּדִי gdi Capricorn:"  
 ♑♒	𓋴𓅓𓂧󳭜 & 𓊃𓂋𓏏𓃝	#smd&srt	𓃝≈𓃵	Caprid	Horn&Sheep	𓊃𓂋𓃝 κριός خروف xarūf Capricorn  
-♒♓	𓅜𓅜𓅡𓅡	ꜣḫwy bꜣwy 	𓅜&𓅡	Fisher	Spirits&Souls	 HuiBu;) ache&psyche ♒♓ nous&psyche ≈ Pisces  
+♒♓	𓅜𓅜𓅡𓅡	ꜣḫwy bꜣwy 	𓅜&𓅡	Fisher	Spirits&Souls	 ꜣHuiBu;) ♒♓ nous&psyche ≈ Pisces  
 ♓♈	𓏃𓈖 	#ḫnᵐ	 𓎸𓃝	Khnum	Canter@horizon	𓎸can≈𓏃𓈖≈𓎸𓃝 Khnum "Divine Potter"  
-♈♉	𓐪𓂧𓏌	#ḳd	 𓃶/𓆼𓆼𓆼 	kid/cenTaurus	קַדָּר Kádar "Potter"	 #Qed  kádar 𓐪𓐍𓂧 𐌺𐌰𐍃𐌾𐌰 خَزَّاف “Potter”  
+♈♉	𓐪𓂧𓏌	#ḳd	 𓃶/𓆼𓆼𓆼 	kid/cenTaurus	קַדָּר Kádar "Potter" גְּדִי! #Qed 𓐪𓐍𓂧 𐌺𐌰𐍃𐌾𐌰 خَزَّاف “Potter”  
 ♉♊	𓃅𓇼󳹖	#sꜣḥʳ 	𓃅 	ˢOrion 	Shar ⇔ špička = 𓌟≈󳛿 󴔿 ♊ ☑  
 ♊	𓋴𓊪𓂧𓏏𓇮	#spdt 	𓇮	Špička	Sopdet	Sothis  “Goddess Flood/Inundation” (heliacal rise) Canopis  
-♋♌	𓆉𓆉  	Shetwy	𓄛𓅱	•Tiere	Turtles	𓈖𓋴𓂋𓃭𓅱 Nēšu® ⇔ 𓈙𓏏𓅂≈𓄛 see 1  
+♋♌	𓆉𓆉  	Shetwyʳ	𓄛𓅱	•GeTiere	Turtles	𓈖𓋴𓂋𓃭𓅱 Nēšu® ⇔ 𓈙𓏏𓅂≈𓄛 see 1  
 
-
+## notes
+𓅰 𓈙𓃀𓂓𓏏	 •Abundance ≈ 𓅰𓏳𓃀𓏏	 избы́ток izbýtok
+𓅰𓈙𓃀𓂓𓏏	 •Abundance reading 4x supported by 𓅰𓏳 bkꜣt प्रचुरता pracurtā <> სიჭარბე sič̣arbe 𓈙𓂓𓃀𓆫 
 𓊃𓂋𓃝 ceramic ⲕⲉⲣⲁⲙⲉⲱⲥ "gerammt" ram ⥋ potter  
 𓋴𓅓𓂧󳭜 & 𓊃𓂋𓏏𓃝 "Szameit und Skierat"  
 𓃀𓂓𓏏 µbkat ⇔ makhat 𓅓𓂝𓆼𓄿𓏏𓌙𓌙𓍝 ?  
 𓋴𓊪𓏏𓂎 spty 𒌚 𒀾 Šabaṭu 6/7ᵗʰ decan group after 𓐪𓐪𓏏 before or overlapping 𓋴𓅓𓂧󳭜 sambet  
+𓋴𓅓𓂧󴃲 [[ambi]]  [[Sambet]] 󳭜 "horn" 𓇼 spikes [[𓇮]]𓊪𓂧𓏏𓇼 Spitzern ⇔ 
+
+# Decans in Dendera
+30 groups of stars, each spanning roughly 12° of the ecliptic in later Hellenistic systematization
+Associations may be 'modern' #Qed ≈ Quadre / Quader 󳹒󳹒󳹒󳹒󴋖 [[4]] ?
+
+[Dendera_zodiac](https://en.wikipedia.org/wiki/Dendera_zodiac) [[zodiac]]s
+[dendera ceiling](https://josemariabarrera.com/dendera/)  
+![Dendera_zodiac](https://i.etsystatic.com/21959470/r/il/2ec8a7/2174897836/il_1588xN.2174897836_5cfy.jpg) 8 / 12 hours 4 ♀ + 4(·2) ♂ 𓅃  
+![Dendera_zodiac BW](https://i.pinimg.com/originals/b9/24/53/b92453c6c7eb044dd2e57e435cbc977c.jpg) contains [[decan]]s !
+
+
+0 𓇼𓇯𓇼 Canis? 𓇼𓇼 
+
+1 𓎡𓈖𓐝 󴐉 Kenmet <> [[Khnum]] Gnu ≈ Hydra 𓎡𓈖𓐝 Cancer 𓇼⁹  𓇼𓇼𓇼𓇼𓇼𓇼𓇼𓇼𓇼
+2 𓌨𓎡𓈖𓐝 󴐉
+3 𓊵𓏏𓇼? 𓍒𓂝𓏏 archeress ≈ 󳏇󳎯󳘓  𓇼𓇼𓇼
+4 𓏏𓇼
+5 𓂞𓇼?
+6 𓏏𓄑𓇼?
+7 
+
+29 󳰟𓐪 Sawy #Qed 󳹒󳹒󳹒󳹒󴋖 ≈ 󴆑 ≈ 󳛷 ≈ 󴆑 ≈ 󳸧󴋖  ≈ 𓆓𓆓𓆓𓆓🧊 ≈ 󳸲  Quader [[4]] snakes [[PSM]]
+
+𓃅𓇼󳹖 ≈ 󳹷 ≈ 𓋚·󳷬·󴋖

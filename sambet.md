@@ -119,3 +119,5 @@ vs ቀዳም (ti) (ḳädam) :
 𒂍𒌓 e₂ud 𒌓 ʷũtu Wende 𓁶 𓏤 𓇳 𓎆 "week"  
 
 𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δynbit! > себет sebet سېۋەت sëwet < sepet سبد sabad  
+
+𓋴𓅓𓂧󴃲 [[ambi]] [[decan]] 𓋴𓅓𓂧󳭜 

@@ -1,5 +1,7 @@
 # Keil < Kerb ⇔ [[scrape]] ⇔ [[mace]]
 
+Keil ≈ quoin coign key 𓂸 
+
 𒈮 𓍊 𓍛 𓍐 𓌂 𓌉 𓌑 𓌃  
 
 𐠊 ka < 𒾣 ka < 𐀏 ka < 𐘾 KA  ⇔ 𒾥 ≈ 𐙛•SI 𐀯 si 𐠪 si sword 𒾤 ≈ 𐃉 𐘢 PI pugnale 𓃀 𓎼 𓇓 𓅱 𓌑 dagger  
@@ -84,3 +86,5 @@ krǫmpn “cramp” kopáč “digger”  dagger
 𒋾𒆠𒀧	ti-ki-il	tikil	de'keil pointed  
 
 𓐍 𓆱 𓏏 | branch | κλάδος kládos κλαδί clade gałąź galho™ կողր kołr хел கிளை ճյուղ čyuł [[Keil]]
+
+𒅕 •rivet ≈ 𒉌 NIᵗ •Niete •nait <> 𒆕 Keil 𒈮 mace

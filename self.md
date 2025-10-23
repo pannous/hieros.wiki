@@ -6,7 +6,7 @@
 𓆓𓆑 δφ ⋍ self / δψ selbst'n / sel[ber](𓆑)  себя́ sebjá себе́ sebé собо́й sobój  
 𓆓𓆑 स्वयं svayam self сам 𓆓[[𓊃]] sam ⇔ same  
 𓆓𓆑 自身 じしん jíshin 자신 ja[sin](𓆑)  
-𓆓𓆑 自我 zìwǒ  
+𓆓𓆑 自我 zìwǒ  <> uz Turkic: "own, self"
 𓆓𓆑 自己 zìjǐ (⺒⺋己=𓆓/𓆑!)  
 𓆓𓋴  自己 zìjǐ ([[⺒]]⺋[[己]]=𓆓/𓆑!)  
 𓆓𓋴  自身 じしん jíshin  자신 ja[sin](𓊃) 𓆓[[𓊃]]  
@@ -32,7 +32,7 @@ sadiri selber [[bd]]
 
 𓂋 𓂠 𓂟 [[manu]] re[[main]] ?  
 
-# ramānu OWN, [[SELF]] 𓆓 𓋴  
+# ramānu OWN, [[SELF]] 𓆓 𓋴
 ramānī 𒊏 𒈠𒉌  
 ramānikunu 𒊏𒈠𒉌𒆪𒉡  
 ramānišunu 𒊏𒈠𒉌𒋗𒉡,𒊏𒈠𒉌𒋙𒉡  

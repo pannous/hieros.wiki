@@ -8,6 +8,7 @@
 [[𓁛]] 𓁜 𓁝 𓁞  
 [[𓁜]] Hora Hera 𓇳 Ra  
 [[󴑗]] Horus < Sirius main [[decan]] [[zodiac]] 𓊨 𓏏 𓏙 𓏏 | 󴑘 Sothis + Ishtar Thea ⇔ Osiris  
+[[𓅋]] falcon in Sokar barque
 [[𓅇]] Horus Nemty Auriga "Ferryman" near Canis constellations 𓅇 𓅈 marking new [[year]]  
 [[𓇮]] Sopet ≈ 𓅌 𓅎 󳲿 󳳀 󳳁 󳳂 󳳃 󳳄 󳳅 #Sep in 𓈵 Sep-d (Sopdu) 󳳀 ≈ 󳦨 ≈ 𓊏 𓊪 𓏲 𓏯 Sphinx  
 [[𓇮]] Sirius preceded by 𓃅 [[Orion]] 𓂝𓂋𓏏𓇼 | 𓁹𓅃  𓁷𓂋𓂢𓃅𓇼 | 𓄟𓅃  
@@ -33,7 +34,7 @@
 󳵞 󳵟 󳵠 󳵥 󳵦 󳵧 󳵨 󳵩 󳵪 󳵫 󳵬 󳵭 󳵮 󳵯 󳵰  
 󴒪  
 
-# 𓅉 𓅃𓋞 Horus-of-Gold, Golden Horus, Gold Horus titulary name  
+# 𓅉 𓅃𓋞 Horus-of-Gold, Golden Horus, Gold Horus titulary name
 𓐍 𓋴 𓋞  KU₃ʳGI 𒆬𒄀 ḫurāṣum 𐎃𐎗𐎕 ḫrṣ /ḫurāṣu/ "gold, ring" ⇔ [[kreis]] 𓐍 חָרוּץ ḥɔruṣ ⇔ Horus  
 
 

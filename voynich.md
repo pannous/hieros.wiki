@@ -188,7 +188,7 @@ The authors …
 We now know that the archetypes of the depicted animals are in fact real. Similar 'precision' seems to dominate the images of the botanical section.  
  -->  
 
-# Topics and hands  
+# Topics and hands
 
 Two languages/dialects 4-5 hands  
 ![](https://user-images.githubusercontent.com/516118/255875240-d3099c41-b671-4ee0-aa86-700def761d25.png)  
@@ -294,7 +294,7 @@ Further reading and updated information at https://github.com/pannous/hieros/wik
 Noteworthy  
 okeo in same position on moon chart https://www.voynichese.com/#/f68r2/exa:okeo/751  
 
-# private font  
+# private font
 https://www.kreativekorp.com/software/fonts/voynich/  
 Unicode Private Use Area (PUA) codepoint, never to be standardized:  
 50 800 U+0FF400  󿐀  
@@ -603,7 +603,7 @@ Strike-through ligature forms:
 
 28  
 
-# Astrolabe numerals numbers [f57v](https://www.voynichese.com/#/f57v/431) ![4x17](https://pannous.com/files/voynich_astrolabe_4x17.png)  
+# Astrolabe numerals numbers [f57v](https://www.voynichese.com/#/f57v/431) ![4x17](https://pannous.com/files/voynich_astrolabe_4x17.png)
 0 / 1  󿐔  EVA o(82) 󿐐 󿐒 󿐓 󿒁 󿐕 󿐖 vs 󿐗  
 1 / 2  󿐚  EVA l(58) 󿒧 𐠦 𐋁 vs 󿐗 vs 4 in contemporary latin  
 2 / 3  󿐉  EVA d(51) 󿒨 󿐋 󿐂  
@@ -627,7 +627,7 @@ absent : 17 󿑀 ≈ 󿐝 EVA q? 12 󿑏 ≈ 󿐊 EVA s?   󿒘 󿒙 󿐝 󿑧 �
 17 may show up in schemes such as in In ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) [Astronomical_ceiling](https://en.wikipedia.org/wiki/Astronomical_ceiling_of_Senenmut's_Tomb)  
 365 = 12 "months" à 24 days + 5 extra days BETWEEN MONTHS + 17 see half-[[decan]]s  
 
-# mariner’s astrolabe or a nocturnal.  
+# mariner’s astrolabe or a nocturnal.
 https://ciphermysteries.com/2010/07/01/astrolabes-nocturnals-and-voynich-manuscript-page-f57v  
 
 𓇳 Ra Sun in center "only came into use around 1480" => "Polaris" ƒ?  

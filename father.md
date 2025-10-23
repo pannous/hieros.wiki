@@ -1,3 +1,5 @@
+𓊺 Jupiter √Pater < Panter 𓊹 !
+
 𓇋 𓏏 𓆑 ⲓⲱⲧ  ⲓⲟϯ ᶠiota < Piotre [[π]]ⲓⲱⲧ
 𓇋 𓏏 𓆑 father (like 𓇋 feather/ 𓆑 python) > attav UTU [[𒌓]] (sic)  
 𓊪 𓏏 𓇯 Ptah pater Petrus = Saint Peter , sky father > weather  
@@ -99,3 +101,5 @@ I am your father.
 
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | (adj.) primaeval | proto ⋍poarty 𓊪 𓅮 𓄿 𓅱 𓏏 𓏗 𓀭 𓏥 PROTHEUS  
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Patriarch Vater Petrus  
+
+[[𓃅]] 𓇼 󳹖 #sꜣḥ Sahᵖ [Father of Gods](https://www.occult.live/index.php/Sah) Orion … ?

@@ -1,4 +1,4 @@
-𓂀 Horus eye = Osiris  
+𓂀 Horus eye = Osiris <> Sirius [[decan]]
 𓊩 𓁹 Os.Iris 𓊩 ≈ 𓋴𓇿 in some signs ≈ 𓊨 
 [[𓊩]] 𓁹 Horseyer HorseIris = Osiris  
 𓁹 𓊩 (divinity) Osiris as[[Tyrant]]  

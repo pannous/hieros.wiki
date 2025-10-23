@@ -324,3 +324,6 @@ yoke => s'jockel ≈ Zügel
 𓄋 𓊪 𓏲 𓏏 պոզ pɔz potz "Horn" <> 𓐨 Spitze 𓋴 𓊪 𓂧 𓏏 𓇮 /  𓋴 𓃀 𓍿 𓄑 𓀁
 
 Bone spoons @ Armenian
+
+𓆓 𓆑 𓄿 𓅰 𓏛 | provisions, sustenance, victuals | devoir> eväs आहार ahaar < πόρος 
+𓊃 𓆓 𓆑 𓄿 𓅰 𓏛 | provide (for someone),endow (altars) | sustenance !? causative
