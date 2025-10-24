@@ -280,3 +280,5 @@ The title is already attested in the First Dynasty: one of the first holders was
 
 sultan 𓇓 𓏏 𓈖 𒈗𒀀𒉌𒅕 lugal-anir HIS king
 he 	𒅔 𒉌	in, ni	hin, on, neutral,  𓆑 natter
+
+𓋹 ≈ 𓃶 ≈ 羊 ≈ 央 in 英 noble hero <> 王 ᵏWáng 皇 ᵏhuáng 国 guóⁿ 主 zhǔᵒⁿ 全 quán 𓎟 玉玊⺩匡 kuāng ☑

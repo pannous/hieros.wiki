@@ -472,6 +472,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜎷 ≈ 𜓚 ≈ 𜐛 ≈ 𜓻 MU₂ mask masken skin (missing precise glyph!)  
 𜎤 me @west mesh 𜎤 𜎦 = 𜎥 𜎨 me ≈ 𜎧 ?  (համաստեղություն hamastełutyun komstêr constellation ομάδα omáda "group")  
 𜎦 me ≈ 𓆎 km in 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”  ( 𜎦 ≈ 𓋊 Menes 𓋉 Khmin 𓃝 Khmun χίμαιρα )  
+𜎦 ᵏMenik 𜎦𜑊𜐶 •manlik  𒈬𒊌𒋾 mu-uk-ti "Master, king" man[[lugal]]
 𜎥 me @east 𒈦 MAS 𓏶 𜎥 me 𒀯 MUL [[menge]]  
 𜏠 ma ≈ 𒈾 na Napf in 𓏠 𓈖 𓏴 𓏌 𓏋 ≈ 𜏠 𜑊 𜎮 ma-ni-p 𒈠𒉌𒄿𒉿 ma-ni-i “manis” a cultic object of bronze  
 𜏠 medin marina 𓈗  
@@ -622,21 +623,60 @@ all city glyps with different phonetic values
 𜎆 vu < bi  1:2 𜎢 er 二  
 𜎆 two ≈ 𐩻 thaw  
 𜎅 di < t3  2:3  di:dri  
+𜎅 ti •tri
 𜎂 ni 二	 2:4  men 2:4  
 𜎂 ni 4 Nile നാൽ- n̪aːl- ⇔ 𔖻 mi 𒇹  
-𜎄 zwo20 ?  
-𜎒 san 三  
-𜐂 𜐅 𜐃 "5" based on correspondence to 𒐊 𒍝 I:Z 𜐅 𜐇 in Elamite 𒄿 𒍝 I:Z  𜐍 𜐃  
+𜎄 zo zwo20 ?  
+𜎒 san 三 𓈗 ocean vs 𜎎 mo [[mar]] 𒈝 NUM
+𜐺 ku quart [[4]]
+𔗜 kü ≈ 𒆠 ki <> 𜏌 ki 
+𜐂 𜐅 𜐃 zi cinq "5" based on correspondence to 𒐊 𒍝 I:Z 𜐅 𜐇 in Elamite 𒄿 𒍝 I:Z  𜐍 𜐃  
+𜎗 Šʰ six 𜎊	sa 2×3  𜑐?
+𜒚	 sa
+𜎏
+
+# Similarity
+Francois Desset: "Elamite and Cuneiform are as similar as Latin and Chinese"
+This is NOT the case! They are clearly related, once you remember that cuneiform was turned [[90°]].
+
+𜐩 ka ≈ 𒆳 kar/kur <> 𒉽 KUR₂ 
+𜑤 ke ≈ 𒆠 ki ≈ 𐘾 ka 𐀏 KA 𑁣 𔕆 •KAR 𔕈 KA 𔕇 𐀤 𐘿 QE 𐊨 керла 
+𔗜 kü ≈ 𒆠 ki <> 𜏌 ki 𜐺 ku
+𜒋 ri ≈ 𒊒 RU 𜒍 𜒎 ri₂ •rü @ Elamite  
+𜎢 ro ≈ 𓈐 rod/road see there
+𜏵	re ≈ 𓎫 ⋍ 𜏳 𜏴 𜏶 𜏷 𜏵 𜏊  ≈ 𓂋   
+𜏿 lu ≈ 𓎫 ⋍ lund lentil land Länder 𓇾  
+𜏞 ru ≈ 𓇶 ray ≈ 𓇳 re ≈ 𜏊 ra <> 日 rì ?
+𜎄	zo ≈ 𒈫 za 𒐖 𒁹𒁹 𒑖 𓊃 zy [[2]] zwo 𜎄	zo ≈ 𒋰 ca 𓍿 two  𒈫 ≠ 𐎕 𒍝 ZA 𐎕 Zain Sade zwei [[2]]  
+𜐪 ne •nagar see 𜐩 𒆳 [[kar]] 𓏓 𓊖 𜰸 𜰴 𒆠
+	
+
+𜐇𜏩𜎅 ze-m-t ≈ 𒋼𒅎𒋾  letter for letter [[90°]] ! (𜐇≈𒋼 𜏩≈𒅎 𜎅≈𒋾)
 
 
 ## orthographic predictions based on cuneiform:
-𜏼𜒇𜏌𜏳 sunkir  
+zunki sunki "sun-king" 𓅭𓇳 
+𒋢𒄒  	su-kip
+𒋢𒄊 	su-gìr
+𒋢𒌦𒄊 	 su-un-gìr
+𒋢𒌦𒆠𒅕 	 su-un-ki-ir  𜏼𜒇𜏌𜏳 sunkir  
+𒋢𒌦𒆠𒅁 	 su-un-ki-ip
+𒋢𒌦𒆠𒄒 	 su-un-ki-kip "sun keeper"
 𜏃𜒉𜏌 sunki •cungi king  
 𜎄𜒉𜏌  zunki •cungi king  
-𜑇𜒉𜏌𜏳  zunkir  
+𜑇𜒉𜏌𜏳  zunkir  <>
+
+𜐇𜏩𜎅 ze-m-t ≈ 𒋼𒅎𒋾  letter for letter [[90°]] ! (𜐇≈𒋼 𜏩≈𒅎 𜎅≈𒋾)
+
+𒋛𒅎𒀉 	| master, king | si-im-it | Semit?
+𒋼𒅎𒋾 	| master, king | te-im-ti | •ðimpti:
+𒋼𒅁𒋾  	| master, king | te-ip-ti | tempti@Luwian? top semit? 
 
 
-Unlike in Aegean scriptsl are distinguished.  
+te-em-t te-ip-ti for •tempti "lord" hint at nasalizations.  
+
+
+Unlike in Aegean scripts r/l are distinguished.  
 
 du-ni-h ⋍= tu-ni-h I donated  
 
@@ -647,7 +687,6 @@ Unless realized via doubling pp, t, kk, hh, šš, ll, rr, mm, nn	un und Halbvoka
 
 ḫ => h => ø in Neo Elamite  
 
-te-em-t te-ip-ti for tempti "lord" hint at nasalizations.  
 
 # Grammar
 

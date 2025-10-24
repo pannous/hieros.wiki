@@ -1,5 +1,7 @@
 𐀗 moⁿ PIE √mon-u- manu- 𔑿 mu 𔖻 mi [[4]] [[finger]]s  
 
+文 man4 mun3 "manner, hand" 攵 ㄆ 夊 夂 
+
 𓂭 	10⁴ order #5 𔑂 หมื่น muen 万 まん man 만 man "10000"  
 
 󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand  
