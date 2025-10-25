@@ -13,6 +13,9 @@
 𓉔 حيط ḥēṭ حيط ḥayṭ ḥīṭ “wall” ⇔ hedge ⇔ hecke  
 𓉔 حيط ḥēṭ ⇔ 𓅱 𓂸 𓏏 cazzo  
 
+𜐟 𜐛 𜐜 𜐝 𜐞 𜐠 𜐡 𜐢 [wanax](king) [[wall]] crown 
+
+
 坞 wùˡ wall
 壁 bì 辟 bau wall 𡰪辛 baut bitter (xīn) <> 𠂤 阝 *peɡ* Proto-Tocharian *pəkənte* “hindering, obstacle”
 垣 yuánᵗᵘ Wand

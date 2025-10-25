@@ -1,4 +1,4 @@
-# Peculiar  
+# Peculiar
 
 The peculiar P⇔K connection of PIE is well attested through the [[Indus]] association of  
 𓆣 𓐍𓊪𓂋𓂋 Käfer with the abstract letter kappa:  
@@ -134,7 +134,7 @@ qırmısqa ≈ formaica  ( [[ant]] )
 𐘾 •shield kalasag  
 
 
-# gourd ⇔ fruit  
+# gourd ⇔ fruit
 𒆳𒁲𒈝	kur-di-lum	kurdilum	#kurdillu fruit tree  
 𓉐 𓂋 𓏏 𓍁 𓈓 gourd @ [[garden]] ≈ [[guard]] gate  
 𓍁 𓂋 𓏏       gourd / fruit  
@@ -153,3 +153,5 @@ qırmısqa ≈ formaica  ( [[ant]] )
 ᒉ	G8 𐤐 pē ᒋ H8 ᒉ̍ G16' vs 𑀔 KHA  E19   	P / Q  
 
 𓄊 𓄉 𓄈 peculiar 𓃡 / 𓃒  
+
+𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 peculiar : 𜐳 𜐴 𜒕 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum !!!  

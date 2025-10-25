@@ -1,9 +1,16 @@
- domina (“mistress of the house”)  
+domina (“mistress of the house”)  
+
+domina 𐬛𐬆𐬨𐬄𐬥𐬋 dəmąnō [[dame]] "of the house"
+𓎛 𓏌 𓏏 𓁐 | mistress | Potnia e.g. 𐀀𐀲𐀙 𐀡𐀴𐀛𐀊 A-ta-na-po-ti-ni-ja Athena Potnija / padrona
+pótnih₂ 𐬞𐬀𐬚𐬥𐬍 paθnī بانو bânu բանուկան banukan “lady” "of the house" see  [[dame]]  
+
 
 [[𒁮]] Dame (lady) δάμαρ dámar да́ма dáma (wife)  
 
 𒊩𒅆𒎕 #damqati damn good  dame.igi.utu  
 𒊩𒅆𒌨𒌓 limᵇutu “bad” damn evil  
+
+
 
 𒂼   d'ama dame ⇔ Mama  
 𒂼𒈹 ᴰama-ᴰinana "goddess" [[𒁮]] Dame Diana 𓋹𓈖𓐍  

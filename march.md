@@ -9,6 +9,14 @@ MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos �
 
 𓐝 󴬯 󴬰 󴬱 march  
 
+
+# mission
+𓐝 𓂟 𓊄 𓃀 𓏏 𓏤 | bring | missiō  mission-bote
+𓅓 𓊄 𓂡  | bring | missiō 
+𓄟 𓋴 𓁒 | bring | missiō <> [[mother]] [[born]]
+
+# Missionary Messiah
+
 [𓈝](𓈝) 𓅓 𓏏 𓂻 march (der Marsch)  
 𓈝 𓅓 𓂻 ⲙⲟϣⲉ    march, move  
 𓈝 𓅓 𓂻 ⲙⲁⲣⲟⲛ 	 let us go    marshons!!  (ⲣ⋍rh/hr ⲟ=𐤏=ס	!)  
@@ -64,3 +72,5 @@ or a commander of the army [will rule/march] over Byblos
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword | ma.saif@AR "sword" Per seyf ← ał mndzł المنجل  
 
 𓈖 𓉕 𓅓 𓊛 | travel, traverse | נסע nasá™ ! ن ز ع n-z-ʕ ⇔ march  
+
+𒁺 RE₆ ≈ 𒅕 ᵇIR bring 𒁺 ≈ 𒁁𒐀𒁹 ≈ 𒁁𒀭 bař.anᵍ "bring" #tum <> [[march]]

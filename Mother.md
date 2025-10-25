@@ -57,9 +57,14 @@ my.dear teuer 𓌹 𓌸 𓌻 עָדַר 'adár hoe מעדר má'der 𓌸 מ[[ע]
 
 
 Braut, Birthe > ᵇIrthe :  
-𓈟 𓏏 𓁐 ; 𓌸 𓂋 𓏏 𒅕𒋾𒊑;𒊑𒌅;𒊑𒋾;𒊒𒌅;𒊒𒌅; ir-ti ri-tu ri-ti ru-tu ru-tú «Rita» «Urte» "wife" !  
+𓈟 𓏏 𓁐 ; 𓌸 𓂋 𓏏 𒅕𒋾𒊑;𒊑𒌅;𒊑𒋾;𒊒𒌅;𒊒𒌅; ir-ti ri-tu ri-ti ru-tu ru-tú «Rita» «Urte» "wife"    
 𓈟 𓏏 𓁐 ; 𓌸 𓂋 𓏏 𒈬𒋻;𒈬𒋾 mutar mu-ti "mother, wife" @ Elamite  
 
+
+# mission
+𓐝 𓂟 𓊄 𓃀 𓏏 𓏤 | bring | missiō  mission-bote
+𓅓 𓊄 𓂡  | bring | missiō 
+𓄟 𓋴 𓁒 | bring | missiō <> [[mother]] [[born]]
 
 [Nixe](https://en.wikipedia.org/wiki/N%C3%BCwa) :  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/NuwaFuxi1.JPG/220px-NuwaFuxi1.JPG)  

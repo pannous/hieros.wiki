@@ -7,7 +7,7 @@
 [[𒆠]] KI® / KE  
 [[𐘾]] KA [[𐀏]] ka [[kar]] 𐊨 ʘ q	/kʷ/  
 𒇫 gurun₄ Alternative of 𒄧 gurun  
-
+[[𒆬]] KU₃ 
 
 [[kar]]  
 

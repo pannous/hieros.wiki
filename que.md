@@ -12,6 +12,9 @@
 3. And [[I]] ak [[ego]]  
 4. Question qui que qua? 𒆠 𒂊  
 
+𜐂 I < VE 𒌋 •and/of < 
+𜐂 𓎡 C < K 𜐅 [[que]]
+
 𒃰 GAD gada 𓐍 𓏏 𓆑 ḫetƒ հետ het hɛt "with" que.et w.et yet  
 
 𔕰 kwi/kwa qui qua [[que]] 𐀒 ko 𐘺 •KO 𐀒 Q  

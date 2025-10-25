@@ -1,6 +1,11 @@
 𓈞 ⋍ 𓈟 Brunn ⇔  
 𓏎 𓈖 მოიტანს mɔitˀɑns 𐌼𐌰𐌹𐌸𐌼𐍃 mizdan @ Goth (Mitgift) mit.don  ta med ⇔ [[mission]] ⇔ getirmek นำ nam ⇔ [[nehm]]  
 
+𒁺 ≈ 𒁁𒐀𒁹 ≈ 𒁁𒀭 bař.anᵍ "bring" 𓃁 𓃀 𓂾 𓂻 𒅕 ᵇIR bear [[port]]
+
+𓉐 𓂋 𓂻 | bring | 
+𓂠 𓏏 𓉐 
+
 𓉔 𓃀 𓂻 | send | harbinger / bring  
 𓈙 𓃀 𓏴 | send (message, words) | 𒌑𒊺𒉈 ʰú-še-bil 𓉔 𓃀 𓂻 house [[bear]] ?  
 

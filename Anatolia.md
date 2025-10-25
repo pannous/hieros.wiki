@@ -2,7 +2,7 @@
 
 𓊹 𓏤 𓇼 𓄿 𓇋 𓇋 𓇼 | morning star | N-T-R > Anatolia  
 
-Anatolian languages were  
+[[Anatolian]] languages were  
 Hattian (non IE?), Hittite and Luwian, Lydian, Lycian and Palaic  
 written in (Akkadian) cuneiform and [[Anatolian]] hieroglyphs.  
 

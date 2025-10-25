@@ -52,3 +52,6 @@ Genie 'Venus' Gvyn Queen Gyne:
 𓆑 𓎼 𓈖 | defecate, shit | 𓆑-gene ⇔ √Fekalien  
 
 ⲍⲉⲛⲏⲥ genos, race
+
+# Δίη Dirne Din Jeanne
+dju-wa-e diva 𐌃𐌄𐌝𐌅𐌀𐌝 deívaí Δίϝια Δίια Δία Δί Δίη diwia "goddess (of city)"

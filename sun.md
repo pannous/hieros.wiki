@@ -14,6 +14,9 @@
 𒄭 = 𒎗 Ši ⇔ 𒃻 šá 𒋩 ŠAR 𒐼 ⇔ Ashur 𒀭𒊹 Aššur 𒀸𒐼  
 𒄭 ḫiˡ •HEL ˢhelio < solar < šure  
 
+𜎽	𜏇 𜎼	 𜑯 𜎽 ha 𜎾 hal Ḫ see 𓐍 kh/k series above [[𒄭]] Hel < Sol < 𒄭 ŠAR₂ <  𜎺 •ḫa ≈ 𜐩 ka
+𜑩 𜑪 𜑭 sa see [[sun]] series <> 𜏥 zara 𓇶
+
 𒀭𒌓 Šamaš ≈ šimigi @ Hurrian  
 
 𒀯 šun₂ "shine" 🟡  

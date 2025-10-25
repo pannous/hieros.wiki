@@ -1,5 +1,7 @@
 [[𒈝]][[𒈱]][[𒋞]] Rhein ⋍ Rinnsal river √rennen renner run 𓂻 [wate](water)**ren**  
 
+𔗳 𜎢	ri ru river 𜎂𜎂 Rhein rhone ruhr rod 𓈘 𓈐
+
 Rhein Rhône ῥεῦμα rheûma > 𒈝 LUMᵃ “stream, flow”  
 
 𓆛 ⲣⲁⲙⲓ rami 𓂋 𓅓 𓆛 𓂻 URIM [[𒌶]] URIN ⲣⲁⲙⲓ pêma πῆμα arrain @ basque  

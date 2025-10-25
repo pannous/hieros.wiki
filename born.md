@@ -39,3 +39,9 @@ Vadda born-I
 𒅁𒉌 raise (family)  
 𒅁𒉌𒌑 ib-ni-u ebenen- erbauen  
 𒅁𒉌𒌑 create  
+
+
+# mission
+𓐝 𓂟 𓊄 𓃀 𓏏 𓏤 | bring | missiō  mission-bote
+𓅓 𓊄 𓂡  | bring | missiō 
+𓄟 𓋴 𓁒 | bring | missiō <> [[mother]] [[born]]

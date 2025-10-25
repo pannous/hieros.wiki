@@ -12,6 +12,7 @@ See [[name]]s
 𒌦 ≈ 𒆗𒉣 KAL.NUN #kalammu ᴷAllemannen "all man"  
 𒌦 ≈ 𒆗𒉣 KAL.MUN •Gauls  
 
+𓇳 𓇋 𓏏 𓈖 Ἀριάδνη Ariadne ἀρι ᵛari “very”  ἀδνός adnós “holy, pure” "or Minoan"
 
 𓎛 𓂝 𓊪 𓏮 𓈘 | Hapy, the Nile | ethnonym Harabian > ال عربية Arabian ع-ب-ر ʿ-B-R "moving around" nomadic ʾaʿrāb Beduin  ʿarav "desert" "steppe"  
 

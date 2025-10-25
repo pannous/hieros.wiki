@@ -974,7 +974,7 @@ cyperus	*124*
 𐂿		65727	𐂿  
 𐃀		65728	𐃀 	crane?--<  
 𐃁		65729	𐃁 	!  
-𐃂		65730	𐃂 	𐃂𐘡𐀁𐀠𐀴𐘠 tir ti di  𐀠 pi 𐀹	wi VI way  
+𐃂		65730	𐃂 	𒅕 IR 𐃂 𐘡 𐀁 Eʳ  󲅶 󲅷 󲏪 @ Cretan 𐀠𐀴𐘠 tir ti di  𐀠 pi 𐀹	wi VI way  
 𐃃		65731	𐃃 	HELMET  
 𐃄		65732	𐃄 	Podest FOOTSTOOL  
 𐃅		65733	𐃅 	LBATHTUB  
@@ -1313,3 +1313,5 @@ Interestingly some ligature series extend to non-animals:
 Slightly adjusted:  
 𐘇 HA  𐘡 HE  𐘚 HI  𐘵 HO   𐘉 HU  
 𐘇 Heim 𐘡 heap 𐘚 Händ 𐘵 House 𐘉 Hammer  
+
+𐀀𐀲𐀙 𐀡𐀴𐀛𐀊 A-ta-na-po-ti-ni-ja Athena Potnija 𓎛 𓏌 𓏏 𓁐 see 𓏌 [[Aten]] and [[Linar-A]]
