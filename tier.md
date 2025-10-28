@@ -154,3 +154,5 @@ animals of the steppe (Sahara)
 𒈦𒆕  maš-da₃  
 𒈧𒆕	maš₂da₃	mašda	𓄟 𓋴 𓁒 𓃴	 gazelle calf ⇔  
 𒈧𒁰	maš₂tarah	mašdara	young wild goat?  
+
+𒋚 •derr "pork"  𓂧 𓂋 𓄛 @Tehran [[Iran]] vs Tauran 𓃓 Turan

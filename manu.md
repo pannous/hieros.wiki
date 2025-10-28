@@ -6,6 +6,8 @@
 
 󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand  
 
+𔑆 𓐝 𓐛 manu 
+
 𓇋 𓏠 𓈖 𓊿 | right (hand) | 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn 𒅎𒉌 im-ni  
 𓋴 𓏠 𓈖  ϣⲙⲟⲩⲛ | eight | 8 sni/sec-min 2*4* fingers : 𔑁 @ hands 𔔷 𔑑  
 𔖻 miⁿ @manu 𔑁 4 fingers vs 𔑂 5 fingers 𐌌𐌀𐌗 @ Etruscan  

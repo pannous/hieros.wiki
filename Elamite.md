@@ -6,9 +6,11 @@
 
 The closest living relative of Elamite may be [[Brahui]]  
 
+⚠️ 💡 The extend of Elamite scripts reached to the Caucasus at Caspian sea site Sofalin and to Baluchistan/Jiroft in Yahya [[Iran]] !
+
 𒇽𒂊𒆷𒈬𒌑 [LÚ] e-la-mu-ú [Leute] Elamites  
 
-see [[Elam]] [[Susa]] 𜎒𜑰𜎂 Sušina @ Iran  
+see [[Elam]] [[Susa]] 𜎒𜑰𜎂 Sušina @ [[Iran]]  
 see Medes  
 
 Elamite cuneiform ≈ 2200 BC replacing Proto-Elamite and Linear Elamite.  
@@ -20,14 +22,13 @@ Linear Elamite is now (partly/almost) deciphered by Francois Desset and his team
 ![susa-egypt.png](susa-egypt.png)  
 Near identical building plans of the early temples and very similar early Egyptian and Sumerian [ceremonies](Hieros-gamos) clearly demonstrate that these are not mere trade-artefacts, but in fact proof of a common anchestry of both higher civilizations. The connection with Susa is even stronger (cultic items, decimal numbers, …).  
 
-Before Elamite and Cuneiform diverged they had a very close semantic and pictographic correspondences:  
-
+Before Elamite and Cuneiform diverged they had very close semantic and pictographic correspondences:  
 Both used Sexagesimal counting except for Animals and Slaves which were counted Decimal in Susa!  
 
 𒆳 𒊩𒆳 𒊩  were near identical signs for workeslaves (𒊩 missed the 𒁹 in Susa)  
 𒋡 KA 𓂓  was combined with 𒊩 and 𒆳 in Susa and had a similar form (and meaning) in Uruk  
 𒇻 𒈧 𒈦 had a similar 𒈦 sign for shee goats, 𒇻 with horns appears in both (Susa round without 𒈦)  
-Vessels looked similar and were both combined with 𒆳 and 𒆜 KASKAL 𜎲 𜎳 𜎴 cheese?  
+Vessels looked similar and were both combined with 𒆳 and 𒆜 KASKAL 𜎲 𜎳 𜎴 cheese/fruits?  
 𓌸 ploughs [[𒀳]] looked slightly similar to 𓍁, as did arrows 𒋾 (naturally)  
 𒀭 signified a low-status human in early Susa! Maybe as (¬high)servant, or as ethnic contrast to Uruk? (vs 𒈾!)  
 
@@ -50,8 +51,9 @@ DOCUMENT ≈ dozen·khamsa 12·5 ≈ 𓎆 𓋴 𓏠 𓈖 ?
 # Linear-Elamite Syllabary
 in ancient IAOUEH ≈ YHWH form as shown on "Syllabary Fragment"  (tab size 4)  
 
-5·12|I	|A	|ʷO	|U	|EЯ |𜎇 ø ʿ  
 ----|---|---|---|---|---|-----  
+5·12 |A	|ʷO	|U	|EЯ  |𜎇 ø ʿ  
+-------|------|-----|------|------|----|-----  
 Vʷ 	|𜐂𜐅	|𜎼	|𜎌	|𜎆	|𜑁	|𜎁•  
 Wᵠ 	|𜐧	|𜐟	|𜒓?	|𜒙•	|𜏡	|𜎆  
 Tᴰ 	|𜏧	|𜏂	|𜏏	|𜏝	|𜑠	|𜎅  
@@ -66,10 +68,10 @@ L 	|𜐙	|𜎇	|𜏻	|𜏿	|𜎫	|𜓟
 R 	|𜒋	|𜏊	|𜎢	|𜏞	|𜏵	|𜏳  
 Zᶜ 	|𜑅?	|𜏥	|𜎄	|𜑇	|𜐇𜐎|𜒣  
 
-Brahmi overlap candiates
+Brahmi Denavarangi overlap candiates
 k 	kh 	g 	gh 	ṅ 	ṇ 	n 	ñ 	m 	r 	l 	y
 𑀓  	𑀔  	𑀕  	𑀖  	𑀗  	𑀡  	𑀦  	𑀜  	𑀫  	𑀭  	𑀮  	𑀬
-𜓘 	? 	𜐐 	𜑳 	𜑎 	𜎂 	𜎜 	𜒉 	𜏠 	𜎇 	𜏾 	𜎆
+𜓘 	? 	𜐐 	𜑳 	𜑎 	𜎂 	𜎜 	𜒉 	𜏠 	𜎇 	𜏾 	𔗯
 
 c 	ch 	j 	jh 	t 	th 	ṭ 	ṭh 	ḍh 	dh 	d 	ḍ 	p 	ph 	b 	bh 	v 	ś 	ṣ 	s 	h
 𑀘  	𑀙  	𑀚  	𑀛  	𑀢  	𑀣  	𑀝  	𑀞  	𑀠  	𑀥  	𑀤  	𑀟  	𑀧  	𑀨  	𑀩  	𑀪  	𑀯  	𑀰  	𑀱  	𑀲  	𑀳
@@ -419,6 +421,7 @@ I:Z 𜐂 𜐅 𜐃 Iᶻ 𜐆 𜐉 𜐄 ᶻI? 𜐈 𜐇 𜐌 𜐎 ZE 𜐍 𜒨 Z 
 𜐪 Nagar 𜐬 𜐫 ⇔ 𜐩 Gar  
 𜒇 Nagar? 𓈖𓊖 𜒇 𜓠 𜒄 𜒊 𜒆 𜒅 𜒉 𜒂 𜒃 𜒁 𜒈 ⇔ 𜐪  
 𜏔 medina 𜓜 𜏙 𜏚 𜏛 𜏜 𜓞 𜓛 ⇔ 𜒅 N continuum with many forms  
+𜏠 ma 𑀫 m @ Brahmi ≈ 𐙁 ma
 𜏠 medin marina 𓈗  
 𜏠 -ma - 𒈠 verb gerund suffix 𒇷𒅎 flame 𒇷𒅎𒈠 flaming/burn
 𜏠 mul 𒀯𒀖𒀖 mul 𒌌	mul₄ 𒋼	 mul₂  𒄮 mul₃ vs star 𜏤 𜏥 zara
@@ -767,6 +770,7 @@ Many signs have clear Egyptian counterparts without (used) cuneiform antagonists
 𜐺 ku quart [[4]]
 𔗜 kü ≈ 𒆠 ki <> 𜏌 ki ≈
 𜏏 𜏧 𜏂 𜏝 t… tetra [[4]]
+𜏏 tar 𒊮 šàʳ 田儿 tiár  𒀀𒊮 šàʳ #eqlu acre, field ☑
 𜐂 𜐅 𜐃 zi cinq "5" based on correspondence to 𒐊 𒍝 I:Z 𜐅 𜐇 in Elamite 𒄿 𒍝 I:Z  𜐍 𜐃  
 𜎗 šʰ six 𜎊	sa 2×3 𜎏 sea? 𜑐?  𜎗𜎩 š.pe ≈ 𓋴𓃀𓇼𓏤  𜑯?
 𜒚	 saᵇ seven? 𜑯?

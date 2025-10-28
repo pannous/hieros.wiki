@@ -4,6 +4,8 @@
 
 𓅭 𓇳 SaRe  
 
+𐇐	𔐂	PEDESTRIAN  ☾☾☾󳇉☽☽☽ •saru Hittite "King"
+
 𒊬 ŠAR [[shar]] [[zar]] 𓇓 𓂋 ≈  𓇓 𓏏 𓈖 [[sultan]]  
 
 𒊬 sakar 🌕 𒌗 סהרא sahrā 𒌓𒊬 sakar #uskāru 🌙 ⲟⲟϩ "(new)moon"  crescent  
@@ -64,10 +66,10 @@
 𒂠 ĜIR₁₅ 𓄂 𓂝 𓀀 => 𒂠𒊩 ϣⲉⲣⲓⲛ̀ⲟⲩⲣⲱ šeriǹourō "princess" @ shar  
 𒂠 ĜIR₁₅ ≈ gi7 𒂠 ≈ egir2 𒂠 ≈ egir3 𒊩𒂠 ≈ 𒎏 egi2 𒊩𒂠 ≈ 𒎏 egi3 𒆠𒊕 "princess"  
 
-# ˢouro [[Horus]] Saurus  
+# ˢouro [[Horus]] Saurus
 ⲟⲩⲣⲟ , ϥ. ⲟⲩⲣⲱ , pl. ⲟⲩⲣⲱⲟⲩ 	 	m king, f. queen (ⲟ=𐤏) ⇔ Zar [[syrer]]  
 
-# 𓅭𓇳  
+# 𓅭𓇳
 𒇽𒋗𒌓𒊕 | ˢEunuch | ⲥⲓⲟⲩⲣ siour סָרִיס sarís 𒌓 / ☼ / 𓅭𓇳 sir zar !? (  𒋗𒌓 cheiro/sū́ra/सूर )  
 
 𒂗 𒂗𒂗 EN EN.EN lord of lords, king of kings  

@@ -8,6 +8,8 @@ see https://raw.githubusercontent.com/pannous/hieros/master/abc/Linear_B.tsv
 
 Signs look markedly different with font Aegean, see abc/Aegean.html  
 
+Weights and measures: early Aegean balance weights correspond closely to Mesopotamian shekel systems.
+
 Todo refactor as AEGEAN Linear script containing  
 
 Linear-A :  

@@ -4,6 +4,15 @@ Kish tablet 3500 BC
 
 The development of scripts is closely linked with the "secondary products" revolution: wool, clothing, metals, honey, bread, oil, beer, textiles, garments, rope, mats, carpets, furniture, jewelry, tools, perfume—all of these things and many more needed to be accounted for. The number of types of tokens in use ballooned to 250 by 3300 BCE and over a thousand after 3000 BCE, followed by a reform in which many complicated signs where abandoned.  
 
+The first system simplified into a syllabary of about 200 core signs used for writing Sumerian (later 120 in [[Anatolian]] )
+this was further simplified into very systematic almost pure syllabaries of 60, 72 and 77 signs (12·5 + 12 + 5) in [[Linear-B]] and [[Elamite]]. 
+Possibly related to named [[zodiac]]s or [[hour]]s of 60 minutes.
+Just like with our modern alphabet ther've always been extra signs outside of the core for numbers, word markers etc.
+[Geez](Halaham) [[Indus]] and Brahmi scripts simplified the 60+ syllable approach even further by using 'alphabetic' syllabaries, that is each syllable is composed of a reusable consonant sign plus a vowel ligature, giving the appearance of a continuum.
+
+While these developments were ongoing in Mesopotamia and the Indus valley, and are still in use today, in Egypt a different approach was taken, that of a true alphabetic script.  Possibly related to 36 [[decan]]s or named days of a [[month]]: 30 [[28]] 27.
+In fact the 35(+ø) Brahmi core signs are suspiciously close to the 36 decans which were prominent at that time.
+
 The earliest attested ordering of signs are [[Halaham]] and [[Abjad]]s.  
 We follow Gardingers and Schneiders view that these likely have deep origins in at least the Middle Kingdom if not early Pharaonic times.  
 
@@ -21,39 +30,39 @@ The following are the most frequent signs of the hieroglyphics ordered by the mo
 
 |  [letter](abc.txt)  |gard|  [sign](Gardinger-signs) | comment |  
 |-----|--|--|-------|  
-A|[𓂝](𓂝)|Arm|á 𒀉 PIE √h₂erm haraṇa (hand)  A&O𓂣דראע𐤂 अस aṃs dharma  etc  
-a|[𓄿](𓄿)|Aar|[Air](Air) al'pha[𓃾](𓃾) earn=ea[gle](gul)  
-b|[𓃀](𓃀)|Bein|پَا 𒉽𒄬pap-half/pa-demi/ƥođ/ƥleɠ𓂾jambone𓄹𓄻 [𓋁](𓋁)  𒁇bar/par 𒈦ban  
-c|[𓍿](𓍿)|Ceh Z𓊃S𓋴| ⵛappa[𓏘](𓏘)[𓎡](𓎡)𓍿 TS/ST  ⵛ toe Tau? 𒄑  
-D|[𓏏](𓏏)|Delle/Tell|𓏏𓏏dad=tit [𓂧](𓂧)δeirm[𓂝](𓂝) 𒆕DU=do,build  
-D|[𓂧](𓂧)|Daum| Ⲇ/δr/cheir/χειρo [𓄛](𓄛) dast@Pers  𒋰dab double  
-E|[𓇋](𓇋)|fEather 𓏭|fEδer leicht (V)ι,e,i,a,ey ו ee↔i  
-F|[𓇋](𓇋)|Fieder[𓆑](𓆑)|𓇏fen 𓇌Viper phython=PhSn=:ϝn φϑظ  
-G|[𓎼](𓎼)|Ɠiebel[𓏘](𓏘)|Kübel piK γ,κ,Γ,g,χ [𓌨](𓌨)[𓊖](𓊖)𒆸Gur  𒂷ĝa Korb  
-H|[𓉔](𓉔)|HOuse| Hair[𓎛](𓎛)𓍢𓏲 Hundreh[𓅱](𓅱)𓏲=100 hE𒂍  
-Ḫ|[[𓎛]]|Ḫelix|  
-I|[𓇋](𓇋)|fIeder|[𓏤](𓏤) (V)ι,e,a,ey,𓇌,ee=i,y  
-J|[𓆳](𓆳)|𓇋𓇋|Jahr[𓇺](𓇺)year [𓆓](𓆓)dj Ja?𓆶𓆴 [Jana](Inanna)  
-K|[𓎡](𓎡)|Kelle| [𓆼](𓆼) kilo k-l-l=[𓎟](𓎟) 𓎡𓎡𓇰  
-Kr|[𓐍](𓐍)|Kreis|gray[𓊖](𓊖)kur/gyr[𓌨](𓌨)*kar[𓂓](𓂓)  
-L|[𓏯](𓏯)|Leo[𓃭](𓃭)| 𓈖𓇋𓇋𓌴 yλ niL 𓂅[𓍢](𓍢) 𓂢Elle  [𓌳](𓌳)ל¬laMed [𓂋](𓂋) 𓋴𓆓[𓄓](𓄓) [𓄿](𓄿)lark  
-M|[𓅓](𓅓)|[Musen](Musen)𒈪| [𓏇](𓏇)𓇋𓅱[𓃠](𓃠)mµnνuvw𐀖  Mut:[𓂋](𓂋)[𓅱](𓅱)[𓅐](𓅐)[𓀁](𓀁)  [𓈗](𓈗)[𓏠](𓏠)  
-N|[𓈖](𓈖)|NiL[𓌳](𓌳)|NAUtik 𓈖𓏤=𒈾 NAr.mer [𓈗](𓈗)mnuwave μν  
-O|[𓍯](𓍯)|όριο|rho ϱ 𓍯rogue 𓂣A&O𓂝 o < p𓊪/k口/m𓂋/r𓂋/w𓊪/wh[𓏲](𓏲)/h𓉔  
-Po|[𓊪](𓊪)|pad𐦈/pool| who𓊪[𓏲](𓏲)  𒉺𐠞匹pǐ πⲠב𐀡𐠡Ⳁϱρрro pan ἀπο  
-Q|[𓏘](𓏘)|Quarꜩ| 𓈎𓏇𓇋𓇋 Gummi 𓌽[𓂋](𓂋)Gersten Korn [𓎡](𓎡)⋍q [𓎼](𓎼)[𓐎](𓐎)[𓁷](𓁷)𐀣  
-R|[𓂋](𓂋)|eaR|ohR àr arse ϱρрrot=Mund@Rus  [𓏲](𓏲)round roài® 𓂌 𓂍 reciproke rayns  الفم  
-R|𓍢[𓏲](𓏲)ϱ| 𓍯𓍢𓏲 |rogue rhound⋍100  
-S|[𓋴](𓋴)|[𓏏](𓏏)[𓆓](𓆓)|S'S C'S ß Γ ʃ δ 𓏏 Ⲋ𓆓 Shad[𓈙](𓈙)Sea  
-T|[𓏏](𓏏)|Teig|Dough 𓏏𓏏TiT tick𓏴tag𓏵Tag [𓏏](𓏏)th⋍s [[𓍔]] [[𓍘]] [𓄜](𓄜)[𓄛](𓄛)  
-U|[𓅱](𓅱)|[𓍢](𓍢)𓏲|HUhndert=100 [𓏌](𓏌)Ων ωuν 𓏲𓍢وقف𐀸 wound  
-V|[𓇋](𓇋)|viehder[𓇋𓇋](𓇋𓇋)vaw|vyλ [𓅡](𓅡)phauw ννν:fun  𓄲  𓇋𓇋 va[𓇋](𓇋)  
-W|[𓅳](𓅳)|uu[𓏲](𓏲)𓍢|ων waw 𓍢rwound 𐀸 𓎛wHr wΩm -mos µhwn[𓅱](𓅱) [𓅓](𓅓)µwū乌 𓍢𓏲ϱr  
-X|[𓏴](𓏴)|𓏵|𐄂χX 𐠷=CS 𓎡𓋴 𓍲𓏴 ticks✓ [𓂧](𓂧)[end] Ξξ  
-Y|[𓏭](𓏭)|¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 义羽Yǔstice 𐀂Y [𓎡](𓎡)yek/juɠ  
-Z|[𓊃](𓊃)|Zone| zusam syn [𓍿](𓍿),ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑  
-Sh|[[𓈙]]|sea sluice 𓈙𓈇 شط Shatt  
-Sh|[𓈉](𓈉)|Schanze|山ШшЩщ [𓆷](𓆷)swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[𓈋](𓈋)[𓈙](𓈙)  
+A 	| 	[𓂝](𓂝) 	| 	Arm|á 𒀉 PIE √h₂erm haraṇa (hand)  A&O𓂣דראע𐤂 अस aṃs dharma  etc  
+a 	| 	[𓄿](𓄿) 	| 	Aar|[Air](Air) al'pha[𓃾](𓃾) earn=ea[gle](gul)  
+b 	| 	[𓃀](𓃀) 	| 	Bein|پَا 𒉽𒄬pap-half/pa-demi/ƥođ/ƥleɠ𓂾jambone𓄹𓄻 [𓋁](𓋁)  𒁇bar/par 𒈦ban  
+c 	| 	[𓍿](𓍿) 	| 	Ceh Z𓊃S𓋴| ⵛappa[𓏘](𓏘)[𓎡](𓎡)𓍿 TS/ST  ⵛ toe Tau? 𒄑  
+D 	| 	[𓏏](𓏏) 	| 	Delle/Tell|𓏏𓏏dad=tit [𓂧](𓂧)δeirm[𓂝](𓂝) 𒆕DU=do,build  
+D 	| 	[𓂧](𓂧) 	| 	Daum| Ⲇ/δr/cheir/χειρo [𓄛](𓄛) dast@Pers  𒋰dab double  
+E 	| 	[𓇋](𓇋) 	| 	fEather 𓏭|fEδer leicht (V)ι,e,i,a,ey ו ee↔i  
+F 	| 	[𓇋](𓇋) 	| 	Fieder[𓆑](𓆑)|𓇏fen 𓇌Viper phython=PhSn=:ϝn φϑظ  
+G 	| 	[𓎼](𓎼) 	| 	Ɠiebel[𓏘](𓏘)|Kübel piK γ,κ,Γ,g,χ [𓌨](𓌨)[𓊖](𓊖)𒆸Gur  𒂷ĝa Korb  
+H 	| 	[𓉔](𓉔) 	| 	HOuse| Hair[𓎛](𓎛)𓍢𓏲 Hundreh[𓅱](𓅱)𓏲=100 hE𒂍  
+Ḫ 	| 	[[𓎛]] 	| 	Ḫelix|  
+I 	| 	[𓇋](𓇋) 	| 	fIeder|[𓏤](𓏤) (V)ι,e,a,ey,𓇌,ee=i,y  
+J 	| 	[𓆳](𓆳) 	| 	𓇋𓇋|Jahr[𓇺](𓇺)year [𓆓](𓆓)dj Ja?𓆶𓆴 [Jana](Inanna)  
+K 	| 	[𓎡](𓎡) 	| 	Kelle| [𓆼](𓆼) kilo k-l-l=[𓎟](𓎟) 𓎡𓎡𓇰  
+K 	r 	|[𓐍](𓐍) 	| 	Kreis|gray[𓊖](𓊖)kur/gyr[𓌨](𓌨)*kar[𓂓](𓂓)  
+L 	| 	[𓏯](𓏯) 	| 	Leo[𓃭](𓃭)| 𓈖𓇋𓇋𓌴 yλ niL 𓂅[𓍢](𓍢) 𓂢Elle  [𓌳](𓌳)ל¬laMed [𓂋](𓂋) 𓋴𓆓[𓄓](𓄓) [𓄿](𓄿)lark  
+M 	| 	[𓅓](𓅓) 	| 	[Musen](Musen)𒈪| [𓏇](𓏇)𓇋𓅱[𓃠](𓃠)mµnνuvw𐀖  Mut:[𓂋](𓂋)[𓅱](𓅱)[𓅐](𓅐)[𓀁](𓀁)  [𓈗](𓈗)[𓏠](𓏠)  
+N 	| 	[𓈖](𓈖) 	| 	NiL[𓌳](𓌳)|NAUtik 𓈖𓏤=𒈾 NAr.mer [𓈗](𓈗)mnuwave μν  
+O 	| 	[𓍯](𓍯) 	| 	όριο|rho ϱ 𓍯rogue 𓂣A&O𓂝 o < p𓊪/k口/m𓂋/r𓂋/w𓊪/wh[𓏲](𓏲)/h𓉔  
+P 	o 	|[𓊪](𓊪) 	| 	pad𐦈/pool| who𓊪[𓏲](𓏲)  𒉺𐠞匹pǐ πⲠב𐀡𐠡Ⳁϱρрro pan ἀπο  
+Q 	| 	[𓏘](𓏘) 	| 	Quarꜩ| 𓈎𓏇𓇋𓇋 Gummi 𓌽[𓂋](𓂋)Gersten Korn [𓎡](𓎡)⋍q [𓎼](𓎼)[𓐎](𓐎)[𓁷](𓁷)𐀣  
+R 	| 	[𓂋](𓂋) 	| 	eaR|ohR àr arse ϱρрrot=Mund@Rus  [𓏲](𓏲)round roài® 𓂌 𓂍 reciproke rayns  الفم  
+R 	| 	𓍢[𓏲](𓏲 	) 	ϱ| 𓍯𓍢𓏲 |rogue rhound⋍100  
+S 	| 	[𓋴](𓋴) 	| 	[𓏏](𓏏)[𓆓](𓆓)|S'S C'S ß Γ ʃ δ 𓏏 Ⲋ𓆓 Shad[𓈙](𓈙)Sea  
+T 	| 	[𓏏](𓏏) 	| 	Teig|Dough 𓏏𓏏TiT tick𓏴tag𓏵Tag [𓏏](𓏏)th⋍s [[𓍔]] [[𓍘]] [𓄜](𓄜)[𓄛](𓄛)  
+U 	| 	[𓅱](𓅱) 	| 	[𓍢](𓍢)𓏲|HUhndert=100 [𓏌](𓏌)Ων ωuν 𓏲𓍢وقف𐀸 wound  
+V 	| 	[𓇋](𓇋) 	| 	viehder[𓇋𓇋](𓇋𓇋)vaw|vyλ [𓅡](𓅡)phauw ννν:fun  𓄲  𓇋𓇋 va[𓇋](𓇋)  
+W 	| 	[𓅳](𓅳) 	| 	uu[𓏲](𓏲)𓍢|ων waw 𓍢rwound 𐀸 𓎛wHr wΩm -mos µhwn[𓅱](𓅱) [𓅓](𓅓)µwū乌 𓍢𓏲ϱr  
+X 	| 	[𓏴](𓏴) 	| 	𓏵|𐄂χX 𐠷=CS 𓎡𓋴 𓍲𓏴 ticks✓ [𓂧](𓂧)[end] Ξξ  
+Y 	| 	[𓏭](𓏭) 	| 	¨𓏮 𓇌 𓇋𓇋 𓆄𓆄|vyλ丫yā:fork yuvw T+𓏮=TWO亚 义羽Yǔstice 𐀂Y [𓎡](𓎡)yek/juɠ  
+Z 	| 	[𓊃](𓊃) 	| 	Zone| zusam syn [𓍿](𓍿),ʒ,Z,Σ,ß,ss,ts,c,δ 𓄑  
+Sh 	|[[𓈙]]| 	s 	ea sluice 𓈙𓈇 شط Shatt  
+Sh 	|[𓈉](𓈉) 	| 	Schanze|山ШшЩщ [𓆷](𓆷)swampϢ ∑ 三 sān Karδan [𓂓](𓂓)[𓈋](𓈋)[𓈙](𓈙)  
 
 This list is obviously a modern arrangement, what constitues a letter in the Egyptian Alphabet was not as clear cut:  
 Many signs for prefixes, infixes, and suffixes had phonetic values. Determinants could appear in different places with often unknown influence on the phonetics of the word.  

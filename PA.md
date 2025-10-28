@@ -2,6 +2,7 @@
 
 𒉺 PA 𐝀 part ⅙  
 
+
 𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú  𐘰 PA₃ 𐁖  
 
 𒄑𒉺 ≈ GeFieder < 𒁁𒋻 pattar [[𓆃]] 𓇋 f feather 𓆄 𓅱 𓏏 𓁸 2. 𓆅 𓏏 𓏤 𓁸
@@ -65,3 +66,12 @@ Early on there was a correspondence between PA and δA
 
 𒉺𒌅 pa-tu pathos  
 𒉺𒌅 paʳtu paˣtu Furcht fear  
+
+𒉺 PA in 𔒼	PAPYRUS 𐇴	? 𔓮 𔓲 ??
+𒉺 PA in 𔘧 ???
+𒉺 PA in 𔓼 ???
+𒉺 PA in 𔘇 palace [[bau]] ?
+𒉺 PA in 𔓬 peak #MONS Berg mountain?
+𒉺 PA in 𔗬 phai 𔗬 wi
+𒉺 PA in 𔗮 ? 𔗯 [[Y]]psilon
+𒉺 PA in 𔓂 𔓀 𔓆 𐇱	󲂄 	BEE 𔓀 pa pha ပျား pya 𔓀 bé bhai 𔓀 wí 𔓁 wà/bè Wabe 𔓁 wì eu- •bono⋍Biene 

@@ -29,6 +29,8 @@ In the hierarchy of inventions, axes play an important role with many very diffe
 [[𓌹]] hoeᵇ 𓄣 𓃀 Hieb  “hatchet” [[𓌸]] [[𓌻]] [[𓌼]] [[𓍁]]  ʰaxe ⇔ plough 𓃀 𓈔  
 [[𓌪]] কুঠাৰ kuthar cutter "axe" [[cut]]  
 
+𐇞	𔔿	MATTOCK 𔔾𔔿𔕁 "mini axe"
+
 𔔿 𔕁 𔔾 tuzzi ⇔ adze  
 
 󲀔 󲀓 @ [[Cretan]] > 𐃈  

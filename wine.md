@@ -12,7 +12,7 @@ wine & wool : secondary products revolution 4000BC
 
 𐀨-𐀏	ra-ka	ῥάξ rhṓx	berry (also seed of peony clove of garlic etc.); ⇔ ῥάξ 	ῥάματα (rhámata, “bunch of grapes”, as well as of Latin racēmus “bunch of grapes”, Sanskrit रजनी (rajanī, “grape, lac”, Persian رز (raz, “vine” and Albanian rrush “grape”.  
 
-The earliest evidence of a grape-based fermented drink was found in China (c. 7000 BC), true wine (Vitis vinifera) Georgia from 6000 BC,[21][22][23] Iran from 5000 BC,[6] and Sicily from 4000 BC.[8]  
+The earliest evidence of a grape-based fermented drink was found in China (c. 7000 BC), true wine (Vitis vinifera) Georgia from 6000 BC,[21][22][23] Iran from 5000 BC,[6] and Sicily from 4000 BC.[8]  
 
 The earliest evidence of a wine production facility is the Areni-1 winery in Armenia and is at least 6100 years old, at the Arpa River (𓇋𓂋𓊪𓏊). (together with oldest leather shoe: Ötzi+200)  
 

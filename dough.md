@@ -2,6 +2,8 @@
 
 𒀸 TA 𓏏 Teig dough flour bread  
 
+𐇛 •tu 𓏏 turpi "bread" 𓏏 𓏐 𓏳 𓏥 / 𓏒 <> 𓊵 𓏏 𓊪 𓏏 𓏊 | bowl for bread offerings | hoturpi ?
+
 𓂧 𓈎 𓌽 | flour | dough  دَقِيق daqīq ዱቄት duḳet бурдук burduk textli  
 𓂧 𓈎 𓌽 | flour, powder |  
 𓂧 𓈎 𓂷 𓈓 | flour, powder |  

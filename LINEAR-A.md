@@ -552,11 +552,21 @@ _𐘮𐘡 dju-wa-e diva 𐀇𐀺𐀊 diwija 𐌃𐌄𐌝𐌅𐌀𐌝 deívaí Δ
 
 𐘱𐘞𐘞𐘴𐘋 Ja-sa-sa-ra-me Jasasarame Hittite Ishasarasmis "my lady"
 𐘱𐘞𐘞𐘴𐘋 Ja-sa-sa-ra-me "Isis" Ištar 𓊨 𓏣 𓇳 𓇶 𓇲 ?
-𐘇𐘞𐘞𐘴𐘋 ᶥa-sa-sa-ra-me Asasarame "Isis" Astarte
+𐘇𐘞𐘞𐘴𐘋 ᶥa-sa-sa-ra-me Asasarame "Isis" Astarte <> 𓊨 𓂀 Osiris 𓁹 𓊩
 𐘱𐘞𐘞𐘴𐙁𐘅 Ja-sa-sa-ra-ma-na Jasasaramana …𒊩 Minne
+
+𐘲 𐘸 𐚌 𐘳 su-ki-ri-ta ?
+𐘲 𐘸 𐚌 𐘃 𐘚 𐘇 su-ki-ri-te-i-ja
 
 𐘇𐘳𐘩 _𐘮𐘡 𐘱𐘞𐘞𐘴𐘋 A-ta-no dju-wa-e Ja-sa-sa-ra-me  Athena diva Ur "Isis"
 𐘇𐘳𐘩 _ 𐘦𐘾 A-ta-no dju de-ka  ( 𐘮 ≈ 𐘦 but not phonetically 𐘦𐘾 deka ≈ 𓊖 medina / demos 
+𐘇𐘳𐘅 _  A-ta-na dju tu-ru-sa  𐘹𐘘𐘞 Troys? (… du-ra-re i-da)
+
+I-pi-na-ma ἴφιος íphio-name "Mighty-Name" <> 𓂋 𓈖 ⲣⲁⲛ ( 𓂋 pu'r 𒅤 pheme "famous" )
+I-pi-na-ma Epinomis Ἐπινομίς On the Laws
+
+wi, we-a  Hittite adverbial suffix 
+a-na-ne ananéo "renew"
 
 𐘇𐚋 A-du / A-do "add, adds-up-to" <> Anatolian A-ru = "There are" (Hittite, Luwian, Hattic)
 

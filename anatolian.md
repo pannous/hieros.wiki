@@ -43,7 +43,7 @@ Anatolian Hieroglyphs sorted:
 𔓓𔓔𔓑𔓒𔐙𔘚𔓚𔓘𔘒𔔁𔔀𔓿𔓾𔗺𔓕𔓗𔓶𔓷𔖘𔗲𔑘𔗆𔘷𔗇𔙂𔖖𔕆𔕇𔕈𔕳𔓎𔓏𔓐𔕣𔕤𔕃 𔗋𔗎𔗏𔗐𔗑𔗘𔗙𔗚𔗛𔗜𔗝𔗠𔗡𔗢𔘒  
 𔗕𔖢𔗖𔗭𔗗𔐑𔐒𔓬𔓮𔓲𔓯𔓰𔓱𔔂𔔃𔔄𔔅𔔆𔔇𔔈𔔉𔔊𔔋𔔌𔔍𔔎𔔏𔔐𔔑𔔒𔔓𔔔𔓪𔓫𔔭𔔮𔕅𔕏𔘇𔘈𔔥𔘉𔘊  
 𔔼𔔽𔔕𔔖𔔗𔔘𔔙𔔚𔔛𔔜𔔝𔔞𔔟𔔠𔔡𔔢𔔣𔔤≠𔗟𔗞𔔦𔔧𔘍𔘛𔖐𔔨𔔥𔓄𔓨𔔩𔗣𔗤𔗥𔘫𔔪 𔓤 𔓩𔓥𔓦𔓧𔙆𔓳𔓴𔓵𔒪𔒩𔕑𔕐𔘔𔘖  
-𔔹𔔺𔘗𔘘𔘙𔕟𔕠𔔲𔘪𔗧𔕚𔗌𔗍𔖁 𔕂𔘿𔕜𔗃𔕔𔕛𔕝 𔔾𔔿𔕁 𔒨𔔻 𔕡 𔕢  𔔱𔕄𔕀 𔖓𔖔𔖕𔖝𔖞  
+𔔹𔔺𔘗𔓻𔓽𔘘𔘙𔕟𔕠𔔲𔘪𔗧𔕚𔗌𔗍𔖁 𔕂𔘿𔕜𔗃𔕔𔕛𔕝 𔔾𔔿𔕁 𔒨𔔻 𔕡 𔕢  𔔱𔕄𔕀 𔖓𔖔𔖕𔖝𔖞  
 𔘅𔖎𔘸𔕯𔕮𔖌𔖂𔖃𔖈𔕷𔕸𔕹𔗞 𔕺𔕻𔕼𔕽𔕾𔕿𔖀𔘱𔖣𔖤 𔖆𔖇𔖏𔖍𔘹𔖉𔖊 𔕘 𔖄𔖅 𔔫𔖑𔖒𔘮𔔰𔘬𔘯𔘲𔘴𔗶𔗻𔗿𔘀𔘁𔘆𔘽𔒢𔒣  
 𔗄𔖟𔖠𔘭𔖫𔖬𔖭𔖮𔖯𔖰𔖱𔖲𔖳𔖴𔗅𔖵𔖶𔖷𔖸𔖹𔖺𔖻𔖼𔖽𔖾𔖿𔗀𔗈𔗉𔗁𔗂𔗊  
 
@@ -59,7 +59,7 @@ CḪH   𔓷 ha 𔓟 ḫá 𔗒𔗓 hiʳ 𔕙 huʳ/h u 𔖈 húʳ (♡)
 DT    𔑰 ta:do  𔐞 tá/ti/di:do 𔗎𔗏 •di  
 KG    𔗧 ka 𔐾 ka₂ 𔗳 kiₓ 𔔓 ki₄ 𔗜 ku 𔖂 COR 𔖫 š/ǧ  
 L     𔓊 la₁ 𔗲 lu lái₂ 𔗽 laₓ 𔔹 li₁ 𔕦 lea/ta₄ 𔗲 liá₂  𔒗 li₃/lì 𔒖 LIₓ   ⇔ 𐘙 le 𐀩 re 𔗹 𓄙 RE 𓏯 l 𔖱 𔖲 ra  𓎫 𓂋 𔖭 𔖮 𔖰  
-M     𔒅 ma ⋍ 𔒄 ma = 𔒃 MA 𔘅 ma2? 𔗘 𔖻 mi 𔑿 mu 𔑾𔒀𔒁 𔖶 male man 𔖭 mono 𔖮 MINUS 𔗄 mille 𔗷 𔗸 𐀖 mi  
+M     𔒅 ma ⋍ 𐇭 𔒄 ma = 𔒃 MA 𔘅 ma2? 𔗘 𔖻 mi 𔑿 mu 𔑾𔒀𔒁 𔖶 male man 𔖭 mono 𔖮 MINUS 𔗄 mille 𔗷 𔗸 𐀖 mi  
 N     𔐤 na 𔑝 na₂ 𔗐 niᶜ 𔓵 ni₂ 𔐽 ni₃ 𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
 P     𔕷/𔕹 pa 𔖎/𔕯 pu 𔑈 pi 𔑉 pi 𔓐 paⁿ  
 Q     𔕰 kwai 𔖪c:z𔖩 ⇔ 𔕱 𔘰 hwai walk  
@@ -266,7 +266,7 @@ _ ki2 ⋍ 𔕕𔕉𔘰𔘃  ⋍ 𐀬 ru 𐀶 tu ⇔ 𔖩
 # W => V => PH
 𔗬 wa/wiᵒ 𓊪𓍢 who •po 𐠡 po 𐘊 PO 𐀡 po 𐤐 pe հ ⋍ ף 𒉿 PI bì wey > yey ⴻ ə ه 𔘢 𔗬𔖱 ligature •[[pro]] ⵓ u w و ۉ yu  
 
-𔓁 wà/wìʳ 𔓖 •part 𔖳 ⇔ 𔓂 wohn/bau 𓆤 Wabe/web 𔓁 ?  
+𔓁 wà/wìʳ 𔓖 •part 𔖳 ⇔ 𔓂 wohn/bau 𐇧 beehive 𓆤 Wabe/web 𔓁 ?  
 𔓀 wá/wíⁿ 𔓁 bè 𓆤 •bien win ⇔ 𔕧 𔓁 𔓖 ⇔ 𔖢 su super BONUS  
 𔐃 wa/wi₄ ᵏvir hero kar 𔓬 ⇔ 𔕟 •ger 𔕠 zíʳ sir  
 𔓱 •w/ph/v#ia  𔓰 𔓯 i-i-ti wāte wade "walk" 𔗪⋍w  
@@ -1100,14 +1100,15 @@ _ 7 verflixt?
 
 𔓛 𓋁 #ORIENS east !  
 𔓛 ≠ 𓇓 south  
-𔒱 𓇓  
+𔒱 𓇓 sha 
+𔒱 𓇓 dra 𐇲	TREE •tar/tra 𔒰𔖗𔒱𔒲𔓛
 𔒷 𓇗  
 𔒹 𓇖  
 𔒰 𓆭 ⇔  
 𔒽 𐘃 TE tree/twig(branch)  
 𔒵  
 𔒶 ≠ 𔒾  
-𔒾 flower?  
+𔒾 flower? 𐇶	𔒴	LILY 𐀩 le 𔘼 le 𐀂 #ʳi 𐘙 RE 𐩢 ḥe 𐇶 •ha 	ሐ ħ  𐘘 𔒾 𔒳𔒵𔒶
 𔒸  
 𔒳 ⋍ 𔒴 ?  
 𔒴 nu 𐀛 ni #SCALPRUM chisel ---  

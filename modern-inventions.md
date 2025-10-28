@@ -130,7 +130,7 @@ For a more comprehensive list, see 2nd century BC § Inventions, discoveries, in
 1st century AD  
 
     1st century AD: The aeolipile, a simple steam turbine is recorded by Hero of Alexandria  
-    1st century AD: The first use of respiratory protective equipment is documented by Pliny the Elder (c. 23 AD–79) using animal bladder skins to protect workers in Roman mines from red lead oxide dust  
+    1st century AD: The first use of respiratory protective equipment is documented by Pliny the Elder (c. 23 AD–79) using animal bladder skins to protect workers in Roman mines from red lead oxide dust  
     1st century AD: Vending machines invented by Hero of Alexandria  
     By the 1st century AD: The double-entry bookkeeping system in the Roman Empire.  
 

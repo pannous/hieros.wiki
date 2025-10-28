@@ -318,3 +318,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 𓅓 𓄡 𓏏 𓏲 𓈓 | intestines | matsu@Aromanian <> Mast Mark&Bein <>  Darm  𓏏 𓄡 𓅓 𓏲 𓈓 reverse
 
 ⲁⲗⲁⲕ ↔ ϩⲁⲗⲁⲕ   ring <<  छल्ला challāᶜ چلہ callaᶜ ≈ ቀለበት ḳäläbät လက်စွပ် lakcwap
+
+𓇳 𑀅𑀭𑀼𑀱𑀫  aruṣam  𑀫𑀱𑀭𑀼𑀅  reverse

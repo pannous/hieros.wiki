@@ -37,7 +37,11 @@ Kante vs Carpe
 𒋗 his 𒄿𒅖𒊭𒊑𒅖 īssaris "hand" < PIE √ǵʰós-to- “hand” *ǵʰes*   ⇔ እጅ ʾəǧ Tungi: гар gar  
 Somali: gacan Goschen *käci, from Proto-Finno-Ugric *käte. >  
 
-# Quant Quaddel
+
+# [[count]] Quant Quaddel
+
+𐇗 𔑇 GAUNTLET 𔑗 𔑕 𔑔 𔑉 •kata
+
 𓎛 𓈖 𓂝 hannu < [[con]]  
 HAND hannu @ Hausa  
 HAND 汉汗 < KANTE > [[𒋗]] qātu 𒋡𒌅  qa-tu > get > ᵍyòud ㄡ又 > yad 𓂞 > 𐩺𐩵 yd 𐎊𐎄 yd  
@@ -53,6 +57,7 @@ HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त h
 𒂵𒀜 hand, care  
 
 𒂵𒋾 qá-ti possession  
+
 
 # Quasten
 𒆠𒅖𒋾 qí-iš-ti qīšti  

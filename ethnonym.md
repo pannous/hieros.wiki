@@ -245,3 +245,5 @@ alisteinen (fi) alamainen (fi), mañiye m (male), mañiya f (female); subordinat
 
 Gui officials even managed to achieve high statuses in the Shang court; for examples, a Gui official, Geng, was ordered to perform the gang sacrifice 剛 in the xiang 亯 sacrificial temple.[7]  
 the Marquis of Gui (鬼侯) ranked among Di Xin's Three Ducal Ministers  
+
+𒋚  ŠUBUR < 𐎌𐎁𐎗 šbr Šúbari < 𐎘𐎁𐎗 ṯbr Ṯebran [[Iran]] / Assyria 𒂄 ŠUL •sýr 𓃟 

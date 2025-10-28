@@ -12,7 +12,7 @@ The early city, dating to the Early Bronze Age IV (2200–2100 BC), was built in
 
 The royal palace. Covering an area of 400m*400m: 16,000 square metres (170,000 sq ft), it was the biggest palace in the Levant of its time.  
 
-Mishrifeh Lake. Qatna grew on the shore of a lake that dried completely toward the end of the Bronze Age, in c. 1200 BC. When the defenses were constructed, the northern and western parts of the rampart were built inside the lake, dividing it into an inner lake fed by a spring located in the northern foot of the upper city,[54] while the larger part locked outside the walls constituted a reservoir for the inhabitants.  
+Mishrifeh Lake. Qatna grew on the shore of a lake that dried completely toward the end of the Bronze Age, in c. 1200 BC. When the defenses were constructed, the northern and western parts of the rampart were built inside the lake, dividing it into an inner lake fed by a spring located in the northern foot of the upper city,[54] while the larger part locked outside the walls constituted a reservoir for the inhabitants.  
 
 Berühmt für Pferdezucht  
 Kahn Schädel Verformung typisch für Inzucht dynastie  

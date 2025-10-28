@@ -1,6 +1,11 @@
 [[𒈝]][[𒈱]][[𒋞]] Rhein ⋍ Rinnsal river √rennen renner run 𓂻 [wate](water)**ren**  
 
-𔗳 𜎢	ri ru river 𜎂𜎂 Rhein rhone ruhr rod 𓈘 𓈐
+
+𔗳 𜎢	ri ru river 𜎂𜎂 Rhein rhone ruhr rod 𓈘 𓈐  
+
+  Rhein as ligature and letter in [[Indus]] script:
+
+r 	 	𑀭 	R र   𐘘 RU 𐘙 RE   𐙕 •RI   𐚵   𐘁 𐝁 RO  "or" & "erst" 𑀭   𒌫 UR₂  
 
 Rhein Rhône ῥεῦμα rheûma > 𒈝 LUMᵃ “stream, flow”  
 

@@ -1,10 +1,10 @@
 𓋴 chair 'her' 𓋴 she-de sit  
 
 [[𓎛]] 𓎝 hair  
-[[𓁸]] hair  
-[[𓎝]] whirl WaiH(t) chron crown  
 [[𓁶]]𓊪 topHerr 󳜔  
 [[𓁷]] op/Herr/car/put  
+[[𓁸]] hair  
+[[𓎝]] whirl WaiH(t) chron crown  
 [[𓅃]] HOR  
 [[𓎲]] HarVest  
 [[𓌗]] chord  

@@ -13,7 +13,8 @@ D 	[[𓏏]]  Delle/Tell
 t       𓏏 Tell/Delle/citadel [[𓊘]]  
 ta  [[𓏝]] [[𓇿]] 𓋱 ⇔ ter 𓇾 [[3]]  
 two [𓈇](𓈇) tawi [𓏮](𓏮) [[2]]  
-ten [[𓎆]]  
+ten [[𓎆]] 𐘠 TI 𐠯 ti	 𔖪	 za 𔖩 	zi ᑎ ti ﬨ tav ח het Ո vo ᙁ  ⌒◠ᴖᣕᵔᐢ∩⋂𝉅 
+𐀴 ti 𐠯 ti  
 tz      𓏏 tits 𓏏𓏏[[𓂑]][[𓂒]] ••  
 th⇨s 	𓏏  
 tc⇨k   [[𓎡]] 𓎟  

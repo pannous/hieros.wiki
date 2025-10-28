@@ -10,6 +10,8 @@
 [[𒁲]] [[salam]] ☮ < 𓋴 𓎼 𓂋 𓎛 𓏜  σιγή sigḗ®.[am](ma) Schweigerim ⇔ Sieger?  
 [[𒍪]] ṣúˡ in 𒍪𒌒 ṣú.ub save < salve ⇔ salbe salam 𓋴 𓈖 𓃀 𓏜  
 
+𐇖	𔕥	𔗔 •sa₂ 𔓉 𔗦 шало́м šalóm "helmet" √shield?
+
 𓆎 𓅓 𓁸 calm ṣalmuᵐ ṣalim™ "black"
 
 𓋴 𓎼 𓂋 𓎛 𓏜  secret שקט shéket سُكُوت sukūt سکوت sokut sükut@Turk ησυχία ἡσυχία [hē](h)sukhía 静けさ shizukesa 静寂 seijaku  

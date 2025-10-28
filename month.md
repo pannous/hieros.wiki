@@ -34,10 +34,10 @@ and he added 6 days to the year, which thus comprised 365/366 days.
 
 𒌓 UT ≈ 𒌙 MURₓ ≈ 𒄯 MUR ≈ 𒈬 MU ≈ 𒆦𒌓 murx ≈ 𒆦𒃰 ≈ 𒉠 MURUB₄  
 
-# 3 [[season]]s à 4 [[month]]s 𒌗 𒌚  
+# 3 [[season]]s à 4 [[month]]s 𒌗 𒌚
 𓉐 𓂋 𓏏 𓇳||the month of Peret (Winter)|Peret Partir Wintir  
 
-# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw week, decan  
+# 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw week, decan
 Three weeks of ten days [[𒌋𒌋𒌋]] = month	(as in China)  
 
 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
@@ -56,21 +56,21 @@ The decans (/ˈdɛkənz/; Egyptian bꜣktw or baktiu, "workers") are 36 groups o
 𒍨 ZIG sick scrotum [[𓄡]] lower body  
 
 
-# year = 12 months à 30 days  
+# year = 12 months à 30 days
 12 * 30 = 360 + 5 epagomenal days, birthdays of the gods Osiris, Horus, Set, Isis, and Nephthys.  
 
 
-# 3 [[season]]s three-suns  
+# 3 [[season]]s three-suns
 𓏏 𓂋 𓇋 𓆵 𓇳 | time, season | ϫⲟⲩⲕⲉⲣ ! εὐκαίρως cure ϫⲟⲕⲉⲣ καιρός χρόν  
 𓏏 𓂋 𓆵 𓇳 | time, season | ⇔  [[turn]] [[year]] [[iteration]]  
 
-# 3 decans per month  
+# 3 decans per month
 The ancient Chinese calendar had a ten-day week, as did the ancient Egyptian calendar  
 𓅡 𓎡 𓏏 𓏲 𓏥  bꜣktw weeks à 10 days ( 10 * 36 = 360 ) decades / decans  
 
 During the Nineteenth Dynasty and the Twentieth Dynasty the last two days of each decan were usually treated as a kind of weekend for the royal craftsmen, with royal artisans free from work.  
 
-# 28/30 lunar mansions 𓉔 𓉧 Manazilu ʾl-Qamar  
+# 28/30 lunar mansions 𓉔 𓉧 Manazilu ʾl-Qamar
 
 28 ≈ Sidereal month  27 d  7 h 43 min  
 30 ≈ Synodic month   29 d 12 h 44 min  
@@ -80,7 +80,7 @@ During the Nineteenth Dynasty and the Twentieth Dynasty the last two days of eac
 28 [[Zodiac]]s  
 28 ≈ 二十八宿  Èrshíbā Xiù  
 
-# Conflicting systems within Egypt  
+# Conflicting systems within Egypt
 
 https://en.wikipedia.org/wiki/Egyptian_calendar  
 
@@ -90,8 +90,8 @@ The Coptic calendar is arguably the oldest calendar system that is still in wide
 
 Until the closing of Egypt's polytheist temples under the Byzantines, the lunar calendar continued to be used as the liturgical year of various cults.[15] The lunar calendar divided the month into four weeks, reflecting each quarter of the lunar phases. (versus decans!!)  
 
-# civil calendar  
-The civil calendar was established at some early date in or before the Old Kingdom, with probable evidence of its use early in the reign of Shepseskaf (c. 2510 BC, Dynasty IV) and certain attestation during the reign of Neferirkare (mid-25th century BC, Dynasty V)  
+# civil calendar
+The civil calendar was established at some early date in or before the Old Kingdom, with probable evidence of its use early in the reign of Shepseskaf (c. 2510 BC, Dynasty IV) and certain attestation during the reign of Neferirkare (mid-25th century BC, Dynasty V)  
 
 It was probably based upon astronomical observations of Sirius[13] whose reappearance in the sky closely corresponded to the average onset of the Nile flood through the 5th and 4th millennium BC.  
 
@@ -151,7 +151,7 @@ Middle Kingdom 	New Kingdom English[64] 	Egyptian 	Greek[93] 	Coptic
 
 𓏏 𓐍 𓏮 𓎱 | the second month | 𓏏𓐍𓏮 ⋍ second  ??  
 
-# Months in Senenmut  
+# Months in Senenmut
 ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg)  
 
 
@@ -168,7 +168,7 @@ also see [[decan]]s
 
 
 
-# Months in the Coptic Calendar  
+# Months in the Coptic Calendar
 Months (Coptic / Arabic) à 30 days  
 1st month	ⲑⲱⲟⲩⲧ		Tout / Tūt  
 2nd month	ⲡⲁⲱⲡⲓ		Paopi / Bābah > february  
@@ -186,7 +186,7 @@ Pi Kogi Enavot / Nasī’	5 or 6 days
 
 ⲑⲱⲟⲩⲧ Tout / Tūt ⇔ moon god Thoth in the Middle Kingdom or Khonsu in the Ptolemaic era  
 
-# Fixed months (doubtable!)  
+# Fixed months (doubtable!)
 1st Month 	Thoth	beginning August 29  
 2nd Month 	Paophus	beginning September 28  
 3rd Month 	Athyr	beginning 28 October  
@@ -232,10 +232,10 @@ Month 12 = Jupiter? 𓇋 𓊪 𓏏 𓄛 𓁐||Twelfth month (name and festival)|
 ⲥⲓⲃⲓⲣ			2nd month of the arabic calender	 ⲡⲥⲓⲃⲓⲣ ↔ ⲡⲁⲱⲡⲓ[r]	february! FEBER phaophEr sibir?  
 
 
-# Decans ⇔  
+# Decans ⇔
 The sky was divided into 36 star groups (sbꜣw), each rising at 10-day intervals, used to mark night hours. This forms a numbering system of 36 repeating units.  
 
-# Days in the 30 day lunar month  
+# Days in the 30 day lunar month
 Days of the lunar month Day  Name  Egyptian  Meaning (if known)  
 1 𓇸 𓅂 𓎲 	Psḏtyw		"First festival" meaning unknown but possibly related to the Ennead; the day of the New Moon.  
 2 𓁶 𓇹 𓇼 	Tp Ꜣbd, Ꜣbd  	"Beginning the Month" or "The Month"; the beginning of the Crescent Moon.  
@@ -268,7 +268,7 @@ Days of the lunar month Day  Name  Egyptian  Meaning (if known)
 29 𓊢 𓀸 𓎲 Ꜥḥꜥ  	Unknown  
 30 𓉐 𓂋  𓏏 𓂻  𓊃 𓊾 𓏏 𓏭  𓎲 	Prt Mn  	"The Going Forth of Min" [𓋉](𓋉) sic??  
 
-# 24 hours vs 24 days in month?  
+# 24 hours vs 24 days in month?
 365 = 15 "months" à 24 days + 5 extra days  
 In ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) [Astronomical_ceiling](https://en.wikipedia.org/wiki/Astronomical_ceiling_of_Senenmut's_Tomb)  
 The four circles on the top right refer to the  
@@ -280,7 +280,7 @@ The four circles on the right refer to the
 
 
 
-# Sumerian Civil calendar 	month	meaning	Chinese	Zodiac	Akkadian Araḫ	Short	Presiding God	𓇼 	Note only Presiding God matches month, not other gods	Mandaean[6] 	Equivalents Hebrew 	Levantine and Iraqi 	Gregorian shifted	Notes	𓇼 	Bashkir	Olympians	Etruscan/Roman	Aesirs	Hittite  
+# Sumerian Civil calendar 	month	meaning	Chinese	Zodiac	Akkadian Araḫ	Short	Presiding God	𓇼 	Note only Presiding God matches month, not other gods	Mandaean[6] 	Equivalents Hebrew 	Levantine and Iraqi 	Gregorian shifted	Notes	𓇼 	Bashkir	Olympians	Etruscan/Roman	Aesirs	Hittite
 1	𒌚𒁈𒍠(𒃻)	BARA2.ZAG(.GAR)	placed besides the throne 		Agru (Aries) - 𒀯𒇽𒂠𒂷 	Nisānu	𒌚𒁈	Bel - 𒀭𒂗 	♃	Bereshid "first, beginning" 𒌓 BIR₂ New Sun Šanuary 𒄞	נִיסָן Nisan	Nisan	ࡍࡉࡎࡀࡍ Naysān نَيْسَان 	Mar/April	'presiding gods don''t map to other cultures:'	♃	Sky	Zeus	Jupiter	Odin	Tarhun  
 2	𒌚[𒂡]𒄞𒋛𒋢	[EZEM.]GU4.SI.SU	oxen march		Gu (Taurus) - 𒀯𒄞 	Āru	𒌚𒄞	Ea - 𒂗𒆠 	♁	Febris vs Blossoming Febaruary 𓃒 ⇨ March	אִיָּיר Ayar	Iyar 	ࡀࡉࡀࡓ Ayyār أَيَّار 	Apr/May	 vernal equinox	♁	earth	Gaia	Tellus/Terra 𒄞	Jörð (Jord)	Telipinu  
 3	𒌚𒋞𒄷𒋛𒊒𒁀𒂷𒃻	SIG4.U5.ŠUB.BA.GÁ.GAR	brick is placed in the mold 		Maštaba (Gemini) - 𒀯𒈦𒋰𒁀 	Simanu	𒌚𒋞 	Sīn - 𒂗𒍪 	☽	ŠUB.BAⁿ > סִיוָן Siwan ≈ Sīn	סִיוָן Siwan	Sivan	ࡎࡉࡅࡀࡍ Ḥazīrān حَزِيرَان 	May/Jun		☽	night	Selene/Luna	Luna	Mani	Aru  

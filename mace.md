@@ -14,6 +14,9 @@
 [[𒈮]] MUG < 𒈠𒀭𒂵𒊏;𒁑	ma-an-ga-ra "chisel"	mangara	> mace	#maggaru  
 [[𓌄]] a'mace 𓄿 𓄟 𓋴 𓌄 | club, mace  
 
+𐇞	𔔿	MATTOCK 𔔾𔔿𔕁 "mini axe"
+𐇜	𔒨	CLUB •mi mace 𔔻𔓮𔘊𔓚𔓆𔒻𔒼𔒽
+
 similar semantics with different phonetics  
 [[𓍊]] [[𓍋]] [[𓍌]] [[𓍛]] [[𓉼]] [[𓌃]]  
 [[𓍎]] [[𓍍]] [[𓍏]] [[𓍐]] [[𓌑]] σφῦρα ma.sphûra spaten?  
@@ -25,7 +28,7 @@ similar semantics with different phonetics
 
 𒈦 MAŠ masonry in 𒎎𒈦𒁕	na₄ maš-da mašda	"stone" ⇔ Marmor marble ⇔ mace  
 
-# machete  
+# machete
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | machete | μάχαιρα mákhaira ⲙⲁⲭⲉⲣⲁ 𐌼𐌴𐌺𐌴𐌹𐍃 mēkeis (sword ξιφο)  
 [𓌜](𓌜) scimitar sword ?  
 [[𓌳]] sickle  

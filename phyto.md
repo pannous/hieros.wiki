@@ -106,3 +106,9 @@ Baum birch बिरूवा birūwā "plant"
 𓈖 𓃀 𓇋 𓏏 𓌟 𓆰 | reed | enphyte! n.bh.i.th ? ⇔ un-weed / nMemphis?
 𓈖 𓃀 𓇋 𓏏 𓌟 𓆰 | reed | نی ney.phyto @nile neo? <> cañavera
 𓈖 𓅘 𓃀 𓏏 | lotus-bud sceptre | nilotus-bud
+
+
+𓆵 ≈ 𓆳·𓂋 ≈ 𓇔
+𓆵 ≈ 𓇓·𓂋 ≈ 禾·人 ≈ 秂 = 年 (𓂋 raš here as person 𓂋 𓅓 𓍿 𓀀 )
+
+[[𓆵]] ⲣⲟⲙⲡⲓ 𓂋 𓈖 𓊪 𓆳 "renew" “year”   人禾 ren [[phyto]]

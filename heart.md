@@ -19,6 +19,8 @@
 𔗴 heart ⇔ 𔐛 head 𔐚 #FRONS forehead 𔐛  
 𓄣 core[[ment]] Kamin Kerzen Herz = Heiz-Organ  
 
+♡ <> 𓌸 𓂋    कष kṛṣa ploughshare  
+
 #jb < אגב ʾḡḇ  
 
 # affection [[care]]

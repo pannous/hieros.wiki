@@ -1,4 +1,4 @@
-[[𓎛]] see [[her]]  
+[[𓎛]] see [[her]] 𓁸 
 
 𔗒 hi < 𔗔 sa   𔖙 𔖚 𔖛 𔖜 𔓞 𔓝 𔓜 𔗓 𔗒 𔗔 < 𔐏𔐐𔐑𔐒  
 
@@ -38,7 +38,7 @@ balla 	𒃻 𒊕𒂵𒂅 𒂡𒂷 	 "wig" šar sag.ga.TUN šir₃.ga2 #zikari up
 balla2 	𒃻𒊕𒂵𒂅𒂡𒊩 	 	"wig" šar sag.ga.TUN šir₃.ga2 #zikari upur sinništi; upur zikari  
 
 
-# mat Matte 𓃶 𒈧  
+# mat Matte 𓃶 𒈧
 Latvian: mats մազ maz  
 
 𓃀 𓂓 𓁸 | lock of hair |  bu.khair bu.hair beard por	 "hair"@[[Zazaki]]  
@@ -53,7 +53,7 @@ Latvian: mats մազ maz
 
 𒀀𒃻 a-ĝar 𒂷𒅈 ĝa2-ar 𒃻 ĝar "depilation fluid"  
 
-# [[Hair]] 𓄟 ⇔ 𓄟 𓂓 [[𓄛]] derma "skin"  
+# [[Hair]] 𓄟 ⇔ 𓄟 𓂓 [[𓄛]] derma "skin"
 մազ   mɑz  мас   məs   mesh, ma.shair ⇔ 𓄟𓂓𓄛  
 თმა   tʰmɑ  tʰ𓄟 therma derma 𓄛 Tolle.ma 𐍄𐌰𐌲𐌻 tagl τρίχα trícha.ma  
 
