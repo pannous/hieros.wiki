@@ -1,9 +1,11 @@
-# Menge  
+# Menge
 𓏠 [[Menge]] ⋍ magnum  (e⋍en?) Orthographic variant or contraction  
 
 𒈲 MUŠ [[mega]] [[maha]] 𒈲 ṣir "great"  
 
-# megalo macro magroß  
+# megalo macro magroß
+
+𓍶 𔖚 𔗓 𔓜 𔖙 omega 𔓞 𔓝 | 󴋯 󴋮  𑀅𑀫𑀳  mega > अमहस amahaˣ
 
 megalo [me](ma)[[gal]]o 𒃲 ⇔ Menge  
 mahaba long ⇔ maha  
@@ -19,7 +21,7 @@ magaling ma[[great]]
 
 מהיר mahír quick  
 
-# macro vs micro / mini  
+# macro vs micro / mini
 𒆪𒊒  mak-ku-ru Micker √micro  
 𒆪𒊒  dwarf  
 

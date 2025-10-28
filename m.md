@@ -13,6 +13,7 @@
 [[𓏠]] [[main]]  
 [[𒈹]] M mim₂  
 [[𓏶]] mark  
+𐦨 ≠ 𐦯 ∑ sum
 
 m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
 

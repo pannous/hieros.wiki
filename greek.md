@@ -11,8 +11,6 @@ http://poinikastas.csad.ox.ac.uk/browseGlyphs.shtml
 ξ ≈ Ξ ≈ x ≈ + !  
 ψ ≈ 𐊵 ≈ 𐀞  | with x  
 β ≈ Β ≈  
-
-
 F ϝ digamma: enough => enaϝ ϑβ  𐀣 γκϝέ.si.le.u = basileus !  
 ζ zoo deer tier  
 ψ=phthi => psi , fzai : Ph*oenix* = Kranich  δiψ⋍thiphth = thirst ++  
@@ -34,3 +32,33 @@ F ϝ digamma: enough => enaϝ ϑβ  𐀣 γκϝέ.si.le.u = basileus !
 νφnt = vent: wind = ων[d] ++ vs ἄνεμ 'anem'ﬀ  
 νφ=v νβ=b νπ=b μπλε=blue  μπεγ=beige ...  
 -thlon = -θλον -θλη !  Slavic: *-dlo* < *-dʰlom* or *-tlom*  ⇔ -bulum -bula (by anaptyxis)  
+
+al pha be ta gaᵐᵃ  delta 
+𐦀   𐦆  𐦇 𐦘  𐦗  𐦝 𐦁 𐦁
+A   Bh  B T  G  D  E F
+
+1. α — alpha
+2.	β — beta ϐ — beta (lunate form, variant of β)
+4.	γ — gamma
+5.	δ — delta
+6.	ε — epsilon
+7.	ϝ — digamma
+8.	ζ — zeta
+9.	η — eta
+10.	θ — theta
+11.	ι — iota
+12.	κ — kappa
+13.	λ — lambda
+14.	μ — mu
+15.	ν — nu
+16.	ξ — xi
+17.	ο — omicron
+18.	π — pi
+19.	ρ / ϱ — rho
+20.	σ / ς — sigma (medial and final)
+21.	τ — tau
+22.	υ — upsilon
+23.	φ — phi
+24.	χ — chi
+25.	ψ — psi
+26.	ω — omega

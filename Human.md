@@ -2,7 +2,7 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 
 𒌝 ʰUM in human 𒌝𒈠𒀭 ʰum-ma-an "workmen"  
 
-Humans < Romans 𓂋 𓅓 𓍿 𓀀 | humans  
+Humans < Romans 𓂋 𓅓 𓍿 𓀀 | humans  | 𐦾  RMT @ Meroitic
 
 ⲣⲁⲙⲁⲟ ↔ ⲣⲱⲙⲓ    rich man
 ⲣⲁⲙⲁⲟⲓ ↔ ⲣⲱⲙⲓ   rich men
