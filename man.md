@@ -5,6 +5,8 @@
 󳍉 󳍊 󳍋 󳍌 󳍍 󳍎 󳍏 󳍐 󳍑 󳍒  
 󳍓 󳑓 󳑔 󳑕 󳑖 󳑗 󳑘 󳑙 󳑚 󳑛 󳑜 󳑝 󳔁 󳔂 󳔃 󳔄 󳔅 󳔆 󳔇 󳔈 󳔉 󳅝 󳅞 󳅟 󳅠 󳅡  
 
+𐦀		A	aI @ Meroitic
+𐦂		I	/ hE!
 
 𒌋𒌋 MAN 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠  
 
@@ -46,13 +48,13 @@ arē (pl. arisk) 'male individual' @ Brahui ⇔ Elamite 𒊒𒄴 ruh
 [[𓂜]] manu ≠ 𓇋 𓏠 もの𓈖 𓊿  
 
 
-# man ⇔ manner  
+# man ⇔ manner
 instrumental [[ma]]-  
 
 𓅓 𓂙 𓈖 𓏏 𓊛 𓍘 𓇋 𓅆 | ferryman | maⁿ Kanute  
 
 
-# man ⇔ many ⇔ Menge  
+# man ⇔ many ⇔ Menge
 
 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲓ , ⲙⲁⲛⲉⲥⲱⲟⲩ manager man'of'sheep ⲉⲥⲱⲟⲩ sheep => shepherd  
 
@@ -412,13 +414,13 @@ If a man has knocked out the tooth of a man of his own rank, his tooth will be k
 
 𓏏 𓇋 𓂇, 𓏏 𓅱 𓏏 𓀾 title  
 
-# pêre person  
+# pêre person
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 #ṯay taɣe, tae "der Mann" @ Hurrian ⇔ tiša:heart tiye:name  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas* “man”  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn ⇔ person pêre pria @ Malay  
 𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | #ṯay πата ata ⇔ [[father]] π.taršuwa-ni @ Hurrian  
 
-# Herdsmen  
+# Herdsmen
 …  the knowledgeable of the herdsman reciting the boat song of water:  
 
 Water Song in The Herdman's Tale:  

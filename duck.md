@@ -1,3 +1,4 @@
+𓅭 ≠ 𓅬
 𓅿 | (used in offering formula) duck, bird (in general) |  
 [𓅭](𓅭) 󳳐  
 𓅭 # sa  󳈤 󳘓 󳏤 󳏴  

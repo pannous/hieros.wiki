@@ -1,4 +1,4 @@
-𓍿 𓎀 toe vs zeh /ts/ θ 𐩻 thaw 
+𓍿 𓎀 𐦶 TO toe vs zeh /ts/ θ 𐩻 thaw 
 [𓍿](𓍿) [[𓎀]] ⇔ 𓐝? 𓏔 𓏕  
 [[𔗔]] sa (english za french ca)  
 [[𓊆]] 𓏤  קִיר kir < court > سور sūr sure  

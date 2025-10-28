@@ -15,6 +15,8 @@ IE *part-* 'to divide' > separate ⇔ [[break]]
 
 𒈦 MAŠ ≈ 𒈦 mišlu "half" 𒌍 ba3 𒈦 ba7 𒁇 bar part  
 
+𐦈		PA	𓊪·𐀞 @ Meroitic
+
 [[𓉐]]  𓉐 𓂋 𓂻  
 [[𓐝]] [[𓐛]] mere mǣre (border, part) 𒈥  
 𓄇 𓄂 𔒔 •part pard ⇔ pharaoh 𔒔  
@@ -48,7 +50,7 @@ IE *part-* 'to divide' > separate ⇔ [[break]]
 part > parça porción portion palte (spalte) bulk? бүлек bülek bölek  pedazo  
 بخش baxš جزء joz پاره pâre भाग bhāg Maltese: parti  
 
-# part ⇔ half  
+# part ⇔ half
 13.240 	half 	𒎕𒉌;𒎕𒉡𒋗;𒎕𒉡𒁀	pír-ni; pír-nu-šu; pír-nu-ba	portions parⁿ phần 分 vier 4 𓇷 new noon  
 𓐝 𓐛 mere mǣre (border, part)  
 𓐝 𓐛 meso medi "half"  
@@ -72,20 +74,20 @@ parta- (part of a body) @ Luwian
 
 𒁔 BÚR [[bright]], [[break]], [[part]], release  
 
-# PAIR ⇔ PART  
+# PAIR ⇔ PART
 𓃀 ⲫⲁⲧ ⋍ ⲣⲁⲧ [p](ⲣ)rat  
 𓃀 پیر pair | Urdu  
 𓃀 पैर [[pair]] | Hindi  
 𓃀 perna Latin  => pierna Spanish  
 
-# bárd beil  
+# bárd beil
 𒉺𒋗 	pa-šu bárd √[[part]]  
 𒉺𒋗 	adze, axe  
 
-# PART => separate [[causative]]  
+# PART => separate [[causative]]
 𐀭-𐀞-𐀝-𐀺-𐀕-𐀜	 sa-pa-nu-wo-me-no •separated  
 
-# break, fract, fork  
+# break, fract, fork
 
 • Arabic فلق (flq) [to split] with Sanskrit परशु (paraśu) [Axe], probably related to PIIr paraću. Also, πέλεκυς (pélekys) [Axe] but it is probably from Pre-Greek βέλεκκος [Pulse] influenced by the semitic pronounciation.  
 
@@ -114,7 +116,7 @@ parta- (part of a body) @ Luwian
 
 see [[𒁍]]  
 
-# separate  
+# separate
 𒉺𒋫𒊒 	pa-ṭa-ru √part vapautus  
 𒉺𒋫𒊒 	release, to loosen  
 ⇔  
@@ -125,7 +127,7 @@ see [[𒁍]]
 𒌓𒊑𒊒 par-ri-ru (dis)perse  
 
 
-# [bard](axe) (Beil)  
+# [bard](axe) (Beil)
 
 𒉻𒋫𒊒 	pat-ta-ru  
 𒉻𒋫𒊒 	(battle) mace?  
@@ -136,14 +138,14 @@ see [[𒁍]]
 𒉺𒌅 	pa-tu  bat  
 𒉺𒌅 	pa-tu  scepter, stick  
 
-# border  
+# border
 𒉺𒌅 	pa-tu border √part  
 𒉺𒌅 	border, edge, rim  
 
 𒉿𒌅𒊭𒉿 	pe-tu ša pi “open the mouth”  
 𒉿𒌅𒊭𒉿 	to talk ⇔ parle:speak  
 
-# peculiar [[cut]]  
+# peculiar [[cut]]
 𒀜𒌅	at-tu  to dig 	< 𓄞 𓂧 𓀜, 𓆷 𓂧 𓂡, 𓆷 𓄿 𓂧 𓁃 , 𓆷 𓄿 𓂧 𓂡  
 1. 𒁁𒁕𒀀𒄿 páddāi 파다 pada => [[part]] ⇔ Spaten  
 2. ᶴattu < 𓆷 𓄿 𓂧 𓂡  < 𓄞 𓂧 𓀜  < ขุด khùt cut  
@@ -164,7 +166,7 @@ see [[𒁍]]
 
 𒇽𒈨𒂗	 daparu ≈	defeat, annihilation; (to be) resistant, obstinate	daparu ≈ dispair	#kamāru;karašû;šapşu  
 
-# break > frag  
+# break > frag
 парче́ parčé fragment  
 фрагмент fragment  
 פָּרוּר parur fragment  

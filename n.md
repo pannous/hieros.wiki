@@ -1,10 +1,11 @@
 𓈖 [[𓈖]] ŋ ƞ ɲ ɳ n̥ ñ ⁿ 𐦊  
 
-[[𐦊]]𓏤 ≈ 𒿡 ≈ 𐠙 na ≈ 𐦊𓏤𓏤 ni 𐦊𓏤𓏤𓏤𓏤 ne 𒾑 ≈ 𒾫 ≈ 𐠚 ne ⵏ n 𜎂 na  
-[[𐦊]] ≈ 𓋞 ♒︎ [[Nabu]] 𒀭𒀝  
-[[𐦊]] nauti 𐊾 ND carian letter  
-[𓂜](𓂜)  
-[[𓇑]]  
+𓈖 N 𜎂 na 𐦋	NA₂ nile 𐦊 NAU
+𐦊𓏤 ≈ 𒿡 ≈ 𐠙 na ≈ 𐦊𓏤𓏤 ni 𐦊𓏤𓏤𓏤𓏤 ne 𒾑 ≈ 𒾫 ≈ 𐠚 ne ⵏ n 𜎂 na  
+𐦊 ≈ 𓋞 ♒︎ [[Nabu]] 𒀭𒀝  
+𐦊 nauti 𐊾 ND carian letter  
+[[𓂜]]  no not none
+[[𓇑]]  nam  𐦌	NE	𓇑𓇑 Nature 𒉆
 [[𓌴]] ⲛⲁⲩ 𓌵, 𓌴 𓁹 𓄿 𓄿,, 𓈖 𓍯 𓄿 𓁺 < 𓈖 𓍇 𓏌 𓁹 nadzar (see)  
 [[𓌳]] ⲛⲁⲩ < mire [[𓌵]]  
 [[𔗐]] niᶜ in Anatolian (former Elamite value revised)  
