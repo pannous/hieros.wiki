@@ -2,7 +2,7 @@
 𓅓𓅱𓅭 Μοῦσα ⩻ mōs morals modus mode "nature"  
 𓅓𓅱𓅭 Μοῦσα ⩻ Μονθια Monthia [[mind]] manner ? Μοντια Montia [[mount]]  
 
-𒄷 𒉅 𒉆  
+𒄷 𒉅 𒉆  ḪU 
 𒄷 𒊑 𒈽 𒈹 𒈺 MUŠ  
 
 𓅓 𒄷𒄭 mut   (𒀉𒌀𒄿𒄷𒄭 	it-til i-mut “an owl”)  
@@ -50,6 +50,13 @@ The famous 木 Mùs Tree [𓄟](𓄟) 3 [𓅓](𓅓) 🎜
 Magic 魔术 móshù  
 Mystic Mythen  
 See [cosmos](cosmos)  
+
+# messanger
+𒄷 bu₃ bird bøate Boote
+𒄷 ḪUʳ 𓄿 𓅄 herald
+𒄷𒀭𒃲 mus.an.gur  messanger 
+𒀭𒃲 an.gul angel
+
 
 [𓇋](𓇋) Fie(ξ/δ/γ) 飛 fēi(gel) fly flee OPTER [𓇋](𓇋)PTHER  
 [𓅯](𓅯) flu gale gull vol(er)𓅫GVAL/GVER𓅪 𒃲 (S)wal𓅪very fowl viel foul? Vul𓅐 Vieh flieg⇔frog?  
