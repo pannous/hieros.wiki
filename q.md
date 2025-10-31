@@ -4,6 +4,7 @@
 [[𐍈]] ƕO •QUO  
 [𓎡](𓎡) cup  
 [𓎼](𓎼) giebel  
+[[𓌨]] kur/kata
 [𓆓](𓆓) dqju ?  
 [[𓐪]] quader [[decan]] 𓐪 𓂧 𓏌 | potter (as epitaph of Khnum) |  
 [[क]]  

@@ -85,18 +85,22 @@ similarities of unfamiliar iconology with the three surviving tablets of a Seleu
 "a complete copy of the Mesopotamian zodiac"  
 
 Greek ≈ Babylonian zodiac tradition  
-ˢAries 	♈ 	𒀯𒇽𒂠𒂷 mul.lu₂-hun-ga₂ "hireling" 𒂠𒂷 ŠE₃ga₂ Ziege 𒇻 LU Sheep(hard) 𓏠𓈖𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ  
-Taurus 	♉ 	𒀯𒄞𒀭𒈾 mul.gu4-an-na  "Bull of Heaven"  
-Gemini 	♊ 	𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.Gal²(minᶥ) "Great Twins"  🐓 gallus 𓅪 𓅫 𓅨 𓅩 🕊 𓅳 𓅷?  
-Cancer 	♋ 	𒀯𒀀𒇻 mul.a-lu  "Crab" 𒀀𒇻 bu₄ra ≈ portán 𒀀𒇻 bu₄ra 𑜆𑜥 pū ปู הrapu 𓃵  
-Leo 	 	♌ 	𒀯𒌨𒄖𒆷 mul.ur-gu-la "Great Lion" 𓂋 𓏲 𓃭 Regulus! 𓃬 𐀩- 𐀺 re-wo  
-Virgo 	♍ 	𒀯𒀳 mul.absin 𒀳 ᶠURU "Furrow" @ Virgo ≈ vereǧo ≈ 𒀳 ᵛerešu₄ 𓍁𓌹𓌞  
-Libra 	♎ 	𒀯𒍥𒁀𒀭𒈾 mul.zi-ba.an.na 𒂟 ṢÂB ṣāb 𒀸𒂟 sig₅ scales Ζυγόν Zugón 𓍝 ZubenelGenubi!  
-Scorpius 	♏ 𒀯𒄈𒋰 ˢĝir₂bi #Zuqaqīpu •Zuqarpīu 𓋴 𓂋 𓈎 𓏏 𓆫   "empty"  
-Sagittarius ♐		𒀯𒉺𒉈𒂵 mul.pa.bil.ga "Anchestor" Pabilsag Anzu-bird 𓅃𓋹𓈖𓐍 •SankhiTirᵘˢ 𒋾  
-Capricorn 	♑ 	𒀯𒋦𒈧𒄩 mul.suhur-maš₂-ku₆ "mystical Goat-fish" 𓆛𓃶 Algedi  
-Aquarius 		♒ 	𒀯𒄖𒆷 mul.gu-la "Great One" 𒄖 ᴬGUʳᵃ Aquarius ᴬgu-la Eagle  
-Pisces 			♓ 	𒀯𒉆𒄷𒈤  mul.sim-mušen.MAḪᴬ "Great Swallowˢ" Dove Tails 𓅨  ♓ vs ♊  
+
+ˢAries 	♈ ♈︎ 	𒀯𒇽𒂠𒂷 mul.lu₂-hun-ga₂ "hireling" 𒂠𒂷 ŠE₃ga₂ Ziege 𒇻 LU Sheep(hard) 𓏠𓈖𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ  
+Taurus 	♉ ♉︎ 	𒀯𒄞𒀭𒈾 mul.gu4-an-na  "Bull of Heaven"  
+Gemini 	♊ ♊︎ 	𒀯𒈧𒋰𒁀𒃲𒃲  mul.maš₂-tab-ba.Gal²(minᶥ) "Great Twins"  🐓 gallus 𓅪 𓅫 𓅨 𓅩 🕊 𓅳 𓅷?  
+Cancer 	♋ ♋︎ 	𒀯𒀀𒇻 mul.a-lu  "Crab" 𒀀𒇻 bu₄ra ≈ portán 𒀀𒇻 bu₄ra 𑜆𑜥 pū ปู הrapu 𓃵  
+Leo 	 	♌ ♌︎ 	𒀯𒌨𒄖𒆷 mul.ur-gu-la "Great Lion" 𓂋 𓏲 𓃭 Regulus! 𓃬 𐀩- 𐀺 re-wo  
+Virgo 	♍ ♍︎ 	𒀯𒀳 mul.absin 𒀳 ᶠURU "Furrow" @ Virgo ≈ vereǧo ≈ 𒀳 ᵛerešu₄ 𓍁𓌹𓌞  
+Libra 	♎ ♎︎ 	𒀯𒍥𒁀𒀭𒈾 mul.zi-ba.an.na 𒂟 ṢÂB ṣāb 𒀸𒂟 sig₅ scales Ζυγόν Zugón 𓍝 ZubenelGenubi!  
+Scorpius 	♏ ♏︎ 𒀯𒄈𒋰 ˢĝir₂bi #Zuqaqīpu •Zuqarpīu 𓋴 𓂋 𓈎 𓏏 𓆫   "empty"  
+Sagittarius ♐	 ♐︎	𒀯𒉺𒉈𒂵 mul.pa.bil.ga "Anchestor" Pabilsag Anzu-bird 𓅃𓋹𓈖𓐍 •SankhiTirᵘˢ 𒋾  
+Capricorn 	♑ ♑︎	𒀯𒋦𒈧𒄩 mul.suhur-maš₂-ku₆ "mystical Goat-fish" 𓆛𓃶 Algedi  𓋹 𓈖 𓐍 ≈ 𓃶 ≈ Enki Αἰγο ⲙⲉⲛⲇⲏⲥ
+Aquarius 		♒ ♒︎	 𒀯𒄖𒆷 mul.gu-la "Great One" 𒄖 ᴬGUʳᵃ Aquarius ᴬgu-la Eagle  
+Pisces 			♓ ♓︎ 	𒀯𒉆𒄷𒈤  mul.sim-mušen.MAḪᴬ "Great Swallowˢ" Dove Tails 𓅨  ♓ vs ♊  
+
+
+♋︎ 	♌︎ 	♍︎ 	♎︎ 	♏︎ 	♐︎ 	♑︎ 	♒︎ 	♓︎
 
 Each zodiac constellation corresponded to one [[month]] 𒀯𒀳 ᶠURU being the first 𒌚𒁈 ( now 6th!)  
 

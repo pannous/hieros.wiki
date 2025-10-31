@@ -87,36 +87,59 @@ Linear-b (small)
 | z  	| 𐀼 za 	| 𐀽 ze 	| 𐀽 •ze	| 𐀿 zo 	| 𐀿•zo 	|
 
 
-Compare Combined Linear-A and linear-b (small)
+d- 	𐠭 da 	𐠮 de	𐠯 di	𐠰 do 	𐠱 du  
+j- 	𐠅 ja 	𐠆 		𐠈 ju  
+k- 	𐠊 ka	𐠋 ke	𐠌 ki 	𐠍 ko	𐠎 ku  ( g / kh )  
+m- 	𐠔 ma	𐠕 me 	𐠖 mi 	𐠗 mo 	𐠘 mu  
+n- 	𐠙 na	𐠚 ne	𐠛 ni 	𐠜 no 	𐠝 nu  
+p- 	𐠞 pa	𐠟 pe 	𐠠 pi 	𐠡 po 	𐠢 pu  
+ks- 𐠷 qa	𐠸 qe  
+r- 	𐠣 ra	𐠤 re	𐠥 ri	𐠦 ro	𐠧 ru  
+l- 	𐠏 la	𐠐 le 	𐠑 li	𐠒 	lo 	𐠓 lu  
+s- 	𐠨 sa	𐠩 se	𐠪 si	𐠫 so	𐠬 su  
+t- 	𐠭 ta 	𐠮 te	𐠯 ti	𐠰 to 	𐠱 tu  ( d / th )  
+w- 	𐠲 ᵐwa	𐠳 we	𐠴 ᵐwi	𐠵 wo  
+z- 	𐠼 za			𐠿 zo  
+
+Compare Combined Linear-A and linear-b (small) and Cypriotic ⚠️
 |    	| A    	| E    	| I    	| O    	| U    	|
 |-----|-------|-------|-------|-------|------|
+| ᴴø 	| 𐠀 ᴴA 	| 𐠁 ᴴE 	| 𐠂 ᴴI 	| 𐠃 ᴴO 	| 𐠄 ᴴU  	| ⚠️
 | ᴴø 	| 𐘇 ᴴA 	| 𐘡 ᴴE 	| 𐘚 ᴴI 	| 𐘵 ᴴO 	| 𐘉 ᴴU  	|
 | ʰø 	| 𐀀 ʰa 	| 𐀁 ʰe 	| 𐀂 ʰi 	| 𐀃 ʰo 	| 𐀄 ʰu 	|
+| W  	| 𐘮 WA | 𐘽•WR 	| 𐘣 WI 	| 𐙚•WO 	| 𐚊•WU 	|
+| w  	| 𐀷 wa 	| 𐀸 we 	| 𐀹 wi 	| 𐀺 wo 	| 𐀺•wu	 	|
+| w  	| 𐠳 we 	| 𐠵 wo 	| 𐠲 wa 	| 𐠴 wi 	| 𐠲 wa 	| ⚠️
 | D  	| 𐘀 DA 	| 𐘦 DE 	| 𐘆 DI 	| 𐙽•DO 	| 𐚩•DU 	|
 | d  	| 𐀅 da 	| 𐀆 de 	| 𐀇 di 	| 𐀈 do 	| 𐀉 du 	|
-| J  	| 𐘱 JA 	| 𐘧 JE 	| 𐘧 JI 	| 𐙎•JO 	| 𐙏•JU 	|
+| d  	| 𐠭 da 	| 𐠮 de 	| 𐠯 di 	| 𐠰 do 	| 𐠱 du 	| ⚠️ 𐀳 te  𐀴 ti 	
+| J  	| 𐘱 JA 	| 𐘧 JE 	| 𐘧 JI 	| 𐙎JO 	| 𐙏JU 	|
 | j  	| 𐀊 ja 	| 𐀋 je 	| 𐀋 ji 	| 𐀍 jo 	| 𐀎 ju 	|
 | K  	| 𐘾 KA 	| 𐘥 KE 	| 𐘸 KI 	| 𐘺•KO 	| 𐙂 KU 	|
 | k  	| 𐀏 ka 	| 𐀐 ke 	| 𐀑 ki 	| 𐀒 ko 	| 𐀓 ku 	|
-| M  	| 𐙁 MA 	| 𐘋 ME 	| 𐘒 MI 	| 𐙊•MO 	| 𐘕 MU 	|
+| k  	| 𐠸 qe  	| 𐠎 ku	| 𐠌 ki 	| 𐠍𐠊 ko	| 𐠋 ke 	| ⚠️  𐠼 ᵏza 𐠷 qa	
 | m  	| 𐀔 ma 	| 𐀕 me 	| 𐀖 mi 	| 𐀗 mo 	| 𐀘 mu 	|
-| N  	| 𐘅 NA 	| 𐘗 NE! 	| 𐘝 NI 	| 𐘩•NO 	| 𐘯 NU 	|
+| M  	| 𐙁 MA	| 𐘋 ME	| 𐘒 MI 	| 𐙊•MO	| 𐘕 MU 	|
+| m  	| 𐠔 ma 	| 𐠕 me 	| 𐠖 mi 	| 𐠗 mo 	| 𐠘 mu 	| ⚠️
 | n  	| 𐀙 na 	| 𐀚 ne 	| 𐀛 ni 	| 𐀜 no 	| 𐀝 nu 	|
-| P  	| 𐘂 PA 	| 𐙠•PE 	| 𐘢 PI 	| 𐘊 PO 	| 𐘫 PU 	|
+| N  	| 𐘅 NA 	| 𐘗 NE! 	| 𐘝 NI 	| 𐘩•NO 	| 𐘯 NU 	|
+| n  	| 𐠙 na 	| 𐠚 ne 	| 𐠛 ni 	| 𐠜 no 	| 𐠝 nu 	|
+| P  	| 𐘂 PA 	| 𐙠PE 	| 𐘢 PI 	| 𐘊 PO 	| 𐘫 PU 	|
 | p  	| 𐀞 pa 	| 𐀟 pe 	| 𐀠 pi 	| 𐀡 po 	| 𐀢 pu 	|
+| p  	| 𐠞 pa 	| 𐠟 pe 	| 𐠠 pi 	| 𐠡 po 	| 𐠢 pu 	| ⚠️
 | Q  	| 𐘌 QA 	| 𐘿 QE 	| 𐘏 QI 	| 𐙴•QO 	| 𐙴•QU 	|
 | q  	| 𐀣 qa 	| 𐀤 qe 	| 𐀥 qi 	| 𐀦 qo 	| 𐀦•qu 	|
 | R  	| 𐘴 RA 	| 𐘙 RE 	| 𐙕 •RI |𐝁𐘁RO  	| 𐘘 RU 	|
 | r  	| 𐀨 ra 	| 𐀩 re 	| 𐀪 ri 	| 𐀫 ro 	| 𐀬 ru 	|
-| S  	| 𐘞 SA 	| 𐘈 SE 	| 𐙛•SI 	| 𐙰•SO 	| 𐘲 SU 	|
+| r  	| 𐠤 re 	| 𐠥 ri 	| 𐠣 ra 	| 𐠦 ro 	| 𐠧 ru 	| ⚠️
 | s  	| 𐀭 sa 	| 𐀮 se 	| 𐀯 si 	| 𐀰 so 	| 𐀱 su 	|
-| T  	| 𐘳 TA 	| 𐘃 TE 	| 𐘠 TI 	| 𐘄 TO 	| 𐘹 TU 	|
+| S  	| 𐘞 SA 	| 𐘈 SE 	| 𐙛•SI 	| 𐙰SO 	| 𐘲 SU 	|
+| s  	| 𐠨 sa 	| 𐠩 se 	| 𐠬 sü 	| 𐠫 so 	| 𐠪 si 	| ⚠️
 | t  	| 𐀲 ta 	| 𐀳 te 	| 𐀴 ti 	| 𐀵 to 	| 𐀶 tu 	|
-| W  	| 𐘮 WA 	| 𐘽•WR 	| 𐘣 WI 	| 𐙚•WO 	| 𐚊•WU 	|
-| w  	| 𐀷 wa 	| 𐀸 we 	| 𐀹 wi 	| 𐀺 wo 	| 𐀺•wu	 	|
-| Z  	| 𐘍 ZA 	| 𐘼 ZE 	| 𐘼 •ZI	| 𐘎 ZO 	| 𐘎•ZU 	| 
-| z  	| 𐀼 za 	| 𐀽 ze 	| 𐀽 •ze	| 𐀿 zo 	| 𐀿•zo 	|
-
+| T  	| 𐘳 TA 	| 𐘃 TE 	| 𐘠 TI 	| 𐘄 TO 	| 𐘹 TU 	|
+| t  	| 𐠭 ta 	| 𐠮 te 	| 𐠯 ti 	| 𐠰 to 	| 𐠮 te 	| 𐠱 tu ⚠️
+| Z  	| 𐘍 ZA 	| 𐘼 ZE 	| 𐘼 •ZI	| 𐘎 ZO 	| 𐘎•ZU 	|   𐠊 co ko
+| z  	| 𐀼 za 	| 𐀽 ze 	| 𐀽 •ze	| 𐀿 zo 	| 𐀿•zo 	| 	𐠼 ᵏza 𐠿 zo  
 
 
 [[Anatolian]] Hieroglyphs ≠  

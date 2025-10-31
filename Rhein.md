@@ -3,7 +3,7 @@
 
 𔗳 𜎢	ri ru river 𜎂𜎂 Rhein rhone ruhr rod 𓈘 𓈐  
 
-  Rhein as ligature and letter in [[Indus]] script:
+   Rhein as ligature and letter in [[Indus]] script:
 
 r 	 	𑀭 	R र   𐘘 RU 𐘙 RE   𐙕 •RI   𐚵   𐘁 𐝁 RO  "or" & "erst" 𑀭   𒌫 UR₂  
 

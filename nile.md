@@ -61,3 +61,6 @@ harvest
 𓈖 𓅘 𓃀 𓏏 | lotus-bud sceptre | nilotus-bud
 𓈖 𓅘 𓃀 𓏏 | lotus-bud sceptre | نیلوفر آبی nilufar-e âbi™  
 𓈖 𓎛 𓃀 𓏏 | lotus bud sceptre | نَيْلُوفَر naylūfar genus Nelumbo Nymphaea — see water lily  
+
+
+ 耐勞 / 耐劳 nàiláo 努力 nǔlì industrious @ [[Indus]] मेहनती mehnatī

@@ -21,18 +21,34 @@
 [[𒉣]] NUN 𒉪 难 男 nán/nán strong / male 𒉣 •MAN 𒉩 ≈ 𒈑  ≈ 𒇽 in  𒈈 = 𒉩𒆠  
 [[𒉈]] NE  
 [[𔕴]] NEG 𔕶 NEG₂ ná 𔕵 NEG₃ negation 𔓙 𓅐 𓇳 𓆃 ⲛⲟϣⲉⲣ نَسْر nasr  
-[[𜎂]] most helpful ligature in Elamite and Indus:  
-
+𜎂 most helpful ligature in Linear-B Cypriotic 𐠚 Elamite 𜎂 and Indus :   
 
 𜎂𓊖𜎂 ≈ Nagar 𒈾 ≈ [[𒆠]] [[𓊖]]  
 
-𒅔𒈾;𒅎𒈠;𒅔𒉌 in-na; im-ma; in-ni	"no"  
-𒅔𒄀 in-gi negative  
 
+𜪜  𜪕 •boat / kahn   𓊪/口  
+𜪜  𜪕 •path / course 𓊪/口  
+𜝁  𜜤 •nau 𐊵 N @ Carian 𓈖  
+𜝁  𜜤 [[Rhein]] *ruŋ ~ ruuŋ ~ ruəŋ “river” > Vietic *k-roːŋ “river”  ကြုၚ် krɜŋ “creek” sông
+𜝁  𜜤 river fork, mouth, delta?  
+𜤼  𜤻 ≈ 𜎂𜎂𓌹𜎂𜎂 𓈗 mar •Marine given the water connection, mr+n  
+𜤼 ≈ 𜎂𜎂𓌹𜎂𜎂 Apin ≈ 𓎛 𓃀 𓃀 𓈅 𓈗 h₂ep-  ( 𒀳 )  
+𜣕  𜣎 "bow" in 𜣎 𜗡 𜑽 𜗠  
+𜣕  •boat (bow@water) / 𓎡 kahn / 𜣎 d… r… 𜣑 z… ? could be anything ;)  
+𜞶  𜰄𜞳 white and blue Nile?  [[Euphrat]] and [[Tigris]]  
+𜯾 𜯿 𜰀  𜯲  𜜢 ≈ 𜜷 ≈ 𜝀 ?  
+𜧐 𜧌  
+𜢢 𜢤 𜢌 ?  
+𜱤 𜜞 𜜳 𜜢 𜜷 𜝀 ?  
+𜗞 𜖮  
+𜗝 𜗚  ⇔ 𜗕 𜗖 𜗘  
 
 N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐙊•NO 𐘯 NU  
 n- 𐀙 na 𐀚 ne 𐀛 ni 𐀜 no 𐀝 nu  
 n- 𐠙 na	𐠚 ne	𐠛 ni 	𐠜 no 	𐠝 nu  
+
+𒅔𒈾;𒅎𒈠;𒅔𒉌 in-na; im-ma; in-ni	"no"  
+𒅔𒄀 in-gi negative  
 
 
 𐦊 MEROITIC HIEROGLYPHIC LETTER NA  

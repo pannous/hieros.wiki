@@ -4,6 +4,7 @@
 [[𓋊]] [[Menes]] 𓋉 Khmin 𓃝 Khmun  
 [[𓄟]] Mnaiss ⇔ King Manasseh of Judah (716–662 B.C.E.)  
 
+[[𒊩]]  
 
 1. mono "first suborder" 2ⁿᵈ order !  
 2. 𒈫 𒐖 𒑖 𒋰 𒋰 𒐀 𒑊 𒑲 min mina minute :  

@@ -1,32 +1,36 @@
 𒉺 PA 𐠞 pa 𐘂 PA 𐀞 pa 𐎔 PA π pi 𐎲	B	󲃉  ( Mesopotamian, Aegean…, Ugaritic)  
 
-𒉺 PA 𐝀 part ⅙  
+💡 very strong sign/syllable throughout early writing systems  
 
+# papa
+As [[π]] [[gender]] ligature…  𐁂 𐙄 hog 	=> 𐂋 pig, boar	
+𐎔 PA 𒉺 papa male vs 𒈨𒈦𒈧  mamaš₂ [[𒊩]] Minne [[manu]]  
+
+𒉺𒉈 partner  
+𒉽𒉈 father…  
+
+# pair
+𒉺 = 𐎔 pair paraitre 2ʳ [[bi]][[er]]
+
+𒉺 PA 𐝀 part ⅙  
 
 𒉺 PA ≈ 𒌑 ᵠú ᵇú ᶠú ᵛú ʷú  𐘰 PA₃ 𐁖  
 
 𒄑𒉺 ≈ GeFieder < 𒁁𒋻 pattar [[𓆃]] 𓇋 f feather 𓆄 𓅱 𓏏 𓁸 2. 𓆅 𓏏 𓏤 𓁸
 
-𓊪 𒇥 PÚ  
+𓊪 p  ᵠ  	𑀩	BA	𒇥 PÚ  𑀪 BHA   ब ≈  व v    𓉐   
 
-very strong sign/syllable throughout early writing systems  
-
-As [[Gender]] ligature…  
-𐎔 PA 𒉺 papa male vs mama [[manu]]  
-
+# par
+󳪆 𓃾 𓃒 al'phar [[α]] 󳪇 𒉽   𒋰.𐎔 tap.puʳ  𓏏 𓊪 𓇋 𓅱 𓃒 tapir
 [[𒁍]] púʳ par פר bull [[𓂸]] 𒁍𒄩𒇻 pu-ḫa-lu male [[bock]]  
 [[𒉺]] pa pair 𐎔 paraitre «=» 𐎔 𒉺 vs [[pro]]s "+"  
 [[𒉽]] pap 𒉽𒄬 pod 𓃀  
-[[𓂸]] phallus pipi  
-
 [[𐎁]] ≈ π in 𐎁𐎘𐎐 b.ṯ.n [[python]]  
-
-𔖃 𔖈 pa pot 𔔣 𔔤 𓊪 𐎔 𔕹  
+[[𓂸]] phallus pipi  
 
 𓄋 𓊪 𓏲 𓏏 𓏴 '[[part]]  
 
-𒉽𒉈 father…  
-𒉺𒉈 partner  
+𔖃 𔖈 pa pot 𔔣 𔔤 𓊪 𐎔 𔕹  
 
 ≠ ne…pas ⵐ ny@Tifinagh  
 
@@ -36,7 +40,7 @@ As [[Gender]] ligature…
 # derivation
 𓊪 Ⲡ ⲡ 𔗟 𐎲 𓉐 ?  
 
-[[𓃀]] pair paw 𔑉 pi 𔑇 𔑈 𔐪𔖳 𔓊 podi [[𓃀]]  
+[[𓃀]]𓃀 pair paw 𔑉 pi 𔑇 𔑈 𔐪𔖳 𔓊 podi [[𓃀]]𓂾 
 
 [[𒉼]] PAN  𒉺𒉡 pa.nu "bowing"  𒌀𒉺𒉡 	til-pa-nu “bow”  ( 𒌀 = 𓌕 ) ≈ 𒍗 𒉺𒉡  
 

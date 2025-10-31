@@ -244,3 +244,6 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 
 
 𓍇 dz in 𓍇 𓏌 𓇋 𓇋 𓈘 d͡ʒuɾ ջուր ǰur aquaʳ 𒀀𒎌 water <> 𒀀𒇉 ÍD iter [[water]]
+
+𓎛 𓃀 𓃀 𓈅 𓈗 in 
+永 ≈ 𓎛𓇳𓎛 ≈ 水     (𓃀 ≈ 氷 冰 )

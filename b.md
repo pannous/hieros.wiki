@@ -4,6 +4,12 @@
 [[𓃾]] al'pha® apis bos bull par 𓃾 𓄀 𓃒 𓃓 𓃽 𔒃 𔑺 𔑾 𔒀 𔑼 𔒁 𔑻 Vieh  
 [[𓃶]] bock  
 [[𓊪]] p⋍b (see below)  
+[[𓐠]]  [[𓐟]]  букъ  bu͡ʊqʼ back bug : [[bend]]  𓐪 
+𓄖	#pH back  
+𓄖	#pH finito > ᵠhinter hind end  
+𓄙 re(verse) ر ك س	r-k-s	rücks- reverse +  
+[𓍕](𓍕) 𓄱 backᶥⁿ 𓄰 vagina  
+
 
 𓅡 is both the earliest and most widespread glyph to serve as an logogram for bꜣ, among  
 E10 𓃝 G53 𓅽 and possibly F9 𓄇 with the same meaning.  

@@ -7,6 +7,9 @@
 
 𓇶 para [[Quechua]] parain plörre plluvia@Peru 'river' π.ra 𓇶 @ 𓊪 𓏏 𓇯 𓀭  Pere  
 
+𒀭𒌋𒂵 ʳAN ʷUTAḪ (sky water)  
+𒀭𒌋𒂵 rain shower  
+
 𓇶 𒀀𒀭𒎌 #zunni 𓇶 snow rayn rain  
 𓇶 ዝናብ zənab sanji @ Niger–Congo  
 𓇶 išena	@ Hurrian  
