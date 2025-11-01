@@ -50,7 +50,7 @@ Egyptian |  Dendera | Western | Astrological Signs
 ♎ Geb 	| Scales 󳊜𓍝 | Libra | (Lion 2) 󳢐 𒂟 ṢÂB ≈ Geb  
 ♏ Mut 	| Scorpion | Scorpio  
 ♐ Hapi | Archer!	| Sagittarius  
-♑ Horus |	Capricorn! | Capricorn  
+♑ Horus |	Capricorn! | Capricorn  <> Hermes = Enki
 ♒ Sekhmet |	Aquarius | Aquarius  
 ♓ Isis 	| 2 Fish 𓊪 𒇥 | Pisces | 𓊪 Pegasus Pond / Field & Andromeda  
 

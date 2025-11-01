@@ -78,7 +78,7 @@ In the religious text Nanna-Suen Hymn 1 (Sumerian period, 3rd-millennium BCE), c
 𒀯𒀯 as  𒀖𒀖 MULₓMULₓ(ÁB.ÁB) Pleiades  
 𒋼𒋼 Alcyone (η Tauri)  brightest star in the Pleiades 𒀯𒀯  
 
-# [[zodiac]]s see [[watch]]es and [[month]]s  
+# [[zodiac]]s see [[watch]]es and [[month]]s
 α Geminorum  
 β Arietis  
 γ Geminorum  
@@ -164,3 +164,5 @@ Alnilam "string of pearls"
 Alnitak "the girdle"  
 Saiph  Orion's right foot. "sword of the giant"  
 Meissa Orion's head Al-Maisan 'The Shining One'  
+
+Aldebaran (Arabic: الدَّبَران, lit. 'The Follower') is a star in the zodiac constellation of Taurus. in the Hyades
