@@ -101,7 +101,7 @@ t- 	𐠭 ta 	𐠮 te	𐠯 ti	𐠰 to 	𐠱 tu  ( d / th )
 w- 	𐠲 ᵐwa	𐠳 we	𐠴 ᵐwi	𐠵 wo  
 z- 	𐠼 za			𐠿 zo  
 
-Compare Combined Linear-A and linear-b (small) and Cypriotic ⚠️
+Compare Combined Linear-A and linear-b (small) and Cypriotic also see Indus ⚠️
 |    	| A    	| E    	| I    	| O    	| U    	|
 |-----|-------|-------|-------|-------|------|
 | ᴴø 	| 𐠀 ᴴA 	| 𐠁 ᴴE 	| 𐠂 ᴴI 	| 𐠃 ᴴO 	| 𐠄 ᴴU  	| ⚠️

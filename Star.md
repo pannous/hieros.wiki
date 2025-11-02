@@ -165,4 +165,6 @@ Alnitak "the girdle"
 Saiph  Orion's right foot. "sword of the giant"  
 Meissa Orion's head Al-Maisan 'The Shining One'  
 
-Aldebaran (Arabic: الدَّبَران, lit. 'The Follower') is a star in the zodiac constellation of Taurus. in the Hyades
+Aldebaran •tow'er @ Taur'us 𓏏 𓊪 𓇋 𓅱 𓃒 | ox |  Tapir > ταῦρος > távros
+Aldebaran الدَّبَران 'The Follower' 𓌞 is a star in the zodiac constellation of Taurus. in the Hyades 
+𒍝𒇴𒋫 sa3-lam-ta salvat slavat «slave» follower attendant

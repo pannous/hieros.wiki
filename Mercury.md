@@ -9,6 +9,9 @@
 
 ☿ ⲥⲟⲩⲕⲏ  
 
+𒋦 𒈧𒄩 maš₂-ku₆ <> mask 𓄟𓂓𓄛 մաշկ, կաշ mašk kaši [[skin]] [[𒋢]] 𓃶 ≈ 𓄚 <> Mercury Hermes Enki Ea
+
+
 𒉺𒁽𒂊𒄀 maškimegiʳ	messenger  
 
 𓅓 𓂝 𓃭 𓏤 𓎡 𓄿 𓃀 [[𓌝]] ma.rukub 𒈥𒁍𒁕	mar-gid₂da, 𒄑𒈥 mar.ĝeš  ⇔ Mercury  

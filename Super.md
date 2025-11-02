@@ -177,3 +177,5 @@ Jumper Jumbo < •TCMPAR
 𓎗 𓃀 𓈅 𓏤 | river-bank, riparian-lands, sea-shore | Ufer < hyper < super ?  
 
 Subartu < Šúbaritum < ṯupartu > Parthia … Persia see [[Iran]]
+
+𒋦 suḫur < [[super]] crown, top (of a tree)

@@ -1,4 +1,7 @@
-see [[indus_old]]  
+see [[indus_old]]  Indus_Harappan see [[Harappan]]
+
+ •Hindu =  天竺
+天
 
 Private Unicode range 0xE000… [Font](https://github.com/exceptnull/indus-character-map/blob/master/fonts/IndusFont.ttf) not unambiguous (per App!) and not on Mac:
 https://exceptnull.github.io/indus-character-map/
@@ -10,6 +13,7 @@ https://exceptnull.github.io/indus-character-map/
                  |  ≈ ·· ≈  ?
                                  
               
+   ≈ chinese 󵅪
 
           |  𓃒
           | 馬 马  𓃗 𓃘  mare mule maya

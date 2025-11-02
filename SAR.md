@@ -8,6 +8,7 @@ Schar sehr 	 多少 duōshao ⇔ 大dà [DAR](dar)
 𒊹 ŠAR₂ 3600 ⋍ [𓅨](𓅨) Schar ⇔ [[𓐍]] [[Gyro]] 𓀠 [QAR](https://github.com/pannous/hieros/wiki/kur)  
 𒄭 ŠAR₂ 𒊮 SHA₃  
 𒐣 ŠAR*2*  
+𒊮 ŠÀʳ 
 𒇋 ŠARA2 square  
 𒀭𒊹 Aššur  Ashur  
 🌞 Sarah  सौर saur suria მზიური sorelh серло serlo [[sun]]  

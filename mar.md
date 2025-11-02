@@ -16,6 +16,11 @@
 [[𓅐]] [mère](mother) ♀  
 [[𒉠]] 𒌓𒁴 MURUB₄ tam-tim "middle of the sea"  
 [[𒈨]]  
+𜎎 𒐑·𒀸 𒈬 måʳ <> 𜎏𒌍 sea ☑
+∑ summa 𜎏𜎎 so.mo 𜎐 𜎑 
+
+M     	 | 𜓚𒈠 	 | 𜏠𒂷	 | 𜎎𒈬	 | 𜎷𒈣	 | 𒈨𜎥𜎦	
+
 
 𓅓 𓂝 𓃭 𓏤 𓎡 … 𓏲 𓍘 𓇋 𓆱 𓌝  𒈥𒁍𒁕 mar-gid₂-da margida cart, wagon  
 

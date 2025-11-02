@@ -30,7 +30,8 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 
 𓍘 𓅓 𓋴 𓏞 | red, ruddy, violet | #ṯms damsè𓏞 dānsè 丹色 vs crimson! [[𓍖]]  ⇔ blood  
 
-
+# crimson
+🔴󵋹 𐘥  朱 aKeʳ  crimson cinnabar 𓋴 𓃀 𓇼 𓏤  朱 zhūᵐ •to •tjoms ㄓㄨ scarlet contrast 木 本 末
 𓏏𓅓𓋴𓏞𓏜 `red` ⋍ तांबडा tāmbḍā ⇔ אָדוֹם adomˢ 𓋴𓏞 > 丹 dan1 tan tin Ton taint དམརཔོ dmrpo > ແດງ dǣng “red”  
 𓏏𓅓𓋴𓏞𓏜 `red` *tyrmis* qırmızı قرمز ghermez *kŕ̥miš* “worm” 𓎡 𓄿 𓂓 𓏤 𓆙 կարմիր karmir כַּרְמִיל karmīl:  
 𓍿𓅓𓋴𓏞 ⋍ crimson *kŕ̥miš* “worm” 𒁍	sir₂ 𒊺𒅕 še-er	šer	reddening ☑  
@@ -43,7 +44,7 @@ KÙ.GI  ḪUŠ.A    rosen-gold
 
 𓍿 𓅓 𓋴 𓏞 ⋍ crimson ≈ 𒄭𒈨𒁕 	he-me-da hemeda purple  
 
-# SIʳ < ᶜhorn ≈ chrome  
+# SIʳ < ᶜhorn ≈ chrome
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ saʳ sor “red” PIE √ser- *sar-* “red, pink”  
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor 𒋢 червенина červenina  
 𒋜;𒋛𒀀;𒌋 su₄;sa₅;šu₄ ᶜhor|su crimson red brown ⇔ 𒍽 𒄊	ʳhuš 𒀤 	#ruššû "red"  
@@ -56,7 +57,7 @@ Kinaḫḫu "red-purple" see [[phoenix]]
 
 ⇔  
 
-# fired  
+# fired
 𒉿𒇻 	pi-ram «fire, purple» to be red, resting place  
 
 𓂧 𓈙 𓂋 𓏏 𓈉 | the Red Land, desert| [[dash]]-[[red]] ⋍ desert ⇔ [[𓅟]] 𓏏 𓈉  
@@ -117,7 +118,7 @@ lolo le'lun লাল lal red vs lemon
 𓂋 orange? ≠ mandel 🔸 ⇨ red  
 
 蟹肉 xièròu Krebs ⇔ Schere, Satan, סרטן cancer𓉲𓂓 𓂓𓂓 καρκίνος karkínos Karzinom  
-# adam 𒁱 •derma  
+# adam 𒁱 •derma
 
 𓇋 𓂧 𓏇 𓇋 𓋳 | red linen | •admi 𓃀 𓋴 𓋳 פשתן אדום pishtan adom  
 
@@ -144,7 +145,7 @@ Tuscī or Etruscī Toscana Etruria turskum ... nomen  turris "tower" τύρσι�
 
 
 
-# Etruscans "Red Ones"  
+# Etruscans "Red Ones"
 To understand the [[Etruscan]]s (𐌓𐌀𐌔𐌍𐌀 Rasna 𐌓𐌀𐌔𐌄𐌍𐌍𐌀 Rasenna ) one needs to investigate their connections with [[red]]  
 ⲧⲱⲣϣ Τυρσηνοί Tyrsenoi Τυῤῥηνοί Tyrrhenian 𐌓𐌀𐌔𐌍𐌀 Rasna rose [[red]]  
 𐌊𐌓𐌏𐌖𐌄 krove "blood" 𓍘 𓅓 𓋴 𓏞 kırmızı 𓍿 𓅓 𓋴 𓏞 crimson [[red]] 𓏏 𓅓 𓋴 𓏞 𓏜 *tyrmis* 𓏏 𓄟 𓋴 𓏞 𓏜  

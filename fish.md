@@ -201,3 +201,5 @@ balıq | fish | «beluga»
 𒄩 KU₆ la'ku lauk Lachs balik балык balık balıq beluga bale wal whale  
 lauk ɔlɔ "fish" ⇔ oil œil  
 
+𒓬 ≈ 𒋦 SUḪUR 𒀯𒋦𒈧𒄩  𓃶𓆛 Capricorn	 "mystical Goat-fish" 
+

@@ -95,7 +95,7 @@ Virgo 	♍ ♍︎ 	𒀯𒀳 mul.absin 𒀳 ᶠURU "Furrow" @ Virgo ≈ vereǧo �
 Libra 	♎ ♎︎ 	𒀯𒍥𒁀𒀭𒈾 mul.zi-ba.an.na 𒂟 ṢÂB ṣāb 𒀸𒂟 sig₅ scales Ζυγόν Zugón 𓍝 ZubenelGenubi!  
 Scorpius 	♏ ♏︎ 𒀯𒄈𒋰 ˢĝir₂bi #Zuqaqīpu •Zuqarpīu 𓋴 𓂋 𓈎 𓏏 𓆫   "empty"  
 Sagittarius ♐	 ♐︎	𒀯𒉺𒉈𒂵 mul.pa.bil.ga "Anchestor" Pabilsag Anzu-bird 𓅃𓋹𓈖𓐍 •SankhiTirᵘˢ 𒋾  
-Capricorn 	♑ ♑︎	𒀯𒋦𒈧𒄩 mul.suhur-maš₂-ku₆ "mystical Goat-fish" 𓆛𓃶 Algedi  𓋹 𓈖 𓐍 ≈ 𓃶 ≈ Enki Αἰγο ⲙⲉⲛⲇⲏⲥ
+Capricorn 	♑ ♑︎	𒀯 𒋦 𒈧𒄩 mul.suhur-maš₂-ku₆ "mystical Goat-fish" 𓆛𓃶 Algedi  𓋹 𓈖 𓐍 ≈ 𓃶 ≈ Enki Αἰγο ⲙⲉⲛⲇⲏⲥ
 Aquarius 		♒ ♒︎	 𒀯𒄖𒆷 mul.gu-la "Great One" 𒄖 ᴬGUʳᵃ Aquarius ᴬgu-la Eagle  
 Pisces 			♓ ♓︎ 	𒀯𒉆𒄷𒈤  mul.sim-mušen.MAḪᴬ "Great Swallowˢ" Dove Tails 𓅨  ♓ vs ♊  
 
