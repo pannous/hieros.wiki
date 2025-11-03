@@ -1,4 +1,6 @@
-# beard  
+# beard
+
+󵔦而 ᵇér  ᵍᵛér gher   beard
 
 𒅾	sum₄ ፂም ṣ́im ጢም ṭim timir < ⵜⴰⵎⴰⵔⵜ tamart > ⲙⲟⲣⲧ mort мочӏор муцӏур muc̣ur мешолга mešolga मासुरी māsurī permuted  
 

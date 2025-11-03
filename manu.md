@@ -1,4 +1,4 @@
-𐀗 moⁿ PIE √mon-u- manu- 𔑿 mu 𔖻 mi [[4]] [[finger]]s  
+𐀗 moⁿ PIE √mon-u- manu- 𔑿 mu 𔖻 mi [[4]] [[finger]]s   󵆣
 
 文 man4 mun3 "manner, hand" 攵 ㄆ 夊 夂 
 
