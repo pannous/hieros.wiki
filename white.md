@@ -13,7 +13,7 @@ bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ⋍  وَتِد watid “stake, peg, r
 𒌓 bar [[bright]]  
 𒌓 #peṣûm weiß  
 
-𒆬
+𒆬  
 
 𓌉 𓃀 𐤋𐤁𐤍 lbn /laban/ white  
 
@@ -56,10 +56,10 @@ aL-B > alp alba albino Elbe ebony [[𓃀]] [[bone]] Lebanon 𓅱 𓃀 𓈖 [[�
 fig  
 
 𓊏 𓊪 𓇶 S-P-Tʳ sapêd… [ash](causative)-white shining strahlend  
-𓋴 𓌉 𓆓 𓇶 S-P-T սպիտակ 	spitak 	əspiˈtɑk espen "white" : 
-𓋴 𓈙 𓊪 𓇳 S-P-R saphir… 𓋴 𓃀 𓄿 [[𓇼]] 𓇳 [s](causative)-pyro  @ Spital
-𓋴 𓈙 𓊪 𓇶 | be white, be bright| سپید sapêd spyt સફેદ saphed श्वेत śveta swhite سفید safid सफ़ेद safed 
-𓋴 𓈙 𓊪 𓇳 | be white, be bright| •sysphyra сафед sıpe® "silver"  salpeter?
+𓋴 𓌉 𓆓 𓇶 S-P-T սպիտակ 	spitak 	əspiˈtɑk espen "white" :  
+𓋴 𓈙 𓊪 𓇳 S-P-R saphir… 𓋴 𓃀 𓄿 [[𓇼]] 𓇳 [s](causative)-pyro  @ Spital  
+𓋴 𓈙 𓊪 𓇶 | be white, be bright| سپید sapêd spyt સફેદ saphed श्वेत śveta swhite سفید safid सफ़ेद safed  
+𓋴 𓈙 𓊪 𓇳 | be white, be bright| •sysphyra сафед sıpe® "silver"  salpeter?  
 𓋴 𓈙 𓊪 𓇶 | be white, be bright| ⇔ aspen espen™  
 𓋴 𓈙 𓊪 𓇳 | be white, be bright| ⇔ sheep Schaf Schwan swan savant = weise  
 𓋴 𓈙 𓊪 𓇳 | be white, be bright| ⇔ sheep saphir safran    𓋴𓃀𓄿𓇼 serb? zuri[bu] ဖြူ ˢhpru шурӑ šură☼  
@@ -127,12 +127,12 @@ Balkan Black baltic white : northern ambivalence between endless white nights an
 
 𓇼 𓍯 𓄿 𓅱 𓇳 𓏮 | tomorrow, the morrow | צַפְרָא ṣap̄ərā ܨܲܦܪܵܐ ṣaprā أَصْفَر ʔaṣfar “yellow” white  
 
-𓅨 𓂋 𓂋 𓏏 𓋘 | crown | കിരീടം kirīṭaṁ
-𓅨 𓂋 𓂋 𓏏 𓋒 | crown | great bright white
+𓅨 𓂋 𓂋 𓏏 𓋘 | crown | കിരീടം kirīṭaṁ  
+𓅨 𓂋 𓂋 𓏏 𓋒 | crown | great bright white  
 
-𓅷 𓄿 𓅱 𓋒 | sail | phain ⇔ wind 篷 phâng 风帆 fēngfān Fahne buồm pânză @ Romanian
-𓅷 𓄿 𓅱 𓋒 | sail | पाल pāl > voile vela volare  plachta 
-𓅷 𓄿 𓅱 𓋒 | sail | па́рус párus порьяс ≈ paris >  puri purje bura  burė  @ Uralic
-𓅷 𓄿 𓅱 𓋒 | sail | بادبان (badban)
-𓅷 𓃀 | a vessel | ^^ vessel® / band/boat?
+𓅷 𓄿 𓅱 𓋒 | sail | phain ⇔ wind 篷 phâng 风帆 fēngfān Fahne buồm pânză @ Romanian  
+𓅷 𓄿 𓅱 𓋒 | sail | पाल pāl > voile vela volare  plachta  
+𓅷 𓄿 𓅱 𓋒 | sail | па́рус párus порьяс ≈ paris >  puri purje bura  burė  @ Uralic  
+𓅷 𓄿 𓅱 𓋒 | sail | بادبان (badban)  
+𓅷 𓃀 | a vessel | ^^ vessel® / band/boat?  
 

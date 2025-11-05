@@ -1,6 +1,6 @@
-# Mercury
+# Mercury  
 
-☿ her.máš 𒈧 Hermes   ⚚
+☿ her.máš 𒈧 Hermes   ⚚  
 
 ☿ ≈ 𒄞𒌓 ≈ 𓄈 ≈ 𓃾 ≈ GU₄UTU® عُطَارِد ʕuṭārid Utarit Аторуд Atorud तीर tīr [[Taur]]  
 
@@ -9,7 +9,7 @@
 
 ☿ ⲥⲟⲩⲕⲏ  
 
-𒋦 𒈧𒄩 maš₂-ku₆ <> mask 𓄟𓂓𓄛 մաշկ, կաշ mašk kaši [[skin]] [[𒋢]] 𓃶 ≈ 𓄚 <> Mercury Hermes Enki Ea
+𒋦 𒈧𒄩 maš₂-ku₆ ⇔ mask 𓄟𓂓𓄛 մաշկ, կաշ mašk kaši [[skin]] [[𒋢]] 𓃶 ≈ 𓄚 ⇔ Mercury Hermes Enki Ea  
 
 
 𒉺𒁽𒂊𒄀 maškimegiʳ	messenger  
@@ -40,13 +40,13 @@ Mercury @ [[Mehrgarh]]
 
 ☿ ≈ 𒁮 in 𒁮𒃼	damʳgar₃ da'mercar merchant , trader !  
 
-# ♀ & ☿
+# ♀ & ☿  
 𓃀 𓈖 𓅣 | 𓈖 𓃀 [[Nabu]] 𒀭𒀝 [[Venus]] [[reverse]] complement pair !  
 
 
 As other Mercury deifications, Nabu was the god of literacy, rational arts, scribes, and wisdom. "prophet" secondary?  
 
-# Mercury ≈ Spicary
+# Mercury ≈ Spicary  
 𒀯𓎼𓅱 MUL.GUR Mercury  ≈ SUB.GUR 𓇼𓎼𓅱 ≈ 𓋴 𓃀 𓎼 𓅱 "Mercury"  
 
 𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite!  
@@ -88,7 +88,7 @@ The two inner Planets are distinguished from the three outer Planets which are c
 𒀭𒄑𒉋𒂵𒎌  𒉈𒉋 NE.PIL ≈ 𒀭𒀝 Nabu 𒂵𒎌 Gameš חַמָּה khamáᶴ  
 
 
-# sekwi סכוי לַשֶּׂכְוִי in Job 38:36
+# sekwi סכוי לַשֶּׂכְוִי in Job 38:36  
 The name of Mercury, sbg.w, and due to phonetic developments later also swgȝ, is of totally unknown meaning. There is a possible connection of this name with biblical Hebrew sekwi in Job 38, 36 where the word is used in parallelism with “Ibis” in connection with wisdom, and thus is likely to have a relation to the Egyptian god Thot (probably also present in phonetic rendering in this passage), who is the counterpart of Greek Hermes and Latin Mercury (Pope, 1973, p. 302; von Lieven, 1999, p. 125, note 261). An individual note in one subtype of images of this form, especially from the Ramesside Period, should also be mentioned. It is given for Mercury and says, “Seth in the evening twilight, a god in the morning twilight” (Neugebauer & Parker, 1969, p. 180). This implies that the identity of Mercury as an evening and morning star was recognized, even though he was evaluated somewhat differently from a religious perspective, depending on his phase.  
 
 Overall, all three outer planets are linked to different forms of the falcon-headed god Horus, especially connected with royalty. Venus is linked with his father Osiris, and Mercury with Seth, the brother, enemy, and killer of Osiris, who killed him. Given also that the Sun and Moon are masculine in Egyptian conception, this means that the moving celestial bodies are conceived exclusively as male entities in Ancient Egypt, quite in contrast to many other ancient cultures.  

@@ -1,9 +1,9 @@
 [[𓌟]] [[𓄻]] [[𓄹]] bone [[𓐎]] pain Bein [[𓃀]] bone [[𓄯]] [[born]]  
 𓊃𓊪𓄻 [[spine]] [[se]]-pine  
 
-𒆕 KAK kag gag 𓈎 𓋴 𓌟 qag > qas "bone"
+𒆕 KAK kag gag 𓈎 𓋴 𓌟 qag > qas "bone"  
 
-𓊪 冎 咼 呙 bone ≈ 𒉼 𒑱 𒂟󵄴
+𓊪 冎 咼 呙 bone ≈ 𒉼 𒑱 𒂟󵄴  
 
 𒁀𒉡[[𒌑]] 𒃮𒊏 ba-nu-ú qab-ra : bone grab-à : progenitor(s) in the grave  
 

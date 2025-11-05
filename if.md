@@ -48,9 +48,9 @@ Balkan: а́ко (bg)
 
 𓇋𓂋 eger ⇔ ruguo ruo 若 < ROCK/Agade  
 
-𒌓 šumma "if	" 𒌓 what-if 𓇳 wäre 𓇋𓂋
-𒅅 šumma 𒋳𒈠	 šum-ma /ˈʃum.ma/	sei-mal << sei gar dem à 𒋗𒃻𒌉𒇲, 
-𒈜𒁆𒋗𒃻𒌉𒇲	tukum, tukumbi 	 what if
+𒌓 šumma "if	" 𒌓 what-if 𓇳 wäre 𓇋𓂋  
+𒅅 šumma 𒋳𒈠	 šum-ma /ˈʃum.ma/	sei-mal << sei gar dem à 𒋗𒃻𒌉𒇲,  
+𒈜𒁆𒋗𒃻𒌉𒇲	tukum, tukumbi 	 what if  
 
 𒋗𒃻𒌉𒇲𒁉	ŠU.GAR DUMU ᶠLA₂ BI	«sogar dann falls wenn»	"if, when"  
 𒋗𒃻𒌉𒇲𒁉	ŠU.GAR.TUR.LAL-BI #tukumbi #šumma "if, when"  
@@ -62,4 +62,4 @@ Balkan: а́ко (bg)
 𓇋 𓂋 ≈ 𓆄 𓂋 𒋳𒈠 	šum-ma sei… if in case (legal case) 𓂋 mouth  
 𓇋 𓂋 ≈ 𒀀𒋳𒈠 a-šum-ma assume as… (𓂋 os latin roman reading)  
 
-𓇋 𓂋 rú 如 ruò 若 rock󶍸石 󶎆 regime 󵆃司󵃀
+𓇋 𓂋 rú 如 ruò 若 rock󶍸石 󶎆 regime 󵆃司󵃀  

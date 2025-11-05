@@ -1,12 +1,12 @@
-𐀗 moⁿ PIE √mon-u- manu- 𔑿 mu 𔖻 mi [[4]] [[finger]]s   󵆣
+𐀗 moⁿ PIE √mon-u- manu- 𔑿 mu 𔖻 mi [[4]] [[finger]]s   󵆣  
 
-文 man4 mun3 "manner, hand" 攵 ㄆ 夊 夂 
+文 man4 mun3 "manner, hand" 攵 ㄆ 夊 夂  
 
 𓂭 	10⁴ order #5 𔑂 หมื่น muen 万 まん man 만 man "10000"  
 
 󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand  
 
-𔑆 𓐝 𓐛 manu 
+𔑆 𓐝 𓐛 manu  
 
 𓇋 𓏠 𓈖 𓊿 | right (hand) | 𐩺𐩣𐩬 ymn የማን yäman يَمِين yamīn 𒅎𒉌 im-ni  
 𓋴 𓏠 𓈖  ϣⲙⲟⲩⲛ | eight | 8 sni/sec-min 2*4* fingers : 𔑁 @ hands 𔔷 𔑑  
@@ -19,7 +19,7 @@
 𓂠 ma… ≈ 𓂟 manu manual 𐀔 ma 𐙁 ⇔ [[main]]  
 
 𓂠 ⋍ 𓅓 M :  
-𓂠 𓏏 𓁐  [[mother]] 𓅐 𓏏 𓁐, 𓄟 𓋴 𓏏 𓁒 
+𓂠 𓏏 𓁐  [[mother]] 𓅐 𓏏 𓁐, 𓄟 𓋴 𓏏 𓁒  
 
 𓂞 𐀆𐀈𐀕𐀙 δεδομένα ⇔ manner [[ment]]  
 
@@ -28,7 +28,7 @@
 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu “who” 𒌋𒌋𒉡 	man-nu 	who?  
 𓅓 𓂟 , 𓅓 𓂝 ምንት mənt “what”  ምን min  𒂗𒉆 #minû 	ennam "what"  
 
-𓈖 𓅓 𓂝 | (int.) who ?, what ? | 𒀀𒈾 ana…ma? nam.who? nämlich? mnwo?  vs	 nwer? nur@Basque	
+𓈖 𓅓 𓂝 | (int.) who ?, what ? | 𒀀𒈾 ana…ma? nam.who? nämlich? mnwo?  vs	 nwer? nur@Basque  
 
 mannum wer?  
 mīnum was?  
@@ -40,12 +40,12 @@ mimma šumšu alles
 mimmû- alles von  
 
 
-𒀀 mû as question particle in
-𒀀, 𒈨, 𒈠, 𒈨𒑰𒀀	µa, me, ma , me'a "where"
-𒀀, 𒈨𒉆, 𒌓, 	µa, menam, µud? "when"
-𒀀𒁀	µa-ba "who"
-𒀀𒈾	µa-na "what" <> manner 
-𒀀𒉈𒁶	µa-na-gim manner "how"
+𒀀 mû as question particle in  
+𒀀, 𒈨, 𒈠, 𒈨𒑰𒀀	µa, me, ma , me'a "where"  
+𒀀, 𒈨𒉆, 𒌓, 	µa, menam, µud? "when"  
+𒀀𒁀	µa-ba "who"  
+𒀀𒈾	µa-na "what" ⇔ manner  
+𒀀𒉈𒁶	µa-na-gim manner "how"  
 
 
 𒈨 𒈨𒀀 𒈨 𒈠𒀀 𒈠𒀀𒀀 me me-a ma6 ma-a ma-a-a mea ¿mā? where?, whither?  𒀀𒇷 mali nali woliᶜ where?  
@@ -83,7 +83,7 @@ mimmû- alles von
 
 𒊘  urum3  "male" #zikaru  
 
-# ramānu OWN, [[SELF]] 𓆓 𓋴
+# ramānu OWN, [[SELF]] 𓆓 𓋴  
 𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑  
 ramānī 𒊏𒈠𒉌  
 ramānikunu 𒊏𒈠𒉌𒆪𒉡  
@@ -168,16 +168,16 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𓂝 𓈖 𓅂 𓈓 | myrrh | मुण्ड muṇḍ (𓂝:manu) पिण्ड piṇḍa  զմուռս zmuṙs مُرّ murr ...  
 
 
-# mit ≈ with
+# mit ≈ with  
 𒀉𒋾 ʷit-ti with, vice-versa, at, from  
 𒀉𒋫𒀠𒄰 ʷit-ta-al-kam come [[with]] mitkomm-  
 𓅓 𓂧 mittens @ manu  
 
-# gerMan
-𓋴 𓂋 𓀙 | nobleman, magistrate | GeR(man) Ger-arier √groß
-𓏠 𓈖 𓆑 𓏏 𓀙 𓏪 | infantry | √man [[manu]]
+# gerMan  
+𓋴 𓂋 𓀙 | nobleman, magistrate | GeR(man) Ger-arier √groß  
+𓏠 𓈖 𓆑 𓏏 𓀙 𓏪 | infantry | √man [[manu]]  
 
-# [[main]] ≈ strong support
-𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[main]] ≈ firm-back <> 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 / 𓈖 | support :    
-𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[manu]] Cushitic -man- “strong” ’omen “support” ☑
-μένος (ménos) “strength, force.”  men-, “to think, be strong”
+# [[main]] ≈ strong support  
+𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[main]] ≈ firm-back ⇔ 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 / 𓈖 | support :  
+𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[manu]] Cushitic -man- “strong” ’omen “support” ☑  
+μένος (ménos) “strength, force.”  men-, “to think, be strong”  

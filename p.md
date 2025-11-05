@@ -4,7 +4,7 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 
 𓊪 𒇥 PÚ pool "source" ≈ 𒆸 in  
 𓊪 𒇥 bu4 botany phyto 𒄀𒆸 [canabis](cane) 𒌑𒀀𒇥𒋙 “plant”  
-𓊪 𑀩 b @ Brahmi vs π 𑀪 𓉐 bh  𐦈		PA	𓊪·𐀞 @ Meroitic 𓉐 port part
+𓊪 𑀩 b @ Brahmi vs π 𑀪 𓉐 bh  𐦈		PA	𓊪·𐀞 @ Meroitic 𓉐 port part  
 𓊪 П п phe 𐩰 FE   	  Wᵒ weir,well,warka  
 
 𓊪 ≈ պ ⰱ in hieratic! ⇔ 𐎜 𓇏 𓇐 bog  𓆷 ⇔ 𓋴𓃀𓏘 ше́па ⇔ 𐘫  
@@ -24,7 +24,7 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 
 𓊪 @ [[𓐠]] [[SP]]  
 
-𓊪 冎 咼 呙 bone ≈ 𒉼 𒑱 𒂟󵄴
+𓊪 冎 咼 呙 bone ≈ 𒉼 𒑱 𒂟󵄴  
 
 𓃀 𒉺 [[𓊪]] [[𔕷]] [[𓃀]] ⇔ [[𒁁]] BÀD  
 
@@ -95,8 +95,8 @@ PU2	| [[𒇥]] | [PUR] pool [[𓊪]]
 𐩰 FE ເພັດ phet वज्र padamar Brillant "diamont"  
 
 
-B <> P
-𓊪 𓈙 𓈖 𓌫 𓆱 բաժանել 	bažanel bɑʒɑˈnɛl <> փսխել pʿsxel
-𓃀 𓈙 𓅱 𓂐 𓏥 փսխել pʿsxel 𓊪 𓋴 𓎼 𓂐 spuck "vomit, spit"
+B ⇔ P  
+𓊪 𓈙 𓈖 𓌫 𓆱 բաժանել 	bažanel bɑʒɑˈnɛl ⇔ փսխել pʿsxel  
+𓃀 𓈙 𓅱 𓂐 𓏥 փսխել pʿsxel 𓊪 𓋴 𓎼 𓂐 spuck "vomit, spit"  
 
-𓊪 pang > bang > fāng 匚冂凵风网 ≈ 方 "square, cube" parallel(o-gram) <> 法 fa way 发 faire
+𓊪 pang > bang > fāng 匚冂凵风网 ≈ 方 "square, cube" parallel(o-gram) ⇔ 法 fa way 发 faire  
