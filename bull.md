@@ -4,6 +4,9 @@ see [[alpha]] [[cow]] [[taur]]
 
 [[𒉺]] PA 𐠞 pa 𐘂 PA 𐀞 pa π 𐎲 𐎔 par פר "bull" in [[gender]] ligatures	⇔ 𒁍 púʳ  
 
+[[𓄋]] 𓊪 𓏲 𓏏 𓏴 𓀁 [[part]] :
+八 “to divide” + 牛 =	 半  *par*   󵧴󵙢󵎚󵋷?
+
 𐎔 par pair paraitre = paar partner [[2]]  
 𐎔 double twin team see [[taur]] [[2]]
 

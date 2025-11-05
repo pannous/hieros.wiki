@@ -15,6 +15,8 @@ IE *part-* 'to divide' > separate ⇔ [[break]]
 
 𒈦 MAŠ ≈ 𒈦 mišlu "half" 𒌍 ba3 𒈦 ba7 𒁇 bar part  
 
+ 八 “to divide” + 牛 =	半  *parᵗ* Proto-Sino-Tibetan  畔 bank 半 *paːns* “half” lit. "be separated from". 
+
 𐦈		PA	𓊪·𐀞 @ Meroitic
 
 [[𓉐]]  𓉐 𓂋 𓂻  

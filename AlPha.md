@@ -1,4 +1,4 @@
-[𓃾](𓃾) α  
+[𓃾](𓃾) α  󵒀
 
 The first letter 'alpha' in modern [Alphabet](Alphabet)s  
 

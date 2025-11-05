@@ -100,3 +100,5 @@ B ⇔ P
 𓃀 𓈙 𓅱 𓂐 𓏥 փսխել pʿsxel 𓊪 𓋴 𓎼 𓂐 spuck "vomit, spit"  
 
 𓊪 pang > bang > fāng 匚冂凵风网 ≈ 方 "square, cube" parallel(o-gram) ⇔ 法 fa way 发 faire  
+
+宮  “palace”
