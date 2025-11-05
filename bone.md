@@ -3,6 +3,8 @@
 
 𒆕 KAK kag gag 𓈎 𓋴 𓌟 qag > qas "bone"
 
+𓊪 冎 咼 呙 bone ≈ 𒉼 𒑱 𒂟󵄴
+
 𒁀𒉡[[𒌑]] 𒃮𒊏 ba-nu-ú qab-ra : bone grab-à : progenitor(s) in the grave  
 
 [[𓃀]] bone 뼈 ppyeo ǂàã ba.one pa.on bone 骨 ふに, funi 骨 ほね hone  Bein, Gebein  

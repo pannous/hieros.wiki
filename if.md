@@ -61,3 +61,5 @@ Balkan: а́ко (bg)
 
 𓇋 𓂋 ≈ 𓆄 𓂋 𒋳𒈠 	šum-ma sei… if in case (legal case) 𓂋 mouth  
 𓇋 𓂋 ≈ 𒀀𒋳𒈠 a-šum-ma assume as… (𓂋 os latin roman reading)  
+
+𓇋 𓂋 rú 如 ruò 若 rock󶍸石 󶎆 regime 󵆃司󵃀

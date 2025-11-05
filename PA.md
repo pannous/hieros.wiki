@@ -60,6 +60,12 @@ As [[π]] [[gender]] ligature…  𐁂 𐙄 hog 	=> 𐂋 pig, boar
 𒉺 Fa.luĝ₂ in Flucht  
 𒉺 Fa.lu9	flare  
 
+# pa < panj [[5]] > ⲯ ?
+𒉺 ≈ 扌⺘手 𒋗 < panj [[5]] > 󶖞󶖓ⲯ  [[finger]] @ 𔑂 𔑁 𔐨 𓂬  /    󵇇󵌩止 󵌪正 𓃀 ?
+
+# pa ≈ pallet
+𒉺 ≈󵎘 pallet  = plank bed
+
 # peculiar partners
 Early on there was a correspondence between PA and QA  
 𐎲	B 𒄑 C bush  

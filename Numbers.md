@@ -40,6 +40,10 @@ AEGEAN :
 
 Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ Ⅵ Ⅶ Ⅷ Ⅸ Ⅹ Ⅺ Ⅻ Ⅼ  
 
+# Oracle script
+一 󵃫 󵃔 󵆮 󵃮 󵈝 󵎺 󵄨 九 󵃝  ⚠️
+一 二 三 四 五 六 七 八 九 十 
+
 
 𒌋 MAN mono [[moon]] [[☽]] in Elamite script =>  
 𒌋𒌋 MAN men/Min/Menes/Amun/Admin [[𒌋]]=& King 𒈗  𒈫 min = [[2]]  

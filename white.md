@@ -1,5 +1,7 @@
 bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ⋍  وَتِد watid “stake, peg, rod” white  
 
+[[󵁃]] 白 báiᵈᵉ white 𓆇 [[𒌐]]  2 baida [[𒉭]]  2 [[beide]] Eier Augen [[𒅆]] eggs eyes nuts 󳶲 󳶾  
+
 𓇅 𓌉 white > letter [waw](https://en.wikipedia.org/wiki/W) 𓎘 𓎗 Y 𐩠 𐤅 ו 𐡅 V 𐩺 ᵛyodh vs P ᚹ ƿ vs 𓏲 ﻭ ܘ 𐩥 vs qoph 𓎗 𐩤 𑀯 waw 𐩺 የ y j  
 
 𓇅 vs 𓇆 | green | verde ≈ wadj ?  

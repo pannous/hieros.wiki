@@ -19,7 +19,7 @@
 
 田 Tiana & Tian 天
 电 Diana & Deon 𐂀
-单 Dana  & Don 大
+单 Dana󵀙& Don 大 
 卓 Zhuóna ⚼ 
 早 Zǎona zhana 原 yuána 吕 yuana ☀ ☼  
 早 Zǎona 𓋹 šankha ⲱⲛϩ 阳 yánga 🌞 Sun 申 Shēn 𐌎 青 qīng 京 jīng

@@ -68,7 +68,7 @@ Confusion between 2*Taurus* and Lamb & Aries ?
 Plejaden im Sternbild Stier fehlen?  
 
 Ursa Minor depicted as a [[jackal]] 𓃢  
-Ursa Major is 𓄗 crib 𓐍 𓊪 𓈙 𓄗 @ crab! 󳆬  
+Ursa Major is 𓄗 crib 𓐍 𓊪 𓈙 𓄗 @ crab! 󳆬  "斗 Dipper"
 Crab / Cancer above lions head instead of right to it : confusion / shift  
 Draco correct 𒊊 Urs confusion / shift ?  
 Cassiopeia / Perseus / Andromeda 󳈍 / Camelopardalis / Cepheus ≈ 𓃻 Monkey ???  

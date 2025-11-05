@@ -1,6 +1,6 @@
 # Mercury
 
-☿ her.máš 𒈧 Hermes  
+☿ her.máš 𒈧 Hermes   ⚚
 
 ☿ ≈ 𒄞𒌓 ≈ 𓄈 ≈ 𓃾 ≈ GU₄UTU® عُطَارِد ʕuṭārid Utarit Аторуд Atorud तीर tīr [[Taur]]  
 
