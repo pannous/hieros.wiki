@@ -354,3 +354,5 @@ Associations may be 'modern' #Qed ≈ Quadre / Quader 󳹒󳹒󳹒󳹒󴋖 [[4]]
 29 󳰟𓐪 Sawy #Qed 󳹒󳹒󳹒󳹒󴋖 ≈ 󴆑 ≈ 󳛷 ≈ 󴆑 ≈ 󳸧󴋖  ≈ 𓆓𓆓𓆓𓆓🧊 ≈ 󳸲  Quader [[4]] snakes [[PSM]]
 
 𓃅𓇼󳹖 ≈ 󳹷 ≈ 𓋚·󳷬·󴋖
+
+Canopus was known in Egypt as Kahi Nub, Karibu, or Ptolemaïs, possibly connected with the Osirian boat or pilot deity Kanopos (legendary helmsman of Menelaus).

@@ -131,3 +131,11 @@ shergen?
 
 Xerxes ⇔  
 Acencheres II/Cencherés/Acherres/Cherres; reign 12.3 (J) 12 or 15 (𓇳𓆣𓆣𓆣 Kheperkheperure Ay II)  
+
+
+𓊨 𓁹 𓀭 | Osiris | associated with [[Orion]] 𓃅𓇼󳹖 “Sah” <> [[Shar]]
+𓊨 𓁹 𓀭 | Osiris | <> Isis ≈ Sirius : "Astralis Australis" Southern Star 𓇼𓇔 
+𓊨 𓁹 𓀭 | Osiris | <> Isis ≈ Sirius : "Astralis Australis" Star of Stars  𓇼𓇼 𒀭𒀭
+𓊨 𓁹 𓀭 | Osiris |  Sirius : "Astralis Australis" 𓇼𓇔 <> [[king]] of kings "King Star"  𓇓 𓏏 𓈖 💡
+𓊨 𓁹 𓀭 | Osiris |  Sirius : "Astralis Australis" ≈ Shar-i-Sharuˢ [[Shar]] 𒊹 šar₂ Šukūdu Procyon
+𓊨 𓁹 𓀭 | Osiris |  Sirius :  𓇮𓏏𓇼  𓊨𓏏𓆇  Sopdet & Ishtar ≈ 𓊨 𓏏 𓏙 𓏏 Sirius   

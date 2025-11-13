@@ -1,4 +1,4 @@
-[[𓃅]] 𓇼 󳹖 #sꜣḥ Sahᵖ (sic) see [[decan]]  
+[[𓃅]] 𓇼 󳹖 #sꜣḥ Sahᵖ (sic) see [[decan]]  Špička 𓋴 𓐟 𓄿 𓎛 𓃅 
 
 𓃅𓇼󳹖 Orion ≈ 𓋴 𓐟 𓄿 𓎛 𓃃 𓏜 ≈ 𓋴 𓃀 𓇼 •al-Šabar الجَبَار al-jabār ensifer •an-Sobhor "Giant"  
 

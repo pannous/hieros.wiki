@@ -3,6 +3,7 @@
 𓇳 ray Rai 日 rì rana@ Hausa 𓇳 riũa @ Bantu  
 𓇳 रवि ravi rawi ra @ Malay …  
 𓇳 árì @ Sudanic  
+𓇳 ≈ 𓅄 ᶞhorus
 𓇳 šure 𓆄 𓅱 𓇳 | sun | šwnᵈra  
 𓇳 sun ≈ 𓋴 𓆑 𓇳 | yesterday | суни suni  
 𓇳 sun ≈ 𓋴 𓅱 𓇳 𓏥 | day, dates (in time) | suns sandra shoura sura #swre ≈ joure  

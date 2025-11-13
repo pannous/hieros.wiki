@@ -3,8 +3,15 @@
 [[𓊩]] 𓁹 Horseyer HorseIris = Osiris  
 𓁹 𓊩 (divinity) Osiris as[[Tyrant]]  
 𓊨 𓁹 | Osiris | Astair 𓇼𓇽 > 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29)  
-𓊨 𓁹 𓀭 | Osiris | Asterix * ≈ 𓇼 
-𓊨 𓁹 𓀭 | Osiris | a'stair Stier > שור 𓃾 Stigma  
+𓊨 𓁹 𓀭 | Osiris | Asterix * ≈ 𓇼
+𓊨 𓁹 𓀭 | Osiris | associated with [[Orion]] “Sah” <> [[Shar]] [[decan]]
+𓊨 𓁹 𓀭 | Osiris | "Astralis Australis" Southern Star 𓇼𓇔 Canopus
+𓊨 𓁹 𓀭 | Osiris | <> Isis ≈ Sirius : "Astralis Australis" Southern Star 𓇼𓇔 Canopus
+𓊨 𓁹 𓀭 | Osiris | <> Isis ≈ Sirius : "Astralis Australis" Star of Stars  𓇼𓇼 𒀭𒀭
+𓊨 𓁹 𓀭 | Osiris |  Sirius : "Astralis Australis" 𓇼𓇔 <> [[king]] of kings "King Star"  𓇓 𓏏 𓈖 💡
+𓊨 𓁹 𓀭 | Osiris |  Sirius : "Astralis Australis" ≈ Shar-i-Sharuˢ [[Shar]] 𒊹 šar₂ Šukūdu Procyon
+𓊨 𓁹 𓀭 | Osiris |  Sirius :  𓇮𓏏𓇼  𓊨𓏏𓆇  Sopdet & Ishtar ≈ 𓊨 𓏏 𓏙 𓏏 Sirius   
+𓊨 𓁹 𓀭 | Osiris | a'stair Stier > שור 𓃾 Stigma   ⇔ 𓊁 𓄊 𓋴 𓏏 | 󳙝 
 𓄺 𓂋 𓀭 | (divinity) Osiris |  ⇔ [Osteo](bone)r Australis <> Boner Bonifazius 𓄤
 𓄺 𓂋 𓀭 | (divinity) Osiris |  Quasiris Кость Kostkar  
 [[𓄺]] 𓂋 𓀭 | (divinity) Osiris |   Qursai ⋍ K[[horn]]ed  
@@ -53,3 +60,6 @@ Puzur > 𒀭𒊹 [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) vs Nip
 ⇔  
 𒉺𒊒 	pa-ru voir  
 𒉺𒊒 	to seek  
+
+
+Canopus was known in Egypt as Kahi Nub, Karibu, or Ptolemaïs, possibly connected with the Osirian boat or pilot deity Kanopos (legendary helmsman of Menelaus).

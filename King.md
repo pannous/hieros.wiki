@@ -1,6 +1,8 @@
-g𓌢 Kin ⇔ Kingship was an important [[inventions]]  
+𓌢 Kin ⇔ Kingship was an important [[inventions]]  
 
 🜲 REGULUS 🜳 🜴 🜵  
+
+𓇓 𓏏 𓈖 [[sultan]] [[shar]]
 
 𐀓𐀙𐀊   ku-na-ja  γυναία  queen, woman  
 𐀓𐀙𐀑𐀯  ku-na-ki-si γυναιξί [[gyne]]… woman  

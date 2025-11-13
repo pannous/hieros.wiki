@@ -320,3 +320,5 @@ enna  𒎎𒂗  NA.EN   𒉌𒌓𒂗  ennakku
 ⲁⲗⲁⲕ ↔ ϩⲁⲗⲁⲕ   ring <<  छल्ला challāᶜ چلہ callaᶜ ≈ ቀለበት ḳäläbät လက်စွပ် lakcwap
 
 𓇳 𑀅𑀭𑀼𑀱𑀫  aruṣam  𑀫𑀱𑀭𑀼𑀅  reverse
+
+𓂝 𓈖 𓏏 𓂷 | finger/toe nail, claw | ≠ 丁 ting reverse

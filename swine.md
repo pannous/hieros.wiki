@@ -1,5 +1,8 @@
 [𓃟](𓃟)  
 
+𒂄 𒋚 ŠAH 🐖 🐷 🐽 🜽 ⾗ shǐ "sow"  
+
+豕 󵉇 🐖 󵒪󵒰󵈳  家
 
 𐙄  
 𐁂	AU   das Schwein •hog [[swine]]  
