@@ -23,7 +23,7 @@
 卓 Zhuóna ⚼  
 早 Zǎona zhana 原 yuána 吕 yuana ☀ ☼  
 早 Zǎona 𓋹 šankha ⲱⲛϩ 阳 yánga 🌞 Sun 申 Shēn 𐌎 青 qīng 京 jīng  
-甲	 Jiǎna & Januar 单 chána shàna  
+甲	 Jiǎna & Januar 单 chána shàna  原 yuána 
 🜿 ɕiana 加 🟡 jaunea ⵖ yaghna & Ian kiến  
 ♀ Viana Venus 𖧂 phoina ヰ ⎅  
 里 Lliana Jana & John 间 jiān  
