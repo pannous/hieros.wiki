@@ -7,21 +7,27 @@
 
 𓂋 𓐍 𓏜 reckon "know" ⇔ regency  
 
-𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  "name"  
 𓂋 𓈖 ⲣⲁⲛ ran (Sahidic, Bohairic Coptic) "name" ⇔ reign  
 𓂋 𓈖 reign regnum regency raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
 𓂋 𓈖 PIE wer "call, speak, be/make wary" in wehr, warn, word, vardas "name"  
+𓂋 𓈖 רופֿן rufen in  גאָט האָט גערופֿן דעם אױסשפּרײט הימל „Gott nannte das Gewölbe ‘Himmel’“
+𓂋 𓈖 ernennen
 𓂋 𓈖 [[𓍷]] Erinnerung  
 𓂋 𓈖 [[𓍷]] 'Reimen' Ruhm renommiert renominated name reknown ≠ renounce  
+𓂋 𓈖 անուն 	àˈnun @ Armenian aˈnoun  "name"  
+𓂋 𓈖 suna @ Hausa (𓂋⋍os) ⇔ ⲉⲛ in [[ⲗ]][[ⲉ]]ⲛ :  人 /ʐə̌n/ 
 𓂋 𓈖 sunð sūn-ā	 sum-ˈa sȕm	@ Omotic  
-𓂋 𓈖 suna @ Hausa (𓂋⋍os) ⇔ ⲉⲛ in [[ⲗ]][[ⲉ]]ⲛ :  
 𓂋 𓈖 ⲗⲉⲛ (len) (Fayyumic Coptic) •le'sun 𓂋 𓈖 suna ⇔ Lesung  
 𓂋 𓈖  名 	meŋ míng (wegen 𓂋 Mund)  
 𓂋 𓈖  rememnon ⇔ remember  
 
 𓂋 𓈖  ism (latin os + mn ) *šim-* Proto-Afroasiatic *sim-* "name" [[semit]]  
 
-# omen
+און גאָט האָט גערופֿן דעם אױסשפּרײט הימל.
+Un Got hot gerufn dem aysshprajtˢ himl.
+„Gott nannte das Gewölbe ‘Himmel’.“
+
+# ʳomen
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[main]] ≈ firm-back <> 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 / 𓈖 | support :    
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[manu]] Cushitic -man- “strong” ’omen “support” ☑
 

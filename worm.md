@@ -1,6 +1,6 @@
 # [worm](https://en.wiktionary.org/wiki/worm#Translations) ⇔ serpent snake
 
-呙 *gwo* in wō 蜗 worm  
+呙 *gwo* in wō 蜗 worm  蛆	qū	蚯	qiū
 
 𓆑 ƒ < who < ver < wer < worm  
 𓆑 [[de]] < del < der  reflexive pronound :  

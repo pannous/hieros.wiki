@@ -2,13 +2,23 @@
 [[𓋞]] [[🌣]] [[𓇯]]  𓅉 𓅃𓋞 nabu 𒀭𒀝 𓅃≈𓄿  
 [[𔕒]] NEPOS nephew grandson descendant  
 [[𒀝]] Nabûᵏ ⇔  
-[[𒀮]] NAB  
+[[𒀮]] NAB annabiˡ prophets 
+
+𓎟 𓋟 𓋞 𓅉 𓃶 𓋩 𓀭 [[noble]]
 
 𓎟 nb "Lord" in Egyptian  
 𒈾𒀊𒅕 napir "god" in [[Elamite]] 𒈾𒉈𒅁  
 𒀭𒀝 Nabu (a god)  
 𒀭𒉺 AN.PA Nabu  
-𒁹𒀝  
+𒁹𒀝  •prophet προφήτης pró-phēmí "one who speaks before (god)"  
+ नबी nabī ንብይ ነቢይ näbiy prophet  نَبِيء nabīʔ נביא m nəḇiyyā ܢܒܝܐ m nǝḇīˀā annabiˡ নবী nobi ! <> noble
+√ن ب ء  nbʔ  news, information <>  nobu@Sardinian нов  𐀚 𐀺 néwos 𒉋𒀸 nēwas नव्य návya νέος 𐌽𐌹𐌿𐌾𐌹𐍃 נײַ
+PIE *néwyos* see [[new]]
+
+√ن ب ء  nbʔ  [[nabu]] news <>  𐎐𐎁𐎛 ነበአ 𐤍𐤁𐤀 𐢍𐢁𐢀  𐡍𐡁𐡀 נבא announce(r), divine message
+𒈾𒁍 na-pu 𒉌𒁍 ni-pu  nabûᵐ  ‘to call, proclaim’ (Neo-Babylonian)
+
+𒅆𒊒 pad₃ ≈ prophet #nabû name, nominate
 
 
 𒀭𒊹   𒀭𒂗 𒅇 𒀭𒀝 𒀭𒎌   𒃲𒎌   𒂗𒎌𒅀  
@@ -59,3 +69,5 @@ nephew? novo new?
 𒁹𒀝𒅕𒅆 •Nap.ir.ŠI.ibiᵒⁿ Nebosapan  𒅆 ibiᵒⁿ #pan  𓋴 𓃀 𓄿 𓇼  
 
 Nabonidus  𒀭𒀝𒈾𒀪𒀉, romanized: Nabû-naʾid,[2][3] meaning "May Nabu be exalted"[3] or "Nabu is praised")[4] was the last king of the Neo-Babylonian Empire, ruling from 556 BC to the fall of Babylon to the Achaemenian Empire under Cyrus the Great in 539 BC
+
+𒀭 星 xīng <> 新 xīn in [[nabu]]

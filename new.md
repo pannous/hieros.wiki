@@ -1,6 +1,10 @@
 [𓇷](𓇷)  
 
-Widespread PIE word  
+Widespread old PIE word  
+
+√ن ب ء  nbʔ  [[nabu]] news <>  𐎐𐎁𐎛 𐤍𐤁𐤀 נבא announce(r), prophet see [[nabu]]
+
+nobu@Sardinian нов  нав 𐀚𐀺 néwos 𒉋𒀸 nēwas नव्य návya νέος 𐌽𐌹𐌿𐌾𐌹𐍃 נײַ ñuwe
 
 𒌓𒈿𒀀   U₄.NÁ-A 𓇷  
 𒌓𒈿𒀀   new-moon, day of the disappearance of the moon  

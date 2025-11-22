@@ -181,3 +181,5 @@ see [[𒁍]]
 ér 而 [[𓎛]][[and]] [[و]] [[wr]] और aur or < apart part > but  
 
 𓐍 𓊪 𓂧 󳺹 | hind part | #ḥepd decan “Under the hind part of the Sheep”  
+
+[[fruit]] < part of plant

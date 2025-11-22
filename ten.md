@@ -9,6 +9,7 @@
 [[𒋧]] ŠÚM [[10]] shén 什 十 shí  
 [[𒋧]] [[100]] 𓆑 ≈ ϢⲎⲦ CENT 𓆑 𓈖 𓏏 ϥⲉⲛⲧ  
 [[𒀭]] 𒀭𒈾 [[tin]] ⇔ dēnārius dinar dēnī (“ten each”) ?  
+𒀭 𓇼 𓇻 𓇽 𓇮 𓏚 𒀭 Dingir Diñir Diĝir Dig̃ir 𓂭 ⇔ [[decan]]
 
 𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day  
 

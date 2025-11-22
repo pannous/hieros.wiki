@@ -1,6 +1,7 @@
 𓎆 ≈ 𓇹 ≈ ☾ in decan : [[☾☾☾]] 3 · 10 day [[decan]] = month / 36 decans = 1 [[year]] = 12 months  
 𒀭 𓇼 𓇻 𓇽 𓇮 𓏚 Sopdet ⇔ 𓋴 𓃀 𓇼 𓏤  
-𒀭 Dingir Diñir Diĝir Dig̃ir 𓂭 ⇔ [[decan]]s  
+𒀭 Dingir Diñir Diĝir Dig̃ir 𓂭 ⇔ decan
+𒀮 NAB [[nabu]] annabiˡ prophets see [[decan]]s
 
 Decans on [diagonal star tables](https://aea.physics.mcmaster.ca/index.php/en/database/diagonal-star-tables)  
 

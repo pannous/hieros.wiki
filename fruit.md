@@ -1,3 +1,7 @@
+# FRUIT
+very strong PIE root / wanderword!
+fruit < [[part]] of plant
+
 [𓇨](𓇨)  
 [[𓂋]] 𐌰𐌺𐍂𐌰𐌽 аргуц ɑrɡučʰ ⇔ acorn, [[corn]] കുരു kuɾu  ⇔ seed  
 [[𓂋]] 𐀨-𐀏	ra-ka	ῥάξ rhṓx racēmus ῥάματα rhámata “bunch of grapes”  
@@ -35,7 +39,7 @@ paɻam > பழம் (paḻam) ఫలము (phalamu) plum Pflaume
 𒉋 PEL pear fruit  
 𒉋 BIL₂ berry fruit  
 
-# berry ⇔ ⲃⲉⲣⲓ  
+# berry ⇔ ⲃⲉⲣⲓ
 𓂋 𓈖 𓊪 𓆶 𓆰 renew  
 ⲓⲣⲓ  ⲛ'ⲃⲉⲣⲓ = renew, erneuern, make new  (√ⲃⲉⲣⲓ [[pure]] [[new]] )  
 
@@ -69,14 +73,14 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 
 𓉐 𓂋 𓍁 𓈓 | fruit | 	𒄷𒌨𒉿;𒍦𒁀	hurpi; hu-ur-pi; 𓉔𓂋𓉐 pruih reverse!  
 
-# gourd  
+# gourd
 [[peculiar]] reading  
 𒆳𒁲𒈝	kur-di-lum	kurdilum	#kurdillu fruit tree  
 𓂧 𓏘 𓂋 𓏏 𓂷 …qurt ≈ (the) gourd "fruit"  
 𓉐 𓂋 𓏏 𓍁 𓈓 gourd @ [[garden]] ≈ [[guard]] gate  
 𓍁 𓂋 𓏏       gourd "fruit"  
 
-# … root  
+# … root
 𓂧 𓏘 𓂋 𓏏 𓂷 digrit > digit  
 𓂧 𓏘 𓂋 𓏏 𓂷 𓂂 digrit > Traube  
 𓂧 𓏘 𓂋 𓏏 𓂷 𓂂 𓏥 digrit > date 𓂂 "fruit trees"  
@@ -87,22 +91,22 @@ P-R-[ta](de) fruit > •ᶡourtah ⋍ ⲟⲩⲧⲁϩ outah (sic) ⇔ Uta 𒌓�
 
 𓆹 bud Blüte Blume bloom phylo 𓆸 phyto Blatt [[𓆰]] plant ⇔ [[fruit]] ⇔ plumage?  
 
-# Perser pear Pfirsich peach fruit apricot / ᵍArmenian  
+# Perser pear Pfirsich peach fruit apricot / ᵍArmenian
 𒅈𒌋𒌋𒉡  ar-man-nu 𓄿𓃭𓆲𓇋𓇋𓈖𓄿 ꜣrmꜥynꜣ ἀρμενιακόν armeniakón +++  
 𒅈𒌋𒌋𒉡  ᵍar-man-nu “Geromin>German>Armeni” ჭერამი č̣eramiⁿ  
 𒅈𒌋𒌋𒉡  apricot tree  
 
-# melon  
+# melon
 𓅓 𓂝 𓉔 𓇋 𓍢 𓏭| fruit | μῆλον mêlon mālum melon "apple"  
 𒈠 MA gunu ⇔ 𒈢 ma.ḫinzūru manzar manzana mazá "apple"  
 𒈠 MA gunu ⇔ 𒈢 alma, mer, μῆλον mêlon, mālum melon "apple"  𒈢 [pō](bu)**ma** pōma pomme ⇔ palm ball  
 
-# Heinz  
+# Heinz
 𒄒 ≈ 𒆜 KAS ≈ haš in  
 𒈢 hašhur ≈ гру́ша hrúša [[𒈢]]	#hašhûru  
 𒈢 hašhur ܚܙܘܪܐ ḥazzūrā "apple(tree)" < 𒄭𒂗𒍪𒊒 /ḫinzūru/ խնձոր xnjor “apple” "Kugel"[[circle]]  
 
-# pear  
+# pear
 𒄑𒈢𒈠𒁕	ĝeš hašhur-maʳda hašhurmada pear(tree)  
 𒄑𒈢𒈠𒁕	hašhurmada  جَّاص ʔijjāṣ мурӯд murüd madra mazá  
 𒄑𒈢𒈠𒁕	hašhurmada  كُمَّثْرَى ܟܘܼܡܵܬܪܵܐ kumatra #kamiššaru  
@@ -165,9 +169,11 @@ With cluster simplication in Hurrian (*β* < *bhr-)
 𓋴 𓅓 𓅱 𓆰 𓏥 | •figs •fruits | 𐍃𐌼𐌰𐌺𐌺𐌰! smȍkva смо̏ква smokey Schmeck;)    ++  
 
 
-# pomegranate naranja lemon  
+# pomegranate naranja lemon
 𒉡𒌫𒈠 nurmû նուռն nuṙn νάριν nárin նուռ nuṙ انار anâr ნარი nari нар nar "pomegranate" ⇔  
 𒉡𒌫𒈠 nurmû ≈ 𒉡𒊏𒀭𒋾 nu-ra-an-ti nuranti ⇔ naranja  
 𒉡𒌫𒈠 nurmûⁿ ≈ 𐎍𐎗𐎎𐎐 lrmn ⲗⲉϩⲙⲉⲛ lehmen ⇔ lemon ⇔ ሩማን ruman ሮማን roman  
 
 𓅜 𓐍 𓏏 𓏥 | profitable | lucrative ⇔  fructuos [[fruit]]  
+
+פֿרוכטן フルーツ (furūtsu)
