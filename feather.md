@@ -7,6 +7,8 @@
 
 [[𓆃]] ≈ 𓅂 tyw թեւ tʿew "wing" <> tüy түү тĕк 	"feather" <>
 
+𓅂 π.tyw in 𓎼 𓃀 𓅂 𓏏 𓊖 𓏤 | (locality) Koptos |
+
 𓆓 𓈖 𓎛 𓆃 ḏnḥ ⲧⲉⲛϩ tᵊnh ডানা ḍana дамэ dāmă тамэ tāmă جَنَاح janāḥ
 
 [[𓆄]]	сис (sis)  

@@ -1,5 +1,5 @@
 [Cosmos](cosmos)  
-[[sky]], [[heaven]] 𓊪 𓏏 𓇯 𓀭  
+[[sky]], [[heaven]] 𓊪 𓏏 𓇯 𓀭  <> [[feather]]
 Petrus = St. Peter  
 𓊪 𓏏 𓇯 𓀭  sky [[father]] 𓇋 𓏏 𓆑 𓀀  
 𜑾𜑟𜐲 𜎂𜎳𜐾𜒇𜑟 Patek Nahhunte •Napᶥrunte?  𒀭𒀝 ≈ [[𓋞]] ≈ 𓇯  
