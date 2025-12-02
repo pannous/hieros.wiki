@@ -9,6 +9,8 @@
 𓏏 𓂋 𓆵 𓄥 𓏜 | true ally | Treue  
 𓏏 𓂋 𓆵 𓀁 | (enclitic part.) forsooth, pray | truly! treu! triar ⇔ trial?  
 𓏏 𓂋 𓆵 𓀢 𓏜 | respect (someone), greet respectfully, worship (god), show respect | treue, trauen  
+𓏏 𓂋 𓇋 𓆵 | truely, really | P. Allen Grammar 17.14 p.212
+𓍘 𓏲 𓀁  | true, yes | #tyʳw 对 dui დიახ diax да da так tak "yes"   ага́ agá ahá  ⲁϩⲏ ↔ ⲁϩⲁ 	 yes, aye, aha
 
 "𐀵-𐀫-𐀊","to-ro-ja","trojan woman"  
 "𐀵-𐀫","to-ro","•anthroponym ⇔ Τρώς (Iliad V.265+) •genitive of to-ro "  

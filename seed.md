@@ -2,11 +2,13 @@
 
 𓄝 𓏏 𓇋 𓇋 𓏏 𓂺 𓏥 | seed | < [[shoot]]  
 
-   śukra seed
+   śukra seed  
 
 𒃻 šá Saat < Sart זרע serum  
 
 𒃻 šá Saat seed in 𒃻𒆥 šáᵗkin 𐍃𐌰𐍄𐌾𐌰𐌽 setzen : (who)put  
+
+实 shí seed sei sein 𓃹 𓃺  
 
 𒀾 ZIZ₂ seeds “emmer” kiššātum Gesaatᵘᵐ kunāšum gynesᵘᵐ  
 

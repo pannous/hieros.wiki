@@ -2,53 +2,53 @@ Even though the exact pronunciation fluctuated significantly over dialects and c
 
 In general the more syllables a recorded word has, the greater the confidence in a relative continuity of the pronunciation:  
 
-Nicely preserved and confirmed are [[Pharaoh]] names recorded though Manetho, copied many times:
+Nicely preserved and confirmed are [[Pharaoh]] names recorded though Manetho, copied many times:  
 
-English | Egyptian | Greek 
-Binóthris ≈ Banetjerᶥˢ	𓃝𓊹𓈖𓍷 
-Boethos ≈ Bedjauˢ 𓃀𓍑𓅱󴪿𓍷 
-Kaíechós ≈ Kakauˢ	𓍷𓂓𓂸𓂸𓂸𓍷
-Sethenes ⋍ Senedjˢ 𓋴𓈖𓂧𓇋𓍷 
+English | Egyptian | Greek  
+Binóthris ≈ Banetjerᶥˢ	𓃝𓊹𓈖𓍷  
+Boethos ≈ Bedjauˢ 𓃀𓍑𓅱󴪿𓍷  
+Kaíechós ≈ Kakauˢ	𓍷𓂓𓂸𓂸𓂸𓍷  
+Sethenes ⋍ Senedjˢ 𓋴𓈖𓂧𓇋𓍷  
 Neferkheres ≈ Neferkareˢ Νεφερχέρης 𓇳𓄤𓂓𓍷 : 𓄤 nfr 𓂓 ka 𓇳 re ☑  
-Soris ≈ Sneferuˢ 𓋴𓄤𓅱𓍷 𓋴𓄤𓆑𓂋 •Sofairuᶥˢ ☑
-Suphis I ≈ 𓐍𓆑𓅱𓍷 Khufuˢ Khéops Χέοψ Cheops ⋍ Chabryês ☑
-Mencheres  ≈ Menkaureˢ 𓇳𓏠𓂓𓏥𓍷 Μεγχέρης ☑
-Ratoises ≈ Djedefreˢ 𓇳𓊽𓆑𓍷 Ῥατοίσης≈RaDjedef ☑!
-Bicheris Bikheris ≈ Baka Bakareˢ 𓅡𓂓𓇳𓍷 
-Sebercheres ≈ Shepseskaf 𓀻𓊃𓊃𓂓𓆑 
-Usercheres ≈ Userkaf Οὐσερχέρης 𓄊𓋴𓂓𓆑 
+Soris ≈ Sneferuˢ 𓋴𓄤𓅱𓍷 𓋴𓄤𓆑𓂋 •Sofairuᶥˢ ☑  
+Suphis I ≈ 𓐍𓆑𓅱𓍷 Khufuˢ Khéops Χέοψ Cheops ⋍ Chabryês ☑  
+Mencheres  ≈ Menkaureˢ 𓇳𓏠𓂓𓏥𓍷 Μεγχέρης ☑  
+Ratoises ≈ Djedefreˢ 𓇳𓊽𓆑𓍷 Ῥατοίσης≈RaDjedef ☑!  
+Bicheris Bikheris ≈ Baka Bakareˢ 𓅡𓂓𓇳𓍷  
+Sebercheres ≈ Shepseskaf 𓀻𓊃𓊃𓂓𓆑  
+Usercheres ≈ Userkaf Οὐσερχέρης 𓄊𓋴𓂓𓆑  
 Nepherchres ≈ Neferirkareˢ 𓇳𓄤𓁹𓂓𓍷  
 Mencheres ≈ Menkauhorᶥˢ 𓅃𓏠𓂓𓏥𓍷  
 Tencheres ≈ Djedkareˢ 𓇳𓊽𓂓𓍷  
-Onnos ≈ Unas ☑
-Phiops ≈ Pepi II ☑
-Amemenes ≈ Amenemhat 𓇋 𓏠 𓈖 𓅓 𓄂 𓏏 "Amun im Herz"
-Sesonchosis ≈ (sic)SenUsret 𓄊𓂋𓏏 𓊃𓈖 (𓊃 sys)
-Apofis ≈ Apopi Apepi Ἄποφις  𓉼𓊪𓊪  <> Apophis Apep 𓆙 ὄφις óphis   
-Tuthmosis ≈ Tothmosis IV 𓅝𓄟𓋴 ☑
-Rampses ≈ Ramses ≈ Ramesses ≈ 𓇳 𓄟 𓋴 𓋴 Raj Moses
+Onnos ≈ Unas ☑  
+Phiops ≈ Pepi II ☑  
+Amemenes ≈ Amenemhat 𓇋 𓏠 𓈖 𓅓 𓄂 𓏏 "Amun im Herz"  
+Sesonchosis ≈ (sic)SenUsret 𓄊𓂋𓏏 𓊃𓈖 (𓊃 sys)  
+Apofis ≈ Apopi Apepi Ἄποφις  𓉼𓊪𓊪  ⇔ Apophis Apep 𓆙 ὄφις óphis  
+Tuthmosis ≈ Tothmosis IV 𓅝𓄟𓋴 ☑  
+Rampses ≈ Ramses ≈ Ramesses ≈ 𓇳 𓄟 𓋴 𓋴 Raj Moses  
 
-Many other Egyptian words have proven cognates:
+Many other Egyptian words have proven cognates:  
 
 word | meaning | preserved variants  
 --|---|---  
 [[𓃀]] | foot / pod | ⲫⲁⲧ  
-[[𓄏]] [[𒋛]] | [[horn]] | ቀርን qarnu 𐀐𐀨𐀁𐀸 κεραεύς	  
+[[𓄏]] [[𒋛]] | [[horn]] | ቀርን qarnu 𐀐𐀨𐀁𐀸 κεραεύς  
 [[𓈎]] [[𓋴]] [[𓌟]] | #qrs™ | ⲕⲁⲥ kaɕe Кость > עצם ᶜetzem 𒄩𒀀𒀸𒊭 •h₃ésth₁ osteo-  
 𓄿 [[𓋴]] [[𓐎]] | viscera | > ahscha ال أحشا  
 𓎛 [[𓃀]] [[𓅱]] 𓃒 | to bind | y'herbut يربط  
-𓎛 𓃀 𓋴 𓋳 | cloth | ϩⲉⲃⲥⲱ -ϩⲃⲱⲥ ϩⲱⲃⲥ ḫebsu ϭⲓϩⲃⲟⲥ
+𓎛 𓃀 𓋴 𓋳 | cloth | ϩⲉⲃⲥⲱ -ϩⲃⲱⲥ ϩⲱⲃⲥ ḫebsu ϭⲓϩⲃⲟⲥ  
 𓎛 𓃀 𓋴 𓋳 | cloth | ὕφασμα húphasma  
 𓊪 𓈎 𓏏 𓆀 𓋳 𓏥 | fine linen | פשתן pishtán  
 𓊪 𓈙 𓊃 𓏴 𓏛 | divide | פיצל pitz@HEB pass<[[part]]>poszt@HUN! pažnel@Armenian  раздел  
 𓎼 𓂋 𓀁 | silence | خَرِسَ ḵarisa خرس ḵiris kluss χαλάω khaláō խաղաղ xałał chalāre [[calm]]  ⇔  
 𓎼 𓂋 𓍅 𓀁 | lie |  خَرَسَ ḵarasa греша́ grešá ცრუ cruˣ ⇔  غَلَط ḡalaṭ гӏалат ग़लत galat għelt ღალატი ɣalaṭi ղալաթ  
-𓋴 𓅱 𓎛 𓏏 𓆱 | coffin | صُنْدُوق ṣundūq    
+𓋴 𓅱 𓎛 𓏏 𓆱 | coffin | صُنْدُوق ṣundūq  
 𓎛 𓋴 𓃀 𓅱 𓐎 𓏛 | count | ħseb @ Berber ⇔ [[7]] sieben sieve Ziffer 0 safár סָפַר < 𐎒𐎔𐎗 spr  
 𓇋 𓋴 𓊪 𓏏 𓄛 | quiver | ispatu 𒅖𒉺𒌅 iš-pa-tu 𒅖𒉺𒌈	iš-pa-tum #išpatu אַשְׁפָּה ʾašpā™ 𐎜𐎘𐎔𐎚 ủṯpt  
 [[𓈖]] [[𓊪]] [[𓂋]] 𓇋 𓇡 | grain | نَفَقَ nafaqa => 𐭭𐭠𐭯𐭪 nāfag = Nabel  
 [[𓂧]] [[𓈖]] [[𓎛]] [[𓆃]] | wing | ⲧⲉⲛϩ ডানা ḍana ⇔ down  
-[[𓆓]] 𓈖 𓎛 𓆃 | wing | جَنَاح janāḥ qanat канат ganat كَنَف kanaf kanat כָּנָף kanáf ክንፍ kənf 𐎋𐎐𐎔 knp
+[[𓆓]] 𓈖 𓎛 𓆃 | wing | جَنَاح janāḥ qanat канат ganat كَنَف kanaf kanat כָּנָף kanáf ክንፍ kənf 𐎋𐎐𐎔 knp  
 𓂧 𓊪 𓇋 𓇋 [[𓆊]] | crocodile | champsai [t](the)msahh ⇔ 𓅓 𓊃 𓎛 𓆊  
 [[𓂧]] [[𓊪]] [[𓏏]] 𓊛 | ship | ال سفينتين ship/boat@[phoenicia](phoenix)  
 𓂧 [[𓏇]] 𓇋 𓊳 | (ornamental) fruit dish | thamar @AR  
@@ -71,7 +71,8 @@ word | meaning | preserved variants
 𓐝 𓂝 𓎼 𓄿 𓄝 | skirmisher | mnauisha مناوشة (?)  
 𓄿 𓊃 𓐎 | bald | أَصْلَع ʾaṣlaʿ ⇔ ash white bald [[eagle]]  
 𓐣 𓅱 𓂝 𓏏 𓏯 | shell (to hold ink ?) | davat@Hindi,Persi,Arab  
-𓂋 𓐍 𓏏 𓂝 | wash (clothes) | רָחַץ rachats
+𓂋 𓐍 𓏏 𓂝 | wash (clothes) | רָחַץ rachats  
+𓇋 𓄿 𓏏 𓅱 𓉔 | herds | قطيع ʔaṭīʕ עֵדֶר 'éder  
 𓂧 𓇬 𓈖 𓌒 | stretch (bow) | מיד tâmîyd ?  
 𓃀 𓅡 𓂓 𓇼 | morning |  בוקר bvaka® @Sanscrit ⇔ wake  
 𓇋 𓏠 𓈖 𓊿 | right (-hand), right-side, the West | yamiyn@HEB! ⇔ manual[[𓂝]][[𓂜]]  
@@ -96,7 +97,7 @@ Akkadian being a Semitic language, the correspondences are countless:
 
 Egyptian being an Afroasiatic language, the correspondences are many:  
 𓂋 𓂧 𓂾 | steps | د ر ج	d-r-ʒ	step ⇔ Trab, direction  
-𓂋 𓐍 𓏏 𓂝 | wash (clothes) | רָחַץ rakháts رَحَضَ raḥaḍa ⇔ rect… reinige rags ر ح ض r-ḥ-ḍ رَجِسَ rajisa 
+𓂋 𓐍 𓏏 𓂝 | wash (clothes) | רָחַץ rakháts رَحَضَ raḥaḍa ⇔ rect… reinige rags ر ح ض r-ḥ-ḍ رَجِسَ rajisa  
 𓎛 𓆑 𓄿 𓅂 𓆙 | snake | Hafa أَفْعَى ʾafʿā חויא ḥewyā  
 𓈙 𓏏 𓅂 𓆉 | turtle | schildpad ܣܠܘܦܝܬܐ sallōp̄īṯā 𒊺𒈜𒁍 #šeleppû 𒃻𒅮𒈾 •šáˡbuna ≈ 𒊺𒂗𒅮𒈾 še-en-bun₂na [[PSM]]𓆄 𓅱 𓏏 𓏮 𓂡 | trader | #šwt সওদাগর śôwdagôr सौदागर სოვდაგარი sovdagari  سوداگر sowdâgar sövdəgər  
 
@@ -107,7 +108,7 @@ preserved proper nouns:
 
 also see [[wanderwort]]  
 
-# Many Sumerian and Akkadian words found their way into Semitic branches almost unchanged:
+# Many Sumerian and Akkadian words found their way into Semitic branches almost unchanged:  
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
 𒌑𒌋𒌋𒁺	šam-man-du šamandar شَمَنْدَر  𒌑𒄢𒁯 u₂ sumun-dar 𒌑𒇰𒊬𒊬 sumundar "beetroot"  
 𒆠𒋢𒇻𒂠𒃻	KI.SU.LU.EŠ₂.GAR	kisu'luešgar جيش gēš لشکر laśkar ლაშქარი laškari leşker "army"  
@@ -120,14 +121,14 @@ also see [[wanderwort]]
 𒄑𒃶𒈾 bukānu בוכנה būḵānā "pestle"  
 𒐊𒈾𒀝𒆠𒋢 inakisuʳ اِنْكَسَرَ inkásar (cut off) ⇔ Kaiser Schnitt  
 
-# Egyptian words in Hebrew
+# Egyptian words in Hebrew  
 𓎛 𓃀 𓋴 𓋳 •hrbs > halbis yalbis להלביש lehalbish يلبس "clothe"  
 𓅓 𓂠 𓈗 | waters | מים maim  
 𓋴 𓐪 𓂧 𓀀 | sail | שייט shiyét שַׁיָּט shayat שיט shait'  
 𓈙 𓈖 𓆓 𓏏 | Nile acacia tree | šanṭu سَنْط sanṭ •shindta > שטא שִׁטָּה shittah acacia < tasent @ Berber  
 𓋴 𓍑 𓏏 𓅱 𓋩 ≈ 𓂭 𓅱 𓏏 𓍶 | signet, seal | #ḏbꜥwt “signet” טַבַּעַת tabá'at  
 
-# Egyptian locations
+# Egyptian locations  
 Many Egyptian locations have their names derived from ancient names:  
 دمنهور Damanhour  𓂧 𓏇 𓇋 𓇋 𓊖 𓏌 𓅄 domain horu "House/City/Settlement of Horus" ⲡϯⲙⲓⲛ̀ϩⲱⲣ תמנחור Temenkhūr  
 ابو صير Abu Sir 𓉐 𓏤 𓊨 𓁹 𓀭 Abode Osiris'  
@@ -142,4 +143,4 @@ many more …
 . . .  
 …  
 
-[Dictionary](http://hieros.pannous.com/?q=)
+[Dictionary](http://hieros.pannous.com/?q=)  

@@ -4,6 +4,8 @@
 
 [[𒅆]] IGI / 𒅆 ŠI 𒆠𒆥  ki kiĝ₂ •kuck "seek" "look" L'IGI  #še'û  
 
+𒅆 ⇔  𒌓 ≈ 𒑊𒁹 UTᵒⁿ 天 tiān ti[[tan]] 帝 Dì 𐀪 [[don]] deon theon [[god]]  *dʰeyh₂-* "to see, to perceive"  
+
 𒅆𒍣 SI ligature see  
 
 𒈧𒈪 #suttu sight  
