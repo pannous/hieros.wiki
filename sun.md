@@ -379,3 +379,5 @@ solopgang zonsopgang crăparea zilei
 𒃟	itima (GA₂×MI)	itima	shrine, chapel	a'tomb timo deem Denkmal Turm türbe? GA₂×MI chamber		#kişşu chaisse  
 
 1. 𒌚 𒁈      Nisānu        “beginning” Nisan נִיסָן  ⇔ [[new]] [[sun]]  
+
+𓋴 𓏲 𓈙 𓂋 𓇳 | dry | sunδry sušara <<< sun

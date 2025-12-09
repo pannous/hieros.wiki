@@ -2,6 +2,8 @@
 
 𓏠 𓈖 𓃒  ≈ 󱁕 𔒁 𔑾 miⁿ  
 
+𓄣 闷 [[mind]]
+
 [[𓄣]] -men noun-forming suffix ⇔ manner [[ment]] [[𒈨𒌍]] mes e.g. bitumen  
 
 𒉌 •nait < •mat •mãt < #mindê in 𒂍𒉌𒂶 por.mat.gara > formatgeria √ferment ☑  
@@ -17,10 +19,9 @@
 
 [𓋉](𓋉) 𓊃 sym+[[mend]] = zusammen  
 
-
 [[𒃞]] MEN •gmen g+m+en  
 
-[[min]] / [[men]] 门門  [[dual]]  
+[[min]] / [[men]] 门門  [[dual]] dolmen 闷 𓄣 [[mind]]
 
 [[𒈫]] MIN 门 門 [[menge]] [[2]]  
 

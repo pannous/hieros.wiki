@@ -1,6 +1,6 @@
 # mind
 
-[[𓄣]] [[ment]]  
+[[𓄣]] [[ment]]  闷 
 
 [[𓄣]] 𒊩𒅗  mi₂dug₄ [[mind]] [[care]]  
 

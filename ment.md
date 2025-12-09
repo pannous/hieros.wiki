@@ -10,7 +10,7 @@
 
 
 𓄣 𓏤 -ment adjective suffix  
-𓄣𓏤 -ment -𐌼𐌿𐌽𐌹 ⇔ •[umni](https://en.wiktionary.org/wiki/-%F0%90%8C%BC%F0%90%8C%BF%F0%90%8C%BD%F0%90%8C%B9#Gothic) -𐌿𐌱𐌽𐌹 -ubni lieben ♡ 𓄣 -ung  
+𓄣𓏤 -ment -𐌼𐌿𐌽𐌹 闷 ⇔ •[umni](https://en.wiktionary.org/wiki/-%F0%90%8C%BC%F0%90%8C%BF%F0%90%8C%BD%F0%90%8C%B9#Gothic) -𐌿𐌱𐌽𐌹 -ubni lieben ♡ 𓄣 -ung  
 𒀀[[𒋾]]  
 
 𓄣 𓏤 lib-a-mat 𒈜𒀀𒆳 "will"  
@@ -22,7 +22,7 @@ ment > mes > 𒌆	umuš (fore)thought, plan(ning); understanding; instruction; c
 
 𐀐𐀐𐀕𐀙	ke-ke-me-na	κεκειμένα	conco'manner koko'ment co'common "common"  
 
-# memo memno mnemonic ment  
+# memo memno mnemonic ment
 𓂟 𓈖 𓅘 𓎛 𓇱 = 𓏠 𓈖 𓎛 𓈒 𓏥 | wax | मोम momⁿ موم мом մոմ 蜜蜡  
 
 
@@ -53,7 +53,7 @@ ment > mes > 𒌆	umuš (fore)thought, plan(ning); understanding; instruction; c
 𓄣𓏤 mind > Mut mood  
 
 
-# [[manner]]  
+# [[manner]]
 Latin suffix -menta in collective nouns like armenta “herd, flock”. Latin -menta is from Proto-Indo-European *-mn̥teh₂* (*-mn̥* + *-teh₂).[1]  
 
 instrument, medium, or result of; e.g. monumentum  
@@ -67,7 +67,7 @@ instrument, medium, or result of; e.g. monumentum
 *-mō* (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
 
 
-### 𓄣𓏤 heart.ek > -artig (adjective suffix)  
+### 𓄣𓏤 heart.ek > -artig (adjective suffix)
 𓃾𓄣𓏤 bosartig vs vache[[ment]]  
 
 𓏠 𓏌 𓏌 𓏌 monument  

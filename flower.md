@@ -7,6 +7,8 @@ UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte
 
 𒁍 púʳ פְּרִי pri puri in 𒅔𒁍 in-buʳ berry, fruit, flower  
 
+華 huár / fà
+
 𓁷 𓂋 𓂋 𓏏 𓆰 | flower | ⇔ [[fruit]]  
 
 𒅔𒁍  ᶴin-buʳ| flower  

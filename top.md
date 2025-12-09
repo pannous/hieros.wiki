@@ -22,6 +22,8 @@
 
 𓊵 𓏏 𓊪 𓏏 𓏛 #ţubtu 𒌑	u₂ peace √top [[good]] 𒋫 TA  𒋭 [[top]]  
 
+𓏏 𓊪 𓇯 𓀭 [[top]] [[reverse]] 𒋫𒀊𒉺𒀸𒊭		ta-ab-pa-aš-ša /tappassa/ heaven, sky  天边 tiānbiān
+
 𒋼 TE tête Θθ theta [[𒉭]]  𒌒  
 
 𐤈 	ṭēt 	•crat:wheel/good 	ṭ [tˤ] 	𓄤  

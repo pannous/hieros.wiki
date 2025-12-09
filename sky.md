@@ -1,8 +1,7 @@
 𓊪 𓏏 𓇯 𓀭 Ptah sky father pater Petrus ⲡⲉ pe  
 𓊪 𓏏 𓇯 𓀭 Petrus > weather दिवि ftvi > [[ि]] divi [[deus]] taivas 𓇯 𓏏 𓊪 тӳпе “sky”  
 
-𓏏 𓊪 𓇯 𓀭  [[permuted]]/[[reverse]] 𒋫𒀊𒉺𒀸𒊭		ta-ab-pa-aš-ša /tappassa/ heaven, sky  
-
+𓏏 𓊪 𓇯 𓀭 [[top]] [[permuted]]/[[reverse]] 𒋫𒀊𒉺𒀸𒊭		ta-ab-pa-aš-ša /tappassa/ heaven, sky  天边 
 𓂋 𓊪 𓏏 𓇯 𓀭  erpetuᵘᵐ 𒅕𒉿𒌅  "cloud"
 
 󴃙 urbis & orbis < 𓊖 𓏏 󴃙 𓊪 𓏏 𓎛 Ort-pitah "Lower Sky"  
