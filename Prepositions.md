@@ -57,7 +57,7 @@ All related to greek and german '**gar**', see also [Interrogatives](Question)
 
 𓎛𓈖𓂝 ḫeno ham@Persian   和 hé  河hé=𓈖 还 hái (Chilli con carne etc)  
 
-# Sumerian prepositions  
+# Sumerian prepositions
 𒊭…𒅗 ša…ka zu…gegen genitiv  𒊭 𒈠𒈬𒁕 𒅗 šà mamuda ka "dreaming; im Traum"  𒋚 šà?  
 
 𒅆…𒅗 igi…ka gegen face(ing) + genitiv  𒅆 𒋢𒂵𒇴𒈠 𒅗 igi šúgalamma ka "vor dem Tor"  𒋙?  
@@ -98,5 +98,15 @@ All related to greek and german '**gar**', see also [Interrogatives](Question)
 
 …𒈾 (e)na ¬not "ohne" za-e-na "except you"  
 
-# Akkadian prepositions  
+# Akkadian prepositions
 𒁕 da de 的（to,at,et,of,with) attribute prefix or suffix  
+
+
+# Coptic prepositions
+ⲉⲃⲟⲗ ϩⲓ- 	 from off, from
+ⲉⲡⲉⲥⲏⲧ ϩⲓ- 	 down from off
+ⲉϩⲣⲏⲓ ϩⲓ 	 down from
+ⲛϧⲣⲏⲓ ϩⲓ 	 upon, in
+ϩⲁⲛϩⲟ 	 from face, away from
+ ϩⲁ 	 prep. up to
+ ϧⲉⲛ 	 prep. up from

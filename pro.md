@@ -12,6 +12,8 @@ Excessive prefix in myriad similar forms and meanings:
 
 𐰋𐰃𐰼 bir bīr “one” بِرِنْجْ birinč “first” ⇔ prince  
 
+𒊏 	ᵖra 	≈ 𓂋 à  "for, to"  dative [[pro]]
+
 𒋗𒌓 su-par "over the top" [[super]]  
 
 [[𒌓]] ≈pro… in 𒌓𒌌  u4-ul  "consent" approve #annu  con.sun™  

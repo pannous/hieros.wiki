@@ -4,6 +4,8 @@
 3. 𓍚 𓅱𓂻 𓆑  ?  
 4. 𓏏 𓎡 𓈖 𓂻 tĕka ᵈyakın 𒋼 teĝ₃ 𒋾 teĝ₄ "near" 𒋼𒄷 	ṭe-ḫuⁿ #ţehû adjacent  
 
+𒂊 	e  	≈ 𓂋 à  "at, near, up to" ≈ 𓂋 kar ! 𓐍 𓂋 | (preposition) near, with, under, by 
+
 𓏏 𓎡 𓂻 | •near | 𒋞𒅂 #ţēhu 𒋼𒄷 ṭe-ḫu ṭexû 𒁾	tehi 𒌝 tehi₂ ⇔ 𓎡 𓂻 gar₈ 𓐍 𓂋  
 𓏏 𓎡 𓂻 | •near | daga@Tungusic దగ్గర daggara@Dravidian 𓐍 𓂋 "near" !  
 𓏏 𓎡 𓈖 𓂻 | be near, approach, draw near, attack (someone), border (on) |  

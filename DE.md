@@ -5,7 +5,9 @@ DE6 𒁺 RE₆
 
 [[𓏏]] to, at  
 
-[[𐀳]] te -θεν then [[de]] "of, away from a place(ablative)"  
+[[𐀳]] te -θεν then [[de]] dannen "of, away from a place(ablative)"  
+
+𒋫 	ta 	≈ [[de]] "from" ablative ≠ 𓅖 	
 
 d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 

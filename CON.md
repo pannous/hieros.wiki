@@ -2,6 +2,8 @@
 
 [[com]]  𓃹 𓈖  
 
+GIN 𒁺  con comme "like, as"
+
 𓎆 ≈ Ո ≈ 𐏓 ten tóng 同 > con "with"  
 
 𓎛𓈖𓂝 #hna ḫna ξύν hand > and  (𓂝𓂝⇔𓂞) 𐏃𐎭𐎠 h-d-a /hadā/ with  

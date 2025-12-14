@@ -8,6 +8,8 @@
 
 𒃰 GADA co-add "with" 𓎛 𓂞 <> 𓎛 𓈖 𓂝
 
+𒁕 da  	≈ et  "with"  ʷᶥda  	comitative [[Sumerian]] <> 𓂝
+
 AD5 𒌑𒄉 add & v'et with  
 
 𐀃-𐀅	 		o-da	 				with, et & ( vs 𐀃-𐀄 ohne )  

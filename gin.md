@@ -1,6 +1,6 @@
-# gin  
+# gin
 
-GIN 𒁺  
+GIN 𒁺  [[con]]
 GIN2    𒂆  
 GIN3    𒆳  
 GIN4    𒍤𒆸  

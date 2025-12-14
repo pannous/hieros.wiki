@@ -1,6 +1,17 @@
 [Dictionary](http://www.sumer.grazhdani.eu/index.php)  
 [CORPUS](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=all#)  
 
+Sumerian prepositions
+
+𒊏 	ᵖra 	≈ 𓂋 à  "for, to"  dative
+𒂊 	e  	≈ 𓂋 à  "at, near, up to" locative ≠ 𓏏 𓎡 𓈖 𓂻 [[near]] 
+𒂊 	e  	≈ 𓂋 kar ! 𓐍 𓂋 | (preposition) near, with, under, by 
+𒋫 	ta 	≈ [[de]] "from" 		ablative 𓅖 	<>  [[𐀳]] te -θεν then dannen "of, away from a place(ablative)"  [[𓏏]] to, at  
+𒂠 	še₃ 	≈ zu "to, toward" 	terminative     𓐍 𓏏 𓆑 ≈ •šetv
+𒁕 da  	≈ et  "with"  ʷᶥda  	comitative  𓂞 ≈ 𓎛 𓈖 𓂝 •ḫanda ≈ 𓐍 𓏏 𓆑 ḫada𓆑
+𒀀 ã mû ≈ à / en / im 𓅓 "in, into" locative 𓈖 <> 𓅖
+𒁺 GIN ≈ con comme "like, as" equative
+
 Beautiful Interlingual  
 https://communio-templorum.github.io/cuneiform-text-corpus/#!/etcsl/1.2.1  
 http://psd.museum.upenn.edu/nepsd-frame.html vocab  
@@ -38,7 +49,7 @@ because of the multiple languages spoken in the reason of Sumer and Babylon ther
 On the other hand even complicated words such as Gilgamesh are sometimes corobated by historical records:  
 Aelian (second century CE) gave a narrative about a certain Babylonian king Γιλγαμος, which may derive from Berossus or some other Hellenistic source, with the baby Gilgamesh being saved from death by an eagle snatching him from a fall off the city wall.  Matthew Goff's "Gilgamesh the Giant: The Qumran Book of Giants' Appropriation of Gilgamesh Motifs" in DSD, 2009 has a thorough discussion of this topic.  The name גלגמיס appears in the Book of Giants (4Q530 II 2, 4Q531 Frag. 17 12) in the Enochic corpus, alongside other named characters linked to the Gilgamesh cycle.  
 
-### Prose and poetry  
+### Prose and poetry
 The literature of the classical period may be divided into three classes, historical, commercial and religious. Documents of the third type are extremely rare in this period. If the Sumerians composed hynms, liturgies, epics and mythologies before 2500 B.C. none have survived.  
 
 The semantic reading is often easier but sometimes also the phonetic one is cohesive and makes sense.  
@@ -55,7 +66,7 @@ Notably in [[Sumerian]] the micro etymology of compound characters reads [right 
 
 #Sumerian Grammar  
 
-## Genitive  
+## Genitive
 
 -GE 𒄀 𒆤 𒈪 𒀺 𒀹 (rectus)  
 -KA 𒅗 𒆍  (obliquus)  
@@ -87,12 +98,12 @@ gud-dingir-rí-ne-ge,' the oxen of the gods'
 umun kur-kur-ra-ge nigin-u, 'Oh lord of the lands repent'  
 mulu azag-zu-ge-ne, 'their lord of wisdom (lives not)'  
 
-### possessive  
+### possessive
 
 dam lugal.ge  
 Dame des Regentens  
 
-### oblique genitive  
+### oblique genitive
 ka (qua,que,com) has not only the force of uniting two nouns in the genitive relation but the various adverbial notions attacbed to the status obliquus are also expressed by it, the case ending a being transferred to the particle ka.  
 
 dúg d.ningirsu-ka  
@@ -102,7 +113,7 @@ by the command of Ningirsu
 kar nibru-(ki)-ka  
 at the quay of Nippur  [[𒃸]] [[𒋼𒀀]]?  
 
-### dual  
+### dual
 Suffix -esses aš-aš easily confounded with the sign HAL2.  
 [[𒐀]] DIDLI [[dual]] Tüttel denoting Ablaut:  1 Gans  => 2 Gänse  
 (both [[being]])  
@@ -115,7 +126,7 @@ as-me ás-ás=samsati, 'sun disks ".
 
 The Semitic scribes indicate the dual by [[𒈫]] [[min]], the ordinary word for [[two]] but this method does not appear to be Sumerian. su-min:'two hands'; igi-min:'two eyes'  
 
-### plural  
+### plural
 
 usually by suffix -ni.ni -ne (straße => Straßen) or -me  
 
@@ -136,7 +147,7 @@ Persons and objects after numerals have no inflection for number.
 600 lu·[[nim]]-(ki) = '600 [[Elam]]ites'.  
 5 [gar](𒃻) = 5 biscuits (gare Kuchen 𒅥 cake®) اغروم aḡrum 𒃻 akalu  
 
-### doubling  
+### doubling
 The primitive method of indicating the plural seems to have been the cumberous process of doubling the word.  
 Few traces of this ancient phenomenon remain.  
 
@@ -149,14 +160,14 @@ umun kur-kür-ra, 'lord of lands',
 dumu-dumu-ne, 'children  
 
 
-## Determinatives  
+## Determinatives
 Egyptian [[Determinants]] are similar to Sumerian [[determinatives]]  
 
 
-## Suffixes  
+## Suffixes
 Sumerian Grammatical suffixes  
 
-# Pronouns  
+# Pronouns
 
 -mu 𒈬 my 𒈨 me 𒈨𒂊 me-e ego 𒂷 g̃e₂₆ 𒂷𒂊 g̃e 𒂷 g̃a₂ 𒂷𒀀 g̃a  
 -zu 𒍪 thy 𒍝 za 𓎡 ća 𒍢 ze₂ Sie thou  
@@ -183,39 +194,39 @@ obscure
 𒉌 ᵛÌ ᵛIÀ ≈ 𓆑 of (his)  
 
 
-# wer  
+# wer
 𒄵 bir ≈  
 𒄯 ur₅ •wer  he, one, that, this same, this, this way, thus, so  
 
-# who  
+# who
 𒀀𒁀 a-ba [[who]] [[of]] father [[von]]  
 
 
 𒁉 be₂ “this”  
 
-# where  
+# where
 𒁀 bâ locative of 𒁉𒀀 bea “this”  
 𒁀 ba bâ “in this” locative case  
 𒁀 bâk “of this” (genitive case)  
 
-# que  
+# que
 𒀝 -ak [[que]] genitive case marker  
 
 𒆠𒁀 ki-ba /kibâ/ there, on this place  
 𒆠𒌓𒁀 ki-ud-ba /ki'udbâ/ there and then, once upon a time, formerly  
 
-# de  
+# de
 𒋫 ta [[de]] out of, thanks to, from, since, by means of, what (Emesal, interrogative)  
 
 
 va name?  
 BUT id-da-sú ba-an-sum-mu  into the river they shall throw him  
 
-# Seine Hoheit  
+# Seine Hoheit
 zu-en za-en ≈ sen @ Turk  
 • you as pluralis majestatis  
 
-# [[PREPOSITIONS]]  
+# [[PREPOSITIONS]]
 
 𒂊 E -o- of lugal-e-dub king's inscription 𒁾  
 
@@ -261,7 +272,7 @@ zu-en za-en ≈ sen @ Turk
 ud- at the time (temporal ante)  
 ud...ta from the days/time  
 
-# Postfixes  
+# Postfixes
 similar to prefixes and prepositions ?  
 
 -dé  
@@ -423,21 +434,21 @@ DLU2-KU-ra / en-sha3-kush2-an-na / en ki-en-gi / lugal kalam-ma / dumu e2-li-li-
 
 "For LukuRa (unknown god): Enshakushanna, lord of Sumer and king of [[all]] the land, son of Elilina, built the temple for Him."  
 
-## conditional  
+## conditional
 
 [[conditional]] u [[𒌋]] [[𒌑]] [[𒅇]] [[if]] whether verily < part > [[or]] [[when]] [[may]]  
 [[conditional]] [[gen]] 𒉓 / gan / [[𒃶]]/[[𒃷]]? 𒂷 ga 𒂵 **given** [[if]] g[[when]]  
 [[conditional]] den dé.en [[𒉈]] sei [[sein]] [[denn]]  
 [[conditional]] den ⇔ [[𒌋]] 10  
 
-# question particles  
+# question particles
 𒋫;𒋫𒀀 ta;ta-a tant 𒋫𒀀 what reversed   #mīnum  what?  
 𒀀𒈾 a-na ana what? as much as (math.) wen < qwen quin quanta?  
 𒀀𒈾𒀀𒀭  a-na-am₃  anam  what      #mīnu   what  
 𒀀𒈾𒀸 a-na-aš anaš  why?  whence!?    #ammatu  
 𒀀𒈾𒈨𒀀;𒀀𒈾𒈨𒀀𒁉  a-na-me-a;a-na-me-a-bi  anamea  everything  any.ment anything     everything  
 
-# Fully phonetic spellings:  
+# Fully phonetic spellings:
 𒀭𒁕𒅅 an-da-ĝal2  "exalted" #elû šaqû  
 𒀭𒋫𒅅  an-ta-ĝal2  "exalted"  
 
@@ -456,7 +467,7 @@ When a sign has multiple phonetic values, as is unfortunately(?) so frequent in 
 
 The 𒌅 abstract noun suffix is sometimes silent, sometimes vocalized as [[ty]] [[tum]] [[tion]] ...  
 
-# UGN = UD.GAL.NUN only during the ED III  
+# UGN = UD.GAL.NUN only during the ED III
 Fara Orthogrophie  
 In the Sumerian cryptography known as UD.GAL.NUN the sign KU substitutes UR 𒌨 for [[DOG]] (Krebernik 1998: 300)  
 KU für UR kommt jedoch auch außerhalb der UGN-Orthogrophie vor, so daß sich die Grenzen zwischen Normal- und UGN nicht ganz scharf ziehen lassen. Doubtful: "Die UGN-Schreibweise ist eine Kryptographie und repräsentiert keine dialektale Variante des Sumerischen."  
@@ -484,6 +495,6 @@ The /a/ of 𒀀𒉈𒉈 a-ne-ne /anēnē/ contracts with a preceding vowel:
 
 𒂍𒈬 ― e₂-g̃u₁₀ /eg̃ûm/ ― it's my house  
 
-# compound nouns  
+# compound nouns
 compound noun order is inverse to Germanic etc:  
 𒆠𒆤 place(of)mat(s) matted place  
