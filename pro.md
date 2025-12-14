@@ -14,6 +14,9 @@ Excessive prefix in myriad similar forms and meanings:
 
 𒊏 	ᵖra 	≈ 𓂋 à  "for, to"  dative [[pro]]
 
+𓂋 ⲣⲱ⳼ ⲣⲟ rō < ⲧⲁⲡⲣⲟ tapro!!! ⲑⲣⲱϥ?  [[pro]] [[proto]] [[ratio]] [[rad]]  
+𓂋 ᵖra pro 𒊏  ᵖra   ≈ 𓂋 à  "for, to"  dative 𒋛 ≈ 𓄏 𓄋 •pra [[part]] @ [par](bull)
+
 𒋗𒌓 su-par "over the top" [[super]]  
 
 [[𒌓]] ≈pro… in 𒌓𒌌  u4-ul  "consent" approve #annu  con.sun™  

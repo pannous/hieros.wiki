@@ -2,9 +2,12 @@
 
 𐤇 [ḥaṣir](https://en.wikipedia.org/wiki/Proto-Sinaitic_script) mansion  
 
+[[𓉗]] Hut > [[𒄭]] ḫi > [[𒂍]] ᴴÉ > Αἴ > E in [[Egypt]] = [Hut](hut)-[Ka](Ka)-[Ptah](Ptah)  
+
 [[𒂍]] [[口]] [[𓉐]] [[𓉪]] [[𓉫]] [[𓊀]]  [[𒄭]] huš  
 
-[[𓉗]] Hut > [[𒄭]] ḫi > [[𒂍]] ᴴÉ > Αἴ > E in [[Egypt]] = [Hut](hut)-[Ka](Ka)-[Ptah](Ptah)  
+𒂊 ᵇe ≈ [[by]] ≈ [[beth]]  𓊅  𓉐  𓉔  𒂍 bītu, bētu ቤት bet
+𒂊 ᵏe ≈ kar 𓐍 𓂋 𓉔 *gʰerdʰ* 𑀕𑀭𑁆𑀳 garha गृह gṛha 𑀖𑀭 [[court]] [[house]] 
 
 𔕡 haₓ  
 

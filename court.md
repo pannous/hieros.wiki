@@ -15,6 +15,9 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 
 [[𒆦]] court 𓊖 in 𒆠𒁲𒀠 kiʳdiᵃˡ 𒂦𒆦  bad₃ kisal "courtyard"  
 
+𒂊 	ᵏe  	≈ 𓂋 kar 𓐍 𓂋 | (preposition) near, with, under, by   [[que]] کیه kiye
+𒂊 	ᵏe  	≈ 𓂋 kar 𓐍 𓂋 𓉔 *gʰerdʰ* 𑀕𑀭𑁆𑀳 garha गृह gṛha 𑀖𑀭 [[court]] [[house]] 𒂊 	ᵇe ≈ [[by]] ≈ [[beth]]  𓊅  𓉐  𓉔 𒂍 bītu
+
 𐀐𐀫 𐀯 𐀊    ke-ro-si-ja γερονσία (>γερουσία)        council of elders (‘court, senate’)  
 
 𓐍 𓂋 𓅱 𓀒 𓀐 | enemy | 𓐍 𓏏 𓆑 𓀀 critic κριτικός ≈ judged @ [[court]]  

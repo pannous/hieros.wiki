@@ -1,16 +1,28 @@
 [Dictionary](http://www.sumer.grazhdani.eu/index.php)  
 [CORPUS](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=all#)  
 
+The Sumerian system started as a pictographic writing system suitable for many different languages.
+Only after the invention and normalization to phonetic syllables was it locked in as a specific spoken language.
+
+While the writing system was linear the Sumerian language(s) might not have been (strictly) agglutinative!
+The spoken language likely exhibited fluid morphophonology, cliticization, and prosodic bonding.
+
+Also the boundaries of prepositions and prefixes and post fixes are soft.
+
 Sumerian prepositions
 
 𒊏 	ᵖra 	≈ 𓂋 à  "for, to"  dative
 𒂊 	e  	≈ 𓂋 à  "at, near, up to" locative ≠ 𓏏 𓎡 𓈖 𓂻 [[near]] 
-𒂊 	e  	≈ 𓂋 kar ! 𓐍 𓂋 | (preposition) near, with, under, by 
+𒂊 	ᵏe  	≈ 𓂋 kar ! 𓐍 𓂋 | (preposition) near, with, under, by | <> 𒂊 	ᵇe 
 𒋫 	ta 	≈ [[de]] "from" 		ablative 𓅖 	<>  [[𐀳]] te -θεν then dannen "of, away from a place(ablative)"  [[𓏏]] to, at  
 𒂠 	še₃ 	≈ zu "to, toward" 	terminative     𓐍 𓏏 𓆑 ≈ •šetv
 𒁕 da  	≈ et  "with"  ʷᶥda  	comitative  𓂞 ≈ 𓎛 𓈖 𓂝 •ḫanda ≈ 𓐍 𓏏 𓆑 ḫada𓆑
 𒀀 ã mû ≈ à / en / im 𓅓 "in, into" locative 𓈖 <> 𓅖
 𒁺 GIN ≈ con comme "like, as" equative
+
+[[Akkadian]] prepositions ?
+𒂇 AGA 𒂆 AGA₃ 𒀀𒂵 a-gaʳ achter "after, (be)hind…"  ≈ 
+𒂕 EĜER EĜIR ≈ 𓆱 𓐍 𓏏 aghter after 𓇥 𓂋 𓀜  אחרית ʼachărîyth rear, end #arkatu  
 
 Beautiful Interlingual  
 https://communio-templorum.github.io/cuneiform-text-corpus/#!/etcsl/1.2.1  

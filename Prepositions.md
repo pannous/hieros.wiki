@@ -58,6 +58,18 @@ All related to greek and german '**gar**', see also [Interrogatives](Question)
 𓎛𓈖𓂝 ḫeno ham@Persian   和 hé  河hé=𓈖 还 hái (Chilli con carne etc)  
 
 # Sumerian prepositions
+
+𒊏 	ᵖra 	≈ 𓂋 à  "for, to"  dative
+𒂊 	e  	≈ 𓂋 à  "at, near, up to" locative ≠ 𓏏 𓎡 𓈖 𓂻 [[near]] 
+𒂊 	ᵏe  	≈ 𓂋 kar ! 𓐍 𓂋 | (preposition) near, with, under, by | <> 𒂊 	ᵇe 
+𒋫 	ta 	≈ [[de]] "from" 		ablative 𓅖 	<>  [[𐀳]] te -θεν then dannen "of, away from a place(ablative)"  [[𓏏]] to, at  
+𒂠 	še₃ 	≈ zu "to, toward" 	terminative     𓐍 𓏏 𓆑 ≈ •šetv
+𒁕 da  	≈ et  "with"  ʷᶥda  	comitative  𓂞 ≈ 𓎛 𓈖 𓂝 •ḫanda ≈ 𓐍 𓏏 𓆑 ḫada𓆑
+𒀀 ã mû ≈ à / en / im 𓅓 "in, into" locative 𓈖 <> 𓅖
+𒁺 GIN ≈ con comme "like, as" equative
+
+# Sumero - Akkadian prepositions
+
 𒊭…𒅗 ša…ka zu…gegen genitiv  𒊭 𒈠𒈬𒁕 𒅗 šà mamuda ka "dreaming; im Traum"  𒋚 šà?  
 
 𒅆…𒅗 igi…ka gegen face(ing) + genitiv  𒅆 𒋢𒂵𒇴𒈠 𒅗 igi šúgalamma ka "vor dem Tor"  𒋙?  

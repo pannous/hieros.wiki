@@ -106,3 +106,5 @@ Complete reduction in alphabets
 𐀄 amar 𐀕 ≈ 𓌹 𓂋 ≈ 𒀫 ≈ 𓌻 𓂋 𓂺 𓃓 Amar būru "fighting bull"  
 
 वृषभैः (vṛṣabhaiḥ): with bulls (a metaphor for allies)  
+
+𒊏 	ᵖra 	≈ 𓂋 à  "for, to"  dative 𒋛 ≈ 𓄏 𓄋 •pra [[part]] @ [par](bull)
