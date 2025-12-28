@@ -4,6 +4,8 @@ The Phoenicians were a Semitic-speaking people of somewhat unknown origin who em
 
 According to Homer they came from the Red Sea, thus linking them with [[Punt]].  
 
+SHIP/[[BOAT]]  shâphoina سفينة phønit 般 pan > bo'at  𐇨	SHIP @ pont π 𓈖 / 𓎛 𓃀 𓃀 𓈅 𓈗 𓈘
+
 It is debated whether Phoenicians were actually distinct from the broader group of Semitic-speaking peoples known as Canaanites Φοινίκη peculiar Qvoinikin? 𐤊𐤍𐤏𐤍@Knossos  𒆳𒆠𒈾𒄴𒈾 KUR.ki-na-aḫ-na Kinâḫna Χνᾶ כנען  
 
 knʿ, "to be low, humble, subjugated" "lowlands", in contrast with Aram, which would then mean "highlands"  

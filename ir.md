@@ -13,3 +13,5 @@ eyer [𓁹](𓁹) #iri 𒀀𒅆	er₂ «ir> = fair : = meye' = [[make]] / do
 
 [[𓂡]][[𓂞]] [[𓂦]] yi = to do @ Hausa  
 𒃡	ur₃ "to go along" ≈ 𒃣	ur₁₄  
+
+[Bugün](sun) ne tren var ne otobüs var → Today neither the train nor the bus runs.

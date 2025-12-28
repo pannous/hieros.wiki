@@ -1,9 +1,10 @@
-# Band [[2]] ⇔ [[PAN]]  
+# Band [[2]] ⇔ [[PAN]]
 
 𓄲 𓄳 𓄴 𓄵 𓄶 𓄷 [[pan]]/[[par]]ᵗ/[[band]] ⇔ 𓏲 𓍢 𓍬 wr/wn/wnd  
 
 [𓊹](𓊹) Bander > [banner](https://en.m.wiktionary.org/wiki/banner) 中 ≈ 阝𠂤 ⻕!? ( four pennants )  
 
+pan 蟠  coil; curl
 band  
 Bande 班帮般 [[𓏅]]  
 Bund 班 [[𓏅]] 𓇩  
@@ -17,6 +18,7 @@ bend [[wend]] 𓈄[[𓃀]] ([[turn]],[[PAN]]) 𓆙 ⇔ [m](mb)eand 𓈖
 bond [[wound]] 𓍬 𓏲 𓍢 𓆙  
 bündel 本 bunch  
 bangs 𓃇 pony 𓈖𓃀𓂧𓏏[[𓁸]] ein(ge)bindet:tress  
+
 
 𓇋 𓈖 𓏏 𓍢 | fetter | Band !!! +++ < πέδη pẽdē 𓃀  
 
@@ -86,3 +88,5 @@ penis ?
 𓂬 𓊪 𓋳 |  bandage | punch ≈ bandage  
 𓂣 𓊪 𓋳 |  bandage | 𓅷 𓄿 𓅓 𓍱  
 𓐎 𓏏 𓅱 𓍱 |	mummywrapping | 𓏏 𓅱 𓍱 Tuch ?  
+
+畔 洋 panᵏ bank (of river)

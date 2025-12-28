@@ -2,6 +2,8 @@
 1. faire [𓅨](𓅨)[𓅩](𓅩)  
 2. gir=go [𓅪](𓅪)[𓅫](𓅫) [𓂻](𓂻)  
 
+# faire were war var ∃
+
 𓄤 fair  
 
 [Verbs](Verbs) often have prefix:  
@@ -41,7 +43,7 @@ Ladin: vester [[IST]]
 
 𐤐𐤏𐤋 pan [[faire]] pʿl "do"  
 
-# fait  
+# fait
 
 𒌑𒌌 𒀀𒁉 𒀜𒋫 𒌑𒌌 𒌝𒈪 𒀜𒋾  
 “ul abī atta; ul ummī atti”  
@@ -55,3 +57,6 @@ Ladin: vester [[IST]]
 𒀜𒋾 you (are) (feminine) ⇔ fait faire  
 
 𓆶 𒉿𒂖 piel ⇔ 𒎕 pir in JanVier FeBruar … OctoBer NovemBer DecemBer bēriz faire  
+
+Bugün ne tren var ne otobüs var.
+→ Today neither the train nor the bus runs.

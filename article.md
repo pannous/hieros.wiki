@@ -45,8 +45,16 @@ See [[Pronouns]] and [[Gender]] 𓄿 𓅱 𓅮 𓅭 𓅬
 
 𓏏𓈖 तानि tāni those ⇔ ᵈjene  
 
+# [[bu]]
+
+𓃀 𓍢 𓇩 [abstract](abstract) 𓃀 𓅱 [[𓇩]] Buch marker to turn adjectives into verbs or [nouns](Nouns)  
+
+𓃀 𓍢 𓇩  ⋍ 𓊪 𓅮 𓄿 ⋍ Ⲡ ⲡ ⋍ [[π]]  
+
+[☼](sun) gün => bogün today ( wo Sonne )
+
 -p plural Delokutiv [[who]] 𓊪𓍢 in Elamite  
-sunki-p (sie, die) Könige  
+sunki-p (sie, die) Könige (who)
 
 𓅮 𓅯 may represent Elamite appa/akka [[who]]/[[que]] pair  
 𓊪 𓅮 𓄿 | this, that | Luwian : apa- [IE *ebho-* (that), Hittite, Palaic apa-] ⇔ epi?  

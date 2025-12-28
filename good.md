@@ -140,7 +140,9 @@ good > ğⲉⲩ > εὐ > eu ⇔ yay, joy
 𓃀 𓈖 𓂋 | sweet, pleasant | bener / beiner / biener / GOOD  
 𓃀 𓇜 𓈖 | sweet, pleasant | bien / bon / bene +++  
 
-𓃀 𓅱 𓄤 𓆑 𓂋 beauty  
+𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness | beneficiar 
+
+𓃀 𓅱 𓄤 𓆑 𓂋 beauty  beauty-faire beautifier beautiful 
 𓃀 𓄤 | good | bonito bona bunã bun bom  
 𓃀 𓄤 | good | باهي bāhi  
 𓃀 𓄤 | good | բարի bari добъ́р dobǎ́r до́бры dóbry ⇔ top 𓏏 𓀜 !  

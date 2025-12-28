@@ -209,3 +209,5 @@ Avestan gaēθa- "animal"
 
 𓇋 𓂧 𓂋 𓎩 𓃒 𓏥 | herd of animals | עֵדֶר eder deer 𓂧 𓂋 𓄛 [[taur]] sürü@Turk  
 𓎩 𓂋 𓃒 𓈓 | herd of animals | עדר עֵדֶר eder gather @ Gatter guard goatᵉʳ [[goat]]s  
+
+Pan flute <> 洋脑子 pannaozi pannous

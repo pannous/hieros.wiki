@@ -175,7 +175,7 @@ R ⵕ ⵔ Ra 𓇳 日
 [[𓇳]] RaSul Rays ruz (days) ray ri 日  
 [[𒀭]][[𒊹]] [Aššur](https://en.wikipedia.org/wiki/Ashur_%28god%29) austral astra star vs [Nippur](https://en.wikipedia.org/wiki/Nippur)  
 
-[[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
+[[𒁯]] GUN3 	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
 
 Solar:  
 [[𓇳]]  सौर saur ⇔ star  
@@ -228,7 +228,7 @@ glühen ⇔ 𒌓 LAH
 𒂟 surₓ saram сердал serdal 𒂟 sig₅ işıq შუქი šuki 𒂟 #nûru "light"  
 ☼ sun shine სინათლე sinatle "light"  
 ☼ sol ≈ solas сәуле säule "light"  
-☼ gün ≈ qhana 光 guāng аккон akkon kɛnɛ yeelen ⇔ yellow  
+☼ gün ≈ qhana 光 guāng аккон akkon kɛnɛ yeelen ⇔ yellow  bogün today
 
 𒌓 LAH llum լույս luys light (secondary, not "sun")  
 𒌓 BIR₂ ብርሃን bǝrhān parno হৰ pühor प्रसार prasāra ! ⇔ bright fire burn:  

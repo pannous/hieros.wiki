@@ -8,7 +8,7 @@
 
 𓃀 𓍢 𓇩 be- **being-** -पनि / भाव (bhāva)  
 
-𓃀 𓅱 𓄤 𓆑 𓂋 | good, goodness | beauty  
+𓃀 𓅱 𓄤 𓆑 𓂋 | good , goodness | beneficiar beauty-faire beautifier beautiful beauty 
 
 𓃀 𓅱 | place |  𓌥 𓃀 𓅱 𓏛 𓏥  ḏbꜣwᵐ replacement 𒈭𒄷𒌝	dahᵇhu-um	tahhum  
 

@@ -101,10 +101,12 @@ Also see late [[paleolithic-inventions]]
 * ? Ka: care for the dead … especially in Natufian!  
 * ? Ka: hunter-collectors built up stores for long-term food security  
 * ? Ka: clearing forests as hunting ground (deer love grass)  
-* ? ka: kites, ditches, traps and fences?  
+* ? ka: desert kites, ditches, traps and fences?  
+* ? ka: "holocene" desert kites weirs cells instituationalized organized lines
+* ? food preservation and conservation drying, smoking, fermenting, brewing, etc. , adding honey (for sugar)  
+* ? ka: curing brine pickle salting pickling
 * ? ka: forestry: girdling …
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
-* ? food preservation and conservation Drying, smoking, fermenting, salting, pickling, etc. , adding honey (for sugar)  
 * ? fire => hearth => oven brewery kiln furnace  
 * ? drained tent cities via shoveled ditch trenches => brick and pipe drainage  
 ? bead shells perforated  
