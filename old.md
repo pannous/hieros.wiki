@@ -132,11 +132,13 @@ pure? proto!
 𓇋 𓋴 𓇑 | old | παλιός paliós (excessive reading)  
 
 # [[SENIOR]]
-𓀙   s'r [[sir]] < senior  
+PIE *senom* (acc.) ‘old’ → NS semun7 > 𒄢 sumun > sun 𒉆 SÍN šen ‘old’
+𓀙   s'r [[sir]] < senior    𒉆𒄢  ˢʸnam-sumun   old age 
 𓍿 𓈖 𓇋 𓀘 | old man | << senior consul?  
 𓏏 𓈖 𓇋 𓀘 old age, tenor > senior  
 𓍲 𓈖 𓏌 𓏲 𓏏 𓀘 𓀀 𓏥 ≈ Senioren :  
 𓍲 𓈖 𓏌 𓅱 𓏏 𓀭 𓏪 | entourage | Senatoren ⇔ 𒂗  
+
 
 𓊃 𓂝 𓎛 𓋩 𓏛||be noble  
 

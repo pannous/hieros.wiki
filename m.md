@@ -1,4 +1,4 @@
-𓅓 [[𒄷]] mušen Musen 󲎘 ma 𝈤   
+𓅓 [[𒄷]] mušen Musen 󲎘 ma 𝈤   ṃ ḿ ṁ m̥
 [[𓅓]] [[𓆲]] 𓅱 ?  
 [[𓐝]] #M ≈ ⵎ M @ Berber  
 [[𓐝]] #M imper… mǣre mere (border, part)  

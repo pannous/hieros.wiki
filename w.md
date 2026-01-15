@@ -1,4 +1,4 @@
-𓅱 𓏲 [[𐀸]] 𒌋 𒑱 𒉼 ω 𒉿 •wm Ω 𓍶  
+𓅱 𓏲 𓍢 [[𐀸]] 𒌋 𒑱 𒉼 ω 𒉿 •wm Ω 𓍶  
 
 [[𓅱]] [[𓍢]] [𓏲](𓏲) •wound 'و' **wa** in arabic is 'und' in German.  
 

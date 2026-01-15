@@ -49,3 +49,6 @@ Earth:
 𓀸 𓄿 𓅱 𓏏 𓂡 𓏥 | Moon God | 🌑 Geo saint Georg Gerd Gert ?  
 𓀸 𓄿 𓅱 𓏏 𓂡 𓏥 | guard, ward | ᵍw.ar.w.d ⇔ Geo ?  
 𓀸 𓂻 | await | wart- ^^ watch  
+
+# Earth goddess
+[[God]] ≈ Geo Gaia in  *ĝʰdʰōm dluk-ú- ‘the sweet earth’ 𒂷𒉐𒄭𒌋 g̃a2-tum3-dug3(u) mother goddess of Lagash

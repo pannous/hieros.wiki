@@ -95,3 +95,6 @@ garnek ⇔ garen
 ποτήρ Bottich π𓎡 ?  
 
 𓃀 𓈞 𓏏 𓎸 | beer vessel | 𓃀𓈞beer… bründ ⇔ brand-wein pot  
+
+𓃀 𓈞 𓏏 𓎸 | pot | *peh3-tlo-m ‘drinking vessel’ > Eu. *poh3-tlo-m → *mudlum > mudla
+~ madla ~ madlu3 ‘drinking vessel; basket ’

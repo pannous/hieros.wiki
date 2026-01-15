@@ -1,12 +1,16 @@
-# wirk force ≈ vir ⇔ [[fire]]  
+# wirk werk force ≈ vir ⇔ [[fire]] [[war]]
 
 warring warrior class  
 
 𐛧 𐙇𐘾	KA [[guerre]] ⇔ [[vir]]  
 
-𒆜 𒄒 𒆙 𒉫 𒌩 力 lìrum •l'virum "force" ( KASKAL GIŠ%GIŠ KAL%KAL Kraft )  
+𒀴 ᵛÈR ᵛÌR [[vir]] #wardum "man" 
+
+𒇽 -er reverse suffix 𒇽 ᵃLÚ ᵉLU₂ ᵛÌRᵘ  
 
 𒌷 ᵛURU [[vir]] 𒍇𒊒 u₁₈-ru 𒋀𒀊 uru₁₅ 𒂗 urunₓ wehrhaft viral "exalted; strong"  
+
+𒆜 𒄒 𒆙 𒉫 𒌩 力 lìrum •l'virum "force" ( KASKAL GIŠ%GIŠ KAL%KAL Kraft )  
 
 [[𓋹]] pro > [[vir]] bio vita ⇔ wind  
 
@@ -18,7 +22,7 @@ wir ⋍ [[man]] ⇔ wǒ:[mén](min)  我门
 
 𒇽 LÚ = awīlum "man"  
 
-# Hapiru Hebrew  
+# Hapiru Hebrew
 𒄩𒉿𒊑 ḫāwirī ϩⲁⲓ ϩⲉⲓ (first) husband, man  ⇔ sir  
 𒀀𒉿𒇻 a-wi-raᵐ vir "man" ( 𒇻 ram > Lamm 𓃝 	> 𓃙  p-r )  
 𒀀𒉿𒈝 a-wi-rum  𒈝 •RUM > LUM  

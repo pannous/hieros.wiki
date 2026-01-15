@@ -4,6 +4,8 @@ Human race 人 Adam 𐀪 ris 𓂋 𓍿 𓀀
 
 Humans < Romans 𓂋 𓅓 𓍿 𓀀 | humans  | 𐦾  RMT @ Meroitic
 
+𓂋 𓅓 𓍿 𓀀 ≈ * u̯i(h)-ró-m ‘man; slave’ → ES erum ‘(male) slave; servant.’ 𒀴 ir3 ~ 𒀵 ir11 [[er]] 𓀂 𓀁
+
 ⲣⲁⲙⲁⲟ ↔ ⲣⲱⲙⲓ    rich man
 ⲣⲁⲙⲁⲟⲓ ↔ ⲣⲱⲙⲓ   rich men
 ⲣⲁⲙⲁⲱⲓ ↔ ⲣⲱⲙⲓ   rich men

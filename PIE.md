@@ -22,6 +22,13 @@ Here this theory is extended in that 'Proto-Indo-Europeans' did not stop at the 
 
 Genetic studies revolutionize the fields of history and archaeology. While at the end of last century big migration theories (Völkerwanderungen) came largely out of vogue, thanks to modern DNA sequencing techniques, we now know that indeed Neolithic and Chalcolithic founding populations often almost completely replaced their Mesolithic anchestors. An interesting hotspot was around the Black Sea, where the last big replacement wave arose.  
 
+Proponents of PIE south of the Caucasus:
+• Gordon Whittaker - Georg-August-Universität Göttingen ( Eupratic linguist)
+• Tamaz V. Gamkrelidze & Vyacheslav V. Ivanov (old Armenian hypothesis)
+• Wang et al. (population geneticists) 
+• David Reich (geneticist)
+
+
 ![](https://natgeoeducationblog.files.wordpress.com/2015/12/world_map_of_y-dna_haplogroups.png)  
 
 [Haplogroup ABC](https://natgeoeducationblog.files.wordpress.com/2015/12/world_map_of_y-dna_haplogroups.png)  

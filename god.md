@@ -67,7 +67,7 @@ beg ("master" or "leader") @ Uzbek ⇔ boss
 good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬🇷 good (f)  
 ⲉⲩⲁⲍⲍⲉⲗⲓⲁ        🇬🇷 f. good tidings, the gospel < godspell  
 
-# Lord  
+# Lord
 
 𓎟 ≈ 𓋞 ≈ Nabu / 𒈾𒀊𒅕 napir "god" 𒀭 in Elamite!  
 𓎟 ≈ 𓇹 @ 𜎂𜎯𜒋    𒈾𒎕    napir "moon" / "god"  𒀭𒌗  𓇺  
@@ -77,7 +77,7 @@ good < agade ⲁⲕⲁⲑⲟⲥ ⲁⲍⲁⲑⲏ ↔ ⲁⲍⲁⲑⲟⲥ   🇬�
 𒌓 ≈ 𒑊𒁹 UTᵒⁿ 𓇋 𓏏 𓈖 [[𓇳]] υθν [[天]] tiān [[2]] ΘΩΝ θων θυν > 𐤏υν > [[sun]]  
 𒌓 ≈ 𒑊𒁹 UTᵒⁿ 天 tiān ti[[tan]] 帝 Dì 𐀪 [[don]] deon theon [[god]]  *dʰeyh₂-* "to see, to perceive"  
 
-# [[Mars]] as main god and title  
+# [[Mars]] as main god and title
 
 [[King]]s as humans and gods:  
 A40 …	𓀭 𓀮 𓀯 𓀰 𓀱 𓀲 𓀳 𓀴 𓀵 𓀶 𓀷 𓀸 𓀹 𓀺 𓀻 𓀼 𓀽 𓁚  
@@ -186,7 +186,7 @@ A55	𓁀			mummy on bed
 𓊹 𓈖 ≈ 𒉌𒉌 ì.lí ili ilī 𒀭 "gods" 𒉌𒉌 NIᵗʳ 𓇷 𓏏 𓊹 𓊹 𓊹 𓀭 𓏪 Ennead < 𓇸  
 
 
-# Zar  
+# Zar
 𓊃 𓂝 𓎛 𓋩 𓏛 | noble |  
 𓊃 𓂝 𓎛 𓀭 | noble |  
 𓊃 𓂝 𓎛 𓃶 𓀽 | noble |  
@@ -211,3 +211,7 @@ Tarḫunz Tarḫunt- Tarḫunna (weather) [[god]] @ [[Anatolian]]
     colossal, giant, gigantic, titanic, tremendous, huge  
 
 [[day]]     dives   dyes    devo!   🗸🗸  рӯз     দিন din  
+
+# Earth goddess
+God ≈ [[Geo]] Gaia in  *ĝʰdʰōm dluk-ú- ‘the sweet earth’ 𒂷𒉐𒄭𒌋 g̃a2-tum3-dug3(u) mother goddess of Lagash’
+God ≈ Good /Sweet ᵍatum 𒁺𒄘 du-gu2 ~ ku7 > 𒆯𒁺 du-ug ~ 𒊌𒁺 du-k(a) > 𒅗𒁺𒌑 du-u2.
