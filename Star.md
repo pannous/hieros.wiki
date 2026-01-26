@@ -1,5 +1,5 @@
 𒀭 𓇼 𓇻 𓇽 󴁾 󴁿 󴂀 󴂁 󴂂 󴂃 󴂄 󴂅 󴂆 󴂇 󴃯 󴃰 󴃱 󴃲 󴃳 󴃴  
-𓋴 𓃀 𓇼 𓏤  
+𓋴 𓃀 𓇼 𓏤   per aspera ad astra
 [𓅆](𓅆)  
 [[𓅩]]  
 [[𓇼]] ⲥⲓⲟⲩ siouʳ < svor < 𓋴 𓃀 𓇼  
@@ -13,8 +13,10 @@
 [[𒀯]] MUL multiple 3 stars (𒀯mul-triple/𒀯mul-tuple)  
 [[𒋼]] mul₂  
 [[𒌌]] mul₄  
-[[𒁯]] •Star DAR/TAR: 𒌋[[𒁯]] Venus:[[Ishtar]] [[Gyne]]:GÙN/gunû  
+[[𒁯]] ˢDAR/TAR •Star : 𒌋[[𒁯]] Venus:[[Ishtar]] [[Gyne]]:GÙN/gunû  
 [[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 star ⇔ [[sun]]  
+[[𒁯]] GUN3	gün 𓎼 𓈖 𓄡 𓏏 𓇼 "star" genistar gemini Gestirn concert <<<  
+
 4 cardinal directions  
 4 [[side]]s sidere sīdus “star; constellation” ⇔ [[set]] [[sit]] [[steh]] Stunden  
 sidereal (of or relating to the stars)  

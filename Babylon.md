@@ -1,4 +1,4 @@
-# Babylon  
+# Babylon
 
 𓃀 𓃀 𓂋 𓏤 𓈉 Babylon Babarion Barbar/Baba.land 𓈉  
 
@@ -13,11 +13,11 @@
 
 𒁮𒀭𒊏 	dam an-ra "the wife of An"  
 
-# alternative readings:  
-𒆍𒀭𒊏𒆠  káʳᵗ Anra.ki® vs 𓊖 Ankara [[kar]] Inri  𓐍 𓏏 𓅓 𓉐 gate  
-𒆍𒀭𒊏𒆠 Bāb.Iran "Gate to Iran/Elam"  
-𒆍𒀭𒊏𒆠 Bāb𒀭raⁿ  𒊏 ra /raḫ/ rap “to hit” ⇔ 𓅆 𒀀𒊑𒁍 a-ri-bu Rabe rabi rabû "big gate"  
-𒆍𒀭𒊏𒆠 Bāb𒀭raᶥⁿ ⇔ Bahrain ?  
+# alternative readings:
+𒆳𒆍𒀭𒊏𒆠  káʳᵗ AnRa.ki® vs 𓊖 Ankara [[kar]] Inri  𓐍 𓏏 𓅓 𓉐 gate 𓄚 inner?
+𒆳𒆍𒀭𒊏𒆠 KUR káʳ Bāb.Iran "Gate to Iran/Elam"  
+𒆳𒆍𒀭𒊏𒆠 Bāb𒀭raⁿ  𒊏 ra /raḫ/ rap “to hit” ⇔ 𓅆 𒀀𒊑𒁍 a-ri-bu Rabe rabi rabû "big gate"  
+𒆳𒆍𒀭𒊏𒆠 Bāb𒀭raᶥⁿ ⇔ Bahrain ?  
 
 𒀭𒊏 Dingir.ra ⇔ 天 Tengri "God"  ≈ Kar.Tungria ?  
 
@@ -25,7 +25,7 @@
 
 𒋗𒀭𒈾𒆠 Šuanna ≠ Susanna Susa !?!  
 
-# Byblos  
+# Byblos
 
 𒂦𒁾𒉄𒆠 bad3-tibira > Παντιβίβλος Pantibiblos ≠ Biblos by the river ≠ جُبَيْل Jebeil Byblos by the sea  
 

@@ -1,3 +1,5 @@
+Old Chinese => see [[oracle]] bone script
+
 The spread of the neolithic revolution is still covered in some mist and myths.  
 
 The later spread of the horse, chariot and metallurgy from late [[Afanasievo]] cultures is much better understood.  
@@ -41,6 +43,8 @@ The bronze kings fully arrived about 2300 BC in Shaanxi, when they built the exc
 
 The [Oxus](Oxus) civilization '[Anau seal](http://www.sino-platonic.org/complete/spp124_anau_niya_seals.pdf)' has five markings which are very similar to Chinese "small seal" characters  
 ![image](https://user-images.githubusercontent.com/516118/58876149-c3e43f80-86bc-11e9-979d-9fe852972037.png)  
+
+[[oracle]] bone script
 
 As isolated as the Anau seal are the caucasian [Xiaohe mummies](https://en.m.wikipedia.org/wiki/Xiaohe_Cemetery)  
 ![](https://static.wikia.nocookie.net/mummipedia/images/d/dd/Xiaoche.jpg/revision/latest/scale-to-width-down/210?cb=20150605001259)  

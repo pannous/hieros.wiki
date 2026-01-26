@@ -1,5 +1,6 @@
 # middle me.[[teil]]  
 
+ⲙⲏϯ middle
 𓏶 𓅓 𓏏 a'mid amid midst  
 𓏶 𓅓 𓏮 𓏏 𓏲 inmitten, in the midst of  
 𓇋 𓏶 𓏏 𓅱 | between, in the midst of  
@@ -41,3 +42,6 @@
 
 
 𓐍 𓃀 𓊃 𓏏 𓄢 | tail | חצץ châptsats ⇔ cut חצות middle  
+
+# mw
+ⲙⲏϯ middle  وَسَط wasaṭ ᵐwastani @ 

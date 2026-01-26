@@ -12,10 +12,11 @@
 NU17	[[𓉈]]	seventeenth nome 𓉈 Input Inpu (Anpu), God Anubis! 	Saka (Cynopolis) 	El Qais  
 
 
-[[𒌨]]𒌆 HuTu ⋍ Hund  
+[[𒌨]]𒌆 HuTu ⋍ Hund Hunta hunter
 [[𒌨]]𒌆 TÚG ⋍ dog 𓃡  
 
-𓃡 dogger doǧr 𓂧𓂋𓄛 Tier!  
+𓃡 dogger doǧr 𓂧𓂋𓄛 [[Tier]]  
+𓃡  大犬 da-quǎn *d-kʷəj-n* “(big) dog(s)” @ Sino-Tibetan  狗 OC koːʔ  ཁྱི khyi ခွေး hkwe:
 𓃡 "animal" 𒆲;𒆪𒌦	kun; ku-un •kwn > хайуан ḥēwān ḥayawān canavar կենդանի kendani kɛntʰɑˈni Ⲱⲱⲟⲛ гынник gynnik জানোয়ার janoẏar 
 
 𓃹 𓈖 𓃀 𓃢 •Cuon alpinus "white dog" ⇔ 𓃹 𓈖 cunīculus κόνικλος kóniklos „kleiner Kuon“ 犬  
@@ -32,8 +33,16 @@ NU17	[[𓉈]]	seventeenth nome 𓉈 Input Inpu (Anpu), God Anubis! 	Saka (Cynopo
 ≈  
 𓃹 𓈖 𓈙 𓍄 чана çana ≈ canis  𓄊 ≈ 𓍄  
 𓃹 𓈖 𓈙 𓍄 Hunte •cunse  矿车 kuàngchē ⇔ 犬 quǎn [[𓃡]] κύon 𓃹𓈖𓈙𓄛 [[jackal]]  
-𓃹 𓈖 𓈙 𓍄 #wšnč санки sanki sáňky@Czech,Chechen сань Proto-Slavic *sanь. + Tatar / Turkmen  
+𓃹 𓈖 𓈙 𓍄 #wšnč санки sanki sáňky@Czech,Chechen сань Proto-Slavic *sanь.* + Tatar / Turkmen  
 𓃹 𓈖 𓈙 𓍄 սահնակ sahnak 𓃹 (썰매 sseolmae sledge מִזְחֶלֶת [mi](ma)zhelet) шейни́чка šejníčka >  
 
-
+# black dog
+玄 xuán ≈  黑 in 默 mute me̍t <> mok moor black blackamoor ?
 狸 tatake or tatage raccoon dog  
+# dark dog
+大犬 da-quǎn *d-kʷəj-n* “(big) dog(s)” @ Sino-Tibetan  狗 OC koːʔ  ཁྱི khyi ခွေး hkwe: 
+<> 𒈪 ku₁₀-ku₁₀;kukku₅ 𓎡𓎡𓇰 𒈪 kako 𓐍𓐍
+𒁱	dara₄ 𒌓𒁺𒊒   𒁯 DAR 𒁯 GUN3 
+# speckled dog
+𓇼 ≈ 大 in  𓋴 𓃀 𓇼 𓏤 ? zodiac ? 𒀯𒅊	mul-sig₇	mulsig	darkness
+
