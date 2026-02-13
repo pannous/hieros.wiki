@@ -463,7 +463,7 @@ OP
 𐀡	po pho who pfote 𐀡 SP! : ‘so‘ 𐀰 cheiro  
 𐀢	pu Pute/Pudel/aPu:Bull 勿!wù 𓅡?  
 𐁇	PTe 𓉐  
-𐀷	PO  𓉐 Pforte 	WA:wool 𐀷 palace wanax<Phønix  
+𐀷	PO  𓉐 Pforte 	WA:wool 𐀷 palace wanax < Phønix  
 𐀣	pa2 bi:2 vs Q 𐀒  
 𐀄	u Sy < Super pfou! Pheather!? vs 𐀕 me Mäh≠Muh  ?𓇒 𓇓  
 
@@ -509,7 +509,7 @@ S
 
 T  
 𐀲		ta 𓍿 ⇔ Tier!  𐎣 KA 𓂓 C 𒄑  
-𐀫		*RT! <Heart<KReutz Z𐀿 𐁊	RO2 𐀶tu < σταυρός *star* coeuross ξύλον κράζ:shriek 𓅆  
+𐀫		*RT! < Heart < KReutz Z𐀿 𐁊	RO2 𐀶tu < σταυρός *star* coeuross ξύλον κράζ:shriek 𓅆  
 𐀵		to2 TT th Terminal T 𐀯𐀵 sWheat 𓆱𓇛𓇜!  𓃀𓈖𓇋𓏏𓇜𓏛 benith⇨VENUS  
 𐀯		𓇓 Swheat seed Θ sth PS	Crete 𓎡𓆑𓍘 𓅱𓈉   𐃏𐃌𐃍 QaPuTi* KFTi ⋍ CRETE!! ⇨ coaST  
 𐀳		te3 mutTer/docTor -Tian -Cian Zoon ⲥⲏⲓⲛⲓ 𓆣𓄜𓄛𓄝𓊑  𐀳𐀃𐀂 Theon: Devine Gods  
@@ -658,7 +658,7 @@ Unknown / doubtful:
 𐁇	*62*  
 𐁆	phu ⋍ psi !  
 𐁆	*29*  
-𐁈	rya  row<ruder?  
+𐁈	rya  row < ruder?  
 𐁈	*76*  
 𐁉	rai 𓇳𓆣 scarai!?  
 𐁉	*33*  

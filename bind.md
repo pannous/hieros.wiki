@@ -1,10 +1,12 @@
-# bind  => [[band]]  wend  
+# bind  => [[band]]  wend
 
 𔐠 bind bi'hand #LIGARE  
 
 [[𓇦]] ⇔ 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 korb zerr tear  
 
 [[𓃀]] bind 󳠊 ⇔ to tie  баттын battyn  
+
+𓊹𓏏𓂋𓏲𓆱 πⲛⲟⲩϯ panji بنديرة bandēra **banner** [banner](https://en.m.wiktionary.org/wiki/banner) [Bander](Bund) 󴔿 bind ⇔ 𓊾 󴔽  
 
 bi-ri-tu  
 𒁉𒊑𒌅  
@@ -71,9 +73,9 @@ bind ⇔ [[cord]]
 𒋆𒌅 rik-tu ⋍ right ⇔ writ?  
 𒋆𒌅 	will  
 
-# other notable roots  
+# other notable roots
 
-## rig [[𓌗]]  
+## rig [[𓌗]]
 𒋆𒋢 	rik-su rigging PIE √reyg- “to bind”  
 𒋆𒋢 	binding, bond, knot  
 
@@ -94,7 +96,7 @@ bind ⇔ [[cord]]
 𒇲;𒆷;𒇳 la₂;la;lal₂ la  to bind, binding  lotu lidh lier ligi lligar ligāre PIE √leyǵ “to bind” رَبَطَ rabaṭa ⇔ lasso  lligar ≈ nugar ⇔ yoke! <++  
 
 
-## zurren  
+## zurren
 zurgi ზურგი = [[back]] zurück #sꜣrꜣq sark@Tocharian > ʃark  ⇔ 𓋴𓐠𓂋 Rück:Grat  
 zurig ⇔ √ר־כ־ב r-c-b rück-up  
 𓌗 rig rigga ⇔ ligare (bind) ⇔ [[ride]]  

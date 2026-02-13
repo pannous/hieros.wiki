@@ -11,6 +11,7 @@
 തോ t̪o  
 𓂧 χειρό < dast  
 𐊢  CARIAN LETTER D  
+󲏛 󲎽 󲎼 󲎺 󲏢 󲏣
 
 𓄜 తోలు tōlu 𓄛  தோல் (tōl)  തൊലി (/t̪oli/), തോല് (/t̪oːlɨ̆/) (hide), തോൽ (/t̪oːl/) (hide)  
 

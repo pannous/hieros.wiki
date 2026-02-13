@@ -17,9 +17,9 @@ Unsorted:
 󲀀 󲀁 󲀂 󲀃 󲀄 󲀅 󲀆 󲀇 󲀈 󲀉 󲀊 󲀋 󲀌 󲀍 󲀎 󲀏 󲀐 󲀑 󲀒 󲀓 󲀔 󲀕 󲀖 󲀗 󲀘 󲀙 󲀚 󲀛 󲀜 󲀝 󲀞 󲀟 󲀠 󲀡 󲀢 󲀣 󲀤 󲀥 󲀦 󲀧 󲀨 󲀩 󲀪 󲀫 󲀬 󲀭 󲀮 󲀯 󲀰 󲀱 󲀲 󲀳 󲀴 󲀵 󲀶 󲀷 󲀸 󲀹 󲀺 󲀻 󲀼 󲀽 󲀾 󲀿 󲁀 󲁁 󲁂 󲁃 󲁄 󲁅 󲁆 󲁇 󲁈 󲁉 󲁊 󲁋 󲁌 󲁍 󲁎 󲁏 󲁐 󲁑 󲁒 󲁓 󲁔 󲁕 󲁖 󲁗 󲁘 󲁙 󲁚 󲁛 󲁜 󲁝 󲁞 󲁟 󲁠 󲁡 󲁢 󲁣 󲁤 󲁥 󲁦 󲁧 󲁨 󲁩 󲁪 󲁫 󲁬 󲁭 󲁮 󲁯 󲁰 󲁱 󲁲 󲁳 󲁴 󲁵 󲁶 󲁷 󲁸 󲁹 󲁺 󲁻 󲁼 󲁽 󲁾 󲁿 󲂀 󲂁 󲂂 󲂃 󲂄 󲂅 󲂆 󲂇 󲂈 󲂉 󲂊 󲂋 󲂌 󲂍 󲂎 󲂏 󲂐 󲂑 󲂒 󲂓 󲂔 󲂕 󲂖 󲂗 󲂘 󲂙 󲂚 󲂛 󲂜 󲂝 󲂞 󲂟 󲂠 󲂡 󲂢 󲂣 󲂤 󲂥 󲂦 󲂧 󲂨 󲂩 󲂪 󲂫 󲂬 󲂭 󲂮 󲂯 󲂰 󲂱 󲂲 󲂳 󲂴 󲂵 󲂶 󲂷 󲂸 󲂹 󲂺 󲂻 󲂼 󲂽 󲂾 󲂿 󲃀 󲃁 󲃂 󲃃 󲃄 󲃅 󲃆 󲃇 󲃈 󲃉 󲃊 󲃋 󲃌 󲃍 󲃎 󲃏 󲃐 󲃑 󲃒 󲃓 󲃔 󲃕 󲃖 󲃗 󲃘 󲃙 󲃚 󲃛 󲃜 󲃝 󲃞 󲃟 󲃠 󲃡 󲃢 󲃣 󲃤 󲃥 󲃦 󲃧 󲃨 󲃩 󲃪 󲃫 󲃬 󲃭 󲃮 󲃯 󲃰 󲃱 󲃲 󲃳 󲃴 󲃵 󲃶 󲃷 󲃸 󲃹 󲃺 󲃻 󲃼 󲃽 󲃾 󲃿 󲄀 󲄁 󲄂 󲄃 󲄄 󲄅 󲄆 󲄇 󲄈 󲄉 󲄊 󲄋 󲄌 󲄍 󲄎 󲄏 󲄐 󲄑 󲄒 󲄓 󲄔 󲄕 󲄖 󲄗 󲄘 󲄙 󲄚 󲄛 󲄜 󲄝 󲄞 󲄟 󲄠 󲄡 󲄢 󲄣 󲄤 󲄥 󲄦 󲄧 󲄨 󲄩 󲄪 󲄫 󲄬 󲄭 󲄮 󲄯 󲄰 󲄱 󲄲 󲄳 󲄴 󲄵 󲄶 󲄷 󲄸 󲄹 󲄺 󲄻 󲄼 󲄽 󲄾 󲄿 󲅀 󲅁 󲅂 󲅃 󲅄 󲅅 󲅆 󲅇 󲅈 󲅉 󲅊 󲅋 󲅌 󲅍 󲅎 󲅏 󲅐 󲅑 󲅒 󲅓 󲅔 󲅕 󲅖 󲅗 󲅘 󲅙 󲅚 󲅛 󲅜 󲅝 󲅞 󲅟 󲅠 󲅡 󲅢 󲅣 󲅤 󲅥 󲅦 󲅧 󲅨 󲅩 󲅪 󲅫 󲅬 󲅭 󲅮 󲅯 󲅰 󲅱 󲅲 󲅳 󲅴 󲅵 󲅶 󲅷 󲅸 󲅹 󲅺 󲅻 󲅼 󲅽 󲅾 󲅿 󲆀 󲆁 󲆂 󲆃 󲆄 󲆅 󲆆 󲆇 󲆈 󲆉 󲆊 󲆋 󲆌 󲆍 󲆎 󲆏 󲆐 󲆑 󲆒 󲆓 󲆔 󲆕 󲆖 󲆗 󲆘 󲆙 󲆚 󲆛 󲆜 󲆝 󲆞 󲆟 󲆠 󲆡 󲆢 󲆣 󲆤 󲆥 󲆦 󲆧 󲆨 󲆩 󲆪 󲆫 󲆬 󲆭 󲆮 󲆯 󲆰 󲆱 󲆲 󲆳 󲆴 󲆵 󲆶 󲆷 󲆸 󲆹 󲆺 󲆻 󲆼 󲆽 󲆾 󲆿 󲇀 󲇁 󲇂 󲇃 󲇄 󲇅 󲇆 󲇇 󲇈 󲇉 󲇊 󲇋 󲇌 󲇍 󲇎 󲇏 󲇐 󲇑 󲇒 󲇓 󲇔 󲇕 󲇖 󲇗 󲇘 󲇙 󲇚 󲇛 󲇜 󲇝 󲇞 󲇟 󲇠 󲇡 󲇢 󲇣 󲇤 󲇥 󲇦 󲇧 󲇨 󲇩 󲇪 󲇫 󲇬 󲇭 󲇮 󲇯 󲇰 󲇱 󲇲 󲇳 󲇴 󲇵 󲇶 󲇷 󲇸 󲇹 󲇺 󲇻 󲇼 󲇽 󲇾 󲇿 󲈀 󲈁 󲈂 󲈃 󲈄 󲈅 󲈆 󲈇 󲈈 󲈉 󲈊 󲈋 󲈌 󲈍 󲈎 󲈏 󲈐 󲈑 󲈒 󲈓 󲈔 󲈕 󲈖 󲈗 󲈘 󲈙 󲈚 󲈛 󲈜 󲈝 󲈞 󲈟 󲈠 󲈡 󲈢 󲈣 󲈤 󲈥 󲈦 󲈧 󲈨 󲈩 󲈪 󲈫 󲈬 󲈭 󲈮 󲈯 󲈰 󲈱 󲈲 󲈳 󲈴 󲈵 󲈶 󲈷 󲈸 󲈹 󲈺 󲈻 󲈼 󲈽 󲈾 󲈿 󲉀 󲉁 󲉂 󲉃 󲉄 󲉅 󲉆 󲉇 󲉈 󲉉 󲉊 󲉋 󲉌 󲉍 󲉎 󲉏 󲉐 󲉑 󲉒 󲉓 󲉔 󲉕 󲉖 󲉗 󲉘 󲉙 󲉚 󲉛 󲉜 󲉝 󲉞 󲉟 󲉠 󲉡 󲉢 󲉣 󲉤 󲉥 󲉦 󲉧 󲉨 󲉩 󲉪 󲉫 󲉬 󲉭 󲉮 󲉯 󲉰 󲉱 󲉲 󲉳 󲉴 󲉵 󲉶 󲉷 󲉸 󲉹 󲉺 󲉻 󲉼 󲉽 󲉾 󲉿 󲊀 󲊁 󲊂 󲊃 󲊄 󲊅 󲊆 󲊇 󲊈 󲊉 󲊊 󲊋 󲊌 󲊍 󲊎 󲊏 󲊐 󲊑 󲊒 󲊓 󲊔 󲊕 󲊖 󲊗 󲊘 󲊙 󲊚 󲊛 󲊜 󲊝 󲊞 󲊟 󲊠 󲊡 󲊢 󲊣 󲊤 󲊥 󲊦 󲊧 󲊨 󲊩 󲊪 󲊫 󲊬 󲊭 󲊮 󲊯 󲊰 󲊱 󲊲 󲊳 󲊴 󲊵 󲊶 󲊷 󲊸 󲊹 󲊺 󲊻 󲊼 󲊽 󲊾 󲊿 󲋀 󲋁 󲋂 󲋃 󲋄 󲋅 󲋆 󲋇 󲋈 󲋉 󲋊 󲋋 󲋌 󲋍 󲋎 󲋏 󲋐 󲋑 󲋒 󲋓 󲋔 󲋕 󲋖 󲋗 󲋘 󲋙 󲋚 󲋛 󲋜 󲋝 󲋞 󲋟 󲋠 󲋡 󲋢 󲋣 󲋤 󲋥 󲋦 󲋧 󲋨 󲋩 󲋪 󲋫 󲋬 󲋭 󲋮 󲋯 󲋰 󲋱 󲋲 󲋳 󲋴 󲋵 󲋶 󲋷 󲋸 󲋹 󲋺 󲋻 󲋼 󲋽 󲋾 󲋿 󲌀 󲌁 󲌂 󲌃 󲌄 󲌅 󲌆 󲌇 󲌈 󲌉 󲌊 󲌋 󲌌 󲌍 󲌎 󲌏 󲌐 󲌑 󲌒 󲌓 󲌔 󲌕 󲌖 󲌗 󲌘 󲌙 󲌚 󲌛 󲌜 󲌝 󲌞 󲌟 󲌠 󲌡 󲌢 󲌣 󲌤 󲌥 󲌦 󲌧 󲌨 󲌩 󲌪 󲌫 󲌬 󲌭 󲌮 󲌯 󲌰 󲌱 󲌲 󲌳 󲌴 󲌵 󲌶 󲌷 󲌸 󲌹 󲌺 󲌻 󲌼 󲌽 󲌾 󲌿 󲍀 󲍁 󲍂 󲍃 󲍄 󲍅 󲍆 󲍇 󲍈 󲍉 󲍊 󲍋 󲍌 󲍍 󲍎 󲍏 󲍐 󲍑 󲍒 󲍓 󲍔 󲍕 󲍖 󲍗 󲍘 󲍙 󲍚 󲍛 󲍜 󲍝 󲍞 󲍟 󲍠 󲍡 󲍢 󲍣 󲍤 󲍥 󲍦 󲍧 󲍨 󲍩 󲍪 󲍫 󲍬 󲍭 󲍮 󲍯 󲍰 󲍱 󲍲 󲍳 󲍴 󲍵 󲍶 󲍷 󲍸 󲍹 󲍺 󲍻 󲍼 󲍽 󲍾 󲍿 󲎀 󲎁 󲎂 󲎃 󲎄 󲎅 󲎆 󲎇 󲎈 󲎉 󲎊 󲎋 󲎌 󲎍 󲎎 󲎏 󲎐 󲎑 󲎒 󲎓 󲎔 󲎕 󲎖 󲎗 󲎘 󲎙 󲎚 󲎛 󲎜 󲎝 󲎞 󲎟 󲎠 󲎡 󲎢 󲎣 󲎤 󲎥 󲎦 󲎧 󲎨 󲎩 󲎪 󲎫 󲎬 󲎭 󲎮 󲎯 󲎰 󲎱 󲎲 󲎳 󲎴 󲎵 󲎶 󲎷 󲎸 󲎹 󲎺 󲎻 󲎼 󲎽 󲎾 󲎿 󲏀 󲏁 󲏂 󲏃 󲏄 󲏅 󲏆 󲏇 󲏈 󲏉 󲏊 󲏋 󲏌 󲏍 󲏎 󲏏 󲏐 󲏑 󲏒 󲏓 󲏔 󲏕 󲏖 󲏗 󲏘 󲏙 󲏚 󲏛 󲏜 󲏝 󲏞 󲏟 󲏠 󲏡 󲏢 󲏣 󲏤 󲏥 󲏦 󲏧 󲏨 󲏩 󲏪 󲏫 󲏬 󲏭 󲏮 󲏯 󲏰 󲏱 󲏲 󲏳 󲏴 󲏵 󲏶 󲏷 󲏸 󲏹 󲏺  
 
 
-Syllabary Linear-A:					 Linear-B :  
-A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O 𐘉 U  𐙆		a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u 𐃂  
-D- 𐘀 DA 𐘦 DE 𐘆 DI 𐚋•DO  𐚩 •DU₂	d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
+Syllabary Linear-A:					 Linear-B (tab 8) :  
+A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O 𐘉 U  𐙆			a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u 𐃂  
+D- 𐘀 DA 𐘦 DE 𐘆 DI 𐚋•DO  𐚩 •DU₂		d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 J- 𐘱 JA 𐘧 JE 𐙎 •JI 𐙽•JO 𐙏•JU		j- 𐀊 ja 𐀋 je 𐀍 jo 𐀎 ju  
 K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU		k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
 M- 𐙁 MA 𐘋 ME 𐘒 MI 𐙗•MO 𐘕 MU		m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
@@ -29,12 +29,29 @@ Q- 𐘌 QA 𐘿 QE 𐘏 QI 𐙴 •QO / QU		q- 𐀣 qa 𐀤 qe 𐀥 qi 𐀦 qo �
 R- 𐘴 RA 𐘙 RE 𐚌•RI 𐝁𐘁 RO 𐘘 RU		r- 𐀨 ra 𐀩 re 𐀪 ri 𐀫 ro 𐀬 ru  
 S- 𐘞 SA 𐘈 SE 𐘤≈𐙛•SI 𐙰•SO 𐘲 SU		s- 𐀭 sa 𐀮 se 𐀯 si 𐀰 so 𐀱 su  
 T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU		t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 𐀶 tu  
-W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU 	 	w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
+W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU 	w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
 Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO 𐙀 ZU			z- 𐀼 za 𐀽 ze 𐀿 zo 𐁙 zu  
 
 
-Phaistos  
-𐇬 󲃼 ho/au  
+Tentative Cretan Syllabary  
+A	 󲄦 ᴴA 	󲅷 ᴴE 	󲅘 ᴴO 	󲆃 Oʳ 󲃼 ho/au 󲁱 ᵏhou 󲌛 󲄀  
+D	 󲃮 da 	󲅝 de 	󲂴 di 	[ 󲆆 do? 󲅜 du? ]  
+J	 󲁆 ja 		󲆢 jo? 	󲆁 ju 	[ 󲄞 ]  
+K	 󲊒 ka 	󲂂 ke?	󲂩 ke?	󲄲 ku ? [ 󲊫 󲁓 󲁔 󲁕 󲀺 󲆝 󲏯 ]  
+M	 󲎘 ma 	󲃴 me 	󲁦 mi 	󲂝 mo? 	󲃴 mu [ 󲁶 󲇨]  
+N	 ? na 	󲇝 ne?	󲋎 ni 	󲃩 no 	󲂏 nu  [ 󲁾 󲃐 󲂂 󲂜 󲅓 vs zo]  
+P	 󲅐 pa 	󲄲 pe 	󲄅 pi 	󲄨 po 	󲌧 pu [󲅑 󲂰 󲄝 󲄤 󲀿 wa 󲁈 𐀟 pe 󲄛 pr ]  
+Q	 󲏩 qa 	󲄾 qa?	󲅡 qe 	󲅻 qi?	 󲉥 qo?  ? 𐙴 󲀾 qa/qo?  
+R	 󲎮 ra 	󲂎 re 	󲀀 ri 	󲆦 ro 	󲀯 ru 󲈺 r 󲂭 ˢray [ 󲀊 󲄮 𐇠 ]  
+S	 󲎀 sa 	󲃅 sa 	󲃭 se 	󲅼 si? 	󲄚 su [ 󲄀 󲁟 󲎀 󲍢 󲍅 󲁪 ass 󲅂  󲅬 si? 󲂩 󲂪 󲌵 𓇼 𓇽 ]  
+T	 󲃊 ta 	󲄊 te 	󲆗 ti 	󲁣 to 	[ 󲄘 󲃛 ṯc 󲅕 te 󲅵 ti 󲁪⋍𔑰 te  󲃙⋍𔐬 tà	󲄛⋍𔕦 tüʳ 󲄌⋍𔓇 ta ]  
+Bʷ 󲄤 wa		󲃓 we 	󲃤 wo 	󲅑 ᵠw		[ 󲍥 ba 󲊗 b/w… 󲋒 󲅢 󲅜 󲄅 𐘢 pi ]  
+Z	 󲀼 za 		󲎣 ze 	󲀕 zo	󲀅 zu 	[ 󲆎 z 𜒣 󲁉 za 󲅓 zo 󲄠 zu 󲆍? ]  
+C	 󲇷 𐇩 󲊤 󲄘 		󲂺 š  
+
+
+Phaistos ≈ Cretan
+𐇬 󲃼 ho/au  󲏱 󲏲
 𐇐 𐇔 ir/ri 𐇑 irokese  
 𐇕 󲃤 󲃥 󲄪 󲄫 󲀜 󲎆 󲀝 󲀞 󲈖 󲉋 𐁑 𐂁 𐁐  
 𐇒 | 󲏩 󲀃 󲈒 󲃢 | 𐇑 𐀒 ko ob  
@@ -51,7 +68,7 @@ Phaistos
 𐇺 󲇞 󲅝 𜐙 li 𐊣 Λ deLata  
 𐇡 󲃛 ṯc  
 𐇭 󲁦 mi 𔒅 𔒄 ma  
-𐇝 󲃊 ta  
+𐇝 󲃊 ta  󲏆 
 𐇖 𓏡 𓊪 boob / bottle / pot ?  
 𐇞 󲁑 󲀔 󲌦 󲀓 𓌏 𔔼 𓌎 p>b>falx  [[𓌎]] 𓃀 𓈔 bárd ≈ 𓌎 𓏏 𓅱 𓇶 𓏥 [[bright]] halberd Hellebarde axe  
 𐇣 𐇗 󲅄!  
@@ -69,30 +86,13 @@ Phaistos
 𐇸 󲁆 ja  
 𐇹  󲎣 ze 𓆎 kh?  
 𐇥   vs 𐇢 𐘞 SA  
-𐇳  	󲋎 󲃨 󲂜 󲏛 󲆍 n/dj ?  
+𐇳 󲎽 	󲋎 󲃨 󲂜 󲎿  󲆍 n/dj ?  󲏈  󲎼 󲏛
 𐇷  
 𐇤 bau / 𓏠 mau  
 𐇫  
 𐇰 󲊐 󲊑 󲌜 𓆛 𓆟 𓆜 𓆝 𓆞  
 𐇧  
 
-
-
-Tentative Cretan Syllabary  
-A	 󲄦 ᴴA 	󲅷 ᴴE 	󲅘 ᴴO 	󲆃 Oʳ 󲃼 ho/au 󲁱 ᵏhou 󲌛 󲄀  
-D	 󲃮 da 	󲅝 de 	󲂴 di 	[ 󲆆 do? 󲅜 du? ]  
-J	 󲁆 ja 		󲆢 jo? 	󲆁 ju 	[ 󲄞 ]  
-K	 󲊒 ka 	󲂂 ke?	󲂩 ke?	󲄲 ku ? [ 󲊫 󲁓 󲁔 󲁕 󲀺 󲆝 󲏯 ]  
-M	 󲎘 ma 	󲃴 me 	󲁦 mi 	󲂝 mo? 	󲃴 mu [ 󲁶 󲇨]  
-N	 ? na 	󲇝 ne?	󲋎 ni 	󲃩 no 	󲂏 nu  [ 󲁾 󲃐 󲂂 󲂜 󲅓 vs zo]  
-P	 󲅐 pa 		󲄲 pe 	󲄅 pi 	󲄨 po 	󲌧 pu [󲅑 󲂰 󲄝 󲄤 󲀿 wa 󲁈 𐀟 pe 󲄛 pr ]  
-Q	 󲏩 qa 	󲄾 qa?	󲅡 qe 	󲅻 qi?	 󲉥 qo?  ? 𐙴 󲀾 qa/qo?  
-R	 󲎮 ra 	󲂎 re 	󲀀 ri 	󲆦 ro 	󲀯 ru 󲈺 r 󲂭 ˢray [ 󲀊 󲄮 𐇠 ]  
-S	 󲎀 sa 		󲃅 sa 	󲃭 se 	󲅼 si? 	󲄚 su [ 󲄀 󲁟 󲎀 󲍢 󲍅 󲁪 ass 󲅂  󲅬 si? 󲂩 󲂪 󲌵 𓇼 𓇽 ]  
-T	 󲃊 ta 	󲄊 te 	󲆗 ti 	󲁣 to 	[ 󲄘 󲃛 ṯc 󲅕 te 󲅵 ti 󲁪⋍𔑰 te  󲃙⋍𔐬 tà	󲄛⋍𔕦 tüʳ 󲄌⋍𔓇 ta ]  
-Bʷ 󲄤 wa		󲃓 we 	󲃤 wo 	󲅑 ᵠw		[ 󲍥 ba 󲊗 b/w… 󲋒 󲅢 󲅜 󲄅 𐘢 pi ]  
-Z	 󲀼 za 		󲎣 ze 	󲀕 zo	󲀅 zu 	[ 󲆎 z 𜒣 󲁉 za 󲅓 zo 󲄠 zu 󲆍? ]  
-C	 󲇷 𐇩 󲊤 󲄘 		󲂺 š  
 
 The K series is most intermittent  
 
@@ -137,10 +137,10 @@ Sorted:
 󲄲 󲋼 󲋾  | 𒉼 𓌔 𓌓 𓌒 𓌕𓐮  𓋋 𓋌 𓂚 𓀎 𐙇 𐛧 𐛨 𐛩 𐛪 𐛫 𐙣 𐙤 𐙥 𐘤 𐙂 𐙙 𐛤  
 󲄮 󲄯 󲌤 󲏇 󲀢 | 𓍉 𓍇 𓍈  <<<  
 󲄯 ≈ 󲏧 󲅮 󲅮 󲉏 󲅧 | 𐝥 𐙕 𐘴 𐝢 𐘀 𐀅 da 𔖱 𔖲 ra 𔖭	 er רֶגֶל régel  
-󲄨 󲄩 󲀔 󲀓 󲌦 󲇣 󲁑 | 𓌏 𓌎 𐇞 𓈔 𐚗 𐚘 𔔼 "P" ပုဆိန် pu.hcin •phas ፋስ fas 𔔼 Beil balta 斧头 pú-thâu 斧头 fǔtóu:  
+󲄨 󲄩 󲀔 󲀓 󲌦 󲇣 󲁑 | 𓌏 𓌎 𐇞 𓈔 𐚗 𐚘 𔔼 "P" 𓊹 ပုဆိန် pu.hcin •phas ፋስ fas 𔔼 Beil balta 斧头 pú-thâu 斧头 fǔtóu:  
 󲎅 󲎹 󲎸 󲇙 󲄦 󲍞 󲀹 󲀸 󲆖 󲄧 󲃏 󲈽 | 𐘇 𐀀 𔘭 A 𐀀-𐀒-𐀰-𐀚	 a-ko-so-ne ἀξίνη axínē 𒍏𒄩𒍣𒅔 ḫaṣṣinnu axe  
 󲈄 󲈇 󲄀 󲁞 󲄁 󲁟 󲁜 󲁝 󲎀 󲍢 󲍅 󲁪 | ass 𐘞 S 𐀭 sa •za 𔒈 zu  
-󲅼 󲅽 󲂒 󲇓 󲂓 󲂔 󲊝 󲊻 | 𓎫  
+󲅼 󲅽 󲂒 󲇓 󲂓 󲂔 󲊝 󲊻 | 𓎫 𐙯 𐘢 𐂎 𐙉 GRA "grain" units of measurement  “bə” barley /pɤ/   𐀯 si seed 
 󲂽 󲌲 | 󲈟 󲃦  𐘫 𐘪 𐘜  
 󲀊 󲀅 󲀇 󲈓 󲃦 󲏓 󲃧 󲍘 󲊚 󲈟 | 𐙀 𐁙 ≠ 𐁉   𓁹 𓁺 𓁻 𓁼 𜏵	𜏳 𜏴 𜏶 𜏷 𜏵 𜏿 𓎫 𔐙 𓂋  
 󲊒 󲂮 󲂬 󲀆 󲂭 󲊊 󲏝 󲌺 󲋂 󲀈 󲅞 󲅟 󲌵 󲋸 󲉘 󲉆 󲉽 󲇻 󲇸 󲆑 󲉢 | 𓊖 𐙝 𓇳 ☉ 𐙟 𔗆 𔘷 𔗇 𔗛 𓇵 𔕳 𔓎 𔓏  
@@ -163,7 +163,7 @@ Sorted:
 󲄛 󲄜 󲀟 󲌢 󲉜 󲀠 󲌎 󲎾 󲎤 󲎥 󲌌 󲍆| 𔔌𔔍𔔎𔔏𔔐𔔑𔔒𔔓𔔔 𐚄 𓊀 𓉐 castle gate  𔔄 𔔅  
 󲅝 󲃋 󲃌 󲃍 󲆎 󲈯 󲊜 󲉳 󲆔 󲇞 󲅶 󲅷 󲏪 󲏥 󲅵 | 𓏏 Δ 𓏚 𓏙 󲍆 > 𐀁 e 𐘡 E 𐀴 ti 𐃂 𐙛 𐀠 𐘠 𐘉 𐀹 𐀯  
 󲅬 󲀡 | 𐘐 𐘏 QI 𐀥 qi 𐘑 𐂇 𐂆 𐘐 𐚽 ⋍ 𐘕  
-󲅬 󲀡 󲇧 󲉲 󲆓 󲈊 󲁃 󲄝| 𐘦 𐚩 𐚫 𐚪 𐚨 𐃠 TRI ѧ ę 𐘡 E 𐀁 e 𒂊 E ⇔ 𒂍 E 𐙯 𐘢 𐙛 𐜠  
+󲅬 󲀡 󲇧 󲉲 󲆓 󲈊 󲁃 󲄝| 𐘦 𐚩 𐚫 𐚪 𐚨 𐃠 TRI ѧ ę 𐘡 E 𐀁 e 𒂊 E ⇔ 𒂍 E 𐙯 𐘢 𐙛 𐜠 pi pair 𐂎 barley?
 󲄝 󲄤 󲄥 󲇘 󲆊 󲋃 󲏀 󲀿 󲁀 󲉓 󲁁 | 𐘦 𐚄 𔔓 𐜯 𐃲 𓉫 𔔔 𔔒 𐂸 𐂬 𐘮 𐀷 𐂧 𐝡 𐛏 𐛎 𐂞 𐃒 𐁇 𐂹 𐂺 𐃛 𐃙 𐃑 𐘱 𐚔 𐛐 𐛑 𐛒 𐃀  
 󲆁 󲆂 󲍚 󲋏 󲊰 | 𓊾 𐁗 𐂖 𐙍 𐙎 𐙏 •JU 𐀎 ju 𐁗 𓊾𓊾 𐝣 𐛿 𐜀 𐜁 𐜂 𐛻 𐛼 𐛽 𐛾 𐙷  
 󲆃 󲍼  | 𐙌 𐂑 aroma 𐀃 o 𐘵 O 𐂨 𐙐 𐃁  
@@ -258,7 +258,7 @@ CH Cretan Hieroglyphs or Conventonalized pictographs
 0xF2016 󲀖  𐠯 ti 𒋾 TI ☑	𐘠 TI  𔖪	 za 𔖩 	zi 𐘎 ZO 𐀿 zo 𐀵 to 𐘄 TO TOKS ⇔ tóxon ‘bow’  
 0xF2017 󲀗  CH014  
 0xF2018 󲀘  CH015  
-0xF2019 󲀙  dagger  𐂎 𐙢 𐃉 𐃋 𔘙 𐘹 TU  
+0xF2019 󲀙  dagger  𐙢 𐃉 𐃋 𔘙 𐘹 TU  
 0xF201a 󲀚 𓂦 𓂥 𓂡 ? ⇔ 󲀍 𓂝  CH016  
 0xF201b 󲀛  CH017  
 0xF201c 󲀜  CH018  

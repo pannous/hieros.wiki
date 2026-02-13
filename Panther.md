@@ -7,7 +7,7 @@
 
 [𓍋](𓍋)[𓃀](𓃀)[𓏲](𓏲)[𓄛](𓄛)𓏪 L’Banther:  
 𓍋 𓃀 𓅱 𓃰 El’phanter  elefant  
-𓍋 𓃀 𓏲 𓃮 el Panther   panter  
+𓍋 𓃀 𓏲 𓃮 el Panther > phãt > فَهْد fahd
 𓍋 𓃀 𓏲 𓃮 le'panther   𓋁=lebanon,levante  
 𓋁 𓃀 𓏲 𓄛 𓏪 leopard  
 

@@ -265,7 +265,7 @@ _ 1/3  ?
 𐄇 one '1' may often well be word separator  
 
 
-𐙉 GRA 𐂎 GRA "grain", units of measurement:  
+𐙉 GRA 𐂎 GRA "grain" 𐙯 𐘢 󲅼 , units of measurement:
 𐛭 𐛴  𐛵	𐛶	𐛷	𐛸	𐛹  …  
 Through extension, the following might denote numbers too: 𐘀 𐘯 𐘿 𐙂  
 𐛬  𐙉𐘀 GRA+DA ?  
@@ -296,8 +296,7 @@ On the other hand:
 𐙭  𐙱·𐘂 … ?  
 𐙉 ≈ 𐘆 ≈ 𐘺 ≈ 𐙲 ≈ 𐙱 ≈ 𐘌 = 𐀣 ≈ 𐘍 = 𐀼	≈ 𐙹 ≈ 𐚇 ≈ 𐙵  !? :  
 
-𐙉 GRA 𐂎 GRA "grain", units of measurement:  
-
+𐙉 GRA 𐂎 GRA "grain" 𐙯 𐘢 󲅼 , units of measurement:
 𐛬 	𐛭 	𐛮 𐛯 𐛰 	𐛱 	𐛲 	𐛳 	𐛴 	𐛵 	𐛶 	𐛷 	𐛸 	𐛹  
 𐛴 𐙉𐝃 GRA·¼  
 𐛭  𐙉𐘂 GRA+PA (1/6)  
@@ -415,7 +414,7 @@ consonant series:
 OTHER:  
 𐙌 ≈ 𐂑	LB123 SPICE aroma ☑  
 𐙵 ?≈ 𐂏 	LB121 BARLEY  
-𐘹 ?≈ 𐂎	LB120 WHEAT  ⇔ 𐚈 𐚘  
+𐘹 ?≈ 𐂎	LB120 WHEAT  ⇔ 𐚈 𐚘  𐀯	si seed 𐀵	
 
 𐛺 𐜡  
 𐝂 𐝧 𐝓  

@@ -1,4 +1,4 @@
-# cross  
+# cross
 
 [[𓏴]]  
 [[𓏵]]  
@@ -46,6 +46,7 @@ cross ≈ խաչ xačʿ хъанч qanč
 𓎛 𓊪 𓏏 𓅱 𓂘 𓆱 𓏥 | cross-timber  
 
 𓍑 𓄿 𓏴 𓊛 | ferry (one across), cross (sky)  
-𓋴 𓍋 𓃀 𓏛 𓀜 | © cross (water) |  
+𓋴 𓍋 𓃀 𓏛 𓀜 | cross (water) | PIE *per-* (“to go over, cross”) <> [[super]]
 
 c ⇔ t in crossᵃˡ ≈ truśul  
+

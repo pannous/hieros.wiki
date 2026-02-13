@@ -23,6 +23,8 @@
 𒋳 sub₆ cobrir cover over-coat  
 𒋳 sub₆ •super complete, perfect  
 
+𓋴 𓍋 𓃀 𓏛 𓀜 | cross (water) | PIE *per-* (“to go over, cross”)
+
 [[𐘞]] ⇔ Y ˢypsilon [[ypsilon]]  
 
 [Kur](kur) G-B-R > C-P-R Super roots  
