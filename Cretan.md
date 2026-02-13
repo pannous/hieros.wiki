@@ -1,4 +1,5 @@
-1800 BC  
+2100–1700 BC / 1900–1600 BC / 1800 BC  
+https://en.wikipedia.org/wiki/Cretan_hieroglyphs
 CH… Cretan hieroglyphs are a hieroglyphic writing system used in early Bronze Age Crete, during the Minoan era. They predate Linear A by about a century, but the two writing systems continued to be used in parallel for most of their history.  
 
 Languages	Unknown; possibly "Minoan"  
@@ -7,9 +8,11 @@ Signs look markedly different with font Aegean, see abc/Cretan.html
 
 [[Anatolian]] Hieroglyphs ≠  
 
-Linear CH Cretan Hieroglyphs ≠  
+Linear CH Cretan Hieroglyphs (this) ≠≈
 
-Linear CY Cypriotic Syllabary  
+Linear CY [[Cypro-Minoan]] 1550 – 1050 BC ≠
+
+Cypriot syllabary 11th to the 4th centuries BCE
 
 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢   󳺶 󳺷 󳺸 󳺹  
 Unsorted:  
@@ -32,8 +35,39 @@ T- 𐘳 TA 𐘃 TE 𐘠 TI 𐘄 TO  𐘹 TU		t- 𐀲 ta 𐀳 te 𐀴 ti 𐀵 to 
 W- 𐘮 WA 𐘽•WR 𐘣 WI 𐙚•WO 𐚊•WU 	w- 𐀷 wa 𐀸 we 𐀹 wi 𐀺 wo  
 Z- 𐘍 ZA 𐘼 ZE / ZI 𐘎 ZO 𐙀 ZU			z- 𐀼 za 𐀽 ze 𐀿 zo 𐁙 zu  
 
+Cypro-Minoan ≈ 1550–1050 BC  
+A-	𒿦 A		𒾮 Eᵃᵘ 	𒿩𒾼I		𒿃 O		𒾛? U  (vs 𒾠/𒿐 koᵘ)  
+d-	𒾒  da 	𒾕 de 	𒾦 di	 	𒾖 do 		𒾳 δu ≈ 𐠱 tu ≈ su  
+k- 	𒾣  ka	𒿧?ke	𒿈ᵒki		𒿐 ko		𒿧 ku  
+m- 𒾻𒿫 ma	𒿮 me 	𒿝 mi 	𒿎!mo	𒾯 mu  
+n- 	𒿡 na 	𒾫 ne	  	𒾑 ni 		𒿯•no 	𒿆 nu 𒾞•ny 𒿣𒿤𒿥•ainᵗ 𒾟  
+p- 	𒾔 pa  	𒿲 pe  	𒾩?pi 	𒾙 po  	𒾱 pu	 𒾪  
+l- 	𐠏 la  	𒾢 le  	𒾗 li  		𒾓 lo 		𒿜 lu  𒾨 •ly  
+r- 	𒿛 ra 		𒾢•re  	𒾧•ri 		𒾓 ro 		𒾾•ru  
+s- 	𒿔 sa	 	𒾲 se		𒾥 si		𒿅•so	𒿑•su ≈ 𒾳 δu  
+t-	𒾒 ta 		𒾕 te 		𒾦 ti	 	𒾖 to 		𒾳 tu ≈ 𐠱 tu  𒿁 te  
+wᵐ 	𒿭 wa	𒾐 we 	𒿩 wi		𒾦?wo  	_ wu  
+y-	𒿇 ja 		𒾯?je		𒾝•ej 		𒾴 jo  	𒾴 ju  
+x• 	𒿬 za	𒾰 qa	𒾘 zwa 	𒿭 	𒿯 ksa / kse / xa / ja / je / ñga  
 
-Tentative Cretan Syllabary  
+Cypriotic 900 BC - 300 BC  
+A-	𐠀 A		𐠁 E		𐠂 I		𐠃 O		𐠄 Uʷ  
+d- 	𐠭 da  	𐠮 de 	𐠯 di  	𐠰 do 	𐠱 du  
+j- 	𐠅 ja 	𐠆 		𐠈 ju  
+k- 	𐠊 ka 	𐠋 ke 	𐠌 ki  	𐠍 ko 	𐠎 ku  ( g / kh )  
+m- 	𐠔 ma	𐠕 me 	𐠖 mi 	𐠗 mo 	𐠘 mu  
+n- 	𐠙 na 	𐠚 ne 	𐠛 ni  	𐠜 no 	𐠝 nu  
+p- 	𐠞 pa 	𐠟 pe  	𐠠 pi  	𐠡 po  	𐠢 pu  
+ks- 	𐠷 qa 	𐠸 qe  
+r- 	𐠣 ra  	𐠤 re 	𐠥 ri   	𐠦 ro  	𐠧 ru  
+l- 	𐠏 la  	𐠐 le   	𐠑 li    	𐠒 lo 		𐠓 lu  
+s- 	𐠨 sa 	𐠩 se 	𐠪 si   	𐠫 so 	𐠬 su  
+t- 	𐠭 ta   	𐠮 te  	𐠯 ti   	𐠰 to  	𐠱 tu  ( d / th )  
+w- 	𐠲 ᵐwa	𐠳 we 	𐠴 ᵐwi	𐠵 wo  
+z- 	𐠼 za			𐠿 zo  
+
+======================================================
+Tentative Cretan Syllabary 2100–1700 BC  <<<<<<<<<<<
 A	 󲄦 ᴴA 	󲅷 ᴴE 	󲅘 ᴴO 	󲆃 Oʳ 󲃼 ho/au 󲁱 ᵏhou 󲌛 󲄀  
 D	 󲃮 da 	󲅝 de 	󲂴 di 	[ 󲆆 do? 󲅜 du? ]  
 J	 󲁆 ja 		󲆢 jo? 	󲆁 ju 	[ 󲄞 ]  
@@ -45,8 +79,8 @@ Q	 󲏩 qa 	󲄾 qa?	󲅡 qe 	󲅻 qi?	 󲉥 qo?  ? 𐙴 󲀾 qa/qo?
 R	 󲎮 ra 	󲂎 re 	󲀀 ri 	󲆦 ro 	󲀯 ru 󲈺 r 󲂭 ˢray [ 󲀊 󲄮 𐇠 ]  
 S	 󲎀 sa 	󲃅 sa 	󲃭 se 	󲅼 si? 	󲄚 su [ 󲄀 󲁟 󲎀 󲍢 󲍅 󲁪 ass 󲅂  󲅬 si? 󲂩 󲂪 󲌵 𓇼 𓇽 ]  
 T	 󲃊 ta 	󲄊 te 	󲆗 ti 	󲁣 to 	[ 󲄘 󲃛 ṯc 󲅕 te 󲅵 ti 󲁪⋍𔑰 te  󲃙⋍𔐬 tà	󲄛⋍𔕦 tüʳ 󲄌⋍𔓇 ta ]  
-Bʷ 󲄤 wa		󲃓 we 	󲃤 wo 	󲅑 ᵠw		[ 󲍥 ba 󲊗 b/w… 󲋒 󲅢 󲅜 󲄅 𐘢 pi ]  
-Z	 󲀼 za 		󲎣 ze 	󲀕 zo	󲀅 zu 	[ 󲆎 z 𜒣 󲁉 za 󲅓 zo 󲄠 zu 󲆍? ]  
+Bʷ 	󲄤 wa	󲃓 we 	󲃤 wo 	󲅑 ᵠw		[ 󲍥 ba 󲊗 b/w… 󲋒 󲅢 󲅜 󲄅 𐘢 pi ]  
+Z	 󲀼 za 	󲎣 ze  	󲀕 zo  	󲀅 zu 	[ 󲆎 z 𜒣 󲁉 za 󲅓 zo 󲄠 zu 󲆍? ]  
 C	 󲇷 𐇩 󲊤 󲄘 		󲂺 š  
 
 
@@ -127,7 +161,7 @@ Sorted:
 󲇇 󲅑 󲅒 󲅏 󲉉 󲅐 󲍳 󲊹 󲎬 󲊞 󲊆 󲍇 󲎞 󲊯 󲊘 | 𜎆 𜎅 𜎂 𐘤 𐙫 𐘗 𐙑 𐘯 𐘰 𐘂 𐀞 𐝀 𐘁 𐝁 𐘀 𐘳 𐘲 𐂳 𐀞 𐀫 𐀅 𐀲 𐀱 𐀡 𐂚 𐊑 𐋅 𐙩 𐜡 𐛕  
 󲈗 󲅓 󲅔 󲇚 󲅕 󲂚 󲅖 󲅗 󲇁 󲂙 󲉺 󲇜 󲃅 | 𒋰 𒀀 𜎄 𐀝 𐁖 𐀳 𐚚 𐀋 𐀭 sa 𓇓 𔗳 ri 𓈘 𓈐 𜎢 󲅖 𐘃 TE tear :  
 󲂗 󲂘 󲂢 󲇕 󲎌 󲄊 󲄋 󲉞 󲍄 | 𐘃 𐝠 TE tree dendron 𐇳 𐇲 𐇷 𓆭 𓆮 󳽷 󳽸 󳽹 󳽺 󳽳 󳽴 󳽵 󳽽 󳽻  󳽾 𐂷 󳽿 󳾀  
-󲂝 󲊁 󲆄 󲂞 󲄌 󲈈 | 𔓇 󳽶 󳾇 𓆱 𐙗 𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 ( Serra )  
+󲂝 󲊁 󲆄 󲂞 󲄌 󲈈 | 𔓇 󳽶 󳾇 𓆱 𐙗 𐙨 𐝦 𐝧 𐜙 𐜚 𐜛 ( Serra )   𐀗 cumin?
 󲂛 󲂜 󲇏 󲊼 󲈮 󲍮 󲎛 󲎿 󲇵 󲂟 󲂠 󲄎 󲄏 󲄐 󲄑 󲄒 󲎽 󲎼 󲄍 󲇴 󲂡 󲈁 | 𓆰 󳾁 󳾅 󳾆 󳾂 󳾃 󳾄 ___ ? 𐚂  
 󲅈 󲅉 󲍔 󲍖 󲉟 󲌐 󲅆 󲅇 󲇉 󲀴 󲉵 󲆚 󲀲 󲋐 󲍽 󲀳 󲆠 󲆡  | 𐝆 𐝃 fractions 𐀄 u •hook  
 󲆢 󲆣 󲈲 󲀵 󲀶 󲈸 󲈪 󲈫 󲈬 󲈹 󲀷 󲈷 󲈰 󲈱 󲆛 󲆜 󲆞  | 𐝐 𓍈 𓍇   𓋴 𓇑 𓇓 𓇔 𓇗 𓇖  
@@ -140,7 +174,7 @@ Sorted:
 󲄨 󲄩 󲀔 󲀓 󲌦 󲇣 󲁑 | 𓌏 𓌎 𐇞 𓈔 𐚗 𐚘 𔔼 "P" 𓊹 ပုဆိန် pu.hcin •phas ፋስ fas 𔔼 Beil balta 斧头 pú-thâu 斧头 fǔtóu:  
 󲎅 󲎹 󲎸 󲇙 󲄦 󲍞 󲀹 󲀸 󲆖 󲄧 󲃏 󲈽 | 𐘇 𐀀 𔘭 A 𐀀-𐀒-𐀰-𐀚	 a-ko-so-ne ἀξίνη axínē 𒍏𒄩𒍣𒅔 ḫaṣṣinnu axe  
 󲈄 󲈇 󲄀 󲁞 󲄁 󲁟 󲁜 󲁝 󲎀 󲍢 󲍅 󲁪 | ass 𐘞 S 𐀭 sa •za 𔒈 zu  
-󲅼 󲅽 󲂒 󲇓 󲂓 󲂔 󲊝 󲊻 | 𓎫 𐙯 𐘢 𐂎 𐙉 GRA "grain" units of measurement  “bə” barley /pɤ/   𐀯 si seed 
+󲅼 󲅽 󲂒 󲇓 󲂓 󲂔 󲊝 󲊻 | 𓎫 𐙯 𐘢 𐂎 𐙉 GRA "grain" units of measurement  “bə” barley /pɤ/   𐀯 si seed 𐀵	
 󲂽 󲌲 | 󲈟 󲃦  𐘫 𐘪 𐘜  
 󲀊 󲀅 󲀇 󲈓 󲃦 󲏓 󲃧 󲍘 󲊚 󲈟 | 𐙀 𐁙 ≠ 𐁉   𓁹 𓁺 𓁻 𓁼 𜏵	𜏳 𜏴 𜏶 𜏷 𜏵 𜏿 𓎫 𔐙 𓂋  
 󲊒 󲂮 󲂬 󲀆 󲂭 󲊊 󲏝 󲌺 󲋂 󲀈 󲅞 󲅟 󲌵 󲋸 󲉘 󲉆 󲉽 󲇻 󲇸 󲆑 󲉢 | 𓊖 𐙝 𓇳 ☉ 𐙟 𔗆 𔘷 𔗇 𔗛 𓇵 𔕳 𔓎 𔓏  
@@ -154,7 +188,7 @@ Sorted:
 󲌚 󲊈 󲊤 󲍠 󲍊 󲎻 󲏎 󲏑 󲇐 󲇷 󲅯 󲃆 󲊎 | 𐂠 𓄏 •hook / •horn 𒋛 SI® 𜒚 sa ≈ 𔒂 sar 𔒂 sú® 𓄋  
 󲏖 󲎨 󲎄 󲃓 󲆩 󲃔 󲋓 󲃖 󲊩 󲎋 󲃕  | 𔗨 𐀸 we 𓄶 •Wirbel 𐘽 •WR •RW RA₂ •river  
 󲃗 󲃘 󲃙 󲃛 󲊭 󲊥 󲊟 󲍟 󲍯 󲎱 󲌕 󲎳 󲊾 󲊇 󲎶 󲎊 󲁚 󲋲 󲋳 󲍦 󲋺 | 𔐬 tàʳ √tor/turb/turn  𐂲 𓏲 wr 𐀸 we  
-󲉑 󲆙 󲅣 󲅤 󲃁 󲎺 󲎏 󲎗 󲇤 󲃂 󲃃 󲍣| 𐙈 𐜣 𐙈 𐁄 𔕱 𔕰 𔘰  
+󲉑 󲆙 󲅣 󲅤 󲃁 󲎺 󲎏 󲎗 󲇤 󲃂 󲃃 󲍣|  𒉭 nunuz nuts  𐙈 𐜣 𐙈 𐁄 𔕱 𔕰 𔘰  
 󲆞 󲆝 󲏛 󲀺 󲀚 󲃊 󲃎 󲃛 󲏢 󲏣 | 𐇝 𐇳 𐇷  'B' #115a #070 #083? | 𐘳 TA 𐀲 ta | 𓍿 𐚂 𐃂 𐙃 𓊽 𒄑 C 𓂓 Ka 󲂷  
 󲂺 󲂻 󲏫 󲅲 | 𓈉 𔔉 𔔊 𔔋 𓈖  
 󲀄 󲄘 󲄙 󲋇 󲎕 󲎰 󲊏 󲏆 󲌇 󲂵 󲂶 󲂷 󲇗 󲈎 | 𔔂𔔂 𔔃𔔃 𔔇 𔔆 𔔈 𓈋 𓈉 "mount" ☑ 𐙈 𐜣 𐙈 𐁄 𓋬 𓐒 󴠭 󴠮 󴠯 󴠰 𐜠 𓂒𓂒  

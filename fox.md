@@ -1,4 +1,4 @@
-𓃢 𓃧 𓃤  
+𓃢 𓃧 𓃤  𐙚 ?
 
 𓃤 𓃥 𓃢 𓃦 ⇔ [[wolf]] lupus 𓃀 𓃥 ἀλώπηξ alṓpēx [[fox]] 𓃧  
 
@@ -6,7 +6,17 @@ FOX ⇔ voŭk [[wolf]] [[jackal]] Luchs lynx [[lion]] Löwe Räuber rw ...
 
 [[𒈜]] LUPo lib ⋍ lub PIE √wlp-i "fox" ⇔ [[wolf]]  
 𒈜 lub ⋍ ἀλώπηξ alṓpēx աղվես ałves 𓃀 𓃥 bualp ⇔ white ⇔  
-𒈜 lub ⋍ vulpi  
+𒈜 lub ⋍ vulpi  #šēlebu the'lub
+𒈜𒀀 ka₅-a  𐙚 “qə” @ Linear-A
+𒈜𒀀 ka₅	ka'a  kaᵇa 	ቀበሮ ḳäbäro "fox" (𒀀 Bach)
+𒈜 ka₅	ka'a  fox	[[cat]] Köter cotal cocal coḳal 𑂎𑂱𑂎𑂱𑂩 khikhir కొయ్లల్ koy'lal  "fox"
+𒈜 ka₅	kaʳa  цер cer "fox"  狐狸 /*ɡʷaː  rɯ*/ цхьогал cḥʳogal гурда gurda "fox"
+𒈜 ka₅	ka'aˡ  শিয়াল xial "fox" guilla  שׁוּעָל šual "fox"
+𒈜 ka₅	ka'aⁿ <> [[chien]] guineu 狐 ちちに chichini "fox"
+
+𒈜𒀀 kaʳa róka (red) "fox"  🔴 [[red]] rubah Räuber ڕێوی rêwî rovî 
+
+𒈜𒀀 𐍆𐌰𐌿𐌷𐍉 FauKa₅ fox		
 
 𐍆𐌰𐌿𐌷𐍉 fauhōˢ fox  
 𐍆𐌰𐌿𐌷𐍉 fauhōʳ Faucher  
@@ -35,7 +45,7 @@ Cherokee: ᏧᎳ (tsula)
 Assamese: শিয়াল (xial)  
 Bengali: শিয়াল (śiyal)  
 
-# [[cat]] Köter cotal cocal coḳal:  
+# [[cat]] Köter cotal cocal coḳal:
 Sumerian: 𒈜 Ka₅ 𒈜𒀀 𐍆𐌰𐌿𐌷𐍉 FauKa₅  
 Bats: ცოკალ coḳal jackal  
 cocal: 狐 ちちに, chichini  
@@ -142,5 +152,6 @@ Arapaho: wox = Bär ⋍ Fox
 
 
 
-# 𓃥 θώπεκας thópekas  
+# 𓃥 θώπεκας thópekas
 𓊃 𓄿 𓃀 𓃥 •zäbek < թեպեկ tʿepekᵒˢ > •çevekᵃˡ •çevkal > çakall > ܫܓܠ šəḡal jackal τσακάλι  
+

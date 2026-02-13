@@ -1,4 +1,10 @@
 Cypro-Minoan ≈ 1550–1050 BC undeCyphered (UTF since 2021)  
+≠ [[Anatolian]] Hieroglyphs ≠  
+≠ Linear CH [[Cretan]] Hieroglyphs  2100–1600 BC ≠
+≠ Linear CY [[Cypro-Minoan]] 1550 – 1050 BC (THIS!)
+≠ Cypriot syllabary 11th to the 4th centuries BCE
+
+
 
 U+12F9x   𒾐   𒾑   𒾒   𒾓   𒾔   𒾕   𒾖   𒾗   𒾘   𒾙   𒾚   𒾛   𒾜   𒾝   𒾞   𒾟  
 U+12FAx   𒾠   𒾡   𒾢   𒾣   𒾤   𒾥   𒾦   𒾧   𒾨   𒾩   𒾪   𒾫   𒾬   𒾭   𒾮   𒾯  
