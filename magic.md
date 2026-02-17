@@ -1,3 +1,7 @@
+√[[make]] <> machine
+𓁹 ⲙⲟⲛⲕ ⲙⲁⲛⲕ ⲙⲟⲩⲛⲕ  to make  
+𒈮 MUG might ≈ 𓍊 mönktum 'potence'   𓌂 𓀭 <> PIE *mag* *meh₂gʰ-* (able) > magic machine
+
 𒅶	KA× ME+GI "magic" ≈ emeĝarₓ |KA×(ME.GAR)|  
 𒅴𒃻 KA×ME+GAR ≈ 𒂊𒈨𒃻 e-me-ĝar emeĝarₓ "Magier" vs 𒅴𒂠 emeĝir "Sumerian"  
 
@@ -8,7 +12,7 @@ emeĝarĝarₓ  (|KA×(ME.GAR.GAR.RA)|) Magierer
 მისნობა misnoba @ [[Mizraim]] 𓄟 𓇓 𓇳 𓏥 :  
 𓆎 𓅓 𓏏 𓊖 Khmet ⲕⲏⲙⲉ kēme™ 𓆎 𓅓 𓏏 𓊖 •Kurmutzur 𒆳𒈬𒀫 Kur.muṣur  
 
-# Gespuk Gespenst  
+# Gespuk Gespenst
 [[𒆧]][[𒁍]] kiš-pu ghost-spell witchcraft?  
 𒆠𒅖𒁍𒌝 ki-iš-pu-um kišpᵘᵐ כִּשּׁוּף כישוף kishúf כּישוף kishef! Gespuk "magic" ≈ 𓆎𓅓𓊖 ?  
 𒆠𒅖𒌝 ki-iš-um kišum קֶסֶם kesem "magic" ≈ 𓆎𓅓𓊖 ?  
@@ -22,14 +26,14 @@ emeĝarĝarₓ  (|KA×(ME.GAR.GAR.RA)|) Magierer
 𒈦𒈦 [āšipu](https://en.wikipedia.org/wiki/A%C5%A1ipu) MAŠ.MAŠ  Hebrew אַשָּׁף ʾaššāp̄ ܐܫܦܐ  
 𒈦 Asu : Arzt ⇔ Asipu : [[𒈦]]𒈦 ašipu āšipu ? or  ⇔ āšipūtu [[do]] magic  
 
-# garlic ?  
+# garlic ?
 سېھىرگەرلىك sëhirgerlik emeĝarĝarₓ (|KA×(ME.GAR.GAR.RA)|)  
 
-# sorcery  
+# sorcery
 сиқыр siqyr > سِحْر siḥr sehr ⇔ seher sorcery ≈ سېھىرگەرلىك sëhirgerlik sehrgarlik  
 сиқыр siqyr > ˢheka 𓎛 𓂓 𓄿 𓀁  
 
-# Hexerei  
+# Hexerei
 𓋾 hag heks  
 𓋾 heka Hexer 𓎛 𓂓 𓄿 𓀁 𓏪  (magician) < trick 𓎛 𓂓  
 𓋾 Herrscher Häscher  (ruler pursuer)  
@@ -67,7 +71,7 @@ opus 𒂊𒁍𒍑 e-pu-uš
 [[𒉺]][[𒈝]] UGULA-lum : overseer’s  
 [[𒉿]][[𒀝]][[𒈝]] wa-ak-lum Wache !  
 
-# magic  
+# magic
 سِحْر siḥr sehr ⇔ seher  
 سېھىرگەرلىك sëhirgerlik sehrgarlik Uyghur  
 

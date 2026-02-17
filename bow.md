@@ -14,7 +14,8 @@
 
 
 [[𒉼]] PAN	in tilPanu 𒌀𒉺𒉡 til-pa-nu “bow” < ⲫⲓϯ phoi™ 𓌔 𓏏 𓏤 𓆱  
-[𓌔](𓌔)𓏏 𓏤 𓆱  τόξον Tocharian  
+𓌔 𓏏 𓏤 𓆱  τόξον Tocharian  
+[𓌔](𓌔)𓏏 𓏤 𓆱  #pḏt  π.τόξον Tocharian  
 [𓌔](𓌔)𓏏 𓏤 𓎡𓎡𓏏 𐎋𐎛𐎏  curved  [[𓄏]]+ [[𓌕]]  
 [[𓉺]] 𓏏 𓌔 bolt vs bow & Pfeil  
 [[𓌓]] + [[𓌖]] crossbow?  “قوس” qaws “bow”  

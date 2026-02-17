@@ -3,6 +3,8 @@
 
 𐀞 pa path pons  
 
+𒿲 pe 𒾙 po 𐠟 pe
+
 𒉺𒁕𒉡 	pa-da-nu pathing “path, way”  
 
 𒌨𒄷 𒉺𒁕𒉡 urᵗhu pa-da-nu "straight road pathing"  

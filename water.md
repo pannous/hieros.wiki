@@ -249,3 +249,5 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 永 ≈ 𓎛𓇳𓎛 ≈ 水     (𓃀 ≈ 氷 冰 )
 
 𓃯 ≈ 𓃗 in 𓄿 𓊃 𓃀 [[𓄁]] asb 𓃗 اسب [[𓊩]]  河马 hémǎ hippopotamus
+
+𐇼 𐘽 •wr 𔕐𔕑 ᵛIAʳ 𓈘 way weir 𓍯𓄿𓏏𓈐  𐀞 pa path pons 𒿲 pe 𒾙 po 𐠟 pe ob heb bi 2 [[water]]

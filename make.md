@@ -2,6 +2,8 @@
 𓁹 ⇔ 𒄿𒉡 	eyeⁿ, job  
 𓁹 ⲓⲣⲓ [[faire]]  
 
+𒈮 MUG might ≈ 𓍊 mönktum 'potence'   𓌂 𓀭 <> PIE *mag* *meh₂gʰ-* (able) > magic machine
+
 𒈠 MA ≈ 目	 mù ≈ 𓁹 moy/mir in -𒈠 [[make]] [[𒈠]] suffix [[𓌵]]  
 
 𒈬 MU- [[ma]] make prefix 𒈬𒍢𒅕 mu.ṣi-ir (make) exalt < 𒋛𒊒 si-ru exalted  

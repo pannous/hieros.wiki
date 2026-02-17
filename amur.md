@@ -77,7 +77,7 @@ dj
 
 𓌸 מעדר má'ger möger ⇔ [[measure]] ?  
 
-Home<Kammer<chamber Hammer<Kummer<champsai :  
+Home < Kammer < chamber Hammer < Kummer < champsai :  
 𓌸 Kümmern কুমীর kumir = [[𓌸]] 𓂋 𓂋 𓇋 𓇋 [[𓆊]]  
 
 [[𒈥]][[𒊒]] marru hoe.mer 𓌸𓌻 ('Spaten')  
@@ -144,3 +144,5 @@ It also connects with an Egyptian word for "plow/hoe" similar to german Hebel �
 7 ÌR KI.ÁG
 𒀴 𒆠𒉘
 beloved servant <> [[heart]]
+
+𓌻 tad tat = love @ Hurrian

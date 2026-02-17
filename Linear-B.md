@@ -588,8 +588,8 @@ Unknown / doubtful:
 𐁚	SWA SW! ≠ two Swain 22? ⇔ Mina!  
 𐁚	*82*  
 𐁛	*83*  
-𐁜	*86* Kiefer(?) @Vinka/Sumer!  
-𐁝	*89*  
+𐁜	*86* boat   (  Kiefer ƒ @Vinka/Sumer )
+𐁝	*89* bed? 󴫿 󴫾 ℿ ≈ 𒈿 NA₂ NU₂ NUD 𒄑𒈿 night-bed 𒈪 ≈ 𓇯·𒐍 ≈ 𓇯·𓐁 ≈ 𓇲 ≈ 𓇰 ? 
 
 
 𐂀	*100*  

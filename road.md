@@ -9,6 +9,8 @@
 
 𒌫 ˣÚR xariˢ 𒆜 @ Hurrian  
 
+𐠧 ru 
+
 𒆜 course 𓊖  
 
 𒆜 casa-calla  

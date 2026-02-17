@@ -8,6 +8,7 @@ gir [𓂻](𓂻) marschier 𓈝 𓊄 𓎁 𓂼 𓂻 𓂽 𓂾 𓃀 𓏎
 irba [[𓇍]] #ỉỉ #jj ⇔ [[𓇋𓇋]]  
 gir [𓅨](𓅨)[𓃱](𓃱) gvery  
 eyer [𓁹](𓁹) #iri 𒀀𒅆	er₂ «ir> = fair : = meye' = [[make]] / do  
+𐘧 JEʳ
 
 ḫarrānim journey  
 

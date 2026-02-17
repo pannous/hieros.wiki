@@ -10,7 +10,6 @@
 2. 𒈫 𒐖 𒑖 𒋰 𒋰 𒐀 𒑊 𒑲 min mina minute :  
 2. 𐄸 𐀸𐀸 2 * mina 𒈠𒈾 minute 2ⁿᵈ 𐀸 weight order •[[Menge]] ≠ [[total]] ⇔ 𐁚 second  
 
-
 [[𒈫]] MIN 门 門 [[menge]] [[2]] 𒋰 nhị 二 -er -rain [[dual]]  
 [[𒌋𒌋]] MIN3 MIN₃  
 [[𒎙]]  
@@ -18,8 +17,13 @@
 [[𒌋𒌋]] man [[menes]] [[amun]]  [[admin]]  
 [[𒌋𒌋]] man ⇔ moon 𒌋  
 
-
 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king” [[Menes]] ⇔ [[𓏠]] manager  
+
+Hurrian mina / mena "twin"  => King of Knossos, Minõs Minoan see [[Cretan]] 󲍲
+M- 𐙁 MA 𐘋 ME 𐘒 MI 𐘕 MU		m- 𐀔 ma 𐀖 mi 
+m- 𒾻𒿫 ma	𒿮 me 	𒿝 mi 	𒿎!mo	𒾯 mu  
+m- 	𐠔 ma	𐠕 me 	𐠖 mi 	𐠗 mo 	𐠘 mu  
+
 
 Manishtushu (𒈠𒀭𒅖𒌅𒋢, Ma-an-ish-tu-su)[2] was the third king of the Akkadian Empire, reigning from c. 2270 BC until his assassination in 2255 BC (Middle Chronology).[3] He was the son of Sargon the Great, the founder of the Akkadian Empire, and he was succeeded by his son, Naram-Sin.  
 

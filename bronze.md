@@ -45,3 +45,5 @@
 
 𒄷𒌒𒊒𒍑𒄭 ḫu-up-ru-uš-ḫi ḫuprušḫi إِبْرِيز pure gold, ὄβρυζα assaying of gold  
 𒂁𒄷𒌋𒌒𒊒𒍑𒄭 DUG.ḫu-u-ub-ru-uš-ḫi    ḫubrušḫi    crucible, smelter, melting-pot ⇔ brass, bronze  
+
+ⲃⲓⲛⲓ 	 	f. crucible (Tiegel), among goldsmith's utensils

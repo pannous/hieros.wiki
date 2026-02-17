@@ -33,33 +33,33 @@ Entries with • are very tenuous additions by the author (pannous)
 Entries with • are suggestion by the author (pannous)  
 Entries may omit the • if they seem well supported, like 𒿬 ≈ 𐠔 ma, 𒿮 ≈ 𐠕 me, 𒾯 ≈ 𐠘 mu  
 
-Cypro-Minoan ≈ 1550–1050 BC  
+Cypro-Minoan ≈ 1550–1050 BC   
 A-	𒿦 A		𒾮 E		𒿩𒾼I		𒿃 O		𒾛? U  (vs 𒾠/𒿐 koᵘ)  
-d-	𒾒 da 	𒾕 de 	𒾦 di	 	𒾖 do 	𒾳 δu ≈ 𐠱 tu ≈ su  
-k- 	𒾣 ka	𒿧?ke	𒿈ᵒki	𒿐 ko	𒿧 ku  
-m- 𒾻𒿫 ma	𒿮 me 	𒿝 mi 	𒿎!mo	𒾯 mu  
-n- 	𒿡 na	𒾫 ne	𒾑 ni 	𒿯•no 𒿆 nu 𒾞•ny 𒿣𒿤𒿥•ainᵗ 𒾟  
-p- 	𒾔 pa 	𒿲 pe 	𒾩?pi 	𒾙 po 	𒾱 pu	 𒾪  
-l- 	𐠏 la	𒾢 le 	𒾗 li 	𒾓 	lo 	𒿜 lu  𒾨 •ly  
-r- 	𒿛 ra 	𒾢•re  𒾧•ri 	𒾓 ro 	𒾾•ru  
-s- 	𒿔 sa	𒾲 se	𒾥 si	𒿅•so	𒿑•su ≈ 𒾳 δu  
-t-	𒾒 ta 	𒾕 te 	𒾦 ti	 	𒾖 to 	𒾳 tu ≈ 𐠱 tu  𒿁 te  
-wᵐ 	𒿭 wa	𒾐 we 	𒿩 wi	𒾦?wo  _ wu  
-y-	𒿇 ja 	𒾯?je	𒾝•ej 	𒾴 jo  𒾴 ju  
-x• 	𒿬 za	𒾰 qa	𒾘 zwa 𒿭 𒿯 ksa / kse / xa / ja / je / ñga  
+d-	𒾒 da 		𒾕 de 	𒾦 di	 	𒾖 do 		𒾳 δu ≈ 𐠱 tu ≈ su  
+k- 	𒾣 ka 	𒿧?ke	𒿈ᵒki 	𒿐 ko 	𒿧 ku  
+m- 	𒾻𒿫 ma	𒿮 me 	𒿝 mi 	𒿎!mo	𒾯 mu  
+n- 	𒿡 na 	𒾫 ne 	𒾑 ni   	𒿯•no  	𒿆 nu 𒾞•ny 𒿣𒿤𒿥•ainᵗ 𒾟  
+p- 	𒾔 pa  	 𒿲 pe 	𒾩?pi 	𒾙 po 	 	𒾱 pu	 𒾪  
+l- 	𐠏 la  	𒾢 le  	𒾗 li    	𒾓 lo  		𒿜 lu  𒾨 •ly  
+r- 	𒿛 ra  	𒾢•re 	𒾧•ri   	𒾓 ro 	 	𒾾•ru  
+s- 	𒿔 sa 	𒾲 se 	𒾥 si  	𒿅•so	𒿑•su ≈ 𒾳 δu  
+t-	𒾒 ta 	𒾕 te 	𒾦 ti	 	𒾖 to   	𒾳 tu  	≈ 𐠱 tu  𒿁 te  
+wᵐ 	𒿭 wa	𒾐 we 	𒿩 wi  	𒾦?wo  _ wu  
+y-	𒿇 ja   	𒾯?je	 	𒾝•ej 		𒾴 jo 		𒾴 ju  
+x• 	𒿬 za	𒾰 qa	𒾘 zwa  	𒿭 𒿯 ksa / kse / xa / ja / je / ñga  
 
 Cypriotic 900 BC - 300 BC  
-A-	𐠀 A		𐠁 E		𐠂 I		𐠃 O		𐠄 Uʷ  
-d- 	𐠭 da 	𐠮 de	𐠯 di	𐠰 do 	𐠱 du  
-j- 	𐠅 ja 	𐠆 		𐠈 ju  
-k- 	𐠊 ka	𐠋 ke	𐠌 ki 	𐠍 ko	𐠎 ku  ( g / kh )  
+A- 	𐠀 Aᵏ		𐠁 E		𐠂 I		𐠃 O		𐠄 Uʷ  
+d- 	𐠭 da 		𐠮 de 	𐠯 di 		𐠰 do 	𐠱 du  
+j- 	𐠅 ja 	𐠆					 		𐠈 ju  
+k- 	𐠊 ka 	𐠋 ke	 	𐠌 ki 		𐠍 ko		𐠎 ku  ( g / kh )  
 m- 	𐠔 ma	𐠕 me 	𐠖 mi 	𐠗 mo 	𐠘 mu  
-n- 	𐠙 na	𐠚 ne	𐠛 ni 	𐠜 no 	𐠝 nu  
-p- 	𐠞 pa	𐠟 pe 	𐠠 pi 	𐠡 po 	𐠢 pu  
-ks- 𐠷 qa	𐠸 qe  
-r- 	𐠣 ra	𐠤 re	𐠥 ri	𐠦 ro	𐠧 ru  
-l- 	𐠏 la	𐠐 le 	𐠑 li	𐠒 	lo 	𐠓 lu  
-s- 	𐠨 sa	𐠩 se	𐠪 si	𐠫 so	𐠬 su  
+n- 	𐠙 na		𐠚 ne		𐠛 ni 		𐠜 no 	𐠝 nu  
+p- 	𐠞 pa		𐠟 pe 		𐠠 pi 		𐠡 po 		𐠢 pu  
+ks- 	𐠷 qa		𐠸 qe  
+r- 	𐠣 ra		𐠤 re		𐠥 ri		𐠦 ro		𐠧 ru  
+l- 	𐠏 la		𐠐 le 		𐠑 li		𐠒 lo 		𐠓 lu  
+s- 	𐠨 sa		𐠩 se		𐠪 si		𐠫 so		𐠬 su  
 t- 	𐠭 ta 	𐠮 te	𐠯 ti	𐠰 to 	𐠱 tu  ( d / th )  
 w- 	𐠲 ᵐwa	𐠳 we	𐠴 ᵐwi	𐠵 wo  
 z- 	𐠼 za			𐠿 zo  
@@ -109,7 +109,7 @@ OPEN QUESTIONS
 𐠗 mo 𒿎 mo! 𒾝 𒿏 ?  
 𒿢 ro 𐠣 ra 𓇶 according to Faucounau  
 𒾩 𐠤 re ≠ 𒾸 𒾵  
-r- 	𐠣 ra	𐠤 re	𐠥 ri	𐠦 ro	𐠧 ru  
+r- 	𐠣 ra	𐠤 re	𐠥 ri	𐠦 ro	𐠧 ru  𒌫 ÚR 𓈘
 𒾢 le ! ⇔ 𐠐 le !?  
 𐠓 lu in 𒿜 lu ≈ 𒿛 la most 𒾠 forms are taken leaving only 𒾦   𒾧   𒾨  
 _ re ≈ 𒿛 ra  

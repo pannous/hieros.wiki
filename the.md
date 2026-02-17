@@ -28,3 +28,5 @@ it, that అది /adi/ ott@turk 'da[s]
 𓈖 𓄓 𓋴 𓄻 [[la]]onge =  langue :  
 𓈖 𓄓 𓋴 𓄻 [[the]]onge = tongue :  
 𓊃 𓈖 𓎡 𓄓 Zunge (tongue) 𐍄𐌿𐌲𐌲𐍉  
+
+𒋀 ŠEŠ "this" #annûm 

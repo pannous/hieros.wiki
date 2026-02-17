@@ -1,8 +1,12 @@
+# nature
+
 𓈖 𓇑 𓇑 𓏏 𓇳  
 𓈖 𓏏 𓊖  
 
-[[Mother]] Nature 𓈖𓏏𓂋𓏯[𓅐](𓅐)  
-*   nvlture [𓈖](𓈖)𓏏𓂋𓏯𓅭  ⲛⲟϣⲉⲣ = vulture 𓅐  n-sh-r 𓅐  
+𓇑·3 na.ture 𓊹𓊹𓊹 trinity [[3]] 󳼂 󳼃 󳼄 󳼅 󳼆 󳼇 󳼈 󳿹 󳼉 󳼊 󳼋 󳼌 󳼍 󳼎 󳾍 󳾎 󳾏 󳾐 󳾑 󳾒 󳼶 󳼷 󳼸 󳿹 󳼹 󳛶 󳛷 󳛸  𓇾 𓈉
+
+[[Mother]] Nature 𓈖𓏏𓂋𓏯𓅐   [[𓅐]] mut.ter
+*   nvlture 𓈖𓏏𓂋𓏯𓅭  ⲛⲟϣⲉⲣ = vulture 𓅐  n-sh-r 𓅐  
 *   nattura 𓈖𓇑𓇑𓏏[𓇳](𓇳)  (𐦌NE 𓇓shu  出chū 屮chè 子zi 𓇑𓇑ttu:[dual](Dual))  
 *   nature 𓈖𓏏[𓊖](𓊖) ⇔ [[Nagar]] •Nau[[Kur]]  
 *   nature 𓈖 𓏏 𓊖 | lower heaven | 𓋞 ante Ur  
@@ -43,3 +47,5 @@ Vultures feature _very_ prominently in the iconography of Gobekli Tepe, Çatalh�
 𓈖 𓇑 𓇑 𓏏 𓇯  𓇯  󴃙 | lower heaven | [[NATURE]] ⇔ night  
 
 𓊹 ⲛⲟⲩϯ Nout 𓊹𓏏𓂋𓏲𓆱 Nature God / goddess  
+
+𓇾 𓈉 na.terra "Landscapes"
