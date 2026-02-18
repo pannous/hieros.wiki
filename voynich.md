@@ -260,8 +260,8 @@ folio 57 back, line 3
 4 ≈ 󿐃 EVA 'r'  ᵛr vier 
 5 ≈ 󿐛 EVA 'v' wu  
 6 ≈ 󿐜 EVA 'x' ˢx six  󿐜≈ 六 liù  ≠ 󿒜
-7 ≈ 󿐢 EVA 'k' ≈ qiᵇ
-8 ≈ 󿐄
+7 ≈ 󿐢 EVA 'k' ≈ qiᵇ 
+8 ≈ 󿐄 EVA 'm'  八 𓏠 𓈖 𓃒 аңмең
 9 ≈ 󿐠 
 10 ≈ 󿑩  (2×5 L·󿐛 only in Amazonian Australian Papuan languages, Sino-Tibetan ⍿ > ⟊ );
 
