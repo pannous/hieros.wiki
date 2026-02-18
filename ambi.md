@@ -113,7 +113,7 @@ bein⇔jaMB
 𒋳 suv ≈ 𒋰𒋰⋅𒀹 ≈ 𒃕  
 𒁨  
 
-𒄱 #karmu خَرَاب ḵarāb חָרְבָּה khorbá  "ruin" [[ambi]]  
+𒄱 #karmu خَرَاب ḵarāb חָרְבָּה khorbá  "ruin" [[ambi]] Karambolage
 
 
 Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian  
