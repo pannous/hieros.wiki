@@ -1,6 +1,8 @@
 𓃀 𓇋 𓏏 𓎸 •pot ποτήρ potḗr ⲁⲫⲟⲧ aphot "vase" Topf deep [[reverse]] ⇔ [[cup]] [[jar]]  
 𓃀 𓈞 𓏏 𓎸  
 
+PIE peh3-tlo-m ‘drinking vessel’ > Eu. *poh3-tlo-m → *mudlum > mudla ~ madla ~ madlu3 ‘drinking vessel; basket’
+
 𜎯 pi pithos 𜎰 po pot  
 𔕷 pa pot beaker base vase  
 𔕹	 pa pot  
