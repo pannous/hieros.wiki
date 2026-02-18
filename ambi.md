@@ -93,6 +93,8 @@ bein⇔jaMB
 [[𒈥]]𒄩𒅆𒆠 Marhashi ⋍ [[Mergar]]  
 [[𒈥]]𒄩𒅆𒆠 Parhasi Persia!  Akkadian:  𒁀𒊏𒄴𒋧𒆠 Parahshum  
 
+𓊪 > 𒈠 p>m 
+
 𓅓 𓂝  𓌨  𓂋  𓉐 | granary | ամբար ambar[[grain]]  
 
 
