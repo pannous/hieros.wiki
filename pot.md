@@ -20,6 +20,7 @@ PIE peh3-tlo-m ‘drinking vessel’ > Eu. *poh3-tlo-m → *mudlum > mudla ~ mad
 𓊪 ≈ 𓈟 Brunn  
 𓊪 ≈ 𓏊 pot 𓊪 𓅮 𓊃 𓏋 ⇔ [[water]]  
 𓊪 ≈ 𓐦 pair  
+𓊪 > 𒈠 p>m [[ambi]]
 
 [[𓎺]] [[𓎻]] [[𓐐]] [[𓊸]] ⇔ [[burn]] [[incense]]  
 [[𓎿]]   pot > vase > FAss fazék => face faience pentola pignatta  
