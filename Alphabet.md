@@ -6,7 +6,7 @@ The development of scripts is closely linked with the "secondary products" revol
 
 The first system simplified into a syllabary of about 200 core signs used for writing Sumerian (later 120 in [[Anatolian]] )
 this was further simplified into very systematic almost pure syllabaries of 60, 72 and 77 signs (12·5 + 12 + 5) in [[Linear-B]] and [[Elamite]]. 
-Possibly related to named [[zodiac]]s or [[hour]]s of 60 minutes.
+Possibly related to named [[zodiac]]s [[month]]s [[decan]]s or [[hour]]s of 60 minutes.
 Just like with our modern alphabet ther've always been extra signs outside of the core for numbers, word markers etc.
 [Geez](Halaham) [[Indus]] and Brahmi scripts simplified the 60+ syllable approach even further by using 'alphabetic' syllabaries, that is each syllable is composed of a reusable consonant sign plus a vowel ligature, giving the appearance of a continuum.
 

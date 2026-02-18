@@ -4,16 +4,21 @@ https://www.voynichese.com/  WRONG EVA!! e.g. 󿐊󿐏󿐔󿐠󿐌󿐏󿐗 "shop
 
 ../texts/voynich/voynich.unicode.pure.txt  
 
-Folio 49b (page 98) of the Voynich Manuscript contains Indo-Arabic numerals presumably annotating numbers:  
-
-
 https://www.kreativekorp.com/software/fonts/voynich/  
+
+
+Folio 49b (page 98) of the Voynich Manuscript contains Indo-Arabic numerals presumably annotating numbers: 
 
 ![Voynich numbers 1-5](https://user-images.githubusercontent.com/516118/255859045-5e8f1d0a-9cbb-456c-997a-08530b8dfa1b.png)  
 
 Whether these annotations were contemporary and informed or later guesses, the repeating character sequences do hint at a true connection with numerals:  
 
-󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡  
+folio 57 back, line 3  
+󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐅 󿑀  
+󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡  versus
+󿐔 󿐃 󿐗 󿐌 󿐰  󿐢 󿐊 󿐡
+
+also see 󿐉 / 󿐔 first letter of odd / even months (article?)
 
 ![Voynich numbers repeated](https://user-images.githubusercontent.com/516118/255862071-a642ed29-1a3b-4965-a1ba-f56cbbf19daf.png)  
 
@@ -48,11 +53,11 @@ While no extant Brahmi derived script matches the numerals perfectly, Myanmar wi
 Brahmi 		|Telugu | Myanmar| Other  
 ------------|-------|--------|---------------  
 𑁒 ONE 		| ౧		| ၁  	 | 𑇑 Sharada, Kawi, ൧ ୧ ᧑ Tai Lue  
-𑁓 TWO 		| ౨ 	| ၂ 	 | २ Devanagari  
+𑁓 TWO 		| ౨    	| ၂ 	 | २ Devanagari  
 𑁔 THREE 	| ౩ 		| ၃ 	 | ৩ Bengali 𑽒 Kawi  
 𑁕 FOUR 		| ౪ 		| ၄ 	 | ༤ Tibetan S Bengali Burmese  
-𑁖 FIVE 		| ౫ 	| ၅ 	 | 𑁖 Brahmi Bengali ৫ ≈ c Sindhi ५ Nepali-Marathi-Gurkhali  
-𑁗 SIX 		| ౬ 		| ၆ 	 | ೬ Kannada early form! 300BC-700CE Andraha … Nepali 12th CE  
+𑁖 FIVE  		| ౫    	| ၅ 	 | 𑁖 Brahmi Bengali ৫ ≈ c Sindhi ५ Nepali-Marathi-Gurkhali  
+𑁗 SIX    		| ౬ 		| ၆ 	 | ೬ Kannada early form! 300BC-700CE Andraha … Nepali 12th CE  
 𑁘 SEVEN 		| ౭ 		| ၇ 	 | ౭  
 𑁙 EIGHT     	| ౮ 		| ၈ 	 | 󿐟 @ Astrolabe  
 𑁚 NINE 		| ౯  
@@ -237,7 +242,7 @@ Speculative phonology of some numbers is consistent with above mapping:
 
 Comparing the EVA readings to modern Chinese:  
 
-1 ≈ 󿐔 EVA 'o' yi  
+1 ≈ 󿐔 EVA 'o' yi  •ain
 2 ≈ 󿐃 EVA 'r' er  
 3 ≈ 󿐗 EVA 'y' san ⚠️ σ 'ng' in -dy  
 4 ≈ 󿐌 EVA 'c' si 󿐆 'e' 󿐏 'h'  
@@ -245,6 +250,22 @@ Comparing the EVA readings to modern Chinese:
 6 ≈ 󿐢 EVA 'k' liao ⚠️  
 7 ≈ 󿐊 EVA 's' qi  
 8 ≈ 󿐡 EVA 'p' ba  
+
+folio 57 back, line 3  
+󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐅 󿑀  
+
+1 ≈ 󿐔 EVA 'o' yi ain 
+2 ≈ 󿐚 EVA 'l' ≈ er ≈ 󿐃   zwirbel?
+3 ≈ 󿐉 EVA 'd' ≈ drei / dʰan ≈ san ≈ 󿐗
+4 ≈ 󿐃 EVA 'r'  ᵛr vier 
+5 ≈ 󿐛 EVA 'v' wu  
+6 ≈ 󿐜 EVA 'x' ˢx six  󿐜≈ 六 liù  ≠ 󿒜
+7 ≈ 󿐢 EVA 'k' ≈ qiᵇ
+8 ≈ 󿐄
+9 ≈ 󿐠 
+10 ≈ 󿑩  (2×5 L·󿐛 only in Amazonian Australian Papuan languages, Sino-Tibetan ⍿ > ⟊ );
+
+
 
 5 out of 8 EVA mappings match the expected phonology reasonably well!  
 Note that we don't know which Sino-Tibetan dialect exactly is represented, nor do we know with 100% certainty the phonology of reconstructed Chinese dialects, thus 'reasonably well' in this context is the best we can hope for.  
@@ -636,7 +657,7 @@ https://ciphermysteries.com/2010/07/01/astrolabes-nocturnals-and-voynich-manuscr
 why the strange 'ligature'? 'cipher' or other 'reason' 󿑯 󿑐 󿒧 󿐂  
 
 AGAINST the 17⇨18 un-merger theory is this wheel with 17 entries:  
-https://www.voynichese.com/#/f67v1/exa:sotey/720.5999755859375  
+https://www.voynichese.com/#/f67v1/exa:sotey/720.5999755859375  ( 0 ≈ ø as hidden number?)
 
 4 × 18 = 72 now makes sense as 72 x 5° = 360° 𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day  
 
@@ -775,6 +796,40 @@ https://www.voynichese.com/#/f66r/315   folio 66 front, line 16 …
 ⚠️ out-of-sequence! scholastic Bibles and civil-law codices provide exactly that:  
 concordance markers to parallel passages  
 marginal numerals or “locator numbers” might skip or cluster  
+
+https://www.voynichese.com/#/f67v1/exa:cheody/304.0833435058594
+# 12 surrounding words on circle (huge gaps), decorative squares ≈ 𓏓 𜰴
+1 2 4 6 8 start with a letter (󿐉) and 3 5 (7) 9 11 12 start with a letter (󿐔) natural calendars don't cluster that way 
+f67v1 folio 67 v1.1 󿐉󿐐󿐢󿐐󿐢󿐄 ≈  󿐉󿐐󿐢󿐐󿐢󿒔   (󿐢 short form missing from EVA!)
+f67v1 folio 67 v1.2 󿐉󿐐󿐀󿐃󿐢󿐐󿐚
+f67v1 folio 67 v1.3 󿐔󿐢󿐐󿐚 󿐐󿐃󿐗
+f67v1 folio 67 v1.4 󿐉󿐐󿐃 󿐆󿐌󿐏󿐢󿐐󿐚󿐐󿐚
+f67v1 folio 67 v1.5 󿐔󿐢󿐔󿐚 󿐐󿐚󿐉󿐗
+f67v1 folio 67 v1.6 󿐉󿐌󿐏󿐆󿐊󿐗󿐢󿐌󿐏󿐗
+f67v1 folio 67 v1.7 󿐗󿐢󿐆󿐔󿐉󿐐󿐃
+f67v1 folio 67 v1.8 󿐉󿐆󿐆󿐆󿐔󿐊󿐢󿐔󿐚
+f67v1 folio 67 v1.9 󿐔󿐌󿐢󿐏󿐔󿐊󿐐󿐄
+f67v1 folio 67 v1.10 󿐢󿐔󿐌󿐏󿐐󿐃󿐉󿐗
+f67v1 folio 67 v1.11 󿐔󿐌󿐏󿐔󿐉󿐐󿐃󿐆
+f67v1 folio 67 v1.12 󿐔󿐚󿐊,󿐐󿐀󿐀󿐁󿐗
+# 17 entities radiating from central Sun, going clockwise from ≈9o'clock after ⭑⭐
+f67v1 folio 67 v1.13 󿐔󿐣󿐔󿐃󿐢󿐆󿐔󿐚 󿐔󿐃󿐊󿐏󿐆󿐆󿐗 󿐉󿐐󿐃󿐗 ⭐⭐⭐
+f67v1 folio 67 v1.14 󿐔󿐢󿐆󿐌󿐏󿐆󿐗 󿐌󿐏󿐆󿐔󿐉󿐗 󿐌󿐏󿐆󿐢󿐗 ⭐⭐⭐
+f67v1 folio 67 v1.15 󿐔󿐣󿐆󿐌󿐏󿐔󿐉󿐔󿐃 󿐔󿐉󿐌󿐏󿐆󿐆󿐗 ⭐⭐
+f67v1 folio 67 v1.16 󿐌󿐏󿐔󿐌󿐢󿐏󿐆󿐗 󿐌󿐏󿐔󿐌󿐢󿐏󿐗 ⭐⭐
+f67v1 folio 67 v1.17 󿐗󿐣󿐆󿐆󿐆󿐗 󿐢󿐆󿐆󿐔󿐌󿐏󿐗 󿐉󿐐󿐀󿐃 󿐔󿐌󿐢󿐆󿐗 ⭐⭐
+f67v1 folio 67 v1.18 󿐢󿐆󿐆󿐌󿐏󿐆󿐗 󿐌󿐏󿐗 󿐢󿐔󿐚󿐉󿐗  ⭐⭐
+f67v1 folio 67 v1.19 󿐡󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁 󿐔󿐣󿐌󿐏 󿐔󿐆󿐢󿐆󿐆󿐗 󿐉󿐗 ⭐⭐⭐
+f67v1 folio 67 v1.20 󿐉󿐌󿐏󿐆󿐆󿐔󿐊 󿐝󿐔󿐢󿐆󿐆󿐆󿐔󿐉󿐗 󿐆󿐆󿐀󿐊 󿐔󿐚󿐌󿐏󿐆󿐆󿐋 ⭐⭐
+f67v1 folio 67 v1.21 󿐗󿐢󿐆󿐆󿐗 󿐌󿐏󿐆󿐔 󿐉󿐐󿐀󿐀󿐁 󿐗󿐡󿐆󿐆󿐆󿐋 󿐔󿐣󿐗 ⭐
+f67v1 folio 67 v1.22 󿐔󿐡󿐌󿐏󿐆󿐆󿐗 󿐌󿐏󿐊󿐔 󿐌󿐏󿐆󿐆󿐗 󿐌󿐏󿐆󿐉󿐐󿐚󿐗 ⭐⭐
+f67v1 folio 67 v1.23 󿐗󿐢󿐆󿐆󿐆󿐗 󿐝󿐔󿐢󿐆󿐆󿐗 󿐔󿐚󿐔󿐢󿐆󿐆󿐗 󿐊 ⭐⭐
+f67v1 folio 67 v1.24 󿐔󿐊󿐏󿐆󿐆󿐗 󿐢󿐆󿐆󿐔󿐉󿐗 󿐌󿐏󿐆󿐆󿐉󿐐󿐚󿐊 ⭐⭐
+f67v1 folio 67 v1.25 󿐔󿐢󿐐󿐃 󿐊󿐏󿐆󿐗 󿐝󿐔󿐢󿐌󿐏󿐆[󿐔:󿐐]󿐃 󿐉󿐐󿐀󿐀󿐀󿐁 ⭑⭐
+f67v1 folio 67 v1.26 󿐔󿐆󿐆󿐆󿐊 󿐔󿐣󿐆󿐆󿐏󿐗 󿐔 󿐢󿐆󿐆󿐗 ⭐⭐⭐
+f67v1 folio 67 v1.27 󿐔󿐢󿐆󿐆󿐔󿐉󿐐󿐀󿐀󿐁 󿐊󿐐󿐀󿐀 󿐉󿐐󿐀󿐃󿐐󿐚 ⭐⭑⭐⭐
+f67v1 folio 67 v1.28 󿐔󿐢󿐊󿐏󿐆󿐆󿐔󿐉󿐗 󿐔󿐃 󿐐󿐃󿐐󿐚 ⭐⭐
+f67v1 folio 67 v1.29 󿐔󿐚󿐐󿐃 󿐐󿐃󿐔󿐢󿐗 ⭑⭐
 
 ![Initial letter separated](https://i.pinimg.com/originals/d5/50/a9/d550a99b2a4f542320cf3fcc70fd5c85.jpg)  
 ![Alfonsine Tables: random numbers](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Alfonsine_Table_in_Bnf_7432.jpg/500px-Alfonsine_Table_in_Bnf_7432.jpg)  

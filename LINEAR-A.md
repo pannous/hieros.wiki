@@ -10,9 +10,9 @@ Linear CY [[Cypro-Minoan]] ≠ Cypriotic Syllabary ≠ [[Anatolian]] Hieroglyphs
 
 Syllabary Linear-A:					 Linear-B :  (tab 4/8)
 A- 𐘇 A  𐘡 E  𐘚 I  𐘵 O 𐘉 U  𐙆			a- 𐀀 a 𐀁 e 𐀂 i 𐀃 o 𐀄 u 𐃂  
-D- 𐘀 DA 𐘦 DE 𐘆 DI 𐚋•DO  𐚩 •DU₂		d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
+D- 𐘀 DA 𐘦 DE 𐘆 DI 𐚋•DO  𐚩 DU₂		d- 𐀅 da 𐀆 de 𐀇 di 𐀈 do 𐀉 du  
 J- 𐘱 JA 𐘧 JE 𐙎 •JI 𐙽•JO 𐙏•JU		j- 𐀊 ja 𐀋 je 𐀍 jo 𐀎 ju  
-K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺•KO  𐙂 KU		k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
+K- 𐘾 KA 𐘥 KE 𐘸 KI 𐘺 KO  𐙂 KU		k- 𐀏 ka 𐀐 ke 𐀑 ki 𐀒 ko 𐀓 ku  
 M- 𐙁 MA 𐘋 ME 𐘒 MI 𐙗•MO 𐘕 MU		m- 𐀔 ma 𐀕 me 𐀖 mi 𐀗 mo 𐀘 mu  
 N- 𐘅 NA 𐘗 NE! 𐘝 NI 𐘩 NWA 𐘯 NU		n- 𐀙 na 𐀚 ne 𐀛 ni 𐀜 no 𐀝 nu  
 P- 𐘂 PA 𐙠•PE  𐘢 PI 𐘊 PO 𐘫 PU		p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu  

@@ -98,7 +98,7 @@ Notes
 𐀀 with extra line is meant to be part of Cypriotic font but closest rendering is  
 𐀀 𒿦 A ⇔ 𒿤 𒿥 𐁀 A2  AIN / NA  
 𐠏 la is meant to have a clear counterpart but is missing in Unicode!  
-𐠏 la ≠ 𒿝 MI ! 𒾘 𒿞 𒾺 𒾤 𒿂 𒿙   𒿚 𒾛   𒾜  
+𐠏 la ≠ 𒿝 MI ! 𒾘 𒿞 𒾺 𒾤 𒿂 𒿙   𒿚 𒾛   𒾜  <> 𒾗 𒿜 
 
 OPEN QUESTIONS  
 𐠱 du ⇔ 𒾸   𒾹   𒾺   𒾻 𒾵  
