@@ -19,8 +19,16 @@ adam ⇔ red crown
 𓇋 𓏠 𓈖 𓊿 | West | yamiyn@HEB!  יָם yam 𐎊𐎎 ym ܝܡܐ yammāʾ Yemen (West of Mesopotamia, Susa, Elam … )  
 𓊿 West 𓋀𓏏𓏏𓈉 ⇔ mount?  
 
+	•	Amun / Amon — Egyptian (the god Amun; also a modern name in some places)
+	•	Amon — also a biblical/Greek-Latin form (different transmission paths)
+	•	Éamon / Eamon — Irish, from Éamonn, related to Edmund (Germanic origin)
+	•	Ayman / Aimen / Aymen — Arabic أيمن, common male name (“right-hand, blessed/lucky” depending on context)
+	•	Amin / Amīn — Arabic, very common, similar sound but different root/meaning (“trustworthy”)
+	•	Iman / Īmān — Arabic/Persian usage (often female in many regions), “faith”
+	•	Emon — South Asian spelling variant (especially Bengali usage), often from Arabic-origin names via local pronunciation/spelling
+	•	Yaman — actual name in some traditions (Arabic/Turkic/Sanskrit contexts depending on spelling), close to “Yemen” 
 
-𒌣 umun Amun "lord; master; ruler" [[rex]] 𓇋 𓏠 𓈖 𓅆 right(hand)  
+𒌣 umun Amun "lord; master; ruler" [[rex]] 𓇋 [[𓏠]] 𓈖 𓅆 right(hand) manager  
 𒅇𒈬𒌦 u₃-mu-un Ammon "lord; master; ruler"  
 
 𒃞 men •gmen g+m+en ᵍammon Amun  
