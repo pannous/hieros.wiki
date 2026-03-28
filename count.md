@@ -71,4 +71,17 @@ count ⇔ korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 
 𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δyn > cynt ≈ count കുട്ട kuṭṭa  
 𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δynbit! > себет sebet سېۋەت sëwet < sepet سبد sabad [[sambet]]  
 
+# Deben
+𓄲 𓈖 𓊌 | weight (of about 13.6 grammes), weight (of balance) | Ben 1ˢᵗ (copper) deben
+𓄷 𓈖 𓊌 | weight (of about 27 grammes), weight (of balance) | (gold) Deben™ •di²ben 
+𓂧 𓈖 𓊃 𓊌 | heaviness | density +++ <> 𓃀𓍢…  وزن vazn
+𓂧 𓈖 𓋴 𓍖 𓊌 𓏥 | weights (of net) | dangles þunguz tyngd <> ثِقْل *ṯql 
+𓂧 𓃀 𓈖 𓄷 𓊌 | a weight (of about 13 - 13.6 grammes) | Deben™  <> ክብደት kəbdät ? 0.48 oz; 0.44 ozt later 90 g
+
+𓐪 𓏏 𓊌 | kite / kidet / qedet (weight of one tenth of a deben) | cut quant count <> ክብደት kəbdät  see [[weight]]
+𓋩 𓏤 𓊌 | weight and value of a twelfth of one deben |  
+1 Sep = 10 Deben = 100 Qedet (Kite) ≈ 940 Gramm ≈ 1 kg 𓆼 kilo
+
+
 𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "compt, lord" 𓊃 𓇋 𓀀 •zemate
+

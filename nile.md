@@ -64,3 +64,6 @@ harvest
 
 
  耐勞 / 耐劳 nàiláo 努力 nǔlì industrious @ [[Indus]] मेहनती mehnatī
+
+𓆓 𓈖 𓈖 𓏏 𓁶 | skull | č̣ən•t <  ጭንቅላት č̣ənḳəlat  NILE גולגולת \ גֻּלְגֹּלֶת gulgólet
+ 

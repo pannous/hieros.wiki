@@ -1,7 +1,11 @@
 [𓏤](𓏤) one [[who]] …  
-
+ⲟⲩⲓ ↔ ⲟⲩⲁⲓ  one (f)
 ⲟⲩⲛ ⲟⲩⲟⲛ     there is one  
 ⲙⲙⲟⲛ ⲟⲩⲟⲛ    there is none  
+
+[[𓎟]] ⲟⲩⲟϫ ↔ ⲟⲩϫⲁⲓ  	to be whole <> one
+
+𓅱 𓂝 𓌡  wꜥ•  wāḥid
 
 𓊗 𓏤 once, one time 𓈖 𓊃 𓊪 𓊗 | at once |  
 
@@ -31,7 +35,7 @@ alone ⇔ solo ⇔ apart ⇔ getrennt entteilt entzwei twine ⇔ [[dual]]
 
 
 
-# who wie one  
+# who wie one
 𓊪 𓄡 𓂋 𓏏 𓄶 𓇳  𓊪 𓏲  𓋹 𓈖 𓐍 •paćrad who ˢank "Life is a circle"  
 
 𓂧 𓋬 𓅓 𓆓 𓏛 | join | syn = 2 >  

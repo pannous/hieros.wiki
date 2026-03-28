@@ -4,9 +4,23 @@ https://oracc.museum.upenn.edu/
 https://build-oracc.museum.upenn.edu/projectlist.html  
 https://cdli.mpiwg-berlin.mpg.de (broken links)  
 
-The original scheme of syllables might be replaced or enhanced with a rich repertoire of sounds, similar to Caucasian languages ց cʿ. Over several millenia there must have been enormous creolic pressure to simplify the system phonetically. On the other hand, conflicting languages and merging consonant clusters might result in exotic sounds.  
+7500 to 3500 BC over 8,000 clay tokens from across the Near East were symbols of multiple shapes used to count, store, and communicate economic data in preliterate oral cultures.
+Denise Schmandt-Besserat of University of Texas at Austin crucial insight is that the token system was already performing **monetary** functions — accounting, debt tracking, and wealth storage — millennia before writing existed.
+
+Specific shapes mapped to specific commodities: cones, spheres, and flat discs were measures of cereals (smallest, larger, and largest), while a tetrahedron △ designated a unit of work, perhaps one man-day.  ⊞ small cattle ... oil
+
+3500–3200 BC The bulla as sealed bond
+
+Proto-Cuneiform Tablets: Administrative ledger entries (c. 3350–3000 BC) around 5,000 clay tablets for accounting
+three-dimensional tokens to two-dimensional impressed or inscribed signs (credit money D. Graeber and M. Hudson)
+recording debts, obligations, wages, and transfers.
+![](https://private-user-images.githubusercontent.com/516118/567608395-9e8efc3f-5ce9-4e5e-a5b1-3dbe925ab72f.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzQyNTU1MzIsIm5iZiI6MTc3NDI1NTIzMiwicGF0aCI6Ii81MTYxMTgvNTY3NjA4Mzk1LTllOGVmYzNmLTVjZTktNGU1ZS1hNWIxLTNkYmU5MjVhYjcyZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMzIzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDMyM1QwODQwMzJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wMTRiZDJkMmQyMzlmNGQ5NzlkYmVjMWQ0Yzc3NTQyOTA1MzA0NzZhMGRhMjM4MDU5ZDc0OGJkMjU4M2NlMDI0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.exN-qzpXyXUxupuSHU9cqGIukKwDio26tH1oBFIUgeM) Sumerian Linear Cuneiform and Egyptian hieroglyphics started off at approximate at the same time and with approximately the same style. Only much later were the Sumerian signs written as cuneiform and turned 90 degrees. 
+
+![](https://private-user-images.githubusercontent.com/516118/567623176-e5098c4e-2b23-4d0e-9475-eb94d50dd968.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzQyNTc2MjcsIm5iZiI6MTc3NDI1NzMyNywicGF0aCI6Ii81MTYxMTgvNTY3NjIzMTc2LWU1MDk4YzRlLTJiMjMtNGQwZS05NDc1LWViOTRkNTBkZDk2OC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMzIzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDMyM1QwOTE1MjdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zNjhhZGRjYTRjMTFiNzlmNDg3ZjJiNTlmZWJkY2ZhM2U4ZjkxNzE1MGI2MzE3YTA5MTRiYTc2Y2RmMTFiYjUxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.MHQH-_PpoztVsfvcSv7lu-Ckao2f9m6GRcPWPNQRWg8) Tags from Abydos, and contemporary tags from Uruk dating to the late fourth millennium BCE.
 
 ≈ 2800 BC The sign inventory was reduced from some 1,500 signs to some 600 signs, and writing became increasingly phonological. [[Determinant]] signs were re-introduced to avoid ambiguity. Use of the linear style as late as circa 2000 BC  
+
+The original scheme of syllables might be replaced or enhanced with a rich repertoire of sounds, similar to Caucasian languages ց cʿ. Over several millenia there must have been enormous creolic pressure to simplify the system phonetically. On the other hand, conflicting languages and merging consonant clusters might result in exotic sounds.  
 
 rotated 90° counterclockwise, in effect putting them on their side slightly before the Akkadian period, at the time of the Uruk ruler Lugalzagesi ≈ 2270 BC  
 when Sumerian stopped being a spoken language  

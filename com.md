@@ -142,6 +142,8 @@ shang 世 shi4    ZOO 生 shēng live 𓋹 (together)
 
 xun2 循  Con ∑   to follow/to adhere to/to abide by  
 tong2 同     TO/CON  TO/CON/SAM/same/like/similar/together/alike/with  
+tóng yàng 同样  𓏇 𓏏 𓇋 𓇋  equally 
+tiān jiā 添加 'add to'
 tong3 统     TONG 𓍿 同 通  to gather/to unite/to unify/whole   tǒng:统:⿰纟充 mì chōng  
 tian1 添     Tian > ton/con  to add/to increase/to replenish  
 cong1 囱 chimney ...?  
@@ -280,3 +282,10 @@ From Proto-Indo-European *key-d-*, a dental extension of the root Proto-Indo-Eur
 𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δyn syn صِنْف ṣinf صَنْف ṣanf صنف senf sinif ຊະນິດ sa nit  
 𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | δyn 등급(等級) deunggeup 종류(種類) jongnyu  
 𓂧 𓌗 𓌳 𓀀 𓏥 | groups, classes | 种类 zhǒnglèi  
+
+# δym > Sym
+ 𓆓 𓅓 𓋬 𓂧 𓏛 │ ḏmꜥ  │ unite          │ Ar. jamaʿa "gather", Heb. ṣāmad         │ Pan-Semitic *jmʿ*  
+𓂧 𓋬 𓏜 | join , unite | δym > Sym, chym > cym, com ⇔ common commune coine ⲕⲟⲓⲛⲱⲛⲓⲁ  
+ 𓇋 𓆛 𓈖 𓈎   │ jnq  │ unite, yoke    │ PIE *yewg*  Lat. iungō, Skt. yuj   
+
+𓏠 𓈖 𓏛 | establish | ʾāman → amen Ar. ʾamina  < 𓋴 𓅓 𓈖 +++

@@ -1,4 +1,4 @@
-# SIT / SET / STEH  
+# SIT / SET / STEH
 
 [[𓆖]] ständig steady stetig bestehend constant stabilis saldo ⇔ straight  усто́йчивый ustójčivyj  
 [[𓆖]] stur < [s](causative)'[[dure]] धीर dhīra  
@@ -15,6 +15,8 @@
 [[𓊯]] 𓊰 𓊱 𓊲 𓊴 𓊳 [[stell]]  
 [[𓀾]] statue 𓏏𓅱𓏏𓀾 [[totem]] [[title]]  
 [[𓍠]] στάθμη státhmē ⇔ steh  
+[[𓉶]] stela obelisk  ὀβελός 'nail, spit' 𓎘 𓅱 𓉶 | stela | 𓎘 𓅱 𓊌 | stela  𓊢 𓊌 "stele"
+[[𓊌]] stone
 𓈙𓏏𓍔 (ver)steckt (ver)staut ⇔ stored ⇔ stories mysterious מֻסְתָּר mustar ma.star 𓇼  
 ⇔ stock stick [[stab]] staff [[stamp]]  
 𓌃𓐨𓎘𓎗𓌛𓌚𓌄𓌀𓌈𓍑  
@@ -99,3 +101,4 @@ set => flat, simple ?    سَادَج (sādaj) *sādag* ساده sāda
 𒍑𒋼𒇷𒀀𒀸 uš-te-li-a-aš aufstelle-  
 𒍑𒋼𒇷𒀀𒀸 bring up (refloat boat)  
 
+𓉶 مِسَلَّة misalla  शिलास्तंभ śilāstambh stele

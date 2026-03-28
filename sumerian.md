@@ -24,6 +24,17 @@ Sumerian prepositions
 𒂇 AGA 𒂆 AGA₃ 𒀀𒂵 a-gaʳ achter "after, (be)hind…"  ≈ 
 𒂕 EĜER EĜIR ≈ 𓆱 𓐍 𓏏 aghter after 𓇥 𓂋 𓀜  אחרית ʼachărîyth rear, end #arkatu  
 
+The early Uruk texts contain almost no grammatical information. For instance, there are no case endings attached to the individual words, which are expected on the basis of what we know of Sumerian grammar, and verbs are written logographically, i.e., with a sign standing for the naked root alone. Whereas numerical syntax is almost invariably fixed – larger units coming first, smaller units coming last – all other linguistic elements are freely placed within the individual boxes.
+
+It took almost half millennium before Mesopotamian scribes wrote down the first
+royal inscriptions, shortly followed by incantations, letters, and literature. 
+
+By the end of the third millennium BCE, verbal forms included not only the naked root alone,
+but a full spelling of prefixes and suffixes, used to express all the details of the actual form meant in the
+specific context in which it occurred (mood, number, pronominal elements, etc.)
+
+With the advent of the empire of Sargon of Akkade (24th century BCE), words are written in lines instead of boxes.
+
 Beautiful Interlingual  
 https://communio-templorum.github.io/cuneiform-text-corpus/#!/etcsl/1.2.1  
 http://psd.museum.upenn.edu/nepsd-frame.html vocab  

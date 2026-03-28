@@ -1,6 +1,6 @@
 [[kin]]  
 
-[[com]]  𓃹 𓈖  
+[[com]]  𓃹 𓈖  for full analysis!
 
 GIN 𒁺  con comme "like, as"
 

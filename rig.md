@@ -3,6 +3,8 @@
 
 => [[ride]] ⇔ Reck reçeᵇ ⇔ ridge rigga rig (“to rig a horse”) rüsten@Ross hoss horse  ⇔ [[right]]  
 
+𒊏 raᵏ reka "drive (animals)"
+
 rechnen mit knoten  
 𓐎 𓏛 | count, reckon |  
 𓂋 𓐍 𓏜 𓅓 | know of |  

@@ -35,7 +35,10 @@
 𒌋𒌋 [[sir]] 𒌋𒌋𒎌 ṣarani "kings"  
 
 𓇋 𓂝 𓎛 | moon | warxu @Akkadian 𓇋 𓎛 𓅆 waxing ☽ wake	✓! 
-𓇋 𓂝 𓎛 | moon | jꜥḥ יָרֵחַ yaréakh  
+𓇋 𓂝 𓎛 | moon | vahrᵘᵐ 𒌚 warḫum 
+𓇋 𓂝 𓎛 | moon | jꜥḥ יָרֵחַ yaréakh уйӑх ujăh ⴰⵢⵓⵔ ayur !
+𓇋 𓂝 𓎛 | moon |  آی ʾāy ай ay Turkish "moon" йүә yüə 月 yuè 
+𓇋 𓂝 𓎛 | moon | jꜥḥ <> •järäch <> ጨረቃ č̣äräḳa
 𓇳 արեւ ɑˈɾɛv ⇔ Jahre [[year]]  
 
 
@@ -199,6 +202,7 @@ luna Old Latin losna, Proto-Italic *louksnā, PIE √lówksneh₂  *lewk-* light
 лѹна luna Old Church Slavonic  
 σελήνη selḗnē סַהַר sáhar.mḗnē μήνη ⇔ nin [[𒊩]]  
 σελήνη selḗnē  selas-nā σέλας sélas  *swelō* (“dazzling light, a glare”) [[shine]]  
+月亮 yuèliàng ☽ 列 liè line (lune)
 
 moon measurement: Menge [𓏠](𓏠) 𓈖 𓏴 𓏌 ⇔ [Numbers](Numbers)  
 

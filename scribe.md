@@ -2,6 +2,8 @@
 
 𒊬 ŠAR šakar šahar •SCAR scribe!  सब्ज़ sabz IE *sker-* ‘cut’  
 
+scribe < [[drive]] < treib [ضرب](https://en.wiktionary.org/wiki/%D8%B6%D8%B1%D8%A8)
+
 graph > فرح harf "letter" < ح ر ف ḥ-r-f  חָרַף ḥarap “to scrape, sharpen"  
 
 𓈙 𓊃 𓐠 𓏯 𓏛 | scribe | ≈ szcriter? #šsꜣ  

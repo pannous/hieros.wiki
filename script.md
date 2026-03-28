@@ -140,3 +140,7 @@ an inscribed object bearing my name 𓇑
 
 𓌨 𓂋 𓏏 𓂝 𓏛 𓏥 | writing materials | kreiden ! ++  <> white
 𓌨 𓂋 𓏏 𓂝 𓏛 𓏥 | writing materials | scrit < [[script]] graphit  
+
+
+𒊏 ᵈra drive (animals)  𐌳𐍂𐌴𐌹𐌱𐌰𐌽  ᶴrávn > ἐλαύνω elaúnō
+𒊏 ᵈra drück: impress (a seal)  ᶴrávn <> [[script]]

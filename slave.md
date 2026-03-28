@@ -1,9 +1,11 @@
+𐇓 𓀏 𓀐
+
 𒊩 SAL slave ⇔ schilf Schlifka שִׁפְחָה shifkhá “female slave”  
 𒊩 SAL Slavic slaves Σκλάβος Sklábos Serbs serves  
 
 [[𒋚]]  SUBUR servant [[slave]]  
 
-# free saved slaves  
+# free saved slaves
 
 𒊩 SAL 𒊩𒎌 šal-meš salves save 𓋴 𓈖 𓃀 𓏜 salambus seelig (wegen leg) saalık sağlıq [[salam]]  
 
@@ -128,7 +130,7 @@ Secured @ Kerker = [[Kur]]
 
 Unfortunately there were strong (linguistic) connections between [[child]] and serf / [[slave]]  
 
-# slave "hand"  
+# slave "hand"
 𔐰 child Göre ⋍ 𓂧 χειρό ≈ 𓄡 𒋓𒊒 šer-ru 𓅭𓇳 ছলি soli ასული asuli  細路哥 sai3 lou6 go1 [[slave]]?  
 
 𒅈𒁺 	ʸar-du  
@@ -189,3 +191,6 @@ Greek coine:
 𒆠𒆳𒌅 	employee, menial  
 
 𒆳 mat in 𒊩𒆳 ᵍamāt / geme₂ [[slave]] 𒊩𒆳𒄭𒀀 amātim slaves  
+
+# Arbeiter
+𓅷 𓄿 𓂋 𓂘 | ṯꜣr | make fast | رَبَطَ rabaṭa "to tie" 

@@ -6,7 +6,11 @@ bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ⋍  وَتِد watid “stake, peg, r
 
 𓇅 vs 𓇆 | green | verde ≈ wadj ?  
 
+𐇶 󲂎 𐀩 re <> 𓇣 rye? 𓌉 white  𐀩𐀄𐀏 re-u-ka > leuko- light
+
 𓋴 𓌉 𓆓 𓇶 | white | 𒅆𒈪𒌓 ši-mi-ut S-P-T sapêd (ambi)  
+𓋴 𓌉 𓆓 𓇶 | white |  सफेद saphed սպիտակ spitak
+𓋴 𓌉 𓆓 𓇶 | white | saraj  шурӑ šură™ 𐇶 󲂎 𐀩 re <> 𓇣 rye
 
 𓋴 𓃀 𓇼 𓏤 | •bright | •white "wise" sophists 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος  
 
@@ -136,3 +140,10 @@ Balkan Black baltic white : northern ambivalence between endless white nights an
 𓅷 𓄿 𓅱 𓋒 | sail | بادبان (badban)  
 𓅷 𓃀 | a vessel | ^^ vessel® / band/boat?  
 
+# white water
+𓎛 𓃀 𓃀 𓏏 𓈗 | water | 湖泊 húbó húpò lake
+Elbe < alba
+Rhein < rein
+blanch ≈ blue vs black, green ...
+
+𓆄 𓅱 𓏏 𓆃 | šwt | feather | Sanskrit श्वेत śveta "white" (feathers = white); PIE *ḱwey- "to shine" | IE (mnemonic)

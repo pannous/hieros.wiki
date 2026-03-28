@@ -262,6 +262,7 @@ Ifrah p. 179; 2000-1500 BC | 1900-1200 BC
 ? | 100,000 	 		҈ 	  Легион (Legion)  
 󲇡 | 𔖱 𔖲 100  
 
+󲀅 󲀆 󲀇 󲀈 heliox heq ≈ igi 𒅆 ?
 
 Phaistos  
 𐇐 𐇑 𐇒 𐇓 𐇔 𐇕  

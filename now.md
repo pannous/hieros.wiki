@@ -13,7 +13,8 @@ PIE √nu “now” νῦν nûn Slavic *nyně*  нꙑнѣ nyně Lithuanian nūn
 𒀀𒉏𒈠 	a-num-ma  
 𒀀𒉏𒈠 	now  
 
-# maintenant ⇔ en ce moment ⇔ [[manu]] [[tend]]  
+# maintenant ⇔ en ce moment ⇔ [[manu]] [[tend]]
+𓏇 𓈖 𓇳 | today | maintenant  目前 mùqián 'now'
 
 𒀉 IT in 𒀉𒊺 itše itso jetzt এতিয়া etia ܐܵܕܝܼܵܐ ādīyā այժմ ayžm "now" ⇔ અધુના adhunā nunc now 𐌽𐌿 nu  
 

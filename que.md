@@ -3,6 +3,9 @@
 𒂵 GAʳ gar 𓐍 𓂋 𓀒 kar que ⲕⲉ ⲕⲁⲓ ⲕⲉⲧⲓⲍⲉ ⲕⲁⲓⲧⲟⲓ ⲕⲁⲓⲥⲓ ⲕⲱⲥ que "and"
 
 𐎓 ʿ ʕ ع ע  voiced pharyngeal fricative
+
+𐇡 󲃛 ṯc Eck 𒌋 [[que]] "and"
+
 𓐍 ≈ ዐ 𐤏 𐪒 𐩲 𐡏 ʿ @ Halaham
 
 ʿ 𐩲 𐓫 oin 𓐍 ☉ 𓂂 𓁹 ዐይን 𐎓𐎊𐎐 ʿayn ع ⵙ yas ע ʘ 

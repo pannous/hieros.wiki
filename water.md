@@ -74,7 +74,7 @@ eau < ab < Ob < Ebbe < Elbe alba (white)
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| 𒄷𒁓 Hubur "watercourse" or "netherworld"  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| < 𓈎 𓃀 𓃀 𓈗 quib aqua cool pool 𒆸 𒇥 𒇧  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
-𓎛 𓃀 𓃀 𓏏 𓈗 | water| Hwabbter  
+𓎛 𓃀 𓃀 𓏏 𓈗 | water| Hwabbter   湖泊 húbó húpò lake
 ⇔  
 𓎛 𓂝 𓊪 𓈗 | inundation | Heben high (Tiden)Hub  
 ⇔  
@@ -251,3 +251,6 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𓃯 ≈ 𓃗 in 𓄿 𓊃 𓃀 [[𓄁]] asb 𓃗 اسب [[𓊩]]  河马 hémǎ hippopotamus
 
 𐇼 𐘽 •wr 𔕐𔕑 ᵛIAʳ 𓈘 way weir 𓍯𓄿𓏏𓈐  𐀞 pa path pons 𒿲 pe 𒾙 po 𐠟 pe ob heb bi 2 [[water]]
+
+𓇋 𓂋 𓏏 𓏏 𓏈 | milk | veyʳtät > ወተት wätät ≠ water
+𓇋 𓁹 𓏏 𓏏 𓏊 | milk | veyʳtät > ወተት wätät ≠ water

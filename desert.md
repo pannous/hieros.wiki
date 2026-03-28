@@ -2,9 +2,11 @@
 
 𓂧 𓏏 𓅟 𓈉 | the Red Land, desert |  
 
+𓂧 𓈙 𓂋 𓏏 𓊖│ dšrt  │desert, Red Land دشت dasht "plain/steppe"
+
 𓏏 𓈙 𓅱 𓀀 | deserter |  
 
-# Sahara  
+# Sahara
 𒅖 saḫar صحرة ṣaḥara "desert" 𒃻𒁺𒌋 šá-du-u šádū •de'šárdū ⇔ 𒑙𒈫  
 𒅖 saḫar чөл сүл шӧл sül soil, earth, dust, dirt, desert  
 𒅖𒎌 ṣaḥrāʾmes ˢérimos έρημος  
@@ -29,7 +31,7 @@
 𓐕 𓏏 𓈉 | desert, necropolis |  
 𓐕 𓏏 𓊖 | estate |  
 
-# 𓏱 Mauretania  
+# 𓏱 Mauretania
 𓌻 𓂋 𓅱 𓈉 | desert | Land of the dead 𓏱  
 𓌻 𓂋 𓅱 𓈉 | desert |  ⇔ 𓊿 ምዕራብ məʿrab [[West]]  
 

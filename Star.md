@@ -21,6 +21,8 @@
 4 [[side]]s sidere sīdus “star; constellation” ⇔ [[set]] [[sit]] [[steh]] Stunden  
 sidereal (of or relating to the stars)  
 
+5 elements / divisions of year into 72 * 5 = 36 * 10  𓇻 decan double hours see voynich 18 * 20 
+
 𓎼 𓈖 𓄡 𓇼 | serve (someone) |  
 𓎼 𓈖 𓄡 𓏏 𓇼 | star | •günϧẖatra नक्षत्र nakṣatra [[night]] child/servant/ruler  
 𓎼 𓈖 𓄡 𓏏 𓇼 | star | •gündzy ≈ кӧдзыв ködźyv ⇔ ኮኾብ koxob 𓋴 𓃀 𓇼  

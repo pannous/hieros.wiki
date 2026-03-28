@@ -1,6 +1,7 @@
 [[𓌢]] δων > #śn  
 [𓊀](𓊀) 𐌳𐍂𐌹𐌿𐍃𐌰𐌽  
 [[𓌨]]  
+[[𓆃]] 𓇋 down feather
 
 [[𓌢]] down  𓂧𓎛𓅪 𓂧𓂋𓀜  дно dno дъно́ dǎnó  
 [[𓌢]] бын (byn) Boden bottom < बुध्न budhna πυθμήν puthmḗn πυθμένας pythménas  > πάτος (el) m (pátos) пыдӧс (pydös)  

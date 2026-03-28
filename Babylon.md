@@ -1,10 +1,11 @@
 # Babylon
 
 𓃀 𓃀 𓂋 𓏤 𓈉 Babylon Babarion Barbar/Baba.land 𓈉  
+𓅡 𓅡 𓃭 | Babylonia | Orthography at the time of Darius 
 
-𒆍𒀭𒊏𒆠 Bāb.Iraⁿ 𓇼𓊹 Inri "Gate of God(s)" ⇔ Theran 𓊹 𓏏 𓂋  𓊹 𓈖  
+𒆍𒀭𒊏𒆠 Bāb.Iraⁿ 𓇼𓊹 An.ra Inri "Gate of God(s)" ⇔ Theran 𓊹 𓏏 𓂋  𓊹 𓈖  
 𒆍𒀭𒊏𒆠 Bab.Iluⁿ [[PSM]]  
-𒂍𒀭𒊏𒆠 (sic?)  
+𒂍𒀭 𒊏 𒆠 (sic?)  
 ⇔  
 𒆍 bābu [[door]] / [[gate]]  
 𓉐 باب bāb  

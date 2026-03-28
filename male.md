@@ -1,9 +1,13 @@
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas* “man”  
-𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn ⇔ person pêre pria @ Malay  
+𐘂 𐀞 𐝀 𒉺 PA papa see [[gender]] 𓅬 הpūr 𓅭  •puer parrulo <> par [[bull]] (p)[[article]]
 
-mêre mare ≠ male mule  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | p.ar.ei.sen पुरुष puruṣa පුරුෂ puruṣa < *pŕ̥Hṣas* “man”  
+𓅷 𓄿 𓇋 𓇋 𓂺 𓀀 | male, man | parai.sen ἄρσην ᵖársēn fir vir[[son]] ⇔ person pêre pria @ Malay  
 
-𒈬 MUˡ male  
+mêre mare ≠  male mule 
+
+𓏱  مردانه merdane مَرْدَانَہ mardāna mortal [[man]]
+
+𒈬 MUˡ male মতা mota muani мъ́жки mǎ́žki masculine ma.scul? mās.cul! mans 𓂸 nam 男 nán
 
 𒈬 MUⁿ mans [[𓂸]] manhood  𓋴𓂸𓏏𓄔 šatti Schwanz (vulgar) ⇔  
 

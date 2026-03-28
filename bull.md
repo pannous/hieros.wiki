@@ -108,3 +108,5 @@ Complete reduction in alphabets
 वृषभैः (vṛṣabhaiḥ): with bulls (a metaphor for allies)  
 
 𒊏 	ᵖra 	≈ 𓂋 à  "for, to"  dative 𒋛 ≈ 𓄏 𓄋 •pra [[part]] @ [par](bull)
+
+𓉶 obelisk  ὀβελός 'nail, spit' √ st <> 𓄏 bull pillar ?

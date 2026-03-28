@@ -22,8 +22,11 @@ h l ḥ m ø w  ṯ   r b   t  ḏ   š   k  n  ẖ č  ś  p   ỉ  ʿ ḍ  g  
 𐎅	𐎍	𐎃	𐎎	𐎖	𐎆 𐎘  𐎗(𐎁) 𐎚 	𐎛 (𐎌  𐎋 𐎐	𐎇	𐎒	 𐎕	𐎔 	𐎀 𐎓 𐎑	𐎂	𐎄	𐎂	 𐎉 𐎑    𐎊 )  (20+7) 
 𐩠 𐩡 𐩢 𐩣 𐩤 𐩥  (𐩻)𐩦 𐩧 𐩨   𐩩  (𐩹)𐩪    𐩫  𐩬  𐩭 𐩮  𐩯  𐩰  𐩱  𐩲  𐩳  𐩴  𐩵  𐩶  𐩷  𐩸  𐩹 𐩺 (𐩻) 𐩼 
 
-h l ḥ m q   w  š r b t    s k n   f ḫ ʾ     ʿ ḍ g    d ġ ṭ  z y ṯ ẓ   (duqm inscription)
-𝈩 󲅇 ⋔ 𝈤 𝈟   𐪅 ሠ ' በ +    ի 𐩫 |   አ 𐩠 X     𐩲 ⴲ 𓏭   ዐ ᚄ 𝈙  ዘ የ 𐩻 𝈐
+h l ḥ m q   w  š r b t    s k n   f ḫ ʾ     ʿ ḍ g     d ġ ṭ     z y ṯ ẓ   (duqm inscription)
+𝈩 󲅇 ⋔ 𝈤 𝈟 𐪅 ሠ ' በ +   ի 𐩫 |   አ 𐩠 X   𐩲 ⴲ 𓏭  ዐ ᚄ 𝈙  ዘ የ 𐩻 𝈐
+
+󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠 󿑩 󿐣 󿐃 󿑪 󿑫  󿐗 󿐅 󿑀  
+
 
 ⋔ 𝈤 𝈟 ≈ ⋔ 𝈤 𓏏 +  ḥmd ḥmdt "great praise" often to 𝈤⋔የ #mḥy muḥyī Amose
 

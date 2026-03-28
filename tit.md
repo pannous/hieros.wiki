@@ -1,8 +1,8 @@
 𓂒𓂒  [[breast]]  
 𓂑𓂑  
 𓏏𓏏 tits τιτθός titthós teta 𐎘𐎄 ṯid Zitze 𓂒𓂒 ثَدْي ṯady ديد dēd ⇔ 𓃀 𓈖 𓏏 𓏏 𓂒 𓄹 𓏥  
-
 𓏏 tell ≈ #tulû 𓏏𓏏 [[tit]] (bosom)  
+𐇖 ti @ phaistos
 
 [𓆴](𓆴) Zeit at [[𒌓]] ... a.d.  
 [[𒃮]] ≠ 𒂃  TUḪ, DU₈ (𐎔𒊺 DUDŠE ) tits 𓏏𓏏  

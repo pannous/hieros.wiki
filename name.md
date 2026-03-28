@@ -126,3 +126,14 @@ There are hundreds of euphemism for this 𓂸 delicate object.
 
 𒊏𒈠𒉌 ra-ma-ni  
 𒊏𒈠𒉌 reknown, own  
+
+# Names
+Names with Egyptian origins
+𓌸 𓂋 Maria Amir 
+𓌸 𓂋 𓏏 Murat
+
+Sebastiānus, name of an early Christian saint, from ancient city of Sebaste in Asia Minor (modern Sivas, Turkey)
+σεβάζομαι (sebázomai, “to feel awe, revere”)  σεπτός (septós, “august”)
+𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 | riches, wealth, precious things, dainties (to eat) | 
+𓋴 𓍿 𓊪 𓏏 𓍉 𓄗 𓄯 𓏥 | (collective n.) choice things (of food) | <> √ super <> special specialities
+𓋴 𓃀 𓈎 𓂾 | (adj.) splendid, precious | special ~ splendid ++

@@ -1,8 +1,10 @@
-# guerre  
+# guerre
 
 𒉽 KUR₂ (Kreuz/cross/guerre) ⚔ 𒄈 [GÍR](GER)  
 
 𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle | guerre ≈ giraffe ≈ anGriff  
+
+𐇮 𓅄 •kur krieg > hor hawk
 
 𐎌𐎗𐎗 šrr "enemy"  
 
@@ -52,7 +54,7 @@ akar	¿ 	gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu
 akar  ¿   gear "util"  
 
 
-# guerre & gram  
+# guerre & gram
 𓈍 𓂝 𓏲 𓆱 𓏥 | weapons, arms | 𓂝 𓏲 arms!  
 
 𓈍 𓂝 𓂋 𓂡 | rage | •curiva ≈ zuřivost  

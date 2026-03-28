@@ -13,10 +13,9 @@ Folio 49b (page 98) of the Voynich Manuscript contains Indo-Arabic numerals pres
 
 Whether these annotations were contemporary and informed or later guesses, the repeating character sequences do hint at a true connection with numerals:  
 
-folio 57 back, line 3  
-󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐅 󿑀  
-󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡  versus
-󿐔 󿐃 󿐗 󿐌 󿐰  󿐢 󿐊 󿐡
+󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐅 󿑀  folio 57 back, line 3   
+󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡  versus 
+󿐔 󿐃 󿐗 󿐌 󿐰  󿐢 󿐊 󿐡    Folio 49b  󿐰 ≈ 󿐛  󿐠 ≈ 󿐡 ☑   ( ᕐ ≈ 󿐃 ≈ 󿐏 ≈ ς ≈ 𝞻 ≈ ҁ ≈ 4 !    )
 
 also see 󿐉 / 󿐔 first letter of odd / even months (article?)
 
@@ -28,23 +27,23 @@ The numbers on the 'Astrolabe' [f57v](https://www.voynichese.com/#/f57v/431) are
 
 Interestingly numerals in the various derivatives of Brahmi scripts (in 5½ out of 7 cases) show a remarkable resemblance:  
 
-Voynich numbers :  
-1 ≈ 󿐔 EVA 'o'  a / ein / [[π]] proto- prefix [[article]] 󿐔- 󿐔󿐡- 󿐔󿐠-  
+Voynich numbers folio 57:  
+1 ≈ 󿐔 EVA 'o'  a / ein / [[π]] proto- prefix [[article]] 󿐔- 󿐔󿐡- 󿐔󿐠-   (󿐔 even vs  󿐉 for odd months)
 2 ≈ 󿐃 EVA 'r'  
 3 ≈ 󿐗 EVA 'y'  
-4 ≈ 󿐌 EVA 'c' 󿐆 'e' 󿐏 'h' ?  
-5 ≈ 󿐰 EVA 'v' 󿐛 ≈ 𓎆  
-6 ≈ 󿐢 EVA 'k'  
+4 ≈ 󿐌 EVA 'c' 󿐆 'e' 󿐏 'h' ⚡︎ ?  
+5 ≈ 󿐰 EVA 'v' 𓎆 ≈ 󿐛  
+6 ≈ 󿐢 EVA 'k'  6/7 ?
 7 ≈ 󿐊 EVA 's'  
-8 ≈ 󿐡 EVA 'p'  
+• ≈ 󿐡 EVA 'p'  
 
 Brahmi:  
 1 ≈ 𑇑 ౧ ၁ ᧑  
 2 ≈ २  
-3 ≈ 󿐗 ≈ 𑽒 ≈ ৩ ≈ ၃  
+3 ≈ 󿐗 ≈ ৩ ≈ ၃   ≠ ౨ 𑽒
 4 ≈ 󿐆 ≈ ၄ ≈ ༤  
 5 ≈ 𓎆 ≈ 𑁖 ≈ ༥  II. 'ᵓ' ٥ @ arabic  𑁖 5 "pancha" ≈ 𐨤 "p" @ Kharosthi  
-6 ≈ 󿐢 ≈ 'ꠉ' ≈ ೬ ≈ 𑽖 ?  
+6 ≈ 󿐢 ≈ 'ꠉ' ≈ ೬ ≈ 𑽖 ?   
 7 ≈ ౭  
 8 ≈ 0 ≈ P ?  
 
@@ -54,7 +53,7 @@ Brahmi 		|Telugu | Myanmar| Other
 ------------|-------|--------|---------------  
 𑁒 ONE 		| ౧		| ၁  	 | 𑇑 Sharada, Kawi, ൧ ୧ ᧑ Tai Lue  
 𑁓 TWO 		| ౨    	| ၂ 	 | २ Devanagari  
-𑁔 THREE 	| ౩ 		| ၃ 	 | ৩ Bengali 𑽒 Kawi  
+𑁔 THREE 	| ౩ 		| ၃ 	 | ৩ Bengali 
 𑁕 FOUR 		| ౪ 		| ၄ 	 | ༤ Tibetan S Bengali Burmese  
 𑁖 FIVE  		| ౫    	| ၅ 	 | 𑁖 Brahmi Bengali ৫ ≈ c Sindhi ५ Nepali-Marathi-Gurkhali  
 𑁗 SIX    		| ౬ 		| ၆ 	 | ೬ Kannada early form! 300BC-700CE Andraha … Nepali 12th CE  
@@ -157,8 +156,6 @@ Explanations for the strange scorpion, "double" Aries and Taurus:
 • Second "Taurus" 牛 (niú „Ochse/Kuh“) can be explained by author as mismatch between Capricornus und Aquarius!  vs Turtle 玄武 Xuánwǔ  
 
 
-
-
 curved garland linking their mouths => 13,14 ?  
 https://voynichportal.com/2013/07/27/the-voynich-zodiacs/  
 ZODIACS: ♈goat ♓pisces ♈goat ♉oxus ♉oxus ♊gemini ♋cancer(lobsters) ♎libra virgo ♌leo ♏ursa+pole ♐archer  
@@ -170,7 +167,7 @@ Voynich character entropy only compatible with tonal languages, as
 Many classes of cyphers are ruled out  
 Two dialects, five hands  
 Brahmi numerals / numbers  
-Chinese calendar ( 360 = 2 * 12 * 15 )  
+Chinese calendar ( 360 = 2 * 12 * 15  or  72 * 5 = 18 * 20 )  
 Numerals coincide with letters, similar to Greek and Sanskrit ancestors.  
 
 The authors …  
@@ -179,7 +176,7 @@ The authors …
     had good handwriting,  
     had limited artistic abilities (the quality of drawings clearly improved as he worked on the VMS).  
     had practically no geometric sensibility or education.  
-    did not give much tought to layout (bent and tilted lines, uneven line spacing, crooked template-drawn circles, overlapping ad overflowing diagrams, etc. etc.)  
+    did not give much tought to layout (bent and tilted lines, uneven line spacing, crooked template-drawn circles, overlapping and overflowing diagrams, etc. etc.)  
     worked at the VMS for many months, perhaps several years.  
 
 <!-- The botanical images are about as scientific as medival third hand depictions of elephants and giraffes:  
@@ -200,11 +197,9 @@ Two languages/dialects 4-5 hands
 
 
 Topics are correlated with the different 'hands':  
-
 ![](https://user-images.githubusercontent.com/516118/255876020-edc5fea7-f254-4c72-b8ed-979dfd70efa3.png)  
 
 Topics cluster with specific words:  
-
 ![](https://user-images.githubusercontent.com/516118/255875765-06c85bb7-d0a7-466b-bbcd-54faaa5cc639.png)  
 
 Most frequent words by topic (using standard EVA transcription, NOT to be read phonetically):  
@@ -216,10 +211,13 @@ Topic 3: okeol cheol gokeey gokeol okey cheor cheey shey sheol ckhey cheody ol c
 Topic 4: gokaiin al gokain gokeedy otaiin ar gokeey lkaiin chey gotaiin oteey lchedy chol chy raiin lkeey gotain chaiin otain  
 Topic 5: okaiin or gokain ol gokar chol gokaiin okar okaiin goal godaiin gokol otain okain okal chdy kaiin olkain gotaiin okol gokeo  
 
+Topic 0,1: most 'European'   gok(e) prefix
+Topic 2: Completely different language or key!? al...  aiin ok-aiin ot-aiin oteos oteey 
+Topic 3,4,5: Completely different language or key!?
 
 Chinese phonology has a very limited set of consonants at the end of words, mostly n and g, rarely r and in Cantonese some exceptions. Words starting with consonants are mostly of the form a- wu- /u/ yi- /í/. This motivates a very preliminary incomplete mapping:  
 
-Map d⇨ń dy⇨ng l⇨ƞ o⇨í/yi go⇨yi'  
+Map dy⇨ng d⇨ń l⇨ƞ o⇨í/yi go⇨yi'  
 
 Topic 0: cheng ńaiin sheng íƞ aiin chíƞ ír ar yi-keeng yi-keng yi-kain chey yi-keey yi-kaiin shey aƞ ńar chír ńaƞ íkaiin  
 Topic 1: ńaiin chíƞ chír thy chy shíƞ shí cthíƞ cthír shír shy chí ng chaiin ńain yi-tchy ítchy cheír ńír they  
@@ -235,7 +233,7 @@ Speculative phonology of some numbers is consistent with above mapping:
 2 ≈ २ 'r'  
 3 ≈ '9' ≈ ၃  ?  
 4 ≈ 'ˢ' 'ᶜ' ⇔ ၄ ༤  'ci' / 'si'  vs  𑁕 𑁪 ૪ ੪ ৪ 𑀫 MU 𔖻 𔑿 mi mu 𔗘 𒐼 le'mu 𒇹  
-5 ≈ '𓎆' ≈ 𑁖 ≈ ༥ II. ᵓ ٥ @ arabic ⇔ ه/و hu/wu ?  
+5 ≈ '𓎆' ≈ 𑁖 ≈ ༥   II. ᵓ ٥ @ arabic ⇔ ه/و hu/wu ?  
 6 ≈ ꠉ บ ೬ ⇔ ៦ ๖ ໖ ၆ LO ល LY ឭ liao LLLA  ഴ LA  ல LA  ల PLA  ป LA ལ   BUT ౫ = 5 !  
 7 ≈ ౭ = ౭  si? qi?  
 8 ⇔ 0 ? P? pa 𐋨 ba ?  
@@ -243,32 +241,44 @@ Speculative phonology of some numbers is consistent with above mapping:
 Comparing the EVA readings to modern Chinese:  
 
 1 ≈ 󿐔 EVA 'o' yi  •ain
-2 ≈ 󿐃 EVA 'r' er  
-3 ≈ 󿐗 EVA 'y' san ⚠️ σ 'ng' in -dy  
+2 ≈ 󿐃 EVA 'R' er  (12 in folio 57 / ⚠️ 4 in folio 57 ) wrong guess by later annotator?
+3 ≈ 󿐗 EVA 'y' san ⚠️ σ 'ng' in -dy 󿐉 
 4 ≈ 󿐌 EVA 'c' si 󿐆 'e' 󿐏 'h'  
 5 ≈ 󿐛 EVA 'v' wu  
 6 ≈ 󿐢 EVA 'k' liao ⚠️  
 7 ≈ 󿐊 EVA 's' qi  
 8 ≈ 󿐡 EVA 'p' ba  
 
-folio 57 back, line 3  
-󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐅 󿑀  
+folio 57 back has an extra sign/number between 󿐛 and 󿐢 :
+󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠 󿑩 󿐣 󿐃 󿑪 󿑫  󿐗 󿐅 󿑀  
 
-1 ≈ 󿐔 EVA 'o' yi ain 
-2 ≈ 󿐚 EVA 'l' ≈ er ≈ 󿐃   zwirbel?
-3 ≈ 󿐉 EVA 'd' ≈ drei / dʰan ≈ san ≈ 󿐗
-4 ≈ 󿐃 EVA 'r'  ᵛr vier 
-5 ≈ 󿐛 EVA 'v' wu  
-6 ≈ 󿐜 EVA 'x' ˢx six  󿐜≈ 六 liù  ≠ 󿒜
+Brahmi          |Telugu | Myanmar| Other  
+------------|-------|--------|---------------  
+𑁒 ONE           | ౧             | ၁      | 𑇑 Sharada, Kawi, ൧ ୧ ᧑ Tai Lue  
+𑁓 TWO           | ౨     | ၂      | २ Devanagari  
+𑁔 THREE         | ౩             | ၃      | ৩ Bengali 
+𑁕 FOUR          | ౪             | ၄      | ༤ Tibetan S Bengali Burmese  
+
+1 ≈ 󿐔 EVA 'o' yi ain   ౧ ၁ 𑇑  ☑ 
+2 ≈ 󿐚 EVA 'l' ≈ er ≈ 󿐃  两 liang 𓍼         󿐚 ≈2 mirrored
+3 ≈ 󿐉 EVA 'd' ≈ drei ౩ dʰan ≈ san ≈ 󿐗   󿐉 ≈ 3 mirrored
+4 ≈ 󿐃 EVA 'r'  ᵛr vier <> 󿐌 'si' ၄
+5 ≈ 󿐛 EVA 'v' wu    𝍮 𝍯
+6 ≈ 󿐜 EVA 'x' ˢx six  󿐜≈ 六 liù  ≠ 󿒜  󿐜 ≈ 󿐛 1+5 / 5+1  (Papuan languages, Austronesian, Mayan  lima + sa )
 7 ≈ 󿐢 EVA 'k' ≈ qiᵇ 
-8 ≈ 󿐄 EVA 'm'  八 𓏠 𓈖 𓃒 аңмең
-9 ≈ 󿐠 
-10 ≈ 󿑩  (2×5 L·󿐛 only in Amazonian Australian Papuan languages, Sino-Tibetan ⍿ > ⟊ );
+8 ≈ 󿐄 EVA 'm'  八 𓏠 𓈖 𓃒 ᵇаңмең  V101 'p' ≈ ba
+9 ≈ 󿐠 EVA 'f' pʰsi ψ  𓊪 𓋴 𓆓 ≈ 󿐠/󿐡/󿑒
+10 ≈ 󿑩  (2×5 L·󿐛 decimal di·quim [[10]] only in Amazonian Australian Papuan languages, Sino-Tibetan ⍿ > ⟊ );
+11 ≈ 󿐣 ≈ 11 
+12 ≈ 󿐃 ≈ 2² ⚠️ ≈ 4
+13 ≈ 󿑪  ⚡︎
 
-
+Niger-Congo languages are tonal and have 6 = 1+5
 
 5 out of 8 EVA mappings match the expected phonology reasonably well!  
 Note that we don't know which Sino-Tibetan dialect exactly is represented, nor do we know with 100% certainty the phonology of reconstructed Chinese dialects, thus 'reasonably well' in this context is the best we can hope for.  
+
+double decans? 󿐔 2 󿐚 4 󿐉 6 󿐃 8 󿐛 10 󿐜 12 󿐢 14 󿐄 16 󿐠 18 󿑩 20 󿐣 22  ( 󿐛 ≈ 𓎆 10  󿑩 score)
 
 If there is any reason in thes mapping it frees the EVA l 󿐚  
 
@@ -622,42 +632,52 @@ Strike-through ligature forms:
 
 󿐚 looks more like 𐋁 𐙪 Ⴟ ≈ 𓍳 𓍲 𐠦 ɡ @ Berber šʳ < tṛ́ 𐙞 𓍶 #šn < [[turn]]  
 
-28  
+3 󿐔 O
+4 󿐚 P
+5 󿐉 Q
+6 󿐃 R
+7 󿐛 S
+8 󿐜 T
 
 # Astrolabe numerals numbers [f57v](https://www.voynichese.com/#/f57v/431) ![4x17](https://pannous.com/files/voynich_astrolabe_4x17.png)
-0 / 1  󿐔  EVA o(82) 󿐐 󿐒 󿐓 󿒁 󿐕 󿐖 vs 󿐗  
-1 / 2  󿐚  EVA l(58) 󿒧 𐠦 𐋁 vs 󿐗 vs 4 in contemporary latin  
-2 / 3  󿐉  EVA d(51) 󿒨 󿐋 󿐂  
-3 / 4  󿐃  EVA r(98) ≈ 12 󿒠 󿑏 󿑤 󿑠 󿒀 󿐱 󿐊  
-4 / 5  󿐛  EVA v(7) 󿒲  vs 7 in contemporary latin  
-5 / 6  󿐜  EVA x(9) 󿐼 󿐽 󿐾 󿑹 ≠ 𐀺 ᵍwoʳ  
-6 / 7  󿐢  EVA k(13)  
-7 / 8  󿐄/󿐟 EVA m(11)  ⚠️ ≠ k 󿐞 󿑰 󿑮 󿑘 󿐷 ≈  
-8 / 9  󿐠/󿐡/󿑒  p(5)/f(8)/?  󿓘 󿓙 󿓚 󿑟 󿑡 󿑺  𓊪𓋴𓆓  
-9 /10  󿑩  EVA @169;v  (2×5 L󿐚×󿐛) !  󿐣 󿐃 @169; is just the 'L' part  
-10/11  󿐣  EVA t(8) (11 󿐚󿐚)  
-11/12  󿑏  EVA ? ⚠️ ≆ 󿐃 4 r(98) ≆ 7 󿐞 󿐟 󿑠 ≠ 󿑤 󿐊  ⚠️  
-12/13  󿑪  EVA @170  
-13/14  󿑫  EVA @171  󿐀 + 󿑮 + 󿐁 ligature?  ⇔ 󿐷 ♑ 󿑸 󿑜  
-14/15  󿐗  EVA y(151) 󿐘 󿐙 󿑭 vs 󿐈 󿐕 󿐖  
-15/16  󿐅/󿐌 EVA c(7) 󿐴 ≈ 󿐆 󿐇 󿐎 󿐏 h  
-16/17  󿑬/󿑀 EVA @172 󿑁 󿒃 ⇔ 󿐝 󿑧 ? 󿒸 󿒺  vs 󿐅 ≠ 󿐃 'r'  
-absent :  󿐀 󿐁 via ligature  󿑫 ≈ 󿐀 + 󿑮 + 󿐁  
-absent : 17 󿑀 ≈ 󿐝 EVA q? 12 󿑏 ≈ 󿐊 EVA s?   󿒘 󿒙 󿐝 󿑧 󿑨  󿐊 󿐑  
+󿐔󿐣 ≈ al- prefix?  󿐔󿐢 ≈ αη  󿐗󿐣  
+Α Β Γ Δ Ε Ϝ Ζ Η Θ Ι Κ Λ 
+α β ζγ δ ε ϝφ γζ η ι  θ κ λ μ νξ οω πφ ξ  ϱ ςσ ψ τ θ υ φ ω χ υ ζ ϊ ϋ ό ύ ώ ϐ  
+α β γ δ ε (ϝ) ζ η θ ι κ λ μ ν ξ ο π ρ σ τ υ φ χ ψ ω
+ 
 
-17 may show up in schemes such as in In ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) [Astronomical_ceiling](https://en.wikipedia.org/wiki/Astronomical_ceiling_of_Senenmut's_Tomb)  
+α a 0 / 1  󿐔  EVA o(82) 󿐐 󿐒 󿐓 󿒁 󿐕 󿐖 vs 󿐗  
+β b 1 / 2  󿐚  EVA l(58) 󿒧 𐠦 𐋁 𓍲 vs 󿐗 vs 4 in contemporary latin  
+γ c 2 / 3  󿐉  EVA d(51) 󿒨 󿐋 󿐂  𓎝 𓎛 
+δ d 3 / 4  󿐃  EVA r(98) ≈ 12 󿒠 󿑏 󿑤 󿑠 󿒀 󿐱 󿐊  
+ε e 4 / 5  󿐛  EVA v(7) 󿒲  vs 7 in contemporary latin  
+ζ  f 5 / 6  󿐜  EVA x(9) 󿐼 󿐽 󿐾 󿑹 ≠ 𐀺 ᵍwoʳ  
+η g 6 / 7  󿐢  EVA k(13)  
+ι h 7 / 8  󿐄/󿐟 EVA m(11)  ⚠️ ≠ k 󿐞 󿑰 󿑮 󿑘 󿐷 ≈  
+θ i 8 / 9  󿐠/󿐡/󿑒  p(5)/f(8)/?  󿓘 󿓙 󿓚 󿑟 󿑡 󿑺  𓊪𓋴𓆓  
+κ j 9 /10/11  󿑩  EVA @169;v  (2×5 L󿐚×󿐛) !  󿐣 󿐃 @169; is just the 'L' part  
+λ l 10/11/12  󿐣  EVA t(8) (11 󿐚󿐚 󿐔󿐔 2ˣ1)  L because of 󿐔󿐣 ≈ al- prefix 
+μ m 11/12/13  󿑏  EVA ? ⚠️ ≆ 󿐃 4 r(98) ≆ 7 󿐞 󿐟 󿑠 ≠ 󿑤 󿐊  ⚠️  
+ν n 12/13/14  󿑪  EVA @170  
+ξ x! 13/14,15  󿑫  EVA @171  󿐀 + 󿑮 + 󿐁 ligature?  ⇔ 󿐷 ♑ 󿑸  󿑜   <> EVA i 󿐀 j 󿐂 m 󿐄 n 󿐁 YHWH?
+ω o 14/15/16  󿐗  EVA y(151) 󿐘 󿐙 󿑭 vs 󿐈 󿐕 󿐖  ≈ 󿐔󿐢 ≈ αη  󿐗󿐣 il/el/al/ul/yl ω≈w
+χ ? 15/16/17  󿐅/󿐌 EVA c(7) 󿐴 ≈ 󿐆 󿐇 󿐎 󿐏 h  
+? ? 16/17/18  󿑬/󿑀 EVA @172 󿑁 󿒃 ⇔ 󿐝 󿑧 ? 󿒸 󿒺  vs 󿐅 ≠ 󿐃 'r'  
+absent :  π ρ σ τ υ φ χ ψ ω   π≈β≈φ ρ≈λ σ≈ζ τ≈δ  ω≈υ≈o   χ ψ  unused: κ! ξ ≈ 󿐀 + 󿑮 + 󿐁  i.k.s ≈ x ?
+absent : letters 󿐀 󿐁 via joined ligature  󿑫 ≈ 󿐀 + 󿑮 + 󿐁  
+absent : 17 󿑀 ≈ 󿐝 EVA q?  
+absent : 12 󿑏 ≈ 󿐊 EVA s?   󿒘 󿒙 󿐝 󿑧 󿑨  󿐊 󿐑  
+absent : EVA 's'  󿐊 only in other system occupying 󿐄/󿐟 between 󿐢 and 󿐠/󿐡/󿑒
+
+17 may show up in schemes such as in In ![Tomb_of_Senenmut](https://upload.wikimedia.org/wikipedia/commons/4/43/Astronomical_Ceiling%2C_Tomb_of_Senenmut_MET_DT207429.jpg) [Astronomical_ceiling](https://en.wikipedia.org/wiki/Astronomical_ceiling_of_Senenmut%27s_Tomb)  
 365 = 12 "months" à 24 days + 5 extra days BETWEEN MONTHS + 17 see half-[[decan]]s  
 
-# mariner’s astrolabe or a nocturnal.
-https://ciphermysteries.com/2010/07/01/astrolabes-nocturnals-and-voynich-manuscript-page-f57v  
-
-𓇳 Ra Sun in center "only came into use around 1480" => "Polaris" ƒ?  
-
-󿑫 was in fact 󿐀 + 󿐷 ≈ 󿐀 + 󿐁 joined by 󿑮 (later added) so the absent characters are now ALL explained!  
+󿑫  was in fact 󿐀 + 󿐷 ≈ 󿐀 + 󿐁 joined by 󿑮 (later added) so the absent characters are now ALL explained!  
 why the strange 'ligature'? 'cipher' or other 'reason' 󿑯 󿑐 󿒧 󿐂  
 
 AGAINST the 17⇨18 un-merger theory is this wheel with 17 entries:  
 https://www.voynichese.com/#/f67v1/exa:sotey/720.5999755859375  ( 0 ≈ ø as hidden number?)
+But the sun does have 18 spokes!
 
 4 × 18 = 72 now makes sense as 72 x 5° = 360° 𓎆 ≈ [[day]]n in 𓂋𓎆𓎆𓎆 = 1/30 = one day  
 
@@ -679,9 +699,17 @@ The 72-fold name is highly important to Sefer Raziel HaMalakh. It is derived fro
 
 •In Greek astronomical texts, 72 is linked to the precession of the equinoxes (≈ 1° every 72 years, known from Hipparchus onward). This was treated numerically, not as a partition of the zodiac.  
 
+
+18 one less then 19-year Metonic cycle. 󿑫  triple ligature 14,15,16? 󿐗 17 󿐌 18 󿑀 19?
+
+# mariner’s astrolabe or a nocturnal.
+https://ciphermysteries.com/2010/07/01/astrolabes-nocturnals-and-voynich-manuscript-page-f57v  
+
+𓇳 Ra Sun in center "only came into use around 1480" ƒ => "Polaris" ƒ  
+
+
 Medieval scholars (e.g. Ramon Llull, d. 1316) used rotating wheels with alphabets to generate combinatorial sequences of divine attributes. Those wheels often had 16, 18, or 20 divisions. f57v has the exact “Llullian look”. ![b…r](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F5f%2F54%2Fd1%2F5f54d1a98fd8137cabec37d4a80a770d.jpg&f=1&nofb=1&ipt=4132130a20b48dfb4611a03369f0cee8886686c01957adc8e24f06c158d5da40) ![b…k](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fe5hougg55fx.exactdn.com%2Fwp-content%2Fuploads%2F2023%2F06%2FRamon-Llull-Memory-Wheel.jpg&f=1&nofb=1&ipt=dc7807ad232af3f7284c64382f1b50fd60701caffe2f78ee056ba42bc00cbb91) Starting with "B" though:  
-A = 𓇳 (center) / T Theos terminal?  
-9 x 2 /  
+A = 𓇳 (center) / T Theos terminal?  9 x 2 /  
 B bonum  
 C magnum  
 D durans  
@@ -709,7 +737,7 @@ Latin numbers: 󿐚 ≈ 𐠦 = 4 vs 2  󿐛 ≈ 7 vs 5
 Overlap with other numbers:  
 1 󿐔 ≈ 󿐔 EVA 'o' 𓇳 ✅  
 2 󿐚 ≈ 󿐃 EVA 'r' 𓆄 ≈ 12  
-3 󿐉 ≠ 󿐗 EVA 'y' 𓏘  
+3 󿐉 ≠ 󿐗 EVA 'y' 𓏘
 4 󿐃 ≠ 󿐌 EVA 'c' 󿐆 'e' 󿐏 'h' ?  
 5 󿐛 ≈ 𓎆 EVA 'v' 𓏏 𓇯 ✅  
 6 󿐜 ≠ 󿐢 EVA 'k' 𓊨𓁹  
@@ -717,9 +745,12 @@ Overlap with other numbers:
 8 󿐟 ≈ 󿐡 EVA 'p' ✅  
 9 󿐠/󿐡/󿑒  𓊪 𓋴 𓆓  𓉠 'new'  
 
-󿐔 ain as first letter of alphabet!  
+󿐔 ain as first letter of alphabet!   abc abjad?  #abcdef?
 
-1 α 𓇳 ᵖraᵗ  protoˢ proˢ ᵠerst ⲟⲩⲁ! first בראשית be'reshid πraš  
+folio 48 back, line 3   abçeᵈo gad o geᵈaco abgeᵈeeo çaco çeco cabo  ageead aiin alad aid ah
+
+
+1 α 𓇳 ᵖraᵗ  protoˢ proˢ ᵠerst ⲟⲩⲁ! ᚠ fu first בראשית be'reshid πraš  
 2 β 𓆄  shuᵇ  shubat ≈ zweit / zwein > •shuni 𒁹𒁹 šina שניים …  
 3 Γ 𓏘  qu    кхоъ qoʾ 𓏘 CIRᶥ ≈ 𓈎 TARᶥ third  
 4 Δ 𓅭 duck  ≈ 𒌉 DUMU ≈ 𓅬 ордек ᶠordek fourth  
@@ -730,18 +761,44 @@ Overlap with other numbers:
 9 Θ 𓉠 Nephthys ≈ Nun-phthys 𐦊 𓊪 𓋴 𓆓 ?  
 
 Inner circle ABC?:  
-󿐜 󿐊 󿐚 (preamble) :  
+󿐜 󿐊 󿐚 (preamble) 672 section :  
 
 a b c d e ef!  g h  i   j k l  m n  o p q r es  t u v  w x y z + [Ψ](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fe5hougg55fx.exactdn.com%2Fwp-content%2Fuploads%2F2023%2F06%2FBruno-Memory-Wheel-for-Composing-Mnemonic-Imagery.jpg%3Fstrip%3Dall%26lossy%3D1%26quality%3D60%26ssl%3D1&f=1&nofb=1&ipt=a580c60ee193662796edfa11e16302a023f8d131f25f72d81f83791896062eaf)  
 󿐔 󿐛 󿐚  󿐃 󿐟 󿐐󿔅  󿐉 󿑪  󿐎   󿐠 󿐊  󿐗  󿐚 󿐢  󿐜 󿐚 󿐃 󿒇  󿔆 󿐔  󿐃 𓎆  󿐣 󿐚 󿐊 󿐉 󿐗  
 1 5 2 4 8 aiin 3 13 16? 9 s 15 2  
+ain, pent, zwei, tetra, eight, 14
 0 1 2 4 8 16  
 
+󿐉 ≈ θ ≈ 𐌚 in  𐌚𐌀𐌌𐌄𐌋 θameliā family < Dämel 
+
 18 letter alphabet?  
+
 Irish Ogham  
 Icelandic Futhark 16 runes, variants later expanded to 18–19  
+ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ ᚷ [ᚹ] ᚺ ᚾ ᛁ ᛃ ᛈ ᛇ ᛉ ᛊ ᛏ ᛒ ᛖ ᛗ ᛚ ᛜ ᛞ ᛟ (24+1)
+
+󿐔 ᚠ F al'Pha ≈ fehu ᚠ first proto  ain as first letter of alphabet!   
+󿐚 ᚢ U < Veta < Beta bi 2
+󿐉 ᚦ T 3rd letter of al FaVeT < al'Phabet
+󿐃 ᚨ ᚱ H Hark / Hargam
+󿐛 ᚲ K Quint
+󿐜 ᚷ G 
+󿐢 ᚺ
+󿐟 ᚹ  
+󿐠 ᚾ naud 'need' ≈ nine
+󿑩  ᛁ  10
+󿐣 ᛃ  5+5 6+6
+󿑏 ᛈ 
+󿑪 ᛇ
+󿑫  
+󿐗  
+󿐅/󿐌
+󿑬/󿑀
+
+
+
+Maltese medieval scripts had ≈18 signs!  
 Hawaiian alphabet (1800ƒƒƒ) Polynesian languages often hover around 17–18 symbols  
-Maltese medieval scripts!  
 
 8 / 12 / 30  
 𒀭 on https://www.voynichese.com/#f67r2 (the “star map” with Pleiades-like clusters), stars are arranged in sevens, nines, and twelves. If f57v’s 72 is linked to those, the whole manuscript could be a compendium of “cosmic cycles” rather than one technical tradition. That is: f57v shows the abstract cycle; the zodiac folios show the applied version.  
@@ -831,8 +888,18 @@ f67v1 folio 67 v1.27 󿐔󿐢󿐆󿐆󿐔󿐉󿐐󿐀󿐀󿐁 󿐊󿐐󿐀󿐀 �
 f67v1 folio 67 v1.28 󿐔󿐢󿐊󿐏󿐆󿐆󿐔󿐉󿐗 󿐔󿐃 󿐐󿐃󿐐󿐚 ⭐⭐
 f67v1 folio 67 v1.29 󿐔󿐚󿐐󿐃 󿐐󿐃󿐔󿐢󿐗 ⭑⭐
 
+12 'hours' / months
+
+
 ![Initial letter separated](https://i.pinimg.com/originals/d5/50/a9/d550a99b2a4f542320cf3fcc70fd5c85.jpg)  
 ![Alfonsine Tables: random numbers](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Alfonsine_Table_in_Bnf_7432.jpg/500px-Alfonsine_Table_in_Bnf_7432.jpg)  
 data for computing the position of the Sun, Moon and planets relative to the fixed stars.  
 󿑘 󿐋 󿒨 󿐂 󿑯  
 󿐀 󿐁 󿐂 󿐃 󿐄 󿐅 󿐆 󿐇 󿐈 󿐉 󿐊 󿐋 󿐌 󿐍 󿐎 󿐏 󿐐 󿐑 󿐒 󿐓 󿐔 󿐕 󿐖 󿐗 󿐘 󿐙 󿐚 󿐛 󿐜 󿐝 󿐞 󿐟 󿐠 󿐡 󿐢 󿐣 󿐤 󿐥 󿐦 󿐧 󿐨 󿐩 󿐪 󿐫 󿐬 󿐭 󿐮 󿐯 󿐰 󿐱 󿐲 󿐳 󿐴 󿐵 󿐶 󿐷 󿐸 󿐹 󿐺 󿐻 󿐼 󿐽 󿐾 󿐿 󿑀 󿑁 󿑂 󿑃 󿑄 󿑅 󿑆 󿑇 󿑈 󿑉 󿑊 󿑋 󿑌 󿑍 󿑎 󿑏 󿑐 󿑑 󿑒 󿑓 󿑔 󿑕 󿑖 󿑗 󿑘 󿑙 󿑚 󿑛 󿑜  󿑝 󿑞 󿑟 󿑠 󿑡 󿑢 󿑣 󿑤 󿑥 󿑦 󿑧 󿑨 󿑩 󿑪 󿑫 󿑬 󿑭 󿑮 󿑯 󿑰 󿑱 󿑲 󿑳 󿑴 󿑵 󿑶 󿑷 󿑸 󿑹 󿑺 󿑻 󿑼 󿑽 󿑾 󿑿 󿒀 󿒁 󿒂 󿒃 󿒄 󿒅 󿒆 󿒇 󿒈 󿒉 󿒊 󿒋 󿒌 󿒍 󿒎 󿒏 󿒐 󿒑 󿒒 󿒓 󿒔 󿒕 󿒖 󿒗 󿒘 󿒙 󿒚 󿒛 󿒜 󿒝 󿒞 󿒟 󿒠 󿒡 󿒢 󿒣 󿒤 󿒥 󿒦 󿒧 󿒨 󿒩 󿒪 󿒫 󿒬 󿒭 󿒮 󿒯 󿒰 󿒱 󿒲 󿒳 󿒴 󿒵 󿒶 󿒷 󿒸 󿒹 󿒺 󿒻 󿒼 󿒽 󿒾 󿒿 󿓀 󿓁 󿓂 󿓃 󿓄 󿓅 󿓆 󿓇 󿓈 󿓉 󿓊 󿓋 󿓌 󿓍 󿓎 󿓏 󿓐 󿓑 󿓒 󿓓 󿓔 󿓕 󿓖 󿓗 󿓘 󿓙 󿓚 󿓛 󿓜 󿓝 󿓞 󿓟 󿓠 󿓡 󿓢 󿓣 󿓤 󿓥 󿓦 󿓧 󿓨 󿓩 󿓪 󿓫 󿓬 󿓭 󿓮 󿓯 󿓰 󿓱 󿓲 󿓳 󿓴 󿓵 󿓶 󿓷 󿓸 󿓹 󿓺 󿓻 󿓼 󿓽 󿓾 󿓿 󿔀 󿔁 󿔂 󿔃 󿔄 󿔅 󿔆 󿔇 󿔈 󿔉 󿔊 󿔋 󿔌 󿔍 󿔎 󿔏 󿔐 󿔑 󿔒 󿔓 󿔔 󿔕 󿔖 󿔗 󿔘 󿔙 󿔚 󿔛 󿔜 󿔝 󿔞 󿔟  
+
+Zodiacs
+Pisces  f70v2   󿐔󿐣󿐔󿐚󿐐󿐚 󿐔󿐣󿐐󿐚󿐐󿐚  󿐔󿐣󿐐󿐚󿐐󿐚󿐋  󿐉󿐐󿐚󿐐󿐚  󿐌󿐏󿐐󿐚󿐐󿐚󿐗   ри́би ríbi  󿐔󿐣󿐔 al'r 󿐔󿐚󿐐 ib 󿐐󿐚 bi
+Taurus (light) f71v 󿐔󿐢󿐐󿐀󿐢󿐐󿐚󿐗
+Taurus (dark) f72r1 󿐔󿐢󿐆󿐆󿐐󿐊 
+Gemini f72r2 folio 72 r2.1 󿐔󿐠󿐌󿐏󿐉󿐐󿐄󿐗   󿐉󿐐󿐄󿐗  gemini?   󿐄 ι ≠ m vs 󿐊 m  
+Scorpius  󿐔󿐣󿐐󿐚󿐗 alᵞabu ≈ agrab   󿐐!

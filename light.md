@@ -4,7 +4,7 @@
 
 𒌓 ˡUT ʷUT 𒌓𒁕 ʷUT.DA light (white)  
 
-
+𐇶 󲂎 𐀩 re <> 𓇣 rye? 𓌉 white  𐀩𐀄𐀏 re-u-ka > leuko- light
 
 ## light
 Abkhaz: алашара (alašara) la'[sara](sun)  

@@ -26,6 +26,8 @@
 
 𒈬𒅆𒅎 mu-ši-im mušim "night" !?  
 
+𓅱 𓐍 𓇰     │ wḫꜣ  │ night          │wnkh vs wake PIE *nókʷts* Lat. nox, Gk. νύξ     
+
 𒀭𒈹[[𒆳]]   KUR secret invisible Venus at night  
 
 𓆼 𓄿 𓅱 𓏮 𓇰 | night | gau @ basque ⇔ grau  
@@ -89,7 +91,7 @@ dare = dark night @ Hausa
 𓎛 𓈖 𓏌 𓏏 𓁐 | mistress | •conute  
 
 
-# Lila late ¬light  
+# Lila late ¬light
 Akkadian: 𒆥𒋝 (liliātu)  
 Amharic: ሌት (let), ሌሊት (lelit)  
 Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)  

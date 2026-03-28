@@ -1,4 +1,5 @@
 [𓌃](𓌃) #MD מדע MATTER™ mot/word MWD￫WRT mówić  
+𓌃 מלתא melthā meltho < [[mund]] [[mind]]
 𓌃 עמוד ʿamud column, pillar  
 𓌃 𒄷𒄭𒌅 	mut-tu Mast®  
 𓌃 𒄷𒄭𒌅 	mut-tu “a pole” Marterpfahl?  
@@ -7,7 +8,9 @@
 𓌃 מַלְמַד malmád 𓏠 "goad"  
 𓌃 𒉺 "scepter"  
 
-
+# word
+𒆀 mu13 𒅲 mu7 𒅗 INIM #awātum  كلمة kilma™
+𒀀𒉿𒌈  a-wa-tum awātum a'word
 𒀀𒉿𒀀𒀜 a-wa-a-at a' word  
 𒀀𒉿𒀀𒀜 mu-wa-a-at mot  
 𒀀𒉿𒀀𒀜 command  
@@ -39,3 +42,5 @@ mot < mond "say, tell!" ⇔ ment 𓄣 mind
 → Pashto: مَثَل  
 → Persian: مَثَل (masal)  
 → Uyghur: مەسەل (mesel)  
+
+𓌃 𓂧 𓏲 [[tongue]] 

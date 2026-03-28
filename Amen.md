@@ -15,3 +15,5 @@
 
 
 𓇋 𓏠 𓈖 𓅓 𓄂 𓏏 | Amenemhat | "Amen-im-Herz" Amemenes; 12. Dynasty ☑ 
+
+𓏠 𓈖 𓏛 | establish | ʾāman → amen Ar. ʾamina  < 𓋴 𓅓 𓈖         

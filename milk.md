@@ -10,7 +10,24 @@
 𒋀𒁍 šiᶻbur > 𓊃 𓄡 𓂋 𓂒 schir ϩⲱⲣ 𒁍 SÍR  
 𒋀𒁍 	šiz-bu =  
 
-𒂵 GA ga-a 𒂷𒀀 galac "milk"  
+𓋆 𓏏 𓏏 𓂦 𓂋 𓏏 𓎸 | milky wine ? |  
+𓋆 𓏏 𓏏 𓏌 | milk, cream | latte@tit [[𓂑]]𓂑 liquor leche@Luxor=𓋆 latte < 𓇋 𓂋 𓏏 𓏏 𓏈 < galacto™
+𓋆 𓏏 𓏏 𓏌 | milk, cream | दूध dūdh 𑀤𑀼𑀤𑁆𑀥 duddha दुग्ध dugdhá دۄد dọd دود dud  
+𓏏 𓏏 𓏋 | milk, cream | tej@HUN < toya=tit 𓏏𓏏 (breast) ☑  
+𓏏 𓏏 𓏌 | milk, cream | दूध dūdh  
+<
+𓇋 𓂋 𓏏 𓏏 𓏈 | milk | ⲉⲣⲱϯ erōti™ ⲉⲣⲱⲧⲉ erōte
+𓇋 𓁹 𓏏 𓏏 𓏊 | milk | veyʳtät > ወተት wätät ≠ water
+𓇋 𓁹 𓏏 𓏏 𓏊 | milk | veyʳdud  Viehtat Viehtit 𓏊 > दूध dūdh
+𓇋 𓁹 𓏏 𓏏 𓏊 | milk | veyt™ > һөт höt  
+𓇋 𓂋 𓍿 𓏏 𓏈 | milk | π.ract jrṯt ratc рахь rax̂ 乳汁 rǔzhī
+
+𓇋 𓂋 𓏏 𓏏 𓏈 | milk | <> virtuous virtue vital ?
+
+𒂵 GA ga-a 𒂷𒀀 galac "milk"  galacto > 𓇋 𓂋 𓏏 𓏏 𓏈 
+𒂵 GA galab ሐሊብ ḥälib < kalb calf 𓃔 𓃛 lab
+𒂵 GA ĝalaks ≈ 𐌼𐌹𐌻𐌿𐌺𐍃 miluks   (ĝa gnu gmu)
+
 
 𓏠 𓈖 𓂧 𓂒 | breast | Mammal Mmntit ⇔ Ammen  
 𓏠 𓈖 𓂧 𓂒 | breast | ňadra@CES [nurture](nature)  
@@ -19,7 +36,6 @@
 
 𓇋[[𓁹]]𓏏𓏏𓏊 a'MIRt ⇔ MILk  
 𓇋𓂋𓍿𓏏 ferment:[[cheese]]  
-
 
 Bohairic: ⲉⲣⲱϯ m (erōti) 𓇋𓂋𓍿𓏏 milk  
 Sahidic: ⲉⲣⲱⲧⲉ m (erōte) 𓇋𓂋𓏏𓏏𓏈 > latte 𓂋𓏏𓏏𓏈  
@@ -46,12 +62,6 @@ Assamese: গাখীৰ gakhir
 შურ šur < दुरु duru ⇔ dud?  
 
 ⲉⲣⲱϯ шура [shirba](sirup) ⇔ chilb 𐎈𐎍𐎁 ḥlb  ⇔ child 𓐍𓏤[[𓀔]]  
-
-𓋆 𓏏 𓏏 𓂦 𓂋 𓏏 𓎸 | milky wine ? |  
-𓋆 𓏏 𓏏 𓏌 | milk, cream | latte@tit [[𓂑]]𓂑 liquor leche@Luxor=𓋆  
-𓋆 𓏏 𓏏 𓏌 | milk, cream | दूध dūdh 𑀤𑀼𑀤𑁆𑀥 duddha दुग्ध dugdhá دۄد dọd دود dud  
-𓏏 𓏏 𓏋 | milk, cream | tej@HUN < toya=tit 𓏏𓏏 (breast) ☑  
-𓏏 𓏏 𓏌 | milk, cream | दूध dūdh  
 
 Zitzer 𓊃𓄡𓂋𓂒𓂒  Tits 𓏏 𓏏  
 Awadhi: दूध (dūdh)  

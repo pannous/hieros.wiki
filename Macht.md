@@ -1,5 +1,7 @@
 # Macht
 
+𐇦 𓌉 𓇅 𓌂 ʷḥḏ ˢḥḏ … mace / macht / many 
+
 𓌂 𓅓 𓏏 𓏥 Macht моц moc  [[mace]] мощ mošt (power, force )  
 
 𓏠 𓈖 𓐍 𓍊 𓏛 | potent | ⇔ mannigfaltig [mächtig](Macht)  

@@ -64,3 +64,8 @@ marsh ⇔ march :
 𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | √Mare 𓈗 물가 mulga  
 
 √moor ἀμαυρόω amauróō darken  
+
+𓅹 ≈ 𓆷 in 𓅹𓈇 "marsh, swamp" ϩⲉⲗⲟⲥ helos 𓈙 জলাহ zolah 沼泽 zhǎozé ճահիճ čahič :  
+𓅹 𓅸 <> 𓄟 ⲙⲁϩⲟⲩⲁⲗ , ⲙⲁϩⲃⲁⲗ 	 m. nest @ marsh
+
+𓆷 𓄿 𓆭 | šꜣyt | dues, taxes | Hebrew מַס mas "tax, tribute"; Berber amazir (tribute) | Afro-Asiatic (Semitic mas)

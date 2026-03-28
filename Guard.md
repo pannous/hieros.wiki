@@ -12,6 +12,7 @@
 [[󳈓]] guard ⇔ 𓎼 𓅱 𓃒 gaw "cow" 󳈒 󳈓 󳈔 󳈕 󳈖 [[herd]] < 𓃒  
 [[𓊏]] 𓈙 𓊃 𓊪 𓊏 [[separate]] ⲥⲃⲑⲁⲓⲟⲩ ↔ ⲥⲟⲃⲧ fences ⇔ 𓊏 𓊪 𓇹 seventh  
 𒊺 še < dix 10 in 𒆠𒊺𒅕 ki.δe.er גידר gidér Gatter çitle cercar clôture "fence" ⇔ [[close]]ure  
+𒊺 še  𓋴 𓄿 𓅱 sꜣw  servāre <  𓋴 𓄿 𓅱 guard
 [[𓂋]] PIE wer "be/make wary/aware " in wehr 𓁹 ὁράω οὖρος watch ὤρα care [[guard]]  
 [[𓊮]] fire 'boil' PIE wer ⇔ ^^ fire guard  
 
