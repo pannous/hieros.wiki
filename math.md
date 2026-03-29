@@ -1,6 +1,8 @@
-# math [[Maat]] Ma'at 𓁦 Wahrheit  
+# math [[Maat]] Ma'at 𓁦 Wahrheit
 
 𐙁 MA 𓐒 𓋬 𓅑 Mut 𓂤  
+
+𓌃 𓂧 #MD מדע matter™ מַדָּע madá [[math]] mot/word mwd￫wrt mówić "science, understand(ing)" [[mind]]
 
 ⇔ 𓍆 [[measure]] meter [𓌼](𓌼)   metric  
 

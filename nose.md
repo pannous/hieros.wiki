@@ -11,6 +11,10 @@
 𓋴 𓈖 𓂉 𓀁 | smell | sense  
 𓋴 𓈖 𓂉 𓀁 | kiss | [[Ge]]nasel [[causative]]  
 
+𓆑 𓈖 𓆓 𓐩 𓂉 | nose | ƒnouq < አፍንጫ ʾäfnəč̣a <  پونز ponz аҧынҵа apəncʼa appendix নাক π.nak pinochio 鼻子 bizɨ
+𓆑 𓈖 𓂧 𓂉 | nose |  fnḏ ≈ አፍንጫ ʾäfnəč̣a  fond [[front]]
+𓆑 𓈖 𓂧 𓂉  | nose | ƒnoud snout  
+
 𓂉 𓈖 𓏏 ≈ 𓋴 𓈖 𓏏 snout ≈ 𓏘 𓈖 𓏏 ≈ 𓏃 𓈖 𓏏 #khentu [[decan]]  
 𓂉 𓈖 𓏏 ≈ 𓂉 #fnḏ [[front]] ≈ 𓏃 𓈖 𓏏 in [[decan]]s  
 
@@ -53,7 +57,7 @@ kiss my feet
 𒅯 KIR₁₄sim خَشَم ḵašam "nose"  
 
 
-# nupsi nuppel nubbel  
+# nupsi nuppel nubbel
 𒀮𒉺𒋗 	nap-pa-šu > nupsi > nose  
 𒀮𒉺𒋗 	air hole, venthole of an oven  
 

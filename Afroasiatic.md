@@ -1,4 +1,4 @@
-# Afroasiatic  
+# Afroasiatic
 
 https://en.wikipedia.org/wiki/Afroasiatic_languages  
 
@@ -8,11 +8,21 @@ Neolithic languages family with estimates ranging from 10000BC to 18kya. Since t
 
 https://en.wikipedia.org/wiki/Prehistoric_North_Africa#Neolithic  
 
-The oldest evidence of burial customs in the Horn of Africa comes from cemeteries in Somalia dating back to the 4th millennium BC.  
 
 8.600 BC - 3000 BCE dotted wavy line pottery widespread!  
 
-With the abrupt arrival of monsoon rains at 8500 B.C.E., the hyper-arid sahara desert was replaced by savannah-like environments and swiftly inhabited by prehistoric settlers!  
+With the abrupt arrival of monsoon rains at 8500 B.C.E., the hyper-arid sahara desert was replaced by savannah-like environments and swiftly inhabited by prehistoric settlers! 
+First large ancient Hunters 
+• Kiffian, Capsian, Eburran "Kenyan Capsian" 
+then the whole Pastoral Neolithic package: 
+• Tenerean with smaller Mediterranean physique in the Green Sahara
+• Elmenteitan arriving in Tanzania and Kenya only 3000 BC and in southern Africa 2000 BC (sheep) 500 BC (goats)! 
+On the northern shores of Africa this abrubt change was less pronounced 
+• Tassili in Tadrart-Acacus. The Iron Age reached Kenya only 700 AD!
+
+![spread of neolithic](https://share.icloud.com/photos/0a5T1gz-jWz7Bb7fw8D87DRsQ)
+
+The oldest evidence of burial customs in the Horn of Africa comes from cemeteries in Somalia dating back to the 4th millennium BC. But burials were part of the Paleolithic and(but?) became dominant during the Capsian 10000 BC: In Jebel Sahaba, Gobero, Iwo Eleru, Nabta Playa etc.
 
 ![](https://2.bp.blogspot.com/-KdbQttxCUbg/Uy83s_80ssI/AAAAAAAAHRs/iwrrGQmCAKQ/s1600/Climate-controlledoccupationintheEasternSaharaduringthemain.jpg)  
 During the early Holocene humid optimum, the southern Sahara and the Nile valley apparently were too moist and hazardous for appreciable human occupation. After 7000 B.C.E., human settlement became well established all over the Eastern Sahara, fostering the development of cattle pastoralism. (D) Retreating monsoonal rains caused the onset of desiccation of the Egyptian Sahara at 5300 B.C.E. Prehistoric populations were forced to the Nile valley or ecological refuges and forced to exodus into the Sudanese Sahara where rainfall and surface water were still sufficient. The return of full desert conditions all over Egypt at about 3500 B.C.E. coincided with the initial stages of pharaonic civilization in the Nile valley.  

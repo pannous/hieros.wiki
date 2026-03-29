@@ -4,6 +4,8 @@
 
 𓂭 	10⁴ order #5 𔑂 หมื่น muen 万 まん man 만 man "10000"  
 
+𓌃 𓂧 #mn̩d < [[mund]] [[mind]] [[manu]] 𓂧 
+
 󲇨 󲃪 󲃫 󲀛 󲀍 󲀎 󲎙 𐀖 mi 𓂝 main [[right]] የ yaman : hand  
 
 𔑆 𓐝 𓐛 manu  
@@ -83,7 +85,7 @@ mimmû- alles von
 
 𒊘  urum3  "male" #zikaru  
 
-# ramānu OWN, [[SELF]] 𓆓 𓋴  
+# ramānu OWN, [[SELF]] 𓆓 𓋴
 𓂠 𓂟 ⲙⲙⲓⲛ ⲙⲙⲟ⳼ ⲙⲙⲓⲛⲉ "own, self" ☑  
 ramānī 𒊏𒈠𒉌  
 ramānikunu 𒊏𒈠𒉌𒆪𒉡  
@@ -168,16 +170,16 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𓂝 𓈖 𓅂 𓈓 | myrrh | मुण्ड muṇḍ (𓂝:manu) पिण्ड piṇḍa  զմուռս zmuṙs مُرّ murr ...  
 
 
-# mit ≈ with  
+# mit ≈ with
 𒀉𒋾 ʷit-ti with, vice-versa, at, from  
 𒀉𒋫𒀠𒄰 ʷit-ta-al-kam come [[with]] mitkomm-  
 𓅓 𓂧 mittens @ manu  
 
-# gerMan  
+# gerMan
 𓋴 𓂋 𓀙 | nobleman, magistrate | GeR(man) Ger-arier √groß  
 𓏠 𓈖 𓆑 𓏏 𓀙 𓏪 | infantry | √man [[manu]]  
 
-# [[main]] ≈ strong support  
+# [[main]] ≈ strong support
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[main]] ≈ firm-back ⇔ 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 / 𓈖 | support :  
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[manu]] Cushitic -man- “strong” ’omen “support” ☑  
 μένος (ménos) “strength, force.”  men-, “to think, be strong”  

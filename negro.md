@@ -1,5 +1,11 @@
 # negro
 
+𒊕𒈪 "Black headed people" Sumer [[ethnonym]]
+
+𓈖 𓆓 𓐩 𓋴 𓅪  𓀀 | commoner, citizen | negro nieder native neutral normal 𓈖𓆓𓀀 - 𓐩𓋴𓅪𓀀 Christian? Bürger? Leute
+
+𒀴 níta, nitaḫ √[[nieder]] underling "man" [Nutte](nu) ⇔ mnakku  
+
 𒉌 •nail •Nagel ⇔  
 
 𒉌𒆳 ni-kar negro black ( [[𒉌]] [[𒆳]] ṣal-mat Sumer [[schwarz]] sic! wth! ⇔ 𒉌 oil )  
@@ -10,7 +16,17 @@
 
 𓈖 𓂋 𓐍 𓅓 | black-fear | narco √necro √negro ⋍noir  
 
+𓈖 𓅘 𓎛 𓀏 | •Negro | Nubian  
+𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
+𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
+𓈖 𓅘 𓎛 𓃀 𓄹  | neck | neck-bone™  
+𓈖 𓅘 𓎛   | Nubia | •Nughbiast  ⇔ Negro.Beith ?  
+𓈖 𓎛 𓊃 𓏏    | Nubia | #Nḥst  strange corruption, explainable as two components:  
+𒈾𒀝𒊒𒌝 na-ak-ru-um nakrum "enemy"  
+
 𒈿𒀀 nu₂a new < negra in 𒌓𒈿𒀀 ud-nu₂a udnua "New Moon, Dark Moon" ⇔ noir negro 𒈿 NAX Nyx Nacht 𒈿 NUD night  
+
+
 
 Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)  
 
@@ -30,13 +46,6 @@ Aa1  𓐍 Na.Ӄyr NeGro gray kara kala colour (black ink)
 𓈙 𓌳 𓀂 | foreigners | xeno ξένος xénos ξένη xénē strangers?
 𓈙 𓌳 𓀂 | foreigners | šn ğn əcnəbi ecnebî أجنبي ʔagnabi আজনবি ajnobi  外國人 ngoi… @Nubia
 
-𓈖 𓅘 𓎛 𓀏 | •Negro | Nubian  
-𓈖 𓅘 𓎛 𓋴 𓏮 𓌙 𓀀 | Nubians | Negros  
-𓈖 𓎛 𓋴 𓏮 𓌙 𓀏 | Nubian | Negro  
-𓈖 𓅘 𓎛 𓃀 𓄹  | neck | neck-bone™  
-𓈖 𓅘 𓎛   | Nubia | •Nughbiast  ⇔ Negro.Beith ?  
-𓈖 𓎛 𓊃 𓏏    | Nubia | #Nḥst  strange corruption, explainable as two components:  
-𒈾𒀝𒊒𒌝 na-ak-ru-um nakrum "enemy"  
 
 
 

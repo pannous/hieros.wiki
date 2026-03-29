@@ -1,11 +1,13 @@
-# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] )
+# 󴃙 nieder ⇔ [[𓈖]] Naut Not (drown [[down]] ) minor-
 
-𓈖 𓆓 𓇋 𓇋 𓏏 𓅪||baseness|√nieder нис- nis- ⇔ neigen ⇔ nichtig? [[𓂜]]  
-𓈖 𓈋 𓇋 𓇋 𓏏 𓄃||baseness|√nieder (voll 𓈋 dwl < der )  
-𓈖 𓆓 𓀀 𓁐 𓏏||serf, serfs|√nieder Untertan𓏏 ⇔  
+𒀴 níta, nitaḫ √[[nieder]] underling "man" [Nutte](nu) ⇔ mnakku  
+
+𓈖 𓆓 𓇋 𓇋 𓏏 𓅪 | baseness | √nieder нис- nis- ⇔ neigen ⇔ nichtig? [[𓂜]]  
+𓈖 𓈋 𓇋 𓇋 𓏏 𓄃 | baseness | √nieder (voll 𓈋 dwl < der )  
+𓈖 𓆓 𓀀 𓁐 𓏏 | serf, serfs | √nieder Untertan𓏏 ⇔  
 𓈖 𓆓 𓀀 𓁐 𓏏 [underling](slave) 𓌨[[𓂋]] ⇔ 𓈖𓌰𓅓 Neger 𓈖𓈗 dwarf nano νᾶνος נַנָּס [naine](nun) “woman, wife”  
-𓈖 𓇋 𓇋||throw down (an enemy)|√nieder-werfen 𓇋𓇋  
-𓈖 𓇋 𓇋 𓏲 𓂢 𓂡||shrink (from)|mini* √nieder  
+𓈖 𓇋 𓇋 | throw down (an enemy) | √nieder-werfen 𓇋𓇋  
+𓈖 𓇋 𓇋 𓏲 𓂢 𓂡 | shrink (from)| mini* √nieder  
 𓈖 𓆓 𓀀 𓁐 𓏏 | serf, serfs | √nieder  
 𓈖 𓆓 𓏏 𓏤 | serf, serfs | Nietsche √nieder  
 𓈖 𓆓 𓋴 𓅪 | little / small (of size), dim (of eyes), dull (of ears), poor (of appetite) |  
@@ -13,8 +15,6 @@
 𓈖 𓆓 𓐩 𓋴 𓅪  𓀀 | commoner, citizen |  netizen ;)  
 𓈖 𓆓 𓐩 𓋴 𓅪  𓀀 | commoner, citizen |  normal 𓈖𓆓𓀀 - 𓐩𓋴𓅪𓀀 Bürger?  
 𓈖 𓆓 𓋴 𓅱 𓅪  𓏥 | low estate | Niesche ++  
-
-𒀴 níta, nitaḫ √[[nieder]] underling "man" [Nutte](nu) ⇔ mnakku  
 
 𓏄 𓏅 𓏆 𓏃 𓈖 𓏏 #ḫnt #Khent Kante nieder "down south" vs hinter [[𓄖]]𓏏  
 

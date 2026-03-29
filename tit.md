@@ -1,5 +1,6 @@
 𓂒𓂒  [[breast]]  
 𓂑𓂑  
+𓂑 mammal™  mnḏ “breast” mnꜥt “wet nurse”  colored yellow
 𓏏𓏏 tits τιτθός titthós teta 𐎘𐎄 ṯid Zitze 𓂒𓂒 ثَدْي ṯady ديد dēd ⇔ 𓃀 𓈖 𓏏 𓏏 𓂒 𓄹 𓏥  
 𓏏 tell ≈ #tulû 𓏏𓏏 [[tit]] (bosom)  
 𐇖 ti @ phaistos

@@ -206,7 +206,7 @@ AN [[𒀭]] [𓇼](𓇼) ⇨ 𓇶 Sun 三 𓋴𓌈𓇶 [[shine]] 𓋴𓌌𓇳
 𓋴 𓂝 𓂋 𓈐 𓂻 | cause to ascend, make to rise (in rank) |  
 𓋴 𓂝 𓂋 𓏮 𓈐 𓂻 | cause to approach (of death), bring to an end, forward (pleas, affairs) |  
 𓋴 𓂝 𓂋 𓏮 𓈐 𓂻 | cause to ascend, make to rise (in rank) | SORTIR!!  
-𓋴 𓂝 𓍯 𓄿 𓐎 | cause to go bad | thrower? / Europa  
+𓋴 𓂝 𓍯 𓄿 𓐎 | cause to go bad | ϩⲙⲟϫ +++  𓈙 𓂋 𓅪 شَرَّ šarra "bad"
 𓋴 𓄲 𓂋 𓂻 𓏛 | cause to circulate, brandish (weapons) | stirr++++ ⇔ circul specific!  
 𓋴 𓄲 𓂋 𓂻 | cause to circulate, brandish (weapons) | circul ⇔ 𓋴 𓄲 𓂋 +++  
 𓋴 𓅧 𓈎 𓂻 | cause to enter, bring to land, bring, send in, drive (animals) | ⇔ send? mission?  
@@ -327,3 +327,4 @@ Bone spoons @ Armenian
 
 𓆓 𓆑 𓄿 𓅰 𓏛 | provisions, sustenance, victuals | devoir> eväs आहार ahaar < πόρος 
 𓊃 𓆓 𓆑 𓄿 𓅰 𓏛 | provide (for someone),endow (altars) | sustenance !? causative
+

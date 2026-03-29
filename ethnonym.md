@@ -6,6 +6,12 @@ Possible ethnonyms of [PIE](PIE) pioneer kinship/nations (already devided at thi
 
 See [[name]]s  
 
+See [[human]]
+
+𓈖 𓆓 𓐩 𓋴 𓅪  𓀀 | commoner, citizen | negro √ nieder native neutral normal 𓈖𓆓𓀀 - 𓐩𓋴𓅪𓀀 Christian? Bürger? Leute
+
+𒊕𒈪 "Black headed people" Sumer [[ethnonym]]
+
 𒂞	EREN Aryan > Iran / [[Elam]]  
 
 𒌦 ≈ 𒆗𒉣 DAN.NUN •Dänen [[don]] “strongmen”  

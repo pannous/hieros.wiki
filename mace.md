@@ -21,6 +21,8 @@ similar semantics with different phonetics
 [[𓍊]] [[𓍋]] [[𓍌]] [[𓍛]] [[𓉼]] [[𓌃]]  
 [[𓍎]] [[𓍍]] [[𓍏]] [[𓍐]] [[𓌑]] σφῦρα ma.sphûra spaten?  
 [[𓌂]] [[𓇅]] [[𓍙]] [[𓌉]] [[𓎗]] [[𓎘]] Wetz? …  
+[[𓍒]] [[𓍑]] [[𓍖]] [[𓍘]] [[𓌃]] [[𓉼]]  
+
 
 𓅓 𓍋 𓂋 𓏏 mortar 𒄣 ≈ 𒄤 naĝa₄ ≈ naĝa₃  
 

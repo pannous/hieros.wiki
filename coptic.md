@@ -100,6 +100,7 @@ upon-  ⲉⲃⲟⲗ-
  ⲉϧⲟⲩⲛ  in, enter  
  ⲉϫⲉⲛ-  upon, up upon, reach  
 ϣⲧⲉⲙ-          𓏏𓍃𓅓𓂜 negative prefix of the infinitive, conjuctive, causative, conditional, temporal  
+ⲙⲁ- place 𒆳 mat  ⲙⲁ ⲛⲛⲟⲩⲧ 	 m. milling place, mill <  ⲛⲟⲩⲧ , ⲛⲟⲧ⳼ 	 	grind, pound 𓈖 𓆓 𓐩
 
 Coptic prefixes are often related to  
 ### Coptic prepositions and conjunctions

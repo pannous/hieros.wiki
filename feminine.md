@@ -16,3 +16,6 @@ see [[gender]] ligatures
 
 
 feminine [[bu]].[Minne](nun) zum Manne  
+
+𓏏 Berber feminine prefix+suffix [[ⵜ]] ti- ta- die Tadrart t-…-t 𓈋  < 𓏏 drar
+Einzelobjekt / Eigenname / Toponym „das Gebirge (dort)“

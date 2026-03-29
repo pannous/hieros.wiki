@@ -101,8 +101,10 @@ Also see late [[paleolithic-inventions]]
 * ? Ka: care for the dead … especially in Natufian!  
 * ? Ka: hunter-collectors built up stores for long-term food security  
 * ? Ka: clearing forests as hunting ground (deer love grass)  
-* ? ka: desert kites, ditches, traps and fences?  
+* ? Ka: drive lines >
+* ? ka: desert kites,  most complex man-made structures of that time => corral pen
 * ? ka: "holocene" desert kites weirs cells instituationalized organized lines
+* ? ka: ditches, traps and fences?  
 * ? food preservation and conservation drying, smoking, fermenting, brewing, etc. , adding honey (for sugar)  
 * ? ka: curing brine pickle salting pickling
 * ? ka: forestry: girdling …
@@ -153,11 +155,11 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 11.5 ka houses were built on the ground level (before: half below ground)  
 * 11.5-10.5 ka  small female statuettes, **symbolic* burying** of aurochs skulls (Khiamian)  
 * 11.5 ka **Totems** (Shigir Idol), later in Americas  
-* 11-8 ka: Domestication of rice in China  
 * 11 ka: Constructed stone monument, **megaliths** – Göbekli Tepe, in Turkey  
 * 11 ka: vat-fulls of **porridge** and **stew**, made from grain coarsely ground and processed on an almost industrial scale ⇨ [gobekli](https://www.nature.com/articles/d41586-021-01681-w)  
 * 11 ka: gobekli 10,000 grinding stones and nearly 650 carved stone platters and vessels, up to 200 litres of liquid  
 * 10 ka: 90m²+80m²Terrazzo **concrete** lime mortar plaster at 850°C @ Taštepler & Kfar HaHoresh  
+* 10000 BC: [fig](https://en.wikipedia.org/wiki/Domestication_of_Ficus_carica) domestication! 𓈒 𓆳 𓇭  
 * 9700 BC Khiam worship of the Woman and the Bull  
 * ? ka: Sultanian replaced Khiam microliths by **bifacial* core knapped stone** tools: appearance of **axes** and [adzes](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Adze).  
 * 9500 BC: ventilated raised **granary** 𓊘 Jordan Dhra' & Karahan Tepe (AB)  
@@ -166,12 +168,14 @@ either worn as necklaces, headdresses, sewn onto clothing or attached to other a
 * 9000 BC: [lentil](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Lentil) domestication  
 * 9000 BC: wooden poled huts / **tepee** and [[boat]]s in Europe before settlers! Howick, Star Carr  
 * 9000 BC: [White ware](https://en.wikipedia.org/wiki/White_Ware) burned lime **containers**  
-* 9000 BC: small **clay* tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet)  
-* 9000 BC: **Square* Houses**, explosive rapid growth of the use of cereals in near East  
+* 9000 BC: small **clay* tokens** for counting [Mureybet ](https://en.wikipedia.org/wiki/Mureybet) 𓏴 𓐎 𓏛   
+* 9000 BC: **Square* Houses**, explosive rapid growth of the use of cereals in near East  𓉗 𓉔 𓉐 𓊀
 * 9000 BC: house type with **underfloor* channels** in Taş Tepeler  
-* 9000 BC: **Mudbricks**, and **clay* mortar** in Jericho.  
+* 9000 BC: **Mudbricks**, and **clay* mortar** in Jericho.   𓊋 𓉕 𓊆 𓏤 𓉨 𓉧 𓊅 
 * 9000 BC: **rammed** earth **walls** in Fertile Crescent, later stabilized with lime or blood!  
-* 8500 BC: **millet** cultivation 南庄头 Nánzhuāngtóu (& pottery)  
+* 9000 BC-7000 BC: Domestication of rice in China  
+* 8500 BC: **millet** 米 cultivation 南庄头 Nánzhuāngtóu (& pottery)  
+* 8500 BC: **corral** 𓊖 pen 𓊪 Ain Ghazal for captured [[capre]] 𓃶 𓃙  󳧓 󳧔 < desert kites, fences, closures
 * 8000 BC: polished granite and [alabaster jars](https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_B) (in Near East before pottery)  
 * 8000 BC: [Gesher](https://en.wikipedia.org/wiki/Gesher_(archaeological_site)) basalt axes and various other tools, exported  
 * 8000 BC Byblos arrowheads replaced the Mureybetian types, and other technological improvements  

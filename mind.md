@@ -4,6 +4,10 @@
 
 [[𓄣]] 𒊩𒅗  mi₂dug₄ [[mind]] [[care]]  
 
+𐙁 MA 𓐒 𓋬 𓅑 Mut 𓂤  # math [[Maat]] Ma'at 𓁦 Wahrheit 
+
+𓌃 𓂧 #MD מדע matter™ מַדָּע madá [[math]] mot/word mwd￫wrt mówić "science, understand(ing)" [[mind]]
+
 [[deem]] 𒁶𒈠 𒁆𒈠 dimma #ţēmu dämmer denk  
 
 [[𒂄]] #mindê ≈ 𓏠 𓈖 𓃒  𒂄 zu7 ≈ 𒍪 zu "sei" "as if" 𒐊𒄄𒅔 i.gi₄.in 𒂄 "then again" ⇔  
@@ -38,3 +42,6 @@
 𒈬𒁲 know  
 
 𓅓 𓎛 𓎛 𓏮 𓂻 𓈖 𓄣 𓏤 | with ingenious mind | im cherching mind 
+
+𐎎𐎐𐎄𐎓 • (mndʿ) perhaps, maybe
+𒈪𒅔𒁲 (minde, “perhaps, maybe (lit. "what do I know?"”). 

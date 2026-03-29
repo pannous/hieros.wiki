@@ -18,6 +18,7 @@ p- 𐀞 pa 𐀟 pe 𐀠 pi 𐀡 po 𐀢 pu 𐀷 wa
 𓊪 ≈ 𓏐 ≈ 𓏑 bake- ?  
 𓊪 ≈ 𓍏 𓍐 𓌂 pounce beat power ?  
 𓊪 ≈ ph ≈ [[𓇦]]	flax  
+𓊪 pen 匚 fāng fence 方 万 wàn 凡 fán pan 笆	bā 𓊖 ?
 
 𓊪 ≈ 𓊗 pie  
 
