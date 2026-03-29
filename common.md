@@ -1,3 +1,5 @@
+[[𓎟]] = [[𒆕]] kali kaːi  "Keil" vs Kerbe káː-k kuːmo common "all"
+
 [[𓊃]][[𓏠]]𓈖  
 
 𐀐𐀐𐀕𐀙	ke-ke-me-na	κεκειμένα	cocommon conco'manner koko'ment  

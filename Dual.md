@@ -31,6 +31,8 @@ In [Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European_nomin
 In Arabic, bahr**ayn** is the [dual](Dual) form of bahr ("sea") Bach⇨Bahrain⇨Bäche Baqua [Bug](https://en.wikipedia.org/wiki/Bug_River)  
 The late reading of 𓏭 𓇌 [𓇋](𓇋)𓇋 as **ay** is consistent with the Arabic bahrayn  
 
+𓅱 𓍢 𓏲 wʳ Plural [[𓈖]] Pronouns:  man / mun = vir / wir [[dual]] ( 1PL plural form of "I") in Chadic German etc
+
 There is a tendency for the loss of the dual as a productive form in later Egyptian.  
 
 Provocative reading:  suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [𓇋](𓇋)𓇋  
@@ -38,7 +40,7 @@ Provocative reading:  suffix [𓏮](𓏮) as *di* *ti* or bi [𓏭](𓏭) 𓇌 [
 [𓃀](𓃀) Ein Bein (1 foot 1 podOn 1 podUs) on/as/us=1 eins  
 [𓂾](𓂾)[𓃀](𓃀) Beide Beine (2 poDi/feet) di=2  
 
-# N:R  
+# N:R
 A lost dual form is related to the old plural suffix  
 二 èr -er Haus => Häuser  child=>children  
 二 ni -en Straße => Strassen  
@@ -49,7 +51,7 @@ A lost dual form is related to the old plural suffix
 𓁹𓁹 ⲓⲣⲓ,ⲓⲉⲣ eyer 2 Eier eye(s)  
 𓃀𓃀 पैर [[pair]] پیر perna Latin 󳠖  punro pa по পা pierna ⇔ 발 bal parsa [[𓄙]] Ferse √[[part]] πόρ pór  
 
-# 𒉣 nun => 𒉪 nir  
+# 𒉣 nun => 𒉪 nir
 𒉆𒉣	nam-nun	ˢʸnamnun	magnificence 				magnificence  
 𒉆𒉪	nam-nir	ˢʸnamnir	supremacy 				supremacy  
 
@@ -126,3 +128,4 @@ NL7	[[𓈦]]	nome six, Khaset, capitals Khasu ⲥϦⲱⲟⲩ 𓆼𓋴𓅱𓅱�
 𓈋 double ᵈheap 𒅖𒁾𒁀	sahar-dub-ba	saharduba	rubbish heap 𒄸 HUB₂ heap  
 
 鬥 dou double-door-wing 𓉿 door-leaf 󲁄 󲁆 janah جناح 󲁅 󲁇 𓆓 𓈖 𓎛 𓆃  (door) wing 𓂧 𓈖 𓎛 𓆃 ⲧⲉⲛϩ tᵊnh ডানা ḍana :  
+

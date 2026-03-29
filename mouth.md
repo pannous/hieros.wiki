@@ -6,8 +6,8 @@
 [[𒌙]]   ma.utu mouth / middle  (𒌓𒆦 utu [[gunu]])  
 囗 kou kʲap@Luri Klappe Kehle  
 𒅗 kùl @ Sudanic 𒅲	KA×LI  
-
-𒅗 pû pheme fum
+𒅗 pû.kù beak baki@Hausa 
+𒅗 pû pheme fum bii apa @Chad ʔaf @Cush
 al'pu > a'phu > afu አፍ af open  
 le'pu lip  
 𒉿𒄿 PIᴿIˢ ƥresse "mouth" Fresse (lost plural) π 𓂋  

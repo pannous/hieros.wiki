@@ -3,6 +3,12 @@
 
 𓇥 𓂋 𓆓 𓄔 | leaf | ear™ #artum @ Akkadian!  وَرَقَة waraqaᵐ 
 
+𓇋 𓂧 𓄔 #ƒdn ὠτίον ōtíon ἀφτίον aphtíon 𐎜𐎄𐎐 ủ.d.n אוזן ózen (⇔ ‘Fotzen’ vulgar!) ⇔ audioⁿ  
+𓇋 𓂧 𓄔 #jdn ʔuḏn  𐎜𐎄𐎐 ủ.d.n 𐩱𐩹𐩬 ʾḏn ܐܰܕ݂ܢܐ aḏno אוזן ózen እዝን ʾəzn ኡዙን ʾuzun 𒉿 uznum 'Oschen' [[𓃾]]  
+𓇋 𓂧 𓄔 #ad𓄔 ōd-ō @ Omotic  
+𓇋 𓂧 𓄔 ⇔  
+
+𓋴 𓅓 𓄔 | hear | ≈ ear : kəəm kime kumayo kunne
 
 𒌇 TUK take-up acquire => 𒄑𒌇 hear, ear
 

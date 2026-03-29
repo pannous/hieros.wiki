@@ -110,3 +110,5 @@ Complete reduction in alphabets
 𒊏 	ᵖra 	≈ 𓂋 à  "for, to"  dative 𒋛 ≈ 𓄏 𓄋 •pra [[part]] @ [par](bull)
 
 𓉶 obelisk  ὀβελός 'nail, spit' √ st <> 𓄏 bull pillar ?
+
+𓄁 ḫꜣb hippo 𓆼 𓄿 𓃀 𓃯 Chipo 𓂧 𓃀 𓃯 •δabra < tòbárì ≈ טַבּוּר tabúr [[bull]]

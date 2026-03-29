@@ -1,6 +1,8 @@
 # Afroasiatic
 
-https://en.wikipedia.org/wiki/Afroasiatic_languages  
+https://en.wikipedia.org/wiki/Afroasiatic_languages  including Chadic Cushite !
+VERSUS https://en.wiktionary.org/wiki/Appendix:Nilo-Saharan_word_lists
+VERSUS https://en.wiktionary.org/wiki/Appendix:Niger-Congo_Swadesh_lists
 
 Neolithic languages family with estimates ranging from 10000BC to 18kya. Since the Neolithic spread only in the last 10k years, this might be a bit on the high end. But ancient elements might have split earlier than updates of later populations. [[Good Linguistics]]  
 

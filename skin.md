@@ -8,8 +8,10 @@
 
 [𓄛](𓄛)  
 
-# masken
+# le der
+𓂧𓂋𓄛 derma- der@Wolof "skin" <> le'der leather
 
+# masken
 𓄟𓂓𓄛 մաշկ, կաշ mašk kaši [[𒋢]] KUŚ:skins цəа კანი askɑni skin masker > 𓂓𓄛 կեղեւ kɛʁɛv < dçer 𓆓𓎛𓂋𓄜
 
 𐎎𐎒𐎋 msk "mix; process (skin)"  

@@ -1,6 +1,8 @@
-𓃀 𓂝 𓃀 𓂝 𓏜 | drink | bebér  
+𓃀 𓂝 𓃀 𓂝 𓏜 | drink | bebér  bꜥbꜥ  ⲃⲱⲃ
 𓃀 𓂝 𓃀 𓂝 𓀢 | drink | bebér bibo@Lat ++++  
+𓃀 𓂝 𓃀 𓂝 𓀢 | drink | bebér bibo > πίνω PIE *peh₃ pōtāre
 𓃀 𓂝 𓃀 𓂝 𓈗 | drink | boire [[duplication]]  
+
 
 𓇋 𓃀 𓃙 𓏏 𓀁 | thirst | lambida ( yb/λb ymb ⇔ λmb ) ☑ 𒆗𒆗𒌅 lap-tu [[doubling]]  
 

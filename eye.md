@@ -3,6 +3,7 @@
 
 𓂝 𓈖 𓁹 | eyeⁿ | عيون ayn עין ʿáyin עינא 眼 yǎn  
 
+[[𓁹]] ojú @ Yoruba, Niger <> ẹyin [[𓆇]]
 [[𓁹]] aja- (to make) [Hittite aia-]  
 [[𓁹]] ⲙⲟⲛⲕ ⲙⲁⲛⲕ- [[make]]  
 [[𓁺]]  

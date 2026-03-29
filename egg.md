@@ -1,4 +1,4 @@
-[𓆇](𓆇) 1 ek egg [[𒅆]] IGI Aug 󳶲 󳶾  
+[𓆇](𓆇) 1 ek egg [[𒅆]] IGI Aug 󳶲 󳶾  ẹyin @ Yoruba, Niger
 [[𒌐]]  2 baida = Eier  
 [[𒉭]]  2 [[beide]] Augen 󵅕  
 [[𒉭]]  2 [[beide]] nuts 𒁉𒉌𒌅 	bi-ni-tu “egg“s  
