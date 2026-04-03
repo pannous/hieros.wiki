@@ -6,7 +6,9 @@
 
 𓃀 𓍢 𓇩  ⋍ 𓊪 𓅮 𓄿 ⋍ Ⲡ ⲡ ⋍ [[π]]  
 
-𓃀 𓍢 𓇩 be- **being-** -पनि / भाव (bhāva)  
+𓃀 𓍢 𓇩 be- **being-** -पनि / भाव (bhāva) truely:
+
+𓃀 𓅱 𓌴 𓐙 | truth | Lat. vēritās; Slavic pravda; PIE *weh₁ro-* "true" + mꜣꜥt [[math]]
 
 𓃀 𓅱 𓄤 𓆑 𓂋 | good , goodness | beneficiar beauty-faire beautifier beautiful beauty 
 

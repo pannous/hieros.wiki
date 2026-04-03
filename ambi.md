@@ -131,3 +131,5 @@ Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian
 
 # 𓊪 ma.pa map
 𓂧 𓊪 𓆊 | crocodile | χειρόᵐp(sai) 𒁮 𒋚	 dam-šah تِمْسَاح timsāḥ [[ⲉ]] ⲉⲙⲥⲁϩ  
+
+𓃀 𓈎 𓏛 | be hostile | bq | Eng. bicker; ON bikkja "to attack"; Gk. μάχη mákhē "battle"; Ir. bagar "threat" 

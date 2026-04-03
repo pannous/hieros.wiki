@@ -65,4 +65,6 @@ The Assyrian colonists and traders who were present in Anatolia at this time ref
 
 𓈙 𓈖 𓍶 | ring | ϩⲁⲗⲁⲕ छल्ला challāᶜ چلہ callaᶜ (𓈖 [[NL]])
 
-𓃀 𓈖 𓈙 𓆱 | bnš | doorpost | Lat. pālus "stake"; PIE *peh₂ǵ- "to fix"; Gk. πάσσαλος pássalos "peg"; Heb. מזוזה mezuzā (doorpost) | PIE/Semitic
+𓃀 𓈖 𓈙 𓆱 | bnš | doorpost | Lat. pālus "stake"; PIE *peh₂ǵ- "to fix"; Gk. πάσσαλος pássalos "peg";
+𓃀 𓈖 𓇋 𓇜 𓈒 𓏥 | dates | Ar. بلح balaḥ "date" NL
+

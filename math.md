@@ -10,5 +10,4 @@
 
 [[𒈦]]𒈦 mašmaššu (magician) ⇔ [[math]] [[magic]] [[charm]]  
 
-
 𒌈 ᴴIB über in 𒌈𒋺 Übertrag 'over-take' remainder (math)  

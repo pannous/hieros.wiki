@@ -390,3 +390,6 @@ Although more than one hundred mes appear to be mentioned in the latter myth, an
 μανθάνω manthánō 'learn'  
 
 𓃹 𓈖 𓌷 𓂝 𓏜 | true being, reality | san-maot sein-maat syn-maat𓂝𓏜 מְצִיאוּת metzi'út
+𓃹 𓈖 𓈖 𓏏 | indeed, really | ὄντως óntōs "really, in truth" 
+
+𓃀 𓅱 𓌴 𓐙 | truth | Lat. vēritās; Slavic pravda; PIE *weh₁ro-* "true" + mꜣꜥt [[math]]

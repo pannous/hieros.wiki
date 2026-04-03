@@ -34,6 +34,7 @@ emeĝarĝarₓ  (|KA×(ME.GAR.GAR.RA)|) Magierer
 сиқыр siqyr > ˢheka 𓎛 𓂓 𓄿 𓀁  
 
 # Hexerei
+𓄖 𓊾 | god of Magic | #ḥkꜣ | Gk. ἑκάτη Hekátē (goddess of magic); Lat. sagax; PIE *seh₂g-* "to seek, perceive" 
 𓋾 hag heks  
 𓋾 heka Hexer 𓎛 𓂓 𓄿 𓀁 𓏪  (magician) < trick 𓎛 𓂓  
 𓋾 Herrscher Häscher  (ruler pursuer)  
