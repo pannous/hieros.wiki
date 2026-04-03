@@ -32,6 +32,8 @@
 
 𒉭 pelû ≈ balls ≈ 𓁹𓁹 ⲃⲁⲗ 𓃀 𓂋 𓂂 𓂂 | eyes | Blicker bright voiérs?  
 𒅆𒁺	PALIL	ⲃⲁⲗ @ coptic  
+𓃀 𓅡 𓄿 𓎼 𓁹 | bꜣg | sight | OHG blicken "to look"; Gk. βλέπω blépō "to see"; PIE *bʰleg* "to shine, look"; ON blika
+
 
 𒄿𒉡 	eye, job <<  
 

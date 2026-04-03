@@ -9,6 +9,8 @@ Ganj Dareh  "treasure valley"  earliest evidence for goat domestication [[𒁱]]
 
 𓋴 𓇋 𓎛 𓃶  sih ⇔ 𒍚 uz₃ she-goat  
 
+𓋴 𓇋 𓎛 𓃶 ≈ 山羊 shānyáng [[𓋹]] 
+
 𒍚 enzum enzu αἶγες “she-goat” Arabic عَنْز ʿnz  
 𒍚 uzud ožys  
 𒍚 uz₃ עֵז ez այծ ayc αἴξ aíx 𒍚 enzu عنزة ʿanze αἶγες ⇔ ožka  

@@ -217,3 +217,5 @@ bad5 	𒅆𒅆 	beat, defeat #dabdû
 
 # lame
 𒅆𒌨 #lemnu 
+
+𓃀 𓂧 𓈙 | become faint, weak | PIE *bʰedʰ- "to press, oppress"; Lat. dēbilis "weak" (reversed b-d); Gk. πάσχω páskhō "to suffer"; Ar. بائس bāʾis "miserable" | PIE/Semitic

@@ -2,7 +2,8 @@
 
 PAD 𒉻 paṭ phyto plant  
 
-𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto botany biota पौधा paudhā plants  
+𓃀 𓃀 𓏏 𓆰 𓏥 | herbs | phyto βοτάνη botánē  botany biota पौधा paudhā plants   bhaṣaj "medicine/herb"
+
 
 𒌑 úᵈ 2. wood 𓆱 𓏏 𓏤  
 𒌑 úᵈ 3. weed 𓃀 𓏏 𓆰 / 𓆰 𓏏 𓏥 < phyto 𒇥  

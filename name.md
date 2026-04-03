@@ -6,6 +6,7 @@
 𓇳 reign 𒀭 ʳan 𓂋 𓈖 reign 𓍷 regnum name of raj / Godkings  
 
 𓂋 𓐍 𓏜 reckon "know" ⇔ regency  
+𓂋 𓐍 𓏜 orúkọ  "name" @ Yoruba, Niger
 
 𓂋 𓈖 ⲣⲁⲛ ran (Sahidic, Bohairic Coptic) "name" ⇔ reign  
 𓂋 𓈖 reign regnum regency raš riš 𒊕 > 이름 iɾɯ̽m isəm -ism  
@@ -134,6 +135,7 @@ Names with Egyptian origins
 
 Sebastiānus, name of an early Christian saint, from ancient city of Sebaste in Asia Minor (modern Sivas, Turkey)
 σεβάζομαι (sebázomai, “to feel awe, revere”)  σεπτός (septós, “august”)
+𓀻 𓋴 𓋴 𓏛 𓏥 | riches, wealth, precious things, dainties (to eat) | 
 𓈙 𓊪 𓋴 𓋴 𓀻 𓏥 | riches, wealth, precious things, dainties (to eat) | 
 𓋴 𓍿 𓊪 𓏏 𓍉 𓄗 𓄯 𓏥 | (collective n.) choice things (of food) | <> √ super <> special specialities
 𓋴 𓃀 𓈎 𓂾 | (adj.) splendid, precious | special ~ splendid ++

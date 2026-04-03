@@ -7,6 +7,7 @@
 𓇳 šure 𓆄 𓅱 𓇳 | sun | šwnᵈra  
 𓇳 sun ≈ 𓋴 𓆑 𓇳 | yesterday | суни suni  
 𓇳 sun ≈ 𓋴 𓅱 𓇳 𓏥 | day, dates (in time) | suns sandra shoura sura #swre ≈ joure  
+𓇳 sun ≈ säng 𓋴 𓌳 𓄿 𓐍 𓊮	sún, jóná "burn" 𓋴 𓌳 𓄿 𓅓 𓊮
 𓇳 sundra ⇔ 𒀭 starn astra хур xur ašura  
 𓇳 Sahure 𓇳𓇐𓅱  𓇳𓃃𓅱 𓇳𓃄𓅱 𓇳𓃅𓅱 "close to Re"  
 𓇶 𐩮 ș ጸ ṣ 𐚩 ṣri @ [[Haraham]]  𓅓 𓂝 𓈙 𓂋 𓃭 𓇶 three 3  

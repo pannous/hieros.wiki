@@ -1,3 +1,5 @@
+𓍿
+
 𒋳 TAG  𒋴 touch, tag, tüg, tie, δέω, täuen, төйөн töyön түйін tüiın түйүн tüyün Tatar төен töen  تۈگۈن tügün tugun  
 𒋳 TUKU 𒋴 tackle, take hold, attack 𓏏𓉔𓂾 duaj द्यति dyati  
 𒁴 DIM ᵈἅμμα ᵈámma دوگوم düğüm "knot"  

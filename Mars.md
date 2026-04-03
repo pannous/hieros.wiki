@@ -1,8 +1,10 @@
+𓅃 𓈌 󳓒 | Mars | Hermes < HorMaHoRiz #hor.m.aḫa “Horus of the horizon”  火星 huǒʳ xīng
+
 𒀭 Mars in https://build-oracc.museum.upenn.edu/adsd/adart1/X103321/html  
 
-𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠 MUL.MAN.MA "strange star" ⇔ [[Man]]  
+𒀭♂ 𒀭𒌋𒌋 = 𒀭𒉽 = Mars = 𒀯𒌋𒌋𒈠 MUL.MAN.MA "strange king star" ⇔ Her[[Man]]  
 ≠  
-𒀭☿ 𒀭𒀝 Mercury [[Nabu]]  
+𒀭☿  𒀭𒀝 Mercury [[Nabu]]  
 
 𒀭♂  मङ्गल maṅgala ≈ Nergallu :  
 

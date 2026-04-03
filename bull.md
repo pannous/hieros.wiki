@@ -4,6 +4,8 @@ see [[alpha]] [[cow]] [[taur]]
 
 [[𒉺]] PA 𐠞 pa 𐘂 PA 𐀞 pa π 𐎲 𐎔 par פר "bull" in [[gender]] ligatures	⇔ 𒁍 púʳ  
 
+[[𓃗]] Pferd Pegasus 馬 ば ba バ ba in 𓂧𓃀𓃯
+
 [[𓄋]] 𓊪 𓏲 𓏏 𓏴 𓀁 [[part]] :
 八 “to divide” + 牛 =	 半  *par*   󵧴󵙢󵎚󵋷?
 

@@ -2,7 +2,7 @@ In Germanic the dual is lost but traces can be seen in the rare "R" plural
 
 [[doubling]] has special orthographic provenance:  
 
-𓏏𓏏 Teti ≈ Tyréis  
+𓏏𓏏 Teti² ≈ Tyréis 𓈋 天边 𓈌  
 
 𓈋 2 double  < dabr ⋍ደብር ⋍ ⲧⲱⲩ tvr 𒋛𒀀	diri 𓈋 > tell 𓏏𓏏 󴄬  
 

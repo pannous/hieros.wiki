@@ -1,4 +1,4 @@
-[[kin]]  
+[[kin]] 𓌢 𓈖 
 
 [[com]]  𓃹 𓈖  for full analysis!
 

@@ -64,6 +64,7 @@ There was considerable overlap between the development status as even today ther
 The following list gives estimates of carbon dating, the true inventions might have pre-occurred centuries or millennia before, especially when forming a continuum with preceding Proto technologies:  
 
 * 800.000 ? Rafts using bamboo, logs or reeds see [[boat]]s  
+* 170 kya cooked starchy rizomes (root tubers) Science 3.1.2020 367/6473/p.87 South Africa!
 * ⋍ 12,000 ya ? Dugout canoes require more advanced tools, like axes, adzes and chisels, initially made from flint  
 * ⋍ 10,000 BCE ![Petroglyph of boat near Caspian Sea](https://www.iro.umontreal.ca/⋍vaucher/History/Ships/Prehistoric_Craft/img/Gobustan_petroglyph_small.jpg)  
 * ⋍ 9,500 BCE ? (cirumstancial evidence) Coracles use wicker baskets for the frame.  

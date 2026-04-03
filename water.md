@@ -254,3 +254,5 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 
 𓇋 𓂋 𓏏 𓏏 𓏈 | milk | veyʳtät > ወተት wätät ≠ water
 𓇋 𓁹 𓏏 𓏏 𓏊 | milk | veyʳtät > ወተት wätät ≠ water
+
+𓆷 𓂧 𓂡 | dig | wáàdí, wà nílẹ̀, walẹ̀ 𓈖
