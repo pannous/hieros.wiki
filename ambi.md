@@ -93,6 +93,8 @@ bein⇔jaMB
 [[𒈥]]𒄩𒅆𒆠 Marhashi ⋍ [[Mergar]]  
 [[𒈥]]𒄩𒅆𒆠 Parhasi Persia!  Akkadian:  𒁀𒊏𒄴𒋧𒆠 Parahshum  
 
+𓊪 > 𒈠 p>m 
+
 𓅓 𓂝  𓌨  𓂋  𓉐 | granary | ամբար ambar[[grain]]  
 
 
@@ -111,7 +113,7 @@ bein⇔jaMB
 𒋳 suv ≈ 𒋰𒋰⋅𒀹 ≈ 𒃕  
 𒁨  
 
-𒄱 #karmu خَرَاب ḵarāb חָרְבָּה khorbá  "ruin" [[ambi]]  
+𒄱 #karmu خَرَاب ḵarāb חָרְבָּה khorbá  "ruin" [[ambi]] Karambolage
 
 
 Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian  

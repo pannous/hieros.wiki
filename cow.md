@@ -16,6 +16,9 @@
 𒂶 gara₂ᵐ cream Rahm √gähr ⇔ graph <  
 𒂵 GA galac @ [[cow]]  
 
+gɀouʢ-ró- ‘bovine (adj.)’ → gara4 unglossed value of the bovine sign
+• *gɀouʢ-kolh1-i-s ‘cowherd’ → gugarid cow-guard Akkadian #gugalita
+
 [[𓃾]][[𓄚]][[𓃽]][𓃖](𓃖)  
 
 𓇋 𓎛 𓃾 OX Viech  
