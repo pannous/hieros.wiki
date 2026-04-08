@@ -12,12 +12,16 @@ bat > [[𓌉]] [[𓌌]] [[𓌈]] [[𓇅]] ⋍  وَتِد watid “stake, peg, r
 𓋴 𓌉 𓆓 𓇶 | white |  सफेद saphed սպիտակ spitak
 𓋴 𓌉 𓆓 𓇶 | white | saraj  шурӑ šură™ 𐇶 󲂎 𐀩 re <> 𓇣 rye
 
+𓋴 𓈙 𓊪 | white, bright | #sšp | שֶׁפֶע šepaʿ "abundance, brilliance"; Ar. شَفَّ šaffa "to be translucent" 
+
 𓋴 𓃀 𓇼 𓏤 | •bright | •white "wise" sophists 𒃲𒀭𒍪 erištiₓ aristo… 𓋞 ἄριστος  
 
 𒌓 bar [[bright]]  
 𒌓 #peṣûm weiß  
 
 𒆬  
+
+𓉔 𓆓 | white, silver | #ḥʷḏ | חָדָשׁ ḥādāš "new" (bright/shining); Ar. فِضَّة fiḍḍa "silver"; Akk. ḫuṣṣu "gold" 
 
 𓌉 𓃀 𐤋𐤁𐤍 lbn /laban/ white  
 

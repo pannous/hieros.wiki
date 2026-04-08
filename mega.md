@@ -3,6 +3,8 @@
 
 𒈲 MUŠ [[mega]] [[maha]] 𒈲 ṣir "great"  
 
+𓄟 𓋴 𓀁 | indeed, surely | Fr. mais "but/indeed"; Lat. magis "more"; PIE *meǵh₂-* "great" > emphasis, growth!
+
 # megalo macro magroß
 
 𓍶 𔖚 𔗓 𔓜 𔖙 omega 𔓞 𔓝 | 󴋯 󴋮  𑀅𑀫𑀳  mega > अमहस amahaˣ

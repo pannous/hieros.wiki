@@ -87,6 +87,9 @@ word | meaning | preserved variants
 𓈖 𓊪 𓅮 𓄿 𓅱 𓏥 𓏲 | umbilical cord | 𐭭𐭠𐭯𐭪 nāfag नाभि nā́bhi Nabel𓏲 PIE: h₃nobh-ilos  
 𓃀 𓅮 𓄿 𓂋 𓏤 𓎡 𓄿 𓍘 𓇋 | lake | bairkati Arabic 'Birket' !! بركة vs البحيرة  
 𓐍 𓋴 𓍙 𓆑 | opponent | خَصْم ḵaṣm ⇔ chasm +++  
+𓊃 𓂓 | plow, till | skꜣ | Ar. سَكَّ sakka "to plow/strike"; Lat. sulcus "furrow"; PIE *selk-* "to pull, draw"; sulky 
+𓋴 𓂝 𓄿 | make great, magnify | #sꜥꜣ | Ar. سَعَى saʿā "to strive (for greatness)"; שָׂגָא śāgā "to grow, be great" 
+
 
 Akkadian being a Semitic language, the correspondences are countless:  
 𒁕𒁍 | da-buʳ | the Bear | דבא debā  

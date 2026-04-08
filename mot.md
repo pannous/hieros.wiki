@@ -2,6 +2,9 @@
 𓌃 מלתא melthā meltho "word" < [[mund]] [[mind]] 
 𓌃 עמוד ʿamud column, pillar  
 
+𓌳 𓂧 𓅱 | words, speech | #mdw Akk. amātu "word"; Ar. مَدَحَ madaḥa "to praise (with words)"  מִלָּה millā "word"; 
+𓌳 𓂧 𓅱 | words, speech | motto < mantra μῦθος mûthos mythos
+
 # word
 𒆀 mu13 𒅲 mu7 𒅗 INIM #awātum  كلمة kilma™
 𒀀𒉿𒌈  a-wa-tum awātum a'word

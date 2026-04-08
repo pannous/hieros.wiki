@@ -4,6 +4,9 @@
 
 𓂧 𓈙 𓂋 𓏏 𓊖│ dšrt  │desert, Red Land دشت dasht "plain/steppe"
 
+𓋴 𓈙 𓂋 | dry out | #sšr | Ar. صَحْرَاء ṣaḥrāʾ Sahara "desert" (< dry) <> Akk. šarābu "to dry" 
+𓋴 𓈙 𓂋 | dry | #sšr | Lat. siccus "dry"; PIE *seykʷ-* "to pour out/dry"; ξηρός xērós "dry"; Skt. शुष्क śuṣka 
+
 𓏏 𓈙 𓅱 𓀀 | deserter |  
 
 # Sahara

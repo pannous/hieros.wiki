@@ -130,3 +130,7 @@ VOICE   ձայն    δɑjn    "sayin ⇔ տոն     tɔn   Ton"
 𒌋𒁵𒉈𒂁𒆪 	letter     √duct  𓏠 / common / 𓃒 leather ?  
 
 𓆓 𓂧 Quatsch @ 𓇋 𓇩 𓋴 𓆑 𓏏 𓅪  | falsehood | 𓆑 𓏏 𓅪 fate fāta ᶜfātus (“spoken”) 
+
+𓂧 𓋬 | proclaim, be renowned | ḏd | deem; Lat. dīcere "to say, proclaim"; PIE *deyḱ-* "to show, point out";δείκνυμι 
+
+𓈙 𓂧 | read, recite | šd | שַׁדָּר šiddēr "to recite"; Ar. شَرَدَ šarada "to narrate"; Skt. शद् śad "to recite" 

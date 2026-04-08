@@ -1,4 +1,5 @@
 All languages have ways to express causation but differ in the means. Most, if not all, languages have lexical causative forms.  
+
 English:  
  rise → raise, lie → lay, sit → set (make something sit)  
  saint ⇨ sanctify (faire=do)  
@@ -10,6 +11,8 @@ In Egyptian the causative is marked by prefix 𓋴 's' or 𓅨(faire) or suffix 
 
 𓋴- causa- cause- cess- syn- sym- set- zu- zum- con- 𓋴𓈖- 𓋴[𓅱](𓅱)- sich- self- se- ge- Γ  
 𓋴- Γ- s- 𓐍- 𓊃- causative vs s⇨h⇨ø erosion !  
+
+𓋴 | causative prefix | s-* | Akk. š-* (šaphel causative); Berber s-* causative  הִ-* hi-* (hiphil causative); 
 
 𓋴- ϭⲓ sei be…  
 
@@ -327,4 +330,14 @@ Bone spoons @ Armenian
 
 𓆓 𓆑 𓄿 𓅰 𓏛 | provisions, sustenance, victuals | devoir> eväs आहार ahaar < πόρος 
 𓊃 𓆓 𓆑 𓄿 𓅰 𓏛 | provide (for someone),endow (altars) | sustenance !? causative
+
+
+𓎡 𓏏 𓎡 𓏏 𓀁 | quiet | =>
+𓋴 𓉔 𓏏 𓊪 | pacify, satisfy | #sḥtp | שָׁקַט šāqaṭ "to be quiet"; Ar. سَكَتَ sakata "to be silent"; Akk. šuḫtupu "pacify" 
+
+# amen
+𓋴 𓅓 𓈖 | establish, make firm | #smn | אָמַן ʾāman "to be firm, faithful" > amen; Ar. أَمِنَ ʾamina "to besafe"; Akk. emēnu 
+𓊃 𓌳 𓈖 | establish, make firm | smn سَمَّنَ sammana "to fatten/firm up" 
+
+𓋴 𓈖 𓏏 | knot | •ge-not Lat. nodus "knot"; PIE *ned-* "to bind, knot"; net; Netz; νῆμα nēma "thread" 
 

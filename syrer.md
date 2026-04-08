@@ -2,6 +2,8 @@
 𓋴 𓂋 𓃱    | giraffe  | 𒁍 SÍR √groß high Hohes Tier  
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe  
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | सरदार sardar signore [[Syrer]] ™  
+𓊃 𓂋 𓏲 | officials |  Ar. سَيِّد sayyid "lord, sir"; שַׂר sar "prince"; Akk. šarru "king" 
+𓊃 | man, person | sir PIE *suH-* "self" > Lat. suus; ἑ he "him"; Skt. स्व sva "self"; self 
 
 SIR [[𒁍]] | stretched, long |  
 ṣir [[𒈲]] great 𒈲𒋾 ṣirti exalted  

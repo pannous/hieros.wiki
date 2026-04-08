@@ -164,3 +164,5 @@ olive seeds:
 𒄑 𒍢𒅕𒌈  ĝeš zi2-ir-dum zirdum > زَيْتُون zaytūn #serdu "olive" +++  
 
 𒅁 #uraš 󴃙 earth 𓊚 #erşetu  
+
+𓊃 𓌳 𓈖 | establish, make firm | smn | Lat. sēmen "seed" > seminate; PIE *seh₁-* "to sow"; Ar. سَمَّنَ sammana "tofatten/firm up" 

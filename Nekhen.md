@@ -14,3 +14,7 @@ The predynastic Nekhen zoo and [[circus]] must have left a lasting impression on
 [[𔐃]] [[Netz-Rock-Mann]]  
 
 With the first dynasty, the new capital becomes [[Abydos]] and [[Thebes]] back and forth  
+
+𓄫 •Nağar ≈ 𓈖 𓂋 𓄫 𓏲 𓏱 | death | νεκρός nekrós "dead"; Lat. nex "death"; PIE *neḱ-* "to perish"; Skt. naśyati
+𓄫 •Nağar ≈ 𓈖 𓂋 𓄫 in [[𓊖]] Nagar 𓄫 𓅱 𓆷 𓄿 𓅓 𓅓 Jerusalem  
+𓄫 •Nagar in 𓎛 𓆑 𓄫 𓅱 𓆙 | snake | 'erpent nagar  

@@ -29,7 +29,7 @@
 𒊺𒊑𒅗 še-ri-zu šerizu sarah = sun  
 𒊺𒊑𒅗 brilliance  
 
-# light  
+# light
 luna Old Latin losna, Proto-Italic *louksnā, PIE √lówksneh₂  *lewk-* light 𒇻𒊌𒅗𒊑 (lu-uk-ka-ri)  
 лѹна luna Old Church Slavonic  
 σελήνη selḗnē סַהַר sáhar.luna vs סַהַר sáhar.mḗnē μήνη ⇔ nin [[𒊩]] [[η]] EN.ZU 𒀭𒂗𒍪  
@@ -39,3 +39,6 @@ luna Old Latin losna, Proto-Italic *louksnā, PIE √lówksneh₂  *lewk-* light
 
 
 𒉺	 kun₂	"shine brightly" 𒉺 •pra  
+
+𓋴 𓉔 𓂧 | illuminate, make bright | #sḥḏ | צָהַר ṣāhar "to shine"; Ar. سَهَرَ sahara "to stay up at night (bylamplight)" 
+𓋴 𓉔 𓂧 | illuminate | #sḥḏ | Skt. श्वेत śveta "white, bright"; PIE *ḱwey-t-* "bright"; φῶς phōs "light" 

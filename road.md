@@ -1,6 +1,12 @@
 𓈘 𓈐  
 𒈱𒋞 MURGU मार्ग mārga 𓅓 𓂝 𓍿 𓇱 road 𓅓 𓍿 𓃒 𒄯𒊏 mur-raᵈ  
 
+𓅓 𓂝 𓍿 𓇱 | road, way | mꜥt | Skt. मार्ग mārga "path"; Amharic መንገድ mängäd; Akk. MURGU;
+
+[[𓐝]] #M imper… mǣre mere (border, part)  
+[[𓐛]] #im 𓐛 ≈ م m 𐀖 mi mǣre mere (border, part)  *merǵ-"boundary" > march  
+[[𓐙]]	#mAa  
+
 𒈝 water-road #mālaku •māróad 𓌻 𓂋 𓇋 𓇋 𓈅 𓏏 𓏤 | bank, shore | ნაპირი nap'iri  
 
 𒌫 ÚR weir ᵛur₂ weir ⲉⲓⲟⲟⲣ ⲓⲟⲣ ᵛior [[river]] [[rhein]] RU [[𒊒]]  ⇔ fjord 𓈘 ᵛiorod 𓈐 via [[road]]  

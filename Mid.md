@@ -14,8 +14,12 @@
 
 [[𒌙]] ma.utu mouth / [[middle]] moon 𒌗 / month 𒌘  
 
-
+𓅓 𓍑 𓏏 𓍐 Metz > Meißel إِزْمِيل ʾizmīl "chisel"  PIE *meyt-* "to cut"; Lat. mittere intermittent intermezzo [[mid]]
 
 mənt => met meat mit mutual [[mid]]  
 𒊑𒈬𒌅 	ri-mu-tu “gift” •remūta remittance … 𐌼𐌰𐌹𐌸𐌼𐍃 maiþms mathom mūtare (“to change, exchange, barter”) ⇔ remorsel  
 𒊑𒈬𒌅 	ri-mu-tu  𐎎𐎉𐎃 mṭḫ מַתָּנָה mataná 𐌼𐌰𐌹𐌸𐌼𐍃 “gift”  gift, present  
+
+
+# Messe
+𓅓 𓂝 𓈙 𓂋 𓅱 𓇰 | evening | mꜥšr | Ar. المساء al-masāʾ "evening"; mišlu "half-middle" meso

@@ -1,5 +1,5 @@
 [[𓎟]] = [[𒆗]] kall  [[𒌦]] kalam  𒅗𒆷𒈠 	ka-la-maⁿ כֹּל kol kéh₂ilos @ PIE allemann all  
-[[𓎟]] = [[𒆕]] kali olúkúlùkú  kaːi  "Keil" vs Kerbe káː-k kuːmo common kún "full"
+[[𓎟]] = [[𒆕]] kali olúkúlùkú kaːi  "Keil" vs Kerbe káː-k kuːmo common kún "full"
 [[𓎟]] = [[𒆸]] 𒆸𒆸 kilib kilib₃ [[total]]  
 
 

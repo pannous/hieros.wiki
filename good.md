@@ -248,3 +248,5 @@ good vs mean
 იყავი კარგად (iqavi kargad) — “be well”
 
 God ≈ Good/Sweet ᵍatum 𒁺𒄘 du-gu2 ~ ku7 > 𒆯𒁺 du-ug ~ 𒊌𒁺 du-k(a) > 𒅗𒁺𒌑 du-u2.
+
+𓄤 𓂋 𓏏 𓃒 𓏥 | cattle | <> good

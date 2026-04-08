@@ -2,8 +2,13 @@
 
 𓍊 [[mighty]] νεκτά in 𓍊𓎟𓆑 Νεκτάνεβις Nectanebis  
 
+𓋴 𓂋 𓅱 𓂧 | strengthen | صَرَدَ ṣarada "to be strong, cold-hardened"; שָׂרַד śārad "to survive, endure" 
+𓋴 𓂋 𓅱 𓂧 | strengthen | > solidus "solid, strong"; PIE *solh₂-* "whole"; solid; <> sword
+
 𒆗 𒄥 𒄨  
 
+𒆗 šeduʳ stur
+𒆗 šeʳdu صَرَدَ ṣarada
 𒆗 šedu 𒌜 šedu₂ 𒀆 šedu₃	精神 せいしん seishin სავსე savse (strong) spirit  
 𒆗 šedu 𒌜 šedu₂ 𒀆 šedu₃ #duššû душа́ dušá "spirit" дух dux duchᵒⁿ  
 

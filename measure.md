@@ -5,6 +5,8 @@
 𓁦 𓁧 𓋬 𓐒 [[Maat]]  
 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 | (dual) judgement | [[maat]] > measure  
 𓅓 𓐍 𓄿 | balance | Marker X/€! ⇔ measure meckern  
+𓅓 𓂝 𓆼 | balance | mꜥḥꜣ | Ar. مِيزَان mīzān "balance"; מֹאזְנַיִם mōznáyim; PIE *med-* "to measure" > Lat. modus 
+
 [[𓂡]] | measure, examine (patient), patrol | ⇔ [[manu]]s 𓅓 𓂟 , 𓅓 𓂝 መኑ  mannu  
 [[𓍰]] 𓏏 | measure out (land) | ال مؤسسة ał muassea  
 𓏠 𓈖 𓇋 𓏋 | jar, measure of capacity | ⇔ mina  

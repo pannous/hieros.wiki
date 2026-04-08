@@ -1,6 +1,9 @@
 𓎛 [[𓋾]] Hekair 𓎛 𓂓 𓄿 𓀁 𓏪 Hexer, Herrscher  
 PIE √H4eğ- ‘mener, guider’ (a well-established root)  
 
+𓎛 𓈎 𓄿 | ruler | #ḥqꜣ | חֹק ḥōq "law, statute"; Akk. ḫaqqu "to decree"; Ar. حَقّ ḥaqq "truth, right, authority" 
+𓎛 𓈎 𓄿 | ruler | #ḥqꜣ | ἡγεμών hēgemṓn "leader"; PIE *seh₂g-* "to seek"; Lat. sagāx "wise" 
+
 𓄖 𓊾 | (divinity) god of Magic | Hexart ® / gallow, Galgen ⇔ Galle? Kibitz Flapwing  
 
 
@@ -10,6 +13,9 @@ PIE √H4eğ- ‘mener, guider’ (a well-established root)
 𓎛 𓂓 𓇋 𓇋 𓏛 𓀭||magician|  
 𓎛 𓂓 𓏛 𓏪 𓀭||god of Magic|  
 𓎛 𓂓 𓏥||magic, magic spells|Heka: Hexer / ⇔Herkules?  
+
+𓉔 𓎡 𓄿 | magic | ḥkꜣ | Ar. حِكْمَة ḥikma "wisdom"; חֲכָמָה ḥoḵmā; μαγεία mageía; Pers. حکمت ḥekmat 
+
 
 𒇽𒅗𒅗𒈠 lu'HeKa man? 囗囗魅 he/kou mèi "magical expert"  
 

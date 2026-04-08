@@ -39,3 +39,8 @@
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[main]] ≈ firm-back <> 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 / 𓈖 | support :    
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[manu]] Cushitic -man- “strong” ’omen “support” ☑
 μένος (ménos) “strength, force.”  men-, “to think, be strong”
+
+# amen
+𓋴 𓅓 𓈖 | remain fixed | #smn | Akk. šakānu "to set, place"; שָׁכַן šāḵan "to dwell"; Ar. سَكَنَ sakana "to inhabit"
+𓋴 𓅓 𓈖 | establish, make firm | #smn | אָמַן ʾāman "to be firm, faithful" > amen; Ar. أَمِنَ ʾamina "to besafe"; Akk. emēnu 
+𓊃 𓌳 𓈖 | establish, make firm | smn سَمَّنَ sammana "to fatten/firm up" 

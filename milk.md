@@ -14,7 +14,7 @@
 𓋆 𓏏 𓏏 𓏌 | milk, cream | latte@tit [[𓂑]]𓂑 liquor leche@Luxor=𓋆 latte < 𓇋 𓂋 𓏏 𓏏 𓏈 < galacto™
 𓋆 𓏏 𓏏 𓏌 | milk, cream | दूध dūdh 𑀤𑀼𑀤𑁆𑀥 duddha दुग्ध dugdhá دۄد dọd دود dud  
 𓏏 𓏏 𓏋 | milk, cream | tej@HUN < toya=tit 𓏏𓏏 (breast) ☑  
-𓏏 𓏏 𓏌 | milk, cream | दूध dūdh  
+𓏏 𓏏 𓏌 | milk, cream | दूध dūdh  <> 𓂸 𓏏 𓅱 𓏏 𓏥 | semen | 
 <
 𓇋 𓂋 𓏏 𓏏 𓏈 | milk | ⲉⲣⲱϯ erōti™ ⲉⲣⲱⲧⲉ erōte
 𓇋 𓁹 𓏏 𓏏 𓏊 | milk | veyʳtät > ወተት wätät ≠ water

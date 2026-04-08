@@ -16,6 +16,8 @@
 𒄭 = 𒎗 Ši ⇔ 𒃻 šá 𒋩 ŠAR 𒐼 ⇔ Ashur 𒀭𒊹 Aššur 𒀸𒐼  
 𒄭 ḫiˡ •HEL ˢhelio < solar < šure  
 
+𓊃 𓅱 𓏯 | day, sun | sw | Lat. sōl "sun"; PIE *séh₂wl̥ "sun"; Skt. सूर्य sūrya; ἥλιος hḗlios; Ar. شَمْس šams 
+
 𜎽	𜏇 𜎼	 𜑯 𜎽 ha 𜎾 hal Ḫ see 𓐍 kh/k series above [[𒄭]] Hel < Sol < 𒄭 ŠAR₂ <  𜎺 •ḫa ≈ 𜐩 ka
 𜑩 𜑪 𜑭 sa see [[sun]] series <> 𜏥 zara 𓇶
 
@@ -23,7 +25,7 @@
 
 𒀯 šun₂ "shine" 🟡  
 
-𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne gün [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone”  
+𒎎 ZA.NA in 𒍝𒉌𒌓  za₂ "gem" ≈ gyne gün кӱн kün [[𒌓]][[𒉌]] čito-NE Šatti-NE “stone”  
 
 𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 [[𓇳]] υθν θυν > [[sun]]  
 𒌓 UTᵒⁿ 𓇋 𓏏 𓈖 [[𓇳]] Aten > •atno > anno 𓆳 aŋŋanɪ 𒈬𒀭𒈾 年 𑀜 𓆳 נג 𜎝	𜎜 [[𒀭]] [𓇼](𓇼) ⇔ [[ante]]  
@@ -382,3 +384,7 @@ solopgang zonsopgang crăparea zilei
 1. 𒌚 𒁈      Nisānu        “beginning” Nisan נִיסָן  ⇔ [[new]] [[sun]]  
 
 𓋴 𓏲 𓈙 𓂋 𓇳 | dry | sunδry sušara <<< sun
+
+sun in 恨 :  𓋴 𓆑 𓄿 𓏏 𓅪 | hatred ? | שָׂנֵא sané +++ hassen' shana? shun me.shun μισώ casáu שנאה siná > 恨 hèn ,
+
+𓋴 𓂋 𓅱 𓇳 | day | #srw | Lat. sōl < *séh₂wl̥ "sun"; Skt. सूर्य sūrya > jour

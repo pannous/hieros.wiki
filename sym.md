@@ -29,3 +29,9 @@
 𒋆𒁺 	sim-du 	(yoke-)team, bandage, belt, binding  
 
 Malay: bersama, sama-sama "together"  
+
+# amen causative
+𓊃 𓌳 𓈖 | establish, make firm | smn سَمَّنَ sammana "to fatten/firm up" 
+𓋴 𓅓 𓈖 | establish, make firm | #smn | אָמַן ʾāman "to be firm, faithful" > amen; Ar. أَمِنَ ʾamina "to besafe"; Akk. emēnu 
+
+

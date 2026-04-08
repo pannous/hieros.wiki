@@ -15,9 +15,11 @@
 [[𐎘]] THANNA  
 [[牙]] ngà ⇔ 𒃸 GÁN  
 
-# ivory 𓄑 𓃰  
+# ivory 𓄑 𓃰
 象牙	siōng-ngà  
 𓋁 𓃀 𓅱 𓈓 𓌟 ivory  
 
 󲂵 󲂶 󲂷 󲇗 󲈎 | 𔔂𔔂 𔔃𔔃 𔔇 𔔆 𔔈 𓈋 𓈉 "mount" ☑ 𐙈 𐜣 𐙈 𐁄  
 󲀄 󲄘 󲄙 󲋇 󲎕 󲎰 󲊏 󲏆 󲌇  
+
+𓋴 𓈖 𓏏 | tie, knot | #snt | Ar. سِنَّارَة sinnāra "hook, needle"; שֵׁן šēn "tooth (pointed, hook-like)"; Akk. šinnu 

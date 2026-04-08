@@ -7,6 +7,7 @@
 𒅎𒈨𒊑 𒊭𒁲 	im-me-ri ša-di  ( 𓃵 𓈉 χίμαιρα šat #ḫst خطه xatte)  
 𒅎𒈨𒊑 𒊭𒁲 	mountain/wild sheep  
 
+𓂧 𓉔 𓈖 𓏏 𓁶 𓊌 | mountain | ḏḥnt dsenit cenith Turk. şyñ "summit" shan
 
 [mount](mount)  
 

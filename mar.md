@@ -5,6 +5,8 @@
 [[𒈱]][[𒋞]] MUR7 	MURGU 𓌻 𓂋 𓈘 river, way  𒋟 𒅆	se₁₁ se₂₈ ⇔ sea / see  
 [[𒈠]] MA®  
 [[𒈣]][[𒊏]] MAra = ship SI [[𒋛]]  
+[[𒀀]] mu?
+[[𓏇]] mi in  𓂧 𓏇 | harbor | de'máre •domaine ?
 [[𓌻]]  
 [[𒈥]] mar 𒈥𒊏𒋾 mar-ra-ti marati "the sea"  
 [[𒈥]] mar 𓁹 see ≈ sea  

@@ -66,7 +66,8 @@ count ⇔ korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 
 𓂋 𓐍 𓏏 𓅚 𓀀 𓏥 𓁐 | subjects, common folk, mankind | recruits Racker™ Richter  
 𓂋 𓐍 𓏏 𓏛 | knowledge, amount, number | ⇔ 1. the knowing 2. the numbers ⇔ “people”  [[count]]  
 
-𓂋 𓐍 𓏜 rechnen count reckon "know"  
+𓂋 𓐍 𓏜 rechnen count reckon "know" register
+𓂋 𓎡 𓇳 | time (of king) | rēgnum PIE *h₃reǵ-* Skt. rājan روز rōz ruz  lux 
 
 𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δyn > cynt ≈ count കുട്ട kuṭṭa  
 𓂧 𓈖 𓇋 𓏏 𓐡 | basket | δynbit! > себет sebet سېۋەت sëwet < sepet سبد sabad [[sambet]]  
@@ -85,3 +86,5 @@ count ⇔ korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 
 
 𜐌 ≈  [[𓋭]] ≈ [[𓊃]] in  𜐌𜏐𜎅 zemt "compt, lord" 𓊃 𓇋 𓀀 •zemate
 
+# Ziffern sophie
+𓋴 𓃀 𓄿 𓎢 𓇼 | teach, instruct | #sbꜣ | סָפַר sāpar "to count, tell"; Akk. šapāru "to send (a message)"; Ar. سَبَّرَsabbara  

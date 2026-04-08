@@ -82,3 +82,6 @@ Definative reanalysis between bud, पत्ता pattā पत्ती pattī
 𓋴 𓃀 𓐍 𓏏 𓉵 | pectoral |s'pectoral <> 𓍑 𓅱 𓆦 ?
 
 𓐍 𓃀 𓋴 𓇋 𓇋 𓄢  [[Ge]]Puschel պոչ 	počʿ pɔt͡ʃʰ <> Buschel / Büschel "tail"
+
+𓋴 𓈖 𓏏 | knot | •ge-not Lat. nodus "knot"; PIE *ned-* "to bind, knot"; net; Netz; νῆμα nēma "thread" 
+

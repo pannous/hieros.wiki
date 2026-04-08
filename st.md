@@ -24,6 +24,9 @@
 𐋂  CARIAN LETTER ST Cζ  
 𐋃  CARIAN LETTER ST₂ Cζ ⇔ K@Hindu  
 
+𓋴 𓏏 𓋴 | cause to rise | #sts صَعِدَ ṣaʿida "to ascend" 
+𓋴 𓏏 𓋴 | ascend | #sts | Lat. sistere "to set up, stop"; PIE *steh₂-* "to stand"; ἵστημι hístēmi 
+
 set up ⇔ set down  
 lie ստել		əstɛl		a¬stell a'stell  
 sit նստել	nəstɛl	ne¬stell hin'stell : set  

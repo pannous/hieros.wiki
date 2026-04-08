@@ -55,3 +55,5 @@ recorded on this inscribed object
 
 𓋴 𓐍 𓂋 𓏜 | conduct, plan, counsel, determination, governance| [[scrape]] ⇔ [[bring]]  
 𓋴 𓐍 𓊪 𓂻 | conduct, bring | [[ship]] [[port]]  
+
+𓋴 𓈙 | scribe, write | #sš | שָׁרַשׁ šāraš "to inscribe"; Ar. سَطَرَ saṭara "to write a line"; Akk. šaṭāru "to write" 

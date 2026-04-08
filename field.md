@@ -8,8 +8,15 @@
 
 𓆷 𓈇 šꜣt  
 
-𓃅 𓇼 󳹖 Orion "The Field"  
+𒃷;𒀀𒊮; 𒀀 𒊮𒃷	a-šag₄;ašag;a-šag₄ ašag	ašag 		field; surface (math.)	mûšag •masak መስክ mäsk
 
+𓈙 𓐍 𓏏 | field, marsh | šḫt | Akk. šadû "field"; Ar. سَاحَة sāḥa "courtyard, field"; क्षेत्र kṣetra "field" 
+
+𒆳 šadû سَطْح saṭḥ səth ፂዖት ṣ́iʿot sḫt šꜣt site set  suprafață superficia surface jꜣdt		#eqlu 
+
+𓊃 𓏏 𓏏 | foreign land | Stätte
+
+𓃅 𓇼 󳹖 Orion "The Field"  
 
 𒀀𒊮 mû.šag •masak መስክ mäsk  
 𒀀𒊮𒃷	ašag		field; surface (math.)	suprafață superficia  

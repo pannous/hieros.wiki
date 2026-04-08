@@ -22,7 +22,10 @@
 𓋴 𓐍 𓀒 | throw | ⇔ vrći werfen weorpan verpa varpa warp ⇔ weapon  
 𓋴 𓐍 𓀒 | throw | кхосса qossa [[reverse]] ⇔ toss [schuss][shot] [[𓄝]]  
 
+𓋴 𓐍 𓂧 | overthrow | #sḫd | Ar. سَخَطَ saḫaṭa "to be angry, destroy"; שָׁחַת šāḥat "to destroy"; Akk. šaḫātu "to tear" 
+
 𓋴 𓅱 𓉔 𓈖 | throw down (building) | thrown  
+
 
 𓋴 𓄝 𓏏 𓀜 | shoot, throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) | ⇔ [[𓄝]] [[𓌕]]  
 𓋴 𓄝 𓏏 𓌕 𓂡 | shoot, throw, thrust, spear, kindle (light), inspect (work), glitter (of sky) |  
@@ -30,7 +33,7 @@
 
 𒍣 𒁍 se-sir s'throw  
 
-# throwstick  
+# throwstick
 𓌙 ≈ 𓌚  
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw |  
 𓂝 𓅓 𓂝 𓄿 𓌚 | throw the throw-stick |  
@@ -44,7 +47,7 @@
 𓈎 𓌳 𓄿 𓌙 𓅯 𓏜 | throw | qu.m.air.an ? qoomerang / boomerang!  𒉽𒈿  zub  
 𓈎 𓌳 𓄿 𓌙 𓅯 𓏜 | throw | #gamlu  
 
-# Elusive  
+# Elusive
 𓈎 𓌙 𓏜 | create, carry out, throw | ok 𓈎:QR/TR   BUT inexplicible suffix/component:  
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw, create, beget, produce, carry out (teaching), hammer out (from metal) |  
 𓈎 𓌳 𓄿 𓅓 𓌙 𓏜 | throw | क्षिपति kṣipati  ⇔ 𓌳 sickle 𓋴 𓐍 𓀒 ⇔  

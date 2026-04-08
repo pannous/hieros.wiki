@@ -2,6 +2,11 @@
 
 𓊄 𓃀 𓂻 𓏭 | travel | safari  
 
+𓋴 𓃀 𓇋 | go, walk, travel | #sbj | Ar. سَبِيل sabīl "road, way"; שְׁבִיל šəvīl "path"; Akk. šūbulu "to send" safari spurt
+𓋴 𓃀 𓇋 | go | #sbj | σοβέω sobéō "to drive, chase"; Lat. subīre "to go under/through"; PIE *gʷem-* "to come" 
+
+transport s'[[port]]
+
 [[causative]] of far/fahr(fair), see [[part]]  
 
 far => safari  𓋴 𓍯 𓄿 𓅱 𓈐 𓂻 journey  ⇔ 𓍯 𓄿 𓈐 far  

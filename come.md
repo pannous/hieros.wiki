@@ -12,6 +12,8 @@
 
 𓇍 come 𓂻 and 𓂽 go  
 
+𓄡 𓂝 𓅓 𓂻 | approach | qꜣm come
+
 𒂵𒈾;𒃷	ga-na;gana #gana 	go-now!	come on!  
 
 𓂻 bein.ir bènniri@Sardinian venir 𓃀 vegner @Weg vs weg  

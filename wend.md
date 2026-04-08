@@ -6,6 +6,7 @@
 𓊪 𓈖 𓂝 𓇋 𓇋 | reversal | ܦܢܐ pna פָּנָה pānâ (turn, return) Wende  
 𓊪 𓈖 𓂝 𓊛 | turn upside down, turn (the eyes against someone) | pöör̃ama  
 𓊪 𓈖 𓂝 𓈖 𓂝 𓊜 | turn over and over | wenden / kentern 𓊪:kou  
+𓊪 𓈖 𓈖 𓏏 | turning | pnnt | πίνω pínō "to turn (a wheel)"; Lat. penna "feather (turning)"; PIE *pet-* "to fly" 
 
 
 𓅱 𓂧 𓃀 𓄲 𓂻|WEND++|turn back, revert|  

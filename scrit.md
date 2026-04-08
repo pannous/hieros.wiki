@@ -22,7 +22,7 @@
 
 𒊮 šagʳ in 𒊮𒋧 ≈ 𓊃 𓐍 𓂋 𓅱 𓏛 [[scrit]] 𒋧 sig₁₀ secret 𒋧 šūmū scheme #şummuru σχῆμα schédio σχέδιο "plan, plot"  
 
-# scrit scribe script  
+# scrit scribe script
 𓊃 𓈙 𓏞 𓏝 | write, inscribe | ⲥϧⲁⲓ  sxai{b/t} [[scribe]] [[scrit]] schreib  ⇔ script  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit scrolt  
 𓍼	𓈙 𓂝 𓏏 | scroll | scrit script (𓂝 crp) Schriftrolle  
@@ -61,7 +61,7 @@
 𒊭𒋫𒊒 	ša-ṭa-ru | write | ጻፈ  ṣafä®   pointing to fṭ [[𒋫]] :  
 𒊭𒋫𒊒 	ša-ṭa-ru | write | ᑎᑎᕋᖅᑐᖅ titiraqtuq ;)  
 
-# prescript  
+# prescript
 Scrit as Vorschrift (prescription,precept) in its widest senses:  
 𓋴 𓐍 𓂋 𓏏 𓍼 𓏤 | roll (of papyrus) | scrit > σχέδη skhédē “papyrus strip / leaf” [[χ]]  
 𓋴 𓐍 𓂋 𓀁 | plan, counsel, determination, governance, conduct, condition, fortune, affair, fashion, nature, custom |  
@@ -93,7 +93,7 @@ Sanskrit संस्कृत sáṃskṛta- sáṃ:[[sym]] zusammen kṛta �
 𒄭𒊑𒌅 	ḫi-ri-tu  
 𒄭𒊑𒌅 	an ornament, channel, ditch  
 
-# secret deceit ⇔ Dekret  
+# secret deceit ⇔ Dekret
 𓎼 𓂋 𓍅 𓀁 | falsehood, lie | see 𓍅  
 𓌨 𓂋 𓏏 𓂝 𓅪 𓏥  |  deceit | ध्रुति dhruti द्रुह्यति druhyati, “to deceive”  𓌨 gr > dgr > dhr > dr  
 𓌨 𓂋 𓏏 𓂝 𓏛 𓏥  |  writing materials | kreiden ( Lüge ⇔ logo ) ⇔ Dekret decree  
@@ -122,5 +122,9 @@ recorded on this inscribed object
 𓋴 𓈙 𓄿 𓏏 | (divinity) Seshat (goddess) | •sšꜣrt see scrit  
 Sascha Са́ша (Sáša, “Sasha”), a pet form of Алекса́ндра (Aleksándra, “Alexandra”/“Alexander”)  
 
-# scarab  
+# scarab
 𓋴 𓍑 𓏏 𓅱 𓋩 | seal | σφραγίδα sfragída σφραγίς sphragís (𓍑 phyro) sap  
+
+𓈙 𓐍 𓏏 | field , marsh | sḫt | Akk. šadû "field"; Ar. سَاحَة sāḥa "courtyard, field"; Skt. क्षेत्रkṣetra "field" 
+
+𓋴 𓐍 𓂋 | plan, counsel | #sḫr | Ar. شُورَى šūrā "consultation"; סָכַר sāḵar "counsel" (distant); Akk. šūru "oath" 

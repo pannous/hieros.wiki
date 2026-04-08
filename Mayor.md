@@ -1,13 +1,16 @@
-# vizier  
+# vizier
 𓁹  
 𓌵 𓁹  
 𓌻 𓂋 𓏏 𓏮 𓁹 𓁹 | eyes | mirati  
 目 󵏡 󵏥󵑒臣 "inspector" 𜏳 𜐶 ⇔ 𜎦𜒇𜑊𜏳 Menir “king” 𜎦𜑊𜐶 ᵏMenik  
 
-# Mayor Mark  
+# Mayor Mark
 ܡܪܝܐ  māryā "Lord" ≈ Mark ≈ [[malik]] [[king]]  
 
 𓅓 𓂋 | overseer | mayor major mayer მმართველი mmartveli ⇔ admire mire miracle 𓁹 𓌵  
+
+𓅓 𓂝 𓎡 𓏜 | guard, protect | mꜥk | Ar. ملك malik "king/ruler"; מֶלֶך melek; Akk. malku; 
+𓅓 𓂝 𓎡 𓏜 | guard, protect | em.rakṣa "to guard" @Skt.  ;PIE *h₃reǵ-* "to rule" 
 
 𜎦𜒇𜑊𜏳 Menir “king” ⇔ 𓋊 [[Min]]  
 𜎦𜑊𜐶 ᵏMenik [[malik]] König “king”   ( 𓋊 Menes 𓋉 Khmin 𓃝 Khmun )  

@@ -97,3 +97,6 @@ One might need to look into [[carve]] / [[scar]] to understand the forms.
 𒐊𒊺𒅁𒁉𒊒 separate, break (bone)  
 
 𓎘 𓎛 𓀔 | wean, weaned child | sevrer < [[separate]]  
+
+Ziffern sophie speak spectate separate 𓁹 𓁺 𓁻 𓁼 𓂀
+𓋴 𓃀 𓄿 𓎢 𓇼 | teach, instruct | speak סָפַר sāpar "to count, tell"; Akk. šapāru "to send (a message)"; Ar. سَبَّرَsabbara  

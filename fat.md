@@ -76,3 +76,5 @@ causative
 
 𓆓 𓆑 𓏳 𓏥 | abundance | د ر ر	d-r-r	dorg Proto-Afroasiatic *dăr-.  
 𓂧 𓆑 𓄿 𓆛 𓏥 𓅤 𓏜 | abundance | د ر ر	d-r-r	dorg ≠ dürr ⇔ Dorsch "fat"  
+
+𓊃 𓌳 𓈖 | establish, make firm | smn سَمَّنَ sammana "to fatten/firm up" 

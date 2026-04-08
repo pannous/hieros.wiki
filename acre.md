@@ -1,5 +1,6 @@
-# acre  
+# acre
 
+𓄿 𓎡 𓂋 | earth | ꜣkr | Lat. ager "field"; ἀγρός agrós; PIE *h₂eǵro-* "field"; acre; Skt. ajra <> [[Geo]]
 𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ [[KUR]]  
 
 𒀀𒃼𒎌 a-gar-i Äcker acres "fields"  

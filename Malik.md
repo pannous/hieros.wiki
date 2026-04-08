@@ -1,5 +1,7 @@
 王 ≈	 A̲̅  𓌺̲ "mark" מָרָא mārā marquis Markus  
 
+𓅓 𓂝 𓎡 𓏜 | guard, protect | mꜥk | Ar. ملك malik "king/ruler"; מֶלֶך melek; Akk. malku; 
+
 መራ mära = lead ⇔ 𒁈 BÁRA Führ…  
 መርሐ märḥä  
 መረሀ märähǝ  

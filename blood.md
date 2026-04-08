@@ -1,4 +1,4 @@
-𓂧 𓈙 𓂋 𓂐 | blood | δshr > *ésHr̥* 𒂊𒌍𒄯 ēšḫar PIE ☑ das Rot  
+𓂧 𓈙 𓂋 𓂐 | blood | δeshr > *ésHr̥* 𒂊𒌍𒄯 ēšḫar PIE ☑ das Rot  
 
 𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue ⲥⲛⲱϥ ⲥⲛⲟϥ  𒊕 SAĜ ⋍ [[𒅘]] [con](CON) 血 xuèn sangre ⇔ Soma [[𒁁]]𒈠 šum-ma  
 

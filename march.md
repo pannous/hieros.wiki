@@ -3,6 +3,11 @@ MURGU 𒈱𒋞 ⇔ मार्ग mārga (road) [march] δρόμος drómos �
 
 𓅖 𓈙 𓂝 𓂻 | march | maschieren  
 
+𓈝 𓅓 𓂻 ≈
+𓈙 𓅓 | go, walk | šm | Skt. चमति camati "to move" <> swim
+𓊃 𓅓 | go | Lat. sēmita "path"; PIE *sent-* "to head for"; senden "to send"
+
+
 𒄯𒊏 mur.ra [[march]]  
 𒈠𒋃 ma-lak march ⇔ 𒀀 𒋃 ᵐa-lak 𒀀𒋃 ʷa-lak walk "advance"  
 𒌑 𒈦 𒋓 ú-maš-šir út-marchir "abandon"  

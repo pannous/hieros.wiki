@@ -16,8 +16,10 @@ Georbis  Γη  Γῆ Gêᵒⁿ ᵍorbis ᵍurbis Kreis
 𒃷 GAN₂ ground  
 𒃷 GAN₂ ≈ Geon in 𒇽𒃷𒁍 geometer agrimensor  землеме́р zemlemér 𒇽𒃷𒁍 Geon.gid₂ geodéta геодези́ст geodesist  
 
-
 𒄀 GIᵒⁿ in 𒄀𒈾 gi.na QANÛ [[cane]] ⇔ 𓇔 "South"  
+
+𓄿 𓎡 𓂋 | earth | ꜣkr | Lat. ager "field"; ἀγρός agrós; PIE *h₂eǵro-* "field"; acre; Skt. ajra <> [[Geo]]
+𓄿 𓎡 𓂋 𓆙 earth-gods ⇔ [[KUR]]  
 
 [[𓎤]] 𓃀 𓃀 𓈅 𓏥||earth|𓎤-b-br-𓈅 Corbis  Жер Cer [Kur](kur)beith q'habit  Sh-b-bn-𓈅  
 𓅬 𓃀 𓀭||(divinity) [Geb](geb) (the Earth god)| Ge.Buddha? Gupta 𓎤 𓃀 𓃀  

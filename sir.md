@@ -122,3 +122,6 @@
 𓋴 𓅨 𓂋 𓇋 𓀁 | drink | #svrj  
 
 𓋴 𓂝 𓎛 𓋘 | rank, dignity (of Royalty) | saha [[sir]] [[noble]]
+
+𓊃 | man, person | s | PIE *suH-* "self" > Lat. suus; ἑ he "him"; Skt. स्व sva "self"; self 
+𓊃 𓂋 𓏲 | officials |  Ar. سَيِّد sayyid "lord, sir"; שַׂר sar "prince"; Akk. šarru "king" 

@@ -155,3 +155,5 @@ qırmısqa ≈ formaica  ( [[ant]] )
 𓄊 𓄉 𓄈 peculiar 𓃡 / 𓃒  
 
 𜒔 𜒕 𜒖 𜒗 𜐸 𜐹 peculiar : 𜐳 𜐴 𜒕 𜒖 𜒗 𜐸 𜐹 𐊽 K₂ 𜏌 continuum !!!  
+
+𓅓 𓐍 𓂋 𓅱 𓏛 𓏥 | business, dealings | emqorion ≈ ἐμπόριον empórion 

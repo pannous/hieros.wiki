@@ -5,6 +5,8 @@ senses: [[smell]] [[hear]]
 𓋴 𓅓 𓄔 სმენა smena semaⁿ hear/sense [[ism]] IŠ-MU 𒅖𒈬 ⇔ 𒅖 kuš₇ > •haiš 𐌷𐌰𐌿𐍃 hörs "hear"  
 𓋴 𓂸 𓄔 ʃɛ:n šan "ear"@Tungusic	⇔ hear  
 
+𓄔 | hear, listen, obey | sḏm | Ar. سمع samiʿa "to hear"; שָׁמַע shāmaʿ; Akk. šemû; Eth. ሰማ samā; PIE *ḱlew-"to hear" 
+
 סִימָן simán semn semantic [[sign]] (mark)  
 
 [[𒅆]][[𒈨]][[𒂊]] šimee [[sense]]/[[hear]]  

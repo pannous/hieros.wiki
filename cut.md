@@ -2,6 +2,9 @@
 
 𓆱 𓐍 𓏏 | wood | #kht хъӕд qæd чӏугъ č̣uɣ coxhe агаш koad @Breton [[cut]] [[tree]] trunk / branch   
 
+𓐍 𓏏 𓋩 | seal, close | #ẖtm | Ar. خَتَمَ ḫatama "to seal"; חָתַם ḥātam "to seal"; 
+𓐍 𓏏 𓋩 | seal, close |  𒅗𒆕 ka-du₃ kadu Akk. katāmu "to cover" <> claud- cut ; Pers. خاتمxātam "ring/seal" 
+
 [[𒃰]] GAD [[cut]] coat Kleid 𓋮 𓋳 garment  
 
 [[𒋃]] ŠID Schnitt < 𒋃 kid₄ 𒋺 kid₂ 	‘cut’  

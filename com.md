@@ -289,3 +289,13 @@ From Proto-Indo-European *key-d-*, a dental extension of the root Proto-Indo-Eur
  𓇋 𓆛 𓈖 𓈎   │ jnq  │ unite, yoke    │ PIE *yewg*  Lat. iungō, Skt. yuj   
 
 𓏠 𓈖 𓏛 | establish | ʾāman → amen Ar. ʾamina  < 𓋴 𓅓 𓈖 +++
+
+𓊃 𓌳 𓈖 | establish, make firm | smn سَمَّنَ sammana "to fatten/firm up" 
+
+𓋬 | total, unite | dmḏ | Ar. دَمَجَ damaja "to merge"; δέμω démō "to build" <> harbor?
+𓋬 | total, unite | dmḏ | צָמַד ṣāmad "to yoke together"; 
+
+𓋴 𓈖 | brother | #sn | Lat. sonus "companion" (distant); Sohn "son"; PIE *suHnú-* "son"; υἱός huiós 
+
+𓋴 𓏠 𓈖 𓃒 sumun₂ 𒄢 "wild cow"   𓋴 𓅓 𓄿 | wild bull | #smꜣ  Sumer 𒅇𒄢 ⇔ senior  ?
+

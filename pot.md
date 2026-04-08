@@ -1,6 +1,9 @@
 𓃀 𓇋 𓏏 𓎸 •pot ποτήρ potḗr ⲁⲫⲟⲧ aphot "vase" Topf deep [[reverse]] ⇔ [[cup]] [[jar]]  
 𓃀 𓈞 𓏏 𓎸  
 
+𓊶 𓏏 | censer | kꜣpt | Lat. cuppa > cup; κύπελλον kúpellon "goblet"; PIE *kewp-* "to smoke, cook"; 
+𓊶 𓏏 | censer | kꜣpt | Skt. कुम्भkumbha "pot" 
+
 PIE peh3-tlo-m ‘drinking vessel’ > Eu. *poh3-tlo-m → *mudlum > mudla ~ madla ~ madlu3 ‘drinking vessel; basket’
 
 𜎯 pi pithos 𜎰 po pot  

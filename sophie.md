@@ -7,6 +7,10 @@
 𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 | recognize, perceive, know, be aware of |  
 𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 | perception, knowledge | sapĕre < superception?  
 
+# speak
+Ziffern sophie speak spectate separate 𓁹 𓁺 𓁻 𓁼 𓂀
+𓋴 𓃀 𓄿 𓎢 𓇼 | teach, instruct | speak סָפַר sāpar "to count, tell"; Akk. šapāru "to send (a message)"; Ar. سَبَّرَsabbara  
+
 𒅆𒁉𒅕 𒂵𒋾 ši-pí-ir qáⁿti "super hand" 𓆰 𓈖 𓏏 𓎨 𓏛 𓏥 Kenntnis √cane  
 𒅆𒁉𒅕 𒂵𒋾 craft 𓎨 𓏏 𓏛 𓏥  
 
@@ -197,3 +201,8 @@ Descendants
 → Biblical Hebrew: סֵפֶר (sép̄ɛr, “letter; document, book, scroll”)
     → Israeli Hebrew: ספר (séfer, “book”)
 → Ugaritic: 𐎒𐎔𐎗 (spr, “tablet; writing; letter”)
+
+𓈙 𓈖 𓃀 | be healthy | šnb > sãphe Ar. شَفَى šafā "to heal"; > safe 
+
+𓋴 𓇋 𓄿 | know, perceive | #sjꜣ | שֵׂכֶל śēḵel "insight, understanding"; Ar. شَعَرَ šaʿara "to perceive, feel" 
+𓋴 𓇋 𓄿 | perceive | #sjꜣ | Lat. sciō "to know"; PIE *skey-* "to cut, discern"; σχίζω skhízō "to split (discern)" 

@@ -22,6 +22,8 @@
 
 𒆰 KUL 𓂓 𓏤 𓏳 𓏥 Kost אוכלא •kulma ჭამა č̣ama comida γεύμα gévma угоще́нье ugoščénje "meal" @ 𓎟  
 
+𓂓 𓏤 𓏳 𓏥 | food | kꜣw  Lat. comida (via Span.); Akk. akālu "to eat" Ar. أَكْل ʾakl "eating";
+
 𓎡 𓎛 𓄿 𓏐 	| a meal | אֹכֶל ᶜókhel √cook carne comida ჭამა č̣ama 餐 cān  
 𓈎 𓂋 𓂋 𓊮 | cook  | cogh⋍corr კოცონი kˀɔčʰɔni kochen camp(fire)  
 

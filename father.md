@@ -8,6 +8,8 @@ The f component of father was consistently 'lost' amongst many branches of the a
 
 𓊪 𓏏 𓇯 𓀭 Ptah > दिवि ftvi > [[ि]] divi [[deus]] sky  
 
+𓊪 𓂝 𓏏 | nobility | pꜥt | Lat. patres "fathers, nobles"; πατήρ patḗr; PIE *ph₂tḗr; Skt. पिता pitā 
+
 𐌰𐍄𐍄𐌰 Vatta ( not atta! see [[𐌰]] [[alpha]] and [[alphabetic-change]]  )  
 
 𜎼𜎅𜏧 ᵛAtta father (𜎼 VA < PA 𓊪 )  
@@ -103,3 +105,6 @@ I am your father.
 𓊪 𓅮 𓄿 𓏏 𓏮 𓏗 | primaeval god, man of ancient family | Patriarch Vater Petrus  
 
 [[𓃅]] 𓇼 󳹖 #sꜣḥ Sahᵖ [Father of Gods](https://www.occult.live/index.php/Sah) Orion … ?
+
+# potentate
+𓊪 𓎛 𓏏 𓏥 | strength | pḥt | Ar. بَأْس baʾs "strength, might"; פַּח paḥ "trap (power)"; PIE *bʰeh₂g-* "to fight" 

@@ -1,6 +1,6 @@
 [𓏍](𓏍)  🝮  
 𓅱 [[𓇳]]  
-𓉔 𓂋 𓅱 𓇳 𓏤  
+𓉔 𓂋 𓅱 𓇳 𓏤   օր ōr day
 𓉔 𓄿 𓏛 𓏥||time|hour  
 𓉔 𓄿 𓅱 𓏛 𓏥||life-time| era < houra  
 𓄿 𓏏 𓇳 𓏤 | moment, instant, time | •heurate > heute
@@ -35,3 +35,5 @@
 𓉔 𓂋 𓅱 𓇳 𓏤||day, daytime| jHourn[ary]  
 𓉔 𓂋 𓅱 𓇳 𓏤 𓄤 𓂋 𓆑||holiday, happy day|houry.days  
 𓉔 𓂋 𓅱 𓇳 𓏤 𓄤 𓆑 𓂋||holiday, happy day|  
+
+𓋴 𓂋 𓅱 𓇳 | spend the day | #srw | Ar. سَهِرَ sahira "to stay awake all day/night"; שָׁהָה šāhā "to linger" 
