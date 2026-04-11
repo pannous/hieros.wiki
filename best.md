@@ -1,3 +1,7 @@
+𓎛 𓄿 𓏏 𓏮 𓄣 | heart | ḥꜣt | Eng. heart; Ger. Herz; PIE *ḱḗr "heart"; Lat. cor; Gk. καρδία kardía; Arm. սrt sirt
+𓎛 𓆰 𓈖 𓄏 | horn | ḥnn | Eng. horn; PIE *ḱerh₂- "horn"; Lat. cornū; Gk. κέρας kéras; Ger. Horn; Amharic ቀnd ḳänd
+𓎛 𓆰 𓈖 𓏌 𓏲 𓈗 𓈘 𓈇 𓏤 | canal | ḥnn channel Lat. canālis; Eng. channel; PIE *kan- "reed/channel"; Ar. قnā "canal"
+𓎛 𓆰 𓈖 | cane, reed | κάννα from 𒄀 GIᵒⁿ in [[cane]] [[𒄀]] [[𒈾]] gi.na QANÛ cane [[cannabis]] (wegen phyth fish נפש)  
 
 [𓄝](𓄝) is usually transcribed as #st and has the following usages:  
 𓋴 𓄝 𓏏 𓏏 [𓁐](𓁐) Satis (goddess)  S+𓄝+t+t(h)  

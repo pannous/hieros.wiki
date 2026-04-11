@@ -12,6 +12,8 @@ manûm	/maˈnuːm/ "count" 𓂧 𓂩 𓂪 𓃆 𓂬
 
 𒈨𒉌 mì-ni Menge [[numbers]]  
 
+𓎔 𓈗 #mḥʳ [[mar]] 满 mǎn [[many]] full flood 
+
 𒆷 𒈨𒉌  𒇽𒂟𒎌 𒄑𒉼  
 la mì-ni LÚ.ERIM.MEŠ GIŠ.PAN  
 countless archers  
