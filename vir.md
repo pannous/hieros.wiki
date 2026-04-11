@@ -1,5 +1,7 @@
 # wirk werk force ≈ vir ⇔ [[fire]] [[war]]
 
+𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | vīra vir man, hero, warrior
+
 warring warrior class  
 
 𐛧 𐙇𐘾	KA [[guerre]] ⇔ [[vir]]  

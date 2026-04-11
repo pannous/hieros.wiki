@@ -2,6 +2,8 @@ war < guerre vs [[part]] separation 𒋛𒄭
 
 𓅱 𓂝 𓅱 𓂡 | warriors, soldiers | 𓀎 𓀀 𓏥  
 
+𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | g̃e.vīra vir man, hero, warrior <> nvictory
+
 𒃼𒊏𒁺 	qar-ra-du guerre Garde  
 𒃼𒊏𒁺 	hero, warlike, warrior  
 
@@ -23,11 +25,11 @@ war < guerre vs [[part]] separation 𒋛𒄭
 
 𒀞 taḥas  𓐮𓌕 τόξε [[𒋾]] [[𓂚]] 𓄝 𓀎 𓌓 𓌔 𒉼  
 
-# fight  
+# fight
 𒁍 buʳ боротися borotisja "fight" ⇔ [[war]] battle  
 𒁍 púˡ παλεύω palévo πολεμάω polemáo "fight" (with pole?)  
 
-# Thor < Thunder 𓇱  
+# Thor < Thunder 𓇱
 
 𔓢 Thor in 𔖖𔓢𔕙𔖪𔗔 {Thor}hu.za(sa₁) Tarḫunz Tarhuntᵒˢ "hunter" (stem: Tarḫunt) ⇔ Naḫunte  
 𔓢 𒅎 TU/TER #TONITRUS thunder ⇔ tinitus ⇔ 𔓣 𔘣 lightning ⇔ 𔖺 𔑰 te 𔕏 𔗪 𔔴 ≠ 𔒱𔒹 => 𔖖𔓢  
@@ -56,14 +58,14 @@ States (multi-institutional, multinational organisations)
 
 •KVR>[[KUR]],[[GUERRE]] [[𓇉]]𓄿𓂝𓇋𓋳 ,war ⇔ Heer  
 [[𓇉]]𓂝𓏮[[𓅪]] gvar > [[guerre]] , [[war]], [[Gefahr]]  
-𓐍 𓂋 𓊤 𓇋 𓇋 𓏏 𓀜||war|Guerret Streit  
-𓋴 𓂋 𓃱 𓀁 𓂚 𓀜||challenge to battle|guerre! > surge  
+𓐍 𓂋 𓊤 𓇋 𓇋 𓏏 𓀜 | war|Guerret Streit  
+𓋴 𓂋 𓃱 𓀁 𓂚 𓀜 | challenge to battle|guerre! > surge  
 𓇉 𓄿 𓂝 𓇋 𓋳 strife : 𓇉=STR 𓄿=A 𓂝=A 𓇋=I/Fᵗ  
 𓇉 𓄿 𓂝 𓇋 𓋳 strife = 𓇉𓂝𓏮[[𓅪]] [[guerre]] > [[war]] 𓇉w𓄿a𓂝arma  
 𓇉 𓄿 𓂝 𓇋 𓋳 strife = Zankᵗ [[𓍲]]𓈖𓍿𓏏  
 
-𓎼 𓍯 𓄿 𓁶 𓂡 𓂋||beseige (a city)| √guerre?  
-𓋴 𓎼 𓂋 𓎛 𓏜||© make peaceful, pacify| as¬guerre? [[secure]] √[[KUR]] 𐌲𐌰𐍆𐍂𐌹𐌸𐍉𐌽 gafriþōn  
+𓎼 𓍯 𓄿 𓁶 𓂡 𓂋 | beseige (a city)| √guerre?  
+𓋴 𓎼 𓂋 𓎛 𓏜 | © make peaceful, pacify| as¬guerre? [[secure]] √[[KUR]] 𐌲𐌰𐍆𐍂𐌹𐌸𐍉𐌽 gafriþōn  
 
 
 Up until the end of the [[Ubaid]] period, There were very few signs of any violence and cities have no walls.  

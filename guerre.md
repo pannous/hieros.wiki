@@ -53,6 +53,7 @@
 akar	¿ 	gear "armor" @ guerre Akk. 𒀊𒈛𒌅 	ap-luḫ-tu apluhtu  
 akar  ¿   gear "util"  
 
+𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | g̃e.vīra vir war man, hero, warrior <> new nvictory
 
 # guerre & gram
 𓈍 𓂝 𓏲 𓆱 𓏥 | weapons, arms | 𓂝 𓏲 arms!  

@@ -135,6 +135,8 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 
 [[𓏛]] < nomen > [[NAM]] 𒉆 omen [[name]]  
 
+𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | vīra man, hero, warrior [[new]]
+
 man=bir 1  
 men=vir  
 man=wir  

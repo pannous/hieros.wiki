@@ -28,6 +28,14 @@ nobu@Sardinian нов  нав 𐀚𐀺 néwos 𒉋𒀸 nēwas नव्य návy
 
 𓂋 𓈖 𓊪 𓆶 𓆰 •crainoph > καινός kainós καινούργιος kainoúrgios νέος néos new  
 
+# new, newer
+𓄤 𓀀 𓏥 | young men (of army), recruits |  נְעוּרִים ne'urím naʿar youth nuoruus νεότης neótēs
+𓄤 𓀀 𓏥 | young men (of army), recruits | noori young Uralic *ńëre (“moist, wet”) or Uralic *ńärä* (“raw”)
+𓄤 𓀀 𓏥 | young men (of army), recruits | 1.afar: bar youth
+𓄤 𓆑 𓂋 𓀀 𓏥 | young men (of army), recruits | vīra vir man, hero, warrior
+𓄤 𓆑 𓂋 जवानी javānī.bar यौवन yauvan @ Jennifer
+
+
 [[𓌴]] 𓁹 𓄿 𓅱 / [[𓌳]] 𓄿 𓅱  
 [[ambi]]valent  
 ⲙⲃⲉⲣⲓ    newly, recently  
