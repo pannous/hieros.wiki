@@ -67,5 +67,6 @@ Kost to-eat zu-eat שָׁתָה shatá
 
 𒍝𒄢𒆗	|ZA.GUL|.KAL •zacul •zukal ϩⲕⲟ अकाल ᵍakāl #ᶻgugkalqulul 기근 го́лад اکال ⇔ okel 	"famine"  
 
+𓋴 𓂝 𓅓 | feed, nourish | #sꜥm | סָעַם sāʿam "to eat" (rare); Ar. طَعَامَ ṭaʿāma "food"; Akk. akālu "to eat" 
 
 

@@ -1,4 +1,5 @@
 𓅓 𓉔 𓂋 𓏊 | milk jar | MhøłKann ⇔ milk-can ENDE ++++  
+𓌻 𓂋 𓏋 | milk jar | Młcan
 
 𒈬𒌌𒇷; 𒈪𒂖; 𒈪𒌌 mu-ul-li; mi-el; mi-ul	miel “sap” ⇔ milk & honey  
 

@@ -13,6 +13,7 @@
 
 𒆪𒆪 durunaₓ	drehen turn √circle (𒆪𒆪 ku.ku)  
 
+𓂧 𓂋 𓄛 tail => 𓋴 𓂧 𓄢 stert/Sterz/Steert <> 𓊦 steer √ turn
 
 𓇳 rad² > radiate 𓇶  da’ira [[turn]] round  
 

@@ -1,7 +1,9 @@
 𓈘 𓈐  
-𒈱𒋞 MURGU मार्ग mārga 𓅓 𓂝 𓍿 𓇱 road 𓅓 𓍿 𓃒 𒄯𒊏 mur-raᵈ  
+𒈱 𒋞 MURGU मार्ग mārga 𓅓 𓂝 𓍿 𓇱 road 𓅓 𓍿 𓃒 𒄯𒊏 mur-raᵈ  
 
 𓅓 𓂝 𓍿 𓇱 | road, way | mꜥt | Skt. मार्ग mārga "path"; Amharic መንገድ mängäd; Akk. MURGU;
+𓌻 𓂋 𓂋 𓏏 𓊋 | street, avenue | māroute
+𓌻 𓂋 𓇋 𓇋 𓏏 𓏤 | riverbank | •māróad 𓈘 𓈐  
 
 [[𓐝]] #M imper… mǣre mere (border, part)  
 [[𓐛]] #im 𓐛 ≈ م m 𐀖 mi mǣre mere (border, part)  *merǵ-"boundary" > march  

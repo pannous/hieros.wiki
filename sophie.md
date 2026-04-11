@@ -206,3 +206,10 @@ Descendants
 
 𓋴 𓇋 𓄿 | know, perceive | #sjꜣ | שֵׂכֶל śēḵel "insight, understanding"; Ar. شَعَرَ šaʿara "to perceive, feel" 
 𓋴 𓇋 𓄿 | perceive | #sjꜣ | Lat. sciō "to know"; PIE *skey-* "to cut, discern"; σχίζω skhízō "to split (discern)" 
+
+
+
+𐎨𐎡𐏁𐎱𐎡𐏁 (c-i-š-p-i-š /Cišpiš/) a male given name, Teispes
+    → Ancient Greek: Τεΐσπης (Teḯspēs), Τίσπης (Tíspēs)
+        Late Babylonian: 𒅆𒅖𒉿𒅖 (ši-iš-pi-iš /Šišpiš/)
+        Achaemenid Elamite: 𒍢 𒆜𒉿𒆜 (zí-iš-pi-iš /Zišpiš/)

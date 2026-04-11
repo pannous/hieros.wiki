@@ -1,4 +1,4 @@
-# secure 𓌗  
+# secure 𓌗
 
 
 𓋴 𓌗 𓂋 𓎗 𓅱 𓆓 𓏛 secure!  
@@ -47,7 +47,9 @@
 𓋴 𓐓 𓌇 𓋹 | captive, living prisoner | secure ⇔ court KUR գերի geri əsir يسير yasīr 𓋴𓐓  
 𓎗 𓌗 𓂋 | scratch | securetch  
 𓐍 𓊃 𓂋 𓎝 𓍼 𓂡 | dispel, drive away ( evil etc ), clear (a road), remove (dirt) | chaser wächt / curser whex / /securen  
-𓐓 𓋹 | captive, living prisoner | securei / _san  
+𓐓 𓋹 | captive, living prisoner | securei / _san_  
 
 𓄿 𓋴 𓐍 𓌴 | sickle | a'Sichel  
 𓄿 𓋴 𓐍 𓌳 | reap | a'secāre ⇔ secure  
+
+𓋴 𓐍 𓈖 𓈖 | obstruct, hinder | #sḫnn | Ar. سَجَنَ sajana "to imprison"; סָגַר sāgar "to close, shut" 

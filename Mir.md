@@ -39,3 +39,6 @@
 𓌵 tannammaru 𒁺 𒉆 𒈠 𒊒  
 
 𒀀𒋫𒈥 a-ta-mar video.[[moyr]] I have seen √[[mir]]  
+
+𓍄 𓏛 𓏏 𓏥 | miracles, marvels | bjꜣt | Arm. հdelaysšazkʿ hraškʿ "miracle"; Lat. mīrāculum; 
+𓍄 𓏛 𓏏 𓏥 | miracles, marvels | bjꜣt | Skt. चमत्कार camatkāra;θαῦμα thaûma 

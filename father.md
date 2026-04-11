@@ -108,3 +108,7 @@ I am your father.
 
 # potentate
 𓊪 𓎛 𓏏 𓏥 | strength | pḥt | Ar. بَأْس baʾs "strength, might"; פַּח paḥ "trap (power)"; PIE *bʰeh₂g-* "to fight" 
+
+𓍋 𓃀 𓏏 𓋭 | family | ꜣbt | בַּית bayt "house"; Akk. bītu "house"; [[port]] [[beth]] [[beith]]
+𓍋 𓃀 𓏏 𓋭 | family | ꜣbt √birth PIE *bʰerdʰ-* "to bear"
+𓍋 𓃀 𓏏 𓋭 | family | ꜣbt ≈ patria Aram.bēt-ʾab "father's house" 

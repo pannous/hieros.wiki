@@ -105,3 +105,6 @@ set => flat, simple ?    سَادَج (sādaj) *sādag* ساده sāda
 𒍑𒋼𒇷𒀀𒀸 bring up (refloat boat)  
 
 𓉶 مِسَلَّة misalla  शिलास्तंभ śilāstambh stele
+
+𓋴 𓏏 𓇋 | kindle fire | #stj | Ar. أَشْعَلَ ʾašʿala "to kindle" (causative); הִצִּית hiṣṣīt "to ignite" 
+𓋴 𓏏 𓇋 | kindle | #stj | στίλβω stílbō "to glitter"; Lat. stella "star" (burning); PIE *stel-* "to put, place (a flame)" 

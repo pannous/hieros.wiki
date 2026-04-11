@@ -1,3 +1,4 @@
+todo merge with beth
 [[𓊖]] Kurbeit  
 [[𓏘]] QAR[Beith](𓉐) 𓋴 𓂋 𓈎 𓏏 [[𓆫]] •sarıḳərbit  ⇔ curve 𓏘  
 [[𒀕]] [[beith]] < [[bau]]t 𒀊 [[abode]] [[𓉔]][[𓉐]] [[Bett]]  
@@ -13,7 +14,10 @@ Baias Box "stall"
 𒁁𒊒𒌅 	be-ru-tu “Berg, mound” > [[beith]]  
 
 𓉔 𓅱 𓏏 𓊮 burned  
-𓍋 𓃀 𓏏 𓋭 family √beith  
+
+𓍋 𓃀 𓏏 𓋭 | family | ꜣbt | בַּית bayt "house"; Akk. bītu "house"; [[port]]
+𓍋 𓃀 𓏏 𓋭 | family | ꜣbt √birth PIE *bʰerdʰ-* "to bear"
+𓍋 𓃀 𓏏 𓋭 | family | ꜣbt ≈ patria Aram.bēt-ʾab "father's house" 
 
 𒂍 ⋍ port Akk. bīt [[beith]]  
 𒂍𒁕 board {𒄑}  

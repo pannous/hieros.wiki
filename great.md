@@ -1,4 +1,4 @@
-great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™  
+great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™  ma.great => macro [[mega]]
 
 𓐍 𓏏 𓅜 𓏥 | good, useful | χρηστός khrēstós gracious great  
 
@@ -25,6 +25,7 @@ great < gravitu < 𒆏 𒌅 kab-tu [[capital]] ⇔ [[super]]™
 
 𒍢𒅕𒊒 żi-ir-ru™ great "mighty"  
 
+𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος makrokrodeir मकर makara™  𓂧𓂋𓄛 > θήρ tier ga.great
 
 
 [[𓄊]]𓋴𓂋𓂡   ⇔ [[Kraft]]  

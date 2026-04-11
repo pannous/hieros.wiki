@@ -2,9 +2,10 @@
 
 [𓇋](𓇋)[𓂋](𓂋) [[conditional]] if ⲓⲥϫⲉ , ⲓⲥϫⲉⲕ, ⲉϣⲱⲡ, ⲉⲓϫⲉ either  
 
-𓇋 𓂋 if … ever  
+𓇋 𓂋 if … ever 
+𓇋 𓂋 were …
 𓇋 𓂋 wäre … gar …  
-𓇋 𓂋 ار ar @Persian! < eğer < अगर agar اگر agar > •ajar > #jr  
+𓇋 𓂋 ار ar @Persian! < eğer < अगर agar اگر agar 如果 rúguǒʳ > •ajar > #jr  
 
 𓇋 𓂋 whether 𒌓 UT.BAR  
 

@@ -55,3 +55,6 @@ de lape تعلب taʿlab תעלא taʿlā ([[fox]])[[tail]]
 𒂕 eĝir eĝil > cúl@Irish cūlus@Latin "back" behind, [[tail]]  
 
 𓎛 𓈖 𓇋 𓇋 𓏏 | spear | חֲנִית khanít κοντάριον kontárion 𓋴 𓂧 𓄢 tir 𒋾  
+
+𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος makrokrodeir मकर makara™  𓂧𓂋𓄛 > θήρ tier ga.great tail 𓄢
+

@@ -123,3 +123,6 @@ charcoal was a main trade item in wood deplored centers, as it carries a much hi
 𒌚𒊺 		🜂 Erra	-	𒀭𒅕𒊏  Fire? "Plague"  
 
 𓈎 𓂋 𓂋 𓊮 հուր, կրակ 	hur, krak 	huɾ, kəˈɾɑk	π.huyro 火 huǒ "fire"  
+
+𓋴 𓏏 𓇋 | kindle fire | #stj | Ar. أَشْعَلَ ʾašʿala "to kindle" (causative); הִצִּית hiṣṣīt "to ignite" 
+𓋴 𓏏 𓇋 | kindle | #stj | στίλβω stílbō "to glitter"; Lat. stella "star" (burning); PIE *stel-* "to put, place (a flame)" 

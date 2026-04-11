@@ -897,3 +897,5 @@ hyi er ᶴḥan miⁿ qvin 𐩥 šeṯ ar™ 𓊪𓋴𓆓 ten 𐩩 أَحَد ʔ
 𓀠   𓏲  𓇓   𓈖   4 mi 𔖻 𔗘 ≈ 𐩣  
 
 𓇋 𓊪 𓏏 𓏛 | jpt | census | Greek ἀπογραφή apographḗ "census"; Latin computāre | IE (Greek/Latin)
+
+𓋴 𓅓 𓇋 | report, announce | #smj | Ar. سَمَّى sammā "to name, announce"; שָׁמַע šāmaʿ "to hear (report)" 

@@ -134,3 +134,9 @@ Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian
 𓂧 𓊪 𓆊 | crocodile | χειρόᵐp(sai) 𒁮 𒋚	 dam-šah تِمْسَاح timsāḥ [[ⲉ]] ⲉⲙⲥⲁϩ  
 
 𓃀 𓈎 𓏛 | be hostile | bq | Eng. bicker; ON bikkja "to attack"; Gk. μάχη mákhē "battle"; Ir. bagar "threat" 
+
+𓍋 𓃀 𓏏 𓋭 | family | ꜣbt obítelj оби́тељ <  𓉔 habitat @ Slavic ꜣbt  ቤተሰብ betäsäb
+𓍋 𓃀 𓏏 𓋭 | family | ꜣbt börd @Swedish PIE *bʰerdʰ-* "to bear"; birth ਪਰਿਵਾਰ parivār  ਟੱਬਰ ṭabbar  
+𓍋 𓃀 𓏏 𓋭 | family | malbat @ Kurdish <>
+𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱⲧ metiōt •mbetiot "family"☑  
+

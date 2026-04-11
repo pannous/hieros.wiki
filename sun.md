@@ -388,3 +388,7 @@ solopgang zonsopgang crăparea zilei
 sun in 恨 :  𓋴 𓆑 𓄿 𓏏 𓅪 | hatred ? | שָׂנֵא sané +++ hassen' shana? shun me.shun μισώ casáu שנאה siná > 恨 hèn ,
 
 𓋴 𓂋 𓅱 𓇳 | day | #srw | Lat. sōl < *séh₂wl̥ "sun"; Skt. सूर्य sūrya > jour
+
+# nirvana
+𓇑 𓇳 na.ra "the sun" 	нар nar "sun"	niʳpon 日本 rì.běn
+𓈖 "light" na.aura [[𓇑]]𓇳  [[𒉢]] NU ⋍ 𒉡𒊑 نُور nūr : light 1/noir 𒉡𒊒 nu-ru nuru 	light , shine

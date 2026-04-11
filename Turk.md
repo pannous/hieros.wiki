@@ -153,3 +153,10 @@ The silence of ğ was captured perfectly by philosophical logicians:
 The shamanic faces of Gobleki Tepe are well preserved in Skythian  
 [Deer_stones](https://en.wikipedia.org/wiki/Deer_stones_culture)  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Anthopomorphic_deer_stone_%28portrait%29.jpg/286px-Anthopomorphic_deer_stone_%28portrait%29.jpg)  
+
+
+Turk <> Mongolic <> Chinese
+𓊵 𓏏 𓊪
+Юу байна? Тайван байна.
+Juu bajna? Tajvan bajna.
+How are you? I’m fine.

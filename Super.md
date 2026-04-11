@@ -25,6 +25,8 @@
 
 𓋴 𓍋 𓃀 𓏛 𓀜 | cross (water) | PIE *per-* (“to go over, cross”)
 
+𓋴 𓅱 𓄿 | pass, exceed | #swꜣ | שָׁוָא šāwā "to be equal (surpass)"; Ar. سَوَّى sawwā "to equalize, pass" 
+
 [[𐘞]] ⇔ Y ˢypsilon [[ypsilon]]  
 
 [Kur](kur) G-B-R > C-P-R Super roots  

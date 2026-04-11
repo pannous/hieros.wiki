@@ -1,4 +1,4 @@
-𓎛 𓁷 𓂋 𓈐 հեռու 	heṙu 	hɛˈru	< phare "far"
+𓎛 𓁷 𓂋 𓈐 հեռու 	heṙu 	hɛˈru	< phare "far" > ⲟⲩⲏⲟⲩ > хол hol
 
 𓍯 𓄿 𓀜 | far | ᶠⲟⲩⲉⲓ ⇔ 𓆷 𓄿 𓂝 𓏛 𓅱 𓏜  
 

@@ -2,6 +2,8 @@
 
 𒄭 dub₃ dobroć доброта "good" 👌  𒄭 DUG3 дика dika "good"  
 
+𓊵 𓏏 𓊪 太平 tàipíng 泰平 tàipíng тайбан tajban тайван taivan peace  √top [[good]]  
+
 𐤈 ≈ +𒄭 ≈ [[𓄤]] ṭab "good" @ Sinaitic  
 
 𒋸 tibir₄ ≈ top in  
@@ -121,3 +123,8 @@ top vs mean
 
 𒁖 DAG/DAK *dax* Dach ≈
 𒁖 طاغ ṭağ “a mountain, a hill” Dağı dağlar tāɣ <> top
+
+
+—Юу байна?—Тайван байна.
+—Juu bajna?—Tajvan bajna.
+—How are you?—I’m fine.

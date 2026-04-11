@@ -5,6 +5,8 @@ C10 𓁦 Maat 𓁧 "justice" 𓋬 𓐒 Ma`at [[𓁦]] merito morality µWahrheit
 
 𓆄, 𓁦, 𓆄𓆄 𓏏 𓏤   ⲧⲏϩ true ⇔ mature 𓌷 𓂝 𓏏 𓆄 𓏛 𓏥 ?  
 
+𓌸 𓂋 𓏏 merit
+
 # mat "good" @Celtic !
 
 𓁧 Ma'at 𓌷 𓂝 𓏏 𓏮 𓆄 𓆄 𓆗 𓆗 judgement  

@@ -3,6 +3,8 @@
 
 𒈲 MUŠ [[mega]] [[maha]] 𒈲 ṣir "great"  
 
+𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος makrokrodeir मकर makara™  𓂧𓂋𓄛 > θήρ tier ga.great tail
+
 𓄟 𓋴 𓀁 | indeed, surely | Fr. mais "but/indeed"; Lat. magis "more"; PIE *meǵh₂-* "great" > emphasis, growth!
 
 # megalo macro magroß
@@ -40,3 +42,6 @@ magaling ma[[great]]
 𒀉𒌇 a₂tuku  atuku powerful able-bodied tüchtig ≈ күчтүү küçtüü 𐌼𐌰𐌷𐍄𐌴𐌹𐌲𐍃 matuku mighty #igigallu;lē'û 力  
 
 𓅔 𓏮 𓄛 | giraffe | Berber: maɣɣar  ⇔ mega ⇔ ɣɣar is associated with height or great ness ☑  
+
+# 𓍋 ≈ 𐀁 ᵍe [[mega]] giant- in
+𐀁-𐀩-𐀞-𐀵 e-le-pa-to elephant  

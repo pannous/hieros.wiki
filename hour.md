@@ -37,3 +37,5 @@
 𓉔 𓂋 𓅱 𓇳 𓏤 𓄤 𓆑 𓂋||holiday, happy day|  
 
 𓋴 𓂋 𓅱 𓇳 | spend the day | #srw | Ar. سَهِرَ sahira "to stay awake all day/night"; שָׁהָה šāhā "to linger" 
+
+day 	өдөр (ödör)	dura dayr 𓇳 hodor > hour?

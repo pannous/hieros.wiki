@@ -341,3 +341,5 @@ Bone spoons @ Armenian
 
 𓋴 𓈖 𓏏 | knot | •ge-not Lat. nodus "knot"; PIE *ned-* "to bind, knot"; net; Netz; νῆμα nēma "thread" 
 
+𓂧 𓂋 𓄛 tail => 𓋴 𓂧 𓄢 stert/Sterz/Steert <> 𓊦 steer √ turn
+

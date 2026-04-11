@@ -311,3 +311,5 @@ slice”, kāt n. “round piece of sugar cane cut off”, kātlī f. “slice�
 𓍉, 𓁸, 𓏴 𓌪 𓂡, 𓂧 𓌪, 2. 𓂧 𓈖 𓌪, 𓂧 𓅁 𓌪 𓂡 , 𓊃 𓈖 𓌪 3.  𓈙 𓂝 𓂧 𓄬 𓌪 𓂡 ~ 𓄞 𓂧 𓀜 4. 𓇋 𓋴 𓊪 𓌪 <?> 𓅱 𓇉 𓄿 𓐎 𓀜, 𓅱 𓎛 𓋴 𓌪 𓂡, 𓅱 𓎼 𓋴 𓌪 𓂝 կտրել kətˈɾɛl	 cutterᵃˡ "cut" see [[cut]]
 
 𓐪 𓏏 𓊌 | kite / kidet / qedet (weight of one tenth of a deben) | quant count  <> ክብደት kəbdät !
+
+𓋴 𓏏 𓅱 | strike | #stw | Ar. صَدَعَ ṣadaʿa "to strike, split"; הִכָּה hikkā "to strike" 

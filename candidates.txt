@@ -252,7 +252,7 @@
 
 𓃀 𓎁 𓏏 | run | bt | Slavic běžet; ON vetta; βαδίζω badízō "to walk"; PIE *gʷeh₂-* "to go, come" 
 
-𓃀 𓏏 𓍔 𓄿 𓂻 | run | btꜣ | Czech běhat; PIE *bʰegʷ-* "to run"; βαδίζω; Arm. վազdelays vazel; wetzen 
+𓃀 𓏏 𓍔 𓄿 𓂻 | run | btꜣ | Czech běhat; PIE *bʰegʷ-* "to run"; βαδίζω; Arm. վազ vazel; wetzen 
 
 𓃀 𓅱 𓌴 𓐙 | truth | Lat. vēritās; Slavic pravda; PIE *weh₁ro-* "true" + mꜣꜥt 
 
@@ -409,7 +409,7 @@
 
 𓄲 𓈖 | offer | pḥn | Lat. prōpōnere "to offer"; anbieten (reverse); PIE *per-* "forward" + *deh₃-* "to give"; δίδωμι 
 
-𓄷 𓈖 𓈔 | helmet | ḫn | κράνος krános "helmet"; PIE *ḱer-* "horn, head"; OE helm; Lat. galea; Arm.սաղdelays 
+𓄷 𓈖 𓈔 | helmet | ḫn | κράνος krános "helmet"; PIE *ḱer-* "horn, head"; OE helm; Lat. galea; Arm.սաղ 
 
 # ---* 𓄿 ꜣ-* vulture/a-* words ---
 
@@ -454,7 +454,7 @@
 𓅓 𓂝 𓎡 𓏜 | guard, protect | mꜥk | Ar. ملك malik "king/ruler"; מֶלֶך melek; Akk. malku; 
 𓅓 𓂝 𓎡 𓏜 | guard, protect | em.rakṣa "to guard" @Skt.  ;PIE *h₃reǵ-* "to rule" 
 
-𓅓 𓆓 𓏏 | oil | mdt | Ar. زَيْت ᵐᵃzayt "oil"; זית záyit "olive"; Akk. šamnu "oil"; Arm. ձdelays jētʿ; Georgian ზეთიzeti 
+𓅓 𓆓 𓏏 | oil | mdt | Ar. زَيْت ᵐᵃzayt "oil"; זית záyit "olive"; Akk. šamnu "oil"; Arm. ձ jētʿ; Georgian ზეთიzeti 
 
 𓅓 𓈙 𓂝 𓅱 𓈔 𓏤 | sword, machete | mšꜥ | μάχαιρα mákhaira "knife/sword"; Span. machete; PIE *meh₂ḱ-* "tofight" 
 
@@ -537,7 +537,7 @@
 𓂧 𓃀 𓅡 𓄿 𓏲 | compensation | dbꜣw | Ar. ثَوَاب ṯawāb "reward"; Pers. پاداش pādāš "recompense"; Skt. पादाशpādāś 
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | dpt | Skt. स्वाद svāda "taste, flavor"; Pers. داد dād "taste"; Turk. tat; PIE *sweh₂d-* "sweet" 
 𓂧 𓊪 𓏏 𓄓 𓀁 | taste | dpt | Ar. ذَوْق ḏawq "taste"; טעם ṭaʿam; Akk. ṭēmu "taste, understanding" 
-𓂧 𓈙 𓂋 𓅱 𓏯 | blood | dšrw | PIE *h₁ésh₂r̥ "blood"; Skt. असृज् asṛj; Arm. արdelays ariwn; Lat. sanguis; αἷμαhaîma 
+𓂧 𓈙 𓂋 𓅱 𓏯 | blood | dšrw | PIE *h₁ésh₂r̥ "blood"; Skt. असृज् asṛj; Arm. ար ariwn; Lat. sanguis; αἷμαhaîma 
 𓂧 𓈙 𓂋 𓅱 𓏯 | blood | DšRw | Akk. 𒁱 DARA "blood"; דָּם dām; Ar. دَم dam; Amh. ደም däm; Berber idammn 
 𓂧 𓈙 𓂋 𓏏 𓊖 | Red Land, desert | dšrt | Pers. دشت dasht "plain, steppe" (remarkable match); desert < Lat.dēsertum 
 𓂧 𓉔 𓈖 𓏏 𓁶 | forehead | ḏḥnt | ⲧⲉϩⲛⲓ tehni; Stirn dome/Dach 
@@ -589,7 +589,7 @@
 𓂧 𓋴 𓌪 | knife | ds | dagger; Degen "rapier"; Chinese 刀 dāo "knife"; PIE *deh₂p-* "to divide" 
 
 𓂧 𓋴 𓇋 𓀁 | vilify | dsj | Lat. dēhonestāre "to dishonor"; dis* Chinese 诋毁 dǐhuǐ "to defame"; PIE *dwes-* "tobewitch" 
-𓂧 𓄿 𓇋 𓂋 𓌗 𓀜 | control | ḏꜣjr | Arm. կdelays kaṙavarel "to govern" (< kar "chariot" + varel "to drive"); κρατέω kratéō; PIE *ḱerh₂-* "power" 
+𓂧 𓄿 𓇋 𓂋 𓌗 𓀜 | control | ḏꜣjr | Arm. կ kaṙavarel "to govern" (< kar "chariot" + varel "to drive"); κρατέω kratéō; PIE *ḱerh₂-* "power" 
 𓌴 𓐙 𓁸 | breeze | nfꜣ | Ar. نَسَمَة nasama "gentle breeze"; Lat. anima "breath, soul"; PIE *h₂enh₁-* "to breathe";ἄνεμος ánemos 
 𓈙 𓃀 𓅱 | food offerings | šbw | Speise "food, dish"; Lat. cibus "food"; PIE *skei-bʰ-* "to cut/serve"; supper 
 𓎡 𓄿 𓅱 | green | wꜣḏ | Sumer. 𒊬 šar "vegetation"; Lat. viridis "green"; PIE *werdʰ-* "to grow"; verdant; grün 
@@ -824,7 +824,6 @@
 𓋴 𓅓 𓈖 | remain fixed | #smn | Akk. šakānu "to set, place"; שָׁכַן šāḵan "to dwell"; Ar. سَكَنَ sakana "to inhabit"
 𓋴 𓈖 𓈎 | suckle, nurse | #snq | יָנַק yānaq "to suckle"; Ar. رَضِعَ raḍiʿa; Akk. enēqu "to suckle" nuckel
 𓋴 𓈖 𓈎 | suckle | #snq | Lat. sugere "to suck"; PIE *sewk-* > suck; saugen; Skt. स्तन stana "breast" 
-✅ checked until here, please move marker
 𓋴 𓃀 𓇋 | go, walk, travel | #sbj | Ar. سَبِيل sabīl "road, way"; שְׁבִיל šəvīl "path"; Akk. šūbulu "to send" 
 𓋴 𓃀 𓇋 | go | #sbj | σοβέω sobéō "to drive, chase"; Lat. subīre "to go under/through"; PIE *gʷem-* "to come" 
 𓋴 𓂧 | break | #sd | שָׁדַד šādad "to destroy"; Ar. سَدَّ sadda "to block, break"; Akk. šadādu "to pull, drag" 
@@ -834,11 +833,11 @@
 𓋴 𓂝 𓅓 | feed, nourish | #sꜥm | סָעַם sāʿam "to eat" (rare); Ar. طَعَامَ ṭaʿāma "food"; Akk. akālu "to eat" 
 𓋴 𓂝 𓅓 | nourish | #sꜥm | Lat. alō "to nourish" > alimentum; PIE *h₂el-* "to nourish"; ἄλφιτον álphiton"barley" 
 𓋴 𓅓 𓇋 | report, announce | #smj | Ar. سَمَّى sammā "to name, announce"; שָׁמַע šāmaʿ "to hear (report)" 
-𓋴 𓅓 𓇋 | announce | #smj | Lat. fāma "fame, rumor"; φήμη phḗmē; PIE *bʰeh₂-* "to speak" 
+𓋴 𓅓 𓇋 | announce | #smj | Lat. (se)fāma "fame, rumor"; φήμη phḗmē; PIE *bʰeh₂-* "to speak" 
 𓋴 𓅱 𓄿 | pass, exceed | #swꜣ | שָׁוָא šāwā "to be equal (surpass)"; Ar. سَوَّى sawwā "to equalize, pass" 
 𓋴 𓅱 𓄿 | pass | #swꜣ | Lat. via "road, way"; PIE *weǵʰ-* "to carry, convey"; Skt. वह् vah "to carry" 
 𓋴 𓏏 𓅱 | strike | #stw | Ar. صَدَعَ ṣadaʿa "to strike, split"; הִכָּה hikkā "to strike" 
-𓋴 𓏏 𓅱 | strike | #stw | Lat. stupeō "to be struck (dumb)"; PIE *stew-p-* "to push, strike"; stow/stun 
+𓋴 𓏏 𓅱 | strike | #stw <> stroke Lat. stupeō "to be struck (dumb)"; PIE *stew-p-* "to push, strike"; stow/stun 
 𓋴 𓐍 𓈖 𓈖 | obstruct, hinder | #sḫnn | Ar. سَجَنَ sajana "to imprison"; סָגַר sāgar "to close, shut" 
 𓋴 𓐍 𓈖 𓈖 | hinder | #sḫnn | hindern "to hinder"; hinder; PIE *ḱem-* "to cover, conceal" 
 𓋴 𓂝 𓅓 | swallow, eat | #sꜥm | Sumer. šà-gar "to eat"; Berber ečč "to eat"; ⲟⲩⲱⲙ ouōm 
@@ -850,7 +849,7 @@
 𓌪 𓂝 | kill, destroy | ḫꜣtb | חָטַב ḥāṭav "to chop"; Ar. قَطَبَ qaṭaba "to cut"; PIE *gʷhen-* "to strike, kill" 
 𓌳 𓄿 𓄡 𓊮 | burn | mꜣq | Skt. दहति dáhati "to burn"; PIE *dʰegʷh-* "to burn"; Tur. dağ "brand mark"; Docht"wick" 
 𓌳 𓄿 𓇋 𓃬 | lion | mꜣj | לָבִיא lāvīʾ "lion"; Lat. leō; λέων léōn; PIE *lewH-* "lion"; Berber awar "big cat" 
-𓌳 𓄿 𓅱 𓏮 𓏛 | new | mꜣw | Arm. նոdelays nor "new"; PIE *newo-* "new"; Skt. náva; Lat. novus; νέος néos;neu 
+𓌳 𓄿 𓅱 𓏮 𓏛 | new | mꜣw | Arm. նո nor "new"; PIE *newo-* "new"; Skt. náva; Lat. novus; νέος néos;neu 
 𓌳 𓅱 | new | mꜣw | καινός kainós "new, fresh"; Basque berri; Malay baru; Finn. uusi < *wusi 
 𓌳 𓄿 𓇋 𓂋 𓌗 𓅪 𓏥 | misery | mꜣjr | Lat. miser "wretched"; PIE *mey-* "to diminish"; Misere; OE misery; Ar.مَسْكِين maskīn "poor" 
 𓌳 𓄿 𓈎 𓏏 𓊢 | ladder | mꜣqt | Leiter "ladder"; PIE *klei-* "to lean"; Lat. clīvus "slope"; OE hlǣder "ladder" 
@@ -862,28 +861,28 @@
 𓌴 𓏏 | charm, kindliness | mꜣt | Anmut "grace"; PIE *med-* "to measure, consider"; Lat. modus "measure,manner" 
 𓌴 𓐙 𓂝 𓂻 | steer, lead, guide | mꜣꜥ | master; Meister; Lat. magister; PIE *meg-* "great"; steer;steuern 
 𓌴 𓐙 𓂝 𓏏 𓏯 𓏜 | truth | mꜣꜥt | wahr "true"; PIE *wēr-* "true"; Lat. vērus; OE wǣr "true"; Slavic вера vera"faith" 
-𓌻 𓂋 | love | mr | Lat. amor "love"; PIE *meh₁-* "to measure" > amāre; Fr. aimer; Arm. սdelays ser "love"; Skt.smara "memory/love" 
-𓌸 𓂋 𓈘 | love, want | mrj | אָהַב ʾāhav "to love"; Ar. أحبdelays ʾaḥabba; Akk. râmu "to love" 
+𓌻 𓂋 | love | mr | Lat. amor "love"; PIE *meh₁-* "to measure" > amāre; Fr. aimer; Arm. ս ser "love"; Skt.smara "memory/love" 
+𓌸 𓂋 𓈘 | love, want | mrj | אָהַב ʾāhav "to love"; Ar. أحب ʾaḥabba; Akk. râmu "to love" 
 𓌸 𓂋 𓏏 | wife | mrt | Traut "beloved"; PIE *dru-* "trust"; troth; Lat. merita "deserved one" 
 𓌻 𓂋 𓂋 𓏏 𓊋 | street, avenue | mrrt | street < Lat. strāta; PIE *ster-* "to spread"; Straße; Lat. via strata"paved road" 
 𓌻 𓂋 𓅱 𓋳 | strip (of cloth) | mrw | strip; PIE *streb-* "to strip"; Streifen "strip"; Lat. stringere "to drawtight" 
 𓌻 𓂋 𓅱 𓈇 𓏥 𓏤 | harbours | mrw | Lat. mare "sea"; PIE *móri-* "sea"; Ar. مَرْسَى marsā "harbor"; marina 
 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 𓏥 | crocodiles | mrrjjt | χαμψαί champsaí (Herodotus); Ar. تِمْسَاح timsāḥ; Per. temsāḥ; Tur. timsah 
 𓌻 𓂋 𓏋 | milk jar | mr | Lat. merx "merchandise"; mercury; PIE *merḱ-* "to trade/milk" 
-𓌽 delays | corn | | corn; Korn; PIE *ǵr̥h₂-nó-* "grain"; Lat. grānum; Κρήτη Krḗtē "Crete" (grainisland) 
+𓌽  | corn | | corn; Korn; PIE *ǵr̥h₂-nó-* "grain"; Lat. grānum; Κρήτη Krḗtē "Crete" (grainisland) 
 𓍁 | plough | hb | Furche "furrow"; PIE *perk-* "to dig up"; Lat. porca "ridge"; furrow 
 𓍁 𓂋 𓏏 | fruit, seed | hbt | fruit < Lat. frūctus; PIE *bʰruHg-* "to enjoy"; Ar. فَوَاكِه fawākih "fruits" 
 𓍃 𓅓 | not (negative) | tm | don't; PIE *ne-* "not"; Lat. nōn; ἀ-* a-* (privative); nicht; "a-tom" = not 
-𓍄 𓏛 𓏏 𓏥 | miracles, marvels | bjꜣt | Arm. հdelaysšazkʿ hraškʿ "miracle"; Lat. mīrāculum; Skt. चमत्कार camatkāra;θαῦμα thaûma 
+𓍄 𓏛 𓏏 𓏥 | miracles, marvels | bjꜣt | Arm. հšazkʿ hraškʿ "miracle"; Lat. mīrāculum; Skt. चमत्कार camatkāra;θαῦμα thaûma 
 𓍊 | potent, excellent | mnḫ | mächtig "mighty"; PIE *megH-* "great"; Lat. magnus; Mensch; monk <Lat. monachus 
 𓍋 𓃀 𓀁 | desire, wish | ꜣb | Ar. رَغِبَ raḡiba "to desire"; PIE *preg-* "to ask"; Czech přát "to wish"; Kor. 바라다 barada"to hope" 
-𓍋 𓃀 𓏏 𓋭 | family | ꜣbt | בַּdelaysית bayt "house"; Akk. bītu "house"; PIE *bʰerdʰ-* "to bear"; birth; Aram.bēt-ʾab "father's house" 
+𓍋 𓃀 𓏏 𓋭 | family | ꜣbt | בַּית bayt "house"; Akk. bītu "house"; PIE *bʰerdʰ-* "to bear"; birth; Aram.bēt-ʾab "father's house" 
 𓍋 𓅓 𓂋 𓅪 | sick, painful | ꜣmr | Lat. morbus "disease"; PIE *mer-* "to die"; Schmerz "pain"; mourn; Ar.مؤلم muʾlim "painful" 
-𓍋 𓅓 𓂋 𓉴 | pyramid | ꜣmr | πυραμίς pyramís; מגdelays migdol "tower"; Ar. هَرَم haram "pyramid" 
+𓍋 𓅓 𓂋 𓉴 | pyramid | ꜣmr | πυραμίς pyramís; מג migdol "tower"; Ar. هَرَم haram "pyramid" 
 𓍋 𓃀 𓅱 𓄑 | ivory | ꜣbw | Lat. ebur "ivory"; ivory; ἐλέφας elephas 
 𓍑 𓄿 𓂋 𓅱 𓆱 | need | ḏꜣr | Goth. 𐌸𐌰𐍂𐌱𐌰 þarba "need"; darben "to lack"; PIE *dʰerbʰ-* "to need"; Ar. ضَرُورَةḍarūra "necessity" 
 𓍑 𓏏 𓊌 𓅭 | crane | ḏꜣt | γέρανος géranos; Lat. grūs; PIE *gerH-* "crane"; Kranich; Per. درنا dornā; Kor.두루미 durumi 
-𓍑 𓄿 𓅱 𓇰 | night | ḏꜣw | νύξ núx; Lat. nox; PIE *nókʷts "night"; Nacht; Skt. नक्त nakta; לַdelaysildelaysā "night" 
+𓍑 𓄿 𓅱 𓇰 | night | ḏꜣw | νύξ núx; Lat. nox; PIE *nókʷts "night"; Nacht; Skt. नक्त nakta; לַilā "night" 
 𓍑 𓄿 𓇋 𓇋 𓅂 | opponents | ḏꜣjj | Feind "enemy"; PIE *peh₁-* "to hurt"; fiend; OHG fīant; Goth. fijands 
 𓍑 𓏏 | wrongdoing | ḏt | fault < Lat. fallere; Fr. faux; PIE *ǵʰwel-* "to err"; φαῦλος phaûlos "bad"; Ch. 非 fēi 
 𓍑 𓄿 𓏴 𓊛 | ferry, cross (sky) | ḏꜣj | ferry; PIE *per-* "to cross"; fahren; Lat. portāre; πορθμόςporthmós "ferry" 
@@ -891,82 +890,83 @@
 𓍯 𓄿 𓅱 𓈗 | wave (of the sea) | wꜣw | wave; PIE *webʰ-* "to weave/move"; Woge "wave"; Lat. unda <PIE *wed-* "water" 
 𓍯 𓄿 𓃀 𓆰 | root | wꜣb | root; PIE *wréh₂ds; Lat. rādīx; Wurzel; wort (plant) 
 𓍯 𓄿 𓐍 𓆭 | flood | wꜣḫ | רוּחַ rūaḥ "spirit/wind"; PIE *wer-* "water"; wreck; ῥῆγμα rhêgma "breach" 
-𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | wꜣḥ | lace; Lat. laqueus "noose"; Ar. عُقdelaysד ʿuqd "knot/necklace"; Kette"chain" 
+𓍯 𓄿 𓎛 𓎝 𓍢 | necklace | wꜣḥ | lace; Lat. laqueus "noose"; Ar. عُقד ʿuqd "knot/necklace"; Kette"chain" 
 𓍯 𓆓 𓆓 𓏏 𓇅 | vegetation | wꜣḏḏt | Lat. viridis "green"; PIE *werdʰ-* "to grow"; verdant; Fr. vert "green" 
-𓍯 𓍯 𓏏 𓍢 | cord | wrt | cord; PIE *gʷerH-* "to twist"; Lat. chorda; Kordel; χοdelaysρδή khordḗ 
+𓍯 𓍯 𓏏 𓍢 | cord | wrt | cord; PIE *gʷerH-* "to twist"; Lat. chorda; Kordel; χορδή khordḗ 
 𓍱 | alabaster | šs | Schüssel "bowl"; PIE *skeu-* "to cover"; σκεῦος skeûos "vessel" 
-𓍱 𓏤 𓌽 𓏥 | corn | šs | corn; PIE *ǵr̥h₂-nó-* "grain"; Lat. grānum; Schnitt "cut" (harvest); κόρdelaysη"barley" 
+𓍱 𓏤 𓌽 𓏥 | corn | šs | corn; PIE *ǵr̥h₂-nó-* "grain"; Lat. grānum; Schnitt "cut" (harvest); κόρη"barley" 
 𓍱 𓊃 𓂋 𓄓 | tongue | šsr | Zunge; PIE *dn̥ǵʰwéh₂s "tongue"; Lat. lingua; ⲗⲁⲥ "tongue"; Lith. liežuvis 
 𓍲 𓈖 𓅨 𓁷 | ocean | šnw | ocean < Ὠκεανός; Tur. deniz "sea"; ⲧⲱⲛ; PIE *h₂ep-* "water" 
-𓍲 𓈖 𓍿 𓅱 𓀁 | strife, quarrel | šnṯw | zanken "to quarrel"; Ch. 战争 zhànzhēng "war"; Schanze"rampart"; PIE *skel-* "to split" 
-𓍲 𓈖 𓇋 𓇋 𓏏 𓇲 | storm | šnjjt | χειμdelaysν kheimṓn "winter/storm"; PIE *ǵʰei-* "winter"; Schmetter "crash";thunder 
+𓍲 𓈖 𓍿 𓅱 𓀁 | strife, quarrel | šnṯw | zanken "to quarrel"; Ch. 战争 zhànzhēng "war"; Schanze"rampart"; 
+✅ checked until here, please move marker
+𓍲 𓈖 𓇋 𓇋 𓏏 𓇲 | storm | šnjjt | χειμν kheimṓn "winter/storm"; PIE *ǵʰei-* "winter"; Schmetter "crash";thunder 
 𓍿 𓂋 𓏏 𓆭 | willow | ṯrt | tree; PIE *dóru "tree/wood"; Weide "willow"; ⲑⲱⲣⲓ thōri; OE wīdig"willow" 
-𓍘 𓀼 𓆱 | cinnamon | ṯšps | cinnamon < קִdelaysנdelaysmon qinnāmōn; Zimt; Ar. قِرdelaysفdelaysة qirfa; κιννάμωμον kinnámōmon 
-𓍘 𓅓 𓋴 𓏞 | red, crimson | ṯms | crimson < Ar. قِdelaysرdelaysمdelaysزdelays qirmiz; Tur. kırmızı; Skt. kṛmi-"worm" (source of dye); Per. قرمز qermez 
+𓍘 𓀼 𓆱 | cinnamon | ṯšps | cinnamon < קִנmon qinnāmōn; Zimt; Ar. قِرفة qirfa; κιννάμωμον kinnámōmon 
+𓍘 𓅓 𓋴 𓏞 | red, crimson | ṯms | crimson < Ar. قِرمز qirmiz; Tur. kırmızı; Skt. kṛmi-"worm" (source of dye); Per. قرمز qermez 
 𓍿 𓅱 𓏏 | you | ṯwt | thou; PIE *túh₂ "you"; du; Lat. tū; Skt. tú; Goth. þu; Slavic ты ty 
 𓍿 𓊃 𓅓 𓄛 | hound, dog | ṯsm | κύων kúōn; Lat. canis; PIE *ḱwṓ "dog"; Fr. chien; Ch. 犬 quǎn; Skt. śván 
-𓍿 𓂋 𓀀 𓁐 𓏥 | man, mankind | ṯr | PIE *dʰer-* "to hold"; ἄνθρωπος ánthrōpos; Lat. homō; Ar. آدdelays ādam"human" 
+𓍿 𓂋 𓀀 𓁐 𓏥 | man, mankind | ṯr | PIE *dʰer-* "to hold"; ἄνθρωπος ánthrōpos; Lat. homō; Ar. آد ādam"human" 
 𓍿 𓂋 𓅓 𓁻 | wink | ṯrm | zwinkern "to wink"; Tur. kırpmak "to blink"; Slavic мигáть migáť "to wink" 
-𓍿 𓋴 𓀉 | sit | ṯs | Lat. sessio "sitting"; PIE *sed-* "to sit"; sit; sitzen; Skt. सīdelays sīd-* 
+𓍿 𓋴 𓀉 | sit | ṯs | Lat. sessio "sitting"; PIE *sed-* "to sit"; sit; sitzen; Skt. सī sīd-* 
 𓍿 𓇋 𓏏 𓂇 | image, form, sign | ṯjt | Lat. titulus "inscription"; PIE *tey-* "to mark"; title; τύπος túpos "typeform" 
-𓍿 𓈖 𓆑 𓀁 | enjoyment | ṯnf | tanzen "to dance"; Tur. cümbüş "revelry"; שdelaysmkháh simḥāh "joy" 
+𓍿 𓈖 𓆑 𓀁 | enjoyment | ṯnf | tanzen "to dance"; Tur. cümbüş "revelry"; שmkháh simḥāh "joy" 
 𓍿 𓅱 𓊍 | dais | ṯw | Stuhl "chair/throne"; PIE *steh₂-* "to stand"; θρόνος thrónos; stool 
 𓎓 𓏜 | deep | qꜣ | tief "deep"; PIE *dʰewb-* "deep"; deep; Goth. diups; Skt. dubhná-* "deep" 
-𓎔 𓂝 𓀁 | care, ponder | mḥ | Ar. فِdelaysکdelaysر fikr "thought"; PIE *men-* "to think"; Lat. mentis "mind"; Skt.manas "mind" 
-𓎔 𓏛 | fill, be full | mḥ | full; PIE *pleh₁-* "to fill"; Lat. plēnus; voll; πλdelaysρdelaysς plḗrēs 
+𓎔 𓂝 𓀁 | care, ponder | mḥ | Ar. فِکر fikr "thought"; PIE *men-* "to think"; Lat. mentis "mind"; Skt.manas "mind" 
+𓎔 𓏛 | fill, be full | mḥ | full; PIE *pleh₁-* "to fill"; Lat. plēnus; voll; πλρς plḗrēs 
 𓎔 𓏏 | North | mḥt | north; PIE *h₁ner-* "under/below" (north = left when facing east); Nord 
 𓎔 𓈖 𓆗 | the Coiled one (serpent) | mḥn | guard; PIE *wer-* "to watch"; Lat. tutor; Wärter "guardian" 
-𓎔 𓏏 𓎸 | bowl | mḥt | gourd; קdelaysdelaysrāh "bowl"; PIE *gew-* "to curve"; Kugel "ball" 
+𓎔 𓏏 𓎸 | bowl | mḥt | gourd; קrāh "bowl"; PIE *gew-* "to curve"; Kugel "ball" 
 𓎚 𓏏 | slaughter | ꜥḏ | PIE *h₂eḱ-* "sharp"; edge; Lat. acies "edge, battle line"; ächzen "to groan" 
-𓎛 𓄿 𓏏 𓏮 𓄣 | heart | ḥꜣt | heart; Herz; PIE *ḱḗr "heart"; Lat. cor; καρδία kardía; Arm. սdelaysrt sirt 
-𓎛 𓆰 𓈖 𓄏 | horn | ḥnn | horn; PIE *ḱerh₂-* "horn"; Lat. cornū; κέρας kéras; Horn; Amharic ቀdelaysndḳänd 
-𓎛 𓆰 𓈖 𓏌 𓏲 𓈗 𓈘 𓈇 𓏤 | canal | ḥnn | Lat. canālis; channel; PIE *kan-* "reed/channel"; Ar. قdelaysnādelays"canal"; Kanal 
+𓎛 𓄿 𓏏 𓏮 𓄣 | heart | ḥꜣt | heart; Herz; PIE *ḱḗr "heart"; Lat. cor; καρδία kardía; Arm. սrt sirt 
+𓎛 𓆰 𓈖 𓄏 | horn | ḥnn | horn; PIE *ḱerh₂-* "horn"; Lat. cornū; κέρας kéras; Horn; Amharic ቀndḳänd 
+𓎛 𓆰 𓈖 𓏌 𓏲 𓈗 𓈘 𓈇 𓏤 | canal | ḥnn | Lat. canālis; channel; PIE *kan-* "reed/channel"; Ar. قnā"canal"; Kanal 
 𓎛 𓈎 𓂋 𓅪 | hunger | ḥqr | hunger; PIE *kenk-* "to suffer hunger"; Hunger; Goth. hūhrus; Akk. šunqū"famine" 
-𓎛 𓊵 𓏏 𓊪 | peace, contentment | ḥtp | Ar. هdelaysddelaysʾ hādiʾ "calm"; PIE *peh₂-* "to protect"; Lat. pāx; εdelaysρdelaysνη eirḗnē "peace" 
-𓎛 𓂓 𓄿 𓏲 𓀁 𓏪 | magic spells | ḥkꜣw | Κίρκη Kírkē (Circe); hex; Hexe "witch"; Per. سdelaysdelaysr siḥr"magic" 
+𓎛 𓊵 𓏏 𓊪 | peace, contentment | ḥtp | Ar. هdʾ hādiʾ "calm"; PIE *peh₂-* "to protect"; Lat. pāx; ερνη eirḗnē "peace" 
+𓎛 𓂓 𓄿 𓏲 𓀁 𓏪 | magic spells | ḥkꜣw | Κίρκη Kírkē (Circe); hex; Hexe "witch"; Per. سr siḥr"magic" 
 𓎛 𓂝 𓀠 𓀁 | rejoice | ḥꜥꜥ | χαρά khará "joy"; hurra; hurrah; PIE *ǵʰers-* "to be glad"; Goth. faginōn"to rejoice" 
 𓎛 𓂝 𓄹 | flesh | ḥꜥ | Haut "skin"; PIE *keu-* "to cover/skin"; σάρξ sárx; Lat. carō; raw < PIE *krewh₂-* 
 𓎛 𓂝 𓅪 | short | ḥꜥ | Fr. court "short"; kurz; PIE *kr̥-* "to cut short"; Lat. curtus "short"; curt 
-𓎛 𓂝 𓅱 𓊞 𓏥 | ships | ḥꜥw | Kahn "boat"; PIE *keh₂-* "boat"; צdelays tsī "fleet"; canoe 
+𓎛 𓂝 𓅱 𓊞 𓏥 | ships | ḥꜥw | Kahn "boat"; PIE *keh₂-* "boat"; צ tsī "fleet"; canoe 
 𓎛 𓂝 𓉐 | palace | ḥꜥ | Fr. cour "court"; Hof; PIE *ḱer-* "enclosure"; Lat. cūria; Akk. ekallum "palace" 
-𓎛 𓂝 𓄿 𓀜 | robbery | ḥꜥꜣ | rob; PIE *h₁rewp-* "to tear away"; Raub; Slavic грdelaysбdelaysж hrabíž; Lat.rapere "to seize" 
-𓎛 𓃀 𓏝 | festival | ḥb | Heb-Fest; jubilee < יdelaysobēl; PIE *ǵʰebʰ-* "to give"; Lat. habēre 
-𓎛 𓃀 𓋴 𓇋 𓇋 𓏏 𓋳 | wife | ḥbsjjt | Slavic съпрdelayssga sǎprúga "wife"; Gattin; Tur. ҡатын qatïn; PIE *gwen-"woman" 
-𓎛 𓃀 𓋴 𓋳 | cloth, garment | ḥbs | ὕφdelaysσdelays húphasma "woven cloth"; Skt. कdelaysdelays kapṛā; carpet < It. carpita; Lat. drappus 
+𓎛 𓂝 𓄿 𓀜 | robbery | ḥꜥꜣ | rob; PIE *h₁rewp-* "to tear away"; Raub; Slavic грбж hrabíž; Lat.rapere "to seize" 
+𓎛 𓃀 𓏝 | festival | ḥb | Heb-Fest; jubilee < יobēl; PIE *ǵʰebʰ-* "to give"; Lat. habēre 
+𓎛 𓃀 𓋴 𓇋 𓇋 𓏏 𓋳 | wife | ḥbsjjt | Slavic съпрsga sǎprúga "wife"; Gattin; Tur. ҡатын qatïn; PIE *gwen-"woman" 
+𓎛 𓃀 𓋴 𓋳 | cloth, garment | ḥbs | ὕφσ húphasma "woven cloth"; Skt. क kapṛā; carpet < It. carpita; Lat. drappus 
 𓎛 𓃀 𓃀 𓈅 𓈗 | water | ḥbb | PIE *h₂ep-* "water"; Skt. अap "water"; Lat. aqua; water; Wasser 
-𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ḥnjt | חdelaysnīt ḥanīt "spear"; Akk. nīru; Skt. नdelaysjā nejā; Per. نdelaysyzdelays neyze;ἐdelaysyχdelaysíη enkheíē 
-𓎛 𓆰 𓈖 𓆰 𓈖 𓂽 | hinder, detain | ḥnn | hinder; PIE *ken-* "to press/oppress"; hindern; Goth. hindar; Skt.कdelaysdelays kantā "thorn" 
-𓎛 𓍿 𓏏 𓃤 | hyena | ḥṯṯt | ὕαdelaysνα húaina "hyena"; hyena; צdelaysvdelaysa tsāvōaʿ; Tur. sırtlan;PIE *suH-* "swine" 
-𓎟 | lord, master, owner | nb | κύρdelaysος kúrios "lord"; PIE *h₂ner-* "man/force"; Herr; Ar. رب rabb; בdelaysl baʿal 
-𓎟 𓏏 𓁐 | lady, mistress | nbt | Alice (from Germanic "noble"); Lat. domina; δέdelaysσπdelaysοdelaysιναdéspoina; Ar. سdelaysyddelays "lady" 
-𓎡 𓄿 𓀁 | think about, plan | kꜣ | PIE *ǵneh₃-* "to know"; Lat. cōgitāre "to think"; care; Ar. قdelayslaq "worry" 
+𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ḥnjt | חnīt ḥanīt "spear"; Akk. nīru; Skt. नjā nejā; Per. نyz neyze;ἐyχíη enkheíē 
+𓎛 𓆰 𓈖 𓆰 𓈖 𓂽 | hinder, detain | ḥnn | hinder; PIE *ken-* "to press/oppress"; hindern; Goth. hindar; Skt.क kantā "thorn" 
+𓎛 𓍿 𓏏 𓃤 | hyena | ḥṯṯt | ὕανα húaina "hyena"; hyena; צva tsāvōaʿ; Tur. sırtlan;PIE *suH-* "swine" 
+𓎟 | lord, master, owner | nb | κύρος kúrios "lord"; PIE *h₂ner-* "man/force"; Herr; Ar. رب rabb; בl baʿal 
+𓎟 𓏏 𓁐 | lady, mistress | nbt | Alice (from Germanic "noble"); Lat. domina; δέσποιναdéspoina; Ar. سyd "lady" 
+𓎡 𓄿 𓀁 | think about, plan | kꜣ | PIE *ǵneh₃-* "to know"; Lat. cōgitāre "to think"; care; Ar. قlaq "worry" 
 𓎡 𓄿 𓂋 𓉯 | shrine | kꜣr | Lat. cārīna "keel/shrine"; PIE *ḱer-* "to shelter"; shrine < Lat. scrīnium 
 𓎡 𓄿 𓅱 | green | wꜣḏ | PIE *werdʰ-* "to grow"; Lat. viridis; verdant; Welsh gwyrdd "green"; grün 
-𓎡 𓄿 𓅓 𓅱 𓉐 | vineyard, orchard | kꜣmw | garden; Garten; PIE *gʰordʰ-* "enclosure"; Goth.𐌰delaysrdelaystigards 
-𓎡 𓄿 𓊪 𓄿 𓊪 𓇮 | cover | kꜣpp | cover; PIE *keh₂p-* "to seize/cover"; Kappe "cap"; Lat. capere; חdelayspha "to cover" 
+𓎡 𓄿 𓅓 𓅱 𓉐 | vineyard, orchard | kꜣmw | garden; Garten; PIE *gʰordʰ-* "enclosure"; Goth.𐌰rtigards 
+𓎡 𓄿 𓊪 𓄿 𓊪 𓇮 | cover | kꜣpp | cover; PIE *keh₂p-* "to seize/cover"; Kappe "cap"; Lat. capere; חpha "to cover" 
 𓎡 𓆑 𓂝 𓈉 | make captures | kftꜥ | Lat. captūra; capture; PIE *kap-* "to seize"; Kämpfer "fighter" 
-𓎛 𓁷 𓂋 𓈐 | distant | ḥrj | Skt. दdelaysūr dūr "far"; Per. دور dūr; PIE *dew-* "far"; far; Arm. հdelayseṙavor 
-𓎛 𓁷 𓂋 𓏏 𓀜 𓏪 | terror, dread | ḥrt | dread; PIE *tres-* "to tremble"; Lat. terror; τρόdelaysμdelaysος trómos"trembling" 
-𓎛 𓂝 𓊪 𓈗 | Nile (Hapy) | ḥꜥpy | Θdelaysεdelaysρdelaysαdelaysπdelaysεdelaysία Therapeía "therapy"; PIE*ser-* "to flow"; חdelaysdelays heeling 
+𓎛 𓁷 𓂋 𓈐 | distant | ḥrj | Skt. दūr dūr "far"; Per. دور dūr; PIE *dew-* "far"; far; Arm. հeṙavor 
+𓎛 𓁷 𓂋 𓏏 𓀜 𓏪 | terror, dread | ḥrt | dread; PIE *tres-* "to tremble"; Lat. terror; τρόμος trómos"trembling" 
+𓎛 𓂝 𓊪 𓈗 | Nile (Hapy) | ḥꜥpy | Θεραπεία Therapeía "therapy"; PIE*ser-* "to flow"; ח heeling 
 𓎛 𓏏 𓊮 | heat | ḥt | heat; PIE *keh₂y-* "heat"; heiß "hot"; Fr. chaud; Lat. calor "heat" 
 𓎛 𓏏 𓏮 𓊮 | smoke | ḥt | Akk. qutru "smoke"; PIE *kwet-* "to smoke"; reek; Rauch 
 𓎛 𓎛 𓏮 𓂻 | seek, search | ḥḥ | Fr. chercher; Lat. circāre "to go around"; PIE *sker-* "to turn"; suchen 
-𓎛 𓏏 𓂋 | chariotry, horses | ḥtr | chariot; Reiter "rider"; PIE *ret-* "to run"; Lat. currus; ἅρdelaysμdelays hárma 
-𓎛 𓍿 𓂋 𓏯 𓃒 𓏪 | yoke (of oxen) | ḥṯr | PIE *yugóm "yoke"; Lat. iugum; yoke; Skt. yugá; Slavic ярdelaysмdelaysjarmó; Ch. 牛轭 niú'è 
-𓎛 𓇳 𓎛 | eternity, forever | ḥḥ | Skt. सdelaysnatana sanātana "eternal"; Kurd. herherî; PIE *h₂ey-* "lifetime"; Lat.aevum "age" 
+𓎛 𓏏 𓂋 | chariotry, horses | ḥtr | chariot; Reiter "rider"; PIE *ret-* "to run"; Lat. currus; ἅρμ hárma 
+𓎛 𓍿 𓂋 𓏯 𓃒 𓏪 | yoke (of oxen) | ḥṯr | PIE *yugóm "yoke"; Lat. iugum; yoke; Skt. yugá; Slavic ярмjarmó; Ch. 牛轭 niú'è 
+𓎛 𓇳 𓎛 | eternity, forever | ḥḥ | Skt. सnatana sanātana "eternal"; Kurd. herherî; PIE *h₂ey-* "lifetime"; Lat.aevum "age" 
 𓎛 𓏏 𓏏 𓄈 | windpipe, throat | ḥtt | throat; PIE *gʷerh₃-* "to swallow"; Gurgel; Lat. guttur "throat" 
-𓎛 𓏏 𓍃 𓂜 | destroy | ḥtm | Lat. exterminare; exterminate; Ar. دdelaysmmdelaysrdelays dammara "to destroy";Goth. qistjan 
+𓎛 𓏏 𓍃 𓂜 | destroy | ḥtm | Lat. exterminare; exterminate; Ar. دmmr dammara "to destroy";Goth. qistjan 
 𓎛 𓆰 𓈖 𓏏 𓏛 | occupation, craft | ḥnkt | Kenntnis "knowledge"; cunning; PIE *ǵneh₃-* "to know"; Lat.cognōscere 
-𓎡 𓄿 𓊪 𓏲 | crocodile | kꜣpw | χαdelaysμdelaysψdelaysαdelays champsaí (Herodotus' Egyptian word for crocodile) 
+𓎡 𓄿 𓊪 𓏲 | crocodile | kꜣpw | χαμψα champsaí (Herodotus' Egyptian word for crocodile) 
 𓍕 𓏏 𓏮 𓂝 𓀀 | baker | qdt | baker; PIE *bʰeh₃g-* "to bake"; Bäcker; Lat. pistor 
-𓍖 𓈔 𓈓 | bronze | bjꜣ | bronze < It. bronzo; Ar. بdelaysrdelaysoundelays; χαdelaysλdelaysκdelaysίdelaysον;PIE *perḱ-* "speckled" (re: Ferkel) 
+𓍖 𓈔 𓈓 | bronze | bjꜣ | bronze < It. bronzo; Ar. بroun; χαλκίον;PIE *perḱ-* "speckled" (re: Ferkel) 
 𓍢 𓏏 | anger | wrt | wrath; PIE *wreit-* "to turn/twist"; Wut; Lat. vātēs "seer (frenzied)"; OE wrǣþþo 
-𓎛 𓏏 𓍔 | sail, awning | ḥtꜣ | Lat. tenda "tent/awning"; It. tenda; tent; PIE *ten-* "to stretch"; τdelaysntdelaysténta 
+𓎛 𓏏 𓍔 | sail, awning | ḥtꜣ | Lat. tenda "tent/awning"; It. tenda; tent; PIE *ten-* "to stretch"; τntténta 
 𓎛 𓆰 𓈖 𓎡 𓂠 | make offering | ḥnk | schenken "to give"; PIE *skenk-* "to pour"; skink (archaic "topour") 
-𓎛 𓍿 𓍿 𓏏 𓂢 | armpit | ḥṯṯt | Achsel "armpit"; Lat. axilla; μdelaysαdelaysσdelaysχdelaysάdelaysλdelaysmaskhálē; PIE *h₂eḱs-* "axis/shoulder" 
-𓎛 𓋴 | be cold | ḥs | PIE *ḱel-* "cold"; Lat. gelidus; cool; kalt; ψdelaysυdelaysχdelaysρdelaysόςpsukhrós 
+𓎛 𓍿 𓍿 𓏏 𓂢 | armpit | ḥṯṯt | Achsel "armpit"; Lat. axilla; μασχάλmaskhálē; PIE *h₂eḱs-* "axis/shoulder" 
+𓎛 𓋴 | be cold | ḥs | PIE *ḱel-* "cold"; Lat. gelidus; cool; kalt; ψυχρόςpsukhrós 
 𓎛 𓋴 | sing | ḥs | rehearse; Fr. chanson; singen; PIE *seHk-* "to sing/recite"; Lat. canere "to sing" 
-𓍰 𓏏 | measure out, found | wḏ | Lat. mēnsūra "measure"; Ar. مdelaysؤdelaysسdelaysسdelays muʾassasa"foundation/institution"; PIE *med-* "to measure" 
+𓍰 𓏏 | measure out, found | wḏ | Lat. mēnsūra "measure"; Ar. مؤسس muʾassasa"foundation/institution"; PIE *med-* "to measure" 
 
 "# ---* 𓏇 mi "like, equal, similar" ---
 𓏇 | like, equal | mi | PIE *smey-* "to smile, be amazed"; Lat. similis "similar"; wie "like" (Bavarian mi); μιμέομαι miméomai "imitate" 
@@ -1071,7 +1071,7 @@
 𓏠 𓈖 𓈎 𓃀 𓋺 | fan | mnqb | ἄνεμος ánemos "wind"; Lat. ventilāre "to fan"; PIE *h₂enh₁-* "to breathe" 
 𓏠 𓈖 𓈎 𓍼 | come to an end | mnq | Arab. يَنْتَهِي yantahī "to end"; Lat. termināre; PIE *terh₂-* "to cross over, finish"
 𓏠 𓈖 𓈖 𓏌 𓉐 | fortress | mnn | Gemäuer "masonry"; Lat. mūnīre "to fortify"; PIE *mey-* "to fix, build" 
-𓏠 𓈖 𓎛 𓈒 𓏥 | wax | mnḥ | Arab. مُوم mūm "wax"; Pers. موم mum; Arm. մոdelays մ mom; Skt. मोम mom 
+𓏠 𓈖 𓎛 𓈒 𓏥 | wax | mnḥ | Arab. مُوم mūm "wax"; Pers. موم mum; Arm. մո մ mom; Skt. मोम mom 
 𓏠 𓈖 𓏌 𓍢 | thread | mn | νῆμα nêma "thread"; Lat. nēmen; PIE *sneh₁-* "to spin"; Russ. нить nit' 
 𓏠 𓈖 𓏛 𓀀 | someone, so-and | mn | man "one"; man; PIE *man-* "man, person" 
 𓏠 𓈖 𓐍 𓍊 𓏛 | potent, excellent | mnḫ | mächtig "mighty"; PIE *magʰ-* "to be able"; might 
@@ -1135,7 +1135,7 @@
 𓐍 𓏤 𓀔 | child | ḫ | kid; PIE *gʰidʰ-* (loose); χόριον khórion "placenta, afterbirth" 
 𓐍 𓆼 𓄿 𓅱 | thousands | ḫꜣw | χίλιοι khílioi "thousand" (> kilo); PIE *gʰesl-* 
 𓐍 𓆼 𓄿 𓃀 𓏴 | be bent | ḫꜣb | Chin./Jpn. 叩頭 kowtow "to bow"; PIE *kamp-* "to bend" 
-𓐍 𓆼 𓄿 𓅱 𓏏 | altar | ḫꜣwt | Arm. խորdelays an xoran "altar"; Κορυφή Koruphḗ "summit" 
+𓐍 𓆼 𓄿 𓅱 𓏏 | altar | ḫꜣwt | Arm. խոր an xoran "altar"; Κορυφή Koruphḗ "summit" 
 𓐍 𓆼 𓄿 𓅱 𓏏 𓄛 | hide (of animal) | ḫꜣwt | Kleid "garment"; clad; OE Rinde "rind, bark"; PIE *kel-* "tocover" 
 𓐍 𓄿 𓉐 𓏤 | office | ḫꜣ | court < Lat. cohors; PIE *gʰer-* "to enclose" 
 

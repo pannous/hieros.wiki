@@ -8,6 +8,8 @@
 
 𓊌 𒎎 ni•utra nitre natron natrium νίτρον [nítron](https://en.wiktionary.org/wiki/natron#English) 𓊺 #nTr  
 
+𓊌 𒎎 gra.nite 𓌳 𓄿 𓏏 𓊌 | granite 
+
 𓐪 = 𒁶 šidim šitim 𓊌 𓐪 stoner, stone cutter 𓐪 𓊅 𓀜 𓀀 таш  
 
 𔕻 zi •TH θ => 𔖃 𔖈 𔖂 pa [[pot]] 𔕾 PITHOS πίθος stone 𔔣 𔔤 𓊪 𔔢 𔔥 𔔦 𐎔 𔖳  

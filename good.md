@@ -245,8 +245,13 @@ good vs mean
 
 𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | im ה'top ᶴøn'fair gvreat > greet
 
-იყავი კარგად (iqavi kargad) — “be well”
+იყავი კარგად (iqavi kargad)   “be well”
 
 God ≈ Good/Sweet ᵍatum 𒁺𒄘 du-gu2 ~ ku7 > 𒆯𒁺 du-ug ~ 𒊌𒁺 du-k(a) > 𒅗𒁺𒌑 du-u2.
 
 𓄤 𓂋 𓏏 𓃒 𓏥 | cattle | <> good
+
+𓊵 𓏏 𓊪
+Юу байна? Тайван байна.
+Juu bajna? Tajvan bajna.
+How are you? I’m fine.

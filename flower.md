@@ -15,7 +15,7 @@ UL [[𒌌]] VL flower [[𓆸]] fleure fure @ Hausa  ⇔ Blatt phylo Blüte phyte
 𓇬 𓈖 𓃀 ᶴ'n-bʳ | flower  
 
 𓊃 𓈙 𓈖 𓆸 Susan™ > schön ⇔ деден deden деденæг dedenæg @ Ossetian < Skythian  
-𓊃 𓈙 𓈖 𓆸 șisinᵏ çiçək kukka ḫuaḫua 花花 
+𓊃 𓈙 𓈖 𓆸 șisinᵏ çiçək цэцэг tsetseg kukka ḫuaḫua 花花 
 <>
 𓎛 𓈖 𓆰 ḫuaḫuaⁿ 花花 
 𓎛 𓈖 𓆰 „cannabis“ [🌹](flower) hong 红 huang 黄 麻 （ephedra)  
