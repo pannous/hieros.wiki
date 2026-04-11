@@ -11,6 +11,9 @@ Humans < Romans 𓂋 𓅓 𓍿 𓀀 | humans  | 𐦾  RMT @ Meroitic
 ⲣⲁⲙⲁⲱⲓ ↔ ⲣⲱⲙⲓ   rich men
 ⲣⲁⲙⲁⲱⲟⲩ ↔ ⲣⲱⲙⲓ     rich men
 
+𓍿 𓂋 𓀀 𓁐 𓏥 | man, mankind | #ṯr
+𓍿 𓂋 𓀀 𓁐 𓏥 𓊪 𓏲 | man, mankind | ἄνθρωπος ánthrōpos ?
+
 [[VIR]] wir [[man]]  
 
 𒉌𒅆 ni-ši humans, "flock"  

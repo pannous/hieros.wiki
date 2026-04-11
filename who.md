@@ -1,6 +1,7 @@
 who ⇔ 𓅮 𓅯 of what [[article]]  
 
-𓊪𓍢 who ⇔ 𓃀 𓍢 𓇩 bu [[article]]  
+𓊪 𓏲
+𓊪 𓍢 who ⇔ 𓃀 𓍢 𓇩 bu [[article]]  
 
 𐀠 -pi -φι who wer wie was wem wen [[von]] [[of]] instrumental/ablative case  
 

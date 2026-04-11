@@ -49,6 +49,8 @@ arē (pl. arisk) 'male individual' @ Brahui ⇔ Elamite 𒊒𒄴 ruh
 
 [[𓂜]] manu ≠ 𓇋 𓏠 もの𓈖 𓊿  
 
+𓍿 𓂋 𓀀 𓁐 𓏥 | man, mankind | #ṯr
+𓍿 𓂋 𓀀 𓁐 𓏥 𓊪 𓏲 | man, mankind | ἄνθρωπος ánthrōpos ?
 
 # man ⇔ manner
 instrumental [[ma]]-  
