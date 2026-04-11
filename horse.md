@@ -11,7 +11,6 @@
 𐀂 -𐀡-𐀡-𐀦-𐀂-𐀤 ʰi-po-po hippo horse  
 𐀂-𐀡-𐀡-𐀦-𐀂-𐀤 iᵍ-po-po equus horse  
 
-
 󳈑 󳥺 𓌝   quadriga > 󳥎 troika > 󳈐 team > 󳈏 ass  
 
 𓃗 [[𒀲]] gir16 घोड़ा ghoṛā  [[𒆳]][[𒊏]] kur+ra (sisi) ass  
@@ -20,6 +19,8 @@
 [[𒍽]] ḪUŠ ⋍ Ross ≈ [[rosa]] [[red]] in Rosengold  
 
 [[𓃗]]  घोड़ा ghoṛā Gaul khuras धेड़ा horse  
+
+𓎛 𓏏 𓂋 | chariotry, horses | ḥtr | chariot; Reiter "rider"; PIE *ret- "to run"; Lat. currus; ἅρμ hárma
 
 𒄊𒀯 suhub2 Hufe hoof @ [[horse]]  
 

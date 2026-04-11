@@ -126,6 +126,7 @@ also see wanderwort
 
 # Egyptian words in Hebrew
 𓎛 𓃀 𓋴 𓋳 •hrbs > halbis yalbis להלביש lehalbish يلبس "clothe"  
+𓎛 𓈖 𓇋 𓇋 𓏏 𓄢 | spear | חֲנִית khanít κοντάριον kontárion 
 𓅓 𓂠 𓈗 | waters | מים maim  
 𓋴 𓐪 𓂧 𓀀 | sail | שייט shiyét שַׁיָּט shayat שיט shait'  
 𓈙 𓈖 𓆓 𓏏 | Nile acacia tree | šanṭu سَنْط sanṭ •shindta > שטא שִׁטָּה shittah acacia < tasent @ Berber  

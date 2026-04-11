@@ -1,4 +1,4 @@
-care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]  
+care 𐌺𐌰𐍂𐌰 cura see [[KUR]] accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]  
 
 [[𓄣]] coeur core ⇔ [[guard]]  
 [[𓄣]] 𒊩𒅗  mi₂dug₄ [[mind]]  
@@ -7,6 +7,7 @@ care 𐌺𐌰𐍂𐌰 cura accurate 𓂝 𓈎 𓄿 𓂭 𓂭 𓏜 [[right]]
 [[𓐍]] 𓂋  care(of) [[preposition] :  with, near, under (a king), speak (to), by (of agent)  
 [[𓏌]] 𓏤 'o'  (masc. pl.) of, belonging to  ⇔ [[𓂋]] care  
 [[𓌨]] ground cêr  
+[[𓉯]] shrine 𓎡 𓄿 𓂋 𓉯 | shrine | #kꜣr  Lat. cārīna "keel/shrine"; < √KUR PIE *ḱer-* "to shelter"; shrine < Lat. scrīnium 
 
 𓐍 𓇋 𓇋 𓀔 gyerek chired [[child]] ⇔ [[care]] chérie  
 

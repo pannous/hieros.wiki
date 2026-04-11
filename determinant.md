@@ -116,3 +116,4 @@ The extra '𓃀 𓏏' could also be a specific 'kind' of east wind, could belong
 𓃀 𓅱 𓄤 𓆑 𓂋 | good , goodness | beneficiar
 𓃀 𓅱 𓄤 𓆑 𓂋 | good , goodness | beauty-faire beautifier 
 
+𓎛 𓈖 𓇋 𓇋 𓏏 𓄢 | spear | חֲנִית khanít κοντάριον kontárion 
