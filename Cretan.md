@@ -12,11 +12,13 @@ Signs look markedly different with font Aegean, see abc/Cretan.html
 
 ≠ Linear CH Cretan Hieroglyphs (this) ≠≈
 
+≠ [[Phaistos]] Crete, Greece, possibly from the middle or late Minoan Bronze Age (second millennium BC)
+
 ≠ Linear CY [[Cypro-Minoan]] 1550 – 1050 BC ≠
 
 ≠ [[Cypriotic]] syllabary 11th to the 4th centuries BCE
 
-≠ [[phaistos]]
+
 
 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢   󳺶 󳺷 󳺸 󳺹  
 Unsorted:  

@@ -1,4 +1,4 @@
-# NINDA 𒉒  
+# NINDA 𒉒
 
 𒉒   NINDA2  
 𒉓   NINDA2×AN  
@@ -16,5 +16,7 @@
 𒉟   NINDA2×UŠ  
 𒎑   NINDA2×BAL  
 𒎒   NINDA2×GI  
+𒔪 NINDA2 TIMES U
+𒔫  NINDA2 TIMES U*2*
 
 𒉒·𒄩 ≈ 𒀏 NINIVE  

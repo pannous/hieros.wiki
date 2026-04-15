@@ -2,6 +2,8 @@ SYM/SYN/CON/…/JOIN megaroot [[cluster]] represented in Egyptian as 𓎛𓈖�
 𓎆 ≈ Ո ≈ 𐏓 decim ≈ cum com "with"  
 𓎆 ≈ Ո ≈ 𐏓 ten tóng 同 > con "with"  
 
+ù 𒌋 ≈ , comma 𒅇  [[com]]
+
 [[𓌢]]𓈖𓏮 [[kin]] ⇔ 𓊃 𓈖 𓆑 𓅱 [𓂐](𓂐) sangue (blood) 血 xuèn  
 [[𓌢]]𓈖𓏮 ⲥⲛⲁⲩ = two 2 ⇔ ⲥⲛⲁⲩϩ ↔ ⲥⲱⲛϩ bind 𓊃  
 [[𓄥]] scam 𓋴 𓌳 𓄿 𓅓 𓂻 𓀀 unite, join  

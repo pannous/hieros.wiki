@@ -214,3 +214,5 @@ lauk ɔlɔ "fish" ⇔ oil œil
 0x124EE 	 𒓮 	 CUNEIFORM SIGN LAK-384
 0x124EF 	 𒓯 	 CUNEIFORM SIGN LAK-390
 0x124F0 	 𒓰 	 CUNEIFORM SIGN LAK-441
+
+𒇱 LAHSHU Lachs fish ≈ (sea) snake

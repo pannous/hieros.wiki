@@ -58,3 +58,7 @@ de lape تعلب taʿlab תעלא taʿlā ([[fox]])[[tail]]
 
 𓌸 𓂋 𓂋 𓇋 𓇋 𓏏 𓆊 κροκόδειλος makrokrodeir मकर makara™  𓂧𓂋𓄛 > θήρ tier ga.great tail 𓄢
 
+
+
+# fin ≈ w
+𒈲  ≈ 𒁍𒍦𒌋  evä  թև tʻew tail

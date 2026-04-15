@@ -1,6 +1,7 @@
 Cypro-Minoan ≈ 1550–1050 BC undeCyphered (UTF since 2021)  
 ≠ [[Anatolian]] Hieroglyphs ≠  
 ≠ Linear CH [[Cretan]] Hieroglyphs  2100–1600 BC ≠
+≠ [[Phaistos]] Crete, Greece, possibly from the middle or late Minoan Bronze Age (second millennium BC)
 ≠ Linear CY [[Cypro-Minoan]] 1550 – 1050 BC (THIS!)
 ≠ Cypriot syllabary 11th to the 4th centuries BCE
 

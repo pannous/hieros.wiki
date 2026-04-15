@@ -4,17 +4,27 @@ Kish tablet 3500 BC
 
 The development of scripts is closely linked with the "secondary products" revolution: wool, clothing, metals, honey, bread, oil, beer, textiles, garments, rope, mats, carpets, furniture, jewelry, tools, perfume—all of these things and many more needed to be accounted for. The number of types of tokens in use ballooned to 250 by 3300 BCE and over a thousand after 3000 BCE, followed by a reform in which many complicated signs where abandoned.  
 
-The first system simplified into a [[syllabary]] of about 200 core signs used for writing Sumerian 
+The first system simplified into a [[syllabary]] of about 200 core signs used for writing [[Sumerian]] 
 later 120 in [[Anatolian]]
 this was further simplified into very systematic almost pure syllabaries of 60, 72 and 77 signs (12·5 + 12 + 5) in [[Linear-B]] and [[Elamite]]. 
 Possibly related to named [[zodiac]]s [[month]]s [[decan]]s or [[hour]]s of 60 minutes.
 Just like with our modern alphabet ther've always been extra signs outside of the core for numbers, word markers etc.
 [Geez](Halaham) [[Indus]] and Brahmi scripts simplified the 60+ syllable approach even further by using 'alphabetic' syllabaries, that is each syllable is composed of a reusable consonant sign plus a vowel ligature, giving the appearance of a continuum.
 
+List of Syllabaries :
+[[Sumerian]] 
+[[Elamite]]
+Linear-A see [[Linear-B]] Mycenean
+[[Anatolian]] Hieroglyphs ≠  
+[[Phaistos]] Crete, Greece, possibly from the middle or late Minoan Bronze Age (second millennium BC)
+Linear CH [[Cretan]] Hieroglyphs ≠  
+Linear CY [[Cypro-Minoan]] 1550 – 1050 BC ≠ 
+[[Cypriotic]] 9th BC - 300 BC 
+
 While these developments were ongoing in Mesopotamia and the Indus valley, and are still in use today, in Egypt a different approach was taken, that of a true alphabetic script.  Possibly related to 36 [[decan]]s or named days of a [[month]]: 30 [[28]] 27.
 In fact the 35(+ø) Brahmi core signs are suspiciously close to the 36 decans which were prominent at that time.
 
-The earliest attested ordering of signs are [[Halaham]] and [[Abjad]]s.  
+The earliest attested ordering of alphabetic signs are [[Halaham]] and [[Abjad]]s.  
 We follow Gardingers and Schneiders view that these likely have deep origins in at least the Middle Kingdom if not early Pharaonic times.  
 
 Most [alphabets of the world](https://github.com/pannous/hieros/tree/master/abc) are ultimately derived from the Egyptian syllable-extended alphabet and/or the pure [[Ugaritic]] alphabet of 1400BC.  
