@@ -16,7 +16,7 @@ i-301-wa-ja/e | ʰau-...                  jaᵘ-di-ki-to                       i
 𐀯 si 𐀬 ru 𐀳 te 		 𐀲 ta 𐀙 naᵗ 𐀨 ra      𐀳 te 𐀴 ti nu𐀝       /  𐀴 ti 𐀙 na 𐀬 ru 𐀁 ʰe  
 𐇖 ti 𐇡 ru 𐇲 te    		 𐇖 ti 𐇼 na 𐇖𐇽 tri         𐇖 ti 𐇦 𐇡 𐇧  =>     /   𐇖 ti 𐇦 na 𐇡 ru 𐇧 he   𐇬 𐇳 𐇖 𐇗𐇽 au-ni-ti-noʳ
 
-Firm and Tentative Associations <> 3000 mycenean 2000 minoan syllabic inscriptions
+Firm and Tentative Associations <> 3000 mycenean 2000 [[cypro-minoan]] syllabic inscriptions
 Cretan
 𐇬 󲃼 ˢho/ʰau  𐙄  hog < 𐁂 ˢAU 𐂋  Eber sa₂ [[swine]]  󲏱 󲏲 [[𓃟]]  𓇋 𓊪 𓎛 𓃟 boar 𒋚 SHUBUR / ŠUBUR > εber
 𐇓 𓀏 •s/g/kʳ spartan? 𓋴 𓃀 𓇋 𓀏 spy  𓐍 𓊪 𓊪 𓀏 captive <> crete criminal 𓐍 𓏏 𓆑 𓀀 ἐχθρός ekhthrós  𓋴 𓈎 𓂋 𓐓 𓋹 𓀏
