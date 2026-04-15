@@ -89,6 +89,7 @@ word | meaning | preserved variants
 𓐍 𓋴 𓍙 𓆑 | opponent | خَصْم ḵaṣm ⇔ chasm +++  
 𓊃 𓂓 | plow, till | skꜣ | Ar. سَكَّ sakka "to plow/strike"; Lat. sulcus "furrow"; PIE *selk-* "to pull, draw"; sulky 
 𓋴 𓂝 𓄿 | make great, magnify | #sꜥꜣ | Ar. سَعَى saʿā "to strive (for greatness)"; שָׂגָא śāgā "to grow, be great" 
+𓏏 𓍯 𓄿 𓀁 | claim | ṯꜣ | Arab. دَعْوَى daʕwā "claim, lawsuit"; दावा dāvā "claim"; Turk. dava
 
 
 Akkadian being a Semitic language, the correspondences are countless:  

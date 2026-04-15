@@ -228,3 +228,6 @@ Hopeless endevour. The only thing pretty certain is that these words have seemin
 ⲣⲉϥⲑⲓϧⲓ   m. drunkard < ⲑⲓϧⲓ 𓏏 𓐍 𓏌 𓀜 | be drunk | dösig be'takelt ↔ tequilla ↔ torkeln sick thick
 ⲣⲉϥⲙⲗⲁϧ   m. fighter < ⲙⲗⲁϧ , ⲉⲙⲗⲁϧ      fight,quarrel  <> maloch? malik?
 ⲣⲉϥⲙⲉⲛⲕ-   n. maker < ⲙⲁⲛⲕ ⲡ.ⲥ.ⲭ make
+
+𓏏 𓍃 𓅓 | complete, everything | tm | Fr. tout "all, everything"; Lat. tōtus "whole"; PIE *tewt-* "people"
+𓏏 𓍃 𓅓 𓅱 𓀀 𓏥 𓁐 | totality, everyone | tm | Fr. tout le monde "everyone"; Lat. tōtālitās

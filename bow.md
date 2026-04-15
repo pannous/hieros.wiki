@@ -12,6 +12,8 @@
 [[𒌁]] tir 	"bow" ⇔ 𓌕 [[𒋾]] TIʳ تیر tîr তীর tīr "arrow" 𓉻 [[arc]]  
 [[𒌁]] tir ≈ tilpanu 𒌀𒉺𒉡 til-pa-nu “bow” [[𒉼]] PAN  
 
+𒄃 GIB चाप cāpaʷ "bow"  
+
 
 [[𒉼]] PAN	in tilPanu 𒌀𒉺𒉡 til-pa-nu “bow” < ⲫⲓϯ phoi™ 𓌔 𓏏 𓏤 𓆱  
 𓌔 𓏏 𓏤 𓆱  τόξον Tocharian  

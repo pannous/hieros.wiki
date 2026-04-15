@@ -1,6 +1,7 @@
 [𓀟](𓀟) run revîn  
 
-𓂾 ⲣⲁⲧ	 reez "knee" ⇔ רָץ rats ratz ruith@Gaelic rasen wetzen race "run" rest?  
+𓂾 ⲣⲁⲧ	 reez "knee" ⇔ רָץ rats ratz ruith@Gaelic rasen wetzen race "run"  रान rān  rest?  
+
 
 𓋴 𓐍 𓏏 𓏮 𓂻 | run | skriet@LAT Lauf-Schritt  scourt/escort courant scout correr  
 

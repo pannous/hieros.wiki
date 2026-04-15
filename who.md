@@ -19,6 +19,11 @@ who ⇔ 𓅮 𓅯 of what [[article]]
 
 װאָס wos which @ yiddish
 
+The Who?
+
+𓏏 𓊪 𓏮 𓆵 𓀁 | who?, what? | #tp  τί tí "what?" τῐ́ς tĭ́s, “what” <> Lat. quis; PIE *kʷi-* "who, what"
+
+
 𒀀𒁀 a'ba ≈ a'pu 𓇋 𓊪 𓅱 a'who 𒀀𒁀𒀀 a-ba-a abâ [[ergative]]  
 𒀀𒁀 of father 𓆑  
 

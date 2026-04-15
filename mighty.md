@@ -1,5 +1,7 @@
 𓌂 𓀭 | mighty one, Power |  
 
+𓏠 𓈖 𓐍 𓍊 𓏛 | potent, excellent | mnḫ manig mächtig "mighty"; PIE *magʰ-* "to be able"; might
+
 𒈮 Keil 𒆗 kal kala kalag "mighty" [[Kraft]]  
 
 𒈮 MUG might ≈ 𓍊 mönktum 'potence'  

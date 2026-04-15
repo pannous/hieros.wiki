@@ -9,6 +9,9 @@
 [[𓎟]] ⲟⲩⲟϫ ↔ ⲟⲩϫⲁⲓ  	to be whole <> one
 𓏏𓎟 ⲧⲟⲩϫⲟ , ⲧⲟⲩϫⲉ	#toujo	 	make whole, save
 
+𓏏 𓍃 𓅓 | complete, everything | tm | Fr. tout "all, everything"; Lat. tōtus "whole"; PIE *tewt-* "people"
+𓏏 𓍃 𓅓 𓅱 𓀀 𓏥 𓁐 | totality, everyone | tm | Fr. tout le monde "everyone"; Lat. tōtālitās
+
 ☽☽ duo 多	 duō  => tout total 
 
 𒆕 DÙ ≈ 𓎟 tout tous todos total all #kali  

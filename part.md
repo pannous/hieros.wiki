@@ -36,6 +36,9 @@ IE *part-* 'to divide' > separate ⇔ [[break]]
 
 ⲫⲁⲧⲥⲓ , ⲡⲁⲧⲥⲓ 	 	f. thing divided, split off, plank  
 
+# Tor ≈ Teil <> port ≈ part
+𓇋 𓃀 𓃙 𓉐 | refuge, shelter | υπόθαλψη ypóthalpsi Abteil 
+
 𜐻 p₂ Φ phι 𔗬 wi 𓊪|𓊪 φ ψ 𜑹	𜑾 𜑿 𜎮 𜒔  
 
 𓅬 הpūr hipūr 𒄭𒁍𒌨 𒅁𒁍𒌨	 hi-pu-ur; ip-pu-ur	"goose"  

@@ -117,3 +117,11 @@ The extra '𓃀 𓏏' could also be a specific 'kind' of east wind, could belong
 𓃀 𓅱 𓄤 𓆑 𓂋 | good , goodness | beauty-faire beautifier 
 
 𓎛 𓈖 𓇋 𓇋 𓏏 𓄢 | spear | חֲנִית khanít κοντάριον kontárion 
+
+# Exchangable
+𓏠 𓈖 𓆑 𓄿 𓏏 𓀀 𓏥 | trained soldiers, assult troops, infantry, soldiers | 
+𓏠 𓈖 𓆑 𓄿 𓏏 𓀎 𓏪 | trained soldiers, assult troops, infantry, soldiery | 
+𓏠 𓈖 𓆑 𓇋 𓇋 𓏏 𓀘 𓏪 | trained soldiers, assult troops, infantry, soldiers | 
+𓏠 𓈖 𓆑 𓇋 𓏏 𓇋 𓀎 𓏪 | trained soldiers, assult troops, infantry, soldiers | 
+𓏠 𓈖 𓆑 𓏏 𓀀 𓏪 | trained soldiers, assault troops, infantry, soldiery | 
+𓏠 𓈖 𓆑 𓏏 𓀙 𓏪 | trained soldiers, assault troops, infantry, soldiery | 

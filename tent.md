@@ -2,6 +2,10 @@ surprisingly diversive words : old roots, not [[wanderword]]
 
 𓎓 𓏏 𓉐 | byre | ⇔ tent 𓎆  
 
+𓊡 𓏲 #ṯꜣwᵒⁿ 
+
+𓎛 𓏏 𓍔 | sail, awning | ḥtꜣt | Lat. ה tenda "tent/awning"; It. tenda; tent; PIE *ten-* "to stretch"; τnt ténta
+
 𓄚 𓈖 𓋳 "tent"  
 
 𓄚 𓈖 𓋳 σκανά skaná σκηνή skēnḗ σκηνή skiní ⇔ [[skin]]s  

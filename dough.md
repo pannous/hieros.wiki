@@ -8,13 +8,15 @@
 𓂧 𓈎 𓌽 | flour, powder |  
 𓂧 𓈎 𓂷 𓈓 | flour, powder |  
 
-𐀀𐀵𐀡𐀦 	a-to-po-qo	αρτοπόπος (>αρτοποιός) baker  
+𒉌𒌅 	dik-tu dough  
 
 𒂃 duh 𓏏𓏏 dough 𓏏𓏏 bran™ 𒈭𒄷 dah-hu  
 
-𒉌𒌅 	dik-tu dough  
+𒂁 Dugh ≈ Duš ≈ Tasse 𓎡  a unit of liquid capacity
 
-𓆼 𓄿 𓆓 𓈒 𓈒 | dough | Teig (1000)  
+𐀀𐀵𐀡𐀦 	a-to-po-qo	αρτοπόπος (>αρτοποιός) baker  
+
+𓆼 𓄿 𓆓 𓈒 𓈒 | dough | Teigˢᵒⁿ (1000)  
 𓆼 𓄿 𓆓 𓈒 𓈒 | dough | це́ста cjésta чуста čusta  
 𓈙 𓇋 𓆓 𓏏 𓈓 | dough | śěsto σταῖς staîs těsto Teig 生面团 shēngmiàntuán  
 

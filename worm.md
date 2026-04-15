@@ -14,6 +14,8 @@
 
 strong PIE wanderword see [[KUR]]  
 
+𒄃 GEʳ Gewürm •worm in 𒃻𒄃 vermin
+
 𓎡 𓄿 𓂓 𓏤 𓆙 | worm | *kŕ̥miš* (Gewürms wrong plural) 𐍅𐌰𐌿𐍂𐌼𐍃 “worm”s  
 𓎡 𓄿 𓂓 𓏤 𓆙 | worm | •kaika ճիճու čiču "worm"
 𓎡 𓄿 𓂓 𓏤 𓆙 | worm | KAR™ qurd キキㇼ ҡорт qort kikir krimb ትል təl +++  

@@ -20,6 +20,18 @@ goni "blood" @ Zazaki
 𒊩𒆳 GEME₂ γᾰμος gamos ⲍⲁⲙⲟⲥ جنجۍ ǰanǰə́y bride@groom  
 𒊩𒆳;𒄄𒅔	geme₂;gi₄in	geme gymne gini "female worker"	⇔ 𒌉𒁹 genna young  
 
+# kin ≈ family
+𐌺𐌿𐌽𐌹 kuni
+𒁶𒌈 /kimtu/
+𒅎𒊑𒀀 Family [[home]] 𒅎 ᵡIMᶥ   հողմ hołm քամի kʻami Armenian "wind"  𒅎 IM ≈ umndeni [[dom]]
+ખાનદાન n khāndān
+ਖ਼ਾਨਦਾਨ xāndān
+gēns
+ģimene <> ecumene
+
+# sym
+አዝማድ zämäd ʾäzmad as'ⲙⲉⲧⲓⲱⲧ  
+saime  šeima šeimyna семья śemʹja 家庭 jiātíng
 
 𓀊 𓀀 𓁐 𓏥		associates, family  
 

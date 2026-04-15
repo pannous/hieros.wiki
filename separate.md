@@ -10,6 +10,12 @@
 [[𓄏]] [[𓄋]] 𓈎 𓋴 𓌟  𒉺𒅁𒌓𒌅  sap-par-tu  point, tip (of horn)  
 [[𓍉]] 𓊪 𓏏 𓄹 𓏥 separate specialities 𓋴 𓍿 𓊪 𓏏 𓍉 𓄗 𓄯 𓏥  
 
+# part ≈ port <> Tor ≈ Teil
+𓇋 𓃀 𓃙 𓉐 | refuge, shelter | υπόθαλψη ypóthalpsi Abteil 
+𓋴 𓃀 𓇼 𓄿 𓉐 | door | separate gab 
+𓋴 𓃀 𓇼 𓄿 𓉐 | door | ⲥⲃⲉ çêber spare Sparung ишек işek пчъэ pĉɛ  
+𓋴 𓃀 𓇼 𓄿 𓉐 | door | Späh Spicker sparta Spalt spartier portal?  
+
 𓈙 𓂝 𓏏 𓈎 𓍜 spatula spatha σπάθη spáthē “any broad blade” espatlla espiñela skina shin espalda “back”  
 
 𓈖 𓊃 𓊪 𓊗 | together, at once | unseparated unison π… insimul unisamban 𐍃𐌰𐌼𐌰𐌽𐌰 uni-tuhuupe  

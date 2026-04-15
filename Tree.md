@@ -33,6 +33,8 @@
 𓆱 𓏏 𓏤 “tree”  (in Sinuhe)  
 𓆱 𓏏 𓏤 tarke ترکه “twig”  
 
+𓏏 𓂋 𓇋 𓆴 𓆰 | reed | tree + reed (cognate cluster); PIE *dóru "tree, wood"; δόρυ dóru "wood"
+
 𓅡 𓈎 𓆭 | tree, moringa arabica | 𐌱𐌰𐌲𐌼𐍃 Borkum Birke birch ⇔ [[book]]  
 𓃀 𓅡 𓄿 𓈎 𓆭 | tree, olive tree | 𐌱𐌰𐌲𐌼𐍃 Borkum Birke birch  
 
@@ -66,7 +68,7 @@
 𓋴𓆭 ssəžžāŧ < taddagt ?  
 𓋴𓆭 asklu < axlijj ?  
 
-# Tree  
+# Tree
 𒌁 TIR/TER tree(s)  
 𓆭 Tree TR/DR persian R1b branch, but also δένδρον  
 𓋴𓆭 hašduir (hittite) > ost(Armenian) Ast(german)  
@@ -114,7 +116,7 @@ TR/DR persian R1b branch
 2. ニ bi > birch 𐌱𐌰𐌲𐌼𐍃 bagms Baum pemë plum pa'm palm bishiyā̀ Busch bush पेड़ peṛ pear ⇔ [[fruit]] peach persea tree  
 3 tree three terek@[[track]] (Tatar!) дирахт درخت daraxt > रूख rūkh, Rute  
 
-# ⲃⲱ bush birch Borkum 𐌱𐌰𐌲𐌼𐍃 Baum  
+# ⲃⲱ bush birch Borkum 𐌱𐌰𐌲𐌼𐍃 Baum
 ⲃⲱ ⲛ'ϫⲱⲓⲧ [[olive]] tree  
 
 𒄑 [[bu]]IS 𓃀 𓍢 𓇩 𓋴 𓆭  
@@ -122,7 +124,7 @@ TR/DR persian R1b branch
 
 迫 praːɡ "press" > 木白	 cypress 柏 bǎi bò	 BAUM BOREAL birch  
 
-# bow  
+# bow
 𒋡𒄠𒌉	qa-am-ban	弓 keng @ bowm@Baum < 𐌱𐌰𐌲𐌼 Bauğm Bogen ☑  qumerang 弓 ken keng gōng  
 
 from locative:  
@@ -162,7 +164,7 @@ Mongolian: мод mod > wood 木的
 𒊬𒁀𒌅 |poplar|	sar-ba-tu sarbatu سپیدار sepidâr √white +++  
 𒅋𒁖𒆪   ˢᵖil-dak-ku   shpel derek  
 
-# mes  
+# mes
 𓆭 мас (Tung.) “tree” 木	mù	mushù 树 meččä metsä “forest” mˈic-a mið @ Omotic  
 𓆭 мӯрр (mūrr) “tree” 木	mù ⇔ mhyrre muorra  
 

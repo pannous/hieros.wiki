@@ -14,6 +14,8 @@
 𓋴 𓏠 𓈖  ϣⲙⲟⲩⲛ | eight | 8 sni/sec-min 2*4* fingers : 𔑁 @ hands 𔔷 𔑑  
 𔖻 miⁿ @manu 𔑁 4 fingers vs 𔑂 5 fingers 𐌌𐌀𐌗 @ Etruscan  
 
+𓏠 𓈖 𓏏 𓂾 | thigh |  मांडी māṇḍī "thigh"  μηρός mērós "thigh" <> 𓋳
+
 𐤉 mein ≈ I in 𐤔𐤋𐤉 syn-I / sillī "my"  
 
 𓂣 𓏤 | forearm | #mḥ •maḥi ⲙⲁϩⲓ mahi ⇔ [[manu]]  
@@ -183,3 +185,5 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[main]] ≈ firm-back ⇔ 𓋴 𓏠 𓈖 𓏌 𓍖 𓏥 / 𓈖 | support :  
 𓂋 𓏠 𓈖 𓂢 | shoulder | rgmn [[rück]] [[manu]] Cushitic -man- “strong” ’omen “support” ☑  
 μένος (ménos) “strength, force.”  men-, “to think, be strong”  
+
+𓂧 𓏇 | harbor, harbour | manu => مِينَاء ᵟmīnāʔ λιμήν limḗn λιμάνι limáni лиман liman lemon  𓏇  	נָמֵל namél

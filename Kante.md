@@ -35,7 +35,7 @@ HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त h
 𒂠 ḫun ⋍ [[𓃹]] [[sein]]  
 
 
-# Hand Kante  
+# Hand Kante
 𓆓 𓈖 𓎛 𓆃 ⲧⲉⲛϩ тамэ tāmă janāḥ дамэ dāmă ডানা ḍana djanat جَنَاح  
 𓂧 𓈖 𓎛 𓆃  kənf ክንፍ  (wing) ganat كَنَف kanaf қанат kanat כָּנָף kanáf 𐎋𐎐𐎔 ⇔  
 
@@ -43,3 +43,5 @@ HAND 汉汗 < KANTE > 𒋗 qātu > يَد yad ⇔ হাত hat < हस्त h
 𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ʰañida ≈ agida 𒀉𒁍𒁕  A-gid₂da !  
 𓎛 𓈖 𓇋 𓇋 𓏏 | spear | חֲנִית khanít κοντάριον kontárion tir 𒋾 ++  
 𓎛 𓈖 𓇋 𓇋 𓏏 | spear | ה חֲנִית ḫe khanít > 𐀁𐀐𐀯    ʰe-keⁿsi έγχενσι  
+
+𓐍 𓆑 𓄿 𓄿 𓏏 𓏛 𓏥 | river bank | ḫfꜣꜣt | Latvian krasts "bank"; Lithuanian krantas; Kante "edge"; PIE *krem"edge" "

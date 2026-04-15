@@ -16,6 +16,8 @@
 
 𒄑𒀉𒃸 ĝeš'a₂kar₂ = 𒉬 akar "gear"  
 
+𓐍 𓊪 𓈙 | battle | Turk. kapak <> ḫpš Kerb-beil "notched axe"; Baltic kirvis "axe"; 
+
 [[𒆕]] KAK ≈ Krieg in 𒄑𒆕 Kriegsgerät [[weapon]] 𒅗𒀝𒆕 #kakku цирхъ cirq [[guerre]]  
 
 𒈓	gigam ≈ Krieg "conflict, war" #ippīru	inbir  

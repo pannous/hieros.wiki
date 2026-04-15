@@ -3,6 +3,8 @@
 ⲟⲩⲛ ⲟⲩⲟⲛ     there is one  
 ⲙⲙⲟⲛ ⲟⲩⲟⲛ    there is none  
 
+𓏠 𓈖 𓏛 𓀀 | someone, so-and-so | man "one"; man; PIE *man-* "man, person"
+
 [[𓎟]] ⲟⲩⲟϫ ↔ ⲟⲩϫⲁⲓ  	to be whole <> one
 
 𓅱 𓂝 𓌡  wꜥ•  wāḥid

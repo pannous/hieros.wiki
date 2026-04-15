@@ -7,6 +7,8 @@
 𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 | recognize, perceive, know, be aware of |  
 𓋴 𓐟 𓄿 𓇋 𓋷 𓀁 | perception, knowledge | sapĕre < superception?  
 
+𓂝 𓏏 𓉐 𓋴 𓃀 𓇼 𓄿 𓀜 | school, school-house | ⲁⲛⲥⲏⲃⲉ ansēbe ⲁⲛⲍⲏⲃ (anzēb √sophie (art- haute- beith- orchard an  )
+
 # speak
 Ziffern sophie speak spectate separate 𓁹 𓁺 𓁻 𓁼 𓂀
 𓋴 𓃀 𓄿 𓎢 𓇼 | teach, instruct | speak סָפַר sāpar "to count, tell"; Akk. šapāru "to send (a message)"; Ar. سَبَّرَsabbara  
@@ -213,3 +215,7 @@ Descendants
     → Ancient Greek: Τεΐσπης (Teḯspēs), Τίσπης (Tíspēs)
         Late Babylonian: 𒅆𒅖𒉿𒅖 (ši-iš-pi-iš /Šišpiš/)
         Achaemenid Elamite: 𒍢 𒆜𒉿𒆜 (zí-iš-pi-iš /Zišpiš/)
+
+
+𓂝 𓏏 𓉐 𓋴 𓃀 𓇼 𓄿 𓀜 | school, school-house | ⲁⲛⲥⲏⲃⲉ ansēbe √sophie (art- haute- hut- beith- an )
+𓂝 𓏏 𓉐 𓂦 𓂋 𓏏 𓏛 | the Holy Chamber (the celestial Hall of judgement) | 𓂝 𓏏 𓈖 | orchard 

@@ -1,17 +1,37 @@
-[[𓇥]]  
-[[𓎯]]  
+[[𒋄]] ≈ 𒋃 ≈ 𒂷 bisaĝ™ "basket" 𒉺𒅁𒄀 PAˢGIʳ 
+[[𓎯]] Basket ≈ 𓃀 𓅡 𓋴 𓎯 | devour | βιβρώσκω bibrṓskō <> ᵠfressen
+[[𓎯]] Basket ≈ 𓎯 𓏏 𓏏 | (divinity) Bastet | 𓎯 𓏏 𓊖 Bubastis 
+[[𓎯]] Kübel  𓈎 𓃀 𓎛 𓎯 ≈ 
+[[𓇥]]  Korb 𓇥 𓂋 ≈ 𓎛 𓎡 𓏌 𓎯 
+[[𓏋]] [[port]] 𓇋 𓃀 𓂋 𓎯 𓏋 𓏥 ?
+[[𓎅]] mand 𓏠 𓈖 𓇛 𓎅 | basket | 𓇛 nut / net
+[[𓐡]] tânaph™ 𓂧 𓈖 𓇋 𓏏 𓐡 | basket | tânaph™ טנף basket taw-naf > θῖβις thîbis
 [[𒄽]]𒁍 	a basket  𓎯 basket [[PIE]] pisan ~ bizem 
-[[𒂷]] 𒋃 𒋄  bisang bisaĝ bisaĝ₃ bisaĝ₂ bisaĝet "basket"  
+[[𒂷]] 𒋃 𒋄  bisang pisan, pisag̃, bisag̃ /bešeg̃/ bisaĝ bisaĝ₃ bisaĝ₂ bisaĝet "basket, box"  𒂷 ≈ 𒁹·𒆸 𓊪
 [[𒋄]] ≈ 𒋃 ≈ 𒂷 bisaĝ "basket" ᵇfiscus ⇔ fish 𒂷𒄩 bisaĝ  
 [[𒋄]] ≈ 𒋃 ≈ 𒂷 bisan panier pànye κόφινος kóphinos coffin  
-𒉺𒅁𒁍 basket ≈ sabbu sappu in  
-𒄀𒉺𒅁	gi-sab gisab খাচা khasaᵇ kosár case cask кош koš ко́шык m kóšyk ко́шница kóšnica корзи́на korzína [[Korb]]  
+𒉺𒅁𒁍 basket ≈ sabbu sappu in  𒉺𒅁𒄀 PAˢGIʳ basket
+𒄀𒉺𒅁	gi-sab gisab খাচা khasaᵇ kosár case cask кош koš ко́шык m kóšyk ко́шница kóšnica корзи́на korzína Korb  
 𒄀𒉺𒅁	gi-sab 𒄀𒉺𒅁𒁍  gi-sap-pu gisappu gisab  basket  (𒄀 as determinant / bound !  
 𒄀𒉺𒅁	{gi} sab™ سبت sabat səbət < زنبيل zanbīl զամբյուղ zambyuł  
 𒄀 GIʳ 𒄀𒆜 Korb [[basket]] 𒆜 KASᵗ κίστη kístē cista ⇔ կողով koġov	@ [[path]]  
 𒄀 𒄥𒊒 	gi-gur-ruᵇ Korb  𒄀𒄥𒊒 	"a basket"
 
-𓎯 basket pisan ~ bizem 𒁍	> mezem > meze ‘chest, basket; conduit’ #maššû  𒈠𒉺𒅁𒁍 ma-sab-bu mudla
+𓎯 basket pisan ~ bizem 𒁍	
+
+𓈙 𓏏 𓐡 𓋳 | satchel |  <> π.sket basket *bʰask-* bundle <> fascie 𓇪 / 𓋭 𓊃 𓏲 𓂡 <> 𓅷 𓄿 𓂋 𓂘 𓂡 fasten
+
+# mandᶴ
+𓏠 𓈖 𓇛 𓎅 | basket | Dutch: mand ; *mandu* "basket" *menth₂- “to whisk, stir” Compare मन्थन manthana stirrer
+𓏠 𓈖 𓇛 𓆓 𓅓 𓎅 | basket | կողով kołov…net سلة salla
+
+𓐝 𓂠 𓎯 | skirmisher ? | 
+mezem > meze ‘chest, basket; conduit’ #maššû  𒈠𒉺𒅁𒁍 ma-sab-bu mudla
+
+# net
+𓏠 𓈖 𓇛 𓎅 | basket | 
+𓂧 𓈖 𓇋 𓏏 𓐡 | basket | tânaph™ טנף basket taw-naf > θῖβις thîbis
+𓈖 𓎟 𓃀 𓏏 𓍮 | basket | 
 
 # mesh
 𒈠𒉺𒅁𒁍  ma-sab-bu masabbu       (ma as preterminant / bound !  

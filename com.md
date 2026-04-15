@@ -299,3 +299,8 @@ From Proto-Indo-European *key-d-*, a dental extension of the root Proto-Indo-Eur
 
 𓋴 𓏠 𓈖 𓃒 sumun₂ 𒄢 "wild cow"   𓋴 𓅓 𓄿 | wild bull | #smꜣ  Sumer 𒅇𒄢 ⇔ senior  ?
 
+𓎛 𓆰 𓈖 𓎡 𓂠 | make offering | ḥnk | schenken "to give"; PIE *skenk-* "to pour"; skink connect
+
+𓏏 𓍃 𓅓 | complete, everything | tm | Fr. tout "all, everything"; Lat. tōtus "whole"; PIE *tewt-* "people"
+𓏏 𓍃 𓅓 𓅱 𓀀 𓏥 𓁐 | totality, everyone | tm | Fr. tout le monde "everyone"; Lat. tōtālitās
+

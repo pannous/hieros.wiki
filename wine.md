@@ -4,6 +4,8 @@ wine & wool : secondary products revolution 4000BC
 𓃀 𓈖 𓇋 𓏲 𓇜 𓏌 𓏥 | date-wine | Bien > Wein !  
 𓃀 𓇜 𓈖 | sweet, pleasant | bien / bon / bene @ Bienen bee 𓆤 ⇔ honey  
 
+# mead, methyl, medicine
+𓏇 𓇋 𓇋 𓏏 𓏌 𓏥 | a drink | #myt μέθυ méthu "wine" PIE *médʰu "mead, honey wine"; OE medu; mádhu "honey"
 
 𐀸-𐀋-𐀸	we-je-we	υἱήν vinve	vines •description of plant or tree probably 'vine-shoots' ⇔ υἱήν τὴν ἄμπελον  
 𐀺-𐀙-𐀯	wo-na-si	vine…	•'in the vineyards'? ⇔ οἰνἀδες ἀμπελὠδεις τόποι dative-locative plural  

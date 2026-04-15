@@ -2,6 +2,8 @@
 
 𒄭 dub₃ dobroć доброта "good" 👌  𒄭 DUG3 дика dika "good"  
 
+𓏏 𓀜 | good, profitable | טוֹב tov "good"; Akk. ṭābu "good, sweet"
+
 𓊵 𓏏 𓊪 太平 tàipíng 泰平 tàipíng тайбан tajban тайван taivan peace  √top [[good]]  
 
 𐤈 ≈ +𒄭 ≈ [[𓄤]] ṭab "good" @ Sinaitic  

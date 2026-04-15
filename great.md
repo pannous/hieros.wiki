@@ -94,3 +94,5 @@ abigal  [FUNCTIONARY]  𒀀𒁉𒃲;𒀀𒉈𒀀𒃲;𒀀𒁉𒅅;𒀉𒁉𒅅  
 
 𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | m hotep nfr wrt
 𓅓 𓊵 𓏏 𓊪 𓄤 𓆑 𓂋 𓅨 𓂋 𓏏 | in very good peace (a greeting) | im ה'top ᶴøn'fair gvreat > greet [[top]]
+
+𓐍 𓂝 𓈍 | rise (of sun) | PIE *gʰer-* "to shine" χρώμα khrṓma "color" (shining) great

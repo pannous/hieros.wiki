@@ -19,7 +19,7 @@
 [[𒆟]] kirid cross  
 [[𒆟]] GIR₁₁  
 [[𒆜]] KASKAL כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  
-[[𒄃]] GI16  "cross" gilim  
+[[𒄃]] GI16 GEʳ car cross, to cross, lie cross, across  gilim  
 [[𓐩]]  
 [[𓊮]] kiln  
 

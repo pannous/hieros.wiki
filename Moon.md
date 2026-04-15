@@ -258,3 +258,5 @@ sîn ≈ scend in 𒇯𒁺 ed₃ 𒌗𒁺 ascend ➙ crescend descend
 Moon God Almaqah Almuqh @ Yemen  ⇔ mich :  
 𓀭 | (suffix prn.) I,me,my | IA mine mon ≈ amon  
 𓀭 | moon god | Yah / Amun!  
+
+𓏇 𓈖 𓇳 | today | min | Morgen > Moin "morning greeting"; Fr. maintenant "now"; Lat. mane "morning" 明

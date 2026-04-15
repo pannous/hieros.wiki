@@ -1,6 +1,8 @@
 𓏠 ⲙⲏϣ Menge  
 𓏠 [Numbers](Numbers) have a strong [𓏶](𓏶) M/N/BR component  
+𓏠 𓈖 𓐍 𓍊 𓏛 | potent, excellent | mnḫ manig mächtig "mighty"; PIE *magʰ-* "to be able"; might
 𓏠 𓈖 𓃒  
+
 
 manûm	/maˈnuːm/ "count" 𓂧 𓂩 𓂪 𓃆 𓂬 
 

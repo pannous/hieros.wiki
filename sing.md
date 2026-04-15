@@ -1,4 +1,4 @@
-Strong [[PIE]] root: Indo Europeans sang ritual praises towards the sun (gen)!  
+Strong [[PIE]] root: Indo Europeans sang ritual praises towards the sun (gen)!  [[song]]
 
 𓐍 𓈖 𓏏 𓏪 chanteuses (female musicians) Chantesse ⇔ Kantate  
 

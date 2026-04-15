@@ -12,6 +12,9 @@
 𒀀𒉿𒀀𒀜 mu-wa-a-at mot  
 𒀀𒉿𒀀𒀜 command  
 
+𒌋𒁵𒉈𒂁𒆪 	u-mun-ne-duk-ku
+𒌋𒁵𒉈𒂁𒆪 	letter
+
 mot < mond "say, tell!" ⇔ ment 𓄣 mind  
 𒀀 𒆳 ᵠamat pheme™  
 𒀀𒆳 amat a mot a word [[𒆳]]  < mount "tell"  

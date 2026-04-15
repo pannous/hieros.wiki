@@ -10,6 +10,7 @@
 𓐍 𓅜 𓏏 𓏥 | what is good, profitable, useful |अच्छा acchā  agade ⲁⲅⲁⲑⲟⲥ agathos  
 𓅜 𓐍 𓏏 𓏥 | what is good, profitable, useful | great  > GUT  [[aha]]™  
 𓐍 𓈖 𓏛 𓄤 | good | grand ⇔ [[great]] & [[fair]]  
+𓐍 𓏏 𓏛 𓏥 | things, property | ḫt  Gut/Güter "goods"; PIE *gʰedʰ-* "to seize, take"
 
 ⇔ (m)ächtig mighty [[Macht]] [[mega]]  
 

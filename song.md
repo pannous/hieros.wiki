@@ -1,5 +1,9 @@
 See [[sing]] / [[chat]]  
 
+𓐍 𓈖 𓂥 | play music | chant < Lat. cantāre; Fr. chanter; PIE *kan-* "to sing"
+𓐍 𓈖 𓏏 | female musician | ḫnt | Lat. cantāta "cantata"; Fr. chanteuse "female singer"
+
+
 [[𓇗]] sum song  
 
 [[𓍛]] ϩⲟⲛⲧ hontʳ 𓊹 𓍛 •ḥm-ntr 𒂗 ENᵗ ᴴENᵗ •[[hand]] "priest" chant ⇔ song  

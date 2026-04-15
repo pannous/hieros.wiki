@@ -1,3 +1,4 @@
+Tor תרעא tar‘ā դուռ duṙ  দুৱাৰ duar ဒွာရ dwara דשא dasha θύρα thúra
 [[𓉿]] door < Tür < 𐎘𐎙𐎗 ṯġr > שַׁעַר shá'ar Scharnier @ shack  
 [[𓉻]] dart, dort, door! dolmen 大門 대문 daemun だいもん daimon  
 [[𓉐]] portor partier parterre [[𓇾]] Pforte воро́та voróta  
@@ -47,8 +48,6 @@
 ጣራ ṭara > teulada ⇔ [[Teil]]  
 ጣራ ṭara ⇔ կտուր ktur ⇔ кры́ша krýša  
 
-
-
 Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)  
 
 [[𓉐]] [[ⲣ]]ⲟ •ports vs  
@@ -58,10 +57,12 @@ Coptic: ⲣⲟ (ro), ⲥⲃⲉ (sbe)
 𓂝 𓂋 𓂋 𓅱 𓏏 guard > gate  
 𓅱 𓂸 𓏏 𓉐 path    gateway  
 
-𓋴 𓃀 𓇼 𓄿 𓉐 door : Späh Spicker sparta Spalt spartier portal?  
-𓋴 𓃀 𓇼 𓄿 𓉐 ⲥⲃⲉ gaps / Späh Spicker  
+𓋴 𓃀 𓇼 𓄿 𓉐 | door | [separation](separate)
+𓋴 𓃀 𓇼 𓄿 𓉐 | door | ⲥⲃⲉ çêber spare Sparung ишек işek пчъэ pĉɛ  
+𓋴 𓃀 𓇼 𓄿 𓉐 | door | Späh Spicker sparta Spalt spartier portal?  
 
-
+# Tor ≈ Teil <> port ≈ part
+𓇋 𓃀 𓃙 𓉐 | refuge, shelter | υπόθαλψη ypóthalpsi Abteil 
 
 [[𓉿]] DOOR > уйкэ Proto-Tungusic *ura-* уркэ urkə [[𓉻]] arc  
 

@@ -22,6 +22,7 @@ man / mun = vir / wir ( 1PL plural form of "I") in Chadic German etc
 𒉌𒉌	mu₅ni “man”	𒉌𒉌 i₃-li₂	ilí 𒉌𒉌 ≈ 𒇽 LÚ “man”	 ≈ mãli ≈	#amēlu “man”  
 
 𓏠 𓈖 𓃒 𓀸 ⲙⲁⲛⲉⲥⲱⲟⲩ man@ⲉⲥⲱⲟⲩ "sheep" => shepherd  
+𓏠 𓈖 𓏛 𓀀 | someone, so-and-so | man "one"; man; PIE *man-* "man, person"
 
 𓀀 man ⋍ andro 2nd partner of [[𓊹]] mono  
 𓀀 𓀀 men man@Pers me,my,mein,mine 𒈠𒅕 ma-ir "two" [[dual]] @ Elamite  
@@ -124,8 +125,8 @@ https://maximumeffort.substack.com/p/a-brief-history-of-dik
 -man in Elamite : 𒆧𒆠𒅁𒌋𒌋𒈾  kiš-ki-ip-man-na ⋍ kirvis-man carpenter  
 
 𓀀 man https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/-mn%CC%A5 ⇔ -μᾰ [[ma]]  
-*-mḗn* (< **-mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).  
-*-mō* (< **-mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
+*-mḗn* (< -mens) (e.g. Ancient Greek ποιμήν (poimḗn, “shepherd”)).  
+*-mō* (< -mons) (e.g. Latin sermō, Ancient Greek δαίμων (daímōn), Sanskrit अश्मन् (áśman)).  
 
 𓅖 𓇋𓇋 𓅱 𓈗  semen, [[seed]] of [man](min)  ⇔ [[emmer]] 𓅓 𓅓 𓈒 𓈒 𓈒  
 

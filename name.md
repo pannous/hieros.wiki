@@ -117,6 +117,7 @@ Sumero means número
 
 𓇋𓏠𓈖 𓇿𓈖[[𓍯]]𓍘 Amun Tanwty => Tanwetamani royal name orthography  
 
+𓏠 𓈖 𓏛 𓀀 | someone, so-and-so | man "one"; man; PIE *man-* "man, person"
 
 
 # FAME

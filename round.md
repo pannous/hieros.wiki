@@ -1,6 +1,8 @@
-# round < rotundus redondo !  
+# round < rotundus redondo !
 
-𓂋 [[rund]] ⇔ rad [[𓇳]] [[𓐍]] kraḍ  
+𓂋 [[rund]] ⇔ rad [[𓇳]] [[𓐍]] kraḍ [[ge]]rund PIE *ret-* "to turn"; Lat. rotundus; Georgian წრიული c̣riuli
+
+𓐍 𓈖 𓂧 𓌻 | round | ḫnd 
 
 𓂧 𓃀 𓈖 𓂂 𓂻, 𓄲 𓂻, 𓄲 𓈖 𓂻, 𓄷 𓈖 𓂻, 𓄲 𓇉 𓊗 𓏤 𓏤 𓏤 𓏤, 𓐪 𓂧 𓏌 𓂻, 𓐪 𓂧 𓏌 𓏛 round  
 

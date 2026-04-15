@@ -1,6 +1,6 @@
 [𓆇](𓆇) 1 ek egg [[𒅆]] IGI Aug 󳶲 󳶾  ẹyin @ Yoruba, Niger
 [[𒌐]]  2 baida = Eier  
-[[𒉭]]  2 [[beide]] Augen 󵅕  
+[[𒉭]]  2 [[beide]] Augen 󵅕  𒓏
 [[𒉭]]  2 [[beide]] nuts 𒁉𒉌𒌅 	bi-ni-tu “egg“s  
 [[󵁃]] 白 báiᵈᵉ white  
 𓆇 egg > eng 𓐎 INK 𓐏 ⲁⲛⲕⲉⲫⲁⲗⲟⲥ "brain" አንጎል ʾängol  

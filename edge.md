@@ -12,3 +12,4 @@
 
 𓂝 𓆓 𓎙 𓏛 | be safe, become whole  
 
+𓐍 𓆑 𓄿 𓄿 𓏏 𓏛 𓏥 | river bank | ḫfꜣꜣt | Latvian krasts "bank"; Lithuanian krantas; Kante "edge"; PIE *krem"edge" "

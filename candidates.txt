@@ -944,7 +944,6 @@
 𓎛 𓏏 𓂋 | chariotry, horses | ḥtr | chariot; Reiter "rider"; PIE *ret-* "to run"; Lat. currus; ἅρμ hárma
 𓎛 𓍿 𓂋 𓏯 𓃒 𓏪 | yoke (of oxen) | ḥṯr | PIE *yugóm "yoke"; Lat. iugum; yoke; yugá; Slavic ярм jarmó; Ch. 牛niú'è "
 𓎛 𓇳 𓎛 | eternity, forever | ḥḥ | सnatana sanātana "eternal"; Kurd. herherî; PIE *h₂ey-* "lifetime"; Lat. aevum "age"
-✅ checked until here, please move marker
 𓎛 𓏏 𓏏 𓄈 | windpipe, throat | ḥtt | throat; PIE *gʷerh₃-* "to swallow"; Gurgel; Lat. guttur "throat"
 𓎛 𓏏 𓍃 𓂜 | destroy | ḥtm | Lat. exterminare; exterminate; دmmr dammara "to destroy"; Goth. qistjan
 𓎛 𓆰 𓈖 𓏏 𓏛 | occupation, craft | ḥnkt | Kenntnis "knowledge"; cunning; PIE *ǵneh₃-* "to know"; Latcognōscere "
@@ -955,7 +954,7 @@
 𓎛 𓏏 𓍔 | sail, awning | ḥtꜣ | Lat. tenda "tent/awning"; It. tenda; tent; PIE *ten-* "to stretch"; τnt ténta
 𓎛 𓆰 𓈖 𓎡 𓂠 | make offering | ḥnk | schenken "to give"; PIE *skenk-* "to pour"; skink (archaic "to pour")
 𓎛 𓍿 𓍿 𓏏 𓂢 | armpit | ḥṯṯt | Achsel "armpit"; Lat. axilla; μασχάλ maskhálē; PIE *h₂eḱs-* "axis/shoulder"
-𓎛 𓋴 | be cold | ḥs | PIE *ḱel-* "cold"; Lat. gelidus; cool; kalt; ψυχρός psukhrós
+𓎛 𓋴 | be cold | ḥs | PIE *ḱel-* "cold"; Lat. gelidus; cool; kalt; ψυχρός psukhrós <<
 𓎛 𓋴 | sing | ḥs | rehearse; Fr. chanson; singen; PIE *seHk-* "to sing/recite"; Lat. canere "to sing"
 𓍰 𓏏 | measure out, found | wḏ | Lat. mēnsūra "measure"; مؤسس muʾassasa "foundation/institution"; PIE *med-* "tmeasure" "
 
@@ -964,8 +963,8 @@
 𓏇 𓇋 𓅱 𓄛 | cat | miw | onomatopoeia: meow, miau; Chin. 猫 māo; Jpn. ミャー myā; Turk. miyav; universal cat 
 𓏇 𓇋 | like, equal | mi | Heb. שוה shaveh "equal"; Arab. سَوِيّ sawiyy "equal"; Sumer. 𒁲 sá "equal"; Pers. همسان hamsān
 𓏇 𓃀 𓏏 𓌏 | axe | mibt | Akk. pilakku "axe"; Beil "axe"; πέλεκυς pélekus "axe"; PIE *pelh₂-* "broad, flat"
-𓏇 𓇋 𓇋 𓏏 𓏌 𓏥 | a drink | myt | μέθυ méthu "wine"; PIE *médʰu "mead, honey wine"; OE medu; mádhu "honey"
-𓏇 𓈖 𓇳 | today | min | Morgen > Moin "morning greeting"; Fr. maintenant "now"; Lat. mane "morning"
+𓏇 𓇋 𓇋 𓏏 𓏌 𓏥 | a drink | myt | μέθυ méthu "wine" methyl PIE *médʰu "mead, honey wine"; OE medu; mádhu "honey"
+𓏇 𓈖 𓇳 | today | min | Morgen > Moin "morning greeting"; Fr. maintenant "now"; Lat. mane "morning" 明
 𓏇 𓊢 𓏏 𓉐 | tomb | miꜥt | μνῆμα mnêma "tomb, memorial"; PIE *men-* "to think, remember"; Lat. monumentum
 𓏇 𓇋 𓋴 𓏏 𓄹 𓏤 | liver | mist | Milz "spleen"; milt "spleen"; ON milti; PIE *meld-* "soft organ"
 
@@ -998,22 +997,21 @@
 𓏏 𓆑 𓈖 | Tefnut | tfn | Θεοφάνεια Theophaneia "divine appearance"; Tiffany (English name)
 𓏏 𓆑 𓈖 𓅪 𓀀 | orphan | tfn | Arab. يَتِيم yatīm "orphan"; Heb. יָתוֹם yatom; Akk. (w)atmu; ὀρφανός orphanós
 𓏏 𓆑 𓌫 | saw | tf | Zahn "tooth" (saw = toothed tool); saw; PIE *seh₁-* "to cut"
-𓏏 𓇋 𓏏 𓇋 | trample | titi | töten "to kill"; treten "to tread, step"; PIE *der-* "to tread"
+𓏏 𓇋 𓏏 𓇋 | trample | töten "to kill"; treten "to tread, step"; PIE *der-* "to tread"
 𓏏 𓇼 𓄿 𓇳 | dawn, morning | tꜣ | dawn < OE dagung; Tau "dew" (morning moisture); PIE *dʰeh₂-* "to suckle"dawn as nourisher) "
 𓏏 𓈖 𓀘 | old age | tn | Lat. senex "old"; Fr. sénile; PIE *sénos "old" (with t/s shift)
 𓏏 𓈖 𓌙 𓅯 | where? | tn | Span. ¿dónde? "where?"; Lat. unde; PIE *kʷo-* interrogative base
 𓏏 𓈗 | depth | tn | θάλασσα thálassa "sea"; Akk. Tiamat "sea goddess"; Heb. תהום tehom "deep"
 𓏏 𓈖 𓌰 𓅓 𓅱 𓇰 | darkness | tnmw | Lat. tenebrae "darkness"; Fr. ténèbres; Span. tinieblas; PIE *temH-* "dark"
-𓏏 𓈖 𓏌 𓅱 𓏛 𓏥 | number | tnw | Lat. census; Lat. turnus "turn"; PIE *ten-* "to stretch" (counting as extending)
+𓏏 𓈖 𓏌 𓅱 𓏛 𓏥 | numbers | tnw | Lat. census; Lat. turnus "turn"; PIE *ten-* "to stretch" (counting as extending)
 𓏏 𓈙 𓂻 | desist | tš | Lat. dēsistere "to desist"; desist; PIE *steh₂-* "to stand" (with negating prefix)
 𓏏 𓈙 𓏴 𓂡 | split, grind | tš | dash; dreschen "to thresh"; PIE *terh₁-* "to rub, turn"
 𓏏 𓈙 𓏴 𓈅 𓏤 | boundary | tšr | Thurn und Taxis (boundary markers); PIE *ter-* "boundary"
 𓏏 𓉐 | palace, temple | t | Tor "gate"; tower < Lat. turris; τύρρις túrrhis "tower"
 𓏏 𓉐 𓃒 𓏥 | stalled cattle | t | ταῦρος taûros "bull"; Lat. taurus; PIE *tawros "bull" + Lat. bōs "ox"
 𓏏 𓊪 𓂋 𓂊 | breathe | tpr | πνέω pnéō "to breathe"; Lat. spīrāre; atmen; PIE *h₂enh₁-* "to breathe"
-𓏏 𓊪 𓈖 𓈖 𓈒 𓏥 | cumin | tpnn | κύμινον kúminon; Lat. cumīnum; Akk. kamūnu; Heb. כַּמּוֹן kammōn 
 𓏏 𓊪 𓎛 𓏏 𓉐 | cavern | tpḥt | Lat. taberna "tavern, hut"; PIE *treb-* "dwelling" (loose)
-𓏏 𓊪 𓏮 𓆵 𓀁 | who?, what? | tp | τί tí "what?"; Lat. quis; PIE *kʷi-* "who, what"
+𓏏 𓊪 𓏮 𓆵 𓀁 | who?, what? | tp | τί tí "what?" τῐ́ς tĭ́s, “what” <> Lat. quis; PIE *kʷi-* "who, what"
 𓏏 𓊹 | god's father | t nṯr | PIE *ph₂tḗr "father" + *dyew-* "god"; Lat. Theo-pater; deva
 𓏏 𓋁 𓏮 | The East | tꜣbt | ἀνατολή anatolḗ "east, sunrise"; Turk. doğu "east" < doğmak "to be born"
 
@@ -1056,18 +1054,18 @@
 𓏠 𓈖 𓂒 𓂝 | nurse, mentor | mn | Μέντωρ Méntōr; मन्तृ mantṛ "advisor"; Lat. monitor
 𓏠 𓈖 𓆑 𓏏 𓀀 𓏪 | infantry | mnft | Fr. infanterie; Lat. infans "child soldier" (semantic match)
 𓏠 𓈖 𓇋 𓅱 𓏏 𓐪 𓊖 | harbour | mnit | Arab. مِينَاء mīnāʾ "port"; λιμήν limḗn "harbor"; Heb. נָמֵל namél "port"
-𓏠 𓈖 𓇋 𓐪 | die, death | mni | Lat. morī "to die"; Fr. mourir; मरण maraṇa "death"; PIE *mer-* "to die"
 𓏠 𓈖 𓇋 𓐪 𓏝 | moor (ship) | mni | Fr. mouiller "to anchor"; Dutch aanmeren "to moor"; PIE *mori-* "sea"
+𓏠 𓈖 𓇋 𓐪 | die, death | mni | Lat. morī "to die"; Fr. mourir; मरण maraṇa "death"; PIE *mer-* "to die"
 𓏠 𓈖 𓇛 𓎅 | basket | mn | Mand (dialectal "basket"); PIE *mend-* "basket"
 𓏠 𓈖 𓈎 𓃀 𓋺 | fan | mnqb | ἄνεμος ánemos "wind"; Lat. ventilāre "to fan"; PIE *h₂enh₁-* "to breathe"
 𓏠 𓈖 𓈎 𓍼 | come to an end | mnq | Arab. يَنْتَهِي yantahī "to end"; Lat. termināre; PIE *terh₂-* "to cross over, finish"
 𓏠 𓈖 𓈖 𓏌 𓉐 | fortress | mnn | Gemäuer "masonry"; Lat. mūnīre "to fortify"; PIE *mey-* "to fix, build"
 𓏠 𓈖 𓎛 𓈒 𓏥 | wax | mnḥ | Arab. مُوم mūm "wax"; Pers. موم mum; Arm. մո մ mom; मोम mom
 𓏠 𓈖 𓏌 𓍢 | thread | mn | νῆμα nêma "thread"; Lat. nēmen; PIE *sneh₁-* "to spin"; Russ. нить nit'
-𓏠 𓈖 𓏛 𓀀 | someone, so-and | mn | man "one"; man; PIE *man-* "man, person"
-𓏠 𓈖 𓐍 𓍊 𓏛 | potent, excellent | mnḫ | mächtig "mighty"; PIE *magʰ-* "to be able"; might
+𓏠 𓈖 𓏛 𓀀 | someone, so-and-so | mn | man "one"; man; PIE *man-* "man, person"
+𓏠 𓈖 𓐍 𓍊 𓏛 | potent, excellent | mnḫ manig mächtig "mighty"; PIE *magʰ-* "to be able"; might
 𓏠 𓈖 𓏏 𓂾 | thigh | mnt | μηρός mērós "thigh"; Hindi मांडी māṇḍī "thigh"
-𓏠 𓈖 𓏠 𓈖 𓂻 | earthquake, move | mn | μαίανδρος maíandros "meander"; meander
+𓏠 𓈖 𓏠 𓈖 𓂻 | earthquake, move | μαίανδρος maíandros "meander"; 
 
 "# ---* 𓏮 𓏌 sn.nw "companion" ---"
 𓏮 𓏌 𓏛 | companion, equal | snnw | Coptic ϣⲫⲏⲣ šphēr "companion"; Akk. ibru "friend, colleague"
@@ -1093,13 +1091,13 @@
 𓐍 𓃀 𓈖 𓏏 𓏮 𓏴 𓅪 | criminal | ḫbnt | criminal < Lat. crīminālis; Bandit 
 𓐍 𓃀 𓊃 𓅱 𓏏 𓁸 | beard | ḫbswt | Bart "beard" (anagram); Grau-Bart "grey beard"; Thai เครา krao
 𓐍 𓃀 𓏴 𓌸 | reduce, lessen | ḫbs | Catalan rebaixar "to reduce, lower"; PIE *bʰeHg-* "low"
-𓐍 𓅓 𓂝 | seize, grasp | ḫm | greifen "to grab"; grip, grab; PIE *gʰrebʰ-* "to seize"
+𓐍 𓅓 𓂝 | seize, grasp | kram- greifen "to grab"; grip, grab; PIE *gʰrebʰ-* "to seize"
 𓐍 𓅓 𓊮 | warm | ḫm | warm; warm; PIE *gʷʰer-* "warm, hot"
 𓐍 𓅓 𓊡 | be dry | ḫm | ξηρός xērós "dry"; Turk. kuru "dry"; PIE *ḱers-* "to dry"
 𓐍 𓆑 𓂝 𓂬 𓏤 | fist | ḫfꜥ | χούφτα khoúfta "fistful"; Heb. אגרוף egrof "fist"; PIE *gʰrebʰ-* "to seize"
 𓐍 𓆑 𓏴 𓂡 | plunder | ḫft | theft; PIE *tep-* "to steal" (loose); futsch "gone"
 𓐍 𓆑 𓄿 𓏏 𓏒 𓏥 | food | ḫfꜣt | Kraftfutter "power feed"; Chin. 吃饭 chīfàn "to eat"
-𓐍 𓆑 𓄿 𓄿 𓏏 𓏛 𓏥 | river bank | ḫfꜣꜣt | Latvian krasts "bank"; Lithuanian krantas; Kante "edge"; PIE *krem"edge" "
+𓐍 𓆑 𓄿 𓄿 𓏏 𓏛 𓏥 | river bank | ḫfꜣꜣt | Latvian krasts "bank"; Lithuanian krantas; Kante "edge"; PIE *krem "edge" "
 𓐍 𓇋 𓇋 𓀒 | child | ḫi | kid (mnemonic); PIE *ǵenh₁-* "to beget" (loose)
 𓐍 𓈖 𓂋 𓇋 𓍕 𓅪 | criminal, prisoner | ḫnr | Gauner "crook, swindler"; Knast "jail"; PIE *gʰen-* "to strike"
 𓐍 𓈖 𓂋 𓏏 𓍕 𓁐 | harem | ḫnrt | χαρέμι kharémi "harem"; Arab. حَرِيم ḥarīm
@@ -1124,6 +1122,7 @@
 𓐍 𓏏 𓅓 𓋩 | seal | ḫtm | Arab. خَتْم ḵatm "seal, stamp"; Kette "chain" (sealing); PIE *kat-* "to link"
 𓐍 𓏏 𓏛 𓏥 | things, property | ḫt | Gut/Güter "goods"; PIE *gʰedʰ-* "to seize, take"
 𓐍 𓏤 𓀔 | child | ḫ | kid; PIE *gʰidʰ-* (loose); χόριον khórion "placenta, afterbirth"
+✅ checked until here, please move marker
 𓐍 𓆼 𓄿 𓅱 | thousands | ḫꜣw | χίλιοι khílioi "thousand" (> kilo); PIE *gʰesl-
 𓐍 𓆼 𓄿 𓃀 𓏴 | be bent | ḫꜣb | Chin./Jpn. 叩頭 kowtow "to bow"; PIE *kamp-* "to bend"
 𓐍 𓆼 𓄿 𓅱 𓏏 | altar | ḫꜣwt | Arm. խոր an xoran "altar"; Κορυφή Koruphḗ "summit"

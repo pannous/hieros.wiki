@@ -32,3 +32,5 @@ vs [schütt](schütt)en
 𓋴 𓅨 𓂋 | drink | 𓅨≈𓅂 大≈太   שָׁתָה šātā "to drink"; Akk. šatû "to drink"; Ge'ez ሰተየ sätäyä 
 𓋴 𓏏 𓇋 | pour out | #stj schütt שָׁתָה šātā "to drink" (pour into oneself); Ar. سَقَى saqā "to water, pour" 
 𓋴 𓏏 𓇋 | pour | #stj σπένδω spéndō "to pour libation"; PIE *spend-* "to libate" 
+
+𓎛 𓆰 𓈖 𓎡 𓂠 | make offering | ḥnk | schenken "to give"; PIE *skenk-* "to pour"; skink connect

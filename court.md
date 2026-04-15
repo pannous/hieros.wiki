@@ -79,3 +79,5 @@ see [[KUR]] [[𓉔]] [[𓊖]] [[𓈎]] 𓄿 [[𓆑]] [[𒆳]] [[𓈉]]
 𓊹 𓌨 𓏏 𓈉 | necropolis | … court (𓊻 spelled out)
 
 quras grass @ court?
+
+𓏌 𓎡 𓇭 | vineyard | nwk | orchard < OE ortgeard; Lat. hortus "garden"; χόρτος khórtos "enclosure"

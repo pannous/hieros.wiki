@@ -4,6 +4,7 @@
 𒌌𒉌 ul-li₂ 𒌌𒇷 ul-li #ulli ole' ol' [[old]] 𒌓 day: distant time  
 
 𓀗 𓏏 𓈖 𓀘 alden alten  𒌌𒉌 •ul:du.ni •ulduni  
+𓏏 𓈖 𓀘 | old age | thenos Lat. senex "old"; Fr. sénile; PIE *sénos* "old" (with t/s shift)
 
 𓇋 𓄿 𓅱 𓏏 𓀗 | old age | hierwos / ᵛialvd ≈ old / vieille.de
 𓇋 𓄿 𓅱 𓀗 | be aged, attain old age, old age | ⲉⲣⲁⲡⲁⲥ +++  

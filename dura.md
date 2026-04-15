@@ -6,6 +6,8 @@ dura < [[drag]] [[trage]] (hold firm, keep) > tage
 
 𓊽 𓏏 [[dura]]tion  
 
+𓏏 𓀜 | good, profitable | [[dura]] hard, durable, long-lasting, distant  
+
 𒋤 su₃ /suř/ < دور dur दूर dūr дур dur [[dura]] дард "distant, durable"  
 
 𒁺𒊒 	du-ru dura 	eternity, permanence  

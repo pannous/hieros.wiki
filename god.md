@@ -2,6 +2,7 @@
 
 [[𓃅]] 𓇼 󳹖 #sꜣḥ Sahᵖ [Father of Gods](https://www.occult.live/index.php/Sah) Orion … ?  
 
+𓏏 𓀭 | Thoth (god) | Θεός Theós "god"; Lat. deus; devá; PIE *dyew-* "sky, heaven, god"
 
 𓀭 𓀮 𓀯 𓀰 𓀱 𓀲 𓀳 𓀴 𓀵 𓀶 𓀷 𓀸 𓀹 𓀺 𓀻 𓀼 𓀽 𓀾 𓀿 𓁀 𓁚 𓁵 [[󳉙]]  
 

@@ -15,6 +15,10 @@
 
 𜐟 𜐛 𜐜 𜐝 𜐞 𜐠 𜐡 𜐢 [wanax](king) [[wall]] crown 
 
+MUR |   [[𒄯]]   |  Mauer  
+𓅓 𓇥 𓂋 𓊅 | shut out (storms), wall in (treasure) | en-kuri
+𓅓 𓇥 𓂋 𓇋 𓊅 | shut out (storms), wall in (treasure) | bunkern?
+
 
 坞 wùˡ wall
 壁 bì 辟 bau wall 𡰪辛 baut bitter (xīn) <> 𠂤 阝 *peɡ* Proto-Tocharian *pəkənte* “hindering, obstacle”
