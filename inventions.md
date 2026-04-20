@@ -97,29 +97,65 @@ Also see late [[paleolithic-inventions]]
 * ? Ka: [[basket]]s  
 * ? Ka: bridge: continuum from stone/log to …
 * ? Ka: herbal [[medicine]] is pre-human, surgery neolithic?  
-* ? Ka: Porridge > bread / beer  
-* ? Ka: plant fiber strings and threads (bone needles?)  
-* ? Ka: care for the dead … especially in Natufian!  
+* ? Ka: Porridge > bread / beer  20ka?
+* ? Ka: plant fiber strings and threads (bone needles?) what for? 
+* ? Ka: care for the dead … especially in Gravettian, Natufian!  
 * ? Ka: hunter-collectors built up stores for long-term food security  
 * ? Ka: clearing forests as hunting ground (deer love grass)  
 * ? Ka: drive lines >
-* ? ka: desert kites,  most complex man-made structures of that time => corral pen
+* ? ka: desert kites,  most complex man-made structures of that time (14000 BC?) => corral pen
 * ? ka: "holocene" desert kites weirs cells instituationalized organized lines
 * ? ka: ditches, traps and fences?  
 * ? food preservation and conservation drying, smoking, fermenting, brewing, etc. , adding honey (for sugar)  
 * ? ka: curing brine pickle salting pickling
 * ? ka: forestry: girdling …
 * ? Ka: [pointy pick axes](https://en.wikipedia.org/wiki/Trihedral_Neolithic)  
+* ?  Ka:drained tent cities via shoveled ditch trenches => brick and pipe drainage  
+* ? Ka: bead shells perforated  Aurignacian
+
+![tally sticks](https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Flickr_-_Wikimedia_France_-_PRE.2009.0.250.1.jpg/1280px-Flickr_-_Wikimedia_France_-_PRE.2009.0.250.1.jpg)
+
+* ? Ka: continental industies: 
+* 250-50 ka Levallois Africa+Eurasia 
+* 160-40 ka Mousterian Neanderthal Eurasia 
+* 43-26 ka Aurignacian Cro-Magnon C1a C1b K2a = Human Eurasia!   
+* 43-26 ka Aurignacian bone or antler points with groves
+* 43-26 ka Aurignacian spear throwers or shaft wrenches
+* 43-26 ka Aurignacian figurines pendants & beads
+* 33-22 ka Gravettian wooden, ivory, limestone, clay figurines around kiln  intentionally / ritualistically broken
+* 33-22 ka Gravettian fired clay sculptures 26 ka Venus, portraiture?
+* 33-22 ka Gravettian semi-subterranean or rounded dwellings, arranged in small "villages"
+* 33-22 ka Gravettian mobile(!) and complex hunting: 
+* 33-22 ka Gravettian **awls and barbs**
+* 33-22 ka Gravettian strategic hunting valleys
+* 33-22 ka Gravettian meaty diet 20–30% fish, shellfish, seals on coasts
+* 33-22 ka Gravettian **woven nets**  hares and foxes captured with nets
+* 33-22 ka Gravettian woven textiles, bags, mats OR basketry 27-25 ka likely loom?
+* 33-22 ka Gravettian abundant bone decoration and tools, spoon, smoothers for pelt, "Shaman" discs ..., etc etc
+* 33-22 ka Gravettian **tally sticks** complex decorations
+* 33-22 ka Gravettian burial rites, offerings, heritage, grave or tomb gifts
+* 33-22 ka Gravettian **oil lamps** made of stone
+* 33-22 ka East Gravettian, Věstonice, Kostyonki, Mal'ta, **mammoth huts** other genes
+* 33-22 ka West Gravettian France&Spain cold caves C1a, IJK  70kg, 183.5 cm men, 158 women! ->
+* 33-22 ka Final Gravettian blunted-back knives, tanged **arrowheads** and **boomerangs** ->
+* 22-17 ka Solutrean advanced, full bow&arrow! (Spain, France) 
+* 21-10 ka Epigravettian Epipaleolithic distinct gene WHG Villabruna cluster South/S.East Europe
+* 21-13 ka Magdalenian Europe tents
+* 15-11.5 ka Natufian
+* 12-10.8 ka PPNA  ( 9.7-8.6 BC Khiamian )
+* 10.8-8.5  ka PPNB :  
+
 * ? fire => hearth => oven brewery kiln furnace  
-* ? drained tent cities via shoveled ditch trenches => brick and pipe drainage  
-? bead shells perforated  
 
 * 25 ka: prehistoric **quern** 龙王产 Longwangchan !  
 * 23 ka Ohalo II handled **flint* sickles**, grain and fruit planting (13/100 species = half of 90,000 seeds)  
 * 23 ka Ohalo II Bromus oat grass as **bait* fodder**?  Rubus brambles preservation  
+* 23 ka Ohalo II stone **fishing net sinkers** 
+* 23 ka Ohalo II lowered floors inherited from mommoth ivory huts!
+* 23 ka Ohalo II oak & willow brush huts 4.5m long 5-13 m² with grass bedding lowered floors
 * 23 ka Ohalo II **basalt* bowls**  
 * 23 ka Ohalo II , Ein Gev, Azariq and Mal'ta **huts** ([brushwood](https://en.wiktionary.org/wiki/brushwood), tamarisk, ivory) half below ground: base camp?  
-* 23 ka - 19 ka Ohalo II **Grinding* stones and mortars**  
+* 23 ka - 19 ka Ohalo II **Grinding* stones and mortars** for **flour**
 * 22 ka stone **mortar* and pestle** (Kerbaran culture levante) “intentional cultivation” gardens  
 * 22 ka Karaneh 1000 **pierced* shells** from Mediterranean and Red Seas ( 130 km and 270 km distance)  
 either worn as necklaces, headdresses, sewn onto clothing or attached to other artifacts (put on burned hut)  

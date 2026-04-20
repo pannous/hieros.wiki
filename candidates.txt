@@ -1126,13 +1126,13 @@
 𓐍 𓆼 𓄿 𓃀 𓏴 | be bent | ḫꜣb | Chin./Jpn. 叩頭 kowtow "to bow"; PIE *kamp-* "to bend"
 𓐍 𓆼 𓄿 𓅱 𓏏 | altar | ḫꜣwt | Arm. խորan xoran "altar"; Κορυφή Koruphḗ "summit"
 𓐍 𓆼 𓄿 𓅱 𓏏 𓄛 | hide (of animal) | ḫꜣwt | Kleid "garment"; clad; OE Rinde "rind, bark"; PIE *kel-* "to cover"
-✅ checked until here, please move marker
 𓐍 𓄿 𓉐 𓏤 | office | ḫꜣ | court < Lat. cohors; PIE *gʰer-* "to enclose"
 
 "# ---* 𓐎 wt "bind, count" ---"
 𓐎 𓏛 | count, reckon | wt | count < Lat. computāre; buchen "to book"
-𓐎 𓏏 𓈉 | oasis | wt | Coptic ⲟⲩⲁϩⲉ ouahe "oasis"; Arab. واحة wāḥa
+𓐎 𓏏 𓈉 | oasis | #wt woatis waters  Coptic ⲟⲩⲁϩⲉ ouahe واحة wāḥa "oasis" !!
 𓐎 𓏥 | pain | wt | plain/pain < Lat. plānus/poena; PIE *pelh₂-* "flat"
+✅ checked until here, please move marker
 
 "# ---* 𓐙 mꜣꜥ "true" ---"
 𓐙 | true | mꜣꜥ | Fr. vrai; Lat. vērus "true"; PIE *weh₁ros "true" (with m/w shift)

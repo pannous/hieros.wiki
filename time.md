@@ -1,4 +1,4 @@
-TIMES: '𓊗' * × 1.stern 2.ter 3.rd 4th 5t  
+𓊗 TIMES: '𓊗' * × 1.stern 2.ter 3.rd 4th 5t  
 
 𓏏 𓄿 𓄿 𓏏 𓏯 𓇳 ta'at 𒌓 tit Zeit "this time" ( Allen Ba p.300…)  
 

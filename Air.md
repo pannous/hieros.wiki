@@ -5,6 +5,7 @@
 
 [[𓇯]] air ⲁⲏⲣ 🇬🇷  / area ⇔ Urea [[sky]]  
 [[𓇯]] Ea 𒀭𒂗𒆠 ᵈEN-KI  
+[[𓇯]] [[night]] sky 𓎡𓎡𓇰 ≈ 𓇲 ≈ [[𒈪]] GIG gök gece@Turk kēče գիշեր ɡiʃɛɾ  ⇔ 𓋣  𓐍 𓐍
 [[𓇯]] [[𓇼]] heaven  
 [[𓁨]]  
 [[𓄿]] Aar = air ⇔ ether 𓅂  

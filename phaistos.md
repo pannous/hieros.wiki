@@ -43,6 +43,7 @@ Cretan
 𐇢 𐘞 SA 𐘀 DA in da-ma-te    𓆱 ast zweig vs  𐇥   •your will
 𐇥 2 •bi/twi vs 𐇢 𐘞 SA zo 𐇰 󲊐 󲊑 𐇥 salmon ≈  𐘞 SA in sesame <> 𐀿 zo 𐘎 ZO  
 𐇥 2 •bi/duo => 𐇥-au-ni-ti-noʳ  bonitor / donitor  ? <> 𓄋 𓊪 𓏲 𓏏 𓏴 apart ?
+𐇥 𐰲	EC @ Turk
 𐇩 𔒂 	sú ceras [[horn]]  𓈎 𓋴 𓌟 𓄏 𓄋 •ʳja 𐀍jo -os in Linear-B ≠ evil snake
 𐇼 𐘽 •wr 𔕐𔕑 ᵛIAʳ 𓈘 way weir 𓍯𓄿𓏏𓈐  𐀞 pa path pons 𒿲 pe 𒾙 po 𐠟 pe ob heb bi 2 [[water]]
 𐇼 𐘽 𜎏 𜎎 so/mo  𐇼 𐘽 di 2 ≈ 𐀇 di in KN H071

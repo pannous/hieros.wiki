@@ -70,7 +70,7 @@ See [𓈗](𓈗) for egyptian variants
 eau < آبی âbi™ < Ob < ebb < h₂ep > 𒍱 AB×A ABAᵗ a bath / blue  
 eau < ab < Ob < Ebbe < Elbe alba (white)  
 
-𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep-* ⇔ ϩⲟⲣⲡ horp “wet”  
+𓎛 𓃀 𓃀 𓈅 𓈗 | water| PIE root *h₂ep-* ⇔ ϩⲟⲣⲡ horp “wet” <> gleb "wet"
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| 𒄷𒁓 Hubur "watercourse" or "netherworld"  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| < 𓈎 𓃀 𓃀 𓈗 quib aqua cool pool 𒆸 𒇥 𒇧  
 𓎛 𓃀 𓃀 𓈅 𓈗 | water| Hwabbdre  
@@ -256,3 +256,6 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 𓇋 𓁹 𓏏 𓏏 𓏊 | milk | veyʳtät > ወተት wätät ≠ water
 
 𓆷 𓂧 𓂡 | dig | wáàdí, wà nílẹ̀, walẹ̀ 𓈖
+
+𓐎 𓏏 𓈉 | oasis | #wt •woatis waters ⲟⲩⲁϩⲉ ouahe واحة wāḥa "oasis" <> wadi
+𓇏 𓏏 𓈇 Wadi in 𓇏 𓎛 𓌳 𓏏𓊖𓏪 | Wadi Natron | 𓎛 𓋴 𓏠 𓈖 𓍖 𓏥 𓈒 Natron 

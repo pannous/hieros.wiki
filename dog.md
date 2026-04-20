@@ -46,3 +46,4 @@ NU17	[[𓉈]]	seventeenth nome 𓉈 Input Inpu (Anpu), God Anubis! 	Saka (Cynopo
 # speckled dog
 𓇼 ≈ 大 in  𓋴 𓃀 𓇼 𓏤 ? zodiac ? 𒀯𒅊	mul-sig₇	mulsig	darkness
 
+ Borte Chino (Blue Wolf)

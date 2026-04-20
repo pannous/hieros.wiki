@@ -33,7 +33,7 @@ emeda   	𒌼𒈨𒁕 	Amme, mother
 𓂸 𓏏 𓁐   mother|Schamuts חָמוֹת < 𓈙 𓅓 𓏏 Schwiegermutter > ϣⲱⲙⲓ  
 𓂸 𓏏 𓁐   mother|parent > 𓂸 penith  
 𓂸 𓏏 𓁐   mother|⇔ Braut ?  
-𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Eide eiða äiti 𐌀𐌕𐌉 [Urte](nature)  
+𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Eide eiða äiti 𐌀𐌕𐌉 [Urte](nature) Eje mother-earth spirit in Tengrism see Tian
 𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Eide Adele? alte Elfe? wife?  
 𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 aιƌeι Finnish: äiti Norse: eiða <?  
 𓂠 𓏏 𓁐   mother|𐌰𐌹𐌸𐌴𐌹 eiða < დედა deda daddy tata@Peru ;)  

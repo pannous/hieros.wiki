@@ -108,3 +108,6 @@ set => flat, simple ?    سَادَج (sādaj) *sādag* ساده sāda
 
 𓋴 𓏏 𓇋 | kindle fire | #stj | Ar. أَشْعَلَ ʾašʿala "to kindle" (causative); הִצִּית hiṣṣīt "to ignite" 
 𓋴 𓏏 𓇋 | kindle | #stj | στίλβω stílbō "to glitter"; Lat. stella "star" (burning); PIE *stel-* "to put, place (a flame)" 
+
+𓌦 𓏏 𓐍 𓏴 𓀜 <> steh
+Linear B  i-te-we (histewes)PIE *steh₂-Weaver named after the standing loom; *teks- → τέκτων/τέχνη

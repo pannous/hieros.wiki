@@ -90,7 +90,7 @@ word | meaning | preserved variants
 𓊃 𓂓 | plow, till | skꜣ | Ar. سَكَّ sakka "to plow/strike"; Lat. sulcus "furrow"; PIE *selk-* "to pull, draw"; sulky 
 𓋴 𓂝 𓄿 | make great, magnify | #sꜥꜣ | Ar. سَعَى saʿā "to strive (for greatness)"; שָׂגָא śāgā "to grow, be great" 
 𓏏 𓍯 𓄿 𓀁 | claim | ṯꜣ | Arab. دَعْوَى daʕwā "claim, lawsuit"; दावा dāvā "claim"; Turk. dava
-
+𓐎 𓏏 𓈉 | oasis | #wt •woatis waters ⲟⲩⲁϩⲉ ouahe واحة wāḥa "oasis" 
 
 Akkadian being a Semitic language, the correspondences are countless:  
 𒁕𒁍 | da-buʳ | the Bear | דבא debā  

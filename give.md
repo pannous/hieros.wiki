@@ -1,6 +1,7 @@
 [[𓂡]][[𓂞]][[𓏙]][𓀞](𓀞)  
-𓂋𓂞 grant?  
+𓂋𓂝 roy "give" @ [[Celtic]]
 𓂋𓂞 reach?  
+𓂋𓂞 grant?  
 ⲣⲉϥϯ 	 m. giver, fighter (right)  
 ⲉⲣⲣⲉϥϯ 	 be giver  
 

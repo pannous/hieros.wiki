@@ -69,3 +69,5 @@ marsh ⇔ march :
 𓅹 𓅸 <> 𓄟 ⲙⲁϩⲟⲩⲁⲗ , ⲙⲁϩⲃⲁⲗ 	 m. nest @ marsh
 
 𓆷 𓄿 𓆭 | šꜣyt | dues, taxes | Hebrew מַס mas "tax, tribute"; Berber amazir (tribute) | Afro-Asiatic (Semitic mas)
+
+[[𓈗]] mer̂ga márška “fishing net” 𓈖 @ naut / marsh

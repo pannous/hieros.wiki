@@ -203,6 +203,9 @@ lauk ɔlɔ "fish" ⇔ oil œil
 
 𒓬 ≈ 𒋦 SUḪUR 𒀯𒋦𒈧𒄩  𓃶𓆛 Capricorn	 "mystical Goat-fish" 
 
+𒓬 ≈  𒇬𒓫 𒎙 
+
+
 0x124E6 	 𒓦 	 CUNEIFORM SIGN LAK-228
 0x124E7 	 𒓧 	 CUNEIFORM SIGN LAK-238
 0x124E8 	 𒓨 	 CUNEIFORM SIGN LAK-265

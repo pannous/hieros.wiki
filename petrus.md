@@ -11,4 +11,6 @@
 
 𓇋 𓄿 𓂧 𓏏 𓏯 𓇲 [[water]] / rain  
 
-𓃀 𓈞 𓊌 | heaven, firmament | ⇔ petrus  
+𓃀 𓈞 𓊌 | heaven, firmament | ⇔ petrus tin
+
+𓊪 𓏏 𓇯 𓀭 [[π]] .[[Tian]] 𒀭 •Tingir 天	 tiān 𐀪 don deon theon theus deus

@@ -9,6 +9,7 @@
 
 Other L's (contextual) (component)
 
+[[𓃭]] leo (as in cleopathra) 𐦐 LA @ meroitic 
 [[𓂢]] Elle  
 [[𓌳]] ל lamed(goad) ML NL
 [[𓍋]] ≈ [[𓍌]] al / el in [[elephant]] 𓍋 𓃀 𓐍 la.baç  
@@ -22,7 +23,6 @@ Other L's (contextual) (component)
 [[𓇩]] 𓇋 𓇩 𓋴 false <> 𓍑 𓄿 𓇋 𓇋 𓏏 𓅪  𓏥 fault faut faux
 [[𓏸]] líng [[𓋪]] 〇 ring  
 [[𓇷]] lune [[𓇸]] moon  
-[[𓃭]] leo (as in cleopathra)  
 [[𓂅]] Locke  
 [[𓍢]] [[𓏲]] lunte land vs  
 [[𓄓]] 𓋴 langue  

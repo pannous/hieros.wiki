@@ -140,3 +140,4 @@ Ecbatana < 𐏃𐎥 𐎶 𐎫𐎠𐎴 Hagmatāna @ Old Persian
 𓍋 𓃀 𓏏 𓋭 | family | malbat @ Kurdish <>
 𓂟 𓉔 𓏏 𓅱 𓀀 𓏥 𓁐 ⲙⲉⲧⲓⲱⲧ metiōt •mbetiot "family"☑  
 
+Muskeril ≈ Buscarello Tengri letter see [[Tian]]

@@ -95,3 +95,5 @@ Syrian [[stamp]] [[seal]]s developed into iconography of elaborate rituals durin
 Ⱈ   Heru    Heru    Х   /x/     Xěrъ    Kher        Unknown, similar to glagoli Ⰳ and Latin h[30]  
 
 𒌨𒂠  ur-gir₁₅ 𒌨𒆠 ur-ki [[dog]]  
+
+𓎡 𓎡 𓇰 night sky  = [[𒈪]] GIG gece@Turk kēče գիշեր ɡiʃɛɾ Gök-alp – "sky hero"

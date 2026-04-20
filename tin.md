@@ -1,6 +1,6 @@
-Bronzen alloys developed slowly and gradually by first selecting harder [[copper]], then by (sub)conciously adding arsene and finnaly by adding **tin**. We suggest that this development is responsible for linguistic connections between old words for copper and tin.  
+[[𓍒]] [[𓍑]] [[𓍖]] [[𓍘]] [[𓌃]]   Tin / Zinn 𓍖 𓈔 𓈓 | bronze 
 
-𓍖 Tin / Zinn 𓍖 𓈔 𓈓 | bronze 
+Bronzen alloys developed slowly and gradually by first selecting harder [[copper]], then by (sub)conciously adding arsene and finnaly by adding **tin**. We suggest that this development is responsible for linguistic connections between old words for copper and tin.  
 
 [[𒍐]] tu₃ tin  
 
@@ -12,9 +12,10 @@ Bronzen alloys developed slowly and gradually by first selecting harder [[copper
 𒈊 dinigʳ 𐎚𐎐𐎐𐎗 tannūrᵍ tannour ⇔ 𒁾𒉄 tabira 𒋼𒁉𒊒 te-bi-ru /tebīruⁿ/ Töpfer դարբին darbin smith  
 𒈊 dinigʳ ≈ 𒅎𒇌 duruna₂ 𒅎𒋾𒉡𒌨 ti-nu-ur #tinûru tannour ∋ [[tin]]  
 
-
 𒀭𒈾𒆪 	an-na-ku ≠ Nickel  
 𒀭𒈾𒆪 	lead, tin  
+
+𓊪 𓏏 𓇯 𓀭 [[π]] .[[Tian]] 𒀭 •Tingir 天	 tiān 𐀪 don deon theon theus deus
 
 # kiln furnace oven
 𓏏 𓍔 𓄿 𓉐 | kiln | तन्दूर tandūr تندور tandūr  تندور tandūr tender tandoor  

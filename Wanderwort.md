@@ -84,6 +84,9 @@ b…𓃀 | Egyptian
 
 some prominent examples are:  
 
+# textiles
+𓌦 𓏏 𓐍 𓏴 𓀜 textor "weaver" see [[tuch]] for one of the most beautiful clusters of wonder words 
+
 # nurma “pomegranate” wanderword
 𒉡𒌫𒈠 NU-UR2-MA /nurmû/ nurma "pomegranate" Sumerian  
 𒉡𒊑𒅎𒁺 (nu-ri-im-du /nurimdu, nurimtu/ “pomegranate” Akkadian  

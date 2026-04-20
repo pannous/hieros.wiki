@@ -13,6 +13,7 @@
 𓊃 𓇋 𓀀 #zikarīm 𒍥𒅗𒊑𒅎 zi-ka-ri-im 𓋴 𓇋 𓎛 𓃶  
 𓊃 𓇋 𓀀 •husband زوج zōj শওহর śoōhor গিৰি giri ϩⲁⲓ ϩⲉⲓ  
 𓊃 𓇋 𓀀 •husband σύζυγος sýzygos !  
+𓊃 𓇋 𓏲 𓀀 𓏥  主人 zhǔrén masters 𓁷 𓂋 / 𓌂 / 𓎟 𓀀 
 
 𓋴 𓂋 𓃱    | giraffe  | 𒁍 SÍR √groß high Hohes Tier  
 𓋴 𓂋 𓀔 𓀀 | nobleman, magistrate | граф Graf ≈ Giraffe  

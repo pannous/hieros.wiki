@@ -148,6 +148,7 @@ tóng yàng 同样  𓏇 𓏏 𓇋 𓇋  equally
 tiān jiā 添加 'add to'
 tong3 统     TONG 𓍿 同 通  to gather/to unite/to unify/whole   tǒng:统:⿰纟充 mì chōng  
 tian1 添     Tian > ton/con  to add/to increase/to replenish  
+tuán 团 turn, ting, group 团结 unite
 cong1 囱 chimney ...?  
 zai4 再  Zai#2 second    again/once more/re-/second/another  RE: 冉 rǎn  
 带   dai4    δon dzone < SYN/TONG    band/belt/girdle/ribbon/area/zone/region/wear/carry/lead/bring/consists of/show/and  
@@ -306,3 +307,18 @@ From Proto-Indo-European *key-d-*, a dental extension of the root Proto-Indo-Eur
 𓏏 𓍃 𓅓 | complete, everything | tm | Fr. tout "all, everything"; Lat. tōtus "whole"; PIE *tewt-* "people"
 𓏏 𓍃 𓅓 𓅱 𓀀 𓏥 𓁐 | totality, everyone | tm | Fr. tout le monde "everyone"; Lat. tōtālitās
 
+# comparative
+celtic ken see [[con]] com
+gwashoc'h "worse" 	<> ken gwazh "as bad"
+ken gleb "as wet"
+ken drouk "as bad"
+
+Celtic Inflected Prepositions:
+1sg 	ganin "with me" 	evidon "for me"
+2sg 	ganit "with you" 	evidout "for you"
+3sg 	m. 	gantañ "with him" 	evitañ "for him"
+f. 	ganti "with her" 	eviti "for her"
+1pl 	ganimp "with us" 	evidomp "for us"
+2pl 	ganeoc'h "with you" 	evidoc'h "for you"
+3pl 	ganto, gante "with them" 	evito, evite "for them"
+impersonal 	ganeor "with one" 	evidor "for one" 

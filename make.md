@@ -2,6 +2,8 @@
 𓁹 ⇔ 𒄿𒉡 	eyeⁿ, job  
 𓁹 ⲓⲣⲓ [[faire]]  
 
+𓏴 𓀜 macı maker in 𓌦 𓏏 𓐍 𓏴 𓀜   Turkish: dokumacı see [[tuch]]-maker
+
 𒈮 MUG might ≈ 𓍊 mönktum 'potence'   𓌂 𓀭 <> PIE *mag* *meh₂gʰ-* (able) > magic machine
 
 𒈠 MA ≈ 目	 mù ≈ 𓁹 moy/mir in -𒈠 [[make]] [[𒈠]] suffix [[𓌵]]  

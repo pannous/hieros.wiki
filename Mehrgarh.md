@@ -74,3 +74,6 @@ Mehrgarh ≠ Mecca   The Quran refers to the city as Makkah in Surah Al Imran (3
 𒈥𒅆𒌅   mar-ši-tu •marǧ™ majetek  “property” @ market! ⇔  
 𒈥𒅆𒌅   mar-ši-tu •marǧ™ مُلْك mulk “property” мүлік mülik ملک melk  
 𒈥𒅆𒌅   livestock, possessions, property  
+
+Reflections:
+from his capital of Maragheh in Iran, Hulegu Khan sent a letter in Latin to King Louis IX of France on 10 April 1262

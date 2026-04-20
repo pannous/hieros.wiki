@@ -5,7 +5,7 @@
 𓄛 derh ≈ [[TUCH]] 𔕩𔕪𔕬𔕫  
 𓄜 𓄛 𓄢 ⇔ tālea (“cutting taken from a plant”)  
 𓄜 𓄛 𓄢 tailleur < tagler 𒇽𒌆 TUG.LU "fuller" 𓌦 𓏏 𓐍 𓏴 𓀜 tkać tecer ткае tkae texō 𒋳 TUKU  
-𒌆⋍𒉇 TÚG² Tuch textile  
+𒌆⋍𒉇 TÚG² Tuch textile  tug₂ = “cloth, garment” 
 𓌦 𓏏 𓐍 𓏴 𓀜 тъка́ч tǎkáč тъка́чка tǎkáčka teixidor  
 [[𒌆]]⋍[[𒉇]] TUG₂ => տաք tɑkʰ warm wool 𓐍𓅓𓊮 charm 𓋴𓂋𓆑𓊮  
 [[𒋳]] TUKU √Tuch 𓌦 𓏏 𓐍 𓏴 𓀜 weave | тъкати tŭkati  
@@ -99,6 +99,8 @@ todo : merge with [[Tech]]
 
 𒋼 TE teĝ₃ [[Tuch]]? "membrane"  
 
+Proto-Turkic *toku- semantic "to beat (on loom)"
+
 "weaver"  
 𓌦 𓏏 𓐍 𓏴 𓀜   Aragonese: teixidor  
 𓌦 𓏏 𓐍 𓏴 𓀜   Armenian: ջուլհակ (hy) (ǰulhak), ոստայնանկ (hy) (ostaynank)  
@@ -109,18 +111,18 @@ todo : merge with [[Tech]]
 𓌦 𓏏 𓐍 𓏴 𓀜   Czech: tkadlec (cs) m, tkadlena f  
 𓌦 𓏏 𓐍 𓏴 𓀜   Estonian: kuduja, kangur  
 𓌦 𓏏 𓐍 𓏴 𓀜   Finnish: kutoja (fi)  
-𓌦 𓏏 𓐍 𓏴 𓀜   French: tisserand (fr) m, tisserande (fr) f, tisseur (fr) m, tisseuse (fr) f  
+𓌦 𓏏 𓐍 𓏴 𓀜   French: tisserand (fr) m, tisserande (fr) f, tisseur (fr) m, tisseuse (fr) f <
 𓌦 𓏏 𓐍 𓏴 𓀜   Galician: tecedor (gl), tecelán (gl)  
 𓌦 𓏏 𓐍 𓏴 𓀜   Hungarian: takács (hu) szövő (hu), (female) szövőnő (hu),  
 𓌦 𓏏 𓐍 𓏴 𓀜   Italian: tessitore (it) m, tessitrice f  
 𓌦 𓏏 𓐍 𓏴 𓀜   Japanese: 織工 (しょっこう, shokkō) ⇔ согувчу soguwçu  
 𓌦 𓏏 𓐍 𓏴 𓀜   Kazakh: тоқушы (toquşy), тоқымашы (toqymaşy)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Korean: 직공(織工) (jikgong)  
+𓌦 𓏏 𓐍 𓏴 𓀜   Korean: 직공 織工 ᵗjikgong
 𓌦 𓏏 𓐍 𓏴 𓀜   Northern Kurdish: tevnker (ku), tevnrês  
 𓌦 𓏏 𓐍 𓏴 𓀜   Kumyk: согувчу (soguwçu)  
 𓌦 𓏏 𓐍 𓏴 𓀜   Kyrgyz: токуучу (ky) (tokuuçu)  
 𓌦 𓏏 𓐍 𓏴 𓀜   Latin: textor m, textrīx f  
-𓌦 𓏏 𓐍 𓏴 𓀜   Latvian: audējs m, audēja f  
+𓌦 𓏏 𓐍 𓏴 𓀜   Latvian: audējs m, audēja f  •audečia
 𓌦 𓏏 𓐍 𓏴 𓀜   Lithuanian: audėjas m, audėja f  
 𓌦 𓏏 𓐍 𓏴 𓀜   Macedonian: ткајач m (tkajač), ткајачка f (tkajačka)  
 𓌦 𓏏 𓐍 𓏴 𓀜   Malayalam: നെയ് ത്തുകാരൻ (ney ttukāraṉ)  
@@ -135,11 +137,19 @@ todo : merge with [[Tech]]
 𓌦 𓏏 𓐍 𓏴 𓀜   Southern Altai: бӧс согоочы (bös sogoočï)  
 𓌦 𓏏 𓐍 𓏴 𓀜   Spanish: tejedor m, tejedora (es) f  
 𓌦 𓏏 𓐍 𓏴 𓀜   Tagalog: tagahabi  
-𓌦 𓏏 𓐍 𓏴 𓀜   Turkish: dokumacı (tr)  
+𓌦 𓏏 𓐍 𓏴 𓀜   Turkish: dokumacı (tr) <> document  
 𓌦 𓏏 𓐍 𓏴 𓀜   Turkmen: dokmaçy  
 𓌦 𓏏 𓐍 𓏴 𓀜   Ukrainian: ткач m (tkač), тка́ля f (tkálja)  
 𓌦 𓏏 𓐍 𓏴 𓀜   Uyghur: توقۇمىچى (toqumichi)  
 𓌦 𓏏 𓐍 𓏴 𓀜   Uzbek: toʻquvchi (uz), toʻqimachi (uz), bofanda (uz)  
+𓏏 𓌦 𓐍 𓏴 𓀜   Northern Kurdish: tevnker 
+
+𓌦 𓏏 𓐍 𓏴 𓀜 <> steh
+Linear B  i-te-we (histewes)PIE *steh₂-Weaver named after the standing loom; *teks- → τέκτων/τέχνη
+
+Sumerian ishbar 𒊻𒁇
+(US.BAR) Pre-Sumerian (Ubaid)Phonologically distant; substrate word
+Akkadian isparu From Sumerian logogram
 
 Hausa: masā̀ƙī m  
 Arabic: نَسَّاج m (nassāj), نَسَّاجَة f (nassāja)  
@@ -150,6 +160,12 @@ Khmer: ជាងតម្បាញ (chéangtâmbanh)
 Hindi: जुलाहा (hi) m (julāhā), बुनकर (hi) m (bunkar)  
 Assamese: তাঁতী (tãti), শিপিনী f (xipini), তাঁতিনী f (tãtini), বোৱনী f (büni), জোলা (züla)  
 
-𓐎 𓏏 𓅱 𓍱 |   mummywrapping | 𓏏 𓅱 𓍱 Tuch ?  
+𓐎 𓏏 𓅱 𓍱 |   mummy-wrapping | 𓏏 𓅱 𓍱 Tuch ?  
 
-𓎛 Tuch textile in 𓎛 𓃀 𓋴 𓋳 پارچه ה pârče ⇔ parchment pergament περγαμηνή  
+[[𓋳]] 𓏏 𓅱  Tuch textile texts in 𓎛 𓃀 𓋴 𓋳 پارچه ה pârče ⇔ parchment pergament περγαμηνή  
+
+
+Linear B preserves early Greek:
+•   πιθανόν: te-ke- (from tek-) in administrative contexts
+•   Ancient Greek τέκτων “builder, craftsman”
+Hittite verb takš- “to devise, construct” 

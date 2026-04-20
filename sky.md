@@ -1,3 +1,5 @@
+𒀭 •Tingir 天 [[Tian]] ≈ tanrı "god" ≈ Tengeri "sky"
+
 𓊪 𓏏 𓇯 𓀭 Ptah sky father pater Petrus ⲡⲉ pe  
 𓊪 𓏏 𓇯 𓀭 Petrus > weather दिवि ftvi > [[ि]] divi [[deus]] taivas 𓇯 𓏏 𓊪 тӳпе “sky”  
 
@@ -7,6 +9,8 @@
 󴃙 urbis & orbis < 𓊖 𓏏 󴃙 𓊪 𓏏 𓎛 Ort-pitah "Lower Sky"  
 
 𓎡 𓎡 𓇰 ki-ik "sky" 𓇯 @ Elamite ⇔ 𒆪𒊌 ku-uk "roof circ ciel 𓁹 𓁺 𓁻 𓁼 𒅆  
+
+𓎡 𓎡 𓇰 night sky  = [[𒈪]] GIG gece@Turk kēče գիշեր ɡiʃɛɾ Gök-alp – "sky hero"
 
 𓈎 𓃀 𓎛 𓅂 | sky | "Kuppe" [[cover]] ⇔ cephal [[Kopf]] 𓈎 𓃀 𓏁 qub… / Kipp…  
 𓈎 𓃀 𓎛 𓅱 𓏁 𓅭 𓏥 𓈉 | sky | Kuppe "sky camber"  

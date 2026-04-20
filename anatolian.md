@@ -11,28 +11,29 @@ Download font [Aegean.ttf](https://github.com/pannous/hieros/raw/master/fonts/Ae
 Anatolian "SYLLABARY" not well organized into clean series (yet?) , compare egyptian or [[elamite]]  
 (1+16)×5 compare (1+12)×5 [[Elamite]] !
 
-𔖱 𔖲	 | 	  A |ÄR	 E |I	ÜR |U	 O  |  IA    |  tab:4/8
-V	 |𔗷	  A |𔗸	ar |𔐓 	ᵛÁ |𔓯 	I   |𔓰 	ᵛIʳ |𔓱 iaᵗ 𔕐 í 𔕑 ᵛIA 𔑻 ᵛU  𔖚 o 𔗘 𔖻 𔖷 •vir 𔖶 4 𓅩 𔗨 ᵛaₓ  
----- |------ |------ |------- |-------- |------- |--------------------  
-B	 |𔑺	 bø |𔗬	be |𔓀	bé |𔓁 	bè  |𔐃 	be₄ |𔓱 •bh 𔓩 way 𔔻 Be₈  𔑛 πta₆ baut  
-Ḫ	 |𔓷	 ha |𔓟	ḫá |𔗒𔗓	hi |𔕙 	hu  |𔖈 	húʳ | 𔕡 haₓ  𔕘 hí ♡  
-K	 |𔗧	 ka |𔐾	ká |𔗳 	ki | 𔔓 	kī₄ |𔗜 	ku  |𔖂 COR 𔖫ǧ  
-L	 |𔓊	 la |𔗲	lá |𔗽	la |𔔹 	li₁ |𔗲 lu liá |𔒗 lì 𔒖 LIₓ 𔕦 lta₄  
-M	 |𔒅𔒄 ma |𔘅	má |𔗘𔖻	mi |𔑿	mu  |𔖶 	mi  |𔗷 𔗸 𐀖 mi 𔖮 MINUS 𔑾𔒁  
-N	 |𔐤	 na |𔑝	ná |𔗐 	ni |𔓵 	ni₂ |𔐽 	ni₃ |𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
-P	 |𔕹	 pa |𔕯	pu |𔑈 	pi |𔑉 	pi  |𔓐 	paⁿ |  
-Q	 |𔕰	 qi |𔖪	cz |𔕱 	cu |𔘰 	quʳ |	    |  
-R	 |𔖱𔖲	 ra |𔖭	er |𔗳 	ri |𔗑 	ru  |𔑵 	rú  | 𔑳 𔑴  
-S	 |𔗔	 sa |𔗦	sá |𔑷 	sà |𔗆 	sa₄ |𔕮 	sa₅ |𔔀 sa₆ 𔕣 sa₇ 𔖮 -s ˢ ᵒˢ 𔖫augment  
-Ś	 |𔓉	 si |𔗾	sí |𔖎? 	śi |𔖢 	δʳ  |𔒂 	sú  |çu 𔗵 zúⁿ  
-T	 |𔑣	 tá |𔑰	te |𔙄 	tì |𔑡𔑢 	tu  |𔕬 	tú  |𔕭 tù 𔕦 tì/ta₄ 𔔈 tu₄² 𓈋 𓈇  
-T	 |𔐞	tá  |𔐫 	tà |𔘟	tí |𔐬 	tà  |𔕦 	tu  |𔓇 ta 𔑛 ta₆  
-Z	 |𔖪	 za |𔐬	ƫà |𔖩 	zi |𔕹	zá  |𔖀 	ze  |𔖂𔖃𔕼  
-Z	 |𔒈	 zu |𔕻	zi |𔕠	zí |𔕺 	zi₃ |𔒚	zi₄ |𔗥 zu 𔗵 zú  
-W	 |𔗬	 wi |𔓁	wì |𔓀 	wí |𔐃 	wi₄ |𔓱𔕑	via |𔓩 wi 𔔻 wi₈ 𔗷 pπ 𓃀𓊪𓅮𓄿 apa  
+𔖱 𔖲		| 	  A	|ÄR	 E	|I	ÜR	|U	 O 	|  IA   	|  tab:4/8
+V		|𔗷	  A	|𔗸	ar 	|𔐓 	ᵛÁ 	|𔓯 	I  	|𔓰 	ᵛIʳ	|𔓱 iaᵗ 𔕐 í 𔕑 ᵛIA 𔑻 ᵛU  𔖚 o 𔗘 𔖻 𔖷 •vir 𔖶 4 𓅩 𔗨 ᵛaₓ  
+----	|------	|------	|-------	|--------	|-------	|--------------------  
+B		|𔑺	 bø	|𔗬	be	|𔓀	bé	|𔓁 bè 	|𔐃 	be₄	|𔓱 •bh 𔓩 way 𔔻 Be₈  𔑛 πta₆ baut  
+Ḫ		|𔓷	 ha	|𔓟	ḫá	|𔗒𔗓	hi	|𔕙 hu 	|𔖈 	húʳ	| 𔕡 haₓ  𔕘 hí ♡  
+K		|𔗧	 ka	|𔐾ká	|𔗳 	ki  	| 𔔓 kī₄	|𔗜 	ku 	|𔖂 COR 𔖫ǧ  
+L		|𔓊	 la 	|𔗲	lá  	|𔗽	la  	|𔔹 	li₁	|𔗲 lu liá	|𔒗 lì 𔒖 LIₓ 𔕦 lta₄  
+M		|𔒅𔒄ma	|𔘅	má	|𔗘𔖻 mi	|𔑿	mu 	|𔖶 	mi 	|𔗷 𔗸 𐀖 mi 𔖮 MINUS 𔑾𔒁  
+N		|𔐤	 na	|𔑝	ná	|𔗐 	ni  	|𔓵 	ni₂	|𔐽 	ni₃	|𔒴 nu 𔖿 nu₂ 9 𔕶 ná NEG₂  𔕵 NEG₃  
+P		|𔕹	 pa	|𔕯 pu 	|𔑈 	pi  	|𔑉 	pi 	|𔓐 	paⁿ	|  
+Q		|𔕰 	 qi 	|𔖪	cz 	|𔕱 	cu 	|𔘰 	quʳ	|	   	|  
+R		|𔖱𔖲	 ra	|𔖭	er 	|𔗳 	ri   	|𔗑 	ru 	|𔑵 	rú 	| 𔑳 𔑴  
+S		|𔗔	 sa	|𔗦	sá 	|𔑷 sà 	|𔗆 	sa₄	|𔕮 	sa₅	|𔔀 sa₆ 𔕣 sa₇ 𔖮 -s ˢ ᵒˢ 𔖫augment  
+Ś		|𔓉	 si 	|𔗾	sí  	|𔖎? śi	|𔖢 	δʳ  	|𔒂 	sú 	|çu 𔗵 zúⁿ  
+T		|𔑣	 tá	|𔑰	te 	|𔙄 tì	|𔑡𔑢 	tu 	|𔕬 	tú 	|𔕭 tù 𔕦 tì/ta₄ 𔔈 tu₄² 𓈋 𓈇  
+T		|𔐞 tá 	|𔐫tà 	|𔘟	tí	|𔐬 	tà 	|𔕦 	tu 	|𔓇 ta 𔑛 ta₆  
+Z		|𔖪 	za 	|𔐬	ƫà 	|𔖩 	zi	|𔕹	zá 	|𔖀 	ze 	|𔖂𔖃𔕼  
+Z		|𔒈	 zu	|𔕻	zi  	|𔕠	zí	|𔕺 	zi₃	|𔒚	zi₄	|𔗥 zu 𔗵 zú  
+W		|𔗬 wi 	|𔓁	wì 	|𔓀 	wí	|𔐃 	wi₄	|𔓱𔕑	via	|𔓩 wi 𔔻 wi₈ 𔗷 pπ 𓃀𓊪𓅮𓄿 apa  
 
 While previous syllabries were of the form 6×10=60 or 5×12+x this schema is 5×16=120+x at its core  
-Where x denotes a devine extra row of vowels. See [[Elamite]] (5+1)×12 and [[Linear-B]].  
+Where x denotes a devine extra row of vowels. That's one entry 'day' per season. How could they memorize that?
+See [[Elamite]] (5+1)×12 and [[Linear-B]].  
 
 
 Anatolian Hieroglyphs sorted:  
@@ -112,17 +113,17 @@ Luwian was probably spoken over a larger geographic region than Hittite.[1] Also
 
 # Vowel sings are all V/F sounds like hebrew v/u!
 𔖱 𔖲 ra 𔖭 𔖮 𔖰 ri 𓎫 𓂋 𐀨 ra/la  
-𔗷 A/ʰE/•V vνn 𓆑 "he"  => 𔗷𔕦/𔗷𔑣 "feed" 𔗷 < pin?  
+𔗷 ᵛA/ʰE/•V vνn 𓆑 "he"  => 𔗷𔕦/𔗷𔑣 "feed" 𔗷 < pin?  
 𔗸 •ᵛÄ ≠ 𔖨 #si 𔗦 𐙆 TWE 𔔴 𔔵 𔘗 𔘘  
 𔑣 ar- arrive 𓇍 ar < jir < gir 𓂻 𓂽 𔑣 𔑦 𔗸 𔗷𔖱 va arriba 𓉔 𓄿 𓉔 𓃀 𓍁 𓀜 < 𓆣  
 𔐓 Á E •face 𔐔 ᵞε ⋍ 𔐖 •faze:DO 𔐓𔑣𔐫 á(di)-tà = act, do 𔐓𔖱𔗷 á-ra+a = faire  
-𔓯 I ⋍ 𐀴 ti in Payne  
-𔓯 I ≠ -ia feminin suffix ?  
-𔓯 I ⋍ 𓏌 -urn in 𓈖 𓍇 𓏌 𓁹 ⋍ 𔖫 𔐤 𔑣 𔓯 "see" na-ti-i naẓar  
-𔓯 I 𐀁 e 𐘡 E 𒄿 ᵍi cinq  
-𔓯 I •V! i-i-ti wāte wade "walk" ⇔ evade  𔓯⋍U 𔗪⋍w 𔓯𐀴 •with v'et "y"@spanish  
-𔓯 I ⇔ 𓎆 ten -tin 𐀴 ti 𓏏 ta 𐘠 TI  
-𔓯 I ⇔ 𐀴𐀴 𔘤  
+𔓯 i ⋍ 𐀴 ti in Payne  
+𔓯 i ≠ -ia feminin suffix ?  
+𔓯 i ⋍ 𓏌 -urn in 𓈖 𓍇 𓏌 𓁹 ⋍ 𔖫 𔐤 𔑣 𔓯 "see" na-ti-i naẓar  
+𔓯 i 𐀁 e 𐘡 E 𒄿 ᵍi cinq   vs 10!
+𔓯 i •V! i-i-ti wāte wade "walk" ⇔ evade  𔓯⋍U 𔗪⋍w 𔓯𐀴 •with v'et "y"@spanish  
+𔓯 i ⇔ 𓎆 ten -tin 𐀴 ti 𓏏 ta 𐘠 TI  
+𔓯 i ⇔ 𐀴𐀴 𔘤  
 𔓰 •ü 𔘤 ⇔ 𔕼 𔕽 ?  
 𔓱 ia ⋍ 𔓱 ĩ ü  𔖬 ia (sic) 𐀁 e 𐘡 E  
 𔕑 ia ⋍ •false a¬ 𔕶 𔕵 = 𓂜 ⇔ 𔓱 𔓯 𔓰 a¬…  
@@ -540,7 +541,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 𔗣 ᵖ#OMNIS₂ •pass 𐀞𐀯 pa-si πᾶς pâs “all, every” παῖς paîs  
 𔖝 #OMNIS all (𔔼 •pan/pâs 𔑛 𓃀 ⋍ 𔖝 Beil) √band/bind? PAN παν- πᾰμ- pam-  
 𔖝 #OMNIS /pūnatinzi/ pantas! 𔖞? tanimminzi  
-𔔼  | axe  | Beil बन्चरो балта 𓃀 𓏏 𓌏 ፋስ fas 𐌰𐌵𐌹𐌶𐌹 < πᾶς 𔖝 𔗣 < 𓐍 𓊪 𓈙 𓌏 #ASCIA 𐌰𐌵𐌹𐌶𐌹 ⇔ 𔔣 Erz  
+𔔼 	| axe 	| Beil बन्चरो балта 𓃀 𓏏 𓌏 ፋስ fas 𐌰𐌵𐌹𐌶𐌹 < πᾶς 𔖝 𔗣 < 𓐍 𓊪 𓈙 𓌏 #ASCIA 𐌰𐌵𐌹𐌶𐌹 ⇔ 𔔣 Erz  
 𔔽 /HAH/ Haue < Hacke 𒍏𒄩𒍣𒅔 ḫaṣṣinnu  •Ferse  
 
 𔑘 #FEMINA 𒉿𒈾𒀜𒋾𒅖 (wanattis), 𒉿𒉿𒈾𒀸 wānas Venus  
@@ -809,7 +810,7 @@ ahha (how, when) ahha⋍how ᵛahhaⁿ⋍when
 
 𔕱 𐀣 qa 𐀒 ko 𐘺  
 𔕱 𐀹 ᶜwi  
-𔘰 𐀹 hwi/hwaʳ 𔘄𔖭 ʰwalk run CURRERE ⇔ 𔑥 𔕃 𔑤 ⇔  𓊪 𓎛 𓂋 𓂋 𓂻  | run  | pacer preschen 𓀟  
+𔘰 𐀹 hwi/hwaʳ 𔘄𔖭 ʰwalk run CURRERE ⇔ 𔑥 𔕃 𔑤 ⇔  𓊪 𓎛 𓂋 𓂋 𓂻 	| run 	| pacer preschen 𓀟  
 𔕰 𐘌 𐀣 qa 𐀒 ko 𐘺 ≠ ⇔ 𒆤 KE4 -[[que]] < [[quod]] [[𐀤]] qe, καί kaí, [[und]] auch, aussie, [[and]]  
 𔕰 kwi/kwa qui/qua REL (old hwi hwa!) ⇔ 𔗴 𔘓 𔕱 𔕞 𔘕 𔖋 𔖄 𐀤 qe  
 𔕱 𔕞 𐙴 𐀦 ≠ 𐘏 𐀥 qi  
@@ -981,7 +982,7 @@ _ 7 verflixt?
 𔑚 /SARMA₂/ 𓐛 𓊃 𓂻 march  
 𔑤 sarma ⇔ march 𔑧  (reverse)  
 𔑙 𐘧 JE 𓂻 giren gehen 𓐍 𓈖 𓊄 𓊠 > curant gerannt run  
-𔑥 s•CURRERE  𓋴 𓐍 𓏏 𓏮 𓂻  | run  | skriet@LAT 𓀟  
+𔑥 s•CURRERE  𓋴 𓐍 𓏏 𓏮 𓂻 	| run 	| skriet@LAT 𓀟  
 
 𔔬 𓌨 ? pack?  
 𔔼 𔔽 •pan ⇔ #omnis 𔖝 all  
@@ -1156,7 +1157,7 @@ _ 7 verflixt?
 𔕇 •HURU 𒌷 ₕₐli(sic)  
 𔓐 𐘿 𐀤 QE  
 𔕃 𓌝 car chariot 𔕄 charioteer  
-𔑥 •CURRERE ⇔ 𔕃 𔑤 ⇔ 𓋴 𓐍 𓏏 𓏮 𓂻  | run  | skriet@LAT Schritt  |  
+𔑥 •CURRERE ⇔ 𔕃 𔑤 ⇔ 𓋴 𓐍 𓏏 𓏮 𓂻 	| run 	| skriet@LAT Schritt 	|  
 𔕳 𔕲 kur 𓇶 <<<  
 𔘷 Q  
 𔗇 𓇶  
@@ -1382,7 +1383,7 @@ Suffixes
 # articles  
 …"who" bound suffix by convention:  
 𔕷𔗬 ⋍ 𔔣𓊪𓍢𓊪 > 𓊪𓍢 "who" (subject indicator "(it is) he, the one (who,which)"…)  
-𔕷𔗬 #pawa ⋍ 𓊪 𓅮 𓄿  | this, that  | •pava  
+𔕷𔗬 #pawa ⋍ 𓊪 𓅮 𓄿 	| this, that 	| •pava  
 𔕷𔗬 #pawa ⇔ 𓃀 𓍢 𓇩 bawa bw bu (prefix)  
 𔗷𔕷 #apa [IE *ebho-* (that), Hittite, Palaic apa-] ⇔ epi?  
 𔖪𔕷𔗬 ce… cette… this… that… (one/who)  
@@ -1427,7 +1428,7 @@ Adjectives via suffix **-lich** -[[like]] ly-
 
 kumanu "when" ⇔ comme "as"  
 
-𒂊𒉡𒈠   ᵏe-nu-ma 𓍿 𓈖 𓌙 𓅯  | whence  | quand  
+𒂊𒉡𒈠   ᵏe-nu-ma 𓍿 𓈖 𓌙 𓅯 	| whence 	| quand  
 𒂊𒉡𒈠   when  
 
 𒆪𒉿𒁉 • (ku-wa-pí) when where, *ku-wan-di:  

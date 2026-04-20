@@ -1,4 +1,8 @@
-# cosmos  
+# cosmos
+
+𓇯
+𓇾
+𓈋
 
 𒆧𒆳 kiš-mat kišmat cosmos  
 
@@ -185,7 +189,7 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 
 𒀭𒁹𒀭 [[street]] visually [[milky way]] 𒋻 callaˣ ≈ galaxis  @ [[cosmos]] ?  
 
-# other possible galactic identifications  
+# other possible galactic identifications
 
 𒌶 URIN orion? (hunter) ⇔ 𒌨𒉏  
 
@@ -196,3 +200,8 @@ Uruk-period worldview: water enables agriculture and animal husbandry, thus feed
 𒀭𒊹 an-šar₂  anšar the entirety of heaven  universe    #?    heaven  
 
 𒆣 kislah₂ 𒆠𒌓 kislah 𒆠𒆗 kislah₃   uncultivated, uninhabited, cleared land; empty house lot  
+
+Tripartite [cosmology](cosmos) in Tengrism Trinity [𓈉](𓈉)[𓇾](𓇾)  
+"Mongke Tengri" "Eternal Heaven"
+Etügen Eje "Mother Earth"
+Tamag Tam Tiamat "Underworld

@@ -26,6 +26,8 @@ PIE √gʷʰer[[ma]] “warm, hot”, θερμός (thermós), Latin formus, San
 
 # Tűz Pyro
 
+𓍑 ḏ ʰOd heat, fire @ Turk
+
 𒀭𒄑 𒁇 ᵈg̃iš.BAR Tűz.BAR pyro "fire"  ᵈg̃iš ⇔ Djingis 天 Tengri  
 
 𒉈 ⇔ 𒎗𒐼 TI₂Šar Tűz [[fire]]  

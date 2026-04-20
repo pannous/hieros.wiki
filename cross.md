@@ -16,7 +16,7 @@
 𐀤 > 𐤈 > Θ Ѳ ѳ  in 𐀤𐀨𐀯𐀊 Κερασία Θηρασία Theresia  
 𐀤-𐀵-𐀫-𐀡- 𐀠 qe-to-ro po-di quatro-pod τετράποδα  
 
-[[𒆟]] kirid cross  
+[[𒆟]] kirid cross  𒓢
 [[𒆟]] GIR₁₁  
 [[𒆜]] KASKAL כַּרְסֹ karso cross of windmill 𓐩  ⋍ 𒆜𒋛𒁖𒆪 | miller  
 [[𒄃]] GI16 GEʳ car cross, to cross, lie cross, across  gilim  
