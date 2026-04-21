@@ -1,6 +1,6 @@
 [𓍏](𓍏)  ⲁⲟⲩⲱⲛ ouphvn/apourwn open  
 𒅁 ᵒIB 𒅁𒋼 [[open]]ed  
-𓅱 𓊪 [[𓄋]] | open| open up #wp  
+𓅱 𓊪 [[𓄋]] | open| open up #wp  <> 𓅱 𓊪 𓂝 | cut, divide, carve | wpꜣ | whip
 𓄋 𓊪 𓏴 | open, open up, inaugurate, part, separate, divide, judge, discern, distinguish, take| #paţāru  
 𓊪 𓎼 𓇷 𓂡 [[part]] open ⴱ ה B ≈ 𓇷 bowl 𓊪 𓎼 𓎸 (pug, Becher)  
 [[𒀊]] ap open…  
@@ -57,3 +57,6 @@
 
 
 burst 𓊪𓎛𓆓𓏴 … 𓎛𓊪𓂧𓂐  𓈌 𓅡  
+
+𓅱 𓊪 𓂝 | cut, divide, carve | wpꜣ | whip; Lat. scalpere "to carve"; PIE *swep-* "to cut"; κόπτω kóptō "to cutstrike"; Waffe "weapon" (< *wep-* "to cut") "
+𓅱 𓊪 | open, opening | wp | PIE *wep-* "to open"; Lat. aperīre "to open" (< *ap-wer-); ἀνοίγω anoígō; open (*up-an-); öffnen; apa "away, open" "

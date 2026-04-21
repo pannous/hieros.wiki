@@ -1,8 +1,8 @@
 𒌆 ≈ 𒉇  
-[[𓋳]] 𓏏 𓅱  
+[[𓋳]] 𓏏 𓅱  tex.tiles 𓋳 [[𓋷]]  [[𓏝]] [[𓐚]]  
 𔕬 tú •Tuch 𔕪 tex 𔕫 𔕩 𔕪 ⋍ 𒋳 TUKU !!  
 𐂰 𐂭 𐂮 𐂯 𐂢 ≈ 𐂮𐘺 𐂮𓄜 ⇔ თექა teka felt pelt haut [[hide]] [[skin]] 𐂡 𐃜 𐂣 𐂻  
-𓄛 derh ≈ [[TUCH]] 𔕩𔕪𔕬𔕫  
+𓄛 derh ≈ [[TUCH]] 𔕩𔕪𔕬𔕫 Decke thatch duvet *tog-o-s *(s)teg-* “to cover” дах roof @ tent?
 𓄜 𓄛 𓄢 ⇔ tālea (“cutting taken from a plant”)  
 𓄜 𓄛 𓄢 tailleur < tagler 𒇽𒌆 TUG.LU "fuller" 𓌦 𓏏 𓐍 𓏴 𓀜 tkać tecer ткае tkae texō 𒋳 TUKU  
 𒌆⋍𒉇 TÚG² Tuch textile  tug₂ = “cloth, garment” 
@@ -25,6 +25,12 @@
 𓈘 𓏏 𓏥 | weavers, servants, underlings |  
 𒀜 𒆤 | adkid | ткач tkač tkalec Schalk тоқушы toquşy @ Tuch tech  
 𒋺 ≈ 𓌦 TAK₄ ≈ Tuch in 𒋺 kid2 ≈ 𒆤 kid  
+𒋼 TE teĝ₃ [[Tuch]]? "membrane"  
+
+todo : merge with [[Tech]]  
+
+Proto-Turkic *toku-* semantic "to beat (on loom)"
+
 
 𓆓 𓅱 𓏏 𓋯 | •textile | in 𓈙 𓈖 𓆓 𓅱 𓏏 𓋯 | kilt, apron | Sünder…Tuch סִינָר sinár.textile  
 
@@ -38,7 +44,6 @@ tuch ≈ tier in 𒄑𒈦𒁰  ĝeš maš-dara₃   mašdara inscription 𒈦 MA
 𓏛 𓏏 𓏤  | papyrus roll, book, letter, dispatch | ⇔ Tuch [[tex]] text  
 𓏛 𓏏 𓏤  | book | тхылъ txəł  
 
-𓋳 [[𓋷]]	[[𓏝]] tex.tiles [[𓐚]]  
 
 𐀵-𐀄-𐀏	to-u-ka	•annotation to WOOL ⇔ Tuch?	 te-tu-ko-wo-a?  
 
@@ -49,13 +54,11 @@ tuch ≈ tier in 𒄑𒈦𒁰  ĝeš maš-dara₃   mašdara inscription 𒈦 MA
 
 # 𓊡 туг [[TUCH]] ⇔ vest 𓋳 west wind 𓇋 𓏠 𓈖 𓏏 𓈉
 
+Tibetan འཐག 'thag "to weave" derives from Proto-Sino-Tibetan *tak ~ dak "to weave, to plait," Chinese 織 *tək. The Tibetan derivative འཐག་པ་པོ ('thag pa po) means "weaver," and ཐགས (thags) means "texture, web." The Old Chinese reconstruction for 織 is *tək, Middle Chinese tsyik
+
+Dravidian — Tamil தக்கு (takku) "loom" and தொky (tokku) "skin, hide" should be added. Also Kannada ತoky (toku) "skin." The Dravidian t-k forms for "loom/skin/hide" echo your pattern and sit geographically between Elam and South Asia.
 
 
-Whirl Wool Holle Eilei-Thyia Wakahirume  
-
-Νηΐθ Ninurta  
-Spin't Neit Neith (goddess of weaving II) Naht nähen tenun നെയ്യുക neyyuka  niseġ tumnun (menenun [[mend]] )  
-Νηΐθ She was the goddess of the cosmos, fate, wisdom, water, weaving, war, rivers, mothers, childbirth, hunting WAT?  
 
 𒅆𒉺𒌅 	ši-pa-tu sheep-tex  
 𒅆𒉺𒌅 	ši'pa-tu բուրդ burd •peltis capela pile felpa Fell™ fleece  
@@ -93,62 +96,22 @@ Classical Mongolian ᠲᠤᠭ (tug), ultimately from Old Chinese 纛 (OC *duːɡ
 
 𓌻 𓂋 𓇋 𓇋 𓏏 𓀀 𓏥 𓁐 | weavers | תָּפַר tafár reverse 𓀀 𓏏 𓇋 𓇋 𓂋  vs Töpfer  
 
-тено́ in веретено́ > 𒁄 balak פלך פֶּלֶך pélekh Akk. pilaqqu "spindle"  
+𓋴 𓐍 𓏏 𓌦 | weave | сучи́ть sučítʹ < сотка́ть sotkátʹ > kutoja ткать …  ketrama kehrätä
+𓌦 𓏏 𓐍 𓏴 𓀜 | weave | √[[TECH]] √[[Tuch]] textile ткать TUKU5 𒋳 TAG  
+𓌦 𓏏 𓐍 𓏴 𓀜 | weave | tkać tecer ткае tkae texō tech dokumak ຖັກ thak токуу toquu тоқу toqw ถัก tàk тукырга tuqırga
+"•weaver"  see 
 
-todo : merge with [[Tech]]  
+<> Tinktur taint
 
-𒋼 TE teĝ₃ [[Tuch]]? "membrane"  
+Malay/Austronesian tenunan "woven cloth" from tenun "to weave" — different skeleton (t-n), but Proto-Austronesian CeNuN "to weave" intersects with your web if one considers tapis "woven textile" (Philippine languages), which may connect differently.
 
-Proto-Turkic *toku- semantic "to beat (on loom)"
-
-"weaver"  
-𓌦 𓏏 𓐍 𓏴 𓀜   Aragonese: teixidor  
-𓌦 𓏏 𓐍 𓏴 𓀜   Armenian: ջուլհակ (hy) (ǰulhak), ոստայնանկ (hy) (ostaynank)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Azerbaijani: toxucu  
-𓌦 𓏏 𓐍 𓏴 𓀜   Belarusian: ткач m (tkač), тка́лля f (tkállja)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Bulgarian: тъка́ч m (tǎkáč), тъка́чка f (tǎkáčka)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Catalan: teixidor (ca) m  
-𓌦 𓏏 𓐍 𓏴 𓀜   Czech: tkadlec (cs) m, tkadlena f  
-𓌦 𓏏 𓐍 𓏴 𓀜   Estonian: kuduja, kangur  
-𓌦 𓏏 𓐍 𓏴 𓀜   Finnish: kutoja (fi)  
-𓌦 𓏏 𓐍 𓏴 𓀜   French: tisserand (fr) m, tisserande (fr) f, tisseur (fr) m, tisseuse (fr) f <
-𓌦 𓏏 𓐍 𓏴 𓀜   Galician: tecedor (gl), tecelán (gl)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Hungarian: takács (hu) szövő (hu), (female) szövőnő (hu),  
-𓌦 𓏏 𓐍 𓏴 𓀜   Italian: tessitore (it) m, tessitrice f  
-𓌦 𓏏 𓐍 𓏴 𓀜   Japanese: 織工 (しょっこう, shokkō) ⇔ согувчу soguwçu  
-𓌦 𓏏 𓐍 𓏴 𓀜   Kazakh: тоқушы (toquşy), тоқымашы (toqymaşy)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Korean: 직공 織工 ᵗjikgong
-𓌦 𓏏 𓐍 𓏴 𓀜   Northern Kurdish: tevnker (ku), tevnrês  
-𓌦 𓏏 𓐍 𓏴 𓀜   Kumyk: согувчу (soguwçu)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Kyrgyz: токуучу (ky) (tokuuçu)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Latin: textor m, textrīx f  
-𓌦 𓏏 𓐍 𓏴 𓀜   Latvian: audējs m, audēja f  •audečia
-𓌦 𓏏 𓐍 𓏴 𓀜   Lithuanian: audėjas m, audėja f  
-𓌦 𓏏 𓐍 𓏴 𓀜   Macedonian: ткајач m (tkajač), ткајачка f (tkajačka)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Malayalam: നെയ് ത്തുകാരൻ (ney ttukāraṉ)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Polabian: tåkăc m  
-𓌦 𓏏 𓐍 𓏴 𓀜   Polish: tkacz (pl) m, tkaczka (pl) f  
-𓌦 𓏏 𓐍 𓏴 𓀜   Portuguese: tecelão (pt) m, tecelã f  
-𓌦 𓏏 𓐍 𓏴 𓀜   Romanian: țesător (ro) m, țesătoare (ro) f  
-𓌦 𓏏 𓐍 𓏴 𓀜   Russian: ткач (ru) m (tkač), ткачи́ха (ru) f (tkačíxa)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Serbo-Croatian: tkalac (sh) m, tkač (sh) m  
-𓌦 𓏏 𓐍 𓏴 𓀜   Slovak: tkáč m, tkáčka f  
-𓌦 𓏏 𓐍 𓏴 𓀜   Slovene: tkalec m, tkalka f  
-𓌦 𓏏 𓐍 𓏴 𓀜   Southern Altai: бӧс согоочы (bös sogoočï)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Spanish: tejedor m, tejedora (es) f  
-𓌦 𓏏 𓐍 𓏴 𓀜   Tagalog: tagahabi  
-𓌦 𓏏 𓐍 𓏴 𓀜   Turkish: dokumacı (tr) <> document  
-𓌦 𓏏 𓐍 𓏴 𓀜   Turkmen: dokmaçy  
-𓌦 𓏏 𓐍 𓏴 𓀜   Ukrainian: ткач m (tkač), тка́ля f (tkálja)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Uyghur: توقۇمىچى (toqumichi)  
-𓌦 𓏏 𓐍 𓏴 𓀜   Uzbek: toʻquvchi (uz), toʻqimachi (uz), bofanda (uz)  
-𓏏 𓌦 𓐍 𓏴 𓀜   Northern Kurdish: tevnker 
+The spider connection — 𓌧𓏏𓏏𓁷𓏤 ↔ তাঁতী (tãti) "weaver" (Bengali) is beautiful. Bengali তাঁত (tãt) means "loom," and তাঁতী is the "loom-person." The Proto-Indo-Aryan source is *tantra- "loom, framework" (→ English "tantra"!), from PIE *ten- "to stretch." So your spider-weaver node connects the *teks- cluster to the *ten-* "stretch (threads on a loom)" cluster — the two great PIE weaving roots meeting at the spindle of the spider
 
 𓌦 𓏏 𓐍 𓏴 𓀜 <> steh
-Linear B  i-te-we (histewes)PIE *steh₂-Weaver named after the standing loom; *teks- → τέκτων/τέχνη
+Linear B  i-te-we (histewes)PIE *steh₂-Weaver named after the standing loom; *teks-* → τέκτων/τέχνη
 
-Sumerian ishbar 𒊻𒁇
-(US.BAR) Pre-Sumerian (Ubaid)Phonologically distant; substrate word
+
+Sumerian ishbar 𒊻𒁇 (US.BAR) Pre-Sumerian (Ubaid)Phonologically distant; substrate word
 Akkadian isparu From Sumerian logogram
 
 Hausa: masā̀ƙī m  
@@ -160,12 +123,41 @@ Khmer: ជាងតម្បាញ (chéangtâmbanh)
 Hindi: जुलाहा (hi) m (julāhā), बुनकर (hi) m (bunkar)  
 Assamese: তাঁতী (tãti), শিপিনী f (xipini), তাঁতিনী f (tãtini), বোৱনী f (büni), জোলা (züla)  
 
+
+Tocharian B (to) wapa- "to [[weave]]"  
+BUT Tocharian A kratsu / Tocharian B 
+󴢏 kretswe "rug" was borrowed into Old Chinese as *kràts* (罽) meaning "rug, carpet, woolen textile"
+
+*ḱrapo- “roof”  *krāwə- “to cover, heap”  cró “pen, barn, cabin” Proto-Slavic *stropъ.* @ tent
+
+Whirl Wool Holle Eilei-Thyia Wakahirume  
+
+# [[net]]
+Νηΐθ Ninurta  
+Spin't Neit Neith (goddess of weaving II) Naht nähen tenun നെയ്യുക neyyuka  niseġ tumnun (menenun [[mend]] )  
+Νηΐθ She was the goddess of the cosmos, fate, wisdom, water, weaving, war, rivers, mothers, childbirth, hunting WAT?  
+
+𒋺 kid2 ≈ 𒆤 kid  
+
 𓐎 𓏏 𓅱 𓍱 |   mummy-wrapping | 𓏏 𓅱 𓍱 Tuch ?  
 
 [[𓋳]] 𓏏 𓅱  Tuch textile texts in 𓎛 𓃀 𓋴 𓋳 پارچه ה pârče ⇔ parchment pergament περγαμηνή  
 
 
-Linear B preserves early Greek:
-•   πιθανόν: te-ke- (from tek-) in administrative contexts
-•   Ancient Greek τέκτων “builder, craftsman”
-Hittite verb takš- “to devise, construct” 
+тено́ in веретено́ > 𒁄 balak פלך פֶּלֶך pélekh Akk. pilaqqu "spindle"  
+Avestan: taša "ax, hatchet," θwaxš- "to be busy" and Old Persian: taxš- "to be active" — the Iranian branch shifted further toward "working with tools."
+
+
+𓎓 𓏏 𓉐 | byre | ⇔ tent 𓎆  
+
+𓊡 𓏲 #ṯꜣwᵒⁿ 
+
+𓎛 𓏏 𓍔 | sail, awning | ḥtꜣt | Lat. ה tenda "tent/awning"; It. tenda; tent; PIE *ten-* "to stretch"; τnt ténta
+
+𓄚 𓈖 𓋳 "tent"  
+
+𓄚 𓈖 𓋳 σκανά skaná σκηνή skēnḗ σκηνή skiní ⇔ [[skin]]s  
+
+
+Old Irish tlacht "garment, cloak" — from Proto-Celtic, possibly connected to the t-k/t-l textile cluster through the common PIE *teks- with Celtic liquid mutation.
+

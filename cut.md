@@ -7,7 +7,7 @@
 
 [[𒃰]] GAD [[cut]] coat Kleid 𓋮 𓋳 garment  
 
-[[𒋃]] ŠID Schnitt < 𒋃 kid₄ 𒋺 kid₂ 	‘cut’  
+[[𒋃]] ŠID Schnitt < 𒋃 kid₄ 𒋺 kid₂ 𒆤 ‘cut’  χιτών khitṓn "tunic" Akkadian kutīnu "linen"
 
 [[𒅏]] kid₇ cut, scratch, fell  
 

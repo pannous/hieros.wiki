@@ -20,6 +20,11 @@
 𓎡𓎡𓇰 ⇔ čʰəɑz חשך חושך khóshekh  חֹשֶׁךְ “dark”  
 𓎡𓎡𓇰 kʼamm-a  
 
+𓆼 𓄿 𓅱 𓏮 𓇰 | night | gau @ basque ⇔ grau  
+𓎼 𓂋 𓎛 𓇰  | night | grauᵓ grḥ | غُرُوب ġurūb "sunset"   κρέφας krephas "darkness"  kṛṣṇa "dark" "
+𓐍 𓆼 𓄿 𓅱𓇰  | night | √kara [[black]]  crēpusculum "twilight"; PI *kwerp-* "turn" 
+
+
 𓎼 𓈖 𓄡 𓏏 𓇼 | star | •günϧẖatra नक्षत्र nakṣatra [[night]] child/servant/ruler  
 
 𒈪 MI µnight µnegro [[𒍼]] GIG •ǦIG sick night  
@@ -121,3 +126,6 @@ Arabic: لَيْلَة f (layla), لَيْل (ar) (layl) (collective)
 
 ⲛⲕⲟⲧ , ⲉⲛⲕⲟⲧ        sleep,lie down,lie  
 ⲛⲉϩⲥⲓ       vi.to awake, arise; vt waken, raise up  
+
+𓈖 𓎡 𓈖 | harm, injure | nkn | Lat. nocēre "to harm"; noxious; PIE *neḱ-* "death, harm"; νεκρός nekró"dead"; naś "to perish"; نَكَّ nakka "to harm" "
+𓈖 𓐍 𓏏 | victory, strength | nxt | Akkadian nāqu "to be strong"; νίκη níkē "victory"; Lat. vincō "I conquer"; PI*weik-* "to fight, conquer"; vijaya "victory" "

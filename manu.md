@@ -187,3 +187,5 @@ Arm ⇔ Amorites ⋍ Martu Mariners mortal [[𓀏]] [[man]]
 μένος (ménos) “strength, force.”  men-, “to think, be strong”  
 
 𓂧 𓏇 | harbor, harbour | manu => مِينَاء ᵟmīnāʔ λιμήν limḗn λιμάνι limáni лиман liman lemon  𓏇  	נָמֵל namél
+
+𓐙 𓂻 | lead, guide | mꜣꜥ Fr. mener "to lead" <> [[manu]]

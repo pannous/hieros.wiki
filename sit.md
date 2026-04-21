@@ -1,6 +1,9 @@
 [[𓀻]] 𓀼 𓁖 𓀻𓊃𓊃 𓈙𓊪𓋴𓋴𓀻𓏥  𔒔  
 
 sit << (be)sibt sipt 𒀀𒅆𒁍𒋾 as in Geschäft, shop ⇔ [[separate]] butaca বসা bośa יָשַׁב << 𐎊𐎘𐎁 yṯb  
+
+𓇋 𓋴 𓃀 𓏏 | throne, stool | isbt | Akkadian ašābu "to sit, dwell"; Heb. יָשַׁב yašab "to sit, dwell"; 
+
 [𓊨](𓊨) sit [[set]] [[stand]] [[steh]] vs [[cess]] 𓈞 𓋴 𓏏 𓁑 preside related megaroots  
 
 𓈋 saddle [[𒆳]] šat 𓈉  #ḫst #ḫasata ה.saddle 𒐼𒁕𒀀 sa-da-aˡ "mountains"  
@@ -132,5 +135,7 @@ OE sik settled down, established: si-ik es faßte Fuß (?).
 
 𓊪 𓂧 𓏏 𓌒 𓌙 𓀀 𓏥 | (collective n.) foreigners | परदेशी pardeśī.tan  
 
-# seed  
+# seed
 𒃻 šá Saat seed in 𒃻𒆥 šáᵗkin 𐍃𐌰𐍄𐌾𐌰𐌽 setzen : (who)put ⇔ Šabaṭu [[sit]]  
+
+Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "seat" "

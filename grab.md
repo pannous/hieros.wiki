@@ -67,3 +67,5 @@ https://en.wiktionary.org/wiki/Reconstruction:Proto-West_Germanic/gabulu
 𓐍 𓆑 𓄿 𓏏 𓏒 𓏥 | food | ḫfꜣt | Kraftfutter "power feed"; Chin. 吃饭 chīfàn "to eat"
 
 𓐍 𓏏 𓏛 𓏥 | things, property | ḫt  Gut/Güter "goods"; PIE *gʰedʰ-* "to seize, take"
+
+κρόσσαι (króssai, “teeth, prongs”)

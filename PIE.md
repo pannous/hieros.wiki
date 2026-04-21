@@ -1,5 +1,7 @@
 [Proto-Indo-European](https://en.wikipedia.org/wiki/Proto-Indo-European_language) is the consensus Theory in which many of the commonly spoken languages in the world from English to Hindi derive from pioneering groups of 'settlers' who conquered the world with horses some ⋍5000 years ago.  
 
+![before spread of PIE](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/ANE_dispertion.jpg/1920px-ANE_dispertion.jpg)
+
 [Lexicon](https://lrc.la.utexas.edu/lex/master)  
 
 In pre-state societies, languages are thought to spread primarily through the movements of people.  

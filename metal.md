@@ -395,4 +395,7 @@ agugPI  [OBJECT]  𒀀𒈖 𒉿  a-gug2-PI / AB.GAR5.PE / A.LU3.WE  "a metal ite
 
 𒄈𒉌 GÍR.ZAL karzil lancet (𒌓𒊕𒁇 bronze ZABAR)  
 
+𓊪 𓇋 𓄿 | copper, iron, ore | biꜣ | Akkadian parzillu "iron"; Heb. בַּרְזֶל barzel "iron"; Lat. ferrum "iron"; βάρος báro"weight" (heavy metal); PIE *bʰerH-* "to shine"; brass (< *bʰres-) "
+
+
 Hephaestus — the smith-god <> [[smite]]

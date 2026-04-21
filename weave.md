@@ -1,17 +1,21 @@
-# weave  
+# weave
 
-weave webend < υφαντής yfantís < 𓎛 𓃀 𓋴 𓋳 ὕφασμα **húphasma** [[ὕ]]φασ[[μα]]  
+
+weave webend < υφαντής yfantís < 𓎛 𓃀 𓋴 𓋳 ὕφασμα **húphasma** [[ὕ]]φασ[[μα]]  Tocharian B wapa- ! 
+衣服	 ʷyīfú fú 服 fur/follow < 布 bù < 匹	pǐ / 疋 ⺪pǐ pile piece bolt of cloth <> 袱	fú bundle <> pelt  vest
 
 󴇟 󴞥 󴢎 󴢏 󴛊 󴒘 󴢐 󴢑 󴢒  󴞉 󴞊 󴞋 󴞌 󴞍 󴞎 󴞏 󴞐 󴞑 󴞒 󴞧 󴞨 󴞩 󴞪 󴞫 󴞬 󴙽 󴜒 󴜓 󴜔 󴜕 󴜖 󴜗 󴜘 󴜙 󴜚 󴜛 󴜜 󴜝 󴜞 󴜟 󴜠 󴜡 󴜢 󴜣 󴜤 󴜥 󴜦 󴗡 󴗢 󴙹 󴙺 󳝏 󴙸  
 
 [[𓌦]]  
 𒆤 KIT ≈ kutoa “weave” > 𓋴 𓐍 𓏏 𓍢 skut "weave"  
 𒀜𒆤 adkid ткач tkač "weaver" tkalec Schalk ≈  
+𓌦 𓏏 𓐍 𓏴 𓀜 | weave | texō see [[𓌦]] and below
 𓈘 𓏏 𓏥 | weavers, servants, underlings |  
 𓈘 𓈇 𓀀 𓏥 𓁐 | weavers | weavers  
 𓇯 𓈘 𓀀 𓁐 𓏥 | foreman of weavers |  
 𓄓 𓈘 𓈇 𓏤 | Overseer of weavers |  
-[[𓈘]]  
+[[𓈘]] ob ≈ wapa- = web- = [[weave]] 
+
 🕸  
 ϩ  
 
@@ -28,7 +32,13 @@ weave webend < υφαντής yfantís < 𓎛 𓃀 𓋴 𓋳 ὕφασμα **hú
 𓋴 𓍿 𓍬 | weave, spin (yarn) | sző@Hungarian Sack… δec texō  
 𓋴 𓐍 𓏏 𓌦 | weave | scert < тӗрт tĕrt √turn > teixir tech tex тъкати tŭkati tisser @ tissue Tuch  
 𓌦 𓏏 𓐍 𓏴 𓀜 | weave | tkać tecer ткае tkae texō tech dokumak ຖັກ thak токуу toquu тоқу toqw ถัก tàk тукырга tuqırga  
-тукырга tuqırga  tejer བཏགས (btags  ถัก (th) (tàk), ทอ (th) (tɔɔ), توقۇماق (toqumaq) токуу (ky) (toquu)  ຕ່ຳ (tam), ຖັກ (thak), ທໍ (thǭ), ສານ (lo) (sān) тоқу (toqw) ⇔ tret tread thread  
+тукырга tuqırga  tejer བཏགས (btags  ถัก (th) (tàk), ทอ (th) (tɔɔ), توقۇماق (toqumaq) токуу (ky) (toquu)  ຕ່ຳ (tam), ຖັກ (thak), ທໍ (thǭ), ສານ (lo) (sān) тоқу (toqw) 𒀜𒆤 adkid  ⇔ tret tread thread  
+
+Tibetan འཐག 'thag "to weave" derives from Proto-Sino-Tibetan *tak ~ dak "to weave, to plait," Chinese 織 *tək. The Tibetan derivative འཐག་པ་པོ ('thag pa po) means "weaver," and ཐགས (thags) means "texture, web." The Old Chinese reconstruction for 織 is *tək*, Middle Chinese tsyik 织 zhiᵏ ≈ silk
+
+Dravidian — Tamil தக்கு (takku) "loom" and தொky (tokku) "skin, hide" should be added. Also Kannada ತoky (toku) "skin." The Dravidian t-k forms for "loom/skin/hide" echo your pattern and sit geographically between Elam and South Asia.
+
+
 tumnun [[mend]] menenun tenun nähen Naht Neith (goddess of weaving II) 𓋌 𓋋 𓏏 𓁐  
 
 weave < weben < •vephain ὑφαίνω > huphaínō < 𓎛 𓃀 𓋳 > बुनना bunnā  
@@ -36,7 +46,7 @@ weave < weben < •vephain ὑφαίνω > huphaínō < 𓎛 𓃀 𓋳 > बु�
 austi < *h₂éwes-* < 𓎛 𓃀 𓋴 𓋳 ὕφασμα > húphasma   ⇔ 𓇋 𓃀 𓄫 𓅱 𓄛 𓏤 [ewes](sheep)!  
 
 
-# Conflicting double connection:  
+# Conflicting double connection:
 𒆳𒍝𒅖;𒆳𒍝𒋡	kurza-; kur-za-iš; kur-za-qa "weave"	kürzen;) > kutoa kuduma kude ihquiti < тъкати tŭkati "weave" > [[cut]]  
 𒆳𒍝𒋡 kurzaq ⇔ ngërthej!  
 𒆳𒍝𒋡 kurzaq ⇔ •khörüsmək > hörümək  
@@ -60,3 +70,5 @@ austi < *h₂éwes-* < 𓎛 𓃀 𓋴 𓋳 ὕφασμα > húphasma   ⇔ 𓇋 
 𓈖 𓍇 𓏌 𓏲 𓏏 𓍢 𓏥 | yarn (for weaving) | ნართი narti ⇔ Naht, nähen, Netz νήμα níma snáth  
 𓈖 𓍇 𓏌 𓏲 𓏏 𓍢 𓏥 | yarn (for weaving) | nasaja weave [Sem n-s-g] nasij : fabric [nasaja]  
 𓈖 𓍇 𓏌 𓏲 𓏏 𓍢 𓏥 | yarn (for weaving) | մանվածք manvackʿ > 毛线 máoxiàn  
+
+𓏏 𓋴 | weave, bind, knot | ts | Lat. texere "to weave"; PIE *teḱs-* "to weave, fabricate"; τέχνη tékhnē "craft"; Engtext, textile; takṣ "to fashion" "

@@ -1,6 +1,7 @@
 [𓄔](𓄔)  
 
-𓋴𓅓𓂸𓏏𓄔 | hear | שָׁמַע shamá'  𒅖 ≈ 𒊺𒈬  šemû 𒅆𒈨𒂊 šimee ⇔ 
+𓊃𓆓 𓅓 𓄔 | ⲥⲱⲧⲉⲙ | hear | c.D.M : ⲥⲱⲧⲉⲙ : écoutemo
+𓋴𓅓𓂸𓏏𓄔 | hear | שָׁמַע shamá'  𒅖 ≈ 𒊺𒈬  šemû 𒅆𒈨𒂊 šimee سَمِعَ samiʿa ⇔ 
 𓋴𓅓𓂸𓏏𓄔 | hear | semantic sense <> shame 𓂸  
 
 𒅖𒈠𒀀 ʰiš 𐌷𐌰𐌿𐍃 hörs "hear" 𓄔  

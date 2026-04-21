@@ -1,4 +1,4 @@
-# necro ⇔ [[negro]] [[night]] ?  
+# necro ⇔ [[negro]] [[night]] ?
 
 [[𓊻]] necropolis  
 
@@ -16,6 +16,12 @@
 𓈖 𓏏 𓂋 𓏯 𓅐  ⲛⲟϣⲉⲣ ⇔ [[necro]] 𓊻 ⇔ [[nature]] 𓈖 𓇑 𓇑 𓏏 𓇳  
 𓈖 𓏏 𓂋 𓏯 𓅭 | vulture | •nadzar nattoraliusaq ⇔ nattoralik (“eagle”) @ Greenlandic  
 𓈖 𓍇 𓏌 𓁹  | see, look | nadzar : sight, look نَظَرَ naẓara  negɑh-kardan@Pers!  
+
+𓈖 𓎡 𓈖 | harm, injure | nkn | Lat. nocēre "to harm"; noxious; 
+𓈖 𓎡 𓈖 | harm, injure | nkn | PIE *neḱ-* "death, harm"; νεκρός nekró"dead"; naś "to perish"; 
+𓈖 𓎡 𓈖 | harm, injure | nkn | نَكَّ nakka "to harm" 
+
+𓈖 𓐍 𓏏 | victory, strength | nxt | Akkadian nāqu "to be strong"; νίκη níkē "victory"; Lat. vincō "conquer" •coniquat
 
 𓈖 𓐍 𓈖 𓀔 𓀀 children ⇔ [[necro]]n niños niñas [[new]] youth [[generation]]s  
 𓇑 𓃀 𓏌 𓏏 | Nekhbet (goddess) | 𓈖 𓐍 𓃀 𓇑 𓏏 𓅐 Nekhbet ⇔ goddess of birth 𓃀 𓏌 𓏏  

@@ -78,3 +78,6 @@ or a commander of the army [will rule/march] over Byblos
 𓈖 𓉕 𓅓 𓊛 | travel, traverse | נסע nasá™ ! ن ز ع n-z-ʕ ⇔ march  
 
 𒁺 RE₆ ≈ 𒅕 ᵇIR bring 𒁺 ≈ 𒁁𒐀𒁹 ≈ 𒁁𒀭 bař.anᵍ "bring" #tum <> [[march]]
+
+𓐛 𓊃 𓏏 𓂻 | course | ⇔ [[march]]  <> 𓐝 󴬯 󴬰 󴬱 march  
+𓐛 𓊃 𓂻 | speed, run | 1. maschier  [[march]]  

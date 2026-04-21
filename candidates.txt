@@ -1,5 +1,6 @@
 # Cognate Candidates from Egyptian Dictionary
 # Format: glyph | meaning | phonetic | candidate cognate(s) 
+'delays' corruption by CLAUDE! 
 𓅨 𓂋 𓈙 | wake, be awake | wrš | Latin vigil, vigilāre "to watch"; PIE *weǵ-* "to be strong, lively"; Old English wacia"to wake" "
 𓅨 𓂋 𓈙 | wake, be awake | wrš | Arabic وَرَشَ waraša "to be active, busy"
 𓅨 𓂋 𓆓 | be weary, tire | wrḏ | English weary, Old English wērig; PIE *wēs-* "to be exhausted"
@@ -1132,7 +1133,6 @@
 𓐎 𓏛 | count, reckon | wt | count < Lat. computāre; buchen "to book"
 𓐎 𓏏 𓈉 | oasis | #wt woatis waters  Coptic ⲟⲩⲁϩⲉ ouahe واحة wāḥa "oasis" !!
 𓐎 𓏥 | pain | wt | plain/pain < Lat. plānus/poena; PIE *pelh₂-* "flat"
-✅ checked until here, please move marker
 
 "# ---* 𓐙 mꜣꜥ "true" ---"
 𓐙 | true | mꜣꜥ | Fr. vrai; Lat. vērus "true"; PIE *weh₁ros "true" (with m/w shift)
@@ -1140,7 +1140,6 @@
 
 "# ---* 𓐛 gs "side" ---"
 𓐛 𓊃 𓂻 | speed, run | gs | Fr. marcher "to march"; marschieren; PIE *merǵ-* "boundary" (march)
-𓐛 𓊃 𓏋 𓀜 | anoint | gs | Heb. מָשִׁיחַ māšīaḥ "messiah, anointed one"; Arab. مسح masaḥa
 𓐛 𓏤 | side, border | gs | part < Lat. pars; PIE *perh₂-* "to pass through"
 
 "# ---* 𓐝 im "form" ---"
@@ -1175,7 +1174,7 @@
 𓐟 | back | qsꜣ | Schulter "shoulder"; PIE *skel-* "to cut" (anatomical division)
 𓐠 𓀁 | be wise | sꜣ | wise; PIE *weyd-* "to see, to know"; vidyā "knowledge"
 
-𓇋 𓊪 𓏛 | count, reckon | ip | Akkadian epēšu "to do, make, reckon"; Heb. סָפַר safar "to count" (metathesis s-p-r ~ i-p)Lat. putāre "to reckon, think"; PIE *pew-* "to purify, count"; ψηφίζω psēphízō "to count" "
+𓇋 𓊪 𓏛 | count, reckon | ip | Akkadian epēšu "to do, make, reckon"; Lat. putāre "to reckon, think"; PIE *pew-* "to purify, count"; ψηφίζω psēphízō "to count" "
 𓇋 𓋴 𓃀 𓏏 | throne, stool | isbt | Akkadian ašābu "to sit, dwell"; Heb. יָשַׁב yašab "to sit, dwell"; جَلَسَ jalasa "to sit"Berber əzdi "to sit"; PIE *sed-* "to sit" > Lat. sedēs "seat", sit; āsana "seat" "
 𓇋 𓏠 𓈖 | hidden, concealed (Amun) | imn | أَمِنَ amina "to be safe, hidden"; Heb. אָמַן aman "to be firm, faithful"Berber aman "water" (hidden source); Lat. ōmen "sign" (hidden meaning); ἀμνός amnós "lamb" (sacrificial/hidden); PIE *h₂em-* "to take, seize" "
 𓇋 𓏏 𓂋 𓅱 | river, Nile | itrw | Akkadian Idiqlat "Tigris"; Berber adrar "mountain" (water-source); Lat. iter "journeyroute"; ὕδωρ hýdōr "water"; PIE *wed-* "water, wet"; OE ēa "river"; udaka "water" "
@@ -1203,9 +1202,10 @@
 𓇳 𓐍 𓏏 | horizon | ꜣḫt | Akkadian ašru "place"; أُفُق ufuq "horizon"; Lat. axis "axis (of sky)"; PIE *h₂eḱ-* "sharp, point"ἄκρος ákros "highest point" "
 𓈗 𓅱 | wind, breath, sail | ṯꜣw | طَاحَ ṭāḥa "to blow"; Heb. רוּחַ rūaḥ "wind, spirit"; Akkadian šāru "wind"; θύελλthýella "storm"; PIE *dʰewh₂-* "to blow, smoke"; dhūma "smoke" "
 𓅓 𓈉 𓏏 | papyrus scroll, book | mḏꜣt | μάθησις máthēsis "learning" (< reading scrolls); Lat. māteria "material"مُصْحَف muṣḥaf "scripture"; PIE *med-* "to measure, think" "
-𓋴 𓏁 | scribe, write | sš | Akkadian šaṭāru "to write"; Heb. שָׁטַר šāṭar "officer, scribe"; سَطَرَ saṭara "to write in lines"Lat. scrībere "to write"; PIE *skreibh-* "to cut, scratch"; scribe "
+
 𓁦 | truth, justice, order | mꜣꜥt | Akkadian mīšaru "justice"; Heb. מִשְׁפָּט mišpāṭ "justice"; عَدْل ʿadl "justice"; Lat. mō"custom, law" (> moral); PIE *meh₁-* "to measure"; μέτρον métron "measure"; mātrā "measure" "
 𓈖 𓆑 𓂋 | beautiful, good, perfect | nfr | Lat. pulcher "beautiful"; PIE *pelh₁-* "to shine"; Berber nif "pure"; نَفِيnafīs "precious"; Akkadian namru "bright, shining"; λαμπρός lamprós "bright" "
+
 𓋴 𓈖 𓏏 | sister | snt | Akkadian aḫātu "sister"; Lat. soror "sister"; PIE *swésor "sister"; sister; svásar; OHswester; ἔορ (archaic) "
 𓋴 𓈖 | brother | sn | Akkadian aḫu "brother"; أَخ aḫ "brother"; Heb. אָח āḥ "brother"; Lat. senex "elder"; Chin. xiōng "elder brother" "
 𓇋 𓏏 | father | it | Akkadian abu "father"; Heb. אָב āb "father"; أَب ab "father"; Lat. atta "father" (nursery); ἄττátta; PIE *átta "father" (nursery word); Turkic ata "father"; tāta "
@@ -1213,11 +1213,15 @@
 𓅒 | son | sꜣ | Akkadian māru "son"; Heb. בֵּן bēn "son"; ابْن ibn "son"; Berber u-* "son of"; PIE *suHnú-* "son"; Latfīlius; υἱός huiós "son"; sūnu; son "
 𓇼 | star, gate | sbꜣ | Akkadian šamû "sky"; Heb. כּוֹכָב kōkāb "star"; كَوْكَب kawkab "star"; Lat. stēlla "star"; PI*h₂stḗr "star"; ἀστήρ astḗr; stár; star "
 𓎼 𓂋 𓎛 | night | grḥ | غُرُوب ġurūb "sunset"; Akkadian erpetu "cloud, darkness"; Lat. crēpusculum "twilight"; PI*kwerp-* "to turn" (day turning); κρέφας krephas "darkness"; kṛṣṇa "dark" "
+
 𓉔 𓂋 𓅱 | day | hrw | Heb. יוֹם yōm "day"; يَوْم yawm "day"; Lat. hōra "hour"; ὥρα hṓra "hour, season"; PI*yeh₁r-* "year"; hour, year; Jahr "
 𓂋 𓈖 𓊪 𓏏 | year | rnpt | Akkadian šattu "year"; Heb. שָׁנָה šānā "year"; سَنَة sana "year"; Lat. annus "year"; PI*h₂et-* "year" (> Lat. annus via *h₂et-no-); ἔτος étos "year" "
 𓇋 𓂝 𓎛 | moon | iꜥḥ | Akkadian warḫu "moon, month"; Heb. יָרֵחַ yārēaḥ "moon"; قَمَر qamar "moon"; Lat. lūna (*leuks-na "light"); PIE *meh₁ns-* "moon, month"; μήν mḗn "month"; moon "
 𓋞 | gold | nbw | Akkadian ḫurāṣu "gold"; Heb. זָהָב zāhāb "gold"; ذَهَب ḏahab "gold"; Berber ureɣ "gold"; Lataurum (< *h₂ewso-); PIE *h₂ews-* "to shine"; χρυσός khrūsós (Semitic loan) "
+
 𓊪 𓇋 𓄿 | copper, iron, ore | biꜣ | Akkadian parzillu "iron"; Heb. בַּרְזֶל barzel "iron"; Lat. ferrum "iron"; βάρος báro"weight" (heavy metal); PIE *bʰerH-* "to shine"; brass (< *bʰres-) "
+
+
 𓉔 𓂧 | silver, white, money | ḥḏ | Akkadian kaspu "silver"; Heb. כֶּסֶף kesep "silver, money"; فِضَّة fiḍḍa "silver"Lat. argentum; PIE *h₂erǵ-* "to shine, white"; ἄργυρος árgyros "silver" "
 𓋴 𓆓 𓏠 | hear, listen | sḏm | Akkadian šemû "to hear"; Heb. שָׁמַע šāmaʿ "to hear"; سَمِعَ samiʿa "to hear"; Berbessefled "to listen"; Lat. sentīre "to feel, perceive"; PIE *sent-* "to feel" "
 𓆓 𓂧 | speak, say | ḏd | Akkadian qabû "to say"; Heb. דִּבֵּר dibbēr "to speak"; قَالَ qāla "to say"; Lat. dīcere "tsay"; PIE *deyḱ-* "to show, point out" (> speak); δείκνυμι deíknūmi "to show" "
@@ -1236,7 +1240,7 @@
 𓎛 𓂝 𓊪 𓇋 | Hapy, inundation | ḥꜥpj | ἅπας hápas "all, entire" (flooding everything); Lat. aqua "water"; PIE *h₂ekʷeh₂"water"; Heb. שֶׁטֶף šeṭep "flood"; طُوفَان ṭūfān "flood, deluge" "
 𓆓 𓋴 𓂋 | sacred, holy | ḏsr | Heb. קָדוֹשׁ qādōš "holy"; مُقَدَّس muqaddas "sacred"; Akkadian qadištu "sacrewoman"; Lat. sacer "sacred"; PIE *sak-* "to sanctify"; ἅγιος hágios "holy" "
 𓋴 𓈖 | smell, breathe, kiss | sn | Heb. שָׁנָה šānā "to inhale"; شَمَّ šamma "to smell"; Akkadian šaqû "to sniff"; Latsentīre "to feel, sense"; PIE *sent-* "to feel"; ὄσφρησις óphrēsis "smell" "
-𓈎 𓂧 | sleep, rest | qd | قَعَدَ qaʿada "to sit, rest"; Heb. שָׁקַט šāqaṭ "to be quiet, rest"; Lat. quiēs "rest, quiet"; PI*kʷyeh₁-* "to rest"; κεῖμαι keîmai "to lie down"; quiet "
+𓈎 𓂧 | sleep, rest | qd | قَعَدَ qaʿada "to sit, rest"; Heb. שָׁקַט šāqaṭ "to be quiet, rest"; Lat. quiēs "rest, quiet"; PI*kʷyeh₁-* "to rest"; κεῖμαι keîmai "to lie down"; quiet " 𓈎 𓂋 𓊃 𓁀  | coffin | 
 𓈖 𓉔 𓏏 | sycamore tree | nht | σῦκον sŷkon "fig"; Lat. fīcus "fig tree"; Heb. תְּאֵנָה tᵊēnā "fig"; تِينَة tīna "fig"Akkadian tittu "fig" "
 𓋴 𓆓 𓏏 | flame, fire | sḏt | Akkadian išātu "fire"; Lat. aestus "heat"; PIE *h₁eydʰ-* "to burn"; αἴθω aíthō "to burn"; Sktidh "to kindle" Heb. אֵשׁ ēš "fire"; نَار nār "fire";  "
 𓈙 𓅓 | go, travel, walk | šm | Akkadian alāku "to go"; Heb. הָלַךְ hālak "to walk, go"; مَشَى mašā "to walk"; Latambulāre "to walk"; βαίνω baínō "to go"; PIE *gʷem-* "to come, go"; gam "to go" "
@@ -1244,3 +1248,4 @@
 𓇋 𓅱 𓂋 | pregnant, conceive | iwr | Akkadian erēbu "to enter"; Heb. הָרָה hārā "to conceive"; حَبِلَ ḥabila "to bpregnant"; Lat. gravidus "heavy with child"; PIE *gʷer-* "heavy" (> pregnant); βαρύς barýs "heavy" "
 𓋴 𓄿 | protection, amulet | sꜣ | Akkadian šalāmu "to be safe"; Heb. שָׁלוֹם šālōm "peace"; سَلَامَة salāma "safety"; Latsalvus "safe"; PIE *solh₂-* "whole, safe"; σῶς sôs "safe"; safe, save "
 𓋴 𓃀 𓄿 | teach, instruct | sbꜣ | Akkadian šapāru "to send, command"; Heb. סֵפֶר sēper "book" (teaching); صَبَرṣabara "to be patient (in learning)"; Lat. sapientia "wisdom"; PIE *sep-* "to taste, perceive" (> wisdom) "
+✅ checked until here, please move marker

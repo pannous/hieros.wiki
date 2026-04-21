@@ -88,3 +88,6 @@ count ⇔ korb 𓇥 󳽚 󳽛 󳽜 󳽝 󳽞 󳽟 󳽠 󳽡 󳽢 󳽣 󳽤 󳽥 
 
 # Ziffern sophie
 𓋴 𓃀 𓄿 𓎢 𓇼 | teach, instruct | #sbꜣ | סָפַר sāpar "to count, tell"; Akk. šapāru "to send (a message)"; Ar. سَبَّرَsabbara  
+
+
+𓇋 𓊪 𓏛 | count, reckon | ip | Akkadian epēšu "to do, make, reckon"; Lat. putāre "to reckon, think"; PIE *pew-* "to purify, count"; ψηφίζω psēphízō "to count" "

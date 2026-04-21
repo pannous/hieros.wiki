@@ -18,3 +18,6 @@ Very old full reading of 𓇋 𓇋 fur < φέρε as in 𓉔 𓇋 𓇋 𓏏 𓇯
 ᶠaddir  [FORD]  𒀀𒉺𒄐𒉻𒋛𒀀;  ᶠaddir ford < port 𒉺𒄐!  
 
 mar  
+
+𓆑 𓄿 𓇋 | carry, lift, raise | fꜣj | Lat. ferō "I carry, bear"; φέρω phérō "I carry"; PIE *bʰer-* "to carry, bear"; 
+𓆑 𓄿 𓇋 | carry, lift, raise | fꜣj | Skt bhárati "carries"; bear; fahren "to drive/carry" "

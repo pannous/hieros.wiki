@@ -1,4 +1,4 @@
-surprisingly diversive words : old roots, not [[wanderword]]  
+surprisingly diversive words : old roots, not [[wanderword]] like [[tuch]]
 
 𓎓 𓏏 𓉐 | byre | ⇔ tent 𓎆  
 

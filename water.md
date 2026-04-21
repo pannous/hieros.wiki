@@ -6,6 +6,10 @@ WATER roots (continuum)
 
 𓍇 𓏌 𓇋 𓇋 𓈘 d͡ʒuɾ ջուր ǰur aquaʳ 𒀀𒎌 water     
 
+𓈘 ob ≈ wapa- = web- = [[weave]] 
+
+𓈄   #wḏb  riverbank ≈ 𓇋 𓂧 𓃀 𓈅 #jdb riverbank 
+
 See [𓈗](𓈗) for egyptian variants  
 
 𓈗 sea ≈ 𜎒 su šiwe šiye "water" @ Hurrian  
@@ -259,3 +263,8 @@ adag  [RAFT]  𒄀𒀀𒁖  gi ʷa-dag ᠠᡩᠠ ada "water raft" 𒀀𒁖 ba.da
 
 𓐎 𓏏 𓈉 | oasis | #wt •woatis waters ⲟⲩⲁϩⲉ ouahe واحة wāḥa "oasis" <> wadi
 𓇏 𓏏 𓈇 Wadi in 𓇏 𓎛 𓌳 𓏏𓊖𓏪 | Wadi Natron | 𓎛 𓋴 𓏠 𓈖 𓍖 𓏥 𓈒 Natron 
+
+𓈎 𓃀 𓃀 | cool, refreshment | qbb | قَبَّ qabba "to be dry/cool";  Akkadian qabû "to cool"  𓏁
+κρύος krýos "cold"; PIE *gel-* "cold, freeze"; cool, cold " Heb. קַר qar "cool"; 𓏂
+
+𓅱 𓂝 𓃀 | pure, clean | wꜥb | Heb. טָהוֹר ṭāhōr "pure"; طَاهِر ṭāhir "pure"; Akkadian ebbu "pure, bright"; Lat. albu"white" (pure); PIE *h₂elbʰ-* "white"; ἀλφός alphós "white" "

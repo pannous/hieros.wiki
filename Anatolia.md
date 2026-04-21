@@ -8,6 +8,12 @@ written in (Akkadian) cuneiform and [[Anatolian]] hieroglyphs.
 
 The late [[Turk]] intrusion into Anatolia will be a case study of the correlation between genes and languages.  
 
+Some millenia before the Neolithic, Epigravettian people from the near east displaced much of Cro-Magnon Europe!
+
+It has been discovered that populations of the Anatolian Neolithic (Anatolian Neolithic Farmers) derive most of their ancestry from the AHG, with minor gene flow from Iranian/Caucasus and Levantine sources, suggesting that agriculture was adopted in situ by these hunter-gatherers and not spread by demic diffusion into the region. 
+
+The Anatolian hunter-gatherers began farming around 8300 BC,[1] at places such as Çayönü. Cows, sheep and goats may have been domesticated first in southern Turkey.[2] These farmers moved into Thrace (now European Turkey) around 7000 BC.[3] 
+
 # Göbekli Tepe
 https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe  
 

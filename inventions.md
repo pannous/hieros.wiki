@@ -117,7 +117,7 @@ Also see late [[paleolithic-inventions]]
 
 * ? Ka: continental industies: 
 * 250-50 ka Levallois Africa+Eurasia 
-* 160-40 ka Mousterian Neanderthal Eurasia 
+* 160-40 ka Mousterian Neanderthal Eurasia AND Homo in Africa 
 * 43-26 ka Aurignacian Cro-Magnon C1a C1b K2a = Human Eurasia!   
 * 43-26 ka Aurignacian bone or antler points with groves
 * 43-26 ka Aurignacian spear throwers or shaft wrenches
@@ -135,15 +135,18 @@ Also see late [[paleolithic-inventions]]
 * 33-22 ka Gravettian **tally sticks** complex decorations
 * 33-22 ka Gravettian burial rites, offerings, heritage, grave or tomb gifts
 * 33-22 ka Gravettian **oil lamps** made of stone
-* 33-22 ka East Gravettian, Věstonice, Kostyonki, Mal'ta, **mammoth huts** other genes
+* 33-22 ka East Gravettian, Věstonice, Kostyonki, Mal'ta, **mammoth huts** other [genes](PIE): ANE
+* 33-22 ka East Gravettian Hooded clothed figurines,  serpent, labyrinth, and rebirth themes 
 * 33-22 ka West Gravettian France&Spain cold caves C1a, IJK  70kg, 183.5 cm men, 158 women! ->
 * 33-22 ka Final Gravettian blunted-back knives, tanged **arrowheads** and **boomerangs** ->
 * 22-17 ka Solutrean advanced, full bow&arrow! (Spain, France) 
-* 21-10 ka Epigravettian Epipaleolithic distinct gene WHG Villabruna cluster South/S.East Europe
-* 21-13 ka Magdalenian Europe tents
+* 21-13 ka Magdalenian Europe MERGE of cultures tents, wiped by near-eastern :
+* 21-10 ka Epigravettian Epipaleolithic distinct gene WHG, R1b1/J1 Villabruna cluster South/S.East Europe via Anatolia!
 * 15-11.5 ka Natufian
 * 12-10.8 ka PPNA  ( 9.7-8.6 BC Khiamian )
 * 10.8-8.5  ka PPNB :  
+
+![mal'ta](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Mal%27ta_centrally_perforated_ivory_plaque_with_three_snakes.jpg/500px-Mal%27ta_centrally_perforated_ivory_plaque_with_three_snakes.jpg)
 
 * ? fire => hearth => oven brewery kiln furnace  
 

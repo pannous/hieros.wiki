@@ -85,3 +85,6 @@ Definative reanalysis between bud, पत्ता pattā पत्ती pattī
 
 𓋴 𓈖 𓏏 | knot | •ge-not Lat. nodus "knot"; PIE *ned-* "to bind, knot"; net; Netz; νῆμα nēma "thread" 
 
+
+𓐛 𓊃 𓂻 | speed, run | 1. maschier  [[march]]  
+𓎼 𓋴 𓐛 𓏏 𓂻 | speed, run, course | course [[Ge]]-... ?

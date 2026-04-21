@@ -1,10 +1,12 @@
-𐌽𐌰𐍄𐌹 net <> hunt <> mat <> mesh <> [[basket]] <> sieve 𓊃 𓊪 𓊗  شبكة šabaka
+𐌽𐌰𐍄𐌹 net <> hunt <> mat <> mesh <> [[basket]] <> sieve 𓊃 𓊪 𓊗  شبكة šabaka [[weave]] [[tuch]]
+
+󴇟 󴞥 󴢎 󴢏 󴛊 󴒘 󴢐 󴢑 󴢒  󴞉 󴞊 󴞋 󴞌 󴞍 󴞎 󴞏 󴞐 󴞑 󴞒 󴞧 󴞨 󴞩 󴞪 󴞫 󴞬 󴙽 󴜒 󴜓 󴜔 󴜕 󴜖 󴜗 󴜘 󴜙 󴜚 󴜛 󴜜 󴜝 󴜞 󴜟 󴜠 󴜡 󴜢 󴜣 󴜤 󴜥 󴜦 󴗡 󴗢 󴙹 󴙺 󳝏 󴙸  
 
 [[𓈗]] mer̂ga márška “fishing net” 𓈖 @ naut
 
 [[𓎅]] mand 𓏠 𓈖 𓇛 𓎅 | basket | 𓇛 nut / net
 
-𓏠 𓈖 𓇛 𓎅 mong 網 / 网 mạng
+𓏠 𓈖 𓇛 𓎅 mong 網 / 网 mạng > wang fang
 
 𓌥 tax tex Tuch fishing-net 
 
@@ -67,3 +69,8 @@ Latin rēte "net" Venetan: rede 𐎗𐎘𐎚 rṯt “net”  רֶשֶׁת résh
 <> trašša  тӯр tür tor <> Tor trap!
 rēticulum (“network”)
 interrēte (Contemporary Latin) The Internet
+
+
+Νηΐθ Ninurta  
+Spin't Neit Neith (goddess of weaving II) Naht nähen tenun നെയ്യുക neyyuka  niseġ tumnun (menenun [[mend]] )  
+Νηΐθ She was the goddess of the cosmos, fate, wisdom, water, weaving, war, rivers, mothers, childbirth, hunting 
